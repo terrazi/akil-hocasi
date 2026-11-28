@@ -150,6 +150,7 @@ def paylas(arg) -> None:
     else:
         kaggle("datasets", "create", "-p", str(klasor), yakala=True)
     print(f"Paylaşıldı: {model_veri_seti()} ← {gguf.name} ({gguf.stat().st_size / 1e9:.2f} GB)")
+    derleme_paylas(hedef)        # defter llama.cpp'yi yeniden derlediyse derleme veri seti de yenilenir
 
 
 def gorus_veri_seti() -> str:
