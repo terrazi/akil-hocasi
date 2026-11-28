@@ -118,3 +118,11 @@ def test_on_surum_onerilmez(yayin, monkeypatch):
         return Y()
     monkeypatch.setattr(surum_modeli, "_istek", sahte)
     assert surum_modeli.son_egitilmis(api=api) is None
+
+
+def test_sinanan_model_kendisiyle_kiyaslanmaz(yayin):
+    """Yayımlı bir modeli yeniden sınarken kıyas modeli kendisi olamaz (haric)."""
+    api, _, _ = yayin
+    assert surum_modeli.son_egitilmis(api=api, haric="akilhocasi-4b-20261111") is None
+    assert surum_modeli.son_egitilmis(api=api, haric="akilhocasi-4b-20990101")["etiket"] == \
+        "model-akilhocasi-4b-20261111"

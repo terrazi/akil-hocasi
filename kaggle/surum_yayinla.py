@@ -54,6 +54,11 @@ def main() -> None:
     bildirim, dosyalar, rapor = hazirla(cikti, Path("surum_dosyalari"))
     bilgi = bildirim["bilgi"]
     etiket = f"model-{bilgi['kimlik']}"
+    if bilgi.get("teshis"):
+        # Teşhis sınavı (ayrıntı toplamak için, çoğu kez işlemcide ve az soruyla): yayımlı sürüme ve
+        # GPU sınavının (daha çok soru) kapı kararına dokunmaz
+        print(f"Teşhis sınavı: {etiket} yeniden yayımlanmadı")
+        return
     kapi = bool((bilgi.get("egitim") or {}).get("kapi"))
     notlar = rapor.read_text("utf-8") if rapor else bilgi.get("ad", "")
     notlar += ("\n\n---\nProgramda: Zekâ › **Eğitilmiş modeli indir**. Parçalar sha256 ile doğrulanıp birleştirilir. "

@@ -75,6 +75,7 @@ class Cevap:
     dusunce: list[str] = field(default_factory=list)           # "Nasıl düşündüm" kaydı
     denetim: dict = field(default_factory=dict)                # sınama sayaçları (karne için)
     kullanilan_dersler: list[str] = field(default_factory=list)
+    tarama: dict = field(default_factory=dict)                 # teşhis: aday havuzu ve sunulan kaynaklar (anahtar)
 
     def kaynak(self, kid: str) -> Kaynak | None:
         return next((k for k in self.kaynaklar if k.kid == kid), None)

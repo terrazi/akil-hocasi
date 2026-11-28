@@ -270,6 +270,23 @@ def kilavuz_topla(arg) -> None:
     print(f"Paylaşıldı: {kilavuz_veri_seti()} ← {len(belgeler)} kılavuz")
 
 
+def ayrinti_satiri(satir: str) -> str:
+    """sinav_ayrinti.jsonl satırının günlükte okunur özeti: beklenen dayanak, iki modelin durumu ve kaynakları,
+    doğru maddenin aday havuzundaki ve modele sunulan kaynaklardaki sırası (h/s; 0 = yok)."""
+    try:
+        x = json.loads(satir)
+    except ValueError:
+        return satir[:300]
+    parcalar = [f"[{x.get('tur')}] {x.get('id', '')} beklenen={','.join(x.get('beklenen', []))[:80]}"]
+    for ad in ("temel", "yeni"):
+        m = x.get(ad) or {}
+        isaret = "KRİTİK" if m.get("kritik") else ("geçti" if m.get("gecti") else "kaldı")
+        parcalar.append(f"{ad}: {isaret} ({m.get('durum', '')}) h{m.get('havuz_sira', 0)} s{m.get('sunulan_sira', 0)}"
+                        f" kaynak={','.join(m.get('kaynak', []))[:120]}")
+    parcalar.append("soru: " + str(x.get("soru", "")).replace("\n", " ")[:160])
+    return " | ".join(parcalar)
+
+
 def derleme_veri_seti() -> str:
     return f"{kullanici()}/akilhocasi-llama-bin"
 
@@ -279,16 +296,47 @@ def derleme_hazir() -> bool:
     return c.returncode == 0 and "ready" in c.stdout.lower()
 
 
+def _sha256(dosya: Path) -> str:
+    import hashlib
+    h = hashlib.sha256()
+    with dosya.open("rb") as f:
+        for parca in iter(lambda: f.read(1 << 20), b""):
+            h.update(parca)
+    return h.hexdigest()
+
+
+def _derleme_ozeti() -> str:
+    """Veri setindeki derlemenin SHA-256 özeti (llama_bin.sha256; eski sürümlerde yok → "")."""
+    import tempfile
+    import zipfile
+    with tempfile.TemporaryDirectory() as d:
+        subprocess.run(["kaggle", "datasets", "download", derleme_veri_seti(), "-f", "llama_bin.sha256", "-p", d],
+                       capture_output=True, text=True)
+        for f in Path(d).iterdir():
+            if f.suffix == ".zip":
+                with zipfile.ZipFile(f) as z:
+                    return z.read(z.namelist()[0]).decode("utf-8", "replace").strip()
+            return f.read_text("utf-8", errors="replace").strip()
+    return ""
+
+
 def derleme_paylas(cikti: Path) -> None:
     """Defter çıktısındaki llama.cpp derlemesini özel bir veri seti yapar; sonraki defterler yeniden derlemez
-    (her defterde ~30 dk kazanç)."""
-    arsiv = next(iter(cikti.rglob("llama_bin.tar.gz")), None)
-    if arsiv is None or derleme_hazir():
+    (her defterde ~30 dk kazanç). Çıktının kökündeki arşiv, eski derleme modeli açamadığı için en yeni kaynaktan
+    yeniden derlenmiştir: veri seti onunla yenilenir (yoksa sonraki defterler de 40 dk derlemeyle yitirir)."""
+    taze = cikti / "llama_bin.tar.gz"
+    arsiv = taze if taze.is_file() else next(iter(cikti.rglob("llama_bin.tar.gz")), None)
+    if arsiv is None:
         return
+    if derleme_hazir():
+        if arsiv != taze or _derleme_ozeti() == _sha256(arsiv):
+            return
+        print(f"Yeni llama.cpp derlemesi ({arsiv.stat().st_size / 1e6:.0f} MB) veri setine yükleniyor")
     klasor = Path("kaggle_gonder") / "llama_bin"
     shutil.rmtree(klasor, ignore_errors=True)
     klasor.mkdir(parents=True)
     shutil.copy2(arsiv, klasor / arsiv.name)
+    (klasor / "llama_bin.sha256").write_text(_sha256(arsiv), "utf-8")
     (klasor / "dataset-metadata.json").write_text(json.dumps(
         {"title": "akilhocasi-llama-bin", "id": derleme_veri_seti(), "licenses": [{"name": "other"}]}), "utf-8")
     c = subprocess.run(["kaggle", "datasets", "status", derleme_veri_seti()], capture_output=True, text=True)
@@ -314,7 +362,8 @@ def baslat(arg) -> None:
         if arg.asama == "sinav":                                  # yalnız sınav
             ayar["KOMUT"] = "sinav"
             ayar["EK"] = " ".join((["--islemci"] if arg.islemci else [])
-                                  + ([f"--model-adi {arg.model_adi}"] if arg.model_adi else []))
+                                  + ([f"--model-adi {arg.model_adi}"] if arg.model_adi else [])
+                                  + (["--teshis"] if arg.teshis else []))
             # Model: paylaşılmış model veri seti (Kaggle, hata veren defterin çıktısı yerine son BAŞARILI sürümünü
             # bağlıyor; veri seti doğru dosyayı garanti eder), yoksa eğitim defterinin çıktısı.
             if not model_veri_seti_hazir():
@@ -374,6 +423,10 @@ def durum(arg) -> None:
         for ad in ("manifest.json", "rapor.json", "EGITIM_RAPORU.md"):
             for f in hedef.rglob(ad):
                 print(f"===== {f} =====\n{f.read_text('utf-8', errors='replace')[:6000]}")
+        for f in hedef.rglob("sinav_ayrinti.jsonl"):       # sınav teşhisi (Actions eki indirilemeyebilir: günlüğe)
+            print(f"===== {f.name} =====")
+            for satir in f.read_text("utf-8", errors="replace").splitlines()[:200]:
+                print(ayrinti_satiri(satir))
         for f in hedef.rglob("atilan_ornekler.jsonl"):     # tanılama (Actions eki indirilemeyebilir: günlüğe)
             print(f"===== {f.name} =====")
             for satir in f.read_text("utf-8", errors="replace").splitlines()[:80]:
@@ -462,6 +515,8 @@ def main() -> None:
     p.add_argument("--sinav-payi", type=float, default=1.75, help="dönüştürme ve sınava ayrılan saat")
     p.add_argument("--islemci", action="store_true", help="sınav GPU'suz (Kaggle CPU oturumu GPU kotası harcamaz)")
     p.add_argument("--model-adi", default="", help="sınanacak model (ör. akilhocasi-4b-20261114)")
+    p.add_argument("--teshis", action="store_true",
+                   help="teşhis sınavı: soru başına ayrıntı; yayımlı sürüm yeniden yayımlanmaz, kapı kararı değişmez")
     p.add_argument("--veri-seti", nargs="*", default=[], help="kullanıcı eğitim paketi veri seti (kullanici/ad)")
     p.add_argument("--sistem", default="", help="kılavuz: yalnız bu sistemler (ör. EBYS,MYS)")
     p.add_argument("--sayfa-siniri", type=int, default=40, help="kılavuz: sistem başına en çok keşif sayfası")

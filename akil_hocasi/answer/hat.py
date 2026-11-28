@@ -301,6 +301,11 @@ class CevapHatti:
         # 5) SEÇME + ANALİZ
         adim(5, "Kanıtlar seçiliyor ve çözümleniyor")
         self._sec(istek, havuz, cevap)
+        # Teşhis: yanlış madde gösterildiğinde doğru madde hiç bulunmadı mı, bulunup sunulmadı mı, sunulup
+        # kullanılmadı mı? (sınav ayrıntısı; cevabı etkilemez)
+        cevap.tarama = {"havuz": [f"{p.belge_kimlik}/{p.madde_no}" for p in
+                                  sorted(havuz.values(), key=lambda x: -x.skor)[:60]],
+                        "sunulan": [f"{k.pasaj.belge_kimlik}/{k.pasaj.madde_no}" for k in cevap.kaynaklar]}
         dk.ekle("arastir", f"{len(cevap.kaynaklar)} kaynak seçildi",
                 ", ".join(k.etiket for k in cevap.kaynaklar[:4]))
         dogrudan = self._dogrudan_mi(istek, havuz)

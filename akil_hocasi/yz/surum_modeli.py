@@ -23,8 +23,9 @@ DEPO = "terrazi/akil-hocasi"
 API = "https://api.github.com"
 
 
-def son_egitilmis(depo: str = DEPO, zaman_asimi: float = 20, api: str = API) -> dict | None:
-    """En yeni eğitilmiş model sürümünün bildirimi (model.json) ve indirme adresleri; yoksa None."""
+def son_egitilmis(depo: str = DEPO, zaman_asimi: float = 20, api: str = API, haric: str = "") -> dict | None:
+    """En yeni eğitilmiş model sürümünün bildirimi (model.json) ve indirme adresleri; yoksa None.
+    haric: bu kimlikteki model atlanır (bir modeli sınarken kıyas modeli kendisi olmasın)."""
     try:
         with _istek(f"{api}/repos/{depo}/releases?per_page=30", {"Accept": "application/vnd.github+json"},
                     zaman_asimi) as y:
@@ -35,6 +36,8 @@ def son_egitilmis(depo: str = DEPO, zaman_asimi: float = 20, api: str = API) -> 
     for s in surumler:
         if not str(s.get("tag_name", "")).startswith("model-") or s.get("draft") or s.get("prerelease"):
             continue                                   # ön sürüm: Kaggle sınavında kapıyı geçemedi, önerilmez
+        if haric and s.get("tag_name") == f"model-{haric}":
+            continue
         varliklar = {a["name"]: a["browser_download_url"] for a in s.get("assets", [])}
         if "model.json" not in varliklar:
             continue

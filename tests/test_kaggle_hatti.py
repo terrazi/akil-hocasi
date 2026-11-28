@@ -185,3 +185,66 @@ def test_kontrol_noktasindan_uyarlayici(tmp_path, hat_modulu):
     assert (u / "adapter_model.safetensors").stat().st_size == 40 and not (u / "optimizer.pt").exists()
     d = json.loads(ist.read_text())
     assert d["adim"] == 40 and d["kayip"] == [0.9, 0.6] and d["kontrol_noktasi"] == "checkpoint-40"
+
+
+def test_sinav_ayrintisi_kritigin_kaynagini_ayirir(hat_modulu, tmp_path):
+    """Kritik hata: doğru madde taramada hiç yok (tarama), havuzda var ama sunulmadı (seçme), sunuldu ama
+    kullanılmadı (model). Ayrıntı dosyası günlüğe okunur satır olarak basılır."""
+    from types import SimpleNamespace as N
+
+    def cevap(kaynak, havuz, sunulan):
+        return N(kaynaklar=[N(pasaj=N(belge_kimlik=a.split("/")[0], madde_no=a.split("/")[1])) for a in kaynak],
+                 tarama={"havuz": havuz, "sunulan": sunulan}, durum=N(value="Doğrulandı"), denetim={},
+                 kisa_cevap=[N(metin="Kısa cevap.")])
+
+    sorular = [{"id": "g-1", "tur": "gercek", "soru": "Soru 1", "beklenen_dayanak": ["657/36"]},
+               {"id": "g-2", "tur": "gercek", "soru": "Soru 2", "beklenen_dayanak": ["657/36"]},
+               {"id": "klv-1", "tur": "kilavuz", "soru": "Soru 3", "beklenen_dayanak": ["657/36"]},
+               {"id": "s-1", "tur": "sentetik", "soru": "Soru 4", "beklenen_dayanak": ["657"]}]
+    yanlis = cevap(["657/37"], ["657/37"], ["657/37"])                       # tarama
+    secme = cevap(["657/37"], ["657/37", "657/36"], ["657/37"])               # seçme
+    model = cevap(["657/37"], ["657/36", "657/37"], ["657/36", "657/37"])     # model
+    dogru = cevap(["657/36"], ["657/36"], ["657/36"])
+    sonuclar = {"temel": [(yanlis, {}, False, True), (secme, {}, False, True), (model, {}, False, True),
+                          (dogru, {}, True, False)],
+                "yeni": [(dogru, {}, True, False)] * 4}
+    dosya = tmp_path / "sinav_ayrinti.jsonl"
+    t = hat_modulu.ayrinti_yaz(sorular, sonuclar, [0, 1, 2, 3], dosya)
+    assert t["temel"]["tarama"] == 1 and t["temel"]["secme"] == 1 and t["temel"]["model"] == 1
+    assert t["temel"]["kilavuz:model"] == 1 and "yeni" not in t
+    satirlar = [json.loads(s) for s in dosya.read_text("utf-8").splitlines()]
+    assert satirlar[1]["temel"]["havuz_sira"] == 2 and satirlar[1]["temel"]["sunulan_sira"] == 0
+    assert satirlar[3]["yeni"]["sunulan_sira"] == 1                       # yalnız belge beklenen: 657/... eşleşir
+    spec = importlib.util.spec_from_file_location("kaggle_api", KOK / "kaggle" / "kaggle_api.py")
+    api = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(api)
+    ozet = api.ayrinti_satiri(dosya.read_text("utf-8").splitlines()[0])
+    assert "KRİTİK" in ozet and "h0 s0" in ozet and "beklenen=657/36" in ozet
+
+
+def test_teshis_sinavi_surumu_yeniden_yayimlamaz(tmp_path, monkeypatch, capsys):
+    spec = importlib.util.spec_from_file_location("surum_yayinla", KOK / "kaggle" / "surum_yayinla.py")
+    m = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(m)
+    cikti = tmp_path / "kaggle_cikti" / "akilhocasi_model"
+    cikti.mkdir(parents=True)
+    (cikti / "akilhocasi-4b-20261128.gguf").write_bytes(b"GGUF" * 10)
+    (cikti / "akilhocasi-4b-20261128.json").write_text(json.dumps(
+        {"kimlik": "akilhocasi-4b-20261128", "teshis": True, "egitim": {"kapi": False}}), "utf-8")
+    cagrilar = []
+    monkeypatch.setattr(m.subprocess, "run", lambda *a, **k: cagrilar.append(a))
+    monkeypatch.chdir(tmp_path)
+    monkeypatch.setattr(sys, "argv", ["surum_yayinla.py", str(tmp_path / "kaggle_cikti")])
+    m.main()
+    assert not cagrilar and "yeniden yayımlanmadı" in capsys.readouterr().out
+
+
+def test_hat_tarama_izini_kaydeder(kutuphane):
+    """Cevap, aday havuzunu ve modele sunulan kaynakları anahtar olarak taşır (sınav teşhisi için)."""
+    from akil_hocasi.answer.dogrulama import DogrulamaMotoru
+    from akil_hocasi.answer.hat import CevapHatti
+    hat = CevapHatti(kutuphane, DogrulamaMotoru(kutuphane, ()))
+    c = hat.cevapla("Memurun yıllık izni kaç gündür?", "derin", kayit=False)
+    assert set(c.tarama) == {"havuz", "sunulan"}
+    assert all("/" in a for a in c.tarama["havuz"] + c.tarama["sunulan"])
+    assert c.tarama["sunulan"] and set(c.tarama["sunulan"]) <= set(c.tarama["havuz"]) | set(c.tarama["sunulan"])

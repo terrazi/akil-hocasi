@@ -73,7 +73,9 @@ def llama_hazirla(gpu: bool = True, yeniden: bool = False) -> Path:
         shutil.rmtree(GECICI / "llama.cpp", ignore_errors=True)
     if (hedef / "llama-server").is_file():
         return hedef
-    for arsiv in ([] if yeniden else girdide_bul("llama_bin.tar.gz") + [CALISMA / VERI_ADI / "llama_bin.tar.gz"]):
+    # Önce paylaşılan derleme veri seti (en son doğrulanan derleme), sonra eski defter çıktıları
+    adaylar = sorted(girdide_bul("llama_bin.tar.gz"), key=lambda a: "llama-bin" not in str(a))
+    for arsiv in ([] if yeniden else adaylar + [CALISMA / VERI_ADI / "llama_bin.tar.gz"]):
         if arsiv.is_file():
             hedef.mkdir(parents=True, exist_ok=True)
             with tarfile.open(arsiv) as t:
@@ -132,7 +134,8 @@ def llama_dogrula(bin_k: Path, modeller: list[Path]) -> Path:
         bildir(f"Derleme {ad} modelini açamadı: {h}")
     bildir("llama.cpp en yeni kaynaktan yeniden derleniyor")
     yeni = llama_hazirla(gpu=not ISLEMCI["aktif"], yeniden=True)
-    llama_arsivle(yeni, CALISMA / "llama_bin.tar.gz")
+    # GPU derlemesi çıktının köküne: iş akışı onu derleme veri setine yükler (işlemci derlemesi ayrı adla)
+    llama_arsivle(yeni, CALISMA / ("llama_bin_cpu.tar.gz" if ISLEMCI["aktif"] else "llama_bin.tar.gz"))
     kalan = [m.name for m in modeller if not model_acilabiliyor(yeni, m)[0]]
     if kalan:
         raise SystemExit(f"Yeni derleme de açamadı: {', '.join(kalan)}")
@@ -241,11 +244,12 @@ def model_indir(kimlik: str, ad: str, depo: str, desen: str, gb: float, tur: str
     return ModelIndirici(GECICI / "modeller").indir(m, ilerleme)
 
 
-def onceki_egitilmis(ogrenci: str) -> tuple[Path | None, str]:
-    """Programın sürüm sayfasında yayımlanmış, Kaggle kapısını geçmiş en yeni eğitilmiş model (aynı boy)."""
+def onceki_egitilmis(ogrenci: str, haric: str = "") -> tuple[Path | None, str]:
+    """Programın sürüm sayfasında yayımlanmış, Kaggle kapısını geçmiş en yeni eğitilmiş model (aynı boy).
+    haric: sınanan modelin kendisi (yalnız sınavda yayımlı modeli yeniden sınarken) kıyas olamaz."""
     try:
         from akil_hocasi.yz import surum_modeli
-        b = surum_modeli.son_egitilmis()
+        b = surum_modeli.son_egitilmis(haric=haric)
         if not b or not (b["bilgi"].get("egitim") or {}).get("kapi"):
             return None, ""
         if not b["bilgi"]["kimlik"].startswith(f"akilhocasi-{ogrenci.lower()}-"):
@@ -604,7 +608,7 @@ def egit(arg) -> None:
     sinav_bitis = time.monotonic() + max(600.0, bitis_duvar - time.time() - 15 * 60)
     # Kıyas modeli: yayımlanmış ve kapıyı geçmiş önceki eğitilmiş model varsa o (yeni model ondan iyi olmalı),
     # yoksa katalogdaki temel model. Her yeni tur tabandan, birikmiş bütün veriyle yeniden eğitilir.
-    kiyas_yolu, kiyas_adi = onceki_egitilmis(arg.ogrenci)
+    kiyas_yolu, kiyas_adi = onceki_egitilmis(arg.ogrenci, haric=kimlik)
     if kiyas_yolu is None:
         kiyas_yolu, kiyas_adi = katalog_modeli(katalog_kimlik), katalog_kimlik
     bildir(f"Kıyas modeli: {kiyas_adi}")
@@ -634,6 +638,8 @@ def sinav_ve_bilgi(veri_k: Path, bin_k: Path, kiyas_yolu: Path, kiyas_adi: str, 
                    "kayip": [round(kayiplar[0], 3), round(kayiplar[-1], 3)] if kayiplar else [],
                    "karne_temel": karne_temel, "karne_yeni": karne_yeni, "kapi": kapi_sonucu[0],
                    "gerekce": kapi_sonucu[1], "program": _surum(), "sure_dk": ist.get("sure_dk")}}
+    if getattr(arg, "teshis", False):
+        bilgi["teshis"] = True                          # iş akışı bu sonuçla sürümü yeniden yayımlamaz
     (model_k / f"{kimlik}.json").write_text(json.dumps(bilgi, ensure_ascii=False, indent=1), "utf-8")
     rapor_yaz(model_k / "EGITIM_RAPORU.md", bilgi, secilen)
     bildir(("Gelişim kapısı GEÇİLDİ" if kapi_sonucu[0] else "Gelişim kapısı geçilemedi") + f": {kapi_sonucu[1]}")
@@ -670,10 +676,10 @@ def sinav(arg) -> None:
     bin_k = llama_hazirla(gpu=not ISLEMCI["aktif"])
     if ISLEMCI["aktif"]:
         bildir(f"Sınav işlemcide: {os.cpu_count()} çekirdek, model başına {max(1, (os.cpu_count() or 4) // 2)}")
-    kiyas_yolu, kiyas_adi = onceki_egitilmis(arg.ogrenci)
+    kiyas_yolu, kiyas_adi = onceki_egitilmis(arg.ogrenci, haric=hedef.stem)
     if kiyas_yolu is None:
         kiyas_yolu, kiyas_adi = katalog_modeli(katalog_kimlik), katalog_kimlik
-    bildir(f"Kıyas modeli: {kiyas_adi}")
+    bildir(f"Kıyas modeli: {kiyas_adi}" + (" (teşhis sınavı: sürüm yeniden yayımlanmaz)" if arg.teshis else ""))
     sinav_ve_bilgi(veri_k, bin_k, kiyas_yolu, kiyas_adi, hedef, arg, katalog_kimlik, bellek, ist, secilen, bitis)
 
 
@@ -890,7 +896,8 @@ def sina(veri_k: Path, bin_k: Path, temel: Path, yeni: Path, sinir: int, bitis: 
                     t = tur or x.get("tur", "gercek")
                     if str(x.get("id", "")).startswith("klv-"):
                         t = "kilavuz"                  # sistem kullanımı (kılavuz başlığı/iletisinden)
-                    sorular.append({"soru": x["soru"], "beklenen_dayanak": x.get("beklenen_dayanak", []), "tur": t})
+                    sorular.append({"soru": x["soru"], "beklenen_dayanak": x.get("beklenen_dayanak", []), "tur": t,
+                                    "id": str(x.get("id", ""))})
                 except (ValueError, KeyError):
                     continue
     # sıra: gerçek, gerçek, kılavuz, sentetik dönüşümlü; süre erken bitse de her türden soru sınanmış olur
@@ -969,7 +976,52 @@ def sina(veri_k: Path, bin_k: Path, temel: Path, yeni: Path, sinir: int, bitis: 
                f"kritik {e.kritik} → {y.kritik}")
     es, ys = eski.sozluk(), yeni_k.sozluk()
     es["kirilim"] = ys["kirilim"] = kirilim
+    try:
+        teshis = ayrinti_yaz(sorular, sonuclar, ortak, yeni.parent / "sinav_ayrinti.jsonl")
+        es["teshis"], ys["teshis"] = teshis.get("temel", {}), teshis.get("yeni", {})
+    except Exception as e:  # noqa: BLE001 - teşhis karneyi engellemez
+        bildir(f"Sınav ayrıntısı yazılamadı: {e}")
     return es, ys, kapi(eski, yeni_k)
+
+
+def _sira(anahtarlar: list[str], beklenen: list[str]) -> int:
+    """Beklenen dayanağın (madde 'belge/no' ya da yalnız belge) listedeki ilk sırası (1'den); yoksa 0."""
+    for i, a in enumerate(anahtarlar, 1):
+        if any(a == d or a.startswith(d + "/") for d in beklenen):
+            return i
+    return 0
+
+
+def ayrinti_yaz(sorular: list[dict], sonuclar: dict, ortak: list[int], dosya: Path) -> dict:
+    """Soru başına ayrıntı (sinav_ayrinti.jsonl) ve kritik hataların kaynağı: doğru madde taramada hiç
+    bulunmadı mı (tarama), bulunup modele sunulmadı mı (seçme), sunulup kullanılmadı mı (model)?"""
+    teshis: dict[str, dict] = {}
+    with dosya.open("w", encoding="utf-8") as f:
+        for i in ortak:
+            soru = sorular[i]
+            kayit = {"id": soru.get("id", ""), "tur": soru["tur"], "soru": soru["soru"][:300],
+                     "beklenen": soru["beklenen_dayanak"]}
+            for ad in ("temel", "yeni"):
+                c, _, gecti, kritik = sonuclar[ad][i]
+                kaynak = [f"{k.pasaj.belge_kimlik}/{k.pasaj.madde_no}" for k in c.kaynaklar]
+                tarama = getattr(c, "tarama", {}) or {}
+                h, su = _sira(tarama.get("havuz", []), soru["beklenen_dayanak"]), \
+                    _sira(tarama.get("sunulan", []), soru["beklenen_dayanak"])
+                kayit[ad] = {"durum": c.durum.value, "gecti": gecti, "kritik": kritik, "kaynak": kaynak[:6],
+                             "havuz_sira": h, "sunulan_sira": su, "sunulan": tarama.get("sunulan", [])[:8],
+                             "alintiya_donus": bool((c.denetim or {}).get("alintiya_donus")),
+                             "kisa": " ".join(x.metin for x in c.kisa_cevap)[:240]}
+                if kritik and soru["beklenen_dayanak"]:
+                    neden = "tarama" if not h else "secme" if not su else "model"
+                    t = teshis.setdefault(ad, {})
+                    t[neden] = t.get(neden, 0) + 1
+                    t[f"{soru['tur']}:{neden}"] = t.get(f"{soru['tur']}:{neden}", 0) + 1
+            f.write(json.dumps(kayit, ensure_ascii=False) + "\n")
+    for ad, t in teshis.items():
+        bildir(f"Kritik hataların kaynağı ({ad}): tarama {t.get('tarama', 0)} (doğru madde bulunmadı), "
+               f"seçme {t.get('secme', 0)} (bulundu, modele sunulmadı), model {t.get('model', 0)} "
+               "(sunuldu, kullanılmadı)")
+    return teshis
 
 
 def rapor_yaz(yol: Path, bilgi: dict, secilen: list[dict]) -> None:
@@ -1029,8 +1081,9 @@ def main() -> None:
     e.add_argument("--sinav", type=int, default=150, help="sınavda kullanılacak en çok soru")
     e.add_argument("--surum", default="")
     e.add_argument("--sinav-payi-saat", type=float, default=1.75, help="dönüştürme ve sınava ayrılan saat")
-    e.add_argument("--ornek-sn", type=float, default=15.0,
-                   help="kart başına örnek eğitim süresi tahmini, sn (T4 x2 QLoRA ölçümü ~14; dönemi süreye sığdırır)")
+    e.add_argument("--ornek-sn", type=float, default=11.0,
+                   help="kart başına örnek eğitim süresi tahmini, sn (T4 x2 QLoRA ölçümü 10.6–14; dönemi süreye "
+                        "sığdırır; eğitim yine de süre sınırında kontrol noktasıyla durur)")
     s = alt.add_parser("sinav", help="eğitim çıktısındaki modeli yalnız sına (eğitim yinelenmez)")
     s.add_argument("--ogrenci", choices=list(OGRENCILER), default="4B")
     s.add_argument("--sure-saat", type=float, default=2.0)
@@ -1038,6 +1091,8 @@ def main() -> None:
     s.add_argument("--egitim-ozeti", default="", help="çıktıda egitim_ozeti.json yoksa eğitim bilgisi (JSON)")
     s.add_argument("--islemci", action="store_true", help="GPU'suz (Kaggle CPU oturumu GPU kotası harcamaz)")
     s.add_argument("--model-adi", default="", help="girdilerdeki hangi model (ör. akilhocasi-4b-20261114)")
+    s.add_argument("--teshis", action="store_true",
+                   help="teşhis sınavı: soru başına ayrıntı toplanır; yayımlı sürüm ve kapı kararı değişmez")
     for yok in ("--epoch", "--en-cok-belirtec", "--sinav-payi-saat"):          # ortak defter satırı için
         s.add_argument(yok, default=None)
     o = alt.add_parser("ogren", help="(iç) eğitim süreci; egit tarafından torchrun ile başlatılır")
