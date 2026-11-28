@@ -71,6 +71,7 @@ class SistemRehberi:
         self.kutuphane = kutuphane
         self.depo = depo
         self._toplayici = None
+        self._basliklar: dict[tuple, list[tuple[str, int]]] = {}    # (kılavuz, sürüm) → (katlanmış başlık, bölüm)
 
     # ------------------------------------------------------------------ katalog ve kılavuzlar
     def sistemler(self) -> list[dict]:
@@ -107,6 +108,29 @@ class SistemRehberi:
                 sonuc.append({"baslik": b, "belge": k["kimlik"], "madde_id": p.madde_id, "sayfa": p.madde_no,
                               "kaynak": k["baslik"]})
         return sonuc[:n]
+
+    def baslik_eslesenleri(self, soru: str, sistem_kimlik: str, limit: int = 2) -> list:
+        """Başlığı (görev adı) soruda birebir geçen kılavuz bölümleri, en uzun başlık önce: "EBYS'de “Olur Evrak
+        Yaz” nasıl yapılır?" → "Olur Evrak Yaz" bölümü. Aynı başlık birkaç sayfaya bölündüyse ilk bölüm gelir."""
+        metin = " " + re.sub(r"[^0-9a-z]+", " ", katla(soru or "")) + " "
+        eslesen: list[tuple[int, int]] = []
+        for k in self.kutuphane.belgeleri_listele(f"KLV:{sistem_kimlik}:", KILAVUZ_TURLERI):
+            anahtar = (k["kimlik"], k.get("rv") or "", k.get("bolum") or 0)
+            basliklar = self._basliklar.get(anahtar)
+            if basliklar is None:
+                basliklar = []
+                for p in self.kutuphane.belge_maddeleri(k["kimlik"]):
+                    b = re.sub(r"[^0-9a-z]+", " ", katla(gorev_basligi(p.baslik))).strip()
+                    if len(b) >= 8 and len(b.split()) >= 2:
+                        basliklar.append((b, p.madde_id))
+                self._basliklar[anahtar] = basliklar
+            goruldu: set[str] = set()
+            for b, madde_id in basliklar:
+                if b not in goruldu and f" {b} " in metin:
+                    goruldu.add(b)
+                    eslesen.append((len(b), madde_id))
+        eslesen.sort(key=lambda x: -x[0])
+        return [p for p in (self.kutuphane.pasaj_getir(i, 1.0) for _, i in eslesen[:limit]) if p]
 
     def ara(self, soru: str, sistem_kimlik: str | None = None, limit: int = 8) -> list:
         s = sistem(sistem_kimlik) if sistem_kimlik else kullanim_sorusu_mu(soru)[0]

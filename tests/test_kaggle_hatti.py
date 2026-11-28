@@ -245,6 +245,6 @@ def test_hat_tarama_izini_kaydeder(kutuphane):
     from akil_hocasi.answer.hat import CevapHatti
     hat = CevapHatti(kutuphane, DogrulamaMotoru(kutuphane, ()))
     c = hat.cevapla("Memurun yıllık izni kaç gündür?", "derin", kayit=False)
-    assert set(c.tarama) == {"havuz", "sunulan"}
+    assert {"havuz", "sunulan", "sabit"} <= set(c.tarama)
     assert all("/" in a for a in c.tarama["havuz"] + c.tarama["sunulan"])
     assert c.tarama["sunulan"] and set(c.tarama["sunulan"]) <= set(c.tarama["havuz"]) | set(c.tarama["sunulan"])

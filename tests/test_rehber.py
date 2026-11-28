@@ -434,3 +434,17 @@ def test_gorev_basligi_temizligi():
     assert gorev_basligi("Kurum İçi Gidecek Evrak Yaz — NOT") == "Kurum İçi Gidecek Evrak Yaz"
     assert gorev_basligi("gün içinde de düzenlenmemesi veyahut HİTAP özlük bilgisinin girilmesi") == ""
     assert gorev_basligi("Ocak 2026 maaş dönemine ait maaş hesaplaması eski katsayı üzerinden hesaplanan") == ""
+
+
+def test_baslik_eslesen_kilavuz_bolumu_sabitlenir(kutuphane, tmp_path):
+    """Başlığı soruda birebir geçen bölüm (sınavda kılavuz sorusu böyle kurulur, kullanıcı da menü adını yazar)
+    FTS sırası ne olursa olsun modele sunulan kaynakların başına gelir."""
+    from akil_hocasi.answer.dogrulama import DogrulamaMotoru
+    from akil_hocasi.answer.hat import CevapHatti
+    r = _rehber(kutuphane, tmp_path)
+    b = r.baslik_eslesenleri("MYS ekranında “Ödeme Emri Belgesi Oluşturma” işlemini nasıl tamamlarım?", "MYS")
+    assert [p.baslik for p in b] == ["Ödeme Emri Belgesi Oluşturma"]
+    assert not r.baslik_eslesenleri("MYS'de ödeme emri nasıl?", "MYS")              # başlığın tamamı geçmeli
+    hat = CevapHatti(kutuphane, DogrulamaMotoru(kutuphane, beyaz_liste.BIRINCIL), rehber=r)
+    c = hat.cevapla("MYS'de “Ödeme Emri Belgesi Oluşturma” işlemini adım adım nasıl yaparım?", kayit=False)
+    assert c.tarama["sabit"] and c.tarama["sunulan"][0] == f"{b[0].belge_kimlik}/{b[0].madde_no}"

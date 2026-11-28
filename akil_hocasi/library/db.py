@@ -483,6 +483,18 @@ class Kutuphane:
                     (kimlik, madde_no)).fetchone()
             return self._pasaj(r["id"]) if r else None
 
+    def kanun_maddesi(self, kanun_no: str, madde_no: str) -> Pasaj | None:
+        """"657 sayılı Kanunun 68/B maddesi" gibi anılan maddeyi bulur: kanun yalın numarasıyla ("657") ya da
+        mevzuat.gov.tr kimliğiyle (MEV:1.5.657) kayıtlı olabilir; "68/B" yoksa "68" denenir."""
+        nolar = [madde_no] + ([madde_no.split("/")[0]] if "/" in madde_no else [])
+        kimlikler = [kanun_no] + [f"MEV:{tur}.{tertip}.{kanun_no}" for tur in (1, 4) for tertip in (5, 4, 3)]
+        for kimlik in kimlikler:
+            for no in nolar:
+                p = self.madde_getir(kimlik, no)
+                if p is not None:
+                    return p
+        return None
+
     def atif_zinciri(self, pasaj: Pasaj, derinlik: int = 1) -> list[Pasaj]:
         """Pasajın atıf yaptığı maddeleri ve ona atıf yapan maddeleri getirir."""
         bulunan: dict[int, Pasaj] = {}

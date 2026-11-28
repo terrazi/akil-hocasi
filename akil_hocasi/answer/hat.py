@@ -133,6 +133,37 @@ KILAVUZ_EKI = (
     "yoksa acik_nokta'ya kılavuzda bulunamadığını yaz.")
 
 
+_ANILAN = re.compile(
+    r"(?:(?P<kanun>\d{3,4})\s+sayılı\s+(?:(?!\d{3,4}\s+sayılı)[^.;:\n]){0,90}?)?(?<![\d/.])(?P<tur>(?:ek|geçici|gecici)\s+)?"
+    r"(?P<madde>\d{1,3})(?:\s*/\s*(?P<harf>[A-ZÇĞİÖŞÜa-zçğıöşü])(?![\wçğıöşü]))?"
+    r"\s*['’]?\s*(?:inci|ıncı|uncu|üncü|nci|ncı|ncu|ncü|ci|cı|cu|cü)?\s+madde",
+    re.IGNORECASE)
+_KANUN = re.compile(r"(?<!\d)(\d{3,4})\s+sayılı", re.IGNORECASE)
+
+
+def anilan_maddeler(metin: str) -> list[tuple[str, str]]:
+    """Metinde açıkça anılan maddeler: [(kanun no, madde no)] ("657", "68/B"), ("2547", "Geçici 5").
+    Kanun adı anılmadan geçen madde ("mezkur Kanununun 103 üncü maddesi") metinde tek bir kanun anılıyorsa ona
+    bağlanır; birden çok kanun varsa belirsizdir, atlanır."""
+    kanunlar = list(dict.fromkeys(_KANUN.findall(metin or "")))
+    sonuc: list[tuple[str, str]] = []
+    for m in _ANILAN.finditer(metin or ""):
+        kanun = m.group("kanun") or (kanunlar[0] if len(kanunlar) == 1 else "")
+        if not kanun:
+            continue
+        no = m.group("madde")
+        tur = katla(m.group("tur") or "").strip()
+        if tur == "ek":
+            no = f"Ek {no}"
+        elif tur:
+            no = f"Geçici {no}"
+        elif m.group("harf"):
+            no = f"{no}/{m.group('harf').upper()}"
+        if (kanun, no) not in sonuc:
+            sonuc.append((kanun, no))
+    return sonuc
+
+
 def sentez_gorevi(kaynaklar: list[Kaynak]) -> str:
     """Sentez görevi; kaynaklar arasında kullanım kılavuzu varsa kılavuz kuralları eklenir."""
     if any(k.pasaj.belge_turu in ("kilavuz", "kilavuz_yerel") for k in kaynaklar):
@@ -266,7 +297,9 @@ class CevapHatti:
         n_aday = int(self.ayar("tarama", "aday_sayisi"))
         for alt in [istek] + [a for a in alt_sorular if a != istek]:
             self._tara(alt, ek, havuz, n_aday)
-        kilavuzdan = self._kilavuz_tara(istek, havuz)
+        sabit = self._anilan_maddeler(istek, havuz)
+        kilavuzdan = self._kilavuz_tara(istek, havuz, sabit)
+        cevap.tarama["sabit"] = sabit
         dk.ekle("arastir", f"Taramada {len(havuz)} aday hüküm" + (f" ({kilavuzdan} kılavuz bölümü)" if kilavuzdan else ""))
 
         yeterli = self._dogrudan_mi(istek, havuz)
@@ -303,9 +336,9 @@ class CevapHatti:
         self._sec(istek, havuz, cevap)
         # Teşhis: yanlış madde gösterildiğinde doğru madde hiç bulunmadı mı, bulunup sunulmadı mı, sunulup
         # kullanılmadı mı? (sınav ayrıntısı; cevabı etkilemez)
-        cevap.tarama = {"havuz": [f"{p.belge_kimlik}/{p.madde_no}" for p in
-                                  sorted(havuz.values(), key=lambda x: -x.skor)[:60]],
-                        "sunulan": [f"{k.pasaj.belge_kimlik}/{k.pasaj.madde_no}" for k in cevap.kaynaklar]}
+        cevap.tarama.update({"havuz": [f"{p.belge_kimlik}/{p.madde_no}" for p in
+                                       sorted(havuz.values(), key=lambda x: -x.skor)[:60]],
+                             "sunulan": [f"{k.pasaj.belge_kimlik}/{k.pasaj.madde_no}" for k in cevap.kaynaklar]})
         dk.ekle("arastir", f"{len(cevap.kaynaklar)} kaynak seçildi",
                 ", ".join(k.etiket for k in cevap.kaynaklar[:4]))
         dogrudan = self._dogrudan_mi(istek, havuz)
@@ -385,9 +418,25 @@ class CevapHatti:
                     p.skor = max(p.skor, 50.0)
                     havuz[p.madde_id] = p
 
-    def _kilavuz_tara(self, istek: str, havuz: dict[int, Pasaj]) -> int:
+    def _anilan_maddeler(self, istek: str, havuz: dict[int, Pasaj]) -> list[int]:
+        """Soruda açıkça anılan maddeler ("2547 sayılı Kanunun 39 uncu maddesi", "68/B maddesi") havuza girer ve
+        modele sunulan kaynakların başına sabitlenir: kullanıcının sorduğu madde aramada kaybolmamalı."""
+        sabit: list[int] = []
+        tavan = max((p.skor for p in havuz.values()), default=1.0) or 1.0
+        for kanun, madde in anilan_maddeler(istek)[:4]:
+            p = self.kutuphane.kanun_maddesi(kanun, madde)
+            if p is None or not p.yururlukte:
+                continue
+            p = havuz.setdefault(p.madde_id, p)
+            p.skor = max(p.skor, tavan)
+            if p.madde_id not in sabit:
+                sabit.append(p.madde_id)
+        return sabit
+
+    def _kilavuz_tara(self, istek: str, havuz: dict[int, Pasaj], sabit: list[int] | None = None) -> int:
         """Soru bir sistemin kullanımıyla ilgiliyse o sistemin kılavuz bölümlerini havuza ekler (en iyi iki bölüm
-        seçimde üst sıraya gelecek kadar öne alınır; mevzuat kaynaklarının yerini almaz)."""
+        seçimde üst sıraya gelecek kadar öne alınır; mevzuat kaynaklarının yerini almaz). Başlığı soruda birebir
+        geçen bölüm ("“Olur Evrak Yaz” nasıl yapılır") sunulan kaynaklara sabitlenir."""
         if self.rehber is None:
             return 0
         try:
@@ -395,17 +444,23 @@ class CevapHatti:
             s, kalip = kullanim_sorusu_mu(istek)
             if s is None and not kalip:
                 return 0
+            basliktan = self.rehber.baslik_eslesenleri(istek, s.kimlik) if s is not None else []
             bolumler = self.rehber.ara(istek, s.kimlik if s else None, limit=4)
         except Exception:  # noqa: BLE001 - rehber yoksa mevzuat taraması yeter
             return 0
-        if not bolumler:
-            return 0
         tavan = max((p.skor for p in havuz.values()), default=1.0) or 1.0
+        for i, p in enumerate(basliktan):
+            p = havuz.setdefault(p.madde_id, p)
+            p.skor = max(p.skor, tavan * (1.1 - 0.02 * i))
+            if sabit is not None and i < 2 and p.madde_id not in sabit:
+                sabit.append(p.madde_id)
+        if not bolumler and not basliktan:
+            return 0
         for i, p in enumerate(bolumler):
             if s is not None and kalip and i < 2:
                 p.skor = max(p.skor, tavan * (1.05 - 0.1 * i))
             havuz.setdefault(p.madde_id, p)
-        return len(bolumler)
+        return len({p.madde_id for p in basliktan + bolumler})
 
     def _tara(self, sorgu: str, ek: list[str], havuz: dict[int, Pasaj], n_aday: int) -> None:
         kelime = self.kutuphane.ara(sorgu, limit=max(4, n_aday // 2 + 2), ek_terimler=ek)
@@ -439,7 +494,12 @@ class CevapHatti:
             if p.anlam:
                 p.skor += p.anlam * 2.0
         n = int(self.ayar("secme", "sunulacak_kaynak"))
-        pasajlar = sorted(havuz.values(), key=lambda x: (x.belge_turu in ("emsal", "ipucu"), -x.skor))[:n]
+        # Soruda anılan madde ve başlığı soruda geçen kılavuz bölümü başta (sıralayıcı geride bıraksa da)
+        sabit = [havuz[i] for i in (cevap.tarama or {}).get("sabit", []) if i in havuz][:max(2, n // 2)]
+        sabit_id = {p.madde_id for p in sabit}
+        kalan = sorted((p for p in havuz.values() if p.madde_id not in sabit_id),
+                       key=lambda x: (x.belge_turu in ("emsal", "ipucu"), -x.skor))
+        pasajlar = (sabit + kalan)[:n]
         cevap.kaynaklar = [Kaynak(f"K{i}", p) for i, p in enumerate(pasajlar, 1)]
 
     def _dogrudan_mi(self, soru: str, havuz: dict[int, Pasaj]) -> bool:

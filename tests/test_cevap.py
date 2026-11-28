@@ -150,3 +150,28 @@ def test_model_hukmu_kacirirsa_alintiya_donulur(kutuphane):
     assert c.durum == Durum.DOGRULANDI
     assert any("6 ay" in x.metin for x in c.kisa_cevap)
     assert any("alıntıya dayalı" in s for s in c.dusunce)
+
+
+def test_soruda_anilan_madde_cozumlenir():
+    from akil_hocasi.answer.hat import anilan_maddeler
+    assert anilan_maddeler("657 sayılı Devlet Memurları Kanununa tabi personelin mezkur Kanununun 103 üncü "
+                           "maddesinin ikinci fıkrası") == [("657", "103")]
+    assert anilan_maddeler("28/10/2004 tarihinde atanan, 15/09/2005–06/07/2007 arasında 2547 sayılı Kanunun 39 uncu "
+                           "maddesi uyarınca") == [("2547", "39")]
+    assert anilan_maddeler("657 sayılı Kanunun 68/B maddesi kapsamında") == [("657", "68/B")]
+    assert anilan_maddeler("6111 sayılı Kanunla 657 sayılı Kanunun 4 üncü maddesi") == [("657", "4")]
+    assert anilan_maddeler("657 sayılı Kanunun geçici 5 inci maddesi ve ek 34 üncü maddesi") == \
+        [("657", "Geçici 5"), ("657", "Ek 34")]
+    assert anilan_maddeler("2547 sayılı ve 657 sayılı Kanunlar; 36 ncı madde") == []          # hangi kanun? belirsiz
+    assert anilan_maddeler("yıllık izin 102 nci maddeye göre") == []
+
+
+def test_soruda_anilan_madde_kaynaklarin_basina_sabitlenir(kutuphane):
+    """Kullanıcının adıyla sorduğu madde aramada geride kalsa da modele ilk kaynak olarak sunulur."""
+    from akil_hocasi.answer.dogrulama import DogrulamaMotoru
+    from akil_hocasi.answer.hat import CevapHatti
+    hat = CevapHatti(kutuphane, DogrulamaMotoru(kutuphane, ()))
+    c = hat.cevapla("Yıllık izin süresi nedir? 9999 sayılı Kanunun 1 inci maddesi de dikkate alınsın.", kayit=False)
+    assert c.tarama["sunulan"][0] == "9999/1"
+    assert kutuphane.kanun_maddesi("9999", "3/B").madde_no == "3"              # bent harfi yoksa madde
+    assert kutuphane.kanun_maddesi("9999", "77") is None
