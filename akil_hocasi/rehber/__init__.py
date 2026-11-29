@@ -49,6 +49,11 @@ def gorev_basligi(baslik: str) -> str:
     return max(adaylar, key=len) if adaylar else ""
 
 
+def dolu_bolum(p) -> bool:
+    """Bölümde iş anlatılıyor mu (en az iki adım ya da 200 karakter)? Yalnız başlık/ekran resmi olan sayfa değil."""
+    return len(re.findall(r"(?m)^\s*(?:\d{1,2}\s*[-.)]|[•●▪\-–]\s)", p.metin)) >= 2 or len(p.metin) >= 200
+
+
 def kullanim_sorusu_mu(soru: str) -> tuple[Sistem | None, bool]:
     """Soru bir sistemin kullanımıyla mı ilgili? (sistem, kullanım kalıbı var mı)."""
     bulunan = sistem_bul(soru, en_az_puan=1.75)
@@ -71,7 +76,7 @@ class SistemRehberi:
         self.kutuphane = kutuphane
         self.depo = depo
         self._toplayici = None
-        self._basliklar: dict[tuple, list[tuple[str, int]]] = {}    # (kılavuz, sürüm) → (katlanmış başlık, bölüm)
+        self._basliklar: dict[tuple, list[tuple[str, int, bool]]] = {}  # (kılavuz, sürüm) → (başlık, bölüm, dolu)
 
     # ------------------------------------------------------------------ katalog ve kılavuzlar
     def sistemler(self) -> list[dict]:
@@ -111,9 +116,10 @@ class SistemRehberi:
 
     def baslik_eslesenleri(self, soru: str, sistem_kimlik: str, limit: int = 2) -> list:
         """Başlığı (görev adı) soruda birebir geçen kılavuz bölümleri, en uzun başlık önce: "EBYS'de “Olur Evrak
-        Yaz” nasıl yapılır?" → "Olur Evrak Yaz" bölümü. Aynı başlık birkaç sayfaya bölündüyse ilk bölüm gelir."""
+        Yaz” nasıl yapılır?" → "Olur Evrak Yaz" bölümü. Aynı başlık birkaç sayfaya bölündüyse (başlık sayfası +
+        adımların sayfası) adımları içeren bölüm önce gelir: yalnız başlık ve ekran resmi olan sayfa kaynak olamaz."""
         metin = " " + re.sub(r"[^0-9a-z]+", " ", katla(soru or "")) + " "
-        eslesen: list[tuple[int, int]] = []
+        eslesen: list[tuple[int, bool, int, int]] = []
         for k in self.kutuphane.belgeleri_listele(f"KLV:{sistem_kimlik}:", KILAVUZ_TURLERI):
             anahtar = (k["kimlik"], k.get("rv") or "", k.get("bolum") or 0)
             basliklar = self._basliklar.get(anahtar)
@@ -122,15 +128,13 @@ class SistemRehberi:
                 for p in self.kutuphane.belge_maddeleri(k["kimlik"]):
                     b = re.sub(r"[^0-9a-z]+", " ", katla(gorev_basligi(p.baslik))).strip()
                     if len(b) >= 8 and len(b.split()) >= 2:
-                        basliklar.append((b, p.madde_id))
+                        basliklar.append((b, p.madde_id, dolu_bolum(p)))
                 self._basliklar[anahtar] = basliklar
-            goruldu: set[str] = set()
-            for b, madde_id in basliklar:
-                if b not in goruldu and f" {b} " in metin:
-                    goruldu.add(b)
-                    eslesen.append((len(b), madde_id))
-        eslesen.sort(key=lambda x: -x[0])
-        return [p for p in (self.kutuphane.pasaj_getir(i, 1.0) for _, i in eslesen[:limit]) if p]
+            for sira, (b, madde_id, dolu) in enumerate(basliklar):
+                if f" {b} " in metin:
+                    eslesen.append((len(b), dolu, sira, madde_id))
+        eslesen.sort(key=lambda x: (-x[0], not x[1], x[2]))
+        return [p for p in (self.kutuphane.pasaj_getir(x[3], 1.0) for x in eslesen[:limit]) if p]
 
     def ara(self, soru: str, sistem_kimlik: str | None = None, limit: int = 8) -> list:
         s = sistem(sistem_kimlik) if sistem_kimlik else kullanim_sorusu_mu(soru)[0]
@@ -195,8 +199,7 @@ def kilavuz_sorulari(kutuphane, sinir: int = 400) -> list[dict]:
         for p in kutuphane.belge_maddeleri(k["kimlik"]):
             dayanak = [f"{p.belge_kimlik}/{p.madde_no}"]
             b = gorev_basligi(p.baslik)
-            adim_sayisi = len(re.findall(r"(?m)^\s*(?:\d{1,2}\s*[-.)]|[•●▪\-–]\s)", p.metin))
-            if b and (adim_sayisi >= 2 or len(p.metin) >= 200):
+            if b and dolu_bolum(p):
                 anahtar = (s.kimlik, katla(b))
                 if anahtar not in goruldu:
                     goruldu.add(anahtar)

@@ -448,3 +448,21 @@ def test_baslik_eslesen_kilavuz_bolumu_sabitlenir(kutuphane, tmp_path):
     hat = CevapHatti(kutuphane, DogrulamaMotoru(kutuphane, beyaz_liste.BIRINCIL), rehber=r)
     c = hat.cevapla("MYS'de “Ödeme Emri Belgesi Oluşturma” işlemini adım adım nasıl yaparım?", kayit=False)
     assert c.tarama["sabit"] and c.tarama["sunulan"][0] == f"{b[0].belge_kimlik}/{b[0].madde_no}"
+
+
+def test_ayni_baslik_iki_sayfadaysa_adimli_bolum_once(kutuphane, tmp_path):
+    """PDF kılavuzda başlık bir sayfada (yalnız ekran resmi), adımlar sonraki sayfada kalabilir: adımları içeren
+    bölüm önce gelir (sınav sorusu da onu dayanak alır)."""
+    from akil_hocasi.rehber import kilavuz_kaydi_yukle, kilavuz_sorulari
+    adimlar = "1- Evrak menüsü açılır.\n2- İzin Talep seçilir.\n3- Kaydet butonuna basılır."
+    kayit = {"kimlik": "KLV:EBYS:abc999", "sistem": "EBYS", "baslik": "EBYS Kullanım Kılavuzu",
+             "url": "https://ebys.gop.edu.tr/kilavuz.pdf", "tarih": "", "surum": "",
+             "bolumler": [{"no": "30", "baslik": "İzin Talep Evrakı Oluşturma", "metin": "Şekil 12"},
+                          {"no": "31", "baslik": "İzin Talep Evrakı Oluşturma", "metin": adimlar},
+                          {"no": "32", "baslik": "Evrak Arama", "metin": adimlar}]}
+    assert kilavuz_kaydi_yukle(kutuphane, kayit) == "yeni"
+    r = SistemRehberi(kutuphane)
+    b = r.baslik_eslesenleri("EBYS üzerinde “İzin Talep Evrakı Oluşturma” işlemini adım adım nasıl yaparım?", "EBYS")
+    assert [p.madde_no for p in b] == ["31", "30"]
+    soru = next(s for s in kilavuz_sorulari(kutuphane) if "İzin Talep" in s["soru"])
+    assert soru["dayanak"] == ["KLV:EBYS:abc999/31"]
