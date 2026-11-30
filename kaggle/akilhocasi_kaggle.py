@@ -970,10 +970,16 @@ def tarama_testi(arg) -> None:
                 bildir(f"Tarama hatası ({x['id']}): {e}")
                 h, su, c = 0, 0, None
             yari, grup = _yari(x["id"] or x["soru"][:80]), x["tur"] if x["tur"] in ("kilavuz", "sentetik") else "gercek"
+            basliklar = []                              # ıskada beklenen maddenin başlığı (başlık eşleşmesi teşhisi)
+            if not su and yari == "ayar":
+                for d in x["beklenen_dayanak"][:2]:
+                    belge, _, no = d.rpartition("/")
+                    m = k.madde_getir(belge, no) if belge and no else None
+                    basliklar.append(f"{d}: {(m.baslik if m else '?')[:50]}")
             kayitlar.append({"id": x["id"], "tur": grup, "yari": yari, "beklenen": x["beklenen_dayanak"],
                              "havuz_sira": h, "sunulan_sira": su, "soru": x["soru"][:400],
                              "sunulan": (c.tarama.get("sunulan", []) if c else [])[:8],
-                             "havuz": (c.tarama.get("havuz", []) if c else [])[:12]})
+                             "havuz": (c.tarama.get("havuz", []) if c else [])[:12], "basliklar": basliklar})
             for anahtar in (yari, f"{yari}:{grup}"):
                 t = toplam.setdefault(anahtar, {"n": 0, "sunulan": 0, "havuz": 0, "ilk": 0})
                 t["n"] += 1
@@ -1004,7 +1010,8 @@ def tarama_testi(arg) -> None:
     bildir(f"Ayar yarısında ıskalanan {len(iskalar)} soru (kontrol yarısının ıskaları bilerek yazılmaz):")
     for r in iskalar[:120]:
         bildir(f"  ISKA [{r['tur']}] {r['id']} beklenen={','.join(r['beklenen'])[:90]} h{r['havuz_sira']} | "
-               f"sunulan={','.join(r['sunulan'])[:160]} | soru: {r['soru'][:260]}".replace("\n", " "))
+               f"sunulan={','.join(r['sunulan'])[:160]} | başlık: {'; '.join(r['basliklar'])[:120]} | "
+               f"soru: {r['soru'][:260]}".replace("\n", " "))
 
 
 def sina(veri_k: Path, bin_k: Path, temel: Path, yeni: Path, sinir: int, bitis: float):

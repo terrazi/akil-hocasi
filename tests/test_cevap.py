@@ -196,3 +196,24 @@ def test_basligi_gecen_madde_havuzun_basina_girer(kutuphane):
     c = hat.cevapla("Personelin yıllık izin süresi kaç gün olmalı, hizmet yılına göre değişir mi?",
                     kayit=False, yalniz_tarama=True)
     assert c.tarama["sunulan"][0] == "9999/3"
+
+
+def test_cesitle_kalip_belgeleri_geri_ceker():
+    """Birim adı geçen soruda aynı kalıptan görev tanımları seçimi doldurmaz; yinelenen bölüm atlanır; mevzuat
+    maddeleri ve sabitlenenler sınırlanmaz; yer kalırsa atlananlar sırayla döner."""
+    from types import SimpleNamespace as N
+
+    from akil_hocasi.answer.hat import cesitle
+    def p(kimlik, metin, i):
+        return N(belge_kimlik=kimlik, metin=metin, madde_id=i)
+    isler = ["ihale dosyası hazırlar", "piyasa araştırması yapar", "muayene kabul tutanağı düzenler",
+             "doğrudan temin evrakını arşivler", "tahakkuk belgesini imzalar"]
+    gorev = [p(f"TOGÜ.GÖR.{i:03d}", f"Satın alma görev tanımı: {isler[i]} {isler[i].upper()} {i}", i)
+             for i in range(5)]
+    madde = [p("657", "Memurlara yıllık izin verilir hizmet süresi", 10), p("657", "Hastalık izni rapor süresi", 11)]
+    kopya = p("KLV:OSYM:x", "Başvuru ekranında aday bilgileri girilir ve kaydedilir", 20)
+    sec = cesitle(gorev[:3] + [kopya, kopya] + gorev[3:] + madde, 6, aile_siniri=2)
+    kimlikler = [x.madde_id for x in sec]
+    assert kimlikler == [0, 1, 20, 10, 11, 2]                  # 3. görev tanımı ve kopya bölüm geri çekildi
+    assert [x.madde_id for x in cesitle(gorev, 4, sabit=3)] == [0, 1, 2, 3]   # sabitler sınırsız; yer kalınca döner
+    assert [x.madde_id for x in cesitle(madde * 1, 2)] == [10, 11]

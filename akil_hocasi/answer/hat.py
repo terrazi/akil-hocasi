@@ -134,6 +134,43 @@ KILAVUZ_EKI = (
     "yoksa acik_nokta'ya kılavuzda bulunamadığını yaz.")
 
 
+_AILE = re.compile(r"(TOGÜ\.[^.]+)\.")
+_SOZCUK4 = re.compile(r"[0-9a-z]{4,}")
+
+
+def _aile(p: Pasaj) -> str | None:
+    """Kurum belgesinin ailesi (TOGÜ.GÖR = görev tanımları, TOGÜ.FRM = formlar). Mevzuat maddeleri ve kılavuz
+    bölümleri aile sınırına girmez (bir kanunun ya da kılavuzun birkaç maddesi birlikte gerekebilir)."""
+    m = _AILE.match(p.belge_kimlik)
+    return m.group(1) if m else None
+
+
+def cesitle(adaylar: list[Pasaj], n: int, sabit: int = 0, aile_siniri: int = 2, benzerlik: float = 0.6) -> list[Pasaj]:
+    """Sıralı adaylardan n tanesi: ilk 'sabit' tanesi koşulsuz; sonra aynı kurum belgesi ailesinden en fazla
+    aile_siniri tane ve metni seçilmiş birinin neredeyse aynısı olan (kalıp belge, yinelenen bölüm) atlanır.
+    Yer kalırsa atlananlar sırasıyla eklenir; sıralama bozulmaz, yalnız tekrar eden kalıp geri çekilir."""
+    secilen: list[Pasaj] = []
+    atlanan: list[Pasaj] = []
+    sayac: dict[str, int] = {}
+    kumeler: list[set[str]] = []
+    for i, p in enumerate(adaylar):
+        if len(secilen) >= n:
+            break
+        a = _aile(p)
+        kume = set(_SOZCUK4.findall(katla(p.metin[:3000])))
+        if i >= sabit:
+            ayni_aile = a is not None and sayac.get(a, 0) >= aile_siniri
+            kopya = any(len(kume & x) >= benzerlik * max(1, len(kume | x)) for x in kumeler if kume and x)
+            if ayni_aile or kopya:
+                atlanan.append(p)
+                continue
+        secilen.append(p)
+        kumeler.append(kume)
+        if a is not None:
+            sayac[a] = sayac.get(a, 0) + 1
+    return secilen + atlanan[:max(0, n - len(secilen))]
+
+
 _ANILAN = re.compile(
     r"(?:(?P<kanun>\d{3,4})\s+sayılı\s+(?:(?!\d{3,4}\s+sayılı)[^.;:\n]){0,90}?)?(?<![\d/.])(?P<tur>(?:ek|geçici|gecici)\s+)?"
     r"(?P<madde>\d{1,3})(?:\s*/\s*(?P<harf>[A-ZÇĞİÖŞÜa-zçğıöşü])(?![\wçğıöşü]))?"
@@ -481,7 +518,10 @@ class CevapHatti:
         return len({p.madde_id for p in basliktan + bolumler})
 
     def _tara(self, sorgu: str, ek: list[str], havuz: dict[int, Pasaj], n_aday: int) -> None:
-        kelime = self.kutuphane.ara(sorgu, limit=max(4, n_aday // 2 + 2), ek_terimler=ek)
+        sinir = max(4, n_aday // 2 + 2)
+        # İki kat aday alınıp çeşitlendirilir: birim adı geçen her soruda aynı kalıptan görev tanımları
+        # ("satın alma personeli") kelime adaylarının hepsini kaplamasın
+        kelime = cesitle(self.kutuphane.ara(sorgu, limit=sinir * 2, ek_terimler=ek), sinir)
         for p in kelime:
             havuz.setdefault(p.madde_id, p)
         if self.anlam is None:
@@ -517,7 +557,7 @@ class CevapHatti:
         sabit_id = {p.madde_id for p in sabit}
         kalan = sorted((p for p in havuz.values() if p.madde_id not in sabit_id),
                        key=lambda x: (x.belge_turu in ("emsal", "ipucu"), -x.skor))
-        pasajlar = (sabit + kalan)[:n]
+        pasajlar = cesitle(sabit + kalan, n, sabit=len(sabit))
         cevap.kaynaklar = [Kaynak(f"K{i}", p) for i, p in enumerate(pasajlar, 1)]
 
     def _dogrudan_mi(self, soru: str, havuz: dict[int, Pasaj]) -> bool:
