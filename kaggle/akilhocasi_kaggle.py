@@ -346,7 +346,11 @@ def anlam_kur(k, bin_klasoru: Path):
         toplam += n
         if n == 0:
             break
-    bildir(f"Anlam dizini: {toplam} madde vektörlendi")
+    try:
+        yapilan, hepsi = a.ilerleme()
+        bildir(f"Anlam dizini: {toplam} madde vektörlendi; hazır={a.hazir}; dizinde {yapilan}/{hepsi} madde")
+    except Exception as e:  # noqa: BLE001
+        bildir(f"Anlam dizini: {toplam} madde vektörlendi; hazır={a.hazir} ({e})")
     return a, s
 
 
@@ -970,12 +974,18 @@ def tarama_testi(arg) -> None:
                 bildir(f"Tarama hatası ({x['id']}): {e}")
                 h, su, c = 0, 0, None
             yari, grup = _yari(x["id"] or x["soru"][:80]), x["tur"] if x["tur"] in ("kilavuz", "sentetik") else "gercek"
-            basliklar = []                              # ıskada beklenen maddenin başlığı (başlık eşleşmesi teşhisi)
+            basliklar = []                              # ıskada beklenen maddenin başlığı ve anlam sırası (teşhis)
             if not su and yari == "ayar":
+                anlam_sira = {}
+                try:
+                    anlam_sira = {mid: i for i, (mid, _) in enumerate(anlam.ara(x["soru"], 100), 1)} if anlam else {}
+                except Exception:  # noqa: BLE001
+                    pass
                 for d in x["beklenen_dayanak"][:2]:
                     belge, _, no = d.rpartition("/")
                     m = k.madde_getir(belge, no) if belge and no else None
-                    basliklar.append(f"{d}: {(m.baslik if m else '?')[:50]}")
+                    basliklar.append(f"{d}: {(m.baslik if m else '?')[:40]} (anlam "
+                                     f"{anlam_sira.get(m.madde_id, '>100') if m else '?'})")
             kayitlar.append({"id": x["id"], "tur": grup, "yari": yari, "beklenen": x["beklenen_dayanak"],
                              "havuz_sira": h, "sunulan_sira": su, "soru": x["soru"][:400],
                              "sunulan": (c.tarama.get("sunulan", []) if c else [])[:8],
@@ -1010,7 +1020,7 @@ def tarama_testi(arg) -> None:
     bildir(f"Ayar yarısında ıskalanan {len(iskalar)} soru (kontrol yarısının ıskaları bilerek yazılmaz):")
     for r in iskalar[:120]:
         bildir(f"  ISKA [{r['tur']}] {r['id']} beklenen={','.join(r['beklenen'])[:90]} h{r['havuz_sira']} | "
-               f"sunulan={','.join(r['sunulan'])[:160]} | başlık: {'; '.join(r['basliklar'])[:120]} | "
+               f"sunulan={','.join(r['sunulan'])[:160]} | başlık: {'; '.join(r['basliklar'])[:160]} | "
                f"soru: {r['soru'][:260]}".replace("\n", " "))
 
 
