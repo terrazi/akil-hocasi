@@ -960,7 +960,7 @@ def tarama_testi(arg) -> None:
                 t["ilk"] += su == 1
     finally:
         if sa is not None:
-            sa.kapat()
+            sa.durdur()
         k.kapat()
     model_k = CALISMA / MODEL_ADI
     model_k.mkdir(parents=True, exist_ok=True)
@@ -973,6 +973,11 @@ def tarama_testi(arg) -> None:
         t = toplam[anahtar]
         bildir(f"  {anahtar}: {t['n']} soru — sunulan %{round(100 * t['sunulan'] / t['n'])}, "
                f"havuz %{round(100 * t['havuz'] / t['n'])}, ilk %{round(100 * t['ilk'] / t['n'])}")
+    (model_k / "EGITIM_RAPORU.md").write_text(
+        "# Hızlı tarama testi\n\n" + "\n".join(
+            f"- {a}: {t['n']} soru — sunulan %{round(100 * t['sunulan'] / t['n'])}, havuz "
+            f"%{round(100 * t['havuz'] / t['n'])}, ilk %{round(100 * t['ilk'] / t['n'])}" for a, t in sorted(toplam.items())),
+        "utf-8")
     iskalar = [r for r in kayitlar if r["yari"] == "ayar" and not r["sunulan_sira"]]
     bildir(f"Ayar yarısında ıskalanan {len(iskalar)} soru (kontrol yarısının ıskaları bilerek yazılmaz):")
     for r in iskalar[:120]:
