@@ -532,11 +532,17 @@ class CevapHatti:
             if not k:
                 return
             taban = max((p.skor for p in kelime), default=5.0)
-            for madde_id, benzerlik in self.anlam.ara(sorgu, k):
+            # Sıra temelli birleştirme: anlam aramasının ilk sonucu kelime aramasının ilk sonucuyla aynı ağırlıkta
+            # girer (benzerlik × taban ile anlamın birinci sonucu bile 6.–10. sıraya düşüyordu; tarama testinde
+            # ıskalanan doğru kaynakların çoğu anlam aramasında ilk 5'teydi). İkisinin de bulduğu öne geçer.
+            for sira, (madde_id, benzerlik) in enumerate(self.anlam.ara(sorgu, k)):
+                agirlik = taban * max(0.5, 1.0 - 0.08 * sira)
                 if madde_id in havuz:
-                    havuz[madde_id].anlam = max(havuz[madde_id].anlam, benzerlik)
+                    p = havuz[madde_id]
+                    p.anlam = max(p.anlam, benzerlik)
+                    p.skor = max(p.skor, agirlik) + 0.15 * taban
                     continue
-                p = self.kutuphane.pasaj_getir(madde_id, taban * benzerlik)
+                p = self.kutuphane.pasaj_getir(madde_id, agirlik)
                 if p and p.yururlukte:
                     p.anlam = benzerlik
                     havuz[madde_id] = p

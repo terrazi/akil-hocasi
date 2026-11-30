@@ -217,3 +217,20 @@ def test_cesitle_kalip_belgeleri_geri_ceker():
     assert kimlikler == [0, 1, 20, 10, 11, 2]                  # 3. görev tanımı ve kopya bölüm geri çekildi
     assert [x.madde_id for x in cesitle(gorev, 4, sabit=3)] == [0, 1, 2, 3]   # sabitler sınırsız; yer kalınca döner
     assert [x.madde_id for x in cesitle(madde * 1, 2)] == [10, 11]
+
+
+def test_anlam_aramasinin_ilk_sonucu_kelime_aramasiyla_esit_agirlikta(kutuphane):
+    """Anlam aramasının birinci sonucu, kelime aramasında geride kalsa da öne geçer (sıra temelli birleştirme)."""
+    from akil_hocasi.answer.dogrulama import DogrulamaMotoru
+    from akil_hocasi.answer.hat import CevapHatti
+    hedef = kutuphane.madde_getir("9999", "1")
+
+    class Anlam:
+        hazir = True
+
+        def ara(self, sorgu, k):
+            return [(hedef.madde_id, 0.42)]
+
+    hat = CevapHatti(kutuphane, DogrulamaMotoru(kutuphane, ()), anlam=Anlam())
+    c = hat.cevapla("Aylıksız izin ve yıllık izin süreleri nelerdir?", kayit=False, yalniz_tarama=True)
+    assert c.tarama["sunulan"][0] == "9999/1", c.tarama["sunulan"]
