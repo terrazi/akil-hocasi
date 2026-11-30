@@ -458,9 +458,20 @@ def gunluk_kopyala(hedef: Path, satir: int = 400) -> None:
 def onceki_veriler(deneme: bool = False) -> list[Path]:
     """Girdilerdeki önceki veri turlarının klasörleri (eskiden yeniye). Deneme turunun (tur 0) verisi asıl
     turlarla birleştirilmez; yalnız eğitim hattının denemesinde (başka veri yokken) kullanılır."""
-    return sorted({p.parent for p in girdide_bul(f"{VERI_ADI}/manifest.json")
-                   if deneme or "akilhocasi-veri-0" not in str(p)},
-                  key=lambda d: (d / "manifest.json").stat().st_mtime)
+    def olusturma(d: Path) -> str:
+        # Girdi bağlama noktalarında dosya zamanı güvenilmez (sıra oturumdan oturuma değişti ve eski turun
+        # kütüphanesi seçildi: kılavuzlar yoktu); turun kendi yazdığı oluşturma zamanı esas alınır
+        try:
+            return str(json.loads((d / "manifest.json").read_text("utf-8")).get("olusturma", ""))
+        except (OSError, ValueError):
+            return ""
+    klasorler = sorted({p.parent for p in girdide_bul(f"{VERI_ADI}/manifest.json")
+                        if deneme or "akilhocasi-veri-0" not in str(p)},
+                       key=lambda d: (olusturma(d), (d / "manifest.json").stat().st_mtime))
+    if klasorler:
+        bildir("Veri turları (eskiden yeniye; kütüphane sonuncudan): "
+               + ", ".join(f"{d.parent.name} ({olusturma(d)[:16]})" for d in klasorler))
+    return klasorler
 
 
 def birlestir(kaynaklar: list[Path], hedef: Path) -> None:

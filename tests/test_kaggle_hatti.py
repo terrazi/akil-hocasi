@@ -272,3 +272,18 @@ def test_yalniz_tarama_cevap_yazmadan_kaynaklari_dondurur(kutuphane):
     hat = CevapHatti(kutuphane, DogrulamaMotoru(kutuphane, ()))
     c = hat.cevapla("Memurun yıllık izni kaç gündür?", "derin", kayit=False, yalniz_tarama=True)
     assert c.tarama["sunulan"] and c.kaynaklar and not c.kisa_cevap
+
+
+def test_veri_turlari_olusturma_zamanina_gore_siralanir(hat_modulu, tmp_path, monkeypatch):
+    """Girdi bağlama noktasında dosya zamanları güvenilmez: tur sırası manifestteki oluşturma zamanından."""
+    import os
+    yollar = []
+    for ad, zaman, mtime in (("akilhocasi-veri-2", "2026-11-21T10:00:00", 1000), ("akilhocasi-veri-1",
+                                                                                  "2026-11-08T10:00:00", 2000)):
+        d = tmp_path / ad / "akilhocasi_veri"
+        d.mkdir(parents=True)
+        (d / "manifest.json").write_text(json.dumps({"olusturma": zaman}), "utf-8")
+        os.utime(d / "manifest.json", (mtime, mtime))
+        yollar.append(d / "manifest.json")
+    monkeypatch.setattr(hat_modulu, "girdide_bul", lambda desen: yollar)
+    assert [d.parent.name for d in hat_modulu.onceki_veriler()] == ["akilhocasi-veri-1", "akilhocasi-veri-2"]
