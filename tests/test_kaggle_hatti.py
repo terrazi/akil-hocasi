@@ -248,3 +248,27 @@ def test_hat_tarama_izini_kaydeder(kutuphane):
     assert {"havuz", "sunulan", "sabit"} <= set(c.tarama)
     assert all("/" in a for a in c.tarama["havuz"] + c.tarama["sunulan"])
     assert c.tarama["sunulan"] and set(c.tarama["sunulan"]) <= set(c.tarama["havuz"]) | set(c.tarama["sunulan"])
+
+
+def test_sinav_sorulari_sirasi_ve_yarilar(hat_modulu, tmp_path):
+    satir = lambda **x: json.dumps(x, ensure_ascii=False) + "\n"  # noqa: E731
+    (tmp_path / "gercek_sinav.jsonl").write_text(
+        satir(id="g-1", soru="G1", beklenen_dayanak=["657/36"], tur="gercek")
+        + satir(id="g-2", soru="G2", beklenen_dayanak=["657/37"], tur="gercek")
+        + satir(id="g-3", soru="G3", beklenen_dayanak=["657/38"], tur="gercek")
+        + satir(id="klv-1", soru="K1", beklenen_dayanak=["KLV:EBYS:x/3"]), "utf-8")
+    (tmp_path / "sinav.jsonl").write_text(satir(id="s1", soru="S1", beklenen_dayanak=["657"]), "utf-8")
+    s = hat_modulu.sinav_sorulari(tmp_path, 100)
+    assert [x["id"] for x in s] == ["g-1", "g-2", "klv-1", "s1", "g-3"]
+    assert [x["tur"] for x in s] == ["gercek", "gercek", "kilavuz", "sentetik", "gercek"]
+    assert len(hat_modulu.sinav_sorulari(tmp_path, 3)) == 3
+    yarilar = {hat_modulu._yari(f"g-{i}") for i in range(40)}
+    assert yarilar == {"ayar", "kontrol"} and hat_modulu._yari("g-7") == hat_modulu._yari("g-7")
+
+
+def test_yalniz_tarama_cevap_yazmadan_kaynaklari_dondurur(kutuphane):
+    from akil_hocasi.answer.dogrulama import DogrulamaMotoru
+    from akil_hocasi.answer.hat import CevapHatti
+    hat = CevapHatti(kutuphane, DogrulamaMotoru(kutuphane, ()))
+    c = hat.cevapla("Memurun yıllık izni kaç gündür?", "derin", kayit=False, yalniz_tarama=True)
+    assert c.tarama["sunulan"] and c.kaynaklar and not c.kisa_cevap

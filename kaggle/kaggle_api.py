@@ -364,7 +364,8 @@ def baslat(arg) -> None:
             ayar["KOMUT"] = "sinav"
             ayar["EK"] = " ".join((["--islemci"] if arg.islemci else [])
                                   + ([f"--model-adi {arg.model_adi}"] if arg.model_adi else [])
-                                  + (["--teshis"] if arg.teshis else []))
+                                  + (["--teshis"] if arg.teshis else [])
+                                  + (["--yalniz-tarama"] if arg.yalniz_tarama else []))
             # Model: paylaşılmış model veri seti (Kaggle, hata veren defterin çıktısı yerine son BAŞARILI sürümünü
             # bağlıyor; veri seti doğru dosyayı garanti eder), yoksa eğitim defterinin çıktısı.
             if not model_veri_seti_hazir():
@@ -516,6 +517,8 @@ def main() -> None:
     p.add_argument("--sinav-payi", type=float, default=1.75, help="dönüştürme ve sınava ayrılan saat")
     p.add_argument("--islemci", action="store_true", help="sınav GPU'suz (Kaggle CPU oturumu GPU kotası harcamaz)")
     p.add_argument("--model-adi", default="", help="sınanacak model (ör. akilhocasi-4b-20261114)")
+    p.add_argument("--yalniz-tarama", action="store_true",
+                   help="hızlı tarama testi (işlemci, dil modeli yok): doğru kaynak bulunup modele sunuluyor mu")
     p.add_argument("--teshis", action="store_true",
                    help="teşhis sınavı: soru başına ayrıntı; yayımlı sürüm yeniden yayımlanmaz, kapı kararı değişmez")
     p.add_argument("--veri-seti", nargs="*", default=[], help="kullanıcı eğitim paketi veri seti (kullanici/ad)")

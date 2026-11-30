@@ -258,8 +258,9 @@ class CevapHatti:
 
     # ------------------------------------------------------------------ ana giriş
     def cevapla(self, soru: str, mod: str = "derin", ilerleme: IlerlemeFn | None = None,
-                kayit: bool = True, baglam: SohbetBaglami | None = None) -> Cevap:
-        """kayit=False: öz değerlendirme gibi iç kullanımlarda olay ve takip kaydı yapılmaz."""
+                kayit: bool = True, baglam: SohbetBaglami | None = None, yalniz_tarama: bool = False) -> Cevap:
+        """kayit=False: öz değerlendirme gibi iç kullanımlarda olay ve takip kaydı yapılmaz.
+        yalniz_tarama=True: kaynaklar seçilince durur (cevap yazılmaz; hızlı tarama testi için)."""
         bas = time.time()
         istek = metni_maskele(soru)                                  # KABUL: kişisel veri maskelenir
         cevap = Cevap(soru=istek, mod=mod, model_kullanildi=self.model.hazir)
@@ -339,6 +340,8 @@ class CevapHatti:
         cevap.tarama.update({"havuz": [f"{p.belge_kimlik}/{p.madde_no}" for p in
                                        sorted(havuz.values(), key=lambda x: -x.skor)[:60]],
                              "sunulan": [f"{k.pasaj.belge_kimlik}/{k.pasaj.madde_no}" for k in cevap.kaynaklar]})
+        if yalniz_tarama:
+            return cevap
         dk.ekle("arastir", f"{len(cevap.kaynaklar)} kaynak seçildi",
                 ", ".join(k.etiket for k in cevap.kaynaklar[:4]))
         dogrudan = self._dogrudan_mi(istek, havuz)

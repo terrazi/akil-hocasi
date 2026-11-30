@@ -650,6 +650,8 @@ def sinav(arg) -> None:
     """Yalnız sınav: eğitim defterinin çıktısındaki modeli (GGUF) veri turunun görülmemiş sorularında sınar,
     yan bilgi dosyasını ve raporu yazar. Eğitim bitip sınav yarıda kaldığında kullanılır (eğitim yinelenmez)."""
     from akil_hocasi.yz.damitma import dengele, ornekleri_oku
+    if arg.yalniz_tarama:
+        return tarama_testi(arg)
     bas = time.monotonic()
     bitis = bas + arg.sure_saat * 3600 - 10 * 60
     veri_k = GECICI / "veri"
@@ -863,13 +865,9 @@ def gpu_sayisi() -> int:
         return 1
 
 
-def sina(veri_k: Path, bin_k: Path, temel: Path, yeni: Path, sinir: int, bitis: float):
-    """Temel ve eğitilmiş modeli aynı sorularda, aynı anda (her biri kendi kartında) programın karnesiyle sınar.
-    Süre biterse karşılaştırma iki modelin de cevapladığı ortak sorularla yapılır (adil kıyas)."""
-    from akil_hocasi.cekirdek.karne import kapi, karne_hesapla
+def sinav_sorulari(veri_k: Path, sinir: int) -> list[dict]:
+    """Görülmemiş sınav soruları: gerçek (kurum görüşleri), kılavuz, sentetik; g,g,k,s dönüşümlü sıra."""
     from akil_hocasi.library.db import Kutuphane
-    from akil_hocasi.ogrenme.degerlendirme import altin_sonucu
-    from akil_hocasi.yz.sunucu import SunucuModeli
     if not (veri_k / "gercek_sinav.jsonl").is_file() and (veri_k / "gorusler.jsonl").is_file():
         # veri turunda görüşler kütüphaneye bağlanamadıysa (ör. eski sürüm hatası) sınavda yeniden bağlanır;
         # öğretmen olmadığından kurumun kendi sorusu kullanılır, varyasyon üretilmez
@@ -909,7 +907,87 @@ def sina(veri_k: Path, bin_k: Path, temel: Path, yeni: Path, sinir: int, bitis: 
         for g in ("g", "g", "k", "s"):
             if gruplar[g] and len(sirali) < sinir:
                 sirali.append(gruplar[g].pop(0))
-    sorular = sirali
+    return sirali
+
+
+def _yari(kimlik: str) -> str:
+    """Soru kimliğinin özetiyle sabit ikiye bölme: 'ayar' (ıskalarına bakılır) ya da 'kontrol' (bakılmaz)."""
+    import hashlib
+    return "ayar" if hashlib.sha256(kimlik.encode("utf-8")).digest()[0] % 2 == 0 else "kontrol"
+
+
+def tarama_testi(arg) -> None:
+    """Hızlı tarama testi (işlemci, dil modeli yok, ~30 dk): bütün sınav sorularında beklenen dayanak aday havuzunda
+    ve modele sunulan kaynaklarda mı? Sorular kimliklerinin özetiyle ikiye ayrılır: yalnız 'ayar' yarısının
+    ıskaları günlüğe yazılır (düzeltme buna göre yapılır), 'kontrol' yarısı yalnız sayı olarak raporlanır; böylece
+    düzeltmenin sınav sorularına göre ayar değil genel iyileşme olduğu görülür. Not: soru çözümlemesi dil modeli
+    olmadan (kural tabanlı) yapılır; gerçek sınavdaki alt sorular ve terimler eksik kalır."""
+    from akil_hocasi.library.db import Kutuphane
+    bas = time.monotonic()
+    veri_k = GECICI / "veri"
+    shutil.rmtree(veri_k, ignore_errors=True)
+    birlestir(_veri_klasorleri(), veri_k)
+    ISLEMCI["aktif"] = True
+    sorular = [s for s in sinav_sorulari(veri_k, 100000) if s["beklenen_dayanak"]]
+    bin_k = llama_hazirla(gpu=False)
+    k = Kutuphane(veri_k / "kutuphane.db")
+    anlam, sa = None, None
+    try:
+        anlam, sa = anlam_kur(k, bin_k)
+    except Exception as e:  # noqa: BLE001
+        bildir(f"Anlam araması olmadan ölçülüyor ({e})")
+    hat = servisler(k, anlam).hat
+    kayitlar, toplam = [], {}
+    try:
+        for x in sorular:
+            try:
+                c = hat.cevapla(x["soru"], "derin", kayit=False, yalniz_tarama=True)
+                h = _sira(c.tarama.get("havuz", []), x["beklenen_dayanak"])
+                su = _sira(c.tarama.get("sunulan", []), x["beklenen_dayanak"])
+            except Exception as e:  # noqa: BLE001 - bir soru testi durdurmaz
+                bildir(f"Tarama hatası ({x['id']}): {e}")
+                h, su, c = 0, 0, None
+            yari, grup = _yari(x["id"] or x["soru"][:80]), x["tur"] if x["tur"] in ("kilavuz", "sentetik") else "gercek"
+            kayitlar.append({"id": x["id"], "tur": grup, "yari": yari, "beklenen": x["beklenen_dayanak"],
+                             "havuz_sira": h, "sunulan_sira": su, "soru": x["soru"][:400],
+                             "sunulan": (c.tarama.get("sunulan", []) if c else [])[:8],
+                             "havuz": (c.tarama.get("havuz", []) if c else [])[:12]})
+            for anahtar in (yari, f"{yari}:{grup}"):
+                t = toplam.setdefault(anahtar, {"n": 0, "sunulan": 0, "havuz": 0, "ilk": 0})
+                t["n"] += 1
+                t["sunulan"] += bool(su)
+                t["havuz"] += bool(h)
+                t["ilk"] += su == 1
+    finally:
+        if sa is not None:
+            sa.kapat()
+        k.kapat()
+    model_k = CALISMA / MODEL_ADI
+    model_k.mkdir(parents=True, exist_ok=True)
+    (model_k / "tarama_testi.jsonl").write_text(
+        "".join(json.dumps(r, ensure_ascii=False) + "\n" for r in kayitlar), "utf-8")
+    (model_k / "tarama_testi.json").write_text(json.dumps(toplam, ensure_ascii=False, indent=1), "utf-8")
+    bildir(f"TARAMA TESTİ: {len(kayitlar)} soru, {(time.monotonic() - bas) / 60:.0f} dk "
+           "(sunulan = doğru kaynak modele sunulan ilk n'de; havuz = aday havuzunda; ilk = birinci kaynak)")
+    for anahtar in sorted(toplam):
+        t = toplam[anahtar]
+        bildir(f"  {anahtar}: {t['n']} soru — sunulan %{round(100 * t['sunulan'] / t['n'])}, "
+               f"havuz %{round(100 * t['havuz'] / t['n'])}, ilk %{round(100 * t['ilk'] / t['n'])}")
+    iskalar = [r for r in kayitlar if r["yari"] == "ayar" and not r["sunulan_sira"]]
+    bildir(f"Ayar yarısında ıskalanan {len(iskalar)} soru (kontrol yarısının ıskaları bilerek yazılmaz):")
+    for r in iskalar[:120]:
+        bildir(f"  ISKA [{r['tur']}] {r['id']} beklenen={','.join(r['beklenen'])[:90]} h{r['havuz_sira']} | "
+               f"sunulan={','.join(r['sunulan'])[:160]} | soru: {r['soru'][:260]}".replace("\n", " "))
+
+
+def sina(veri_k: Path, bin_k: Path, temel: Path, yeni: Path, sinir: int, bitis: float):
+    """Temel ve eğitilmiş modeli aynı sorularda, aynı anda (her biri kendi kartında) programın karnesiyle sınar.
+    Süre biterse karşılaştırma iki modelin de cevapladığı ortak sorularla yapılır (adil kıyas)."""
+    from akil_hocasi.cekirdek.karne import kapi, karne_hesapla
+    from akil_hocasi.library.db import Kutuphane
+    from akil_hocasi.ogrenme.degerlendirme import altin_sonucu
+    from akil_hocasi.yz.sunucu import SunucuModeli
+    sorular = sinav_sorulari(veri_k, sinir)
     gercek_n = sum(1 for s in sorular if s["tur"] != "sentetik")
     bildir(f"Sınav: {len(sorular)} görülmemiş soru ({gercek_n} gerçek/zorlaştırılmış), iki model aynı anda")
     k = Kutuphane(veri_k / "kutuphane.db")
@@ -1093,6 +1171,8 @@ def main() -> None:
     s.add_argument("--model-adi", default="", help="girdilerdeki hangi model (ör. akilhocasi-4b-20261114)")
     s.add_argument("--teshis", action="store_true",
                    help="teşhis sınavı: soru başına ayrıntı toplanır; yayımlı sürüm ve kapı kararı değişmez")
+    s.add_argument("--yalniz-tarama", action="store_true",
+                   help="hızlı tarama testi: dil modeli yok; doğru kaynak bulunup modele sunuluyor mu (~30 dk)")
     for yok in ("--epoch", "--en-cok-belirtec", "--sinav-payi-saat"):          # ortak defter satırı için
         s.add_argument(yok, default=None)
     o = alt.add_parser("ogren", help="(iç) eğitim süreci; egit tarafından torchrun ile başlatılır")

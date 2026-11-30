@@ -28,6 +28,8 @@ def sha256(yol: Path) -> str:
 def hazirla(cikti: Path, hedef: Path) -> tuple[dict, list[Path], Path | None]:
     ggufler = [p for p in cikti.rglob("akilhocasi-*.gguf") if "mmproj" not in p.name.lower()]
     if not ggufler:
+        if next(iter(cikti.rglob("tarama_testi.json")), None) is not None:
+            raise SystemExit(0)                     # hızlı tarama testi: model üretmez, yayımlanacak bir şey yok
         raise SystemExit("Çıktıda eğitilmiş GGUF yok")
     gguf = max(ggufler, key=lambda p: p.stat().st_mtime)
     yan = gguf.with_suffix(".json")
