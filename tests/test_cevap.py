@@ -175,3 +175,24 @@ def test_soruda_anilan_madde_kaynaklarin_basina_sabitlenir(kutuphane):
     assert c.tarama["sunulan"][0] == "9999/1"
     assert kutuphane.kanun_maddesi("9999", "3/B").madde_no == "3"              # bent harfi yoksa madde
     assert kutuphane.kanun_maddesi("9999", "77") is None
+
+
+def test_madde_basligi_soruda_ek_farkiyla_gecerse_bulunur(kutuphane):
+    """Madde başlığı hükmün mevzuattaki adıdır: "yıllık izin süresinin" → "Yıllık izin"; "aylıksız izni" →
+    "Aylıksız izin"; olumsuzluk eki anlamı değiştirdiği için "aylık" başlığı "aylıksız" ile eşleşmez."""
+    bul = lambda m: [f"{p.belge_kimlik}/{p.madde_no}" for p in kutuphane.basligi_gecen_maddeler(m)]  # noqa: E731
+    assert bul("Memurun yıllık izinlerinin süresi nasıl hesaplanır?") == ["9999/3"]
+    assert bul("Aylıksız izne ayrılan personel") == ["9999/2"]
+    assert bul("Kanunun amacı nedir?") == []                          # tek sözcüklü/genel başlık değil
+    assert bul("İzin yıllık mı?") == []                               # sözcükler yan yana ve sırasıyla geçmeli
+    from akil_hocasi.library.db import Kutuphane
+    assert not Kutuphane._sozcuk_uyar("aylik", "ayliksiz") and Kutuphane._sozcuk_uyar("sureleri", "suresinin")
+
+
+def test_basligi_gecen_madde_havuzun_basina_girer(kutuphane):
+    from akil_hocasi.answer.dogrulama import DogrulamaMotoru
+    from akil_hocasi.answer.hat import CevapHatti
+    hat = CevapHatti(kutuphane, DogrulamaMotoru(kutuphane, ()))
+    c = hat.cevapla("Personelin yıllık izin süresi kaç gün olmalı, hizmet yılına göre değişir mi?",
+                    kayit=False, yalniz_tarama=True)
+    assert c.tarama["sunulan"][0] == "9999/3"

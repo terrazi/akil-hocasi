@@ -114,27 +114,34 @@ class SistemRehberi:
                               "kaynak": k["baslik"]})
         return sonuc[:n]
 
-    def baslik_eslesenleri(self, soru: str, sistem_kimlik: str, limit: int = 2) -> list:
+    def baslik_eslesenleri(self, soru: str, sistem_kimlik: str | None = None, limit: int = 2) -> list:
         """Başlığı (görev adı) soruda birebir geçen kılavuz bölümleri, en uzun başlık önce: "EBYS'de “Olur Evrak
-        Yaz” nasıl yapılır?" → "Olur Evrak Yaz" bölümü. Aynı başlık birkaç sayfaya bölündüyse (başlık sayfası +
-        adımların sayfası) adımları içeren bölüm önce gelir: yalnız başlık ve ekran resmi olan sayfa kaynak olamaz."""
+        Yaz” nasıl yapılır?" → "Olur Evrak Yaz" bölümü. Tırnak içinde yazılan menü adı tek sözcük olsa da
+        ("“Tanımlar” işlemi") eşleşir. Önce sorudaki sistemin kılavuzlarına bakılır; orada yoksa bütün kılavuzlara
+        (ör. "KBS Taşınır (TKYS)" diye sorulan bölüm TKYS kılavuzundadır). Aynı başlık birkaç sayfaya bölündüyse
+        (başlık sayfası + adımların sayfası) adımları içeren bölüm önce gelir."""
         metin = " " + re.sub(r"[^0-9a-z]+", " ", katla(soru or "")) + " "
-        eslesen: list[tuple[int, bool, int, int]] = []
-        for k in self.kutuphane.belgeleri_listele(f"KLV:{sistem_kimlik}:", KILAVUZ_TURLERI):
+        tirnakli = {re.sub(r"[^0-9a-z]+", " ", katla(t)).strip()
+                    for t in re.findall(r"[“\"‘'«]([^“”\"‘’'«»\n]{3,80})[”\"’'»]", soru or "")}
+        eslesen: dict[bool, list[tuple[int, bool, int, int]]] = {True: [], False: []}
+        for k in self.kutuphane.belgeleri_listele("KLV:", KILAVUZ_TURLERI):
             anahtar = (k["kimlik"], k.get("rv") or "", k.get("bolum") or 0)
             basliklar = self._basliklar.get(anahtar)
             if basliklar is None:
                 basliklar = []
                 for p in self.kutuphane.belge_maddeleri(k["kimlik"]):
                     b = re.sub(r"[^0-9a-z]+", " ", katla(gorev_basligi(p.baslik))).strip()
-                    if len(b) >= 8 and len(b.split()) >= 2:
+                    if len(b) >= 4:
                         basliklar.append((b, p.madde_id, dolu_bolum(p)))
                 self._basliklar[anahtar] = basliklar
+            kendi = bool(sistem_kimlik) and k["kimlik"].startswith(f"KLV:{sistem_kimlik}:")
             for sira, (b, madde_id, dolu) in enumerate(basliklar):
-                if f" {b} " in metin:
-                    eslesen.append((len(b), dolu, sira, madde_id))
-        eslesen.sort(key=lambda x: (-x[0], not x[1], x[2]))
-        return [p for p in (self.kutuphane.pasaj_getir(x[3], 1.0) for x in eslesen[:limit]) if p]
+                uzun = len(b) >= 8 and len(b.split()) >= 2
+                if (uzun and f" {b} " in metin) or b in tirnakli:
+                    eslesen[kendi].append((len(b), dolu, sira, madde_id))
+        secilen = eslesen[True] or eslesen[False]
+        secilen.sort(key=lambda x: (-x[0], not x[1], x[2]))
+        return [p for p in (self.kutuphane.pasaj_getir(x[3], 1.0) for x in secilen[:limit]) if p]
 
     def ara(self, soru: str, sistem_kimlik: str | None = None, limit: int = 8) -> list:
         s = sistem(sistem_kimlik) if sistem_kimlik else kullanim_sorusu_mu(soru)[0]

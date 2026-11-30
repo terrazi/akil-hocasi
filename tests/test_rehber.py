@@ -466,3 +466,22 @@ def test_ayni_baslik_iki_sayfadaysa_adimli_bolum_once(kutuphane, tmp_path):
     assert [p.madde_no for p in b] == ["31", "30"]
     soru = next(s for s in kilavuz_sorulari(kutuphane) if "İzin Talep" in s["soru"])
     assert soru["dayanak"] == ["KLV:EBYS:abc999/31"]
+
+
+def test_tirnakli_menu_adi_ve_baska_sistemin_kilavuzu(kutuphane, tmp_path):
+    """Tırnaklı tek sözcüklü menü adı eşleşir; soruda anılan sistemin kılavuzunda yoksa diğer kılavuzlara bakılır
+    ("KBS Taşınır (TKYS)" diye sorulan bölüm TKYS kılavuzunda)."""
+    from akil_hocasi.rehber import kilavuz_kaydi_yukle
+    adimlar = "1- Menü açılır.\n2- Seçim yapılır.\n3- Kaydet butonuna basılır."
+    for kimlik, sistem, bolumler in (
+            ("KLV:TKYS:t1", "TKYS", [("5", "Onaylama İşlemleri"), ("6", "Tanımlar")]),
+            ("KLV:MYS:m1", "MYS", [("2", "Tanımlar"), ("3", "Giriş")])):
+        kilavuz_kaydi_yukle(kutuphane, {
+            "kimlik": kimlik, "sistem": sistem, "baslik": f"{sistem} Kılavuzu", "url": "https://x.gov.tr/k.pdf",
+            "tarih": "", "surum": "", "bolumler": [{"no": n, "baslik": b, "metin": adimlar} for n, b in bolumler]})
+    r = SistemRehberi(kutuphane)
+    assert [p.belge_kimlik + "/" + p.madde_no for p in r.baslik_eslesenleri(
+        "KBS Taşınır (TKYS) ekranında “Onaylama İşlemleri” işlemini nasıl tamamlarım?", "KBS")] == ["KLV:TKYS:t1/5"]
+    assert [p.belge_kimlik + "/" + p.madde_no for p in r.baslik_eslesenleri(
+        "“Tanımlar” işlemi için MYS içinde hangi menüden başlamalıyım?", "MYS")] == ["KLV:MYS:m1/2"]
+    assert r.baslik_eslesenleri("MYS tanımlar ekranı nerede?", "MYS") == []      # tırnaksız tek sözcük eşleşmez

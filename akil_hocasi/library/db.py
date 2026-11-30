@@ -7,6 +7,7 @@ Her belge değişikliğinde eski sürüm geçerlilik tarihiyle saklanır.
 from __future__ import annotations
 
 import json
+import re
 import sqlite3
 import threading
 from dataclasses import dataclass, field
@@ -482,6 +483,66 @@ class Kutuphane:
                     " WHERE b.kimlik=? AND m.madde_no=? AND m.yururluk_bitis IS NULL ORDER BY m.id DESC LIMIT 1",
                     (kimlik, madde_no)).fetchone()
             return self._pasaj(r["id"]) if r else None
+
+    _GENEL_BASLIK = frozenset({"amac", "kapsam", "dayanak", "tanimlar", "yururluk", "yurutme", "genel", "hukumler",
+                               "ortak", "diger", "cesitli", "ve", "ile", "hukum", "esaslar", "ilkeler", "gecici",
+                               "son", "ek", "madde", "maddeler", "uygulama", "uygulanacak", "yetki", "bolum"})
+
+    def _baslik_dizini(self) -> dict[str, list[tuple[tuple[str, ...], int, str]]]:
+        """Yürürlükteki mevzuat maddelerinin başlıkları (katlanmış sözcükler), madde kimliği, belge kimliği.
+        Kılavuz bölümleri ve kurum belgelerinin 'Giriş'i dışarıda; genel başlıklar (Amaç ve kapsam) atlanır."""
+        with self._kilit:
+            imza = tuple(self.db.execute("SELECT COUNT(*), MAX(id) FROM maddeler").fetchone())
+            if getattr(self, "_baslik_imza", None) == imza:
+                return self._baslik_onbellek
+            satirlar = self.db.execute(
+                "SELECT m.id, m.baslik, b.kimlik FROM maddeler m JOIN belgeler b ON b.id=m.belge_id"
+                " JOIN surumler s ON s.id=m.surum_id WHERE m.baslik != '' AND m.mulga=0 AND m.yururluk_bitis IS NULL"
+                " AND s.gecerlilik_bitis IS NULL AND b.tur NOT IN ('kilavuz', 'kilavuz_yerel')").fetchall()
+        dizin: dict[str, list] = {}                    # ilk sözcüğün ilk 2 harfi → başlıklar (hızlı arama)
+        for madde_id, baslik, kimlik in satirlar:
+            sozcukler = tuple(re.findall(r"[0-9a-z]+", katla(baslik)))
+            if 2 <= len(sozcukler) <= 8 and not set(sozcukler) <= self._GENEL_BASLIK:
+                dizin.setdefault(sozcukler[0][:2], []).append((sozcukler, madde_id, kimlik))
+        self._baslik_imza, self._baslik_onbellek = imza, dizin
+        return dizin
+
+    @staticmethod
+    def _sozcuk_uyar(b: str, s: str) -> bool:
+        """Başlık sözcüğü soru sözcüğüyle ek farkı dışında aynı mı (sureleri ~ suresinin, hastalik ~ hastaligi)?"""
+        if len(b) <= 3:
+            return b == s
+        if s.startswith(b) and s[len(b):].startswith(("siz", "suz")):
+            return False                               # olumsuzluk eki anlamı değiştirir: aylık ≠ aylıksız
+        unlu = "aeiou"
+        if b[-2] in unlu and b[-1] not in unlu:        # ünlü düşmesi: izin → izni/izne, isim → ismi
+            kisa = b[:-2] + b[-1]
+            if s.startswith(kisa) and len(s) > len(kisa) and s[len(kisa)] in unlu:
+                return True
+        ortak = 0
+        for x, y in zip(b, s, strict=False):
+            if x != y:
+                break
+            ortak += 1
+        return ortak >= max(4, len(b) - 4) and ortak >= min(len(b), 4)
+
+    def basligi_gecen_maddeler(self, metin: str, limit: int = 3) -> list[Pasaj]:
+        """Başlığı metinde (ek farkıyla, sözcükleri yan yana) geçen yürürlükteki maddeler: uzun başlık önce;
+        kanunu metinde anılan maddeler ("657 sayılı") öne."""
+        sozcukler = re.findall(r"[0-9a-z]+", katla(metin or ""))
+        anilan = set(re.findall(r"(\d{3,4})\s+sayili", katla(metin or "")))
+        dizin = self._baslik_dizini()
+        bulunan: dict[int, tuple] = {}
+        for i, ilk in enumerate(sozcukler):
+            for baslik, madde_id, kimlik in dizin.get(ilk[:2], ()):
+                n = len(baslik)
+                if madde_id in bulunan or i + n > len(sozcukler):
+                    continue
+                if all(self._sozcuk_uyar(b, sozcukler[i + j]) for j, b in enumerate(baslik)):
+                    kanun = kimlik.rsplit(".", 1)[-1] if kimlik.startswith("MEV:") else kimlik
+                    bulunan[madde_id] = (kanun not in anilan, -n, madde_id)
+        bulunan = sorted(bulunan.values())
+        return [p for p in (self.pasaj_getir(x[2], 1.0) for x in bulunan[:limit]) if p and p.yururlukte]
 
     def kanun_maddesi(self, kanun_no: str, madde_no: str) -> Pasaj | None:
         """"657 sayılı Kanunun 68/B maddesi" gibi anılan maddeyi bulur: kanun yalın numarasıyla ("657") ya da

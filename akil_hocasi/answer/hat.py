@@ -298,6 +298,7 @@ class CevapHatti:
         n_aday = int(self.ayar("tarama", "aday_sayisi"))
         for alt in [istek] + [a for a in alt_sorular if a != istek]:
             self._tara(alt, ek, havuz, n_aday)
+        self._baslik_tara(istek, havuz)
         sabit = self._anilan_maddeler(istek, havuz)
         kilavuzdan = self._kilavuz_tara(istek, havuz, sabit)
         cevap.tarama["sabit"] = sabit
@@ -421,6 +422,18 @@ class CevapHatti:
                     p.skor = max(p.skor, 50.0)
                     havuz[p.madde_id] = p
 
+    def _baslik_tara(self, istek: str, havuz: dict[int, Pasaj], limit: int = 3) -> None:
+        """Madde başlığı soruda geçen hükümler ("yıllık izin süresi" → "Yıllık izin süreleri", "mehil müddeti")
+        havuzun üst sırasına girer: başlık, hükmün konusunun mevzuattaki adıdır. Kanunu soruda anılanlar önce."""
+        try:
+            eslesen = self.kutuphane.basligi_gecen_maddeler(istek, limit)
+        except Exception:  # noqa: BLE001 - başlık dizini yoksa tarama yeter
+            return
+        tavan = max((p.skor for p in havuz.values()), default=1.0) or 1.0
+        for i, p in enumerate(eslesen):
+            p = havuz.setdefault(p.madde_id, p)
+            p.skor = max(p.skor, tavan * (1.0 if i == 0 else 0.85))
+
     def _anilan_maddeler(self, istek: str, havuz: dict[int, Pasaj]) -> list[int]:
         """Soruda açıkça anılan maddeler ("2547 sayılı Kanunun 39 uncu maddesi", "68/B maddesi") havuza girer ve
         modele sunulan kaynakların başına sabitlenir: kullanıcının sorduğu madde aramada kaybolmamalı."""
@@ -447,7 +460,7 @@ class CevapHatti:
             s, kalip = kullanim_sorusu_mu(istek)
             if s is None and not kalip:
                 return 0
-            basliktan = self.rehber.baslik_eslesenleri(istek, s.kimlik) if s is not None else []
+            basliktan = self.rehber.baslik_eslesenleri(istek, s.kimlik if s is not None else None)
             bolumler = self.rehber.ara(istek, s.kimlik if s else None, limit=4)
         except Exception:  # noqa: BLE001 - rehber yoksa mevzuat taraması yeter
             return 0
