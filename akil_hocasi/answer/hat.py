@@ -17,6 +17,7 @@ Tüm ayarlar strateji deposundan (izinli aralıkta) okunur; dersler yalnızca y�
 from __future__ import annotations
 
 import json
+import logging
 import re
 import threading
 import time
@@ -463,6 +464,7 @@ class CevapHatti:
             basliktan = self.rehber.baslik_eslesenleri(istek, s.kimlik if s is not None else None)
             bolumler = self.rehber.ara(istek, s.kimlik if s else None, limit=4)
         except Exception:  # noqa: BLE001 - rehber yoksa mevzuat taraması yeter
+            logging.getLogger(__name__).warning("Kılavuz taraması yapılamadı", exc_info=True)
             return 0
         tavan = max((p.skor for p in havuz.values()), default=1.0) or 1.0
         for i, p in enumerate(basliktan):

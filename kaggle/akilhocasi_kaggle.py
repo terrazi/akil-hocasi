@@ -937,6 +937,17 @@ def tarama_testi(arg) -> None:
     except Exception as e:  # noqa: BLE001
         bildir(f"Anlam araması olmadan ölçülüyor ({e})")
     hat = servisler(k, anlam).hat
+    import traceback
+    for x in [s for s in sorular if s["tur"] == "kilavuz"][:1]:          # kılavuz yolu sessizce düşmesin
+        try:
+            from akil_hocasi.rehber import kullanim_sorusu_mu
+            sis, kalip = kullanim_sorusu_mu(x["soru"])
+            b = hat.rehber.baslik_eslesenleri(x["soru"], sis.kimlik if sis else None)
+            a = hat.rehber.ara(x["soru"], sis.kimlik if sis else None, limit=4)
+            bildir(f"Kılavuz yolu sınaması: sistem={sis.kimlik if sis else None} kalıp={kalip} başlık={len(b)} "
+                   f"arama={len(a)}")
+        except Exception:  # noqa: BLE001
+            bildir("Kılavuz yolu HATA: " + traceback.format_exc().replace("\n", " | ")[-1500:])
     kayitlar, toplam = [], {}
     try:
         for x in sorular:
