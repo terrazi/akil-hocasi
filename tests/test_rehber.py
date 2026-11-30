@@ -473,11 +473,11 @@ def test_tirnakli_menu_adi_ve_baska_sistemin_kilavuzu(kutuphane, tmp_path):
     ("KBS Taşınır (TKYS)" diye sorulan bölüm TKYS kılavuzunda)."""
     from akil_hocasi.rehber import kilavuz_kaydi_yukle
     adimlar = "1- Menü açılır.\n2- Seçim yapılır.\n3- Kaydet butonuna basılır."
-    for kimlik, sistem, bolumler in (
+    for kimlik, sis, bolumler in (
             ("KLV:TKYS:t1", "TKYS", [("5", "Onaylama İşlemleri"), ("6", "Tanımlar")]),
             ("KLV:MYS:m1", "MYS", [("2", "Tanımlar"), ("3", "Giriş")])):
         kilavuz_kaydi_yukle(kutuphane, {
-            "kimlik": kimlik, "sistem": sistem, "baslik": f"{sistem} Kılavuzu", "url": "https://x.gov.tr/k.pdf",
+            "kimlik": kimlik, "sistem": sis, "baslik": f"{sis} Kılavuzu", "url": "https://x.gov.tr/k.pdf",
             "tarih": "", "surum": "", "bolumler": [{"no": n, "baslik": b, "metin": adimlar} for n, b in bolumler]})
     r = SistemRehberi(kutuphane)
     assert [p.belge_kimlik + "/" + p.madde_no for p in r.baslik_eslesenleri(
