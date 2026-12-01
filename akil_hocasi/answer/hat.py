@@ -147,8 +147,8 @@ _BAGLAM = [re.compile(d, re.IGNORECASE) for d in (
 def cekirdek_soru(soru: str) -> str:
     """Sorunun bağlamı (soranın birimi, örnek birimler) çıkarılmış hâli: "Satın alma veya yazı işleri gibi
     birimlerde çalışan personelimiz için madde 40'taki ek günler uygulanır mı?" → "... madde 40'taki ek günler
-    uygulanır mı?". Birim adı geçince kelime araması o birimin görev tanımlarına kayıyordu; bu hâl ek bir tarama
-    sorgusu olur (asıl soru yine aranır). Değişmiyorsa ya da geriye az sözcük kalıyorsa boş."""
+    uygulanır mı?". Birim adı geçince kelime araması o birimin görev tanımlarına kayıyordu; asıl soru kelimeyle
+    bu hâliyle, anlamca tamamıyla aranır. Değişmiyorsa ya da geriye az sözcük kalıyorsa boş."""
     s = soru or ""
     for d in _BAGLAM:
         s = d.sub(" ", s)
@@ -167,7 +167,7 @@ def _aile(p: Pasaj) -> str | None:
     return m.group(1) if m else None
 
 
-def cesitle(adaylar: list[Pasaj], n: int, sabit: int = 0, aile_siniri: int = 2, benzerlik: float = 0.6) -> list[Pasaj]:
+def cesitle(adaylar: list[Pasaj], n: int, sabit: int = 0, aile_siniri: int = 2, benzerlik: float = 0.85) -> list[Pasaj]:
     """Sıralı adaylardan n tanesi: ilk 'sabit' tanesi koşulsuz; sonra aynı kurum belgesi ailesinden en fazla
     aile_siniri tane ve metni seçilmiş birinin neredeyse aynısı olan (kalıp belge, yinelenen bölüm) atlanır.
     Yer kalırsa atlananlar sırasıyla eklenir; sıralama bozulmaz, yalnız tekrar eden kalıp geri çekilir."""
@@ -358,11 +358,11 @@ class CevapHatti:
         if self.ogrenme is not None:
             ek += self.ogrenme.ogrenilmis_terimler(istek)
         n_aday = int(self.ayar("tarama", "aday_sayisi"))
-        sorgular = [istek] + [a for a in alt_sorular if a != istek]
+        # Soranın birimi ("satın alma veya yazı işleri gibi birimlerde çalışan personelimiz") kelime aramasını o
+        # birimin görev tanımlarına çekiyordu: sorunun kendisi kelimeyle bağlamsız, anlamca tamamıyla aranır
         cekirdek = cekirdek_soru(istek)
-        if cekirdek and cekirdek not in sorgular:
-            sorgular.append(cekirdek)
-        for alt in sorgular:
+        self._tara(istek, ek, havuz, n_aday, kelime_sorgusu=cekirdek or None)
+        for alt in [a for a in alt_sorular if a != istek]:
             self._tara(alt, ek, havuz, n_aday)
         self._baslik_tara(istek, havuz)
         sabit = self._anilan_maddeler(istek, havuz)
@@ -545,11 +545,13 @@ class CevapHatti:
             havuz.setdefault(p.madde_id, p)
         return len({p.madde_id for p in basliktan + bolumler})
 
-    def _tara(self, sorgu: str, ek: list[str], havuz: dict[int, Pasaj], n_aday: int) -> None:
+    def _tara(self, sorgu: str, ek: list[str], havuz: dict[int, Pasaj], n_aday: int,
+              kelime_sorgusu: str | None = None) -> None:
+        """kelime_sorgusu: kelime araması için sorunun bağlamı çıkarılmış hâli (anlam araması sorunun tamamıyla)."""
         sinir = max(4, n_aday // 2 + 2)
         # İki kat aday alınıp çeşitlendirilir: birim adı geçen her soruda aynı kalıptan görev tanımları
         # ("satın alma personeli") kelime adaylarının hepsini kaplamasın
-        kelime = cesitle(self.kutuphane.ara(sorgu, limit=sinir * 2, ek_terimler=ek), sinir)
+        kelime = cesitle(self.kutuphane.ara(kelime_sorgusu or sorgu, limit=sinir * 2, ek_terimler=ek), sinir)
         for p in kelime:
             havuz.setdefault(p.madde_id, p)
         if self.anlam is None:

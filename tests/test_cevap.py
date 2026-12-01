@@ -257,3 +257,15 @@ def test_anlamca_bulunan_belge_aile_sinirina_girmez():
     ps.append(N(belge_kimlik="TOGÜ.GÖR.9", metin="grafik tasarım baskı teknik şartname", madde_id=9, anlam=0.71))
     ps += [N(belge_kimlik="657", metin=f"memur madde{i} hukum{i}", madde_id=100 + i, anlam=0.0) for i in range(4)]
     assert [p.madde_id for p in cesitle(ps, 5)] == [0, 1, 9, 100, 101]
+
+
+def test_bagliksiz_soru_kelime_aramasinda_kullanilir(kutuphane, monkeypatch):
+    from akil_hocasi.answer.dogrulama import DogrulamaMotoru
+    from akil_hocasi.answer.hat import CevapHatti
+    sorgular = []
+    asil = kutuphane.ara
+    monkeypatch.setattr(kutuphane, "ara", lambda s, **k: sorgular.append(s) or asil(s, **k))
+    hat = CevapHatti(kutuphane, DogrulamaMotoru(kutuphane, ()))
+    hat.cevapla("Satın alma veya yazı işleri gibi idari birimlerde çalışan personelimizin yıllık izin süresi "
+                "kaç gündür?", kayit=False, yalniz_tarama=True)
+    assert "yıllık izin" in sorgular[0] and "satın" not in sorgular[0].lower(), sorgular
