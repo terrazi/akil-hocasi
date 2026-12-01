@@ -134,6 +134,28 @@ KILAVUZ_EKI = (
     "yoksa acik_nokta'ya kılavuzda bulunamadığını yaz.")
 
 
+_BAGLAM = [re.compile(d, re.IGNORECASE) for d in (
+    r"\([^()]*\b(?:örn|örneğin|ör|vb|vs|gibi)\b[^()]*\)",              # (örn. satın alma), (personel, maaş vb.)
+    r"\b\w+(?:\s+\w+)?\s+(?:veya|ya da|ve)\s+\w+(?:\s+\w+)?\s+gibi(?:\s+(?:genel\s+)?idari)?(?:\s+birim\w*)?",
+    r"\b(?:satın\s+alma|yazı\s+işleri|personel|maaş|tahakkuk|özlük|muhasebe|genel\s+idari|idari)\s+"
+    r"(?:birim|servis|şube|müdürlü|daire)\w*",
+    r"\b(?:üniversitemiz|kurumumuz|birimimiz)\w*",
+    r"\b(?:çalışan|görev\s+yapan|görevli)\s+(?:idari\s+)?personel\w*",
+    r"\bidari\s+personel\w*(?:\s+olarak)?")]
+
+
+def cekirdek_soru(soru: str) -> str:
+    """Sorunun bağlamı (soranın birimi, örnek birimler) çıkarılmış hâli: "Satın alma veya yazı işleri gibi
+    birimlerde çalışan personelimiz için madde 40'taki ek günler uygulanır mı?" → "... madde 40'taki ek günler
+    uygulanır mı?". Birim adı geçince kelime araması o birimin görev tanımlarına kayıyordu; bu hâl ek bir tarama
+    sorgusu olur (asıl soru yine aranır). Değişmiyorsa ya da geriye az sözcük kalıyorsa boş."""
+    s = soru or ""
+    for d in _BAGLAM:
+        s = d.sub(" ", s)
+    s = re.sub(r"\s+", " ", s).strip(" ,;")
+    return s if s != (soru or "").strip() and len(re.findall(r"\w{4,}", s)) >= 3 else ""
+
+
 _AILE = re.compile(r"(TOGÜ\.[^.]+)\.")
 _SOZCUK4 = re.compile(r"[0-9a-z]{4,}")
 
@@ -159,7 +181,9 @@ def cesitle(adaylar: list[Pasaj], n: int, sabit: int = 0, aile_siniri: int = 2, 
         a = _aile(p)
         kume = set(_SOZCUK4.findall(katla(p.metin[:3000])))
         if i >= sabit:
-            ayni_aile = a is not None and sayac.get(a, 0) >= aile_siniri
+            # Anlam aramasının da bulduğu belge kalıp kopyası değildir, aile sınırına girmez (tarama testinde
+            # sınır, anlamca 1.–4. sıradaki doğru görev tanımını/formu geri çekiyordu)
+            ayni_aile = a is not None and sayac.get(a, 0) >= aile_siniri and not getattr(p, "anlam", 0.0)
             kopya = any(len(kume & x) >= benzerlik * max(1, len(kume | x)) for x in kumeler if kume and x)
             if ayni_aile or kopya:
                 atlanan.append(p)
@@ -334,7 +358,11 @@ class CevapHatti:
         if self.ogrenme is not None:
             ek += self.ogrenme.ogrenilmis_terimler(istek)
         n_aday = int(self.ayar("tarama", "aday_sayisi"))
-        for alt in [istek] + [a for a in alt_sorular if a != istek]:
+        sorgular = [istek] + [a for a in alt_sorular if a != istek]
+        cekirdek = cekirdek_soru(istek)
+        if cekirdek and cekirdek not in sorgular:
+            sorgular.append(cekirdek)
+        for alt in sorgular:
             self._tara(alt, ek, havuz, n_aday)
         self._baslik_tara(istek, havuz)
         sabit = self._anilan_maddeler(istek, havuz)
@@ -538,7 +566,7 @@ class CevapHatti:
             # altında kalır: tam ağırlıkta sorudaki sözcükleri birebir taşıyan kaynağı birinciliktan düşürüyordu.
             # İkisinin de bulduğu öne geçer.
             for sira, (madde_id, benzerlik) in enumerate(self.anlam.ara(sorgu, k)):
-                agirlik = taban * max(0.45, 0.85 - 0.08 * sira)
+                agirlik = taban * max(0.45, 0.85 - 0.05 * sira)
                 if madde_id in havuz:
                     p = havuz[madde_id]
                     p.anlam = max(p.anlam, benzerlik)

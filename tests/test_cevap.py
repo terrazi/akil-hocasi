@@ -234,3 +234,26 @@ def test_anlam_aramasinin_ilk_sonucu_kelime_aramasiyla_esit_agirlikta(kutuphane)
     hat = CevapHatti(kutuphane, DogrulamaMotoru(kutuphane, ()), anlam=Anlam())
     c = hat.cevapla("Aylıksız izin ve yıllık izin süreleri nelerdir?", kayit=False, yalniz_tarama=True)
     assert c.tarama["sunulan"][0] == "9999/1", c.tarama["sunulan"]
+
+
+def test_cekirdek_soru_baglami_cikarir():
+    from akil_hocasi.answer.hat import cekirdek_soru
+    assert cekirdek_soru("Üniversitemizin satın alma veya yazı işleri gibi genel idari birimlerinde çalışan "
+                         "personelimiz için madde 40'ta belirtilen ek günler uygulanır mı?") == \
+        "için madde 40'ta belirtilen ek günler uygulanır mı?"
+    assert cekirdek_soru("663 sayılı KHK ile görevlendirilen akademik personel, idari birimde (örn. satın alma) "
+                         "geçici olarak görev alabilir mi?") == \
+        "663 sayılı KHK ile görevlendirilen akademik personel, geçici olarak görev alabilir mi?"
+    assert cekirdek_soru("Memurun yıllık izni kaç gündür?") == ""                 # bağlam yok: ek sorgu yok
+    assert cekirdek_soru("Satın alma biriminde çalışan personel?") == ""          # geriye bir şey kalmıyor
+
+
+def test_anlamca_bulunan_belge_aile_sinirina_girmez():
+    from types import SimpleNamespace as N
+
+    from akil_hocasi.answer.hat import cesitle
+    ps = [N(belge_kimlik=f"TOGÜ.GÖR.{i}", metin=f"görev sozcuk{i} ornek{i} deneme{i}", madde_id=i, anlam=0.0)
+          for i in range(3)]
+    ps.append(N(belge_kimlik="TOGÜ.GÖR.9", metin="grafik tasarım baskı teknik şartname", madde_id=9, anlam=0.71))
+    ps += [N(belge_kimlik="657", metin=f"memur madde{i} hukum{i}", madde_id=100 + i, anlam=0.0) for i in range(4)]
+    assert [p.madde_id for p in cesitle(ps, 5)] == [0, 1, 9, 100, 101]
