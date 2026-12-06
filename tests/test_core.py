@@ -350,7 +350,7 @@ def test_very_faint_sheet_is_flagged_not_silently_blank():
     rng = np.random.default_rng(21)
     exam = synth.demo_exam(30, 5, 9)
     spec = M.form_spec(exam)
-    img, truth, no = _sheet(exam, rng, darkness=(0.18, 0.24))
+    img, truth, no = _sheet(exam, rng, darkness=(0.14, 0.18))
     res = omr.read_page(synth.scan_distort(img, rng), spec)
     assert res.ok and any("silik" in w for w in res.warnings)
     wrong_unflagged = [q for q, (t, g, s) in enumerate(zip(truth, res.answers, res.status)) if t != g and s != omr.DOUBT]

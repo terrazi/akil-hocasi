@@ -6,7 +6,6 @@ import json
 import os
 import queue
 import re
-import shutil
 import threading
 import time
 import traceback
@@ -65,7 +64,10 @@ def safe_name(name: str) -> str:
     """Yüklenen dosya adını klasör dışına çıkamayacak hale getirir."""
     name = os.path.basename((name or "").replace("\\", "/"))
     name = re.sub(r'[<>:"/\\|?*\x00-\x1f]', "_", name).strip(" .")
-    return name[:150] or "dosya"
+    stem, ext = os.path.splitext(name)
+    if len(ext) > 10:
+        stem, ext = name, ""
+    return (stem[:140].rstrip(" .") + ext) or "dosya"
 
 
 class Store:
@@ -205,7 +207,11 @@ class Store:
             d = self.exam_dir(exam_id)
             trash = os.path.join(self.root, TRASH)
             os.makedirs(trash, exist_ok=True)
-            shutil.move(d, os.path.join(trash, f"{exam_id}_{int(time.time())}"))
+            try:
+                os.rename(d, os.path.join(trash, f"{exam_id}_{int(time.time())}"))
+            except OSError:
+                raise Conflict("Sınav silinemedi: klasöründeki bir dosya (ör. Excel raporu) başka bir programda açık. "
+                               "Dosyayı kapatıp yeniden deneyin.")
 
     # ------------------------------------------------------------ kâğıtlar
     def papers(self, exam_id: str) -> dict:

@@ -473,9 +473,6 @@ def read_page(img: np.ndarray, spec: L.FormSpec, accept_any_kind: bool = False,
             pts, align_q, n_used = pts_0, q_0, used_0
     ans_pts, id_pts = pts[:n_ans], pts[n_ans:]
     _, a_score2 = _ring_offsets(dark, ans_pts, r_px, 2)
-    weak_rings = float((a_score2 < 0.25).mean()) if len(a_score2) else 1.0
-    if n_used < 4 or align_q < 0.30 or weak_rings > 0.30:
-        res.warnings.append("Yuvarlaklar net hizalanamadı (bulanık, kıvrık ya da katlanmış sayfa); işaretleri kontrol edin.")
 
     ans_vals, k = [], 0
     for q in range(spec.n_questions):
@@ -488,6 +485,14 @@ def read_page(img: np.ndarray, spec: L.FormSpec, accept_any_kind: bool = False,
             id_vals.append(_measure(norm, id_pts[i * 10:(i + 1) * 10], id_r))
 
     th = _thresholds(ans_vals + id_vals)
+    # hizalama kalitesi: boş yuvarlakların basılı çemberi beklenen yerde mi?
+    # (dolu yuvarlakta çember görünmez; onlar hesaba katılmaz)
+    empty = (np.concatenate(ans_vals) - th["base"]) < th["floor"]
+    rings = a_score2[empty] if int(empty.sum()) >= 6 else a_score2
+    align_q = float(np.median(rings)) if len(rings) else 0.0
+    weak_rings = float((rings < 0.25).mean()) if len(rings) else 1.0
+    if n_used < 4 or align_q < 0.30 or weak_rings > 0.30:
+        res.warnings.append("Yuvarlaklar net hizalanamadı (bulanık, kıvrık ya da katlanmış sayfa); işaretleri kontrol edin.")
     if th["faint"]:
         res.warnings.append("İşaretler çok silik; okunan cevapları kontrol edin.")
 
