@@ -58,6 +58,19 @@ uyarısıyla gösterilir.
 
 Sınavlar `Belgeler\Sınav Değerlendirme` klasöründe saklanır.
 
+## Kitapçık türü, numara hanesi ve form şablonu
+
+- **Kitapçık türü (A–D):** “Sorular ve formlar” adımında seçilir (ya da Ayarlar'da yeni sınavlar için varsayılan yapılır).
+  Öğrenci formda kitapçık türünü işaretler; her kitapçığın cevap anahtarı ayrı girilir ya da yüklenir (anahtar
+  şablonunda da kitapçık işaretlenir; dört sayfa tek PDF olarak yüklenebilir). Kâğıt kendi kitapçığının anahtarıyla
+  puanlanır. Kitapçık işaretlenmemişse cevaplara en çok uyan kitapçık varsayılır ve kâğıt kontrol listesine düşer.
+- **Öğrenci numarası:** hane sayısı Ayarlar'dan belirlenir; formdaki kutular tam o kadar olur. Sınıf listesindeki
+  numaralar farklı uzunluktaysa program uyarır.
+- **Form şablonu (Ayarlar):** üst başlıklar, form başlığı, bilgi kutusundaki alanlar, işaretleme kuralları ve sol/sağ
+  logo. Şablon okuma düzenini değiştirmez; önceden basılmış formlar okunmaya devam eder.
+- **Kâğıt görüntüleri:** “Excel raporu” adımındaki düğme, okunan kâğıtların görüntülerini “öğrenci no - adı soyadı”
+  adıyla sınavın `cikti/Kâğıt Görüntüleri` klasörüne çıkarır (telefonda zip olarak verir).
+
 ## Telefon sürümü (iPhone ve Samsung)
 
 Aynı program telefonda tek başına da çalışır: okuma ve hesaplama çekirdeği telefonun tarayıcısının içinde

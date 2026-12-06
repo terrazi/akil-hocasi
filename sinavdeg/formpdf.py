@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import io
 
+from reportlab.lib.utils import ImageReader
 from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.pdfgen import canvas
@@ -54,6 +55,14 @@ class Pen:
             c.roundRect(*args, radius * MM, **kw)
         else:
             c.rect(*args, **kw)
+
+    def image(self, data: bytes, x, y, w, h) -> None:
+        """Görüntüyü verilen kutunun içine, oranını bozmadan ortalayarak çizer; bozuk görüntü formu engellemez."""
+        try:
+            self.c.drawImage(ImageReader(io.BytesIO(data)), self.X(x), self.Y(y + h), w * MM, h * MM,
+                             preserveAspectRatio=True, anchor="c")
+        except Exception:
+            pass
 
     def circle(self, x, y, r, lw=0.2, stroke=0.0, fill=None):
         c = self.c
@@ -142,25 +151,55 @@ def _bubble(p: Pen, x, y, r, label, font, filled=False):
         p.centered_glyph(x, y, label, font, gray=0.55)
 
 
-def _header(p: Pen, exam: dict, title: str) -> None:
-    info = exam["info"]
-    unit = (info.get("birim") or "").strip()
-    sub = " – ".join(v for v in ((info.get(k) or "").strip() for k in ("bolum", "program")) if v)
-    if unit and sub:
-        p.text(105, 13.2, unit, size=9.2, bold=True, align="center", max_w=164)
-        p.text(105, 16.9, sub, size=8.0, align="center", max_w=164)
-        p.text(105, 21.8, title, size=12, bold=True, align="center", max_w=164)
-    else:
-        p.text(105, 14.6, unit or sub, size=9.5, bold=True, align="center", max_w=164)
-        p.text(105, 20.4, title, size=12.5, bold=True, align="center", max_w=164)
+DEFAULT_FIELDS = ["ders_kodu", "ders_adi", "sinav", "tarih", "donem", "ogretim"]
+LOGO_BOX = (13.5, 15.0)      # logo kutusu: genişlik, yükseklik (mm)
+LOGO_Y = 8.2
 
+
+def _logo_bytes(path) -> bytes | None:
+    if not path:
+        return None
+    try:
+        with open(path, "rb") as f:
+            return f.read()
+    except OSError:
+        return None
+
+
+def _header(p: Pen, exam: dict, title: str, style: dict | None = None) -> None:
+    st = style or {}
+    info = exam["info"]
+    unit = (st.get("header1") or info.get("birim") or "").strip()
+    sub = (st.get("header2") or "").strip() or " – ".join(
+        v for v in ((info.get(k) or "").strip() for k in ("bolum", "program")) if v)
+    left, right = _logo_bytes(st.get("logo_left")), _logo_bytes(st.get("logo_right"))
+    lw_, lh_ = LOGO_BOX
+    if left:                                   # köşe karelerinin yanında, başlığın iki ucunda
+        p.image(left, 22.5, LOGO_Y, lw_, lh_)
+    if right:
+        p.image(right, L.PAGE_W - 22.5 - lw_, LOGO_Y, lw_, lh_)
+    mw = 132 if (left or right) else 164
+    if unit and sub:
+        p.text(105, 13.2, unit, size=9.2, bold=True, align="center", max_w=mw)
+        p.text(105, 16.9, sub, size=8.0, align="center", max_w=mw)
+        p.text(105, 21.8, title, size=12, bold=True, align="center", max_w=mw)
+    else:
+        p.text(105, 14.6, unit or sub, size=9.5, bold=True, align="center", max_w=mw)
+        p.text(105, 20.4, title, size=12.5, bold=True, align="center", max_w=mw)
+
+    fields = st.get("fields")
+    if fields is None:
+        fields = DEFAULT_FIELDS
+    fields = list(fields)[:6]
     x0, y0, w, h = 12.0, 23.6, 186.0, 19.8
     p.rect(x0, y0, w, h, lw=0.3, radius=1.5)
     split = x0 + w * 0.36
-    rows = [y0 + 5.1, y0 + 11.7, y0 + 18.3]
-    for yy in (y0 + h / 3, y0 + 2 * h / 3):
-        p.line(x0, yy, x0 + w, yy, lw=0.15, gray=0.6)
-    p.line(split, y0, split, y0 + h, lw=0.15, gray=0.6)
+    n_rows = max(1, (len(fields) + 1) // 2)
+    rh = h / n_rows
+    for i in range(1, n_rows):
+        p.line(x0, y0 + i * rh, x0 + w, y0 + i * rh, lw=0.15, gray=0.6)
+    if len(fields) > 1:
+        p.line(split, y0, split, y0 + h, lw=0.15, gray=0.6)
 
     donem = " ".join(v for v in (info.get("akademik_yil", "").strip(), info.get("donem", "").strip()) if v)
     zaman = M.date_time_label(exam)
@@ -168,20 +207,30 @@ def _header(p: Pen, exam: dict, title: str) -> None:
     if sure:
         zaman = (zaman + "  ·  " if zaman else "") + f"Süre: {sure} dk"
     derslik = info.get("derslik", "").strip()
-    if derslik:
+    if derslik and "derslik" not in fields:
         donem = (donem + "  ·  " if donem else "") + f"Derslik: {derslik}"
-
-    cells = [
-        (x0, rows[0], "Ders Kodu", info.get("ders_kodu", ""), split - x0),
-        (split, rows[0], "Ders Adı", info.get("ders_adi", ""), x0 + w - split),
-        (x0, rows[1], "Sınav", M.sinav_label(exam), split - x0),
-        (split, rows[1], "Tarih / Saat", zaman, x0 + w - split),
-        (x0, rows[2], "Dönem", donem, split - x0),
-        (split, rows[2], "Öğretim Elemanı", M.instructor_label(exam), x0 + w - split),
-    ]
-    for cx, cy, label, value, cw in cells:
-        p.text(cx + 1.6, cy - 2.6, label.upper(), size=5.2, gray=0.4)
-        p.text(cx + 1.6, cy + 0.2, (value or "").strip(), size=8.6, bold=True, max_w=cw - 3.2)
+    known = {
+        "ders_kodu": ("Ders Kodu", info.get("ders_kodu", "")),
+        "ders_adi": ("Ders Adı", info.get("ders_adi", "")),
+        "sinav": ("Sınav", M.sinav_label(exam)),
+        "tarih": ("Tarih / Saat", zaman),
+        "donem": ("Dönem", donem),
+        "ogretim": ("Öğretim Elemanı", M.instructor_label(exam)),
+        "derslik": ("Derslik", derslik),
+        "bolum": ("Bölüm", info.get("bolum", "")),
+        "program": ("Program", info.get("program", "")),
+        "birim": ("Üniversite / Okul", info.get("birim", "")),
+    }
+    for i, name in enumerate(fields):
+        if name not in known:
+            continue
+        label, value = known[name]
+        row, col = divmod(i, 2)
+        cx = split if col else x0
+        cw = (x0 + w - split) if col else ((split - x0) if len(fields) > 1 else w)
+        ty = y0 + row * rh + 2.5 + (rh - 6.6) * 0.3
+        p.text(cx + 1.6, ty, "TARİH / SAAT" if name == "tarih" else label.upper(), size=5.2, gray=0.4)
+        p.text(cx + 1.6, ty + 2.8, (value or "").strip(), size=8.6, bold=True, max_w=cw - 3.2)
 
 
 def _example_marks(p: Pen, x: float, y: float) -> None:
@@ -211,7 +260,17 @@ def _example_marks(p: Pen, x: float, y: float) -> None:
     p.line(xx - 2.6, y + 0.6, xx + 2.6, y - 0.6, lw=0.6)
 
 
-def _student_block(p: Pen, lay: L.Layout, student: dict | None) -> None:
+DEFAULT_RULES = [
+    "Kurşun kalemle, yuvarlağın içini tamamen doldurunuz.",
+    "Her soruda yalnızca bir yuvarlak işaretleyiniz.",
+    "Değiştirdiğiniz işareti iz bırakmadan siliniz.",
+    "Köşelerdeki kareleri ve alttaki şeridi karalamayınız.",
+    "Öğrenci numaranızı hem yazınız hem kodlayınız.",
+]
+BOOKLET_RULE = "Kitapçık türünüzü (A, B, C, D) mutlaka işaretleyiniz."
+
+
+def _student_block(p: Pen, lay: L.Layout, student: dict | None, style: dict | None = None, booklet: str = "") -> None:
     spec = lay.spec
     d = spec.id_digits
     no = M.normalize_no(student.get("no")) if student else ""
@@ -235,36 +294,55 @@ def _student_block(p: Pen, lay: L.Layout, student: dict | None) -> None:
     if student and (student.get("ad") or "").strip():
         p.text(nx + 2.5, ny + 10.6, student["ad"].strip(), size=12, bold=True, max_w=nw - 5)
 
-    by = ny + nh + 2.0
-    bh = 11.0
-    w1 = nw * 0.38
-    p.rect(nx, by, w1, bh, lw=0.3, radius=1.2)
-    p.text(nx + 1.6, by + 3.2, "ŞUBE / GRUP", size=5.6, gray=0.4)
-    p.rect(nx + w1 + 2.0, by, nw - w1 - 2.0, bh, lw=0.3, radius=1.2)
-    p.text(nx + w1 + 3.6, by + 3.2, "İMZA", size=5.6, gray=0.4)
+    by = lay.panel_row_y
+    bh = L.PANEL_ROW_H
+    if spec.n_booklets > 1:                    # şube | kitapçık türü | imza
+        w1 = L.SUBE_W
+        p.rect(nx, by, w1, bh, lw=0.3, radius=1.2)
+        p.text(nx + 1.6, by + 3.2, "ŞUBE / GRUP", size=5.6, gray=0.4)
+        kx, ky, kw, kh = lay.booklet_box
+        p.rect(kx, ky, kw, kh, lw=0.5, radius=1.2)
+        p.text(kx + 1.6, ky + 3.2, "KİTAPÇIK", size=5.6, bold=True)
+        p.text(kx + 1.6, ky + 5.6, "TÜRÜ", size=5.6, bold=True)
+        for j, (x, y) in enumerate(lay.booklet_bubbles):
+            ch = L.BOOKLET_LETTERS[j]
+            _bubble(p, x, y, L.BK_R, ch, 6.0, filled=(booklet == ch))
+        ix = kx + kw + 2.0
+        p.rect(ix, by, nx + nw - ix, bh, lw=0.3, radius=1.2)
+        p.text(ix + 1.6, by + 3.2, "İMZA", size=5.6, gray=0.4)
+    else:
+        w1 = nw * 0.38
+        p.rect(nx, by, w1, bh, lw=0.3, radius=1.2)
+        p.text(nx + 1.6, by + 3.2, "ŞUBE / GRUP", size=5.6, gray=0.4)
+        p.rect(nx + w1 + 2.0, by, nw - w1 - 2.0, bh, lw=0.3, radius=1.2)
+        p.text(nx + w1 + 3.6, by + 3.2, "İMZA", size=5.6, gray=0.4)
 
     iy = by + bh + 2.0
     ih = L.BLOCK_BOTTOM - iy
     p.rect(nx, iy, nw, ih, lw=0.3, radius=1.2)
     p.text(nx + 2.0, iy + 4.0, "İŞARETLEME KURALLARI", size=6.6, bold=True)
-    lines = [
-        "• Kurşun kalemle, yuvarlağın içini tamamen doldurunuz.",
-        "• Her soruda yalnızca bir yuvarlak işaretleyiniz.",
-        "• Değiştirdiğiniz işareti iz bırakmadan siliniz.",
-        "• Köşelerdeki kareleri ve alttaki şeridi karalamayınız.",
-        "• Öğrenci numaranızı hem yazınız hem kodlayınız.",
-    ]
+    custom = [str(s).strip() for s in ((style or {}).get("rules") or []) if str(s).strip()]
+    lines = custom[:6] if custom else DEFAULT_RULES + ([BOOKLET_RULE] if spec.n_booklets > 1 else [])
     ty = iy + 8.0
+    step = 3.5 if len(lines) <= 5 else 3.2
     for s in lines:
-        p.text(nx + 2.0, ty, s, size=6.4, max_w=nw - 4)
-        ty += 3.5
-    _example_marks(p, nx + 2.0, min(ty + 1.6, L.BLOCK_BOTTOM - 3.0))
+        p.text(nx + 2.0, ty, s if s.startswith(("•", "-", "–")) else "• " + s, size=6.4, max_w=nw - 4)
+        ty += step
+    _example_marks(p, nx + 2.0, min(ty + 1.4, L.BLOCK_BOTTOM - 3.0))
 
 
-def _key_block(p: Pen, lay: L.Layout) -> None:
+def _key_block(p: Pen, lay: L.Layout, booklet: str = "") -> None:
     spec = lay.spec
     x0, y0, w, h = 12.0, L.ID_TOP, 186.0, L.BLOCK_BOTTOM - L.ID_TOP
     p.rect(x0, y0, w, h, lw=0.3, radius=1.5)
+    if spec.n_booklets > 1:                    # bu anahtar hangi kitapçığın?
+        bx = L.BK_KEY_X0 - 37.0
+        p.rect(bx, y0 + 2.4, x0 + w - 2.4 - bx, 10.4, lw=0.5, radius=1.2)
+        p.text(bx + 2.0, y0 + 6.4, "KİTAPÇIK TÜRÜ", size=7.4, bold=True)
+        p.text(bx + 2.0, y0 + 10.0, "(birini işaretleyin)", size=5.6, gray=0.35)
+        for j, (x, y) in enumerate(lay.booklet_bubbles):
+            ch = L.BOOKLET_LETTERS[j]
+            _bubble(p, x, y, L.BK_R, ch, 6.0, filled=(booklet == ch))
     n_mc = spec.types.count("M")
     n_tf = spec.types.count("T")
     parts = [f"Toplam {spec.n_questions} soru"]
@@ -282,10 +360,15 @@ def _key_block(p: Pen, lay: L.Layout) -> None:
         "5.  Program okuduğu anahtarı ekranda gösterir; yüklemeden sonra kontrol edip gerekirse düzeltebilirsiniz.",
         "6.  Köşelerdeki siyah kareler ve alttaki şerit okuma içindir; üzerlerine yazı yazmayınız.",
     ]
+    step = 6.0
+    if spec.n_booklets > 1:
+        lines = ["0.  Her kitapçık türü için ayrı bir sayfa doldurunuz ve sağ üstte o sayfanın kitapçık türünü işaretleyiniz."] + lines
+        lines = [f"{i}." + s[2:] for i, s in enumerate(lines, 1)]
+        step = 5.2
     ty = y0 + 25.5
     for s in lines:
         p.text(x0 + 4, ty, s, size=8.2, max_w=w - 8)
-        ty += 6.0
+        ty += step
     _example_marks(p, x0 + 4, y0 + h - 5.5)
 
 
@@ -323,29 +406,33 @@ def _footer(p: Pen, lay: L.Layout) -> None:
     p.text(188.0, L.STRIP_Y + 3.4, f"{APP_NAME} {__version__}", size=5.0, gray=0.5, align="right")
 
 
-def _draw_page(c: canvas.Canvas, exam: dict, lay: L.Layout, student: dict | None, marks: list[str] | None) -> None:
+def _draw_page(c: canvas.Canvas, exam: dict, lay: L.Layout, student: dict | None, marks: list[str] | None,
+               style: dict | None = None, booklet: str = "") -> None:
     p = Pen(c)
     spec = lay.spec
     for mid in range(4):
         _draw_marker(p, mid)
     is_key = spec.kind == L.KIND_KEY
-    _header(p, exam, "CEVAP ANAHTARI" if is_key else "ÖĞRENCİ CEVAP FORMU")
+    title = "CEVAP ANAHTARI" if is_key else (((style or {}).get("title") or "").strip() or "ÖĞRENCİ CEVAP FORMU")
+    _header(p, exam, title, style)
     if is_key:
-        _key_block(p, lay)
+        _key_block(p, lay, booklet)
     else:
-        _student_block(p, lay, student)
+        _student_block(p, lay, student, style, booklet)
     _answers(p, lay, marks)
     _draw_strip(p, spec)
     _footer(p, lay)
 
 
 def build_form_pdf(exam: dict, kind: int = L.KIND_STUDENT, students: list[dict] | None = None,
-                   marks: list[str] | None = None) -> bytes:
+                   marks: list[str] | None = None, style: dict | None = None, booklet: str = "") -> bytes:
     """Form PDF'ini bayt olarak döndürür.
 
     kind      : L.KIND_STUDENT (öğrenci formu) ya da L.KIND_KEY (cevap anahtarı şablonu)
     students  : verilirse her öğrenci için adı ve numarası basılı, numarası kodlanmış bir sayfa üretilir
     marks     : verilirse bu şıklar dolu basılır (ör. cevap anahtarının çıktısı)
+    style     : Ayarlar'daki form şablonu (başlık satırları, bilgi alanları, kurallar, logo dosyaları)
+    booklet   : verilirse bu kitapçık türünün yuvarlağı dolu basılır
     """
     _ensure_fonts()
     spec = M.form_spec(exam, kind)
@@ -356,7 +443,7 @@ def build_form_pdf(exam: dict, kind: int = L.KIND_STUDENT, students: list[dict] 
     c.setAuthor(APP_NAME)
     pages = students if (students and kind == L.KIND_STUDENT) else [None]
     for st in pages:
-        _draw_page(c, exam, lay, st, marks)
+        _draw_page(c, exam, lay, st, marks, style, booklet)
         c.showPage()
     c.save()
     return buf.getvalue()

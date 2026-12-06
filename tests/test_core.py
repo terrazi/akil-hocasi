@@ -873,3 +873,138 @@ def test_inline_app_reads_pages_without_threads(tmp_path):
     assert json.loads(app2.dispatch("GET", f"/api/exams/{eid}/papers", {}, b"")[2])["summary"]["papers"] == 2
     assert app2.dispatch("POST", "/api/backup/restore", {}, b"zip degil")[0] == 400
     assert app2.dispatch("GET", "/api/yok", {}, b"")[0] == 404
+
+
+# ------------------------------------------------------------------ kitapçık türü, form şablonu, varsayılan hane sayısı
+
+def test_strip_unchanged_without_booklets():
+    old = L.FormSpec(20, 5, "M" * 20, 9, 77)
+    assert old.strip_bits() == L.FormSpec(20, 5, "M" * 20, 9, 77, L.KIND_STUDENT, 1).strip_bits()
+    assert old.code_hash() == L.types_hash("M" * 20)                      # eski sürümde basılmış formlar okunmaya devam eder
+    assert old.strip_bits() != L.FormSpec(20, 5, "M" * 20, 9, 77, n_booklets=4).strip_bits()
+    assert L.Layout(old).booklet_bubbles == [] and len(L.Layout(L.FormSpec(20, 5, "M" * 20, 12, 1, n_booklets=4)).booklet_bubbles) == 4
+
+
+def test_booklets_end_to_end(tmp_path):
+    app = server.App(Store(str(tmp_path / "veri")), threaded=False)
+
+    def call(method, path, query=None, body=b""):
+        status, ctype, data, name = app.dispatch(method, path, query or {}, body if isinstance(body, bytes) else json.dumps(body).encode())
+        return status, (json.loads(data) if ctype.startswith("application/json") else data)
+
+    # Ayarlar: yeni sınavlarda numara 10 haneli, dört kitapçık; şablon başlığı ve logo
+    st, cur = call("GET", "/api/settings")
+    s2 = dict(cur["settings"], id_digits=10, booklets=4)
+    s2["form"] = dict(s2["form"], header1="ÖRNEK ÜNİVERSİTESİ", header2="Örnek Meslek Yüksekokulu", title="SINAV CEVAP KÂĞIDI",
+                      fields=["ders_kodu", "ders_adi", "tarih", "derslik"], rules="Kurşun kalem kullanınız.\nSilgi izi bırakmayınız.")
+    st, saved = call("PUT", "/api/settings", body={k: v for k, v in s2.items() if k != "courses"})
+    assert st == 200 and saved["settings"]["id_digits"] == 10 and saved["settings"]["form"]["rules"] == ["Kurşun kalem kullanınız.", "Silgi izi bırakmayınız."]
+    assert call("PUT", "/api/settings", body={"form": {"fields": [k for k, _ in saved["form_fields"]]}})[0] == 400      # en fazla 6 alan
+    logo = np.full((300, 300, 4), 255, np.uint8)
+    cv2.circle(logo, (150, 150), 120, (160, 60, 20, 255), -1)
+    logo[:40, :, 3] = 0
+    st, lg = call("POST", "/api/settings/logo", {"side": "sol"}, cv2.imencode(".png", logo)[1].tobytes())
+    assert st == 200 and lg["logos"]["sol"] and not lg["logos"]["sag"]
+    assert call("POST", "/api/settings/logo", {"side": "sag"}, b"resim degil")[0] == 400
+    st, sample = call("GET", "/api/settings/form.pdf")
+    assert st == 200 and sample[:4] == b"%PDF"
+    st, back = call("POST", "/api/settings/reset")
+    assert back["settings"]["id_digits"] == 10 and back["settings"]["form"]["title"] == "SINAV CEVAP KÂĞIDI"   # şablon korunur
+
+    st, created = call("POST", "/api/exams", body={"info": {"ders_kodu": "KTP1", "sinav_turu": "Ara Sınav"}, "n_questions": 20})
+    eid, ex = created["id"], created["exam"]
+    assert ex["id_digits"] == 10 and ex["booklets"] == 4 and created["booklets"] == "ABCD"
+    assert len(created["layout"]["booklets"]) == 4 and created["key_problems"]
+    spec, kspec = M.form_spec(ex), M.form_spec(ex, L.KIND_KEY)
+    assert spec.n_booklets == 4
+    rng = np.random.default_rng(31)
+
+    # form: şablon ayarlarıyla (logo dahil) üretilir ve okunabilir kalır
+    st, pdf = call("GET", f"/api/exams/{eid}/form.pdf", {"kind": "student"})
+    blank = next(pdfio.render_pdf_pages(pdf, dpi=200))
+    plain = synth.render_form(ex)
+    assert blank.shape == plain.shape and np.abs(blank.astype(int) - plain.astype(int)).mean() > 0.05      # başlık ve logo farklı
+    st, kpdf = call("GET", f"/api/exams/{eid}/form.pdf", {"kind": "key"})
+    kblank = next(pdfio.render_pdf_pages(kpdf, dpi=200))
+
+    # anahtarlar: dört sayfalık tek PDF, her sayfada kendi kitapçığı işaretli
+    keys = {b: synth.random_answers(spec, rng, blank=0.0) for b in "ABCD"}
+    klay = L.Layout(kspec)
+    pages = [synth.scan_distort(synth.fill_sheet(kblank, klay, 200, keys[b], None, rng, booklet=b), rng) for b in "DBAC"]
+    st, out = call("POST", f"/api/exams/{eid}/key/upload", {"name": "anahtarlar.pdf", "booklet": "A"}, synth.images_to_pdf(pages))
+    assert st == 200 and out["booklets_read"] == list("DBAC"), out
+    ex = out["exam"]["exam"]
+    assert ex["key"] == keys["A"] and ex["keys"] == {b: keys[b] for b in "BCD"} and not out["exam"]["key_problems"]
+    assert out["exam"]["key_images"] == {b: True for b in "ABCD"}
+    # işaretsiz anahtar sayfası ekranda seçili kitapçığa yazılır; tek tek sayfa (telefon) yolu
+    img = synth.fill_sheet(kblank, klay, 200, keys["C"], None, rng)
+    data, w, h = _rgba(img)
+    st, one = call("POST", f"/api/exams/{eid}/key/page", {"w": w, "h": h, "booklet": "C"}, data)
+    assert one["ok"] and one["booklet"] == "C" and any("işaretli değil" in n for n in one["notes"])
+    st, none = call("POST", f"/api/exams/{eid}/key/page", {"w": w, "h": h}, data)
+    assert not none["ok"] and none["code"] == "booklet"
+    st, filled = call("GET", f"/api/exams/{eid}/form.pdf", {"kind": "filled-key", "booklet": "B"})
+    res = omr.read_page(next(pdfio.render_pdf_pages(filled, dpi=200)), kspec, accept_any_kind=True)
+    assert res.ok and res.booklet == "B" and res.answers == keys["B"]
+
+    # kâğıtlar: her kitapçıktan biri + işaretsiz + çift işaretli
+    lay = L.Layout(spec)
+    name = app.store.begin_file(eid, "sinif.pdf", 6)
+    truth = []
+    cases = [("A", "A"), ("B", "B"), ("C", "C"), ("D", "D"), ("B", ""), ("C", "AC")]
+    for i, (real, marked) in enumerate(cases, 1):
+        no = synth.random_no(10, rng)
+        ans = [k if rng.random() < 0.8 else "" for k in keys[real]]       # %80'i doğru, gerisi boş
+        img = synth.scan_distort(synth.fill_sheet(blank, lay, 200, ans, no, rng, booklet=marked), rng)
+        r = app.store.read_image(eid, name, i, 6, img)
+        assert r["code"] == "ok" and r["student_no"] == no
+        truth.append((no, real, marked, ans))
+    st, P = call("GET", f"/api/exams/{eid}/papers")
+    assert len(P["rows"]) == 6
+    keyed = app.store.load(eid)
+    for no, real, marked, ans in truth:
+        row = next(r for r in P["rows"] if r["student_no"] == no)
+        assert row["booklet"] == real, (real, marked, row["booklet"], row["flags"])
+        assert abs(row["total"] - grading.grade(keyed, ans, real)["total"]) < 1e-6
+        assert row["booklet_guessed"] == (len(marked) != 1)
+        if len(marked) != 1:
+            assert row["needs_review"] and any("Kitapçık türü" in f for f in row["flags"])
+        else:
+            assert not any("Kitapçık" in f for f in row["flags"])
+    # yanlış kitapçıkla puan belirgin düşer; öğretmen kitapçığı elle düzeltebilir
+    row = next(r for r in P["rows"] if r["student_no"] == truth[0][0])
+    st, d = call("PUT", f"/api/exams/{eid}/papers/{row['id']}", body={"booklet": "D"})
+    assert d["paper"]["booklet"] == "D" and d["paper"]["total"] < row["total"] and d["key"] == keys["D"] and d["booklets"] == "ABCD"
+    assert call("PUT", f"/api/exams/{eid}/papers/{row['id']}", body={"booklet": "E"})[0] == 400
+    call("PUT", f"/api/exams/{eid}/papers/{row['id']}", body={"booklet": "A"})
+    # kâğıt okunduktan sonra kitapçık sayısı değiştirilemez
+    assert call("PUT", f"/api/exams/{eid}", body={"booklets": 2})[0] == 409
+
+    st, exp = call("POST", f"/api/exams/{eid}/export", body={"open": False})
+    wb = openpyxl.load_workbook(exp["path"])
+    ws = wb["Sonuçlar"]
+    head = [c.value for c in ws[6]]
+    assert head[:4] == ["Öğrenci No", "Adı Soyadı", "Kitapçık", "1. Soru"]
+    got = {str(r[0].value): r[2].value for r in ws.iter_rows(min_row=7) if r[0].value}
+    assert got == {no: real for no, real, _m, _a in truth}
+    wc = wb["Cevaplar"]
+    assert [wc.cell(r, 3).value for r in range(2, 6)] == list("ABCD") and wc.cell(3, 4).value == keys["B"][0]
+    wa = wb["Soru Analizi"]
+    assert wa.cell(1, 1).value == "Kitapçık" and wa.cell(2, 1).value == "A" and wa.cell(2 + 20, 1).value == "B"
+    # kopyalanan sınav kitapçık sayısını taşır, anahtarları taşımaz
+    st, cp = call("POST", f"/api/exams/{eid}/copy")
+    assert cp["exam"]["booklets"] == 4 and not any(cp["exam"]["key"]) and all(not any(v) for v in cp["exam"]["keys"].values())
+
+
+def test_old_forms_still_read_after_upgrade(tmp_path):
+    """Kitapçıksız sınavda form ve okuma eskisiyle aynıdır; kitapçık bilgisi boş kalır."""
+    ex = synth.demo_exam(20)
+    spec = M.form_spec(ex)
+    assert spec.n_booklets == 1 and M.booklet_letters(ex) == ""
+    rng = np.random.default_rng(5)
+    ans = synth.random_answers(spec, rng)
+    img = synth.scan_distort(synth.fill_sheet(synth.render_form(ex), L.Layout(spec), 200, ans, "123456789", rng), rng)
+    res = omr.read_page(img, spec)
+    assert res.ok and res.answers == ans and res.booklet == "" and res.booklet_status == ""
+    rows = grading.annotate(dict(ex, key=ans), [{"id": "k1", "answers": ans, "student_no": "123456789", "status": ["ok"] * 20}])
+    assert rows[0]["booklet"] == "" and rows[0]["dogru"] == sum(1 for a in ans if a)

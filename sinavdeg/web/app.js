@@ -63,9 +63,18 @@ function confirmBox(title, text, okLabel = 'Evet', danger = false) {
 // ---------------------------------------------------------------- kaydetme
 function setSaved(text) { const el = $('#saved'); if (el) el.textContent = text; }
 
+// kitapçık türü: sınavın kitapçık harfleri ('' = yok), ekranda seçili kitapçık ve onun anahtarı
+const BKS = () => (S.cur && S.cur.booklets) || '';
+const curBk = () => { const b = BKS(); if (!b) return ''; if (!S.kb || !b.includes(S.kb)) S.kb = b[0]; return S.kb; };
+const keyOf = (b) => { const e = ex(); return (!b || b === 'A') ? e.key : ((e.keys && e.keys[b]) || e.key.map(() => '')); };
+const keyPatch = (b, key) => ((!b || b === 'A') ? { key } : { keys: { ...(ex().keys || {}), [b]: key } });
+function setKeyLocal(b, key) { if (!b || b === 'A') ex().key = key; else ex().keys = { ...(ex().keys || {}), [b]: key }; }
+function setSettings(payload) { S.set = payload.settings; S.setMeta = payload; }
+
 function applyPayload(payload) {
   S.cur = payload;
   if (S.pending) {
+    if (S.pending.keys) S.cur.exam.keys = S.pending.keys;
     if (S.pending.info) Object.assign(S.cur.exam.info, S.pending.info);
     if (S.pending.questions) S.cur.exam.questions = S.pending.questions;
     if (S.pending.key) S.cur.exam.key = S.pending.key;
@@ -77,6 +86,7 @@ function queueSave(patch, delay = 600) {
   if (patch.info) S.pending.info = Object.assign(S.pending.info || {}, patch.info);
   if (patch.questions) S.pending.questions = patch.questions;
   if (patch.key) S.pending.key = patch.key;
+  if (patch.keys) S.pending.keys = patch.keys;
   setSaved('Kaydediliyor…');
   clearTimeout(S.saveTimer);
   S.saveTimer = setTimeout(flushSave, delay);
@@ -177,7 +187,7 @@ function stepState(n) {
   switch (n) {
     case 1: return [Boolean(e.info.ders_kodu || e.info.ders_adi), [e.info.ders_kodu, c.exam.info.tarih ? dateTR(e.info.tarih) : ''].filter(Boolean).join(', ') || 'Ders, tarih, saat'];
     case 2: return [true, `${e.questions.length} soru, ${total} puan`];
-    case 3: { const m = e.key.filter((k) => !k).length; return [m === 0, m === 0 ? 'Tamam' : `${m} soru işaretlenmedi`]; }
+    case 3: { const m = (BKS() ? Array.from(BKS()) : ['']).reduce((a, b) => a + keyOf(b).filter((k) => !k).length, 0); return [m === 0, m === 0 ? 'Tamam' : `${m} soru işaretlenmedi`]; }
     case 4: return [e.roster.length > 0, e.roster.length ? `${e.roster.length} öğrenci` : 'İsteğe bağlı'];
     case 5: return [c.n_papers > 0, c.n_papers ? `${c.n_papers} kâğıt okundu` : 'Henüz kâğıt yok'];
     default: return [Boolean(S.exported), S.exported ? 'Oluşturuldu' : ''];
@@ -254,13 +264,14 @@ function stepQuestions() {
   return `<div class="cols wide-left"><div>
     <div class="card"><h2>Soru yapısı</h2>
       <p class="lead">Soru sayısını değiştirdiğinizde öğrenci formu da cevap anahtarı şablonu da kendiliğinden yeniden düzenlenir.</p>
-      ${locked ? '<div class="notice warn">Bu sınav için kâğıt okundu. Soru sayısı, şık sayısı, soru türü ve numara hanesi artık değiştirilemez; puanları değiştirebilirsiniz. Yapıyı değiştirmek için “Kâğıtlar” adımında okunan kâğıtları silin.</div>' : ''}
+      ${locked ? '<div class="notice warn">Bu sınav için kâğıt okundu. Soru sayısı, şık sayısı, soru türü, numara hanesi ve kitapçık türü artık değiştirilemez; puanları değiştirebilirsiniz. Yapıyı değiştirmek için “Kâğıtlar” adımında okunan kâğıtları silin.</div>' : ''}
       <div class="grid c3">
         <label class="f"><span>Soru sayısı (en fazla ${S.cur.capacity})</span>
           <span class="stepper"><button data-act="qcount" data-d="-1" ${dis} aria-label="Bir azalt">−</button><input type="number" id="qcount" min="1" max="${S.cur.capacity}" value="${n}" ${dis}><button data-act="qcount" data-d="1" ${dis} aria-label="Bir artır">+</button></span></label>
         <label class="f"><span>Çoktan seçmeli sorularda şık sayısı</span><select id="nopt" ${dis}>${[5, 4, 3, 2].map((k) => `<option value="${k}" ${k === e.n_options ? 'selected' : ''}>${k} (A–${'ABCDE'[k - 1]})</option>`).join('')}</select></label>
         <label class="f"><span>Öğrenci numarası kaç haneli?</span><input type="number" id="iddig" min="1" max="${S.app.max_id_digits}" value="${e.id_digits}" ${dis}></label>
-      </div></div>
+        <label class="f"><span>Kitapçık türü</span><select id="nbk" ${dis}>${[[1, 'Yok (tek tür)'], [2, 'A, B'], [3, 'A, B, C'], [4, 'A, B, C, D']].map(([v, t]) => `<option value="${v}" ${v === (e.booklets || 1) ? 'selected' : ''}>${t}</option>`).join('')}</select></label>
+      </div>${BKS() ? '<p class="muted small" style="margin-top:10px">Öğrenci formda kitapçık türünü işaretler; her kitapçığın cevap anahtarı “Cevap anahtarı” adımında ayrı girilir ve kâğıt kendi kitapçığının anahtarıyla puanlanır.</p>' : ''}</div>
     <div class="card"><h2>Sorular ve puanlar</h2>
       <p class="lead">Toplam <b id="ptotal">${fmt(S.cur.total_points)}</b> puan. Her sorunun türünü ve puanını ayrı ayrı belirleyebilirsiniz.</p>
       <div class="row" style="margin-bottom:10px">
@@ -300,26 +311,35 @@ function setQuestionCount(n) {
 
 // ---------------------------------------------------------------- 3: cevap anahtarı
 function keyRowHTML(q) {
-  const e = ex(), k = e.key[q] || '', opts = S.cur.layout.options[q];
+  const k = keyOf(curBk())[q] || '', opts = S.cur.layout.options[q];
   const cancelled = k === KEY_CANCEL;
   return `<div class="krow ${k ? '' : 'missing'}" data-krow="${q}"><span class="n">${q + 1}</span>
     ${Array.from(opts).map((ch) => `<button class="bub ${k === ch ? 'on' : ''}" data-act="key" data-q="${q}" data-ch="${ch}" aria-pressed="${k === ch}" aria-label="${q + 1}. soru ${ch}">${ch}</button>`).join('')}
     <button class="cancel ${cancelled ? 'on' : ''}" data-act="key" data-q="${q}" data-ch="${KEY_CANCEL}" title="İptal edilen soruda herkes tam puan alır">İptal</button></div>`;
 }
 function keyStatusHTML() {
-  const e = ex(), missing = [];
-  e.key.forEach((k, q) => { if (!k) missing.push(q + 1); });
-  const cancelled = e.key.filter((k) => k === KEY_CANCEL).length;
-  if (!missing.length) return `<div class="notice ok">Cevap anahtarı tamam: ${e.key.length} sorunun hepsi belirlendi${cancelled ? ` (${cancelled} soru iptal)` : ''}.</div>`;
-  return `<div class="notice warn">${missing.length} sorunun doğru cevabı belirlenmedi: ${missing.slice(0, 30).join(', ')}${missing.length > 30 ? ' …' : ''}</div>`;
+  const b = curBk(), key = keyOf(b), missing = [], pre = b ? `${b} kitapçığı: ` : '';
+  key.forEach((k, q) => { if (!k) missing.push(q + 1); });
+  const cancelled = key.filter((k) => k === KEY_CANCEL).length;
+  if (!missing.length) return `<div class="notice ok">${pre}${b ? 'c' : 'C'}evap anahtarı tamam: ${key.length} sorunun hepsi belirlendi${cancelled ? ` (${cancelled} soru iptal)` : ''}.</div>`;
+  return `<div class="notice warn">${pre}${missing.length} sorunun doğru cevabı belirlenmedi: ${missing.slice(0, 30).join(', ')}${missing.length > 30 ? ' …' : ''}</div>`;
+}
+function keyTabsHTML() {
+  if (!BKS()) return '';
+  const cur = curBk();
+  return `<div class="tabs" id="keytabs" style="margin-bottom:12px">${Array.from(BKS()).map((b) => {
+    const m = keyOf(b).filter((k) => !k).length;
+    return `<button class="${b === cur ? 'on' : ''}" data-act="key-bk" data-b="${b}">${b} kitapçığı ${m ? `<span class="muted small">(${m} eksik)</span>` : '✓'}</button>`;
+  }).join('')}</div>`;
 }
 function stepKey() {
-  const e = ex(), n = e.key.length, rows = S.cur.layout.rows;
+  const e = ex(), bk = curBk(), n = keyOf(bk).length, rows = S.cur.layout.rows;
+  const hasImg = bk ? (S.cur.key_images || {})[bk] : S.cur.has_key_image;
   const notes = S.keyNotes.length ? `<div class="notice warn">Okuma sırasında dikkat edilmesi gerekenler:<ul>${S.keyNotes.map((t) => `<li>${esc(t)}</li>`).join('')}</ul></div>` : '';
-  const img = S.cur.has_key_image ? `<div class="card"><h2>Yüklenen cevap anahtarı</h2><p class="lead">Programın okuduğu sayfa. Soldaki işaretlerle karşılaştırın.</p>
-      <div class="preview"><img alt="Yüklenen cevap anahtarı" ${imgAttr(eurl('/key.jpg?v=' + encodeURIComponent(e.updated)))}></div></div>` : '';
+  const img = hasImg ? `<div class="card"><h2>Yüklenen cevap anahtarı${bk ? ' – ' + bk + ' kitapçığı' : ''}</h2><p class="lead">Programın okuduğu sayfa. Soldaki işaretlerle karşılaştırın.</p>
+      <div class="preview"><img alt="Yüklenen cevap anahtarı" ${imgAttr(eurl('/key.jpg?booklet=' + bk + '&v=' + encodeURIComponent(e.updated)))}></div></div>` : '';
   return `<div class="card"><h2>Cevap anahtarını yükleyin</h2>
-      <p class="lead">“Sorular ve formlar” adımındaki cevap anahtarı şablonunu yazdırıp doğru şıkları doldurun, sonra taranmış PDF'ini ya da fotoğrafını buraya bırakın. İsterseniz hiç dosya yüklemeden aşağıdaki yuvarlaklara tıklayarak da girebilirsiniz.</p>
+      <p class="lead">“Sorular ve formlar” adımındaki cevap anahtarı şablonunu yazdırıp doğru şıkları doldurun, sonra taranmış PDF'ini ya da fotoğrafını buraya bırakın. İsterseniz hiç dosya yüklemeden aşağıdaki yuvarlaklara tıklayarak da girebilirsiniz.${bk ? ' <b>Her kitapçık türü için ayrı şablon doldurun ve sağ üstte kitapçık türünü işaretleyin;</b> program her sayfayı kendi kitapçığına kaydeder. Hepsini tek PDF olarak da yükleyebilirsiniz.' : ''}</p>
       ${BK ? `<div class="drop"><strong>Doldurduğunuz şablonun fotoğrafını çekin</strong><span class="muted">Kâğıdı düz bir yere koyun; dört köşedeki kareler görünsün. PDF, fotoğraf ya da Excel / CSV dosyası da seçebilirsiniz.</span><br>
         <label class="btn primary">Kamerayla çek<input type="file" data-file="key" accept="image/*" capture="environment" hidden></label>
         <label class="btn">Dosya seç<input type="file" data-file="key" accept="image/*,application/pdf,.pdf,.xlsx,.xlsm,.csv,.txt" hidden></label>` : `<div class="drop" data-drop="key"><strong>Cevap anahtarı dosyasını buraya sürükleyin</strong><span class="muted">Doldurulmuş şablon: PDF, JPG, PNG, TIFF. Ya da Excel / CSV: her satırda soru numarası ve doğru şık (isterseniz üçüncü sütunda puan).</span><br>
@@ -327,6 +347,7 @@ function stepKey() {
         <button class="btn" data-act="form" data-kind="key">Şablonu aç (PDF)</button></div>
       ${notes}</div>
     <div class="cols"><div class="card"><h2>Doğru cevaplar</h2>
+      ${keyTabsHTML()}
       <p class="lead">Okunan anahtar burada görünür. Yanlış okunan ya da boş kalan soruyu tıklayarak düzeltin. “İptal” seçilen soruda bütün öğrenciler tam puan alır.</p>
       <div id="keystatus">${keyStatusHTML()}</div>
       <div style="overflow:auto"><div class="keygrid" style="grid-template-rows:repeat(${rows}, auto)">${Array.from({ length: n }, (_, q) => keyRowHTML(q)).join('')}</div></div>
@@ -384,11 +405,11 @@ const extMax = () => Number(($('#ext-max') || {}).value) || 100;
 function stepPapers() {
   if (BK) {
     return `<div class="card"><h2>Sınav kâğıtlarını okutun</h2>
-      <p class="lead">Kâğıdı düz ve aydınlık bir yere koyup tam üstünden çekin; dört köşedeki siyah kareler fotoğrafta görünmeli. Her kâğıt çekilir çekilmez okunur. Çok kâğıt varsa telefonun belge tarayıcısıyla tek PDF yapıp “Dosya seç” ile yükleyebilirsiniz.</p>
+      <p class="lead">Alttaki <b>Kâğıt çek</b> düğmesiyle kâğıtları arka arkaya çekin; hepsi bu sınava eklenir, her kâğıt çekilir çekilmez okunur. Kâğıdı düz ve aydınlık bir yere koyup tam üstünden çekin; dört köşedeki siyah kareler görünmeli. Çok kâğıt varsa telefonun belge tarayıcısıyla tek PDF yapıp buradan yükleyebilirsiniz.</p>
       <div class="drop">
-        <label class="btn primary big">Kamerayla çek<input type="file" data-file="papers" accept="image/*" capture="environment" hidden></label>
         <label class="btn big">Dosya ya da galeriden seç<input type="file" data-file="papers" multiple accept="image/*,application/pdf,.pdf" hidden></label></div>
-    </div><div id="pz">${papersZoneHTML()}</div>${navFoot()}`;
+    </div><div id="pz">${papersZoneHTML()}</div>${navFoot()}
+    <div class="snapbar"><label class="btn primary big">Kâğıt çek<input type="file" data-file="papers" accept="image/*" capture="environment" hidden></label></div>`;
   }
   return `<div class="card"><h2>Sınav kâğıtlarını yükleyin</h2>
       <p class="lead">Bütün sınıfı tek PDF olarak, her öğrenciyi ayrı dosya olarak ya da telefonla çekilmiş fotoğraflar olarak yükleyebilirsiniz. Dosyalar yüklenir yüklenmez okunur. Fotoğrafta kâğıdın dört köşesi görünmeli.</p>
@@ -435,7 +456,7 @@ function papersZoneHTML() {
         <button class="btn small danger" data-act="papers-clear" ${P.busy ? 'disabled' : ''}>Tümünü sil</button></div>
       <div class="scroll" style="max-height:560px"><table><thead><tr><th>Öğrenci no</th><th>Adı soyadı</th><th class="c">Doğru</th><th class="c">Yanlış</th><th class="c">Boş</th><th class="r">Puan</th><th>Durum</th></tr></thead><tbody>
       ${rows.map((r) => `<tr class="clickable" data-act="review" data-id="${r.id}" tabindex="0">
-        <td class="num"><b>${esc(r.student_no || '—')}</b></td><td>${esc(r.name) || '<span class="muted">—</span>'}</td>
+        <td class="num"><b>${esc(r.student_no || '—')}</b></td><td>${esc(r.name) || '<span class="muted">—</span>'}${r.booklet ? ` <span class="tag ${r.booklet_guessed ? 'warn' : 'info'}" title="Kitapçık türü${r.booklet_guessed ? ' (kâğıtta okunamadı, tahmin)' : ''}">${r.booklet}</span>` : ''}</td>
         <td class="c num">${r.dogru}</td><td class="c num">${r.yanlis}</td><td class="c num">${r.bos}</td><td class="r num"><b>${fmt(r.total)}</b></td>
         <td>${r.needs_review ? `<span class="tag warn" title="${esc(r.flags.join('\n'))}">Kontrol edin: ${esc(r.flags[0])}${r.flags.length > 1 ? ` (+${r.flags.length - 1})` : ''}</span>` : (r.flags.length ? '<span class="tag ok">Kontrol edildi</span>' : '<span class="tag ok">Sorunsuz</span>')}</td></tr>`).join('') || '<tr><td colspan="7" class="muted">Bu ölçüte uyan kâğıt yok.</td></tr>'}
       </tbody></table></div><p class="muted small" style="margin-top:8px">Bir satıra tıklayınca taranan kâğıt açılır; işaretleri kâğıdın üzerinde görüp düzeltebilirsiniz.</p></div>`;
@@ -524,6 +545,8 @@ function renderReview() {
           <label class="f"><span>Öğrenci no</span><input type="text" id="rv-no" inputmode="numeric" value="${esc(p.student_no)}"></label>
           <label class="f"><span>Adı soyadı ${p.name_from_roster ? '(sınıf listesinden)' : ''}</span><input type="text" id="rv-name" value="${esc(p.name)}"></label>
         </div>
+        ${S.rv.booklets ? `<h3>Kitapçık türü</h3><div class="row" style="gap:8px">${Array.from(S.rv.booklets).map((b) => `<button class="bub ${p.booklet === b ? 'on' : ''}" data-act="rv-booklet" data-b="${b}" aria-pressed="${p.booklet === b}" aria-label="${b} kitapçığı">${b}</button>`).join('')}</div>
+          ${p.booklet_guessed ? '<p class="muted small" style="margin-top:6px">Kâğıtta kitapçık türü okunamadı; cevaplara en çok uyan seçildi. Doğrusuna dokunun.</p>' : ''}` : ''}
         ${p.suggest_no ? `<div class="notice info" style="margin-top:10px">Sınıf listesinde buna çok yakın bir numara var. <button class="btn small" data-act="rv-suggest" data-no="${esc(p.suggest_no)}">Numarayı ${esc(p.suggest_no)} yap</button></div>` : ''}
         <h3>Cevaplar</h3>
         <p class="muted small" style="margin-bottom:8px">Yeşil: doğru. Kırmızı: yanlış. Sarı: silik ya da şüpheli işaret. Kesikli yeşil: doğru şık. Bir yuvarlağa tıklayarak öğrencinin cevabını değiştirin; işaretli yuvarlağa yeniden tıklarsanız soru boş sayılır.</p>
@@ -551,7 +574,7 @@ function stepReport() {
   if (P.busy) problems.push(['warn', 'Okuma sürüyor; bitmesini bekleyin.']);
   if (s.needs_review) problems.push(['warn', `${s.needs_review} kâğıtta kontrol bekleyen uyarı var. Raporu şimdi de oluşturabilirsiniz; bu kâğıtlar raporda “Kontrol önerilir” notuyla çıkar.`]);
   if (P.problems.length) problems.push(['warn', `${P.problems.length} sayfa okunamadı ve rapora girmedi.`]);
-  (s.key_suspects || []).forEach((k) => problems.push(['warn', `${k.q}. soru: ${k.note}.`]));
+  (s.key_suspects || []).forEach((k) => problems.push(['warn', `${k.label || (k.q + '. soru')}: ${k.note}.`]));
   const blocked = !P.rows.length || s.key_problems.length > 0 || P.busy;
   const x = S.exported;
   const done = x ? `<div class="notice ok"><b>Rapor hazır:</b> ${esc(x.name)}${pathLine(x)}
@@ -568,7 +591,10 @@ function stepReport() {
       ${s.roster ? `<label class="row" style="margin:12px 0"><input type="checkbox" id="inc-absent" ${S.includeAbsent ? 'checked' : ''}> Sınıf listesinde olup kâğıdı bulunmayan öğrencileri de “Kâğıt yok” notuyla listele</label>` : ''}
       <div class="row" style="margin-top:14px"><button class="btn go" data-act="export" ${blocked ? 'disabled' : ''}>Excel raporunu oluştur</button>
         ${s.needs_review ? '<button class="btn" data-act="review-first">Önce uyarıları incele</button>' : ''}</div>
-      ${done}</div>${navFoot()}`;
+      ${done}</div>
+    ${P.rows.length ? `<div class="card"><h2>Kâğıt görüntüleri</h2>
+      <p class="lead">Okunan her kâğıdın görüntüsü “öğrenci no - adı soyadı” adıyla tek klasörde toplanır${BK ? ' ve zip dosyası olarak verilir' : '; klasör bu sınavın çıktı klasöründe durur'}. İtirazda ya da arşivlemede aranan kâğıt kolayca bulunur.</p>
+      <button class="btn" data-act="images-export">${BK ? 'Kâğıt görüntülerini indir (zip)' : 'Kâğıt görüntülerini klasöre çıkar'}</button></div>` : ''}${navFoot()}`;
 }
 
 // ---------------------------------------------------------------- çizim
@@ -800,6 +826,33 @@ function weightSum() {
 }
 
 // ---------------------------------------------------------------- ayarlar
+function formCardHTML() {
+  const st = S.set, f = st.form, M = S.setMeta || {}, logos = M.logos || {};
+  const logo = (side, label) => `<div class="logo-slot"><span class="small muted">${label}</span>
+      ${logos[side] ? `<img alt="${label} logo" ${imgAttr('/api/settings/logo.jpg?side=' + side + '&v=' + logos[side])}>` : '<div class="logo-empty">Logo yok</div>'}
+      <div class="row"><label class="btn small">${logos[side] ? 'Değiştir' : 'Logo yükle'}<input type="file" data-file="logo-${side}" accept="image/png,image/jpeg,.png,.jpg,.jpeg" hidden></label>
+        ${logos[side] ? `<button class="btn small danger" data-act="logo-del" data-side="${side}">Kaldır</button>` : ''}</div></div>`;
+  return `<div class="card"><h2>Cevap kâğıdı şablonu</h2>
+      <p class="lead">Öğrenci cevap formunun başlığı, bilgi alanları, kuralları ve logoları. Buradaki ayarlar bundan sonra üretilen bütün formlara uygulanır. Okuma düzenini değiştirmez; daha önce basılmış formlar okunmaya devam eder.</p>
+      <div class="grid c2">
+        <label class="f"><span>Üst başlık (boşsa sınav bilgilerindeki üniversite / okul yazılır)</span><input type="text" data-sf="header1" maxlength="110" value="${esc(f.header1)}" placeholder="ör. … ÜNİVERSİTESİ"></label>
+        <label class="f"><span>İkinci başlık (boşsa bölüm – program yazılır)</span><input type="text" data-sf="header2" maxlength="110" value="${esc(f.header2)}" placeholder="ör. … Meslek Yüksekokulu"></label>
+        <label class="f"><span>Form başlığı</span><input type="text" data-sf="title" maxlength="60" value="${esc(f.title)}" placeholder="ÖĞRENCİ CEVAP FORMU"></label>
+      </div>
+      <h3 style="margin-top:16px">Bilgi kutusundaki alanlar <span class="muted small">(en fazla ${M.form_max_fields || 6})</span></h3>
+      <div class="row" style="gap:6px 18px">${(M.form_fields || []).map(([k, t]) => `<label class="row" style="gap:8px"><input type="checkbox" data-ff="${k}" ${f.fields.includes(k) ? 'checked' : ''}> ${t}</label>`).join('')}</div>
+      <h3 style="margin-top:16px">İşaretleme kuralları <span class="muted small">(her satır bir kural, en fazla 6; boş bırakırsanız varsayılan metin basılır)</span></h3>
+      <textarea data-sf="rules" rows="5" style="width:100%" placeholder="Kurşun kalemle, yuvarlağın içini tamamen doldurunuz.">${esc((f.rules || []).join('\n'))}</textarea>
+      <h3 style="margin-top:16px">Logolar</h3>
+      <div class="row" style="gap:24px;align-items:flex-start">${logo('sol', 'Sol üst')}${logo('sag', 'Sağ üst')}</div>
+      <h3 style="margin-top:16px">Yeni sınavlarda</h3>
+      <div class="grid c3">
+        <label class="f"><span>Öğrenci numarası kaç haneli?</span><input type="number" min="1" max="${S.app.max_id_digits}" data-st="id_digits" value="${esc(st.id_digits)}"></label>
+        <label class="f"><span>Kitapçık türü</span><select data-st="booklets">${[[1, 'Yok (tek tür)'], [2, 'A, B'], [3, 'A, B, C'], [4, 'A, B, C, D']].map(([v, t]) => `<option value="${v}" ${Number(st.booklets) === v ? 'selected' : ''}>${t}</option>`).join('')}</select></label>
+      </div>
+      <p class="muted small" style="margin-top:8px">Formdaki numara kutuları tam bu hane sayısı kadar olur. Her sınavda “Sorular ve formlar” adımından ayrıca değiştirilebilir.</p>
+      <div class="row" style="margin-top:14px"><button class="btn primary" data-act="st-save">Ayarları kaydet</button><button class="btn" data-act="st-sample">Örnek formu aç (PDF)</button></div></div>`;
+}
 function settingsHTML() {
   const st = S.set;
   if (!st) return '<div class="home"><p class="boot">Yükleniyor…</p></div>';
@@ -808,6 +861,7 @@ function settingsHTML() {
     <div class="home-head"><div class="brand"><img src="${ICON}" alt=""><div><h1>Ayarlar</h1>
       <div class="muted small">Sınav ağırlıkları, geçme kuralları ve harf notu tablosu. Değişiklikler bütün derslerin not hesabına uygulanır.</div></div></div>
       <div class="spacer"></div><button class="btn" data-act="grades">Ders notları</button><button class="btn" data-act="home">Bütün sınavlar</button></div>
+    ${formCardHTML()}
     <div class="card"><h2>Sınav ağırlıkları (%)</h2>
       <p class="lead">Başarı notu bu ağırlıklarla hesaplanır. Bir dersin ağırlıkları farklıysa “Ders notları” ekranında yalnızca o ders için değiştirebilirsiniz.</p>
       <div class="row">${W_KEYS.map(([k, t]) => `<label class="f" style="width:240px"><span>${t}</span><input type="number" min="0" max="100" step="any" data-sw="${k}" value="${esc(st.weights[k])}"></label>`).join('')}
@@ -837,7 +891,7 @@ async function openSettings() {
   await flushSave(); stopPoll();
   S.cur = null; S.view = 'settings'; S.set = null; S.backup = null;
   render(); window.scrollTo(0, 0);
-  S.set = (await api('GET', '/api/settings')).settings; render();
+  setSettings(await api('GET', '/api/settings')); render();
 }
 function settingsSum() {
   const el = $('#sw-sum'); if (!el || !S.set) return;
@@ -851,13 +905,17 @@ async function uploadTo(path, file) {
 }
 async function handleFiles(kind, files) {
   files = Array.from(files || []);
+  if (kind.startsWith('logo-') && files.length) {
+    try { S.setMeta.logos = (await api('POST', '/api/settings/logo?side=' + kind.slice(5), files[0])).logos; render(); toast('Logo yüklendi.', 'ok'); } catch (e) { fail(e); }
+    return;
+  }
   if (kind === 'restore' && files.length) {
     if (!await confirmBox('Yedek yüklensin mi?', 'Yedekteki sınavlar buradaki verilere eklenir; aynı sınav burada da varsa yedekteki hâli üzerine yazılır.', 'Yedeği yükle')) return;
     try {
       toast('Yedek yükleniyor…');
       const out = await api('POST', '/api/backup/restore', files[0]);
       toast(`Yedek yüklendi: ${out.exams} sınav var.`, 'ok');
-      if (S.view === 'settings') { S.set = (await api('GET', '/api/settings')).settings; render(); }
+      if (S.view === 'settings') { setSettings(await api('GET', '/api/settings')); render(); }
     } catch (e) { fail(e); }
     return;
   }
@@ -866,8 +924,10 @@ async function handleFiles(kind, files) {
   try {
     if (kind === 'key') {
       toast('Cevap anahtarı okunuyor…');
-      const out = BK ? await BK.readKey(S.cur.id, files[0]) : await uploadTo('/key/upload', files[0]);
+      const out = BK ? await BK.readKey(S.cur.id, files[0], curBk())
+        : await api('POST', eurl(`/key/upload?name=${encodeURIComponent(files[0].name)}&booklet=${curBk()}`), files[0]);
       applyPayload(out.exam); S.keyNotes = out.notes || [];
+      if (out.booklet) S.kb = out.booklet;
       render();
       toast(out.empty.length ? `Anahtar okundu; ${out.empty.length} soru boş kaldı, kontrol edin.` : 'Cevap anahtarı okundu. Ekrandaki işaretleri kontrol edin.', out.empty.length ? '' : 'ok');
     } else if (kind === 'scores') {
@@ -900,6 +960,7 @@ async function handleFiles(kind, files) {
 
 async function openForm(kind) {
   await flushSave();
+  if (kind === 'filled-key' && BKS()) kind += '&booklet=' + curBk();
   try {
     if (BK) {
       toast('PDF hazırlanıyor…');
@@ -960,13 +1021,28 @@ const A = {
   'st-letter-del': (el) => { S.set.letters.splice(Number(el.dataset.i), 1); render(); },
   'st-save': async () => {
     const { courses, ...body } = S.set; void courses;
-    S.set = (await api('PUT', '/api/settings', body)).settings; render(); toast('Ayarlar kaydedildi.', 'ok');
+    setSettings(await api('PUT', '/api/settings', body)); render(); toast('Ayarlar kaydedildi.', 'ok');
   },
   'st-reset': async () => {
     if (!await confirmBox('Varsayılanlara dönülsün mü?', 'Ağırlıklar, geçme kuralları ve harf notu tablosu yönetmelikteki varsayılan değerlere döner. Derslere özel ağırlıklar korunur.', 'Varsayılanlara dön')) return;
-    S.set = (await api('POST', '/api/settings/reset')).settings; render(); toast('Varsayılan ayarlar yüklendi.', 'ok');
+    setSettings(await api('POST', '/api/settings/reset')); render(); toast('Varsayılan ayarlar yüklendi.', 'ok');
   },
   dl: (el) => BK.download(el.dataset.url),
+  'logo-del': async (el) => { S.setMeta.logos = (await api('DELETE', '/api/settings/logo?side=' + el.dataset.side)).logos; render(); },
+  'st-sample': async () => {
+    const { courses, ...body } = S.set; void courses;
+    setSettings(await api('PUT', '/api/settings', body));          // örnek, kaydedilmiş ayarlarla üretilir
+    render();
+    if (BK) return BK.download('/api/settings/form.pdf');
+    const r = await fetch(withToken('/api/settings/form.pdf'));
+    if (!r.ok) throw new Error((await r.json().catch(() => ({}))).error || 'PDF üretilemedi.');
+    window.open(URL.createObjectURL(await r.blob()), '_blank');
+  },
+  'images-export': async () => {
+    if (BK) { toast('Kâğıt görüntüleri hazırlanıyor…'); return BK.download(eurl('/images.zip')); }
+    const out = await api('POST', eurl('/images/export'));
+    toast(`${out.count} kâğıt görüntüsü kaydedildi: ${out.path}`, 'ok');
+  },
   backup: async () => { toast('Yedek alınıyor…'); S.backup = await api('POST', '/api/backup'); render(); toast('Yedek alındı.', 'ok'); },
   'rep-tab': (el) => { S.rep.tab = el.dataset.tab; $('#rep-body').innerHTML = repBodyHTML(); },
   'rep-sort': (el) => {
@@ -1005,14 +1081,16 @@ const A = {
     return saveNow({ questions: qs });
   },
   key: (el) => {
-    const q = Number(el.dataset.q), ch = el.dataset.ch, key = ex().key.slice();
+    const q = Number(el.dataset.q), ch = el.dataset.ch, b = curBk(), key = keyOf(b).slice();
     key[q] = key[q] === ch ? '' : ch;
-    ex().key = key;
+    setKeyLocal(b, key);
     const row = $(`[data-krow="${q}"]`); if (row) row.outerHTML = keyRowHTML(q);
     const st = $('#keystatus'); if (st) st.innerHTML = keyStatusHTML();
-    queueSave({ key }, 350);
+    const tabs = $('#keytabs'); if (tabs) tabs.outerHTML = keyTabsHTML();
+    queueSave(keyPatch(b, key), 350);
   },
-  'key-clear': async () => { if (await confirmBox('Cevap anahtarı temizlensin mi?', 'Bütün soruların doğru cevabı silinir.', 'Temizle', true)) { S.keyNotes = []; return saveNow({ key: ex().key.map(() => '') }); } },
+  'key-bk': async (el) => { await flushSave(); S.kb = el.dataset.b; S.keyNotes = []; render(); },
+  'key-clear': async () => { if (await confirmBox('Cevap anahtarı temizlensin mi?', 'Bütün soruların doğru cevabı silinir.', 'Temizle', true)) { S.keyNotes = []; return saveNow(keyPatch(curBk(), ex().key.map(() => ''))); } },
   'roster-paste': async () => {
     const text = $('#roster-text').value;
     if (!text.trim()) return toast('Önce listeyi kutuya yapıştırın.', 'bad');
@@ -1040,6 +1118,7 @@ const A = {
     return rvUpdate({ answers: ans });
   },
   'rv-suggest': (el) => rvUpdate({ student_no: el.dataset.no }),
+  'rv-booklet': (el) => rvUpdate({ booklet: el.dataset.b }),
   'rv-done': async () => {
     const cont = S.rvFlagged;
     if (S.rv.paper.flags.length) await rvUpdate({ reviewed: true });
@@ -1080,6 +1159,7 @@ document.addEventListener('input', (ev) => {
   if (t.dataset.gw !== undefined && S.gr) { S.gr.w[t.dataset.gw] = t.value === '' ? 0 : Number(t.value); weightSum(); return; }
   if (t.dataset.sw !== undefined && S.set) { S.set.weights[t.dataset.sw] = t.value === '' ? 0 : Number(t.value); settingsSum(); return; }
   if (t.dataset.li !== undefined && S.set) { const v = t.value; S.set.letters[Number(t.dataset.li)][Number(t.dataset.lc)] = t.dataset.lc === '1' ? v : (v === '' ? 0 : Number(v)); return; }
+  if (t.dataset.sf !== undefined && S.set) { S.set.form[t.dataset.sf] = t.dataset.sf === 'rules' ? t.value.split('\n') : t.value; return; }
   if (t.dataset.st !== undefined && S.set && t.type !== 'checkbox' && t.tagName !== 'SELECT') { S.set[t.dataset.st] = t.value === '' ? 0 : Number(t.value); return; }
   if (t.id === 'gr-sq' && S.gr) {
     S.gr.sq = t.value; clearTimeout(S.gr.timer);
@@ -1117,11 +1197,19 @@ document.addEventListener('change', (ev) => {
   }
   if (t.id === 'gr-course' && S.gr) { S.gr.key = t.value; S.gr.program = ''; S.gr.exported = null; loadCourse().then(render).catch(fail); return; }
   if (t.id === 'gr-program' && S.gr) { S.gr.program = t.value; S.gr.exported = null; loadCourse().then(render).catch(fail); return; }
+  if (t.dataset.ff !== undefined && S.set) {
+    const all = ((S.setMeta || {}).form_fields || []).map(([k]) => k), max = (S.setMeta || {}).form_max_fields || 6;
+    const on = new Set(S.set.form.fields); if (t.checked) on.add(t.dataset.ff); else on.delete(t.dataset.ff);
+    if (on.size > max) { t.checked = false; toast(`Bilgi kutusuna en fazla ${max} alan sığar.`, 'bad'); return; }
+    S.set.form.fields = all.filter((k) => on.has(k)); return;
+  }
+  if (t.dataset.sf !== undefined && S.set) { S.set.form[t.dataset.sf] = t.dataset.sf === 'rules' ? t.value.split('\n') : t.value; return; }
   if (t.dataset.st !== undefined && S.set) { S.set[t.dataset.st] = t.type === 'checkbox' ? t.checked : Number(t.value); return; }
   if (!S.cur) return;
   if (t.dataset.info !== undefined && t.tagName === 'SELECT') { ex().info[t.dataset.info] = t.value; queueSave({ info: { [t.dataset.info]: t.value } }, 50); return; }
   if (t.id === 'qcount') return void setQuestionCount(t.value);
   if (t.id === 'nopt') return void saveNow({ n_options: Number(t.value) });
+  if (t.id === 'nbk') return void saveNow({ booklets: Number(t.value) || 1 });
   if (t.id === 'iddig') return void saveNow({ id_digits: Math.max(1, Math.min(S.app.max_id_digits, Number(t.value) || 9)) });
   if (t.id === 'only-review') { S.onlyReview = t.checked; return refreshPapersZone(); }
   if (t.id === 'ext-max' && (ex().scores || []).length) {

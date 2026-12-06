@@ -5,6 +5,7 @@ import datetime as _dt
 import json
 import mimetypes
 import os
+import shutil
 import re
 import secrets
 import socket
@@ -24,7 +25,8 @@ from . import excel, formpdf, grades, grading as G, importers, layout as L, mode
 from . import settings as ST
 import numpy as np
 
-from .store import Conflict, InlineReader, NotFound, Reader, Store, key_from_image, read_key_file, safe_name
+from .store import (Conflict, InlineReader, NotFound, Reader, Store, key_from_image, key_image_name, read_key_file,
+                    safe_name)
 
 MAX_BODY = 400 * 1024 * 1024
 
@@ -119,6 +121,8 @@ class App:
         r("PUT", r"/api/exams/(?P<eid>[^/]+)/roster", self.roster_put)
         r("POST", r"/api/exams/(?P<eid>[^/]+)/papers/upload", self.papers_upload)
         r("POST", r"/api/exams/(?P<eid>[^/]+)/papers/begin", self.papers_begin)
+        r("POST", r"/api/exams/(?P<eid>[^/]+)/images/export", self.images_export)
+        r("GET", r"/api/exams/(?P<eid>[^/]+)/images\.zip", self.images_zip)
         r("POST", r"/api/exams/(?P<eid>[^/]+)/papers/page", self.papers_page)
         r("POST", r"/api/exams/(?P<eid>[^/]+)/papers/end", self.papers_end)
         r("POST", r"/api/exams/(?P<eid>[^/]+)/key/page", self.key_page)
@@ -141,6 +145,10 @@ class App:
         r("GET", r"/api/settings", self.settings_get)
         r("PUT", r"/api/settings", self.settings_put)
         r("POST", r"/api/settings/reset", self.settings_reset)
+        r("POST", r"/api/settings/logo", self.logo_post)
+        r("DELETE", r"/api/settings/logo", self.logo_delete)
+        r("GET", r"/api/settings/logo\.jpg", self.logo_get)
+        r("GET", r"/api/settings/form\.pdf", self.settings_form_pdf)
         r("POST", r"/api/backup", self.backup)
         r("GET", r"/api/grades", self.grades_list)
         r("GET", r"/api/grades/course", self.grades_course)
@@ -199,7 +207,7 @@ class App:
         return {"name": APP_NAME, "version": __version__, "data_root": self.store.root, "web": self.web,
                 "can_open": os.name == "nt" and not os.environ.get("SINAVDEG_NO_OPEN"),
                 "sinav_turleri": M.SINAV_TURLERI, "unvanlar": M.UNVANLAR, "info_fields": M.INFO_FIELDS,
-                "max_id_digits": L.MAX_ID_DIGITS}
+                "max_id_digits": L.MAX_ID_DIGITS, "max_booklets": L.MAX_BOOKLETS}
 
     # ------------------------------------------------------------ sınavlar
     def exams_list(self, rq):
@@ -217,10 +225,14 @@ class App:
         if body.get("external"):
             eid, _ = self.store.create_exam(info=info, external=True)
             return self._exam_payload(eid)
+        st = ST.load(self.store.root)                 # hane ve kitapçık sayısı verilmediyse Ayarlar'daki değerler
         eid, _ = self.store.create_exam(info=info,
                                         n_questions=int(body.get("n_questions") or 20),
                                         n_options=int(body.get("n_options") or 5),
-                                        id_digits=int(body.get("id_digits") or 9))
+                                        id_digits=int(body.get("id_digits") or st.get("id_digits") or 9))
+        booklets = int(body.get("booklets") or st.get("booklets") or 1)
+        if booklets > 1:
+            self.store.update_definition(eid, {"booklets": booklets})
         return self._exam_payload(eid)
 
     def exam_copy(self, rq, eid):
@@ -228,7 +240,8 @@ class App:
         if ex.get("external"):
             new_id, _ = self.store.create_exam(info=ex["info"], external=True)
             return self._exam_payload(new_id)
-        base = {k: ex[k] for k in ("info", "n_options", "id_digits", "questions", "roster") if k in ex}
+        base = {k: ex[k] for k in ("info", "n_options", "id_digits", "questions", "roster", "booklets") if k in ex}
+        base["keys"] = {}
         base["key"] = [""] * len(ex["questions"])
         base["uid"] = base["created"] = base["updated"] = ""
         new_id, _ = self.store.create_exam(base=base)
@@ -252,6 +265,8 @@ class App:
             "total_points": M.total_points(ex),
             "key_problems": M.key_problems(ex),
             "has_key_image": os.path.isfile(self.store.page_path(eid, "anahtar.jpg")),
+            "booklets": M.booklet_letters(ex),
+            "key_images": {b: os.path.isfile(self.store.page_path(eid, key_image_name(b))) for b in M.booklet_letters(ex)},
             "n_papers": len(data["papers"]),
             "folder": self.store.exam_dir(eid),
         }
@@ -274,17 +289,36 @@ class App:
             raise HttpError(400, "Bu sınavın notları Excel'den aktarılıyor; form, cevap anahtarı ve okuma adımları yok.")
         return ex
 
-    def _form(self, eid: str, kind: str) -> tuple[bytes, str]:
+    def _logo_path(self, side: str) -> str:
+        return os.path.join(self.store.root, "sablon", "logo-sag.jpg" if side == "sag" else "logo-sol.jpg")
+
+    def _form_style(self) -> dict:
+        """Ayarlar'daki form şablonu: başlık satırları, bilgi alanları, kurallar ve varsa logo dosyaları."""
+        st = dict(ST.load(self.store.root).get("form") or {})
+        for side, name in (("sol", "logo_left"), ("sag", "logo_right")):
+            path = self._logo_path(side)
+            st[name] = path if os.path.isfile(path) else None
+        return st
+
+    def _pdf(self, ex: dict, kind: int = L.KIND_STUDENT, **kw) -> bytes:
+        return formpdf.build_form_pdf(ex, kind, style=self._form_style(), **kw)
+
+    def _form(self, eid: str, kind: str, booklet: str = "") -> tuple[bytes, str]:
         ex = self._optical(eid)
         title = M.exam_title(ex)
+        if not M.is_booklet(ex, booklet):
+            booklet = ""
         if kind == "key":
-            return formpdf.build_form_pdf(ex, L.KIND_KEY), f"{title} - Cevap Anahtarı Şablonu.pdf"
+            return self._pdf(ex, L.KIND_KEY), f"{title} - Cevap Anahtarı Şablonu.pdf"
         if kind == "filled-key":
             problems = M.key_problems(ex)
             if problems:
                 raise HttpError(400, "Cevap anahtarı tamamlanmadan dolu anahtar basılamaz. " + " ".join(problems))
-            marks = ["" if k == M.KEY_CANCEL else k for k in ex["key"]]
-            return formpdf.build_form_pdf(ex, L.KIND_KEY, marks=marks), f"{title} - Cevap Anahtarı.pdf"
+            marks = ["" if k == M.KEY_CANCEL else k for k in M.key_for(ex, booklet)]
+            if M.booklet_letters(ex) and not booklet:
+                booklet = "A"
+            return (self._pdf(ex, L.KIND_KEY, marks=marks, booklet=booklet),
+                    f"{title} - Cevap Anahtarı{' ' + booklet if booklet else ''}.pdf")
         if kind == "personal":
             if not ex.get("roster"):
                 raise HttpError(400, "Kişiye özel form için önce sınıf listesini yükleyin.")
@@ -293,12 +327,12 @@ class App:
             if bad:
                 raise HttpError(400, f"Sınıf listesindeki {len(bad)} numara {d} haneli değil (ör. {bad[0]}). "
                                      "Numara hane sayısını listeye göre ayarlayın.")
-            return (formpdf.build_form_pdf(ex, L.KIND_STUDENT, students=ex["roster"]),
+            return (self._pdf(ex, L.KIND_STUDENT, students=ex["roster"]),
                     f"{title} - Kişiye Özel Cevap Formları.pdf")
-        return formpdf.build_form_pdf(ex, L.KIND_STUDENT), f"{title} - Cevap Formu.pdf"
+        return self._pdf(ex, L.KIND_STUDENT), f"{title} - Cevap Formu.pdf"
 
     def form_pdf(self, rq, eid):
-        pdf, name = self._form(eid, rq.q("kind", "student"))
+        pdf, name = self._form(eid, rq.q("kind", "student"), rq.q("booklet", ""))
         return Raw(pdf, "application/pdf", name, inline=True)
 
     def form_png(self, rq, eid):
@@ -309,7 +343,7 @@ class App:
         return Raw(buf.tobytes(), "image/png")
 
     def form_save(self, rq, eid):
-        pdf, name = self._form(eid, rq.q("kind", "student"))
+        pdf, name = self._form(eid, rq.q("kind", "student"), rq.q("booklet", ""))
         path = _write_out(self.store, eid, name, pdf)
         return {"name": os.path.basename(path), "path": path, "opened": open_path(path)}
 
@@ -318,14 +352,14 @@ class App:
         name = rq.q("name", "anahtar.pdf")
         self._optical(eid)
         if os.path.splitext(name)[1].lower() in (".xlsx", ".xlsm", ".xls", ".csv", ".txt", ".tsv"):
-            return self._key_from_table(eid, name, rq.body())
-        out = read_key_file(self.store, eid, name, rq.body())
+            return self._key_from_table(eid, name, rq.body(), rq.q("booklet", ""))
+        out = read_key_file(self.store, eid, name, rq.body(), rq.q("booklet", ""))
         if not out.get("ok"):
             raise HttpError(400, "Cevap anahtarı okunamadı. " + out.get("error", ""))
         out["exam"] = self._exam_payload(eid)
         return out
 
-    def _key_from_table(self, eid: str, name: str, content: bytes) -> dict:
+    def _key_from_table(self, eid: str, name: str, content: bytes, booklet: str = "") -> dict:
         """Cevap anahtarını Excel / CSV dosyasından alır (soru no, cevap, isteğe bağlı puan)."""
         with self.store.lock:
             ex = self.store.load(eid)
@@ -334,13 +368,16 @@ class App:
                 key, points, notes = importers.key_from_file(name, content, spec)
             except ValueError as e:
                 raise HttpError(400, str(e))
-            ex["key"] = key
+            booklet = booklet if M.is_booklet(ex, booklet) else ("A" if M.booklet_letters(ex) else "")
+            M.set_key(ex, booklet, key)
+            if booklet:
+                notes.append(f"Anahtar {booklet} kitapçığına kaydedildi.")
             for q, pts in points.items():
                 ex["questions"][q]["points"] = float(pts)
             self.store.save(eid, ex)
         if points:
             notes.append(f"{len(points)} sorunun puanı da dosyadan alındı.")
-        return {"ok": True, "page": 0, "key": key, "status": [], "notes": notes,
+        return {"ok": True, "page": 0, "key": key, "status": [], "notes": notes, "booklet": booklet,
                 "empty": [q + 1 for q, k in enumerate(key) if not k], "exam": self._exam_payload(eid)}
 
     # ------------------------------------------------------------ dışarıdan not aktarma
@@ -386,7 +423,7 @@ class App:
         return self._scores_result(eid, scores, skipped, max_points)
 
     def key_image(self, rq, eid):
-        return self._send_page(eid, "anahtar.jpg")
+        return self._send_page(eid, key_image_name(rq.q("booklet", "")))
 
     # ------------------------------------------------------------ sınıf listesi
     def roster_upload(self, rq, eid):
@@ -427,6 +464,51 @@ class App:
         self.reader.enqueue(eid, name)
         return {"name": name}
 
+    # ------------------------------------------------------------ kâğıt görüntüleri (öğrenci adıyla, düzenli)
+    def _named_images(self, eid: str) -> list[tuple[str, str]]:
+        """Okunan kâğıtların görüntüleri: (dosya yolu, “öğrenci no - adı soyadı.jpg”)."""
+        _ex, rows, _data = self.store.rows(eid)
+        out, used = [], set()
+        for r in G.sort_rows(rows):
+            src = self.store.page_path(eid, r["id"] + ".jpg")
+            if not os.path.isfile(src):
+                continue
+            base = " - ".join(v for v in (r["student_no"] or "numarasız", r["name"]) if v)
+            if r.get("booklet"):
+                base += f" - {r['booklet']} kitapçığı"
+            name, k = safe_name(base + ".jpg"), 2
+            while name.lower() in used:
+                name, k = safe_name(f"{base} ({k}).jpg"), k + 1
+            used.add(name.lower())
+            out.append((src, name))
+        if not out:
+            raise HttpError(400, "Henüz okunmuş kâğıt yok.")
+        return out
+
+    def images_export(self, rq, eid):
+        """Kâğıt görüntülerini sınavın çıktı klasöründe “Kâğıt Görüntüleri” altına, öğrenci adıyla kaydeder."""
+        items = self._named_images(eid)
+        folder = os.path.join(self.store.sub(eid, "cikti"), "Kâğıt Görüntüleri")
+        os.makedirs(folder, exist_ok=True)
+        for old in os.listdir(folder):                 # önceki çıkarmadan kalanlar (numarası düzeltilmiş olabilir)
+            if old.lower().endswith(".jpg"):
+                try:
+                    os.remove(os.path.join(folder, old))
+                except OSError:
+                    pass
+        for src, name in items:
+            shutil.copyfile(src, os.path.join(folder, name))
+        return {"count": len(items), "path": folder, "opened": open_path(folder)}
+
+    def images_zip(self, rq, eid):
+        import io
+        ex = self.store.load(eid)
+        buf = io.BytesIO()
+        with zipfile.ZipFile(buf, "w", zipfile.ZIP_STORED) as z:
+            for src, name in self._named_images(eid):
+                z.write(src, name)
+        return Raw(buf.getvalue(), "application/zip", safe_name(f"{M.exam_title(ex)} - Kâğıt Görüntüleri.zip"))
+
     def papers_begin(self, rq, eid):
         """Sayfaları tek tek gönderilecek dosyayı kaydeder (tarayıcı içi sürüm)."""
         self._optical(eid)
@@ -452,7 +534,7 @@ class App:
     def key_page(self, rq, eid):
         self._optical(eid)
         img = rgba_to_bgr(rq.body(), self._int(rq, "w"), self._int(rq, "h"))
-        out = key_from_image(self.store, eid, img, self._int(rq, "page") or 1)
+        out = key_from_image(self.store, eid, img, self._int(rq, "page") or 1, rq.q("booklet", ""))
         if out.get("ok"):
             out["exam"] = self._exam_payload(eid)
         return out
@@ -494,7 +576,7 @@ class App:
                 "total_points": M.total_points(ex),
                 "key_problems": M.key_problems(ex),
                 "roster": len(ex.get("roster", [])),
-                "key_suspects": (G.item_stats(ex, rows)["suspects"]
+                "key_suspects": (G.key_suspects(ex, rows)
                                  if rows and not ex.get("external") and not M.key_problems(ex) else []),
             },
         }
@@ -513,7 +595,8 @@ class App:
                 review = [x["id"] for x in G.sort_rows(rows) if x["needs_review"]]
                 i = order.index(pid)
                 return {"paper": {**r, "fills": p.get("fills", []), "no_raw": p.get("no_raw", "")},
-                        "key": ex.get("key", []),
+                        "key": M.key_for(ex, r.get("booklet", "")),
+                        "booklets": M.booklet_letters(ex),
                         "prev": order[i - 1] if i > 0 else "",
                         "next": order[i + 1] if i + 1 < len(order) else "",
                         "next_review": next((x for x in review if x != pid), ""),
@@ -596,7 +679,65 @@ class App:
 
     # ------------------------------------------------------------ ayarlar ve yedek
     def _settings_payload(self, st: dict) -> dict:
-        return {"settings": st, "defaults": ST.DEFAULTS, "weight_labels": ST.WEIGHT_LABELS}
+        logos = {}
+        for side in ("sol", "sag"):
+            path = self._logo_path(side)
+            logos[side] = int(os.path.getmtime(path)) if os.path.isfile(path) else 0
+        return {"settings": st, "defaults": ST.DEFAULTS, "weight_labels": ST.WEIGHT_LABELS,
+                "form_fields": ST.FORM_FIELDS, "form_max_fields": ST.FORM_MAX_FIELDS, "logos": logos}
+
+    def logo_post(self, rq):
+        """Form başlığına basılacak logoyu kaydeder (PNG / JPG; saydam zemin beyaza çevrilir)."""
+        arr = np.frombuffer(rq.body(), dtype=np.uint8)
+        img = cv2.imdecode(arr, cv2.IMREAD_UNCHANGED) if len(arr) else None
+        if img is None:
+            raise HttpError(400, "Logo açılamadı. PNG ya da JPG biçiminde bir görüntü yükleyin.")
+        if img.dtype != np.uint8:
+            img = (img.astype(np.float32) / 257.0).astype(np.uint8)
+        if img.ndim == 2:
+            img = cv2.cvtColor(img, cv2.COLOR_GRAY2BGR)
+        elif img.shape[2] == 4:
+            a = img[:, :, 3:4].astype(np.float32) / 255.0
+            img = (img[:, :, :3].astype(np.float32) * a + 255.0 * (1.0 - a)).astype(np.uint8)
+        k = 900.0 / max(img.shape[:2])
+        if k < 1:
+            img = cv2.resize(img, None, fx=k, fy=k, interpolation=cv2.INTER_AREA)
+        ok, buf = cv2.imencode(".jpg", img, [cv2.IMWRITE_JPEG_QUALITY, 93])
+        if not ok:
+            raise HttpError(400, "Logo kaydedilemedi.")
+        path = self._logo_path(rq.q("side", "sol"))
+        os.makedirs(os.path.dirname(path), exist_ok=True)
+        with open(path, "wb") as f:
+            f.write(buf.tobytes())
+        return self._settings_payload(ST.load(self.store.root))
+
+    def logo_delete(self, rq):
+        try:
+            os.remove(self._logo_path(rq.q("side", "sol")))
+        except OSError:
+            pass
+        return self._settings_payload(ST.load(self.store.root))
+
+    def logo_get(self, rq):
+        path = self._logo_path(rq.q("side", "sol"))
+        if not os.path.isfile(path):
+            raise NotFound("Logo yok.")
+        with open(path, "rb") as f:
+            return Raw(f.read(), "image/jpeg")
+
+    def settings_form_pdf(self, rq):
+        """Şablonun nasıl göründüğünü gösteren örnek form (Ayarlar'daki hane ve kitapçık sayısıyla)."""
+        st = ST.load(self.store.root)
+        ex = M.new_exam(25, 5, int(st.get("id_digits") or 9))
+        ex["booklets"] = int(st.get("booklets") or 1)
+        recent = self.store.list_exams()
+        if recent:
+            ex["info"].update({k: v for k, v in self.store.load(recent[0]["id"])["info"].items() if v})
+        else:
+            ex["info"].update({"birim": "Üniversite / Yüksekokul adı", "bolum": "Bölüm", "program": "Program",
+                               "ders_kodu": "DRS101", "ders_adi": "Örnek Ders", "unvan": "Öğr. Gör.",
+                               "ogretim_elemani": "Adı Soyadı", "saat": "10:00", "sure": "40", "derslik": "D-101"})
+        return Raw(self._pdf(ex, L.KIND_STUDENT), "application/pdf", "Örnek Cevap Formu.pdf", inline=True)
 
     def settings_get(self, rq):
         return self._settings_payload(ST.load(self.store.root))
@@ -611,7 +752,8 @@ class App:
     def settings_reset(self, rq):
         with self.store.lock:
             current = ST.load(self.store.root)
-            return self._settings_payload(ST.save(self.store.root, {"courses": current.get("courses", {})}))
+            keep = {k: current[k] for k in ("courses", "form", "id_digits", "booklets") if k in current}
+            return self._settings_payload(ST.save(self.store.root, keep))
 
     def backup(self, rq):
         """Bütün sınav verisini tek zip dosyasına yedekler."""

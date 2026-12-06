@@ -194,17 +194,27 @@ async function ensureReference(eid, kind) {
   } catch (e) { console.warn('Hizalama şablonu hazırlanamadı:', e); }
 }
 
-async function readKey(eid, file) {
-  if (isTable(file)) return api('POST', `/api/exams/${eid}/key/upload?name=${encodeURIComponent(file.name)}`, file);
+// booklet: ekranda seçili kitapçık; sayfada kitapçık işareti yoksa anahtar buna kaydedilir.
+// Kitapçık türü olan sınavda dosyanın bütün sayfaları okunur (her sayfa bir kitapçığın anahtarı olabilir).
+async function readKey(eid, file, booklet) {
+  booklet = booklet || '';
+  if (isTable(file)) return api('POST', `/api/exams/${eid}/key/upload?name=${encodeURIComponent(file.name)}&booklet=${booklet}`, file);
   await ensureReference(eid, 'key');
-  let last = 'Dosyada sayfa bulunamadı.';
+  let last = 'Dosyada sayfa bulunamadı.', done = null;
+  const notes = [];
   for await (const pg of pages(file)) {
     const { w, h, buf } = pixels(pg.canvas);
-    const out = await api('POST', `/api/exams/${eid}/key/page?w=${w}&h=${h}&page=${pg.n}`, buf);
-    if (out.ok) return out;
-    if (out.code !== 'blank') last = out.error;
+    const out = await api('POST', `/api/exams/${eid}/key/page?w=${w}&h=${h}&page=${pg.n}&booklet=${booklet}`, buf);
+    if (out.ok) {
+      done = out;
+      (out.notes || []).forEach((t) => notes.push((out.booklet && pg.total > 1 ? out.booklet + ' kitapçığı: ' : '') + t));
+      if (!out.multi) break;
+      if (out.booklet === booklet) booklet = '';        // seçili kitapçık bir kez kullanılır
+    } else if (out.code !== 'blank') last = out.error;
   }
-  throw new Error('Cevap anahtarı okunamadı. ' + last);
+  if (!done) throw new Error('Cevap anahtarı okunamadı. ' + last);
+  done.notes = notes;
+  return done;
 }
 
 async function readPapers(eid, files, progress) {

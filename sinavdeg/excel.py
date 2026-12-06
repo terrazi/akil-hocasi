@@ -26,8 +26,8 @@ def export_results(exam: dict, rows: list[dict], path: str, include_absent: bool
     rows = G.sort_rows(rows)
     n_q = len(exam["questions"])
     info = exam["info"]
-    key = exam.get("key", [])
     spec = M.form_spec(exam)
+    letters = M.booklet_letters(exam)          # kitapçık türü varsa "AB…", yoksa boş
     numfmt = _fmt_points(exam)
 
     absent = []
@@ -66,7 +66,9 @@ def export_results(exam: dict, rows: list[dict], path: str, include_absent: bool
 
     # ------------------------------------------------------------ Sonuçlar
     ws = wb.add_worksheet(SHEET_RESULTS)
-    c_no, c_name, c_q0 = 0, 1, 2
+    c_no, c_name = 0, 1
+    c_bk = 2 if letters else None
+    c_q0 = 3 if letters else 2
     c_total = c_q0 + n_q
     c_note = c_total + 1
     ders = " – ".join(v for v in (info.get("ders_kodu", "").strip(), info.get("ders_adi", "").strip()) if v)
@@ -88,6 +90,8 @@ def export_results(exam: dict, rows: list[dict], path: str, include_absent: bool
     ws.set_row(HEAD_ROW, 30)
     ws.write(HEAD_ROW, c_no, "Öğrenci No", f_head)
     ws.write(HEAD_ROW, c_name, "Adı Soyadı", f_head)
+    if letters:
+        ws.write(HEAD_ROW, c_bk, "Kitapçık", f_head)
     for q in range(n_q):
         ws.write(HEAD_ROW, c_q0 + q, f"{q + 1}. Soru", f_head)
     ws.write(HEAD_ROW, c_total, "Toplam Puan", f_head)
@@ -100,6 +104,8 @@ def export_results(exam: dict, rows: list[dict], path: str, include_absent: bool
     for row in rows:
         ws.write_string(r, c_no, row["student_no"] or "", f_text)
         ws.write_string(r, c_name, row["name"] or "", f_name)
+        if letters:
+            ws.write_string(r, c_bk, row.get("booklet", ""), f_cell)
         for q in range(n_q):
             v = row["scores"][q]
             ws.write_number(r, c_q0 + q, v, f_num if v else f_zero)
@@ -111,6 +117,8 @@ def export_results(exam: dict, rows: list[dict], path: str, include_absent: bool
     for a in absent:
         ws.write_string(r, c_no, M.normalize_no(a.get("no")), f_text)
         ws.write_string(r, c_name, (a.get("ad") or "").strip(), f_name)
+        if letters:
+            ws.write_blank(r, c_bk, None, f_blank)
         for q in range(n_q):
             ws.write_blank(r, c_q0 + q, None, f_blank)
         ws.write_blank(r, c_total, None, f_blank)
@@ -119,6 +127,8 @@ def export_results(exam: dict, rows: list[dict], path: str, include_absent: bool
     last = max(r - 1, r0)
     ws.set_column(c_no, c_no, 16)
     ws.set_column(c_name, c_name, 30)
+    if letters:
+        ws.set_column(c_bk, c_bk, 9)
     ws.set_column(c_q0, c_total - 1, 7.5)
     ws.set_column(c_total, c_total, 12)
     if any_note:
@@ -134,87 +144,114 @@ def export_results(exam: dict, rows: list[dict], path: str, include_absent: bool
 
     # ------------------------------------------------------------ Cevaplar
     wc = wb.add_worksheet("Cevaplar")
+    o = 1 if letters else 0                    # kitapçık sütunu varsa sorular bir sütun sağa kayar
+    q0 = 2 + o
     wc.set_row(0, 22)
     wc.write(0, 0, "Öğrenci No", f_head)
     wc.write(0, 1, "Adı Soyadı", f_head)
+    if letters:
+        wc.write(0, 2, "Kitapçık", f_head)
     for q in range(n_q):
-        wc.write(0, 2 + q, q + 1, f_head)
+        wc.write(0, q0 + q, q + 1, f_head)
     for j, title in enumerate(("Doğru", "Yanlış", "Boş")):
-        wc.write(0, 2 + n_q + j, title, f_head)
-    wc.write(1, 0, "", f_keyl)
-    wc.write(1, 1, "CEVAP ANAHTARI", f_keyl)
-    for q in range(n_q):
-        k = key[q] if q < len(key) else ""
-        wc.write(1, 2 + q, "İptal" if k == M.KEY_CANCEL else k, f_key)
-    for j in range(3):
-        wc.write_blank(1, 2 + n_q + j, None, f_key)
-    rr = 2
+        wc.write(0, q0 + n_q + j, title, f_head)
+    rr = 1
+    for b_ in (letters or [""]):               # her kitapçığın anahtarı ayrı satırda
+        key = M.key_for(exam, b_)
+        wc.write(rr, 0, "", f_keyl)
+        wc.write(rr, 1, "CEVAP ANAHTARI", f_keyl)
+        if letters:
+            wc.write(rr, 2, b_, f_key)
+        for q in range(n_q):
+            k = key[q] if q < len(key) else ""
+            wc.write(rr, q0 + q, "İptal" if k == M.KEY_CANCEL else k, f_key)
+        for j in range(3):
+            wc.write_blank(rr, q0 + n_q + j, None, f_key)
+        rr += 1
+    key_rows = rr
     styles = {G.DOGRU: f_ok, G.YANLIS: f_bad, G.CIFT: f_dbl, G.IPTAL: f_can, G.BOS: f_cell, G.ANAHTAR_YOK: f_cell}
     for row in rows:
         wc.write_string(rr, 0, row["student_no"] or "", f_text)
         wc.write_string(rr, 1, row["name"] or "", f_name)
+        if letters:
+            wc.write_string(rr, 2, row.get("booklet", ""), f_cell)
         for q in range(n_q):
             a = row["answers"][q] if q < len(row["answers"]) else ""
-            wc.write_string(rr, 2 + q, a, styles[row["marks"][q]])
-        wc.write_number(rr, 2 + n_q, row["dogru"], f_cell)
-        wc.write_number(rr, 3 + n_q, row["yanlis"], f_cell)
-        wc.write_number(rr, 4 + n_q, row["bos"], f_cell)
+            wc.write_string(rr, q0 + q, a, styles[row["marks"][q]])
+        wc.write_number(rr, q0 + n_q, row["dogru"], f_cell)
+        wc.write_number(rr, q0 + n_q + 1, row["yanlis"], f_cell)
+        wc.write_number(rr, q0 + n_q + 2, row["bos"], f_cell)
         rr += 1
     wc.set_column(0, 0, 16)
     wc.set_column(1, 1, 30)
-    wc.set_column(2, 1 + n_q, 5)
-    wc.set_column(2 + n_q, 4 + n_q, 8)
-    wc.freeze_panes(2, 2)
+    if letters:
+        wc.set_column(2, 2, 9)
+    wc.set_column(q0, q0 + n_q - 1, 5)
+    wc.set_column(q0 + n_q, q0 + n_q + 2, 8)
+    wc.freeze_panes(key_rows, q0)
     wc.write(rr + 1, 1, "Yeşil: doğru   Kırmızı: yanlış   Sarı: birden fazla işaret   Boş hücre: işaretlenmemiş", f_plain)
     wc.set_landscape()
     wc.set_paper(9)
     wc.fit_to_pages(1, 0)
-    wc.repeat_rows(0, 1)
+    wc.repeat_rows(0, key_rows - 1)
 
     # ------------------------------------------------------------ Soru Analizi
     wa = wb.add_worksheet("Soru Analizi")
     heads = ["Soru", "Tür", "Puan", "Doğru Cevap", "Doğru", "Yanlış", "Boş", "Güçlük (doğru oranı)",
              "Ayırt Edicilik", "Şık Dağılımı", "Değerlendirme"]
-    analysis = G.item_stats(exam, rows)
+    if letters:
+        heads = ["Kitapçık"] + heads
+    analyses = G.item_stats_all(exam, rows)
     wa.set_row(0, 22)
     for j, h in enumerate(heads):
         wa.write(0, j, h, f_head)
-    for q in range(n_q):
-        marks = Counter(row["marks"][q] for row in rows)
-        dist = Counter()
-        for row in rows:
-            for ch in (row["answers"][q] if q < len(row["answers"]) else ""):
-                dist[ch] += 1
-        k = key[q] if q < len(key) else ""
-        d, y, b = marks[G.DOGRU] + marks[G.IPTAL], marks[G.YANLIS] + marks[G.CIFT], marks[G.BOS]
-        rq = q + 1
-        wa.write_number(rq, 0, q + 1, f_cell)
-        wa.write_string(rq, 1, "Doğru–Yanlış" if spec.types[q] == "T" else "Çoktan seçmeli", f_name)
-        wa.write_number(rq, 2, float(exam["questions"][q].get("points") or 0), f_num)
-        wa.write_string(rq, 3, "İptal" if k == M.KEY_CANCEL else k, f_cell)
-        wa.write_number(rq, 4, d, f_cell)
-        wa.write_number(rq, 5, y, f_cell)
-        wa.write_number(rq, 6, b, f_cell)
-        cells = [xl_rowcol_to_cell(rq, c) for c in (4, 5, 6)]
-        tot = d + y + b
-        wa.write_formula(rq, 7, f"=IF(({cells[0]}+{cells[1]}+{cells[2]})>0,{cells[0]}/({cells[0]}+{cells[1]}+{cells[2]}),0)",
-                         f_pct, (d / tot) if tot else 0)
-        item = analysis["items"][q]
-        if item["d"] is None:
-            wa.write_blank(rq, 8, None, f_cell)
-        else:
-            wa.write_number(rq, 8, item["d"], f_d)
-        wa.write_string(rq, 9, "   ".join(f"{ch}: {dist[ch]}" for ch in spec.options(q)), f_name)
-        wa.write_string(rq, 10, item["note"], f_note if item["note"] else f_name)
-    rq = n_q + 2
+    rq = 1
+    for b_, analysis in analyses:
+        sub = [row for row in rows if row.get("booklet") == b_] if letters else rows
+        key = M.key_for(exam, b_)
+        for q in range(n_q):
+            marks = Counter(row["marks"][q] for row in sub)
+            dist = Counter()
+            for row in sub:
+                for ch in (row["answers"][q] if q < len(row["answers"]) else ""):
+                    dist[ch] += 1
+            k = key[q] if q < len(key) else ""
+            d, y, b = marks[G.DOGRU] + marks[G.IPTAL], marks[G.YANLIS] + marks[G.CIFT], marks[G.BOS]
+            if letters:
+                wa.write_string(rq, 0, b_, f_cell)
+            wa.write_number(rq, o, q + 1, f_cell)
+            wa.write_string(rq, o + 1, "Doğru–Yanlış" if spec.types[q] == "T" else "Çoktan seçmeli", f_name)
+            wa.write_number(rq, o + 2, float(exam["questions"][q].get("points") or 0), f_num)
+            wa.write_string(rq, o + 3, "İptal" if k == M.KEY_CANCEL else k, f_cell)
+            wa.write_number(rq, o + 4, d, f_cell)
+            wa.write_number(rq, o + 5, y, f_cell)
+            wa.write_number(rq, o + 6, b, f_cell)
+            cells = [xl_rowcol_to_cell(rq, c) for c in (o + 4, o + 5, o + 6)]
+            tot = d + y + b
+            wa.write_formula(rq, o + 7,
+                             f"=IF(({cells[0]}+{cells[1]}+{cells[2]})>0,{cells[0]}/({cells[0]}+{cells[1]}+{cells[2]}),0)",
+                             f_pct, (d / tot) if tot else 0)
+            item = analysis["items"][q]
+            if item["d"] is None:
+                wa.write_blank(rq, o + 8, None, f_cell)
+            else:
+                wa.write_number(rq, o + 8, item["d"], f_d)
+            wa.write_string(rq, o + 9, "   ".join(f"{ch}: {dist[ch]}" for ch in spec.options(q)), f_name)
+            wa.write_string(rq, o + 10, item["note"], f_note if item["note"] else f_name)
+            rq += 1
+    rq += 1
     wa.write(rq, 0, "Güçlük: soruyu doğru yanıtlayanların oranı. Ayırt edicilik: en yüksek puanlı %27 ile en düşük "
                     "puanlı %27'nin doğru oranları farkı (en az 10 kâğıt gerekir); 0,20'nin altı zayıf, eksi değer "
                     "sorunun ya da anahtarın hatalı olabileceğini gösterir.", f_plain)
-    wa.set_column(0, 0, 7)
-    wa.set_column(1, 1, 16)
-    wa.set_column(2, 8, 11)
-    wa.set_column(9, 9, 34)
-    wa.set_column(10, 10, 60)
+    if letters:
+        wa.write(rq + 1, 0, "Kitapçık türü olan sınavda her kitapçık ayrı çözümlenir: aynı sıra numarası kitapçıklarda "
+                            "farklı sorudur.", f_plain)
+        wa.set_column(0, 0, 9)
+    wa.set_column(o, o, 7)
+    wa.set_column(o + 1, o + 1, 16)
+    wa.set_column(o + 2, o + 8, 11)
+    wa.set_column(o + 9, o + 9, 34)
+    wa.set_column(o + 10, o + 10, 60)
     wa.freeze_panes(1, 0)
 
     # ------------------------------------------------------------ Özet
@@ -256,10 +293,16 @@ def export_results(exam: dict, rows: list[dict], path: str, include_absent: bool
         wo.write(rr, 0, "Değerlendirilen Kâğıt", f_label)
         wo.write_number(rr, 1, 0, f_int)
         rr += 1
-    if analysis["kr20"] is not None:
-        wo.write(rr, 0, "Güvenirlik (KR-20)", f_label)
-        wo.write_number(rr, 1, analysis["kr20"], f_stat)
-        rr += 1
+    for b_, analysis in analyses:
+        if analysis["kr20"] is not None:
+            wo.write(rr, 0, "Güvenirlik (KR-20)" + (f" – {b_} kitapçığı" if b_ else ""), f_label)
+            wo.write_number(rr, 1, analysis["kr20"], f_stat)
+            rr += 1
+    if letters:
+        for b_ in letters:
+            wo.write(rr, 0, f"{b_} Kitapçığı ile Girilen Kâğıt", f_label)
+            wo.write_number(rr, 1, sum(1 for row in rows if row.get("booklet") == b_), f_int)
+            rr += 1
     if exam.get("roster"):
         wo.write(rr, 0, "Sınıf Listesindeki Öğrenci", f_label)
         wo.write_number(rr, 1, len(exam["roster"]), f_int)

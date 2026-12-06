@@ -75,6 +75,18 @@ ANS_ROW0_Y = 130.0
 ANS_GAP_MIN = 5.0
 ANS_GAP_MAX = 12.0
 
+# --- Kitapçık türü (A, B, C, D): öğrenci formunda ad kutusunun altındaki sırada, anahtar şablonunda sağ üstte
+BOOKLET_LETTERS = "ABCD"
+MAX_BOOKLETS = 4
+BK_R = ID_R
+BK_PITCH = 6.4
+PANEL_ROW_H = 11.0      # şube / kitapçık / imza kutularının yüksekliği
+SUBE_W = 30.0           # kitapçık kutusu varken şube / grup kutusunun genişliği
+BK_BOX_W = 42.0
+BK_KEY_X0 = 164.0
+BK_KEY_PITCH = 8.0
+BK_KEY_Y = ID_TOP + 7.6
+
 MAX_ID_DIGITS = 12
 MAX_OPTIONS = 5
 LETTERS = "ABCDE"
@@ -154,6 +166,7 @@ class FormSpec:
     id_digits: int          # öğrenci numarası hane sayısı
     exam_code: int = 0      # 0..4095, sınavı ayırt eden kod
     kind: int = KIND_STUDENT
+    n_booklets: int = 1     # kitapçık türü sayısı: 1 = yok, 2..4 = A–B … A–D
 
     def __post_init__(self):
         if not (1 <= self.n_questions <= 255):
@@ -164,6 +177,8 @@ class FormSpec:
             raise ValueError("Şık sayısı 2 ile 5 arasında olmalı.")
         if not (1 <= self.id_digits <= MAX_ID_DIGITS):
             raise ValueError(f"Öğrenci numarası hane sayısı 1 ile {MAX_ID_DIGITS} arasında olmalı.")
+        if not (1 <= self.n_booklets <= MAX_BOOKLETS):
+            raise ValueError(f"Kitapçık türü sayısı 1 ile {MAX_BOOKLETS} arasında olmalı.")
         if self.n_questions > capacity(self.n_options, self.types):
             raise ValueError(
                 f"Bu şık sayısıyla tek sayfaya en fazla {capacity(self.n_options, self.types)} soru sığar.")
@@ -172,10 +187,20 @@ class FormSpec:
         """q. sorunun (0'dan başlar) şık harfleri."""
         return TF_LETTERS if self.types[q] == "T" else LETTERS[:self.n_options]
 
+    @property
+    def booklets(self) -> str:
+        """Kitapçık harfleri; kitapçık türü yoksa boş."""
+        return BOOKLET_LETTERS[:self.n_booklets] if self.n_booklets > 1 else ""
+
+    def code_hash(self) -> int:
+        """Şeride yazılan düzen özeti: soru türleri ve (varsa) kitapçık türü sayısı.
+        Kitapçıksız formda eski sürümlerle aynı değeri verir."""
+        return types_hash(self.types + (f"K{self.n_booklets}" if self.n_booklets > 1 else ""))
+
     def strip_bits(self) -> list[int]:
         payload = (_to_bits(self.kind, 1) + _to_bits(self.n_questions, 8)
                    + _to_bits(self.n_options, 3) + _to_bits(self.id_digits, 4)
-                   + _to_bits(types_hash(self.types), 8) + _to_bits(self.exam_code & 0xFFF, 12))
+                   + _to_bits(self.code_hash(), 8) + _to_bits(self.exam_code & 0xFFF, 12))
         return list(STRIP_START) + payload + _to_bits(_crc8(payload), 8) + list(STRIP_END)
 
 
@@ -273,6 +298,28 @@ class Layout:
         x = self.panel_x
         return x, ID_TOP + 3.5, PAGE_W - 12.0 - x, 15.0
 
+    # --- kitapçık türü
+    @property
+    def panel_row_y(self) -> float:
+        """Ad kutusunun altındaki kutu sırasının (şube, kitapçık, imza) üst kenarı."""
+        return self.name_box[1] + self.name_box[3] + 2.0
+
+    @property
+    def booklet_box(self) -> tuple[float, float, float, float]:
+        """Öğrenci formundaki kitapçık türü kutusu: x, y, genişlik, yükseklik."""
+        return self.panel_x + SUBE_W + 2.0, self.panel_row_y, BK_BOX_W, PANEL_ROW_H
+
+    @cached_property
+    def booklet_bubbles(self) -> list[tuple[float, float]]:
+        n = self.spec.n_booklets
+        if n <= 1:
+            return []
+        if self.spec.kind == KIND_KEY:
+            return [(BK_KEY_X0 + j * BK_KEY_PITCH, BK_KEY_Y) for j in range(n)]
+        x, y, w, _h = self.booklet_box
+        x0 = x + w - 4.6 - (MAX_BOOKLETS - 1) * BK_PITCH        # yuvarlakların yeri kitapçık sayısından bağımsız
+        return [(x0 + j * BK_PITCH, y + 7.0) for j in range(n)]
+
     # --- şerit
     def strip_cells(self) -> list[tuple[float, float, float, float]]:
         return [(STRIP_X + i * STRIP_CELL, STRIP_Y, STRIP_CELL, STRIP_H) for i in range(STRIP_BITS)]
@@ -287,6 +334,8 @@ class Layout:
             "options": [self.spec.options(q) for q in range(self.spec.n_questions)],
             "ids": [[[round(x, 3), round(y, 3)] for x, y in col] for col in self.id_bubbles],
             "name_box": [round(v, 3) for v in self.name_box],
+            "booklets": [[round(x, 3), round(y, 3)] for x, y in self.booklet_bubbles],
+            "booklet_letters": self.spec.booklets,
             "density": self.density.name,
             "columns": self.n_cols,
             "rows": self.rows,

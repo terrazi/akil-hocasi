@@ -43,6 +43,8 @@ def new_exam(n_questions: int = 20, n_options: int = 5, id_digits: int = 9) -> d
         "id_digits": id_digits,
         "questions": [],
         "key": [],
+        "booklets": 1,      # kitapçık türü sayısı (1 = yok)
+        "keys": {},         # A dışındaki kitapçıkların anahtarları: {"B": [...], ...}; A'nınki "key"
         "roster": [],
     }
     exam["info"].update({
@@ -88,7 +90,40 @@ def form_spec(exam: dict, kind: int = L.KIND_STUDENT) -> L.FormSpec:
         id_digits=int(exam["id_digits"]),
         exam_code=L.exam_code_from_uid(exam["uid"]),
         kind=kind,
+        n_booklets=n_booklets(exam),
     )
+
+
+def n_booklets(exam: dict) -> int:
+    try:
+        return int(exam.get("booklets") or 1)
+    except (TypeError, ValueError):
+        return 1
+
+
+def booklet_letters(exam: dict) -> str:
+    """Sınavın kitapçık harfleri; kitapçık türü yoksa boş."""
+    n = n_booklets(exam)
+    return L.BOOKLET_LETTERS[:n] if 1 < n <= L.MAX_BOOKLETS else ""
+
+
+def is_booklet(exam: dict, booklet) -> bool:
+    """Verilen değer bu sınavın kitapçık harflerinden biri mi?"""
+    return isinstance(booklet, str) and len(booklet) == 1 and booklet in booklet_letters(exam)
+
+
+def key_for(exam: dict, booklet: str = "") -> list:
+    """Verilen kitapçığın cevap anahtarı (kitapçık yoksa ya da A ise ana anahtar)."""
+    if booklet != "A" and is_booklet(exam, booklet):
+        return (exam.get("keys") or {}).get(booklet) or []
+    return exam.get("key", [])
+
+
+def set_key(exam: dict, booklet: str, key: list) -> None:
+    if booklet != "A" and is_booklet(exam, booklet):
+        exam.setdefault("keys", {})[booklet] = list(key)
+    else:
+        exam["key"] = list(key)
 
 
 def total_points(exam: dict) -> float:
@@ -121,32 +156,40 @@ def key_problems(exam: dict) -> list[str]:
     """Cevap anahtarındaki eksikleri döndürür."""
     problems = []
     spec = form_spec(exam)
-    key = exam.get("key", [])
-    missing = []
-    for q in range(spec.n_questions):
-        k = key[q] if q < len(key) else ""
-        if k == KEY_CANCEL:
-            continue
-        if not k:
-            missing.append(q + 1)
-        elif k not in spec.options(q):
-            problems.append(f"{q + 1}. sorunun anahtarı ({k}) bu sorunun şıklarında yok.")
-    if missing:
-        nums = ", ".join(str(m) for m in missing[:15]) + (" …" if len(missing) > 15 else "")
-        problems.append(f"Cevap anahtarında {len(missing)} soru boş: {nums}")
+    for b in (booklet_letters(exam) or [""]):
+        key = key_for(exam, b)
+        pre = f"{b} kitapçığı: " if b else ""
+        missing = []
+        for q in range(spec.n_questions):
+            k = key[q] if q < len(key) else ""
+            if k == KEY_CANCEL:
+                continue
+            if not k:
+                missing.append(q + 1)
+            elif k not in spec.options(q):
+                problems.append(f"{pre}{q + 1}. sorunun anahtarı ({k}) bu sorunun şıklarında yok.")
+        if len(missing) == spec.n_questions and b:
+            problems.append(f"{pre}cevap anahtarı girilmemiş.")
+        elif missing:
+            nums = ", ".join(str(m) for m in missing[:15]) + (" …" if len(missing) > 15 else "")
+            problems.append(f"{pre}{'c' if b else 'C'}evap anahtarında {len(missing)} soru boş: {nums}")
     return problems
 
 
 def clean_key(exam: dict) -> None:
     """Soru türü değişince anahtardaki uyumsuz harfleri temizler."""
     spec = form_spec(exam)
-    key = exam.setdefault("key", [])
-    while len(key) < spec.n_questions:
-        key.append("")
-    del key[spec.n_questions:]
-    for q in range(spec.n_questions):
-        if key[q] not in ("", KEY_CANCEL) and key[q] not in spec.options(q):
-            key[q] = ""
+    exam["booklets"] = spec.n_booklets
+    extra = exam.get("keys") if isinstance(exam.get("keys"), dict) else {}
+    exam["keys"] = {b: list(extra.get(b) or []) for b in spec.booklets[1:]}     # fazlalık kitapçıkların anahtarı atılır
+    for key in [exam.setdefault("key", [])] + list(exam["keys"].values()):
+        while len(key) < spec.n_questions:
+            key.append("")
+        del key[spec.n_questions:]
+        for q in range(spec.n_questions):
+            key[q] = str(key[q] or "")
+            if key[q] not in ("", KEY_CANCEL) and key[q] not in spec.options(q):
+                key[q] = ""
 
 
 def format_date(value: str) -> str:

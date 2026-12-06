@@ -24,7 +24,21 @@ DEFAULTS = {
     "letters": [[90, "AA", 4.0], [85, "BA", 3.5], [75, "BB", 3.0], [70, "CB", 2.5], [60, "CC", 2.0],
                 [55, "DC", 1.5], [45, "DD", 1.0], [40, "FD", 0.5], [0, "FF", 0.0]],
     "courses": {},                     # derse özel: {ders anahtarı: {"weights": {...}, "dz": [öğrenci no, ...]}}
+    "id_digits": 9,                    # yeni sınavlarda öğrenci numarası hane sayısı
+    "booklets": 1,                     # yeni sınavlarda kitapçık türü sayısı (1 = yok, 2–4 = A–B … A–D)
+    "form": {                          # cevap kâğıdı şablonu
+        "header1": "",                 # üst başlık; boşsa sınav bilgilerindeki üniversite / okul
+        "header2": "",                 # ikinci başlık; boşsa bölüm – program
+        "title": "",                   # form başlığı; boşsa "ÖĞRENCİ CEVAP FORMU"
+        "fields": ["ders_kodu", "ders_adi", "sinav", "tarih", "donem", "ogretim"],   # bilgi kutusundaki alanlar
+        "rules": [],                   # işaretleme kuralları; boşsa varsayılan metin
+    },
 }
+FORM_FIELDS = [("ders_kodu", "Ders kodu"), ("ders_adi", "Ders adı"), ("sinav", "Sınav"), ("tarih", "Tarih, saat ve süre"),
+               ("donem", "Dönem"), ("ogretim", "Öğretim elemanı"), ("derslik", "Derslik"), ("bolum", "Bölüm"),
+               ("program", "Program"), ("birim", "Üniversite / okul")]
+FORM_MAX_FIELDS = 6
+FORM_MAX_RULES = 6
 WEIGHT_KEYS = ("ara", "kisa", "final")
 WEIGHT_LABELS = {"ara": "Ara sınav", "kisa": "Kısa sınav ve diğer", "final": "Yarıyıl sonu (final / bütünleme)"}
 
@@ -77,6 +91,32 @@ def clean(data: dict) -> dict:
         if len({r[0] for r in rows}) != len(rows):
             raise ValueError("Harf notu tablosunda aynı alt sınır iki kez yazılmış.")
         out["letters"] = rows
+    if "id_digits" in data:
+        out["id_digits"] = int(_num(data["id_digits"], "Öğrenci numarası hane sayısı", 1, 12))
+    if "booklets" in data:
+        out["booklets"] = int(_num(data["booklets"], "Kitapçık türü sayısı", 1, 4))
+    if isinstance(data.get("form"), dict):
+        src, form = data["form"], out["form"]
+        for k in ("header1", "header2", "title"):
+            if k in src:
+                form[k] = " ".join(str(src[k] or "").split())[:110]
+        if "fields" in src:
+            valid = [k for k, _ in FORM_FIELDS]
+            fields = []
+            for k in (src["fields"] or []):
+                if k in valid and k not in fields:
+                    fields.append(k)
+            if len(fields) > FORM_MAX_FIELDS:
+                raise ValueError(f"Formdaki bilgi kutusuna en fazla {FORM_MAX_FIELDS} alan sığar.")
+            form["fields"] = fields
+        if "rules" in src:
+            raw = src["rules"]
+            lines = raw.splitlines() if isinstance(raw, str) else list(raw or [])
+            lines = [" ".join(str(x).split())[:105] for x in lines]
+            lines = [x for x in lines if x]
+            if len(lines) > FORM_MAX_RULES:
+                raise ValueError(f"İşaretleme kuralları en fazla {FORM_MAX_RULES} satır olabilir.")
+            form["rules"] = lines
     if isinstance(data.get("courses"), dict):
         courses = {}
         for key, val in data["courses"].items():

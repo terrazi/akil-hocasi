@@ -74,6 +74,25 @@ async function run(name, type, device, url) {
     await shot('bos-ana-ekran');
     await noOverflow('boş ana ekran');
 
+    // --- ayarlar: form şablonu (başlık, logo), numara hanesi ve kitapçık türü
+    await page.click('[data-act="settings"]');
+    await page.waitForSelector('[data-sf="header1"]');
+    await page.fill('[data-sf="header1"]', 'ÖRNEK ÜNİVERSİTESİ');
+    await page.fill('[data-sf="title"]', 'SINAV CEVAP KÂĞIDI');
+    await page.fill('[data-st="id_digits"]', '10');
+    await page.selectOption('[data-st="booklets"]', '4');
+    await page.setInputFiles('input[data-file="logo-sol"]', fx('logo.png'));
+    await page.waitForFunction(() => { const i = document.querySelector('.logo-slot img'); return i && i.src.startsWith('blob:') && i.naturalWidth > 50; }, null, { timeout: 60000 });
+    await page.click('[data-act="st-save"]');
+    await until(async () => { const s = (await window.SD_BACKEND.api('GET', '/api/settings')); return s.settings.id_digits === 10 && s.settings.booklets === 4 && s.settings.form.header1 === 'ÖRNEK ÜNİVERSİTESİ' && s.logos.sol > 0; }, null, 30000);
+    const sample = await rawHead('/api/settings/form.pdf');
+    check(same(sample.head, [37, 80, 68, 70, 45]) && sample.size > 8000, 'örnek form üretilmeli: ' + JSON.stringify(sample));
+    await noOverflow('ayarlar (şablon)');
+    await shot('ayarlar-sablon');
+    await page.click('[data-act="home"]');
+    await ready();
+    log('ayarlar kaydedildi: form şablonu, logo, 10 haneli numara, A–D kitapçık');
+
     // --- sınav tanımlama ve form üretme (arayüzden)
     await page.click('[data-act="new-exam"]');
     await page.fill('#n-kod', 'BNK101');
@@ -90,6 +109,8 @@ async function run(name, type, device, url) {
     const created = await page.evaluate(() => window.SD_BACKEND.api('GET', '/api/exams'));
     check(created.exams.length === 1, 'tanımlanan sınav listede olmalı');
     const newId = created.exams[0].id;
+    const made = await api('GET', '/api/exams/' + newId);
+    check(made.exam.id_digits === 10 && made.booklets === 'ABCD' && made.layout.ids.length === 10, `yeni sınav Ayarlar'daki hane ve kitapçık sayısıyla oluşmalı: ${made.exam.id_digits}, ${made.booklets}`);
     for (const kind of ['student', 'key']) {
       const pdf = await rawHead(`/api/exams/${newId}/form.pdf?kind=${kind}`);
       check(same(pdf.head, [37, 80, 68, 70, 45]) && pdf.size > 8000 && pdf.name.endsWith('.pdf'), `form PDF (${kind}) üretilmeli: ${JSON.stringify(pdf)}`);
@@ -127,9 +148,14 @@ async function run(name, type, device, url) {
     await page.setInputFiles('input[data-file="key"]:not([capture])', fx('anahtar.jpg'));
     await until(async ([id, n]) => (await window.SD_BACKEND.api('GET', '/api/exams/' + id)).exam.key.filter(Boolean).length === n, [want.exam, want.key.length], 180000);
     const keyMs = Date.now() - t;
+    await page.click('[data-act="key-bk"][data-b="C"]');               // seçili sekme C iken B–D'yi içeren PDF yüklenir
+    await page.setInputFiles('input[data-file="key"]:not([capture])', fx('anahtarlar.pdf'));
+    await until(async ([id, n]) => { const e = (await window.SD_BACKEND.api('GET', '/api/exams/' + id)).exam; return ['B', 'C', 'D'].every((b) => (e.keys[b] || []).filter(Boolean).length === n); }, [want.exam, want.key.length], 240000);
     const got = await api('GET', '/api/exams/' + want.exam);
-    check(same(got.exam.key, want.key), `cevap anahtarı yanlış okundu:\n  beklenen ${want.key.join('')}\n  okunan   ${got.exam.key.join('')}`);
-    log(`cevap anahtarı doğru okundu (${keyMs} ms)`);
+    check(same(got.exam.key, want.keys.A), `A kitapçığının anahtarı yanlış okundu:\n  beklenen ${want.keys.A.join('')}\n  okunan   ${got.exam.key.join('')}`);
+    for (const b of ['B', 'C', 'D']) check(same(got.exam.keys[b], want.keys[b]), `${b} kitapçığının anahtarı yanlış okundu:\n  beklenen ${want.keys[b].join('')}\n  okunan   ${(got.exam.keys[b] || []).join('')}`);
+    check(got.key_problems.length === 0, 'dört kitapçığın anahtarı tamam olmalı: ' + got.key_problems.join(' '));
+    log(`dört kitapçığın cevap anahtarı doğru okundu (A fotoğraftan ${keyMs} ms, B–D tek PDF'ten)`);
     await page.waitForFunction(() => { const i = document.querySelector('.preview img'); return i && i.src.startsWith('blob:') && i.naturalWidth > 300; }, null, { timeout: 60000 });
     await noOverflow('cevap anahtarı');
     await shot('cevap-anahtari');
@@ -159,10 +185,13 @@ async function run(name, type, device, url) {
       check(same(d.answers, want.students[no].answers), `${no}: cevaplar yanlış okundu\n  beklenen ${JSON.stringify(want.students[no].answers)}\n  okunan   ${JSON.stringify(d.answers)}`);
       check(Math.abs(row.total - want.students[no].total) < 1e-6, `${no}: puan ${want.students[no].total} olmalı, ${row.total} çıktı`);
       check(row.name === want.names[no], `${no}: ad sınıf listesinden gelmeli (${row.name})`);
+      check(row.booklet === want.students[no].booklet, `${no}: kitapçık ${want.students[no].booklet} olmalı, ${row.booklet} çıktı`);
+      check(row.booklet_guessed === want.students[no].guessed, `${no}: kitapçık türü işaretsiz kâğıt tahminle bulunmalı ve işaretlenmeli`);
+      if (want.students[no].guessed) check(row.needs_review, `${no}: kitapçık türü işaretsiz kâğıt kontrol listesine düşmeli`);
       if (row.needs_review) flagged++;
     }
     const heap = await page.evaluate(() => window.SD_BACKEND.heap());
-    log(`6 sayfa okundu, 5 kâğıdın bütün cevapları ve puanları doğru (${readMs} ms; kontrol önerilen ${flagged}; Python belleği ${(heap / 1048576).toFixed(0)} MB)`);
+    log(`6 sayfa okundu, 5 kâğıdın kitapçık türü, bütün cevapları ve puanları doğru (${readMs} ms; kontrol önerilen ${flagged}; Python belleği ${(heap / 1048576).toFixed(0)} MB)`);
     await noOverflow('kâğıtlar');
     await shot('kagitlar');
 
@@ -173,6 +202,13 @@ async function run(name, type, device, url) {
     await shot('v-inceleme');
     await page.evaluate(() => { const b = document.querySelector('.rv-body'); b.scrollTop = b.scrollHeight * 0.55; });
     await shot('v-inceleme-alt');
+    await page.waitForSelector('[data-act="rv-booklet"]');
+    const before = await page.evaluate(() => document.querySelector('[data-act="rv-booklet"].on').dataset.b);
+    const other = before === 'D' ? 'A' : 'D';
+    await page.click(`[data-act="rv-booklet"][data-b="${other}"]`);
+    await page.waitForFunction((b) => { const el = document.querySelector('[data-act="rv-booklet"].on'); return el && el.dataset.b === b; }, other);
+    await page.click(`[data-act="rv-booklet"][data-b="${before}"]`);
+    await page.waitForFunction((b) => { const el = document.querySelector('[data-act="rv-booklet"].on'); return el && el.dataset.b === b; }, before);
     await page.click('[data-act="rv-close"]');
 
     // --- Excel raporu
@@ -187,7 +223,10 @@ async function run(name, type, device, url) {
     await page.click('#modal [data-x="close"]');
     await noOverflow('excel raporu');
     await shot('excel-raporu');
-    log(`Excel raporu üretildi (${xlsx.name}, ${xlsx.size} bayt)`);
+    const izip = await rawHead(`/api/exams/${want.exam}/images.zip`);
+    check(same(izip.head.slice(0, 2), [80, 75]) && izip.size > 200000 && izip.name.endsWith('.zip'), 'kâğıt görüntüleri zip olarak verilmeli: ' + JSON.stringify(izip));
+    await page.waitForSelector('[data-act="images-export"]');
+    log(`Excel raporu (${xlsx.name}, ${xlsx.size} bayt) ve öğrenci adıyla kâğıt görüntüleri (${(izip.size / 1048576).toFixed(1)} MB zip) üretildi`);
 
     // --- ders notları ve raporlar
     await page.click('[data-act="home"]');

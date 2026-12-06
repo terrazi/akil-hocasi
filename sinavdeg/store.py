@@ -204,14 +204,18 @@ class Store:
                 new["questions"] = qs
             if "key" in data:
                 new["key"] = [str(k or "") for k in data["key"]]
+            if "booklets" in data:
+                new["booklets"] = int(data["booklets"] or 1)
+            if isinstance(data.get("keys"), dict):
+                new["keys"] = {str(b): [str(k or "") for k in (v or [])] for b, v in data["keys"].items()}
             problems = M.validate(new)
             if problems:
                 raise ValueError(" ".join(problems))
             M.clean_key(new)
             new_spec = M.form_spec(new)
             if new_spec != old_spec and self.papers(exam_id)["papers"]:
-                raise Conflict("Kâğıtlar okunduktan sonra soru sayısı, şık sayısı, soru türü ya da numara hanesi "
-                               "değiştirilemez. Önce okunan kâğıtları silin.")
+                raise Conflict("Kâğıtlar okunduktan sonra soru sayısı, şık sayısı, soru türü, numara hanesi ya da "
+                               "kitapçık türü sayısı değiştirilemez. Önce okunan kâğıtları silin.")
             self.save(exam_id, new)
             return new
 
@@ -254,6 +258,11 @@ class Store:
                         p["edited"] = True
                     if "name" in changes:
                         p["name"] = str(changes["name"] or "").strip()
+                    if "booklet" in changes:
+                        b = str(changes["booklet"] or "").strip().upper()
+                        if not M.is_booklet(ex, b):
+                            raise ValueError("Bu sınavda böyle bir kitapçık türü yok.")
+                        p["booklet"], p["booklet_status"], p["edited"] = b, omr.OK, True
                     if "answers" in changes:
                         ans = list(changes["answers"])
                         if len(ans) != spec.n_questions:
@@ -374,6 +383,7 @@ class Store:
                     "student_no": G.clean_student_no(res.student_no),
                     "no_raw": res.student_no, "name": "",
                     "answers": res.answers, "status": res.status, "fills": res.fills,
+                    "booklet": res.booklet, "booklet_status": res.booklet_status,
                     "warnings": res.warnings, "edited": False, "reviewed": False,
                 })
                 data["files"][name]["read"] = int(data["files"][name].get("read", 0)) + 1
@@ -542,16 +552,39 @@ class InlineReader:
         return True
 
 
-def key_from_image(store: Store, exam_id: str, img, page_no: int = 1) -> dict:
-    """Cevap anahtarı sayfasının görüntüsünü okur; okunan anahtarı sınava yazar."""
+def key_image_name(booklet: str = "") -> str:
+    return f"anahtar_{booklet}.jpg" if booklet and booklet != "A" else "anahtar.jpg"
+
+
+def key_from_image(store: Store, exam_id: str, img, page_no: int = 1, booklet: str = "") -> dict:
+    """Cevap anahtarı sayfasının görüntüsünü okur; okunan anahtarı sınava yazar.
+
+    Kitapçık türü olan sınavda anahtar, sayfada işaretli kitapçığa; işaret yoksa verilen (ekranda seçili)
+    kitapçığa kaydedilir."""
     ex = store.load(exam_id)
     spec = M.form_spec(ex, L.KIND_KEY)
+    letters = M.booklet_letters(ex)
     res = omr.read_page(img, spec, accept_any_kind=True)
     if not res.ok:
         return {"ok": False, "code": res.code, "error": res.error or "Sayfa okunamadı."}
-    with open(store.page_path(exam_id, "anahtar.jpg"), "wb") as f:
-        f.write(omr.encode_view(res.view))
     key, notes = [], []
+    target = ""
+    if letters:
+        asked = booklet if M.is_booklet(ex, booklet) else ""
+        if res.booklet:
+            target = res.booklet
+            if asked and asked != target:
+                notes.append(f"Sayfada {target} kitapçığı işaretli; anahtar {target} kitapçığına kaydedildi.")
+        elif res.booklet_status == omr.MULTI:
+            return {"ok": False, "code": "booklet", "error": "Anahtar sayfasında birden fazla kitapçık türü işaretli."}
+        elif asked:
+            target = asked
+            notes.append(f"Sayfada kitapçık türü işaretli değil; anahtar ekranda seçili olan {target} kitapçığına kaydedildi.")
+        else:
+            return {"ok": False, "code": "booklet",
+                    "error": "Anahtar sayfasında kitapçık türü işaretli değil; sağ üstteki yuvarlaklardan birini doldurun."}
+    with open(store.page_path(exam_id, key_image_name(target)), "wb") as f:
+        f.write(omr.encode_view(res.view))
     for q in range(spec.n_questions):
         a, st = res.answers[q], res.status[q]
         if len(a) == 1:
@@ -567,25 +600,46 @@ def key_from_image(store: Store, exam_id: str, img, page_no: int = 1) -> dict:
                 notes.append(f"{q + 1}. soruda belirsiz işaret var; boş bırakıldı.")
     with store.lock:
         ex = store.load(exam_id)
-        ex["key"] = key
+        M.set_key(ex, target, key)
         store.save(exam_id, ex)
-    return {"ok": True, "page": page_no, "key": key, "status": res.status,
+    return {"ok": True, "page": page_no, "key": key, "status": res.status, "booklet": target, "multi": bool(letters),
             "notes": notes + res.warnings, "empty": [q + 1 for q, k in enumerate(key) if not k]}
 
 
-def read_key_file(store: Store, exam_id: str, name: str, content: bytes) -> dict:
-    """Cevap anahtarı dosyasını okur; okunan anahtarı sınava yazar."""
+def merge_key_results(results: list[dict]) -> dict:
+    """Birden fazla anahtar sayfasının (kitapçık başına bir sayfa) sonucunu tek yanıtta toplar."""
+    last = dict(results[-1])
+    if len(results) > 1 or last.get("multi"):
+        notes = []
+        for r in results:
+            pre = f"{r['booklet']} kitapçığı: " if r.get("booklet") else ""
+            notes += [pre + n for n in r.get("notes", [])]
+        last["notes"] = notes
+        last["booklets_read"] = [r.get("booklet", "") for r in results]
+    return last
+
+
+def read_key_file(store: Store, exam_id: str, name: str, content: bytes, booklet: str = "") -> dict:
+    """Cevap anahtarı dosyasını okur; okunan anahtarı sınava yazar.  Kitapçık türü olan sınavda dosyadaki
+    bütün sayfalar okunur (her sayfa bir kitapçığın anahtarı olabilir)."""
     tmp = store.page_path(exam_id, "anahtar_yukleme" + os.path.splitext(safe_name(name))[1].lower())
     with open(tmp, "wb") as f:
         f.write(content)
     last_error = "Dosyada sayfa bulunamadı."
+    done: list[dict] = []
     try:
         for page_no, _total, img in pdfio.iter_pages(tmp):
-            out = key_from_image(store, exam_id, img, page_no)
+            out = key_from_image(store, exam_id, img, page_no, booklet)
             if out["ok"]:
-                return out
-            if out.get("code") != "blank":
+                done.append(out)
+                if not out.get("multi"):
+                    break
+                if out.get("booklet") == booklet:
+                    booklet = ""            # ekranda seçili kitapçık bir kez kullanılır; işaretsiz diğer sayfalar atlanır
+            elif out.get("code") != "blank":
                 last_error = out["error"]
+        if done:
+            return merge_key_results(done)
     except pdfio.UnsupportedFile as e:
         last_error = str(e)
     finally:

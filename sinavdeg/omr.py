@@ -2,6 +2,7 @@
 sayfayı düzeltir, öğrenci numarasını ve cevap işaretlerini çıkarır."""
 from __future__ import annotations
 
+import dataclasses
 from dataclasses import dataclass, field
 
 import cv2
@@ -31,6 +32,9 @@ class ReadResult:
     markers: int = 0
     student_no: str = ""           # okunamayan hane '?'
     id_status: list = field(default_factory=list)
+    booklet: str = ""              # okunan kitapçık türü ('' = yok / işaretlenmemiş / birden fazla)
+    booklet_status: str = ""       # '', 'ok', 'bos', 'cift', 'supheli'
+    booklet_fills: list = field(default_factory=list)
     answers: list = field(default_factory=list)   # '' boş, 'A' tek işaret, 'AC' çift işaret
     status: list = field(default_factory=list)
     fills: list = field(default_factory=list)
@@ -244,7 +248,7 @@ REF_W, REF_H = CANON_W // 2, CANON_H // 2
 
 
 def _ref_key(spec: L.FormSpec) -> tuple:
-    return (spec.n_questions, spec.n_options, spec.types, spec.id_digits, spec.kind)
+    return (spec.n_questions, spec.n_options, spec.types, spec.id_digits, spec.kind, spec.n_booklets)
 
 
 def has_reference(spec: L.FormSpec) -> bool:
@@ -271,6 +275,7 @@ def reference_pdf(spec: L.FormSpec) -> bytes:
     exam = M.new_exam(spec.n_questions, spec.n_options, spec.id_digits)
     for q, t in zip(exam["questions"], spec.types):
         q["type"] = t
+    exam["booklets"] = spec.n_booklets
     return formpdf.build_form_pdf(exam, spec.kind)
 
 
@@ -460,8 +465,8 @@ def read_page(img: np.ndarray, spec: L.FormSpec, accept_any_kind: bool = False,
             diffs.append(f"formda {strip['n_options']} şık var, sınav tanımında {spec.n_options}")
         if strip["id_digits"] != spec.id_digits:
             diffs.append(f"formda numara {strip['id_digits']} haneli, sınav tanımında {spec.id_digits}")
-        if not diffs and strip["types_hash"] != L.types_hash(spec.types):
-            diffs.append("soru türleri (çoktan seçmeli / doğru–yanlış) sınav tanımıyla aynı değil")
+        if not diffs and strip["types_hash"] != spec.code_hash():
+            diffs.append("soru türleri (çoktan seçmeli / doğru–yanlış) ya da kitapçık türü alanı sınav tanımıyla aynı değil")
         if diffs:
             res.code = "mismatch"
             res.error = "Bu form bu sınav tanımına uymuyor: " + "; ".join(diffs) + "."
@@ -474,6 +479,8 @@ def read_page(img: np.ndarray, spec: L.FormSpec, accept_any_kind: bool = False,
         if strip["exam_code"] != (spec.exam_code & 0xFFF):
             res.warnings.append("Bu form başka bir sınav tanımından basılmış olabilir (form kodu farklı).")
 
+    if res.kind != spec.kind:                   # ör. öğrenci formu cevap anahtarı olarak yüklendi: o formun düzeni geçerli
+        spec = dataclasses.replace(spec, kind=res.kind)
     lay = L.Layout(spec)
     dark = 1.0 - norm
     read_ids = res.kind == L.KIND_STUDENT
@@ -482,8 +489,10 @@ def read_page(img: np.ndarray, spec: L.FormSpec, accept_any_kind: bool = False,
     r_px = lay.radius * S
     id_r = L.ID_R * S
     base_ans = np.array([(x * S, y * S) for row in lay.answer_bubbles for (x, y) in row], dtype=np.float32)
-    base_ids = (np.array([(x * S, y * S) for colb in lay.id_bubbles for (x, y) in colb], dtype=np.float32)
-                if read_ids else np.zeros((0, 2), dtype=np.float32))
+    side = ([(x * S, y * S) for colb in lay.id_bubbles for (x, y) in colb] if read_ids else [])
+    n_idb = len(side)
+    side += [(x * S, y * S) for (x, y) in lay.booklet_bubbles]          # kitapçık yuvarlakları numara yuvarlaklarıyla aynı boyda
+    base_ids = np.array(side, dtype=np.float32).reshape(-1, 2)
     base_all = np.vstack([base_ans, base_ids])
     n_ans = len(base_ans)
     fine_px = int(round(1.3 * S))
@@ -537,6 +546,15 @@ def read_page(img: np.ndarray, spec: L.FormSpec, accept_any_kind: bool = False,
         res.answers.append("".join(opts[i] for i in marked))
         res.status.append(st)
         res.fills.append([round(float(v - th["base"]), 3) for v in ans_vals[q]])
+
+    if lay.booklet_bubbles:
+        bk_vals = _measure(norm, id_pts[n_idb:], id_r)
+        marked, st = _decide(bk_vals, th)
+        res.booklet_fills = [round(float(v - th["base"]), 3) for v in bk_vals]
+        if len(marked) == 1:
+            res.booklet, res.booklet_status = spec.booklets[marked[0]], st
+        else:
+            res.booklet_status = MULTI if len(marked) > 1 else (DOUBT if st == DOUBT else EMPTY)
 
     if read_ids:
         digits = []

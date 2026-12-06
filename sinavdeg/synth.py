@@ -61,8 +61,8 @@ def _handwriting(img: np.ndarray, x: float, y: float, w: float, h: float, rng) -
 
 def fill_sheet(img: np.ndarray, lay: L.Layout, dpi: float, answers: list[str], student_no: str | None,
                rng, darkness: tuple[float, float] = (0.55, 0.9), sloppy: float = 0.0,
-               erased: float = 0.0, jitter_mm: float = 0.25) -> np.ndarray:
-    """answers: soru başına işaretlenecek harfler ('' boş, 'AC' çift işaret)."""
+               erased: float = 0.0, jitter_mm: float = 0.25, booklet: str = "") -> np.ndarray:
+    """answers: soru başına işaretlenecek harfler ('' boş, 'AC' çift işaret); booklet: işaretlenecek kitapçık harf(ler)i."""
     out = img.copy()
     k = dpi / 25.4
     spec = lay.spec
@@ -86,6 +86,9 @@ def fill_sheet(img: np.ndarray, lay: L.Layout, dpi: float, answers: list[str], s
                 j = int(rng.choice(others))
                 x, y = lay.bubble(q, j)
                 mark(x, y, lay.radius, "fill", dark=base_dark * rng.uniform(0.10, 0.20))
+    for ch in booklet:
+        x, y = lay.booklet_bubbles[L.BOOKLET_LETTERS.index(ch)]
+        mark(x, y, L.BK_R)
     if student_no is not None and spec.kind == L.KIND_STUDENT:
         for i, ch in enumerate(student_no[:spec.id_digits]):
             if ch.isdigit():

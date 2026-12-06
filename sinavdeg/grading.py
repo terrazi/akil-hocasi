@@ -8,9 +8,9 @@ from . import model as M
 DOGRU, YANLIS, BOS, CIFT, IPTAL, ANAHTAR_YOK = "dogru", "yanlis", "bos", "cift", "iptal", "anahtar_yok"
 
 
-def grade(exam: dict, answers: list[str]) -> dict:
-    """Bir kâğıdın soru soru puanını hesaplar."""
-    key = exam.get("key", [])
+def grade(exam: dict, answers: list[str], booklet: str = "") -> dict:
+    """Bir kâğıdın soru soru puanını hesaplar (kitapçık türü varsa o kitapçığın anahtarıyla)."""
+    key = M.key_for(exam, booklet)
     scores, marks = [], []
     for q, question in enumerate(exam["questions"]):
         pts = float(question.get("points") or 0)
@@ -46,11 +46,12 @@ def grade(exam: dict, answers: list[str]) -> dict:
     }
 
 
-def item_stats(exam: dict, rows: list[dict]) -> dict:
+def item_stats(exam: dict, rows: list[dict], booklet: str = "") -> dict:
     """Madde analizi: güçlük (p), ayırt edicilik (D, üst–alt %27), şık dağılımı, KR-20 ve
-    cevap anahtarında hata olabileceğini düşündüren sorular."""
+    cevap anahtarında hata olabileceğini düşündüren sorular.  Kitapçık türü varsa her kitapçık
+    ayrı çözümlenir (aynı sıra numarası kitapçıklarda farklı sorudur)."""
     n = len(rows)
-    key = exam.get("key", [])
+    key = M.key_for(exam, booklet)
     n_q = len(exam["questions"])
     ranked = sorted(rows, key=lambda r: -r["total"])
     k = max(1, int(round(n * 0.27))) if n >= 10 else 0
@@ -75,7 +76,9 @@ def item_stats(exam: dict, rows: list[dict]) -> dict:
         if not cancelled and kq and n >= 8 and top and top[0][0] != kq and top[0][1] >= 0.5 * n:
             note = (f"Öğrencilerin %{round(100 * top[0][1] / n)}'i {top[0][0]} şıkkını işaretledi, anahtarda {kq} var; "
                     "cevap anahtarını kontrol edin")
-            suspects.append({"q": q + 1, "key": kq, "top": top[0][0], "share": top[0][1] / n, "note": note})
+            suspects.append({"q": q + 1, "key": kq, "top": top[0][0], "share": top[0][1] / n, "note": note,
+                             "booklet": booklet,
+                             "label": f"{booklet} kitapçığı {q + 1}. soru" if booklet else f"{q + 1}. soru"})
         elif d is not None and d < 0:
             note = "Ayırt edicilik negatif; soruyu ve cevap anahtarını kontrol edin"
         elif p is not None and p < 0.2:
@@ -96,6 +99,24 @@ def item_stats(exam: dict, rows: list[dict]) -> dict:
         if var > 0:
             kr20 = counted / (counted - 1) * (1 - pq_sum / var)
     return {"items": items, "suspects": suspects, "kr20": kr20, "group_size": k}
+
+
+def item_stats_all(exam: dict, rows: list[dict]) -> list[tuple[str, dict]]:
+    """Kitapçık başına madde analizi: [(kitapçık harfi ya da '', analiz)]."""
+    letters = M.booklet_letters(exam)
+    if not letters:
+        return [("", item_stats(exam, rows))]
+    return [(b, item_stats(exam, [r for r in rows if r.get("booklet") == b], b)) for b in letters]
+
+
+def key_suspects(exam: dict, rows: list[dict]) -> list[dict]:
+    return [s for _b, a in item_stats_all(exam, rows) for s in a["suspects"]]
+
+
+def best_booklet(exam: dict, answers: list[str]) -> str:
+    """Kitapçık türü okunamayan kâğıtta cevaplara en çok uyan kitapçık (eşitlikte ilki)."""
+    letters = M.booklet_letters(exam)
+    return max(letters, key=lambda b: (grade(exam, answers, b)["dogru"], -letters.index(b))) if letters else ""
 
 
 def clean_student_no(raw: str) -> str:
@@ -130,10 +151,21 @@ def annotate(exam: dict, papers: list[dict]) -> list[dict]:
     counts = Counter(p.get("student_no", "") for p in papers if p.get("student_no"))
     used = set(counts)
     rows = []
+    letters = M.booklet_letters(exam)
     for p in papers:
-        g = grade(exam, p.get("answers", []))
+        booklet, guessed = "", False
+        if letters:
+            booklet = p.get("booklet", "")
+            if not M.is_booklet(exam, booklet):          # işaretlenmemiş ya da birden fazla işaretli: en çok uyan varsayılır, kontrol istenir
+                booklet, guessed = best_booklet(exam, p.get("answers", [])), True
+        g = grade(exam, p.get("answers", []), booklet)
         no = p.get("student_no", "")
         flags = []
+        if guessed:
+            why = "birden fazla işaretli" if p.get("booklet_status") == "cift" else "işaretlenmemiş"
+            flags.append(f"Kitapçık türü {why}; cevaplara en çok uyan {booklet} varsayıldı")
+        elif letters and p.get("booklet_status") == "supheli":
+            flags.append(f"Kitapçık türü işareti silik ({booklet} okundu)")
         if not no:
             flags.append("Öğrenci numarası okunamadı")
         elif "?" in no:
@@ -157,6 +189,8 @@ def annotate(exam: dict, papers: list[dict]) -> list[dict]:
             "page": p.get("page", 1),
             "student_no": no,
             "name": name,
+            "booklet": booklet,
+            "booklet_guessed": guessed,
             "name_from_roster": not (p.get("name") or "").strip() and bool(roster.get(no)),
             "suggest_no": suggest_no(no, roster, used) if (no and no not in roster) else "",
             "answers": p.get("answers", []),
