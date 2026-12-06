@@ -103,7 +103,7 @@ function examListHTML() {
   return exams.map((e) => `
     <div class="exam-item" data-act="open-exam" data-id="${esc(e.id)}" tabindex="0">
       <div><h3>${esc(e.title)}</h3>
-        <div class="muted small">${[e.tarih, `${e.n_questions} soru`, `${e.n_papers} kâğıt okundu`].filter(Boolean).map(esc).join(' &nbsp;|&nbsp; ')}</div></div>
+        <div class="muted small">${(e.external ? [e.tarih, 'Notlar Excel\'den aktarıldı', `${e.n_papers} öğrenci`] : [e.tarih, `${e.n_questions} soru`, `${e.n_papers} kâğıt okundu`]).filter(Boolean).map(esc).join(' &nbsp;|&nbsp; ')}</div></div>
       <div class="row">
         <button class="btn small" data-act="copy-exam" data-id="${esc(e.id)}" title="Aynı tanımla, kâğıtsız yeni bir sınav açar">Kopyasını aç</button>
         <button class="btn small danger" data-act="delete-exam" data-id="${esc(e.id)}" data-title="${esc(e.title)}">Sil</button>
@@ -135,6 +135,10 @@ function newExamDialog() {
   const today = new Date(Date.now() - new Date().getTimezoneOffset() * 60000).toISOString().slice(0, 10);
   $('#modal').innerHTML = `<div class="dialog" role="dialog" aria-modal="true">
     <h2>Yeni sınav</h2>
+    <div style="display:grid;gap:8px;margin-bottom:16px">
+      <label class="row" style="gap:8px;flex-wrap:nowrap;align-items:flex-start"><input type="radio" name="n-kind" value="optik" checked style="margin-top:4px"> <span><b>Optik formla okunacak</b><br><span class="muted small">Çoktan seçmeli ve doğru–yanlış sınavlar; program formu üretir, kâğıtları okur.</span></span></label>
+      <label class="row" style="gap:8px;flex-wrap:nowrap;align-items:flex-start"><input type="radio" name="n-kind" value="dis" style="margin-top:4px"> <span><b>Notları Excel'den aktarılacak</b><br><span class="muted small">Klasik sınav, ödev, uygulama gibi elle değerlendirilen sınavlar; notlar ders notu hesabına girer.</span></span></label>
+    </div>
     <div class="grid c2">
       <label class="f"><span>Ders kodu</span><input type="text" id="n-kod" placeholder="BNK101"></label>
       <label class="f"><span>Ders adı</span><input type="text" id="n-ad" placeholder="Bankacılığa Giriş"></label>
@@ -156,8 +160,12 @@ const STEPS = [
   [4, 'Sınıf listesi'], [5, 'Kâğıtlar'], [6, 'Excel raporu'],
 ];
 
+const STEPS_EXT = [[1, 'Sınav bilgileri'], [2, 'Notlar']];
+const steps = () => (S.cur && S.cur.external) ? STEPS_EXT : STEPS;
+
 function stepState(n) {
   const e = ex(), c = S.cur;
+  if (c.external && n === 2) { const k = (e.scores || []).length; return [k > 0, k ? `${k} öğrencinin notu` : 'Excel\'den aktarılacak']; }
   const total = fmt(c.total_points);
   switch (n) {
     case 1: return [Boolean(e.info.ders_kodu || e.info.ders_adi), [e.info.ders_kodu, c.exam.info.tarih ? dateTR(e.info.tarih) : ''].filter(Boolean).join(', ') || 'Ders, tarih, saat'];
@@ -172,7 +180,7 @@ const dateTR = (v) => { const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(v || ''); ret
 
 function sideHTML() {
   return `<div class="brand"><img src="/static/icon.svg" alt=""><span>Sınav Değerlendirme</span></div>
-    <ol class="steps">${STEPS.map(([n, t]) => { const [done, sub] = stepState(n); return `
+    <ol class="steps">${steps().map(([n, t]) => { const [done, sub] = stepState(n); return `
       <li><button class="step ${S.step === n ? 'active' : ''}" data-act="step" data-step="${n}">
         <span class="bub static ${done ? 'on' : ''}">${n}</span>
         <span><span class="t">${t}</span><br><span class="s">${esc(sub)}</span></span></button></li>`; }).join('')}</ol>
@@ -186,15 +194,16 @@ function refreshSide() { const el = $('#side'); if (el && S.cur) el.innerHTML = 
 function shellHTML() {
   const e = ex();
   const sub = [e.info.sinav_turu, dateTR(e.info.tarih), e.info.saat].filter(Boolean).join(' &nbsp;|&nbsp; ');
-  const body = [null, stepInfo, stepQuestions, stepKey, stepRoster, stepPapers, stepReport][S.step]();
+  const body = (S.cur.external ? [null, stepInfo, stepScores] : [null, stepInfo, stepQuestions, stepKey, stepRoster, stepPapers, stepReport])[S.step]();
   return `<div class="shell"><nav class="side" id="side">${sideHTML()}</nav>
     <main class="main"><div class="topbar"><div><h1 id="title">${esc(S.cur.title)}</h1><div class="sub">${sub}</div></div>
       <div class="spacer"></div><div class="saved" id="saved"></div></div>${body}</main></div>`;
 }
 
 function navFoot() {
+  const st = steps(), last = st[st.length - 1][0];
   const prev = S.step > 1 ? `<button class="btn" data-act="step" data-step="${S.step - 1}">Geri</button>` : '';
-  const next = S.step < 6 ? `<button class="btn primary" data-act="step" data-step="${S.step + 1}">Devam: ${STEPS[S.step][1]}</button>` : '';
+  const next = S.step < last ? `<button class="btn primary" data-act="step" data-step="${S.step + 1}">Devam: ${st[S.step][1]}</button>` : '';
   return `<div class="nav-foot">${prev}${next}</div>`;
 }
 
@@ -303,8 +312,8 @@ function stepKey() {
       <div class="preview"><img alt="Yüklenen cevap anahtarı" src="${withToken(eurl('/key.jpg?v=' + encodeURIComponent(e.updated)))}"></div></div>` : '';
   return `<div class="card"><h2>Cevap anahtarını yükleyin</h2>
       <p class="lead">“Sorular ve formlar” adımındaki cevap anahtarı şablonunu yazdırıp doğru şıkları doldurun, sonra taranmış PDF'ini ya da fotoğrafını buraya bırakın. İsterseniz hiç dosya yüklemeden aşağıdaki yuvarlaklara tıklayarak da girebilirsiniz.</p>
-      <div class="drop" data-drop="key"><strong>Cevap anahtarı dosyasını buraya sürükleyin</strong><span class="muted">PDF, JPG, PNG ya da TIFF</span><br>
-        <label class="btn primary">Dosya seç<input type="file" data-file="key" accept=".pdf,.jpg,.jpeg,.png,.tif,.tiff,.bmp,.webp" hidden></label>
+      <div class="drop" data-drop="key"><strong>Cevap anahtarı dosyasını buraya sürükleyin</strong><span class="muted">Doldurulmuş şablon: PDF, JPG, PNG, TIFF. Ya da Excel / CSV: her satırda soru numarası ve doğru şık (isterseniz üçüncü sütunda puan).</span><br>
+        <label class="btn primary">Dosya seç<input type="file" data-file="key" accept=".pdf,.jpg,.jpeg,.png,.tif,.tiff,.bmp,.webp,.heic,.xlsx,.xlsm,.csv,.txt" hidden></label>
         <button class="btn" data-act="form" data-kind="key">Şablonu aç (PDF)</button></div>
       ${notes}</div>
     <div class="cols"><div class="card"><h2>Doğru cevaplar</h2>
@@ -341,12 +350,32 @@ function stepRoster() {
     <div class="card"><h2>${r.length ? `${r.length} öğrenci` : 'Öğrenciler'}</h2>${lenNote}${table}</div></div>${navFoot()}`;
 }
 
+// ---------------------------------------------------------------- dışarıdan not aktarma
+function stepScores() {
+  const e = ex(), sc = e.scores || [], max = e.external_max || 100;
+  const table = sc.length ? `<div class="scroll" style="max-height:620px"><table><thead><tr><th style="width:44px">Sıra</th><th style="width:120px">Öğrenci no</th><th>Adı soyadı</th><th class="r" style="width:64px">Puan</th><th class="r" style="width:84px">100 üzerinden</th></tr></thead><tbody>
+      ${sc.map((x, i) => `<tr><td class="num">${i + 1}</td><td class="num"><b>${esc(x.no)}</b></td><td>${esc(x.ad) || '<span class="muted">—</span>'}</td><td class="r num">${fmt(x.puan)}</td><td class="r num">${fmt(x.puan / max * 100)}</td></tr>`).join('')}</tbody></table></div>` :
+    '<div class="notice info">Henüz not aktarılmadı.</div>';
+  return `<div class="cols"><div class="card"><h2>Notları aktarın</h2>
+      <p class="lead">Optik formla okunmayan sınavların (klasik sınav, ödev, uygulama) notlarını Excel'den alın. Tabloda öğrenci numarası ve puan sütunu olmalı; ad soyad sütunu varsa o da alınır. Bu notlar “Ders notları” ve “Raporlar” ekranlarında diğer sınavlarla birlikte hesaba girer.</p>
+      <label class="f" style="max-width:280px;margin-bottom:14px"><span>Tam not (sınav kaç puan üzerinden?)</span><input type="number" id="ext-max" min="1" step="any" value="${esc(max)}"></label>
+      <div class="drop" data-drop="scores"><strong>Excel dosyasını buraya sürükleyin</strong><span class="muted">.xlsx ya da .csv</span><br>
+        <label class="btn primary">Dosya seç<input type="file" data-file="scores" accept=".xlsx,.xlsm,.csv,.txt,.tsv,.xls" hidden></label></div>
+      <h3 style="margin:18px 0 6px">Ya da yapıştırın</h3>
+      <p class="muted small" style="margin-bottom:8px">Excel'de numara, ad ve puan sütunlarını seçip kopyalayın, aşağıya yapıştırın.</p>
+      <textarea id="scores-text" placeholder="202601001&#9;Ayşe Yılmaz&#9;85&#10;202601002&#9;Ömer Çelik&#9;70"></textarea>
+      <div class="row" style="margin-top:10px"><button class="btn primary" data-act="scores-paste">Yapıştırılan notları kaydet</button>
+        ${sc.length ? '<button class="btn danger" data-act="scores-clear">Notları sil</button>' : ''}</div></div>
+    <div class="card"><h2>${sc.length ? `${sc.length} öğrencinin notu` : 'Notlar'}</h2>${table}</div></div>${navFoot()}`;
+}
+const extMax = () => Number(($('#ext-max') || {}).value) || 100;
+
 // ---------------------------------------------------------------- 5: kâğıtlar
 function stepPapers() {
   return `<div class="card"><h2>Sınav kâğıtlarını yükleyin</h2>
       <p class="lead">Bütün sınıfı tek PDF olarak, her öğrenciyi ayrı dosya olarak ya da telefonla çekilmiş fotoğraflar olarak yükleyebilirsiniz. Dosyalar yüklenir yüklenmez okunur. Fotoğrafta kâğıdın dört köşesi görünmeli.</p>
       <div class="drop" data-drop="papers"><strong>Taranmış kâğıtları buraya sürükleyin</strong><span class="muted">PDF, JPG, PNG, TIFF — birden fazla dosya seçebilirsiniz</span><br>
-        <label class="btn primary">Dosyaları seç<input type="file" data-file="papers" multiple accept=".pdf,.jpg,.jpeg,.png,.tif,.tiff,.bmp,.webp,.jfif" hidden></label></div>
+        <label class="btn primary">Dosyaları seç<input type="file" data-file="papers" multiple accept=".pdf,.jpg,.jpeg,.png,.tif,.tiff,.bmp,.webp,.jfif,.heic,.heif" hidden></label></div>
     </div><div id="pz">${papersZoneHTML()}</div>${navFoot()}`;
 }
 
@@ -537,6 +566,7 @@ async function goHome() {
 }
 async function openExam(id, step = 1) {
   S.cur = await api('GET', `/api/exams/${id}`);
+  if (S.cur.external && step > 2) step = 2;
   S.view = 'exam'; S.step = step; S.papers = null; S.exported = null; S.keyNotes = []; S.onlyReview = false;
   render(); window.scrollTo(0, 0);
   await loadPapers(); refreshSide();
@@ -638,7 +668,7 @@ async function refreshReports(full) {
 // ---------------------------------------------------------------- ders notları (ağırlıklı başarı notu)
 const W_KEYS = [['ara', 'Ara sınav'], ['kisa', 'Kısa sınav ve diğer'], ['final', 'Yarıyıl sonu (final / bütünleme)']];
 const fmt2 = (n) => (n === null || n === undefined) ? '<span class="muted">—</span>' : fmt(n);
-const statusTag = (r) => `<span class="tag ${{ basarili: 'ok', basarisiz: 'bad', girmedi: 'bad', bekliyor: 'warn' }[r.status]}" title="${esc(r.reason || '')}">${esc(r.status_label)}</span>`;
+const statusTag = (r) => `<span class="tag ${{ basarili: 'ok', basarisiz: 'bad', girmedi: 'bad', devamsiz: 'bad', bekliyor: 'warn' }[r.status]}" title="${esc(r.reason || '')}">${esc(r.status_label)}</span>`;
 function exportedHTML(x) {
   if (!x) return '';
   return `<div class="notice ok"><b>Dosya hazır:</b> ${esc(x.name)}<br><span class="small">${esc(x.path)}</span>
@@ -671,20 +701,21 @@ function gradesCourseHTML() {
   return head + `<div class="stats" style="margin-bottom:14px">
       <div class="stat"><b>${s.students}</b><span>öğrenci</span></div>
       <div class="stat"><b>${s.basarili}</b><span>başarılı</span></div>
-      <div class="stat"><b>${s.basarisiz + s.girmedi}</b><span>başarısız${s.girmedi ? ` (${s.girmedi} girmedi)` : ''}</span></div>
+      <div class="stat"><b>${s.basarisiz + s.girmedi + s.devamsiz}</b><span>başarısız${s.girmedi || s.devamsiz ? ` (${[s.girmedi ? s.girmedi + ' girmedi' : '', s.devamsiz ? s.devamsiz + ' devamsız' : ''].filter(Boolean).join(', ')})` : ''}</span></div>
       <div class="stat"><b>${fmt(s.average)}</b><span>başarı notu ortalaması</span></div></div>
     ${notes.map(([k, t]) => `<div class="notice ${k}">${esc(t)}</div>`).join('')}${exportedHTML(G.exported)}
     <div class="card"><div class="row" style="margin-bottom:12px"><h2>Not çizelgesi</h2><div class="spacer"></div>
         <button class="btn go" data-act="gr-export">Not çizelgesini Excel olarak al</button></div>
       <div class="scroll" style="max-height:none"><table><thead><tr><th>Öğrenci no</th><th>Adı soyadı</th>
         ${T.exams.map((e) => `<th class="r" title="${esc(e.sinav)}">${esc(e.tur)}<br><span class="small">${esc(e.tarih_label)}</span></th>`).join('')}
-        <th class="r">Ara sınav notu</th>${T.has_kisa ? '<th class="r">Kısa sınav notu</th>' : ''}<th class="r">Yarıyıl sonu notu</th><th class="r">Başarı notu</th>${showL ? '<th class="c">Harf</th>' : ''}<th>Durum</th></tr></thead>
+        <th class="r">Ara sınav notu</th>${T.has_kisa ? '<th class="r">Kısa sınav notu</th>' : ''}<th class="r">Yarıyıl sonu notu</th><th class="r">Başarı notu</th>${showL ? '<th class="c">Harf</th>' : ''}<th>Durum</th><th class="c" title="Devam şartını sağlamayan öğrenci">Devamsız</th></tr></thead>
       <tbody>${T.rows.map((r) => `<tr class="clickable" data-act="gr-student" data-no="${esc(r.no)}" title="Öğrencinin bütün derslerini göster" tabindex="0"><td class="num"><b>${esc(r.no)}</b></td><td>${esc(r.name) || '<span class="muted">—</span>'}</td>
         ${r.scores.map((v) => `<td class="r num">${fmt2(v)}</td>`).join('')}
         <td class="r num">${fmt2(r.ara)}</td>${T.has_kisa ? `<td class="r num">${fmt2(r.kisa)}</td>` : ''}
         <td class="r num">${fmt2(r.final)}${r.final_src && r.final_src !== 'Final' ? ` <span class="small muted">(${esc(r.final_src)})</span>` : ''}</td>
-        <td class="r num"><b>${fmt2(r.basari)}</b></td>${showL ? `<td class="c"><b>${esc(r.harf)}</b></td>` : ''}<td>${statusTag(r)}</td></tr>`).join('')}</tbody></table></div>
-      <p class="muted small" style="margin-top:8px">Sınav notları 100 üzerindendir. Aynı türden birden fazla sınav varsa ortalaması alınır; girilmeyen sınav 0 sayılır. Excel dosyasında başarı notu, harf notu ve durum formüldür.</p></div>`;
+        <td class="r num"><b>${fmt2(r.basari)}</b></td>${showL ? `<td class="c"><b>${esc(r.harf)}</b></td>` : ''}<td>${statusTag(r)}</td>
+        <td class="c"><input type="checkbox" data-dz="${esc(r.no)}" ${r.dz ? 'checked' : ''} aria-label="${esc(r.no)} devamsız" title="Devamsız (DZ) olarak işaretle"></td></tr>`).join('')}</tbody></table></div>
+      <p class="muted small" style="margin-top:8px">Devam şartını sağlamayan öğrenciyi “Devamsız” kutusuyla işaretleyin; notu DZ olur. Sınav notları 100 üzerindendir. Aynı türden birden fazla sınav varsa ortalaması alınır; girilmeyen sınav 0 sayılır. Excel dosyasında başarı notu, harf notu ve durum formüldür.</p></div>`;
 }
 function gradesStudentHTML() {
   const G = S.gr, tr = G.tr;
@@ -695,7 +726,7 @@ function gradesStudentHTML() {
     const s = tr.summary, showL = G.list && G.list.settings.show_letters;
     detail = `<div class="stats" style="margin:14px 0">
         <div class="stat"><b>${s.courses}</b><span>ders</span></div><div class="stat"><b>${s.basarili}</b><span>başarılı</span></div>
-        <div class="stat"><b>${s.basarisiz + s.girmedi}</b><span>başarısız${s.bekliyor ? `, ${s.bekliyor} derste final bekleniyor` : ''}</span></div>
+        <div class="stat"><b>${s.basarisiz + s.girmedi + s.devamsiz}</b><span>başarısız${s.bekliyor ? `, ${s.bekliyor} derste final bekleniyor` : ''}</span></div>
         <div class="stat"><b>${fmt(s.average)}</b><span>başarı notu ortalaması (kredisiz)</span></div></div>${exportedHTML(G.trExported)}
       <div class="card"><div class="row" style="margin-bottom:12px"><h2>${esc(tr.no)} ${esc(tr.name)}</h2><div class="spacer"></div>
           <button class="btn go" data-act="gr-student-export">Not dökümünü Excel olarak al</button></div>
@@ -806,6 +837,10 @@ async function handleFiles(kind, files) {
       applyPayload(out.exam); S.keyNotes = out.notes || [];
       render();
       toast(out.empty.length ? `Anahtar okundu; ${out.empty.length} soru boş kaldı, kontrol edin.` : 'Cevap anahtarı okundu. Ekrandaki işaretleri kontrol edin.', out.empty.length ? '' : 'ok');
+    } else if (kind === 'scores') {
+      const out = await api('POST', eurl(`/scores/upload?name=${encodeURIComponent(files[0].name)}&max=${encodeURIComponent(extMax())}`), files[0]);
+      applyPayload(out.exam); render();
+      toast(`${out.count} öğrencinin notu aktarıldı.` + (out.skipped ? ` ${out.skipped} satırın puanı okunamadı.` : ''), out.skipped ? '' : 'ok');
     } else if (kind === 'roster') {
       const out = await uploadTo('/roster/upload', files[0]);
       applyPayload(out.exam); render(); toast(`${out.count} öğrenci yüklendi.`, 'ok');
@@ -840,8 +875,9 @@ const A = {
   'new-exam': () => newExamDialog(),
   'close-modal': () => { $('#modal').innerHTML = ''; },
   'create-exam': async () => {
+    const external = ($('input[name=n-kind]:checked') || {}).value === 'dis';
     const body = { info: { ders_kodu: $('#n-kod').value, ders_adi: $('#n-ad').value, sinav_turu: $('#n-tur').value, tarih: $('#n-tarih').value, saat: $('#n-saat').value },
-      n_questions: Number($('#n-soru').value) || 20, n_options: Number($('#n-sik').value) || 5 };
+      n_questions: Number($('#n-soru').value) || 20, n_options: Number($('#n-sik').value) || 5, external };
     const out = await api('POST', '/api/exams', body);
     $('#modal').innerHTML = '';
     await openExam(out.id, 1);
@@ -936,6 +972,13 @@ const A = {
     if (!text.trim()) return toast('Önce listeyi kutuya yapıştırın.', 'bad');
     const out = await api('PUT', eurl('/roster'), { text }); applyPayload(out.exam); render(); toast(`${out.count} öğrenci kaydedildi.`, 'ok');
   },
+  'scores-paste': async () => {
+    const text = $('#scores-text').value;
+    if (!text.trim()) return toast('Önce notları kutuya yapıştırın.', 'bad');
+    const out = await api('PUT', eurl('/scores'), { text, max: extMax() });
+    applyPayload(out.exam); render(); toast(`${out.count} öğrencinin notu kaydedildi.` + (out.skipped ? ` ${out.skipped} satırın puanı okunamadı.` : ''), 'ok');
+  },
+  'scores-clear': async () => { if (await confirmBox('Notlar silinsin mi?', 'Bu sınava aktarılan bütün notlar silinir.', 'Sil', true)) { const out = await api('PUT', eurl('/scores'), { scores: [], max: extMax() }); applyPayload(out.exam); render(); } },
   'roster-clear': async () => { if (await confirmBox('Sınıf listesi silinsin mi?', 'Okunan kâğıtlar silinmez; yalnızca ad eşleştirmesi kalkar.', 'Sil', true)) { const out = await api('PUT', eurl('/roster'), { roster: [] }); applyPayload(out.exam); render(); } },
   'fix-digits': (el) => saveNow({ id_digits: Number(el.dataset.n) }),
   reread: async (el) => { await api('POST', eurl('/files/reread?name=' + encodeURIComponent(el.dataset.name))); await loadPapers(); refreshPapersZone(); startPoll(); },
@@ -1021,6 +1064,11 @@ document.addEventListener('change', (ev) => {
   const t = ev.target;
   if (t.dataset.file) { const files = Array.from(t.files); t.value = ''; handleFiles(t.dataset.file, files); return; }
   if (t.dataset.rf !== undefined && S.rep && t.tagName === 'SELECT') { S.rep.f[t.dataset.rf] = t.value; refreshReports(false); return; }
+  if (t.dataset.dz !== undefined && S.gr) {
+    api('PUT', '/api/grades/course/absent', { key: S.gr.key, no: t.dataset.dz, absent: t.checked })
+      .then(() => { S.gr.exported = null; return loadCourse(); }).then(render).catch(fail);
+    return;
+  }
   if (t.id === 'gr-course' && S.gr) { S.gr.key = t.value; S.gr.program = ''; S.gr.exported = null; loadCourse().then(render).catch(fail); return; }
   if (t.id === 'gr-program' && S.gr) { S.gr.program = t.value; S.gr.exported = null; loadCourse().then(render).catch(fail); return; }
   if (t.dataset.st !== undefined && S.set) { S.set[t.dataset.st] = t.type === 'checkbox' ? t.checked : Number(t.value); return; }
@@ -1030,6 +1078,10 @@ document.addEventListener('change', (ev) => {
   if (t.id === 'nopt') return void saveNow({ n_options: Number(t.value) });
   if (t.id === 'iddig') return void saveNow({ id_digits: Math.max(1, Math.min(S.app.max_id_digits, Number(t.value) || 9)) });
   if (t.id === 'only-review') { S.onlyReview = t.checked; return refreshPapersZone(); }
+  if (t.id === 'ext-max' && (ex().scores || []).length) {
+    api('PUT', eurl('/scores'), { scores: [], keep: true, max: extMax() }).then((out) => { applyPayload(out.exam); render(); }).catch((e) => { fail(e); render(); });
+    return;
+  }
   if (t.id === 'inc-absent') { S.includeAbsent = t.checked; return; }
   if (t.id === 'rv-no' && S.rv) return void rvUpdate({ student_no: t.value });
   if (t.id === 'rv-name' && S.rv) return void rvUpdate({ name: t.value });

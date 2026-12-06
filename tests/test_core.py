@@ -656,3 +656,140 @@ def test_grades_settings_backup_http(report_store):
     finally:
         srv.shutdown()
         srv.server_close()
+
+
+def test_absent_students_get_dz(report_store, tmp_path):
+    from urllib.parse import quote
+    from sinavdeg import grades, settings as ST
+    store, ids = report_store
+    srv, app = server.make_server(store)
+    server.serve_in_thread(srv)
+    try:
+        c = Client(srv, app)
+        key = next(x["key"] for x in c.call("GET", "/api/grades")["courses"] if x["ders"].startswith("BNK101"))
+        assert c.call("PUT", "/api/grades/course/absent", {"key": key, "no": "100000002", "absent": True})["absent"]
+        assert c.call("PUT", "/api/grades/course/weights", {"key": key, "weights": {"ara": 50, "kisa": 0, "final": 50}})["ok"]
+        table = c.call("GET", "/api/grades/course?key=" + quote(key))
+        omer = next(r for r in table["rows"] if r["no"] == "100000002")
+        assert (omer["status"], omer["harf"], omer["basari"], omer["dz"]) == ("devamsiz", "DZ", None, True)
+        assert table["summary"]["devamsiz"] == 1 and table["summary"]["basarili"] == 1 and table["custom_weights"]
+        tr = c.call("GET", "/api/grades/student?no=100000002")
+        assert tr["courses"][0]["status"] == "devamsiz" and tr["summary"]["devamsiz"] == 1
+        exp = c.call("POST", "/api/grades/course/export", {"key": key, "open": False})
+        ws = openpyxl.load_workbook(exp["path"], data_only=True)["Not Çizelgesi"]
+        head = [x.value for x in ws[6]]
+        row = next(r for r in ws.iter_rows(min_row=7, values_only=True) if r[0] == "100000002")
+        assert (row[head.index("Başarı Notu")], row[head.index("Harf Notu")], row[head.index("Durum")]) == (None, "DZ", "Devamsız")
+        # ağırlığı varsayılana döndürmek DZ işaretini silmez; işaret kaldırılınca not yeniden hesaplanır
+        assert c.call("PUT", "/api/grades/course/weights", {"key": key, "weights": None})["ok"]
+        assert next(r for r in c.call("GET", "/api/grades/course?key=" + quote(key))["rows"] if r["no"] == "100000002")["dz"]
+        c.call("PUT", "/api/grades/course/absent", {"key": key, "no": "100000002", "absent": False})
+        omer = next(r for r in c.call("GET", "/api/grades/course?key=" + quote(key))["rows"] if r["no"] == "100000002")
+        assert (omer["status"], omer["basari"], omer["dz"]) == ("basarili", 80, False)
+        assert ST.load(store.root)["courses"] == {}
+    finally:
+        srv.shutdown()
+        srv.server_close()
+
+
+# ------------------------------------------------------------------ Excel'den içe aktarma
+
+def _xlsx(rows):
+    wb = openpyxl.Workbook()
+    ws = wb.active
+    for r in rows:
+        ws.append(r)
+    buf = io.BytesIO()
+    wb.save(buf)
+    return buf.getvalue()
+
+
+def test_import_tables():
+    from sinavdeg import importers
+    rows = [["2026-2027 Güz BNK101"], [], ["Sıra", "Öğrenci No", "Adı", "Soyadı", "Vize Notu"],
+            [1, 202601001, "Ayşe", "Yılmaz", 85], [2, "202601002", "Ömer", "Çelik", "72,5"],
+            [3, 202601003, "Şule", "Işık", "GR"], [4, 202601004, "Ali", "Kaya", "?"]]
+    got, skipped = importers.scores_from_table(rows)
+    assert got == [{"no": "202601001", "ad": "Ayşe Yılmaz", "puan": 85.0}, {"no": "202601002", "ad": "Ömer Çelik", "puan": 72.5}]
+    assert skipped == 1                                             # "GR" not sayılmaz, "?" okunamayan
+    assert importers.scores_from_table(importers.table_from_text("202601001\tAyşe Yılmaz\t40\n202601002\tÖmer Çelik\t35,5"), 50)[0][1]["puan"] == 35.5
+    assert importers.scores_from_table(importers.table_from_text("202601001 Ayşe Nur Yılmaz 90\n202601002 Ömer Çelik 60"))[0] == [
+        {"no": "202601001", "ad": "Ayşe Nur Yılmaz", "puan": 90.0}, {"no": "202601002", "ad": "Ömer Çelik", "puan": 60.0}]
+    assert importers.scores_from_table([["202601001", 77], ["202601002", 55]])[0][0] == {"no": "202601001", "ad": "", "puan": 77.0}
+    with pytest.raises(ValueError):
+        importers.scores_from_table([["Öğrenci No", "Puan"], ["202601001", 120]])
+    with pytest.raises(ValueError):
+        importers.tables_from_file("eski.xls", b"x")
+
+    spec = M.form_spec(synth.demo_exam(6, 5, 9, n_tf=2))
+    key, points, notes = importers.key_from_table([["Soru", "Cevap", "Puan"], [1, "a", 10], ["2.", "E", 10], [3, "iptal", 20],
+                                                   [4, "F", 20], [5, "Doğru", 20], [6, "Y", 20], [9, "A", 5]], spec)
+    assert key == ["A", "E", "*", "", "D", "Y"] and points == {0: 10, 1: 10, 2: 20, 3: 20, 4: 20, 5: 20}
+    assert len(notes) == 2 and "4. sorunun" in notes[0] and "9. soru" in notes[1]
+    assert importers.key_from_table([["ABCD"], ["DY"]], spec)[0] == ["A", "B", "C", "D", "D", "Y"]
+    assert importers.key_from_table(importers.table_from_text("1 B\n2 C\n3 A\n4 E\n5 D\n6 Y"), spec)[0] == ["B", "C", "A", "E", "D", "Y"]
+
+
+def test_external_scores_exam_and_key_import_http(client):
+    from urllib.parse import quote
+    c = client
+    info = {"ders_kodu": "BNK101", "ders_adi": "Bankacılığa Giriş", "akademik_yil": "2026-2027", "donem": "Güz"}
+    ext = c.call("POST", "/api/exams", {"external": True, "info": {**info, "sinav_turu": "Ara Sınav", "tarih": "2026-11-10"}})
+    eid = ext["id"]
+    assert ext["external"] and ext["n_papers"] == 0
+    data = _xlsx([["Öğrenci No", "Adı Soyadı", "Puan"], [100000001, "Ayşe Şahin", 40], [100000002, "Ömer Çelik", 25],
+                  [100000003, "Şule Işık", "GR"]])
+    out = c.call("POST", f"/api/exams/{eid}/scores/upload?name=vize.xlsx&max=50", data)
+    assert out["count"] == 2 and out["skipped"] == 0 and out["exam"]["n_papers"] == 2 and out["exam"]["exam"]["external_max"] == 50
+    assert c.call("POST", f"/api/exams/{eid}/scores/upload?name=vize.xlsx&max=30", data)["_status"] == 400    # 40 > 30
+    assert c.call("GET", f"/api/exams/{eid}/form.pdf?kind=student")["_status"] == 400
+    assert c.call("POST", f"/api/exams/{eid}/papers/upload?name=a.pdf", b"x")["_status"] == 400
+    rows = c.call("GET", f"/api/exams/{eid}/papers")["rows"]
+    assert [(r["student_no"], r["total"]) for r in rows] == [("100000001", 40), ("100000002", 25)]
+    assert c.call("PUT", f"/api/exams/{eid}", {"info": {"derslik": "D-1"}, "questions": []})["exam"]["scores"]   # yalnızca bilgi değişir
+    listed = {e["id"]: e for e in c.call("GET", "/api/exams")["exams"]}
+    assert listed[eid]["external"] and listed[eid]["n_papers"] == 2
+
+    # aynı dersin optik formla okunan finali + Excel'den gelen vize → başarı notu
+    _add_exam(c.app.store, {**info, "sinav_turu": "Final", "tarih": "2027-01-12"}, "AAAA", [25, 25, 25, 25],
+              [("100000001", "", ["A", "A", "A", "B"]), ("100000002", "", ["A", "A", "A", "A"])])
+    key = c.call("GET", "/api/grades")["courses"][0]["key"]
+    table = c.call("GET", "/api/grades/course?key=" + quote(key))
+    got = {r["no"]: (r["ara"], r["final"], r["basari"], r["name"]) for r in table["rows"]}
+    assert got == {"100000001": (80, 75, 77, "Ayşe Şahin"), "100000002": (50, 100, 80, "Ömer Çelik")}
+    rep = c.call("GET", "/api/reports?tur=" + quote("Ara Sınav"))
+    assert rep["summary"]["papers"] == 2 and sorted(r["pct"] for r in rep["records"]) == [50, 80]
+    assert os.path.isfile(c.call("POST", "/api/reports/export", {"filters": {}, "open": False})["path"])
+    paste = c.call("PUT", f"/api/exams/{eid}/scores", {"text": "100000001;Ayşe Şahin;45\n100000002;Ömer Çelik;30", "max": 50})
+    assert paste["count"] == 2 and paste["exam"]["exam"]["scores"][0]["puan"] == 45
+    assert c.call("PUT", f"/api/exams/{eid}/scores", {"scores": [], "max": 50})["count"] == 0
+    assert c.call("POST", f"/api/exams/{eid}/copy")["external"]
+
+    # optik sınavda cevap anahtarını Excel'den alma
+    opt = c.call("POST", "/api/exams", {"info": {"ders_kodu": "X1"}, "n_questions": 4, "n_options": 5})
+    kx = _xlsx([["Soru", "Cevap", "Puan"], [1, "B", 10], [2, "D", 20], [3, "iptal", 30], [4, "E", 40]])
+    res = c.call("POST", f"/api/exams/{opt['id']}/key/upload?name=anahtar.xlsx", kx)
+    assert res["key"] == ["B", "D", "*", "E"] and res["empty"] == [] and res["exam"]["total_points"] == 100
+    assert [q["points"] for q in res["exam"]["exam"]["questions"]] == [10, 20, 30, 40]
+    res = c.call("POST", f"/api/exams/{opt['id']}/key/upload?name=anahtar.csv", "ACEB".encode())
+    assert res["key"] == ["A", "C", "E", "B"]
+    assert c.call("POST", f"/api/exams/{opt['id']}/key/upload?name=bos.csv", b"merhaba")["_status"] == 400
+    assert c.call("POST", f"/api/exams/{opt['id']}/scores/upload?name=n.xlsx&max=100", data)["_status"] == 400
+
+
+def test_heic_photo_if_library_present(tmp_path):
+    pillow_heif = pytest.importorskip("pillow_heif")
+    rng = np.random.default_rng(1)
+    exam = synth.demo_exam(10, 5, 9)
+    img, truth, no = _sheet(exam, rng, dpi=150)
+    path = tmp_path / "foto.heic"
+    try:
+        from PIL import Image
+        pillow_heif.register_heif_opener()
+        Image.fromarray(cv2.cvtColor(img, cv2.COLOR_BGR2RGB)).save(str(path), format="HEIF", quality=90)
+    except Exception as e:      # kodlayıcı yoksa okuma yolu sınanamaz
+        pytest.skip(f"HEIC yazılamadı: {e}")
+    pages = list(pdfio.iter_pages(str(path)))
+    assert len(pages) == 1
+    res = omr.read_page(pages[0][2], M.form_spec(exam))
+    assert res.ok and res.answers == truth and res.student_no == no

@@ -23,7 +23,7 @@ DEFAULTS = {
     # alt sınır (dahil), harf, katsayı — büyükten küçüğe
     "letters": [[90, "AA", 4.0], [85, "BA", 3.5], [75, "BB", 3.0], [70, "CB", 2.5], [60, "CC", 2.0],
                 [55, "DC", 1.5], [45, "DD", 1.0], [40, "FD", 0.5], [0, "FF", 0.0]],
-    "courses": {},                     # derse özel ağırlıklar: {ders anahtarı: {"weights": {...}}}
+    "courses": {},                     # derse özel: {ders anahtarı: {"weights": {...}, "dz": [öğrenci no, ...]}}
 }
 WEIGHT_KEYS = ("ara", "kisa", "final")
 WEIGHT_LABELS = {"ara": "Ara sınav", "kisa": "Kısa sınav ve diğer", "final": "Yarıyıl sonu (final / bütünleme)"}
@@ -80,8 +80,16 @@ def clean(data: dict) -> dict:
     if isinstance(data.get("courses"), dict):
         courses = {}
         for key, val in data["courses"].items():
-            if isinstance(val, dict) and val.get("weights"):
-                courses[str(key)] = {"weights": clean_weights(val["weights"])}
+            if not isinstance(val, dict):
+                continue
+            item = {}
+            if val.get("weights"):
+                item["weights"] = clean_weights(val["weights"])
+            dz = sorted({"".join(ch for ch in str(n) if ch.isdigit()) for n in (val.get("dz") or [])} - {""})
+            if dz:
+                item["dz"] = dz
+            if item:
+                courses[str(key)] = item
         out["courses"] = courses
     return out
 
@@ -103,6 +111,11 @@ def save(root: str, data: dict) -> dict:
         json.dump(out, f, ensure_ascii=False, indent=1)
     os.replace(tmp, os.path.join(root, FILE))
     return out
+
+
+def absent_for(settings: dict, course_key: str | None) -> set:
+    """Bir derste devamsız (DZ) işaretlenen öğrenci numaraları."""
+    return set(((settings.get("courses") or {}).get(course_key or "") or {}).get("dz") or [])
 
 
 def weights_for(settings: dict, course_key: str | None) -> tuple[dict, bool]:

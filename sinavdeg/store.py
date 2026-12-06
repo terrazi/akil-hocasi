@@ -113,6 +113,8 @@ class Store:
             try:
                 ex = _read_json(p)
                 pj = _read_json(os.path.join(self.root, name, PAPERS_FILE), {}) or {}
+                if ex.get("external"):
+                    pj = {"papers": ex.get("scores", [])}
                 out.append({
                     "id": name,
                     "title": M.exam_title(ex),
@@ -123,6 +125,7 @@ class Store:
                     "n_questions": len(ex.get("questions", [])),
                     "n_papers": len(pj.get("papers", [])),
                     "updated": ex.get("updated", ""),
+                    "external": bool(ex.get("external")),
                     "search": M.fold(" ".join([M.exam_title(ex), M.date_time_label(ex), M.unit_label(ex),
                                                M.instructor_label(ex), ex["info"].get("akademik_yil", ""),
                                                ex["info"].get("donem", ""), ex["info"].get("sinav_adi", "")])),
@@ -133,12 +136,16 @@ class Store:
         return out
 
     def create_exam(self, info: dict | None = None, n_questions: int = 20, n_options: int = 5,
-                    id_digits: int = 9, base: dict | None = None) -> tuple[str, dict]:
+                    id_digits: int = 9, base: dict | None = None, external: bool = False) -> tuple[str, dict]:
         with self.lock:
             if base is not None:
                 ex = json.loads(json.dumps(base))
                 fresh = M.new_exam(1)
                 ex["uid"], ex["created"] = fresh["uid"], fresh["created"]
+            elif external:      # notları Excel'den aktarılacak sınav: form, anahtar ve okuma yok
+                ex = M.new_exam(1, 5, 9)
+                ex.update(external=True, external_max=100.0, scores=[], key=["A"])
+                ex["questions"] = [{"type": "M", "points": 100.0}]
             else:
                 ex = M.new_exam(n_questions, n_options, id_digits)
             for k, v in (info or {}).items():
@@ -179,6 +186,9 @@ class Store:
                 for k, _ in M.INFO_FIELDS:
                     if k in data["info"]:
                         new["info"][k] = str(data["info"][k] or "").strip()
+            if ex.get("external"):      # dışarıdan aktarılan sınavda yalnızca bilgiler değişir
+                self.save(exam_id, new)
+                return new
             if "n_options" in data:
                 new["n_options"] = int(data["n_options"])
             if "id_digits" in data:
@@ -323,7 +333,35 @@ class Store:
     def rows(self, exam_id: str) -> tuple[dict, list[dict], dict]:
         ex = self.load(exam_id)
         data = self.papers(exam_id)
+        if ex.get("external"):
+            return ex, G.external_rows(ex), data
         return ex, G.annotate(ex, data["papers"]), data
+
+    def set_scores(self, exam_id: str, scores: list[dict], max_points: float) -> dict:
+        """Dışarıdan aktarılan sınavın notlarını kaydeder."""
+        with self.lock:
+            ex = self.load(exam_id)
+            if not ex.get("external"):
+                raise ValueError("Bu sınav optik formla okunuyor; notları dışarıdan aktarılamaz.")
+            max_points = float(max_points)
+            if not (0 < max_points <= 1000):
+                raise ValueError("Tam not 0'dan büyük olmalı.")
+            clean, seen = [], set()
+            for s in scores:
+                no = M.normalize_no(s.get("no"))
+                if not no or no in seen:
+                    continue
+                puan = float(s.get("puan"))
+                if puan < 0 or puan > max_points + 1e-9:
+                    raise ValueError(f"{no} numaralı öğrencinin puanı ({puan:g}) 0 ile {max_points:g} arasında değil.")
+                seen.add(no)
+                clean.append({"no": no, "ad": str(s.get("ad") or "").strip(), "puan": puan})
+            ex["scores"] = clean
+            ex["external_max"] = max_points
+            ex["questions"] = [{"type": "M", "points": max_points}]
+            ex["key"] = ["A"]
+            self.save(exam_id, ex)
+            return ex
 
 
 def _silent_remove(path: str) -> None:

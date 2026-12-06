@@ -20,7 +20,7 @@ import cv2
 from . import APP_NAME, __version__
 import zipfile
 
-from . import excel, formpdf, grades, grading as G, layout as L, model as M, omr, paths, pdfio, reports, roster
+from . import excel, formpdf, grades, grading as G, importers, layout as L, model as M, omr, paths, pdfio, reports, roster
 from . import settings as ST
 from .store import Conflict, NotFound, Reader, Store, read_key_file, safe_name
 
@@ -71,6 +71,8 @@ class App:
         r("POST", r"/api/exams/(?P<eid>[^/]+)/form/save", self.form_save)
         r("POST", r"/api/exams/(?P<eid>[^/]+)/key/upload", self.key_upload)
         r("GET", r"/api/exams/(?P<eid>[^/]+)/key\.jpg", self.key_image)
+        r("POST", r"/api/exams/(?P<eid>[^/]+)/scores/upload", self.scores_upload)
+        r("PUT", r"/api/exams/(?P<eid>[^/]+)/scores", self.scores_put)
         r("POST", r"/api/exams/(?P<eid>[^/]+)/roster/upload", self.roster_upload)
         r("PUT", r"/api/exams/(?P<eid>[^/]+)/roster", self.roster_put)
         r("POST", r"/api/exams/(?P<eid>[^/]+)/papers/upload", self.papers_upload)
@@ -92,6 +94,7 @@ class App:
         r("GET", r"/api/grades", self.grades_list)
         r("GET", r"/api/grades/course", self.grades_course)
         r("PUT", r"/api/grades/course/weights", self.grades_weights)
+        r("PUT", r"/api/grades/course/absent", self.grades_absent)
         r("POST", r"/api/grades/course/export", self.grades_course_export)
         r("GET", r"/api/grades/students", self.grades_students)
         r("GET", r"/api/grades/student", self.grades_student)
@@ -133,6 +136,9 @@ class App:
             for k in ("birim", "bolum", "program", "unvan", "ogretim_elemani", "akademik_yil", "donem"):
                 if not str(info.get(k) or "").strip() and last.get(k):
                     info[k] = last[k]
+        if body.get("external"):
+            eid, _ = self.store.create_exam(info=info, external=True)
+            return self._exam_payload(eid)
         eid, _ = self.store.create_exam(info=info,
                                         n_questions=int(body.get("n_questions") or 20),
                                         n_options=int(body.get("n_options") or 5),
@@ -141,6 +147,9 @@ class App:
 
     def exam_copy(self, rq, eid):
         ex = self.store.load(eid)
+        if ex.get("external"):
+            new_id, _ = self.store.create_exam(info=ex["info"], external=True)
+            return self._exam_payload(new_id)
         base = {k: ex[k] for k in ("info", "n_options", "id_digits", "questions", "roster") if k in ex}
         base["key"] = [""] * len(ex["questions"])
         base["uid"] = base["created"] = base["updated"] = ""
@@ -152,9 +161,12 @@ class App:
         spec = M.form_spec(ex)
         lay = L.Layout(spec)
         data = self.store.papers(eid)
+        if ex.get("external"):
+            data = {"papers": ex.get("scores", [])}
         return {
             "id": eid,
             "exam": ex,
+            "external": bool(ex.get("external")),
             "title": M.exam_title(ex),
             "layout": lay.to_json(),
             "capacity": L.capacity(int(ex["n_options"]), M.types_string(ex)),
@@ -178,8 +190,14 @@ class App:
         return {"ok": True}
 
     # ------------------------------------------------------------ formlar
-    def _form(self, eid: str, kind: str) -> tuple[bytes, str]:
+    def _optical(self, eid: str) -> dict:
         ex = self.store.load(eid)
+        if ex.get("external"):
+            raise HttpError(400, "Bu sınavın notları Excel'den aktarılıyor; form, cevap anahtarı ve okuma adımları yok.")
+        return ex
+
+    def _form(self, eid: str, kind: str) -> tuple[bytes, str]:
+        ex = self._optical(eid)
         title = M.exam_title(ex)
         if kind == "key":
             return formpdf.build_form_pdf(ex, L.KIND_KEY), f"{title} - Cevap Anahtarı Şablonu.pdf"
@@ -220,11 +238,74 @@ class App:
     # ------------------------------------------------------------ cevap anahtarı
     def key_upload(self, rq, eid):
         name = rq.q("name", "anahtar.pdf")
+        self._optical(eid)
+        if os.path.splitext(name)[1].lower() in (".xlsx", ".xlsm", ".xls", ".csv", ".txt", ".tsv"):
+            return self._key_from_table(eid, name, rq.body())
         out = read_key_file(self.store, eid, name, rq.body())
         if not out.get("ok"):
             raise HttpError(400, "Cevap anahtarı okunamadı. " + out.get("error", ""))
         out["exam"] = self._exam_payload(eid)
         return out
+
+    def _key_from_table(self, eid: str, name: str, content: bytes) -> dict:
+        """Cevap anahtarını Excel / CSV dosyasından alır (soru no, cevap, isteğe bağlı puan)."""
+        with self.store.lock:
+            ex = self.store.load(eid)
+            spec = M.form_spec(ex)
+            try:
+                key, points, notes = importers.key_from_file(name, content, spec)
+            except ValueError as e:
+                raise HttpError(400, str(e))
+            ex["key"] = key
+            for q, pts in points.items():
+                ex["questions"][q]["points"] = float(pts)
+            self.store.save(eid, ex)
+        if points:
+            notes.append(f"{len(points)} sorunun puanı da dosyadan alındı.")
+        return {"ok": True, "page": 0, "key": key, "status": [], "notes": notes,
+                "empty": [q + 1 for q, k in enumerate(key) if not k], "exam": self._exam_payload(eid)}
+
+    # ------------------------------------------------------------ dışarıdan not aktarma
+    def _scores_result(self, eid: str, scores: list[dict], skipped: int, max_points: float) -> dict:
+        if not scores:
+            raise HttpError(400, "Öğrenci numarası ve puan bulunamadı. Tabloda numara ve puan sütunu olmalı.")
+        self.store.set_scores(eid, scores, max_points)
+        return {"count": len(scores), "skipped": skipped, "exam": self._exam_payload(eid)}
+
+    def _max_points(self, value) -> float:
+        try:
+            v = float(str(value or 100).replace(",", "."))
+        except ValueError:
+            raise HttpError(400, "Tam not sayı olmalı.")
+        if not (0 < v <= 1000):
+            raise HttpError(400, "Tam not 0'dan büyük olmalı.")
+        return v
+
+    def scores_upload(self, rq, eid):
+        max_points = self._max_points(rq.q("max", "100"))
+        try:
+            scores, skipped = importers.scores_from_file(rq.q("name", "notlar.xlsx"), rq.body(), max_points)
+        except ValueError as e:
+            raise HttpError(400, str(e))
+        return self._scores_result(eid, scores, skipped, max_points)
+
+    def scores_put(self, rq, eid):
+        body = rq.json()
+        max_points = self._max_points(body.get("max"))
+        if "text" in body:
+            try:
+                scores, skipped = importers.scores_from_table(importers.table_from_text(body["text"]), max_points)
+            except ValueError as e:
+                raise HttpError(400, str(e))
+        else:
+            scores, skipped = list(body.get("scores") or []), 0
+            if not scores:                      # yalnızca tam not değişti ya da liste temizlendi
+                ex = self.store.load(eid)
+                scores = ex.get("scores", []) if body.get("keep") else []
+                if not scores:
+                    self.store.set_scores(eid, [], max_points)
+                    return {"count": 0, "skipped": 0, "exam": self._exam_payload(eid)}
+        return self._scores_result(eid, scores, skipped, max_points)
 
     def key_image(self, rq, eid):
         return self._send_page(eid, "anahtar.jpg")
@@ -263,6 +344,7 @@ class App:
 
     # ------------------------------------------------------------ kâğıtlar
     def papers_upload(self, rq, eid):
+        self._optical(eid)
         name = self.store.add_upload(eid, rq.q("name", "tarama.pdf"), rq.body())
         self.reader.enqueue(eid, name)
         return {"name": name}
@@ -288,7 +370,8 @@ class App:
                 "total_points": M.total_points(ex),
                 "key_problems": M.key_problems(ex),
                 "roster": len(ex.get("roster", [])),
-                "key_suspects": G.item_stats(ex, rows)["suspects"] if rows and not M.key_problems(ex) else [],
+                "key_suspects": (G.item_stats(ex, rows)["suspects"]
+                                 if rows and not ex.get("external") and not M.key_problems(ex) else []),
             },
         }
 
@@ -351,6 +434,7 @@ class App:
     def export(self, rq, eid):
         if self.reader.busy():
             raise HttpError(409, "Okuma sürüyor; bitince yeniden deneyin.")
+        self._optical(eid)
         ex, rows, _ = self.store.rows(eid)
         problems = M.key_problems(ex)
         if problems:
@@ -452,13 +536,38 @@ class App:
         with self.store.lock:
             st = ST.load(self.store.root)
             courses = dict(st.get("courses") or {})
+            item = dict(courses.get(key) or {})
             if body.get("weights"):
-                courses[key] = {"weights": ST.clean_weights(body["weights"])}
+                item["weights"] = ST.clean_weights(body["weights"])
             else:
-                courses.pop(key, None)
+                item.pop("weights", None)
+            courses[key] = item
             st["courses"] = courses
             ST.save(self.store.root, st)
         return {"ok": True}
+
+    def grades_absent(self, rq):
+        """Bir öğrenciyi o derste devamsız (DZ) olarak işaretler ya da işareti kaldırır."""
+        body = rq.json()
+        key = str(body.get("key") or "")
+        no = M.normalize_no(body.get("no"))
+        self._course(key)
+        if not no:
+            raise HttpError(400, "Öğrenci numarası gerekli.")
+        with self.store.lock:
+            st = ST.load(self.store.root)
+            courses = dict(st.get("courses") or {})
+            item = dict(courses.get(key) or {})
+            dz = set(item.get("dz") or [])
+            if body.get("absent"):
+                dz.add(no)
+            else:
+                dz.discard(no)
+            item["dz"] = sorted(dz)
+            courses[key] = item
+            st["courses"] = courses
+            ST.save(self.store.root, st)
+        return {"ok": True, "absent": bool(body.get("absent"))}
 
     def _export_name(self, prefix: str, label: str) -> str:
         stamp = _dt.datetime.now().strftime("%Y-%m-%d %H.%M.%S")

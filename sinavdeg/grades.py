@@ -19,7 +19,8 @@ from . import settings as ST
 COMPONENT = {"Ara Sınav": "ara", "Mazeret Sınavı": "mazeret", "Kısa Sınav": "kisa", "Diğer": "kisa",
              "Final": "final", "Bütünleme": "but", "Tek Ders Sınavı": "tek"}
 COMP_ORDER = {"ara": 0, "mazeret": 1, "kisa": 2, "final": 3, "but": 4, "tek": 5}
-STATUS_LABEL = {"basarili": "Başarılı", "basarisiz": "Başarısız", "girmedi": "Girmedi", "bekliyor": "Final bekleniyor"}
+STATUS_LABEL = {"basarili": "Başarılı", "basarisiz": "Başarısız", "girmedi": "Girmedi", "bekliyor": "Final bekleniyor",
+                "devamsiz": "Devamsız"}
 EMPTY = "(belirtilmemiş)"
 
 
@@ -181,6 +182,7 @@ def compute_course(course: dict, st: dict, program: str = "") -> dict:
     exams = [e for e in course["exams"] if not program or e["program"] == program]
     weights, custom = ST.weights_for(st, course["key"])
     slot_of, slots = assign_slots(exams)
+    dz = ST.absent_for(st, course["key"])
     has_final = any(e["comp"] in ("final", "tek") or (e["comp"] == "but" and st["butunleme_replaces_final"])
                     for e in exams)
     students: dict = {}
@@ -207,7 +209,11 @@ def compute_course(course: dict, st: dict, program: str = "") -> dict:
         for (comp, _slot), s in sorted(in_slot.items(), key=lambda kv: kv[0][1]):
             by_comp.setdefault(comp, []).append(s)
         res = student_result(by_comp, slots, has_final, st, weights)
-        rows.append({"no": no, "name": students[no], "scores": per_exam, **res})
+        if no in dz:      # devam şartını sağlamayan öğrenci: sınav notlarına bakılmaz
+            res.update(basari=None, status="devamsiz", status_label=STATUS_LABEL["devamsiz"],
+                       reason="Devam şartını yerine getirmedi", harf="DZ" if st["show_letters"] else "",
+                       katsayi=0.0 if st["show_letters"] else None)
+        rows.append({"no": no, "name": students[no], "scores": per_exam, "dz": no in dz, **res})
     done = [r for r in rows if r["status"] in ("basarili", "basarisiz")]
     counts = Counter(r["status"] for r in rows)
     programs = sorted({e["program"] for e in course["exams"]}, key=M.fold)
@@ -224,7 +230,7 @@ def compute_course(course: dict, st: dict, program: str = "") -> dict:
         "rows": rows,
         "summary": {
             "students": len(rows), "basarili": counts["basarili"], "basarisiz": counts["basarisiz"],
-            "girmedi": counts["girmedi"], "bekliyor": counts["bekliyor"],
+            "girmedi": counts["girmedi"], "bekliyor": counts["bekliyor"], "devamsiz": counts["devamsiz"],
             "average": statistics.fmean(r["basari"] for r in done) if done else None,
             "unread": sum(e["unread"] for e in exams),
         },
@@ -284,6 +290,7 @@ def student_transcript(store, st: dict, no: str) -> dict:
             "basarili": sum(1 for i in items if i["status"] == "basarili"),
             "basarisiz": sum(1 for i in items if i["status"] == "basarisiz"),
             "girmedi": sum(1 for i in items if i["status"] == "girmedi"),
+            "devamsiz": sum(1 for i in items if i["status"] == "devamsiz"),
             "bekliyor": sum(1 for i in items if i["status"] == "bekliyor"),
             "average": statistics.fmean(i["basari"] for i in done) if done else None,
             "coef_average": statistics.fmean(coefs) if coefs else None,
@@ -387,7 +394,12 @@ def export_course(table: dict, st: dict, path: str) -> dict:
         bas = xl_rowcol_to_cell(r, c_bas)
         kisa_term = f"+N({xl_rowcol_to_cell(r, c_kisa)})*{R['kisa']}" if c_kisa is not None else ""
         status_fmt = F["center"]
-        if not table["has_final"]:
+        if row["status"] == "devamsiz":
+            ws.write_blank(r, c_bas, None, grade_fmt)
+            if c_harf is not None:
+                ws.write_string(r, c_harf, "DZ", F["grade"])
+            ws.write_string(r, c_dur, "Devamsız", status_fmt)
+        elif not table["has_final"]:
             ws.write_blank(r, c_bas, None, grade_fmt)
             if c_harf is not None:
                 ws.write_blank(r, c_harf, None, F["center"])
@@ -416,7 +428,8 @@ def export_course(table: dict, st: dict, path: str) -> dict:
     ws.freeze_panes(top + 1, 2)
     if table["rows"]:
         ws.autofilter(top, 0, last, c_dur)
-        for text, fmt in (("Başarılı", F["ok"]), ("Başarısız", F["bad"]), ("Girmedi", F["bad"]), ("bekleniyor", F["wait"])):
+        for text, fmt in (("Başarılı", F["ok"]), ("Başarısız", F["bad"]), ("Girmedi", F["bad"]), ("Devamsız", F["bad"]),
+                          ("bekleniyor", F["wait"])):
             ws.conditional_format(top + 1, c_dur, last, c_dur, {"type": "text", "criteria": "containing",
                                                                 "value": text, "format": fmt})
     ws.set_landscape()
@@ -428,7 +441,7 @@ def export_course(table: dict, st: dict, path: str) -> dict:
     s = table["summary"]
     r += 1
     for label, value in (("Öğrenci sayısı", s["students"]), ("Başarılı", s["basarili"]), ("Başarısız", s["basarisiz"]),
-                         ("Girmedi", s["girmedi"])):
+                         ("Girmedi", s["girmedi"]), ("Devamsız", s["devamsiz"])):
         ws.write(r, 0, label, F["label"])
         ws.write_number(r, 1, value, F["info"])
         r += 1
@@ -517,7 +530,7 @@ def export_student(tr: dict, st: dict, path: str) -> dict:
     s = tr["summary"]
     r += 1
     for label, value in (("Ders sayısı", s["courses"]), ("Başarılı", s["basarili"]), ("Başarısız", s["basarisiz"]),
-                         ("Girmedi", s["girmedi"]), ("Final bekleniyor", s["bekliyor"])):
+                         ("Girmedi", s["girmedi"]), ("Devamsız", s["devamsiz"]), ("Final bekleniyor", s["bekliyor"])):
         ws.write(r, 0, label, F["label"])
         ws.write_number(r, 1, value, F["info"])
         r += 1

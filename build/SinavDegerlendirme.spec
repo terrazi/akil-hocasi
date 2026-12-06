@@ -16,6 +16,14 @@ for pkg in ("pypdfium2", "pypdfium2_raw"):
     datas += d
     binaries += b
     hiddenimports += h
+try:                                  # isteğe bağlı: iPhone HEIC fotoğrafları
+    import pillow_heif  # noqa: F401
+    d, b, h = collect_all("pillow_heif")
+    datas += d
+    binaries += b
+    hiddenimports += h
+except Exception:
+    pass
 
 a = Analysis(
     [os.path.join(ROOT, "main.py")],

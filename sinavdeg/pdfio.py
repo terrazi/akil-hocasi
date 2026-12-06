@@ -97,11 +97,33 @@ def decode_tiff(data: bytes) -> list[np.ndarray]:
     return decode_image(data)
 
 
+def decode_heic(data: bytes) -> list[np.ndarray]:
+    """iPhone'un HEIC fotoğrafını açar (pillow-heif kitaplığı kuruluysa)."""
+    advice = "fotoğrafı JPG olarak kaydedip yükleyin (iPhone: Ayarlar > Kamera > Biçimler > En Uyumlu)."
+    try:
+        import pillow_heif
+    except Exception:
+        raise UnsupportedFile("HEIC fotoğraflar bu kurulumda okunamıyor; " + advice)
+    try:
+        import io
+        heif = pillow_heif.open_heif(io.BytesIO(data), convert_hdr_to_8bit=True, bgr_mode=True)
+        arr = np.asarray(heif)
+        if arr.ndim != 3 or arr.shape[2] < 3:
+            raise ValueError("beklenmeyen görüntü biçimi")
+        return [_limit(np.ascontiguousarray(arr[:, :, :3]))]
+    except UnsupportedFile:
+        raise
+    except Exception as e:
+        raise UnsupportedFile(f"HEIC fotoğraf açılamadı ({e}); " + advice)
+
+
 def iter_pages(path: str) -> Iterator[tuple[int, int, np.ndarray]]:
     """Dosyadaki sayfaları (sayfa_no, toplam_sayfa, görüntü) olarak verir. Sayfa numarası 1'den başlar."""
     ext = os.path.splitext(path)[1].lower()
     if ext in (".heic", ".heif"):
-        raise UnsupportedFile("HEIC fotoğraflar desteklenmiyor; fotoğrafı JPG olarak kaydedip yükleyin.")
+        with open(path, "rb") as f:
+            yield 1, 1, decode_heic(f.read())[0]
+        return
     if ext not in SUPPORTED_EXTS:
         raise UnsupportedFile(f"Desteklenmeyen dosya türü: {ext or '(uzantısız)'}")
     with open(path, "rb") as f:

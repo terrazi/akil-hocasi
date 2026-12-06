@@ -170,6 +170,22 @@ def annotate(exam: dict, papers: list[dict]) -> list[dict]:
     return rows
 
 
+def external_rows(exam: dict) -> list[dict]:
+    """Notları Excel'den aktarılan sınav için (kâğıt okunmadan) satırlar üretir."""
+    roster = roster_map(exam)
+    rows = []
+    for i, s in enumerate(exam.get("scores", []), 1):
+        no = M.normalize_no(s.get("no"))
+        rows.append({
+            "id": f"d{i:05d}", "file": "", "page": 0, "student_no": no,
+            "name": (s.get("ad") or "").strip() or roster.get(no, ""), "name_from_roster": False, "suggest_no": "",
+            "answers": [], "status": [], "flags": [], "reviewed": True, "edited": False, "needs_review": False,
+            "scores": [float(s.get("puan") or 0)], "marks": [], "total": float(s.get("puan") or 0),
+            "dogru": None, "yanlis": None, "bos": None, "iptal": 0,
+        })
+    return rows
+
+
 def sort_rows(rows: list[dict]) -> list[dict]:
     def k(r):
         no = r.get("student_no", "")

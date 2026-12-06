@@ -40,6 +40,13 @@ final, bütünleme, tek ders) ağırlıklı başarı notunu, harf notunu ve baş
 dersten derse değiştirilebilir. "Öğrenci bazında" sekmesi bir öğrencinin bütün derslerini gösterir. İkisi de
 Excel olarak alınır; not çizelgesindeki başarı notu, harf ve durum formüldür.
 
+**Excel ile alışveriş.** İçe: sınıf listesi (.xlsx / .csv / yapıştırma), cevap anahtarı (soru no, cevap, isteğe
+bağlı puan) ve optik formla okunmayan sınavların notları ("Yeni sınav" penceresinde "Notları Excel'den
+aktarılacak" seçeneği; klasik sınav, ödev, uygulama notları ders notu hesabına girer). Dışa: sınav sonuçları,
+toplu raporlar, ders not çizelgesi ve öğrenci not dökümü.
+
+Devam şartını sağlamayan öğrenci ders notları ekranında "Devamsız" olarak işaretlenir; notu DZ olur.
+
 **Ayarlar**: varsayılan sınav ağırlıkları (ara sınav %40, yarıyıl sonu %60), yarıyıl sonu alt sınırı (50),
 geçme notu (60), yuvarlama, harf notu tablosu ve yedek alma. Varsayılanlar Tokat Gaziosmanpaşa Üniversitesi
 Ön Lisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliğinden alınmıştır; kendi biriminizin güncel kurallarına
@@ -56,7 +63,9 @@ Sınavlar `Belgeler\Sınav Değerlendirme` klasöründe saklanır.
 - Program yalnızca kendi ürettiği formu okur. Hazır (matbaa) optik formlar desteklenmez.
 - El yazısı okunmaz: öğrenci adı sınıf listesinden bulunur ya da kontrol ekranında elle yazılır.
 - Tek sayfaya en fazla 150 soru (5 şıklı) sığar.
-- iPhone'un HEIC fotoğrafları okunmaz; JPG olarak aktarın.
+- iPhone'un HEIC fotoğrafları, kurulumda isteğe bağlı `pillow-heif` kitaplığı varsa okunur; yoksa JPG olarak
+  aktarın (iPhone: Ayarlar > Kamera > Biçimler > En Uyumlu).
+- Eski biçimli `.xls` dosyaları içe aktarılamaz; `.xlsx` olarak kaydedin ya da hücreleri yapıştırın.
 - Fotoğrafta kâğıdın dört köşesindeki kareler görünmeli, kâğıt olabildiğince düz olmalıdır. Çok kıvrık ya
   da bulanık sayfalar “kontrol edin” uyarısı alır.
 
