@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8"><title>deneme</title></head>
+<body>
+<script type="module">
+const ver = new URLSearchParams(location.search).get('v');
+const t0 = performance.now();
+try {
+  const { loadPyodide } = await import(`https://cdn.jsdelivr.net/pyodide/v${ver}/full/pyodide.mjs`);
+  const py = await loadPyodide();
+  const t1 = performance.now();
+  await py.loadPackage(['numpy', 'opencv-python', 'pillow', 'micropip']);
+  const t2 = performance.now();
+  const out = await py.runPythonAsync(`
+import sys, json, io, time
+import numpy as np, cv2
+info = {"python": sys.version.split()[0], "numpy": np.__version__, "cv2": cv2.__version__}
+info["aruco"] = hasattr(cv2, "aruco")
+if info["aruco"]:
+    names = ("ArucoDetector", "DetectorParameters", "getPredefinedDictionary", "generateImageMarker", "DICT_4X4_50", "CORNER_REFINE_SUBPIX")
+    info["aruco_api"] = [n for n in names if hasattr(cv2.aruco, n)]
+    try:
+        d = cv2.aruco.getPredefinedDictionary(cv2.aruco.DICT_4X4_50)
+        canvas = np.full((1200, 900), 255, np.uint8)
+        for i, (y, x) in enumerate(((60, 60), (60, 720), (1020, 720), (1020, 60))):
+            canvas[y:y + 120, x:x + 120] = cv2.aruco.generateImageMarker(d, i, 120)
+        p = cv2.aruco.DetectorParameters()
+        p.cornerRefinementMethod = cv2.aruco.CORNER_REFINE_SUBPIX
+        det = cv2.aruco.ArucoDetector(d, p)
+        t = time.time()
+        c, ids, _ = det.detectMarkers(canvas)
+        info["detect"] = None if ids is None else sorted(ids.flatten().tolist())
+        info["detect_ms"] = round((time.time() - t) * 1000)
+    except Exception as e:
+        info["detect"] = "ERR " + repr(e)
+for fn in ("findHomography", "warpPerspective", "matchTemplate", "morphologyEx", "createCLAHE", "imencode", "imdecode",
+           "GaussianBlur", "perspectiveTransform", "getStructuringElement", "minMaxLoc", "arcLength", "findContours"):
+    if not hasattr(cv2, fn):
+        info.setdefault("missing", []).append(fn)
+img = np.zeros((50, 60, 3), np.uint8)
+for ext in (".jpg", ".png"):
+    try:
+        ok, b = cv2.imencode(ext, img)
+        info["enc" + ext] = len(b) if ok else False
+    except Exception as e:
+        info["enc" + ext] = "ERR " + str(e)[:80]
+try:
+    big = (np.random.rand(2970, 2100) * 255).astype(np.uint8)
+    t = time.time()
+    H = np.array([[1.0, 0.01, 3], [0.01, 1.0, 2], [0, 0, 1]])
+    w = cv2.warpPerspective(big, H, (2100, 2970))
+    r = cv2.matchTemplate(w[:600, :600].astype(np.float32), w[100:200, 100:200].astype(np.float32), cv2.TM_CCOEFF_NORMED)
+    info["warp_ms"] = round((time.time() - t) * 1000)
+except Exception as e:
+    info["warp"] = "ERR " + repr(e)
+import micropip
+try:
+    await micropip.install(["reportlab", "XlsxWriter", "openpyxl"])
+    import reportlab, xlsxwriter, openpyxl
+    info["reportlab"] = reportlab.Version
+    info["xlsxwriter"] = xlsxwriter.__version__
+    info["openpyxl"] = openpyxl.__version__
+    from reportlab.pdfgen import canvas as rc
+    buf = io.BytesIO()
+    c = rc.Canvas(buf)
+    c.drawString(100, 700, "merhaba")
+    c.circle(100, 100, 20)
+    c.save()
+    info["pdf_bytes"] = len(buf.getvalue())
+    wb = xlsxwriter.Workbook(buf2 := io.BytesIO(), {"in_memory": True})
+    ws = wb.add_worksheet("A"); ws.write(0, 0, 1); ws.write_formula(1, 0, "=SUM(A1:A1)", None, 1); wb.close()
+    info["xlsx_bytes"] = len(buf2.getvalue())
+except Exception as e:
+    info["micropip"] = "ERR " + repr(e)[:300]
+import threading
+try:
+    t = threading.Thread(target=lambda: None)
+    t.start()
+    info["threads"] = True
+except Exception as e:
+    info["threads"] = "ERR " + str(e)[:60]
+import os
+info["cwd"] = os.getcwd()
+json.dumps(info, ensure_ascii=False)
+`);
+  console.log('PROBE ' + JSON.stringify({ load_ms: Math.round(t1 - t0), pkg_ms: Math.round(t2 - t1), total_ms: Math.round(performance.now() - t0) }) + ' ' + out);
+} catch (e) {
+  console.log('PROBE-ERROR ' + (e && e.stack || e));
+}
+window.probeDone = true;
+</script>
+</body></html>

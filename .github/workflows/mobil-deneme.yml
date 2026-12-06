@@ -1,0 +1,24 @@
+name: Mobil deneme
+
+on:
+  push:
+    branches: [sinav-degerlendirme]
+    paths: ["mobil/probe/**", ".github/workflows/mobil-deneme.yml"]
+  workflow_dispatch:
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Pyodide ve OpenCV tarayicida calisiyor mu
+        working-directory: mobil/probe
+        run: |
+          npm init -y > /dev/null
+          npm install playwright pyodide > /dev/null
+          npx playwright install --with-deps chromium webkit > /dev/null
+          node probe.mjs
