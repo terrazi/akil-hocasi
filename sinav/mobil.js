@@ -285,6 +285,24 @@ function resolveImages() {
   });
 }
 
+// ------------------------------------------------------------ telefona kurulan uygulama (IPA / APK) köprüsü
+// Kurulu uygulamada sayfa uygulamanın içinden açılır; dosya paylaşma ve kaydetme telefonun kendi pencereleriyle yapılır.
+const NATIVE_IOS = Boolean(window.webkit && window.webkit.messageHandlers && window.webkit.messageHandlers.sdNative);
+const NATIVE_AND = Boolean(window.SDNative && window.SDNative.shareFile);
+const NATIVE = NATIVE_IOS || NATIVE_AND;
+async function base64Of(blob) {
+  const buf = new Uint8Array(await blob.arrayBuffer());
+  let out = '';
+  for (let i = 0; i < buf.length; i += 0x8000) out += String.fromCharCode.apply(null, buf.subarray(i, i + 0x8000));
+  return btoa(out);
+}
+async function nativeFile(action, name, blob) {
+  const data = await base64Of(blob), mime = blob.type || 'application/octet-stream';
+  if (NATIVE_IOS) window.webkit.messageHandlers.sdNative.postMessage({ action, name, mime, data });
+  else if (action === 'save') window.SDNative.saveFile(name, mime, data);
+  else window.SDNative.shareFile(name, mime, data);
+}
+
 // ------------------------------------------------------------ dosyayı kullanıcıya verme
 let lastUrl = '';
 function showFile(name, blob) {
@@ -296,6 +314,17 @@ function showFile(name, blob) {
   const pdf = /pdf/i.test(file.type);
   const standalone = (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches) || navigator.standalone === true;
   const modal = $('#modal');
+  if (NATIVE) {
+    modal.innerHTML = `<div class="dialog" role="dialog" aria-modal="true"><h2>Dosya hazır</h2><p class="fname">${esc(name)}</p>
+      <div class="sheet"><button class="btn primary big" data-x="nshare">${pdf ? 'Paylaş, yazdır ya da kaydet' : 'Paylaş ya da kaydet'}</button>
+        ${NATIVE_AND ? '<button class="btn big" data-x="nsave">İndirilenler klasörüne kaydet</button>' : ''}
+        <button class="btn big" data-x="close">Kapat</button></div></div>`;
+    modal.querySelector('[data-x=close]').onclick = () => { modal.innerHTML = ''; };
+    modal.querySelector('[data-x=nshare]').onclick = () => nativeFile('share', name, blob).catch((e) => notify('Paylaşılamadı: ' + e.message, 'bad'));
+    const sv = modal.querySelector('[data-x=nsave]');
+    if (sv) sv.onclick = () => nativeFile('save', name, blob).then(() => { modal.innerHTML = ''; }).catch((e) => notify('Kaydedilemedi: ' + e.message, 'bad'));
+    return;
+  }
   modal.innerHTML = `<div class="dialog" role="dialog" aria-modal="true"><h2>Dosya hazır</h2><p class="fname">${esc(name)}</p>
     <div class="sheet">
       ${canShare ? `<button class="btn primary big" data-x="share">${pdf ? 'Paylaş ya da yazdır' : 'Paylaş ya da kaydet'}</button>` : ''}
@@ -318,7 +347,7 @@ async function download(path) {
 
 // ------------------------------------------------------------ çevrimdışı çalışma (hizmet işçisi)
 async function prepareOffline() {
-  if (!('serviceWorker' in navigator) || params.has('nosw')) return;
+  if (NATIVE || !('serviceWorker' in navigator) || params.has('nosw')) return;
   try {
     const first = !navigator.serviceWorker.controller;
     const reg = await navigator.serviceWorker.register('sw.js');
@@ -342,6 +371,7 @@ async function prepareOffline() {
 
 // ------------------------------------------------------------ ana ekrana ekleme ipucu
 function installHint() {
+  if (NATIVE) return;
   const standalone = (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches) || navigator.standalone === true;
   let hidden = false;
   try { hidden = localStorage.getItem('sd-hint') === '1'; } catch (e) { /* depolama kapalı */ }
