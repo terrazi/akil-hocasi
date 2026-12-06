@@ -109,6 +109,7 @@ async function run(name, type, device, url) {
     await page.click('[data-act="home"]');
     await ready();
     await page.click('[data-act="settings"]');
+    await page.waitForSelector('[data-act="st-save"]');
     await page.waitForSelector('input[data-file="restore"]', { state: 'attached' });
     await page.setInputFiles('input[data-file="restore"]', fx('yedek.zip'));
     await page.click('#modal [data-x="yes"]');

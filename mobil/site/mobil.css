@@ -89,6 +89,12 @@ body:not(:has([data-act="new-exam"])) #hint { display: none; }          /* yaln�
   .card > table { display: block; overflow-x: auto; white-space: nowrap; }
   .scroll { -webkit-overflow-scrolling: touch; }
   .qtable input[type=number] { width: 78px; }
+  /* okunan kâğıtlar: dar ekranda yanlış ve boş sayıları gizlenir, puan ve durum görünür kalır (ayrıntı kâğıt açılınca görülür) */
+  #pz .scroll th:nth-child(4), #pz .scroll td:nth-child(4), #pz .scroll th:nth-child(5), #pz .scroll td:nth-child(5) { display: none; }
+  #pz .scroll table { font-size: 13px; }
+  #pz .scroll th, #pz .scroll td { padding: 8px 4px; }
+  #pz .scroll th:first-child, #pz .scroll td:first-child { padding-left: 8px; }
+  #pz .scroll .tag { white-space: normal; border-radius: 10px; padding: 2px 7px; font-size: 11px; }
 
   .drop { padding: 16px 12px; display: grid; gap: 10px; border-style: solid; border-width: 1px; }
   .drop .btn { margin-top: 0; justify-content: center; }
