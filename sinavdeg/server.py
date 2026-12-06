@@ -18,7 +18,10 @@ from urllib.parse import parse_qs, unquote, urlparse
 import cv2
 
 from . import APP_NAME, __version__
-from . import excel, formpdf, grading as G, layout as L, model as M, omr, paths, pdfio, reports, roster
+import zipfile
+
+from . import excel, formpdf, grades, grading as G, layout as L, model as M, omr, paths, pdfio, reports, roster
+from . import settings as ST
 from .store import Conflict, NotFound, Reader, Store, read_key_file, safe_name
 
 MAX_BODY = 400 * 1024 * 1024
@@ -82,6 +85,17 @@ class App:
         r("POST", r"/api/exams/(?P<eid>[^/]+)/export", self.export)
         r("GET", r"/api/exams/(?P<eid>[^/]+)/download", self.download)
         r("POST", r"/api/exams/(?P<eid>[^/]+)/open", self.open_item)
+        r("GET", r"/api/settings", self.settings_get)
+        r("PUT", r"/api/settings", self.settings_put)
+        r("POST", r"/api/settings/reset", self.settings_reset)
+        r("POST", r"/api/backup", self.backup)
+        r("GET", r"/api/grades", self.grades_list)
+        r("GET", r"/api/grades/course", self.grades_course)
+        r("PUT", r"/api/grades/course/weights", self.grades_weights)
+        r("POST", r"/api/grades/course/export", self.grades_course_export)
+        r("GET", r"/api/grades/students", self.grades_students)
+        r("GET", r"/api/grades/student", self.grades_student)
+        r("POST", r"/api/grades/student/export", self.grades_student_export)
         r("GET", r"/api/reports", self.reports_get)
         r("POST", r"/api/reports/export", self.reports_export)
         r("GET", r"/api/reports/download", self.reports_download)
@@ -274,6 +288,7 @@ class App:
                 "total_points": M.total_points(ex),
                 "key_problems": M.key_problems(ex),
                 "roster": len(ex.get("roster", [])),
+                "key_suspects": G.item_stats(ex, rows)["suspects"] if rows and not M.key_problems(ex) else [],
             },
         }
 
@@ -370,6 +385,115 @@ class App:
             raise NotFound("Dosya bulunamadı.")
         return {"opened": open_path(target), "path": target}
 
+
+    # ------------------------------------------------------------ ayarlar ve yedek
+    def _settings_payload(self, st: dict) -> dict:
+        return {"settings": st, "defaults": ST.DEFAULTS, "weight_labels": ST.WEIGHT_LABELS}
+
+    def settings_get(self, rq):
+        return self._settings_payload(ST.load(self.store.root))
+
+    def settings_put(self, rq):
+        with self.store.lock:
+            current = ST.load(self.store.root)
+            data = rq.json()
+            data.setdefault("courses", current.get("courses", {}))      # derse özel ağırlıklar korunur
+            return self._settings_payload(ST.save(self.store.root, data))
+
+    def settings_reset(self, rq):
+        with self.store.lock:
+            current = ST.load(self.store.root)
+            return self._settings_payload(ST.save(self.store.root, {"courses": current.get("courses", {})}))
+
+    def backup(self, rq):
+        """Bütün sınav verisini tek zip dosyasına yedekler."""
+        root = self.store.root
+        target_dir = os.path.join(os.path.dirname(os.path.abspath(root)), os.path.basename(root) + " Yedekleri")
+        os.makedirs(target_dir, exist_ok=True)
+        name = f"Yedek {_dt.datetime.now().strftime('%Y-%m-%d %H.%M.%S')}.zip"
+        path = os.path.join(target_dir, name)
+        count = 0
+        with self.store.lock, zipfile.ZipFile(path, "w", zipfile.ZIP_DEFLATED) as z:
+            for base, dirs, files in os.walk(root):
+                dirs[:] = [d for d in dirs if d != "_Silinenler"]
+                for fn in files:
+                    if fn.endswith(".tmp"):
+                        continue
+                    full = os.path.join(base, fn)
+                    z.write(full, os.path.relpath(full, root))
+                    count += 1
+        return {"name": name, "path": path, "files": count, "size": os.path.getsize(path),
+                "opened": open_path(target_dir)}
+
+    # ------------------------------------------------------------ ders notları
+    def _course(self, key: str) -> dict:
+        courses, _ = grades.collect(self.store)
+        if key not in courses:
+            raise NotFound("Ders bulunamadı.")
+        return courses[key]
+
+    def grades_list(self, rq):
+        out = grades.course_list(self.store)
+        out["settings"] = ST.load(self.store.root)
+        return out
+
+    def grades_course(self, rq):
+        st = ST.load(self.store.root)
+        table = grades.compute_course(self._course(rq.q("key")), st, rq.q("program"))
+        table["rules"] = {k: st[k] for k in ("final_min", "pass_mark", "decimals", "show_letters",
+                                             "butunleme_replaces_final", "mazeret_replaces_ara")}
+        table["default_weights"] = st["weights"]
+        return table
+
+    def grades_weights(self, rq):
+        body = rq.json()
+        key = str(body.get("key") or "")
+        self._course(key)
+        with self.store.lock:
+            st = ST.load(self.store.root)
+            courses = dict(st.get("courses") or {})
+            if body.get("weights"):
+                courses[key] = {"weights": ST.clean_weights(body["weights"])}
+            else:
+                courses.pop(key, None)
+            st["courses"] = courses
+            ST.save(self.store.root, st)
+        return {"ok": True}
+
+    def _export_name(self, prefix: str, label: str) -> str:
+        stamp = _dt.datetime.now().strftime("%Y-%m-%d %H.%M.%S")
+        return os.path.join(reports.report_dir(self.store), safe_name(f"{prefix} - {label} {stamp}.xlsx"))
+
+    def grades_course_export(self, rq):
+        body = rq.json()
+        st = ST.load(self.store.root)
+        table = grades.compute_course(self._course(str(body.get("key") or "")), st, str(body.get("program") or ""))
+        if not table["rows"]:
+            raise HttpError(400, "Bu derste öğrenci yok; çizelge üretilmedi.")
+        path = self._export_name("Not çizelgesi", f"{table['ders']} {table['donem']}".replace("|", " "))
+        summary = grades.export_course(table, st, path)
+        return {"name": os.path.basename(path), "path": path, "summary": summary,
+                "opened": open_path(path) if body.get("open", True) else False}
+
+    def grades_students(self, rq):
+        return {"students": grades.find_students(self.store, rq.q("q"))}
+
+    def grades_student(self, rq):
+        tr = grades.student_transcript(self.store, ST.load(self.store.root), rq.q("no"))
+        if not tr["courses"]:
+            raise NotFound("Bu numarayla değerlendirilmiş kâğıt bulunamadı.")
+        return tr
+
+    def grades_student_export(self, rq):
+        body = rq.json()
+        st = ST.load(self.store.root)
+        tr = grades.student_transcript(self.store, st, str(body.get("no") or ""))
+        if not tr["courses"]:
+            raise NotFound("Bu numarayla değerlendirilmiş kâğıt bulunamadı.")
+        path = self._export_name("Not dökümü", f"{tr['no']} {tr['name']}".strip())
+        grades.export_student(tr, st, path)
+        return {"name": os.path.basename(path), "path": path,
+                "opened": open_path(path) if body.get("open", True) else False}
 
     # ------------------------------------------------------------ raporlar ve arama (bütün sınavlar)
     _REPORT_KEYS = ("q", "bolum", "program", "ders", "donem", "tur", "ogretim", "d1", "d2", "pmin", "pmax")

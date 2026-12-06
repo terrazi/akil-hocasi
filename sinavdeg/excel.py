@@ -55,6 +55,7 @@ def export_results(exam: dict, rows: list[dict], path: str, include_absent: bool
     f_stat = f(num_format="0.00")
     f_int = f(num_format="0")
     f_pct = f(border=1, border_color="#BFBFBF", align="center", num_format="0%")
+    f_d = f(border=1, border_color="#BFBFBF", align="center", num_format="0.00")
     f_cell = f(border=1, border_color="#BFBFBF", align="center")
     f_ok = f(border=1, border_color="#BFBFBF", align="center", bg_color="#C6EFCE", font_color="#006100")
     f_bad = f(border=1, border_color="#BFBFBF", align="center", bg_color="#FFC7CE", font_color="#9C0006")
@@ -172,7 +173,9 @@ def export_results(exam: dict, rows: list[dict], path: str, include_absent: bool
 
     # ------------------------------------------------------------ Soru Analizi
     wa = wb.add_worksheet("Soru Analizi")
-    heads = ["Soru", "Tür", "Puan", "Doğru Cevap", "Doğru", "Yanlış", "Boş", "Doğru Oranı", "Şık Dağılımı"]
+    heads = ["Soru", "Tür", "Puan", "Doğru Cevap", "Doğru", "Yanlış", "Boş", "Güçlük (doğru oranı)",
+             "Ayırt Edicilik", "Şık Dağılımı", "Değerlendirme"]
+    analysis = G.item_stats(exam, rows)
     wa.set_row(0, 22)
     for j, h in enumerate(heads):
         wa.write(0, j, h, f_head)
@@ -196,11 +199,22 @@ def export_results(exam: dict, rows: list[dict], path: str, include_absent: bool
         tot = d + y + b
         wa.write_formula(rq, 7, f"=IF(({cells[0]}+{cells[1]}+{cells[2]})>0,{cells[0]}/({cells[0]}+{cells[1]}+{cells[2]}),0)",
                          f_pct, (d / tot) if tot else 0)
-        wa.write_string(rq, 8, "   ".join(f"{ch}: {dist[ch]}" for ch in spec.options(q)), f_name)
+        item = analysis["items"][q]
+        if item["d"] is None:
+            wa.write_blank(rq, 8, None, f_cell)
+        else:
+            wa.write_number(rq, 8, item["d"], f_d)
+        wa.write_string(rq, 9, "   ".join(f"{ch}: {dist[ch]}" for ch in spec.options(q)), f_name)
+        wa.write_string(rq, 10, item["note"], f_note if item["note"] else f_name)
+    rq = n_q + 2
+    wa.write(rq, 0, "Güçlük: soruyu doğru yanıtlayanların oranı. Ayırt edicilik: en yüksek puanlı %27 ile en düşük "
+                    "puanlı %27'nin doğru oranları farkı (en az 10 kâğıt gerekir); 0,20'nin altı zayıf, eksi değer "
+                    "sorunun ya da anahtarın hatalı olabileceğini gösterir.", f_plain)
     wa.set_column(0, 0, 7)
     wa.set_column(1, 1, 16)
-    wa.set_column(2, 7, 11)
-    wa.set_column(8, 8, 40)
+    wa.set_column(2, 8, 11)
+    wa.set_column(9, 9, 34)
+    wa.set_column(10, 10, 60)
     wa.freeze_panes(1, 0)
 
     # ------------------------------------------------------------ Özet
@@ -232,6 +246,7 @@ def export_results(exam: dict, rows: list[dict], path: str, include_absent: bool
             ("En Yüksek Puan", f"=MAX({rng})", max(totals), f_stat),
             ("En Düşük Puan", f"=MIN({rng})", min(totals), f_stat),
             ("Standart Sapma", f"=IF(COUNT({rng})>1,STDEV({rng}),0)", statistics.stdev(totals) if n > 1 else 0.0, f_stat),
+            ("Ortanca (medyan)", f"=MEDIAN({rng})", statistics.median(totals), f_stat),
         ]
         for label, formula, value, fmt in stats:
             wo.write(rr, 0, label, f_label)
@@ -240,6 +255,10 @@ def export_results(exam: dict, rows: list[dict], path: str, include_absent: bool
     else:
         wo.write(rr, 0, "Değerlendirilen Kâğıt", f_label)
         wo.write_number(rr, 1, 0, f_int)
+        rr += 1
+    if analysis["kr20"] is not None:
+        wo.write(rr, 0, "Güvenirlik (KR-20)", f_label)
+        wo.write_number(rr, 1, analysis["kr20"], f_stat)
         rr += 1
     if exam.get("roster"):
         wo.write(rr, 0, "Sınıf Listesindeki Öğrenci", f_label)

@@ -122,7 +122,9 @@ function homeHTML() {
       <div class="brand"><img src="/static/icon.svg" alt=""><div><h1>Sınav Değerlendirme</h1>
         <div class="muted small">Sürüm ${esc(S.app.version)} &nbsp;|&nbsp; Sınavlar şu klasörde saklanır: ${esc(S.app.data_root)}</div></div></div>
       <div class="spacer"></div>
-      ${S.exams.length ? '<button class="btn" data-act="reports">Raporlar ve arama</button><button class="btn primary" data-act="new-exam">Yeni sınav</button>' : ''}
+      ${S.exams.length ? '<button class="btn" data-act="grades">Ders notları</button><button class="btn" data-act="reports">Raporlar ve arama</button>' : ''}
+      <button class="btn" data-act="settings">Ayarlar</button>
+      ${S.exams.length ? '<button class="btn primary" data-act="new-exam">Yeni sınav</button>' : ''}
     </div>
     ${S.exams.length ? `<input type="search" id="home-q" value="${esc(S.homeQ)}" placeholder="Sınavlarda ara: ders, sınav türü, bölüm, dönem, tarih, öğretim elemanı…" style="margin-bottom:14px">
       <div class="exam-list" id="exam-list">${examListHTML()}</div>` : empty}
@@ -500,6 +502,7 @@ function stepReport() {
   if (P.busy) problems.push(['warn', 'Okuma sürüyor; bitmesini bekleyin.']);
   if (s.needs_review) problems.push(['warn', `${s.needs_review} kâğıtta kontrol bekleyen uyarı var. Raporu şimdi de oluşturabilirsiniz; bu kâğıtlar raporda “Kontrol önerilir” notuyla çıkar.`]);
   if (P.problems.length) problems.push(['warn', `${P.problems.length} sayfa okunamadı ve rapora girmedi.`]);
+  (s.key_suspects || []).forEach((k) => problems.push(['warn', `${k.q}. soru: ${k.note}.`]));
   const blocked = !P.rows.length || s.key_problems.length > 0 || P.busy;
   const x = S.exported;
   const done = x ? `<div class="notice ok"><b>Rapor hazır:</b> ${esc(x.name)}<br><span class="small">${esc(x.path)}</span>
@@ -521,7 +524,10 @@ function stepReport() {
 
 // ---------------------------------------------------------------- çizim
 function render() {
-  $('#root').innerHTML = S.view === 'home' ? homeHTML() : S.view === 'reports' ? reportsHTML() : shellHTML();
+  const views = { home: homeHTML, reports: reportsHTML, grades: gradesHTML, settings: settingsHTML };
+  $('#root').innerHTML = (views[S.view] || shellHTML)();
+  if (S.view === 'grades') weightSum();
+  if (S.view === 'settings') settingsSum();
 }
 async function goHome() {
   await flushSave(); stopPoll();
@@ -629,6 +635,162 @@ async function refreshReports(full) {
   if (full) render(); else { const b = $('#rep-body'); if (b) b.innerHTML = repBodyHTML(); }
 }
 
+// ---------------------------------------------------------------- ders notları (ağırlıklı başarı notu)
+const W_KEYS = [['ara', 'Ara sınav'], ['kisa', 'Kısa sınav ve diğer'], ['final', 'Yarıyıl sonu (final / bütünleme)']];
+const fmt2 = (n) => (n === null || n === undefined) ? '<span class="muted">—</span>' : fmt(n);
+const statusTag = (r) => `<span class="tag ${{ basarili: 'ok', basarisiz: 'bad', girmedi: 'bad', bekliyor: 'warn' }[r.status]}" title="${esc(r.reason || '')}">${esc(r.status_label)}</span>`;
+function exportedHTML(x) {
+  if (!x) return '';
+  return `<div class="notice ok"><b>Dosya hazır:</b> ${esc(x.name)}<br><span class="small">${esc(x.path)}</span>
+    <div class="row" style="margin-top:10px">${S.app.can_open ? `<button class="btn" data-act="rep-open" data-name="${esc(x.name)}">Excel dosyasını aç</button><button class="btn" data-act="rep-open">Raporlar klasörünü aç</button>` :
+    `<a class="btn" href="${withToken('/api/reports/download?name=' + encodeURIComponent(x.name))}">Excel dosyasını indir</a>`}</div></div>`;
+}
+function rulesText(r) {
+  return `Yarıyıl sonu notu en az ${fmt(r.final_min)}, başarı notu en az ${fmt(r.pass_mark)} olmalı. ${r.butunleme_replaces_final ? 'Bütünleme notu final notunun yerine geçer. ' : ''}${r.mazeret_replaces_ara ? 'Mazeret sınavı notu ara sınav notu sayılır. ' : ''}Bu kurallar Ayarlar'dan değişir.`;
+}
+function gradesCourseHTML() {
+  const G = S.gr, L = G.list;
+  if (!L) return '<div class="card muted">Yükleniyor…</div>';
+  if (!L.courses.length) return '<div class="notice info">Henüz değerlendirilmiş sınav yok. Not çizelgesi, cevap anahtarı tamamlanmış ve kâğıtları okunmuş sınavlardan oluşur.</div>';
+  const T = G.table;
+  const head = `<div class="card"><div class="grid c4">
+      <div class="span2"><label class="f"><span>Ders ve dönem</span><select id="gr-course">${L.courses.map((c) => `<option value="${esc(c.key)}" ${c.key === G.key ? 'selected' : ''}>${esc(c.label)}</option>`).join('')}</select></label></div>
+      ${T && T.programs.length > 1 ? `<label class="f"><span>Program</span><select id="gr-program"><option value="">Hepsi</option>${T.programs.map((p) => `<option ${p === G.program ? 'selected' : ''}>${esc(p)}</option>`).join('')}</select></label>` : ''}
+    </div>
+    ${T ? `<h3 style="margin:18px 0 8px">Bu dersin sınav ağırlıkları (%)${T.custom_weights ? ' <span class="tag info">Bu derse özel</span>' : ' <span class="tag ok">Varsayılan</span>'}</h3>
+    <div class="row">${W_KEYS.map(([k, t]) => `<label class="f" style="width:210px"><span>${t}</span><input type="number" min="0" max="100" step="any" data-gw="${k}" value="${esc(G.w[k])}"></label>`).join('')}
+      <div style="align-self:flex-end" class="row"><span id="gw-sum" class="muted small"></span><button class="btn primary" data-act="gr-save-w">Bu ders için kaydet</button>
+      ${T.custom_weights ? '<button class="btn" data-act="gr-reset-w">Varsayılana dön</button>' : ''}</div></div>
+    <p class="muted small" style="margin-top:10px">${rulesText(T.rules)}</p>` : ''}</div>`;
+  if (!T) return head + '<div class="card muted">Yükleniyor…</div>';
+  const s = T.summary, showL = T.rules.show_letters;
+  const notes = [];
+  if (!T.has_final) notes.push(['info', 'Bu derste henüz final, bütünleme ya da tek ders sınavı yok; başarı notu yarıyıl sonu sınavı okununca hesaplanır.']);
+  if (s.unread) notes.push(['warn', `${s.unread} kâğıdın öğrenci numarası okunamadığı için çizelgeye girmedi. İlgili sınavın “Kâğıtlar” adımında numarayı düzeltin.`]);
+  if (L.skipped.length) notes.push(['warn', 'Cevap anahtarı eksik olduğu için hesaba girmeyen sınavlar: ' + L.skipped.map((x) => x.title).join(', ')]);
+  return head + `<div class="stats" style="margin-bottom:14px">
+      <div class="stat"><b>${s.students}</b><span>öğrenci</span></div>
+      <div class="stat"><b>${s.basarili}</b><span>başarılı</span></div>
+      <div class="stat"><b>${s.basarisiz + s.girmedi}</b><span>başarısız${s.girmedi ? ` (${s.girmedi} girmedi)` : ''}</span></div>
+      <div class="stat"><b>${fmt(s.average)}</b><span>başarı notu ortalaması</span></div></div>
+    ${notes.map(([k, t]) => `<div class="notice ${k}">${esc(t)}</div>`).join('')}${exportedHTML(G.exported)}
+    <div class="card"><div class="row" style="margin-bottom:12px"><h2>Not çizelgesi</h2><div class="spacer"></div>
+        <button class="btn go" data-act="gr-export">Not çizelgesini Excel olarak al</button></div>
+      <div class="scroll" style="max-height:none"><table><thead><tr><th>Öğrenci no</th><th>Adı soyadı</th>
+        ${T.exams.map((e) => `<th class="r" title="${esc(e.sinav)}">${esc(e.tur)}<br><span class="small">${esc(e.tarih_label)}</span></th>`).join('')}
+        <th class="r">Ara sınav notu</th>${T.has_kisa ? '<th class="r">Kısa sınav notu</th>' : ''}<th class="r">Yarıyıl sonu notu</th><th class="r">Başarı notu</th>${showL ? '<th class="c">Harf</th>' : ''}<th>Durum</th></tr></thead>
+      <tbody>${T.rows.map((r) => `<tr class="clickable" data-act="gr-student" data-no="${esc(r.no)}" title="Öğrencinin bütün derslerini göster" tabindex="0"><td class="num"><b>${esc(r.no)}</b></td><td>${esc(r.name) || '<span class="muted">—</span>'}</td>
+        ${r.scores.map((v) => `<td class="r num">${fmt2(v)}</td>`).join('')}
+        <td class="r num">${fmt2(r.ara)}</td>${T.has_kisa ? `<td class="r num">${fmt2(r.kisa)}</td>` : ''}
+        <td class="r num">${fmt2(r.final)}${r.final_src && r.final_src !== 'Final' ? ` <span class="small muted">(${esc(r.final_src)})</span>` : ''}</td>
+        <td class="r num"><b>${fmt2(r.basari)}</b></td>${showL ? `<td class="c"><b>${esc(r.harf)}</b></td>` : ''}<td>${statusTag(r)}</td></tr>`).join('')}</tbody></table></div>
+      <p class="muted small" style="margin-top:8px">Sınav notları 100 üzerindendir. Aynı türden birden fazla sınav varsa ortalaması alınır; girilmeyen sınav 0 sayılır. Excel dosyasında başarı notu, harf notu ve durum formüldür.</p></div>`;
+}
+function gradesStudentHTML() {
+  const G = S.gr, tr = G.tr;
+  const list = G.students.length ? `<div class="scroll" style="max-height:260px;margin-top:12px"><table><tbody>${G.students.map((p) => `<tr class="clickable" data-act="gr-student" data-no="${esc(p.no)}" tabindex="0"><td class="num" style="width:180px"><b>${esc(p.no)}</b></td><td>${esc(p.name) || '<span class="muted">—</span>'}</td></tr>`).join('')}</tbody></table></div>` :
+    (G.sq ? '<div class="notice info" style="margin-top:12px">Aramaya uyan öğrenci yok.</div>' : '');
+  let detail = '';
+  if (tr) {
+    const s = tr.summary, showL = G.list && G.list.settings.show_letters;
+    detail = `<div class="stats" style="margin:14px 0">
+        <div class="stat"><b>${s.courses}</b><span>ders</span></div><div class="stat"><b>${s.basarili}</b><span>başarılı</span></div>
+        <div class="stat"><b>${s.basarisiz + s.girmedi}</b><span>başarısız${s.bekliyor ? `, ${s.bekliyor} derste final bekleniyor` : ''}</span></div>
+        <div class="stat"><b>${fmt(s.average)}</b><span>başarı notu ortalaması (kredisiz)</span></div></div>${exportedHTML(G.trExported)}
+      <div class="card"><div class="row" style="margin-bottom:12px"><h2>${esc(tr.no)} ${esc(tr.name)}</h2><div class="spacer"></div>
+          <button class="btn go" data-act="gr-student-export">Not dökümünü Excel olarak al</button></div>
+        <div class="scroll" style="max-height:none"><table><thead><tr><th>Ders</th><th>Dönem</th><th>Sınavlar</th><th class="r">Ara sınav notu</th><th class="r">Yarıyıl sonu notu</th><th class="r">Başarı notu</th>${showL ? '<th class="c">Harf</th>' : ''}<th>Durum</th></tr></thead>
+        <tbody>${tr.courses.map((c) => `<tr class="clickable" data-act="gr-course" data-key="${esc(c.key)}" title="Dersin not çizelgesini aç" tabindex="0"><td><b>${esc(c.ders)}</b></td><td>${esc(c.donem)}</td>
+          <td class="small">${c.exams.map((e) => `${esc(e.tur)}: ${fmt(e.score)}`).join(' &nbsp;|&nbsp; ')}</td>
+          <td class="r num">${fmt2(c.ara)}</td><td class="r num">${fmt2(c.final)}${c.final_src && c.final_src !== 'Final' ? ` <span class="small muted">(${esc(c.final_src)})</span>` : ''}</td>
+          <td class="r num"><b>${fmt2(c.basari)}</b></td>${showL ? `<td class="c"><b>${esc(c.harf)}</b></td>` : ''}<td>${statusTag(c)}${c.reason ? `<div class="small muted">${esc(c.reason)}</div>` : ''}</td></tr>`).join('')}</tbody></table></div>
+        <p class="muted small" style="margin-top:8px">Ortalama, başarı notu hesaplanmış derslerin düz ortalamasıdır; ders kredisi hesaba katılmaz.</p></div>`;
+  }
+  return `<div class="card"><label class="f"><span>Öğrenci ara</span><input type="search" id="gr-sq" value="${esc(G.sq)}" placeholder="Öğrenci no ya da ad soyad"></label>
+      <div id="gr-slist">${list}</div></div><div id="gr-sdetail">${detail}</div>`;
+}
+function gradesHTML() {
+  const G = S.gr;
+  return `<div class="home" style="max-width:1280px">
+    <div class="home-head"><div class="brand"><img src="/static/icon.svg" alt=""><div><h1>Ders notları</h1>
+      <div class="muted small">Ara sınav, final, bütünleme ve diğer sınavlardan ağırlıklı başarı notunu, harf notunu ve başarı durumunu hesaplar.</div></div></div>
+      <div class="spacer"></div><button class="btn" data-act="settings">Ayarlar</button><button class="btn" data-act="home">Bütün sınavlar</button></div>
+    <div class="tabs"><button class="${G.tab === 'ders' ? 'on' : ''}" data-act="gr-tab" data-tab="ders">Ders bazında</button><button class="${G.tab === 'ogrenci' ? 'on' : ''}" data-act="gr-tab" data-tab="ogrenci">Öğrenci bazında</button></div>
+    <div id="gr-body">${G.tab === 'ders' ? gradesCourseHTML() : gradesStudentHTML()}</div></div>`;
+}
+async function loadCourse() {
+  const G = S.gr;
+  G.table = await api('GET', `/api/grades/course?key=${encodeURIComponent(G.key)}&program=${encodeURIComponent(G.program)}`);
+  G.w = { ...G.table.weights };
+}
+async function openGrades(key, tab) {
+  await flushSave(); stopPoll();
+  S.cur = null; S.view = 'grades';
+  S.gr = { list: null, key: key || '', program: '', table: null, w: null, tab: tab || 'ders', exported: null, sq: '', students: [], tr: null, trExported: null, timer: null };
+  render(); window.scrollTo(0, 0);
+  S.gr.list = await api('GET', '/api/grades');
+  if (S.gr.list.courses.length) {
+    if (!S.gr.list.courses.some((c) => c.key === S.gr.key)) S.gr.key = S.gr.list.courses[0].key;
+    await loadCourse();
+  }
+  render();
+}
+async function openStudent(no) {
+  if (S.view !== 'grades') await openGrades('', 'ogrenci');
+  S.gr.tab = 'ogrenci'; S.gr.trExported = null;
+  try { S.gr.tr = await api('GET', '/api/grades/student?no=' + encodeURIComponent(no)); } catch (e) { fail(e); }
+  render(); window.scrollTo(0, 0);
+}
+function weightSum() {
+  const el = $('#gw-sum'); if (!el) return;
+  const t = W_KEYS.reduce((a, [k]) => a + (Number(S.gr.w[k]) || 0), 0);
+  el.textContent = Math.abs(t - 100) < 1e-6 ? '' : `Toplam ${fmt(t)}; 100 olmalı`;
+  el.style.color = 'var(--bad)';
+}
+
+// ---------------------------------------------------------------- ayarlar
+function settingsHTML() {
+  const st = S.set;
+  if (!st) return '<div class="home"><p class="boot">Yükleniyor…</p></div>';
+  const chk = (k, label) => `<label class="row" style="gap:8px;margin-top:8px"><input type="checkbox" data-st="${k}" ${st[k] ? 'checked' : ''}> ${label}</label>`;
+  return `<div class="home" style="max-width:980px">
+    <div class="home-head"><div class="brand"><img src="/static/icon.svg" alt=""><div><h1>Ayarlar</h1>
+      <div class="muted small">Sınav ağırlıkları, geçme kuralları ve harf notu tablosu. Değişiklikler bütün derslerin not hesabına uygulanır.</div></div></div>
+      <div class="spacer"></div><button class="btn" data-act="grades">Ders notları</button><button class="btn" data-act="home">Bütün sınavlar</button></div>
+    <div class="card"><h2>Sınav ağırlıkları (%)</h2>
+      <p class="lead">Başarı notu bu ağırlıklarla hesaplanır. Bir dersin ağırlıkları farklıysa “Ders notları” ekranında yalnızca o ders için değiştirebilirsiniz.</p>
+      <div class="row">${W_KEYS.map(([k, t]) => `<label class="f" style="width:240px"><span>${t}</span><input type="number" min="0" max="100" step="any" data-sw="${k}" value="${esc(st.weights[k])}"></label>`).join('')}
+        <span id="sw-sum" class="small" style="align-self:flex-end;color:var(--bad)"></span></div></div>
+    <div class="card"><h2>Geçme kuralları</h2>
+      <div class="grid c3"><label class="f"><span>Yarıyıl sonu / bütünleme notu en az</span><input type="number" min="0" max="100" step="any" data-st="final_min" value="${esc(st.final_min)}"></label>
+        <label class="f"><span>Başarı notu en az (geçme notu)</span><input type="number" min="0" max="100" step="any" data-st="pass_mark" value="${esc(st.pass_mark)}"></label>
+        <label class="f"><span>Başarı notunun yuvarlanması</span><select data-st="decimals">${[[0, 'Tam sayıya (buçuk yukarı)'], [1, '1 ondalık'], [2, '2 ondalık']].map(([v, t]) => `<option value="${v}" ${Number(st.decimals) === v ? 'selected' : ''}>${t}</option>`).join('')}</select></label></div>
+      ${chk('butunleme_replaces_final', 'Bütünleme notu final notunun yerine geçer')}
+      ${chk('mazeret_replaces_ara', 'Mazeret sınavı notu ara sınav notu sayılır')}
+      ${chk('show_letters', 'Harf notunu göster')}</div>
+    <div class="card"><h2>Harf notu tablosu</h2>
+      <p class="lead">Her satır, o alt sınırdan itibaren verilen harfi gösterir. En alttaki satır 0'dan başlamalıdır. Yarıyıl sonu notu alt sınırın altında kalan öğrenciye en alttaki harf verilir.</p>
+      <table style="max-width:520px"><thead><tr><th>Alt sınır</th><th>Harf</th><th>Katsayı</th><th></th></tr></thead><tbody id="st-letters">
+        ${st.letters.map((r, i) => `<tr><td><input type="number" min="0" max="100" step="any" data-li="${i}" data-lc="0" value="${esc(r[0])}"></td><td><input type="text" maxlength="4" data-li="${i}" data-lc="1" value="${esc(r[1])}"></td>
+          <td><input type="number" min="0" max="4" step="any" data-li="${i}" data-lc="2" value="${esc(r[2])}"></td><td><button class="btn small danger" data-act="st-letter-del" data-i="${i}">Sil</button></td></tr>`).join('')}</tbody></table>
+      <div class="row" style="margin-top:10px"><button class="btn small" data-act="st-letter-add">Satır ekle</button></div></div>
+    <div class="row" style="margin-bottom:16px"><button class="btn primary" data-act="st-save">Ayarları kaydet</button><button class="btn" data-act="st-reset">Yönetmelik varsayılanlarına dön</button></div>
+    <div class="card"><h2>Yedekleme</h2>
+      <p class="lead">Bütün sınavlar, okunan kâğıtlar ve ayarlar tek bir zip dosyasına yedeklenir. Geri yüklemek için zip içeriğini ${esc(S.app.data_root)} klasörüne açmanız yeterlidir.</p>
+      <button class="btn" data-act="backup">Yedek al</button>${S.backup ? `<div class="notice ok">Yedek alındı: ${esc(S.backup.path)} (${S.backup.files} dosya, ${fmt(S.backup.size / 1048576)} MB)</div>` : ''}</div></div>`;
+}
+async function openSettings() {
+  await flushSave(); stopPoll();
+  S.cur = null; S.view = 'settings'; S.set = null; S.backup = null;
+  render(); window.scrollTo(0, 0);
+  S.set = (await api('GET', '/api/settings')).settings; render();
+}
+function settingsSum() {
+  const el = $('#sw-sum'); if (!el || !S.set) return;
+  const t = W_KEYS.reduce((a, [k]) => a + (Number(S.set.weights[k]) || 0), 0);
+  el.textContent = Math.abs(t - 100) < 1e-6 ? '' : `Toplam ${fmt(t)}; 100 olmalı`;
+}
+
 // ---------------------------------------------------------------- dosyalar
 async function uploadTo(path, file) {
   return api('POST', eurl(`${path}?name=${encodeURIComponent(file.name)}`), file);
@@ -692,6 +854,38 @@ const A = {
   },
   home: () => goHome(),
   reports: () => openReports(),
+  grades: () => openGrades(),
+  settings: () => openSettings(),
+  'gr-tab': (el) => { S.gr.tab = el.dataset.tab; render(); },
+  'gr-course': (el) => openGrades(el.dataset.key, 'ders'),
+  'gr-student': (el) => openStudent(el.dataset.no),
+  'gr-save-w': async () => {
+    await api('PUT', '/api/grades/course/weights', { key: S.gr.key, weights: S.gr.w });
+    S.gr.exported = null; await loadCourse(); render(); toast('Bu dersin ağırlıkları kaydedildi; notlar yeniden hesaplandı.', 'ok');
+  },
+  'gr-reset-w': async () => {
+    await api('PUT', '/api/grades/course/weights', { key: S.gr.key, weights: null });
+    S.gr.exported = null; await loadCourse(); render(); toast('Bu ders varsayılan ağırlıklara döndü.', 'ok');
+  },
+  'gr-export': async () => {
+    S.gr.exported = await api('POST', '/api/grades/course/export', { key: S.gr.key, program: S.gr.program, open: true });
+    render(); toast('Not çizelgesi oluşturuldu.', 'ok');
+  },
+  'gr-student-export': async () => {
+    S.gr.trExported = await api('POST', '/api/grades/student/export', { no: S.gr.tr.no, open: true });
+    render(); toast('Not dökümü oluşturuldu.', 'ok');
+  },
+  'st-letter-add': () => { S.set.letters.push([0, '', 0]); render(); },
+  'st-letter-del': (el) => { S.set.letters.splice(Number(el.dataset.i), 1); render(); },
+  'st-save': async () => {
+    const { courses, ...body } = S.set; void courses;
+    S.set = (await api('PUT', '/api/settings', body)).settings; render(); toast('Ayarlar kaydedildi.', 'ok');
+  },
+  'st-reset': async () => {
+    if (!await confirmBox('Varsayılanlara dönülsün mü?', 'Ağırlıklar, geçme kuralları ve harf notu tablosu yönetmelikteki varsayılan değerlere döner. Derslere özel ağırlıklar korunur.', 'Varsayılanlara dön')) return;
+    S.set = (await api('POST', '/api/settings/reset')).settings; render(); toast('Varsayılan ayarlar yüklendi.', 'ok');
+  },
+  backup: async () => { toast('Yedek alınıyor…'); S.backup = await api('POST', '/api/backup'); render(); toast('Yedek alındı.', 'ok'); },
   'rep-tab': (el) => { S.rep.tab = el.dataset.tab; $('#rep-body').innerHTML = repBodyHTML(); },
   'rep-sort': (el) => {
     const so = S.rep.sort, key = el.dataset.key;
@@ -794,6 +988,19 @@ document.addEventListener('input', (ev) => {
   const t = ev.target;
   if (t.id === 'home-q') { S.homeQ = t.value; const l = $('#exam-list'); if (l) l.innerHTML = examListHTML(); return; }
   if (t.id === 'paper-q') { S.paperQ = t.value; refreshPapersZone(); return; }
+  if (t.dataset.gw !== undefined && S.gr) { S.gr.w[t.dataset.gw] = t.value === '' ? 0 : Number(t.value); weightSum(); return; }
+  if (t.dataset.sw !== undefined && S.set) { S.set.weights[t.dataset.sw] = t.value === '' ? 0 : Number(t.value); settingsSum(); return; }
+  if (t.dataset.li !== undefined && S.set) { const v = t.value; S.set.letters[Number(t.dataset.li)][Number(t.dataset.lc)] = t.dataset.lc === '1' ? v : (v === '' ? 0 : Number(v)); return; }
+  if (t.dataset.st !== undefined && S.set && t.type !== 'checkbox' && t.tagName !== 'SELECT') { S.set[t.dataset.st] = t.value === '' ? 0 : Number(t.value); return; }
+  if (t.id === 'gr-sq' && S.gr) {
+    S.gr.sq = t.value; clearTimeout(S.gr.timer);
+    S.gr.timer = setTimeout(async () => {
+      try { S.gr.students = S.gr.sq.trim() ? (await api('GET', '/api/grades/students?q=' + encodeURIComponent(S.gr.sq))).students : []; } catch (e) { return fail(e); }
+      const l = $('#gr-slist');
+      if (l) l.innerHTML = S.gr.students.length ? `<div class="scroll" style="max-height:260px;margin-top:12px"><table><tbody>${S.gr.students.map((p) => `<tr class="clickable" data-act="gr-student" data-no="${esc(p.no)}" tabindex="0"><td class="num" style="width:180px"><b>${esc(p.no)}</b></td><td>${esc(p.name) || '—'}</td></tr>`).join('')}</tbody></table></div>` : (S.gr.sq.trim() ? '<div class="notice info" style="margin-top:12px">Aramaya uyan öğrenci yok.</div>' : '');
+    }, 250);
+    return;
+  }
   if (t.dataset.rf !== undefined && S.rep && t.tagName !== 'SELECT') {
     S.rep.f[t.dataset.rf] = t.value;
     clearTimeout(S.rep.timer); S.rep.timer = setTimeout(() => refreshReports(false), 300);
@@ -814,6 +1021,9 @@ document.addEventListener('change', (ev) => {
   const t = ev.target;
   if (t.dataset.file) { const files = Array.from(t.files); t.value = ''; handleFiles(t.dataset.file, files); return; }
   if (t.dataset.rf !== undefined && S.rep && t.tagName === 'SELECT') { S.rep.f[t.dataset.rf] = t.value; refreshReports(false); return; }
+  if (t.id === 'gr-course' && S.gr) { S.gr.key = t.value; S.gr.program = ''; S.gr.exported = null; loadCourse().then(render).catch(fail); return; }
+  if (t.id === 'gr-program' && S.gr) { S.gr.program = t.value; S.gr.exported = null; loadCourse().then(render).catch(fail); return; }
+  if (t.dataset.st !== undefined && S.set) { S.set[t.dataset.st] = t.type === 'checkbox' ? t.checked : Number(t.value); return; }
   if (!S.cur) return;
   if (t.dataset.info !== undefined && t.tagName === 'SELECT') { ex().info[t.dataset.info] = t.value; queueSave({ info: { [t.dataset.info]: t.value } }, 50); return; }
   if (t.id === 'qcount') return void setQuestionCount(t.value);

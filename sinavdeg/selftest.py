@@ -102,6 +102,18 @@ def _check() -> list[str]:
             names = openpyxl.load_workbook(rx["path"]).sheetnames
             assert "Öğrenci Bazında" in names and "Bölüm Bazında" in names and "Ders Bazında" in names, names
             log.append("raporlar ve arama tamam")
+
+            from urllib.parse import quote
+            st = _call(base, app.token, "GET", "/api/settings")["settings"]
+            assert abs(sum(st["weights"].values()) - 100) < 1e-6, st["weights"]
+            gl = _call(base, app.token, "GET", "/api/grades")
+            assert len(gl["courses"]) == 1, gl["courses"]
+            key = gl["courses"][0]["key"]
+            table = _call(base, app.token, "GET", "/api/grades/course?key=" + quote(key))
+            assert table["summary"]["students"] == 5 and table["summary"]["bekliyor"] == 5, table["summary"]
+            gx = _call(base, app.token, "POST", "/api/grades/course/export", {"key": key, "open": False})
+            assert "Not Çizelgesi" in openpyxl.load_workbook(gx["path"]).sheetnames
+            log.append("ders notları ve ayarlar tamam")
         finally:
             srv.shutdown()
             srv.server_close()

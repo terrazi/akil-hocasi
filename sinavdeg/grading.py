@@ -46,6 +46,58 @@ def grade(exam: dict, answers: list[str]) -> dict:
     }
 
 
+def item_stats(exam: dict, rows: list[dict]) -> dict:
+    """Madde analizi: güçlük (p), ayırt edicilik (D, üst–alt %27), şık dağılımı, KR-20 ve
+    cevap anahtarında hata olabileceğini düşündüren sorular."""
+    n = len(rows)
+    key = exam.get("key", [])
+    n_q = len(exam["questions"])
+    ranked = sorted(rows, key=lambda r: -r["total"])
+    k = max(1, int(round(n * 0.27))) if n >= 10 else 0
+    upper, lower = ranked[:k], ranked[-k:] if k else []
+    items, suspects = [], []
+    pq_sum, counted = 0.0, 0
+    for q in range(n_q):
+        kq = key[q] if q < len(key) else ""
+        cancelled = kq == M.KEY_CANCEL
+        correct = sum(1 for r in rows if r["marks"][q] == DOGRU)
+        dist = Counter()
+        for r in rows:
+            a = r["answers"][q] if q < len(r["answers"]) else ""
+            if len(a) == 1:
+                dist[a] += 1
+        p = (correct / n) if n and not cancelled else None
+        d = None
+        if k and not cancelled:
+            d = (sum(1 for r in upper if r["marks"][q] == DOGRU) - sum(1 for r in lower if r["marks"][q] == DOGRU)) / k
+        note = ""
+        top = dist.most_common(1)
+        if not cancelled and kq and n >= 8 and top and top[0][0] != kq and top[0][1] >= 0.5 * n:
+            note = (f"Öğrencilerin %{round(100 * top[0][1] / n)}'i {top[0][0]} şıkkını işaretledi, anahtarda {kq} var; "
+                    "cevap anahtarını kontrol edin")
+            suspects.append({"q": q + 1, "key": kq, "top": top[0][0], "share": top[0][1] / n, "note": note})
+        elif d is not None and d < 0:
+            note = "Ayırt edicilik negatif; soruyu ve cevap anahtarını kontrol edin"
+        elif p is not None and p < 0.2:
+            note = "Çok zor"
+        elif p is not None and p > 0.9:
+            note = "Çok kolay"
+        elif d is not None and d < 0.2:
+            note = "Ayırt ediciliği düşük"
+        items.append({"p": p, "d": d, "note": note, "dist": dict(dist), "correct": correct})
+        if p is not None:
+            pq_sum += p * (1 - p)
+            counted += 1
+    kr20 = None
+    if n >= 10 and counted > 1:
+        totals = [sum(1 for q in range(n_q) if r["marks"][q] == DOGRU) for r in rows]
+        mean = sum(totals) / n
+        var = sum((t - mean) ** 2 for t in totals) / n
+        if var > 0:
+            kr20 = counted / (counted - 1) * (1 - pq_sum / var)
+    return {"items": items, "suspects": suspects, "kr20": kr20, "group_size": k}
+
+
 def clean_student_no(raw: str) -> str:
     """Baştaki ve sondaki boş haneleri atar: '123456789??' → '123456789'."""
     return (raw or "").strip("?")

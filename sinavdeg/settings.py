@@ -1,0 +1,113 @@
+"""Program ayarları: sınav ağırlıkları, geçme kuralları ve harf notu tablosu.
+
+Varsayılanlar Tokat Gaziosmanpaşa Üniversitesi Ön Lisans ve Lisans Eğitim-Öğretim ve Sınav
+Yönetmeliğindeki değerlerdir (dönem içi %40, dönem sonu %60, yarıyıl sonu/bütünleme en az 50,
+başarı notu en az 60, buçuk ve üzeri yukarı yuvarlanır).  Hepsi Ayarlar ekranından değiştirilebilir.
+"""
+from __future__ import annotations
+
+import copy
+import json
+import os
+
+FILE = "ayarlar.json"
+
+DEFAULTS = {
+    "weights": {"ara": 40.0, "kisa": 0.0, "final": 60.0},   # yüzde; toplamı 100
+    "final_min": 50.0,                 # yarıyıl sonu / bütünleme sınavından alınması gereken en düşük not
+    "pass_mark": 60.0,                 # başarılı sayılmak için en düşük başarı notu
+    "decimals": 0,                     # başarı notu kaç ondalığa yuvarlanır (buçuk yukarı)
+    "butunleme_replaces_final": True,  # bütünleme notu yarıyıl sonu notunun yerine geçer
+    "mazeret_replaces_ara": True,      # mazeret sınavı notu ara sınav notu sayılır
+    "show_letters": True,
+    # alt sınır (dahil), harf, katsayı — büyükten küçüğe
+    "letters": [[90, "AA", 4.0], [85, "BA", 3.5], [75, "BB", 3.0], [70, "CB", 2.5], [60, "CC", 2.0],
+                [55, "DC", 1.5], [45, "DD", 1.0], [40, "FD", 0.5], [0, "FF", 0.0]],
+    "courses": {},                     # derse özel ağırlıklar: {ders anahtarı: {"weights": {...}}}
+}
+WEIGHT_KEYS = ("ara", "kisa", "final")
+WEIGHT_LABELS = {"ara": "Ara sınav", "kisa": "Kısa sınav ve diğer", "final": "Yarıyıl sonu (final / bütünleme)"}
+
+
+def _num(v, name: str, lo: float = 0.0, hi: float = 100.0) -> float:
+    try:
+        x = float(str(v).replace(",", "."))
+    except (TypeError, ValueError):
+        raise ValueError(f"{name} sayı olmalı.")
+    if not (lo <= x <= hi):
+        raise ValueError(f"{name} {lo:g} ile {hi:g} arasında olmalı.")
+    return x
+
+
+def clean_weights(w: dict) -> dict:
+    out = {k: _num((w or {}).get(k, 0), WEIGHT_LABELS[k] + " ağırlığı") for k in WEIGHT_KEYS}
+    total = sum(out.values())
+    if abs(total - 100.0) > 1e-6:
+        raise ValueError(f"Ağırlıkların toplamı 100 olmalı (şu an {total:g}).")
+    return out
+
+
+def clean(data: dict) -> dict:
+    """Arayüzden gelen ayarları doğrular; eksikleri varsayılanla tamamlar."""
+    data = data or {}
+    out = copy.deepcopy(DEFAULTS)
+    if "weights" in data:
+        out["weights"] = clean_weights(data["weights"])
+    if "final_min" in data:
+        out["final_min"] = _num(data["final_min"], "Yarıyıl sonu alt sınırı")
+    if "pass_mark" in data:
+        out["pass_mark"] = _num(data["pass_mark"], "Geçme notu")
+    if "decimals" in data:
+        out["decimals"] = int(_num(data["decimals"], "Ondalık basamak", 0, 2))
+    for k in ("butunleme_replaces_final", "mazeret_replaces_ara", "show_letters"):
+        if k in data:
+            out[k] = bool(data[k])
+    if "letters" in data:
+        rows = []
+        for row in data["letters"]:
+            if not row or str(row[1] if len(row) > 1 else "").strip() == "":
+                continue
+            rows.append([_num(row[0], "Harf notu alt sınırı"), str(row[1]).strip().upper()[:4],
+                         _num(row[2] if len(row) > 2 else 0, "Katsayı", 0, 4)])
+        rows.sort(key=lambda r: -r[0])
+        if not rows:
+            raise ValueError("Harf notu tablosu boş olamaz.")
+        if rows[-1][0] != 0:
+            raise ValueError("Harf notu tablosunun en alt satırı 0'dan başlamalı (ör. 0 – FF).")
+        if len({r[0] for r in rows}) != len(rows):
+            raise ValueError("Harf notu tablosunda aynı alt sınır iki kez yazılmış.")
+        out["letters"] = rows
+    if isinstance(data.get("courses"), dict):
+        courses = {}
+        for key, val in data["courses"].items():
+            if isinstance(val, dict) and val.get("weights"):
+                courses[str(key)] = {"weights": clean_weights(val["weights"])}
+        out["courses"] = courses
+    return out
+
+
+def load(root: str) -> dict:
+    try:
+        with open(os.path.join(root, FILE), "r", encoding="utf-8") as f:
+            return clean(json.load(f))
+    except FileNotFoundError:
+        return copy.deepcopy(DEFAULTS)
+    except (ValueError, OSError):
+        return copy.deepcopy(DEFAULTS)
+
+
+def save(root: str, data: dict) -> dict:
+    out = clean(data)
+    tmp = os.path.join(root, FILE + ".tmp")
+    with open(tmp, "w", encoding="utf-8") as f:
+        json.dump(out, f, ensure_ascii=False, indent=1)
+    os.replace(tmp, os.path.join(root, FILE))
+    return out
+
+
+def weights_for(settings: dict, course_key: str | None) -> tuple[dict, bool]:
+    """Bir ders için geçerli ağırlıklar ve bunların derse özel olup olmadığı."""
+    override = (settings.get("courses") or {}).get(course_key or "")
+    if override and override.get("weights"):
+        return dict(override["weights"]), True
+    return dict(settings["weights"]), False

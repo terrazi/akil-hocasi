@@ -488,3 +488,171 @@ def test_reports_excel_and_http(report_store, tmp_path):
     finally:
         srv.shutdown()
         srv.server_close()
+
+
+# ------------------------------------------------------------------ ders notları, ağırlıklar, ayarlar
+
+def _res(by_comp, slots=None, has_final=True, weights=None, **over):
+    from collections import Counter
+    from sinavdeg import grades, settings as ST
+    st = ST.clean(over)
+    slots = Counter(slots if slots is not None else {k: 1 for k in by_comp})
+    return grades.student_result(by_comp, slots, has_final, st, weights or st["weights"])
+
+
+def test_grade_rules_follow_regulation_defaults():
+    r = _res({"ara": [80], "final": [70]})
+    assert (r["basari"], r["harf"], r["status"]) == (74, "CB", "basarili")
+    r = _res({"ara": [100], "final": [45]})                       # yarıyıl sonu 50'nin altında → başarısız
+    assert (r["basari"], r["harf"], r["status"]) == (67, "FF", "basarisiz") and "50" in r["reason"]
+    r = _res({"ara": [30], "final": [70]})                        # başarı notu 60'ın altında
+    assert (r["basari"], r["harf"], r["status"]) == (54, "DD", "basarisiz")
+    r = _res({"ara": [58], "final": [60.5]})                      # 59,5 → 60 (buçuk yukarı)
+    assert (r["basari"], r["harf"], r["status"]) == (60, "CC", "basarili")
+    r = _res({"ara": [57], "final": [61]})                        # 59,4 → 59
+    assert (r["basari"], r["status"]) == (59, "basarisiz")
+    r = _res({"ara": [50], "final": [30], "but": [80]})           # bütünleme finalin yerine geçer
+    assert (r["final"], r["final_src"], r["basari"], r["status"]) == (80, "Bütünleme", 68, "basarili")
+    r = _res({"ara": [50], "final": [30], "but": [80]}, butunleme_replaces_final=False)
+    assert (r["final_src"], r["basari"], r["status"]) == ("Final", 38, "basarisiz")
+    r = _res({"mazeret": [90], "final": [60]}, slots={"ara": 1, "mazeret": 1, "final": 1})   # mazeret = ara sınav
+    assert (r["ara"], r["basari"], r["harf"]) == (90, 72, "CB")
+    r = _res({"ara": [90]}, slots={"ara": 1, "final": 1})          # finale girmedi
+    assert (r["basari"], r["harf"], r["status"]) == (None, "GR", "girmedi")
+    r = _res({"ara": [90]}, slots={"ara": 1}, has_final=False)     # final henüz yapılmadı
+    assert (r["basari"], r["harf"], r["status"]) == (None, "", "bekliyor")
+    r = _res({"ara": [60], "final": [80]}, slots={"ara": 2, "final": 1})   # iki ara sınavdan birine girmedi → 0
+    assert r["ara"] == 30 and r["basari"] == 60
+    assert _res({"tek": [65]}, slots={"tek": 1})["status"] == "basarili"
+    assert _res({"tek": [55]}, slots={"tek": 1})["status"] == "basarisiz"
+    r = _res({"ara": [80], "kisa": [100], "final": [50]}, weights={"ara": 30, "kisa": 10, "final": 60})
+    assert r["basari"] == 64 and r["status"] == "basarili"         # 24 + 10 + 30
+    r = _res({"ara": [80], "final": [70]}, decimals=2, pass_mark=75, show_letters=False)
+    assert (r["basari"], r["status"], r["harf"]) == (74.0, "basarisiz", "")
+
+
+def test_settings_validation():
+    from sinavdeg import settings as ST
+    with pytest.raises(ValueError):
+        ST.clean({"weights": {"ara": 50, "kisa": 0, "final": 60}})
+    with pytest.raises(ValueError):
+        ST.clean({"letters": [[90, "AA", 4], [50, "FF", 0]]})        # 0'dan başlamıyor
+    st = ST.clean({"weights": {"ara": "30", "kisa": "20", "final": "50"}, "letters": [[0, "ff", 0], [60, "cc", 2]],
+                   "courses": {"x": {"weights": {"ara": 50, "kisa": 0, "final": 50}}}})
+    assert st["weights"] == {"ara": 30, "kisa": 20, "final": 50} and st["letters"] == [[60, "CC", 2], [0, "FF", 0]]
+    assert ST.weights_for(st, "x") == ({"ara": 50, "kisa": 0, "final": 50}, True)
+    assert ST.weights_for(st, "y") == ({"ara": 30, "kisa": 20, "final": 50}, False)
+
+
+def test_course_gradebook_and_student_transcript(report_store, tmp_path):
+    from sinavdeg import grades, settings as ST
+    store, ids = report_store
+    st = ST.load(store.root)
+    courses, skipped = grades.collect(store)
+    assert [s["id"] for s in skipped] == [ids["eksik"]]
+    bnk = next(c for c in courses.values() if c["ders"].startswith("BNK101"))
+    table = grades.compute_course(bnk, st)
+    rows = {r["no"]: r for r in table["rows"]}
+    assert [e["tur"] for e in table["exams"]] == ["Ara Sınav", "Final"] and table["has_final"]
+    assert (rows["100000001"]["basari"], rows["100000001"]["harf"], rows["100000001"]["status"]) == (85, "BA", "basarili")
+    assert (rows["100000002"]["basari"], rows["100000002"]["harf"]) == (80, "BB")
+    assert (rows["100000003"]["status"], rows["100000003"]["harf"], rows["100000003"]["basari"]) == ("girmedi", "GR", None)
+    assert table["summary"]["basarili"] == 2 and table["summary"]["girmedi"] == 1 and table["summary"]["average"] == 82.5
+
+    # bütünleme eklenince Şule'nin notu hesaplanır
+    info = {"ders_kodu": "BNK101", "ders_adi": "Bankacılığa Giriş", "sinav_turu": "Bütünleme", "tarih": "2027-02-01",
+            "akademik_yil": "2026-2027", "donem": "Güz"}
+    _add_exam(store, info, "AAAA", [25, 25, 25, 25], [("100000003", "Şule IŞIK", ["A", "A", "A", "B"])])
+    courses, _ = grades.collect(store)
+    bnk = next(c for c in courses.values() if c["ders"].startswith("BNK101"))
+    table = grades.compute_course(bnk, st)
+    sule = next(r for r in table["rows"] if r["no"] == "100000003")
+    assert (sule["final_src"], sule["basari"], sule["harf"], sule["status"]) == ("Bütünleme", 75, "BB", "basarili")
+
+    # derse özel ağırlık
+    st2 = ST.save(store.root, {"courses": {bnk["key"]: {"weights": {"ara": 50, "kisa": 0, "final": 50}}}})
+    t2 = grades.compute_course(bnk, st2)
+    assert t2["custom_weights"] and next(r for r in t2["rows"] if r["no"] == "100000001")["basari"] == 88   # 87,5 → 88
+    sgr = next(c for c in courses.values() if c["ders"].startswith("SGR202"))
+    assert {r["status"] for r in grades.compute_course(sgr, st2)["rows"]} == {"bekliyor"}
+
+    # öğrenci dökümü
+    tr = grades.student_transcript(store, st, "100000001")
+    assert tr["name"] == "Ayşe Şahin" and tr["summary"]["courses"] == 2 and tr["summary"]["bekliyor"] == 1
+    assert [c["basari"] for c in tr["courses"] if c["ders"].startswith("BNK101")] == [85]
+    assert grades.find_students(store, "isik") == [{"no": "100000003", "name": "Şule IŞIK"}]
+
+    # Excel: formüller ve önbellek değerleri
+    path = str(tmp_path / "cizelge.xlsx")
+    grades.export_course(table, st, path)
+    wf = openpyxl.load_workbook(path)["Not Çizelgesi"]
+    wv = openpyxl.load_workbook(path, data_only=True)["Not Çizelgesi"]
+    head = [c.value for c in wf[6]]
+    assert head[:2] == ["Öğrenci No", "Adı Soyadı"] and head[-3:] == ["Başarı Notu", "Harf Notu", "Durum"]
+    c_bas = head.index("Başarı Notu") + 1
+    got = {wv.cell(r, 1).value: (wv.cell(r, c_bas).value, wv.cell(r, c_bas + 1).value, wv.cell(r, c_bas + 2).value)
+           for r in range(7, 10)}
+    assert got == {"100000001": (85, "BA", "Başarılı"), "100000002": (80, "BB", "Başarılı"), "100000003": (75, "BB", "Başarılı")}
+    assert str(wf.cell(7, c_bas).value).startswith("=IF(ISNUMBER(") and "Ayarlar!$B$2" in wf.cell(7, c_bas).value
+    p2 = str(tmp_path / "dokum.xlsx")
+    grades.export_student(tr, st, p2)
+    assert openpyxl.load_workbook(p2)["Öğrenci Not Dökümü"].cell(6, 1).value.startswith(("BNK101", "SGR202"))
+
+
+def test_parallel_sections_count_as_one_sitting():
+    from sinavdeg import grades
+    a = {"comp": "ara", "scores": {"1": 80.0, "2": 60.0}}
+    b = {"comp": "ara", "scores": {"3": 70.0, "4": 50.0}}          # başka şube: öğrenciler farklı
+    c = {"comp": "ara", "scores": {"1": 40.0, "2": 90.0, "3": 20.0}}   # ikinci ara sınav: aynı öğrenciler
+    slot_of, slots = grades.assign_slots([a, b, c])
+    assert slot_of == [0, 0, 1] and slots["ara"] == 2
+
+
+def test_item_analysis_flags_probable_key_error():
+    exam = synth.demo_exam(3, 5, 9)
+    exam["key"] = ["A", "B", "C"]
+    rows = grading.annotate(exam, [{"id": f"k{i}", "student_no": str(1000 + i), "answers": ans, "status": ["ok"] * 3}
+                                   for i, ans in enumerate([["A", "D", "C"]] * 7 + [["B", "D", "C"]] * 2 + [["A", "B", "E"]] * 3)])
+    out = grading.item_stats(exam, rows)
+    assert [s["q"] for s in out["suspects"]] == [2] and out["suspects"][0]["top"] == "D"
+    assert out["items"][0]["p"] == pytest.approx(10 / 12) and out["items"][1]["d"] is not None
+    assert "anahtarını kontrol" in out["items"][1]["note"]
+
+
+def test_grades_settings_backup_http(report_store):
+    from urllib.parse import quote
+    store, ids = report_store
+    srv, app = server.make_server(store)
+    server.serve_in_thread(srv)
+    try:
+        c = Client(srv, app)
+        st = c.call("GET", "/api/settings")["settings"]
+        assert st["weights"] == {"ara": 40, "kisa": 0, "final": 60} and st["pass_mark"] == 60 and st["final_min"] == 50
+        assert c.call("PUT", "/api/settings", {"weights": {"ara": 50, "kisa": 0, "final": 40}})["_status"] == 400
+        lst = c.call("GET", "/api/grades")
+        assert len(lst["courses"]) == 2 and [s["id"] for s in lst["skipped"]] == [ids["eksik"]]
+        key = next(x["key"] for x in lst["courses"] if x["ders"].startswith("BNK101"))
+        table = c.call("GET", "/api/grades/course?key=" + quote(key))
+        assert table["summary"]["students"] == 3 and table["weights"] == {"ara": 40, "kisa": 0, "final": 60}
+        assert c.call("PUT", "/api/grades/course/weights", {"key": key, "weights": {"ara": 30, "kisa": 0, "final": 70}})["ok"]
+        t2 = c.call("GET", "/api/grades/course?key=" + quote(key))
+        assert t2["custom_weights"] and next(r for r in t2["rows"] if r["no"] == "100000001")["basari"] == 83   # 30 + 52,5
+        new = c.call("PUT", "/api/settings", {"weights": {"ara": 40, "kisa": 0, "final": 60}, "pass_mark": 50})["settings"]
+        assert new["pass_mark"] == 50 and key in new["courses"]              # derse özel ağırlık silinmez
+        assert c.call("PUT", "/api/grades/course/weights", {"key": key, "weights": None})["ok"]
+        assert not c.call("GET", "/api/grades/course?key=" + quote(key))["custom_weights"]
+        exp = c.call("POST", "/api/grades/course/export", {"key": key, "open": False})
+        assert os.path.isfile(exp["path"]) and exp["summary"]["students"] == 3
+        assert c.call("GET", "/api/grades/students?q=" + quote("ömer"))["students"] == [{"no": "100000002", "name": "Ömer Çelik"}]
+        tr = c.call("GET", "/api/grades/student?no=100000002")
+        assert tr["summary"]["courses"] == 1 and tr["courses"][0]["basari"] == 80
+        assert os.path.isfile(c.call("POST", "/api/grades/student/export", {"no": "100000002", "open": False})["path"])
+        assert c.call("GET", "/api/grades/student?no=999")["_status"] == 404
+        assert c.call("POST", "/api/settings/reset")["settings"]["pass_mark"] == 60
+        b = c.call("POST", "/api/backup")
+        import zipfile
+        names = zipfile.ZipFile(b["path"]).namelist()
+        assert b["files"] == len(names) and any(n.endswith("sinav.json") for n in names) and "ayarlar.json" in names
+    finally:
+        srv.shutdown()
+        srv.server_close()

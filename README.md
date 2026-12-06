@@ -35,6 +35,20 @@ ile arama; ders, bölüm, program, dönem, sınav türü, öğretim elemanı, ta
 öğrenci, ders, bölüm, program, sınav, dönem ve öğretim elemanı bazında özetler. Ekrandaki sonuç tek tuşla
 Excel raporu olarak alınır.
 
+**Ders notları** (ana sayfadan): aynı dersin aynı dönemdeki sınavlarından (ara sınav, mazeret, kısa sınav,
+final, bütünleme, tek ders) ağırlıklı başarı notunu, harf notunu ve başarı durumunu hesaplar. Ağırlıklar
+dersten derse değiştirilebilir. "Öğrenci bazında" sekmesi bir öğrencinin bütün derslerini gösterir. İkisi de
+Excel olarak alınır; not çizelgesindeki başarı notu, harf ve durum formüldür.
+
+**Ayarlar**: varsayılan sınav ağırlıkları (ara sınav %40, yarıyıl sonu %60), yarıyıl sonu alt sınırı (50),
+geçme notu (60), yuvarlama, harf notu tablosu ve yedek alma. Varsayılanlar Tokat Gaziosmanpaşa Üniversitesi
+Ön Lisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliğinden alınmıştır; kendi biriminizin güncel kurallarına
+göre denetleyip değiştirin.
+
+Sınav raporundaki "Soru Analizi" sayfası her sorunun güçlüğünü, ayırt ediciliğini ve şık dağılımını verir;
+öğrencilerin çoğunun anahtardakinden başka bir şıkkı işaretlediği sorular "cevap anahtarını kontrol edin"
+uyarısıyla gösterilir.
+
 Sınavlar `Belgeler\Sınav Değerlendirme` klasöründe saklanır.
 
 ## Sınırlar
