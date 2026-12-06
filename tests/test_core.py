@@ -151,6 +151,18 @@ def test_roster_parsing():
     assert roster.parse_text("Numara;Adı Soyadı\n123456;Ali Veli")[0] == {"no": "123456", "ad": "Ali Veli"}
 
 
+def test_instructor_title_is_separate_and_editable():
+    exam = synth.demo_exam(5, 5, 9)
+    exam["info"].update(unvan="Dr. Öğr. Üyesi", ogretim_elemani="Ayşe Yılmaz")
+    assert M.instructor_label(exam) == "Dr. Öğr. Üyesi Ayşe Yılmaz"
+    exam["info"]["unvan"] = ""
+    assert M.instructor_label(exam) == "Ayşe Yılmaz"
+    exam["info"].update(unvan="Öğr. Gör.", ogretim_elemani="Öğr. Gör. Ayşe Yılmaz")
+    assert M.instructor_label(exam) == "Öğr. Gör. Ayşe Yılmaz"
+    old = {"info": {"ogretim_elemani": "Ali Veli"}}          # unvan alanı olmayan eski kayıt
+    assert M.instructor_label(old) == "Ali Veli"
+
+
 def test_form_pdf_variants_render():
     exam = synth.demo_exam(40, 5, 9, n_tf=10)
     exam["roster"] = [{"no": "123456789", "ad": "Şule Öztürk"}, {"no": "987654321", "ad": "İsmail Çağlar"}]
@@ -355,3 +367,124 @@ def test_very_faint_sheet_is_flagged_not_silently_blank():
     assert res.ok and any("silik" in w for w in res.warnings)
     wrong_unflagged = [q for q, (t, g, s) in enumerate(zip(truth, res.answers, res.status)) if t != g and s != omr.DOUBT]
     assert len(wrong_unflagged) <= 1
+
+
+# ------------------------------------------------------------------ raporlar ve arama
+
+def _add_exam(store, info, key, points, students):
+    """Okuma yapmadan, cevapları doğrudan yazarak bir sınav oluşturur."""
+    eid, ex = store.create_exam(info, len(key), 5, 9)
+    ex["key"] = list(key)
+    for q, p in zip(ex["questions"], points):
+        q["points"] = p
+    store.save(eid, ex)
+    data = store.papers(eid)
+    for i, (no, name, answers) in enumerate(students, 1):
+        data["papers"].append({"id": f"k{i:05d}", "file": "x.pdf", "page": i, "student_no": no, "no_raw": no, "name": name,
+                               "answers": list(answers), "status": ["ok"] * len(key), "fills": [], "warnings": [],
+                               "edited": False, "reviewed": False})
+    store.save_papers(eid, data)
+    return eid
+
+
+@pytest.fixture()
+def report_store(tmp_path):
+    from sinavdeg.store import Store as _Store
+    store = _Store(str(tmp_path / "veri"))
+    common = {"birim": "Örnek Üniversitesi MYO", "bolum": "Finans-Bankacılık ve Sigortacılık", "akademik_yil": "2026-2027",
+              "unvan": "Öğr. Gör.", "ogretim_elemani": "Ad Soyad"}
+    ayse, omer, sule = ("100000001", "Ayşe Şahin"), ("100000002", "Ömer Çelik"), ("100000003", "Şule IŞIK")
+    ids = {}
+    ids["vize"] = _add_exam(store, {**common, "program": "Bankacılık ve Sigortacılık", "ders_kodu": "BNK101",
+                                    "ders_adi": "Bankacılığa Giriş", "sinav_turu": "Ara Sınav", "tarih": "2026-11-10",
+                                    "donem": "Güz"},
+                            "ABCD", [25, 25, 25, 25],
+                            [(*ayse, ["A", "B", "C", "D"]), (*omer, ["A", "B", "", "A"]), (*sule, ["B", "B", "C", "D"])])
+    ids["final"] = _add_exam(store, {**common, "program": "Bankacılık ve Sigortacılık", "ders_kodu": "BNK101",
+                                     "ders_adi": "Bankacılığa Giriş", "sinav_turu": "Final", "tarih": "2027-01-12",
+                                     "donem": "Güz"},
+                             "AAAA", [25, 25, 25, 25],
+                             [(*ayse, ["A", "A", "A", "B"]), (*omer, ["A", "A", "A", "A"])])
+    ids["sgr"] = _add_exam(store, {**common, "program": "Sigortacılık", "ders_kodu": "SGR202", "ders_adi": "Sigorta Hukuku",
+                                   "sinav_turu": "Ara Sınav", "tarih": "2027-03-20", "donem": "Bahar",
+                                   "unvan": "Dr. Öğr. Üyesi", "ogretim_elemani": "Başka Hoca"},
+                           "AB", [20, 30],
+                           [(*ayse, ["A", "B"]), (*sule, ["A", "C"])])
+    ids["eksik"] = _add_exam(store, {**common, "ders_kodu": "XYZ", "sinav_turu": "Kısa Sınav"}, ["A", ""], [50, 50],
+                             [(*ayse, ["A", "B"])])
+    return store, ids
+
+
+def test_reports_search_and_grouping(report_store):
+    from sinavdeg import reports
+    store, ids = report_store
+    out = reports.build(store)
+    assert out["summary"]["papers"] == 7 and out["summary"]["students"] == 3 and out["summary"]["exams"] == 3
+    assert [s["id"] for s in out["skipped"]] == [ids["eksik"]]                 # anahtarı eksik sınav rapora girmez
+
+    by_student = {g["key"]: g for g in out["groups"]["ogrenci"]}
+    ayse = by_student["100000001"]                                              # 100, 75, 100 → 100 üzerinden
+    assert ayse["name"] == "Ayşe Şahin" and ayse["exams"] == 3
+    assert ayse["avg"] == pytest.approx((100 + 75 + 100) / 3) and ayse["max"] == 100 and ayse["min"] == 75
+    assert by_student["100000003"]["avg"] == pytest.approx((75 + 40) / 2)      # 20/50 puan = 40
+
+    by_course = {g["key"]: g for g in out["groups"]["ders"]}
+    bnk = by_course["BNK101 – Bankacılığa Giriş"]
+    assert (bnk["exams"], bnk["students"], bnk["papers"]) == (2, 3, 5)
+    assert bnk["avg"] == pytest.approx((100 + 50 + 75 + 75 + 100) / 5)
+    by_prog = {g["key"]: g for g in out["groups"]["program"]}
+    assert by_prog["Sigortacılık"]["papers"] == 2 and by_prog["Bankacılık ve Sigortacılık"]["papers"] == 5
+    assert [g["papers"] for g in out["groups"]["bolum"]] == [7]
+    assert {g["key"]: g["papers"] for g in out["groups"]["donem"]} == {"2026-2027 Güz": 5, "2026-2027 Bahar": 2}
+    assert {g["key"]: g["papers"] for g in out["groups"]["ogretim"]} == {"Öğr. Gör. Ad Soyad": 5, "Dr. Öğr. Üyesi Başka Hoca": 2}
+    assert [g["key"] for g in out["groups"]["sinav"]] == [ids["sgr"], ids["final"], ids["vize"]]    # yeniden eskiye
+
+    # arama: Türkçe karakter ve büyük/küçük harf fark etmez; birden fazla kelime birlikte aranır
+    assert reports.build(store, {"q": "sahin"})["summary"]["papers"] == 3
+    assert reports.build(store, {"q": "ŞULE ışık"})["summary"]["papers"] == 2
+    assert reports.build(store, {"q": "sule bnk101"})["summary"]["papers"] == 1
+    assert reports.build(store, {"q": "100000002"})["summary"]["exams"] == 2
+    assert reports.build(store, {"ders": "SGR202 – Sigorta Hukuku"})["summary"]["papers"] == 2
+    assert reports.build(store, {"tur": "Final"})["summary"]["papers"] == 2
+    assert reports.build(store, {"d1": "2027-01-01", "d2": "2027-01-31"})["summary"]["exams"] == 1
+    assert reports.build(store, {"pmin": "80"})["summary"]["papers"] == 3
+    assert reports.build(store, {"pmin": "50", "pmax": "75"})["summary"]["papers"] == 3
+    assert reports.build(store, {"q": "yok böyle biri"})["summary"]["papers"] == 0
+    assert reports.build(store)["options"]["program"] == ["Bankacılık ve Sigortacılık", "Sigortacılık"]
+
+
+def test_reports_excel_and_http(report_store, tmp_path):
+    from urllib.parse import quote
+    from sinavdeg import reports
+    store, ids = report_store
+    path = str(tmp_path / "rapor.xlsx")
+    assert reports.export(store, {"program": "Bankacılık ve Sigortacılık"}, path) == {"papers": 5, "students": 3, "exams": 2}
+    wb = openpyxl.load_workbook(path)
+    assert wb.sheetnames == ["Kayıtlar", "Öğrenci Bazında", "Ders Bazında", "Bölüm Bazında", "Program Bazında",
+                             "Sınav Bazında", "Dönem Bazında", "Öğretim Elemanı Bazında", "Rapor Bilgisi"]
+    ws = wb["Öğrenci Bazında"]
+    assert [c.value for c in ws[1]][:3] == ["Öğrenci No", "Adı Soyadı", "Sınav Sayısı"]
+    rows = {r[0]: r for r in ws.iter_rows(min_row=2, values_only=True)}
+    assert rows["100000002"][1] == "Ömer Çelik" and rows["100000002"][2] == 2
+    assert [c.value for c in ws[1]][3:] == ["Kâğıt Sayısı", "Ortalama (100 üzerinden)", "En Yüksek", "En Düşük"]
+    assert rows["100000002"][4] == pytest.approx(75) and rows["100000002"][5] == 100 and rows["100000002"][6] == 50
+    assert wb["Kayıtlar"].max_row == 6
+    info = [r for r in wb["Rapor Bilgisi"].iter_rows(values_only=True)]
+    assert ("Program", "Bankacılık ve Sigortacılık") in info
+
+    srv, app = server.make_server(store)
+    server.serve_in_thread(srv)
+    try:
+        c = Client(srv, app)
+        got = c.call("GET", "/api/reports?q=" + quote("çelik") + "&tur=" + quote("Ara Sınav"))
+        assert got["summary"]["papers"] == 1 and got["records"][0]["student_no"] == "100000002"
+        assert "_hay" not in got["records"][0]
+        exp = c.call("POST", "/api/reports/export", {"filters": {"q": "ayşe"}, "open": False})
+        assert exp["summary"] == {"papers": 3, "students": 1, "exams": 3} and os.path.isfile(exp["path"])
+        assert c.call("GET", "/api/reports/download?name=" + quote(exp["name"]), raw=True)[:2] == b"PK"
+        assert c.call("POST", "/api/reports/export", {"filters": {"q": "bulunmayan"}, "open": False})["_status"] == 400
+        listed = c.call("GET", "/api/exams")["exams"]
+        assert len(listed) == 4 and all("sigortacilik" in e["search"] or "xyz" in e["search"] for e in listed)
+    finally:
+        srv.shutdown()
+        srv.server_close()

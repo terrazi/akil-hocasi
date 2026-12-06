@@ -144,14 +144,20 @@ def _bubble(p: Pen, x, y, r, label, font, filled=False):
 
 def _header(p: Pen, exam: dict, title: str) -> None:
     info = exam["info"]
-    unit = " – ".join(v for v in (info.get("birim", "").strip(), info.get("program", "").strip()) if v)
-    p.text(105, 14.4, unit, size=9.5, bold=True, align="center", max_w=164)
-    p.text(105, 19.8, title, size=12.5, bold=True, align="center", max_w=164)
+    unit = (info.get("birim") or "").strip()
+    sub = " – ".join(v for v in ((info.get(k) or "").strip() for k in ("bolum", "program")) if v)
+    if unit and sub:
+        p.text(105, 13.2, unit, size=9.2, bold=True, align="center", max_w=164)
+        p.text(105, 16.9, sub, size=8.0, align="center", max_w=164)
+        p.text(105, 21.8, title, size=12, bold=True, align="center", max_w=164)
+    else:
+        p.text(105, 14.6, unit or sub, size=9.5, bold=True, align="center", max_w=164)
+        p.text(105, 20.4, title, size=12.5, bold=True, align="center", max_w=164)
 
-    x0, y0, w, h = 12.0, 23.0, 186.0, 20.0
+    x0, y0, w, h = 12.0, 23.6, 186.0, 19.8
     p.rect(x0, y0, w, h, lw=0.3, radius=1.5)
     split = x0 + w * 0.36
-    rows = [y0 + 5.2, y0 + 11.6, y0 + 18.0]
+    rows = [y0 + 5.1, y0 + 11.7, y0 + 18.3]
     for yy in (y0 + h / 3, y0 + 2 * h / 3):
         p.line(x0, yy, x0 + w, yy, lw=0.15, gray=0.6)
     p.line(split, y0, split, y0 + h, lw=0.15, gray=0.6)
@@ -171,7 +177,7 @@ def _header(p: Pen, exam: dict, title: str) -> None:
         (x0, rows[1], "Sınav", M.sinav_label(exam), split - x0),
         (split, rows[1], "Tarih / Saat", zaman, x0 + w - split),
         (x0, rows[2], "Dönem", donem, split - x0),
-        (split, rows[2], "Öğretim Elemanı", info.get("ogretim_elemani", ""), x0 + w - split),
+        (split, rows[2], "Öğretim Elemanı", M.instructor_label(exam), x0 + w - split),
     ]
     for cx, cy, label, value, cw in cells:
         p.text(cx + 1.6, cy - 2.6, label.upper(), size=5.2, gray=0.4)

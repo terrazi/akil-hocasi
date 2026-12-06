@@ -68,6 +68,8 @@ textarea { min-height: 150px; resize: vertical; font-family: Consolas, "Cascadia
 .grid.c3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .grid.c4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 .span2 { grid-column: span 2; }
+.span3 { grid-column: span 3; }
+.span4 { grid-column: 1 / -1; }
 
 /* --- yuvarlak: programın imzası, formdaki yuvarlağın aynısı */
 .bub {
@@ -160,6 +162,10 @@ tr.clickable:hover td { background: #F7F9FC; }
 .tabs { display: inline-flex; gap: 4px; background: #EEF1F6; padding: 4px; border-radius: 9px; margin-bottom: 10px; }
 .tabs button { border: 0; background: none; padding: 6px 12px; border-radius: 6px; cursor: pointer; font-weight: 600; color: var(--muted); }
 .tabs button.on { background: #fff; color: var(--ink); box-shadow: 0 1px 2px rgba(20, 33, 61, .12); }
+.tabs.wrap { display: flex; flex-wrap: wrap; }
+th.sortable { cursor: pointer; user-select: none; white-space: nowrap; }
+th.sortable:hover { color: var(--ink); }
+input[type=search] { width: 100%; padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px; background: #fff; }
 
 /* --- yükleme alanı */
 .drop { border: 2px dashed #B9C2D0; border-radius: var(--radius); padding: 26px 20px; text-align: center; background: #FAFBFD; }
@@ -228,6 +234,7 @@ tr.clickable:hover td { background: #F7F9FC; }
   .cols, .cols.wide-left { grid-template-columns: 1fr; }
   .rv-body { grid-template-columns: 1fr; overflow: auto; }
   .grid.c3, .grid.c4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .span3 { grid-column: span 2; }
   .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }

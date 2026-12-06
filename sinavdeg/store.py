@@ -123,6 +123,9 @@ class Store:
                     "n_questions": len(ex.get("questions", [])),
                     "n_papers": len(pj.get("papers", [])),
                     "updated": ex.get("updated", ""),
+                    "search": M.fold(" ".join([M.exam_title(ex), M.date_time_label(ex), M.unit_label(ex),
+                                               M.instructor_label(ex), ex["info"].get("akademik_yil", ""),
+                                               ex["info"].get("donem", ""), ex["info"].get("sinav_adi", "")])),
                 })
             except Exception:
                 continue

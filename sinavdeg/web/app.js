@@ -7,11 +7,13 @@ const $$ = (sel, el = document) => Array.from(el.querySelectorAll(sel));
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const fmt = (n) => (n === null || n === undefined || Number.isNaN(n)) ? '–' : Number(n).toLocaleString('tr-TR', { maximumFractionDigits: 2 });
 const KEY_CANCEL = '*';
+const FOLD_MAP = { ç: 'c', ğ: 'g', ı: 'i', ö: 'o', ş: 's', ü: 'u', â: 'a', î: 'i', û: 'u' };
+const fold = (s) => String(s ?? '').replace(/İ/g, 'i').replace(/I/g, 'ı').toLowerCase().replace(/[çğıöşüâîû]/g, (c) => FOLD_MAP[c]);
 
 const S = {
   app: null, view: 'home', exams: [], cur: null, step: 1, papers: null, pv: 'student',
   rv: null, onlyReview: false, pending: null, saveTimer: null, pollTimer: null,
-  exported: null, keyNotes: [], includeAbsent: true, uploading: '',
+  exported: null, keyNotes: [], includeAbsent: true, uploading: '', homeQ: '', paperQ: '', rep: null,
 };
 
 // ---------------------------------------------------------------- sunucu
@@ -94,8 +96,11 @@ async function saveNow(patch) {
 }
 
 // ---------------------------------------------------------------- ana sayfa
-function homeHTML() {
-  const list = S.exams.map((e) => `
+function examListHTML() {
+  const tokens = fold(S.homeQ).split(/\s+/).filter(Boolean);
+  const exams = S.exams.filter((e) => tokens.every((t) => (e.search || fold(e.title)).includes(t)));
+  if (!exams.length) return '<div class="notice info">Aramaya uyan sınav yok.</div>';
+  return exams.map((e) => `
     <div class="exam-item" data-act="open-exam" data-id="${esc(e.id)}" tabindex="0">
       <div><h3>${esc(e.title)}</h3>
         <div class="muted small">${[e.tarih, `${e.n_questions} soru`, `${e.n_papers} kâğıt okundu`].filter(Boolean).map(esc).join(' &nbsp;|&nbsp; ')}</div></div>
@@ -104,6 +109,9 @@ function homeHTML() {
         <button class="btn small danger" data-act="delete-exam" data-id="${esc(e.id)}" data-title="${esc(e.title)}">Sil</button>
       </div>
     </div>`).join('');
+}
+
+function homeHTML() {
   const empty = `<div class="empty">
       <div class="bubs"><span class="bub static">A</span><span class="bub static on">B</span><span class="bub static">C</span><span class="bub static">D</span><span class="bub static">E</span></div>
       <h2>Henüz sınav yok</h2>
@@ -114,9 +122,10 @@ function homeHTML() {
       <div class="brand"><img src="/static/icon.svg" alt=""><div><h1>Sınav Değerlendirme</h1>
         <div class="muted small">Sürüm ${esc(S.app.version)} &nbsp;|&nbsp; Sınavlar şu klasörde saklanır: ${esc(S.app.data_root)}</div></div></div>
       <div class="spacer"></div>
-      ${S.exams.length ? '<button class="btn primary" data-act="new-exam">Yeni sınav</button>' : ''}
+      ${S.exams.length ? '<button class="btn" data-act="reports">Raporlar ve arama</button><button class="btn primary" data-act="new-exam">Yeni sınav</button>' : ''}
     </div>
-    ${S.exams.length ? `<div class="exam-list">${list}</div>` : empty}
+    ${S.exams.length ? `<input type="search" id="home-q" value="${esc(S.homeQ)}" placeholder="Sınavlarda ara: ders, sınav türü, bölüm, dönem, tarih, öğretim elemanı…" style="margin-bottom:14px">
+      <div class="exam-list" id="exam-list">${examListHTML()}</div>` : empty}
   </div>`;
 }
 
@@ -194,11 +203,12 @@ function stepInfo() {
   return `<div class="card"><h2>Sınav bilgileri</h2>
     <p class="lead">Bu bilgiler cevap formunun ve cevap anahtarının başlığına, ayrıca Excel raporuna yazılır. Boş bıraktığınız alanlar formda boş çıkar.</p>
     <div class="grid c4">
-      <div class="span2">${inp('birim', 'Üniversite / birim', 'text', 'placeholder="Tokat Gaziosmanpaşa Üniversitesi …"')}</div>
-      <div class="span2">${inp('program', 'Bölüm / program', 'text', 'placeholder="Bankacılık ve Sigortacılık"')}</div>
+      <div class="span2">${inp('birim', 'Üniversite / okul', 'text', 'placeholder="… Üniversitesi … Meslek Yüksekokulu"')}</div>
+      <div class="span2">${inp('bolum', 'Bölüm')}</div>
+      <div class="span2">${inp('program', 'Program')}</div>
       ${inp('ders_kodu', 'Ders kodu')}
-      <div class="span2">${inp('ders_adi', 'Ders adı')}</div>
       <label class="f"><span>Sınav türü</span><select data-info="sinav_turu">${S.app.sinav_turleri.map((t) => `<option ${t === i.sinav_turu ? 'selected' : ''}>${esc(t)}</option>`).join('')}</select></label>
+      <div class="span2">${inp('ders_adi', 'Ders adı')}</div>
       <div class="span2">${inp('sinav_adi', 'Sınav tanımı', 'text', 'placeholder="İsteğe bağlı açıklama, ör. 1. Ara Sınav (A grubu)"')}</div>
       ${inp('tarih', 'Sınav tarihi', 'date')}
       ${inp('saat', 'Sınav saati', 'time')}
@@ -206,8 +216,11 @@ function stepInfo() {
       ${inp('derslik', 'Derslik')}
       ${inp('akademik_yil', 'Akademik yıl', 'text', 'placeholder="2026-2027"')}
       <label class="f"><span>Dönem</span><select data-info="donem">${['', 'Güz', 'Bahar', 'Yaz'].map((t) => `<option ${t === i.donem ? 'selected' : ''}>${t}</option>`).join('')}</select></label>
-      <div class="span2">${inp('ogretim_elemani', 'Öğretim elemanı', 'text', 'placeholder="Öğr. Gör. …"')}</div>
-      <div class="span2">${inp('aciklama', 'Açıklama (yalnızca raporda görünür)')}</div>
+      <div class="span2"></div>
+      <label class="f"><span>Unvan</span><input type="text" data-info="unvan" list="unvanlar" value="${esc(i.unvan)}" placeholder="Seçin ya da yazın">
+        <datalist id="unvanlar">${(S.app.unvanlar || []).map((u) => `<option value="${esc(u)}"></option>`).join('')}</datalist></label>
+      <div class="span3">${inp('ogretim_elemani', 'Öğretim elemanının adı soyadı')}</div>
+      <div class="span4">${inp('aciklama', 'Açıklama (yalnızca raporda görünür)')}</div>
     </div></div>${navFoot()}`;
 }
 
@@ -363,17 +376,19 @@ function papersZoneHTML() {
       <div class="thumbs">${P.problems.map((p) => `<div class="thumb"><img loading="lazy" alt="" src="${withToken(eurl('/page/' + p.image))}"><div><b>${esc(p.file)}, ${p.page}. sayfa</b><br>${esc(p.error)}</div></div>`).join('')}</div></div>`;
   }
   if (P.rows.length) {
-    const rows = S.onlyReview ? P.rows.filter((r) => r.needs_review) : P.rows;
+    const tokens = fold(S.paperQ).split(/\s+/).filter(Boolean);
+    const rows = P.rows.filter((r) => (!S.onlyReview || r.needs_review) && tokens.every((t) => fold(r.student_no + ' ' + r.name).includes(t)));
     const s = P.summary;
     html += `<div class="card"><div class="row" style="margin-bottom:12px"><h2>Okunan kâğıtlar (${P.rows.length})</h2><div class="spacer"></div>
         ${s.needs_review ? `<button class="btn go" data-act="review-first">Kontrol bekleyen ${s.needs_review} kâğıdı incele</button>` : '<span class="tag ok">Kontrol bekleyen kâğıt yok</span>'}
+        <input type="search" id="paper-q" value="${esc(S.paperQ)}" placeholder="Öğrenci no ya da ad ara" style="width:230px">
         <label class="row small" style="gap:6px"><input type="checkbox" id="only-review" ${S.onlyReview ? 'checked' : ''}> Yalnızca kontrol bekleyenler</label>
         <button class="btn small danger" data-act="papers-clear" ${P.busy ? 'disabled' : ''}>Tümünü sil</button></div>
       <div class="scroll" style="max-height:560px"><table><thead><tr><th>Öğrenci no</th><th>Adı soyadı</th><th class="c">Doğru</th><th class="c">Yanlış</th><th class="c">Boş</th><th class="r">Puan</th><th>Durum</th></tr></thead><tbody>
       ${rows.map((r) => `<tr class="clickable" data-act="review" data-id="${r.id}" tabindex="0">
         <td class="num"><b>${esc(r.student_no || '—')}</b></td><td>${esc(r.name) || '<span class="muted">—</span>'}</td>
         <td class="c num">${r.dogru}</td><td class="c num">${r.yanlis}</td><td class="c num">${r.bos}</td><td class="r num"><b>${fmt(r.total)}</b></td>
-        <td>${r.needs_review ? `<span class="tag warn" title="${esc(r.flags.join('\n'))}">Kontrol edin: ${esc(r.flags[0])}${r.flags.length > 1 ? ` (+${r.flags.length - 1})` : ''}</span>` : (r.flags.length ? '<span class="tag ok">Kontrol edildi</span>' : '<span class="tag ok">Sorunsuz</span>')}</td></tr>`).join('') || '<tr><td colspan="7" class="muted">Kontrol bekleyen kâğıt yok.</td></tr>'}
+        <td>${r.needs_review ? `<span class="tag warn" title="${esc(r.flags.join('\n'))}">Kontrol edin: ${esc(r.flags[0])}${r.flags.length > 1 ? ` (+${r.flags.length - 1})` : ''}</span>` : (r.flags.length ? '<span class="tag ok">Kontrol edildi</span>' : '<span class="tag ok">Sorunsuz</span>')}</td></tr>`).join('') || '<tr><td colspan="7" class="muted">Bu ölçüte uyan kâğıt yok.</td></tr>'}
       </tbody></table></div><p class="muted small" style="margin-top:8px">Bir satıra tıklayınca taranan kâğıt açılır; işaretleri kâğıdın üzerinde görüp düzeltebilirsiniz.</p></div>`;
   } else if (!P.busy && !S.uploading && !P.files.length) {
     html += '<div class="notice info">Henüz kâğıt yüklenmedi.</div>';
@@ -382,7 +397,15 @@ function papersZoneHTML() {
 }
 
 async function loadPapers() { S.papers = await api('GET', eurl('/papers')); S.cur.n_papers = S.papers.rows.length; }
-function refreshPapersZone() { const z = $('#pz'); if (z) z.innerHTML = papersZoneHTML(); refreshSide(); }
+function refreshPapersZone() {
+  const z = $('#pz');
+  if (z) {
+    const typing = document.activeElement && document.activeElement.id === 'paper-q';
+    z.innerHTML = papersZoneHTML();
+    if (typing) { const q = $('#paper-q'); if (q) { q.focus(); q.setSelectionRange(q.value.length, q.value.length); } }
+  }
+  refreshSide();
+}
 function startPoll() {
   if (S.pollTimer) return;
   S.pollTimer = setInterval(async () => {
@@ -498,11 +521,11 @@ function stepReport() {
 
 // ---------------------------------------------------------------- çizim
 function render() {
-  $('#root').innerHTML = S.view === 'home' ? homeHTML() : shellHTML();
+  $('#root').innerHTML = S.view === 'home' ? homeHTML() : S.view === 'reports' ? reportsHTML() : shellHTML();
 }
 async function goHome() {
   await flushSave(); stopPoll();
-  S.cur = null; S.papers = null; S.exported = null; S.keyNotes = []; S.view = 'home';
+  S.cur = null; S.papers = null; S.exported = null; S.keyNotes = []; S.view = 'home'; S.paperQ = '';
   S.exams = (await api('GET', '/api/exams')).exams;
   render(); window.scrollTo(0, 0);
 }
@@ -518,6 +541,92 @@ async function goStep(n) {
   S.step = n;
   if (n >= 5) { try { await loadPapers(); if (S.papers.busy) startPoll(); } catch (e) { fail(e); } }
   render(); window.scrollTo(0, 0);
+}
+
+// ---------------------------------------------------------------- raporlar ve arama (bütün sınavlar)
+const REP_EMPTY = { q: '', bolum: '', program: '', ders: '', donem: '', tur: '', ogretim: '', d1: '', d2: '', pmin: '', pmax: '' };
+const REP_TABS = [['kayit', 'Kayıtlar'], ['ogrenci', 'Öğrenci bazında'], ['ders', 'Ders bazında'], ['bolum', 'Bölüm bazında'],
+  ['program', 'Program bazında'], ['sinav', 'Sınav bazında'], ['donem', 'Dönem bazında'], ['ogretim', 'Öğretim elemanı bazında']];
+const REP_GROUP_TITLE = { ders: 'Ders', bolum: 'Bölüm', program: 'Program', donem: 'Dönem', ogretim: 'Öğretim elemanı' };
+const REP_STATS = [['exams', 'Sınav', 'n'], ['students', 'Öğrenci', 'n'], ['papers', 'Kâğıt', 'n'], ['avg', 'Ortalama', 'n'], ['max', 'En yüksek', 'n'], ['min', 'En düşük', 'n']];
+function repCols(tab) {
+  if (tab === 'kayit') return [['student_no', 'Öğrenci no', 't'], ['name', 'Adı soyadı', 't'], ['ders', 'Ders', 't'], ['sinav', 'Sınav', 't'], ['tarih', 'Tarih', 'd'], ['program', 'Program', 't'], ['total', 'Puan', 'n'], ['pct', '100 üzerinden', 'n']];
+  if (tab === 'ogrenci') return [['label', 'Öğrenci no', 't'], ['name', 'Adı soyadı', 't'], ['exams', 'Sınav', 'n'], ['avg', 'Ortalama', 'n'], ['max', 'En yüksek', 'n'], ['min', 'En düşük', 'n']];
+  if (tab === 'sinav') return [['tarih', 'Tarih', 'd'], ['ders', 'Ders', 't'], ['sinav', 'Sınav', 't'], ['papers', 'Kâğıt', 'n'], ['avg', 'Ortalama', 'n'], ['max', 'En yüksek', 'n'], ['min', 'En düşük', 'n']];
+  return [['label', REP_GROUP_TITLE[tab], 't']].concat(REP_STATS);
+}
+function repRows() {
+  const D = S.rep.data, tab = S.rep.tab;
+  let rows = (tab === 'kayit' ? D.records : D.groups[tab]).slice();
+  const so = S.rep.sort;
+  if (so && so.tab === tab) {
+    const kind = (repCols(tab).find((c) => c[0] === so.key) || [])[2];
+    rows.sort((a, b) => {
+      const x = a[so.key], y = b[so.key];
+      let c;
+      if (kind === 'n') c = (x ?? -Infinity) - (y ?? -Infinity);
+      else c = fold(x).localeCompare(fold(y), 'tr', { numeric: true });
+      return so.dir * c;
+    });
+  }
+  return rows;
+}
+async function loadReports() { S.rep.data = await api('GET', '/api/reports?' + new URLSearchParams(S.rep.f).toString()); }
+function repBodyHTML() {
+  const D = S.rep.data;
+  if (!D) return '<div class="card muted">Yükleniyor…</div>';
+  const s = D.summary, tab = S.rep.tab, cols = repCols(tab), rows = repRows(), shown = rows.slice(0, 500);
+  const so = S.rep.sort && S.rep.sort.tab === tab ? S.rep.sort : null;
+  const cell = (r, [key, , kind]) => {
+    if (kind === 'n') return `<td class="r num">${key === 'exams' || key === 'students' || key === 'papers' ? (r[key] ?? '–') : fmt(r[key])}</td>`;
+    if (kind === 'd') return `<td class="num">${esc(r.tarih_label || '—')}</td>`;
+    return `<td>${esc(r[key]) || '<span class="muted">—</span>'}</td>`;
+  };
+  const attrs = (r) => tab === 'kayit' || tab === 'sinav' ? `data-act="rep-open-exam" data-id="${esc(tab === 'kayit' ? r.exam_id : r.key)}" title="Sınavı aç"` : `data-act="rep-drill" data-key="${esc(r.key)}" title="Bu satırın kayıtlarını göster"`;
+  const skipped = D.skipped.length ? `<div class="notice warn">Cevap anahtarı eksik olduğu için rapora girmeyen sınavlar: ${D.skipped.map((x) => `${esc(x.title)} (${x.papers} kâğıt)`).join(', ')}</div>` : '';
+  const x = S.rep.exported;
+  const done = x ? `<div class="notice ok"><b>Rapor hazır:</b> ${esc(x.name)}<br><span class="small">${esc(x.path)}</span>
+      <div class="row" style="margin-top:10px">${S.app.can_open ? `<button class="btn" data-act="rep-open" data-name="${esc(x.name)}">Excel dosyasını aç</button><button class="btn" data-act="rep-open">Raporlar klasörünü aç</button>` :
+    `<a class="btn" href="${withToken('/api/reports/download?name=' + encodeURIComponent(x.name))}">Excel dosyasını indir</a>`}</div></div>` : '';
+  return `${skipped}<div class="stats" style="margin-bottom:14px">
+      <div class="stat"><b>${s.papers}</b><span>kayıt (kâğıt)${s.all_papers !== s.papers ? `, toplam ${s.all_papers} içinden` : ''}</span></div>
+      <div class="stat"><b>${s.students}</b><span>öğrenci</span></div>
+      <div class="stat"><b>${s.exams}</b><span>sınav</span></div>
+      <div class="stat"><b>${fmt(s.avg)}</b><span>ortalama (100 üzerinden)</span></div></div>
+    ${done}
+    <div class="card"><div class="tabs wrap">${REP_TABS.map(([k, t]) => `<button class="${k === tab ? 'on' : ''}" data-act="rep-tab" data-tab="${k}">${t}${k === 'kayit' ? '' : ` (${D.groups[k].length})`}</button>`).join('')}</div>
+      <div class="scroll" style="max-height:none"><table><thead><tr>${cols.map(([key, title, kind]) => `<th class="${kind === 'n' ? 'r' : ''} sortable" data-act="rep-sort" data-key="${key}">${title}${so && so.key === key ? (so.dir > 0 ? ' ▲' : ' ▼') : ''}</th>`).join('')}</tr></thead>
+      <tbody>${shown.map((r) => `<tr class="clickable" ${attrs(r)} tabindex="0">${cols.map((c) => cell(r, c)).join('')}</tr>`).join('') || `<tr><td colspan="${cols.length}" class="muted">Bu ölçütlere uyan kayıt yok.</td></tr>`}</tbody></table></div>
+      <p class="muted small" style="margin-top:8px">${rows.length > shown.length || D.truncated ? `İlk ${shown.length} satır gösteriliyor; tamamı Excel raporunda yer alır. ` : ''}Puan ortalamaları, sınavlar arasında karşılaştırılabilsin diye 100 üzerinden hesaplanır. ${tab === 'kayit' || tab === 'sinav' ? 'Bir satıra tıklayınca o sınav açılır.' : 'Bir satıra tıklayınca o satırın kayıtları listelenir.'} Sütun başlığına tıklayarak sıralayabilirsiniz.</p></div>`;
+}
+function reportsHTML() {
+  const f = S.rep.f, O = S.rep.data ? S.rep.data.options : {};
+  const sel = (k, label) => `<label class="f"><span>${label}</span><select data-rf="${k}"><option value="">Hepsi</option>${(O[k] || []).map((v) => `<option ${v === f[k] ? 'selected' : ''}>${esc(v)}</option>`).join('')}</select></label>`;
+  return `<div class="home" style="max-width:1280px">
+    <div class="home-head"><div class="brand"><img src="/static/icon.svg" alt=""><div><h1>Raporlar ve arama</h1>
+      <div class="muted small">Bütün sınavlardaki değerlendirilmiş kâğıtlar üzerinde arama yapın; öğrenci, ders, bölüm, program, sınav, dönem ya da öğretim elemanı bazında özet alın.</div></div></div>
+      <div class="spacer"></div><button class="btn" data-act="home">Bütün sınavlar</button></div>
+    <div class="card"><div class="grid c4">
+      <div class="span2"><label class="f"><span>Arama</span><input type="search" data-rf="q" value="${esc(f.q)}" placeholder="Öğrenci no, ad soyad, ders, bölüm… (birden fazla kelime yazabilirsiniz)"></label></div>
+      ${sel('ders', 'Ders')}${sel('tur', 'Sınav türü')}
+      ${sel('bolum', 'Bölüm')}${sel('program', 'Program')}${sel('donem', 'Dönem')}${sel('ogretim', 'Öğretim elemanı')}
+      <label class="f"><span>Sınav tarihi, başlangıç</span><input type="date" data-rf="d1" value="${esc(f.d1)}"></label>
+      <label class="f"><span>Sınav tarihi, bitiş</span><input type="date" data-rf="d2" value="${esc(f.d2)}"></label>
+      <label class="f"><span>En düşük puan (100 üzerinden)</span><input type="number" min="0" max="100" step="any" data-rf="pmin" value="${esc(f.pmin)}"></label>
+      <label class="f"><span>En yüksek puan (100 üzerinden)</span><input type="number" min="0" max="100" step="any" data-rf="pmax" value="${esc(f.pmax)}"></label>
+    </div><div class="row" style="margin-top:14px"><button class="btn go" data-act="rep-export">Bu sonuçları Excel raporu olarak al</button>
+      <button class="btn" data-act="rep-clear">Ölçütleri temizle</button></div></div>
+    <div id="rep-body">${repBodyHTML()}</div></div>`;
+}
+async function openReports() {
+  await flushSave(); stopPoll();
+  S.cur = null; S.view = 'reports'; S.rep = { f: { ...REP_EMPTY }, data: null, tab: 'kayit', sort: null, exported: null, timer: null };
+  render(); window.scrollTo(0, 0);
+  await loadReports(); render();
+}
+async function refreshReports(full) {
+  try { await loadReports(); } catch (e) { return fail(e); }
+  if (full) render(); else { const b = $('#rep-body'); if (b) b.innerHTML = repBodyHTML(); }
 }
 
 // ---------------------------------------------------------------- dosyalar
@@ -582,6 +691,27 @@ const A = {
     await api('DELETE', `/api/exams/${el.dataset.id}`); await goHome();
   },
   home: () => goHome(),
+  reports: () => openReports(),
+  'rep-tab': (el) => { S.rep.tab = el.dataset.tab; $('#rep-body').innerHTML = repBodyHTML(); },
+  'rep-sort': (el) => {
+    const so = S.rep.sort, key = el.dataset.key;
+    S.rep.sort = { tab: S.rep.tab, key, dir: so && so.tab === S.rep.tab && so.key === key ? -so.dir : 1 };
+    $('#rep-body').innerHTML = repBodyHTML();
+  },
+  'rep-drill': (el) => {
+    const tab = S.rep.tab, key = el.dataset.key;
+    if (tab === 'ogrenci') S.rep.f.q = key; else S.rep.f[tab] = key;
+    S.rep.tab = 'kayit';
+    return refreshReports(true);
+  },
+  'rep-open-exam': (el) => openExam(el.dataset.id, 5),
+  'rep-clear': () => { S.rep.f = { ...REP_EMPTY }; S.rep.exported = null; return refreshReports(true); },
+  'rep-export': async () => {
+    S.rep.exported = await api('POST', '/api/reports/export', { filters: S.rep.f, open: true });
+    $('#rep-body').innerHTML = repBodyHTML();
+    toast(S.rep.exported.opened ? 'Rapor oluşturuldu ve açıldı.' : 'Rapor oluşturuldu.', 'ok');
+  },
+  'rep-open': (el) => api('POST', '/api/reports/open', el.dataset.name ? { name: el.dataset.name } : {}),
   step: (el) => goStep(Number(el.dataset.step)),
   'open-folder': () => api('POST', eurl('/open'), {}),
   'open-out': (el) => api('POST', eurl('/open'), { name: el.dataset.name }),
@@ -652,6 +782,7 @@ document.addEventListener('click', (ev) => {
 document.addEventListener('keydown', (ev) => {
   const tag = (ev.target.tagName || '').toLowerCase();
   if (ev.key === 'Enter' && ev.target.matches('.exam-item, tr.clickable')) { ev.target.click(); return; }
+  if (ev.key === 'Escape' && tag === 'input' && ev.target.type === 'search') return;
   if (ev.key === 'Enter' && tag === 'input' && ['rv-no', 'rv-name', 'qcount', 'iddig'].includes(ev.target.id)) { ev.target.blur(); return; }
   if (ev.key === 'Escape') { if ($('#modal').innerHTML) $('#modal').innerHTML = ''; else if (S.rv) closeReview(); return; }
   if (S.rv && !$('#modal').innerHTML && !['input', 'textarea', 'select'].includes(tag)) {
@@ -661,6 +792,13 @@ document.addEventListener('keydown', (ev) => {
 });
 document.addEventListener('input', (ev) => {
   const t = ev.target;
+  if (t.id === 'home-q') { S.homeQ = t.value; const l = $('#exam-list'); if (l) l.innerHTML = examListHTML(); return; }
+  if (t.id === 'paper-q') { S.paperQ = t.value; refreshPapersZone(); return; }
+  if (t.dataset.rf !== undefined && S.rep && t.tagName !== 'SELECT') {
+    S.rep.f[t.dataset.rf] = t.value;
+    clearTimeout(S.rep.timer); S.rep.timer = setTimeout(() => refreshReports(false), 300);
+    return;
+  }
   if (t.dataset.info !== undefined && t.tagName !== 'SELECT' && S.cur) {
     ex().info[t.dataset.info] = t.value; queueSave({ info: { [t.dataset.info]: t.value } });
   } else if (t.dataset.qpoints !== undefined && S.cur) {
@@ -675,6 +813,7 @@ document.addEventListener('input', (ev) => {
 document.addEventListener('change', (ev) => {
   const t = ev.target;
   if (t.dataset.file) { const files = Array.from(t.files); t.value = ''; handleFiles(t.dataset.file, files); return; }
+  if (t.dataset.rf !== undefined && S.rep && t.tagName === 'SELECT') { S.rep.f[t.dataset.rf] = t.value; refreshReports(false); return; }
   if (!S.cur) return;
   if (t.dataset.info !== undefined && t.tagName === 'SELECT') { ex().info[t.dataset.info] = t.value; queueSave({ info: { [t.dataset.info]: t.value } }, 50); return; }
   if (t.id === 'qcount') return void setQuestionCount(t.value);

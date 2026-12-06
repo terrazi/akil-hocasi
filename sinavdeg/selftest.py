@@ -95,6 +95,13 @@ def _check() -> list[str]:
                 n += 1
             assert n == 5
             log.append("Excel raporu tamam")
+
+            rep = _call(base, app.token, "GET", "/api/reports?q=tst101")
+            assert rep["summary"]["papers"] == 5 and len(rep["groups"]["ogrenci"]) == 5, rep["summary"]
+            rx = _call(base, app.token, "POST", "/api/reports/export", {"filters": {}, "open": False})
+            names = openpyxl.load_workbook(rx["path"]).sheetnames
+            assert "Öğrenci Bazında" in names and "Bölüm Bazında" in names and "Ders Bazında" in names, names
+            log.append("raporlar ve arama tamam")
         finally:
             srv.shutdown()
             srv.server_close()

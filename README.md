@@ -16,7 +16,8 @@ görüntüleme motorunu kullanır. İnternete bağlanmaz, hiçbir veriyi dışar
 
 ## Kullanım
 
-1. **Sınav bilgileri** – ders kodu, ders adı, sınav türü, tarih, saat, öğretim elemanı vb.
+1. **Sınav bilgileri** – üniversite / okul, bölüm, program, ders kodu, ders adı, sınav türü, tarih, saat,
+   süre, derslik, akademik yıl, dönem, öğretim elemanının unvanı ve adı.
 2. **Sorular ve formlar** – soru sayısını (+ / −), şık sayısını, soru türlerini ve puanları belirleyin.
    Öğrenci cevap formunu ve cevap anahtarı şablonunu PDF olarak açıp yazdırın.
 3. **Cevap anahtarı** – doldurduğunuz şablonun taramasını (PDF) ya da fotoğrafını yükleyin. Okunan
@@ -28,6 +29,11 @@ görüntüleme motorunu kullanır. İnternete bağlanmaz, hiçbir veriyi dışar
    uyarısıyla gelir; kâğıdın görüntüsü üzerinde tıklayarak düzeltirsiniz.
 6. **Excel raporu** – `Sonuçlar` sayfasında her öğrenci için bir satır: Öğrenci No, Adı Soyadı,
    1. Soru … N. Soru puanları, Toplam Puan. Ayrıca `Cevaplar`, `Soru Analizi` ve `Özet` sayfaları.
+
+**Raporlar ve arama** (ana sayfadan): bütün sınavlardaki kâğıtlar üzerinde öğrenci no, ad, ders, bölüm vb.
+ile arama; ders, bölüm, program, dönem, sınav türü, öğretim elemanı, tarih ve puan aralığına göre süzme;
+öğrenci, ders, bölüm, program, sınav, dönem ve öğretim elemanı bazında özetler. Ekrandaki sonuç tek tuşla
+Excel raporu olarak alınır.
 
 Sınavlar `Belgeler\Sınav Değerlendirme` klasöründe saklanır.
 

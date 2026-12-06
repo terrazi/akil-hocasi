@@ -18,7 +18,7 @@ from urllib.parse import parse_qs, unquote, urlparse
 import cv2
 
 from . import APP_NAME, __version__
-from . import excel, formpdf, grading as G, layout as L, model as M, omr, paths, pdfio, roster
+from . import excel, formpdf, grading as G, layout as L, model as M, omr, paths, pdfio, reports, roster
 from .store import Conflict, NotFound, Reader, Store, read_key_file, safe_name
 
 MAX_BODY = 400 * 1024 * 1024
@@ -82,6 +82,10 @@ class App:
         r("POST", r"/api/exams/(?P<eid>[^/]+)/export", self.export)
         r("GET", r"/api/exams/(?P<eid>[^/]+)/download", self.download)
         r("POST", r"/api/exams/(?P<eid>[^/]+)/open", self.open_item)
+        r("GET", r"/api/reports", self.reports_get)
+        r("POST", r"/api/reports/export", self.reports_export)
+        r("GET", r"/api/reports/download", self.reports_download)
+        r("POST", r"/api/reports/open", self.reports_open)
 
     def route(self, method: str, pattern: str, fn) -> None:
         self.routes.append((method, re.compile("^" + pattern + "$"), fn))
@@ -99,7 +103,7 @@ class App:
     def app_info(self, rq):
         return {"name": APP_NAME, "version": __version__, "data_root": self.store.root,
                 "can_open": os.name == "nt" and not os.environ.get("SINAVDEG_NO_OPEN"),
-                "sinav_turleri": M.SINAV_TURLERI, "info_fields": M.INFO_FIELDS,
+                "sinav_turleri": M.SINAV_TURLERI, "unvanlar": M.UNVANLAR, "info_fields": M.INFO_FIELDS,
                 "max_id_digits": L.MAX_ID_DIGITS}
 
     # ------------------------------------------------------------ sınavlar
@@ -112,7 +116,7 @@ class App:
         recent = self.store.list_exams()
         if recent:  # birim, program, öğretim elemanı gibi değişmeyen bilgileri son sınavdan al
             last = self.store.load(recent[0]["id"])["info"]
-            for k in ("birim", "program", "ogretim_elemani", "akademik_yil", "donem"):
+            for k in ("birim", "bolum", "program", "unvan", "ogretim_elemani", "akademik_yil", "donem"):
                 if not str(info.get(k) or "").strip() and last.get(k):
                     info[k] = last[k]
         eid, _ = self.store.create_exam(info=info,
@@ -362,6 +366,41 @@ class App:
     def open_item(self, rq, eid):
         body = rq.json() if rq.length() else {}
         target = self.store.out_path(eid, body["name"]) if body.get("name") else self.store.sub(eid, "cikti")
+        if not os.path.exists(target):
+            raise NotFound("Dosya bulunamadı.")
+        return {"opened": open_path(target), "path": target}
+
+
+    # ------------------------------------------------------------ raporlar ve arama (bütün sınavlar)
+    _REPORT_KEYS = ("q", "bolum", "program", "ders", "donem", "tur", "ogretim", "d1", "d2", "pmin", "pmax")
+
+    def reports_get(self, rq):
+        return reports.build(self.store, {k: rq.q(k) for k in self._REPORT_KEYS})
+
+    def reports_export(self, rq):
+        body = rq.json() if rq.length() else {}
+        name = f"Sınav raporu {_dt.datetime.now().strftime('%Y-%m-%d %H.%M.%S')}.xlsx"
+        path = os.path.join(reports.report_dir(self.store), name)
+        summary = reports.export(self.store, body.get("filters") or {}, path)
+        if not summary["papers"]:
+            os.remove(path)
+            raise HttpError(400, "Bu ölçütlere uyan kayıt yok; rapor üretilmedi.")
+        return {"name": name, "path": path, "summary": summary,
+                "opened": open_path(path) if body.get("open", True) else False}
+
+    def reports_download(self, rq):
+        name = safe_name(rq.q("name", ""))
+        path = os.path.join(reports.report_dir(self.store), name)
+        if not os.path.isfile(path):
+            raise NotFound("Dosya bulunamadı.")
+        with open(path, "rb") as f:
+            return Raw(f.read(), "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet", name)
+
+    def reports_open(self, rq):
+        body = rq.json() if rq.length() else {}
+        target = reports.report_dir(self.store)
+        if body.get("name"):
+            target = os.path.join(target, safe_name(body["name"]))
         if not os.path.exists(target):
             raise NotFound("Dosya bulunamadı.")
         return {"opened": open_path(target), "path": target}

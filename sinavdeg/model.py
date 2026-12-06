@@ -8,8 +8,9 @@ import uuid
 from . import layout as L
 
 INFO_FIELDS = [
-    ("birim", "Üniversite / Birim"),
-    ("program", "Bölüm / Program"),
+    ("birim", "Üniversite / Okul"),
+    ("bolum", "Bölüm"),
+    ("program", "Program"),
     ("ders_kodu", "Ders Kodu"),
     ("ders_adi", "Ders Adı"),
     ("sinav_turu", "Sınav Türü"),
@@ -19,10 +20,12 @@ INFO_FIELDS = [
     ("sure", "Süre (dk)"),
     ("akademik_yil", "Akademik Yıl"),
     ("donem", "Dönem"),
+    ("unvan", "Unvan"),
     ("ogretim_elemani", "Öğretim Elemanı"),
     ("derslik", "Derslik"),
     ("aciklama", "Açıklama"),
 ]
+UNVANLAR = ["Öğr. Gör.", "Öğr. Gör. Dr.", "Dr. Öğr. Üyesi", "Doç. Dr.", "Prof. Dr.", "Arş. Gör.", "Arş. Gör. Dr."]
 SINAV_TURLERI = ["Ara Sınav", "Final", "Bütünleme", "Mazeret Sınavı", "Kısa Sınav", "Tek Ders Sınavı", "Diğer"]
 
 KEY_CANCEL = "*"   # iptal edilen soru: herkes tam puan alır
@@ -169,12 +172,34 @@ def sinav_label(exam: dict) -> str:
     return tur or ad
 
 
+def instructor_label(exam: dict) -> str:
+    """Unvan ve ad soyad birlikte: 'Öğr. Gör. Ad Soyad'."""
+    info = exam["info"]
+    unvan = (info.get("unvan") or "").strip()
+    ad = (info.get("ogretim_elemani") or "").strip()
+    if unvan and ad.lower().startswith(unvan.lower()):
+        return ad                                  # unvan ad alanına da yazılmışsa yineleme
+    return " ".join(p for p in (unvan, ad) if p)
+
+
 def date_time_label(exam: dict) -> str:
     info = exam["info"]
     return " ".join(p for p in (format_date(info.get("tarih", "")), info.get("saat", "").strip()) if p)
 
 
 _TR_MAP = str.maketrans("çğıöşüÇĞİÖŞÜ", "cgiosuCGIOSU")
+_FOLD = str.maketrans("çğıöşüâîû", "cgiosuaiu")
+
+
+def fold(text) -> str:
+    """Aramada büyük/küçük harf ve Türkçe karakter farkını yok sayar: 'ŞAHİN' → 'sahin'."""
+    s = str(text or "").replace("İ", "i").replace("I", "ı").lower()
+    return s.translate(_FOLD)
+
+
+def unit_label(exam: dict) -> str:
+    info = exam["info"]
+    return " – ".join(v for v in ((info.get(k) or "").strip() for k in ("birim", "bolum", "program")) if v)
 
 
 def slugify(text: str, maxlen: int = 48) -> str:

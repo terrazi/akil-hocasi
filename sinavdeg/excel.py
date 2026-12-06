@@ -36,7 +36,7 @@ def export_results(exam: dict, rows: list[dict], path: str, include_absent: bool
         absent = [r for r in exam.get("roster", []) if M.normalize_no(r.get("no")) not in have]
 
     wb = xlsxwriter.Workbook(path)
-    wb.set_properties({"title": M.exam_title(exam), "author": info.get("ogretim_elemani", ""),
+    wb.set_properties({"title": M.exam_title(exam), "author": M.instructor_label(exam),
                        "comments": f"{APP_NAME} {__version__} ile üretildi"})
     base = {"font_name": FONT, "font_size": 10, "valign": "vcenter"}
     f = lambda **kw: wb.add_format({**base, **kw})   # noqa: E731
@@ -69,7 +69,7 @@ def export_results(exam: dict, rows: list[dict], path: str, include_absent: bool
     c_total = c_q0 + n_q
     c_note = c_total + 1
     ders = " – ".join(v for v in (info.get("ders_kodu", "").strip(), info.get("ders_adi", "").strip()) if v)
-    unit = " – ".join(v for v in (info.get("birim", "").strip(), info.get("program", "").strip()) if v)
+    unit = M.unit_label(exam)
     donem = " ".join(v for v in (info.get("akademik_yil", "").strip(), info.get("donem", "").strip()) if v)
     ws.write(0, 0, "SINAV DEĞERLENDİRME SONUÇLARI", f_title)
     ws.write(1, 0, f"Ders: {ders or '—'}", f_info)
@@ -77,7 +77,7 @@ def export_results(exam: dict, rows: list[dict], path: str, include_absent: bool
     if info.get("derslik", "").strip():
         line3.append(f"Derslik: {info['derslik'].strip()}")
     ws.write(2, 0, "     ".join(line3), f_info)
-    line4 = [f"Öğretim Elemanı: {info.get('ogretim_elemani', '').strip() or '—'}"]
+    line4 = [f"Öğretim Elemanı: {M.instructor_label(exam) or '—'}"]
     if donem:
         line4.append(f"Dönem: {donem}")
     if unit:
