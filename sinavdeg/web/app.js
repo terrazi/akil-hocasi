@@ -1,0 +1,712 @@
+'use strict';
+/* Sınav Değerlendirme — arayüz */
+
+const TOKEN = new URLSearchParams(location.search).get('t') || '';
+const $ = (sel, el = document) => el.querySelector(sel);
+const $$ = (sel, el = document) => Array.from(el.querySelectorAll(sel));
+const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const fmt = (n) => (n === null || n === undefined || Number.isNaN(n)) ? '–' : Number(n).toLocaleString('tr-TR', { maximumFractionDigits: 2 });
+const KEY_CANCEL = '*';
+
+const S = {
+  app: null, view: 'home', exams: [], cur: null, step: 1, papers: null, pv: 'student',
+  rv: null, onlyReview: false, pending: null, saveTimer: null, pollTimer: null,
+  exported: null, keyNotes: [], includeAbsent: true, uploading: '',
+};
+
+// ---------------------------------------------------------------- sunucu
+async function api(method, path, body) {
+  const opt = { method, headers: { 'X-SD-Token': TOKEN } };
+  if (body instanceof Blob) opt.body = body;
+  else if (body !== undefined) { opt.body = JSON.stringify(body); opt.headers['Content-Type'] = 'application/json'; }
+  let r;
+  try { r = await fetch(path, opt); } catch (e) { throw new Error('Programla bağlantı kurulamadı. Programı kapatıp yeniden açın.'); }
+  const data = await r.json().catch(() => ({}));
+  if (!r.ok) throw new Error(data.error || `Beklenmeyen hata (${r.status})`);
+  return data;
+}
+const ex = () => S.cur.exam;
+const eurl = (p) => `/api/exams/${S.cur.id}${p}`;
+const withToken = (u) => u + (u.includes('?') ? '&' : '?') + 't=' + encodeURIComponent(TOKEN);
+
+function toast(msg, kind = '') {
+  const el = document.createElement('div');
+  el.className = 'toast ' + kind;
+  el.textContent = msg;
+  $('#toasts').appendChild(el);
+  setTimeout(() => el.remove(), kind === 'bad' ? 9000 : 4500);
+}
+const fail = (e) => toast(e.message || String(e), 'bad');
+
+function confirmBox(title, text, okLabel = 'Evet', danger = false) {
+  return new Promise((resolve) => {
+    $('#modal').innerHTML = `<div class="dialog" role="dialog" aria-modal="true">
+      <h2>${esc(title)}</h2><p>${esc(text)}</p>
+      <div class="row end"><button class="btn" data-x="no">Vazgeç</button>
+      <button class="btn ${danger ? 'danger' : 'primary'}" data-x="yes">${esc(okLabel)}</button></div></div>`;
+    const done = (v) => { $('#modal').innerHTML = ''; resolve(v); };
+    $('#modal [data-x=yes]').onclick = () => done(true);
+    $('#modal [data-x=no]').onclick = () => done(false);
+    $('#modal [data-x=yes]').focus();
+  });
+}
+
+// ---------------------------------------------------------------- kaydetme
+function setSaved(text) { const el = $('#saved'); if (el) el.textContent = text; }
+
+function applyPayload(payload) {
+  S.cur = payload;
+  if (S.pending) {
+    if (S.pending.info) Object.assign(S.cur.exam.info, S.pending.info);
+    if (S.pending.questions) S.cur.exam.questions = S.pending.questions;
+    if (S.pending.key) S.cur.exam.key = S.pending.key;
+  }
+}
+
+function queueSave(patch, delay = 600) {
+  S.pending = S.pending || {};
+  if (patch.info) S.pending.info = Object.assign(S.pending.info || {}, patch.info);
+  if (patch.questions) S.pending.questions = patch.questions;
+  if (patch.key) S.pending.key = patch.key;
+  setSaved('Kaydediliyor…');
+  clearTimeout(S.saveTimer);
+  S.saveTimer = setTimeout(flushSave, delay);
+}
+
+async function flushSave() {
+  clearTimeout(S.saveTimer);
+  if (!S.pending || !S.cur) return;
+  const patch = S.pending;
+  S.pending = null;
+  try {
+    applyPayload(await api('PUT', eurl(''), patch));
+    setSaved('Kaydedildi');
+    refreshSide();
+  } catch (e) { setSaved('Kaydedilemedi'); fail(e); }
+}
+
+async function saveNow(patch) {
+  await flushSave();
+  setSaved('Kaydediliyor…');
+  try { applyPayload(await api('PUT', eurl(''), patch)); setSaved('Kaydedildi'); }
+  catch (e) { setSaved('Kaydedilemedi'); fail(e); applyPayload(await api('GET', eurl(''))); }
+  render();
+}
+
+// ---------------------------------------------------------------- ana sayfa
+function homeHTML() {
+  const list = S.exams.map((e) => `
+    <div class="exam-item" data-act="open-exam" data-id="${esc(e.id)}" tabindex="0">
+      <div><h3>${esc(e.title)}</h3>
+        <div class="muted small">${[e.tarih, `${e.n_questions} soru`, `${e.n_papers} kâğıt okundu`].filter(Boolean).map(esc).join(' &nbsp;|&nbsp; ')}</div></div>
+      <div class="row">
+        <button class="btn small" data-act="copy-exam" data-id="${esc(e.id)}" title="Aynı tanımla, kâğıtsız yeni bir sınav açar">Kopyasını aç</button>
+        <button class="btn small danger" data-act="delete-exam" data-id="${esc(e.id)}" data-title="${esc(e.title)}">Sil</button>
+      </div>
+    </div>`).join('');
+  const empty = `<div class="empty">
+      <div class="bubs"><span class="bub static">A</span><span class="bub static on">B</span><span class="bub static">C</span><span class="bub static">D</span><span class="bub static">E</span></div>
+      <h2>Henüz sınav yok</h2>
+      <p class="muted" style="margin:8px auto 18px;max-width:56ch">Bir sınav tanımlayın; program o sınava özel cevap formunu ve cevap anahtarı şablonunu üretir, taranan kâğıtları okuyup Excel raporunu hazırlar.</p>
+      <button class="btn primary" data-act="new-exam">İlk sınavı tanımla</button></div>`;
+  return `<div class="home">
+    <div class="home-head">
+      <div class="brand"><img src="/static/icon.svg" alt=""><div><h1>Sınav Değerlendirme</h1>
+        <div class="muted small">Sürüm ${esc(S.app.version)} &nbsp;|&nbsp; Sınavlar şu klasörde saklanır: ${esc(S.app.data_root)}</div></div></div>
+      <div class="spacer"></div>
+      ${S.exams.length ? '<button class="btn primary" data-act="new-exam">Yeni sınav</button>' : ''}
+    </div>
+    ${S.exams.length ? `<div class="exam-list">${list}</div>` : empty}
+  </div>`;
+}
+
+function newExamDialog() {
+  const today = new Date(Date.now() - new Date().getTimezoneOffset() * 60000).toISOString().slice(0, 10);
+  $('#modal').innerHTML = `<div class="dialog" role="dialog" aria-modal="true">
+    <h2>Yeni sınav</h2>
+    <div class="grid c2">
+      <label class="f"><span>Ders kodu</span><input type="text" id="n-kod" placeholder="BNK101"></label>
+      <label class="f"><span>Ders adı</span><input type="text" id="n-ad" placeholder="Bankacılığa Giriş"></label>
+      <label class="f"><span>Sınav türü</span><select id="n-tur">${S.app.sinav_turleri.map((t) => `<option>${esc(t)}</option>`).join('')}</select></label>
+      <div class="grid c2" style="gap:10px"><label class="f"><span>Tarih</span><input type="date" id="n-tarih" value="${today}"></label>
+        <label class="f"><span>Saat</span><input type="time" id="n-saat"></label></div>
+      <label class="f"><span>Soru sayısı</span><input type="number" id="n-soru" min="1" max="150" value="20"></label>
+      <label class="f"><span>Şık sayısı</span><select id="n-sik"><option value="5">5 (A–E)</option><option value="4">4 (A–D)</option><option value="3">3 (A–C)</option><option value="2">2 (A–B)</option></select></label>
+    </div>
+    <p class="muted small" style="margin-top:12px">Soru sayısını, puanları ve doğru–yanlış sorularını bir sonraki adımda değiştirebilirsiniz.</p>
+    <div class="row end"><button class="btn" data-act="close-modal">Vazgeç</button><button class="btn primary" data-act="create-exam">Sınavı oluştur</button></div>
+  </div>`;
+  $('#n-kod').focus();
+}
+
+// ---------------------------------------------------------------- kabuk
+const STEPS = [
+  [1, 'Sınav bilgileri'], [2, 'Sorular ve formlar'], [3, 'Cevap anahtarı'],
+  [4, 'Sınıf listesi'], [5, 'Kâğıtlar'], [6, 'Excel raporu'],
+];
+
+function stepState(n) {
+  const e = ex(), c = S.cur;
+  const total = fmt(c.total_points);
+  switch (n) {
+    case 1: return [Boolean(e.info.ders_kodu || e.info.ders_adi), [e.info.ders_kodu, c.exam.info.tarih ? dateTR(e.info.tarih) : ''].filter(Boolean).join(', ') || 'Ders, tarih, saat'];
+    case 2: return [true, `${e.questions.length} soru, ${total} puan`];
+    case 3: { const m = e.key.filter((k) => !k).length; return [m === 0, m === 0 ? 'Tamam' : `${m} soru işaretlenmedi`]; }
+    case 4: return [e.roster.length > 0, e.roster.length ? `${e.roster.length} öğrenci` : 'İsteğe bağlı'];
+    case 5: return [c.n_papers > 0, c.n_papers ? `${c.n_papers} kâğıt okundu` : 'Henüz kâğıt yok'];
+    default: return [Boolean(S.exported), S.exported ? 'Oluşturuldu' : ''];
+  }
+}
+const dateTR = (v) => { const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(v || ''); return m ? `${m[3]}.${m[2]}.${m[1]}` : (v || ''); };
+
+function sideHTML() {
+  return `<div class="brand"><img src="/static/icon.svg" alt=""><span>Sınav Değerlendirme</span></div>
+    <ol class="steps">${STEPS.map(([n, t]) => { const [done, sub] = stepState(n); return `
+      <li><button class="step ${S.step === n ? 'active' : ''}" data-act="step" data-step="${n}">
+        <span class="bub static ${done ? 'on' : ''}">${n}</span>
+        <span><span class="t">${t}</span><br><span class="s">${esc(sub)}</span></span></button></li>`; }).join('')}</ol>
+    <div class="foot">
+      <button class="btn" data-act="home">Bütün sınavlar</button>
+      ${S.app.can_open ? '<button class="btn" data-act="open-folder">Sınav klasörünü aç</button>' : ''}
+    </div>`;
+}
+function refreshSide() { const el = $('#side'); if (el && S.cur) el.innerHTML = sideHTML(); const t = $('#title'); if (t && S.cur) t.textContent = S.cur.title; }
+
+function shellHTML() {
+  const e = ex();
+  const sub = [e.info.sinav_turu, dateTR(e.info.tarih), e.info.saat].filter(Boolean).join(' &nbsp;|&nbsp; ');
+  const body = [null, stepInfo, stepQuestions, stepKey, stepRoster, stepPapers, stepReport][S.step]();
+  return `<div class="shell"><nav class="side" id="side">${sideHTML()}</nav>
+    <main class="main"><div class="topbar"><div><h1 id="title">${esc(S.cur.title)}</h1><div class="sub">${sub}</div></div>
+      <div class="spacer"></div><div class="saved" id="saved"></div></div>${body}</main></div>`;
+}
+
+function navFoot() {
+  const prev = S.step > 1 ? `<button class="btn" data-act="step" data-step="${S.step - 1}">Geri</button>` : '';
+  const next = S.step < 6 ? `<button class="btn primary" data-act="step" data-step="${S.step + 1}">Devam: ${STEPS[S.step][1]}</button>` : '';
+  return `<div class="nav-foot">${prev}${next}</div>`;
+}
+
+// ---------------------------------------------------------------- 1: bilgiler
+function stepInfo() {
+  const i = ex().info;
+  const inp = (k, label, type = 'text', extra = '') => `<label class="f"><span>${label}</span><input type="${type}" data-info="${k}" value="${esc(i[k])}" ${extra}></label>`;
+  return `<div class="card"><h2>Sınav bilgileri</h2>
+    <p class="lead">Bu bilgiler cevap formunun ve cevap anahtarının başlığına, ayrıca Excel raporuna yazılır. Boş bıraktığınız alanlar formda boş çıkar.</p>
+    <div class="grid c4">
+      <div class="span2">${inp('birim', 'Üniversite / birim', 'text', 'placeholder="Tokat Gaziosmanpaşa Üniversitesi …"')}</div>
+      <div class="span2">${inp('program', 'Bölüm / program', 'text', 'placeholder="Bankacılık ve Sigortacılık"')}</div>
+      ${inp('ders_kodu', 'Ders kodu')}
+      <div class="span2">${inp('ders_adi', 'Ders adı')}</div>
+      <label class="f"><span>Sınav türü</span><select data-info="sinav_turu">${S.app.sinav_turleri.map((t) => `<option ${t === i.sinav_turu ? 'selected' : ''}>${esc(t)}</option>`).join('')}</select></label>
+      <div class="span2">${inp('sinav_adi', 'Sınav tanımı', 'text', 'placeholder="İsteğe bağlı açıklama, ör. 1. Ara Sınav (A grubu)"')}</div>
+      ${inp('tarih', 'Sınav tarihi', 'date')}
+      ${inp('saat', 'Sınav saati', 'time')}
+      ${inp('sure', 'Süre (dakika)', 'text', 'inputmode="numeric"')}
+      ${inp('derslik', 'Derslik')}
+      ${inp('akademik_yil', 'Akademik yıl', 'text', 'placeholder="2026-2027"')}
+      <label class="f"><span>Dönem</span><select data-info="donem">${['', 'Güz', 'Bahar', 'Yaz'].map((t) => `<option ${t === i.donem ? 'selected' : ''}>${t}</option>`).join('')}</select></label>
+      <div class="span2">${inp('ogretim_elemani', 'Öğretim elemanı', 'text', 'placeholder="Öğr. Gör. …"')}</div>
+      <div class="span2">${inp('aciklama', 'Açıklama (yalnızca raporda görünür)')}</div>
+    </div></div>${navFoot()}`;
+}
+
+// ---------------------------------------------------------------- 2: sorular
+function stepQuestions() {
+  const e = ex(), n = e.questions.length, locked = S.cur.n_papers > 0;
+  const rows = e.questions.map((q, i) => `<tr>
+      <td class="num"><b>${i + 1}</b></td>
+      <td><span class="seg"><button class="${q.type !== 'T' ? 'on' : ''}" data-act="qtype" data-i="${i}" data-type="M" ${locked ? 'disabled' : ''}>Çoktan seçmeli</button><button class="${q.type === 'T' ? 'on' : ''}" data-act="qtype" data-i="${i}" data-type="T" ${locked ? 'disabled' : ''}>Doğru–Yanlış</button></span></td>
+      <td><input type="number" step="any" min="0" data-qpoints="${i}" value="${Number(Number(q.points).toFixed(4))}"></td></tr>`).join('');
+  const dis = locked ? 'disabled' : '';
+  return `<div class="cols wide-left"><div>
+    <div class="card"><h2>Soru yapısı</h2>
+      <p class="lead">Soru sayısını değiştirdiğinizde öğrenci formu da cevap anahtarı şablonu da kendiliğinden yeniden düzenlenir.</p>
+      ${locked ? '<div class="notice warn">Bu sınav için kâğıt okundu. Soru sayısı, şık sayısı, soru türü ve numara hanesi artık değiştirilemez; puanları değiştirebilirsiniz. Yapıyı değiştirmek için “Kâğıtlar” adımında okunan kâğıtları silin.</div>' : ''}
+      <div class="grid c3">
+        <label class="f"><span>Soru sayısı (en fazla ${S.cur.capacity})</span>
+          <span class="stepper"><button data-act="qcount" data-d="-1" ${dis} aria-label="Bir azalt">−</button><input type="number" id="qcount" min="1" max="${S.cur.capacity}" value="${n}" ${dis}><button data-act="qcount" data-d="1" ${dis} aria-label="Bir artır">+</button></span></label>
+        <label class="f"><span>Çoktan seçmeli sorularda şık sayısı</span><select id="nopt" ${dis}>${[5, 4, 3, 2].map((k) => `<option value="${k}" ${k === e.n_options ? 'selected' : ''}>${k} (A–${'ABCDE'[k - 1]})</option>`).join('')}</select></label>
+        <label class="f"><span>Öğrenci numarası kaç haneli?</span><input type="number" id="iddig" min="1" max="${S.app.max_id_digits}" value="${e.id_digits}" ${dis}></label>
+      </div></div>
+    <div class="card"><h2>Sorular ve puanlar</h2>
+      <p class="lead">Toplam <b id="ptotal">${fmt(S.cur.total_points)}</b> puan. Her sorunun türünü ve puanını ayrı ayrı belirleyebilirsiniz.</p>
+      <div class="row" style="margin-bottom:10px">
+        <span>Puanları eşit dağıt, toplam</span><input type="number" id="eqtotal" value="100" style="width:90px"><button class="btn small" data-act="equalize">Dağıt</button>
+      </div>
+      <div class="row" style="margin-bottom:12px">
+        <span>Soru</span><input type="number" id="bfrom" min="1" max="${n}" value="1" style="width:74px"><span>ile</span>
+        <input type="number" id="bto" min="1" max="${n}" value="${n}" style="width:74px"><span>arası:</span>
+        <select id="btype" style="width:auto" ${dis}><option value="">türü değiştirme</option><option value="M">çoktan seçmeli yap</option><option value="T">doğru–yanlış yap</option></select>
+        <input type="number" id="bpoints" step="any" min="0" placeholder="puan" style="width:90px">
+        <button class="btn small" data-act="bulk">Uygula</button>
+      </div>
+      <div class="scroll"><table class="qtable"><thead><tr><th style="width:70px">Soru</th><th>Tür</th><th style="width:130px">Puan</th></tr></thead><tbody>${rows}</tbody></table></div>
+    </div>${navFoot()}</div>
+    <div class="card"><h2>Formlar</h2>
+      <p class="lead">Öğrenci formunu çoğaltıp sınavda dağıtın. Cevap anahtarı şablonunu doldurup taratın ya da fotoğrafını çekin.</p>
+      <div class="row" style="margin-bottom:14px">
+        <button class="btn primary" data-act="form" data-kind="student">Öğrenci formunu aç (PDF)</button>
+        <button class="btn" data-act="form" data-kind="key">Cevap anahtarı şablonunu aç (PDF)</button>
+      </div>
+      <div class="row" style="margin-bottom:14px"><button class="btn small" data-act="form" data-kind="personal" ${e.roster.length ? '' : 'disabled'} title="Her öğrenci için adı basılı, numarası kodlanmış ayrı bir sayfa üretir">Kişiye özel formlar (sınıf listesinden)</button>
+        ${e.roster.length ? '' : '<span class="muted small">Önce sınıf listesini yükleyin.</span>'}</div>
+      <div class="tabs"><button class="${S.pv === 'student' ? 'on' : ''}" data-act="pv" data-kind="student">Öğrenci formu</button><button class="${S.pv === 'key' ? 'on' : ''}" data-act="pv" data-kind="key">Cevap anahtarı şablonu</button></div>
+      <div class="preview"><img alt="Form önizlemesi" src="${withToken(eurl('/form.png?kind=' + S.pv + '&v=' + encodeURIComponent(e.updated)))}"></div>
+      <p class="muted small" style="margin-top:10px">Yazdırırken ölçeği “Gerçek boyut” ya da “Sayfaya sığdır” bırakabilirsiniz; köşelerdeki dört karenin çıktıda tam görünmesi yeterlidir.</p>
+    </div></div>`;
+}
+
+function setQuestionCount(n) {
+  const e = ex();
+  n = Math.max(1, Math.min(S.cur.capacity, Math.round(Number(n) || 1)));
+  const qs = e.questions.slice(0, n).map((q) => ({ ...q }));
+  const last = qs.length ? qs[qs.length - 1].points : 0;
+  while (qs.length < n) qs.push({ type: 'M', points: last });
+  return saveNow({ questions: qs });
+}
+
+// ---------------------------------------------------------------- 3: cevap anahtarı
+function keyRowHTML(q) {
+  const e = ex(), k = e.key[q] || '', opts = S.cur.layout.options[q];
+  const cancelled = k === KEY_CANCEL;
+  return `<div class="krow ${k ? '' : 'missing'}" data-krow="${q}"><span class="n">${q + 1}</span>
+    ${Array.from(opts).map((ch) => `<button class="bub ${k === ch ? 'on' : ''}" data-act="key" data-q="${q}" data-ch="${ch}" aria-pressed="${k === ch}" aria-label="${q + 1}. soru ${ch}">${ch}</button>`).join('')}
+    <button class="cancel ${cancelled ? 'on' : ''}" data-act="key" data-q="${q}" data-ch="${KEY_CANCEL}" title="İptal edilen soruda herkes tam puan alır">İptal</button></div>`;
+}
+function keyStatusHTML() {
+  const e = ex(), missing = [];
+  e.key.forEach((k, q) => { if (!k) missing.push(q + 1); });
+  const cancelled = e.key.filter((k) => k === KEY_CANCEL).length;
+  if (!missing.length) return `<div class="notice ok">Cevap anahtarı tamam: ${e.key.length} sorunun hepsi belirlendi${cancelled ? ` (${cancelled} soru iptal)` : ''}.</div>`;
+  return `<div class="notice warn">${missing.length} sorunun doğru cevabı belirlenmedi: ${missing.slice(0, 30).join(', ')}${missing.length > 30 ? ' …' : ''}</div>`;
+}
+function stepKey() {
+  const e = ex(), n = e.key.length, rows = S.cur.layout.rows;
+  const notes = S.keyNotes.length ? `<div class="notice warn">Okuma sırasında dikkat edilmesi gerekenler:<ul>${S.keyNotes.map((t) => `<li>${esc(t)}</li>`).join('')}</ul></div>` : '';
+  const img = S.cur.has_key_image ? `<div class="card"><h2>Yüklenen cevap anahtarı</h2><p class="lead">Programın okuduğu sayfa. Soldaki işaretlerle karşılaştırın.</p>
+      <div class="preview"><img alt="Yüklenen cevap anahtarı" src="${withToken(eurl('/key.jpg?v=' + encodeURIComponent(e.updated)))}"></div></div>` : '';
+  return `<div class="card"><h2>Cevap anahtarını yükleyin</h2>
+      <p class="lead">“Sorular ve formlar” adımındaki cevap anahtarı şablonunu yazdırıp doğru şıkları doldurun, sonra taranmış PDF'ini ya da fotoğrafını buraya bırakın. İsterseniz hiç dosya yüklemeden aşağıdaki yuvarlaklara tıklayarak da girebilirsiniz.</p>
+      <div class="drop" data-drop="key"><strong>Cevap anahtarı dosyasını buraya sürükleyin</strong><span class="muted">PDF, JPG, PNG ya da TIFF</span><br>
+        <label class="btn primary">Dosya seç<input type="file" data-file="key" accept=".pdf,.jpg,.jpeg,.png,.tif,.tiff,.bmp,.webp" hidden></label>
+        <button class="btn" data-act="form" data-kind="key">Şablonu aç (PDF)</button></div>
+      ${notes}</div>
+    <div class="cols"><div class="card"><h2>Doğru cevaplar</h2>
+      <p class="lead">Okunan anahtar burada görünür. Yanlış okunan ya da boş kalan soruyu tıklayarak düzeltin. “İptal” seçilen soruda bütün öğrenciler tam puan alır.</p>
+      <div id="keystatus">${keyStatusHTML()}</div>
+      <div style="overflow:auto"><div class="keygrid" style="grid-template-rows:repeat(${rows}, auto)">${Array.from({ length: n }, (_, q) => keyRowHTML(q)).join('')}</div></div>
+      <div class="row" style="margin-top:16px"><button class="btn small" data-act="form" data-kind="filled-key">Dolu cevap anahtarını PDF olarak aç</button>
+        <button class="btn small danger" data-act="key-clear">Anahtarı temizle</button></div>
+    </div>${img || '<div></div>'}</div>${navFoot()}`;
+}
+
+// ---------------------------------------------------------------- 4: sınıf listesi
+function stepRoster() {
+  const e = ex(), r = e.roster;
+  const lens = Array.from(new Set(r.map((x) => x.no.length))).sort((a, b) => a - b);
+  let lenNote = '';
+  if (r.length && (lens.length > 1 || lens[0] !== e.id_digits)) {
+    const fix = lens.length === 1 && S.cur.n_papers === 0 ? ` <button class="btn small" data-act="fix-digits" data-n="${lens[0]}">Hane sayısını ${lens[0]} yap</button>` : '';
+    lenNote = `<div class="notice warn">Listedeki numaralar ${lens.join(' ve ')} haneli, formdaki numara alanı ${e.id_digits} haneli.${fix}</div>`;
+  }
+  const table = r.length ? `<div class="scroll"><table><thead><tr><th style="width:60px">Sıra</th><th style="width:180px">Öğrenci no</th><th>Adı soyadı</th></tr></thead><tbody>
+      ${r.map((x, i) => `<tr><td class="num">${i + 1}</td><td class="num">${esc(x.no)}</td><td>${esc(x.ad)}</td></tr>`).join('')}</tbody></table></div>` :
+    '<div class="notice info">Liste yüklenmedi. Bu adım isteğe bağlıdır: liste olmadan da kâğıtlar okunur, ancak rapordaki “Adı Soyadı” sütununu elle doldurmanız gerekir.</div>';
+  return `<div class="cols"><div class="card"><h2>Sınıf listesi</h2>
+      <p class="lead">Program el yazısını okumaz; öğrencinin adını, formda kodladığı numarayı bu listede arayarak bulur. Listede olmayan ya da hatalı kodlanmış numaralar ayrıca işaretlenir.</p>
+      <div class="drop" data-drop="roster"><strong>Excel listesini buraya sürükleyin</strong><span class="muted">.xlsx ya da .csv — bir sütunda numara, yanında ad soyad</span><br>
+        <label class="btn primary">Dosya seç<input type="file" data-file="roster" accept=".xlsx,.xlsm,.csv,.txt,.tsv,.xls" hidden></label></div>
+      <h3 style="margin:18px 0 6px">Ya da listeyi yapıştırın</h3>
+      <p class="muted small" style="margin-bottom:8px">Excel'de numara ve ad sütunlarını seçip kopyalayın, aşağıya yapıştırın. Her satırda bir öğrenci olmalı.</p>
+      <textarea id="roster-text" placeholder="202601001&#9;Ayşe Yılmaz&#10;202601002&#9;Ömer Çelik"></textarea>
+      <div class="row" style="margin-top:10px"><button class="btn primary" data-act="roster-paste">Yapıştırılan listeyi kaydet</button>
+        ${r.length ? '<button class="btn danger" data-act="roster-clear">Listeyi sil</button>' : ''}</div>
+    </div>
+    <div class="card"><h2>${r.length ? `${r.length} öğrenci` : 'Öğrenciler'}</h2>${lenNote}${table}</div></div>${navFoot()}`;
+}
+
+// ---------------------------------------------------------------- 5: kâğıtlar
+function stepPapers() {
+  return `<div class="card"><h2>Sınav kâğıtlarını yükleyin</h2>
+      <p class="lead">Bütün sınıfı tek PDF olarak, her öğrenciyi ayrı dosya olarak ya da telefonla çekilmiş fotoğraflar olarak yükleyebilirsiniz. Dosyalar yüklenir yüklenmez okunur. Fotoğrafta kâğıdın dört köşesi görünmeli.</p>
+      <div class="drop" data-drop="papers"><strong>Taranmış kâğıtları buraya sürükleyin</strong><span class="muted">PDF, JPG, PNG, TIFF — birden fazla dosya seçebilirsiniz</span><br>
+        <label class="btn primary">Dosyaları seç<input type="file" data-file="papers" multiple accept=".pdf,.jpg,.jpeg,.png,.tif,.tiff,.bmp,.webp,.jfif" hidden></label></div>
+    </div><div id="pz">${papersZoneHTML()}</div>${navFoot()}`;
+}
+
+function papersZoneHTML() {
+  const P = S.papers;
+  if (!P) return '<div class="card muted">Yükleniyor…</div>';
+  let html = '';
+  if (S.uploading || P.busy) {
+    const j = P.job || {};
+    const pct = j.running && j.pages ? Math.round(100 * j.page / j.pages) : 0;
+    const text = S.uploading ? `Yükleniyor: ${S.uploading}` : (j.running ? `Okunuyor: ${j.file} — ${j.page} / ${j.pages || '?'} sayfa` : 'Sırada bekleyen dosyalar var…');
+    html += `<div class="card"><div class="row"><b>${esc(text)}</b></div><div class="bar" style="margin-top:10px"><i style="width:${S.uploading ? 5 : pct}%"></i></div></div>`;
+  }
+  if (P.summary.key_problems.length && P.rows.length) {
+    html += `<div class="notice warn">Cevap anahtarı henüz tamam değil; puanlar anahtar tamamlanınca kesinleşir. <button class="btn link" data-act="step" data-step="3">Cevap anahtarına git</button></div>`;
+  }
+  if (P.files.length) {
+    const st = { bekliyor: ['Sırada', 'info'], okunuyor: ['Okunuyor', 'info'], tamam: ['Okundu', 'ok'], hata: ['Okunamadı', 'bad'] };
+    html += `<div class="card"><h2>Yüklenen dosyalar</h2><table><thead><tr><th>Dosya</th><th>Durum</th><th class="r">Sayfa</th><th class="r">Okunan kâğıt</th><th></th></tr></thead><tbody>
+      ${P.files.map((f) => `<tr><td>${esc(f.name)}${f.error ? `<div class="small" style="color:var(--bad)">${esc(f.error)}</div>` : ''}</td>
+        <td><span class="tag ${st[f.status][1]}">${st[f.status][0]}</span></td><td class="r num">${f.pages || '–'}</td><td class="r num">${f.read}</td>
+        <td class="r"><button class="btn small" data-act="reread" data-name="${esc(f.name)}" ${P.busy ? 'disabled' : ''}>Yeniden oku</button>
+          <button class="btn small danger" data-act="file-del" data-name="${esc(f.name)}" ${P.busy ? 'disabled' : ''}>Sil</button></td></tr>`).join('')}
+      </tbody></table></div>`;
+  }
+  if (P.problems.length) {
+    html += `<div class="card"><h2>Okunamayan sayfalar (${P.problems.length})</h2>
+      <p class="lead">Bu sayfalar değerlendirmeye girmedi. Sayfa bir sınav formuysa yeniden tarayıp ya da fotoğraflayıp tekrar yükleyin.</p>
+      <div class="thumbs">${P.problems.map((p) => `<div class="thumb"><img loading="lazy" alt="" src="${withToken(eurl('/page/' + p.image))}"><div><b>${esc(p.file)}, ${p.page}. sayfa</b><br>${esc(p.error)}</div></div>`).join('')}</div></div>`;
+  }
+  if (P.rows.length) {
+    const rows = S.onlyReview ? P.rows.filter((r) => r.needs_review) : P.rows;
+    const s = P.summary;
+    html += `<div class="card"><div class="row" style="margin-bottom:12px"><h2>Okunan kâğıtlar (${P.rows.length})</h2><div class="spacer"></div>
+        ${s.needs_review ? `<button class="btn go" data-act="review-first">Kontrol bekleyen ${s.needs_review} kâğıdı incele</button>` : '<span class="tag ok">Kontrol bekleyen kâğıt yok</span>'}
+        <label class="row small" style="gap:6px"><input type="checkbox" id="only-review" ${S.onlyReview ? 'checked' : ''}> Yalnızca kontrol bekleyenler</label>
+        <button class="btn small danger" data-act="papers-clear" ${P.busy ? 'disabled' : ''}>Tümünü sil</button></div>
+      <div class="scroll" style="max-height:560px"><table><thead><tr><th>Öğrenci no</th><th>Adı soyadı</th><th class="c">Doğru</th><th class="c">Yanlış</th><th class="c">Boş</th><th class="r">Puan</th><th>Durum</th></tr></thead><tbody>
+      ${rows.map((r) => `<tr class="clickable" data-act="review" data-id="${r.id}" tabindex="0">
+        <td class="num"><b>${esc(r.student_no || '—')}</b></td><td>${esc(r.name) || '<span class="muted">—</span>'}</td>
+        <td class="c num">${r.dogru}</td><td class="c num">${r.yanlis}</td><td class="c num">${r.bos}</td><td class="r num"><b>${fmt(r.total)}</b></td>
+        <td>${r.needs_review ? `<span class="tag warn" title="${esc(r.flags.join('\n'))}">Kontrol edin: ${esc(r.flags[0])}${r.flags.length > 1 ? ` (+${r.flags.length - 1})` : ''}</span>` : (r.flags.length ? '<span class="tag ok">Kontrol edildi</span>' : '<span class="tag ok">Sorunsuz</span>')}</td></tr>`).join('') || '<tr><td colspan="7" class="muted">Kontrol bekleyen kâğıt yok.</td></tr>'}
+      </tbody></table></div><p class="muted small" style="margin-top:8px">Bir satıra tıklayınca taranan kâğıt açılır; işaretleri kâğıdın üzerinde görüp düzeltebilirsiniz.</p></div>`;
+  } else if (!P.busy && !S.uploading && !P.files.length) {
+    html += '<div class="notice info">Henüz kâğıt yüklenmedi.</div>';
+  }
+  return html;
+}
+
+async function loadPapers() { S.papers = await api('GET', eurl('/papers')); S.cur.n_papers = S.papers.rows.length; }
+function refreshPapersZone() { const z = $('#pz'); if (z) z.innerHTML = papersZoneHTML(); refreshSide(); }
+function startPoll() {
+  if (S.pollTimer) return;
+  S.pollTimer = setInterval(async () => {
+    if (!S.cur) return stopPoll();
+    try { await loadPapers(); } catch (e) { return; }
+    if (S.step === 5 && !S.rv) refreshPapersZone(); else refreshSide();
+    if (!S.papers.busy && !S.uploading) { stopPoll(); if (S.step === 6) render(); }
+  }, 900);
+}
+function stopPoll() { clearInterval(S.pollTimer); S.pollTimer = null; }
+
+// ---------------------------------------------------------------- kontrol ekranı
+async function openReview(pid) {
+  try {
+    S.rv = await api('GET', eurl('/papers/' + pid));
+    S.rvFlagged = S.rv.paper.needs_review;      // açıldığında uyarısı var mıydı
+    renderReview();
+  } catch (e) { fail(e); }
+}
+function bubbleClass(q, ch, p, key) {
+  const ans = p.answers[q] || '', k = key[q] || '', sel = ans.includes(ch);
+  if (sel) {
+    if (p.status[q] === 'supheli') return 'doubt';
+    if (k === KEY_CANCEL || !k) return 'on';
+    return (ans.length === 1 && ch === k) ? 'right' : 'wrong';
+  }
+  return (k === ch) ? 'key' : '';
+}
+function renderReview() {
+  const d = S.rv, p = d.paper, key = d.key, L = S.cur.layout, e = ex();
+  const keepPage = $('.rv-page') ? $('.rv-page').scrollTop : 0, keepSide = $('.rv-side') ? $('.rv-side').scrollTop : 0;
+  const img = withToken(eurl('/page/' + p.id + '.jpg'));
+  let svg = '';
+  L.answers.forEach((row, q) => row.forEach(([x, y], j) => {
+    const ch = L.options[q][j], cls = bubbleClass(q, ch, p, key);
+    svg += `<circle cx="${x}" cy="${y}" r="${L.radius + 0.35}" class="${cls === 'key' ? 'keyopt' : cls === 'on' ? 'right' : cls}" data-act="rv-set" data-q="${q}" data-ch="${ch}"><title>${q + 1}. soru, ${ch}</title></circle>`;
+  }));
+  Array.from(p.no_raw || '').forEach((c, i) => { if (/\d/.test(c) && L.ids[i]) { const [x, y] = L.ids[i][Number(c)]; svg += `<circle cx="${x}" cy="${y}" r="${L.id_radius + 0.35}" class="idmark"></circle>`; } });
+  const W = 400, nb = L.name_box;
+  const crop = (x, y, w, h, width) => { const k = width / w; return `width:${width}px;height:${h * k}px;background-image:url('${img}');background-size:${210 * k}px auto;background-position:-${x * k}px -${y * k}px`; };
+  const d0 = L.ids[0][0], dn = L.ids.length;
+  const idCrop = crop(d0[0] - 4, d0[1] - 12.3, (dn - 1) * 6 + 8, 9.2, Math.min(W, ((dn - 1) * 6 + 8) * 5.2));
+  const rowsPer = Math.ceil(e.questions.length / Math.ceil(e.questions.length / 25));
+  const grid = e.questions.map((qq, q) => {
+    const opts = L.options[q];
+    return `<div class="krow"><span class="n">${q + 1}</span>${Array.from(opts).map((ch) => `<button class="bub sm ${bubbleClass(q, ch, p, key)}" data-act="rv-set" data-q="${q}" data-ch="${ch}">${ch}</button>`).join('')}
+      <span class="pts">${p.marks[q] === 'iptal' ? 'iptal' : fmt(p.scores[q])}</span></div>`;
+  }).join('');
+  $('#overlay').innerHTML = `<div class="rv-head">
+      <button class="btn" data-act="rv-close">Listeye dön</button>
+      <b>${esc(p.file)}${p.page > 1 || d.count > 1 ? `, ${p.page}. sayfa` : ''}</b><span class="muted">Kâğıt ${d.position} / ${d.count}</span><div class="spacer"></div>
+      <button class="btn" data-act="rv-go" data-id="${d.prev}" ${d.prev ? '' : 'disabled'}>Önceki</button>
+      <button class="btn" data-act="rv-go" data-id="${d.next}" ${d.next ? '' : 'disabled'}>Sonraki</button>
+      <button class="btn go" data-act="rv-done">${S.rvFlagged ? 'Kontrol ettim' : 'Tamam'}${S.rvFlagged && d.next_review ? ', sıradaki' : ''}</button></div>
+    <div class="rv-body"><div class="rv-page"><div class="rv-sheet"><img alt="Taranan kâğıt" src="${img}">
+        <svg viewBox="0 0 ${L.page[0]} ${L.page[1]}" preserveAspectRatio="none">${svg}</svg></div></div>
+      <aside class="rv-side">
+        <div class="score-line"><b>${fmt(p.total)}</b><span class="muted">/ ${fmt(S.cur.total_points)} puan</span>
+          <span class="tag ok">${p.dogru} doğru</span><span class="tag bad">${p.yanlis} yanlış</span><span class="tag info">${p.bos} boş</span></div>
+        ${p.flags.length ? `<h3>${p.reviewed ? 'Uyarılar (kontrol edildi)' : 'Kontrol edilmesi gerekenler'}</h3><ul class="flags">${p.flags.map((f) => `<li>${esc(f)}</li>`).join('')}</ul>` : ''}
+        <h3>Öğrenci</h3>
+        <div class="crop" style="${crop(nb[0], nb[1], nb[2], nb[3], W)}" title="Kâğıttaki ad soyad alanı"></div>
+        <div class="crop" style="${idCrop}" title="Kâğıtta elle yazılan numara"></div>
+        <div class="grid c2" style="gap:10px">
+          <label class="f"><span>Öğrenci no</span><input type="text" id="rv-no" inputmode="numeric" value="${esc(p.student_no)}"></label>
+          <label class="f"><span>Adı soyadı ${p.name_from_roster ? '(sınıf listesinden)' : ''}</span><input type="text" id="rv-name" value="${esc(p.name)}"></label>
+        </div>
+        ${p.suggest_no ? `<div class="notice info" style="margin-top:10px">Sınıf listesinde buna çok yakın bir numara var. <button class="btn small" data-act="rv-suggest" data-no="${esc(p.suggest_no)}">Numarayı ${esc(p.suggest_no)} yap</button></div>` : ''}
+        <h3>Cevaplar</h3>
+        <p class="muted small" style="margin-bottom:8px">Yeşil: doğru. Kırmızı: yanlış. Sarı: silik ya da şüpheli işaret. Kesikli yeşil: doğru şık. Bir yuvarlağa tıklayarak öğrencinin cevabını değiştirin; işaretli yuvarlağa yeniden tıklarsanız soru boş sayılır.</p>
+        <div style="overflow:auto"><div class="keygrid" style="grid-template-rows:repeat(${rowsPer}, auto);gap:2px 16px">${grid}</div></div>
+        <div class="row" style="margin-top:20px"><button class="btn small danger" data-act="rv-delete">Bu kâğıdı sil</button></div>
+      </aside></div>`;
+  $('.rv-page').scrollTop = keepPage; $('.rv-side').scrollTop = keepSide;
+}
+async function rvUpdate(changes) {
+  try { S.rv = await api('PUT', eurl('/papers/' + S.rv.paper.id), changes); renderReview(); } catch (e) { fail(e); }
+}
+async function closeReview() {
+  S.rv = null; $('#overlay').innerHTML = '';
+  try { await loadPapers(); } catch (e) { fail(e); }
+  if (S.step === 5) refreshPapersZone(); else render();
+}
+
+// ---------------------------------------------------------------- 6: rapor
+function stepReport() {
+  const P = S.papers;
+  if (!P) return '<div class="card muted">Yükleniyor…</div>';
+  const s = P.summary, problems = [];
+  if (!P.rows.length) problems.push(['bad', 'Henüz okunmuş kâğıt yok. Önce “Kâğıtlar” adımında taramaları yükleyin.']);
+  if (s.key_problems.length) problems.push(['bad', 'Cevap anahtarı eksik: ' + s.key_problems.join(' ')]);
+  if (P.busy) problems.push(['warn', 'Okuma sürüyor; bitmesini bekleyin.']);
+  if (s.needs_review) problems.push(['warn', `${s.needs_review} kâğıtta kontrol bekleyen uyarı var. Raporu şimdi de oluşturabilirsiniz; bu kâğıtlar raporda “Kontrol önerilir” notuyla çıkar.`]);
+  if (P.problems.length) problems.push(['warn', `${P.problems.length} sayfa okunamadı ve rapora girmedi.`]);
+  const blocked = !P.rows.length || s.key_problems.length > 0 || P.busy;
+  const x = S.exported;
+  const done = x ? `<div class="notice ok"><b>Rapor hazır:</b> ${esc(x.name)}<br><span class="small">${esc(x.path)}</span>
+      <div class="row" style="margin-top:10px">${S.app.can_open ? `<button class="btn" data-act="open-out" data-name="${esc(x.name)}">Excel dosyasını aç</button><button class="btn" data-act="open-folder">Klasörü aç</button>` :
+    `<a class="btn" href="${withToken(eurl('/download?name=' + encodeURIComponent(x.name)))}">Excel dosyasını indir</a>`}</div></div>` : '';
+  return `<div class="card"><h2>Excel raporu</h2>
+      <p class="lead">Rapor her öğrenci için bir satır içerir: öğrenci no, adı soyadı, her sorunun puanı ve toplam puan. Ayrı sayfalarda işaretlenen şıklar, soru analizi ve sınav özeti de yer alır.</p>
+      <div class="stats" style="margin-bottom:14px">
+        <div class="stat"><b>${P.rows.length}</b><span>okunan kâğıt</span></div>
+        <div class="stat"><b>${fmt(s.average)}</b><span>ortalama (${fmt(s.total_points)} üzerinden)</span></div>
+        <div class="stat"><b>${fmt(s.max)}</b><span>en yüksek puan</span></div>
+        <div class="stat"><b>${fmt(s.min)}</b><span>en düşük puan</span></div></div>
+      ${problems.map(([k, t]) => `<div class="notice ${k}">${esc(t)}</div>`).join('')}
+      ${s.roster ? `<label class="row" style="margin:12px 0"><input type="checkbox" id="inc-absent" ${S.includeAbsent ? 'checked' : ''}> Sınıf listesinde olup kâğıdı bulunmayan öğrencileri de “Kâğıt yok” notuyla listele</label>` : ''}
+      <div class="row" style="margin-top:14px"><button class="btn go" data-act="export" ${blocked ? 'disabled' : ''}>Excel raporunu oluştur</button>
+        ${s.needs_review ? '<button class="btn" data-act="review-first">Önce uyarıları incele</button>' : ''}</div>
+      ${done}</div>${navFoot()}`;
+}
+
+// ---------------------------------------------------------------- çizim
+function render() {
+  $('#root').innerHTML = S.view === 'home' ? homeHTML() : shellHTML();
+}
+async function goHome() {
+  await flushSave(); stopPoll();
+  S.cur = null; S.papers = null; S.exported = null; S.keyNotes = []; S.view = 'home';
+  S.exams = (await api('GET', '/api/exams')).exams;
+  render(); window.scrollTo(0, 0);
+}
+async function openExam(id, step = 1) {
+  S.cur = await api('GET', `/api/exams/${id}`);
+  S.view = 'exam'; S.step = step; S.papers = null; S.exported = null; S.keyNotes = []; S.onlyReview = false;
+  render(); window.scrollTo(0, 0);
+  await loadPapers(); refreshSide();
+  if (S.papers.busy) startPoll();
+}
+async function goStep(n) {
+  await flushSave();
+  S.step = n;
+  if (n >= 5) { try { await loadPapers(); if (S.papers.busy) startPoll(); } catch (e) { fail(e); } }
+  render(); window.scrollTo(0, 0);
+}
+
+// ---------------------------------------------------------------- dosyalar
+async function uploadTo(path, file) {
+  return api('POST', eurl(`${path}?name=${encodeURIComponent(file.name)}`), file);
+}
+async function handleFiles(kind, files) {
+  files = Array.from(files || []);
+  if (!files.length || !S.cur) return;
+  await flushSave();
+  try {
+    if (kind === 'key') {
+      toast('Cevap anahtarı okunuyor…');
+      const out = await uploadTo('/key/upload', files[0]);
+      applyPayload(out.exam); S.keyNotes = out.notes || [];
+      render();
+      toast(out.empty.length ? `Anahtar okundu; ${out.empty.length} soru boş kaldı, kontrol edin.` : 'Cevap anahtarı okundu. Ekrandaki işaretleri kontrol edin.', out.empty.length ? '' : 'ok');
+    } else if (kind === 'roster') {
+      const out = await uploadTo('/roster/upload', files[0]);
+      applyPayload(out.exam); render(); toast(`${out.count} öğrenci yüklendi.`, 'ok');
+    } else if (kind === 'papers') {
+      startPoll();
+      for (const f of files) {
+        S.uploading = f.name; refreshPapersZone();
+        try { await uploadTo('/papers/upload', f); } catch (e) { toast(`${f.name}: ${e.message}`, 'bad'); }
+      }
+      S.uploading = '';
+      await loadPapers(); refreshPapersZone(); startPoll();
+    }
+  } catch (e) { S.uploading = ''; fail(e); }
+}
+
+async function openForm(kind) {
+  await flushSave();
+  try {
+    if (S.app.can_open) {
+      const out = await api('POST', eurl('/form/save?kind=' + kind));
+      toast(out.opened ? `PDF açıldı: ${out.name}` : `PDF kaydedildi: ${out.path}`, 'ok');
+    } else {
+      const r = await fetch(withToken(eurl('/form.pdf?kind=' + kind)));
+      if (!r.ok) throw new Error((await r.json().catch(() => ({}))).error || 'PDF üretilemedi.');
+      window.open(URL.createObjectURL(await r.blob()), '_blank');
+    }
+  } catch (e) { fail(e); }
+}
+
+// ---------------------------------------------------------------- olaylar
+const A = {
+  'new-exam': () => newExamDialog(),
+  'close-modal': () => { $('#modal').innerHTML = ''; },
+  'create-exam': async () => {
+    const body = { info: { ders_kodu: $('#n-kod').value, ders_adi: $('#n-ad').value, sinav_turu: $('#n-tur').value, tarih: $('#n-tarih').value, saat: $('#n-saat').value },
+      n_questions: Number($('#n-soru').value) || 20, n_options: Number($('#n-sik').value) || 5 };
+    const out = await api('POST', '/api/exams', body);
+    $('#modal').innerHTML = '';
+    await openExam(out.id, 1);
+  },
+  'open-exam': (el) => openExam(el.dataset.id, 1),
+  'copy-exam': async (el) => { const out = await api('POST', `/api/exams/${el.dataset.id}/copy`); toast('Sınavın kopyası açıldı; tarihini ve bilgilerini güncelleyin.', 'ok'); await openExam(out.id, 1); },
+  'delete-exam': async (el) => {
+    if (!await confirmBox('Sınav silinsin mi?', `“${el.dataset.title}” listeden kaldırılır. Dosyaları sınav klasöründeki “_Silinenler” klasörüne taşınır.`, 'Sil', true)) return;
+    await api('DELETE', `/api/exams/${el.dataset.id}`); await goHome();
+  },
+  home: () => goHome(),
+  step: (el) => goStep(Number(el.dataset.step)),
+  'open-folder': () => api('POST', eurl('/open'), {}),
+  'open-out': (el) => api('POST', eurl('/open'), { name: el.dataset.name }),
+  pv: (el) => { S.pv = el.dataset.kind; render(); },
+  form: (el) => openForm(el.dataset.kind),
+  qcount: (el) => setQuestionCount(ex().questions.length + Number(el.dataset.d)),
+  qtype: (el) => { const qs = ex().questions.map((q) => ({ ...q })); qs[Number(el.dataset.i)].type = el.dataset.type; return saveNow({ questions: qs }); },
+  equalize: () => { const t = Number($('#eqtotal').value); if (!(t > 0)) return toast('Toplam puan sıfırdan büyük olmalı.', 'bad'); const n = ex().questions.length; return saveNow({ questions: ex().questions.map((q) => ({ ...q, points: t / n })) }); },
+  bulk: () => {
+    const n = ex().questions.length, a = Math.max(1, Number($('#bfrom').value) || 1), b = Math.min(n, Number($('#bto').value) || n);
+    const type = $('#btype').value, pv = $('#bpoints').value;
+    if (a > b) return toast('Başlangıç sorusu bitiş sorusundan büyük olamaz.', 'bad');
+    if (!type && pv === '') return toast('Tür ya da puan seçin.', 'bad');
+    const qs = ex().questions.map((q, i) => (i + 1 >= a && i + 1 <= b) ? { type: type || q.type, points: pv === '' ? q.points : Number(pv) } : { ...q });
+    return saveNow({ questions: qs });
+  },
+  key: (el) => {
+    const q = Number(el.dataset.q), ch = el.dataset.ch, key = ex().key.slice();
+    key[q] = key[q] === ch ? '' : ch;
+    ex().key = key;
+    const row = $(`[data-krow="${q}"]`); if (row) row.outerHTML = keyRowHTML(q);
+    const st = $('#keystatus'); if (st) st.innerHTML = keyStatusHTML();
+    queueSave({ key }, 350);
+  },
+  'key-clear': async () => { if (await confirmBox('Cevap anahtarı temizlensin mi?', 'Bütün soruların doğru cevabı silinir.', 'Temizle', true)) { S.keyNotes = []; return saveNow({ key: ex().key.map(() => '') }); } },
+  'roster-paste': async () => {
+    const text = $('#roster-text').value;
+    if (!text.trim()) return toast('Önce listeyi kutuya yapıştırın.', 'bad');
+    const out = await api('PUT', eurl('/roster'), { text }); applyPayload(out.exam); render(); toast(`${out.count} öğrenci kaydedildi.`, 'ok');
+  },
+  'roster-clear': async () => { if (await confirmBox('Sınıf listesi silinsin mi?', 'Okunan kâğıtlar silinmez; yalnızca ad eşleştirmesi kalkar.', 'Sil', true)) { const out = await api('PUT', eurl('/roster'), { roster: [] }); applyPayload(out.exam); render(); } },
+  'fix-digits': (el) => saveNow({ id_digits: Number(el.dataset.n) }),
+  reread: async (el) => { await api('POST', eurl('/files/reread?name=' + encodeURIComponent(el.dataset.name))); await loadPapers(); refreshPapersZone(); startPoll(); },
+  'file-del': async (el) => { if (await confirmBox('Dosya silinsin mi?', `“${el.dataset.name}” ve bu dosyadan okunan bütün kâğıtlar silinir.`, 'Sil', true)) { await api('DELETE', eurl('/files?name=' + encodeURIComponent(el.dataset.name))); await loadPapers(); refreshPapersZone(); } },
+  'papers-clear': async () => { if (await confirmBox('Bütün kâğıtlar silinsin mi?', 'Yüklenen dosyalar ve okunan bütün kâğıtlar silinir. Sınav tanımı ve cevap anahtarı kalır.', 'Tümünü sil', true)) { await api('DELETE', eurl('/papers')); await loadPapers(); S.exported = null; refreshPapersZone(); } },
+  review: (el) => openReview(el.dataset.id),
+  'review-first': () => { const r = S.papers.rows.find((x) => x.needs_review); if (r) openReview(r.id); },
+  'rv-close': () => closeReview(),
+  'rv-go': (el) => { if (el.dataset.id) openReview(el.dataset.id); },
+  'rv-set': (el) => {
+    const q = Number(el.dataset.q), ch = el.dataset.ch, ans = S.rv.paper.answers.slice();
+    ans[q] = ans[q] === ch ? '' : ch;
+    return rvUpdate({ answers: ans });
+  },
+  'rv-suggest': (el) => rvUpdate({ student_no: el.dataset.no }),
+  'rv-done': async () => {
+    const cont = S.rvFlagged;
+    if (S.rv.paper.flags.length) await rvUpdate({ reviewed: true });
+    const next = S.rv.next_review;
+    if (cont && next) return openReview(next);
+    return closeReview();
+  },
+  'rv-delete': async () => { if (await confirmBox('Kâğıt silinsin mi?', 'Bu kâğıt değerlendirmeden çıkarılır.', 'Sil', true)) { const nx = S.rv.next || S.rv.prev; await api('DELETE', eurl('/papers/' + S.rv.paper.id)); if (nx) return openReview(nx); return closeReview(); } },
+  export: async () => {
+    const out = await api('POST', eurl('/export'), { include_absent: S.includeAbsent, open: true });
+    S.exported = out; render();
+    toast(out.opened ? 'Rapor oluşturuldu ve açıldı.' : 'Rapor oluşturuldu.', 'ok');
+  },
+};
+
+document.addEventListener('click', (ev) => {
+  const el = ev.target.closest('[data-act]');
+  if (!el || el.disabled) return;
+  const inner = ev.target.closest('button, a, input, label');
+  if (inner && inner !== el && el.contains(inner) && inner.dataset.act === undefined) return;
+  Promise.resolve().then(() => A[el.dataset.act](el, ev)).catch(fail);
+});
+document.addEventListener('keydown', (ev) => {
+  const tag = (ev.target.tagName || '').toLowerCase();
+  if (ev.key === 'Enter' && ev.target.matches('.exam-item, tr.clickable')) { ev.target.click(); return; }
+  if (ev.key === 'Enter' && tag === 'input' && ['rv-no', 'rv-name', 'qcount', 'iddig'].includes(ev.target.id)) { ev.target.blur(); return; }
+  if (ev.key === 'Escape') { if ($('#modal').innerHTML) $('#modal').innerHTML = ''; else if (S.rv) closeReview(); return; }
+  if (S.rv && !$('#modal').innerHTML && !['input', 'textarea', 'select'].includes(tag)) {
+    if (ev.key === 'ArrowLeft' && S.rv.prev) openReview(S.rv.prev);
+    if (ev.key === 'ArrowRight' && S.rv.next) openReview(S.rv.next);
+  }
+});
+document.addEventListener('input', (ev) => {
+  const t = ev.target;
+  if (t.dataset.info !== undefined && t.tagName !== 'SELECT' && S.cur) {
+    ex().info[t.dataset.info] = t.value; queueSave({ info: { [t.dataset.info]: t.value } });
+  } else if (t.dataset.qpoints !== undefined && S.cur) {
+    const v = Number(t.value);
+    if (t.value === '' || Number.isNaN(v) || v < 0) return;
+    ex().questions[Number(t.dataset.qpoints)].points = v;
+    const tot = ex().questions.reduce((a, q) => a + Number(q.points || 0), 0);
+    S.cur.total_points = tot; const el = $('#ptotal'); if (el) el.textContent = fmt(tot);
+    queueSave({ questions: ex().questions.map((q) => ({ ...q })) });
+  }
+});
+document.addEventListener('change', (ev) => {
+  const t = ev.target;
+  if (t.dataset.file) { const files = Array.from(t.files); t.value = ''; handleFiles(t.dataset.file, files); return; }
+  if (!S.cur) return;
+  if (t.dataset.info !== undefined && t.tagName === 'SELECT') { ex().info[t.dataset.info] = t.value; queueSave({ info: { [t.dataset.info]: t.value } }, 50); return; }
+  if (t.id === 'qcount') return void setQuestionCount(t.value);
+  if (t.id === 'nopt') return void saveNow({ n_options: Number(t.value) });
+  if (t.id === 'iddig') return void saveNow({ id_digits: Math.max(1, Math.min(S.app.max_id_digits, Number(t.value) || 9)) });
+  if (t.id === 'only-review') { S.onlyReview = t.checked; return refreshPapersZone(); }
+  if (t.id === 'inc-absent') { S.includeAbsent = t.checked; return; }
+  if (t.id === 'rv-no' && S.rv) return void rvUpdate({ student_no: t.value });
+  if (t.id === 'rv-name' && S.rv) return void rvUpdate({ name: t.value });
+});
+document.addEventListener('dragover', (ev) => {
+  ev.preventDefault();
+  const z = ev.target.closest ? ev.target.closest('[data-drop]') : null;
+  $$('.drop.over').forEach((x) => { if (x !== z) x.classList.remove('over'); });
+  if (z) z.classList.add('over');
+});
+document.addEventListener('dragleave', (ev) => { if (!ev.relatedTarget) $$('.drop.over').forEach((x) => x.classList.remove('over')); });
+document.addEventListener('drop', (ev) => {
+  ev.preventDefault();
+  $$('.drop.over').forEach((x) => x.classList.remove('over'));
+  const z = ev.target.closest ? ev.target.closest('[data-drop]') : null;
+  if (z && ev.dataTransfer) handleFiles(z.dataset.drop, ev.dataTransfer.files);
+});
+window.addEventListener('pagehide', () => { try { navigator.sendBeacon(withToken('/api/bye')); } catch (e) { /* yok say */ } });
+setInterval(() => { fetch('/api/ping', { headers: { 'X-SD-Token': TOKEN } }).catch(() => {}); }, 5000);
+
+(async function boot() {
+  try {
+    S.app = await api('GET', '/api/app');
+    await api('GET', '/api/ping');
+    await goHome();
+  } catch (e) {
+    $('#root').innerHTML = `<p class="boot">${esc(e.message)}</p>`;
+  }
+})();

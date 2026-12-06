@@ -1,0 +1,57 @@
+# Sınav Değerlendirme
+
+Çoktan seçmeli ve doğru–yanlış sınavlar için Windows programı. Sınava özel optik cevap formunu ve cevap
+anahtarı şablonunu üretir, taranmış ya da fotoğrafı çekilmiş kâğıtları internetsiz okur, sonuçları Excel
+raporu olarak verir.
+
+## Kurulum
+
+1. Bu deponun **Releases** sayfasından `SinavDegerlendirme-Kurulum.exe` dosyasını indirin.
+2. Çalıştırın. Yönetici yetkisi gerekmez; Python ve bütün kitaplıklar kurulumun içindedir.
+3. Program imzasız olduğu için Windows “Windows kişisel bilgisayarınızı korudu” uyarısı gösterebilir:
+   **Ek bilgi → Yine de çalıştır**.
+
+Program arayüzünü kendi penceresinde gösterir; bunun için Windows 10/11 ile gelen Microsoft Edge'in
+görüntüleme motorunu kullanır. İnternete bağlanmaz, hiçbir veriyi dışarı göndermez.
+
+## Kullanım
+
+1. **Sınav bilgileri** – ders kodu, ders adı, sınav türü, tarih, saat, öğretim elemanı vb.
+2. **Sorular ve formlar** – soru sayısını (+ / −), şık sayısını, soru türlerini ve puanları belirleyin.
+   Öğrenci cevap formunu ve cevap anahtarı şablonunu PDF olarak açıp yazdırın.
+3. **Cevap anahtarı** – doldurduğunuz şablonun taramasını (PDF) ya da fotoğrafını yükleyin. Okunan
+   anahtar ekranda görünür; tıklayarak düzeltebilir, bir soruyu iptal edebilirsiniz.
+4. **Sınıf listesi** (isteğe bağlı) – Excel listesini yükleyin ya da yapıştırın. Program öğrencinin adını,
+   formda kodladığı numarayı bu listede arayarak bulur.
+5. **Kâğıtlar** – bütün sınıfın tek PDF taramasını, öğrenci başına ayrı dosyaları ya da telefon
+   fotoğraflarını yükleyin. Şüpheli işaretler, çift işaretler, listede olmayan numaralar “kontrol edin”
+   uyarısıyla gelir; kâğıdın görüntüsü üzerinde tıklayarak düzeltirsiniz.
+6. **Excel raporu** – `Sonuçlar` sayfasında her öğrenci için bir satır: Öğrenci No, Adı Soyadı,
+   1. Soru … N. Soru puanları, Toplam Puan. Ayrıca `Cevaplar`, `Soru Analizi` ve `Özet` sayfaları.
+
+Sınavlar `Belgeler\Sınav Değerlendirme` klasöründe saklanır.
+
+## Sınırlar
+
+- Program yalnızca kendi ürettiği formu okur. Hazır (matbaa) optik formlar desteklenmez.
+- El yazısı okunmaz: öğrenci adı sınıf listesinden bulunur ya da kontrol ekranında elle yazılır.
+- Tek sayfaya en fazla 150 soru (5 şıklı) sığar.
+- iPhone'un HEIC fotoğrafları okunmaz; JPG olarak aktarın.
+- Fotoğrafta kâğıdın dört köşesindeki kareler görünmeli, kâğıt olabildiğince düz olmalıdır. Çok kıvrık ya
+  da bulanık sayfalar “kontrol edin” uyarısı alır.
+
+## Geliştirme
+
+```
+pip install -r requirements.txt pytest
+python -m pytest tests -q          # çekirdek ve uçtan uca testler
+python tests/eval_omr.py 25        # yapay taramalarla okuma doğruluğu ölçümü
+python main.py                     # programı çalıştır
+python main.py --selftest          # kurulumu sına
+```
+
+Windows kurulum dosyası GitHub Actions ile üretilir (`.github/workflows/build.yml`): testler çalışır,
+PyInstaller programı Python ile birlikte paketler, paketlenmiş program kendini sınar, Inno Setup
+kurulum dosyasını üretir ve Releases sayfasına koyar.
+
+Yazı tipi: DejaVu Sans (Bitstream Vera türevi, serbest lisans).

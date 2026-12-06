@@ -1,0 +1,483 @@
+"""Sınavların diskte saklanması ve kâğıt okuma kuyruğu."""
+from __future__ import annotations
+
+import datetime as _dt
+import json
+import os
+import queue
+import re
+import shutil
+import threading
+import time
+import traceback
+
+import cv2
+
+from . import grading as G
+from . import layout as L
+from . import model as M
+from . import omr, pdfio
+
+EXAM_FILE = "sinav.json"
+PAPERS_FILE = "kagitlar.json"
+DIR_UPLOADS = "yuklenen"
+DIR_PAGES = "sayfalar"
+DIR_OUT = "cikti"
+TRASH = "_Silinenler"
+_ID_RE = re.compile(r"^[A-Za-z0-9][A-Za-z0-9_-]{0,90}$")
+
+
+class NotFound(Exception):
+    pass
+
+
+class Conflict(Exception):
+    pass
+
+
+def _now() -> str:
+    return _dt.datetime.now().isoformat(timespec="seconds")
+
+
+def _write_json(path: str, data) -> None:
+    tmp = path + ".tmp"
+    with open(tmp, "w", encoding="utf-8") as f:
+        json.dump(data, f, ensure_ascii=False, indent=1)
+    for attempt in range(8):          # Windows'ta virüs tarayıcı dosyayı kısa süre kilitleyebilir
+        try:
+            os.replace(tmp, path)
+            return
+        except PermissionError:
+            if attempt == 7:
+                raise
+            time.sleep(0.05 * (attempt + 1))
+
+
+def _read_json(path: str, default=None):
+    try:
+        with open(path, "r", encoding="utf-8") as f:
+            return json.load(f)
+    except FileNotFoundError:
+        return default
+
+
+def safe_name(name: str) -> str:
+    """Yüklenen dosya adını klasör dışına çıkamayacak hale getirir."""
+    name = os.path.basename((name or "").replace("\\", "/"))
+    name = re.sub(r'[<>:"/\\|?*\x00-\x1f]', "_", name).strip(" .")
+    return name[:150] or "dosya"
+
+
+class Store:
+    def __init__(self, root: str):
+        self.root = root
+        os.makedirs(root, exist_ok=True)
+        self.lock = threading.RLock()
+
+    # ------------------------------------------------------------ yollar
+    def exam_dir(self, exam_id: str) -> str:
+        if not _ID_RE.match(exam_id or ""):
+            raise NotFound("Sınav bulunamadı.")
+        d = os.path.join(self.root, exam_id)
+        if not os.path.isfile(os.path.join(d, EXAM_FILE)):
+            raise NotFound("Sınav bulunamadı.")
+        return d
+
+    def sub(self, exam_id: str, name: str) -> str:
+        d = os.path.join(self.exam_dir(exam_id), name)
+        os.makedirs(d, exist_ok=True)
+        return d
+
+    def upload_path(self, exam_id: str, name: str) -> str:
+        return os.path.join(self.sub(exam_id, DIR_UPLOADS), safe_name(name))
+
+    def out_path(self, exam_id: str, name: str) -> str:
+        return os.path.join(self.sub(exam_id, DIR_OUT), safe_name(name))
+
+    def page_path(self, exam_id: str, name: str) -> str:
+        return os.path.join(self.sub(exam_id, DIR_PAGES), safe_name(name))
+
+    # ------------------------------------------------------------ sınavlar
+    def list_exams(self) -> list[dict]:
+        with self.lock:
+            return self._list_exams()
+
+    def _list_exams(self) -> list[dict]:
+        out = []
+        for name in os.listdir(self.root):
+            p = os.path.join(self.root, name, EXAM_FILE)
+            if name.startswith("_") or not os.path.isfile(p):
+                continue
+            try:
+                ex = _read_json(p)
+                pj = _read_json(os.path.join(self.root, name, PAPERS_FILE), {}) or {}
+                out.append({
+                    "id": name,
+                    "title": M.exam_title(ex),
+                    "ders_kodu": ex["info"].get("ders_kodu", ""),
+                    "ders_adi": ex["info"].get("ders_adi", ""),
+                    "sinav": M.sinav_label(ex),
+                    "tarih": M.date_time_label(ex),
+                    "n_questions": len(ex.get("questions", [])),
+                    "n_papers": len(pj.get("papers", [])),
+                    "updated": ex.get("updated", ""),
+                })
+            except Exception:
+                continue
+        out.sort(key=lambda e: e["updated"], reverse=True)
+        return out
+
+    def create_exam(self, info: dict | None = None, n_questions: int = 20, n_options: int = 5,
+                    id_digits: int = 9, base: dict | None = None) -> tuple[str, dict]:
+        with self.lock:
+            if base is not None:
+                ex = json.loads(json.dumps(base))
+                fresh = M.new_exam(1)
+                ex["uid"], ex["created"] = fresh["uid"], fresh["created"]
+            else:
+                ex = M.new_exam(n_questions, n_options, id_digits)
+            for k, v in (info or {}).items():
+                if k in ex["info"]:
+                    ex["info"][k] = str(v or "").strip()
+            problems = M.validate(ex)
+            if problems:
+                raise ValueError(" ".join(problems))
+            slug = M.slugify(" ".join(v for v in (ex["info"].get("ders_kodu"), ex["info"].get("sinav_turu"),
+                                                  ex["info"].get("tarih")) if v))
+            exam_id = f"{slug}_{ex['uid'][:6]}"
+            d = os.path.join(self.root, exam_id)
+            os.makedirs(d, exist_ok=False)
+            ex["updated"] = _now()
+            _write_json(os.path.join(d, EXAM_FILE), ex)
+            _write_json(os.path.join(d, PAPERS_FILE), {"papers": [], "problems": [], "files": {}, "seq": 0})
+            return exam_id, ex
+
+    def load(self, exam_id: str) -> dict:
+        with self.lock:
+            ex = _read_json(os.path.join(self.exam_dir(exam_id), EXAM_FILE))
+            if ex is None:
+                raise NotFound("Sınav bulunamadı.")
+            return ex
+
+    def save(self, exam_id: str, ex: dict) -> None:
+        with self.lock:
+            ex["updated"] = _now()
+            _write_json(os.path.join(self.exam_dir(exam_id), EXAM_FILE), ex)
+
+    def update_definition(self, exam_id: str, data: dict) -> dict:
+        """Arayüzden gelen tanımı doğrulayıp kaydeder."""
+        with self.lock:
+            ex = self.load(exam_id)
+            old_spec = M.form_spec(ex)
+            new = json.loads(json.dumps(ex))
+            if "info" in data:
+                for k, _ in M.INFO_FIELDS:
+                    if k in data["info"]:
+                        new["info"][k] = str(data["info"][k] or "").strip()
+            if "n_options" in data:
+                new["n_options"] = int(data["n_options"])
+            if "id_digits" in data:
+                new["id_digits"] = int(data["id_digits"])
+            if "questions" in data:
+                qs = []
+                for q in data["questions"]:
+                    try:
+                        pts = float(str(q.get("points", 0)).replace(",", "."))
+                    except ValueError:
+                        raise ValueError("Puanlar sayı olmalı.")
+                    qs.append({"type": "T" if q.get("type") == "T" else "M", "points": pts})
+                new["questions"] = qs
+            if "key" in data:
+                new["key"] = [str(k or "") for k in data["key"]]
+            problems = M.validate(new)
+            if problems:
+                raise ValueError(" ".join(problems))
+            M.clean_key(new)
+            new_spec = M.form_spec(new)
+            if new_spec != old_spec and self.papers(exam_id)["papers"]:
+                raise Conflict("Kâğıtlar okunduktan sonra soru sayısı, şık sayısı, soru türü ya da numara hanesi "
+                               "değiştirilemez. Önce okunan kâğıtları silin.")
+            self.save(exam_id, new)
+            return new
+
+    def delete_exam(self, exam_id: str) -> None:
+        with self.lock:
+            d = self.exam_dir(exam_id)
+            trash = os.path.join(self.root, TRASH)
+            os.makedirs(trash, exist_ok=True)
+            shutil.move(d, os.path.join(trash, f"{exam_id}_{int(time.time())}"))
+
+    # ------------------------------------------------------------ kâğıtlar
+    def papers(self, exam_id: str) -> dict:
+        with self.lock:
+            data = _read_json(os.path.join(self.exam_dir(exam_id), PAPERS_FILE), None)
+            if data is None:
+                data = {"papers": [], "problems": [], "files": {}, "seq": 0}
+            data.setdefault("papers", [])
+            data.setdefault("problems", [])
+            data.setdefault("files", {})
+            data.setdefault("seq", 0)
+            return data
+
+    def save_papers(self, exam_id: str, data: dict) -> None:
+        with self.lock:
+            _write_json(os.path.join(self.exam_dir(exam_id), PAPERS_FILE), data)
+
+    def update_paper(self, exam_id: str, pid: str, changes: dict) -> dict:
+        with self.lock:
+            ex = self.load(exam_id)
+            spec = M.form_spec(ex)
+            data = self.papers(exam_id)
+            for p in data["papers"]:
+                if p["id"] == pid:
+                    if "student_no" in changes:
+                        p["student_no"] = re.sub(r"[^0-9?]", "", str(changes["student_no"] or ""))
+                        p["edited"] = True
+                    if "name" in changes:
+                        p["name"] = str(changes["name"] or "").strip()
+                    if "answers" in changes:
+                        ans = list(changes["answers"])
+                        if len(ans) != spec.n_questions:
+                            raise ValueError("Cevap sayısı soru sayısıyla uyuşmuyor.")
+                        clean = []
+                        for q, a in enumerate(ans):
+                            a = "".join(ch for ch in spec.options(q) if ch in str(a or ""))
+                            clean.append(a)
+                        for q in range(spec.n_questions):
+                            if clean[q] != p["answers"][q]:
+                                p["status"][q] = omr.OK if len(clean[q]) == 1 else (omr.EMPTY if not clean[q] else omr.MULTI)
+                                p["edited"] = True
+                        p["answers"] = clean
+                    if "reviewed" in changes:
+                        p["reviewed"] = bool(changes["reviewed"])
+                    self.save_papers(exam_id, data)
+                    return p
+            raise NotFound("Kâğıt bulunamadı.")
+
+    def delete_paper(self, exam_id: str, pid: str) -> None:
+        with self.lock:
+            data = self.papers(exam_id)
+            n = len(data["papers"])
+            data["papers"] = [p for p in data["papers"] if p["id"] != pid]
+            if len(data["papers"]) == n:
+                raise NotFound("Kâğıt bulunamadı.")
+            self.save_papers(exam_id, data)
+            _silent_remove(self.page_path(exam_id, pid + ".jpg"))
+
+    def remove_file(self, exam_id: str, name: str, keep_upload: bool = False) -> None:
+        """Bir yüklemeyi ve ondan okunan bütün kâğıtları siler."""
+        with self.lock:
+            name = safe_name(name)
+            data = self.papers(exam_id)
+            for p in data["papers"]:
+                if p.get("file") == name:
+                    _silent_remove(self.page_path(exam_id, p["id"] + ".jpg"))
+            for pr in data["problems"]:
+                if pr.get("file") == name and pr.get("image"):
+                    _silent_remove(self.page_path(exam_id, pr["image"]))
+            data["papers"] = [p for p in data["papers"] if p.get("file") != name]
+            data["problems"] = [p for p in data["problems"] if p.get("file") != name]
+            if keep_upload:
+                data["files"][name] = {"status": "bekliyor", "pages": 0, "read": 0, "error": ""}
+            else:
+                data["files"].pop(name, None)
+                _silent_remove(self.upload_path(exam_id, name))
+            self.save_papers(exam_id, data)
+
+    def clear_papers(self, exam_id: str) -> None:
+        with self.lock:
+            data = self.papers(exam_id)
+            for name in list(data["files"]):
+                self.remove_file(exam_id, name)
+            data = self.papers(exam_id)
+            data["papers"], data["problems"] = [], []
+            self.save_papers(exam_id, data)
+
+    def add_upload(self, exam_id: str, name: str, content: bytes) -> str:
+        with self.lock:
+            name = safe_name(name)
+            ext = os.path.splitext(name)[1].lower()
+            if ext not in pdfio.SUPPORTED_EXTS and ext not in (".heic", ".heif"):
+                raise ValueError(f"Desteklenmeyen dosya türü: {ext or '(uzantısız)'}. PDF, JPG, PNG, TIFF, BMP yükleyin.")
+            data = self.papers(exam_id)
+            stem, e = os.path.splitext(name)
+            k = 2
+            while name in data["files"] or os.path.exists(self.upload_path(exam_id, name)):
+                name = f"{stem} ({k}){e}"
+                k += 1
+            with open(self.upload_path(exam_id, name), "wb") as f:
+                f.write(content)
+            data["files"][name] = {"status": "bekliyor", "pages": 0, "read": 0, "error": ""}
+            self.save_papers(exam_id, data)
+            return name
+
+    def rows(self, exam_id: str) -> tuple[dict, list[dict], dict]:
+        ex = self.load(exam_id)
+        data = self.papers(exam_id)
+        return ex, G.annotate(ex, data["papers"]), data
+
+
+def _silent_remove(path: str) -> None:
+    try:
+        os.remove(path)
+    except OSError:
+        pass
+
+
+# ---------------------------------------------------------------- okuma kuyruğu
+
+class Reader:
+    """Yüklenen dosyaları arka planda sayfa sayfa okur."""
+
+    def __init__(self, store: Store):
+        self.store = store
+        self.q: queue.Queue = queue.Queue()
+        self.state = {"running": False, "exam": "", "file": "", "page": 0, "pages": 0, "pending": 0}
+        self._lock = threading.Lock()
+        self._thread = threading.Thread(target=self._run, name="okuyucu", daemon=True)
+        self._thread.start()
+
+    def enqueue(self, exam_id: str, name: str) -> None:
+        with self._lock:
+            self.state["pending"] += 1
+        self.q.put((exam_id, name))
+
+    def status(self) -> dict:
+        with self._lock:
+            return dict(self.state)
+
+    def busy(self) -> bool:
+        s = self.status()
+        return s["running"] or s["pending"] > 0
+
+    def wait_idle(self, timeout: float = 600.0) -> bool:
+        t0 = time.time()
+        while time.time() - t0 < timeout:
+            if not self.busy():
+                return True
+            time.sleep(0.05)
+        return False
+
+    def _set(self, **kw) -> None:
+        with self._lock:
+            self.state.update(kw)
+
+    def _run(self) -> None:
+        while True:
+            exam_id, name = self.q.get()
+            self._set(running=True, exam=exam_id, file=name, page=0, pages=0)
+            try:
+                self.read_file(exam_id, name)
+            except Exception as e:  # beklenmeyen hata: dosyayı hatalı işaretle, kuyruğu sürdür
+                traceback.print_exc()
+                try:
+                    with self.store.lock:
+                        data = self.store.papers(exam_id)
+                        if name in data["files"]:
+                            data["files"][name].update(status="hata", error=f"Beklenmeyen hata: {e}")
+                            self.store.save_papers(exam_id, data)
+                except Exception:
+                    pass
+            finally:
+                with self._lock:
+                    self.state["pending"] = max(0, self.state["pending"] - 1)
+                    self.state["running"] = False
+
+    def read_file(self, exam_id: str, name: str) -> None:
+        store = self.store
+        name = safe_name(name)
+        ex = store.load(exam_id)
+        spec = M.form_spec(ex)
+        path = store.upload_path(exam_id, name)
+
+        def file_state(**kw):
+            with store.lock:
+                data = store.papers(exam_id)
+                if name in data["files"]:
+                    data["files"][name].update(**kw)
+                    store.save_papers(exam_id, data)
+
+        file_state(status="okunuyor", error="", read=0, pages=0)
+        n_read = n_pages = 0
+        try:
+            for page_no, total, img in pdfio.iter_pages(path):
+                n_pages = total
+                self._set(page=page_no, pages=total)
+                res = omr.read_page(img, spec)
+                with store.lock:
+                    data = store.papers(exam_id)
+                    if name not in data["files"]:
+                        return  # okuma sırasında dosya silindi
+                    if res.ok:
+                        data["seq"] += 1
+                        pid = f"k{data['seq']:05d}"
+                        with open(store.page_path(exam_id, pid + ".jpg"), "wb") as f:
+                            f.write(omr.encode_view(res.view))
+                        data["papers"].append({
+                            "id": pid, "file": name, "page": page_no,
+                            "student_no": G.clean_student_no(res.student_no),
+                            "no_raw": res.student_no, "name": "",
+                            "answers": res.answers, "status": res.status, "fills": res.fills,
+                            "warnings": res.warnings, "edited": False, "reviewed": False,
+                        })
+                        n_read += 1
+                    elif res.code != "blank":
+                        data["seq"] += 1
+                        image = f"s{data['seq']:05d}.jpg"
+                        h, w = img.shape[:2]
+                        sc = 900.0 / max(h, w)
+                        thumb = cv2.resize(img, None, fx=sc, fy=sc, interpolation=cv2.INTER_AREA) if sc < 1 else img
+                        with open(store.page_path(exam_id, image), "wb") as f:
+                            f.write(omr.encode_view(thumb, 70))
+                        data["problems"].append({"file": name, "page": page_no, "code": res.code,
+                                                 "error": res.error, "image": image})
+                    data["files"][name].update(pages=total, read=n_read)
+                    store.save_papers(exam_id, data)
+        except pdfio.UnsupportedFile as e:
+            file_state(status="hata", error=str(e))
+            return
+        file_state(status="tamam", pages=n_pages, read=n_read)
+
+
+def read_key_file(store: Store, exam_id: str, name: str, content: bytes) -> dict:
+    """Cevap anahtarı dosyasını okur; okunan anahtarı sınava yazar."""
+    ex = store.load(exam_id)
+    spec = M.form_spec(ex, L.KIND_KEY)
+    tmp = store.page_path(exam_id, "anahtar_yukleme" + os.path.splitext(safe_name(name))[1].lower())
+    with open(tmp, "wb") as f:
+        f.write(content)
+    last_error = "Dosyada sayfa bulunamadı."
+    try:
+        for page_no, _total, img in pdfio.iter_pages(tmp):
+            res = omr.read_page(img, spec, accept_any_kind=True)
+            if not res.ok:
+                if res.code != "blank":
+                    last_error = res.error
+                continue
+            with open(store.page_path(exam_id, "anahtar.jpg"), "wb") as f:
+                f.write(omr.encode_view(res.view))
+            key, notes = [], []
+            for q in range(spec.n_questions):
+                a, st = res.answers[q], res.status[q]
+                if len(a) == 1:
+                    key.append(a)
+                    if st == omr.DOUBT:
+                        notes.append(f"{q + 1}. soruda işaret silik; {a} olarak alındı, kontrol edin.")
+                elif len(a) > 1:
+                    key.append("")
+                    notes.append(f"{q + 1}. soruda birden fazla şık işaretli ({', '.join(a)}); boş bırakıldı.")
+                else:
+                    key.append("")
+                    if st == omr.DOUBT:
+                        notes.append(f"{q + 1}. soruda belirsiz işaret var; boş bırakıldı.")
+            with store.lock:
+                ex = store.load(exam_id)
+                ex["key"] = key
+                store.save(exam_id, ex)
+            return {"ok": True, "page": page_no, "key": key, "status": res.status,
+                    "notes": notes + res.warnings, "empty": [q + 1 for q, k in enumerate(key) if not k]}
+    except pdfio.UnsupportedFile as e:
+        last_error = str(e)
+    finally:
+        _silent_remove(tmp)
+    return {"ok": False, "error": last_error}

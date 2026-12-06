@@ -1,0 +1,273 @@
+"""Değerlendirme sonuçlarını Excel dosyasına yazar."""
+from __future__ import annotations
+
+import statistics
+from collections import Counter
+
+import xlsxwriter
+from xlsxwriter.utility import xl_range, xl_rowcol_to_cell
+
+from . import APP_NAME, __version__
+from . import grading as G
+from . import model as M
+
+FONT = "Arial"
+HEAD_ROW = 5          # başlık satırı (0'dan başlar) → Excel'de 6. satır
+SHEET_RESULTS = "Sonuçlar"
+
+
+def _fmt_points(exam: dict) -> str:
+    pts = [float(q.get("points") or 0) for q in exam["questions"]]
+    return "0" if all(abs(p - round(p)) < 1e-9 for p in pts) else "0.00"
+
+
+def export_results(exam: dict, rows: list[dict], path: str, include_absent: bool = True) -> dict:
+    """rows: grading.annotate çıktısı.  Dönen değer: özet bilgiler."""
+    rows = G.sort_rows(rows)
+    n_q = len(exam["questions"])
+    info = exam["info"]
+    key = exam.get("key", [])
+    spec = M.form_spec(exam)
+    numfmt = _fmt_points(exam)
+
+    absent = []
+    if include_absent:
+        have = {r["student_no"] for r in rows}
+        absent = [r for r in exam.get("roster", []) if M.normalize_no(r.get("no")) not in have]
+
+    wb = xlsxwriter.Workbook(path)
+    wb.set_properties({"title": M.exam_title(exam), "author": info.get("ogretim_elemani", ""),
+                       "comments": f"{APP_NAME} {__version__} ile üretildi"})
+    base = {"font_name": FONT, "font_size": 10, "valign": "vcenter"}
+    f = lambda **kw: wb.add_format({**base, **kw})   # noqa: E731
+    f_title = f(bold=True, font_size=14)
+    f_info = f(font_size=10)
+    f_head = f(bold=True, font_color="#FFFFFF", bg_color="#1F4E78", border=1, align="center", text_wrap=True)
+    f_text = f(border=1, border_color="#BFBFBF", num_format="@")
+    f_name = f(border=1, border_color="#BFBFBF")
+    f_num = f(border=1, border_color="#BFBFBF", align="center", num_format=numfmt)
+    f_zero = f(border=1, border_color="#BFBFBF", align="center", num_format=numfmt, font_color="#A6A6A6")
+    f_total = f(border=1, border_color="#BFBFBF", align="center", num_format=numfmt, bold=True, bg_color="#DDEBF7")
+    f_blank = f(border=1, border_color="#BFBFBF", bg_color="#F2F2F2")
+    f_note = f(border=1, border_color="#BFBFBF", font_color="#7F6000", text_wrap=True)
+    f_label = f(bold=True)
+    f_plain = f()
+    f_stat = f(num_format="0.00")
+    f_int = f(num_format="0")
+    f_pct = f(border=1, border_color="#BFBFBF", align="center", num_format="0%")
+    f_cell = f(border=1, border_color="#BFBFBF", align="center")
+    f_ok = f(border=1, border_color="#BFBFBF", align="center", bg_color="#C6EFCE", font_color="#006100")
+    f_bad = f(border=1, border_color="#BFBFBF", align="center", bg_color="#FFC7CE", font_color="#9C0006")
+    f_dbl = f(border=1, border_color="#BFBFBF", align="center", bg_color="#FFEB9C", font_color="#9C5700")
+    f_can = f(border=1, border_color="#BFBFBF", align="center", bg_color="#E7E6E6", font_color="#595959")
+    f_key = f(border=1, border_color="#BFBFBF", align="center", bold=True, bg_color="#DDEBF7")
+    f_keyl = f(border=1, border_color="#BFBFBF", bold=True, bg_color="#DDEBF7")
+
+    # ------------------------------------------------------------ Sonuçlar
+    ws = wb.add_worksheet(SHEET_RESULTS)
+    c_no, c_name, c_q0 = 0, 1, 2
+    c_total = c_q0 + n_q
+    c_note = c_total + 1
+    ders = " – ".join(v for v in (info.get("ders_kodu", "").strip(), info.get("ders_adi", "").strip()) if v)
+    unit = " – ".join(v for v in (info.get("birim", "").strip(), info.get("program", "").strip()) if v)
+    donem = " ".join(v for v in (info.get("akademik_yil", "").strip(), info.get("donem", "").strip()) if v)
+    ws.write(0, 0, "SINAV DEĞERLENDİRME SONUÇLARI", f_title)
+    ws.write(1, 0, f"Ders: {ders or '—'}", f_info)
+    line3 = [f"Sınav: {M.sinav_label(exam) or '—'}", f"Tarih / Saat: {M.date_time_label(exam) or '—'}"]
+    if info.get("derslik", "").strip():
+        line3.append(f"Derslik: {info['derslik'].strip()}")
+    ws.write(2, 0, "     ".join(line3), f_info)
+    line4 = [f"Öğretim Elemanı: {info.get('ogretim_elemani', '').strip() or '—'}"]
+    if donem:
+        line4.append(f"Dönem: {donem}")
+    if unit:
+        line4.append(unit)
+    ws.write(3, 0, "     ".join(line4), f_info)
+
+    ws.set_row(HEAD_ROW, 30)
+    ws.write(HEAD_ROW, c_no, "Öğrenci No", f_head)
+    ws.write(HEAD_ROW, c_name, "Adı Soyadı", f_head)
+    for q in range(n_q):
+        ws.write(HEAD_ROW, c_q0 + q, f"{q + 1}. Soru", f_head)
+    ws.write(HEAD_ROW, c_total, "Toplam Puan", f_head)
+    any_note = bool(absent) or any(_note(r) for r in rows)
+    if any_note:
+        ws.write(HEAD_ROW, c_note, "Açıklama", f_head)
+
+    r0 = HEAD_ROW + 1
+    r = r0
+    for row in rows:
+        ws.write_string(r, c_no, row["student_no"] or "", f_text)
+        ws.write_string(r, c_name, row["name"] or "", f_name)
+        for q in range(n_q):
+            v = row["scores"][q]
+            ws.write_number(r, c_q0 + q, v, f_num if v else f_zero)
+        ws.write_formula(r, c_total, f"=SUM({xl_range(r, c_q0, r, c_total - 1)})", f_total, row["total"])
+        if any_note:
+            ws.write_string(r, c_note, _note(row), f_note)
+        r += 1
+    last_scored = r - 1
+    for a in absent:
+        ws.write_string(r, c_no, M.normalize_no(a.get("no")), f_text)
+        ws.write_string(r, c_name, (a.get("ad") or "").strip(), f_name)
+        for q in range(n_q):
+            ws.write_blank(r, c_q0 + q, None, f_blank)
+        ws.write_blank(r, c_total, None, f_blank)
+        ws.write_string(r, c_note, "Kâğıt yok", f_note)
+        r += 1
+    last = max(r - 1, r0)
+    ws.set_column(c_no, c_no, 16)
+    ws.set_column(c_name, c_name, 30)
+    ws.set_column(c_q0, c_total - 1, 7.5)
+    ws.set_column(c_total, c_total, 12)
+    if any_note:
+        ws.set_column(c_note, c_note, 44)
+    ws.freeze_panes(r0, c_q0)
+    if r > r0:
+        ws.autofilter(HEAD_ROW, 0, last, c_note if any_note else c_total)
+    ws.set_landscape()
+    ws.set_paper(9)
+    ws.fit_to_pages(1, 0)
+    ws.repeat_rows(HEAD_ROW)
+    ws.set_footer(f"&L&8{M.exam_title(exam)}&R&8Sayfa &P / &N")
+
+    # ------------------------------------------------------------ Cevaplar
+    wc = wb.add_worksheet("Cevaplar")
+    wc.set_row(0, 22)
+    wc.write(0, 0, "Öğrenci No", f_head)
+    wc.write(0, 1, "Adı Soyadı", f_head)
+    for q in range(n_q):
+        wc.write(0, 2 + q, q + 1, f_head)
+    for j, title in enumerate(("Doğru", "Yanlış", "Boş")):
+        wc.write(0, 2 + n_q + j, title, f_head)
+    wc.write(1, 0, "", f_keyl)
+    wc.write(1, 1, "CEVAP ANAHTARI", f_keyl)
+    for q in range(n_q):
+        k = key[q] if q < len(key) else ""
+        wc.write(1, 2 + q, "İptal" if k == M.KEY_CANCEL else k, f_key)
+    for j in range(3):
+        wc.write_blank(1, 2 + n_q + j, None, f_key)
+    rr = 2
+    styles = {G.DOGRU: f_ok, G.YANLIS: f_bad, G.CIFT: f_dbl, G.IPTAL: f_can, G.BOS: f_cell, G.ANAHTAR_YOK: f_cell}
+    for row in rows:
+        wc.write_string(rr, 0, row["student_no"] or "", f_text)
+        wc.write_string(rr, 1, row["name"] or "", f_name)
+        for q in range(n_q):
+            a = row["answers"][q] if q < len(row["answers"]) else ""
+            wc.write_string(rr, 2 + q, a, styles[row["marks"][q]])
+        wc.write_number(rr, 2 + n_q, row["dogru"], f_cell)
+        wc.write_number(rr, 3 + n_q, row["yanlis"], f_cell)
+        wc.write_number(rr, 4 + n_q, row["bos"], f_cell)
+        rr += 1
+    wc.set_column(0, 0, 16)
+    wc.set_column(1, 1, 30)
+    wc.set_column(2, 1 + n_q, 5)
+    wc.set_column(2 + n_q, 4 + n_q, 8)
+    wc.freeze_panes(2, 2)
+    wc.write(rr + 1, 1, "Yeşil: doğru   Kırmızı: yanlış   Sarı: birden fazla işaret   Boş hücre: işaretlenmemiş", f_plain)
+    wc.set_landscape()
+    wc.set_paper(9)
+    wc.fit_to_pages(1, 0)
+    wc.repeat_rows(0, 1)
+
+    # ------------------------------------------------------------ Soru Analizi
+    wa = wb.add_worksheet("Soru Analizi")
+    heads = ["Soru", "Tür", "Puan", "Doğru Cevap", "Doğru", "Yanlış", "Boş", "Doğru Oranı", "Şık Dağılımı"]
+    wa.set_row(0, 22)
+    for j, h in enumerate(heads):
+        wa.write(0, j, h, f_head)
+    for q in range(n_q):
+        marks = Counter(row["marks"][q] for row in rows)
+        dist = Counter()
+        for row in rows:
+            for ch in (row["answers"][q] if q < len(row["answers"]) else ""):
+                dist[ch] += 1
+        k = key[q] if q < len(key) else ""
+        d, y, b = marks[G.DOGRU] + marks[G.IPTAL], marks[G.YANLIS] + marks[G.CIFT], marks[G.BOS]
+        rq = q + 1
+        wa.write_number(rq, 0, q + 1, f_cell)
+        wa.write_string(rq, 1, "Doğru–Yanlış" if spec.types[q] == "T" else "Çoktan seçmeli", f_name)
+        wa.write_number(rq, 2, float(exam["questions"][q].get("points") or 0), f_num)
+        wa.write_string(rq, 3, "İptal" if k == M.KEY_CANCEL else k, f_cell)
+        wa.write_number(rq, 4, d, f_cell)
+        wa.write_number(rq, 5, y, f_cell)
+        wa.write_number(rq, 6, b, f_cell)
+        cells = [xl_rowcol_to_cell(rq, c) for c in (4, 5, 6)]
+        tot = d + y + b
+        wa.write_formula(rq, 7, f"=IF(({cells[0]}+{cells[1]}+{cells[2]})>0,{cells[0]}/({cells[0]}+{cells[1]}+{cells[2]}),0)",
+                         f_pct, (d / tot) if tot else 0)
+        wa.write_string(rq, 8, "   ".join(f"{ch}: {dist[ch]}" for ch in spec.options(q)), f_name)
+    wa.set_column(0, 0, 7)
+    wa.set_column(1, 1, 16)
+    wa.set_column(2, 7, 11)
+    wa.set_column(8, 8, 40)
+    wa.freeze_panes(1, 0)
+
+    # ------------------------------------------------------------ Özet
+    wo = wb.add_worksheet("Özet")
+    wo.write(0, 0, "SINAV BİLGİLERİ", f_title)
+    rr = 2
+    for k_, label in M.INFO_FIELDS:
+        val = info.get(k_, "")
+        if k_ == "tarih":
+            val = M.format_date(val)
+        wo.write(rr, 0, label, f_label)
+        wo.write_string(rr, 1, str(val or ""), f_plain)
+        rr += 1
+    wo.write(rr, 0, "Soru Sayısı", f_label)
+    wo.write_number(rr, 1, n_q, f_int)
+    rr += 1
+    wo.write(rr, 0, "Sınavın Toplam Puanı", f_label)
+    wo.write_number(rr, 1, M.total_points(exam), f_stat)
+    rr += 2
+    wo.write(rr, 0, "SONUÇ ÖZETİ", f_title)
+    rr += 2
+    totals = [row["total"] for row in rows]
+    n = len(totals)
+    if n:
+        rng = f"'{SHEET_RESULTS}'!{xl_range(r0, c_total, last_scored, c_total)}"
+        stats = [
+            ("Değerlendirilen Kâğıt", f"=COUNT({rng})", n, f_int),
+            ("Ortalama", f"=AVERAGE({rng})", statistics.fmean(totals), f_stat),
+            ("En Yüksek Puan", f"=MAX({rng})", max(totals), f_stat),
+            ("En Düşük Puan", f"=MIN({rng})", min(totals), f_stat),
+            ("Standart Sapma", f"=IF(COUNT({rng})>1,STDEV({rng}),0)", statistics.stdev(totals) if n > 1 else 0.0, f_stat),
+        ]
+        for label, formula, value, fmt in stats:
+            wo.write(rr, 0, label, f_label)
+            wo.write_formula(rr, 1, formula, fmt, value)
+            rr += 1
+    else:
+        wo.write(rr, 0, "Değerlendirilen Kâğıt", f_label)
+        wo.write_number(rr, 1, 0, f_int)
+        rr += 1
+    if exam.get("roster"):
+        wo.write(rr, 0, "Sınıf Listesindeki Öğrenci", f_label)
+        wo.write_number(rr, 1, len(exam["roster"]), f_int)
+        rr += 1
+        wo.write(rr, 0, "Kâğıdı Olmayan Öğrenci", f_label)
+        wo.write_number(rr, 1, len(absent), f_int)
+        rr += 1
+    wo.set_column(0, 0, 30)
+    wo.set_column(1, 1, 48)
+
+    wb.close()
+    return {
+        "papers": n,
+        "absent": len(absent),
+        "average": statistics.fmean(totals) if n else None,
+        "max": max(totals) if n else None,
+        "min": min(totals) if n else None,
+    }
+
+
+def _note(row: dict) -> str:
+    notes = []
+    for fl in row.get("flags", []):
+        if fl.startswith(("Öğrenci numarası", "Öğrenci numarasında", "Aynı numara", "Numara sınıf")):
+            notes.append(fl)
+    if row.get("needs_review"):
+        rest = [fl for fl in row.get("flags", []) if fl not in notes]
+        if rest:
+            notes.append("Kontrol önerilir: " + "; ".join(rest))
+    return "; ".join(notes)

@@ -1,0 +1,357 @@
+"""Çekirdek testler: form düzeni, okuma, puanlama, Excel ve sunucu uçtan uca."""
+from __future__ import annotations
+
+import io
+import json
+import os
+import sys
+import urllib.request
+
+import cv2
+import numpy as np
+import openpyxl
+import pytest
+
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+os.environ["SINAVDEG_NO_OPEN"] = "1"
+
+from sinavdeg import excel, formpdf, grading, omr, pdfio, roster, server, synth  # noqa: E402
+from sinavdeg import layout as L  # noqa: E402
+from sinavdeg import model as M  # noqa: E402
+from sinavdeg.store import Store  # noqa: E402
+
+
+def test_marker_patterns_match_opencv():
+    d = cv2.aruco.getPredefinedDictionary(cv2.aruco.DICT_4X4_50)
+    for i in range(4):
+        bits = (cv2.aruco.generateImageMarker(d, i, 6, borderBits=1) > 127).astype(int).tolist()
+        assert bits == L.MARKER_BITS[i]
+
+
+def test_strip_roundtrip_and_corruption():
+    spec = L.FormSpec(40, 5, "M" * 30 + "T" * 10, 9, exam_code=1234)
+    bits = spec.strip_bits()
+    assert len(bits) == L.STRIP_BITS
+    info = L.decode_strip(bits)
+    assert info == {"kind": 0, "n_questions": 40, "n_options": 5, "id_digits": 9,
+                    "types_hash": L.types_hash(spec.types), "exam_code": 1234}
+    for i in range(len(bits)):
+        bad = list(bits)
+        bad[i] ^= 1
+        assert L.decode_strip(bad) is None
+
+
+@pytest.mark.parametrize("n,opts,cols,density", [(1, 5, 1, "normal"), (20, 5, 1, "normal"), (40, 5, 2, "normal"),
+                                                (100, 5, 4, "normal"), (101, 5, 4, "sik"), (150, 5, 5, "sik"),
+                                                (125, 4, 5, "normal")])
+def test_layout_fits_page(n, opts, cols, density):
+    lay = L.Layout(L.FormSpec(n, opts, "M" * n, 9))
+    assert lay.n_cols == cols and lay.density.name == density
+    xs = [x for row in lay.answer_bubbles for x, _ in row]
+    ys = [y for row in lay.answer_bubbles for _, y in row]
+    assert min(xs) - lay.radius > L.ANS_X0 and max(xs) + lay.radius < L.ANS_X0 + L.ANS_W + 0.01
+    assert max(ys) + lay.radius < L.STRIP_Y - 2
+    pts = sorted((round(x, 2), round(y, 2)) for row in lay.answer_bubbles for x, y in row)
+    for a, b in zip(pts, pts[1:]):
+        assert a != b
+
+
+def test_capacity_limit():
+    with pytest.raises(ValueError):
+        L.FormSpec(151, 5, "M" * 151, 9)
+    assert L.capacity(5) == 150
+
+
+def _sheet(exam, rng, dpi=200, **kw):
+    spec = M.form_spec(exam)
+    lay = L.Layout(spec)
+    truth = synth.random_answers(spec, rng, blank=0.1, double=0.05)
+    no = synth.random_no(spec.id_digits, rng)
+    img = synth.fill_sheet(synth.render_form(exam, dpi=dpi), lay, dpi, truth, no, rng, **kw)
+    return img, truth, no
+
+
+@pytest.mark.parametrize("n,tf,dpi", [(40, 10, 200), (100, 0, 150), (150, 0, 200), (12, 12, 200)])
+def test_read_scan(n, tf, dpi):
+    rng = np.random.default_rng(n + dpi)
+    exam = synth.demo_exam(n, 5, 9, n_tf=tf)
+    spec = M.form_spec(exam)
+    for _ in range(3):
+        img, truth, no = _sheet(exam, rng, dpi)
+        res = omr.read_page(synth.scan_distort(img, rng), spec)
+        assert res.ok and res.markers == 4
+        assert res.student_no == no
+        assert res.answers == truth
+        assert all(s != omr.DOUBT for s in res.status)
+
+
+def test_read_photo_any_rotation():
+    rng = np.random.default_rng(7)
+    exam = synth.demo_exam(40, 5, 11, n_tf=5)
+    spec = M.form_spec(exam)
+    for rot in range(4):
+        img, truth, no = _sheet(exam, rng)
+        res = omr.read_page(synth.photo_distort(img, rng, rot90=rot, curl_mm=0.8), spec)
+        assert res.ok, res.error
+        assert res.student_no == no and res.answers == truth
+
+
+def test_blank_other_and_mismatch_pages():
+    exam = synth.demo_exam(40, 5, 9)
+    spec = M.form_spec(exam)
+    white = np.full((2339, 1654, 3), 255, np.uint8)
+    assert omr.read_page(white, spec).code == "blank"
+    text = white.copy()
+    for y in range(200, 2000, 60):
+        cv2.putText(text, "Bu bir form degildir " * 3, (100, y), cv2.FONT_HERSHEY_SIMPLEX, 1.0, (0, 0, 0), 2)
+    assert omr.read_page(text, spec).code == "no_form"
+    other = synth.demo_exam(30, 5, 9)
+    res = omr.read_page(synth.render_form(other), spec)
+    assert res.code == "mismatch" and "30 soru" in res.error
+    key_page = synth.render_form(exam, L.KIND_KEY)
+    assert omr.read_page(key_page, spec).code == "key_sheet"
+    assert omr.read_page(key_page, spec, accept_any_kind=True).ok
+
+
+def test_faint_and_double_marks_are_flagged():
+    rng = np.random.default_rng(3)
+    exam = synth.demo_exam(20, 5, 9)
+    spec = M.form_spec(exam)
+    lay = L.Layout(spec)
+    blank = synth.render_form(exam)
+    truth = ["A"] * 20
+    img = synth.fill_sheet(blank, lay, 200, truth, "123456789", rng)
+    k = 200 / 25.4
+    x, y = lay.bubble(4, 2)                                   # 5. soruya ikinci, tam bir işaret
+    synth._pencil(img, x * k, y * k, lay.radius * k, 0.8, rng)
+    x, y = lay.bubble(9, 3)                                   # 10. soruya çarpı
+    synth._pencil(img, x * k, y * k, lay.radius * k, 0.8, rng, "cross")
+    res = omr.read_page(img, spec)
+    assert res.answers[4] == "AC" and res.status[4] == omr.MULTI
+    assert res.status[9] in (omr.DOUBT, omr.MULTI)
+    assert res.answers[0] == "A" and res.status[0] == omr.OK
+
+
+def test_grading_and_cancelled_question():
+    exam = synth.demo_exam(4, 5, 9)
+    exam["key"] = ["A", "B", M.KEY_CANCEL, "D"]
+    for q, p in zip(exam["questions"], (10, 20, 30, 40)):
+        q["points"] = p
+    g = grading.grade(exam, ["A", "C", "", "DE"])
+    assert g["scores"] == [10, 0, 30, 0] and g["total"] == 40
+    assert g["marks"] == ["dogru", "yanlis", "iptal", "cift"]
+    assert (g["dogru"], g["yanlis"], g["bos"]) == (1, 2, 0)
+
+
+def test_roster_parsing():
+    rows = [["Sıra", "Öğrenci No", "Adı", "Soyadı"], [1, 202601001, "Ayşe", "Yılmaz"], [2, "202601002", "Ömer", "Çelik"]]
+    assert roster.rows_to_roster(rows) == [{"no": "202601001", "ad": "Ayşe Yılmaz"}, {"no": "202601002", "ad": "Ömer Çelik"}]
+    assert roster.parse_text("202601001\tAyşe Yılmaz\n202601002\tÖmer Çelik") == roster.rows_to_roster(rows)
+    assert roster.parse_text("202601001 Ayşe Yılmaz\n202601002 Ömer Çelik")[1] == {"no": "202601002", "ad": "Ömer Çelik"}
+    assert roster.parse_text("Numara;Adı Soyadı\n123456;Ali Veli")[0] == {"no": "123456", "ad": "Ali Veli"}
+
+
+def test_form_pdf_variants_render():
+    exam = synth.demo_exam(40, 5, 9, n_tf=10)
+    exam["roster"] = [{"no": "123456789", "ad": "Şule Öztürk"}, {"no": "987654321", "ad": "İsmail Çağlar"}]
+    exam["key"] = ["A"] * 30 + ["D"] * 10
+    assert pdfio.pdf_page_count(formpdf.build_form_pdf(exam)) == 1
+    assert pdfio.pdf_page_count(formpdf.build_form_pdf(exam, students=exam["roster"])) == 2
+    spec = M.form_spec(exam)
+    pages = list(pdfio.render_pdf_pages(formpdf.build_form_pdf(exam, students=exam["roster"])))
+    assert [omr.read_page(p, spec).student_no for p in pages] == ["123456789", "987654321"]
+    keypdf = formpdf.build_form_pdf(exam, L.KIND_KEY, marks=exam["key"])
+    res = omr.read_page(next(pdfio.render_pdf_pages(keypdf)), M.form_spec(exam, L.KIND_KEY))
+    assert res.ok and res.answers == exam["key"]
+
+
+# ------------------------------------------------------------------ uçtan uca (HTTP)
+
+class Client:
+    def __init__(self, srv, app):
+        self.base = f"http://127.0.0.1:{srv.server_address[1]}"
+        self.token = app.token
+
+    def call(self, method, path, body=None, raw=False):
+        data = None
+        if body is not None:
+            data = body if isinstance(body, (bytes, bytearray)) else json.dumps(body).encode("utf-8")
+        req = urllib.request.Request(self.base + path, data=data, method=method)
+        req.add_header("X-SD-Token", self.token)
+        try:
+            with urllib.request.urlopen(req, timeout=120) as r:
+                out = r.read()
+                return out if raw else json.loads(out)
+        except urllib.error.HTTPError as e:
+            return {"_status": e.code, **json.loads(e.read() or b"{}")}
+
+
+@pytest.fixture()
+def client(tmp_path):
+    srv, app = server.make_server(Store(str(tmp_path / "veri")))
+    server.serve_in_thread(srv)
+    c = Client(srv, app)
+    c.app = app
+    yield c
+    srv.shutdown()
+    srv.server_close()
+
+
+def test_end_to_end(client, tmp_path):
+    from urllib.parse import quote
+    c = client
+    assert c.call("GET", "/api/exams")["exams"] == []
+    bad = urllib.request.Request(c.base + "/api/exams")
+    with pytest.raises(urllib.error.HTTPError):
+        urllib.request.urlopen(bad)
+
+    created = c.call("POST", "/api/exams", {"info": {"ders_kodu": "BNK101", "ders_adi": "Bankacılığa Giriş",
+                                                     "sinav_turu": "Ara Sınav", "tarih": "2026-12-06", "saat": "14:00"},
+                                            "n_questions": 25, "n_options": 5, "id_digits": 9})
+    eid = created["id"]
+    exam = created["exam"]
+    qs = exam["questions"]
+    for q in qs[20:]:
+        q["type"] = "T"
+    exam = c.call("PUT", f"/api/exams/{eid}", {"questions": qs})["exam"]
+    assert abs(sum(q["points"] for q in exam["questions"]) - 100) < 1e-6
+
+    assert c.call("GET", f"/api/exams/{eid}/form.pdf?kind=student", raw=True)[:4] == b"%PDF"
+    assert c.call("GET", f"/api/exams/{eid}/form.png?kind=key", raw=True)[:4] == b"\x89PNG"
+    saved = c.call("POST", f"/api/exams/{eid}/form/save?kind=key")
+    assert os.path.isfile(saved["path"]) and saved["name"].endswith(".pdf")
+
+    # cevap anahtarı: şablonu doldurup fotoğraf olarak yükle
+    rng = np.random.default_rng(11)
+    spec = M.form_spec(exam)
+    lay = L.Layout(spec)
+    key = synth.random_answers(spec, rng, blank=0.0)
+    key_img = synth.fill_sheet(synth.render_form(exam, L.KIND_KEY), L.Layout(M.form_spec(exam, L.KIND_KEY)), 200,
+                               key, None, rng)
+    ok, enc = cv2.imencode(".jpg", synth.photo_distort(key_img, rng))
+    out = c.call("POST", f"/api/exams/{eid}/key/upload?name=anahtar.jpg", enc.tobytes())
+    assert out["ok"] and out["key"] == key and out["empty"] == []
+
+    # sınıf listesi
+    students = [(synth.random_no(9, rng), f"Öğrenci {i + 1}") for i in range(8)]
+    text = "\n".join(f"{no}\t{ad}" for no, ad in students)
+    assert c.call("PUT", f"/api/exams/{eid}/roster", {"text": text})["count"] == 8
+
+    # kâğıtlar: 6 öğrenci tek PDF'de (+1 boş sayfa, +1 ilgisiz sayfa), 1 öğrenci fotoğraf
+    blank = synth.render_form(exam)
+    truths, pages = {}, []
+    for no, _ad in students[:6]:
+        ans = synth.random_answers(spec, rng, blank=0.1, double=0.04)
+        truths[no] = ans
+        pages.append(synth.scan_distort(synth.fill_sheet(blank, lay, 200, ans, no, rng), rng))
+    pages.insert(3, np.full_like(blank, 255))
+    junk = np.full_like(blank, 255)
+    for y in range(300, 1800, 70):
+        cv2.putText(junk, "sinav sorulari sayfasi " * 2, (120, y), cv2.FONT_HERSHEY_SIMPLEX, 1.1, (0, 0, 0), 2)
+    pages.append(junk)
+    pdf = synth.images_to_pdf(pages)
+    name = c.call("POST", f"/api/exams/{eid}/papers/upload?name={quote('3. şube tarama.pdf')}", pdf)["name"]
+    no7 = students[6][0]
+    truths[no7] = synth.random_answers(spec, rng)
+    photo = synth.photo_distort(synth.fill_sheet(blank, lay, 200, truths[no7], no7, rng), rng)
+    ok, enc = cv2.imencode(".jpg", photo)
+    c.call("POST", f"/api/exams/{eid}/papers/upload?name=foto.jpg", enc.tobytes())
+    assert c.app.reader.wait_idle(300)
+
+    res = c.call("GET", f"/api/exams/{eid}/papers")
+    assert res["summary"]["papers"] == 7
+    assert [p["code"] for p in res["problems"]] == ["no_form"]
+    assert {f["name"]: (f["status"], f["read"]) for f in res["files"]} == {name: ("tamam", 6), "foto.jpg": ("tamam", 1)}
+    by_no = {r["student_no"]: r for r in res["rows"]}
+    assert set(by_no) == set(truths)
+    exam = c.call("GET", f"/api/exams/{eid}")["exam"]
+    for no, ans in truths.items():
+        row = by_no[no]
+        detail = c.call("GET", f"/api/exams/{eid}/papers/{row['id']}")["paper"]
+        assert detail["answers"] == ans
+        assert abs(detail["total"] - grading.grade(exam, ans)["total"]) < 1e-9
+        assert row["name"].startswith("Öğrenci")
+    assert len(c.call("GET", f"/api/exams/{eid}/page/{res['rows'][0]['id']}.jpg", raw=True)) > 10000
+
+    # elle düzeltme: bir cevabı ve numarayı değiştir
+    pid = by_no[no7]["id"]
+    new_ans = list(truths[no7])
+    new_ans[0] = "B" if new_ans[0] != "B" else "C"
+    upd = c.call("PUT", f"/api/exams/{eid}/papers/{pid}", {"answers": new_ans, "reviewed": True})
+    assert upd["paper"]["answers"] == new_ans and upd["paper"]["edited"]
+
+    # yapı değişikliği kâğıt varken engellenir, puan değişikliği serbest
+    qs2 = exam["questions"] + [{"type": "M", "points": 1}]
+    assert c.call("PUT", f"/api/exams/{eid}", {"questions": qs2})["_status"] == 409
+    qs3 = [dict(q, points=4) for q in exam["questions"]]
+    assert c.call("PUT", f"/api/exams/{eid}", {"questions": qs3})["total_points"] == 100
+
+    # Excel
+    exp = c.call("POST", f"/api/exams/{eid}/export", {"open": False})
+    assert exp["summary"]["papers"] == 7 and exp["summary"]["absent"] == 1
+    wb = openpyxl.load_workbook(exp["path"])
+    ws = wb["Sonuçlar"]
+    head = [cell.value for cell in ws[excel.HEAD_ROW + 1]]
+    assert head[:3] == ["Öğrenci No", "Adı Soyadı", "1. Soru"] and head[26] == "25. Soru" and head[27] == "Toplam Puan"
+    assert ws.cell(excel.HEAD_ROW + 2, 28).value.startswith("=SUM(C7:AA7)")
+    wv = openpyxl.load_workbook(exp["path"], data_only=True)["Sonuçlar"]
+    exam = c.call("GET", f"/api/exams/{eid}")["exam"]
+    truths[no7] = new_ans
+    seen = 0
+    for r in range(excel.HEAD_ROW + 2, wv.max_row + 1):
+        no = wv.cell(r, 1).value
+        if no in truths:
+            g = grading.grade(exam, truths[no])
+            assert [wv.cell(r, 3 + q).value for q in range(25)] == g["scores"]
+            assert wv.cell(r, 28).value == g["total"]
+            seen += 1
+        else:
+            assert wv.cell(r, 29).value == "Kâğıt yok"
+    assert seen == 7
+    assert c.call("GET", f"/api/exams/{eid}/download?name={quote(exp['name'])}", raw=True)[:2] == b"PK"
+
+    # dosyayı sil → kâğıtları da gider
+    c.call("DELETE", f"/api/exams/{eid}/files?name=foto.jpg")
+    assert c.call("GET", f"/api/exams/{eid}/papers")["summary"]["papers"] == 6
+    copy = c.call("POST", f"/api/exams/{eid}/copy")
+    assert copy["id"] != eid and copy["n_papers"] == 0 and copy["exam"]["key"] == [""] * 25
+    assert len(c.call("GET", "/api/exams")["exams"]) == 2
+
+
+def test_window_close_logic():
+    from sinavdeg.launcher import should_exit
+    t = 1000.0
+    # pencere açık, sayfa yoklama gönderiyor → kapanma
+    assert not should_exit(t, t - 60, t - 3, 0.0, False, False)
+    # pencere süreci bitti, son yoklama eski → kapan
+    assert should_exit(t, t - 60, t - 20, 0.0, True, False)
+    # sayfa "kapanıyorum" dedi ve yenilenmedi → kapan; yenilendiyse (yeni yoklama) kapanma
+    assert should_exit(t, t - 60, t - 9, t - 8, False, False)
+    assert not should_exit(t, t - 60, t - 1, 0.0, False, False)
+    # okuma sürerken asla kapanma
+    assert not should_exit(t, t - 60, t - 500, t - 400, True, True)
+    # simge durumunda yoklamalar seyrekleşir (dakikada bir): kapanma
+    assert not should_exit(t, t - 3600, t - 70, 0.0, False, False)
+    assert should_exit(t, t - 3600, t - 300, 0.0, False, False)
+
+
+def test_store_keeps_other_exam_data_separate(tmp_path):
+    store = Store(str(tmp_path))
+    a, _ = store.create_exam({"ders_kodu": "A1"}, 10, 5, 9)
+    b, _ = store.create_exam({"ders_kodu": "B1"}, 12, 4, 7)
+    assert a != b and {e["id"] for e in store.list_exams()} == {a, b}
+    store.delete_exam(a)
+    assert [e["id"] for e in store.list_exams()] == [b]
+    with pytest.raises(Exception):
+        store.load("../" + b)
+
+
+def test_very_faint_sheet_is_flagged_not_silently_blank():
+    rng = np.random.default_rng(21)
+    exam = synth.demo_exam(30, 5, 9)
+    spec = M.form_spec(exam)
+    img, truth, no = _sheet(exam, rng, darkness=(0.18, 0.24))
+    res = omr.read_page(synth.scan_distort(img, rng), spec)
+    assert res.ok and any("silik" in w for w in res.warnings)
+    wrong_unflagged = [q for q, (t, g, s) in enumerate(zip(truth, res.answers, res.status)) if t != g and s != omr.DOUBT]
+    assert len(wrong_unflagged) <= 1

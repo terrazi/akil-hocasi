@@ -1,0 +1,75 @@
+name: Windows kurulum paketi
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: windows-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+
+      - name: Bagimliliklari kur
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt pyinstaller pytest
+          pip freeze
+
+      - name: Testler
+        run: python -m pytest tests -q
+
+      - name: Programi paketle (PyInstaller)
+        run: pyinstaller build/SinavDegerlendirme.spec --noconfirm --distpath dist --workpath build/work
+
+      - name: Paketlenmis programi sina
+        shell: pwsh
+        run: |
+          $out = Join-Path $env:RUNNER_TEMP "sinama.txt"
+          $p = Start-Process -FilePath "dist\SinavDegerlendirme\SinavDegerlendirme.exe" -ArgumentList "--selftest", "--selftest-out", $out -Wait -PassThru
+          if (Test-Path $out) { Get-Content $out -Encoding UTF8 }
+          if ($p.ExitCode -ne 0) { throw "Paketlenmis program sinamayi gecemedi (cikis kodu $($p.ExitCode))" }
+
+      - name: Surum numarasi
+        id: ver
+        shell: pwsh
+        run: |
+          $v = python -c "import sinavdeg; print(sinavdeg.__version__)"
+          "version=$v" >> $env:GITHUB_OUTPUT
+
+      - name: Kurulum dosyasini uret (Inno Setup)
+        shell: pwsh
+        run: |
+          $iscc = Get-ChildItem "C:\Program Files (x86)\Inno Setup*\ISCC.exe" -ErrorAction SilentlyContinue | Select-Object -First 1
+          if (-not $iscc) {
+            choco install innosetup --no-progress -y
+            $iscc = Get-ChildItem "C:\Program Files (x86)\Inno Setup*\ISCC.exe" | Select-Object -First 1
+          }
+          & $iscc.FullName "/DAppVersion=${{ steps.ver.outputs.version }}" build\installer.iss
+          if ($LASTEXITCODE -ne 0) { throw "Inno Setup hata verdi" }
+          Get-Item dist\SinavDegerlendirme-Kurulum.exe
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: SinavDegerlendirme-Kurulum
+          path: dist/SinavDegerlendirme-Kurulum.exe
+          if-no-files-found: error
+
+      - name: Surumu yayimla
+        if: github.ref == 'refs/heads/main'
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $tag = "v${{ steps.ver.outputs.version }}-${{ github.run_number }}"
+          gh release create $tag "dist\SinavDegerlendirme-Kurulum.exe" --title "Sinav Degerlendirme ${{ steps.ver.outputs.version }} (derleme ${{ github.run_number }})" --notes "Kurmak icin SinavDegerlendirme-Kurulum.exe dosyasini indirip calistirin." --latest

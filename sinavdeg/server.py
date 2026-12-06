@@ -1,0 +1,566 @@
+"""Yerel arayüz sunucusu: yalnızca bu bilgisayardan (127.0.0.1) erişilir."""
+from __future__ import annotations
+
+import datetime as _dt
+import json
+import mimetypes
+import os
+import re
+import secrets
+import socket
+import sys
+import threading
+import time
+import traceback
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+from urllib.parse import parse_qs, unquote, urlparse
+
+import cv2
+
+from . import APP_NAME, __version__
+from . import excel, formpdf, grading as G, layout as L, model as M, omr, paths, pdfio, roster
+from .store import Conflict, NotFound, Reader, Store, read_key_file, safe_name
+
+MAX_BODY = 400 * 1024 * 1024
+
+
+class HttpError(Exception):
+    def __init__(self, status: int, message: str):
+        super().__init__(message)
+        self.status = status
+        self.message = message
+
+
+def open_path(path: str) -> bool:
+    """Dosyayı ya da klasörü varsayılan programla açar (yalnızca Windows)."""
+    if os.environ.get("SINAVDEG_NO_OPEN"):
+        return False
+    try:
+        if os.name == "nt":
+            os.startfile(path)  # type: ignore[attr-defined]
+            return True
+    except OSError:
+        return False
+    return False
+
+
+class App:
+    def __init__(self, store: Store, token: str | None = None):
+        self.store = store
+        self.reader = Reader(store)
+        self.token = token or secrets.token_urlsafe(18)
+        self.last_ping = 0.0
+        self.bye_at = 0.0
+        self.started = time.time()
+        self.routes = []
+        r = self.route
+        r("GET", r"/api/ping", self.ping)
+        r("POST", r"/api/bye", self.bye)
+        r("GET", r"/api/app", self.app_info)
+        r("GET", r"/api/exams", self.exams_list)
+        r("POST", r"/api/exams", self.exams_create)
+        r("GET", r"/api/exams/(?P<eid>[^/]+)", self.exam_get)
+        r("PUT", r"/api/exams/(?P<eid>[^/]+)", self.exam_put)
+        r("DELETE", r"/api/exams/(?P<eid>[^/]+)", self.exam_delete)
+        r("POST", r"/api/exams/(?P<eid>[^/]+)/copy", self.exam_copy)
+        r("GET", r"/api/exams/(?P<eid>[^/]+)/form\.pdf", self.form_pdf)
+        r("GET", r"/api/exams/(?P<eid>[^/]+)/form\.png", self.form_png)
+        r("POST", r"/api/exams/(?P<eid>[^/]+)/form/save", self.form_save)
+        r("POST", r"/api/exams/(?P<eid>[^/]+)/key/upload", self.key_upload)
+        r("GET", r"/api/exams/(?P<eid>[^/]+)/key\.jpg", self.key_image)
+        r("POST", r"/api/exams/(?P<eid>[^/]+)/roster/upload", self.roster_upload)
+        r("PUT", r"/api/exams/(?P<eid>[^/]+)/roster", self.roster_put)
+        r("POST", r"/api/exams/(?P<eid>[^/]+)/papers/upload", self.papers_upload)
+        r("GET", r"/api/exams/(?P<eid>[^/]+)/papers", self.papers_list)
+        r("DELETE", r"/api/exams/(?P<eid>[^/]+)/papers", self.papers_clear)
+        r("GET", r"/api/exams/(?P<eid>[^/]+)/papers/(?P<pid>[A-Za-z0-9]+)", self.paper_get)
+        r("PUT", r"/api/exams/(?P<eid>[^/]+)/papers/(?P<pid>[A-Za-z0-9]+)", self.paper_put)
+        r("DELETE", r"/api/exams/(?P<eid>[^/]+)/papers/(?P<pid>[A-Za-z0-9]+)", self.paper_delete)
+        r("DELETE", r"/api/exams/(?P<eid>[^/]+)/files", self.file_delete)
+        r("POST", r"/api/exams/(?P<eid>[^/]+)/files/reread", self.file_reread)
+        r("GET", r"/api/exams/(?P<eid>[^/]+)/page/(?P<name>[A-Za-z0-9_]+\.jpg)", self.page_image)
+        r("POST", r"/api/exams/(?P<eid>[^/]+)/export", self.export)
+        r("GET", r"/api/exams/(?P<eid>[^/]+)/download", self.download)
+        r("POST", r"/api/exams/(?P<eid>[^/]+)/open", self.open_item)
+
+    def route(self, method: str, pattern: str, fn) -> None:
+        self.routes.append((method, re.compile("^" + pattern + "$"), fn))
+
+    # ------------------------------------------------------------ genel
+    def ping(self, rq):
+        self.last_ping = time.time()
+        self.bye_at = 0.0
+        return {"ok": True}
+
+    def bye(self, rq):
+        self.bye_at = time.time()
+        return {"ok": True}
+
+    def app_info(self, rq):
+        return {"name": APP_NAME, "version": __version__, "data_root": self.store.root,
+                "can_open": os.name == "nt" and not os.environ.get("SINAVDEG_NO_OPEN"),
+                "sinav_turleri": M.SINAV_TURLERI, "info_fields": M.INFO_FIELDS,
+                "max_id_digits": L.MAX_ID_DIGITS}
+
+    # ------------------------------------------------------------ sınavlar
+    def exams_list(self, rq):
+        return {"exams": self.store.list_exams()}
+
+    def exams_create(self, rq):
+        body = rq.json()
+        info = dict(body.get("info") or {})
+        recent = self.store.list_exams()
+        if recent:  # birim, program, öğretim elemanı gibi değişmeyen bilgileri son sınavdan al
+            last = self.store.load(recent[0]["id"])["info"]
+            for k in ("birim", "program", "ogretim_elemani", "akademik_yil", "donem"):
+                if not str(info.get(k) or "").strip() and last.get(k):
+                    info[k] = last[k]
+        eid, _ = self.store.create_exam(info=info,
+                                        n_questions=int(body.get("n_questions") or 20),
+                                        n_options=int(body.get("n_options") or 5),
+                                        id_digits=int(body.get("id_digits") or 9))
+        return self._exam_payload(eid)
+
+    def exam_copy(self, rq, eid):
+        ex = self.store.load(eid)
+        base = {k: ex[k] for k in ("info", "n_options", "id_digits", "questions", "roster") if k in ex}
+        base["key"] = [""] * len(ex["questions"])
+        base["uid"] = base["created"] = base["updated"] = ""
+        new_id, _ = self.store.create_exam(base=base)
+        return self._exam_payload(new_id)
+
+    def _exam_payload(self, eid: str) -> dict:
+        ex = self.store.load(eid)
+        spec = M.form_spec(ex)
+        lay = L.Layout(spec)
+        data = self.store.papers(eid)
+        return {
+            "id": eid,
+            "exam": ex,
+            "title": M.exam_title(ex),
+            "layout": lay.to_json(),
+            "capacity": L.capacity(int(ex["n_options"]), M.types_string(ex)),
+            "capacity_mc": L.capacity(int(ex["n_options"]), None),
+            "total_points": M.total_points(ex),
+            "key_problems": M.key_problems(ex),
+            "has_key_image": os.path.isfile(self.store.page_path(eid, "anahtar.jpg")),
+            "n_papers": len(data["papers"]),
+            "folder": self.store.exam_dir(eid),
+        }
+
+    def exam_get(self, rq, eid):
+        return self._exam_payload(eid)
+
+    def exam_put(self, rq, eid):
+        self.store.update_definition(eid, rq.json())
+        return self._exam_payload(eid)
+
+    def exam_delete(self, rq, eid):
+        self.store.delete_exam(eid)
+        return {"ok": True}
+
+    # ------------------------------------------------------------ formlar
+    def _form(self, eid: str, kind: str) -> tuple[bytes, str]:
+        ex = self.store.load(eid)
+        title = M.exam_title(ex)
+        if kind == "key":
+            return formpdf.build_form_pdf(ex, L.KIND_KEY), f"{title} - Cevap Anahtarı Şablonu.pdf"
+        if kind == "filled-key":
+            problems = M.key_problems(ex)
+            if problems:
+                raise HttpError(400, "Cevap anahtarı tamamlanmadan dolu anahtar basılamaz. " + " ".join(problems))
+            marks = ["" if k == M.KEY_CANCEL else k for k in ex["key"]]
+            return formpdf.build_form_pdf(ex, L.KIND_KEY, marks=marks), f"{title} - Cevap Anahtarı.pdf"
+        if kind == "personal":
+            if not ex.get("roster"):
+                raise HttpError(400, "Kişiye özel form için önce sınıf listesini yükleyin.")
+            d = int(ex["id_digits"])
+            bad = [r["no"] for r in ex["roster"] if len(M.normalize_no(r.get("no"))) != d]
+            if bad:
+                raise HttpError(400, f"Sınıf listesindeki {len(bad)} numara {d} haneli değil (ör. {bad[0]}). "
+                                     "Numara hane sayısını listeye göre ayarlayın.")
+            return (formpdf.build_form_pdf(ex, L.KIND_STUDENT, students=ex["roster"]),
+                    f"{title} - Kişiye Özel Cevap Formları.pdf")
+        return formpdf.build_form_pdf(ex, L.KIND_STUDENT), f"{title} - Cevap Formu.pdf"
+
+    def form_pdf(self, rq, eid):
+        pdf, name = self._form(eid, rq.q("kind", "student"))
+        return Raw(pdf, "application/pdf", name, inline=True)
+
+    def form_png(self, rq, eid):
+        kind = rq.q("kind", "student")
+        pdf, _ = self._form(eid, kind if kind in ("student", "key") else "student")
+        img = next(pdfio.render_pdf_pages(pdf, dpi=96))
+        ok, buf = cv2.imencode(".png", img)
+        return Raw(buf.tobytes(), "image/png")
+
+    def form_save(self, rq, eid):
+        pdf, name = self._form(eid, rq.q("kind", "student"))
+        path = _write_out(self.store, eid, name, pdf)
+        return {"name": os.path.basename(path), "path": path, "opened": open_path(path)}
+
+    # ------------------------------------------------------------ cevap anahtarı
+    def key_upload(self, rq, eid):
+        name = rq.q("name", "anahtar.pdf")
+        out = read_key_file(self.store, eid, name, rq.body())
+        if not out.get("ok"):
+            raise HttpError(400, "Cevap anahtarı okunamadı. " + out.get("error", ""))
+        out["exam"] = self._exam_payload(eid)
+        return out
+
+    def key_image(self, rq, eid):
+        return self._send_page(eid, "anahtar.jpg")
+
+    # ------------------------------------------------------------ sınıf listesi
+    def roster_upload(self, rq, eid):
+        name = rq.q("name", "liste.xlsx")
+        try:
+            lst = roster.parse_file(name, rq.body())
+        except ValueError as e:
+            raise HttpError(400, str(e))
+        except Exception as e:
+            raise HttpError(400, f"Sınıf listesi okunamadı: {e}")
+        if not lst:
+            raise HttpError(400, "Dosyada öğrenci numarası bulunamadı. Bir sütunda numaralar, yanında ad soyad olmalı.")
+        return self._set_roster(eid, lst)
+
+    def roster_put(self, rq, eid):
+        body = rq.json()
+        if "text" in body:
+            lst = roster.parse_text(body["text"])
+            if body["text"].strip() and not lst:
+                raise HttpError(400, "Metinde öğrenci numarası bulunamadı. Her satıra numara ve ad soyad yazın.")
+        else:
+            lst = [{"no": M.normalize_no(r.get("no")), "ad": str(r.get("ad") or "").strip()}
+                   for r in body.get("roster", []) if M.normalize_no(r.get("no"))]
+        return self._set_roster(eid, lst)
+
+    def _set_roster(self, eid: str, lst: list[dict]) -> dict:
+        with self.store.lock:
+            ex = self.store.load(eid)
+            ex["roster"] = lst
+            self.store.save(eid, ex)
+        lens = sorted({len(r["no"]) for r in lst})
+        return {"roster": lst, "count": len(lst), "lengths": lens, "exam": self._exam_payload(eid)}
+
+    # ------------------------------------------------------------ kâğıtlar
+    def papers_upload(self, rq, eid):
+        name = self.store.add_upload(eid, rq.q("name", "tarama.pdf"), rq.body())
+        self.reader.enqueue(eid, name)
+        return {"name": name}
+
+    def papers_list(self, rq, eid):
+        ex, rows, data = self.store.rows(eid)
+        rows = G.sort_rows(rows) if rq.q("sort", "no") == "no" else rows
+        slim = [{k: v for k, v in r.items() if k not in ("scores", "marks", "answers", "status")} for r in rows]
+        totals = [r["total"] for r in rows]
+        job = self.reader.status()
+        return {
+            "rows": slim,
+            "problems": data["problems"],
+            "files": [{"name": n, **st} for n, st in data["files"].items()],
+            "job": job if job["exam"] == eid or not job["running"] else {**job, "other": True},
+            "busy": self.reader.busy(),
+            "summary": {
+                "papers": len(rows),
+                "needs_review": sum(1 for r in rows if r["needs_review"]),
+                "average": (sum(totals) / len(totals)) if totals else None,
+                "max": max(totals) if totals else None,
+                "min": min(totals) if totals else None,
+                "total_points": M.total_points(ex),
+                "key_problems": M.key_problems(ex),
+                "roster": len(ex.get("roster", [])),
+            },
+        }
+
+    def papers_clear(self, rq, eid):
+        if self.reader.busy():
+            raise HttpError(409, "Okuma sürüyor; bitince yeniden deneyin.")
+        self.store.clear_papers(eid)
+        return {"ok": True}
+
+    def paper_get(self, rq, eid, pid):
+        ex, rows, data = self.store.rows(eid)
+        for r, p in zip(rows, data["papers"]):
+            if r["id"] == pid:
+                order = [x["id"] for x in G.sort_rows(rows)]
+                review = [x["id"] for x in G.sort_rows(rows) if x["needs_review"]]
+                i = order.index(pid)
+                return {"paper": {**r, "fills": p.get("fills", []), "no_raw": p.get("no_raw", "")},
+                        "key": ex.get("key", []),
+                        "prev": order[i - 1] if i > 0 else "",
+                        "next": order[i + 1] if i + 1 < len(order) else "",
+                        "next_review": next((x for x in review if x != pid), ""),
+                        "position": i + 1, "count": len(order)}
+        raise NotFound("Kâğıt bulunamadı.")
+
+    def paper_put(self, rq, eid, pid):
+        self.store.update_paper(eid, pid, rq.json())
+        return self.paper_get(rq, eid, pid)
+
+    def paper_delete(self, rq, eid, pid):
+        self.store.delete_paper(eid, pid)
+        return {"ok": True}
+
+    def file_delete(self, rq, eid):
+        if self.reader.busy():
+            raise HttpError(409, "Okuma sürüyor; bitince yeniden deneyin.")
+        self.store.remove_file(eid, rq.q("name", ""))
+        return {"ok": True}
+
+    def file_reread(self, rq, eid):
+        if self.reader.busy():
+            raise HttpError(409, "Okuma sürüyor; bitince yeniden deneyin.")
+        name = safe_name(rq.q("name", ""))
+        if not os.path.isfile(self.store.upload_path(eid, name)):
+            raise NotFound("Dosya bulunamadı.")
+        self.store.remove_file(eid, name, keep_upload=True)
+        self.reader.enqueue(eid, name)
+        return {"ok": True}
+
+    def page_image(self, rq, eid, name):
+        return self._send_page(eid, name)
+
+    def _send_page(self, eid: str, name: str):
+        path = self.store.page_path(eid, name)
+        if not os.path.isfile(path):
+            raise NotFound("Görüntü bulunamadı.")
+        with open(path, "rb") as f:
+            return Raw(f.read(), "image/jpeg")
+
+    # ------------------------------------------------------------ rapor
+    def export(self, rq, eid):
+        if self.reader.busy():
+            raise HttpError(409, "Okuma sürüyor; bitince yeniden deneyin.")
+        ex, rows, _ = self.store.rows(eid)
+        problems = M.key_problems(ex)
+        if problems:
+            raise HttpError(400, "Cevap anahtarı eksik olduğu için rapor üretilmedi. " + " ".join(problems))
+        if not rows:
+            raise HttpError(400, "Henüz okunmuş kâğıt yok.")
+        body = rq.json() if rq.length() else {}
+        name = f"{M.exam_title(ex)} - Sonuçlar.xlsx"
+        path = self.store.out_path(eid, name)
+        try:
+            summary = excel.export_results(ex, rows, path, include_absent=bool(body.get("include_absent", True)))
+        except PermissionError:
+            stamp = _dt.datetime.now().strftime("%H.%M.%S")
+            path = self.store.out_path(eid, f"{M.exam_title(ex)} - Sonuçlar {stamp}.xlsx")
+            summary = excel.export_results(ex, rows, path, include_absent=bool(body.get("include_absent", True)))
+        return {"name": os.path.basename(path), "path": path, "summary": summary,
+                "opened": open_path(path) if body.get("open", True) else False}
+
+    def download(self, rq, eid):
+        name = safe_name(rq.q("name", ""))
+        path = self.store.out_path(eid, name)
+        if not os.path.isfile(path):
+            raise NotFound("Dosya bulunamadı.")
+        with open(path, "rb") as f:
+            ctype = mimetypes.guess_type(name)[0] or "application/octet-stream"
+            return Raw(f.read(), ctype, name)
+
+    def open_item(self, rq, eid):
+        body = rq.json() if rq.length() else {}
+        target = self.store.out_path(eid, body["name"]) if body.get("name") else self.store.sub(eid, "cikti")
+        if not os.path.exists(target):
+            raise NotFound("Dosya bulunamadı.")
+        return {"opened": open_path(target), "path": target}
+
+
+def _write_out(store: Store, eid: str, name: str, content: bytes) -> str:
+    path = store.out_path(eid, name)
+    try:
+        with open(path, "wb") as f:
+            f.write(content)
+    except PermissionError:
+        stem, ext = os.path.splitext(name)
+        path = store.out_path(eid, f"{stem} {_dt.datetime.now().strftime('%H.%M.%S')}{ext}")
+        with open(path, "wb") as f:
+            f.write(content)
+    return path
+
+
+class Raw:
+    def __init__(self, data: bytes, ctype: str, filename: str | None = None, inline: bool = False):
+        self.data, self.ctype, self.filename, self.inline = data, ctype, filename, inline
+
+
+class Handler(BaseHTTPRequestHandler):
+    protocol_version = "HTTP/1.1"
+    server_version = "SinavDeg"
+    app: App = None  # type: ignore[assignment]
+
+    def log_message(self, fmt, *args):  # sessiz
+        pass
+
+    # --- istek yardımcıları
+    def q(self, name: str, default: str = "") -> str:
+        v = self._query.get(name)
+        return v[0] if v else default
+
+    def length(self) -> int:
+        try:
+            return int(self.headers.get("Content-Length") or 0)
+        except ValueError:
+            return 0
+
+    def body(self) -> bytes:
+        if self._body is None:
+            n = self.length()
+            if n > MAX_BODY:
+                raise HttpError(413, "Dosya çok büyük (en fazla 400 MB).")
+            self._body = self.rfile.read(n) if n else b""
+        return self._body
+
+    def json(self) -> dict:
+        raw = self.body()
+        if not raw:
+            return {}
+        try:
+            data = json.loads(raw.decode("utf-8"))
+        except (ValueError, UnicodeDecodeError):
+            raise HttpError(400, "Geçersiz istek.")
+        if not isinstance(data, dict):
+            raise HttpError(400, "Geçersiz istek.")
+        return data
+
+    # --- yanıt yardımcıları
+    def _send(self, status: int, data: bytes, ctype: str, extra: dict | None = None):
+        self.send_response(status)
+        self.send_header("Content-Type", ctype)
+        self.send_header("Content-Length", str(len(data)))
+        self.send_header("Cache-Control", "no-store")
+        self.send_header("X-Content-Type-Options", "nosniff")
+        for k, v in (extra or {}).items():
+            self.send_header(k, v)
+        self.end_headers()
+        if self.command != "HEAD":
+            self.wfile.write(data)
+
+    def _json(self, status: int, obj):
+        self._send(status, json.dumps(obj, ensure_ascii=False).encode("utf-8"), "application/json; charset=utf-8")
+
+    def _static(self, path: str) -> bool:
+        if path in ("/", "/index.html"):
+            name = "index.html"
+        elif path.startswith("/static/"):
+            name = os.path.basename(path)
+        else:
+            return False
+        full = os.path.join(paths.web_dir(), name)
+        if not os.path.isfile(full):
+            return False
+        with open(full, "rb") as f:
+            data = f.read()
+        ctype = {".html": "text/html; charset=utf-8", ".js": "text/javascript; charset=utf-8",
+                 ".css": "text/css; charset=utf-8", ".svg": "image/svg+xml", ".png": "image/png",
+                 ".ico": "image/x-icon"}.get(os.path.splitext(name)[1].lower(), "application/octet-stream")
+        self._send(200, data, ctype)
+        return True
+
+    def _handle(self):
+        self._body = None
+        u = urlparse(self.path)
+        self._query = parse_qs(u.query)
+        path = unquote(u.path)
+        try:
+            host = (self.headers.get("Host") or "").split(":")[0]
+            if host not in ("127.0.0.1", "localhost"):
+                raise HttpError(403, "Erişim reddedildi.")
+            if not path.startswith("/api/"):
+                if self.command in ("GET", "HEAD") and self._static(path):
+                    return
+                raise HttpError(404, "Bulunamadı.")
+            token = self.headers.get("X-SD-Token") or self.q("t")
+            if not token or not secrets.compare_digest(token, self.app.token):
+                raise HttpError(403, "Oturum doğrulanamadı; programı yeniden açın.")
+            for method, rx, fn in self.app.routes:
+                if method != self.command:
+                    continue
+                m = rx.match(path)
+                if m:
+                    out = fn(self, **m.groupdict())
+                    if isinstance(out, Raw):
+                        extra = {}
+                        if out.filename:
+                            from urllib.parse import quote
+                            disp = "inline" if out.inline else "attachment"
+                            extra["Content-Disposition"] = f"{disp}; filename*=UTF-8''{quote(out.filename)}"
+                        self._send(200, out.data, out.ctype, extra)
+                    else:
+                        self._json(200, out)
+                    return
+            raise HttpError(404, "Bulunamadı.")
+        except HttpError as e:
+            self._drain()
+            self._json(e.status, {"error": e.message})
+        except NotFound as e:
+            self._drain()
+            self._json(404, {"error": str(e)})
+        except Conflict as e:
+            self._drain()
+            self._json(409, {"error": str(e)})
+        except ValueError as e:
+            self._drain()
+            self._json(400, {"error": str(e)})
+        except (BrokenPipeError, ConnectionResetError):
+            pass
+        except Exception as e:
+            traceback.print_exc()
+            self._drain()
+            try:
+                self._json(500, {"error": f"Beklenmeyen hata: {e}"})
+            except Exception:
+                pass
+
+    def _drain(self):
+        """Okunmamış gövdeyi tüketir ki bağlantı bozulmasın."""
+        try:
+            if self._body is None:
+                n = self.length()
+                if 0 < n <= MAX_BODY:
+                    self.rfile.read(n)
+                elif n > MAX_BODY:
+                    self.close_connection = True
+                self._body = b""
+        except Exception:
+            self.close_connection = True
+
+    do_GET = do_POST = do_PUT = do_DELETE = do_HEAD = _handle
+
+
+class Server(ThreadingHTTPServer):
+    daemon_threads = True
+    allow_reuse_address = False
+
+
+def make_server(store: Store | None = None, port: int = 0, token: str | None = None) -> tuple[Server, App]:
+    store = store or Store(paths.data_root())
+    app = App(store, token)
+    handler = type("BoundHandler", (Handler,), {"app": app})
+    srv = Server(("127.0.0.1", port), handler)
+    return srv, app
+
+
+def server_url(srv: Server, app: App) -> str:
+    return f"http://127.0.0.1:{srv.server_address[1]}/?t={app.token}"
+
+
+def free_port() -> int:
+    s = socket.socket()
+    s.bind(("127.0.0.1", 0))
+    port = s.getsockname()[1]
+    s.close()
+    return port
+
+
+def serve_in_thread(srv: Server) -> threading.Thread:
+    t = threading.Thread(target=srv.serve_forever, name="sunucu", daemon=True)
+    t.start()
+    return t
+
+
+if __name__ == "__main__":  # geliştirme: python -m sinavdeg.server
+    srv, app = make_server(port=int(sys.argv[1]) if len(sys.argv) > 1 else 0)
+    print(server_url(srv, app), flush=True)
+    srv.serve_forever()
