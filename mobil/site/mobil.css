@@ -3,6 +3,10 @@
 html { -webkit-text-size-adjust: 100%; }
 body.mobil { overscroll-behavior-y: none; -webkit-tap-highlight-color: transparent; }
 
+/* dosya seçme alanı gizli ama "yok" değil: bazı telefon tarayıcıları tümüyle gizlenmiş alanı açmaz */
+body.mobil label.btn { position: relative; overflow: hidden; }
+body.mobil label.btn input[type=file] { display: block !important; position: absolute; left: 0; top: 0; width: 1px; height: 1px; opacity: 0; pointer-events: none; }
+
 /* --- açılış ekranı */
 .splash { min-height: 100vh; min-height: 100dvh; display: grid; align-content: center; justify-items: center; gap: 14px; padding: 32px 28px; text-align: center; }
 .splash h1 { font-size: 24px; }

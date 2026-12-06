@@ -58,6 +58,23 @@ uyarısıyla gösterilir.
 
 Sınavlar `Belgeler\Sınav Değerlendirme` klasöründe saklanır.
 
+## Telefon sürümü (iPhone ve Samsung)
+
+Aynı program telefonda tek başına da çalışır: okuma ve hesaplama çekirdeği telefonun tarayıcısının içinde
+çalışır (Pyodide), sınav verisi telefonda kalır, ilk açılıştan sonra internet gerekmez.
+
+- Adres: depo ayarlarından GitHub Pages açıldıktan sonra `https://<kullanıcı>.github.io/<depo>/sinav/`
+  (Settings → Pages → Deploy from a branch → `gh-pages`, `/ (root)`).
+- iPhone: adresi Safari'de açın → Paylaş → **Ana Ekrana Ekle**. Samsung: Chrome'da açın → menü → **Ana ekrana ekle / Uygulamayı yükle**.
+  Uygulamayı hep ana ekrandaki simgeden açın; iPhone'da Safari sekmesi ile ana ekran uygulamasının verisi ayrıdır.
+- Kâğıtlar kamerayla tek tek çekilir ya da telefonun belge tarayıcısıyla yapılan PDF yüklenir.
+- Veriler yalnızca telefonda durduğu için Ayarlar → **Yedek al** ile ara sıra yedek alın. Yedek, bilgisayar
+  sürümüne **Yedekten yükle** ile aktarılabilir (tersi de olur).
+
+Kaynak `mobil/` klasöründedir: `mobil/build.py` siteyi derler, `mobil/test/e2e.mjs` telefon boyutunda Chromium
+ve WebKit'te uçtan uca sınar; `.github/workflows/mobil.yml` her değişiklikte derler, sınar ve `gh-pages`
+dalının `sinav/` klasörüne koyar.
+
 ## Sınırlar
 
 - Program yalnızca kendi ürettiği formu okur. Hazır (matbaa) optik formlar desteklenmez.

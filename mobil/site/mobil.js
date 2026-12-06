@@ -284,12 +284,13 @@ function showFile(name, blob) {
   let canShare = false;
   try { canShare = Boolean(navigator.canShare && navigator.canShare({ files: [file] })); } catch (e) { canShare = false; }
   const pdf = /pdf/i.test(file.type);
+  const standalone = (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches) || navigator.standalone === true;
   const modal = $('#modal');
   modal.innerHTML = `<div class="dialog" role="dialog" aria-modal="true"><h2>Dosya hazır</h2><p class="fname">${esc(name)}</p>
     <div class="sheet">
       ${canShare ? `<button class="btn primary big" data-x="share">${pdf ? 'Paylaş ya da yazdır' : 'Paylaş ya da kaydet'}</button>` : ''}
       <a class="btn big ${canShare ? '' : 'primary'}" data-x="save" href="${url}" download="${esc(name)}">Telefona indir</a>
-      ${pdf ? `<a class="btn big" data-x="open" href="${url}" target="_blank" rel="noopener">Aç</a>` : ''}
+      ${pdf && !standalone ? `<a class="btn big" data-x="open" href="${url}" target="_blank" rel="noopener">Aç</a>` : ''}
       <button class="btn big" data-x="close">Kapat</button></div></div>`;
   const close = () => { modal.innerHTML = ''; };
   modal.querySelector('[data-x=close]').onclick = close;
