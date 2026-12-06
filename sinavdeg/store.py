@@ -330,6 +330,61 @@ class Store:
             self.save_papers(exam_id, data)
             return name
 
+    def begin_file(self, exam_id: str, name: str, pages: int = 0) -> str:
+        """Sayfaları tek tek gönderilecek bir dosyayı kaydeder; benzersiz adını döndürür."""
+        with self.lock:
+            name = safe_name(name)
+            data = self.papers(exam_id)
+            stem, e = os.path.splitext(name)
+            k = 2
+            while name in data["files"]:
+                name = f"{stem} ({k}){e}"
+                k += 1
+            data["files"][name] = {"status": "okunuyor", "pages": int(pages or 0), "read": 0, "error": ""}
+            self.save_papers(exam_id, data)
+            return name
+
+    def read_image(self, exam_id: str, name: str, page_no: int, total: int, img, spec=None) -> dict:
+        """Bir sayfa görüntüsünü okur ve sonucu kaydeder.  Dönen değer: {'code': ..., 'paper': kimlik}."""
+        if spec is None:
+            spec = M.form_spec(self.load(exam_id))
+        res = omr.read_page(img, spec)
+        with self.lock:
+            data = self.papers(exam_id)
+            if name not in data["files"]:
+                return {"code": "removed"}          # okuma sırasında dosya silindi
+            out = {"code": res.code or "ok"}
+            if res.ok:
+                data["seq"] += 1
+                pid = f"k{data['seq']:05d}"
+                with open(self.page_path(exam_id, pid + ".jpg"), "wb") as f:
+                    f.write(omr.encode_view(res.view))
+                data["papers"].append({
+                    "id": pid, "file": name, "page": page_no,
+                    "student_no": G.clean_student_no(res.student_no),
+                    "no_raw": res.student_no, "name": "",
+                    "answers": res.answers, "status": res.status, "fills": res.fills,
+                    "warnings": res.warnings, "edited": False, "reviewed": False,
+                })
+                data["files"][name]["read"] = int(data["files"][name].get("read", 0)) + 1
+                out.update(paper=pid, student_no=G.clean_student_no(res.student_no), warnings=res.warnings)
+            elif res.code != "blank":
+                data["seq"] += 1
+                image = f"s{data['seq']:05d}.jpg"
+                h, w = img.shape[:2]
+                sc = 900.0 / max(h, w)
+                thumb = cv2.resize(img, None, fx=sc, fy=sc, interpolation=cv2.INTER_AREA) if sc < 1 else img
+                with open(self.page_path(exam_id, image), "wb") as f:
+                    f.write(omr.encode_view(thumb, 70))
+                data["problems"].append({"file": name, "page": page_no, "code": res.code,
+                                         "error": res.error, "image": image})
+                out["error"] = res.error
+            data["files"][name]["pages"] = int(total or page_no)
+            if total and page_no >= total:
+                data["files"][name]["status"] = "tamam"
+            self.save_papers(exam_id, data)
+            return out
+
     def rows(self, exam_id: str) -> tuple[dict, list[dict], dict]:
         ex = self.load(exam_id)
         data = self.papers(exam_id)
@@ -445,84 +500,82 @@ class Reader:
                     store.save_papers(exam_id, data)
 
         file_state(status="okunuyor", error="", read=0, pages=0)
-        n_read = n_pages = 0
+        n_pages = 0
         try:
             for page_no, total, img in pdfio.iter_pages(path):
                 n_pages = total
                 self._set(page=page_no, pages=total)
-                res = omr.read_page(img, spec)
-                with store.lock:
-                    data = store.papers(exam_id)
-                    if name not in data["files"]:
-                        return  # okuma sırasında dosya silindi
-                    if res.ok:
-                        data["seq"] += 1
-                        pid = f"k{data['seq']:05d}"
-                        with open(store.page_path(exam_id, pid + ".jpg"), "wb") as f:
-                            f.write(omr.encode_view(res.view))
-                        data["papers"].append({
-                            "id": pid, "file": name, "page": page_no,
-                            "student_no": G.clean_student_no(res.student_no),
-                            "no_raw": res.student_no, "name": "",
-                            "answers": res.answers, "status": res.status, "fills": res.fills,
-                            "warnings": res.warnings, "edited": False, "reviewed": False,
-                        })
-                        n_read += 1
-                    elif res.code != "blank":
-                        data["seq"] += 1
-                        image = f"s{data['seq']:05d}.jpg"
-                        h, w = img.shape[:2]
-                        sc = 900.0 / max(h, w)
-                        thumb = cv2.resize(img, None, fx=sc, fy=sc, interpolation=cv2.INTER_AREA) if sc < 1 else img
-                        with open(store.page_path(exam_id, image), "wb") as f:
-                            f.write(omr.encode_view(thumb, 70))
-                        data["problems"].append({"file": name, "page": page_no, "code": res.code,
-                                                 "error": res.error, "image": image})
-                    data["files"][name].update(pages=total, read=n_read)
-                    store.save_papers(exam_id, data)
+                if store.read_image(exam_id, name, page_no, 0, img, spec)["code"] == "removed":
+                    return
         except pdfio.UnsupportedFile as e:
             file_state(status="hata", error=str(e))
             return
-        file_state(status="tamam", pages=n_pages, read=n_read)
+        file_state(status="tamam", pages=n_pages)
+
+
+class InlineReader:
+    """İş parçacığı olmayan ortamlar (tarayıcı) için: okuma, sayfa geldikçe çağıranın akışında yapılır."""
+
+    def __init__(self, store: Store):
+        self.store = store
+
+    def enqueue(self, exam_id: str, name: str) -> None:
+        raise RuntimeError("Bu ortamda dosyalar sayfa sayfa gönderilir.")
+
+    def status(self) -> dict:
+        return {"running": False, "exam": "", "file": "", "page": 0, "pages": 0, "pending": 0}
+
+    def busy(self) -> bool:
+        return False
+
+    def wait_idle(self, timeout: float = 0.0) -> bool:
+        return True
+
+
+def key_from_image(store: Store, exam_id: str, img, page_no: int = 1) -> dict:
+    """Cevap anahtarı sayfasının görüntüsünü okur; okunan anahtarı sınava yazar."""
+    ex = store.load(exam_id)
+    spec = M.form_spec(ex, L.KIND_KEY)
+    res = omr.read_page(img, spec, accept_any_kind=True)
+    if not res.ok:
+        return {"ok": False, "code": res.code, "error": res.error or "Sayfa okunamadı."}
+    with open(store.page_path(exam_id, "anahtar.jpg"), "wb") as f:
+        f.write(omr.encode_view(res.view))
+    key, notes = [], []
+    for q in range(spec.n_questions):
+        a, st = res.answers[q], res.status[q]
+        if len(a) == 1:
+            key.append(a)
+            if st == omr.DOUBT:
+                notes.append(f"{q + 1}. soruda işaret silik; {a} olarak alındı, kontrol edin.")
+        elif len(a) > 1:
+            key.append("")
+            notes.append(f"{q + 1}. soruda birden fazla şık işaretli ({', '.join(a)}); boş bırakıldı.")
+        else:
+            key.append("")
+            if st == omr.DOUBT:
+                notes.append(f"{q + 1}. soruda belirsiz işaret var; boş bırakıldı.")
+    with store.lock:
+        ex = store.load(exam_id)
+        ex["key"] = key
+        store.save(exam_id, ex)
+    return {"ok": True, "page": page_no, "key": key, "status": res.status,
+            "notes": notes + res.warnings, "empty": [q + 1 for q, k in enumerate(key) if not k]}
 
 
 def read_key_file(store: Store, exam_id: str, name: str, content: bytes) -> dict:
     """Cevap anahtarı dosyasını okur; okunan anahtarı sınava yazar."""
-    ex = store.load(exam_id)
-    spec = M.form_spec(ex, L.KIND_KEY)
     tmp = store.page_path(exam_id, "anahtar_yukleme" + os.path.splitext(safe_name(name))[1].lower())
     with open(tmp, "wb") as f:
         f.write(content)
     last_error = "Dosyada sayfa bulunamadı."
     try:
         for page_no, _total, img in pdfio.iter_pages(tmp):
-            res = omr.read_page(img, spec, accept_any_kind=True)
-            if not res.ok:
-                if res.code != "blank":
-                    last_error = res.error
-                continue
-            with open(store.page_path(exam_id, "anahtar.jpg"), "wb") as f:
-                f.write(omr.encode_view(res.view))
-            key, notes = [], []
-            for q in range(spec.n_questions):
-                a, st = res.answers[q], res.status[q]
-                if len(a) == 1:
-                    key.append(a)
-                    if st == omr.DOUBT:
-                        notes.append(f"{q + 1}. soruda işaret silik; {a} olarak alındı, kontrol edin.")
-                elif len(a) > 1:
-                    key.append("")
-                    notes.append(f"{q + 1}. soruda birden fazla şık işaretli ({', '.join(a)}); boş bırakıldı.")
-                else:
-                    key.append("")
-                    if st == omr.DOUBT:
-                        notes.append(f"{q + 1}. soruda belirsiz işaret var; boş bırakıldı.")
-            with store.lock:
-                ex = store.load(exam_id)
-                ex["key"] = key
-                store.save(exam_id, ex)
-            return {"ok": True, "page": page_no, "key": key, "status": res.status,
-                    "notes": notes + res.warnings, "empty": [q + 1 for q, k in enumerate(key) if not k]}
+            out = key_from_image(store, exam_id, img, page_no)
+            if out["ok"]:
+                return out
+            if out.get("code") != "blank":
+                last_error = out["error"]
     except pdfio.UnsupportedFile as e:
         last_error = str(e)
     finally:

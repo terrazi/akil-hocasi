@@ -793,3 +793,83 @@ def test_heic_photo_if_library_present(tmp_path):
     assert len(pages) == 1
     res = omr.read_page(pages[0][2], M.form_spec(exam))
     assert res.ok and res.answers == truth and res.student_no == no
+
+
+# ------------------------------------------------------------------ tarayıcı içi (telefon) sürümün kullandığı yol
+
+def _rgba(img):
+    return cv2.cvtColor(img, cv2.COLOR_BGR2RGBA).tobytes(), img.shape[1], img.shape[0]
+
+
+def test_inline_app_reads_pages_without_threads(tmp_path):
+    import zipfile
+    app = server.App(Store(str(tmp_path / "veri")), threaded=False)
+
+    def call(method, path, query=None, body=b""):
+        status, ctype, data, name = app.dispatch(method, path, query or {}, body if isinstance(body, bytes) else json.dumps(body).encode())
+        return status, (json.loads(data) if ctype.startswith("application/json") else data), name
+
+    assert call("GET", "/api/app")[1]["web"] is True
+    st, created, _ = call("POST", "/api/exams", body={"info": {"ders_kodu": "MOB1", "sinav_turu": "Ara Sınav"}, "n_questions": 20})
+    eid, exam = created["id"], created["exam"]
+    spec = M.form_spec(exam)
+    lay = L.Layout(spec)
+    rng = np.random.default_rng(8)
+
+    st, pdf, name = call("GET", f"/api/exams/{eid}/form.pdf", {"kind": "student"})
+    assert st == 200 and pdf[:4] == b"%PDF" and name.endswith(".pdf")
+    # kaba hizalama şablonu: tarayıcı boş formu çizip gönderir
+    omr._REFERENCES.clear()
+    assert call("GET", f"/api/exams/{eid}/reference", {"kind": "student"})[1]["have"] is False
+    blank_ref = next(pdfio.render_pdf_pages(pdf, dpi=127))
+    data, w, h = _rgba(cv2.resize(blank_ref, (omr.REF_W, omr.REF_H)))
+    assert call("POST", f"/api/exams/{eid}/reference", {"kind": "student", "w": w, "h": h}, data)[1]["have"]
+    assert call("GET", f"/api/exams/{eid}/reference", {"kind": "student"})[1]["have"] is True
+
+    # cevap anahtarı sayfa olarak
+    key = synth.random_answers(spec, rng, blank=0.0)
+    kimg = synth.fill_sheet(synth.render_form(exam, L.KIND_KEY), L.Layout(M.form_spec(exam, L.KIND_KEY)), 200, key, None, rng)
+    data, w, h = _rgba(synth.photo_distort(kimg, rng, long_side=2400))
+    st, out, _ = call("POST", f"/api/exams/{eid}/key/page", {"w": w, "h": h}, data)
+    assert st == 200 and out["ok"] and out["key"] == key and out["exam"]["exam"]["key"] == key
+
+    # kâğıtlar: aynı adla iki ayrı çekim (telefon kamerası hep "image.jpg" verir) + ilgisiz bir sayfa
+    blank = synth.render_form(exam)
+    truths = {}
+    for i in range(2):
+        fname = call("POST", f"/api/exams/{eid}/papers/begin", {"name": "image.jpg", "pages": 1})[1]["name"]
+        no = synth.random_no(9, rng)
+        truths[no] = synth.random_answers(spec, rng, blank=0.1)
+        data, w, h = _rgba(synth.photo_distort(synth.fill_sheet(blank, lay, 200, truths[no], no, rng), rng, curl_mm=1.0))
+        st, out, _ = call("POST", f"/api/exams/{eid}/papers/page", {"name": fname, "page": 1, "total": 1, "w": w, "h": h}, data)
+        assert st == 200 and out["code"] == "ok" and out["student_no"] == no
+    fname = call("POST", f"/api/exams/{eid}/papers/begin", {"name": "belge.pdf", "pages": 2})[1]["name"]
+    junk = np.full((1200, 900, 3), 255, np.uint8)
+    cv2.putText(junk, "form degil", (100, 600), cv2.FONT_HERSHEY_SIMPLEX, 3, (0, 0, 0), 5)
+    data, w, h = _rgba(junk)
+    assert call("POST", f"/api/exams/{eid}/papers/page", {"name": fname, "page": 1, "total": 2, "w": w, "h": h}, data)[1]["code"] == "no_form"
+    white = np.full((1200, 900, 3), 255, np.uint8)
+    data, w, h = _rgba(white)
+    assert call("POST", f"/api/exams/{eid}/papers/page", {"name": fname, "page": 2, "total": 2, "w": w, "h": h}, data)[1]["code"] == "blank"
+    assert call("POST", f"/api/exams/{eid}/papers/page", {"name": fname, "page": 1, "total": 1, "w": 5, "h": 5}, b"xx")[0] == 400
+
+    st, res, _ = call("GET", f"/api/exams/{eid}/papers")
+    assert res["summary"]["papers"] == 2 and not res["busy"] and len(res["problems"]) == 1
+    assert {f["name"]: (f["status"], f["read"]) for f in res["files"]} == {"image.jpg": ("tamam", 1), "image (2).jpg": ("tamam", 1), "belge.pdf": ("tamam", 0)}
+    for row in res["rows"]:
+        detail = call("GET", f"/api/exams/{eid}/papers/{row['id']}")[1]["paper"]
+        assert detail["answers"] == truths[row["student_no"]]
+    st, exp, _ = call("POST", f"/api/exams/{eid}/export", body={"open": False})
+    assert st == 200
+    st, xlsx, name = call("GET", f"/api/exams/{eid}/download", {"name": exp["name"]})
+    assert xlsx[:2] == b"PK" and name.endswith(".xlsx")
+
+    # yedek al → başka bir (boş) kuruluma geri yükle
+    st, b, _ = call("POST", "/api/backup")
+    st, zdata, zname = call("GET", "/api/backup/download", {"name": b["name"]})
+    assert zdata[:2] == b"PK" and zipfile.ZipFile(io.BytesIO(zdata)).testzip() is None
+    app2 = server.App(Store(str(tmp_path / "yeni")), threaded=False)
+    assert json.loads(app2.dispatch("POST", "/api/backup/restore", {}, zdata)[2])["exams"] == 1
+    assert json.loads(app2.dispatch("GET", f"/api/exams/{eid}/papers", {}, b"")[2])["summary"]["papers"] == 2
+    assert app2.dispatch("POST", "/api/backup/restore", {}, b"zip degil")[0] == 400
+    assert app2.dispatch("GET", "/api/yok", {}, b"")[0] == 404

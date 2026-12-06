@@ -2,7 +2,6 @@
 sayfayı düzeltir, öğrenci numarasını ve cevap işaretlerini çıkarır."""
 from __future__ import annotations
 
-import functools
 from dataclasses import dataclass, field
 
 import cv2
@@ -240,19 +239,48 @@ def _fit_field(pts: np.ndarray, disp: np.ndarray, score: np.ndarray, min_score: 
     return fld, int(keep.sum())
 
 
-@functools.lru_cache(maxsize=6)
-def _reference_dark(spec: L.FormSpec) -> np.ndarray:
-    """Boş formun ideal görüntüsü (koyuluk haritası, yarım çözünürlük)."""
-    from . import formpdf, pdfio
-    from . import model as M
-    exam = M.new_exam(spec.n_questions, spec.n_options, spec.id_digits)
-    for q, t in zip(exam["questions"], spec.types):
-        q["type"] = t
-    pdf = formpdf.build_form_pdf(exam, spec.kind)
-    img = next(pdfio.render_pdf_pages(pdf, dpi=int(round(25.4 * S / 2))))
-    gray = cv2.cvtColor(img, cv2.COLOR_BGR2GRAY)
-    gray = cv2.resize(gray, (CANON_W // 2, CANON_H // 2), interpolation=cv2.INTER_AREA)
-    return 1.0 - gray.astype(np.float32) / 255.0
+_REFERENCES: dict = {}
+REF_W, REF_H = CANON_W // 2, CANON_H // 2
+
+
+def _ref_key(spec: L.FormSpec) -> tuple:
+    return (spec.n_questions, spec.n_options, spec.types, spec.id_digits, spec.kind)
+
+
+def has_reference(spec: L.FormSpec) -> bool:
+    return _ref_key(spec) in _REFERENCES
+
+
+def set_reference(spec: L.FormSpec, image: np.ndarray) -> None:
+    """Boş formun çizilmiş görüntüsünü (gri ya da renkli) şablon olarak kaydeder.
+
+    Masaüstünde şablon PDF'ten kendiliğinden üretilir; tarayıcıda PDF'i çizen taraf burayı çağırır.
+    """
+    gray = image if image.ndim == 2 else cv2.cvtColor(image, cv2.COLOR_BGR2GRAY)
+    if gray.shape != (REF_H, REF_W):
+        gray = cv2.resize(gray, (REF_W, REF_H), interpolation=cv2.INTER_AREA)
+    if len(_REFERENCES) > 12:
+        _REFERENCES.clear()
+    _REFERENCES[_ref_key(spec)] = 1.0 - gray.astype(np.float32) / 255.0
+
+
+def _reference_dark(spec: L.FormSpec) -> np.ndarray | None:
+    """Boş formun ideal görüntüsü (koyuluk haritası, yarım çözünürlük); üretilemezse None."""
+    key = _ref_key(spec)
+    if key in _REFERENCES:
+        return _REFERENCES[key]
+    try:
+        from . import formpdf, pdfio
+        from . import model as M
+        exam = M.new_exam(spec.n_questions, spec.n_options, spec.id_digits)
+        for q, t in zip(exam["questions"], spec.types):
+            q["type"] = t
+        pdf = formpdf.build_form_pdf(exam, spec.kind)
+        img = next(pdfio.render_pdf_pages(pdf, dpi=int(round(25.4 * S / 2))))
+    except Exception:
+        return None                    # PDF çizici yok (tarayıcı): kaba hizalama atlanır
+    set_reference(spec, img)
+    return _REFERENCES[key]
 
 
 def _tile_regions(lay: L.Layout, with_ids: bool) -> list[tuple[float, float, float, float]]:
@@ -268,6 +296,8 @@ def _tile_regions(lay: L.Layout, with_ids: bool) -> list[tuple[float, float, flo
 def _coarse_field(dark: np.ndarray, spec: L.FormSpec, lay: L.Layout, with_ids: bool):
     """Sayfayı boş form şablonuyla karo karo eşleştirip büyük kaymaları (± 4,5 mm) bulur."""
     ref = _reference_dark(spec)
+    if ref is None:
+        return (lambda q: np.zeros((len(q), 2), dtype=np.float32)), 0, 0
     half = cv2.resize(dark, (ref.shape[1], ref.shape[0]), interpolation=cv2.INTER_AREA)
     k = S / 2.0                      # yarım çözünürlükte px/mm
     tile = int(round(20 * k))

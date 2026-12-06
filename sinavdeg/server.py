@@ -22,7 +22,9 @@ import zipfile
 
 from . import excel, formpdf, grades, grading as G, importers, layout as L, model as M, omr, paths, pdfio, reports, roster
 from . import settings as ST
-from .store import Conflict, NotFound, Reader, Store, read_key_file, safe_name
+import numpy as np
+
+from .store import Conflict, InlineReader, NotFound, Reader, Store, key_from_image, read_key_file, safe_name
 
 MAX_BODY = 400 * 1024 * 1024
 
@@ -47,10 +49,50 @@ def open_path(path: str) -> bool:
     return False
 
 
+class Req:
+    """Taşıma katmanından bağımsız istek: tarayıcı içi sürüm sunucuyu ağ olmadan bununla çağırır."""
+
+    def __init__(self, query: dict | None = None, body: bytes = b""):
+        self._query = query or {}
+        self._b = bytes(body or b"")
+
+    def q(self, name: str, default: str = "") -> str:
+        v = self._query.get(name)
+        if isinstance(v, (list, tuple)):
+            v = v[0] if v else None
+        return default if v is None else str(v)
+
+    def length(self) -> int:
+        return len(self._b)
+
+    def body(self) -> bytes:
+        return self._b
+
+    def json(self) -> dict:
+        if not self._b:
+            return {}
+        try:
+            data = json.loads(self._b.decode("utf-8"))
+        except (ValueError, UnicodeDecodeError):
+            raise HttpError(400, "Geçersiz istek.")
+        if not isinstance(data, dict):
+            raise HttpError(400, "Geçersiz istek.")
+        return data
+
+
+def rgba_to_bgr(body: bytes, w: int, h: int) -> np.ndarray:
+    """Tarayıcının çözdüğü ham görüntüyü (RGBA) OpenCV görüntüsüne çevirir."""
+    if w <= 0 or h <= 0 or w * h > 40_000_000 or len(body) != w * h * 4:
+        raise HttpError(400, "Görüntü verisi boyutlarıyla uyuşmuyor.")
+    arr = np.frombuffer(body, dtype=np.uint8).reshape(h, w, 4)
+    return cv2.cvtColor(arr, cv2.COLOR_RGBA2BGR)
+
+
 class App:
-    def __init__(self, store: Store, token: str | None = None):
+    def __init__(self, store: Store, token: str | None = None, threaded: bool = True):
         self.store = store
-        self.reader = Reader(store)
+        self.web = not threaded          # tarayıcı içi sürüm: iş parçacığı yok, dosyalar sayfa sayfa gelir
+        self.reader = Reader(store) if threaded else InlineReader(store)
         self.token = token or secrets.token_urlsafe(18)
         self.last_ping = 0.0
         self.bye_at = 0.0
@@ -76,6 +118,13 @@ class App:
         r("POST", r"/api/exams/(?P<eid>[^/]+)/roster/upload", self.roster_upload)
         r("PUT", r"/api/exams/(?P<eid>[^/]+)/roster", self.roster_put)
         r("POST", r"/api/exams/(?P<eid>[^/]+)/papers/upload", self.papers_upload)
+        r("POST", r"/api/exams/(?P<eid>[^/]+)/papers/begin", self.papers_begin)
+        r("POST", r"/api/exams/(?P<eid>[^/]+)/papers/page", self.papers_page)
+        r("POST", r"/api/exams/(?P<eid>[^/]+)/key/page", self.key_page)
+        r("GET", r"/api/exams/(?P<eid>[^/]+)/reference", self.reference_get)
+        r("POST", r"/api/exams/(?P<eid>[^/]+)/reference", self.reference_post)
+        r("GET", r"/api/backup/download", self.backup_download)
+        r("POST", r"/api/backup/restore", self.backup_restore)
         r("GET", r"/api/exams/(?P<eid>[^/]+)/papers", self.papers_list)
         r("DELETE", r"/api/exams/(?P<eid>[^/]+)/papers", self.papers_clear)
         r("GET", r"/api/exams/(?P<eid>[^/]+)/papers/(?P<pid>[A-Za-z0-9]+)", self.paper_get)
@@ -107,6 +156,33 @@ class App:
     def route(self, method: str, pattern: str, fn) -> None:
         self.routes.append((method, re.compile("^" + pattern + "$"), fn))
 
+    def dispatch(self, method: str, path: str, query: dict | None = None, body: bytes = b"") -> tuple:
+        """Bir isteği ağ olmadan işler.  Dönen değer: (durum, içerik türü, baytlar, dosya adı)."""
+        rq = Req(query, body)
+        try:
+            for m_, rx, fn in self.routes:
+                if m_ != method:
+                    continue
+                m = rx.match(path)
+                if m:
+                    out = fn(rq, **m.groupdict())
+                    if isinstance(out, Raw):
+                        return 200, out.ctype, out.data, out.filename or ""
+                    return 200, "application/json", json.dumps(out, ensure_ascii=False).encode("utf-8"), ""
+            raise HttpError(404, "Bulunamadı.")
+        except HttpError as e:
+            status, message = e.status, e.message
+        except NotFound as e:
+            status, message = 404, str(e)
+        except Conflict as e:
+            status, message = 409, str(e)
+        except ValueError as e:
+            status, message = 400, str(e)
+        except Exception as e:
+            traceback.print_exc()
+            status, message = 500, f"Beklenmeyen hata: {e}"
+        return status, "application/json", json.dumps({"error": message}, ensure_ascii=False).encode("utf-8"), ""
+
     # ------------------------------------------------------------ genel
     def ping(self, rq):
         self.last_ping = time.time()
@@ -118,7 +194,7 @@ class App:
         return {"ok": True}
 
     def app_info(self, rq):
-        return {"name": APP_NAME, "version": __version__, "data_root": self.store.root,
+        return {"name": APP_NAME, "version": __version__, "data_root": self.store.root, "web": self.web,
                 "can_open": os.name == "nt" and not os.environ.get("SINAVDEG_NO_OPEN"),
                 "sinav_turleri": M.SINAV_TURLERI, "unvanlar": M.UNVANLAR, "info_fields": M.INFO_FIELDS,
                 "max_id_digits": L.MAX_ID_DIGITS}
@@ -349,6 +425,45 @@ class App:
         self.reader.enqueue(eid, name)
         return {"name": name}
 
+    def papers_begin(self, rq, eid):
+        """Sayfaları tek tek gönderilecek dosyayı kaydeder (tarayıcı içi sürüm)."""
+        self._optical(eid)
+        return {"name": self.store.begin_file(eid, rq.q("name", "tarama"), int(rq.q("pages", "0") or 0))}
+
+    def _int(self, rq, name: str) -> int:
+        try:
+            return int(rq.q(name, "0") or 0)
+        except ValueError:
+            raise HttpError(400, "Geçersiz istek.")
+
+    def papers_page(self, rq, eid):
+        """Tarayıcının çözdüğü tek sayfayı (ham RGBA) okur."""
+        self._optical(eid)
+        img = rgba_to_bgr(rq.body(), self._int(rq, "w"), self._int(rq, "h"))
+        return self.store.read_image(eid, safe_name(rq.q("name", "tarama")), self._int(rq, "page") or 1,
+                                     self._int(rq, "total"), img)
+
+    def key_page(self, rq, eid):
+        self._optical(eid)
+        img = rgba_to_bgr(rq.body(), self._int(rq, "w"), self._int(rq, "h"))
+        out = key_from_image(self.store, eid, img, self._int(rq, "page") or 1)
+        if out.get("ok"):
+            out["exam"] = self._exam_payload(eid)
+        return out
+
+    def _ref_spec(self, rq, eid):
+        ex = self._optical(eid)
+        return M.form_spec(ex, L.KIND_KEY if rq.q("kind", "student") == "key" else L.KIND_STUDENT)
+
+    def reference_get(self, rq, eid):
+        """Kaba hizalama şablonu hazır mı?  Değilse tarayıcı boş formu çizip gönderir."""
+        return {"have": omr.has_reference(self._ref_spec(rq, eid)), "w": omr.REF_W, "h": omr.REF_H}
+
+    def reference_post(self, rq, eid):
+        spec = self._ref_spec(rq, eid)
+        omr.set_reference(spec, rgba_to_bgr(rq.body(), self._int(rq, "w"), self._int(rq, "h")))
+        return {"have": True}
+
     def papers_list(self, rq, eid):
         ex, rows, data = self.store.rows(eid)
         rows = G.sort_rows(rows) if rq.q("sort", "no") == "no" else rows
@@ -492,8 +607,14 @@ class App:
     def backup(self, rq):
         """Bütün sınav verisini tek zip dosyasına yedekler."""
         root = self.store.root
-        target_dir = os.path.join(os.path.dirname(os.path.abspath(root)), os.path.basename(root) + " Yedekleri")
+        target_dir = self._backup_dir()
         os.makedirs(target_dir, exist_ok=True)
+        if self.web:                               # telefonda eski yedekler yer tutmasın
+            for old in os.listdir(target_dir):
+                try:
+                    os.remove(os.path.join(target_dir, old))
+                except OSError:
+                    pass
         name = f"Yedek {_dt.datetime.now().strftime('%Y-%m-%d %H.%M.%S')}.zip"
         path = os.path.join(target_dir, name)
         count = 0
@@ -508,6 +629,41 @@ class App:
                     count += 1
         return {"name": name, "path": path, "files": count, "size": os.path.getsize(path),
                 "opened": open_path(target_dir)}
+
+    def _backup_dir(self) -> str:
+        root = self.store.root
+        return os.path.join(os.path.dirname(os.path.abspath(root)), os.path.basename(root) + " Yedekleri")
+
+    def backup_download(self, rq):
+        path = os.path.join(self._backup_dir(), safe_name(rq.q("name", "")))
+        if not os.path.isfile(path):
+            raise NotFound("Yedek bulunamadı.")
+        with open(path, "rb") as f:
+            return Raw(f.read(), "application/zip", os.path.basename(path))
+
+    def backup_restore(self, rq):
+        """Yedek zip dosyasını veri klasörüne açar; aynı adlı sınavların üzerine yazar."""
+        import io
+        try:
+            z = zipfile.ZipFile(io.BytesIO(rq.body()))
+        except zipfile.BadZipFile:
+            raise HttpError(400, "Bu dosya geçerli bir yedek (zip) değil.")
+        names = [n for n in z.namelist() if not n.endswith("/")]
+        if not any(n.replace("\\", "/").endswith("/sinav.json") for n in names):
+            raise HttpError(400, "Zip dosyasında sınav verisi bulunamadı; bu bir Sınav Değerlendirme yedeği değil.")
+        root = os.path.abspath(self.store.root)
+        count = 0
+        with self.store.lock:
+            for n in names:
+                rel = n.replace("\\", "/")
+                target = os.path.abspath(os.path.join(root, *rel.split("/")))
+                if not target.startswith(root + os.sep) or ".." in rel.split("/"):
+                    continue
+                os.makedirs(os.path.dirname(target), exist_ok=True)
+                with open(target, "wb") as f:
+                    f.write(z.read(n))
+                count += 1
+        return {"files": count, "exams": len(self.store.list_exams())}
 
     # ------------------------------------------------------------ ders notları
     def _course(self, key: str) -> dict:
