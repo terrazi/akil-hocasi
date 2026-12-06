@@ -1,0 +1,44 @@
+# Sınav Değerlendirme — iPhone uygulaması (imzasız IPA; Sideloadly ile kurulur).
+# Uygulama, telefon sürümünün sitesini (site/ klasörü) içinde taşır ve internet olmadan çalışır.
+name: SinavDegerlendirme
+options:
+  deploymentTarget:
+    iOS: "15.0"
+  createIntermediateGroups: true
+targets:
+  SinavDegerlendirme:
+    type: application
+    platform: iOS
+    sources:
+      - path: Kaynak
+      - path: site
+        type: folder
+        buildPhase: resources
+    info:
+      path: Info.plist
+      properties:
+        CFBundleDisplayName: Sınav
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        LSRequiresIPhoneOS: true
+        UILaunchScreen: {}
+        UIRequiresFullScreen: true
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+        UISupportedInterfaceOrientations~ipad: [UIInterfaceOrientationPortrait, UIInterfaceOrientationLandscapeLeft, UIInterfaceOrientationLandscapeRight]
+        NSCameraUsageDescription: Sınav kâğıtlarını ve cevap anahtarını kamerayla çekip okumak için.
+        NSPhotoLibraryUsageDescription: Galerideki kâğıt fotoğraflarını seçip okumak için.
+        NSPhotoLibraryAddUsageDescription: Üretilen dosyaları kaydetmek için.
+        ITSAppUsesNonExemptEncryption: false
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.terrazi.sinavdegerlendirme
+        PRODUCT_NAME: SinavDegerlendirme
+        MARKETING_VERSION: "1.3.0"
+        CURRENT_PROJECT_VERSION: "1"
+        TARGETED_DEVICE_FAMILY: "1,2"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        SWIFT_VERSION: "5.0"
+        CODE_SIGNING_ALLOWED: "NO"
+        CODE_SIGNING_REQUIRED: "NO"
+        CODE_SIGN_IDENTITY: ""
+        ENABLE_BITCODE: "NO"

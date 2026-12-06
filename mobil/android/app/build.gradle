@@ -1,0 +1,48 @@
+// Sınav Değerlendirme — Android (Samsung) uygulaması.
+// Telefon sürümünün sitesi app/src/main/assets/site klasörüne kopyalanır; uygulama internet olmadan çalışır.
+plugins {
+    id "com.android.application"
+}
+
+def surum = (project.findProperty("surum") ?: "1.0.0").toString()
+def surumKodu = (project.findProperty("surumKodu") ?: "1").toString().toInteger()
+
+android {
+    namespace "com.terrazi.sinavdegerlendirme"
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.terrazi.sinavdegerlendirme"
+        minSdk 26
+        targetSdk 34
+        versionCode surumKodu
+        versionName surum
+    }
+    signingConfigs {
+        // Elle kurulan (mağaza dışı) uygulamanın güncellemeleri aynı anahtarla imzalanmalı; anahtar bu yüzden depoda durur.
+        yayin {
+            storeFile rootProject.file("sinav.keystore")
+            storePassword "sinavdeg"
+            keyAlias "sinav"
+            keyPassword "sinavdeg"
+        }
+    }
+    buildTypes {
+        release {
+            minifyEnabled false
+            signingConfig signingConfigs.yayin
+        }
+    }
+    androidResources {
+        noCompress "wasm", "whl", "zip"
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    implementation "androidx.core:core:1.13.1"
+    implementation "androidx.webkit:webkit:1.11.0"
+}

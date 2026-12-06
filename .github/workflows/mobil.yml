@@ -53,6 +53,13 @@ jobs:
           name: ekran-goruntuleri
           path: calisma/ekran
           if-no-files-found: ignore
+      - name: Site (telefon uygulamaları için)
+        uses: actions/upload-artifact@v4
+        with:
+          name: site
+          path: site
+          include-hidden-files: false
+          retention-days: 3
       - name: Yayımla (gh-pages dalı, sinav/ klasörü)
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -72,3 +79,132 @@ jobs:
           git commit -q -m "Telefon sürümü: ${GITHUB_SHA::7}" || echo "Değişiklik yok"
           git push -q origin gh-pages
           echo "Yayımlandı: https://${GITHUB_REPOSITORY_OWNER}.github.io/${GITHUB_REPOSITORY#*/}/sinav/"
+
+  # ---------------------------------------------------------------- iPhone uygulaması (imzasız IPA; Sideloadly ile kurulur)
+  ios:
+    needs: site
+    runs-on: macos-15
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: site
+          path: mobil/ios/site
+      - name: Proje
+        run: |
+          brew install xcodegen > /dev/null
+          cd mobil/ios
+          SURUM=$(sed -n 's/^__version__ = "\(.*\)"/\1/p' ../../sinavdeg/__init__.py)
+          sed -i '' "s/MARKETING_VERSION: \".*\"/MARKETING_VERSION: \"$SURUM\"/; s/CURRENT_PROJECT_VERSION: \".*\"/CURRENT_PROJECT_VERSION: \"$GITHUB_RUN_NUMBER\"/" project.yml
+          rm -f site/sw.js
+          xcodegen generate
+          xcodebuild -version
+      - name: Benzetici sınaması (uygulama açılır, sınav tanımlar, form üretir)
+        run: |
+          cd mobil/ios
+          xcodebuild -project SinavDegerlendirme.xcodeproj -scheme SinavDegerlendirme -configuration Debug -sdk iphonesimulator \
+            -derivedDataPath sim -destination 'generic/platform=iOS Simulator' CODE_SIGNING_ALLOWED=NO build | tail -3
+          UDID=$(xcrun simctl list devices available -j | python3 -c "import json,sys; d=json.load(sys.stdin)['devices']; print(next(x['udid'] for k in sorted(d, reverse=True) if 'iOS' in k for x in d[k] if 'iPhone' in x['name']))")
+          xcrun simctl boot "$UDID"
+          xcrun simctl bootstatus "$UDID" -b > /dev/null
+          xcrun simctl install "$UDID" sim/Build/Products/Debug-iphonesimulator/SinavDegerlendirme.app
+          xcrun simctl launch "$UDID" com.terrazi.sinavdegerlendirme -sdSelfTest YES
+          for i in $(seq 1 70); do
+            sleep 5
+            C=$(xcrun simctl get_app_container "$UDID" com.terrazi.sinavdegerlendirme data)
+            if [ -f "$C/Documents/sinama.txt" ]; then break; fi
+          done
+          xcrun simctl io "$UDID" screenshot "$GITHUB_WORKSPACE/ekran-ios.png" || true
+          echo "iPhone benzetici sınaması: $(cat "$C/Documents/sinama.txt" 2>/dev/null || echo 'sonuç dosyası yok')"
+          grep -q "^OK " "$C/Documents/sinama.txt"
+      - name: IPA
+        run: |
+          cd mobil/ios
+          xcodebuild -project SinavDegerlendirme.xcodeproj -scheme SinavDegerlendirme -configuration Release -sdk iphoneos \
+            -derivedDataPath cihaz CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" build | tail -3
+          mkdir Payload
+          cp -R cihaz/Build/Products/Release-iphoneos/SinavDegerlendirme.app Payload/
+          zip -qry "$GITHUB_WORKSPACE/SinavDegerlendirme.ipa" Payload
+          ls -la "$GITHUB_WORKSPACE/SinavDegerlendirme.ipa"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ios
+          path: |
+            SinavDegerlendirme.ipa
+            ekran-ios.png
+          if-no-files-found: ignore
+
+  # ---------------------------------------------------------------- Samsung / Android uygulaması (APK)
+  android:
+    needs: site
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: site
+          path: mobil/android/app/src/main/assets/site
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: "8.10.2"
+      - name: APK
+        run: |
+          cd mobil/android
+          rm -f app/src/main/assets/site/sw.js
+          SURUM=$(sed -n 's/^__version__ = "\(.*\)"/\1/p' ../../sinavdeg/__init__.py)
+          gradle --no-daemon -q assembleRelease -Psurum="$SURUM" -PsurumKodu="$GITHUB_RUN_NUMBER"
+          cp app/build/outputs/apk/release/app-release.apk "$GITHUB_WORKSPACE/SinavDegerlendirme.apk"
+          ls -la "$GITHUB_WORKSPACE/SinavDegerlendirme.apk"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: android-apk
+          path: SinavDegerlendirme.apk
+      - name: Öykünücü için KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+      - name: Öykünücü sınaması (uygulama açılır, sınav tanımlar, form üretir)
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 35
+          target: google_apis
+          arch: x86_64
+          disable-animations: true
+          emulator-options: -no-snapshot-save -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -memory 4096
+          script: bash mobil/android/sinama.sh
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: android-ekran
+          path: ekran-android.png
+          if-no-files-found: ignore
+
+  # ---------------------------------------------------------------- kurulum dosyalarını yayımla
+  yayin:
+    needs: [ios, android]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          path: dosyalar
+          merge-multiple: true
+          pattern: "{ios,android-apk,android-ekran}"
+      - name: Sürüm
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          SURUM=$(sed -n 's/^__version__ = "\(.*\)"/\1/p' sinavdeg/__init__.py)
+          ls -la dosyalar
+          gh release create "sinav-degerlendirme-telefon-v${SURUM}-${GITHUB_RUN_NUMBER}" dosyalar/* \
+            --title "Sınav Değerlendirme ${SURUM} – telefon uygulamaları" \
+            --notes "iPhone: SinavDegerlendirme.ipa (Sideloadly ile kurulur). Samsung / Android: SinavDegerlendirme.apk. Uygulamalar internet olmadan çalışır; veriler telefonda kalır." \
+            --target "$GITHUB_SHA" --latest=false
