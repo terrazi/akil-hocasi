@@ -356,6 +356,161 @@ function stepKey() {
     </div>${img || '<div></div>'}</div>${navFoot()}`;
 }
 
+// ---------------------------------------------------------------- kamerayla okuma (USB kamera, belge kamerası, telefon kamerası)
+// Sınav bir kez açılır; kâğıt kameranın altına konur.  Program formun dört köşesini görüp görüntü sabitlenince
+// kareyi kendiliğinden alır, okur ve sıradaki kâğıdı bekler.  Aynı kâğıt iki kez kaydedilmez.
+const CAM = { stream: null, timer: 0, busy: false, probing: false, auto: true, file: '', page: 0, state: 'wait', prev: null, steady: 0, count: 0, last: null, devices: [], deviceId: '', canvas: null, ac: null };
+const camSupported = () => Boolean(navigator.mediaDevices && navigator.mediaDevices.getUserMedia);
+function camDevOptions() {
+  return CAM.devices.map((d, i) => `<option value="${esc(d.deviceId)}" ${d.deviceId === CAM.deviceId ? 'selected' : ''}>${esc(d.label || 'Kamera ' + (i + 1))}</option>`).join('');
+}
+function camStatusHTML() {
+  const head = `<span><b>${CAM.count}</b> kâğıt okundu</span>`, r = CAM.last;
+  if (!r) return head + '<span class="muted">Kâğıdı kameranın altına koyun; dört köşedeki siyah kareler görünsün.</span>';
+  return head + `<span class="${r.kind}">${esc(r.text)}</span>`;
+}
+function cameraHTML() {
+  return `<div class="cam" role="dialog" aria-modal="true" aria-label="Kamerayla okuma">
+    <div class="cam-head"><b>Kamerayla okuma</b>
+      <select id="cam-dev" aria-label="Kamera">${camDevOptions()}</select>
+      <label class="row" style="gap:6px;flex-wrap:nowrap"><input type="checkbox" id="cam-auto" ${CAM.auto ? 'checked' : ''}> Otomatik çek</label>
+      <span class="spacer"></span><button class="btn" data-act="cam-close">Bitir</button></div>
+    <div class="cam-view"><video id="cam-video" playsinline muted></video><div id="cam-guide" class="cam-guide">Kamera açılıyor…</div></div>
+    <div class="cam-foot"><div id="cam-status" class="cam-status">${camStatusHTML()}</div>
+      <button class="btn go" data-act="cam-shot">Çek ve oku</button></div></div>`;
+}
+function camGuide(text, kind) { const g = $('#cam-guide'); if (g) { g.textContent = text; g.className = 'cam-guide ' + (kind || ''); } }
+function beep(ok) {
+  try {
+    const A = window.AudioContext || window.webkitAudioContext;
+    CAM.ac = CAM.ac || new A();
+    const o = CAM.ac.createOscillator(), g = CAM.ac.createGain();
+    o.frequency.value = ok ? 880 : 240; g.gain.value = 0.08;
+    o.connect(g); g.connect(CAM.ac.destination); o.start(); o.stop(CAM.ac.currentTime + (ok ? 0.12 : 0.32));
+  } catch (e) { /* ses yoksa sessiz devam */ }
+}
+function camFrame(maxW) {                      // geçerli kare (ham RGBA); maxW verilirse küçültülmüş
+  const v = $('#cam-video');
+  if (!v || !v.videoWidth) return null;
+  const k = maxW ? Math.min(1, maxW / v.videoWidth) : 1;
+  const w = Math.round(v.videoWidth * k), h = Math.round(v.videoHeight * k);
+  const c = CAM.canvas || (CAM.canvas = document.createElement('canvas'));
+  c.width = w; c.height = h;
+  const ctx = c.getContext('2d', { willReadFrequently: true });
+  ctx.drawImage(v, 0, 0, w, h);
+  return { w, h, blob: new Blob([ctx.getImageData(0, 0, w, h).data.buffer]) };
+}
+function camStopStream() { if (CAM.stream) { CAM.stream.getTracks().forEach((t) => t.stop()); CAM.stream = null; } }
+async function camStart(deviceId) {
+  camStopStream();
+  const video = { width: { ideal: 3840 }, height: { ideal: 2160 } };      // kameranın verebildiği en yüksek çözünürlük
+  if (deviceId) video.deviceId = { exact: deviceId }; else video.facingMode = { ideal: 'environment' };
+  try { CAM.stream = await navigator.mediaDevices.getUserMedia({ audio: false, video }); } catch (e) {
+    const n = e && e.name;
+    throw new Error(n === 'NotAllowedError' ? 'Kamera izni verilmedi. Tarayıcının sorduğu kamera iznine “İzin ver” deyip yeniden deneyin.'
+      : (n === 'NotFoundError' || n === 'OverconstrainedError') ? 'Bağlı kamera bulunamadı. Kamerayı takıp yeniden deneyin.'
+        : n === 'NotReadableError' ? 'Kamera başka bir program tarafından kullanılıyor.' : 'Kamera açılamadı: ' + (e && e.message || e));
+  }
+  const v = $('#cam-video');
+  v.srcObject = CAM.stream;
+  await v.play().catch(() => {});
+  const track = CAM.stream.getVideoTracks()[0];
+  CAM.deviceId = (track.getSettings && track.getSettings().deviceId) || deviceId || '';
+  CAM.devices = (await navigator.mediaDevices.enumerateDevices()).filter((d) => d.kind === 'videoinput');
+  const sel = $('#cam-dev'); if (sel) sel.innerHTML = camDevOptions();
+  CAM.prev = null; CAM.steady = 0; CAM.state = 'wait';
+  camGuide('Form bekleniyor…');
+}
+async function openCamera() {
+  if (!camSupported()) return toast('Bu tarayıcı kameraya erişemiyor.', 'bad');
+  await flushSave();
+  Object.assign(CAM, { busy: false, probing: false, state: 'wait', prev: null, steady: 0, count: 0, last: null, page: 0, file: '' });
+  $('#overlay').innerHTML = cameraHTML();
+  try { await camStart(CAM.deviceId); } catch (e) { $('#overlay').innerHTML = ''; return fail(e); }
+  if (BK && BK.prepare) BK.prepare(S.cur.id).catch(() => {});
+  clearInterval(CAM.timer);
+  CAM.timer = setInterval(camTick, 650);
+}
+async function closeCamera() {
+  clearInterval(CAM.timer); CAM.timer = 0;
+  camStopStream();
+  if (CAM.file) await api('POST', eurl('/papers/end?name=' + encodeURIComponent(CAM.file))).catch(() => {});
+  $('#overlay').innerHTML = '';
+  if (BK) await BK.flush().catch(() => {});
+  try { await loadPapers(); } catch (e) { fail(e); }
+  if (S.step === 5) refreshPapersZone(); else render();
+}
+async function camShot(manual) {
+  if (CAM.busy || !S.cur) return;
+  CAM.busy = true;
+  try {
+    const f = camFrame(0);
+    if (!f) throw new Error('Kamera görüntüsü henüz hazır değil.');
+    camGuide('Okunuyor…', 'busy');
+    if (!CAM.file) {
+      const stamp = new Date().toLocaleString('tr-TR').replace(/[:/]/g, '.');
+      CAM.file = (await api('POST', eurl('/papers/begin?name=' + encodeURIComponent(`Kamera ${stamp}.jpg`) + '&pages=0'))).name;
+    }
+    const out = await api('POST', eurl(`/papers/page?name=${encodeURIComponent(CAM.file)}&page=${CAM.page + 1}&total=0&w=${f.w}&h=${f.h}&dedupe=1&quiet=1&detail=1`), f.blob);
+    if (out.code === 'ok') {
+      CAM.page++; CAM.count++;
+      CAM.last = { kind: out.needs_review ? 'warn' : 'ok',
+        text: `${out.student_no || 'Numara okunamadı'}${out.name ? ' – ' + out.name : ''}${out.booklet ? ' – ' + out.booklet + ' kitapçığı' : ''}: ${fmt(out.total)} puan${out.needs_review ? ' (kontrol gerekli)' : ''}` };
+      beep(true);
+    } else if (out.code === 'duplicate') {
+      CAM.last = { kind: 'warn', text: `Bu kâğıt zaten okundu (${out.student_no || 'numarasız'}); yeniden kaydedilmedi.` };
+      if (manual) beep(false);
+    } else {
+      CAM.last = { kind: 'bad', text: out.code === 'blank' ? 'Görüntüde form yok.' : (out.error || 'Form okunamadı.') };
+      if (manual) beep(false);
+    }
+    CAM.state = 'remove';
+    camGuide(out.code === 'ok' ? 'Okundu — sıradaki kâğıdı koyun' : 'Kâğıdı düzeltip yeniden deneyin', out.code === 'ok' ? 'done' : 'warn');
+  } catch (e) {
+    CAM.last = { kind: 'bad', text: e.message };
+    camGuide('Okunamadı', 'warn');
+  } finally {
+    CAM.busy = false;
+    const st = $('#cam-status'); if (st) st.innerHTML = camStatusHTML();
+  }
+}
+async function camTick() {
+  const v = $('#cam-video');
+  if (!v) { clearInterval(CAM.timer); CAM.timer = 0; camStopStream(); return; }
+  if (CAM.busy || CAM.probing) return;
+  const autoBox = $('#cam-auto');
+  CAM.auto = autoBox ? autoBox.checked : CAM.auto;
+  const f = camFrame(640);
+  if (!f) return;
+  CAM.probing = true;
+  let p;
+  try { p = await api('POST', `/api/camera/probe?w=${f.w}&h=${f.h}`, f.blob); } catch (e) { return; } finally { CAM.probing = false; }
+  if (CAM.busy || !$('#cam-video')) return;
+  const ids = Object.keys(p.centers), prev = CAM.prev;
+  let moved = 1;
+  if (prev) {
+    const common = ids.filter((i) => prev[i]);
+    if (common.length >= 3) moved = Math.max(...common.map((i) => Math.hypot(p.centers[i][0] - prev[i][0], p.centers[i][1] - prev[i][1])));
+  }
+  CAM.prev = ids.length >= 3 ? p.centers : null;
+  if (CAM.state === 'remove') {                 // okunan kâğıt kaldırılana ya da yenisi konana kadar yeniden çekme
+    if (ids.length < 3 || moved > 0.06) { CAM.state = 'wait'; CAM.steady = 0; if (ids.length < 3) camGuide('Sıradaki kâğıdı koyun'); }
+    return;
+  }
+  if (ids.length < 3) { CAM.steady = 0; return camGuide(p.markers ? 'Formun dört köşesi de görünmeli' : 'Form bekleniyor…'); }
+  const ppm = p.span ? p.span * v.videoWidth / p.span_mm : 0;      // tam çözünürlükte milimetre başına piksel
+  if (ppm && ppm < 2.9) { CAM.steady = 0; return camGuide('Görüntü küçük: kâğıdı yaklaştırın ya da uzun kenarı görüntünün uzun kenarına gelecek biçimde çevirin', 'warn'); }
+  if (moved > 0.012) { CAM.steady = 0; return camGuide('Sabit tutun…'); }
+  CAM.steady++;
+  if (!CAM.auto) return camGuide('Hazır — “Çek ve oku”ya basın', 'ready');
+  if (p.markers < 4) return camGuide('Formun dört köşesi de görünmeli');
+  if (CAM.steady >= 2) { CAM.steady = 0; camShot(false); } else camGuide('Sabit tutun…', 'ready');
+}
+document.addEventListener('keydown', (ev) => {       // kamera açıkken boşluk tuşu: çek ve oku
+  if (CAM.timer && ev.code === 'Space' && !['SELECT', 'INPUT', 'BUTTON'].includes(ev.target.tagName)) { ev.preventDefault(); camShot(true); }
+});
+window.addEventListener('pagehide', camStopStream);
+
 // ---------------------------------------------------------------- 4: sınıf listesi
 function stepRoster() {
   const e = ex(), r = e.roster;
@@ -407,14 +562,16 @@ function stepPapers() {
     return `<div class="card"><h2>Sınav kâğıtlarını okutun</h2>
       <p class="lead">Alttaki <b>Kâğıt çek</b> düğmesiyle kâğıtları arka arkaya çekin; hepsi bu sınava eklenir, her kâğıt çekilir çekilmez okunur. Kâğıdı düz ve aydınlık bir yere koyup tam üstünden çekin; dört köşedeki siyah kareler görünmeli. Çok kâğıt varsa telefonun belge tarayıcısıyla tek PDF yapıp buradan yükleyebilirsiniz.</p>
       <div class="drop">
-        <label class="btn big">Dosya ya da galeriden seç<input type="file" data-file="papers" multiple accept="image/*,application/pdf,.pdf" hidden></label></div>
+        <label class="btn big">Dosya ya da galeriden seç<input type="file" data-file="papers" multiple accept="image/*,application/pdf,.pdf" hidden></label>
+        ${camSupported() ? '<button class="btn big" data-act="cam-open">Canlı kamerayla seri oku</button>' : ''}</div>
     </div><div id="pz">${papersZoneHTML()}</div>${navFoot()}
     <div class="snapbar"><label class="btn primary big">Kâğıt çek<input type="file" data-file="papers" accept="image/*" capture="environment" hidden></label></div>`;
   }
   return `<div class="card"><h2>Sınav kâğıtlarını yükleyin</h2>
       <p class="lead">Bütün sınıfı tek PDF olarak, her öğrenciyi ayrı dosya olarak ya da telefonla çekilmiş fotoğraflar olarak yükleyebilirsiniz. Dosyalar yüklenir yüklenmez okunur. Fotoğrafta kâğıdın dört köşesi görünmeli.</p>
       <div class="drop" data-drop="papers"><strong>Taranmış kâğıtları buraya sürükleyin</strong><span class="muted">PDF, JPG, PNG, TIFF — birden fazla dosya seçebilirsiniz</span><br>
-        <label class="btn primary">Dosyaları seç<input type="file" data-file="papers" multiple accept=".pdf,.jpg,.jpeg,.png,.tif,.tiff,.bmp,.webp,.jfif,.heic,.heif" hidden></label></div>
+        <label class="btn primary">Dosyaları seç<input type="file" data-file="papers" multiple accept=".pdf,.jpg,.jpeg,.png,.tif,.tiff,.bmp,.webp,.jfif,.heic,.heif" hidden></label>
+        ${camSupported() ? '<button class="btn" data-act="cam-open" title="USB kamera ya da belge kamerasıyla kâğıtları arka arkaya okutun">Kamera ile oku</button>' : ''}</div>
     </div><div id="pz">${papersZoneHTML()}</div>${navFoot()}`;
 }
 
@@ -547,6 +704,8 @@ function renderReview() {
         </div>
         ${S.rv.booklets ? `<h3>Kitapçık türü</h3><div class="row" style="gap:8px">${Array.from(S.rv.booklets).map((b) => `<button class="bub ${p.booklet === b ? 'on' : ''}" data-act="rv-booklet" data-b="${b}" aria-pressed="${p.booklet === b}" aria-label="${b} kitapçığı">${b}</button>`).join('')}</div>
           ${p.booklet_guessed ? '<p class="muted small" style="margin-top:6px">Kâğıtta kitapçık türü okunamadı; cevaplara en çok uyan seçildi. Doğrusuna dokunun.</p>' : ''}` : ''}
+        ${(S.rv.unmatched || []).length && !p.name_from_roster ? `<label class="f" style="margin-top:10px"><span>Sınıf listesinden seç (kâğıdı henüz eşleşmeyen ${S.rv.unmatched.length} öğrenci)</span>
+          <select id="rv-pick"><option value="">Öğrenciyi seçin…</option>${S.rv.unmatched.map((u) => `<option value="${esc(u.no)}">${esc(u.ad || '—')} – ${esc(u.no)}</option>`).join('')}</select></label>` : ''}
         ${p.suggest_no ? `<div class="notice info" style="margin-top:10px">Sınıf listesinde buna çok yakın bir numara var. <button class="btn small" data-act="rv-suggest" data-no="${esc(p.suggest_no)}">Numarayı ${esc(p.suggest_no)} yap</button></div>` : ''}
         <h3>Cevaplar</h3>
         <p class="muted small" style="margin-bottom:8px">Yeşil: doğru. Kırmızı: yanlış. Sarı: silik ya da şüpheli işaret. Kesikli yeşil: doğru şık. Bir yuvarlağa tıklayarak öğrencinin cevabını değiştirin; işaretli yuvarlağa yeniden tıklarsanız soru boş sayılır.</p>
@@ -1119,6 +1278,9 @@ const A = {
   },
   'rv-suggest': (el) => rvUpdate({ student_no: el.dataset.no }),
   'rv-booklet': (el) => rvUpdate({ booklet: el.dataset.b }),
+  'cam-open': openCamera,
+  'cam-close': closeCamera,
+  'cam-shot': () => camShot(true),
   'rv-done': async () => {
     const cont = S.rvFlagged;
     if (S.rv.paper.flags.length) await rvUpdate({ reviewed: true });
@@ -1210,6 +1372,9 @@ document.addEventListener('change', (ev) => {
   if (t.id === 'qcount') return void setQuestionCount(t.value);
   if (t.id === 'nopt') return void saveNow({ n_options: Number(t.value) });
   if (t.id === 'nbk') return void saveNow({ booklets: Number(t.value) || 1 });
+  if (t.id === 'rv-pick') { if (t.value) rvUpdate({ student_no: t.value }); return; }
+  if (t.id === 'cam-dev') return void camStart(t.value).catch(fail);
+  if (t.id === 'cam-auto') { CAM.auto = t.checked; CAM.steady = 0; return; }
   if (t.id === 'iddig') return void saveNow({ id_digits: Math.max(1, Math.min(S.app.max_id_digits, Number(t.value) || 9)) });
   if (t.id === 'only-review') { S.onlyReview = t.checked; return refreshPapersZone(); }
   if (t.id === 'ext-max' && (ex().scores || []).length) {

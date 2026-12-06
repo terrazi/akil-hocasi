@@ -71,6 +71,17 @@ Sınavlar `Belgeler\Sınav Değerlendirme` klasöründe saklanır.
 - **Kâğıt görüntüleri:** “Excel raporu” adımındaki düğme, okunan kâğıtların görüntülerini “öğrenci no - adı soyadı”
   adıyla sınavın `cikti/Kâğıt Görüntüleri` klasörüne çıkarır (telefonda zip olarak verir).
 
+## Kamerayla seri okuma (USB kamera, belge kamerası)
+
+“Kâğıtlar” adımındaki **Kamera ile oku** düğmesi canlı kamera görüntüsünü açar. Sınav bir kez açılır; kâğıt kameranın
+altına konur. Program formun dört köşe karesini görüp görüntü sabitlenince kareyi kendiliğinden alır, okur, sesle
+bildirir ve sıradaki kâğıdı bekler (“Otomatik çek” kapatılırsa “Çek ve oku” düğmesi ya da boşluk tuşu kullanılır).
+Aynı kâğıt iki kez kaydedilmez. Kâğıdın uzun kenarı görüntünün uzun kenarına gelmeli; en az 1080p kamera, tercihen
+belge kamerası önerilir (görüntü çok küçükse program uyarır). Kamera izni ilk kullanımda bir kez sorulur.
+
+Numarası kodlanmamış ya da listede olmayan kâğıt kaydedilir ve kontrol listesine düşer; inceleme ekranında numara
+yazılabilir ya da **sınıf listesinden** (kâğıdı henüz eşleşmemiş öğrenciler arasından) seçilebilir.
+
 ## Telefon sürümü (iPhone ve Samsung)
 
 Aynı program telefonda tek başına da çalışır: okuma ve hesaplama çekirdeği telefonun tarayıcısının içinde

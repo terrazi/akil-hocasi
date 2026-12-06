@@ -125,6 +125,7 @@ class App:
         r("GET", r"/api/exams/(?P<eid>[^/]+)/images\.zip", self.images_zip)
         r("POST", r"/api/exams/(?P<eid>[^/]+)/papers/page", self.papers_page)
         r("POST", r"/api/exams/(?P<eid>[^/]+)/papers/end", self.papers_end)
+        r("POST", r"/api/camera/probe", self.camera_probe)
         r("POST", r"/api/exams/(?P<eid>[^/]+)/key/page", self.key_page)
         r("GET", r"/api/exams/(?P<eid>[^/]+)/reference", self.reference_get)
         r("POST", r"/api/exams/(?P<eid>[^/]+)/reference", self.reference_post)
@@ -524,8 +525,34 @@ class App:
         """Tarayıcının çözdüğü tek sayfayı (ham RGBA) okur."""
         self._optical(eid)
         img = rgba_to_bgr(rq.body(), self._int(rq, "w"), self._int(rq, "h"))
-        return self.store.read_image(eid, safe_name(rq.q("name", "tarama")), self._int(rq, "page") or 1,
-                                     self._int(rq, "total"), img)
+        out = self.store.read_image(eid, safe_name(rq.q("name", "tarama")), self._int(rq, "page") or 1,
+                                    self._int(rq, "total"), img, dedupe=bool(rq.q("dedupe", "")),
+                                    keep_problem=not rq.q("quiet", ""))
+        if out.get("paper") and rq.q("detail", ""):     # kamerayla okumada sonuç hemen gösterilir
+            _ex, rows, _data = self.store.rows(eid)
+            row = next((r for r in rows if r["id"] == out["paper"]), None)
+            if row:
+                out.update(name=row["name"], total=row["total"], booklet=row.get("booklet", ""),
+                           needs_review=row["needs_review"], flags=row["flags"])
+        return out
+
+    def camera_probe(self, rq):
+        """Canlı kamera görüntüsünün küçültülmüş karesinde formun köşe karelerini arar.
+
+        Arayüz bununla formun görüş alanında ve sabit olduğunu anlar; okuma tam çözünürlüklü kareyle yapılır."""
+        img = rgba_to_bgr(rq.body(), self._int(rq, "w"), self._int(rq, "h"))
+        gray = cv2.cvtColor(img, cv2.COLOR_BGR2GRAY)
+        found = omr.detect_markers(gray)
+        h, w = gray.shape[:2]
+        centers = {str(i): [round(float(np.mean(c[:, 0])) / w, 4), round(float(np.mean(c[:, 1])) / h, 4)]
+                   for i, c in ((i, np.asarray(c, dtype=np.float32).reshape(-1, 2)) for i, c in found.items())}
+        span = 0.0                                  # üst iki karenin arası (181 mm), kare genişliğine oranla
+        for a, b in (("0", "1"), ("3", "2")):
+            if a in centers and b in centers:
+                span = float(np.hypot((centers[a][0] - centers[b][0]) * w, (centers[a][1] - centers[b][1]) * h)) / max(w, 1)
+                break
+        return {"markers": len(found), "centers": centers, "span": round(span, 4),
+                "span_mm": L.PAGE_W - 2 * L.MARKER_EDGE - L.MARKER_SIZE}
 
     def papers_end(self, rq, eid):
         self.store.end_file(eid, rq.q("name", ""), rq.q("error", ""))
@@ -587,6 +614,13 @@ class App:
         self.store.clear_papers(eid)
         return {"ok": True}
 
+    @staticmethod
+    def _unmatched(ex: dict, rows: list[dict]) -> list[dict]:
+        """Sınıf listesinde olup henüz hiçbir kâğıtla eşleşmemiş öğrenciler (numarası okunamayan kâğıda seçmek için)."""
+        have = {r["student_no"] for r in rows}
+        out = [{"no": M.normalize_no(s.get("no")), "ad": (s.get("ad") or "").strip()} for s in ex.get("roster", [])]
+        return sorted((s for s in out if s["no"] and s["no"] not in have), key=lambda s: (M.fold(s["ad"]), s["no"]))
+
     def paper_get(self, rq, eid, pid):
         ex, rows, data = self.store.rows(eid)
         for r, p in zip(rows, data["papers"]):
@@ -597,6 +631,7 @@ class App:
                 return {"paper": {**r, "fills": p.get("fills", []), "no_raw": p.get("no_raw", "")},
                         "key": M.key_for(ex, r.get("booklet", "")),
                         "booklets": M.booklet_letters(ex),
+                        "unmatched": self._unmatched(ex, rows),
                         "prev": order[i - 1] if i > 0 else "",
                         "next": order[i + 1] if i + 1 < len(order) else "",
                         "next_review": next((x for x in review if x != pid), ""),
@@ -1118,10 +1153,19 @@ class Server(ThreadingHTTPServer):
     allow_reuse_address = False
 
 
+PREFERRED_PORTS = range(47611, 47621)      # adres her açılışta aynı kalsın: tarayıcı kamera iznini hatırlar
+
+
 def make_server(store: Store | None = None, port: int = 0, token: str | None = None) -> tuple[Server, App]:
     store = store or Store(paths.data_root())
     app = App(store, token)
     handler = type("BoundHandler", (Handler,), {"app": app})
+    if port == 0 and not os.environ.get("SINAVDEG_RANDOM_PORT"):
+        for p in PREFERRED_PORTS:
+            try:
+                return Server(("127.0.0.1", p), handler), app
+            except OSError:
+                continue
     srv = Server(("127.0.0.1", port), handler)
     return srv, app
 

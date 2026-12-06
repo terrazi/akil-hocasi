@@ -363,8 +363,12 @@ class Store:
                 f["error"] = str(error or "")[:300]
                 self.save_papers(exam_id, data)
 
-    def read_image(self, exam_id: str, name: str, page_no: int, total: int, img, spec=None) -> dict:
-        """Bir sayfa görüntüsünü okur ve sonucu kaydeder.  Dönen değer: {'code': ..., 'paper': kimlik}."""
+    def read_image(self, exam_id: str, name: str, page_no: int, total: int, img, spec=None,
+                   dedupe: bool = False, keep_problem: bool = True) -> dict:
+        """Bir sayfa görüntüsünü okur ve sonucu kaydeder.  Dönen değer: {'code': ..., 'paper': kimlik}.
+
+        dedupe: kamerayla seri okumada aynı kâğıt iki kez çekilirse (aynı numara ve aynı işaretler) ikincisi
+        kaydedilmez, 'duplicate' döner."""
         if spec is None:
             spec = M.form_spec(self.load(exam_id))
         res = omr.read_page(img, spec)
@@ -373,6 +377,12 @@ class Store:
             if name not in data["files"]:
                 return {"code": "removed"}          # okuma sırasında dosya silindi
             out = {"code": res.code or "ok"}
+            if res.ok and dedupe:
+                no = G.clean_student_no(res.student_no)
+                for old in data["papers"]:
+                    if (old.get("file") == name and old.get("answers") == res.answers and any(res.answers)
+                            and (old.get("no_raw") == res.student_no or old.get("student_no") == no)):
+                        return {"code": "duplicate", "paper": old["id"], "student_no": old.get("student_no", "")}
             if res.ok:
                 data["seq"] += 1
                 pid = f"k{data['seq']:05d}"
@@ -388,6 +398,8 @@ class Store:
                 })
                 data["files"][name]["read"] = int(data["files"][name].get("read", 0)) + 1
                 out.update(paper=pid, student_no=G.clean_student_no(res.student_no), warnings=res.warnings)
+            elif res.code != "blank" and not keep_problem:
+                return {"code": res.code, "error": res.error}       # kamera denemesi: okunamayan kare kaydedilmez
             elif res.code != "blank":
                 data["seq"] += 1
                 image = f"s{data['seq']:05d}.jpg"

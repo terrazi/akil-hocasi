@@ -1008,3 +1008,69 @@ def test_old_forms_still_read_after_upgrade(tmp_path):
     assert res.ok and res.answers == ans and res.booklet == "" and res.booklet_status == ""
     rows = grading.annotate(dict(ex, key=ans), [{"id": "k1", "answers": ans, "student_no": "123456789", "status": ["ok"] * 20}])
     assert rows[0]["booklet"] == "" and rows[0]["dogru"] == sum(1 for a in ans if a)
+
+
+# ------------------------------------------------------------------ kamerayla seri okuma ve listeden eşleştirme
+
+def test_camera_probe_dedupe_and_roster_pick(tmp_path):
+    app = server.App(Store(str(tmp_path / "veri")), threaded=False)
+
+    def call(method, path, query=None, body=b""):
+        status, ctype, data, name = app.dispatch(method, path, query or {}, body if isinstance(body, bytes) else json.dumps(body).encode())
+        return status, (json.loads(data) if ctype.startswith("application/json") else data)
+
+    st, created = call("POST", "/api/exams", body={"info": {"ders_kodu": "KAM1"}, "n_questions": 20})
+    eid, ex = created["id"], created["exam"]
+    spec, lay = M.form_spec(ex), L.Layout(M.form_spec(ex))
+    rng = np.random.default_rng(12)
+    key = synth.random_answers(spec, rng, blank=0.0)
+    call("PUT", f"/api/exams/{eid}", body={"key": key})
+    call("PUT", f"/api/exams/{eid}/roster", body={"roster": [{"no": "202600001", "ad": "Zehra Ak"}, {"no": "202600002", "ad": "Ali Can"},
+                                                                {"no": "202600003", "ad": "Çağla Öz"}]})
+    blank = synth.render_form(ex)
+
+    def cam_frame(sheet, w=1280, h=720):           # masada yatay duran kâğıdın kamera karesi
+        bg = np.full((h, w, 3), (70, 95, 120), np.uint8)
+        if sheet is not None:
+            rot = cv2.rotate(sheet, cv2.ROTATE_90_CLOCKWISE)
+            k = (h * 0.93) / rot.shape[0]
+            small = cv2.resize(rot, None, fx=k, fy=k, interpolation=cv2.INTER_AREA)
+            y0, x0 = (h - small.shape[0]) // 2, (w - small.shape[1]) // 2
+            bg[y0:y0 + small.shape[0], x0:x0 + small.shape[1]] = small
+        return bg
+
+    ans1 = synth.random_answers(spec, rng, blank=0.1)
+    f1 = cam_frame(synth.fill_sheet(blank, lay, 200, ans1, "202600002", rng))
+    # küçültülmüş karede köşe kareleri bulunur; boş masada bulunmaz
+    small = cv2.resize(f1, (640, 360), interpolation=cv2.INTER_AREA)
+    data, w, h = _rgba(small)
+    st, pr = call("POST", "/api/camera/probe", {"w": w, "h": h}, data)
+    assert st == 200 and pr["markers"] == 4 and abs(pr["span"] * 1280 / pr["span_mm"] - 0.93 * 720 / 210) < 0.15      # mm başına piksel
+    data, w, h = _rgba(cv2.resize(cam_frame(None), (640, 360)))
+    assert call("POST", "/api/camera/probe", {"w": w, "h": h}, data)[1]["markers"] == 0
+
+    name = call("POST", f"/api/exams/{eid}/papers/begin", {"name": "Kamera 1.jpg", "pages": 0})[1]["name"]
+    q = {"name": name, "page": 1, "total": 0, "dedupe": "1", "quiet": "1", "detail": "1"}
+    data, w, h = _rgba(f1)
+    st, out = call("POST", f"/api/exams/{eid}/papers/page", dict(q, w=w, h=h), data)
+    assert out["code"] == "ok" and out["student_no"] == "202600002" and out["name"] == "Ali Can"
+    assert abs(out["total"] - grading.grade(dict(ex, key=key), ans1)["total"]) < 1e-6
+    # aynı kâğıt yeniden çekilirse kaydedilmez
+    st, dup = call("POST", f"/api/exams/{eid}/papers/page", dict(q, page=2, w=w, h=h), data)
+    assert dup["code"] == "duplicate" and dup["paper"] == out["paper"]
+    # form olmayan kare sessizce geçilir (okunamayan sayfa olarak kaydedilmez)
+    data, w, h = _rgba(cam_frame(None))
+    st, none = call("POST", f"/api/exams/{eid}/papers/page", dict(q, page=2, w=w, h=h), data)
+    assert none["code"] in ("blank", "no_form")
+    # numarası kodlanmamış kâğıt: kaydedilir, uyarılır, sınıf listesinden seçilerek eşleştirilir
+    ans2 = synth.random_answers(spec, rng, blank=0.1)
+    data, w, h = _rgba(cam_frame(synth.fill_sheet(blank, lay, 200, ans2, "", rng)))
+    st, out2 = call("POST", f"/api/exams/{eid}/papers/page", dict(q, page=2, w=w, h=h), data)
+    assert out2["code"] == "ok" and out2["needs_review"] and any("numarası okunamadı" in f for f in out2["flags"])
+    call("POST", f"/api/exams/{eid}/papers/end", {"name": name})
+    st, P = call("GET", f"/api/exams/{eid}/papers")
+    assert len(P["rows"]) == 2 and not P["problems"] and P["files"][0]["status"] == "tamam" and P["summary"]["needs_review"] == 1
+    st, d = call("GET", f"/api/exams/{eid}/papers/{out2['paper']}")
+    assert [u["no"] for u in d["unmatched"]] == ["202600003", "202600001"]          # ada göre sıralı, eşleşen öğrenci listede yok
+    st, d = call("PUT", f"/api/exams/{eid}/papers/{out2['paper']}", body={"student_no": "202600003"})
+    assert d["paper"]["name"] == "Çağla Öz" and not d["paper"]["needs_review"] and [u["no"] for u in d["unmatched"]] == ["202600001"]
