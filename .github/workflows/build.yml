@@ -2,7 +2,7 @@ name: Windows kurulum paketi
 
 on:
   push:
-    branches: [main]
+    branches: [main, sinav-degerlendirme]
   workflow_dispatch:
 
 permissions:
@@ -67,10 +67,11 @@ jobs:
           if-no-files-found: error
 
       - name: Surumu yayimla
-        if: github.ref == 'refs/heads/main'
+        if: github.ref == 'refs/heads/main' || github.ref == 'refs/heads/sinav-degerlendirme'
         shell: pwsh
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          $tag = "v${{ steps.ver.outputs.version }}-${{ github.run_number }}"
-          gh release create $tag "dist\SinavDegerlendirme-Kurulum.exe" --title "Sinav Degerlendirme ${{ steps.ver.outputs.version }} (derleme ${{ github.run_number }})" --notes "Kurmak icin SinavDegerlendirme-Kurulum.exe dosyasini indirip calistirin." --latest
+          $tag = "sinav-degerlendirme-v${{ steps.ver.outputs.version }}-${{ github.run_number }}"
+          $latest = "${{ github.ref == 'refs/heads/main' && '--latest' || '--latest=false' }}"
+          gh release create $tag "dist\SinavDegerlendirme-Kurulum.exe" --target "${{ github.sha }}" --title "Sinav Degerlendirme ${{ steps.ver.outputs.version }} (derleme ${{ github.run_number }})" --notes "Sinav Degerlendirme programinin Windows kurulum dosyasi. Kurmak icin SinavDegerlendirme-Kurulum.exe dosyasini indirip calistirin." $latest
