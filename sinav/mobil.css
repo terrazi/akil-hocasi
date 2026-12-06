@@ -131,3 +131,12 @@ body:not(:has([data-act="new-exam"])) #hint { display: none; }          /* yaln�
   .thumbs { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
   .thumb img { height: 130px; }
 }
+
+/* seri çekim: “Kâğıt çek” düğmesi ekranın altında sabit durur, sonuç bildirimleri üstte görünür */
+.snapbar { position: fixed; left: 10px; right: 10px; bottom: calc(10px + env(safe-area-inset-bottom)); z-index: 12; }
+.snapbar .btn { width: 100%; box-shadow: 0 6px 18px rgba(20, 33, 61, .28); }
+body.mobil:has(.snapbar) .main { padding-bottom: 150px; }
+body.mobil:has(#overlay:not(:empty)) .snapbar { display: none; }
+@media (max-width: 760px) {
+  #toasts { top: calc(10px + env(safe-area-inset-top)); bottom: auto; }
+}

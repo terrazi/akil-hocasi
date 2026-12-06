@@ -238,3 +238,9 @@ input[type=search] { width: 100%; padding: 8px 10px; border: 1px solid var(--lin
   .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+
+/* ayarlar: form şablonu */
+.logo-slot { display: grid; gap: 8px; justify-items: start; }
+.logo-slot img, .logo-empty { width: 112px; height: 112px; object-fit: contain; border: 1px solid var(--line); border-radius: 8px; background: #fff; }
+.logo-empty { display: grid; place-items: center; color: var(--muted); font-size: 13px; }
+textarea[data-sf] { min-height: 0; font-family: inherit; font-size: inherit; }
