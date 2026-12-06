@@ -384,7 +384,8 @@ async function main() {
     return bootFail('Uygulama başlatılamadı', (e && e.message || String(e)) + ' İnternet bağlantınızı denetleyip yeniden deneyin.');
   }
   try { if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {}); } catch (e) { /* yok say */ }
-  window.SD_BACKEND = { api, raw, blobUrl, download, readKey, readPapers, flush, info, heap: () => heap };
+  window.SD_BACKEND = { api, raw, blobUrl, download, readKey, readPapers, flush, info, heap: () => heap,
+    prepare: (eid) => ensureReference(eid, 'student') };
   new MutationObserver(resolveImages).observe(document.body, { childList: true, subtree: true });
   document.addEventListener('visibilitychange', () => { if (document.hidden) flush().catch(() => {}); });
   window.addEventListener('pagehide', () => { flush().catch(() => {}); });
