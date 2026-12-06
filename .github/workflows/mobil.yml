@@ -1,0 +1,74 @@
+name: Telefon sürümü
+
+# Telefon (iPhone / Samsung) sürümünü derler, telefon boyutunda gerçek tarayıcı motorlarında uçtan uca sınar
+# ve sınama geçerse gh-pages dalının sinav/ klasörüne yayımlar.
+on:
+  push:
+    branches: [sinav-degerlendirme]
+    paths: ["mobil/**", "sinavdeg/**", ".github/workflows/mobil.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: telefon-surumu
+  cancel-in-progress: true
+
+jobs:
+  site:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Bağımlılıklar
+        run: |
+          python -m pip install -q -r requirements.txt
+          mkdir -p calisma && cd calisma
+          npm init -y > /dev/null
+          npm install --silent pyodide@314.0.8 pdfjs-dist playwright
+          npx playwright install --with-deps chromium webkit > /dev/null
+          node -e "for (const p of ['pyodide','pdfjs-dist','playwright']) console.log(p, require(p + '/package.json').version)"
+      - name: Siteyi derle
+        run: |
+          python mobil/pyodide_indir.py --npm calisma/node_modules/pyodide --out calisma/pyodide numpy opencv-python pillow
+          python mobil/build.py --out site --pdfjs calisma/node_modules/pdfjs-dist --pyodide calisma/pyodide
+          du -sh site site/pyodide
+      - name: Sınama verisi (doldurulmuş anahtar ve kâğıtlar)
+        run: python mobil/test/hazirla.py calisma/veri
+      - name: Uçtan uca sınama (Chromium = Samsung, WebKit = iPhone)
+        env:
+          SD_NODE_MODULES: ${{ github.workspace }}/calisma/node_modules
+        run: node mobil/test/e2e.mjs --dir site --fx calisma/veri --shots calisma/ekran
+      - name: Ekran görüntüleri
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ekran-goruntuleri
+          path: calisma/ekran
+          if-no-files-found: ignore
+      - name: Yayımla (gh-pages dalı, sinav/ klasörü)
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          mkdir yayin && cd yayin
+          git init -q -b gh-pages
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git remote add origin "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          if git fetch -q --depth 1 origin gh-pages 2>/dev/null; then git reset -q --hard FETCH_HEAD; fi
+          rm -rf sinav && cp -r ../site sinav
+          touch .nojekyll
+          if [ ! -f index.html ]; then
+            printf '%s\n' '<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8"><meta http-equiv="refresh" content="0; url=sinav/"><title>Sınav Değerlendirme</title></head><body><p><a href="sinav/">Sınav Değerlendirme — telefon sürümü</a></p></body></html>' > index.html
+          fi
+          git add -A
+          git commit -q -m "Telefon sürümü: ${GITHUB_SHA::7}" || echo "Değişiklik yok"
+          git push -q origin gh-pages
+          echo "Yayımlandı: https://${GITHUB_REPOSITORY_OWNER}.github.io/${GITHUB_REPOSITORY#*/}/sinav/"

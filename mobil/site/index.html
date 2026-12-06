@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="tr" translate="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="google" content="notranslate">
+<meta name="theme-color" content="#EEF1F6">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Sınav">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<title>Sınav Değerlendirme</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="app.css">
+<link rel="stylesheet" href="mobil.css">
+</head>
+<body class="mobil">
+<div id="hint"></div>
+<div id="root">
+  <div class="splash">
+    <img src="icon.svg" alt="" width="72" height="72">
+    <h1>Sınav Değerlendirme</h1>
+    <p id="boot-text" class="muted">Açılıyor…</p>
+    <div class="bar"><i id="boot-bar"></i></div>
+    <p id="boot-note" class="muted small">İlk açılışta program telefona indirilir; sonraki açılışlarda internet gerekmez.</p>
+  </div>
+</div>
+<div id="overlay"></div>
+<div id="modal"></div>
+<div id="toasts" aria-live="polite"></div>
+<noscript><p style="padding:24px">Bu uygulama için tarayıcıda JavaScript açık olmalıdır.</p></noscript>
+<script src="mobil.js"></script>
+</body>
+</html>

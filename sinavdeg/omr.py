@@ -264,19 +264,24 @@ def set_reference(spec: L.FormSpec, image: np.ndarray) -> None:
     _REFERENCES[_ref_key(spec)] = 1.0 - gray.astype(np.float32) / 255.0
 
 
+def reference_pdf(spec: L.FormSpec) -> bytes:
+    """Kaba hizalamada şablon olarak kullanılan, başlık bilgisi boş formun PDF'i."""
+    from . import formpdf
+    from . import model as M
+    exam = M.new_exam(spec.n_questions, spec.n_options, spec.id_digits)
+    for q, t in zip(exam["questions"], spec.types):
+        q["type"] = t
+    return formpdf.build_form_pdf(exam, spec.kind)
+
+
 def _reference_dark(spec: L.FormSpec) -> np.ndarray | None:
     """Boş formun ideal görüntüsü (koyuluk haritası, yarım çözünürlük); üretilemezse None."""
     key = _ref_key(spec)
     if key in _REFERENCES:
         return _REFERENCES[key]
     try:
-        from . import formpdf, pdfio
-        from . import model as M
-        exam = M.new_exam(spec.n_questions, spec.n_options, spec.id_digits)
-        for q, t in zip(exam["questions"], spec.types):
-            q["type"] = t
-        pdf = formpdf.build_form_pdf(exam, spec.kind)
-        img = next(pdfio.render_pdf_pages(pdf, dpi=int(round(25.4 * S / 2))))
+        from . import pdfio
+        img = next(pdfio.render_pdf_pages(reference_pdf(spec), dpi=int(round(25.4 * S / 2))))
     except Exception:
         return None                    # PDF çizici yok (tarayıcı): kaba hizalama atlanır
     set_reference(spec, img)

@@ -2,6 +2,9 @@
 /* Sınav Değerlendirme — arayüz */
 
 const TOKEN = new URLSearchParams(location.search).get('t') || '';
+const BK = window.SD_BACKEND || null;      // telefon sürümü: arka uç tarayıcının içinde çalışır, ağ yoktur
+const ICON = BK ? 'icon.svg' : '/static/icon.svg';
+const BLANK = 'data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==';
 const $ = (sel, el = document) => el.querySelector(sel);
 const $$ = (sel, el = document) => Array.from(el.querySelectorAll(sel));
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -18,6 +21,7 @@ const S = {
 
 // ---------------------------------------------------------------- sunucu
 async function api(method, path, body) {
+  if (BK) return BK.api(method, path, body);
   const opt = { method, headers: { 'X-SD-Token': TOKEN } };
   if (body instanceof Blob) opt.body = body;
   else if (body !== undefined) { opt.body = JSON.stringify(body); opt.headers['Content-Type'] = 'application/json'; }
@@ -30,6 +34,9 @@ async function api(method, path, body) {
 const ex = () => S.cur.exam;
 const eurl = (p) => `/api/exams/${S.cur.id}${p}`;
 const withToken = (u) => u + (u.includes('?') ? '&' : '?') + 't=' + encodeURIComponent(TOKEN);
+const imgAttr = (u) => (BK ? `src="${BLANK}" data-sd-src="${esc(u)}"` : `src="${withToken(u)}"`);
+const dlLink = (u, label) => (BK ? `<button class="btn" data-act="dl" data-url="${esc(u)}">${label}</button>` : `<a class="btn" href="${withToken(u)}">${label}</a>`);
+const pathLine = (x) => (BK ? '' : `<br><span class="small">${esc(x.path)}</span>`);
 
 function toast(msg, kind = '') {
   const el = document.createElement('div');
@@ -119,8 +126,8 @@ function homeHTML() {
       <button class="btn primary" data-act="new-exam">İlk sınavı tanımla</button></div>`;
   return `<div class="home">
     <div class="home-head">
-      <div class="brand"><img src="/static/icon.svg" alt=""><div><h1>Sınav Değerlendirme</h1>
-        <div class="muted small">Sürüm ${esc(S.app.version)} &nbsp;|&nbsp; Sınavlar şu klasörde saklanır: ${esc(S.app.data_root)}</div></div></div>
+      <div class="brand"><img src="${ICON}" alt=""><div><h1>Sınav Değerlendirme</h1>
+        <div class="muted small">Sürüm ${esc(S.app.version)} &nbsp;|&nbsp; ${BK ? 'Sınavlar bu telefonda saklanır; internet gerekmez' : 'Sınavlar şu klasörde saklanır: ' + esc(S.app.data_root)}</div></div></div>
       <div class="spacer"></div>
       ${S.exams.length ? '<button class="btn" data-act="grades">Ders notları</button><button class="btn" data-act="reports">Raporlar ve arama</button>' : ''}
       <button class="btn" data-act="settings">Ayarlar</button>
@@ -179,7 +186,8 @@ function stepState(n) {
 const dateTR = (v) => { const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(v || ''); return m ? `${m[3]}.${m[2]}.${m[1]}` : (v || ''); };
 
 function sideHTML() {
-  return `<div class="brand"><img src="/static/icon.svg" alt=""><span>Sınav Değerlendirme</span></div>
+  return `<div class="brand"><img src="${ICON}" alt=""><span>Sınav Değerlendirme</span></div>
+    ${BK ? '<button class="btn small back" data-act="home" aria-label="Bütün sınavlara dön">‹ Sınavlar</button>' : ''}
     <ol class="steps">${steps().map(([n, t]) => { const [done, sub] = stepState(n); return `
       <li><button class="step ${S.step === n ? 'active' : ''}" data-act="step" data-step="${n}">
         <span class="bub static ${done ? 'on' : ''}">${n}</span>
@@ -276,7 +284,7 @@ function stepQuestions() {
       <div class="row" style="margin-bottom:14px"><button class="btn small" data-act="form" data-kind="personal" ${e.roster.length ? '' : 'disabled'} title="Her öğrenci için adı basılı, numarası kodlanmış ayrı bir sayfa üretir">Kişiye özel formlar (sınıf listesinden)</button>
         ${e.roster.length ? '' : '<span class="muted small">Önce sınıf listesini yükleyin.</span>'}</div>
       <div class="tabs"><button class="${S.pv === 'student' ? 'on' : ''}" data-act="pv" data-kind="student">Öğrenci formu</button><button class="${S.pv === 'key' ? 'on' : ''}" data-act="pv" data-kind="key">Cevap anahtarı şablonu</button></div>
-      <div class="preview"><img alt="Form önizlemesi" src="${withToken(eurl('/form.png?kind=' + S.pv + '&v=' + encodeURIComponent(e.updated)))}"></div>
+      <div class="preview"><img alt="Form önizlemesi" ${imgAttr(eurl('/form.png?kind=' + S.pv + '&v=' + encodeURIComponent(e.updated)))}></div>
       <p class="muted small" style="margin-top:10px">Yazdırırken ölçeği “Gerçek boyut” ya da “Sayfaya sığdır” bırakabilirsiniz; köşelerdeki dört karenin çıktıda tam görünmesi yeterlidir.</p>
     </div></div>`;
 }
@@ -309,11 +317,13 @@ function stepKey() {
   const e = ex(), n = e.key.length, rows = S.cur.layout.rows;
   const notes = S.keyNotes.length ? `<div class="notice warn">Okuma sırasında dikkat edilmesi gerekenler:<ul>${S.keyNotes.map((t) => `<li>${esc(t)}</li>`).join('')}</ul></div>` : '';
   const img = S.cur.has_key_image ? `<div class="card"><h2>Yüklenen cevap anahtarı</h2><p class="lead">Programın okuduğu sayfa. Soldaki işaretlerle karşılaştırın.</p>
-      <div class="preview"><img alt="Yüklenen cevap anahtarı" src="${withToken(eurl('/key.jpg?v=' + encodeURIComponent(e.updated)))}"></div></div>` : '';
+      <div class="preview"><img alt="Yüklenen cevap anahtarı" ${imgAttr(eurl('/key.jpg?v=' + encodeURIComponent(e.updated)))}></div></div>` : '';
   return `<div class="card"><h2>Cevap anahtarını yükleyin</h2>
       <p class="lead">“Sorular ve formlar” adımındaki cevap anahtarı şablonunu yazdırıp doğru şıkları doldurun, sonra taranmış PDF'ini ya da fotoğrafını buraya bırakın. İsterseniz hiç dosya yüklemeden aşağıdaki yuvarlaklara tıklayarak da girebilirsiniz.</p>
-      <div class="drop" data-drop="key"><strong>Cevap anahtarı dosyasını buraya sürükleyin</strong><span class="muted">Doldurulmuş şablon: PDF, JPG, PNG, TIFF. Ya da Excel / CSV: her satırda soru numarası ve doğru şık (isterseniz üçüncü sütunda puan).</span><br>
-        <label class="btn primary">Dosya seç<input type="file" data-file="key" accept=".pdf,.jpg,.jpeg,.png,.tif,.tiff,.bmp,.webp,.heic,.xlsx,.xlsm,.csv,.txt" hidden></label>
+      ${BK ? `<div class="drop"><strong>Doldurduğunuz şablonun fotoğrafını çekin</strong><span class="muted">Kâğıdı düz bir yere koyun; dört köşedeki kareler görünsün. PDF, fotoğraf ya da Excel / CSV dosyası da seçebilirsiniz.</span><br>
+        <label class="btn primary">Kamerayla çek<input type="file" data-file="key" accept="image/*" capture="environment" hidden></label>
+        <label class="btn">Dosya seç<input type="file" data-file="key" accept="image/*,application/pdf,.pdf,.xlsx,.xlsm,.csv,.txt" hidden></label>` : `<div class="drop" data-drop="key"><strong>Cevap anahtarı dosyasını buraya sürükleyin</strong><span class="muted">Doldurulmuş şablon: PDF, JPG, PNG, TIFF. Ya da Excel / CSV: her satırda soru numarası ve doğru şık (isterseniz üçüncü sütunda puan).</span><br>
+        <label class="btn primary">Dosya seç<input type="file" data-file="key" accept=".pdf,.jpg,.jpeg,.png,.tif,.tiff,.bmp,.webp,.heic,.xlsx,.xlsm,.csv,.txt" hidden></label>`}
         <button class="btn" data-act="form" data-kind="key">Şablonu aç (PDF)</button></div>
       ${notes}</div>
     <div class="cols"><div class="card"><h2>Doğru cevaplar</h2>
@@ -372,6 +382,14 @@ const extMax = () => Number(($('#ext-max') || {}).value) || 100;
 
 // ---------------------------------------------------------------- 5: kâğıtlar
 function stepPapers() {
+  if (BK) {
+    return `<div class="card"><h2>Sınav kâğıtlarını okutun</h2>
+      <p class="lead">Kâğıdı düz ve aydınlık bir yere koyup tam üstünden çekin; dört köşedeki siyah kareler fotoğrafta görünmeli. Her kâğıt çekilir çekilmez okunur. Çok kâğıt varsa telefonun belge tarayıcısıyla tek PDF yapıp “Dosya seç” ile yükleyebilirsiniz.</p>
+      <div class="drop">
+        <label class="btn primary big">Kamerayla çek<input type="file" data-file="papers" accept="image/*" capture="environment" hidden></label>
+        <label class="btn big">Dosya ya da galeriden seç<input type="file" data-file="papers" multiple accept="image/*,application/pdf,.pdf" hidden></label></div>
+    </div><div id="pz">${papersZoneHTML()}</div>${navFoot()}`;
+  }
   return `<div class="card"><h2>Sınav kâğıtlarını yükleyin</h2>
       <p class="lead">Bütün sınıfı tek PDF olarak, her öğrenciyi ayrı dosya olarak ya da telefonla çekilmiş fotoğraflar olarak yükleyebilirsiniz. Dosyalar yüklenir yüklenmez okunur. Fotoğrafta kâğıdın dört köşesi görünmeli.</p>
       <div class="drop" data-drop="papers"><strong>Taranmış kâğıtları buraya sürükleyin</strong><span class="muted">PDF, JPG, PNG, TIFF — birden fazla dosya seçebilirsiniz</span><br>
@@ -386,8 +404,8 @@ function papersZoneHTML() {
   if (S.uploading || P.busy) {
     const j = P.job || {};
     const pct = j.running && j.pages ? Math.round(100 * j.page / j.pages) : 0;
-    const text = S.uploading ? `Yükleniyor: ${S.uploading}` : (j.running ? `Okunuyor: ${j.file} — ${j.page} / ${j.pages || '?'} sayfa` : 'Sırada bekleyen dosyalar var…');
-    html += `<div class="card"><div class="row"><b>${esc(text)}</b></div><div class="bar" style="margin-top:10px"><i style="width:${S.uploading ? 5 : pct}%"></i></div></div>`;
+    const text = S.uploading ? (BK ? S.uploading : `Yükleniyor: ${S.uploading}`) : (j.running ? `Okunuyor: ${j.file} — ${j.page} / ${j.pages || '?'} sayfa` : 'Sırada bekleyen dosyalar var…');
+    html += `<div class="card"><div class="row"><b>${esc(text)}</b></div><div class="bar" style="margin-top:10px"><i style="width:${S.uploading ? (S.upPct || 5) : pct}%"></i></div></div>`;
   }
   if (P.summary.key_problems.length && P.rows.length) {
     html += `<div class="notice warn">Cevap anahtarı henüz tamam değil; puanlar anahtar tamamlanınca kesinleşir. <button class="btn link" data-act="step" data-step="3">Cevap anahtarına git</button></div>`;
@@ -397,14 +415,14 @@ function papersZoneHTML() {
     html += `<div class="card"><h2>Yüklenen dosyalar</h2><table><thead><tr><th>Dosya</th><th>Durum</th><th class="r">Sayfa</th><th class="r">Okunan kâğıt</th><th></th></tr></thead><tbody>
       ${P.files.map((f) => `<tr><td>${esc(f.name)}${f.error ? `<div class="small" style="color:var(--bad)">${esc(f.error)}</div>` : ''}</td>
         <td><span class="tag ${st[f.status][1]}">${st[f.status][0]}</span></td><td class="r num">${f.pages || '–'}</td><td class="r num">${f.read}</td>
-        <td class="r"><button class="btn small" data-act="reread" data-name="${esc(f.name)}" ${P.busy ? 'disabled' : ''}>Yeniden oku</button>
+        <td class="r">${BK ? '' : `<button class="btn small" data-act="reread" data-name="${esc(f.name)}" ${P.busy ? 'disabled' : ''}>Yeniden oku</button>`}
           <button class="btn small danger" data-act="file-del" data-name="${esc(f.name)}" ${P.busy ? 'disabled' : ''}>Sil</button></td></tr>`).join('')}
       </tbody></table></div>`;
   }
   if (P.problems.length) {
     html += `<div class="card"><h2>Okunamayan sayfalar (${P.problems.length})</h2>
       <p class="lead">Bu sayfalar değerlendirmeye girmedi. Sayfa bir sınav formuysa yeniden tarayıp ya da fotoğraflayıp tekrar yükleyin.</p>
-      <div class="thumbs">${P.problems.map((p) => `<div class="thumb"><img loading="lazy" alt="" src="${withToken(eurl('/page/' + p.image))}"><div><b>${esc(p.file)}, ${p.page}. sayfa</b><br>${esc(p.error)}</div></div>`).join('')}</div></div>`;
+      <div class="thumbs">${P.problems.map((p) => `<div class="thumb"><img loading="lazy" alt="" ${imgAttr(eurl('/page/' + p.image))}><div><b>${esc(p.file)}, ${p.page}. sayfa</b><br>${esc(p.error)}</div></div>`).join('')}</div></div>`;
   }
   if (P.rows.length) {
     const tokens = fold(S.paperQ).split(/\s+/).filter(Boolean);
@@ -451,7 +469,9 @@ function stopPoll() { clearInterval(S.pollTimer); S.pollTimer = null; }
 // ---------------------------------------------------------------- kontrol ekranı
 async function openReview(pid) {
   try {
-    S.rv = await api('GET', eurl('/papers/' + pid));
+    const d = await api('GET', eurl('/papers/' + pid));
+    if (BK) S.rvImg = await BK.blobUrl(eurl('/page/' + d.paper.id + '.jpg'));
+    S.rv = d;
     S.rvFlagged = S.rv.paper.needs_review;      // açıldığında uyarısı var mıydı
     renderReview();
   } catch (e) { fail(e); }
@@ -468,14 +488,14 @@ function bubbleClass(q, ch, p, key) {
 function renderReview() {
   const d = S.rv, p = d.paper, key = d.key, L = S.cur.layout, e = ex();
   const keepPage = $('.rv-page') ? $('.rv-page').scrollTop : 0, keepSide = $('.rv-side') ? $('.rv-side').scrollTop : 0;
-  const img = withToken(eurl('/page/' + p.id + '.jpg'));
+  const img = BK ? (S.rvImg || BLANK) : withToken(eurl('/page/' + p.id + '.jpg'));
   let svg = '';
   L.answers.forEach((row, q) => row.forEach(([x, y], j) => {
     const ch = L.options[q][j], cls = bubbleClass(q, ch, p, key);
     svg += `<circle cx="${x}" cy="${y}" r="${L.radius + 0.35}" class="${cls === 'key' ? 'keyopt' : cls === 'on' ? 'right' : cls}" data-act="rv-set" data-q="${q}" data-ch="${ch}"><title>${q + 1}. soru, ${ch}</title></circle>`;
   }));
   Array.from(p.no_raw || '').forEach((c, i) => { if (/\d/.test(c) && L.ids[i]) { const [x, y] = L.ids[i][Number(c)]; svg += `<circle cx="${x}" cy="${y}" r="${L.id_radius + 0.35}" class="idmark"></circle>`; } });
-  const W = 400, nb = L.name_box;
+  const W = Math.min(400, Math.max(260, window.innerWidth - 46)), nb = L.name_box;
   const crop = (x, y, w, h, width) => { const k = width / w; return `width:${width}px;height:${h * k}px;background-image:url('${img}');background-size:${210 * k}px auto;background-position:-${x * k}px -${y * k}px`; };
   const d0 = L.ids[0][0], dn = L.ids.length;
   const idCrop = crop(d0[0] - 4, d0[1] - 12.3, (dn - 1) * 6 + 8, 9.2, Math.min(W, ((dn - 1) * 6 + 8) * 5.2));
@@ -534,9 +554,9 @@ function stepReport() {
   (s.key_suspects || []).forEach((k) => problems.push(['warn', `${k.q}. soru: ${k.note}.`]));
   const blocked = !P.rows.length || s.key_problems.length > 0 || P.busy;
   const x = S.exported;
-  const done = x ? `<div class="notice ok"><b>Rapor hazır:</b> ${esc(x.name)}<br><span class="small">${esc(x.path)}</span>
+  const done = x ? `<div class="notice ok"><b>Rapor hazır:</b> ${esc(x.name)}${pathLine(x)}
       <div class="row" style="margin-top:10px">${S.app.can_open ? `<button class="btn" data-act="open-out" data-name="${esc(x.name)}">Excel dosyasını aç</button><button class="btn" data-act="open-folder">Klasörü aç</button>` :
-    `<a class="btn" href="${withToken(eurl('/download?name=' + encodeURIComponent(x.name)))}">Excel dosyasını indir</a>`}</div></div>` : '';
+    dlLink(eurl('/download?name=' + encodeURIComponent(x.name)), BK ? 'Excel dosyasını paylaş ya da kaydet' : 'Excel dosyasını indir')}</div></div>` : '';
   return `<div class="card"><h2>Excel raporu</h2>
       <p class="lead">Rapor her öğrenci için bir satır içerir: öğrenci no, adı soyadı, her sorunun puanı ve toplam puan. Ayrı sayfalarda işaretlenen şıklar, soru analizi ve sınav özeti de yer alır.</p>
       <div class="stats" style="margin-bottom:14px">
@@ -621,9 +641,9 @@ function repBodyHTML() {
   const attrs = (r) => tab === 'kayit' || tab === 'sinav' ? `data-act="rep-open-exam" data-id="${esc(tab === 'kayit' ? r.exam_id : r.key)}" title="Sınavı aç"` : `data-act="rep-drill" data-key="${esc(r.key)}" title="Bu satırın kayıtlarını göster"`;
   const skipped = D.skipped.length ? `<div class="notice warn">Cevap anahtarı eksik olduğu için rapora girmeyen sınavlar: ${D.skipped.map((x) => `${esc(x.title)} (${x.papers} kâğıt)`).join(', ')}</div>` : '';
   const x = S.rep.exported;
-  const done = x ? `<div class="notice ok"><b>Rapor hazır:</b> ${esc(x.name)}<br><span class="small">${esc(x.path)}</span>
+  const done = x ? `<div class="notice ok"><b>Rapor hazır:</b> ${esc(x.name)}${pathLine(x)}
       <div class="row" style="margin-top:10px">${S.app.can_open ? `<button class="btn" data-act="rep-open" data-name="${esc(x.name)}">Excel dosyasını aç</button><button class="btn" data-act="rep-open">Raporlar klasörünü aç</button>` :
-    `<a class="btn" href="${withToken('/api/reports/download?name=' + encodeURIComponent(x.name))}">Excel dosyasını indir</a>`}</div></div>` : '';
+    dlLink('/api/reports/download?name=' + encodeURIComponent(x.name), BK ? 'Excel dosyasını paylaş ya da kaydet' : 'Excel dosyasını indir')}</div></div>` : '';
   return `${skipped}<div class="stats" style="margin-bottom:14px">
       <div class="stat"><b>${s.papers}</b><span>kayıt (kâğıt)${s.all_papers !== s.papers ? `, toplam ${s.all_papers} içinden` : ''}</span></div>
       <div class="stat"><b>${s.students}</b><span>öğrenci</span></div>
@@ -639,7 +659,7 @@ function reportsHTML() {
   const f = S.rep.f, O = S.rep.data ? S.rep.data.options : {};
   const sel = (k, label) => `<label class="f"><span>${label}</span><select data-rf="${k}"><option value="">Hepsi</option>${(O[k] || []).map((v) => `<option ${v === f[k] ? 'selected' : ''}>${esc(v)}</option>`).join('')}</select></label>`;
   return `<div class="home" style="max-width:1280px">
-    <div class="home-head"><div class="brand"><img src="/static/icon.svg" alt=""><div><h1>Raporlar ve arama</h1>
+    <div class="home-head"><div class="brand"><img src="${ICON}" alt=""><div><h1>Raporlar ve arama</h1>
       <div class="muted small">Bütün sınavlardaki değerlendirilmiş kâğıtlar üzerinde arama yapın; öğrenci, ders, bölüm, program, sınav, dönem ya da öğretim elemanı bazında özet alın.</div></div></div>
       <div class="spacer"></div><button class="btn" data-act="home">Bütün sınavlar</button></div>
     <div class="card"><div class="grid c4">
@@ -671,9 +691,9 @@ const fmt2 = (n) => (n === null || n === undefined) ? '<span class="muted">—</
 const statusTag = (r) => `<span class="tag ${{ basarili: 'ok', basarisiz: 'bad', girmedi: 'bad', devamsiz: 'bad', bekliyor: 'warn' }[r.status]}" title="${esc(r.reason || '')}">${esc(r.status_label)}</span>`;
 function exportedHTML(x) {
   if (!x) return '';
-  return `<div class="notice ok"><b>Dosya hazır:</b> ${esc(x.name)}<br><span class="small">${esc(x.path)}</span>
+  return `<div class="notice ok"><b>Dosya hazır:</b> ${esc(x.name)}${pathLine(x)}
     <div class="row" style="margin-top:10px">${S.app.can_open ? `<button class="btn" data-act="rep-open" data-name="${esc(x.name)}">Excel dosyasını aç</button><button class="btn" data-act="rep-open">Raporlar klasörünü aç</button>` :
-    `<a class="btn" href="${withToken('/api/reports/download?name=' + encodeURIComponent(x.name))}">Excel dosyasını indir</a>`}</div></div>`;
+    dlLink('/api/reports/download?name=' + encodeURIComponent(x.name), BK ? 'Excel dosyasını paylaş ya da kaydet' : 'Excel dosyasını indir')}</div></div>`;
 }
 function rulesText(r) {
   return `Yarıyıl sonu notu en az ${fmt(r.final_min)}, başarı notu en az ${fmt(r.pass_mark)} olmalı. ${r.butunleme_replaces_final ? 'Bütünleme notu final notunun yerine geçer. ' : ''}${r.mazeret_replaces_ara ? 'Mazeret sınavı notu ara sınav notu sayılır. ' : ''}Bu kurallar Ayarlar'dan değişir.`;
@@ -743,7 +763,7 @@ function gradesStudentHTML() {
 function gradesHTML() {
   const G = S.gr;
   return `<div class="home" style="max-width:1280px">
-    <div class="home-head"><div class="brand"><img src="/static/icon.svg" alt=""><div><h1>Ders notları</h1>
+    <div class="home-head"><div class="brand"><img src="${ICON}" alt=""><div><h1>Ders notları</h1>
       <div class="muted small">Ara sınav, final, bütünleme ve diğer sınavlardan ağırlıklı başarı notunu, harf notunu ve başarı durumunu hesaplar.</div></div></div>
       <div class="spacer"></div><button class="btn" data-act="settings">Ayarlar</button><button class="btn" data-act="home">Bütün sınavlar</button></div>
     <div class="tabs"><button class="${G.tab === 'ders' ? 'on' : ''}" data-act="gr-tab" data-tab="ders">Ders bazında</button><button class="${G.tab === 'ogrenci' ? 'on' : ''}" data-act="gr-tab" data-tab="ogrenci">Öğrenci bazında</button></div>
@@ -785,7 +805,7 @@ function settingsHTML() {
   if (!st) return '<div class="home"><p class="boot">Yükleniyor…</p></div>';
   const chk = (k, label) => `<label class="row" style="gap:8px;margin-top:8px"><input type="checkbox" data-st="${k}" ${st[k] ? 'checked' : ''}> ${label}</label>`;
   return `<div class="home" style="max-width:980px">
-    <div class="home-head"><div class="brand"><img src="/static/icon.svg" alt=""><div><h1>Ayarlar</h1>
+    <div class="home-head"><div class="brand"><img src="${ICON}" alt=""><div><h1>Ayarlar</h1>
       <div class="muted small">Sınav ağırlıkları, geçme kuralları ve harf notu tablosu. Değişiklikler bütün derslerin not hesabına uygulanır.</div></div></div>
       <div class="spacer"></div><button class="btn" data-act="grades">Ders notları</button><button class="btn" data-act="home">Bütün sınavlar</button></div>
     <div class="card"><h2>Sınav ağırlıkları (%)</h2>
@@ -807,8 +827,11 @@ function settingsHTML() {
       <div class="row" style="margin-top:10px"><button class="btn small" data-act="st-letter-add">Satır ekle</button></div></div>
     <div class="row" style="margin-bottom:16px"><button class="btn primary" data-act="st-save">Ayarları kaydet</button><button class="btn" data-act="st-reset">Yönetmelik varsayılanlarına dön</button></div>
     <div class="card"><h2>Yedekleme</h2>
-      <p class="lead">Bütün sınavlar, okunan kâğıtlar ve ayarlar tek bir zip dosyasına yedeklenir. Geri yüklemek için zip içeriğini ${esc(S.app.data_root)} klasörüne açmanız yeterlidir.</p>
-      <button class="btn" data-act="backup">Yedek al</button>${S.backup ? `<div class="notice ok">Yedek alındı: ${esc(S.backup.path)} (${S.backup.files} dosya, ${fmt(S.backup.size / 1048576)} MB)</div>` : ''}</div></div>`;
+      <p class="lead">${BK ? 'Bütün sınavlar, okunan kâğıtlar ve ayarlar tek bir zip dosyasına yedeklenir. Veriler yalnızca bu telefonda durduğu için yedeği ara sıra alıp telefonun dışına (e-posta, bulut, bilgisayar) kaydedin. Aynı yedek bilgisayardaki Sınav Değerlendirme programına da yüklenebilir.' : `Bütün sınavlar, okunan kâğıtlar ve ayarlar tek bir zip dosyasına yedeklenir. Yedek, başka bir bilgisayardaki ya da telefondaki Sınav Değerlendirme'ye “Yedekten yükle” ile aktarılabilir.`}</p>
+      <div class="row"><button class="btn" data-act="backup">Yedek al</button>
+        <label class="btn">Yedekten yükle<input type="file" data-file="restore" accept=".zip,application/zip" hidden></label></div>
+      ${S.backup ? `<div class="notice ok">Yedek alındı: ${BK ? '' : esc(S.backup.path) + ' '}(${S.backup.files} dosya, ${fmt(S.backup.size / 1048576)} MB)
+        ${BK ? `<div class="row" style="margin-top:10px">${dlLink('/api/backup/download?name=' + encodeURIComponent(S.backup.name), 'Yedeği paylaş ya da kaydet')}</div>` : ''}</div>` : ''}</div></div>`;
 }
 async function openSettings() {
   await flushSave(); stopPoll();
@@ -828,12 +851,22 @@ async function uploadTo(path, file) {
 }
 async function handleFiles(kind, files) {
   files = Array.from(files || []);
+  if (kind === 'restore' && files.length) {
+    if (!await confirmBox('Yedek yüklensin mi?', 'Yedekteki sınavlar buradaki verilere eklenir; aynı sınav burada da varsa yedekteki hâli üzerine yazılır.', 'Yedeği yükle')) return;
+    try {
+      toast('Yedek yükleniyor…');
+      const out = await api('POST', '/api/backup/restore', files[0]);
+      toast(`Yedek yüklendi: ${out.exams} sınav var.`, 'ok');
+      if (S.view === 'settings') { S.set = (await api('GET', '/api/settings')).settings; render(); }
+    } catch (e) { fail(e); }
+    return;
+  }
   if (!files.length || !S.cur) return;
   await flushSave();
   try {
     if (kind === 'key') {
       toast('Cevap anahtarı okunuyor…');
-      const out = await uploadTo('/key/upload', files[0]);
+      const out = BK ? await BK.readKey(S.cur.id, files[0]) : await uploadTo('/key/upload', files[0]);
       applyPayload(out.exam); S.keyNotes = out.notes || [];
       render();
       toast(out.empty.length ? `Anahtar okundu; ${out.empty.length} soru boş kaldı, kontrol edin.` : 'Cevap anahtarı okundu. Ekrandaki işaretleri kontrol edin.', out.empty.length ? '' : 'ok');
@@ -844,6 +877,15 @@ async function handleFiles(kind, files) {
     } else if (kind === 'roster') {
       const out = await uploadTo('/roster/upload', files[0]);
       applyPayload(out.exam); render(); toast(`${out.count} öğrenci yüklendi.`, 'ok');
+    } else if (kind === 'papers' && BK) {
+      const sum = await BK.readPapers(S.cur.id, files, async (text, pct, changed) => {
+        S.uploading = text; S.upPct = pct;
+        if (changed) await loadPapers();
+        if (S.step === 5 && !S.rv) refreshPapersZone();
+      });
+      S.uploading = ''; S.upPct = 0;
+      await loadPapers(); if (S.step === 5 && !S.rv) refreshPapersZone(); else refreshSide();
+      toast(sum.text, sum.kind);
     } else if (kind === 'papers') {
       startPoll();
       for (const f of files) {
@@ -859,7 +901,10 @@ async function handleFiles(kind, files) {
 async function openForm(kind) {
   await flushSave();
   try {
-    if (S.app.can_open) {
+    if (BK) {
+      toast('PDF hazırlanıyor…');
+      await BK.download(eurl('/form.pdf?kind=' + kind));
+    } else if (S.app.can_open) {
       const out = await api('POST', eurl('/form/save?kind=' + kind));
       toast(out.opened ? `PDF açıldı: ${out.name}` : `PDF kaydedildi: ${out.path}`, 'ok');
     } else {
@@ -921,6 +966,7 @@ const A = {
     if (!await confirmBox('Varsayılanlara dönülsün mü?', 'Ağırlıklar, geçme kuralları ve harf notu tablosu yönetmelikteki varsayılan değerlere döner. Derslere özel ağırlıklar korunur.', 'Varsayılanlara dön')) return;
     S.set = (await api('POST', '/api/settings/reset')).settings; render(); toast('Varsayılan ayarlar yüklendi.', 'ok');
   },
+  dl: (el) => BK.download(el.dataset.url),
   backup: async () => { toast('Yedek alınıyor…'); S.backup = await api('POST', '/api/backup'); render(); toast('Yedek alındı.', 'ok'); },
   'rep-tab': (el) => { S.rep.tab = el.dataset.tab; $('#rep-body').innerHTML = repBodyHTML(); },
   'rep-sort': (el) => {
@@ -1099,8 +1145,10 @@ document.addEventListener('drop', (ev) => {
   const z = ev.target.closest ? ev.target.closest('[data-drop]') : null;
   if (z && ev.dataTransfer) handleFiles(z.dataset.drop, ev.dataTransfer.files);
 });
-window.addEventListener('pagehide', () => { try { navigator.sendBeacon(withToken('/api/bye')); } catch (e) { /* yok say */ } });
-setInterval(() => { fetch('/api/ping', { headers: { 'X-SD-Token': TOKEN } }).catch(() => {}); }, 5000);
+if (!BK) {
+  window.addEventListener('pagehide', () => { try { navigator.sendBeacon(withToken('/api/bye')); } catch (e) { /* yok say */ } });
+  setInterval(() => { fetch('/api/ping', { headers: { 'X-SD-Token': TOKEN } }).catch(() => {}); }, 5000);
+}
 
 (async function boot() {
   try {

@@ -120,9 +120,11 @@ class App:
         r("POST", r"/api/exams/(?P<eid>[^/]+)/papers/upload", self.papers_upload)
         r("POST", r"/api/exams/(?P<eid>[^/]+)/papers/begin", self.papers_begin)
         r("POST", r"/api/exams/(?P<eid>[^/]+)/papers/page", self.papers_page)
+        r("POST", r"/api/exams/(?P<eid>[^/]+)/papers/end", self.papers_end)
         r("POST", r"/api/exams/(?P<eid>[^/]+)/key/page", self.key_page)
         r("GET", r"/api/exams/(?P<eid>[^/]+)/reference", self.reference_get)
         r("POST", r"/api/exams/(?P<eid>[^/]+)/reference", self.reference_post)
+        r("GET", r"/api/exams/(?P<eid>[^/]+)/reference\.pdf", self.reference_pdf)
         r("GET", r"/api/backup/download", self.backup_download)
         r("POST", r"/api/backup/restore", self.backup_restore)
         r("GET", r"/api/exams/(?P<eid>[^/]+)/papers", self.papers_list)
@@ -443,6 +445,10 @@ class App:
         return self.store.read_image(eid, safe_name(rq.q("name", "tarama")), self._int(rq, "page") or 1,
                                      self._int(rq, "total"), img)
 
+    def papers_end(self, rq, eid):
+        self.store.end_file(eid, rq.q("name", ""), rq.q("error", ""))
+        return {}
+
     def key_page(self, rq, eid):
         self._optical(eid)
         img = rgba_to_bgr(rq.body(), self._int(rq, "w"), self._int(rq, "h"))
@@ -458,6 +464,9 @@ class App:
     def reference_get(self, rq, eid):
         """Kaba hizalama şablonu hazır mı?  Değilse tarayıcı boş formu çizip gönderir."""
         return {"have": omr.has_reference(self._ref_spec(rq, eid)), "w": omr.REF_W, "h": omr.REF_H}
+
+    def reference_pdf(self, rq, eid):
+        return Raw(omr.reference_pdf(self._ref_spec(rq, eid)), "application/pdf", "sablon.pdf", inline=True)
 
     def reference_post(self, rq, eid):
         spec = self._ref_spec(rq, eid)
@@ -631,6 +640,9 @@ class App:
                 "opened": open_path(target_dir)}
 
     def _backup_dir(self) -> str:
+        if self.web:                               # telefonda yedek kalıcı depoda yer tutmasın
+            import tempfile
+            return os.path.join(tempfile.gettempdir(), "sinavdeg-yedek")
         root = self.store.root
         return os.path.join(os.path.dirname(os.path.abspath(root)), os.path.basename(root) + " Yedekleri")
 
@@ -659,6 +671,8 @@ class App:
                 target = os.path.abspath(os.path.join(root, *rel.split("/")))
                 if not target.startswith(root + os.sep) or ".." in rel.split("/"):
                     continue
+                if self.web and "/yuklenen/" in "/" + rel:
+                    continue                       # telefonda özgün taramalar saklanmaz
                 os.makedirs(os.path.dirname(target), exist_ok=True)
                 with open(target, "wb") as f:
                     f.write(z.read(n))

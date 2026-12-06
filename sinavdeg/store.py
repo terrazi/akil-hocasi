@@ -344,6 +344,16 @@ class Store:
             self.save_papers(exam_id, data)
             return name
 
+    def end_file(self, exam_id: str, name: str, error: str = "") -> None:
+        """Sayfaları tek tek gönderilen dosyayı kapatır (yarıda kalan dosya “okunuyor” görünmesin)."""
+        with self.lock:
+            data = self.papers(exam_id)
+            f = data["files"].get(safe_name(name))
+            if f:
+                f["status"] = "hata" if error else "tamam"
+                f["error"] = str(error or "")[:300]
+                self.save_papers(exam_id, data)
+
     def read_image(self, exam_id: str, name: str, page_no: int, total: int, img, spec=None) -> dict:
         """Bir sayfa görüntüsünü okur ve sonucu kaydeder.  Dönen değer: {'code': ..., 'paper': kimlik}."""
         if spec is None:

@@ -3,7 +3,7 @@ name: Windows kurulum paketi
 on:
   push:
     branches: [main, sinav-degerlendirme]
-    paths-ignore: ["mobil/**", ".github/workflows/mobil-*.yml"]
+    paths-ignore: ["mobil/**", ".github/workflows/mobil*.yml"]
   workflow_dispatch:
 
 permissions:

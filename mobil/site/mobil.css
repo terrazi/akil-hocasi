@@ -1,0 +1,123 @@
+/* Sınav Değerlendirme — telefon ekranı için uyarlamalar (app.css'in üzerine yüklenir) */
+
+html { -webkit-text-size-adjust: 100%; }
+body.mobil { overscroll-behavior-y: none; -webkit-tap-highlight-color: transparent; }
+
+/* --- açılış ekranı */
+.splash { min-height: 100vh; min-height: 100dvh; display: grid; align-content: center; justify-items: center; gap: 14px; padding: 32px 28px; text-align: center; }
+.splash h1 { font-size: 24px; }
+.splash .bar { width: min(100%, 300px); }
+.splash .bar > i { width: 2%; }
+.splash .btn { margin-top: 8px; }
+
+/* --- ana ekrana ekleme ipucu */
+#hint:empty { display: none; }
+#hint { max-width: 980px; margin: 0 auto; padding: 12px 14px 0; }
+body:not(:has([data-act="new-exam"])) #hint { display: none; }          /* yalnızca ana ekranda görünür */
+.hint { display: flex; gap: 12px; align-items: center; background: var(--navy); color: #fff; border-radius: 12px; padding: 12px 14px; font-size: 14px; }
+.hint > div { flex: 1; }
+.hint .btn { color: var(--ink); flex: none; }
+.hint .btn.primary { background: var(--rose); border-color: var(--rose); color: #fff; margin-left: 6px; }
+
+/* --- dosya penceresi */
+.fname { font-weight: 600; overflow-wrap: anywhere; margin-bottom: 16px; }
+.sheet { display: grid; gap: 10px; }
+.btn.big { justify-content: center; min-height: 52px; font-size: 17px; white-space: normal; text-align: center; }
+.preview img { min-height: 160px; background: #F4F6FA; }
+
+@media (max-width: 760px) {
+  input, select, textarea, input[type=search] { font-size: 16px; }       /* iPhone'da yazarken ekran büyümesin */
+  input[type=text], input[type=number], input[type=date], input[type=time], select, input[type=search] { min-height: 44px; }
+  input[type=search] { width: 100% !important; }
+  input[type=checkbox], input[type=radio] { width: 20px; height: 20px; flex: none; }
+  h1 { font-size: 21px; }
+  h2 { font-size: 18px; }
+
+  .btn { min-height: 44px; padding: 10px 14px; white-space: normal; text-align: center; }
+  label.row { flex-wrap: nowrap; align-items: flex-start; }
+  .seg button { padding: 5px 8px; font-size: 12px; }
+  .btn.small { min-height: 36px; padding: 6px 12px; font-size: 14px; }
+  .btn.link { min-height: 0; }
+  .btn:hover { background: var(--paper); border-color: var(--line); }
+  .btn.primary:hover { background: var(--navy); }
+  .btn.go:hover { background: var(--ok); }
+
+  .home { padding: 18px 14px 110px; }
+  .home-head { flex-wrap: wrap; align-items: center; gap: 10px; margin-bottom: 16px; }
+  .home-head .brand { flex: 1 1 100%; }
+  .home-head .spacer { display: none; }
+  .home-head .btn { flex: 1 1 auto; justify-content: center; }
+  .exam-item { grid-template-columns: 1fr; padding: 14px; }
+  .exam-item .row { justify-content: flex-start; }
+  .empty { padding: 28px 18px; }
+
+  .side { position: sticky; top: 0; z-index: 10; height: auto; border-right: 0; border-bottom: 1px solid var(--line); padding: 8px 10px; display: flex; gap: 8px; align-items: center; }
+  .side .brand { display: none; }
+  .steps { display: flex; gap: 6px; overflow-x: auto; flex: 1; min-width: 0; scrollbar-width: none; padding: 2px; }
+  .steps::-webkit-scrollbar { display: none; }
+  .steps li { flex: none; }
+  .step { padding: 6px; gap: 8px; border-radius: 99px; border: 1px solid var(--line); white-space: nowrap; min-height: 40px; }
+  .step.active { border-color: var(--rose); padding-right: 12px; }
+  .step .s, .step br, .step:not(.active) .t { display: none; }      /* yalnızca etkin adımın adı yazılır */
+  .step .bub { width: 26px; height: 26px; font-size: 12px; }
+  .side .foot { display: none; }
+  .side .back { flex: none; min-height: 40px; padding: 6px 10px; }
+
+  .main { padding: 16px 12px 110px; }
+  .topbar { margin-bottom: 14px; gap: 8px; }
+  .saved { min-width: 0; padding-top: 4px; }
+  .cols, .cols.wide-left { grid-template-columns: minmax(0, 1fr); }
+  .card { padding: 16px 14px; overflow-x: auto; }
+  .card > .lead { margin-bottom: 14px; }
+  .grid.c2, .grid.c3, .grid.c4 { grid-template-columns: minmax(0, 1fr); }
+  .grid .grid.c2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .span2, .span3, .span4 { grid-column: auto; }
+  .stats { gap: 8px; }
+  .stat { padding: 10px 12px; }
+  .stat b { font-size: 21px; }
+  .nav-foot { flex-wrap: wrap; }
+  .nav-foot .btn { flex: 1 1 auto; justify-content: center; }
+  .tabs { display: flex; flex-wrap: wrap; }
+  .tabs button { min-height: 38px; }
+
+  table { font-size: 14px; }
+  th, td { padding: 8px 8px; }
+  .card > table { display: block; overflow-x: auto; white-space: nowrap; }
+  .scroll { -webkit-overflow-scrolling: touch; }
+  .qtable input[type=number] { width: 78px; }
+
+  .drop { padding: 16px 12px; display: grid; gap: 10px; border-style: solid; border-width: 1px; }
+  .drop .btn { margin-top: 0; justify-content: center; }
+  .drop br { display: none; }
+
+  .keygrid { grid-auto-flow: row; grid-template-rows: none !important; grid-template-columns: minmax(0, 1fr); gap: 2px; }
+  .krow { height: 46px; gap: 8px; }
+  .bub { width: 36px; height: 36px; font-size: 14px; }
+  .bub.sm { width: 34px; height: 34px; font-size: 13px; }
+  .bub.static { width: 30px; height: 30px; }
+  .krow .cancel { min-height: 34px; padding: 4px 10px; }
+
+  .rv-head { flex-wrap: wrap; gap: 8px; padding: 8px 10px; }
+  .rv-head .spacer { display: none; }
+  .rv-head b { flex: 1 1 100%; order: -1; overflow-wrap: anywhere; }
+  .rv-head .btn { flex: 1 1 auto; justify-content: center; padding: 8px 10px; }
+  .rv-body { display: block; overflow: auto; -webkit-overflow-scrolling: touch; }
+  .rv-page { padding: 8px; overflow: visible; }
+  .rv-sheet circle { pointer-events: none; }        /* küçük ekranda işaretler alttaki düğmelerden değiştirilir */
+  .rv-side { border-left: 0; border-top: 1px solid var(--line); overflow: visible; padding: 14px 12px 110px; }
+  .crop { max-width: 100%; }
+
+  #modal { padding: 10px; align-items: flex-end; }
+  @media (max-width: 359px) {
+    .card { padding: 14px 10px; }
+    .bub { width: 31px; height: 31px; font-size: 13px; }
+    .bub.sm { width: 30px; height: 30px; font-size: 12px; }
+    .krow { gap: 5px; }
+    .krow .n { width: 24px; }
+  }
+  .dialog { padding: 20px 16px calc(16px + env(safe-area-inset-bottom)); border-radius: 16px 16px 12px 12px; max-height: 88vh; }
+  .dialog .row.end .btn { flex: 1 1 auto; justify-content: center; }
+  #toasts { left: 10px; right: 10px; bottom: calc(10px + env(safe-area-inset-bottom)); max-width: none; z-index: 70; }
+  .thumbs { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  .thumb img { height: 130px; }
+}
