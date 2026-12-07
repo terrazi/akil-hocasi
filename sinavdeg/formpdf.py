@@ -17,6 +17,7 @@ MM = 72.0 / 25.4
 PT_MM = 25.4 / 72.0
 FONT = "SDSans"
 FONT_B = "SDSans-Bold"
+CLASS_LABEL = "SINIF"            # öğrencinin elle yazdığı kutu; program okumaz
 _fonts_ready = False
 
 
@@ -297,10 +298,10 @@ def _student_block(p: Pen, lay: L.Layout, student: dict | None, style: dict | No
 
     by = lay.panel_row_y
     bh = L.PANEL_ROW_H
-    if spec.n_booklets > 1:                    # şube | kitapçık türü | imza
+    if spec.n_booklets > 1:                    # sınıf | kitapçık türü | imza
         w1 = L.SUBE_W
         p.rect(nx, by, w1, bh, lw=0.3, radius=1.2)
-        p.text(nx + 1.6, by + 3.2, "ŞUBE / GRUP", size=5.6, gray=0.4)
+        p.text(nx + 1.6, by + 3.2, CLASS_LABEL, size=5.6, gray=0.4)
         kx, ky, kw, kh = lay.booklet_box
         p.rect(kx, ky, kw, kh, lw=0.5, radius=1.2)
         p.text(kx + 1.6, ky + 3.2, "KİTAPÇIK", size=5.6, bold=True)
@@ -314,7 +315,7 @@ def _student_block(p: Pen, lay: L.Layout, student: dict | None, style: dict | No
     else:
         w1 = nw * 0.38
         p.rect(nx, by, w1, bh, lw=0.3, radius=1.2)
-        p.text(nx + 1.6, by + 3.2, "ŞUBE / GRUP", size=5.6, gray=0.4)
+        p.text(nx + 1.6, by + 3.2, CLASS_LABEL, size=5.6, gray=0.4)
         p.rect(nx + w1 + 2.0, by, nw - w1 - 2.0, bh, lw=0.3, radius=1.2)
         p.text(nx + w1 + 3.6, by + 3.2, "İMZA", size=5.6, gray=0.4)
 
