@@ -28,6 +28,13 @@ MARKER_BITS = {
 }
 
 
+# Yeni formlarda dört köşede aynı kare kod basılır (logoya benzemesin diye); hangi köşe olduğu kodun kendi
+# yönünden ve konumundan anlaşılır.  Yukarıdaki dört ayrı kod eski sürümlerde basılmış formlar içindir.
+MARKER_ID = 39
+MARKER_UNIFORM = [[0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 1, 0], [0, 1, 1, 0, 0, 0],
+                  [0, 0, 1, 0, 1, 0], [0, 1, 0, 1, 0, 0], [0, 0, 0, 0, 0, 0]]
+
+
 def marker_origin(marker_id: int) -> tuple[float, float]:
     """İşaretçinin sol üst köşesi (mm)."""
     left = MARKER_EDGE

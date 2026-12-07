@@ -58,28 +58,75 @@ def _make_detector():
 _DETECTOR = None
 
 
-def _detect_once(gray: np.ndarray, scale: float = 1.0) -> dict:
+def _detect_once(gray: np.ndarray, scale: float = 1.0) -> tuple[dict, list]:
+    """Bir görüntüdeki köşe kodları: (eski formların köşeye özel kodları {0..3: köşeler}, yeni formların ortak kodları)."""
     global _DETECTOR
     if _DETECTOR is None:
         _DETECTOR = _make_detector()
     corners, ids, _ = _DETECTOR.detectMarkers(gray)
-    found = {}
+    found, same = {}, []
     if ids is None:
-        return found
+        return {}, same
     for c, i in zip(corners, np.asarray(ids).flatten().tolist()):
+        pts = np.asarray(c).reshape(4, 2).astype(np.float64) / scale
         if i in (0, 1, 2, 3):
-            pts = np.asarray(c).reshape(4, 2).astype(np.float64) / scale
             per = cv2.arcLength(pts.astype(np.float32), True)
             if i not in found or per > found[i][1]:
                 found[i] = (pts, per)
-    return {i: v[0] for i, v in found.items()}
+        elif i == L.MARKER_ID:
+            same.append(pts)
+    return {i: v[0] for i, v in found.items()}, same
+
+
+def _place_uniform(marks: list) -> dict:
+    """Dört köşede aynı kod basılı formda her kodun hangi köşe olduğunu bulur: {0: sol üst, 1: sağ üst, 2: sağ alt, 3: sol alt}.
+
+    Kodun köşe sırası kendi duruşuna göre geldiği için sayfanın "sağ" ve "aşağı" yönleri kodlardan okunur;
+    köşe, kodun bu eksenlerdeki konumundan belirlenir (kâğıt ters ya da yan dursa da doğru çıkar)."""
+    if len(marks) < 3:
+        return {}
+    P = np.asarray(marks, dtype=np.float64)                     # n x 4 x 2: sol üst, sağ üst, sağ alt, sol alt
+    rights = (P[:, 1] - P[:, 0]) + (P[:, 2] - P[:, 3])
+    downs = (P[:, 3] - P[:, 0]) + (P[:, 2] - P[:, 1])
+    right, down = np.median(rights, axis=0), np.median(downs, axis=0)
+    side = (np.linalg.norm(right) + np.linalg.norm(down)) / 4.0  # kod kenarı (piksel)
+    if side < 2:
+        return {}
+    ru, dv = right / np.linalg.norm(right), down / np.linalg.norm(down)
+    c = P.mean(axis=1)
+    u, v = c @ ru, c @ dv
+    k = side / L.MARKER_SIZE                                     # milimetre başına piksel (yaklaşık)
+    col = np.clip(np.rint((u - u.min()) / (k * (L.PAGE_W - 2 * L.MARKER_EDGE - L.MARKER_SIZE))), 0, 1).astype(int)
+    row = np.clip(np.rint((v - v.min()) / (k * (L.PAGE_H - 2 * L.MARKER_EDGE - L.MARKER_SIZE))), 0, 1).astype(int)
+    out = {}
+    for j in range(len(marks)):
+        pos = {(0, 0): 0, (0, 1): 1, (1, 1): 2, (1, 0): 3}[(int(row[j]), int(col[j]))]
+        if pos in out:
+            return {}                                            # iki kod aynı köşeye düştü: güvenilmez
+        out[pos] = P[j]
+    return out
+
+
+def _merge_same(same: list, new: list) -> None:
+    """Aynı kodun farklı denemelerde yeniden bulunan kopyalarını eler."""
+    for pts in new:
+        c, side = pts.mean(axis=0), np.linalg.norm(pts[1] - pts[0])
+        if all(np.linalg.norm(c - q.mean(axis=0)) > 0.5 * side for q in same):
+            same.append(pts)
 
 
 def detect_markers(gray: np.ndarray) -> dict:
-    """Köşe işaretçilerini bulur: {kimlik: 4x2 köşe dizisi}."""
-    found = _detect_once(gray)
-    if len(found) == 4:
-        return found
+    """Köşe kodlarını bulur: {köşe (0 sol üst, 1 sağ üst, 2 sağ alt, 3 sol alt): 4x2 köşe dizisi}.
+
+    Yeni formlarda dört köşede aynı kod, eski formlarda köşeye özel dört ayrı kod vardır; ikisi de okunur."""
+    found, same = _detect_once(gray)
+
+    def best() -> dict:
+        placed = _place_uniform(same[:8]) if len(same) >= 3 else {}
+        return placed if len(placed) > len(found) else found
+
+    if len(best()) == 4:
+        return best()
     h, w = gray.shape[:2]
     attempts = [(cv2.GaussianBlur(gray, (5, 5), 0), 1.0)]
     clahe = cv2.createCLAHE(clipLimit=3.0, tileGridSize=(8, 8))
@@ -91,11 +138,13 @@ def detect_markers(gray: np.ndarray) -> dict:
     if m < 1500:
         attempts.append((cv2.resize(gray, None, fx=2.0, fy=2.0, interpolation=cv2.INTER_CUBIC), 2.0))
     for img, sc in attempts:
-        for i, pts in _detect_once(img, sc).items():
+        old, new = _detect_once(img, sc)
+        for i, pts in old.items():
             found.setdefault(i, pts)
-        if len(found) == 4:
+        _merge_same(same, new)
+        if len(best()) == 4:
             break
-    return found
+    return best()
 
 
 def _homography(found: dict) -> tuple[np.ndarray | None, float]:

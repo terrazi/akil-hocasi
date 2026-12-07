@@ -1074,3 +1074,40 @@ def test_camera_probe_dedupe_and_roster_pick(tmp_path):
     assert [u["no"] for u in d["unmatched"]] == ["202600003", "202600001"]          # ada göre sıralı, eşleşen öğrenci listede yok
     st, d = call("PUT", f"/api/exams/{eid}/papers/{out2['paper']}", body={"student_no": "202600003"})
     assert d["paper"]["name"] == "Çağla Öz" and not d["paper"]["needs_review"] and [u["no"] for u in d["unmatched"]] == ["202600001"]
+
+
+# ------------------------------------------------------------------ köşe kodları: yeni (dördü aynı) ve eski (köşeye özel)
+
+def test_uniform_corner_codes_any_rotation_and_legacy_forms():
+    ex = synth.demo_exam(25)
+    ex["booklets"] = 4
+    spec, lay = M.form_spec(ex), L.Layout(M.form_spec(ex))
+    rng = np.random.default_rng(3)
+    new = synth.render_form(ex)                                               # yeni formlar: dört köşede aynı kod
+    old = next(pdfio.render_pdf_pages(formpdf.build_form_pdf(ex, style={"legacy_markers": True}), dpi=200))
+    assert np.abs(new.astype(int) - old.astype(int)).mean() > 0.01            # köşeler gerçekten farklı basılıyor
+    # dört köşedeki kod aynı görüntü
+    s = int(L.MARKER_SIZE * 200 / 25.4)
+    tiles = []
+    for i in range(4):
+        x, y = L.marker_origin(i)
+        px, py = int(round(x * 200 / 25.4)), int(round(y * 200 / 25.4))
+        tile = cv2.cvtColor(new[py:py + s, px:px + s], cv2.COLOR_BGR2GRAY)
+        tiles.append((cv2.resize(tile, (6, 6), interpolation=cv2.INTER_AREA) > 128).astype(int).tolist())
+    assert tiles[0] == L.MARKER_UNIFORM and all(t == tiles[0] for t in tiles[1:])      # dört köşede aynı desen
+    for blank, label in ((new, "yeni"), (old, "eski")):
+        for k in range(4):                                                    # düz, yan, ters, öbür yan
+            ans = synth.random_answers(spec, rng, blank=0.1)
+            no = synth.random_no(9, rng)
+            img = synth.scan_distort(synth.fill_sheet(blank, lay, 200, ans, no, rng, booklet="ABCD"[k]), rng)
+            img = np.ascontiguousarray(np.rot90(img, k))
+            res = omr.read_page(img, spec)
+            assert res.ok and res.answers == ans and res.student_no == no and res.booklet == "ABCD"[k], (label, k, res.code, res.error)
+    # bir köşe kapalıyken (üç kod) de köşeler doğru bulunur
+    img = synth.fill_sheet(new, lay, 200, synth.random_answers(spec, rng), "123456789", rng, booklet="C")
+    x, y = L.marker_origin(2)
+    px, py = int(x * 200 / 25.4), int(y * 200 / 25.4)
+    img[py - 10:py + s + 10, px - 10:px + s + 10] = 255
+    found = omr.detect_markers(cv2.cvtColor(np.ascontiguousarray(np.rot90(img, 2)), cv2.COLOR_BGR2GRAY))
+    assert sorted(found) == [0, 1, 3]
+    assert omr.read_page(np.ascontiguousarray(np.rot90(img, 2)), spec).booklet == "C"

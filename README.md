@@ -58,6 +58,12 @@ uyarısıyla gösterilir.
 
 Sınavlar `Belgeler\Sınav Değerlendirme` klasöründe saklanır.
 
+## Köşe kodları
+
+Formun dört köşesindeki kare kodlar programın kâğıdı, yönünü ve eğimini bulmasını sağlar. 1.4.0'dan itibaren dört
+köşede aynı sade kod basılır; hangi köşe olduğu kodun kendi duruşundan ve konumundan anlaşılır. Önceki sürümlerde
+basılmış (köşeye özel dört ayrı kodlu) formlar okunmaya devam eder.
+
 ## Kitapçık türü, numara hanesi ve form şablonu
 
 - **Kitapçık türü (A–D):** “Sorular ve formlar” adımında seçilir (ya da Ayarlar'da yeni sınavlar için varsayılan yapılır).

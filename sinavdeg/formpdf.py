@@ -110,12 +110,13 @@ class Pen:
 
 # ---------------------------------------------------------------- parçalar
 
-def _draw_marker(p: Pen, marker_id: int) -> None:
+def _draw_marker(p: Pen, marker_id: int, legacy: bool = False) -> None:
+    """Köşe kodu: yeni formlarda dört köşede aynı desen; legacy=True eski (köşeye özel) desenleri basar."""
     x0, y0 = L.marker_origin(marker_id)
     s = L.MARKER_SIZE
     cell = s / 6.0
     p.rect(x0, y0, s, s, stroke=None, fill=0.0)
-    bits = L.MARKER_BITS[marker_id]
+    bits = L.MARKER_BITS[marker_id] if legacy else L.MARKER_UNIFORM
     for r in range(6):
         c = 0
         while c < 6:
@@ -411,7 +412,7 @@ def _draw_page(c: canvas.Canvas, exam: dict, lay: L.Layout, student: dict | None
     p = Pen(c)
     spec = lay.spec
     for mid in range(4):
-        _draw_marker(p, mid)
+        _draw_marker(p, mid, bool((style or {}).get("legacy_markers")))
     is_key = spec.kind == L.KIND_KEY
     title = "CEVAP ANAHTARI" if is_key else (((style or {}).get("title") or "").strip() or "ÖĞRENCİ CEVAP FORMU")
     _header(p, exam, title, style)
