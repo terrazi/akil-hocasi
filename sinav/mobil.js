@@ -219,7 +219,7 @@ async function readKey(eid, file, booklet) {
 
 async function readPapers(eid, files, progress) {
   await ensureReference(eid, 'student');
-  const sum = { pages: 0, ok: 0, bad: 0, blank: 0, flagged: 0, lastNo: '', lastErr: '' };
+  const sum = { pages: 0, ok: 0, bad: 0, blank: 0, flagged: 0, dup: 0, sameNo: 0, lastNo: '', lastErr: '' };
   for (let i = 0; i < files.length; i++) {
     const f = files[i];
     const fname = f.name || 'fotograf.jpg';
@@ -234,7 +234,9 @@ async function readPapers(eid, files, progress) {
         const { w, h, buf } = pixels(pg.canvas);
         const out = await api('POST', `/api/exams/${eid}/papers/page?name=${encodeURIComponent(name)}&page=${pg.n}&total=${pg.total}&w=${w}&h=${h}`, buf);
         sum.pages++;
-        if (out.code === 'ok') { sum.ok++; sum.lastNo = out.student_no || ''; if ((out.warnings || []).length) sum.flagged++; } else if (out.code === 'blank') sum.blank++; else { sum.bad++; sum.lastErr = out.error || 'Sayfa okunamadı.'; }
+        if (out.code === 'ok') { sum.ok++; sum.lastNo = out.student_no || ''; if ((out.warnings || []).length) sum.flagged++; if (out.same_no) sum.sameNo++; }
+        else if (out.code === 'duplicate') { sum.dup++; sum.lastNo = out.student_no || ''; }
+        else if (out.code === 'blank') sum.blank++; else { sum.bad++; sum.lastErr = out.error || 'Sayfa okunamadı.'; }
         await progress(pg.total > 1 ? `Okunuyor: ${label} — ${pg.n} / ${pg.total}. sayfa` : `Okundu: ${label}`, pct(pg.n / pg.total), true);
       }
     } catch (e) {
@@ -244,13 +246,15 @@ async function readPapers(eid, files, progress) {
   }
   await flush();
   if (sum.pages <= 1 && files.length === 1) {
-    if (sum.ok) sum.text = `Kâğıt okundu${sum.lastNo ? ': ' + sum.lastNo : ''}.${sum.flagged ? ' Kontrol edilmesi gereken yerler var.' : ''}`;
+    if (sum.ok) sum.text = `Kâğıt okundu${sum.lastNo ? ': ' + sum.lastNo : ''}.${sum.sameNo ? ' Bu numarayla başka bir kâğıt daha var; kontrol listesine bakın.' : (sum.flagged ? ' Kontrol edilmesi gereken yerler var.' : '')}`;
+    else if (sum.dup) sum.text = `Bu kâğıt daha önce okunmuş${sum.lastNo ? ' (' + sum.lastNo + ')' : ''}; yeniden kaydedilmedi.`;
     else if (sum.blank) sum.text = 'Sayfa boş göründü; okunmadı.';
     else sum.text = 'Okunamadı: ' + sum.lastErr;
-    sum.kind = sum.ok ? (sum.flagged ? '' : 'ok') : 'bad';
+    sum.kind = sum.ok ? (sum.flagged || sum.sameNo ? '' : 'ok') : (sum.dup ? '' : 'bad');
   } else {
-    sum.text = `${sum.pages} sayfadan ${sum.ok} kâğıt okundu` + (sum.bad ? `, ${sum.bad} sayfa okunamadı` : '') + (sum.blank ? `, ${sum.blank} boş sayfa atlandı` : '') + '.';
-    sum.kind = sum.bad ? (sum.ok ? '' : 'bad') : 'ok';
+    sum.text = `${sum.pages} sayfadan ${sum.ok} kâğıt okundu` + (sum.dup ? `, ${sum.dup} kâğıt daha önce okunmuştu (yeniden kaydedilmedi)` : '') + (sum.bad ? `, ${sum.bad} sayfa okunamadı` : '') + (sum.blank ? `, ${sum.blank} boş sayfa atlandı` : '') + '.'
+      + (sum.sameNo ? ` ${sum.sameNo} kâğıtta numara başka bir kâğıtla aynı; kontrol listesine bakın.` : '');
+    sum.kind = sum.bad ? (sum.ok ? '' : 'bad') : (sum.dup || sum.sameNo ? '' : 'ok');
   }
   return sum;
 }
@@ -345,6 +349,51 @@ async function download(path) {
   showFile(name || 'dosya', blob);
 }
 
+// ------------------------------------------------------------ PDF'i uygulamanın içinde gösterme (Yardım)
+// Telefonda ayrı bir PDF görüntüleyiciye gerek kalmasın diye sayfalar pdf.js ile çizilip alt alta dizilir.
+async function viewPdf(path, title) {
+  const old = document.getElementById('pdfview');
+  if (old) old.remove();
+  const box = document.createElement('div');
+  box.id = 'pdfview';
+  box.setAttribute('role', 'dialog'); box.setAttribute('aria-modal', 'true'); box.setAttribute('aria-label', title);
+  box.innerHTML = `<div class="pv-bar"><b>${esc(title)}</b><span class="pv-n muted small">Açılıyor…</span><span class="spacer"></span>
+    <button class="btn small" data-x="share" disabled>Paylaş</button><button class="btn small primary" data-x="close">Kapat</button></div>
+    <div class="pv-pages" tabindex="0"></div>`;
+  document.body.appendChild(box);
+  const urls = [];
+  let open = true, doc = null;
+  const close = () => { open = false; urls.forEach((u) => URL.revokeObjectURL(u)); box.remove(); };
+  box.querySelector('[data-x=close]').onclick = close;
+  const count = box.querySelector('.pv-n'), list = box.querySelector('.pv-pages');
+  try {
+    const { blob, name } = await raw(path);
+    if (!open) return;
+    const share = box.querySelector('[data-x=share]');
+    share.disabled = false;
+    share.onclick = () => showFile(name || 'kilavuz.pdf', blob);
+    doc = await openPdf(await blob.arrayBuffer());
+    const width = Math.min(1100, Math.round(Math.min(list.clientWidth || 380, 900) * Math.min(window.devicePixelRatio || 1, 2.5)));
+    for (let n = 1; n <= doc.numPages && open; n++) {
+      count.textContent = `${n} / ${doc.numPages} sayfa hazırlanıyor…`;
+      const c = await pdfPageCanvas(doc, n, { width });
+      const jpg = await new Promise((resolve) => c.toBlob(resolve, 'image/jpeg', 0.86));
+      c.width = 0; c.height = 0;                              // iPhone'da tuval belleği sınırlı: hemen bırak
+      if (!open || !jpg) break;
+      const img = new Image();
+      img.alt = `${title}, ${n}. sayfa`;
+      img.src = URL.createObjectURL(jpg);
+      urls.push(img.src);
+      list.appendChild(img);
+    }
+    if (open) count.textContent = `${doc.numPages} sayfa`;
+  } catch (e) {
+    if (open) { count.textContent = ''; list.innerHTML = `<p class="pv-err">${esc(e.message || String(e))}</p>`; }
+  } finally {
+    if (doc) doc.close();
+  }
+}
+
 // ------------------------------------------------------------ çevrimdışı çalışma (hizmet işçisi)
 async function prepareOffline() {
   if (NATIVE || !('serviceWorker' in navigator) || params.has('nosw')) return;
@@ -414,7 +463,7 @@ async function main() {
     return bootFail('Uygulama başlatılamadı', (e && e.message || String(e)) + ' İnternet bağlantınızı denetleyip yeniden deneyin.');
   }
   try { if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {}); } catch (e) { /* yok say */ }
-  window.SD_BACKEND = { api, raw, blobUrl, download, readKey, readPapers, flush, info, heap: () => heap,
+  window.SD_BACKEND = { api, raw, blobUrl, download, viewPdf, readKey, readPapers, flush, info, heap: () => heap,
     prepare: (eid) => ensureReference(eid, 'student') };
   new MutationObserver(resolveImages).observe(document.body, { childList: true, subtree: true });
   document.addEventListener('visibilitychange', () => { if (document.hidden) flush().catch(() => {}); });

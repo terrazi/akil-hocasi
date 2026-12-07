@@ -88,7 +88,9 @@ textarea { min-height: 150px; resize: vertical; font-family: Consolas, "Cascadia
 
 /* --- ana düzen */
 .home { max-width: 980px; margin: 0 auto; padding: 44px 28px 60px; }
-.home-head { display: flex; align-items: flex-end; gap: 16px; margin-bottom: 26px; }
+.home-head { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-bottom: 26px; }
+.home-head .brand { flex: 1 1 100%; margin-bottom: 4px; }
+.home-head .spacer { display: none; }
 .brand { display: flex; align-items: center; gap: 12px; }
 .brand img { width: 40px; height: 40px; }
 .exam-list { display: grid; gap: 10px; }
@@ -219,6 +221,10 @@ input[type=search] { width: 100%; padding: 8px 10px; border: 1px solid var(--lin
 .dialog { background: var(--paper); border-radius: 12px; padding: 24px 26px; width: min(100%, 640px); max-height: 92vh; overflow: auto; }
 .dialog h2 { margin-bottom: 14px; }
 .dialog .row.end { justify-content: flex-end; margin-top: 20px; }
+.dialog.about { width: min(100%, 480px); }
+.dialog.about .brand { margin-bottom: 16px; }
+.dialog.about .brand h2 { margin: 0; }
+.dialog.about p { line-height: 1.55; }
 #toasts { position: fixed; right: 18px; bottom: 18px; z-index: 60; display: grid; gap: 8px; max-width: 460px; }
 .toast { background: var(--navy); color: #fff; border-radius: 9px; padding: 11px 16px; box-shadow: 0 6px 20px rgba(20, 33, 61, .3); }
 .toast.bad { background: var(--bad); }
@@ -264,3 +270,16 @@ textarea[data-sf] { min-height: 0; font-family: inherit; font-size: inherit; }
 .cam-status .bad { color: #FF9CA8; }
 .cam-status .muted { color: #B8C1D4; }
 .cam .btn:not(.go) { color: var(--ink); }
+
+/* Köşe kodu seçimi */
+.mk { display: inline-block; padding: 0; border: 0; border-radius: 3px; background-color: #000; background-image: var(--mk-sprite); background-repeat: no-repeat; image-rendering: pixelated; cursor: pointer; outline: 2px solid transparent; outline-offset: 2px; flex: 0 0 auto; }
+.mk:hover { outline-color: var(--line); }
+.mk.on { outline-color: var(--accent, #1F5FBF); }
+.mk:focus-visible { outline-color: var(--ink); }
+.mk.slot:disabled { cursor: default; opacity: 1; }
+.mk-top { display: flex; gap: 22px; align-items: center; flex-wrap: wrap; margin: 12px 0 14px; }
+.mk-page { display: grid; grid-template-columns: 46px 46px; gap: 34px 26px; padding: 10px; border: 1px solid var(--line); border-radius: 6px; background: #fff; position: relative; }
+.mk-page > span { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; pointer-events: none; text-align: center; }
+.mk-lib { max-height: 380px; overflow: auto; border: 1px solid var(--line); border-radius: 8px; padding: 6px 12px 12px; background: var(--desk); }
+.mk-lib h4 { margin: 12px 0 8px; font-size: 13px; }
+.mk-grid { display: flex; flex-wrap: wrap; gap: 8px; }

@@ -141,11 +141,29 @@ function homeHTML() {
       <div class="spacer"></div>
       ${S.exams.length ? '<button class="btn" data-act="grades">Ders notları</button><button class="btn" data-act="reports">Raporlar ve arama</button>' : ''}
       <button class="btn" data-act="settings">Ayarlar</button>
+      <button class="btn" data-act="help">Yardım</button>
+      <button class="btn" data-act="about">Hakkında</button>
       ${S.exams.length ? '<button class="btn primary" data-act="new-exam">Yeni sınav</button>' : ''}
     </div>
     ${S.exams.length ? `<input type="search" id="home-q" value="${esc(S.homeQ)}" placeholder="Sınavlarda ara: ders, sınav türü, bölüm, dönem, tarih, öğretim elemanı…" style="margin-bottom:14px">
       <div class="exam-list" id="exam-list">${examListHTML()}</div>` : empty}
   </div>`;
+}
+
+// Yardım: kullanım kılavuzu (PDF).  Bilgisayarda yeni sekmede, telefonda uygulamanın içinde açılır.
+function openHelp() {
+  $('#modal').innerHTML = '';
+  if (BK) return BK.viewPdf('/api/help.pdf', 'Kılavuz').catch(fail);
+  if (!window.open(withToken('/api/help.pdf'), '_blank')) toast('Kılavuz açılamadı; tarayıcınız yeni sekmeyi engelledi.', 'bad');
+}
+
+function aboutDialog() {
+  $('#modal').innerHTML = `<div class="dialog about" role="dialog" aria-modal="true" aria-label="Hakkında">
+    <div class="brand"><img src="${ICON}" alt=""><div><h2>Sınav Değerlendirme</h2><div class="muted small">Sürüm ${esc(S.app.version)}</div></div></div>
+    <p>${esc(S.app.about || '')}</p>
+    <div class="row end"><button class="btn" data-act="help">Kullanım kılavuzu</button><button class="btn primary" data-x="close">Kapat</button></div></div>`;
+  $('#modal [data-x=close]').onclick = () => { $('#modal').innerHTML = ''; };
+  $('#modal [data-x=close]').focus();
 }
 
 function newExamDialog() {
@@ -205,6 +223,7 @@ function sideHTML() {
     <div class="foot">
       <button class="btn" data-act="home">Bütün sınavlar</button>
       ${S.app.can_open ? '<button class="btn" data-act="open-folder">Sınav klasörünü aç</button>' : ''}
+      <button class="btn" data-act="help">Yardım</button>
     </div>`;
 }
 function refreshSide() { const el = $('#side'); if (el && S.cur) el.innerHTML = sideHTML(); const t = $('#title'); if (t && S.cur) t.textContent = S.cur.title; }
@@ -591,7 +610,7 @@ function papersZoneHTML() {
   if (P.files.length) {
     const st = { bekliyor: ['Sırada', 'info'], okunuyor: ['Okunuyor', 'info'], tamam: ['Okundu', 'ok'], hata: ['Okunamadı', 'bad'] };
     html += `<div class="card"><h2>Yüklenen dosyalar</h2><table><thead><tr><th>Dosya</th><th>Durum</th><th class="r">Sayfa</th><th class="r">Okunan kâğıt</th><th></th></tr></thead><tbody>
-      ${P.files.map((f) => `<tr><td>${esc(f.name)}${f.error ? `<div class="small" style="color:var(--bad)">${esc(f.error)}</div>` : ''}</td>
+      ${P.files.map((f) => `<tr><td>${esc(f.name)}${f.error ? `<div class="small" style="color:var(--bad)">${esc(f.error)}</div>` : ''}${f.dup ? `<div class="small" style="color:var(--warn)">${f.dup} kâğıt daha önce okunmuştu; yeniden kaydedilmedi.</div>` : ''}</td>
         <td><span class="tag ${st[f.status][1]}">${st[f.status][0]}</span></td><td class="r num">${f.pages || '–'}</td><td class="r num">${f.read}</td>
         <td class="r">${BK ? '' : `<button class="btn small" data-act="reread" data-name="${esc(f.name)}" ${P.busy ? 'disabled' : ''}>Yeniden oku</button>`}
           <button class="btn small danger" data-act="file-del" data-name="${esc(f.name)}" ${P.busy ? 'disabled' : ''}>Sil</button></td></tr>`).join('')}
@@ -633,13 +652,20 @@ function refreshPapersZone() {
   }
   refreshSide();
 }
+const dupTotal = () => ((S.papers && S.papers.files) || []).reduce((n, f) => n + (f.dup || 0), 0);
 function startPoll() {
   if (S.pollTimer) return;
+  const dup0 = dupTotal();                       // okuma bitince: bu yüklemede kaç kâğıt “zaten okunmuş” çıktı
   S.pollTimer = setInterval(async () => {
     if (!S.cur) return stopPoll();
     try { await loadPapers(); } catch (e) { return; }
     if (S.step === 5 && !S.rv) refreshPapersZone(); else refreshSide();
-    if (!S.papers.busy && !S.uploading) { stopPoll(); if (S.step === 6) render(); }
+    if (!S.papers.busy && !S.uploading) {
+      stopPoll();
+      const dup = dupTotal() - dup0;
+      if (dup > 0) toast(`${dup} kâğıt daha önce okunmuştu; yeniden kaydedilmedi.`, '');
+      if (S.step === 6) render();
+    }
   }, 900);
 }
 function stopPoll() { clearInterval(S.pollTimer); S.pollTimer = null; }
@@ -1023,6 +1049,7 @@ function settingsHTML() {
       <div class="muted small">Sınav ağırlıkları, geçme kuralları ve harf notu tablosu. Değişiklikler bütün derslerin not hesabına uygulanır.</div></div></div>
       <div class="spacer"></div><button class="btn" data-act="grades">Ders notları</button><button class="btn" data-act="home">Bütün sınavlar</button></div>
     ${formCardHTML()}
+    ${markerCardHTML()}
     <div class="card"><h2>Sınav ağırlıkları (%)</h2>
       <p class="lead">Başarı notu bu ağırlıklarla hesaplanır. Bir dersin ağırlıkları farklıysa “Ders notları” ekranında yalnızca o ders için değiştirebilirsiniz.</p>
       <div class="row">${W_KEYS.map(([k, t]) => `<label class="f" style="width:240px"><span>${t}</span><input type="number" min="0" max="100" step="any" data-sw="${k}" value="${esc(st.weights[k])}"></label>`).join('')}
@@ -1052,7 +1079,61 @@ async function openSettings() {
   await flushSave(); stopPoll();
   S.cur = null; S.view = 'settings'; S.set = null; S.backup = null;
   render(); window.scrollTo(0, 0);
-  setSettings(await api('GET', '/api/settings')); render();
+  const [set, lib] = await Promise.all([api('GET', '/api/settings'), S.mkLib ? S.mkLib : api('GET', '/api/markers')]);
+  if (!S.mkLib) { S.mkLib = lib; buildMarkerSprite(); }
+  S.mkSlot = 0;
+  setSettings(set); render();
+}
+
+// ---------------------------------------------------------------- köşe kodu seçimi
+// Kütüphanedeki bütün kodlar tek bir resme çizilir; kutucuklar bu resmin parçalarını gösterir.
+const MK_COLS = 20, MK_TILE = 60;
+function buildMarkerSprite() {
+  const items = S.mkLib.items, c = document.createElement('canvas');
+  c.width = MK_COLS * MK_TILE; c.height = Math.ceil(items.length / MK_COLS) * MK_TILE;
+  const g = c.getContext('2d');
+  g.fillStyle = '#000'; g.fillRect(0, 0, c.width, c.height);
+  g.fillStyle = '#fff';
+  S.mkIndex = {};
+  items.forEach((it, i) => {
+    S.mkIndex[it.key] = i;
+    const x0 = (i % MK_COLS) * MK_TILE, y0 = Math.floor(i / MK_COLS) * MK_TILE, cell = MK_TILE / (it.n + 2 * it.frame), w = it.bits.length / it.n;
+    for (let r = 0; r < it.n; r++) {
+      const row = parseInt(it.bits.substr(r * w, w), 16);
+      for (let k = 0; k < it.n; k++) if ((row >> (it.n - 1 - k)) & 1) g.fillRect(x0 + (it.frame + k) * cell, y0 + (it.frame + r) * cell, cell, cell);
+    }
+  });
+  S.mkSprite = c.toDataURL('image/png');
+}
+function mkTile(key, size, extra = '') {
+  const i = S.mkIndex[key] ?? S.mkIndex[S.mkLib.default];
+  return `class="mk ${extra}" style="width:${size}px;height:${size}px;background-size:${MK_COLS * size}px auto;background-position:-${(i % MK_COLS) * size}px -${Math.floor(i / MK_COLS) * size}px"`;
+}
+const MK_SLOTS = ['Sol üst', 'Sağ üst', 'Sağ alt', 'Sol alt'];
+function markerCardHTML() {
+  if (!S.mkLib) return '';
+  const cur = (S.set.form.markers && S.set.form.markers.length === 4) ? S.set.form.markers : Array(4).fill(S.mkLib.default);
+  const same = cur.every((k) => k === cur[0]) && !S.mkSplit;
+  const name = (k) => (S.mkLib.items[S.mkIndex[k]] || {}).name || '';
+  const slot = (i) => `<button type="button" ${mkTile(cur[i], 46, 'slot' + (!same && S.mkSlot === i ? ' on' : ''))} data-act="mk-slot" data-i="${i}" title="${esc(MK_SLOTS[i] + ': ' + name(cur[i]))}" aria-label="${esc(MK_SLOTS[i] + ' köşe: ' + name(cur[i]))}" ${same ? 'disabled' : ''}></button>`;
+  const groups = S.mkLib.groups.map(([g, title]) => {
+    const items = S.mkLib.items.filter((it) => it.group === g);
+    return `<h4>${esc(title)} <span class="muted small">(${items.length})</span></h4><div class="mk-grid">${items.map((it) =>
+      `<button type="button" ${mkTile(it.key, 40, (same ? cur[0] === it.key : cur[S.mkSlot] === it.key) ? 'on' : '')} data-act="mk-pick" data-key="${esc(it.key)}" title="${esc(it.name)}" aria-label="${esc(it.name)}"></button>`).join('')}</div>`;
+  }).join('');
+  return `<div class="card" style="--mk-sprite:url(${S.mkSprite})"><h2>Köşe kodları</h2>
+      <p class="lead">Formun dört köşesine basılan kare kodlar. Program kâğıdı bu karelerle bulur; içindeki desen sizin seçiminizdir. Önceden basılmış formlar, hangi kodla basılmış olursa olsun okunmaya devam eder.</p>
+      <div class="mk-top">
+        <div class="mk-page" aria-label="Seçili köşe kodları">${slot(0)}${slot(1)}<span class="muted small">cevap kâğıdı</span>${slot(3)}${slot(2)}</div>
+        <div>
+          <label class="row" style="gap:8px;flex-wrap:nowrap"><input type="checkbox" id="mk-same" ${same ? 'checked' : ''}> <span>Dört köşede aynı kod</span></label>
+          <p class="muted small" style="margin-top:6px">${same ? 'Aşağıdan bir kod seçin; dört köşeye de o basılır.' : 'Önce soldaki kâğıtta bir köşeye, sonra aşağıdan o köşeye basılacak koda dokunun.'}</p>
+          <p class="muted small" style="margin-top:6px">Seçili: <b>${esc(same ? name(cur[0]) : MK_SLOTS[S.mkSlot] + ' – ' + name(cur[S.mkSlot]))}</b></p>
+        </div>
+      </div>
+      <div class="mk-lib">${groups}</div>
+      <p class="muted small" style="margin-top:8px">Simgeli kodlar net bir tarama ya da fotoğraf ister ve yön için alttaki kod şeridinin okunması gerekir. Düşük çözünürlüklü tarayıcı ya da kamerada “Sade kodlar” daha güvenlidir.</p>
+      <div class="row" style="margin-top:14px"><button class="btn primary" data-act="st-save">Ayarları kaydet</button><button class="btn" data-act="st-sample">Örnek formu aç (PDF)</button></div></div>`;
 }
 function settingsSum() {
   const el = $('#sw-sum'); if (!el || !S.set) return;
@@ -1159,6 +1240,17 @@ const A = {
   reports: () => openReports(),
   grades: () => openGrades(),
   settings: () => openSettings(),
+  help: () => openHelp(),
+  'mk-slot': (el) => { S.mkSlot = Number(el.dataset.i); render(); },
+  'mk-pick': (el) => {
+    const f = S.set.form, cur = (f.markers && f.markers.length === 4) ? f.markers.slice() : Array(4).fill(S.mkLib.default);
+    const same = cur.every((k) => k === cur[0]) && !S.mkSplit;
+    if (same) f.markers = Array(4).fill(el.dataset.key); else { cur[S.mkSlot] = el.dataset.key; f.markers = cur; }
+    const lib = $('.mk-lib'), top = lib ? lib.scrollTop : 0;
+    render();
+    if ($('.mk-lib')) $('.mk-lib').scrollTop = top;
+  },
+  about: () => aboutDialog(),
   'gr-tab': (el) => { S.gr.tab = el.dataset.tab; render(); },
   'gr-course': (el) => openGrades(el.dataset.key, 'ders'),
   'gr-student': (el) => openStudent(el.dataset.no),
@@ -1361,6 +1453,13 @@ document.addEventListener('change', (ev) => {
   }
   if (t.id === 'gr-course' && S.gr) { S.gr.key = t.value; S.gr.program = ''; S.gr.exported = null; loadCourse().then(render).catch(fail); return; }
   if (t.id === 'gr-program' && S.gr) { S.gr.program = t.value; S.gr.exported = null; loadCourse().then(render).catch(fail); return; }
+  if (t.id === 'mk-same' && S.set) {
+    const f = S.set.form, cur = (f.markers && f.markers.length === 4) ? f.markers : Array(4).fill(S.mkLib.default);
+    S.mkSplit = !t.checked;
+    if (t.checked) f.markers = Array(4).fill(cur[S.mkSlot || 0]);
+    S.mkSlot = 0;
+    render(); return;
+  }
   if (t.dataset.ff !== undefined && S.set) {
     const all = ((S.setMeta || {}).form_fields || []).map(([k]) => k), max = (S.setMeta || {}).form_max_fields || 6;
     const on = new Set(S.set.form.fields); if (t.checked) on.add(t.dataset.ff); else on.delete(t.dataset.ff);
