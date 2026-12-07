@@ -17,7 +17,9 @@ MM = 72.0 / 25.4
 PT_MM = 25.4 / 72.0
 FONT = "SDSans"
 FONT_B = "SDSans-Bold"
-CLASS_LABEL = "SINIF"            # öğrencinin elle yazdığı kutu; program okumaz
+CLASS_LABEL = "SINIF"            # öğrencinin elle yazdığı kutu; program okumaz (Ayarlar'dan değiştirilebilir)
+FOOTER_TEXT = "BAŞARILAR DİLERİZ."   # formun sağ alt köşesindeki yazı (Ayarlar'dan değiştirilebilir)
+GLYPH_GRAY = 0.55                # yuvarlakların içindeki harf ve rakamların tonu
 _fonts_ready = False
 
 
@@ -150,7 +152,21 @@ def _bubble(p: Pen, x, y, r, label, font, filled=False):
         p.circle(x, y, r, lw=0.2, stroke=0.0, fill=0.0)
     else:
         p.circle(x, y, r, lw=0.2, stroke=0.0, fill=None)
-        p.centered_glyph(x, y, label, font, gray=0.55)
+        p.centered_glyph(x, y, label, font, gray=GLYPH_GRAY, bold=True)
+
+
+def _crossed_bubble(p: Pen, x, y, r, label, font):
+    """Bu sınavda geçerli olmayan seçenek: yuvarlak basılır, üstüne çarpı konur."""
+    _bubble(p, x, y, r, label, font)
+    k = r * 1.15
+    p.line(x - k, y - k, x + k, y + k, lw=0.24)
+    p.line(x - k, y + k, x + k, y - k, lw=0.24)
+
+
+def _preset_bubble(p: Pen, x, y, r, label, font):
+    """Formda hazır işaretli basılan yuvarlak: siyah zemin, beyaz harf."""
+    p.circle(x, y, r, lw=0.2, stroke=0.0, fill=0.0)
+    p.centered_glyph(x, y, label, font, gray=1.0, bold=True)
 
 
 DEFAULT_FIELDS = ["ders_kodu", "ders_adi", "sinav", "tarih", "donem", "ogretim"]
@@ -269,7 +285,7 @@ DEFAULT_RULES = [
     "Köşelerdeki kareleri ve alttaki şeridi karalamayınız.",
     "Öğrenci numaranızı hem yazınız hem kodlayınız.",
 ]
-BOOKLET_RULE = "Kitapçık türünüzü (A, B, C, D) mutlaka işaretleyiniz."
+BOOKLET_RULE = "Kitapçık türünüzü ({}) mutlaka işaretleyiniz."
 
 
 def _student_block(p: Pen, lay: L.Layout, student: dict | None, style: dict | None = None, booklet: str = "") -> None:
@@ -298,33 +314,32 @@ def _student_block(p: Pen, lay: L.Layout, student: dict | None, style: dict | No
 
     by = lay.panel_row_y
     bh = L.PANEL_ROW_H
-    if spec.n_booklets > 1:                    # sınıf | kitapçık türü | imza
-        w1 = L.SUBE_W
-        p.rect(nx, by, w1, bh, lw=0.3, radius=1.2)
-        p.text(nx + 1.6, by + 3.2, CLASS_LABEL, size=5.6, gray=0.4)
-        kx, ky, kw, kh = lay.booklet_box
-        p.rect(kx, ky, kw, kh, lw=0.5, radius=1.2)
-        p.text(kx + 1.6, ky + 3.2, "KİTAPÇIK", size=5.6, bold=True)
-        p.text(kx + 1.6, ky + 5.6, "TÜRÜ", size=5.6, bold=True)
-        for j, (x, y) in enumerate(lay.booklet_bubbles):
-            ch = L.BOOKLET_LETTERS[j]
+    st = style or {}
+    w1 = L.SUBE_W                              # sınıf | kitapçık türü | imza
+    p.rect(nx, by, w1, bh, lw=0.3, radius=1.2)
+    p.text(nx + 1.6, by + 3.2, (st.get("class_label") or CLASS_LABEL).strip(), size=5.6, gray=0.4, max_w=w1 - 3)
+    kx, ky, kw, kh = lay.booklet_box
+    p.rect(kx, ky, kw, kh, lw=0.5, radius=1.2)
+    p.text(kx + 1.6, ky + 3.2, "KİTAPÇIK", size=5.6, bold=True)
+    p.text(kx + 1.6, ky + 5.6, "TÜRÜ", size=5.6, bold=True)
+    valid = spec.booklets                      # "" (tek kitapçık), "AB", "ABC" ya da "ABCD"
+    for (x, y), ch in zip(lay.booklet_slots, L.BK_SLOTS):
+        if ch in valid:                        # öğrencinin işaretlediği, programın okuduğu yuvarlaklar
             _bubble(p, x, y, L.BK_R, ch, 6.0, filled=(booklet == ch))
-        ix = kx + kw + 2.0
-        p.rect(ix, by, nx + nw - ix, bh, lw=0.3, radius=1.2)
-        p.text(ix + 1.6, by + 3.2, "İMZA", size=5.6, gray=0.4)
-    else:
-        w1 = nw * 0.38
-        p.rect(nx, by, w1, bh, lw=0.3, radius=1.2)
-        p.text(nx + 1.6, by + 3.2, CLASS_LABEL, size=5.6, gray=0.4)
-        p.rect(nx + w1 + 2.0, by, nw - w1 - 2.0, bh, lw=0.3, radius=1.2)
-        p.text(nx + w1 + 3.6, by + 3.2, "İMZA", size=5.6, gray=0.4)
+        elif ch == L.BK_SINGLE and not valid:  # tek kitapçık: T hazır işaretli basılır
+            _preset_bubble(p, x, y, L.BK_R, ch, 6.0)
+        else:                                  # bu sınavda olmayan türlerin üstü çizilir
+            _crossed_bubble(p, x, y, L.BK_R, ch, 6.0)
+    ix = kx + kw + 2.0
+    p.rect(ix, by, nx + nw - ix, bh, lw=0.3, radius=1.2)
+    p.text(ix + 1.6, by + 3.2, "İMZA", size=5.6, gray=0.4)
 
     iy = by + bh + 2.0
     ih = L.BLOCK_BOTTOM - iy
     p.rect(nx, iy, nw, ih, lw=0.3, radius=1.2)
     p.text(nx + 2.0, iy + 4.0, "İŞARETLEME KURALLARI", size=6.6, bold=True)
     custom = [str(s).strip() for s in ((style or {}).get("rules") or []) if str(s).strip()]
-    lines = custom[:6] if custom else DEFAULT_RULES + ([BOOKLET_RULE] if spec.n_booklets > 1 else [])
+    lines = custom[:6] if custom else DEFAULT_RULES + ([BOOKLET_RULE.format(", ".join(spec.booklets))] if spec.n_booklets > 1 else [])
     ty = iy + 8.0
     step = 3.5 if len(lines) <= 5 else 3.2
     for s in lines:
@@ -401,11 +416,18 @@ def _answers(p: Pen, lay: L.Layout, marks: list[str] | None) -> None:
                 p.line(cx + 1.0, yy, cx + lay.col_content, yy, lw=0.12, gray=0.7)
 
 
-def _footer(p: Pen, lay: L.Layout) -> None:
+FOOTER_X0 = L.STRIP_X + L.STRIP_BITS * L.STRIP_CELL + 2.4     # şeridin sağındaki boşluğun başı
+
+
+def _footer(p: Pen, lay: L.Layout, style: dict | None = None) -> None:
     spec = lay.spec
-    kind = "A" if spec.kind == L.KIND_KEY else "Ö"
-    p.text(22.0, L.STRIP_Y + 3.4, f"{kind}-{spec.exam_code:04d} · {spec.n_questions} soru", size=5.4, gray=0.4)
-    p.text(188.0, L.STRIP_Y + 3.4, f"{APP_NAME} {__version__}", size=5.0, gray=0.5, align="right")
+    key = spec.kind == L.KIND_KEY
+    p.text(22.0, L.STRIP_Y + 3.4, f"{'A' if key else 'Ö'}-{spec.exam_code:04d} · {spec.n_questions} soru", size=5.4, gray=0.4)
+    if key:                                    # öğretim elemanının şablonu: hangi sürümle basıldığı yazar
+        p.text(188.0, L.STRIP_Y + 3.4, f"{APP_NAME} {__version__}", size=5.0, gray=0.5, align="right")
+        return
+    text = ((style or {}).get("footer") or FOOTER_TEXT).strip()
+    p.text(188.0, L.STRIP_Y + 3.5, text, size=6.2, bold=True, align="right", max_w=188.0 - FOOTER_X0)
 
 
 def _draw_page(c: canvas.Canvas, exam: dict, lay: L.Layout, student: dict | None, marks: list[str] | None,
@@ -423,7 +445,7 @@ def _draw_page(c: canvas.Canvas, exam: dict, lay: L.Layout, student: dict | None
         _student_block(p, lay, student, style, booklet)
     _answers(p, lay, marks)
     _draw_strip(p, spec)
-    _footer(p, lay)
+    _footer(p, lay, style)
 
 
 def build_form_pdf(exam: dict, kind: int = L.KIND_STUDENT, students: list[dict] | None = None,

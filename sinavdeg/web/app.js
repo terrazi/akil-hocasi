@@ -270,7 +270,7 @@ function stepQuestions() {
           <span class="stepper"><button data-act="qcount" data-d="-1" ${dis} aria-label="Bir azalt">−</button><input type="number" id="qcount" min="1" max="${S.cur.capacity}" value="${n}" ${dis}><button data-act="qcount" data-d="1" ${dis} aria-label="Bir artır">+</button></span></label>
         <label class="f"><span>Çoktan seçmeli sorularda şık sayısı</span><select id="nopt" ${dis}>${[5, 4, 3, 2].map((k) => `<option value="${k}" ${k === e.n_options ? 'selected' : ''}>${k} (A–${'ABCDE'[k - 1]})</option>`).join('')}</select></label>
         <label class="f"><span>Öğrenci numarası kaç haneli?</span><input type="number" id="iddig" min="1" max="${S.app.max_id_digits}" value="${e.id_digits}" ${dis}></label>
-        <label class="f"><span>Kitapçık türü</span><select id="nbk" ${dis}>${[[1, 'Yok (tek tür)'], [2, 'A, B'], [3, 'A, B, C'], [4, 'A, B, C, D']].map(([v, t]) => `<option value="${v}" ${v === (e.booklets || 1) ? 'selected' : ''}>${t}</option>`).join('')}</select></label>
+        <label class="f"><span>Kitapçık türü</span><select id="nbk" ${dis}>${[[1, 'Tek (T hazır işaretli)'], [2, 'A, B'], [3, 'A, B, C'], [4, 'A, B, C, D']].map(([v, t]) => `<option value="${v}" ${v === (e.booklets || 1) ? 'selected' : ''}>${t}</option>`).join('')}</select></label>
       </div>${BKS() ? '<p class="muted small" style="margin-top:10px">Öğrenci formda kitapçık türünü işaretler; her kitapçığın cevap anahtarı “Cevap anahtarı” adımında ayrı girilir ve kâğıt kendi kitapçığının anahtarıyla puanlanır.</p>' : ''}</div>
     <div class="card"><h2>Sorular ve puanlar</h2>
       <p class="lead">Toplam <b id="ptotal">${fmt(S.cur.total_points)}</b> puan. Her sorunun türünü ve puanını ayrı ayrı belirleyebilirsiniz.</p>
@@ -997,6 +997,8 @@ function formCardHTML() {
         <label class="f"><span>Üst başlık (boşsa sınav bilgilerindeki üniversite / okul yazılır)</span><input type="text" data-sf="header1" maxlength="110" value="${esc(f.header1)}" placeholder="ör. … ÜNİVERSİTESİ"></label>
         <label class="f"><span>İkinci başlık (boşsa bölüm – program yazılır)</span><input type="text" data-sf="header2" maxlength="110" value="${esc(f.header2)}" placeholder="ör. … Meslek Yüksekokulu"></label>
         <label class="f"><span>Form başlığı</span><input type="text" data-sf="title" maxlength="60" value="${esc(f.title)}" placeholder="ÖĞRENCİ CEVAP FORMU"></label>
+        <label class="f"><span>Alt yazı (sağ alt köşe)</span><input type="text" data-sf="footer" maxlength="40" value="${esc(f.footer || '')}" placeholder="BAŞARILAR DİLERİZ."></label>
+        <label class="f"><span>Ad kutusunun altındaki kutunun etiketi</span><input type="text" data-sf="class_label" maxlength="24" value="${esc(f.class_label || '')}" placeholder="SINIF"></label>
       </div>
       <h3 style="margin-top:16px">Bilgi kutusundaki alanlar <span class="muted small">(en fazla ${M.form_max_fields || 6})</span></h3>
       <div class="row" style="gap:6px 18px">${(M.form_fields || []).map(([k, t]) => `<label class="row" style="gap:8px"><input type="checkbox" data-ff="${k}" ${f.fields.includes(k) ? 'checked' : ''}> ${t}</label>`).join('')}</div>
@@ -1007,7 +1009,7 @@ function formCardHTML() {
       <h3 style="margin-top:16px">Yeni sınavlarda</h3>
       <div class="grid c3">
         <label class="f"><span>Öğrenci numarası kaç haneli?</span><input type="number" min="1" max="${S.app.max_id_digits}" data-st="id_digits" value="${esc(st.id_digits)}"></label>
-        <label class="f"><span>Kitapçık türü</span><select data-st="booklets">${[[1, 'Yok (tek tür)'], [2, 'A, B'], [3, 'A, B, C'], [4, 'A, B, C, D']].map(([v, t]) => `<option value="${v}" ${Number(st.booklets) === v ? 'selected' : ''}>${t}</option>`).join('')}</select></label>
+        <label class="f"><span>Kitapçık türü</span><select data-st="booklets">${[[1, 'Tek (T hazır işaretli)'], [2, 'A, B'], [3, 'A, B, C'], [4, 'A, B, C, D']].map(([v, t]) => `<option value="${v}" ${Number(st.booklets) === v ? 'selected' : ''}>${t}</option>`).join('')}</select></label>
       </div>
       <p class="muted small" style="margin-top:8px">Formdaki numara kutuları tam bu hane sayısı kadar olur. Her sınavda “Sorular ve formlar” adımından ayrıca değiştirilebilir.</p>
       <div class="row" style="margin-top:14px"><button class="btn primary" data-act="st-save">Ayarları kaydet</button><button class="btn" data-act="st-sample">Örnek formu aç (PDF)</button></div></div>`;

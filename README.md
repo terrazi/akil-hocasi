@@ -70,10 +70,14 @@ basılmış (köşeye özel dört ayrı kodlu) formlar okunmaya devam eder.
   Öğrenci formda kitapçık türünü işaretler; her kitapçığın cevap anahtarı ayrı girilir ya da yüklenir (anahtar
   şablonunda da kitapçık işaretlenir; dört sayfa tek PDF olarak yüklenebilir). Kâğıt kendi kitapçığının anahtarıyla
   puanlanır. Kitapçık işaretlenmemişse cevaplara en çok uyan kitapçık varsayılır ve kâğıt kontrol listesine düşer.
+  Formdaki kutuda her zaman A, B, C, D ve T (tek) yuvarlakları bulunur: tek kitapçıklı sınavda T hazır işaretli,
+  A–D çarpılı basılır; çok kitapçıklı sınavda o sınavda olmayan türler ve T çarpılıdır. Çarpılı ve hazır işaretli
+  yuvarlaklar okunmaz.
 - **Öğrenci numarası:** hane sayısı Ayarlar'dan belirlenir; formdaki kutular tam o kadar olur. Sınıf listesindeki
   numaralar farklı uzunluktaysa program uyarır.
-- **Form şablonu (Ayarlar):** üst başlıklar, form başlığı, bilgi kutusundaki alanlar, işaretleme kuralları ve sol/sağ
-  logo. Şablon okuma düzenini değiştirmez; önceden basılmış formlar okunmaya devam eder.
+- **Form şablonu (Ayarlar):** üst başlıklar, form başlığı, bilgi kutusundaki alanlar, işaretleme kuralları, sol/sağ
+  logo, sağ alttaki yazı (varsayılan “BAŞARILAR DİLERİZ.”) ve ad kutusunun altındaki kutunun etiketi (varsayılan
+  “SINIF”). Şablon okuma düzenini değiştirmez; önceden basılmış formlar okunmaya devam eder.
 - **Kâğıt görüntüleri:** “Excel raporu” adımındaki düğme, okunan kâğıtların görüntülerini “öğrenci no - adı soyadı”
   adıyla sınavın `cikti/Kâğıt Görüntüleri` klasörüne çıkarır (telefonda zip olarak verir).
 

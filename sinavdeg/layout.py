@@ -87,9 +87,11 @@ BOOKLET_LETTERS = "ABCD"
 MAX_BOOKLETS = 4
 BK_R = ID_R
 BK_PITCH = 6.4
-PANEL_ROW_H = 11.0      # şube / kitapçık / imza kutularının yüksekliği
-SUBE_W = 30.0           # kitapçık kutusu varken şube / grup kutusunun genişliği
-BK_BOX_W = 42.0
+PANEL_ROW_H = 11.0      # sınıf / kitapçık / imza kutularının yüksekliği
+SUBE_W = 30.0           # sınıf kutusunun genişliği
+BK_SINGLE = "T"         # tek kitapçıklı sınavda formda hazır işaretli basılan "Tek" yuvarlağı (okunmaz)
+BK_SLOTS = BOOKLET_LETTERS + BK_SINGLE      # öğrenci formundaki yuvarlaklar: A B C D T
+BK_BOX_W = 48.4         # A–D yuvarlaklarının yeri 1.3.0'dan beri aynı; T sağa eklendi
 BK_KEY_X0 = 164.0
 BK_KEY_PITCH = 8.0
 BK_KEY_Y = ID_TOP + 7.6
@@ -308,7 +310,7 @@ class Layout:
     # --- kitapçık türü
     @property
     def panel_row_y(self) -> float:
-        """Ad kutusunun altındaki kutu sırasının (şube, kitapçık, imza) üst kenarı."""
+        """Ad kutusunun altındaki kutu sırasının (sınıf, kitapçık, imza) üst kenarı."""
         return self.name_box[1] + self.name_box[3] + 2.0
 
     @property
@@ -324,8 +326,16 @@ class Layout:
         if self.spec.kind == KIND_KEY:
             return [(BK_KEY_X0 + j * BK_KEY_PITCH, BK_KEY_Y) for j in range(n)]
         x, y, w, _h = self.booklet_box
-        x0 = x + w - 4.6 - (MAX_BOOKLETS - 1) * BK_PITCH        # yuvarlakların yeri kitapçık sayısından bağımsız
-        return [(x0 + j * BK_PITCH, y + 7.0) for j in range(n)]
+        return self.booklet_slots[:n]
+
+    @cached_property
+    def booklet_slots(self) -> list[tuple[float, float]]:
+        """Öğrenci formundaki beş yuvarlağın (A–D ve T) yeri; kitapçık sayısından bağımsızdır.
+
+        Okunanlar yalnızca booklet_bubbles'tır; geçerli olmayanlar formda üstü çizili basılır."""
+        x, y, w, _h = self.booklet_box
+        x0 = x + w - 4.6 - (len(BK_SLOTS) - 1) * BK_PITCH
+        return [(x0 + j * BK_PITCH, y + 7.0) for j in range(len(BK_SLOTS))]
 
     # --- şerit
     def strip_cells(self) -> list[tuple[float, float, float, float]]:

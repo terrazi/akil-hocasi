@@ -30,6 +30,8 @@ DEFAULTS = {
         "header1": "",                 # üst başlık; boşsa sınav bilgilerindeki üniversite / okul
         "header2": "",                 # ikinci başlık; boşsa bölüm – program
         "title": "",                   # form başlığı; boşsa "ÖĞRENCİ CEVAP FORMU"
+        "class_label": "",             # ad kutusunun altındaki elle doldurulan kutunun etiketi; boşsa "SINIF"
+        "footer": "",                  # formun sağ altındaki yazı; boşsa "BAŞARILAR DİLERİZ."
         "fields": ["ders_kodu", "ders_adi", "sinav", "tarih", "donem", "ogretim"],   # bilgi kutusundaki alanlar
         "rules": [],                   # işaretleme kuralları; boşsa varsayılan metin
     },
@@ -97,9 +99,9 @@ def clean(data: dict) -> dict:
         out["booklets"] = int(_num(data["booklets"], "Kitapçık türü sayısı", 1, 4))
     if isinstance(data.get("form"), dict):
         src, form = data["form"], out["form"]
-        for k in ("header1", "header2", "title"):
+        for k, n in (("header1", 110), ("header2", 110), ("title", 110), ("class_label", 24), ("footer", 40)):
             if k in src:
-                form[k] = " ".join(str(src[k] or "").split())[:110]
+                form[k] = " ".join(str(src[k] or "").split())[:n]
         if "fields" in src:
             valid = [k for k, _ in FORM_FIELDS]
             fields = []

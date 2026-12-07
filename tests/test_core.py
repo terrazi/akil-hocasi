@@ -1111,3 +1111,79 @@ def test_uniform_corner_codes_any_rotation_and_legacy_forms():
     found = omr.detect_markers(cv2.cvtColor(np.ascontiguousarray(np.rot90(img, 2)), cv2.COLOR_BGR2GRAY))
     assert sorted(found) == [0, 1, 3]
     assert omr.read_page(np.ascontiguousarray(np.rot90(img, 2)), spec).booklet == "C"
+
+
+# ------------------------------------------------------------------ kitapçık kutusu: A–D + hazır işaretli T, alt yazı
+
+def _ink(img, x_mm, y_mm, r_mm, dpi=200):
+    """Yuvarlağın iç bölümündeki koyuluk (0 beyaz … 1 siyah)."""
+    k = dpi / 25.4
+    r = int(r_mm * k * 0.7)
+    g = cv2.cvtColor(img, cv2.COLOR_BGR2GRAY)[int(y_mm * k) - r:int(y_mm * k) + r + 1, int(x_mm * k) - r:int(x_mm * k) + r + 1]
+    return 1.0 - float(g.mean()) / 255.0
+
+
+def test_booklet_box_single_T_and_crossed_types(tmp_path):
+    """Tek kitapçıkta T hazır işaretli, A–D çarpılı basılır; çok kitapçıkta A–D'nin yeri eskisiyle aynıdır."""
+    one = synth.demo_exam(20)
+    four = dict(synth.demo_exam(20), booklets=4)
+    two = dict(synth.demo_exam(20), booklets=2)
+    lay1, lay4, lay2 = (L.Layout(M.form_spec(e)) for e in (one, four, two))
+    assert L.BK_SLOTS == "ABCDT" and lay1.booklet_bubbles == [] and len(lay1.booklet_slots) == 5
+    assert lay4.booklet_bubbles == lay4.booklet_slots[:4] and lay2.booklet_bubbles == lay2.booklet_slots[:2]
+    bx = lay4.booklet_box[0]                       # 1.3.0'da basılmış formlardaki yerler: kutunun solundan 18,2 mm, 6,4 mm aralık
+    assert [round(x - bx, 3) for x, _ in lay4.booklet_bubbles] == [18.2, 24.6, 31.0, 37.4]
+    assert lay4.booklet_box[0] + lay4.booklet_box[2] < L.PAGE_W - 12.0 - 15.0      # imza kutusuna yer kalır
+
+    img1, img4, img2 = (synth.render_form(e) for e in (one, four, two))
+    t1 = [_ink(img1, x, y, L.BK_R) for x, y in lay1.booklet_slots]
+    assert t1[4] > 0.75 and all(0.08 < v < 0.45 for v in t1[:4])                  # T dolu, A–D çarpılı
+    t4 = [_ink(img4, x, y, L.BK_R) for x, y in lay4.booklet_slots]
+    assert max(t4[:4]) < min(t1[:4]) and t4[4] > max(t4[:4]) + 0.05               # A–D açık, T çarpılı
+    t2 = [_ink(img2, x, y, L.BK_R) for x, y in lay2.booklet_slots]
+    assert max(t2[:2]) < min(t2[2:])                                              # A, B açık; C, D, T çarpılı
+
+    rng = np.random.default_rng(21)
+    spec1 = M.form_spec(one)
+    ans = synth.random_answers(spec1, rng, blank=0.0)
+    res = omr.read_page(synth.photo_distort(synth.fill_sheet(img1, lay1, 200, ans, "202612345", rng), rng), spec1)
+    assert res.ok and res.answers == ans and res.student_no == "202612345" and res.booklet == "" and res.booklet_status == ""
+    spec2 = M.form_spec(two)
+    ans2 = synth.random_answers(spec2, rng, blank=0.0)
+    res2 = omr.read_page(synth.scan_distort(synth.fill_sheet(img2, lay2, 200, ans2, "202612346", rng, booklet="B"), rng), spec2)
+    assert res2.ok and res2.answers == ans2 and res2.booklet == "B" and res2.booklet_status == "ok"
+
+
+def test_form_footer_and_class_label_from_settings(tmp_path):
+    app = server.App(Store(str(tmp_path / "veri")), threaded=False)
+
+    def call(method, path, query=None, body=b""):
+        status, ctype, data, name = app.dispatch(method, path, query or {}, body if isinstance(body, bytes) else json.dumps(body).encode())
+        return status, (json.loads(data) if ctype.startswith("application/json") else data)
+
+    st, cur = call("GET", "/api/settings")
+    assert cur["settings"]["form"]["footer"] == "" and cur["settings"]["form"]["class_label"] == ""
+    form = dict(cur["settings"]["form"], footer="  Hepinize   başarılar. ", class_label="ŞUBE / GRUP" + "x" * 40)
+    st, saved = call("PUT", "/api/settings", body={"form": form})
+    assert st == 200 and saved["settings"]["form"]["footer"] == "Hepinize başarılar." and len(saved["settings"]["form"]["class_label"]) == 24
+
+    seen = []
+    orig = formpdf.Pen.text
+
+    def spy(self, x, y, s, **kw):
+        seen.append(str(s))
+        return orig(self, x, y, s, **kw)
+
+    formpdf.Pen.text = spy
+    try:
+        ex = synth.demo_exam(20)
+        formpdf.build_form_pdf(ex, L.KIND_STUDENT)
+        assert formpdf.FOOTER_TEXT in seen and formpdf.CLASS_LABEL in seen and not any("Sınav Değerlendirme" in s for s in seen)
+        seen.clear()
+        formpdf.build_form_pdf(ex, L.KIND_STUDENT, style={"footer": "Hepinize başarılar.", "class_label": "ŞUBE"})
+        assert "Hepinize başarılar." in seen and "ŞUBE" in seen and formpdf.FOOTER_TEXT not in seen
+        seen.clear()
+        formpdf.build_form_pdf(ex, L.KIND_KEY)
+        assert formpdf.FOOTER_TEXT not in seen and any(s.startswith("Sınav Değerlendirme") for s in seen)
+    finally:
+        formpdf.Pen.text = orig
