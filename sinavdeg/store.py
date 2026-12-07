@@ -70,6 +70,30 @@ def safe_name(name: str) -> str:
     return (stem[:140].rstrip(" .") + ext) or "dosya"
 
 
+def _full_no(no: str) -> bool:
+    """Öğrenci numarası eksiksiz okunmuş mu (boş değil, okunamayan hanesi yok)."""
+    return bool(no) and no.isdigit()
+
+
+def _same_paper(papers: list[dict], name: str, res, camera: bool = False) -> dict | None:
+    """Bu okuma, daha önce kaydedilmiş bir kâğıdın aynısı mı?
+
+    Numara eksiksiz okunmuşsa sınavın bütün kâğıtlarında aynı numara + aynı kitapçık + aynı işaretler aranır. Numarası
+    okunamayan kâğıtlar dosya yüklemede tekrar sayılmaz (iki öğrencinin işaretleri aynı olabilir); kamerayla seri okumada
+    aynı oturumda ham numarası ve işaretleri aynı olan kare aynı kâğıttır."""
+    if not any(res.answers):
+        return None
+    no = G.clean_student_no(res.student_no)
+    for old in papers:
+        if old.get("answers") != res.answers:
+            continue
+        if _full_no(no) and old.get("student_no") == no and (old.get("booklet") or "") == (res.booklet or ""):
+            return old
+        if camera and old.get("file") == name and (old.get("no_raw") == res.student_no or old.get("student_no") == no):
+            return old
+    return None
+
+
 class Store:
     def __init__(self, root: str):
         self.root = root
@@ -365,10 +389,12 @@ class Store:
 
     def read_image(self, exam_id: str, name: str, page_no: int, total: int, img, spec=None,
                    dedupe: bool = False, keep_problem: bool = True) -> dict:
-        """Bir sayfa görüntüsünü okur ve sonucu kaydeder.  Dönen değer: {'code': ..., 'paper': kimlik}.
+        """Tek sayfayı okur ve kâğıdı kaydeder.
 
-        dedupe: kamerayla seri okumada aynı kâğıt iki kez çekilirse (aynı numara ve aynı işaretler) ikincisi
-        kaydedilmez, 'duplicate' döner."""
+        Aynı kâğıt ikinci kez gelirse (aynı öğrenci numarası, aynı kitapçık ve aynı işaretler) yeniden kaydedilmez;
+        'duplicate' döner ve dosyanın "dup" sayacı artar. Numara aynı, işaretler farklıysa kâğıt kaydedilir, iki kâğıt
+        da “Aynı numara birden fazla kâğıtta” uyarısıyla kontrol listesine düşer ('same_no').
+        dedupe: kamerayla seri okuma; aynı oturumda aynı kare ikinci kez çekilirse numara okunamasa da kaydedilmez."""
         if spec is None:
             spec = M.form_spec(self.load(exam_id))
         res = omr.read_page(img, spec)
@@ -377,13 +403,12 @@ class Store:
             if name not in data["files"]:
                 return {"code": "removed"}          # okuma sırasında dosya silindi
             out = {"code": res.code or "ok"}
-            if res.ok and dedupe:
-                no = G.clean_student_no(res.student_no)
-                for old in data["papers"]:
-                    if (old.get("file") == name and old.get("answers") == res.answers and any(res.answers)
-                            and (old.get("no_raw") == res.student_no or old.get("student_no") == no)):
-                        return {"code": "duplicate", "paper": old["id"], "student_no": old.get("student_no", "")}
-            if res.ok:
+            old = _same_paper(data["papers"], name, res, camera=dedupe) if res.ok else None
+            if old is not None:
+                out = {"code": "duplicate", "paper": old["id"], "student_no": old.get("student_no", "")}
+                if not dedupe:                      # kamerada aynı kare defalarca gelebilir; sayaç yalnızca dosyalarda tutulur
+                    data["files"][name]["dup"] = int(data["files"][name].get("dup", 0)) + 1
+            elif res.ok:
                 data["seq"] += 1
                 pid = f"k{data['seq']:05d}"
                 with open(self.page_path(exam_id, pid + ".jpg"), "wb") as f:
@@ -397,7 +422,9 @@ class Store:
                     "warnings": res.warnings, "edited": False, "reviewed": False,
                 })
                 data["files"][name]["read"] = int(data["files"][name].get("read", 0)) + 1
-                out.update(paper=pid, student_no=G.clean_student_no(res.student_no), warnings=res.warnings)
+                no = G.clean_student_no(res.student_no)
+                out.update(paper=pid, student_no=no, warnings=res.warnings,
+                           same_no=bool(_full_no(no) and sum(1 for q in data["papers"] if q.get("student_no") == no) > 1))
             elif res.code != "blank" and not keep_problem:
                 return {"code": res.code, "error": res.error}       # kamera denemesi: okunamayan kare kaydedilmez
             elif res.code != "blank":
@@ -531,7 +558,7 @@ class Reader:
                     data["files"][name].update(**kw)
                     store.save_papers(exam_id, data)
 
-        file_state(status="okunuyor", error="", read=0, pages=0)
+        file_state(status="okunuyor", error="", read=0, pages=0, dup=0)
         n_pages = 0
         try:
             for page_no, total, img in pdfio.iter_pages(path):

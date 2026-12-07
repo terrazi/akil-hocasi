@@ -11,6 +11,7 @@ from reportlab.pdfgen import canvas
 
 from . import APP_NAME, __version__
 from . import layout as L
+from . import markers as MK
 from . import model as M
 from .paths import asset_path
 
@@ -114,19 +115,20 @@ class Pen:
 
 # ---------------------------------------------------------------- parçalar
 
-def _draw_marker(p: Pen, marker_id: int, legacy: bool = False) -> None:
-    """Köşe kodu: yeni formlarda dört köşede aynı desen; legacy=True eski (köşeye özel) desenleri basar."""
-    x0, y0 = L.marker_origin(marker_id)
+def _draw_marker(p: Pen, corner: int, key: str) -> None:
+    """Köşe kodu: siyah kare, içinde beyaz hücreler (sade kodda 4x4, simgeli kodda 8x8 hücre)."""
+    x0, y0 = L.marker_origin(corner)
     s = L.MARKER_SIZE
-    cell = s / 6.0
+    bits = MK.cells(key)
+    n = len(bits)
+    cell = s / n
     p.rect(x0, y0, s, s, stroke=None, fill=0.0)
-    bits = L.MARKER_BITS[marker_id] if legacy else L.MARKER_UNIFORM
-    for r in range(6):
+    for r in range(n):
         c = 0
-        while c < 6:
+        while c < n:
             if bits[r][c]:
                 c2 = c
-                while c2 < 6 and bits[r][c2]:
+                while c2 < n and bits[r][c2]:
                     c2 += 1
                 p.rect(x0 + c * cell, y0 + r * cell - 0.01, (c2 - c) * cell, cell + 0.02, stroke=None, fill=1.0)
                 c = c2
@@ -436,8 +438,10 @@ def _draw_page(c: canvas.Canvas, exam: dict, lay: L.Layout, student: dict | None
                style: dict | None = None, booklet: str = "") -> None:
     p = Pen(c)
     spec = lay.spec
-    for mid in range(4):
-        _draw_marker(p, mid, bool((style or {}).get("legacy_markers")))
+    st = style or {}
+    keys = MK.normalize_set(st.get("markers") or st.get("marker"))    # sol üst, sağ üst, sağ alt, sol alt
+    for corner in range(4):                    # eski formlardaki köşeye özel kodlar yalnızca sınamalarda basılır
+        _draw_marker(p, corner, f"kare-{corner}" if st.get("legacy_markers") else keys[corner])
     is_key = spec.kind == L.KIND_KEY
     title = "CEVAP ANAHTARI" if is_key else (((style or {}).get("title") or "").strip() or "ÖĞRENCİ CEVAP FORMU")
     _header(p, exam, title, style)

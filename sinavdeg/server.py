@@ -18,10 +18,10 @@ from urllib.parse import parse_qs, unquote, urlparse
 
 import cv2
 
-from . import APP_NAME, __version__
+from . import ABOUT, APP_NAME, GUIDE_FILE, GUIDE_NAME, __version__
 import zipfile
 
-from . import excel, formpdf, grades, grading as G, importers, layout as L, model as M, omr, paths, pdfio, reports, roster
+from . import excel, formpdf, grades, grading as G, importers, layout as L, markers as MK, model as M, omr, paths, pdfio, reports, roster
 from . import settings as ST
 import numpy as np
 
@@ -104,6 +104,8 @@ class App:
         r("GET", r"/api/ping", self.ping)
         r("POST", r"/api/bye", self.bye)
         r("GET", r"/api/app", self.app_info)
+        r("GET", r"/api/help\.pdf", self.help_pdf)
+        r("GET", r"/api/markers", self.markers)
         r("GET", r"/api/exams", self.exams_list)
         r("POST", r"/api/exams", self.exams_create)
         r("GET", r"/api/exams/(?P<eid>[^/]+)", self.exam_get)
@@ -208,7 +210,20 @@ class App:
         return {"name": APP_NAME, "version": __version__, "data_root": self.store.root, "web": self.web,
                 "can_open": os.name == "nt" and not os.environ.get("SINAVDEG_NO_OPEN"),
                 "sinav_turleri": M.SINAV_TURLERI, "unvanlar": M.UNVANLAR, "info_fields": M.INFO_FIELDS,
-                "max_id_digits": L.MAX_ID_DIGITS, "max_booklets": L.MAX_BOOKLETS}
+                "max_id_digits": L.MAX_ID_DIGITS, "max_booklets": L.MAX_BOOKLETS,
+                "about": ABOUT, "help": os.path.isfile(paths.asset_path(GUIDE_FILE))}
+
+    def markers(self, rq):
+        """Köşe kodu kütüphanesi (Ayarlar'daki seçim penceresi)."""
+        return MK.library()
+
+    def help_pdf(self, rq):
+        """Kullanım kılavuzu (Yardım düğmesi)."""
+        try:
+            with open(paths.asset_path(GUIDE_FILE), "rb") as f:
+                return Raw(f.read(), "application/pdf", GUIDE_NAME, inline=True)
+        except OSError:
+            raise HttpError(404, "Kullanım kılavuzu bu kurulumda bulunamadı.")
 
     # ------------------------------------------------------------ sınavlar
     def exams_list(self, rq):
@@ -542,7 +557,7 @@ class App:
         Arayüz bununla formun görüş alanında ve sabit olduğunu anlar; okuma tam çözünürlüklü kareyle yapılır."""
         img = rgba_to_bgr(rq.body(), self._int(rq, "w"), self._int(rq, "h"))
         gray = cv2.cvtColor(img, cv2.COLOR_BGR2GRAY)
-        found = omr.detect_markers(gray)
+        found = omr.detect_markers(gray, loose=True)      # simgeli kodlar küçük karede seçilemez: siyah kareler yeter
         h, w = gray.shape[:2]
         centers = {str(i): [round(float(np.mean(c[:, 0])) / w, 4), round(float(np.mean(c[:, 1])) / h, 4)]
                    for i, c in ((i, np.asarray(c, dtype=np.float32).reshape(-1, 2)) for i, c in found.items())}

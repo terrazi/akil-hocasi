@@ -140,3 +140,14 @@ body.mobil:has(#overlay:not(:empty)) .snapbar { display: none; }
 @media (max-width: 760px) {
   #toasts { top: calc(10px + env(safe-area-inset-top)); bottom: auto; }
 }
+
+/* Yardım: uygulama içi PDF görüntüleyici */
+#pdfview { position: fixed; inset: 0; z-index: 45; background: #5b6472; display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr); overflow: hidden; }
+#pdfview .pv-bar { display: flex; align-items: center; gap: 8px; min-width: 0; padding: calc(8px + env(safe-area-inset-top)) 10px 8px; background: var(--paper); border-bottom: 1px solid var(--line); }
+#pdfview .pv-bar b { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; flex: 0 1 auto; }
+#pdfview .pv-bar .spacer { flex: 1 1 0; min-width: 0; }
+#pdfview .pv-bar .btn { flex: 0 0 auto; white-space: nowrap; }
+#pdfview .pv-n { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; flex: 0 1 auto; }
+#pdfview .pv-pages { overflow: auto; -webkit-overflow-scrolling: touch; padding: 8px 6px calc(16px + env(safe-area-inset-bottom)); display: grid; grid-template-columns: minmax(0, 900px); justify-content: center; gap: 8px; align-content: start; }
+#pdfview .pv-pages img { display: block; width: 100%; height: auto; background: #fff; box-shadow: 0 1px 4px rgba(0, 0, 0, .35); }
+#pdfview .pv-err { color: #fff; padding: 24px; text-align: center; }

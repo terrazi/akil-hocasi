@@ -3,12 +3,15 @@ sayfayı düzeltir, öğrenci numarasını ve cevap işaretlerini çıkarır."""
 from __future__ import annotations
 
 import dataclasses
+import itertools
 from dataclasses import dataclass, field
 
 import cv2
 import numpy as np
 
 from . import layout as L
+from . import markers as MK
+from . import symbols as SY
 
 S = 10.0                      # düzeltilmiş sayfada milimetre başına piksel
 VIEW_S = 6.0                  # kontrol ekranı görüntüsünde milimetre başına piksel
@@ -44,7 +47,7 @@ class ReadResult:
 
 # ------------------------------------------------------------------ işaretçiler
 
-def _make_detector():
+def _params():
     p = cv2.aruco.DetectorParameters()
     p.cornerRefinementMethod = cv2.aruco.CORNER_REFINE_SUBPIX
     p.adaptiveThreshWinSizeMin = 5
@@ -52,37 +55,151 @@ def _make_detector():
     p.adaptiveThreshWinSizeStep = 12
     p.minMarkerPerimeterRate = 0.02
     p.polygonalApproxAccuracyRate = 0.05
-    return cv2.aruco.ArucoDetector(_DICT, p)
+    return p
 
 
 _DETECTOR = None
 
 
-def _detect_once(gray: np.ndarray, scale: float = 1.0) -> tuple[dict, list]:
-    """Bir görüntüdeki köşe kodları: (eski formların köşeye özel kodları {0..3: köşeler}, yeni formların ortak kodları)."""
+# --- Köşe kodlarının tanınması --------------------------------------------------------------------------------
+# Köşe kodu siyah bir karedir.  İçi ya sade bir koddur (4x4 hücre; ArUco çözer, yönü kesindir) ya da bir simgedir
+# (16x16 hücre; symbols.py).  Simgeler, bulunan kare adaylarının kalıplarla karşılaştırılmasıyla tanınır.  Dört
+# köşede aynı kod da, her köşede ayrı kod da olabilir; okuyucunun hangisinin basıldığını bilmesi gerekmez.
+# Kâğıdın yönü sade koddan kesin okunur.  Simgede kanıta (benzerlik puanına) bakılır ve yön ayrıca alttaki şeritle
+# doğrulanır; şerit okunamıyorsa sayfa okunmaz (yanlış yönde okuma riski alınmaz).
+SYM_CELL = 2                                   # kalıpta hücre başına piksel
+SYM_W = SY.SIZE * SYM_CELL                     # kalıbın kenarı (çerçeve dahil)
+PLAIN_W = 6 * 6                                # sade kod kalıbının kenarı (6x6 hücre)
+SYM_MIN = 0.42                                 # bir adayın bir kalıba benzerliği en az bu kadar olmalı
+SYM_MEAN = 0.50                                # seçilen köşelerin ortalama benzerliği en az bu kadar olmalı
+LOOSE = 0.45                                   # kamera yoklamasında: siyah çerçeveli her kare aday sayılır
+_SYM_T: dict = {}
+_PLAIN_T: dict = {}
+
+
+def _unit(t: np.ndarray) -> np.ndarray:
+    t = t.astype(np.float32).ravel()
+    t = t - t.mean()
+    return t / (np.linalg.norm(t) + 1e-9)
+
+
+def _sym_templates(soft: bool) -> np.ndarray:
+    """Simge kalıpları: satır başına bir simge (sıfır ortalamalı, birim uzunlukta).  soft: küçük/bulanık kodlar için."""
+    if soft not in _SYM_T:
+        rows = []
+        for sym in SY.SYMBOLS:
+            full = np.zeros((SY.SIZE, SY.SIZE), np.float32)
+            full[SY.FRAME:-SY.FRAME, SY.FRAME:-SY.FRAME] = np.array(sym["bits"], np.float32)
+            t = cv2.resize(full, (SYM_W, SYM_W), interpolation=cv2.INTER_NEAREST)
+            rows.append(_unit(cv2.GaussianBlur(t, (0, 0), 1.9 if soft else 0.9)))
+        _SYM_T[soft] = np.stack(rows)
+    return _SYM_T[soft]
+
+
+def _plain_template(n: int, soft: bool) -> np.ndarray:
+    if (n, soft) not in _PLAIN_T:
+        full = np.array(MK.cells(f"kare-{n}"), np.float32)
+        t = cv2.resize(full, (PLAIN_W, PLAIN_W), interpolation=cv2.INTER_NEAREST)
+        _PLAIN_T[(n, soft)] = _unit(cv2.GaussianBlur(t, (0, 0), 2.6 if soft else 1.2))
+    return _PLAIN_T[(n, soft)]
+
+
+def _patch(gray: np.ndarray, quad: np.ndarray, w: int) -> np.ndarray | None:
+    """Kare adayını w x w piksele açar (0 koyu … 1 açık).  Karşıtlığı yoksa None."""
+    side = float(np.mean([np.linalg.norm(quad[(i + 1) % 4] - quad[i]) for i in range(4)]))
+    W = 2 * w                                   # iki kat açıp alan ortalamasıyla küçült: örtüşme olmasın
+    dst = np.array([[0, 0], [W, 0], [W, W], [0, W]], np.float32) - 0.5
+    src = gray
+    if side > 2.5 * W:
+        k = int(side / W)
+        src = cv2.blur(gray, (k, k))
+    big = cv2.warpPerspective(src, cv2.getPerspectiveTransform(quad.astype(np.float32), dst), (W, W),
+                              flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE)
+    p = cv2.resize(big, (w, w), interpolation=cv2.INTER_AREA).astype(np.float32)
+    lo, hi = np.percentile(p, (5, 95))
+    if hi - lo < 40:
+        return None
+    return np.clip((p - lo) / (hi - lo), 0, 1)
+
+
+def _side(quad: np.ndarray) -> float:
+    return float(np.mean([np.linalg.norm(quad[(i + 1) % 4] - quad[i]) for i in range(4)]))
+
+
+def _sym_evidence(gray: np.ndarray, quad: np.ndarray, loose: bool = False) -> np.ndarray | None:
+    """Kare adayının, dört yönün her biri için en çok benzediği simgeye benzerliği: (4,).  Çerçevesi koyu değilse None.
+
+    Yön r: adayın r. köşesi simgenin sol üst köşesi sayılır."""
+    patch = _patch(gray, quad, SYM_W)
+    if patch is None:
+        return None
+    c = SY.FRAME * SYM_CELL - 1
+    ring = np.concatenate([patch[:c].ravel(), patch[-c:].ravel(), patch[:, :c].ravel(), patch[:, -c:].ravel()])
+    if ring.mean() > 0.45:                      # çerçeve koyu değil: bu bir köşe kodu olamaz
+        return None
+    T = _sym_templates(_side(quad) < 3.0 * SY.SIZE)
+    e = np.array([float((T @ _unit(np.rot90(patch, r))).max()) for r in range(4)], np.float32)
+    return np.maximum(e, LOOSE) if loose else e
+
+
+def _refine(gray: np.ndarray, pts: np.ndarray) -> np.ndarray:
+    """Simgeli kodun köşelerini alt piksel duyarlığında düzeltir (sade kodlarda bunu ArUco yapar)."""
+    w = int(np.clip(_side(pts) / 12.0, 2, 8))
+    p = pts.astype(np.float32).reshape(-1, 1, 2).copy()
+    try:
+        cv2.cornerSubPix(gray, p, (w, w), (-1, -1), (cv2.TERM_CRITERIA_EPS + cv2.TERM_CRITERIA_MAX_ITER, 30, 0.01))
+    except cv2.error:
+        return pts
+    out = p.reshape(4, 2).astype(np.float64)
+    return out if np.abs(out - pts).max() <= w + 1 else pts
+
+
+def _detect_once(gray: np.ndarray, scale: float = 1.0, loose: bool = False) -> tuple[dict, list]:
+    """Bir görüntüdeki köşe kodları.
+
+    Döner: (eski formların köşeye özel kodları {0..3: köşeler}, öteki kodların adayları).
+    Aday: {"pts": köşeler (4x2), "e": dört yön için kanıt (4,), "exact": yön kesin mi (sade kod)}."""
     global _DETECTOR
     if _DETECTOR is None:
-        _DETECTOR = _make_detector()
-    corners, ids, _ = _DETECTOR.detectMarkers(gray)
-    found, same = {}, []
-    if ids is None:
-        return {}, same
-    for c, i in zip(corners, np.asarray(ids).flatten().tolist()):
-        pts = np.asarray(c).reshape(4, 2).astype(np.float64) / scale
-        if i in (0, 1, 2, 3):
+        _DETECTOR = cv2.aruco.ArucoDetector(_DICT, _params())
+    corners, ids, rejected = _DETECTOR.detectMarkers(gray)
+    found, cands, unknown = {}, [], [np.asarray(q, np.float64).reshape(4, 2) for q in (rejected or ())]
+    for c, i in zip(corners or (), np.asarray(ids).flatten().tolist() if ids is not None else ()):
+        raw = np.asarray(c).reshape(4, 2).astype(np.float64)
+        if i in MK.LEGACY_IDS:
+            pts = raw / scale
             per = cv2.arcLength(pts.astype(np.float32), True)
             if i not in found or per > found[i][1]:
                 found[i] = (pts, per)
-        elif i == L.MARKER_ID:
-            same.append(pts)
-    return {i: v[0] for i, v in found.items()}, same
+            continue
+        if i in MK.WEAK_IDS:                    # yalın desenli kod: sayfadaki başka kareler de böyle çözülebiliyor
+            unknown.append(raw)
+            continue
+        # ArUco bir simgeyi de yanlışlıkla sade kod sanabilir: sade kalıba, simgelere benzediğinden daha çok benzemeli
+        patch = _patch(gray, raw, PLAIN_W)
+        plain = float(_plain_template(i, _side(raw) < 30) @ _unit(patch)) if patch is not None else 1.0
+        sym = _sym_evidence(gray, raw) if plain < 0.9 else None
+        if sym is not None and float(sym.max()) > plain + 0.05:
+            unknown.append(raw)
+        else:
+            cands.append({"pts": raw / scale, "e": np.array([1.0, 0.0, 0.0, 0.0], np.float32), "exact": True})
+    if len(found) < 4 and sum(1 for c in cands if c["exact"]) < 4:
+        for q in unknown:
+            sides = [np.linalg.norm(q[(i + 1) % 4] - q[i]) for i in range(4)]
+            if min(sides) < 9 or max(sides) > 1.6 * min(sides):
+                continue
+            e = _sym_evidence(gray, q, loose)
+            if e is not None and float(e.max()) >= SYM_MIN:
+                cands.append({"pts": _refine(gray, q) / scale, "e": e, "exact": False})
+    return {i: v[0] for i, v in found.items()}, cands
 
 
 def _place_uniform(marks: list) -> dict:
-    """Dört köşede aynı kod basılı formda her kodun hangi köşe olduğunu bulur: {0: sol üst, 1: sağ üst, 2: sağ alt, 3: sol alt}.
+    """Köşe sırası kendi duruşuna göre verilmiş kodların her birinin sayfanın hangi köşesi olduğunu bulur:
+    {0: sol üst, 1: sağ üst, 2: sağ alt, 3: sol alt}.
 
-    Kodun köşe sırası kendi duruşuna göre geldiği için sayfanın "sağ" ve "aşağı" yönleri kodlardan okunur;
-    köşe, kodun bu eksenlerdeki konumundan belirlenir (kâğıt ters ya da yan dursa da doğru çıkar)."""
+    Sayfanın "sağ" ve "aşağı" yönleri kodların kendi köşe sırasından okunur; köşe, kodun bu eksenlerdeki konumundan
+    belirlenir (kâğıt ters ya da yan dursa da doğru çıkar)."""
     if len(marks) < 3:
         return {}
     P = np.asarray(marks, dtype=np.float64)                     # n x 4 x 2: sol üst, sağ üst, sağ alt, sol alt
@@ -107,44 +224,131 @@ def _place_uniform(marks: list) -> dict:
     return out
 
 
-def _merge_same(same: list, new: list) -> None:
-    """Aynı kodun farklı denemelerde yeniden bulunan kopyalarını eler."""
-    for pts in new:
-        c, side = pts.mean(axis=0), np.linalg.norm(pts[1] - pts[0])
-        if all(np.linalg.norm(c - q.mean(axis=0)) > 0.5 * side for q in same):
-            same.append(pts)
+def _best_corner_set(picks: list) -> tuple[dict, float, bool] | None:
+    """Adaylar (kanıt, köşeler, yön, kesin mi) arasından sayfanın köşelerine oturan dörtlüyü (yoksa üçlüyü) seçer.
+
+    Kodlar aynı boyda olmalı ve aralarındaki uzaklık formdaki ölçülere uymalıdır; böylece sayfadaki başka kareler
+    (harfler, kutular) köşe kodu sanılmaz, kâğıdın yan durduğu varsayım da elenir.
+    Döner: (köşeler, ortalama kanıt, yön kesin mi: hepsi sade kod mu)."""
+    for size in (4, 3):
+        for combo in itertools.combinations(picks, size):
+            marks = [np.roll(q, -r, axis=0) for _e, q, r, _x in combo]
+            sides = [_side(m) for m in marks]
+            if max(sides) > 1.5 * min(sides):
+                continue
+            placed = _place_uniform(marks)
+            if len(placed) != size:
+                continue
+            k = float(np.median(sides)) / L.MARKER_SIZE               # milimetre başına piksel
+            cen = {i: p.mean(axis=0) for i, p in placed.items()}
+            ok = True
+            for a, b, mm in ((0, 1, L.PAGE_W), (3, 2, L.PAGE_W), (0, 3, L.PAGE_H), (1, 2, L.PAGE_H)):
+                if a in cen and b in cen:
+                    want = (mm - 2 * L.MARKER_EDGE - L.MARKER_SIZE) * k
+                    if not (0.7 * want <= float(np.linalg.norm(cen[a] - cen[b])) <= 1.4 * want):
+                        ok = False
+            if ok:
+                return placed, float(np.mean([e for e, _q, _r, _x in combo])), all(x for _e, _q, _r, x in combo)
+    return None
 
 
-def detect_markers(gray: np.ndarray) -> dict:
-    """Köşe kodlarını bulur: {köşe (0 sol üst, 1 sağ üst, 2 sağ alt, 3 sol alt): 4x2 köşe dizisi}.
+def _hypotheses(cands: list) -> list[tuple[dict, bool, float]]:
+    """Adaylardan sayfanın olası duruşlarını çıkarır; en güçlü kanıtlı olan başta: [(köşeler, kesin mi, kanıt), …]."""
+    if len(cands) < 3:
+        return []
+    # Köşe kodları sayfadaki en büyük siyah karelerdir; onlardan belirgin biçimde küçük kareler (harfler, kutular,
+    # yuvarlaklar) bir simgeye benzese de köşe kodu olamaz.
+    big = max(_side(c["pts"]) for c in cands)
+    cands = [c for c in cands if _side(c["pts"]) >= 0.55 * big]
+    if len(cands) < 3:
+        return []
 
-    Yeni formlarda dört köşede aynı kod, eski formlarda köşeye özel dört ayrı kod vardır; ikisi de okunur."""
-    found, same = _detect_once(gray)
+    def ang(v):
+        return float(np.arctan2(v[1], v[0]))
 
-    def best() -> dict:
-        placed = _place_uniform(same[:8]) if len(same) >= 3 else {}
-        return placed if len(placed) > len(found) else found
+    base = ang(cands[0]["pts"][1] - cands[0]["pts"][0])
+    out = []
+    for k in range(4):                           # sayfanın "sağ" yönü için dört olasılık
+        want = base + k * np.pi / 2
+        picks = []
+        for c in cands:
+            q = c["pts"]
+            d = [abs(np.angle(np.exp(1j * (ang(q[(r + 1) % 4] - q[r]) - want)))) for r in range(4)]
+            r = int(np.argmin(d))
+            if c["e"][r] >= SYM_MIN:
+                picks.append((float(c["e"][r]), q, r, bool(c["exact"])))
+        if len(picks) < 3:
+            continue
+        picks.sort(key=lambda t: (-t[3], -t[0]))                      # önce kesin (sade) kodlar, sonra kanıta göre
+        hit = _best_corner_set(picks[:6])
+        if hit is not None and hit[1] >= SYM_MEAN:
+            out.append((hit[0], hit[2], hit[1]))
+    out.sort(key=lambda h: (-len(h[0]), -int(h[1]), -h[2]))
+    return out
 
-    if len(best()) == 4:
-        return best()
-    h, w = gray.shape[:2]
-    attempts = [(cv2.GaussianBlur(gray, (5, 5), 0), 1.0)]
-    clahe = cv2.createCLAHE(clipLimit=3.0, tileGridSize=(8, 8))
-    attempts.append((clahe.apply(gray), 1.0))
-    m = max(h, w)
-    if m > 1800:
-        sc = 1400.0 / m
-        attempts.append((cv2.resize(gray, None, fx=sc, fy=sc, interpolation=cv2.INTER_AREA), sc))
-    if m < 1500:
-        attempts.append((cv2.resize(gray, None, fx=2.0, fy=2.0, interpolation=cv2.INTER_CUBIC), 2.0))
-    for img, sc in attempts:
-        old, new = _detect_once(img, sc)
+
+def _merge_cands(have: list, new: list) -> None:
+    """Aynı kodun farklı denemelerde yeniden bulunan kopyalarını eler (kesin olan ya da kanıtı güçlü olan kalır)."""
+    for c in new:
+        cen, side = c["pts"].mean(axis=0), _side(c["pts"])
+        for i, o in enumerate(have):
+            if np.linalg.norm(cen - o["pts"].mean(axis=0)) <= 0.5 * side:
+                if (c["exact"], float(c["e"].max())) > (o["exact"], float(o["e"].max())):
+                    have[i] = c
+                break
+        else:
+            have.append(c)
+
+
+def detect_page(gray: np.ndarray, loose: bool = False) -> list[tuple[dict, bool]]:
+    """Köşe kodlarından sayfanın olası duruşlarını bulur: [(köşeler {0 sol üst, 1 sağ üst, 2 sağ alt, 3 sol alt}, kesin mi)].
+
+    İlk öğe en güçlü olasılıktır.  "Kesin": yön sade koddan (ya da eski formların köşeye özel kodlarından) okundu.
+    Kesin değilse (simgeli kodlar) çağıran, alttaki şeridi okuyarak doğru duruşu seçer."""
+    found, cands = {}, []
+
+    def result() -> list[tuple[dict, bool]]:
+        hyps = [(p, x) for p, x, _e in _hypotheses(cands)]
+        n = len(hyps[0][0]) if hyps else 0
+        if len(found) > n or (found and not hyps):
+            return [(dict(found), True)] + hyps
+        return hyps
+
+    def variants():
+        yield gray, 1.0
+        yield cv2.GaussianBlur(gray, (5, 5), 0), 1.0
+        yield cv2.createCLAHE(clipLimit=3.0, tileGridSize=(8, 8)).apply(gray), 1.0
+        m = max(gray.shape[:2])
+        if m > 1800:
+            sc = 1400.0 / m
+            yield cv2.resize(gray, None, fx=sc, fy=sc, interpolation=cv2.INTER_AREA), sc
+        if m < 1500:
+            yield cv2.resize(gray, None, fx=2.0, fy=2.0, interpolation=cv2.INTER_CUBIC), 2.0
+
+    res: list = []
+    for img, sc in variants():
+        old, new = _detect_once(img, sc, loose)
         for i, pts in old.items():
             found.setdefault(i, pts)
-        _merge_same(same, new)
-        if len(best()) == 4:
+        _merge_cands(cands, new)
+        res = result()
+        if res and len(res[0][0]) == 4:
             break
-    return best()
+    return res
+
+
+def detect_markers(gray: np.ndarray, loose: bool = False) -> dict:
+    """Köşe kodlarını bulur: {köşe (0 sol üst, 1 sağ üst, 2 sağ alt, 3 sol alt): 4x2 köşe dizisi}.
+
+    Simgeli kodlarda yön kesin olmayabilir; okuma için detect_page kullanılır.  loose: canlı kamera görüntüsünün
+    küçültülmüş karesinde formun görünüp görünmediğini anlamak için (simge seçilemese de siyah kareler sayılır)."""
+    res = detect_page(gray, loose)
+    return res[0][0] if res else {}
+
+
+def _flip_half_turn(found: dict) -> dict:
+    """Aynı köşeler, kâğıt baş aşağı varsayılarak."""
+    return {(i + 2) % 4: np.roll(p, -2, axis=0) for i, p in found.items()}
 
 
 def _homography(found: dict) -> tuple[np.ndarray | None, float]:
@@ -444,20 +648,60 @@ def _decide(vals: np.ndarray, th: dict) -> tuple[list[int], str]:
 
 # ------------------------------------------------------------------ ana okuma
 
-def _read_strip(norm: np.ndarray) -> dict | None:
+def _strip_bits(norm: np.ndarray, xs: list[float], ys: list[float]) -> dict | None:
+    """Şeridin hücrelerini verilen merkezlerde (milimetre) okur."""
     vals = []
-    for i in range(L.STRIP_BITS):
-        x = (L.STRIP_X + (i + 0.5) * L.STRIP_CELL) * S
-        y = (L.STRIP_Y + L.STRIP_H / 2) * S
-        hw = L.STRIP_CELL * S * 0.25
-        hh = L.STRIP_H * S * 0.30
-        patch = norm[int(y - hh):int(y + hh) + 1, int(x - hw):int(x + hw) + 1]
+    hw, hh = L.STRIP_CELL * S * 0.25, L.STRIP_H * S * 0.30
+    for x, y in zip(xs, ys):
+        patch = norm[max(0, int(y * S - hh)):int(y * S + hh) + 1, max(0, int(x * S - hw)):int(x * S + hw) + 1]
+        if patch.size == 0:
+            return None
         vals.append(float(patch.mean()))
     lo, hi = min(vals), max(vals)
     if hi - lo < 0.25:
         return None
     thr = (lo + hi) / 2.0
     return L.decode_strip([1 if v < thr else 0 for v in vals])
+
+
+def _read_strip(norm: np.ndarray) -> tuple[dict | None, bool]:
+    """Alt kenardaki kod şeridini okur.  Döner: (şerit, yerinden kaymış mıydı).
+
+    Önce şeridin formdaki yerinde okunur.  Okunamazsa (kâğıt kıvrık ya da fotoğraf eğikse şerit birkaç milimetre
+    kayabilir) şeridin gerçek yeri görüntüden bulunur: siyah hücrelerin oluşturduğu bandın uçları ve eğrisi ölçülür,
+    hücreler bu eğri üzerinde okunur.  Şeritte başlangıç/bitiş deseni ve sağlama olduğundan yanlış okuma kabul edilmez."""
+    n = L.STRIP_BITS
+    xs = [L.STRIP_X + (i + 0.5) * L.STRIP_CELL for i in range(n)]
+    out = _strip_bits(norm, xs, [L.STRIP_Y + L.STRIP_H / 2] * n)
+    if out is not None:
+        return out, False
+    pad_x, pad_y = 3.0, 4.5
+    x0, x1 = int((L.STRIP_X - pad_x) * S), int((L.STRIP_X + n * L.STRIP_CELL + pad_x) * S)
+    y0, y1 = int((L.STRIP_Y - pad_y) * S), min(norm.shape[0], int((L.STRIP_Y + L.STRIP_H + pad_y) * S))
+    band = norm[y0:y1, x0:x1]
+    if band.size == 0:
+        return None, False
+    dark = band < 0.5
+    need = 0.55 * L.STRIP_H * S                               # sütunda şerit yüksekliğinin yarısından çoğu koyu olmalı (yazı elenir)
+    cols = np.nonzero(dark.sum(axis=0) >= need)[0]
+    if len(cols) < 0.2 * n * L.STRIP_CELL * S:
+        return None, False
+    rows = np.arange(band.shape[0], dtype=np.float64)[:, None]
+    cy = (dark[:, cols] * rows).sum(axis=0) / dark[:, cols].sum(axis=0)        # her koyu sütunun düşey ağırlık merkezi
+    fit = np.polyfit(cols.astype(np.float64), cy, 2)                           # kıvrık kâğıtta şerit hafif yay çizer
+    keep = np.abs(np.polyval(fit, cols) - cy) < 0.25 * L.STRIP_H * S           # şeride ait olmayan sütunları at
+    if keep.sum() < 0.6 * len(cols):
+        return None, False
+    cols, cy = cols[keep], cy[keep]
+    fit = np.polyfit(cols.astype(np.float64), cy, 2)
+    left, right = float(cols.min()), float(cols.max()) + 1.0                   # şerit iki ucunda da siyah hücreyle biter
+    width = (right - left) / S
+    if not (0.94 * n * L.STRIP_CELL <= width <= 1.06 * n * L.STRIP_CELL):
+        return None, False
+    cell = width / n
+    cx = [(x0 + left) / S + (i + 0.5) * cell for i in range(n)]
+    cyv = [(y0 + float(np.polyval(fit, x * S - x0))) / S for x in cx]
+    return _strip_bits(norm, cx, cyv), True
 
 
 def _ink_ratio(gray: np.ndarray) -> float:
@@ -471,7 +715,8 @@ def read_page(img: np.ndarray, spec: L.FormSpec, accept_any_kind: bool = False,
     """Bir sayfayı okur. spec sınav tanımından gelen form düzenidir."""
     res = ReadResult()
     gray = img if img.ndim == 2 else cv2.cvtColor(img, cv2.COLOR_BGR2GRAY)
-    found = detect_markers(gray)
+    hyps = detect_page(gray)
+    found, exact = hyps[0] if hyps else ({}, True)
     res.markers = len(found)
     ids = set(found)
     enough = len(found) >= 3 or ids in ({0, 2}, {1, 3})
@@ -483,16 +728,58 @@ def read_page(img: np.ndarray, spec: L.FormSpec, accept_any_kind: bool = False,
             res.error = ("Form bulunamadı: köşelerdeki siyah karelerin en az üçü görünmüyor. "
                          "Sayfanın tamamı görünecek şekilde yeniden tarayın ya da fotoğraflayın.")
         return res
-    H, err = _homography(found)
+
+    def flatten(marks: dict):
+        H, _err = _homography(marks)
+        if H is None:
+            return None, None, None
+        warped = cv2.warpPerspective(gray, H, (CANON_W, CANON_H), flags=cv2.INTER_LINEAR,
+                                     borderMode=cv2.BORDER_CONSTANT, borderValue=255)
+        norm = _normalize(warped)
+        strip, moved = _read_strip(norm)
+        return H, norm, (strip, moved)
+
+    moved = False
+    if exact:
+        H, norm, sm = flatten(found)
+        strip, moved = sm if sm else (None, False)
+    else:
+        # Simgeli köşe kodları: yön simgeden çıkarıldı, kesin değil.  Alttaki şeridin okunduğu duruş doğrudur;
+        # hiçbir duruşta okunamıyorsa sayfa okunmaz (baş aşağı okuma riski alınmaz).
+        H = norm = strip = None
+        tried, spare = [], None
+        for marks, _x in hyps[:4]:
+            for cand in (marks, _flip_half_turn(marks)):
+                sig = tuple(sorted((i, tuple(np.round(p[0]).tolist())) for i, p in cand.items()))
+                if sig in tried:
+                    continue
+                tried.append(sig)
+                h2, n2, sm = flatten(cand)
+                s2, m2 = sm if sm else (None, False)
+                if s2 is None:
+                    continue
+                if not m2:                       # şerit tam yerinde okundu: doğru duruş budur
+                    H, norm, strip, moved, found = h2, n2, s2, False, cand
+                    break
+                if spare is None:                # şerit kaymış olarak okundu: yerinde okunan çıkmazsa buna dönülür
+                    spare = (h2, n2, s2, cand)
+            if strip is not None:
+                break
+        if strip is None and spare is not None:
+            H, norm, strip, found = spare
+            moved = True
+        if strip is None:
+            res.code = "no_form"
+            res.error = ("Formun yönü anlaşılamadı: alt kenardaki kod şeridi okunamadı. "
+                         "Sayfanın tamamı net görünecek şekilde yeniden tarayın ya da fotoğraflayın.")
+            return res
     if H is None:
         res.code, res.error = "no_form", "Form hizalanamadı."
         return res
     if len(found) < 4:
         res.warnings.append("Köşe karelerinden biri okunamadı; hizalama daha az kesin.")
-
-    warped = cv2.warpPerspective(gray, H, (CANON_W, CANON_H), flags=cv2.INTER_LINEAR,
-                                 borderMode=cv2.BORDER_CONSTANT, borderValue=255)
-    norm = _normalize(warped)
+    if moved:                                   # şerit olması gereken yerde değil: sayfanın alt bölümü kaymış
+        res.warnings.append("Kâğıt kıvrık ya da eğik görünüyor (alttaki kod şeridi yerinden kaymış); işaretleri kontrol edin.")
     if keep_view:
         Hv = np.diag([VIEW_S / S, VIEW_S / S, 1.0]) @ H
         src = img if img.ndim == 3 else cv2.cvtColor(img, cv2.COLOR_GRAY2BGR)
@@ -500,7 +787,6 @@ def read_page(img: np.ndarray, spec: L.FormSpec, accept_any_kind: bool = False,
                                        flags=cv2.INTER_AREA, borderMode=cv2.BORDER_CONSTANT,
                                        borderValue=(255, 255, 255))
 
-    strip = _read_strip(norm)
     res.strip = strip
     if strip is None:
         res.warnings.append("Form kodu okunamadı; sınav tanımındaki düzen esas alındı.")

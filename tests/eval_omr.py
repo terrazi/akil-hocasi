@@ -15,11 +15,15 @@ from sinavdeg import model as M           # noqa: E402
 from sinavdeg import omr, synth           # noqa: E402
 
 
+# Köşe kodu: SD_MARKER ortam değişkeniyle seçilir (ör. simge-kep); verilmezse varsayılan sade kod
+STYLE = {"marker": os.environ["SD_MARKER"]} if os.environ.get("SD_MARKER") else None
+
+
 def run_condition(name, exam, n, seed, dpi=200, fill_kw=None, distort=None, save_fail=None, double=0.03):
     rng = np.random.default_rng(seed)
     spec = M.form_spec(exam)
     lay = L.Layout(spec)
-    blank = synth.render_form(exam, dpi=dpi)
+    blank = synth.render_form(exam, dpi=dpi, style=STYLE)
     st = dict(sheets=n, unread=0, q_total=0, q_silent=0, q_flagged=0, q_wrong_flag=0, id_silent=0, id_flag=0, t=0.0, warned=0)
     for i in range(n):
         truth = synth.random_answers(spec, rng, blank=0.08, double=double)

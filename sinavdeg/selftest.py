@@ -64,7 +64,8 @@ def _check() -> list[str]:
             assert out["key"] == key, "cevap anahtarı yanlış okundu"
             log.append("cevap anahtarı okuma tamam")
 
-            blank = synth.render_form(exam)
+            # öğrenci formunun köşelerine karışık kodlar basılır: simge, ters dönünce aynı görünen simge ve sade kod
+            blank = synth.render_form(exam, style={"markers": ["simge-ayyildiz", "simge-kep", "simge-u25cf", "kare-7"]})
             truths, pages = {}, []
             for i in range(5):
                 no = synth.random_no(9, rng)

@@ -74,6 +74,23 @@ async function run(name, type, device, url) {
     await shot('bos-ana-ekran');
     await noOverflow('boş ana ekran');
 
+    // --- hakkında ve yardım (kılavuz uygulamanın içinde açılır)
+    await page.click('[data-act="about"]');
+    await page.waitForSelector('.dialog.about');
+    check((await page.innerText('.dialog.about')).includes('Bu program, Hüseyin ÖZER tarafından Claude (yapay zekâ modeli) kullanılarak hazırlanmıştır.'), 'Hakkında yazısı görünmeli');
+    await page.click('.dialog.about [data-act="help"]');
+    await page.waitForSelector('#pdfview .pv-pages img', { timeout: 120000 });
+    await page.waitForFunction(() => /^\d+ sayfa$/.test(document.querySelector('#pdfview .pv-n').textContent), null, { timeout: 180000 });
+    const helpPages = await page.locator('#pdfview .pv-pages img').count();
+    check(helpPages >= 12, 'kılavuzun sayfaları görünmeli: ' + helpPages);
+    check(await page.evaluate(() => { const i = document.querySelector('#pdfview .pv-pages img'); return i.naturalWidth > 300 && i.naturalHeight > i.naturalWidth; }), 'kılavuz sayfası çizilmiş olmalı');
+    check(await page.evaluate(() => { const r = document.querySelector('#pdfview .pv-pages img').getBoundingClientRect(), b = document.querySelector('#pdfview [data-x=close]').getBoundingClientRect();
+      return r.left >= 0 && r.right <= window.innerWidth + 1 && b.right <= window.innerWidth + 1; }), 'kılavuz ekrana sığmalı');
+    await shot('yardim');
+    await page.click('#pdfview [data-x="close"]');
+    check(await page.locator('#pdfview').count() === 0, 'kılavuz kapanmalı');
+    log(`hakkında ve yardım açıldı (kılavuz ${helpPages} sayfa)`);
+
     // --- ayarlar: form şablonu (başlık, logo), numara hanesi ve kitapçık türü
     await page.click('[data-act="settings"]');
     await page.waitForSelector('[data-sf="header1"]');
@@ -81,17 +98,26 @@ async function run(name, type, device, url) {
     await page.fill('[data-sf="title"]', 'SINAV CEVAP KÂĞIDI');
     await page.fill('[data-st="id_digits"]', '10');
     await page.selectOption('[data-st="booklets"]', '4');
+    // köşe kodları: her köşeye ayrı kod (iki simge, ters dönünce aynı görünen bir simge ve bir sade kod)
+    await page.waitForSelector('.mk-lib .mk');
+    check(await page.locator('.mk-lib .mk').count() > 300, 'köşe kodu kütüphanesi görünmeli');
+    await page.uncheck('#mk-same');
+    for (const [i, key] of [[0, 'simge-ayyildiz'], [1, 'simge-kep'], [2, 'simge-u25cf'], [3, 'kare-7']]) {
+      await page.click(`[data-act="mk-slot"][data-i="${i}"]`);
+      await page.click(`.mk-lib [data-key="${key}"]`);
+    }
     await page.setInputFiles('input[data-file="logo-sol"]', fx('logo.png'));
     await page.waitForFunction(() => { const i = document.querySelector('.logo-slot img'); return i && i.src.startsWith('blob:') && i.naturalWidth > 50; }, null, { timeout: 60000 });
     await page.click('[data-act="st-save"]');
     await until(async () => { const s = (await window.SD_BACKEND.api('GET', '/api/settings')); return s.settings.id_digits === 10 && s.settings.booklets === 4 && s.settings.form.header1 === 'ÖRNEK ÜNİVERSİTESİ' && s.logos.sol > 0; }, null, 30000);
+    check(JSON.stringify((await page.evaluate(() => window.SD_BACKEND.api('GET', '/api/settings'))).settings.form.markers) === JSON.stringify(['simge-ayyildiz', 'simge-kep', 'simge-u25cf', 'kare-7']), 'köşe kodları kaydedilmeli');
     const sample = await rawHead('/api/settings/form.pdf');
     check(same(sample.head, [37, 80, 68, 70, 45]) && sample.size > 8000, 'örnek form üretilmeli: ' + JSON.stringify(sample));
     await noOverflow('ayarlar (şablon)');
     await shot('ayarlar-sablon');
     await page.click('[data-act="home"]');
     await ready();
-    log('ayarlar kaydedildi: form şablonu, logo, 10 haneli numara, A–D kitapçık');
+    log('ayarlar kaydedildi: form şablonu, logo, köşe başına ayrı kod, 10 haneli numara, A–D kitapçık');
 
     // --- sınav tanımlama ve form üretme (arayüzden)
     await page.click('[data-act="new-exam"]');

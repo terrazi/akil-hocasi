@@ -1229,3 +1229,196 @@ def test_form_footer_and_class_label_from_settings(tmp_path):
         assert formpdf.FOOTER_TEXT not in seen and any(s.startswith("Sınav Değerlendirme") for s in seen)
     finally:
         formpdf.Pen.text = orig
+
+
+# ------------------------------------------------------------------ aynı kâğıdın ikinci kez okutulması
+
+def test_same_paper_read_twice_is_not_saved_again(tmp_path):
+    app = server.App(Store(str(tmp_path / "veri")), threaded=False)
+    store = app.store
+
+    def call(method, path, query=None, body=b""):
+        status, ctype, data, name = app.dispatch(method, path, query or {}, body if isinstance(body, bytes) else json.dumps(body).encode())
+        return status, (json.loads(data) if ctype.startswith("application/json") else data)
+
+    st, created = call("POST", "/api/exams", body={"info": {"ders_kodu": "TKR1"}, "n_questions": 20})
+    eid, ex = created["id"], created["exam"]
+    spec, lay = M.form_spec(ex), L.Layout(M.form_spec(ex))
+    rng = np.random.default_rng(5)
+    call("PUT", f"/api/exams/{eid}", body={"key": synth.random_answers(spec, rng, blank=0.0)})
+    blank = synth.render_form(ex)
+    ans1, ans2 = synth.random_answers(spec, rng, blank=0.0), synth.random_answers(spec, rng, blank=0.0)
+    assert ans1 != ans2
+    s1 = synth.fill_sheet(blank, lay, 200, ans1, "202600011", rng)
+    s2 = synth.fill_sheet(blank, lay, 200, ans2, "202600012", rng)
+
+    def send(name, sheets, total=None):                       # telefonun / taramanın gönderdiği gibi: dosya aç, sayfa sayfa oku
+        fn = call("POST", f"/api/exams/{eid}/papers/begin", {"name": name, "pages": len(sheets)})[1]["name"]
+        outs = []
+        for i, sh in enumerate(sheets):
+            data, w, h = _rgba(sh)
+            outs.append(call("POST", f"/api/exams/{eid}/papers/page", {"name": fn, "page": i + 1, "total": len(sheets), "w": w, "h": h}, data)[1])
+        return fn, outs
+
+    f1, o1 = send("tarama.pdf", [synth.scan_distort(s1, rng), synth.scan_distort(s2, rng)])
+    assert [o["code"] for o in o1] == ["ok", "ok"] and not any(o["same_no"] for o in o1)
+
+    # aynı iki kâğıt başka bir dosyada (yeniden tarama, fotoğraf) bir daha gelir: kaydedilmez, dosyada sayılır
+    f2, o2 = send("tarama yeniden.pdf", [synth.photo_distort(s1, rng), synth.scan_distort(s2, rng)])
+    assert [o["code"] for o in o2] == ["duplicate", "duplicate"] and o2[0]["student_no"] == "202600011"
+    st, pg = call("GET", f"/api/exams/{eid}/papers")
+    files = {f["name"]: f for f in pg["files"]}
+    assert len(pg["rows"]) == 2 and files[f2]["dup"] == 2 and files[f2]["read"] == 0 and files[f2]["status"] == "tamam"
+    assert files[f1].get("dup", 0) == 0 and not any(r["needs_review"] for r in pg["rows"])
+
+    # aynı numara, farklı işaretler: hangisinin doğru olduğu bilinemez; ikisi de kalır ve kontrol ister
+    s1b = synth.fill_sheet(blank, lay, 200, ans2, "202600011", rng)
+    f3, o3 = send("başka.jpg", [synth.scan_distort(s1b, rng)])
+    assert o3[0]["code"] == "ok" and o3[0]["same_no"] is True
+    st, pg = call("GET", f"/api/exams/{eid}/papers")
+    same = [r for r in pg["rows"] if r["student_no"] == "202600011"]
+    assert len(pg["rows"]) == 3 and len(same) == 2 and all("Aynı numara birden fazla kâğıtta" in r["flags"] and r["needs_review"] for r in same)
+
+    # numarası kodlanmamış iki kâğıdın işaretleri aynı olabilir: dosya yüklemede ikisi de kaydedilir
+    n1 = synth.fill_sheet(blank, lay, 200, ans1, "", rng)
+    f4, o4 = send("numarasız.pdf", [synth.scan_distort(n1, rng), synth.scan_distort(n1, rng)])
+    assert [o["code"] for o in o4] == ["ok", "ok"]
+    assert len(call("GET", f"/api/exams/{eid}/papers")[1]["rows"]) == 5
+
+    # bilgisayar yolu (yüklenen dosyayı arka plandaki okuyucu açar): aynı kâğıt yine kaydedilmez
+    from sinavdeg.store import Reader
+    ok, buf = cv2.imencode(".png", synth.scan_distort(s2, rng))
+    fn = store.add_upload(eid, "masaüstü.png", buf.tobytes())
+    Reader(store).read_file(eid, fn)
+    st, pg = call("GET", f"/api/exams/{eid}/papers")
+    files = {f["name"]: f for f in pg["files"]}
+    assert len(pg["rows"]) == 5 and files[fn]["dup"] == 1 and files[fn]["read"] == 0 and files[fn]["status"] == "tamam"
+    store.remove_file(eid, f1)                                # ilk dosya silinirse kâğıt yeniden okutulabilir
+    Reader(store).read_file(eid, fn)
+    st, pg = call("GET", f"/api/exams/{eid}/papers")
+    files = {f["name"]: f for f in pg["files"]}
+    assert files[fn]["dup"] == 0 and files[fn]["read"] == 1 and sum(1 for r in pg["rows"] if r["student_no"] == "202600012") == 1
+
+
+# ------------------------------------------------------------------ köşe kodları: sade kodlar, simgeler, köşe başına seçim
+
+def _sheet_with(ex, style, rng, booklet=""):
+    spec = M.form_spec(ex)
+    lay = L.Layout(spec)
+    ans = synth.random_answers(spec, rng, blank=0.0)
+    kw = {"booklet": booklet} if booklet else {}
+    return spec, ans, synth.fill_sheet(synth.render_form(ex, style=style), lay, 200, ans, "202612345", rng, **kw)
+
+
+def test_marker_library_is_consistent():
+    from sinavdeg import markers as MK, symbols as SY
+    d = cv2.aruco.getPredefinedDictionary(cv2.aruco.DICT_4X4_50)
+    for n in range(50):                                   # sade kod tablosu OpenCV sözlüğüyle aynı
+        want = (d.generateImageMarker(n, 6, borderBits=1) > 127).astype(int).tolist()
+        got = MK.cells(f"kare-{n}") if n in MK.LEGACY_IDS else [[0] * 6] + [[0] + r + [0] for r in MK.plain_bits(n)] + [[0] * 6]
+        assert got == want, n
+    assert MK.cells(MK.DEFAULT) == L.MARKER_UNIFORM and MK.normalize("kare-2") == MK.DEFAULT == MK.normalize("yok")
+    assert MK.normalize_set("simge-kep") == ["simge-kep"] * 4
+    assert MK.normalize_set(["simge-kep", "kare-7", "x", "simge-u2605"]) == ["simge-kep", "kare-7", MK.DEFAULT, "simge-u2605"]
+    keys = [s["key"] for s in SY.SYMBOLS]
+    groups = dict(SY.GROUPS)
+    assert len(keys) == len(set(keys)) >= 250 and SY.SIZE == 20
+    assert all(len(s["bits"]) == 16 and all(len(r) == 16 for r in s["bits"]) and s["group"] in groups for s in SY.SYMBOLS)
+    assert all(len(MK.cells("simge-" + k)) == 20 for k in keys[:5])
+    for k in ("ayyildiz", "bayrak-tr", "anitkabir", "1881", "1923", "ata", "kep", "gulen", "u0041", "u262f"):
+        assert k in SY.INDEX, k
+    # sınav kâğıdına yakışmayanlar ve altı köşeli yıldızlar kütüphanede yok
+    for cp in (0x2721, 0x2736, 0x2620, 0x2622, 0x2623, 0x262A, 0x262D, 0x2626, 0x271D, 0x2660, 0x2663, 0x2680, 0x2694, 0x2648):
+        assert f"u{cp:04x}" not in SY.INDEX, hex(cp)
+    lib = MK.library()
+    assert [g for g, _t in lib["groups"]][0] == "turkiye" and lib["groups"][-1][0] == "sade"
+    assert len(lib["items"]) == len(MK.choices()) == len(keys) + 45 and lib["default"] == MK.DEFAULT
+    assert MK.normalize("kare-17") == MK.DEFAULT and "kare-17" not in {i["key"] for i in lib["items"]}      # yalın desen: kullanılmaz
+    it = {i["key"]: i for i in lib["items"]}
+    assert it["kare-39"]["n"] == 4 and it["kare-39"]["frame"] == 1 and len(it["kare-39"]["bits"]) == 4
+    assert it["simge-kep"]["n"] == 16 and it["simge-kep"]["frame"] == 2 and len(it["simge-kep"]["bits"]) == 64
+
+
+def test_symbol_corner_codes_read_in_any_rotation():
+    """Sade, simgeli (ters dönünce aynı görünenler dahil) ve köşe başına ayrı kodlu formlar her yönde okunur."""
+    ex = dict(synth.demo_exam(20), booklets=2)
+    rng = np.random.default_rng(41)
+    styles = [{"marker": k} for k in ("simge-ayyildiz", "simge-kep", "simge-u0041", "simge-u0038", "simge-u25cf", "simge-u2192",
+                                      "simge-u2605", "simge-gulen", "simge-u221e", "simge-1923", "kare-7")]
+    styles += [{"markers": ["simge-ayyildiz", "simge-anitkabir", "simge-1923", "kare-7"]},
+               {"markers": ["simge-u25cf", "simge-u25a0", "simge-u271a", "simge-u25c6"]},      # dördü de simetrik
+               {"markers": ["kare-7", "kare-12", "kare-30", "kare-44"]}]
+    n = 0
+    for style in styles:
+        spec, ans, sheet = _sheet_with(ex, style, rng, booklet="B")
+        for k in range(4):
+            img = synth.photo_distort(sheet, rng) if (n + k) % 2 else synth.scan_distort(sheet, rng)
+            res = omr.read_page(np.rot90(img, k).copy(), spec)
+            assert res.ok and res.answers == ans and res.student_no == "202612345" and res.booklet == "B", (style, k, res.error)
+            assert res.markers == 4 and res.strip is not None
+        n += 1
+
+
+def test_symbol_codes_need_the_strip_but_plain_codes_do_not():
+    """Simgeli kodda yön alttaki şeritle doğrulanır: şerit okunamıyorsa sayfa okunmaz.  Sade kodda uyarıyla okunur."""
+    ex = synth.demo_exam(20)
+    rng = np.random.default_rng(42)
+    k = 200 / 25.4
+    y0, y1 = int((L.STRIP_Y - 1.0) * k), int((L.STRIP_Y + L.STRIP_H + 1.0) * k)
+    x0, x1 = int((L.STRIP_X - 2.0) * k), int((L.STRIP_X + L.STRIP_BITS * L.STRIP_CELL + 2.0) * k)
+    for key in ("simge-kep", "simge-u25cf"):
+        spec, ans, sheet = _sheet_with(ex, {"marker": key}, rng)
+        sheet[y0:y1, x0:x1] = 255                                    # şerit silinmiş
+        for rot in (0, 2):
+            res = omr.read_page(np.rot90(synth.scan_distort(sheet, rng), rot).copy(), spec)
+            assert not res.ok and res.code == "no_form" and "kod şeridi okunamadı" in res.error, (key, rot)
+    spec, ans, sheet = _sheet_with(ex, None, rng)
+    sheet[y0:y1, x0:x1] = 255
+    res = omr.read_page(synth.scan_distort(sheet, rng), spec)
+    assert res.ok and res.answers == ans and any("Form kodu okunamadı" in w for w in res.warnings)
+
+
+def test_marker_choice_in_settings_help_and_about(tmp_path):
+    import sinavdeg
+    from sinavdeg import markers as MK
+    app = server.App(Store(str(tmp_path / "veri")), threaded=False)
+
+    def call(method, path, query=None, body=b""):
+        status, ctype, data, name = app.dispatch(method, path, query or {}, body if isinstance(body, bytes) else json.dumps(body).encode())
+        return status, (json.loads(data) if ctype.startswith("application/json") else data), name
+
+    st, info, _n = call("GET", "/api/app")
+    assert info["about"] == sinavdeg.ABOUT == "Bu program, Hüseyin ÖZER tarafından Claude (yapay zekâ modeli) kullanılarak hazırlanmıştır."
+    assert info["help"] is True
+    st, pdf, name = call("GET", "/api/help.pdf")
+    assert st == 200 and pdf[:5] == b"%PDF-" and name == sinavdeg.GUIDE_NAME and len(pdf) > 200_000
+
+    st, lib, _n = call("GET", "/api/markers")
+    assert st == 200 and len(lib["items"]) == len(MK.choices())
+    st, cur, _n = call("GET", "/api/settings")
+    assert cur["settings"]["form"]["markers"] == [MK.DEFAULT] * 4
+    four = ["simge-ayyildiz", "simge-anitkabir", "bilinmeyen", "simge-u2605"]
+    st, saved, _n = call("PUT", "/api/settings", body={"form": dict(cur["settings"]["form"], markers=four)})
+    assert st == 200 and saved["settings"]["form"]["markers"] == four[:2] + [MK.DEFAULT, "simge-u2605"]
+
+    # örnek form seçilen kodlarla basılır; kamera yoklaması küçük karede de dört köşeyi bulur
+    st, created, _n = call("POST", "/api/exams", body={"info": {"ders_kodu": "KOD1"}, "n_questions": 20})
+    eid, ex = created["id"], created["exam"]
+    st, pdf, _n = call("GET", f"/api/exams/{eid}/form.pdf", {"kind": "student"})
+    page = next(pdfio.render_pdf_pages(pdf, dpi=200))
+    hyps = omr.detect_page(cv2.cvtColor(page, cv2.COLOR_BGR2GRAY))
+    assert hyps and len(hyps[0][0]) == 4 and hyps[0][1] is False             # simge var: yön şeritle doğrulanacak
+    spec, lay = M.form_spec(ex), L.Layout(M.form_spec(ex))
+    rng = np.random.default_rng(8)
+    ans = synth.random_answers(spec, rng, blank=0.0)
+    res = omr.read_page(np.rot90(synth.photo_distort(synth.fill_sheet(page, lay, 200, ans, "202600001", rng), rng), 2).copy(), spec)
+    assert res.ok and res.answers == ans
+    frame = np.full((720, 1280, 3), (70, 95, 120), np.uint8)
+    rot = cv2.rotate(page, cv2.ROTATE_90_CLOCKWISE)
+    kk = (720 * 0.93) / rot.shape[0]
+    small = cv2.resize(rot, None, fx=kk, fy=kk, interpolation=cv2.INTER_AREA)
+    yy, xx = (720 - small.shape[0]) // 2, (1280 - small.shape[1]) // 2
+    frame[yy:yy + small.shape[0], xx:xx + small.shape[1]] = small
+    data, w, h = _rgba(cv2.resize(frame, (640, 360), interpolation=cv2.INTER_AREA))
+    st, pr, _n = call("POST", "/api/camera/probe", {"w": w, "h": h}, data)
+    assert st == 200 and pr["markers"] == 4 and pr["span"] > 0

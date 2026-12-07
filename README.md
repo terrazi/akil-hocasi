@@ -66,9 +66,34 @@ Yeni formları okumak için programın da yeni sürümü gerekir.
 
 ## Köşe kodları
 
-Formun dört köşesindeki kare kodlar programın kâğıdı, yönünü ve eğimini bulmasını sağlar. 1.4.0'dan itibaren dört
-köşede aynı sade kod basılır; hangi köşe olduğu kodun kendi duruşundan ve konumundan anlaşılır. Önceki sürümlerde
-basılmış (köşeye özel dört ayrı kodlu) formlar okunmaya devam eder.
+Formun dört köşesindeki siyah kare kodlar programın kâğıdı, yönünü ve eğimini bulmasını sağlar. Karenin içindeki
+desen Ayarlar › Köşe kodları bölümünden seçilir:
+
+- **Simgeli kodlar:** 16x16 hücrelik piksel simgeler; Türkiye ve Atatürk (ay yıldız, Türk bayrağı, Anıtkabir, 1881,
+  1923, ATA…), eğitim ve başarı, harfler, rakamlar, şekiller, oklar, yüz ifadeleri, matematik gibi gruplarda 280 simge.
+- **Sade kodlar:** 45 ayrı desen (varsayılan: “Sade kod 39”).
+- Dört köşeye aynı kod da, her köşeye ayrı kod da basılabilir.
+
+Okuyucu hangi kodun basıldığını bilmek zorunda değildir; kareyi bulur, sade kod mu simge mi olduğunu kendisi çıkarır.
+Sade kodda yön koddan kesin okunur. Simgede yön alttaki kod şeridiyle doğrulanır; şerit okunamıyorsa sayfa okunmaz
+(baş aşağı okuma riski alınmaz). Bu yüzden simgeli kodlar net bir tarama ya da fotoğraf ister; düşük çözünürlükte
+sade kodlar daha güvenlidir.
+
+Simge kütüphanesi `tools/simge_uret.py` ile üretilir (`sinavdeg/symbol_data.py`): elle çizilen simgeler
+`tools/simge_elle.py` dosyasında, harf/rakam/şekiller programla gelen DejaVu Sans Bold yazı tipinden piksele
+dökülür. Sınav kâğıdına yakışmayan işaretler ve altı köşeli yıldızlar kütüphaneye alınmamıştır.
+
+## Yardım ve Hakkında
+
+Ana ekrandaki **Yardım** düğmesi ekran görüntülü kullanım kılavuzunu açar (`sinavdeg/assets/kilavuz.pdf`; bilgisayarda
+yeni sekmede, telefonda uygulamanın içinde). Kılavuz `tools/kilavuz_ekran.py` (ekran görüntüleri) ve
+`tools/kilavuz_uret.py` (PDF) ile yeniden üretilir. **Hakkında** sürümü ve hazırlayanı gösterir.
+
+## Aynı kâğıdın ikinci kez okutulması
+
+Aynı öğrenci numarası, aynı kitapçık ve aynı işaretlerle ikinci kez gelen kâğıt yeniden kaydedilmez; dosya listesinde
+“… kâğıt daha önce okunmuştu” diye görünür. Numara aynı, işaretler farklıysa iki kâğıt da tutulur ve “Aynı numara
+birden fazla kâğıtta” uyarısıyla kontrol listesine düşer.
 
 ## Kitapçık türü, numara hanesi ve form şablonu
 

@@ -57,7 +57,8 @@ def main(out: str) -> None:
         f.write(synth.images_to_pdf([synth.scan_distort(synth.fill_sheet(kblank, klay, 200, keys[b], None, rng, booklet=b), rng)
                                      for b in "CDB"]))
 
-    blank = synth.render_form(ex)
+    # öğrenci formunun köşelerine karışık kodlar basılır (simge, simetrik simge, sade kod): telefonda da okunmalı
+    blank = synth.render_form(ex, style={"markers": ["simge-ayyildiz", "simge-kep", "simge-u25cf", "kare-7"]})
     keyed = dict(ex, key=keys["A"], keys={b: keys[b] for b in "BCD"})
     students = {}
 

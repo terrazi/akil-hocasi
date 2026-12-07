@@ -10,6 +10,8 @@ import copy
 import json
 import os
 
+from . import markers as MK
+
 FILE = "ayarlar.json"
 
 DEFAULTS = {
@@ -32,6 +34,7 @@ DEFAULTS = {
         "title": "",                   # form başlığı; boşsa "ÖĞRENCİ CEVAP FORMU"
         "class_label": "",             # ad kutusunun altındaki elle doldurulan kutunun etiketi; boşsa "SINIF"
         "footer": "",                  # formun sağ altındaki yazı; boşsa "BAŞARILAR DİLERİZ."
+        "markers": [MK.DEFAULT] * 4,   # köşe kodları: sol üst, sağ üst, sağ alt, sol alt (bkz. markers.py)
         "fields": ["ders_kodu", "ders_adi", "sinav", "tarih", "donem", "ogretim"],   # bilgi kutusundaki alanlar
         "rules": [],                   # işaretleme kuralları; boşsa varsayılan metin
     },
@@ -102,6 +105,8 @@ def clean(data: dict) -> dict:
         for k, n in (("header1", 110), ("header2", 110), ("title", 110), ("class_label", 24), ("footer", 40)):
             if k in src:
                 form[k] = " ".join(str(src[k] or "").split())[:n]
+        if "markers" in src:
+            form["markers"] = MK.normalize_set(src["markers"])
         if "fields" in src:
             valid = [k for k, _ in FORM_FIELDS]
             fields = []
