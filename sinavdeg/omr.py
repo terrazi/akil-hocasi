@@ -325,7 +325,7 @@ def reference_pdf(spec: L.FormSpec) -> bytes:
     for q, t in zip(exam["questions"], spec.types):
         q["type"] = t
     exam["booklets"] = spec.n_booklets
-    return formpdf.build_form_pdf(exam, spec.kind)
+    return formpdf.build_form_pdf(exam, spec.kind)     # şablon yalnızca numara ve cevap bölgelerinde kullanılır; düzen (rev) fark etmez
 
 
 def _reference_dark(spec: L.FormSpec) -> np.ndarray | None:
@@ -515,7 +515,12 @@ def read_page(img: np.ndarray, spec: L.FormSpec, accept_any_kind: bool = False,
         if strip["id_digits"] != spec.id_digits:
             diffs.append(f"formda numara {strip['id_digits']} haneli, sınav tanımında {spec.id_digits}")
         if not diffs and strip["types_hash"] != spec.code_hash():
-            diffs.append("soru türleri (çoktan seçmeli / doğru–yanlış) ya da kitapçık türü alanı sınav tanımıyla aynı değil")
+            # önceki sürümle basılmış form: şeritteki özet eski düzeni gösteriyorsa kâğıt o düzenle okunur
+            old = next((r for r in L.OLD_REVS if dataclasses.replace(spec, rev=r).code_hash() == strip["types_hash"]), None)
+            if old is None:
+                diffs.append("soru türleri (çoktan seçmeli / doğru–yanlış) ya da kitapçık türü alanı sınav tanımıyla aynı değil")
+            else:
+                spec = dataclasses.replace(spec, rev=old)
         if diffs:
             res.code = "mismatch"
             res.error = "Bu form bu sınav tanımına uymuyor: " + "; ".join(diffs) + "."

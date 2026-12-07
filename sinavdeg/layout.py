@@ -88,10 +88,15 @@ MAX_BOOKLETS = 4
 BK_R = ID_R
 BK_PITCH = 6.4
 PANEL_ROW_H = 11.0      # sınıf / kitapçık / imza kutularının yüksekliği
-SUBE_W = 30.0           # sınıf kutusunun genişliği
 BK_SINGLE = "T"         # tek kitapçıklı sınavda formda hazır işaretli basılan "Tek" yuvarlağı (okunmaz)
-BK_SLOTS = BOOKLET_LETTERS + BK_SINGLE      # öğrenci formundaki yuvarlaklar: A B C D T
-BK_BOX_W = 48.4         # A–D yuvarlaklarının yeri 1.3.0'dan beri aynı; T sağa eklendi
+BK_SLOTS = BOOKLET_LETTERS + BK_SINGLE      # tek kitapçıklı formdaki yuvarlaklar: A B C D (çarpılı) ve T (hazır işaretli)
+# Sınıf / kitapçık / imza sırasının düzeni. 1: 1.3.0–1.4.x ile basılan formlar; 2: 1.5.0'dan itibaren (sınıf kutusu dar,
+# imza kutusu geniş). Düzen şeritteki özete girer; eski formlar şeritten tanınıp kendi düzeniyle okunur.
+FORM_REV = 2
+OLD_REVS = (1,)
+CLASS_W = {1: 30.0, 2: 22.0}            # sınıf kutusunun genişliği
+BK_FIRST = {1: 18.2, 2: 16.2}           # kitapçık kutusunun sol kenarından ilk yuvarlağın merkezine
+BK_RIGHT = 4.6                          # son yuvarlağın merkezinden kutunun sağ kenarına
 BK_KEY_X0 = 164.0
 BK_KEY_PITCH = 8.0
 BK_KEY_Y = ID_TOP + 7.6
@@ -176,6 +181,7 @@ class FormSpec:
     exam_code: int = 0      # 0..4095, sınavı ayırt eden kod
     kind: int = KIND_STUDENT
     n_booklets: int = 1     # kitapçık türü sayısı: 1 = yok, 2..4 = A–B … A–D
+    rev: int = FORM_REV     # sınıf / kitapçık / imza sırasının düzeni (bkz. FORM_REV)
 
     def __post_init__(self):
         if not (1 <= self.n_questions <= 255):
@@ -188,6 +194,8 @@ class FormSpec:
             raise ValueError(f"Öğrenci numarası hane sayısı 1 ile {MAX_ID_DIGITS} arasında olmalı.")
         if not (1 <= self.n_booklets <= MAX_BOOKLETS):
             raise ValueError(f"Kitapçık türü sayısı 1 ile {MAX_BOOKLETS} arasında olmalı.")
+        if self.rev not in CLASS_W:
+            raise ValueError("Bilinmeyen form düzeni.")
         if self.n_questions > capacity(self.n_options, self.types):
             raise ValueError(
                 f"Bu şık sayısıyla tek sayfaya en fazla {capacity(self.n_options, self.types)} soru sığar.")
@@ -202,9 +210,12 @@ class FormSpec:
         return BOOKLET_LETTERS[:self.n_booklets] if self.n_booklets > 1 else ""
 
     def code_hash(self) -> int:
-        """Şeride yazılan düzen özeti: soru türleri ve (varsa) kitapçık türü sayısı.
-        Kitapçıksız formda eski sürümlerle aynı değeri verir."""
-        return types_hash(self.types + (f"K{self.n_booklets}" if self.n_booklets > 1 else ""))
+        """Şeride yazılan düzen özeti: soru türleri ve (varsa) kitapçık türü sayısı ile kutu düzeni.
+        Tek kitapçıklı formda okunan kitapçık yuvarlağı yoktur; özet eski sürümlerle aynıdır."""
+        tag = ""
+        if self.n_booklets > 1:
+            tag = f"K{self.n_booklets}" + ("" if self.rev == 1 else f"R{self.rev}")
+        return types_hash(self.types + tag)
 
     def strip_bits(self) -> list[int]:
         payload = (_to_bits(self.kind, 1) + _to_bits(self.n_questions, 8)
@@ -314,27 +325,36 @@ class Layout:
         return self.name_box[1] + self.name_box[3] + 2.0
 
     @property
+    def class_w(self) -> float:
+        """Sınıf kutusunun genişliği."""
+        return CLASS_W[self.spec.rev]
+
+    @property
     def booklet_box(self) -> tuple[float, float, float, float]:
         """Öğrenci formundaki kitapçık türü kutusu: x, y, genişlik, yükseklik."""
-        return self.panel_x + SUBE_W + 2.0, self.panel_row_y, BK_BOX_W, PANEL_ROW_H
+        n = self.spec.n_booklets
+        slots = MAX_BOOKLETS if self.spec.rev == 1 else (n if n > 1 else len(BK_SLOTS))      # kutu, basılan yuvarlak kadar yer tutar
+        w = BK_FIRST[self.spec.rev] + (slots - 1) * BK_PITCH + BK_RIGHT
+        return self.panel_x + self.class_w + 2.0, self.panel_row_y, w, PANEL_ROW_H
 
     @cached_property
     def booklet_bubbles(self) -> list[tuple[float, float]]:
+        """Programın okuduğu kitapçık yuvarlakları (A…); tek kitapçıklı sınavda yoktur."""
         n = self.spec.n_booklets
         if n <= 1:
             return []
         if self.spec.kind == KIND_KEY:
             return [(BK_KEY_X0 + j * BK_KEY_PITCH, BK_KEY_Y) for j in range(n)]
-        x, y, w, _h = self.booklet_box
         return self.booklet_slots[:n]
 
     @cached_property
     def booklet_slots(self) -> list[tuple[float, float]]:
-        """Öğrenci formundaki beş yuvarlağın (A–D ve T) yeri; kitapçık sayısından bağımsızdır.
+        """Öğrenci formundaki kitapçık kutusunda yuvarlak yerleri (A, B, C, D, T); yerler kitapçık sayısına bağlı değildir.
 
-        Okunanlar yalnızca booklet_bubbles'tır; geçerli olmayanlar formda üstü çizili basılır."""
-        x, y, w, _h = self.booklet_box
-        x0 = x + w - 4.6 - (len(BK_SLOTS) - 1) * BK_PITCH
+        Çok kitapçıklı formda yalnızca o sınavın türleri basılır ve okunur (booklet_bubbles); tek kitapçıklı formda
+        beşi de basılır: A–D çarpılı, T hazır işaretli. Bunlar okunmaz."""
+        x, y, _w, _h = self.booklet_box
+        x0 = x + BK_FIRST[self.spec.rev]
         return [(x0 + j * BK_PITCH, y + 7.0) for j in range(len(BK_SLOTS))]
 
     # --- şerit

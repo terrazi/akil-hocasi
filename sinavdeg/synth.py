@@ -11,8 +11,8 @@ from . import layout as L
 from . import model as M
 
 
-def render_form(exam: dict, kind: int = L.KIND_STUDENT, dpi: int = 200) -> np.ndarray:
-    pdf = formpdf.build_form_pdf(exam, kind)
+def render_form(exam: dict, kind: int = L.KIND_STUDENT, dpi: int = 200, rev: int | None = None) -> np.ndarray:
+    pdf = formpdf.build_form_pdf(exam, kind, rev=rev)
     return next(pdfio.render_pdf_pages(pdf, dpi=dpi))
 
 

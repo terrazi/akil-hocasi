@@ -1,6 +1,7 @@
 """Çekirdek testler: form düzeni, okuma, puanlama, Excel ve sunucu uçtan uca."""
 from __future__ import annotations
 
+import dataclasses
 import io
 import json
 import os
@@ -1124,24 +1125,34 @@ def _ink(img, x_mm, y_mm, r_mm, dpi=200):
 
 
 def test_booklet_box_single_T_and_crossed_types(tmp_path):
-    """Tek kitapçıkta T hazır işaretli, A–D çarpılı basılır; çok kitapçıkta A–D'nin yeri eskisiyle aynıdır."""
+    """Tek kitapçıkta T hazır işaretli, A–D çarpılı basılır; çok kitapçıkta yalnızca o sınavın türleri basılır (T yoktur)."""
     one = synth.demo_exam(20)
     four = dict(synth.demo_exam(20), booklets=4)
     two = dict(synth.demo_exam(20), booklets=2)
     lay1, lay4, lay2 = (L.Layout(M.form_spec(e)) for e in (one, four, two))
     assert L.BK_SLOTS == "ABCDT" and lay1.booklet_bubbles == [] and len(lay1.booklet_slots) == 5
     assert lay4.booklet_bubbles == lay4.booklet_slots[:4] and lay2.booklet_bubbles == lay2.booklet_slots[:2]
-    bx = lay4.booklet_box[0]                       # 1.3.0'da basılmış formlardaki yerler: kutunun solundan 18,2 mm, 6,4 mm aralık
-    assert [round(x - bx, 3) for x, _ in lay4.booklet_bubbles] == [18.2, 24.6, 31.0, 37.4]
-    assert lay4.booklet_box[0] + lay4.booklet_box[2] < L.PAGE_W - 12.0 - 15.0      # imza kutusuna yer kalır
+    bx, _by, bw, _bh = lay4.booklet_box
+    assert [round(x - bx, 3) for x, _ in lay4.booklet_bubbles] == [16.2, 22.6, 29.0, 35.4] and round(bw, 3) == 40.0
+    assert round(lay1.booklet_box[2], 3) == 46.4 and lay4.class_w == 22.0
+    name_x, _ny, name_w, _nh = lay4.name_box
+    for lay in (lay1, lay4):                       # imza kutusu sınıf kutusundan geniştir
+        kx, _ky, kw, _kh = lay.booklet_box
+        assert name_x + name_w - (kx + kw + 2.0) > 2 * lay.class_w
 
     img1, img4, img2 = (synth.render_form(e) for e in (one, four, two))
     t1 = [_ink(img1, x, y, L.BK_R) for x, y in lay1.booklet_slots]
-    assert t1[4] > 0.75 and all(0.08 < v < 0.45 for v in t1[:4])                  # T dolu, A–D çarpılı
-    t4 = [_ink(img4, x, y, L.BK_R) for x, y in lay4.booklet_slots]
-    assert max(t4[:4]) < min(t1[:4]) and t4[4] > max(t4[:4]) + 0.05               # A–D açık, T çarpılı
-    t2 = [_ink(img2, x, y, L.BK_R) for x, y in lay2.booklet_slots]
-    assert max(t2[:2]) < min(t2[2:])                                              # A, B açık; C, D, T çarpılı
+    assert t1[4] > 0.6 and all(0.08 < v < 0.45 for v in t1[:4])                   # T dolu (beyaz harfli), A–D çarpılı
+    t4 = [_ink(img4, x, y, L.BK_R) for x, y in lay4.booklet_bubbles]
+    assert max(t4) < min(t1[:4])                                                  # A–D açık, çarpısız
+    assert round(lay2.booklet_box[2], 3) == 27.2 and lay2.booklet_slots[:2] == lay4.booklet_slots[:2]   # kutu, basılan yuvarlak kadar
+    k = 200 / 25.4
+    for cx, cy in lay4.booklet_slots[3:]:                                         # iki kitapçıkta D ve T basılmaz: yerleri (imza kutusunun içi) boş
+        gap = cv2.cvtColor(img2, cv2.COLOR_BGR2GRAY)[int((cy - 1.2) * k):int((cy + 1.2) * k), int((cx - 1.2) * k):int((cx + 1.2) * k)]
+        assert gap.min() > 200
+    for cx, cy in lay4.booklet_slots[4:]:                                         # dört kitapçıkta T basılmaz
+        gap = cv2.cvtColor(img4, cv2.COLOR_BGR2GRAY)[int((cy - 1.2) * k):int((cy + 1.2) * k), int((cx + 0.8) * k):int((cx + 3.2) * k)]
+        assert gap.min() > 200
 
     rng = np.random.default_rng(21)
     spec1 = M.form_spec(one)
@@ -1152,6 +1163,37 @@ def test_booklet_box_single_T_and_crossed_types(tmp_path):
     ans2 = synth.random_answers(spec2, rng, blank=0.0)
     res2 = omr.read_page(synth.scan_distort(synth.fill_sheet(img2, lay2, 200, ans2, "202612346", rng, booklet="B"), rng), spec2)
     assert res2.ok and res2.answers == ans2 and res2.booklet == "B" and res2.booklet_status == "ok"
+
+
+def test_forms_printed_with_previous_layout_still_read(tmp_path):
+    """1.3.0–1.4.x ile basılmış çok kitapçıklı formlar (sınıf kutusu geniş, yuvarlaklar sağda) şeritten tanınıp okunur."""
+    one = synth.demo_exam(20)
+    s1 = M.form_spec(one)
+    assert s1.rev == L.FORM_REV == 2 and dataclasses.replace(s1, rev=1).code_hash() == s1.code_hash()   # tek kitapçıkta şerit aynı
+    rng = np.random.default_rng(33)
+    for n, bk in ((4, "D"), (2, "A"), (3, "B")):
+        ex = dict(synth.demo_exam(20), booklets=n)
+        spec = M.form_spec(ex)
+        old = dataclasses.replace(spec, rev=1)
+        assert old.code_hash() != spec.code_hash()
+        lay_old, lay_new = L.Layout(old), L.Layout(spec)
+        bx = lay_old.booklet_box[0]
+        assert round(bx - lay_old.panel_x, 3) == 32.0 and [round(x - bx, 3) for x, _ in lay_old.booklet_bubbles] == [18.2, 24.6, 31.0, 37.4][:n]
+        shift = lay_old.booklet_bubbles[0][0] - lay_new.booklet_bubbles[0][0]
+        assert abs(shift / L.BK_PITCH - round(shift / L.BK_PITCH)) > 0.3          # yeni yerler eski yuvarlakların üstüne denk gelmez
+        ans = synth.random_answers(spec, rng, blank=0.0)
+        sheet = synth.fill_sheet(synth.render_form(ex, rev=1), lay_old, 200, ans, "202600077", rng, booklet=bk)
+        for img in (synth.scan_distort(sheet, rng), synth.photo_distort(sheet, rng)):
+            res = omr.read_page(img, spec)                                       # sınav tanımı yeni düzende; kâğıt eski düzende
+            assert res.ok and res.answers == ans and res.student_no == "202600077" and res.booklet == bk and res.booklet_status == "ok"
+        new_sheet = synth.scan_distort(synth.fill_sheet(synth.render_form(ex), lay_new, 200, ans, "202600078", rng, booklet=bk), rng)
+        res = omr.read_page(new_sheet, spec)
+        assert res.ok and res.booklet == bk and res.answers == ans
+    # başka düzenden (ör. soru türleri farklı) bir form yine reddedilir
+    other = dict(synth.demo_exam(20, n_tf=3), booklets=4)
+    spec4 = M.form_spec(dict(synth.demo_exam(20), booklets=4))
+    res = omr.read_page(synth.render_form(other), spec4)
+    assert not res.ok and res.code == "mismatch"
 
 
 def test_form_footer_and_class_label_from_settings(tmp_path):

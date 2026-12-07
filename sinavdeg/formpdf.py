@@ -1,6 +1,7 @@
 """Öğrenci cevap formu ve cevap anahtarı şablonunu PDF olarak üretir."""
 from __future__ import annotations
 
+import dataclasses
 import io
 
 from reportlab.lib.utils import ImageReader
@@ -315,21 +316,22 @@ def _student_block(p: Pen, lay: L.Layout, student: dict | None, style: dict | No
     by = lay.panel_row_y
     bh = L.PANEL_ROW_H
     st = style or {}
-    w1 = L.SUBE_W                              # sınıf | kitapçık türü | imza
+    w1 = lay.class_w                           # sınıf | kitapçık türü | imza
     p.rect(nx, by, w1, bh, lw=0.3, radius=1.2)
     p.text(nx + 1.6, by + 3.2, (st.get("class_label") or CLASS_LABEL).strip(), size=5.6, gray=0.4, max_w=w1 - 3)
     kx, ky, kw, kh = lay.booklet_box
     p.rect(kx, ky, kw, kh, lw=0.5, radius=1.2)
     p.text(kx + 1.6, ky + 3.2, "KİTAPÇIK", size=5.6, bold=True)
     p.text(kx + 1.6, ky + 5.6, "TÜRÜ", size=5.6, bold=True)
-    valid = spec.booklets                      # "" (tek kitapçık), "AB", "ABC" ya da "ABCD"
-    for (x, y), ch in zip(lay.booklet_slots, L.BK_SLOTS):
-        if ch in valid:                        # öğrencinin işaretlediği, programın okuduğu yuvarlaklar
+    if spec.n_booklets > 1:                    # yalnızca bu sınavın türleri basılır; öğrenci işaretler, program okur
+        for (x, y), ch in zip(lay.booklet_bubbles, spec.booklets):
             _bubble(p, x, y, L.BK_R, ch, 6.0, filled=(booklet == ch))
-        elif ch == L.BK_SINGLE and not valid:  # tek kitapçık: T hazır işaretli basılır
-            _preset_bubble(p, x, y, L.BK_R, ch, 6.0)
-        else:                                  # bu sınavda olmayan türlerin üstü çizilir
-            _crossed_bubble(p, x, y, L.BK_R, ch, 6.0)
+    else:                                      # tek kitapçık: T hazır işaretli, A–D çarpılı basılır (okunmaz)
+        for (x, y), ch in zip(lay.booklet_slots, L.BK_SLOTS):
+            if ch == L.BK_SINGLE:
+                _preset_bubble(p, x, y, L.BK_R, ch, 6.0)
+            else:
+                _crossed_bubble(p, x, y, L.BK_R, ch, 6.0)
     ix = kx + kw + 2.0
     p.rect(ix, by, nx + nw - ix, bh, lw=0.3, radius=1.2)
     p.text(ix + 1.6, by + 3.2, "İMZA", size=5.6, gray=0.4)
@@ -449,7 +451,8 @@ def _draw_page(c: canvas.Canvas, exam: dict, lay: L.Layout, student: dict | None
 
 
 def build_form_pdf(exam: dict, kind: int = L.KIND_STUDENT, students: list[dict] | None = None,
-                   marks: list[str] | None = None, style: dict | None = None, booklet: str = "") -> bytes:
+                   marks: list[str] | None = None, style: dict | None = None, booklet: str = "",
+                   rev: int | None = None) -> bytes:
     """Form PDF'ini bayt olarak döndürür.
 
     kind      : L.KIND_STUDENT (öğrenci formu) ya da L.KIND_KEY (cevap anahtarı şablonu)
@@ -457,9 +460,12 @@ def build_form_pdf(exam: dict, kind: int = L.KIND_STUDENT, students: list[dict] 
     marks     : verilirse bu şıklar dolu basılır (ör. cevap anahtarının çıktısı)
     style     : Ayarlar'daki form şablonu (başlık satırları, bilgi alanları, kurallar, logo dosyaları)
     booklet   : verilirse bu kitapçık türünün yuvarlağı dolu basılır
+    rev       : verilirse form o düzenle basılır (L.FORM_REV; eski düzen yalnızca sınamalarda kullanılır)
     """
     _ensure_fonts()
     spec = M.form_spec(exam, kind)
+    if rev is not None and rev != spec.rev:
+        spec = dataclasses.replace(spec, rev=rev)
     lay = L.Layout(spec)
     buf = io.BytesIO()
     c = canvas.Canvas(buf, pagesize=(L.PAGE_W * MM, L.PAGE_H * MM), pageCompression=1)

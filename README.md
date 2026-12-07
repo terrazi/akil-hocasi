@@ -58,6 +58,12 @@ uyarısıyla gösterilir.
 
 Sınavlar `Belgeler\Sınav Değerlendirme` klasöründe saklanır.
 
+## Önceki sürümlerle basılmış formlar
+
+Formun görünümü sürümden sürüme değişti (köşe kodları, kalın harfler, sınıf / kitapçık / imza kutularının yeri). Program
+önceki sürümlerle basılmış formları alttaki şeritten tanır ve kendi düzeniyle okur; eldeki basılı formlar atılmaz.
+Yeni formları okumak için programın da yeni sürümü gerekir.
+
 ## Köşe kodları
 
 Formun dört köşesindeki kare kodlar programın kâğıdı, yönünü ve eğimini bulmasını sağlar. 1.4.0'dan itibaren dört
@@ -70,9 +76,8 @@ basılmış (köşeye özel dört ayrı kodlu) formlar okunmaya devam eder.
   Öğrenci formda kitapçık türünü işaretler; her kitapçığın cevap anahtarı ayrı girilir ya da yüklenir (anahtar
   şablonunda da kitapçık işaretlenir; dört sayfa tek PDF olarak yüklenebilir). Kâğıt kendi kitapçığının anahtarıyla
   puanlanır. Kitapçık işaretlenmemişse cevaplara en çok uyan kitapçık varsayılır ve kâğıt kontrol listesine düşer.
-  Formdaki kutuda her zaman A, B, C, D ve T (tek) yuvarlakları bulunur: tek kitapçıklı sınavda T hazır işaretli,
-  A–D çarpılı basılır; çok kitapçıklı sınavda o sınavda olmayan türler ve T çarpılıdır. Çarpılı ve hazır işaretli
-  yuvarlaklar okunmaz.
+  Çok kitapçıklı sınavda formdaki kutuda yalnızca o sınavın türleri (ör. A, B) bulunur. Tek kitapçıklı sınavda kutuda
+  A, B, C, D çarpılı, T (tek) hazır işaretli basılır; bunlar okunmaz, öğrencinin işaretlemesi gerekmez.
 - **Öğrenci numarası:** hane sayısı Ayarlar'dan belirlenir; formdaki kutular tam o kadar olur. Sınıf listesindeki
   numaralar farklı uzunluktaysa program uyarır.
 - **Form şablonu (Ayarlar):** üst başlıklar, form başlığı, bilgi kutusundaki alanlar, işaretleme kuralları, sol/sağ
