@@ -287,3 +287,34 @@ def test_veri_turlari_olusturma_zamanina_gore_siralanir(hat_modulu, tmp_path, mo
         yollar.append(d / "manifest.json")
     monkeypatch.setattr(hat_modulu, "girdide_bul", lambda desen: yollar)
     assert [d.parent.name for d in hat_modulu.onceki_veriler()] == ["akilhocasi-veri-1", "akilhocasi-veri-2"]
+
+
+def test_isinma_uyarlayicisi_model_veri_setinden_alinir(hat_modulu, tmp_path, monkeypatch):
+    """Önceki modelin uyarlayıcısı (veri setinde düz adlarla lora__*) yerel klasöre kurulur; taban ya da LoRA boyu
+    uymazsa ısınma yapılmaz."""
+    d = tmp_path / "input" / "akilhocasi-model"
+    d.mkdir(parents=True)
+    (d / "akilhocasi-4b-20261212.gguf").write_bytes(b"GGUF")
+    (d / "lora__adapter_config.json").write_text(json.dumps(
+        {"r": 32, "base_model_name_or_path": "unsloth/qwen3.5-4b-unsloth-bnb-4bit"}), "utf-8")
+    (d / "lora__adapter_model.safetensors").write_bytes(b"agirlik")
+    monkeypatch.setattr(hat_modulu, "girdide_bul", lambda desen: sorted(d.glob(desen)))
+    monkeypatch.setattr(hat_modulu, "GECICI", tmp_path / "gecici")
+    k = hat_modulu.isinma_klasoru("akilhocasi-4b-20261212", "unsloth/Qwen3.5-4B", 32)
+    assert k is not None and (k / "adapter_config.json").is_file() and (k / "adapter_model.safetensors").is_file()
+    assert hat_modulu.isinma_klasoru("akilhocasi-4b-20990101", "unsloth/Qwen3.5-4B", 32) is None   # başka model
+    assert hat_modulu.isinma_klasoru("akilhocasi-4b-20261212", "unsloth/Qwen3.5-4B", 16) is None   # LoRA boyu
+    assert hat_modulu.isinma_klasoru("akilhocasi-4b-20261212", "unsloth/Qwen3.5-2B", 32) is None   # taban
+
+
+def test_paylasilan_derleme_acilmis_klasorden_alinir(hat_modulu, tmp_path, monkeypatch):
+    """Kaggle veri setindeki llama_bin.tar.gz'yi açarak bağlar: arşiv yerine klasördeki llama-server kullanılır."""
+    d = tmp_path / "input" / "akilhocasi-llama-bin" / "llama_bin"
+    d.mkdir(parents=True)
+    for ad in ("llama-server", "llama-quantize", "libllama.so"):
+        (d / ad).write_bytes(b"x")
+    monkeypatch.setattr(hat_modulu, "girdide_bul", lambda desen: sorted((tmp_path / "input").rglob(desen)))
+    monkeypatch.setattr(hat_modulu, "GECICI", tmp_path / "gecici")
+    monkeypatch.setattr(hat_modulu, "llama_calisiyor", lambda k: True)
+    k = hat_modulu.llama_hazirla(gpu=True)
+    assert (k / "llama-server").is_file() and (k / "libllama.so").is_file()

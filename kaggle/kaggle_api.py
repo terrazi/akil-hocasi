@@ -143,6 +143,12 @@ def paylas(arg) -> None:
     ozet = next(iter(hedef.rglob("egitim_ozeti.json")), None)
     if ozet:
         shutil.copy2(ozet, klasor / f"{gguf.stem}.ozet.json")
+    # Uyarlayıcı (sonraki eğitim ısınarak sürebilsin): veri seti alt klasör almaz, düz adlarla
+    lora = next((d for d in hedef.rglob("lora") if (d / "adapter_config.json").is_file()), None)
+    if lora is not None:
+        for f in lora.iterdir():
+            if f.is_file() and (f.name.startswith("adapter_") or f.suffix in (".json", ".jinja")):
+                shutil.copy2(f, klasor / f"lora__{f.name}")
     (klasor / "dataset-metadata.json").write_text(json.dumps(
         {"title": "akilhocasi-model", "id": model_veri_seti(), "licenses": [{"name": "other"}]}), "utf-8")
     if model_veri_seti_hazir():
@@ -360,6 +366,8 @@ def baslat(arg) -> None:
                 "SINAV_PAYI": arg.sinav_payi}
         girdiler = [f"{kullanici()}/akilhocasi-veri-{i}" for i in range(1, arg.veri_turu + 1)] \
             or [f"{kullanici()}/akilhocasi-veri-0"]              # veri turu 0: eğitim hattının denemesi
+        if arg.asama == "egit" and arg.isinma:                    # önceki modelin uyarlayıcısından sür
+            ayar["EK"] = f"--isinma {arg.isinma}"
         if arg.asama == "sinav":                                  # yalnız sınav
             ayar["KOMUT"] = "sinav"
             ayar["EK"] = " ".join((["--islemci"] if arg.islemci else [])
@@ -379,7 +387,8 @@ def baslat(arg) -> None:
         if kalan < arg.sure_saat:
             print("UYARI: kota yetmiyor; Kaggle defteri kota yenilenene dek kuyrukta bekletir. Süreyi kotaya sığdırın.")
     veri_setleri = [x for x in arg.veri_seti if x] + ([derleme_veri_seti()] if derleme_hazir() else []) \
-        + ([model_veri_seti()] if arg.asama == "sinav" and model_veri_seti_hazir() else []) \
+        + ([model_veri_seti()] if (arg.asama == "sinav" or getattr(arg, "isinma", "")) and model_veri_seti_hazir()
+           else []) \
         + ([gorus_veri_seti()] if arg.asama == "veri" and gorus_veri_seti_hazir() else []) \
         + ([kilavuz_veri_seti()] if arg.asama == "veri" and kilavuz_veri_seti_hazir() else [])
     gpu = not getattr(arg, "islemci", False)
@@ -517,6 +526,8 @@ def main() -> None:
     p.add_argument("--sinav-payi", type=float, default=1.75, help="dönüştürme ve sınava ayrılan saat")
     p.add_argument("--islemci", action="store_true", help="sınav GPU'suz (Kaggle CPU oturumu GPU kotası harcamaz)")
     p.add_argument("--model-adi", default="", help="sınanacak model (ör. akilhocasi-4b-20261114)")
+    p.add_argument("--isinma", default="",
+                   help="egit: önceki modelin uyarlayıcısından sür (önce 'paylas' ile model veri setine konmuş olmalı)")
     p.add_argument("--yalniz-tarama", action="store_true",
                    help="hızlı tarama testi (işlemci, dil modeli yok): doğru kaynak bulunup modele sunuluyor mu")
     p.add_argument("--teshis", action="store_true",

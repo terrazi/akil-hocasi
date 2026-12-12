@@ -73,7 +73,22 @@ def llama_hazirla(gpu: bool = True, yeniden: bool = False) -> Path:
         shutil.rmtree(GECICI / "llama.cpp", ignore_errors=True)
     if (hedef / "llama-server").is_file():
         return hedef
-    # Önce paylaşılan derleme veri seti (en son doğrulanan derleme), sonra eski defter çıktıları
+    # Önce paylaşılan derleme veri seti (en son doğrulanan derleme). Kaggle veri setindeki .tar.gz'yi açarak
+    # bağlıyor: arşiv değil klasör görünür (bu yüzden 12 Aralık'ta da eski defter derlemesi seçildi, modeller
+    # açılamadı, 38 dk yeniden derlendi ve sınava 35 soruluk süre kaldı)
+    if not yeniden and gpu:
+        for sunucu_dosyasi in sorted(girdide_bul("llama-server")):
+            if "llama-bin" not in str(sunucu_dosyasi):
+                continue
+            shutil.rmtree(hedef, ignore_errors=True)
+            shutil.copytree(sunucu_dosyasi.parent, hedef, symlinks=False)
+            for f in hedef.iterdir():
+                f.chmod(0o755)
+            if llama_calisiyor(hedef):
+                bildir(f"llama.cpp paylaşılan derleme veri setinden alındı ({sunucu_dosyasi.parent})")
+                return hedef
+            bildir(f"Paylaşılan derleme bu ortamda çalışmıyor ({sunucu_dosyasi.parent})")
+            shutil.rmtree(hedef, ignore_errors=True)
     adaylar = sorted(girdide_bul("llama_bin.tar.gz"), key=lambda a: "llama-bin" not in str(a))
     for arsiv in ([] if yeniden else adaylar + [CALISMA / VERI_ADI / "llama_bin.tar.gz"]):
         if arsiv.is_file():
@@ -554,6 +569,10 @@ def egit(arg) -> None:
     kontrol_k = GECICI / "egitim"                      # kontrol noktaları (çökmede kaldığı yerden sürdürülür)
     shutil.rmtree(kontrol_k, ignore_errors=True)
     kart = gpu_sayisi()
+    isinma = isinma_klasoru(arg.isinma, hf_kimlik, arg.lora_r) if arg.isinma else None
+    if arg.isinma:
+        bildir(f"Isınma: {arg.isinma} uyarlayıcısından sürülecek" if isinma
+               else f"Isınma: {arg.isinma} uyarlayıcısı girdilerde yok; eğitim sıfırdan")
     # Deneme 1: bütün kartlar. Çökerse (ör. çok uzun bir örnekte bellek) son kontrol noktasından aynı kart sayısıyla
     # sürdürülür; kontrol noktası yoksa tek kartla baştan. Süre yetmezse son kontrol noktası kullanılır.
     n, surdur = kart, None
@@ -568,7 +587,8 @@ def egit(arg) -> None:
                  "--cikti", str(uyarlayici), "--istatistik", str(istatistik), "--bitis", str(egitim_bitis),
                  "--epoch", str(arg.epoch), "--ogrenme-hizi", str(arg.ogrenme_hizi), "--lora-r", str(arg.lora_r),
                  "--en-cok-belirtec", str(arg.en_cok_belirtec), "--dort-bit", arg.dort_bit,
-                 "--ornek-sn", str(arg.ornek_sn), "--kontrol", str(kontrol_k)] + (["--surdur", str(surdur)] if surdur else [])
+                 "--ornek-sn", str(arg.ornek_sn), "--kontrol", str(kontrol_k)] + (["--surdur", str(surdur)] if surdur else []) \
+            + (["--baslangic", str(isinma)] if isinma else [])
         if n > 1:
             komut = [sys.executable, "-m", "torch.distributed.run", "--standalone", f"--nproc_per_node={n}"] + betik
         else:
@@ -615,7 +635,8 @@ def egit(arg) -> None:
     shutil.rmtree(birlesik, ignore_errors=True)
     shutil.copytree(uyarlayici, model_k / "lora", dirs_exist_ok=True)   # sonraki turlar isterse buradan sürdürebilir
     (model_k / "egitim_ozeti.json").write_text(json.dumps(          # sınav ayrı defterde yinelenirse diye
-        {**ist, "ornek": len(ciftler), "kimlik": kimlik, "surum": surum, "sure_dk": round((time.monotonic() - bas) / 60)},
+        {**ist, "ornek": len(ciftler), "kimlik": kimlik, "surum": surum, "sure_dk": round((time.monotonic() - bas) / 60),
+         "isinma": arg.isinma if isinma else ""},
         ensure_ascii=False), "utf-8")
     bildir(f"GGUF: {hedef.name} ({hedef.stat().st_size / 1e9:.2f} GB)")
 
@@ -700,6 +721,51 @@ def sinav(arg) -> None:
     sinav_ve_bilgi(veri_k, bin_k, kiyas_yolu, kiyas_adi, hedef, arg, katalog_kimlik, bellek, ist, secilen, bitis)
 
 
+def isinma_yukle(model, klasor: Path, sira: int, ana: bool) -> int:
+    """Önceki modelin LoRA ağırlıklarını yeni uyarlayıcıya yükler (ısınma). Anahtarlar uymazsa hiçbir şey
+    yüklenmez ve eğitim sıfırdan sürer (bildirilir). Yüklenen ağırlık sayısını döndürür."""
+    try:
+        from peft import set_peft_model_state_dict
+        from safetensors.torch import load_file
+        agirlik = load_file(str(klasor / "adapter_model.safetensors"), device=f"cuda:{sira}")
+        sonuc = set_peft_model_state_dict(model, agirlik)
+        beklenmeyen = list(getattr(sonuc, "unexpected_keys", []) or [])
+        yuklenen = len(agirlik) - len(beklenmeyen)
+        if ana:
+            bildir(f"Isınma: {klasor.name} uyarlayıcısından {yuklenen}/{len(agirlik)} ağırlık yüklendi")
+        if yuklenen < len(agirlik) // 2:
+            raise RuntimeError(f"anahtarlar uymuyor ({len(beklenmeyen)} beklenmeyen)")
+        return yuklenen
+    except Exception as e:  # noqa: BLE001 - ısınma yoksa eğitim sıfırdan sürer
+        if ana:
+            bildir(f"Isınma yapılamadı, eğitim sıfırdan: {e}")
+        return 0
+
+
+def isinma_klasoru(model_adi: str, ogrenci_hf: str, lora_r: int) -> Path | None:
+    """Paylaşılmış model veri setindeki önceki modelin uyarlayıcısı (lora__* dosyaları) → yerel klasör.
+    Model adı, taban model ve LoRA boyu uymalı; yoksa None (eğitim sıfırdan)."""
+    for yapilandirma in girdide_bul("lora__adapter_config.json"):
+        d = yapilandirma.parent
+        if model_adi and not (d / f"{model_adi}.gguf").is_file():
+            continue
+        try:
+            ayar = json.loads(yapilandirma.read_text("utf-8"))
+        except (OSError, ValueError):
+            continue
+        taban = str(ayar.get("base_model_name_or_path", ""))
+        if int(ayar.get("r", 0)) != lora_r or (taban and ogrenci_hf.split("/")[-1].lower() not in taban.lower()):
+            bildir(f"Isınma uyarlayıcısı uymuyor (r={ayar.get('r')}, taban={taban}); eğitim sıfırdan")
+            return None
+        hedef = GECICI / "isinma" / (model_adi or "onceki")
+        shutil.rmtree(hedef, ignore_errors=True)
+        hedef.mkdir(parents=True)
+        for f in d.glob("lora__*"):
+            shutil.copy2(f, hedef / f.name[len("lora__"):])
+        return hedef
+    return None
+
+
 def son_kontrol_noktasi(klasor: Path) -> Path | None:
     noktalar = [p for p in klasor.glob("checkpoint-*") if (p / "adapter_config.json").is_file()]
     return max(noktalar, key=lambda p: int(p.name.split("-")[-1]), default=None)
@@ -771,20 +837,26 @@ def ogren(arg) -> None:
         model, r=arg.lora_r, lora_alpha=arg.lora_r, lora_dropout=0, bias="none", random_state=3407,
         target_modules=["q_proj", "k_proj", "v_proj", "o_proj", "gate_proj", "up_proj", "down_proj"],
         use_gradient_checkpointing="unsloth")
+    if arg.baslangic and not arg.surdur:
+        isinma_yukle(model, Path(arg.baslangic), sira, ana)
 
     # Dönem sayısı süreye sığdırılır (kosinüs takvimi tamamlansın): örnek başına süre denemeden ölçüldü.
     # Sürdürmede ilk denemenin takvimi korunur (kontrol noktasına kaydedilmiş).
+    # Isınmada (önceki modelin uyarlayıcısından sürme) karıştırma tohumu değişir: bir oturum verinin ~2/3'ünü
+    # görebiliyor, aynı tohumla önceki modelin gördüğü örnekler yinelenirdi.
     takvim = Path(arg.kontrol) / "takvim.json"
     if arg.surdur and takvim.is_file():
-        donem = json.loads(takvim.read_text("utf-8"))["donem"]
+        kayitli = json.loads(takvim.read_text("utf-8"))
+        donem, tohum = kayitli["donem"], kayitli.get("tohum", 3407)
         kalan = max(600.0, arg.bitis - time.time())
     else:
         kalan = max(600.0, arg.bitis - time.time())
         sigan = kalan / max(1.0, len(veri_seti) * arg.ornek_sn / dunya)
         donem = round(min(arg.epoch, max(0.3, 0.9 * sigan)), 2)
+        tohum = int(time.strftime("%Y%m%d")) % 100003 if arg.baslangic else 3407
         if ana:
             Path(arg.kontrol).mkdir(parents=True, exist_ok=True)
-            takvim.write_text(json.dumps({"donem": donem}), "utf-8")
+            takvim.write_text(json.dumps({"donem": donem, "tohum": tohum}), "utf-8")
     birikim = max(1, 8 // dunya)
     toplam_adim = max(1, int(len(veri_seti) * donem / (birikim * dunya)))
     if ana:
@@ -808,7 +880,7 @@ def ogren(arg) -> None:
         num_train_epochs=donem, learning_rate=arg.ogrenme_hizi, warmup_steps=max(1, int(0.03 * toplam_adim)),
         lr_scheduler_type="cosine", logging_steps=5, save_strategy="steps", save_steps=max(10, toplam_adim // 10),
         save_total_limit=2, report_to="none", optim="adamw_8bit",
-        weight_decay=0.01, bf16=bf16, fp16=False, seed=3407, remove_unused_columns=False,
+        weight_decay=0.01, bf16=bf16, fp16=False, seed=tohum, remove_unused_columns=False,
         ddp_find_unused_parameters=False if dunya > 1 else None)
     egitici = Trainer(model=model, args=ayar, train_dataset=veri_seti,
                       data_collator=DataCollatorForSeq2Seq(tok, padding=True, label_pad_token_id=-100),
@@ -1201,6 +1273,8 @@ def main() -> None:
     e.add_argument("--dort-bit", choices=["oto", "evet", "hayir"], default="oto",
                    help="taban model eğitimde 4 bit (QLoRA); oto: 20 GB'tan küçük kartta")
     e.add_argument("--sinav", type=int, default=150, help="sınavda kullanılacak en çok soru")
+    e.add_argument("--isinma", default="", help="önceki modelin uyarlayıcısından sür (ör. akilhocasi-4b-20261212; "
+                                                "paylaşılmış model veri setinde lora__* dosyaları olmalı)")
     e.add_argument("--surum", default="")
     e.add_argument("--sinav-payi-saat", type=float, default=1.75, help="dönüştürme ve sınava ayrılan saat")
     e.add_argument("--ornek-sn", type=float, default=11.0,
@@ -1234,6 +1308,7 @@ def main() -> None:
     o.add_argument("--hesap", choices=["oto", "fp32"], default="oto")
     o.add_argument("--kontrol", default=str(GECICI / "egitim"), help="kontrol noktası klasörü")
     o.add_argument("--surdur", default="", help="bu kontrol noktasından sürdür")
+    o.add_argument("--baslangic", default="", help="ısınma: bu LoRA uyarlayıcısının ağırlıklarıyla başla")
     arg = p.parse_args()
     GECICI.mkdir(parents=True, exist_ok=True)
     CALISMA.mkdir(parents=True, exist_ok=True)
