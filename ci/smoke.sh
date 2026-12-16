@@ -6,11 +6,19 @@ set -u
 PKG=com.zekaatolyesi.bilsem
 OUT=smoke-out
 mkdir -p "$OUT"
-fail() { echo "BASARISIZ: $1" | tee "$OUT/SONUC.txt"; adb logcat -d 2>/dev/null | tail -n 3000 > "$OUT/logcat-son.txt"; grep -A 40 "FATAL EXCEPTION" "$OUT/logcat-son.txt" | head -120; exit 1; }
+# Teşhis: süreç durumu, öndeki ekran ve günlükteki çökme / sonlanma izleri (derleme günlüğüne yazılır)
+tani() {
+  echo "--- tani: $1"
+  echo "surec: $(adb shell pidof "$PKG" 2>&1 | tr -d '\r' || true)"
+  adb shell dumpsys activity activities 2>/dev/null | grep -E "topResumedActivity|mResumedActivity|ResumedActivity:" | head -2
+  adb logcat -d -b main,system,crash 2>/dev/null | grep -iE "zekaatolyesi|Fatal signal|FATAL EXCEPTION|has died|Killing [0-9]|ANR in|lowmemorykiller|Render process|icerik sureci|chromium.*(ERROR|FATAL)" | grep -v "ZA_" | tail -n 40 | cut -c1-260
+}
+calisiyor() { for _ in 1 2 3; do adb shell pidof "$PKG" > /dev/null 2>&1 && return 0; sleep 2; done; return 1; }
+fail() { echo "BASARISIZ: $1" | tee "$OUT/SONUC.txt"; tani "$1"; adb logcat -d 2>/dev/null | tail -n 3000 > "$OUT/logcat-son.txt"; grep -A 40 "FATAL EXCEPTION" "$OUT/logcat-son.txt" | head -120; exit 1; }
 uyar() { echo "UYARI: $1" | tee -a "$OUT/uyarilar.txt"; }
 ozet() { grep -oE "ZA_[A-Z]+ [^\"]*" "$1" | awk '!seen[$0]++'; }
 kayit() { adb logcat -d | grep -E "chromium|ZA_|AndroidRuntime|FATAL|zekaatolyesi|WebViewFactory|TextToSpeech" > "$OUT/$1.txt"; adb exec-out screencap -p > "$OUT/$1.png"; echo "--- $1"; ozet "$OUT/$1.txt" | tee "$OUT/$1-ozet.txt"; }
-ac() { adb logcat -c; adb shell am start -W -n "$PKG/.MainActivity" || fail "acilis komutu ($1)"; sleep "$2"; kayit "$1"; adb shell pidof "$PKG" > /dev/null || fail "uygulama calismiyor ($1)"; }
+ac() { adb logcat -c; adb shell am start -W -n "$PKG/.MainActivity" || fail "acilis komutu ($1)"; sleep "$2"; kayit "$1"; calisiyor || fail "uygulama calismiyor ($1)"; }
 yaz() { adb shell input text "$1"; sleep 1; }
 tus() { adb shell input keyevent "$1"; sleep 1; }
 
@@ -39,7 +47,7 @@ fi
 
 # Geri tuşu uygulamayı kapatmamalı
 tus 4; sleep 2
-adb shell pidof "$PKG" > /dev/null || fail "geri tusu uygulamayi kapatti"
+calisiyor || fail "geri tusu uygulamayi kapatti"
 
 # Kalıcılık: uygulama tamamen durdurulup yeniden açılır
 adb shell am force-stop "$PKG"
@@ -48,4 +56,8 @@ grep -q "acilis=2 " "$OUT/4-yeniden-acilis.txt" || fail "kayitlar kalici degil"
 if [ "$KURULDU" = 1 ]; then
   grep -q "yonetici=kurulu" "$OUT/4-yeniden-acilis.txt" || fail "yonetici sifresi kalici degil"
 fi
+# Bir süre açık kaldıktan sonra da çalışıyor olmalı
+sleep 25
+calisiyor || fail "uygulama acik beklerken kapandi"
+tani "son durum"
 echo "TAMAM (yonetici sifresi klavyeyle belirlendi: $KURULDU)" | tee "$OUT/SONUC.txt"

@@ -1,8 +1,13 @@
 package com.zekaatolyesi.bilsem;
 
 import android.app.Activity;
+import android.os.Build;
 import android.os.Bundle;
+import android.util.Log;
 import android.view.View;
+import android.view.ViewGroup;
+import android.view.ViewParent;
+import android.webkit.RenderProcessGoneDetail;
 import android.webkit.ValueCallback;
 import android.webkit.WebChromeClient;
 import android.webkit.WebSettings;
@@ -14,12 +19,20 @@ import android.webkit.WebViewClient;
  * İnternet izni yoktur; hesaplar, sonuçlar ve yönetici şifresinin özeti uygulamanın kendi deposunda (localStorage) tutulur.
  */
 public class MainActivity extends Activity {
+    private static final String TAG = "ZekaAtolyesi";
+    private static final String PAGE = "file:///android_asset/index.html";
     private WebView web;
     private TtsBridge tts;
+    private long lastRebuild;
+    private int rebuilds;
 
     @Override
     protected void onCreate(Bundle state) {
         super.onCreate(state);
+        buildWeb();
+    }
+
+    private void buildWeb() {
         web = new WebView(this);
         web.setKeepScreenOn(true);
         web.setOverScrollMode(View.OVER_SCROLL_NEVER);
@@ -34,7 +47,26 @@ public class MainActivity extends Activity {
         s.setAllowFileAccess(false);
         s.setAllowContentAccess(false);
 
-        web.setWebViewClient(new WebViewClient());
+        web.setWebViewClient(new WebViewClient() {
+            /**
+             * Sistem bellek darlığında sayfanın içerik sürecini sonlandırabilir. Varsayılan davranış uygulamayı
+             * kapatmaktır; burada sayfa yeniden kurulur. Kayıtlar depoda durduğu için kaybolmaz.
+             */
+            @Override
+            public boolean onRenderProcessGone(WebView view, RenderProcessGoneDetail detail) {
+                boolean crashed = Build.VERSION.SDK_INT >= 26 && detail != null && detail.didCrash();
+                long now = System.currentTimeMillis();
+                rebuilds = now - lastRebuild < 30000 ? rebuilds + 1 : 1;
+                lastRebuild = now;
+                Log.w(TAG, "WebView icerik sureci sonlandi (cokme=" + crashed + ", tekrar=" + rebuilds + ")");
+                if (view != web || rebuilds > 3) {
+                    return false;
+                }
+                dropWeb();
+                buildWeb();
+                return true;
+            }
+        });
         web.setWebChromeClient(new WebChromeClient());
 
         tts = new TtsBridge(this, web);
@@ -42,7 +74,22 @@ public class MainActivity extends Activity {
 
         setContentView(web);
         web.requestFocus();
-        web.loadUrl("file:///android_asset/index.html");
+        web.loadUrl(PAGE);
+    }
+
+    private void dropWeb() {
+        if (tts != null) {
+            tts.shutdown();
+            tts = null;
+        }
+        if (web != null) {
+            ViewParent parent = web.getParent();
+            if (parent instanceof ViewGroup) {
+                ((ViewGroup) parent).removeView(web);
+            }
+            web.destroy();
+            web = null;
+        }
     }
 
     /** Geri tuşu önce sayfaya sorulur (pencereyi kapat, sınavdan çık...); sayfa "exit" derse uygulama arka plana alınır. */
@@ -82,13 +129,7 @@ public class MainActivity extends Activity {
 
     @Override
     protected void onDestroy() {
-        if (tts != null) {
-            tts.shutdown();
-        }
-        if (web != null) {
-            web.destroy();
-            web = null;
-        }
+        dropWeb();
         super.onDestroy();
     }
 }
