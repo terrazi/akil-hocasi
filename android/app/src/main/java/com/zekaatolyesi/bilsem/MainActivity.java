@@ -9,12 +9,9 @@ import android.webkit.WebSettings;
 import android.webkit.WebView;
 import android.webkit.WebViewClient;
 
-import java.io.IOException;
-import java.io.InputStream;
-
 /**
  * Zeka Atölyesi: uygulamanın tamamı paketin içindeki assets/index.html dosyasından açılır.
- * İnternet izni yoktur; hesaplar ve sonuçlar uygulamanın kendi deposunda (localStorage) tutulur.
+ * İnternet izni yoktur; hesaplar, sonuçlar ve yönetici şifresinin özeti uygulamanın kendi deposunda (localStorage) tutulur.
  */
 public class MainActivity extends Activity {
     private WebView web;
@@ -44,18 +41,8 @@ public class MainActivity extends Activity {
         web.addJavascriptInterface(tts, "ZaTTS");
 
         setContentView(web);
-        web.loadUrl("file:///android_asset/" + startPage());
-    }
-
-    /** Uygulama dosyası (index.html) pakete sonradan eklenir; yoksa kabuğun kendi deneme sayfası açılır. */
-    private String startPage() {
-        try {
-            InputStream in = getAssets().open("index.html");
-            in.close();
-            return "index.html";
-        } catch (IOException e) {
-            return "selftest.html";
-        }
+        web.requestFocus();
+        web.loadUrl("file:///android_asset/index.html");
     }
 
     /** Geri tuşu önce sayfaya sorulur (pencereyi kapat, sınavdan çık...); sayfa "exit" derse uygulama arka plana alınır. */

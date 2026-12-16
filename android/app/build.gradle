@@ -10,13 +10,14 @@ android {
         applicationId 'com.zekaatolyesi.bilsem'
         minSdk 24
         targetSdk 34
-        versionCode 1
-        versionName '1.0'
+        // Sürüm numarası derleme sırasından gelir; her yeni paket bir öncekinden büyük olur.
+        versionCode((System.getenv('ZA_VERSION_CODE') ?: '1').toInteger())
+        versionName(System.getenv('ZA_VERSION_NAME') ?: '1.0')
     }
 
     signingConfigs {
         release {
-            // İmza anahtarı depoda şifreli durur; açık hali yalnızca derleme sırasında, gizli değişkenle üretilir.
+            // Anahtar derleme ortamından gelir (bkz. .github/workflows/bilsem-tablet.yml).
             def ks = System.getenv('ZA_KEYSTORE')
             if (ks) {
                 storeFile file(ks)
@@ -31,7 +32,7 @@ android {
     buildTypes {
         release {
             minifyEnabled false
-            // Anahtar verilmediyse imzasız paket çıkar (kabuk denemesi için).
+            // Anahtar verilmediyse imzasız paket çıkar.
             signingConfig System.getenv('ZA_KEYSTORE') ? signingConfigs.release : null
         }
     }

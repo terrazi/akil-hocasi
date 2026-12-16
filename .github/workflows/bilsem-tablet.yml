@@ -11,7 +11,8 @@ jobs:
   build:
     runs-on: ubuntu-latest
     outputs:
-      tam: ${{ steps.anahtar.outputs.tam }}
+      imza: ${{ steps.imza.outputs.tur }}
+      surum: ${{ steps.imza.outputs.surum }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-java@v4
@@ -21,69 +22,60 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '8.9'
-      - name: Gizli anahtar var mi
-        id: anahtar
-        env:
-          ZA_KEY: ${{ secrets.ZA_KEY }}
-        run: |
-          if [ -n "$ZA_KEY" ]; then
-            echo "tam=evet" >> "$GITHUB_OUTPUT"
-          else
-            echo "tam=hayir" >> "$GITHUB_OUTPUT"
-            echo "::warning::ZA_KEY gizli degiskeni yok: yalnizca kabuk derlenip denenecek, asil paket uretilmeyecek."
-          fi
-          BT="$ANDROID_HOME/build-tools/$(ls "$ANDROID_HOME/build-tools" | sort -V | tail -1)"
-          echo "BT=$BT" >> "$GITHUB_ENV"
-
-      # 1) Kabuk: asil uygulama dosyasi olmadan, kendi deneme sayfasiyla
-      - name: Kabugu derle
-        working-directory: android
-        run: gradle --no-daemon --stacktrace assembleRelease
-      - name: Kabugu gecici anahtarla imzala
-        run: |
-          keytool -genkeypair -keystore "$RUNNER_TEMP/deneme.jks" -storepass deneme123 -keypass deneme123 -alias deneme \
-            -keyalg RSA -keysize 2048 -validity 30 -dname "CN=Zeka Atolyesi deneme"
-          "$BT/apksigner" sign --ks "$RUNNER_TEMP/deneme.jks" --ks-pass pass:deneme123 --key-pass pass:deneme123 \
-            --out ZekaAtolyesi-kabuk.apk android/app/build/outputs/apk/release/app-release-unsigned.apk
-          "$BT/apksigner" verify --verbose ZekaAtolyesi-kabuk.apk
-          "$BT/aapt2" dump badging ZekaAtolyesi-kabuk.apk | head -12
-          unzip -l ZekaAtolyesi-kabuk.apk
-      - uses: actions/upload-artifact@v4
-        with:
-          name: ZekaAtolyesi-kabuk
-          path: ZekaAtolyesi-kabuk.apk
-          retention-days: 3
-
-      # 2) Asil paket: sifreli uygulama dosyasi ve imza anahtari gizli degiskenle acilir
-      - name: Asil paketi derle ve imzala
-        if: steps.anahtar.outputs.tam == 'evet'
+      - name: Imza anahtarini hazirla
+        id: imza
         env:
           ZA_KEY: ${{ secrets.ZA_KEY }}
         run: |
           set -euo pipefail
-          coz() { openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -md sha256 -in "$1" -out "$2" -pass env:ZA_KEY; }
-          coz ci/app.enc android/app/src/main/assets/index.html
-          test "$(sha256sum android/app/src/main/assets/index.html | cut -c1-64)" = "$(cat ci/app.sha256)"
-          coz ci/keystore.enc "$RUNNER_TEMP/za.p12"
-          ( cd android && ZA_KEYSTORE="$RUNNER_TEMP/za.p12" ZA_STORE_PW="$ZA_KEY" ZA_KEY_ALIAS=zeka ZA_KEY_PW="$ZA_KEY" \
-              gradle --no-daemon --stacktrace assembleRelease )
-          rm -f "$RUNNER_TEMP/za.p12"
+          BT="$ANDROID_HOME/build-tools/$(ls "$ANDROID_HOME/build-tools" | sort -V | tail -1)"
+          echo "BT=$BT" >> "$GITHUB_ENV"
+          echo "surum=1.0.${GITHUB_RUN_NUMBER}" >> "$GITHUB_OUTPUT"
+          if [ -n "${ZA_KEY:-}" ]; then
+            # Kalici anahtar: depoda sifreli durur, ZA_KEY gizli degiskeniyle acilir
+            openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -md sha256 -in ci/keystore.enc -out "$RUNNER_TEMP/za.p12" -pass env:ZA_KEY
+            echo "tur=kalici" >> "$GITHUB_OUTPUT"
+          else
+            # ZA_KEY yoksa bu derlemeye ozel anahtar: paket kurulur, ama sonraki surum bunun uzerine guncellenemez
+            keytool -genkeypair -storetype PKCS12 -keystore "$RUNNER_TEMP/za.p12" -storepass tekseferlik -keypass tekseferlik \
+              -alias zeka -keyalg RSA -keysize 2048 -validity 10950 -dname "CN=Zeka Atolyesi (tek seferlik)"
+            echo "tur=tekseferlik" >> "$GITHUB_OUTPUT"
+            echo "::warning::ZA_KEY yok: paket bu derlemeye ozel anahtarla imzalandi. Sonraki surumu kurmak icin once eskisini kaldirmak gerekir."
+          fi
+      - name: APK derle ve imzala
+        working-directory: android
+        env:
+          ZA_KEY: ${{ secrets.ZA_KEY }}
+          ZA_KEYSTORE: ${{ runner.temp }}/za.p12
+          ZA_KEY_ALIAS: zeka
+          ZA_VERSION_CODE: ${{ github.run_number }}
+          ZA_VERSION_NAME: ${{ steps.imza.outputs.surum }}
+        run: |
+          PW="${ZA_KEY:-tekseferlik}"
+          ZA_STORE_PW="$PW" ZA_KEY_PW="$PW" gradle --no-daemon --stacktrace assembleRelease
+          rm -f "$ZA_KEYSTORE"
+      - name: Paketi dogrula
+        run: |
+          set -euo pipefail
           cp android/app/build/outputs/apk/release/app-release.apk ZekaAtolyesi.apk
           "$BT/apksigner" verify --verbose --print-certs ZekaAtolyesi.apk
           "$BT/zipalign" -c -v 4 ZekaAtolyesi.apk | tail -2
-          "$BT/aapt2" dump badging ZekaAtolyesi.apk | head -8
+          "$BT/aapt2" dump badging ZekaAtolyesi.apk > "$RUNNER_TEMP/badging.txt"
+          head -8 "$RUNNER_TEMP/badging.txt"
+          echo "--- izinler"
           "$BT/aapt2" dump permissions ZekaAtolyesi.apk
-          unzip -l ZekaAtolyesi.apk | tail -4
-          sha256sum ZekaAtolyesi.apk | cut -c1-64 > ZekaAtolyesi.apk.sha256
-          openssl enc -aes-256-cbc -pbkdf2 -iter 200000 -md sha256 -salt -in ZekaAtolyesi.apk -out ZekaAtolyesi.apk.enc -pass env:ZA_KEY
+          unzip -l ZekaAtolyesi.apk | tail -3
+          echo "--- gomulu yonetici sifresi ozeti olmamali"
+          unzip -p ZekaAtolyesi.apk assets/index.html > "$RUNNER_TEMP/index.html"
+          cmp "$RUNNER_TEMP/index.html" android/app/src/main/assets/index.html
+          if grep -q "ADMIN_HASH = '[0-9a-f]\{64\}'" "$RUNNER_TEMP/index.html"; then echo "::error::pakette gomulu yonetici ozeti var"; exit 1; fi
+          grep -o "ADMIN_HASH = '[0-9a-f]*'" "$RUNNER_TEMP/index.html"
+          sha256sum ZekaAtolyesi.apk
       - uses: actions/upload-artifact@v4
-        if: steps.anahtar.outputs.tam == 'evet'
         with:
-          name: ZekaAtolyesi-apk-sifreli
-          path: |
-            ZekaAtolyesi.apk.enc
-            ZekaAtolyesi.apk.sha256
-          retention-days: 3
+          name: ZekaAtolyesi-apk
+          path: ZekaAtolyesi.apk
+          retention-days: 7
 
   smoke:
     needs: build
@@ -96,18 +88,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/download-artifact@v4
         with:
-          name: ZekaAtolyesi-kabuk
-      - uses: actions/download-artifact@v4
-        if: needs.build.outputs.tam == 'evet'
-        with:
-          name: ZekaAtolyesi-apk-sifreli
-      - name: Asil paketi ac
-        if: needs.build.outputs.tam == 'evet'
-        env:
-          ZA_KEY: ${{ secrets.ZA_KEY }}
-        run: |
-          openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -md sha256 -in ZekaAtolyesi.apk.enc -out ZekaAtolyesi.apk -pass env:ZA_KEY
-          test "$(sha256sum ZekaAtolyesi.apk | cut -c1-64)" = "$(cat ZekaAtolyesi.apk.sha256)"
+          name: ZekaAtolyesi-apk
       - name: KVM ac
         run: |
           echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
@@ -127,4 +108,35 @@ jobs:
         with:
           name: smoke-api${{ matrix.api }}
           path: smoke-out
-          retention-days: 3
+          retention-days: 7
+
+  # Iki emulator denemesi de gecerse paket depoda surum (release) olarak yayimlanir
+  yayin:
+    needs: [build, smoke]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: ZekaAtolyesi-apk
+      - name: Surum yayimla
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SURUM: ${{ needs.build.outputs.surum }}
+          IMZA: ${{ needs.build.outputs.imza }}
+        run: |
+          set -euo pipefail
+          TAG="bilsem-tablet-v${SURUM}"
+          if [ "$IMZA" = "kalici" ]; then
+            NOT_IMZA="Kalıcı anahtarla imzalandı: sonraki sürümler bunun üzerine kurulabilir, kayıtlar silinmez."
+          else
+            NOT_IMZA="Bu derlemeye özel anahtarla imzalandı: sonraki sürümü kurmak için önce bu sürümü kaldırmak gerekir (tabletteki hesaplar ve sonuçlar silinir)."
+          fi
+          printf '%s\n\n%s\n\n%s\n' \
+            "BİLSEM 3. sınıf deneme sınavı uygulamasının internetsiz çalışan Android tablet sürümü." \
+            "Kurulum: ZekaAtolyesi.apk dosyasını tablette indirip açın. İlk açılışta yönetici şifresi belirlenir; yönetici paneline Admin kullanıcı adı ve bu şifreyle girilir." \
+            "$NOT_IMZA Android 9 ve Android 14 emülatörlerinde kurulup açılarak denendi." > notlar.md
+          gh release create "$TAG" ZekaAtolyesi.apk --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --latest=false \
+            --title "Zeka Atölyesi (tablet) ${SURUM}" --notes-file notlar.md
+          echo "INDIRME: https://github.com/${GITHUB_REPOSITORY}/releases/download/${TAG}/ZekaAtolyesi.apk"

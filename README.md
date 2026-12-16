@@ -1,21 +1,22 @@
 # Zeka Atölyesi — BİLSEM 3. sınıf deneme sınavı (Android tablet)
 
 İnternetsiz çalışan Android sürümü. `android/` klasöründeki proje bir WebView açar, paketin
-içindeki `assets/index.html` dosyasını yükler ve sesli okumayı cihazın kendi seslendirme
-motoruna bağlar. Uygulamanın internet izni yoktur.
+içindeki `assets/index.html` dosyasını (uygulamanın tamamı) yükler ve sesli okumayı cihazın
+kendi seslendirme motoruna bağlar. Uygulamanın internet izni yoktur.
 
-Bu depo herkese açık olduğu için iki dosya **şifreli** durur (AES-256):
+- Hesaplar, sonuçlar ve ayarlar yalnızca cihazda durur.
+- Yönetici şifresi pakete gömülü değildir: uygulamayı ilk açan kişi belirler, cihazda yalnızca
+  tuzlanmış özeti saklanır.
 
-- `ci/app.enc`: asıl uygulama dosyası (`assets/index.html`)
-- `ci/keystore.enc`: paket imza anahtarı
+`.github/workflows/bilsem-tablet.yml` her gönderimde:
 
-İkisi de depo ayarlarındaki `ZA_KEY` gizli değişkeniyle (Settings → Secrets and variables →
-Actions) yalnızca derleme sırasında açılır.
+1. APK'yı derler, imzalar ve `apksigner` ile doğrular.
+2. Android 9 ve Android 14 emülatörlerinde kurup açar (`ci/smoke.sh`).
+3. İki deneme de geçerse paketi depoda sürüm (release) olarak yayımlar.
 
-`.github/workflows/bilsem-tablet.yml`:
+## İmza
 
-1. Kabuğu (asıl uygulama dosyası olmadan, `selftest.html` deneme sayfasıyla) derler.
-2. `ZA_KEY` tanımlıysa asıl paketi derler, kalıcı anahtarla imzalar, `apksigner` ile doğrular
-   ve şifreli olarak yükler (`ZekaAtolyesi-apk-sifreli`).
-3. Android 9 ve 14 emülatörlerinde kurup açar (`ci/smoke.sh`); ekran görüntüleri ve günlükler
-   `smoke-api28` / `smoke-api34` çıktılarındadır.
+Depo ayarlarında `ZA_KEY` gizli değişkeni (Settings → Secrets and variables → Actions) varsa
+`ci/keystore.enc` içindeki kalıcı anahtar kullanılır; sonraki sürümler eskisinin üzerine
+kurulabilir. Yoksa her derleme kendi anahtarını üretir: paket kurulur, ama yeni sürümü kurmak
+için önce eskisini kaldırmak gerekir (cihazdaki kayıtlar silinir).
