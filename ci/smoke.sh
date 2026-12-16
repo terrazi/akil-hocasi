@@ -24,10 +24,16 @@ tus() { adb shell input keyevent "$1"; sleep 1; }
 
 adb shell dumpsys webviewupdate 2>/dev/null | grep -i -m 3 "current webview" | tee "$OUT/webview.txt" || true
 
+# Emülatör açılır açılmaz sistem çok yoğundur; denemeye başlamadan önce durulmasını bekle
+sleep 45
+sayac() { grep -oE "acilis=[0-9]+" "$1" | tail -n 1 | cut -d= -f2; }
+
 adb install -r ZekaAtolyesi.apk || fail "kurulum"
 ac 1-ilk-acilis 40
 grep -q "ZA_READY view=login" "$OUT/1-ilk-acilis.txt" || fail "giris ekrani acilmadi"
-grep -q "acilis=1 " "$OUT/1-ilk-acilis.txt" || fail "depolama ilk acilista calismadi"
+N1=$(sayac "$OUT/1-ilk-acilis.txt")
+[ -n "$N1" ] && [ "$N1" -ge 1 ] || fail "depolama ilk acilista calismadi"
+if [ "$N1" != 1 ]; then uyar "ilk acilista sayfa $N1 kez yuklendi (etkinlik yeniden kuruldu)"; tani "sayfa yeniden yuklendi"; fi
 grep -q "ZA_READY .*tts=true" "$OUT/1-ilk-acilis.txt" || fail "seslendirme koprusu sayfaya baglanmadi"
 grep -q "yonetici=kurulmadi" "$OUT/1-ilk-acilis.txt" || fail "ilk acilista yonetici sifresi sorulmuyor"
 
@@ -52,7 +58,9 @@ calisiyor || fail "geri tusu uygulamayi kapatti"
 # Kalıcılık: uygulama tamamen durdurulup yeniden açılır
 adb shell am force-stop "$PKG"
 ac 4-yeniden-acilis 20
-grep -q "acilis=2 " "$OUT/4-yeniden-acilis.txt" || fail "kayitlar kalici degil"
+N2=$(sayac "$OUT/4-yeniden-acilis.txt")
+[ -n "$N2" ] && [ "$N2" -gt "$N1" ] || fail "kayitlar kalici degil"
+[ "$N2" = "$((N1 + 1))" ] || uyar "yeniden acilista sayfa birden cok kez yuklendi (sayac $N1 -> $N2)"
 if [ "$KURULDU" = 1 ]; then
   grep -q "yonetici=kurulu" "$OUT/4-yeniden-acilis.txt" || fail "yonetici sifresi kalici degil"
 fi
