@@ -1,0 +1,48 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.zekaatolyesi.bilsem'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId 'com.zekaatolyesi.bilsem'
+        minSdk 24
+        targetSdk 34
+        versionCode 1
+        versionName '1.0'
+    }
+
+    signingConfigs {
+        release {
+            // İmza anahtarı depoda şifreli durur; açık hali yalnızca derleme sırasında, gizli değişkenle üretilir.
+            def ks = System.getenv('ZA_KEYSTORE')
+            if (ks) {
+                storeFile file(ks)
+                storeType 'pkcs12'
+                storePassword System.getenv('ZA_STORE_PW')
+                keyAlias System.getenv('ZA_KEY_ALIAS')
+                keyPassword System.getenv('ZA_KEY_PW')
+            }
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            // Anahtar verilmediyse imzasız paket çıkar (kabuk denemesi için).
+            signingConfig System.getenv('ZA_KEYSTORE') ? signingConfigs.release : null
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    lint {
+        abortOnError false
+        checkReleaseBuilds false
+    }
+}

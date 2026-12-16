@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zeka Atölyesi - kabuk denemesi</title>
+<style>
+body{margin:0;padding:24px;font:18px/1.5 sans-serif;background:#E4EEFF;color:#22305A}
+h1{font-size:26px;margin:0 0 6px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:16px 0}
+.row{display:flex;gap:12px;margin:16px 0}
+.box{background:#fff;border-radius:14px;padding:14px;box-shadow:0 3px 0 #c5d3f0}
+pre{background:#fff;border-radius:14px;padding:14px;white-space:pre-wrap;word-break:break-word;font-size:14px}
+</style>
+</head>
+<body>
+<h1>Zeka Atölyesi</h1>
+<div>Kabuk deneme sayfası: uygulama dosyası pakete eklenmeden önce bu sayfa görünür.</div>
+<div class="grid"><div class="box">ızgara 1</div><div class="box">ızgara 2</div></div>
+<div class="row"><div class="box">esnek 1</div><div class="box">esnek 2</div><svg width="56" height="56" viewBox="0 0 56 56"><circle cx="28" cy="28" r="24" fill="#8E5BEA"/><path d="M18 30l7 7 14-16" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+<pre id="out"></pre>
+<script>
+(function () {
+  var out = document.getElementById('out');
+  function log(s) { try { console.log(s); } catch (e) {} out.textContent += s + '\n'; }
+  function sup(p, v) { try { return !!(window.CSS && CSS.supports && CSS.supports(p, v)); } catch (e) { return false; } }
+  var ua = navigator.userAgent, m = /Chrome\/(\d+)/.exec(ua);
+  log('ZA_READY sayfa=' + location.pathname + ' chrome=' + (m ? m[1] : '?'));
+  // esnek kutuda boşluk (gap) desteği: uygulama desteklenmeyen WebView'de yedek kenar boşlukları kullanır
+  var gapOk = false;
+  try {
+    var f = document.createElement('div');
+    f.style.cssText = 'display:flex;flex-direction:column;row-gap:1px;position:absolute;visibility:hidden';
+    f.appendChild(document.createElement('div')); f.appendChild(document.createElement('div'));
+    document.documentElement.appendChild(f); gapOk = f.scrollHeight === 1; f.parentNode.removeChild(f);
+  } catch (e) {}
+  log('ZA_CSS flexgap=' + gapOk + ' grid=' + sup('display', 'grid') + ' min=' + sup('width', 'min(1px,2px)') + ' inset=' + sup('inset', '0') + ' degisken=' + sup('color', 'var(--x)') + ' fontvar=' + sup('font-variation-settings', '"wght" 500') + ' padStart=' + (typeof ''.padStart === 'function'));
+  // kalıcı depolama: her açılışta sayaç bir artar
+  var n = -1;
+  try { n = (parseInt(localStorage.getItem('za.selftest.n'), 10) || 0) + 1; localStorage.setItem('za.selftest.n', String(n)); } catch (e) { log('ZA_LS hata=' + e); }
+  log('ZA_LS n=' + n);
+  // geri tuşu kancası: ilk basışta sayfada kalır, ikincide uygulama arka plana alınır
+  var backs = 0;
+  window.zaBack = function () { backs++; log('ZA_BACK ' + backs); return backs === 1 ? 'ok' : 'exit'; };
+  // seslendirme köprüsü
+  function tts(tag) {
+    var has = !!window.ZaTTS, count = -1;
+    try { if (has) count = JSON.parse(window.ZaTTS.voices()).length; } catch (e) { log('ZA_TTS hata=' + e); }
+    log('ZA_TTS ' + tag + ' kopru=' + has + ' sesler=' + count);
+    try { if (has) { window.ZaTTS.speak('Merhaba', '', '1'); window.ZaTTS.stop(); } } catch (e) { log('ZA_TTS konusma_hata=' + e); }
+  }
+  window.__ttsReady = function () { tts('hazir'); };
+  setTimeout(function () { tts('bekleme'); }, 4000);
+})();
+</script>
+</body>
+</html>
