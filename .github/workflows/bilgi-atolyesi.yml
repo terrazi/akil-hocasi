@@ -1,8 +1,8 @@
-name: BILSEM tablet APK
+name: Bilgi Atolyesi tablet APK
 
 on:
   push:
-    branches: [bilsem-tablet]
+    branches: [bilgi-atolyesi]
 
 permissions:
   contents: read
@@ -38,7 +38,7 @@ jobs:
           else
             # ZA_KEY yoksa bu derlemeye ozel anahtar: paket kurulur, ama sonraki surum bunun uzerine guncellenemez
             keytool -genkeypair -storetype PKCS12 -keystore "$RUNNER_TEMP/za.p12" -storepass tekseferlik -keypass tekseferlik \
-              -alias zeka -keyalg RSA -keysize 2048 -validity 10950 -dname "CN=Zeka Atolyesi (tek seferlik)"
+              -alias zeka -keyalg RSA -keysize 2048 -validity 10950 -dname "CN=Bilgi Atolyesi (tek seferlik)"
             echo "tur=tekseferlik" >> "$GITHUB_OUTPUT"
             echo "::warning::ZA_KEY yok: paket bu derlemeye ozel anahtarla imzalandi. Sonraki surumu kurmak icin once eskisini kaldirmak gerekir."
           fi
@@ -57,24 +57,23 @@ jobs:
       - name: Paketi dogrula
         run: |
           set -euo pipefail
-          cp android/app/build/outputs/apk/release/app-release.apk ZekaAtolyesi.apk
-          "$BT/apksigner" verify --verbose --print-certs ZekaAtolyesi.apk
-          "$BT/zipalign" -c -v 4 ZekaAtolyesi.apk | tail -2
-          "$BT/aapt2" dump badging ZekaAtolyesi.apk > "$RUNNER_TEMP/badging.txt"
+          cp android/app/build/outputs/apk/release/app-release.apk BilgiAtolyesi.apk
+          "$BT/apksigner" verify --verbose --print-certs BilgiAtolyesi.apk
+          "$BT/zipalign" -c -v 4 BilgiAtolyesi.apk | tail -2
+          "$BT/aapt2" dump badging BilgiAtolyesi.apk > "$RUNNER_TEMP/badging.txt"
           head -8 "$RUNNER_TEMP/badging.txt"
           echo "--- izinler"
-          "$BT/aapt2" dump permissions ZekaAtolyesi.apk
-          unzip -l ZekaAtolyesi.apk | tail -3
-          echo "--- gomulu yonetici sifresi ozeti olmamali"
-          unzip -p ZekaAtolyesi.apk assets/index.html > "$RUNNER_TEMP/index.html"
+          "$BT/aapt2" dump permissions BilgiAtolyesi.apk
+          unzip -l BilgiAtolyesi.apk | tail -3
+          echo "--- paketteki sayfa depodakiyle ayni olmali; gomulu sifre ya da ozet olmamali"
+          unzip -p BilgiAtolyesi.apk assets/index.html > "$RUNNER_TEMP/index.html"
           cmp "$RUNNER_TEMP/index.html" android/app/src/main/assets/index.html
-          if grep -q "ADMIN_HASH = '[0-9a-f]\{64\}'" "$RUNNER_TEMP/index.html"; then echo "::error::pakette gomulu yonetici ozeti var"; exit 1; fi
-          grep -o "ADMIN_HASH = '[0-9a-f]*'" "$RUNNER_TEMP/index.html"
-          sha256sum ZekaAtolyesi.apk
+          if grep -q "A_123456789\|8faf3f59578a2875" "$RUNNER_TEMP/index.html"; then echo "::error::pakette gomulu sifre ya da ozet var"; exit 1; fi
+          sha256sum BilgiAtolyesi.apk
       - uses: actions/upload-artifact@v4
         with:
-          name: ZekaAtolyesi-apk
-          path: ZekaAtolyesi.apk
+          name: BilgiAtolyesi-apk
+          path: BilgiAtolyesi.apk
           retention-days: 7
 
   smoke:
@@ -88,7 +87,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/download-artifact@v4
         with:
-          name: ZekaAtolyesi-apk
+          name: BilgiAtolyesi-apk
       - name: KVM ac
         run: |
           echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
@@ -102,7 +101,7 @@ jobs:
           target: google_apis
           profile: pixel_c
           disable-animations: true
-          script: bash ci/smoke.sh
+          script: bash ci/smoke-ba.sh
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -119,7 +118,7 @@ jobs:
     steps:
       - uses: actions/download-artifact@v4
         with:
-          name: ZekaAtolyesi-apk
+          name: BilgiAtolyesi-apk
       - name: Surum yayimla
         env:
           GH_TOKEN: ${{ github.token }}
@@ -127,16 +126,16 @@ jobs:
           IMZA: ${{ needs.build.outputs.imza }}
         run: |
           set -euo pipefail
-          TAG="bilsem-tablet-v${SURUM}"
+          TAG="bilgi-atolyesi-v${SURUM}"
           if [ "$IMZA" = "kalici" ]; then
             NOT_IMZA="Kalıcı anahtarla imzalandı: sonraki sürümler bunun üzerine kurulabilir, kayıtlar silinmez."
           else
-            NOT_IMZA="Bu derlemeye özel anahtarla imzalandı: sonraki sürümü kurmak için önce bu sürümü kaldırmak gerekir (tabletteki hesaplar ve sonuçlar silinir)."
+            NOT_IMZA="Bu derlemeye özel anahtarla imzalandı: sonraki sürümü kurmak için önce bu sürümü kaldırmak gerekir (tabletteki hesaplar ve kayıtlar silinir)."
           fi
           printf '%s\n\n%s\n\n%s\n' \
-            "BİLSEM 3. sınıf deneme sınavı uygulamasının internetsiz çalışan Android tablet sürümü." \
-            "Kurulum: ZekaAtolyesi.apk dosyasını tablette indirip açın. İlk açılışta yönetici şifresi belirlenir; yönetici paneline Admin kullanıcı adı ve bu şifreyle girilir." \
+            "Bilgi Atölyesi: ilkokul 3. ve 4. sınıf dersleri için internetsiz çalışan Android tablet uygulaması." \
+            "Kurulum: BilgiAtolyesi.apk dosyasını tablette indirip açın. İlk açılışta yönetici şifresi belirlenir; yönetici paneline Admin kullanıcı adı ve bu şifreyle girilir. Öğrenciler giriş ekranındaki Yeni hesap bölümünden kendi hesaplarını açar." \
             "$NOT_IMZA Android 9 ve Android 14 emülatörlerinde kurulup açılarak denendi." > notlar.md
-          gh release create "$TAG" ZekaAtolyesi.apk --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --latest=false \
-            --title "Zeka Atölyesi (tablet) ${SURUM}" --notes-file notlar.md
-          echo "INDIRME: https://github.com/${GITHUB_REPOSITORY}/releases/download/${TAG}/ZekaAtolyesi.apk"
+          gh release create "$TAG" BilgiAtolyesi.apk --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --latest=false \
+            --title "Bilgi Atölyesi (tablet) ${SURUM}" --notes-file notlar.md
+          echo "INDIRME: https://github.com/${GITHUB_REPOSITORY}/releases/download/${TAG}/BilgiAtolyesi.apk"

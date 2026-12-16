@@ -3,11 +3,11 @@ plugins {
 }
 
 android {
-    namespace 'com.zekaatolyesi.bilsem'
+    namespace 'com.bilgiatolyesi.app'
     compileSdk 34
 
     defaultConfig {
-        applicationId 'com.zekaatolyesi.bilsem'
+        applicationId 'com.bilgiatolyesi.app'
         minSdk 24
         targetSdk 34
         // Sürüm numarası derleme sırasından gelir; her yeni paket bir öncekinden büyük olur.
@@ -17,7 +17,7 @@ android {
 
     signingConfigs {
         release {
-            // Anahtar derleme ortamından gelir (bkz. .github/workflows/bilsem-tablet.yml).
+            // Anahtar derleme ortamından gelir (bkz. .github/workflows/bilgi-atolyesi.yml).
             def ks = System.getenv('ZA_KEYSTORE')
             if (ks) {
                 storeFile file(ks)

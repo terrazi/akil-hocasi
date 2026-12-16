@@ -1,4 +1,4 @@
-package com.zekaatolyesi.bilsem;
+package com.bilgiatolyesi.app;
 
 import android.app.Activity;
 import android.os.Build;
@@ -15,11 +15,11 @@ import android.webkit.WebView;
 import android.webkit.WebViewClient;
 
 /**
- * Zeka Atölyesi: uygulamanın tamamı paketin içindeki assets/index.html dosyasından açılır.
- * İnternet izni yoktur; hesaplar, sonuçlar ve yönetici şifresinin özeti uygulamanın kendi deposunda (localStorage) tutulur.
+ * Bilgi Atölyesi: uygulamanın tamamı paketin içindeki assets/index.html dosyasından açılır.
+ * İnternet izni yoktur; hesaplar, ilerleme kayıtları ve yönetici şifresinin özeti uygulamanın kendi deposunda (localStorage) tutulur.
  */
 public class MainActivity extends Activity {
-    private static final String TAG = "ZekaAtolyesi";
+    private static final String TAG = "BilgiAtolyesi";
     private static final String PAGE = "file:///android_asset/index.html";
     private WebView web;
     private TtsBridge tts;
@@ -70,7 +70,7 @@ public class MainActivity extends Activity {
         web.setWebChromeClient(new WebChromeClient());
 
         tts = new TtsBridge(this, web);
-        web.addJavascriptInterface(tts, "ZaTTS");
+        web.addJavascriptInterface(tts, "BaTTS");
 
         setContentView(web);
         web.requestFocus();
@@ -92,7 +92,7 @@ public class MainActivity extends Activity {
         }
     }
 
-    /** Geri tuşu önce sayfaya sorulur (pencereyi kapat, sınavdan çık...); sayfa "exit" derse uygulama arka plana alınır. */
+    /** Geri tuşu önce sayfaya sorulur (pencereyi kapat, konudan çık...); sayfa "exit" derse uygulama arka plana alınır. */
     @Override
     public void onBackPressed() {
         if (web == null) {
@@ -100,7 +100,7 @@ public class MainActivity extends Activity {
             return;
         }
         web.evaluateJavascript(
-                "(function(){try{return window.zaBack?window.zaBack():'exit';}catch(e){return 'exit';}})()",
+                "(function(){try{return window.baGeri?window.baGeri():'exit';}catch(e){return 'exit';}})()",
                 new ValueCallback<String>() {
                     @Override
                     public void onReceiveValue(String v) {

@@ -1,7 +1,8 @@
-package com.zekaatolyesi.bilsem;
+package com.bilgiatolyesi.app;
 
 import android.app.Activity;
 import android.speech.tts.TextToSpeech;
+import android.speech.tts.UtteranceProgressListener;
 import android.speech.tts.Voice;
 import android.webkit.JavascriptInterface;
 import android.webkit.WebView;
@@ -11,13 +12,17 @@ import org.json.JSONObject;
 
 import java.util.ArrayList;
 import java.util.Collections;
+import java.util.HashMap;
 import java.util.List;
 import java.util.Locale;
+import java.util.Map;
 import java.util.Set;
 
 /**
- * Sayfadaki sesli okumayı cihazın kendi seslendirme motoruna (TextToSpeech) bağlar.
- * Sayfa tarafında window.ZaTTS olarak görünür: voices(), speak(metin, ses, hız), stop().
+ * Sayfadaki sesli anlatımı cihazın kendi seslendirme motoruna (TextToSpeech) bağlar.
+ * Sayfa tarafında window.BaTTS olarak görünür: voices(), speak(metin, ses, hız, ton, kimlik), stop().
+ * Motor hazır olunca sayfada window.__ttsReady(), bir cümle bitince window.__ttsBitti(kimlik) çağrılır.
+ * Her karakter kendi sesini (cihazdaki Türkçe seslerden biri), tonunu ve hızını gönderir.
  */
 public class TtsBridge implements TextToSpeech.OnInitListener {
     private final Activity act;
@@ -25,7 +30,6 @@ public class TtsBridge implements TextToSpeech.OnInitListener {
     private TextToSpeech tts;
     private volatile boolean ready;
     private String currentVoice = "\u0000";
-    private int seq;
 
     TtsBridge(Activity activity, WebView webView) {
         act = activity;
@@ -34,6 +38,25 @@ public class TtsBridge implements TextToSpeech.OnInitListener {
             tts = new TextToSpeech(activity.getApplicationContext(), this);
         } catch (Throwable t) {
             tts = null;
+        }
+    }
+
+    private void callPage(final String js) {
+        act.runOnUiThread(new Runnable() {
+            @Override
+            public void run() {
+                try {
+                    web.evaluateJavascript(js, null);
+                } catch (Throwable ignored) {
+                    // sayfa kapanmışsa sessiz geç
+                }
+            }
+        });
+    }
+
+    private void finished(String id) {
+        if (id != null && id.matches("\\d{1,12}")) {
+            callPage("window.__ttsBitti&&window.__ttsBitti('" + id + "')");
         }
     }
 
@@ -46,20 +69,36 @@ public class TtsBridge implements TextToSpeech.OnInitListener {
             } catch (Throwable ignored) {
                 // Türkçe ses yoksa cihazın varsayılan sesi kalır
             }
-        }
-        act.runOnUiThread(new Runnable() {
-            @Override
-            public void run() {
-                try {
-                    web.evaluateJavascript("window.__ttsReady&&window.__ttsReady()", null);
-                } catch (Throwable ignored) {
-                    // sayfa henüz hazır değilse sessiz geç
-                }
+            try {
+                tts.setOnUtteranceProgressListener(new UtteranceProgressListener() {
+                    @Override
+                    public void onStart(String utteranceId) {
+                        // gerek yok
+                    }
+
+                    @Override
+                    public void onDone(String utteranceId) {
+                        finished(utteranceId);
+                    }
+
+                    @Override
+                    public void onError(String utteranceId) {
+                        finished(utteranceId);
+                    }
+
+                    @Override
+                    public void onError(String utteranceId, int errorCode) {
+                        finished(utteranceId);
+                    }
+                });
+            } catch (Throwable ignored) {
+                // dinleyici kurulamazsa sayfa süreyi kendisi tahmin eder
             }
-        });
+        }
+        callPage("window.__ttsReady&&window.__ttsReady()");
     }
 
-    /** Cihazda yüklü Türkçe sesler: [{name, lang}] */
+    /** Cihazda yüklü, internetsiz çalışan Türkçe sesler: [{name}] (ada göre sıralı) */
     @JavascriptInterface
     public String voices() {
         JSONArray out = new JSONArray();
@@ -72,7 +111,7 @@ public class TtsBridge implements TextToSpeech.OnInitListener {
                 return out.toString();
             }
             List<String> names = new ArrayList<>();
-            java.util.Map<String, Voice> byName = new java.util.HashMap<>();
+            Map<String, Voice> byName = new HashMap<>();
             for (Voice v : all) {
                 Locale l = v.getLocale();
                 if (l == null || !"tr".equalsIgnoreCase(l.getLanguage())) {
@@ -82,15 +121,16 @@ public class TtsBridge implements TextToSpeech.OnInitListener {
                 if (f != null && f.contains(TextToSpeech.Engine.KEY_FEATURE_NOT_INSTALLED)) {
                     continue;
                 }
+                if (v.isNetworkConnectionRequired()) {
+                    continue;
+                }
                 names.add(v.getName());
                 byName.put(v.getName(), v);
             }
             Collections.sort(names);
             for (String n : names) {
-                Voice v = byName.get(n);
                 JSONObject o = new JSONObject();
                 o.put("name", n);
-                o.put("lang", v.getLocale().toLanguageTag() + (v.isNetworkConnectionRequired() ? ", internet gerekir" : ""));
                 out.put(o);
             }
         } catch (Throwable ignored) {
@@ -99,19 +139,28 @@ public class TtsBridge implements TextToSpeech.OnInitListener {
         return out.toString();
     }
 
+    private static float number(String s, float fallback, float lo, float hi) {
+        float v = fallback;
+        try {
+            v = Float.parseFloat(s);
+        } catch (Throwable ignored) {
+            // okunamazsa varsayılan
+        }
+        if (Float.isNaN(v)) {
+            v = fallback;
+        }
+        return Math.max(lo, Math.min(hi, v));
+    }
+
     @JavascriptInterface
-    public void speak(String text, String voice, String rate) {
+    public void speak(String text, String voice, String rate, String pitch, String id) {
         if (!ready || text == null || text.length() == 0) {
+            finished(id);
             return;
         }
         try {
-            float r = 1f;
-            try {
-                r = Float.parseFloat(rate);
-            } catch (Throwable ignored) {
-                // hız okunamazsa normal hız
-            }
-            tts.setSpeechRate(Math.max(0.5f, Math.min(1.5f, r)));
+            tts.setSpeechRate(number(rate, 1f, 0.5f, 1.6f));
+            tts.setPitch(number(pitch, 1f, 0.5f, 2f));
             String want = voice == null ? "" : voice;
             if (!want.equals(currentVoice)) {
                 boolean set = false;
@@ -132,9 +181,13 @@ public class TtsBridge implements TextToSpeech.OnInitListener {
                 }
                 currentVoice = want;
             }
-            tts.speak(text, TextToSpeech.QUEUE_ADD, null, "za" + (seq++));
+            String uid = id != null && id.matches("\\d{1,12}") ? id : "0";
+            if (tts.speak(text, TextToSpeech.QUEUE_FLUSH, null, uid) != TextToSpeech.SUCCESS) {
+                finished(uid);
+            }
         } catch (Throwable ignored) {
-            // seslendirme hatası sınavı durdurmaz
+            // seslendirme hatası dersi durdurmaz
+            finished(id);
         }
     }
 

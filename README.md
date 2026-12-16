@@ -1,17 +1,17 @@
-# Zeka Atölyesi — BİLSEM 3. sınıf deneme sınavı (Android tablet)
+# Bilgi Atölyesi — ilkokul 3. ve 4. sınıf dersleri (Android tablet)
 
-İnternetsiz çalışan Android sürümü. `android/` klasöründeki proje bir WebView açar, paketin
-içindeki `assets/index.html` dosyasını (uygulamanın tamamı) yükler ve sesli okumayı cihazın
-kendi seslendirme motoruna bağlar. Uygulamanın internet izni yoktur.
+İnternetsiz çalışan Android uygulaması. `android/` klasöründeki proje bir WebView açar, paketin
+içindeki `assets/index.html` dosyasını (uygulamanın tamamı) yükler ve sesli anlatımı cihazın
+kendi seslendirme motoruna bağlar (her karakter için ses, ton ve hız). Uygulamanın internet izni yoktur.
 
-- Hesaplar, sonuçlar ve ayarlar yalnızca cihazda durur.
+- Öğrenci hesapları, ilerleme, çalışma süreleri ve sınav sonuçları yalnızca cihazda durur.
 - Yönetici şifresi pakete gömülü değildir: uygulamayı ilk açan kişi belirler, cihazda yalnızca
-  tuzlanmış özeti saklanır.
+  tuzlanmış özeti saklanır. Yönetici paneline `Admin` kullanıcı adıyla girilir.
 
-`.github/workflows/bilsem-tablet.yml` her gönderimde:
+`.github/workflows/bilgi-atolyesi.yml` her gönderimde:
 
 1. APK'yı derler, imzalar ve `apksigner` ile doğrular.
-2. Android 9 ve Android 14 emülatörlerinde kurup açar (`ci/smoke.sh`).
+2. Android 9 ve Android 14 emülatörlerinde kurup açar (`ci/smoke-ba.sh`).
 3. İki deneme de geçerse paketi depoda sürüm (release) olarak yayımlar.
 
 ## İmza
