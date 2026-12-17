@@ -11048,7 +11048,7 @@ turEkle('kHarfSes', 'KUR.3.1.2', function (r) {
 turEkle('kHarfSira', 'KUR.3.1.1', function (r) {
   const x = r.pick(AR_HARF), y = tekilAl(r.shuffle(AR_HARF.filter(function (h) { return h[3] !== x[3]; })).map(function (h) { return String(h[3]); }), 3);
   const s = secenekKur(r, String(x[3]), y);
-  return { q: '"' + x[1] + '" harfi Arap alfabesinde kaçıncı sıradadır?', gk: 'khr|' + x[1], opts: s.opts, ans: s.ans,
+  return { q: '"' + x[1] + '" harfi Arap alfabesinde kaçıncı sıradadır?', gk: 'khr|' + x[1] + '|' + y[0], opts: s.opts, ans: s.ans,
     why: x[1] + ' harfi ' + x[3] + '. sıradadır.' };
 });
 turEkle('kHareke', 'KUR.3.2.1', function (r) {
@@ -11064,18 +11064,18 @@ turEkle('kHarekeOku', 'KUR.3.2.2', function (r) {
 });
 turEkle('kHarekeAd', 'KUR.3.2.2', function (r) {
   const x = r.pick(AR_ORNEK), s = secenekKur(r, x[2], ['üstün', 'esre', 'ötre'].filter(function (h) { return h !== x[2]; }).concat(['cezm']).slice(0, 3));
-  return { q: '"' + x[0] + '" (' + x[1] + ') okunuşunda hangi hareke vardır?', gk: 'kha2|' + x[0], opts: s.opts, ans: s.ans,
+  return { q: '"' + x[0] + '" (' + x[1] + ') okunuşunda hangi hareke vardır?', gk: 'kha2|' + x[0] + '|' + s.opts[0], opts: s.opts, ans: s.ans,
     why: '"' + x[1] + '" okunuşu ' + x[2] + ' harekesiyle olur.' };
 });
 turEkle('kCezm', 'KUR.3.3.1', function (r) {
   const x = r.pick(AR_CEZM), y = tekilAl(r.shuffle(AR_CEZM.filter(function (h) { return h[1] !== x[1]; })).map(function (h) { return h[1]; }), 3);
   const s = secenekKur(r, x[1], y);
-  return { q: '"' + x[0] + '" nasıl okunur?', gk: 'kc|' + x[1], opts: s.opts, ans: s.ans, why: x[0] + ' → "' + x[1] + '". ' + x[2] };
+  return { q: '"' + x[0] + '" nasıl okunur?', gk: 'kc|' + x[1] + '|' + y[0], opts: s.opts, ans: s.ans, why: x[0] + ' → "' + x[1] + '". ' + x[2] };
 });
 turEkle('kSedde', 'KUR.3.3.2', function (r) {
   const x = r.pick(AR_SEDDE), y = tekilAl(r.shuffle(AR_SEDDE.filter(function (h) { return h[1] !== x[1]; })).map(function (h) { return h[1]; }), 3);
   const s = secenekKur(r, x[1], y);
-  return { q: 'Şeddeli "' + x[0] + '" nasıl okunur?', gk: 'ks|' + x[1], opts: s.opts, ans: s.ans, why: x[0] + ' → "' + x[1] + '". ' + x[2] };
+  return { q: 'Şeddeli "' + x[0] + '" nasıl okunur?', gk: 'ks|' + x[1] + '|' + y[0], opts: s.opts, ans: s.ans, why: x[0] + ' → "' + x[1] + '". ' + x[2] };
 });
 soruDogruYanlis('kDy', 'KUR.3.1.1', 'Kur\u2019an harfleri',
   ['Arap alfabesinde 28 harf vardır.', 'Arapça sağdan sola doğru yazılır ve okunur.', 'Üstün harekesi harfi "e" sesiyle okutur.',
@@ -11228,17 +11228,17 @@ const SURE = [
 turEkle('kMed', 'KUR.3.4.1', function (r) {
   const x = r.pick(AR_MED), y = tekilAl(r.shuffle(AR_MED.filter(function (m) { return m[1] !== x[1]; })).map(function (m) { return m[1]; }), 3);
   const s = secenekKur(r, x[1], y);
-  return { q: '"' + x[0] + '" nasıl okunur?', gk: 'km|' + x[1], opts: s.opts, ans: s.ans, why: x[0] + ' → "' + x[1] + '". ' + x[2] };
+  return { q: '"' + x[0] + '" nasıl okunur?', gk: 'km|' + x[1] + '|' + y[0], opts: s.opts, ans: s.ans, why: x[0] + ' → "' + x[1] + '". ' + x[2] };
 });
 turEkle('kTenvin', 'KUR.3.4.2', function (r) {
   const x = r.pick(AR_TENVIN), y = tekilAl(r.shuffle(AR_TENVIN.filter(function (t) { return t[1] !== x[1]; })).map(function (t) { return t[1]; }), 3);
   const s = secenekKur(r, x[1], y);
-  return { q: 'Tenvinli "' + x[0] + '" nasıl okunur?', gk: 'kt|' + x[1], opts: s.opts, ans: s.ans,
+  return { q: 'Tenvinli "' + x[0] + '" nasıl okunur?', gk: 'kt|' + x[1] + '|' + y[0], opts: s.opts, ans: s.ans,
     why: x[0] + ' → "' + x[1] + '". ' + x[2] + ' sonuna "n" sesi ekler.' };
 });
 turEkle('kTenvinAd', 'KUR.3.4.2', function (r) {
   const x = r.pick(AR_TENVIN), s = secenekKur(r, x[2], ['iki üstün', 'iki esre', 'iki ötre'].filter(function (t) { return t !== x[2]; }).concat(['şedde']).slice(0, 3));
-  return { q: '"' + x[0] + '" (' + x[1] + ') okunuşunda hangi tenvin vardır?', gk: 'kta|' + x[0], opts: s.opts, ans: s.ans,
+  return { q: '"' + x[0] + '" (' + x[1] + ') okunuşunda hangi tenvin vardır?', gk: 'kta|' + x[0] + '|' + s.opts[0], opts: s.opts, ans: s.ans,
     why: '"' + x[1] + '" okunuşu ' + x[2] + ' tenviniyle olur.' };
 });
 turEkle('kSureAyet', 'KUR.3.5.1', function (r) {
@@ -11246,7 +11246,7 @@ turEkle('kSureAyet', 'KUR.3.5.1', function (r) {
   const otekiler = [];
   SURE.forEach(function (x) { x.ayet.forEach(function (y) { if (y[1] !== a[1]) otekiler.push(y[1]); }); });
   const s = secenekKur(r, a[1], tekilAl(r.shuffle(otekiler), 3));
-  return { q: '"' + a[0] + '" âyeti nasıl okunur?', gk: 'ksa|' + a[1], opts: s.opts, ans: s.ans,
+  return { q: '"' + a[0] + '" âyeti nasıl okunur?', gk: 'ksa|' + a[1] + '|' + s.opts[0], opts: s.opts, ans: s.ans,
     why: su.ad + ': "' + a[1] + '" Anlamı: ' + a[2], uzun: true };
 });
 turEkle('kSureAnlam', 'KUR.3.5.1', function (r) {
@@ -11254,7 +11254,7 @@ turEkle('kSureAnlam', 'KUR.3.5.1', function (r) {
   const otekiler = [];
   SURE.forEach(function (x) { x.ayet.forEach(function (y) { if (y[2] !== a[2]) otekiler.push(y[2]); }); });
   const s = secenekKur(r, a[2], tekilAl(r.shuffle(otekiler), 3));
-  return { q: '"' + a[1] + '" âyetinin anlamı nedir?', gk: 'ksm|' + a[1], opts: s.opts, ans: s.ans,
+  return { q: '"' + a[1] + '" âyetinin anlamı nedir?', gk: 'ksm|' + a[1] + '|' + s.opts[0], opts: s.opts, ans: s.ans,
     why: su.ad + ' · "' + a[1] + '" → ' + a[2], uzun: true };
 });
 turEkle('kSureBilgi', 'KUR.3.5.2', function (r) {
@@ -11333,6 +11333,36 @@ konu({ id: 'k3-5-1', sinif: 3, ders: 'kur', birim: 4, ad: 'Kısa sûreler: İhl�
   })
 });
 
+/* harekeli okuma örneklerini genişlet */
+[['جَ', 'ce', 'üstün'], ['جِ', 'ci', 'esre'], ['جُ', 'cu', 'ötre'],
+ ['دَ', 'de', 'üstün'], ['رَ', 're', 'üstün'], ['زَ', 'ze', 'üstün'], ['زِ', 'zi', 'esre'], ['زُ', 'zu', 'ötre'],
+ ['شَ', 'şe', 'üstün'], ['شِ', 'şi', 'esre'], ['شُ', 'şu', 'ötre'],
+ ['فَ', 'fe', 'üstün'], ['فِ', 'fi', 'esre'], ['فُ', 'fu', 'ötre'],
+ ['هَ', 'he', 'üstün'], ['هِ', 'hi', 'esre'], ['هُ', 'hu', 'ötre'],
+ ['وَ', 've', 'üstün'], ['وِ', 'vi', 'esre'], ['وُ', 'vu', 'ötre'],
+ ['طَ', 'ta', 'üstün'], ['طِ', 'tı', 'esre'], ['طُ', 'tu', 'ötre'],
+ ['صَ', 'sa', 'üstün'], ['صِ', 'sı', 'esre'], ['صُ', 'su', 'ötre'],
+ ['قَ', 'ka', 'üstün'], ['قِ', 'kı', 'esre'], ['قُ', 'ku', 'ötre']].forEach(function (x) { AR_ORNEK.push(x); });
+
+[['تَا', 'tâ', 'Üstün + elif uzatma harfidir.'], ['دَا', 'dâ', 'Üstün + elif ile uzun "a" olur.'],
+ ['رِي', 'rî', 'Esre + ye ile uzun "i" olur.'], ['مِي', 'mî', 'Esre + ye uzatma harfidir.'],
+ ['كُو', 'kû', 'Ötre + vav ile uzun "u" olur.'], ['رُو', 'rû', 'Ötre + vav uzatma harfidir.'],
+ ['شَا', 'şâ', 'Üstün + elif uzatmasıdır.'], ['هِي', 'hî', 'Esre + ye uzatmasıdır.'],
+ ['يُو', 'yû', 'Ötre + vav uzatmasıdır.'], ['جَا', 'câ', 'Üstün + elif uzatmasıdır.']].forEach(function (x) { AR_MED.push(x); });
+
+[['تً', 'ten', 'iki üstün'], ['تٍ', 'tin', 'iki esre'], ['تٌ', 'tun', 'iki ötre'],
+ ['سً', 'sen', 'iki üstün'], ['سٍ', 'sin', 'iki esre'], ['سٌ', 'sun', 'iki ötre'],
+ ['كً', 'ken', 'iki üstün'], ['كٍ', 'kin', 'iki esre'], ['كٌ', 'kun', 'iki ötre'],
+ ['لً', 'len', 'iki üstün'], ['لٍ', 'lin', 'iki esre'], ['لٌ', 'lun', 'iki ötre']].forEach(function (x) { AR_TENVIN.push(x); });
+
+[['اَكْ', 'ek', 'Cezmli kef önceki harfe bağlanır.'], ['اَلْ', 'el', 'Cezmli lam sessiz okunur.'],
+ ['اَدْ', 'ed', 'Cezmli dal harekesizdir.'], ['اَشْ', 'eş', 'Cezmli şın önceki harfe bağlanır.'],
+ ['اَفْ', 'ef', 'Cezmli fe sessizdir.'], ['اَقْ', 'ak', 'Cezmli kaf kalın okunur.']].forEach(function (x) { AR_CEZM.push(x); });
+
+[['كَّ', 'kke', 'Şeddeli kef çift okunur.'], ['نَّ', 'nne', 'Şeddeli nun çift okunur.'],
+ ['تَّ', 'tte', 'Şeddeli te çift okunur.'], ['شَّ', 'şşe', 'Şeddeli şın çift okunur.'],
+ ['جَّ', 'cce', 'Şeddeli cim çift okunur.'], ['فَّ', 'ffe', 'Şeddeli fe çift okunur.']].forEach(function (x) { AR_SEDDE.push(x); });
+
 /* ===== 4. sınıf Kur'an Okuma ===== */
 BIRIM['4|kur'] = ['1. Ünite: Harflerin Birleşmesi', '2. Ünite: Okuma Kuralları', '3. Ünite: Fâtiha Sûresi',
   '4. Ünite: Felak ve Nâs Sûreleri', '5. Ünite: Fîl ve Kureyş Sûreleri'];
@@ -11410,31 +11440,31 @@ turEkle('k4Bitismez', 'KUR.4.1.2', function (r) {
 turEkle('k4Kelime', 'KUR.4.1.3', function (r) {
   const x = r.pick(AR_KELIME), y = tekilAl(r.shuffle(AR_KELIME.filter(function (k) { return k[1] !== x[1]; })).map(function (k) { return k[1]; }), 3);
   const s = secenekKur(r, x[1], y);
-  return { q: '"' + x[0] + '" kelimesi nasıl okunur?', gk: 'k4k|' + x[1], opts: s.opts, ans: s.ans, why: x[0] + ' → "' + x[1] + '" okunur, "' + x[2] + '" demektir.' };
+  return { q: '"' + x[0] + '" kelimesi nasıl okunur?', gk: 'k4k|' + x[1] + '|' + y[0], opts: s.opts, ans: s.ans, why: x[0] + ' → "' + x[1] + '" okunur, "' + x[2] + '" demektir.' };
 });
 turEkle('k4KelimeAnlam', 'KUR.4.1.3', function (r) {
   const x = r.pick(AR_KELIME), y = tekilAl(r.shuffle(AR_KELIME.filter(function (k) { return k[2] !== x[2]; })).map(function (k) { return k[2]; }), 3);
   const s = secenekKur(r, x[2], y);
-  return { q: '"' + x[1] + '" kelimesi ne anlama gelir?', gk: 'k4ka|' + x[1], opts: s.opts, ans: s.ans, why: x[0] + ' (' + x[1] + ') = ' + x[2] };
+  return { q: '"' + x[1] + '" kelimesi ne anlama gelir?', gk: 'k4ka|' + x[1] + '|' + y[0], opts: s.opts, ans: s.ans, why: x[0] + ' (' + x[1] + ') = ' + x[2] };
 });
 turEkle('k4Tecvid', 'KUR.4.2.1', function (r) {
   const x = r.pick(TECVID), y = tekilAl(r.shuffle(TECVID.filter(function (t) { return t[0] !== x[0]; })).map(function (t) { return t[0]; }), 3);
   const s = secenekKur(r, x[0], y);
-  return { q: '"' + x[1] + '" Bu kural hangisidir?', gk: 'k4t|' + x[0], opts: s.opts, ans: s.ans, why: x[0].charAt(0).toLocaleUpperCase('tr') + x[0].slice(1) + ': ' + x[1] + ' Örnek: ' + x[2], uzun: true };
+  return { q: '"' + x[1] + '" Bu kural hangisidir?', gk: 'k4t|' + x[0] + '|' + y[0], opts: s.opts, ans: s.ans, why: x[0].charAt(0).toLocaleUpperCase('tr') + x[0].slice(1) + ': ' + x[1] + ' Örnek: ' + x[2], uzun: true };
 });
 turEkle('k4Sure', 'KUR.4.3.1', function (r) {
   const su = r.pick(SURE4), a = r.pick(su.ayet);
   const otekiler = [];
   SURE4.forEach(function (x) { x.ayet.forEach(function (y) { if (y[1] !== a[1]) otekiler.push(y[1]); }); });
   const s = secenekKur(r, a[1], tekilAl(r.shuffle(otekiler), 3));
-  return { q: '"' + a[0] + '" âyeti nasıl okunur?', gk: 'k4s|' + a[1], opts: s.opts, ans: s.ans, why: su.ad + ': "' + a[1] + '" Anlamı: ' + a[2], uzun: true };
+  return { q: '"' + a[0] + '" âyeti nasıl okunur?', gk: 'k4s|' + a[1] + '|' + s.opts[0], opts: s.opts, ans: s.ans, why: su.ad + ': "' + a[1] + '" Anlamı: ' + a[2], uzun: true };
 });
 turEkle('k4SureAnlam', 'KUR.4.3.1', function (r) {
   const su = r.pick(SURE4), a = r.pick(su.ayet);
   const otekiler = [];
   SURE4.forEach(function (x) { x.ayet.forEach(function (y) { if (y[2] !== a[2]) otekiler.push(y[2]); }); });
   const s = secenekKur(r, a[2], tekilAl(r.shuffle(otekiler), 3));
-  return { q: '"' + a[1] + '" âyetinin anlamı nedir?', gk: 'k4sa|' + a[1], opts: s.opts, ans: s.ans, why: su.ad + ' · "' + a[1] + '" → ' + a[2], uzun: true };
+  return { q: '"' + a[1] + '" âyetinin anlamı nedir?', gk: 'k4sa|' + a[1] + '|' + s.opts[0], opts: s.opts, ans: s.ans, why: su.ad + ' · "' + a[1] + '" → ' + a[2], uzun: true };
 });
 turEkle('k4SureBilgi', 'KUR.4.3.2', function (r) {
   const su = r.pick(SURE4), sor = r.int(0, 1);
