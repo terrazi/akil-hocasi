@@ -8607,6 +8607,324 @@ turEkle('feGuvCift', 'F.3.7.3', function (r) {
     gk: 'fevc|' + dogru[0] + '|' + yanlis[0], opts: s.opts, ans: s.ans, why: dogru[0] + ': ' + dogru[2] };
 });
 
+/* ===== 3. sınıf Fen Bilimleri · ek konular ===== */
+
+const F3_DUNYA = [
+  ['Dünya', 'küre biçimindedir', 'Uzaydan bakınca yuvarlak görünür.'],
+  ['kara parçaları', 'Dünya yüzeyinin küçük bölümünü kaplar', 'Dünya yüzeyinin dörtte biri karadır.'],
+  ['su kütleleri', 'Dünya yüzeyinin büyük bölümünü kaplar', 'Yüzeyin dörtte üçü sudur; bu yüzden Dünya mavi görünür.'],
+  ['hava katmanı', 'Dünya\u2019yı saran gaz örtüsüdür', 'Solunum için gerekli havayı sağlar.'],
+  ['Güneş', 'Dünya\u2019ya ışık ve ısı veren yıldızdır', 'Güneş olmadan canlı yaşayamaz.'],
+  ['Ay', 'Dünya\u2019nın uydusudur', 'Dünya çevresinde döner, kendi ışığı yoktur.'],
+  ['gece ve gündüz', 'Dünya\u2019nın kendi ekseninde dönmesiyle oluşur', 'Güneş gören yüz gündüz, görmeyen yüz gecedir.'],
+  ['mevsimler', 'Dünya\u2019nın Güneş çevresinde dolanmasıyla oluşur', 'Bir dolanım bir yıl sürer.']
+];
+const F3_DUYU = [
+  ['göz', 'görme', 'Işığı algılar; renkleri ve şekilleri görürüz.'],
+  ['kulak', 'işitme', 'Sesleri algılar; aynı zamanda dengeyi sağlar.'],
+  ['burun', 'koklama', 'Kokuları algılar.'],
+  ['dil', 'tatma', 'Tatlı, tuzlu, ekşi ve acıyı ayırt eder.'],
+  ['deri', 'dokunma', 'Sıcak-soğuk, sert-yumuşak ve acıyı hisseder.']
+];
+const F3_DUYU_KORUMA = [
+  ['gözlerimizi korumak için', 'kitabı uygun uzaklıkta tutarız', 'Göz sağlığı için ışık yeterli olmalıdır.'],
+  ['kulaklarımızı korumak için', 'yüksek sesle müzik dinlemeyiz', 'Gürültü işitmeyi zedeler.'],
+  ['burnumuzu korumak için', 'sert cisim sokmayız', 'Burun içi çok hassastır.'],
+  ['dilimizi korumak için', 'çok sıcak yiyecek yemeyiz', 'Sıcak yiyecek tat alma tomurcuklarını yakar.'],
+  ['derimizi korumak için', 'güneşten korunuruz', 'Uzun süre güneşte kalmak deriye zarar verir.'],
+  ['tüm duyu organları için', 'temizliğe dikkat ederiz', 'Temizlik enfeksiyonları önler.']
+];
+const F3_MADDE = [
+  ['katı', 'belirli şekli ve hacmi vardır', 'taş, tahta, buz'],
+  ['sıvı', 'bulunduğu kabın şeklini alır', 'su, süt, zeytinyağı'],
+  ['gaz', 'bulunduğu kabı tümüyle doldurur', 'hava, su buharı, doğal gaz']
+];
+const F3_ISIK = [
+  ['Güneş', 'doğal ışık kaynağıdır', 'En büyük doğal ışık kaynağımızdır.'],
+  ['yıldızlar', 'doğal ışık kaynağıdır', 'Kendi ışıklarını üretirler.'],
+  ['ateş', 'doğal ışık kaynağıdır', 'Yanma sonucu ışık verir.'],
+  ['şimşek', 'doğal ışık kaynağıdır', 'Bulutlar arasındaki elektriklenmeyle oluşur.'],
+  ['ateş böceği', 'doğal ışık kaynağıdır', 'Vücudunda ışık üretir.'],
+  ['ampul', 'yapay ışık kaynağıdır', 'Elektrikle çalışır.'],
+  ['el feneri', 'yapay ışık kaynağıdır', 'Pille çalışır.'],
+  ['mum', 'yapay ışık kaynağıdır', 'İnsan yapımıdır.'],
+  ['far', 'yapay ışık kaynağıdır', 'Araçların önünü aydınlatır.'],
+  ['ekran', 'yapay ışık kaynağıdır', 'Telefon ve televizyon ışık verir.']
+];
+const F3_CANLI = [
+  ['beslenme', 'canlıların ortak özelliğidir', 'Bütün canlılar beslenerek enerji alır.'],
+  ['solunum', 'canlıların ortak özelliğidir', 'Canlılar oksijen alıp karbondioksit verir.'],
+  ['büyüme', 'canlıların ortak özelliğidir', 'Canlılar zamanla büyür ve gelişir.'],
+  ['üreme', 'canlıların ortak özelliğidir', 'Canlılar kendilerine benzer yavrular meydana getirir.'],
+  ['hareket', 'canlıların ortak özelliğidir', 'Bitkiler bile yavaş da olsa hareket eder.'],
+  ['boşaltım', 'canlıların ortak özelliğidir', 'Canlılar atıklarını dışarı atar.']
+];
+
+turEkle('f3Dunya', 'FEN.3.1.1', function (r) {
+  const x = r.pick(F3_DUNYA), y = tekilAl(r.shuffle(F3_DUNYA.filter(function (d) { return d[0] !== x[0]; })).map(function (d) { return d[0]; }), 3);
+  const s = secenekKur(r, x[0], y);
+  return { q: 'Hangisi ' + x[1] + '?', gk: 'f3dn|' + x[0] + '|' + y[0], opts: s.opts, ans: s.ans, why: x[2] };
+});
+turEkle('f3Duyu', 'FEN.3.2.1', function (r) {
+  const x = r.pick(F3_DUYU), ters = r() < 0.5;
+  if (ters) {
+    const y = tekilAl(r.shuffle(F3_DUYU.filter(function (d) { return d[0] !== x[0]; })).map(function (d) { return d[0]; }), 3);
+    const s = secenekKur(r, x[0], y);
+    return { q: x[1].charAt(0).toLocaleUpperCase('tr') + x[1].slice(1) + ' duyusunu hangi organ sağlar?', gk: 'f3dy|' + x[0], opts: s.opts, ans: s.ans, why: x[2] };
+  }
+  const y = tekilAl(r.shuffle(F3_DUYU.filter(function (d) { return d[1] !== x[1]; })).map(function (d) { return d[1]; }), 3);
+  const s = secenekKur(r, x[1], y);
+  return { q: x[0].charAt(0).toLocaleUpperCase('tr') + x[0].slice(1) + ' hangi duyumuzu sağlar?', gk: 'f3dy2|' + x[0], opts: s.opts, ans: s.ans, why: x[2] };
+});
+turEkle('f3DuyuKoru', 'FEN.3.2.2', function (r) {
+  const x = r.pick(F3_DUYU_KORUMA), y = tekilAl(r.shuffle(F3_DUYU_KORUMA.filter(function (d) { return d[1] !== x[1]; })).map(function (d) { return d[1]; }), 3);
+  const s = secenekKur(r, x[1], y);
+  return { q: x[0].charAt(0).toLocaleUpperCase('tr') + x[0].slice(1) + ' ne yapmalıyız?', gk: 'f3dk|' + x[0], opts: s.opts, ans: s.ans, uzun: true, why: x[2] };
+});
+turEkle('f3Madde2', 'FEN.3.4.1', function (r) {
+  const x = r.pick(F3_MADDE), ornek = x[2].split(', '), dogru = r.pick(ornek);
+  const baska = []; F3_MADDE.forEach(function (m) { if (m[0] !== x[0]) m[2].split(', ').forEach(function (o) { baska.push(o); }); });
+  const s = secenekKur(r, dogru, tekilAl(r.shuffle(baska), 3));
+  return { q: 'Hangisi ' + x[0] + ' hâldedir?', gk: 'f3md|' + x[0] + '|' + dogru, opts: s.opts, ans: s.ans,
+    why: dogru.charAt(0).toLocaleUpperCase('tr') + dogru.slice(1) + ' ' + x[0] + ' hâldedir; çünkü ' + x[1] + '.' };
+});
+turEkle('f3Isik2', 'FEN.3.5.1', function (r) {
+  const dogal = r() < 0.5;
+  const x = r.pick(F3_ISIK.filter(function (i) { return (i[1].indexOf('doğal') === 0) === dogal; }));
+  const y = tekilAl(r.shuffle(F3_ISIK.filter(function (i) { return (i[1].indexOf('doğal') === 0) !== dogal; })).map(function (i) { return i[0]; }), 3);
+  const s = secenekKur(r, x[0], y);
+  return { q: 'Hangisi ' + (dogal ? 'DOĞAL' : 'YAPAY') + ' ışık kaynağıdır?', gk: 'f3is|' + x[0] + '|' + y[0], opts: s.opts, ans: s.ans,
+    why: x[0].charAt(0).toLocaleUpperCase('tr') + x[0].slice(1) + ' ' + x[1] + '. ' + x[2] };
+});
+turEkle('f3Canli2', 'FEN.3.6.1', function (r) {
+  const x = r.pick(F3_CANLI), y = tekilAl(r.shuffle(F3_CANLI.filter(function (c) { return c[0] !== x[0]; })).map(function (c) { return c[0]; }), 3);
+  const s = secenekKur(r, x[0], y);
+  return { q: '"' + x[2] + '" cümlesi hangi ortak özelliği anlatır?', gk: 'f3cn|' + x[0], opts: s.opts, ans: s.ans,
+    why: x[0].charAt(0).toLocaleUpperCase('tr') + x[0].slice(1) + ' bütün canlılarda görülür. ' + x[2] };
+});
+soruDogruYanlis('f3Dy5', 'FEN.3.1.1', 'Dünya, duyular, madde ve ışık',
+  ['Dünya küre biçimindedir.', 'Dünya yüzeyinin çoğu sudur.', 'Ay, Dünya\u2019nın uydusudur.',
+   'Gözümüz görme duyusunu sağlar.', 'Katı maddelerin belirli şekli vardır.', 'Sıvılar bulunduğu kabın şeklini alır.',
+   'Güneş doğal bir ışık kaynağıdır.', 'Bütün canlılar beslenir ve solunum yapar.'],
+  [['Dünya düzdür.', 'Dünya küre biçimindedir.'],
+   ['Ampul doğal ışık kaynağıdır.', 'Ampul insan yapımıdır; yapay ışık kaynağıdır.'],
+   ['Gazların belirli şekli vardır.', 'Gazlar bulundukları kabı tümüyle doldurur, belirli şekilleri yoktur.'],
+   ['Ay kendi ışığını üretir.', 'Ay\u2019ın kendi ışığı yoktur; Güneş\u2019ten aldığı ışığı yansıtır.'],
+   ['Taşlar canlıdır.', 'Taşlar beslenmez, büyümez ve üremez; cansızdır.']]);
+
+konu({ id: 'f3-1-2', sinif: 3, ders: 'fen', birim: 0, ad: 'Dünya\u2019mız, Güneş ve Ay', cikti: 'FEN.3.1.1',
+  bolumler: ['Dünya\u2019nın yapısı', 'Güneş ve Ay', 'Gece ve gündüz'],
+  turler: ['f3Dunya', 'f3Dy5'], bolumTur: [['f3Dunya'], ['f3Dunya'], ['f3Dunya', 'f3Dy5']],
+  sahneler: [
+    sResim(0, 'Dünya\u2019nın yapısı', [
+      ['Merhaba! Dünya\u2019mız küre biçimindedir.', '🌍', 'Küre', 'Yuvarlak'],
+      ['Yüzeyin dörtte üçü su, dörtte biri karadır.', '🌊', 'Su ve kara', '3/4 su'],
+      ['Bu yüzden uzaydan mavi görünür.', '🔵', 'Mavi gezegen', 'Uzaydan'],
+      ['Dünya\u2019yı bir hava katmanı sarar.', '💨', 'Hava', 'Solunum']
+    ], ['Dünya küre biçimindedir; yüzeyinin çoğu sudur.', 'Dünya\u2019nın yapısı']),
+    sResim(1, 'Güneş ve Ay', [
+      ['Güneş bir yıldızdır; ışık ve ısı verir.', '☀️', 'Güneş', 'Yıldız'],
+      ['Dünya Güneş çevresinde dolanır.', '🔄', 'Dolanma', 'Bir yıl'],
+      ['Ay, Dünya\u2019nın uydusudur.', '🌙', 'Ay', 'Uydu'],
+      ['Ay\u2019ın kendi ışığı yoktur, yansıtır.', '✨', 'Yansıma', 'Güneş ışığı']
+    ], ['Güneş yıldız, Ay ise Dünya\u2019nın uydusudur.', 'Güneş ve Ay']),
+    sSira(2, 'Gece ve gündüz', [
+      ['Dünya kendi ekseninde döner.', '1️⃣', 'Dönme', 'Kendi ekseni'],
+      ['Güneş gören yüzde gündüz olur.', '2️⃣', 'Gündüz', 'Aydınlık'],
+      ['Görmeyen yüzde gece olur.', '3️⃣', 'Gece', 'Karanlık'],
+      ['Bir tam dönüş 24 saat sürer.', '4️⃣', 'Bir gün', '24 saat']
+    ], ['Gece ve gündüz, Dünya\u2019nın kendi ekseninde dönmesiyle oluşur.', 'Gece · gündüz'])
+  ],
+  dene: DeneSinifla(function (r) {
+    const tur = function () {
+      const l = [];
+      r.shuffle([['Güneş', 'yıldızdır'], ['yıldızlar', 'kendi ışığını üretir'], ['ateş', 'ışık ve ısı verir']]).slice(0, 3)
+        .forEach(function (x) { l.push({ ad: x[0], grup: 0, neden: x[0].charAt(0).toLocaleUpperCase('tr') + x[0].slice(1) + ' ' + x[1] + '; ışık kaynağıdır.' }); });
+      r.shuffle([['Ay', 'uydudur'], ['Dünya', 'gezegendir'], ['Mars', 'gezegendir']]).slice(0, 3)
+        .forEach(function (x) { l.push({ ad: x[0], grup: 1, neden: x[0] + ' ' + x[1] + '; kendi ışığı yoktur.' }); });
+      return r.shuffle(l);
+    };
+    return [
+      { yonerge: 'Gök cisimlerini ışık üretip üretmemesine göre ayır.', gruplar: ['Işık üretir', 'Işık üretmez'], genis: true, ogeler: tur(), tebrik: 'Harika!' },
+      { yonerge: 'Bir tur daha.', gruplar: ['Işık üretir', 'Işık üretmez'], genis: true, ogeler: tur(), tebrik: 'Çok iyi!' },
+      { yonerge: 'Son tur!', gruplar: ['Işık üretir', 'Işık üretmez'], genis: true, ogeler: tur(), tebrik: 'Tebrikler!' }
+    ];
+  })
+});
+
+konu({ id: 'f3-2-2', sinif: 3, ders: 'fen', birim: 1, ad: 'Duyu organlarımızı koruyalım', cikti: 'FEN.3.2.2',
+  bolumler: ['Organ ve görevi', 'Korumak için', 'Sağlıklı alışkanlıklar'],
+  turler: ['f3Duyu', 'f3DuyuKoru', 'f3Dy5'], bolumTur: [['f3Duyu'], ['f3DuyuKoru'], ['f3Duyu', 'f3DuyuKoru', 'f3Dy5']],
+  sahneler: [
+    sResim(0, 'Organ ve görevi', [
+      ['Göz görmeyi, kulak işitmeyi sağlar.', '👁️', 'Göz · kulak', 'Görme · işitme'],
+      ['Burun koklama, dil tatma duyusunu sağlar.', '👃', 'Burun · dil', 'Koklama · tatma'],
+      ['Deri dokunma duyusunu sağlar.', '✋', 'Deri', 'Dokunma'],
+      ['Beş duyu çevremizi tanımamızı sağlar.', '🧠', 'Beş duyu', 'Tanıma']
+    ], ['Beş duyu organımız çevremizi tanımamızı sağlar.', 'Duyu organları']),
+    sResim(1, 'Korumak için', [
+      ['Kitabı uygun uzaklıkta tutarız.', '📖', 'Göz', 'Uzaklık'],
+      ['Yüksek sesle müzik dinlemeyiz.', '🎧', 'Kulak', 'Ses düzeyi'],
+      ['Çok sıcak yiyecek yemeyiz.', '🍲', 'Dil', 'Sıcaklık'],
+      ['Güneşten korunuruz.', '🧴', 'Deri', 'Güneş']
+    ], ['Her duyu organını kendine uygun biçimde koruruz.', 'Koruma']),
+    sIki(2, 'Doğru mu, yanlış mı?', 'Doğru', 'Yanlış', [
+      ['Davranışları ayıralım.', null, null, 'Doğru / yanlış'],
+      ['Ellerimizi yıkamak.', 0, 'El yıkama'],
+      ['Kulağa sivri cisim sokmak.', 1, 'Sivri cisim'],
+      ['Yeterli ışıkta kitap okumak.', 0, 'Işık'],
+      ['Doğrudan güneşe bakmak.', 1, 'Güneşe bakma'],
+      ['Düzenli göz muayenesi.', 0, 'Muayene'],
+      ['Kulaklıkla çok yüksek ses.', 1, 'Yüksek ses']
+    ], ['Duyu organlarımızı doğru alışkanlıklarla koruruz.', 'Sağlıklı alışkanlık'])
+  ],
+  dene: DeneSinifla(function (r) {
+    const tur = function () {
+      const l = [];
+      r.shuffle([['göz', 'görme'], ['kulak', 'işitme'], ['burun', 'koklama']]).slice(0, 3)
+        .forEach(function (x) { l.push({ ad: x[0], grup: 0, neden: x[0].charAt(0).toLocaleUpperCase('tr') + x[0].slice(1) + ' baştaki duyu organlarındandır.' }); });
+      r.shuffle([['dil', 'tatma'], ['deri', 'dokunma']]).slice(0, 2)
+        .forEach(function (x) { l.push({ ad: x[0], grup: 1, neden: x[0].charAt(0).toLocaleUpperCase('tr') + x[0].slice(1) + ' ' + x[1] + ' duyusunu sağlar.' }); });
+      l.push({ ad: 'parmak uçları', grup: 1, neden: 'Parmak uçları deriyle dokunma duyusunu sağlar.' });
+      return r.shuffle(l);
+    };
+    return [
+      { yonerge: 'Duyu organlarını yerine göre ayır.', gruplar: ['Başta bulunur', 'Tat ve dokunma'], genis: true, ogeler: tur(), tebrik: 'Harika!' },
+      { yonerge: 'Bir tur daha.', gruplar: ['Başta bulunur', 'Tat ve dokunma'], genis: true, ogeler: tur(), tebrik: 'Çok iyi!' },
+      { yonerge: 'Son tur!', gruplar: ['Başta bulunur', 'Tat ve dokunma'], genis: true, ogeler: tur(), tebrik: 'Tebrikler!' }
+    ];
+  })
+});
+
+konu({ id: 'f3-4-2', sinif: 3, ders: 'fen', birim: 3, ad: 'Maddeyi hâllerine göre tanıyalım', cikti: 'FEN.3.4.1',
+  bolumler: ['Katı', 'Sıvı ve gaz', 'Hangi hâl?'],
+  turler: ['f3Madde2', 'f3Dy5'], bolumTur: [['f3Madde2'], ['f3Madde2'], ['f3Madde2', 'f3Dy5']],
+  sahneler: [
+    sResim(0, 'Katı', [
+      ['Katıların belirli şekli vardır.', '🧱', 'Katı', 'Şekli belli'],
+      ['Elle tutulabilir, kolay şekil değiştirmez.', '✊', 'Tutma', 'Sert'],
+      ['Taş, tahta ve buz katıdır.', '🪨', 'Örnek', 'Taş · tahta'],
+      ['Kaba konunca şeklini korur.', '📦', 'Kap', 'Şekil korunur']
+    ], ['Katıların belirli şekli ve hacmi vardır.', 'Katı']),
+    sResim(1, 'Sıvı ve gaz', [
+      ['Sıvılar bulundukları kabın şeklini alır.', '💧', 'Sıvı', 'Kabın şekli'],
+      ['Su, süt ve zeytinyağı sıvıdır.', '🥛', 'Örnek', 'Su · süt'],
+      ['Gazlar kabı tümüyle doldurur.', '💨', 'Gaz', 'Her yeri'],
+      ['Hava ve su buharı gazdır.', '🎈', 'Örnek', 'Hava']
+    ], ['Sıvılar kabın şeklini alır, gazlar kabı doldurur.', 'Sıvı · gaz']),
+    sIki(2, 'Katı mı, sıvı mı?', 'Katı', 'Sıvı', [
+      ['Maddeleri ayıralım.', null, null, 'Katı / sıvı'],
+      ['Buz.', 0, 'Buz'],
+      ['Su.', 1, 'Su'],
+      ['Tahta kaşık.', 0, 'Tahta'],
+      ['Süt.', 1, 'Süt'],
+      ['Taş.', 0, 'Taş'],
+      ['Zeytinyağı.', 1, 'Yağ']
+    ], ['Katıların şekli bellidir, sıvılar kabın şeklini alır.', 'Katı · sıvı'])
+  ],
+  dene: DeneSinifla(function (r) {
+    const tur = function () {
+      const l = [];
+      r.shuffle(['taş', 'tahta', 'buz', 'demir', 'cam', 'kitap']).slice(0, 3)
+        .forEach(function (x) { l.push({ ad: x, grup: 0, neden: x.charAt(0).toLocaleUpperCase('tr') + x.slice(1) + ' katıdır: belirli şekli vardır.' }); });
+      r.shuffle(['su', 'süt', 'zeytinyağı', 'meyve suyu', 'çay']).slice(0, 3)
+        .forEach(function (x) { l.push({ ad: x, grup: 1, neden: x.charAt(0).toLocaleUpperCase('tr') + x.slice(1) + ' sıvıdır: kabın şeklini alır.' }); });
+      return r.shuffle(l);
+    };
+    return [
+      { yonerge: 'Maddeleri hâllerine göre ayır.', gruplar: ['Katı', 'Sıvı'], genis: true, ogeler: tur(), tebrik: 'Harika!' },
+      { yonerge: 'Bir tur daha.', gruplar: ['Katı', 'Sıvı'], genis: true, ogeler: tur(), tebrik: 'Çok iyi!' },
+      { yonerge: 'Son tur!', gruplar: ['Katı', 'Sıvı'], genis: true, ogeler: tur(), tebrik: 'Tebrikler!' }
+    ];
+  })
+});
+
+konu({ id: 'f3-5-3', sinif: 3, ders: 'fen', birim: 4, ad: 'Doğal ve yapay ışık kaynakları', cikti: 'FEN.3.5.1',
+  bolumler: ['Doğal kaynaklar', 'Yapay kaynaklar', 'Ayırt edelim'],
+  turler: ['f3Isik2', 'f3Dy5'], bolumTur: [['f3Isik2'], ['f3Isik2'], ['f3Isik2', 'f3Dy5']],
+  sahneler: [
+    sResim(0, 'Doğal kaynaklar', [
+      ['Güneş en büyük doğal ışık kaynağımızdır.', '☀️', 'Güneş', 'Doğal'],
+      ['Yıldızlar kendi ışığını üretir.', '⭐', 'Yıldız', 'Doğal'],
+      ['Şimşek gökyüzünde ışık verir.', '⚡', 'Şimşek', 'Doğal'],
+      ['Ateş böceği vücudunda ışık üretir.', '🪲', 'Ateş böceği', 'Doğal']
+    ], ['Doğal ışık kaynakları insan yapımı değildir.', 'Doğal ışık']),
+    sResim(1, 'Yapay kaynaklar', [
+      ['Ampul elektrikle ışık verir.', '💡', 'Ampul', 'Yapay'],
+      ['El feneri pille çalışır.', '🔦', 'Fener', 'Yapay'],
+      ['Mum yakılarak ışık verir.', '🕯️', 'Mum', 'Yapay'],
+      ['Ekranlar da ışık kaynağıdır.', '📱', 'Ekran', 'Yapay']
+    ], ['Yapay ışık kaynakları insan yapımıdır.', 'Yapay ışık']),
+    sIki(2, 'Doğal mı, yapay mı?', 'Doğal', 'Yapay', [
+      ['Işık kaynaklarını ayıralım.', null, null, 'Doğal / yapay'],
+      ['Güneş.', 0, 'Güneş'],
+      ['Ampul.', 1, 'Ampul'],
+      ['Şimşek.', 0, 'Şimşek'],
+      ['El feneri.', 1, 'Fener'],
+      ['Ateş böceği.', 0, 'Ateş böceği'],
+      ['Araba farı.', 1, 'Far']
+    ], ['Doğada kendiliğinden olanlar doğal, insan yapımı olanlar yapaydır.', 'Doğal · yapay'])
+  ],
+  dene: DeneSinifla(function (r) {
+    const tur = function () {
+      const l = [];
+      r.shuffle(F3_ISIK.filter(function (i) { return i[1].indexOf('doğal') === 0; })).slice(0, 3)
+        .forEach(function (x) { l.push({ ad: x[0], grup: 0, neden: x[0].charAt(0).toLocaleUpperCase('tr') + x[0].slice(1) + ' ' + x[1] + '.' }); });
+      r.shuffle(F3_ISIK.filter(function (i) { return i[1].indexOf('yapay') === 0; })).slice(0, 3)
+        .forEach(function (x) { l.push({ ad: x[0], grup: 1, neden: x[0].charAt(0).toLocaleUpperCase('tr') + x[0].slice(1) + ' ' + x[1] + '.' }); });
+      return r.shuffle(l);
+    };
+    return [
+      { yonerge: 'Işık kaynaklarını ayır.', gruplar: ['Doğal', 'Yapay'], genis: true, ogeler: tur(), tebrik: 'Harika!' },
+      { yonerge: 'Bir tur daha.', gruplar: ['Doğal', 'Yapay'], genis: true, ogeler: tur(), tebrik: 'Çok iyi!' },
+      { yonerge: 'Son tur!', gruplar: ['Doğal', 'Yapay'], genis: true, ogeler: tur(), tebrik: 'Tebrikler!' }
+    ];
+  })
+});
+
+konu({ id: 'f3-6-3', sinif: 3, ders: 'fen', birim: 5, ad: 'Canlıların ortak özellikleri', cikti: 'FEN.3.6.1',
+  bolumler: ['Ortak özellikler', 'Bitkiler de canlıdır', 'Canlı mı, cansız mı?'],
+  turler: ['f3Canli2', 'f3Dy5'], bolumTur: [['f3Canli2'], ['f3Canli2'], ['f3Canli2', 'f3Dy5']],
+  sahneler: [
+    sResim(0, 'Ortak özellikler', [
+      ['Bütün canlılar beslenir.', '🍽️', 'Beslenme', 'Enerji'],
+      ['Bütün canlılar solunum yapar.', '🌬️', 'Solunum', 'Oksijen'],
+      ['Bütün canlılar büyür ve gelişir.', '📈', 'Büyüme', 'Gelişme'],
+      ['Bütün canlılar ürer.', '🐣', 'Üreme', 'Yavru']
+    ], ['Beslenme, solunum, büyüme, üreme, hareket ve boşaltım ortak özelliklerdir.', 'Ortak özellikler']),
+    sResim(1, 'Bitkiler de canlıdır', [
+      ['Bitkiler kökleriyle su ve besin alır.', '🌱', 'Beslenme', 'Kök'],
+      ['Yapraklarıyla solunum yapar.', '🍃', 'Solunum', 'Yaprak'],
+      ['Tohumla ürer.', '🌰', 'Üreme', 'Tohum'],
+      ['Işığa doğru yavaşça hareket eder.', '🌻', 'Hareket', 'Işığa doğru']
+    ], ['Bitkiler de canlıların bütün özelliklerini taşır.', 'Bitkiler canlıdır']),
+    sIki(2, 'Canlı mı, cansız mı?', 'Canlı', 'Cansız', [
+      ['Varlıkları ayıralım.', null, null, 'Canlı / cansız'],
+      ['Ağaç.', 0, 'Ağaç'],
+      ['Taş.', 1, 'Taş'],
+      ['Kedi.', 0, 'Kedi'],
+      ['Masa.', 1, 'Masa'],
+      ['Çiçek.', 0, 'Çiçek'],
+      ['Kalem.', 1, 'Kalem']
+    ], ['Canlılar beslenir, büyür ve ürer; cansızlar bunları yapmaz.', 'Canlı · cansız'])
+  ],
+  dene: DeneSinifla(function (r) {
+    const tur = function () {
+      const l = [];
+      r.shuffle(['ağaç', 'kedi', 'çiçek', 'kuş', 'balık', 'çimen']).slice(0, 3)
+        .forEach(function (x) { l.push({ ad: x, grup: 0, neden: x.charAt(0).toLocaleUpperCase('tr') + x.slice(1) + ' beslenir, büyür ve ürer: canlıdır.' }); });
+      r.shuffle(['taş', 'masa', 'kalem', 'bardak', 'araba', 'kitap']).slice(0, 3)
+        .forEach(function (x) { l.push({ ad: x, grup: 1, neden: x.charAt(0).toLocaleUpperCase('tr') + x.slice(1) + ' beslenmez ve üremez: cansızdır.' }); });
+      return r.shuffle(l);
+    };
+    return [
+      { yonerge: 'Varlıkları canlı ve cansız olarak ayır.', gruplar: ['Canlı', 'Cansız'], genis: true, ogeler: tur(), tebrik: 'Harika!' },
+      { yonerge: 'Bir tur daha.', gruplar: ['Canlı', 'Cansız'], genis: true, ogeler: tur(), tebrik: 'Çok iyi!' },
+      { yonerge: 'Son tur!', gruplar: ['Canlı', 'Cansız'], genis: true, ogeler: tur(), tebrik: 'Tebrikler!' }
+    ];
+  })
+});
+
 /* ===== 4. sınıf Fen Bilimleri · 1-3. Üniteler ===== */
 BIRIM['4|fen'] = ['1. Ünite: Yer Kabuğu ve Dünya\u2019mızın Hareketleri', '2. Ünite: Besinlerimiz', '3. Ünite: Kuvvetin Etkileri',
   '4. Ünite: Maddenin Özellikleri', '5. Ünite: Aydınlatma ve Ses Teknolojileri', '6. Ünite: İnsan ve Çevre', '7. Ünite: Basit Elektrik Devreleri'];
@@ -10894,6 +11212,254 @@ konu({ id: 'h3-6-1', sinif: 3, ders: 'hay', birim: 5, ad: 'Canlılar ve doğayı
     ];
   }),
   turler: ['hcGrup', 'hcTur', 'hcIhtiyac', 'hdkKoru', 'hdkSec'], bolumTur: [['hcGrup', 'hcTur'], ['hcIhtiyac'], ['hdkKoru', 'hdkSec']] });
+
+/* ===== 3. sınıf Hayat Bilgisi · ek konular ===== */
+
+const H3_ARKADAS = [
+  ['paylaşmak', 'arkadaşlığı güçlendirir', 'Oyuncağını ve kalemini paylaşmak dostluk kurar.'],
+  ['özür dilemek', 'yanlış yaptığımızda gerekir', 'Kırdığımızda özür dilemek olgunluktur.'],
+  ['dinlemek', 'arkadaşımıza değer verdiğimizi gösterir', 'Sözünü kesmeden dinlemek saygıdır.'],
+  ['yardım etmek', 'zorlandığında arkadaşını destekler', 'Düşene elini uzatmak güzel davranıştır.'],
+  ['sırasını beklemek', 'oyunda ve sırada gereklidir', 'Herkesin hakkı eşittir.'],
+  ['teşekkür etmek', 'iyiliğin karşılığıdır', 'Yardım görünce teşekkür ederiz.'],
+  ['kabul etmek', 'farklılıklara saygıdır', 'Herkes aynı olmak zorunda değildir.'],
+  ['dürüst olmak', 'güven kazandırır', 'Yalan söylemek güveni bozar.']
+];
+const H3_DUYGU = [
+  ['sevinç', 'güzel bir şey olduğunda hissedilir', 'Sevincimizi paylaşmak onu büyütür.'],
+  ['üzüntü', 'kötü bir şey olduğunda hissedilir', 'Üzüntümüzü anlatmak rahatlatır.'],
+  ['öfke', 'haksızlığa uğrayınca hissedilir', 'Öfkeliyken derin nefes alıp sakinleşiriz.'],
+  ['korku', 'tehlike sezince hissedilir', 'Korkumuzu büyüklerimize anlatırız.'],
+  ['heyecan', 'beklenen bir şey yaklaşınca hissedilir', 'Heyecan güzel bir duygudur.'],
+  ['utanma', 'hata yapınca hissedilir', 'Utanmak yanlışı anladığımızı gösterir.'],
+  ['özlem', 'sevdiğimizden ayrı kalınca hissedilir', 'Özlediğimizi söylemek iyi gelir.'],
+  ['kıskançlık', 'başkasının sahip olduğuna imrenince olur', 'Kıskançlığı dostlukla yenebiliriz.']
+];
+const H3_MESLEK = [
+  ['öğretmen', 'okulda ders verir', 'Bilgiyi öğrencilere aktarır.'],
+  ['doktor', 'hastaları iyileştirir', 'Hastanede ve sağlık ocağında çalışır.'],
+  ['itfaiyeci', 'yangınları söndürür', 'Acil durumlarda can kurtarır.'],
+  ['polis', 'güvenliği sağlar', 'Kuralların uygulanmasına yardım eder.'],
+  ['çiftçi', 'toprağı eker ve ürün yetiştirir', 'Sofradaki besinler onun emeğiyle gelir.'],
+  ['fırıncı', 'ekmek ve pasta yapar', 'Hamuru yoğurup fırında pişirir.'],
+  ['terzi', 'kıyafet diker', 'Kumaşı ölçüp keser ve diker.'],
+  ['postacı', 'mektup ve kargo dağıtır', 'Haberleri ve paketleri ulaştırır.'],
+  ['veteriner', 'hayvanları tedavi eder', 'Hasta hayvanlara bakar.'],
+  ['mimar', 'binaları tasarlar', 'Evlerin ve okulların planını çizer.'],
+  ['eczacı', 'ilaçları hazırlar ve verir', 'Doktorun yazdığı ilacı eczanede verir.'],
+  ['aşçı', 'yemek pişirir', 'Lokanta ve okullarda yemek hazırlar.']
+];
+const H3_ZAMAN = [
+  ['sabah', 'güne başladığımız bölümdür', 'Kahvaltı yapıp okula gideriz.'],
+  ['öğle', 'günün ortasıdır', 'Öğle yemeği yeriz.'],
+  ['akşam', 'günün son bölümüdür', 'Aile birlikte vakit geçirir.'],
+  ['gece', 'uyuduğumuz bölümdür', 'Dinlenmek için yeterince uyumalıyız.'],
+  ['hafta içi', 'okula gittiğimiz günlerdir', 'Pazartesiden cumaya kadardır.'],
+  ['hafta sonu', 'dinlendiğimiz günlerdir', 'Cumartesi ve pazardır.'],
+  ['mevsim', 'yılın dörde bölünmüş bölümüdür', 'İlkbahar, yaz, sonbahar ve kış.'],
+  ['yıl', 'on iki aydan oluşur', 'Bir yılda 365 gün vardır.']
+];
+
+turEkle('h3Arkadas', 'HB.3.1.4', function (r) {
+  const x = r.pick(H3_ARKADAS), y = tekilAl(r.shuffle(H3_ARKADAS.filter(function (a) { return a[0] !== x[0]; })).map(function (a) { return a[0]; }), 3);
+  const s = secenekKur(r, x[0], y);
+  return { q: 'Hangi davranış ' + x[1] + '?', gk: 'h3ar|' + x[0], opts: s.opts, ans: s.ans, why: x[2] };
+});
+turEkle('h3Duygu', 'HB.3.1.2', function (r) {
+  const x = r.pick(H3_DUYGU), y = tekilAl(r.shuffle(H3_DUYGU.filter(function (d) { return d[0] !== x[0]; })).map(function (d) { return d[0]; }), 3);
+  const s = secenekKur(r, x[0], y);
+  return { q: 'Hangi duygu ' + x[1] + '?', gk: 'h3dg|' + x[0], opts: s.opts, ans: s.ans, why: x[2] };
+});
+turEkle('h3Meslek', 'HB.3.5.3', function (r) {
+  const x = r.pick(H3_MESLEK), ters = r() < 0.5;
+  if (ters) {
+    const y = tekilAl(r.shuffle(H3_MESLEK.filter(function (m) { return m[0] !== x[0]; })).map(function (m) { return m[0]; }), 3);
+    const s = secenekKur(r, x[0], y);
+    return { q: 'Hangi meslek sahibi ' + x[1] + '?', gk: 'h3ms|' + x[0], opts: s.opts, ans: s.ans, why: x[2] };
+  }
+  const y = tekilAl(r.shuffle(H3_MESLEK.filter(function (m) { return m[1] !== x[1]; })).map(function (m) { return m[1]; }), 3);
+  const s = secenekKur(r, x[1], y);
+  return { q: x[0].charAt(0).toLocaleUpperCase('tr') + x[0].slice(1) + ' ne iş yapar?', gk: 'h3ms2|' + x[0], opts: s.opts, ans: s.ans, why: x[2] };
+});
+turEkle('h3Zaman', 'HB.3.3.5', function (r) {
+  const x = r.pick(H3_ZAMAN), y = tekilAl(r.shuffle(H3_ZAMAN.filter(function (z) { return z[0] !== x[0]; })).map(function (z) { return z[0]; }), 3);
+  const s = secenekKur(r, x[0], y);
+  return { q: 'Hangisi ' + x[1] + '?', gk: 'h3zm|' + x[0], opts: s.opts, ans: s.ans, why: x[2] };
+});
+soruDogruYanlis('h3Dy3', 'HB.3.1.4', 'Arkadaşlık, duygular, meslekler ve zaman',
+  ['Paylaşmak arkadaşlığı güçlendirir.', 'Yanlış yapınca özür dileriz.', 'Sırasını beklemek herkesin hakkıdır.',
+   'Öfkeliyken derin nefes alıp sakinleşiriz.', 'Öğretmen okulda ders verir.', 'Veteriner hayvanları tedavi eder.',
+   'Hafta sonu cumartesi ve pazardır.', 'Bir yılda on iki ay vardır.'],
+  [['Arkadaşımızın sözünü kesmek saygılı bir davranıştır.', 'Sözünü kesmeden dinlemek saygıdır.'],
+   ['Kıskançlık dostluğu güçlendirir.', 'Kıskançlık dostluğu zedeler; paylaşmak güçlendirir.'],
+   ['İtfaiyeci hastaları iyileştirir.', 'Hastaları doktor iyileştirir; itfaiyeci yangınları söndürür.'],
+   ['Bir yılda dört mevsim ve on ay vardır.', 'Bir yılda dört mevsim ve on iki ay vardır.'],
+   ['Duygularımızı kimseye anlatmamalıyız.', 'Duygularımızı güvendiğimiz kişilere anlatmak bize iyi gelir.']]);
+
+konu({ id: 'h3-1-3', sinif: 3, ders: 'hay', birim: 0, ad: 'Arkadaşlık ve iyi davranışlar', cikti: 'HB.3.1.4',
+  bolumler: ['İyi arkadaş', 'Anlaşmazlık olunca', 'Birlikte yaşamak'],
+  turler: ['h3Arkadas', 'h3Dy3'], bolumTur: [['h3Arkadas'], ['h3Arkadas'], ['h3Arkadas', 'h3Dy3']],
+  sahneler: [
+    sResim(0, 'İyi arkadaş', [
+      ['Merhaba! İyi bir arkadaş paylaşmayı bilir.', '🤝', 'Paylaşmak', 'Dostluk'],
+      ['Arkadaşını sözünü kesmeden dinler.', '👂', 'Dinlemek', 'Saygı'],
+      ['Zorlandığında yardım eder.', '🙌', 'Yardım', 'Destek'],
+      ['Dürüst davranır, güven verir.', '✅', 'Dürüstlük', 'Güven']
+    ], ['İyi arkadaş paylaşır, dinler, yardım eder ve dürüst olur.', 'İyi arkadaş']),
+    sSira(1, 'Anlaşmazlık olunca', [
+      ['Önce sakinleşiriz.', '1️⃣', 'Sakinleş', 'Derin nefes'],
+      ['Karşımızdakini dinleriz.', '2️⃣', 'Dinle', 'Anlamaya çalış'],
+      ['Kendi düşüncemizi kırmadan söyleriz.', '3️⃣', 'Anlat', 'Kırmadan'],
+      ['Gerekirse özür diler, uzlaşırız.', '4️⃣', 'Uzlaş', 'Özür']
+    ], ['Anlaşmazlıklar sakin konuşmayla çözülür.', 'Anlaşmazlık']),
+    sIki(2, 'Doğru mu, yanlış mı?', 'Doğru davranış', 'Yanlış davranış', [
+      ['Davranışları ayıralım.', null, null, 'Doğru / yanlış'],
+      ['Sırasını beklemek.', 0, 'Sıra'],
+      ['Arkadaşına lakap takmak.', 1, 'Lakap'],
+      ['Oyuncağını paylaşmak.', 0, 'Paylaşma'],
+      ['Alay etmek.', 1, 'Alay'],
+      ['Özür dilemek.', 0, 'Özür'],
+      ['Sözünü kesmek.', 1, 'Sözünü kesme']
+    ], ['Doğru davranışlar arkadaşlığı güçlendirir.', 'Birlikte yaşamak'])
+  ],
+  dene: DeneSinifla(function (r) {
+    const tur = function () {
+      const l = [];
+      r.shuffle(H3_ARKADAS).slice(0, 3).forEach(function (x) { l.push({ ad: x[0], grup: 0, neden: x[0].charAt(0).toLocaleUpperCase('tr') + x[0].slice(1) + ' ' + x[1] + '.' }); });
+      r.shuffle([['lakap takmak', 'arkadaşı incitir'], ['alay etmek', 'kırıcıdır'], ['sözünü kesmek', 'saygısızlıktır'], ['dışlamak', 'üzücüdür']]).slice(0, 3)
+        .forEach(function (x) { l.push({ ad: x[0], grup: 1, neden: x[0].charAt(0).toLocaleUpperCase('tr') + x[0].slice(1) + ' ' + x[1] + '.' }); });
+      return r.shuffle(l);
+    };
+    return [
+      { yonerge: 'Davranışları ayır.', gruplar: ['Arkadaşlığı güçlendirir', 'Arkadaşlığı zedeler'], genis: true, ogeler: tur(), tebrik: 'Harika!' },
+      { yonerge: 'Bir tur daha.', gruplar: ['Arkadaşlığı güçlendirir', 'Arkadaşlığı zedeler'], genis: true, ogeler: tur(), tebrik: 'Çok iyi!' },
+      { yonerge: 'Son tur!', gruplar: ['Arkadaşlığı güçlendirir', 'Arkadaşlığı zedeler'], genis: true, ogeler: tur(), tebrik: 'Tebrikler!' }
+    ];
+  })
+});
+
+konu({ id: 'h3-1-4', sinif: 3, ders: 'hay', birim: 0, ad: 'Duygularımızı tanıyalım', cikti: 'HB.3.1.2',
+  bolumler: ['Duygular', 'Duyguyu anlatmak', 'Sakinleşme yolları'],
+  turler: ['h3Duygu', 'h3Dy3'], bolumTur: [['h3Duygu'], ['h3Duygu'], ['h3Duygu', 'h3Dy3']],
+  sahneler: [
+    sResim(0, 'Duygular', [
+      ['Sevinç güzel bir şey olduğunda gelir.', '😊', 'Sevinç', 'Mutluluk'],
+      ['Üzüntü kötü bir şey olduğunda gelir.', '😢', 'Üzüntü', 'Keder'],
+      ['Öfke haksızlığa uğrayınca gelir.', '😠', 'Öfke', 'Kızgınlık'],
+      ['Korku tehlike sezince gelir.', '😨', 'Korku', 'Tehlike']
+    ], ['Her duygu doğaldır; önemli olan nasıl davrandığımızdır.', 'Duygular']),
+    sResim(1, 'Duyguyu anlatmak', [
+      ['Duygumuzu sözle anlatabiliriz.', '💬', 'Anlatmak', 'Söz'],
+      ['"Üzgünüm çünkü…" diye başlayabiliriz.', '🗣️', 'Cümle', 'Çünkü'],
+      ['Güvendiğimiz kişilere anlatırız.', '👨‍👩‍👧', 'Aile', 'Öğretmen'],
+      ['Anlatmak bizi rahatlatır.', '🌤️', 'Rahatlama', 'İyi gelir']
+    ], ['Duygularımızı anlatmak bizi rahatlatır.', 'Duyguyu anlatmak']),
+    sSira(2, 'Sakinleşme yolları', [
+      ['Önce durur, derin nefes alırız.', '1️⃣', 'Nefes', 'Derin'],
+      ['Ondan geriye doğru sayarız.', '2️⃣', 'Sayma', '10 → 1'],
+      ['Su içip biraz yürürüz.', '3️⃣', 'Su · yürüyüş', 'Rahatlama'],
+      ['Sonra sakin sakin konuşuruz.', '4️⃣', 'Konuşma', 'Sakin']
+    ], ['Öfkeliyken önce sakinleşmek gerekir.', 'Sakinleşme'])
+  ],
+  dene: DeneSinifla(function (r) {
+    const tur = function () {
+      const l = [];
+      r.shuffle([['sevinç', 'olumlu'], ['heyecan', 'olumlu'], ['gurur', 'olumlu'], ['umut', 'olumlu']]).slice(0, 3)
+        .forEach(function (x) { l.push({ ad: x[0], grup: 0, neden: x[0].charAt(0).toLocaleUpperCase('tr') + x[0].slice(1) + ' bizi iyi hissettiren bir duygudur.' }); });
+      r.shuffle([['üzüntü', 'zor'], ['öfke', 'zor'], ['korku', 'zor'], ['kıskançlık', 'zor']]).slice(0, 3)
+        .forEach(function (x) { l.push({ ad: x[0], grup: 1, neden: x[0].charAt(0).toLocaleUpperCase('tr') + x[0].slice(1) + ' zorlayıcı bir duygudur; anlatmak iyi gelir.' }); });
+      return r.shuffle(l);
+    };
+    return [
+      { yonerge: 'Duyguları ayır.', gruplar: ['İyi hissettiren', 'Zorlayan'], genis: true, ogeler: tur(), tebrik: 'Harika!' },
+      { yonerge: 'Bir tur daha.', gruplar: ['İyi hissettiren', 'Zorlayan'], genis: true, ogeler: tur(), tebrik: 'Çok iyi!' },
+      { yonerge: 'Son tur!', gruplar: ['İyi hissettiren', 'Zorlayan'], genis: true, ogeler: tur(), tebrik: 'Tebrikler!' }
+    ];
+  })
+});
+
+konu({ id: 'h3-5-3', sinif: 3, ders: 'hay', birim: 4, ad: 'Meslekleri tanıyalım', cikti: 'HB.3.5.3',
+  bolumler: ['Meslekler ne yapar?', 'Nerede çalışırlar?', 'Her meslek değerlidir'],
+  turler: ['h3Meslek', 'h3Dy3'], bolumTur: [['h3Meslek'], ['h3Meslek'], ['h3Meslek', 'h3Dy3']],
+  sahneler: [
+    sResim(0, 'Meslekler ne yapar?', [
+      ['Öğretmen okulda ders verir.', '👩‍🏫', 'Öğretmen', 'Ders'],
+      ['Doktor hastaları iyileştirir.', '👨‍⚕️', 'Doktor', 'Tedavi'],
+      ['İtfaiyeci yangınları söndürür.', '🧑‍🚒', 'İtfaiyeci', 'Yangın'],
+      ['Çiftçi ürün yetiştirir.', '👨‍🌾', 'Çiftçi', 'Tarla']
+    ], ['Her meslek topluma farklı bir hizmet sunar.', 'Meslekler']),
+    sResim(1, 'Nerede çalışırlar?', [
+      ['Öğretmen okulda çalışır.', '🏫', 'Okul', 'Öğretmen'],
+      ['Doktor hastanede çalışır.', '🏥', 'Hastane', 'Doktor'],
+      ['Fırıncı fırında çalışır.', '🥖', 'Fırın', 'Fırıncı'],
+      ['Eczacı eczanede çalışır.', '💊', 'Eczane', 'Eczacı']
+    ], ['Her mesleğin kendine uygun bir çalışma yeri vardır.', 'Çalışma yerleri']),
+    sIki(2, 'Hangi mekân?', 'Okul · hastane', 'Dükkân · tarla', [
+      ['Meslekleri çalıştıkları yere göre ayıralım.', null, null, 'Mekân'],
+      ['Öğretmen.', 0, 'Öğretmen'],
+      ['Fırıncı.', 1, 'Fırıncı'],
+      ['Doktor.', 0, 'Doktor'],
+      ['Çiftçi.', 1, 'Çiftçi'],
+      ['Hemşire.', 0, 'Hemşire'],
+      ['Terzi.', 1, 'Terzi']
+    ], ['Meslekler çalıştıkları yere göre de tanınır.', 'Meslek ve mekân'])
+  ],
+  dene: DeneSinifla(function (r) {
+    const tur = function () {
+      const l = [];
+      r.shuffle([['öğretmen', 'okul'], ['doktor', 'hastane'], ['hemşire', 'hastane'], ['eczacı', 'eczane']]).slice(0, 3)
+        .forEach(function (x) { l.push({ ad: x[0], grup: 0, neden: x[0].charAt(0).toLocaleUpperCase('tr') + x[0].slice(1) + ' ' + x[1] + 'de çalışır.' }); });
+      r.shuffle([['çiftçi', 'tarla'], ['fırıncı', 'fırın'], ['terzi', 'atölye'], ['aşçı', 'mutfak']]).slice(0, 3)
+        .forEach(function (x) { l.push({ ad: x[0], grup: 1, neden: x[0].charAt(0).toLocaleUpperCase('tr') + x[0].slice(1) + ' ' + x[1] + 'da çalışır.' }); });
+      return r.shuffle(l);
+    };
+    return [
+      { yonerge: 'Meslekleri çalışma yerine göre ayır.', gruplar: ['Okul · sağlık', 'Üretim · dükkân'], genis: true, ogeler: tur(), tebrik: 'Harika!' },
+      { yonerge: 'Bir tur daha.', gruplar: ['Okul · sağlık', 'Üretim · dükkân'], genis: true, ogeler: tur(), tebrik: 'Çok iyi!' },
+      { yonerge: 'Son tur!', gruplar: ['Okul · sağlık', 'Üretim · dükkân'], genis: true, ogeler: tur(), tebrik: 'Tebrikler!' }
+    ];
+  })
+});
+
+konu({ id: 'h3-3-3', sinif: 3, ders: 'hay', birim: 2, ad: 'Günümüzü ve zamanımızı planlayalım', cikti: 'HB.3.3.5',
+  bolumler: ['Günün bölümleri', 'Haftamız', 'Planlı olmak'],
+  turler: ['h3Zaman', 'h3Dy3'], bolumTur: [['h3Zaman'], ['h3Zaman'], ['h3Zaman', 'h3Dy3']],
+  sahneler: [
+    sResim(0, 'Günün bölümleri', [
+      ['Sabah kalkar, kahvaltı yaparız.', '🌅', 'Sabah', 'Kahvaltı'],
+      ['Öğlen yemek yer, dinleniriz.', '☀️', 'Öğle', 'Yemek'],
+      ['Akşam ailemizle vakit geçiririz.', '🌇', 'Akşam', 'Aile'],
+      ['Gece uyur, dinleniriz.', '🌙', 'Gece', 'Uyku']
+    ], ['Gün sabah, öğle, akşam ve gece olarak bölünür.', 'Günün bölümleri']),
+    sResim(1, 'Haftamız', [
+      ['Hafta yedi gündür.', '📅', 'Hafta', '7 gün'],
+      ['Pazartesiden cumaya okula gideriz.', '🏫', 'Hafta içi', 'Okul'],
+      ['Cumartesi ve pazar hafta sonudur.', '🎈', 'Hafta sonu', 'Dinlenme'],
+      ['Dört hafta yaklaşık bir aydır.', '🗓️', 'Ay', '4 hafta']
+    ], ['Hafta yedi gün, yıl on iki aydır.', 'Haftamız']),
+    sSira(2, 'Planlı olmak', [
+      ['Yapacaklarımızı yazarız.', '1️⃣', 'Liste', 'Yaz'],
+      ['Önemli olandan başlarız.', '2️⃣', 'Öncelik', 'Önce önemli'],
+      ['Her işe zaman ayırırız.', '3️⃣', 'Zaman', 'Ayır'],
+      ['Bitirince işaretleriz.', '4️⃣', 'İşaret', 'Tamam']
+    ], ['Planlı olmak zamanı iyi kullanmamızı sağlar.', 'Planlı olmak'])
+  ],
+  dene: DeneSinifla(function (r) {
+    const tur = function () {
+      const l = [];
+      r.shuffle(['pazartesi', 'salı', 'çarşamba', 'perşembe', 'cuma']).slice(0, 3)
+        .forEach(function (x) { l.push({ ad: x, grup: 0, neden: x.charAt(0).toLocaleUpperCase('tr') + x.slice(1) + ' hafta içi bir gündür.' }); });
+      r.shuffle(['cumartesi', 'pazar']).forEach(function (x) { l.push({ ad: x, grup: 1, neden: x.charAt(0).toLocaleUpperCase('tr') + x.slice(1) + ' hafta sonudur.' }); });
+      l.push({ ad: 'tatil günü', grup: 1, neden: 'Tatil günleri de okula gidilmez.' });
+      return r.shuffle(l);
+    };
+    return [
+      { yonerge: 'Günleri ayır.', gruplar: ['Hafta içi', 'Hafta sonu'], genis: true, ogeler: tur(), tebrik: 'Harika!' },
+      { yonerge: 'Bir tur daha.', gruplar: ['Hafta içi', 'Hafta sonu'], genis: true, ogeler: tur(), tebrik: 'Çok iyi!' },
+      { yonerge: 'Son tur!', gruplar: ['Hafta içi', 'Hafta sonu'], genis: true, ogeler: tur(), tebrik: 'Tebrikler!' }
+    ];
+  })
+});
 
 /* ===== 3. sınıf Hayat Bilgisi · ek içerik ve soru türleri =====
    Var olan veri tablolarını genişletir ve ikili karşılaştırma soruları ekler.
@@ -16311,6 +16877,222 @@ konu({ id: 'm3-6-3', sinif: 3, ders: 'mat', birim: 5, ad: 'Verileri yorumlayalı
   bolumTur: [['yrCevap', 'yrDogru', 'yrFark'], ['yrKarar', 'yrYanlis'], ['yrDegisir']]
 });
 
+/* ===== 3. sınıf Matematik · saati ayrıntılı okuma (MAT.3.1.12 · MAT.3.1.13) ===== */
+
+const SA5 = [0, 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55];
+const SA_AD = ['on iki', 'bir', 'iki', 'üç', 'dört', 'beş', 'altı', 'yedi', 'sekiz', 'dokuz', 'on', 'on bir', 'on iki'];
+/* beşer beşer okuma: 0-30 arası "geçiyor", 35-55 arası bir sonraki saate "var" */
+function sa5Oku(h, m) {
+  h = ((h - 1) % 12 + 12) % 12 + 1;
+  if (m === 0) return 'Saat ' + SA_AD[h % 12 === 0 ? 12 : h % 12];
+  if (m === 30) return SAAT_AD[h].charAt(0).toLocaleUpperCase('tr') + SAAT_AD[h].slice(1) + ' buçuk';
+  if (m === 15) return SAAT_I[h].charAt(0).toLocaleUpperCase('tr') + SAAT_I[h].slice(1) + ' çeyrek geçiyor';
+  if (m === 45) { const s = h % 12 + 1; return SAAT_E[s].charAt(0).toLocaleUpperCase('tr') + SAAT_E[s].slice(1) + ' çeyrek var'; }
+  if (m < 30) return SAAT_I[h].charAt(0).toLocaleUpperCase('tr') + SAAT_I[h].slice(1) + ' ' + m + ' geçiyor';
+  const s = h % 12 + 1;
+  return SAAT_E[s].charAt(0).toLocaleUpperCase('tr') + SAAT_E[s].slice(1) + ' ' + (60 - m) + ' var';
+}
+function sa5Dak(r) { return [r.int(1, 12), r.pick(SA5)]; }
+function saDk(h, m) { return iki(h) + ':' + iki(m); }
+function saEkle5(h, m, dk) { const t = ((h % 12) * 60 + m + dk + 7200) % 720; return [Math.floor(t / 60) || 12, t % 60]; }
+/* 24 saatlik gösterim */
+function sa24Yaz(h, ogleden) { const s = ogleden ? (h === 12 ? 12 : h + 12) : (h === 12 ? 0 : h); return iki(s); }
+
+turEkle('saBes', 'MAT.3.1.12', function (r) {
+  const v = sa5Dak(r); if (v[1] === 0) v[1] = 5;
+  const d = sa5Oku(v[0], v[1]);
+  const yan = [sa5Oku(v[0], SA5[(SA5.indexOf(v[1]) + 1) % 12]), sa5Oku(v[0], SA5[(SA5.indexOf(v[1]) + 11) % 12]),
+    sa5Oku(v[0] % 12 + 1, v[1]), sa5Oku(v[0] === 1 ? 12 : v[0] - 1, v[1]), sa5Oku(v[0], SA5[(SA5.indexOf(v[1]) + 6) % 12])].filter(function (x) { return x !== d; });
+  const s = secenekKur(r, d, tekilAl(yan, 3));
+  return { q: 'Saat kaçı gösteriyor?', svg: saatSvg(v[0], v[1]), gk: 'b5|' + v.join('.'), opts: s.opts, ans: s.ans, uzun: false, kanit: { h: v[0], m: v[1] },
+    why: v[1] <= 30 ? 'Yelkovan 12\u2019den sonra ' + (v[1] / 5) + ' rakam ilerlemiş: ' + v[1] + ' dakika geçmiş. ' + d + '.'
+      : 'Yelkovan 12\u2019ye ' + ((60 - v[1]) / 5) + ' rakam kalmış: bir sonraki saate ' + (60 - v[1]) + ' dakika var. ' + d + '.' };
+});
+turEkle('saBesDij', 'MAT.3.1.12', function (r) {
+  const v = sa5Dak(r); if (v[1] === 0) v[1] = 10;
+  const d = sa5Oku(v[0], v[1]);
+  const yan = [sa5Oku(v[0], SA5[(SA5.indexOf(v[1]) + 2) % 12]), sa5Oku(v[0], SA5[(SA5.indexOf(v[1]) + 10) % 12]),
+    sa5Oku(v[0] % 12 + 1, v[1]), sa5Oku(v[0], 60 - v[1] === v[1] ? 5 : 60 - v[1])].filter(function (x) { return x !== d; });
+  const s = secenekKur(r, d, tekilAl(yan, 3));
+  return { q: 'Dijital saat ' + saDk(v[0], v[1]) + ' gösteriyor. Nasıl okunur?', svg: dijitalSvg(v[0], v[1]), gk: 'b5d|' + v.join('.'), opts: s.opts, ans: s.ans, kanit: { h: v[0], m: v[1] },
+    why: 'İki noktanın solu saati, sağı dakikayı gösterir. ' + (v[1] < 30 ? v[1] + ' dakika geçmiştir' : 'bir sonraki saate ' + (60 - v[1]) + ' dakika vardır') + ': ' + d + '.' };
+});
+turEkle('saYelkovan', 'MAT.3.1.12', function (r) {
+  const v = sa5Dak(r); if (v[1] === 0) v[1] = 20;
+  const rakam = v[1] / 5 === 0 ? 12 : v[1] / 5, secenek = tekilAl(r.shuffle([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12].filter(function (x) { return x !== rakam; })), 3);
+  const s = secenekKur(r, String(rakam), secenek.map(String));
+  return { q: 'Saat ' + saDk(v[0], v[1]) + ' iken yelkovan hangi rakamın üzerindedir?', gk: 'byk|' + v[1], opts: s.opts, ans: s.ans, kanit: { h: v[0], m: v[1] },
+    why: 'Kadrandaki her rakam 5 dakikadır. ' + v[1] + ' dakika = ' + (v[1] / 5) + ' rakam, yani yelkovan ' + rakam + ' sayısının üzerindedir.' };
+});
+turEkle('sa24', 'MAT.3.1.13', function (r) {
+  const h = r.int(1, 12), m = r.pick([0, 15, 30, 45]), ogleden = r() < 0.5;
+  const d = sa24Yaz(h, ogleden) + ':' + iki(m);
+  const yan = [sa24Yaz(h, !ogleden) + ':' + iki(m), iki(h) + ':' + iki(m), sa24Yaz(h % 12 + 1, ogleden) + ':' + iki(m)].filter(function (x) { return x !== d; });
+  const s = secenekKur(r, d, tekilAl(yan, 3));
+  return { q: 'Öğleden ' + (ogleden ? 'SONRA' : 'ÖNCE') + ' saat ' + h + '\u2019i ' + (m === 0 ? 'tam' : m + ' geçe') + '. 24 saatlik gösterimde nasıl yazılır?',
+    gk: 's24|' + h + '.' + m + '.' + (ogleden ? 1 : 0), opts: s.opts, ans: s.ans,
+    why: 'Bir günde 24 saat vardır. Öğleden önce saatler 00\u2019dan 11\u2019e, öğleden sonra 12\u2019den 23\u2019e kadar yazılır: ' + d + '.' };
+});
+turEkle('saSure2', 'MAT.3.1.13', function (r) {
+  const b = sa5Dak(r), dk = r.pick([10, 20, 25, 35, 40, 50, 55, 65, 70, 80, 90]);
+  const son = saEkle5(b[0], b[1], dk);
+  const d = saDk(son[0], son[1]);
+  const yan = [saDk(saEkle5(b[0], b[1], dk + 10)[0], saEkle5(b[0], b[1], dk + 10)[1]),
+    saDk(saEkle5(b[0], b[1], dk - 10)[0], saEkle5(b[0], b[1], dk - 10)[1]),
+    saDk(saEkle5(b[0], b[1], dk + 60)[0], saEkle5(b[0], b[1], dk + 60)[1])].filter(function (x) { return x !== d; });
+  const s = secenekKur(r, d, tekilAl(yan, 3));
+  const sa = Math.floor(dk / 60), kalan = dk % 60;
+  return { q: 'Film saat ' + saDk(b[0], b[1]) + '\u2019de başladı ve ' + (sa ? sa + ' saat ' : '') + (kalan ? kalan + ' dakika' : '') + ' sürdü. Saat kaçta bitti?',
+    gk: 'ssr|' + b.join('.') + '|' + dk, opts: s.opts, ans: s.ans, kanit: { h: b[0], m: b[1], ek: dk },
+    why: saDk(b[0], b[1]) + ' üzerine ' + (sa ? sa + ' saat ' : '') + (kalan ? kalan + ' dakika' : '') + ' eklenir: ' + d + '.' };
+});
+turEkle('saFark', 'MAT.3.1.13', function (r) {
+  const b = sa5Dak(r), dk = r.pick([15, 20, 30, 40, 45, 50, 60, 75, 90]);
+  const son = saEkle5(b[0], b[1], dk);
+  const sa = Math.floor(dk / 60), kalan = dk % 60;
+  const d = (sa ? sa + ' saat ' : '') + (kalan ? kalan + ' dakika' : '').trim() || dk + ' dakika';
+  const yapi = function (x) { const s2 = Math.floor(x / 60), k2 = x % 60; return ((s2 ? s2 + ' saat ' : '') + (k2 ? k2 + ' dakika' : '')).trim(); };
+  const yan = [yapi(dk + 15), yapi(dk - 15), yapi(dk + 30), yapi(dk + 60)].filter(function (x) { return x && x !== d; });
+  const s = secenekKur(r, d, tekilAl(yan, 3));
+  return { q: 'Ders saat ' + saDk(b[0], b[1]) + '\u2019de başladı, ' + saDk(son[0], son[1]) + '\u2019de bitti. Ne kadar sürdü?',
+    gk: 'sfk|' + b.join('.') + '|' + dk, opts: s.opts, ans: s.ans,
+    why: 'Bitiş saatinden başlangıç saati çıkarılır: ' + saDk(son[0], son[1]) + ' \u2212 ' + saDk(b[0], b[1]) + ' = ' + d + '.' };
+});
+soruDogruYanlis('saDy', 'MAT.3.1.12', 'Saat okuma ve süre',
+  ['Kadrandaki her rakam 5 dakikadır.', 'Bir saat 60 dakikadır.', 'Bir günde 24 saat vardır.',
+   'Yarım saat 30 dakikadır.', 'Çeyrek saat 15 dakikadır.', 'Akrep saati, yelkovan dakikayı gösterir.',
+   'Öğleden sonra saat 3, 24 saatlik gösterimde 15:00\u2019tır.', 'Akrep bir günde iki tur atar.'],
+  [['Bir saat 100 dakikadır.', 'Bir saat 60 dakikadır.'],
+   ['Yelkovan saati gösterir.', 'Yelkovan dakikayı, akrep saati gösterir.'],
+   ['Çeyrek saat 25 dakikadır.', 'Çeyrek saat 15 dakikadır.'],
+   ['Bir günde 12 saat vardır.', 'Bir günde 24 saat vardır; akrep kadranda iki tur atar.']]);
+
+konu({ id: 'm3-2-10', sinif: 3, ders: 'mat', birim: 1, ad: 'Beşer beşer dakikalar: geçiyor ve var', cikti: 'MAT.3.1.12',
+  bolumler: ['Kadrandaki rakamlar dakika', 'Geçiyor', 'Var (kala)'],
+  turler: ['saBes', 'saYelkovan', 'saDy'], bolumTur: [['saYelkovan'], ['saBes'], ['saBes', 'saDy']],
+  sahneler: [
+    sSaat(0, 'Kadrandaki rakamlar dakika', [12, 0], [
+      { say: 'Merhaba! Kadranda 12 rakam var ama bunlar dakikada beşer beşer sayılır.', oku: '12 rakam · beşer beşer' },
+      { say: 'Yelkovan 1 rakamına gelince 5 dakika geçmiştir.', h: 12, m: 5, oku: '1 rakamı = 5 dakika', dij: [12, 5] },
+      { say: '2 rakamına gelince 10 dakika olur.', h: 12, m: 10, oku: '2 rakamı = 10 dakika', dij: [12, 10] },
+      { say: '6 rakamına gelince 30 dakika, yani buçuk olur.', h: 12, m: 30, oku: '6 rakamı = 30 dakika', dij: [12, 30] },
+      { say: '12\u2019ye dönünce bir saat tamamlanır.', h: 1, m: 0, oku: 'Tur tamam: 60 dakika', dij: [1, 0] }
+    ], ['Kadrandaki her rakam 5 dakikadır.', 'Rakamlar beşer dakika']),
+    sSaat(1, 'Geçiyor', [3, 5], [
+      { say: 'Yelkovan 12\u2019yi geçtiyse "geçiyor" deriz.', h: 3, m: 5, oku: 'Üçü 5 geçiyor', dij: [3, 5] },
+      { say: 'Üçü 10 geçiyor.', h: 3, m: 10, oku: 'Üçü 10 geçiyor', dij: [3, 10] },
+      { say: 'Üçü çeyrek geçiyor.', h: 3, m: 15, oku: 'Üçü çeyrek geçiyor', dij: [3, 15] },
+      { say: 'Üç buçuk.', h: 3, m: 30, oku: 'Üç buçuk', dij: [3, 30] }
+    ], ['Yelkovan sağ taraftayken "geçiyor" deriz.', 'Geçiyor']),
+    sSaat(2, 'Var (kala)', [3, 40], [
+      { say: 'Yelkovan 12\u2019ye yaklaşıyorsa "var" deriz.', h: 3, m: 40, oku: 'Dörde 20 var', dij: [3, 40] },
+      { say: 'Dörde çeyrek var.', h: 3, m: 45, oku: 'Dörde çeyrek var', dij: [3, 45] },
+      { say: 'Dörde 10 var.', h: 3, m: 50, oku: 'Dörde 10 var', dij: [3, 50] },
+      { say: 'Dörde 5 var.', h: 3, m: 55, oku: 'Dörde 5 var', dij: [3, 55] }
+    ], ['Yelkovan sol taraftayken bir sonraki saate "var" deriz.', 'Var · kala'])
+  ],
+  dene: DeneSinifla(function (r) {
+    const tur = function () {
+      const l = [];
+      r.shuffle([5, 10, 15, 20, 25]).slice(0, 3).forEach(function (m) {
+        const h = r.int(1, 12); l.push({ ad: saDk(h, m), grup: 0, neden: saDk(h, m) + ': yelkovan 12\u2019yi geçmiş, "geçiyor" denir.' });
+      });
+      r.shuffle([35, 40, 45, 50, 55]).slice(0, 3).forEach(function (m) {
+        const h = r.int(1, 12); l.push({ ad: saDk(h, m), grup: 1, neden: saDk(h, m) + ': bir sonraki saate ' + (60 - m) + ' dakika var, "var" denir.' });
+      });
+      return r.shuffle(l);
+    };
+    return [
+      { yonerge: 'Saatleri okunuşuna göre ayır.', gruplar: ['… geçiyor', '… var'], genis: true, ogeler: tur(), tebrik: 'Harika!' },
+      { yonerge: 'Bir tur daha.', gruplar: ['… geçiyor', '… var'], genis: true, ogeler: tur(), tebrik: 'Çok iyi!' },
+      { yonerge: 'Son tur!', gruplar: ['… geçiyor', '… var'], genis: true, ogeler: tur(), tebrik: 'Tebrikler!' }
+    ];
+  })
+});
+
+konu({ id: 'm3-2-11', sinif: 3, ders: 'mat', birim: 1, ad: 'Öğleden önce, öğleden sonra ve 24 saat', cikti: 'MAT.3.1.13',
+  bolumler: ['Günün bölümleri', '24 saatlik gösterim', 'Hangi saat?'],
+  turler: ['sa24', 'saBesDij', 'saDy'], bolumTur: [['sa24'], ['sa24'], ['saBesDij', 'saDy']],
+  sahneler: [
+    sResim(0, 'Günün bölümleri', [
+      ['Gün gece yarısında başlar: 00:00.', '🌙', 'Gece yarısı', '00:00'],
+      ['Sabah güneş doğar, okul başlar.', '🌅', 'Sabah', '07:00'],
+      ['Öğlen güneş tam tepededir: 12:00.', '☀️', 'Öğle', '12:00'],
+      ['Akşam güneş batar, gün biter.', '🌇', 'Akşam', '19:00']
+    ], ['Bir gün 24 saattir: gece yarısından gece yarısına.', 'Günün bölümleri']),
+    sSaat(1, '24 saatlik gösterim', [9, 0], [
+      { say: 'Akrepli saat günde iki tur atar, bu yüzden 9 iki kez görünür.', h: 9, m: 0, oku: 'Sabah 9 → 09:00', dij: [9, 0] },
+      { say: 'Sabahki 9, 24 saatlik gösterimde 09:00\u2019dır.', oku: 'Öğleden önce: 09:00' },
+      { say: 'Akşamki 9 ise 21:00 olur.', oku: 'Öğleden sonra: 21:00' },
+      { say: 'Öğleden sonraki saate 12 eklenir.', oku: '9 + 12 = 21' }
+    ], ['Öğleden sonraki saatlere 12 eklenerek 24 saatlik gösterim bulunur.', '24 saat']),
+    sIki(2, 'Öğleden önce mi, sonra mı?', 'Öğleden önce', 'Öğleden sonra', [
+      ['Saatleri ayıralım.', null, null, 'Önce / sonra'],
+      ['07:30 kahvaltı.', 0, '07:30'],
+      ['14:00 ders.', 1, '14:00'],
+      ['09:15 okul.', 0, '09:15'],
+      ['18:45 akşam yemeği.', 1, '18:45'],
+      ['11:00 teneffüs.', 0, '11:00'],
+      ['21:30 uyku.', 1, '21:30']
+    ], ['12:00\u2019den önce öğleden önce, sonra öğleden sonradır.', 'Öğleden önce · sonra'])
+  ],
+  dene: DeneSinifla(function (r) {
+    const tur = function () {
+      const l = [];
+      r.shuffle(['06:30', '07:45', '08:00', '09:15', '10:20', '11:50']).slice(0, 3)
+        .forEach(function (x) { l.push({ ad: x, grup: 0, neden: x + ' saati 12:00\u2019den önce: öğleden öncedir.' }); });
+      r.shuffle(['13:10', '15:30', '17:00', '19:45', '20:15', '22:00']).slice(0, 3)
+        .forEach(function (x) { l.push({ ad: x, grup: 1, neden: x + ' saati 12:00\u2019den sonra: öğleden sonradır.' }); });
+      return r.shuffle(l);
+    };
+    return [
+      { yonerge: 'Saatleri günün bölümüne göre ayır.', gruplar: ['Öğleden önce', 'Öğleden sonra'], genis: true, ogeler: tur(), tebrik: 'Harika!' },
+      { yonerge: 'Bir tur daha.', gruplar: ['Öğleden önce', 'Öğleden sonra'], genis: true, ogeler: tur(), tebrik: 'Çok iyi!' },
+      { yonerge: 'Son tur!', gruplar: ['Öğleden önce', 'Öğleden sonra'], genis: true, ogeler: tur(), tebrik: 'Tebrikler!' }
+    ];
+  })
+});
+
+konu({ id: 'm3-2-12', sinif: 3, ders: 'mat', birim: 1, ad: 'Ne kadar sürdü? Süre hesabı', cikti: 'MAT.3.1.13',
+  bolumler: ['Başlangıç ve bitiş', 'Süreyi bulalım', 'Bitişi bulalım'],
+  turler: ['saFark', 'saSure2', 'saDy'], bolumTur: [['saFark'], ['saFark'], ['saSure2', 'saDy']],
+  sahneler: [
+    sSaat(0, 'Başlangıç ve bitiş', [9, 0], [
+      { say: 'Ders saat 9\u2019da başladı.', h: 9, m: 0, oku: 'Başlangıç: 09:00', dij: [9, 0] },
+      { say: 'Yelkovan ilerliyor…', h: 9, m: 20, oku: '20 dakika geçti', dij: [9, 20] },
+      { say: 'Ders 09:40\u2019ta bitti.', h: 9, m: 40, oku: 'Bitiş: 09:40', dij: [9, 40] },
+      { say: 'Ders 40 dakika sürdü.', oku: 'Süre: 40 dakika' }
+    ], ['Süre, bitiş saati ile başlangıç saati arasındaki farktır.', 'Süre nedir']),
+    sSira(1, 'Süreyi bulalım', [
+      ['Başlangıç saatini yaz: 10:15.', '1️⃣', 'Başlangıç', '10:15'],
+      ['Bitiş saatini yaz: 11:00.', '2️⃣', 'Bitiş', '11:00'],
+      ['Önce saatleri çıkar: 11 \u2212 10 = 1 saat.', '3️⃣', 'Saat farkı', '1 saat'],
+      ['Sonra dakikaları düzelt: 1 saat \u2212 15 dakika = 45 dakika.', '4️⃣', 'Sonuç', '45 dakika']
+    ], ['Süre bulurken önce saatler, sonra dakikalar karşılaştırılır.', 'Süre hesabı']),
+    sSira(2, 'Bitişi bulalım', [
+      ['Başlangıç: 14:30.', '1️⃣', 'Başlangıç', '14:30'],
+      ['Süre: 1 saat 20 dakika.', '2️⃣', 'Süre', '1 sa 20 dk'],
+      ['Önce saati ekle: 14:30 + 1 saat = 15:30.', '3️⃣', 'Saat ekle', '15:30'],
+      ['Sonra dakikayı ekle: 15:30 + 20 = 15:50.', '4️⃣', 'Bitiş', '15:50']
+    ], ['Bitiş saati için önce saat, sonra dakika eklenir.', 'Bitişi bulma'])
+  ],
+  dene: DeneSinifla(function (r) {
+    const tur = function () {
+      const l = [];
+      r.shuffle([[ '09:00 → 09:30', '30 dakika'], ['10:00 → 10:45', '45 dakika'], ['13:00 → 13:15', '15 dakika'], ['16:00 → 16:20', '20 dakika']]).slice(0, 3)
+        .forEach(function (x) { l.push({ ad: x[0], grup: 0, neden: x[0] + ' arası ' + x[1] + ', bir saatten kısadır.' }); });
+      r.shuffle([['09:00 → 11:00', '2 saat'], ['14:00 → 16:30', '2,5 saat'], ['08:00 → 10:15', '2 saat 15 dakika'], ['12:00 → 13:30', '1,5 saat']]).slice(0, 3)
+        .forEach(function (x) { l.push({ ad: x[0], grup: 1, neden: x[0] + ' arası ' + x[1] + ', bir saatten uzundur.' }); });
+      return r.shuffle(l);
+    };
+    return [
+      { yonerge: 'Süreleri uzunluğuna göre ayır.', gruplar: ['Bir saatten kısa', 'Bir saatten uzun'], genis: true, ogeler: tur(), tebrik: 'Harika!' },
+      { yonerge: 'Bir tur daha.', gruplar: ['Bir saatten kısa', 'Bir saatten uzun'], genis: true, ogeler: tur(), tebrik: 'Çok iyi!' },
+      { yonerge: 'Son tur!', gruplar: ['Bir saatten kısa', 'Bir saatten uzun'], genis: true, ogeler: tur(), tebrik: 'Tebrikler!' }
+    ];
+  })
+});
+
 /* ===== 4. sınıf Matematik · 1. Ünite: Doğal Sayılar ===== */
 BIRIM['4|mat'] = ['1. Ünite: Doğal Sayılar', '2. Ünite: Toplama ve Çıkarma', '3. Ünite: Çarpma ve Bölme',
   '4. Ünite: Kesirler', '5. Ünite: Geometri', '6. Ünite: Ölçme ve Veri'];
@@ -17364,6 +18146,250 @@ konu({ id: 'm4-6-3', sinif: 4, ders: 'mat', birim: 5, ad: 'Veri toplama ve sütu
       return { yonerge: 'Grafiği yorumla.', soru: gun.map(function (g, i) { return g + ': ' + v[i]; }).join(' · ') + ' — Toplam kaçtır?',
         cevap: toplam, ipucu: 'Bütün değerleri topla.', tebrik: v.join(' + ') + ' = ' + toplam };
     });
+  })
+});
+
+/* ===== 4. sınıf Matematik · Roma rakamları, ayrıntılı (MAT.4.1.5) ===== */
+
+const RM_SEMBOL = [['I', 1], ['V', 5], ['X', 10], ['L', 50], ['C', 100], ['D', 500], ['M', 1000]];
+const RM_DEGER = { I: 1, V: 5, X: 10, L: 50, C: 100, D: 500, M: 1000 };
+/* sayıyı Roma rakamına çevir */
+function rmYaz(n) {
+  const t = [[1000, 'M'], [900, 'CM'], [500, 'D'], [400, 'CD'], [100, 'C'], [90, 'XC'], [50, 'L'], [40, 'XL'],
+    [10, 'X'], [9, 'IX'], [5, 'V'], [4, 'IV'], [1, 'I']];
+  let s = '';
+  t.forEach(function (x) { while (n >= x[0]) { s += x[1]; n -= x[0]; } });
+  return s;
+}
+function rmOku(s) {
+  let t = 0;
+  for (let i = 0; i < s.length; i++) {
+    const d = RM_DEGER[s[i]], e = RM_DEGER[s[i + 1]] || 0;
+    t += d < e ? -d : d;
+  }
+  return t;
+}
+/* yazılışın hangi kuralla kurulduğunu anlatan açıklama */
+function rmNeden(n) {
+  const s = rmYaz(n), par = s.match(/CM|CD|XC|XL|IX|IV|M|D|C|L|X|V|I/g) || [];
+  const anlat = par.map(function (p) {
+    if (p.length === 2) return p + ' = ' + rmOku(p) + ' (küçük sembol solda, çıkarılır)';
+    return p + ' = ' + RM_DEGER[p];
+  });
+  return s + ' = ' + anlat.join(' + ').replace(/\+ ([A-Z]{2} =)/g, '+ $1') + ' = ' + n;
+}
+const RM_KURAL = [
+  ['I, X, C ve M en çok üç kez yan yana yazılır', 'III = 3, XXX = 30 yazılabilir ama IIII yazılmaz.'],
+  ['V, L ve D hiç tekrar edilmez', 'VV yazılmaz; onun yerine X yazılır.'],
+  ['Küçük sembol büyüğün sağındaysa eklenir', 'VI = 5 + 1 = 6'],
+  ['Küçük sembol büyüğün solundaysa çıkarılır', 'IV = 5 \u2212 1 = 4'],
+  ['Yalnız I, X ve C çıkarma için kullanılır', 'IX = 9, XL = 40, CD = 400'],
+  ['I yalnız V ve X\u2019ten çıkarılır', 'IV = 4, IX = 9; IL yazılmaz'],
+  ['X yalnız L ve C\u2019den çıkarılır', 'XL = 40, XC = 90'],
+  ['C yalnız D ve M\u2019den çıkarılır', 'CD = 400, CM = 900']
+];
+const RM_KULLANIM = [
+  ['saat kadranı', 'I, II, III ... XII olarak yazılır', 'Eski saatlerde rakamlar Roma rakamıyla yazılır.'],
+  ['yüzyıllar', 'XX. yüzyıl gibi', '1900-1999 arası XX. yüzyıldır.'],
+  ['kitap bölümleri', 'I. Bölüm, II. Bölüm', 'Kitapların ön bölümleri Roma rakamıyla numaralanır.'],
+  ['padişah ve kral adları', 'II. Mehmet, XIV. Louis', 'Aynı adı taşıyanlar sırayla numaralanır.'],
+  ['anıt ve binalardaki tarihler', 'MCMXXIII gibi', 'Eski binaların yapım tarihi böyle yazılır.'],
+  ['sınıf ve kurul numaraları', 'IV. sınıf gibi', 'Resmî belgelerde sıra bildirmek için kullanılır.'],
+  ['olimpiyat sayıları', 'XXXII. Olimpiyat', 'Olimpiyatlar Roma rakamıyla sayılır.'],
+  ['madde ve fıkra numaraları', 'I. madde', 'Kanun metinlerinde sıra gösterir.']
+];
+
+turEkle('rmOku', 'MAT.4.1.5', function (r) {
+  const n = r.int(1, 39), d = rmYaz(n);
+  const yan = tekilAl(r.shuffle([n + 1, n - 1, n + 5, n - 5, n + 10, n + 4].filter(function (x) { return x > 0 && x !== n; })).map(String), 3);
+  const s = secenekKur(r, String(n), yan);
+  return { q: 'Roma rakamıyla yazılmış ' + d + ' hangi sayıdır?', gk: 'rmo|' + n, opts: s.opts, ans: s.ans, why: rmNeden(n) + '.' };
+});
+turEkle('rmYaz', 'MAT.4.1.5', function (r) {
+  const n = r.int(1, 39), d = rmYaz(n);
+  const yan = tekilAl(r.shuffle([n + 1, n - 1, n + 4, n + 5, n - 4].filter(function (x) { return x > 0 && x !== n; })).map(rmYaz), 3);
+  const s = secenekKur(r, d, yan);
+  return { q: n + ' sayısı Roma rakamıyla nasıl yazılır?', gk: 'rmy|' + n, opts: s.opts, ans: s.ans, why: rmNeden(n) + '.' };
+});
+turEkle('rmBuyuk', 'MAT.4.1.5', function (r) {
+  const n = r.pick([40, 45, 49, 50, 60, 70, 80, 90, 95, 99, 100, 150, 200, 400, 500, 900, 1000, 1500, 1900, 2000]);
+  const d = rmYaz(n);
+  const yan = tekilAl(r.shuffle([n + 10, n - 10, n + 50, n + 100, n - 100].filter(function (x) { return x > 0 && x !== n; })).map(rmYaz), 3);
+  const s = secenekKur(r, d, yan);
+  return { q: n + ' sayısı Roma rakamıyla nasıl yazılır?', gk: 'rmb|' + n, opts: s.opts, ans: s.ans,
+    why: rmNeden(n) + '. (L = 50, C = 100, D = 500, M = 1000)' };
+});
+turEkle('rmSembol', 'MAT.4.1.5', function (r) {
+  const x = r.pick(RM_SEMBOL), sor = r() < 0.5;
+  if (sor) {
+    const yan = tekilAl(r.shuffle(RM_SEMBOL.filter(function (y) { return y[0] !== x[0]; })).map(function (y) { return String(y[1]); }), 3);
+    const s = secenekKur(r, String(x[1]), yan);
+    return { q: 'Roma rakamlarında ' + x[0] + ' sembolü hangi sayıyı gösterir?', gk: 'rms|' + x[0], opts: s.opts, ans: s.ans,
+      why: x[0] + ' sembolü ' + x[1] + ' demektir. (I=1, V=5, X=10, L=50, C=100, D=500, M=1000)' };
+  }
+  const yan = tekilAl(r.shuffle(RM_SEMBOL.filter(function (y) { return y[1] !== x[1]; })).map(function (y) { return y[0]; }), 3);
+  const s = secenekKur(r, x[0], yan);
+  return { q: x[1] + ' sayısı hangi Roma sembolüyle gösterilir?', gk: 'rms2|' + x[1], opts: s.opts, ans: s.ans,
+    why: x[1] + ' sayısı ' + x[0] + ' sembolüyle gösterilir.' };
+});
+turEkle('rmKural', 'MAT.4.1.5', function (r) {
+  const x = r.pick(RM_KURAL);
+  const yan = tekilAl(r.shuffle(RM_KURAL.filter(function (k) { return k[0] !== x[0]; })).map(function (k) { return k[0]; }), 3);
+  const s = secenekKur(r, x[0], yan);
+  return { q: '"' + x[1] + '" örneği hangi kuralı anlatır?', gk: 'rmk|' + x[0], opts: s.opts, ans: s.ans, uzun: true,
+    why: x[0] + '. Örnek: ' + x[1] };
+});
+turEkle('rmYanlis', 'MAT.4.1.5', function (r) {
+  const bozuk = [['IIII', 'IV', 'I en çok üç kez yan yana yazılır'], ['VV', 'X', 'V hiç tekrar edilmez'],
+    ['IC', 'XCIX', 'I yalnız V ve X\u2019ten çıkarılır'], ['XXXX', 'XL', 'X en çok üç kez yan yana yazılır'],
+    ['LL', 'C', 'L hiç tekrar edilmez'], ['VX', 'V', 'V çıkarma için kullanılmaz'],
+    ['IL', 'XLIX', 'I yalnız V ve X\u2019ten çıkarılır'], ['DD', 'M', 'D hiç tekrar edilmez']];
+  const x = r.pick(bozuk);
+  const yan = tekilAl(r.shuffle(bozuk.filter(function (b) { return b[0] !== x[0]; })).map(function (b) { return b[1]; }), 3);
+  const s = secenekKur(r, x[1], yan);
+  return { q: '"' + x[0] + '" yazılışı yanlıştır. Doğrusu hangisidir?', gk: 'rmn|' + x[0], opts: s.opts, ans: s.ans,
+    why: x[2] + '. Doğru yazılış: ' + x[1] + ' (' + rmOku(x[1]) + ').' };
+});
+turEkle('rmKullan', 'MAT.4.1.5', function (r) {
+  const x = r.pick(RM_KULLANIM);
+  const yan = tekilAl(r.shuffle(RM_KULLANIM.filter(function (k) { return k[0] !== x[0]; })).map(function (k) { return k[0]; }), 3);
+  const s = secenekKur(r, x[0], yan);
+  return { q: 'Roma rakamları "' + x[1] + '" biçiminde nerede kullanılır?', gk: 'rmu|' + x[0], opts: s.opts, ans: s.ans, why: x[2] };
+});
+turEkle('rmYuzyil', 'MAT.4.1.5', function (r) {
+  const yil = r.int(1, 21) * 100 - r.int(0, 99), yy = Math.floor((yil - 1) / 100) + 1;
+  const d = rmYaz(yy) + '. yüzyıl';
+  const yan = tekilAl(r.shuffle([yy + 1, yy - 1, yy + 2].filter(function (x) { return x > 0; })).map(function (x) { return rmYaz(x) + '. yüzyıl'; }), 3);
+  const s = secenekKur(r, d, yan);
+  return { q: yil + ' yılı hangi yüzyıldadır?', gk: 'rmyy|' + yy, opts: s.opts, ans: s.ans,
+    why: 'Yüzyıl bulmak için yıl 100\u2019e bölünür ve kalan varsa bir artırılır: ' + yil + ' → ' + yy + '. yüzyıl = ' + rmYaz(yy) + '.' };
+});
+soruDogruYanlis('rmDy', 'MAT.4.1.5', 'Roma rakamları',
+  ['I sembolü 1 sayısını gösterir.', 'V sembolü 5 sayısını gösterir.', 'X sembolü 10 sayısını gösterir.',
+   'IV sayısı 4\u2019tür.', 'IX sayısı 9\u2019dur.', 'L sembolü 50 sayısını gösterir.',
+   'C sembolü 100 sayısını gösterir.', 'M sembolü 1000 sayısını gösterir.', 'Küçük sembol solda ise çıkarılır.'],
+  [['IIII yazılışı doğrudur.', 'I en çok üç kez yan yana yazılır; 4 sayısı IV biçiminde yazılır.'],
+   ['V sembolü iki kez yan yana yazılabilir.', 'V, L ve D hiç tekrar edilmez.'],
+   ['VI sayısı 4\u2019tür.', 'VI = 5 + 1 = 6\u2019dır; 4 sayısı IV\u2019tür.'],
+   ['Roma rakamlarında sıfır vardır.', 'Roma rakamlarında sıfır sembolü yoktur.'],
+   ['XC sayısı 110\u2019dur.', 'XC = 100 \u2212 10 = 90\u2019dır.']]);
+
+konu({ id: 'm4-1-6', sinif: 4, ders: 'mat', birim: 0, ad: 'Roma rakamları: semboller ve 1-39', cikti: 'MAT.4.1.5',
+  bolumler: ['Semboller', 'Birden ona', 'On\u2019dan otuz dokuza'],
+  turler: ['rmSembol', 'rmOku', 'rmYaz', 'rmDy'], bolumTur: [['rmSembol'], ['rmOku', 'rmYaz'], ['rmOku', 'rmYaz', 'rmDy']],
+  sahneler: [
+    sResim(0, 'Semboller', [
+      ['Merhaba! Roma rakamları harflerle yazılır.', '🏛️', 'Roma rakamı', 'Harflerle'],
+      ['I bir, V beş, X on demektir.', '🔢', 'I · V · X', '1 · 5 · 10'],
+      ['L elli, C yüz demektir.', '💯', 'L · C', '50 · 100'],
+      ['D beş yüz, M bin demektir.', '🏺', 'D · M', '500 · 1000']
+    ], ['Yedi sembol vardır: I, V, X, L, C, D, M.', 'Roma sembolleri']),
+    sSira(1, 'Birden ona', [
+      ['I, II, III: I sembolü üç kez yazılabilir.', '1️⃣', 'I-III', '1 · 2 · 3'],
+      ['IV: I soldaysa çıkarılır, 5 \u2212 1 = 4.', '2️⃣', 'IV', '4'],
+      ['V, VI, VII, VIII: I sağda ise eklenir.', '3️⃣', 'V-VIII', '5-8'],
+      ['IX: 10 \u2212 1 = 9.', '4️⃣', 'IX', '9'],
+      ['X: on.', '5️⃣', 'X', '10']
+    ], ['Küçük sembol solda çıkarılır, sağda eklenir.', '1\u2019den 10\u2019a']),
+    sResim(2, 'On\u2019dan otuz dokuza', [
+      ['XI = 11, XII = 12, XIII = 13.', '🕐', 'XI-XIII', '11-13'],
+      ['XIV = 14, XV = 15, XIX = 19.', '🕑', 'XIV · XIX', '14 · 19'],
+      ['XX = 20, XXX = 30.', '🕒', 'XX · XXX', '20 · 30'],
+      ['XXXIX = 39: X üç kez, sonra IX.', '🕓', 'XXXIX', '39']
+    ], ['Onlar X ile, birler sağa yazılarak gösterilir.', '10-39'])
+  ],
+  dene: DeneSinifla(function (r) {
+    const tur = function () {
+      const l = [];
+      r.shuffle([1, 2, 3, 5, 6, 7, 8, 10]).slice(0, 3).forEach(function (n) { l.push({ ad: rmYaz(n), grup: 0, neden: rmYaz(n) + ' = ' + n + ': semboller toplanarak yazılmıştır.' }); });
+      r.shuffle([4, 9, 14, 19, 24, 29]).slice(0, 3).forEach(function (n) { l.push({ ad: rmYaz(n), grup: 1, neden: rmYaz(n) + ' = ' + n + ': küçük sembol solda olduğu için çıkarma yapılmıştır.' }); });
+      return r.shuffle(l);
+    };
+    return [
+      { yonerge: 'Roma rakamlarını yazılış kuralına göre ayır.', gruplar: ['Toplama ile', 'Çıkarma ile'], genis: true, ogeler: tur(), tebrik: 'Harika!' },
+      { yonerge: 'Bir tur daha.', gruplar: ['Toplama ile', 'Çıkarma ile'], genis: true, ogeler: tur(), tebrik: 'Çok iyi!' },
+      { yonerge: 'Son tur!', gruplar: ['Toplama ile', 'Çıkarma ile'], genis: true, ogeler: tur(), tebrik: 'Tebrikler!' }
+    ];
+  })
+});
+
+konu({ id: 'm4-1-7', sinif: 4, ders: 'mat', birim: 0, ad: 'Roma rakamlarının yazım kuralları', cikti: 'MAT.4.1.5',
+  bolumler: ['Tekrar kuralı', 'Toplama ve çıkarma', 'Yanlışı düzelt'],
+  turler: ['rmKural', 'rmYanlis', 'rmDy'], bolumTur: [['rmKural'], ['rmKural'], ['rmYanlis', 'rmDy']],
+  sahneler: [
+    sResim(0, 'Tekrar kuralı', [
+      ['I, X, C ve M en çok üç kez yan yana yazılır.', '3️⃣', 'En çok üç', 'I X C M'],
+      ['III = 3 doğrudur ama IIII yazılmaz.', '✅', 'III', 'Doğru'],
+      ['V, L ve D hiç tekrar edilmez.', '🚫', 'V L D', 'Tekrar yok'],
+      ['VV yazılmaz, yerine X yazılır.', '➡️', 'VV yerine X', '10']
+    ], ['I, X, C, M en çok üç kez tekrar eder; V, L, D hiç tekrar etmez.', 'Tekrar kuralı']),
+    sIki(1, 'Toplanır mı, çıkarılır mı?', 'Toplanır', 'Çıkarılır', [
+      ['Yazılışlara bakalım.', null, null, 'Toplama / çıkarma'],
+      ['VI (I sağda).', 0, 'VI'],
+      ['IV (I solda).', 1, 'IV'],
+      ['XI (I sağda).', 0, 'XI'],
+      ['IX (I solda).', 1, 'IX'],
+      ['LX (X sağda).', 0, 'LX'],
+      ['XL (X solda).', 1, 'XL']
+    ], ['Küçük sembol sağdaysa eklenir, soldaysa çıkarılır.', 'Toplama · çıkarma']),
+    sResim(2, 'Yanlışı düzelt', [
+      ['IIII yanlıştır, doğrusu IV\u2019tür.', '❌', 'IIII → IV', '4'],
+      ['VV yanlıştır, doğrusu X\u2019tir.', '❌', 'VV → X', '10'],
+      ['IC yanlıştır, doğrusu XCIX\u2019tur.', '❌', 'IC → XCIX', '99'],
+      ['I yalnız V ve X\u2019ten çıkarılır.', 'ℹ️', 'Kural', 'IV · IX']
+    ], ['Çıkarma yalnız I, X ve C ile yapılır.', 'Yanlışı düzeltme'])
+  ],
+  dene: DeneSinifla(function (r) {
+    const tur = function () {
+      const l = [];
+      r.shuffle(['IV', 'IX', 'XL', 'XC', 'CD', 'CM']).slice(0, 3).forEach(function (s) { l.push({ ad: s, grup: 0, neden: s + ' = ' + rmOku(s) + ': doğru yazılmıştır.' }); });
+      r.shuffle(['IIII', 'VV', 'IC', 'XXXX', 'LL', 'IL']).slice(0, 3).forEach(function (s) { l.push({ ad: s, grup: 1, neden: s + ' kurallara aykırıdır.' }); });
+      return r.shuffle(l);
+    };
+    return [
+      { yonerge: 'Yazılışları doğru ve yanlış olarak ayır.', gruplar: ['Doğru', 'Yanlış'], genis: true, ogeler: tur(), tebrik: 'Harika!' },
+      { yonerge: 'Bir tur daha.', gruplar: ['Doğru', 'Yanlış'], genis: true, ogeler: tur(), tebrik: 'Çok iyi!' },
+      { yonerge: 'Son tur!', gruplar: ['Doğru', 'Yanlış'], genis: true, ogeler: tur(), tebrik: 'Tebrikler!' }
+    ];
+  })
+});
+
+konu({ id: 'm4-1-8', sinif: 4, ders: 'mat', birim: 0, ad: 'Büyük sayılar ve günlük hayatta Roma rakamları', cikti: 'MAT.4.1.5',
+  bolumler: ['L, C, D, M', 'Yüzyıllar', 'Nerede kullanılır?'],
+  turler: ['rmBuyuk', 'rmYuzyil', 'rmKullan', 'rmDy'], bolumTur: [['rmBuyuk'], ['rmYuzyil'], ['rmKullan', 'rmDy']],
+  sahneler: [
+    sSira(0, 'L, C, D, M', [
+      ['XL = 40: X solda, 50 \u2212 10.', '1️⃣', 'XL', '40'],
+      ['L = 50, LX = 60.', '2️⃣', 'L · LX', '50 · 60'],
+      ['XC = 90, C = 100.', '3️⃣', 'XC · C', '90 · 100'],
+      ['CD = 400, D = 500, CM = 900.', '4️⃣', 'CD · D · CM', '400 · 500 · 900'],
+      ['M = 1000, MM = 2000.', '5️⃣', 'M · MM', '1000 · 2000']
+    ], ['Büyük sayılarda da aynı toplama ve çıkarma kuralı işler.', 'Büyük semboller']),
+    sResim(1, 'Yüzyıllar', [
+      ['1923 yılı XX. yüzyıldadır.', '📜', '1923', 'XX. yüzyıl'],
+      ['Yüzyıl bulmak için yıl 100\u2019e bölünür.', '➗', 'Bölme', '1923 ÷ 100'],
+      ['Kalan varsa bir artırılır: 19 + 1 = 20.', '➕', 'Artır', '20'],
+      ['Yirmi, Roma rakamıyla XX\u2019dir.', '🏛️', 'XX', '20']
+    ], ['Yıl 100\u2019e bölünür, kalan varsa bir artırılır.', 'Yüzyıl bulma']),
+    sResim(2, 'Nerede kullanılır?', [
+      ['Saat kadranlarında I, II, III … XII.', '🕰️', 'Saat', 'Kadran'],
+      ['Kitap bölümlerinde I. Bölüm, II. Bölüm.', '📖', 'Kitap', 'Bölüm'],
+      ['Padişah ve kral adlarında II. Mehmet.', '👑', 'Ad', 'Sıra'],
+      ['Anıt ve binalardaki yapım tarihlerinde.', '🏛️', 'Tarih', 'Anıt']
+    ], ['Roma rakamları bugün de sıra bildirmek için kullanılır.', 'Kullanım alanları'])
+  ],
+  dene: DeneSinifla(function (r) {
+    const tur = function () {
+      const l = [];
+      r.shuffle([40, 50, 60, 90, 100]).slice(0, 3).forEach(function (n) { l.push({ ad: rmYaz(n), grup: 0, neden: rmYaz(n) + ' = ' + n + ': yüzden küçük ya da yüze eşittir.' }); });
+      r.shuffle([400, 500, 900, 1000, 1500, 2000]).slice(0, 3).forEach(function (n) { l.push({ ad: rmYaz(n), grup: 1, neden: rmYaz(n) + ' = ' + n + ': yüzden büyüktür.' }); });
+      return r.shuffle(l);
+    };
+    return [
+      { yonerge: 'Roma rakamlarını büyüklüğüne göre ayır.', gruplar: ['100 ve altı', '100\u2019den büyük'], genis: true, ogeler: tur(), tebrik: 'Harika!' },
+      { yonerge: 'Bir tur daha.', gruplar: ['100 ve altı', '100\u2019den büyük'], genis: true, ogeler: tur(), tebrik: 'Çok iyi!' },
+      { yonerge: 'Son tur!', gruplar: ['100 ve altı', '100\u2019den büyük'], genis: true, ogeler: tur(), tebrik: 'Tebrikler!' }
+    ];
   })
 });
 
@@ -21858,6 +22884,306 @@ konu({ id: 't4-8-1', sinif: 4, ders: 'tur', birim: 7, ad: 'Metni özetleyelim, h
       return { yonerge: 'Bu metnin özeti hangisidir?', soru: x[0], secenekler: sec, dogru: sec.indexOf(x[1]), uzun: true,
         ipucu: 'Ana düşünceyi bul.', tebrik: 'Özet: ' + x[1] };
     });
+  })
+});
+
+/* ===== 4. sınıf Türkçe · ek konular (dil bilgisi ve anlam) ===== */
+
+const T4_ESANLAM = [
+  ['ak', 'beyaz'], ['kara', 'siyah'], ['yöre', 'bölge'], ['konuk', 'misafir'], ['armağan', 'hediye'],
+  ['okul', 'mektep'], ['kent', 'şehir'], ['öykü', 'hikâye'], ['sınav', 'imtihan'], ['anı', 'hatıra'],
+  ['yanıt', 'cevap'], ['soru', 'sual'], ['ulus', 'millet'], ['yapıt', 'eser'], ['özgür', 'hür'],
+  ['güç', 'kuvvet'], ['tutsak', 'esir'], ['yaşam', 'hayat'], ['kıvanç', 'gurur'], ['vatan', 'yurt']
+];
+const T4_ZITANLAM = [
+  ['uzun', 'kısa'], ['açık', 'kapalı'], ['sıcak', 'soğuk'], ['güzel', 'çirkin'], ['hızlı', 'yavaş'],
+  ['kalın', 'ince'], ['zengin', 'yoksul'], ['dolu', 'boş'], ['ileri', 'geri'], ['aydınlık', 'karanlık'],
+  ['sevinç', 'üzüntü'], ['doğru', 'yanlış'], ['erken', 'geç'], ['kolay', 'zor'], ['temiz', 'kirli'],
+  ['yukarı', 'aşağı'], ['savaş', 'barış'], ['gülmek', 'ağlamak'], ['almak', 'vermek'], ['gitmek', 'gelmek']
+];
+const T4_ESSESLI = [
+  ['yüz', 'sayı olan yüz', 'surat olan yüz', 'suda yüzmek'], ['gül', 'çiçek olan gül', 'gülmek eylemi', ''],
+  ['kaz', 'kuş olan kaz', 'toprağı kazmak', ''], ['dolu', 'içi dolu olan', 'yağan dolu tanesi', ''],
+  ['yaz', 'mevsim olan yaz', 'yazı yazmak', ''], ['el', 'organ olan el', 'yabancı anlamında el', ''],
+  ['bin', 'sayı olan bin', 'ata binmek', ''], ['çay', 'içecek olan çay', 'küçük akarsu', ''],
+  ['ben', 'kişi olan ben', 'tendeki ben', ''], ['kır', 'kırmak eylemi', 'kırsal alan', 'kır saç rengi']
+];
+const T4_DEYIM = [
+  ['göz atmak', 'kısaca bakmak'], ['kulak kesilmek', 'dikkatle dinlemek'], ['el atmak', 'bir işe başlamak'],
+  ['ağzı kulaklarına varmak', 'çok sevinmek'], ['burnu havada olmak', 'kibirli davranmak'], ['eli boş dönmek', 'bir şey elde edemeden dönmek'],
+  ['dört gözle beklemek', 'büyük istekle beklemek'], ['pabucu dama atılmak', 'değerini yitirmek'], ['ağzından kaçırmak', 'istemeden söylemek'],
+  ['gözden düşmek', 'değerini kaybetmek'], ['kafa yormak', 'uzun uzun düşünmek'], ['etekleri zil çalmak', 'çok sevinmek'],
+  ['iki ayağını bir pabuca sokmak', 'acele ettirmek'], ['can kulağıyla dinlemek', 'çok dikkatli dinlemek'], ['kolları sıvamak', 'işe girişmek']
+];
+const T4_ATASOZU = [
+  ['Damlaya damlaya göl olur', 'Küçük birikimler zamanla büyür.'],
+  ['Sakla samanı gelir zamanı', 'Bir şey işe yaramaz görünse de saklanmalıdır.'],
+  ['Ağaç yaşken eğilir', 'Eğitim küçük yaşta verilir.'],
+  ['Bir elin nesi var, iki elin sesi var', 'Birlikte çalışmak daha verimlidir.'],
+  ['Söz gümüşse sükût altındır', 'Kimi zaman susmak konuşmaktan iyidir.'],
+  ['İşleyen demir ışıldar', 'Çalışan kişi gelişir.'],
+  ['Ayağını yorganına göre uzat', 'Gücüne göre harcama yap.'],
+  ['Gülme komşuna gelir başına', 'Başkasının hâline gülünmez.'],
+  ['Acele işe şeytan karışır', 'Acele edilince hata yapılır.'],
+  ['Dost kara günde belli olur', 'Gerçek dost zor zamanda yardıma gelir.'],
+  ['Ne ekersen onu biçersin', 'Yaptığının karşılığını alırsın.'],
+  ['Bugünün işini yarına bırakma', 'İşler zamanında yapılmalıdır.']
+];
+const T4_NOKTALAMA = [
+  ['nokta (.)', 'tamamlanmış cümlenin sonuna konur', 'Okula gittim.'],
+  ['virgül (,)', 'eş görevli sözcükleri ayırır', 'Elma, armut ve kiraz aldım.'],
+  ['soru işareti (?)', 'soru cümlesinin sonuna konur', 'Nereye gidiyorsun?'],
+  ['ünlem (!)', 'sevinç, korku ve seslenme bildirir', 'Ne güzel bir gün!'],
+  ['iki nokta (:)', 'açıklama ya da örnek öncesinde kullanılır', 'Şunları aldım: defter, kalem.'],
+  ['tırnak işareti (" ")', 'başkasının sözünü gösterir', 'Öğretmen "Sessiz olun." dedi.'],
+  ['kesme işareti (\u2019)', 'özel adlara gelen ekleri ayırır', 'Ankara\u2019ya gittik.'],
+  ['noktalı virgül (;)', 'birbirine bağlı cümleleri ayırır', 'Çok çalıştı; başardı.']
+];
+const T4_YAZIM = [
+  ['herkes', 'herkez'], ['yalnız', 'yanlız'], ['şoför', 'şöför'], ['yanlış', 'yalnış'],
+  ['kibrit', 'kirbit'], ['sürpriz', 'süpriz'], ['kılavuz', 'klavuz'], ['eşofman', 'eşortman'],
+  ['makine', 'makina'], ['traş', 'tıraş'], ['dinozor', 'dinazor'], ['orijinal', 'orjinal'],
+  ['tabii', 'tabi'], ['hiçbir', 'hiç bir'], ['birçok', 'bir çok'], ['her şey', 'herşey']
+];
+
+turEkle('t4EsAnlam', 'T.4.3.5', function (r) {
+  const x = r.pick(T4_ESANLAM), ters = r() < 0.5;
+  const sor = ters ? x[1] : x[0], dogru = ters ? x[0] : x[1];
+  const yan = tekilAl(r.shuffle(T4_ESANLAM.filter(function (e) { return e[0] !== x[0]; })).map(function (e) { return ters ? e[0] : e[1]; }), 3);
+  const s = secenekKur(r, dogru, yan);
+  return { q: '"' + sor + '" sözcüğünün eş anlamlısı hangisidir?', gk: 't4ea|' + x[0] + '|' + (ters ? 1 : 0), opts: s.opts, ans: s.ans,
+    why: '"' + x[0] + '" ile "' + x[1] + '" aynı anlama gelir; bunlara eş anlamlı sözcükler denir.' };
+});
+turEkle('t4ZitAnlam', 'T.4.3.5', function (r) {
+  const x = r.pick(T4_ZITANLAM), ters = r() < 0.5;
+  const sor = ters ? x[1] : x[0], dogru = ters ? x[0] : x[1];
+  const yan = tekilAl(r.shuffle(T4_ZITANLAM.filter(function (e) { return e[0] !== x[0]; })).map(function (e) { return ters ? e[0] : e[1]; }), 3);
+  const s = secenekKur(r, dogru, yan);
+  return { q: '"' + sor + '" sözcüğünün zıt anlamlısı hangisidir?', gk: 't4za|' + x[0] + '|' + (ters ? 1 : 0), opts: s.opts, ans: s.ans,
+    why: '"' + x[0] + '" ile "' + x[1] + '" birbirinin karşıtıdır; bunlara zıt anlamlı sözcükler denir.' };
+});
+turEkle('t4Deyim2', 'T.4.3.9', function (r) {
+  const x = r.pick(T4_DEYIM), ters = r() < 0.5;
+  if (ters) {
+    const yan = tekilAl(r.shuffle(T4_DEYIM.filter(function (d) { return d[0] !== x[0]; })).map(function (d) { return d[1]; }), 3);
+    const s = secenekKur(r, x[1], yan);
+    return { q: '"' + x[0] + '" deyimi ne anlama gelir?', gk: 't4dy|' + x[0], opts: s.opts, ans: s.ans, uzun: true,
+      why: '"' + x[0] + '" deyimi "' + x[1] + '" anlamındadır.' };
+  }
+  const yan = tekilAl(r.shuffle(T4_DEYIM.filter(function (d) { return d[0] !== x[0]; })).map(function (d) { return d[0]; }), 3);
+  const s = secenekKur(r, x[0], yan);
+  return { q: '"' + x[1] + '" anlamına gelen deyim hangisidir?', gk: 't4dy2|' + x[0], opts: s.opts, ans: s.ans, uzun: true,
+    why: '"' + x[1] + '" anlamındaki deyim "' + x[0] + '" deyimidir.' };
+});
+turEkle('t4Atasozu2', 'T.4.3.9', function (r) {
+  const x = r.pick(T4_ATASOZU), ters = r() < 0.5;
+  if (ters) {
+    const yan = tekilAl(r.shuffle(T4_ATASOZU.filter(function (a) { return a[0] !== x[0]; })).map(function (a) { return a[1]; }), 3);
+    const s = secenekKur(r, x[1], yan);
+    return { q: '"' + x[0] + '" atasözü ne anlatır?', gk: 't4as|' + x[0], opts: s.opts, ans: s.ans, uzun: true, why: x[0] + ': ' + x[1] };
+  }
+  const yan = tekilAl(r.shuffle(T4_ATASOZU.filter(function (a) { return a[0] !== x[0]; })).map(function (a) { return a[0]; }), 3);
+  const s = secenekKur(r, x[0], yan);
+  return { q: '"' + x[1] + '" anlamına gelen atasözü hangisidir?', gk: 't4as2|' + x[0], opts: s.opts, ans: s.ans, uzun: true, why: x[0] + ': ' + x[1] };
+});
+turEkle('t4Noktalama', 'T.4.4.9', function (r) {
+  const x = r.pick(T4_NOKTALAMA), ters = r() < 0.5;
+  if (ters) {
+    const yan = tekilAl(r.shuffle(T4_NOKTALAMA.filter(function (n) { return n[0] !== x[0]; })).map(function (n) { return n[0]; }), 3);
+    const s = secenekKur(r, x[0], yan);
+    return { q: 'Hangi noktalama işareti ' + x[1] + '?', gk: 't4nk|' + x[0], opts: s.opts, ans: s.ans, why: x[0] + ' ' + x[1] + '. Örnek: ' + x[2] };
+  }
+  const yan = tekilAl(r.shuffle(T4_NOKTALAMA.filter(function (n) { return n[0] !== x[0]; })).map(function (n) { return n[2]; }), 3);
+  const s = secenekKur(r, x[2], yan);
+  return { q: x[0].charAt(0).toLocaleUpperCase('tr') + x[0].slice(1) + ' hangi cümlede doğru kullanılmıştır?', gk: 't4nk2|' + x[0], opts: s.opts, ans: s.ans, uzun: true,
+    why: x[0] + ' ' + x[1] + '. Örnek: ' + x[2] };
+});
+turEkle('t4Yazim', 'T.4.4.8', function (r) {
+  const x = r.pick(T4_YAZIM);
+  const yan = tekilAl(r.shuffle(T4_YAZIM.filter(function (y) { return y[0] !== x[0]; })).map(function (y) { return y[1]; }), 3);
+  const s = secenekKur(r, x[0], yan);
+  return { q: 'Hangisi doğru yazılmıştır?', gk: 't4yz|' + x[0], opts: s.opts, ans: s.ans,
+    why: '"' + x[0] + '" doğru yazılıştır; "' + x[1] + '" yanlıştır.' };
+});
+turEkle('t4EsSesli', 'T.4.3.5', function (r) {
+  const x = r.pick(T4_ESSESLI), anlamlar = [x[1], x[2]].concat(x[3] ? [x[3]] : []);
+  const dogru = r.pick(anlamlar);
+  const baska = []; T4_ESSESLI.forEach(function (e) { if (e[0] !== x[0]) { baska.push(e[1]); baska.push(e[2]); } });
+  const s = secenekKur(r, dogru, tekilAl(r.shuffle(baska), 3));
+  return { q: '"' + x[0] + '" sözcüğünün anlamlarından biri hangisidir?', gk: 't4es|' + x[0] + '|' + dogru, opts: s.opts, ans: s.ans,
+    why: '"' + x[0] + '" sözcüğü yazılışı aynı, anlamı farklı bir sözcüktür: ' + anlamlar.join(', ') + '. Bunlara sesteş (eş sesli) sözcük denir.' };
+});
+soruDogruYanlis('t4Dy2', 'T.4.3.5', 'Sözcükte anlam ve yazım',
+  ['Eş anlamlı sözcükler aynı anlama gelir.', 'Zıt anlamlı sözcükler birbirinin karşıtıdır.',
+   'Sesteş sözcüklerin yazılışı aynı, anlamı farklıdır.', 'Deyimler kalıplaşmış söz öbekleridir.',
+   'Atasözleri öğüt verir.', 'Soru cümlesinin sonuna soru işareti konur.',
+   'Özel adlara gelen ekler kesme işaretiyle ayrılır.', '"Herkes" sözcüğü böyle yazılır.'],
+  [['"Yanlız" doğru yazılıştır.', 'Doğrusu "yalnız"dır.'],
+   ['"Herşey" bitişik yazılır.', '"Her şey" ayrı yazılır.'],
+   ['Deyimler her zaman öğüt verir.', 'Öğüt veren atasözleridir; deyimler durum anlatır.'],
+   ['Virgül cümlenin sonuna konur.', 'Cümlenin sonuna nokta konur; virgül cümle içinde ayırır.'],
+   ['Eş anlamlı sözcükler birbirinin karşıtıdır.', 'Karşıt olanlar zıt anlamlı sözcüklerdir.']]);
+
+konu({ id: 't4-3-1', sinif: 4, ders: 'tur', birim: 2, ad: 'Eş ve zıt anlamlı sözcükler', cikti: 'T.4.3.5',
+  bolumler: ['Eş anlamlı', 'Zıt anlamlı', 'Ayırt edelim'],
+  turler: ['t4EsAnlam', 't4ZitAnlam', 't4Dy2'], bolumTur: [['t4EsAnlam'], ['t4ZitAnlam'], ['t4EsAnlam', 't4ZitAnlam', 't4Dy2']],
+  sahneler: [
+    sResim(0, 'Eş anlamlı', [
+      ['Merhaba! Aynı anlama gelen sözcüklere eş anlamlı denir.', '🤝', 'Eş anlamlı', 'Aynı anlam'],
+      ['"Ak" ile "beyaz" aynı şeydir.', '⬜', 'ak = beyaz', 'Renk'],
+      ['"Konuk" ile "misafir" aynıdır.', '🏠', 'konuk = misafir', 'Gelen kişi'],
+      ['"Okul" ile "mektep" aynıdır.', '🏫', 'okul = mektep', 'Eğitim yeri']
+    ], ['Eş anlamlı sözcükler aynı anlama gelir.', 'Eş anlamlı']),
+    sResim(1, 'Zıt anlamlı', [
+      ['Birbirinin karşıtı olan sözcüklere zıt anlamlı denir.', '↔️', 'Zıt anlamlı', 'Karşıt'],
+      ['"Uzun" ile "kısa" karşıttır.', '📏', 'uzun ↔ kısa', 'Boy'],
+      ['"Sıcak" ile "soğuk" karşıttır.', '🌡️', 'sıcak ↔ soğuk', 'Isı'],
+      ['"Gitmek" ile "gelmek" karşıttır.', '🚶', 'gitmek ↔ gelmek', 'Yön']
+    ], ['Zıt anlamlı sözcükler birbirinin karşıtıdır.', 'Zıt anlamlı']),
+    sIki(2, 'Eş mi, zıt mı?', 'Eş anlamlı', 'Zıt anlamlı', [
+      ['Sözcük çiftlerini ayıralım.', null, null, 'Eş / zıt'],
+      ['yanıt \u2013 cevap.', 0, 'yanıt-cevap'],
+      ['açık \u2013 kapalı.', 1, 'açık-kapalı'],
+      ['kent \u2013 şehir.', 0, 'kent-şehir'],
+      ['dolu \u2013 boş.', 1, 'dolu-boş'],
+      ['yaşam \u2013 hayat.', 0, 'yaşam-hayat'],
+      ['erken \u2013 geç.', 1, 'erken-geç']
+    ], ['Eş anlamlılar aynı, zıt anlamlılar karşıt anlamı taşır.', 'Eş · zıt'])
+  ],
+  dene: DeneSinifla(function (r) {
+    const tur = function () {
+      const l = [];
+      r.shuffle(T4_ESANLAM).slice(0, 3).forEach(function (x) { l.push({ ad: x[0] + ' \u2013 ' + x[1], grup: 0, neden: '"' + x[0] + '" ile "' + x[1] + '" aynı anlama gelir.' }); });
+      r.shuffle(T4_ZITANLAM).slice(0, 3).forEach(function (x) { l.push({ ad: x[0] + ' \u2013 ' + x[1], grup: 1, neden: '"' + x[0] + '" ile "' + x[1] + '" birbirinin karşıtıdır.' }); });
+      return r.shuffle(l);
+    };
+    return [
+      { yonerge: 'Sözcük çiftlerini türüne göre ayır.', gruplar: ['Eş anlamlı', 'Zıt anlamlı'], genis: true, ogeler: tur(), tebrik: 'Harika!' },
+      { yonerge: 'Bir tur daha.', gruplar: ['Eş anlamlı', 'Zıt anlamlı'], genis: true, ogeler: tur(), tebrik: 'Çok iyi!' },
+      { yonerge: 'Son tur!', gruplar: ['Eş anlamlı', 'Zıt anlamlı'], genis: true, ogeler: tur(), tebrik: 'Tebrikler!' }
+    ];
+  })
+});
+
+konu({ id: 't4-3-2', sinif: 4, ders: 'tur', birim: 2, ad: 'Deyimler ve atasözleri', cikti: 'T.4.3.9',
+  bolumler: ['Deyimler', 'Atasözleri', 'Farkı nedir?'],
+  turler: ['t4Deyim2', 't4Atasozu2', 't4Dy2'], bolumTur: [['t4Deyim2'], ['t4Atasozu2'], ['t4Deyim2', 't4Atasozu2', 't4Dy2']],
+  sahneler: [
+    sResim(0, 'Deyimler', [
+      ['Deyimler kalıplaşmış söz öbekleridir.', '💬', 'Deyim', 'Kalıp söz'],
+      ['"Göz atmak" kısaca bakmak demektir.', '👀', 'göz atmak', 'Kısaca bakmak'],
+      ['"Kulak kesilmek" dikkatle dinlemektir.', '👂', 'kulak kesilmek', 'Dikkatle dinlemek'],
+      ['Deyimler gerçek anlamından uzaklaşır.', '🎭', 'Mecaz', 'Gerçek değil']
+    ], ['Deyimler kalıplaşmış, mecazlı söz öbekleridir.', 'Deyimler']),
+    sResim(1, 'Atasözleri', [
+      ['Atasözleri atalarımızdan kalan öğütlerdir.', '📜', 'Atasözü', 'Öğüt'],
+      ['"Damlaya damlaya göl olur."', '💧', 'Birikim', 'Küçükten büyüğe'],
+      ['"Ağaç yaşken eğilir."', '🌱', 'Eğitim', 'Küçük yaşta'],
+      ['"Bir elin nesi var, iki elin sesi var."', '🤝', 'Birlik', 'Dayanışma']
+    ], ['Atasözleri öğüt verir ve toplumun deneyimini taşır.', 'Atasözleri']),
+    sIki(2, 'Deyim mi, atasözü mü?', 'Deyim', 'Atasözü', [
+      ['Sözleri ayıralım.', null, null, 'Deyim / atasözü'],
+      ['Göz atmak.', 0, 'Göz atmak'],
+      ['Damlaya damlaya göl olur.', 1, 'Damlaya damlaya'],
+      ['Kolları sıvamak.', 0, 'Kolları sıvamak'],
+      ['Ağaç yaşken eğilir.', 1, 'Ağaç yaşken'],
+      ['Dört gözle beklemek.', 0, 'Dört gözle'],
+      ['Acele işe şeytan karışır.', 1, 'Acele işe']
+    ], ['Deyim durum anlatır, atasözü öğüt verir.', 'Deyim · atasözü'])
+  ],
+  dene: DeneSinifla(function (r) {
+    const tur = function () {
+      const l = [];
+      r.shuffle(T4_DEYIM).slice(0, 3).forEach(function (x) { l.push({ ad: x[0], grup: 0, neden: '"' + x[0] + '" bir deyimdir: ' + x[1] + '.' }); });
+      r.shuffle(T4_ATASOZU).slice(0, 3).forEach(function (x) { l.push({ ad: x[0], grup: 1, neden: '"' + x[0] + '" bir atasözüdür: ' + x[1] }); });
+      return r.shuffle(l);
+    };
+    return [
+      { yonerge: 'Sözleri deyim ve atasözü olarak ayır.', gruplar: ['Deyim', 'Atasözü'], genis: true, ogeler: tur(), tebrik: 'Harika!' },
+      { yonerge: 'Bir tur daha.', gruplar: ['Deyim', 'Atasözü'], genis: true, ogeler: tur(), tebrik: 'Çok iyi!' },
+      { yonerge: 'Son tur!', gruplar: ['Deyim', 'Atasözü'], genis: true, ogeler: tur(), tebrik: 'Tebrikler!' }
+    ];
+  })
+});
+
+konu({ id: 't4-4-5', sinif: 4, ders: 'tur', birim: 3, ad: 'Noktalama işaretleri', cikti: 'T.4.4.9',
+  bolumler: ['Cümle sonu işaretleri', 'Cümle içi işaretler', 'Kesme işareti'],
+  turler: ['t4Noktalama', 't4Dy2'], bolumTur: [['t4Noktalama'], ['t4Noktalama'], ['t4Noktalama', 't4Dy2']],
+  sahneler: [
+    sResim(0, 'Cümle sonu işaretleri', [
+      ['Tamamlanmış cümlenin sonuna nokta konur.', '.', 'Nokta', 'Okula gittim.'],
+      ['Soru cümlesinin sonuna soru işareti konur.', '?', 'Soru işareti', 'Nereye gidiyorsun?'],
+      ['Sevinç ve seslenme ünlem ister.', '!', 'Ünlem', 'Ne güzel bir gün!'],
+      ['Her cümle bir işaretle biter.', '✅', 'Kural', 'Cümle sonu']
+    ], ['Cümleler nokta, soru işareti ya da ünlemle biter.', 'Cümle sonu']),
+    sResim(1, 'Cümle içi işaretler', [
+      ['Virgül eş görevli sözcükleri ayırır.', ',', 'Virgül', 'Elma, armut, kiraz'],
+      ['İki nokta açıklama öncesinde kullanılır.', ':', 'İki nokta', 'Şunları aldım:'],
+      ['Tırnak işareti başkasının sözünü gösterir.', '"', 'Tırnak', '"Sessiz olun." dedi'],
+      ['Noktalı virgül bağlı cümleleri ayırır.', ';', 'Noktalı virgül', 'Çok çalıştı; başardı.']
+    ], ['Cümle içindeki duraklamalar işaretlerle gösterilir.', 'Cümle içi']),
+    sSira(2, 'Kesme işareti', [
+      ['Özel adı yaz: Ankara.', '1️⃣', 'Özel ad', 'Ankara'],
+      ['Gelen eki bul: -ya.', '2️⃣', 'Ek', '-ya'],
+      ['Araya kesme işareti koy.', '3️⃣', 'Kesme', '\u2019'],
+      ['Sonuç: Ankara\u2019ya.', '4️⃣', 'Yazılış', 'Ankara\u2019ya']
+    ], ['Özel adlara gelen çekim ekleri kesme işaretiyle ayrılır.', 'Kesme işareti'])
+  ],
+  dene: DeneSinifla(function (r) {
+    const tur = function () {
+      const l = [];
+      r.shuffle([['nokta (.)', 'cümle sonu'], ['soru işareti (?)', 'cümle sonu'], ['ünlem (!)', 'cümle sonu']]).slice(0, 3)
+        .forEach(function (x) { l.push({ ad: x[0], grup: 0, neden: x[0] + ' cümlenin sonunda kullanılır.' }); });
+      r.shuffle([['virgül (,)', 'cümle içi'], ['iki nokta (:)', 'cümle içi'], ['noktalı virgül (;)', 'cümle içi'], ['tırnak işareti (" ")', 'cümle içi']]).slice(0, 3)
+        .forEach(function (x) { l.push({ ad: x[0], grup: 1, neden: x[0] + ' cümlenin içinde kullanılır.' }); });
+      return r.shuffle(l);
+    };
+    return [
+      { yonerge: 'Noktalama işaretlerini kullanıldıkları yere göre ayır.', gruplar: ['Cümle sonunda', 'Cümle içinde'], genis: true, ogeler: tur(), tebrik: 'Harika!' },
+      { yonerge: 'Bir tur daha.', gruplar: ['Cümle sonunda', 'Cümle içinde'], genis: true, ogeler: tur(), tebrik: 'Çok iyi!' },
+      { yonerge: 'Son tur!', gruplar: ['Cümle sonunda', 'Cümle içinde'], genis: true, ogeler: tur(), tebrik: 'Tebrikler!' }
+    ];
+  })
+});
+
+konu({ id: 't4-4-6', sinif: 4, ders: 'tur', birim: 3, ad: 'Yazım kuralları ve sesteş sözcükler', cikti: 'T.4.4.8',
+  bolumler: ['Sık yapılan yazım yanlışları', 'Ayrı mı, bitişik mi?', 'Sesteş sözcükler'],
+  turler: ['t4Yazim', 't4EsSesli', 't4Dy2'], bolumTur: [['t4Yazim'], ['t4Yazim'], ['t4EsSesli', 't4Dy2']],
+  sahneler: [
+    sResim(0, 'Sık yapılan yazım yanlışları', [
+      ['"Herkes" böyle yazılır, "herkez" yanlıştır.', '✍️', 'herkes', 'Doğru'],
+      ['"Yalnız" böyle yazılır, "yanlız" yanlıştır.', '✍️', 'yalnız', 'Doğru'],
+      ['"Şoför" böyle yazılır, "şöför" yanlıştır.', '🚗', 'şoför', 'Doğru'],
+      ['"Sürpriz" böyle yazılır, "süpriz" yanlıştır.', '🎁', 'sürpriz', 'Doğru']
+    ], ['Bazı sözcükler sıkça yanlış yazılır; doğrusunu öğrenmeliyiz.', 'Yazım yanlışları']),
+    sIki(1, 'Ayrı mı, bitişik mi?', 'Bitişik', 'Ayrı', [
+      ['Sözcükleri ayıralım.', null, null, 'Bitişik / ayrı'],
+      ['hiçbir.', 0, 'hiçbir'],
+      ['her şey.', 1, 'her şey'],
+      ['birçok.', 0, 'birçok'],
+      ['bir gün.', 1, 'bir gün'],
+      ['herhangi.', 0, 'herhangi'],
+      ['çok şey.', 1, 'çok şey']
+    ], ['Bazı sözcükler bitişik, bazıları ayrı yazılır.', 'Bitişik · ayrı']),
+    sResim(2, 'Sesteş sözcükler', [
+      ['Yazılışı aynı, anlamı farklı sözcüklere sesteş denir.', '🔁', 'Sesteş', 'Aynı yazılış'],
+      ['"Yüz" hem sayı hem surattır.', '💯', 'yüz', 'Sayı · surat'],
+      ['"Gül" hem çiçek hem gülmektir.', '🌹', 'gül', 'Çiçek · eylem'],
+      ['Anlamını cümleden anlarız.', '🔍', 'Bağlam', 'Cümleden']
+    ], ['Sesteş sözcüklerin anlamı cümleden anlaşılır.', 'Sesteş sözcükler'])
+  ],
+  dene: DeneSinifla(function (r) {
+    const tur = function () {
+      const l = [];
+      r.shuffle(T4_YAZIM).slice(0, 3).forEach(function (x) { l.push({ ad: x[0], grup: 0, neden: '"' + x[0] + '" doğru yazılıştır.' }); });
+      r.shuffle(T4_YAZIM).slice(0, 3).forEach(function (x) { l.push({ ad: x[1], grup: 1, neden: '"' + x[1] + '" yanlıştır; doğrusu "' + x[0] + '".' }); });
+      return r.shuffle(l);
+    };
+    return [
+      { yonerge: 'Yazılışları doğru ve yanlış olarak ayır.', gruplar: ['Doğru', 'Yanlış'], genis: true, ogeler: tur(), tebrik: 'Harika!' },
+      { yonerge: 'Bir tur daha.', gruplar: ['Doğru', 'Yanlış'], genis: true, ogeler: tur(), tebrik: 'Çok iyi!' },
+      { yonerge: 'Son tur!', gruplar: ['Doğru', 'Yanlış'], genis: true, ogeler: tur(), tebrik: 'Tebrikler!' }
+    ];
   })
 });
 
