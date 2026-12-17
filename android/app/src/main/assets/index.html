@@ -27582,7 +27582,26 @@ function ioKutu(k, boy, yazi) {                                       /* kelimen
   if (!g) return '';
   return yazi ? '<span class="io-kartlik">' + g + '<b>' + yazi + '</b></span>' : g;
 }
-function ioSec(r, n) { const l = r ? r.shuffle(IO_KELIME.slice()) : IO_KELIME.slice().sort(function () { return Math.random() - 0.5; }); return l.slice(0, n); }
+/* oyun kelime havuzu: kart kütüphanesindeki resimli kelimelerden, sınıfa uygun seviyede (3. sınıf A1, 4. sınıf A1-A2) */
+function ioHavuz() {
+  if (typeof KK_LISTE === 'undefined') return IO_KELIME.slice();
+  const sinif = (nav && nav.sinif) || 3, izin = sinif >= 4 ? ['A1', 'A2'] : ['A1'];
+  const out = [];
+  for (let i = 0; i < KK_LISTE.length; i++) {
+    const w = KK_LISTE[i], b = typeof kkBilgi === 'function' ? kkBilgi(w) : null;
+    if (!b) continue;                                            /* seviyesi bilinmeyen (ikon kaynaklı) kelimeler oyunda kullanılmaz */
+    if (izin.indexOf(b[0]) < 0) continue;
+    if (b[1] && b[1] !== 'noun' && b[1] !== 'verb' && b[1] !== 'adjective') continue;
+    const tr = kkTr(w); if (!tr) continue;
+    out.push([w, w, tr, w]);                                     /* [kart anahtarı, İngilizce, Türkçe, okunuş yerine kelime] */
+  }
+  return out.length >= 20 ? out : IO_KELIME.slice();
+}
+function ioSec(r, n) {
+  const h = ioHavuz().slice();
+  for (let i = h.length - 1; i > 0; i--) { const j = Math.floor((r ? r() : Math.random()) * (i + 1)); const t = h[i]; h[i] = h[j]; h[j] = t; }
+  return h.slice(0, n);
+}
 /* MANTIK-SON */
 const IngOyun = {
   st: null,
@@ -27624,13 +27643,13 @@ const IngOyun = {
     return l.sort(function () { return Math.random() - 0.5; });
   },
   sEslestir: function () {
-    const s = this.st, k = s.liste[s.i], sec = this.secenek(k, IO_KELIME, 4);
+    const s = this.st, k = s.liste[s.i], sec = this.secenek(k, s.havuzK || (s.havuzK = ioHavuz()), 4);
     $('#io-alan').innerHTML = '<div class="io-soru"><div class="io-resim">' + ioKutu(k[0], 170) + '</div>' +
       '<div class="io-siklar">' + sec.map(function (x) { return '<button class="io-sik" data-io-sec="' + x[1] + '">' + x[1] + '</button>'; }).join('') + '</div></div>';
     $('#io-alt').innerHTML = '<p class="io-ipucu">Resimdeki şeyin İngilizcesini seç.</p>';
   },
   sDinle: function () {
-    const s = this.st, k = s.liste[s.i], sec = this.secenek(k, IO_KELIME, 4);
+    const s = this.st, k = s.liste[s.i], sec = this.secenek(k, s.havuzK || (s.havuzK = ioHavuz()), 4);
     $('#io-alan').innerHTML = '<div class="io-soru"><button class="btn go io-dinle" data-io-oku="1">🔊 Dinle</button>' +
       '<div class="io-resimler">' + sec.map(function (x) { return '<button class="io-kart" data-io-sec="' + x[1] + '">' + ioKutu(x[1], 130) + '</button>'; }).join('') + '</div></div>';
     $('#io-alt').innerHTML = '<p class="io-ipucu">Kelimeyi dinle, doğru resme dokun.</p>';
@@ -27652,7 +27671,7 @@ const IngOyun = {
   oku: function (k) {
     const kelime = k[1], tr = k[2];
     if (Ses.dilVar && Ses.dilVar('en')) { Ses.soyleDil(kelime, 'en'); return; }
-    Ses.soyle(kelime + '. Okunuşu: ' + k[3] + '.', null, this.kar());
+    Ses.soyle(k[3] && k[3] !== kelime ? kelime + '. Okunuşu: ' + k[3] + '.' : kelime, null, this.kar());
     return tr;
   },
   cevap: function (secilen) {
@@ -27670,7 +27689,7 @@ const IngOyun = {
     const resimKart = document.querySelector('.io-resim');
     if (resimKart) resimKart.insertAdjacentHTML('beforeend', '<p class="io-kartyazi"><b>' + k[1] + '</b><span>' + k[2] + '</span><em>' + k[3] + '</em></p>');
     $('#io-alt').innerHTML = '<p class="io-ipucu ' + (dogru ? 'ok' : 'no') + '"><b>' + (dogru ? '✓ Doğru!' : '✕ Doğrusu: ' + k[1]) + '</b> ' +
-      k[1] + ' = <b>' + k[2] + '</b> (okunuşu: ' + k[3] + ')</p>';
+      k[1] + ' = <b>' + k[2] + '</b>' + (k[3] && k[3] !== k[1] ? ' (okunuşu: ' + k[3] + ')' : '') + '</p>';
     const self = this;
     setTimeout(function () { s.kilit = false; s.i++; self.soru(); }, dogru ? 1100 : 2200);
   },
