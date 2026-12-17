@@ -22297,6 +22297,7 @@ const Hazine = {
   },
   soruKur: function () {
     const s = this.st; s.kalan = [0, 1, 2, 3]; s.secili = -1; s.kilit = false; s.ipucuYazi = '';
+    s.acik = false;                                                  /* yeni soruda doğru şık işareti kalkar (yoksa 2. sorudan sonra cevap görünür kalıyordu) */
     s.sure = HZ_SURE[s.basamak]; this.ciz();
     const self = this; if (this.sayac) clearInterval(this.sayac);
     this.sayac = setInterval(function () { self.saniye(); }, 1000);
