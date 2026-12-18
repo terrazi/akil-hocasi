@@ -1290,6 +1290,8 @@ svg text{font-family:var(--f-display);font-weight:700}
 .eo-izgara-harf{justify-items:center}
 .eo-izgara-harf.genis{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
 .eo-izgara-harf.genis .ko-ar{font-size:40px}
+.sz-gorsel{display:flex;justify-content:center;margin:6px 0 10px}
+.sz-gorsel img{border-radius:16px;background:#fff;box-shadow:0 2px 8px rgba(20,40,80,.12);padding:4px}
 
 </style>
 </head>
@@ -30713,6 +30715,15 @@ Sz.ciz = function () {
   this.sonucCiz();
 };
 /* bir maddenin kartı */
+/* sözlük kartındaki görsel: önce Fluent 3D, sonra sade ikon, sonra kelime kartı fotoğrafı */
+function szGorsel(kelime, boy) {
+  const w = String(kelime || '').toLocaleLowerCase('en');
+  if (!w) return '';
+  if (typeof kk3Var === 'function' && kk3Var(w)) return '<div class="sz-gorsel">' + kk3Ciz(w, boy || 132) + '</div>';
+  if (typeof kkSahneVar === 'function' && kkSahneVar(w)) return '<div class="sz-gorsel">' + kkSahne(w, boy || 132) + '</div>';
+  if (typeof kkVar === 'function' && kkVar(w)) return '<div class="sz-gorsel">' + kkCiz(w, boy || 132) + '</div>';
+  return '';
+}
 Sz.kartCiz = function (i) {
   const b = this.bolum(), v = SzVeri.bolum(b.k), w = v.dizi[i], t = v.t[i] || [];
   if (!w) return '';
@@ -30726,10 +30737,12 @@ Sz.kartCiz = function (i) {
     if (hc.length > 1) h += '<p class="sz-hece">Heceleri: <b>' + hc.join(' - ') + '</b> (' + hc.length + ' hece)</p>';
   }
   if (b.k === 'szet') {
+    h += szGorsel(w);
     h += '<ol class="sz-anlam">' + t.map(function (a) {
       return '<li><span class="sz-tur">' + esc(a[0]) + '</span><b>' + esc(a[1]) + '</b>' + (a[2] ? '<span class="sz-ing">' + esc(a[2]) + '</span>' : '') + '</li>';
     }).join('') + '</ol>';
   } else if (b.k === 'szte') {
+    for (let gi = 0; gi < t.length; gi++) { const g = szGorsel(t[gi][0]); if (g) { h += g; break; } }
     h += '<ol class="sz-anlam">' + t.map(function (a) {
       return '<li><b>' + esc(a[0]) + '</b><span class="sz-tur">' + esc(a[1]) + '</span>' + (a[2] ? '<span class="sz-ing">' + esc(a[2]) + '</span>' : '') +
         '<button type="button" class="btn minik" data-sz-is="dinle-en" data-sz-v="' + esc(a[0]) + '">🔊</button></li>';
