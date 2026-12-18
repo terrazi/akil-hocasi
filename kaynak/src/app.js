@@ -266,6 +266,19 @@ const Ses = (function () {
     },
     /* dil: 'en' gibi. Cihazda o dilin sesi yoksa false döner (sayfa yazıyı gösterir, ses çıkmaz). */
     dilVar: function (dil) { return dilSesleri(dil).length > 0; },
+    /* Üç dilin ses durumu: uygulama Türkçe anlatım, İngilizce kelime ve Arapça okuma için ayrı ses kullanır. */
+    dilDurum: function () {
+      return { tr: sesler.length, en: dilSesleri('en').length, ar: dilSesleri('ar').length };
+    },
+    /* Cihazın seslendirme ayarlarını açar: yönetici eksik dili oradan kurar. Tarayıcıda çalışmaz. */
+    ayarAc: function (indir) {
+      if (!yerel) return false;
+      try { return !!(indir && yerel.installVoiceData ? yerel.installVoiceData() : yerel.openTtsSettings && yerel.openTtsSettings()); }
+      catch (e) { return false; }
+    },
+    ayarVar: function () { return !!(yerel && (yerel.openTtsSettings || yerel.installVoiceData)); },
+    /* Ses listesini yeniden tarar: yönetici dili kurup geri döndüğünde çağrılır. */
+    tazele: function () { yenile(); },
     soyleDil: function (metin, dil, bitince, hiz) {
       if (!(sy || yerel) || !st.sesAcik) { ++sira; return false; }
       const ok = konusDil(String(metin), dil, bitince, hiz);
@@ -698,6 +711,33 @@ function tonDinle(id) {
   if (d && Ses.dene(krBul(id), function () { d.setAttribute('aria-pressed', 'false'); })) d.setAttribute('aria-pressed', 'true');
 }
 /* Sesler: cihazdaki Türkçe sesler dinlenir, kadın sesi mi erkek sesi mi olduğu işaretlenir; hangi karakterin hangi sesi kullandığı görünür */
+/* Yönetici · seslendirme dilleri: Türkçe anlatım, İngilizce kelime, Arapça okuma için ayrı ses gerekir.
+   Eksik dil varsa cihazın seslendirme ayarları açılarak kurulması istenir. */
+const DIL_BILGI = [
+  { k: 'tr', ad: 'Türkçe', ne: 'Derslerin anlatımı, karakterlerin konuşması' },
+  { k: 'en', ad: 'İngilizce', ne: 'İngilizce kelimelerin okunuşu, sözlük ve oyunlar' },
+  { k: 'ar', ad: 'Arapça', ne: 'Kur\u2019an dersinde harf, hece ve âyetlerin okunuşu' }
+];
+function dillerCiz() {
+  const kutu = $('#dil-liste'); if (!kutu) return;
+  const d = Ses.dilDurum ? Ses.dilDurum() : { tr: 0, en: 0, ar: 0 };
+  const eksik = DIL_BILGI.filter(function (x) { return !d[x.k]; });
+  kutu.innerHTML = DIL_BILGI.map(function (x) {
+    const n = d[x.k] || 0;
+    return '<div class="dil-satir"><div class="dil-ad"><b>' + x.ad + '</b><span>' + x.ne + '</span></div>' +
+      '<div class="dil-durum ' + (n ? 'var' : 'yok') + '">' + (n ? '\u2713 kurulu' + (n > 1 ? ' (' + n + ' ses)' : '') : '\u2715 kurulu değil') + '</div></div>';
+  }).join('') +
+  (eksik.length
+    ? '<p class="not">' + eksik.map(function (x) { return x.ad; }).join(' ve ') + ' sesi cihazda yok. ' +
+      (Ses.ayarVar && Ses.ayarVar()
+        ? 'Aşağıdaki düğmeyle cihazın seslendirme ayarlarını açın; "Dil yükle" (ya da "Ses verilerini yükle") bölümünden eksik dili indirin. İndirdikten sonra bu sayfaya dönüp <b>Yeniden denetle</b>ye dokunun.'
+        : 'Tablette Ayarlar \u2192 Erişilebilirlik \u2192 Metin okuma bölümünden eksik dili indirebilirsiniz.') + '</p>' +
+      '<div class="dil-dugme">' +
+      (Ses.ayarVar && Ses.ayarVar() ? '<button class="btn kucuk go" data-dil="indir">Dil kurulum ekranını aç</button>' +
+        '<button class="btn kucuk" data-dil="ayar">Seslendirme ayarları</button>' : '') +
+      '<button class="btn kucuk" data-dil="tazele">Yeniden denetle</button></div>'
+    : '<p class="not">Üç dilin de sesi kurulu. Uygulama Türkçe anlatırken İngilizce kelimeleri ve Arapça yazıları kendi dillerinde okur.</p>');
+}
 function seslerCiz() {
   const kutu = $('#ses-liste'); if (!kutu) return;
   const l = Ses.liste();

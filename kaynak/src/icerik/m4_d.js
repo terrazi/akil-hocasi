@@ -11,7 +11,7 @@ turEkle('m4CokAdim', 'MAT.4.2.4', function (r) {
 turEkle('m4Verilmeyen', 'MAT.4.2.5', function (r) {
   const toplam = r.int(200, 900), bilinen = r.int(50, toplam - 50), dogru = toplam - bilinen;
   const s = sayiSecenek(r, dogru, [toplam + bilinen, dogru + 10, dogru - 10, bilinen], 1, 2000);
-  return { q: 'Bir sayı ile ' + bilinen + ' sayısının toplamı ' + toplam + '\u2019dir. Bu sayı kaçtır?',
+  return { q: 'Bir sayı ile ' + bilinen + ' sayısının toplamı ' + ekli(toplam, ekBildirme) + '. Bu sayı kaçtır?',
     gk: 'vr|' + toplam + '|' + bilinen, opts: s.opts, ans: s.ans,
     why: 'Toplamdan bilinen sayıyı çıkarırız: ' + toplam + ' - ' + bilinen + ' = ' + dogru + '.' };
 });

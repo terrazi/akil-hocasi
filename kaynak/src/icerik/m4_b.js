@@ -48,7 +48,7 @@ turEkle('m4Carpan', 'MAT.4.3.6', function (r) {
   while (yanlis.length < 3 && g++ < 200) { const c = r.int(2, n); if (n % c !== 0 && yanlis.indexOf(c) < 0) yanlis.push(c); }
   const s = secenekKur(r, String(dogru), yanlis.map(String));
   return { q: 'Aşağıdakilerden hangisi ' + n + ' sayısının bir çarpanıdır?', gk: 'cp|' + n + '|' + dogru, opts: s.opts, ans: s.ans,
-    why: n + ' sayısı ' + dogru + '\u2019e tam bölünür: ' + n + ' : ' + dogru + ' = ' + (n / dogru) + '. Bu yüzden ' + dogru + ', ' + n + ' sayısının çarpanıdır.' };
+    why: n + ' sayısı ' + ekli(dogru, ekYonelme) + ' tam bölünür: ' + n + ' : ' + dogru + ' = ' + (n / dogru) + '. Bu yüzden ' + dogru + ', ' + n + ' sayısının çarpanıdır.' };
 });
 turEkle('m4Kat', 'MAT.4.3.6', function (r) {
   const n = r.int(3, 12), k = r.int(2, 9), dogru = n * k;
@@ -139,7 +139,7 @@ turEkle('m4KesirKadar', 'MAT.4.4.6', function (r) {
   const payda = r.pick([2, 3, 4, 5, 6]), pay = r.int(1, payda - 1);
   const birim = r.int(2, 12), bütün = payda * birim, dogru = pay * birim;
   const s = sayiSecenek(r, dogru, [dogru + birim, dogru - birim, bütün - dogru, dogru + 1], 1, 1000);
-  return { q: bütün + ' sayısının ' + pay + '/' + payda + '\u2019i kaçtır?', gk: 'kk|' + bütün + '|' + pay + '/' + payda,
+  return { q: bütün + ' sayısının ' + pay + '/' + payda + '\u2019' + ekIyelik(pay) + ' kaçtır?', gk: 'kk|' + bütün + '|' + pay + '/' + payda,
     opts: s.opts, ans: s.ans,
     why: bütün + ' : ' + payda + ' = ' + birim + ' bulunur. Sonra ' + birim + ' × ' + pay + ' = ' + dogru + ' olur.' };
 });

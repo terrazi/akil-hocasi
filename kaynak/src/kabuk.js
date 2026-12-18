@@ -353,7 +353,7 @@ function yoneticiCiz() {
   ['ogrenciler', 'karakterler', 'sesler', 'ayarlar'].forEach(function (x) { $('#y-' + x).hidden = x !== nav.sekme; });
   if (nav.sekme === 'ogrenciler') ogrencilerCiz();
   if (nav.sekme === 'karakterler') karakterlerCiz();
-  if (nav.sekme === 'sesler') { seslerCiz(); tonCiz(); }
+  if (nav.sekme === 'sesler') { dillerCiz(); seslerCiz(); tonCiz(); }
   if (nav.sekme === 'ayarlar') ayarlarCiz();
 }
 $('#y-sekmeler').addEventListener('click', function (e) { const b = e.target.closest('[data-sekme]'); if (b) { Ses.sus(); nav.sekme = b.dataset.sekme; nav.form = ''; yoneticiCiz(); } });
@@ -445,6 +445,21 @@ window.baGeri = function () {
   if (st.gorunum === 'yonetici' && nav.ogr) { nav.ogr = null; ogrencilerCiz(); return 'ok'; }
   return 'exit';
 };
+/* Yönetici · seslendirme dilleri düğmeleri: eksik dili kurma ekranını açar, dönüşte listeyi tazeler. */
+(function () {
+  const el = $('#dil-liste'); if (!el) return;
+  el.addEventListener('click', function (e) {
+    const b = e.target.closest('[data-dil]'); if (!b) return;
+    const is = b.dataset.dil;
+    if (is === 'tazele') { if (Ses.tazele) Ses.tazele(); dillerCiz(); seslerCiz(); return; }
+    const oldu = Ses.ayarAc && Ses.ayarAc(is === 'indir');
+    if (!oldu) { b.insertAdjacentHTML('afterend', '<span class="not" style="margin-left:8px">Bu ekran açılamadı. Tablette Ayarlar \u2192 Erişilebilirlik \u2192 Metin okuma bölümünü kullanın.</span>'); b.disabled = true; }
+  });
+  /* uygulamaya geri dönünce ses listesi yenilenir: yeni kurulan dil hemen görünsün */
+  document.addEventListener('visibilitychange', function () {
+    if (!document.hidden && nav.sekme === 'sesler' && st.gorunum === 'yonetici') { if (Ses.tazele) Ses.tazele(); dillerCiz(); seslerCiz(); }
+  });
+})();
 Masa.kur(); Bilsem.kur(); IngOyun.kur(); IngMekan.kur(); Kuran.kur();
 window.__ba = { FIKRA: FIKRA, FIKRA_RESIM: typeof FIKRA_RESIM !== 'undefined' ? FIKRA_RESIM : null, BILMECE: BILMECE, TEKERLEME: TEKERLEME, BILGI: BILGI, EgOyun: EgOyun, EO_OYUN: EO_OYUN, Kuran: Kuran, kuranKartCiz: kuranKartCiz, kuranOyunKartCiz: kuranOyunKartCiz, KO_BOLUM: KO_BOLUM, koListe: koListe, koSureler: koSureler, ogretilen: ogretilen, ogretildiMi: ogretildiMi, testUret: testUret, Ses: Ses, AR_OKU: AR_OKU, arOkunus: arOkunus, arMetinOku: arMetinOku, arVar: arVar, birimAdlari: birimAdlari, konuBirimi: konuBirimi, BIRIM: BIRIM, BIRIM_M: BIRIM_M, HARITA_M: HARITA_M, TEMEL: TEMEL, MUFREDAT_AD: MUFREDAT_AD, yoneticiCiz: yoneticiCiz, IngMekan: IngMekan, IMK_MEKAN: IMK_MEKAN, IMK_GRUP: IMK_GRUP, ingMekanKartCiz: ingMekanKartCiz, IngOyun: IngOyun, IO_KELIME: IO_KELIME, IO_CUMLE: IO_CUMLE, ingOyunKartCiz: ingOyunKartCiz, IM_CIZ: IM_CIZ, Bilsem: Bilsem, BilsemMotor: BilsemMotor, bilsemKartCiz: bilsemKartCiz, Harita: Harita, HrVeri: HrVeri, HR_NEHIR: HR_NEHIR, HR_DAG: HR_DAG, HR_OVA: HR_OVA, HR_GOL: HR_GOL, HR_MOD: HR_MOD, haritaKartCiz: haritaKartCiz, Sz: Sz, SzVeri: SzVeri, SzAra: SzAra, SzYildiz: SzYildiz, SZ_BOLUM: SZ_BOLUM, SZ_KURAL: SZ_KURAL, sozlukKartCiz: sozlukKartCiz, szHece: szHece, boOzelListe: boOzelListe, boSayfa: boSayfa, Boyama: Boyama, BoMuzik: BoMuzik, boResim: boResim, boMandala: boMandala, Hazine: Hazine, HzMuzik: HzMuzik, BuOyun: BuOyun, EG_BOLUM: EG_BOLUM, Asmaca: Asmaca, Piyano: Piyano, Yilan: Yilan, YiMuzik: YiMuzik, Eg: Eg, EGLENCE: EGLENCE, bmBulmaca: bmBulmaca, BULMACA: BULMACA, eglenceKartCiz: eglenceKartCiz, Oyun: Oyun, Odul: Odul, OyunSes: OyunSes, EsBul: EsBul, Sudoku: Sudoku, BlokOyun: BlokOyun, Masa: Masa, suBulmaca: suBulmaca, suMantik: suMantik, suBirimler: suBirimler, krCiz: krCiz, krSecenek: krSecenek, Efekt: Efekt, Oy: Oy, Test: Test, st: st, D: function () { return D; }, Canli: Canli, nav: nav, dersAc: dersAc, sinavAc: sinavAc, anaCiz: anaCiz, konularCiz: konularCiz, goster: goster, Kullanici: Kullanici, Oturum: Oturum, Ayar: Ayar, Kayit: Kayit, Sure: Sure, Yonetici: Yonetici, DERSLER: DERSLER, soruUret: soruUret, testUret: testUret };
 (function () {

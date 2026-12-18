@@ -17,9 +17,63 @@ function basamaklar(n) { return { y: Math.floor(n / 100), o: Math.floor(n / 10) 
 const BASAMAK_ADI = ['birler', 'onlar', 'yüzler'];
 /* Türkçe büyük harf: i → İ, ı → I */
 function buyuk(t) { const c = t.charAt(0); return (c === 'i' ? 'İ' : c === 'ı' ? 'I' : c.toUpperCase()) + t.slice(1); }
-/* Türkçe ek uyumu: "2'nin", "4'ün", "3'ün", "6'nın" ... (rakamın okunuşuna göre) */
-const NIN = ['ın', 'in', 'nin', 'ün', 'ün', 'in', 'nın', 'nin', 'in', 'un'];
-function nin(d) { return d + "'" + NIN[d]; }
+/* ===== Sayılara gelen Türkçe ekler =====
+   Ek, sayının OKUNUŞUNA göre belirlenir: "50'şer" (ellişer), "20'ye" (yirmiye), "40'tan" (kırktan).
+   Bu yüzden önce sayının son sözcüğü bulunur, sonra ünlü uyumu ve ünsüz benzeşmesi uygulanır. */
+const SB_ = ['', 'bir', 'iki', 'üç', 'dört', 'beş', 'altı', 'yedi', 'sekiz', 'dokuz'];
+const SO_ = ['', 'on', 'yirmi', 'otuz', 'kırk', 'elli', 'altmış', 'yetmiş', 'seksen', 'doksan'];
+function sayiUcluk(n) {
+  const y = Math.floor(n / 100), o = Math.floor(n / 10) % 10, b = n % 10, p = [];
+  if (y) p.push(y === 1 ? 'yüz' : SB_[y] + ' yüz');
+  if (o) p.push(SO_[o]);
+  if (b) p.push(SB_[b]);
+  return p.join(' ');
+}
+/* Sayının Türkçe okunuşu (0 - 999.999.999) */
+function sayiSoz(n) {
+  n = Math.floor(Math.abs(+n || 0));
+  if (n === 0) return 'sıfır';
+  const ad = ['', ' bin', ' milyon', ' milyar'], g = [], p = [];
+  let x = n;
+  while (x > 0 && g.length < 4) { g.push(x % 1000); x = Math.floor(x / 1000); }
+  for (let i = g.length - 1; i >= 0; i--) {
+    if (!g[i]) continue;
+    p.push(i === 1 && g[i] === 1 ? 'bin' : sayiUcluk(g[i]) + ad[i]);
+  }
+  return p.join(' ');
+}
+const UNLU = 'aeıioöuü', KALIN = 'aıou', YUVARLAK = 'oöuü', SERT = 'pçtkfhsş';
+/* Sayının okunuşundaki son sözcüğün son ünlüsü ve son harfi: ekler buna göre seçilir */
+function sonSes(n) {
+  const sz = sayiSoz(n).split(' ').pop();
+  let u = '';
+  for (let i = sz.length - 1; i >= 0; i--) if (UNLU.indexOf(sz[i]) >= 0) { u = sz[i]; break; }
+  const son = sz[sz.length - 1];
+  return { u: u, son: son, unluBiter: UNLU.indexOf(son) >= 0, sert: SERT.indexOf(son) >= 0,
+    kalin: KALIN.indexOf(u) >= 0, yuvarlak: YUVARLAK.indexOf(u) >= 0 };
+}
+function dar(s) { return s.kalin ? (s.yuvarlak ? 'u' : 'ı') : (s.yuvarlak ? 'ü' : 'i'); }   /* ı i u ü */
+function genis(s) { return s.kalin ? 'a' : 'e'; }                                           /* a e */
+/* "-in / -nin": 2'nin, 4'ün, 6'nın */
+function ekTamlayan(n) { const s = sonSes(n); return (s.unluBiter ? 'n' : '') + dar(s) + 'n'; }
+/* "-e / -ye": 20'ye, 10'a, 6'ya */
+function ekYonelme(n) { const s = sonSes(n); return (s.unluBiter ? 'y' : '') + genis(s); }
+/* "-i / -yı": 6'yı, 4'ü, 10'u */
+function ekBelirtme(n) { const s = sonSes(n); return (s.unluBiter ? 'y' : '') + dar(s); }
+/* "-de / -ta": 40'ta, 20'de */
+function ekBulunma(n) { const s = sonSes(n); return (s.sert ? 't' : 'd') + genis(s); }
+/* "-den / -tan": 5'ten, 40'tan */
+function ekAyrilma(n) { const s = sonSes(n); return (s.sert ? 't' : 'd') + genis(s) + 'n'; }
+/* Üleştirme: "50'şer" (ellişer), "10'ar" (onar), "2'şer" (ikişer) — ünlüyle bitende ş düşmez */
+function ekUlesme(n) { const s = sonSes(n); return (s.unluBiter ? 'ş' : '') + genis(s) + 'r'; }
+/* 3. tekil iyelik: "4'ü" (dördü), "2'si" (ikisi), "6'sı" (altısı) — kesirlerde pay bu eki alır */
+function ekIyelik(n) { const s = sonSes(n); return (s.unluBiter ? 's' : '') + dar(s); }
+/* "-dir / -tir": 45'tir (kırk beştir), 200'dür (iki yüzdür) */
+function ekBildirme(n) { const s = sonSes(n); return (s.sert ? 't' : 'd') + dar(s) + 'r'; }
+/* Sayıyı ekiyle birlikte yazar: ekli(50, ekUlesme) → "50'şer" */
+function ekli(n, ek) { return n + '\u2019' + ek(n); }
+/* Eski kullanım: "2'nin", "4'ün" ... (tek basamaklı sayılar için) */
+function nin(d) { return ekli(d, ekTamlayan); }
 
 /* Tohumlu rastgele sayı üreteci: aynı tohum aynı soruyu verir (soru bankası için) */
 function Rast(seed) {
@@ -248,7 +302,7 @@ TURLER.rsKural = function (r) {
 TURLER.rsVar = function (r) {
   const k = r.pick([6, 7, 8, 9]), ans = k * r.int(2, 10), kotu = r.shuffle([1, -1, 2, -2, 3, -3, 4, -4]).map(function (f) { return ans + f; }).filter(function (v) { return v % k !== 0 && v > k && v < 10 * k; });
   const s = secenekler(r, ans, kotu.slice(0, 3), kotu.slice(3));
-  return { q: k + "'" + (k === 6 ? 'dan' : k === 9 ? 'dan' : 'den') + ' başlayarak ' + RITIM[k] + ' sayıyoruz. Aşağıdaki sayılardan hangisini söyleriz?', opts: s.opts, ans: s.ans, k: k, cikti: 'MAT.3.1.4',
+  return { q: ekli(k, ekAyrilma) + ' başlayarak ' + RITIM[k] + ' sayıyoruz. Aşağıdaki sayılardan hangisini söyleriz?', opts: s.opts, ans: s.ans, k: k, cikti: 'MAT.3.1.4',
     why: buyuk(RITIM[k]) + ' sayalım: ' + tamDizi(k).join(', ') + '. Seçeneklerden yalnızca ' + ans + ' bu sayılar arasındadır.' };
 };
 /* Yanlış yazılan sayıyı bulma */

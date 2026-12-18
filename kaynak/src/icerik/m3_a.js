@@ -4,7 +4,7 @@ turEkle('m3SayiDogru', 'MAT.3.1.10', function (r) {
   const bas = r.int(0, 8) * 100, adim = r.pick([10, 20, 50, 100]);
   const k = r.int(1, 5), dogru = bas + adim * k;
   const s = sayiSecenek(r, dogru, [dogru + adim, dogru - adim, bas, dogru + 1], 0, 2000);
-  return { q: 'Sayı doğrusunda ' + bas + ' sayısından başlayıp ' + adim + '\u2019' + (adim === 100 ? 'er' : 'ar') + ' ' + adim + '\u2019' + (adim === 100 ? 'er' : 'ar') + ' ileri sayıldığında ' + k + '. adımda hangi sayıya gelinir?',
+  return { q: 'Sayı doğrusunda ' + bas + ' sayısından başlayıp ' + ekli(adim, ekUlesme) + ' ' + ekli(adim, ekUlesme) + ' ileri sayıldığında ' + k + '. adımda hangi sayıya gelinir?',
     gk: 'sd|' + bas + '|' + adim + '|' + k, opts: s.opts, ans: s.ans,
     why: bas + ' + ' + adim + ' × ' + k + ' = ' + dogru + ' bulunur.' };
 });

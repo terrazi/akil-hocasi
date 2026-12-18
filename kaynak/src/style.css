@@ -1302,3 +1302,13 @@ svg text{font-family:var(--f-display);font-weight:700}
 h2 .os-ikon, h3 .os-ikon { vertical-align: -6px; margin-right: 4px; }
 .io-mini-karo .os-ikon, .eo-simge .os-ikon { display:block; margin:0 auto 4px; }
 .sz-karo-simge .os-ikon, .hr-karo-simge .os-ikon { display:block; }
+
+/* Yönetici · seslendirme dilleri */
+.dil-satir{display:flex;align-items:center;gap:12px;padding:10px 12px;border:2px solid #DCE6F5;border-radius:14px;margin-bottom:8px;background:#fff}
+.dil-ad{flex:1;min-width:0}
+.dil-ad b{display:block;font-size:17px}
+.dil-ad span{display:block;font-size:13px;color:#5B6C93}
+.dil-durum{font-weight:700;font-size:15px;white-space:nowrap}
+.dil-durum.var{color:#0A7A4F}
+.dil-durum.yok{color:#B3245F}
+.dil-dugme{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}

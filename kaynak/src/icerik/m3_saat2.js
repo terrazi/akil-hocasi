@@ -50,7 +50,7 @@ turEkle('sa24', 'MAT.3.1.13', function (r) {
   const d = sa24Yaz(h, ogleden) + ':' + iki(m);
   const yan = [sa24Yaz(h, !ogleden) + ':' + iki(m), iki(h) + ':' + iki(m), sa24Yaz(h % 12 + 1, ogleden) + ':' + iki(m)].filter(function (x) { return x !== d; });
   const s = secenekKur(r, d, tekilAl(yan, 3));
-  return { q: 'Öğleden ' + (ogleden ? 'SONRA' : 'ÖNCE') + ' saat ' + h + '\u2019i ' + (m === 0 ? 'tam' : m + ' geçe') + '. 24 saatlik gösterimde nasıl yazılır?',
+  return { q: 'Öğleden ' + (ogleden ? 'SONRA' : 'ÖNCE') + ' saat ' + ekli(h, ekBelirtme) + ' ' + (m === 0 ? 'tam' : m + ' geçe') + '. 24 saatlik gösterimde nasıl yazılır?',
     gk: 's24|' + h + '.' + m + '.' + (ogleden ? 1 : 0), opts: s.opts, ans: s.ans,
     why: 'Bir günde 24 saat vardır. Öğleden önce saatler 00\u2019dan 11\u2019e, öğleden sonra 12\u2019den 23\u2019e kadar yazılır: ' + d + '.' };
 });
