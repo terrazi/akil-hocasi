@@ -4,9 +4,42 @@ const NS = 'http://www.w3.org/2000/svg';
 function svgEl(tag, at, parent, text) { const e = document.createElementNS(NS, tag); for (const k in at) e.setAttribute(k, at[k]); if (text !== undefined) e.textContent = text; if (parent) parent.appendChild(e); return e; }
 const PAYDA_OKU = { 2: 'ikide', 3: 'üçte', 4: 'dörtte', 5: 'beşte', 6: 'altıda', 7: 'yedide', 8: 'sekizde', 9: 'dokuzda', 10: 'onda', 12: 'on ikide', 100: 'yüzde' };
 function kesirOku(a, b) { return (PAYDA_OKU[b] || (oku(b) + ' bölü')) + ' ' + oku(a); }
+/* Sayının Türkçe okunuşu (ses için; 0 - 999.999.999). oku() yalnız 1000'e kadar çalışır. */
+const SES_B = ['', 'bir', 'iki', 'üç', 'dört', 'beş', 'altı', 'yedi', 'sekiz', 'dokuz'];
+const SES_O = ['', 'on', 'yirmi', 'otuz', 'kırk', 'elli', 'altmış', 'yetmiş', 'seksen', 'doksan'];
+function sesUcluk(n) {
+  const y = Math.floor(n / 100), o = Math.floor(n / 10) % 10, b = n % 10, p = [];
+  if (y) p.push(y === 1 ? 'yüz' : SES_B[y] + ' yüz');
+  if (o) p.push(SES_O[o]);
+  if (b) p.push(SES_B[b]);
+  return p.join(' ');
+}
+function sesSayi(n) {
+  n = Math.floor(Math.abs(+n || 0));
+  if (n === 0) return 'sıfır';
+  const ad = ['', ' bin', ' milyon', ' milyar'], g = [], p = [];
+  let x = n;
+  while (x > 0 && g.length < 4) { g.push(x % 1000); x = Math.floor(x / 1000); }
+  for (let i = g.length - 1; i >= 0; i--) {
+    if (!g[i]) continue;
+    p.push(i === 1 && g[i] === 1 ? 'bin' : sesUcluk(g[i]) + ad[i]);   /* 1000 "bin", "bir bin" değil */
+  }
+  return p.join(' ');
+}
+/* "4, 9, 14, 19, 24" gibi virgülle sıralanmış sayılar: ses motorları virgülü yutup tek büyük sayı gibi okuyor
+   ("dört bin dokuz yüz..."). Bu yüzden listedeki her sayı okunuşuyla yazılır; ekranda rakamlar değişmez.
+   Ondalık (3,5) ve saat (13:00) biçimleri korunur: ayıraçtan sonra boşluk şartı ve basamak sınırları bunu sağlar. */
+function sayiListeSes(t) {
+  /* basamak gruplaması boşlukla yazılan büyük sayılar ("345 678"): ses motoru iki ayrı sayı sanıyor, boşluk kaldırılır */
+  let m = String(t);
+  for (let k = 0; k < 3; k++) m = m.replace(/(\d)[ \u00A0](\d{3})(?!\d)/g, '$1$2');
+  return m.replace(/(^|[^\d.,:\/])(\d{1,9}(?:\s*,[ \u00A0]+\d{1,9})+(?:[ \u00A0]+ve[ \u00A0]+\d{1,9})?)(?!\d|[.,:\/]\d)/g, function (m, on, liste) {
+    return on + liste.replace(/\d+/g, function (s) { return sesSayi(s); });
+  });
+}
 /* sesli okuma için metni hazırlar: kesirler okunuşuyla, işlem işaretleri sözcükle (ses motorları bu işaretleri atlayabiliyor) */
 function kesirSes(t) {
-  return String(t).replace(/(\d+)\/(\d+)/g, function (m, a, b) { return kesirOku(+a, +b); })
+  return sayiListeSes(String(t)).replace(/(\d+)\/(\d+)/g, function (m, a, b) { return kesirOku(+a, +b); })
     .replace(/\s\+\s/g, ' artı ').replace(/\s[−–]\s/g, ' eksi ').replace(/\s×\s/g, ' çarpı ').replace(/\s÷\s/g, ' bölü ').replace(/\s=\s\?/g, ' kaç eder').replace(/\s=\s/g, ' eşittir ')
     .replace(/\s≠\s/g, ' eşit değildir ').replace(/\s<\s/g, ' küçüktür ').replace(/\s>\s/g, ' büyüktür ').replace(/\s≈\s/g, ' yaklaşık ').replace(/\s*→\s*/g, ', ').replace(/\s·\s/g, ', ').replace(/[▢■]/g, 'kutu').replace(/[()]/g, ' ')
     /* düzeltme (inceltme) işaretli harfler: bazı cihaz sesleri bu harfleri hiç okumuyor ("madenî" → "maden"). Sese işaretsiz hâli gider; ekranda yazım değişmez. */
@@ -37,6 +70,39 @@ function arOkunus(parca) {                                            /* Arapça
   }).filter(Boolean);
   const sonuc = kelimeler.join(' ');
   return sonuc || 'Arapça yazı';                                     /* okunuşu bilinmeyen metin sessizce atlanmaz */
+}
+/* SORU METNİ: ekrandaki Arapça yazı sesli okunmaz. Okunuşunu söylemek ("ب harfinin adı nedir?" → "be harfinin
+   adı nedir?") sorunun cevabını vermek olur; Arapça sesle okunması da aynı şekilde cevabı söyler. Bu yüzden soru
+   sorulurken Arapça parçanın yerine "ekrandaki harf / hece / kelime" denir — yazı zaten ekranda duruyor. */
+const AR_SONEK = { 'harfinin': 'harfin', 'harfi': 'harf', 'harfinde': 'harfte', 'hecesinin': 'hecenin', 'hecesi': 'hece',
+  'kelimesinin': 'kelimenin', 'kelimesi': 'kelime', 'kelimesinde': 'kelimede', 'âyeti': 'âyet', 'ayeti': 'âyet', 'âyetinin': 'âyetin' };
+function arSoruSes(t) {
+  let s = String(t);
+  if (!arVar(s)) return s;
+  const tirnakAc = '["\u00AB\u2018\u201C\u0027]?', tirnakKap = '["\u00BB\u2019\u201D\u0027]?';
+  /* "... nedir: ب" gibi sonda duran yazı: tümden düşer, soru kendi başına anlaşılır */
+  s = s.replace(new RegExp('\\s*[:\u2192]\\s*' + tirnakAc + '(?:' + AR_KELIME_RE + ')(?:[ \u00A0]+' + AR_KELIME_RE + ')*' + tirnakKap + '\\s*([.?!]?)\\s*$'),
+    function (m, nk) { return nk === '?' ? '?' : '?'; });
+  const sonekler = Object.keys(AR_SONEK).join('|');
+  s = s.replace(new RegExp(tirnakAc + '((?:' + AR_KELIME_RE + ')(?:[ \u00A0]+' + AR_KELIME_RE + ')*)' + tirnakKap + '(?:[ \u00A0]+(' + sonekler + '))?', 'g'),
+    function (m, ar, sonek) {
+      const sade = String(ar).replace(/[\u064B-\u0652\u0670\s]/g, '');
+      const cokKelime = /[ \u00A0]/.test(String(ar).trim());
+      const tur = sonek ? AR_SONEK[sonek] : cokKelime ? 'yazı' : (sade.length <= 1 ? 'harf' : sade.length <= 3 ? 'hece' : 'kelime');
+      return 'ekrandaki ' + tur;
+    });
+  s = s.replace(/(\S+l[iıuü])\s+ekrandaki\s+(\S+)/g, function (m, sifat, tur) {   /* "Şeddeli ekrandaki hece" → "ekrandaki şeddeli hece" */
+    return 'ekrandaki ' + sifat.toLocaleLowerCase('tr') + ' ' + tur;
+  });
+  s = s.replace(/\s{2,}/g, ' ').replace(/\s+([,.!?;:])/g, '$1').trim();
+  return s.charAt(0).toLocaleUpperCase('tr') + s.slice(1);
+}
+/* Arapça parçaları cümleden düşürür (Arapça ses yokken kullanılır); kalan Türkçe cümle düzgün kalsın diye
+   boşta kalan tırnak, iki nokta ve çift boşluk temizlenir. */
+function arMetinDus(t) {
+  return String(t).replace(new RegExp('["\u00AB\u2018\u201C]?(?:' + AR_RE.source + ')["\u00BB\u2019\u201D]?', 'g'), ' ')
+    .replace(/\(\s*\)/g, ' ').replace(/\s*[:\u2192]\s*([.?!]|$)/g, '$1')
+    .replace(/\s{2,}/g, ' ').replace(/\s+([,.!?;:])/g, '$1').replace(/^[\s,;:\u2192-]+/, '').trim();
 }
 function arMetinOku(t) { return String(t).replace(AR_RE, function (p) { const o = arOkunus(p); return o ? o : ''; }).replace(/\s{2,}/g, ' ').replace(/\s+([,.!?;:])/g, '$1'); }
 function arParcala(t) {                                               /* [{ar:bool, t:'...'}] */
@@ -188,7 +254,10 @@ const Ses = (function () {
           if (oldu) Canli.konus(String(metin).length * 150 + 5000);
           return oldu;
         }
-        metin = arMetinOku(metin);                                   /* Arapça ses yok: Türkçe okunuşu söyle */
+        /* Cihazda Arapça ses yok: Arap harfleri Türkçe sesle okunmaz. Türkçe ses, Arapça harfleri Türk harflerine
+           benzetip yanlış söyler; çocuk yanlış telaffuzu öğrenir. Bu yüzden Arapça parça atlanır, yazı ekranda kalır.
+           Türkçe cümlelerde okunuş zaten tırnak içinde yazılıdır ("بَ → be"), onu Türkçe ses doğru söyler. */
+        metin = arMetinDus(metin);
         if (!String(metin).trim()) { ++sira; return false; }
       }
       const ok = konus(metin, sec(k), ton(k), k.hiz, bitince);
@@ -761,7 +830,7 @@ const Oy = {
     else if (q.blok) { const svg = $('#iz-sahne'); while (svg.firstChild) svg.removeChild(svg.firstChild); const g = svgEl('svg', { x: 20, y: 14, width: 600, height: 332, preserveAspectRatio: 'xMidYMid meet' }, svg); bloklariCiz(g, q.blok); }
     else if (q.svg) { const svg = $('#iz-sahne'); while (svg.firstChild) svg.removeChild(svg.firstChild); const tmp = document.createElement('div'); tmp.innerHTML = q.svg; const ic = tmp.querySelector('svg'); if (ic) { ic.setAttribute('x', 70); ic.setAttribute('y', 20); ic.setAttribute('width', 500); ic.setAttribute('height', 320); ic.setAttribute('preserveAspectRatio', 'xMidYMid meet'); svg.appendChild(ic); } }
     $('#iz-balon').innerHTML = '<small>' + kar.ad + ' soruyor</small>' + ksr(q.q);
-    Ses.soyle('Anladın mı? ' + (q.ses || q.q)); tepki($('#iz-anlatici')); $('#iz-anlatici').classList.add('soruyor');
+    Ses.soyle('Anladın mı? ' + arSoruSes(q.ses || q.q)); tepki($('#iz-anlatici')); $('#iz-anlatici').classList.add('soruyor');
     const kutu = $('#iz-secenek'); kutu.hidden = false; kutu.className = 'secenekler' + (q.uzun ? ' tek' : '');
     kutu.innerHTML = q.opts.map(function (o, k) { return '<button data-o="' + k + '"' + (q.uzun ? ' class="uzun"' : '') + '>' + ksr(o) + '</button>'; }).join('');
     $('#iz-geri').hidden = true; $('#iz-soru-dugme').hidden = true; $('#iz-kontrol').hidden = true;
@@ -870,7 +939,7 @@ const Test = {
     const kutu = $('#ts-secenek'); kutu.className = 'secenekler' + (q.uzun ? ' tek' : '');
     kutu.innerHTML = q.opts.map(function (o, k) { return '<button data-o="' + k + '" aria-pressed="' + (self.cevap[self.i] === k) + '"' + (q.uzun ? ' class="uzun"' : '') + '>' + ksr(o) + '</button>'; }).join('');
     const b = $('#ts-ileri'); b.disabled = this.cevap[this.i] === undefined; b.textContent = this.i === n - 1 ? (D.sinav ? 'Sınavı bitir' : 'Testi bitir') : 'Sonraki soru';
-    Ses.soyle(q.ses || q.q);
+    Ses.soyle(arSoruSes(q.ses || q.q));                              /* soruda Arapça yazı seslendirilmez: cevabı vermiş olur */
   },
   sec: function (k) { this.cevap[this.i] = k; Array.prototype.forEach.call($('#ts-secenek').children, function (c, j) { c.setAttribute('aria-pressed', String(j === k)); }); $('#ts-ileri').disabled = false; },
   ileri: function () { if (this.i === this.sorular.length - 1) this.bitir(); else { this.i++; this.ciz(); const v = $('#v-ders'); if (v.scrollTo) v.scrollTo(0, 0); } },

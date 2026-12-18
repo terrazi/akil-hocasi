@@ -104,7 +104,10 @@ turEkle('k4SureAnlam', 'KUR.4.3.1', function (r) {
 turEkle('k4SureBilgi', 'KUR.4.3.2', function (r) {
   const su = r.pick(SURE4), sor = r.int(0, 1);
   if (sor === 0) {
-    const s = secenekKur(r, String(su.ayet.length), ['3', '4', '5', '6', '7', '8'].filter(function (n) { return n !== String(su.ayet.length); }).slice(0, 3));
+    /* Çeldiriler doğru sayının çevresinden seçilir: sûrelerin âyet sayısı 3 ile 11 arasında değişiyor. */
+    const dg = su.ayet.length;
+    const yakin = [dg - 2, dg - 1, dg + 1, dg + 2, dg + 3].filter(function (n) { return n >= 3 && n <= 14 && n !== dg; });
+    const s = secenekKur(r, String(dg), r.shuffle(yakin).slice(0, 3).map(String));
     return { q: su.ad + ' kaç âyettir?', gk: 'k4sb0|' + su.ad, opts: s.opts, ans: s.ans, why: su.ad + ' ' + su.ayet.length + ' âyettir. ' + su.bilgi };
   }
   const y = tekilAl(r.shuffle(SURE4.filter(function (x) { return x.ad !== su.ad; })).map(function (x) { return x.ad; }), 3);

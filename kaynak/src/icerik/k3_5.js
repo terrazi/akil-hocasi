@@ -110,8 +110,9 @@
           ['Okumaya başlamadan önce besmele çekeriz.', 'Besmele'],
           ['Şimdi âyetleri tek tek okuyalım.', 'Haydi okuyalım']
         ], [s.ad + ': ' + s.n + '. sûre, ' + s.ayet.length + ' âyet.', s.ad]),
-        sResim(1, 'Âyet âyet', s.ayet.slice(0, 5).map(function (a, j) {
-          return [(j + 1) + '. âyet: ' + a[1] + ' — ' + a[2], a[0].length <= 26 ? a[0] : '📖', (j + 1) + '. âyet', a[1].length <= 22 ? a[1] : (j + 1) + '. âyet'];
+        /* Âyetler yan yana küçük döşemelere sığmıyordu; her âyet sırayla büyük gösterilir, altında okunuşu yazar. */
+        sArapHarf(1, 'Âyet âyet', s.ayet.slice(0, 5).map(function (a, j) {
+          return [(j + 1) + '. âyet: ' + a[1] + ' — ' + a[2], a[0], (j + 1) + '. âyet · ' + a[1], (j + 1) + '. âyet'];
         }), [s.ad + '\u2019ni âyet âyet okuduk.', 'Okuma']),
         sKart(2, 'Anlamını öğrenelim', s.ayet.slice(0, 5).map(function (a, j) {
           return [(j + 1) + '. âyetin anlamı: ' + a[2], (j + 1) + '. âyet'];

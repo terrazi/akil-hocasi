@@ -59,13 +59,15 @@ function eoNoktaCift() {                                             /* benzer h
 }
 /* MANTIK-SON */
 const EgOyun = {
-  kod: 'eo', st: null, oyun: '',
-  ac: function () { this.st = null; this.oyun = ''; Masa.ac(this); this.liste(); },
+  kod: 'eo', st: null, oyun: '', grup: '',
+  ac: function (grup) { this.st = null; this.oyun = ''; this.grup = grup || ''; Masa.ac(this); this.liste(); },
   dur: function () { Ses.sus(); if (this.sayac) { clearInterval(this.sayac); this.sayac = null; } },
   liste: function () {
     this.dur(); this.st = null; this.oyun = '';
-    const kay = Kayit.al().eo || {};
-    Masa.skor('<b>Eğitim Oyunları</b><span>İngilizce ve Kur\u2019an öğretimi</span>'); Masa.ipucu('Bir oyuna dokun; her oyun kısa turlar hâlinde oynanır.');
+    const kay = Kayit.al().eo || {}, tek = this.grup;                /* ana ekrandan gelindiyse yalnız o grubun oyunları */
+    Masa.skor('<b>' + (tek === 'ing' ? 'İngilizce Oyunları' : tek === 'kuran' ? 'Arapça Oyunları' : 'Eğitim Oyunları') +
+      '</b><span>' + (tek === 'ing' ? 'kelime, dinleme, cümle' : tek === 'kuran' ? 'harf, hece, kelime okuma' : 'İngilizce ve Arapça') + '</span>');
+    Masa.ipucu('Bir oyuna dokun; her oyun kısa turlar hâlinde oynanır.');
     const grup = function (g, baslik, aciklama) {
       return '<h3 class="eo-grup">' + baslik + '</h3><p class="eo-not">' + aciklama + '</p><div class="eo-izgara">' +
         EO_OYUN.filter(function (o) { return o.grup === g; }).map(function (o) {
@@ -74,10 +76,9 @@ const EgOyun = {
             '<span class="eo-ad"><b>' + o.ad + '</b><i>' + o.soz + '</i>' + (en ? '<small>en iyi ' + en + ' puan</small>' : '') + '</span></button>';
         }).join('') + '</div>';
     };
-    $('#ms-alan').innerHTML = '<div class="eo-liste">' +
-      grup('kuran', (ikonCiz('bas_arapca', 30) || e3d('📖', 30)) + ' Arapça Oyunları', 'Harfleri tanı, benzerlerini ayır, harekeli heceleri oku.') +
-      grup('ing', (ikonCiz('bas_ingoyun', 30) || e3d('🔤', 30)) + ' İngilizce Oyunları', 'Kelime, dinleme ve cümle kurma; sonra kelimeleri gruplara ayır.') +
-      '</div>';
+    const ar = grup('kuran', (ikonCiz('bas_arapca', 30) || e3d('📖', 30)) + ' Arapça Oyunları', 'Harfleri tanı, benzerlerini ayır, harekeli heceleri oku.');
+    const ing = grup('ing', (ikonCiz('bas_ingoyun', 30) || e3d('🔤', 30)) + ' İngilizce Oyunları', 'Kelime, dinleme ve cümle kurma; sonra kelimeleri gruplara ayır.');
+    $('#ms-alan').innerHTML = '<div class="eo-liste">' + (tek === 'ing' ? ing : tek === 'kuran' ? ar : ar + ing) + '</div>';
     Masa.pano('');
   },
   dugme: function (is, b) {
@@ -89,6 +90,7 @@ const EgOyun = {
   },
   basla: function (k, sev) {
     const o = EO_OYUN.filter(function (x) { return x.k === k; })[0]; if (!o) return this.liste();
+    this.grup = o.grup;                                              /* oyun bitince aynı grubun listesine dönülür */
     if (o.grup === 'ing' && k !== 'sepet') { Masa.kapat(); IngOyun.ac(k); return; }
     if (o.sev && !sev) return this.seviyeSor(k);
     this.oyun = k; this.sev = sev || 'harf';
@@ -256,7 +258,11 @@ const EgOyun = {
     this.tiklaSepet = function (ad) { self.cevap(ad === dogruG.ad, kelime + ' → ' + dogruG.ad + ' (' + dogruG.tr + ')', dogruG.ad); };
   },
   tikla: function (e) {
-    let b = e.target.closest('[data-eo-harf]'); if (b && this.tiklaHarf) return this.tiklaHarf(b.dataset.eoHarf);
+    /* liste ve seviye ekranlarının düğmeleri oyun alanında duruyor: Masa yalnız panodaki data-ms'i dağıtır,
+       bu yüzden alandaki data-ms düğmelerini burada karşılıyoruz. */
+    let b = e.target.closest('[data-ms]');
+    if (b) { const is = b.dataset.ms; return is === 'cik' ? Masa.kapat() : this.dugme(is, b); }
+    b = e.target.closest('[data-eo-harf]'); if (b && this.tiklaHarf) return this.tiklaHarf(b.dataset.eoHarf);
     b = e.target.closest('[data-eo-nokta]'); if (b && this.tiklaNokta) return this.tiklaNokta(b.dataset.eoNokta);
     b = e.target.closest('[data-eo-hece]'); if (b && this.tiklaHece) return this.tiklaHece(b.dataset.eoHece);
     b = e.target.closest('[data-eo-sepet]'); if (b && this.tiklaSepet) return this.tiklaSepet(b.dataset.eoSepet);

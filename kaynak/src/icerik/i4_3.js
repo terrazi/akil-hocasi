@@ -2,7 +2,7 @@
 
 const ING4_KURAL2 = [
   ['stand up', 'ayağa kalk', 'stend ap'], ['sit down', 'otur', 'sit davn'], ['be quiet', 'sessiz ol', 'bi kvayıt'],
-  ['open the door', 'kapıyı aç', 'oupın dı dor'], ['close the window', 'pencereyi kapat', 'klouz dı vindov'],
+  ['open the door', 'kapıyı aç', 'oupın dı dor'], ['close the window', 'pencereyi kapat', 'klouz dı vindou'],
   ['raise your hand', 'elini kaldır', 'reyz yor hend'], ['come in', 'içeri gel', 'kam in'],
   ['look at the board', 'tahtaya bak', 'luk et dı bord'], ['read the text', 'metni oku', 'rid dı tekst'],
   ['write your name', 'adını yaz', 'rayt yor neym']

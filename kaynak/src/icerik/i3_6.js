@@ -41,7 +41,7 @@ ingKonu3({ id: 'i3-5-3', birim: 4, cikti: 'İNG.3.5.3', ad: 'Sports: Sporlar',
 
 ingKonu3({ id: 'i3-5-4', birim: 4, cikti: 'İNG.3.5.4', ad: 'At the Playground: Oyun parkı',
   tablo: [['park', 'park', 'park'], ['swing', 'salıncak', 'sving'], ['slide', 'kaydırak', 'slayd'],
-    ['seesaw', 'tahterevalli', 'sisov'], ['sandbox', 'kum havuzu', 'sendboks'], ['bench', 'bank', 'benç'],
+    ['seesaw', 'tahterevalli', 'sisou'], ['sandbox', 'kum havuzu', 'sendboks'], ['bench', 'bank', 'benç'],
     ['tree', 'ağaç', 'tri'], ['grass', 'çimen', 'gras'], ['play', 'oynamak', 'pley'], ['run', 'koşmak', 'ran']],
   tanit: [['swing', '🪂'], ['slide', '🛝'], ['park', '🏞️'], ['tree', '🌳']],
   giris: 'Oyun parkındaki şeyleri öğrenelim.', serit: 'Oyun parkı',

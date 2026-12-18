@@ -2531,9 +2531,42 @@ const NS = 'http://www.w3.org/2000/svg';
 function svgEl(tag, at, parent, text) { const e = document.createElementNS(NS, tag); for (const k in at) e.setAttribute(k, at[k]); if (text !== undefined) e.textContent = text; if (parent) parent.appendChild(e); return e; }
 const PAYDA_OKU = { 2: 'ikide', 3: 'üçte', 4: 'dörtte', 5: 'beşte', 6: 'altıda', 7: 'yedide', 8: 'sekizde', 9: 'dokuzda', 10: 'onda', 12: 'on ikide', 100: 'yüzde' };
 function kesirOku(a, b) { return (PAYDA_OKU[b] || (oku(b) + ' bölü')) + ' ' + oku(a); }
+/* Sayının Türkçe okunuşu (ses için; 0 - 999.999.999). oku() yalnız 1000'e kadar çalışır. */
+const SES_B = ['', 'bir', 'iki', 'üç', 'dört', 'beş', 'altı', 'yedi', 'sekiz', 'dokuz'];
+const SES_O = ['', 'on', 'yirmi', 'otuz', 'kırk', 'elli', 'altmış', 'yetmiş', 'seksen', 'doksan'];
+function sesUcluk(n) {
+  const y = Math.floor(n / 100), o = Math.floor(n / 10) % 10, b = n % 10, p = [];
+  if (y) p.push(y === 1 ? 'yüz' : SES_B[y] + ' yüz');
+  if (o) p.push(SES_O[o]);
+  if (b) p.push(SES_B[b]);
+  return p.join(' ');
+}
+function sesSayi(n) {
+  n = Math.floor(Math.abs(+n || 0));
+  if (n === 0) return 'sıfır';
+  const ad = ['', ' bin', ' milyon', ' milyar'], g = [], p = [];
+  let x = n;
+  while (x > 0 && g.length < 4) { g.push(x % 1000); x = Math.floor(x / 1000); }
+  for (let i = g.length - 1; i >= 0; i--) {
+    if (!g[i]) continue;
+    p.push(i === 1 && g[i] === 1 ? 'bin' : sesUcluk(g[i]) + ad[i]);   /* 1000 "bin", "bir bin" değil */
+  }
+  return p.join(' ');
+}
+/* "4, 9, 14, 19, 24" gibi virgülle sıralanmış sayılar: ses motorları virgülü yutup tek büyük sayı gibi okuyor
+   ("dört bin dokuz yüz..."). Bu yüzden listedeki her sayı okunuşuyla yazılır; ekranda rakamlar değişmez.
+   Ondalık (3,5) ve saat (13:00) biçimleri korunur: ayıraçtan sonra boşluk şartı ve basamak sınırları bunu sağlar. */
+function sayiListeSes(t) {
+  /* basamak gruplaması boşlukla yazılan büyük sayılar ("345 678"): ses motoru iki ayrı sayı sanıyor, boşluk kaldırılır */
+  let m = String(t);
+  for (let k = 0; k < 3; k++) m = m.replace(/(\d)[ \u00A0](\d{3})(?!\d)/g, '$1$2');
+  return m.replace(/(^|[^\d.,:\/])(\d{1,9}(?:\s*,[ \u00A0]+\d{1,9})+(?:[ \u00A0]+ve[ \u00A0]+\d{1,9})?)(?!\d|[.,:\/]\d)/g, function (m, on, liste) {
+    return on + liste.replace(/\d+/g, function (s) { return sesSayi(s); });
+  });
+}
 /* sesli okuma için metni hazırlar: kesirler okunuşuyla, işlem işaretleri sözcükle (ses motorları bu işaretleri atlayabiliyor) */
 function kesirSes(t) {
-  return String(t).replace(/(\d+)\/(\d+)/g, function (m, a, b) { return kesirOku(+a, +b); })
+  return sayiListeSes(String(t)).replace(/(\d+)\/(\d+)/g, function (m, a, b) { return kesirOku(+a, +b); })
     .replace(/\s\+\s/g, ' artı ').replace(/\s[−–]\s/g, ' eksi ').replace(/\s×\s/g, ' çarpı ').replace(/\s÷\s/g, ' bölü ').replace(/\s=\s\?/g, ' kaç eder').replace(/\s=\s/g, ' eşittir ')
     .replace(/\s≠\s/g, ' eşit değildir ').replace(/\s<\s/g, ' küçüktür ').replace(/\s>\s/g, ' büyüktür ').replace(/\s≈\s/g, ' yaklaşık ').replace(/\s*→\s*/g, ', ').replace(/\s·\s/g, ', ').replace(/[▢■]/g, 'kutu').replace(/[()]/g, ' ')
     /* düzeltme (inceltme) işaretli harfler: bazı cihaz sesleri bu harfleri hiç okumuyor ("madenî" → "maden"). Sese işaretsiz hâli gider; ekranda yazım değişmez. */
@@ -2564,6 +2597,39 @@ function arOkunus(parca) {                                            /* Arapça
   }).filter(Boolean);
   const sonuc = kelimeler.join(' ');
   return sonuc || 'Arapça yazı';                                     /* okunuşu bilinmeyen metin sessizce atlanmaz */
+}
+/* SORU METNİ: ekrandaki Arapça yazı sesli okunmaz. Okunuşunu söylemek ("ب harfinin adı nedir?" → "be harfinin
+   adı nedir?") sorunun cevabını vermek olur; Arapça sesle okunması da aynı şekilde cevabı söyler. Bu yüzden soru
+   sorulurken Arapça parçanın yerine "ekrandaki harf / hece / kelime" denir — yazı zaten ekranda duruyor. */
+const AR_SONEK = { 'harfinin': 'harfin', 'harfi': 'harf', 'harfinde': 'harfte', 'hecesinin': 'hecenin', 'hecesi': 'hece',
+  'kelimesinin': 'kelimenin', 'kelimesi': 'kelime', 'kelimesinde': 'kelimede', 'âyeti': 'âyet', 'ayeti': 'âyet', 'âyetinin': 'âyetin' };
+function arSoruSes(t) {
+  let s = String(t);
+  if (!arVar(s)) return s;
+  const tirnakAc = '["\u00AB\u2018\u201C\u0027]?', tirnakKap = '["\u00BB\u2019\u201D\u0027]?';
+  /* "... nedir: ب" gibi sonda duran yazı: tümden düşer, soru kendi başına anlaşılır */
+  s = s.replace(new RegExp('\\s*[:\u2192]\\s*' + tirnakAc + '(?:' + AR_KELIME_RE + ')(?:[ \u00A0]+' + AR_KELIME_RE + ')*' + tirnakKap + '\\s*([.?!]?)\\s*$'),
+    function (m, nk) { return nk === '?' ? '?' : '?'; });
+  const sonekler = Object.keys(AR_SONEK).join('|');
+  s = s.replace(new RegExp(tirnakAc + '((?:' + AR_KELIME_RE + ')(?:[ \u00A0]+' + AR_KELIME_RE + ')*)' + tirnakKap + '(?:[ \u00A0]+(' + sonekler + '))?', 'g'),
+    function (m, ar, sonek) {
+      const sade = String(ar).replace(/[\u064B-\u0652\u0670\s]/g, '');
+      const cokKelime = /[ \u00A0]/.test(String(ar).trim());
+      const tur = sonek ? AR_SONEK[sonek] : cokKelime ? 'yazı' : (sade.length <= 1 ? 'harf' : sade.length <= 3 ? 'hece' : 'kelime');
+      return 'ekrandaki ' + tur;
+    });
+  s = s.replace(/(\S+l[iıuü])\s+ekrandaki\s+(\S+)/g, function (m, sifat, tur) {   /* "Şeddeli ekrandaki hece" → "ekrandaki şeddeli hece" */
+    return 'ekrandaki ' + sifat.toLocaleLowerCase('tr') + ' ' + tur;
+  });
+  s = s.replace(/\s{2,}/g, ' ').replace(/\s+([,.!?;:])/g, '$1').trim();
+  return s.charAt(0).toLocaleUpperCase('tr') + s.slice(1);
+}
+/* Arapça parçaları cümleden düşürür (Arapça ses yokken kullanılır); kalan Türkçe cümle düzgün kalsın diye
+   boşta kalan tırnak, iki nokta ve çift boşluk temizlenir. */
+function arMetinDus(t) {
+  return String(t).replace(new RegExp('["\u00AB\u2018\u201C]?(?:' + AR_RE.source + ')["\u00BB\u2019\u201D]?', 'g'), ' ')
+    .replace(/\(\s*\)/g, ' ').replace(/\s*[:\u2192]\s*([.?!]|$)/g, '$1')
+    .replace(/\s{2,}/g, ' ').replace(/\s+([,.!?;:])/g, '$1').replace(/^[\s,;:\u2192-]+/, '').trim();
 }
 function arMetinOku(t) { return String(t).replace(AR_RE, function (p) { const o = arOkunus(p); return o ? o : ''; }).replace(/\s{2,}/g, ' ').replace(/\s+([,.!?;:])/g, '$1'); }
 function arParcala(t) {                                               /* [{ar:bool, t:'...'}] */
@@ -2715,7 +2781,10 @@ const Ses = (function () {
           if (oldu) Canli.konus(String(metin).length * 150 + 5000);
           return oldu;
         }
-        metin = arMetinOku(metin);                                   /* Arapça ses yok: Türkçe okunuşu söyle */
+        /* Cihazda Arapça ses yok: Arap harfleri Türkçe sesle okunmaz. Türkçe ses, Arapça harfleri Türk harflerine
+           benzetip yanlış söyler; çocuk yanlış telaffuzu öğrenir. Bu yüzden Arapça parça atlanır, yazı ekranda kalır.
+           Türkçe cümlelerde okunuş zaten tırnak içinde yazılıdır ("بَ → be"), onu Türkçe ses doğru söyler. */
+        metin = arMetinDus(metin);
         if (!String(metin).trim()) { ++sira; return false; }
       }
       const ok = konus(metin, sec(k), ton(k), k.hiz, bitince);
@@ -3288,7 +3357,7 @@ const Oy = {
     else if (q.blok) { const svg = $('#iz-sahne'); while (svg.firstChild) svg.removeChild(svg.firstChild); const g = svgEl('svg', { x: 20, y: 14, width: 600, height: 332, preserveAspectRatio: 'xMidYMid meet' }, svg); bloklariCiz(g, q.blok); }
     else if (q.svg) { const svg = $('#iz-sahne'); while (svg.firstChild) svg.removeChild(svg.firstChild); const tmp = document.createElement('div'); tmp.innerHTML = q.svg; const ic = tmp.querySelector('svg'); if (ic) { ic.setAttribute('x', 70); ic.setAttribute('y', 20); ic.setAttribute('width', 500); ic.setAttribute('height', 320); ic.setAttribute('preserveAspectRatio', 'xMidYMid meet'); svg.appendChild(ic); } }
     $('#iz-balon').innerHTML = '<small>' + kar.ad + ' soruyor</small>' + ksr(q.q);
-    Ses.soyle('Anladın mı? ' + (q.ses || q.q)); tepki($('#iz-anlatici')); $('#iz-anlatici').classList.add('soruyor');
+    Ses.soyle('Anladın mı? ' + arSoruSes(q.ses || q.q)); tepki($('#iz-anlatici')); $('#iz-anlatici').classList.add('soruyor');
     const kutu = $('#iz-secenek'); kutu.hidden = false; kutu.className = 'secenekler' + (q.uzun ? ' tek' : '');
     kutu.innerHTML = q.opts.map(function (o, k) { return '<button data-o="' + k + '"' + (q.uzun ? ' class="uzun"' : '') + '>' + ksr(o) + '</button>'; }).join('');
     $('#iz-geri').hidden = true; $('#iz-soru-dugme').hidden = true; $('#iz-kontrol').hidden = true;
@@ -3397,7 +3466,7 @@ const Test = {
     const kutu = $('#ts-secenek'); kutu.className = 'secenekler' + (q.uzun ? ' tek' : '');
     kutu.innerHTML = q.opts.map(function (o, k) { return '<button data-o="' + k + '" aria-pressed="' + (self.cevap[self.i] === k) + '"' + (q.uzun ? ' class="uzun"' : '') + '>' + ksr(o) + '</button>'; }).join('');
     const b = $('#ts-ileri'); b.disabled = this.cevap[this.i] === undefined; b.textContent = this.i === n - 1 ? (D.sinav ? 'Sınavı bitir' : 'Testi bitir') : 'Sonraki soru';
-    Ses.soyle(q.ses || q.q);
+    Ses.soyle(arSoruSes(q.ses || q.q));                              /* soruda Arapça yazı seslendirilmez: cevabı vermiş olur */
   },
   sec: function (k) { this.cevap[this.i] = k; Array.prototype.forEach.call($('#ts-secenek').children, function (c, j) { c.setAttribute('aria-pressed', String(j === k)); }); $('#ts-ileri').disabled = false; },
   ileri: function () { if (this.i === this.sorular.length - 1) this.bitir(); else { this.i++; this.ciz(); const v = $('#v-ders'); if (v.scrollTo) v.scrollTo(0, 0); } },
@@ -3547,9 +3616,11 @@ function sOzet(b, turler, baslik) {
       if (w && !gorulen[w] && w.length >= 12 && w.length <= 150) { gorulen[w] = 1; satirlar.push(w); }
     }
     if (!satirlar.length) { S.adim('Öğrendiklerimizi birlikte hatırlayalım.', 'Özet', function () { gir(bs); }); return; }
-    const n = satirlar.length, h = n <= 3 ? 58 : n === 4 ? 50 : 42, ara = 8;
-    const top = n * h + (n - 1) * ara, y0 = 192 - top / 2 + h / 2;
-    const kutular = satirlar.map(function (t, i) { return sKutu(S, 320, y0 + i * (h + ara), 584, h, RENK_SIRA[i % 6], t, 17, 2); });
+    const n = satirlar.length, ara = n >= 5 ? 7 : 8, band = 352 - SK_UST;   /* başlığın altı ile tuvalin altı arası */
+    const h = Math.max(26, Math.min(n <= 3 ? 58 : n === 4 ? 50 : 42, (band - (n - 1) * ara) / n));
+    const satir = h >= 40 ? 2 : 1, boy = Math.min(17, Math.max(13, Math.round(h * (satir === 2 ? 0.40 : 0.44))));
+    const top = n * h + (n - 1) * ara, y0 = SK_UST + (band - top) / 2 + h / 2;
+    const kutular = satirlar.map(function (t, i) { return sKutu(S, 320, y0 + i * (h + ara), 584, h, RENK_SIRA[i % 6], t, boy, satir); });
     S.adim('Şimdi bu bölümde öğrendiklerimizi örneklerle birlikte hatırlayalım.', 'Özet ve örnekler', function () { gir(bs); });
     satirlar.forEach(function (t, i) { S.adim(t, t, function () { gir(kutular[i], 520); }); });
   } };
@@ -3631,7 +3702,13 @@ function sDoseme(S, x, y, w, h, renk, em, etiket, emBoy) {
   return S.e(x, y, function (n) {
     kutuCiz(n, 0, 0, w, h, renk);
     const arap = typeof arVar === 'function' && em && arVar(em);
-    const eb = emBoy || (arap ? Math.max(22, Math.min(w * 0.82, h * 0.74, (w - 10) / (String(em).length * 0.52))) : Math.min(60, w * 0.5, h * 0.5));
+    /* Arap harfleri Amiri fontunda çizgi üstü ve altına taşar; etiket varsa harf küçültülüp yukarı alınır,
+       yoksa kutuyu rahat doldurur. Böylece harf ne kutudan taşar ne de altındaki yazıyı kapatır. */
+    const arUst = etiket ? Math.min(w * 0.62, h * 0.50) : Math.min(w * 0.82, h * 0.70);
+    /* Arapça yazının genişliği harekesiz harf sayısına bağlıdır; punto kutuya sığacak şekilde hesaplanır
+       (kısa harfler için büyük, uzun yazılarda küçük). Taban 13: daha küçüğü okunmaz, o yüzden sığmıyorsa küçülmeye devam etmez. */
+    const arHarf = String(em || '').replace(/[\u064B-\u0652\u0670\s]/g, '').length || 1;
+    const eb = emBoy || (arap ? Math.max(13, Math.min(arUst, (w - 14) / (arHarf * 0.58))) : Math.min(60, w * 0.5, h * 0.5));
     /* etiketin gerçek fotoğraflı kartı varsa emoji yerine fotoğraf konur */
     let foto = '';
     if (!arap && etiket && typeof kk4Anahtar === 'function') {
@@ -3646,8 +3723,9 @@ function sDoseme(S, x, y, w, h, renk, em, etiket, emBoy) {
       svgEl('image', { x: -ib / 2, y: my - ib / 2, width: ib, height: ib,
         preserveAspectRatio: 'xMidYMid meet', href: 'data:image/webp;base64,' + foto }, n);
     } else if (em) {
-      svgEl('text', Object.assign({ x: 0, y: (etiket ? -h * 0.12 : 0) + eb * 0.36, 'font-size': eb, 'text-anchor': 'middle' },
-        arap ? { 'font-family': 'Amiri, serif', direction: 'rtl' } : {}), n, em);
+      svgEl('text', Object.assign({ x: 0, 'font-size': eb, 'text-anchor': 'middle' },
+        arap ? { y: (etiket ? -h * 0.15 : 0), 'dominant-baseline': 'central', 'font-family': 'Amiri, serif', direction: 'rtl' }
+             : { y: (etiket ? -h * 0.12 : 0) + eb * 0.36 }), n, em);
     }
     if (etiket) metinCiz(n, 0, em ? h * 0.3 : 0, etiket, em ? 17 : 20, w - 12, '#22305A', 2);
   });
@@ -3658,15 +3736,21 @@ function sDoseme(S, x, y, w, h, renk, em, etiket, emBoy) {
    sağdan sola küçük şerit hâlinde kalır. ogeler: [anlatım, 'ا', 'elif', altyazı?] */
 function sArapHarf(b, baslik, ogeler, serit) {
   return { b: b, kur: function (S) {
-    const bs = sBaslik(S, baslik), yB = serit ? 158 : 174;
+    const bs = sBaslik(S, baslik), yB = serit ? 168 : 180;   /* kutunun üstü başlığın altında kalsın */
     let ilk = true, i = 0, oncekiler = [];
     ogeler.forEach(function (o) {
       let buyuk = null, ad = null;
       if (o[1]) {
         const sira = i;
+        /* Kutu, içindeki yazıya göre genişler: tek harf küçük kutuda büyük görünür, âyet gibi uzun yazı
+           geniş kutuya sığacak puntoyla yazılır. Böylece hiçbir yazı kutusundan taşmaz. */
+        const hs = String(o[1]).replace(/[\u064B-\u0652\u0670\s]/g, '').length || 1;
+        const kw = hs <= 2 ? 330 : hs <= 6 ? 440 : 600;
+        const punto = Math.max(22, Math.min(164, (kw - 36) / (hs * 0.58)));
         buyuk = S.e(320, yB, function (nd) {
-          kutuCiz(nd, 0, 0, 330, 206, RENK_SIRA[sira % 6]);
-          svgEl('text', { x: 0, y: 40, 'font-size': 164, 'font-family': 'Amiri, serif', direction: 'rtl', 'text-anchor': 'middle', fill: '#15224A' }, nd, o[1]);
+          kutuCiz(nd, 0, 0, kw, 206, RENK_SIRA[sira % 6]);
+          svgEl('text', { x: 0, y: punto * 0.24, 'font-size': punto, 'font-family': 'Amiri, serif', direction: 'rtl',
+            'text-anchor': 'middle', 'dominant-baseline': 'central', fill: '#15224A' }, nd, o[1]);
         });
         ad = S.e(320, yB + 122, function (nd) { metinCiz(nd, 0, 0, o[2] || '', 29, 320, '#22305A', 1); });
         i++;
@@ -3687,14 +3771,20 @@ function sArapHarf(b, baslik, ogeler, serit) {
    serit: [say, şeritteki kısa yazı] (sahnenin sonunda alta gelen özet) */
 function seritAdimi(S, serit) { if (!serit) return; const e = S.serit(serit[1]); S.adim(serit[0], serit[2] || serit[0], function () { gir(e); }); }
 
-/* Kart sahnesi: başlık + alt alta en çok 4 bilgi kartı. adimlar: [[say, kartYazısı | null, alt?], ...] */
+/* Kart sahnesi: başlık + alt alta bilgi kartları (en çok 6). adimlar: [[say, kartYazısı | null, alt?], ...]
+   Kartlar başlık (y 40) ile alt şerit (y 307'den başlar) arasındaki boşluğa sığdırılır: yükseklik, aradaki boşluk
+   ve yazı puntosu kart sayısına göre hesaplanır. Böylece 5-6 kartta kartlar başlığın ya da şeridin altında kalmaz. */
+const SK_UST = 76;                                                 /* iki satırlı başlığın altı */
 function sKart(b, baslik, adimlar, serit) {
   return { b: b, kur: function (S) {
     const bs = sBaslik(S, baslik), kartlar = adimlar.filter(function (a) { return a[1]; }), n = kartlar.length;
-    const h = n <= 2 ? 66 : n === 3 ? 60 : 50, ara = 10, top = n * h + (n - 1) * ara, y0 = (serit ? 180 : 195) - top / 2 + h / 2;
+    const alt = serit ? 303 : 352, band = alt - SK_UST, ara = n >= 5 ? 8 : 10;
+    const h = Math.max(26, Math.min(n <= 2 ? 66 : n === 3 ? 60 : 50, (band - (n - 1) * ara) / n));
+    const satir = h >= 46 ? 2 : 1, boy = Math.min(21, Math.max(15, Math.round(h * (satir === 2 ? 0.42 : 0.46))));
+    const top = n * h + (n - 1) * ara, y0 = SK_UST + (band - top) / 2 + h / 2;
     let i = 0, ilk = true;
     adimlar.forEach(function (a) {
-      const e = a[1] ? sKutu(S, 320, y0 + i * (h + ara), 566, h, RENK_SIRA[i % 6], a[1], 21, 2) : null; if (a[1]) i++;
+      const e = a[1] ? sKutu(S, 320, y0 + i * (h + ara), 566, h, RENK_SIRA[i % 6], a[1], boy, satir) : null; if (a[1]) i++;
       const bas = ilk; ilk = false;
       S.adim(a[0], a[2] || a[0], function () { if (bas) gir(bs); if (e) gir(e); });
     });
@@ -3722,10 +3812,14 @@ function sIki(b, baslik, sol, sag, adimlar, serit) {
   return { b: b, kur: function (S) {
     const bs = sBaslik(S, baslik), xs = [172, 468], ust = [sKutu(S, xs[0], 86, 280, 40, 'mavi', sol, 21, 1), sKutu(S, xs[1], 86, 280, 40, 'turuncu', sag, 21, 1)];
     const say = [0, 0], top = [0, 0]; adimlar.forEach(function (a) { if (a[1] === 0 || a[1] === 1) top[a[1]]++; });
-    const en = Math.max(top[0], top[1]), h = en <= 3 ? 46 : en === 4 ? 40 : 34, ara = 8; let ilk = true;
+    /* Ögeler sütun başlığının altı (y 110) ile şeridin üstü arasına sığdırılır: 5-6 ögede kutular taşmasın. */
+    const en = Math.max(top[0], top[1]), altSinir = serit ? 303 : 352, band = altSinir - 110, ara = en >= 5 ? 6 : 8;
+    const h = Math.max(24, Math.min(en <= 3 ? 46 : en === 4 ? 40 : 34, (band - (en - 1) * ara) / en));
+    const satir = h >= 34 ? 2 : 1, boy = Math.min(18, Math.max(13, Math.round(h * (satir === 2 ? 0.40 : 0.46))));
+    const y1 = 110 + h / 2; let ilk = true;
     adimlar.forEach(function (a) {
       let e = null;
-      if (a[1] === 0 || a[1] === 1) { e = sKutu(S, xs[a[1]], 138 + say[a[1]] * (h + ara), 280, h, 'beyaz', a[2], 18, 2); say[a[1]]++; }
+      if (a[1] === 0 || a[1] === 1) { e = sKutu(S, xs[a[1]], y1 + say[a[1]] * (h + ara), 280, h, 'beyaz', a[2], boy, satir); say[a[1]]++; }
       const bas = ilk; ilk = false;
       S.adim(a[0], a[3] || a[0], function () { if (bas) { gir(bs); gir(ust[0], 500, 150); gir(ust[1], 500, 300); } if (e) gir(e); });
     });
@@ -3735,12 +3829,14 @@ function sIki(b, baslik, sol, sag, adimlar, serit) {
 /* Sıra sahnesi: oklarla bağlanan adımlar (süreç, döngü, sıralama). ogeler: [[say, emoji, etiket, alt?], ...]; dongu: son adımdan ilke ok */
 function sSira(b, baslik, ogeler, serit, dongu) {
   return { b: b, kur: function (S) {
-    const bs = sBaslik(S, baslik), d = ogeler.filter(function (o) { return o[1] || o[2]; }), n = d.length, w = Math.min(132, (590 - (n - 1) * 34) / n), h = 132, y = serit ? 176 : 188;
+    const bs = sBaslik(S, baslik), d = ogeler.filter(function (o) { return o[1] || o[2]; }), n = d.length;
+    const bos = n > 6 ? 14 : 34;                                     /* çok ögede kutular arası boşluk daraltılır */
+    const w = Math.max(40, Math.min(132, (590 - (n - 1) * bos) / n)), h = 132, y = serit ? 176 : 188;
     let i = 0, ilk = true, onceki = null;
     ogeler.forEach(function (o) {
       let e = null, ok = null;
       if (o[1] || o[2]) {
-        const yon = sYon(), x = 320 + yon * (i - (n - 1) / 2) * (w + 34); e = sDoseme(S, x, y, w, h, RENK_SIRA[i % 6], o[1], o[2]);
+        const yon = sYon(), x = 320 + yon * (i - (n - 1) / 2) * (w + bos); e = sDoseme(S, x, y, w, h, RENK_SIRA[i % 6], o[1], o[2]);
         if (onceki !== null) ok = yon > 0 ? sOk(S, onceki + w / 2 + 5, y, x - w / 2 - 6, y) : sOk(S, onceki - w / 2 - 5, y, x + w / 2 + 6, y);
         onceki = x; i++;
       }
@@ -3748,7 +3844,7 @@ function sSira(b, baslik, ogeler, serit, dongu) {
       S.adim(o[0], o[3] || o[0], function () { if (bas) gir(bs); if (ok) gir(ok, 400); if (e) gir(e, 650, ok ? 250 : 0); });
     });
     if (dongu && n > 1) {
-      const x0 = 320 - (n - 1) / 2 * (w + 34), x1 = 320 + (n - 1) / 2 * (w + 34), yy = y + h / 2 + 6;
+      const x0 = 320 - (n - 1) / 2 * (w + bos), x1 = 320 + (n - 1) / 2 * (w + bos), yy = y + h / 2 + 6;
       const don = S.e(0, 0, function (g) { svgEl('path', { d: 'M' + x1 + ' ' + yy + 'q0 26 -30 26H' + (x0 + 30) + 'q-30 0 -30 -26M' + (x0 - 8) + ' ' + (yy + 10) + 'L' + x0 + ' ' + yy + 'L' + (x0 + 8) + ' ' + (yy + 10), fill: 'none', stroke: '#5B6C93', 'stroke-width': 3, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' }, g); });
       S.adim(dongu, dongu, function () { gir(don); });
     }
@@ -3780,7 +3876,7 @@ function etkinlikGovde(o) {
   return Object.assign({
     tur: 0, g: [],
     basla: function () { this.g = o.uret(Rast(Math.floor(Math.random() * 1e9) + 1)); this.tur = 0; this.yeni(); },
-    yeni: function () { const g = this.g[this.tur]; dnSifirla(); dnTur(this.g.length, this.tur); this.sifirla(g); dnBalon(g.yonerge); Ses.soyle(g.ses || g.yonerge); this.ciz(); },
+    yeni: function () { const g = this.g[this.tur]; dnSifirla(); dnTur(this.g.length, this.tur); this.sifirla(g); dnBalon(g.yonerge); Ses.soyle(arSoruSes(g.ses || g.yonerge)); this.ciz(); },
     son: function () { return this.tur === this.g.length - 1; },
     sonraki: function () { if (this.son()) dnBitir(); else { this.tur++; this.yeni(); } }
   }, o.is);
@@ -15787,7 +15883,7 @@ const ING_SELAM = [
   ['good night', 'iyi geceler', 'gud nayt'], ['goodbye', 'hoşça kal', 'gudbay'], ['bye', 'güle güle', 'bay'],
   ['see you', 'görüşürüz', 'si yu'], ['welcome', 'hoş geldin', 'velkım'], ['please', 'lütfen', 'pliz'],
   ['thank you', 'teşekkür ederim', 'tenk yu'], ['sorry', 'özür dilerim', 'sori'], ['yes', 'evet', 'yes'],
-  ['no', 'hayır', 'nov'], ['my name is', 'benim adım', 'may neym iz'], ['how are you', 'nasılsın', 'hav ar yu'],
+  ['no', 'hayır', 'nou'], ['my name is', 'benim adım', 'may neym iz'], ['how are you', 'nasılsın', 'hav ar yu'],
   ['I am fine', 'iyiyim', 'ay em fayn'], ['nice to meet you', 'tanıştığıma memnun oldum', 'nays tu mit yu'],
   ['what is your name', 'adın ne', 'vat iz yor neym']
 ];
@@ -16049,7 +16145,7 @@ const ING_EV = [
   ['house', 'ev', 'haus'], ['room', 'oda', 'rum'], ['kitchen', 'mutfak', 'kiçın'], ['bathroom', 'banyo', 'bathrum'],
   ['bedroom', 'yatak odası', 'bedrum'], ['living room', 'oturma odası', 'living rum'], ['garden', 'bahçe', 'gardın'],
   ['door', 'kapı', 'dor'], ['window', 'pencere', 'vindo'], ['table', 'masa', 'teybıl'], ['chair', 'sandalye', 'çer'],
-  ['bed', 'yatak', 'bed'], ['sofa', 'kanepe', 'sofa'], ['lamp', 'lamba', 'lemp'], ['television', 'televizyon', 'telivijın'],
+  ['bed', 'yatak', 'bed'], ['soufa', 'kanepe', 'soufa'], ['lamp', 'lamba', 'lemp'], ['television', 'televizyon', 'telivijın'],
   ['fridge', 'buzdolabı', 'fric'], ['mirror', 'ayna', 'mirır'], ['carpet', 'halı', 'karpit'], ['stairs', 'merdiven', 'sterz'],
   ['balcony', 'balkon', 'belkıni']
 ];
@@ -16070,9 +16166,9 @@ const ING_ULASIM = [
 ];
 const ING_HAVA = [
   ['weather', 'hava durumu', 'vedır'], ['sunny', 'güneşli', 'sani'], ['rainy', 'yağmurlu', 'reyni'],
-  ['cloudy', 'bulutlu', 'klaudi'], ['snowy', 'karlı', 'snovi'], ['windy', 'rüzgârlı', 'vindi'],
+  ['cloudy', 'bulutlu', 'klaudi'], ['snowy', 'karlı', 'snoui'], ['windy', 'rüzgârlı', 'vindi'],
   ['hot', 'sıcak', 'hat'], ['cold', 'soğuk', 'kold'], ['warm', 'ılık', 'vorm'], ['cool', 'serin', 'kul'],
-  ['foggy', 'sisli', 'fogi'], ['storm', 'fırtına', 'storm'], ['rainbow', 'gökkuşağı', 'reynbov'],
+  ['foggy', 'sisli', 'fogi'], ['storm', 'fırtına', 'storm'], ['rainbow', 'gökkuşağı', 'reynbou'],
   ['umbrella', 'şemsiye', 'ambrela'], ['coat', 'palto', 'kot'], ['spring', 'ilkbahar', 'spring'],
   ['summer', 'yaz', 'samır'], ['autumn', 'sonbahar', 'otım'], ['winter', 'kış', 'vintır']
 ];
@@ -16291,7 +16387,7 @@ const ING_ULASIM2 = [
 const ING_HAVA2 = [
   ['foggy', 'sisli', 'fogi'], ['stormy', 'fırtınalı', 'stormi'], ['hot', 'sıcak', 'hat'],
   ['cold', 'soğuk', 'kold'], ['warm', 'ılık', 'vorm'], ['wet', 'ıslak', 'vet'],
-  ['dry', 'kuru', 'dray'], ['rainbow', 'gökkuşağı', 'reynbov'], ['thunder', 'gök gürültüsü', 'thandır'],
+  ['dry', 'kuru', 'dray'], ['rainbow', 'gökkuşağı', 'reynbou'], ['thunder', 'gök gürültüsü', 'thandır'],
   ['umbrella', 'şemsiye', 'ambrelı']
 ];
 const ING_DOGA2 = [
@@ -16808,7 +16904,7 @@ ingKonu3({ id: 'i3-5-3', birim: 4, cikti: 'İNG.3.5.3', ad: 'Sports: Sporlar',
 
 ingKonu3({ id: 'i3-5-4', birim: 4, cikti: 'İNG.3.5.4', ad: 'At the Playground: Oyun parkı',
   tablo: [['park', 'park', 'park'], ['swing', 'salıncak', 'sving'], ['slide', 'kaydırak', 'slayd'],
-    ['seesaw', 'tahterevalli', 'sisov'], ['sandbox', 'kum havuzu', 'sendboks'], ['bench', 'bank', 'benç'],
+    ['seesaw', 'tahterevalli', 'sisou'], ['sandbox', 'kum havuzu', 'sendboks'], ['bench', 'bank', 'benç'],
     ['tree', 'ağaç', 'tri'], ['grass', 'çimen', 'gras'], ['play', 'oynamak', 'pley'], ['run', 'koşmak', 'ran']],
   tanit: [['swing', '🪂'], ['slide', '🛝'], ['park', '🏞️'], ['tree', '🌳']],
   giris: 'Oyun parkındaki şeyleri öğrenelim.', serit: 'Oyun parkı',
@@ -16952,7 +17048,7 @@ ingKonu3({ id: 'i3-10-4', birim: 9, cikti: 'İNG.3.10.4', ad: 'Plants: Bitkiler'
     ['"Do not pick the flowers." → Çiçekleri koparma.', 'Do not pick the flowers.']] });
 
 ingKonu3({ id: 'i3-11-4', birim: 10, cikti: 'İNG.3.11.4', ad: 'School Subjects: Dersler',
-  tablo: [['maths', 'matematik', 'mets'], ['science', 'fen', 'sayıns'], ['Turkish', 'Türkçe', 'törkiş'],
+  tablo: [['maths', 'matematik', 'meths'], ['science', 'fen', 'sayıns'], ['Turkish', 'Türkçe', 'törkiş'],
     ['English', 'İngilizce', 'ingliş'], ['music', 'müzik', 'myuzik'], ['art', 'görsel sanatlar', 'art'],
     ['sport', 'beden eğitimi', 'sport'], ['lesson', 'ders', 'lesın'], ['homework', 'ödev', 'homvörk'], ['exam', 'sınav', 'egzem']],
   tanit: [['maths', '➗'], ['science', '🔬'], ['music', '🎵'], ['art', '🎨']],
@@ -17227,7 +17323,7 @@ const ING4_BILIM = [
   ['float', 'yüzmek (suda)', 'flot'], ['sink', 'batmak', 'sink'], ['heavy', 'ağır', 'hevi'], ['light', 'hafif', 'layt'],
   ['hard', 'sert', 'hard'], ['soft', 'yumuşak', 'soft'], ['hot', 'sıcak', 'hat'], ['cold', 'soğuk', 'kold'],
   ['water', 'su', 'votır'], ['air', 'hava', 'er'], ['soil', 'toprak', 'soyl'], ['plant', 'bitki', 'plent'],
-  ['grow', 'büyümek', 'grov'], ['mix', 'karıştırmak', 'miks'], ['melt', 'erimek', 'melt']
+  ['grow', 'büyümek', 'grou'], ['mix', 'karıştırmak', 'miks'], ['melt', 'erimek', 'melt']
 ];
 const ING4_MESLEK = [
   ['doctor', 'doktor', 'doktır'], ['teacher', 'öğretmen', 'tiçır'], ['nurse', 'hemşire', 'nörs'],
@@ -17401,7 +17497,7 @@ ingKonu({ id: 'i4-10-1', sinif: 4, birim: 9, ad: 'Food and Drinks: Yiyecek ve i�
 
 const ING4_KURAL2 = [
   ['stand up', 'ayağa kalk', 'stend ap'], ['sit down', 'otur', 'sit davn'], ['be quiet', 'sessiz ol', 'bi kvayıt'],
-  ['open the door', 'kapıyı aç', 'oupın dı dor'], ['close the window', 'pencereyi kapat', 'klouz dı vindov'],
+  ['open the door', 'kapıyı aç', 'oupın dı dor'], ['close the window', 'pencereyi kapat', 'klouz dı vindou'],
   ['raise your hand', 'elini kaldır', 'reyz yor hend'], ['come in', 'içeri gel', 'kam in'],
   ['look at the board', 'tahtaya bak', 'luk et dı bord'], ['read the text', 'metni oku', 'rid dı tekst'],
   ['write your name', 'adını yaz', 'rayt yor neym']
@@ -17723,7 +17819,7 @@ const ING4_ODA = [
   ['roof', 'çatı', 'ruf'], ['door', 'kapı', 'dor']
 ];
 const ING4_ESYA = [
-  ['sofa', 'koltuk', 'sofa'], ['armchair', 'tekli koltuk', 'armçeir'],
+  ['soufa', 'koltuk', 'soufa'], ['armchair', 'tekli koltuk', 'armçeir'],
   ['table', 'masa', 'teybıl'], ['chair', 'sandalye', 'çeir'],
   ['bed', 'yatak', 'bed'], ['wardrobe', 'gardırop', 'vordrob'],
   ['fridge', 'buzdolabı', 'fric'], ['oven', 'fırın', 'avın'],
@@ -17768,12 +17864,12 @@ ingKonu({ id: 'i4-11-1', sinif: 4, birim: 10, ad: 'Rooms in the House: Evimizdek
   turler: ['i4OdaTr', 'i4OdaIng', 'i4OdaOk'] });
 ingKonu({ id: 'i4-11-2', sinif: 4, birim: 10, ad: 'Furniture: Ev eşyaları', cikti: 'İNG.4.5.2',
   tablo: ING4_ESYA,
-  tanit: [['sofa', '🛋️'], ['bed', '🛏️'], ['fridge', '🧊'], ['table', '🪑']],
+  tanit: [['soufa', '🛋️'], ['bed', '🛏️'], ['fridge', '🧊'], ['table', '🪑']],
   giris: 'Evimizdeki eşyaların İngilizcesini öğrenelim.', seritYazi: 'Ev eşyaları',
   ikili: ['Oturma odasında', 'Mutfakta'],
   ikiliAdim: [
     ['Eşyaları bulundukları odaya göre ayıralım.', null, null, 'Oturma odası / mutfak'],
-    ['"sofa" (sofa) koltuk demektir.', 0, 'sofa'],
+    ['"sofa" (sofa) koltuk demektir.', 0, 'soufa'],
     ['"fridge" (fric) buzdolabı demektir.', 1, 'fridge'],
     ['"television" (telivijın) televizyon demektir.', 0, 'television'],
     ['"oven" (avın) fırın demektir.', 1, 'oven'],
@@ -18563,7 +18659,7 @@ konu({ id: 'k3-5-1', sinif: 3, ders: 'kur', birim: 4, ad: 'Kısa sûreler: İhl�
       ['مَالِكِ يَوْمِ الدِّينِ', 'Mâliki yevmid-dîn', 'Hesap gününün sahibidir.'],
       ['إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ', 'İyyâke na\u2019büdü ve iyyâke nesteîn', 'Yalnız sana kulluk eder, yalnız senden yardım isteriz.'],
       ['اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ', 'İhdinas-sırâtal-müstakîm', 'Bizi doğru yola ilet.'],
-      ['صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ', 'Sırâtallezîne en\u2019amte aleyhim', 'Kendilerine iyilikte bulunduklarının yoluna.']
+      ['صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّالِّينَ', 'Sırâtallezîne en\u2019amte aleyhim gayril-mağdûbi aleyhim ve lad-dâllîn', 'Kendilerine iyilikte bulunduklarının yoluna; gazaba uğrayanların ve sapmışların yoluna değil.']
     ], bilgi: 'Kur\u2019an\u2019ın ilk sûresidir, yedi âyettir. Her namazda okunur.' },
   { ad: 'Felak Sûresi', n: 113, ayet: [
       ['قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ', 'Kul eûzü bi rabbil-felak', 'De ki: Sabahın Rabbine sığınırım.'],
@@ -18590,6 +18686,7 @@ konu({ id: 'k3-5-1', sinif: 3, ders: 'kur', birim: 4, ad: 'Kısa sûreler: İhl�
       ['لَا أَعْبُدُ مَا تَعْبُدُونَ', 'Lâ a\u2019büdü mâ ta\u2019büdûn', 'Ben sizin taptıklarınıza tapmam.'],
       ['وَلَا أَنْتُمْ عَابِدُونَ مَا أَعْبُدُ', 'Ve lâ entüm âbidûne mâ a\u2019büd', 'Siz de benim taptığıma tapıcı değilsiniz.'],
       ['وَلَا أَنَا عَابِدٌ مَا عَبَدْتُمْ', 'Ve lâ ene âbidün mâ abedtüm', 'Ben de sizin taptıklarınıza tapacak değilim.'],
+      ['وَلَا أَنْتُمْ عَابِدُونَ مَا أَعْبُدُ', 'Ve lâ entüm âbidûne mâ a’büd', 'Siz de benim kulluk ettiğime kulluk edecek değilsiniz.'],
       ['لَكُمْ دِينُكُمْ وَلِيَ دِينِ', 'Leküm dînüküm ve liye dîn', 'Sizin dininiz size, benim dinim banadır.']
     ], bilgi: 'Altı âyettir; inanç konusunda netliği anlatır.' },
   { ad: 'Kureyş Sûresi', n: 106, ayet: [
@@ -19354,8 +19451,9 @@ konu({ id: 'k3-6-6', sinif: 3, ders: 'kur', birim: 1, ad: 'Bitişen ve bitişmey
           ['Okumaya başlamadan önce besmele çekeriz.', 'Besmele'],
           ['Şimdi âyetleri tek tek okuyalım.', 'Haydi okuyalım']
         ], [s.ad + ': ' + s.n + '. sûre, ' + s.ayet.length + ' âyet.', s.ad]),
-        sResim(1, 'Âyet âyet', s.ayet.slice(0, 5).map(function (a, j) {
-          return [(j + 1) + '. âyet: ' + a[1] + ' — ' + a[2], a[0].length <= 26 ? a[0] : '📖', (j + 1) + '. âyet', a[1].length <= 22 ? a[1] : (j + 1) + '. âyet'];
+        /* Âyetler yan yana küçük döşemelere sığmıyordu; her âyet sırayla büyük gösterilir, altında okunuşu yazar. */
+        sArapHarf(1, 'Âyet âyet', s.ayet.slice(0, 5).map(function (a, j) {
+          return [(j + 1) + '. âyet: ' + a[1] + ' — ' + a[2], a[0], (j + 1) + '. âyet · ' + a[1], (j + 1) + '. âyet'];
         }), [s.ad + '\u2019ni âyet âyet okuduk.', 'Okuma']),
         sKart(2, 'Anlamını öğrenelim', s.ayet.slice(0, 5).map(function (a, j) {
           return [(j + 1) + '. âyetin anlamı: ' + a[2], (j + 1) + '. âyet'];
@@ -19776,7 +19874,10 @@ turEkle('k4SureAnlam', 'KUR.4.3.1', function (r) {
 turEkle('k4SureBilgi', 'KUR.4.3.2', function (r) {
   const su = r.pick(SURE4), sor = r.int(0, 1);
   if (sor === 0) {
-    const s = secenekKur(r, String(su.ayet.length), ['3', '4', '5', '6', '7', '8'].filter(function (n) { return n !== String(su.ayet.length); }).slice(0, 3));
+    /* Çeldiriler doğru sayının çevresinden seçilir: sûrelerin âyet sayısı 3 ile 11 arasında değişiyor. */
+    const dg = su.ayet.length;
+    const yakin = [dg - 2, dg - 1, dg + 1, dg + 2, dg + 3].filter(function (n) { return n >= 3 && n <= 14 && n !== dg; });
+    const s = secenekKur(r, String(dg), r.shuffle(yakin).slice(0, 3).map(String));
     return { q: su.ad + ' kaç âyettir?', gk: 'k4sb0|' + su.ad, opts: s.opts, ans: s.ans, why: su.ad + ' ' + su.ayet.length + ' âyettir. ' + su.bilgi };
   }
   const y = tekilAl(r.shuffle(SURE4.filter(function (x) { return x.ad !== su.ad; })).map(function (x) { return x.ad; }), 3);
@@ -19987,13 +20088,16 @@ konu({ id: 'k4-5-1', sinif: 4, ders: 'kur', birim: 4, ad: 'Kureyş Sûresi ve te
       ['فَذَٰلِكَ الَّذِي يَدُعُّ الْيَتِيمَ', 'Fe zâlikellezî yedu\u2019ul-yetîm', 'İşte o, yetimi itip kakar.'],
       ['وَلَا يَحُضُّ عَلَىٰ طَعَامِ الْمِسْكِينِ', 'Ve lâ yehuddu alâ taâmil-miskîn', 'Yoksulu doyurmaya teşvik etmez.'],
       ['فَوَيْلٌ لِلْمُصَلِّينَ', 'Fe veylün lil-musallîn', 'Yazıklar olsun o namaz kılanlara ki,'],
-      ['الَّذِينَ هُمْ عَنْ صَلَاتِهِمْ سَاهُونَ', 'Ellezîne hüm an salâtihim sâhûn', 'Onlar namazlarını ciddiye almazlar.']
+      ['الَّذِينَ هُمْ عَنْ صَلَاتِهِمْ سَاهُونَ', 'Ellezîne hüm an salâtihim sâhûn', 'Onlar namazlarını ciddiye almazlar.'],
+      ['الَّذِينَ هُمْ يُرَاءُونَ', 'Ellezîne hüm yürâûn', 'Onlar gösteriş yaparlar.'],
+      ['وَيَمْنَعُونَ الْمَاعُونَ', 'Ve yemneûnel-mâûn', 'Ve ufacık bir yardımı bile esirgerler.']
     ], bilgi: 'Yedi âyettir; yardımlaşmayı öğütler.' },
   { ad: 'Kâfirûn Sûresi', n: 109, ayet: [
       ['قُلْ يَا أَيُّهَا الْكَافِرُونَ', 'Kul yâ eyyühel-kâfirûn', 'De ki: Ey inkâr edenler!'],
       ['لَا أَعْبُدُ مَا تَعْبُدُونَ', 'Lâ a\u2019büdü mâ ta\u2019büdûn', 'Ben sizin taptıklarınıza tapmam.'],
       ['وَلَا أَنْتُمْ عَابِدُونَ مَا أَعْبُدُ', 'Ve lâ entüm âbidûne mâ a\u2019büd', 'Siz de benim taptığıma tapıcı değilsiniz.'],
       ['وَلَا أَنَا عَابِدٌ مَا عَبَدْتُمْ', 'Ve lâ ene âbidün mâ abedtüm', 'Ben de sizin taptıklarınıza tapacak değilim.'],
+      ['وَلَا أَنْتُمْ عَابِدُونَ مَا أَعْبُدُ', 'Ve lâ entüm âbidûne mâ a’büd', 'Siz de benim kulluk ettiğime kulluk edecek değilsiniz.'],
       ['لَكُمْ دِينُكُمْ وَلِيَ دِينِ', 'Leküm dînüküm ve liye dîn', 'Sizin dininiz size, benim dinim banadır.']
     ], bilgi: 'Altı âyettir; inanç özgürlüğünü anlatır.' },
   { ad: 'Kadir Sûresi', n: 97, ayet: [
@@ -20019,49 +20123,80 @@ konu({ id: 'k4-5-1', sinif: 4, ders: 'kur', birim: 4, ad: 'Kureyş Sûresi ve te
       ['الَّذِي جَمَعَ مَالًا وَعَدَّدَهُ', 'Ellezî cemea mâlen ve addedeh', 'O ki mal yığdı ve onu sayıp durdu.'],
       ['يَحْسَبُ أَنَّ مَالَهُ أَخْلَدَهُ', 'Yahsebü enne mâlehû ahledeh', 'Malının kendisini ebedî kılacağını sanır.'],
       ['كَلَّا لَيُنْبَذَنَّ فِي الْحُطَمَةِ', 'Kellâ le yünbezenne fil-hutame', 'Hayır! O mutlaka Hutame\u2019ye atılacaktır.'],
-      ['وَمَا أَدْرَاكَ مَا الْحُطَمَةُ', 'Ve mâ edrâke mel-hutame', 'Hutame\u2019nin ne olduğunu bilir misin?']
+      ['وَمَا أَدْرَاكَ مَا الْحُطَمَةُ', 'Ve mâ edrâke mel-hutame', 'Hutame\u2019nin ne olduğunu bilir misin?'],
+      ['نَارُ اللَّهِ الْمُوقَدَةُ', 'Nârullâhil-mûkadeh', 'O, Allah’ın tutuşturulmuş ateşidir.'],
+      ['الَّتِي تَطَّلِعُ عَلَى الْأَفْئِدَةِ', 'Elletî tettaliu alel-ef’ideh', 'Yüreklere kadar işleyen bir ateştir.'],
+      ['إِنَّهَا عَلَيْهِمْ مُؤْصَدَةٌ', 'İnnehâ aleyhim mü’sadeh', 'O ateş üzerlerine kapatılmıştır.'],
+      ['فِي عَمَدٍ مُمَدَّدَةٍ', 'Fî amedin mümeddedeh', 'Uzatılmış sütunlar içinde.']
     ], bilgi: 'Dokuz âyettir; alay etmeyi ve cimriliği yerer.' },
   { ad: 'Tekâsür Sûresi', n: 102, ayet: [
       ['أَلْهَاكُمُ التَّكَاثُرُ', 'Elhâkümüt-tekâsür', 'Çoklukla övünmek sizi oyaladı.'],
       ['حَتَّىٰ زُرْتُمُ الْمَقَابِرَ', 'Hattâ zürtümül-mekâbir', 'Nihayet kabirleri ziyaret ettiniz.'],
       ['كَلَّا سَوْفَ تَعْلَمُونَ', 'Kellâ sevfe ta\u2019lemûn', 'Hayır! Yakında bileceksiniz.'],
       ['ثُمَّ كَلَّا سَوْفَ تَعْلَمُونَ', 'Sümme kellâ sevfe ta\u2019lemûn', 'Yine hayır! Yakında bileceksiniz.'],
-      ['كَلَّا لَوْ تَعْلَمُونَ عِلْمَ الْيَقِينِ', 'Kellâ lev ta\u2019lemûne ilmel-yakîn', 'Hayır! Kesin bir bilgiyle bilseydiniz.']
+      ['كَلَّا لَوْ تَعْلَمُونَ عِلْمَ الْيَقِينِ', 'Kellâ lev ta\u2019lemûne ilmel-yakîn', 'Hayır! Kesin bir bilgiyle bilseydiniz.'],
+      ['لَتَرَوُنَّ الْجَحِيمَ', 'Le teravünnel-cahîm', 'Andolsun, cehennemi göreceksiniz.'],
+      ['ثُمَّ لَتَرَوُنَّهَا عَيْنَ الْيَقِينِ', 'Sümme le teravünnehâ aynel-yakîn', 'Sonra onu gözünüzle kesin olarak göreceksiniz.'],
+      ['ثُمَّ لَتُسْأَلُنَّ يَوْمَئِذٍ عَنِ النَّعِيمِ', 'Sümme le tüs’elünne yevme izin anin-naîm', 'Sonra o gün size verilen nimetlerden sorulacaksınız.']
     ], bilgi: 'Sekiz âyettir; mal çokluğuyla övünmeyi uyarır.' },
   { ad: 'Kâria Sûresi', n: 101, ayet: [
       ['الْقَارِعَةُ', 'El-kâria', 'Kâria!'],
       ['مَا الْقَارِعَةُ', 'Mel-kâria', 'Nedir Kâria?'],
       ['وَمَا أَدْرَاكَ مَا الْقَارِعَةُ', 'Ve mâ edrâke mel-kâria', 'Kâria\u2019nın ne olduğunu bilir misin?'],
       ['يَوْمَ يَكُونُ النَّاسُ كَالْفَرَاشِ الْمَبْثُوثِ', 'Yevme yekûnün-nâsü kel-ferâşil-mebsûs', 'O gün insanlar dağılmış kelebekler gibi olur.'],
-      ['وَتَكُونُ الْجِبَالُ كَالْعِهْنِ الْمَنْفُوشِ', 'Ve tekûnül-cibâlü kel-ıhnil-menfûş', 'Dağlar ise atılmış renkli yün gibi olur.']
+      ['وَتَكُونُ الْجِبَالُ كَالْعِهْنِ الْمَنْفُوشِ', 'Ve tekûnül-cibâlü kel-ıhnil-menfûş', 'Dağlar ise atılmış renkli yün gibi olur.'],
+      ['فَأَمَّا مَنْ ثَقُلَتْ مَوَازِينُهُ', 'Fe emmâ men sekulet mevâzînüh', 'Kimin tartıları ağır gelirse,'],
+      ['فَهُوَ فِي عِيشَةٍ رَاضِيَةٍ', 'Fe hüve fî îşetin râdiyeh', 'O, hoşnut olacağı bir hayat içindedir.'],
+      ['وَأَمَّا مَنْ خَفَّتْ مَوَازِينُهُ', 'Ve emmâ men haffet mevâzînüh', 'Kimin de tartıları hafif gelirse,'],
+      ['فَأُمُّهُ هَاوِيَةٌ', 'Fe ümmühû hâviyeh', 'Onun varacağı yer Hâviye’dir.'],
+      ['وَمَا أَدْرَاكَ مَا هِيَهْ', 'Ve mâ edrâke mâ hiyeh', 'Onun ne olduğunu bilir misin?'],
+      ['نَارٌ حَامِيَةٌ', 'Nârun hâmiyeh', 'Kızgın bir ateştir.']
     ], bilgi: 'On bir âyettir; kıyamet gününü anlatır.' },
   { ad: 'Zilzâl Sûresi', n: 99, ayet: [
       ['إِذَا زُلْزِلَتِ الْأَرْضُ زِلْزَالَهَا', 'İzâ zülziletil-ardu zilzâlehâ', 'Yeryüzü kendi sarsıntısıyla sarsıldığında,'],
       ['وَأَخْرَجَتِ الْأَرْضُ أَثْقَالَهَا', 'Ve ahrecetil-ardu eskâlehâ', 'Ve yeryüzü ağırlıklarını çıkardığında,'],
       ['وَقَالَ الْإِنْسَانُ مَا لَهَا', 'Ve kâlel-insânü mâ lehâ', 'İnsan "Ona ne oluyor?" dediğinde,'],
       ['يَوْمَئِذٍ تُحَدِّثُ أَخْبَارَهَا', 'Yevmeizin tühaddisü ahbârahâ', 'İşte o gün yeryüzü haberlerini anlatır.'],
-      ['فَمَنْ يَعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًا يَرَهُ', 'Fe men ya\u2019mel miskâle zerratin hayran yerah', 'Kim zerre kadar iyilik yaparsa onu görür.']
+      ['بِأَنَّ رَبَّكَ أَوْحَىٰ لَهَا', 'Bi enne rabbeke evhâ lehâ', 'Çünkü Rabbin ona böyle bildirmiştir.'],
+      ['يَوْمَئِذٍ يَصْدُرُ النَّاسُ أَشْتَاتًا لِيُرَوْا أَعْمَالَهُمْ', 'Yevme izin yasdurun-nâsü eştâten li yürav a’mâlehüm', 'O gün insanlar, yaptıkları kendilerine gösterilsin diye bölük bölük çıkarlar.'],
+      ['فَمَنْ يَعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًا يَرَهُ', 'Fe men ya\u2019mel miskâle zerratin hayran yerah', 'Kim zerre kadar iyilik yaparsa onu görür.'],
+      ['وَمَنْ يَعْمَلْ مِثْقَالَ ذَرَّةٍ شَرًّا يَرَهُ', 'Ve men ya’mel miskâle zerretin şerran yerah', 'Kim de zerre kadar kötülük yaparsa onu görür.']
     ], bilgi: 'Sekiz âyettir; küçük iyiliklerin bile karşılıksız kalmadığını anlatır.' },
   { ad: 'Âdiyât Sûresi', n: 100, ayet: [
       ['وَالْعَادِيَاتِ ضَبْحًا', 'Vel-âdiyâti dabhâ', 'Soluk soluğa koşanlara yemin olsun,'],
       ['فَالْمُورِيَاتِ قَدْحًا', 'Fel-mûriyâti kadhâ', 'Çakarak kıvılcım saçanlara,'],
       ['فَالْمُغِيرَاتِ صُبْحًا', 'Fel-muğîrâti subhâ', 'Sabahleyin akın edenlere,'],
       ['فَأَثَرْنَ بِهِ نَقْعًا', 'Fe eserne bihî nak\u2019â', 'Derken orada toz bulutu koparanlara,'],
-      ['فَوَسَطْنَ بِهِ جَمْعًا', 'Fe vesatne bihî cem\u2019â', 'Düşman topluluğunun ortasına dalanlara.']
+      ['فَوَسَطْنَ بِهِ جَمْعًا', 'Fe vesatne bihî cem\u2019â', 'Düşman topluluğunun ortasına dalanlara.'],
+      ['إِنَّ الْإِنْسَانَ لِرَبِّهِ لَكَنُودٌ', 'İnnel-insâne li rabbihî le kenûd', 'İnsan Rabbine karşı gerçekten çok nankördür.'],
+      ['وَإِنَّهُ عَلَىٰ ذَٰلِكَ لَشَهِيدٌ', 'Ve innehû alâ zâlike le şehîd', 'Kendisi de buna şahittir.'],
+      ['وَإِنَّهُ لِحُبِّ الْخَيْرِ لَشَدِيدٌ', 'Ve innehû li hubbil-hayri le şedîd', 'Mal sevgisi ise onda pek güçlüdür.'],
+      ['أَفَلَا يَعْلَمُ إِذَا بُعْثِرَ مَا فِي الْقُبُورِ', 'E fe lâ ya’lemü izâ bu’sira mâ fil-kubûr', 'Kabirdekiler dışarı çıkarıldığında bunu bilmez mi?'],
+      ['وَحُصِّلَ مَا فِي الصُّدُورِ', 'Ve hussile mâ fis-sudûr', 'Gönüllerde olanlar ortaya konduğunda,'],
+      ['إِنَّ رَبَّهُمْ بِهِمْ يَوْمَئِذٍ لَخَبِيرٌ', 'İnne rabbehüm bihim yevme izin le habîr', 'O gün Rableri onlardan elbette haberdardır.']
     ], bilgi: 'On bir âyettir; nankörlüğü uyarır.' },
   { ad: 'İnşirah Sûresi', n: 94, ayet: [
       ['أَلَمْ نَشْرَحْ لَكَ صَدْرَكَ', 'E lem neşrah leke sadrak', 'Senin göğsünü açıp genişletmedik mi?'],
       ['وَوَضَعْنَا عَنْكَ وِزْرَكَ', 'Ve vada\u2019nâ anke vizrak', 'Yükünü üzerinden kaldırmadık mı?'],
       ['الَّذِي أَنْقَضَ ظَهْرَكَ', 'Ellezî enkada zahrak', 'O ki belini bükmüştü.'],
       ['وَرَفَعْنَا لَكَ ذِكْرَكَ', 'Ve rafa\u2019nâ leke zikrak', 'Senin şanını yükselttik.'],
-      ['فَإِنَّ مَعَ الْعُسْرِ يُسْرًا', 'Fe inne meal-usri yüsrâ', 'Şüphesiz her zorlukla beraber bir kolaylık vardır.']
+      ['فَإِنَّ مَعَ الْعُسْرِ يُسْرًا', 'Fe inne meal-usri yüsrâ', 'Şüphesiz her zorlukla beraber bir kolaylık vardır.'],
+      ['إِنَّ مَعَ الْعُسْرِ يُسْرًا', 'İnne meal-usri yusrâ', 'Gerçekten zorlukla beraber bir kolaylık vardır.'],
+      ['فَإِذَا فَرَغْتَ فَانْصَبْ', 'Fe izâ ferağte fensab', 'Bir işi bitirince hemen yeni bir işe giriş.'],
+      ['وَإِلَىٰ رَبِّكَ فَارْغَبْ', 'Ve ilâ rabbike ferğab', 'Ve yalnız Rabbine yönel.']
     ], bilgi: 'Sekiz âyettir; zorluktan sonra kolaylık geleceğini müjdeler.' },
   { ad: 'Duhâ Sûresi', n: 93, ayet: [
       ['وَالضُّحَىٰ', 'Ved-duhâ', 'Kuşluk vaktine yemin olsun,'],
       ['وَاللَّيْلِ إِذَا سَجَىٰ', 'Vel-leyli izâ secâ', 'Ve sakinleştiğinde geceye,'],
       ['مَا وَدَّعَكَ رَبُّكَ وَمَا قَلَىٰ', 'Mâ vedde\u2019ake rabbüke ve mâ kalâ', 'Rabbin seni ne bıraktı ne de darıldı.'],
       ['وَلَلْآخِرَةُ خَيْرٌ لَكَ مِنَ الْأُولَىٰ', 'Ve lel-âhiratü hayrun leke minel-ûlâ', 'Elbette âhiret senin için dünyadan daha hayırlıdır.'],
-      ['وَلَسَوْفَ يُعْطِيكَ رَبُّكَ فَتَرْضَىٰ', 'Ve le sevfe yu\u2019tîke rabbüke feterdâ', 'Rabbin sana verecek ve sen razı olacaksın.']
+      ['وَلَسَوْفَ يُعْطِيكَ رَبُّكَ فَتَرْضَىٰ', 'Ve le sevfe yu\u2019tîke rabbüke feterdâ', 'Rabbin sana verecek ve sen razı olacaksın.'],
+      ['أَلَمْ يَجِدْكَ يَتِيمًا فَآوَىٰ', 'E lem yecidke yetîmen fe âvâ', 'O seni yetim bulup barındırmadı mı?'],
+      ['وَوَجَدَكَ ضَالًّا فَهَدَىٰ', 'Ve vecedeke dâllen fe hedâ', 'Seni yolunu bilmez bulup doğru yola iletmedi mi?'],
+      ['وَوَجَدَكَ عَائِلًا فَأَغْنَىٰ', 'Ve vecedeke âilen fe ağnâ', 'Seni yoksul bulup zengin etmedi mi?'],
+      ['فَأَمَّا الْيَتِيمَ فَلَا تَقْهَرْ', 'Fe emmel-yetîme fe lâ takher', 'Öyleyse yetimi ezme.'],
+      ['وَأَمَّا السَّائِلَ فَلَا تَنْهَرْ', 'Ve emmes-sâile fe lâ tenher', 'İsteyeni azarlama.'],
+      ['وَأَمَّا بِنِعْمَةِ رَبِّكَ فَحَدِّثْ', 'Ve emmâ bi ni’meti rabbike fe haddis', 'Rabbinin nimetini ise anlat.']
     ], bilgi: 'On bir âyettir; umut ve teselli verir.' }
 ].forEach(function (x) { SURE4.push(x); });
 
@@ -20272,9 +20407,8 @@ soruDogruYanlis('k4Dy2', 'KUR.4.6.3', 'Kur\u2019an bilgisi',
           ['Okumaya besmele ile başlarız.', 'Besmele'],
           ['Âyetleri tek tek, acele etmeden okuyacağız.', 'Haydi']
         ], [s.ad + ': ' + s.n + '. sûre, ' + s.ayet.length + ' âyet.', s.ad]),
-        sResim(1, 'Âyet âyet', s.ayet.slice(0, 5).map(function (a, j) {
-          return [(j + 1) + '. âyet: ' + a[1], a[0].length <= 26 ? a[0] : '📖', (j + 1) + '. âyet',
-            a[1].length <= 22 ? a[1] : (j + 1) + '. âyet'];
+        sArapHarf(1, 'Âyet âyet', s.ayet.slice(0, 5).map(function (a, j) {
+          return [(j + 1) + '. âyet: ' + a[1], a[0], (j + 1) + '. âyet · ' + a[1], (j + 1) + '. âyet'];
         }), [s.ad + '\u2019ni âyet âyet okuduk.', 'Okuma']),
         sKart(2, 'Anlamı', s.ayet.slice(0, 5).map(function (a, j) {
           return [(j + 1) + '. âyetin anlamı: ' + a[2], (j + 1) + '. âyet'];
@@ -36930,13 +37064,15 @@ function eoNoktaCift() {                                             /* benzer h
 }
 /* MANTIK-SON */
 const EgOyun = {
-  kod: 'eo', st: null, oyun: '',
-  ac: function () { this.st = null; this.oyun = ''; Masa.ac(this); this.liste(); },
+  kod: 'eo', st: null, oyun: '', grup: '',
+  ac: function (grup) { this.st = null; this.oyun = ''; this.grup = grup || ''; Masa.ac(this); this.liste(); },
   dur: function () { Ses.sus(); if (this.sayac) { clearInterval(this.sayac); this.sayac = null; } },
   liste: function () {
     this.dur(); this.st = null; this.oyun = '';
-    const kay = Kayit.al().eo || {};
-    Masa.skor('<b>Eğitim Oyunları</b><span>İngilizce ve Kur\u2019an öğretimi</span>'); Masa.ipucu('Bir oyuna dokun; her oyun kısa turlar hâlinde oynanır.');
+    const kay = Kayit.al().eo || {}, tek = this.grup;                /* ana ekrandan gelindiyse yalnız o grubun oyunları */
+    Masa.skor('<b>' + (tek === 'ing' ? 'İngilizce Oyunları' : tek === 'kuran' ? 'Arapça Oyunları' : 'Eğitim Oyunları') +
+      '</b><span>' + (tek === 'ing' ? 'kelime, dinleme, cümle' : tek === 'kuran' ? 'harf, hece, kelime okuma' : 'İngilizce ve Arapça') + '</span>');
+    Masa.ipucu('Bir oyuna dokun; her oyun kısa turlar hâlinde oynanır.');
     const grup = function (g, baslik, aciklama) {
       return '<h3 class="eo-grup">' + baslik + '</h3><p class="eo-not">' + aciklama + '</p><div class="eo-izgara">' +
         EO_OYUN.filter(function (o) { return o.grup === g; }).map(function (o) {
@@ -36945,10 +37081,9 @@ const EgOyun = {
             '<span class="eo-ad"><b>' + o.ad + '</b><i>' + o.soz + '</i>' + (en ? '<small>en iyi ' + en + ' puan</small>' : '') + '</span></button>';
         }).join('') + '</div>';
     };
-    $('#ms-alan').innerHTML = '<div class="eo-liste">' +
-      grup('kuran', (ikonCiz('bas_arapca', 30) || e3d('📖', 30)) + ' Arapça Oyunları', 'Harfleri tanı, benzerlerini ayır, harekeli heceleri oku.') +
-      grup('ing', (ikonCiz('bas_ingoyun', 30) || e3d('🔤', 30)) + ' İngilizce Oyunları', 'Kelime, dinleme ve cümle kurma; sonra kelimeleri gruplara ayır.') +
-      '</div>';
+    const ar = grup('kuran', (ikonCiz('bas_arapca', 30) || e3d('📖', 30)) + ' Arapça Oyunları', 'Harfleri tanı, benzerlerini ayır, harekeli heceleri oku.');
+    const ing = grup('ing', (ikonCiz('bas_ingoyun', 30) || e3d('🔤', 30)) + ' İngilizce Oyunları', 'Kelime, dinleme ve cümle kurma; sonra kelimeleri gruplara ayır.');
+    $('#ms-alan').innerHTML = '<div class="eo-liste">' + (tek === 'ing' ? ing : tek === 'kuran' ? ar : ar + ing) + '</div>';
     Masa.pano('');
   },
   dugme: function (is, b) {
@@ -36960,6 +37095,7 @@ const EgOyun = {
   },
   basla: function (k, sev) {
     const o = EO_OYUN.filter(function (x) { return x.k === k; })[0]; if (!o) return this.liste();
+    this.grup = o.grup;                                              /* oyun bitince aynı grubun listesine dönülür */
     if (o.grup === 'ing' && k !== 'sepet') { Masa.kapat(); IngOyun.ac(k); return; }
     if (o.sev && !sev) return this.seviyeSor(k);
     this.oyun = k; this.sev = sev || 'harf';
@@ -37127,7 +37263,11 @@ const EgOyun = {
     this.tiklaSepet = function (ad) { self.cevap(ad === dogruG.ad, kelime + ' → ' + dogruG.ad + ' (' + dogruG.tr + ')', dogruG.ad); };
   },
   tikla: function (e) {
-    let b = e.target.closest('[data-eo-harf]'); if (b && this.tiklaHarf) return this.tiklaHarf(b.dataset.eoHarf);
+    /* liste ve seviye ekranlarının düğmeleri oyun alanında duruyor: Masa yalnız panodaki data-ms'i dağıtır,
+       bu yüzden alandaki data-ms düğmelerini burada karşılıyoruz. */
+    let b = e.target.closest('[data-ms]');
+    if (b) { const is = b.dataset.ms; return is === 'cik' ? Masa.kapat() : this.dugme(is, b); }
+    b = e.target.closest('[data-eo-harf]'); if (b && this.tiklaHarf) return this.tiklaHarf(b.dataset.eoHarf);
     b = e.target.closest('[data-eo-nokta]'); if (b && this.tiklaNokta) return this.tiklaNokta(b.dataset.eoNokta);
     b = e.target.closest('[data-eo-hece]'); if (b && this.tiklaHece) return this.tiklaHece(b.dataset.eoHece);
     b = e.target.closest('[data-eo-sepet]'); if (b && this.tiklaSepet) return this.tiklaSepet(b.dataset.eoSepet);
@@ -37169,8 +37309,8 @@ const EG_BOLUM = [
   { k: 'bilgi', simge: '💡', ad: 'Bunu Biliyor muydunuz?', say: function () { return BILGI.length; }, ac: function () { Eg.ac('bilgi'); } },
   { k: 'bulmaca', simge: '🧠', ad: 'Bulmacalar', say: function () { return BULMACA.length; }, ac: function () { BuOyun.ac(); } },
   { k: 'hazine', simge: '💎', ad: 'Bilgi Hazinesi', say: function () { return MILYONER.length; }, ac: function () { Hazine.ac(); } },
-  { k: 'boyama', simge: '🎨', ad: 'Boyama', say: function () { return 1000 + boOzelListe().length; }, ac: function () { Boyama.ac(); } },
-  { k: 'egitim', simge: '🎓', ad: 'Eğitim Oyunları', say: function () { return EO_OYUN.length; }, ac: function () { EgOyun.ac(); } }
+  { k: 'boyama', simge: '🎨', ad: 'Boyama', say: function () { return 1000 + boOzelListe().length; }, ac: function () { Boyama.ac(); } }
+  /* Not: İngilizce ve Arapça oyunlar ana ekranda kendi kartlarında duruyor; burada ikinci kez gösterilmez. */
 ];
 /* yönetici ayarı: hangi eğlence bölümleri açık (varsayılan hepsi açık) */
 Ayar.eglence = function () { return this.al().eglence || {}; };
@@ -42206,11 +42346,11 @@ function kk4Ciz(w, boy){
 const IO_KELIME = [
   ['desk', 'desk', 'sıra', 'desk'], ['chair', 'chair', 'sandalye', 'çeir'], ['board', 'board', 'tahta', 'bord'],
   ['book', 'book', 'kitap', 'buk'], ['pencil', 'pencil', 'kalem', 'pensıl'], ['bag', 'bag', 'çanta', 'beg'],
-  ['clock', 'clock', 'saat', 'klok'], ['globe', 'globe', 'küre', 'glob'], ['window', 'window', 'pencere', 'vindo'],
+  ['clock', 'clock', 'saat', 'klok'], ['globe', 'globe', 'küre', 'gloub'], ['window', 'window', 'pencere', 'vindo'],
   ['door', 'door', 'kapı', 'dor'], ['table', 'table', 'masa', 'teybıl'], ['lamp', 'lamp', 'lamba', 'lemp'],
   ['fridge', 'fridge', 'buzdolabı', 'fric'], ['pot', 'pot', 'tencere', 'pot'], ['cup', 'cup', 'fincan', 'kap'],
   ['plate', 'plate', 'tabak', 'pleyt'], ['spoon', 'spoon', 'kaşık', 'spun'], ['bread', 'bread', 'ekmek', 'bred'],
-  ['sofa', 'sofa', 'koltuk', 'sofa'], ['television', 'television', 'televizyon', 'telivijın'], ['bed', 'bed', 'yatak', 'bed'],
+  ['soufa', 'soufa', 'koltuk', 'soufa'], ['television', 'television', 'televizyon', 'telivijın'], ['bed', 'bed', 'yatak', 'bed'],
   ['wardrobe', 'wardrobe', 'gardırop', 'vordrob'], ['carpet', 'carpet', 'halı', 'karpit'], ['mirror', 'mirror', 'ayna', 'mirır'],
   ['bathtub', 'bathtub', 'küvet', 'bathtab'], ['sink', 'sink', 'lavabo', 'sink'], ['towel', 'towel', 'havlu', 'tauıl'],
   ['toothbrush', 'toothbrush', 'diş fırçası', 'tuthbraş'], ['plant', 'plant', 'saksı bitkisi', 'plent'],
@@ -42420,11 +42560,16 @@ function ingOyunKartCiz() {
   el.hidden = false;
   const kay = Kayit.al().io || {};
   el.innerHTML = '<div class="card"><h2 style="font-size:22px">' + (ikonCiz('bas_ingoyun', 30) || e3d('\u{1F3B2}', 30)) + ' İngilizce Oyunları</h2>' +
-    '<p class="small">Resimli kelime eşleştirme, dinle ve bul, cümle kurma.</p><div class="io-mini">' +
+    '<p class="small">Resimli kelime eşleştirme, dinle ve bul, cümle kurma, kategori sepeti.</p><div class="io-mini">' +
     IO_OYUN.map(function (o) {
       const e = kay[o.k];
       return '<button class="io-mini-karo" data-io-oyun="' + o.k + '">' + (ikonCiz('io_' + o.k, 46) || e3d(o.simge, 46)) + '<b>' + o.ad + '</b>' + (e && e.en ? '<span>' + e.en + ' puan</span>' : '') + '</button>';
-    }).join('') + '</div></div>';
+    }).join('') +
+    /* Kategori Sepeti oyunu Eğitim Oyunları motorunda; kart buradan açar (ayrı bir bölüm olarak tekrarlanmaz) */
+    (function () { const o = (typeof EO_OYUN !== 'undefined' ? EO_OYUN : []).filter(function (x) { return x.k === 'sepet'; })[0]; if (!o) return '';
+      const e = (Kayit.al().eo || {}).sepet;
+      return '<button class="io-mini-karo" data-eo-oyun="sepet">' + (ikonCiz('io_sepet', 46) || e3d(o.simge, 46)) + '<b>' + o.ad + '</b>' + (e && e.en ? '<span>' + e.en + ' puan</span>' : '') + '</button>'; })() +
+    '</div></div>';
 }
 
 /* İngilizce Keşif: mekanlar ve nesneleri */
@@ -43021,8 +43166,8 @@ $('#a-eglence').addEventListener('click', function (e) { const b = e.target.clos
 $('#a-sozluk').addEventListener('click', function (e) { const b = e.target.closest('[data-sozluk]'); if (b) Sz.ac(b.dataset.sozluk); });
 $('#a-harita').addEventListener('click', function (e) { const b = e.target.closest('[data-harita]'); if (b) Harita.ac(b.dataset.harita); });
 $('#a-bilsem').addEventListener('click', function (e) { const b = e.target.closest('[data-bls]'); if (b) { Bilsem.ac(); if (b.dataset.bls === 'basla') Bilsem.basla(); } });
-$('#a-kuranoyun').addEventListener('click', function (e) { const b = e.target.closest('[data-ko-oyun]'); if (b) { EgOyun.ac(); EgOyun.basla(b.dataset.koOyun); } });
-$('#a-ingoyun').addEventListener('click', function (e) { const b = e.target.closest('[data-io-oyun]'); if (b) { IngOyun.ac(); IngOyun.basla(b.dataset.ioOyun); } });
+$('#a-kuranoyun').addEventListener('click', function (e) { const b = e.target.closest('[data-ko-oyun]'); if (b) { EgOyun.ac('kuran'); EgOyun.basla(b.dataset.koOyun); } });
+$('#a-ingoyun').addEventListener('click', function (e) { const b = e.target.closest('[data-io-oyun]'); if (b) { IngOyun.ac(); IngOyun.basla(b.dataset.ioOyun); return; } const g = e.target.closest('[data-eo-oyun]'); if (g) { EgOyun.ac('ing'); EgOyun.basla(g.dataset.eoOyun); } });
 $('#a-sinif').addEventListener('click', function (e) { const b = e.target.closest('[data-sinif]'); if (b) { nav.sinif = +b.dataset.sinif; anaCiz(); } });
 $('#a-dersler').addEventListener('click', function (e) { const b = e.target.closest('[data-ders]'); if (b && !b.disabled) { nav.ders = b.dataset.ders; konularCiz(); goster('konular'); } });
 function kayitIncele(z, geri) { const r = (Kayit.al().s || []).filter(function (x) { return String(x.z) === String(z); })[0]; if (r) Test.incele(r, r.ad || 'Test', geri); }

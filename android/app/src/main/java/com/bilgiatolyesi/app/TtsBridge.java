@@ -1,6 +1,7 @@
 package com.bilgiatolyesi.app;
 
 import android.app.Activity;
+import android.content.Intent;
 import android.speech.tts.TextToSpeech;
 import android.speech.tts.UtteranceProgressListener;
 import android.speech.tts.Voice;
@@ -12,6 +13,7 @@ import org.json.JSONObject;
 
 import java.util.ArrayList;
 import java.util.Collections;
+import java.util.Comparator;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Locale;
@@ -141,22 +143,42 @@ public class TtsBridge implements TextToSpeech.OnInitListener {
         return out.toString();
     }
 
-    /** Verilen dilde cihazda yüklü, internetsiz çalışan ses var mı: ses adları listesi */
-    @JavascriptInterface
-    public String langVoices(String lang) {
-        JSONArray out = new JSONArray();
+    /** Dil kodu eşleşmesi: motorlar aynı dili "ar" ya da "ara" diye bildirebiliyor (ISO 639-1 / 639-2). */
+    private static boolean dilEsit(Locale l, String istenen) {
+        if (l == null || istenen == null) {
+            return false;
+        }
+        String a = istenen.toLowerCase(Locale.ROOT);
+        String b = l.getLanguage() == null ? "" : l.getLanguage().toLowerCase(Locale.ROOT);
+        if (a.equals(b)) {
+            return true;
+        }
+        String c = "";
+        try {
+            c = l.getISO3Language().toLowerCase(Locale.ROOT);
+        } catch (Throwable ignored) {
+            // bazı yerel kodların ISO3 karşılığı yok
+        }
+        if (a.equals(c)) {
+            return true;
+        }
+        // "ar" ile "ara", "tr" ile "tur" gibi: biri ötekinin başlangıcı ve ikisi de en az iki harf
+        return a.length() >= 2 && b.length() >= 2 && (b.startsWith(a) || a.startsWith(b));
+    }
+
+    /** Verilen dilde cihazda kurulu, internetsiz çalışan sesler (en uygunu başta). */
+    private List<Voice> dilSesleri(String lang) {
+        List<Voice> uygun = new ArrayList<>();
         if (!ready || lang == null || lang.length() == 0) {
-            return out.toString();
+            return uygun;
         }
         try {
             Set<Voice> all = tts.getVoices();
             if (all == null) {
-                return out.toString();
+                return uygun;
             }
-            List<String> names = new ArrayList<>();
             for (Voice v : all) {
-                Locale l = v.getLocale();
-                if (l == null || !lang.equalsIgnoreCase(l.getLanguage())) {
+                if (!dilEsit(v.getLocale(), lang)) {
                     continue;
                 }
                 Set<String> f = v.getFeatures();
@@ -166,12 +188,29 @@ public class TtsBridge implements TextToSpeech.OnInitListener {
                 if (v.isNetworkConnectionRequired()) {
                     continue;
                 }
-                names.add(v.getName());
+                uygun.add(v);
             }
-            Collections.sort(names);
-            for (String n : names) {
+            Collections.sort(uygun, new Comparator<Voice>() {
+                @Override
+                public int compare(Voice x, Voice y) {
+                    int q = y.getQuality() - x.getQuality();       // önce kaliteli ses
+                    return q != 0 ? q : x.getName().compareTo(y.getName());
+                }
+            });
+        } catch (Throwable ignored) {
+            // liste alınamazsa boş döner
+        }
+        return uygun;
+    }
+
+    /** Verilen dilde cihazda yüklü, internetsiz çalışan ses var mı: ses adları listesi */
+    @JavascriptInterface
+    public String langVoices(String lang) {
+        JSONArray out = new JSONArray();
+        try {
+            for (Voice v : dilSesleri(lang)) {
                 JSONObject o = new JSONObject();
-                o.put("name", n);
+                o.put("name", v.getName());
                 out.put(o);
             }
         } catch (Throwable ignored) {
@@ -190,12 +229,17 @@ public class TtsBridge implements TextToSpeech.OnInitListener {
         try {
             tts.setSpeechRate(number(rate, 1f, 0.5f, 1.6f));
             tts.setPitch(number(pitch, 1f, 0.5f, 2f));
-            int d = tts.setLanguage(new Locale(lang));
             currentVoice = "\u0000";   // sonraki Türkçe cümlede ses yeniden kurulsun
-            if (d == TextToSpeech.LANG_MISSING_DATA || d == TextToSpeech.LANG_NOT_SUPPORTED) {
-                tts.setLanguage(new Locale("tr", "TR"));
-                finished(id);
-                return;
+            List<Voice> bulunan = dilSesleri(lang);
+            if (!bulunan.isEmpty()) {
+                tts.setVoice(bulunan.get(0));          // sesi doğrudan kur: setLanguage bazı motorlarda Arapçayı bulamıyor
+            } else {
+                int d = tts.setLanguage(new Locale(lang));
+                if (d == TextToSpeech.LANG_MISSING_DATA || d == TextToSpeech.LANG_NOT_SUPPORTED) {
+                    tts.setLanguage(new Locale("tr", "TR"));
+                    finished(id);
+                    return;
+                }
             }
             String uid = id != null && id.matches("\\d{1,12}") ? id : "0";
             if (tts.speak(text, TextToSpeech.QUEUE_FLUSH, null, uid) != TextToSpeech.SUCCESS) {
@@ -255,6 +299,39 @@ public class TtsBridge implements TextToSpeech.OnInitListener {
         } catch (Throwable ignored) {
             // seslendirme hatası dersi durdurmaz
             finished(id);
+        }
+    }
+
+    /** Cihazın seslendirme (TTS) ayarlarını açar: yönetici buradan Arapça dilini kurabilir. */
+    @JavascriptInterface
+    public boolean openTtsSettings() {
+        try {
+            Intent i = new Intent("com.android.settings.TTS_SETTINGS");
+            i.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
+            act.startActivity(i);
+            return true;
+        } catch (Throwable ignored) {
+            try {
+                Intent i = new Intent(android.provider.Settings.ACTION_ACCESSIBILITY_SETTINGS);
+                i.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
+                act.startActivity(i);
+                return true;
+            } catch (Throwable ignored2) {
+                return false;
+            }
+        }
+    }
+
+    /** Eksik dil verisini kurma ekranını açar (motorun kendi indirme ekranı). */
+    @JavascriptInterface
+    public boolean installVoiceData() {
+        try {
+            Intent i = new Intent(TextToSpeech.Engine.ACTION_INSTALL_TTS_DATA);
+            i.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
+            act.startActivity(i);
+            return true;
+        } catch (Throwable ignored) {
+            return false;
         }
     }
 

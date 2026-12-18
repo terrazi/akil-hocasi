@@ -7,7 +7,7 @@
       ['مَالِكِ يَوْمِ الدِّينِ', 'Mâliki yevmid-dîn', 'Hesap gününün sahibidir.'],
       ['إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ', 'İyyâke na\u2019büdü ve iyyâke nesteîn', 'Yalnız sana kulluk eder, yalnız senden yardım isteriz.'],
       ['اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ', 'İhdinas-sırâtal-müstakîm', 'Bizi doğru yola ilet.'],
-      ['صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ', 'Sırâtallezîne en\u2019amte aleyhim', 'Kendilerine iyilikte bulunduklarının yoluna.']
+      ['صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّالِّينَ', 'Sırâtallezîne en\u2019amte aleyhim gayril-mağdûbi aleyhim ve lad-dâllîn', 'Kendilerine iyilikte bulunduklarının yoluna; gazaba uğrayanların ve sapmışların yoluna değil.']
     ], bilgi: 'Kur\u2019an\u2019ın ilk sûresidir, yedi âyettir. Her namazda okunur.' },
   { ad: 'Felak Sûresi', n: 113, ayet: [
       ['قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ', 'Kul eûzü bi rabbil-felak', 'De ki: Sabahın Rabbine sığınırım.'],
@@ -34,6 +34,7 @@
       ['لَا أَعْبُدُ مَا تَعْبُدُونَ', 'Lâ a\u2019büdü mâ ta\u2019büdûn', 'Ben sizin taptıklarınıza tapmam.'],
       ['وَلَا أَنْتُمْ عَابِدُونَ مَا أَعْبُدُ', 'Ve lâ entüm âbidûne mâ a\u2019büd', 'Siz de benim taptığıma tapıcı değilsiniz.'],
       ['وَلَا أَنَا عَابِدٌ مَا عَبَدْتُمْ', 'Ve lâ ene âbidün mâ abedtüm', 'Ben de sizin taptıklarınıza tapacak değilim.'],
+      ['وَلَا أَنْتُمْ عَابِدُونَ مَا أَعْبُدُ', 'Ve lâ entüm âbidûne mâ a’büd', 'Siz de benim kulluk ettiğime kulluk edecek değilsiniz.'],
       ['لَكُمْ دِينُكُمْ وَلِيَ دِينِ', 'Leküm dînüküm ve liye dîn', 'Sizin dininiz size, benim dinim banadır.']
     ], bilgi: 'Altı âyettir; inanç konusunda netliği anlatır.' },
   { ad: 'Kureyş Sûresi', n: 106, ayet: [

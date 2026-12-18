@@ -3,7 +3,7 @@ const ING_EV = [
   ['house', 'ev', 'haus'], ['room', 'oda', 'rum'], ['kitchen', 'mutfak', 'kiçın'], ['bathroom', 'banyo', 'bathrum'],
   ['bedroom', 'yatak odası', 'bedrum'], ['living room', 'oturma odası', 'living rum'], ['garden', 'bahçe', 'gardın'],
   ['door', 'kapı', 'dor'], ['window', 'pencere', 'vindo'], ['table', 'masa', 'teybıl'], ['chair', 'sandalye', 'çer'],
-  ['bed', 'yatak', 'bed'], ['sofa', 'kanepe', 'sofa'], ['lamp', 'lamba', 'lemp'], ['television', 'televizyon', 'telivijın'],
+  ['bed', 'yatak', 'bed'], ['soufa', 'kanepe', 'soufa'], ['lamp', 'lamba', 'lemp'], ['television', 'televizyon', 'telivijın'],
   ['fridge', 'buzdolabı', 'fric'], ['mirror', 'ayna', 'mirır'], ['carpet', 'halı', 'karpit'], ['stairs', 'merdiven', 'sterz'],
   ['balcony', 'balkon', 'belkıni']
 ];
@@ -24,9 +24,9 @@ const ING_ULASIM = [
 ];
 const ING_HAVA = [
   ['weather', 'hava durumu', 'vedır'], ['sunny', 'güneşli', 'sani'], ['rainy', 'yağmurlu', 'reyni'],
-  ['cloudy', 'bulutlu', 'klaudi'], ['snowy', 'karlı', 'snovi'], ['windy', 'rüzgârlı', 'vindi'],
+  ['cloudy', 'bulutlu', 'klaudi'], ['snowy', 'karlı', 'snoui'], ['windy', 'rüzgârlı', 'vindi'],
   ['hot', 'sıcak', 'hat'], ['cold', 'soğuk', 'kold'], ['warm', 'ılık', 'vorm'], ['cool', 'serin', 'kul'],
-  ['foggy', 'sisli', 'fogi'], ['storm', 'fırtına', 'storm'], ['rainbow', 'gökkuşağı', 'reynbov'],
+  ['foggy', 'sisli', 'fogi'], ['storm', 'fırtına', 'storm'], ['rainbow', 'gökkuşağı', 'reynbou'],
   ['umbrella', 'şemsiye', 'ambrela'], ['coat', 'palto', 'kot'], ['spring', 'ilkbahar', 'spring'],
   ['summer', 'yaz', 'samır'], ['autumn', 'sonbahar', 'otım'], ['winter', 'kış', 'vintır']
 ];

@@ -33,13 +33,16 @@
       ['فَذَٰلِكَ الَّذِي يَدُعُّ الْيَتِيمَ', 'Fe zâlikellezî yedu\u2019ul-yetîm', 'İşte o, yetimi itip kakar.'],
       ['وَلَا يَحُضُّ عَلَىٰ طَعَامِ الْمِسْكِينِ', 'Ve lâ yehuddu alâ taâmil-miskîn', 'Yoksulu doyurmaya teşvik etmez.'],
       ['فَوَيْلٌ لِلْمُصَلِّينَ', 'Fe veylün lil-musallîn', 'Yazıklar olsun o namaz kılanlara ki,'],
-      ['الَّذِينَ هُمْ عَنْ صَلَاتِهِمْ سَاهُونَ', 'Ellezîne hüm an salâtihim sâhûn', 'Onlar namazlarını ciddiye almazlar.']
+      ['الَّذِينَ هُمْ عَنْ صَلَاتِهِمْ سَاهُونَ', 'Ellezîne hüm an salâtihim sâhûn', 'Onlar namazlarını ciddiye almazlar.'],
+      ['الَّذِينَ هُمْ يُرَاءُونَ', 'Ellezîne hüm yürâûn', 'Onlar gösteriş yaparlar.'],
+      ['وَيَمْنَعُونَ الْمَاعُونَ', 'Ve yemneûnel-mâûn', 'Ve ufacık bir yardımı bile esirgerler.']
     ], bilgi: 'Yedi âyettir; yardımlaşmayı öğütler.' },
   { ad: 'Kâfirûn Sûresi', n: 109, ayet: [
       ['قُلْ يَا أَيُّهَا الْكَافِرُونَ', 'Kul yâ eyyühel-kâfirûn', 'De ki: Ey inkâr edenler!'],
       ['لَا أَعْبُدُ مَا تَعْبُدُونَ', 'Lâ a\u2019büdü mâ ta\u2019büdûn', 'Ben sizin taptıklarınıza tapmam.'],
       ['وَلَا أَنْتُمْ عَابِدُونَ مَا أَعْبُدُ', 'Ve lâ entüm âbidûne mâ a\u2019büd', 'Siz de benim taptığıma tapıcı değilsiniz.'],
       ['وَلَا أَنَا عَابِدٌ مَا عَبَدْتُمْ', 'Ve lâ ene âbidün mâ abedtüm', 'Ben de sizin taptıklarınıza tapacak değilim.'],
+      ['وَلَا أَنْتُمْ عَابِدُونَ مَا أَعْبُدُ', 'Ve lâ entüm âbidûne mâ a’büd', 'Siz de benim kulluk ettiğime kulluk edecek değilsiniz.'],
       ['لَكُمْ دِينُكُمْ وَلِيَ دِينِ', 'Leküm dînüküm ve liye dîn', 'Sizin dininiz size, benim dinim banadır.']
     ], bilgi: 'Altı âyettir; inanç özgürlüğünü anlatır.' },
   { ad: 'Kadir Sûresi', n: 97, ayet: [

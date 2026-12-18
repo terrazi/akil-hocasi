@@ -11,7 +11,7 @@ const ING_SELAM = [
   ['good night', 'iyi geceler', 'gud nayt'], ['goodbye', 'hoşça kal', 'gudbay'], ['bye', 'güle güle', 'bay'],
   ['see you', 'görüşürüz', 'si yu'], ['welcome', 'hoş geldin', 'velkım'], ['please', 'lütfen', 'pliz'],
   ['thank you', 'teşekkür ederim', 'tenk yu'], ['sorry', 'özür dilerim', 'sori'], ['yes', 'evet', 'yes'],
-  ['no', 'hayır', 'nov'], ['my name is', 'benim adım', 'may neym iz'], ['how are you', 'nasılsın', 'hav ar yu'],
+  ['no', 'hayır', 'nou'], ['my name is', 'benim adım', 'may neym iz'], ['how are you', 'nasılsın', 'hav ar yu'],
   ['I am fine', 'iyiyim', 'ay em fayn'], ['nice to meet you', 'tanıştığıma memnun oldum', 'nays tu mit yu'],
   ['what is your name', 'adın ne', 'vat iz yor neym']
 ];

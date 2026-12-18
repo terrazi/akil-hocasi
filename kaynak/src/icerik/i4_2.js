@@ -4,7 +4,7 @@ const ING4_BILIM = [
   ['float', 'yüzmek (suda)', 'flot'], ['sink', 'batmak', 'sink'], ['heavy', 'ağır', 'hevi'], ['light', 'hafif', 'layt'],
   ['hard', 'sert', 'hard'], ['soft', 'yumuşak', 'soft'], ['hot', 'sıcak', 'hat'], ['cold', 'soğuk', 'kold'],
   ['water', 'su', 'votır'], ['air', 'hava', 'er'], ['soil', 'toprak', 'soyl'], ['plant', 'bitki', 'plent'],
-  ['grow', 'büyümek', 'grov'], ['mix', 'karıştırmak', 'miks'], ['melt', 'erimek', 'melt']
+  ['grow', 'büyümek', 'grou'], ['mix', 'karıştırmak', 'miks'], ['melt', 'erimek', 'melt']
 ];
 const ING4_MESLEK = [
   ['doctor', 'doktor', 'doktır'], ['teacher', 'öğretmen', 'tiçır'], ['nurse', 'hemşire', 'nörs'],

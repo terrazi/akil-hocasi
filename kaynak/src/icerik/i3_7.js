@@ -53,7 +53,7 @@ ingKonu3({ id: 'i3-10-4', birim: 9, cikti: 'İNG.3.10.4', ad: 'Plants: Bitkiler'
     ['"Do not pick the flowers." → Çiçekleri koparma.', 'Do not pick the flowers.']] });
 
 ingKonu3({ id: 'i3-11-4', birim: 10, cikti: 'İNG.3.11.4', ad: 'School Subjects: Dersler',
-  tablo: [['maths', 'matematik', 'mets'], ['science', 'fen', 'sayıns'], ['Turkish', 'Türkçe', 'törkiş'],
+  tablo: [['maths', 'matematik', 'meths'], ['science', 'fen', 'sayıns'], ['Turkish', 'Türkçe', 'törkiş'],
     ['English', 'İngilizce', 'ingliş'], ['music', 'müzik', 'myuzik'], ['art', 'görsel sanatlar', 'art'],
     ['sport', 'beden eğitimi', 'sport'], ['lesson', 'ders', 'lesın'], ['homework', 'ödev', 'homvörk'], ['exam', 'sınav', 'egzem']],
   tanit: [['maths', '➗'], ['science', '🔬'], ['music', '🎵'], ['art', '🎨']],

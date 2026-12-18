@@ -11,11 +11,11 @@
 const IO_KELIME = [
   ['desk', 'desk', 'sıra', 'desk'], ['chair', 'chair', 'sandalye', 'çeir'], ['board', 'board', 'tahta', 'bord'],
   ['book', 'book', 'kitap', 'buk'], ['pencil', 'pencil', 'kalem', 'pensıl'], ['bag', 'bag', 'çanta', 'beg'],
-  ['clock', 'clock', 'saat', 'klok'], ['globe', 'globe', 'küre', 'glob'], ['window', 'window', 'pencere', 'vindo'],
+  ['clock', 'clock', 'saat', 'klok'], ['globe', 'globe', 'küre', 'gloub'], ['window', 'window', 'pencere', 'vindo'],
   ['door', 'door', 'kapı', 'dor'], ['table', 'table', 'masa', 'teybıl'], ['lamp', 'lamp', 'lamba', 'lemp'],
   ['fridge', 'fridge', 'buzdolabı', 'fric'], ['pot', 'pot', 'tencere', 'pot'], ['cup', 'cup', 'fincan', 'kap'],
   ['plate', 'plate', 'tabak', 'pleyt'], ['spoon', 'spoon', 'kaşık', 'spun'], ['bread', 'bread', 'ekmek', 'bred'],
-  ['sofa', 'sofa', 'koltuk', 'sofa'], ['television', 'television', 'televizyon', 'telivijın'], ['bed', 'bed', 'yatak', 'bed'],
+  ['soufa', 'soufa', 'koltuk', 'soufa'], ['television', 'television', 'televizyon', 'telivijın'], ['bed', 'bed', 'yatak', 'bed'],
   ['wardrobe', 'wardrobe', 'gardırop', 'vordrob'], ['carpet', 'carpet', 'halı', 'karpit'], ['mirror', 'mirror', 'ayna', 'mirır'],
   ['bathtub', 'bathtub', 'küvet', 'bathtab'], ['sink', 'sink', 'lavabo', 'sink'], ['towel', 'towel', 'havlu', 'tauıl'],
   ['toothbrush', 'toothbrush', 'diş fırçası', 'tuthbraş'], ['plant', 'plant', 'saksı bitkisi', 'plent'],
@@ -225,9 +225,14 @@ function ingOyunKartCiz() {
   el.hidden = false;
   const kay = Kayit.al().io || {};
   el.innerHTML = '<div class="card"><h2 style="font-size:22px">' + (ikonCiz('bas_ingoyun', 30) || e3d('\u{1F3B2}', 30)) + ' İngilizce Oyunları</h2>' +
-    '<p class="small">Resimli kelime eşleştirme, dinle ve bul, cümle kurma.</p><div class="io-mini">' +
+    '<p class="small">Resimli kelime eşleştirme, dinle ve bul, cümle kurma, kategori sepeti.</p><div class="io-mini">' +
     IO_OYUN.map(function (o) {
       const e = kay[o.k];
       return '<button class="io-mini-karo" data-io-oyun="' + o.k + '">' + (ikonCiz('io_' + o.k, 46) || e3d(o.simge, 46)) + '<b>' + o.ad + '</b>' + (e && e.en ? '<span>' + e.en + ' puan</span>' : '') + '</button>';
-    }).join('') + '</div></div>';
+    }).join('') +
+    /* Kategori Sepeti oyunu Eğitim Oyunları motorunda; kart buradan açar (ayrı bir bölüm olarak tekrarlanmaz) */
+    (function () { const o = (typeof EO_OYUN !== 'undefined' ? EO_OYUN : []).filter(function (x) { return x.k === 'sepet'; })[0]; if (!o) return '';
+      const e = (Kayit.al().eo || {}).sepet;
+      return '<button class="io-mini-karo" data-eo-oyun="sepet">' + (ikonCiz('io_sepet', 46) || e3d(o.simge, 46)) + '<b>' + o.ad + '</b>' + (e && e.en ? '<span>' + e.en + ' puan</span>' : '') + '</button>'; })() +
+    '</div></div>';
 }

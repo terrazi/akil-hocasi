@@ -68,9 +68,11 @@ function sOzet(b, turler, baslik) {
       if (w && !gorulen[w] && w.length >= 12 && w.length <= 150) { gorulen[w] = 1; satirlar.push(w); }
     }
     if (!satirlar.length) { S.adim('Öğrendiklerimizi birlikte hatırlayalım.', 'Özet', function () { gir(bs); }); return; }
-    const n = satirlar.length, h = n <= 3 ? 58 : n === 4 ? 50 : 42, ara = 8;
-    const top = n * h + (n - 1) * ara, y0 = 192 - top / 2 + h / 2;
-    const kutular = satirlar.map(function (t, i) { return sKutu(S, 320, y0 + i * (h + ara), 584, h, RENK_SIRA[i % 6], t, 17, 2); });
+    const n = satirlar.length, ara = n >= 5 ? 7 : 8, band = 352 - SK_UST;   /* başlığın altı ile tuvalin altı arası */
+    const h = Math.max(26, Math.min(n <= 3 ? 58 : n === 4 ? 50 : 42, (band - (n - 1) * ara) / n));
+    const satir = h >= 40 ? 2 : 1, boy = Math.min(17, Math.max(13, Math.round(h * (satir === 2 ? 0.40 : 0.44))));
+    const top = n * h + (n - 1) * ara, y0 = SK_UST + (band - top) / 2 + h / 2;
+    const kutular = satirlar.map(function (t, i) { return sKutu(S, 320, y0 + i * (h + ara), 584, h, RENK_SIRA[i % 6], t, boy, satir); });
     S.adim('Şimdi bu bölümde öğrendiklerimizi örneklerle birlikte hatırlayalım.', 'Özet ve örnekler', function () { gir(bs); });
     satirlar.forEach(function (t, i) { S.adim(t, t, function () { gir(kutular[i], 520); }); });
   } };
@@ -152,7 +154,13 @@ function sDoseme(S, x, y, w, h, renk, em, etiket, emBoy) {
   return S.e(x, y, function (n) {
     kutuCiz(n, 0, 0, w, h, renk);
     const arap = typeof arVar === 'function' && em && arVar(em);
-    const eb = emBoy || (arap ? Math.max(22, Math.min(w * 0.82, h * 0.74, (w - 10) / (String(em).length * 0.52))) : Math.min(60, w * 0.5, h * 0.5));
+    /* Arap harfleri Amiri fontunda çizgi üstü ve altına taşar; etiket varsa harf küçültülüp yukarı alınır,
+       yoksa kutuyu rahat doldurur. Böylece harf ne kutudan taşar ne de altındaki yazıyı kapatır. */
+    const arUst = etiket ? Math.min(w * 0.62, h * 0.50) : Math.min(w * 0.82, h * 0.70);
+    /* Arapça yazının genişliği harekesiz harf sayısına bağlıdır; punto kutuya sığacak şekilde hesaplanır
+       (kısa harfler için büyük, uzun yazılarda küçük). Taban 13: daha küçüğü okunmaz, o yüzden sığmıyorsa küçülmeye devam etmez. */
+    const arHarf = String(em || '').replace(/[\u064B-\u0652\u0670\s]/g, '').length || 1;
+    const eb = emBoy || (arap ? Math.max(13, Math.min(arUst, (w - 14) / (arHarf * 0.58))) : Math.min(60, w * 0.5, h * 0.5));
     /* etiketin gerçek fotoğraflı kartı varsa emoji yerine fotoğraf konur */
     let foto = '';
     if (!arap && etiket && typeof kk4Anahtar === 'function') {
@@ -167,8 +175,9 @@ function sDoseme(S, x, y, w, h, renk, em, etiket, emBoy) {
       svgEl('image', { x: -ib / 2, y: my - ib / 2, width: ib, height: ib,
         preserveAspectRatio: 'xMidYMid meet', href: 'data:image/webp;base64,' + foto }, n);
     } else if (em) {
-      svgEl('text', Object.assign({ x: 0, y: (etiket ? -h * 0.12 : 0) + eb * 0.36, 'font-size': eb, 'text-anchor': 'middle' },
-        arap ? { 'font-family': 'Amiri, serif', direction: 'rtl' } : {}), n, em);
+      svgEl('text', Object.assign({ x: 0, 'font-size': eb, 'text-anchor': 'middle' },
+        arap ? { y: (etiket ? -h * 0.15 : 0), 'dominant-baseline': 'central', 'font-family': 'Amiri, serif', direction: 'rtl' }
+             : { y: (etiket ? -h * 0.12 : 0) + eb * 0.36 }), n, em);
     }
     if (etiket) metinCiz(n, 0, em ? h * 0.3 : 0, etiket, em ? 17 : 20, w - 12, '#22305A', 2);
   });
@@ -179,15 +188,21 @@ function sDoseme(S, x, y, w, h, renk, em, etiket, emBoy) {
    sağdan sola küçük şerit hâlinde kalır. ogeler: [anlatım, 'ا', 'elif', altyazı?] */
 function sArapHarf(b, baslik, ogeler, serit) {
   return { b: b, kur: function (S) {
-    const bs = sBaslik(S, baslik), yB = serit ? 158 : 174;
+    const bs = sBaslik(S, baslik), yB = serit ? 168 : 180;   /* kutunun üstü başlığın altında kalsın */
     let ilk = true, i = 0, oncekiler = [];
     ogeler.forEach(function (o) {
       let buyuk = null, ad = null;
       if (o[1]) {
         const sira = i;
+        /* Kutu, içindeki yazıya göre genişler: tek harf küçük kutuda büyük görünür, âyet gibi uzun yazı
+           geniş kutuya sığacak puntoyla yazılır. Böylece hiçbir yazı kutusundan taşmaz. */
+        const hs = String(o[1]).replace(/[\u064B-\u0652\u0670\s]/g, '').length || 1;
+        const kw = hs <= 2 ? 330 : hs <= 6 ? 440 : 600;
+        const punto = Math.max(22, Math.min(164, (kw - 36) / (hs * 0.58)));
         buyuk = S.e(320, yB, function (nd) {
-          kutuCiz(nd, 0, 0, 330, 206, RENK_SIRA[sira % 6]);
-          svgEl('text', { x: 0, y: 40, 'font-size': 164, 'font-family': 'Amiri, serif', direction: 'rtl', 'text-anchor': 'middle', fill: '#15224A' }, nd, o[1]);
+          kutuCiz(nd, 0, 0, kw, 206, RENK_SIRA[sira % 6]);
+          svgEl('text', { x: 0, y: punto * 0.24, 'font-size': punto, 'font-family': 'Amiri, serif', direction: 'rtl',
+            'text-anchor': 'middle', 'dominant-baseline': 'central', fill: '#15224A' }, nd, o[1]);
         });
         ad = S.e(320, yB + 122, function (nd) { metinCiz(nd, 0, 0, o[2] || '', 29, 320, '#22305A', 1); });
         i++;
@@ -208,14 +223,20 @@ function sArapHarf(b, baslik, ogeler, serit) {
    serit: [say, şeritteki kısa yazı] (sahnenin sonunda alta gelen özet) */
 function seritAdimi(S, serit) { if (!serit) return; const e = S.serit(serit[1]); S.adim(serit[0], serit[2] || serit[0], function () { gir(e); }); }
 
-/* Kart sahnesi: başlık + alt alta en çok 4 bilgi kartı. adimlar: [[say, kartYazısı | null, alt?], ...] */
+/* Kart sahnesi: başlık + alt alta bilgi kartları (en çok 6). adimlar: [[say, kartYazısı | null, alt?], ...]
+   Kartlar başlık (y 40) ile alt şerit (y 307'den başlar) arasındaki boşluğa sığdırılır: yükseklik, aradaki boşluk
+   ve yazı puntosu kart sayısına göre hesaplanır. Böylece 5-6 kartta kartlar başlığın ya da şeridin altında kalmaz. */
+const SK_UST = 76;                                                 /* iki satırlı başlığın altı */
 function sKart(b, baslik, adimlar, serit) {
   return { b: b, kur: function (S) {
     const bs = sBaslik(S, baslik), kartlar = adimlar.filter(function (a) { return a[1]; }), n = kartlar.length;
-    const h = n <= 2 ? 66 : n === 3 ? 60 : 50, ara = 10, top = n * h + (n - 1) * ara, y0 = (serit ? 180 : 195) - top / 2 + h / 2;
+    const alt = serit ? 303 : 352, band = alt - SK_UST, ara = n >= 5 ? 8 : 10;
+    const h = Math.max(26, Math.min(n <= 2 ? 66 : n === 3 ? 60 : 50, (band - (n - 1) * ara) / n));
+    const satir = h >= 46 ? 2 : 1, boy = Math.min(21, Math.max(15, Math.round(h * (satir === 2 ? 0.42 : 0.46))));
+    const top = n * h + (n - 1) * ara, y0 = SK_UST + (band - top) / 2 + h / 2;
     let i = 0, ilk = true;
     adimlar.forEach(function (a) {
-      const e = a[1] ? sKutu(S, 320, y0 + i * (h + ara), 566, h, RENK_SIRA[i % 6], a[1], 21, 2) : null; if (a[1]) i++;
+      const e = a[1] ? sKutu(S, 320, y0 + i * (h + ara), 566, h, RENK_SIRA[i % 6], a[1], boy, satir) : null; if (a[1]) i++;
       const bas = ilk; ilk = false;
       S.adim(a[0], a[2] || a[0], function () { if (bas) gir(bs); if (e) gir(e); });
     });
@@ -243,10 +264,14 @@ function sIki(b, baslik, sol, sag, adimlar, serit) {
   return { b: b, kur: function (S) {
     const bs = sBaslik(S, baslik), xs = [172, 468], ust = [sKutu(S, xs[0], 86, 280, 40, 'mavi', sol, 21, 1), sKutu(S, xs[1], 86, 280, 40, 'turuncu', sag, 21, 1)];
     const say = [0, 0], top = [0, 0]; adimlar.forEach(function (a) { if (a[1] === 0 || a[1] === 1) top[a[1]]++; });
-    const en = Math.max(top[0], top[1]), h = en <= 3 ? 46 : en === 4 ? 40 : 34, ara = 8; let ilk = true;
+    /* Ögeler sütun başlığının altı (y 110) ile şeridin üstü arasına sığdırılır: 5-6 ögede kutular taşmasın. */
+    const en = Math.max(top[0], top[1]), altSinir = serit ? 303 : 352, band = altSinir - 110, ara = en >= 5 ? 6 : 8;
+    const h = Math.max(24, Math.min(en <= 3 ? 46 : en === 4 ? 40 : 34, (band - (en - 1) * ara) / en));
+    const satir = h >= 34 ? 2 : 1, boy = Math.min(18, Math.max(13, Math.round(h * (satir === 2 ? 0.40 : 0.46))));
+    const y1 = 110 + h / 2; let ilk = true;
     adimlar.forEach(function (a) {
       let e = null;
-      if (a[1] === 0 || a[1] === 1) { e = sKutu(S, xs[a[1]], 138 + say[a[1]] * (h + ara), 280, h, 'beyaz', a[2], 18, 2); say[a[1]]++; }
+      if (a[1] === 0 || a[1] === 1) { e = sKutu(S, xs[a[1]], y1 + say[a[1]] * (h + ara), 280, h, 'beyaz', a[2], boy, satir); say[a[1]]++; }
       const bas = ilk; ilk = false;
       S.adim(a[0], a[3] || a[0], function () { if (bas) { gir(bs); gir(ust[0], 500, 150); gir(ust[1], 500, 300); } if (e) gir(e); });
     });
@@ -256,12 +281,14 @@ function sIki(b, baslik, sol, sag, adimlar, serit) {
 /* Sıra sahnesi: oklarla bağlanan adımlar (süreç, döngü, sıralama). ogeler: [[say, emoji, etiket, alt?], ...]; dongu: son adımdan ilke ok */
 function sSira(b, baslik, ogeler, serit, dongu) {
   return { b: b, kur: function (S) {
-    const bs = sBaslik(S, baslik), d = ogeler.filter(function (o) { return o[1] || o[2]; }), n = d.length, w = Math.min(132, (590 - (n - 1) * 34) / n), h = 132, y = serit ? 176 : 188;
+    const bs = sBaslik(S, baslik), d = ogeler.filter(function (o) { return o[1] || o[2]; }), n = d.length;
+    const bos = n > 6 ? 14 : 34;                                     /* çok ögede kutular arası boşluk daraltılır */
+    const w = Math.max(40, Math.min(132, (590 - (n - 1) * bos) / n)), h = 132, y = serit ? 176 : 188;
     let i = 0, ilk = true, onceki = null;
     ogeler.forEach(function (o) {
       let e = null, ok = null;
       if (o[1] || o[2]) {
-        const yon = sYon(), x = 320 + yon * (i - (n - 1) / 2) * (w + 34); e = sDoseme(S, x, y, w, h, RENK_SIRA[i % 6], o[1], o[2]);
+        const yon = sYon(), x = 320 + yon * (i - (n - 1) / 2) * (w + bos); e = sDoseme(S, x, y, w, h, RENK_SIRA[i % 6], o[1], o[2]);
         if (onceki !== null) ok = yon > 0 ? sOk(S, onceki + w / 2 + 5, y, x - w / 2 - 6, y) : sOk(S, onceki - w / 2 - 5, y, x + w / 2 + 6, y);
         onceki = x; i++;
       }
@@ -269,7 +296,7 @@ function sSira(b, baslik, ogeler, serit, dongu) {
       S.adim(o[0], o[3] || o[0], function () { if (bas) gir(bs); if (ok) gir(ok, 400); if (e) gir(e, 650, ok ? 250 : 0); });
     });
     if (dongu && n > 1) {
-      const x0 = 320 - (n - 1) / 2 * (w + 34), x1 = 320 + (n - 1) / 2 * (w + 34), yy = y + h / 2 + 6;
+      const x0 = 320 - (n - 1) / 2 * (w + bos), x1 = 320 + (n - 1) / 2 * (w + bos), yy = y + h / 2 + 6;
       const don = S.e(0, 0, function (g) { svgEl('path', { d: 'M' + x1 + ' ' + yy + 'q0 26 -30 26H' + (x0 + 30) + 'q-30 0 -30 -26M' + (x0 - 8) + ' ' + (yy + 10) + 'L' + x0 + ' ' + yy + 'L' + (x0 + 8) + ' ' + (yy + 10), fill: 'none', stroke: '#5B6C93', 'stroke-width': 3, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' }, g); });
       S.adim(dongu, dongu, function () { gir(don); });
     }
@@ -301,7 +328,7 @@ function etkinlikGovde(o) {
   return Object.assign({
     tur: 0, g: [],
     basla: function () { this.g = o.uret(Rast(Math.floor(Math.random() * 1e9) + 1)); this.tur = 0; this.yeni(); },
-    yeni: function () { const g = this.g[this.tur]; dnSifirla(); dnTur(this.g.length, this.tur); this.sifirla(g); dnBalon(g.yonerge); Ses.soyle(g.ses || g.yonerge); this.ciz(); },
+    yeni: function () { const g = this.g[this.tur]; dnSifirla(); dnTur(this.g.length, this.tur); this.sifirla(g); dnBalon(g.yonerge); Ses.soyle(arSoruSes(g.ses || g.yonerge)); this.ciz(); },
     son: function () { return this.tur === this.g.length - 1; },
     sonraki: function () { if (this.son()) dnBitir(); else { this.tur++; this.yeni(); } }
   }, o.is);

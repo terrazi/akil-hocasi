@@ -110,8 +110,8 @@ $('#a-eglence').addEventListener('click', function (e) { const b = e.target.clos
 $('#a-sozluk').addEventListener('click', function (e) { const b = e.target.closest('[data-sozluk]'); if (b) Sz.ac(b.dataset.sozluk); });
 $('#a-harita').addEventListener('click', function (e) { const b = e.target.closest('[data-harita]'); if (b) Harita.ac(b.dataset.harita); });
 $('#a-bilsem').addEventListener('click', function (e) { const b = e.target.closest('[data-bls]'); if (b) { Bilsem.ac(); if (b.dataset.bls === 'basla') Bilsem.basla(); } });
-$('#a-kuranoyun').addEventListener('click', function (e) { const b = e.target.closest('[data-ko-oyun]'); if (b) { EgOyun.ac(); EgOyun.basla(b.dataset.koOyun); } });
-$('#a-ingoyun').addEventListener('click', function (e) { const b = e.target.closest('[data-io-oyun]'); if (b) { IngOyun.ac(); IngOyun.basla(b.dataset.ioOyun); } });
+$('#a-kuranoyun').addEventListener('click', function (e) { const b = e.target.closest('[data-ko-oyun]'); if (b) { EgOyun.ac('kuran'); EgOyun.basla(b.dataset.koOyun); } });
+$('#a-ingoyun').addEventListener('click', function (e) { const b = e.target.closest('[data-io-oyun]'); if (b) { IngOyun.ac(); IngOyun.basla(b.dataset.ioOyun); return; } const g = e.target.closest('[data-eo-oyun]'); if (g) { EgOyun.ac('ing'); EgOyun.basla(g.dataset.eoOyun); } });
 $('#a-sinif').addEventListener('click', function (e) { const b = e.target.closest('[data-sinif]'); if (b) { nav.sinif = +b.dataset.sinif; anaCiz(); } });
 $('#a-dersler').addEventListener('click', function (e) { const b = e.target.closest('[data-ders]'); if (b && !b.disabled) { nav.ders = b.dataset.ders; konularCiz(); goster('konular'); } });
 function kayitIncele(z, geri) { const r = (Kayit.al().s || []).filter(function (x) { return String(x.z) === String(z); })[0]; if (r) Test.incele(r, r.ad || 'Test', geri); }

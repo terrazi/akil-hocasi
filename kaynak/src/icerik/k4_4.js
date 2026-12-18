@@ -73,9 +73,8 @@
           ['Okumaya besmele ile başlarız.', 'Besmele'],
           ['Âyetleri tek tek, acele etmeden okuyacağız.', 'Haydi']
         ], [s.ad + ': ' + s.n + '. sûre, ' + s.ayet.length + ' âyet.', s.ad]),
-        sResim(1, 'Âyet âyet', s.ayet.slice(0, 5).map(function (a, j) {
-          return [(j + 1) + '. âyet: ' + a[1], a[0].length <= 26 ? a[0] : '📖', (j + 1) + '. âyet',
-            a[1].length <= 22 ? a[1] : (j + 1) + '. âyet'];
+        sArapHarf(1, 'Âyet âyet', s.ayet.slice(0, 5).map(function (a, j) {
+          return [(j + 1) + '. âyet: ' + a[1], a[0], (j + 1) + '. âyet · ' + a[1], (j + 1) + '. âyet'];
         }), [s.ad + '\u2019ni âyet âyet okuduk.', 'Okuma']),
         sKart(2, 'Anlamı', s.ayet.slice(0, 5).map(function (a, j) {
           return [(j + 1) + '. âyetin anlamı: ' + a[2], (j + 1) + '. âyet'];

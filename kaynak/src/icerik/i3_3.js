@@ -50,7 +50,7 @@ const ING_ULASIM2 = [
 const ING_HAVA2 = [
   ['foggy', 'sisli', 'fogi'], ['stormy', 'fırtınalı', 'stormi'], ['hot', 'sıcak', 'hat'],
   ['cold', 'soğuk', 'kold'], ['warm', 'ılık', 'vorm'], ['wet', 'ıslak', 'vet'],
-  ['dry', 'kuru', 'dray'], ['rainbow', 'gökkuşağı', 'reynbov'], ['thunder', 'gök gürültüsü', 'thandır'],
+  ['dry', 'kuru', 'dray'], ['rainbow', 'gökkuşağı', 'reynbou'], ['thunder', 'gök gürültüsü', 'thandır'],
   ['umbrella', 'şemsiye', 'ambrelı']
 ];
 const ING_DOGA2 = [

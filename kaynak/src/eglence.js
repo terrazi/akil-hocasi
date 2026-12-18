@@ -16,8 +16,8 @@ const EG_BOLUM = [
   { k: 'bilgi', simge: '💡', ad: 'Bunu Biliyor muydunuz?', say: function () { return BILGI.length; }, ac: function () { Eg.ac('bilgi'); } },
   { k: 'bulmaca', simge: '🧠', ad: 'Bulmacalar', say: function () { return BULMACA.length; }, ac: function () { BuOyun.ac(); } },
   { k: 'hazine', simge: '💎', ad: 'Bilgi Hazinesi', say: function () { return MILYONER.length; }, ac: function () { Hazine.ac(); } },
-  { k: 'boyama', simge: '🎨', ad: 'Boyama', say: function () { return 1000 + boOzelListe().length; }, ac: function () { Boyama.ac(); } },
-  { k: 'egitim', simge: '🎓', ad: 'Eğitim Oyunları', say: function () { return EO_OYUN.length; }, ac: function () { EgOyun.ac(); } }
+  { k: 'boyama', simge: '🎨', ad: 'Boyama', say: function () { return 1000 + boOzelListe().length; }, ac: function () { Boyama.ac(); } }
+  /* Not: İngilizce ve Arapça oyunlar ana ekranda kendi kartlarında duruyor; burada ikinci kez gösterilmez. */
 ];
 /* yönetici ayarı: hangi eğlence bölümleri açık (varsayılan hepsi açık) */
 Ayar.eglence = function () { return this.al().eglence || {}; };
