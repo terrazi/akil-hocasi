@@ -1,0 +1,329 @@
+<div id="app">
+
+<!-- Açılış ve kapanış: Adile Teyze zilini çalar, sonra yürüyüp çıkar -->
+<div id="perde" hidden>
+  <div class="teyze-sahne" id="teyze-sahne"><video id="teyze-video" playsinline webkit-playsinline preload="auto" poster="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" disablepictureinpicture disableremoteplayback aria-hidden="true" tabindex="-1"></video></div>
+  <div class="teyze-yol" id="teyze-yol"><div class="teyze" id="teyze"><b class="k" id="tk1"></b><b class="k" id="tk2"></b><i class="dalga"></i><i class="dalga d2"></i><i class="dalga d3"></i></div></div>
+  <p id="perde-yazi"></p>
+  <span class="small">Geçmek için dokun</span>
+</div>
+<section id="v-kapali" class="view" hidden>
+  <div class="wrap" style="text-align:center;padding-top:22vh">
+    <h1 style="font-size:30px">Görüşmek üzere!</h1>
+    <p class="small" style="margin-top:8px">Bilgi Atölyesi kapandı.</p>
+    <div class="orta" style="margin-top:20px"><button class="btn go" id="yeniden-ac">Yeniden aç</button></div>
+  </div>
+</section>
+
+<!-- Giriş: ilk açılışta yönetici şifresi belirlenir; öğrenciler kendi hesabıyla girer -->
+<section id="v-giris" class="view" hidden>
+  <div class="wrap giris">
+    <header class="marka">
+      <img class="simge" alt="" data-simge>
+      <div><h1>Bilgi Atölyesi</h1><p>3. ve 4. sınıf dersleri</p></div>
+    </header>
+    <div class="card" id="g-kart"></div>
+    <div class="orta"><button class="btn kucuk" data-hakkinda>Hakkında</button></div>
+  </div>
+</section>
+
+<!-- Ana ekran: sınıf ve dersler -->
+<section id="v-ana" class="view" hidden>
+  <div class="wrap">
+    <header class="ust-serit">
+      <img class="simge" alt="" data-simge>
+      <div class="kim"><b id="a-ad"></b><span id="a-alt"></span></div>
+      <button class="btn kucuk" id="a-cikis">Çıkış</button>
+    </header>
+    <div class="anlatici" id="a-selam"><span class="kar" id="a-karakter"></span><div class="balon" id="a-balon"></div></div>
+    <div class="sinif-sec" id="a-sinif" role="group" aria-label="Sınıf seçimi"></div>
+    <div class="ders-izgara" id="a-dersler"></div>
+    <div id="a-oyun" hidden></div>
+    <div id="a-eglence" hidden></div>
+    <div id="a-sozluk" hidden></div>
+    <div id="a-harita" hidden></div>
+    <div id="a-bilsem" hidden></div>
+    <div id="a-ingoyun" hidden></div>
+    <div id="a-ingmekan" hidden></div>
+    <div id="a-kuran" hidden></div>
+    <div class="card" id="a-ozet"></div>
+    <div class="orta"><button class="btn kucuk" data-hakkinda>Hakkında</button><button class="btn kucuk" id="kapat">Uygulamayı kapat</button></div>
+  </div>
+</section>
+
+<!-- Bir dersin üniteleri, konuları, ünite testleri ve ara sınavları -->
+<section id="v-konular" class="view" hidden>
+  <div class="wrap">
+    <div class="ust">
+      <button class="geri" id="k-geri" aria-label="Derslere dön"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" fill="none" stroke="#22305A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <h2 id="k-baslik"></h2>
+    </div>
+    <div class="anlatici"><span class="kar" id="k-karakter"></span><div class="balon" id="k-balon"></div></div>
+    <div id="k-icerik"></div>
+  </div>
+</section>
+
+<!-- Ödül oyunu: penaltı (aslan şut çeker, kartal kalede) -->
+<section id="v-oyun" class="view" hidden>
+  <div class="oyun-kap">
+    <div class="oyun-ust">
+      <button class="geri" id="oy-geri" aria-label="Oyundan çık"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" fill="none" stroke="#22305A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <div class="oyun-skor" id="oy-skor"></div>
+      <button class="btn kucuk" id="oy-ses" aria-pressed="true">Ses açık</button>
+    </div>
+    <div class="oyun-cerceve" id="oy-cerceve"><div class="oyun-sahne" id="oy-sahne"></div></div>
+    <div class="oyun-alt" id="oy-alt" aria-live="polite"></div>
+  </div>
+</section>
+
+<!-- Kart oyunlarının ortak masası: Aynısını Bul, Resimli Sudoku -->
+<!-- Eğlence köşesi: Bilmeceler, Tekerlemeler, Fıkralar, Bunu Biliyor muydunuz? -->
+<section id="v-eglence" class="view" hidden>
+  <div class="eg-kap">
+    <div class="eg-ust">
+      <button class="geri" id="eg-geri" aria-label="Geri dön"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" fill="none" stroke="#22305A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <div class="eg-baslik" id="eg-baslik"></div>
+      <button class="btn kucuk" id="eg-dinle" data-eg-is="dinle" aria-pressed="false">Dinle</button>
+    </div>
+    <div class="eg-konular" id="eg-konular"></div>
+    <div class="eg-govde">
+      <div class="eg-sunucu"><div id="eg-kar"></div><p class="eg-soz" id="eg-soz"></p></div>
+      <div class="eg-alan" id="eg-alan"></div>
+    </div>
+    <div class="eg-alt">
+      <button class="btn" data-eg-is="onceki">◀ Önceki</button>
+      <button class="btn sun" data-eg-is="karistir">Karıştır</button>
+      <button class="btn go" data-eg-is="sonraki">Sonraki ▶</button>
+    </div>
+  </div>
+</section>
+
+<!-- Sözlükler: Türkçe, imla, İngilizce-Türkçe, Türkçe-İngilizce, deyimler, atasözleri -->
+<section id="v-sozluk" class="view" hidden>
+  <div class="wrap sozluk-sayfa">
+    <header class="ust-serit">
+      <button class="btn kucuk" id="sz-geri">← Geri</button>
+      <div class="kim"><b id="sz-baslik"></b><span id="sz-sayi"></span></div>
+      <span class="sz-simge" id="sz-simge" aria-hidden="true"></span>
+    </header>
+    <div class="anlatici"><span class="kar" id="sz-karakter"></span><div class="balon" id="sz-balon"></div></div>
+    <div class="sz-sekme" id="sz-sekme" role="group" aria-label="Sözlük seçimi"></div>
+    <div class="sz-arama-satir">
+      <label class="gizli" for="sz-arama">Aranacak kelime</label>
+      <input id="sz-arama" type="search" autocomplete="off" autocapitalize="none" spellcheck="false" enterkeyhint="search">
+      <button type="button" class="btn kucuk" data-sz-is="temizle">✕</button>
+    </div>
+    <div class="sz-hizli" id="sz-hizli"></div>
+    <p class="sz-not small" id="sz-not" hidden></p>
+    <div class="sz-alfabe" id="sz-alfabe" role="group" aria-label="Alfabe"></div>
+    <div id="sz-sonuc"></div>
+  </div>
+</section>
+
+<!-- İngilizce oyunları -->
+<section id="v-kuran" class="view" hidden>
+  <div class="wrap kuran-sayfa">
+    <header class="ust-serit">
+      <button class="btn kucuk" id="ko-geri">← Geri</button>
+      <div class="kim"><b>Kur'an Okuma Alıştırması</b><span>harfler · heceler · sûreler</span></div>
+      <span class="sz-simge">📖</span>
+    </header>
+    <div id="ko-ust"></div>
+    <div id="ko-alan"></div>
+    <div id="ko-alt"></div>
+  </div>
+</section>
+<section id="v-ingmekan" class="view" hidden>
+  <div class="wrap ingmekan-sayfa">
+    <header class="ust-serit">
+      <button class="btn kucuk" id="imk-geri">← Geri</button>
+      <div class="kim"><b>İngilizce Keşif</b><span>mekanlar · nesneler · test</span></div>
+      <span class="sz-simge">🌍</span>
+    </header>
+    <div id="imk-ust"></div>
+    <div id="imk-alan"></div>
+    <div id="imk-alt"></div>
+  </div>
+</section>
+<section id="v-ingoyun" class="view" hidden>
+  <div class="wrap ingoyun-sayfa">
+    <header class="ust-serit">
+      <button class="btn kucuk" id="io-geri">← Geri</button>
+      <div class="kim"><b>İngilizce Oyunları</b><span>kelime · dinleme · cümle kurma</span></div>
+      <span class="sz-simge">🎲</span>
+    </header>
+    <div id="io-ust"></div>
+    <div id="io-alan"></div>
+    <div id="io-alt"></div>
+  </div>
+</section>
+
+<!-- BİLSEM deneme sınavı bölümü -->
+<section id="v-bilsem" class="view" hidden>
+  <div class="wrap bilsem-sayfa">
+    <header class="ust-serit">
+      <button class="btn kucuk" id="bls-geri">← Geri</button>
+      <div class="kim"><b>BİLSEM Deneme Sınavı</b><span>süreli deneme · şekil, sayı, uzam, dikkat, mantık</span></div>
+      <span class="sz-simge">🧠</span>
+    </header>
+    <div id="bls-ust"></div>
+    <div id="bls-alan"></div>
+    <div id="bls-alt"></div>
+  </div>
+</section>
+
+<!-- Türkiye haritası oyunları: il, nehir, dağ, ova bulma ve keşif modu -->
+<section id="v-harita" class="view" hidden>
+  <div class="wrap harita-sayfa">
+    <header class="ust-serit">
+      <button class="btn kucuk" id="hr-geri">← Geri</button>
+      <div class="kim"><b>Türkiye Haritası</b><span>81 il · nehirler · dağlar · ovalar</span></div>
+      <span class="sz-simge">🗺️</span>
+    </header>
+    <div id="hr-ust"></div>
+    <div id="hr-harita" class="hr-harita"></div>
+    <div id="hr-alt"></div>
+  </div>
+</section>
+
+<section id="v-masa" class="view" hidden>
+  <div class="oyun-kap">
+    <div class="oyun-ust">
+      <button class="geri" id="ms-geri" aria-label="Oyundan çık"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" fill="none" stroke="#22305A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <div class="oyun-skor" id="ms-skor"></div>
+      <button class="btn kucuk" id="ms-ses" aria-pressed="true">Ses açık</button>
+    </div>
+    <div class="masa-alan" id="ms-alan"></div>
+    <div class="oyun-alt" id="ms-alt" aria-live="polite"></div>
+  </div>
+  <div id="ms-pano" class="pencere" hidden role="dialog" aria-modal="true"></div>
+</section>
+
+<!-- Yönetici paneli -->
+<section id="v-yonetici" class="view" hidden>
+  <div class="wrap">
+    <header class="ust-serit">
+      <img class="simge" alt="" data-simge>
+      <div class="kim"><b>Yönetici paneli</b><span>Bilgi Atölyesi</span></div>
+      <button class="btn kucuk" id="y-cikis">Çıkış</button>
+    </header>
+    <div class="sekmeler" role="tablist" id="y-sekmeler">
+      <button role="tab" data-sekme="ogrenciler" aria-selected="true">Öğrenciler</button>
+      <button role="tab" data-sekme="karakterler" aria-selected="false">Dersler</button>
+      <button role="tab" data-sekme="sesler" aria-selected="false">Sesler</button>
+      <button role="tab" data-sekme="ayarlar" aria-selected="false">Ayarlar</button>
+    </div>
+    <div id="y-ogrenciler"></div>
+    <div id="y-karakterler" hidden></div>
+    <div id="y-sesler" hidden>
+      <div class="card">
+        <h2 style="font-size:20px">Cihazdaki Türkçe sesler</h2>
+        <p class="small">Karakterler cihazdaki Türkçe seslerle konuşur. Her sesi dinleyip kadın sesi mi erkek sesi mi olduğunu işaretleyin.</p>
+        <div id="ses-liste"></div>
+        <h3 class="alt-baslik">Karakterlerin sesi</h3>
+        <p class="small">Her karakter için kadın ya da erkek sesini seçebilir, sesini kaydırıcıyla kalınlaştırıp inceltebilirsiniz. Değiştirince karakter yeni sesiyle konuşur. Ses türünü ve tonu cihazın ses motoru uygular; fark duymuyorsanız cihazdaki ses bu ayarı desteklemiyordur.</p>
+        <div id="ton-liste"></div>
+      </div>
+    </div>
+    <div id="y-ayarlar" hidden></div>
+    <div class="orta"><button class="btn kucuk" data-hakkinda>Hakkında</button></div>
+  </div>
+</section>
+
+<section id="v-ders" class="view" hidden>
+  <div class="wrap">
+    <div class="ust">
+      <button class="geri" id="d-geri" aria-label="Konulara dön"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" fill="none" stroke="#22305A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <h2 id="d-baslik"></h2>
+    </div>
+    <div class="adimlar" role="tablist" id="d-adimlar">
+      <button role="tab" id="a-izle" aria-selected="true"><b>1</b>İzle</button>
+      <button role="tab" id="a-dene" aria-selected="false"><b>2</b>Sen dene</button>
+      <button role="tab" id="a-test" aria-selected="false"><b>3</b>Test</button>
+    </div>
+
+    <!-- 1. adım: animasyonlu anlatım -->
+    <div id="p-izle">
+      <div class="card">
+        <div class="bolum-bas"><span class="chip" id="iz-bolum">1. bölüm</span> <b id="iz-bolum-ad" class="num"></b></div>
+        <div class="ikili">
+          <div class="sahne" id="iz-sahne-kutu"><svg id="iz-sahne" viewBox="0 0 640 360" role="img" aria-label="Konu anlatım animasyonu"></svg><div id="iz-okuma" hidden></div></div>
+          <div id="iz-yan">
+            <div class="anlatici" id="iz-anlatici">
+              <span class="kar" id="iz-karakter"></span>
+              <div class="balon" id="iz-balon" aria-live="polite"></div>
+            </div>
+            <div class="secenekler" id="iz-secenek" hidden></div>
+            <div class="geri-bildirim" id="iz-geri" hidden></div>
+            <div class="orta" id="iz-soru-dugme" hidden></div>
+          </div>
+        </div>
+        <div id="iz-kontrol">
+          <div class="oynat">
+            <button class="yuvarlak" id="iz-onceki" aria-label="Önceki sahne"><svg viewBox="0 0 24 24"><path d="M18 5 9 12l9 7ZM6 5v14" fill="#22305A" stroke="#22305A" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/></svg></button>
+            <button class="yuvarlak buyuk" id="iz-oynat" aria-label="Oynat"></button>
+            <button class="yuvarlak" id="iz-sonraki" aria-label="Sonraki sahne"><svg viewBox="0 0 24 24"><path d="M6 5l9 7-9 7ZM18 5v14" fill="#22305A" stroke="#22305A" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/></svg></button>
+            <button class="yuvarlak" id="iz-ses" aria-pressed="true" aria-label="Sesli anlatım"><svg viewBox="0 0 24 24"><path d="M4 9.5v5h3.5L12 19V5L7.5 9.5Z" fill="#22305A"/><path d="M15.5 9a4.5 4.5 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11" fill="none" stroke="#22305A" stroke-width="2.2" stroke-linecap="round"/></svg></button>
+          </div>
+          <div class="noktalar" id="iz-noktalar"></div>
+        </div>
+        <p class="not" id="iz-ses-not" hidden></p>
+      </div>
+    </div>
+
+    <!-- 2. adım: sen dene -->
+    <div id="p-dene" hidden>
+      <div class="card">
+        <div class="tur" id="dn-tur"></div>
+        <div class="anlatici">
+          <span class="kar" id="dn-karakter"></span>
+          <div class="balon" id="dn-balon"></div>
+        </div>
+        <div id="dn-alan"></div>
+        <div class="geri-bildirim" id="dn-geri" hidden></div>
+        <div class="orta"><button class="btn go" id="dn-kontrol">Kontrol et</button><button class="btn primary" id="dn-sonraki" hidden>Sıradaki</button></div>
+      </div>
+    </div>
+
+    <!-- 3. adım: test -->
+    <div id="p-test" hidden>
+      <div class="card" id="ts-giris">
+        <div class="anlatici"><span class="kar" id="ts-karakter"></span><div class="balon" id="ts-giris-metin"></div></div>
+        <div class="orta"><button class="btn go" id="ts-basla">Teste başla</button></div>
+      </div>
+      <div class="card soru" id="ts-soru" hidden>
+        <div class="ust"><span class="say" id="ts-say"></span></div>
+        <div class="ilerleme"><i id="ts-ilerleme"></i></div>
+        <h3 id="ts-metin"></h3>
+        <div class="gorsel" id="ts-gorsel" hidden></div>
+        <div class="secenekler" id="ts-secenek"></div>
+        <div class="orta"><button class="btn primary" id="ts-ileri" disabled>Sonraki soru</button></div>
+      </div>
+      <div id="ts-sonuc" hidden></div>
+    </div>
+  </div>
+</section>
+
+<!-- Hakkında -->
+<div id="hakkinda" class="pencere" hidden role="dialog" aria-modal="true" aria-labelledby="hk-baslik">
+  <div class="pencere-kutu">
+    <img class="hk-resim" id="hk-resim" alt="">
+    <h2 id="hk-baslik">Bilgi Atölyesi</h2>
+    <p id="hk-metin">Bu eğitim uygulaması, Hüseyin ÖZER tarafından MEB müfredatına uygun şekilde (Claude) yapay zeka modeli kullanılarak geliştirilmiştir.</p>
+    <p class="small" id="hk-surum"></p>
+    <details class="hk-kaynak"><summary>Sözlük ve harita kaynakları</summary>
+      <p><b>Kelime kartları:</b> İki kaynaktan derlendi.
+        <br>• <i>vocabulary-flashcard-dataset</i> (MIT, Dnizfor) — Oxford 3000/5000 temelli 3.357 kelime; resimleri ve çevirileri yapay zekâ ile üretilmiştir.
+        <br>• <i>Iconify</i> koleksiyonundaki açık lisanslı renkli setler: Noto Emoji (Apache-2.0), Fluent Emoji (MIT), OpenMoji (CC BY-SA 4.0),
+        Twemoji · Xero Emoji · EmojiOne · Streamline (CC BY 4.0), Icon Park (Apache-2.0), withicons ve thesvg-color (MIT).</p>
+      <p class="small">Türkçe Sözlük, Deyimler ve Atasözleri: KeNet Türkçe WordNet (Starlang Software, ISC Lisansı).</p>
+      <p class="small">İmla Kılavuzu kelime listesi: Türkçe Hunspell sözlüğü (Harun Reşit Zafer, MIT Lisansı); yazım yanlışı listesi: NlpToolkit Türkçe sözlük verileri.</p>
+      <p class="small">İngilizce-Türkçe ve Türkçe-İngilizce sözlükler: Vikisözlük (Wiktionary) katkıcılarının verilerinden türetilmiştir; CC BY-SA 4.0 lisansıyla kullanılmaktadır.</p>
+      <p class="small">Türkiye haritası il sınırları: turkey-map-react projesi (MIT Lisansı).</p>
+      <p class="small">Boyama sayfalarının bir bölümü: Faruk Çelin (egitimhane.com) ve EDUHOL / Fatih Kıraç tarafından paylaşılan çalışmalardır; sayfalardaki künyeler korunmuştur.</p>
+    </details>
+    <div class="orta"><button class="btn primary" id="hk-kapat">Kapat</button></div>
+  </div>
+</div>
+
+</div>
