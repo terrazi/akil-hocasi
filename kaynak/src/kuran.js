@@ -44,7 +44,7 @@ const Kuran = {
   ac: function () {
     this.dur(); this.st = null; goster('kuran'); Sure.ders = 'kur';
     const kay = Kayit.al().ko || {};
-    $('#ko-ust').innerHTML = '<div class="card"><h2 style="font-size:22px">📖 Kur\u2019an Okuma Alıştırması</h2>' +
+    $('#ko-ust').innerHTML = '<div class="card"><h2 style="font-size:22px">' + (ikonCiz('bas_kuran', 30) || e3d('\u{1F4D6}', 30)) + ' Kur\u2019an Okuma Alıştırması</h2>' +
       '<p class="small">Bir bölüm seç. "Oku" dediğinde sıra kendiliğinden ilerler; okunan öge renk değiştirir, altında Türkçe okunuşu görünür. Hızı istediğin gibi ayarlayabilirsin.</p></div>';
     $('#ko-alan').innerHTML = '<div class="ko-bolumler">' + KO_BOLUM.map(function (b) {
       const n = b.k === 'sure' ? koSureler().length : koListe(b.k).length;
@@ -198,7 +198,7 @@ function kuranKartCiz() {
   if (Ayar.kuran().acik === false) { el.hidden = true; el.innerHTML = ''; return; }
   el.hidden = false;
   const kay = Kayit.al().ko || {}, tur = Object.keys(kay).reduce(function (a, k) { return a + (kay[k].tur || 0); }, 0);
-  el.innerHTML = '<div class="card"><h2 style="font-size:22px">📖 Kur\u2019an Okuma Alıştırması</h2>' +
+  el.innerHTML = '<div class="card"><h2 style="font-size:22px">' + e3d('\u{1F4D6}', 30) + ' Kur\u2019an Okuma Alıştırması</h2>' +
     '<p class="small">Harfler, heceler, okuma işaretleri, kelimeler ve sûreler. Okunan öge renk değiştirir; hızını kendin ayarlarsın.</p>' +
     '<div class="ko-mini">' + KO_BOLUM.map(function (b) { return '<span>' + b.ad + '</span>'; }).join('') + '</div>' +
     (tur ? '<p class="small">Tamamlanan tur: <b>' + tur + '</b></p>' : '') +

@@ -70,13 +70,13 @@ const EgOyun = {
       return '<h3 class="eo-grup">' + baslik + '</h3><p class="eo-not">' + aciklama + '</p><div class="eo-izgara">' +
         EO_OYUN.filter(function (o) { return o.grup === g; }).map(function (o) {
           const en = (kay[o.k] || {}).en || 0;
-          return '<button class="eo-kart" data-ms="oyun" data-k="' + o.k + '"><span class="eo-simge">' + o.simge + '</span>' +
+          return '<button class="eo-kart" data-ms="oyun" data-k="' + o.k + '"><span class="eo-simge">' + (ikonCiz((o.grup === 'ing' ? 'io_' : 'eo_') + o.k, 44) || e3d(o.simge, 44)) + '</span>' +
             '<span class="eo-ad"><b>' + o.ad + '</b><i>' + o.soz + '</i>' + (en ? '<small>en iyi ' + en + ' puan</small>' : '') + '</span></button>';
         }).join('') + '</div>';
     };
     $('#ms-alan').innerHTML = '<div class="eo-liste">' +
-      grup('kuran', '📖 Kur\u2019an Öğretimi Oyunları', 'Harfleri tanı, benzerlerini ayır, harekeli heceleri oku.') +
-      grup('ing', '🔤 İngilizce Oyunları', 'Kelime, dinleme ve cümle kurma; sonra kelimeleri gruplara ayır.') +
+      grup('kuran', (ikonCiz('bas_arapca', 30) || e3d('📖', 30)) + ' Arapça Oyunları', 'Harfleri tanı, benzerlerini ayır, harekeli heceleri oku.') +
+      grup('ing', (ikonCiz('bas_ingoyun', 30) || e3d('🔤', 30)) + ' İngilizce Oyunları', 'Kelime, dinleme ve cümle kurma; sonra kelimeleri gruplara ayır.') +
       '</div>';
     Masa.pano('');
   },
@@ -242,7 +242,8 @@ const EgOyun = {
     const g = eoKaristir(EO_SEPET).slice(0, 3), dogruG = g[Math.floor(Math.random() * g.length)];
     const kelime = dogruG.k[Math.floor(Math.random() * dogruG.k.length)];
     const self = this;
-    const gorsel = (typeof kk3Var === 'function' && kk3Var(kelime)) ? kk3Ciz(kelime, 100)
+    const gorsel = (typeof kk4Var === 'function' && kk4Var(kelime)) ? kk4Ciz(kelime, 100)
+      : (typeof kk3Var === 'function' && kk3Var(kelime)) ? kk3Ciz(kelime, 100)
       : (typeof kkSahneVar === 'function' && kkSahneVar(kelime)) ? kkSahne(kelime, 100)
       : (typeof kkVar === 'function' && kkVar(kelime)) ? kkCiz(kelime, 100) : '';
     Masa.ipucu('Kelimeyi doğru sepete at.');
@@ -262,3 +263,19 @@ const EgOyun = {
     b = e.target.closest('[data-eo-kart]'); if (b) return this.hafizaTikla(+b.dataset.eoKart);
   }
 };
+
+/* ---------- ana ekran: Kur'an Öğretimi Oyunları kartı ---------- */
+function kuranOyunKartCiz() {
+  const el = $('#a-kuranoyun'); if (!el) return;
+  if (Ayar.kuran && Ayar.kuran().acik === false) { el.hidden = true; el.innerHTML = ''; return; }
+  const liste = EO_OYUN.filter(function (o) { return o.grup === 'kuran'; });
+  if (!liste.length) { el.hidden = true; el.innerHTML = ''; return; }
+  el.hidden = false;
+  const kay = (Kayit.al().eo) || {};
+  el.innerHTML = '<div class="card"><h2 style="font-size:22px">' + (ikonCiz('bas_arapca', 30) || e3d('\u{1F4D6}', 30)) + ' Arapça Oyunları</h2>' +
+    '<p class="small">Harfleri tanı, benzerlerini ayır, harekeli heceleri oku.</p><div class="io-mini">' +
+    liste.map(function (o) {
+      const e = kay[o.k];
+      return '<button class="io-mini-karo" data-ko-oyun="' + o.k + '">' + (ikonCiz('eo_' + o.k, 46) || e3d(o.simge, 46)) + '<b>' + o.ad + '</b>' + (e && e.en ? '<span>' + e.en + ' puan</span>' : '') + '</button>';
+    }).join('') + '</div></div>';
+}

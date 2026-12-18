@@ -53,7 +53,8 @@ Ayar.ingOyun = function () { return this.al().ingOyun || {}; };
 Ayar.ingOyunYaz = function (k, v) { const o = this.al(); o.ingOyun = o.ingOyun || {}; o.ingOyun[k] = v; this.yaz(o); };
 function ioKutu(k, boy, yazi) {                                       /* kelimenin kartı: önce hazır kart, yoksa kendi çizimim */
   let g = '';
-  if (typeof kk3Var === 'function' && kk3Var(k)) g = kk3Ciz(k, boy);
+  if (typeof kk4Var === 'function' && kk4Var(k)) g = kk4Ciz(k, boy);
+  else if (typeof kk3Var === 'function' && kk3Var(k)) g = kk3Ciz(k, boy);
   else if (typeof kkSahneVar === 'function' && kkSahneVar(k)) g = kkSahne(k, boy);
   else if (typeof kkVar === 'function' && kkVar(k)) g = kkCiz(k, boy);
   else if (IM_CIZ[k]) g = '<svg viewBox="0 0 100 100" width="' + boy + '" height="' + boy + '" role="img" aria-hidden="true">' + IM_CIZ[k]('io' + k) + '</svg>';
@@ -94,7 +95,7 @@ const IngOyun = {
   },
   liste: function () {
     const kay = Kayit.al().io || {};
-    $('#io-ust').innerHTML = '<div class="card"><h2 style="font-size:22px">🎲 İngilizce Oyunları</h2>' +
+    $('#io-ust').innerHTML = '<div class="card"><h2 style="font-size:22px">' + (ikonCiz('bas_ingoyun', 30) || (ikonCiz('bas_ingoyun', 30) || e3d('\u{1F3B2}', 30))) + ' İngilizce Oyunları</h2>' +
       '<p class="small">Üç oyun da aynı kelimelerle çalışır; yanlış bildiklerini tur sonunda yeniden sorar.</p></div>';
     $('#io-alan').innerHTML = '<div class="io-izgara">' + IO_OYUN.map(function (o) {
       const e = kay[o.k];
@@ -223,10 +224,10 @@ function ingOyunKartCiz() {
   if (Ayar.ingOyun().acik === false) { el.hidden = true; el.innerHTML = ''; return; }
   el.hidden = false;
   const kay = Kayit.al().io || {};
-  el.innerHTML = '<div class="card"><h2 style="font-size:22px">🎲 İngilizce Oyunları</h2>' +
+  el.innerHTML = '<div class="card"><h2 style="font-size:22px">' + (ikonCiz('bas_ingoyun', 30) || e3d('\u{1F3B2}', 30)) + ' İngilizce Oyunları</h2>' +
     '<p class="small">Resimli kelime eşleştirme, dinle ve bul, cümle kurma.</p><div class="io-mini">' +
     IO_OYUN.map(function (o) {
       const e = kay[o.k];
-      return '<button class="io-mini-karo" data-io-oyun="' + o.k + '">' + o.simge + '<b>' + o.ad + '</b>' + (e && e.en ? '<span>' + e.en + ' puan</span>' : '') + '</button>';
+      return '<button class="io-mini-karo" data-io-oyun="' + o.k + '">' + (ikonCiz('io_' + o.k, 46) || e3d(o.simge, 46)) + '<b>' + o.ad + '</b>' + (e && e.en ? '<span>' + e.en + ' puan</span>' : '') + '</button>';
     }).join('') + '</div></div>';
 }

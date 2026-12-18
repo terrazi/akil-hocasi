@@ -78,14 +78,30 @@ const Eg = {
     let h = '';
     if (!x) h = '<p>Bu konuda içerik yok.</p>';
     else if (this.kod === 'bilmece') {
-      h = '<div class="eg-kart" style="--kz:' + renk[0] + ';--kk:' + renk[1] + '"><p class="eg-soru">' + esc(x.s) + '</p>' +
-        (this.acik ? '<div class="eg-cevap"><span class="eg-emoji">' + x.e + '</span><b>' + esc(x.c) + '</b></div>'
+      const rbCiz = function (em, ad, et) {
+        let g = '';
+        if (ad) {
+          /* rebusta yalnız sade 3D çizimler kullanılır; fotoğraf kartları yanıltıcı olabiliyor */
+          if (typeof kk3Var === 'function' && kk3Var(ad)) g = kk3Ciz(ad, 92);
+          else if (typeof kkSahneVar === 'function' && kkSahneVar(ad)) g = kkSahne(ad, 92);
+        }
+        const ic = g ? '<span class="eg-rb resim">' + g + '</span>' : '<span class="eg-rb">' + em + '</span>';
+        return '<span class="eg-parca">' + ic + (et ? '<small>' + esc(et) + '</small>' : '') + '</span>';
+      };
+      const rebus = x.g && x.g.length
+        ? '<div class="eg-rebus">' + x.g.map(function (p, i) {
+            return (i ? '<span class="eg-arti">+</span>' : '') + rbCiz(p, x.a && x.a[i], x.ad && x.ad[i]);
+          }).join('') + '<span class="eg-arti">=</span><span class="eg-parca"><span class="eg-rb soru">?</span><small>&nbsp;</small></span></div>'
+        : '';
+      h = '<div class="eg-kart" style="--kz:' + renk[0] + ';--kk:' + renk[1] + '">' + rebus + '<p class="eg-soru">' + esc(x.s) + '</p>' +
+        (this.acik ? '<div class="eg-cevap"><span class="eg-emoji">' + x.e + '</span><b>' + esc(x.c) + '</b>' +
+            (x.ip ? '<small class="eg-ipucu">' + esc(x.ip) + '</small>' : '') + '</div>'
           : '<div class="orta"><button class="btn go" data-eg-is="cevap">Cevabı göster</button></div>') + '</div>';
     } else if (this.kod === 'tekerleme') {
       h = '<div class="eg-kart" style="--kz:' + renk[0] + ';--kk:' + renk[1] + '"><h3>' + x.e + ' ' + esc(x.b) + '</h3>' +
         '<div class="eg-satirlar">' + x.s.map(function (s, i) { const r = EG_RENK[(i + 2) % EG_RENK.length]; return '<p style="background:' + r[0] + ';color:' + r[1] + '">' + esc(s) + '</p>'; }).join('') + '</div></div>';
     } else if (this.kod === 'fikra') {
-      const no = ('00' + x.g).slice(-3), r = typeof FIKRA_RESIM === 'object' ? FIKRA_RESIM[no] : null;
+      const no = x.r ? ('00' + x.r).slice(-3) : ('00' + x.g).slice(-3), r = (typeof FIKRA_RESIM === 'object' && x.r !== 0) ? FIKRA_RESIM[no] : null;
       const g = r ? '<img class="eg-karikatur" src="' + r + '" alt="">' : '<div class="eg-karikatur yok"><span>' + b.simge + '</span><small>Karikatür hazırlanıyor</small></div>';
       h = '<div class="eg-kart" style="--kz:' + renk[0] + ';--kk:' + renk[1] + '">' + g + '<h3>' + esc(x.b) + '</h3><div class="eg-fikra">' +
         x.m.split('\n').map(function (s) { return '<p>' + esc(s) + '</p>'; }).join('') + '</div></div>';
@@ -103,7 +119,9 @@ function eglenceKartCiz() {
   el.hidden = false;
   el.innerHTML = '<div class="card eglence-kose"><h2 style="font-size:22px">Teneffüs Arası · Eğlence köşesi</h2><p class="small">Burası her zaman açık: oku, dinle, gül, öğren.</p><div class="eglence-izgara">' +
     acik.map(function (b, i) {
-      return '<button class="eglence-karo" data-eglence="' + b.k + '" style="--sr:' + (i % 8) + '"><span class="eg-simge">' + b.simge + '</span><b>' + b.ad + '</b><span>' + b.say() + ' tane</span></button>';
+      const ik = (typeof ikonCiz === 'function') ? ikonCiz(b.k, 52) : '';
+      const sg = ik ? ik.replace('class="os-ikon"', 'class="eg-ikon"') : '<span class="eg-simge">' + b.simge + '</span>';
+      return '<button class="eglence-karo" data-eglence="' + b.k + '" style="--sr:' + (i % 8) + '">' + sg + '<b>' + b.ad + '</b><span>' + b.say() + ' tane</span></button>';
     }).join('') + '</div></div>';
 }
 function eglenceAc(k) { const b = EG_BOLUM.filter(function (x) { return x.k === k; })[0]; if (b) b.ac(); }

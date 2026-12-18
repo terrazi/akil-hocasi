@@ -32,6 +32,23 @@ function blsSikIcerik(o) {
 }
 function blsPuan(d, y, b) { const t = d + y + b; return t ? Math.round(d / t * 100) : 0; }
 /* MANTIK-SON */
+/* 1 -> "Birinci", 2 -> "İkinci" ... sesli okumada doğru Türkçe için */
+function blsSiraAd(n) {
+  const bir = ['', 'Birinci', 'İkinci', 'Üçüncü', 'Dördüncü', 'Beşinci', 'Altıncı', 'Yedinci', 'Sekizinci', 'Dokuzuncu'];
+  const on = ['', 'Onuncu', 'Yirminci', 'Otuzuncu', 'Kırkıncı', 'Ellinci', 'Altmışıncı', 'Yetmişinci', 'Sekseninci', 'Doksanıncı'];
+  const onlar = ['', 'On', 'Yirmi', 'Otuz', 'Kırk', 'Elli', 'Altmış', 'Yetmiş', 'Seksen', 'Doksan'];
+  n = Math.max(1, Math.floor(n));
+  if (n < 10) return bir[n];
+  if (n < 100) {
+    const o = Math.floor(n / 10), b = n % 10;
+    return b === 0 ? on[o] : onlar[o] + ' ' + bir[b].toLocaleLowerCase('tr');
+  }
+  if (n === 100) return 'Yüzüncü';
+  const y = Math.floor(n / 100), k = n % 100;
+  const bas = (y > 1 ? onlar[0] : '') + (y > 1 ? String(y) + ' yüz ' : 'Yüz ');
+  return (bas + (k ? blsSiraAd(k).toLocaleLowerCase('tr') : 'üncü')).trim();
+}
+
 const Bilsem = {
   st: null, sayac: null,
   kar: function () { return Ayar.kar('bls'); },
@@ -39,7 +56,7 @@ const Bilsem = {
     const a = Ayar.bilsem();
     this.dur(); this.st = null; goster('bilsem'); Sure.ders = 'bilsem';
     const k = Kayit.al().bls || {}, sv = BLS_SEVIYE.filter(function (s) { return s.k === a.seviye; })[0] || BLS_SEVIYE[3];
-    $('#bls-ust').innerHTML = '<div class="card"><h2 style="font-size:22px">🧠 BİLSEM Deneme Sınavı</h2>' +
+    $('#bls-ust').innerHTML = '<div class="card"><h2 style="font-size:22px">' + (ikonCiz('bas_bilsem', 30) || e3d('\u{1F9E0}', 30)) + ' BİLSEM Deneme Sınavı</h2>' +
       '<p>Gerçek sınav gibi süreli bir deneme. Şekil örüntüleri, sayı dizileri, uzamsal düşünme, dikkat ve mantık soruları gelir.</p>' +
       '<p class="small"><b>' + a.soru + ' soru</b> · <b>' + a.dk + ' dakika</b> · Seviye: <b>' + sv.ad + '</b></p>' +
       (k.kez ? '<p class="small">Şimdiye kadar <b>' + k.kez + '</b> deneme çözdün. En iyi puanın: <b>' + k.en + '</b></p>' : '') +
@@ -86,7 +103,7 @@ const Bilsem = {
   },
   oku: function () {
     const s = this.st; if (!s) return; const q = s.q[s.cur];
-    const p = ['Soru ' + (s.cur + 1) + '.'];
+    const p = [blsSiraAd(s.cur + 1) + ' soru.'];
     if (q.q) p.push(String(q.q));
     if (q.stem) p.push(String(q.stem).replace(/<[^>]*>/g, ' '));
     const altli = q.opts.filter(function (o) { return o.alt; }).length;
@@ -186,7 +203,7 @@ function bilsemKartCiz() {
   if (!Ayar.bilsem().acik) { el.hidden = true; el.innerHTML = ''; return; }
   el.hidden = false;
   const k = Kayit.al().bls || {}, a = Ayar.bilsem();
-  el.innerHTML = '<div class="card bilsem-kose"><h2 style="font-size:22px">🧠 BİLSEM Deneme Sınavı</h2>' +
+  el.innerHTML = '<div class="card bilsem-kose"><h2 style="font-size:22px">' + e3d('\u{1F9E0}', 30) + ' BİLSEM Deneme Sınavı</h2>' +
     '<p class="small">Gerçek sınav gibi süreli deneme: şekil örüntüleri, sayı dizileri, uzamsal düşünme, dikkat ve mantık.</p>' +
     '<div class="bls-karo"><button class="btn go" data-bls="basla">' + a.soru + ' soruluk denemeye başla</button>' +
     '<span class="small">' + a.dk + ' dakika' + (k.kez ? ' · en iyi puanın: ' + k.en : '') + '</span></div></div>';

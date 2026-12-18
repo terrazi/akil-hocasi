@@ -17,7 +17,8 @@ const YI_KOTU = [                                                    /* puan kay
   { ad: 'mavi', kz: '#D8E7FF', kk: '#1565C0' }, { ad: 'mor', kz: '#E8DEFF', kk: '#5E35B1' },
   { ad: 'yeşil', kz: '#DCF2DC', kk: '#2E7D32' }, { ad: 'turkuaz', kz: '#D4F3F0', kk: '#00796B' }
 ];
-const YI_ACIKLAMA = 'Sıcak renkli sayıları (kırmızı, pembe, turuncu, sarı) yut: puanın ve yılanın boyu artar. ' +
+const YI_ACIKLAMA = 'Yılan kenara çarpınca durur, yön tuşuyla çevirince yoluna devam eder. ' +
+  'Sıcak renkli sayıları (kırmızı, pembe, turuncu, sarı) yut: puanın ve yılanın boyu artar. ' +
   'Soğuk renkli sayılardan (mavi, mor, yeşil, turkuaz) kaç: puanın ve boyun azalır. Hızı aşağıdaki ibreyle ayarlayabilirsin.';
 function yiSayilar(n, zar, dolu, kotuPay) {                          /* boş hücrelere renkli sayılar serpiştirir */
   const out = [], gor = {}; dolu.forEach(function (p) { gor[p] = 1; });
@@ -31,7 +32,13 @@ function yiSayilar(n, zar, dolu, kotuPay) {                          /* boş hü
   }
   return out;
 }
-function yiIleri(bas, yon) { const d = [[0, -1], [1, 0], [0, 1], [-1, 0]][yon]; return { x: (bas.x + d[0] + YI_EN) % YI_EN, y: (bas.y + d[1] + YI_BOY) % YI_BOY }; }
+/* bir sonraki kare; tahtanın dışına çıkılmaz (kenarda null döner) */
+function yiIleri(bas, yon) {
+  const d = [[0, -1], [1, 0], [0, 1], [-1, 0]][yon];
+  const x = bas.x + d[0], y = bas.y + d[1];
+  if (x < 0 || y < 0 || x >= YI_EN || y >= YI_BOY) return null;
+  return { x: x, y: y };
+}
 function yiHizKademe(a) { const h = a && a.hiz ? a.hiz : 2; return Math.max(1, Math.min(YI_HIZ.length, h)); }
 /* MANTIK-SON */
 const Yilan = {
@@ -118,6 +125,11 @@ const Yilan = {
     const s = this.st; if (!s || !s.calisiyor) return;
     s.yon = s.istek;
     const yeni = yiIleri(s.yilan[0], s.yon);
+    if (!yeni) {                                                     /* kenara çarptı: olduğu yerde bekler */
+      if (!s.duvarda) { s.duvarda = true; if (typeof YiMuzik === 'object' && YiMuzik.carp) YiMuzik.carp(); }
+      this.ciz(); this.ust(); return;
+    }
+    s.duvarda = false;
     s.yilan.unshift(yeni);
     const i = s.sayi.findIndex(function (r) { return r.x === yeni.x && r.y === yeni.y; });
     if (i >= 0) {
@@ -209,6 +221,15 @@ const Yilan = {
 /* hafif, motive eden fon müziği: programa özel yazılmış döngü (pentatonik bas + basit ezgi) */
 const YiMuzik = {
   acik: true, zaman: null, adim: 0,
+  carp: function () {                                                /* kenara çarpma sesi */
+    const c = OyunSes.hazir('yi-carp'); if (!c) return;
+    try {
+      const o = c.createOscillator(), g = c.createGain(), t = c.currentTime + 0.01;
+      o.type = 'square'; o.frequency.setValueAtTime(120, t);
+      g.gain.setValueAtTime(0.06, t); g.gain.exponentialRampToValueAtTime(0.001, t + 0.12);
+      o.connect(g); g.connect(c.destination); o.start(t); o.stop(t + 0.13);
+    } catch (e) { /* ses yoksa sessiz geç */ }
+  },
   nota: [0, 3, 5, 7, 10, 7, 5, 3], bas: [0, 0, 5, 5, 3, 3, 7, 7],
   basla: function () { this.dur(); if (!this.acik) return; const self = this; this.adim = 0; this.zaman = setInterval(function () { self.vur(); }, 300); },
   dur: function () { if (this.zaman) { clearInterval(this.zaman); this.zaman = null; } },

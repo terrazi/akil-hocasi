@@ -153,8 +153,23 @@ function sDoseme(S, x, y, w, h, renk, em, etiket, emBoy) {
     kutuCiz(n, 0, 0, w, h, renk);
     const arap = typeof arVar === 'function' && em && arVar(em);
     const eb = emBoy || (arap ? Math.max(22, Math.min(w * 0.82, h * 0.74, (w - 10) / (String(em).length * 0.52))) : Math.min(60, w * 0.5, h * 0.5));
-    if (em) svgEl('text', Object.assign({ x: 0, y: (etiket ? -h * 0.12 : 0) + eb * 0.36, 'font-size': eb, 'text-anchor': 'middle' },
-      arap ? { 'font-family': 'Amiri, serif', direction: 'rtl' } : {}), n, em);
+    /* etiketin gerçek fotoğraflı kartı varsa emoji yerine fotoğraf konur */
+    let foto = '';
+    if (!arap && etiket && typeof kk4Anahtar === 'function') {
+      const ilk = String(etiket).split(/[·,(]/)[0].trim();
+      const an = kk4Anahtar(ilk);
+      if (an) foto = KK4[an];
+    }
+    if (foto) {
+      const ib = Math.min(h * 0.64, w * 0.76), my = (etiket ? -h * 0.12 : 0);
+      svgEl('rect', { x: -ib / 2 - 3, y: my - ib / 2 - 3, width: ib + 6, height: ib + 6, rx: 10,
+        fill: '#FFFFFF', stroke: 'rgba(34,48,90,0.12)', 'stroke-width': 1 }, n);
+      svgEl('image', { x: -ib / 2, y: my - ib / 2, width: ib, height: ib,
+        preserveAspectRatio: 'xMidYMid meet', href: 'data:image/webp;base64,' + foto }, n);
+    } else if (em) {
+      svgEl('text', Object.assign({ x: 0, y: (etiket ? -h * 0.12 : 0) + eb * 0.36, 'font-size': eb, 'text-anchor': 'middle' },
+        arap ? { 'font-family': 'Amiri, serif', direction: 'rtl' } : {}), n, em);
+    }
     if (etiket) metinCiz(n, 0, em ? h * 0.3 : 0, etiket, em ? 17 : 20, w - 12, '#22305A', 2);
   });
 }
@@ -428,8 +443,8 @@ function turEkle(ad, cikti, fn) { TURLER[ad] = function (r) { const q = fn(r); q
    "Hangisi doğrudur?" (1 doğru + 3 yanlış) ve "Hangisi yanlıştır?" (1 yanlış + 3 doğru) soruları üretir. */
 function soruDY(ad, cikti, konuAdi, dogrular, yanlislar) {
   turEkle(ad, cikti, function (r) {
-    if (r() < 0.55) { const d = r.pick(dogrular), s = secenekKur(r, d, yanlislar.map(function (y) { return y[0]; })); return { q: konuAdi + ' ile ilgili aşağıdakilerden hangisi doğrudur?', opts: s.opts, ans: s.ans, why: d, uzun: true }; }
-    const y = r.pick(yanlislar), s = secenekKur(r, y[0], dogrular); return { q: konuAdi + ' ile ilgili aşağıdakilerden hangisi yanlıştır?', opts: s.opts, ans: s.ans, why: 'Yanlış olan: "' + y[0] + '" Doğrusu: ' + y[1], uzun: true };
+    if (r() < 0.55) { const d = r.pick(dogrular), s = secenekKur(r, d, yanlislar.map(function (y) { return y[0]; })); return { q: konuAdi + ' ile ilgili aşağıdakilerden hangisi doğrudur?', gk: 'dy+' + d, opts: s.opts, ans: s.ans, why: d, uzun: true }; }
+    const y = r.pick(yanlislar), s = secenekKur(r, y[0], dogrular); return { q: konuAdi + ' ile ilgili aşağıdakilerden hangisi yanlıştır?', gk: 'dy-' + y[0], opts: s.opts, ans: s.ans, why: 'Yanlış olan: "' + y[0] + '" Doğrusu: ' + y[1], uzun: true };
   });
 }
 /* Sınıflama sorusu: soru metnine göre dogrular'dan biri doğru cevap, yanlislar'dan üçü çeldirici. neden(d): açıklama */
@@ -445,7 +460,7 @@ function soruEs(ad, cikti, ciftler, soru, neden) {
 }
 /* Boşluk doldurma / hazır sorular: liste [[soru, doğru, [yanlışlar], açıklama], ...] */
 function soruListe(ad, cikti, liste) {
-  turEkle(ad, cikti, function (r) { const x = r.pick(liste), s = secenekKur(r, x[1], x[2]); return { q: x[0], opts: s.opts, ans: s.ans, why: x[3] }; });
+  turEkle(ad, cikti, function (r) { const x = r.pick(liste), s = secenekKur(r, x[1], x[2]); return { q: x[0], gk: 'sl|' + ad + '|' + x[1], opts: s.opts, ans: s.ans, why: x[3] }; });
 }
 /* Sayı cevaplı soru: dogru sayı, yakin çeldiriciler; alt ve üst sınır dışındakiler atılır */
 function sayiSecenek(r, dogru, adaylar, alt, ust) {

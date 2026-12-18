@@ -688,6 +688,18 @@ $('#a-dene').addEventListener('click', function () { adimSec('dene'); });
 $('#a-test').addEventListener('click', function () { adimSec('test'); });
 
 /* ---- 1. adım: animasyon oynatıcı (adım adım, sesle eşli) ---- */
+
+/* ---------- emoji yerine Fluent 3D ikon (MIT) ---------- */
+function e3dAnahtar(em) {
+  let k = ''; for (const c of em) { const n = c.codePointAt(0); if (n === 0xfe0f) continue; k += (k ? '-' : '') + n.toString(16).padStart(4, '0'); }
+  return 'e' + k;
+}
+function e3d(em, boy, sinif) {
+  if (!em || typeof OY_IKON !== 'object' || !OY_IKON) return em || '';
+  const r = OY_IKON[e3dAnahtar(em)];
+  if (!r) return em;
+  return '<img class="' + (sinif || 'i3d') + '" alt="" width="' + (boy || 48) + '" height="' + (boy || 48) + '" src="' + r + '">';
+}
 const IKON = { oynat: '<svg viewBox="0 0 24 24"><path d="M8 5l11 7-11 7Z" fill="#fff" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"/></svg>', dur: '<svg viewBox="0 0 24 24"><path d="M8 5v14M16 5v14" stroke="#fff" stroke-width="4.5" stroke-linecap="round"/></svg>' };
 const Oy = {
   i: 0, k: 0, S: null, oynuyor: false, soru: null, bek: 0, zaman: 0,

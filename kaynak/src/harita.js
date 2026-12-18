@@ -382,9 +382,9 @@ function haritaKartCiz() {
   if (!acik.length || !HrVeri.il().length) { el.hidden = true; el.innerHTML = ''; return; }
   el.hidden = false;
   const k = Kayit.al().hr || {};
-  el.innerHTML = '<div class="card harita-kose"><h2 style="font-size:22px">🗺️ Türkiye Haritası</h2><p class="small">81 ilimizi, ırmaklarımızı, dağlarımızı ve ovalarımızı haritada bulmayı öğren.</p><div class="harita-izgara">' +
+  el.innerHTML = '<div class="card harita-kose"><h2 style="font-size:22px">' + (ikonCiz('bas_harita', 30) || e3d('\u{1F5FA}', 30)) + ' Türkiye Haritası</h2><p class="small">81 ilimizi, ırmaklarımızı, dağlarımızı ve ovalarımızı haritada bulmayı öğren.</p><div class="harita-izgara">' +
     acik.map(function (m) {
       const e = k[m.k];
-      return '<button class="harita-karo" data-harita="' + m.k + '"><span class="hr-karo-simge">' + m.simge + '</span><b>' + m.ad + '</b><span>' + (e && e.en ? 'En iyi: %' + e.en : m.k === 'kesif' ? 'Serbest gezin' : 'Henüz oynamadın') + '</span></button>';
+      return '<button class="harita-karo" data-harita="' + m.k + '"><span class="hr-karo-simge">' + (ikonCiz('hr_' + m.k, 50) || e3d(m.simge, 50)) + '</span><b>' + m.ad + '</b><span>' + (e && e.en ? 'En iyi: %' + e.en : m.k === 'kesif' ? 'Serbest gezin' : 'Henüz oynamadın') + '</span></button>';
     }).join('') + '</div></div>';
 }

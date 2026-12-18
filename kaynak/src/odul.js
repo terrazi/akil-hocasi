@@ -88,13 +88,15 @@ function kartSec(k, zar) {
 function oySure(sn) { sn = Math.max(0, Math.round(sn)); return Math.floor(sn / 60) + ':' + (sn % 60 < 10 ? '0' : '') + sn % 60; }
 
 /* ---------- ana ekrandaki "Teneffüs Arası" (oyun bölümü) ---------- */
+/* oyun ikonları: Fluent 3D setinden (MIT) gömülü profesyonel görseller */
+function ikonCiz(ad, boy) {
+  const r = (typeof OY_IKON === 'object' && OY_IKON) ? OY_IKON[ad] : null;
+  if (!r) return '';
+  return '<img class="os-ikon" alt="" width="' + (boy || 64) + '" height="' + (boy || 64) + '" src="' + r + '">';
+}
 function oyunSimge(k) {
-  if (k === 'pen') return '<span class="os os-pen"><img alt="" src="' + OYUN_VERI.aslan.sevin4.u + '"><img alt="" src="' + OYUN_VERI.kartal.hazir.u + '"></span>';
-  if (k === 'es') return '<span class="os os-es"><i class="es-arka-k"><b>Aynısını</b><b>Bul</b></i>' + kartHtml(1) + kartHtml(1) + '</span>';
-  if (k === 'bl') return '<span class="os os-su os-bl">' + kartHtml(12) + kartHtml(12) + kartHtml(9) + kartHtml(12) + '</span>';
-  if (k === 'as') return '<span class="os os-as"><i>A</i><i>S</i><i>?</i></span>';
-  if (k === 'pi') return '<span class="os os-pi"><i></i><i class="siyah"></i><i></i><i class="siyah"></i></span>';
-  if (k === 'yi') return '<span class="os os-yi"><i>🐍</i><b>7</b></span>';
+  const g = ikonCiz(k, 72);
+  if (g) return '<span class="os os-3d">' + g + '</span>';
   return '<span class="os os-su">' + kartHtml(0) + kartHtml(5) + kartHtml(6) + kartHtml(3) + '</span>';
 }
 function oyunKartCiz() {

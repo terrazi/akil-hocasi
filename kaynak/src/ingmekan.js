@@ -20,6 +20,7 @@ const IMK_SORU_SAY = 10;
 Ayar.ingMekan = function () { return this.al().ingMekan || {}; };
 Ayar.ingMekanYaz = function (k, v) { const o = this.al(); o.ingMekan = o.ingMekan || {}; o.ingMekan[k] = v; this.yaz(o); };
 function imkGorsel(w, boy) {                                          /* nesnenin resmi: önce sade ikon, sonra kart, sonra çizim */
+  if (typeof kk4Var === 'function' && kk4Var(w)) return kk4Ciz(w, boy);
   if (typeof kk3Var === 'function' && kk3Var(w)) return kk3Ciz(w, boy);
   if (typeof kkSahneVar === 'function' && kkSahneVar(w)) return kkSahne(w, boy);
   if (typeof IM_CIZ !== 'undefined' && IM_CIZ[w]) return '<svg viewBox="0 0 100 100" width="' + boy + '" height="' + boy + '" aria-hidden="true">' + IM_CIZ[w]('imk' + w.replace(/[^a-z]/g, '')) + '</svg>';
@@ -50,7 +51,7 @@ const IngMekan = {
     Ses.sus(); this.st = null; goster('ingmekan'); Sure.ders = 'ingmekan';
     const kay = Kayit.al().imk || {};
     const sayi = {}; IMK_MEKAN.forEach(function (m) { sayi[m.g] = (sayi[m.g] || 0) + 1; });
-    $('#imk-ust').innerHTML = '<div class="card"><h2 style="font-size:22px">🌍 İngilizce Keşif</h2>' +
+    $('#imk-ust').innerHTML = '<div class="card"><h2 style="font-size:22px">' + (ikonCiz('bas_ingmekan', 30) || e3d('\u{1F30D}', 30)) + ' İngilizce Keşif</h2>' +
       '<p class="small">' + IMK_MEKAN.length + ' mekan, ' + IMK_GRUP.length + ' grup. Bir mekan seç; nesnelere dokunarak İngilizcelerini öğren.</p></div>';
     $('#imk-alan').innerHTML = '<div class="imk-gruplar">' + IMK_GRUP.map(function (g) {
       const ms = IMK_MEKAN.filter(function (m) { return m.g === g; });
@@ -260,7 +261,7 @@ function ingMekanKartCiz() {
   if (Ayar.ingMekan().acik === false) { el.hidden = true; el.innerHTML = ''; return; }
   el.hidden = false;
   const kay = Kayit.al().imk || {}, bit = IMK_MEKAN.filter(function (m) { return (kay[m.id] || {}).tam; }).length;
-  el.innerHTML = '<div class="card"><h2 style="font-size:22px">🌍 İngilizce Keşif</h2>' +
+  el.innerHTML = '<div class="card"><h2 style="font-size:22px">' + e3d('\u{1F30D}', 30) + ' İngilizce Keşif</h2>' +
     '<p class="small">' + IMK_MEKAN.length + ' mekan: evden okula, ormandan uzaya. Nesnelere dokun, İngilizcesini duy; sonra bul ve test ol.</p>' +
     '<div class="imk-mini">' + IMK_GRUP.slice(0, 8).map(function (g) { return '<span>' + g + '</span>'; }).join('') + '</div>' +
     (bit ? '<p class="small">Tamamlanan mekan: <b>' + bit + '</b></p>' : '') +

@@ -8,13 +8,13 @@
 const SZ_BOLUM = [
   { k: 'szt', ad: 'Türkçe Sözlük', kisa: 'Türkçe', simge: '📖', kar: 'citir', r1: '#FFE7C2', r2: '#9A5B00',
     soz: 'Merak ettiğin kelimeyi yaz, anlamını birlikte okuyalım.', yer: 'Kelime ara (örnek: kitap)' },
-  { k: 'szi', ad: 'İmla Kılavuzu', kisa: 'İmla', simge: '✍️', kar: 'tonton', r1: '#D6EBFF', r2: '#14538F',
+  { k: 'szi', ad: 'İmla Kılavuzu', kisa: 'İmla', simge: '📝', kar: 'tonton', r1: '#D6EBFF', r2: '#14538F',
     soz: 'Doğru yazılışı merak ettiğin kelimeyi yaz, birlikte bakalım.', yer: 'Yazılışını ara (örnek: yalnız)' },
   { k: 'szet', ad: 'İngilizce - Türkçe', kisa: 'İng-Tür', simge: '🔤', kar: 'hoplak', r1: '#E4E0FF', r2: '#4733B8',
     soz: 'İngilizce kelimeyi yaz, Türkçesini söyleyeyim.', yer: 'İngilizce kelime ara (örnek: book)' },
   { k: 'szte', ad: 'Türkçe - İngilizce', kisa: 'Tür-İng', simge: '🔁', kar: 'taklaci', r1: '#D7F4E3', r2: '#0B6C45',
     soz: 'Türkçe kelimeyi yaz, İngilizcesini öğrenelim.', yer: 'Türkçe kelime ara (örnek: kitap)' },
-  { k: 'szd', ad: 'Deyimler Sözlüğü', kisa: 'Deyimler', simge: '💬', kar: 'kipir', r1: '#FFE0EC', r2: '#A81D58',
+  { k: 'szd', ad: 'Deyimler Sözlüğü', kisa: 'Deyimler', simge: '🎭', kar: 'kipir', r1: '#FFE0EC', r2: '#A81D58',
     soz: 'Deyimler sözün tuzu biberidir. Hangisine bakalım?', yer: 'Deyim ara (örnek: göz atmak)' },
   { k: 'sza', ad: 'Atasözleri Sözlüğü', kisa: 'Atasözleri', simge: '🌿', kar: 'karabas', r1: '#E8F0CF', r2: '#4A6B10',
     soz: 'Atalarımız boşuna söylememiş. Hangi atasözüne bakalım?', yer: 'Atasözü ara (örnek: damlaya)' }
@@ -450,6 +450,7 @@ Sz.ciz = function () {
 function szGorsel(kelime, boy) {
   const w = String(kelime || '').toLocaleLowerCase('en');
   if (!w) return '';
+  if (typeof kk4Var === 'function' && kk4Var(w)) return '<div class="sz-gorsel">' + kk4Ciz(w, boy || 132) + '</div>';
   if (typeof kk3Var === 'function' && kk3Var(w)) return '<div class="sz-gorsel">' + kk3Ciz(w, boy || 132) + '</div>';
   if (typeof kkSahneVar === 'function' && kkSahneVar(w)) return '<div class="sz-gorsel">' + kkSahne(w, boy || 132) + '</div>';
   if (typeof kkVar === 'function' && kkVar(w)) return '<div class="sz-gorsel">' + kkCiz(w, boy || 132) + '</div>';
@@ -479,6 +480,7 @@ Sz.kartCiz = function (i) {
         '<button type="button" class="btn minik" data-sz-is="dinle-en" data-sz-v="' + esc(a[0]) + '">🔊</button></li>';
     }).join('') + '</ol>';
   } else {
+    h += szGorsel(w);
     h += '<ol class="sz-anlam">' + t.map(function (a) {
       return '<li>' + (a[0] ? '<span class="sz-tur">' + esc(a[0]) + '</span>' : '') + esc(a[1]) +
         (a[2] ? '<i class="sz-ornek">' + esc(a[2]) + '</i>' : '') +
@@ -547,8 +549,8 @@ function sozlukKartCiz() {
   const el = $('#a-sozluk'), acik = Sz.acikBolumler();
   if (!acik.length) { el.hidden = true; el.innerHTML = ''; return; }
   el.hidden = false;
-  el.innerHTML = '<div class="card sozluk-kose"><h2 style="font-size:22px">📚 Sözlükler</h2><p class="small">Kelimenin anlamına bak, doğru yazılışını öğren, İngilizcesini dinle.</p><div class="sozluk-izgara">' +
+  el.innerHTML = '<div class="card sozluk-kose"><h2 style="font-size:22px">' + (ikonCiz('bas_sozluk', 30) || e3d('\u{1F4DA}', 30)) + ' Sözlükler</h2><p class="small">Kelimenin anlamına bak, doğru yazılışını öğren, İngilizcesini dinle.</p><div class="sozluk-izgara">' +
     acik.map(function (b) {
-      return '<button class="sozluk-karo" data-sozluk="' + b.k + '" style="--s1:' + b.r1 + ';--s2:' + b.r2 + '"><span class="sz-karo-simge">' + b.simge + '</span><b>' + b.ad + '</b><span>' + SzVeri.sayi(b.k).toLocaleString('tr') + ' madde</span></button>';
+      return '<button class="sozluk-karo" data-sozluk="' + b.k + '" style="--s1:' + b.r1 + ';--s2:' + b.r2 + '"><span class="sz-karo-simge">' + (ikonCiz('sz_' + b.k, 50) || e3d(b.simge, 50)) + '</span><b>' + b.ad + '</b><span>' + SzVeri.sayi(b.k).toLocaleString('tr') + ' madde</span></button>';
     }).join('') + '</div></div>';
 }
