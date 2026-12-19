@@ -26,13 +26,23 @@ API = "https://api.github.com"
 def son_egitilmis(depo: str = DEPO, zaman_asimi: float = 20, api: str = API, haric: str = "") -> dict | None:
     """En yeni eğitilmiş model sürümünün bildirimi (model.json) ve indirme adresleri; yoksa None.
     haric: bu kimlikteki model atlanır (bir modeli sınarken kıyas modeli kendisi olmasın)."""
+    # Depoda başka programların sürümleri de var (19 Aralık'ta ilk 30 sürümün hiçbiri model değildi: Kaggle
+    # kıyas modeli bulunamadı, program da eğitilmiş modeli bulamayacaktı): sayfalar dolaşılır, modeller adındaki
+    # tarihe göre en yeniden eskiye sıralanır.
+    surumler: list[dict] = []
     try:
-        with _istek(f"{api}/repos/{depo}/releases?per_page=30", {"Accept": "application/vnd.github+json"},
-                    zaman_asimi) as y:
-            surumler = json.loads(y.read().decode("utf-8"))
+        for sayfa in range(1, 6):
+            with _istek(f"{api}/repos/{depo}/releases?per_page=100&page={sayfa}",
+                        {"Accept": "application/vnd.github+json"}, zaman_asimi) as y:
+                parca = json.loads(y.read().decode("utf-8"))
+            surumler += [s for s in parca if str(s.get("tag_name", "")).startswith("model-")]
+            if len(parca) < 100:
+                break
     except Exception as e:  # noqa: BLE001 - çevrimdışı ya da erişim yok
-        log.info("Eğitilmiş model sürümleri alınamadı: %s", e)
-        return None
+        if not surumler:
+            log.info("Eğitilmiş model sürümleri alınamadı: %s", e)
+            return None
+    surumler.sort(key=lambda s: str(s.get("tag_name", "")), reverse=True)
     for s in surumler:
         if not str(s.get("tag_name", "")).startswith("model-") or s.get("draft") or s.get("prerelease"):
             continue                                   # ön sürüm: Kaggle sınavında kapıyı geçemedi, önerilmez

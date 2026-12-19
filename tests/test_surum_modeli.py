@@ -126,3 +126,30 @@ def test_sinanan_model_kendisiyle_kiyaslanmaz(yayin):
     assert surum_modeli.son_egitilmis(api=api, haric="akilhocasi-4b-20261111") is None
     assert surum_modeli.son_egitilmis(api=api, haric="akilhocasi-4b-20990101")["etiket"] == \
         "model-akilhocasi-4b-20261111"
+
+
+def test_model_surumu_baska_programlarin_surumleri_arasinda_bulunur(yayin, monkeypatch):
+    """İlk sayfa (100) başka programların sürümleriyle dolu olsa da model sürümleri sonraki sayfalarda aranır ve
+    adındaki tarihe göre en yenisi seçilir."""
+    api, _, _ = yayin
+    asil = surum_modeli._istek
+    istenen = []
+
+    def sahte(adres, basliklar=None, zaman_asimi=20):
+        if "/releases?" in adres:
+            istenen.append(adres)
+            sayfa = int(adres.rsplit("page=", 1)[1])
+            if sayfa == 1:
+                govde = [{"tag_name": f"baska-program-v{i}", "assets": []} for i in range(100)]
+            else:
+                with asil(adres.replace(f"per_page=100&page={sayfa}", "per_page=100"), basliklar, zaman_asimi) as y:
+                    govde = json.loads(y.read().decode("utf-8"))
+                govde.append({"tag_name": "model-akilhocasi-4b-20261101", "prerelease": True, "assets": []})
+            import io
+            return contextlib.closing(io.BytesIO(json.dumps(govde).encode()))
+        return asil(adres, basliklar, zaman_asimi)
+
+    import contextlib
+    monkeypatch.setattr(surum_modeli, "_istek", sahte)
+    b = surum_modeli.son_egitilmis(api=api)
+    assert b is not None and b["etiket"] == "model-akilhocasi-4b-20261111" and len(istenen) == 2
