@@ -14,7 +14,8 @@
   ciftler(typeof AR_TENVIN !== 'undefined' ? AR_TENVIN : null, 0, 1);
   ciftler(typeof AR_MED !== 'undefined' ? AR_MED : null, 0, 1);
   ciftler(typeof AR_KELIME !== 'undefined' ? AR_KELIME : null, 0, 1);
-  [typeof SURE !== 'undefined' ? SURE : null, typeof SURE4 !== 'undefined' ? SURE4 : null].forEach(function (liste) {
+  [typeof SURE !== 'undefined' ? SURE : null, typeof SURE4 !== 'undefined' ? SURE4 : null,
+    typeof NAMAZ_EK !== 'undefined' ? NAMAZ_EK : null, typeof NAMAZ_DUA !== 'undefined' ? NAMAZ_DUA : null].forEach(function (liste) {
     if (!liste) return;
     liste.forEach(function (s) { (s.ayet || []).forEach(function (a) { if (a[0] && a[1]) arKayit(a[0], a[1]); }); });
   });

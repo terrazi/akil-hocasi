@@ -17,8 +17,13 @@ const KO_BOLUM = [
   { k: 'hece', ad: 'Harekeli heceler', alt: 'üstün, esre, ötre', simge: 'بَ' },
   { k: 'isaret', ad: 'Cezm · şedde · tenvin · med', alt: 'okuma işaretleri', simge: 'بّ' },
   { k: 'kelime', ad: 'Kelimeler', alt: 'kısa kelimeleri oku', simge: 'كِتَاب' },
-  { k: 'sure', ad: 'Sûreler', alt: 'âyet âyet takip et', simge: 'سُورَة' }
+  { k: 'sure', ad: 'Sûreler', alt: 'âyet âyet takip et', simge: 'سُورَة' },
+  { k: 'nsure', ad: 'Namaz Sûreleri', alt: 'namazda okunan sûreler', simge: 'صَلَاة' },
+  { k: 'dua', ad: 'Namaz Duaları', alt: 'Sübhâneke, Ettehiyyâtü, Kunut…', simge: 'دُعَاء' }
 ];
+/* Namaz sûreleri: sıra, "Namaz Sûreleri ve Namaz Duaları" listesindeki gibidir. */
+const KO_NAMAZ_SURE = ['Âyetel-Kürsî', 'Fâtiha Sûresi', 'Fîl Sûresi', 'Kureyş Sûresi', 'Mâûn Sûresi', 'Kevser Sûresi', 'Kâfirûn Sûresi',
+  'Nasr Sûresi', 'Tebbet Sûresi', 'İhlâs Sûresi', 'Felak Sûresi', 'Nâs Sûresi'];
 function koListe(k) {                                                /* [arapça, okunuş, açıklama] üçlüleri */
   const al = function (t, a, b, c) { return (typeof t === 'undefined' || !t) ? [] : t.map(function (x) { return [x[a], x[b], c ? (x[c] || '') : '']; }); };
   if (k === 'harf') return al(typeof AR_HARF !== 'undefined' ? AR_HARF : null, 0, 1, 2);
@@ -33,12 +38,18 @@ function koListe(k) {                                                /* [arapça
 }
 function koSureler() {
   const l = [];
-  [typeof SURE !== 'undefined' ? SURE : null, typeof SURE4 !== 'undefined' ? SURE4 : null].forEach(function (g) {
+  [typeof SURE !== 'undefined' ? SURE : null, typeof SURE4 !== 'undefined' ? SURE4 : null, typeof NAMAZ_EK !== 'undefined' ? NAMAZ_EK : null].forEach(function (g) {
     if (!g) return;
     g.forEach(function (s) { if (!l.filter(function (x) { return x.ad === s.ad; }).length) l.push(s); });
   });
   return l;
 }
+function koNamazSure() {
+  const t = koSureler();
+  return KO_NAMAZ_SURE.map(function (ad) { return t.filter(function (s) { return s.ad === ad; })[0]; }).filter(Boolean);
+}
+function koDualar() { return typeof NAMAZ_DUA !== 'undefined' ? NAMAZ_DUA : []; }
+function koListeSure(mod) { return mod === 'dua' ? koDualar() : mod === 'nsure' ? koNamazSure() : koSureler(); }
 Ayar.kuran = function () { const o = this.al().kuran || {}; return { hiz: o.hiz || 3, sesli: o.sesli !== false, acik: o.acik !== false }; };
 Ayar.kuranYaz = function (k, v) { const o = this.al(); o.kuran = o.kuran || {}; o.kuran[k] = v; this.yaz(o); };
 /* MANTIK-SON */
@@ -46,16 +57,17 @@ const Kuran = {
   st: null, zaman: null,
   kar: function () { return Ayar.kar('kur'); },
   ac: function () {
-    this.dur(); this.st = null; goster('kuran'); Sure.ders = 'kur';
+    this.dur(); this.st = null; this.mod = null; this.gos = null; goster('kuran'); Sure.ders = 'kur';
     const kay = Kayit.al().ko || {};
     $('#ko-ust').innerHTML = '<div class="card"><h2 style="font-size:22px">' + (ikonCiz('bas_kuran', 30) || e3d('\u{1F4D6}', 30)) + ' Kur\u2019an Okuma Alıştırması</h2>' +
       '<p class="small">Bir bölüm seç. "Oku" dediğinde sıra kendiliğinden ilerler; okunan öge renk değiştirir, altında Türkçe okunuşu görünür. Hızı istediğin gibi ayarlayabilirsin.</p></div>';
     $('#ko-alan').innerHTML = '<div class="ko-bolumler">' + KO_BOLUM.map(function (b) {
-      const n = b.k === 'sure' ? koSureler().length : koListe(b.k).length;
+      const listeli = b.k === 'sure' || b.k === 'nsure' || b.k === 'dua';
+      const n = listeli ? koListeSure(b.k).length : koListe(b.k).length;
       const bit = (kay[b.k] || {}).tur || 0;
       return '<button class="ko-bolum" data-ko-bolum="' + b.k + '"' + (n ? '' : ' disabled') + '>' +
         '<span class="ko-simge">' + b.simge + '</span>' +
-        '<span class="ko-ad"><b>' + b.ad + '</b><i>' + b.alt + '</i><small>' + n + (b.k === 'sure' ? ' sûre' : ' öge') + '</small></span>' +
+        '<span class="ko-ad"><b>' + b.ad + '</b><i>' + b.alt + '</i><small>' + n + (b.k === 'dua' ? ' dua' : listeli ? ' sûre' : ' öge') + '</small></span>' +
         (bit ? '<span class="ko-tur">' + bit + ' tur</span>' : '') + '</button>';
     }).join('') + '</div>';
     $('#ko-alt').innerHTML = '';
@@ -63,32 +75,37 @@ const Kuran = {
   dur: function () { if (this.zaman) { clearTimeout(this.zaman); this.zaman = null; } if (this.st) this.st.calisiyor = false; Ses.sus(); },
   bolum: function (k) {
     this.dur();
-    if (k === 'sure') return this.sureListe();
+    if (k === 'sure' || k === 'nsure' || k === 'dua') return this.sureListe(k);
     const l = koListe(k); if (!l.length) return this.ac();
     this.baslat(k, l, (KO_BOLUM.filter(function (b) { return b.k === k; })[0] || {}).ad || '');
   },
-  sureListe: function () {
-    const l = koSureler();
-    $('#ko-ust').innerHTML = '<div class="card"><h2 style="font-size:22px">Sûreler</h2><p class="small">Çalışmak istediğin sûreyi seç; âyetler sırayla okunur.</p><p class="small ko-not">' + KO_NOT + '</p></div>';
+  sureListe: function (mod) {
+    mod = mod || 'sure';
+    const l = koListeSure(mod); this.mod = mod; this.gos = l;
+    const baslik = mod === 'dua' ? 'Namaz Duaları' : mod === 'nsure' ? 'Namaz Sûreleri' : 'Sûreler';
+    const yonerge = mod === 'dua' ? 'Çalışmak istediğin duayı seç; bölümler sırayla okunur.' : 'Çalışmak istediğin sûreyi seç; âyetler sırayla okunur.';
+    $('#ko-ust').innerHTML = '<div class="card"><h2 style="font-size:22px">' + baslik + '</h2><p class="small">' + yonerge + '</p><p class="small ko-not">' + KO_NOT + '</p></div>';
     $('#ko-alan').innerHTML = '<div class="ko-sureler">' + l.map(function (s, i) {
-      return '<button class="ko-sure" data-ko-sure="' + i + '"><b>' + s.ad + '</b><span>' + (s.ayet || []).length + ' âyet</span></button>';
+      return '<button class="ko-sure" data-ko-sure="' + i + '"><b>' + s.ad + '</b><span>' + (s.ayet || []).length + (s.parca ? ' bölüm' : ' âyet') + '</span></button>';
     }).join('') + '</div>';
     $('#ko-alt').innerHTML = '<div class="orta"><button class="btn" data-ko-geri="1">← Bölümler</button></div>';
   },
   sure: function (i) {
-    const s = koSureler()[i]; if (!s) return this.ac();
-    const l = (s.ayet || []).map(function (a, n) { return [a[0], a[1], (n + 1) + '. âyet: ' + (a[2] || ''), KO_KAYIT[s.n + '_' + (n + 1)] || '']; });
-    this.baslat('sure', l, s.ad);
+    const s = (this.gos || koSureler())[i]; if (!s) return this.ac();
+    const bir = s.parca ? '. bölüm: ' : '. âyet: ';
+    const l = (s.ayet || []).map(function (a, n) { return [a[0], a[1], (n + 1) + bir + (a[2] || ''), s.parca ? '' : (KO_KAYIT[s.n + '_' + (n + 1)] || '')]; });
+    this.baslat(this.mod || 'sure', l, s.ad, s.parca ? (s.bilgi || '') : '');
   },
-  baslat: function (k, liste, baslik) {
+  baslat: function (k, liste, baslik, bilgi) {
     const a = Ayar.kuran();
-    this.st = { k: k, liste: liste, baslik: baslik, i: -1, kademe: a.hiz, sesli: a.sesli, calisiyor: false, tur: 0 };
+    this.st = { k: k, liste: liste, baslik: baslik, bilgi: bilgi || '', i: -1, kademe: a.hiz, sesli: a.sesli, calisiyor: false, tur: 0 };
     this.ciz();
   },
   ciz: function () {
     const s = this.st; if (!s) return;
-    const uzun = s.k === 'sure' || s.k === 'kelime';
+    const uzun = s.k === 'sure' || s.k === 'nsure' || s.k === 'dua' || s.k === 'kelime';
     $('#ko-ust').innerHTML = '<div class="card ko-baslik"><h2 style="font-size:21px">' + esc(s.baslik) + '</h2>' +
+      (s.bilgi ? '<p class="small">' + esc(s.bilgi) + '</p>' : '') +
       '<p class="small">Okunan öge <b>renkli</b> görünür. ' + s.liste.length + ' öge · sağdan sola okunur.</p><p class="small ko-not">' + KO_NOT + '</p></div>';
     $('#ko-alan').innerHTML = '<div class="ko-tahta' + (uzun ? ' uzun' : '') + '" id="ko-tahta">' + s.liste.map(function (x, i) {
       return '<div class="ko-oge" data-ko-oge="' + i + '"><span class="ko-ar">' + esc(x[0]) + '</span><span class="ko-tr">' + esc(x[1] || '') + '</span></div>';

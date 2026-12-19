@@ -25,7 +25,7 @@ const SURE4 = [
       ['مَالِكِ يَوْمِ الدِّينِ', 'Mâliki yevmid-dîn', 'Hesap gününün sahibidir.'],
       ['إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ', 'İyyâke na\u2019büdü ve iyyâke nesteîn', 'Yalnız sana kulluk eder, yalnız senden yardım isteriz.'],
       ['اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ', 'İhdinas-sırâtal-müstakîm', 'Bizi doğru yola ilet.'],
-      ['صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ', 'Sırâtallezîne en\u2019amte aleyhim', 'Kendilerine iyilikte bulunduğun kimselerin yoluna.']
+      ['صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّالِّينَ', 'Sırâtallezîne en\u2019amte aleyhim gayril-mağdûbi aleyhim ve lad-dâllîn', 'Kendilerine iyilikte bulunduklarının yoluna; gazaba uğrayanların ve sapmışların yoluna değil.']
     ], bilgi: 'Kur\u2019an\u2019ın ilk sûresidir, yedi âyettir. Her namazda okunur.' },
   { ad: 'Felak Sûresi', n: 113, ayet: [
       ['قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ', 'Kul eûzü bi rabbil-felak', 'De ki: Sabahın Rabbine sığınırım.'],
