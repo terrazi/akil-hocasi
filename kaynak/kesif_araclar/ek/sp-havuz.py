@@ -1,0 +1,152 @@
+W, H = 1500, 1000
+import math
+def elips(cx, cy, rx, ry, n=16, ang=0):
+    a=math.radians(ang); out=[]
+    for i in range(n):
+        t=2*math.pi*i/n; x=rx*math.cos(t); y=ry*math.sin(t)
+        out.append((round(cx+x*math.cos(a)-y*math.sin(a)), round(cy+x*math.sin(a)+y*math.cos(a))))
+    return out
+def R(x0,y0,x1,y1): return [(x0,y0),(x1,y0),(x1,y1),(x0,y1)]
+def tel(a,b,w=5): return [(a[0],a[1]-w),(b[0],b[1]-w),(b[0],b[1]+w),(a[0],a[1]+w)]
+def kus(x0,y0,x1,y1): return [(x0,(y0+y1)//2),((x0+x1)//2,y0),(x1,(y0+y1)//2),((x0+x1)//2,y1)]
+HAT = {
+ 'sky': [(0,0),(1500,0),(1500,285),(1250,295),(1000,300),(900,280),(730,270),(640,275),(500,290),(400,300),(250,215),(100,260),(0,190)],
+ 'clouds': [[(700,228),(750,222),(830,225),(890,235),(895,262),(710,262)],[(1285,232),(1325,232),(1325,246),(1285,246)]],
+ 'seagulls': [kus(312,95,358,118),kus(1086,133,1112,170),kus(548,252,572,266),kus(830,215,848,226),kus(1424,182,1444,191),kus(1446,288,1472,301),kus(855,314,864,326)],
+ 'trees': [
+   [(0,200),(60,195),(120,250),(135,350),(110,400),(0,400)],
+   [(200,260),(260,215),(330,205),(390,240),(405,330),(380,400),(330,410),(240,400)],
+   [(640,300),(690,270),(760,275),(795,330),(790,400),(650,400)],
+   [(900,320),(960,285),(1005,330),(1010,370),(900,372)],
+   [(1015,320),(1070,295),(1120,320),(1125,345),(1015,345)],
+   [(1300,300),(1350,268),(1405,300),(1410,345),(1300,345)]],
+ 'tree trunk': [(300,405),(328,405),(330,475),(298,475)],
+ 'apartment buildings': [
+   [(110,285),(180,275),(200,330),(200,360),(110,360)],
+   [(405,305),(470,310),(480,365),(405,370)],
+   [(500,320),(560,318),(640,340),(640,372),(500,372)],
+   [(1120,312),(1260,315),(1260,342),(1120,342)],
+   [(1415,308),(1500,305),(1500,336),(1415,336)]],
+ 'street lamp': [(580,272),(612,272),(608,285),(602,290),(602,390),(588,390),(588,285),(580,285)],
+ 'pool building': [(728,380),(1000,378),(1500,368),(1500,498),(1000,498),(728,498)],
+ 'building windows': [
+   [(805,398),(1100,398),(1100,418),(805,418)],
+   [(1370,390),(1500,388),(1500,490),(1370,490)]],
+ 'glass door': [(1145,402),(1182,402),(1182,488),(1145,488)],
+ 'building entrance': [(1112,392),(1190,392),(1190,490),(1112,490)],
+ 'solar panels': [(958,348),(1500,336),(1500,365),(958,372)],
+ 'wall clock': elips(1278,412,21,21),
+ 'bunting flags': [(1040,426),(1300,432),(1500,445),(1500,460),(1300,450),(1040,440)],
+ 'life ring': elips(1204,450,14,14),
+ 'orange life buoy': [(840,478),(860,478),(862,512),(842,512)],
+ 'lifeguard': [(855,395),(868,390),(890,395),(902,420),(900,450),(875,455),(855,445)],
+ 'lifeguard chair': [(830,445),(912,440),(915,500),(900,545),(845,545),(830,500)],
+ 'large umbrellas': [
+   [(70,392),(120,370),(190,365),(245,395),(245,410),(70,408)],
+   [(800,355),(860,348),(915,358),(915,380),(800,382)],
+   [(710,405),(760,400),(815,415),(810,432),(710,430)],
+   [(475,402),(515,402),(515,420),(475,420)]],
+ 'umbrella pole': [(155,408),(168,408),(168,500),(155,500)],
+ 'closed umbrella': [(412,372),(432,372),(452,480),(405,480),(402,410)],
+ 'shower wall': [(512,375),(610,375),(612,540),(512,540)],
+ 'showers': [(565,388),(640,388),(640,425),(565,425)],
+ 'man showering': [(602,432),(625,428),(640,450),(638,540),(612,540)],
+ 'man in black swimming trunks': [(695,435),(722,430),(745,450),(745,520),(730,552),(705,552)],
+ 'swimming trunks': [(702,480),(738,480),(738,502),(702,502)],
+ 'man in red shorts': [(945,437),(965,432),(975,450),(972,515),(950,515)],
+ 'red shorts': [(948,465),(970,465),(970,490),(948,490)],
+ 'person at the door': [(1125,436),(1143,436),(1148,490),(1125,490)],
+ 'people near the bench': [
+   [(1255,448),(1275,448),(1280,492),(1255,492)],
+   [(1310,452),(1332,452),(1335,492),(1310,492)],
+   [(1348,430),(1364,430),(1366,478),(1348,478)]],
+ 'bench': [(1238,462),(1300,462),(1302,492),(1238,492)],
+ 'starting blocks': [
+   [(1360,478),(1392,478),(1392,498),(1360,498)],
+   [(1460,478),(1492,478),(1492,498),(1460,498)]],
+ 'mother with sunglasses': [(250,470),(270,435),(310,432),(330,470),(350,560),(350,700),(335,708),(265,708),(262,600)],
+ 'sunglasses': [(276,455),(302,455),(302,468),(276,468)],
+ 'sandals': [
+   [(270,700),(298,700),(298,722),(270,722)],
+   [(332,692),(352,692),(352,712),(332,712)]],
+ 'girl in a towel': [(250,530),(295,488),(325,488),(345,525),(345,660),(300,668),(250,660)],
+ 'swimming cap': [(293,488),(327,488),(325,518),(295,518)],
+ 'goggles': [
+   [(298,498),(322,498),(322,510),(298,510)],
+   [(700,668),(722,668),(722,680),(700,680)],
+   [(878,705),(898,705),(898,718),(878,718)]],
+ 'colorful towel': [(250,525),(345,525),(345,665),(250,665)],
+ 'pink sandals': [(278,705),(332,705),(332,722),(278,722)],
+ 'boy with a ball': [(392,640),(408,602),(440,602),(445,640),(440,700),(455,735),(400,742),(392,700)],
+ 'beach ball': elips(448,692,28,28),
+ 'colorful swim shorts': [(395,700),(452,700),(455,740),(398,740)],
+ 'boy in the water': [(490,760),(520,745),(560,700),(600,702),(608,740),(620,790),(610,820),(560,820),(520,770)],
+ 'dark swimsuit': [(565,790),(620,790),(620,812),(565,812)],
+ 'girl with pink goggles': [(695,665),(720,655),(745,670),(745,700),(700,700)],
+ 'swimming girl': [(870,705),(895,695),(925,705),(1000,748),(1050,760),(1000,775),(920,760),(875,735)],
+ 'pink swimsuit': [(920,745),(985,745),(988,765),(925,765)],
+ 'splash': [(1050,732),(1135,745),(1140,780),(1050,785)],
+ 'swimmers in the pool': [
+   [(783,583),(808,583),(812,625),(785,625)],
+   [(1025,575),(1060,575),(1060,615),(1025,615)],
+   [(1108,540),(1128,540),(1128,562),(1108,562)],
+   [(1335,525),(1352,525),(1352,545),(1335,545)],
+   [(1437,570),(1470,568),(1472,602),(1440,602)],
+   [(912,525),(955,525),(957,557),(912,557)]],
+ 'woman swimming': [(1250,612),(1272,610),(1292,635),(1298,660),(1250,658)],
+ 'splash behind the swimmer': [(1190,618),(1235,615),(1235,655),(1190,655)],
+ 'man sunbathing': [(50,520),(70,512),(98,520),(110,545),(215,585),(220,610),(100,612),(60,580)],
+ 'lounger on the left': [(10,540),(70,530),(245,610),(250,660),(100,665),(15,600)],
+ 'foreground lounger': [(0,612),(100,615),(165,650),(80,660),(0,665)],
+ 'side table': [(140,580),(220,570),(222,600),(145,605)],
+ 'cup': [(165,560),(180,560),(180,578),(165,578)],
+ 'couple on the grass': [
+   [(85,460),(110,455),(130,470),(130,500),(85,500)],
+   [(175,465),(205,462),(222,480),(222,505),(175,505)]],
+ 'dog': [(125,490),(155,485),(175,500),(170,525),(130,525)],
+ 'woman on the lounger': [(350,510),(380,500),(450,535),(470,580),(400,595),(355,560)],
+ 'pink lounger towel': [(410,515),(470,520),(470,560),(415,558)],
+ 'seated woman': [(472,485),(492,480),(502,510),(500,555),(475,555)],
+ 'white loungers': [
+   [(180,522),(220,515),(250,545),(250,600),(190,600)],
+   [(338,462),(395,468),(395,495),(338,495)],
+   [(738,475),(800,480),(800,500),(738,500)],
+   [(1160,475),(1218,475),(1218,500),(1160,500)],
+   [(35,482),(100,485),(100,500),(35,500)]],
+ 'blue towel': [(500,520),(545,520),(545,552),(500,552)],
+ 'people on loungers': [(780,462),(880,470),(880,505),(780,505)],
+ 'handrails': [
+   [(540,560),(600,562),(650,640),(675,690),(655,690),(620,640),(545,640)],
+   [(1027,470),(1065,472),(1065,500),(1027,500)]],
+ 'hedge': [(0,398),(250,400),(480,420),(480,495),(0,495)],
+ 'green fence': [(640,420),(710,420),(712,455),(640,455)],
+ 'grass': [(0,460),(120,490),(350,540),(480,520),(480,612),(0,612)],
+ 'pool deck': [(0,722),(120,700),(300,640),(500,560),(700,515),(1000,500),(1000,515),(690,690),(500,750),(180,830),(0,900)],
+ 'pool edge tiles': [tel((30,890),(500,705),9),tel((500,705),(1000,512),9)],
+ 'drain grates': [
+   [(0,795),(120,762),(170,790),(0,842)],
+   [(0,962),(82,950),(112,1000),(0,1000)]],
+ 'pool': [(40,895),(300,820),(500,720),(750,610),(1000,512),(1500,508),(1500,1000),(480,1000),(300,960)],
+ 'lane lines': [
+   [(1082,520),(1110,520),(1130,640),(1100,780),(1062,880),(1050,935),(1010,935),(1060,790),(1090,680)],
+   [(1190,520),(1218,520),(1262,640),(1330,760),(1420,880),(1500,980),(1500,1000),(1450,1000),(1370,900),(1290,780),(1210,650)],
+   [(1290,522),(1332,522),(1500,720),(1500,805),(1420,690)]],
+ 'lane line T mark': [(945,930),(1112,925),(1116,975),(948,978)],
+}
+KEL = {
+ 'sky':('gökyüzü','skay'),'clouds':('bulutlar','klaudz'),'seagulls':('martılar','sigalz'),'trees':('ağaçlar','triiz'),'tree trunk':('ağaç gövdesi','tri trank'),'apartment buildings':('apartmanlar','apartmınt bildingz'),
+ 'street lamp':('sokak lambası','striit lemp'),'pool building':('havuz binası','puul bilding'),'building windows':('bina pencereleri','bilding vindouz'),'glass door':('cam kapı','glas dor'),'building entrance':('bina girişi','bilding entrıns'),
+ 'solar panels':('güneş panelleri','soulır penılz'),'wall clock':('duvar saati','vol klok'),'bunting flags':('flamalar','banting flegz'),'life ring':('can simidi','layf ring'),'orange life buoy':('turuncu can şamandırası','orınc layf boy'),
+ 'lifeguard':('cankurtaran','layfgard'),'lifeguard chair':('cankurtaran sandalyesi','layfgard çer'),'large umbrellas':('büyük şemsiyeler','larc ambrelaz'),'umbrella pole':('şemsiye direği','ambrela poul'),'closed umbrella':('kapalı şemsiye','klozd ambrela'),
+ 'shower wall':('duş duvarı','şauır vol'),'showers':('duşlar','şauırz'),'man showering':('duş alan adam','men şauıring'),'man in black swimming trunks':('siyah mayolu adam','men in blek svimıng tranks'),'swimming trunks':('erkek mayosu','svimıng tranks'),
+ 'man in red shorts':('kırmızı şortlu adam','men in red şorts'),'red shorts':('kırmızı şort','red şorts'),'person at the door':('kapıdaki kişi','pörsın et dı dor'),'people near the bench':('bankın yanındaki insanlar','piipıl nir dı benç'),'bench':('bank','benç'),
+ 'starting blocks':('start platformları','startıng bloks'),'mother with sunglasses':('güneş gözlüklü anne','madır vit sanglasız'),'sunglasses':('güneş gözlüğü','sanglasız'),'sandals':('sandaletler','sendılz'),'girl in a towel':('havluya sarılı kız','görl in ı tauıl'),
+ 'swimming cap':('bone','svimıng kep'),'goggles':('yüzücü gözlükleri','goglz'),'colorful towel':('renkli havlu','kalırfıl tauıl'),'pink sandals':('pembe sandaletler','pink sendılz'),'boy with a ball':('toplu çocuk','boy vit ı bol'),
+ 'beach ball':('plaj topu','biiç bol'),'colorful swim shorts':('renkli mayo','kalırfıl svim şorts'),'boy in the water':('suda duran çocuk','boy in dı votır'),'dark swimsuit':('koyu mayo','dark svimsut'),'girl with pink goggles':('pembe gözlüklü kız','görl vit pink goglz'),
+ 'swimming girl':('yüzen kız','svimıng görl'),'pink swimsuit':('pembe mayo','pink svimsut'),'splash':('su sıçraması','spleş'),'swimmers in the pool':('havuzdaki yüzücüler','svimırz in dı puul'),'woman swimming':('yüzen kadın','vumın svimıng'),
+ 'splash behind the swimmer':('yüzücünün arkasındaki sıçrama','spleş'),'man sunbathing':('güneşlenen adam','men sanbeydıng'),'lounger on the left':('soldaki şezlong','launcır'),'foreground lounger':('öndeki şezlong','launcır'),
+ 'side table':('yan masa','sayd teybıl'),'cup':('bardak','kap'),'couple on the grass':('çimendeki çift','kapıl on dı gras'),'dog':('köpek','dog'),'woman on the lounger':('şezlongdaki kadın','vumın on dı launcır'),'pink lounger towel':('pembe şezlong havlusu','pink launcır tauıl'),
+ 'seated woman':('oturan kadın','siitıd vumın'),'white loungers':('beyaz şezlonglar','vayt launcırz'),'blue towel':('mavi havlu','blu tauıl'),'people on loungers':('şezlonglardaki insanlar','piipıl on launcırz'),'handrails':('havuz merdiven tutamakları','hendreylz'),
+ 'hedge':('çit bitkisi','hec'),'green fence':('yeşil çit','griin fens'),'grass':('çimen','gras'),'pool deck':('havuz kenarı zemini','puul dek'),'pool edge tiles':('havuz kenar karoları','puul ec taylz'),'drain grates':('su gideri ızgaraları','dreyn greytz'),
+ 'pool':('havuz','puul'),'lane lines':('kulvar çizgileri','leyn laynz'),'lane line T mark':('kulvar sonu işareti','leyn layn ti mark'),
+}

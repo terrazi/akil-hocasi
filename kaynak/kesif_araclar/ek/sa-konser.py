@@ -1,0 +1,91 @@
+W, H = 1500, 1000
+import math
+def elips(cx, cy, rx, ry, n=16, ang=0):
+    a=math.radians(ang); out=[]
+    for i in range(n):
+        t=2*math.pi*i/n; x=rx*math.cos(t); y=ry*math.sin(t)
+        out.append((round(cx+x*math.cos(a)-y*math.sin(a)), round(cy+x*math.sin(a)+y*math.cos(a))))
+    return out
+def R(x0,y0,x1,y1): return [(x0,y0),(x1,y0),(x1,y1),(x0,y1)]
+def tel(a,b,w=5): return [(a[0],a[1]-w),(b[0],b[1]-w),(b[0],b[1]+w),(a[0],a[1]+w)]
+def kisi(x0,y0,x1,y1):
+    w=x1-x0; h=y1-y0
+    return [(x0+w*0.3,y0),(x0+w*0.7,y0),(x1,y0+h*0.2),(x1-w*0.05,y0+h*0.6),(x1-w*0.2,y1),(x0+w*0.2,y1),(x0+w*0.05,y0+h*0.6),(x0,y0+h*0.2)]
+HAT = {
+ 'ornate ceiling': [(430,0),(1500,0),(1500,40),(1250,65),(1000,100),(780,170),(740,170),(680,80),(500,30)],
+ 'ceiling beam on the left': [(0,0),(400,0),(330,100),(150,260),(100,350),(80,350),(0,200)],
+ 'ceiling lamps': [elips(40,125,36,22),elips(20,258,18,14),elips(1232,88,16,10),elips(1014,154,12,8)],
+ 'upper back wall': [(230,200),(300,80),(500,60),(600,120),(740,170),(740,300),(230,300)],
+ 'pilaster arch': [(590,170),(640,160),(676,185),(672,312),(600,312)],
+ 'upper balcony on the right': [(750,0),(1500,0),(1500,110),(1250,130),(1100,150),(900,190),(760,190)],
+ 'curtain panels': [[(850,215),(935,215),(935,295),(850,295)],[(1000,175),(1105,175),(1105,285),(1000,285)],[(1180,115),(1345,115),(1345,260),(1180,260)],[(1450,60),(1500,60),(1500,200),(1450,200)]],
+ 'balcony front with garlands': [(90,340),(150,292),(740,312),(1000,300),(1500,222),(1500,322),(1100,372),(740,392),(300,392),(100,352)],
+ 'gold handrail': [[(170,293),(740,318),(740,332),(170,305)],[(740,326),(1500,205),(1500,222),(740,342)]],
+ 'red balcony seats': [(170,228),(590,250),(590,290),(170,282)],
+ 'balcony audience on the left': [(250,255),(600,290),(640,320),(250,306)],
+ 'balcony audience on the right': [(850,272),(1500,172),(1500,262),(850,302)],
+ 'wooden wall panels': [(0,352),(940,392),(940,500),(0,500)],
+ 'wooden wall on the right': [(940,392),(1500,332),(1500,540),(940,560)],
+ 'speaker on the wall': R(1368,395,1402,437),
+ 'vent': R(1015,395,1036,438),
+ 'stage floor': [(0,595),(1240,585),(1238,605),(780,690),(100,740),(0,705)],
+ 'stage front panel': [(100,740),(780,690),(790,775),(100,840)],
+ 'stage steps on the left': [(0,700),(100,712),(100,830),(0,860)],
+ 'grand piano': [(210,400),(320,398),(430,465),(430,520),(300,560),(130,560),(140,500)],
+ 'piano lid': [(215,400),(325,398),(336,430),(300,520),(240,520)],
+ 'piano bench': [(40,575),(135,570),(135,662),(40,662)],
+ 'pianist': kisi(58,458,152,652),
+ 'first violinist': kisi(180,462,302,688),
+ 'violins': [R(205,500,272,526),R(455,508,520,530),R(625,500,700,520)],
+ 'second violinist': kisi(374,466,526,680),
+ 'violinist with curly hair': kisi(552,468,614,592),
+ 'violinist with long hair': kisi(584,474,702,658),
+ 'musicians in the back row': [(470,445),(740,445),(740,520),(470,520)],
+ 'conductor': kisi(780,400,876,614),
+ 'conductor\'s podium': [(782,602),(940,602),(940,642),(782,646)],
+ 'conductor\'s score': [(760,490),(826,490),(822,506),(762,508)],
+ 'violinist next to the conductor': kisi(744,470,812,604),
+ 'seated musician': kisi(866,478,932,602),
+ 'guitarist': kisi(924,476,1024,624),
+ 'classical guitar': [(938,490),(1010,485),(1018,540),(986,568),(940,565)],
+ 'trumpet player': kisi(1010,476,1088,612),
+ 'drummer': kisi(1090,460,1138,508),
+ 'drum kit': [(1075,528),(1152,525),(1152,592),(1075,592)],
+ 'red drum': [(1078,508),(1102,508),(1102,536),(1078,536)],
+ 'sheet music': [R(312,508,360,556),R(515,507,562,555),R(670,510,718,550)],
+ 'music stand poles': [[(336,556),(346,556),(350,665),(330,665)],[(535,555),(545,555),(550,660),(530,660)],[(690,550),(700,550),(702,640),(688,640)]],
+ 'black chairs': [[(165,615),(240,610),(245,690),(165,690)],[(365,540),(420,540),(420,640),(365,640)],[(395,580),(465,580),(470,660),(395,660)],[(595,590),(660,590),(665,660),(595,660)],[(750,540),(800,540),(800,600),(750,600)]],
+ 'boy at the front left': kisi(60,808,146,930),
+ 'girl with a ponytail': kisi(214,808,336,932),
+ 'man in the front row': kisi(448,716,532,812),
+ 'woman behind him': kisi(558,730,642,812),
+ 'woman with brown hair': kisi(468,784,642,1000),
+ 'man in dark at the bottom': kisi(238,798,462,1000),
+ 'wooden seats in the front': [[(0,900),(200,880),(220,1000),(0,1000)],[(160,820),(300,800),(330,900),(180,900)],[(310,780),(440,775),(500,880),(330,860)],[(410,990),(640,900),(700,1000),(380,1000)],[(700,880),(820,850),(850,1000),(700,1000)],[(580,810),(700,800),(700,900),(600,900)]],
+ 'herringbone floor': [(660,790),(770,820),(900,900),(920,1000),(700,1000),(660,900)],
+ 'seats on the right': [(760,730),(1000,640),(1500,600),(1500,1000),(1000,1000),(860,950),(760,850)],
+ 'audience on the far right': [(1230,580),(1500,580),(1500,740),(1230,740)],
+ 'woman in white on the right': kisi(864,674,990,832),
+ 'little girl in pink': kisi(738,704,830,838),
+ 'grey-haired man': kisi(1104,644,1172,738),
+ 'man in a blue jacket': kisi(1148,688,1262,802),
+ 'boy in a grey sweater': kisi(1038,736,1168,882),
+ 'elderly woman with a scarf': kisi(1258,728,1448,1000),
+ 'handbag': R(1225,880,1302,936),
+ 'golden dog under the seat': [(920,880),(990,870),(1010,920),(1000,956),(940,962),(918,936)],
+}
+KEL = {
+ 'ornate ceiling':('süslü tavan','ornit siling'),'ceiling beam on the left':('soldaki tavan kirişi','siling biim'),'ceiling lamps':('tavan lambaları','siling lempz'),'upper back wall':('üst arka duvar','apır bek vol'),'pilaster arch':('sütunlu kemer','pilestır arç'),
+ 'upper balcony on the right':('sağdaki üst balkon','apır balkıni'),'curtain panels':('perde panelleri','körtın penılz'),'balcony front with garlands':('çelenk süslü balkon ön yüzü','balkıni frant'),'gold handrail':('altın küpeşte','gould henreyl'),'red balcony seats':('kırmızı balkon koltukları','red balkıni siits'),
+ 'balcony audience on the left':('soldaki balkon seyircileri','odiyıns'),'balcony audience on the right':('sağdaki balkon seyircileri','odiyıns'),'wooden wall panels':('ahşap duvar panelleri','vudın vol penılz'),'wooden wall on the right':('sağdaki ahşap duvar','vudın vol'),
+ 'speaker on the wall':('duvardaki hoparlör','spikır'),'vent':('havalandırma','vent'),'stage floor':('sahne zemini','steyc flor'),'stage front panel':('sahne ön paneli','steyc frant penıl'),'stage steps on the left':('soldaki sahne basamakları','steyc steps'),
+ 'grand piano':('kuyruklu piyano','grend piyano'),'piano lid':('piyano kapağı','piyano lid'),'piano bench':('piyano taburesi','piyano benç'),'pianist':('piyanist','piyenist'),'first violinist':('birinci kemancı','fört vayılinist'),
+ 'violins':('kemanlar','vayılinz'),'second violinist':('ikinci kemancı','sekınd vayılinist'),'violinist with curly hair':('kıvırcık saçlı kemancı','vayılinist'),'violinist with long hair':('uzun saçlı kemancı','vayılinist'),'musicians in the back row':('arka sıradaki müzisyenler','myuzişınz'),
+ 'conductor':('orkestra şefi','kındaktır'),'conductor\'s podium':('şef kürsüsü','kındaktırz podiyım'),'conductor\'s score':('şefin notaları','skor'),'violinist next to the conductor':('şefin yanındaki kemancı','vayılinist'),'seated musician':('oturan müzisyen','siitıd myuzişın'),
+ 'guitarist':('gitarist','gıtarist'),'classical guitar':('klasik gitar','klesik gitar'),'trumpet player':('trompetçi','trampit pleyır'),'drummer':('davulcu','dramır'),'drum kit':('davul seti','dram kit'),'red drum':('kırmızı davul','red dram'),
+ 'sheet music':('nota kâğıtları','şiit myuzik'),'music stand poles':('nota sehpası ayakları','myuzik stend poulz'),'black chairs':('siyah sandalyeler','blek çerz'),'boy at the front left':('öndeki sol çocuk','boy'),'girl with a ponytail':('at kuyruklu kız','görl vit ı poniteyl'),
+ 'man in the front row':('ön sıradaki adam','men in dı frant rou'),'woman behind him':('arkasındaki kadın','vumın bihaynd him'),'woman with brown hair':('kahverengi saçlı kadın','vumın vit braun her'),'man in dark at the bottom':('altta koyu giyimli adam','men in dark'),
+ 'wooden seats in the front':('öndeki ahşap koltuklar','vudın siits'),'herringbone floor':('balık sırtı parke','hering boun flor'),'seats on the right':('sağdaki koltuklar','siits on dı rayt'),'audience on the far right':('en sağdaki seyirciler','odiyıns'),
+ 'woman in white on the right':('sağdaki beyazlı kadın','vumın in vayt'),'little girl in pink':('pembeli küçük kız','litıl görl in pink'),'grey-haired man':('gri saçlı adam','greyherd men'),'man in a blue jacket':('mavi ceketli adam','men in ı blu cekıt'),
+ 'boy in a grey sweater':('gri kazaklı çocuk','boy in ı grey sveter'),'elderly woman with a scarf':('atkılı yaşlı kadın','eldırli vumın vit ı skarf'),'handbag':('el çantası','hendbeg'),'golden dog under the seat':('koltuk altındaki sarı köpek','gouldın dog'),
+}

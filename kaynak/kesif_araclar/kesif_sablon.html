@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>İngilizce Keşif — örnek</title>
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:#E4EEFF;font:16px/1.45 system-ui,'Segoe UI',Roboto,sans-serif;color:#22305A}
+.kap{max-width:1000px;margin:0 auto;padding:14px}
+h1{font-size:20px;margin:4px 0 2px}
+.alt{color:#5B6C93;font-size:14px;margin:0 0 12px}
+.sec{display:flex;gap:8px;flex-wrap:wrap;padding:2px 0 8px}
+/* Akordiyon: "Diğer mekânlar" üzerine gelince (dokunmatikte dokununca) liste açılır; "gizle" işaretine gelince kapanır. */
+.diger{margin-bottom:12px}
+.dbas{border:0;border-radius:12px;padding:9px 14px;font-size:15px;font-weight:700;background:#DCE6F5;color:#22305A;cursor:pointer;display:inline-flex;align-items:center;gap:8px}
+.dbas i{font-style:normal;display:inline-block;transition:transform .25s}
+.diger.acik .dbas{background:#1A4CB0;color:#fff}
+.diger.acik .dbas i{transform:rotate(180deg)}
+.dgov{display:grid;grid-template-rows:0fr;transition:grid-template-rows .25s ease}
+.diger.acik .dgov{grid-template-rows:1fr}
+.dic{min-height:0;overflow:hidden;visibility:hidden;transition:visibility 0s .25s}
+.diger.acik .dic{visibility:visible;transition-delay:0s}
+.gruplar{display:flex;flex-direction:column;gap:6px;padding:4px 0 8px}
+.grup{background:#EEF3FC;border-radius:14px;overflow:hidden}
+.gbas{width:100%;border:0;background:transparent;display:flex;align-items:center;gap:10px;padding:10px 14px;font-size:15px;font-weight:700;color:#22305A;cursor:pointer;text-align:left}
+.gbas .gsay{margin-left:auto;font-weight:600;font-size:13px;color:#5B6C93}
+.gbas i{font-style:normal;display:inline-block;transition:transform .25s;color:#1A4CB0}
+.gbas .nok{width:9px;height:9px;border-radius:50%;background:transparent;flex:none}
+.grup.aktif .gbas .nok{background:#1A4CB0}
+.grup.acik{background:#E1EAF8}
+.grup.acik .gbas i{transform:rotate(90deg)}
+.gov{display:grid;grid-template-rows:0fr;transition:grid-template-rows .25s ease}
+.grup.acik .gov{grid-template-rows:1fr}
+.gic{min-height:0;overflow:hidden;visibility:hidden;transition:visibility 0s .25s}
+.grup.acik .gic{visibility:visible;transition-delay:0s}
+.gic .sec{padding:2px 12px 12px}
+.dkapa{border:0;border-radius:12px;padding:7px 14px;font-size:14px;font-weight:700;background:#fff;color:#1A4CB0;border:2px solid #1A4CB0;cursor:pointer}
+.sec button{border:0;border-radius:12px;padding:9px 14px;font-size:15px;font-weight:600;background:#DCE6F5;color:#22305A;cursor:pointer}
+.sec button.ac{background:#1A4CB0;color:#fff}
+.sahne{position:relative;border-radius:18px;overflow:hidden;box-shadow:0 6px 20px rgba(34,48,90,.18);background:#fff;line-height:0}
+.sahne img{width:100%;display:block}
+.kat{position:absolute;inset:0;width:100%;height:100%}
+.kat path{fill:transparent;stroke:transparent;stroke-width:1.4;stroke-linejoin:round;cursor:pointer;
+ pointer-events:all;transition:stroke .15s,fill .15s}
+.kat path.gor{stroke:rgba(26,76,176,.6);fill:rgba(26,76,176,.12)}
+.kat path.bulundu{stroke:var(--r);fill:color-mix(in srgb, var(--r) 14%, transparent)}
+.kat path.secili{stroke-width:2.4}
+.sahne:not(.gorevde) .kat path:hover{stroke:rgba(26,76,176,.55);fill:rgba(26,76,176,.10)}
+.kat .ad{display:none;font:800 3.1px system-ui,sans-serif;fill:#fff;text-anchor:middle;dominant-baseline:central;pointer-events:none}
+.kat .rz{display:none;pointer-events:none}
+.kat g.bulundu .ad,.kat g.bulundu .rz{display:block}
+.rozet{display:flex;flex-wrap:wrap;gap:7px;margin-top:10px;min-height:32px}
+.rozet span{display:inline-flex;align-items:center;gap:7px;background:#fff;border:2px solid var(--r);
+ border-radius:999px;padding:3px 12px 3px 4px;font-size:14px;font-weight:700;color:#22305A}
+.rozet span u{text-decoration:none;background:var(--r);color:#fff;min-width:22px;height:22px;padding:0 5px;border-radius:11px;
+ font-size:13px;font-weight:800;line-height:22px;text-align:center}
+.rozet span i{font-style:normal;color:#5B6C93;font-weight:500}
+/* "Tümünü numaralı göster": her nesne resimde numarayla işaretlenir; altta numaralı İngilizce adlar tam liste olarak dizilir. */
+.rozet.tam{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:6px 8px}
+.rozet.tam span{border-radius:12px;padding:3px 10px 3px 4px;font-size:14px;line-height:1.25;align-items:flex-start}
+.rozet.tam span u{flex:none}
+.rozet.tam span i{display:block;font-size:12px;color:#5B6C93}
+.rozet.tam span em{font-style:normal;display:block;min-width:0;overflow-wrap:anywhere;padding-top:1px}
+.kart{margin-top:12px;background:#fff;border-radius:16px;padding:14px 16px;box-shadow:0 3px 10px rgba(34,48,90,.12);min-height:96px}
+.kart b{font-size:26px;color:#1A4CB0;display:block}
+.kart .tr{font-size:19px;font-weight:600;display:block}
+.kart .ok{color:#5B6C93;font-size:15px;display:block}
+.kart .bos{color:#5B6C93}
+.dug{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+button.b{border:0;border-radius:12px;padding:9px 14px;font-size:15px;font-weight:600;background:#1A4CB0;color:#fff;cursor:pointer}
+button.b.ikincil{background:#DCE6F5;color:#22305A}
+.say{font-size:14px;color:#5B6C93;margin-top:8px}
+</style></head><body><div class="kap">
+<h1 id="bas">İngilizce Keşif</h1>
+<p class="alt">Resimdeki nesnelere dokun: İngilizcesi, Türkçesi ve okunuşu çıksın. (Örnek sayfa)</p>
+<div class="diger" id="diger">
+ <button type="button" class="dbas" id="dbas" aria-expanded="false" aria-controls="dgov">Diğer mekânlar <i>▾</i></button>
+ <div class="dgov" id="dgov"><div class="dic">
+  <div class="gruplar" id="gruplar"></div>
+  <button type="button" class="dkapa" id="dkapa">▲ Mekânları gizle</button>
+ </div></div>
+</div>
+<div class="sahne" id="sahne"></div>
+<div class="rozet" id="rozet"></div>
+<div class="kart" id="kart"><span class="bos">Bir nesneye dokun…</span></div>
+<div class="dug">
+ <button class="b" id="gorev">Görev: bir nesne bul</button>
+ <button class="b ikincil" id="goster">Alanları göster</button>
+ <button class="b ikincil" id="hepsi">Tümünü numaralı göster</button>
+ <button class="b ikincil" id="temizle">Tümünü temizle</button>
+</div>
+<div class="say" id="say"></div>
+</div>
+<script>
+const ODA = __VERI__;
+const sahne = document.getElementById('sahne'), kart = document.getElementById('kart'),
+      sayEl = document.getElementById('say'), gEl = document.getElementById('gruplar'), basEl = document.getElementById('bas');
+let o = null, bulunan = {}, hedef = '', alanAcik = false, hepsiAcik = false, renk = {}, numara = {}, hovW = '', hovT = 0;
+/* Her nesnenin kendi sabit rengi ve numarası var: altın açı ile seçilen renkler yan yana bile birbirine benzemez. */
+function renkUret(i) {
+  const h = (i * 137.508) % 360, l = i % 2 ? 36 : 46;
+  return 'hsl(' + h.toFixed(0) + ' 72% ' + l + '%)';
+}
+/* Sesli okuma: yalnızca cihazın kendi sesleri; önce İngilizce, sonra Türkçe okunur. */
+function sesSec(dil) {
+  try {
+    const l = speechSynthesis.getVoices() || [], d = dil.toLowerCase(), k = d.slice(0, 2);
+    return l.find(function (v) { return v.lang.replace('_', '-').toLowerCase() === d; }) ||
+           l.find(function (v) { return v.lang.toLowerCase().slice(0, 2) === k; }) || null;
+  } catch (e) { return null; }
+}
+function konus(t, dil, hiz) {
+  const u = new SpeechSynthesisUtterance(t); u.lang = dil; u.rate = hiz;
+  const v = sesSec(dil); if (v) u.voice = v;
+  speechSynthesis.speak(u);
+}
+function soyle(t, dil) {
+  try { if (!window.speechSynthesis) return; speechSynthesis.cancel(); konus(t, dil || 'en-US', .9); } catch (e) {}
+}
+function soyleIkili(en, tr) {
+  try {
+    if (!window.speechSynthesis) return; speechSynthesis.cancel();
+    konus(en, 'en-US', .85);
+    const t = String(tr || '').replace(/\s*\(.*?\)\s*/g, ' ').trim();   /* "yastık (minder)" → "yastık" */
+    if (t) konus(t, 'tr-TR', .95);
+  } catch (e) {}
+}
+function ac(i) {
+  o = ODA[i]; bulunan = {}; hedef = ''; hovW = ''; clearTimeout(hovT); hepsiAcik = false; hepsiDugme();
+  basEl.textContent = 'İngilizce Keşif · ' + o.tr + ' — ' + o.en;
+  odaIsaretle(i);
+  sahne.innerHTML = '<img alt="' + o.tr + '" src="data:image/webp;base64,' + o.img + '">';
+  renk = {}; numara = {};
+  /* Tıklama alanları nesnenin kendi dış hattını izler: her nesne için bir SVG yolu çizilir. */
+  const ns = 'http://www.w3.org/2000/svg';
+  const sv = document.createElementNS(ns, 'svg');
+  sv.setAttribute('class', 'kat'); sv.setAttribute('viewBox', '0 0 100 100'); sv.setAttribute('preserveAspectRatio', 'none');
+  const anah = Object.keys(o.n);
+  /* Bir nesnenin birden çok parçası olabilir (iki perde paneli gibi): p, çokgen listesi ya da tek çokgen. */
+  function parcalar(d) {
+    const a = d.a;
+    if (d.p && d.p.length) { const l = Array.isArray(d.p[0][0]) ? d.p : [d.p]; if (l[0].length > 2) return l; }
+    return [[[a[0],a[1]],[a[2],a[1]],[a[2],a[3]],[a[0],a[3]]]];
+  }
+  /* Sıralama ölçüsü: çokgenlerin gerçek alanı (kutu alanı değil); uzak iki parçalı bir nesne (iki saksı) yanlışlıkla "büyük" sayılmaz. */
+  function kutuAlan(l) {
+    let t = 0;
+    l.forEach(function (c) { let s = 0; for (let i = 0; i < c.length; i++) { const a = c[i], b = c[(i + 1) % c.length]; s += a[0] * b[1] - b[0] * a[1]; } t += Math.abs(s) / 2; });
+    return t;
+  }
+  anah.forEach(function (w, i) { renk[w] = renkUret(i); numara[w] = i + 1; });
+  /* Büyük nesneler altta, küçükler üstte çizilir; böylece masanın üstündeki kitap gibi nesnelere de dokunulabilir. */
+  anah.slice().sort(function (x, y) { return kutuAlan(parcalar(o.n[y])) - kutuAlan(parcalar(o.n[x])); }).forEach(function (w) {
+    const d = o.n[w];
+    const pl = parcalar(d), nok = [].concat.apply([], pl);
+    const g = document.createElementNS(ns, 'g');
+    g.style.setProperty('--r', renk[w]); g.dataset.w = w;
+    const yol = document.createElementNS(ns, 'path');
+    yol.setAttribute('d', pl.map(function (c) { return 'M' + c.map(function (q) { return q[0] + ' ' + q[1]; }).join('L') + 'Z'; }).join(' '));
+    yol.setAttribute('class', alanAcik ? 'gor' : ''); yol.dataset.w = w;
+    yol.setAttribute('vector-effect', 'non-scaling-stroke');
+    /* Rozet, nesnenin en büyük parçasının sağ üst köşesine konur (çok parçalı nesnelerde parçalardan uzağa düşmesin). */
+    const ana = pl.slice().sort(function (x, y) { return kutuAlan([y]) - kutuAlan([x]); })[0];
+    const cx = Math.max.apply(null, ana.map(function (q) { return q[0]; }));
+    const cy = Math.min.apply(null, ana.map(function (q) { return q[1]; }));
+    const rz = document.createElementNS(ns, 'rect');
+    rz.setAttribute('class', 'rz'); rz.setAttribute('x', cx - 2.6); rz.setAttribute('y', cy - 1.3);
+    rz.setAttribute('width', 5.2); rz.setAttribute('height', 4.4); rz.setAttribute('rx', 2.2); rz.setAttribute('fill', renk[w]);
+    const tx = document.createElementNS(ns, 'text');
+    tx.setAttribute('class', 'ad'); tx.setAttribute('x', cx); tx.setAttribute('y', cy + 0.95);
+    tx.textContent = numara[w];
+    g.appendChild(yol); g.appendChild(rz); g.appendChild(tx);
+    sv.appendChild(g);
+  });
+  sahne.appendChild(sv);
+  kart.innerHTML = '<span class="bos">Bir nesneye dokun…</span>';
+  rozetCiz();
+}
+/* Mekânlar kendi gruplarında (Ev, Okul, Şehir…) iç içe akordiyon olarak durur; aynı anda tek grup açık kalır. */
+const GRUP_SIRA = ["Ev","Okul","Şehir","Ulaşım","Doğa","Deniz","Hayvanlar","Spor","Sanat","Meslek","Kutlama","Mevsim","Uzay","Yiyecek","Giyim","Müzik","Masal","Sağlık"];
+const odaBtn = [], grupKutu = {}, grupOda = {};
+function gGrupAc(g, ac) {
+  Object.keys(grupKutu).forEach(function (k) {
+    const a = (k === g) ? ac : false;
+    grupKutu[k].classList.toggle('acik', a);
+    grupKutu[k].querySelector('.gbas').setAttribute('aria-expanded', a ? 'true' : 'false');
+  });
+}
+function odaIsaretle(i) {
+  odaBtn.forEach(function (b, j) { b.classList.toggle('ac', j === i); });
+  Object.keys(grupKutu).forEach(function (k) { grupKutu[k].classList.toggle('aktif', ODA[i] && (ODA[i].g || 'Diğer') === k); });
+}
+ODA.forEach(function (x, i) { const g = x.g || 'Diğer'; (grupOda[g] = grupOda[g] || []).push(i); });
+Object.keys(grupOda).sort(function (a, b) {
+  const x = GRUP_SIRA.indexOf(a), y = GRUP_SIRA.indexOf(b); return (x < 0 ? 99 : x) - (y < 0 ? 99 : y);
+}).forEach(function (g) {
+  const kutu = document.createElement('div'); kutu.className = 'grup';
+  const bas = document.createElement('button'); bas.type = 'button'; bas.className = 'gbas'; bas.setAttribute('aria-expanded', 'false');
+  bas.innerHTML = '<span class="nok"></span><span>' + g + '</span><span class="gsay">' + grupOda[g].length + ' mekân</span><i>▸</i>';
+  bas.addEventListener('click', function () { gGrupAc(g, !kutu.classList.contains('acik')); });
+  const gov = document.createElement('div'); gov.className = 'gov';
+  const ic = document.createElement('div'); ic.className = 'gic';
+  const sec = document.createElement('div'); sec.className = 'sec';
+  grupOda[g].forEach(function (i) {
+    const b = document.createElement('button'); b.textContent = ODA[i].tr;
+    b.addEventListener('click', function () { ac(i); if (window.matchMedia && matchMedia('(hover: none)').matches) dkapat(); });
+    odaBtn[i] = b; sec.appendChild(b);
+  });
+  ic.appendChild(sec); gov.appendChild(ic); kutu.appendChild(bas); kutu.appendChild(gov);
+  grupKutu[g] = kutu; gEl.appendChild(kutu);
+});
+function rozetCiz() {
+  const r = document.getElementById('rozet');
+  r.classList.toggle('tam', hepsiAcik);
+  r.innerHTML = Object.keys(o.n).filter(function (w) { return bulunan[w]; }).map(function (w) {
+    if (hepsiAcik) return '<span style="--r:' + renk[w] + '"><u>' + numara[w] + '</u><em>' + w + '<i>' + o.n[w].tr + '</i></em></span>';
+    return '<span style="--r:' + renk[w] + '"><u>' + numara[w] + '</u>' + w + ' <i>· ' + o.n[w].tr + '</i></span>';
+  }).join('');
+  sayEl.textContent = Object.keys(bulunan).length + ' / ' + Object.keys(o.n).length + ' nesne bulundu';
+}
+sahne.addEventListener('click', function (e) {
+  const yol = e.target.closest('path[data-w]'); if (!yol) return;
+  const w = yol.dataset.w, d = o.n[w], b = yol.parentNode;
+  sahne.querySelectorAll('path.secili').forEach(function (x) { x.classList.remove('secili'); });
+  if (hepsiAcik) {                                    /* "Tümünü numaralı göster" açıkken dokunuş yalnız adı okutur; işaret kalkmaz */
+    sahne.querySelectorAll('path.secili').forEach(function (x) { x.classList.remove('secili'); }); yol.classList.add('secili');
+    setTimeout(function () { yol.classList.remove('secili'); }, 900);
+    kart.innerHTML = '<b>' + numara[w] + '. ' + w + '</b><span class="tr">' + d.tr + '</span>' + (d.ok ? '<span class="ok">okunuşu: ' + d.ok + '</span>' : '');
+    soyleIkili(w, d.tr); return;
+  }
+  if (bulunan[w]) {                                   /* ikinci dokunuş: işareti kaldırır */
+    delete bulunan[w]; b.classList.remove('bulundu'); yol.classList.remove('bulundu');
+    kart.innerHTML = '<b>' + w + '</b><span class="tr">' + d.tr + '</span><span class="ok">İşaret kaldırıldı.</span>';
+    rozetCiz(); return;
+  }
+  bulunan[w] = 1; b.classList.add('bulundu'); yol.classList.add('bulundu'); yol.classList.add('secili');
+  setTimeout(function () { yol.classList.remove('secili'); }, 900);
+  let h = '<b>' + w + '</b><span class="tr">' + d.tr + '</span>' + (d.ok ? '<span class="ok">okunuşu: ' + d.ok + '</span>' : '');
+  soyleIkili(w, d.tr);
+  if (hedef) {
+    if (w === hedef) { h += '<span class="ok" style="color:#0A7A4F;font-weight:700">✓ Doğru! Aradığımız buydu.</span>'; hedef = ''; }
+    else h += '<span class="ok" style="color:#B3245F">Aradığımız: <b style="display:inline;font-size:16px">' + hedef + '</b></span>';
+  }
+  kart.innerHTML = h;
+  rozetCiz();
+});
+document.getElementById('gorev').addEventListener('click', function () {
+  const l = Object.keys(o.n); hedef = l[Math.floor(Math.random() * l.length)];
+  kart.innerHTML = '<b>' + hedef + '</b><span class="tr">' + o.n[hedef].tr + '</span><span class="ok">Bunu resimde bul ve dokun.</span>';
+  soyle('Find the ' + hedef);
+});
+document.getElementById('goster').addEventListener('click', function () {
+  alanAcik = !alanAcik;
+  sahne.querySelectorAll('path[data-w]').forEach(function (b) { b.classList.toggle('gor', alanAcik); });
+  this.textContent = alanAcik ? 'Alanları gizle' : 'Alanları göster';
+});
+/* Fare bir nesnenin üzerinde kısa süre durunca adı okunur: önce İngilizce, sonra Türkçe.
+   Hızla geçerken okunmaz (bekleme); "Görev" sürerken okunmaz, yoksa aranan nesnenin adı ele verilir. */
+sahne.addEventListener('pointerover', function (e) {
+  if (e.pointerType !== 'mouse') return;
+  const y = e.target.closest ? e.target.closest('path[data-w]') : null, w = y ? y.dataset.w : '';
+  sahne.classList.toggle('gorevde', !!hedef);
+  if (w === hovW) return;
+  hovW = w; clearTimeout(hovT);
+  if (!w || hedef) return;
+  hovT = setTimeout(function () { if (o.n[w]) soyleIkili(w, o.n[w].tr); }, 280);
+});
+sahne.addEventListener('pointerleave', function () { hovW = ''; clearTimeout(hovT); });
+/* Akordiyon: fare üzerine gelince açılır, "gizle" işaretine gelince kapanır; dokunmatikte dokununca açılır/kapanır. */
+const digEl = document.getElementById('diger'), dbas = document.getElementById('dbas'), dkapaEl = document.getElementById('dkapa');
+let dkilit = 0;
+function dac() {
+  digEl.classList.add('acik'); dbas.setAttribute('aria-expanded', 'true');
+  if (!gEl.querySelector('.grup.acik') && o) gGrupAc(o.g || 'Diğer', true);   /* geçerli odanın grubu açılır */
+}
+function dkapat() { digEl.classList.remove('acik'); dbas.setAttribute('aria-expanded', 'false'); dkilit = Date.now() + 600; }
+/* Yalnızca gerçek fare hareketi sayılır: düzen kayınca (bir grup kapanıp liste kısalınca) duran farenin altına
+   gelen düğme tarayıcıdan sahte "üzerine geldi" olayı alır; bunlar hareketsiz olduğu için yok sayılır. */
+function gercekFare(e) { return e.pointerType === 'mouse' && (Math.abs(e.movementX) + Math.abs(e.movementY)) > 0; }
+dbas.addEventListener('pointermove', function (e) { if (gercekFare(e) && !digEl.classList.contains('acik') && Date.now() > dkilit) dac(); });
+dbas.addEventListener('click', dac);
+dkapaEl.addEventListener('pointermove', function (e) { if (gercekFare(e) && digEl.classList.contains('acik')) dkapat(); });
+dkapaEl.addEventListener('click', dkapat);
+/* Tümünü numaralı göster: bütün nesneleri aynı anda işaretler (renkli çerçeve + numara); altta numaralı İngilizce adlar listelenir.
+   Yazılar resmin üstüne konmaz; yalnız numara üstte durur, adlar altta okunur. Tekrar basınca hepsi kalkar. */
+function hepsiDugme() { const b = document.getElementById('hepsi'); if (b) b.textContent = hepsiAcik ? 'Tümünü gizle' : 'Tümünü numaralı göster'; }
+document.getElementById('hepsi').addEventListener('click', function () {
+  hepsiAcik = !hepsiAcik; hedef = '';
+  sahne.querySelectorAll('path.secili').forEach(function (x) { x.classList.remove('secili'); });
+  Object.keys(o.n).forEach(function (w) { if (hepsiAcik) bulunan[w] = 1; else delete bulunan[w]; });
+  sahne.querySelectorAll('g[data-w]').forEach(function (g) {
+    g.classList.toggle('bulundu', hepsiAcik);
+    const y = g.querySelector('path'); if (y) y.classList.toggle('bulundu', hepsiAcik);
+  });
+  kart.innerHTML = hepsiAcik ? '<span class="bos">Bütün nesneler numaralı işaretlendi. Adlar aşağıdaki listede; bir nesneye dokunursan okunur.</span>'
+                            : '<span class="bos">İşaretler kaldırıldı. Bir nesneye dokun…</span>';
+  try { if (window.speechSynthesis) speechSynthesis.cancel(); } catch (e) {}
+  hepsiDugme(); rozetCiz();
+});
+/* Tümünü temizle: bulunan tüm işaretleri, görevi ve kartı sıfırlar (resim ve alan görünümü kalır). */
+document.getElementById('temizle').addEventListener('click', function () {
+  bulunan = {}; hedef = ''; hepsiAcik = false; hepsiDugme();
+  sahne.querySelectorAll('.bulundu, .secili').forEach(function (x) { x.classList.remove('bulundu'); x.classList.remove('secili'); });
+  kart.innerHTML = '<span class="bos">Tüm işaretler temizlendi. Bir nesneye dokun…</span>';
+  try { if (window.speechSynthesis) speechSynthesis.cancel(); } catch (e) {}
+  rozetCiz();
+});
+ac(0);
+</script></body></html>

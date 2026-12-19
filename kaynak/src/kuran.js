@@ -7,6 +7,10 @@
      ölçüdedir, bu yüzden okuma sırasında sayfada kayma olmaz.
    ============================================================================================================ */
 /* MANTIK-BAS */
+/* Gerçek kâri kaydı (izinli mp3) verilirse buraya 'sureNo_ayetNo': 'kuran/001_001.mp3' biçiminde eklenir; kayıt varsa
+   cihaz sesi yerine o çalınır. Boşken tüm okuma cihazın sesiyle yapılır. */
+const KO_KAYIT = {};
+const KO_NOT = 'Cihazın sesi tecvitli kıraat değildir; doğru okuyuşu öğretmeninden veya kâri kaydından dinle.';
 const KO_HIZ = [2600, 2100, 1700, 1400, 1150, 950, 800];             /* ibre kademeleri: bir öge için süre (ms) */
 const KO_BOLUM = [
   { k: 'harf', ad: 'Harfler', alt: '28 harfi adıyla tanı', simge: 'ا' },
@@ -65,7 +69,7 @@ const Kuran = {
   },
   sureListe: function () {
     const l = koSureler();
-    $('#ko-ust').innerHTML = '<div class="card"><h2 style="font-size:22px">Sûreler</h2><p class="small">Çalışmak istediğin sûreyi seç; âyetler sırayla okunur.</p></div>';
+    $('#ko-ust').innerHTML = '<div class="card"><h2 style="font-size:22px">Sûreler</h2><p class="small">Çalışmak istediğin sûreyi seç; âyetler sırayla okunur.</p><p class="small ko-not">' + KO_NOT + '</p></div>';
     $('#ko-alan').innerHTML = '<div class="ko-sureler">' + l.map(function (s, i) {
       return '<button class="ko-sure" data-ko-sure="' + i + '"><b>' + s.ad + '</b><span>' + (s.ayet || []).length + ' âyet</span></button>';
     }).join('') + '</div>';
@@ -73,7 +77,7 @@ const Kuran = {
   },
   sure: function (i) {
     const s = koSureler()[i]; if (!s) return this.ac();
-    const l = (s.ayet || []).map(function (a, n) { return [a[0], a[1], (n + 1) + '. âyet: ' + (a[2] || '')]; });
+    const l = (s.ayet || []).map(function (a, n) { return [a[0], a[1], (n + 1) + '. âyet: ' + (a[2] || ''), KO_KAYIT[s.n + '_' + (n + 1)] || '']; });
     this.baslat('sure', l, s.ad);
   },
   baslat: function (k, liste, baslik) {
@@ -85,7 +89,7 @@ const Kuran = {
     const s = this.st; if (!s) return;
     const uzun = s.k === 'sure' || s.k === 'kelime';
     $('#ko-ust').innerHTML = '<div class="card ko-baslik"><h2 style="font-size:21px">' + esc(s.baslik) + '</h2>' +
-      '<p class="small">Okunan öge <b>renkli</b> görünür. ' + s.liste.length + ' öge · sağdan sola okunur.</p></div>';
+      '<p class="small">Okunan öge <b>renkli</b> görünür. ' + s.liste.length + ' öge · sağdan sola okunur.</p><p class="small ko-not">' + KO_NOT + '</p></div>';
     $('#ko-alan').innerHTML = '<div class="ko-tahta' + (uzun ? ' uzun' : '') + '" id="ko-tahta">' + s.liste.map(function (x, i) {
       return '<div class="ko-oge" data-ko-oge="' + i + '"><span class="ko-ar">' + esc(x[0]) + '</span><span class="ko-tr">' + esc(x[1] || '') + '</span></div>';
     }).join('') + '</div><div class="ko-perde" id="ko-perde"></div>';
@@ -153,6 +157,7 @@ const Kuran = {
   },
   soyle: function (x) {
     if (!x) return;
+    if (x[3]) { try { if (this.ses) this.ses.pause(); this.ses = new Audio(x[3]); const a = this.ses; a.onerror = function () { Ses.soyle(x[1] || x[0], null, null); }; a.play().catch(function () { Ses.soyle(x[1] || x[0]); }); return; } catch (e) { } }
     if (Ses.dilVar && Ses.dilVar('ar')) { Ses.soyleDil(x[0], 'ar', null, 0.6); return; }
     Ses.soyle(x[1] || x[0], null, this.kar());
   },
