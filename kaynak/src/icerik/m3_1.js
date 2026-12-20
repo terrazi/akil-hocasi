@@ -261,9 +261,9 @@ turEkle('orSekil', 'MAT.3.1.7', function (r) {
   const tipler = r.shuffle(['daire', 'kare', 'ucgen', 'yildiz']), renkler = r.shuffle(['mavi', 'turuncu', 'yesil', 'mor']), kalip = r.pick([[0, 1], [0, 1, 1], [0, 0, 1], [0, 1, 2], [0, 1, 0, 2]]), uz = r.int(kalip.length + 2, Math.min(8, kalip.length * 2 + 2));
   const dizi = []; for (let i = 0; i < uz; i++) dizi.push([tipler[kalip[i % kalip.length]], renkler[kalip[i % kalip.length]]]);
   const c = tipler[kalip[uz % kalip.length]], s = secenekKur(r, MK_SEKIL_AD[c], ['daire', 'kare', 'ucgen', 'yildiz'].filter(function (x) { return x !== c; }).map(function (x) { return MK_SEKIL_AD[x]; }));
-  const birim = kalip.map(function (k) { return MK_SEKIL_AD[tipler[k]].toLowerCase(); });
+  const birim = kalip.map(function (k) { return MK_SEKIL_AD[tipler[k]].toLocaleLowerCase('tr'); });
   return { q: 'Şekil örüntüsünde soru işaretinin yerine hangi şekil gelmelidir?', svg: orSekilSvg(dizi, true), gk: dizi.map(function (x) { return x[0].charAt(0); }).join(''), opts: s.opts, ans: s.ans, kanit: { dizi: dizi.map(function (x) { return x[0]; }), kalip: kalip.length },
-    why: 'Örüntüde "' + birim.join(', ') + '" bölümü tekrar ediyor. Sıradaki şekil ' + MK_SEKIL_AD[c].toLowerCase() + ' olur.' };
+    why: 'Örüntüde "' + birim.join(', ') + '" bölümü tekrar ediyor. Sıradaki şekil ' + MK_SEKIL_AD[c].toLocaleLowerCase('tr') + ' olur.' };
 });
 /* büyüyen şekil örüntüsü: adım adım kare kuleleri */
 function sBuyuyen(b, baslik) {

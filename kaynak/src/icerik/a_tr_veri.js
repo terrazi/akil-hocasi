@@ -71,11 +71,15 @@ function trSertMi(s) { return 'fstkçşhp'.indexOf(s.toLocaleLowerCase('tr').sli
 function trUnluBiter(s) { return 'aeıioöuü'.indexOf(s.toLocaleLowerCase('tr').slice(-1)) >= 0; }
 /* tur: 'e' (yönelme: -a/-e/-ya/-ye), 'de' (bulunma), 'den' (ayrılma), 'in' (tamlayan), 'i' (belirtme) */
 /* "-dir" bildirme eki: ünlü uyumu + ünsüz benzeşmesi (sınıftır, bahçedir, okuldur, gözdür) */
+const TR_INCE_ISTISNA = ['saat', 'harf', 'hal', 'kalp', 'rol', 'gol', 'alkol', 'dikkat', 'ihtiyat', 'hakikat', 'meşgul'];   /* son ünlüsü kalın ama ek ince gelen sözcükler: saattir, harftir */
 function trDir(s) {
-  const u = trSonUnlu(s), unlu = { a: 'ı', 'ı': 'ı', o: 'u', u: 'u', e: 'i', 'i': 'i', 'ö': 'ü', 'ü': 'ü' }[u] || 'i';
+  const son = s.toLocaleLowerCase('tr').split(/\s+/).pop();
+  const u = TR_INCE_ISTISNA.indexOf(son) >= 0 ? 'e' : trSonUnlu(s), unlu = { a: 'ı', 'ı': 'ı', o: 'u', u: 'u', e: 'i', 'i': 'i', 'ö': 'ü', 'ü': 'ü' }[u] || 'i';
   const sonHarf = s.slice(-1).toLocaleLowerCase('tr'), unluBiter = 'aeıioöuü'.indexOf(sonHarf) >= 0;
   return s + (trSertMi(s) ? 't' : 'd') + (unluBiter ? '' : '') + unlu + 'r';
 }
+/* saat ekleri: 10.45’te (kırk beşte), 06.10’da (on’da), 09.00’da (dokuz’da) — ek, saatin son okunan sayısına göre gelir */
+function saatEk(h, m) { return ekBulunma(m === 0 ? h : m); }
 function trEk(s, tur) {
   const u = trSonUnlu(s), kalin = 'aıou'.indexOf(u) >= 0, duz = 'aeıi'.indexOf(u) >= 0, unlu = trUnluBiter(s), sert = trSertMi(s), dar = kalin ? (duz ? 'ı' : 'u') : (duz ? 'i' : 'ü');
   if (tur === 'e') return (unlu ? 'y' : '') + (kalin ? 'a' : 'e');

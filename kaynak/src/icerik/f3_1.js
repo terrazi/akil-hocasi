@@ -171,6 +171,6 @@ turEkle('fduCift', 'F.3.2.1', function (r) {
   const d = r.pick(DUYU), dogru = r.pick(DUYU_DURUM.filter(function (x) { return x[1] === d[0]; }));
   const yanlis = r.shuffle(DUYU_DURUM.filter(function (x) { return x[1] !== d[0]; })).slice(0, 3).map(function (x) { return x[0]; });
   const s = secenekKur(r, dogru[0], yanlis);
-  return { q: 'Hangisini ' + d[1] + 'imizle algılarız?', gk: 'fduc|' + dogru[0] + '|' + yanlis[0], opts: s.opts, ans: s.ans,
+  return { q: 'Hangisini ' + ({ göz: 'gözümüzle', kulak: 'kulağımızla', burun: 'burnumuzla', dil: 'dilimizle', deri: 'derimizle' }[d[1]] || d[1] + ' organımızla') + ' algılarız?', gk: 'fduc|' + dogru[0] + '|' + yanlis[0], opts: s.opts, ans: s.ans,
     why: '"' + dogru[0] + '" ' + d[0] + ' duyusuyla, yani ' + d[1] + ' organımızla algılanır.' };
 });

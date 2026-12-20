@@ -17,7 +17,7 @@ turEkle('toOzelMi', 'T.D.3.4', function (r) {
   const ozel = r() < 0.5;
   if (ozel) {
     const x = ozelSec(r), s = secenekKur(r, x.ad, r.shuffle(CINS_AD).slice(0, 3));
-    return { q: 'Aşağıdakilerden hangisi özel addır?', gk: 'too|' + x.ad, opts: s.opts, ans: s.ans, why: '"' + x.ad + '" bir ' + OZEL_TUR_AD[x.tur] + 'dır; tek bir varlığa verilir, bu yüzden özel addır ve büyük harfle başlar.' };
+    return { q: 'Aşağıdakilerden hangisi özel addır?', gk: 'too|' + x.ad, opts: s.opts, ans: s.ans, why: '"' + x.ad + '" bir ' + trDir(OZEL_TUR_AD[x.tur]) + '; tek bir varlığa verilir, bu yüzden özel addır ve büyük harfle başlar.' };
   }
   const c = r.pick(CINS_AD), y = [];
   for (let i = 0; i < 3; i++) { const o = ozelSec(r); if (y.indexOf(o.ad) < 0) y.push(o.ad); }
@@ -34,7 +34,7 @@ turEkle('toYazim', 'T.Y.3.3', function (r) {
 turEkle('toTur', 'T.D.3.4', function (r) {
   const x = ozelSec(r), baska = r.shuffle(Object.keys(OZEL_AD).filter(function (t) { return t !== x.tur; })).slice(0, 3).map(function (t) { return OZEL_TUR_AD[t]; });
   const s = secenekKur(r, OZEL_TUR_AD[x.tur], baska);
-  return { q: '"' + x.ad + '" hangi tür özel addır?', gk: 'tot|' + x.ad, opts: s.opts, ans: s.ans, why: '"' + x.ad + '" bir ' + OZEL_TUR_AD[x.tur] + 'dır.' };
+  return { q: '"' + x.ad + '" hangi tür özel addır?', gk: 'tot|' + x.ad, opts: s.opts, ans: s.ans, why: '"' + x.ad + '" bir ' + trDir(OZEL_TUR_AD[x.tur]) + '.' };
 });
 turEkle('toKesme', 'T.Y.3.3', function (r) {
   const t = r.pick(['kisi', 'yer']), ad = r.pick(OZEL_AD[t]), ek = r.pick([['\'e', 'e'], ['\'de', 'de'], ['\'den', 'den'], ['\'nin', 'nin']]);
@@ -42,7 +42,7 @@ turEkle('toKesme', 'T.Y.3.3', function (r) {
   const yazi = ek[1] === 'e' ? (kalin ? (unluBiter ? '\'ya' : '\'a') : (unluBiter ? '\'ye' : '\'e'))
     : ek[1] === 'de' ? (trSertMi(ad) ? (kalin ? '\'ta' : '\'te') : (kalin ? '\'da' : '\'de'))
       : ek[1] === 'den' ? (trSertMi(ad) ? (kalin ? '\'tan' : '\'ten') : (kalin ? '\'dan' : '\'den'))
-        : (unluBiter ? (kalin ? '\'nın' : '\'nin') : (kalin ? '\'ın' : '\'in'));
+        : '\'' + trEk(ad, 'in');
   const dogru = ad + yazi, yanlis = [ad + yazi.replace('\'', ''), ad + ' ' + yazi.replace('\'', ''), ad.toLocaleLowerCase('tr') + yazi];
   const s = secenekKur(r, dogru, yanlis);
   return { q: '"' + ad + '" sözcüğüne ek geldiğinde hangisi doğru yazılır?', gk: 'tok|' + ad + yazi, opts: s.opts, ans: s.ans, why: 'Özel adlara gelen çekim ekleri kesme işaretiyle ayrılır: ' + dogru };
@@ -75,7 +75,7 @@ konu({ id: 't3-4-1', sinif: 3, ders: 'tur', birim: 3, ad: 'Özel ad ve cins ad',
   dene: DeneSinifla(function (r) {
     const tur = function () {
       const l = [];
-      for (let i = 0; i < 3; i++) { const o = ozelSec(r); if (l.filter(function (x) { return x.ad === o.ad; }).length) { i--; continue; } l.push({ ad: o.ad, grup: 0, neden: 'Tek bir varlığa verilmiş bir ' + OZEL_TUR_AD[o.tur] + 'dır: özel ad.' }); }
+      for (let i = 0; i < 3; i++) { const o = ozelSec(r); if (l.filter(function (x) { return x.ad === o.ad; }).length) { i--; continue; } l.push({ ad: o.ad, grup: 0, neden: 'Tek bir varlığa verilmiş bir ' + trDir(OZEL_TUR_AD[o.tur]) + ': özel ad.' }); }
       r.shuffle(CINS_AD).slice(0, 3).forEach(function (c) { l.push({ ad: c, grup: 1, neden: 'Aynı türden bütün varlıkların ortak adıdır: cins ad.' }); });
       return r.shuffle(l);
     };

@@ -55,7 +55,7 @@ turEkle('m4KesirProblem', 'MAT.4.4.5', function (r) {
   const q = r.pick([4, 5, 6, 8, 10]), p = r.int(1, q - 1), toplam = q * r.int(3, 12), pay = toplam / q * p;
   const nesne = r.pick(M4_NESNE), ad = r.pick(M4_AD);
   const s = secenekKur(r, String(pay), tekilAl([String(pay + toplam / q), String(toplam - pay), String(toplam / q)], 3));
-  return { q: ad + '\u2019nin ' + toplam + ' ' + nesne[0] + 'ı var. Bunların ' + kesirYaz(p, q) + '\u2019ini kardeşine verdi. Kaç ' + nesne[0] + ' vermiştir?',
+  return { q: ad + '\u2019' + trEk(ad, 'in') + ' ' + toplam + ' ' + nesne[1] + ' var. Bunların ' + kesirYaz(p, q) + '\u2019' + ekIyelikBel(q) + ' kardeşine verdi. Kaç ' + nesne[0] + ' vermiştir?',
     gk: 'm4kpr|' + toplam + '|' + p + '|' + q, opts: s.opts, ans: s.ans, uzun: true,
     why: 'Önce bir parçayı buluruz: ' + toplam + ' ÷ ' + q + ' = ' + (toplam / q) + '. Sonra ' + p + ' parça alırız: ' + (toplam / q) + ' × ' + p + ' = ' + pay + '.' };
 });

@@ -93,7 +93,7 @@ turEkle('m4Yuvarla', 'MAT.4.1.4', function (r) {
   const n = r.int(1000, 999999), hane = r.pick([1, 2, 3]), bas = Math.pow(10, hane);
   const alt = Math.floor(n / bas) * bas, ust = alt + bas, dogru = (n - alt) >= bas / 2 ? ust : alt;
   const s = secenekKur(r, sayiNokta(dogru), tekilAl([sayiNokta(dogru === alt ? ust : alt), sayiNokta(alt + bas * 2), sayiNokta(Math.max(0, alt - bas))], 3));
-  return { q: sayiNokta(n) + ' sayısı en yakın ' + sayiNokta(bas) + '\u2019e nasıl yuvarlanır?', gk: 'm4yu|' + n + '|' + hane, opts: s.opts, ans: s.ans,
+  return { q: sayiNokta(n) + ' sayısı en yakın ' + sayiNokta(bas) + '\u2019' + ekYonelme(bas) + ' nasıl yuvarlanır?', gk: 'm4yu|' + n + '|' + hane, opts: s.opts, ans: s.ans,
     why: sayiNokta(n) + ' sayısı ' + sayiNokta(alt) + ' ile ' + sayiNokta(ust) + ' arasındadır. ' + (dogru === ust ? 'Üst sınıra daha yakın olduğu için ' : 'Alt sınıra daha yakın olduğu için ') + sayiNokta(dogru) + ' olarak yuvarlanır.' };
 });
 /* --- 1-4 Roma rakamları --- */
@@ -236,7 +236,7 @@ konu({ id: 'm4-1-3', sinif: 4, ders: 'mat', birim: 0, ad: 'Yuvarlama ve tahmin',
     return [1, 2, 3].map(function () {
       const n = r.int(1000, 99999), hane = r.pick([1, 2, 3]), bas = Math.pow(10, hane);
       const alt = Math.floor(n / bas) * bas, dogru = (n - alt) >= bas / 2 ? alt + bas : alt;
-      return { yonerge: 'Sayıyı yuvarla.', soru: sayiNokta(n) + ' sayısını en yakın ' + sayiNokta(bas) + '\u2019e yuvarla.', cevap: dogru,
+      return { yonerge: 'Sayıyı yuvarla.', soru: sayiNokta(n) + ' sayısını en yakın ' + sayiNokta(bas) + '\u2019' + ekYonelme(bas) + ' yuvarla.', cevap: dogru,
         ipucu: 'Yuvarlanacak basamağın sağındaki rakama bak.', tebrik: sayiNokta(n) + ' ≈ ' + sayiNokta(dogru) };
     });
   })

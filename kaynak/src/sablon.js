@@ -124,6 +124,9 @@ function satirBol(t, harf, satir) {
 /* w genişliğine sığacak biçimde (gerekirse iki satır, gerekirse küçülterek) ortalanmış yazı çizer */
 function metinCiz(n, x, y, t, boy, w, renk, enCokSatir) {
   t = String(t); let b = boy, l = [t];
+  /* yalnız Arapça yazı: Latin yazı gibi karakter sayısıyla değil, gerçek ölçüsüyle kutuya sığdırılır (hareke ve inen harfler taşmasın) */
+  if (typeof arSigdir === 'function' && /[\u0600-\u06FF]/.test(t) && /^[\s\u0600-\u06FF\u200c\u200f\u00b7]+$/.test(t))
+    { arSigdir(n, t, x, y, w, boy * 2.1, boy * 1.9, { fill: renk || '#22305A' }); return boy; }
   const sigar = function (b_, l_) { return Math.max.apply(null, l_.map(function (s) { return s.length; })) * b_ * HARF_EN <= w; };
   if (!sigar(b, l)) {
     const ms = enCokSatir || 2;
@@ -138,6 +141,15 @@ function metinCiz(n, x, y, t, boy, w, renk, enCokSatir) {
 function kutuCiz(n, x, y, w, h, renk, metin, boy, satir) {
   const r = typeof renk === 'string' ? RENK[renk] : renk;
   svgEl('rect', { x: x - w / 2, y: y - h / 2, width: w, height: h, rx: Math.min(16, h / 2.4), fill: r[0], stroke: r[1], 'stroke-width': 2.5 }, n);
+  const lm = typeof metin === 'string' ? /^([\u06D6-\u06DC\u06DF-\u06E4\u06E7\u06E8\u06EA-\u06ED])\s*([\s\S]*)$/.exec(metin) : null;
+  if (lm && typeof arSigdir === 'function') {
+    /* satır tek başına bir durak/okuma işaretiyle başlıyorsa işaret, solda yuvarlak içinde büyük gösterilir; açıklama kalan yere yazılır */
+    const rr = h * 0.4, cx = x - w / 2 + h * 0.56;
+    svgEl('circle', { cx: cx, cy: y, r: rr, fill: '#FFFFFF', stroke: r[1], 'stroke-width': 1.6 }, n);
+    arSigdir(n, lm[1], cx, y, rr * 1.35, rr * 1.35, 400, { fill: '#22305A' });   /* yalnız işaretin kendisi ölçülüp daireyi dolduracak kadar büyütülür */
+    metinCiz(n, x + h * 0.55, y, lm[2], boy || 20, w - 18 - h * 1.1, r[1] === '#22305A' ? '#22305A' : r[1], satir);
+    return;
+  }
   if (metin !== undefined && metin !== null && metin !== '') metinCiz(n, x, y, metin, boy || 20, w - 18, r[1] === '#22305A' ? '#22305A' : r[1], satir);
 }
 function sKutu(S, x, y, w, h, renk, metin, boy, satir) { return S.e(x, y, function (n) { kutuCiz(n, 0, 0, w, h, renk, metin, boy, satir); }); }
@@ -149,6 +161,40 @@ function sOk(S, x1, y1, x2, y2, renk) {
   });
 }
 function sBaslik(S, t) { return S.e(320, 40, function (n) { metinCiz(n, 0, 0, t, 27, 600, '#22305A', 1); }); }
+/* ---------- Arapça yazıyı kutuya ÖLÇEREK sığdırma ----------
+   Amiri fontunda harfler çizgi üstüne ve altına çok taşar (ج ز ظ aşağı, hareke yukarı). Harf sayısına bakan tahmin yetmediği için
+   yazının gerçek mürekkep sınırı (canvas ölçümü) alınır; punto kutuya sığacak kadar küçültülür, yazı kutunun tam ortasına konur. */
+const AR_REF = 100, AR_OLC_ONBELLEK = {}, AR_BEKLEYEN = [];
+const AR_ORN = '\u0627\u0628\u062c', AR_YAZI = '700 ' + AR_REF + 'px Amiri';   /* yazı tipi unicode-range ile bölünmüş: yüklemek/denetlemek için Arapça örnek metin şart */
+/* sahnedeki yazı kalın Amiri (svg text kuralı yazı tipini CSS'ten alır) */
+function arFontHazir() { try { return !document.fonts || document.fonts.check(AR_YAZI, AR_ORN); } catch (e) { return true; } }
+function arOlc(metin) {
+  const an = String(metin);
+  if (AR_OLC_ONBELLEK[an]) return AR_OLC_ONBELLEK[an];
+  const c = (arOlc.c = arOlc.c || document.createElement('canvas').getContext('2d'));
+  c.font = AR_YAZI; c.direction = 'rtl'; c.textAlign = 'center'; c.textBaseline = 'alphabetic';
+  const m = c.measureText(an), o = { a: m.actualBoundingBoxAscent, d: m.actualBoundingBoxDescent, l: m.actualBoundingBoxLeft, r: m.actualBoundingBoxRight };
+  if (arFontHazir()) AR_OLC_ONBELLEK[an] = o;                      /* font yüklenmeden ölçülen değer saklanmaz */
+  return o;
+}
+function arYerlestir(t, metin, cx, cy, w, h, enBuyuk) {
+  const o = arOlc(metin), iw = Math.max(1, o.l + o.r), ih = Math.max(1, o.a + o.d);
+  const olcek = Math.min(w / iw, h / ih, (enBuyuk || 400) / AR_REF), s = Math.max(8 / AR_REF, olcek);
+  t.setAttribute('font-size', (AR_REF * s).toFixed(1));
+  t.setAttribute('x', (cx - (o.r - o.l) / 2 * s).toFixed(1));
+  t.setAttribute('y', (cy + (o.a - o.d) / 2 * s).toFixed(1));
+}
+if (typeof document !== 'undefined' && document.fonts && document.fonts.load) { try { document.fonts.load(AR_YAZI, AR_ORN); } catch (e) {} }   /* sahne açılmadan yazı tipini hazırla */
+/* nd içine, (cx,cy) merkezli ve w x h kutuya sığan Arapça yazı koyar; en büyük punto: enBuyuk */
+function arSigdir(nd, metin, cx, cy, w, h, enBuyuk, ek) {
+  const t = svgEl('text', Object.assign({ direction: 'rtl', 'text-anchor': 'middle', style: 'font-family:Amiri,serif;font-weight:700' }, ek || {}), nd, metin);
+  arYerlestir(t, metin, cx, cy, w, h, enBuyuk);
+  if (!arFontHazir()) {
+    AR_BEKLEYEN.push([t, metin, cx, cy, w, h, enBuyuk]);
+    if (AR_BEKLEYEN.length === 1 && document.fonts && document.fonts.load) document.fonts.load(AR_YAZI, AR_ORN).then(function () { AR_BEKLEYEN.splice(0).forEach(function (x) { arYerlestir.apply(null, x); }); });
+  }
+  return t;
+}
 /* resimli döşeme: üstte emoji, altında etiket */
 function sDoseme(S, x, y, w, h, renk, em, etiket, emBoy) {
   return S.e(x, y, function (n) {
@@ -174,10 +220,12 @@ function sDoseme(S, x, y, w, h, renk, em, etiket, emBoy) {
         fill: '#FFFFFF', stroke: 'rgba(34,48,90,0.12)', 'stroke-width': 1 }, n);
       svgEl('image', { x: -ib / 2, y: my - ib / 2, width: ib, height: ib,
         preserveAspectRatio: 'xMidYMid meet', href: 'data:image/webp;base64,' + foto }, n);
+    } else if (em && arap) {
+      /* etiket varsa harf, etiketin üstündeki boşluğa; yoksa kutunun tamamına ölçülerek sığdırılır */
+      const ust = -h / 2 + 8, alt = etiket ? h * 0.3 - 24 : h / 2 - 8;
+      arSigdir(n, em, 0, (ust + alt) / 2, w - 16, alt - ust, emBoy || 400);
     } else if (em) {
-      svgEl('text', Object.assign({ x: 0, 'font-size': eb, 'text-anchor': 'middle' },
-        arap ? { y: (etiket ? -h * 0.15 : 0), 'dominant-baseline': 'central', 'font-family': 'Amiri, serif', direction: 'rtl' }
-             : { y: (etiket ? -h * 0.12 : 0) + eb * 0.36 }), n, em);
+      svgEl('text', { x: 0, 'font-size': eb, 'text-anchor': 'middle', y: (etiket ? -h * 0.12 : 0) + eb * 0.36 }, n, em);
     }
     if (etiket) metinCiz(n, 0, em ? h * 0.3 : 0, etiket, em ? 17 : 20, w - 12, '#22305A', 2);
   });
@@ -201,8 +249,7 @@ function sArapHarf(b, baslik, ogeler, serit) {
         const punto = Math.max(22, Math.min(164, (kw - 36) / (hs * 0.58)));
         buyuk = S.e(320, yB, function (nd) {
           kutuCiz(nd, 0, 0, kw, 206, RENK_SIRA[sira % 6]);
-          svgEl('text', { x: 0, y: punto * 0.24, 'font-size': punto, 'font-family': 'Amiri, serif', direction: 'rtl',
-            'text-anchor': 'middle', 'dominant-baseline': 'central', fill: '#15224A' }, nd, o[1]);
+          arSigdir(nd, o[1], 0, 0, kw - 40, 206 - 34, 164, { fill: '#15224A' });
         });
         ad = S.e(320, yB + 122, function (nd) { metinCiz(nd, 0, 0, o[2] || '', 29, 320, '#22305A', 1); });
         i++;
@@ -341,7 +388,7 @@ function DeneSecim(uret) {
     sifirla: function () { this.secim = null; },
     ciz: function () {
       const g = this.g[this.tur], self = this;
-      $('#dn-alan').innerHTML = '<div class="hedef">' + gorselHtml(g.gorsel) + '<p class="dn-soru">' + ksr(g.soru) + '</p></div><div class="secenekler' + (g.uzun ? ' tek' : '') + '">' + g.secenekler.map(function (s, i) { return '<button data-sc="' + i + '" aria-pressed="' + (self.secim === i) + '"' + (g.uzun ? ' class="uzun"' : '') + '>' + ksr(s) + '</button>'; }).join('') + '</div>';
+      $('#dn-alan').innerHTML = '<div class="hedef">' + gorselHtml(g.gorsel) + '<p class="dn-soru">' + ksr(g.soru) + '</p></div><div class="secenekler' + (seceneklerTek({ uzun: g.uzun, opts: g.secenekler }) ? ' tek' : '') + '">' + g.secenekler.map(function (s, i) { return '<button data-sc="' + i + '" aria-pressed="' + (self.secim === i) + '"' + (g.uzun ? ' class="uzun"' : '') + '>' + ksr(s) + '</button>'; }).join('') + '</div>';
     },
     tikla: function (e) { const b = e.target.closest('[data-sc]'); if (!b || !$('#dn-sonraki').hidden) return; this.secim = +b.dataset.sc; $('#dn-geri').hidden = true; this.ciz(); },
     kontrol: function () {
@@ -359,7 +406,7 @@ function DeneSinifla(uret) {
     sifirla: function () { this.sec = {}; },
     ciz: function () {
       const g = this.g[this.tur], self = this;
-      $('#dn-alan').innerHTML = '<div class="tc-izgara' + (g.gruplar.length > 2 || g.genis ? ' genis' : '') + '">' + g.ogeler.map(function (o, i) {
+      $('#dn-alan').innerHTML = '<div class="tc-izgara' + (g.gruplar.length > 2 || g.genis || g.gruplar.some(function (ad) { return String(ad).length > 8; }) || g.ogeler.some(function (o) { return String(o.ad).length > 14; }) ? ' genis' : '') + '">' + g.ogeler.map(function (o, i) {
         return '<div class="tc-kart"><b' + (String(o.ad).length > 9 ? ' class="kucuk"' : '') + '>' + ksr(o.ad) + '</b><div>' + g.gruplar.map(function (ad, k) { return '<button data-og="' + i + '" data-gr="' + k + '" aria-pressed="' + (self.sec[i] === k) + '">' + esc(ad) + '</button>'; }).join('') + '</div></div>';
       }).join('') + '</div>';
     },

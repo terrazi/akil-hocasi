@@ -54,7 +54,7 @@ const CEVRE_DAVRANIS = [
 
 turEkle('fcGrup', 'F.3.6.1', function (r) {
   const x = r.pick(CANLI), s = secenekKur(r, x[1], ['bitki', 'hayvan', 'insan', 'mantar'].filter(function (y) { return y !== x[1]; }).slice(0, 3));
-  return { q: x[3] + ' ' + x[0] + ' hangi canlı grubundadır?', gk: 'fcg|' + x[0], opts: s.opts, ans: s.ans, why: x[0] + ' bir ' + x[1] + 'dir.' };
+  return { q: x[3] + ' ' + x[0] + ' hangi canlı grubundadır?', gk: 'fcg|' + x[0], opts: s.opts, ans: s.ans, why: x[0] + ' bir ' + trDir(x[1]) + '.' };
 });
 turEkle('fcYer', 'F.3.6.1', function (r) {
   const x = r.pick(CANLI), s = secenekKur(r, x[2], ['karada', 'suda', 'havada'].filter(function (y) { return y !== x[2]; }));
@@ -190,8 +190,8 @@ turEkle('fcGrupCift', 'F.3.6.1', function (r) {
   const dogru = r.pick(CANLI.filter(function (x) { return x[1] === grup; }));
   const yanlis = r.shuffle(CANLI.filter(function (x) { return x[1] !== grup && x[1] !== 'insan'; })).slice(0, 3).map(function (x) { return x[0]; });
   const s = secenekKur(r, dogru[0], yanlis);
-  return { q: 'Hangisi bir ' + grup + 'dir?', gk: 'fcgc|' + dogru[0] + '|' + yanlis[0], opts: s.opts, ans: s.ans,
-    why: dogru[3] + ' ' + dogru[0] + ' bir ' + grup + 'dir.' };
+  return { q: 'Hangisi bir ' + trDir(grup) + '?', gk: 'fcgc|' + dogru[0] + '|' + yanlis[0], opts: s.opts, ans: s.ans,
+    why: dogru[3] + ' ' + dogru[0] + ' bir ' + trDir(grup) + '.' };
 });
 turEkle('fcYerCift', 'F.3.6.2', function (r) {
   const yer = r.pick(['karada', 'suda', 'havada']);

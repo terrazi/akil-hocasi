@@ -108,7 +108,7 @@ turEkle('s4Ihtiyac', 'SB.4.5.1', function (r) {
   const x = r.pick(SB_IHTIYAC);
   const s = secenekKur(r, x[1], [x[1] === 'ihtiyaç' ? 'istek' : 'ihtiyaç', 'hizmet', 'üretim']);
   return { q: '"' + x[0].charAt(0).toLocaleUpperCase('tr') + x[0].slice(1) + '" bir ihtiyaç mıdır, istek midir?', gk: 's4ih|' + x[0], opts: s.opts, ans: s.ans,
-    why: x[0].charAt(0).toLocaleUpperCase('tr') + x[0].slice(1) + ' bir ' + x[1] + 'tir. ' + x[2] };
+    why: x[0].charAt(0).toLocaleUpperCase('tr') + x[0].slice(1) + ' bir ' + trDir(x[1]) + '. ' + x[2] };
 });
 turEkle('s4Uretim', 'SB.4.5.2', function (r) {
   const x = r.pick(SB_URETIM), y = tekilAl(r.shuffle(SB_URETIM.filter(function (u) { return u[0] !== x[0]; })).map(function (u) { return u[0]; }), 3);
@@ -178,7 +178,7 @@ konu({ id: 's4-3-2', sinif: 4, ders: 'sos', birim: 2, ad: 'Yön bulma yöntemler
       r.shuffle([['kuzey', 'ana yön'], ['güney', 'ana yön'], ['doğu', 'ana yön'], ['batı', 'ana yön']]).slice(0, 3)
         .forEach(function (x) { l.push({ ad: x[0], grup: 0, neden: x[0].charAt(0).toLocaleUpperCase('tr') + x[0].slice(1) + ' bir ana yöndür.' }); });
       r.shuffle([['pusula', 'araç'], ['Kutup Yıldızı', 'işaret'], ['yosun', 'işaret'], ['karınca yuvası', 'işaret']]).slice(0, 3)
-        .forEach(function (x) { l.push({ ad: x[0], grup: 1, neden: x[0].charAt(0).toLocaleUpperCase('tr') + x[0].slice(1) + ' yön bulmaya yarayan bir ' + x[1] + 'tir.' }); });
+        .forEach(function (x) { l.push({ ad: x[0], grup: 1, neden: x[0].charAt(0).toLocaleUpperCase('tr') + x[0].slice(1) + ' yön bulmaya yarayan bir ' + trDir(x[1]) + '.' }); });
       return r.shuffle(l);
     };
     return [

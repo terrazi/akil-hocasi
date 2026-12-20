@@ -85,7 +85,7 @@ const DAVRANIS = [
 turEkle('tkoOzellik', 'T.O.3.9', function (r) {
   const x = r.pick(DAVRANIS), ad = r.pick(TR_ADLAR);
   const s = secenekKur(r, x[1], x[2]);
-  return { q: '"' + ad + ' ' + x[0] + '" Bu davranış ' + ad + '\'in hangi özelliğini gösterir?', gk: 'tko|' + x[0], opts: s.opts, ans: s.ans, why: 'Bu davranış ' + x[1] + ' olmanın bir göstergesidir.' };
+  return { q: '"' + ad + ' ' + x[0] + '" Bu davranış ' + ad + '\u2019' + trEk(ad, 'in') + ' hangi özelliğini gösterir?', gk: 'tko|' + x[0], opts: s.opts, ans: s.ans, why: 'Bu davranış ' + x[1] + ' olmanın bir göstergesidir.' };
 });
 turEkle('tkoDavranis', 'T.O.3.9', function (r) {
   const x = r.pick(DAVRANIS);

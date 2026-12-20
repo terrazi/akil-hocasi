@@ -125,8 +125,8 @@ svg text{font-family:var(--f-display);font-weight:700}
 .soru h3{font-size:22px;line-height:1.3}
 .soru .gorsel{background:var(--soft);border-radius:16px;padding:8px}
 .soru .gorsel svg{display:block;width:100%;height:auto;max-height:230px}
-.secenekler{display:grid;grid-template-columns:1fr 1fr;grid-gap:10px}
-.secenekler button{border:3px solid var(--line);background:var(--paper);border-radius:18px;padding:14px 10px;font-weight:800;font-size:22px;min-height:66px;box-shadow:0 4px 0 var(--line);font-family:var(--f-display)}
+.secenekler{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-gap:10px}
+.secenekler button{min-width:0;overflow-wrap:anywhere;line-height:1.2;border:3px solid var(--line);background:var(--paper);border-radius:18px;padding:14px 10px;font-weight:800;font-size:22px;min-height:66px;box-shadow:0 4px 0 var(--line);font-family:var(--f-display)}
 .secenekler button.uzun{font-size:17.5px}
 .secenekler button[aria-pressed="true"]{border-color:var(--blue);background:#E6F0FF;box-shadow:0 4px 0 var(--blue-d)}
 .say{font-family:var(--f-display);font-weight:800;color:var(--muted)}
@@ -184,7 +184,7 @@ svg text{font-family:var(--f-display);font-weight:700}
 .bolum-bas b{margin-left:8px;font-size:18.5px}
 #iz-yan>*+*{margin-top:12px}
 #iz-kontrol>*+*{margin-top:8px}
-.secenekler.tek{grid-template-columns:1fr}
+.secenekler.tek{grid-template-columns:minmax(0,1fr)}
 .secenekler button.dogru{border-color:var(--green);background:#D9F5E7;box-shadow:0 4px 0 var(--green-d)}
 .secenekler button.yanlis{border-color:var(--red);background:#FFE1DE;box-shadow:0 4px 0 var(--red-d)}
 .secenekler button[disabled]{cursor:default}
@@ -307,17 +307,17 @@ svg text{font-family:var(--f-display);font-weight:700}
 .esler .es{display:inline-flex;flex-direction:column;border:2.5px solid var(--blue-d);background:#E6F0FF;border-radius:14px;padding:4px;margin:4px}
 .esler i{display:block;width:24px;height:24px;border-radius:50%;background:var(--orange);border:2.5px solid #B85A00;margin:3px}
 .esler .es i{background:var(--blue);border-color:var(--blue-d)}
-.tc-izgara{display:grid;grid-template-columns:repeat(3,1fr);grid-gap:10px}
-.tc-kart{border:2.5px solid var(--line);border-radius:16px;padding:8px;text-align:center;background:#fff}
-.tc-kart b{display:block;font-family:var(--f-display);font-size:30px;font-weight:800;line-height:1.2}
+.tc-izgara{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-gap:10px}
+.tc-kart{border:2.5px solid var(--line);border-radius:16px;padding:8px;text-align:center;background:#fff;min-width:0}
+.tc-kart b{display:block;font-family:var(--f-display);font-size:30px;font-weight:800;line-height:1.2;overflow-wrap:anywhere}
 .tc-kart div{display:flex;margin-top:6px}
-.tc-kart button{flex:1;border:2.5px solid var(--line);background:var(--soft);font-weight:800;font-size:17px;padding:9px 2px;font-family:var(--f-display);min-height:44px}
+.tc-kart button{flex:1 1 0;min-width:0;border:2.5px solid var(--line);background:var(--soft);font-weight:800;font-size:17px;line-height:1.15;padding:9px 3px;font-family:var(--f-display);min-height:44px;white-space:normal;overflow-wrap:anywhere}
 .tc-kart button:first-child{border-radius:12px 0 0 12px;border-right-width:1.25px}
 .tc-kart button:last-child{border-radius:0 12px 12px 0;border-left-width:1.25px}
 .tc-kart button[data-d="tek"][aria-pressed="true"]{background:#FFE4C7;border-color:#B85A00;color:#7A3B00}
 .tc-kart button[data-d="cift"][aria-pressed="true"]{background:#D9E8FF;border-color:var(--blue-d);color:var(--blue-d)}
 .btn[disabled]{opacity:.45;cursor:default}
-@media (max-width:520px){.tc-izgara{grid-template-columns:repeat(2,1fr)}.tc-kart b{font-size:26px}}
+@media (max-width:520px){.tc-izgara{grid-template-columns:repeat(2,minmax(0,1fr))}.tc-kart b{font-size:26px}}
 
 /* ===== kabuk: giriş, ana ekran, ders sayfası, yönetici paneli ===== */
 .simge{width:64px;height:64px;border-radius:50%;flex:none;display:block;box-shadow:0 4px 0 #9EC0F5;background:#DCEAFF}
@@ -452,12 +452,13 @@ svg text{font-family:var(--f-display);font-weight:700}
 .tus-takimi button{border:3px solid var(--line);background:#fff;border-radius:16px;font-family:var(--f-display);font-size:26px;font-weight:800;min-height:56px;box-shadow:0 4px 0 var(--line)}
 .tus-takimi button:active{transform:translateY(3px);box-shadow:0 1px 0 var(--line)}
 .tus-takimi button.sil{background:var(--soft);font-size:22px}
-.tc-izgara.genis{grid-template-columns:repeat(2,1fr)}
+.tc-izgara.genis{grid-template-columns:repeat(2,minmax(0,1fr))}
 .tc-kart b.kucuk{font-size:19px;line-height:1.25;padding:4px 0}
 .tc-kart button[aria-pressed="true"]{background:#D9E8FF;border-color:var(--blue-d);color:var(--blue-d)}
 .tc-kart>div{display:flex}
 .tc-kart>div button+button{border-left-width:1.25px}
 .tc-kart>div button:not(:first-child):not(:last-child){border-radius:0}
+@media (max-width:520px){.tc-izgara.genis{grid-template-columns:minmax(0,1fr)}.tc-kart button{font-size:16px}}
 .esle{display:grid;grid-template-columns:1fr 1fr;grid-gap:14px}
 .esle>div>*+*{margin-top:8px}
 .esle button{display:flex;align-items:center;width:100%;text-align:left;border:3px solid var(--line);background:#fff;border-radius:16px;padding:8px 10px;font-weight:800;font-size:17px;min-height:54px;box-shadow:0 4px 0 var(--line);font-family:var(--f-body)}
@@ -1227,6 +1228,9 @@ svg text{font-family:var(--f-display);font-weight:700}
 .ar-harf{font-size:120px;line-height:1.25}
 .arapca{font-size:1.9em}
 .ar{overflow-wrap:anywhere}
+/* Anlatım balonunda Arapça bir bütün olarak kalır: ortadan bölünmez, satır yüksekliği harekelere yetecek kadar açıktır */
+.balon .ar{display:inline-block;font-size:2.2em;line-height:1.7;vertical-align:middle;max-width:100%;margin:2px 3px;white-space:nowrap}
+.balon .ar.uz{white-space:normal}
 .bls-sik .bls-yazi{display:flex;align-items:center;justify-content:center;min-height:68px;font-size:34px;font-weight:800;color:#17365d;padding:4px 10px}
 .bls-metin{margin:0 0 10px;font-size:19px;font-weight:700;color:#17365d;line-height:1.45;text-align:center}
 
@@ -1797,6 +1801,8 @@ function ekUlesme(n) { const s = sonSes(n); return (s.unluBiter ? 'ş' : '') + g
 function ekIyelik(n) { const s = sonSes(n); return (s.unluBiter ? 's' : '') + dar(s); }
 /* "-dir / -tir": 45'tir (kırk beştir), 200'dür (iki yüzdür) */
 function ekBildirme(n) { const s = sonSes(n); return (s.sert ? 't' : 'd') + dar(s) + 'r'; }
+/* iyelik + belirtme: 5’ini, 3’ünü, 6’sını, 2’sini, 10’unu (kesirde payda: 3/4’ünü) */
+function ekIyelikBel(n) { const s = sonSes(n), v = dar(s); return (s.unluBiter ? 's' : '') + v + 'n' + v; }
 /* Sayıyı ekiyle birlikte yazar: ekli(50, ekUlesme) → "50'şer" */
 function ekli(n, ek) { return n + '\u2019' + ek(n); }
 /* Eski kullanım: "2'nin", "4'ün" ... (tek basamaklı sayılar için) */
@@ -2737,7 +2743,10 @@ function arSoruSes(t) {
     function (m, ar, sonek) {
       const sade = String(ar).replace(/[\u064B-\u0652\u0670\s]/g, '');
       const cokKelime = /[ \u00A0]/.test(String(ar).trim());
-      const tur = sonek ? AR_SONEK[sonek] : cokKelime ? 'yazı' : (sade.length <= 1 ? 'harf' : sade.length <= 3 ? 'hece' : 'kelime');
+      /* harekesiz tek harf: harf. Hareke, şedde, cezm ya da tenvin taşıyan en çok iki harflik yazı: hece (harf değil). Daha uzun: kelime. */
+      const harekeli = /[\u064B-\u0652\u0670]/.test(String(ar));
+      const kelimeMi = typeof AR_KELIME !== 'undefined' && AR_KELIME && AR_KELIME.some(function (x) { return x[0] === String(ar); });   /* anlamlı sözcük: iki harfli olsa da kelime */
+      const tur = sonek ? AR_SONEK[sonek] : cokKelime ? 'yazı' : kelimeMi ? 'kelime' : (!harekeli ? (sade.length <= 1 ? 'harf' : 'kelime') : sade.length <= 2 ? 'hece' : 'kelime');
       return 'ekrandaki ' + tur;
     });
   s = s.replace(/(\S+l[iıuü])\s+ekrandaki\s+(\S+)/g, function (m, sifat, tur) {   /* "Şeddeli ekrandaki hece" → "ekrandaki şeddeli hece" */
@@ -2898,10 +2907,13 @@ function arLatinCevir(t) {
   }
   return out ? out + s.slice(son) : s;
 }
+/* Dar ekranda uzun seçenekler (14+ harf) tek sütunda dizilir: iki sütunda taşıyor ve harfler kesiliyordu */
+function seceneklerTek(q) { return !!q.uzun || (window.innerWidth < 640 && (q.opts || []).some(function (o) { return String(o).replace(/<[^>]*>/g, '').length > 13; })); }
 /* güvenli HTML + kesirler alt alta */
 function ksr(t) {
   return esc(t).replace(/(\d+)\/(\d+)/g, '<span class="kesir"><i>$1</i><i>$2</i></span>')
-    .replace(new RegExp(AR_RE.source, 'g'), '<span class="ar">$&</span>');   /* Arap harfleri büyük puntoyla ve sağdan sola */
+    .replace(new RegExp(AR_YALNIZ_ISARET.source, 'g'), '\u0640$1')                  /* tek başına işaret: tatvil üzerinde görünsün */
+    .replace(new RegExp(AR_RE.source, 'g'), function (m) { return '<span class="ar' + (m.replace(/[\u064B-\u065F\u0670\u06D6-\u06ED]/g, '').length > 13 ? ' uz' : '') + '">' + m + '</span>'; });   /* Arap harfleri büyük puntoyla ve sağdan sola; kısa öbek ortadan bölünmez (.uz: uzun, bölünebilir) */
 }
 function esc(t) { return String(t).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
 
@@ -3121,7 +3133,19 @@ function levha(p, x, y, u) {
   svgEl('path', { d: d, stroke: RB.y[1], 'stroke-width': Math.max(0.6, u * 0.07), fill: 'none', opacity: 0.75 }, g);
   return g;
 }
-function yazi(p, x, y, t, boy, renk, hiza) { return svgEl('text', { x: x, y: y, 'font-size': boy, fill: renk || '#22305A', 'text-anchor': hiza || 'middle' }, p, t); }
+/* Tek başına yazılan durak/okuma işareti (ۖ ۗ ۘ ۚ …) harfsiz kalınca küçücük ve satırın üstünde görünür; tatvil (ـ) üzerine konup büyütülür. */
+const AR_YALNIZ_ISARET = /(?<![\u0621-\u064A\u0671-\u06D5\u064B-\u065F\u0670\u06D6-\u06ED\u0640])([\u06D6-\u06DC\u06DF-\u06E4\u06E7\u06E8\u06EA-\u06ED])/g;
+function yazi(p, x, y, t, boy, renk, hiza) {
+  const e = svgEl('text', { x: x, y: y, 'font-size': boy, fill: renk || '#22305A', 'text-anchor': hiza || 'middle' }, p);
+  if (typeof t === 'string' && new RegExp(AR_YALNIZ_ISARET.source).test(t)) {
+    t.split(new RegExp(AR_YALNIZ_ISARET.source, 'g')).forEach(function (par, i) {
+      if (!par) return;
+      if (i % 2) svgEl('tspan', { 'font-size': Math.round(boy * 1.5), style: 'font-family:Amiri,serif;font-weight:400' }, e, '\u0640' + par + ' ');
+      else e.appendChild(document.createTextNode(par));
+    });
+  } else if (t !== undefined) e.textContent = t;
+  return e;
+}
 /* Sayıyı bloklarla çizer; hepsi aynı ölçekte (u = 10). sabit: tuval yüksekliği değişmesin (etkinlik ekranı) */
 function bloklariCiz(svg, k, sabit) {
   while (svg.firstChild) svg.removeChild(svg.firstChild);
@@ -3699,7 +3723,7 @@ const Oy = {
     else if (q.svg) { const svg = $('#iz-sahne'); while (svg.firstChild) svg.removeChild(svg.firstChild); const tmp = document.createElement('div'); tmp.innerHTML = q.svg; const ic = tmp.querySelector('svg'); if (ic) { ic.setAttribute('x', 70); ic.setAttribute('y', 20); ic.setAttribute('width', 500); ic.setAttribute('height', 320); ic.setAttribute('preserveAspectRatio', 'xMidYMid meet'); svg.appendChild(ic); } }
     $('#iz-balon').innerHTML = '<small>' + kar.ad + ' soruyor</small>' + ksr(q.q);
     Ses.soyle('Anladın mı? ' + arSoruSes(q.ses || q.q)); tepki($('#iz-anlatici')); $('#iz-anlatici').classList.add('soruyor');
-    const kutu = $('#iz-secenek'); kutu.hidden = false; kutu.className = 'secenekler' + (q.uzun ? ' tek' : '');
+    const kutu = $('#iz-secenek'); kutu.hidden = false; kutu.className = 'secenekler' + (seceneklerTek(q) ? ' tek' : '');
     kutu.innerHTML = q.opts.map(function (o, k) { return '<button data-o="' + k + '"' + (q.uzun ? ' class="uzun"' : '') + '>' + ksr(o) + '</button>'; }).join('');
     $('#iz-geri').hidden = true; $('#iz-soru-dugme').hidden = true; $('#iz-kontrol').hidden = true;
     kutu.onclick = function (e) {
@@ -3804,7 +3828,7 @@ const Test = {
     if (q.blok) { g.innerHTML = '<svg viewBox="0 0 556 224" role="img" aria-label="Bloklarla gösterilen sayı"></svg>'; bloklariCiz(g.firstChild, q.blok); }
     else if (q.metin) g.innerHTML = okumaHtml(q.metin, q.metinBaslik);
     else if (q.svg) g.innerHTML = q.svg;
-    const kutu = $('#ts-secenek'); kutu.className = 'secenekler' + (q.uzun ? ' tek' : '');
+    const kutu = $('#ts-secenek'); kutu.className = 'secenekler' + (seceneklerTek(q) ? ' tek' : '');
     kutu.innerHTML = q.opts.map(function (o, k) { return '<button data-o="' + k + '" aria-pressed="' + (self.cevap[self.i] === k) + '"' + (q.uzun ? ' class="uzun"' : '') + '>' + ksr(o) + '</button>'; }).join('');
     const b = $('#ts-ileri'); b.disabled = this.cevap[this.i] === undefined; b.textContent = this.i === n - 1 ? (D.sinav ? 'Sınavı bitir' : 'Testi bitir') : 'Sonraki soru';
     Ses.soyle(arSoruSes(q.ses || q.q));                              /* soruda Arapça yazı seslendirilmez: cevabı vermiş olur */
@@ -4013,6 +4037,9 @@ function satirBol(t, harf, satir) {
 /* w genişliğine sığacak biçimde (gerekirse iki satır, gerekirse küçülterek) ortalanmış yazı çizer */
 function metinCiz(n, x, y, t, boy, w, renk, enCokSatir) {
   t = String(t); let b = boy, l = [t];
+  /* yalnız Arapça yazı: Latin yazı gibi karakter sayısıyla değil, gerçek ölçüsüyle kutuya sığdırılır (hareke ve inen harfler taşmasın) */
+  if (typeof arSigdir === 'function' && /[\u0600-\u06FF]/.test(t) && /^[\s\u0600-\u06FF\u200c\u200f\u00b7]+$/.test(t))
+    { arSigdir(n, t, x, y, w, boy * 2.1, boy * 1.9, { fill: renk || '#22305A' }); return boy; }
   const sigar = function (b_, l_) { return Math.max.apply(null, l_.map(function (s) { return s.length; })) * b_ * HARF_EN <= w; };
   if (!sigar(b, l)) {
     const ms = enCokSatir || 2;
@@ -4027,6 +4054,15 @@ function metinCiz(n, x, y, t, boy, w, renk, enCokSatir) {
 function kutuCiz(n, x, y, w, h, renk, metin, boy, satir) {
   const r = typeof renk === 'string' ? RENK[renk] : renk;
   svgEl('rect', { x: x - w / 2, y: y - h / 2, width: w, height: h, rx: Math.min(16, h / 2.4), fill: r[0], stroke: r[1], 'stroke-width': 2.5 }, n);
+  const lm = typeof metin === 'string' ? /^([\u06D6-\u06DC\u06DF-\u06E4\u06E7\u06E8\u06EA-\u06ED])\s*([\s\S]*)$/.exec(metin) : null;
+  if (lm && typeof arSigdir === 'function') {
+    /* satır tek başına bir durak/okuma işaretiyle başlıyorsa işaret, solda yuvarlak içinde büyük gösterilir; açıklama kalan yere yazılır */
+    const rr = h * 0.4, cx = x - w / 2 + h * 0.56;
+    svgEl('circle', { cx: cx, cy: y, r: rr, fill: '#FFFFFF', stroke: r[1], 'stroke-width': 1.6 }, n);
+    arSigdir(n, lm[1], cx, y, rr * 1.35, rr * 1.35, 400, { fill: '#22305A' });   /* yalnız işaretin kendisi ölçülüp daireyi dolduracak kadar büyütülür */
+    metinCiz(n, x + h * 0.55, y, lm[2], boy || 20, w - 18 - h * 1.1, r[1] === '#22305A' ? '#22305A' : r[1], satir);
+    return;
+  }
   if (metin !== undefined && metin !== null && metin !== '') metinCiz(n, x, y, metin, boy || 20, w - 18, r[1] === '#22305A' ? '#22305A' : r[1], satir);
 }
 function sKutu(S, x, y, w, h, renk, metin, boy, satir) { return S.e(x, y, function (n) { kutuCiz(n, 0, 0, w, h, renk, metin, boy, satir); }); }
@@ -4038,6 +4074,40 @@ function sOk(S, x1, y1, x2, y2, renk) {
   });
 }
 function sBaslik(S, t) { return S.e(320, 40, function (n) { metinCiz(n, 0, 0, t, 27, 600, '#22305A', 1); }); }
+/* ---------- Arapça yazıyı kutuya ÖLÇEREK sığdırma ----------
+   Amiri fontunda harfler çizgi üstüne ve altına çok taşar (ج ز ظ aşağı, hareke yukarı). Harf sayısına bakan tahmin yetmediği için
+   yazının gerçek mürekkep sınırı (canvas ölçümü) alınır; punto kutuya sığacak kadar küçültülür, yazı kutunun tam ortasına konur. */
+const AR_REF = 100, AR_OLC_ONBELLEK = {}, AR_BEKLEYEN = [];
+const AR_ORN = '\u0627\u0628\u062c', AR_YAZI = '700 ' + AR_REF + 'px Amiri';   /* yazı tipi unicode-range ile bölünmüş: yüklemek/denetlemek için Arapça örnek metin şart */
+/* sahnedeki yazı kalın Amiri (svg text kuralı yazı tipini CSS'ten alır) */
+function arFontHazir() { try { return !document.fonts || document.fonts.check(AR_YAZI, AR_ORN); } catch (e) { return true; } }
+function arOlc(metin) {
+  const an = String(metin);
+  if (AR_OLC_ONBELLEK[an]) return AR_OLC_ONBELLEK[an];
+  const c = (arOlc.c = arOlc.c || document.createElement('canvas').getContext('2d'));
+  c.font = AR_YAZI; c.direction = 'rtl'; c.textAlign = 'center'; c.textBaseline = 'alphabetic';
+  const m = c.measureText(an), o = { a: m.actualBoundingBoxAscent, d: m.actualBoundingBoxDescent, l: m.actualBoundingBoxLeft, r: m.actualBoundingBoxRight };
+  if (arFontHazir()) AR_OLC_ONBELLEK[an] = o;                      /* font yüklenmeden ölçülen değer saklanmaz */
+  return o;
+}
+function arYerlestir(t, metin, cx, cy, w, h, enBuyuk) {
+  const o = arOlc(metin), iw = Math.max(1, o.l + o.r), ih = Math.max(1, o.a + o.d);
+  const olcek = Math.min(w / iw, h / ih, (enBuyuk || 400) / AR_REF), s = Math.max(8 / AR_REF, olcek);
+  t.setAttribute('font-size', (AR_REF * s).toFixed(1));
+  t.setAttribute('x', (cx - (o.r - o.l) / 2 * s).toFixed(1));
+  t.setAttribute('y', (cy + (o.a - o.d) / 2 * s).toFixed(1));
+}
+if (typeof document !== 'undefined' && document.fonts && document.fonts.load) { try { document.fonts.load(AR_YAZI, AR_ORN); } catch (e) {} }   /* sahne açılmadan yazı tipini hazırla */
+/* nd içine, (cx,cy) merkezli ve w x h kutuya sığan Arapça yazı koyar; en büyük punto: enBuyuk */
+function arSigdir(nd, metin, cx, cy, w, h, enBuyuk, ek) {
+  const t = svgEl('text', Object.assign({ direction: 'rtl', 'text-anchor': 'middle', style: 'font-family:Amiri,serif;font-weight:700' }, ek || {}), nd, metin);
+  arYerlestir(t, metin, cx, cy, w, h, enBuyuk);
+  if (!arFontHazir()) {
+    AR_BEKLEYEN.push([t, metin, cx, cy, w, h, enBuyuk]);
+    if (AR_BEKLEYEN.length === 1 && document.fonts && document.fonts.load) document.fonts.load(AR_YAZI, AR_ORN).then(function () { AR_BEKLEYEN.splice(0).forEach(function (x) { arYerlestir.apply(null, x); }); });
+  }
+  return t;
+}
 /* resimli döşeme: üstte emoji, altında etiket */
 function sDoseme(S, x, y, w, h, renk, em, etiket, emBoy) {
   return S.e(x, y, function (n) {
@@ -4063,10 +4133,12 @@ function sDoseme(S, x, y, w, h, renk, em, etiket, emBoy) {
         fill: '#FFFFFF', stroke: 'rgba(34,48,90,0.12)', 'stroke-width': 1 }, n);
       svgEl('image', { x: -ib / 2, y: my - ib / 2, width: ib, height: ib,
         preserveAspectRatio: 'xMidYMid meet', href: 'data:image/webp;base64,' + foto }, n);
+    } else if (em && arap) {
+      /* etiket varsa harf, etiketin üstündeki boşluğa; yoksa kutunun tamamına ölçülerek sığdırılır */
+      const ust = -h / 2 + 8, alt = etiket ? h * 0.3 - 24 : h / 2 - 8;
+      arSigdir(n, em, 0, (ust + alt) / 2, w - 16, alt - ust, emBoy || 400);
     } else if (em) {
-      svgEl('text', Object.assign({ x: 0, 'font-size': eb, 'text-anchor': 'middle' },
-        arap ? { y: (etiket ? -h * 0.15 : 0), 'dominant-baseline': 'central', 'font-family': 'Amiri, serif', direction: 'rtl' }
-             : { y: (etiket ? -h * 0.12 : 0) + eb * 0.36 }), n, em);
+      svgEl('text', { x: 0, 'font-size': eb, 'text-anchor': 'middle', y: (etiket ? -h * 0.12 : 0) + eb * 0.36 }, n, em);
     }
     if (etiket) metinCiz(n, 0, em ? h * 0.3 : 0, etiket, em ? 17 : 20, w - 12, '#22305A', 2);
   });
@@ -4090,8 +4162,7 @@ function sArapHarf(b, baslik, ogeler, serit) {
         const punto = Math.max(22, Math.min(164, (kw - 36) / (hs * 0.58)));
         buyuk = S.e(320, yB, function (nd) {
           kutuCiz(nd, 0, 0, kw, 206, RENK_SIRA[sira % 6]);
-          svgEl('text', { x: 0, y: punto * 0.24, 'font-size': punto, 'font-family': 'Amiri, serif', direction: 'rtl',
-            'text-anchor': 'middle', 'dominant-baseline': 'central', fill: '#15224A' }, nd, o[1]);
+          arSigdir(nd, o[1], 0, 0, kw - 40, 206 - 34, 164, { fill: '#15224A' });
         });
         ad = S.e(320, yB + 122, function (nd) { metinCiz(nd, 0, 0, o[2] || '', 29, 320, '#22305A', 1); });
         i++;
@@ -4230,7 +4301,7 @@ function DeneSecim(uret) {
     sifirla: function () { this.secim = null; },
     ciz: function () {
       const g = this.g[this.tur], self = this;
-      $('#dn-alan').innerHTML = '<div class="hedef">' + gorselHtml(g.gorsel) + '<p class="dn-soru">' + ksr(g.soru) + '</p></div><div class="secenekler' + (g.uzun ? ' tek' : '') + '">' + g.secenekler.map(function (s, i) { return '<button data-sc="' + i + '" aria-pressed="' + (self.secim === i) + '"' + (g.uzun ? ' class="uzun"' : '') + '>' + ksr(s) + '</button>'; }).join('') + '</div>';
+      $('#dn-alan').innerHTML = '<div class="hedef">' + gorselHtml(g.gorsel) + '<p class="dn-soru">' + ksr(g.soru) + '</p></div><div class="secenekler' + (seceneklerTek({ uzun: g.uzun, opts: g.secenekler }) ? ' tek' : '') + '">' + g.secenekler.map(function (s, i) { return '<button data-sc="' + i + '" aria-pressed="' + (self.secim === i) + '"' + (g.uzun ? ' class="uzun"' : '') + '>' + ksr(s) + '</button>'; }).join('') + '</div>';
     },
     tikla: function (e) { const b = e.target.closest('[data-sc]'); if (!b || !$('#dn-sonraki').hidden) return; this.secim = +b.dataset.sc; $('#dn-geri').hidden = true; this.ciz(); },
     kontrol: function () {
@@ -4248,7 +4319,7 @@ function DeneSinifla(uret) {
     sifirla: function () { this.sec = {}; },
     ciz: function () {
       const g = this.g[this.tur], self = this;
-      $('#dn-alan').innerHTML = '<div class="tc-izgara' + (g.gruplar.length > 2 || g.genis ? ' genis' : '') + '">' + g.ogeler.map(function (o, i) {
+      $('#dn-alan').innerHTML = '<div class="tc-izgara' + (g.gruplar.length > 2 || g.genis || g.gruplar.some(function (ad) { return String(ad).length > 8; }) || g.ogeler.some(function (o) { return String(o.ad).length > 14; }) ? ' genis' : '') + '">' + g.ogeler.map(function (o, i) {
         return '<div class="tc-kart"><b' + (String(o.ad).length > 9 ? ' class="kucuk"' : '') + '>' + ksr(o.ad) + '</b><div>' + g.gruplar.map(function (ad, k) { return '<button data-og="' + i + '" data-gr="' + k + '" aria-pressed="' + (self.sec[i] === k) + '">' + esc(ad) + '</button>'; }).join('') + '</div></div>';
       }).join('') + '</div>';
     },
@@ -5655,7 +5726,7 @@ function trKarsilastir(a, b) {
 function soruDogruYanlis(ad, cikti, konuAdi, dogrular, yanlislar) {
   turEkle(ad, cikti, function (r) {
     if (r() < 0.55) { const d = r.pick(dogrular), s = secenekKur(r, d, yanlislar.map(function (y) { return y[0]; })); return { q: konuAdi + ' ile ilgili aşağıdakilerden hangisi doğrudur?', gk: 'd|' + d, opts: s.opts, ans: s.ans, why: d, uzun: true }; }
-    const y = r.pick(yanlislar), s = secenekKur(r, y[0], dogrular); return { q: konuAdi + ' ile ilgili aşağıdakilerden hangisi yanlıştır?', gk: 'y|' + y[0], opts: s.opts, ans: s.ans, why: 'Yanlış olan: "' + y[0] + '" Doğrusu: ' + y[1], uzun: true };
+    const y = r.pick(yanlislar), s = secenekKur(r, y[0], dogrular); return { q: konuAdi + ' ile ilgili aşağıdakilerden hangisi yanlıştır?', gk: 'y|' + y[0], opts: s.opts, ans: s.ans, why: 'Yanlış olan: \u201C' + y[0].replace(/"([^"]*)"/g, '\u2018$1\u2019') + '\u201D Doğrusu: ' + String(y[1]).replace(/^Doğrusu:?\s*/i, ''), uzun: true };
   });
 }
 /* Hazır soru listesi (soruListe gibi), isteğe bağlı kutulu metinle: [[soru, doğru, [yanlışlar], açıklama, kutuMetni?], ...] */
@@ -6023,11 +6094,15 @@ function trSertMi(s) { return 'fstkçşhp'.indexOf(s.toLocaleLowerCase('tr').sli
 function trUnluBiter(s) { return 'aeıioöuü'.indexOf(s.toLocaleLowerCase('tr').slice(-1)) >= 0; }
 /* tur: 'e' (yönelme: -a/-e/-ya/-ye), 'de' (bulunma), 'den' (ayrılma), 'in' (tamlayan), 'i' (belirtme) */
 /* "-dir" bildirme eki: ünlü uyumu + ünsüz benzeşmesi (sınıftır, bahçedir, okuldur, gözdür) */
+const TR_INCE_ISTISNA = ['saat', 'harf', 'hal', 'kalp', 'rol', 'gol', 'alkol', 'dikkat', 'ihtiyat', 'hakikat', 'meşgul'];   /* son ünlüsü kalın ama ek ince gelen sözcükler: saattir, harftir */
 function trDir(s) {
-  const u = trSonUnlu(s), unlu = { a: 'ı', 'ı': 'ı', o: 'u', u: 'u', e: 'i', 'i': 'i', 'ö': 'ü', 'ü': 'ü' }[u] || 'i';
+  const son = s.toLocaleLowerCase('tr').split(/\s+/).pop();
+  const u = TR_INCE_ISTISNA.indexOf(son) >= 0 ? 'e' : trSonUnlu(s), unlu = { a: 'ı', 'ı': 'ı', o: 'u', u: 'u', e: 'i', 'i': 'i', 'ö': 'ü', 'ü': 'ü' }[u] || 'i';
   const sonHarf = s.slice(-1).toLocaleLowerCase('tr'), unluBiter = 'aeıioöuü'.indexOf(sonHarf) >= 0;
   return s + (trSertMi(s) ? 't' : 'd') + (unluBiter ? '' : '') + unlu + 'r';
 }
+/* saat ekleri: 10.45’te (kırk beşte), 06.10’da (on’da), 09.00’da (dokuz’da) — ek, saatin son okunan sayısına göre gelir */
+function saatEk(h, m) { return ekBulunma(m === 0 ? h : m); }
 function trEk(s, tur) {
   const u = trSonUnlu(s), kalin = 'aıou'.indexOf(u) >= 0, duz = 'aeıi'.indexOf(u) >= 0, unlu = trUnluBiter(s), sert = trSertMi(s), dar = kalin ? (duz ? 'ı' : 'u') : (duz ? 'i' : 'ü');
   if (tur === 'e') return (unlu ? 'y' : '') + (kalin ? 'a' : 'e');
@@ -8603,7 +8678,7 @@ turEkle('fduCift', 'F.3.2.1', function (r) {
   const d = r.pick(DUYU), dogru = r.pick(DUYU_DURUM.filter(function (x) { return x[1] === d[0]; }));
   const yanlis = r.shuffle(DUYU_DURUM.filter(function (x) { return x[1] !== d[0]; })).slice(0, 3).map(function (x) { return x[0]; });
   const s = secenekKur(r, dogru[0], yanlis);
-  return { q: 'Hangisini ' + d[1] + 'imizle algılarız?', gk: 'fduc|' + dogru[0] + '|' + yanlis[0], opts: s.opts, ans: s.ans,
+  return { q: 'Hangisini ' + ({ göz: 'gözümüzle', kulak: 'kulağımızla', burun: 'burnumuzla', dil: 'dilimizle', deri: 'derimizle' }[d[1]] || d[1] + ' organımızla') + ' algılarız?', gk: 'fduc|' + dogru[0] + '|' + yanlis[0], opts: s.opts, ans: s.ans,
     why: '"' + dogru[0] + '" ' + d[0] + ' duyusuyla, yani ' + d[1] + ' organımızla algılanır.' };
 });
 
@@ -8856,7 +8931,7 @@ const SES_KAYNAK = [
   ['Kedi miyavlaması', 'doğal', '🐈'], ['At kişnemesi', 'doğal', '🐎'], ['Yaprak hışırtısı', 'doğal', '🍂'],
   ['Zil sesi', 'yapay', '🔔'], ['Davul sesi', 'yapay', '🥁'], ['Korna sesi', 'yapay', '📣'],
   ['Telefon zili', 'yapay', '📞'], ['Radyo sesi', 'yapay', '📻'], ['Flüt sesi', 'yapay', '🎶'],
-  ['Matkap sesi', 'yapay', '🔧'], ['Saat tiktakı', 'yapay', '⏰'], ['Araba motoru', 'yapay', '🚙'],
+  ['Matkap sesi', 'yapay', '🔧'], ['Saat tıkırtısı', 'yapay', '⏰'], ['Araba motoru', 'yapay', '🚙'],
   ['Süpürge sesi', 'yapay', '🧹'], ['Piyano sesi', 'yapay', '🎹'], ['Okul zili', 'yapay', '🏫']
 ];
 /* [cisim, ışığı geçirir mi: 'saydam'|'yarı saydam'|'opak'] */
@@ -9076,7 +9151,7 @@ const CEVRE_DAVRANIS = [
 
 turEkle('fcGrup', 'F.3.6.1', function (r) {
   const x = r.pick(CANLI), s = secenekKur(r, x[1], ['bitki', 'hayvan', 'insan', 'mantar'].filter(function (y) { return y !== x[1]; }).slice(0, 3));
-  return { q: x[3] + ' ' + x[0] + ' hangi canlı grubundadır?', gk: 'fcg|' + x[0], opts: s.opts, ans: s.ans, why: x[0] + ' bir ' + x[1] + 'dir.' };
+  return { q: x[3] + ' ' + x[0] + ' hangi canlı grubundadır?', gk: 'fcg|' + x[0], opts: s.opts, ans: s.ans, why: x[0] + ' bir ' + trDir(x[1]) + '.' };
 });
 turEkle('fcYer', 'F.3.6.1', function (r) {
   const x = r.pick(CANLI), s = secenekKur(r, x[2], ['karada', 'suda', 'havada'].filter(function (y) { return y !== x[2]; }));
@@ -9212,8 +9287,8 @@ turEkle('fcGrupCift', 'F.3.6.1', function (r) {
   const dogru = r.pick(CANLI.filter(function (x) { return x[1] === grup; }));
   const yanlis = r.shuffle(CANLI.filter(function (x) { return x[1] !== grup && x[1] !== 'insan'; })).slice(0, 3).map(function (x) { return x[0]; });
   const s = secenekKur(r, dogru[0], yanlis);
-  return { q: 'Hangisi bir ' + grup + 'dir?', gk: 'fcgc|' + dogru[0] + '|' + yanlis[0], opts: s.opts, ans: s.ans,
-    why: dogru[3] + ' ' + dogru[0] + ' bir ' + grup + 'dir.' };
+  return { q: 'Hangisi bir ' + trDir(grup) + '?', gk: 'fcgc|' + dogru[0] + '|' + yanlis[0], opts: s.opts, ans: s.ans,
+    why: dogru[3] + ' ' + dogru[0] + ' bir ' + trDir(grup) + '.' };
 });
 turEkle('fcYerCift', 'F.3.6.2', function (r) {
   const yer = r.pick(['karada', 'suda', 'havada']);
@@ -11596,7 +11671,7 @@ turEkle('f4Iletken', 'FEN.4.7.2', function (r) {
   const y = tekilAl(r.shuffle(ILETKEN.filter(function (i) { return i[1] !== x[1]; })).map(function (i) { return i[0]; }), 3);
   const s = secenekKur(r, x[0], y);
   return { q: 'Hangisi elektriği ' + (ilet ? 'İLETİR' : 'İLETMEZ') + '?', gk: 'f4il|' + x[0] + '|' + y[0], opts: s.opts, ans: s.ans,
-    why: x[0].charAt(0).toLocaleUpperCase('tr') + x[0].slice(1) + ' bir ' + x[1] + 'dır. ' + (ilet ? 'Metaller ve su elektriği iletir.' : 'Plastik, tahta, cam ve kumaş elektriği iletmez.') };
+    why: x[0].charAt(0).toLocaleUpperCase('tr') + x[0].slice(1) + ' bir ' + trDir(x[1]) + '. ' + (ilet ? 'Metaller ve su elektriği iletir.' : 'Plastik, tahta, cam ve kumaş elektriği iletmez.') };
 });
 soruDogruYanlis('f4Dy2', 'FEN.4.4.1', 'Madde, ışık, çevre ve elektrik',
   ['Maddeler katı, sıvı ve gaz hâlde bulunur.', 'Buzun erimesi katıdan sıvıya geçiştir.', 'LED lambalar az enerjiyle çok ışık verir.',
@@ -11748,7 +11823,7 @@ konu({ id: 'f4-7-1', sinif: 4, ders: 'fen', birim: 6, ad: 'Basit elektrik devrel
     const tur = function () {
       const l = [];
       ['iletken', 'yalıtkan'].forEach(function (k, i) {
-        r.shuffle(ILETKEN.filter(function (x) { return x[1] === k; })).slice(0, 3).forEach(function (x) { l.push({ ad: x[0], grup: i, neden: x[0] + ' bir ' + k + 'dır.' }); });
+        r.shuffle(ILETKEN.filter(function (x) { return x[1] === k; })).slice(0, 3).forEach(function (x) { l.push({ ad: x[0], grup: i, neden: x[0] + ' bir ' + trDir(k) + '.' }); });
       });
       return r.shuffle(l);
     };
@@ -12317,7 +12392,7 @@ const F4_AYDINLATMA = [
   ['meşale', 'en eski aydınlatma aracıdır', 'Ateşle aydınlatma en eski yöntemdir.'],
   ['mum', 'eriyen bir fitille yanar', 'Elektrikten önce yaygın kullanılırdı.'],
   ['gaz lambası', 'gazyağıyla yanar', 'Elektrik gelmeden önce evleri aydınlatırdı.'],
-  ['ampul', 'elektrikle ışık verir', 'Edison\u2019ın geliştirdiği ampul aydınlatmayı değiştirdi.'],
+  ['ampul', 'elektrikle ışık verir', 'Edison\u2019un geliştirdiği ampul aydınlatmayı değiştirdi.'],
   ['floresan lamba', 'ampulden daha az enerji harcar', 'Uzun tüp biçimindedir.'],
   ['LED lamba', 'en az enerjiyle en çok ışığı verir', 'Bugün en verimli aydınlatma aracıdır.']
 ];
@@ -13950,11 +14025,11 @@ konu({ id: 'h3-1-2', sinif: 3, ders: 'hay', birim: 0, ad: 'Okulda ve sınıfta k
 
 /* ---------- h3-2-1 Ailemiz ve ev içindeki rollerimiz ---------- */
 const AILE_UYE = [
-  ['anne', 'çocuklarını büyüten, ailesine bakan kadın'], ['baba', 'çocuklarını büyüten, ailesine bakan erkek'],
-  ['kardeş', 'aynı anne babadan olan çocuklardan her biri'], ['abla', 'kendisinden küçük kardeşi olan kız'], ['ağabey', 'kendisinden küçük kardeşi olan erkek'],
-  ['dede', 'annemizin ya da babamızın babası'], ['nine', 'annemizin ya da babamızın annesi'],
-  ['teyze', 'annemizin kız kardeşi'], ['dayı', 'annemizin erkek kardeşi'], ['hala', 'babamızın kız kardeşi'], ['amca', 'babamızın erkek kardeşi'],
-  ['kuzen', 'teyze, dayı, hala ya da amcamızın çocuğu'], ['yeğen', 'kardeşimizin çocuğu']
+  ['anne', 'çocuklarını büyüten, ailesine bakan kadın', 'çocuklarını büyüten, ailesine bakan kadına'], ['baba', 'çocuklarını büyüten, ailesine bakan erkek', 'çocuklarını büyüten, ailesine bakan erkeğe'],
+  ['kardeş', 'aynı anne babadan olan çocuklardan her biri', 'aynı anne babadan olan çocuklardan her birine'], ['abla', 'kendisinden küçük kardeşi olan kız', 'kendisinden küçük kardeşi olan kıza'], ['ağabey', 'kendisinden küçük kardeşi olan erkek', 'kendisinden küçük kardeşi olan erkeğe'],
+  ['dede', 'annemizin ya da babamızın babası', 'annemizin ya da babamızın babasına'], ['nine', 'annemizin ya da babamızın annesi', 'annemizin ya da babamızın annesine'],
+  ['teyze', 'annemizin kız kardeşi', 'annemizin kız kardeşine'], ['dayı', 'annemizin erkek kardeşi', 'annemizin erkek kardeşine'], ['hala', 'babamızın kız kardeşi', 'babamızın kız kardeşine'], ['amca', 'babamızın erkek kardeşi', 'babamızın erkek kardeşine'],
+  ['kuzen', 'teyze, dayı, hala ya da amcamızın çocuğu', 'teyze, dayı, hala ya da amcamızın çocuğuna'], ['yeğen', 'kardeşimizin çocuğu', 'kardeşimizin çocuğuna']
 ];
 const EV_GOREV = [
   ['sofrayı kurmak', 'yemekten önce tabak ve çatalları yerleştirmek'],
@@ -13970,7 +14045,7 @@ const EV_GOREV = [
 ];
 turEkle('haUye', 'HB.3.2.1', function (r) {
   const x = r.pick(AILE_UYE), s = secenekKur(r, x[0], r.shuffle(AILE_UYE.filter(function (y) { return y !== x; })).slice(0, 3).map(function (y) { return y[0]; }));
-  return { q: 'Ailemizde ' + x[1] + ' kimdir?', gk: 'hau|' + x[0], opts: s.opts, ans: s.ans, why: x[1].charAt(0).toLocaleUpperCase('tr') + x[1].slice(1) + 'ne "' + x[0] + '" denir.' };
+  return { q: 'Ailemizde ' + x[1] + ' kimdir?', gk: 'hau|' + x[0], opts: s.opts, ans: s.ans, why: x[2].charAt(0).toLocaleUpperCase('tr') + x[2].slice(1) + ' "' + x[0] + '" denir.' };
 });
 turEkle('haKim', 'HB.3.2.1', function (r) {
   const x = r.pick(AILE_UYE), s = secenekKur(r, x[1], r.shuffle(AILE_UYE.filter(function (y) { return y !== x; })).slice(0, 3).map(function (y) { return y[1]; }));
@@ -14406,7 +14481,7 @@ const ATATURK = [
 ];
 turEkle('hbyTarih', 'HB.3.5.3', function (r) {
   const x = r.pick(BAYRAM), s = secenekKur(r, x[1], r.shuffle(BAYRAM.filter(function (y) { return y !== x; })).slice(0, 3).map(function (y) { return y[1]; }));
-  return { q: '"' + x[0] + '" hangi olayı kutlar?', gk: 'hby|' + x[0], opts: s.opts, ans: s.ans, why: x[0] + ', ' + x[1] + 'dür (' + x[2] + '). ' + x[3] };
+  return { q: '"' + x[0] + '" hangi olayı kutlar?', gk: 'hby|' + x[0], opts: s.opts, ans: s.ans, why: x[0] + ', ' + trDir(x[1]) + ' (' + x[2] + '). ' + x[3] };
 });
 turEkle('hbyHangi', 'HB.3.5.3', function (r) {
   const x = r.pick(BAYRAM), s = secenekKur(r, x[0], r.shuffle(BAYRAM.filter(function (y) { return y !== x; })).slice(0, 3).map(function (y) { return y[0]; }));
@@ -14567,7 +14642,7 @@ const DOGA_KORUMA = [
 ];
 turEkle('hcGrup', 'HB.3.6.1', function (r) {
   const x = r.pick(CANLI_GRUP), s = secenekKur(r, x[2], tekilAl(r.shuffle(CANLI_GRUP.filter(function (y) { return y[2] !== x[2]; })).map(function (y) { return y[2]; }), 3));
-  return { q: '"' + x[0] + '" hangi canlı grubundadır?', gk: 'hc|' + x[0], opts: s.opts, ans: s.ans, why: x[0].charAt(0).toLocaleUpperCase('tr') + x[0].slice(1) + ' bir ' + x[1] + 'dir ve ' + x[2] + ' grubundadır.' };
+  return { q: '"' + x[0] + '" hangi canlı grubundadır?', gk: 'hc|' + x[0], opts: s.opts, ans: s.ans, why: x[0].charAt(0).toLocaleUpperCase('tr') + x[0].slice(1) + ' bir ' + trDir(x[1]) + ' ve ' + x[2] + ' grubundadır.' };
 });
 turEkle('hcTur', 'HB.3.6.1', function (r) {
   const bitkiMi = r() < 0.5, dogru = r.pick(CANLI_GRUP.filter(function (x) { return (x[1] === 'bitki') === bitkiMi; }))[0];
@@ -16151,15 +16226,15 @@ turEkle('hcCanliCift', 'HB.3.6.1', function (r) {
   const d = r.pick(CANLI_GRUP.filter(function (x) { return x[2] === g; }));
   const yanlis = r.shuffle(CANLI_GRUP.filter(function (x) { return x[2] !== g; })).slice(0, 3).map(function (x) { return x[0]; });
   const s = secenekKur(r, d[0], yanlis);
-  return { q: 'Hangisi bir ' + g + 'dir?', gk: 'hcc|' + d[0] + '|' + yanlis[0], opts: s.opts, ans: s.ans,
-    why: d[0].charAt(0).toLocaleUpperCase('tr') + d[0].slice(1) + ' bir ' + d[1] + 'dır ve ' + g + ' grubundadır.' };
+  return { q: 'Hangisi bir ' + trDir(g) + '?', gk: 'hcc|' + d[0] + '|' + yanlis[0], opts: s.opts, ans: s.ans,
+    why: d[0].charAt(0).toLocaleUpperCase('tr') + d[0].slice(1) + ' bir ' + trDir(d[1]) + ' ve ' + g + ' grubundadır.' };
 });
 turEkle('hcBitkiHayvan', 'HB.3.6.1', function (r) {
   const bitki = r() < 0.5, d = r.pick(CANLI_GRUP.filter(function (x) { return x[1] === (bitki ? 'bitki' : 'hayvan'); }));
   const yanlis = r.shuffle(CANLI_GRUP.filter(function (x) { return x[1] !== d[1]; })).slice(0, 3).map(function (x) { return x[0]; });
   const s = secenekKur(r, d[0], yanlis);
-  return { q: 'Hangisi bir ' + (bitki ? 'bitki' : 'hayvan') + 'dir?', gk: 'hbh|' + d[0] + '|' + yanlis[0], opts: s.opts, ans: s.ans,
-    why: d[0].charAt(0).toLocaleUpperCase('tr') + d[0].slice(1) + ' bir ' + d[1] + 'dir (' + d[2] + ').' };
+  return { q: 'Hangisi bir ' + (bitki ? 'bitkidir' : 'hayvandır') + '?', gk: 'hbh|' + d[0] + '|' + yanlis[0], opts: s.opts, ans: s.ans,
+    why: d[0].charAt(0).toLocaleUpperCase('tr') + d[0].slice(1) + ' bir ' + trDir(d[1]) + ' (' + d[2] + ').' };
 });
 turEkle('hdDavranisCift', 'HB.3.1.4', function (r) {
   const dogru = r() < 0.5;
@@ -18695,7 +18770,7 @@ turEkle('kHarekeOku', 'KUR.3.2.2', function (r) {
   const x = r.pick(AR_ORNEK), y = tekilAl(r.shuffle(AR_ORNEK.filter(function (h) { return h[1] !== x[1]; })).map(function (h) { return h[1]; }), 3);
   const s = secenekKur(r, x[1], y);
   return { q: '"' + x[0] + '" nasıl okunur?', gk: 'kho|' + x[1] + '|' + y[0], opts: s.opts, ans: s.ans,
-    why: x[0] + ' harfi ' + x[2] + ' harekesiyle "' + x[1] + '" diye okunur.' };
+    why: x[0] + ' hecesinde ' + x[2] + ' harekesi var; "' + x[1] + '" diye okunur.' };      /* harekeli yazı hecedir, harf değil */
 });
 turEkle('kHarekeAd', 'KUR.3.2.2', function (r) {
   const x = r.pick(AR_ORNEK), s = secenekKur(r, x[2], ['üstün', 'esre', 'ötre'].filter(function (h) { return h !== x[2]; }).concat(['cezm']).slice(0, 3));
@@ -18780,7 +18855,7 @@ konu({ id: 'k3-2-1', sinif: 3, ders: 'kur', birim: 1, ad: 'Harekeler: üstün, e
     return r.shuffle(AR_ORNEK).slice(0, 5).map(function (x) {
       const yanlis = tekilAl(r.shuffle(AR_ORNEK.filter(function (y) { return y[1] !== x[1]; })).map(function (y) { return y[1]; }), 3);
       const sec = r.shuffle([x[1]].concat(yanlis));
-      return { yonerge: 'Bu harf nasıl okunur?', soru: x[0], secenekler: sec, dogru: sec.indexOf(x[1]),
+      return { yonerge: 'Bu hece nasıl okunur?', soru: x[0], secenekler: sec, dogru: sec.indexOf(x[1]),
         ipucu: x[2] + ' harekesi var.', tebrik: x[0] + ' → "' + x[1] + '"' };
     });
   })
@@ -19125,7 +19200,7 @@ turEkle('kNokta', 'KUR.3.1.2', function (r) {
   const s = secenekKur(r, x[1], y);
   const h = AR_HARF.filter(function (a) { return a[0] === x[0]; })[0];
   return { q: x[0] + ' harfinin noktası nasıldır?', gk: 'knk|' + x[0], opts: s.opts, ans: s.ans,
-    why: (h ? h[1] + ' harfi' : 'Bu harf') + ' ' + x[1] + 'dır. Noktalar harfleri birbirinden ayırır.' };
+    why: (h ? h[1] + ' harfi' : 'Bu harf') + ' ' + trDir(x[1]) + '. Noktalar harfleri birbirinden ayırır.' };
 });
 turEkle('kKalin', 'KUR.4.2.1', function (r) {
   const x = r.pick(AR_KALIN), dogru = x[1] === 'kalın' ? 'kalın okunur' : 'ince okunur';
@@ -19202,7 +19277,7 @@ konu({ id: 'k3-1-2', sinif: 3, ders: 'kur', birim: 0, ad: 'Arap alfabesini tanı
       r.shuffle(AR_NOKTA.filter(function (n) { return n[1] === 'noktasız'; })).slice(0, 3)
         .forEach(function (x) { const h = AR_HARF.filter(function (a) { return a[0] === x[0]; })[0]; l.push({ ad: x[0] + ' (' + (h ? h[1] : '') + ')', grup: 0, neden: (h ? h[1] : 'Bu harf') + ' noktasızdır.' }); });
       r.shuffle(AR_NOKTA.filter(function (n) { return n[1] !== 'noktasız'; })).slice(0, 3)
-        .forEach(function (x) { const h = AR_HARF.filter(function (a) { return a[0] === x[0]; })[0]; l.push({ ad: x[0] + ' (' + (h ? h[1] : '') + ')', grup: 1, neden: (h ? h[1] : 'Bu harf') + ' ' + x[1] + 'dır.' }); });
+        .forEach(function (x) { const h = AR_HARF.filter(function (a) { return a[0] === x[0]; })[0]; l.push({ ad: x[0] + ' (' + (h ? h[1] : '') + ')', grup: 1, neden: (h ? h[1] : 'Bu harf') + ' ' + trDir(x[1]) + '.' }); });
       return r.shuffle(l);
     };
     return [
@@ -21544,9 +21619,9 @@ turEkle('orSekil', 'MAT.3.1.7', function (r) {
   const tipler = r.shuffle(['daire', 'kare', 'ucgen', 'yildiz']), renkler = r.shuffle(['mavi', 'turuncu', 'yesil', 'mor']), kalip = r.pick([[0, 1], [0, 1, 1], [0, 0, 1], [0, 1, 2], [0, 1, 0, 2]]), uz = r.int(kalip.length + 2, Math.min(8, kalip.length * 2 + 2));
   const dizi = []; for (let i = 0; i < uz; i++) dizi.push([tipler[kalip[i % kalip.length]], renkler[kalip[i % kalip.length]]]);
   const c = tipler[kalip[uz % kalip.length]], s = secenekKur(r, MK_SEKIL_AD[c], ['daire', 'kare', 'ucgen', 'yildiz'].filter(function (x) { return x !== c; }).map(function (x) { return MK_SEKIL_AD[x]; }));
-  const birim = kalip.map(function (k) { return MK_SEKIL_AD[tipler[k]].toLowerCase(); });
+  const birim = kalip.map(function (k) { return MK_SEKIL_AD[tipler[k]].toLocaleLowerCase('tr'); });
   return { q: 'Şekil örüntüsünde soru işaretinin yerine hangi şekil gelmelidir?', svg: orSekilSvg(dizi, true), gk: dizi.map(function (x) { return x[0].charAt(0); }).join(''), opts: s.opts, ans: s.ans, kanit: { dizi: dizi.map(function (x) { return x[0]; }), kalip: kalip.length },
-    why: 'Örüntüde "' + birim.join(', ') + '" bölümü tekrar ediyor. Sıradaki şekil ' + MK_SEKIL_AD[c].toLowerCase() + ' olur.' };
+    why: 'Örüntüde "' + birim.join(', ') + '" bölümü tekrar ediyor. Sıradaki şekil ' + MK_SEKIL_AD[c].toLocaleLowerCase('tr') + ' olur.' };
 });
 /* büyüyen şekil örüntüsü: adım adım kare kuleleri */
 function sBuyuyen(b, baslik) {
@@ -21772,7 +21847,7 @@ function sKesirDogru(b, baslik, payda, adimlar, serit) {
 const KY_NESNE = [['elma', 'elmayı', 'elmanın'], ['ekmek', 'ekmeği', 'ekmeğin'], ['pizza', 'pizzayı', 'pizzanın'], ['pasta', 'pastayı', 'pastanın'], ['kek', 'keki', 'kekin'], ['karpuz', 'karpuzu', 'karpuzun'], ['börek', 'böreği', 'böreğin']];
 const KY_AD = ['Elif', 'Can', 'Zeynep', 'Mert', 'Defne', 'Emir', 'Ada', 'Ali', 'Nil', 'Efe'];
 const KY_DURUM = [[2, 1, 'Yarım'], [4, 1, 'Çeyrek'], [4, 2, 'Yarım'], [2, 2, 'Bütün'], [4, 4, 'Bütün'], [4, 3, 'Üç çeyrek']];
-function kyNeden(v) { return v[0] === v[1] ? 'Şeklin bütün parçaları boyalıdır: bütün.' : 'Şekil ' + v[0] + ' eş parçaya bölünmüş, ' + v[1] + ' parçası boyalıdır: ' + (v[0] === 4 && v[1] === 2 ? 'iki çeyrek bir yarım eder.' : v[2].toLowerCase() + '.'); }
+function kyNeden(v) { return v[0] === v[1] ? 'Şeklin bütün parçaları boyalıdır: bütün.' : 'Şekil ' + v[0] + ' eş parçaya bölünmüş, ' + v[1] + ' parçası boyalıdır: ' + (v[0] === 4 && v[1] === 2 ? 'iki çeyrek bir yarım eder.' : v[2].toLocaleLowerCase('tr') + '.'); }
 turEkle('kyResim', 'MAT.3.1.9', function (r) {
   const tip = r.pick(['daire', 'kare', 'cubuk']), v = r.pick(KY_DURUM.concat([KY_DURUM[0], KY_DURUM[1]])), s = secenekKur(r, v[2], ['Yarım', 'Çeyrek', 'Bütün', 'Üç çeyrek'].filter(function (x) { return x !== v[2]; }));
   return { q: 'Şeklin boyalı kısmı aşağıdakilerden hangisidir?', svg: kesirSvg(tip, v[0], v[1]), gk: tip + v[0] + v[1], opts: s.opts, ans: s.ans, kanit: { payda: v[0], pay: v[1] }, why: kyNeden(v) };
@@ -21780,9 +21855,9 @@ turEkle('kyResim', 'MAT.3.1.9', function (r) {
 turEkle('kyGosterim', 'MAT.3.1.9', function (r) {
   const v = r.pick([['Yarım', '1/2', ['1/4', '2/1', '1/3']], ['Çeyrek', '1/4', ['1/2', '4/1', '1/3']], ['Bütün', r.pick(['2/2', '4/4']), ['1/2', '1/4', '2/4']]]), yon = r.int(0, 2);
   if (yon === 0) { const s = secenekKur(r, v[1], v[2]); return { q: v[0] + ' aşağıdaki kesirlerden hangisiyle gösterilir?', ses: v[0] + ' aşağıdaki kesirlerden hangisiyle gösterilir?', opts: s.opts, ans: s.ans, why: v[0] + ', ' + v[1] + ' kesriyle gösterilir. Alttaki sayı bütünün kaç eş parçaya bölündüğünü, üstteki sayı kaç parça alındığını gösterir.' }; }
-  if (yon === 1) { const s = secenekKur(r, v[0], ['Yarım', 'Çeyrek', 'Bütün', 'Üç çeyrek'].filter(function (x) { return x !== v[0]; })); return { q: v[1] + ' kesri aşağıdakilerden hangisini gösterir?', opts: s.opts, ans: s.ans, why: v[1] + ' kesri ' + v[0].toLowerCase() + ' demektir.' }; }
+  if (yon === 1) { const s = secenekKur(r, v[0], ['Yarım', 'Çeyrek', 'Bütün', 'Üç çeyrek'].filter(function (x) { return x !== v[0]; })); return { q: v[1] + ' kesri aşağıdakilerden hangisini gösterir?', opts: s.opts, ans: s.ans, why: v[1] + ' kesri ' + v[0].toLocaleLowerCase('tr') + ' demektir.' }; }
   const p = v[1].split('/'), s2 = secenekKur(r, v[1], v[2]);
-  return { q: 'Bir bütün ' + p[1] + ' eş parçaya bölündü ve ' + p[0] + ' parçası alındı. Alınan kısım hangi kesirle gösterilir?', opts: s2.opts, ans: s2.ans, why: 'Alta eş parça sayısı (' + p[1] + '), üste alınan parça sayısı (' + p[0] + ') yazılır: ' + v[1] + '. Bu kesir ' + v[0].toLowerCase() + ' demektir.' };
+  return { q: 'Bir bütün ' + p[1] + ' eş parçaya bölündü ve ' + p[0] + ' parçası alındı. Alınan kısım hangi kesirle gösterilir?', opts: s2.opts, ans: s2.ans, why: 'Alta eş parça sayısı (' + p[1] + '), üste alınan parça sayısı (' + p[0] + ') yazılır: ' + v[1] + '. Bu kesir ' + v[0].toLocaleLowerCase('tr') + ' demektir.' };
 });
 turEkle('kyKac', 'MAT.3.1.9', function (r) {
   const N = r.pick(KY_NESNE)[0], t = r.int(0, 5); let q, c, why;
@@ -21806,7 +21881,7 @@ turEkle('kyProblem', 'MAT.3.1.9', function (r) {
   if (t <= 3) {
     const v = [[2, 1, 0], [4, 1, 1], [4, 2, 0], [4, 3, 2]][t]; l = YEDI; d = YEDI[v[2]];
     q = ad + ' bir ' + N[1] + ' ' + v[0] + ' eş parçaya böldü ve ' + v[1] + ' parçasını yedi. ' + ad + ' ' + N[2] + ' ne kadarını yedi?';
-    why = N[2].charAt(0).toUpperCase() + N[2].slice(1) + ' ' + v[0] + ' eş parçasından ' + v[1] + ' parçası yenmiştir: ' + (t === 2 ? 'iki çeyrek bir yarım eder; yarısını yemiştir.' : d.toLowerCase() + ' yemiştir.');
+    why = N[2].charAt(0).toLocaleUpperCase('tr') + N[2].slice(1) + ' ' + v[0] + ' eş parçasından ' + v[1] + ' parçası yenmiştir: ' + (t === 2 ? 'iki çeyrek bir yarım eder; yarısını yemiştir.' : d.toLocaleLowerCase('tr') + ' yemiştir.');
   } else if (t === 4) { l = KALDI; d = KALDI[2]; q = 'Bir ' + N[2] + ' çeyreği yendi. Geriye ' + N[2] + ' ne kadarı kaldı?'; why = 'Bir bütün dört çeyrektir. Bir çeyreği yenince geriye üç çeyreği kalır.'; }
   else { l = KALDI; d = KALDI[0]; q = 'Bir ' + N[2] + ' yarısı yendi. Geriye ' + N[2] + ' ne kadarı kaldı?'; why = 'Bir bütün iki yarımdır. Yarısı yenince geriye öteki yarısı kalır.'; }
   const s = secenekKur(r, d, l.filter(function (x) { return x !== d; }));
@@ -21886,11 +21961,11 @@ const BK_PAYDA = [2, 3, 4, 5, 6, 8, 10];
 function birimOku(n) { return buyuk(PAYDA_OKU[n]) + ' bir'; }
 turEkle('bkResim', 'MAT.3.1.10', function (r) {
   const n = r.pick(BK_PAYDA), tip = r.pick(['daire', 'cubuk']), d = '1/' + n, s = secenekKur(r, d, ['1/' + (n + 1), n + '/1', '1/' + (n + 2), '1/' + (n - 1)].filter(function (x) { return x !== '1/1' && x !== '1/0'; }));
-  return { q: 'Şeklin boyalı kısmı hangi kesirle gösterilir?', svg: kesirSvg(tip, n, 1), gk: tip + n, opts: s.opts, ans: s.ans, kanit: { payda: n, pay: 1 }, why: 'Şekil ' + n + ' eş parçaya bölünmüş, 1 parçası boyalıdır: ' + d + ' (' + birimOku(n).toLowerCase() + ').' };
+  return { q: 'Şeklin boyalı kısmı hangi kesirle gösterilir?', svg: kesirSvg(tip, n, 1), gk: tip + n, opts: s.opts, ans: s.ans, kanit: { payda: n, pay: 1 }, why: 'Şekil ' + n + ' eş parçaya bölünmüş, 1 parçası boyalıdır: ' + d + ' (' + birimOku(n).toLocaleLowerCase('tr') + ').' };
 });
 turEkle('bkOku', 'MAT.3.1.10', function (r) {
   const n = r.pick(BK_PAYDA), d = birimOku(n), baska = r.pick(BK_PAYDA.filter(function (x) { return x !== n; }));
-  if (r() < 0.5) { const s = secenekKur(r, d, ['Birde ' + oku(n), buyuk(PAYDA_OKU[n]) + ' ' + oku(n), birimOku(baska)]); return { q: '1/' + n + ' kesri nasıl okunur?', ses: 'Bu kesir nasıl okunur?', opts: s.opts, ans: s.ans, why: 'Önce alttaki sayı, sonra üstteki sayı okunur: ' + d.toLowerCase() + '.' }; }
+  if (r() < 0.5) { const s = secenekKur(r, d, ['Birde ' + oku(n), buyuk(PAYDA_OKU[n]) + ' ' + oku(n), birimOku(baska)]); return { q: '1/' + n + ' kesri nasıl okunur?', ses: 'Bu kesir nasıl okunur?', opts: s.opts, ans: s.ans, why: 'Önce alttaki sayı, sonra üstteki sayı okunur: ' + d.toLocaleLowerCase('tr') + '.' }; }
   const s = secenekKur(r, '1/' + n, [n + '/1', '1/' + baska, n + '/' + n]);
   return { q: '"' + d + '" diye okunan kesir hangisidir?', opts: s.opts, ans: s.ans, why: '"' + d + '" denince altta ' + n + ', üstte 1 yazılır: 1/' + n + '.' };
 });
@@ -21987,7 +22062,7 @@ turEkle('ppResim', 'MAT.3.1.11', function (r) {
 });
 turEkle('ppOku', 'MAT.3.1.11', function (r) {
   const v = ppSec(r, 3, 10), d = buyuk(kesirOku(v[0], v[1])), yan = [buyuk(kesirOku(v[1], v[0])), buyuk(kesirOku(v[1] - v[0], v[1])), buyuk(kesirOku(v[0], v[1] === 10 ? 9 : v[1] + 1)), buyuk(kesirOku(v[0] + 1 > v[1] ? v[0] - 1 : v[0] + 1, v[1]))].filter(function (x) { return x !== d; });
-  if (r() < 0.5) { const s = secenekKur(r, d, yan); return { q: v[0] + '/' + v[1] + ' kesri nasıl okunur?', ses: 'Bu kesir nasıl okunur?', opts: s.opts, ans: s.ans, kanit: { v: v }, why: 'Önce payda, sonra pay okunur: ' + d.toLowerCase() + '.' }; }
+  if (r() < 0.5) { const s = secenekKur(r, d, yan); return { q: v[0] + '/' + v[1] + ' kesri nasıl okunur?', ses: 'Bu kesir nasıl okunur?', opts: s.opts, ans: s.ans, kanit: { v: v }, why: 'Önce payda, sonra pay okunur: ' + d.toLocaleLowerCase('tr') + '.' }; }
   const dk = v[0] + '/' + v[1], s = secenekKur(r, dk, [v[1] + '/' + v[0], (v[1] - v[0]) + '/' + v[1], v[0] + '/' + (v[1] + 1), (v[0] + 1) + '/' + (v[1] + 1)].filter(function (x) { return x !== dk; }));
   return { q: '"' + d + '" diye okunan kesir hangisidir?', opts: s.opts, ans: s.ans, kanit: { v: v }, why: '"' + d + '" denince payda ' + v[1] + ', pay ' + v[0] + ' olur: ' + dk + '.' };
 });
@@ -22091,8 +22166,9 @@ function sSaat(b, baslik, bas, adimlar, serit, o) {
     const gobek = S.e(cx, cy, function (n) { svgEl('circle', { cx: 0, cy: 0, r: R / 14, fill: '#22305A' }, n); });
     const a0 = aci(bas[0], bas[1]); akrep.a = a0[0]; yel.a = a0[1]; ciz(akrep); ciz(yel);
     let oncekiEt = null, oncekiDj = null;
+    const dijVar = adimlar.some(function (a) { return a.dij; });   /* dijital gösterge hiç görünüyorsa okunuş kutusu hep altında durur */
     adimlar.forEach(function (ad, i) {
-      const et = ad.oku ? S.e(468, ad.dij ? 236 : 186, function (n) { kutuCiz(n, 0, 0, 262, 58, ad.kutu || 'sari', ad.oku, 21, 2); }) : null;
+      const et = ad.oku ? S.e(468, dijVar ? 236 : 186, function (n) { kutuCiz(n, 0, 0, 262, 58, ad.kutu || 'sari', ad.oku, 21, 2); }) : null;
       const dj = ad.dij ? S.e(468, 136, function (n) { n.innerHTML = dijitalIc(0, 0, ad.dij[0], ad.dij[1], 196); }) : null, eskiEt = oncekiEt, eskiDj = oncekiDj;
       if (et) oncekiEt = et; if (dj) oncekiDj = dj;
       S.adim(ad.say, ad.alt, function () {
@@ -22115,7 +22191,7 @@ turEkle('saOku', 'MAT.3.1.12', function (r) {
   const v = saSec(r), d = saatOku(v[0], v[1]), yan = [saatOku(v[0], SA_DK[(SA_DK.indexOf(v[1]) + 1) % 4]), saatOku(v[0], SA_DK[(SA_DK.indexOf(v[1]) + 2) % 4]), saatOku(v[0] % 12 + 1, v[1]), saatOku(v[0] === 1 ? 12 : v[0] - 1, v[1]), saatOku(v[0], SA_DK[(SA_DK.indexOf(v[1]) + 3) % 4])].filter(function (x) { return x !== d; });
   const s = secenekKur(r, d, yan);
   return { q: 'Saat kaçı gösteriyor?', svg: saatSvg(v[0], v[1]), gk: 'a' + v.join('.'), opts: s.opts, ans: s.ans, uzun: false, kanit: { h: v[0], m: v[1] },
-    why: 'Yelkovan ' + [12, 3, 6, 9][SA_DK.indexOf(v[1])] + ' sayısının üzerinde: ' + ['tam saat', 'çeyrek geçiyor', 'buçuk', 'çeyrek var'][SA_DK.indexOf(v[1])] + '. Akrebe de bakınca: ' + d.toLowerCase().replace(/^saat /, 'saat ') + '.' };
+    why: 'Yelkovan ' + [12, 3, 6, 9][SA_DK.indexOf(v[1])] + ' sayısının üzerinde: ' + ['tam saat', 'çeyrek geçiyor', 'buçuk', 'çeyrek var'][SA_DK.indexOf(v[1])] + '. Akrebe de bakınca: ' + d.toLocaleLowerCase('tr').replace(/^saat /, 'saat ') + '.' };
 });
 turEkle('saDijital', 'MAT.3.1.12', function (r) {
   const v = saSec(r), d = saDij(v[0], v[1]), yb = [12, 3, 6, 9][SA_DK.indexOf(v[1])], yan = [saDij(v[0], yb === 12 ? 12 : yb), saDij(v[0] % 12 + 1, v[1]), saDij(v[0], SA_DK[(SA_DK.indexOf(v[1]) + 2) % 4]), saDij(v[0] === 1 ? 12 : v[0] - 1, v[1])].filter(function (x) { return x !== d; });
@@ -22131,13 +22207,13 @@ turEkle('saIbre', 'MAT.3.1.12', function (r) {
 turEkle('saDijOku', 'MAT.3.1.12', function (r) {
   const v = saSec(r), d = saatOku(v[0], v[1]), yan = [saatOku(v[0], SA_DK[(SA_DK.indexOf(v[1]) + 1) % 4]), saatOku(v[0] % 12 + 1, v[1]), saatOku(v[0], SA_DK[(SA_DK.indexOf(v[1]) + 3) % 4]), saatOku(v[0] === 1 ? 12 : v[0] - 1, v[1])].filter(function (x) { return x !== d; }), s = secenekKur(r, d, yan);
   return { q: 'Dijital saatin gösterdiği zaman nasıl okunur?', svg: dijitalSvg(v[0], v[1]), gk: 'j' + v.join('.'), opts: s.opts, ans: s.ans, uzun: false, kanit: { h: v[0], m: v[1] },
-    why: 'İki noktanın solu saati (' + v[0] + '), sağı dakikayı (' + iki(v[1]) + ') gösterir. ' + (v[1] === 45 ? '45 dakika, bir sonraki saate çeyrek kaldığını gösterir: ' : v[1] === 30 ? '30 dakika yarım saattir: ' : v[1] === 15 ? '15 dakika çeyrek saattir: ' : '00 dakika tam saattir: ') + d.toLowerCase() + '.' };
+    why: 'İki noktanın solu saati (' + v[0] + '), sağı dakikayı (' + iki(v[1]) + ') gösterir. ' + (v[1] === 45 ? '45 dakika, bir sonraki saate çeyrek kaldığını gösterir: ' : v[1] === 30 ? '30 dakika yarım saattir: ' : v[1] === 15 ? '15 dakika çeyrek saattir: ' : '00 dakika tam saattir: ') + d.toLocaleLowerCase('tr') + '.' };
 });
 turEkle('saSonra', 'MAT.3.1.12', function (r) {
   const v = saSec(r), e = r.pick([[15, 'Çeyrek saat'], [30, 'Yarım saat'], [60, 'Bir saat'], [45, 'Üç çeyrek saat']]), y = saEkle(v[0], v[1], e[0]), d = saatOku(y[0], y[1]);
   const yan = [15, 30, 45, 60, -15, -30].filter(function (x) { return x !== e[0]; }).map(function (x) { const t = saEkle(v[0], v[1], x); return saatOku(t[0], t[1]); }).filter(function (x) { return x !== d; }), s = secenekKur(r, d, yan);
   return { q: 'Saat şu anda ' + saDij(v[0], v[1]) + '. ' + e[1] + ' sonra saat kaçı gösterir?', opts: s.opts, ans: s.ans, uzun: false, kanit: { h: v[0], m: v[1], ek: e[0] },
-    why: e[1] + ' ' + e[0] + ' dakikadır. ' + saDij(v[0], v[1]) + ' üzerine ' + e[0] + ' dakika eklenince ' + saDij(y[0], y[1]) + ' olur: ' + d.toLowerCase() + '.' };
+    why: e[1] + ' ' + e[0] + ' dakikadır. ' + saDij(v[0], v[1]) + ' üzerine ' + e[0] + ' dakika eklenince ' + saDij(y[0], y[1]) + ' olur: ' + d.toLocaleLowerCase('tr') + '.' };
 });
 turEkle('saAkrep', 'MAT.3.1.12', function (r) {
   const h = r.int(1, 12), bucuk = r() < 0.6, s1 = h % 12 + 1, o1 = h === 1 ? 12 : h - 1;
@@ -22192,7 +22268,7 @@ konu({ id: 'm3-2-4', sinif: 3, ders: 'mat', birim: 1, ad: 'Saati okuyalım', cik
     return SA_DK.map(function (m, i) {
       const h = hs[i], d = saatOku(h, m), s = secenekKur(r, d, [saatOku(h, SA_DK[(i + 1) % 4]), saatOku(h % 12 + 1, m), saatOku(h, SA_DK[(i + 3) % 4])].filter(function (x) { return x !== d; }));
       return { yonerge: i === 0 ? 'Saate bak. Önce yelkovanın hangi sayıda olduğunu, sonra akrebin nereyi gösterdiğini bul ve okunuşunu seç.' : 'Sıradaki saat. Önce yelkovan, sonra akrep.', gorsel: saatSvg(h, m), soru: 'Saat kaçı gösteriyor?', secenekler: s.opts, dogru: s.ans,
-        ipucu: 'Yelkovan (uzun mavi ibre) ' + [12, 3, 6, 9][i] + ' sayısının üzerinde. Bu ' + ['tam saat', 'çeyrek geçe', 'buçuk', 'çeyrek kala'][i] + ' demektir. Şimdi akrebe bak.', tebrik: 'Doğru! Yelkovan ' + [12, 3, 6, 9][i] + ' sayısında: ' + d.toLowerCase() + '.' };
+        ipucu: 'Yelkovan (uzun mavi ibre) ' + [12, 3, 6, 9][i] + ' sayısının üzerinde. Bu ' + ['tam saat', 'çeyrek geçe', 'buçuk', 'çeyrek kala'][i] + ' demektir. Şimdi akrebe bak.', tebrik: 'Doğru! Yelkovan ' + [12, 3, 6, 9][i] + ' sayısında: ' + d.toLocaleLowerCase('tr') + '.' };
     });
   }),
   turler: ['saOku', 'saDijital', 'saIbre', 'saDijOku', 'saSonra', 'saAkrep'],
@@ -23866,7 +23942,7 @@ function sCisimIncele(b, baslik, tur, serit, giris) {
     v.E.forEach(function (e) { ay.push(S.e(cx, cy, function (n) { svgEl('path', { d: 'M' + (v.V[e[0]][0] * s).toFixed(1) + ' ' + (v.V[e[0]][1] * s).toFixed(1) + 'L' + (v.V[e[1]][0] * s).toFixed(1) + ' ' + (v.V[e[1]][1] * s).toFixed(1), stroke: '#E0392B', 'stroke-width': 5.5, 'stroke-linecap': 'round' }, n); })); });
     v.V.forEach(function (p) { ks.push(S.e(cx + p[0] * s, cy + p[1] * s, function (n) { svgEl('circle', { cx: 0, cy: 0, r: 8.5, fill: '#1A4CB0', stroke: '#fff', 'stroke-width': 2.5 }, n); })); });
     const k1 = sKutu(S, 490, 118, 236, 50, 'sari', 'Yüz: ' + c.yuz, 23, 1), k2 = sKutu(S, 490, 180, 236, 50, 'pembe', 'Ayrıt: ' + c.ayrit, 23, 1), k3 = sKutu(S, 490, 242, 236, 50, 'mavi', 'Köşe: ' + c.kose, 23, 1);
-    S.adim((giris || '') + 'Bu cismin adı ' + c.ad.toLowerCase() + '. Cisimlerin düz yüzeylerine yüz denir. ' + CISIM_IN[tur] + ' ' + oku(c.yuz) + ' yüzü vardır. ' + c.yuzler, c.ad + ': ' + c.yuz + ' yüz. ' + c.yuzler, function () { gir(bs); gir(govde); gir(yz, 600, 4200); gir(k1, 500, 5200); });
+    S.adim((giris || '') + 'Bu cismin adı ' + c.ad.toLocaleLowerCase('tr') + '. Cisimlerin düz yüzeylerine yüz denir. ' + CISIM_IN[tur] + ' ' + oku(c.yuz) + ' yüzü vardır. ' + c.yuzler, c.ad + ': ' + c.yuz + ' yüz. ' + c.yuzler, function () { gir(bs); gir(govde); gir(yz, 600, 4200); gir(k1, 500, 5200); });
     S.adim('İki yüzün birleştiği çizgiye ayrıt denir. ' + CISIM_IN[tur] + ' ' + oku(c.ayrit) + ' ayrıtı vardır. Arkada kalan ayrıtları da saymayı unutmayız.', 'Ayrıt: iki yüzün birleştiği çizgi. ' + c.ad + ': ' + c.ayrit + ' ayrıt.', function () { cik(yz, 400); ay.forEach(function (e, i) { gir(e, 300, 1800 + i * 380); }); gir(k2, 500, 2600); });
     S.adim('Ayrıtların birleştiği noktalara köşe denir. ' + CISIM_IN[tur] + ' ' + oku(c.kose) + ' köşesi vardır.', 'Köşe: ayrıtların birleştiği nokta. ' + c.ad + ': ' + c.kose + ' köşe.', function () { ay.forEach(function (e) { cik(e, 400); }); ks.forEach(function (e, i) { gir(e, 300, 1600 + i * 420); }); gir(k3, 500, 2400); });
     seritAdimi(S, serit);
@@ -23876,7 +23952,7 @@ function sCisimIncele(b, baslik, tur, serit, giris) {
 /* ================= MAT.3.3.1 Geometrik cisimler ================= */
 turEkle('gcAd', 'MAT.3.3.1', function (r) {
   const t = r.pick(CISIM_SIRA), s = secenekKur(r, CISIM[t].ad, CISIM_SIRA.filter(function (x) { return x !== t; }).map(function (x) { return CISIM[x].ad; }));
-  return { q: 'Şekildeki geometrik cismin adı nedir?', svg: cisimSvg(t), gk: t, opts: s.opts, ans: s.ans, kanit: { t: t }, why: 'Bu cisim ' + CISIM[t].ad.toLowerCase() + '. ' + CISIM[t].yuzler };
+  return { q: 'Şekildeki geometrik cismin adı nedir?', svg: cisimSvg(t), gk: t, opts: s.opts, ans: s.ans, kanit: { t: t }, why: 'Bu cisim ' + CISIM[t].ad.toLocaleLowerCase('tr') + '. ' + CISIM[t].yuzler };
 });
 const GC_OZ = [['kose', 'köşesi'], ['yuz', 'yüzü'], ['ayrit', 'ayrıtı']];
 turEkle('gcSayi', 'MAT.3.3.1', function (r) {
@@ -23890,7 +23966,7 @@ turEkle('gcAdSayi', 'MAT.3.3.1', function (r) {
 const GC_NESNE = [['Zar', 'kup'], ['Küp şeker', 'kup'], ['Kibrit kutusu', 'dik'], ['Ayakkabı kutusu', 'dik'], ['Tuğla', 'dik'], ['Konserve kutusu', 'silindir'], ['Pil', 'silindir'], ['Yuvarlak boru', 'silindir'], ['Futbol topu', 'kure'], ['Bilye', 'kure'], ['Portakal', 'kure'], ['Çatısı iki yana eğimli çadır', 'ucgen'], ['Üçgen yüzlü çikolata kutusu', 'ucgen'], ['Uzun süt kutusu (tabanı kare)', 'kare'], ['Tabanı kare olan uzun ambalaj kutusu', 'kare']];
 turEkle('gcNesne', 'MAT.3.3.1', function (r) {
   const n = r.pick(GC_NESNE), s = secenekKur(r, CISIM[n[1]].ad, CISIM_SIRA.filter(function (x) { return x !== n[1]; }).map(function (x) { return CISIM[x].ad; }));
-  return { q: '"' + n[0] + '" hangi geometrik cisme benzer?', opts: s.opts, ans: s.ans, kanit: { n: n[0] }, why: n[0] + ', ' + CISIM[n[1]].ad.toLowerCase() + ' modeline benzer. ' + CISIM[n[1]].yuzler };
+  return { q: '"' + n[0] + '" hangi geometrik cisme benzer?', opts: s.opts, ans: s.ans, kanit: { n: n[0] }, why: n[0] + ', ' + CISIM[n[1]].ad.toLocaleLowerCase('tr') + ' modeline benzer. ' + CISIM[n[1]].yuzler };
 });
 soruListe('gcYuzSekil', 'MAT.3.3.1', [
   ['Küpün yüzleri hangi şekildedir?', 'Kare', ['Üçgen', 'Daire', 'Dikdörtgen (kare olmayan)'], 'Küpün altı yüzü de karedir.'],
@@ -23971,7 +24047,7 @@ konu({ id: 'm3-4-1', sinif: 3, ders: 'mat', birim: 3, ad: 'Geometrik cisimler: k
     ])
   ],
   dene: DeneSinifla(function (r) {
-    const sec = function (t, n) { return r.shuffle(GC_NESNE.filter(function (x) { return x[1] === t; })).slice(0, n); }, kur = function (T) { const l = []; T.forEach(function (t, i) { sec(t, 2).forEach(function (x) { l.push({ ad: x[0], grup: i, neden: x[0] + ', ' + CISIM[t].ad.toLowerCase() + ' modeline benzer.' }); }); }); return r.shuffle(l); };
+    const sec = function (t, n) { return r.shuffle(GC_NESNE.filter(function (x) { return x[1] === t; })).slice(0, n); }, kur = function (T) { const l = []; T.forEach(function (t, i) { sec(t, 2).forEach(function (x) { l.push({ ad: x[0], grup: i, neden: x[0] + ', ' + CISIM[t].ad.toLocaleLowerCase('tr') + ' modeline benzer.' }); }); }); return r.shuffle(l); };
     return [
       { yonerge: 'Her nesne hangi geometrik cisme benzer? Kartların altındaki düğmelerden birini seç.', gruplar: ['Küp', 'Silindir', 'Küre'], ogeler: kur(['kup', 'silindir', 'kure']), genis: true, tebrik: 'Harika! Nesneleri cisimlerle doğru eşleştirdin.' },
       { yonerge: 'Bir tur daha. Bu kez prizmalar da var.', gruplar: ['Dikdörtgen prizma', 'Üçgen prizma', 'Silindir'], ogeler: kur(['dik', 'ucgen', 'silindir']), genis: true, tebrik: 'Doğru! Prizmaları ve silindiri ayırt ettin.' }
@@ -23985,26 +24061,26 @@ konu({ id: 'm3-4-1', sinif: 3, ders: 'mat', birim: 3, ad: 'Geometrik cisimler: k
 function sekilSec(r, n) { return r.pick(SEKIL[n]); }
 turEkle('gsAd', 'MAT.3.3.2', function (r) {
   const n = r.pick(SEKIL_N), i = r.int(0, SEKIL[n].length - 1), s = secenekKur(r, SEKIL_AD[n], SEKIL_N.filter(function (x) { return x !== n; }).map(function (x) { return SEKIL_AD[x]; }));
-  return { q: 'Şekil, kenar sayısına göre nasıl adlandırılır?', svg: sekilSvg(SEKIL[n][i], r.pick(SEKIL_RENK)), gk: n + '.' + i, opts: s.opts, ans: s.ans, kanit: { n: n, i: i }, why: 'Şeklin ' + n + ' kenarı vardır. ' + n + ' kenarlı şekle ' + SEKIL_AD[n].toLowerCase() + ' denir.' };
+  return { q: 'Şekil, kenar sayısına göre nasıl adlandırılır?', svg: sekilSvg(SEKIL[n][i], r.pick(SEKIL_RENK)), gk: n + '.' + i, opts: s.opts, ans: s.ans, kanit: { n: n, i: i }, why: 'Şeklin ' + n + ' kenarı vardır. ' + n + ' kenarlı şekle ' + SEKIL_AD[n].toLocaleLowerCase('tr') + ' denir.' };
 });
 turEkle('gsKenar', 'MAT.3.3.2', function (r) {
   const n = r.pick(SEKIL_N), kose = r() < 0.4, s = sayiSecenek(r, n, r.shuffle([3, 4, 5, 6, 7, 8, 10].filter(function (x) { return x !== n; })), 1, 20);
-  return { q: 'Bir ' + SEKIL_AD[n].toLowerCase() + ' kaç ' + (kose ? 'köşelidir' : 'kenarlıdır') + '?', opts: s.opts.map(String), ans: s.ans, kanit: { n: n }, why: SEKIL_AD[n] + ', ' + n + ' kenarı ve ' + n + ' köşesi olan şekildir. Bir şeklin kenar sayısı ile köşe sayısı eşittir.' };
+  return { q: 'Bir ' + SEKIL_AD[n].toLocaleLowerCase('tr') + ' kaç ' + (kose ? 'köşelidir' : 'kenarlıdır') + '?', opts: s.opts.map(String), ans: s.ans, kanit: { n: n }, why: SEKIL_AD[n] + ', ' + n + ' kenarı ve ' + n + ' köşesi olan şekildir. Bir şeklin kenar sayısı ile köşe sayısı eşittir.' };
 });
 turEkle('gsSay', 'MAT.3.3.2', function (r) {
   const hedef = r.pick(SEKIL_N), adet = r.int(1, 4), l = []; let g = 0;
   for (let i = 0; i < adet; i++) l.push(hedef);
   while (l.length < 8 && g++ < 50) { const n = r.pick(SEKIL_N); if (n !== hedef) l.push(n); }
   const liste = r.shuffle(l).map(function (n) { return [sekilSec(r, n), r.pick(SEKIL_RENK), n]; }), s = sayiSecenek(r, adet, r.shuffle([adet + 1, adet - 1, adet + 2, 8 - adet, adet + 3].filter(function (x) { return x !== adet; })), 0, 8);
-  return { q: 'Şekiller arasında kaç tane ' + SEKIL_AD[hedef].toLowerCase() + ' vardır?', svg: sekillerSvg(liste), gk: liste.map(function (x) { return x[2]; }).join(''), opts: s.opts, ans: s.ans, kanit: { hedef: hedef, liste: liste.map(function (x) { return x[2]; }) }, why: 'Her şeklin kenarlarını sayarız. ' + hedef + ' kenarlı olanlar ' + SEKIL_AD[hedef].toLowerCase() + 'dir; bunlardan ' + adet + ' tane vardır.' };
+  return { q: 'Şekiller arasında kaç tane ' + SEKIL_AD[hedef].toLocaleLowerCase('tr') + ' vardır?', svg: sekillerSvg(liste), gk: liste.map(function (x) { return x[2]; }).join(''), opts: s.opts, ans: s.ans, kanit: { hedef: hedef, liste: liste.map(function (x) { return x[2]; }) }, why: 'Her şeklin kenarlarını sayarız. ' + hedef + ' kenarlı olanlar ' + trDir(SEKIL_AD[hedef].toLocaleLowerCase('tr')) + '; bunlardan ' + adet + ' tane vardır.' };
 });
 turEkle('gsHangi', 'MAT.3.3.2', function (r) {
   const n = r.pick(SEKIL_N), kose = r() < 0.4, s = secenekKur(r, SEKIL_AD[n], SEKIL_N.filter(function (x) { return x !== n; }).map(function (x) { return SEKIL_AD[x]; }));
-  return { q: 'Hangi şeklin ' + n + ' ' + (kose ? 'köşesi' : 'kenarı') + ' vardır?', opts: s.opts, ans: s.ans, kanit: { n: n }, why: n + ' kenarı ve ' + n + ' köşesi olan şekil ' + SEKIL_AD[n].toLowerCase() + 'dir.' };
+  return { q: 'Hangi şeklin ' + n + ' ' + (kose ? 'köşesi' : 'kenarı') + ' vardır?', opts: s.opts, ans: s.ans, kanit: { n: n }, why: n + ' kenarı ve ' + n + ' köşesi olan şekil ' + trDir(SEKIL_AD[n].toLocaleLowerCase('tr')) + '.' };
 });
 turEkle('gsToplam', 'MAT.3.3.2', function (r) {
   const v = r.shuffle(SEKIL_N).slice(0, 2), a = Math.max(v[0], v[1]), b = Math.min(v[0], v[1]), top = r() < 0.6, c = top ? a + b : a - b, s = sayiSecenek(r, c, r.shuffle([a + b, a - b, c + 1, c - 1, c + 2, a, b].filter(function (x) { return x !== c && x > 0; })), 1, 30);
-  return { q: 'Bir ' + SEKIL_AD[a].toLowerCase() + ' ile bir ' + SEKIL_AD[b].toLowerCase() + (top ? ' çizildi. İki şeklin kenar sayıları toplamı kaçtır?' : ' çizildi. Kenar sayıları arasındaki fark kaçtır?'), opts: s.opts, ans: s.ans, kanit: { a: a, b: b, top: top }, why: SEKIL_AD[a] + ' ' + a + ', ' + SEKIL_AD[b].toLowerCase() + ' ' + b + ' kenarlıdır. ' + (top ? a + ' + ' + b : a + ' − ' + b) + ' = ' + c + '.' };
+  return { q: 'Bir ' + SEKIL_AD[a].toLocaleLowerCase('tr') + ' ile bir ' + SEKIL_AD[b].toLocaleLowerCase('tr') + (top ? ' çizildi. İki şeklin kenar sayıları toplamı kaçtır?' : ' çizildi. Kenar sayıları arasındaki fark kaçtır?'), opts: s.opts, ans: s.ans, kanit: { a: a, b: b, top: top }, why: SEKIL_AD[a] + ' ' + a + ', ' + SEKIL_AD[b].toLocaleLowerCase('tr') + ' ' + b + ' kenarlıdır. ' + (top ? a + ' + ' + b : a + ' − ' + b) + ' = ' + c + '.' };
 });
 soruListe('gsKosegen', 'MAT.3.3.2', [
   ['Bir karenin kaç köşegeni vardır?', '2', ['1', '4', '0'], 'Karenin karşılıklı köşelerini birleştiren iki köşegeni vardır.'],
@@ -24070,7 +24146,7 @@ konu({ id: 'm3-4-2', sinif: 3, ders: 'mat', birim: 3, ad: 'Geometrik şekiller v
     ])
   ],
   dene: DeneSecim(function (r) {
-    const sira = r.shuffle(SEKIL_N).slice(0, 3), l = sira.map(function (n, i) { const j = r.int(i === 0 ? 0 : 1, SEKIL[n].length - 1), s = secenekKur(r, SEKIL_AD[n], SEKIL_N.filter(function (x) { return x !== n; }).map(function (x) { return SEKIL_AD[x]; })); return { yonerge: i === 0 ? 'Şeklin kenarlarını say ve adını seç.' : 'Bu şeklin kenarları farklı uzunlukta olabilir. Yine kenarları say.', gorsel: sekilSvg(SEKIL[n][j], SEKIL_RENK[i]), soru: 'Bu şeklin adı nedir?', secenekler: s.opts, dogru: s.ans, ipucu: 'Bir köşeden başla ve kenarları tek tek say.', tebrik: 'Doğru! ' + n + ' kenarı var: ' + SEKIL_AD[n].toLowerCase() + '.' }; });
+    const sira = r.shuffle(SEKIL_N).slice(0, 3), l = sira.map(function (n, i) { const j = r.int(i === 0 ? 0 : 1, SEKIL[n].length - 1), s = secenekKur(r, SEKIL_AD[n], SEKIL_N.filter(function (x) { return x !== n; }).map(function (x) { return SEKIL_AD[x]; })); return { yonerge: i === 0 ? 'Şeklin kenarlarını say ve adını seç.' : 'Bu şeklin kenarları farklı uzunlukta olabilir. Yine kenarları say.', gorsel: sekilSvg(SEKIL[n][j], SEKIL_RENK[i]), soru: 'Bu şeklin adı nedir?', secenekler: s.opts, dogru: s.ans, ipucu: 'Bir köşeden başla ve kenarları tek tek say.', tebrik: 'Doğru! ' + n + ' kenarı var: ' + SEKIL_AD[n].toLocaleLowerCase('tr') + '.' }; });
     const o = r.shuffle(['2', '1', '4', '0']);
     l.push({ yonerge: 'Son soru köşegenle ilgili.', gorsel: kagitSvg(8, 5, [{ P: [[1, 1], [7, 1], [7, 4], [1, 4]], renk: '#B9D5FF' }, { P: [[1, 1], [7, 4]], kapali: false, cizgi: '#E0392B' }, { P: [[7, 1], [1, 4]], kapali: false, cizgi: '#F47230' }], {}), soru: 'Bir dikdörtgenin kaç köşegeni vardır?', secenekler: o, dogru: o.indexOf('2'), ipucu: 'Komşu olmayan köşe çiftlerini say: şekildeki renkli çizgilere bak.', tebrik: 'Harika! Dikdörtgenin iki köşegeni vardır ve uzunlukları eşittir.' });
     return l;
@@ -24095,10 +24171,10 @@ function sCizim(b, baslik, P, ad, serit, giris) {
     const kagit = S.e(0, 0, function (g) { for (let i = 0; i <= 9; i++) for (let j = 0; j <= 3; j++) svgEl('circle', { cx: x0 + i * u, cy: y0 + (j + 0.5) * u, r: 3, fill: '#9AA8C6' }, g); });
     const ks = P.map(function (p, i) { return S.e(X(p), Y(p), function (g) { svgEl('circle', { cx: 0, cy: 0, r: 8, fill: '#E0392B', stroke: '#fff', 'stroke-width': 2.5 }, g); const dx = p[0] - mx, dy = p[1] - my, uz = Math.sqrt(dx * dx + dy * dy) || 1; yazi(g, dx / uz * 19, dy / uz * 19 + 6, 'ABCDEFGH'.charAt(i), 16, '#22305A'); }); });
     const kn = P.map(function (p, i) { const q = P[(i + 1) % n]; return S.e(0, 0, function (g) { svgEl('path', { d: 'M' + X(p) + ' ' + Y(p) + 'L' + X(q) + ' ' + Y(q), stroke: '#1A4CB0', 'stroke-width': 5, 'stroke-linecap': 'round' }, g); }); });
-    const son = sKutu(S, 320, 280, 330, 32, 'yesil', n + ' köşe, ' + n + ' kenar: ' + ad.toLowerCase(), 18, 1);
-    S.adim((giris || '') + 'Noktalı kâğıtta bir ' + ad.toLowerCase() + ' çizelim. Önce ' + oku(n) + ' köşe noktası işaretleriz.', 'Önce ' + n + ' köşe noktası işaretleriz.', function () { gir(bs); gir(kagit); ks.forEach(function (e, i) { gir(e, 350, 2600 + i * 500); }); });
+    const son = sKutu(S, 320, 280, 330, 32, 'yesil', n + ' köşe, ' + n + ' kenar: ' + ad.toLocaleLowerCase('tr'), 18, 1);
+    S.adim((giris || '') + 'Noktalı kâğıtta bir ' + ad.toLocaleLowerCase('tr') + ' çizelim. Önce ' + oku(n) + ' köşe noktası işaretleriz.', 'Önce ' + n + ' köşe noktası işaretleriz.', function () { gir(bs); gir(kagit); ks.forEach(function (e, i) { gir(e, 350, 2600 + i * 500); }); });
     S.adim('Sonra cetvelimizi iki noktaya dayar ve noktaları sırayla birleştiririz.', 'Cetvelle noktaları sırayla birleştiririz.', function () { kn.slice(0, n - 1).forEach(function (e, i) { gir(e, 500, 1200 + i * 800); }); });
-    S.adim('Son noktayı ilk noktayla birleştirince şekil kapanır. ' + buyuk(oku(n)) + ' köşesi ve ' + oku(n) + ' kenarı olan bir ' + ad.toLowerCase() + ' çizdik.', 'Son nokta ilk noktayla birleşir: ' + ad.toLowerCase() + ' tamamlandı.', function () { gir(kn[n - 1], 600, 600); gir(son, 500, 2600); });
+    S.adim('Son noktayı ilk noktayla birleştirince şekil kapanır. ' + buyuk(oku(n)) + ' köşesi ve ' + oku(n) + ' kenarı olan bir ' + ad.toLocaleLowerCase('tr') + ' çizdik.', 'Son nokta ilk noktayla birleşir: ' + ad.toLocaleLowerCase('tr') + ' tamamlandı.', function () { gir(kn[n - 1], 600, 600); gir(son, 500, 2600); });
     seritAdimi(S, serit);
   } };
 }
@@ -24113,11 +24189,11 @@ soruListe('czArac', 'MAT.3.3.3', [
 ]);
 turEkle('czNokta', 'MAT.3.3.3', function (r) {
   const n = r.pick(SEKIL_N), P = r.pick(CZ_SEKIL[n]), s = secenekKur(r, SEKIL_AD[n], SEKIL_N.filter(function (x) { return x !== n; }).map(function (x) { return SEKIL_AD[x]; }));
-  return { q: 'Noktalı kâğıtta işaretlenen kırmızı noktalar sırayla birleştirilip şekil kapatılırsa hangi şekil oluşur?', svg: kagitSvg(9, 5, [{ P: P, kapali: false, cizgi: 'none', nokta: true, harf: true }], { noktali: true }), gk: n + JSON.stringify(P), opts: s.opts, ans: s.ans, uzun: false, kanit: { n: n }, why: 'Kâğıtta ' + n + ' köşe noktası işaretlenmiş. ' + n + ' köşesi ve ' + n + ' kenarı olan şekil ' + SEKIL_AD[n].toLowerCase() + 'dir.' };
+  return { q: 'Noktalı kâğıtta işaretlenen kırmızı noktalar sırayla birleştirilip şekil kapatılırsa hangi şekil oluşur?', svg: kagitSvg(9, 5, [{ P: P, kapali: false, cizgi: 'none', nokta: true, harf: true }], { noktali: true }), gk: n + JSON.stringify(P), opts: s.opts, ans: s.ans, uzun: false, kanit: { n: n }, why: 'Kâğıtta ' + n + ' köşe noktası işaretlenmiş. ' + n + ' köşesi ve ' + n + ' kenarı olan şekil ' + trDir(SEKIL_AD[n].toLocaleLowerCase('tr')) + '.' };
 });
 turEkle('czKac', 'MAT.3.3.3', function (r) {
   const n = r.pick(SEKIL_N), t = r.int(0, 2), s = sayiSecenek(r, n, r.shuffle([3, 4, 5, 6, 7, 8, 10].filter(function (x) { return x !== n; })), 1, 20);
-  return { q: ['Bir ' + SEKIL_AD[n].toLowerCase() + ' çizmek için kaç köşe noktası işaretlenmelidir?', 'Bir ' + SEKIL_AD[n].toLowerCase() + ' çizerken cetvelle kaç doğru parçası çizilir?', 'Geometri tahtasında bir ' + SEKIL_AD[n].toLowerCase() + ' oluşturmak için lastik kaç çiviye takılmalıdır?'][t], opts: s.opts, ans: s.ans, kanit: { n: n, t: t }, why: SEKIL_AD[n] + ', ' + n + ' köşesi ve ' + n + ' kenarı olan şekildir. Bu yüzden ' + n + ' ' + ['köşe noktası işaretlenir.', 'doğru parçası çizilir.', 'çivi kullanılır.'][t] };
+  return { q: ['Bir ' + SEKIL_AD[n].toLocaleLowerCase('tr') + ' çizmek için kaç köşe noktası işaretlenmelidir?', 'Bir ' + SEKIL_AD[n].toLocaleLowerCase('tr') + ' çizerken cetvelle kaç doğru parçası çizilir?', 'Geometri tahtasında bir ' + SEKIL_AD[n].toLocaleLowerCase('tr') + ' oluşturmak için lastik kaç çiviye takılmalıdır?'][t], opts: s.opts, ans: s.ans, kanit: { n: n, t: t }, why: SEKIL_AD[n] + ', ' + n + ' köşesi ve ' + n + ' kenarı olan şekildir. Bu yüzden ' + n + ' ' + ['köşe noktası işaretlenir.', 'doğru parçası çizilir.', 'çivi kullanılır.'][t] };
 });
 turEkle('czKareli', 'MAT.3.3.3', function (r) {
   const w = r.int(2, 8), h = r.int(1, 4), x0 = r.int(1, 9 - w), y0 = 1, yatay = r() < 0.5, c = yatay ? w : h, P = [[x0, y0], [x0 + w, y0], [x0 + w, y0 + h], [x0, y0 + h]];
@@ -24127,7 +24203,7 @@ turEkle('czKareli', 'MAT.3.3.3', function (r) {
 });
 turEkle('czEksik', 'MAT.3.3.3', function (r) {
   const n = r.pick([4, 5, 6, 8]), P = r.pick(CZ_SEKIL[n]), k = r.int(1, n - 2), kalan = n - k, s = sayiSecenek(r, kalan, r.shuffle([k, kalan + 1, kalan - 1, n, kalan + 2].filter(function (x) { return x !== kalan && x > 0; })), 1, 12);
-  return { q: n + ' köşe noktası işaretlenmiş ve ' + SEKIL_AD[n].toLowerCase() + ' çizilmeye başlanmıştır. Şeklin tamamlanması için kaç doğru parçası daha çizilmelidir?', svg: kagitSvg(9, 5, [{ P: P.slice(0, k + 1), kapali: false, cizgi: '#1A4CB0' }, { P: P, kapali: false, cizgi: 'none', nokta: true }], { noktali: true }), gk: n + '-' + k + JSON.stringify(P), opts: s.opts, ans: s.ans, uzun: false, kanit: { n: n, k: k }, why: SEKIL_AD[n] + ' ' + n + ' kenarlıdır. ' + k + ' kenar çizilmiş; ' + n + ' − ' + k + ' = ' + kalan + ' kenar daha çizilmelidir.' };
+  return { q: n + ' köşe noktası işaretlenmiş ve ' + SEKIL_AD[n].toLocaleLowerCase('tr') + ' çizilmeye başlanmıştır. Şeklin tamamlanması için kaç doğru parçası daha çizilmelidir?', svg: kagitSvg(9, 5, [{ P: P.slice(0, k + 1), kapali: false, cizgi: '#1A4CB0' }, { P: P, kapali: false, cizgi: 'none', nokta: true }], { noktali: true }), gk: n + '-' + k + JSON.stringify(P), opts: s.opts, ans: s.ans, uzun: false, kanit: { n: n, k: k }, why: SEKIL_AD[n] + ' ' + n + ' kenarlıdır. ' + k + ' kenar çizilmiş; ' + n + ' − ' + k + ' = ' + kalan + ' kenar daha çizilmelidir.' };
 });
 /* şekillerle yapılmış resim: ev (kare gövde, üçgen çatı, dikdörtgen kapı, kare pencereler) ve ağaçlar (üçgen + dikdörtgen gövde) */
 function resimSvg(pencere, agac, gunes) {
@@ -24184,7 +24260,7 @@ konu({ id: 'm3-4-3', sinif: 3, ders: 'mat', birim: 3, ad: 'Geometrik şekiller �
   dene: DeneSayi(function (r) {
     const n1 = r.pick([3, 5, 6]), P1 = r.pick(CZ_SEKIL[n1]), w = r.int(3, 7), h = r.int(1, 3) + (r() < 0.5 ? 0 : 1), hh = h === w ? h - 1 || 2 : h, D = [[1, 1], [1 + w, 1], [1 + w, 1 + hh], [1, 1 + hh]], n4 = r.pick([5, 6, 8]), P4 = r.pick(CZ_SEKIL[n4]), k = r.int(2, n4 - 2);
     return [
-      { yonerge: 'Kırmızı noktalar sırayla birleştirilecek. Oluşacak şeklin kaç kenarı olur?', gorsel: kagitSvg(9, 5, [{ P: P1, kapali: false, cizgi: 'none', nokta: true, harf: true }], { noktali: true }), soru: 'Şeklin kaç kenarı olur?', cevap: n1, ipucu: 'Noktaları say: her nokta bir köşedir ve köşe sayısı kadar kenar olur.', tebrik: 'Doğru! ' + n1 + ' nokta, ' + n1 + ' kenar: ' + SEKIL_AD[n1].toLowerCase() + '.' },
+      { yonerge: 'Kırmızı noktalar sırayla birleştirilecek. Oluşacak şeklin kaç kenarı olur?', gorsel: kagitSvg(9, 5, [{ P: P1, kapali: false, cizgi: 'none', nokta: true, harf: true }], { noktali: true }), soru: 'Şeklin kaç kenarı olur?', cevap: n1, ipucu: 'Noktaları say: her nokta bir köşedir ve köşe sayısı kadar kenar olur.', tebrik: 'Doğru! ' + n1 + ' nokta, ' + n1 + ' kenar: ' + SEKIL_AD[n1].toLocaleLowerCase('tr') + '.' },
       { yonerge: 'Kareli kâğıttaki dikdörtgenin yatay kenarını ölç. Kare kenarlarını say.', gorsel: kagitSvg(10, 6, [{ P: D, renk: '#B9D5FF' }], {}), soru: 'Yatay kenar kaç birim?', cevap: w, birim: 'birim', ipucu: 'Üst kenar boyunca soldan sağa kare kenarlarını tek tek say.', tebrik: 'Harika! Yatay kenar ' + w + ' birim.' },
       { yonerge: 'Şimdi aynı dikdörtgenin dikey kenarını ölç.', gorsel: kagitSvg(10, 6, [{ P: D, renk: '#FFE4C7' }], {}), soru: 'Dikey kenar kaç birim?', cevap: hh, birim: 'birim', ipucu: 'Sol kenar boyunca yukarıdan aşağıya kare kenarlarını say.', tebrik: 'Doğru! Dikey kenar ' + hh + ' birim.' },
       { yonerge: 'Bu şekil henüz tamamlanmadı. Kaç doğru parçası daha çizilmeli?', gorsel: kagitSvg(9, 5, [{ P: P4.slice(0, k + 1), kapali: false, cizgi: '#1A4CB0' }, { P: P4, kapali: false, cizgi: 'none', nokta: true }], { noktali: true }), soru: 'Kaç doğru parçası daha çizilmeli?', cevap: n4 - k, ipucu: 'Toplam ' + n4 + ' nokta var; şeklin ' + n4 + ' kenarı olacak. Çizilmiş kenarları say ve çıkar.', tebrik: 'Harika! ' + n4 + ' − ' + k + ' = ' + (n4 - k) + ' kenar daha.' }
@@ -24210,7 +24286,7 @@ turEkle('cvKenar', 'MAT.3.3.4', function (r) {
   const n = r.pick([3, 4, 4, 5]), P = n === 3 ? r.pick(SEKIL[3]) : n === 4 ? r.pick([SEKIL[4][2], SEKIL[4][3]]) : SEKIL[5][2], l = []; for (let i = 0; i < n; i++) l.push(r.int(3, 18));
   if (n === 3) { l.sort(function (a, b) { return a - b; }); if (l[0] + l[1] <= l[2]) l[2] = l[0] + l[1] - 1; }
   const m = r() < 0.3, c = l.reduce(function (a, b) { return a + b; }, 0), s = sayiSecenek(r, c, r.shuffle([c + 2, c - 2, c + 10, c - l[0], c + l[1], c - 1].filter(function (x) { return x !== c && x > 0; })), 1, 400);
-  return { q: 'Kenar uzunlukları şekildeki gibi olan ' + SEKIL_AD[n].toLowerCase() + ' biçimindeki ' + (m ? 'bahçenin' : 'kartonun') + ' çevre uzunluğu kaç ' + (m ? 'metredir' : 'santimetredir') + '?', svg: kenarliSvg(P, l.map(function (x) { return x + (m ? ' m' : ' cm'); }), r.pick(['#B9D5FF', '#FFE4C7', '#D3F4E4'])), gk: n + l.join('.') + m, opts: s.opts, ans: s.ans, uzun: false, kanit: { l: l }, why: 'Çevre uzunluğu, bütün kenar uzunluklarının toplamıdır: ' + l.join(' + ') + ' = ' + c + (m ? ' m.' : ' cm.') };
+  return { q: 'Kenar uzunlukları şekildeki gibi olan ' + SEKIL_AD[n].toLocaleLowerCase('tr') + ' biçimindeki ' + (m ? 'bahçenin' : 'kartonun') + ' çevre uzunluğu kaç ' + (m ? 'metredir' : 'santimetredir') + '?', svg: kenarliSvg(P, l.map(function (x) { return x + (m ? ' m' : ' cm'); }), r.pick(['#B9D5FF', '#FFE4C7', '#D3F4E4'])), gk: n + l.join('.') + m, opts: s.opts, ans: s.ans, uzun: false, kanit: { l: l }, why: 'Çevre uzunluğu, bütün kenar uzunluklarının toplamıdır: ' + l.join(' + ') + ' = ' + c + (m ? ' m.' : ' cm.') };
 });
 turEkle('cvDuzgun', 'MAT.3.3.4', function (r) {
   const t = r.int(0, 2); let q, c, why, yan;
@@ -24410,7 +24486,7 @@ function eksenKur(S, x1, y1, x2, y2) { return S.e(0, 0, function (n) { svgEl('pa
 const SM_SEC = ['Evet; bu çizgi boyunca katlanınca iki parça üst üste gelir', 'Hayır; bu çizgi boyunca katlanınca iki parça üst üste gelmez', 'Hayır; bu şeklin hiç simetri doğrusu yoktur'];
 turEkle('smDogruMu', 'MAT.3.3.6', function (r) {
   const s = r.pick(['kare', 'dik', 'daire']), c = r.pick(SM_CIZGI[s]), g = smGecerli(s, c);
-  return { q: 'Kesikli çizgi, ' + SM_AD[s].toLowerCase() + ' için bir simetri doğrusu mudur?', svg: simetriSvg(s, [c]), gk: s + c, opts: SM_SEC, ans: g ? 0 : 1, uzun: true, kanit: { s: s, c: c }, why: 'Çizgi ' + SM_NEDEN[c] + '. ' + (g ? 'Şekil bu çizgi boyunca katlanınca iki parça tam üst üste gelir; bu bir simetri doğrusudur.' : (s === 'dik' && c.indexOf('kosegen') === 0 ? 'Dikdörtgen köşegeni boyunca katlanınca parçalar üst üste gelmez; köşegen dikdörtgenin simetri doğrusu değildir.' : 'Katlanınca parçalar üst üste gelmez; bu bir simetri doğrusu değildir.')) };
+  return { q: 'Kesikli çizgi, ' + SM_AD[s].toLocaleLowerCase('tr') + ' için bir simetri doğrusu mudur?', svg: simetriSvg(s, [c]), gk: s + c, opts: SM_SEC, ans: g ? 0 : 1, uzun: true, kanit: { s: s, c: c }, why: 'Çizgi ' + SM_NEDEN[c] + '. ' + (g ? 'Şekil bu çizgi boyunca katlanınca iki parça tam üst üste gelir; bu bir simetri doğrusudur.' : (s === 'dik' && c.indexOf('kosegen') === 0 ? 'Dikdörtgen köşegeni boyunca katlanınca parçalar üst üste gelmez; köşegen dikdörtgenin simetri doğrusu değildir.' : 'Katlanınca parçalar üst üste gelmez; bu bir simetri doğrusu değildir.')) };
 });
 turEkle('smSay', 'MAT.3.3.6', function (r) {
   const s = r.pick(['kare', 'dik', 'daire']), l = r.shuffle(SM_CIZGI[s]).slice(0, r.int(2, 4)), n = l.filter(function (c) { return smGecerli(s, c); }).length, opts = ['0', '1', '2', '3', '4'].slice(0, l.length + 1);
@@ -25503,9 +25579,9 @@ turEkle('m3KesirKadar3', 'MAT.3.2.9', function (r) {
   const payda = r.pick([2, 3, 4, 5]), birim = r.int(2, 10), butun = payda * birim;
   const dogru = birim;
   const s = sayiSecenek(r, dogru, [butun, payda, dogru + 1, dogru * 2], 1, 200);
-  return { q: butun + ' cevizin 1/' + payda + '\u2019i kaç cevizdir?', gk: 'kk3|' + butun + '|' + payda,
+  return { q: butun + ' cevizin 1/' + payda + '\u2019' + ekIyelik(payda) + ' kaç cevizdir?', gk: 'kk3|' + butun + '|' + payda,
     opts: s.opts, ans: s.ans,
-    why: butun + ' : ' + payda + ' = ' + dogru + '. Bütünün 1/' + payda + '\u2019i ' + dogru + ' cevizdir.' };
+    why: butun + ' : ' + payda + ' = ' + dogru + '. Bütünün 1/' + payda + '\u2019' + ekIyelik(payda) + ' ' + dogru + ' cevizdir.' };
 });
 
 kKonu('m3-2-16', 3, 'mat', 1, 'Bütünün kesri kadarını bulma', 'MAT.3.2.9', ['m3KesirKadar3', 'bkParca'], [
@@ -25738,7 +25814,7 @@ turEkle('saSure2', 'MAT.3.1.13', function (r) {
     saDk(saEkle5(b[0], b[1], dk + 60)[0], saEkle5(b[0], b[1], dk + 60)[1])].filter(function (x) { return x !== d; });
   const s = secenekKur(r, d, tekilAl(yan, 3));
   const sa = Math.floor(dk / 60), kalan = dk % 60;
-  return { q: 'Film saat ' + saDk(b[0], b[1]) + '\u2019de başladı ve ' + (sa ? sa + ' saat ' : '') + (kalan ? kalan + ' dakika' : '') + ' sürdü. Saat kaçta bitti?',
+  return { q: 'Film saat ' + saDk(b[0], b[1]) + '\u2019' + saatEk(b[0], b[1]) + ' başladı ve ' + (sa ? sa + ' saat ' : '') + (kalan ? kalan + ' dakika' : '') + ' sürdü. Saat kaçta bitti?',
     gk: 'ssr|' + b.join('.') + '|' + dk, opts: s.opts, ans: s.ans, kanit: { h: b[0], m: b[1], ek: dk },
     why: saDk(b[0], b[1]) + ' üzerine ' + (sa ? sa + ' saat ' : '') + (kalan ? kalan + ' dakika' : '') + ' eklenir: ' + d + '.' };
 });
@@ -25750,14 +25826,14 @@ turEkle('saFark', 'MAT.3.1.13', function (r) {
   const yapi = function (x) { const s2 = Math.floor(x / 60), k2 = x % 60; return ((s2 ? s2 + ' saat ' : '') + (k2 ? k2 + ' dakika' : '')).trim(); };
   const yan = [yapi(dk + 15), yapi(dk - 15), yapi(dk + 30), yapi(dk + 60)].filter(function (x) { return x && x !== d; });
   const s = secenekKur(r, d, tekilAl(yan, 3));
-  return { q: 'Ders saat ' + saDk(b[0], b[1]) + '\u2019de başladı, ' + saDk(son[0], son[1]) + '\u2019de bitti. Ne kadar sürdü?',
+  return { q: 'Ders saat ' + saDk(b[0], b[1]) + '\u2019' + saatEk(b[0], b[1]) + ' başladı, ' + saDk(son[0], son[1]) + '\u2019' + saatEk(son[0], son[1]) + ' bitti. Ne kadar sürdü?',
     gk: 'sfk|' + b.join('.') + '|' + dk, opts: s.opts, ans: s.ans,
     why: 'Bitiş saatinden başlangıç saati çıkarılır: ' + saDk(son[0], son[1]) + ' \u2212 ' + saDk(b[0], b[1]) + ' = ' + d + '.' };
 });
 soruDogruYanlis('saDy', 'MAT.3.1.12', 'Saat okuma ve süre',
   ['Kadrandaki her rakam 5 dakikadır.', 'Bir saat 60 dakikadır.', 'Bir günde 24 saat vardır.',
    'Yarım saat 30 dakikadır.', 'Çeyrek saat 15 dakikadır.', 'Akrep saati, yelkovan dakikayı gösterir.',
-   'Öğleden sonra saat 3, 24 saatlik gösterimde 15:00\u2019tır.', 'Akrep bir günde iki tur atar.'],
+   'Öğleden sonra saat 3, 24 saatlik gösterimde 15:00 olur.', 'Akrep bir günde iki tur atar.'],
   [['Bir saat 100 dakikadır.', 'Bir saat 60 dakikadır.'],
    ['Yelkovan saati gösterir.', 'Yelkovan dakikayı, akrep saati gösterir.'],
    ['Çeyrek saat 25 dakikadır.', 'Çeyrek saat 15 dakikadır.'],
@@ -25818,7 +25894,7 @@ konu({ id: 'm3-2-11', sinif: 3, ders: 'mat', birim: 1, ad: 'Öğleden önce, ö�
     ], ['Bir gün 24 saattir: gece yarısından gece yarısına.', 'Günün bölümleri']),
     sSaat(1, '24 saatlik gösterim', [9, 0], [
       { say: 'Akrepli saat günde iki tur atar, bu yüzden 9 iki kez görünür.', h: 9, m: 0, oku: 'Sabah 9 → 09:00', dij: [9, 0] },
-      { say: 'Sabahki 9, 24 saatlik gösterimde 09:00\u2019dır.', oku: 'Öğleden önce: 09:00' },
+      { say: 'Sabahki 9, 24 saatlik gösterimde 09:00 olur.', oku: 'Öğleden önce: 09:00' },
       { say: 'Akşamki 9 ise 21:00 olur.', oku: 'Öğleden sonra: 21:00' },
       { say: 'Öğleden sonraki saate 12 eklenir.', oku: '9 + 12 = 21' }
     ], ['Öğleden sonraki saatlere 12 eklenerek 24 saatlik gösterim bulunur.', '24 saat']),
@@ -25984,7 +26060,7 @@ turEkle('m4Yuvarla', 'MAT.4.1.4', function (r) {
   const n = r.int(1000, 999999), hane = r.pick([1, 2, 3]), bas = Math.pow(10, hane);
   const alt = Math.floor(n / bas) * bas, ust = alt + bas, dogru = (n - alt) >= bas / 2 ? ust : alt;
   const s = secenekKur(r, sayiNokta(dogru), tekilAl([sayiNokta(dogru === alt ? ust : alt), sayiNokta(alt + bas * 2), sayiNokta(Math.max(0, alt - bas))], 3));
-  return { q: sayiNokta(n) + ' sayısı en yakın ' + sayiNokta(bas) + '\u2019e nasıl yuvarlanır?', gk: 'm4yu|' + n + '|' + hane, opts: s.opts, ans: s.ans,
+  return { q: sayiNokta(n) + ' sayısı en yakın ' + sayiNokta(bas) + '\u2019' + ekYonelme(bas) + ' nasıl yuvarlanır?', gk: 'm4yu|' + n + '|' + hane, opts: s.opts, ans: s.ans,
     why: sayiNokta(n) + ' sayısı ' + sayiNokta(alt) + ' ile ' + sayiNokta(ust) + ' arasındadır. ' + (dogru === ust ? 'Üst sınıra daha yakın olduğu için ' : 'Alt sınıra daha yakın olduğu için ') + sayiNokta(dogru) + ' olarak yuvarlanır.' };
 });
 /* --- 1-4 Roma rakamları --- */
@@ -26127,7 +26203,7 @@ konu({ id: 'm4-1-3', sinif: 4, ders: 'mat', birim: 0, ad: 'Yuvarlama ve tahmin',
     return [1, 2, 3].map(function () {
       const n = r.int(1000, 99999), hane = r.pick([1, 2, 3]), bas = Math.pow(10, hane);
       const alt = Math.floor(n / bas) * bas, dogru = (n - alt) >= bas / 2 ? alt + bas : alt;
-      return { yonerge: 'Sayıyı yuvarla.', soru: sayiNokta(n) + ' sayısını en yakın ' + sayiNokta(bas) + '\u2019e yuvarla.', cevap: dogru,
+      return { yonerge: 'Sayıyı yuvarla.', soru: sayiNokta(n) + ' sayısını en yakın ' + sayiNokta(bas) + '\u2019' + ekYonelme(bas) + ' yuvarla.', cevap: dogru,
         ipucu: 'Yuvarlanacak basamağın sağındaki rakama bak.', tebrik: sayiNokta(n) + ' ≈ ' + sayiNokta(dogru) };
     });
   })
@@ -26211,6 +26287,9 @@ const M4_AD = ['Ali', 'Ayşe', 'Mehmet', 'Zeynep', 'Emre', 'Elif', 'Can', 'Defne
 const M4_NESNE = [['kitap', 'kitabı'], ['kalem', 'kalemi'], ['bilye', 'bilyesi'], ['çıkartma', 'çıkartması'],
   ['boncuk', 'boncuğu'], ['madalyon', 'madalyonu'], ['fidan', 'fidanı'], ['kutu', 'kutusu'], ['bilet', 'bileti'], ['şeker', 'şekeri']];
 
+/* belirtme hâli: bilet → bileti, bilye → bilyeyi, boncuk → boncuğu */
+function m4Bel(n) { return trUnluBiter(n[0]) ? n[0] + trEk(n[0], 'i') : n[1]; }
+
 turEkle('m4Topla', 'MAT.4.2.1', function (r) {
   const a = r.int(1000, 99999), b = r.int(1000, 99999), c = a + b;
   const s = secenekKur(r, sayiNokta(c), tekilAl([sayiNokta(c + 10), sayiNokta(c - 10), sayiNokta(c + 100), sayiNokta(c - 1)], 3));
@@ -26241,8 +26320,8 @@ turEkle('m4Problem', 'MAT.4.2.5', function (r) {
   const ad = r.pick(M4_AD), n = r.pick(M4_NESNE), a = r.int(120, 4800), b = r.int(60, 2500), artir = r() < 0.5;
   const c = artir ? a + b : a - b;
   const s = secenekKur(r, sayiNokta(c), tekilAl([sayiNokta(artir ? a - b : a + b), sayiNokta(c + 10), sayiNokta(c - 100)], 3));
-  const q = artir ? ad + '\u2019nin ' + sayiNokta(a) + ' ' + n[0] + 'ı vardı. ' + sayiNokta(b) + ' ' + n[0] + ' daha aldı. ' + ad + '\u2019nin kaç ' + n[0] + 'ı oldu?'
-    : ad + '\u2019nin ' + sayiNokta(a) + ' ' + n[0] + 'ı vardı. Bunların ' + sayiNokta(b) + ' tanesini arkadaşlarına verdi. Geriye kaç ' + n[0] + 'ı kaldı?';
+  const q = artir ? ad + '\u2019' + trEk(ad, 'in') + ' ' + sayiNokta(a) + ' ' + n[1] + ' vardı. ' + sayiNokta(b) + ' ' + n[0] + ' daha aldı. ' + ad + '\u2019' + trEk(ad, 'in') + ' kaç ' + n[1] + ' oldu?'
+    : ad + '\u2019' + trEk(ad, 'in') + ' ' + sayiNokta(a) + ' ' + n[1] + ' vardı. Bunların ' + sayiNokta(b) + ' tanesini arkadaşlarına verdi. Geriye kaç ' + n[1] + ' kaldı?';
   return { q: q, gk: 'm4p|' + a + '|' + b + '|' + artir, opts: s.opts, ans: s.ans, uzun: true,
     why: (artir ? 'Toplama yaparız: ' + sayiNokta(a) + ' + ' + sayiNokta(b) : 'Çıkarma yaparız: ' + sayiNokta(a) + ' - ' + sayiNokta(b)) + ' = ' + sayiNokta(c) + '.' };
 });
@@ -26281,7 +26360,7 @@ turEkle('m4CarpProblem', 'MAT.4.3.5', function (r) {
 turEkle('m4BolProblem', 'MAT.4.3.5', function (r) {
   const ad = r.pick(M4_AD), n = r.pick(M4_NESNE), kisi = r.int(3, 12), pay = r.int(8, 120), toplam = kisi * pay;
   const s = secenekKur(r, sayiNokta(pay), tekilAl([sayiNokta(pay + 1), sayiNokta(toplam), sayiNokta(pay * kisi + kisi)], 3));
-  return { q: ad + ' ' + sayiNokta(toplam) + ' ' + n[0] + 'ı ' + kisi + ' arkadaşına eşit olarak paylaştırdı. Her arkadaşa kaç ' + n[0] + ' düşmüştür?',
+  return { q: ad + ' ' + sayiNokta(toplam) + ' ' + m4Bel(n) + ' ' + kisi + ' arkadaşına eşit olarak paylaştırdı. Her arkadaşa kaç ' + n[0] + ' düşmüştür?',
     gk: 'm4bp|' + toplam + '|' + kisi, opts: s.opts, ans: s.ans, uzun: true,
     why: 'Bölme yaparız: ' + sayiNokta(toplam) + ' ÷ ' + kisi + ' = ' + sayiNokta(pay) + '.' };
 });
@@ -26384,8 +26463,8 @@ konu({ id: 'm4-2-3', sinif: 4, ders: 'mat', birim: 1, ad: 'Tahmin ve problem ç�
   dene: DeneSayi(function (r) {
     return [1, 2, 3].map(function () {
       const ad = r.pick(M4_AD), n = r.pick(M4_NESNE), a = r.int(200, 9000), b = r.int(100, 4000), artir = r() < 0.5;
-      return { yonerge: 'Problemi çöz.', soru: artir ? ad + '\u2019nin ' + sayiNokta(a) + ' ' + n[0] + 'ı vardı, ' + sayiNokta(b) + ' tane daha aldı. Kaç ' + n[0] + 'ı oldu?'
-          : ad + '\u2019nin ' + sayiNokta(a) + ' ' + n[0] + 'ı vardı, ' + sayiNokta(b) + ' tanesini verdi. Kaç ' + n[0] + 'ı kaldı?',
+      return { yonerge: 'Problemi çöz.', soru: artir ? ad + '\u2019' + trEk(ad, 'in') + ' ' + sayiNokta(a) + ' ' + n[1] + ' vardı, ' + sayiNokta(b) + ' tane daha aldı. Kaç ' + n[1] + ' oldu?'
+          : ad + '\u2019' + trEk(ad, 'in') + ' ' + sayiNokta(a) + ' ' + n[1] + ' vardı, ' + sayiNokta(b) + ' tanesini verdi. Kaç ' + n[1] + ' kaldı?',
         cevap: artir ? a + b : a - b, ipucu: artir ? 'Arttığı için toplama yap.' : 'Azaldığı için çıkarma yap.',
         tebrik: sayiNokta(a) + (artir ? ' + ' : ' - ') + sayiNokta(b) + ' = ' + sayiNokta(artir ? a + b : a - b) };
     });
@@ -26513,7 +26592,7 @@ turEkle('m4KesirProblem', 'MAT.4.4.5', function (r) {
   const q = r.pick([4, 5, 6, 8, 10]), p = r.int(1, q - 1), toplam = q * r.int(3, 12), pay = toplam / q * p;
   const nesne = r.pick(M4_NESNE), ad = r.pick(M4_AD);
   const s = secenekKur(r, String(pay), tekilAl([String(pay + toplam / q), String(toplam - pay), String(toplam / q)], 3));
-  return { q: ad + '\u2019nin ' + toplam + ' ' + nesne[0] + 'ı var. Bunların ' + kesirYaz(p, q) + '\u2019ini kardeşine verdi. Kaç ' + nesne[0] + ' vermiştir?',
+  return { q: ad + '\u2019' + trEk(ad, 'in') + ' ' + toplam + ' ' + nesne[1] + ' var. Bunların ' + kesirYaz(p, q) + '\u2019' + ekIyelikBel(q) + ' kardeşine verdi. Kaç ' + nesne[0] + ' vermiştir?',
     gk: 'm4kpr|' + toplam + '|' + p + '|' + q, opts: s.opts, ans: s.ans, uzun: true,
     why: 'Önce bir parçayı buluruz: ' + toplam + ' ÷ ' + q + ' = ' + (toplam / q) + '. Sonra ' + p + ' parça alırız: ' + (toplam / q) + ' × ' + p + ' = ' + pay + '.' };
 });
@@ -26651,7 +26730,10 @@ const DORTGEN = [
   ['eşkenar dörtgen', 'Dört kenarı eşit olan, açıları dik olmayan dörtgendir.', 4, 4]
 ];
 const UCGEN_TUR = [['eşkenar üçgen', 'üç kenarı da eşit'], ['ikizkenar üçgen', 'iki kenarı eşit'],
-  ['çeşitkenar üçgen', 'üç kenarı da farklı'], ['dik üçgen', 'bir açısı 90°']];
+  ['çeşitkenar üçgen', 'üç kenarı da farklı'], ['dik üçgen', 'bir açısı dik açı']];
+/* birim kısaltmasını soruda okunuşuyla yazar: L → litre, mL → mililitre; ek bu okunuşa göre gelir */
+const OLCU_AD = { km: 'kilometre', m: 'metre', cm: 'santimetre', mm: 'milimetre', kg: 'kilogram', g: 'gram', L: 'litre', mL: 'mililitre', 'yarım L': 'yarım litre' };
+function olcuAd(b) { return OLCU_AD[b] || b; }
 const OLCU = [
   ['km', 'm', 1000, 'uzunluk'], ['m', 'cm', 100, 'uzunluk'], ['cm', 'mm', 10, 'uzunluk'], ['m', 'mm', 1000, 'uzunluk'],
   ['ton', 'kg', 1000, 'kütle'], ['kg', 'g', 1000, 'kütle'],
@@ -26664,7 +26746,7 @@ turEkle('m4Aci', 'MAT.4.5.1', function (r) {
   const x = r.pick(ACI_TUR), olc = x[0] === 'dik açı' ? 90 : x[0] === 'doğru açı' ? 180 : x[0] === 'dar açı' ? r.int(10, 89) : r.int(91, 179);
   const s = secenekKur(r, x[0], ACI_TUR.filter(function (y) { return y[0] !== x[0]; }).map(function (y) { return y[0]; }));
   return { q: 'Ölçüsü ' + olc + '° olan açı hangi türdendir?', gk: 'm4a|' + olc, opts: s.opts, ans: s.ans,
-    why: olc + '° bir ' + x[0] + 'dır; ' + x[1] + '.' };
+    why: olc + '° bir ' + trDir(x[0]) + '; ' + x[1] + '.' };
 });
 turEkle('m4AciOlc', 'MAT.4.5.1', function (r) {
   const a = r.int(10, 170), tam = r.pick([90, 180]), b = tam - a;
@@ -26679,7 +26761,7 @@ turEkle('m4Sekil', 'MAT.4.5.2', function (r) {
 });
 turEkle('m4Ucgen', 'MAT.4.5.2', function (r) {
   const x = r.pick(UCGEN_TUR), s = secenekKur(r, x[0], UCGEN_TUR.filter(function (y) { return y[0] !== x[0]; }).map(function (y) { return y[0]; }));
-  return { q: 'Hangi üçgende ' + x[1] + 'dir?', gk: 'm4u|' + x[0], opts: s.opts, ans: s.ans, why: x[0].charAt(0).toLocaleUpperCase('tr') + x[0].slice(1) + ': ' + x[1] + '.' };
+  return { q: 'Hangi üçgende ' + trDir(x[1]) + '?', gk: 'm4u|' + x[0], opts: s.opts, ans: s.ans, why: x[0].charAt(0).toLocaleUpperCase('tr') + x[0].slice(1) + ': ' + x[1] + '.' };
 });
 turEkle('m4Cevre', 'MAT.4.5.3', function (r) {
   const tur = r.pick(['kare', 'dikdörtgen', 'üçgen']);
@@ -26700,13 +26782,13 @@ turEkle('m4Alan', 'MAT.4.5.4', function (r) {
 turEkle('m4Donusum', 'MAT.4.6.1', function (r) {
   const x = r.pick(OLCU), n = r.int(2, 48), c = n * x[2];
   const s = secenekKur(r, sayiNokta(c) + ' ' + x[1], tekilAl([sayiNokta(c * 10) + ' ' + x[1], sayiNokta(Math.floor(c / 10)) + ' ' + x[1], sayiNokta(n) + ' ' + x[1]], 3));
-  return { q: n + ' ' + x[0] + ' kaç ' + x[1] + 'dir?', gk: 'm4dn|' + x[0] + '|' + n, opts: s.opts, ans: s.ans,
+  return { q: n + ' ' + x[0] + ' kaç ' + trDir(olcuAd(x[1])) + '?', gk: 'm4dn|' + x[0] + '|' + n, opts: s.opts, ans: s.ans,
     why: '1 ' + x[0] + ' = ' + sayiNokta(x[2]) + ' ' + x[1] + '. ' + n + ' × ' + sayiNokta(x[2]) + ' = ' + sayiNokta(c) + ' ' + x[1] + '.' };
 });
 turEkle('m4DonusumTers', 'MAT.4.6.1', function (r) {
   const x = r.pick(OLCU), n = r.int(2, 20), c = n * x[2];
   const s = secenekKur(r, n + ' ' + x[0], tekilAl([(n * 10) + ' ' + x[0], (n + 1) + ' ' + x[0], Math.max(1, Math.floor(n / 2)) + ' ' + x[0]], 3));
-  return { q: sayiNokta(c) + ' ' + x[1] + ' kaç ' + x[0] + 'dir?', gk: 'm4dt|' + x[0] + '|' + n, opts: s.opts, ans: s.ans,
+  return { q: sayiNokta(c) + ' ' + x[1] + ' kaç ' + trDir(olcuAd(x[0])) + '?', gk: 'm4dt|' + x[0] + '|' + n, opts: s.opts, ans: s.ans,
     why: sayiNokta(c) + ' ÷ ' + sayiNokta(x[2]) + ' = ' + n + ' ' + x[0] + '.' };
 });
 turEkle('m4Zaman', 'MAT.4.6.2', function (r) {
@@ -26716,7 +26798,7 @@ turEkle('m4Zaman', 'MAT.4.6.2', function (r) {
   const ik = function (n) { return (n < 10 ? '0' : '') + n; };
   const dogru = ik(s2) + '.' + ik(d2);
   const s = secenekKur(r, dogru, tekilAl([ik((s2 + 1) % 24) + '.' + ik(d2), ik(s2) + '.' + ik((d2 + 10) % 60), ik((s2 + 23) % 24) + '.' + ik(d2)], 3));
-  return { q: 'Saat ' + ik(s1) + '.' + ik(d1) + '\u2019de başlayan ' + sure + ' dakikalık bir etkinlik saat kaçta biter?',
+  return { q: 'Saat ' + ik(s1) + '.' + ik(d1) + '\u2019' + saatEk(s1, d1) + ' başlayan ' + sure + ' dakikalık bir etkinlik saat kaçta biter?',
     gk: 'm4z|' + t1 + '|' + sure, opts: s.opts, ans: s.ans,
     why: ik(s1) + '.' + ik(d1) + ' + ' + sure + ' dakika = ' + dogru + '. (60 dakika 1 saattir.)' };
 });
@@ -26775,7 +26857,7 @@ konu({ id: 'm4-5-1', sinif: 4, ders: 'mat', birim: 4, ad: 'Açılar', cikti: 'MA
       const dogru = olc < 90 ? 'Dar açı' : olc === 90 ? 'Dik açı' : 'Geniş açı';
       const sec = ['Dar açı', 'Dik açı', 'Geniş açı'];
       return { yonerge: 'Bu açı hangi türdendir?', soru: olc + '°', secenekler: sec, dogru: sec.indexOf(dogru),
-        ipucu: '90° dik açıdır.', tebrik: olc + '° bir ' + dogru.toLocaleLowerCase('tr') + 'dır.' };
+        ipucu: '90° dik açıdır.', tebrik: olc + '° bir ' + trDir(dogru.toLocaleLowerCase('tr')) + '.' };
     });
   })
 });
@@ -26874,7 +26956,7 @@ konu({ id: 'm4-6-1', sinif: 4, ders: 'mat', birim: 5, ad: 'Ölçü birimlerini d
   dene: DeneSayi(function (r) {
     return [1, 2, 3].map(function () {
       const x = r.pick(OLCU.filter(function (o) { return o[3] !== 'zaman'; })), n = r.int(2, 30);
-      return { yonerge: 'Dönüşümü yap.', soru: n + ' ' + x[0] + ' kaç ' + x[1] + 'dir?', cevap: n * x[2], birim: x[1],
+      return { yonerge: 'Dönüşümü yap.', soru: n + ' ' + x[0] + ' kaç ' + trDir(olcuAd(x[1])) + '?', cevap: n * x[2], birim: x[1],
         ipucu: '1 ' + x[0] + ' = ' + sayiNokta(x[2]) + ' ' + x[1], tebrik: n + ' × ' + sayiNokta(x[2]) + ' = ' + sayiNokta(n * x[2]) + ' ' + x[1] };
     });
   })
@@ -26906,7 +26988,7 @@ konu({ id: 'm4-6-2', sinif: 4, ders: 'mat', birim: 5, ad: 'Zaman ölçüleri', c
   dene: DeneSayi(function (r) {
     return [1, 2, 3].map(function () {
       const x = r.pick(OLCU.filter(function (o) { return o[3] === 'zaman'; })), n = r.int(2, 12);
-      return { yonerge: 'Dönüşümü yap.', soru: n + ' ' + x[0] + ' kaç ' + x[1] + 'dir?', cevap: n * x[2], birim: x[1],
+      return { yonerge: 'Dönüşümü yap.', soru: n + ' ' + x[0] + ' kaç ' + trDir(olcuAd(x[1])) + '?', cevap: n * x[2], birim: x[1],
         ipucu: '1 ' + x[0] + ' = ' + x[2] + ' ' + x[1], tebrik: n + ' × ' + x[2] + ' = ' + (n * x[2]) + ' ' + x[1] };
     });
   })
@@ -27296,7 +27378,7 @@ kKonu('m4-6-5', 4, 'mat', 5, 'Alan ölçme', 'MAT.4.6.1', ['m4Alan', 'm4Sekil', 
     ['Karenin alanı = kenar × kenar.', 'Kare'],
     ['Birim kareleri tek tek saymak da aynı sonucu verir.', 'Sayarak'],
     ['Alan hesabında birimler aynı olmalıdır.', 'Aynı birim'],
-    ['Sonuç "birimkare" olarak yazılır.', 'Sonuç'],
+    ['Sonuç, birim kare cinsinden yani santimetrekare, metrekare gibi yazılır.', 'Sonuç'],
   ], ['Dikdörtgenin alanı kenarların çarpımıdır.', 'Hesap']],
   ['Günlük hayatta', [
     ['Odaya halı alırken alan hesaplanır.', 'Halı'],
@@ -27602,7 +27684,7 @@ turEkle('m4TekCift', 'MAT.4.1.6', function (r) {
   const n = r.int(10, 9999), c = n % 2 === 0 ? 'Çift' : 'Tek';
   const s = secenekKur(r, c, ['Tek', 'Çift'].filter(function (x) { return x !== c; }).concat(['Ne tek ne çift', 'Hem tek hem çift']));
   return { q: n + ' sayısı tek midir, çift midir?', gk: 'tc|' + n, opts: s.opts, ans: s.ans,
-    why: n + ' sayısının birler basamağı ' + (n % 10) + ' olduğu için sayı ' + c.toLowerCase() + 'tir.' };
+    why: n + ' sayısının birler basamağı ' + (n % 10) + ' olduğu için sayı ' + trDir(c.toLocaleLowerCase('tr')) + '.' };
 });
 turEkle('m4TekCiftBul', 'MAT.4.1.6', function (r) {
   const cift = r() < 0.5;
@@ -27773,8 +27855,8 @@ turEkle('m4Simetri', 'MAT.4.5.5', function (r) {
   const x = r.pick(veri);
   const dogru = String(x[1]);
   const s = secenekKur(r, dogru, veri.map(function (y) { return String(y[1]); }).filter(function (y) { return y !== dogru; }));
-  return { q: 'Bir ' + x[0] + 'in kaç simetri ekseni vardır?', gk: 'sm|' + x[0], opts: s.opts, ans: s.ans,
-    why: x[0].charAt(0).toUpperCase() + x[0].slice(1) + 'in ' + x[1] + ' simetri ekseni vardır.' };
+  return { q: 'Bir ' + x[0] + trEk(x[0], 'in') + ' kaç simetri ekseni vardır?', gk: 'sm|' + x[0], opts: s.opts, ans: s.ans,
+    why: x[0].charAt(0).toLocaleUpperCase('tr') + x[0].slice(1) + trEk(x[0], 'in') + ' ' + x[1] + ' simetri ekseni vardır.' };
 });
 turEkle('m4SimetriHarf', 'MAT.4.5.5', function (r) {
   const simetrik = ['A', 'H', 'İ', 'M', 'O', 'T', 'U', 'V', 'Y'];
@@ -28656,11 +28738,11 @@ turEkle('s4Bilim', 'SOS.4.4.2', function (r) {
   if (tip === 0) {
     const y = tekilAl(r.shuffle(TURK_BILIM.filter(function (b) { return b[0] !== x[0]; })).map(function (b) { return b[0]; }), 3);
     const s = secenekKur(r, x[0], y);
-    return { q: '"' + x[2] + '" Bu bilgi hangi bilim insanımıza aittir?', gk: 's4bi0|' + x[0] + '|' + y[0], opts: s.opts, ans: s.ans, why: x[0] + ' bir ' + x[1] + 'dir. ' + x[2], uzun: true };
+    return { q: '"' + x[2] + '" Bu bilgi hangi bilim insanımıza aittir?', gk: 's4bi0|' + x[0] + '|' + y[0], opts: s.opts, ans: s.ans, why: x[0] + ' bir ' + trDir(x[1]) + '. ' + x[2], uzun: true };
   }
   const y = tekilAl(r.shuffle(TURK_BILIM.filter(function (b) { return b[1] !== x[1]; })).map(function (b) { return b[1]; }), 3);
   const s = secenekKur(r, x[1], y);
-  return { q: x[0] + ' hangi alanda çalışmıştır?', gk: 's4bi1|' + x[0] + '|' + y[0], opts: s.opts, ans: s.ans, why: x[0] + ' bir ' + x[1] + 'dir. ' + x[2] };
+  return { q: x[0] + ' hangi alanda çalışmıştır?', gk: 's4bi1|' + x[0] + '|' + y[0], opts: s.opts, ans: s.ans, why: x[0] + ' bir ' + trDir(x[1]) + '. ' + x[2] };
 });
 turEkle('s4Meslek', 'SOS.4.5.1', function (r) {
   const x = r.pick(MESLEK), tip = r.int(0, 1);
@@ -28696,7 +28778,7 @@ turEkle('s4Ulke', 'SOS.4.7.1', function (r) {
   if (tip === 0) {
     const y = tekilAl(r.shuffle(ULKE.filter(function (u) { return u[1] !== x[1]; })).map(function (u) { return u[1]; }), 3);
     const s = secenekKur(r, x[1], y);
-    return { q: x[0] + ' ülkesinin başkenti neresidir?', gk: 's4u0|' + x[0] + '|' + y[0], opts: s.opts, ans: s.ans, why: x[0] + '\u2019ın başkenti ' + x[1] + '. ' + x[2] };
+    return { q: x[0] + ' ülkesinin başkenti neresidir?', gk: 's4u0|' + x[0] + '|' + y[0], opts: s.opts, ans: s.ans, why: x[0] + '\u2019' + trEk(x[0], 'in') + ' başkenti ' + x[1] + '. ' + x[2] };
   }
   const y = tekilAl(r.shuffle(ULKE.filter(function (u) { return u[0] !== x[0]; })).map(function (u) { return u[0]; }), 3);
   const s = secenekKur(r, x[0], y);
@@ -29374,7 +29456,7 @@ turEkle('s4Ihtiyac', 'SB.4.5.1', function (r) {
   const x = r.pick(SB_IHTIYAC);
   const s = secenekKur(r, x[1], [x[1] === 'ihtiyaç' ? 'istek' : 'ihtiyaç', 'hizmet', 'üretim']);
   return { q: '"' + x[0].charAt(0).toLocaleUpperCase('tr') + x[0].slice(1) + '" bir ihtiyaç mıdır, istek midir?', gk: 's4ih|' + x[0], opts: s.opts, ans: s.ans,
-    why: x[0].charAt(0).toLocaleUpperCase('tr') + x[0].slice(1) + ' bir ' + x[1] + 'tir. ' + x[2] };
+    why: x[0].charAt(0).toLocaleUpperCase('tr') + x[0].slice(1) + ' bir ' + trDir(x[1]) + '. ' + x[2] };
 });
 turEkle('s4Uretim', 'SB.4.5.2', function (r) {
   const x = r.pick(SB_URETIM), y = tekilAl(r.shuffle(SB_URETIM.filter(function (u) { return u[0] !== x[0]; })).map(function (u) { return u[0]; }), 3);
@@ -29444,7 +29526,7 @@ konu({ id: 's4-3-2', sinif: 4, ders: 'sos', birim: 2, ad: 'Yön bulma yöntemler
       r.shuffle([['kuzey', 'ana yön'], ['güney', 'ana yön'], ['doğu', 'ana yön'], ['batı', 'ana yön']]).slice(0, 3)
         .forEach(function (x) { l.push({ ad: x[0], grup: 0, neden: x[0].charAt(0).toLocaleUpperCase('tr') + x[0].slice(1) + ' bir ana yöndür.' }); });
       r.shuffle([['pusula', 'araç'], ['Kutup Yıldızı', 'işaret'], ['yosun', 'işaret'], ['karınca yuvası', 'işaret']]).slice(0, 3)
-        .forEach(function (x) { l.push({ ad: x[0], grup: 1, neden: x[0].charAt(0).toLocaleUpperCase('tr') + x[0].slice(1) + ' yön bulmaya yarayan bir ' + x[1] + 'tir.' }); });
+        .forEach(function (x) { l.push({ ad: x[0], grup: 1, neden: x[0].charAt(0).toLocaleUpperCase('tr') + x[0].slice(1) + ' yön bulmaya yarayan bir ' + trDir(x[1]) + '.' }); });
       return r.shuffle(l);
     };
     return [
@@ -29905,7 +29987,7 @@ turEkle('s4Duygu', 'SOS.4.1.1', function (r) {
 turEkle('s4Grup', 'SOS.4.1.3', function (r) {
   const x = r.pick(S4_GRUP), y = tekilAl(r.shuffle(S4_GRUP.filter(function (g) { return g[1] !== x[1]; })).map(function (g) { return g[1]; }), 3);
   const s = secenekKur(r, x[1], y);
-  return { q: x[0] + ' ne yapar?', gk: 's4gr|' + x[0] + '|' + y[0], opts: s.opts, ans: s.ans, why: x[0] + ' bir ' + x[2] + 'dur. ' + x[1], uzun: true };
+  return { q: x[0] + ' ne yapar?', gk: 's4gr|' + x[0] + '|' + y[0], opts: s.opts, ans: s.ans, why: x[0] + ' bir ' + trDir(x[2]) + '. ' + x[1], uzun: true };
 });
 turEkle('s4AtaOzellik', 'SOS.4.2.1', function (r) {
   const x = r.pick(S4_ATA_OZ), y = tekilAl(r.shuffle(S4_ATA_OZ.filter(function (a) { return a[1] !== x[1]; })).map(function (a) { return a[1]; }), 3);
@@ -29940,7 +30022,7 @@ turEkle('s4YerSekli', 'SOS.4.3.1', function (r) {
 turEkle('s4Iklim', 'SOS.4.3.2', function (r) {
   const x = r.pick(S4_IKLIM), y = tekilAl(r.shuffle(S4_IKLIM.filter(function (i) { return i[1] !== x[1]; })).map(function (i) { return i[1]; }), 3);
   const s = secenekKur(r, x[1], y);
-  return { q: x[0] + 'nin özelliği nedir?', gk: 's4ik|' + x[0] + '|' + y[0], opts: s.opts, ans: s.ans, why: x[0] + ': ' + x[1] + ' Yetişen ürünler: ' + x[2], uzun: true };
+  return { q: x[0] + trEk(x[0], 'in') + ' özelliği nedir?', gk: 's4ik|' + x[0] + '|' + y[0], opts: s.opts, ans: s.ans, why: x[0] + ': ' + x[1] + ' Yetişen ürünler: ' + x[2], uzun: true };
 });
 turEkle('s4HavaOlcu', 'SOS.4.3.2', function (r) {
   const x = r.pick(S4_HAVA), y = tekilAl(r.shuffle(S4_HAVA.filter(function (h) { return h[2] !== x[2]; })).map(function (h) { return h[2]; }), 3);
@@ -33015,7 +33097,7 @@ turEkle('toOzelMi', 'T.D.3.4', function (r) {
   const ozel = r() < 0.5;
   if (ozel) {
     const x = ozelSec(r), s = secenekKur(r, x.ad, r.shuffle(CINS_AD).slice(0, 3));
-    return { q: 'Aşağıdakilerden hangisi özel addır?', gk: 'too|' + x.ad, opts: s.opts, ans: s.ans, why: '"' + x.ad + '" bir ' + OZEL_TUR_AD[x.tur] + 'dır; tek bir varlığa verilir, bu yüzden özel addır ve büyük harfle başlar.' };
+    return { q: 'Aşağıdakilerden hangisi özel addır?', gk: 'too|' + x.ad, opts: s.opts, ans: s.ans, why: '"' + x.ad + '" bir ' + trDir(OZEL_TUR_AD[x.tur]) + '; tek bir varlığa verilir, bu yüzden özel addır ve büyük harfle başlar.' };
   }
   const c = r.pick(CINS_AD), y = [];
   for (let i = 0; i < 3; i++) { const o = ozelSec(r); if (y.indexOf(o.ad) < 0) y.push(o.ad); }
@@ -33032,7 +33114,7 @@ turEkle('toYazim', 'T.Y.3.3', function (r) {
 turEkle('toTur', 'T.D.3.4', function (r) {
   const x = ozelSec(r), baska = r.shuffle(Object.keys(OZEL_AD).filter(function (t) { return t !== x.tur; })).slice(0, 3).map(function (t) { return OZEL_TUR_AD[t]; });
   const s = secenekKur(r, OZEL_TUR_AD[x.tur], baska);
-  return { q: '"' + x.ad + '" hangi tür özel addır?', gk: 'tot|' + x.ad, opts: s.opts, ans: s.ans, why: '"' + x.ad + '" bir ' + OZEL_TUR_AD[x.tur] + 'dır.' };
+  return { q: '"' + x.ad + '" hangi tür özel addır?', gk: 'tot|' + x.ad, opts: s.opts, ans: s.ans, why: '"' + x.ad + '" bir ' + trDir(OZEL_TUR_AD[x.tur]) + '.' };
 });
 turEkle('toKesme', 'T.Y.3.3', function (r) {
   const t = r.pick(['kisi', 'yer']), ad = r.pick(OZEL_AD[t]), ek = r.pick([['\'e', 'e'], ['\'de', 'de'], ['\'den', 'den'], ['\'nin', 'nin']]);
@@ -33040,7 +33122,7 @@ turEkle('toKesme', 'T.Y.3.3', function (r) {
   const yazi = ek[1] === 'e' ? (kalin ? (unluBiter ? '\'ya' : '\'a') : (unluBiter ? '\'ye' : '\'e'))
     : ek[1] === 'de' ? (trSertMi(ad) ? (kalin ? '\'ta' : '\'te') : (kalin ? '\'da' : '\'de'))
       : ek[1] === 'den' ? (trSertMi(ad) ? (kalin ? '\'tan' : '\'ten') : (kalin ? '\'dan' : '\'den'))
-        : (unluBiter ? (kalin ? '\'nın' : '\'nin') : (kalin ? '\'ın' : '\'in'));
+        : '\'' + trEk(ad, 'in');
   const dogru = ad + yazi, yanlis = [ad + yazi.replace('\'', ''), ad + ' ' + yazi.replace('\'', ''), ad.toLocaleLowerCase('tr') + yazi];
   const s = secenekKur(r, dogru, yanlis);
   return { q: '"' + ad + '" sözcüğüne ek geldiğinde hangisi doğru yazılır?', gk: 'tok|' + ad + yazi, opts: s.opts, ans: s.ans, why: 'Özel adlara gelen çekim ekleri kesme işaretiyle ayrılır: ' + dogru };
@@ -33073,7 +33155,7 @@ konu({ id: 't3-4-1', sinif: 3, ders: 'tur', birim: 3, ad: 'Özel ad ve cins ad',
   dene: DeneSinifla(function (r) {
     const tur = function () {
       const l = [];
-      for (let i = 0; i < 3; i++) { const o = ozelSec(r); if (l.filter(function (x) { return x.ad === o.ad; }).length) { i--; continue; } l.push({ ad: o.ad, grup: 0, neden: 'Tek bir varlığa verilmiş bir ' + OZEL_TUR_AD[o.tur] + 'dır: özel ad.' }); }
+      for (let i = 0; i < 3; i++) { const o = ozelSec(r); if (l.filter(function (x) { return x.ad === o.ad; }).length) { i--; continue; } l.push({ ad: o.ad, grup: 0, neden: 'Tek bir varlığa verilmiş bir ' + trDir(OZEL_TUR_AD[o.tur]) + ': özel ad.' }); }
       r.shuffle(CINS_AD).slice(0, 3).forEach(function (c) { l.push({ ad: c, grup: 1, neden: 'Aynı türden bütün varlıkların ortak adıdır: cins ad.' }); });
       return r.shuffle(l);
     };
@@ -33704,7 +33786,7 @@ const DAVRANIS = [
 turEkle('tkoOzellik', 'T.O.3.9', function (r) {
   const x = r.pick(DAVRANIS), ad = r.pick(TR_ADLAR);
   const s = secenekKur(r, x[1], x[2]);
-  return { q: '"' + ad + ' ' + x[0] + '" Bu davranış ' + ad + '\'in hangi özelliğini gösterir?', gk: 'tko|' + x[0], opts: s.opts, ans: s.ans, why: 'Bu davranış ' + x[1] + ' olmanın bir göstergesidir.' };
+  return { q: '"' + ad + ' ' + x[0] + '" Bu davranış ' + ad + '\u2019' + trEk(ad, 'in') + ' hangi özelliğini gösterir?', gk: 'tko|' + x[0], opts: s.opts, ans: s.ans, why: 'Bu davranış ' + x[1] + ' olmanın bir göstergesidir.' };
 });
 turEkle('tkoDavranis', 'T.O.3.9', function (r) {
   const x = r.pick(DAVRANIS);
@@ -33976,7 +34058,7 @@ konu({ id: 't3-7-2', sinif: 3, ders: 'tur', birim: 6, ad: 'Kesme işaretinin kul
       ['Özel ad + çekim eki → kesme VAR: İstanbul\u2019da', 'Kesme var ✓'],
       ['Özel ad + yapım eki → kesme YOK: Türkçeyi', 'Kesme yok ✗'],
       ['Kurum adları → kesme YOK: Millî Eğitim Bakanlığına', 'Kurum adı ✗'],
-      ['Kısaltmalar → kesme VAR: TDK\u2019nin', 'Kısaltma ✓']
+      ['Kısaltmalar → kesme VAR: TDK\u2019nın', 'Kısaltma ✓']
     ], ['Kuralı bilirsek doğru yazarız.', 'Doğru yazım'])
   ],
   dene: DeneSecim(function (r) {
@@ -34523,14 +34605,14 @@ turEkle('t4Yuklem', 'T.4.4.1', function (r) {
 });
 turEkle('t4Zamir', 'T.4.4.2', function (r) {
   const x = r.pick(ZAMIR), s = secenekKur(r, x[1], ['kişi zamiri', 'işaret zamiri', 'soru zamiri', 'belgisiz zamir'].filter(function (z) { return z !== x[1]; }).slice(0, 3));
-  return { q: '"' + x[0] + '" hangi tür zamirdir?', gk: 't4z|' + x[0], opts: s.opts, ans: s.ans, why: '"' + x[0] + '" bir ' + x[1] + 'dir. ' + x[2] };
+  return { q: '"' + x[0] + '" hangi tür zamirdir?', gk: 't4z|' + x[0], opts: s.opts, ans: s.ans, why: '"' + x[0] + '" bir ' + trDir(x[1]) + '. ' + x[2] };
 });
 turEkle('t4ZamirBul', 'T.4.4.2', function (r) {
   const tur = r.pick(['kişi zamiri', 'işaret zamiri', 'soru zamiri', 'belgisiz zamir']);
   const x = r.pick(ZAMIR.filter(function (z) { return z[1] === tur; }));
   const y = tekilAl(r.shuffle(ZAMIR.filter(function (z) { return z[1] !== tur; })).map(function (z) { return z[0]; }), 3);
   const s = secenekKur(r, x[0], y);
-  return { q: 'Hangisi bir ' + tur + 'dir?', gk: 't4zb|' + x[0] + '|' + y[0], opts: s.opts, ans: s.ans, why: '"' + x[0] + '" bir ' + tur + 'dir. ' + x[2] };
+  return { q: 'Hangisi bir ' + trDir(tur) + '?', gk: 't4zb|' + x[0] + '|' + y[0], opts: s.opts, ans: s.ans, why: '"' + x[0] + '" bir ' + trDir(tur) + '. ' + x[2] };
 });
 turEkle('t4SiirTerim', 'T.4.7.1', function (r) {
   const x = r.pick(SIIR_TERIM), y = tekilAl(r.shuffle(SIIR_TERIM.filter(function (t) { return t[0] !== x[0]; })).map(function (t) { return t[0]; }), 3);
@@ -35302,17 +35384,17 @@ const T4_CUMLE = [
 turEkle('t4Isim', 'T.4.3.6', function (r) {
   const x = r.pick(T4_ISIM), s = secenekKur(r, x[2], [x[2] === 'somut' ? 'soyut' : 'somut', 'fiil', 'sıfat']);
   return { q: '"' + x[0] + '" sözcüğü somut mu, soyut mu bir addır?', gk: 't4is|' + x[0], opts: s.opts, ans: s.ans,
-    why: '"' + x[0] + '" bir ' + x[1] + 'dır ve ' + x[2] + ' bir addır. ' + (x[2] === 'somut' ? 'Duyu organlarımızla algılanır.' : 'Duyu organlarımızla algılanamaz.') };
+    why: '"' + x[0] + '" bir ' + trDir(x[1]) + ' ve ' + x[2] + ' bir addır. ' + (x[2] === 'somut' ? 'Duyu organlarımızla algılanır.' : 'Duyu organlarımızla algılanamaz.') };
 });
 turEkle('t4Ozel', 'T.4.4.8', function (r) {
   const x = r.pick(T4_OZEL), s = secenekKur(r, x[1], [x[1] === 'özel ad' ? 'tür adı' : 'özel ad', 'sıfat', 'fiil']);
   return { q: '"' + x[0] + '" özel ad mıdır, tür adı mıdır?', gk: 't4oz|' + x[0], opts: s.opts, ans: s.ans,
-    why: '"' + x[0] + '" bir ' + x[1] + 'dır (' + x[2] + '). ' + (x[1] === 'özel ad' ? 'Özel adlar büyük harfle başlar.' : 'Tür adları küçük harfle yazılır.') };
+    why: '"' + x[0] + '" bir ' + trDir(x[1]) + ' (' + x[2] + '). ' + (x[1] === 'özel ad' ? 'Özel adlar büyük harfle başlar.' : 'Tür adları küçük harfle yazılır.') };
 });
 turEkle('t4Sifat', 'T.4.3.6', function (r) {
   const x = r.pick(T4_SIFAT), y = tekilAl(r.shuffle(T4_SIFAT.filter(function (s2) { return s2[2] !== x[2]; })).map(function (s2) { return s2[2]; }), 3);
   const s = secenekKur(r, x[2], y);
-  return { q: '"' + x[0] + '" sözünde "' + x[1] + '" hangi tür sıfattır?', gk: 't4sf|' + x[1], opts: s.opts, ans: s.ans, why: x[3] + ' Bu yüzden ' + x[2] + 'dır.' };
+  return { q: '"' + x[0] + '" sözünde "' + x[1] + '" hangi tür sıfattır?', gk: 't4sf|' + x[1], opts: s.opts, ans: s.ans, why: x[3] + ' Bu yüzden ' + trDir(x[2]) + '.' };
 });
 turEkle('t4Fiil', 'T.4.3.6', function (r) {
   const x = r.pick(T4_FIIL), y = tekilAl(r.shuffle(T4_FIIL.filter(function (f) { return f[1] !== x[1]; })).map(function (f) { return f[1]; }), 3);
@@ -35323,12 +35405,12 @@ turEkle('t4Fiil', 'T.4.3.6', function (r) {
 turEkle('t4Zaman', 'T.4.3.6', function (r) {
   const x = r.pick(T4_ZAMAN), y = tekilAl(r.shuffle(T4_ZAMAN.filter(function (z) { return z[1] !== x[1]; })).map(function (z) { return z[1]; }), 3);
   const s = secenekKur(r, x[1], y);
-  return { q: '"' + x[0] + '" fiili hangi zamandadır?', gk: 't4zm|' + x[0], opts: s.opts, ans: s.ans, why: '"' + x[0] + '" ' + x[1] + 'dır. ' + x[2] };
+  return { q: '"' + x[0] + '" fiili hangi zamandadır?', gk: 't4zm|' + x[0], opts: s.opts, ans: s.ans, why: '"' + x[0] + '" ' + trDir(x[1]) + '. ' + x[2] };
 });
 turEkle('t4CumleTur', 'T.4.3.7', function (r) {
   const x = r.pick(T4_CUMLE), y = tekilAl(r.shuffle(T4_CUMLE.filter(function (c) { return c[1] !== x[1]; })).map(function (c) { return c[1]; }), 3);
   const s = secenekKur(r, x[1], y);
-  return { q: '"' + x[0] + '" hangi tür cümledir?', gk: 't4ct|' + x[0], opts: s.opts, ans: s.ans, why: '"' + x[0] + '" bir ' + x[1] + 'dir. ' + x[2] };
+  return { q: '"' + x[0] + '" hangi tür cümledir?', gk: 't4ct|' + x[0], opts: s.opts, ans: s.ans, why: '"' + x[0] + '" bir ' + trDir(x[1]) + '. ' + x[2] };
 });
 soruDogruYanlis('t4Dy3', 'T.4.3.6', 'Sözcük türleri ve cümle',
   ['Varlıklara verilen adlara isim denir.', 'Özel adlar büyük harfle başlar.', 'Sıfatlar ismi niteler ya da belirtir.',
@@ -35416,7 +35498,7 @@ konu({ id: 't4-5-3', sinif: 4, ders: 'tur', birim: 4, ad: 'Sıfatlar: niteleme v
         .forEach(function (x) { l.push({ ad: x[0], grup: 0, neden: '"' + x[1] + '" niteleme sıfatıdır. ' + x[3] }); });
       l.push({ ad: 'tatlı çay', grup: 0, neden: '"Tatlı" niteleme sıfatıdır; çayın tadını bildirir.' });
       r.shuffle(T4_SIFAT.filter(function (x) { return x[2] !== 'niteleme sıfatı'; })).slice(0, 3)
-        .forEach(function (x) { l.push({ ad: x[0], grup: 1, neden: '"' + x[1] + '" ' + x[2] + 'dır. ' + x[3] }); });
+        .forEach(function (x) { l.push({ ad: x[0], grup: 1, neden: '"' + x[1] + '" ' + trDir(x[2]) + '. ' + x[3] }); });
       return r.shuffle(l);
     };
     return [
@@ -37471,16 +37553,25 @@ const EO_SEVIYE = [
   { k: 'kelime', ad: 'Kelimeler', soz: 'kısa kelimeleri oku', simge: 'كِتَاب' },
   { k: 'karisik', ad: 'Karışık', soz: 'hepsinden birlikte', simge: '✨' }
 ];
-function eoHavuz(sev) {                                              /* [arapça, okunuş, açıklama] */
-  const al = function (t) { return (typeof t === 'undefined' || !t) ? [] : t.map(function (x) { return [x[0], x[1], x[2] || '']; }); };
-  if (sev === 'harf') return (typeof AR_HARF !== 'undefined' && AR_HARF) ? AR_HARF.map(function (x) { return [x[0], x[1], (x[2] || '') && ('Türkçedeki ' + x[2] + ' sesine yakındır.')]; }) : [];
-  if (sev === 'hece') return al(typeof AR_HECE !== 'undefined' ? AR_HECE : null);
+/* Arapça yazının türü: harekesiz tek harf → harf; hareke, şedde, cezm ya da tenvin taşıyan en çok iki harflik yazı → hece (harf değil);
+   yalnız işaret → işaret. Kelime havuzundaki öğeler zaten "kelime" etiketlidir. */
+function eoTur(g) {
+  const s = String(g), harekeli = /[\u064B-\u0652\u0670]/.test(s), taban = s.replace(/[^\u0621-\u064A\u0671-\u06D3]/g, '');
+  if (!taban.length) return 'işaret';
+  if (harekeli) return taban.length <= 2 ? 'hece' : 'kelime';
+  return taban.length <= 1 ? 'harf' : 'kelime';
+}
+const EO_TUR_EK = { 'harf': 'harfini', 'hece': 'hecesini', 'kelime': 'kelimesini', 'işaret': 'işaretini' };
+function eoHavuz(sev) {                                              /* [arapça, okunuş, açıklama, tür etiketi] */
+  const al = function (t, etiket) { return (typeof t === 'undefined' || !t) ? [] : t.map(function (x) { return [x[0], x[1], x[2] || '', etiket || '']; }); };
+  if (sev === 'harf') return (typeof AR_HARF !== 'undefined' && AR_HARF) ? AR_HARF.map(function (x) { return [x[0], x[1], (x[2] || '') && ('Türkçedeki ' + x[2] + ' sesine yakındır.'), 'harf']; }) : [];
+  if (sev === 'hece') return al(typeof AR_HECE !== 'undefined' ? AR_HECE : null, 'hece');
   if (sev === 'isaret') return [].concat(
     al(typeof AR_CEZM !== 'undefined' ? AR_CEZM : null),
     al(typeof AR_SEDDE !== 'undefined' ? AR_SEDDE : null),
     al(typeof AR_TENVIN !== 'undefined' ? AR_TENVIN : null),
     al(typeof AR_MED !== 'undefined' ? AR_MED : null));
-  if (sev === 'kelime') return al(typeof AR_KELIME !== 'undefined' ? AR_KELIME : null);
+  if (sev === 'kelime') return al(typeof AR_KELIME !== 'undefined' ? AR_KELIME : null, 'kelime');
   return [].concat(eoHavuz('harf'), eoHavuz('hece'), eoHavuz('isaret'), eoHavuz('kelime'));
 }
 function eoSeviyeAd(k) { const s = EO_SEVIYE.filter(function (x) { return x.k === k; })[0]; return s ? s.ad : ''; }
@@ -37587,13 +37678,14 @@ const EgOyun = {
     const uzun = (this.st.sev === 'kelime' || this.st.sev === 'karisik');
     const sec = eoKaristir(h).slice(0, uzun ? 8 : 12), hedef = sec[Math.floor(Math.random() * sec.length)];
     const self = this;
-    Masa.ipucu('Aranan harf: <b>' + esc(hedef[1]) + '</b> — ızgarada bul ve dokun.');
-    $('#ms-alan').innerHTML = '<div class="eo-sahne"><div class="eo-hedef">Aranan: <b>' + esc(hedef[1]) + '</b></div>' +
+    const tur = hedef[3] || eoTur(hedef[0]);                         /* harekeli yazı hece, uzun yazı kelime: "harf" denmez */
+    Masa.ipucu('Aranan ' + tur + ': <b>' + esc(hedef[1]) + '</b> — ızgarada bul ve dokun.');
+    $('#ms-alan').innerHTML = '<div class="eo-sahne"><div class="eo-hedef">Aranan ' + tur + ': <b>' + esc(hedef[1]) + '</b></div>' +
       '<div class="eo-izgara-harf' + (uzun ? ' genis' : '') + '">' + sec.map(function (x) {
         return '<button class="eo-harf" data-eo-harf="' + esc(x[1]) + '"><span class="ko-ar">' + esc(x[0]) + '</span></button>';
       }).join('') + '</div></div>';
     this.hedefAd = hedef[1];
-    if (Ses.dilVar && Ses.dilVar('ar')) Ses.soyleDil(hedef[0], 'ar', null, 0.62); else Ses.soyle(hedef[1] + ' harfini bul.', null, Ayar.kar('kur'));
+    if (Ses.dilVar && Ses.dilVar('ar')) Ses.soyleDil(hedef[0], 'ar', null, 0.62); else Ses.soyle(hedef[1] + ' ' + (EO_TUR_EK[tur] || 'yazısını') + ' bul.', null, Ayar.kar('kur'));
     this.tiklaHarf = function (ad) { self.cevap(ad === hedef[1], hedef[2] || (hedef[0] + ' → ' + hedef[1]), hedef[1]); };
   },
   /* 2) Harf Hafızası: harf ile adını eşleştir */
@@ -37604,7 +37696,7 @@ const EgOyun = {
     const kartlar = eoKaristir(h.map(function (x) { return { t: 'ar', v: x[0], e: x[1] }; }).concat(h.map(function (x) { return { t: 'tr', v: x[1], e: x[1] }; })));
     this.st = { k: 'hafiza', sev: sev, n: h.length, i: 0, puan: 0, dogru: 0, yanlis: [], kilit: false, kart: kartlar, acik: [], bulunan: {} };
     this.hafizaCiz();
-    Masa.ipucu('Aynı harfin yazısı ile adını bul; ikisini açarsan eşleşir.');
+    Masa.ipucu(sev === 'hece' ? 'Aynı hecenin yazısı ile okunuşunu bul; ikisini açarsan eşleşir.' : sev === 'kelime' ? 'Aynı kelimenin yazısı ile okunuşunu bul; ikisini açarsan eşleşir.' : sev === 'harf' ? 'Aynı harfin yazısı ile adını bul; ikisini açarsan eşleşir.' : 'Aynı yazının görünüşü ile okunuşunu bul; ikisini açarsan eşleşir.');
   },
   hafizaCiz: function () {
     const s = this.st;
@@ -37673,7 +37765,7 @@ const EgOyun = {
     const yanlis = eoKaristir(l.filter(function (x) { return x[1] !== hedef[1]; })).slice(0, 3).map(function (x) { return x[1]; });
     const sec = eoKaristir([hedef[1]].concat(yanlis));
     const self = this;
-    Masa.ipucu('Harfin harekesine bak.');
+    Masa.ipucu(this.st.sev === 'kelime' ? 'Harekelere dikkat ederek oku.' : 'Hecenin harekesine bak.');
     $('#ms-alan').innerHTML = '<div class="eo-sahne"><div class="eo-buyuk-ar"><span class="ko-ar">' + esc(hedef[0]) + '</span></div>' +
       '<div class="eo-secenek">' + sec.map(function (x) { return '<button class="btn" data-eo-hece="' + esc(x) + '">' + esc(x) + '</button>'; }).join('') + '</div></div>';
     if (Ses.dilVar && Ses.dilVar('ar')) Ses.soyleDil(hedef[0], 'ar', null, 0.6);
@@ -44172,7 +44264,7 @@ Masa.kur(); Bilsem.kur(); IngOyun.kur(); IngMekan.kur(); Kuran.kur();
   /* uygulamaya geri dönünce ses listesi yenilenir: yeni kurulan dil hemen görünsün */
   document.addEventListener('visibilitychange', function () { if (!document.hidden) { if (Ses.tazele) Ses.tazele(); setTimeout(dilNotu, 600); } });
 })();
-window.__ba = { ingParcala: ingParcala, ingMetinTr: ingMetinTr, ingOkunusYap: ingOkunusYap, ING_SOZ: ING_SOZ, ING_CUMLE: ING_CUMLE, ING_KELIME: ING_KELIME, AR_AYET: AR_AYET, arLatinCevir: arLatinCevir, cevapSes: cevapSes, FIKRA: FIKRA, FIKRA_RESIM: typeof FIKRA_RESIM !== 'undefined' ? FIKRA_RESIM : null, BILMECE: BILMECE, TEKERLEME: TEKERLEME, BILGI: BILGI, EgOyun: EgOyun, EO_OYUN: EO_OYUN, Kuran: Kuran, kuranKartCiz: kuranKartCiz, kuranOyunKartCiz: kuranOyunKartCiz, KO_BOLUM: KO_BOLUM, koListe: koListe, koSureler: koSureler, ogretilen: ogretilen, ogretildiMi: ogretildiMi, testUret: testUret, Ses: Ses, AR_OKU: AR_OKU, arOkunus: arOkunus, arMetinOku: arMetinOku, arVar: arVar, birimAdlari: birimAdlari, konuBirimi: konuBirimi, BIRIM: BIRIM, BIRIM_M: BIRIM_M, HARITA_M: HARITA_M, TEMEL: TEMEL, MUFREDAT_AD: MUFREDAT_AD, yoneticiCiz: yoneticiCiz, IngMekan: IngMekan, IMK_MEKAN: IMK_MEKAN, IMK_GRUP: IMK_GRUP, ingMekanKartCiz: ingMekanKartCiz, IngOyun: IngOyun, IO_KELIME: IO_KELIME, IO_CUMLE: IO_CUMLE, ingOyunKartCiz: ingOyunKartCiz, IM_CIZ: IM_CIZ, Bilsem: Bilsem, BilsemMotor: BilsemMotor, bilsemKartCiz: bilsemKartCiz, Harita: Harita, HrVeri: HrVeri, HR_NEHIR: HR_NEHIR, HR_DAG: HR_DAG, HR_OVA: HR_OVA, HR_GOL: HR_GOL, HR_MOD: HR_MOD, haritaKartCiz: haritaKartCiz, Sz: Sz, SzVeri: SzVeri, SzAra: SzAra, SzYildiz: SzYildiz, SZ_BOLUM: SZ_BOLUM, SZ_KURAL: SZ_KURAL, sozlukKartCiz: sozlukKartCiz, szHece: szHece, boOzelListe: boOzelListe, boSayfa: boSayfa, Boyama: Boyama, BoMuzik: BoMuzik, boResim: boResim, boMandala: boMandala, Hazine: Hazine, HzMuzik: HzMuzik, BuOyun: BuOyun, EG_BOLUM: EG_BOLUM, Asmaca: Asmaca, Piyano: Piyano, Yilan: Yilan, YiMuzik: YiMuzik, Eg: Eg, EGLENCE: EGLENCE, bmBulmaca: bmBulmaca, BULMACA: BULMACA, eglenceKartCiz: eglenceKartCiz, Oyun: Oyun, Odul: Odul, OyunSes: OyunSes, EsBul: EsBul, Sudoku: Sudoku, BlokOyun: BlokOyun, Masa: Masa, suBulmaca: suBulmaca, suMantik: suMantik, suBirimler: suBirimler, krCiz: krCiz, krSecenek: krSecenek, Efekt: Efekt, Oy: Oy, Test: Test, st: st, D: function () { return D; }, Canli: Canli, nav: nav, dersAc: dersAc, sinavAc: sinavAc, anaCiz: anaCiz, konularCiz: konularCiz, goster: goster, Kullanici: Kullanici, Oturum: Oturum, Ayar: Ayar, Kayit: Kayit, Sure: Sure, Yonetici: Yonetici, DERSLER: DERSLER, soruUret: soruUret, testUret: testUret };
+window.__ba = { arSigdir: arSigdir, arOlc: arOlc, arSoruSes: arSoruSes, ingParcala: ingParcala, ingMetinTr: ingMetinTr, ingOkunusYap: ingOkunusYap, ING_SOZ: ING_SOZ, ING_CUMLE: ING_CUMLE, ING_KELIME: ING_KELIME, AR_AYET: AR_AYET, arLatinCevir: arLatinCevir, cevapSes: cevapSes, FIKRA: FIKRA, FIKRA_RESIM: typeof FIKRA_RESIM !== 'undefined' ? FIKRA_RESIM : null, BILMECE: BILMECE, TEKERLEME: TEKERLEME, BILGI: BILGI, EgOyun: EgOyun, EO_OYUN: EO_OYUN, Kuran: Kuran, kuranKartCiz: kuranKartCiz, kuranOyunKartCiz: kuranOyunKartCiz, KO_BOLUM: KO_BOLUM, koListe: koListe, koSureler: koSureler, ogretilen: ogretilen, ogretildiMi: ogretildiMi, testUret: testUret, Ses: Ses, AR_OKU: AR_OKU, arOkunus: arOkunus, arMetinOku: arMetinOku, arVar: arVar, birimAdlari: birimAdlari, konuBirimi: konuBirimi, BIRIM: BIRIM, BIRIM_M: BIRIM_M, HARITA_M: HARITA_M, TEMEL: TEMEL, MUFREDAT_AD: MUFREDAT_AD, yoneticiCiz: yoneticiCiz, IngMekan: IngMekan, IMK_MEKAN: IMK_MEKAN, IMK_GRUP: IMK_GRUP, ingMekanKartCiz: ingMekanKartCiz, IngOyun: IngOyun, IO_KELIME: IO_KELIME, IO_CUMLE: IO_CUMLE, ingOyunKartCiz: ingOyunKartCiz, IM_CIZ: IM_CIZ, Bilsem: Bilsem, BilsemMotor: BilsemMotor, bilsemKartCiz: bilsemKartCiz, Harita: Harita, HrVeri: HrVeri, HR_NEHIR: HR_NEHIR, HR_DAG: HR_DAG, HR_OVA: HR_OVA, HR_GOL: HR_GOL, HR_MOD: HR_MOD, haritaKartCiz: haritaKartCiz, Sz: Sz, SzVeri: SzVeri, SzAra: SzAra, SzYildiz: SzYildiz, SZ_BOLUM: SZ_BOLUM, SZ_KURAL: SZ_KURAL, sozlukKartCiz: sozlukKartCiz, szHece: szHece, boOzelListe: boOzelListe, boSayfa: boSayfa, Boyama: Boyama, BoMuzik: BoMuzik, boResim: boResim, boMandala: boMandala, Hazine: Hazine, HzMuzik: HzMuzik, BuOyun: BuOyun, EG_BOLUM: EG_BOLUM, Asmaca: Asmaca, Piyano: Piyano, Yilan: Yilan, YiMuzik: YiMuzik, Eg: Eg, EGLENCE: EGLENCE, bmBulmaca: bmBulmaca, BULMACA: BULMACA, eglenceKartCiz: eglenceKartCiz, Oyun: Oyun, Odul: Odul, OyunSes: OyunSes, EsBul: EsBul, Sudoku: Sudoku, BlokOyun: BlokOyun, Masa: Masa, suBulmaca: suBulmaca, suMantik: suMantik, suBirimler: suBirimler, krCiz: krCiz, krSecenek: krSecenek, Efekt: Efekt, Oy: Oy, Test: Test, st: st, D: function () { return D; }, Canli: Canli, nav: nav, dersAc: dersAc, sinavAc: sinavAc, anaCiz: anaCiz, konularCiz: konularCiz, goster: goster, Kullanici: Kullanici, Oturum: Oturum, Ayar: Ayar, Kayit: Kayit, Sure: Sure, Yonetici: Yonetici, DERSLER: DERSLER, soruUret: soruUret, testUret: testUret };
 (function () {
   Sure.basla(); Sure.aktifMi = function () { return Oy.oynuyor; };
   const n = (Depo.al(A_ACILIS, 0) || 0) + 1; Depo.yaz(A_ACILIS, n);

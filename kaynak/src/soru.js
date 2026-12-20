@@ -70,6 +70,8 @@ function ekUlesme(n) { const s = sonSes(n); return (s.unluBiter ? 'ş' : '') + g
 function ekIyelik(n) { const s = sonSes(n); return (s.unluBiter ? 's' : '') + dar(s); }
 /* "-dir / -tir": 45'tir (kırk beştir), 200'dür (iki yüzdür) */
 function ekBildirme(n) { const s = sonSes(n); return (s.sert ? 't' : 'd') + dar(s) + 'r'; }
+/* iyelik + belirtme: 5’ini, 3’ünü, 6’sını, 2’sini, 10’unu (kesirde payda: 3/4’ünü) */
+function ekIyelikBel(n) { const s = sonSes(n), v = dar(s); return (s.unluBiter ? 's' : '') + v + 'n' + v; }
 /* Sayıyı ekiyle birlikte yazar: ekli(50, ekUlesme) → "50'şer" */
 function ekli(n, ek) { return n + '\u2019' + ek(n); }
 /* Eski kullanım: "2'nin", "4'ün" ... (tek basamaklı sayılar için) */

@@ -156,7 +156,7 @@ kKonu('m4-6-5', 4, 'mat', 5, 'Alan ölçme', 'MAT.4.6.1', ['m4Alan', 'm4Sekil', 
     ['Karenin alanı = kenar × kenar.', 'Kare'],
     ['Birim kareleri tek tek saymak da aynı sonucu verir.', 'Sayarak'],
     ['Alan hesabında birimler aynı olmalıdır.', 'Aynı birim'],
-    ['Sonuç "birimkare" olarak yazılır.', 'Sonuç'],
+    ['Sonuç, birim kare cinsinden yani santimetrekare, metrekare gibi yazılır.', 'Sonuç'],
   ], ['Dikdörtgenin alanı kenarların çarpımıdır.', 'Hesap']],
   ['Günlük hayatta', [
     ['Odaya halı alırken alan hesaplanır.', 'Halı'],

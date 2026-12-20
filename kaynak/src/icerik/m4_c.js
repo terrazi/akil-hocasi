@@ -5,8 +5,8 @@ turEkle('m4Simetri', 'MAT.4.5.5', function (r) {
   const x = r.pick(veri);
   const dogru = String(x[1]);
   const s = secenekKur(r, dogru, veri.map(function (y) { return String(y[1]); }).filter(function (y) { return y !== dogru; }));
-  return { q: 'Bir ' + x[0] + 'in kaç simetri ekseni vardır?', gk: 'sm|' + x[0], opts: s.opts, ans: s.ans,
-    why: x[0].charAt(0).toUpperCase() + x[0].slice(1) + 'in ' + x[1] + ' simetri ekseni vardır.' };
+  return { q: 'Bir ' + x[0] + trEk(x[0], 'in') + ' kaç simetri ekseni vardır?', gk: 'sm|' + x[0], opts: s.opts, ans: s.ans,
+    why: x[0].charAt(0).toLocaleUpperCase('tr') + x[0].slice(1) + trEk(x[0], 'in') + ' ' + x[1] + ' simetri ekseni vardır.' };
 });
 turEkle('m4SimetriHarf', 'MAT.4.5.5', function (r) {
   const simetrik = ['A', 'H', 'İ', 'M', 'O', 'T', 'U', 'V', 'Y'];

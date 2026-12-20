@@ -101,15 +101,15 @@ turEkle('hcCanliCift', 'HB.3.6.1', function (r) {
   const d = r.pick(CANLI_GRUP.filter(function (x) { return x[2] === g; }));
   const yanlis = r.shuffle(CANLI_GRUP.filter(function (x) { return x[2] !== g; })).slice(0, 3).map(function (x) { return x[0]; });
   const s = secenekKur(r, d[0], yanlis);
-  return { q: 'Hangisi bir ' + g + 'dir?', gk: 'hcc|' + d[0] + '|' + yanlis[0], opts: s.opts, ans: s.ans,
-    why: d[0].charAt(0).toLocaleUpperCase('tr') + d[0].slice(1) + ' bir ' + d[1] + 'dır ve ' + g + ' grubundadır.' };
+  return { q: 'Hangisi bir ' + trDir(g) + '?', gk: 'hcc|' + d[0] + '|' + yanlis[0], opts: s.opts, ans: s.ans,
+    why: d[0].charAt(0).toLocaleUpperCase('tr') + d[0].slice(1) + ' bir ' + trDir(d[1]) + ' ve ' + g + ' grubundadır.' };
 });
 turEkle('hcBitkiHayvan', 'HB.3.6.1', function (r) {
   const bitki = r() < 0.5, d = r.pick(CANLI_GRUP.filter(function (x) { return x[1] === (bitki ? 'bitki' : 'hayvan'); }));
   const yanlis = r.shuffle(CANLI_GRUP.filter(function (x) { return x[1] !== d[1]; })).slice(0, 3).map(function (x) { return x[0]; });
   const s = secenekKur(r, d[0], yanlis);
-  return { q: 'Hangisi bir ' + (bitki ? 'bitki' : 'hayvan') + 'dir?', gk: 'hbh|' + d[0] + '|' + yanlis[0], opts: s.opts, ans: s.ans,
-    why: d[0].charAt(0).toLocaleUpperCase('tr') + d[0].slice(1) + ' bir ' + d[1] + 'dir (' + d[2] + ').' };
+  return { q: 'Hangisi bir ' + (bitki ? 'bitkidir' : 'hayvandır') + '?', gk: 'hbh|' + d[0] + '|' + yanlis[0], opts: s.opts, ans: s.ans,
+    why: d[0].charAt(0).toLocaleUpperCase('tr') + d[0].slice(1) + ' bir ' + trDir(d[1]) + ' (' + d[2] + ').' };
 });
 turEkle('hdDavranisCift', 'HB.3.1.4', function (r) {
   const dogru = r() < 0.5;

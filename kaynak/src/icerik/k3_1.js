@@ -77,7 +77,7 @@ turEkle('kHarekeOku', 'KUR.3.2.2', function (r) {
   const x = r.pick(AR_ORNEK), y = tekilAl(r.shuffle(AR_ORNEK.filter(function (h) { return h[1] !== x[1]; })).map(function (h) { return h[1]; }), 3);
   const s = secenekKur(r, x[1], y);
   return { q: '"' + x[0] + '" nasıl okunur?', gk: 'kho|' + x[1] + '|' + y[0], opts: s.opts, ans: s.ans,
-    why: x[0] + ' harfi ' + x[2] + ' harekesiyle "' + x[1] + '" diye okunur.' };
+    why: x[0] + ' hecesinde ' + x[2] + ' harekesi var; "' + x[1] + '" diye okunur.' };      /* harekeli yazı hecedir, harf değil */
 });
 turEkle('kHarekeAd', 'KUR.3.2.2', function (r) {
   const x = r.pick(AR_ORNEK), s = secenekKur(r, x[2], ['üstün', 'esre', 'ötre'].filter(function (h) { return h !== x[2]; }).concat(['cezm']).slice(0, 3));
@@ -162,7 +162,7 @@ konu({ id: 'k3-2-1', sinif: 3, ders: 'kur', birim: 1, ad: 'Harekeler: üstün, e
     return r.shuffle(AR_ORNEK).slice(0, 5).map(function (x) {
       const yanlis = tekilAl(r.shuffle(AR_ORNEK.filter(function (y) { return y[1] !== x[1]; })).map(function (y) { return y[1]; }), 3);
       const sec = r.shuffle([x[1]].concat(yanlis));
-      return { yonerge: 'Bu harf nasıl okunur?', soru: x[0], secenekler: sec, dogru: sec.indexOf(x[1]),
+      return { yonerge: 'Bu hece nasıl okunur?', soru: x[0], secenekler: sec, dogru: sec.indexOf(x[1]),
         ipucu: x[2] + ' harekesi var.', tebrik: x[0] + ' → "' + x[1] + '"' };
     });
   })

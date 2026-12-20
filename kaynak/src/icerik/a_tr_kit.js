@@ -112,7 +112,7 @@ function trKarsilastir(a, b) {
 function soruDogruYanlis(ad, cikti, konuAdi, dogrular, yanlislar) {
   turEkle(ad, cikti, function (r) {
     if (r() < 0.55) { const d = r.pick(dogrular), s = secenekKur(r, d, yanlislar.map(function (y) { return y[0]; })); return { q: konuAdi + ' ile ilgili aşağıdakilerden hangisi doğrudur?', gk: 'd|' + d, opts: s.opts, ans: s.ans, why: d, uzun: true }; }
-    const y = r.pick(yanlislar), s = secenekKur(r, y[0], dogrular); return { q: konuAdi + ' ile ilgili aşağıdakilerden hangisi yanlıştır?', gk: 'y|' + y[0], opts: s.opts, ans: s.ans, why: 'Yanlış olan: "' + y[0] + '" Doğrusu: ' + y[1], uzun: true };
+    const y = r.pick(yanlislar), s = secenekKur(r, y[0], dogrular); return { q: konuAdi + ' ile ilgili aşağıdakilerden hangisi yanlıştır?', gk: 'y|' + y[0], opts: s.opts, ans: s.ans, why: 'Yanlış olan: \u201C' + y[0].replace(/"([^"]*)"/g, '\u2018$1\u2019') + '\u201D Doğrusu: ' + String(y[1]).replace(/^Doğrusu:?\s*/i, ''), uzun: true };
   });
 }
 /* Hazır soru listesi (soruListe gibi), isteğe bağlı kutulu metinle: [[soru, doğru, [yanlışlar], açıklama, kutuMetni?], ...] */

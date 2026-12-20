@@ -151,7 +151,7 @@ turEkle('s4Duygu', 'SOS.4.1.1', function (r) {
 turEkle('s4Grup', 'SOS.4.1.3', function (r) {
   const x = r.pick(S4_GRUP), y = tekilAl(r.shuffle(S4_GRUP.filter(function (g) { return g[1] !== x[1]; })).map(function (g) { return g[1]; }), 3);
   const s = secenekKur(r, x[1], y);
-  return { q: x[0] + ' ne yapar?', gk: 's4gr|' + x[0] + '|' + y[0], opts: s.opts, ans: s.ans, why: x[0] + ' bir ' + x[2] + 'dur. ' + x[1], uzun: true };
+  return { q: x[0] + ' ne yapar?', gk: 's4gr|' + x[0] + '|' + y[0], opts: s.opts, ans: s.ans, why: x[0] + ' bir ' + trDir(x[2]) + '. ' + x[1], uzun: true };
 });
 turEkle('s4AtaOzellik', 'SOS.4.2.1', function (r) {
   const x = r.pick(S4_ATA_OZ), y = tekilAl(r.shuffle(S4_ATA_OZ.filter(function (a) { return a[1] !== x[1]; })).map(function (a) { return a[1]; }), 3);
@@ -186,7 +186,7 @@ turEkle('s4YerSekli', 'SOS.4.3.1', function (r) {
 turEkle('s4Iklim', 'SOS.4.3.2', function (r) {
   const x = r.pick(S4_IKLIM), y = tekilAl(r.shuffle(S4_IKLIM.filter(function (i) { return i[1] !== x[1]; })).map(function (i) { return i[1]; }), 3);
   const s = secenekKur(r, x[1], y);
-  return { q: x[0] + 'nin özelliği nedir?', gk: 's4ik|' + x[0] + '|' + y[0], opts: s.opts, ans: s.ans, why: x[0] + ': ' + x[1] + ' Yetişen ürünler: ' + x[2], uzun: true };
+  return { q: x[0] + trEk(x[0], 'in') + ' özelliği nedir?', gk: 's4ik|' + x[0] + '|' + y[0], opts: s.opts, ans: s.ans, why: x[0] + ': ' + x[1] + ' Yetişen ürünler: ' + x[2], uzun: true };
 });
 turEkle('s4HavaOlcu', 'SOS.4.3.2', function (r) {
   const x = r.pick(S4_HAVA), y = tekilAl(r.shuffle(S4_HAVA.filter(function (h) { return h[2] !== x[2]; })).map(function (h) { return h[2]; }), 3);

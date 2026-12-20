@@ -45,7 +45,7 @@ function sKesirDogru(b, baslik, payda, adimlar, serit) {
 const KY_NESNE = [['elma', 'elmayı', 'elmanın'], ['ekmek', 'ekmeği', 'ekmeğin'], ['pizza', 'pizzayı', 'pizzanın'], ['pasta', 'pastayı', 'pastanın'], ['kek', 'keki', 'kekin'], ['karpuz', 'karpuzu', 'karpuzun'], ['börek', 'böreği', 'böreğin']];
 const KY_AD = ['Elif', 'Can', 'Zeynep', 'Mert', 'Defne', 'Emir', 'Ada', 'Ali', 'Nil', 'Efe'];
 const KY_DURUM = [[2, 1, 'Yarım'], [4, 1, 'Çeyrek'], [4, 2, 'Yarım'], [2, 2, 'Bütün'], [4, 4, 'Bütün'], [4, 3, 'Üç çeyrek']];
-function kyNeden(v) { return v[0] === v[1] ? 'Şeklin bütün parçaları boyalıdır: bütün.' : 'Şekil ' + v[0] + ' eş parçaya bölünmüş, ' + v[1] + ' parçası boyalıdır: ' + (v[0] === 4 && v[1] === 2 ? 'iki çeyrek bir yarım eder.' : v[2].toLowerCase() + '.'); }
+function kyNeden(v) { return v[0] === v[1] ? 'Şeklin bütün parçaları boyalıdır: bütün.' : 'Şekil ' + v[0] + ' eş parçaya bölünmüş, ' + v[1] + ' parçası boyalıdır: ' + (v[0] === 4 && v[1] === 2 ? 'iki çeyrek bir yarım eder.' : v[2].toLocaleLowerCase('tr') + '.'); }
 turEkle('kyResim', 'MAT.3.1.9', function (r) {
   const tip = r.pick(['daire', 'kare', 'cubuk']), v = r.pick(KY_DURUM.concat([KY_DURUM[0], KY_DURUM[1]])), s = secenekKur(r, v[2], ['Yarım', 'Çeyrek', 'Bütün', 'Üç çeyrek'].filter(function (x) { return x !== v[2]; }));
   return { q: 'Şeklin boyalı kısmı aşağıdakilerden hangisidir?', svg: kesirSvg(tip, v[0], v[1]), gk: tip + v[0] + v[1], opts: s.opts, ans: s.ans, kanit: { payda: v[0], pay: v[1] }, why: kyNeden(v) };
@@ -53,9 +53,9 @@ turEkle('kyResim', 'MAT.3.1.9', function (r) {
 turEkle('kyGosterim', 'MAT.3.1.9', function (r) {
   const v = r.pick([['Yarım', '1/2', ['1/4', '2/1', '1/3']], ['Çeyrek', '1/4', ['1/2', '4/1', '1/3']], ['Bütün', r.pick(['2/2', '4/4']), ['1/2', '1/4', '2/4']]]), yon = r.int(0, 2);
   if (yon === 0) { const s = secenekKur(r, v[1], v[2]); return { q: v[0] + ' aşağıdaki kesirlerden hangisiyle gösterilir?', ses: v[0] + ' aşağıdaki kesirlerden hangisiyle gösterilir?', opts: s.opts, ans: s.ans, why: v[0] + ', ' + v[1] + ' kesriyle gösterilir. Alttaki sayı bütünün kaç eş parçaya bölündüğünü, üstteki sayı kaç parça alındığını gösterir.' }; }
-  if (yon === 1) { const s = secenekKur(r, v[0], ['Yarım', 'Çeyrek', 'Bütün', 'Üç çeyrek'].filter(function (x) { return x !== v[0]; })); return { q: v[1] + ' kesri aşağıdakilerden hangisini gösterir?', opts: s.opts, ans: s.ans, why: v[1] + ' kesri ' + v[0].toLowerCase() + ' demektir.' }; }
+  if (yon === 1) { const s = secenekKur(r, v[0], ['Yarım', 'Çeyrek', 'Bütün', 'Üç çeyrek'].filter(function (x) { return x !== v[0]; })); return { q: v[1] + ' kesri aşağıdakilerden hangisini gösterir?', opts: s.opts, ans: s.ans, why: v[1] + ' kesri ' + v[0].toLocaleLowerCase('tr') + ' demektir.' }; }
   const p = v[1].split('/'), s2 = secenekKur(r, v[1], v[2]);
-  return { q: 'Bir bütün ' + p[1] + ' eş parçaya bölündü ve ' + p[0] + ' parçası alındı. Alınan kısım hangi kesirle gösterilir?', opts: s2.opts, ans: s2.ans, why: 'Alta eş parça sayısı (' + p[1] + '), üste alınan parça sayısı (' + p[0] + ') yazılır: ' + v[1] + '. Bu kesir ' + v[0].toLowerCase() + ' demektir.' };
+  return { q: 'Bir bütün ' + p[1] + ' eş parçaya bölündü ve ' + p[0] + ' parçası alındı. Alınan kısım hangi kesirle gösterilir?', opts: s2.opts, ans: s2.ans, why: 'Alta eş parça sayısı (' + p[1] + '), üste alınan parça sayısı (' + p[0] + ') yazılır: ' + v[1] + '. Bu kesir ' + v[0].toLocaleLowerCase('tr') + ' demektir.' };
 });
 turEkle('kyKac', 'MAT.3.1.9', function (r) {
   const N = r.pick(KY_NESNE)[0], t = r.int(0, 5); let q, c, why;
@@ -79,7 +79,7 @@ turEkle('kyProblem', 'MAT.3.1.9', function (r) {
   if (t <= 3) {
     const v = [[2, 1, 0], [4, 1, 1], [4, 2, 0], [4, 3, 2]][t]; l = YEDI; d = YEDI[v[2]];
     q = ad + ' bir ' + N[1] + ' ' + v[0] + ' eş parçaya böldü ve ' + v[1] + ' parçasını yedi. ' + ad + ' ' + N[2] + ' ne kadarını yedi?';
-    why = N[2].charAt(0).toUpperCase() + N[2].slice(1) + ' ' + v[0] + ' eş parçasından ' + v[1] + ' parçası yenmiştir: ' + (t === 2 ? 'iki çeyrek bir yarım eder; yarısını yemiştir.' : d.toLowerCase() + ' yemiştir.');
+    why = N[2].charAt(0).toLocaleUpperCase('tr') + N[2].slice(1) + ' ' + v[0] + ' eş parçasından ' + v[1] + ' parçası yenmiştir: ' + (t === 2 ? 'iki çeyrek bir yarım eder; yarısını yemiştir.' : d.toLocaleLowerCase('tr') + ' yemiştir.');
   } else if (t === 4) { l = KALDI; d = KALDI[2]; q = 'Bir ' + N[2] + ' çeyreği yendi. Geriye ' + N[2] + ' ne kadarı kaldı?'; why = 'Bir bütün dört çeyrektir. Bir çeyreği yenince geriye üç çeyreği kalır.'; }
   else { l = KALDI; d = KALDI[0]; q = 'Bir ' + N[2] + ' yarısı yendi. Geriye ' + N[2] + ' ne kadarı kaldı?'; why = 'Bir bütün iki yarımdır. Yarısı yenince geriye öteki yarısı kalır.'; }
   const s = secenekKur(r, d, l.filter(function (x) { return x !== d; }));
@@ -159,11 +159,11 @@ const BK_PAYDA = [2, 3, 4, 5, 6, 8, 10];
 function birimOku(n) { return buyuk(PAYDA_OKU[n]) + ' bir'; }
 turEkle('bkResim', 'MAT.3.1.10', function (r) {
   const n = r.pick(BK_PAYDA), tip = r.pick(['daire', 'cubuk']), d = '1/' + n, s = secenekKur(r, d, ['1/' + (n + 1), n + '/1', '1/' + (n + 2), '1/' + (n - 1)].filter(function (x) { return x !== '1/1' && x !== '1/0'; }));
-  return { q: 'Şeklin boyalı kısmı hangi kesirle gösterilir?', svg: kesirSvg(tip, n, 1), gk: tip + n, opts: s.opts, ans: s.ans, kanit: { payda: n, pay: 1 }, why: 'Şekil ' + n + ' eş parçaya bölünmüş, 1 parçası boyalıdır: ' + d + ' (' + birimOku(n).toLowerCase() + ').' };
+  return { q: 'Şeklin boyalı kısmı hangi kesirle gösterilir?', svg: kesirSvg(tip, n, 1), gk: tip + n, opts: s.opts, ans: s.ans, kanit: { payda: n, pay: 1 }, why: 'Şekil ' + n + ' eş parçaya bölünmüş, 1 parçası boyalıdır: ' + d + ' (' + birimOku(n).toLocaleLowerCase('tr') + ').' };
 });
 turEkle('bkOku', 'MAT.3.1.10', function (r) {
   const n = r.pick(BK_PAYDA), d = birimOku(n), baska = r.pick(BK_PAYDA.filter(function (x) { return x !== n; }));
-  if (r() < 0.5) { const s = secenekKur(r, d, ['Birde ' + oku(n), buyuk(PAYDA_OKU[n]) + ' ' + oku(n), birimOku(baska)]); return { q: '1/' + n + ' kesri nasıl okunur?', ses: 'Bu kesir nasıl okunur?', opts: s.opts, ans: s.ans, why: 'Önce alttaki sayı, sonra üstteki sayı okunur: ' + d.toLowerCase() + '.' }; }
+  if (r() < 0.5) { const s = secenekKur(r, d, ['Birde ' + oku(n), buyuk(PAYDA_OKU[n]) + ' ' + oku(n), birimOku(baska)]); return { q: '1/' + n + ' kesri nasıl okunur?', ses: 'Bu kesir nasıl okunur?', opts: s.opts, ans: s.ans, why: 'Önce alttaki sayı, sonra üstteki sayı okunur: ' + d.toLocaleLowerCase('tr') + '.' }; }
   const s = secenekKur(r, '1/' + n, [n + '/1', '1/' + baska, n + '/' + n]);
   return { q: '"' + d + '" diye okunan kesir hangisidir?', opts: s.opts, ans: s.ans, why: '"' + d + '" denince altta ' + n + ', üstte 1 yazılır: 1/' + n + '.' };
 });
@@ -260,7 +260,7 @@ turEkle('ppResim', 'MAT.3.1.11', function (r) {
 });
 turEkle('ppOku', 'MAT.3.1.11', function (r) {
   const v = ppSec(r, 3, 10), d = buyuk(kesirOku(v[0], v[1])), yan = [buyuk(kesirOku(v[1], v[0])), buyuk(kesirOku(v[1] - v[0], v[1])), buyuk(kesirOku(v[0], v[1] === 10 ? 9 : v[1] + 1)), buyuk(kesirOku(v[0] + 1 > v[1] ? v[0] - 1 : v[0] + 1, v[1]))].filter(function (x) { return x !== d; });
-  if (r() < 0.5) { const s = secenekKur(r, d, yan); return { q: v[0] + '/' + v[1] + ' kesri nasıl okunur?', ses: 'Bu kesir nasıl okunur?', opts: s.opts, ans: s.ans, kanit: { v: v }, why: 'Önce payda, sonra pay okunur: ' + d.toLowerCase() + '.' }; }
+  if (r() < 0.5) { const s = secenekKur(r, d, yan); return { q: v[0] + '/' + v[1] + ' kesri nasıl okunur?', ses: 'Bu kesir nasıl okunur?', opts: s.opts, ans: s.ans, kanit: { v: v }, why: 'Önce payda, sonra pay okunur: ' + d.toLocaleLowerCase('tr') + '.' }; }
   const dk = v[0] + '/' + v[1], s = secenekKur(r, dk, [v[1] + '/' + v[0], (v[1] - v[0]) + '/' + v[1], v[0] + '/' + (v[1] + 1), (v[0] + 1) + '/' + (v[1] + 1)].filter(function (x) { return x !== dk; }));
   return { q: '"' + d + '" diye okunan kesir hangisidir?', opts: s.opts, ans: s.ans, kanit: { v: v }, why: '"' + d + '" denince payda ' + v[1] + ', pay ' + v[0] + ' olur: ' + dk + '.' };
 });

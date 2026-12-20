@@ -10,7 +10,7 @@ function sCisimIncele(b, baslik, tur, serit, giris) {
     v.E.forEach(function (e) { ay.push(S.e(cx, cy, function (n) { svgEl('path', { d: 'M' + (v.V[e[0]][0] * s).toFixed(1) + ' ' + (v.V[e[0]][1] * s).toFixed(1) + 'L' + (v.V[e[1]][0] * s).toFixed(1) + ' ' + (v.V[e[1]][1] * s).toFixed(1), stroke: '#E0392B', 'stroke-width': 5.5, 'stroke-linecap': 'round' }, n); })); });
     v.V.forEach(function (p) { ks.push(S.e(cx + p[0] * s, cy + p[1] * s, function (n) { svgEl('circle', { cx: 0, cy: 0, r: 8.5, fill: '#1A4CB0', stroke: '#fff', 'stroke-width': 2.5 }, n); })); });
     const k1 = sKutu(S, 490, 118, 236, 50, 'sari', 'Yüz: ' + c.yuz, 23, 1), k2 = sKutu(S, 490, 180, 236, 50, 'pembe', 'Ayrıt: ' + c.ayrit, 23, 1), k3 = sKutu(S, 490, 242, 236, 50, 'mavi', 'Köşe: ' + c.kose, 23, 1);
-    S.adim((giris || '') + 'Bu cismin adı ' + c.ad.toLowerCase() + '. Cisimlerin düz yüzeylerine yüz denir. ' + CISIM_IN[tur] + ' ' + oku(c.yuz) + ' yüzü vardır. ' + c.yuzler, c.ad + ': ' + c.yuz + ' yüz. ' + c.yuzler, function () { gir(bs); gir(govde); gir(yz, 600, 4200); gir(k1, 500, 5200); });
+    S.adim((giris || '') + 'Bu cismin adı ' + c.ad.toLocaleLowerCase('tr') + '. Cisimlerin düz yüzeylerine yüz denir. ' + CISIM_IN[tur] + ' ' + oku(c.yuz) + ' yüzü vardır. ' + c.yuzler, c.ad + ': ' + c.yuz + ' yüz. ' + c.yuzler, function () { gir(bs); gir(govde); gir(yz, 600, 4200); gir(k1, 500, 5200); });
     S.adim('İki yüzün birleştiği çizgiye ayrıt denir. ' + CISIM_IN[tur] + ' ' + oku(c.ayrit) + ' ayrıtı vardır. Arkada kalan ayrıtları da saymayı unutmayız.', 'Ayrıt: iki yüzün birleştiği çizgi. ' + c.ad + ': ' + c.ayrit + ' ayrıt.', function () { cik(yz, 400); ay.forEach(function (e, i) { gir(e, 300, 1800 + i * 380); }); gir(k2, 500, 2600); });
     S.adim('Ayrıtların birleştiği noktalara köşe denir. ' + CISIM_IN[tur] + ' ' + oku(c.kose) + ' köşesi vardır.', 'Köşe: ayrıtların birleştiği nokta. ' + c.ad + ': ' + c.kose + ' köşe.', function () { ay.forEach(function (e) { cik(e, 400); }); ks.forEach(function (e, i) { gir(e, 300, 1600 + i * 420); }); gir(k3, 500, 2400); });
     seritAdimi(S, serit);
@@ -20,7 +20,7 @@ function sCisimIncele(b, baslik, tur, serit, giris) {
 /* ================= MAT.3.3.1 Geometrik cisimler ================= */
 turEkle('gcAd', 'MAT.3.3.1', function (r) {
   const t = r.pick(CISIM_SIRA), s = secenekKur(r, CISIM[t].ad, CISIM_SIRA.filter(function (x) { return x !== t; }).map(function (x) { return CISIM[x].ad; }));
-  return { q: 'Şekildeki geometrik cismin adı nedir?', svg: cisimSvg(t), gk: t, opts: s.opts, ans: s.ans, kanit: { t: t }, why: 'Bu cisim ' + CISIM[t].ad.toLowerCase() + '. ' + CISIM[t].yuzler };
+  return { q: 'Şekildeki geometrik cismin adı nedir?', svg: cisimSvg(t), gk: t, opts: s.opts, ans: s.ans, kanit: { t: t }, why: 'Bu cisim ' + CISIM[t].ad.toLocaleLowerCase('tr') + '. ' + CISIM[t].yuzler };
 });
 const GC_OZ = [['kose', 'köşesi'], ['yuz', 'yüzü'], ['ayrit', 'ayrıtı']];
 turEkle('gcSayi', 'MAT.3.3.1', function (r) {
@@ -34,7 +34,7 @@ turEkle('gcAdSayi', 'MAT.3.3.1', function (r) {
 const GC_NESNE = [['Zar', 'kup'], ['Küp şeker', 'kup'], ['Kibrit kutusu', 'dik'], ['Ayakkabı kutusu', 'dik'], ['Tuğla', 'dik'], ['Konserve kutusu', 'silindir'], ['Pil', 'silindir'], ['Yuvarlak boru', 'silindir'], ['Futbol topu', 'kure'], ['Bilye', 'kure'], ['Portakal', 'kure'], ['Çatısı iki yana eğimli çadır', 'ucgen'], ['Üçgen yüzlü çikolata kutusu', 'ucgen'], ['Uzun süt kutusu (tabanı kare)', 'kare'], ['Tabanı kare olan uzun ambalaj kutusu', 'kare']];
 turEkle('gcNesne', 'MAT.3.3.1', function (r) {
   const n = r.pick(GC_NESNE), s = secenekKur(r, CISIM[n[1]].ad, CISIM_SIRA.filter(function (x) { return x !== n[1]; }).map(function (x) { return CISIM[x].ad; }));
-  return { q: '"' + n[0] + '" hangi geometrik cisme benzer?', opts: s.opts, ans: s.ans, kanit: { n: n[0] }, why: n[0] + ', ' + CISIM[n[1]].ad.toLowerCase() + ' modeline benzer. ' + CISIM[n[1]].yuzler };
+  return { q: '"' + n[0] + '" hangi geometrik cisme benzer?', opts: s.opts, ans: s.ans, kanit: { n: n[0] }, why: n[0] + ', ' + CISIM[n[1]].ad.toLocaleLowerCase('tr') + ' modeline benzer. ' + CISIM[n[1]].yuzler };
 });
 soruListe('gcYuzSekil', 'MAT.3.3.1', [
   ['Küpün yüzleri hangi şekildedir?', 'Kare', ['Üçgen', 'Daire', 'Dikdörtgen (kare olmayan)'], 'Küpün altı yüzü de karedir.'],
@@ -115,7 +115,7 @@ konu({ id: 'm3-4-1', sinif: 3, ders: 'mat', birim: 3, ad: 'Geometrik cisimler: k
     ])
   ],
   dene: DeneSinifla(function (r) {
-    const sec = function (t, n) { return r.shuffle(GC_NESNE.filter(function (x) { return x[1] === t; })).slice(0, n); }, kur = function (T) { const l = []; T.forEach(function (t, i) { sec(t, 2).forEach(function (x) { l.push({ ad: x[0], grup: i, neden: x[0] + ', ' + CISIM[t].ad.toLowerCase() + ' modeline benzer.' }); }); }); return r.shuffle(l); };
+    const sec = function (t, n) { return r.shuffle(GC_NESNE.filter(function (x) { return x[1] === t; })).slice(0, n); }, kur = function (T) { const l = []; T.forEach(function (t, i) { sec(t, 2).forEach(function (x) { l.push({ ad: x[0], grup: i, neden: x[0] + ', ' + CISIM[t].ad.toLocaleLowerCase('tr') + ' modeline benzer.' }); }); }); return r.shuffle(l); };
     return [
       { yonerge: 'Her nesne hangi geometrik cisme benzer? Kartların altındaki düğmelerden birini seç.', gruplar: ['Küp', 'Silindir', 'Küre'], ogeler: kur(['kup', 'silindir', 'kure']), genis: true, tebrik: 'Harika! Nesneleri cisimlerle doğru eşleştirdin.' },
       { yonerge: 'Bir tur daha. Bu kez prizmalar da var.', gruplar: ['Dikdörtgen prizma', 'Üçgen prizma', 'Silindir'], ogeler: kur(['dik', 'ucgen', 'silindir']), genis: true, tebrik: 'Doğru! Prizmaları ve silindiri ayırt ettin.' }
@@ -129,26 +129,26 @@ konu({ id: 'm3-4-1', sinif: 3, ders: 'mat', birim: 3, ad: 'Geometrik cisimler: k
 function sekilSec(r, n) { return r.pick(SEKIL[n]); }
 turEkle('gsAd', 'MAT.3.3.2', function (r) {
   const n = r.pick(SEKIL_N), i = r.int(0, SEKIL[n].length - 1), s = secenekKur(r, SEKIL_AD[n], SEKIL_N.filter(function (x) { return x !== n; }).map(function (x) { return SEKIL_AD[x]; }));
-  return { q: 'Şekil, kenar sayısına göre nasıl adlandırılır?', svg: sekilSvg(SEKIL[n][i], r.pick(SEKIL_RENK)), gk: n + '.' + i, opts: s.opts, ans: s.ans, kanit: { n: n, i: i }, why: 'Şeklin ' + n + ' kenarı vardır. ' + n + ' kenarlı şekle ' + SEKIL_AD[n].toLowerCase() + ' denir.' };
+  return { q: 'Şekil, kenar sayısına göre nasıl adlandırılır?', svg: sekilSvg(SEKIL[n][i], r.pick(SEKIL_RENK)), gk: n + '.' + i, opts: s.opts, ans: s.ans, kanit: { n: n, i: i }, why: 'Şeklin ' + n + ' kenarı vardır. ' + n + ' kenarlı şekle ' + SEKIL_AD[n].toLocaleLowerCase('tr') + ' denir.' };
 });
 turEkle('gsKenar', 'MAT.3.3.2', function (r) {
   const n = r.pick(SEKIL_N), kose = r() < 0.4, s = sayiSecenek(r, n, r.shuffle([3, 4, 5, 6, 7, 8, 10].filter(function (x) { return x !== n; })), 1, 20);
-  return { q: 'Bir ' + SEKIL_AD[n].toLowerCase() + ' kaç ' + (kose ? 'köşelidir' : 'kenarlıdır') + '?', opts: s.opts.map(String), ans: s.ans, kanit: { n: n }, why: SEKIL_AD[n] + ', ' + n + ' kenarı ve ' + n + ' köşesi olan şekildir. Bir şeklin kenar sayısı ile köşe sayısı eşittir.' };
+  return { q: 'Bir ' + SEKIL_AD[n].toLocaleLowerCase('tr') + ' kaç ' + (kose ? 'köşelidir' : 'kenarlıdır') + '?', opts: s.opts.map(String), ans: s.ans, kanit: { n: n }, why: SEKIL_AD[n] + ', ' + n + ' kenarı ve ' + n + ' köşesi olan şekildir. Bir şeklin kenar sayısı ile köşe sayısı eşittir.' };
 });
 turEkle('gsSay', 'MAT.3.3.2', function (r) {
   const hedef = r.pick(SEKIL_N), adet = r.int(1, 4), l = []; let g = 0;
   for (let i = 0; i < adet; i++) l.push(hedef);
   while (l.length < 8 && g++ < 50) { const n = r.pick(SEKIL_N); if (n !== hedef) l.push(n); }
   const liste = r.shuffle(l).map(function (n) { return [sekilSec(r, n), r.pick(SEKIL_RENK), n]; }), s = sayiSecenek(r, adet, r.shuffle([adet + 1, adet - 1, adet + 2, 8 - adet, adet + 3].filter(function (x) { return x !== adet; })), 0, 8);
-  return { q: 'Şekiller arasında kaç tane ' + SEKIL_AD[hedef].toLowerCase() + ' vardır?', svg: sekillerSvg(liste), gk: liste.map(function (x) { return x[2]; }).join(''), opts: s.opts, ans: s.ans, kanit: { hedef: hedef, liste: liste.map(function (x) { return x[2]; }) }, why: 'Her şeklin kenarlarını sayarız. ' + hedef + ' kenarlı olanlar ' + SEKIL_AD[hedef].toLowerCase() + 'dir; bunlardan ' + adet + ' tane vardır.' };
+  return { q: 'Şekiller arasında kaç tane ' + SEKIL_AD[hedef].toLocaleLowerCase('tr') + ' vardır?', svg: sekillerSvg(liste), gk: liste.map(function (x) { return x[2]; }).join(''), opts: s.opts, ans: s.ans, kanit: { hedef: hedef, liste: liste.map(function (x) { return x[2]; }) }, why: 'Her şeklin kenarlarını sayarız. ' + hedef + ' kenarlı olanlar ' + trDir(SEKIL_AD[hedef].toLocaleLowerCase('tr')) + '; bunlardan ' + adet + ' tane vardır.' };
 });
 turEkle('gsHangi', 'MAT.3.3.2', function (r) {
   const n = r.pick(SEKIL_N), kose = r() < 0.4, s = secenekKur(r, SEKIL_AD[n], SEKIL_N.filter(function (x) { return x !== n; }).map(function (x) { return SEKIL_AD[x]; }));
-  return { q: 'Hangi şeklin ' + n + ' ' + (kose ? 'köşesi' : 'kenarı') + ' vardır?', opts: s.opts, ans: s.ans, kanit: { n: n }, why: n + ' kenarı ve ' + n + ' köşesi olan şekil ' + SEKIL_AD[n].toLowerCase() + 'dir.' };
+  return { q: 'Hangi şeklin ' + n + ' ' + (kose ? 'köşesi' : 'kenarı') + ' vardır?', opts: s.opts, ans: s.ans, kanit: { n: n }, why: n + ' kenarı ve ' + n + ' köşesi olan şekil ' + trDir(SEKIL_AD[n].toLocaleLowerCase('tr')) + '.' };
 });
 turEkle('gsToplam', 'MAT.3.3.2', function (r) {
   const v = r.shuffle(SEKIL_N).slice(0, 2), a = Math.max(v[0], v[1]), b = Math.min(v[0], v[1]), top = r() < 0.6, c = top ? a + b : a - b, s = sayiSecenek(r, c, r.shuffle([a + b, a - b, c + 1, c - 1, c + 2, a, b].filter(function (x) { return x !== c && x > 0; })), 1, 30);
-  return { q: 'Bir ' + SEKIL_AD[a].toLowerCase() + ' ile bir ' + SEKIL_AD[b].toLowerCase() + (top ? ' çizildi. İki şeklin kenar sayıları toplamı kaçtır?' : ' çizildi. Kenar sayıları arasındaki fark kaçtır?'), opts: s.opts, ans: s.ans, kanit: { a: a, b: b, top: top }, why: SEKIL_AD[a] + ' ' + a + ', ' + SEKIL_AD[b].toLowerCase() + ' ' + b + ' kenarlıdır. ' + (top ? a + ' + ' + b : a + ' − ' + b) + ' = ' + c + '.' };
+  return { q: 'Bir ' + SEKIL_AD[a].toLocaleLowerCase('tr') + ' ile bir ' + SEKIL_AD[b].toLocaleLowerCase('tr') + (top ? ' çizildi. İki şeklin kenar sayıları toplamı kaçtır?' : ' çizildi. Kenar sayıları arasındaki fark kaçtır?'), opts: s.opts, ans: s.ans, kanit: { a: a, b: b, top: top }, why: SEKIL_AD[a] + ' ' + a + ', ' + SEKIL_AD[b].toLocaleLowerCase('tr') + ' ' + b + ' kenarlıdır. ' + (top ? a + ' + ' + b : a + ' − ' + b) + ' = ' + c + '.' };
 });
 soruListe('gsKosegen', 'MAT.3.3.2', [
   ['Bir karenin kaç köşegeni vardır?', '2', ['1', '4', '0'], 'Karenin karşılıklı köşelerini birleştiren iki köşegeni vardır.'],
@@ -214,7 +214,7 @@ konu({ id: 'm3-4-2', sinif: 3, ders: 'mat', birim: 3, ad: 'Geometrik şekiller v
     ])
   ],
   dene: DeneSecim(function (r) {
-    const sira = r.shuffle(SEKIL_N).slice(0, 3), l = sira.map(function (n, i) { const j = r.int(i === 0 ? 0 : 1, SEKIL[n].length - 1), s = secenekKur(r, SEKIL_AD[n], SEKIL_N.filter(function (x) { return x !== n; }).map(function (x) { return SEKIL_AD[x]; })); return { yonerge: i === 0 ? 'Şeklin kenarlarını say ve adını seç.' : 'Bu şeklin kenarları farklı uzunlukta olabilir. Yine kenarları say.', gorsel: sekilSvg(SEKIL[n][j], SEKIL_RENK[i]), soru: 'Bu şeklin adı nedir?', secenekler: s.opts, dogru: s.ans, ipucu: 'Bir köşeden başla ve kenarları tek tek say.', tebrik: 'Doğru! ' + n + ' kenarı var: ' + SEKIL_AD[n].toLowerCase() + '.' }; });
+    const sira = r.shuffle(SEKIL_N).slice(0, 3), l = sira.map(function (n, i) { const j = r.int(i === 0 ? 0 : 1, SEKIL[n].length - 1), s = secenekKur(r, SEKIL_AD[n], SEKIL_N.filter(function (x) { return x !== n; }).map(function (x) { return SEKIL_AD[x]; })); return { yonerge: i === 0 ? 'Şeklin kenarlarını say ve adını seç.' : 'Bu şeklin kenarları farklı uzunlukta olabilir. Yine kenarları say.', gorsel: sekilSvg(SEKIL[n][j], SEKIL_RENK[i]), soru: 'Bu şeklin adı nedir?', secenekler: s.opts, dogru: s.ans, ipucu: 'Bir köşeden başla ve kenarları tek tek say.', tebrik: 'Doğru! ' + n + ' kenarı var: ' + SEKIL_AD[n].toLocaleLowerCase('tr') + '.' }; });
     const o = r.shuffle(['2', '1', '4', '0']);
     l.push({ yonerge: 'Son soru köşegenle ilgili.', gorsel: kagitSvg(8, 5, [{ P: [[1, 1], [7, 1], [7, 4], [1, 4]], renk: '#B9D5FF' }, { P: [[1, 1], [7, 4]], kapali: false, cizgi: '#E0392B' }, { P: [[7, 1], [1, 4]], kapali: false, cizgi: '#F47230' }], {}), soru: 'Bir dikdörtgenin kaç köşegeni vardır?', secenekler: o, dogru: o.indexOf('2'), ipucu: 'Komşu olmayan köşe çiftlerini say: şekildeki renkli çizgilere bak.', tebrik: 'Harika! Dikdörtgenin iki köşegeni vardır ve uzunlukları eşittir.' });
     return l;
@@ -239,10 +239,10 @@ function sCizim(b, baslik, P, ad, serit, giris) {
     const kagit = S.e(0, 0, function (g) { for (let i = 0; i <= 9; i++) for (let j = 0; j <= 3; j++) svgEl('circle', { cx: x0 + i * u, cy: y0 + (j + 0.5) * u, r: 3, fill: '#9AA8C6' }, g); });
     const ks = P.map(function (p, i) { return S.e(X(p), Y(p), function (g) { svgEl('circle', { cx: 0, cy: 0, r: 8, fill: '#E0392B', stroke: '#fff', 'stroke-width': 2.5 }, g); const dx = p[0] - mx, dy = p[1] - my, uz = Math.sqrt(dx * dx + dy * dy) || 1; yazi(g, dx / uz * 19, dy / uz * 19 + 6, 'ABCDEFGH'.charAt(i), 16, '#22305A'); }); });
     const kn = P.map(function (p, i) { const q = P[(i + 1) % n]; return S.e(0, 0, function (g) { svgEl('path', { d: 'M' + X(p) + ' ' + Y(p) + 'L' + X(q) + ' ' + Y(q), stroke: '#1A4CB0', 'stroke-width': 5, 'stroke-linecap': 'round' }, g); }); });
-    const son = sKutu(S, 320, 280, 330, 32, 'yesil', n + ' köşe, ' + n + ' kenar: ' + ad.toLowerCase(), 18, 1);
-    S.adim((giris || '') + 'Noktalı kâğıtta bir ' + ad.toLowerCase() + ' çizelim. Önce ' + oku(n) + ' köşe noktası işaretleriz.', 'Önce ' + n + ' köşe noktası işaretleriz.', function () { gir(bs); gir(kagit); ks.forEach(function (e, i) { gir(e, 350, 2600 + i * 500); }); });
+    const son = sKutu(S, 320, 280, 330, 32, 'yesil', n + ' köşe, ' + n + ' kenar: ' + ad.toLocaleLowerCase('tr'), 18, 1);
+    S.adim((giris || '') + 'Noktalı kâğıtta bir ' + ad.toLocaleLowerCase('tr') + ' çizelim. Önce ' + oku(n) + ' köşe noktası işaretleriz.', 'Önce ' + n + ' köşe noktası işaretleriz.', function () { gir(bs); gir(kagit); ks.forEach(function (e, i) { gir(e, 350, 2600 + i * 500); }); });
     S.adim('Sonra cetvelimizi iki noktaya dayar ve noktaları sırayla birleştiririz.', 'Cetvelle noktaları sırayla birleştiririz.', function () { kn.slice(0, n - 1).forEach(function (e, i) { gir(e, 500, 1200 + i * 800); }); });
-    S.adim('Son noktayı ilk noktayla birleştirince şekil kapanır. ' + buyuk(oku(n)) + ' köşesi ve ' + oku(n) + ' kenarı olan bir ' + ad.toLowerCase() + ' çizdik.', 'Son nokta ilk noktayla birleşir: ' + ad.toLowerCase() + ' tamamlandı.', function () { gir(kn[n - 1], 600, 600); gir(son, 500, 2600); });
+    S.adim('Son noktayı ilk noktayla birleştirince şekil kapanır. ' + buyuk(oku(n)) + ' köşesi ve ' + oku(n) + ' kenarı olan bir ' + ad.toLocaleLowerCase('tr') + ' çizdik.', 'Son nokta ilk noktayla birleşir: ' + ad.toLocaleLowerCase('tr') + ' tamamlandı.', function () { gir(kn[n - 1], 600, 600); gir(son, 500, 2600); });
     seritAdimi(S, serit);
   } };
 }
@@ -257,11 +257,11 @@ soruListe('czArac', 'MAT.3.3.3', [
 ]);
 turEkle('czNokta', 'MAT.3.3.3', function (r) {
   const n = r.pick(SEKIL_N), P = r.pick(CZ_SEKIL[n]), s = secenekKur(r, SEKIL_AD[n], SEKIL_N.filter(function (x) { return x !== n; }).map(function (x) { return SEKIL_AD[x]; }));
-  return { q: 'Noktalı kâğıtta işaretlenen kırmızı noktalar sırayla birleştirilip şekil kapatılırsa hangi şekil oluşur?', svg: kagitSvg(9, 5, [{ P: P, kapali: false, cizgi: 'none', nokta: true, harf: true }], { noktali: true }), gk: n + JSON.stringify(P), opts: s.opts, ans: s.ans, uzun: false, kanit: { n: n }, why: 'Kâğıtta ' + n + ' köşe noktası işaretlenmiş. ' + n + ' köşesi ve ' + n + ' kenarı olan şekil ' + SEKIL_AD[n].toLowerCase() + 'dir.' };
+  return { q: 'Noktalı kâğıtta işaretlenen kırmızı noktalar sırayla birleştirilip şekil kapatılırsa hangi şekil oluşur?', svg: kagitSvg(9, 5, [{ P: P, kapali: false, cizgi: 'none', nokta: true, harf: true }], { noktali: true }), gk: n + JSON.stringify(P), opts: s.opts, ans: s.ans, uzun: false, kanit: { n: n }, why: 'Kâğıtta ' + n + ' köşe noktası işaretlenmiş. ' + n + ' köşesi ve ' + n + ' kenarı olan şekil ' + trDir(SEKIL_AD[n].toLocaleLowerCase('tr')) + '.' };
 });
 turEkle('czKac', 'MAT.3.3.3', function (r) {
   const n = r.pick(SEKIL_N), t = r.int(0, 2), s = sayiSecenek(r, n, r.shuffle([3, 4, 5, 6, 7, 8, 10].filter(function (x) { return x !== n; })), 1, 20);
-  return { q: ['Bir ' + SEKIL_AD[n].toLowerCase() + ' çizmek için kaç köşe noktası işaretlenmelidir?', 'Bir ' + SEKIL_AD[n].toLowerCase() + ' çizerken cetvelle kaç doğru parçası çizilir?', 'Geometri tahtasında bir ' + SEKIL_AD[n].toLowerCase() + ' oluşturmak için lastik kaç çiviye takılmalıdır?'][t], opts: s.opts, ans: s.ans, kanit: { n: n, t: t }, why: SEKIL_AD[n] + ', ' + n + ' köşesi ve ' + n + ' kenarı olan şekildir. Bu yüzden ' + n + ' ' + ['köşe noktası işaretlenir.', 'doğru parçası çizilir.', 'çivi kullanılır.'][t] };
+  return { q: ['Bir ' + SEKIL_AD[n].toLocaleLowerCase('tr') + ' çizmek için kaç köşe noktası işaretlenmelidir?', 'Bir ' + SEKIL_AD[n].toLocaleLowerCase('tr') + ' çizerken cetvelle kaç doğru parçası çizilir?', 'Geometri tahtasında bir ' + SEKIL_AD[n].toLocaleLowerCase('tr') + ' oluşturmak için lastik kaç çiviye takılmalıdır?'][t], opts: s.opts, ans: s.ans, kanit: { n: n, t: t }, why: SEKIL_AD[n] + ', ' + n + ' köşesi ve ' + n + ' kenarı olan şekildir. Bu yüzden ' + n + ' ' + ['köşe noktası işaretlenir.', 'doğru parçası çizilir.', 'çivi kullanılır.'][t] };
 });
 turEkle('czKareli', 'MAT.3.3.3', function (r) {
   const w = r.int(2, 8), h = r.int(1, 4), x0 = r.int(1, 9 - w), y0 = 1, yatay = r() < 0.5, c = yatay ? w : h, P = [[x0, y0], [x0 + w, y0], [x0 + w, y0 + h], [x0, y0 + h]];
@@ -271,7 +271,7 @@ turEkle('czKareli', 'MAT.3.3.3', function (r) {
 });
 turEkle('czEksik', 'MAT.3.3.3', function (r) {
   const n = r.pick([4, 5, 6, 8]), P = r.pick(CZ_SEKIL[n]), k = r.int(1, n - 2), kalan = n - k, s = sayiSecenek(r, kalan, r.shuffle([k, kalan + 1, kalan - 1, n, kalan + 2].filter(function (x) { return x !== kalan && x > 0; })), 1, 12);
-  return { q: n + ' köşe noktası işaretlenmiş ve ' + SEKIL_AD[n].toLowerCase() + ' çizilmeye başlanmıştır. Şeklin tamamlanması için kaç doğru parçası daha çizilmelidir?', svg: kagitSvg(9, 5, [{ P: P.slice(0, k + 1), kapali: false, cizgi: '#1A4CB0' }, { P: P, kapali: false, cizgi: 'none', nokta: true }], { noktali: true }), gk: n + '-' + k + JSON.stringify(P), opts: s.opts, ans: s.ans, uzun: false, kanit: { n: n, k: k }, why: SEKIL_AD[n] + ' ' + n + ' kenarlıdır. ' + k + ' kenar çizilmiş; ' + n + ' − ' + k + ' = ' + kalan + ' kenar daha çizilmelidir.' };
+  return { q: n + ' köşe noktası işaretlenmiş ve ' + SEKIL_AD[n].toLocaleLowerCase('tr') + ' çizilmeye başlanmıştır. Şeklin tamamlanması için kaç doğru parçası daha çizilmelidir?', svg: kagitSvg(9, 5, [{ P: P.slice(0, k + 1), kapali: false, cizgi: '#1A4CB0' }, { P: P, kapali: false, cizgi: 'none', nokta: true }], { noktali: true }), gk: n + '-' + k + JSON.stringify(P), opts: s.opts, ans: s.ans, uzun: false, kanit: { n: n, k: k }, why: SEKIL_AD[n] + ' ' + n + ' kenarlıdır. ' + k + ' kenar çizilmiş; ' + n + ' − ' + k + ' = ' + kalan + ' kenar daha çizilmelidir.' };
 });
 /* şekillerle yapılmış resim: ev (kare gövde, üçgen çatı, dikdörtgen kapı, kare pencereler) ve ağaçlar (üçgen + dikdörtgen gövde) */
 function resimSvg(pencere, agac, gunes) {
@@ -328,7 +328,7 @@ konu({ id: 'm3-4-3', sinif: 3, ders: 'mat', birim: 3, ad: 'Geometrik şekiller �
   dene: DeneSayi(function (r) {
     const n1 = r.pick([3, 5, 6]), P1 = r.pick(CZ_SEKIL[n1]), w = r.int(3, 7), h = r.int(1, 3) + (r() < 0.5 ? 0 : 1), hh = h === w ? h - 1 || 2 : h, D = [[1, 1], [1 + w, 1], [1 + w, 1 + hh], [1, 1 + hh]], n4 = r.pick([5, 6, 8]), P4 = r.pick(CZ_SEKIL[n4]), k = r.int(2, n4 - 2);
     return [
-      { yonerge: 'Kırmızı noktalar sırayla birleştirilecek. Oluşacak şeklin kaç kenarı olur?', gorsel: kagitSvg(9, 5, [{ P: P1, kapali: false, cizgi: 'none', nokta: true, harf: true }], { noktali: true }), soru: 'Şeklin kaç kenarı olur?', cevap: n1, ipucu: 'Noktaları say: her nokta bir köşedir ve köşe sayısı kadar kenar olur.', tebrik: 'Doğru! ' + n1 + ' nokta, ' + n1 + ' kenar: ' + SEKIL_AD[n1].toLowerCase() + '.' },
+      { yonerge: 'Kırmızı noktalar sırayla birleştirilecek. Oluşacak şeklin kaç kenarı olur?', gorsel: kagitSvg(9, 5, [{ P: P1, kapali: false, cizgi: 'none', nokta: true, harf: true }], { noktali: true }), soru: 'Şeklin kaç kenarı olur?', cevap: n1, ipucu: 'Noktaları say: her nokta bir köşedir ve köşe sayısı kadar kenar olur.', tebrik: 'Doğru! ' + n1 + ' nokta, ' + n1 + ' kenar: ' + SEKIL_AD[n1].toLocaleLowerCase('tr') + '.' },
       { yonerge: 'Kareli kâğıttaki dikdörtgenin yatay kenarını ölç. Kare kenarlarını say.', gorsel: kagitSvg(10, 6, [{ P: D, renk: '#B9D5FF' }], {}), soru: 'Yatay kenar kaç birim?', cevap: w, birim: 'birim', ipucu: 'Üst kenar boyunca soldan sağa kare kenarlarını tek tek say.', tebrik: 'Harika! Yatay kenar ' + w + ' birim.' },
       { yonerge: 'Şimdi aynı dikdörtgenin dikey kenarını ölç.', gorsel: kagitSvg(10, 6, [{ P: D, renk: '#FFE4C7' }], {}), soru: 'Dikey kenar kaç birim?', cevap: hh, birim: 'birim', ipucu: 'Sol kenar boyunca yukarıdan aşağıya kare kenarlarını say.', tebrik: 'Doğru! Dikey kenar ' + hh + ' birim.' },
       { yonerge: 'Bu şekil henüz tamamlanmadı. Kaç doğru parçası daha çizilmeli?', gorsel: kagitSvg(9, 5, [{ P: P4.slice(0, k + 1), kapali: false, cizgi: '#1A4CB0' }, { P: P4, kapali: false, cizgi: 'none', nokta: true }], { noktali: true }), soru: 'Kaç doğru parçası daha çizilmeli?', cevap: n4 - k, ipucu: 'Toplam ' + n4 + ' nokta var; şeklin ' + n4 + ' kenarı olacak. Çizilmiş kenarları say ve çıkar.', tebrik: 'Harika! ' + n4 + ' − ' + k + ' = ' + (n4 - k) + ' kenar daha.' }
@@ -354,7 +354,7 @@ turEkle('cvKenar', 'MAT.3.3.4', function (r) {
   const n = r.pick([3, 4, 4, 5]), P = n === 3 ? r.pick(SEKIL[3]) : n === 4 ? r.pick([SEKIL[4][2], SEKIL[4][3]]) : SEKIL[5][2], l = []; for (let i = 0; i < n; i++) l.push(r.int(3, 18));
   if (n === 3) { l.sort(function (a, b) { return a - b; }); if (l[0] + l[1] <= l[2]) l[2] = l[0] + l[1] - 1; }
   const m = r() < 0.3, c = l.reduce(function (a, b) { return a + b; }, 0), s = sayiSecenek(r, c, r.shuffle([c + 2, c - 2, c + 10, c - l[0], c + l[1], c - 1].filter(function (x) { return x !== c && x > 0; })), 1, 400);
-  return { q: 'Kenar uzunlukları şekildeki gibi olan ' + SEKIL_AD[n].toLowerCase() + ' biçimindeki ' + (m ? 'bahçenin' : 'kartonun') + ' çevre uzunluğu kaç ' + (m ? 'metredir' : 'santimetredir') + '?', svg: kenarliSvg(P, l.map(function (x) { return x + (m ? ' m' : ' cm'); }), r.pick(['#B9D5FF', '#FFE4C7', '#D3F4E4'])), gk: n + l.join('.') + m, opts: s.opts, ans: s.ans, uzun: false, kanit: { l: l }, why: 'Çevre uzunluğu, bütün kenar uzunluklarının toplamıdır: ' + l.join(' + ') + ' = ' + c + (m ? ' m.' : ' cm.') };
+  return { q: 'Kenar uzunlukları şekildeki gibi olan ' + SEKIL_AD[n].toLocaleLowerCase('tr') + ' biçimindeki ' + (m ? 'bahçenin' : 'kartonun') + ' çevre uzunluğu kaç ' + (m ? 'metredir' : 'santimetredir') + '?', svg: kenarliSvg(P, l.map(function (x) { return x + (m ? ' m' : ' cm'); }), r.pick(['#B9D5FF', '#FFE4C7', '#D3F4E4'])), gk: n + l.join('.') + m, opts: s.opts, ans: s.ans, uzun: false, kanit: { l: l }, why: 'Çevre uzunluğu, bütün kenar uzunluklarının toplamıdır: ' + l.join(' + ') + ' = ' + c + (m ? ' m.' : ' cm.') };
 });
 turEkle('cvDuzgun', 'MAT.3.3.4', function (r) {
   const t = r.int(0, 2); let q, c, why, yan;

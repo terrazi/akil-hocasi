@@ -88,7 +88,10 @@ function arSoruSes(t) {
     function (m, ar, sonek) {
       const sade = String(ar).replace(/[\u064B-\u0652\u0670\s]/g, '');
       const cokKelime = /[ \u00A0]/.test(String(ar).trim());
-      const tur = sonek ? AR_SONEK[sonek] : cokKelime ? 'yazı' : (sade.length <= 1 ? 'harf' : sade.length <= 3 ? 'hece' : 'kelime');
+      /* harekesiz tek harf: harf. Hareke, şedde, cezm ya da tenvin taşıyan en çok iki harflik yazı: hece (harf değil). Daha uzun: kelime. */
+      const harekeli = /[\u064B-\u0652\u0670]/.test(String(ar));
+      const kelimeMi = typeof AR_KELIME !== 'undefined' && AR_KELIME && AR_KELIME.some(function (x) { return x[0] === String(ar); });   /* anlamlı sözcük: iki harfli olsa da kelime */
+      const tur = sonek ? AR_SONEK[sonek] : cokKelime ? 'yazı' : kelimeMi ? 'kelime' : (!harekeli ? (sade.length <= 1 ? 'harf' : 'kelime') : sade.length <= 2 ? 'hece' : 'kelime');
       return 'ekrandaki ' + tur;
     });
   s = s.replace(/(\S+l[iıuü])\s+ekrandaki\s+(\S+)/g, function (m, sifat, tur) {   /* "Şeddeli ekrandaki hece" → "ekrandaki şeddeli hece" */
@@ -249,10 +252,13 @@ function arLatinCevir(t) {
   }
   return out ? out + s.slice(son) : s;
 }
+/* Dar ekranda uzun seçenekler (14+ harf) tek sütunda dizilir: iki sütunda taşıyor ve harfler kesiliyordu */
+function seceneklerTek(q) { return !!q.uzun || (window.innerWidth < 640 && (q.opts || []).some(function (o) { return String(o).replace(/<[^>]*>/g, '').length > 13; })); }
 /* güvenli HTML + kesirler alt alta */
 function ksr(t) {
   return esc(t).replace(/(\d+)\/(\d+)/g, '<span class="kesir"><i>$1</i><i>$2</i></span>')
-    .replace(new RegExp(AR_RE.source, 'g'), '<span class="ar">$&</span>');   /* Arap harfleri büyük puntoyla ve sağdan sola */
+    .replace(new RegExp(AR_YALNIZ_ISARET.source, 'g'), '\u0640$1')                  /* tek başına işaret: tatvil üzerinde görünsün */
+    .replace(new RegExp(AR_RE.source, 'g'), function (m) { return '<span class="ar' + (m.replace(/[\u064B-\u065F\u0670\u06D6-\u06ED]/g, '').length > 13 ? ' uz' : '') + '">' + m + '</span>'; });   /* Arap harfleri büyük puntoyla ve sağdan sola; kısa öbek ortadan bölünmez (.uz: uzun, bölünebilir) */
 }
 function esc(t) { return String(t).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
 
@@ -472,7 +478,19 @@ function levha(p, x, y, u) {
   svgEl('path', { d: d, stroke: RB.y[1], 'stroke-width': Math.max(0.6, u * 0.07), fill: 'none', opacity: 0.75 }, g);
   return g;
 }
-function yazi(p, x, y, t, boy, renk, hiza) { return svgEl('text', { x: x, y: y, 'font-size': boy, fill: renk || '#22305A', 'text-anchor': hiza || 'middle' }, p, t); }
+/* Tek başına yazılan durak/okuma işareti (ۖ ۗ ۘ ۚ …) harfsiz kalınca küçücük ve satırın üstünde görünür; tatvil (ـ) üzerine konup büyütülür. */
+const AR_YALNIZ_ISARET = /(?<![\u0621-\u064A\u0671-\u06D5\u064B-\u065F\u0670\u06D6-\u06ED\u0640])([\u06D6-\u06DC\u06DF-\u06E4\u06E7\u06E8\u06EA-\u06ED])/g;
+function yazi(p, x, y, t, boy, renk, hiza) {
+  const e = svgEl('text', { x: x, y: y, 'font-size': boy, fill: renk || '#22305A', 'text-anchor': hiza || 'middle' }, p);
+  if (typeof t === 'string' && new RegExp(AR_YALNIZ_ISARET.source).test(t)) {
+    t.split(new RegExp(AR_YALNIZ_ISARET.source, 'g')).forEach(function (par, i) {
+      if (!par) return;
+      if (i % 2) svgEl('tspan', { 'font-size': Math.round(boy * 1.5), style: 'font-family:Amiri,serif;font-weight:400' }, e, '\u0640' + par + ' ');
+      else e.appendChild(document.createTextNode(par));
+    });
+  } else if (t !== undefined) e.textContent = t;
+  return e;
+}
 /* Sayıyı bloklarla çizer; hepsi aynı ölçekte (u = 10). sabit: tuval yüksekliği değişmesin (etkinlik ekranı) */
 function bloklariCiz(svg, k, sabit) {
   while (svg.firstChild) svg.removeChild(svg.firstChild);
@@ -1050,7 +1068,7 @@ const Oy = {
     else if (q.svg) { const svg = $('#iz-sahne'); while (svg.firstChild) svg.removeChild(svg.firstChild); const tmp = document.createElement('div'); tmp.innerHTML = q.svg; const ic = tmp.querySelector('svg'); if (ic) { ic.setAttribute('x', 70); ic.setAttribute('y', 20); ic.setAttribute('width', 500); ic.setAttribute('height', 320); ic.setAttribute('preserveAspectRatio', 'xMidYMid meet'); svg.appendChild(ic); } }
     $('#iz-balon').innerHTML = '<small>' + kar.ad + ' soruyor</small>' + ksr(q.q);
     Ses.soyle('Anladın mı? ' + arSoruSes(q.ses || q.q)); tepki($('#iz-anlatici')); $('#iz-anlatici').classList.add('soruyor');
-    const kutu = $('#iz-secenek'); kutu.hidden = false; kutu.className = 'secenekler' + (q.uzun ? ' tek' : '');
+    const kutu = $('#iz-secenek'); kutu.hidden = false; kutu.className = 'secenekler' + (seceneklerTek(q) ? ' tek' : '');
     kutu.innerHTML = q.opts.map(function (o, k) { return '<button data-o="' + k + '"' + (q.uzun ? ' class="uzun"' : '') + '>' + ksr(o) + '</button>'; }).join('');
     $('#iz-geri').hidden = true; $('#iz-soru-dugme').hidden = true; $('#iz-kontrol').hidden = true;
     kutu.onclick = function (e) {
@@ -1155,7 +1173,7 @@ const Test = {
     if (q.blok) { g.innerHTML = '<svg viewBox="0 0 556 224" role="img" aria-label="Bloklarla gösterilen sayı"></svg>'; bloklariCiz(g.firstChild, q.blok); }
     else if (q.metin) g.innerHTML = okumaHtml(q.metin, q.metinBaslik);
     else if (q.svg) g.innerHTML = q.svg;
-    const kutu = $('#ts-secenek'); kutu.className = 'secenekler' + (q.uzun ? ' tek' : '');
+    const kutu = $('#ts-secenek'); kutu.className = 'secenekler' + (seceneklerTek(q) ? ' tek' : '');
     kutu.innerHTML = q.opts.map(function (o, k) { return '<button data-o="' + k + '" aria-pressed="' + (self.cevap[self.i] === k) + '"' + (q.uzun ? ' class="uzun"' : '') + '>' + ksr(o) + '</button>'; }).join('');
     const b = $('#ts-ileri'); b.disabled = this.cevap[this.i] === undefined; b.textContent = this.i === n - 1 ? (D.sinav ? 'Sınavı bitir' : 'Testi bitir') : 'Sonraki soru';
     Ses.soyle(arSoruSes(q.ses || q.q));                              /* soruda Arapça yazı seslendirilmez: cevabı vermiş olur */

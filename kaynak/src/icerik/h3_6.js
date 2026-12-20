@@ -30,7 +30,7 @@ const DOGA_KORUMA = [
 ];
 turEkle('hcGrup', 'HB.3.6.1', function (r) {
   const x = r.pick(CANLI_GRUP), s = secenekKur(r, x[2], tekilAl(r.shuffle(CANLI_GRUP.filter(function (y) { return y[2] !== x[2]; })).map(function (y) { return y[2]; }), 3));
-  return { q: '"' + x[0] + '" hangi canlı grubundadır?', gk: 'hc|' + x[0], opts: s.opts, ans: s.ans, why: x[0].charAt(0).toLocaleUpperCase('tr') + x[0].slice(1) + ' bir ' + x[1] + 'dir ve ' + x[2] + ' grubundadır.' };
+  return { q: '"' + x[0] + '" hangi canlı grubundadır?', gk: 'hc|' + x[0], opts: s.opts, ans: s.ans, why: x[0].charAt(0).toLocaleUpperCase('tr') + x[0].slice(1) + ' bir ' + trDir(x[1]) + ' ve ' + x[2] + ' grubundadır.' };
 });
 turEkle('hcTur', 'HB.3.6.1', function (r) {
   const bitkiMi = r() < 0.5, dogru = r.pick(CANLI_GRUP.filter(function (x) { return (x[1] === 'bitki') === bitkiMi; }))[0];

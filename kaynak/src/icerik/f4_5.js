@@ -30,7 +30,7 @@ const F4_AYDINLATMA = [
   ['meşale', 'en eski aydınlatma aracıdır', 'Ateşle aydınlatma en eski yöntemdir.'],
   ['mum', 'eriyen bir fitille yanar', 'Elektrikten önce yaygın kullanılırdı.'],
   ['gaz lambası', 'gazyağıyla yanar', 'Elektrik gelmeden önce evleri aydınlatırdı.'],
-  ['ampul', 'elektrikle ışık verir', 'Edison\u2019ın geliştirdiği ampul aydınlatmayı değiştirdi.'],
+  ['ampul', 'elektrikle ışık verir', 'Edison\u2019un geliştirdiği ampul aydınlatmayı değiştirdi.'],
   ['floresan lamba', 'ampulden daha az enerji harcar', 'Uzun tüp biçimindedir.'],
   ['LED lamba', 'en az enerjiyle en çok ışığı verir', 'Bugün en verimli aydınlatma aracıdır.']
 ];

@@ -31,16 +31,25 @@ const EO_SEVIYE = [
   { k: 'kelime', ad: 'Kelimeler', soz: 'kısa kelimeleri oku', simge: 'كِتَاب' },
   { k: 'karisik', ad: 'Karışık', soz: 'hepsinden birlikte', simge: '✨' }
 ];
-function eoHavuz(sev) {                                              /* [arapça, okunuş, açıklama] */
-  const al = function (t) { return (typeof t === 'undefined' || !t) ? [] : t.map(function (x) { return [x[0], x[1], x[2] || '']; }); };
-  if (sev === 'harf') return (typeof AR_HARF !== 'undefined' && AR_HARF) ? AR_HARF.map(function (x) { return [x[0], x[1], (x[2] || '') && ('Türkçedeki ' + x[2] + ' sesine yakındır.')]; }) : [];
-  if (sev === 'hece') return al(typeof AR_HECE !== 'undefined' ? AR_HECE : null);
+/* Arapça yazının türü: harekesiz tek harf → harf; hareke, şedde, cezm ya da tenvin taşıyan en çok iki harflik yazı → hece (harf değil);
+   yalnız işaret → işaret. Kelime havuzundaki öğeler zaten "kelime" etiketlidir. */
+function eoTur(g) {
+  const s = String(g), harekeli = /[\u064B-\u0652\u0670]/.test(s), taban = s.replace(/[^\u0621-\u064A\u0671-\u06D3]/g, '');
+  if (!taban.length) return 'işaret';
+  if (harekeli) return taban.length <= 2 ? 'hece' : 'kelime';
+  return taban.length <= 1 ? 'harf' : 'kelime';
+}
+const EO_TUR_EK = { 'harf': 'harfini', 'hece': 'hecesini', 'kelime': 'kelimesini', 'işaret': 'işaretini' };
+function eoHavuz(sev) {                                              /* [arapça, okunuş, açıklama, tür etiketi] */
+  const al = function (t, etiket) { return (typeof t === 'undefined' || !t) ? [] : t.map(function (x) { return [x[0], x[1], x[2] || '', etiket || '']; }); };
+  if (sev === 'harf') return (typeof AR_HARF !== 'undefined' && AR_HARF) ? AR_HARF.map(function (x) { return [x[0], x[1], (x[2] || '') && ('Türkçedeki ' + x[2] + ' sesine yakındır.'), 'harf']; }) : [];
+  if (sev === 'hece') return al(typeof AR_HECE !== 'undefined' ? AR_HECE : null, 'hece');
   if (sev === 'isaret') return [].concat(
     al(typeof AR_CEZM !== 'undefined' ? AR_CEZM : null),
     al(typeof AR_SEDDE !== 'undefined' ? AR_SEDDE : null),
     al(typeof AR_TENVIN !== 'undefined' ? AR_TENVIN : null),
     al(typeof AR_MED !== 'undefined' ? AR_MED : null));
-  if (sev === 'kelime') return al(typeof AR_KELIME !== 'undefined' ? AR_KELIME : null);
+  if (sev === 'kelime') return al(typeof AR_KELIME !== 'undefined' ? AR_KELIME : null, 'kelime');
   return [].concat(eoHavuz('harf'), eoHavuz('hece'), eoHavuz('isaret'), eoHavuz('kelime'));
 }
 function eoSeviyeAd(k) { const s = EO_SEVIYE.filter(function (x) { return x.k === k; })[0]; return s ? s.ad : ''; }
@@ -147,13 +156,14 @@ const EgOyun = {
     const uzun = (this.st.sev === 'kelime' || this.st.sev === 'karisik');
     const sec = eoKaristir(h).slice(0, uzun ? 8 : 12), hedef = sec[Math.floor(Math.random() * sec.length)];
     const self = this;
-    Masa.ipucu('Aranan harf: <b>' + esc(hedef[1]) + '</b> — ızgarada bul ve dokun.');
-    $('#ms-alan').innerHTML = '<div class="eo-sahne"><div class="eo-hedef">Aranan: <b>' + esc(hedef[1]) + '</b></div>' +
+    const tur = hedef[3] || eoTur(hedef[0]);                         /* harekeli yazı hece, uzun yazı kelime: "harf" denmez */
+    Masa.ipucu('Aranan ' + tur + ': <b>' + esc(hedef[1]) + '</b> — ızgarada bul ve dokun.');
+    $('#ms-alan').innerHTML = '<div class="eo-sahne"><div class="eo-hedef">Aranan ' + tur + ': <b>' + esc(hedef[1]) + '</b></div>' +
       '<div class="eo-izgara-harf' + (uzun ? ' genis' : '') + '">' + sec.map(function (x) {
         return '<button class="eo-harf" data-eo-harf="' + esc(x[1]) + '"><span class="ko-ar">' + esc(x[0]) + '</span></button>';
       }).join('') + '</div></div>';
     this.hedefAd = hedef[1];
-    if (Ses.dilVar && Ses.dilVar('ar')) Ses.soyleDil(hedef[0], 'ar', null, 0.62); else Ses.soyle(hedef[1] + ' harfini bul.', null, Ayar.kar('kur'));
+    if (Ses.dilVar && Ses.dilVar('ar')) Ses.soyleDil(hedef[0], 'ar', null, 0.62); else Ses.soyle(hedef[1] + ' ' + (EO_TUR_EK[tur] || 'yazısını') + ' bul.', null, Ayar.kar('kur'));
     this.tiklaHarf = function (ad) { self.cevap(ad === hedef[1], hedef[2] || (hedef[0] + ' → ' + hedef[1]), hedef[1]); };
   },
   /* 2) Harf Hafızası: harf ile adını eşleştir */
@@ -164,7 +174,7 @@ const EgOyun = {
     const kartlar = eoKaristir(h.map(function (x) { return { t: 'ar', v: x[0], e: x[1] }; }).concat(h.map(function (x) { return { t: 'tr', v: x[1], e: x[1] }; })));
     this.st = { k: 'hafiza', sev: sev, n: h.length, i: 0, puan: 0, dogru: 0, yanlis: [], kilit: false, kart: kartlar, acik: [], bulunan: {} };
     this.hafizaCiz();
-    Masa.ipucu('Aynı harfin yazısı ile adını bul; ikisini açarsan eşleşir.');
+    Masa.ipucu(sev === 'hece' ? 'Aynı hecenin yazısı ile okunuşunu bul; ikisini açarsan eşleşir.' : sev === 'kelime' ? 'Aynı kelimenin yazısı ile okunuşunu bul; ikisini açarsan eşleşir.' : sev === 'harf' ? 'Aynı harfin yazısı ile adını bul; ikisini açarsan eşleşir.' : 'Aynı yazının görünüşü ile okunuşunu bul; ikisini açarsan eşleşir.');
   },
   hafizaCiz: function () {
     const s = this.st;
@@ -233,7 +243,7 @@ const EgOyun = {
     const yanlis = eoKaristir(l.filter(function (x) { return x[1] !== hedef[1]; })).slice(0, 3).map(function (x) { return x[1]; });
     const sec = eoKaristir([hedef[1]].concat(yanlis));
     const self = this;
-    Masa.ipucu('Harfin harekesine bak.');
+    Masa.ipucu(this.st.sev === 'kelime' ? 'Harekelere dikkat ederek oku.' : 'Hecenin harekesine bak.');
     $('#ms-alan').innerHTML = '<div class="eo-sahne"><div class="eo-buyuk-ar"><span class="ko-ar">' + esc(hedef[0]) + '</span></div>' +
       '<div class="eo-secenek">' + sec.map(function (x) { return '<button class="btn" data-eo-hece="' + esc(x) + '">' + esc(x) + '</button>'; }).join('') + '</div></div>';
     if (Ses.dilVar && Ses.dilVar('ar')) Ses.soyleDil(hedef[0], 'ar', null, 0.6);

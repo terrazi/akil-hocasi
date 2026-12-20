@@ -71,7 +71,7 @@ turEkle('kNokta', 'KUR.3.1.2', function (r) {
   const s = secenekKur(r, x[1], y);
   const h = AR_HARF.filter(function (a) { return a[0] === x[0]; })[0];
   return { q: x[0] + ' harfinin noktası nasıldır?', gk: 'knk|' + x[0], opts: s.opts, ans: s.ans,
-    why: (h ? h[1] + ' harfi' : 'Bu harf') + ' ' + x[1] + 'dır. Noktalar harfleri birbirinden ayırır.' };
+    why: (h ? h[1] + ' harfi' : 'Bu harf') + ' ' + trDir(x[1]) + '. Noktalar harfleri birbirinden ayırır.' };
 });
 turEkle('kKalin', 'KUR.4.2.1', function (r) {
   const x = r.pick(AR_KALIN), dogru = x[1] === 'kalın' ? 'kalın okunur' : 'ince okunur';
@@ -148,7 +148,7 @@ konu({ id: 'k3-1-2', sinif: 3, ders: 'kur', birim: 0, ad: 'Arap alfabesini tanı
       r.shuffle(AR_NOKTA.filter(function (n) { return n[1] === 'noktasız'; })).slice(0, 3)
         .forEach(function (x) { const h = AR_HARF.filter(function (a) { return a[0] === x[0]; })[0]; l.push({ ad: x[0] + ' (' + (h ? h[1] : '') + ')', grup: 0, neden: (h ? h[1] : 'Bu harf') + ' noktasızdır.' }); });
       r.shuffle(AR_NOKTA.filter(function (n) { return n[1] !== 'noktasız'; })).slice(0, 3)
-        .forEach(function (x) { const h = AR_HARF.filter(function (a) { return a[0] === x[0]; })[0]; l.push({ ad: x[0] + ' (' + (h ? h[1] : '') + ')', grup: 1, neden: (h ? h[1] : 'Bu harf') + ' ' + x[1] + 'dır.' }); });
+        .forEach(function (x) { const h = AR_HARF.filter(function (a) { return a[0] === x[0]; })[0]; l.push({ ad: x[0] + ' (' + (h ? h[1] : '') + ')', grup: 1, neden: (h ? h[1] : 'Bu harf') + ' ' + trDir(x[1]) + '.' }); });
       return r.shuffle(l);
     };
     return [

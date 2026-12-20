@@ -2,11 +2,11 @@
 
 /* ---------- h3-2-1 Ailemiz ve ev içindeki rollerimiz ---------- */
 const AILE_UYE = [
-  ['anne', 'çocuklarını büyüten, ailesine bakan kadın'], ['baba', 'çocuklarını büyüten, ailesine bakan erkek'],
-  ['kardeş', 'aynı anne babadan olan çocuklardan her biri'], ['abla', 'kendisinden küçük kardeşi olan kız'], ['ağabey', 'kendisinden küçük kardeşi olan erkek'],
-  ['dede', 'annemizin ya da babamızın babası'], ['nine', 'annemizin ya da babamızın annesi'],
-  ['teyze', 'annemizin kız kardeşi'], ['dayı', 'annemizin erkek kardeşi'], ['hala', 'babamızın kız kardeşi'], ['amca', 'babamızın erkek kardeşi'],
-  ['kuzen', 'teyze, dayı, hala ya da amcamızın çocuğu'], ['yeğen', 'kardeşimizin çocuğu']
+  ['anne', 'çocuklarını büyüten, ailesine bakan kadın', 'çocuklarını büyüten, ailesine bakan kadına'], ['baba', 'çocuklarını büyüten, ailesine bakan erkek', 'çocuklarını büyüten, ailesine bakan erkeğe'],
+  ['kardeş', 'aynı anne babadan olan çocuklardan her biri', 'aynı anne babadan olan çocuklardan her birine'], ['abla', 'kendisinden küçük kardeşi olan kız', 'kendisinden küçük kardeşi olan kıza'], ['ağabey', 'kendisinden küçük kardeşi olan erkek', 'kendisinden küçük kardeşi olan erkeğe'],
+  ['dede', 'annemizin ya da babamızın babası', 'annemizin ya da babamızın babasına'], ['nine', 'annemizin ya da babamızın annesi', 'annemizin ya da babamızın annesine'],
+  ['teyze', 'annemizin kız kardeşi', 'annemizin kız kardeşine'], ['dayı', 'annemizin erkek kardeşi', 'annemizin erkek kardeşine'], ['hala', 'babamızın kız kardeşi', 'babamızın kız kardeşine'], ['amca', 'babamızın erkek kardeşi', 'babamızın erkek kardeşine'],
+  ['kuzen', 'teyze, dayı, hala ya da amcamızın çocuğu', 'teyze, dayı, hala ya da amcamızın çocuğuna'], ['yeğen', 'kardeşimizin çocuğu', 'kardeşimizin çocuğuna']
 ];
 const EV_GOREV = [
   ['sofrayı kurmak', 'yemekten önce tabak ve çatalları yerleştirmek'],
@@ -22,7 +22,7 @@ const EV_GOREV = [
 ];
 turEkle('haUye', 'HB.3.2.1', function (r) {
   const x = r.pick(AILE_UYE), s = secenekKur(r, x[0], r.shuffle(AILE_UYE.filter(function (y) { return y !== x; })).slice(0, 3).map(function (y) { return y[0]; }));
-  return { q: 'Ailemizde ' + x[1] + ' kimdir?', gk: 'hau|' + x[0], opts: s.opts, ans: s.ans, why: x[1].charAt(0).toLocaleUpperCase('tr') + x[1].slice(1) + 'ne "' + x[0] + '" denir.' };
+  return { q: 'Ailemizde ' + x[1] + ' kimdir?', gk: 'hau|' + x[0], opts: s.opts, ans: s.ans, why: x[2].charAt(0).toLocaleUpperCase('tr') + x[2].slice(1) + ' "' + x[0] + '" denir.' };
 });
 turEkle('haKim', 'HB.3.2.1', function (r) {
   const x = r.pick(AILE_UYE), s = secenekKur(r, x[1], r.shuffle(AILE_UYE.filter(function (y) { return y !== x; })).slice(0, 3).map(function (y) { return y[1]; }));

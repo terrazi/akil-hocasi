@@ -5,6 +5,9 @@ const M4_AD = ['Ali', 'Ayşe', 'Mehmet', 'Zeynep', 'Emre', 'Elif', 'Can', 'Defne
 const M4_NESNE = [['kitap', 'kitabı'], ['kalem', 'kalemi'], ['bilye', 'bilyesi'], ['çıkartma', 'çıkartması'],
   ['boncuk', 'boncuğu'], ['madalyon', 'madalyonu'], ['fidan', 'fidanı'], ['kutu', 'kutusu'], ['bilet', 'bileti'], ['şeker', 'şekeri']];
 
+/* belirtme hâli: bilet → bileti, bilye → bilyeyi, boncuk → boncuğu */
+function m4Bel(n) { return trUnluBiter(n[0]) ? n[0] + trEk(n[0], 'i') : n[1]; }
+
 turEkle('m4Topla', 'MAT.4.2.1', function (r) {
   const a = r.int(1000, 99999), b = r.int(1000, 99999), c = a + b;
   const s = secenekKur(r, sayiNokta(c), tekilAl([sayiNokta(c + 10), sayiNokta(c - 10), sayiNokta(c + 100), sayiNokta(c - 1)], 3));
@@ -35,8 +38,8 @@ turEkle('m4Problem', 'MAT.4.2.5', function (r) {
   const ad = r.pick(M4_AD), n = r.pick(M4_NESNE), a = r.int(120, 4800), b = r.int(60, 2500), artir = r() < 0.5;
   const c = artir ? a + b : a - b;
   const s = secenekKur(r, sayiNokta(c), tekilAl([sayiNokta(artir ? a - b : a + b), sayiNokta(c + 10), sayiNokta(c - 100)], 3));
-  const q = artir ? ad + '\u2019nin ' + sayiNokta(a) + ' ' + n[0] + 'ı vardı. ' + sayiNokta(b) + ' ' + n[0] + ' daha aldı. ' + ad + '\u2019nin kaç ' + n[0] + 'ı oldu?'
-    : ad + '\u2019nin ' + sayiNokta(a) + ' ' + n[0] + 'ı vardı. Bunların ' + sayiNokta(b) + ' tanesini arkadaşlarına verdi. Geriye kaç ' + n[0] + 'ı kaldı?';
+  const q = artir ? ad + '\u2019' + trEk(ad, 'in') + ' ' + sayiNokta(a) + ' ' + n[1] + ' vardı. ' + sayiNokta(b) + ' ' + n[0] + ' daha aldı. ' + ad + '\u2019' + trEk(ad, 'in') + ' kaç ' + n[1] + ' oldu?'
+    : ad + '\u2019' + trEk(ad, 'in') + ' ' + sayiNokta(a) + ' ' + n[1] + ' vardı. Bunların ' + sayiNokta(b) + ' tanesini arkadaşlarına verdi. Geriye kaç ' + n[1] + ' kaldı?';
   return { q: q, gk: 'm4p|' + a + '|' + b + '|' + artir, opts: s.opts, ans: s.ans, uzun: true,
     why: (artir ? 'Toplama yaparız: ' + sayiNokta(a) + ' + ' + sayiNokta(b) : 'Çıkarma yaparız: ' + sayiNokta(a) + ' - ' + sayiNokta(b)) + ' = ' + sayiNokta(c) + '.' };
 });
@@ -75,7 +78,7 @@ turEkle('m4CarpProblem', 'MAT.4.3.5', function (r) {
 turEkle('m4BolProblem', 'MAT.4.3.5', function (r) {
   const ad = r.pick(M4_AD), n = r.pick(M4_NESNE), kisi = r.int(3, 12), pay = r.int(8, 120), toplam = kisi * pay;
   const s = secenekKur(r, sayiNokta(pay), tekilAl([sayiNokta(pay + 1), sayiNokta(toplam), sayiNokta(pay * kisi + kisi)], 3));
-  return { q: ad + ' ' + sayiNokta(toplam) + ' ' + n[0] + 'ı ' + kisi + ' arkadaşına eşit olarak paylaştırdı. Her arkadaşa kaç ' + n[0] + ' düşmüştür?',
+  return { q: ad + ' ' + sayiNokta(toplam) + ' ' + m4Bel(n) + ' ' + kisi + ' arkadaşına eşit olarak paylaştırdı. Her arkadaşa kaç ' + n[0] + ' düşmüştür?',
     gk: 'm4bp|' + toplam + '|' + kisi, opts: s.opts, ans: s.ans, uzun: true,
     why: 'Bölme yaparız: ' + sayiNokta(toplam) + ' ÷ ' + kisi + ' = ' + sayiNokta(pay) + '.' };
 });
@@ -178,8 +181,8 @@ konu({ id: 'm4-2-3', sinif: 4, ders: 'mat', birim: 1, ad: 'Tahmin ve problem ç�
   dene: DeneSayi(function (r) {
     return [1, 2, 3].map(function () {
       const ad = r.pick(M4_AD), n = r.pick(M4_NESNE), a = r.int(200, 9000), b = r.int(100, 4000), artir = r() < 0.5;
-      return { yonerge: 'Problemi çöz.', soru: artir ? ad + '\u2019nin ' + sayiNokta(a) + ' ' + n[0] + 'ı vardı, ' + sayiNokta(b) + ' tane daha aldı. Kaç ' + n[0] + 'ı oldu?'
-          : ad + '\u2019nin ' + sayiNokta(a) + ' ' + n[0] + 'ı vardı, ' + sayiNokta(b) + ' tanesini verdi. Kaç ' + n[0] + 'ı kaldı?',
+      return { yonerge: 'Problemi çöz.', soru: artir ? ad + '\u2019' + trEk(ad, 'in') + ' ' + sayiNokta(a) + ' ' + n[1] + ' vardı, ' + sayiNokta(b) + ' tane daha aldı. Kaç ' + n[1] + ' oldu?'
+          : ad + '\u2019' + trEk(ad, 'in') + ' ' + sayiNokta(a) + ' ' + n[1] + ' vardı, ' + sayiNokta(b) + ' tanesini verdi. Kaç ' + n[1] + ' kaldı?',
         cevap: artir ? a + b : a - b, ipucu: artir ? 'Arttığı için toplama yap.' : 'Azaldığı için çıkarma yap.',
         tebrik: sayiNokta(a) + (artir ? ' + ' : ' - ') + sayiNokta(b) + ' = ' + sayiNokta(artir ? a + b : a - b) };
     });

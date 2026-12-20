@@ -23,6 +23,14 @@ OLC = """(function(){
     const b = kut(t); if (b.w < 1 || b.h < 1) return;
     const fb = parseFloat(getComputedStyle(t).fontSize) * k || 16, pay = fb * 0.22;
     b.y0 += pay; b.y1 -= pay; b.h = b.y1 - b.y0;
+    /* Arapça yazıda satır kutusu değil gerçek mürekkep sınırı ölçülür (Amiri satır kutusu yazıdan çok büyüktür) */
+    if (/[\u0600-\u06FF]/.test(t.textContent) && window.__ba && __ba.arOlc && t.getAttribute('x') !== null) {
+      const o = __ba.arOlc(t.textContent.trim()), fs = parseFloat(t.getAttribute('font-size')) || 16, sc = fs / 100;
+      const pt = svg.createSVGPoint(); pt.x = parseFloat(t.getAttribute('x')); pt.y = parseFloat(t.getAttribute('y') || 0);
+      const m = t.getScreenCTM(), q = pt.matrixTransform(m);
+      const px = (q.x - r0.left) * k, py = (q.y - r0.top) * k;
+      b.x0 = px - o.l * sc; b.x1 = px + o.r * sc; b.y0 = py - o.a * sc; b.y1 = py + o.d * sc; b.w = b.x1 - b.x0; b.h = b.y1 - b.y0;
+    }
     yazilar.push({ e: t, b: b, s: t.textContent.trim() });
   });
   Array.prototype.forEach.call(svg.querySelectorAll('rect'), function (x) {

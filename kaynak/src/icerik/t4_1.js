@@ -85,14 +85,14 @@ turEkle('t4Yuklem', 'T.4.4.1', function (r) {
 });
 turEkle('t4Zamir', 'T.4.4.2', function (r) {
   const x = r.pick(ZAMIR), s = secenekKur(r, x[1], ['kişi zamiri', 'işaret zamiri', 'soru zamiri', 'belgisiz zamir'].filter(function (z) { return z !== x[1]; }).slice(0, 3));
-  return { q: '"' + x[0] + '" hangi tür zamirdir?', gk: 't4z|' + x[0], opts: s.opts, ans: s.ans, why: '"' + x[0] + '" bir ' + x[1] + 'dir. ' + x[2] };
+  return { q: '"' + x[0] + '" hangi tür zamirdir?', gk: 't4z|' + x[0], opts: s.opts, ans: s.ans, why: '"' + x[0] + '" bir ' + trDir(x[1]) + '. ' + x[2] };
 });
 turEkle('t4ZamirBul', 'T.4.4.2', function (r) {
   const tur = r.pick(['kişi zamiri', 'işaret zamiri', 'soru zamiri', 'belgisiz zamir']);
   const x = r.pick(ZAMIR.filter(function (z) { return z[1] === tur; }));
   const y = tekilAl(r.shuffle(ZAMIR.filter(function (z) { return z[1] !== tur; })).map(function (z) { return z[0]; }), 3);
   const s = secenekKur(r, x[0], y);
-  return { q: 'Hangisi bir ' + tur + 'dir?', gk: 't4zb|' + x[0] + '|' + y[0], opts: s.opts, ans: s.ans, why: '"' + x[0] + '" bir ' + tur + 'dir. ' + x[2] };
+  return { q: 'Hangisi bir ' + trDir(tur) + '?', gk: 't4zb|' + x[0] + '|' + y[0], opts: s.opts, ans: s.ans, why: '"' + x[0] + '" bir ' + trDir(tur) + '. ' + x[2] };
 });
 turEkle('t4SiirTerim', 'T.4.7.1', function (r) {
   const x = r.pick(SIIR_TERIM), y = tekilAl(r.shuffle(SIIR_TERIM.filter(function (t) { return t[0] !== x[0]; })).map(function (t) { return t[0]; }), 3);

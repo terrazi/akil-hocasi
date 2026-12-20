@@ -19,7 +19,7 @@ const ATATURK = [
 ];
 turEkle('hbyTarih', 'HB.3.5.3', function (r) {
   const x = r.pick(BAYRAM), s = secenekKur(r, x[1], r.shuffle(BAYRAM.filter(function (y) { return y !== x; })).slice(0, 3).map(function (y) { return y[1]; }));
-  return { q: '"' + x[0] + '" hangi olayı kutlar?', gk: 'hby|' + x[0], opts: s.opts, ans: s.ans, why: x[0] + ', ' + x[1] + 'dür (' + x[2] + '). ' + x[3] };
+  return { q: '"' + x[0] + '" hangi olayı kutlar?', gk: 'hby|' + x[0], opts: s.opts, ans: s.ans, why: x[0] + ', ' + trDir(x[1]) + ' (' + x[2] + '). ' + x[3] };
 });
 turEkle('hbyHangi', 'HB.3.5.3', function (r) {
   const x = r.pick(BAYRAM), s = secenekKur(r, x[0], r.shuffle(BAYRAM.filter(function (y) { return y !== x; })).slice(0, 3).map(function (y) { return y[0]; }));

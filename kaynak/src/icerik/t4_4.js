@@ -102,17 +102,17 @@ const T4_CUMLE = [
 turEkle('t4Isim', 'T.4.3.6', function (r) {
   const x = r.pick(T4_ISIM), s = secenekKur(r, x[2], [x[2] === 'somut' ? 'soyut' : 'somut', 'fiil', 'sıfat']);
   return { q: '"' + x[0] + '" sözcüğü somut mu, soyut mu bir addır?', gk: 't4is|' + x[0], opts: s.opts, ans: s.ans,
-    why: '"' + x[0] + '" bir ' + x[1] + 'dır ve ' + x[2] + ' bir addır. ' + (x[2] === 'somut' ? 'Duyu organlarımızla algılanır.' : 'Duyu organlarımızla algılanamaz.') };
+    why: '"' + x[0] + '" bir ' + trDir(x[1]) + ' ve ' + x[2] + ' bir addır. ' + (x[2] === 'somut' ? 'Duyu organlarımızla algılanır.' : 'Duyu organlarımızla algılanamaz.') };
 });
 turEkle('t4Ozel', 'T.4.4.8', function (r) {
   const x = r.pick(T4_OZEL), s = secenekKur(r, x[1], [x[1] === 'özel ad' ? 'tür adı' : 'özel ad', 'sıfat', 'fiil']);
   return { q: '"' + x[0] + '" özel ad mıdır, tür adı mıdır?', gk: 't4oz|' + x[0], opts: s.opts, ans: s.ans,
-    why: '"' + x[0] + '" bir ' + x[1] + 'dır (' + x[2] + '). ' + (x[1] === 'özel ad' ? 'Özel adlar büyük harfle başlar.' : 'Tür adları küçük harfle yazılır.') };
+    why: '"' + x[0] + '" bir ' + trDir(x[1]) + ' (' + x[2] + '). ' + (x[1] === 'özel ad' ? 'Özel adlar büyük harfle başlar.' : 'Tür adları küçük harfle yazılır.') };
 });
 turEkle('t4Sifat', 'T.4.3.6', function (r) {
   const x = r.pick(T4_SIFAT), y = tekilAl(r.shuffle(T4_SIFAT.filter(function (s2) { return s2[2] !== x[2]; })).map(function (s2) { return s2[2]; }), 3);
   const s = secenekKur(r, x[2], y);
-  return { q: '"' + x[0] + '" sözünde "' + x[1] + '" hangi tür sıfattır?', gk: 't4sf|' + x[1], opts: s.opts, ans: s.ans, why: x[3] + ' Bu yüzden ' + x[2] + 'dır.' };
+  return { q: '"' + x[0] + '" sözünde "' + x[1] + '" hangi tür sıfattır?', gk: 't4sf|' + x[1], opts: s.opts, ans: s.ans, why: x[3] + ' Bu yüzden ' + trDir(x[2]) + '.' };
 });
 turEkle('t4Fiil', 'T.4.3.6', function (r) {
   const x = r.pick(T4_FIIL), y = tekilAl(r.shuffle(T4_FIIL.filter(function (f) { return f[1] !== x[1]; })).map(function (f) { return f[1]; }), 3);
@@ -123,12 +123,12 @@ turEkle('t4Fiil', 'T.4.3.6', function (r) {
 turEkle('t4Zaman', 'T.4.3.6', function (r) {
   const x = r.pick(T4_ZAMAN), y = tekilAl(r.shuffle(T4_ZAMAN.filter(function (z) { return z[1] !== x[1]; })).map(function (z) { return z[1]; }), 3);
   const s = secenekKur(r, x[1], y);
-  return { q: '"' + x[0] + '" fiili hangi zamandadır?', gk: 't4zm|' + x[0], opts: s.opts, ans: s.ans, why: '"' + x[0] + '" ' + x[1] + 'dır. ' + x[2] };
+  return { q: '"' + x[0] + '" fiili hangi zamandadır?', gk: 't4zm|' + x[0], opts: s.opts, ans: s.ans, why: '"' + x[0] + '" ' + trDir(x[1]) + '. ' + x[2] };
 });
 turEkle('t4CumleTur', 'T.4.3.7', function (r) {
   const x = r.pick(T4_CUMLE), y = tekilAl(r.shuffle(T4_CUMLE.filter(function (c) { return c[1] !== x[1]; })).map(function (c) { return c[1]; }), 3);
   const s = secenekKur(r, x[1], y);
-  return { q: '"' + x[0] + '" hangi tür cümledir?', gk: 't4ct|' + x[0], opts: s.opts, ans: s.ans, why: '"' + x[0] + '" bir ' + x[1] + 'dir. ' + x[2] };
+  return { q: '"' + x[0] + '" hangi tür cümledir?', gk: 't4ct|' + x[0], opts: s.opts, ans: s.ans, why: '"' + x[0] + '" bir ' + trDir(x[1]) + '. ' + x[2] };
 });
 soruDogruYanlis('t4Dy3', 'T.4.3.6', 'Sözcük türleri ve cümle',
   ['Varlıklara verilen adlara isim denir.', 'Özel adlar büyük harfle başlar.', 'Sıfatlar ismi niteler ya da belirtir.',
@@ -216,7 +216,7 @@ konu({ id: 't4-5-3', sinif: 4, ders: 'tur', birim: 4, ad: 'Sıfatlar: niteleme v
         .forEach(function (x) { l.push({ ad: x[0], grup: 0, neden: '"' + x[1] + '" niteleme sıfatıdır. ' + x[3] }); });
       l.push({ ad: 'tatlı çay', grup: 0, neden: '"Tatlı" niteleme sıfatıdır; çayın tadını bildirir.' });
       r.shuffle(T4_SIFAT.filter(function (x) { return x[2] !== 'niteleme sıfatı'; })).slice(0, 3)
-        .forEach(function (x) { l.push({ ad: x[0], grup: 1, neden: '"' + x[1] + '" ' + x[2] + 'dır. ' + x[3] }); });
+        .forEach(function (x) { l.push({ ad: x[0], grup: 1, neden: '"' + x[1] + '" ' + trDir(x[2]) + '. ' + x[3] }); });
       return r.shuffle(l);
     };
     return [

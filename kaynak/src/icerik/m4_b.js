@@ -4,7 +4,7 @@ turEkle('m4TekCift', 'MAT.4.1.6', function (r) {
   const n = r.int(10, 9999), c = n % 2 === 0 ? 'Çift' : 'Tek';
   const s = secenekKur(r, c, ['Tek', 'Çift'].filter(function (x) { return x !== c; }).concat(['Ne tek ne çift', 'Hem tek hem çift']));
   return { q: n + ' sayısı tek midir, çift midir?', gk: 'tc|' + n, opts: s.opts, ans: s.ans,
-    why: n + ' sayısının birler basamağı ' + (n % 10) + ' olduğu için sayı ' + c.toLowerCase() + 'tir.' };
+    why: n + ' sayısının birler basamağı ' + (n % 10) + ' olduğu için sayı ' + trDir(c.toLocaleLowerCase('tr')) + '.' };
 });
 turEkle('m4TekCiftBul', 'MAT.4.1.6', function (r) {
   const cift = r() < 0.5;

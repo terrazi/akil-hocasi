@@ -98,7 +98,7 @@ turEkle('f4Iletken', 'FEN.4.7.2', function (r) {
   const y = tekilAl(r.shuffle(ILETKEN.filter(function (i) { return i[1] !== x[1]; })).map(function (i) { return i[0]; }), 3);
   const s = secenekKur(r, x[0], y);
   return { q: 'Hangisi elektriği ' + (ilet ? 'İLETİR' : 'İLETMEZ') + '?', gk: 'f4il|' + x[0] + '|' + y[0], opts: s.opts, ans: s.ans,
-    why: x[0].charAt(0).toLocaleUpperCase('tr') + x[0].slice(1) + ' bir ' + x[1] + 'dır. ' + (ilet ? 'Metaller ve su elektriği iletir.' : 'Plastik, tahta, cam ve kumaş elektriği iletmez.') };
+    why: x[0].charAt(0).toLocaleUpperCase('tr') + x[0].slice(1) + ' bir ' + trDir(x[1]) + '. ' + (ilet ? 'Metaller ve su elektriği iletir.' : 'Plastik, tahta, cam ve kumaş elektriği iletmez.') };
 });
 soruDogruYanlis('f4Dy2', 'FEN.4.4.1', 'Madde, ışık, çevre ve elektrik',
   ['Maddeler katı, sıvı ve gaz hâlde bulunur.', 'Buzun erimesi katıdan sıvıya geçiştir.', 'LED lambalar az enerjiyle çok ışık verir.',
@@ -250,7 +250,7 @@ konu({ id: 'f4-7-1', sinif: 4, ders: 'fen', birim: 6, ad: 'Basit elektrik devrel
     const tur = function () {
       const l = [];
       ['iletken', 'yalıtkan'].forEach(function (k, i) {
-        r.shuffle(ILETKEN.filter(function (x) { return x[1] === k; })).slice(0, 3).forEach(function (x) { l.push({ ad: x[0], grup: i, neden: x[0] + ' bir ' + k + 'dır.' }); });
+        r.shuffle(ILETKEN.filter(function (x) { return x[1] === k; })).slice(0, 3).forEach(function (x) { l.push({ ad: x[0], grup: i, neden: x[0] + ' bir ' + trDir(k) + '.' }); });
       });
       return r.shuffle(l);
     };

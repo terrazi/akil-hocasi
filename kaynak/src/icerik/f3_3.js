@@ -43,7 +43,7 @@ const SES_KAYNAK = [
   ['Kedi miyavlaması', 'doğal', '🐈'], ['At kişnemesi', 'doğal', '🐎'], ['Yaprak hışırtısı', 'doğal', '🍂'],
   ['Zil sesi', 'yapay', '🔔'], ['Davul sesi', 'yapay', '🥁'], ['Korna sesi', 'yapay', '📣'],
   ['Telefon zili', 'yapay', '📞'], ['Radyo sesi', 'yapay', '📻'], ['Flüt sesi', 'yapay', '🎶'],
-  ['Matkap sesi', 'yapay', '🔧'], ['Saat tiktakı', 'yapay', '⏰'], ['Araba motoru', 'yapay', '🚙'],
+  ['Matkap sesi', 'yapay', '🔧'], ['Saat tıkırtısı', 'yapay', '⏰'], ['Araba motoru', 'yapay', '🚙'],
   ['Süpürge sesi', 'yapay', '🧹'], ['Piyano sesi', 'yapay', '🎹'], ['Okul zili', 'yapay', '🏫']
 ];
 /* [cisim, ışığı geçirir mi: 'saydam'|'yarı saydam'|'opak'] */

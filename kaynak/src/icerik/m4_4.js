@@ -10,7 +10,10 @@ const DORTGEN = [
   ['eşkenar dörtgen', 'Dört kenarı eşit olan, açıları dik olmayan dörtgendir.', 4, 4]
 ];
 const UCGEN_TUR = [['eşkenar üçgen', 'üç kenarı da eşit'], ['ikizkenar üçgen', 'iki kenarı eşit'],
-  ['çeşitkenar üçgen', 'üç kenarı da farklı'], ['dik üçgen', 'bir açısı 90°']];
+  ['çeşitkenar üçgen', 'üç kenarı da farklı'], ['dik üçgen', 'bir açısı dik açı']];
+/* birim kısaltmasını soruda okunuşuyla yazar: L → litre, mL → mililitre; ek bu okunuşa göre gelir */
+const OLCU_AD = { km: 'kilometre', m: 'metre', cm: 'santimetre', mm: 'milimetre', kg: 'kilogram', g: 'gram', L: 'litre', mL: 'mililitre', 'yarım L': 'yarım litre' };
+function olcuAd(b) { return OLCU_AD[b] || b; }
 const OLCU = [
   ['km', 'm', 1000, 'uzunluk'], ['m', 'cm', 100, 'uzunluk'], ['cm', 'mm', 10, 'uzunluk'], ['m', 'mm', 1000, 'uzunluk'],
   ['ton', 'kg', 1000, 'kütle'], ['kg', 'g', 1000, 'kütle'],
@@ -23,7 +26,7 @@ turEkle('m4Aci', 'MAT.4.5.1', function (r) {
   const x = r.pick(ACI_TUR), olc = x[0] === 'dik açı' ? 90 : x[0] === 'doğru açı' ? 180 : x[0] === 'dar açı' ? r.int(10, 89) : r.int(91, 179);
   const s = secenekKur(r, x[0], ACI_TUR.filter(function (y) { return y[0] !== x[0]; }).map(function (y) { return y[0]; }));
   return { q: 'Ölçüsü ' + olc + '° olan açı hangi türdendir?', gk: 'm4a|' + olc, opts: s.opts, ans: s.ans,
-    why: olc + '° bir ' + x[0] + 'dır; ' + x[1] + '.' };
+    why: olc + '° bir ' + trDir(x[0]) + '; ' + x[1] + '.' };
 });
 turEkle('m4AciOlc', 'MAT.4.5.1', function (r) {
   const a = r.int(10, 170), tam = r.pick([90, 180]), b = tam - a;
@@ -38,7 +41,7 @@ turEkle('m4Sekil', 'MAT.4.5.2', function (r) {
 });
 turEkle('m4Ucgen', 'MAT.4.5.2', function (r) {
   const x = r.pick(UCGEN_TUR), s = secenekKur(r, x[0], UCGEN_TUR.filter(function (y) { return y[0] !== x[0]; }).map(function (y) { return y[0]; }));
-  return { q: 'Hangi üçgende ' + x[1] + 'dir?', gk: 'm4u|' + x[0], opts: s.opts, ans: s.ans, why: x[0].charAt(0).toLocaleUpperCase('tr') + x[0].slice(1) + ': ' + x[1] + '.' };
+  return { q: 'Hangi üçgende ' + trDir(x[1]) + '?', gk: 'm4u|' + x[0], opts: s.opts, ans: s.ans, why: x[0].charAt(0).toLocaleUpperCase('tr') + x[0].slice(1) + ': ' + x[1] + '.' };
 });
 turEkle('m4Cevre', 'MAT.4.5.3', function (r) {
   const tur = r.pick(['kare', 'dikdörtgen', 'üçgen']);
@@ -59,13 +62,13 @@ turEkle('m4Alan', 'MAT.4.5.4', function (r) {
 turEkle('m4Donusum', 'MAT.4.6.1', function (r) {
   const x = r.pick(OLCU), n = r.int(2, 48), c = n * x[2];
   const s = secenekKur(r, sayiNokta(c) + ' ' + x[1], tekilAl([sayiNokta(c * 10) + ' ' + x[1], sayiNokta(Math.floor(c / 10)) + ' ' + x[1], sayiNokta(n) + ' ' + x[1]], 3));
-  return { q: n + ' ' + x[0] + ' kaç ' + x[1] + 'dir?', gk: 'm4dn|' + x[0] + '|' + n, opts: s.opts, ans: s.ans,
+  return { q: n + ' ' + x[0] + ' kaç ' + trDir(olcuAd(x[1])) + '?', gk: 'm4dn|' + x[0] + '|' + n, opts: s.opts, ans: s.ans,
     why: '1 ' + x[0] + ' = ' + sayiNokta(x[2]) + ' ' + x[1] + '. ' + n + ' × ' + sayiNokta(x[2]) + ' = ' + sayiNokta(c) + ' ' + x[1] + '.' };
 });
 turEkle('m4DonusumTers', 'MAT.4.6.1', function (r) {
   const x = r.pick(OLCU), n = r.int(2, 20), c = n * x[2];
   const s = secenekKur(r, n + ' ' + x[0], tekilAl([(n * 10) + ' ' + x[0], (n + 1) + ' ' + x[0], Math.max(1, Math.floor(n / 2)) + ' ' + x[0]], 3));
-  return { q: sayiNokta(c) + ' ' + x[1] + ' kaç ' + x[0] + 'dir?', gk: 'm4dt|' + x[0] + '|' + n, opts: s.opts, ans: s.ans,
+  return { q: sayiNokta(c) + ' ' + x[1] + ' kaç ' + trDir(olcuAd(x[0])) + '?', gk: 'm4dt|' + x[0] + '|' + n, opts: s.opts, ans: s.ans,
     why: sayiNokta(c) + ' ÷ ' + sayiNokta(x[2]) + ' = ' + n + ' ' + x[0] + '.' };
 });
 turEkle('m4Zaman', 'MAT.4.6.2', function (r) {
@@ -75,7 +78,7 @@ turEkle('m4Zaman', 'MAT.4.6.2', function (r) {
   const ik = function (n) { return (n < 10 ? '0' : '') + n; };
   const dogru = ik(s2) + '.' + ik(d2);
   const s = secenekKur(r, dogru, tekilAl([ik((s2 + 1) % 24) + '.' + ik(d2), ik(s2) + '.' + ik((d2 + 10) % 60), ik((s2 + 23) % 24) + '.' + ik(d2)], 3));
-  return { q: 'Saat ' + ik(s1) + '.' + ik(d1) + '\u2019de başlayan ' + sure + ' dakikalık bir etkinlik saat kaçta biter?',
+  return { q: 'Saat ' + ik(s1) + '.' + ik(d1) + '\u2019' + saatEk(s1, d1) + ' başlayan ' + sure + ' dakikalık bir etkinlik saat kaçta biter?',
     gk: 'm4z|' + t1 + '|' + sure, opts: s.opts, ans: s.ans,
     why: ik(s1) + '.' + ik(d1) + ' + ' + sure + ' dakika = ' + dogru + '. (60 dakika 1 saattir.)' };
 });
@@ -134,7 +137,7 @@ konu({ id: 'm4-5-1', sinif: 4, ders: 'mat', birim: 4, ad: 'Açılar', cikti: 'MA
       const dogru = olc < 90 ? 'Dar açı' : olc === 90 ? 'Dik açı' : 'Geniş açı';
       const sec = ['Dar açı', 'Dik açı', 'Geniş açı'];
       return { yonerge: 'Bu açı hangi türdendir?', soru: olc + '°', secenekler: sec, dogru: sec.indexOf(dogru),
-        ipucu: '90° dik açıdır.', tebrik: olc + '° bir ' + dogru.toLocaleLowerCase('tr') + 'dır.' };
+        ipucu: '90° dik açıdır.', tebrik: olc + '° bir ' + trDir(dogru.toLocaleLowerCase('tr')) + '.' };
     });
   })
 });
@@ -233,7 +236,7 @@ konu({ id: 'm4-6-1', sinif: 4, ders: 'mat', birim: 5, ad: 'Ölçü birimlerini d
   dene: DeneSayi(function (r) {
     return [1, 2, 3].map(function () {
       const x = r.pick(OLCU.filter(function (o) { return o[3] !== 'zaman'; })), n = r.int(2, 30);
-      return { yonerge: 'Dönüşümü yap.', soru: n + ' ' + x[0] + ' kaç ' + x[1] + 'dir?', cevap: n * x[2], birim: x[1],
+      return { yonerge: 'Dönüşümü yap.', soru: n + ' ' + x[0] + ' kaç ' + trDir(olcuAd(x[1])) + '?', cevap: n * x[2], birim: x[1],
         ipucu: '1 ' + x[0] + ' = ' + sayiNokta(x[2]) + ' ' + x[1], tebrik: n + ' × ' + sayiNokta(x[2]) + ' = ' + sayiNokta(n * x[2]) + ' ' + x[1] };
     });
   })
@@ -265,7 +268,7 @@ konu({ id: 'm4-6-2', sinif: 4, ders: 'mat', birim: 5, ad: 'Zaman ölçüleri', c
   dene: DeneSayi(function (r) {
     return [1, 2, 3].map(function () {
       const x = r.pick(OLCU.filter(function (o) { return o[3] === 'zaman'; })), n = r.int(2, 12);
-      return { yonerge: 'Dönüşümü yap.', soru: n + ' ' + x[0] + ' kaç ' + x[1] + 'dir?', cevap: n * x[2], birim: x[1],
+      return { yonerge: 'Dönüşümü yap.', soru: n + ' ' + x[0] + ' kaç ' + trDir(olcuAd(x[1])) + '?', cevap: n * x[2], birim: x[1],
         ipucu: '1 ' + x[0] + ' = ' + x[2] + ' ' + x[1], tebrik: n + ' × ' + x[2] + ' = ' + (n * x[2]) + ' ' + x[1] };
     });
   })

@@ -228,7 +228,7 @@ konu({ id: 't3-7-2', sinif: 3, ders: 'tur', birim: 6, ad: 'Kesme işaretinin kul
       ['Özel ad + çekim eki → kesme VAR: İstanbul\u2019da', 'Kesme var ✓'],
       ['Özel ad + yapım eki → kesme YOK: Türkçeyi', 'Kesme yok ✗'],
       ['Kurum adları → kesme YOK: Millî Eğitim Bakanlığına', 'Kurum adı ✗'],
-      ['Kısaltmalar → kesme VAR: TDK\u2019nin', 'Kısaltma ✓']
+      ['Kısaltmalar → kesme VAR: TDK\u2019nın', 'Kısaltma ✓']
     ], ['Kuralı bilirsek doğru yazarız.', 'Doğru yazım'])
   ],
   dene: DeneSecim(function (r) {

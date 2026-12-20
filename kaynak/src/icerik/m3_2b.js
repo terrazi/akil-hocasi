@@ -12,8 +12,9 @@ function sSaat(b, baslik, bas, adimlar, serit, o) {
     const gobek = S.e(cx, cy, function (n) { svgEl('circle', { cx: 0, cy: 0, r: R / 14, fill: '#22305A' }, n); });
     const a0 = aci(bas[0], bas[1]); akrep.a = a0[0]; yel.a = a0[1]; ciz(akrep); ciz(yel);
     let oncekiEt = null, oncekiDj = null;
+    const dijVar = adimlar.some(function (a) { return a.dij; });   /* dijital gösterge hiç görünüyorsa okunuş kutusu hep altında durur */
     adimlar.forEach(function (ad, i) {
-      const et = ad.oku ? S.e(468, ad.dij ? 236 : 186, function (n) { kutuCiz(n, 0, 0, 262, 58, ad.kutu || 'sari', ad.oku, 21, 2); }) : null;
+      const et = ad.oku ? S.e(468, dijVar ? 236 : 186, function (n) { kutuCiz(n, 0, 0, 262, 58, ad.kutu || 'sari', ad.oku, 21, 2); }) : null;
       const dj = ad.dij ? S.e(468, 136, function (n) { n.innerHTML = dijitalIc(0, 0, ad.dij[0], ad.dij[1], 196); }) : null, eskiEt = oncekiEt, eskiDj = oncekiDj;
       if (et) oncekiEt = et; if (dj) oncekiDj = dj;
       S.adim(ad.say, ad.alt, function () {
@@ -36,7 +37,7 @@ turEkle('saOku', 'MAT.3.1.12', function (r) {
   const v = saSec(r), d = saatOku(v[0], v[1]), yan = [saatOku(v[0], SA_DK[(SA_DK.indexOf(v[1]) + 1) % 4]), saatOku(v[0], SA_DK[(SA_DK.indexOf(v[1]) + 2) % 4]), saatOku(v[0] % 12 + 1, v[1]), saatOku(v[0] === 1 ? 12 : v[0] - 1, v[1]), saatOku(v[0], SA_DK[(SA_DK.indexOf(v[1]) + 3) % 4])].filter(function (x) { return x !== d; });
   const s = secenekKur(r, d, yan);
   return { q: 'Saat kaçı gösteriyor?', svg: saatSvg(v[0], v[1]), gk: 'a' + v.join('.'), opts: s.opts, ans: s.ans, uzun: false, kanit: { h: v[0], m: v[1] },
-    why: 'Yelkovan ' + [12, 3, 6, 9][SA_DK.indexOf(v[1])] + ' sayısının üzerinde: ' + ['tam saat', 'çeyrek geçiyor', 'buçuk', 'çeyrek var'][SA_DK.indexOf(v[1])] + '. Akrebe de bakınca: ' + d.toLowerCase().replace(/^saat /, 'saat ') + '.' };
+    why: 'Yelkovan ' + [12, 3, 6, 9][SA_DK.indexOf(v[1])] + ' sayısının üzerinde: ' + ['tam saat', 'çeyrek geçiyor', 'buçuk', 'çeyrek var'][SA_DK.indexOf(v[1])] + '. Akrebe de bakınca: ' + d.toLocaleLowerCase('tr').replace(/^saat /, 'saat ') + '.' };
 });
 turEkle('saDijital', 'MAT.3.1.12', function (r) {
   const v = saSec(r), d = saDij(v[0], v[1]), yb = [12, 3, 6, 9][SA_DK.indexOf(v[1])], yan = [saDij(v[0], yb === 12 ? 12 : yb), saDij(v[0] % 12 + 1, v[1]), saDij(v[0], SA_DK[(SA_DK.indexOf(v[1]) + 2) % 4]), saDij(v[0] === 1 ? 12 : v[0] - 1, v[1])].filter(function (x) { return x !== d; });
@@ -52,13 +53,13 @@ turEkle('saIbre', 'MAT.3.1.12', function (r) {
 turEkle('saDijOku', 'MAT.3.1.12', function (r) {
   const v = saSec(r), d = saatOku(v[0], v[1]), yan = [saatOku(v[0], SA_DK[(SA_DK.indexOf(v[1]) + 1) % 4]), saatOku(v[0] % 12 + 1, v[1]), saatOku(v[0], SA_DK[(SA_DK.indexOf(v[1]) + 3) % 4]), saatOku(v[0] === 1 ? 12 : v[0] - 1, v[1])].filter(function (x) { return x !== d; }), s = secenekKur(r, d, yan);
   return { q: 'Dijital saatin gösterdiği zaman nasıl okunur?', svg: dijitalSvg(v[0], v[1]), gk: 'j' + v.join('.'), opts: s.opts, ans: s.ans, uzun: false, kanit: { h: v[0], m: v[1] },
-    why: 'İki noktanın solu saati (' + v[0] + '), sağı dakikayı (' + iki(v[1]) + ') gösterir. ' + (v[1] === 45 ? '45 dakika, bir sonraki saate çeyrek kaldığını gösterir: ' : v[1] === 30 ? '30 dakika yarım saattir: ' : v[1] === 15 ? '15 dakika çeyrek saattir: ' : '00 dakika tam saattir: ') + d.toLowerCase() + '.' };
+    why: 'İki noktanın solu saati (' + v[0] + '), sağı dakikayı (' + iki(v[1]) + ') gösterir. ' + (v[1] === 45 ? '45 dakika, bir sonraki saate çeyrek kaldığını gösterir: ' : v[1] === 30 ? '30 dakika yarım saattir: ' : v[1] === 15 ? '15 dakika çeyrek saattir: ' : '00 dakika tam saattir: ') + d.toLocaleLowerCase('tr') + '.' };
 });
 turEkle('saSonra', 'MAT.3.1.12', function (r) {
   const v = saSec(r), e = r.pick([[15, 'Çeyrek saat'], [30, 'Yarım saat'], [60, 'Bir saat'], [45, 'Üç çeyrek saat']]), y = saEkle(v[0], v[1], e[0]), d = saatOku(y[0], y[1]);
   const yan = [15, 30, 45, 60, -15, -30].filter(function (x) { return x !== e[0]; }).map(function (x) { const t = saEkle(v[0], v[1], x); return saatOku(t[0], t[1]); }).filter(function (x) { return x !== d; }), s = secenekKur(r, d, yan);
   return { q: 'Saat şu anda ' + saDij(v[0], v[1]) + '. ' + e[1] + ' sonra saat kaçı gösterir?', opts: s.opts, ans: s.ans, uzun: false, kanit: { h: v[0], m: v[1], ek: e[0] },
-    why: e[1] + ' ' + e[0] + ' dakikadır. ' + saDij(v[0], v[1]) + ' üzerine ' + e[0] + ' dakika eklenince ' + saDij(y[0], y[1]) + ' olur: ' + d.toLowerCase() + '.' };
+    why: e[1] + ' ' + e[0] + ' dakikadır. ' + saDij(v[0], v[1]) + ' üzerine ' + e[0] + ' dakika eklenince ' + saDij(y[0], y[1]) + ' olur: ' + d.toLocaleLowerCase('tr') + '.' };
 });
 turEkle('saAkrep', 'MAT.3.1.12', function (r) {
   const h = r.int(1, 12), bucuk = r() < 0.6, s1 = h % 12 + 1, o1 = h === 1 ? 12 : h - 1;
@@ -113,7 +114,7 @@ konu({ id: 'm3-2-4', sinif: 3, ders: 'mat', birim: 1, ad: 'Saati okuyalım', cik
     return SA_DK.map(function (m, i) {
       const h = hs[i], d = saatOku(h, m), s = secenekKur(r, d, [saatOku(h, SA_DK[(i + 1) % 4]), saatOku(h % 12 + 1, m), saatOku(h, SA_DK[(i + 3) % 4])].filter(function (x) { return x !== d; }));
       return { yonerge: i === 0 ? 'Saate bak. Önce yelkovanın hangi sayıda olduğunu, sonra akrebin nereyi gösterdiğini bul ve okunuşunu seç.' : 'Sıradaki saat. Önce yelkovan, sonra akrep.', gorsel: saatSvg(h, m), soru: 'Saat kaçı gösteriyor?', secenekler: s.opts, dogru: s.ans,
-        ipucu: 'Yelkovan (uzun mavi ibre) ' + [12, 3, 6, 9][i] + ' sayısının üzerinde. Bu ' + ['tam saat', 'çeyrek geçe', 'buçuk', 'çeyrek kala'][i] + ' demektir. Şimdi akrebe bak.', tebrik: 'Doğru! Yelkovan ' + [12, 3, 6, 9][i] + ' sayısında: ' + d.toLowerCase() + '.' };
+        ipucu: 'Yelkovan (uzun mavi ibre) ' + [12, 3, 6, 9][i] + ' sayısının üzerinde. Bu ' + ['tam saat', 'çeyrek geçe', 'buçuk', 'çeyrek kala'][i] + ' demektir. Şimdi akrebe bak.', tebrik: 'Doğru! Yelkovan ' + [12, 3, 6, 9][i] + ' sayısında: ' + d.toLocaleLowerCase('tr') + '.' };
     });
   }),
   turler: ['saOku', 'saDijital', 'saIbre', 'saDijOku', 'saSonra', 'saAkrep'],

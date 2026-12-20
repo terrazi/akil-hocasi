@@ -63,7 +63,7 @@ turEkle('saSure2', 'MAT.3.1.13', function (r) {
     saDk(saEkle5(b[0], b[1], dk + 60)[0], saEkle5(b[0], b[1], dk + 60)[1])].filter(function (x) { return x !== d; });
   const s = secenekKur(r, d, tekilAl(yan, 3));
   const sa = Math.floor(dk / 60), kalan = dk % 60;
-  return { q: 'Film saat ' + saDk(b[0], b[1]) + '\u2019de başladı ve ' + (sa ? sa + ' saat ' : '') + (kalan ? kalan + ' dakika' : '') + ' sürdü. Saat kaçta bitti?',
+  return { q: 'Film saat ' + saDk(b[0], b[1]) + '\u2019' + saatEk(b[0], b[1]) + ' başladı ve ' + (sa ? sa + ' saat ' : '') + (kalan ? kalan + ' dakika' : '') + ' sürdü. Saat kaçta bitti?',
     gk: 'ssr|' + b.join('.') + '|' + dk, opts: s.opts, ans: s.ans, kanit: { h: b[0], m: b[1], ek: dk },
     why: saDk(b[0], b[1]) + ' üzerine ' + (sa ? sa + ' saat ' : '') + (kalan ? kalan + ' dakika' : '') + ' eklenir: ' + d + '.' };
 });
@@ -75,14 +75,14 @@ turEkle('saFark', 'MAT.3.1.13', function (r) {
   const yapi = function (x) { const s2 = Math.floor(x / 60), k2 = x % 60; return ((s2 ? s2 + ' saat ' : '') + (k2 ? k2 + ' dakika' : '')).trim(); };
   const yan = [yapi(dk + 15), yapi(dk - 15), yapi(dk + 30), yapi(dk + 60)].filter(function (x) { return x && x !== d; });
   const s = secenekKur(r, d, tekilAl(yan, 3));
-  return { q: 'Ders saat ' + saDk(b[0], b[1]) + '\u2019de başladı, ' + saDk(son[0], son[1]) + '\u2019de bitti. Ne kadar sürdü?',
+  return { q: 'Ders saat ' + saDk(b[0], b[1]) + '\u2019' + saatEk(b[0], b[1]) + ' başladı, ' + saDk(son[0], son[1]) + '\u2019' + saatEk(son[0], son[1]) + ' bitti. Ne kadar sürdü?',
     gk: 'sfk|' + b.join('.') + '|' + dk, opts: s.opts, ans: s.ans,
     why: 'Bitiş saatinden başlangıç saati çıkarılır: ' + saDk(son[0], son[1]) + ' \u2212 ' + saDk(b[0], b[1]) + ' = ' + d + '.' };
 });
 soruDogruYanlis('saDy', 'MAT.3.1.12', 'Saat okuma ve süre',
   ['Kadrandaki her rakam 5 dakikadır.', 'Bir saat 60 dakikadır.', 'Bir günde 24 saat vardır.',
    'Yarım saat 30 dakikadır.', 'Çeyrek saat 15 dakikadır.', 'Akrep saati, yelkovan dakikayı gösterir.',
-   'Öğleden sonra saat 3, 24 saatlik gösterimde 15:00\u2019tır.', 'Akrep bir günde iki tur atar.'],
+   'Öğleden sonra saat 3, 24 saatlik gösterimde 15:00 olur.', 'Akrep bir günde iki tur atar.'],
   [['Bir saat 100 dakikadır.', 'Bir saat 60 dakikadır.'],
    ['Yelkovan saati gösterir.', 'Yelkovan dakikayı, akrep saati gösterir.'],
    ['Çeyrek saat 25 dakikadır.', 'Çeyrek saat 15 dakikadır.'],
@@ -143,7 +143,7 @@ konu({ id: 'm3-2-11', sinif: 3, ders: 'mat', birim: 1, ad: 'Öğleden önce, ö�
     ], ['Bir gün 24 saattir: gece yarısından gece yarısına.', 'Günün bölümleri']),
     sSaat(1, '24 saatlik gösterim', [9, 0], [
       { say: 'Akrepli saat günde iki tur atar, bu yüzden 9 iki kez görünür.', h: 9, m: 0, oku: 'Sabah 9 → 09:00', dij: [9, 0] },
-      { say: 'Sabahki 9, 24 saatlik gösterimde 09:00\u2019dır.', oku: 'Öğleden önce: 09:00' },
+      { say: 'Sabahki 9, 24 saatlik gösterimde 09:00 olur.', oku: 'Öğleden önce: 09:00' },
       { say: 'Akşamki 9 ise 21:00 olur.', oku: 'Öğleden sonra: 21:00' },
       { say: 'Öğleden sonraki saate 12 eklenir.', oku: '9 + 12 = 21' }
     ], ['Öğleden sonraki saatlere 12 eklenerek 24 saatlik gösterim bulunur.', '24 saat']),

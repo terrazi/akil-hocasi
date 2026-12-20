@@ -74,11 +74,11 @@ turEkle('s4Bilim', 'SOS.4.4.2', function (r) {
   if (tip === 0) {
     const y = tekilAl(r.shuffle(TURK_BILIM.filter(function (b) { return b[0] !== x[0]; })).map(function (b) { return b[0]; }), 3);
     const s = secenekKur(r, x[0], y);
-    return { q: '"' + x[2] + '" Bu bilgi hangi bilim insanımıza aittir?', gk: 's4bi0|' + x[0] + '|' + y[0], opts: s.opts, ans: s.ans, why: x[0] + ' bir ' + x[1] + 'dir. ' + x[2], uzun: true };
+    return { q: '"' + x[2] + '" Bu bilgi hangi bilim insanımıza aittir?', gk: 's4bi0|' + x[0] + '|' + y[0], opts: s.opts, ans: s.ans, why: x[0] + ' bir ' + trDir(x[1]) + '. ' + x[2], uzun: true };
   }
   const y = tekilAl(r.shuffle(TURK_BILIM.filter(function (b) { return b[1] !== x[1]; })).map(function (b) { return b[1]; }), 3);
   const s = secenekKur(r, x[1], y);
-  return { q: x[0] + ' hangi alanda çalışmıştır?', gk: 's4bi1|' + x[0] + '|' + y[0], opts: s.opts, ans: s.ans, why: x[0] + ' bir ' + x[1] + 'dir. ' + x[2] };
+  return { q: x[0] + ' hangi alanda çalışmıştır?', gk: 's4bi1|' + x[0] + '|' + y[0], opts: s.opts, ans: s.ans, why: x[0] + ' bir ' + trDir(x[1]) + '. ' + x[2] };
 });
 turEkle('s4Meslek', 'SOS.4.5.1', function (r) {
   const x = r.pick(MESLEK), tip = r.int(0, 1);
@@ -114,7 +114,7 @@ turEkle('s4Ulke', 'SOS.4.7.1', function (r) {
   if (tip === 0) {
     const y = tekilAl(r.shuffle(ULKE.filter(function (u) { return u[1] !== x[1]; })).map(function (u) { return u[1]; }), 3);
     const s = secenekKur(r, x[1], y);
-    return { q: x[0] + ' ülkesinin başkenti neresidir?', gk: 's4u0|' + x[0] + '|' + y[0], opts: s.opts, ans: s.ans, why: x[0] + '\u2019ın başkenti ' + x[1] + '. ' + x[2] };
+    return { q: x[0] + ' ülkesinin başkenti neresidir?', gk: 's4u0|' + x[0] + '|' + y[0], opts: s.opts, ans: s.ans, why: x[0] + '\u2019' + trEk(x[0], 'in') + ' başkenti ' + x[1] + '. ' + x[2] };
   }
   const y = tekilAl(r.shuffle(ULKE.filter(function (u) { return u[0] !== x[0]; })).map(function (u) { return u[0]; }), 3);
   const s = secenekKur(r, x[0], y);

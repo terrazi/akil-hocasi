@@ -37,9 +37,9 @@ turEkle('m3KesirKadar3', 'MAT.3.2.9', function (r) {
   const payda = r.pick([2, 3, 4, 5]), birim = r.int(2, 10), butun = payda * birim;
   const dogru = birim;
   const s = sayiSecenek(r, dogru, [butun, payda, dogru + 1, dogru * 2], 1, 200);
-  return { q: butun + ' cevizin 1/' + payda + '\u2019i kaç cevizdir?', gk: 'kk3|' + butun + '|' + payda,
+  return { q: butun + ' cevizin 1/' + payda + '\u2019' + ekIyelik(payda) + ' kaç cevizdir?', gk: 'kk3|' + butun + '|' + payda,
     opts: s.opts, ans: s.ans,
-    why: butun + ' : ' + payda + ' = ' + dogru + '. Bütünün 1/' + payda + '\u2019i ' + dogru + ' cevizdir.' };
+    why: butun + ' : ' + payda + ' = ' + dogru + '. Bütünün 1/' + payda + '\u2019' + ekIyelik(payda) + ' ' + dogru + ' cevizdir.' };
 });
 
 kKonu('m3-2-16', 3, 'mat', 1, 'Bütünün kesri kadarını bulma', 'MAT.3.2.9', ['m3KesirKadar3', 'bkParca'], [
