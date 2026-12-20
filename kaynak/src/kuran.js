@@ -24,7 +24,8 @@ const KO_BOLUM = [
   { k: 'kelime', ad: 'Kelimeler', alt: 'kısa kelimeleri oku', simge: 'كِتَاب' },
   { k: 'sure', ad: 'Sûreler', alt: 'âyet âyet takip et', simge: 'سُورَة' },
   { k: 'nsure', ad: 'Namaz Sûreleri', alt: 'namazda okunan sûreler', simge: 'صَلَاة' },
-  { k: 'dua', ad: 'Namaz Duaları', alt: 'Sübhâneke, Ettehiyyâtü, Kunut…', simge: 'دُعَاء' }
+  { k: 'dua', ad: 'Namaz Duaları', alt: 'Sübhâneke, Ettehiyyâtü, Kunut…', simge: 'دُعَاء' },
+  { k: 'dinle', ad: 'Kur\u2019an Dinle', alt: '114 sûreyi kâriden dinle', simge: 'ٱلْقُرْآن' }
 ];
 /* Namaz sûreleri: sıra, "Namaz Sûreleri ve Namaz Duaları" listesindeki gibidir. */
 const KO_NAMAZ_SURE = ['Âyetel-Kürsî', 'Fâtiha Sûresi', 'Fîl Sûresi', 'Kureyş Sûresi', 'Mâûn Sûresi', 'Kevser Sûresi', 'Kâfirûn Sûresi',
@@ -67,8 +68,8 @@ const Kuran = {
     $('#ko-ust').innerHTML = '<div class="card"><h2 style="font-size:22px">' + (ikonCiz('bas_kuran', 30) || e3d('\u{1F4D6}', 30)) + ' Kur\u2019an Okuma Alıştırması</h2>' +
       '<p class="small">Bir bölüm seç. "Oku" dediğinde sıra kendiliğinden ilerler; okunan öge renk değiştirir, altında Türkçe okunuşu görünür. Hızı istediğin gibi ayarlayabilirsin.</p></div>';
     $('#ko-alan').innerHTML = '<div class="ko-bolumler">' + KO_BOLUM.map(function (b) {
-      const listeli = b.k === 'sure' || b.k === 'nsure' || b.k === 'dua';
-      const n = listeli ? koListeSure(b.k).length : koListe(b.k).length;
+      const listeli = b.k === 'sure' || b.k === 'nsure' || b.k === 'dua' || b.k === 'dinle';
+      const n = b.k === 'dinle' ? 114 : listeli ? koListeSure(b.k).length : koListe(b.k).length;
       const bit = (kay[b.k] || {}).tur || 0;
       return '<button class="ko-bolum" data-ko-bolum="' + b.k + '"' + (n ? '' : ' disabled') + '>' +
         '<span class="ko-simge">' + b.simge + '</span>' +
@@ -77,9 +78,10 @@ const Kuran = {
     }).join('') + '</div>';
     $('#ko-alt').innerHTML = '';
   },
-  dur: function () { if (this.zaman) { clearTimeout(this.zaman); this.zaman = null; } if (this.st) this.st.calisiyor = false; Ses.sus(); },
+  dur: function () { if (this.zaman) { clearTimeout(this.zaman); this.zaman = null; } if (this.st) this.st.calisiyor = false; Ses.sus(); if (typeof KuranDinle !== 'undefined') KuranDinle.dur(); },
   bolum: function (k) {
     this.dur();
+    if (k === 'dinle') return KuranDinle.liste();
     if (k === 'sure' || k === 'nsure' || k === 'dua') return this.sureListe(k);
     const l = koListe(k); if (!l.length) return this.ac();
     this.baslat(k, l, (KO_BOLUM.filter(function (b) { return b.k === k; })[0] || {}).ad || '');
@@ -100,6 +102,7 @@ const Kuran = {
     const bir = s.parca ? '. bölüm: ' : '. âyet: ';
     const l = (s.ayet || []).map(function (a, n) { return [a[0], a[1], (n + 1) + bir + (a[2] || ''), s.parca ? '' : (KO_KAYIT[s.n + '_' + (n + 1)] || '')]; });
     this.baslat(this.mod || 'sure', l, s.ad, s.parca ? (s.bilgi || '') : '');
+    if (!s.parca && s.n >= 1 && s.n <= 114) { this.st.sureNo = s.n; this.kumanda(); }
   },
   baslat: function (k, liste, baslik, bilgi) {
     const a = Ayar.kuran();
@@ -126,6 +129,7 @@ const Kuran = {
       '<button class="btn" data-ko="ileriBir">Sonraki ▶</button>' +
       '<button class="btn" data-ko="bastan">⟲ Baştan</button>' +
       '<button class="btn" data-ko="ses" aria-pressed="' + s.sesli + '">' + (s.sesli ? '🔊 Ses açık' : '🔇 Ses kapalı') + '</button>' +
+      (s.sureNo ? '<button class="btn" id="ko-kari" data-kd="kari" data-kd-no="' + s.sureNo + '">🎧 Kâriden dinle</button>' : '') +
       '<button class="btn" data-ko-geri="1">← Bölümler</button></div>' +
       '<div class="yi-hiz"><label for="ko-ibre">Okuma hızı</label>' +
       '<button class="yi-hiz-ok" data-ko-hiz="' + (s.kademe - 1) + '" aria-label="Yavaşlat">−</button>' +
@@ -157,6 +161,7 @@ const Kuran = {
   },
   oynat: function () {
     const s = this.st; if (!s) return;
+    if (typeof KuranDinle !== 'undefined' && KuranDinle.a) KuranDinle.dur();
     s.calisiyor = !s.calisiyor;
     this.kumanda();
     if (s.calisiyor) { if (s.i < 0) s.i = -1; this.sirada(); }
@@ -179,6 +184,7 @@ const Kuran = {
   },
   soyle: function (x) {
     if (!x) return;
+    if (typeof KuranDinle !== 'undefined' && KuranDinle.a && KuranDinle.tek) KuranDinle.dur();
     if (x[3]) { try { if (this.ses) this.ses.pause(); this.ses = new Audio(x[3]); const a = this.ses; a.onerror = function () { Ses.soyle(x[1] || x[0], null, null); }; a.play().catch(function () { Ses.soyle(x[1] || x[0]); }); return; } catch (e) { } }
     if (Ses.dilVar && Ses.dilVar('ar')) { Ses.soyleDil(x[0], 'ar', null, 0.6); return; }
     Ses.soyle(x[1] || x[0], null, this.kar());
@@ -201,7 +207,8 @@ const Kuran = {
     const self = this;
     const gv = document.getElementById('v-kuran');
     if (gv) gv.addEventListener('click', function (e) {
-      let b = e.target.closest('[data-ko-bolum]'); if (b) return self.bolum(b.dataset.koBolum);
+      let b = e.target.closest('[data-kd]'); if (b) return KuranDinle.tikla(b);
+      b = e.target.closest('[data-ko-bolum]'); if (b) return self.bolum(b.dataset.koBolum);
       b = e.target.closest('[data-ko-sure]'); if (b) return self.sure(+b.dataset.koSure);
       b = e.target.closest('[data-ko-geri]'); if (b) { self.dur(); return self.ac(); }
       b = e.target.closest('[data-ko-hiz]'); if (b) return self.hiz(parseInt(b.dataset.koHiz, 10));

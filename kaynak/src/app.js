@@ -732,6 +732,7 @@ function goster(v) {
   Array.prototype.forEach.call(document.querySelectorAll('#app > .view'), function (el) { el.hidden = el.id !== 'v-' + v; });
   const el = $('#v-' + v); if (el && el.scrollTo) el.scrollTo(0, 0);
   st.gorunum = v; if (v !== 'ders') { Sure.yaz(); Sure.ders = ''; }
+  if (v !== 'kuran' && typeof KuranDinle !== 'undefined' && KuranDinle.a) KuranDinle.dur();
 }
 
 /* ---- açılış ve kapanış: Adile Teyze zil çalar ---- */

@@ -1390,6 +1390,38 @@ h2 .os-ikon, h3 .os-ikon { vertical-align: -6px; margin-right: 4px; }
 .fe-t{font-size:0;line-height:0}
 .foto-im{pointer-events:none}
 
+/* ---- Kur'an Dinle ---- */
+.kd-liste{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;margin:10px 0 12px}
+#ko-alt.kd-sabit{position:sticky;bottom:0;z-index:20;padding:4px 0 6px;background:linear-gradient(180deg,rgba(255,253,247,0),#fff4e2 30%)}
+.kd-sure{display:grid;grid-template-columns:34px 1fr;grid-template-rows:auto auto;column-gap:8px;align-items:center;padding:8px 10px;border:0;border-radius:14px;cursor:pointer;text-align:left;
+  background:#fff7e8;box-shadow:0 2px 6px rgba(80,60,20,.14);color:#5b3c08;min-height:52px}
+.kd-sure i{grid-row:1 / 3;font-style:normal;font-weight:800;font-size:15px;width:34px;height:34px;border-radius:50%;background:#f0dcb8;color:#6a4508;display:flex;align-items:center;justify-content:center}
+.kd-sure b{font-size:15px;line-height:1.2;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.kd-sure span{font-size:11px;opacity:.75}
+.kd-sure.kd-calan{background:linear-gradient(160deg,#2f8f4e,#1c7a3e);color:#fff;box-shadow:0 4px 12px rgba(28,122,62,.4)}
+.kd-sure.kd-calan i{background:#fff;color:#1c7a3e}
+.kd-cubuk{display:flex;flex-direction:column;gap:6px;padding:8px 10px;background:#fffdf7;border-radius:16px;box-shadow:0 -2px 10px rgba(80,60,20,.18),inset 0 0 0 2px #f0dcb8}
+.kd-baslik{font-weight:800;color:#5b3c08;text-align:center;font-size:15px;line-height:1.25}
+.kd-sarma{display:flex;align-items:center;gap:8px;font-size:12px;color:#6a4508;font-variant-numeric:tabular-nums}
+.kd-sarma input[type=range]{flex:1;min-width:0;height:28px}
+.kd-dugmeler{display:flex;flex-wrap:wrap;gap:6px;justify-content:center}
+.kd-dugmeler .btn{min-width:46px;padding:8px 12px}
+.kd-alt .btn{font-size:13px}
+
+/* Kur'an Dinle: okunan âyetin Arapçası, okunuşu ve meâli */
+.kd-ayetkutu{max-height:38vh;overflow:auto;background:#fffaf0;border-radius:12px;padding:6px;display:flex;flex-direction:column;gap:6px;-webkit-overflow-scrolling:touch}
+.kd-ayetkutu[hidden],.kd-metin[hidden]{display:none}
+.kd-ay{position:relative;padding:8px 10px 8px 38px;border-radius:12px;background:#fff;border:2px solid #f3e6c8;flex:none}
+.kd-ay.kd-simdi{background:#e9f7ee;border-color:#2f8f4e}
+.kd-an{position:absolute;left:7px;top:9px;min-width:24px;height:24px;padding:0 4px;box-sizing:border-box;border-radius:12px;background:#f0dcb8;color:#6a4508;font-weight:800;font-size:12px;display:flex;align-items:center;justify-content:center}
+.kd-simdi .kd-an{background:#2f8f4e;color:#fff}
+.kd-ar.ko-ar{font-size:30px;line-height:1.75;display:block;flex:none;text-align:right;color:#2a1c05}
+.kd-ok{font-style:italic;color:#7a4a0b;font-size:15px;font-weight:700;line-height:1.3}
+.kd-ml{font-size:14px;color:#3a2a10;margin-top:2px;line-height:1.35}
+.kd-not{font-size:12px;color:#7a5200;background:#fff3cd;border-radius:8px;padding:5px 8px;line-height:1.3}
+.kd-metin .btn{font-size:12px;padding:6px 10px}
+@media (max-width:640px){.kd-ar.ko-ar{font-size:26px}.kd-ayetkutu{max-height:34vh}}
+
 </style>
 </head>
 <body>
@@ -3395,6 +3427,7 @@ function goster(v) {
   Array.prototype.forEach.call(document.querySelectorAll('#app > .view'), function (el) { el.hidden = el.id !== 'v-' + v; });
   const el = $('#v-' + v); if (el && el.scrollTo) el.scrollTo(0, 0);
   st.gorunum = v; if (v !== 'ders') { Sure.yaz(); Sure.ders = ''; }
+  if (v !== 'kuran' && typeof KuranDinle !== 'undefined' && KuranDinle.a) KuranDinle.dur();
 }
 
 /* ---- açılış ve kapanış: Adile Teyze zil çalar ---- */
@@ -43126,7 +43159,8 @@ const KO_BOLUM = [
   { k: 'kelime', ad: 'Kelimeler', alt: 'kısa kelimeleri oku', simge: 'كِتَاب' },
   { k: 'sure', ad: 'Sûreler', alt: 'âyet âyet takip et', simge: 'سُورَة' },
   { k: 'nsure', ad: 'Namaz Sûreleri', alt: 'namazda okunan sûreler', simge: 'صَلَاة' },
-  { k: 'dua', ad: 'Namaz Duaları', alt: 'Sübhâneke, Ettehiyyâtü, Kunut…', simge: 'دُعَاء' }
+  { k: 'dua', ad: 'Namaz Duaları', alt: 'Sübhâneke, Ettehiyyâtü, Kunut…', simge: 'دُعَاء' },
+  { k: 'dinle', ad: 'Kur\u2019an Dinle', alt: '114 sûreyi kâriden dinle', simge: 'ٱلْقُرْآن' }
 ];
 /* Namaz sûreleri: sıra, "Namaz Sûreleri ve Namaz Duaları" listesindeki gibidir. */
 const KO_NAMAZ_SURE = ['Âyetel-Kürsî', 'Fâtiha Sûresi', 'Fîl Sûresi', 'Kureyş Sûresi', 'Mâûn Sûresi', 'Kevser Sûresi', 'Kâfirûn Sûresi',
@@ -43169,8 +43203,8 @@ const Kuran = {
     $('#ko-ust').innerHTML = '<div class="card"><h2 style="font-size:22px">' + (ikonCiz('bas_kuran', 30) || e3d('\u{1F4D6}', 30)) + ' Kur\u2019an Okuma Alıştırması</h2>' +
       '<p class="small">Bir bölüm seç. "Oku" dediğinde sıra kendiliğinden ilerler; okunan öge renk değiştirir, altında Türkçe okunuşu görünür. Hızı istediğin gibi ayarlayabilirsin.</p></div>';
     $('#ko-alan').innerHTML = '<div class="ko-bolumler">' + KO_BOLUM.map(function (b) {
-      const listeli = b.k === 'sure' || b.k === 'nsure' || b.k === 'dua';
-      const n = listeli ? koListeSure(b.k).length : koListe(b.k).length;
+      const listeli = b.k === 'sure' || b.k === 'nsure' || b.k === 'dua' || b.k === 'dinle';
+      const n = b.k === 'dinle' ? 114 : listeli ? koListeSure(b.k).length : koListe(b.k).length;
       const bit = (kay[b.k] || {}).tur || 0;
       return '<button class="ko-bolum" data-ko-bolum="' + b.k + '"' + (n ? '' : ' disabled') + '>' +
         '<span class="ko-simge">' + b.simge + '</span>' +
@@ -43179,9 +43213,10 @@ const Kuran = {
     }).join('') + '</div>';
     $('#ko-alt').innerHTML = '';
   },
-  dur: function () { if (this.zaman) { clearTimeout(this.zaman); this.zaman = null; } if (this.st) this.st.calisiyor = false; Ses.sus(); },
+  dur: function () { if (this.zaman) { clearTimeout(this.zaman); this.zaman = null; } if (this.st) this.st.calisiyor = false; Ses.sus(); if (typeof KuranDinle !== 'undefined') KuranDinle.dur(); },
   bolum: function (k) {
     this.dur();
+    if (k === 'dinle') return KuranDinle.liste();
     if (k === 'sure' || k === 'nsure' || k === 'dua') return this.sureListe(k);
     const l = koListe(k); if (!l.length) return this.ac();
     this.baslat(k, l, (KO_BOLUM.filter(function (b) { return b.k === k; })[0] || {}).ad || '');
@@ -43202,6 +43237,7 @@ const Kuran = {
     const bir = s.parca ? '. bölüm: ' : '. âyet: ';
     const l = (s.ayet || []).map(function (a, n) { return [a[0], a[1], (n + 1) + bir + (a[2] || ''), s.parca ? '' : (KO_KAYIT[s.n + '_' + (n + 1)] || '')]; });
     this.baslat(this.mod || 'sure', l, s.ad, s.parca ? (s.bilgi || '') : '');
+    if (!s.parca && s.n >= 1 && s.n <= 114) { this.st.sureNo = s.n; this.kumanda(); }
   },
   baslat: function (k, liste, baslik, bilgi) {
     const a = Ayar.kuran();
@@ -43228,6 +43264,7 @@ const Kuran = {
       '<button class="btn" data-ko="ileriBir">Sonraki ▶</button>' +
       '<button class="btn" data-ko="bastan">⟲ Baştan</button>' +
       '<button class="btn" data-ko="ses" aria-pressed="' + s.sesli + '">' + (s.sesli ? '🔊 Ses açık' : '🔇 Ses kapalı') + '</button>' +
+      (s.sureNo ? '<button class="btn" id="ko-kari" data-kd="kari" data-kd-no="' + s.sureNo + '">🎧 Kâriden dinle</button>' : '') +
       '<button class="btn" data-ko-geri="1">← Bölümler</button></div>' +
       '<div class="yi-hiz"><label for="ko-ibre">Okuma hızı</label>' +
       '<button class="yi-hiz-ok" data-ko-hiz="' + (s.kademe - 1) + '" aria-label="Yavaşlat">−</button>' +
@@ -43259,6 +43296,7 @@ const Kuran = {
   },
   oynat: function () {
     const s = this.st; if (!s) return;
+    if (typeof KuranDinle !== 'undefined' && KuranDinle.a) KuranDinle.dur();
     s.calisiyor = !s.calisiyor;
     this.kumanda();
     if (s.calisiyor) { if (s.i < 0) s.i = -1; this.sirada(); }
@@ -43281,6 +43319,7 @@ const Kuran = {
   },
   soyle: function (x) {
     if (!x) return;
+    if (typeof KuranDinle !== 'undefined' && KuranDinle.a && KuranDinle.tek) KuranDinle.dur();
     if (x[3]) { try { if (this.ses) this.ses.pause(); this.ses = new Audio(x[3]); const a = this.ses; a.onerror = function () { Ses.soyle(x[1] || x[0], null, null); }; a.play().catch(function () { Ses.soyle(x[1] || x[0]); }); return; } catch (e) { } }
     if (Ses.dilVar && Ses.dilVar('ar')) { Ses.soyleDil(x[0], 'ar', null, 0.6); return; }
     Ses.soyle(x[1] || x[0], null, this.kar());
@@ -43303,7 +43342,8 @@ const Kuran = {
     const self = this;
     const gv = document.getElementById('v-kuran');
     if (gv) gv.addEventListener('click', function (e) {
-      let b = e.target.closest('[data-ko-bolum]'); if (b) return self.bolum(b.dataset.koBolum);
+      let b = e.target.closest('[data-kd]'); if (b) return KuranDinle.tikla(b);
+      b = e.target.closest('[data-ko-bolum]'); if (b) return self.bolum(b.dataset.koBolum);
       b = e.target.closest('[data-ko-sure]'); if (b) return self.sure(+b.dataset.koSure);
       b = e.target.closest('[data-ko-geri]'); if (b) { self.dur(); return self.ac(); }
       b = e.target.closest('[data-ko-hiz]'); if (b) return self.hiz(parseInt(b.dataset.koHiz, 10));
@@ -43333,6 +43373,232 @@ function kuranKartCiz() {
     (tur ? '<p class="small">Tamamlanan tur: <b>' + tur + '</b></p>' : '') +
     '<div class="orta"><button class="btn go" data-ko-ac="1">Okumaya başla</button></div></div>';
 }
+
+/* ============================================================================================================
+   KUR'AN DİNLE — 114 sûrenin tamamı, tek kâri kaydı (Al-Qari'a Yassen; ses kaynağı mp3quran.net).
+   • Kayıtlar uygulamanın içindedir (kuran/001.mp3 … kuran/114.mp3; boyut için tek kanallı, 32 kb/sn); internet gerekmez.
+   • Liste, oynat/duraklat, 10 sn ileri-geri, sûre atlama, sarma çubuğu, hız ve "sıradaki sûreye geç" vardır.
+   • Âyet sayıları standart Hafs sayımıdır (toplam 6236).
+   ============================================================================================================ */
+const KD_SURE = [["Fâtiha",7],["Bakara",286],["Âl-i İmrân",200],["Nisâ",176],["Mâide",120],["En'âm",165],["A'râf",206],["Enfâl",75],["Tevbe",129],["Yûnus",109],["Hûd",123],["Yûsuf",111],["Ra'd",43],["İbrâhîm",52],["Hicr",99],["Nahl",128],["İsrâ",111],["Kehf",110],["Meryem",98],["Tâhâ",135],["Enbiyâ",112],["Hac",78],["Mü'minûn",118],["Nûr",64],["Furkân",77],["Şuarâ",227],["Neml",93],["Kasas",88],["Ankebût",69],["Rûm",60],["Lokmân",34],["Secde",30],["Ahzâb",73],["Sebe'",54],["Fâtır",45],["Yâsîn",83],["Sâffât",182],["Sâd",88],["Zümer",75],["Mü'min",85],["Fussilet",54],["Şûrâ",53],["Zuhruf",89],["Duhân",59],["Câsiye",37],["Ahkâf",35],["Muhammed",38],["Fetih",29],["Hucurât",18],["Kâf",45],["Zâriyât",60],["Tûr",49],["Necm",62],["Kamer",55],["Rahmân",78],["Vâkıa",96],["Hadîd",29],["Mücâdele",22],["Haşr",24],["Mümtehine",13],["Saf",14],["Cuma",11],["Münâfikûn",11],["Teğâbün",18],["Talâk",12],["Tahrîm",12],["Mülk",30],["Kalem",52],["Hâkka",52],["Meâric",44],["Nûh",28],["Cin",28],["Müzzemmil",20],["Müddessir",56],["Kıyâme",40],["İnsân",31],["Mürselât",50],["Nebe'",40],["Nâziât",46],["Abese",42],["Tekvîr",29],["İnfitâr",19],["Mutaffifîn",36],["İnşikâk",25],["Bürûc",22],["Târık",17],["A'lâ",19],["Gâşiye",26],["Fecr",30],["Beled",20],["Şems",15],["Leyl",21],["Duhâ",11],["İnşirâh",8],["Tîn",8],["Alak",19],["Kadir",5],["Beyyine",8],["Zilzâl",8],["Âdiyât",11],["Kâria",11],["Tekâsür",8],["Asr",3],["Hümeze",9],["Fîl",5],["Kureyş",4],["Mâûn",7],["Kevser",3],["Kâfirûn",6],["Nasr",3],["Tebbet",5],["İhlâs",4],["Felak",5],["Nâs",6]];
+
+const KD_HIZLAR = [0.8, 1, 1.25, 1.5];
+/* Âyet metni: Arapça (Uthmani), Türkçe okunuş ve üç meâl; sûre başına tembel yüklenen dosyalar (kuran/ayet/NNN.js → KD_AYET[n]).
+   bl/bh: her âyetin başlangıcının en erken, bitişinin en geç olası anı (saniye×10). Hizalama ses zarfından hesaplanır;
+   sınır belirsizse süre aralığı genişler ve o aralıkta ilgili iki (ya da daha çok) âyet birlikte vurgulanır. */
+const KD_AYET = {}; window.KD_AYET = KD_AYET;   /* veri dosyaları (kuran/ayet/NNN.js) bu nesneyi doldurur */
+const KD_VERS = { 7: 1, 26: 1 };   /* bu iki sûrenin kaydı Verş okuyuşudur (diğerleri Hafs) */
+const KD_MEAL = [['dv', 'Diyanet Vakfı'], ['di', 'Diyanet İşleri'], ['eh', 'Elmalılı Hamdi Yazır']];
+const KD_BESMELE = ['بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ', 'Bismillâhir-rahmânir-rahîm', 'Rahman ve Rahim olan Allah\u2019ın adıyla'];
+function kdNo(n) { return ('00' + n).slice(-3); }
+function kdSure(n) { return KD_SURE[n - 1] || ['', 0]; }
+function kdSaat(sn) {
+  if (!isFinite(sn) || sn < 0) sn = 0;
+  sn = Math.floor(sn); const s = sn % 60, d = Math.floor(sn / 60) % 60, h = Math.floor(sn / 3600);
+  return (h ? h + ':' + ('0' + d).slice(-2) : d) + ':' + ('0' + s).slice(-2);
+}
+const KuranDinle = {
+  a: null, no: 0, hizNo: 1, sonraki: true, hata: false, gor: 'ayet', mealNo: 0, yuk: {}, imza: '',
+  liste: function () {
+    Kuran.mod = 'dinle'; Kuran.st = null; Kuran.gos = null; this.mealYukle();
+    $('#ko-ust').innerHTML = '<div class="card"><h2 style="font-size:22px">' + e3d('\u{1F3A7}', 30) + ' Kur\u2019an Dinle</h2>' +
+      '<p class="small">Bir sûreye dokun, kâriden dinle. Kayıtlar uygulamanın içindedir; internet gerekmez. Okuyan: Al-Qari\u2019a Yassen (kaynak: mp3quran.net).</p>' +
+      '<p class="small ko-not">Uzun sûreler uzun sürer; istediğin yere sarma çubuğundan gidebilirsin.</p></div>';
+    $('#ko-alan').innerHTML = '<div class="kd-liste">' + KD_SURE.map(function (s, i) {
+      return '<button class="kd-sure' + (i + 1 === KuranDinle.no ? ' kd-calan' : '') + '" data-kd="cal" data-kd-no="' + (i + 1) + '" aria-label="' + (i + 1) + '. ' + esc(s[0]) + ' Sûresi">' +
+        '<i>' + (i + 1) + '</i><b>' + esc(s[0]) + '</b><span>' + s[1] + ' âyet</span></button>';
+    }).join('') + '</div>';
+    this.cubuk();
+  },
+  cubuk: function () {
+    const self = this;
+    const alt = $('#ko-alt'); if (alt) alt.classList.add('kd-sabit');
+    $('#ko-alt').innerHTML = '<div class="kd-cubuk" id="kd-cubuk">' +
+      '<div class="kd-ayetkutu" id="kd-ayetkutu" hidden></div>' +
+      '<div class="kd-dugmeler kd-metin" id="kd-metin" hidden>' +
+        '<button class="btn" data-kd="gor" id="kd-gor"></button>' +
+        '<button class="btn" data-kd="meal" id="kd-meal"></button></div>' +
+      '<div class="kd-baslik" id="kd-baslik">Bir sûre seç</div>' +
+      '<div class="kd-sarma"><span id="kd-gecen">0:00</span><input id="kd-sar" type="range" min="0" max="1000" step="1" value="0" aria-label="Sarma çubuğu"><span id="kd-toplam">0:00</span></div>' +
+      '<div class="kd-dugmeler">' +
+        '<button class="btn" data-kd="onceki" aria-label="Önceki sûre">⏮</button>' +
+        '<button class="btn" data-kd="geri" aria-label="10 saniye geri">−10 sn</button>' +
+        '<button class="btn go" data-kd="oynat" id="kd-oynat" aria-label="Oynat">▶</button>' +
+        '<button class="btn" data-kd="ileri" aria-label="10 saniye ileri">+10 sn</button>' +
+        '<button class="btn" data-kd="sonrakiSure" aria-label="Sonraki sûre">⏭</button></div>' +
+      '<div class="kd-dugmeler kd-alt">' +
+        '<button class="btn" data-kd="hiz" id="kd-hiz">Hız ' + KD_HIZLAR[this.hizNo] + '×</button>' +
+        '<button class="btn" data-kd="otomatik" id="kd-oto" aria-pressed="' + this.sonraki + '">' + (this.sonraki ? 'Sıradaki sûreye geç: açık' : 'Sıradaki sûreye geç: kapalı') + '</button>' +
+        '<button class="btn" data-ko-geri="1">← Bölümler</button></div></div>';
+    const kut = $('#kd-ayetkutu');
+    if (kut) {
+      const elle = function () { kut.dataset.elle = '1'; clearTimeout(self.elT); self.elT = setTimeout(function () { delete kut.dataset.elle; }, 6000); };
+      kut.addEventListener('wheel', elle, { passive: true }); kut.addEventListener('touchstart', elle, { passive: true });
+    }
+    const sar = $('#kd-sar');
+    if (sar) {
+      sar.addEventListener('input', function () {
+        const a = self.a; if (a && isFinite(a.duration) && a.duration > 0) a.currentTime = a.duration * (+sar.value / 1000);
+        self.guncelle(true);
+      });
+    }
+    this.guncelle();
+  },
+  guncelle: function (surukleniyor) {
+    const a = this.a, kb = $('#ko-kari');
+    if (kb) { const cal = !!a && this.tek && !a.paused && !a.ended; kb.textContent = cal ? '⏸ Kâriyi duraklat' : '🎧 Kâriden dinle'; kb.setAttribute('aria-pressed', cal); }
+    const b = $('#kd-baslik'); if (!b) return;
+    const ok = $('#kd-oynat'), gec = $('#kd-gecen'), top = $('#kd-toplam'), sar = $('#kd-sar');
+    if (!this.no) { b.textContent = 'Bir sûre seç'; return; }
+    const s = kdSure(this.no);
+    b.textContent = this.no + '. ' + s[0] + ' Sûresi · ' + s[1] + ' âyet' + (KD_VERS[this.no] ? ' · Verş okuyuşu' : '') + (this.hata ? ' · ses dosyası açılamadı' : '');
+    const dur = a && isFinite(a.duration) ? a.duration : 0, cur = a ? a.currentTime : 0;
+    if (gec) gec.textContent = kdSaat(cur);
+    if (top) top.textContent = kdSaat(dur);
+    if (sar && !surukleniyor && dur > 0) sar.value = Math.round(cur / dur * 1000);
+    if (ok) { const cal = !!a && !a.paused && !a.ended; ok.textContent = cal ? '⏸' : '▶'; ok.setAttribute('aria-label', cal ? 'Duraklat' : 'Oynat'); }
+    Array.prototype.forEach.call(document.querySelectorAll('.kd-sure'), function (e) { e.classList.toggle('kd-calan', +e.dataset.kdNo === KuranDinle.no); });
+    this.metin();
+  },
+  cal: function (no, tek) {
+    if (no < 1 || no > 114) return;
+    const self = this;
+    this.dur(true);
+    try { Ses.sus(); } catch (e) { }
+    this.no = no; this.hata = false; this.tek = !!tek; this.imza = '';
+    this.ayetYukle(no);
+    const a = this.a = new Audio('kuran/' + kdNo(no) + '.mp3');
+    a.preload = 'auto'; a.playbackRate = KD_HIZLAR[this.hizNo];
+    a.addEventListener('timeupdate', function () { if (self.a === a) self.guncelle(); });
+    a.addEventListener('loadedmetadata', function () { if (self.a === a) self.guncelle(); });
+    a.addEventListener('play', function () { if (self.a === a) self.guncelle(); });
+    a.addEventListener('pause', function () { if (self.a === a) self.guncelle(); });
+    a.addEventListener('error', function () { if (self.a === a) { self.hata = true; self.guncelle(); } });
+    a.addEventListener('ended', function () {
+      if (self.a !== a) return;
+      if (!self.tek && self.sonraki && self.no < 114) self.cal(self.no + 1); else self.guncelle();
+    });
+    this.guncelle();
+    const p = a.play(); if (p && p.catch) p.catch(function () { if (self.a === a) { self.hata = true; self.guncelle(); } });
+    const el = document.querySelector('.kd-sure[data-kd-no="' + no + '"]');
+    if (el && el.scrollIntoView) el.scrollIntoView({ block: 'nearest' });
+  },
+  kari: function (no) {                                             /* okuma ekranından: bu sûrenin kâri kaydı, tek sefer */
+    if (this.a && this.tek && this.no === no && !this.a.ended) { if (this.a.paused) { const p = this.a.play(); if (p && p.catch) p.catch(function () { }); } else this.a.pause(); return this.guncelle(); }
+    if (typeof Kuran !== 'undefined') { Kuran.dur(); if (Kuran.st) Kuran.kumanda(); }
+    this.cal(no, true);
+  },
+  oynat: function () {
+    const a = this.a; if (!a) { return this.cal(this.no || 1); }
+    if (a.paused || a.ended) { if (a.ended) a.currentTime = 0; const p = a.play(); if (p && p.catch) p.catch(function () { }); } else a.pause();
+    this.guncelle();
+  },
+  atla: function (sn) { const a = this.a; if (!a || !isFinite(a.duration)) return; a.currentTime = Math.max(0, Math.min(a.duration, a.currentTime + sn)); this.guncelle(); },
+  onceki: function () { if (this.a && this.a.currentTime > 3) { this.a.currentTime = 0; this.guncelle(); } else if (this.no > 1) this.cal(this.no - 1); },
+  sonrakiSure: function () { if (this.no < 114) this.cal((this.no || 0) + 1); },
+  hiz: function () {
+    this.hizNo = (this.hizNo + 1) % KD_HIZLAR.length;
+    if (this.a) this.a.playbackRate = KD_HIZLAR[this.hizNo];
+    const b = $('#kd-hiz'); if (b) b.textContent = 'Hız ' + KD_HIZLAR[this.hizNo] + '×';
+  },
+  otomatik: function () {
+    this.sonraki = !this.sonraki;
+    const b = $('#kd-oto'); if (b) { b.textContent = this.sonraki ? 'Sıradaki sûreye geç: açık' : 'Sıradaki sûreye geç: kapalı'; b.setAttribute('aria-pressed', this.sonraki); }
+  },
+  dur: function (yeniBaslayacak) {
+    const a = this.a; this.a = null; this.tek = false;
+    if (a) { try { a.pause(); a.removeAttribute('src'); a.load(); } catch (e) { } }
+    if (!yeniBaslayacak) { this.no = 0; this.hata = false; const alt = $('#ko-alt'); if (alt) alt.classList.remove('kd-sabit'); }
+  },
+  /* ---------- âyet metni paneli ---------- */
+  ayetYukle: function (no) {
+    const self = this;
+    if (KD_AYET[no] || this.yuk[no]) return;
+    this.yuk[no] = 1;
+    const s = document.createElement('script');
+    s.src = 'kuran/ayet/' + kdNo(no) + '.js';
+    s.onload = function () { self.imza = ''; if (self.no === no) self.metin(); };
+    s.onerror = function () { self.yuk[no] = 0; if (self.no === no) { self.imza = ''; self.metin(); } };
+    document.head.appendChild(s);
+  },
+  mealKodu: function () { return KD_MEAL[this.mealNo][0]; },
+  mealYukle: function () {
+    let k = 'dv';
+    try { k = Depo.al('kd_meal', 'dv'); } catch (e) { }
+    for (let i = 0; i < KD_MEAL.length; i++) if (KD_MEAL[i][0] === k) this.mealNo = i;
+  },
+  etkin: function (d, t) {
+    /* t anında okunuyor olabilecek âyet sıraları (0 tabanlı); [] = besmele/öncesi; null = zaman bilgisi yok */
+    if (!d || !d.bl || !d.bh) return null;
+    const n = d.a.length, t10 = t * 10, r = [];
+    for (let i = 0; i < n; i++) if (t10 > d.bl[i] && t10 < d.bh[i]) r.push(i);
+    if (!r.length) { if (t10 >= d.bh[n - 1]) r.push(n - 1); else if (t10 > d.bl[0] && !r.length) { for (let i = n - 1; i >= 0; i--) if (t10 > d.bl[i]) { r.push(i); break; } } }
+    return r;
+  },
+  kart: function (d, i, vurgu) {
+    const m = d.m[this.mealKodu()] || d.m.dv;
+    return '<div class="kd-ay' + (vurgu ? ' kd-simdi' : '') + '" data-ay="' + i + '"><span class="kd-an">' + (i + 1) + '</span>' +
+      '<div class="ko-ar kd-ar" lang="ar" dir="rtl">' + esc(d.a[i]) + '</div>' +
+      '<div class="kd-ok">' + esc(d.o[i]) + '</div><div class="kd-ml">' + esc(m[i]) + '</div></div>';
+  },
+  metin: function () {
+    const kutu = $('#kd-ayetkutu'), dg = $('#kd-metin'); if (!kutu || !dg) return;
+    if (!this.no) { kutu.hidden = true; dg.hidden = true; return; }
+    const d = KD_AYET[this.no], a = this.a, t = a ? a.currentTime : 0;
+    kutu.hidden = false; dg.hidden = false;
+    const gb = $('#kd-gor'), mb = $('#kd-meal');
+    if (gb) gb.textContent = this.gor === 'ayet' ? 'Tüm sûreyi göster' : 'Okunan âyeti göster';
+    if (mb) mb.textContent = 'Meâl: ' + KD_MEAL[this.mealNo][1];
+    if (!d) { const im = 'y' + this.no + (this.yuk[this.no] ? '1' : '0'); if (this.imza !== im) { this.imza = im; kutu.innerHTML = '<div class="kd-not">' + (this.yuk[this.no] ? 'Âyet metni yükleniyor…' : 'Bu sûrenin âyet metni açılamadı.') + '</div>'; } return; }
+    const et = this.etkin(d, t), n = d.a.length;
+    if (this.gor === 'sure') {
+      const ims = 's' + this.no + this.mealNo;
+      if (this.imza.indexOf(ims + '|') !== 0) {
+        let h = ''; for (let i = 0; i < n; i++) h += this.kart(d, i, false);
+        kutu.innerHTML = h; this.imza = ims + '|';
+      }
+      const ak = (et || []).join(',');
+      if (this.imza !== ims + '|' + ak) {
+        this.imza = ims + '|' + ak;
+        Array.prototype.forEach.call(kutu.children, function (e) { e.classList.remove('kd-simdi'); });
+        let ilk = null;
+        (et || []).forEach(function (i) { const e = kutu.children[i]; if (e) { e.classList.add('kd-simdi'); if (!ilk) ilk = e; } });
+        if (ilk && !kutu.dataset.elle) { kutu.scrollTop = Math.max(0, ilk.offsetTop - kutu.offsetTop - 6); }
+      }
+      return;
+    }
+    const ak = et === null ? 'x' : et.join(',');
+    const im = 'a' + this.no + this.mealNo + '|' + ak;
+    if (this.imza === im) return;
+    this.imza = im;
+    if (et === null) { kutu.innerHTML = '<div class="kd-not">Bu sûrede âyet takibi yok; “Tüm sûreyi göster” ile metni okuyabilirsin.</div>'; return; }
+    if (!et.length) {
+      const m = KD_MEAL[this.mealNo][0] === 'dv' ? KD_BESMELE[2] : KD_BESMELE[2];
+      kutu.innerHTML = '<div class="kd-ay kd-simdi"><span class="kd-an">✦</span><div class="ko-ar kd-ar" lang="ar" dir="rtl">' + esc(KD_BESMELE[0]) + '</div><div class="kd-ok">' + esc(KD_BESMELE[1]) + '</div><div class="kd-ml">' + esc(m) + '</div></div>';
+      return;
+    }
+    let h = KD_VERS[this.no] ? '<div class="kd-not">Bu sûrenin kaydı Verş okuyuşudur; bazı kelimeler ekrandaki Hafs metninden farklı okunabilir.</div>' : '';
+    if (et.length > 1) h += '<div class="kd-not">Âyet sınırı yaklaşık: şu an ' + (et[0] + 1) + '–' + (et[et.length - 1] + 1) + '. âyetlerden biri okunuyor.</div>';
+    et.forEach(function (i) { h += KuranDinle.kart(d, i, true); });
+    kutu.innerHTML = h; kutu.scrollTop = 0;
+  },
+  gorTikla: function () { this.gor = this.gor === 'ayet' ? 'sure' : 'ayet'; this.imza = ''; const k = $('#kd-ayetkutu'); if (k) { delete k.dataset.elle; k.scrollTop = 0; } this.metin(); },
+  mealTikla: function () { this.mealNo = (this.mealNo + 1) % KD_MEAL.length; try { Depo.yaz('kd_meal', KD_MEAL[this.mealNo][0]); } catch (e) { } this.imza = ''; this.metin(); },
+  tikla: function (b) {
+    const is = b.dataset.kd;
+    if (is === 'cal') return this.cal(+b.dataset.kdNo);
+    if (is === 'kari') return this.kari(+b.dataset.kdNo);
+    if (is === 'oynat') return this.oynat();
+    if (is === 'ileri') return this.atla(10);
+    if (is === 'geri') return this.atla(-10);
+    if (is === 'onceki') return this.onceki();
+    if (is === 'sonrakiSure') return this.sonrakiSure();
+    if (is === 'hiz') return this.hiz();
+    if (is === 'otomatik') return this.otomatik();
+    if (is === 'gor') return this.gorTikla();
+    if (is === 'meal') return this.mealTikla();
+  }
+};
 
 /* Gerçekçi fotoğraflar: derslerdeki emoji yerine Gemini'de üretilen fotoğraf gösterilir (art/foto/<kod>.webp → FOTO_IKON).
    Metin içeriği (textContent) hiç değişmez; böylece cevap karşılaştırması, sesli okuma ve arama bozulmaz:
@@ -43899,7 +44165,7 @@ Masa.kur(); Bilsem.kur(); IngOyun.kur(); IngMekan.kur(); Kuran.kur();
   /* uygulamaya geri dönünce ses listesi yenilenir: yeni kurulan dil hemen görünsün */
   document.addEventListener('visibilitychange', function () { if (!document.hidden) { if (Ses.tazele) Ses.tazele(); setTimeout(dilNotu, 600); } });
 })();
-window.__ba = { kk4Ciz: typeof kk4Ciz === 'function' ? kk4Ciz : null, kk4Var: typeof kk4Var === 'function' ? kk4Var : null, FOTO: FOTO, IM_CIZ: typeof IM_CIZ !== 'undefined' ? IM_CIZ : null, kkYol: function (w) { return (typeof kk4Var === 'function' && kk4Var(w)) ? 'kk4' : (typeof kk3Var === 'function' && kk3Var(w)) ? 'kk3' : (typeof kkSahneVar === 'function' && kkSahneVar(w)) ? 'sahne' : (typeof kkVar === 'function' && kkVar(w)) ? 'kk' : ''; }, arSigdir: arSigdir, arOlc: arOlc, arSoruSes: arSoruSes, ingParcala: ingParcala, ingMetinTr: ingMetinTr, ingOkunusYap: ingOkunusYap, ING_SOZ: ING_SOZ, ING_CUMLE: ING_CUMLE, ING_KELIME: ING_KELIME, AR_AYET: AR_AYET, arLatinCevir: arLatinCevir, cevapSes: cevapSes, FIKRA: FIKRA, FIKRA_RESIM: typeof FIKRA_RESIM !== 'undefined' ? FIKRA_RESIM : null, BILMECE: BILMECE, TEKERLEME: TEKERLEME, BILGI: BILGI, EgOyun: EgOyun, EO_OYUN: EO_OYUN, Kuran: Kuran, kuranKartCiz: kuranKartCiz, kuranOyunKartCiz: kuranOyunKartCiz, KO_BOLUM: KO_BOLUM, koListe: koListe, koSureler: koSureler, ogretilen: ogretilen, ogretildiMi: ogretildiMi, testUret: testUret, Ses: Ses, AR_OKU: AR_OKU, arOkunus: arOkunus, arMetinOku: arMetinOku, arVar: arVar, birimAdlari: birimAdlari, konuBirimi: konuBirimi, BIRIM: BIRIM, BIRIM_M: BIRIM_M, HARITA_M: HARITA_M, TEMEL: TEMEL, MUFREDAT_AD: MUFREDAT_AD, yoneticiCiz: yoneticiCiz, IngMekan: IngMekan, IMK_MEKAN: IMK_MEKAN, IMK_GRUP: IMK_GRUP, ingMekanKartCiz: ingMekanKartCiz, IngOyun: IngOyun, IO_KELIME: IO_KELIME, IO_CUMLE: IO_CUMLE, ingOyunKartCiz: ingOyunKartCiz, Bilsem: Bilsem, BilsemMotor: BilsemMotor, bilsemKartCiz: bilsemKartCiz, Harita: Harita, HrVeri: HrVeri, HR_NEHIR: HR_NEHIR, HR_DAG: HR_DAG, HR_OVA: HR_OVA, HR_GOL: HR_GOL, HR_MOD: HR_MOD, haritaKartCiz: haritaKartCiz, Sz: Sz, SzVeri: SzVeri, SzAra: SzAra, SzYildiz: SzYildiz, SZ_BOLUM: SZ_BOLUM, SZ_KURAL: SZ_KURAL, sozlukKartCiz: sozlukKartCiz, szHece: szHece, boOzelListe: boOzelListe, boSayfa: boSayfa, Boyama: Boyama, BoMuzik: BoMuzik, boResim: boResim, boMandala: boMandala, Hazine: Hazine, HzMuzik: HzMuzik, BuOyun: BuOyun, EG_BOLUM: EG_BOLUM, Asmaca: Asmaca, Piyano: Piyano, Yilan: Yilan, YiMuzik: YiMuzik, Eg: Eg, EGLENCE: EGLENCE, bmBulmaca: bmBulmaca, BULMACA: BULMACA, eglenceKartCiz: eglenceKartCiz, Oyun: Oyun, Odul: Odul, OyunSes: OyunSes, EsBul: EsBul, Sudoku: Sudoku, BlokOyun: BlokOyun, Masa: Masa, suBulmaca: suBulmaca, suMantik: suMantik, suBirimler: suBirimler, krCiz: krCiz, krSecenek: krSecenek, Efekt: Efekt, Oy: Oy, Test: Test, st: st, D: function () { return D; }, Canli: Canli, nav: nav, dersAc: dersAc, sinavAc: sinavAc, anaCiz: anaCiz, konularCiz: konularCiz, goster: goster, Kullanici: Kullanici, Oturum: Oturum, Ayar: Ayar, Kayit: Kayit, Sure: Sure, Yonetici: Yonetici, DERSLER: DERSLER, soruUret: soruUret, testUret: testUret };
+window.__ba = { KuranDinle: typeof KuranDinle !== 'undefined' ? KuranDinle : null, kk4Ciz: typeof kk4Ciz === 'function' ? kk4Ciz : null, kk4Var: typeof kk4Var === 'function' ? kk4Var : null, FOTO: FOTO, IM_CIZ: typeof IM_CIZ !== 'undefined' ? IM_CIZ : null, kkYol: function (w) { return (typeof kk4Var === 'function' && kk4Var(w)) ? 'kk4' : (typeof kk3Var === 'function' && kk3Var(w)) ? 'kk3' : (typeof kkSahneVar === 'function' && kkSahneVar(w)) ? 'sahne' : (typeof kkVar === 'function' && kkVar(w)) ? 'kk' : ''; }, arSigdir: arSigdir, arOlc: arOlc, arSoruSes: arSoruSes, ingParcala: ingParcala, ingMetinTr: ingMetinTr, ingOkunusYap: ingOkunusYap, ING_SOZ: ING_SOZ, ING_CUMLE: ING_CUMLE, ING_KELIME: ING_KELIME, AR_AYET: AR_AYET, arLatinCevir: arLatinCevir, cevapSes: cevapSes, FIKRA: FIKRA, FIKRA_RESIM: typeof FIKRA_RESIM !== 'undefined' ? FIKRA_RESIM : null, BILMECE: BILMECE, TEKERLEME: TEKERLEME, BILGI: BILGI, EgOyun: EgOyun, EO_OYUN: EO_OYUN, Kuran: Kuran, kuranKartCiz: kuranKartCiz, kuranOyunKartCiz: kuranOyunKartCiz, KO_BOLUM: KO_BOLUM, koListe: koListe, koSureler: koSureler, ogretilen: ogretilen, ogretildiMi: ogretildiMi, testUret: testUret, Ses: Ses, AR_OKU: AR_OKU, arOkunus: arOkunus, arMetinOku: arMetinOku, arVar: arVar, birimAdlari: birimAdlari, konuBirimi: konuBirimi, BIRIM: BIRIM, BIRIM_M: BIRIM_M, HARITA_M: HARITA_M, TEMEL: TEMEL, MUFREDAT_AD: MUFREDAT_AD, yoneticiCiz: yoneticiCiz, IngMekan: IngMekan, IMK_MEKAN: IMK_MEKAN, IMK_GRUP: IMK_GRUP, ingMekanKartCiz: ingMekanKartCiz, IngOyun: IngOyun, IO_KELIME: IO_KELIME, IO_CUMLE: IO_CUMLE, ingOyunKartCiz: ingOyunKartCiz, Bilsem: Bilsem, BilsemMotor: BilsemMotor, bilsemKartCiz: bilsemKartCiz, Harita: Harita, HrVeri: HrVeri, HR_NEHIR: HR_NEHIR, HR_DAG: HR_DAG, HR_OVA: HR_OVA, HR_GOL: HR_GOL, HR_MOD: HR_MOD, haritaKartCiz: haritaKartCiz, Sz: Sz, SzVeri: SzVeri, SzAra: SzAra, SzYildiz: SzYildiz, SZ_BOLUM: SZ_BOLUM, SZ_KURAL: SZ_KURAL, sozlukKartCiz: sozlukKartCiz, szHece: szHece, boOzelListe: boOzelListe, boSayfa: boSayfa, Boyama: Boyama, BoMuzik: BoMuzik, boResim: boResim, boMandala: boMandala, Hazine: Hazine, HzMuzik: HzMuzik, BuOyun: BuOyun, EG_BOLUM: EG_BOLUM, Asmaca: Asmaca, Piyano: Piyano, Yilan: Yilan, YiMuzik: YiMuzik, Eg: Eg, EGLENCE: EGLENCE, bmBulmaca: bmBulmaca, BULMACA: BULMACA, eglenceKartCiz: eglenceKartCiz, Oyun: Oyun, Odul: Odul, OyunSes: OyunSes, EsBul: EsBul, Sudoku: Sudoku, BlokOyun: BlokOyun, Masa: Masa, suBulmaca: suBulmaca, suMantik: suMantik, suBirimler: suBirimler, krCiz: krCiz, krSecenek: krSecenek, Efekt: Efekt, Oy: Oy, Test: Test, st: st, D: function () { return D; }, Canli: Canli, nav: nav, dersAc: dersAc, sinavAc: sinavAc, anaCiz: anaCiz, konularCiz: konularCiz, goster: goster, Kullanici: Kullanici, Oturum: Oturum, Ayar: Ayar, Kayit: Kayit, Sure: Sure, Yonetici: Yonetici, DERSLER: DERSLER, soruUret: soruUret, testUret: testUret };
 (function () {
   Sure.basla(); Sure.aktifMi = function () { return Oy.oynuyor; };
   const n = (Depo.al(A_ACILIS, 0) || 0) + 1; Depo.yaz(A_ACILIS, n);
