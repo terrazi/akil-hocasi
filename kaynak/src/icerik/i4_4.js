@@ -9,7 +9,7 @@ const ING4_ODA = [
   ['roof', 'çatı', 'ruf'], ['door', 'kapı', 'dor']
 ];
 const ING4_ESYA = [
-  ['soufa', 'koltuk', 'soufa'], ['armchair', 'tekli koltuk', 'armçeir'],
+  ['sofa', 'koltuk', 'soufa'], ['armchair', 'tekli koltuk', 'armçeir'],
   ['table', 'masa', 'teybıl'], ['chair', 'sandalye', 'çeir'],
   ['bed', 'yatak', 'bed'], ['wardrobe', 'gardırop', 'vordrob'],
   ['fridge', 'buzdolabı', 'fric'], ['oven', 'fırın', 'avın'],
@@ -54,12 +54,12 @@ ingKonu({ id: 'i4-11-1', sinif: 4, birim: 10, ad: 'Rooms in the House: Evimizdek
   turler: ['i4OdaTr', 'i4OdaIng', 'i4OdaOk'] });
 ingKonu({ id: 'i4-11-2', sinif: 4, birim: 10, ad: 'Furniture: Ev eşyaları', cikti: 'İNG.4.5.2',
   tablo: ING4_ESYA,
-  tanit: [['soufa', '🛋️'], ['bed', '🛏️'], ['fridge', '🧊'], ['table', '🪑']],
+  tanit: [['sofa', '🛋️'], ['bed', '🛏️'], ['fridge', '🧊'], ['table', '🪑']],
   giris: 'Evimizdeki eşyaların İngilizcesini öğrenelim.', seritYazi: 'Ev eşyaları',
   ikili: ['Oturma odasında', 'Mutfakta'],
   ikiliAdim: [
     ['Eşyaları bulundukları odaya göre ayıralım.', null, null, 'Oturma odası / mutfak'],
-    ['"sofa" (sofa) koltuk demektir.', 0, 'soufa'],
+    ['"sofa" (soufa) koltuk demektir.', 0, 'soufa'],
     ['"fridge" (fric) buzdolabı demektir.', 1, 'fridge'],
     ['"television" (telivijın) televizyon demektir.', 0, 'television'],
     ['"oven" (avın) fırın demektir.', 1, 'oven'],

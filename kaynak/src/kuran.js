@@ -11,6 +11,11 @@
    cihaz sesi yerine o çalınır. Boşken tüm okuma cihazın sesiyle yapılır. */
 const KO_KAYIT = {};
 const KO_NOT = 'Cihazın sesi tecvitli kıraat değildir; doğru okuyuşu öğretmeninden veya kâri kaydından dinle.';
+/* Arapça ses cihazda yoksa Arapça yazı okunamaz; yalnız Türkçe okunuşu söylenir. Bu durum açıkça yazılır. */
+function koNot() {
+  return KO_NOT + (Ses.var && Ses.turkce() && !Ses.engelli() && !Ses.dilVar('ar')
+    ? ' <b>Bu tablette Arapça ses yüklü değil:</b> Arapça yazılar Türkçe sesle okunmaz, yalnız Türkçe okunuşları söylenir. Doğru telaffuz için Arapça ses verisini yükleyin (Ayarlar \u2192 Erişilebilirlik \u2192 Metin okuma \u2192 Dil).' : '');
+}
 const KO_HIZ = [2600, 2100, 1700, 1400, 1150, 950, 800];             /* ibre kademeleri: bir öge için süre (ms) */
 const KO_BOLUM = [
   { k: 'harf', ad: 'Harfler', alt: '28 harfi adıyla tanı', simge: 'ا' },
@@ -84,7 +89,7 @@ const Kuran = {
     const l = koListeSure(mod); this.mod = mod; this.gos = l;
     const baslik = mod === 'dua' ? 'Namaz Duaları' : mod === 'nsure' ? 'Namaz Sûreleri' : 'Sûreler';
     const yonerge = mod === 'dua' ? 'Çalışmak istediğin duayı seç; bölümler sırayla okunur.' : 'Çalışmak istediğin sûreyi seç; âyetler sırayla okunur.';
-    $('#ko-ust').innerHTML = '<div class="card"><h2 style="font-size:22px">' + baslik + '</h2><p class="small">' + yonerge + '</p><p class="small ko-not">' + KO_NOT + '</p></div>';
+    $('#ko-ust').innerHTML = '<div class="card"><h2 style="font-size:22px">' + baslik + '</h2><p class="small">' + yonerge + '</p><p class="small ko-not">' + koNot() + '</p></div>';
     $('#ko-alan').innerHTML = '<div class="ko-sureler">' + l.map(function (s, i) {
       return '<button class="ko-sure" data-ko-sure="' + i + '"><b>' + s.ad + '</b><span>' + (s.ayet || []).length + (s.parca ? ' bölüm' : ' âyet') + '</span></button>';
     }).join('') + '</div>';
@@ -106,7 +111,7 @@ const Kuran = {
     const uzun = s.k === 'sure' || s.k === 'nsure' || s.k === 'dua' || s.k === 'kelime';
     $('#ko-ust').innerHTML = '<div class="card ko-baslik"><h2 style="font-size:21px">' + esc(s.baslik) + '</h2>' +
       (s.bilgi ? '<p class="small">' + esc(s.bilgi) + '</p>' : '') +
-      '<p class="small">Okunan öge <b>renkli</b> görünür. ' + s.liste.length + ' öge · sağdan sola okunur.</p><p class="small ko-not">' + KO_NOT + '</p></div>';
+      '<p class="small">Okunan öge <b>renkli</b> görünür. ' + s.liste.length + ' öge · sağdan sola okunur.</p><p class="small ko-not">' + koNot() + '</p></div>';
     $('#ko-alan').innerHTML = '<div class="ko-tahta' + (uzun ? ' uzun' : '') + '" id="ko-tahta">' + s.liste.map(function (x, i) {
       return '<div class="ko-oge" data-ko-oge="' + i + '"><span class="ko-ar">' + esc(x[0]) + '</span><span class="ko-tr">' + esc(x[1] || '') + '</span></div>';
     }).join('') + '</div><div class="ko-perde" id="ko-perde"></div>';

@@ -64,6 +64,7 @@ const ING3_HEPSI = [].concat(ING_SELAM, ING_AILE, ING_INSAN, ING_DUYGU, ING_OYUN
 
 /* ---- ortak soru üreticileri ---- */
 function ingTurkcesi(ad, cikti, tablo, baslik) {
+  ingKayit(tablo);                                                       /* İngilizce sözcük kaydı: seslendirmede İngilizce parçalar ayrılır */
   turEkle(ad, cikti, function (r) {
     const x = r.pick(tablo), yanlis = tekilAl(r.shuffle(tablo.filter(function (y) { return y[1] !== x[1]; })).map(function (y) { return y[1]; }), 3);
     const s = secenekKur(r, x[1], yanlis);
@@ -72,6 +73,7 @@ function ingTurkcesi(ad, cikti, tablo, baslik) {
   });
 }
 function ingIngilizcesi(ad, cikti, tablo, baslik) {
+  ingKayit(tablo);                                                       /* İngilizce sözcük kaydı: seslendirmede İngilizce parçalar ayrılır */
   turEkle(ad, cikti, function (r) {
     const x = r.pick(tablo), yanlis = tekilAl(r.shuffle(tablo.filter(function (y) { return y[0] !== x[0]; })).map(function (y) { return y[0]; }), 3);
     const s = secenekKur(r, x[0], yanlis);
@@ -80,6 +82,7 @@ function ingIngilizcesi(ad, cikti, tablo, baslik) {
   });
 }
 function ingOkunus(ad, cikti, tablo) {
+  ingKayit(tablo);                                                       /* İngilizce sözcük kaydı: seslendirmede İngilizce parçalar ayrılır */
   turEkle(ad, cikti, function (r) {
     const x = r.pick(tablo), yanlis = tekilAl(r.shuffle(tablo.filter(function (y) { return y[2] !== x[2]; })).map(function (y) { return y[2]; }), 3);
     const s = secenekKur(r, x[2], yanlis);
@@ -100,6 +103,8 @@ ingTurkcesi('iSayiTr', 'İNG.3.2.2', ING_SAYI); ingIngilizcesi('iSayiIng', 'İNG
 /* ---- İngilizce konu şablonu: kelime tanıtımı, okunuş, konuşma kalıpları ---- */
 function ingKonu(o) {
   const t = o.tablo;
+  ingKayit(t);
+  (o.kalip || []).forEach(function (x) { String(x[0]).split('\u2192')[0].replace(/"([^"]+)"/g, function (a, c) { ingCumleKayit(c); return a; }); });   /* konuşma kalıbı cümleleri de İngilizce sesle okunur */
   konu({ id: o.id, sinif: o.sinif || 3, ders: 'ing', birim: o.birim, ad: o.ad, cikti: o.cikti,
     bolumler: ['Kelimeler', 'Nasıl okunur?', 'Konuşalım'],
     sahneler: [
@@ -252,6 +257,7 @@ ingKonu({ id: 'i3-5-1', birim: 4, ad: 'Toys and Games: Oyuncaklar', cikti: 'İNG
 
 /* okunuşundan kelimeyi bulma ve gruba ait olmayanı seçme (soru havuzunu genişletir) */
 function ingOkunusTers(ad, cikti, tablo) {
+  ingKayit(tablo);                                                       /* İngilizce sözcük kaydı: seslendirmede İngilizce parçalar ayrılır */
   turEkle(ad, cikti, function (r) {
     const x = r.pick(tablo), yanlis = tekilAl(r.shuffle(tablo.filter(function (y) { return y[0] !== x[0]; })).map(function (y) { return y[0]; }), 3);
     const s = secenekKur(r, x[0], yanlis);
@@ -260,6 +266,7 @@ function ingOkunusTers(ad, cikti, tablo) {
   });
 }
 function ingDisarda(ad, cikti, tablo, grupAdi, oteki) {
+  ingKayit(tablo); ingKayit(oteki);
   turEkle(ad, cikti, function (r) {
     const d = r.pick(oteki), ucu = r.shuffle(tablo).slice(0, 3).map(function (y) { return y[0]; });
     const s = secenekKur(r, d[0], ucu);

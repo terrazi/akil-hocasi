@@ -17,7 +17,7 @@
   [typeof SURE !== 'undefined' ? SURE : null, typeof SURE4 !== 'undefined' ? SURE4 : null,
     typeof NAMAZ_EK !== 'undefined' ? NAMAZ_EK : null, typeof NAMAZ_DUA !== 'undefined' ? NAMAZ_DUA : null].forEach(function (liste) {
     if (!liste) return;
-    liste.forEach(function (s) { (s.ayet || []).forEach(function (a) { if (a[0] && a[1]) arKayit(a[0], a[1]); }); });
+    liste.forEach(function (s) { (s.ayet || []).forEach(function (a) { if (a[0] && a[1]) { arKayit(a[0], a[1]); arAyetKayit(a[0], a[1]); } }); });
   });
   /* harf adları AR_HARF'ten geldi; hareke işaretleri tek başına okunmaz */
   ['\u064E', '\u0650', '\u064F', '\u0652', '\u0651', '\u064B', '\u064D', '\u064C', '\u0670'].forEach(function (h) { AR_OKU[h] = ''; });
