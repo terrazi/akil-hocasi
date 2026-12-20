@@ -51,13 +51,12 @@ const IO_OYUN = [
 ];
 Ayar.ingOyun = function () { return this.al().ingOyun || {}; };
 Ayar.ingOyunYaz = function (k, v) { const o = this.al(); o.ingOyun = o.ingOyun || {}; o.ingOyun[k] = v; this.yaz(o); };
-function ioKutu(k, boy, yazi) {                                       /* kelimenin kartı: önce hazır kart, yoksa kendi çizimim */
+function ioKutu(k, boy, yazi) {                                       /* kelimenin kartı: hazır fotoğraf/ikon kartı */
   let g = '';
   if (typeof kk4Var === 'function' && kk4Var(k)) g = kk4Ciz(k, boy);
   else if (typeof kk3Var === 'function' && kk3Var(k)) g = kk3Ciz(k, boy);
   else if (typeof kkSahneVar === 'function' && kkSahneVar(k)) g = kkSahne(k, boy);
   else if (typeof kkVar === 'function' && kkVar(k)) g = kkCiz(k, boy);
-  else if (IM_CIZ[k]) g = '<svg viewBox="0 0 100 100" width="' + boy + '" height="' + boy + '" role="img" aria-hidden="true">' + IM_CIZ[k]('io' + k) + '</svg>';
   if (!g) return '';
   return yazi ? '<span class="io-kartlik">' + g + '<b>' + yazi + '</b></span>' : g;
 }

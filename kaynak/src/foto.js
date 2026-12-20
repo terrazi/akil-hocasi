@@ -12,9 +12,12 @@ const FOTO = (function () {
   });
   parca.sort(function (a, b) { return b.length - a.length; });
   const kac = function (s) { return s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); };
-  const kal = parca.length ? '(?:' + parca.map(kac).join('|') + ')\\uFE0F?(?![\\u200D\\u20E3\\u{1F3FB}-\\u{1F3FF}])' : '(?!)';
+  const kalip = parca.map(function (s) {            /* tuş kapağı (1️⃣): rakam + isteğe bağlı FE0F + U+20E3 */
+    return /\u20E3$/.test(s) ? kac(s.slice(0, -1)) + '\\uFE0F?\\u20E3' : kac(s);
+  });
+  const kal = parca.length ? '(?:' + kalip.join('|') + ')\\uFE0F?(?![\\u200D\\u20E3\\u{1F3FB}-\\u{1F3FF}])' : '(?!)';
   const re = new RegExp('(?<!\\u200D)' + kal, 'gu');
-  const on = /[\u2190-\u2BFF\uD83C-\uD83E]/;
+  const on = /[\u20E3\u2190-\u2BFF\uD83C-\uD83E]/;
   const yok = { SCRIPT: 1, STYLE: 1, TEXTAREA: 1, OPTION: 1, TITLE: 1, NOSCRIPT: 1 };
   const NS = 'http://www.w3.org/2000/svg';
   function tek(t) { /* metin tam olarak bir (fotoğraflı) emoji mi? */

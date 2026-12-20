@@ -11,8 +11,53 @@ function kk4Anahtar(w){
   if (KK4_AD[d] && KK4[KK4_AD[d]]) return KK4_AD[d];
   return '';
 }
-function kk4Var(w){ return !!kk4Anahtar(w); }
+/* Gemini'de üretilen nesne fotoğrafları (art/nesne → FOTO_NESNE): varsa kart fotoğrafının önüne geçer */
+/* Gemini'de üretilen emoji fotoğrafları da (art/foto → FOTO_IKON) ilgili İngilizce/Türkçe kelimenin kartında kullanılır: kelime → emoji kodu */
+const NESNE_FOTO = {
+  'earth': '1f30e', 'planet earth': '1f30e', 'world': '1f30e', 'dünya': '1f30e',
+  'garlic': '1f9c4', 'sarımsak': '1f9c4',
+  'palm tree': '1f334', 'palmiye': '1f334',
+  'clover': '1f340', 'four leaf clover': '1f340', 'four-leaf clover': '1f340', 'yonca': '1f340',
+  'island': '1f3dd', 'desert island': '1f3dd', 'tropical island': '1f3dd',
+  'broken heart': '1f494', 'blue heart': '1f499', 'black heart': '1f5a4', 'brown heart': '1f90e',
+  'gift heart': '1f49d', 'heart with ribbon': '1f49d', 'heart with arrow': '1f498', 'cupid': '1f498',
+  'clock': '1f55b', 'wall clock': '1f55b', 'duvar saati': '1f55b',
+  'happy': '1f603', 'smile': '1f603', 'smiley': '1f603', 'grin': '1f603',
+  'wink': '1f609', 'winking face': '1f609',
+  'in love': '1f60d', 'heart eyes': '1f60d',
+  'cool face': '1f60e', 'sunglasses face': '1f60e',
+  'kiss': '1f618', 'blowing a kiss': '1f618', 'öpücük': '1f618',
+  'cry': '1f62d', 'crying': '1f62d', 'sob': '1f62d',
+  'surprised': '1f632', 'shocked': '1f632', 'astonished': '1f632',
+  'no pedestrians': '1f6b7', 'pedestrians prohibited': '1f6b7',
+  'service bell': '1f6ce', 'desk bell': '1f6ce', 'reception bell': '1f6ce', 'hotel bell': '1f6ce',
+  'sick': '1f912', 'ill': '1f912', 'fever': '1f912', 'ateş': '1f912',
+  'nauseous': '1f922', 'disgusted': '1f922', 'nausea': '1f922',
+  'crazy': '1f92a', 'silly': '1f92a', 'goofy': '1f92a',
+  'loving face': '1f970', 'smiling face with hearts': '1f970',
+  'fire extinguisher': '1f9ef', 'extinguisher': '1f9ef', 'yangın söndürücü': '1f9ef',
+  'crutch': '1fa7c', 'crutches': '1fa7c', 'koltuk değneği': '1fa7c',
+  'watch': '231a', 'wristwatch': '231a', 'wrist watch': '231a', 'kol saati': '231a',
+  'hourglass': '231b', 'sandglass': '231b', 'sand timer': '231b', 'kum saati': '231b',
+  'hourglass flowing sand': '23f3', 'hourglass with flowing sand': '23f3',
+  'alarm clock': '23f0', 'alarm': '23f0', 'çalar saat': '23f0',
+  'stopwatch': '23f1', 'stop watch': '23f1', 'kronometre': '23f1',
+  'skull and crossbones': '2620', 'jolly roger': '2620',
+  'crescent': '262a', 'crescent moon': '1f318', 'waning crescent': '1f318', 'crescentmoon': '1f318',
+  'star and crescent': '262a', 'hilal': '262a',
+  'partly cloudy': '26c5', 'sun behind cloud': '26c5', 'sun and cloud': '26c5',
+  'check mark': '2714', 'checkmark': '2714', 'tick mark': '2714'
+};
+function kkNesne(w){
+  const a = String(w || '').toLowerCase().trim(), b = String(w || '').toLocaleLowerCase('tr').trim();
+  if (typeof FOTO_NESNE === 'object' && FOTO_NESNE) { if (FOTO_NESNE[a]) return FOTO_NESNE[a]; if (FOTO_NESNE[b]) return FOTO_NESNE[b]; }
+  if (typeof FOTO_IKON === 'object' && FOTO_IKON) { const h = NESNE_FOTO[a] || NESNE_FOTO[b]; if (h && FOTO_IKON[h]) return FOTO_IKON[h]; }
+  return '';
+}
+function kk4Var(w){ return !!kkNesne(w) || !!kk4Anahtar(w); }
 function kk4Ciz(w, boy){
+  const n = kkNesne(w);
+  if (n) return ['<img alt="" width="', boy, '" height="', boy, '" style="object-fit:contain" src="', n, '">'].join('');
   const a = kk4Anahtar(w); if (!a) return '';
   return ['<img alt="" width="', boy, '" height="', boy, '" style="object-fit:contain" src="data:image/webp;base64,', KK4[a], '">'].join('');
 }

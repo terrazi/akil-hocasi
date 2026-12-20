@@ -19,11 +19,10 @@ const IMK_SAHNE = {
 const IMK_SORU_SAY = 10;
 Ayar.ingMekan = function () { return this.al().ingMekan || {}; };
 Ayar.ingMekanYaz = function (k, v) { const o = this.al(); o.ingMekan = o.ingMekan || {}; o.ingMekan[k] = v; this.yaz(o); };
-function imkGorsel(w, boy) {                                          /* nesnenin resmi: önce sade ikon, sonra kart, sonra çizim */
+function imkGorsel(w, boy) {                                          /* nesnenin resmi: hazır fotoğraf/ikon kartları (kodla çizilmiş nesne yok) */
   if (typeof kk4Var === 'function' && kk4Var(w)) return kk4Ciz(w, boy);
   if (typeof kk3Var === 'function' && kk3Var(w)) return kk3Ciz(w, boy);
   if (typeof kkSahneVar === 'function' && kkSahneVar(w)) return kkSahne(w, boy);
-  if (typeof IM_CIZ !== 'undefined' && IM_CIZ[w]) return '<svg viewBox="0 0 100 100" width="' + boy + '" height="' + boy + '" aria-hidden="true">' + IM_CIZ[w]('imk' + w.replace(/[^a-z]/g, '')) + '</svg>';
   if (typeof kkVar === 'function' && kkVar(w)) return kkCiz(w, boy);
   return '';
 }

@@ -5,14 +5,14 @@
    Arkada çalan sözsüz, hafif müzikler de programın kendi içinde üretilir (50 parça, her biri beşer dakika).
    ============================================================================================================ */
 /* MANTIK-BAS */
-const BO_AD = { kedi: 'Kedi', kopek: 'Köpek', tavsan: 'Tavşan', ayi: 'Ayıcık', kelebek: 'Kelebek', balik: 'Balık', kus: 'Kuş', baykus: 'Baykuş', kaplumbaga: 'Kaplumbağa', ari: 'Arı', fil: 'Fil', kuzu: 'Kuzu', agac: 'Ağaç', cicek: 'Çiçek', gul: 'Gül', yaprak: 'Yaprak', gunes: 'Güneş', bulut: 'Bulut', ay: 'Ay ve yıldız', mantar: 'Mantar', elma: 'Elma', armut: 'Armut', cilek: 'Çilek', uzum: 'Üzüm', karpuz: 'Karpuz', araba: 'Araba', tekne: 'Yelkenli', ucak: 'Uçak', roket: 'Roket', ev: 'Ev', balon: 'Balon', dondurma: 'Dondurma', pasta: 'Pasta', kupa: 'Kupa', semsiye: 'Şemsiye', kalp: 'Kalp', hediye: 'Hediye', kardanAdam: 'Kardan adam', ucurtma: 'Uçurtma', yildiz: 'Yıldız', kitap: 'Kitap', bisiklet: 'Bisiklet' };
+const BO_AD = { kedi: 'Kedi', kopek: 'Köpek', tavsan: 'Tavşan', ayi: 'Ayıcık', kelebek: 'Kelebek', balik: 'Balık', kus: 'Kuş', baykus: 'Baykuş', kaplumbaga: 'Kaplumbağa', ari: 'Arı', fil: 'Fil', kuzu: 'Kuzu', agac: 'Ağaç', cicek: 'Çiçek', gul: 'Gül', yaprak: 'Yaprak', gunes: 'Güneş', bulut: 'Bulut', ay: 'Ay ve yıldız', mantar: 'Mantar', elma: 'Elma', armut: 'Armut', cilek: 'Çilek', uzum: 'Üzüm', karpuz: 'Karpuz', araba: 'Araba', tekne: 'Yelkenli', ucak: 'Uçak', roket: 'Roket', ev: 'Ev', balon: 'Balon', dondurma: 'Dondurma', pasta: 'Pasta', kupa: 'Kupa', semsiye: 'Şemsiye', kalp: 'Kalp', hediye: 'Hediye', ucurtma: 'Uçurtma', yildiz: 'Yıldız', kitap: 'Kitap', bisiklet: 'Bisiklet' };
 const BO_KONU = {
   'Hayvanlar': ['kedi', 'kopek', 'tavsan', 'ayi', 'kelebek', 'balik', 'kus', 'baykus', 'kaplumbaga', 'ari', 'fil', 'kuzu'],
   'Doğa': ['agac', 'cicek', 'gul', 'yaprak', 'gunes', 'bulut', 'ay', 'mantar'],
   'Meyveler': ['elma', 'armut', 'cilek', 'uzum', 'karpuz'],
   'Taşıtlar': ['araba', 'tekne', 'ucak', 'roket', 'bisiklet'],
   'Okul ve Oyun': ['kitap', 'balon', 'ucurtma', 'yildiz', 'kalp', 'hediye'],
-  'Evimiz ve Tatlılar': ['ev', 'dondurma', 'pasta', 'kupa', 'semsiye', 'kardanAdam']
+  'Evimiz ve Tatlılar': ['ev', 'dondurma', 'pasta', 'kupa', 'semsiye']
 };
 const BO_KONU_AD = Object.keys(BO_KONU);
 /* --- sayfa çerçeveleri: boyama kitabı havası --- */
@@ -40,7 +40,7 @@ function boResim(no) {
   const z = Math.floor(no / 100) + 1, r = Rast(no * 977 + 31);
   const konu = BO_KONU_AD[no % BO_KONU_AD.length], havuz = BO_KONU[konu];
   const ana = r.pick(havuz), yollar = [], ek = function (p) { p.forEach(function (d) { yollar.push(d); }); };
-  const ciz = function (k, x, y, s) { ek(czCiz(CZ[k], x, y, s)); };
+  const res = [], ciz = function (k, x, y, s) { res.push({ k: k, x: x, y: y, s: s }); };
   const cer = [1, 2, 1, 3, 2][z - 1];
   ek(boCerceve(cer, r));
   let ad = BO_AD[ana];
@@ -75,7 +75,7 @@ function boResim(no) {
     }
     ad += ' deseni';
   }
-  return { no: no, ad: ad, konu: konu, zor: z, tur: 'resim', yollar: yollar };
+  return { no: no, ad: ad, konu: konu, zor: z, tur: 'resim', yollar: yollar, resimler: res };
 }
 /* --- 500 mandala: çok katmanlı, bezemeli --- */
 function mdN(M, r, a) { return [M + Math.cos(a) * r, M + Math.sin(a) * r]; }
@@ -183,6 +183,18 @@ function boOzel(i) {
 }
 function boSayfa(tur, i) { return tur === 'ozel' ? boOzel(i) : tur === 'mandala' ? boMandala(i) : boResim(i); }
 /* MANTIK-SON */
+/* boyama resimleri (Gemini çizgi resimleri, art/boyama_cizim): blob adresi + yükleme önbelleği */
+const BO_URL = {}, BO_IMG = {};
+function boUrl(k) {
+  if (BO_URL[k]) return BO_URL[k];
+  const d = typeof BOYAMA_CIZIM === 'object' ? BOYAMA_CIZIM[k] : null; if (!d) return '';
+  try { const b = atob(d.slice(d.indexOf(',') + 1)), a = new Uint8Array(b.length); for (let i = 0; i < b.length; i++) a[i] = b.charCodeAt(i); BO_URL[k] = URL.createObjectURL(new Blob([a], { type: 'image/webp' })); } catch (e) { BO_URL[k] = d; }
+  return BO_URL[k];
+}
+function boYukle(k) {
+  if (BO_IMG[k]) return BO_IMG[k];
+  return (BO_IMG[k] = new Promise(function (ok) { const im = new Image(); im.onload = function () { ok(im); }; im.onerror = function () { ok(null); }; im.src = boUrl(k); }));
+}
 const BO_SINIR = 96;                                                 /* çizgi katmanında bu alfanın üstü sınır sayılır */
 const BO_PALET = ['#E8384F', '#FF6B35', '#FFA600', '#FFD24A', '#A3D44A', '#4CAF50', '#0A7A4F', '#35C3C9', '#2D9CDB', '#1A4CB0', '#6B4FD1', '#A05CD6', '#E8488B', '#FF9EC4', '#8A5A2B', '#C98A3C', '#F2D7B6', '#FFFFFF', '#D7DEEB', '#9AA8C2', '#5B6C93', '#22305A', '#000000', '#7A4A2B'];
 const BO_ARAC = [{ k: 'kova', ad: 'Boya kovası', s: '🪣' }, { k: 'firca', ad: 'Fırça', s: '🖌️' }, { k: 'sprey', ad: 'Sprey', s: '💨' }, { k: 'silgi', ad: 'Silgi', s: '🧽' }];
@@ -201,7 +213,7 @@ const Boyama = {
     for (let i = bas; i < bas + say; i++) {
       const sy = boSayfa(this.tur, i); if (!sy) continue;
       kart += '<button class="bo-karo' + (bitmis[self.tur + i] ? ' bitti' : '') + '" data-bo-ac="' + i + '" title="' + esc(sy.ad) + '">' +
-        (sy.resim ? '<img src="' + sy.resim + '" alt="">' : '<svg viewBox="0 0 1000 1000">' + sy.yollar.map(function (d) { return '<path d="' + d + '"/>'; }).join('') + '</svg>') +
+        (sy.resim ? '<img src="' + sy.resim + '" alt="">' : '<svg viewBox="0 0 1000 1000">' + sy.yollar.map(function (d) { return '<path d="' + d + '"/>'; }).join('') + (sy.resimler || []).map(function (r) { return '<image href="' + boUrl(r.k) + '" x="' + (r.x - r.s / 2) + '" y="' + (r.y - r.s / 2) + '" width="' + r.s + '" height="' + r.s + '" preserveAspectRatio="xMidYMid meet"/>'; }).join('') + '</svg>') +
         '<span>' + (i + 1) + '</span>' + (ozel ? '<u>' + esc(sy.ad) + '</u>' : '') + '</button>';
     }
     $('#ms-alan').innerHTML = '<div class="bo-liste-kap">' +
@@ -247,6 +259,15 @@ const Boyama = {
     if (s.s.cerceve) g.strokeRect(16, 16, 968, 968);
     s.s.yollar.forEach(function (d) { try { g.stroke(new Path2D(d)); } catch (e) { } });
     g.restore();
+    const gor = s.s.resimler;
+    if (gor && gor.length) {                                          /* çizgi resimleri (alfa katmanı) tuvale yerleştir */
+      Promise.all(gor.map(function (r) { return boYukle(r.k); })).then(function (ims) {
+        if (self.st !== s) return;
+        g.save(); g.scale(o, o);
+        ims.forEach(function (im, i) { if (!im) return; const r = gor[i], k = Math.min(r.s / im.width, r.s / im.height), w = im.width * k, h = im.height * k; g.drawImage(im, r.x - w / 2, r.y - h / 2, w, h); });
+        g.restore();
+      });
+    }
   },
   olaylar: function () {
     const self = this, t = $('#bo-tuval');
