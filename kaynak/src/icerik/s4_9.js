@@ -70,7 +70,7 @@ konu({ id: 's4-5-6', sinif: 4, ders: 'sos', birim: 4, ad: 'Tasarruf ve bütçe',
       ['Bütçe, gelir ve giderlerin yazılı planıdır.', '📋', 'Bütçe', 'Plan'],
       ['Gelir: Harçlık, bayram parası gibi eline geçen paradır.', '💰', 'Gelir', 'Harçlık'],
       ['Gider: Harcadığın paradır; kırtasiye, oyun, atıştırmalık gibi.', '🧮', 'Gider', 'Harcama'],
-      ['Gelirden gideri çıkarırsan kalanı birikimdir.', '🐷', 'Birikim', 'Kalan'],
+      ['Gelirden gideri çıkarırsan kalanı birikimdir.', '🐿️', 'Birikim', 'Kalan'],
       ['Önce ihtiyaçlara, sonra isteklere pay ayırmak doğru plandır.', '🎯', 'Öncelik', 'İhtiyaç önce']
     ], ['Bütçe; gelir, gider ve birikimden oluşur.', 'Bütçe']),
     sKart(2, 'İsraftan kaçınmak', [

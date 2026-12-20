@@ -1368,3 +1368,8 @@ h2 .os-ikon, h3 .os-ikon { vertical-align: -6px; margin-right: 4px; }
 .dil-durum.var{color:#0A7A4F}
 .dil-durum.yok{color:#B3245F}
 .dil-dugme{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+
+/* Gerçekçi fotoğraf katmanı (src/foto.js): emoji metni sıfır puntoyla gizlenir, fotoğraf arka plan olarak çizilir */
+.fe{display:inline-block;width:1.15em;height:1.15em;vertical-align:-0.22em;background-position:center;background-repeat:no-repeat;background-size:contain;user-select:none;-webkit-user-select:none;line-height:1}
+.fe-t{font-size:0;line-height:0}
+.foto-im{pointer-events:none}

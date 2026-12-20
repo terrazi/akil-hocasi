@@ -19,7 +19,7 @@ k('Hayvanlar', [
   ['KARINCA', 'Kendinden ağır yük taşıyan küçük böcek'], ['ÖRÜMCEK', 'Ağ ören, sekiz ayaklı canlı'], ['SİNEK', 'Vızıldayarak uçan küçük böcek'], ['ÇEKİRGE', 'Zıplayan, yeşil renkli böcek'],
   ['SALYANGOZ', 'Evini sırtında taşıyan yavaş canlı'], ['SOLUCAN', 'Toprağı havalandıran uzun canlı'], ['KAPLUMBAĞA', 'Sert kabuklu, çok yavaş yürüyen hayvan'], ['TİMSAH', 'Suda yaşayan, güçlü çeneli sürüngen'],
   ['PANDA', 'Bambu yiyen, siyah beyaz ayı'], ['KOALA', 'Günün çoğunu uyuyarak geçiren Avustralya hayvanı'], ['KANGURU', 'Yavrusunu kesesinde taşıyan, zıplayan hayvan'], ['LAMA', 'Yün veren, boynu uzun dağ hayvanı'],
-  ['DOMUZ', 'Çamurda yuvarlanmayı seven çiftlik hayvanı'], ['HİNDİ', 'İri gövdeli kümes hayvanı'], ['KAZ', 'Suda yüzen, boynu uzun kümes hayvanı'], ['MARTI', 'Deniz kıyısında uçan beyaz kuş'],
+  ['MANDA', 'Suyu seven, sütünden kaymak yapılan iri boynuzlu hayvan'], ['HİNDİ', 'İri gövdeli kümes hayvanı'], ['KAZ', 'Suda yüzen, boynu uzun kümes hayvanı'], ['MARTI', 'Deniz kıyısında uçan beyaz kuş'],
   ['CİVCİV', 'Tavuğun sarı tüylü yavrusu'], ['KOVAN', 'Arıların yaşadığı yer'], ['YUVA', 'Kuşun yumurtasını bıraktığı yer'], ['PETEK', 'Arıların bal biriktirdiği altıgen gözlü yapı']
 ]);
 

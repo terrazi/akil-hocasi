@@ -318,5 +318,5 @@ b('Resimli Bilmeceler', [
   ['Resimleri birleştir: hangi kelime olur?', 'AYAKKABICI', '👞', ['👟', '🏪'], 'ayakkabı + cı', [null, null], ['Ayakkabı', 'Dükkân']],
   ['Resimleri birleştir: hangi kelime olur?', 'BALIKYAĞI', '🐟', ['🐟', '🫗'], 'balık + yağ', ['fish', null], ['Balık', 'Yağ']],
   ['Resimleri birleştir: hangi kelime olur?', 'SUBORUSU', '🚰', ['💧', '🎺'], 'su + boru', ['water', null], ['Su', 'Boru']],
-  ['Resimleri birleştir: hangi kelime olur?', 'KUMBARA', '🐷', ['🏖️', '🐷'], 'kum + bara', [null, null], ['Kum', 'Domuzcuk']]
+  ['Resimleri birleştir: hangi kelime olur?', 'FİLDİŞİ', '🦷', ['🐘', '🦷'], 'fil + diş', ['elephant', 'tooth'], ['Fil', 'Diş']]
 ]);

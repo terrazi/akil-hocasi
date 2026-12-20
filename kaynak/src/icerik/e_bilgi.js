@@ -284,7 +284,7 @@ g('Türkiye\'den', [
   ['Türkiye\'de yedi coğrafi bölge vardır.', '🗺️'],
   ['Trabzon\'un Sümela Manastırı, dik bir kayalığın üzerine inşa edilmiştir.', '⛪'],
   ['Konya\'da Mevlâna Müzesi bulunur.', '🕌'],
-  ['Bursa, Osmanlı Devleti\'nin ilk başkentlerindendir.', '🏯'],
+  ['Bursa, Osmanlı Devleti\'nin ilk başkentlerindendir.', '🕌'],
   ['Türkiye\'de en çok çay yetiştirilen il Rize\'dir.', '🍵'],
   ['Nasreddin Hoca\'nın yaşadığı kabul edilen yer Akşehir\'dir.', '🫏'],
   ['Türkiye\'nin en kalabalık şehri İstanbul\'dur.', '🏙️'],
