@@ -43,62 +43,339 @@ function ogretildiMi(q, metin) {
   const bulunan = kel.filter(function (w) { return m.indexOf(ogrKok(w)) >= 0; }).length;
   return bulunan / kel.length >= 0.6;                                 /* anlatımda geçen sözcük oranı */
 }
-function soruSec(turler, metinler, kez) {
+/* ===== Konu çerçevesi: bilgi envanteri, "Bilgi turu", "Birlikte çözelim", köprü sahneleri =====
+   Sorunlar ve çözüm:
+   • Testte sorulan bilgi derste anlatılmamış olabiliyordu. Çözüm: her konunun soru üreteçlerinden (soruUret) sabit tohumlarla
+     bir "bilgi envanteri" çıkarılır. Cevabın gerekçesi (why) soruya ait bilgiyi söyler; sınırlı sayıda bilgi üreten türlerde (olgu türleri)
+     bütün bilgiler "Bilgi turu" bölümünde tek tek anlatılır, sorular yalnızca anlatılan bilgilerden gelir.
+     Sınırsız çeşitlilikte soru üreten türlerde (sayı işlemleri gibi, beceri türleri) kural "Birlikte çözelim" bölümünde örnekle gösterilir.
+   • Konular arası kopukluk: her konu "Hatırlayalım ve hedefler" ile başlar (önceki konuya bağ, bu konuda neler var),
+     "Özet ve sıradaki konu" ile biter.
+   • Ünite testi ve ara sınav, içerdiği konularda anlatılan bilgilerin birleşiminden sorar. */
+const BIL_ORNEK = 240;            /* tür başına örneklenen soru sayısı (sabit tohumlar) */
+const BIL_ORNEK_PAYLASIM = 900;     /* paylaşılan (çok konulu) havuzlarda daha çok örnek */
+const BIL_KONU_ENCOK = 48;        /* bir konuda anlatılacak en çok olgu sayısı */
+const BIL_TUR_ENAZ = 6;           /* her olgu türünden en az bu kadar olgu (varsa) */
+const BIL_SAYFA = 4;              /* bir kart sayfasındaki olgu sayısı */
+const BIL_BOLUM_SAYFA = 3;        /* bir "Bilgi turu" bölümündeki sayfa sayısı (bölüm sonunda bir soru sorulur) */
+function bilgiAnahtar(w) { return String(w === undefined || w === null ? '' : w).replace(/\s+/g, ' ').trim(); }
+function bilgiKisalt(t, n) {
+  t = bilgiAnahtar(t); if (t.length <= n) return t;
+  const kes = t.slice(0, n), c = Math.max(kes.lastIndexOf('. '), kes.lastIndexOf('; '));
+  if (c > n * 0.5) return kes.slice(0, c + 1);
+  return kes.slice(0, kes.lastIndexOf(' ')) + '…';
+}
+/* soru türü havuzu: tür konudan bağımsızdır; bir kez örneklenir (paylaşılan "doğru-yanlış" havuzları için daha çok örnek) */
+const BIL_HAVUZ = {};
+function bilgiHavuz(t, n) {
+  let h = BIL_HAVUZ[t];
+  if (h && h.n >= n) return h;
+  const gor = {}, liste = [], ornek = [], tohum = {}; let gecerli = 0, rakamli = 0;
+  for (let i = 0; i < n; i++) {
+    let q = null; const sd = 7000 + i * 97 + 13;
+    try { q = soruUret(t, sd); } catch (e) { q = null; }
+    if (!q || !q.opts || q.ans === undefined || q.ans === null) continue;
+    gecerli++;
+    const w = bilgiAnahtar(q.why);
+    if (!w) continue;
+    if (!gor[w]) { gor[w] = 1; liste.push(w); tohum[w] = []; if (/\d/.test(w)) rakamli++; }
+    if (tohum[w].length < 6) tohum[w].push(sd);
+    if (ornek.length < 6 && w.length >= 14 && !q.blok && !q.svg && !q.metin && String(q.q).length <= 160 && q.opts.length <= 4) ornek.push(q);
+  }
+  if (BANKA_SIRA[t]) {                                   /* banka: bilgiler yazıldığı (öğretim) sırasıyla anlatılır */
+    const sira = BANKA_SIRA[t], yer = function (w) { const i = sira.indexOf(w); return i < 0 ? 1e6 : i; };
+    liste.sort(function (a, b) { return yer(a) - yer(b); });
+  }
+  h = BIL_HAVUZ[t] = { n: n, gecerli: gecerli, rakamli: rakamli, liste: liste, ornek: ornek, tohum: tohum };
+  return h;
+}
+/* aynı sınıf-dersin kaç konusu bu türü kullanıyor? (3 ve üstü: paylaşılan havuz, konuya özgü değil) */
+let BIL_PAYLASIM = null;
+function bilgiPaylasim(k, t) {
+  if (!BIL_PAYLASIM) {
+    BIL_PAYLASIM = {};
+    DERSLER.forEach(function (d) { (d.turler || []).forEach(function (x) { const a = d.sinif + '|' + d.ders + '|' + x; BIL_PAYLASIM[a] = (BIL_PAYLASIM[a] || 0) + 1; }); });
+  }
+  return BIL_PAYLASIM[k.sinif + '|' + k.ders + '|' + t] || 1;
+}
+/* kural uygulaması mı? Arapça yazı ve tırnaklı örnekler çıkarılınca gerekçeler birkaç kalıba iniyorsa, soru türü bir kuralın örnekleridir (ör. tenvinli harf okuma) */
+function bilgiKalip(liste) {
+  if (liste.length < 24) return false;
+  const kal = {}; let n = 0;
+  liste.forEach(function (w) {
+    const k = w.replace(/[\u0600-\u06FF\u0750-\u077F\uFB50-\uFDFF\uFE70-\uFEFF]+/g, '□').replace(/[“”"][^“”"]*[“”"]/g, '"■"').replace(/\d+/g, '#');
+    if (!kal[k]) { kal[k] = 1; n++; }
+  });
+  return n <= Math.max(6, liste.length / 6);
+}
+/* Türkçe için kaba kök kümesi: 4+ harfli sözcüklerin ilk 5 harfi; kısa sözcükler ve Arapça yazı bütün olarak */
+function bilgiKokler(t) {
+  const r = {};
+  String(t).toLocaleLowerCase('tr').split(/[^a-zçğıöşüâîû0-9\u0600-\u06FF]+/).forEach(function (w) {
+    if (!w) return;
+    if (/[\u0600-\u06FF]/.test(w)) { r[w] = 1; return; }          /* Arapça yazı: sözcüğün tamamı */
+    if (w.length >= 4) r[w.slice(0, 5)] = 1; else if (w.length >= 2) r[w] = 1;
+  });
+  return r;
+}
+/* paylaşılan havuzdan yalnız bu konuyla ilgili bilgileri seç: konunun adı/bölüm başlıkları (güçlü) ve özgün anlatımı (zayıf) ile kök eşleşmesi */
+/* her konuda geçen genel kalıp sözcükleri ("Yanlış olan: … Doğrusu: …", "denir", "olmalıdır") eşleşme sayılmaz */
+const BIL_GENEL = { 'yanlı': 1, 'doğru': 1, 'olan': 1, 'denir': 1, 'olmal': 1, 'vardı': 1, 'önemli': 1, 'gerek': 1, 'bunla': 1, 'bunda': 1, 'konu': 1, 'sözcü': 1 };
+function bilgiIlgili(k, liste, ref, siki) {
+  const kok = liste.map(bilgiKokler), df = {};
+  kok.forEach(function (m) { Object.keys(m).forEach(function (x) { df[x] = (df[x] || 0) + 1; }); });
+  const esik = Math.max(3, Math.floor(liste.length * 0.2));
+  return liste.filter(function (w, i) {
+    let guclu = 0, zayif = 0;
+    Object.keys(kok[i]).forEach(function (x) {
+      if (df[x] > esik || BIL_GENEL[x]) return;
+      if (ref.guclu[x]) guclu++; else if (ref.zayif[x]) zayif++;
+    });
+    return guclu >= 1 || (!siki && zayif >= 2);      /* siki: özel bankalı konunun eski türleri yalnız konu adı / bölüm başlığıyla eşleşirse anlatılır */
+  });
+}
+function bilgiReferans(k) {
+  const og = ogretilen(k);
+  /* çerçevenin eklediği genel bölüm adları (Hatırlayalım ve hedefler, Bilgi turu, Özet ve sıradaki konu …) konuya özgü değildir; eşleşmeye katılmaz */
+  const ozgun = (k.bolumler || []).filter(function (b) { return !/^(Hatırlayalım|Bilgi turu|Birlikte çözelim|Özet ve sıradaki|Ayrıntılı anlatım)/.test(b); });
+  const guclu = bilgiKokler(k.ad + ' ' + ozgun.join(' '));
+  ['ve', 'ile', 'bir', 'bu', 'de', 'da', 'mi', 'ne', 'ya'].forEach(function (x) { delete guclu[x]; });
+  return { guclu: guclu, zayif: bilgiKokler(og && og.hep || '') };
+}
+/* Bir konunun bilgi envanteri: { tur: { ad: {beceri, liste:[why...], ornek:[q...]} }, olgular:[{t,w}], ogr:{why:1} } */
+function bilgiEnvanter(k) {
+  if (k.__bil) return k.__bil;
+  bankaUygula(k);
+  const env = { tur: {}, olgular: [], ogr: {} }, olguTurleri = []; let ref = null;
+  (k.turler || []).forEach(function (t, ti) {
+    const pay = bilgiPaylasim(k, t) >= 3, h = bilgiHavuz(t, pay ? BIL_ORNEK_PAYLASIM : BIL_ORNEK);
+    let liste = h.liste;
+    const oran = h.gecerli ? liste.length / h.gecerli : 1;
+    /* beceri: sınırsız çeşitlilik (sayı işlemleri) ya da gerekçeleri sayıya bağlı çok sayıda örnek (tek-çift toplamı gibi) */
+    const beceri = !liste.length || h.gecerli < 20 || oran >= 0.8 || (liste.length >= 60 && h.rakamli / liste.length >= 0.5) || bilgiKalip(liste);
+    /* paylaşılan havuz ya da özel bankalı konunun eski (başka konuya ait olabilen) türü: yalnız bu konuyla ilgili bilgiler anlatılır */
+    if ((pay || (k.__banka && t.indexOf('bk_') !== 0)) && !beceri) { if (!ref) ref = bilgiReferans(k); liste = bilgiIlgili(k, liste, ref, !!k.__banka); }
+    env.tur[t] = { beceri: beceri, liste: liste, ornek: h.ornek, ti: ti, paylasimli: pay };
+    if (!beceri) olguTurleri.push(t);
+  });
+  /* olgu türlerine bölüştür: küçük türler tam, büyükler payı kadar. Türler aynı bilgiyi paylaşabilir; bir bilgi bir kez anlatılır. */
+  olguTurleri.sort(function (a, b) { return env.tur[a].liste.length - env.tur[b].liste.length; });
+  let kalan = BIL_KONU_ENCOK;
+  olguTurleri.forEach(function (t, i) {
+    const x = env.tur[t], pay = Math.floor(kalan / (olguTurleri.length - i)), hedef = Math.min(x.liste.length, Math.max(pay, BIL_TUR_ENAZ));
+    let var_ = x.liste.filter(function (w) { return env.ogr[w]; }).length;
+    for (let j = 0; j < x.liste.length && var_ < hedef; j++) {
+      const w = x.liste[j];
+      if (env.ogr[w]) continue;
+      env.ogr[w] = 1; env.olgular.push({ t: t, w: w, ti: x.ti }); kalan--; var_++;
+    }
+  });
+  /* anlatım sırası: konunun tür sırası, tür içinde envanter sırası */
+  env.olgular.sort(function (a, b) { return a.ti - b.ti; });
+  k.__bil = env; return env;
+}
+/* soru, konuda (ya da ünite/ara sınavda ilgili konularda) anlatılan bilgiye dayanıyor mu? */
+function bilgiTamam(q, k) {
+  if (!q || !k) return true;
+  let env; try { env = bilgiEnvanter(k); } catch (e) { return true; }
+  const x = env.tur[q.tur];
+  if (!x) return true;
+  if (x.beceri) return true;
+  return !!env.ogr[bilgiAnahtar(q.why)];
+}
+function bilgiTamamSinav(q, idler) {
+  let var_ = false;
+  for (let i = 0; i < idler.length; i++) {
+    const k = dersBul(idler[i]); if (!k) continue;
+    let env; try { env = bilgiEnvanter(k); } catch (e) { continue; }
+    const x = env.tur[q.tur]; if (!x) continue;
+    var_ = true;
+    if (x.beceri || env.ogr[bilgiAnahtar(q.why)]) return true;
+  }
+  return !var_;
+}
+/* konunun kendi türlerinden, anlatılan bilgiye dayanan bir soru (bölüm sorusu); metin: bölümün anlatımı varsa önce ona uyan */
+/* öğretilmiş bir bilgiden (olgu) soru üretir: whys verilirse yalnız o kümeden, metin verilirse anlatımda geçenlere öncelik */
+function bilgiSoruUret(k, whys, metin) {
+  const env = bilgiEnvanter(k); let ad = env.olgular;
+  if (whys) { const a = ad.filter(function (o) { return whys[o.w]; }); if (a.length) ad = a; }
+  if (!ad.length) return null;
+  const yap = function (o) {
+    const h = BIL_HAVUZ[o.t], sd = h && h.tohum && h.tohum[o.w];
+    return sd && sd.length ? soruUret(o.t, sd[Math.floor(Math.random() * sd.length)]) : null;
+  };
+  if (metin) {
+    const uy = ad.map(yap).filter(function (q) { return q && ogretildiMi(q, metin); });
+    if (uy.length) return uy[Math.floor(Math.random() * uy.length)];
+  }
+  for (let i = 0; i < 6; i++) { const q = yap(ad[Math.floor(Math.random() * ad.length)]); if (q) return q; }
+  return null;
+}
+function soruSec(turler, metinler, kez, k) {
   let son = null;
-  const liste = [].concat(metinler).filter(Boolean);
+  const liste = [].concat(metinler).filter(Boolean), gecerli = function (q) { return !k || bilgiTamam(q, k); };
   for (let m = 0; m < liste.length; m++) {
     for (let i = 0; i < (kez || 12); i++) {
       const q = soruUret(turler[Math.floor(Math.random() * turler.length)], Math.floor(Math.random() * 1e9) + 1);
+      if (!gecerli(q)) continue;
       son = q;
       if (ogretildiMi(q, liste[m])) return q;
     }
   }
+  if (!son && k) son = bilgiSoruUret(k, null, liste[0]);
+  for (let i = 0; i < 400 && !son; i++) {
+    const q = soruUret(turler[Math.floor(Math.random() * turler.length)], Math.floor(Math.random() * 1e9) + 1);
+    if (gecerli(q)) son = q;
+  }
   return son || soruUret(turler[0], Math.floor(Math.random() * 1e9) + 1);
 }
-/* ---- otomatik "Özet ve örnekler" bölümü ----
-   Konunun soru üreteçlerinden farklı açıklamalar toplanır ve test öncesinde tek tek anlatılır.
-   Böylece testte sorulan her ayrıntı derste en az bir kez anlatılmış olur. */
-function sOzet(b, turler, baslik) {
+/* ---- sahneler ---- */
+function bilgiKartlar(b, baslik, olgular) {
   return { b: b, kur: function (S) {
-    const bs = sBaslik(S, baslik || 'Özet ve örnekler'), gorulen = {}, satirlar = [];
-    for (let i = 0; i < 160 && satirlar.length < 6; i++) {
-      let q = null;
-      try { q = soruUret(turler[i % turler.length], Math.floor(Math.random() * 1e9) + 1); } catch (e) { q = null; }
-      const w = q && q.why ? String(q.why).trim() : '';
-      if (w && !gorulen[w] && w.length >= 12 && w.length <= 150) { gorulen[w] = 1; satirlar.push(w); }
-    }
-    if (!satirlar.length) { S.adim('Öğrendiklerimizi birlikte hatırlayalım.', 'Özet', function () { gir(bs); }); return; }
-    const n = satirlar.length, ara = n >= 5 ? 7 : 8, band = 352 - SK_UST;   /* başlığın altı ile tuvalin altı arası */
-    const h = Math.max(26, Math.min(n <= 3 ? 58 : n === 4 ? 50 : 42, (band - (n - 1) * ara) / n));
-    const satir = h >= 40 ? 2 : 1, boy = Math.min(17, Math.max(13, Math.round(h * (satir === 2 ? 0.40 : 0.44))));
-    const top = n * h + (n - 1) * ara, y0 = SK_UST + (band - top) / 2 + h / 2;
-    const kutular = satirlar.map(function (t, i) { return sKutu(S, 320, y0 + i * (h + ara), 584, h, RENK_SIRA[i % 6], t, boy, satir); });
-    S.adim('Şimdi bu bölümde öğrendiklerimizi örneklerle birlikte hatırlayalım.', 'Özet ve örnekler', function () { gir(bs); });
-    satirlar.forEach(function (t, i) { S.adim(t, t, function () { gir(kutular[i], 520); }); });
+    const ad = [];
+    olgular.forEach(function (w) { ad.push([w, bilgiKisalt(w, 130), w]); });
+    return sKart(b, baslik, ad).kur(S);
   } };
 }
-function konu(k) {
-  /* her konuya, test öncesi anlatımı derinleştiren bir özet bölümü eklenir */
-  if (k.ozet !== false && k.sahneler && k.sahneler.length && k.bolumler && k.turler && k.turler.length) {
-    const yeniB = k.bolumler.length;
-    k.bolumler = k.bolumler.concat(['Özet ve örnekler']);
-    if (k.bolumTur) k.bolumTur = k.bolumTur.concat([k.turler]);
-    k.sahneler = k.sahneler.concat([sOzet(yeniB, k.turler)]);
+/* Birlikte çözelim: bir örnek soru, seçenekler, doğru cevap ve nedeni */
+function ornekKartlar(b, baslik, q) {
+  return { b: b, kur: function (S) {
+    const soru = bilgiAnahtar(q.ses || q.q).replace(/<[^>]*>/g, ''), sec = q.opts.map(function (o) { return bilgiAnahtar(o).replace(/<[^>]*>/g, ''); }), dogru = sec[q.ans], nedeni = bilgiAnahtar(q.why);
+    const ad = [
+      ['Örnek soru: ' + soru, 'Soru: ' + bilgiKisalt(soru, 120), soru],
+      ['Seçenekler şunlar: ' + sec.join('; ') + '.', 'Seçenekler: ' + sec.join(' · '), 'Seçenekler: ' + sec.join(' · ')],
+      ['Doğru cevap: ' + dogru + '.', 'Doğru cevap: ' + dogru, 'Doğru cevap: ' + dogru],
+      ['Çünkü ' + nedeni.charAt(0).toLocaleLowerCase('tr') + nedeni.slice(1), 'Neden? ' + bilgiKisalt(nedeni, 120), nedeni]
+    ];
+    return sKart(b, baslik, ad).kur(S);
+  } };
+}
+/* aynı dersin sırası: önce ünite, sonra konu sırası (konular listesindeki sıra) */
+function konuSirasi(k) {
+  return dersKonulari(k.sinif, k.ders).slice().sort(function (a, b) { return konuBirimi(a) - konuBirimi(b); });
+}
+function koprukartlari(k, orj, bolumBas) {
+  const l = konuSirasi(k), i = l.indexOf(k), onceki = i > 0 ? l[i - 1] : null, sonraki = i >= 0 && i < l.length - 1 ? l[i + 1] : null;
+  return { onceki: onceki, sonraki: sonraki, ilk: i <= 0 };
+}
+function konuGiris(k, orj) {
+  return { b: 0, soruYok: true, kur: function (S) {
+    const kp = koprukartlari(k), adlar = orj.filter(function (x) { return x && !/^Özet/.test(x); });
+    const ad = [['Merhaba! Bugün “' + k.ad + '” konusunu öğreneceğiz.', 'Bugünkü konu: ' + k.ad, 'Bugünkü konu: ' + k.ad]];
+    if (kp.onceki && kp.onceki.ders === k.ders) ad.push(['Geçen konuda “' + kp.onceki.ad + '” konusunu öğrenmiştik. Şimdi onun üzerine yeni bilgiler ekleyeceğiz.', 'Önceki konu: ' + bilgiKisalt(kp.onceki.ad, 70), 'Önceki konu: ' + kp.onceki.ad]);
+    else ad.push(['Bu dersin yeni bir konusuna başlıyoruz. Önceki bilgilerini de hatırlayarak ilerleyeceğiz.', 'Yeni bir konuya başlıyoruz', 'Yeni bir konuya başlıyoruz']);
+    if (adlar.length) ad.push(['Bu konuda şu başlıkları göreceğiz: ' + adlar.join(', ') + '.', 'Başlıklar: ' + adlar.join(' · '), 'Başlıklar: ' + adlar.join(' · ')]);
+    ad.push(['Önce anlatımı izleyeceksin, sonra bilgileri tek tek gözden geçireceğiz. Hazırsan başlayalım!', null, 'Hazırsan başlayalım!']);
+    return sKart(0, 'Hatırlayalım ve hedefler', ad).kur(S);
+  } };
+}
+function konuOzet(k, b, orj) {
+  return { b: b, kur: function (S) {
+    const kp = koprukartlari(k), adlar = orj.filter(function (x) { return x && !/^Özet/.test(x); });
+    const ad = [['Şimdi “' + k.ad + '” konusunu özetleyelim.', null, 'Konu özeti']];
+    if (adlar.length) ad.push(['Bu konuda şunları öğrendik: ' + adlar.join(', ') + '.', 'Öğrendiklerimiz: ' + adlar.join(' · '), 'Öğrendiklerimiz: ' + adlar.join(' · ')]);
+    ad.push(['Şimdi “Sen dene” ve “Test” adımlarıyla öğrendiklerini pekiştirebilirsin.', 'Sıradaki adım: Sen dene ve Test', 'Sıradaki adım: Sen dene ve Test']);
+    if (kp.sonraki && kp.sonraki.ders === k.ders) ad.push(['Sıradaki konumuz: “' + kp.sonraki.ad + '”.', 'Sıradaki konu: ' + bilgiKisalt(kp.sonraki.ad, 70), 'Sıradaki konu: ' + kp.sonraki.ad]);
+    else ad.push(['Bu dersin son konusunu tamamladın. Tebrikler!', 'Dersin son konusu', 'Bu dersin son konusunu tamamladın. Tebrikler!']);
+    return sKart(b, 'Özet ve sıradaki konu', ad).kur(S);
+  } };
+}
+/* Konu ilk açıldığında çerçeve sahnelerini kurar (envanter dolu olduğu için yüklemede değil açılışta) */
+function konuHazirla(k) {
+  if (!k || k.__hazir || !k.__cerceve) return k;
+  bankaUygula(k);
+  k.__hazir = true;
+  const orj = k.bolumler.slice(), orjSahne = k.sahneler.slice(), turler = k.turler;
+  let env; try { env = bilgiEnvanter(k); } catch (e) { return k; }
+  /* 0. bölüm: hatırlayalım ve hedefler; özgün bölümler bir kayar */
+  const kaydirilmis = orjSahne.map(function (s) { return Object.assign({}, s, { b: s.b + 1 }); });
+  const bolumler = ['Hatırlayalım ve hedefler'].concat(orj), bolumTur = [turler].concat(k.bolumTur || orj.map(function () { return turler; }));
+  const sahneler = [konuGiris(k, orj)].concat(kaydirilmis);
+  /* özgün ilk sahnenin "Merhaba!" selamı giriş sahnesinde söylendi: yinelenmesin */
+  if (kaydirilmis[0] && kaydirilmis[0].kur) {
+    const kur0 = kaydirilmis[0].kur;
+    kaydirilmis[0].kur = function (S) {
+      const adim0 = S.adim; let ilk = true;
+      S.adim = function (say, alt, fn, ara) {
+        if (ilk) { ilk = false; const t = function (x) { return x === undefined || x === null ? x : String(x).replace(/^Merhaba[!,.]?\s*/, ''); }; say = t(say) || 'Şimdi başlayalım.'; if (alt) alt = t(alt) || say; }
+        return adim0.call(this, say, alt, fn, ara);
+      };
+      return kur0.call(this, S);
+    };
   }
-  /* etkinliği verilmemiş konular için: konunun kendi soru türlerinden 3 soruluk alıştırma */
+  const bolumSoru = {};
+  /* ayrıntılı anlatım (elle yazılmış ek içerik) */
+  const ek = typeof ANLATIM_EK === 'object' && ANLATIM_EK ? ANLATIM_EK[k.id] : null;
+  if (ek && ek.length) {
+    const b = bolumler.length; bolumler.push('Ayrıntılı anlatım'); bolumTur.push(turler);
+    for (let i = 0; i < ek.length; i += 4) sahneler.push(bilgiKartlarEk(b, 'Ayrıntılı anlatım', ek.slice(i, i + 4)));
+  }
+  /* bilgi turu: olgular sayfa sayfa, her 3 sayfada bir bölüm sonu sorusu */
+  const olgular = env.olgular.map(function (o) { return o.w; });
+  if (olgular.length) {
+    const sayfa = []; for (let i = 0; i < olgular.length; i += BIL_SAYFA) sayfa.push(olgular.slice(i, i + BIL_SAYFA));
+    const nB = Math.ceil(sayfa.length / BIL_BOLUM_SAYFA);
+    for (let j = 0; j < nB; j++) {
+      const b = bolumler.length, ps = sayfa.slice(j * BIL_BOLUM_SAYFA, (j + 1) * BIL_BOLUM_SAYFA), tum = [].concat.apply([], ps);
+      bolumler.push('Bilgi turu' + (nB > 1 ? ' ' + (j + 1) + '/' + nB : '')); bolumTur.push(turler);
+      const w = {}; tum.forEach(function (x) { w[x] = 1; }); bolumSoru[b] = { whys: w };
+      ps.forEach(function (p, i) { sahneler.push(bilgiKartlar(b, 'Bilgi turu' + (nB > 1 ? ' (' + (j + 1) + '/' + nB + ')' : ''), p)); });
+    }
+  }
+  /* birlikte çözelim: beceri türlerinden örnek sorular */
+  const ornekler = [];
+  turler.forEach(function (t) { const x = env.tur[t]; if (x && x.beceri && x.ornek.length && ornekler.length < 4) ornekler.push(x.ornek[0]); });
+  if (ornekler.length) {
+    const b = bolumler.length; bolumler.push('Birlikte çözelim'); bolumTur.push(turler);
+    ornekler.forEach(function (q) { sahneler.push(ornekKartlar(b, 'Birlikte çözelim', q)); });
+  }
+  /* özet ve sıradaki konu */
+  const bOz = bolumler.length; bolumler.push('Özet ve sıradaki konu'); bolumTur.push(turler);
+  sahneler.push(konuOzet(k, bOz, orj));
+  k.bolumler = bolumler; k.bolumTur = bolumTur; k.sahneler = sahneler; k.bolumSoru = bolumSoru; k.orjBolum = orj.length + 1; delete k.__ogr;
+  const ozel = k.__ozelSoru ? k.soru : null;                        /* elle yazılmış bölüm soruları (özgün bölüm numaralarıyla) */
+  k.soru = function (b) {
+    if (ozel && b >= 1 && b <= orj.length) {
+      let q0 = null;
+      for (let i = 0; i < 40; i++) { const q = ozel.call(k, b - 1); if (!q0) q0 = q; if (bilgiTamam(q, k)) return q; }
+      return q0;
+    }
+    const bs = k.bolumSoru[b];
+    if (bs && bs.whys) {
+      const q = bilgiSoruUret(k, bs.whys);
+      if (q) return q;
+    }
+    const l = (k.bolumTur && k.bolumTur[b]) || turler, og = ogretilen(k);
+    return soruSec(l, [og.b[b] || '', og.hep], 12, k);
+  };
+  return k;
+}
+function bilgiKartlarEk(b, baslik, ogeler) {
+  return { b: b, kur: function (S) {
+    return sKart(b, baslik, ogeler.map(function (o) { const t = Array.isArray(o) ? o : [o, o]; return [t[0], bilgiKisalt(t[1] || t[0], 130), t[0]]; })).kur(S);
+  } };
+}
+const ANLATIM_EK = {};            /* konu kimliği → [anlatım cümlesi | [anlatım, kutu yazısı], ...] (icerik/zz_anlatim*.js dosyalarında doldurulur) */
+/* DERSLER.push ile elle kaydedilmiş konular da çerçeveye alınır (özgün bölüm soruları korunur) */
+function cerceveIsaretle(k) {
+  if (!k || k.__cerceve || k.sinav || k.ozet === false) return;
+  if (k.sahneler && k.sahneler.length && k.bolumler && k.turler && k.turler.length) { k.__cerceve = true; if (k.soru) k.__ozelSoru = true; }
+}
+function konu(k) {
+  /* her konuya, açılışta çerçeve sahneleri (hatırlayalım, bilgi turu, birlikte çözelim, özet) eklenir */
+  if (k.ozet !== false && k.sahneler && k.sahneler.length && k.bolumler && k.turler && k.turler.length) k.__cerceve = true;
+  /* etkinliği verilmemiş konular için: konunun kendi soru türlerinden 3 soruluk alıştırma (yalnız anlatılan bilgiden) */
   if (!k.dene && k.turler && k.turler.length) {
     k.dene = DeneSecim(function (r) {
-      let og = '';
-      try { og = (typeof ogretilen === 'function') ? ogretilen(k).hep : ''; } catch (e) { og = ''; }
       const out = [], gor = {}; let guard = 0;
-      while (out.length < 3 && guard++ < 400) {
+      while (out.length < 3 && guard++ < 600) {
         const t = k.turler[r.int(0, k.turler.length - 1)];
         let q = null;
         try { q = soruUret(t, r.int(1, 2000000000)); } catch (e) { q = null; }
         if (!q || !q.opts || !q.opts.length) continue;
         const key = q.q + '|' + (q.gk || '');
         if (gor[key]) continue;
-        if (og && guard < 200 && typeof ogretildiMi === 'function' && !ogretildiMi(q, og)) continue;
+        if (!bilgiTamam(q, k)) continue;
         gor[key] = 1;
         out.push({ yonerge: 'Doğru seçeneği bul.', soru: q.q, secenekler: q.opts, dogru: q.ans,
           uzun: q.uzun, ipucu: q.why || 'Tekrar düşün ve başka bir seçeneği dene.', tebrik: ['Doğru!', 'Harika!', 'Çok iyi!'][out.length] });
@@ -108,8 +385,9 @@ function konu(k) {
   }
   if (!k.soru) k.soru = function (b) {
     const l = (k.bolumTur && k.bolumTur[b]) || k.turler, og = ogretilen(k);
-    return soruSec(l, [og.b[b] || '', og.hep], 12);
+    return soruSec(l, [og.b[b] || '', og.hep], 12, k);
   };
+  else k.__ozelSoru = true;
   DERSLER.push(k); return k;
 }
 
@@ -536,6 +814,26 @@ function soruEs(ad, cikti, ciftler, soru, neden) {
 function soruListe(ad, cikti, liste) {
   turEkle(ad, cikti, function (r) { const x = r.pick(liste), s = secenekKur(r, x[1], x[2]); return { q: x[0], gk: 'sl|' + ad + '|' + x[1], opts: s.opts, ans: s.ans, why: x[3] }; });
 }
+/* Konuya özgü bilgi bankası: bankaEkle(konuId, kazanım, [[soru, doğru, [yanlışlar], açıklama], ...], tutulacakTürler?)
+   Açıklama, konunun öğrettiği bilgidir: "Bilgi turu" sahnesinde okunur ve sorunun gerekçesi olarak gösterilir.
+   Böylece banka soruları tanım gereği anlatılmış bilgiye dayanır. Soru türü konuya özgüdür ('bk_' + konu). */
+const BILGI_BANKA = {}, BANKA_SIRA = {};
+function bankaEkle(id, cikti, liste, tut) {
+  const tur = 'bk_' + id;
+  soruListe(tur, cikti, liste);
+  BANKA_SIRA[tur] = liste.map(function (x) { return bilgiAnahtar(x[3]); });
+  BILGI_BANKA[id] = { tur: tur, tut: tut || null };
+}
+function bankaUygula(k) {
+  const b = k && BILGI_BANKA[k.id];
+  if (!b || k.__banka) return k;
+  k.__banka = true;
+  const sade = function (l) { return (l || []).filter(function (t) { return !b.tut || b.tut.indexOf(t) >= 0; }); };
+  k.turler = [b.tur].concat(sade(k.turler));
+  if (k.bolumTur) k.bolumTur = k.bolumTur.map(function (l) { return [b.tur].concat(sade(l)); });
+  return k;
+}
+function bankaHepsi() { DERSLER.forEach(bankaUygula); }
 /* Sayı cevaplı soru: dogru sayı, yakin çeldiriciler; alt ve üst sınır dışındakiler atılır */
 function sayiSecenek(r, dogru, adaylar, alt, ust) {
   const gor = {}, out = []; gor[dogru] = 1; alt = alt === undefined ? 0 : alt; ust = ust === undefined ? 100000 : ust;

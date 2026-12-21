@@ -151,11 +151,11 @@ const IngOyun = {
   },
   oku: function (k) {
     const kelime = k[1], tr = k[2];
-    if (Ses.dilVar && Ses.dilVar('en')) {                            /* çocuklar için yavaş ve net: kelime iki kez okunur */
+    if (Ses.dilVar && Ses.dilVar('en', kelime)) {                  /* çocuklar için yavaş ve net: kelime iki kez okunur */
       Ses.soyleDil(kelime, 'en', function () { setTimeout(function () { Ses.soyleDil(kelime, 'en', null, 0.55); }, 420); }, 0.6);
       return;
     }
-    Ses.soyle(k[3] && k[3] !== kelime ? kelime + '. Okunuşu: ' + k[3] + '.' : kelime, null, this.kar());
+    Ses.soyle(tr + '.', null, this.kar());                           /* İngilizce sözcük ve okunuşu Türkçe sese verilmez */
     return tr;
   },
   cevap: function (secilen) {
@@ -182,7 +182,7 @@ const IngOyun = {
     if (dogru) { s.puan += 10; s.dogru++; OyunSes.kisa('io-ok', [[523, .1], [659, .1], [784, .14]]); }
     else { s.yanlis.push(c); OyunSes.kisa('io-no', [[300, .14, .26], [200, .2, .24]], 'sawtooth'); }
     $('#io-alt').innerHTML = '<p class="io-ipucu ' + (dogru ? 'ok' : 'no') + '"><b>' + (dogru ? '✓ Doğru!' : '✕ Doğrusu:') + '</b> ' + dogruC + ' — ' + c[1] + '</p>';
-    if (Ses.dilVar && Ses.dilVar('en')) Ses.soyleDil(dogruC, 'en', null, 0.62); else Ses.soyle(c[1], null, this.kar());
+    if (Ses.dilVar && Ses.dilVar('en', dogruC)) Ses.soyleDil(dogruC, 'en', null, 0.62); else Ses.soyle(c[1], null, this.kar());
     const self = this;
     setTimeout(function () { s.i++; self.soru(); }, dogru ? 1400 : 2600);
   },

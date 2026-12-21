@@ -264,7 +264,7 @@ const EgOyun = {
       '<div class="eo-sepetler">' + eoKaristir(g).map(function (x) {
         return '<button class="eo-sepet" data-eo-sepet="' + esc(x.ad) + '">🧺<b>' + esc(x.ad) + '</b><i>' + esc(x.tr) + '</i></button>';
       }).join('') + '</div></div>';
-    if (Ses.dilVar && Ses.dilVar('en')) Ses.soyleDil(kelime, 'en', null, 0.6);
+    if (Ses.dilVar && Ses.dilVar('en', kelime)) Ses.soyleDil(kelime, 'en', null, 0.6);
     this.tiklaSepet = function (ad) { self.cevap(ad === dogruG.ad, kelime + ' → ' + dogruG.ad + ' (' + dogruG.tr + ')', dogruG.ad); };
   },
   tikla: function (e) {

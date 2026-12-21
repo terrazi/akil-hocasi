@@ -216,6 +216,19 @@ public class TtsBridge implements TextToSpeech.OnInitListener {
         } catch (Throwable ignored) {
             // liste alınamazsa boş döner
         }
+        // Bazı motorlar ses listesi bildirmez ama dili okuyabilir: dil kurulu görünüyorsa tek bir varsayılan ses sayılır
+        try {
+            if (out.length() == 0 && ready && tts != null && lang != null && lang.length() > 0) {
+                int d = tts.isLanguageAvailable(new Locale(lang));
+                if (d == TextToSpeech.LANG_AVAILABLE || d == TextToSpeech.LANG_COUNTRY_AVAILABLE || d == TextToSpeech.LANG_COUNTRY_VAR_AVAILABLE) {
+                    JSONObject o = new JSONObject();
+                    o.put("name", lang + "-varsayilan");
+                    out.put(o);
+                }
+            }
+        } catch (Throwable ignored) {
+            // dil sorgulanamazsa liste boş kalır
+        }
         return out.toString();
     }
 

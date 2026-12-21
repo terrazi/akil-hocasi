@@ -407,7 +407,7 @@ const Sz = {
   okuEn: function (w) {
     Ses.sus();
     const self = this;
-    if (!Ses.dilVar('en')) {
+    if (!Ses.dilVar('en', w)) {
       if (!this.uyari) { this.uyari = true; const n = $('#sz-not'); if (n) { n.hidden = false; n.textContent = 'Bu tablette İngilizce ses yüklü değil. Ayarlar > Diller bölümünden İngilizce sesi yüklersen İngilizce kelimeleri de okuyabilirim.'; } }
       const v = SzVeri.bolum(this.bk), t = (v.t[this.kartI >= 0 ? this.kartI : this.secili] || [])[0];
       if (t) Ses.soyle(this.bk === 'szet' ? t[1] : w, null, Ayar.kar(this.bk));

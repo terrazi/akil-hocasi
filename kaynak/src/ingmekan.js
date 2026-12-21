@@ -295,13 +295,13 @@ const IngMekan = {
   },
   soyle: function (w) {                                               /* önce İngilizce, sonra Türkçe */
     const tr = imkTr(w);
-    if (Ses.dilVar && Ses.dilVar('en')) { const self = this; Ses.soyleDil(w, 'en', function () { Ses.soyle(tr, null, self.kar()); }, 0.6); }
-    else Ses.soyle(w + '. Türkçesi: ' + tr + '.', null, this.kar());
+    if (Ses.dilVar && Ses.dilVar('en', w)) { const self = this; Ses.soyleDil(w, 'en', function () { Ses.soyle(tr, null, self.kar()); }, 0.6); }
+    else Ses.soyle(tr + '.', null, this.kar());                       /* İngilizce ses ve kayıt yok: İngilizce sözcük Türkçe sese verilmez, yalnız Türkçesi söylenir */
   },
   tanit: function () {
     const s = this.st, m = s.m, self = this;
     this.yaz('<div class="imk-tanit"><p class="imk-tr">' + m.mt + '</p><p class="imk-ing">' + m.me + '</p></div>');
-    Ses.soyle(m.mt, function () { if (Ses.dilVar && Ses.dilVar('en')) Ses.soyleDil(m.me, 'en', null, 0.78); }, this.kar());
+    Ses.soyle(m.mt, function () { if (Ses.dilVar && Ses.dilVar('en', m.me)) Ses.soyleDil(m.me, 'en', null, 0.78); }, this.kar());
   },
   tamamla: function () {
     const s = this.st, k = Kayit.al(); k.imk = k.imk || {}; k.imk[s.m.id] = k.imk[s.m.id] || {};
@@ -325,8 +325,8 @@ const IngMekan = {
   okuGorev: function () {
     const s = this.st, w = s.kip === 'bul' ? s.liste[s.i] : (s.liste[s.i] || {}).w;
     if (!w) return;
-    if (Ses.dilVar && Ses.dilVar('en')) Ses.soyleDil('Find the ' + w, 'en', null, 0.65);
-    else Ses.soyle(w + ' nerede?', null, this.kar());
+    if (Ses.dilVar && Ses.dilVar('en', 'Find the ' + w)) Ses.soyleDil('Find the ' + w, 'en', null, 0.65);
+    else Ses.soyle('Ekrandaki nesneyi bul.', null, this.kar());      /* İngilizce sözcük Türkçe sese verilmez */
   },
   bulCevap: function (w) {
     const s = this.st, dogru = s.liste[s.i];
@@ -372,7 +372,7 @@ const IngMekan = {
     }
     this.yaz(h);
     if (q.t === 'kelime-resim') this.okuGorev();
-    else if (Ses.dilVar && Ses.dilVar('en')) Ses.soyleDil(q.w, 'en', null, 0.6);
+    else if (Ses.dilVar && Ses.dilVar('en', q.w)) Ses.soyleDil(q.w, 'en', null, 0.6);
   },
   testCevap: function (c) {
     const s = this.st, q = s.liste[s.i], dogru = c === q.w;

@@ -128,6 +128,7 @@ function arParcala(t) {                                               /* [{ar:bo
 const ING_SOZ = {};       /* 'good morning' → ['gud morning'] (anahtar: küçük harf, tek boşluk, düz kesme, noktalamasız) */
 const ING_CUMLE = {};     /* 'how are you' → true */
 const ING_KELIME = {};    /* tek sözcüğün okunuşu: 'what' → 'vat' */
+const ING_KLIP = {};      /* uygulamaya gömülü İngilizce kayıtlar: 'good morning' → 12 (ingses/12.mp3); icerik/zz_ingklip.js doldurur */
 const ING_ET = ['\uE000', '\uE001'];   /* açıkça İngilizce işaretlenen parça (ingEtiket) */
 function ingAnahtar(s) { return String(s).toLowerCase().replace(/[\u2018\u2019`\u00B4]/g, "'").replace(/[.!?,;:"\u201C\u201D\u00AB\u00BB]/g, ' ').replace(/\s+/g, ' ').trim(); }
 function ingEtiket(s) { return ING_ET[0] + s + ING_ET[1]; }
@@ -158,10 +159,54 @@ function ingOkunusYap(t) {
     return w;
   });
 }
-/* "Doğru cevap: …" cümlesinde cevap İngilizce sözcükse açıkça İngilizce işaretlenir (okunuş seçeneklerinde Türkçe kalır) */
+/* "Doğru cevap: …" cümlesinde cevap İngilizce sözcükse açıkça İngilizce işaretlenir.
+   "… nasıl okunur?" sorusunun seçenekleri okunuş yazısıdır (gud nayt): okunuş yazısı sese verilmez, İngilizce kelimenin kendisi söylenir. */
 function cevapSes(q) {
   const c = String(q.opts[q.ans]), soru = String(q.ses || q.q);
-  return ingBaglam() && ING_SOZ[ingAnahtar(c)] && /kelimesinin İngilizcesi hangisidir|biçiminde okunan kelime hangisidir|DEĞİLDİR/.test(soru) ? ingEtiket(c) : c;
+  if (!ingBaglam()) return c;
+  if (ING_SOZ[ingAnahtar(c)] && /kelimesinin İngilizcesi hangisidir|biçiminde okunan kelime hangisidir|DEĞİLDİR/.test(soru)) return ingEtiket(c);
+  if (/nasıl okunur/.test(soru)) {
+    const m = soru.match(/["\u201C\u00AB]([^"\u201D\u00BB]{1,60})["\u201D\u00BB]/);
+    if (m && ingKaynakMi(ingAnahtar(m[1]))) return ingEtiket(m[1]);
+    return 'ekrandaki okunuş';
+  }
+  if (ingKaynakMi(ingAnahtar(c))) return ingEtiket(c);                   /* İngilizce sözcük ya da cümle olan cevap */
+  return c;
+}
+/* İngilizce dersinde okunuş yazıları (gud nayt, helo …) yalnız ekranda görünür, SESE VERİLMEZ: Türkçe sesle okununca hem bozuk hem komik çıkıyordu.
+   Konuşma metninde okunuş yazısı olan kalıplar İngilizce kelimenin kendisine (ingEtiket) çevrilir; İngilizce parçayı İngilizce ses ya da uygulamadaki kayıt okur. */
+function ingOkunusSil(t) {
+  let s = String(t);
+  const T0 = '["\u201C\u00AB]', T1 = '["\u201D\u00BB]';
+  /* good night kelimesi "gud nayt" biçiminde okunur ve "iyi geceler" demektir.  →  good night kelimesi iyi geceler demektir. */
+  s = s.replace(new RegExp('(?<![A-Za-z\u00E7\u011F\u0131\u00F6\u015F\u00FC\u00C7\u011E\u0130\u00D6\u015E\u00DC\u00E2\u00EE\u00FB])(?:' + T0 + ')?([A-Za-z\u2019\'][A-Za-z\u2019\' .?!-]{0,50}?)(?:' + T1 + ')?\\s+(kelimesi|sözcüğü|cümlesi)\\s+' + T0 + '[^"\u201D\u00BB]{1,60}' + T1 +
+    '\\s+(?:biçiminde\\s+)?okunur(?:\\s+ve\\s+' + T0 + '([^"\u201D\u00BB]{1,80})' + T1 + '\\s+demektir)?', 'g'), function (m, w, ek, anlam) {
+    /* "bu hello kelimesi": Türkçe ön sözcükler (bu, bir…) dışarıda kalır; İngilizce parça kayıtlı en uzun sondaki sözcük öbeğidir */
+    const kel = String(w).replace(/[.?!\s]+$/, '').split(/\s+/);
+    let n = 0;
+    for (let k = Math.min(5, kel.length); k >= 1 && !n; k--) { const aday = ingAnahtar(kel.slice(kel.length - k).join(' ')); if (ingKaynakMi(aday) || (k === 1 && ING_KELIME[aday])) n = k; }
+    if (!n) n = 1;
+    const on = kel.slice(0, kel.length - n).join(' ');
+    return (on ? on + ' ' : '') + ingEtiket(kel.slice(kel.length - n).join(' ')) + ' ' + ek + (anlam ? ' ' + anlam + ' demektir' : ' böyle okunur');
+  });
+  /* "hello" okunuşu helo, anlamı merhaba.  →  hello, anlamı merhaba. */
+  s = s.replace(new RegExp(T0 + '([^"\u201D\u00BB]{1,60})' + T1 + '\\s+okunuşu\\s+[^,.]{1,60},\\s*anlamı', 'g'), function (m, w) { return ingEtiket(w) + ', anlamı'; });
+  /* “My Family: Ailem” (konu adı: İngilizce başlık + Türkçesi): İngilizce başlık İngilizce okunur, Türkçesi Türkçe */
+  s = s.replace(/\u201C([A-Za-z\u2019' ,&?!-]{2,50}):\s*([^\u201D:]{1,60})\u201D/g, function (m, en, tr) { return '\u201C' + ingEtiket(en.trim()) + ', ' + tr + '\u201D'; });
+  /* "gud morning" biçiminde okunan kelime hangisidir?  →  ekrandaki okunuşa uygun kelime hangisidir? (okunuşu söylemek cevabı verir) */
+  s = s.replace(new RegExp(T0 + '[^"\u201D\u00BB]{1,60}' + T1 + '\\s+biçiminde okunan kelime', 'g'), 'ekrandaki okunuşa uygun kelime');
+  return s;
+}
+/* İngilizce parçadan sonra gelen "= anne" ya da önceki "anne = " bağlaçları söze çevrilir */
+function ingEsitlikSoz(parcalar) {
+  parcalar.forEach(function (p, i) {
+    if (p.en) return;
+    let t = String(p.t);
+    if (i > 0 && parcalar[i - 1].en) t = t.replace(/^\s*=\s*/, ', Türkçesi ');
+    if (i + 1 < parcalar.length && parcalar[i + 1].en) t = t.replace(/\s*=\s*$/, ', İngilizcesi ');
+    p.t = t.replace(/\s=\s/g, ' eşittir ');
+  });
+  return parcalar;
 }
 function ingBaglam() { try { return typeof D !== 'undefined' && !!D && D.ders === 'ing'; } catch (e) { return false; } }
 const ING_ISLEV = ['the', 'is', 'are', 'am', 'you', 'your', 'my', 'this', 'that', 'what', 'where', 'who', 'how', 'can', 'do', 'does', 'have', 'has', 'we', 'they', 'he', 'she', 'it', 'i', 'let', 'let\'s', 'don\'t', 'not', 'please'];
@@ -234,6 +279,12 @@ const AR_AYET = {};       /* 'melikin nâs' → 'مَلِكِ النَّاسِ' 
 function arAnahtar(s) { return String(s).toLocaleLowerCase('tr').replace(/[\u2018\u2019`\u00B4]/g, "'").replace(/[.!?,;:"\u201C\u201D\u00AB\u00BB()\-]/g, ' ').replace(/\s+/g, ' ').trim(); }
 function arAyetKayit(ar, oku) { const k = arAnahtar(oku); if (k.length >= 6 && ar) AR_AYET[k] = String(ar).trim(); }
 function arBaglam() { try { return typeof D !== 'undefined' && !!D && D.ders === 'kur'; } catch (e) { return false; } }
+/* Metinde Arap harfi de varsa Latin okunuş yine de Arapça yazıya çevrilir (yalnız Arap harfi olmayan parçalarda): Latin âyet okunuşunu Türkçe ses "Türkçe ağzıyla" okurdu */
+function arLatinCevirHepsi(t) {
+  const s = String(t);
+  if (!arVar(s)) return arLatinCevir(s);
+  return arParcala(s).map(function (p) { return p.ar ? p.t : arLatinCevir(p.t); }).join('');
+}
 function arLatinCevir(t) {
   const s = String(t);
   if (arVar(s) || !Object.keys(AR_AYET).length) return s;             /* yazıda zaten Arap harfi varsa Latin okunuş açıklamadır, değişmez */
@@ -317,6 +368,7 @@ const Ses = (function () {
   }
   function konus(metin, ses, perde, hiz, bitince) {
     const id = ++sira;
+    klipDur();
     if (yerel) {
       try { sonBitince = bitince || null; yerel.speak(kesirSes(metin), ses ? ses.id : '', String(hiz), String(perde), String(id)); return true; } catch (e) { sonBitince = null; return false; }
     }
@@ -335,10 +387,43 @@ const Ses = (function () {
     if (!sy) return [];
     try { return sy.getVoices().filter(function (x) { return new RegExp('^' + dil, 'i').test(x.lang); }); } catch (e) { return []; }
   }
+  /* Uygulamaya gömülü İngilizce kayıtlar (ingses/NNN.mp3, kural tabanlı eSpeak NG ile üretilmiş): cihazda İngilizce ses yoksa kullanılır.
+     Metin bütün olarak kayıtlıysa o çalınır; değilse bütün sözcükleri kayıtlıysa sözcük sözcük art arda çalınır; yoksa SESSİZ kalınır
+     (İngilizce metin hiçbir zaman Türkçe sese verilmez). */
+  let klipCalan = null;
+  function klipDur() { if (klipCalan) { const a = klipCalan; klipCalan = null; try { a.onended = a.onerror = null; a.pause(); } catch (e) { /* yoksay */ } } }
+  function klipListe(metin) {
+    const k = ingAnahtar(metin);
+    if (!k || !ING_KLIP) return null;
+    if (ING_KLIP[k] !== undefined) return [ING_KLIP[k]];
+    const w = k.split(' '), l = [];
+    for (let i = 0; i < w.length; i++) { const n = ING_KLIP[w[i]]; if (n === undefined) return null; l.push(n); }
+    return l.length ? l : null;
+  }
+  function klipVarMi() { return typeof Audio !== 'undefined' && !!ING_KLIP && Object.keys(ING_KLIP).length > 0; }
+  function klipCal(liste, bitince, id) {
+    let i = 0;
+    const sonraki = function () {
+      if (id !== sira) return;                                          /* araya başka konuşma girdi */
+      if (i >= liste.length) { klipCalan = null; Canli.konus(0); if (bitince) bitince(); return; }
+      let bitti = false;
+      const a = klipCalan = new Audio('ingses/' + liste[i++] + '.mp3');
+      const git = function () { if (bitti) return; bitti = true; if (klipCalan === a) setTimeout(sonraki, liste.length > 1 ? 90 : 0); };
+      a.onended = git; a.onerror = git;
+      try { const p = a.play(); if (p && p.catch) p.catch(git); } catch (e) { git(); }
+    };
+    Canli.konus(liste.length * 900 + 3000);
+    sonraki();
+    return true;
+  }
   function konusDil(metin, dil, bitince, hiz) {
     const id = ++sira, ls = dilSesleri(dil);
     const h = hiz || 0.9;                                            /* kelime öğretiminde daha yavaş okunur */
-    if (!ls.length) return false;
+    klipDur();
+    if (!ls.length) {
+      if (dil === 'en') { const l = klipListe(metin); if (l) return klipCal(l, bitince, id); }
+      return false;
+    }
     if (yerel) {
       try { sonBitince = bitince || null; yerel.speakLang(metin, dil, String(h), '1', String(id)); return true; } catch (e) { sonBitince = null; return false; }
     }
@@ -351,7 +436,7 @@ const Ses = (function () {
     } catch (e) { return false; }
   }
   /* Dil dil ayrılmış parçaları art arda okur: Türkçe parça Türkçe sesle, İngilizce ve Arapça parça kendi sesiyle.
-     Cihazda o dilin sesi çalışmazsa parçanın Türkçe okunuşu söylenir (ham yabancı yazı Türkçe sese verilmez). */
+     İngilizce parçanın sesi cihazda yoksa gömülü kayıt çalınır, o da yoksa parça atlanır (okunuş yazısı Türkçe sese verilmez). */
   function cokDilli(parcalar, k, bitince, uzunluk) {
     let i = 0, oldu = false;
     const ilerle = function () {
@@ -364,8 +449,7 @@ const Ses = (function () {
         basarili = konusDil(metinP, 'ar', ilerle, 0.68);
         if (!basarili) { const tr = arOkunus(metinP); basarili = tr ? konus(tr, sec(k), ton(k), k.hiz, ilerle) : false; }
       } else if (p.dil === 'en') {
-        basarili = konusDil(metinP, 'en', ilerle, metinP.indexOf(' ') < 0 ? 0.65 : 0.75);
-        if (!basarili) { const tr = p.ok || ingOkunusYap(metinP); basarili = tr ? konus(tr, sec(k), ton(k), k.hiz, ilerle) : false; }
+        basarili = konusDil(metinP, 'en', ilerle, metinP.indexOf(' ') < 0 ? 0.65 : 0.75);     /* İngilizce ses → gömülü kayıt → sessiz; Türkçe sese ASLA verilmez */
       } else basarili = konus(metinP, sec(k), ton(k), k.hiz, ilerle);
       if (!basarili) ilerle();
     };
@@ -397,17 +481,15 @@ const Ses = (function () {
       if (!(sy || yerel) || !st.sesAcik) { ++sira; return false; }
       const k = krBul(kar || st.kar);
       metin = String(metin);
-      const arSes = dilSesleri('ar').length > 0, enSes = dilSesleri('en').length > 0;
+      const arSes = dilSesleri('ar').length > 0;
       /* Arapça dersinde Latin harfli âyet okunuşu, Arapça yazısı kayıtlıysa Arapça sesle okunsun */
-      if (arSes && arBaglam()) metin = arLatinCevir(metin);
+      if (arSes && arBaglam()) metin = arLatinCevirHepsi(metin);
       /* İngilizce dersinde (ve açıkça işaretlenen yerlerde) İngilizce sözcük ve cümleler ayrılır */
       let ingParca = null;
       if (ingBaglam() || metin.indexOf(ING_ET[0]) >= 0) {
+        if (ingBaglam()) metin = ingOkunusSil(metin);                /* okunuş yazıları (gud nayt) sese verilmez */
         const pp = ingParcala(metin);
-        if (pp.some(function (x) { return x.en; })) {
-          if (enSes) ingParca = pp;
-          else metin = ingMetinTr(pp);                               /* İngilizce ses yok: Türkçe okunuş söylenir, ham İngilizce Türkçe sese gitmez */
-        }
+        if (pp.some(function (x) { return x.en; })) ingParca = ingEsitlikSoz(pp);   /* İngilizce parça: İngilizce ses ya da gömülü kayıt; Türkçe sese verilmez */
       }
       metin = metin.replace(/[\uE000\uE001]/g, '');
       if (arVar(metin) || ingParca) {                                /* birden çok dil: parça parça oku */
@@ -436,10 +518,12 @@ const Ses = (function () {
       return ok;
     },
     /* dil: 'en' gibi. Cihazda o dilin sesi yoksa false döner (sayfa yazıyı gösterir, ses çıkmaz). */
-    dilVar: function (dil) { return dilSesleri(dil).length > 0; },
+    /* İngilizce için cihaz sesi YA DA gömülü kayıt yeterli; metin verilirse o metnin kaydı da aranır (sözlükte binlerce kelime var, hepsi kayıtlı değil) */
+    dilVar: function (dil, metin) { return dilSesleri(dil).length > 0 || (dil === 'en' && klipVarMi() && (metin === undefined || !!klipListe(metin))); },
+    klipVar: function (metin) { return klipVarMi() && (metin === undefined || !!klipListe(metin)); },
     /* Üç dilin ses durumu: uygulama Türkçe anlatım, İngilizce kelime ve Arapça okuma için ayrı ses kullanır. */
     dilDurum: function () {
-      return { tr: sesler.length, en: dilSesleri('en').length, ar: dilSesleri('ar').length };
+      return { tr: sesler.length, en: dilSesleri('en').length, ar: dilSesleri('ar').length, enKlip: klipVarMi() };
     },
     /* Cihazın seslendirme ayarlarını açar: yönetici eksik dili oradan kurar. Tarayıcıda çalışmaz. */
     ayarAc: function (indir) {
@@ -456,7 +540,7 @@ const Ses = (function () {
       if (ok) Canli.konus(String(metin).length * 150 + 4000);
       return ok;
     },
-    sus: function () { sira++; sonBitince = null; Canli.konus(0); try { if (yerel) yerel.stop(); else if (sy) sy.cancel(); } catch (e) { /* yoksay */ } }
+    sus: function () { sira++; sonBitince = null; klipDur(); Canli.konus(0); try { if (yerel) yerel.stop(); else if (sy) sy.cancel(); } catch (e) { /* yoksay */ } }
   };
 })();
 
@@ -907,12 +991,13 @@ function dillerCiz() {
   const d = Ses.dilDurum ? Ses.dilDurum() : { tr: 0, en: 0, ar: 0 };
   const eksik = DIL_BILGI.filter(function (x) { return !d[x.k]; });
   kutu.innerHTML = DIL_BILGI.map(function (x) {
-    const n = d[x.k] || 0;
+    const n = d[x.k] || 0, klip = x.k === 'en' && !n && d.enKlip;
     return '<div class="dil-satir"><div class="dil-ad"><b>' + x.ad + '</b><span>' + x.ne + '</span></div>' +
-      '<div class="dil-durum ' + (n ? 'var' : 'yok') + '">' + (n ? '\u2713 kurulu' + (n > 1 ? ' (' + n + ' ses)' : '') : '\u2715 kurulu değil') + '</div></div>';
+      '<div class="dil-durum ' + (n || klip ? 'var' : 'yok') + '">' + (n ? '\u2713 kurulu' + (n > 1 ? ' (' + n + ' ses)' : '') : klip ? '\u2713 uygulamadaki kayıtlar' : '\u2715 kurulu değil') + '</div></div>';
   }).join('') +
   (eksik.length
     ? '<p class="not">' + eksik.map(function (x) { return x.ad; }).join(' ve ') + ' sesi cihazda yok. ' +
+      (eksik.some(function (x) { return x.k === 'en'; }) && d.enKlip ? 'İngilizce sözcük ve cümleler uygulamanın içindeki kısa kayıtlarla okunur (yapay, robotik bir ses; Türkçe sese hiç okutulmaz). Daha doğal ses için cihazın İngilizce sesini yükleyebilirsiniz. ' : '') +
       (Ses.ayarVar && Ses.ayarVar()
         ? 'Aşağıdaki düğmeyle cihazın seslendirme ayarlarını açın; "Dil yükle" (ya da "Ses verilerini yükle") bölümünden eksik dili indirin. İndirdikten sonra bu sayfaya dönüp <b>Yeniden denetle</b>ye dokunun.'
         : 'Tablette Ayarlar \u2192 Erişilebilirlik \u2192 Metin okuma bölümünden eksik dili indirebilirsiniz.') + '</p>' +
@@ -969,6 +1054,7 @@ function adimSec(a) {
 /* Konu açılır: dersin karakteri yöneticinin atadığı karakterdir; çalışma süresi bu derse yazılır */
 function dersAc(id) {
   D = typeof id === 'string' ? dersBul(id) : id; if (!D) return;
+  try { if (!D.sinav && typeof konuHazirla === 'function') { cerceveIsaretle(D); konuHazirla(D); } } catch (e) { /* çerçeve kurulamazsa özgün konu açılır */ }
   st.kar = Ayar.kar(D.ders); Sure.ders = D.ders; Sure.dokun();
   const b = (birimAdlari(D.sinif, D.ders) || [])[konuBirimi(D)] || '';
   $('#d-baslik').innerHTML = esc(D.ad) + '<small>' + esc([D.sinif + '. sınıf ' + DERS_AD[D.ders], b.replace(/:.*$/, ''), (D.cikti || '').replace(/ · /g, ', ')].filter(Boolean).join(' · ')) + '</small>';
@@ -999,13 +1085,13 @@ function dilNotu() {
   const el = $('#iz-ses-not2'); if (!el) return;
   let dil = '', ad = '';
   if (Ses.var && st.sesAcik && Ses.turkce() && !Ses.engelli() && D) {
-    if (D.ders === 'ing' && !Ses.dilVar('en')) { dil = 'en'; ad = 'İngilizce'; }
+    if (D.ders === 'ing' && !Ses.dilDurum().en) { dil = 'en'; ad = 'İngilizce'; }
     else if (D.ders === 'kur' && !Ses.dilVar('ar')) { dil = 'ar'; ad = 'Arapça'; }
   }
   el.hidden = !dil;
   if (!dil) { el.innerHTML = ''; return; }
-  el.innerHTML = 'Bu tablette ' + ad + ' ses yüklü değil. ' + (dil === 'en' ? 'İngilizce sözcük ve cümleler Türkçe okunuşla söylenir; ' : 'Arapça yazılar Türkçe sesle okunmaz, yalnız Türkçe okunuşları söylenir; ') +
-    'doğru telaffuz için ' + ad + ' ses verisini yükleyin.' + (Ses.ayarVar && Ses.ayarVar() ? ' <button class="btn kucuk go" data-dil-yukle="1">Ses yükleme ekranını aç</button>' : ' Ayarlar → Erişilebilirlik → Metin okuma bölümünden ' + ad + ' dilini indirebilirsiniz.');
+  el.innerHTML = 'Bu tablette ' + ad + ' ses yüklü değil. ' + (dil === 'en' ? (Ses.dilDurum().enKlip ? 'İngilizce sözcük ve cümleler uygulamanın içindeki kısa kayıtlarla okunur (yapay, robotik bir ses); ' : 'İngilizce sözcük ve cümleler sesli okunamaz, yalnız yazıyla gösterilir; ') : 'Arapça yazılar Türkçe sesle okunmaz, yalnız Türkçe okunuşları söylenir; ') +
+    'daha doğal telaffuz için ' + ad + ' ses verisini yükleyin.' + (Ses.ayarVar && Ses.ayarVar() ? ' <button class="btn kucuk go" data-dil-yukle="1">Ses yükleme ekranını aç</button>' : ' Ayarlar → Erişilebilirlik → Metin okuma bölümünden ' + ad + ' dilini indirebilirsiniz.');
 }
 const Oy = {
   i: 0, k: 0, S: null, oynuyor: false, soru: null, bek: 0, zaman: 0,
@@ -1057,7 +1143,7 @@ const Oy = {
     const self = this, s = D.sahneler[this.i], sonraki = D.sahneler[this.i + 1];
     this.oynuyor = false; this.dugme();
     this.zaman = setTimeout(function () {
-      if (!sonraki || sonraki.b !== s.b) self.soruSor(s.b);
+      if (!sonraki || (sonraki.b !== s.b && !s.soruYok)) self.soruSor(s.b);
       else { self.sahne(self.i + 1); self.oynat(); }
     }, 900 / (window.__hiz || 1));
   },

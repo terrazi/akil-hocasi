@@ -411,15 +411,20 @@ function soruUret(tur, seed) { const q = TURLER[tur](Rast(seed)); q.tur = tur; q
 /* Konu testi: her türden en az bir soru, toplam n soru; aynı soru metni yinelenmez */
 function testUret(seed, n, turler) {
   const r = Rast(seed), sira = r.shuffle(turler || TUR_ADLARI), out = [], gor = {};
-  /* konu testi: önce o konuda anlatılanlardan sor (ünite ve ara sınavlarda süzgeç yok) */
-  let ogr = '';
-  try { if (typeof D !== 'undefined' && D && D.sahneler && D.sahneler.length && !D.sinav && typeof ogretilen === 'function') ogr = ogretilen(D).hep; } catch (e) { ogr = ''; }
+  /* konu testi: yalnız o konuda anlatılan bilgiden sor; ünite ve ara sınavda ilgili konularda anlatılan bilgilerin birleşiminden */
+  let sin = null, kn = null;
+  try { if (typeof D !== 'undefined' && D) { if (D.sinav && D.sinav.konular) sin = D.sinav.konular; else if (D.sahneler && D.sahneler.length && !D.sinav) kn = D; } } catch (e) { sin = kn = null; }
+  const uygun = function (q) { try { if (sin) return bilgiTamamSinav(q, sin); if (kn) return bilgiTamam(q, kn); } catch (e) { /* süzgeçsiz */ } return true; };
   let i = 0, guard = 0;
-  while (out.length < n && guard++ < 900) {
+  while (out.length < n && guard++ < 1500) {
     const q = soruUret(sira[i % sira.length], r.int(1, 2000000000));
     const key = q.q + '|' + (q.blok ? q.blok.y + '' + q.blok.o + q.blok.b : '') + '|' + (q.gk || '');
-    const uygun = !ogr || guard > 420 || (typeof ogretildiMi === 'function' && ogretildiMi(q, ogr));
-    if (!gor[key] && uygun) { gor[key] = 1; out.push(q); i++; }
+    if (!gor[key] && uygun(q)) { gor[key] = 1; out.push(q); i++; }
+  }
+  /* havuz küçükse aynı bilgiyi yeni seçenek dizilişiyle yeniden sor (anlatılmamış bilgiye hiç inme) */
+  for (let g = 0; out.length < n && g < 1500; g++) {
+    const q = soruUret(sira[g % sira.length], r.int(1, 2000000000));
+    if (uygun(q)) out.push(q);
   }
   return out;
 }
