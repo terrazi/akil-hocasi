@@ -59,7 +59,7 @@ ingKonu({ id: 'i4-11-2', sinif: 4, birim: 10, ad: 'Furniture: Ev eşyaları', ci
   ikili: ['Oturma odasında', 'Mutfakta'],
   ikiliAdim: [
     ['Eşyaları bulundukları odaya göre ayıralım.', null, null, 'Oturma odası / mutfak'],
-    ['"sofa" (soufa) koltuk demektir.', 0, 'soufa'],
+    ['"sofa" (soufa) koltuk demektir.', 0, 'sofa'],
     ['"fridge" (fric) buzdolabı demektir.', 1, 'fridge'],
     ['"television" (telivijın) televizyon demektir.', 0, 'television'],
     ['"oven" (avın) fırın demektir.', 1, 'oven'],

@@ -701,3 +701,29 @@ Kullanıcı: "konular üstünkörü geçiliyor; tüm müfredat içeriği daha te
 7) Öğrenilen: yeni konu eklerken (a) soruDY id'leri benzersiz olmalı (tek betik kapsamı), (b) '▢' ve ' ÷ ' kuralı, (c) Kiril benzeri harf yok
    (grep -nP '[\x{0400}-\x{04FF}]'), (d) müfredat bilgisi mutlaka resmî kaynaktan (acikders.ankara.edu.tr 2018 Fen/Sosyal listeleri, mufredat.meb.gov.tr Türkçe Maarif PDF).
 8) Teslim: node build.js → tools_cerceve_tum.py (0 kötü soru) → tools_mufredat_dene.py → regresyon → kaynak/ kopyası → TEK push (her push yeni sürüm üretir!) → APK doğrula (<400 MiB).
+
+22.12.2026 (gece) — EKSİKLERİN TAMAMLANMASI (v1.0.32)
+Kullanıcı: "Eksikleri en mükemmel şekilde tamamla" (v1.0.31 teslimindeki raporda belirtilen eksikler: Türkçe 3/4, Kur'an 3/4, İngilizce 3/4).
+1) Türkçe 3 (Maarif): t3-9-4..11 (y_tur3b.js; 8 konu: bağlama ögeleri, pekiştirmeli sözcükler, yay ayraç/eğik çizgi/üç nokta, çevrim içi mesaj, dinleme ve okuma yeri,
+   nazik katılmama, zaman ifadeleri, istek-şikâyet-öneri). Türkçe 4: t4-9-7..19 (y_tur4b.js, y_tur4c.js; 13 konu). KONU_SIRA['3|tur'] 61, ['4|tur'] 69.
+2) Kur'an 4: k4-14-1..9 (y_kur4.js, y_kur4b.js): elif-lâm takısı (güneş/ay harfleri), med çeşitleri, dik üstün, sûre başı harfler (hurûf-ı mukattaa), Sübhâneke,
+   Ettehiyyâtü, Rabbenâ âtinâ, İbrahim Sûresi'nden iki dua, Salavatlar. NOT: MEB haftalık ders çizelgesinde Kur'an-ı Kerim seçmeli dersi yalnızca 5-8. sınıflarda
+   görünür; 3/4. sınıf için resmî program YOKTUR. En yakın resmî çerçeve olarak 5. sınıf Maarif programı (mufredat.meb.gov.tr, kk58) kullanıldı. Dua metinleri/anlamları
+   k4_namaz.js NAMAZ_DUA ve Diyanet meali verisiyle uyumlu. KONU_SIRA['4|kur'] 67 konu. 3. sınıfa yeni konu eklenmedi (3|kur 57 konu, 5.1/5.2 düzeyini zaten kapsıyor).
+3) İngilizce 3/4: MEB TYMM İngilizce sayfaları yalnızca tema adlarını gösterir (kazanım/işlev ayrıntısı alınamadı); konular ders kitaplarında yaygın temel yapılardan seçildi,
+   RESMÎ KAZANIM KODU TAŞIMAZ (cikti etiketi yalnızca tür: 'Yapı · Şekiller' vb.). Yeni konular (ingKonu şablonu + dile duyarlı ANLATIM_EK):
+   3. sınıf (src/icerik/y_ing3.js): i3-13-1 Shapes, i3-13-2 Opposites, i3-13-3 This and That, i3-13-4 In/On/Under.
+   4. sınıf (src/icerik/y_ing4.js): i4-13-1 Can/Can't, i4-13-2 Have/Has, i4-13-3 There is/There are, i4-13-4 Plural Nouns, i4-13-5 Question Words.
+   KONUŞMA GÜVENLİĞİ KURALI (yeni İngilizce anlatım yazarken): İngilizce metin yalnızca tırnak içinde yazılır ve KAYITLI olmalıdır — kelimeler "kelime" (okunuş)
+   biçiminde ve ingKayit/tablo ile kayıtlı, cümleler ingCumleKayit ile (ingYapiListe, ingEkKayit, ingAdimKayit yardımcıları y_ing3.js/y_ing4.js'te). Kayıtsız tırnak
+   içi İngilizce ("I", "she", "can't") Türkçe sese gider ve bozuk okunur: bu bir kez yaşandı, tools_dil_tarama.py tr,en ing ile taranıp düzeltildi.
+   Yeni ses kayıtları ARTIMLI üretildi: tools_ingses_ek.py (82 yeni mp3, numaralar 2127'den; eskiler değişmedi; assets/ingses/ ile zz_ingklip.js BİRLİKTE güncellenir).
+   Mevcut 101 İngilizce konunun ayrı ANLATIM_EK zenginleştirmesi YAPILMADI (kelime listesi konuları; her sözcük çerçevenin "Bilgi turu"nda tek tek anlatılıyor).
+   Küçük düzeltme: i4_4.js 'sofa' kutusu okunuş ('soufa') yerine sözcüğü ('sofa') gösteriyor (299 adımlık tarama: başka örnek yok).
+4) Seslendirme kesilme denetimi: tools_kesme_dene.py <senaryo tr,en | tr> <önek,...> — sahte konuşma motoru (60 ms/karakter ÷ hız), cümle bitmeden yenisi başlarsa ORTUSME,
+   iptal edilirse KESILDI kaydeder. (Zaman ölçeği önemli: konuşma süresi de hız oranında kısaltılmalı, yoksa sahte kesilme çıkar.)
+5) Toplam konu: 738 (699 + Türkçe 3: 8 + Türkçe 4: 13 + Kur'an 4: 9 + İngilizce: 9). Gruplar: 3|ing 55, 4|ing 55, 3|tur 61, 4|tur 69, 3|kur 57, 4|kur 67.
+6) Testler (v1.0.32 öncesi): tools_cerceve_tum.py 12 grupta kötü soru 0 / açılış hatası 0; tools_mufredat_dene.py hatalar []; tools_dil_dene.py 34/34; tools_arapca_dene.py []; tools_egoyun_dene.py
+   (yalnız ERR_FILE_NOT_FOUND = zararsız); tools_ekran_cakisma.py p/t/d/k 0 sorunlu konu / 738; tools_kabuk, boyama, nesne, sözlük, mekan_hepsi, mekan_foto, kuran_dinle t/p, kuran_ayet [];
+   tools_ingklip_dene.py geçti; tools_kesme_dene.py: İngilizce 110 konu 1539 sahne (kayıt senaryosu) + yeni İngilizce 9 konu 152 sahne (İngilizce sesli) + Kur'an dua/yeni Türkçe 382 sahne +
+   diğer derslerden 300 sahne: kesilme ya da örtüşme 0. GERÇEK CİHAZDA seslendirme denenmedi (testler sahte konuşma motoruyla).
