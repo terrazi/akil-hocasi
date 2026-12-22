@@ -64,8 +64,8 @@ const SB_YONETIM = [
 const SB_KURUM = [
   ['hastane', 'sağlık hizmeti verir', 'Hasta tedavi edilir.'],
   ['okul', 'eğitim hizmeti verir', 'Öğrenciler burada öğrenir.'],
-  ['itfaiye', 'yangına müdahale eder', '110 numaradan aranır.'],
-  ['emniyet', 'güvenliği sağlar', '155 numaradan aranır.'],
+  ['itfaiye', 'yangına müdahale eder', 'Yangında 112 aranır.'],
+  ['emniyet', 'güvenliği sağlar', 'Acil durumda 112 aranır.'],
   ['PTT', 'posta hizmeti verir', 'Mektup ve kargo gönderilir.'],
   ['belediye', 'şehir hizmetlerini yürütür', 'Çöp, su ve yol işlerine bakar.'],
   ['nüfus müdürlüğü', 'kimlik işlemlerini yapar', 'Kimlik kartı buradan alınır.'],
@@ -411,8 +411,8 @@ konu({ id: 's4-6-3', sinif: 4, ders: 'sos', birim: 5, ad: 'Kurumlar ve görevler
     ], ['Her kurumun ayrı bir görevi vardır.', 'Kurumlar']),
     sResim(1, 'Acil numaralar', [
       ['112 acil çağrı merkezidir.', '🚑', '112', 'Acil'],
-      ['110 itfaiyedir.', '🚒', '110', 'İtfaiye'],
-      ['155 polis imdattır.', '🚓', '155', 'Polis'],
+      ['Yangında 112 aranır, itfaiye gelir.', '🚒', '112', 'İtfaiye'],
+      ['Güvenlik gerektiğinde 112 aranır, polis gelir.', '🚓', '112', 'Polis'],
       ['Acil numaralar şaka için aranmaz.', '⚠️', 'Uyarı', 'Şaka yok']
     ], ['Acil durumda doğru numara aranır.', 'Acil numaralar']),
     sIki(2, 'Hangi kuruma gidilir?', 'Sağlık · güvenlik', 'Belge · posta', [

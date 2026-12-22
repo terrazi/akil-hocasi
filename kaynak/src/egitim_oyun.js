@@ -128,14 +128,15 @@ const EgOyun = {
       '<div class="orta"><button class="btn go" data-ms="yeniden">Yeniden oyna</button><button class="btn" data-ms="liste">Oyun listesi</button></div>');
     if (typeof Odul !== 'undefined' && Odul.ver && s.puan >= 70) Odul.ver('egitim');
   },
-  cevap: function (dogruMu, aciklama, dogruYazi) {
+  cevap: function (dogruMu, aciklama, dogruYazi, sonra) {
     const s = this.st; if (!s || s.kilit) return;
     s.kilit = true;
+    if (typeof sonra === 'function') { try { sonra(); } catch (e) { /* ses yoksa sessiz */ } }
     if (dogruMu) { s.puan += 10; s.dogru++; OyunSes.kisa('eo-ok', [[523, .09], [659, .09], [784, .14]]); }
     else { s.yanlis.push(dogruYazi); OyunSes.kisa('eo-no', [[300, .13, .26], [200, .18, .24]], 'sawtooth'); }
     Masa.ipucu('<span class="' + (dogruMu ? 'eo-iyi' : 'eo-kotu') + '">' + (dogruMu ? '✓ Doğru! ' : '✗ Doğrusu: ' + esc(dogruYazi) + '. ') + esc(aciklama || '') + '</span>');
     const self = this;
-    setTimeout(function () { s.kilit = false; s.i++; if (s.i >= s.n) self.bitti(); else self.soru(); }, 1150);
+    setTimeout(function () { s.kilit = false; s.i++; if (s.i >= s.n) self.bitti(); else self.soru(); }, typeof sonra === 'function' ? 2300 : 1150);
   },
   ust: function () {
     const s = this.st, o = EO_OYUN.filter(function (x) { return x.k === s.k; })[0] || {};
@@ -243,11 +244,17 @@ const EgOyun = {
     const yanlis = eoKaristir(l.filter(function (x) { return x[1] !== hedef[1]; })).slice(0, 3).map(function (x) { return x[1]; });
     const sec = eoKaristir([hedef[1]].concat(yanlis));
     const self = this;
-    Masa.ipucu(this.st.sev === 'kelime' ? 'Harekelere dikkat ederek oku.' : 'Hecenin harekesine bak.');
-    $('#ms-alan').innerHTML = '<div class="eo-sahne"><div class="eo-buyuk-ar"><span class="ko-ar">' + esc(hedef[0]) + '</span></div>' +
+    /* Soru sorulurken ekrandaki Arapça yazı SESLİ OKUNMAZ: okunuşunu söylemek cevabı vermek olur. Soru Türkçe sesle,
+       "ekranda gördüğünüz metnin doğru okunuşu" biçiminde sorulur; Arapça okunuş, cevap verildikten SONRA pekiştirme olarak duyulur. */
+    const soruMetni = 'Hangisi ekranda gördüğünüz metnin doğru okunuşudur?';
+    Masa.ipucu(soruMetni);
+    $('#ms-alan').innerHTML = '<div class="eo-sahne"><div class="eo-hedef">' + soruMetni + '</div><div class="eo-buyuk-ar"><span class="ko-ar">' + esc(hedef[0]) + '</span></div>' +
       '<div class="eo-secenek">' + sec.map(function (x) { return '<button class="btn" data-eo-hece="' + esc(x) + '">' + esc(x) + '</button>'; }).join('') + '</div></div>';
-    if (Ses.dilVar && Ses.dilVar('ar')) Ses.soyleDil(hedef[0], 'ar', null, 0.6);
-    this.tiklaHece = function (v) { self.cevap(v === hedef[1], hedef[2] || (hedef[0] + ' → ' + hedef[1]), hedef[1]); };
+    Ses.soyle(soruMetni, null, Ayar.kar('kur'));
+    this.tiklaHece = function (v) {
+      const arSesli = !!(Ses.dilVar && Ses.dilVar('ar'));
+      self.cevap(v === hedef[1], hedef[2] || (hedef[0] + ' → ' + hedef[1]), hedef[1], arSesli ? function () { Ses.soyleDil(hedef[0], 'ar', null, 0.6); } : null);   /* doğru okunuş, cevaptan sonra */
+    };
   },
   /* 5) Kategori Sepeti: İngilizce kelimeyi doğru gruba at */
   sepetSoru: function () {

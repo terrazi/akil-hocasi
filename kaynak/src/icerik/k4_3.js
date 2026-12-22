@@ -29,9 +29,9 @@ const K4_MAHREC = [
 ];
 const K4_VAKIF = [
   ['ۘ (mim)', 'Burada durulur, geçilmez.'],
-  ['ۚ (cim)', 'Durmak daha uygundur.'],
+  ['ۚ (cim)', 'Durmak da geçmek de câizdir.'],
   ['ۖ (sad-lam-ya)', 'Geçmek daha uygundur.'],
-  ['ۗ (kaf-lam-ya)', 'Durulmaz, geçilir.'],
+  ['ۗ (kaf-lam-ya)', 'Durmak daha uygundur.'],
   ['∴ ∴ (üç nokta)', 'İkisinden birinde durulur, ikisinde birden durulmaz.']
 ];
 const K4_BILGI = [

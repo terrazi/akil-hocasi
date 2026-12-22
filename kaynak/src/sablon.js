@@ -309,6 +309,10 @@ function konuHazirla(k) {
   if (ek && ek.length) {
     const b = bolumler.length; bolumler.push('Ayrıntılı anlatım'); bolumTur.push(turler);
     for (let i = 0; i < ek.length; i += 4) sahneler.push(bilgiKartlarEk(b, 'Ayrıntılı anlatım', ek.slice(i, i + 4)));
+    /* ek girdisi [anlatım, kutu, soru, doğru, [yanlışlar]] ise, o girdide anlatılan bilgiyi yoklayan bölüm sorusu olur */
+    const eks = [];
+    ek.forEach(function (e, i) { if (Array.isArray(e) && e.length >= 5 && e[2] && e[3] && e[4] && e[4].length >= 2) eks.push({ i: i, s: e[2], d: e[3], y: e[4], a: e[1] || e[0] }); });
+    if (eks.length) bolumSoru[b] = { ek: eks };
   }
   /* bilgi turu: olgular sayfa sayfa, her 3 sayfada bir bölüm sonu sorusu */
   const olgular = env.olgular.map(function (o) { return o.w; });
@@ -341,6 +345,11 @@ function konuHazirla(k) {
       return q0;
     }
     const bs = k.bolumSoru[b];
+    if (bs && bs.ek) {
+      const kay = bs.ek[Math.floor(Math.random() * bs.ek.length)], sec = [kay.d].concat(kay.y.slice(0, 3));
+      for (let i = sec.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); const t = sec[i]; sec[i] = sec[j]; sec[j] = t; }
+      return { q: kay.s, opts: sec, ans: sec.indexOf(kay.d), why: kay.a, gk: 'ek:' + k.id + ':' + kay.i };
+    }
     if (bs && bs.whys) {
       const q = bilgiSoruUret(k, bs.whys);
       if (q) return q;

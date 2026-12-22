@@ -680,3 +680,24 @@ ve zz_ingklip.js'yi BİRLİKTE güncelleyin). Arapça: Arap harfleri Türkçe se
 (AR_AYET) ve cihazda Arapça ses varsa Arapça sesle okunur (arLatinCevirHepsi). Arapça ses yoksa Latin okunuş Türkçe sesle okunur (Elif-Ba geleneği).
 TtsBridge.langVoices: motor ses listesi bildirmiyor ama dili okuyabiliyorsa tek varsayılan ses sayılır.
 Testler: tools_dil_dene.py (34), tools_ingklip_dene.py (kayıt oynatma), tools_dil_tarama.py + tools_dil_analiz.py (13.500 cümle tarama).
+
+22.12.2026 — "AYRINTILI ANLATIM" ZENGİNLEŞTİRMESİ + YENİ KONULAR (v1.0.31)
+Kullanıcı: "konular üstünkörü geçiliyor; tüm müfredat içeriği daha teferruatlı anlatılmalı; araya eksik konular girilmeli; konu sayısı sınırlı değil."
+1) ANLATIM_EK mekanizması: src/sablon.js ANLATIM_EK[konuId] → konuHazirla 'Ayrıntılı anlatım' bölümü (girişler string | [anlatım, kutu] |
+   [anlatım, kutu, soru, doğru, [3 yanlış]]; sorulu girişler bolumSoru 'ek' ile çıkar, gk 'ek:<id>:<i>'). İçerik: src/icerik/zz_anlatim_<ders><sınıf><a-e>.js
+   (Object.assign(ANLATIM_EK, {...})). Her konu ≈8 giriş, ≥3 soru; orijinal anlatımla ÇELİŞMEMELİ (tools_anlatim_dok.py → /tmp/anl_<s>_<d>.txt ile oku).
+   Zenginleştirilen gruplar: 3|hay, 3|fen, 4|fen, 4|sos, 3|tur, 4|tur, 3|kur, 4|kur, 3|mat, 4|mat (İngilizce ders anlatımları ZENGİNLEŞTİRİLMEDİ: İngilizce cümleler
+   Türkçe TTS ile okunacağından hatalı telaffuz riski; ayrı, dile duyarlı bir çalışma gerekir).
+2) YENİ KONULAR (toplam 61; hepsi y_*.js: soruDY + kKonu + ANLATIM_EK):
+   Fen 3: f3-9-1..9 (y_fen3.js) · Hayat Bilgisi 3: h3-9-1..11 (y_hay3.js) · Mat 4: m4-9-1..10 (y_mat4*.js) · Fen 4: f4-9-1..12 (y_fen4*.js; 2018 F.4.x kazanımları) ·
+   Sosyal 4: s4-9-1..10 (y_sos4*.js; 2017/2018 33 kazanım listesi) · Türkçe 4: t4-9-1..6 (y_tur4.js; Maarif T.K/T.Y/T.D çıktıları: görüşü gerekçeyle söyleme, benzetme ve
+   örneklendirme, ayrıntılı yönerge, istek-şikâyet-öneri, çevrim içi iletişim ve mahremiyet, bilginin doğruluğunu sorgulama) · Türkçe 3: t3-9-1..3 (y_tur3.js; akıcı okuma,
+   yazı planı/paragraf, hikâye yazma). Toplam konu: 699.
+3) SIRA: src/icerik/zz_zz_sira.js KONU_SIRA['sınıf|ders'] = ana sıra; yeni konular ilgili konunun yanına yerleştirildi (konuSirasi(k) bunu kullanır).
+4) EŞLEME: src/icerik/zz_yeni_harita.js haritaTamamla(harita, grup, ozel) — eşlemesiz konuyu aynı kaynak ünitenin çoğunluğuyla ya da ozel{} ile eşler;
+   tools_mufredat_dene.py → "hatalar: []" ve boş ünite yok. __ba test kancasına HARITA_O eklendi.
+5) Arapça soru düzeltmesi (egitim_oyun.js/app.js/kabuk.js/style.css): ekrandaki Arapça metin sorulurken okunan cevabı sızdırmasın diye "Hangisi ekranda gördüğünüz metnin doğru okunuşudur?" biçimi.
+6) Özgün içerik hataları düzeltildi: durak işaretleri, Atatürk sözü, acil numara (112), geri dönüşüm kutu renkleri, f4_9.js / s4_5.js / t4_5.js / k4_3.js.
+7) Öğrenilen: yeni konu eklerken (a) soruDY id'leri benzersiz olmalı (tek betik kapsamı), (b) '▢' ve ' ÷ ' kuralı, (c) Kiril benzeri harf yok
+   (grep -nP '[\x{0400}-\x{04FF}]'), (d) müfredat bilgisi mutlaka resmî kaynaktan (acikders.ankara.edu.tr 2018 Fen/Sosyal listeleri, mufredat.meb.gov.tr Türkçe Maarif PDF).
+8) Teslim: node build.js → tools_cerceve_tum.py (0 kötü soru) → tools_mufredat_dene.py → regresyon → kaynak/ kopyası → TEK push (her push yeni sürüm üretir!) → APK doğrula (<400 MiB).

@@ -100,7 +100,8 @@ kKonu('f4-6-4', 4, 'fen', 5, 'Geri dönüşüm ve atık yönetimi', 'F.4.6.3', [
     ['Atıkları türüne göre ayrı kutulara atarız.', 'Ayrıştırma'],
     ['Mavi kutu kâğıt içindir.', 'Mavi'],
     ['Yeşil kutu cam içindir.', 'Yeşil'],
-    ['Sarı kutu plastik ve metal içindir.', 'Sarı'],
+    ['Sarı kutu plastik içindir.', 'Sarı'],
+    ['Gri kutu metal içindir.', 'Gri'],
     ['Pil ve elektronik atıklar özel kutuya atılır.', 'Özel'],
   ], ['Doğru ayrıştırma dönüşümü kolaylaştırır.', 'Ayrıştırma']],
 ]);

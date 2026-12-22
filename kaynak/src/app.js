@@ -76,9 +76,34 @@ function arOkunus(parca) {                                            /* Arapça
    sorulurken Arapça parçanın yerine "ekrandaki harf / hece / kelime" denir — yazı zaten ekranda duruyor. */
 const AR_SONEK = { 'harfinin': 'harfin', 'harfi': 'harf', 'harfinde': 'harfte', 'hecesinin': 'hecenin', 'hecesi': 'hece',
   'kelimesinin': 'kelimenin', 'kelimesi': 'kelime', 'kelimesinde': 'kelimede', 'âyeti': 'âyet', 'ayeti': 'âyet', 'âyetinin': 'âyetin' };
+/* "Ekrandaki Arapça yazı nasıl okunur / adı nedir / anlamı nedir?" sorusu, sorulan şeyi söylemeden ve göstermeden değil,
+   "Hangisi ekranda gördüğünüz metnin doğru okunuşudur?" biçiminde sorulur; Arapça yazı sorunun altında büyük gösterilir,
+   SESLİ OKUNMAZ (okunuşunu söylemek cevabı vermek olur). Başka türlü sorular (fark, nokta, yazılış, adı verilmiş harf) değişmez. */
+function arSoruBicim(t) {
+  const s = String(t);
+  if (!arVar(s) || /[()]/.test(s)) return null;
+  const ar = s.match(new RegExp(AR_RE.source, 'g'));
+  if (!ar || ar.length !== 1) return null;
+  const tip = /nasıl okunur|okunuşu (nedir|hangisidir)/.test(s) ? 'okunuş' : /adı nedir/.test(s) ? 'ad' : /anlamı nedir/.test(s) ? 'anlam' : '';
+  if (!tip) return null;
+  if (/(arasındaki|noktası|yazılışı|örneği|hangi harf)/.test(s)) return null;
+  const yaz = ar[0], harekeli = /[\u064B-\u0652\u0670]/.test(yaz), sade = yaz.replace(/[\u064B-\u0652\u0670\s]/g, ''), cok = /[ \u00A0]/.test(yaz.trim());
+  let tur = /harf/.test(s) ? 'harf' : /kelime/.test(s) ? 'kelime' : /[âa]yet/.test(s) ? 'âyet' : /hece/.test(s) ? 'hece' : '';
+  if (!tur) tur = cok ? 'yazı' : (!harekeli ? (sade.length <= 1 ? 'harf' : 'kelime') : sade.length <= 2 ? 'hece' : 'kelime');
+  const ilgi = { 'harf': 'harfin', 'hece': 'hecenin', 'kelime': 'kelimenin', 'âyet': 'âyetin', 'yazı': 'metnin' }[tur];
+  const sifat = /^(Tenvinli|Şeddeli|Cezimli|Cezmli|Medli)\b/.exec(s.trim());
+  const son = { okunuş: 'okunuşudur', ad: 'adıdır', anlam: 'anlamıdır' }[tip];
+  return { s: 'Hangisi ekranda gördüğünüz ' + (sifat ? sifat[1].toLocaleLowerCase('tr') + ' ' : '') + ilgi + ' doğru ' + (tip === 'okunuş' ? 'okunuşu' : tip === 'ad' ? 'adı' : 'anlamı') + (tip === 'okunuş' ? 'dur' : 'dır') + '?', ar: yaz };
+}
+function arSoruHtml(q) {
+  const b = arSoruBicim(q.q); if (!b) return ksr(q.q);
+  const kisa = b.ar.replace(/[\u064B-\u0652\u0670\s]/g, '').length <= 7 && !/\s/.test(b.ar.trim());     /* harf, hece, kısa kelime: büyük punto */
+  return ksr(b.s) + '<span class="ars-ar' + (kisa ? ' buyuk' : '') + '">' + ksr(b.ar) + '</span>';
+}
 function arSoruSes(t) {
   let s = String(t);
   if (!arVar(s)) return s;
+  const nb = arSoruBicim(s); if (nb) return nb.s;
   const tirnakAc = '["\u00AB\u2018\u201C\u0027]?', tirnakKap = '["\u00BB\u2019\u201D\u0027]?';
   /* "... nedir: ب" gibi sonda duran yazı: tümden düşer, soru kendi başına anlaşılır */
   s = s.replace(new RegExp('\\s*[:\u2192]\\s*' + tirnakAc + '(?:' + AR_KELIME_RE + ')(?:[ \u00A0]+' + AR_KELIME_RE + ')*' + tirnakKap + '\\s*([.?!]?)\\s*$'),
@@ -97,6 +122,11 @@ function arSoruSes(t) {
   s = s.replace(/(\S+l[iıuü])\s+ekrandaki\s+(\S+)/g, function (m, sifat, tur) {   /* "Şeddeli ekrandaki hece" → "ekrandaki şeddeli hece" */
     return 'ekrandaki ' + sifat.toLocaleLowerCase('tr') + ' ' + tur;
   });
+  /* adı zaten soruda verilmiş harf/işaret: "ekrandaki harf (dad) harfi" yerine "dad harfi" */
+  s = s.replace(/ekrandaki (?:harf|hece|kelime|yazı) \(([^)]+)\) harfi/g, '$1 harfi')
+    .replace(/ekrandaki (harf|hece|kelime) ile ekrandaki (?:harf|hece|kelime) (?:harfleri|heceleri|kelimeleri)/g, 'ekrandaki iki $1')
+    .replace(/\s*\(ekrandaki (?:harf|hece|kelime|yazı)\)/g, '')
+    .replace(/işareti ekrandaki (?:harf|hece|kelime|yazı) \(([^)]+)\)/g, 'işareti $1');
   s = s.replace(/\s{2,}/g, ' ').replace(/\s+([,.!?;:])/g, '$1').trim();
   return s.charAt(0).toLocaleUpperCase('tr') + s.slice(1);
 }
@@ -1153,7 +1183,7 @@ const Oy = {
     if (q.metin) { $('#iz-sahne').style.display = 'none'; const ok = $('#iz-okuma'); ok.innerHTML = okumaHtml(q.metin, q.metinBaslik); ok.hidden = false; }    // okuma metni: sahnenin yerinde, okunaklı yazıyla
     else if (q.blok) { const svg = $('#iz-sahne'); while (svg.firstChild) svg.removeChild(svg.firstChild); const g = svgEl('svg', { x: 20, y: 14, width: 600, height: 332, preserveAspectRatio: 'xMidYMid meet' }, svg); bloklariCiz(g, q.blok); }
     else if (q.svg) { const svg = $('#iz-sahne'); while (svg.firstChild) svg.removeChild(svg.firstChild); const tmp = document.createElement('div'); tmp.innerHTML = q.svg; const ic = tmp.querySelector('svg'); if (ic) { ic.setAttribute('x', 70); ic.setAttribute('y', 20); ic.setAttribute('width', 500); ic.setAttribute('height', 320); ic.setAttribute('preserveAspectRatio', 'xMidYMid meet'); svg.appendChild(ic); } }
-    $('#iz-balon').innerHTML = '<small>' + kar.ad + ' soruyor</small>' + ksr(q.q);
+    $('#iz-balon').innerHTML = '<small>' + kar.ad + ' soruyor</small>' + arSoruHtml(q);
     Ses.soyle('Anladın mı? ' + arSoruSes(q.ses || q.q)); tepki($('#iz-anlatici')); $('#iz-anlatici').classList.add('soruyor');
     const kutu = $('#iz-secenek'); kutu.hidden = false; kutu.className = 'secenekler' + (seceneklerTek(q) ? ' tek' : '');
     kutu.innerHTML = q.opts.map(function (o, k) { return '<button data-o="' + k + '"' + (q.uzun ? ' class="uzun"' : '') + '>' + ksr(o) + '</button>'; }).join('');
@@ -1255,7 +1285,7 @@ const Test = {
   ciz: function () {
     const q = this.sorular[this.i], self = this, n = this.sorular.length;
     $('#ts-say').textContent = 'Soru ' + (this.i + 1) + ' / ' + n; $('#ts-ilerleme').style.width = (this.i / n * 100) + '%';
-    $('#ts-metin').innerHTML = ksr(q.q);
+    $('#ts-metin').innerHTML = arSoruHtml(q);
     const g = $('#ts-gorsel'); g.hidden = !(q.blok || q.svg || q.metin);
     if (q.blok) { g.innerHTML = '<svg viewBox="0 0 556 224" role="img" aria-label="Bloklarla gösterilen sayı"></svg>'; bloklariCiz(g.firstChild, q.blok); }
     else if (q.metin) g.innerHTML = okumaHtml(q.metin, q.metinBaslik);
@@ -1329,7 +1359,7 @@ $('#ts-sonuc').addEventListener('click', function (e) {
     Array.prototype.forEach.call($('#ts-sonuc').querySelectorAll('[data-dinle]'), function (b) { b.setAttribute('aria-pressed', 'false'); });
     if (acik) { Ses.sus(); return; }
     dn.setAttribute('aria-pressed', 'true');
-    const ok = Ses.soyle((q.ses || q.q) + ' Doğru cevap: ' + cevapSes(q) + '. ' + q.why, function () { dn.setAttribute('aria-pressed', 'false'); });
+    const ok = Ses.soyle(arSoruSes(q.ses || q.q) + ' Doğru cevap: ' + cevapSes(q) + '. ' + q.why, function () { dn.setAttribute('aria-pressed', 'false'); });
     if (!ok) dn.setAttribute('aria-pressed', 'false');
     return;
   }

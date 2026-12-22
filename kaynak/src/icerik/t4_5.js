@@ -17,8 +17,7 @@ const T4_ATA_SOZ = [
   ['Ne mutlu Türk\u2019üm diyene.', 'millî birlik', 'Birlikte yaşama bilincini anlatır.'],
   ['Öğretmenler! Yeni nesil sizin eseriniz olacaktır.', 'eğitim', 'Eğitimin önemini vurgular.'],
   ['Türk milletinin istidadı ve kesin kararı medeniyet yolunda durmadan yürümektir.', 'çağdaşlaşma', 'İlerlemeyi hedef gösterir.'],
-  ['Bir millet, sanattan ve sanatkârdan mahrumsa tam bir hayata sahip olamaz.', 'sanat', 'Sanatın değerini anlatır.'],
-  ['Vatan sevgisi, ruhları kurtaran en kuvvetli rüzgârdır.', 'vatan sevgisi', 'Vatan sevgisinin gücünü anlatır.']
+  ['Bir millet, sanattan ve sanatkârdan mahrumsa tam bir hayata sahip olamaz.', 'sanat', 'Sanatın değerini anlatır.']
 ];
 const T4_DUYU = [
   ['cıvıl cıvıl', 'işitme', 'Kuşların sesini anlatır.'],
@@ -126,8 +125,7 @@ konu({ id: 't4-2-3', sinif: 4, ders: 'tur', birim: 1, ad: "Atatürk'ün sözleri
       ['"Yurtta sulh, cihanda sulh."', 1, 'Barış'],
       ['"Öğretmenler! Yeni nesil sizin eseriniz olacaktır."', 0, 'Eğitim'],
       ['"Ne mutlu Türk\u2019üm diyene."', 1, 'Birlik'],
-      ['"Bir millet, sanattan mahrumsa tam bir hayata sahip olamaz."', 0, 'Sanat ve kültür'],
-      ['"Vatan sevgisi, ruhları kurtaran en kuvvetli rüzgârdır."', 1, 'Vatan sevgisi']
+      ['"Bir millet, sanattan mahrumsa tam bir hayata sahip olamaz."', 0, 'Sanat ve kültür']
     ], ['Sözleri konularına göre gruplayabiliriz.', 'Kendi cümlemizle'])
   ],
   dene: DeneEsle(function (r) {
