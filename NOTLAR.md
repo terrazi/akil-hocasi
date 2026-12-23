@@ -8,3 +8,4 @@ YEDEK: kullanıcı 23.12 18:18'de ONAYLADI → terrazi/akil-hocasi deposu, yaln�
 İLERLEME: ka_01-02 (9) + en_01-02 (9) + 2 örnek = 20/400 (23.12 19:00). Sırada ka_03/en_03. Yedek: bash betik/yedekle.sh "mesaj". Gürcüce seslendirme ~15-20 dk/grup sürer.
 İLERLEME: ka_01-03 (14) + en_01-03 (14) + 2 örnek = 30/400 (23.12 akşam). Sırada ka_04/en_04.
 İLERLEME: ka_01-04 (19) + en_01-04 (19) + 2 örnek = 40/400 (23.12 akşam). Sırada ka_05/en_05.
+İLERLEME: ka_01-05 (24) + en_01-05 (24) + 2 örnek = 50/400 (23.12 gece). Sırada ka_06/en_06.
