@@ -15,3 +15,4 @@ YARIŞMA (kullanıcı 23.12 21:27 önerdi, olumlu yanıtlandı): Gürcüce dersi
 İLERLEME: ka_01-08 (39) + en_01-08 (39) + 2 örnek = 80/400 (23.12 gece). Sırada ka_09/en_09.
 İLERLEME: ka_01-09 (44) + en_01-09 (44) + 2 örnek = 90/400 (23.12 gece). Sırada ka_10/en_10. Gürcücede B1 başladı (se-tren, is-ofis).
 İLERLEME: ka_01-10 (49) + en_01-10 (49) + 2 örnek = 100/400 (24.12 gece yarısı). Sırada ka_11/en_11.
+İLERLEME: ka_01-11 (54) + en_01-11 (54) + 2 örnek = 110/400 (24.12 gece). Sırada ka_12/en_12.
