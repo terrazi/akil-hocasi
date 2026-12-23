@@ -730,7 +730,7 @@ svg text{font-family:var(--f-display);font-weight:700}
 .pi-cizgi{position:absolute;left:0;right:0;bottom:0;height:4px;background:#FFD24A;pointer-events:none}
 
 /* ================= Sayı Yutan Yılan ================= */
-.yi-ornek{font-size:46px;text-align:center}.yi-ornek b{font-size:28px;color:#0A7A4F;margin-left:8px;vertical-align:middle}
+.yi-ornek{text-align:center}.yi-ornek-svg{display:block;width:min(100%,300px);height:auto;margin:0 auto}
 .yi-kap{margin:0 auto;display:flex;flex-direction:column;align-items:center;gap:8px}
 .yi-ust{display:flex;flex-wrap:wrap;gap:8px;align-items:stretch;justify-content:center;width:100%}
 .yi-ust>div{background:var(--paper);border-radius:14px;padding:5px 12px;text-align:center;box-shadow:0 3px 0 #C9D8F2;position:relative;min-width:76px}
@@ -741,16 +741,9 @@ svg text{font-family:var(--f-display);font-weight:700}
 @keyframes yi-yanip{50%{opacity:.35}}
 .yi-sure i{position:absolute;left:6px;right:6px;bottom:4px;height:4px;border-radius:3px;background:#1A4CB0;transition:width .9s linear}
 .yi-sure.az i{background:#B3245F}
-.yi-tahta{position:relative;border-radius:14px;background:repeating-linear-gradient(45deg,#EAF7E2 0 14px,#E2F2D8 14px 28px);box-shadow:inset 0 0 0 3px #A6DC8A;overflow:hidden;touch-action:none}
+.yi-tahta{position:relative;border-radius:16px;background:#C9E7B2;box-shadow:0 0 0 3px #7FBF6B,0 6px 0 3px #4E9A55,0 12px 22px rgba(30,80,40,.28);overflow:hidden;touch-action:none}.yi-tahta canvas{display:block}
 .yi-tahta.yandi{animation:yi-sars .4s}
 @keyframes yi-sars{25%{transform:translateX(-6px)}50%{transform:translateX(6px)}75%{transform:translateX(-3px)}}
-.yi-rakam{position:absolute;display:grid;place-items:center;font-family:var(--f-display);color:var(--kk);background:var(--kz);border-radius:50%;box-shadow:inset 0 0 0 2px var(--kk);animation:yi-zipla 1.6s ease-in-out infinite}
-@keyframes yi-zipla{50%{transform:scale(.86)}}
-.yi-halka{position:absolute;border-radius:36%;box-shadow:inset 0 0 0 2px rgba(255,255,255,.55);transition:left .12s linear,top .12s linear}
-.yi-halka.bas{border-radius:46%;box-shadow:inset 0 0 0 2px rgba(255,255,255,.8),0 0 0 2px #0A7A4F}
-.yi-goz{position:absolute;top:22%;width:24%;height:24%;border-radius:50%;background:#fff;box-shadow:inset 0 0 0 2px #22305A}
-.yi-goz.sol{left:16%}.yi-goz.sag{right:16%}
-.yi-dil{position:absolute;bottom:4%;left:44%;width:12%;height:22%;background:#E8486B;border-radius:2px}
 .yi-tuslar{display:flex;align-items:center;gap:10px;justify-content:center}
 .yi-tuslar>div{display:flex;flex-direction:column;gap:6px}
 .yi-tuslar button{width:58px;height:46px;border:0;border-radius:14px;background:var(--paper);box-shadow:0 4px 0 #C9D8F2;font-size:20px;color:var(--ink);cursor:pointer}
@@ -1225,12 +1218,6 @@ svg text{font-family:var(--f-display);font-weight:700}
 .yi-hiz b{min-width:22px;text-align:center;font-weight:800;color:#2f8f4e}
 .yi-hiz-ok{border:0;background:#e6f0ff;color:#17365d;font-size:19px;font-weight:800;width:32px;height:32px;border-radius:10px;cursor:pointer}
 .yi-aciklama{margin:4px auto 6px;max-width:560px;text-align:center;font-size:13px;line-height:1.45;color:#3c5a80}
-.yi-balon{position:absolute;display:grid;place-items:center;font-weight:800;pointer-events:none;animation:yi-ucus .7s ease-out forwards}
-.yi-balon.iyi{color:#1b7a3d}
-.yi-balon.kotu{color:#b3261e}
-@keyframes yi-ucus{0%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(-26px)}}
-.yi-ornek b.iyi{color:#C62828}
-.yi-ornek b.kotu{color:#1565C0}
 .yi-boy,.yi-toplam{display:flex;flex-direction:column;align-items:center}
 /* Piyano kurulum ekranı */
 .pi-kurulum{display:flex;flex-direction:column;gap:10px;margin:12px auto;max-width:520px;text-align:left}

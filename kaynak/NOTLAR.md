@@ -727,3 +727,21 @@ Kullanıcı: "Eksikleri en mükemmel şekilde tamamla" (v1.0.31 teslimindeki rap
    (yalnız ERR_FILE_NOT_FOUND = zararsız); tools_ekran_cakisma.py p/t/d/k 0 sorunlu konu / 738; tools_kabuk, boyama, nesne, sözlük, mekan_hepsi, mekan_foto, kuran_dinle t/p, kuran_ayet [];
    tools_ingklip_dene.py geçti; tools_kesme_dene.py: İngilizce 110 konu 1539 sahne (kayıt senaryosu) + yeni İngilizce 9 konu 152 sahne (İngilizce sesli) + Kur'an dua/yeni Türkçe 382 sahne +
    diğer derslerden 300 sahne: kesilme ya da örtüşme 0. GERÇEK CİHAZDA seslendirme denenmedi (testler sahte konuşma motoruyla).
+
+23.12.2026 — SÖZLÜK TEMİZLİĞİ + YILAN OYUNU YENİLEME (v1.0.33)
+Kullanıcı: (1) "Atasözleri arasında ilgisiz şeyler de eklenmiş. ÖRNEK: Ortak ölçülmez sayılar" (2) "Programda başka yerlerde de bu tip hatalar var mı? Tüm programı hatalar için didik didik kontrol et."
+(3) "Yılan oyununda yılanın görüntüsü çok ilkel, daha güzel bir oyuna dönüştür lütfen, görseli de iyi olsun".
+1) Atasözleri: veri/sozluk_ata.json 589 → 261 kayıt. Terimler ("ortak ölçülmez sayılar" vb.), dua/beddua, deyim ve kaba kayıtlar çıkarıldı; yalnızca gerçek atasözleri elle seçilen
+   dizin listesiyle tutuldu; eski yazımlar ("olmıyan"→"olmayan") düzeltildi. Eski liste: veri_yedek/ata_liste_eski.txt (repoya KOYULMAZ). Derslerdeki ATASOZU (t3_3b.js) ile birleşince arayüzde 303 madde.
+2) Diğer sözlükler: tools_sozluk_temizle.py, veri_yedek/ içindeki ORİJİNAL JSON'lardan veri/sozluk_{tr,imla,en,te,deyim}.json üretir (ata'ya dokunmaz). Çıkarılanlar: kaba/uygunsuz sözcük ve
+   anlamlar (VUL), domuz/pig/pork vb. (DOM, ENV), uygunsuz deyim konuları (DKOTU: ölüm, alkol, abdest vb.). Virgüllü anlamlarda yalnızca uygunsuz parça düşer ("eş, karı, avrat" → "eş, karı").
+   DEYİM: 5998 → 2050 (gerçek deyim: ≥3 sözcük ya da vücut-parçası+ek biçimli 2 sözcük; ZAYIF listesi sözcük sözcük anlamlıları eler). tr 14961, imla 79915, en 11986, te 11977 madde.
+   TUZAK: Python re.I Türkçe 'ı'yı 'i' sayar ("sıkış…" "sik" diye yakalanır) → tl() ile elle küçült, re.I KULLANMA.
+   NOT: 15 bin/80 bin maddelik listeler elle okunmadı; yalnızca desen tabanlı süzme yapıldı. Ders içeriği dökümünde (738 konu) kaba sözcük taraması: 0 bulgu.
+3) Yılan oyunu (src/yilan.js, yeniden yazıldı; mantık /* MANTIK-BAS */…/* MANTIK-SON */ arası DEĞİŞMEDİ): DOM yerine <canvas id="yi-cv"> + requestAnimationFrame.
+   Çimen zemin (damalı, çiçek/ot tutamları), Catmull-Rom ile pürüzsüz gövde (gölge, koyu kontur, zümrüt→limon degrade, baklava sırt deseni, kuyruk inceliği, yutulan topun şişkinliği),
+   baş (dönen, ağzı açılan, çatallı dilli, gözlü), parlak toplar (ışık, beyaz rakam, sıcak=+ altın rozet / soğuk=− koyu rozet, sallanma), yutma/kaçırma parçacıkları (+N/−N yazısı, halka, yıldız, duman),
+   duvara çarpınca kırmızı çerçeve vurgusu, giriş ekranında SVG önizleme (yiOnizleme). Kare başı interpolasyon: s.onceki + s.t0 + s.tickMs. dur() raf'ı iptal eder.
+   Sırt ışığı TEK şerit olarak çizilir (üst üste daireler halka izi bırakıyordu). Tahta boyutu: kare boyutu yerleştir()'de devicePixelRatio ile.
+   Testler: tools_yilan_dene.py (masaüstü 1280×800 + telefon 390×844@2x; HATALAR []), tools_yilan_resim.py (yüksek çözünürlüklü kare görüntüleri: shots/yilan_uzun.png, yilan_kare*.png).
+   Eski tools_yeni_oyun_dene.py'nin yılan bölümü ESKİ DOM'a bakar (hedef, .yi-rakam, .yi-halka) — kullanma.
