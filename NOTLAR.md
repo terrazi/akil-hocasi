@@ -5,3 +5,4 @@ Adam Asmaca var ama asılan figür yok (8 balon). Türkçe anlatım cihaz sesi (
 DİYALOG: 200 senaryo (diyalog/senaryo.txt) x 2 dil, kalıp ONAYLI. metin/<dil>_NN.txt + <dil>_sozluk.txt + <dil>_kalip.txt; denetle.py (0 eksik olmalı, >=18 replik, kişi sayısı tutmalı); sonra sesle.py.
 200. senaryo (kafede iş görüşmesi) en_01'de yazıldı; se-kafe'nin 4 kişilik "eski dostlar" senaryosu ayrıca yazılacak. İlk iki örnek (se-pazar ka, se-tren en) dveri.py'de.
 YEDEK: kullanıcı 23.12 18:18'de ONAYLADI → terrazi/akil-hocasi deposu, yalnız `dil-programi` dalı; kopya /home/claude/akil-hocasi. Her gruptan sonra yeni dosyaları kopyala, commit, push. Başka dala dokunma.
+İLERLEME: ka_01-02 (9) + en_01-02 (9) + 2 örnek = 20/400 (23.12 19:00). Sırada ka_03/en_03. Yedek: bash betik/yedekle.sh "mesaj". Gürcüce seslendirme ~15-20 dk/grup sürer.
