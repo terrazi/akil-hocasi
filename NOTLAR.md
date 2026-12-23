@@ -13,3 +13,4 @@ YEDEK: kullanıcı 23.12 18:18'de ONAYLADI → terrazi/akil-hocasi deposu, yaln�
 YARIŞMA (kullanıcı 23.12 21:27 önerdi, olumlu yanıtlandı): Gürcüce dersinde "Gürcistan'ı Tanıyor musun?", İngilizce dersinde "İngiltere'yi Tanıyor musun?"; 12 basamak, 4 şık, joker; soru hedef dilde + sesli + tıklayınca Türkçe; A1-A2 Türkçe açık, B1-B2 istenince, C1-C2 joker; ülke başına 500 soru, 5 zorluk, kaynaktan kontrol, değişken bilgi ve tartışmalı siyaset yok; iki kişilik mod. Kullanıcı "önce yarışma" demezse diyaloglardan sonra.
 İLERLEME: ka_01-07 (34) + en_01-07 (34) + 2 örnek = 70/400 (23.12 gece). Sırada ka_08/en_08.
 İLERLEME: ka_01-08 (39) + en_01-08 (39) + 2 örnek = 80/400 (23.12 gece). Sırada ka_09/en_09.
+İLERLEME: ka_01-09 (44) + en_01-09 (44) + 2 örnek = 90/400 (23.12 gece). Sırada ka_10/en_10. Gürcücede B1 başladı (se-tren, is-ofis).
