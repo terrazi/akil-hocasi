@@ -1,0 +1,6 @@
+# Dil programı (Gürcüce + İngilizce) — çalışma notu
+KURALLAR (kullanıcı): iki dil AYRI dersler; internetsiz; Android tablet/telefon, iPhone, Windows; tek teslim; yalnız Bilgi Atölyesi resimleri (ben çizmem); domuz yok;
+4 sözlük (en-tr, tr-en, ka-tr, tr-ka); her metin kendi dilinde okunur, tıklanan sözcük/cümle Türkçesi altta; konu testi/ünite testi/ara sınav BA gibi; bölüm dersi çeşitliliği; her dilde 30 oyun;
+Adam Asmaca var ama asılan figür yok (8 balon). Türkçe anlatım cihaz sesi (itiraz gelmedi). Gürcüce ses + ton: ONAYLI (23.12 17:40). Kullanım: kişisel çevre varsayımı (Natia lisansı).
+DİYALOG: 200 senaryo (diyalog/senaryo.txt) x 2 dil, kalıp ONAYLI. metin/<dil>_NN.txt + <dil>_sozluk.txt + <dil>_kalip.txt; denetle.py (0 eksik olmalı, >=18 replik, kişi sayısı tutmalı); sonra sesle.py.
+200. senaryo (kafede iş görüşmesi) en_01'de yazıldı; se-kafe'nin 4 kişilik "eski dostlar" senaryosu ayrıca yazılacak. İlk iki örnek (se-pazar ka, se-tren en) dveri.py'de.
