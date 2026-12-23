@@ -4,3 +4,4 @@ KURALLAR (kullanıcı): iki dil AYRI dersler; internetsiz; Android tablet/telefo
 Adam Asmaca var ama asılan figür yok (8 balon). Türkçe anlatım cihaz sesi (itiraz gelmedi). Gürcüce ses + ton: ONAYLI (23.12 17:40). Kullanım: kişisel çevre varsayımı (Natia lisansı).
 DİYALOG: 200 senaryo (diyalog/senaryo.txt) x 2 dil, kalıp ONAYLI. metin/<dil>_NN.txt + <dil>_sozluk.txt + <dil>_kalip.txt; denetle.py (0 eksik olmalı, >=18 replik, kişi sayısı tutmalı); sonra sesle.py.
 200. senaryo (kafede iş görüşmesi) en_01'de yazıldı; se-kafe'nin 4 kişilik "eski dostlar" senaryosu ayrıca yazılacak. İlk iki örnek (se-pazar ka, se-tren en) dveri.py'de.
+YEDEK: kullanıcı 23.12 18:18'de ONAYLADI → terrazi/akil-hocasi deposu, yalnız `dil-programi` dalı; kopya /home/claude/akil-hocasi. Her gruptan sonra yeni dosyaları kopyala, commit, push. Başka dala dokunma.
