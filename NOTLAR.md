@@ -7,3 +7,4 @@ DİYALOG: 200 senaryo (diyalog/senaryo.txt) x 2 dil, kalıp ONAYLI. metin/<dil>_
 YEDEK: kullanıcı 23.12 18:18'de ONAYLADI → terrazi/akil-hocasi deposu, yalnız `dil-programi` dalı; kopya /home/claude/akil-hocasi. Her gruptan sonra yeni dosyaları kopyala, commit, push. Başka dala dokunma.
 İLERLEME: ka_01-02 (9) + en_01-02 (9) + 2 örnek = 20/400 (23.12 19:00). Sırada ka_03/en_03. Yedek: bash betik/yedekle.sh "mesaj". Gürcüce seslendirme ~15-20 dk/grup sürer.
 İLERLEME: ka_01-03 (14) + en_01-03 (14) + 2 örnek = 30/400 (23.12 akşam). Sırada ka_04/en_04.
+İLERLEME: ka_01-04 (19) + en_01-04 (19) + 2 örnek = 40/400 (23.12 akşam). Sırada ka_05/en_05.
