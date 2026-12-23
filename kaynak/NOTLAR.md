@@ -745,3 +745,13 @@ Kullanıcı: (1) "Atasözleri arasında ilgisiz şeyler de eklenmiş. ÖRNEK: Or
    Sırt ışığı TEK şerit olarak çizilir (üst üste daireler halka izi bırakıyordu). Tahta boyutu: kare boyutu yerleştir()'de devicePixelRatio ile.
    Testler: tools_yilan_dene.py (masaüstü 1280×800 + telefon 390×844@2x; HATALAR []), tools_yilan_resim.py (yüksek çözünürlüklü kare görüntüleri: shots/yilan_uzun.png, yilan_kare*.png).
    Eski tools_yeni_oyun_dene.py'nin yılan bölümü ESKİ DOM'a bakar (hedef, .yi-rakam, .yi-halka) — kullanma.
+
+23.12.2026 (öğleden sonra) — ATASÖZÜ–DEYİM AYIKLAMASI (v1.0.34)
+Kullanıcı: "bazı atasözlerinin içine deyimler karışmış gibi görünüyor". Ölçüt: atasözü = tek başına tam cümle, genel bir yargı/öğüt; deyim = kalıp, çoğu zaman mastar ya da cümle dışı öbek; birinci tekil kişili / durum bildiren kalıp sözler atasözü sayılmaz.
+1) veri/sozluk_ata.json 261 → 252: çıkarılanlar "özü sözü bir", "babamın adı hıdır elimden gelen budur", "benim oğlum bina okur döner döner yine okur", "beğenmeyen küçük kızını versin",
+   "sakalım yok ki sözüm dinlensin", "çiğ yemedim ki karnım ağrısın", "ayı gördüm yıldıza itibarım yok", "av avlanmış tav tavlanmış", "altta kalanın canı çıksın".
+   "acele işe şeytan karışır" anlamı "bir deyim" diye bitiyordu → "bir atasözü". Arayüzde (dersler katılınca) atasözü 293, deyim 2082 madde.
+2) t3_3a.js DEYIM listesinden "kaz gelecek yerden tavuk esirgememek" çıkarıldı (atasözünün mastara çevrilmiş hâli; atasözü olarak t3_3b.js'te var).
+   t3_3b.js ATASOZU: "Kaz gelen yerden" → "Kaz gelecek yerden", "Deveyi yardan uçuran" → "Keçiyi yardan uçuran" (TDK biçimi).
+3) Deyim sözlüğündeki 2050 madde hepsi mastar (-mak/-mek): içinde cümle biçimli atasözü yok. Atasözü verisinde cümle dışı öbek kalmadı.
+4) Testler: tools_sozluk_dene.py [], tools_cerceve_tum.py 0 kötü soru (Türkçe 3/4), tools_mufredat_dene.py [], tools_dil_dene.py 34/34, tools_ekran_cakisma.py p t3-3 / t4-2 / t4-3: 0 sorunlu.

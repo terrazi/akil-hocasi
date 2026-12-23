@@ -48,7 +48,7 @@ const ATASOZU = [
   ['Çok yaşayan bilmez, çok gezen bilir.', 'Görüp gezmek insana çok şey öğretir.', 'deneyim'],
   ['Kork Nisan\'ın beşinden, öküzü ayırır eşinden.', 'Nisan ayı soğukları çok etkili olabilir.', 'doğa'],
   ['Mart kapıdan baktırır, kazma kürek yaktırır.', 'Mart ayında hava birden soğuyabilir.', 'doğa'],
-  ['Kaz gelen yerden tavuk esirgenmez.', 'Büyük kazanç için küçük şeyden vazgeçilir.', 'tutumluluk'],
+  ['Kaz gelecek yerden tavuk esirgenmez.', 'Büyük kazanç için küçük şeyden vazgeçilir.', 'tutumluluk'],
   ['Mum dibine ışık vermez.', 'İnsan kendi yakınına yardım etmekte zorlanabilir.', 'iyilik'],
   ['Keskin sirke küpüne zarar.', 'Aşırı öfke önce sahibine zarar verir.', 'sabır'],
   ['Her yiğidin bir yoğurt yiyişi vardır.', 'Herkesin kendine göre bir yöntemi vardır.', 'deneyim'],
@@ -59,7 +59,7 @@ const ATASOZU = [
   ['Son pişmanlık fayda etmez.', 'İş işten geçtikten sonra pişman olmak işe yaramaz.', 'sorumluluk'],
   ['Düşene dost olmayan, kalkana el uzatmaz yok: yanlış', 'kullanılmaz', 'yok'],
   ['Kendi düşen ağlamaz.', 'Kendi hatasından zarar gören başkasını suçlayamaz.', 'sorumluluk'],
-  ['Deveyi yardan uçuran bir tutam ottur.', 'Küçük bir çıkar büyük zarara yol açabilir.', 'dikkat'],
+  ['Keçiyi yardan uçuran bir tutam ottur.', 'Küçük bir çıkar büyük zarara yol açabilir.', 'dikkat'],
   ['Sütten ağzı yanan yoğurdu üfleyerek yer.', 'Bir kez zarar gören çok dikkatli olur.', 'deneyim'],
   ['El elden üstündür.', 'Her zaman daha iyisi bulunur.', 'deneyim'],
   ['İyi dost kara günde belli olur yok: yanlış', 'kullanılmaz', 'yok']

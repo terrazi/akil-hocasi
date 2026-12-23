@@ -147,7 +147,6 @@ const DEYIM = [
   ['burnu sürtülmek', 'ders alacak duruma düşmek', 'Bir kez ___ da öğrendi.'],
   ['gözünü korkutmak', 'yıldırmak, cesaretini kırmak', 'Zor soru onun ___.'],
   ['içi içine sığmamak', 'sevinçten duramamak', 'Haberi duyunca ___.'],
-  ['kaz gelecek yerden tavuk esirgememek', 'büyük kazanç için küçük şeyden vazgeçmek', 'Dedem ___ derdi.'],
   ['ağzında bakla ıslanmamak', 'sır tutamamak', 'Ona söyleme, ___.'],
   ['eli yüzü düzgün olmak', 'düzgün ve temiz görünmek', 'Yazısı ___.'],
   ['gönlü olmak', 'razı olmak', 'Annesinin de ___ gitti.'],
