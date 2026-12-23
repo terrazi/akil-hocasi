@@ -445,6 +445,15 @@ window.baGeri = function () {
   if (st.gorunum === 'yonetici' && nav.ogr) { nav.ogr = null; ogrencilerCiz(); return 'ok'; }
   return 'exit';
 };
+/* Uygulama arka plana alınınca (Android onPause) ya da sekme gizlenince: ders duraklar, konuşma ve kayıtlar susar.
+   Aksi hâlde konuşma motoru arka planda sürer, ders ekranı donar ve dönünce ses ile ekran birbirinden kopar. */
+window.baArkaPlan = function () {
+  try { if (typeof Oy !== 'undefined' && Oy.oynuyor) Oy.dur(); } catch (e) { /* yoksay */ }
+  try { Ses.sus(); } catch (e) { /* yoksay */ }
+  try { if (typeof KuranDinle !== 'undefined' && KuranDinle.a && !KuranDinle.a.paused) KuranDinle.a.pause(); } catch (e) { /* yoksay */ }
+  try { if (typeof Kuran !== 'undefined' && Kuran.duraklat) Kuran.duraklat(); } catch (e) { /* yoksay */ }
+};
+document.addEventListener('visibilitychange', function () { if (document.hidden) window.baArkaPlan(); });
 /* Yönetici · seslendirme dilleri düğmeleri: eksik dili kurma ekranını açar, dönüşte listeyi tazeler. */
 (function () {
   const el = $('#dil-liste'); if (!el) return;

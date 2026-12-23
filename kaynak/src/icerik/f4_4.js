@@ -74,7 +74,7 @@ const MIKNATIS4 = [
 ];
 
 const MIKNATIS_CEK = [
-  ['demir çivi', 1], ['toplu iğne', 1], ['ataş', 1], ['çelik kaşık', 1], ['teneke kapak', 1], ['nikel para', 1],
+  ['demir çivi', 1], ['toplu iğne', 1], ['ataş', 1], ['demir somun', 1], ['teneke kapak', 1], ['demir bilye', 1],
   ['plastik cetvel', 0], ['tahta kalem', 0], ['cam bilye', 0], ['kâğıt', 0], ['silgi', 0], ['bakır tel', 0], ['alüminyum folyo', 0]
 ];
 

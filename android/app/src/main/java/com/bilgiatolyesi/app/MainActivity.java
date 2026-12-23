@@ -114,7 +114,16 @@ public class MainActivity extends Activity {
     @Override
     protected void onPause() {
         if (web != null) {
+            try {
+                // Uygulama arka plana geçerken ders ve ses duraklasın: konuşma motoru arka planda sürmesin, dönüşte ses–ekran kaymasın
+                web.evaluateJavascript("(function(){try{if(window.baArkaPlan){window.baArkaPlan();}}catch(e){}})()", null);
+            } catch (Throwable ignored) {
+                // sayfa hazır değilse sessiz geç
+            }
             web.onPause();
+        }
+        if (tts != null) {
+            tts.stop();
         }
         super.onPause();
     }

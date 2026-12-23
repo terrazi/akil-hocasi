@@ -16,6 +16,10 @@ DKOTU = re.compile(r'(kıç|abdest|balgam|pislik|insan eti|ruhunu teslim|son nef
 SUF = {'ı','i','u','ü','sı','si','su','sü','m','n','ın','in','un','ün','nı','ni','nu','nü','a','e','da','de','ta','te','dan','den','tan','ten','ya','ye','yı','yi','ını','ini','unu','ünü','ına','ine','una','üne','ında','inde','unda','ünde','ından','inden','undan','ünden','yla','yle','la','le','ıyla','iyle','uyla','üyle','ım','im','um','üm','ın','ları','leri','lar','ler','sını','sini','sunu','sünü','sına','sine','suna','süne','sında','sinde','sunda','sünde'}
 GOV = ['göz','el','ağız','burun','kulak','baş','kafa','yüz','kalp','yürek','gönül','can','diş','dil','kol','ayak','kan','boğaz','karın','bel','sırt','omuz','parmak','tırnak','saç','sakal','kaş','kirpik','yanak','çene','boyun','diz','kemik','deri','beyin','akıl','göğüs','ciğer','dudak','tepe','sine','iç','nefes','ses','tüy','göbek','alın','kıl','kanat','boynuz','kuyruk','pençe','nal','tırnak','omur','kalb','ruh','huy','karar','ağzı']
 def tl(s): return (s or '').replace('I', 'ı').replace('İ', 'i').lower()
+# 23.12.2026: çocuk sözlüğünde yer almaması gereken başlıklar (hakaret, cinsellik, uyuşturucu, intihar, alkollü içki)
+HASSAS_TR = {'eroin','esrar','kokain','kondom','prezervatif','fuhuş','kürtaj','intihar','zenci','bira','rakı','şarap','votka','viski','içki','kokteyl','likör','ayyaş','esrar içmek','intihar etmek','bira yapmak'}
+HASSAS_EN = {'nigga','nigger','negro','retard','retarded','cock','intercourse','abortion','suicide','damn','vodka','whisky','whiskey','beer','booze','cocktail','cocaine','heroin','marijuana','cannabis','prostitute','prostitution','brothel','pimp','condom','orgasm','masturbate','masturbation','porn','erotic','sensual','drunk','drunken'}
+def hassas(w, dil): return tl(w) in (HASSAS_TR if dil == 'tr' else HASSAS_EN)
 def vul(s):
     s = tl(s)
     return bool(VUL.search(s)) or bool(DOM.search(s))
@@ -63,8 +67,9 @@ for ad, ai, oi in (('tr', 1, 2), ('en', 1, 2), ('te', 1, 2)):
     d = yukle(ad); k = d['k'].split('|'); nk, nt = [], []
     sil = 0; ornek_bos = 0
     for w, rows in zip(k, d['t']):
-        if ad == 'en' and vule(w): sil += 1; continue
-        if ad == 'te': rows = [x for x in rows if not vule(str(x[0]))]
+        if ad == 'en' and (vule(w) or hassas(w, 'en')): sil += 1; continue
+        if ad in ('tr', 'te') and hassas(w, 'tr'): sil += 1; continue
+        if ad == 'te': rows = [x for x in rows if not vule(str(x[0])) and not hassas(str(x[0]), 'en')]
         if not rows: sil += 1; continue
         r = satir_temizle(w, rows, ai, oi)
         if r is None: sil += 1; continue

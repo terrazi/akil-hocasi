@@ -78,7 +78,7 @@ const Kuran = {
     }).join('') + '</div>';
     $('#ko-alt').innerHTML = '';
   },
-  dur: function () { if (this.zaman) { clearTimeout(this.zaman); this.zaman = null; } if (this.st) this.st.calisiyor = false; Ses.sus(); if (typeof KuranDinle !== 'undefined') KuranDinle.dur(); },
+  dur: function () { if (this.zaman) { clearTimeout(this.zaman); this.zaman = null; } if (this.st) this.st.calisiyor = false; this.kayitDur(); Ses.sus(); if (typeof KuranDinle !== 'undefined') KuranDinle.dur(); },
   bolum: function (k) {
     this.dur();
     if (k === 'dinle') return KuranDinle.liste();
@@ -142,7 +142,7 @@ const Kuran = {
     const s = this.st; if (!s) return;
     s.kademe = Math.max(1, Math.min(KO_HIZ.length, k)); Ayar.kuranYaz('hiz', s.kademe);
     this.kumanda();
-    if (s.calisiyor) { if (this.zaman) clearTimeout(this.zaman); this.sirada(); }
+    if (s.calisiyor) { if (this.zaman) clearTimeout(this.zaman); this.sirada(s.i >= 0); }   /* hız değişince okunan öğe yeni süreyle yeniden başlar */
   },
   isaretle: function () {
     const s = this.st, t = $('#ko-tahta'); if (!s || !t) return;
@@ -164,12 +164,22 @@ const Kuran = {
     if (typeof KuranDinle !== 'undefined' && KuranDinle.a) KuranDinle.dur();
     s.calisiyor = !s.calisiyor;
     this.kumanda();
-    if (s.calisiyor) { if (s.i < 0) s.i = -1; this.sirada(); }
-    else { if (this.zaman) { clearTimeout(this.zaman); this.zaman = null; } Ses.sus(); }
+    /* duraklatılan öğe kaldığı yerden değil baştan okunur (yarım kalan âyet atlanmasın) */
+    if (s.calisiyor) { this.sirada(s.i >= 0 && s.i < s.liste.length); }
+    else { if (this.zaman) { clearTimeout(this.zaman); this.zaman = null; } this.kayitDur(); Ses.sus(); }
   },
-  sirada: function () {
+  /* uygulama arka plana geçince: okuma duraklar (kayıt ve konuşma susar) */
+  duraklat: function () {
+    const s = this.st;
+    if (this.zaman) { clearTimeout(this.zaman); this.zaman = null; }
+    if (s && s.calisiyor) { s.calisiyor = false; this.kumanda(); }
+    this.kayitDur();
+  },
+  /* âyet kaydı (mp3) çalıyorsa durdurur: Ses.sus() yalnız konuşma motorunu susturur */
+  kayitDur: function () { const a = this.ses; this.ses = null; if (a) { try { a.onended = a.onerror = null; a.pause(); } catch (e) { /* yoksay */ } } },
+  sirada: function (tekrar) {
     const s = this.st, self = this; if (!s || !s.calisiyor) return;
-    s.i++;
+    if (!tekrar) s.i++;
     if (s.i >= s.liste.length) {
       s.i = s.liste.length - 1; s.calisiyor = false; s.tur++;
       const k = Kayit.al(); k.ko = k.ko || {}; k.ko[s.k] = k.ko[s.k] || {}; k.ko[s.k].tur = (k.ko[s.k].tur || 0) + 1; Kayit.yaz(k);
@@ -179,30 +189,56 @@ const Kuran = {
       return;
     }
     this.isaretle();
-    if (s.sesli) this.soyle(s.liste[s.i]);
-    this.zaman = setTimeout(function () { self.sirada(); }, KO_HIZ[s.kademe - 1]);
+    /* Sıradaki öğeye, ibre süresi dolduğunda VE ses bittiğinde geçilir: ses bitmeden öğe değişirse konuşma kesilir, ses erken biterse ekran boşa beklemez. */
+    const tut = this.tut = (this.tut || 0) + 1;
+    let konusuyor = 0, bitti = false, doldu = false;
+    const ilerle = function () {
+      if (tut !== self.tut || self.st !== s || !s.calisiyor) return;
+      if (doldu && (bitti || !konusuyor)) { self.zaman = null; self.sirada(); }
+    };
+    if (s.sesli) konusuyor = this.soyle(s.liste[s.i], function () { bitti = true; ilerle(); });
+    this.zaman = setTimeout(function () {
+      doldu = true; ilerle();
+      /* bitiş bildirimi hiç gelmezse (motor çöktü) takılmasın */
+      if (tut === self.tut && s.calisiyor && konusuyor && !bitti) self.zaman = setTimeout(function () { bitti = true; ilerle(); }, konusuyor);
+    }, KO_HIZ[s.kademe - 1]);
   },
-  soyle: function (x) {
-    if (!x) return;
+  /* x öğesini okur; ses başladıysa en geç kaç ms sonra bitmiş sayılacağını döndürür (0: ses yok), bitince bitince() çağrılır */
+  soyle: function (x, bitince) {
+    if (!x) return 0;
+    const self = this;
     if (typeof KuranDinle !== 'undefined' && KuranDinle.a && KuranDinle.tek) KuranDinle.dur();
-    if (x[3]) { try { if (this.ses) this.ses.pause(); this.ses = new Audio(x[3]); const a = this.ses; a.onerror = function () { Ses.soyle(x[1] || x[0], null, null); }; a.play().catch(function () { Ses.soyle(x[1] || x[0]); }); return; } catch (e) { } }
-    if (Ses.dilVar && Ses.dilVar('ar')) { Ses.soyleDil(x[0], 'ar', null, 0.6); return; }
-    Ses.soyle(x[1] || x[0], null, this.kar());
+    this.kayitDur(); Ses.sus();
+    const bit = function () { if (bitince) { const f = bitince; bitince = null; f(); } };
+    const yedek = function () { if (!Ses.soyle(x[1] || x[0], bit, null)) bit(); };
+    if (x[3]) {
+      try {
+        const a = this.ses = new Audio(x[3]);
+        a.onended = bit;
+        a.onerror = function () { if (self.ses === a) { self.ses = null; yedek(); } };
+        const p = a.play(); if (p && p.catch) p.catch(function () { if (self.ses === a) { self.ses = null; yedek(); } });
+        return 180000;
+      } catch (e) { /* kayıt çalınamazsa konuşmaya düşer */ }
+    }
+    const sureYedek = String(x[0] || x[1] || '').length * 200 + 8000;
+    if (Ses.dilVar && Ses.dilVar('ar')) return Ses.soyleDil(x[0], 'ar', bit, 0.6) ? sureYedek : 0;
+    return Ses.soyle(x[1] || x[0], bit, this.kar()) ? sureYedek : 0;
   },
   adim: function (d) {
     const s = this.st; if (!s) return;
     if (this.zaman) { clearTimeout(this.zaman); this.zaman = null; }
     s.calisiyor = false;
     s.i = Math.max(0, Math.min(s.liste.length - 1, s.i + d));
+    this.tut = (this.tut || 0) + 1;
     this.kumanda(); this.isaretle();
-    if (s.sesli) this.soyle(s.liste[s.i]);
+    if (s.sesli) this.soyle(s.liste[s.i]); else { this.kayitDur(); Ses.sus(); }
   },
   bastan: function () {
     const s = this.st; if (!s) return;
     if (this.zaman) { clearTimeout(this.zaman); this.zaman = null; }
-    s.i = -1; s.calisiyor = false; this.kumanda(); this.isaretle(); Ses.sus();
+    s.i = -1; s.calisiyor = false; this.tut = (this.tut || 0) + 1; this.kumanda(); this.isaretle(); this.kayitDur(); Ses.sus();
   },
-  sesDegis: function () { const s = this.st; if (!s) return; s.sesli = !s.sesli; Ayar.kuranYaz('sesli', s.sesli); this.kumanda(); },
+  sesDegis: function () { const s = this.st; if (!s) return; s.sesli = !s.sesli; Ayar.kuranYaz('sesli', s.sesli); if (!s.sesli) { this.kayitDur(); Ses.sus(); } this.kumanda(); },
   kur: function () {
     const self = this;
     const gv = document.getElementById('v-kuran');
@@ -212,7 +248,7 @@ const Kuran = {
       b = e.target.closest('[data-ko-sure]'); if (b) return self.sure(+b.dataset.koSure);
       b = e.target.closest('[data-ko-geri]'); if (b) { self.dur(); return self.ac(); }
       b = e.target.closest('[data-ko-hiz]'); if (b) return self.hiz(parseInt(b.dataset.koHiz, 10));
-      b = e.target.closest('[data-ko-oge]'); if (b) { const s = self.st; if (s) { if (self.zaman) { clearTimeout(self.zaman); self.zaman = null; } s.calisiyor = false; s.i = +b.dataset.koOge; self.kumanda(); self.isaretle(); if (s.sesli) self.soyle(s.liste[s.i]); } return; }
+      b = e.target.closest('[data-ko-oge]'); if (b) { const s = self.st; if (s) { if (self.zaman) { clearTimeout(self.zaman); self.zaman = null; } s.calisiyor = false; self.tut = (self.tut || 0) + 1; s.i = +b.dataset.koOge; self.kumanda(); self.isaretle(); if (s.sesli) self.soyle(s.liste[s.i]); else { self.kayitDur(); Ses.sus(); } } return; }
       b = e.target.closest('[data-ko]');
       if (b) {
         const is = b.dataset.ko;

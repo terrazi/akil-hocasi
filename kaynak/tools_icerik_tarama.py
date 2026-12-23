@@ -1,6 +1,6 @@
-# İÇERİK YAPI TARAMASI: /tmp/tum_dump3.json (tools_genel_dokum.py çıktısı) üzerinde soru yapısı ve metin bozuklukları.
+# İÇERİK YAPI TARAMASI: /tmp/tum_dump4.json (tools_genel_dokum.py çıktısı) üzerinde soru yapısı ve metin bozuklukları.
 import json, re, collections, sys
-d = json.load(open('/tmp/tum_dump3.json'))
+d = json.load(open('/tmp/tum_dump4.json'))
 BAD = re.compile(r'undefined|NaN|\[object|\bnull\b|\$\{|\{\{|%s|Infinity')
 bul = collections.defaultdict(list)
 def ekle(id_, m): 

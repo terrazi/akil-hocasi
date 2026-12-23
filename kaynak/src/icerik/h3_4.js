@@ -67,7 +67,11 @@ konu({ id: 'h3-4-1', sinif: 3, ders: 'hay', birim: 3, ad: 'Trafikte güvenlik', 
   turler: ['htrIsaret', 'htrNe', 'htrDogru'], bolumTur: [['htrIsaret'], ['htrNe', 'htrDogru'], ['htrDogru']] });
 
 /* ---------- h3-4-2 Evde ve okulda güvenlik, acil durumlar ---------- */
-const ACIL_NUMARA = [['112', 'Acil Çağrı Merkezi: ambulans, itfaiye, polis ve jandarmaya tek numaradan ulaşılır'], ['155', 'Polis İmdat (şehirde)'], ['156', 'Jandarma İmdat (kırsalda)'], ['110', 'İtfaiye'], ['177', 'Orman Yangını İhbar']];
+const ACIL_NUMARA = [['112', 'Acil Çağrı Merkezi: ambulans, itfaiye, polis ve jandarma için tek numara', 'Acil durumda ambulans, itfaiye, polis ve jandarma için hangi numara aranır?'],
+  ['155', 'Eskiden polis imdat için kullanılan numara', 'Eskiden polis imdat için kullanılan numara hangisiydi?'],
+  ['156', 'Eskiden jandarma imdat için kullanılan numara', 'Eskiden jandarma imdat için kullanılan numara hangisiydi?'],
+  ['110', 'Eskiden itfaiye için kullanılan numara', 'Eskiden itfaiye için kullanılan numara hangisiydi?'],
+  ['177', 'ALO 177 Orman Yangını İhbar Hattı', 'Orman yangını ihbar hattı hangi numaradır?']];
 const TEHLIKE = [
   ['Prizle oynamak', 'elektrik çarpabilir', 'Prizlere kesinlikle dokunmayız.'],
   ['Islak elle elektrikli alete dokunmak', 'elektrik çarpabilir', 'Elimizi kurulamadan elektriğe dokunmayız.'],
@@ -82,7 +86,7 @@ const TEHLIKE = [
 ];
 turEkle('hacNumara', 'HB.3.4.4', function (r) {
   const x = r.pick(ACIL_NUMARA), s = secenekKur(r, x[0], r.shuffle(ACIL_NUMARA.filter(function (y) { return y !== x; })).slice(0, 3).map(function (y) { return y[0]; }));
-  return { q: x[1].split(':')[0] + ' için hangi numara aranır?', gk: 'hac|' + x[0], opts: s.opts, ans: s.ans, why: x[0] + ': ' + x[1] + '.' };
+  return { q: x[2], gk: 'hac|' + x[0], opts: s.opts, ans: s.ans, why: x[0] + ': ' + x[1] + '.' };
 });
 turEkle('hacNe', 'HB.3.4.4', function (r) {
   const x = r.pick(ACIL_NUMARA), s = secenekKur(r, x[1], r.shuffle(ACIL_NUMARA.filter(function (y) { return y !== x; })).slice(0, 3).map(function (y) { return y[1]; }));
@@ -112,12 +116,12 @@ konu({ id: 'h3-4-2', sinif: 3, ders: 'hay', birim: 3, ad: 'Evde güvenlik ve aci
       ['112.', 0, '112'],
       ['Acil Çağrı Merkezi: ambulans, itfaiye, polis ve jandarma.', 1, 'Acil Çağrı Merkezi'],
       ['110.', 0, '110'],
-      ['İtfaiye.', 1, 'itfaiye'],
+      ['Eskiden itfaiye numarasıydı.', 1, 'eski itfaiye'],
       ['155.', 0, '155'],
-      ['Polis İmdat.', 1, 'polis'],
+      ['Eskiden polis imdat numarasıydı.', 1, 'eski polis'],
       ['177.', 0, '177'],
-      ['Orman Yangını İhbar.', 1, 'orman yangını']
-    ], ['Artık acil durumlarda 112 tek numaradır.', '112: tek acil numara']),
+      ['Orman yangını ihbar hattıdır.', 1, 'orman yangını']
+    ], ['Artık acil durumlarda 112 tek numaradır. 110, 155 ve 156 eski numaralardır.', '112: tek acil numara']),
     sSira(2, 'Acil durumda ne yaparız?', [
       ['Önce sakin oluruz; panik yapmak işi zorlaştırır.', '😌', 'Sakin ol', 'Panik yapma.'],
       ['Hemen bir büyüğe haber veririz.', '🗣️', 'Büyüğe haber ver', 'Anne, baba, öğretmen'],
@@ -129,7 +133,7 @@ konu({ id: 'h3-4-2', sinif: 3, ders: 'hay', birim: 3, ad: 'Evde güvenlik ve aci
     const l = [];
     for (let t = 0; t < 4; t++) {
       if (t % 2 === 0) { const x = r.pick(ACIL_NUMARA), s = secenekKur(r, x[0], r.shuffle(ACIL_NUMARA.filter(function (y) { return y !== x; })).slice(0, 3).map(function (y) { return y[0]; }));
-        l.push({ yonerge: 'Bu durumda hangi numara aranır?', soru: x[1].split(':')[0], secenekler: s.opts, dogru: s.ans, ipucu: 'Acil durumların çoğunda 112 aranır.' }); }
+        l.push({ yonerge: 'Doğru numarayı seç.', soru: x[2], secenekler: s.opts, dogru: s.ans, ipucu: 'Bugün acil durumlarda 112 aranır; 110, 155 ve 156 eski numaralardır.' }); }
       else { const x = r.pick(TEHLIKE), guvenli = ['Oyuncakları yerine kaldırmak', 'Merdivenden tutunarak inmek', 'Islak zeminde yavaş yürümek'];
         const s = secenekKur(r, x[0], r.shuffle(guvenli).slice(0, 3));
         l.push({ yonerge: 'Hangisi tehlikelidir?', soru: 'Evde güvenlik', secenekler: s.opts, dogru: s.ans, ipucu: 'Hangi davranış yaralanmaya ya da zarara yol açabilir?' }); }

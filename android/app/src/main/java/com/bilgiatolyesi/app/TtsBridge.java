@@ -58,6 +58,12 @@ public class TtsBridge implements TextToSpeech.OnInitListener {
         });
     }
 
+    private void started(String id) {
+        if (id != null && id.matches("\\d{1,12}")) {
+            callPage("window.__ttsBasla&&window.__ttsBasla('" + id + "')");
+        }
+    }
+
     private void finished(String id) {
         if (id != null && id.matches("\\d{1,12}")) {
             callPage("window.__ttsBitti&&window.__ttsBitti('" + id + "')");
@@ -77,7 +83,7 @@ public class TtsBridge implements TextToSpeech.OnInitListener {
                 tts.setOnUtteranceProgressListener(new UtteranceProgressListener() {
                     @Override
                     public void onStart(String utteranceId) {
-                        // gerek yok
+                        started(utteranceId);   // sayfa karakterin ağzını ses başlayınca oynatır
                     }
 
                     @Override

@@ -755,3 +755,48 @@ Kullanıcı: "bazı atasözlerinin içine deyimler karışmış gibi görünüyo
    t3_3b.js ATASOZU: "Kaz gelen yerden" → "Kaz gelecek yerden", "Deveyi yardan uçuran" → "Keçiyi yardan uçuran" (TDK biçimi).
 3) Deyim sözlüğündeki 2050 madde hepsi mastar (-mak/-mek): içinde cümle biçimli atasözü yok. Atasözü verisinde cümle dışı öbek kalmadı.
 4) Testler: tools_sozluk_dene.py [], tools_cerceve_tum.py 0 kötü soru (Türkçe 3/4), tools_mufredat_dene.py [], tools_dil_dene.py 34/34, tools_ekran_cakisma.py p t3-3 / t4-2 / t4-3: 0 sorunlu.
+
+23.12.2026 (akşam) — TÜM PROGRAM İÇİN "BAŞKA TİP HATA" TARAMASI (v1.0.35)
+Kullanıcı: "Başka tip hatalar için tüm programı tara". Tarama dökümü: tools_genel_dokum.py → /tmp/tum_dump4.json (738 konu, 142.400 soru, 38.494 anlatım cümlesi).
+Bulgular ve düzeltmeler:
+1) Acil numaralar (h3-4-2, src/icerik/h3_4.js): 110 / 155 / 156 / 177 / 112 "ayrı numara" diye öğretiliyordu. 110 itfaiye, 155 polis, 156 jandarma, 122 AFAD, 158 sahil güvenlik, 112 sağlık
+   2021'den beri 112 Acil Çağrı Merkezi'nde birleşti; 177 (ALO 177 Orman Yangını İhbar Hattı) OGM hattı olarak sürüyor. ACIL_NUMARA artık [no, açıklama, soru] üçlüsü: 112 = tek acil numara;
+   110/155/156 "eskiden … için kullanılan numara"; 177 = orman yangını ihbar hattı. Anlatımdaki eşleştirme sırası ve Dene metni buna göre değişti. (h3_13.js yanlış-doğru çiftleri zaten 112'yi doğru veriyor.)
+2) f4_1.js: "killi tınlı toprak: tarım için en verimli topraktır" ile "Humuslu toprak en verimlisidir" çelişiyordu → tınlı toprak "kum ve kilin dengeli karışımı olup tarıma çok uygundur".
+3) f4_4.js MIKNATIS_CEK: "çelik kaşık" (paslanmaz çelik çoğu zaman mıknatısa yapışmaz) → "demir somun"; "nikel para" (bakır-nikel madeni paralar mıknatıslanmaz) → "demir bilye".
+4) zz_anlatim_fen3d.js: "taraçalama" → "teraslama yapılır, yani eğimli araziye basamaklar açılır" (diğer derslerle aynı terim).
+5) harita_veri.js: Dicle kaynağı "Elazığ'daki Hazar Gölü yöresi" olarak düzeltildi (+ Diyarbakır'dan geçer, Irak'ta Fırat'la birleşir); Gediz uzunluğu 275 → 401 km.
+6) e_kelime.js (Adam Asmaca + Bulmaca ortak havuz): ipucu sızıntıları giderildi (öğrenci, süpürge, tarak, balıkçı, yazar, madenci), ÇÖL tanımı düzeltildi, BİLİM "Okul" kategorisine alındı.
+7) ingoyun.js IO_KELIME: "soufa" yazım hatası → "sofa" (okunuş "soufa" kaldı).
+8) Kelime kartı Türkçe karşılıkları (src/kelime_kart.js KKT = yapay zekâ ile üretilmiş veri seti) 162 maddede hatalıydı: horse=atış, remember=Unutma, keep=kale, test=Ölçek, line=astar, enjoy=Eğlence,
+   want=istek, rock=kaynak, ruler=hükümdar, sink=atmak, swing=sallanmak, slide=slayt, kettle=kazan, envelope=mektup, keyboard=tuş takımı, grandmother=Nene vb. Yeni src/kelime_kart_duzelt.js
+   (build.js: kelime_kart3.js'den sonra) Object.assign(KKT, …) ile düzeltir; ayrıca büyük harfle başlayan sıradan sözcükler küçültüldü (KAFA, Kahve, Yumurta…). Ders içi ingmekan_resim.js kendi "tr"
+   alanını kullanır (doğruydu: ruler=cetvel, rock=kaya).
+9) Sözlük (tools_sozluk_temizle.py): HASSAS_TR / HASSAS_EN başlık listesi eklendi — tr/te: bira, rakı, şarap, votka, viski, içki, kokteyl, likör, ayyaş, eroin, esrar, kokain, kondom, prezervatif, fuhuş,
+   kürtaj, intihar, zenci; en: nigger/nigga/negro, retard(ed), cock, intercourse, abortion, suicide, damn, vodka, whisky/whiskey, beer, booze, cocktail, drunk(en), sensual vb. Sayılar: tr 14950, en 11967, te 11956 (imla 79915, deyim 2050 aynı).
+Taramada TEMİZ çıkanlar: sos dersi 273 olgu cümlesi (tarih/sayı/mutlak ifade) elle okundu; fen (279) ve hayat bilgisi (189) olgu cümleleri okundu; aritmetik ifadeler tools_aritmetik_tarama.py
+   (9.711 ifade, gerçek hata 0; kalanlar bilerek yanlış örnekler); tools_tutarlilik_tarama.py (doğru seçenek ↔ açıklama, aynı soru-farklı cevap; şekle bağlı mat soruları yanlış alarm);
+   zeyrek yazım taraması (yalnız bilerek yanlış örnekler, Arapça okunuşlar, İngilizce okunuş yazımları kaldı); body.html + arayüz dizeleri; yapı taraması (çift boşluk matematikte bilinçli).
+   m3-1-1 "Dene" için tools_genel_dokum hatası: DeneSinifla durumu d.dene.g'de tutmaz (sözleşme farkı), gerçek arayüzde sorun yok (tools_mufredat_dene [] ).
+Yapılamayanlar: 15 bin/80 bin maddelik sözlük listeleri ve 7 bin kelime kartı karşılığı elle okunmadı (A1/A2 + resimli sözcükler elle okundu); gerçek telefonda test yok.
+
+23.12.2026 (akşam, ek) — SES ↔ EKRAN SENKRONİZASYONU (v1.0.35)
+Kullanıcı: "Ses ve ekrandaki senkronizasyon problemleri varsa gider". İncelenen: Ses (src/app.js), ders oynatıcısı Oy.adim, Kur'an Oku (src/kuran.js), Kur'an dinleme (src/kuran_dinle.js),
+karakter ağzı (Canli.konus), Android köprüsü (TtsBridge.java, MainActivity.java). Bulgular ve düzeltmeler:
+1) Ders adımı: konuşma motoru hata verip cümleyi anında "bitti" sayarsa (ses yok / motor meşgul / sessizce atlanan İngilizce parça) adım 350 ms'de geçiyor, altyazı okunamıyordu.
+   Oy.adim: ses beklenenden çok kısa sürede (karakter başına <18 ms) bittiyse sessiz anlatımdaki okuma süresi (74 ms/karakter + 650) tanınır.
+2) Karakter ağzı: konuşma başlatılır başlatılmaz oynuyordu; Android motoru ilk cümlede / ses değişince 0,3-2 sn geç başlayabiliyor (ağız sessizce oynardı). TtsBridge.onStart → window.__ttsBasla(id);
+   Ses.agizAc: Android'de ağız ses gerçekten başlayınca açılır (bildirim gelmezse 1,5 sn sonra yine açılır); tarayıcıda eskisi gibi hemen. Ağız çağrıları konus/konusDil içine alındı: çok dilli
+   (Türkçe+İngilizce/Arapça) cümlede ilk parça bitince ağız kapanıp sonraki parçalarda kapalı kalıyordu → her parça başında yeniden açılıyor.
+3) Arka plana geçiş: Android'de WebView.onPause sayfayı donduruyor ama TTS motoru konuşmaya devam ediyordu; dönüşte ders ile ses kopuk. MainActivity.onPause: window.baArkaPlan() + tts.stop().
+   baArkaPlan (kabuk.js, ayrıca visibilitychange=hidden): dersi duraklatır, konuşmayı keser, Kur'an dinlemeyi duraklatır (konum korunur), Kur'an Oku'yu duraklatır.
+4) Kur'an Oku (kuran.js): öğe zaman çizelgesi sabit ibre süresiyle (0,8-2,6 sn) ilerliyordu; âyet kaydı/konuşma bitmeden sonraki öğe seçilip ses kesiliyor, ses erken bitince de ibre bekliyordu.
+   Artık öğeye "ibre süresi dolduğunda VE ses bittiğinde" geçilir (bitiş bildirimi hiç gelmezse mp3 için 180 sn, konuşma için yazı uzunluğuna göre yedek süre). Ayrıca:
+   - Duraklat / Baştan / Ses kapalı / sûreden çıkış mp3 kaydını durdurmuyordu (Ses.sus yalnız konuşma motorunu susturur): kayıt çalmaya devam ediyordu → kayitDur() eklendi.
+   - Duraklatıp devam edince sonraki öğeye atlıyordu (yarım kalan âyet atlanıyordu) → şimdi o öğe baştan okunur; hız değişince de aynı öğe yeni süreyle yeniden başlar.
+   - Yeni öğe başlarken önceki konuşma susturulur (kayıt ile konuşma üst üste binmesin).
+5) Kur'an dinleme: âyet vurgusu yalnız "timeupdate" (~4/sn) ile güncelleniyordu (en çok 250 ms geriden). Çalarken 100 ms'lik yoklama + "seeked" eklendi; test (4× hızda) en uzun uyumsuzluk 60-100 ms.
+Yeni araçlar: tools_senkron_dene.py (hatalı motor / Android köprüsü sahtesi / sahte mp3 / arka plan / âyet vurgusu gecikmesi; 0 sorun), tools_adim_dokum.py + tools_sayi_senkron.py (38.494 adımda
+altyazıdaki sayı ↔ konuşulan sayı: 53 uyarı, hepsi "ekranda var ama söylenmiyor" türünde etiket/yıl; konuşulanla çelişen sayı yok), tools_senkron_tarama.py (say ↔ alt: sessiz altyazı / yazısız ses yok;
+içerik farkları yalnız rakam↔yazı biçimi).
+Doğrulanmadı: gerçek tablette TTS gecikmesi (sahte köprüyle test edildi), Android derlemesi CI'da.

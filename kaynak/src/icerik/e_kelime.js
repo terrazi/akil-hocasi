@@ -42,7 +42,7 @@ k('Okul', [
   ['KALEM', 'Yazı yazmaya yarayan araç'], ['SİLGİ', 'Yanlışı silen kırtasiye malzemesi'], ['DEFTER', 'İçine yazı yazılan, çizgili yaprakları olan'], ['KİTAP', 'Okuduğumuz, sayfaları olan'],
   ['ÇANTA', 'Kitapları taşıdığımız sırt torbası'], ['CETVEL', 'Düz çizgi çizmeye ve ölçmeye yarayan'], ['MAKAS', 'Kâğıt kesmeye yarayan iki ağızlı araç'], ['KALEMTIRAŞ', 'Kalemi sivriltmeye yarayan araç'],
   ['TAHTA', 'Öğretmenin yazı yazdığı sınıf eşyası'], ['TEBEŞİR', 'Tahtaya yazmaya yarayan beyaz çubuk'], ['SINIF', 'Derslerin işlendiği oda'], ['OKUL', 'Öğrencilerin ders gördüğü yer'],
-  ['ZİL', 'Dersin başladığını ve bittiğini haber veren'], ['SIRA', 'Öğrencinin oturduğu okul eşyası'], ['ÖĞRETMEN', 'Ders anlatan, bilgi veren kişi'], ['ÖĞRENCİ', 'Okula gidip öğrenen kişi'],
+  ['ZİL', 'Dersin başladığını ve bittiğini haber veren'], ['SIRA', 'Öğrencinin oturduğu okul eşyası'], ['ÖĞRETMEN', 'Ders anlatan, bilgi veren kişi'], ['ÖĞRENCİ', 'Okula gidip ders gören kişi'],
   ['MÜDÜR', 'Okulun en büyük yöneticisi'], ['TENEFFÜS', 'Dersler arasındaki dinlenme zamanı'], ['ÖDEV', 'Eve verilen görev'], ['SINAV', 'Öğrenilenlerin ölçüldüğü değerlendirme'],
   ['KARNE', 'Dönem sonunda verilen başarı belgesi'], ['HARİTA', 'Yeryüzünün küçültülmüş çizimi'], ['KÜRE', 'Dünya\'nın yuvarlak modeli'], ['PERGEL', 'Çember çizmeye yarayan araç'],
   ['GÖNYE', 'Açı çizmeye yarayan üçgen araç'], ['KÜTÜPHANE', 'Kitapların bulunduğu sessiz yer'], ['SÖZLÜK', 'Kelimelerin anlamını bulduğumuz kitap'], ['ALFABE', 'Harflerin sıralı dizilişi'],
@@ -50,7 +50,7 @@ k('Okul', [
   ['ÜNLEM', 'Sevinç ve şaşkınlık bildiren işaret'], ['ŞİİR', 'Dizeler hâlinde yazılan edebî tür'], ['MASAL', 'Olağanüstü olayların anlatıldığı tür'], ['HİKÂYE', 'Kısa, gerçekçi olay anlatımı'],
   ['TOPLAMA', 'İki sayıyı bir araya getiren işlem'], ['ÇIKARMA', 'Bir sayıdan azaltma işlemi'], ['ÇARPMA', 'Tekrarlı toplamayı kısaltan işlem'], ['BÖLME', 'Eşit paylara ayırma işlemi'],
   ['KESİR', 'Bütünün parçasını gösteren sayı'], ['ÜÇGEN', 'Üç kenarlı geometrik şekil'], ['KARE', 'Dört kenarı eşit şekil'], ['DAİRE', 'Yuvarlak geometrik şekil'],
-  ['DİKDÖRTGEN', 'Karşılıklı kenarları eşit dörtgen'], ['ÇEVRE', 'Bir şeklin kenarları toplamı'], ['SİMETRİ', 'Katlanınca üst üste gelme özelliği'], ['GRAFİK', 'Verilerin çizimle gösterimi']
+  ['DİKDÖRTGEN', 'Karşılıklı kenarları eşit dörtgen'], ['ÇEVRE', 'Bir şeklin kenarları toplamı'], ['SİMETRİ', 'Katlanınca üst üste gelme özelliği'], ['GRAFİK', 'Verilerin çizimle gösterimi'], ['BİLİM', 'Deney ve gözlemle elde edilen bilgi']
 ]);
 
 k('Doğa', [
@@ -59,7 +59,7 @@ k('Doğa', [
   ['FIRTINA', 'Çok şiddetli rüzgâr ve yağış'], ['ŞİMŞEK', 'Bulutlar arasında çakan ışık'], ['GÖKKUŞAĞI', 'Yağmurdan sonra beliren yedi renkli yay'], ['SİS', 'Yere yakın oluşmuş bulut'],
   ['DAĞ', 'Çevresine göre çok yüksek yer şekli'], ['OVA', 'Geniş ve düz alan'], ['VADİ', 'İki dağ arasındaki çukur alan'], ['PLATO', 'Akarsularla yarılmış yüksek düzlük'],
   ['DENİZ', 'Tuzlu suyla kaplı geniş alan'], ['GÖL', 'Karayla çevrili durgun su birikintisi'], ['IRMAK', 'Denize akan büyük akarsu'], ['DERE', 'Küçük akarsu'],
-  ['ŞELALE', 'Yüksekten dökülen su'], ['ADA', 'Dört yanı suyla çevrili kara parçası'], ['ORMAN', 'Ağaçlarla kaplı geniş alan'], ['ÇÖL', 'Yağış almayan, kumlu alan'],
+  ['ŞELALE', 'Yüksekten dökülen su'], ['ADA', 'Dört yanı suyla çevrili kara parçası'], ['ORMAN', 'Ağaçlarla kaplı geniş alan'], ['ÇÖL', 'Çok az yağış alan, kurak ve geniş alan'],
   ['TOPRAK', 'Bitkilerin yetiştiği yer örtüsü'], ['TAŞ', 'Sert ve ağır doğal madde'], ['KUM', 'Kumsaldaki ince taneler'], ['BUZ', 'Suyun donmuş hâli'],
   ['AĞAÇ', 'Gövdesi odun olan uzun bitki'], ['YAPRAK', 'Ağacın dalındaki yeşil bölüm'], ['KÖK', 'Bitkinin topraktaki bölümü'], ['TOHUM', 'Yeni bitkinin çıktığı tane'],
   ['ÇİÇEK', 'Bitkinin renkli, kokulu bölümü'], ['GÜL', 'Dikeni olan, kokulu çiçek'], ['PAPATYA', 'Beyaz yapraklı, ortası sarı çiçek'], ['LALE', 'Baharda açan, çan biçimli çiçek'],
@@ -75,8 +75,8 @@ k('Ev ve Eşyalar', [
   ['KAPI', 'Odaya girilen açılır kapanır bölüm'], ['PENCERE', 'Camı olan, havalandırmaya yarayan açıklık'], ['MERDİVEN', 'Basamakları olan, yukarı çıkmaya yarayan'], ['ASANSÖR', 'Katlar arasında taşıyan araç'],
   ['BUZDOLABI', 'Yiyecekleri soğuk tutan ev aleti'], ['FIRIN', 'Yemek ve ekmek pişiren alet'], ['TENCERE', 'Yemek pişirilen kulplu kap'], ['TAVA', 'Sığ, yumurta pişirilen kap'],
   ['TABAK', 'Yemek konulan yuvarlak kap'], ['BARDAK', 'Su içilen kap'], ['FİNCAN', 'Çay ve kahve içilen küçük kap'], ['KAŞIK', 'Çorba içmeye yarayan araç'],
-  ['ÇATAL', 'Dişleri olan yemek aracı'], ['BIÇAK', 'Kesmeye yarayan keskin araç'], ['ÇAYDANLIK', 'Çay demlemeye yarayan iki katlı kap'], ['SÜPÜRGE', 'Yerleri süpüren araç'],
-  ['SABUN', 'Elleri temizleyen, köpüren madde'], ['HAVLU', 'Islak yeri kurulayan bez'], ['TARAK', 'Saç taramaya yarayan araç'], ['ŞEMSİYE', 'Yağmurdan koruyan açılır araç'],
+  ['ÇATAL', 'Dişleri olan yemek aracı'], ['BIÇAK', 'Kesmeye yarayan keskin araç'], ['ÇAYDANLIK', 'Çay demlemeye yarayan iki katlı kap'], ['SÜPÜRGE', 'Yerdeki toz ve çöpü toplayan araç'],
+  ['SABUN', 'Elleri temizleyen, köpüren madde'], ['HAVLU', 'Islak yeri kurulayan bez'], ['TARAK', 'Saçı düzeltmeye yarayan dişli araç'], ['ŞEMSİYE', 'Yağmurdan koruyan açılır araç'],
   ['ANAHTAR', 'Kilidi açan küçük metal'], ['KİLİT', 'Kapıyı kapalı tutan düzenek'], ['SAAT', 'Zamanı gösteren araç'], ['TAKVİM', 'Günleri ve ayları gösteren çizelge'],
   ['TELEFON', 'Uzaktan konuşmayı sağlayan araç'], ['TELEVİZYON', 'Görüntü ve ses veren ev aleti'], ['RADYO', 'Yalnızca ses veren yayın aracı'], ['BİLGİSAYAR', 'Ekranı ve klavyesi olan elektronik araç'],
   ['KUMBARA', 'Para biriktirilen kap'], ['VAZO', 'İçine çiçek konan kap'], ['MUM', 'Yanarak ışık veren, fitilli araç'], ['BALON', 'Hava ile şişirilen oyuncak'],
@@ -92,10 +92,10 @@ k('Taşıtlar ve Meslekler', [
   ['DOKTOR', 'Hastaları iyileştiren kişi'], ['HEMŞİRE', 'Hastalara bakan sağlık görevlisi'], ['ECZACI', 'İlaçları hazırlayıp veren kişi'], ['VETERİNER', 'Hayvanları tedavi eden kişi'],
   ['POLİS', 'Güvenliği sağlayan görevli'], ['ASKER', 'Vatanı koruyan kişi'], ['POSTACI', 'Mektup ve kargo dağıtan kişi'], ['FIRINCI', 'Ekmek yapan kişi'],
   ['AŞÇI', 'Yemek pişiren kişi'], ['TERZİ', 'Elbise diken kişi'], ['BERBER', 'Saç kesen kişi'], ['MARANGOZ', 'Tahtadan eşya yapan usta'],
-  ['ÇİFTÇİ', 'Tarlada ürün yetiştiren kişi'], ['BALIKÇI', 'Denizde balık tutan kişi'], ['ÇOBAN', 'Sürüyü otlatan kişi'], ['PİLOT', 'Uçağı kullanan kişi'],
+  ['ÇİFTÇİ', 'Tarlada ürün yetiştiren kişi'], ['BALIKÇI', 'Olta ya da ağla denizden avlanan kişi'], ['ÇOBAN', 'Sürüyü otlatan kişi'], ['PİLOT', 'Uçağı kullanan kişi'],
   ['KAPTAN', 'Gemiyi yöneten kişi'], ['ŞOFÖR', 'Araç kullanan kişi'], ['MİMAR', 'Binaların planını çizen kişi'], ['MÜHENDİS', 'Yapı ve makineleri tasarlayan kişi'],
-  ['GAZETECİ', 'Haber toplayıp yazan kişi'], ['YAZAR', 'Kitap yazan kişi'], ['RESSAM', 'Resim yapan sanatçı'], ['MÜZİSYEN', 'Müzik yapan sanatçı'],
-  ['OYUNCU', 'Filmde ve tiyatroda rol alan sanatçı'], ['BİLİM', 'Deney ve gözlemle elde edilen bilgi'], ['AVUKAT', 'Hakları savunan hukukçu'], ['MADENCİ', 'Yer altından maden çıkaran kişi']
+  ['GAZETECİ', 'Haber toplayıp yazan kişi'], ['YAZAR', 'Roman, öykü gibi eserleri kaleme alan kişi'], ['RESSAM', 'Resim yapan sanatçı'], ['MÜZİSYEN', 'Müzik yapan sanatçı'],
+  ['OYUNCU', 'Filmde ve tiyatroda rol alan sanatçı'], ['AVUKAT', 'Hakları savunan hukukçu'], ['MADENCİ', 'Yer altından kömür, bor gibi kaynakları çıkaran kişi']
 ]);
 
 k('Vücudumuz ve Sağlık', [

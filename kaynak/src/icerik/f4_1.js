@@ -16,7 +16,7 @@ const KAYAC = [
 const TOPRAK = [['humus', 'bitki ve hayvan artıklarının çürümesiyle oluşur', 'Toprağı verimli kılar.'],
   ['kum', 'iri taneli, suyu çabuk geçirir', 'Suyu tutmaz.'],
   ['kil', 'ince taneli, suyu zor geçirir', 'Yağmurda çamurlaşır.'],
-  ['killi tınlı toprak', 'tarım için en verimli topraktır', 'Su ve havayı dengede tutar.']];
+  ['killi tınlı toprak', 'kum ve kilin dengeli karışımı olup tarıma çok uygundur', 'Su ve havayı dengede tutar.']];
 const DUNYA_HAREKET = [
   ['kendi ekseni etrafında dönme', '24 saat', 'gece ve gündüz oluşur'],
   ['Güneş etrafında dolanma', '365 gün 6 saat', 'mevsimler oluşur']

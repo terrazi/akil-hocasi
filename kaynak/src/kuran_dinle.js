@@ -94,6 +94,9 @@ const KuranDinle = {
     const a = this.a = new Audio('kuran/' + kdNo(no) + '.mp3');
     a.preload = 'auto'; a.playbackRate = KD_HIZLAR[this.hizNo];
     a.addEventListener('timeupdate', function () { if (self.a === a) self.guncelle(); });
+    a.addEventListener('seeked', function () { if (self.a === a) self.guncelle(); });
+    /* "timeupdate" saniyede ~4 kez gelir: âyet vurgusu sesin gerisinde kalırdı. Çalarken vurgu 100 ms'de bir yoklanır (kayıt ondalık saniye hassasiyetinde). */
+    const tik = setInterval(function () { if (self.a !== a) { clearInterval(tik); return; } if (!a.paused && !a.ended) self.metin(); }, 100);
     a.addEventListener('loadedmetadata', function () { if (self.a === a) self.guncelle(); });
     a.addEventListener('play', function () { if (self.a === a) self.guncelle(); });
     a.addEventListener('pause', function () { if (self.a === a) self.guncelle(); });

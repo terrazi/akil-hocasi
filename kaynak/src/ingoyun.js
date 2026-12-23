@@ -15,7 +15,7 @@ const IO_KELIME = [
   ['door', 'door', 'kapı', 'dor'], ['table', 'table', 'masa', 'teybıl'], ['lamp', 'lamp', 'lamba', 'lemp'],
   ['fridge', 'fridge', 'buzdolabı', 'fric'], ['pot', 'pot', 'tencere', 'pot'], ['cup', 'cup', 'fincan', 'kap'],
   ['plate', 'plate', 'tabak', 'pleyt'], ['spoon', 'spoon', 'kaşık', 'spun'], ['bread', 'bread', 'ekmek', 'bred'],
-  ['soufa', 'soufa', 'koltuk', 'soufa'], ['television', 'television', 'televizyon', 'telivijın'], ['bed', 'bed', 'yatak', 'bed'],
+  ['sofa', 'sofa', 'koltuk', 'soufa'], ['television', 'television', 'televizyon', 'telivijın'], ['bed', 'bed', 'yatak', 'bed'],
   ['wardrobe', 'wardrobe', 'gardırop', 'vordrob'], ['carpet', 'carpet', 'halı', 'karpit'], ['mirror', 'mirror', 'ayna', 'mirır'],
   ['bathtub', 'bathtub', 'küvet', 'bathtab'], ['sink', 'sink', 'lavabo', 'sink'], ['towel', 'towel', 'havlu', 'tauıl'],
   ['toothbrush', 'toothbrush', 'diş fırçası', 'tuthbraş'], ['plant', 'plant', 'saksı bitkisi', 'plent'],

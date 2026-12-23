@@ -1,7 +1,7 @@
 # TÜRKÇE YAZIM TARAMASI (zeyrek morfolojik çözümleyici): anlatım ve soru metinlerinde çözümlenemeyen sözcükleri listeler.
 import json, re, collections, sys, time
 import zeyrek
-d = json.load(open('/tmp/tum_dump3.json'))
+d = json.load(open('/tmp/tum_dump4.json'))
 AR = re.compile(r'[\u0600-\u06FF]')
 kelime = collections.Counter(); yer = collections.defaultdict(set)
 RE = re.compile(r"[A-Za-zÇĞİÖŞÜçğıöşüÂÎÛâîû]+(?:[’'][A-Za-zÇĞİÖŞÜçğıöşüÂÎÛâîû]+)?")

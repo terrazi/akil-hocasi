@@ -355,7 +355,7 @@ function kutla(t) { const ad = Oturum.ad(); return ad && (window.__adHep || Math
    hafif ton ve hız farkıyla ayrılır. Sesin kadın mı erkek mi olduğu adından bilinmiyorsa yönetici "Sesler" bölümünde dinleyip işaretler.
    Her karakterin ses türü ve tonu ayrıca ayarlanabilir (Ayar: sesCins, cins, ton). */
 const Ses = (function () {
-  const sy = window.speechSynthesis, yerel = window.BaTTS || null; let sesler = [], sira = 0, sonBitince = null;
+  const sy = window.speechSynthesis, yerel = window.BaTTS || null; let sesler = [], sira = 0, sonBitince = null, agizBekle = 0;
   const BILINEN = [[/yelda|emel|seda|filiz|google t[üu]rk[çc]e/i, 'k'], [/(^|[^a-z])cem([^a-z]|$)|ahmet|tolga/i, 'e']];
   function tara() {
     if (yerel) {
@@ -381,7 +381,9 @@ const Ses = (function () {
   /* karakterin tonu: yönetici değiştirdiyse o, değiştirmediyse karakterin kendi tonu */
   function ton(k) { const t = (Ayar.al().ton || {})[k.id]; return typeof t === 'number' && t >= 0.5 && t <= 2 ? t : k.perde; }
   function yenile() { tara(); if (yerel) console.log('BA_TTS sesler=' + sesler.length); if (typeof seslerCiz === 'function') { seslerCiz(); tonCiz(); } }
-  if (yerel) { tara(); window.__ttsReady = yenile; window.__ttsBitti = function (id) { if (+id === sira) { Canli.konus(0); const b = sonBitince; sonBitince = null; if (b) b(); } }; }
+  if (yerel) { tara(); window.__ttsReady = yenile; window.__ttsBitti = function (id) { if (+id === sira) { agizBekle = 0; Canli.konus(0); const b = sonBitince; sonBitince = null; if (b) b(); } };
+    /* konuşma motoru sesi gerçekten başlatınca ağız hareketi başlar (motor ilk cümlede ya da ses değişince gecikebiliyor) */
+    window.__ttsBasla = function (id) { if (+id === sira && agizBekle) { const m = agizBekle; agizBekle = 0; Canli.konus(m); } }; }
   else if (sy) {
     tara(); try { sy.onvoiceschanged = yenile; } catch (e) { /* yoksay */ }
     /* Mobil tarayıcılarda ses listesi geç gelir: birkaç kez yeniden tara. */
@@ -396,11 +398,17 @@ const Ses = (function () {
     };
     ['pointerdown', 'touchstart', 'keydown'].forEach(function (t) { window.addEventListener(t, kilitAc, { capture: true, passive: true }); });
   }
+  /* Karakterin ağzı: Android'de motorun "başladım" bildirimi gelince (gelmezse 1,5 sn sonra), tarayıcıda hemen */
+  function agizAc(ms) {
+    if (!yerel) { Canli.konus(ms); return; }
+    agizBekle = ms; const id = sira;
+    setTimeout(function () { if (id === sira && agizBekle) { const m = agizBekle; agizBekle = 0; Canli.konus(m); } }, 1500);
+  }
   function konus(metin, ses, perde, hiz, bitince) {
     const id = ++sira;
     klipDur();
     if (yerel) {
-      try { sonBitince = bitince || null; yerel.speak(kesirSes(metin), ses ? ses.id : '', String(hiz), String(perde), String(id)); return true; } catch (e) { sonBitince = null; return false; }
+      try { sonBitince = bitince || null; yerel.speak(kesirSes(metin), ses ? ses.id : '', String(hiz), String(perde), String(id)); agizAc(String(metin).length * 140 + 5000); return true; } catch (e) { sonBitince = null; return false; }
     }
     if (!sy) return false;
     try {
@@ -408,7 +416,7 @@ const Ses = (function () {
       const u = new SpeechSynthesisUtterance(kesirSes(metin));
       u.lang = 'tr-TR'; if (ses && ses.v) u.voice = ses.v; u.rate = hiz; u.pitch = perde;
       u.onend = u.onerror = function () { if (id === sira) { Canli.konus(0); if (bitince) bitince(); } };
-      sy.speak(u); return true;
+      sy.speak(u); Canli.konus(String(metin).length * 140 + 5000); return true;
     } catch (e) { return false; }
   }
   /* başka dilde okuma (sözlüklerde İngilizce kelimeler): cihazda o dilin sesi varsa kullanılır, yoksa okunmaz */
@@ -455,14 +463,14 @@ const Ses = (function () {
       return false;
     }
     if (yerel) {
-      try { sonBitince = bitince || null; yerel.speakLang(metin, dil, String(h), '1', String(id)); return true; } catch (e) { sonBitince = null; return false; }
+      try { sonBitince = bitince || null; yerel.speakLang(metin, dil, String(h), '1', String(id)); agizAc(String(metin).length * 150 + 4000); return true; } catch (e) { sonBitince = null; return false; }
     }
     try {
       if (sy.speaking || sy.pending) sy.cancel();
       const u = new SpeechSynthesisUtterance(metin);
       u.voice = ls[0]; u.lang = ls[0].lang || dil; u.rate = h; u.pitch = 1;
       u.onend = u.onerror = function () { if (id === sira) { Canli.konus(0); if (bitince) bitince(); } };
-      sy.speak(u); return true;
+      sy.speak(u); Canli.konus(String(metin).length * 150 + 4000); return true;
     } catch (e) { return false; }
   }
   /* Dil dil ayrılmış parçaları art arda okur: Türkçe parça Türkçe sesle, İngilizce ve Arapça parça kendi sesiyle.
@@ -484,7 +492,6 @@ const Ses = (function () {
       if (!basarili) ilerle();
     };
     ilerle();
-    if (oldu) Canli.konus(uzunluk * 150 + 5000);
     return oldu;
   }
   const ayarDegis = function (alan, id, v) { const o = Ayar.al(); o[alan] = o[alan] || {}; if (v === null || v === undefined || v === '') delete o[alan][id]; else o[alan][id] = v; Ayar.yaz(o); };
@@ -544,7 +551,7 @@ const Ses = (function () {
         if (parcalar.length) return cokDilli(parcalar, k, bitince, metin.length);
       }
       const ok = konus(metin, sec(k), ton(k), k.hiz, bitince);
-      if (ok) { Canli.konus(String(metin).length * 140 + 5000); if (/^\s*Merhaba/.test(String(metin))) Canli.selam(); }
+      if (ok && /^\s*Merhaba/.test(String(metin))) Canli.selam();
       return ok;
     },
     /* dil: 'en' gibi. Cihazda o dilin sesi yoksa false döner (sayfa yazıyı gösterir, ses çıkmaz). */
@@ -566,11 +573,9 @@ const Ses = (function () {
     tazele: function () { yenile(); },
     soyleDil: function (metin, dil, bitince, hiz) {
       if (!(sy || yerel) || !st.sesAcik) { ++sira; return false; }
-      const ok = konusDil(String(metin), dil, bitince, hiz);
-      if (ok) Canli.konus(String(metin).length * 150 + 4000);
-      return ok;
+      return konusDil(String(metin), dil, bitince, hiz);
     },
-    sus: function () { sira++; sonBitince = null; klipDur(); Canli.konus(0); try { if (yerel) yerel.stop(); else if (sy) sy.cancel(); } catch (e) { /* yoksay */ } }
+    sus: function () { sira++; sonBitince = null; agizBekle = 0; klipDur(); Canli.konus(0); try { if (yerel) yerel.stop(); else if (sy) sy.cancel(); } catch (e) { /* yoksay */ } }
   };
 })();
 
@@ -1156,12 +1161,16 @@ const Oy = {
   adim: function () {
     const self = this, a = this.S.adimlar[this.k], hiz = window.__hiz || 1, t0 = performance.now();
     Tw.son = 0; if (a.fn) a.fn(); this.altyazi(adKat(a.alt));
-    let bitti = false; const konusuyor = Ses.soyle(adKat(a.say), function () { bitti = true; });
-    const enAz = konusuyor ? 350 : a.say.length * 74 + 650, sinir = a.say.length * 140 + 5000;
+    let bitti = false, bitisSure = 0; const konusuyor = Ses.soyle(adKat(a.say), function () { bitti = true; bitisSure = (performance.now() - t0) * hiz; });
+    const okuma = a.say.length * 74 + 650, sinir = a.say.length * 140 + 5000;
+    let enAz = konusuyor ? 350 : okuma;
     clearInterval(this.bek);
     this.bek = setInterval(function () {
       if (!self.oynuyor) return;
       const n = performance.now(), gecen = (n - t0) * hiz;
+      /* Konuşma motoru hata verip ya da o dilde ses bulamayıp cümleyi hemen "bitti" saydıysa (gerçek konuşma karakter başına en az ~25 ms sürer)
+         sahne yazıyı okutmadan geçmesin: sessiz anlatımdaki okuma süresi tanınır. */
+      if (bitti && konusuyor && a.say.length > 12 && bitisSure < a.say.length * 18) enAz = okuma;
       if ((bitti || !konusuyor || gecen > sinir) && gecen >= enAz && n >= Tw.son + 200 / hiz) {
         clearInterval(self.bek); self.k++;
         if (self.k < self.S.adimlar.length) self.adim(); else self.bitti();
