@@ -72,3 +72,4 @@ DERS A1 8-9. üniteler yazıldı (25.12 02:29): dil başına 9/20 ünite, 522 de
 DERS A1 10-11. üniteler + Ara sınav 2 yazıldı (25.12 02:35): dil başına 11/20 ünite, 638 ders sorusu + 50 sınav sorusu; HATA 0. Sırada 12. ve 13. ünite.
 DERS A1 12-13. üniteler yazıldı (25.12 02:41): dil başına 13/20 ünite, 754 ders sorusu; HATA 0. Sırada 14. ve 15. ünite + Ara sınav 3 (11-15).
 DERS A1 14-15. üniteler + Ara sınav 3 yazıldı (25.12 02:47): dil başına 15/20 ünite, 870 ders sorusu + 75 sınav sorusu; HATA 0. Gürcüce geçmiş zaman: yapan kişi -მ/-მა alır, წავიდა/მოვიდა/იყო/დაიღალა ile almaz. Sırada 16. ve 17. ünite.
+DERS A1 16-17. üniteler yazıldı (25.12 02:53): dil başına 17/20 ünite, 986 ders sorusu; HATA 0. Gürcüce gelecek zaman: nesne -ს alır, yapan kişi ek almaz; cansız çoğul özne tekil fiil alır. Sırada 18. ve 19. ünite.

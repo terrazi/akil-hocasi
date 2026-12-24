@@ -1,0 +1,172 @@
+# ünite|A1|17|{როგორ ხარ? ცუდად!}|Sağlık
+
+@ 1|Sözcük|Bedenimiz
+soz: თავი = baş, kafa
+soz: თვალი = göz|foto/1f441
+soz: ყური = kulak|foto/1f442
+soz: ცხვირი = burun|foto/1f443
+soz: პირი = ağız|foto/1f444
+soz: კბილი = diş|foto/1f9b7
+soz: ხელი = el, kol|foto/270b
+soz: ფეხი = ayak, bacak|foto/1f9b6
+soz: მუცელი = karın
+soz: ყელი = boğaz
+soz: ზურგი = sırt
+anlat: Gürcücede {ხელი} hem el hem kol, {ფეხი} hem ayak hem bacak için kullanılır.
+anlat: {ფეხბურთი} (futbol) sözcüğünün içinde de {ფეხი} vardı.
+orn: ორი თვალი და ერთი ცხვირი მაქვს. = İki gözüm ve bir burnum var.
+[dene]
+resim|foto/1f443|{ცხვირი}|{თვალი};{ყური};{პირი}|Burun {ცხვირი} demektir.
+dinle|{კბილი}|diş|boğaz;kulak;karın|{კბილი} diş demektir.
+sec|{ფეხი} hangi iki anlama gelir?|ayak ve bacak|el ve kol;göz ve kulak;baş ve boyun|{ხელი} ise el ve koldur.
+[test]
+resim|foto/1f442|{ყური}|{ცხვირი};{თვალი};{ყელი}|Kulak {ყური} demektir.
+resim|foto/1f441|{თვალი}|{ყური};{თავი};{კბილი}|Göz {თვალი} demektir.
+dinle|{მუცელი}|karın|sırt;boğaz;ağız|{მუცელი} karın demektir.
+sirala|“İki elim var.”|{მე ორი ხელი მაქვს.}|{ხელები}|Sayıdan sonra çoğul eki gelmez.
+esle|Eşleştir.|{თავი}=baş;{ყელი}=boğaz;{ზურგი}=sırt;{პირი}=ağız||Bedenin bölümleri.
+
+@ 2|Dil Bilgisi|Ağrıyor — {მტკივა}
+soz: მტკივა = ağrıyor (bende)
+soz: გტკივა = ağrıyor (sende)
+soz: სტკივა = ağrıyor (onda)
+orn: თავი მტკივა. = Başım ağrıyor.
+orn: რა გტკივა? = Neren ağrıyor?
+orn: ნინოს კბილი სტკივა. = Ninoʼnun dişi ağrıyor.
+orn: ფეხი აღარ მტკივა. = Ayağım artık ağrımıyor.
+anlat: {მ-, გ-} harflerini tanıyorsun: {მინდა, გინდა; მიყვარს, გიყვარს; მტკივა, გტკივა}. “O” için burada {ს-} gelir.
+anlat: “Başım” demek için {ჩემი} gerekmez. {თავი მტკივა} yeterlidir, çünkü {მ-} zaten “bende” der.
+anlat: Ağrısı olan kişi {-ს} alır: {ლუკას მუცელი სტკივა}.
+soz: აღარ = artık değil
+[dene]
+sec|“Dişim ağrıyor.” hangisidir?|{კბილი მტკივა.}|{კბილი გტკივა.};{კბილი სტკივა.};{კბილი მაქვს.}|{მ-} beni gösterir.
+dinle|{რა გტკივა?}|Neren ağrıyor?|Ne istiyorsun?;Başın mı ağrıyor?;Neresi ağrıyor onun?|{გ-} seni gösterir.
+sec|Boşluğa ne gelir? {ლუკა___ თავი სტკივა.}|{-ს}|{-მ};{-ზე};{-ში}|Ağrısı olan kişi {-ს} alır.
+[test]
+sec|Boşluğa ne gelir? {ბებიას ზურგი ___.}|{სტკივა}|{მტკივა};{გტკივა};{აქვს}|Nine “o”dur.
+sirala|“Karnım artık ağrımıyor.”|{მუცელი აღარ მტკივა.}|{სტკივა}|{აღარ} artık değil demektir.
+dinle|{ყელი მტკივა.}|Boğazım ağrıyor.|Kulağım ağrıyor.;Boğazın ağrıyor.;Sırtım ağrıyor.|{ყელი} boğaz demektir.
+sec|{თავი გტკივა?} kime sorulur?|sana|bana;ona;onlara|{გ-} seni gösterir.
+sec|Hangisi doğrudur?|{ნინოს ფეხი სტკივა.}|{ნინო ფეხი მტკივა.};{ნინომ ფეხი სტკივა.};{ნინო ფეხს გტკივა.}|{ნინო} + {-ს}
+
+@ 3|Sözcük|İyi değilim
+soz: ავად ვარ = hastayım
+soz: ცუდად ვარ = kötüyüm
+soz: უკეთ ვარ = daha iyiyim
+soz: სიცხე მაქვს = ateşim var|foto/1f912
+soz: მახველებს = öksürüyorum
+soz: სურდო = nezle|foto/1f927
+soz: დაღლილი ვარ = yorgunum
+soz: რა გჭირს? = Neyin var?
+orn: დღეს ავად ვარ. სკოლაში ვერ წავალ. = Bugün hastayım. Okula gidemeyeceğim.
+orn: გუშინ ცუდად ვიყავი, დღეს უკეთ ვარ. = Dün kötüydüm, bugün daha iyiyim.
+kon: ნინო: აფჩხი! = Hapşu!
+kon: ლუკა: იცოცხლე! = Çok yaşa!
+kon: ნინო: მადლობა. სურდო მაქვს. = Teşekkürler. Nezleyim.
+soz: იცოცხლე! = Çok yaşa! (hapşırana)
+soz: მალე გამოჯანმრთელდი! = Çabuk iyileş! Geçmiş olsun!
+anlat: {იცოცხლე} sözcüğü sözcüğüne “yaşa” demektir. Türkçedeki “Çok yaşa!” ile neredeyse aynı!
+[dene]
+sec|Biri hapşırdı. Ne dersin?|{იცოცხლე!}|{ნახვამდის!};{გემრიელად!};{ბოდიში!}|“Çok yaşa!”
+dinle|{ავად ვარ.}|Hastayım.|İyiyim.;Yorgunum.;Aç değilim.|{ავად} hasta demektir.
+resim|foto/1f912|{სიცხე მაქვს.}|{ფეხი მტკივა.};{კარგად ვარ.};{ყური მტკივა.}|Ateşim var.
+[test]
+sec|Hasta arkadaşına ne dersin?|{მალე გამოჯანმრთელდი!}|{გილოცავ!};{იყიდე!};{შენც!}|“Geçmiş olsun!”
+sec|{უკეთ ვარ} ne demektir?|daha iyiyim|daha kötüyüm;hastayım;yorgunum|{უკეთ} daha iyi demektir.
+dinle|{მახველებს.}|Öksürüyorum.|Hapşırıyorum.;Üşüyorum.;Gülüyorum.|{მახველებს} öksürüyorum demektir.
+sirala|“Dün hastaydım.”|{გუშინ ავად ვიყავი.}|{ვარ}|{ვიყავი} idim demektir.
+sec|{რა გჭირს?} ne zaman sorulur?|biri iyi görünmediğinde|biri yemek yerken;biri giderken;alışverişte|“Neyin var?”
+
+@ 4|Konuşma|Doktorda
+resim: kesif/vu-muayenehane
+soz: პაციენტი = hasta (doktora gelen)
+soz: გააღე! = Aç!
+soz: ღრმად ისუნთქე! = Derin nefes al!
+soz: დაისვენე! = Dinlen!
+kon: ექიმი: გამარჯობა, ლუკა. რა გტკივა? = Merhaba Luka. Neren ağrıyor?
+kon: ლუკა: ყველაფერი! თავი, ყელი და ხელი! = Her yerim! Başım, boğazım ve elim!
+kon: ექიმი: პირი გააღე, თუ შეიძლება. კარგი. ღრმად ისუნთქე! = Ağzını aç lütfen. İyi. Derin nefes al!
+kon: ექიმი: ყელი წითელია. სურდო გაქვს. = Boğazın kızarmış. Nezlesin.
+kon: ლუკა: და ხელი? ძალიან მტკივა! = Ya elim? Çok ağrıyor!
+kon: ექიმი: როდის დაიწყო? = Ne zaman başladı?
+kon: ლუკა: გუშინ. დავალება დიდი იყო! = Dün. Ödev çoktu!
+kon: ექიმი: მესმის! დღეს დაისვენე. = Anlıyorum! Bugün dinlen.
+soz: დაიწყო = başladı
+soz: მესმის = anlıyorum
+[dene]
+sec|Doktor ilk olarak ne soruyor?|neresinin ağrıdığını|adını;yaşını;okulunu|{რა გტკივა?}
+dinle|{პირი გააღე!}|Ağzını aç!|Ağzını kapat!;Kapıyı aç!;Gözünü aç!|{პირი} ağız demektir.
+sec|Boğazı ne renk?|{წითელი}|{თეთრი};{ყვითელი};{ლურჯი}|{ყელი წითელია.}
+[test]
+sec|Lukaʼnın neyi var?|nezlesi|kırık kolu;diş ağrısı;hiçbir şeyi|{სურდო გაქვს.}
+sec|Eli neden ağrıyor?|Çok ödev yazdı.|Düştü.;Futbol oynadı.;Davul çaldı.|{დავალება დიდი იყო!}
+sirala|“Bugün evde dinlen!”|{დღეს სახლში დაისვენე!}|{დაიწყო}|{დაისვენე} dinlen demektir.
+dinle|{როდის დაიწყო?}|Ne zaman başladı?|Ne zaman bitti?;Ne zaman geldin?;Nerede başladı?|{დაიწყო} başladı demektir.
+esle|Eşleştir.|{გააღე}=aç;{დაისვენე}=dinlen;{წაიღე}=yanına al;{მოდი}=gel||Emirler.
+
+@ 5|Konuşma|Eczane ve acil durum
+soz: აფთიაქი = eczane
+soz: წამალი = ilaç|foto/1f48a
+soz: საავადმყოფო = hastane|foto/1f3e5
+soz: სასწრაფო = ambulans, acil yardım
+soz: მჭირდება = ihtiyacım var
+soz: დამეხმარეთ! = Bana yardım edin!
+orn: ექიმი მჭირდება. = Doktora ihtiyacım var.
+orn: სად არის აფთიაქი? = Eczane nerede?
+kon: დედა: უკაცრავად, სად არის აფთიაქი? = Affedersiniz, eczane nerede?
+kon: კაცი: იქ, ბანკის გვერდით. = Orada, bankanın yanında.
+kon: დედა: ღიაა? = Açık mı?
+kon: კაცი: დიახ, ღამითაც ღიაა. = Evet, geceleyin de açık.
+soz: ღიაა = açık
+soz: დაკეტილია = kapalı
+kultur: Gürcistanʼda acil yardım numarası 112ʼdir. Türkiyeʼde de aynıdır!
+anlat: Önemli: Çocuklar ilacı yalnız bir büyükle birlikte alır. Kendini kötü hissedersen hemen bir büyüğe söyle.
+[dene]
+resim|foto/1f48a|{წამალი}|{აფთიაქი};{კანფეტი};{ბილეთი}|İlaç {წამალი} demektir.
+sec|Gürcistanʼda acil yardım numarası kaçtır?|112|911;999;155|Türkiyeʼdeki ile aynıdır.
+dinle|{დამეხმარეთ!}|Bana yardım edin!|Dinlenin!;Açın!;İyileşin!|Acil durumda söylenir.
+[test]
+resim|foto/1f3e5|{საავადმყოფო}|{აფთიაქი};{სკოლა};{სადგური}|Hastane {საავადმყოფო} demektir.
+sec|Eczane nerede?|bankanın yanında|okulun yanında;parkta;garda|{ბანკის გვერდით}
+sirala|“Eczane nerede?”|{სად არის აფთიაქი?}|{როდის}|{სად} nerede demektir.
+sec|{ღიაა} sözcüğünün karşıtı hangisidir?|{დაკეტილია}|{სავსეა};{მძიმეა};{ახალია}|Açık ve kapalı.
+dinle|{ექიმი მჭირდება.}|Doktora ihtiyacım var.|Doktorum ben.;Doktor geldi.;Doktor nerede?|{მჭირდება} ihtiyacım var demektir.
+
+@ 6|Okuma|Lukaʼnın “hastalığı”
+resim: foto/1f6cf
+soz: საწოლი = yatak|foto/1f6cf
+soz: ტესტი = test, sınav
+soz: ხტება = zıplıyor
+oku: დილაა. ლუკა საწოლშია. = Sabah. Luka yatakta.
+oku: „დედა, ავად ვარ“, ამბობს ლუკა. „მუცელი მტკივა.“ = “Anne, hastayım” diyor Luka. “Karnım ağrıyor.”
+oku: „სიცხე გაქვს?“ – „არა ... მაგრამ თავიც მტკივა. და ყურიც!“ = “Ateşin var mı?” – “Hayır ... ama başım da ağrıyor. Kulağım da!”
+oku: დედა ფიქრობს. „დღეს ტესტი გაქვს?“ = Annesi düşünüyor. “Bugün testin mi var?”
+oku: „დიახ, მათემატიკის ტესტი“, ამბობს ლუკა ჩუმად. = “Evet, matematik testi” diyor Luka sessizce.
+oku: „მაგრამ, ლუკა, დღეს შაბათია!“ = “Ama Luka, bugün cumartesi!”
+oku: ლუკა საწოლიდან ხტება. „უკვე კარგად ვარ! სად არის ბურთი?“ = Luka yataktan fırlıyor. “Artık iyiyim! Top nerede?”
+soz: ფიქრობს = düşünüyor
+soz: ამბობს = diyor
+kultur: Tiflis, sıcak kükürtlü su hamamlarıyla ünlüdür. Şehrin adı {თბილი}, yani “ılık” sözcüğünden gelir.
+anlat: Şimdi sen yaz: Luka öğretmenine kısa bir not yazıyor. {ავად ვარ, მტკივა, ვერ მოვალ} sözlerini kullan.
+[dene]
+sec|Luka nerede?|yatakta|okulda;parkta;mutfakta|{ლუკა საწოლშია.}
+sec|Hangi testten kaçmak istiyor?|matematik|Gürcüce;müzik;tarih|{მათემატიკის ტესტი}
+sec|Bugün hangi gün?|{შაბათი}|{ორშაბათი};{პარასკევი};{ოთხშაბათი}|{დღეს შაბათია!}
+[test]
+sec|Lukaʼnın ateşi var mı?|Hayır.|Evet, çok yüksek.;Evet, biraz.;Metin söylemiyor.|{სიცხე გაქვს? – არა}
+sec|Luka neden birden iyileşti?|Okul olmadığını öğrendi.|İlaç içti.;Doktor geldi.;Çok uyudu.|Cumartesi okul yok!
+sec|Tiflisʼin adı hangi sözcükten gelir?|{თბილი}|{დიდი};{ძველი};{ლამაზი}|Sıcak su kaynaklarından dolayı.
+sirala|“Kulağım da çok ağrıyor.”|{ყურიც ძალიან მტკივა.}|{ყურს}|{-ც} “de, da” demektir.
+dinle|{უკვე კარგად ვარ!}|Artık iyiyim!|Hâlâ hastayım!;Daha iyi misin?;Kötüyüm!|{უკვე} artık demektir.
+
+@@ünite testi
+resim|foto/1f9b7|{კბილი}|{თვალი};{ცხვირი};{ხელი}|Diş {კბილი} demektir.
+sec|Boşluğa ne gelir? {ბავშვს მუცელი ___.}|{სტკივა}|{მტკივა};{გტკივა};{ჰყავს}|Çocuk “o”dur.
+dinle|{თავი მტკივა.}|Başım ağrıyor.|Başın ağrıyor.;Dişim ağrıyor.;Başım büyük.|{თავი} baş demektir.
+sirala|“Şimdi doktora ihtiyacım var.”|{ახლა ექიმი მჭირდება.}|{აფთიაქი}|{მჭირდება} ihtiyacım var demektir.
+sec|{მალე გამოჯანმრთელდი!} kime söylenir?|hasta birine|doğum günü olana;yemek yiyene;gidene|“Geçmiş olsun!”
+sec|{წამალი} nereden alınır?|{აფთიაქი}|{ბიბლიოთეკა};{სადგური};{კინო}|İlaç eczaneden alınır.
+dinle|{სიცხე გაქვს?}|Ateşin var mı?|Üşüyor musun?;Hava sıcak mı?;Ağrın var mı?|{სიცხე} burada ateş demektir.
+sec|“Artık ağrımıyor.” hangisidir?|{აღარ მტკივა.}|{ძალიან მტკივა.};{უკვე მტკივა.};{რა გტკივა?}|{აღარ} artık değil demektir.
+esle|Eşleştir.|{ყური}=kulak;{თვალი}=göz;{ხელი}=el;{ფეხი}=ayak||Bedenin bölümleri.
+yaz|“Baş” sözcüğünü Gürcüce yaz.|{თავი}||{თ ა ვ ი}

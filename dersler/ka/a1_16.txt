@@ -1,0 +1,181 @@
+# ünite|A1|16|{ხვალ}|Yarın
+
+@ 1|Sözcük|Yolculuk eşyaları ve zaman
+resim: foto/1f9f3
+soz: ხვალ = yarın
+soz: ზეგ = öbür gün
+soz: მალე = yakında
+soz: მომავალ კვირას = gelecek hafta
+soz: მომავალ წელს = gelecek yıl
+soz: ჩემოდანი = bavul|foto/1f9f3
+soz: რუკა = harita|foto/1f5fa
+soz: თვითმფრინავი = uçak|foto/2708
+soz: მატარებელი = tren|foto/1f682
+soz: პასპორტი = pasaport
+anlat: {თვითმფრინავი} uzun bir sözcük ama anlamı güzel: {თვით} “kendi”, {ფრინავს} “uçuyor”. Yani “kendi uçan”!
+orn: ხვალ კვირაა. = Yarın pazar.
+orn: ჩემოდანი მძიმეა. = Bavul ağır.
+soz: მძიმე = ağır
+[dene]
+resim|foto/2708|{თვითმფრინავი}|{მატარებელი};{ჩემოდანი};{ავტობუსი}|Uçak {თვითმფრინავი} demektir.
+dinle|{ზეგ}|öbür gün|yarın;dün;yakında|Yarından sonraki gün {ზეგ}.
+sec|Bugün cuma. {ხვალ} hangi gün?|{შაბათი}|{ხუთშაბათი};{კვირა};{ორშაბათი}|Yarın cumartesi.
+[test]
+resim|foto/1f5fa|{რუკა}|{პასპორტი};{წიგნი};{ჩემოდანი}|Harita {რუკა} demektir.
+sec|{მომავალ კვირას} ne demektir?|gelecek hafta|geçen hafta;her pazar;bu hafta|{გასულ კვირას} geçen hafta, {მომავალ კვირას} gelecek hafta.
+dinle|{მალე}|yakında|geç;dün;her zaman|{მალე} yakında demektir.
+sirala|“Bavulum çok ağır.”|{ჩემი ჩემოდანი ძალიან მძიმეა.}|{რუკა}|{მძიმე} ağır demektir.
+esle|Eşleştir.|{ხვალ}=yarın;{ზეგ}=öbür gün;{გუშინ}=dün;{დღეს}=bugün||Zaman sözcükleri.
+
+@ 2|Dil Bilgisi|Gideceğim, geleceğim
+soz: წავალ = gideceğim
+soz: წახვალ = gideceksin
+soz: წავა = gidecek
+soz: წავალთ = gideceğiz
+soz: მოვალ = geleceğim
+soz: მოხვალ = geleceksin
+soz: მოვა = gelecek
+orn: ხვალ ბათუმში წავალ. = Yarın Batumʼa gideceğim.
+orn: როდის მოხვალ? = Ne zaman geleceksin?
+orn: ბებია ზეგ მოვა. = Nine öbür gün gelecek.
+orn: ჩვენ მატარებლით წავალთ. = Biz trenle gideceğiz.
+anlat: Yön heceleri yine burada: {წა-} buradan uzağa, {მო-} buraya doğru.
+anlat: Üç zamanı yan yana gör: {წავედი} gittim, {მივდივარ} gidiyorum, {წავალ} gideceğim.
+[dene]
+sec|“Yarın okula gideceğim.” hangisidir?|{ხვალ სკოლაში წავალ.}|{ხვალ სკოლაში წავედი.};{ხვალ სკოლაში მოვიდა.};{გუშინ სკოლაში წავალ.}|{წავალ} gideceğim demektir.
+dinle|{მოვა}|gelecek|gidecek;geldi;geleceğim|{მო-} buraya doğru.
+sirala|“Biz otobüsle gideceğiz.”|{ჩვენ ავტობუსით წავალთ.}|{წავალ}|“Biz” için sonda {-თ} vardır.
+[test]
+sec|Boşluğa ne gelir? {ბაბუა ხვალ ჩვენთან ___.} (gelecek)|{მოვა}|{მოვალ};{წავა};{მოვიდა}|Dede “o”dur ve buraya gelecek.
+sec|Boşluğa ne gelir? {შენ როდის ___?} (gideceksin)|{წახვალ}|{წავალ};{წავა};{მოხვალ}|“Sen” biçiminde {ხ} vardır.
+sec|Hangisi geçmiş zamandır?|{წავედი}|{წავალ};{წავა};{წავალთ}|{წავედი} gittim demektir.
+dinle|{ხვალ არ მოვალ.}|Yarın gelmeyeceğim.|Yarın geleceğim.;Yarın gelmeyecek.;Dün gelmedim.|{არ} olumsuz yapar.
+esle|Eşleştir.|{წავალ}=gideceğim;{წავა}=gidecek;{მოვალ}=geleceğim;{მოვა}=gelecek||Yön ve kişi.
+
+@ 3|Dil Bilgisi|Göreceğim, yapacağım, olacağım
+soz: ვნახავ = göreceğim
+soz: ვიყიდი = satın alacağım
+soz: გავაკეთებ = yapacağım
+soz: ვიქნები = olacağım
+soz: იქნება = olacak
+orn: ხვალ ზღვას ვნახავ. = Yarın denizi göreceğim.
+orn: ბილეთს ვიყიდი. = Bilet alacağım.
+orn: რას გააკეთებ ხვალ? = Yarın ne yapacaksın?
+orn: ხვალ სახლში ვიქნები. = Yarın evde olacağım.
+orn: ზეგ მზიანი ამინდი იქნება. = Öbür gün hava güneşli olacak.
+anlat: Gelecek zamanda nesne yine {-ს} alır: {ფილმს ვნახავ}. Geçmişte ise almıyordu: {ფილმი ვნახე}.
+anlat: Yapan kişi de ek almaz: {ნინო ფილმს ნახავს}, Nino film görecek. {ნინომ} yalnız geçmişte!
+anlat: “Sen” için {ვ} düşer: {ნახავ} göreceksin, {იყიდი} alacaksın, {იქნები} olacaksın. “O” için sonda {-ს} gelir: {ნახავს, იყიდის}.
+soz: ბილეთი = bilet|foto/1f3ab
+[dene]
+sec|“Film göreceğim.” hangisidir?|{ფილმს ვნახავ.}|{ფილმი ვნახე.};{ფილმმა ვნახავ.};{ფილმში ვნახე.}|Gelecekte nesne {-ს} alır.
+dinle|{ბილეთს ვიყიდი.}|Bilet alacağım.|Bilet aldım.;Bilet alacak.;Bilet istiyorum.|{ვიყიდი} satın alacağım, {ვიყიდე} satın aldım.
+sec|{იქნება} ne demektir?|olacak|idi;var;olacağım|{იყო} idi, {იქნება} olacak.
+[test]
+sec|Boşluğa ne gelir? {___ ხვალ ზღვას ნახავს.}|{ნინო}|{ნინომ};{ნინოში};{ნინოთი}|{-მ} yalnız geçmiş zamanda gelir.
+sirala|“Yarın okulda olacağım.”|{ხვალ სკოლაში ვიქნები.}|{იყო}|{ვიქნები} olacağım demektir.
+sec|{რას გააკეთებ?} ne demektir?|Ne yapacaksın?|Ne yaptın?;Ne yapıyorum?;Ne yapacak?|{რა გააკეთე?} geçmiş, {რას გააკეთებ?} gelecektir.
+dinle|{ხვალ თბილი ამინდი იქნება.}|Yarın hava ılık olacak.|Dün hava ılıktı.;Bugün hava ılık.;Yarın hava soğuk olacak.|{თბილი} ılık demektir.
+resim|foto/1f3ab|{ბილეთი}|{რუკა};{პასპორტი};{ფული}|Bilet {ბილეთი} demektir.
+
+@ 4|Konuşma|Bilet alıyorum
+resim: foto/1f682
+soz: სადგური = istasyon, gar
+soz: ბაქანი = peron
+soz: ადგილი = yer, koltuk
+soz: გადის = kalkıyor
+soz: ჩადის = varıyor
+soz: თბილისიდან ბათუმამდე = Tiflisʼten Batumʼa kadar
+anlat: {-დან} “-den”, {-მდე} “-e kadar” demektir: {ბათუმამდე} Batumʼa kadar.
+kon: ელენე: გამარჯობა! ერთი ბილეთი ბათუმამდე, თუ შეიძლება. = Merhaba! Batumʼa bir bilet lütfen.
+kon: მოლარე: როდის მიდიხართ? = Ne zaman gidiyorsunuz?
+kon: ელენე: ხვალ დილით. = Yarın sabah.
+kon: მოლარე: მატარებელი რვა საათზე გადის. = Tren saat sekizde kalkıyor.
+kon: ელენე: კარგი. მინდა ადგილი ფანჯარასთან. = Tamam. Pencere kenarında yer istiyorum.
+kon: მოლარე: ინებეთ. მეორე ბაქანი. = Buyurun. İkinci peron.
+kon: ელენე: ერთი კითხვა მაქვს. ზღვა მარჯვნივ იქნება თუ მარცხნივ? = Bir sorum var. Deniz sağda mı olacak solda mı?
+kon: მოლარე: ჯერ მთები იქნება! ზღვა ბოლოს! = Önce dağlar olacak! Deniz en sonda!
+soz: მოლარე = gişe görevlisi, kasiyer
+soz: კითხვა = soru
+soz: ჯერ = önce
+soz: ბოლოს = sonunda, en sonda
+[dene]
+sec|Elene nereye gidiyor?|{ბათუმი}|{თბილისი};{ქუთაისი};{მესტია}|{ბათუმამდე} Batumʼa kadar demektir.
+sec|Tren saat kaçta kalkıyor?|sekizde|yedide;dokuzda;ikide|{რვა საათზე გადის.}
+dinle|{ადგილი ფანჯარასთან}|pencere kenarında yer|kapı yanında yer;ikinci peron;açık pencere|{ფანჯარა} pencere demektir.
+[test]
+sec|{-მდე} hangi anlamı verir?|-e kadar|-den;-in yanında;ile|{ბათუმამდე} Batumʼa kadar.
+sirala|“Tren saat onda kalkıyor.”|{მატარებელი ათ საათზე გადის.}|{ჩადის}|{გადის} kalkıyor, {ჩადის} varıyor.
+sec|Tren hangi perondan kalkacak?|ikinci|birinci;sekizinci;üçüncü|{მეორე ბაქანი}
+sec|Görevliye göre deniz ne zaman görünecek?|yolun sonunda|hemen;yolun başında;hiç|{ზღვა ბოლოს!}
+dinle|{ერთი ბილეთი, თუ შეიძლება.}|Bir bilet lütfen.|İki bilet lütfen.;Bir bavul lütfen.;Bilet ne kadar?|{ერთი} bir demektir.
+
+@ 5|Dinleme|Bavul hazırlıyoruz
+resim: foto/1f9f3
+soz: წაიღე! = Yanına al!
+soz: წავიღებ = yanıma alacağım
+soz: საჭირო = gerekli
+soz: ყველაფერი = her şey
+kon: დედა: ლუკა, ხვალ მთაში წავალთ. რას წაიღებ? = Luka, yarın dağa gideceğiz. Yanına ne alacaksın?
+kon: ლუკა: ბურთს, გიტარას და დოლს! = Topu, gitarı ve davulu!
+kon: დედა: ლუკა, იქ ცივა! ქურთუკი საჭიროა. = Luka, orası soğuk! Mont gerekli.
+kon: ლუკა: კარგი, ქურთუკსაც წავიღებ. = Tamam, montu da alacağım.
+kon: დედა: წინდები? ქუდი? = Çoraplar? Şapka?
+kon: ლუკა: ჩემოდანი უკვე სავსეა! = Bavul zaten dolu!
+kon: დედა: მაშინ დოლი სახლში დარჩება. = O zaman davul evde kalacak.
+kon: ლუკა: კარგი ... დოლზე ბებია დაუკრავს! = Tamam ... Davulu ninem çalar!
+soz: სავსე = dolu
+soz: დარჩება = kalacak
+soz: დაუკრავს = çalacak (çalgı)
+[dene]
+sec|Nereye gidecekler?|dağa|denize;okula;pazara|{მთაში წავალთ.}
+sec|Luka önce ne almak istiyor?|top, gitar ve davul|mont ve şapka;kitap ve defter;ekmek ve su|{ბურთს, გიტარას და დოლს!}
+dinle|{ჩემოდანი სავსეა.}|Bavul dolu.|Bavul ağır.;Bavul boş.;Bavul küçük.|{სავსე} dolu demektir.
+[test]
+sec|Mont neden gerekli?|Dağ soğuk.|Yağmur yağıyor.;Mont yeni.;Bavul boş.|{იქ ცივა!}
+sec|Evde ne kalacak?|davul|gitar;top;şapka|{დოლი სახლში დარჩება.}
+sirala|“Ben haritayı da yanıma alacağım.”|{მე რუკასაც წავიღებ.}|{წაიღე}|{-ც} “de, da” demektir.
+sec|{ყველაფერი} sözcüğünün karşıtı hangisidir?|{არაფერი}|{საჭირო};{სავსე};{მალე}|Her şey ve hiçbir şey.
+dinle|{წაიღე ქუდი!}|Şapkayı yanına al!|Şapkayı alacağım.;Şapka gerekli.;Şapkam var.|{წაიღე} yanına al demektir.
+
+@ 6|Kültür|Svanetiʼye yolculuk
+resim: foto/1f3d4
+soz: კოშკი = kule
+soz: თოვლიანი = karlı
+soz: ვარსკვლავი = yıldız
+soz: ღამე = gece
+oku: ხვალ სვანეთში წავალთ. = Yarın Svanetiʼye gideceğiz.
+oku: სვანეთი მაღალი მთების მხარეა. = Svaneti yüksek dağların bölgesidir.
+oku: მესტიაში ძველ კოშკებს ვნახავთ. = Mestiaʼda eski kuleleri göreceğiz.
+oku: მერე უშგულში წავალთ. უშგული პატარა სოფელია. = Sonra Uşguliʼye gideceğiz. Uşguli küçük bir köydür.
+oku: იქ თოვლიანი მთაა: შხარა. = Orada karlı bir dağ var: Şhara.
+oku: ღამით ბევრ ვარსკვლავს ვნახავ. = Gece çok yıldız göreceğim.
+oku: მამა ამბობს: „ტელეფონი იქ ცუდად მუშაობს.“ = Babam “Orada telefon kötü çalışıyor” diyor.
+oku: მე ვამბობ: „კარგია! ვარსკვლავები კარგად მუშაობს!“ = Ben “İyi ya! Yıldızlar iyi çalışıyor!” diyorum.
+soz: მხარე = bölge, yan
+soz: მუშაობს = çalışıyor
+soz: ვამბობ = diyorum
+kultur: Svaneti kuleleri taştandır. Aileler yüzyıllar önce tehlike anında bu kulelere sığınırdı. Yukarı Svaneti, UNESCO Dünya Mirası listesindedir. Uşguli birkaç küçük köyden oluşur ve 2.000 metrenin üzerindedir. Şhara ise Gürcistanʼın en yüksek dağıdır.
+anlat: Şimdi sen yaz: Gelecek hafta nereye gideceksin, ne göreceksin? İki cümle kur.
+[dene]
+sec|{კოშკი} ne demektir?|kule|dağ;köprü;yıldız|Mestiaʼnın eski kuleleri ünlüdür.
+sec|Uşguli nedir?|küçük bir köy|büyük bir şehir;bir nehir;bir dağ|{უშგული პატარა სოფელია.}
+sec|Eskiden aileler kulelere neden sığınırdı?|tehlikeden korunmak için|yıldız izlemek için;kar toplamak için;müzik çalmak için|Kültür notuna bak.
+[test]
+sec|Karlı dağın adı ne?|{შხარა}|{მესტია};{უშგული};{სვანეთი}|{თოვლიანი მთა}
+sec|Çocuk gece ne görecek?|yıldızlar|kuleler;telefon;tren|{ბევრ ვარსკვლავს ვნახავ.}
+sec|Çocuk telefona üzülüyor mu?|Hayır, yıldızlar ona yeter.|Evet, çok üzülüyor.;Evet, ağlıyor.;Hayır, yeni telefonu var.|{ვარსკვლავები კარგად მუშაობს!}
+sirala|“Eski kuleleri göreceğiz.”|{ძველ კოშკებს ვნახავთ.}|{ვნახე}|{ვნახავთ} göreceğiz demektir.
+dinle|{ხვალ სვანეთში წავალთ.}|Yarın Svanetiʼye gideceğiz.|Dün Svanetiʼye gittik.;Yarın Svanetiʼye gideceğim.;Svanetiʼden geleceğiz.|{წავალთ} gideceğiz demektir.
+
+@@ünite testi
+resim|foto/1f682|{მატარებელი}|{თვითმფრინავი};{ჩემოდანი};{სადგური}|Tren {მატარებელი} demektir.
+sec|Boşluğa ne gelir? {ჩვენ ზეგ ბათუმში ___.}|{წავალთ}|{წავედით};{წავა};{წავალ}|Öbür gün gelecektir ve “biz” vardır.
+dinle|{როდის მოხვალ?}|Ne zaman geleceksin?|Ne zaman geldin?;Ne zaman gideceksin?;Ne zaman gelecek?|{მოხვალ} geleceksin demektir.
+sec|“Bilet alacağım.” hangisidir?|{ბილეთს ვიყიდი.}|{ბილეთი ვიყიდე.};{ბილეთი მაქვს.};{ბილეთს იყიდის.}|Gelecekte nesne {-ს} alır.
+sirala|“Yarın hava iyi olacak.”|{ხვალ კარგი ამინდი იქნება.}|{იყო}|{იქნება} olacak demektir.
+sec|{თბილისიდან ბათუმამდე} ne demektir?|Tiflisʼten Batumʼa kadar|Batumʼdan Tiflisʼe kadar;Tiflis ve Batum;Tiflisʼin yanındaki Batum|{-დან} -den, {-მდე} -e kadar.
+sec|{ბაქანი} nerede bulunur?|garda|evde;ormanda;sınıfta|{ბაქანი} peron demektir.
+dinle|{ხვალ სახლში ვიქნები.}|Yarın evde olacağım.|Dün evdeydim.;Yarın eve gideceğim.;Yarın evde olacak.|{ვიქნები} olacağım demektir.
+esle|Eşleştir.|{ვნახავ}=göreceğim;{ვიყიდი}=satın alacağım;{წავალ}=gideceğim;{ვიქნები}=olacağım||Gelecek zaman.
+yaz|“Yarın” sözcüğünü Gürcüce yaz.|{ხვალ}||{ხ ვ ა ლ}

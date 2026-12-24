@@ -1,0 +1,173 @@
+# ünite|A1|16|{A great trip}|Harika bir gezi
+
+@ 1|Sözcük|Yolculuk
+resim: foto/1f9f3
+soz: suitcase = bavul|foto/1f9f3
+soz: ticket = bilet|foto/1f3ab
+soz: map = harita|foto/1f5fa
+soz: plane = uçak|foto/2708
+soz: train = tren|foto/1f682
+soz: camera = fotoğraf makinesi|foto/1f4f7
+soz: passport = pasaport
+soz: trip = gezi, yolculuk
+soz: journey = yolculuk (yolda geçen bölüm)
+soz: pack = bavul hazırlamak
+anlat: {Trip} gidip gelmenin tamamıdır: {a school trip}. {Journey} yoldaki süredir: {a long journey}.
+anlat: Araçlarda {by} kullanılır: {by train, by plane, by bus}. Yürüyerek ise {on foot}.
+[dene]
+resim|foto/1f4f7|{camera}|{ticket};{suitcase};{map}|Fotoğraf makinesi {camera} demektir.
+dinle|{suitcase}|bavul|bilet;uçak;harita|{Suitcase} bavul demektir.
+sec|“Yürüyerek” hangisidir?|{on foot}|{by foot};{with foot};{in foot}|Yalnız burada {on} gelir.
+[test]
+resim|foto/2708|{plane}|{train};{bus};{camera}|Uçak {plane} demektir.
+sec|Boşluğa ne gelir? {We go to London ___ train.}|{by}|{on};{with};{at}|Araçlarda {by} kullanılır.
+dinle|{a long journey}|uzun bir yolculuk|kısa bir yolculuk;uzun bir tatil;eski bir gezi|{Journey} yolda geçen süredir.
+sec|Yolunu bulmak için neye bakarsın?|{a map}|{a ticket};{a suitcase};{a passport}|{Map} harita demektir.
+esle|Eşleştir.|{trip}=gezi;{pack}=bavul hazırlamak;{ticket}=bilet;{plane}=uçak||Yolculuk sözcükleri.
+
+@ 2|Dil Bilgisi|{went, saw, ate}
+anlat: Bazı fiiller {-ed} almaz, bütünüyle değişir. Bunlara düzensiz fiil denir ve ezberlenir.
+soz: go – went = gitmek – gitti
+soz: see – saw = görmek – gördü
+soz: eat – ate = yemek – yedi
+soz: have – had = sahip olmak – vardı
+soz: come – came = gelmek – geldi
+soz: buy – bought = satın almak – satın aldı
+orn: We went to the seaside. = Deniz kıyısına gittik.
+orn: I saw a dolphin. = Bir yunus gördüm.
+orn: She ate two ice creams. = İki dondurma yedi.
+orn: They came home late. = Eve geç geldiler.
+anlat: Güzel haber: Geçmişte bütün kişiler aynıdır! {I went, you went, she went, they went}.
+anlat: {Bought} “boot” diye okunur; {gh} okunmaz.
+[dene]
+sec|{go} fiilinin geçmişi hangisidir?|{went}|{goed};{goes};{gone to}|{Go – went}
+sec|{see} fiilinin geçmişi hangisidir?|{saw}|{seed};{sees};{sawed}|{See – saw}
+dinle|{She ate an apple.}|Bir elma yedi.|Bir elma yiyor.;Bir elma aldı.;Bir elma gördü.|{Eat – ate}
+[test]
+sec|Boşluğa ne gelir? {Yesterday we ___ to the zoo.}|{went}|{go};{goed};{going}|{Yesterday} varsa geçmiş zaman kullanılır.
+sirala|“Büyük bir balık gördüm.”|{I saw a big fish.}|{see}|{See – saw}
+sec|{buy} fiilinin geçmişi hangisidir?|{bought}|{buyed};{buys};{boughted}|{Buy – bought}
+dinle|{They came by bus.}|Otobüsle geldiler.|Otobüsle gittiler.;Otobüsle geliyorlar.;Otobüsü gördüler.|{Come – came}
+esle|Eşleştir.|{went}=gitti;{saw}=gördü;{ate}=yedi;{came}=geldi||Düzensiz fiiller.
+
+@ 3|Dil Bilgisi|{Did you go? I didn't go.}
+anlat: Soruda ve olumsuzda düzensiz fiil de yalın biçimine döner. Geçmişi yalnız {did} gösterir.
+orn: Did you go to the museum? = Müzeye gittin mi?
+orn: Yes, I did. I went on Friday. = Evet. Cuma günü gittim.
+orn: I didn't see Tom. = Tomʼu görmedim.
+orn: What did you eat? = Ne yedin?
+orn: Where did they go? = Nereye gittiler?
+soz: take – took = almak, çekmek – aldı, çekti
+soz: drink – drank = içmek – içti
+soz: make – made = yapmak – yaptı
+soz: give – gave = vermek – verdi
+orn: I took a lot of photos. = Çok fotoğraf çektim.
+[dene]
+sec|“Gitmedim.” hangisidir?|{I didn't go.}|{I didn't went.};{I don't went.};{I wasn't go.}|{Didn't} + yalın fiil
+sirala|“Ne gördün?”|{What did you see?}|{saw}|Soruda fiil yalın kalır.
+dinle|{Where did you go?}|Nereye gittin?|Nereye gidiyorsun?;Ne zaman gittin?;Neredeydin?|{Where} nereye demektir.
+[test]
+sec|Boşluğa ne gelir? {Did she ___ a photo?}|{take}|{took};{takes};{taking}|{Did} varsa fiil yalındır.
+sec|Boşluğa ne gelir? {He ___ all the milk.} (içti)|{drank}|{drinked};{drink};{did drank}|{Drink – drank}
+sirala|“Hiç dondurma yemedik.”|{We didn't eat any ice cream.}|{ate}|{Didn't} + yalın fiil
+dinle|{She gave me a map.}|Bana bir harita verdi.|Bana bir harita sordu.;Ona bir harita verdim.;Bir harita aldı.|{Give – gave}
+sec|{What did you make?} sorusuna uygun yanıt hangisidir?|{I made a cake.}|{I make a cake did.};{I maked a cake.};{Yes, I did make.}|{Make – made}
+
+@ 4|Dinleme|Trenle Yorkʼa
+resim: foto/1f682
+soz: platform = peron
+soz: seat = koltuk
+soz: window = pencere
+soz: return ticket = gidiş dönüş bileti
+soz: leave = ayrılmak, kalkmak
+kon: Dad: Two return tickets to York, please. = Yorkʼa iki gidiş dönüş bileti lütfen.
+kon: Clerk: One adult and one child? = Bir yetişkin, bir çocuk mu?
+kon: Dad: That's right. What time does the train leave? = Evet. Tren saat kaçta kalkıyor?
+kon: Clerk: At ten fifteen, from platform four. = Onu çeyrek geçe, dördüncü perondan.
+kon: Lucy: Can I have the seat by the window? = Pencere kenarına oturabilir miyim?
+kon: Dad: Yes, of course. = Evet, elbette.
+kon: Lucy: Dad, did you bring the sandwiches? = Baba, sandviçleri getirdin mi?
+kon: Dad: Oh no! They're on the kitchen table! = Eyvah! Mutfak masasında kaldılar!
+soz: adult = yetişkin
+soz: child = çocuk
+soz: bring = getirmek
+kultur: York şehrindeki Ulusal Demiryolu Müzesiʼnde ({National Railway Museum}) eski lokomotifler sergilenir. Yolcu taşıyan ilk buharlı trenlerden bazıları da İngiltereʼde çalışmıştır.
+[dene]
+sec|Nereye gidiyorlar?|{York}|{London};{Oxford};{Bath}|{Tickets to York}
+dinle|{ten fifteen}|10.15|10.50;5.15;10.05|{Fifteen} on beş, {fifty} elli.
+sec|{Return ticket} ne demektir?|gidiş dönüş bileti|tek yön bilet;müze bileti;çocuk bileti|{Return} dönmek demektir.
+[test]
+sec|Tren hangi perondan kalkıyor?|{four}|{ten};{fifteen};{two}|{From platform four}
+sec|Sandviçler nerede?|mutfak masasında|çantada;trende;peronda|{They're on the kitchen table!}
+sirala|“Tren saat kaçta kalkıyor?”|{What time does the train leave?}|{leaves}|{Does} varsa fiil yalındır.
+dinle|{a seat by the window}|pencere kenarında bir koltuk|kapı yanında bir koltuk;açık bir pencere;dördüncü peron|{By} burada yanında demektir.
+sec|Kaç kişi yolculuk ediyor?|iki|bir;üç;dört|{One adult and one child}
+
+@ 5|Yazma|Kartpostal yazıyorum
+resim: foto/2709
+soz: postcard = kartpostal
+soz: Dear Emma, = Sevgili Emma,
+soz: Love, = Sevgiler, (yakınlara)
+soz: See you soon! = Yakında görüşürüz!
+soz: stamp = pul
+soz: weather = hava durumu
+oku: Dear Emma, = Sevgili Emma,
+oku: We're in Cornwall. The weather is lovely! = Cornwallʼdayız. Hava çok güzel!
+oku: Yesterday we went to the beach and I made a big sandcastle. = Dün kumsala gittik ve büyük bir kumdan kale yaptım.
+oku: Then a seagull took my chips! = Sonra bir martı patateslerimi aldı!
+oku: See you soon! Love, Lucy = Yakında görüşürüz! Sevgiler, Lucy
+soz: sandcastle = kumdan kale
+soz: seagull = martı
+anlat: Kartpostalın sırası: 1) {Dear ...,} 2) neredesin, hava nasıl 3) ne yaptın 4) {See you soon!} 5) {Love,} ve adın.
+anlat: Şimdi sen yaz: Sevdiğin bir yerden arkadaşına kartpostal gönder.
+[dene]
+sec|Kartpostal nasıl başlar?|{Dear Emma,}|{Love, Emma};{See you, Emma};{Stamp Emma,}|{Dear} sevgili demektir.
+sec|Patatesleri kim aldı?|bir martı|bir köpek;Emma;Lucyʼnin babası|{A seagull took my chips!}
+dinle|{See you soon!}|Yakında görüşürüz!|Dün görüştük!;İyi geceler!;Hoş geldin!|{Soon} yakında demektir.
+[test]
+sec|Lucy nerede?|{Cornwall}|{York};{London};{Oxford}|{We're in Cornwall.}
+sec|Lucy dün ne yaptı?|kumdan kale|pasta;resim;uçurtma|{I made a big sandcastle.}
+sec|Yakın birine yazarken en sona ne gelir?|{Love,}|{Dear,};{Hello,};{Yesterday,}|Sevgiler anlamındadır.
+sirala|“Hava çok güzel.”|{The weather is lovely.}|{are}|{Weather} tekildir.
+sec|Zarfın üstüne ne yapıştırılır?|{a stamp}|{a seat};{a platform};{a seagull}|{Stamp} pul demektir.
+
+@ 6|Okuma|{Our school trip} — Okul gezimiz
+resim: kesif/sa-muze
+soz: dinosaur = dinozor
+soz: bone = kemik
+soz: guide = rehber
+soz: count = saymak
+oku: Last Thursday our class went to a museum in London. = Geçen perşembe sınıfımız Londraʼda bir müzeye gitti.
+oku: We saw dinosaur bones and a very big blue whale. = Dinozor kemikleri ve çok büyük bir mavi balina gördük.
+oku: At lunchtime we ate our sandwiches in the garden. = Öğle vakti bahçede sandviçlerimizi yedik.
+oku: Then Miss Green counted us: "Twenty-two, twenty-three ... twenty-five?" = Sonra Bayan Green bizi saydı: “Yirmi iki, yirmi üç ... yirmi beş mi?”
+oku: "But we came with twenty-four children!" she said. = “Ama biz yirmi dört çocukla gelmiştik!” dedi.
+oku: A little boy smiled. "Hello! Your sandwiches are better than ours." = Küçük bir oğlan gülümsedi. “Merhaba! Sizin sandviçleriniz bizimkilerden daha güzel.”
+oku: His teacher came and said, "Thank you!" = Öğretmeni gelip “Teşekkürler!” dedi.
+soz: whale = balina
+soz: say – said = söylemek – söyledi
+soz: smile = gülümsemek
+kultur: Londraʼdaki Doğa Tarihi Müzesiʼnin ({Natural History Museum}) büyük salonunda gerçek bir mavi balina iskeleti asılıdır. Adı {Hope}, yani “Umut”tur.
+anlat: {Said} “sed” diye okunur.
+[dene]
+sec|Sınıf nereye gitti?|müzeye|hayvanat bahçesine;kumsala;tiyatroya|{went to a museum}
+sec|Sınıfta kaç çocuk geldi?|24|25;23;22|{We came with twenty-four children!}
+sec|Fazladan gelen çocuk kimdi?|başka bir okulun öğrencisi|rehberin oğlu;Bayan Greenʼin kardeşi;bir hayalet|Kendi öğretmeni gelip aldı.
+[test]
+sec|Çocuk neden onların yanındaydı?|Sandviçleri daha çok sevdi.|Balinadan korktu.;Yolu sordu.;Fotoğraf çekti.|{Your sandwiches are better than ours.}
+sec|Doğa Tarihi Müzesiʼndeki {Hope} nedir?|mavi balina iskeleti|bir dinozor;bir rehber;bir tren|Kültür notuna bak.
+sirala|“Dinozor kemikleri gördük.”|{We saw dinosaur bones.}|{see}|{See – saw}
+sec|{say} fiilinin geçmişi hangisidir?|{said}|{sayed};{says};{saw}|{Say – said}
+dinle|{We ate in the garden.}|Bahçede yedik.|Bahçede yiyoruz.;Bahçeye gittik.;Bahçede oynadık.|{Eat – ate}
+
+@@ünite testi
+sec|{come} fiilinin geçmişi hangisidir?|{came}|{comed};{comes};{camed}|{Come – came}
+sec|Boşluğa ne gelir? {We went to Bath ___ bus.}|{by}|{on};{with};{in the}|Araçlarda {by} kullanılır.
+sirala|“Dün nereye gittin?”|{Where did you go yesterday?}|{went}|{Did} varsa fiil yalındır.
+dinle|{I took a photo.}|Fotoğraf çektim.|Fotoğraf çekiyorum.;Fotoğraf gördüm.;Fotoğraf çekmedim.|{Take – took}
+sec|“Onu görmedi.” hangisidir?|{She didn't see him.}|{She didn't saw him.};{She not saw him.};{She doesn't saw him.}|{Didn't} + yalın fiil
+resim|foto/1f5fa|{map}|{ticket};{passport};{camera}|Harita {map} demektir.
+sec|{Dear} ne demektir?|sevgili|sevgiler;yakında;merhaba|Mektup ve kartpostal başında kullanılır.
+dinle|{platform four}|dördüncü peron|dört koltuk;saat dört;on dördüncü peron|{Platform} peron demektir.
+esle|Eşleştir.|{bought}=satın aldı;{had}=vardı;{gave}=verdi;{made}=yaptı||Düzensiz fiiller.
+yaz|{go} fiilinin geçmişini yaz.|{went}||{w e n t}

@@ -1,0 +1,178 @@
+# ünite|A1|17|{Feeling ill}|Kendimi kötü hissediyorum
+
+@ 1|Sözcük|Bedenimiz
+soz: head = baş
+soz: eye = göz|foto/1f441
+soz: ear = kulak|foto/1f442
+soz: nose = burun|foto/1f443
+soz: mouth = ağız|foto/1f444
+soz: hand = el|foto/270b
+soz: arm = kol
+soz: leg = bacak|foto/1f9b5
+soz: foot – feet = ayak – ayaklar|foto/1f9b6
+soz: tooth – teeth = diş – dişler|foto/1f9b7
+soz: back = sırt
+soz: throat = boğaz
+soz: stomach = mide, karın
+anlat: Türkçede kimi zaman “ayağım” der, bacağı anlatırız. İngilizcede {foot} yalnız ayak, {leg} yalnız bacaktır. {Hand} ile {arm} da öyledir.
+anlat: Bedenden söz ederken {my, your, his} söylenir: {Open your mouth}. {Open mouth} olmaz.
+[dene]
+resim|foto/1f443|{nose}|{mouth};{ear};{eye}|Burun {nose} demektir.
+sec|{foot} sözcüğünün çoğulu hangisidir?|{feet}|{foots};{feets};{footes}|{Foot – feet, tooth – teeth}
+dinle|{throat}|boğaz|sırt;kol;baş|{Throat} boğaz demektir.
+[test]
+resim|foto/1f9b5|{leg}|{foot};{arm};{hand}|Bacak {leg} demektir.
+resim|foto/1f442|{ear}|{eye};{nose};{mouth}|Kulak {ear} demektir.
+dinle|{teeth}|dişler|ayaklar;diş;kulaklar|{Tooth – teeth}
+sec|Boşluğa ne gelir? {Open ___ mouth, please.}|{your}|{you};{the you};{yours}|Bedenden söz ederken iyelik sözcüğü gelir.
+esle|Eşleştir.|{head}=baş;{arm}=kol;{back}=sırt;{stomach}=karın||Bedenin bölümleri.
+
+@ 2|Dil Bilgisi|{I've got a headache}
+soz: headache = baş ağrısı
+soz: toothache = diş ağrısı
+soz: stomach ache = karın ağrısı
+soz: a sore throat = boğaz ağrısı
+soz: a cold = nezle, soğuk algınlığı|foto/1f927
+soz: a cough = öksürük
+soz: a temperature = yüksek ateş|foto/1f912
+soz: ill = hasta
+orn: I've got a headache. = Başım ağrıyor.
+orn: She's got a temperature. = Ateşi var.
+orn: Have you got a cough? = Öksürüyor musun?
+orn: My leg hurts. = Bacağım ağrıyor.
+orn: My feet hurt. = Ayaklarım ağrıyor.
+anlat: Hastalıkları 14. ünitedeki {have got} ile söyleriz. Başka bir yol: {My ... hurts}. Çoğulda {-s} gelmez: {My eyes hurt}.
+anlat: {Ache} “eyk” diye okunur: {headache} “hedeyk”. {Cough} ise “kof” diye okunur.
+[dene]
+dinle|{toothache}|diş ağrısı|baş ağrısı;karın ağrısı;boğaz ağrısı|{Tooth} + {ache}
+sec|“Başım ağrıyor.” hangisidir?|{I've got a headache.}|{I'm a headache.};{My head has hurt got.};{I do headache.}|{Have got} + hastalık
+sec|Boşluğa ne gelir? {My feet ___.}|{hurt}|{hurts};{hurting};{is hurt}|{Feet} çoğuldur, {-s} gelmez.
+[test]
+resim|foto/1f912|{She's got a temperature.}|{She's got long hair.};{She's hungry.};{She's got new shoes.}|Ateşi var.
+sirala|“Boğazım ağrıyor.”|{I've got a sore throat.}|{am}|{A sore throat} boğaz ağrısı demektir.
+sec|{cough} nasıl okunur?|kof|koğ;kug;çof|{gh} burada “f” okunur.
+dinle|{My back hurts.}|Sırtım ağrıyor.|Sırtın ağrıyor.;Kolum ağrıyor.;Geri geldim.|{Back} sırt demektir.
+sec|{Have you got a cold?} ne soruyor?|Nezle misin?|Üşüyor musun?;Hava soğuk mu?;Buzun var mı?|{A cold} nezle, {cold} soğuktur.
+
+@ 3|Dil Bilgisi|{You should rest}
+anlat: Öğüt vermek için {should} kullanılır. {Can} gibi davranır: {-s} almaz, ardından yalın fiil gelir.
+orn: You should rest. = Dinlenmelisin.
+orn: He should see a doctor. = Doktora görünmeli.
+orn: You shouldn't go to school today. = Bugün okula gitmemelisin.
+orn: What should I do? = Ne yapmalıyım?
+orn: Should I stay in bed? = Yatakta mı kalmalıyım?
+soz: rest = dinlenmek
+soz: stay in bed = yatakta kalmak|foto/1f6cf
+soz: wash your hands = ellerini yıkamak
+soz: go to bed early = erken yatmak
+anlat: {Should} yumuşak bir öğüttür, emir değildir. {L} okunmaz: “şud”.
+[dene]
+sec|Boşluğa ne gelir? {She should ___ water.}|{drink}|{drinks};{to drink};{drinking}|{Should} + yalın fiil
+sec|“Koşmamalısın.” hangisidir?|{You shouldn't run.}|{You don't should run.};{You should not to run.};{You shouldn't running.}|{Shouldn't} + yalın fiil
+dinle|{You should rest.}|Dinlenmelisin.|Dinleniyorsun.;Dinlenmemelisin.;Dinlendin.|{Rest} dinlenmek demektir.
+[test]
+sirala|“Ne yapmalıyım?”|{What should I do?}|{does}|Soruda {should} özneden önce gelir.
+sec|{I'm very tired.} diyen birine ne dersin?|{You should go to bed early.}|{You should run fast.};{You shouldn't sleep.};{You should shout.}|Yorgun kişi erken yatmalı.
+sec|Boşluğa ne gelir? {He ___ see a dentist. He's got toothache.}|{should}|{shoulds};{is should};{does should}|{Should} hiç değişmez.
+dinle|{You shouldn't eat it.}|Onu yememelisin.|Onu yemelisin.;Onu yemiyorsun.;Onu yiyebilirsin.|{Shouldn't} olumsuz öğüttür.
+sec|{should} sözcüğünde hangi harf okunmaz?|{l}|{s};{d};{h}|“Şud” diye okunur.
+
+@ 4|Konuşma|Doktorda
+resim: kesif/vu-muayenehane
+soz: What's the matter? = Neyin var?
+soz: Take a deep breath. = Derin nefes al.
+soz: Get well soon! = Geçmiş olsun!
+soz: better = daha iyi
+soz: worse = daha kötü
+soz: worry = endişelenmek
+kon: Doctor: Hello, Tom. What's the matter? = Merhaba Tom. Neyin var?
+kon: Tom: I touch my head and it hurts. I touch my leg and it hurts. = Başıma dokunuyorum, ağrıyor. Bacağıma dokunuyorum, ağrıyor.
+kon: Doctor: I see. Open your mouth, please. Take a deep breath. = Anlıyorum. Ağzını aç lütfen. Derin nefes al.
+kon: Tom: Is it bad, doctor? = Kötü mü, doktor?
+kon: Doctor: No, don't worry. Your head and your leg are fine. = Hayır, endişelenme. Başın da bacağın da iyi.
+kon: Tom: So what is it? = Peki nedir?
+kon: Doctor: You've got a sore finger! = Parmağın ağrıyor!
+soz: touch = dokunmak
+soz: finger = parmak
+[dene]
+sec|Doktor “Neyin var?” derken ne söylüyor?|{What's the matter?}|{What's your name?};{What's this?};{What time is it?}|{What's the matter?} neyin var demektir.
+sec|Tomʼun aslında neresi ağrıyor?|parmağı|başı;bacağı;boğazı|Dokunduğu parmak ağrıyor!
+dinle|{Take a deep breath.}|Derin nefes al.|Ağzını aç.;Yatakta kal.;Buraya otur.|{Breath} nefes demektir.
+[test]
+sec|Hasta arkadaşına ne dersin?|{Get well soon!}|{Happy birthday!};{See you soon!};{Well done!}|“Geçmiş olsun!”
+sirala|“Endişelenme, sen iyisin.”|{Don't worry, you're fine.}|{not}|{Don't worry} endişelenme demektir.
+sec|{better} neyin karşıtıdır?|{worse}|{good};{fine};{well}|Daha iyi ve daha kötü.
+dinle|{My finger hurts.}|Parmağım ağrıyor.|Ayağım ağrıyor.;Parmağın ağrıyor.;Parmağım var.|{Finger} parmak demektir.
+sec|Doktor Tomʼa hangisini söylemedi?|{Go to bed early.}|{Open your mouth.};{Don't worry.};{Take a deep breath.}|Diyaloğa yeniden bak.
+
+@ 5|Sözcük|Eczane ve acil durum
+soz: chemist's = eczane
+soz: medicine = ilaç|foto/1f48a
+soz: hospital = hastane|foto/1f3e5
+soz: plaster = yara bandı
+soz: ambulance = ambulans
+soz: Help! = İmdat!
+soz: accident = kaza
+soz: fall – fell = düşmek – düştü
+orn: I fell off my bike. = Bisikletten düştüm.
+orn: Is there a chemist's near here? = Yakında eczane var mı?
+kon: Emma: Ouch! I fell in the playground. = Ah! Oyun alanında düştüm.
+kon: Teacher: Let me see. It's only a small cut. = Bir bakayım. Yalnızca küçük bir kesik.
+kon: Emma: Can I have a plaster, please? = Yara bandı alabilir miyim?
+kon: Teacher: Of course. A blue one or a dinosaur one? = Elbette. Mavi mi, dinozorlu mu?
+kon: Emma: Two dinosaurs, please. One is for my teddy! = İki dinozor lütfen. Biri oyuncak ayım için!
+soz: ouch = ah, of (acıyınca)
+soz: cut = kesik
+kultur: İngiltereʼde acil yardım numarası 999ʼdur. 112 de çalışır.
+anlat: Önemli: Çocuklar ilacı yalnız bir büyükle birlikte alır. Kendini kötü hissedersen hemen bir büyüğe söyle: {I don't feel well.}
+[dene]
+resim|foto/1f3e5|{hospital}|{chemist's};{school};{museum}|Hastane {hospital} demektir.
+sec|İngiltereʼde acil yardım numarası kaçtır?|999|911;155;100|112 de çalışır.
+dinle|{plaster}|yara bandı|ilaç;hastane;kaza|{Plaster} yara bandı demektir.
+[test]
+resim|foto/1f48a|{medicine}|{plaster};{ambulance};{sweets}|İlaç {medicine} demektir.
+sec|Emmaʼya ne oldu?|Oyun alanında düştü.|Başı ağrıdı.;Bisikletten düştü.;Nezle oldu.|{I fell in the playground.}
+sec|İkinci yara bandı kimin için?|oyuncak ayısı|öğretmeni;kardeşi;arkadaşı|{One is for my teddy!}
+sirala|“Yakında bir eczane var mı?”|{Is there a chemist's near here?}|{are}|{Chemist's} eczane demektir.
+sec|{fall} fiilinin geçmişi hangisidir?|{fell}|{falled};{falls};{felt}|{Fall – fell}
+
+@ 6|Okuma|{Dad is ill} — Babam hasta
+resim: foto/1f6cf
+soz: sofa = kanepe
+soz: soup = çorba
+soz: quietly = sessizce
+soz: whisper = fısıldamak
+oku: Dad had a cold yesterday. "I feel terrible," he said. = Babam dün nezleydi. “Kendimi berbat hissediyorum” dedi.
+oku: He stayed on the sofa under three blankets. = Üç battaniyenin altında kanepede kaldı.
+oku: I made him some tea. Sam gave him his teddy. = Ona çay yaptım. Sam ona oyuncak ayısını verdi.
+oku: Grandma came with a big pot of soup. = Büyükannem büyük bir tencere çorbayla geldi.
+oku: "You should sleep," said Mum. "And you shouldn't talk." = “Uyumalısın” dedi annem. “Konuşmamalısın da.”
+oku: The house was very quiet. Then Dad whispered: "Is it time for the football?" = Ev çok sessizdi. Sonra babam fısıldadı: “Maç saati geldi mi?”
+oku: "He's better!" said Mum. = “İyileşmiş!” dedi annem.
+soz: feel = hissetmek
+soz: terrible = berbat
+soz: pot = tencere|nesne/pot
+kultur: Biri hapşırınca İngilizcede {Bless you!} denir. Yanıtı {Thank you}. Türkçedeki “Çok yaşa!” gibi.
+anlat: Şimdi sen yaz: Hasta bir arkadaşına kısa bir not yaz. {Dear ..., I'm sorry you're ill. You should ... . Get well soon!}
+[dene]
+sec|Babanın neyi vardı?|nezlesi|diş ağrısı;kırık kolu;karın ağrısı|{Dad had a cold.}
+sec|Sam babasına ne verdi?|oyuncak ayısını|çay;çorba;battaniye|{Sam gave him his teddy.}
+sec|Biri hapşırınca ne dersin?|{Bless you!}|{Well done!};{Good night!};{Help!}|“Çok yaşa!”
+[test]
+sec|Anne babanın iyileştiğini nereden anladı?|Maçı sordu.|Çorbayı bitirdi.;Koştu.;Şarkı söyledi.|{Is it time for the football?}
+sec|Baba kaç battaniyenin altındaydı?|{three}|{two};{one};{thirteen}|{under three blankets}
+sirala|“Kendimi berbat hissediyorum.”|{I feel really terrible.}|{am}|{Feel} hissetmek demektir.
+dinle|{The house was very quiet.}|Ev çok sessizdi.|Ev çok gürültülüydü.;Ev çok sessiz.;Ev çok büyüktü.|{Quiet} sessiz demektir.
+sec|{You shouldn't talk.} ne demektir?|Konuşmamalısın.|Konuşmalısın.;Konuşamazsın.;Konuşmadın.|{Shouldn't} olumsuz öğüttür.
+
+@@ünite testi
+resim|foto/1f441|{eye}|{ear};{nose};{hand}|Göz {eye} demektir.
+sec|{tooth} sözcüğünün çoğulu hangisidir?|{teeth}|{tooths};{teeths};{toothes}|{Tooth – teeth}
+dinle|{I've got a stomach ache.}|Karnım ağrıyor.|Başım ağrıyor.;Karnım aç.;Dişim ağrıyor.|{Stomach} karın demektir.
+sec|Boşluğa ne gelir? {You ___ wash your hands before dinner.}|{should}|{shoulds};{should to};{are should}|Öğüt için {should}.
+sirala|“Dün gece bisikletinden düştü.”|{He fell off his bike last night.}|{fall}|{Fall – fell}
+sec|{What's the matter?} ne demektir?|Neyin var?|Saat kaç?;Bu ne?;Nasılsın bugün?|İyi görünmeyen birine sorulur.
+sec|Boşluğa ne gelir? {My eyes ___.}|{hurt}|{hurts};{hurting};{has hurt}|{Eyes} çoğuldur.
+dinle|{Get well soon!}|Geçmiş olsun!|Yakında görüşürüz!;Aferin!;Çok yaşa!|Hastalara söylenir.
+esle|Eşleştir.|{cough}=öksürük;{cold}=nezle;{medicine}=ilaç;{hospital}=hastane||Sağlık sözcükleri.
+yaz|“Baş” sözcüğünü İngilizce yaz.|{head}||{h e a d}
