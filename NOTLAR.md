@@ -55,3 +55,5 @@ YARIŞMA 4. grup yazıldı (24.12 21:40): toplam 108+108. Kaynaksız 7 satır ka
 YARIŞMA 5. grup yazıldı (24.12 22:10): toplam ka 143 + en 144 = 287. Kaynaksız yalnız 2 satır (ka_05: masal başlangıcı, salamuri).
 YARIŞMA 6. grup yazıldı (24.12 22:40): toplam ka 179 + en 180 = 359. Bütün satırlarda kaynak var. Domuz/şarap geçen soru yazma.
 YARIŞMA 7. grup yazıldı (24.12 23:04): ka 214 soru {'1': 29, '2': 37, '3': 46, '4': 56, '5': 46} yinelenen [] en 216 soru {'1': 32, '2': 35, '3': 49, '4': 54, '5': 46} yinelenen [] 
+YARIŞMA 7. grup NOTU: açıklama sütunundaki bazı ayrıntılar (Baird bisküvi kutusu, Kipling en genç Nobel, İveria vb.) ve bazı kaynak eşleşmeleri web'de tek tek doğrulanmadı; 8. grupta kontrol et. Anlamca çakışan soruları da ayıkla (denetle_y yalnız birebir aynıyı bulur).
+YARIŞMA 8. grup yazıldı (24.12 23:37): ka 253 soru {'1': 33, '2': 43, '3': 55, '4': 67, '5': 55} yinelenen [] en 256 soru {'1': 37, '2': 41, '3': 58, '4': 65, '5': 55} yinelenen [] . 7. gruptaki Baird, Kipling, İveria ayrıntıları web'de doğrulandı, kaynakları düzeltildi.
