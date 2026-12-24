@@ -44,3 +44,5 @@ YARIŞMA (kullanıcı 23.12 21:27 önerdi, olumlu yanıtlandı): Gürcüce dersi
 İLERLEME: ka_01-37 (184) + en_01-37 (184) + 2 örnek = 370/400 (24.12 akşamüstü). Sırada ka_38/en_38.
 İLERLEME: ka_01-38 (189) + en_01-38 (189) + 2 örnek = 380/400 (24.12 akşam). Sırada ka_39/en_39.
 İLERLEME: ka_01-39 (194) + en_01-39 (194) + 2 örnek = 390/400 (24.12 akşam). Sırada ka_40/en_40 (SON grup). Sonra: 1) kusurlu Gürcüce kayıtları yeniden üret, 2) tarih/kültür/acil numara bilgilerini doğrula, 3) yarışmalar.
+DİYALOGLAR TAMAM: 400/400 (24.12 akşam). ka_01-40 (199) + en_01-40 (199) + 2 örnek (ka se-pazar, en se-tren, dveri.py içinde). Senaryo listesiyle karşılaştırıldı, eksik yok, se-kafe iki kez (iki ayrı senaryo).
+SIRADA: A) ses_rapor.json'da harf hatası olan ~2.700 Gürcüce kaydı daha çok adayla yeniden üret (yalnız daha iyisi çıkarsa değiştir), B) diyaloglardaki bilgi içeren satırları kaynaktan doğrula (müze en_05, acil numaralar 112/999, cami, gezegen/hayvan/uzay bilgileri), C) yarışma soruları.
