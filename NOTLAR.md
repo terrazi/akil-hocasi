@@ -20,3 +20,4 @@ YARIŞMA (kullanıcı 23.12 21:27 önerdi, olumlu yanıtlandı): Gürcüce dersi
 İLERLEME: ka_01-13 (64) + en_01-13 (64) + 2 örnek = 130/400 (24.12 gece). Sırada ka_14/en_14.
 İLERLEME: ka_01-14 (69) + en_01-14 (69) + 2 örnek = 140/400 (24.12 gece). Sırada ka_15/en_15.
 İLERLEME: ka_01-15 (74) + en_01-15 (74) + 2 örnek = 150/400 (24.12 gece). Sırada ka_16/en_16.
+İLERLEME: ka_01-16 (79) + en_01-16 (79) + 2 örnek = 160/400 (24.12 gece). Sırada ka_17/en_17.
