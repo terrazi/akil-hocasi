@@ -33,3 +33,4 @@ YARIŞMA (kullanıcı 23.12 21:27 önerdi, olumlu yanıtlandı): Gürcüce dersi
 İLERLEME: ka_01-26 (129) + en_01-26 (129) + 2 örnek = 260/400 (24.12 sabah). Sırada ka_27/en_27.
 İLERLEME: ka_01-27 (134) + en_01-27 (134) + 2 örnek = 270/400 (24.12 sabah). Sırada ka_28/en_28.
 İLERLEME: ka_01-28 (139) + en_01-28 (139) + 2 örnek = 280/400 (24.12 öğleye doğru). Sırada ka_29/en_29.
+İLERLEME: ka_01-29 (144) + en_01-29 (144) + 2 örnek = 290/400 (24.12 öğle). Sırada ka_30/en_30.
