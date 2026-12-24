@@ -1,0 +1,169 @@
+# ünite|A1|06|{At home}|Evde
+
+@ 1|Sözcük|Odalar
+resim: foto/1f3e1
+soz: house = ev|foto/1f3e0
+soz: flat = apartman dairesi
+soz: kitchen = mutfak|kesif/ev-mutfak
+soz: living room = oturma odası|kesif/ev-salon
+soz: bedroom = yatak odası|kesif/ev-yatak
+soz: bathroom = banyo|kesif/ev-banyo
+soz: garden = bahçe|kesif/ev-bahce
+soz: hall = giriş, antre|kesif/ev-giris
+soz: upstairs = üst katta
+soz: downstairs = alt katta
+orn: The kitchen is downstairs. = Mutfak alt katta.
+orn: My bedroom is upstairs. = Yatak odam üst katta.
+kultur: İngiltereʼde birçok aile iki katlı evlerde oturur. Mutfak ve oturma odası altta, yatak odaları üsttedir. Bu yüzden {upstairs} ve {downstairs} çok kullanılır.
+[dene]
+resim|kesif/ev-mutfak|{kitchen}|{bedroom};{garden};{hall}|Mutfak {kitchen} demektir.
+dinle|{bathroom}|banyo|yatak odası;bahçe;mutfak|{Bath} küvet, {room} oda.
+sec|Nerede uyursun?|{in the bedroom}|{in the kitchen};{in the hall};{in the garden}|{Bed} yatak demektir.
+[test]
+resim|kesif/ev-bahce|{garden}|{bathroom};{living room};{flat}|Bahçe {garden} demektir.
+resim|kesif/ev-yatak|{bedroom}|{bathroom};{kitchen};{hall}|Yatak odası {bedroom} demektir.
+dinle|{upstairs}|üst katta|alt katta;bahçede;mutfakta|{Up} yukarı demektir.
+sec|Yemek nerede pişer?|{in the kitchen}|{in the bathroom};{in the bedroom};{in the hall}|{Kitchen} mutfak demektir.
+sec|{Flat} nedir?|apartman dairesi|bahçeli ev;oda;kat|Tek katta oturulan evdir.
+
+@ 2|Sözcük|Eşyalar
+soz: bed = yatak|foto/1f6cf
+soz: sofa = kanepe|foto/1f6cb
+soz: table = masa
+soz: chair = sandalye|foto/1fa91
+soz: fridge = buzdolabı|nesne/fridge
+soz: mirror = ayna|foto/1fa9e
+soz: window = pencere|foto/1fa9f
+soz: door = kapı|foto/1f6aa
+soz: lamp = lamba
+soz: plant = bitki, saksı çiçeği|foto/1fab4
+orn: This sofa is very old. = Bu kanepe çok eski.
+orn: The door is open. = Kapı açık.
+anlat: {The} belli bir şeyden söz ederken kullanılır. İlk kez söylüyorsan {a}: {a door}. Hangi kapı olduğu belliyse {the}: {the door}.
+soz: open = açık
+soz: closed = kapalı
+[dene]
+resim|nesne/fridge|{fridge}|{sofa};{mirror};{lamp}|Buzdolabı {fridge} demektir.
+sec|Kendini görmek için neye bakarsın?|{the mirror}|{the fridge};{the chair};{the door}|{Mirror} ayna demektir.
+dinle|{chair}|sandalye|masa;kapı;yatak|{Chair} sandalye demektir.
+[test]
+resim|foto/1f6cb|{sofa}|{bed};{table};{chair}|Kanepe {sofa} demektir.
+resim|foto/1fab4|{plant}|{lamp};{fridge};{window}|Bitki {plant} demektir.
+dinle|{The window is open.}|Pencere açık.|Kapı açık.;Pencere kapalı.;Pencere büyük.|{Open} açık demektir.
+sec|Evdeki tek kapıdan söz ediyorsun. Hangisi doğrudur?|{The door is closed.}|{A door is closed.};{An door is closed.};{Door the is closed.}|Hangi kapı olduğu belli, bu yüzden {the} gelir.
+sirala|“Ayna banyoda.”|{The mirror is in the bathroom.}|{are}|{In the bathroom} banyoda demektir.
+
+@ 3|Dil Bilgisi|{there is, there are}
+anlat: “Var” demek için tek bir şeyde {there is}, birden çoğunda {there are} kullanılır.
+orn: There is a sofa in the living room. = Oturma odasında bir kanepe var.
+orn: There are two chairs in the kitchen. = Mutfakta iki sandalye var.
+orn: There isn't a lamp. = Lamba yok.
+orn: There aren't any plants. = Hiç bitki yok.
+anlat: Türkçede yer başta, “var” sondadır. İngilizcede {there is} başa gelir, yer sona gider.
+anlat: Konuşurken {there's} diye kısalır.
+[dene]
+sec|Boşluğa ne gelir? {There ___ a bed.}|{is}|{are};{am};{has}|Tek yatak olduğu için {is}.
+sec|Boşluğa ne gelir? {There ___ four chairs.}|{are}|{is};{am};{have}|Dört sandalye olduğu için {are}.
+sirala|“Bahçede bir kedi var.”|{There is a cat in the garden.}|{are}|Yer sona gelir.
+[test]
+sec|“Mutfakta iki pencere var.” hangisidir?|{There are two windows in the kitchen.}|{There is two windows in the kitchen.};{In the kitchen two windows.};{They are two windows in the kitchen.}|Birden çok pencere var.
+dinle|{There isn't a table.}|Masa yok.|Masa var.;Masa nerede?;İki masa var.|{Isn't} yok anlamı verir.
+sec|Boşluğa ne gelir? {There aren't ___ books.}|{any}|{a};{is};{the one}|Olumsuz çoğulda {any} kullanılır.
+sirala|“Üç yatak odası var.”|{There are three bedrooms.}|{is}|Çoğul olduğu için {are}.
+sec|{There's} neyin kısaltmasıdır?|{there is}|{there are};{there was};{their is}|{Their} “onların” demektir, karıştırma.
+
+@ 4|Dil Bilgisi|{in, on, under, next to, behind}
+soz: in = içinde, -de
+soz: on = üstünde
+soz: under = altında
+soz: next to = yanında
+soz: behind = arkasında
+soz: in front of = önünde
+orn: The cat is under the table. = Kedi masanın altında.
+orn: The keys are on the chair. = Anahtarlar sandalyenin üstünde.
+orn: The dog is behind the door. = Köpek kapının arkasında.
+orn: The lamp is next to the bed. = Lamba yatağın yanında.
+anlat: Bu sözcükler eşyadan önce gelir. Türkçede ise sonra gelir: “masanın altında”.
+kon: Mum: Where are my glasses? = Gözlüğüm nerede?
+kon: Lucy: Are they on the table? = Masanın üstünde mi?
+kon: Mum: No, they aren't. = Hayır, değil.
+kon: Lucy: Are they under the sofa? = Kanepenin altında mı?
+kon: Mum: No. = Hayır.
+kon: Lucy: Mum! They're on your head! = Anne! Başının üstünde!
+[dene]
+sec|“Yatağın altında” hangisidir?|{under the bed}|{on the bed};{the bed under};{behind the bed}|{Under} altında demektir.
+dinle|{next to the window}|pencerenin yanında|pencerenin önünde;pencerenin arkasında;pencerenin altında|{Next to} yanında demektir.
+sirala|“Top kutunun içinde.”|{The ball is in the box.}|{on}|{In} içinde demektir.
+[test]
+sec|Annenin gözlüğü neredeymiş?|başının üstünde|kanepenin altında;masanın üstünde;çantada|{They're on your head!}
+sec|{Under} sözcüğünün karşıtı hangisidir?|{on}|{in};{behind};{next to}|Biri altında, biri üstünde.
+dinle|{The cat is behind the sofa.}|Kedi kanepenin arkasında.|Kedi kanepenin üstünde.;Kedi kapının arkasında.;Kedi kanepenin altında.|{Behind} arkasında demektir.
+sirala|“Kitap masanın üstünde.”|{The book is on the table.}|{in}|{On} üstünde demektir.
+esle|Eşleştir.|{in}=içinde;{on}=üstünde;{under}=altında;{behind}=arkasında||Yer sözcükleri.
+
+@ 5|Konuşma|{Is there ...?} — Yeni evin nasıl?
+resim: kesif/ev-salon
+orn: Is there a garden? = Bahçe var mı?
+orn: Yes, there is. = Evet, var.
+orn: Are there any plants? = Bitki var mı?
+orn: No, there aren't. = Hayır, yok.
+soz: big = büyük
+soz: small = küçük
+soz: beautiful = güzel
+soz: noisy = gürültülü
+kon: Tom: Is your new house big? = Yeni eviniz büyük mü?
+kon: Emma: No, it's small, but it's beautiful. = Hayır, küçük ama güzel.
+kon: Tom: How many bedrooms are there? = Kaç yatak odası var?
+kon: Emma: There are two. My room is next to the kitchen. = İki tane. Benim odam mutfağın yanında.
+kon: Tom: Is there a garden? = Bahçe var mı?
+kon: Emma: Yes, there is. And there's a very noisy duck in it! = Evet, var. İçinde de çok gürültücü bir ördek var!
+soz: How many ...? = Kaç tane ...?
+soz: duck = ördek|foto/1f986
+[dene]
+sec|{Is there a sofa?} sorusuna “Evet” yanıtı hangisidir?|{Yes, there is.}|{Yes, it is.};{Yes, they are.};{Yes, there are.}|Soru {is there}, yanıt {there is}.
+sirala|“Kaç oda var?”|{How many rooms are there?}|{is}|{How many} sözcüğünden sonra çoğul gelir.
+dinle|{noisy}|gürültülü|güzel;küçük;kapalı|{Noise} gürültü demektir.
+[test]
+sec|Emmaʼnın odası nerede?|mutfağın yanında|üst katta;bahçede;banyonun yanında|{My room is next to the kitchen.}
+sec|Bahçede ne var?|gürültücü bir ördek|küçük bir köpek;büyük bir ağaç;iki kedi|{a very noisy duck}
+sec|{Are there any chairs?} sorusuna “Hayır” yanıtı hangisidir?|{No, there aren't.}|{No, there isn't.};{No, it isn't.};{No, they are.}|Çoğul soruda {aren't} kullanılır.
+resim|foto/1f986|{duck}|{plant};{door};{fridge}|Ördek {duck} demektir.
+sirala|“Balkonda bitki var mı?”|{Are there any plants on the balcony?}|{is}|Çoğul soruda {are} başa gelir.
+
+@ 6|Okuma|{Our house} — Evimiz
+resim: kesif/ev-bahce
+soz: street = sokak
+soz: favourite = en sevilen
+soz: fish = balık|foto/1f41f
+soz: quiet = sessiz
+oku: We live at 8 Rose Street. = Rose Street 8 numarada oturuyoruz.
+oku: Our house is old, but it's beautiful. = Evimiz eski ama güzel.
+oku: Downstairs there is a kitchen, a hall and a big living room. = Alt katta bir mutfak, bir antre ve büyük bir oturma odası var.
+oku: Upstairs there are three bedrooms and a bathroom. = Üst katta üç yatak odası ve bir banyo var.
+oku: My favourite room is the kitchen. = En sevdiğim oda mutfak.
+oku: There is a small table next to the window. = Pencerenin yanında küçük bir masa var.
+oku: There are two fish on the table. No, not for dinner! They're our friends, Salt and Pepper. = Masanın üstünde iki balık var. Hayır, akşam yemeği için değil! Onlar arkadaşlarımız Tuz ve Biber.
+oku: The house is quiet at night, but the old door says "eeeek"! = Ev geceleri sessiz ama eski kapı “iiiik” der!
+anlat: Şimdi sen yaz: Odanda ne var? {There is ...} ve {There are ...} ile üç cümle kur.
+[dene]
+sec|Evde kaç yatak odası var?|üç|iki;bir;sekiz|{three bedrooms}
+sec|En sevilen oda hangisi?|mutfak|banyo;oturma odası;yatak odası|{My favourite room is the kitchen.}
+sec|{Quiet} sözcüğünün karşıtı hangisidir?|{noisy}|{beautiful};{old};{small}|Sessiz ve gürültülü.
+[test]
+sec|Banyo nerede?|üst katta|alt katta;bahçede;mutfağın yanında|{Upstairs ... a bathroom.}
+sec|{Salt} ve {Pepper} kim?|iki balık|iki kedi;iki çocuk;iki komşu|{They're our friends, Salt and Pepper.}
+sec|Geceleri ne ses çıkarıyor?|eski kapı|balıklar;pencere;buzdolabı|{the old door says "eeeek"!}
+sirala|“Pencerenin yanında bir masa var.”|{There is a table next to the window.}|{are}|Tek masa olduğu için {is}.
+dinle|{Our house is old.}|Evimiz eski.|Evimiz yeni.;Evimiz büyük.;Onların evi eski.|{Old} eski demektir.
+
+@@ünite testi
+resim|kesif/ev-banyo|{bathroom}|{bedroom};{kitchen};{garden}|Banyo {bathroom} demektir.
+sec|Boşluğa ne gelir? {There ___ two sofas.}|{are}|{is};{am};{has}|Çoğul olduğu için {are}.
+dinle|{under the chair}|sandalyenin altında|sandalyenin üstünde;sandalyenin yanında;masanın altında|{Under} altında demektir.
+sirala|“Kedi kutunun içinde.”|{The cat is in the box.}|{there}|{In} içinde demektir.
+sec|{Is there a fridge?} sorusuna “Hayır” yanıtı hangisidir?|{No, there isn't.}|{No, there aren't.};{No, it isn't.};{No, I'm not.}|Soru {is there}, yanıt {there isn't}.
+resim|foto/1f6aa|{door}|{window};{mirror};{table}|Kapı {door} demektir.
+sec|{Downstairs} ne demektir?|alt katta|üst katta;dışarıda;yanda|{Down} aşağı demektir.
+dinle|{How many windows are there?}|Kaç pencere var?|Pencere nerede?;Pencere var mı?;Pencereler açık mı?|{How many} kaç tane demektir.
+esle|Eşleştir.|{big}=büyük;{small}=küçük;{quiet}=sessiz;{beautiful}=güzel||Evi anlatan sıfatlar.
+yaz|“Yatak” sözcüğünü İngilizce yaz.|{bed}||{b e d}

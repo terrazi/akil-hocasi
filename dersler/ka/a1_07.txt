@@ -1,0 +1,170 @@
+# ünite|A1|07|{ჩემი დღე}|Günlerim
+
+@ 1|Sözcük|Haftanın günleri
+resim: foto/1f4c5
+soz: ორშაბათი = pazartesi
+soz: სამშაბათი = salı
+soz: ოთხშაბათი = çarşamba
+soz: ხუთშაბათი = perşembe
+soz: პარასკევი = cuma
+soz: შაბათი = cumartesi
+soz: კვირა = pazar; hafta
+kultur: Gün adlarının içinde sayılar saklıdır. {ორშაბათი} = {ორი} (iki) + {შაბათი} (cumartesi), yani “cumartesiden başlayınca ikinci gün”. Salı üçüncü, çarşamba dördüncü, perşembe beşinci gündür.
+soz: დღეს = bugün
+soz: ხვალ = yarın
+soz: გუშინ = dün
+orn: დღეს ორშაბათია. = Bugün pazartesi.
+orn: ხვალ სამშაბათია. = Yarın salı.
+anlat: “Pazartesi günü” derken sondaki {ი} yerine {ს} gelir: {ორშაბათს}, {შაბათს}. Pazar için {კვირას} denir.
+[dene]
+dinle|{პარასკევი}|cuma|cumartesi;pazar;perşembe|{პარასკევი} cuma demektir.
+sec|{სამშაბათი} sözcüğünün içindeki sayı hangisidir?|{სამი}|{ორი};{ოთხი};{ხუთი}|Salı, cumartesiden başlayınca üçüncü gündür.
+sec|{ხვალ} ne demektir?|yarın|bugün;dün;hafta|{ხვალ} yarın demektir.
+[test]
+sec|{ოთხშაბათი} gününden sonra hangi gün gelir?|{ხუთშაბათი}|{სამშაბათი};{პარასკევი};{კვირა}|Çarşambadan sonra perşembe.
+dinle|{დღეს შაბათია.}|Bugün cumartesi.|Yarın cumartesi.;Bugün pazar.;Dün cumartesiydi.|{დღეს} bugün demektir.
+sec|{კვირა} sözcüğünün iki anlamı hangisidir?|pazar ve hafta|gün ve gece;cuma ve hafta;ay ve yıl|Cümleden anlaşılır.
+sec|“Cumartesi günü” hangisidir?|{შაბათს}|{შაბათი};{შაბათში};{შაბათზე}|Gün adına {-ს} gelir.
+esle|Eşleştir.|{ორშაბათი}=pazartesi;{პარასკევი}=cuma;{გუშინ}=dün;{დღეს}=bugün||Gün ve zaman sözcükleri.
+
+@ 2|Sözcük|Saat kaç?
+resim: foto/1f570
+soz: დილა = sabah|foto/1f305
+soz: შუადღე = öğle|foto/2600
+soz: საღამო = akşam|foto/1f307
+soz: ღამე = gece|foto/1f319
+soz: საათი = saat
+soz: ნახევარი = yarım
+orn: რომელი საათია? = Saat kaç?
+orn: სამი საათია. = Saat üç.
+orn: შვიდი საათია. = Saat yedi.
+anlat: “Sabahleyin” {დილით}, “akşamleyin” {საღამოს}, “geceleyin” {ღამით} demektir.
+anlat: Buçuklara dikkat! Gürcüler “iki buçuk” yerine “üçün yarısı” der: {სამის ნახევარია} = 2.30. Yani gelecek saatin adını söylerler.
+orn: ხუთის ნახევარია. = Saat dört buçuk.
+[dene]
+dinle|{ათი საათია.}|Saat on.|Saat iki.;Saat on bir.;Saat yedi.|{ათი} on demektir.
+sirala|“Saat kaçtır?”|{ახლა რომელი საათია?}|{სად}|{ახლა} şimdi demektir.
+sec|{საღამოს} ne zamandır?|akşamleyin|sabahleyin;geceleyin;öğleyin|{საღამო} + {-ს}
+[test]
+sec|{რვა საათია.} ne demektir?|Saat sekiz.|Saat dokuz.;Saat altı.;Saat on.|{რვა} sekiz demektir.
+sec|{სამის ნახევარია.} saat kaçtır?|2.30|3.30;3.00;1.30|“Üçün yarısı”, yani üçe yarım saat var.
+sec|4.30 nasıl söylenir?|{ხუთის ნახევარია}|{ოთხის ნახევარია};{ოთხი საათია};{ხუთი საათია}|Gelecek saatin adı söylenir.
+resim|foto/1f305|{დილა}|{ღამე};{საღამო};{კვირა}|Güneş doğarken {დილა}, yani sabahtır.
+dinle|{დილით}|sabahleyin|akşamleyin;geceleyin;bugün|{დილა} + {-ით}
+
+@ 3|Dil Bilgisi|Ne yapıyorum? — {ვ-}
+anlat: Birçok fiilde “ben” demek için başa {ვ-}, “o” demek için sona {-ს} gelir. “Sen” için ikisi de gelmez.
+orn: მე ვჭამ. = Ben yiyorum.
+orn: შენ ჭამ. = Sen yiyorsun.
+orn: ის ჭამს. = O yiyor.
+soz: ვწერ = yazıyorum
+soz: ვხატავ = resim yapıyorum|foto/1f3a8
+soz: ვსწავლობ = öğreniyorum, okuyorum (okulda)
+soz: ვთამაშობ = oynuyorum
+soz: ვკითხულობ = (kitap) okuyorum|foto/1f4d6
+soz: ვსვამ = içiyorum
+orn: მე ვწერ, შენ წერ, ის წერს. = Ben yazıyorum, sen yazıyorsun, o yazıyor.
+orn: ნინო წიგნს კითხულობს. = Nino kitap okuyor.
+anlat: Aynı biçim hem “yazıyorum” hem “yazarım” anlamına gelir. Türkçedeki iki ayrı zaman Gürcücede tektir.
+[dene]
+sec|“Ben yazıyorum.” hangisidir?|{მე ვწერ.}|{მე წერს.};{შენ წერ.};{ის წერს.}|“Ben” için başa {ვ-} gelir.
+sec|Boşluğa ne gelir? {ის ___.} (yiyor)|{ჭამს}|{ვჭამ};{ჭამ};{ვჭამს}|“O” için sona {-ს} gelir.
+dinle|{ვხატავ}|resim yapıyorum|yazıyorum;yiyorum;oynuyorum|Başındaki {ვ-} beni gösterir.
+[test]
+sec|“Sen oynuyorsun.” hangisidir?|{შენ თამაშობ.}|{შენ ვთამაშობ.};{შენ თამაშობს.};{ის თამაშობს.}|“Sen” için ek gelmez.
+sec|Boşluğa ne gelir? {ლუკა წყალს ___.}|{სვამს}|{ვსვამ};{სვამ};{ჭამს}|Luka “o”dur. Su içilir, yenmez.
+dinle|{ნინო კითხულობს.}|Nino okuyor.|Nino yazıyor.;Ben okuyorum.;Nino oynuyor.|{კითხულობს} okuyor demektir.
+sirala|“Ben Gürcüce öğreniyorum.”|{მე ქართულს ვსწავლობ.}|{სწავლობს}|“Ben” için {ვ-} gelir.
+esle|Eşleştir.|{ვჭამ}=yiyorum;{ჭამ}=yiyorsun;{ჭამს}=yiyor;{ვწერ}=yazıyorum||Kişi ekine bak.
+
+@ 4|Sözcük|Bir günüm
+soz: ვდგები = kalkıyorum
+soz: ხელ-პირს ვიბან = elimi yüzümü yıkıyorum
+soz: ვსაუზმობ = kahvaltı ediyorum
+soz: მივდივარ = gidiyorum
+soz: ვბრუნდები = dönüyorum
+soz: ვიძინებ = uyuyorum (uykuya dalıyorum)
+orn: შვიდ საათზე ვდგები. = Saat yedide kalkıyorum.
+orn: რვა საათზე სკოლაში მივდივარ. = Saat sekizde okula gidiyorum.
+orn: ათ საათზე ვიძინებ. = Saat onda uyuyorum.
+anlat: “Saat yedide” derken {-ზე} kullanılır ve sayının sonundaki {ი} düşer: {შვიდი} → {შვიდ საათზე}, {ათი} → {ათ საათზე}. {რვა} ve {ცხრა} değişmez.
+anlat: {სკოლაში} hem “okulda” hem “okula” demektir. Hangisi olduğunu fiilden anlarsın.
+[dene]
+dinle|{შვიდ საათზე ვდგები.}|Saat yedide kalkıyorum.|Saat yedide yatıyorum.;Saat yedi.;Saat sekizde kalkıyorum.|{ვდგები} kalkıyorum demektir.
+sec|“Saat beşte” hangisidir?|{ხუთ საათზე}|{ხუთი საათია};{ხუთი საათში};{ხუთის ნახევარი}|{ი} düşer, sona {-ზე} gelir.
+sec|Bir günde hangisi en önce olur?|{ვდგები}|{ვიძინებ};{ვბრუნდები};{ვსაუზმობ}|Önce kalkarız.
+[test]
+sirala|“Okula gidiyorum.”|{მე სკოლაში მივდივარ.}|{ვიძინებ}|{სკოლაში} okula ya da okulda demektir.
+sec|{ვსაუზმობ} ne zaman yapılır?|sabah|gece;akşam;öğleden sonra|Kahvaltı ediyorum demektir.
+sec|“Saat dokuzda” hangisidir?|{ცხრა საათზე}|{ცხრ საათზე};{ცხრა საათია};{ცხრა საათი}|{ცხრა} değişmez.
+dinle|{ათ საათზე ვიძინებ.}|Saat onda uyuyorum.|Saat onda kalkıyorum.;Saat on ikide uyuyorum.;Saat onda dönüyorum.|{ვიძინებ} uyuyorum demektir.
+esle|Eşleştir.|{ვდგები}=kalkıyorum;{ხელ-პირს ვიბან}=elimi yüzümü yıkıyorum;{მივდივარ}=gidiyorum;{ვბრუნდები}=dönüyorum||Günlük işler.
+
+@ 5|Konuşma|Boş zamanında ne yaparsın?
+soz: რას აკეთებ? = Ne yapıyorsun?
+soz: ყოველდღე = her gün
+soz: ხშირად = sık sık
+soz: ზოგჯერ = bazen
+soz: არასოდეს = hiçbir zaman
+kon: ლუკა: რას აკეთებ შაბათს? = Cumartesi ne yapıyorsun?
+kon: ნინო: დილით ვხატავ. საღამოს წიგნს ვკითხულობ. = Sabah resim yapıyorum. Akşam kitap okuyorum.
+kon: ლუკა: ფეხბურთს თამაშობ? = Futbol oynar mısın?
+kon: ნინო: ზოგჯერ. შენ? = Bazen. Sen?
+kon: ლუკა: მე ყოველდღე ვთამაშობ! = Ben her gün oynarım!
+kon: ნინო: და როდის სწავლობ? = Peki ne zaman ders çalışıyorsun?
+kon: ლუკა: ... ხშირად! = ... Sık sık!
+soz: როდის = ne zaman
+anlat: Yapılan işin nesnesine {-ს} gelir: {წიგნი} → {წიგნს ვკითხულობ}, {ფეხბურთი} → {ფეხბურთს ვთამაშობ}.
+[dene]
+dinle|{რას აკეთებ?}|Ne yapıyorsun?|Nasılsın?;Nereye gidiyorsun?;Ne istiyorsun?|{აკეთებ} yapıyorsun demektir.
+sec|{ყოველდღე} ne demektir?|her gün|bazen;hiçbir zaman;bugün|{ყოველ} her, {დღე} gün.
+sec|Boşluğa ne gelir? {მე ___ ვკითხულობ.} (kitap)|{წიგნს}|{წიგნი};{წიგნში};{წიგნები}|Nesneye {-ს} gelir.
+[test]
+sec|Nino cumartesi sabahı ne yapıyor?|resim yapıyor|kitap okuyor;futbol oynuyor;uyuyor|{დილით ვხატავ.}
+sec|Luka ne kadar sık futbol oynuyor?|her gün|bazen;hiçbir zaman;cumartesileri|{ყოველდღე ვთამაშობ!}
+dinle|{ზოგჯერ}|bazen|sık sık;her gün;ne zaman|{ზოგჯერ} bazen demektir.
+sirala|“Sen ne yapıyorsun?”|{შენ რას აკეთებ?}|{ვაკეთებ}|“Sen” için {ვ-} gelmez.
+esle|Eşleştir.|{ყოველდღე}=her gün;{ხშირად}=sık sık;{ზოგჯერ}=bazen;{არასოდეს}=hiçbir zaman||En sıktan en seyreğe.
+
+@ 6|Okuma|Bir öğrencinin günü
+resim: kesif/ok-kutuphane
+soz: მერე = sonra
+soz: გაკვეთილი = ders
+oku: მე მქვია საბა. თერთმეტი წლის ვარ. = Benim adım Saba. On bir yaşındayım.
+oku: ყოველდღე შვიდ საათზე ვდგები. = Her gün saat yedide kalkarım.
+oku: ხელ-პირს ვიბან და ვსაუზმობ: პურს და ყველს ვჭამ, ჩაის ვსვამ. = Elimi yüzümü yıkar, kahvaltı ederim: ekmek ve peynir yer, çay içerim.
+oku: მერე სკოლაში მივდივარ. გაკვეთილი ცხრა საათზე იწყება. = Sonra okula giderim. Ders saat dokuzda başlar.
+oku: ორ საათზე სახლში ვბრუნდები. = Saat ikide eve dönerim.
+oku: საღამოს მე და ბაბუა ჭადრაკს ვთამაშობთ. = Akşam dedemle satranç oynarız.
+oku: ბაბუა ყოველთვის იგებს. = Hep dedem kazanır.
+oku: ათ საათზე ვიძინებ. ბაბუა ჯერ კიდევ ჭადრაკზე ფიქრობს! = Saat onda uyurum. Dedem hâlâ satrancı düşünür!
+soz: იწყება = başlıyor
+soz: ჭადრაკი = satranç|foto/265f
+soz: ვთამაშობთ = oynuyoruz
+soz: იგებს = kazanıyor
+soz: ჯერ კიდევ = hâlâ
+soz: ფიქრობს = düşünüyor
+kultur: Satranç Gürcistanʼda çok sevilir. Nona Gaprindaşvili ve Maia Çiburdanidze satrançta dünya şampiyonu olmuş iki Gürcü kadındır.
+anlat: Şimdi sen yaz: Bir gününü üç cümleyle anlat. Örnek: {შვიდ საათზე ვდგები. სკოლაში მივდივარ. ათ საათზე ვიძინებ.}
+[dene]
+sec|Saba saat kaçta kalkıyor?|yedide|dokuzda;onda;ikide|{შვიდ საათზე ვდგები.}
+sec|Saba kahvaltıda ne içiyor?|çay|su;süt;kahve|{ჩაის ვსვამ.}
+sec|{მერე} ne demektir?|sonra|önce;birlikte;yarın|Olayları sıralarken kullanılır.
+[test]
+sec|Ders saat kaçta başlıyor?|dokuzda|sekizde;yedide;ikide|{ცხრა საათზე იწყება.}
+sec|Saba akşam ne yapıyor?|dedesiyle satranç oynuyor|futbol oynuyor;resim yapıyor;dergi okuyor|{ჭადრაკს ვთამაშობთ.}
+sec|Satrançta hep kim kazanıyor?|dede|Saba;nine;kimse|{ბაბუა ყოველთვის იგებს.}
+sirala|“Saat ikide eve dönüyorum.”|{ორ საათზე სახლში ვბრუნდები.}|{ვდგები}|Önce saat, sonra yer, en sonda fiil gelir.
+dinle|{სკოლაში მივდივარ.}|Okula gidiyorum.|Okuldan dönüyorum.;Okulda yiyorum.;Okul nerede?|{მივდივარ} gidiyorum demektir.
+
+@@ünite testi
+dinle|{ხუთშაბათი}|perşembe|salı;çarşamba;pazartesi|{ხუთი} + {შაბათი}
+sec|{გუშინ} ne demektir?|dün|bugün;yarın;hafta|{გუშინ, დღეს, ხვალ}
+sec|{ექვსის ნახევარია.} saat kaçtır?|5.30|6.30;6.00;4.30|Gelecek saatin yarısı.
+sec|Boşluğa ne gelir? {მე რვეულში ___.}|{ვწერ}|{წერს};{წერ};{ვწერს}|“Ben” için {ვ-} gelir.
+sirala|“O her gün oynuyor.”|{ის ყოველდღე თამაშობს.}|{ვთამაშობ}|“O” için sona {-ს} gelir.
+sec|“Saat yedide” hangisidir?|{შვიდ საათზე}|{შვიდი საათია};{შვიდში};{შვიდის ნახევარი}|{ი} düşer, {-ზე} gelir.
+dinle|{დილით რას აკეთებ?}|Sabahları ne yapıyorsun?|Akşam ne yapıyorsun?;Sabah nereye gidiyorsun?;Saat kaç?|{დილით} sabahleyin demektir.
+resim|foto/265f|{ჭადრაკი}|{ფეხბურთი};{საათი};{წიგნი}|Satranç {ჭადრაკი} demektir.
+esle|Eşleştir.|{დილა}=sabah;{შუადღე}=öğle;{საღამო}=akşam;{ღამე}=gece||Günün bölümleri.
+yaz|“Yarın” sözcüğünü Gürcüce yaz.|{ხვალ}||{ხ ვ ა ლ}

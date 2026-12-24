@@ -1,0 +1,175 @@
+# ünite|A1|06|{ჩემი ოჯახი}|Ailem
+
+@ 1|Sözcük|Aile bireyleri
+resim: foto/1f468-200d-1f469-200d-1f467-200d-1f466
+soz: ოჯახი = aile
+soz: მშობლები = anne baba, ebeveyn
+soz: და = kız kardeş, abla
+soz: ძმა = erkek kardeş, ağabey
+soz: ბიძა = amca, dayı
+soz: დეიდა = teyze
+soz: მამიდა = hala
+soz: ბიძაშვილი = amca ya da dayı çocuğu
+soz: შვილიშვილი = torun
+anlat: Aile sözcüklerinin içinde tanıdık parçalar var. {მამიდა} = {მამა} + {და}, yani “babanın kız kardeşi”. {ბიძაშვილი} = {ბიძა} + {შვილი}, yani “amcanın çocuğu”.
+anlat: Türkçedeki gibi teyze ile hala ayrıdır. Amca ile dayı ise tek sözcüktür: {ბიძა}.
+[dene]
+dinle|{დეიდა}|teyze|hala;amca;nine|{დეიდა} annenin kız kardeşidir.
+sec|Babanın kız kardeşine ne denir?|{მამიდა}|{დეიდა};{ბიძა};{ბებია}|{მამა} + {და}
+sec|{ოჯახი} ne demektir?|aile|ev;kardeş;oda|{ოჯახი} aile demektir.
+[test]
+dinle|{ბიძა}|amca, dayı|dede;baba;erkek kardeş|İkisi için tek sözcük kullanılır.
+sec|Amcanın çocuğu senin neyindir?|{ბიძაშვილი}|{შვილიშვილი};{ძმა};{მამიდა}|{ბიძა} + {შვილი}
+sec|Dedenin {შვილიშვილი} dediği kişi kimdir?|torunu|oğlu;kardeşi;karısı|“Çocuğunun çocuğu” demektir.
+sec|{მშობლები} kimlerdir?|anne ve baba|kardeşler;nine ve dede;çocuklar|Sondaki {-ები} çoğul ekidir.
+esle|Eşleştir.|{და}=kız kardeş;{ძმა}=erkek kardeş;{დეიდა}=teyze;{მამიდა}=hala||Dört aile sözcüğü.
+
+@ 2|Dil Bilgisi|Benim, senin, onun
+soz: ჩემი = benim
+soz: შენი = senin
+soz: მისი = onun
+soz: ჩვენი = bizim
+soz: თქვენი = sizin
+soz: მათი = onların
+orn: ეს ჩემი ოჯახია. = Bu benim ailem.
+orn: ეს შენი ძმაა? = Bu senin erkek kardeşin mi?
+orn: მისი დედა ექიმია. = Onun annesi doktor.
+orn: ჩვენი სახლი პატარაა. = Bizim evimiz küçük.
+anlat: Türkçede sona ek gelir: “annem”. Gürcücede sözcük değişmez, önüne {ჩემი} gelir: {ჩემი დედა}.
+anlat: {მისი} hem kadın hem erkek için kullanılır.
+soz: ექიმი = doktor
+[dene]
+sec|“Benim annem” hangisidir?|{ჩემი დედა}|{შენი დედა};{მისი დედა};{დედა მე}|{ჩემი} benim demektir.
+sirala|“Bu senin çantan mı?”|{ეს შენი ჩანთა არის?}|{ჩემი}|{შენი} senin demektir.
+dinle|{ჩვენი სახლი}|bizim evimiz|senin evin;onların evi;benim evim|{ჩვენი} bizim demektir.
+[test]
+sec|“Onların köpeği” hangisidir?|{მათი ძაღლი}|{მისი ძაღლი};{თქვენი ძაღლი};{ჩვენი ძაღლი}|{მათი} onların demektir.
+sec|Boşluğa ne gelir? {მე ვარ ნინო. ეს ___ ოთახია.} (benim)|{ჩემი}|{მე};{შენი};{ვარ}|{მე} ben, {ჩემი} benim demektir.
+dinle|{მისი ძმა ექიმია.}|Onun erkek kardeşi doktor.|Benim erkek kardeşim doktor.;Onun babası doktor.;Doktorun kardeşi var.|{მისი} onun demektir.
+sirala|“Bu bizim okulumuzdur.”|{ეს ჩვენი სკოლა არის.}|{მათი}|{ჩვენი} bizim demektir.
+esle|Eşleştir.|{ჩემი}=benim;{შენი}=senin;{მისი}=onun;{მათი}=onların||Sahiplik sözcükleri.
+
+@ 3|Dil Bilgisi|Kardeşim var — {მყავს}
+anlat: “Var” demek için Gürcücede iki ayrı fiil kullanılır. Canlılar için {მყავს}, eşyalar için {მაქვს} denir. Bu derste birincisini öğreneceksin.
+soz: მყავს = (bende) var
+soz: გყავს = (sende) var
+soz: ჰყავს = (onda) var
+soz: გვყავს = (bizde) var
+orn: ერთი ძმა მყავს. = Bir erkek kardeşim var.
+orn: და გყავს? = Kız kardeşin var mı?
+orn: ნინოს კატა ჰყავს. = Ninoʼnun kedisi var.
+orn: ძაღლი არ მყავს. = Köpeğim yok.
+anlat: Kişiyi yine baştaki harf gösterir: {მ} ben, {გ} sen, {ჰ} o, {გვ} biz. Bunu {მქვია, გქვია, ჰქვია} sözcüklerinden biliyorsun.
+anlat: Sahibin adına {-ს} eklenir: {ნინო} → {ნინოს}.
+anlat: Şaşırtıcı bir ayrıntı: Araba için de {მყავს} denir! {მანქანა მყავს.} Arabam var.
+soz: მანქანა = araba|foto/1f697
+[dene]
+sec|“Bir kız kardeşim var.” hangisidir?|{ერთი და მყავს.}|{ერთი და გყავს.};{ერთი და ჰყავს.};{ერთი და არის.}|{მ-} beni gösterir.
+dinle|{ძაღლი გყავს?}|Köpeğin var mı?|Köpeğim var.;Köpek nerede?;Onun köpeği var.|{გ-} seni gösterir.
+sirala|“Kedim yok.”|{კატა არ მყავს.}|{არა}|{არ} fiilden önce gelir.
+[test]
+sec|Boşluğa ne gelir? {ლუკას ორი ძმა ___.}|{ჰყავს}|{მყავს};{გყავს};{გვყავს}|Luka “o”dur, {ჰ-} gelir.
+sec|Boşluğa ne gelir? {ჩვენ ცხენი ___.}|{გვყავს}|{მყავს};{ჰყავს};{გყავს}|{გვ-} bizi gösterir.
+sec|Hangisi {მყავს} ile söylenir?|{ძმა}|{წიგნი};{სახლი};{ბურთი}|{მყავს} canlılar içindir.
+dinle|{ელენეს კატა ჰყავს.}|Eleneʼnin kedisi var.|Eleneʼnin köpeği var.;Kedim var.;Elene kediyi seviyor.|{ელენე} + {-ს}
+sirala|“İki erkek kardeşin var mı?”|{ორი ძმა გყავს?}|{მყავს}|Sayıdan sonra sözcük tekil kalır.
+
+@ 4|Dil Bilgisi|Topum var — {მაქვს}
+soz: მაქვს = (bende) var
+soz: გაქვს = (sende) var
+soz: აქვს = (onda) var
+soz: გვაქვს = (bizde) var
+orn: წიგნი მაქვს. = Kitabım var.
+orn: ფანქარი გაქვს? = Kurşun kalemin var mı?
+orn: ლუკას ახალი ბურთი აქვს. = Lukaʼnın yeni bir topu var.
+orn: დრო არ მაქვს. = Zamanım yok.
+anlat: Eşya, para, zaman gibi cansız şeyler için {მაქვს} denir.
+soz: ახალი = yeni
+soz: დრო = zaman
+kon: ნინო: რა გაქვს ჩანთაში? = Çantanda ne var?
+kon: ლუკა: წიგნი, რვეული და ვაშლი მაქვს. = Kitabım, defterim ve elmam var.
+kon: ნინო: კალამი არ გაქვს? = Kalemin yok mu?
+kon: ლუკა: არა. შენ გაქვს? = Hayır. Senin var mı?
+[dene]
+sec|“Topum var.” hangisidir?|{ბურთი მაქვს.}|{ბურთი მყავს.};{ბურთი გაქვს.};{ბურთი ვარ.}|Eşya için {მაქვს} kullanılır.
+sec|“Köpeğim var.” hangisidir?|{ძაღლი მყავს.}|{ძაღლი მაქვს.};{ძაღლი აქვს.};{ძაღლი არის.}|Canlı için {მყავს} kullanılır.
+dinle|{დრო არ მაქვს.}|Zamanım yok.|Zamanım var.;Saatim yok.;Zamanın var mı?|{დრო} zaman demektir.
+[test]
+sec|Boşluğa ne gelir? {შენ ფული ___?}|{გაქვს}|{გყავს};{მაქვს};{აქვს}|Para cansızdır, “sen” için {გ-} gelir.
+sec|Boşluğa ne gelir? {ნინოს წითელი ჩანთა ___.}|{აქვს}|{ჰყავს};{მაქვს};{გაქვს}|Çanta cansızdır.
+sec|Boşluğa ne gelir? {ბებიას თეთრი კატა ___.}|{ჰყავს}|{აქვს};{მაქვს};{გაქვს}|Kedi canlıdır.
+sirala|“Senin kitabın var mı?”|{შენ წიგნი გაქვს?}|{გყავს}|Kitap cansızdır.
+dinle|{ჩვენ დიდი სახლი გვაქვს.}|Büyük bir evimiz var.|Büyük bir evim var.;Evimiz büyük değil.;Onların büyük evi var.|{გვ-} bizi gösterir.
+
+@ 5|Konuşma|Bu fotoğrafta kim var?
+resim: foto/1f468-200d-1f469-200d-1f467
+soz: ვინ არის? = Kim (o)?
+soz: მაღალი = uzun boylu, yüksek
+soz: დაბალი = kısa boylu, alçak
+soz: ახალგაზრდა = genç
+soz: მოხუცი = yaşlı
+soz: კეთილი = iyi kalpli
+kon: გიორგი: ეს ვინ არის? = Bu kim?
+kon: ელენე: ეს ჩემი ბაბუაა. ძალიან კეთილია. = Bu benim dedem. Çok iyi kalplidir.
+kon: გიორგი: ეს მაღალი კაცი ვინ არის? = Bu uzun boylu adam kim?
+kon: ელენე: ბიძაჩემია, დათო. ის მძღოლია. = Amcam Dato. O şoför.
+kon: გიორგი: და ეს პატარა გოგო? = Ya bu küçük kız?
+kon: ელენე: ეს მე ვარ! = O benim!
+soz: კაცი = adam
+soz: ქალი = kadın
+soz: მძღოლი = şoför
+soz: ძალიან = çok
+anlat: {ბიძაჩემი} “amcam” demektir. Yakın akrabalarda {ჩემი} sona da gelebilir: {დედაჩემი}, {მამაჩემი}. Günlük konuşmada çok kullanılır.
+[dene]
+sec|{მაღალი} sözcüğünün karşıtı hangisidir?|{დაბალი}|{მოხუცი};{კეთილი};{დიდი}|{მაღალი} uzun, {დაბალი} kısa demektir.
+dinle|{ეს ვინ არის?}|Bu kim?|Bu ne?;Bu nerede?;Bu kimin?|{ვინ} kim demektir.
+sec|{დედაჩემი} ne demektir?|annem|annen;ninem;annesi|{დედა} + {ჩემი}
+[test]
+sec|Eleneʼnin dedesi nasıl biri?|iyi kalpli|uzun boylu;genç;kısa boylu|{ძალიან კეთილია.}
+sec|Uzun boylu adam kimmiş?|Eleneʼnin amcası|Eleneʼnin babası;Eleneʼnin dedesi;Giorgiʼnin amcası|{ბიძაჩემია, დათო.}
+sec|{მოხუცი} sözcüğünün karşıtı hangisidir?|{ახალგაზრდა}|{მაღალი};{პატარა};{ახალი}|{მოხუცი} yaşlı, {ახალგაზრდა} genç demektir.
+dinle|{ის ძალიან მაღალია.}|O çok uzun boylu.|O çok yaşlı.;O çok genç.;O uzun değil.|{ძალიან} çok demektir.
+sirala|“Bu adam kimdir?”|{ეს კაცი ვინ არის?}|{ქალი}|{კაცი} adam demektir.
+
+@ 6|Okuma|Eleneʼnin ailesi
+resim: kesif/ev-yemek
+soz: სოფელი = köy
+soz: ყოველთვის = her zaman
+soz: უყვარს = seviyor
+oku: ჩემი ოჯახი დიდია. = Ailem büyük.
+oku: მე მყავს დედა, მამა, ერთი და და ერთი ძმა. = Annem, babam, bir kız kardeşim ve bir erkek kardeşim var.
+oku: ბებია და ბაბუა სოფელში ცხოვრობენ. = Ninem ve dedem köyde yaşıyor.
+oku: მათ აქვთ დიდი სახლი და პატარა ბაღი. = Büyük bir evleri ve küçük bir bahçeleri var.
+oku: მათ ჰყავთ ორი ძროხა და ერთი ძაღლი. = İki inekleri ve bir köpekleri var.
+oku: ძაღლს ბომბორა ჰქვია. = Köpeğin adı Bombora.
+oku: ბებიას ძალიან უყვარს სტუმრები. = Ninem konukları çok sever.
+oku: მაგიდაზე ყოველთვის არის პური, ყველი და თაფლი. = Masada her zaman ekmek, peynir ve bal olur.
+soz: ბაღი = bahçe
+soz: ცხოვრობენ = yaşıyorlar
+soz: აქვთ = (onlarda) var — eşya
+soz: ჰყავთ = (onlarda) var — canlı
+soz: სტუმარი = konuk
+kultur: Gürcü ailesinde sofra ({სუფრა}) çok önemlidir. Konuk gelince masa dolup taşar ve herkes birlikte oturur. “Konuk Tanrıʼnındır” ({სტუმარი ღვთისაა}) sözü bunu anlatır.
+anlat: Cümledeki {ერთი და და ერთი ძმა} sözüne dikkat et: ilk {და} “kız kardeş”, ikinci {და} “ve” demektir!
+[dene]
+sec|Eleneʼnin kaç kardeşi var?|iki|bir;üç;dört|{ერთი და და ერთი ძმა}
+sec|Nine ve dede nerede yaşıyor?|köyde|şehirde;okulda;deniz kıyısında|{სოფელში ცხოვრობენ.}
+sec|Köpeğin adı nedir?|{ბომბორა}|{დათო};{ლუკა};{ელენე}|{ძაღლს ბომბორა ჰქვია.}
+[test]
+sec|Kaç inek var?|iki|bir;üç;beş|{ორი ძროხა}
+sec|Masada ne yok?|patates|ekmek;peynir;bal|{პური, ყველი და თაფლი}
+sec|{სუფრა} ne demektir?|sofra|bahçe;köy;konuk|Türkçedeki “sofra” sözcüğüne çok benzer.
+sec|{ერთი და და ერთი ძმა} sözünde ikinci {და} ne demektir?|ve|kız kardeş;bir;var|Birincisi kız kardeş, ikincisi “ve”dir.
+sirala|“Ailem büyüktür.”|{ჩემი ოჯახი დიდია.}|{შენი}|{დიდი} + {-ა}
+
+@@ünite testi
+dinle|{მამიდა}|hala|teyze;nine;kız kardeş|Babanın kız kardeşi.
+sec|“Bizim ailemiz” hangisidir?|{ჩვენი ოჯახი}|{თქვენი ოჯახი};{მათი ოჯახი};{ჩემი ოჯახი}|{ჩვენი} bizim demektir.
+sec|Boşluğa ne gelir? {მე ერთი ძმა ___.}|{მყავს}|{მაქვს};{ჰყავს};{ვარ}|Kardeş canlıdır.
+sec|Boşluğa ne gelir? {მე ლურჯი კალამი ___.}|{მაქვს}|{მყავს};{გაქვს};{ვარ}|Kalem cansızdır.
+sirala|“Köpeğimiz yok.”|{ჩვენ ძაღლი არ გვყავს.}|{გვაქვს}|Köpek canlıdır.
+dinle|{ბაბუა ძალიან კეთილია.}|Dede çok iyi kalpli.|Dede çok yaşlı.;Nine çok iyi kalpli.;Dede uzun boylu.|{კეთილი} iyi kalpli demektir.
+resim|foto/1f697|{მანქანა}|{მატარებელი};{მაღაზია};{მაგიდა}|Araba {მანქანა} demektir.
+sec|{მამაჩემი} kimdir?|babam|annem;amcam;baban|{მამა} + {ჩემი}
+esle|Eşleştir.|{მაღალი}=uzun boylu;{მოხუცი}=yaşlı;{კეთილი}=iyi kalpli;{ახალგაზრდა}=genç||Kişileri anlatan sıfatlar.
+yaz|“Aile” sözcüğünü Gürcüce yaz.|{ოჯახი}||{ო ჯ ა ხ ი}
