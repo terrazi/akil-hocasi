@@ -1,5 +1,5 @@
 #!/bin/bash
 # dil-programi dalına yedek (kullanıcı onayladı 23.12 18:18)
 set -e; S=/home/claude/dil; cd /home/claude/akil-hocasi; [ "$(git branch --show-current)" = dil-programi ]
-cp $S/NOTLAR.md .; cp $S/betik/*.{py,sh} betik/; cp $S/diyalog/metin/*.{txt,py,json} diyalog/metin/; cp -n $S/diyalog/ses/*.mp3 diyalog/ses/ || true
+cp $S/NOTLAR.md .; cp $S/betik/*.{py,sh} betik/; cp $S/diyalog/metin/*.{txt,py,json} diyalog/metin/; cp -u $S/diyalog/ses/*.mp3 diyalog/ses/; mkdir -p yarisma; cp $S/yarisma/*.{txt,py} yarisma/
 git add -A; git commit -qm "$1"; git push -q origin dil-programi 2>&1 | tail -2; echo "yerel $(git rev-parse HEAD)"; git ls-remote --heads origin dil-programi
