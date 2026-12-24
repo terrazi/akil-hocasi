@@ -1,0 +1,167 @@
+# ünite|A1|10|{In town}|Şehirde
+
+@ 1|Sözcük|Şehirdeki yerler
+resim: kesif/se-meydan
+soz: street = sokak|kesif/se-sokak
+soz: park = park|kesif/se-park
+soz: bank = banka|foto/1f3e6
+soz: hospital = hastane|foto/1f3e5
+soz: chemist's = eczane|kesif/se-eczane
+soz: museum = müze|kesif/sa-muze
+soz: cinema = sinema|kesif/sa-sinema
+soz: library = kütüphane|kesif/ok-kutuphane
+soz: station = istasyon|kesif/se-tren
+soz: post office = postane|kesif/se-postane
+soz: supermarket = süpermarket|kesif/se-market
+soz: bakery = fırın|kesif/se-firin
+anlat: {Library} kütüphanedir! Kitap satılan yer ise {bookshop} diye adlandırılır.
+soz: bookshop = kitapçı|kesif/se-kitapci
+[dene]
+resim|kesif/se-firin|{bakery}|{bank};{library};{station}|Fırın {bakery} demektir.
+dinle|{hospital}|hastane|eczane;postane;müze|{Hospital} hastane demektir.
+sec|Kitap satın almak için nereye gidersin?|{the bookshop}|{the library};{the post office};{the bakery}|{Library} kütüphanedir, orada kitap ödünç alınır.
+[test]
+resim|kesif/se-postane|{post office}|{museum};{cinema};{bakery}|Postane {post office} demektir.
+resim|kesif/sa-sinema|{cinema}|{station};{hospital};{bank}|Sinema {cinema} demektir.
+dinle|{library}|kütüphane|kitapçı;müze;sokak|{Library} kütüphane demektir.
+sec|İlaç nereden alınır?|{the chemist's}|{the cinema};{the museum};{the library}|{Chemist's} eczane demektir.
+sec|Trene nereden binersin?|{the station}|{the hospital};{the bank};{the park}|{Station} istasyon demektir.
+
+@ 2|Sözcük|{by bus, by train}
+soz: bus = otobüs|foto/1f68c
+soz: train = tren|foto/1f682
+soz: car = araba|foto/1f697
+soz: plane = uçak|foto/2708
+soz: boat = tekne
+soz: ship = gemi|foto/1f6a2
+soz: underground = metro|foto/1f687
+soz: on foot = yürüyerek
+orn: I go to school by bus. = Okula otobüsle giderim.
+orn: She goes to work by car. = İşe arabayla gider.
+orn: We go on foot. = Yürüyerek gideriz.
+anlat: Taşıtlarda {by} kullanılır ve araya {a} ya da {the} girmez: {by train}. Yürüyerek ise {on foot} denir.
+orn: How do you get there? = Oraya nasıl gidersin?
+[dene]
+resim|foto/2708|{plane}|{train};{ship};{car}|Uçak {plane} demektir.
+sec|“Trenle” hangisidir?|{by train}|{by the train};{on train};{with a train}|{By} + taşıt
+sirala|“Yürüyerek gideriz.”|{We go on foot.}|{by}|Yürüyerek {on foot} demektir.
+[test]
+resim|foto/1f6a2|{ship}|{bus};{plane};{train}|Gemi {ship} demektir.
+sec|Boşluğa ne gelir? {I go to school ___ foot.}|{on}|{by};{in};{with}|{On foot} kalıptır.
+sec|Boşluğa ne gelir? {He goes to work ___ car.}|{by}|{on};{in the};{at}|Taşıtlarda {by}.
+dinle|{How do you get to school?}|Okula nasıl gidersin?|Okul nerede?;Okula ne zaman gidersin?;Okula gider misin?|{Get to} varmak, gitmek demektir.
+sirala|“O okula otobüsle gider.” (kız)|{She goes to school by bus.}|{the}|{By} sözcüğünden sonra {the} gelmez.
+
+@ 3|Dil Bilgisi|Yol tarifi ve emir
+anlat: Birine ne yapacağını söylerken fiilin yalın biçimini kullan: {Go!} Git! {Stop!} Dur!
+soz: turn left = sola dön
+soz: turn right = sağa dön
+soz: go straight on = düz git
+soz: cross the road = karşıya geç
+soz: stop = dur|foto/1f6d1
+orn: Turn left at the bank. = Bankadan sola dön.
+orn: Go straight on. = Dümdüz git.
+orn: Don't run! = Koşma!
+orn: Don't cross here. = Buradan karşıya geçme.
+anlat: Olumsuz emir için başa {Don't} gelir. Kibar olmak için {please} ekle.
+[dene]
+dinle|{Turn right.}|Sağa dön.|Sola dön.;Düz git.;Karşıya geç.|{Right} sağ, {left} sol demektir.
+sec|“Koşma!” hangisidir?|{Don't run!}|{Not run!};{No running you!};{Doesn't run!}|Olumsuz emir {Don't} ile kurulur.
+sirala|“Bankadan sola dön.”|{Turn left at the bank.}|{right}|{Left} sol demektir.
+[test]
+sec|{Go straight on.} ne demektir?|Dümdüz git.|Geri dön.;Sağa dön.;Dur.|{Straight} düz demektir.
+sec|{Left} sözcüğünün karşıtı hangisidir?|{right}|{straight};{stop};{cross}|Sol ve sağ.
+dinle|{Cross the road here.}|Buradan karşıya geç.|Buradan sola dön.;Burada dur.;Yol burada.|{Cross} karşıya geçmek demektir.
+sirala|“Burada durma.”|{Don't stop here.}|{doesn't}|Olumsuz emir {Don't} ile başlar.
+sec|Kütüphanede hangi uyarıyı görürsün?|{Please be quiet.}|{Please shout.};{Please run.};{Please sing.}|{Quiet} sessiz demektir.
+
+@ 4|Dil Bilgisi|{between, opposite, near}
+soz: between = arasında
+soz: opposite = karşısında
+soz: near = yakınında
+soz: on the corner = köşede
+orn: The bank is between the park and the station. = Banka parkla istasyonun arasında.
+orn: The cinema is opposite the library. = Sinema kütüphanenin karşısında.
+orn: Is there a chemist's near here? = Buraya yakın bir eczane var mı?
+orn: Yes, there's one on the corner. = Evet, köşede bir tane var.
+anlat: {One} burada “bir tane” demektir. Aynı sözcüğü iki kez söylememek için kullanılır.
+[dene]
+sec|A – B – C dükkânları yan yana. B nerede?|{between A and C}|{opposite A};{near B};{on C}|{Between} arasında demektir.
+dinle|{opposite the park}|parkın karşısında|parkın yanında;parkın içinde;parkın arkasında|{Opposite} karşısında demektir.
+sirala|“Buraya yakın bir banka var mı?”|{Is there a bank near here?}|{are}|{Near here} buraya yakın demektir.
+[test]
+sec|Boşluğa ne gelir? {The museum is ___ the bank and the bakery.}|{between}|{opposite};{near};{on}|İki şeyin arasında: {between ... and ...}
+sec|{The library is near the station.} ne demektir?|Kütüphane istasyona yakın.|Kütüphane istasyonun karşısında.;Kütüphane istasyondan uzak.;İstasyon kütüphanede.|{Near} yakınında demektir.
+dinle|{It's on the corner.}|Köşede.|Karşıda.;Sokağın sonunda.;Yakında değil.|{Corner} köşe demektir.
+sirala|“Sinema bankanın karşısında.”|{The cinema is opposite the bank.}|{between}|{Opposite} karşısında demektir.
+esle|Eşleştir.|{between}=arasında;{opposite}=karşısında;{near}=yakınında;{behind}=arkasında||Yer sözcükleri.
+
+@ 5|Konuşma|{Excuse me!}
+resim: kesif/ul-otobusdurak
+soz: Excuse me = affedersiniz
+soz: How do I get to ...? = ... nasıl gidebilirim?
+soz: You're welcome. = Bir şey değil.
+soz: minute = dakika
+kon: Woman: Excuse me. How do I get to the museum? = Affedersiniz. Müzeye nasıl gidebilirim?
+kon: Tom: Go straight on and turn left at the post office. = Düz gidin ve postaneden sola dönün.
+kon: Woman: Is it far? = Uzak mı?
+kon: Tom: No, it's five minutes on foot. It's opposite the park. = Hayır, yürüyerek beş dakika. Parkın karşısında.
+kon: Woman: Thank you very much! = Çok teşekkür ederim!
+kon: Tom: You're welcome. But the museum is closed on Mondays! = Bir şey değil. Ama müze pazartesileri kapalı!
+kon: Woman: Oh no! What day is it today? = Olamaz! Bugün günlerden ne?
+kon: Tom: It's Monday. = Pazartesi.
+soz: far = uzak
+anlat: {Excuse me} birinin dikkatini çekerken, {sorry} ise özür dilerken söylenir.
+soz: sorry = özür dilerim, üzgünüm
+[dene]
+sec|Birine yol soracaksın. Önce ne dersin?|{Excuse me.}|{Sorry not.};{You're welcome.};{Goodbye.}|Dikkat çekmek için {Excuse me} denir.
+sec|{Thank you!} sözüne ne yanıt verirsin?|{You're welcome.}|{Excuse me.};{I'm sorry.};{It's far.}|“Bir şey değil.”
+dinle|{How do I get to the station?}|İstasyona nasıl gidebilirim?|İstasyon açık mı?;İstasyon nerede kapalı?;Tren ne zaman?|{How do I get to} yol sorarken kullanılır.
+[test]
+sec|Müze nerede?|parkın karşısında|postanenin yanında;bankanın arkasında;istasyonda|{It's opposite the park.}
+sec|Müze bugün neden kapalı?|Bugün pazartesi.|Çok geç oldu.;Bayram var.;Tamir ediliyor.|{The museum is closed on Mondays!}
+sec|Yanlışlıkla birinin ayağına bastın. Ne dersin?|{Sorry!}|{Excuse me?};{You're welcome!};{Turn left!}|Özür dilerken {sorry} denir.
+sirala|“Yürüyerek on dakika.”|{It's ten minutes on foot.}|{by}|{On foot} yürüyerek demektir.
+dinle|{Is it far?}|Uzak mı?|Yakın mı?;Açık mı?;Büyük mü?|{Far} uzak demektir.
+
+@ 6|Okuma|{A day in London} — Londraʼda bir gün
+resim: foto/1f309
+soz: ticket = bilet|foto/1f3ab
+soz: bridge = köprü|foto/1f309
+soz: river = nehir
+soz: free = ücretsiz; serbest
+soz: whale = balina|foto/1f40b
+oku: London is the capital of England and of the United Kingdom. = Londra, İngiltereʼnin ve Birleşik Krallıkʼın başkentidir.
+oku: The River Thames goes through the city. = Thames Nehri şehrin içinden geçer.
+oku: You can cross it on Tower Bridge. = Tower Köprüsüʼnden karşıya geçebilirsin.
+oku: The big museums are free. You don't need a ticket for the main rooms. = Büyük müzeler ücretsizdir. Ana salonlar için bilet gerekmez.
+oku: In the Natural History Museum there is a very big blue whale. = Doğa Tarihi Müzesiʼnde çok büyük bir mavi balina vardır.
+oku: Don't worry, it's only bones! = Merak etme, yalnızca kemikleri!
+oku: Take a red bus and sit upstairs, at the front. = Kırmızı otobüse bin ve üst katta, en önde otur.
+oku: It's the best seat in London! = Orası Londraʼnın en güzel koltuğudur!
+soz: bones = kemikler
+soz: seat = koltuk, oturacak yer
+kultur: Londra metrosuna {the Underground} ya da kısaca {the Tube} denir. {Tube} “boru” demektir, çünkü tüneller boru gibi yuvarlaktır.
+anlat: Şimdi sen yaz: Şehrine gelen birine üç öneride bulun. {Go to ... . See ... . Take ... .}
+[dene]
+sec|Londraʼdan hangi nehir geçer?|{the Thames}|{the Tower};{the Tube};{the Bridge}|{The River Thames goes through the city.}
+sec|Doğa Tarihi Müzesiʼnde ne var?|mavi balina iskeleti|canlı balina;kırmızı otobüs;eski bir köprü|{it's only bones}
+sec|{Free} burada ne demektir?|ücretsiz|pahalı;kapalı;büyük|{The big museums are free.}
+[test]
+sec|“Londraʼnın en güzel koltuğu” nerede?|otobüsün üst katında, önde|metroda;müzede;nehir kıyısında|{upstairs, at the front}
+sec|Londra metrosuna başka ne denir?|{the Tube}|{the Bone};{the Bus};{the Tower}|{Tube} boru demektir.
+sec|Hangisi başkenttir?|{London}|{Leeds};{York};{Liverpool}|{London is the capital of England.}
+sirala|“Kırmızı otobüse bin.”|{Take a red bus.}|{by}|{Take a bus} otobüse binmek demektir.
+dinle|{You don't need a ticket.}|Bilet gerekmez.|Bilet almalısın.;Biletin var mı?;Bilet nerede?|{Need} ihtiyaç duymak demektir.
+
+@@ünite testi
+resim|foto/1f3e5|{hospital}|{bank};{cinema};{park}|Hastane {hospital} demektir.
+dinle|{Turn left at the library.}|Kütüphaneden sola dön.|Kütüphaneden sağa dön.;Kütüphaneye git.;Kütüphanede dur.|{Left} sol demektir.
+sec|Boşluğa ne gelir? {They go to London ___ train.}|{by}|{on};{with the};{in}|Taşıtlarda {by}.
+sec|{Library} ne demektir?|kütüphane|kitapçı;okul;postane|Kitap satılan yer {bookshop}.
+sirala|“Banka parkın karşısında.”|{The bank is opposite the park.}|{between}|{Opposite} karşısında demektir.
+sec|“Buradan geçme.” hangisidir?|{Don't cross here.}|{Not cross here.};{Doesn't cross here.};{No cross here you.}|Olumsuz emir {Don't} ile kurulur.
+dinle|{You're welcome.}|Bir şey değil.|Hoşça kalın.;Affedersiniz.;Teşekkürler.|Teşekküre yanıttır.
+sec|Yol sorarken hangisini söylersin?|{How do I get to the park?}|{How are you to the park?};{Who is the park?};{What time is the park?}|“Parka nasıl gidebilirim?”
+esle|Eşleştir.|{near}=yakın;{far}=uzak;{left}=sol;{right}=sağ||Karşıt sözcükler.
+yaz|“Tren” sözcüğünü İngilizce yaz.|{train}||{t r a i n}

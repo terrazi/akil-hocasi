@@ -1,0 +1,168 @@
+# ünite|A1|10|{ქალაქში}|Şehirde
+
+@ 1|Sözcük|Şehirdeki yerler
+resim: kesif/se-meydan
+soz: ქუჩა = sokak, cadde|kesif/se-sokak
+soz: მოედანი = meydan
+soz: პარკი = park|kesif/se-park
+soz: ბანკი = banka|foto/1f3e6
+soz: საავადმყოფო = hastane|foto/1f3e5
+soz: აფთიაქი = eczane|kesif/se-eczane
+soz: მუზეუმი = müze|kesif/sa-muze
+soz: თეატრი = tiyatro|kesif/sa-tiyatro
+soz: კინო = sinema|kesif/sa-sinema
+soz: ბიბლიოთეკა = kütüphane|kesif/ok-kutuphane
+soz: სადგური = istasyon|kesif/se-tren
+anlat: Birçoğu tanıdık: {ბანკი, მუზეუმი, თეატრი, პარკი}. Gürcücede ünsüzle biten yabancı sözcüklerin sonuna {ი} eklenir.
+[dene]
+resim|kesif/sa-sinema|{კინო}|{ბანკი};{აფთიაქი};{სადგური}|Sinema {კინო} demektir.
+dinle|{საავადმყოფო}|hastane|eczane;kütüphane;meydan|{ავადმყოფი} hasta demektir, {საავადმყოფო} hastaların yeri.
+sec|Kitap okumak için nereye gidersin?|{ბიბლიოთეკა}|{ბანკი};{აფთიაქი};{სადგური}|{ბიბლიოთეკა} kütüphane demektir.
+[test]
+resim|foto/1f3e6|{ბანკი}|{პარკი};{კინო};{თეატრი}|Banka {ბანკი} demektir.
+resim|kesif/se-tren|{სადგური}|{მოედანი};{მუზეუმი};{საავადმყოფო}|İstasyon {სადგური} demektir.
+dinle|{მოედანი}|meydan|sokak;park;banka|{მოედანი} meydan demektir.
+sec|İlaç nereden alınır?|{აფთიაქი}|{თეატრი};{კინო};{მუზეუმი}|{აფთიაქი} eczane demektir.
+sec|{ქუჩა} ne demektir?|sokak|şehir;köprü;dükkân|{ქუჩა} sokak ya da cadde demektir.
+
+@ 2|Sözcük|Neyle gidiyorsun?
+soz: ავტობუსი = otobüs|foto/1f68c
+soz: მეტრო = metro|foto/1f687
+soz: ტაქსი = taksi|foto/1f695
+soz: ველოსიპედი = bisiklet|foto/1f6b2
+soz: გემი = gemi|foto/1f6a2
+soz: თვითმფრინავი = uçak|foto/2708
+anlat: “Otobüsle” demek için sona {-ით} eklenir ve {ი} düşer: {ავტობუსი} → {ავტობუსით}.
+orn: ავტობუსით მივდივარ. = Otobüsle gidiyorum.
+orn: ტაქსით მიდის. = Taksiyle gidiyor.
+orn: მეტროთი მივდივარ. = Metroyla gidiyorum.
+orn: ფეხით მივდივარ. = Yürüyerek gidiyorum.
+anlat: {მეტრო} {ო} ile bittiği için {მეტროთი} olur. {ფეხით} sözcüğü sözcüğüne “ayakla” demektir.
+anlat: {მატარებელი} (tren) biraz kısalır: {მატარებლით}, trenle.
+[dene]
+sec|“Taksiyle” hangisidir?|{ტაქსით}|{ტაქსი};{ტაქსში};{ტაქსზე}|{-ით} “-le, -la” demektir.
+dinle|{ფეხით მივდივარ.}|Yürüyerek gidiyorum.|Otobüsle gidiyorum.;Koşuyorum.;Ayağım ağrıyor.|{ფეხი} ayak demektir.
+resim|foto/2708|{თვითმფრინავი}|{გემი};{ავტობუსი};{ველოსიპედი}|Uçak {თვითმფრინავი} demektir.
+[test]
+resim|foto/1f6b2|{ველოსიპედი}|{ტაქსი};{მეტრო};{გემი}|Bisiklet {ველოსიპედი} demektir.
+sec|“Otobüsle” hangisidir?|{ავტობუსით}|{ავტობუსში};{ავტობუსი};{ავტობუსზე}|{ი} düşer, {-ით} gelir.
+sirala|“Okula metroyla gidiyorum.”|{სკოლაში მეტროთი მივდივარ.}|{ფეხით}|{მეტროთი} metroyla demektir.
+dinle|{გემით}|gemiyle|trenle;uçakla;arabayla|{გემი} gemi demektir.
+sec|Okul çok yakın, taşıta binmiyorsun. Nasıl gidersin?|{ფეხით}|{თვითმფრინავით};{გემით};{მატარებლით}|{ფეხით} yürüyerek demektir.
+
+@ 3|Dil Bilgisi|Yön ve {-თან}
+soz: პირდაპირ = düz, dümdüz
+soz: მარჯვნივ = sağa
+soz: მარცხნივ = sola
+soz: ახლოს = yakında
+soz: შორს = uzakta
+soz: უკან = arkada, geri
+anlat: “Yanında” demek için sona {-თან} eklenir: {ბანკი} → {ბანკთან}, bankanın yanında.
+anlat: Sonu {ა, ე, ო, უ} ile bitenlerde araya {ს} girer: {სკოლა} → {სკოლასთან}.
+orn: აფთიაქი ბანკთანაა. = Eczane bankanın yanında.
+orn: სკოლასთან პარკია. = Okulun yanında park var.
+orn: მეტრო შორს არის? = Metro uzakta mı?
+orn: არა, ახლოსაა. = Hayır, yakında.
+[dene]
+dinle|{მარჯვნივ}|sağa|sola;düz;geri|{მარჯვნივ} sağa, {მარცხნივ} sola demektir.
+sec|“Parkın yanında” hangisidir?|{პარკთან}|{პარკში};{პარკზე};{პარკით}|{-თან} yanında demektir.
+sec|{ახლოს} sözcüğünün karşıtı hangisidir?|{შორს}|{უკან};{პირდაპირ};{მარცხნივ}|Yakında ve uzakta.
+[test]
+sec|{სკოლა} + {-თან} nasıl yazılır?|{სკოლასთან}|{სკოლათან};{სკოლთან};{სკოლითან}|Ünlüyle bitince araya {ს} girer.
+dinle|{წადი პირდაპირ!}|Düz git!|Sağa git!;Geri dön!;Yakına gel!|{პირდაპირ} dümdüz demektir.
+sirala|“Müze bankanın yanındadır.”|{მუზეუმი ბანკთან არის.}|{ბანკში}|{-თან} yanında demektir.
+sec|{მარცხნივ} ne demektir?|sola|sağa;yukarı;arkada|{მარცხნივ} sola demektir.
+esle|Eşleştir.|{შორს}=uzakta;{ახლოს}=yakında;{პირდაპირ}=düz;{უკან}=arkada||Yön ve uzaklık.
+
+@ 4|Dil Bilgisi|{უნდა} — gerek, -meliyim
+anlat: {უნდა} sözcüğünü “istiyor” anlamıyla biliyorsun. İkinci bir anlamı daha var: “gerek, -meli”.
+anlat: Bu anlamda kişiye göre değişmez, arkasından gelen fiil değişir.
+orn: სახლში უნდა წავიდე. = Eve gitmeliyim.
+orn: პური უნდა ვიყიდო. = Ekmek almalıyım.
+orn: ბილეთი უნდა იყიდო. = Bilet almalısın.
+orn: ბევრი უნდა ვისწავლო. = Çok çalışmalıyım.
+soz: წავიდე = gideyim
+soz: ვიყიდო = satın alayım
+soz: ბილეთი = bilet|foto/1f3ab
+anlat: Anlamı cümleden anlarsın: {ნინოს წიგნი უნდა} “Nino kitap istiyor”, {წიგნი უნდა ვიყიდო} “Kitap almalıyım”.
+[dene]
+sec|{სკოლაში უნდა წავიდე.} ne demektir?|Okula gitmeliyim.|Okula gitmek istemiyorum.;Okula gittim.;Okul istiyor.|{უნდა} + {წავიდე}
+sec|{ლუკას ბურთი უნდა.} cümlesinde {უნდა} ne demektir?|istiyor|gerek;gidiyor;alıyor|Arkasından fiil gelmiyor.
+dinle|{პური უნდა ვიყიდო.}|Ekmek almalıyım.|Ekmek istiyor.;Ekmek yemeliyim.;Ekmek aldım.|{ვიყიდო} satın alayım demektir.
+[test]
+sirala|“Eczaneye gitmeliyim.”|{აფთიაქში უნდა წავიდე.}|{ვიყიდო}|{უნდა} fiilden önce gelir.
+sec|Boşluğa ne gelir? {ბილეთი უნდა ___.} (almalıyım)|{ვიყიდო}|{წავიდე};{მინდა};{ვარ}|Bilet satın alınır.
+sec|{ბილეთი უნდა იყიდო.} kime söylenir?|sana|bana;ona;bize|“Bilet almalısın.”
+dinle|{ახლა უნდა წავიდე.}|Şimdi gitmeliyim.|Şimdi gidiyor.;Şimdi istiyorum.;Yarın gitmeliyim.|{ახლა} şimdi demektir.
+sec|Hangi cümlede {უნდა} “istiyor” demektir?|{ელენეს ნაყინი უნდა.}|{სახლში უნდა წავიდე.};{პური უნდა ვიყიდო.};{ბევრი უნდა ვისწავლო.}|Arkasından fiil gelmezse “istiyor”dur.
+
+@ 5|Konuşma|Affedersiniz, müze nerede?
+resim: kesif/ul-otobusdurak
+soz: უკაცრავად = affedersiniz
+soz: მოუხვიეთ = dönün
+soz: წადით = gidin
+kon: ტურისტი: უკაცრავად, სად არის მუზეუმი? = Affedersiniz, müze nerede?
+kon: ქალი: წადით პირდაპირ, მერე მოუხვიეთ მარჯვნივ. = Düz gidin, sonra sağa dönün.
+kon: ტურისტი: შორს არის? = Uzak mı?
+kon: ქალი: არა, ახლოსაა. ფეხით ხუთი წუთი. = Hayır, yakın. Yürüyerek beş dakika.
+kon: ტურისტი: და ავტობუსის გაჩერება? = Ya otobüs durağı?
+kon: ქალი: ბანკთანაა. აი, იქ! = Bankanın yanında. İşte orada!
+kon: ტურისტი: დიდი მადლობა! = Çok teşekkürler!
+kon: ქალი: არაფრის! = Bir şey değil!
+soz: წუთი = dakika
+soz: გაჩერება = durak
+soz: იქ = orada
+soz: არაფრის = bir şey değil
+[dene]
+sec|Tanımadığın birine soru sorarken önce ne dersin?|{უკაცრავად}|{არაფრის};{გილოცავ};{ნახვამდის}|“Affedersiniz.”
+dinle|{მოუხვიეთ მარცხნივ.}|Sola dönün.|Sağa dönün.;Düz gidin.;Durakta inin.|{მოუხვიეთ} dönün demektir.
+sec|Biri sana {დიდი მადლობა!} dedi. Ne yanıt verirsin?|{არაფრის!}|{უკაცრავად!};{შორს!};{რა ღირს?}|“Bir şey değil.”
+[test]
+sec|Müzeye yürüyerek kaç dakika?|beş|on;iki;on beş|{ხუთი წუთი}
+sec|Durak nerede?|bankanın yanında|müzenin yanında;okulun yanında;parkta|{ბანკთანაა.}
+sirala|“Affedersiniz, istasyon nerede?”|{უკაცრავად, სად არის სადგური?}|{რა}|{სად არის} nerede demektir.
+sec|Kadın hangi yöne dönmesini söyledi?|sağa|sola;geriye;hiçbir yere|{მოუხვიეთ მარჯვნივ.}
+esle|Eşleştir.|{გაჩერება}=durak;{წუთი}=dakika;{იქ}=orada;{აქ}=burada||Yol sorarken işine yarar.
+
+@ 6|Okuma|Tiflisʼte bir gün
+resim: foto/1f3d9
+soz: ძველი = eski
+soz: ხიდი = köprü|foto/1f309
+soz: მთა = dağ
+soz: ზემოდან = yukarıdan
+soz: ხედავ = görüyorsun
+oku: თბილისი საქართველოს დედაქალაქია. = Tiflis Gürcistanʼın başkentidir.
+oku: ქალაქში მდინარე მტკვარი მიედინება. = Şehirden Mtkvari (Kura) Nehri akar.
+oku: ძველ თბილისში პატარა ქუჩები და ლამაზი აივნებია. = Eski Tiflisʼte küçük sokaklar ve güzel balkonlar vardır.
+oku: რუსთაველის გამზირზე თეატრი და მუზეუმია. = Rustaveli Caddesiʼnde tiyatro ve müze vardır.
+oku: ფუნიკულიორით მთაწმინდაზე ადიხარ. = Fünikülerle Mtatsmindaʼya çıkarsın.
+oku: იქ დიდი პარკია. = Orada büyük bir park var.
+oku: ზემოდან მთელ ქალაქს ხედავ! = Yukarıdan bütün şehri görürsün!
+soz: დედაქალაქი = başkent
+soz: მდინარე = nehir
+soz: გამზირი = cadde (geniş)
+soz: ადიხარ = çıkıyorsun
+kultur: {დედაქალაქი} sözcüğü {დედა} (anne) ve {ქალაქი} (şehir) sözcüklerinden oluşur, yani başkent “anne şehir”dir. Gürcücede ana dili de “anne dil”dir: {დედაენა}.
+anlat: Şimdi sen yaz: Şehrinde ne var? {ჩემს ქალაქში არის ...} diye başla.
+[dene]
+sec|Tiflisʼten hangi nehir geçer?|{მტკვარი}|{მთაწმინდა};{რუსთაველი};{ბათუმი}|{მდინარე მტკვარი}
+sec|{დედაქალაქი} sözcüğü sözcüğüne ne demektir?|anne şehir|büyük şehir;eski şehir;güzel şehir|{დედა} + {ქალაქი}
+sec|Mtatsmindaʼya neyle çıkılır?|fünikülerle|gemiyle;trenle;uçakla|{ფუნიკულიორით}
+[test]
+sec|Eski Tiflisʼte ne var?|küçük sokaklar ve balkonlar|yüksek binalar;deniz kıyısı;büyük fabrikalar|{პატარა ქუჩები და ლამაზი აივნები}
+sec|Mtatsmindaʼda ne var?|büyük bir park|bir istasyon;bir banka;bir hastane|{იქ დიდი პარკია.}
+sec|Tiyatro hangi caddede?|Rustaveli|Mtkvari;Mtatsminda;Batum|{რუსთაველის გამზირზე}
+dinle|{თბილისი დედაქალაქია.}|Tiflis başkenttir.|Tiflis eski bir şehirdir.;Tiflis büyüktür.;Tiflis uzaktadır.|{დედაქალაქი} başkent demektir.
+sirala|“Orada büyük bir park var.”|{იქ დიდი პარკი არის.}|{აქ}|{იქ} orada demektir.
+
+@@ünite testi
+resim|foto/1f3e5|{საავადმყოფო}|{სადგური};{ბანკი};{სკოლა}|Hastane {საავადმყოფო} demektir.
+sec|“Trenle” hangisidir?|{მატარებლით}|{მატარებელი};{მატარებელში};{მატარებელთან}|{მატარებელი} kısalır.
+dinle|{წადით პირდაპირ, მერე მარცხნივ.}|Düz gidin, sonra sola.|Düz gidin, sonra sağa.;Sola gidin, sonra düz.;Geri dönün.|{მერე} sonra demektir.
+sec|“Eczanenin yanında” hangisidir?|{აფთიაქთან}|{აფთიაქში};{აფთიაქით};{აფთიაქზე}|{-თან} yanında demektir.
+sirala|“Eve gitmeliyim.”|{სახლში უნდა წავიდე.}|{ვიყიდო}|{უნდა} burada “gerek” demektir.
+sec|{უკაცრავად} ne demektir?|affedersiniz|teşekkürler;kutlu olsun;bir şey değil|Soru sormadan önce söylenir.
+resim|foto/1f687|{მეტრო}|{ტაქსი};{გემი};{ავტობუსი}|Metro {მეტრო} demektir.
+dinle|{ავტობუსის გაჩერება შორს არის?}|Otobüs durağı uzak mı?|Otobüs durağı nerede?;Otobüs geliyor mu?;İstasyon uzak mı?|{შორს} uzakta demektir.
+esle|Eşleştir.|{ქუჩა}=sokak;{მოედანი}=meydan;{ხიდი}=köprü;{მთა}=dağ||Şehirde görebileceklerin.
+yaz|“Orada” sözcüğünü Gürcüce yaz.|{იქ}||{ი ქ}

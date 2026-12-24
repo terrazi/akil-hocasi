@@ -1,0 +1,159 @@
+# ünite|A1|11|{I can!}|Yapabilirim!
+
+@ 1|Sözcük|Beceriler
+soz: jump = zıplamak
+soz: climb = tırmanmak
+soz: fly = uçmak
+soz: drive = araba sürmek
+soz: speak English = İngilizce konuşmak
+soz: skate = paten kaymak|foto/26f8
+soz: ski = kayak yapmak
+soz: play the drums = davul çalmak|foto/1f941
+soz: play the trumpet = trompet çalmak|foto/1f3ba
+soz: count = saymak
+anlat: {Climb} sözcüğünde sondaki {b} okunmaz: “klaym”.
+orn: Birds can fly. = Kuşlar uçabilir.
+orn: Fish can't walk. = Balıklar yürüyemez.
+[dene]
+resim|foto/1f941|{play the drums}|{play the trumpet};{skate};{fly}|Davul çalmak {play the drums} demektir.
+dinle|{climb}|tırmanmak|zıplamak;uçmak;saymak|Sondaki {b} okunmaz.
+sec|Kuşlar ne yapabilir?|{fly}|{drive};{speak English};{count}|{Fly} uçmak demektir.
+[test]
+resim|foto/1f3ba|{play the trumpet}|{play the drums};{ski};{jump}|Trompet çalmak {play the trumpet} demektir.
+resim|foto/26f8|{skate}|{swim};{climb};{drive}|Paten kaymak {skate} demektir.
+dinle|{jump}|zıplamak|kayak yapmak;tırmanmak;araba sürmek|{Jump} zıplamak demektir.
+sec|{Drive} hangisiyle kullanılır?|{a car}|{a tree};{a song};{a book}|Araba sürülür.
+esle|Eşleştir.|{fly}=uçmak;{count}=saymak;{ski}=kayak yapmak;{climb}=tırmanmak||Beceri sözcükleri.
+
+@ 2|Dil Bilgisi|{can, can't}
+anlat: “-ebilmek” için {can}, “-ememek” için {can't} kullanılır.
+orn: I can swim. = Yüzebilirim.
+orn: I can't ski. = Kayak yapamam.
+orn: She can play the violin. = Keman çalabilir.
+orn: My baby brother can't walk. = Bebek kardeşim yürüyemez.
+anlat: {Can} hiç değişmez: {I can, he can, they can}. {He cans} denmez!
+anlat: Arkasından gelen fiil de yalın kalır: {She can play}, {she can plays} değil. {To} da gelmez.
+[dene]
+sec|“Yüzebilir.” hangisidir?|{He can swim.}|{He cans swim.};{He can swims.};{He can to swim.}|{Can} ve fiil değişmez.
+sirala|“Araba süremem.”|{I can't drive a car.}|{don't}|{Can't} + yalın fiil
+dinle|{She can't cook.}|Yemek pişiremez.|Yemek pişirebilir.;Yemek pişirmez.;Yemek pişiriyor.|{Can't} -emez demektir.
+[test]
+sec|Boşluğa ne gelir? {Tom can ___ the guitar.}|{play}|{plays};{to play};{playing}|{Can} sözcüğünden sonra yalın fiil gelir.
+sec|Boşluğa ne gelir? {Fish ___ fly.}|{can't}|{doesn't can};{don't can};{isn't}|Balıklar uçamaz.
+sirala|“O üç dil konuşabilir.” (kız)|{She can speak three languages.}|{speaks}|{Language} dil demektir.
+sec|{can't} neyin kısaltmasıdır?|{cannot}|{do not};{can is};{could}|{Cannot} bitişik yazılır.
+dinle|{I can skate.}|Paten kayabilirim.|Paten kayamam.;Paten kayıyorum.;Kayak yapabilirim.|{Can} -ebilirim demektir.
+
+@ 3|Dil Bilgisi|{Can you ...?} ve {well}
+orn: Can you ride a bike? = Bisiklete binebilir misin?
+orn: Yes, I can. = Evet, binebilirim.
+orn: No, I can't. = Hayır, binemem.
+orn: How well can you swim? = Ne kadar iyi yüzebiliyorsun?
+soz: well = iyi (biçimde)
+soz: very well = çok iyi
+soz: a little = biraz
+soz: not at all = hiç
+orn: I can swim very well. = Çok iyi yüzebilirim.
+orn: I can speak German a little. = Biraz Almanca konuşabilirim.
+anlat: {Good} bir şeyi ya da kişiyi, {well} ise yapılan işi anlatır: {She's a good singer. She sings well.}
+soz: singer = şarkıcı
+[dene]
+sirala|“Tırmanabilir misin?”|{Can you climb trees?}|{do}|{Trees} ağaçlar demektir. Soruda {can} başa gelir.
+sec|{Can he drive?} sorusuna “Hayır” yanıtı hangisidir?|{No, he can't.}|{No, he doesn't.};{No, he isn't.};{No, he not can.}|Soru {can}, yanıt {can't}.
+sec|Boşluğa ne gelir? {She dances ___.}|{well}|{good};{nice girl};{goods}|İşi anlatırken {well} kullanılır.
+[test]
+sec|{Can you count to ten?} sorusuna “Evet” yanıtı hangisidir?|{Yes, I can.}|{Yes, I do.};{Yes, I am.};{Yes, you can.}|Sana soruldu, {I can} dersin.
+sec|Boşluğa ne gelir? {Tom is a ___ swimmer.}|{good}|{well};{goodly};{very}|Kişiyi anlatırken {good} kullanılır.
+dinle|{I can speak English a little.}|Biraz İngilizce konuşabilirim.|İngilizce konuşamam.;Çok iyi İngilizce konuşurum.;İngilizce öğreniyorum.|{A little} biraz demektir.
+sirala|“O çok iyi yemek pişirebilir.” (erkek)|{He can cook very well.}|{good}|{Very well} çok iyi demektir ve sona gelir.
+esle|Eşleştir.|{very well}=çok iyi;{well}=iyi;{a little}=biraz;{not at all}=hiç||En iyiden en kötüye.
+
+@ 4|Harf ve Ses|{can} mı, {can't} mı?
+anlat: Konuşurken {can} çok zayıf söylenir, “kın” gibi duyulur: {I can SWIM.} Vurgu fiildedir.
+anlat: {Can't} ise güçlü ve uzundur, İngiltereʼde “kaant” gibi söylenir: {I CAN'T swim.}
+anlat: Yani {t} harfini duymasan da sorun yok. Sözcük uzun ve güçlüyse olumsuzdur!
+anlat: Kısa yanıtta {can} yine güçlü söylenir: {Yes, I CAN.}
+orn: I can swim, but I can't dive. = Yüzebilirim ama dalamam.
+soz: dive = dalmak|foto/1f93f
+[dene]
+dinle|{I can dance.}|Dans edebilirim.|Dans edemem.;Dans ederim.;Dans ediyorum.|{Can} zayıf duyuldu, vurgu {dance} sözcüğünde.
+dinle|{I can't dance.}|Dans edemem.|Dans edebilirim.;Dans etmem.;Dans et!|{Can't} uzun ve güçlü duyuldu.
+sec|{I can swim.} cümlesinde en güçlü sözcük hangisidir?|{swim}|{I};{can};{no word}|{Can} zayıf söylenir.
+[test]
+dinle|{He can drive.}|Araba sürebilir.|Araba süremez.;Araba sürüyor.;Arabası var.|{Can} zayıf, olumlu.
+dinle|{We can't hear you.}|Seni duyamıyoruz.|Seni duyabiliyoruz.;Seni görüyoruz.;Bizi duyuyor musun?|{Can't} uzun ve güçlü, olumsuz.
+sec|{Can't} nasıl söylenir?|uzun ve güçlü|kısa ve zayıf;fısıltıyla;hiç söylenmez|Bu yüzden {t} duyulmasa da anlaşılır.
+sec|{Yes, I can.} yanıtında {can} nasıl söylenir?|güçlü|zayıf;okunmaz;“kın” gibi|Kısa yanıtta güçlüdür.
+sirala|“Yüzebilirim ama dalamam.”|{I can swim, but I can't dive.}|{not}|{But} ama demektir.
+
+@ 5|Konuşma|{Can I ...?} — İzin ve rica
+resim: kesif/ok-sinif
+anlat: {Can} yalnız beceri için değil, izin istemek ve rica etmek için de kullanılır.
+orn: Can I open the window? = Pencereyi açabilir miyim?
+orn: Can you help me, please? = Bana yardım eder misin lütfen?
+soz: help = yardım etmek
+soz: borrow = ödünç almak
+soz: Sure! = Elbette!
+soz: quickly = çabucak
+kon: Tom: Can I borrow your pencil? = Kalemini ödünç alabilir miyim?
+kon: Emma: Sure! Here you are. = Elbette! Al.
+kon: Tom: Thanks. Can I borrow your rubber, too? = Teşekkürler. Silgini de alabilir miyim?
+kon: Emma: OK. = Tamam.
+kon: Tom: And your ruler? = Ya cetvelini?
+kon: Emma: Tom! Can I ask you a question? = Tom! Sana bir soru sorabilir miyim?
+kon: Tom: Of course. = Tabii.
+kon: Emma: Where is YOUR bag? = SENİN çantan nerede?
+soz: rubber = silgi
+soz: question = soru
+[dene]
+sec|Pencereyi açmak için izin istiyorsun. Ne dersin?|{Can I open the window?}|{Can you a window?};{I open window!};{Do I can open the window?}|İzin için {Can I ...?}
+dinle|{Can you help me, please?}|Bana yardım eder misin lütfen?|Sana yardım edebilir miyim?;Yardım edemem.;Kim yardım ediyor?|{Can you} rica ederken kullanılır.
+sec|{Sure!} ne demektir?|Elbette!|Belki.;Hayır.;Neden?|Olumlu yanıttır.
+[test]
+sec|Tom ne istemedi?|makas|kalem;silgi;cetvel|Tom kalem, silgi ve cetvel istedi.
+sirala|“Kitabını ödünç alabilir miyim?”|{Can I borrow your book?}|{do}|{Borrow} ödünç almak demektir.
+sec|{Can I ...?} neyi anlatır?|izin istemeyi|geçmişi;yaşı;saati|“Yapabilir miyim?”
+dinle|{Can I ask you a question?}|Sana bir soru sorabilir miyim?|Bana soru sorabilir misin?;Sorum yok.;Soruyu duydun mu?|{Ask} sormak demektir.
+sec|Arkadaşın kalemini istedi, veriyorsun. Ne dersin?|{Here you are.}|{Excuse me.};{You can't.};{I'm fine.}|Bir şey verirken söylenir.
+
+@ 6|Okuma|{The talent show} — Yetenek gösterisi
+resim: kesif/ok-sahne
+soz: talent = yetenek
+soz: magic = sihir
+soz: hamster = hamster
+soz: winner = kazanan
+soz: clap = alkışlamak|foto/1f44f
+oku: Today is the school talent show. = Bugün okulun yetenek gösterisi var.
+oku: Yuki can play the violin very well. = Yuki çok iyi keman çalabilir.
+oku: Jack can sing, but he can't remember the words! = Jack şarkı söyleyebilir ama sözleri hatırlayamaz!
+oku: Elif can speak four languages. = Elif dört dil konuşabilir.
+oku: Tom can do magic. "Look! There is a hamster in this hat!" = Tom sihirbazlık yapabilir. “Bakın! Bu şapkanın içinde bir hamster var!”
+oku: But the hat is empty. Where is the hamster? = Ama şapka boş. Hamster nerede?
+oku: It's on the piano. It can dance! = Piyanonun üstünde. Dans edebiliyor!
+oku: Everybody claps. The winner is ... the hamster! = Herkes alkışlıyor. Kazanan ... hamster!
+soz: remember = hatırlamak
+soz: empty = boş
+soz: everybody = herkes
+anlat: Şimdi sen yaz: Neyi yapabilirsin, neyi yapamazsın? {I can ... , but I can't ... .} ile üç cümle kur.
+[dene]
+sec|Yuki ne yapabiliyor?|keman çalabiliyor|şarkı söyleyebiliyor;dans edebiliyor;sihirbazlık yapabiliyor|{Yuki can play the violin very well.}
+sec|Jackʼin sorunu ne?|Sözleri hatırlayamıyor.|Şarkı söylemeyi sevmiyor.;Sesi çıkmıyor.;Gösteriye gelmedi.|{he can't remember the words}
+sec|Elif kaç dil konuşabiliyor?|dört|iki;üç;beş|{four languages}
+[test]
+sec|Hamster nerede?|piyanonun üstünde|şapkanın içinde;kutuda;Tomʼun çantasında|{It's on the piano.}
+sec|Kim kazanıyor?|hamster|Yuki;Tom;Elif|{The winner is ... the hamster!}
+sec|{Empty} ne demektir?|boş|dolu;büyük;kayıp|{the hat is empty}
+sirala|“Tom sihirbazlık yapabilir.”|{Tom can do magic.}|{does}|{Can} sözcüğünden sonra yalın fiil gelir.
+dinle|{Everybody claps.}|Herkes alkışlıyor.|Herkes gülüyor.;Kimse alkışlamıyor.;Herkes dans ediyor.|{Everybody} herkes demektir.
+
+@@ünite testi
+sec|Boşluğa ne gelir? {My mother can ___ three languages.}|{speak}|{speaks};{to speak};{speaking}|{Can} sözcüğünden sonra yalın fiil.
+dinle|{They can't swim.}|Yüzemezler.|Yüzebilirler.;Yüzmezler.;Yüzemeyiz.|{Can't} uzun ve güçlüdür.
+sirala|“Kayak yapabilir misin?”|{Can you ski well?}|{do}|{Well} iyi demektir: “iyi kayak yapabilir misin?”
+sec|{Can Emma drive?} sorusuna “Hayır” yanıtı hangisidir?|{No, she can't.}|{No, she doesn't.};{No, she isn't.};{No, he can't.}|Soru {can}, yanıt {can't}.
+resim|foto/1f93f|{dive}|{climb};{fly};{count}|Dalmak {dive} demektir.
+sec|Hangisi doğrudur?|{She sings well.}|{She sings good.};{She sing well.};{She well sings good.}|İşi anlatırken {well}.
+dinle|{Can I borrow your ruler?}|Cetvelini ödünç alabilir miyim?|Cetvelim nerede?;Cetvelin var mı?;Cetvelimi alabilirsin.|{Borrow} ödünç almak demektir.
+sec|Yardım isterken ne dersin?|{Can you help me, please?}|{Can I a help?};{I can help you not.};{You help!}|Kibar rica.
+esle|Eşleştir.|{jump}=zıplamak;{drive}=araba sürmek;{help}=yardım etmek;{remember}=hatırlamak||Fiiller.
+yaz|“Uçmak” sözcüğünü İngilizce yaz.|{fly}||{f l y}
