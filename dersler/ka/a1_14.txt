@@ -1,0 +1,172 @@
+# ünite|A1|14|{თავისუფალი დრო}|Boş zaman
+
+@ 1|Sözcük|Spor ve oyun
+resim: kesif/ok-spor
+soz: თავისუფალი დრო = boş zaman
+soz: ფეხბურთი = futbol|foto/26bd
+soz: კალათბურთი = basketbol|foto/1f3c0
+soz: ჩოგბურთი = tenis|kesif/sp-tenis
+soz: ჭადრაკი = satranç|foto/265f
+soz: ჭიდაობა = güreş|foto/1f93c
+soz: სირბილი = koşu, koşma|foto/1f3c3
+soz: თამაში = oyun; oynama|foto/1f3ae
+anlat: {ბურთი} (top) sözcüğünü tanıyorsun: {ფეხბურთი} “ayak topu”, {კალათბურთი} “sepet topu”.
+orn: კალათბურთს ვთამაშობ. = Basketbol oynuyorum.
+orn: ლუკას ჩოგბურთი უყვარს. = Luka tenisi sever.
+[dene]
+resim|foto/1f3c0|{კალათბურთი}|{ფეხბურთი};{ჩოგბურთი};{ჭიდაობა}|Basketbol {კალათბურთი} demektir.
+dinle|{ჭიდაობა}|güreş|koşu;tenis;satranç|{ჭიდაობა} güreş demektir.
+sec|{ფეხბურთი} sözcüğündeki {ფეხი} ne demektir?|ayak|el;sepet;top|Futbol, ayakla oynanan toptur.
+[test]
+resim|kesif/sp-tenis|{ჩოგბურთი}|{კალათბურთი};{ჭადრაკი};{სირბილი}|Tenis {ჩოგბურთი} demektir.
+resim|foto/265f|{ჭადრაკი}|{ჭიდაობა};{თამაში};{ფეხბურთი}|Satranç {ჭადრაკი} demektir.
+dinle|{სირბილი}|koşu|yüzme;oyun;futbol|{სირბილი} koşu demektir.
+sirala|“Ben futbol oynuyorum.”|{მე ფეხბურთს ვთამაშობ.}|{თამაშობს}|Oynanan oyuna {-ს} gelir.
+sec|{თავისუფალი დრო} ne demektir?|boş zaman|ders saati;yaz tatili;öğle arası|{თავისუფალი} serbest, {დრო} zaman.
+
+@ 2|Sözcük|Müzik
+resim: kesif/ok-muzik
+soz: გიტარა = gitar|foto/1f3b8
+soz: პიანინო = piyano|foto/1f3b9
+soz: დოლი = davul|foto/1f941
+soz: ფანდური = panduri (üç telli Gürcü çalgısı)
+soz: სალამური = kaval
+soz: ვუკრავ = çalıyorum
+soz: უკრავ = çalıyorsun
+soz: უკრავს = çalıyor
+orn: გიტარაზე ვუკრავ. = Gitar çalıyorum.
+orn: ნინო პიანინოზე უკრავს. = Nino piyano çalıyor.
+anlat: Çalgıda {-ზე} kullanılır: Gürcüler sözcüğü sözcüğüne “gitarın üstünde çalıyorum” der. Oyunda ise {-ს}: {ფეხბურთს ვთამაშობ}.
+kon: ლუკა: შენ რაზე უკრავ? = Sen ne çalıyorsun?
+kon: ნინო: პიანინოზე. შენ? = Piyano. Sen?
+kon: ლუკა: დოლზე! ყოველდღე! = Davul! Her gün!
+kon: ნინო: ვიცი. ჩვენ მეზობლები ვართ ... = Biliyorum. Biz komşuyuz ...
+soz: ვიცი = biliyorum
+soz: მეზობელი = komşu
+[dene]
+resim|foto/1f3b9|{პიანინო}|{გიტარა};{დოლი};{სალამური}|Piyano {პიანინო} demektir.
+sec|“Gitar çalıyorum.” hangisidir?|{გიტარაზე ვუკრავ.}|{გიტარას ვთამაშობ.};{გიტარა ვუკრავ.};{გიტარაში ვარ.}|Çalgıya {-ზე} gelir.
+dinle|{უკრავს}|çalıyor|çalıyorum;oynuyor;şarkı söylüyor|Sondaki {-ს} onu gösterir.
+[test]
+resim|foto/1f941|{დოლი}|{ფანდური};{პიანინო};{გიტარა}|Davul {დოლი} demektir.
+sec|Boşluğa ne gelir? {ლუკა დოლ___ უკრავს.}|{-ზე}|{-ს};{-ში};{-თან}|Çalgıya {-ზე} gelir.
+sec|Nino Lukaʼnın davul çaldığını nereden biliyor?|Komşular.|Aynı sınıftalar.;Kardeşler.;Konsere gitmiş.|{ჩვენ მეზობლები ვართ.}
+sirala|“Nino piyano çalıyor.”|{ნინო პიანინოზე უკრავს.}|{ვუკრავ}|“O” için sona {-ს} gelir.
+esle|Eşleştir.|{დოლი}=davul;{გიტარა}=gitar;{სალამური}=kaval;{მეზობელი}=komşu||Müzik ve komşuluk.
+
+@ 3|Dil Bilgisi|Oynamak istiyorum — {მინდა ვითამაშო}
+anlat: “Bir şey yapmak istiyorum” demek için {მინდა} + özel bir fiil biçimi kullanılır. Bu biçim “yapayım” anlamı taşır.
+orn: მინდა ვითამაშო. = Oynamak istiyorum.
+orn: მინდა ვნახო. = Görmek istiyorum.
+orn: მინდა წავიდე. = Gitmek istiyorum.
+orn: მინდა ვიყიდო. = Satın almak istiyorum.
+orn: მინდა დავხატო. = Resim yapmak istiyorum.
+anlat: Bu biçimi {უნდა} ile 10. ünitede görmüştün: {უნდა წავიდე} “gitmeliyim”, {მინდა წავიდე} “gitmek istiyorum”. Fiil aynıdır!
+anlat: “Sen” için baştaki {ვ} düşer: {გინდა ითამაშო?} Oynamak ister misin? {გინდა ნახო?} Görmek ister misin?
+soz: ვითამაშო = oynayayım
+soz: ვნახო = göreyim
+soz: დავხატო = resmini yapayım
+[dene]
+sec|{მინდა წავიდე.} ne demektir?|Gitmek istiyorum.|Gitmeliyim.;Gidiyorum.;Gittim.|{მინდა} istiyorum demektir.
+sec|{უნდა წავიდე.} ne demektir?|Gitmeliyim.|Gitmek istiyorum.;Gitmek istemiyorum.;Gitti.|{უნდა} burada “gerek” demektir.
+dinle|{გინდა ითამაშო?}|Oynamak ister misin?|Oynuyor musun?;Oynamak istiyorum.;Oynayabilir misin?|{გინდა} istiyorsun demektir.
+[test]
+sec|Boşluğa ne gelir? {მინდა ფილმი ___.} (göreyim)|{ვნახო}|{წავიდე};{ვითამაშო};{ნახო}|Film “görülür”. {ნახო} sen içindir.
+sirala|“Top almak istiyorum.”|{მინდა ბურთი ვიყიდო.}|{უნდა}|{ვიყიდო} satın alayım demektir.
+sec|“Gitmek istemiyorum.” hangisidir?|{არ მინდა წავიდე.}|{მინდა წავიდე.};{უნდა წავიდე.};{გინდა წავიდე?}|{არ} sözcüğü {მინდა} sözcüğünden önce gelir.
+dinle|{მინდა დავხატო.}|Resim yapmak istiyorum.|Resim yapıyorum.;Resim yapmalıyım.;Resim yapmak ister misin?|{დავხატო} resmini yapayım demektir.
+sec|{გინდა ნახო?} kime sorulur?|sana|bana;ona;bize|Baştaki {ვ} yok, demek ki “sen”.
+
+@ 4|Dil Bilgisi|Hadi oynayalım!
+soz: მოდი, ვითამაშოთ! = Hadi oynayalım!
+soz: წავიდეთ! = Gidelim!
+soz: ვნახოთ! = Görelim! Bakalım!
+soz: როდის? = Ne zaman?
+soz: კარგი! = Tamam!
+soz: სამწუხაროდ = ne yazık ki
+soz: არ მცალია = vaktim yok, meşgulüm
+anlat: “Hadi ...alım” demek için fiilin sonuna {-თ} eklenir: {წავიდე} gideyim, {წავიდეთ} gidelim.
+orn: მოდი, კინოში წავიდეთ! = Hadi sinemaya gidelim!
+orn: კარგი, წავიდეთ! = Tamam, gidelim!
+orn: სამწუხაროდ, დღეს არ მცალია. = Ne yazık ki bugün vaktim yok.
+[dene]
+dinle|{მოდი, ვითამაშოთ!}|Hadi oynayalım!|Gel, otur!;Oynamak istiyorum.;Hadi gidelim!|{-თ} “biz” anlamı verir.
+sec|Arkadaşının önerisini kabul ediyorsun. Ne dersin?|{კარგი!}|{სამწუხაროდ ...};{არ მცალია.};{ნახვამდის.}|“Tamam!”
+sec|{ვნახო} göreyim. “Görelim” hangisidir?|{ვნახოთ}|{ნახო};{ვნახე};{ნახოს}|{-თ} eklenir.
+[test]
+sirala|“Hadi parka gidelim!”|{მოდი, პარკში წავიდეთ!}|{წავიდე}|{წავიდეთ} gidelim demektir.
+sec|{დღეს არ მცალია.} ne demektir?|Bugün vaktim yok.|Bugün boşum.;Bugün hastayım.;Bugün gidelim.|{არ მცალია} vaktim yok demektir.
+sec|{როდის?} neyi sorar?|zamanı|yeri;kişiyi;nedeni|{როდის} ne zaman demektir.
+dinle|{სამწუხაროდ}|ne yazık ki|tamam;hadi;ne zaman|Olumsuz yanıtı yumuşatır.
+sec|Boşluğa ne gelir? {მოდი, ჭადრაკი ___!} (oynayalım)|{ვითამაშოთ}|{ვითამაშო};{თამაშობს};{წავიდეთ}|“Biz” için sonda {-თ} vardır.
+
+@ 5|Konuşma|Telefonda plan
+resim: foto/1f4de
+kon: ლუკა: გამარჯობა, ელენე! რას აკეთებ? = Merhaba Elene! Ne yapıyorsun?
+kon: ელენე: არაფერს. რატომ? = Hiçbir şey. Neden?
+kon: ლუკა: მოდი, კინოში წავიდეთ! = Hadi sinemaya gidelim!
+kon: ელენე: როდის? = Ne zaman?
+kon: ლუკა: ხვალ, ხუთ საათზე. = Yarın saat beşte.
+kon: ელენე: სამწუხაროდ, ხვალ არ მცალია. ცეკვა მაქვს. = Ne yazık ki yarın vaktim yok. Dansım var.
+kon: ლუკა: კვირას? = Pazar günü?
+kon: ელენე: კარგი! სად შევხვდეთ? = Tamam! Nerede buluşalım?
+kon: ლუკა: კინოსთან. და ფილმი კატაზეა! = Sinemanın yanında. Film de bir kedi hakkında!
+kon: ელენე: მაშინ ჩემს კატასაც წამოვიყვან! = O zaman kedimi de getiririm!
+soz: არაფერი = hiçbir şey
+soz: რატომ = neden
+soz: შევხვდეთ = buluşalım
+soz: მაშინ = o zaman
+soz: ფილმი = film|foto/1f3ac
+[dene]
+sec|Luka ne öneriyor?|sinemaya gitmeyi|futbol oynamayı;dans etmeyi;ders çalışmayı|{კინოში წავიდეთ!}
+sec|Elene yarın neden gelemiyor?|Dansı var.|Hasta.;Sinemayı sevmiyor.;Sınavı var.|{ცეკვა მაქვს.}
+dinle|{სად შევხვდეთ?}|Nerede buluşalım?|Ne zaman buluşalım?;Nereye gidelim?;Neredesin?|{შევხვდეთ} buluşalım demektir.
+[test]
+sec|Hangi gün gidecekler?|pazar|yarın;cumartesi;pazartesi|{კვირას? – კარგი!}
+sec|Nerede buluşacaklar?|sinemanın yanında|parkta;Eleneʼnin evinde;okulda|{კინოსთან}
+sec|Elene kimi getirecek?|kedisini|kardeşini;annesini;köpeğini|Film bir kedi hakkında!
+sirala|“Saat beşte buluşalım.”|{ხუთ საათზე შევხვდეთ.}|{ხუთი}|{ხუთი} → {ხუთ საათზე}
+sec|{რატომ?} ne demektir?|neden|nerede;kim;nasıl|{რატომ} nedeni sorar.
+
+@ 6|Kültür|Gürcü dansları
+resim: kesif/ok-sahne
+soz: ცეკვავს = dans ediyor
+soz: ვცეკვავ = dans ediyorum
+soz: ჩოხა = çoha (geleneksel giysi)
+soz: ლამაზად = güzelce
+soz: ფრინავს = uçuyor
+oku: ელენე ქართულ ცეკვას სწავლობს. = Elene Gürcü dansı öğreniyor.
+oku: სამშაბათს და ხუთშაბათს ცეკვა აქვს. = Salı ve perşembe günleri dansı var.
+oku: ბიჭები მაღლა ხტებიან. = Erkek çocuklar yükseğe zıplıyor.
+oku: გოგოები ნელა და ლამაზად ცეკვავენ. = Kızlar yavaş ve güzel dans ediyor.
+oku: დღეს კონცერტია. ელენეს გრძელი თეთრი კაბა აცვია. = Bugün konser var. Eleneʼnin üzerinde uzun beyaz bir elbise var.
+oku: ლუკა დოლზე უკრავს. = Luka davul çalıyor.
+oku: ბებია ამბობს: „ჩემი გოგო ფრინავს!“ = Nine “Benim kızım uçuyor!” diyor.
+soz: კონცერტი = konser
+soz: კაბა = elbise
+soz: ცეკვავენ = dans ediyorlar
+soz: აცვია = üzerinde var (giysi)
+kultur: {ქართული} adlı dansı bir kadın ve bir erkek oynar. {ხორუმი} savaşçıların dansıdır ve onu erkekler oynar. {აჭარული} ise Acaraʼnın neşeli dansıdır. Kadınlar öyle küçük adımlar atar ki yerde kayıyormuş gibi görünürler.
+anlat: Şimdi sen yaz: Boş zamanında ne yaparsın? Hafta sonu ne yapmak istiyorsun? İki cümle kur.
+[dene]
+sec|Elene hangi günler dans ediyor?|salı ve perşembe|pazartesi ve cuma;cumartesi ve pazar;her gün|{სამშაბათს და ხუთშაბათს}
+sec|Lukaʼnın görevi ne?|davul çalmak|dans etmek;şarkı söylemek;fotoğraf çekmek|{ლუკა დოლზე უკრავს.}
+sec|{ხორუმი} nasıl bir danstır?|savaşçı dansı|düğün dansı;çocuk dansı;hasat dansı|Onu erkekler oynar.
+[test]
+sec|Eleneʼnin elbisesi nasıl?|uzun ve beyaz|kısa ve kırmızı;uzun ve siyah;mavi|{გრძელი თეთრი კაბა}
+sec|Nine “uçuyor” derken ne demek istiyor?|Elene çok hafif dans ediyor.|Elene uçağa biniyor.;Elene düştü.;Elene koşuyor.|Bir benzetme yapıyor.
+sec|{აჭარული} hangi bölgenin dansıdır?|Acara|Kaheti;Svaneti;Tuşeti|Adından anlaşılıyor.
+dinle|{დღეს კონცერტია.}|Bugün konser var.|Bugün ders var.;Yarın konser var.;Konser nerede?|{კონცერტი} konser demektir.
+sirala|“Elene çok güzel dans ediyor.”|{ელენე ძალიან ლამაზად ცეკვავს.}|{ვცეკვავ}|{ლამაზად} güzelce demektir.
+
+@@ünite testi
+resim|foto/1f3b8|{გიტარა}|{პიანინო};{დოლი};{ბურთი}|Gitar {გიტარა} demektir.
+sec|Boşluğa ne gelir? {ბავშვები კალათბურთ___ თამაშობენ.}|{-ს}|{-ზე};{-ში};{-ით}|Oyuna {-ს}, çalgıya {-ზე} gelir.
+dinle|{მინდა ვნახო.}|Görmek istiyorum.|Görmeliyim.;Görüyorum.;Görmek ister misin?|{ვნახო} göreyim demektir.
+sirala|“Hadi sinemaya gidelim!”|{მოდი, კინოში წავიდეთ!}|{წავიდე}|{-თ} “biz” anlamı verir.
+sec|{არ მცალია} ne zaman söylenir?|vaktin olmadığında|acıktığında;üşüdüğünde;sevindiğinde|“Vaktim yok.”
+sec|{ვიცი} ne demektir?|biliyorum|istiyorum;görüyorum;gidiyorum|{ვიცი} biliyorum demektir.
+sec|“Oynamak ister misin?” hangisidir?|{გინდა ითამაშო?}|{მინდა ვითამაშო?};{უნდა ითამაშო?};{თამაშობ?}|{გინდა} istiyorsun demektir.
+dinle|{ლუკა დოლზე უკრავს.}|Luka davul çalıyor.|Luka dans ediyor.;Luka davul alıyor.;Luka gitar çalıyor.|{დოლი} davul demektir.
+esle|Eşleştir.|{როდის}=ne zaman;{რატომ}=neden;{სად}=nerede;{ვინ}=kim||Soru sözcükleri.
+yaz|“Oyun” sözcüğünü Gürcüce yaz.|{თამაში}||{თ ა მ ა შ ი}

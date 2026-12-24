@@ -1,0 +1,162 @@
+# ünite|A1|15|{Yesterday}|Dün
+
+@ 1|Sözcük|Zaman sözcükleri
+resim: foto/1f5d3
+soz: yesterday = dün
+soz: last night = dün gece
+soz: last week = geçen hafta
+soz: last year = geçen yıl
+soz: two days ago = iki gün önce
+soz: this morning = bu sabah
+soz: today = bugün
+soz: tomorrow = yarın
+anlat: {Ago} “önce” demektir ve süreden sonra gelir: {three years ago}, üç yıl önce.
+anlat: {Last} sözcüğünden önce {the} ya da {on} gelmez: {last Monday}, geçen pazartesi.
+[dene]
+dinle|{last week}|geçen hafta|gelecek hafta;dün gece;bu sabah|{Last} geçen demektir.
+sec|“Beş gün önce” hangisidir?|{five days ago}|{ago five days};{last five day};{five ago days}|{Ago} sona gelir.
+sec|Bugün salı. {Yesterday} hangi gündü?|{Monday}|{Wednesday};{Sunday};{Tuesday}|Dün pazartesiydi.
+[test]
+sec|{Last night} ne demektir?|dün gece|bu gece;geçen yıl;iki gece sonra|{Last} geçen, {night} gece.
+dinle|{two years ago}|iki yıl önce|iki yıl sonra;on iki yıl;geçen yıl|{Ago} önce demektir.
+sec|Hangisi en eskidir?|{last year}|{yesterday};{last week};{this morning}|Geçen yıl.
+sec|“Geçen cuma” hangisidir?|{last Friday}|{on last Friday};{the last Friday ago};{Friday ago}|Başına {on} gelmez.
+esle|Eşleştir.|{yesterday}=dün;{today}=bugün;{tomorrow}=yarın;{last night}=dün gece||Zaman sözcükleri.
+
+@ 2|Dil Bilgisi|{was, were}
+anlat: {Am} ve {is} geçmişte {was} olur. {Are} ise {were} olur.
+orn: I was at home yesterday. = Dün evdeydim.
+orn: She was happy. = Mutluydu.
+orn: We were at the cinema. = Sinemadaydık.
+orn: They were tired. = Yorgundular.
+orn: It wasn't cold. = Hava soğuk değildi.
+orn: You weren't at school. = Okulda değildin.
+soz: happy = mutlu|foto/1f60a
+soz: sad = üzgün|foto/1f622
+soz: tired = yorgun
+soz: angry = kızgın|foto/1f620
+soz: bored = canı sıkılmış
+[dene]
+sec|Boşluğa ne gelir? {I ___ at the park yesterday.}|{was}|{were};{am};{is}|{I} ile {was}.
+sec|Boşluğa ne gelir? {The children ___ tired.}|{were}|{was};{is};{wasn't be}|{Children} çoğuldur.
+dinle|{She was happy.}|Mutluydu.|Mutlu.;Mutlu değildi.;Mutluydum.|{Was} idi demektir.
+[test]
+sirala|“Biz dün gece evdeydik.”|{We were at home last night.}|{was}|{We} ile {were}.
+sec|{is not} geçmişte ne olur?|{wasn't}|{weren't};{isn't was};{didn't}|{Was not} kısaca {wasn't}.
+resim|foto/1f620|{angry}|{happy};{tired};{bored}|Kızgın {angry} demektir.
+dinle|{They weren't at school.}|Okulda değildiler.|Okuldaydılar.;Okulda değilim.;Okula gittiler.|{Weren't} değildiler demektir.
+sec|{Happy} sözcüğünün karşıtı hangisidir?|{sad}|{angry not};{funny};{bored}|Mutlu ve üzgün.
+
+@ 3|Dil Bilgisi|{Were you ...? Where was she?}
+orn: Were you at school yesterday? = Dün okulda mıydın?
+orn: Yes, I was. = Evet, oradaydım.
+orn: No, I wasn't. = Hayır, değildim.
+orn: Where was Tom? = Tom neredeydi?
+orn: How was the film? = Film nasıldı?
+orn: It was great! = Harikaydı!
+soz: great = harika
+soz: boring = sıkıcı
+soz: interesting = ilginç
+kon: Elif: Where were you yesterday, Jack? = Dün neredeydin Jack?
+kon: Jack: I was at the dentist's. = Dişçideydim.
+kon: Elif: Oh dear. How was it? = Vah vah. Nasıldı?
+kon: Jack: It was OK. The dentist was very kind. = Fena değildi. Dişçi çok nazikti.
+kon: Elif: And your tooth? = Ya dişin?
+kon: Jack: It's in my pocket! = Cebimde!
+soz: dentist = dişçi
+soz: pocket = cep
+[dene]
+sirala|“Dün evde miydin?”|{Were you at home yesterday?}|{was}|{You} ile {were} ve soruda başa gelir.
+sec|{Was she angry?} sorusuna “Hayır” yanıtı hangisidir?|{No, she wasn't.}|{No, she isn't.};{No, she didn't.};{No, she weren't.}|Soru {was}, yanıt {wasn't}.
+sec|{How was the film?} neyi sorar?|filmin nasıl olduğunu|filmin nerede olduğunu;filmin adını;filmin saatini|{How} nasıl demektir.
+[test]
+sec|Jack dün neredeydi?|dişçide|okulda;sinemada;hastanede|{I was at the dentist's.}
+sec|Boşluğa ne gelir? {Where ___ your parents last night?}|{were}|{was};{are being};{is}|{Parents} çoğuldur.
+sec|{Boring} sözcüğünün karşıtı hangisidir?|{interesting}|{bored};{tired};{great not}|Sıkıcı ve ilginç.
+sirala|“Tatilin nasıldı?”|{How was your holiday?}|{were}|{Holiday} tatil demektir ve tekildir.
+dinle|{Yes, I was.}|Evet, öyleydim.|Evet, öyleyim.;Hayır, değildim.;Evet, öyleydi.|{I} ile {was}.
+
+@ 4|Dil Bilgisi|{played, watched}
+anlat: Çoğu fiil geçmişte {-ed} alır ve bütün kişilerde aynı kalır!
+orn: I played football. = Futbol oynadım.
+orn: She watched TV. = Televizyon izledi.
+orn: They walked to school. = Okula yürüdüler.
+anlat: {-e} ile bitenlere yalnız {-d} gelir: {like – liked, dance – danced}.
+anlat: Ünsüz + {y} ile bitenlerde {-ied} olur: {study – studied}. Kısa ünlülerde son harf iki kez yazılır: {stop – stopped}.
+orn: He studied English last night. = Dün gece İngilizce çalıştı.
+soz: visit = ziyaret etmek
+soz: help = yardım etmek
+soz: start = başlamak
+soz: finish = bitirmek
+[dene]
+sec|{play} fiilinin geçmişi hangisidir?|{played}|{plaied};{plays};{playd}|Ünlü + {y} varsa {y} değişmez.
+sec|Boşluğa ne gelir? {She ___ her grandma yesterday.}|{visited}|{visits};{visit};{visiting}|{Yesterday} varsa geçmiş zaman kullanılır.
+sirala|“Dün gece televizyon izledim.”|{I watched TV last night.}|{watch}|{Watch} + {-ed}
+[test]
+sec|{study} fiilinin geçmişi hangisidir?|{studied}|{studyed};{studed};{studies}|{y} düşer, {-ied} gelir.
+sec|{dance} fiilinin geçmişi hangisidir?|{danced}|{danceed};{dancied};{dances}|{-e} ile bitince yalnız {-d}.
+dinle|{They helped their mother.}|Annelerine yardım ettiler.|Annelerine yardım ediyorlar.;Anneleri yardım etti.;Annelerini ziyaret ettiler.|{Help} + {-ed}
+sirala|“Film saat altıda başladı.”|{The film started at six.}|{starts}|{Start} + {-ed}
+sec|{He} ile {walk} fiilinin geçmişi nasıl olur?|{he walked}|{he walkeds};{he walks ed};{he is walked}|Geçmişte {-s} gelmez.
+
+@ 5|Harf ve Ses|{-ed} sesleri ve {didn't}
+anlat: {-ed} üç biçimde okunur. 1) “t”: {watched, helped, danced}. 2) “d”: {played, listened, opened}. 3) “id”: yalnız {t} ve {d} harflerinden sonra: {started, visited, needed}.
+anlat: Türkçe konuşanlar çoğu zaman “voçed” der. Doğrusu “voçt”, tek hecedir!
+anlat: Olumsuzda {didn't} gelir ve fiil yalın kalır, çünkü geçmişi artık {did} gösterir.
+orn: I didn't watch TV. = Televizyon izlemedim.
+orn: He didn't play. = Oynamadı.
+orn: Did you finish? = Bitirdin mi?
+orn: Yes, I did. = Evet, bitirdim.
+[dene]
+sec|{watched} nasıl okunur?|voçt|voçed;voçıd;voç|Sonu “t” gibi okunur, tek hecedir.
+sec|“Oynamadım.” hangisidir?|{I didn't play.}|{I didn't played.};{I don't played.};{I wasn't play.}|{Didn't} + yalın fiil
+dinle|{started}|başladı|başlıyor;başla;bitirdi|{t} harfinden sonra “id” okunur.
+[test]
+sec|Hangisinin sonu “id” diye okunur?|{visited}|{played};{helped};{danced}|{t} harfinden sonra.
+sec|Hangisinin sonu “d” diye okunur?|{opened}|{watched};{started};{helped}|“n” sesinden sonra “d” okunur.
+sirala|“Ödevini bitirdin mi?”|{Did you finish your homework?}|{finished}|Soruda {did} başa gelir, fiil yalın kalır.
+dinle|{She didn't help.}|Yardım etmedi.|Yardım etti.;Yardım etmez.;Yardım etmedim.|{Didn't} geçmişi olumsuz yapar.
+sec|{Did you walk to school?} sorusuna “Evet” yanıtı hangisidir?|{Yes, I did.}|{Yes, I do.};{Yes, I was.};{Yes, I walk did.}|Soru {did}, yanıt {did}.
+
+@ 6|Okuma|{A rainy picnic} — Yağmurlu piknik
+resim: kesif/do-piknik
+soz: picnic = piknik
+soz: blanket = battaniye, örtü
+soz: suddenly = birden
+soz: laugh = gülmek
+oku: Last Sunday was my birthday. I was ten! = Geçen pazar doğum günümdü. On yaşına bastım!
+oku: It was sunny in the morning, so we planned a picnic. = Sabah hava güneşliydi, bu yüzden piknik planladık.
+oku: We walked to the river with sandwiches and a big cake. = Sandviçler ve büyük bir pastayla nehre yürüdük.
+oku: Suddenly it was dark, and it started to rain. = Birden hava karardı ve yağmur başladı.
+oku: We jumped under the blanket: Mum, Dad, Sam, me and the cake. = Örtünün altına atladık: annem, babam, Sam, ben ve pasta.
+oku: "Where's the cake?" asked Dad. = “Pasta nerede?” diye sordu babam.
+oku: "I'm sitting on it," answered Sam. = “Üstünde oturuyorum” diye yanıtladı Sam.
+oku: We laughed and laughed. It was my best birthday! = Güldük de güldük. En güzel doğum günümdü!
+soz: ask = sormak
+soz: answer = yanıtlamak
+soz: plan = planlamak
+soz: dark = karanlık
+kultur: İngiltereʼde hava çabuk değiştiği için birçok aile pikniğe şemsiye ve yağmurluk da götürür.
+anlat: Şimdi sen yaz: Geçen hafta sonu ne yaptın? {-ed} alan fiillerle üç cümle kur.
+[dene]
+sec|Kaç yaşına bastı?|on|sekiz;dokuz;on iki|{I was ten!}
+sec|Piknik neredeydi?|nehir kıyısında|kumsalda;parkta;bahçede|{We walked to the river.}
+sec|{Suddenly} ne demektir?|birden|yavaşça;her zaman;dün|Beklenmedik bir şey olurken söylenir.
+[test]
+sec|Hava sabah nasıldı?|güneşli|yağmurlu;karlı;sisli|{It was sunny in the morning.}
+sec|Pastaya ne oldu?|Sam üstüne oturdu.|Yağmurda ıslandı.;Köpek yedi.;Evde kaldı.|{I'm sitting on it.}
+sec|Çocuk o günden memnun mu?|Evet, en güzel doğum günüymüş.|Hayır, çok üzülmüş.;Hayır, kızmış.;Söylemiyor.|{It was my best birthday!}
+sirala|“Yağmur yağmaya başladı.”|{It started to rain.}|{starts}|{Start to} -meye başlamak demektir.
+dinle|{We walked to the river.}|Nehre yürüdük.|Nehirde yüzdük.;Nehre yürüyoruz.;Nehir uzaktı.|{Walked} yürüdü, yürüdük demektir.
+
+@@ünite testi
+sec|“Üç hafta önce” hangisidir?|{three weeks ago}|{ago three weeks};{last three week};{three ago weeks}|{Ago} sona gelir.
+sec|Boşluğa ne gelir? {You ___ at school last Friday.}|{weren't}|{wasn't};{isn't};{aren't was}|{You} ile {were}.
+sirala|“Dün neredeydin?”|{Where were you yesterday?}|{was}|{You} ile {were}.
+sec|{like} fiilinin geçmişi hangisidir?|{liked}|{likeed};{likied};{likes}|{-e} ile bitince yalnız {-d}.
+dinle|{He played the guitar.}|Gitar çaldı.|Gitar çalar.;Gitar çalmadı.;Gitar çalabilir.|{Played} çaldı demektir.
+sec|“İzlemedik.” hangisidir?|{We didn't watch.}|{We didn't watched.};{We weren't watch.};{We don't watched.}|{Didn't} + yalın fiil
+sec|{helped} sonu nasıl okunur?|t|d;id;okunmaz|“p” sesinden sonra “t” okunur.
+resim|foto/1f622|{sad}|{happy};{angry};{tired}|Üzgün {sad} demektir.
+esle|Eşleştir.|{was}=idi (tekil);{were}=idi (çoğul);{did}=yaptı;{ago}=önce||Geçmiş zaman sözcükleri.
+yaz|“Dün” sözcüğünü İngilizce yaz.|{yesterday}||{yester} + {day}

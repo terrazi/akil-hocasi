@@ -1,0 +1,175 @@
+# ünite|A1|14|{Animals}|Hayvanlar
+
+@ 1|Sözcük|Hayvanlar dünyası
+resim: kesif/hv-hayvanat
+soz: horse = at|foto/1f434
+soz: cow = inek|foto/1f404
+soz: sheep = koyun|foto/1f411
+soz: rabbit = tavşan
+soz: elephant = fil|foto/1f418
+soz: giraffe = zürafa|foto/1f992
+soz: snake = yılan|foto/1f40d
+soz: penguin = penguen|foto/1f427
+soz: owl = baykuş|foto/1f989
+soz: hedgehog = kirpi|foto/1f994
+soz: bee = arı|foto/1f41d
+soz: frog = kurbağa|foto/1f438
+anlat: {Sheep} tekilde de çoğulda da aynıdır: {one sheep, two sheep}. {Fish} de öyledir.
+[dene]
+resim|foto/1f994|{hedgehog}|{rabbit};{owl};{frog}|Kirpi {hedgehog} demektir.
+dinle|{snake}|yılan|kurbağa;arı;inek|{Snake} yılan demektir.
+sec|“iki koyun” hangisidir?|{two sheep}|{two sheeps};{two sheepes};{sheep twos}|{Sheep} çoğul eki almaz.
+[test]
+resim|foto/1f989|{owl}|{penguin};{bee};{horse}|Baykuş {owl} demektir.
+resim|foto/1f438|{frog}|{snake};{fish};{sheep}|Kurbağa {frog} demektir.
+dinle|{giraffe}|zürafa|fil;penguen;tavşan|{Giraffe} zürafa demektir.
+sec|Hangisi uçabilir?|{owl}|{penguin};{cow};{snake}|Penguen bir kuştur ama uçamaz.
+sec|Balı kim yapar?|{bees}|{cows};{frogs};{horses}|{Bee} arı demektir.
+
+@ 2|Dil Bilgisi|{have got, has got}
+anlat: “Var” derken sahip olma anlatılıyorsa {have got} kullanılır. {He, she, it} ile {has got} olur.
+orn: I have got a dog. = Köpeğim var.
+orn: I've got a dog. = Köpeğim var.
+orn: She has got two cats. = İki kedisi var.
+orn: A giraffe has got a long neck. = Zürafanın uzun bir boynu vardır.
+orn: I haven't got a horse. = Atım yok.
+orn: A snake hasn't got legs. = Yılanın bacakları yoktur.
+anlat: {There is} “bir yerde var”, {have got} “bende var” demektir. {There is a cat in the garden}, {I've got a cat}.
+anlat: Kısa biçimler: {I've got, you've got, he's got, she's got, we've got, they've got}.
+soz: neck = boyun
+[dene]
+sec|Boşluğa ne gelir? {He ___ got a rabbit.}|{has}|{have};{is};{does}|{He} ile {has got}.
+sirala|“Benim bir atım yok.”|{I haven't got a horse.}|{don't}|Olumsuzda {haven't got}.
+sec|{She's got a dog.} cümlesinde {'s} nedir?|{has}|{is};{was};{does}|{She has got} kısaltılmıştır.
+[test]
+sec|Boşluğa ne gelir? {My friends ___ got a parrot.}|{have}|{has};{are};{is}|{Friends} “they”dir.
+sec|“Yılanın bacakları yoktur.” hangisidir?|{A snake hasn't got legs.}|{A snake haven't got legs.};{A snake isn't got legs.};{A snake no got legs.}|{It} ile {hasn't got}.
+dinle|{I've got three fish.}|Üç balığım var.|Üç balık var orada.;Üç balık gördüm.;Balığım yok.|{I've} = {I have}
+sirala|“Onun uzun bir boynu var.”|{It has got a long neck.}|{have}|{It} ile {has got}.
+sec|Bahçede bir kedi duruyor ama senin değil. Ne dersin?|{There's a cat in the garden.}|{I've got a cat.};{The garden is a cat.};{It's got a garden.}|Bir yerde var: {there is}.
+
+@ 3|Dil Bilgisi|{Have you got ...?}
+orn: Have you got a pet? = Evcil hayvanın var mı?
+orn: Yes, I have. = Evet, var.
+orn: No, I haven't. = Hayır, yok.
+orn: Has it got wings? = Kanatları var mı?
+orn: Yes, it has. = Evet, var.
+soz: pet = evcil hayvan|kesif/hv-kopekparki
+soz: wing = kanat
+soz: tail = kuyruk
+soz: leg = bacak|foto/1f9b5
+soz: ear = kulak|foto/1f442
+soz: fur = kürk, tüy
+soz: feather = kuş tüyü
+kon: Emma: I'm thinking of an animal. = Aklımda bir hayvan var.
+kon: Jack: Has it got four legs? = Dört bacağı var mı?
+kon: Emma: Yes, it has. = Evet, var.
+kon: Jack: Has it got long ears? = Uzun kulakları var mı?
+kon: Emma: Yes, it has. = Evet, var.
+kon: Jack: Is it a rabbit? = Tavşan mı?
+kon: Emma: No! It's Mr Brown's donkey! = Hayır! Bay Brownʼın eşeği!
+soz: donkey = eşek|foto/1facf
+[dene]
+sirala|“Köpeğin var mı?”|{Have you got a dog?}|{do}|Soruda {have} başa gelir.
+sec|{Has it got a tail?} sorusuna “Hayır” yanıtı hangisidir?|{No, it hasn't.}|{No, it isn't.};{No, it doesn't.};{No, it haven't.}|Soru {has}, yanıt {hasn't}.
+dinle|{wings}|kanatlar|kuyruklar;kulaklar;bacaklar|{Wing} kanat demektir.
+[test]
+sec|Emmaʼnın aklındaki hayvan neymiş?|eşek|tavşan;köpek;at|{Mr Brown's donkey}
+sec|Boşluğa ne gelir? {___ your sister got a pet?}|{Has}|{Have};{Is};{Does}|Kız kardeşin “she”dir.
+sec|Kuşların üstünde ne vardır?|{feathers}|{fur};{ears only};{gloves}|{Feather} kuş tüyü, {fur} kürk demektir.
+sirala|“Onun kanatları var mı?”|{Has it got wings?}|{have}|{It} ile {has}.
+esle|Eşleştir.|{tail}=kuyruk;{wing}=kanat;{leg}=bacak;{ear}=kulak||Hayvanların bölümleri.
+
+@ 4|Sözcük|Hayvanları anlatmak
+soz: fast = hızlı
+soz: slow = yavaş
+soz: strong = güçlü|foto/1f4aa
+soz: heavy = ağır
+soz: light = hafif
+soz: dangerous = tehlikeli
+soz: friendly = cana yakın
+soz: clever = zeki
+soz: wild = yabani
+orn: An elephant is big and strong. = Fil büyük ve güçlüdür.
+orn: It's a small brown hedgehog. = Küçük, kahverengi bir kirpi.
+anlat: İki sıfat yan yana gelirse önce büyüklük, sonra renk söylenir: {a big black dog}. {A black big dog} kulağa yanlış gelir.
+[dene]
+sec|{Fast} sözcüğünün karşıtı hangisidir?|{slow}|{heavy};{strong};{light}|Hızlı ve yavaş.
+sec|Hangi sıra doğrudur?|{a small white rabbit}|{a white small rabbit};{small a white rabbit};{a rabbit white small}|Önce büyüklük, sonra renk.
+dinle|{dangerous}|tehlikeli|cana yakın;zeki;ağır|{Danger} tehlike demektir.
+[test]
+sec|{Heavy} sözcüğünün karşıtı hangisidir?|{light}|{slow};{clever};{wild}|Ağır ve hafif.
+sirala|“Büyük, siyah bir köpeğim var.”|{I've got a big black dog.}|{is}|Önce büyüklük, sonra renk.
+sec|Fil için hangisi söylenemez?|{light}|{big};{heavy};{strong}|Fil hafif değildir.
+dinle|{My dog is very friendly.}|Köpeğim çok cana yakın.|Köpeğim çok tehlikeli.;Köpeğim çok zeki.;Köpeğim çok hızlı.|{Friend} arkadaş, {friendly} cana yakın.
+esle|Eşleştir.|{clever}=zeki;{wild}=yabani;{slow}=yavaş;{strong}=güçlü||Hayvanları anlatan sıfatlar.
+
+@ 5|Dinleme|{Woof! Miaow!} — Hayvan sesleri
+anlat: Hayvanlar İngilizcede Türkçedekinden biraz farklı “konuşur”.
+soz: The dog says "woof". = Köpek “hav” der.
+soz: The cat says "miaow". = Kedi “miyav” der.
+soz: The cow says "moo". = İnek “möö” der.
+soz: The sheep says "baa". = Koyun “mee” der.
+soz: The duck says "quack". = Ördek “vak” der.
+soz: The cockerel says "cock-a-doodle-doo". = Horoz “ü-ü-rü-üü” der.
+soz: cockerel = horoz|foto/1f413
+kon: Lucy: What animal says "cock-a-doodle-doo"? = Hangi hayvan “cock-a-doodle-doo” der?
+kon: Sam: That's easy. The cockerel. = Kolay. Horoz.
+kon: Lucy: And what animal says "Is there any cake?" = Peki hangi hayvan “Pasta var mı?” der?
+kon: Sam: No animal can say that! = Hiçbir hayvan bunu söyleyemez!
+kon: Lucy: You can! = Sen söyleyebiliyorsun!
+soz: easy = kolay
+[dene]
+dinle|{woof}|köpek|kedi;inek;ördek|Köpek {woof} der.
+dinle|{quack}|ördek|koyun;horoz;kedi|Ördek {quack} der.
+sec|{cock-a-doodle-doo} diyen hangisidir?|{the cockerel}|{the sheep};{the frog};{the owl}|Horoz öter.
+[test]
+dinle|{moo}|inek|köpek;kedi;koyun|İnek {moo} der.
+dinle|{baa}|koyun|inek;ördek;horoz|Koyun {baa} der.
+sec|{It's got no legs. It's long.} Bu ne?|{a snake}|{a horse};{an owl};{a sheep}|Bacağı yok ve uzun.
+sec|{It's black and white. It can swim, but it can't fly.} Bu ne?|{a penguin}|{a cow};{a bee};{a giraffe}|Uçamayan bir kuş.
+sec|Lucyʼnin şakasında “hayvan” kim?|{Sam}|{the cat};{the duck};{Lucy}|{You can!}
+
+@ 6|Okuma|{A guest in the garden} — Bahçedeki konuk
+resim: kesif/ev-bahce
+soz: guest = konuk
+soz: spines = dikenler
+soz: insects = böcekler|foto/1f41e
+soz: ball = top
+soz: leaves = yapraklar|foto/1f342
+oku: It's nine o'clock at night. There's a noise in our garden. = Gece saat dokuz. Bahçemizde bir gürültü var.
+oku: Sam and I take a torch and go out. = Sam ile bir el feneri alıp çıkıyoruz.
+oku: It's a hedgehog! It's got small black eyes and thousands of spines. = Bir kirpi! Küçük siyah gözleri ve binlerce dikeni var.
+oku: It's looking for insects. Hedgehogs eat insects and worms. = Böcek arıyor. Kirpiler böcek ve solucan yer.
+oku: Sam says "Hello!" very loudly. = Sam çok yüksek sesle “Merhaba!” diyor.
+oku: The hedgehog is afraid. Now it's a ball! = Kirpi korkuyor. Şimdi bir top oldu!
+oku: Dad says, "Hedgehogs sleep all winter in a nest of leaves." = Babam “Kirpiler bütün kış yapraktan bir yuvada uyur” diyor.
+oku: "I want to be a hedgehog," says Sam. "No school!" = “Ben kirpi olmak istiyorum” diyor Sam. “Okul yok!”
+soz: torch = el feneri|foto/1f526
+soz: worms = solucanlar|foto/1fab1
+soz: loudly = yüksek sesle
+soz: nest = yuva|foto/1fab9
+kultur: İngilizler kirpiyi çok sever. Birçok kişi bahçe çitinde kirpilerin geçebileceği küçük bir delik bırakır ve bahçeye kirpi evi koyar.
+anlat: Şimdi sen yaz: Sevdiğin bir hayvanı anlat. {It's got ... . It can ... . It's ... .}
+[dene]
+sec|Bahçedeki hayvan ne?|kirpi|kedi;baykuş;tavşan|{It's a hedgehog!}
+sec|Kirpiler ne yer?|böcek ve solucan|ot ve yaprak;ekmek;balık|{insects and worms}
+sec|Kirpi korkunca ne oldu?|top gibi oldu|kaçtı;bağırdı;ısırdı|{Now it's a ball!}
+[test]
+sec|Kirpiler ne zaman uzun süre uyur?|kışın|yazın;ilkbaharda;her gece|{Hedgehogs sleep all winter.}
+sec|Kirpi neden korktu?|Sam yüksek sesle konuştu.|Yağmur yağdı.;Köpek havladı.;Fener söndü.|{very loudly}
+sec|Sam neden kirpi olmak istiyor?|Okula gitmemek için.|Uçmak için.;Böcek yemek için.;Dikenleri sevdiği için.|{No school!}
+sirala|“Onun binlerce dikeni var.”|{It's got thousands of spines.}|{have}|{It's got} = {it has got}
+dinle|{There's a noise in our garden.}|Bahçemizde bir gürültü var.|Bahçemizde bir kirpi var.;Bahçemiz sessiz.;Evimizde gürültü yok.|{Noise} gürültü demektir.
+
+@@ünite testi
+resim|foto/1f427|{penguin}|{owl};{elephant};{bee}|Penguen {penguin} demektir.
+sec|Boşluğa ne gelir? {We ___ got a cat and a dog.}|{have}|{has};{are};{do}|{We} ile {have got}.
+sec|{Have you got a pet?} sorusuna “Evet” yanıtı hangisidir?|{Yes, I have.}|{Yes, I do.};{Yes, I am.};{Yes, I got.}|Soru {have}, yanıt {have}.
+sirala|“Atın uzun bir kuyruğu var.”|{A horse has got a long tail.}|{have}|{A horse} “it”tir.
+dinle|{It hasn't got ears.}|Kulakları yok.|Kulakları var.;Kuyruğu yok.;Kanatları yok.|{Hasn't got} yok demektir.
+sec|Hangisi doğrudur?|{a big brown horse}|{a brown big horse};{big a brown horse};{a horse big brown}|Önce büyüklük, sonra renk.
+sec|{Clever} ne demektir?|zeki|yavaş;ağır;yabani|{Clever} zeki demektir.
+dinle|{miaow}|kedi|köpek;ördek;inek|Kedi {miaow} der.
+esle|Eşleştir.|{sheep}=koyun;{owl}=baykuş;{frog}=kurbağa;{snake}=yılan||Dört hayvan.
+yaz|“İnek” sözcüğünü İngilizce yaz.|{cow}||{c o w}
