@@ -50,3 +50,5 @@ KULLANICI 24.12 19:09: "Sırayla devam et" (ses düzeltme → bilgi kontrolü �
 YARIŞMA: yarisma/ka_XX.txt, en_XX.txt (biçim ilk satırda; denetle_y.py ile denetle). 1. grup: 20+20. Hedef 500+500. "genel bilgi" yazan satırlar tek tek kaynakla henüz karşılaştırılmadı; sonraki gruplarda web ile kontrol edilip kaynak yazılacak. Seslendirme sorular bitince.
 YARIŞMA 2. grup yazıldı (24.12 20:30): toplam 45+45 soru. "genel bilgi" ile biten satırlar hâlâ kaynakla karşılaştırılmadı (ka 19, en 28). Abhazya'daki yerler (Veryovkina mağarası, Riçe) tartışmalı siyaset nedeniyle sorulmaz.
 YARIŞMA 3. grup yazıldı (24.12 21:20): toplam 75+75. Kaynak eklemek için yarisma/kaynakla.py. Kalan "genel bilgi" satırları sonraki grupta kontrol edilecek.
+ZAMANLAMA (kullanıcı 24.12 21:21): her iş bitince saate bak, sıradaki işi 1 DAKİKA sonrasına kur (15 dk değil).
+YARIŞMA 4. grup yazıldı (24.12 21:40): toplam 108+108. Kaynaksız 7 satır kaldı (Londra başkent, üç aslan, Buckingham, Cornwall, Nightingale, Cook, Kavkasioni).
