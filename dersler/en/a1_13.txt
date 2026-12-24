@@ -1,0 +1,164 @@
+# ünite|A1|13|{Shopping}|Alışveriş
+
+@ 1|Sözcük|Dükkânda
+resim: kesif/gi-magaza
+soz: shop = dükkân|foto/1f3ea
+soz: shop assistant = satış görevlisi
+soz: customer = müşteri
+soz: money = para|foto/1f4b5
+soz: coin = madenî para|foto/1fa99
+soz: price = fiyat
+soz: size = beden, büyüklük
+soz: buy = satın almak
+soz: sell = satmak
+soz: pay = ödemek|foto/1f4b3
+soz: cheap = ucuz
+soz: expensive = pahalı
+orn: This hat is cheap. = Bu şapka ucuz.
+orn: That coat is very expensive! = Şu palto çok pahalı!
+[dene]
+resim|foto/1fa99|{coin}|{price};{size};{shop}|Madenî para {coin} demektir.
+sec|{Cheap} sözcüğünün karşıtı hangisidir?|{expensive}|{big};{new};{closed}|Ucuz ve pahalı.
+dinle|{customer}|müşteri|satış görevlisi;fiyat;dükkân|{Customer} müşteri demektir.
+[test]
+resim|foto/1f3ea|{shop}|{school};{station};{money}|Dükkân {shop} demektir.
+sec|{Buy} sözcüğünün karşıtı hangisidir?|{sell}|{pay};{wear};{cost}|Almak ve satmak.
+dinle|{This shirt is expensive.}|Bu gömlek pahalı.|Bu gömlek ucuz.;Bu gömlek yeni.;Bu gömlek büyük.|{Expensive} pahalı demektir.
+sec|Dükkânda kim çalışır?|{a shop assistant}|{a customer};{a coin};{a price}|Satış görevlisi.
+esle|Eşleştir.|{buy}=satın almak;{pay}=ödemek;{price}=fiyat;{size}=beden||Alışveriş sözcükleri.
+
+@ 2|Sözcük|Sterlin ve peni
+soz: pound = sterlin
+soz: pence = peni (çoğul)
+soz: penny = bir peni
+soz: hundred = yüz
+soz: thousand = bin
+orn: £5 – five pounds = beş sterlin
+orn: 50p – fifty pence = elli peni
+orn: £2.99 – two pounds ninety-nine = iki sterlin doksan dokuz
+anlat: {£} işareti sayıdan önce yazılır ama sonra okunur: {£10} “ten pounds”.
+anlat: Kısa yolu da vardır: £2.99 için yalnız {two ninety-nine} diyebilirsin.
+orn: one hundred and twenty = yüz yirmi
+orn: three hundred and fifty = üç yüz elli
+anlat: {Hundred} sözcüğünden sonra {and} gelir. {Three hundreds} denmez, {-s} almaz.
+kultur: Bir sterlin yüz penidir. Kâğıt paralar 5, 10, 20 ve 50 sterlinliktir. Günlük konuşmada {pound} yerine {quid} de denir: {five quid}, beş sterlin.
+[dene]
+dinle|{ten pounds fifty}|£10.50|£50.10;£10.15;£15.50|Önce sterlin, sonra peni.
+sec|£7 nasıl okunur?|{seven pounds}|{pounds seven};{pound seven};{seven pence}|İşaret önce yazılır, sonra okunur.
+sec|230 nasıl söylenir?|{two hundred and thirty}|{two hundreds thirty};{two and thirty hundred};{twenty-three hundred ten}|{Hundred} + {and}
+[test]
+dinle|{ninety-nine pence}|99p|£99;90p;19p|{Pence} peni demektir.
+dinle|{four pounds twenty}|£4.20|£40.20;£4.12;£20.40|Dört sterlin yirmi.
+sec|Bir sterlin kaç penidir?|100|10;50;1000|{One hundred pence}
+sec|{five hundred and six} kaçtır?|506|560;56;5006|Beş yüz altı.
+sec|{Five quid} ne kadardır?|£5|5p;£50;£15|{Quid} sterlinin günlük adıdır.
+
+@ 3|Dil Bilgisi|{How much is it?}
+orn: How much is this bag? = Bu çanta ne kadar?
+orn: It's fifteen pounds. = On beş sterlin.
+orn: How much are these shoes? = Bu ayakkabılar ne kadar?
+orn: They're forty pounds. = Kırk sterlin.
+anlat: Tek şey için {is}, çoğul için {are} kullanılır. {Jeans, glasses, trainers} hep çoğuldur.
+orn: How much does it cost? = Kaça mal oluyor? Kaç para?
+orn: It costs six pounds. = Altı sterlin.
+soz: cost = ... etmek, ... tutmak (fiyat)
+[dene]
+sec|Boşluğa ne gelir? {How much ___ these jeans?}|{are}|{is};{do};{does}|{Jeans} çoğuldur.
+sirala|“Bu atkı ne kadar?”|{How much is this scarf?}|{are}|Tek şey için {is}.
+dinle|{It's nine pounds.}|Dokuz sterlin.|Dokuz peni.;Saat dokuz.;Beş sterlin.|{Nine} dokuz demektir.
+[test]
+sec|{How much are the gloves?} sorusunun yanıtı hangisidir?|{They're eight pounds.}|{It's eight o'clock.};{They're blue.};{It's eight years old.}|Fiyatı sordu.
+sec|Boşluğa ne gelir? {How much ___ it cost?}|{does}|{is};{do};{are}|{It} ile {does} kullanılır.
+sirala|“Şu ayakkabılar ne kadar?”|{How much are those shoes?}|{is}|Uzak ve çoğul: {those}.
+dinle|{How much is that hat?}|Şu şapka ne kadar?|Bu şapka kimin?;Şapkalar ne kadar?;Şapka nerede?|{How much} ne kadar demektir.
+sec|{It costs three pounds.} ne demektir?|Üç sterlin tutuyor.|Üç sterlin ödüyorum.;Üç tane var.;Üç sterlinim yok.|{Cost} fiyatı olmak demektir.
+
+@ 4|Dil Bilgisi|{How many, How much}
+anlat: Sayılabilenler için {how many}, sayılmayanlar için {how much} kullanılır.
+orn: How many apples do you want? = Kaç elma istiyorsun?
+orn: How much milk do you want? = Ne kadar süt istiyorsun?
+anlat: “Çok” derken de aynı ayrım vardır: {many books, much water}. Ama {a lot of} ikisiyle de kullanılır ve en kolayıdır.
+orn: I have a lot of books. = Çok kitabım var.
+orn: There isn't much bread. = Çok ekmek yok.
+orn: There aren't many eggs. = Çok yumurta yok.
+soz: want = istemek
+soz: a lot of = çok, birçok
+[dene]
+sec|Boşluğa ne gelir? {How ___ oranges are there?}|{many}|{much};{any};{lot}|Portakal sayılır.
+sec|Boşluğa ne gelir? {How ___ rice do we need?}|{much}|{many};{some};{a}|Pirinç sayılmaz.
+sirala|“Çok arkadaşım var.”|{I have a lot of friends.}|{much}|{A lot of} ikisiyle de olur.
+[test]
+sec|Hangisi {how much} ile sorulur?|{water}|{eggs};{books};{chairs}|Su sayılmaz.
+sec|Hangisi doğrudur?|{How many coins have you got?}|{How much coins have you got?};{How many money have you got?};{How coins many have you got?}|{Coin} sayılır, {money} sayılmaz.
+dinle|{How much milk do you want?}|Ne kadar süt istiyorsun?|Süt ne kadar?;Süt ister misin?;Kaç bardak var?|{Want} istemek demektir.
+sirala|“Kaç yumurta istiyorsun?”|{How many eggs do you want?}|{much}|Yumurta sayılır.
+sec|Boşluğa ne gelir? {There aren't ___ shops here.}|{many}|{much};{a lot};{a}|Dükkân sayılır.
+
+@ 5|Konuşma|{Can I try it on?}
+resim: kesif/gi-magaza
+soz: Can I help you? = Yardımcı olabilir miyim?
+soz: try on = giyip denemek
+soz: medium = orta (beden)
+soz: large = büyük (beden)
+soz: I'll take it. = Alıyorum.
+kon: Assistant: Hello. Can I help you? = Merhaba. Yardımcı olabilir miyim?
+kon: Tom: Yes, please. I'm looking for a coat. = Evet, lütfen. Bir mont arıyorum.
+kon: Assistant: What size are you? = Kaç beden giyiyorsunuz?
+kon: Tom: Medium. Can I try this on? = Orta. Bunu deneyebilir miyim?
+kon: Assistant: Of course. ... Is it OK? = Elbette. ... Oldu mu?
+kon: Tom: No, it's too big. I can't see my hands! = Hayır, fazla büyük. Ellerimi göremiyorum!
+kon: Assistant: Here's a small one. = İşte küçük beden.
+kon: Tom: It's perfect! How much is it? = Harika! Ne kadar?
+kon: Assistant: It's twenty-five pounds. = Yirmi beş sterlin.
+kon: Tom: I'll take it! = Alıyorum!
+soz: perfect = kusursuz, harika
+anlat: {It} ya da {this} bir kıyafetse araya girer: {try it on}. {Try on it} denmez.
+[dene]
+sec|Dükkânda yalnız bakıyorsun. {Can I help you?} sorusuna ne dersin?|{No, thanks. I'm just looking.}|{I'll take it.};{Yes, I'm medium.};{You're welcome.}|“Yalnız bakıyorum.”
+dinle|{Can I try it on?}|Deneyebilir miyim?|Alabilir miyim?;Ödeyebilir miyim?;Yardım eder misiniz?|{Try on} giyip denemek demektir.
+sec|Mont Tomʼa neden olmadı?|Fazla büyüktü.|Fazla küçüktü.;Pahalıydı.;Rengi kötüydü.|{it's too big}
+[test]
+sec|Tom hangi bedeni aldı?|{small}|{medium};{large};{big}|Orta beden büyük geldi.
+sec|Bir şeyi satın almaya karar verdin. Ne dersin?|{I'll take it.}|{I'm just looking.};{It's too big.};{What size?}|“Alıyorum.”
+sirala|“Fazla küçük.”|{It's too small.}|{very}|{Too} fazla demektir.
+dinle|{What size are you?}|Kaç beden giyiyorsunuz?|Kaç yaşındasınız?;Boyunuz kaç?;Bu kaç para?|{Size} beden demektir.
+sec|Hangisi doğrudur?|{Can I try them on?}|{Can I try on them?};{Can I on try them?};{Can try I them on?}|{Them} araya girer.
+
+@ 6|Okuma|{The market} — Pazar yeri
+resim: kesif/se-pazar
+soz: market = pazar yeri
+soz: teapot = çaydanlık, demlik
+oku: Every Saturday there is a market in our town. = Kasabamızda her cumartesi pazar kurulur.
+oku: Grandma and I love it because everything is old and cheap. = Ninemle ben çok severiz, çünkü her şey eski ve ucuzdur.
+oku: Today I'm buying a present for Mum. I have five pounds. = Bugün anneme armağan alıyorum. Beş sterlinim var.
+oku: "How much is that blue teapot?" "It's eight pounds." = “Şu mavi çaydanlık ne kadar?” “Sekiz sterlin.”
+oku: "Oh. I've only got five." The old man smiles. = “Ah. Yalnız beş sterlinim var.” Yaşlı adam gülümsüyor.
+oku: "Is it for your mum? Then it's five pounds today." = “Annen için mi? Öyleyse bugün beş sterlin.”
+oku: At home Mum opens the box. "How beautiful!" she says. = Evde annem kutuyu açıyor. “Ne kadar güzel!” diyor.
+oku: "This is my old teapot! I sell my old things at the market!" = “Bu benim eski çaydanlığım! Eski eşyalarımı pazarda satıyorum!”
+soz: present = armağan|foto/1f381
+soz: only = yalnız
+soz: things = eşyalar, şeyler
+anlat: Şimdi sen yaz: Pazarda ne alırsın? {How much ...?} ile iki soru, {I'd like ...} ile bir istek yaz.
+[dene]
+sec|Pazar hangi gün kuruluyor?|cumartesi|pazar;cuma;her gün|{Every Saturday}
+sec|Çocuğun kaç sterlini var?|beş|sekiz;on;on beş|{I have five pounds.}
+sec|Çaydanlık ne renk?|mavi|kırmızı;yeşil;beyaz|{that blue teapot}
+[test]
+sec|Satıcı çaydanlığı neden ucuza verdi?|Anneye armağan olduğu için.|Kırık olduğu için.;Akşam olduğu için.;Çok küçük olduğu için.|{Is it for your mum?}
+sec|Çaydanlık aslında kiminmiş?|annenin|ninenin;yaşlı adamın;komşunun|{This is my old teapot!}
+sec|Nine ve çocuk pazarı neden seviyor?|Her şey eski ve ucuz.|Müzik var.;Eve yakın.;Yemekler güzel.|{everything is old and cheap}
+sirala|“Çaydanlık ne kadar?”|{How much is the teapot?}|{many}|Fiyat {how much} ile sorulur.
+dinle|{I've only got five pounds.}|Yalnız beş sterlinim var.|Beş sterlin ödedim.;Beş sterlinim yok.;On beş sterlinim var.|{Only} yalnız demektir.
+
+@@ünite testi
+sec|{Expensive} ne demektir?|pahalı|ucuz;büyük;eski|{Cheap} ucuz demektir.
+dinle|{twelve pounds forty}|£12.40|£20.40;£12.14;£2.40|{Twelve} on iki demektir.
+sec|Boşluğa ne gelir? {How much ___ these socks?}|{are}|{is};{does};{do}|{Socks} çoğuldur.
+sec|Boşluğa ne gelir? {How ___ chairs do we need?}|{many}|{much};{any};{lot of}|Sandalye sayılır.
+sirala|“Bunu deneyebilir miyim?”|{Can I try this on?}|{do}|{This} araya girer.
+dinle|{I'm just looking, thanks.}|Yalnız bakıyorum, teşekkürler.|Alıyorum, teşekkürler.;Bir mont arıyorum.;Yardım ister misiniz?|Dükkânda çok kullanılır.
+sec|{a lot of} hangisiyle kullanılır?|sayılan ve sayılmayanların ikisiyle|yalnız sayılanlarla;yalnız sayılmayanlarla;yalnız sorularda|{A lot of books, a lot of water}
+sec|400 nasıl söylenir?|{four hundred}|{four hundreds};{fourteen hundred};{hundred four}|{Hundred} {-s} almaz.
+esle|Eşleştir.|{sell}=satmak;{present}=armağan;{customer}=müşteri;{cheap}=ucuz||Alışveriş sözcükleri.
+yaz|“Para” sözcüğünü İngilizce yaz.|{money}||{m o n e y}

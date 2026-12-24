@@ -1,0 +1,161 @@
+# ünite|A1|12|{Right now}|Şu anda
+
+@ 1|Sözcük|Giysiler
+soz: T-shirt = tişört|foto/1f455
+soz: jeans = kot pantolon|foto/1f456
+soz: coat = palto, mont|foto/1f9e5
+soz: scarf = atkı|foto/1f9e3
+soz: gloves = eldiven|foto/1f9e4
+soz: socks = çorap|foto/1f9e6
+soz: trainers = spor ayakkabı|foto/1f45f
+soz: boots = çizme, bot|foto/1f462
+soz: tie = kravat|foto/1f454
+soz: cap = kasket|foto/1f9e2
+soz: dress = elbise
+soz: wear = giymek
+anlat: {Jeans} ve {gloves} hep çoğuldur: {My jeans are blue.}
+[dene]
+resim|foto/1f9e3|{scarf}|{coat};{gloves};{cap}|Atkı {scarf} demektir.
+dinle|{boots}|çizme|çorap;eldiven;kravat|{Boots} çizme demektir.
+sec|Eline ne giyersin?|{gloves}|{socks};{boots};{jeans}|{Gloves} eldiven demektir.
+[test]
+resim|foto/1f9e5|{coat}|{dress};{scarf};{tie}|Palto {coat} demektir.
+resim|foto/1f45f|{trainers}|{socks};{boots};{gloves}|Spor ayakkabı {trainers} demektir.
+dinle|{dress}|elbise|kravat;kot pantolon;palto|{Dress} elbise demektir.
+sec|Boşluğa ne gelir? {My jeans ___ black.}|{are}|{is};{am};{be}|{Jeans} çoğuldur.
+esle|Eşleştir.|{cap}=kasket;{tie}=kravat;{socks}=çorap;{jeans}=kot pantolon||Giysiler.
+
+@ 2|Dil Bilgisi|{I am reading}
+anlat: Şu anda olan işler için {am / is / are} + fiil + {-ing} kullanılır: {I'm reading.} Okuyorum.
+orn: I'm wearing a red coat. = Üzerimde kırmızı bir palto var.
+orn: She is dancing. = Dans ediyor.
+orn: They are playing football. = Futbol oynuyorlar.
+anlat: Yazılışa dikkat! Sondaki {e} düşer: {dance – dancing, write – writing}.
+anlat: Kısa ünlü ve tek ünsüzle bitenlerde son harf iki kez yazılır: {run – running, swim – swimming, sit – sitting}.
+soz: sit = oturmak
+soz: write = yazmak
+[dene]
+sec|Boşluğa ne gelir? {Tom is ___ a book.}|{reading}|{read};{reads};{to read}|{Is} + {-ing}
+sirala|“Televizyon izliyorum.”|{I am watching TV.}|{watch}|{Am} + {watching}
+sec|{run} fiiline {-ing} eklenince ne olur?|{running}|{runing};{runeing};{runs}|Son harf iki kez yazılır.
+[test]
+sec|Boşluğa ne gelir? {We ___ having lunch.}|{are}|{is};{am};{do}|{We} ile {are} kullanılır.
+sec|{write} fiiline {-ing} eklenince ne olur?|{writing}|{writeing};{writting};{writes}|Sondaki {e} düşer.
+dinle|{She's wearing a blue dress.}|Üzerinde mavi elbise var.|Mavi elbise alıyor.;Mavi elbisesi yok.;Mavi elbiseyi seviyor.|{Wearing} giymiş durumda demektir.
+sirala|“Onlar parkta oynuyorlar.”|{They are playing in the park.}|{is}|{They} ile {are} kullanılır.
+sec|“Yüzüyorum.” hangisidir?|{I'm swimming.}|{I swimming.};{I'm swim.};{I'm swiming.}|{Am} ve çift {m} unutulmaz.
+
+@ 3|Dil Bilgisi|{Are you listening?}
+orn: Are you listening? = Dinliyor musun?
+orn: Yes, I am. = Evet.
+orn: No, I'm not. = Hayır.
+orn: He isn't sleeping. He's reading. = Uyumuyor. Okuyor.
+orn: What are you doing? = Ne yapıyorsun?
+orn: Where is she going? = Nereye gidiyor?
+anlat: Soruda {am / is / are} başa geçer. {Do} kullanılmaz!
+anlat: Olumsuzda {not} eklenir: {I'm not, isn't, aren't}.
+soz: listen = dinlemek
+soz: What are you doing? = Ne yapıyorsun?
+[dene]
+sirala|“Ne yapıyorsun?”|{What are you doing?}|{do}|{What} + {are} + {you} + {doing}
+sec|{Is she cooking?} sorusuna “Hayır” yanıtı hangisidir?|{No, she isn't.}|{No, she doesn't.};{No, she not.};{No, she can't.}|Soru {is}, yanıt {isn't}.
+sec|“Uyumuyorum.” hangisidir?|{I'm not sleeping.}|{I don't sleeping.};{I'm no sleep.};{I amn't sleeping.}|{I'm not} + {-ing}
+[test]
+sec|Boşluğa ne gelir? {___ they playing chess?}|{Are}|{Do};{Is};{Does}|{They} ile {are} kullanılır.
+sec|{What is Tom doing?} sorusunun yanıtı hangisidir?|{He's writing.}|{He's a student.};{He writes good.};{He's Tom.}|Şu anda ne yaptığını sordu.
+dinle|{Where are you going?}|Nereye gidiyorsun?|Nerelisin?;Ne yapıyorsun?;Neredesin?|{Going} gidiyor demektir.
+sirala|“Onlar dinlemiyorlar.”|{They aren't listening.}|{don't}|{Aren't} + {-ing}
+sec|{Are you listening?} sorusuna “Evet” yanıtı hangisidir?|{Yes, I am.}|{Yes, I do.};{Yes, I listen am.};{Yes, you are.}|Sana soruldu.
+
+@ 4|Sözcük|Hava nasıl?
+soz: weather = hava (durumu)
+soz: sunny = güneşli|foto/2600
+soz: cloudy = bulutlu|foto/2601
+soz: windy = rüzgârlı|foto/1f32c
+soz: foggy = sisli|foto/1f32b
+soz: It's raining. = Yağmur yağıyor.|foto/1f327
+soz: It's snowing. = Kar yağıyor.|foto/1f328
+soz: warm = ılık
+soz: cool = serin
+soz: storm = fırtına|foto/1f329
+orn: What's the weather like? = Hava nasıl?
+orn: It's cold and windy. = Hava soğuk ve rüzgârlı.
+anlat: Hava için cümle hep {It's} ile başlar: {It's sunny.}
+kultur: İngiltereʼde hava çok sık değişir. İnsanlar sohbete çoğu zaman havadan söz ederek başlar: {Lovely day, isn't it?} “Ne güzel bir gün, değil mi?”
+soz: lovely = hoş, çok güzel
+[dene]
+resim|foto/2601|{cloudy}|{sunny};{windy};{foggy}|Bulutlu {cloudy} demektir.
+dinle|{It's snowing.}|Kar yağıyor.|Yağmur yağıyor.;Hava soğuk.;Hava güneşli.|{Snow} kar demektir.
+sirala|“Bugün hava nasıl?”|{What's the weather like today?}|{how}|Bu soru kalıptır.
+[test]
+resim|foto/1f32b|{foggy}|{sunny};{cloudy};{windy}|Sisli {foggy} demektir.
+resim|foto/1f327|{It's raining.}|{It's snowing.};{It's sunny.};{It's foggy.}|{Rain} yağmur demektir.
+sec|{What's the weather like?} sorusunun yanıtı hangisidir?|{It's warm.}|{I'm fine.};{It's Monday.};{I like it.}|Havayı sordu.
+dinle|{It's cool and cloudy.}|Hava serin ve bulutlu.|Hava ılık ve güneşli.;Hava soğuk ve karlı.;Hava serin ve rüzgârlı.|{Cool} serin demektir.
+sec|Bir İngilizle sohbete nasıl başlayabilirsin?|{Lovely day, isn't it?}|{How old are you?};{Where's your money?};{Go home!}|Havadan söz etmek güvenlidir.
+
+@ 5|Konuşma|Telefonda
+resim: foto/1f4f1
+anlat: {Every day} gibi hep yapılanlar için {I play}, {now} yani şu an için {I'm playing} denir.
+orn: I usually drink tea, but now I'm drinking juice. = Genellikle çay içerim ama şimdi meyve suyu içiyorum.
+kon: Dad: Hello, Lucy! What are you doing? = Merhaba Lucy! Ne yapıyorsun?
+kon: Lucy: Hi, Dad. I'm doing my homework. = Selam baba. Ödevimi yapıyorum.
+kon: Dad: Good girl! And your brothers? = Aferin! Ya kardeşlerin?
+kon: Lucy: They're reading ... very quietly. = Onlar kitap okuyor ... çok sessizce.
+kon: Dad: What's that noise? = O gürültü ne?
+kon: Lucy: Er ... it's raining! = Şey ... yağmur yağıyor!
+kon: Dad: Lucy, I'm standing in the garden. I can see you. You're all jumping on the sofa! = Lucy, bahçede duruyorum. Sizi görebiliyorum. Hepiniz kanepede zıplıyorsunuz!
+soz: noise = gürültü
+soz: stand = ayakta durmak
+soz: see = görmek
+[dene]
+sec|Lucy aslında ne yapıyor?|kanepede zıplıyor|ödev yapıyor;kitap okuyor;uyuyor|{You're all jumping on the sofa!}
+sec|Baba nerede?|bahçede|işte;arabada;mutfakta|{I'm standing in the garden.}
+sec|Boşluğa ne gelir? {Listen! She ___ now.}|{is singing}|{sings};{sing};{is sing}|{Now} varsa {-ing} kullanılır.
+[test]
+sec|Boşluğa ne gelir? {I ___ to school every day.}|{walk}|{am walking};{walks};{walking}|{Every day} hep yapılanı anlatır.
+sec|Boşluğa ne gelir? {Look! The cat ___ the tree.}|{is climbing}|{climbs every};{climb};{climbing}|Şu anda oluyor.
+sirala|“Şimdi ödevimi yapıyorum.”|{I'm doing my homework now.}|{do}|{Now} şimdi demektir.
+dinle|{What's that noise?}|O gürültü ne?|O kim?;Hava nasıl?;Ne yapıyorsun?|{Noise} gürültü demektir.
+sec|{Now} hangi biçimle kullanılır?|{I'm eating}|{I eat every day};{I never eat};{I usually eat}|Şimdi olan iş {-ing} alır.
+
+@ 6|Okuma|{A holiday photo} — Tatil fotoğrafı
+resim: kesif/dz-ada
+soz: beach = kumsal|foto/1f3d6
+soz: seagull = martı
+oku: Look at this photo! We are on the beach in Brighton. = Şu fotoğrafa bak! Brightonʼda kumsaldayız.
+oku: It's sunny, but it's very windy. = Hava güneşli ama çok rüzgârlı.
+oku: Mum is wearing a big hat. She's holding it with two hands. = Annem büyük bir şapka takmış. İki eliyle tutuyor.
+oku: Dad is sleeping in a chair. = Babam sandalyede uyuyor.
+oku: Sam and Jack are looking for shells. = Sam ve Jack deniz kabuğu arıyor.
+oku: I'm eating an ice cream and I'm smiling at the camera. = Ben dondurma yiyorum ve kameraya gülümsüyorum.
+oku: But look behind me! A seagull is flying to my ice cream! = Ama arkama bak! Bir martı dondurmama doğru uçuyor!
+oku: In the next photo I'm not smiling. = Sonraki fotoğrafta gülümsemiyorum.
+soz: hold = tutmak
+soz: shells = deniz kabukları|foto/1f41a
+soz: ice cream = dondurma
+soz: next = sonraki
+kultur: İngiltereʼde deniz kıyısındaki kasabalarda martılar yiyecekleri elden kapmaya alışıktır. Birçok yerde “Martıları beslemeyin!” yazan tabelalar vardır.
+anlat: Şimdi sen yaz: Bir fotoğrafını anlat. Kim ne yapıyor? Üç cümle kur.
+[dene]
+sec|Hava nasıl?|güneşli ve rüzgârlı|yağmurlu;sisli;karlı|{It's sunny, but it's very windy.}
+sec|Baba ne yapıyor?|uyuyor|yüzüyor;dondurma yiyor;kitap okuyor|{Dad is sleeping in a chair.}
+sec|Anne şapkasını neden tutuyor?|Rüzgâr var.|Şapka yeni.;Martı istiyor.;Şapka küçük.|Hava çok rüzgârlı.
+[test]
+sec|Sam ve Jack ne arıyor?|deniz kabuğu|martı;top;şapka|{looking for shells}
+sec|Martı ne istiyor?|dondurmayı|şapkayı;kamerayı;kabukları|{A seagull is flying to my ice cream!}
+sec|Sonraki fotoğrafta neden gülümsemiyor?|Martı dondurmayı aldı.|Baba uyandı.;Yağmur başladı.;Şapka uçtu.|Metin söylemiyor ama anlayabilirsin!
+sirala|“Annem büyük bir şapka takıyor.”|{Mum is wearing a big hat.}|{wears}|{Is} + {wearing}
+dinle|{They're looking for shells.}|Deniz kabuğu arıyorlar.|Deniz kabuğu satıyorlar.;Kabuklara bakmıyorlar.;Denize giriyorlar.|{Look for} aramak demektir.
+
+@@ünite testi
+resim|foto/1f9e4|{gloves}|{socks};{scarf};{boots}|Eldiven {gloves} demektir.
+sec|Boşluğa ne gelir? {The children ___ sleeping.}|{are}|{is};{do};{am}|{Children} çoğuldur.
+sec|{dance} fiiline {-ing} eklenince ne olur?|{dancing}|{danceing};{danncing};{dances}|Sondaki {e} düşer.
+sirala|“Nereye gidiyorsun?”|{Where are you going?}|{do}|{Are} özneden önce gelir.
+dinle|{It's windy today.}|Bugün rüzgârlı.|Bugün güneşli.;Bugün sisli.;Bugün yağmurlu.|{Wind} rüzgâr demektir.
+sec|{Is it raining?} sorusuna “Evet” yanıtı hangisidir?|{Yes, it is.}|{Yes, it does.};{Yes, it rains is.};{Yes, I am.}|Soru {is}, yanıt {is}.
+sec|Boşluğa ne gelir? {Be quiet! The baby ___.}|{is sleeping}|{sleeps every day};{sleep};{sleeping}|Şu anda uyuyor.
+dinle|{He's wearing a green cap.}|Başında yeşil bir kasket var.|Yeşil kasket istiyor.;Yeşil bir paltosu var.;Kasketi kayıp.|{Cap} kasket demektir.
+esle|Eşleştir.|{sunny}=güneşli;{cloudy}=bulutlu;{warm}=ılık;{cool}=serin||Hava sözcükleri.
+yaz|“Atkı” sözcüğünü İngilizce yaz.|{scarf}||{s c a r f}

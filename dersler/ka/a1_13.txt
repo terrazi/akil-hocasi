@@ -1,0 +1,171 @@
+# ünite|A1|13|{ცხოველები}|Hayvanlar
+
+@ 1|Sözcük|Evcil hayvanlar
+resim: kesif/hv-ahir
+soz: ცხოველი = hayvan
+soz: ძაღლი = köpek|foto/1f436
+soz: კატა = kedi|foto/1f431
+soz: ცხვარი = koyun|foto/1f411
+soz: თხა = keçi|foto/1f410
+soz: ვირი = eşek|foto/1facf
+soz: მამალი = horoz|foto/1f413
+soz: ქათამი = tavuk
+soz: იხვი = ördek|foto/1f986
+soz: ფუტკარი = arı|foto/1f41d
+orn: ბაბუას ათი ცხვარი ჰყავს. = Dedemin on koyunu var.
+orn: ფუტკარი თაფლს აკეთებს. = Arı bal yapar.
+soz: აკეთებს = yapıyor
+[dene]
+resim|foto/1f411|{ცხვარი}|{თხა};{ვირი};{ძროხა}|Koyun {ცხვარი} demektir.
+dinle|{მამალი}|horoz|tavuk;ördek;arı|{მამალი} horoz demektir.
+sec|Balı kim yapar?|{ფუტკარი}|{იხვი};{ვირი};{თხა}|{ფუტკარი} arı demektir.
+[test]
+resim|foto/1f410|{თხა}|{ცხვარი};{ცხენი};{ძაღლი}|Keçi {თხა} demektir.
+resim|foto/1f986|{იხვი}|{მამალი};{ფუტკარი};{კატა}|Ördek {იხვი} demektir.
+dinle|{ვირი}|eşek|at;keçi;inek|{ვირი} eşek demektir.
+sec|{ცხოველი} ne demektir?|hayvan|çiçek;insan;ağaç|{ცხოველი} hayvan demektir.
+sirala|“Ninemin üç tavuğu var.”|{ბებიას სამი ქათამი ჰყავს.}|{აქვს}|Tavuk canlıdır.
+
+@ 2|Sözcük|Yabani hayvanlar
+resim: kesif/hv-safari
+soz: ტყე = orman|kesif/do-orman
+soz: დათვი = ayı
+soz: მგელი = kurt|foto/1f43a
+soz: მელა = tilki|foto/1f98a
+soz: ლომი = aslan|foto/1f981
+soz: სპილო = fil|foto/1f418
+soz: გველი = yılan|foto/1f40d
+soz: ნიანგი = timsah|foto/1f40a
+soz: ბუ = baykuş|foto/1f989
+soz: ზღარბი = kirpi|foto/1f994
+soz: კუ = kaplumbağa|foto/1f422
+orn: დათვი ტყეში ცხოვრობს. = Ayı ormanda yaşar.
+orn: ბუს ღამით არ სძინავს. = Baykuş gece uyumaz.
+soz: სძინავს = uyuyor
+[dene]
+resim|foto/1f98a|{მელა}|{მგელი};{ზღარბი};{გველი}|Tilki {მელა} demektir.
+dinle|{ზღარბი}|kirpi|yılan;timsah;baykuş|{ზღარბი} kirpi demektir.
+sec|Hangisi ormanda yaşar?|{დათვი}|{ნიანგი};{სპილო};{ლომი}|{ტყე} orman demektir.
+[test]
+resim|foto/1f40a|{ნიანგი}|{გველი};{კუ};{ბაყაყი}|Timsah {ნიანგი} demektir.
+resim|foto/1f989|{ბუ}|{კუ};{მელა};{იხვი}|Baykuş {ბუ}, kaplumbağa {კუ}. Yalnız bir harf farklı!
+dinle|{გველი}|yılan|kurt;aslan;tilki|{გველი} yılan demektir.
+sec|Gece kim uyumaz?|{ბუ}|{მამალი};{ქათამი};{ფუტკარი}|{ბუს ღამით არ სძინავს.}
+esle|Eşleştir.|{მგელი}=kurt;{მელა}=tilki;{დათვი}=ayı;{ტყე}=orman||Orman sözcükleri.
+
+@ 3|Dil Bilgisi|Kuyruğu var — {აქვს}
+soz: კუდი = kuyruk
+soz: ფრთა = kanat
+soz: რქა = boynuz
+soz: ფეხი = ayak, bacak
+soz: გრძელი = uzun
+soz: მოკლე = kısa
+orn: კატას გრძელი კუდი აქვს. = Kedinin uzun kuyruğu var.
+orn: ჩიტს ორი ფრთა აქვს. = Kuşun iki kanadı var.
+orn: თხას რქები აქვს. = Keçinin boynuzları var.
+orn: გველს ფეხი არ აქვს. = Yılanın ayağı yok.
+anlat: Kuyruk, kanat, ayak birer parçadır, canlı sayılmaz. Bu yüzden {აქვს} kullanılır, {ჰყავს} değil.
+anlat: Karşılaştır: {ბაბუას თხა ჰყავს} “Dedenin keçisi var” ama {თხას რქები აქვს} “Keçinin boynuzları var”.
+soz: ჩიტი = kuş|foto/1f426
+anlat: Çoğulda sıfat değişmez: {გრძელი ყური} uzun kulak, {გრძელი ყურები} uzun kulaklar.
+[dene]
+sec|Boşluğa ne gelir? {ძაღლს კუდი ___.}|{აქვს}|{ჰყავს};{მაქვს};{არის}|Kuyruk canlı sayılmaz.
+sec|{გველს ფეხი არ აქვს.} ne demektir?|Yılanın ayağı yok.|Yılanın kuyruğu yok.;Yılan yürümüyor.;Yılan uzun değil.|{ფეხი} ayak demektir.
+dinle|{გრძელი კუდი}|uzun kuyruk|kısa kuyruk;uzun kulak;uzun ayak|{გრძელი} uzun demektir.
+[test]
+sec|Boşluğa ne gelir? {ლუკას ძაღლი ___.}|{ჰყავს}|{აქვს};{მყავს};{არიან}|Köpek canlıdır.
+sec|Kimin kanatları vardır?|{ჩიტი}|{ვირი};{გველი};{თხა}|{ფრთა} kanat demektir.
+sec|{გრძელი} sözcüğünün karşıtı hangisidir?|{მოკლე}|{დიდი};{მაღალი};{ძველი}|Uzun ve kısa.
+sirala|“Eşeğin uzun kulakları var.”|{ვირს გრძელი ყურები აქვს.}|{ჰყავს}|Kulak bir parçadır, {აქვს} kullanılır.
+dinle|{თხას ორი რქა აქვს.}|Keçinin iki boynuzu var.|Keçinin iki kuyruğu var.;İki keçim var.;Keçinin boynuzu yok.|{რქა} boynuz demektir.
+
+@ 4|Dil Bilgisi|Daha büyük, en büyük
+anlat: “Daha” demek için {უფრო}, “-den” demek için {ვიდრე} kullanılır.
+orn: სპილო უფრო დიდია, ვიდრე ცხენი. = Fil attan daha büyüktür.
+orn: კუ უფრო ნელია, ვიდრე კატა. = Kaplumbağa kediden daha yavaştır.
+anlat: “En” demek için {ყველაზე} kullanılır. Sözcüğü sözcüğüne “herkesten” demektir.
+orn: ჟირაფი ყველაზე მაღალია. = Zürafa en uzundur.
+orn: ეს ყველაზე პატარა ძაღლია. = Bu en küçük köpek.
+soz: ნელი = yavaş
+soz: ჩქარი = hızlı
+soz: ძლიერი = güçlü
+[dene]
+sec|{უფრო დიდი} ne demektir?|daha büyük|en büyük;çok büyük;büyük değil|{უფრო} daha demektir.
+sec|{ყველაზე ძლიერი} ne demektir?|en güçlü|daha güçlü;güçlü değil;çok zayıf|{ყველაზე} en demektir.
+sirala|“Aslan kediden daha güçlüdür.”|{ლომი უფრო ძლიერია, ვიდრე კატა.}|{ყველაზე}|{უფრო ... ვიდრე ...}
+[test]
+sec|Hangisi doğrudur?|{სპილო უფრო დიდია, ვიდრე თხა.}|{თხა უფრო დიდია, ვიდრე სპილო.};{კატა უფრო დიდია, ვიდრე ცხენი.};{ფუტკარი ყველაზე დიდია.}|Fil keçiden büyüktür.
+sec|Boşluğa ne gelir? {ჟირაფი ___ მაღალია.} (en)|{ყველაზე}|{ვიდრე};{უფრო};{ნელი}|{ყველაზე} en demektir.
+sec|Boşluğa ne gelir? {ცხენი უფრო ჩქარია, ___ ვირი.}|{ვიდრე}|{ყველაზე};{მაგრამ};{და}|Karşılaştırmada {ვიდრე} gelir.
+dinle|{ეს ყველაზე ლამაზი ჩიტია.}|Bu en güzel kuş.|Bu daha güzel bir kuş.;Bu güzel bir kuş değil.;Bu en büyük kuş.|{ყველაზე ლამაზი} en güzel demektir.
+esle|Eşleştir.|{ნელი}=yavaş;{ჩქარი}=hızlı;{ძლიერი}=güçlü;{მოკლე}=kısa||Karşılaştırırken kullanabileceğin sıfatlar.
+
+@ 5|Dinleme|Kim bu? — Sesler ve bilmeceler
+anlat: Hayvanlar her dilde biraz farklı “konuşur”! Gürcücede köpek {ჰავ-ჰავ}, kedi {მიაუ}, inek {მუუ}, horoz {ყიყლიყო} der.
+soz: ყეფს = havlıyor
+soz: ამბობს = diyor
+orn: ძაღლი ყეფს: ჰავ-ჰავ! = Köpek havlıyor: hav hav!
+orn: მამალი დილით ამბობს: ყიყლიყო! = Horoz sabahleyin ü-ü-rü-üü der!
+orn: ბაყაყი წყალში ყიყინებს. = Kurbağa suda vıraklıyor.
+anlat: Şimdi bilmece sırası. Dinle ve bul!
+kon: ბებია: პატარაა. თაფლს აკეთებს. ვინ არის? = Küçüktür. Bal yapar. Kim o?
+kon: ნინო: ფუტკარი! = Arı!
+kon: ბებია: ნელა დადის. სახლი ზურგზე აქვს. ვინ არის? = Yavaş yürür. Evi sırtındadır. Kim o?
+kon: ნინო: კუ! = Kaplumbağa!
+kon: ბებია: ჩემს მაგიდაზე ზის და ჩემს ყველს ჭამს. ვინ არის? = Masamda oturuyor ve peynirimi yiyor. Kim o?
+kon: ნინო: ეს ... მე ვარ! = O ... benim!
+soz: დადის = yürüyor, geziyor
+soz: ზურგი = sırt
+[dene]
+dinle|{ჰავ-ჰავ!}|köpek|kedi;inek;horoz|Köpek Gürcücede de hav hav der.
+sec|{ყიყლიყო!} diyen kim?|{მამალი}|{იხვი};{ვირი};{ცხვარი}|Horoz sabahları öter.
+sec|“Evi sırtındadır.” Kim o?|{კუ}|{გველი};{ბუ};{ზღარბი}|{სახლი ზურგზე აქვს.}
+[test]
+dinle|{მუუ!}|inek|koyun;köpek;kedi|İnek {მუუ} der.
+sec|{თაფლს აკეთებს.} Kim o?|{ფუტკარი}|{დათვი};{ჩიტი};{მელა}|Bal yapar.
+sec|Nineʼnin peynirini kim yiyormuş?|Nino|kedi;tilki;arı|{ეს ... მე ვარ!}
+dinle|{გრძელი ცხვირი აქვს. ძალიან დიდია.}|fil|kirpi;zürafa;aslan|“Uzun burnu var. Çok büyüktür.”
+sirala|“Kaplumbağa yavaş yürür.”|{კუ ძალიან ნელა დადის.}|{ჩქარი}|{ძალიან ნელა} çok yavaş demektir.
+
+@ 6|Edebiyat|{იყო და არა იყო რა} — Masal başlıyor
+resim: kesif/do-bag
+anlat: Gürcü masalları {იყო და არა იყო რა} sözüyle başlar. Türkçedeki “Bir varmış bir yokmuş” gibidir. Şimdi eski bir masalı oku: Tilki ile üzüm.
+soz: იყო და არა იყო რა = bir varmış bir yokmuş
+soz: მაღლა = yukarıda, yüksekte
+soz: ხტება = zıplıyor
+soz: ვერ წვდება = yetişemiyor
+soz: მშიერი = aç
+oku: იყო და არა იყო რა, იყო ერთი მელა. = Bir varmış bir yokmuş, bir tilki varmış.
+oku: მელა მშიერია. ის ბაღში ყურძენს ხედავს. = Tilki aç. Bahçede üzüm görüyor.
+oku: რა ლამაზი და ტკბილი ყურძენია! = Ne güzel, ne tatlı üzüm!
+oku: მაგრამ ყურძენი ძალიან მაღლაა. = Ama üzüm çok yüksekte.
+oku: მელა ხტება ერთხელ, ორჯერ, სამჯერ. ვერ წვდება. = Tilki bir kez, iki kez, üç kez zıplıyor. Yetişemiyor.
+oku: „არ მინდა! ეს ყურძენი მჟავეა!“ – ამბობს მელა და მიდის. = “İstemiyorum! Bu üzüm ekşi!” diyor tilki ve gidiyor.
+soz: ხედავს = görüyor
+soz: ერთხელ = bir kez
+soz: ორჯერ = iki kez
+anlat: Bu masalı Türkçede de bilirsin: “Kedi uzanamadığı ciğere mundar der.” İnsan bazen ulaşamadığı şeyi beğenmez.
+anlat: {არ} ile {ვერ} farklıdır. {არ ხტება} “zıplamıyor” (istemiyor), {ვერ ხტება} “zıplayamıyor” (gücü yetmiyor) demektir.
+kultur: Tilki ({მელა}) Gürcü masallarında da çoğu zaman kurnaz bir kahramandır. Masallar yüzyıllarca ağızdan ağıza anlatılmış, sonra kitaplarda toplanmıştır.
+[dene]
+sec|Tilki ne istiyor?|üzüm|elma;bal;peynir|{ყურძენს ხედავს.}
+sec|Gürcü masalları hangi sözle başlar?|{იყო და არა იყო რა}|{გემრიელად მიირთვით};{რა ღირს};{დილა მშვიდობისა}|“Bir varmış bir yokmuş.”
+sec|Tilki neden üzümü alamıyor?|Çok yüksekte.|Çok ekşi.;Bahçe kapalı.;Uykusu var.|{ძალიან მაღლაა.}
+[test]
+sec|Üzüm gerçekte nasıl görünüyor?|güzel ve tatlı|ekşi ve küçük;eski;yeşil ve acı|{ლამაზი და ტკბილი ყურძენია!}
+sec|Tilki kaç kez zıplıyor?|üç|bir;iki;on|{ერთხელ, ორჯერ, სამჯერ}
+sec|Tilki neden “ekşi” diyor?|Yetişemediği için.|Tadına baktığı için.;Üzümü sevmediği için.;Başkası söylediği için.|Üzümü hiç tatmadı.
+sec|{ვერ} ile {არ} arasındaki fark nedir?|{ვერ} “-emiyor”, {არ} “-miyor” demektir.|İkisi aynıdır.;{ვერ} “evet” demektir.;{არ} soru sorar.|{ვერ წვდება} yetişemiyor.
+sirala|“Bu üzüm ekşidir.”|{ეს ყურძენი მჟავე არის.}|{ტკბილი}|{მჟავე} ekşi demektir.
+
+@@ünite testi
+resim|foto/1facf|{ვირი}|{ცხენი};{თხა};{ცხვარი}|Eşek {ვირი} demektir.
+dinle|{ნიანგი}|timsah|yılan;tilki;kirpi|{ნიანგი} timsah demektir.
+sec|Boşluğa ne gelir? {ჩიტს ფრთები ___.}|{აქვს}|{ჰყავს};{არიან};{მყავს}|Kanat bir parçadır.
+sec|“Ayı tilkiden daha büyüktür.” hangisidir?|{დათვი უფრო დიდია, ვიდრე მელა.}|{მელა უფრო დიდია, ვიდრე დათვი.};{დათვი ყველაზე პატარაა.};{დათვი და მელა დიდია.}|{უფრო ... ვიდრე ...}
+sirala|“Fil en büyüktür.”|{სპილო ყველაზე დიდი არის.}|{უფრო}|{ყველაზე} en demektir.
+dinle|{მელა ტყეში ცხოვრობს.}|Tilki ormanda yaşar.|Kurt ormanda yaşar.;Tilki bahçede yaşar.;Tilki ormana gidiyor.|{ტყე} orman demektir.
+sec|{გრძელი კუდი} ne demektir?|uzun kuyruk|kısa kuyruk;uzun kanat;büyük kulak|{კუდი} kuyruk demektir.
+sec|“Yetişemiyor” derken hangi sözcük kullanılır?|{ვერ}|{ნუ};{უფრო};{ყველა}|Gücü yetmediğinde {ვერ} denir.
+esle|Eşleştir.|{ბუ}=baykuş;{კუ}=kaplumbağa;{მამალი}=horoz;{ფუტკარი}=arı||Dört hayvan.
+yaz|“Tilki” sözcüğünü Gürcüce yaz.|{მელა}||{მ ე ლ ა}

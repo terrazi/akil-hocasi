@@ -70,3 +70,4 @@ DERS A1 4-5. üniteler + Ara sınav 1 yazıldı (25.12 02:18): dil başına 5/20
 DERS A1 6-7. üniteler yazıldı (25.12 02:23): dil başına 7/20 ünite, 406 ders sorusu; HATA 0. Sırada 8. ve 9. ünite.
 DERS A1 8-9. üniteler yazıldı (25.12 02:29): dil başına 9/20 ünite, 522 ders sorusu; HATA 0. Sırada 10. ünite + Ara sınav 2 (6-10) ve 11. ünite.
 DERS A1 10-11. üniteler + Ara sınav 2 yazıldı (25.12 02:35): dil başına 11/20 ünite, 638 ders sorusu + 50 sınav sorusu; HATA 0. Sırada 12. ve 13. ünite.
+DERS A1 12-13. üniteler yazıldı (25.12 02:41): dil başına 13/20 ünite, 754 ders sorusu; HATA 0. Sırada 14. ve 15. ünite + Ara sınav 3 (11-15).

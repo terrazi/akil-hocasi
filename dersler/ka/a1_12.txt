@@ -1,0 +1,169 @@
+# ünite|A1|12|{სკოლაში}|Okulda
+
+@ 1|Sözcük|Dersler
+resim: kesif/ok-sinif
+soz: გაკვეთილი = ders
+soz: მათემატიკა = matematik|foto/1f522
+soz: ისტორია = tarih
+soz: გეოგრაფია = coğrafya|foto/1f30d
+soz: მუსიკა = müzik|foto/1f3b5
+soz: ხატვა = resim (dersi), resim yapma|foto/1f3a8
+soz: სპორტი = spor|foto/26bd
+soz: ქართული ენა = Gürcüce, Gürcü dili
+soz: დავალება = ödev
+orn: ჩემი საყვარელი გაკვეთილი მუსიკაა. = En sevdiğim ders müzik.
+orn: დღეს ხუთი გაკვეთილი მაქვს. = Bugün beş dersim var.
+soz: საყვარელი = en sevilen, sevgili
+[dene]
+resim|foto/1f522|{მათემატიკა}|{მუსიკა};{ისტორია};{ხატვა}|Matematik {მათემატიკა} demektir.
+dinle|{გეოგრაფია}|coğrafya|tarih;spor;matematik|{გეოგრაფია} coğrafya demektir.
+sec|{დავალება} ne demektir?|ödev|ders;sınav;tahta|Evde yapılan iştir.
+[test]
+resim|foto/1f3b5|{მუსიკა}|{სპორტი};{გეოგრაფია};{ისტორია}|Müzik {მუსიკა} demektir.
+resim|foto/1f3a8|{ხატვა}|{მათემატიკა};{მუსიკა};{სპორტი}|Resim dersi {ხატვა} demektir.
+dinle|{ისტორია}|tarih|coğrafya;müzik;ders|{ისტორია} tarih demektir.
+sec|{გაკვეთილი} ne demektir?|ders|okul;öğrenci;sınıf|{გაკვეთილი} ders demektir.
+sirala|“Bugün dört dersim var.”|{დღეს ოთხი გაკვეთილი მაქვს.}|{მყავს}|Ders cansızdır, {მაქვს} kullanılır.
+
+@ 2|Dil Bilgisi|Yapabilirim — {შემიძლია}
+soz: შემიძლია = yapabilirim
+soz: შეგიძლია = yapabilirsin
+soz: შეუძლია = yapabilir
+soz: ცურვა = yüzme|foto/1f3ca
+soz: სიმღერა = şarkı söyleme, şarkı
+soz: ცეკვა = dans etme, dans|foto/1f483
+soz: კითხვა = okuma; soru
+soz: წერა = yazma|foto/270d
+orn: ცურვა შემიძლია. = Yüzebilirim.
+orn: ცეკვა შეგიძლია? = Dans edebilir misin?
+orn: ნინოს კარგად სიმღერა შეუძლია. = Nino iyi şarkı söyleyebilir.
+orn: ქართულად წერა შემიძლია! = Gürcüce yazabilirim!
+anlat: Yapılan iş “-me, -ma” gibi bir ad olarak söylenir: {ცურვა} yüzme, {წერა} yazma. Sonra {შემიძლია} gelir.
+anlat: Kişi bu kez fiilin içindedir: შე-{მ}-იძლია ben, შე-{გ}-იძლია sen. “O” için yapabilen kişiye {-ს} eklenir: {ნინოს}.
+[dene]
+sec|“Yüzebilirim.” hangisidir?|{ცურვა შემიძლია.}|{ცურვა შეგიძლია.};{ცურვა შეუძლია.};{ცურვა მიყვარს.}|İçindeki {მ} beni gösterir.
+dinle|{ცეკვა შეგიძლია?}|Dans edebilir misin?|Dans etmek ister misin?;Dans edebilirim.;Dans ediyor musun?|İçindeki {გ} seni gösterir.
+sirala|“Yazamam.”|{წერა არ შემიძლია.}|{შეგიძლია}|{არ} fiilden önce gelir.
+[test]
+sec|Boşluğa ne gelir? {ლუკას ცურვა ___.}|{შეუძლია}|{შემიძლია};{შეგიძლია};{მინდა}|Luka “o”dur.
+sec|{წერა} ne demektir?|yazma|okuma;yüzme;şarkı|{წერა} yazma, {კითხვა} okuma demektir.
+dinle|{კარგად სიმღერა შემიძლია.}|İyi şarkı söyleyebilirim.|İyi dans edebilirim.;Şarkı söyleyemem.;İyi şarkı söyleyebilir misin?|{სიმღერა} şarkı söyleme demektir.
+sirala|“Gürcüce okuyabilir misin?”|{ქართულად კითხვა შეგიძლია?}|{შემიძლია}|{ქართულად} Gürcüce olarak demektir.
+esle|Eşleştir.|{ცურვა}=yüzme;{ცეკვა}=dans;{კითხვა}=okuma;{წერა}=yazma||İş adları.
+
+@ 3|Dil Bilgisi|Otur, kalk, yaz! — Emir
+soz: მოდი! = Gel!
+soz: წადი! = Git!
+soz: დაჯექი! = Otur!
+soz: ადექი! = Kalk!
+soz: გახსენი! = Aç!
+soz: დახურე! = Kapat!
+soz: დაწერე! = Yaz!
+soz: წაიკითხე! = Oku!
+anlat: Birden çok kişiye ya da kibarca söylerken sona {-თ} eklenir: {დაწერე} yaz, {დაწერეთ} yazın.
+orn: გახსენით წიგნი! = Kitabı açın!
+orn: დახურე კარი, თუ შეიძლება. = Kapıyı kapat lütfen.
+anlat: “Yapma!” demek için {ნუ} kullanılır, arkasından şimdiki zaman gelir.
+orn: ნუ ლაპარაკობ! = Konuşma!
+orn: ნუ დარბიხარ! = Koşma!
+[dene]
+dinle|{დაჯექი!}|Otur!|Kalk!;Gel!;Aç!|{დაჯექი} otur demektir.
+sec|{გახსენი} sözcüğünün karşıtı hangisidir?|{დახურე}|{დაწერე};{წადი};{წაიკითხე}|Aç ve kapat.
+sec|Bütün sınıfa “Yazın!” demek için hangisi söylenir?|{დაწერეთ!}|{დაწერე!};{წერს!};{ვწერ!}|Çoğulda {-თ} eklenir.
+[test]
+sec|{მოდი აქ!} ne demektir?|Buraya gel!|Oraya git!;Buraya otur!;Burada kal!|{მოდი} gel, {აქ} burada, buraya.
+sec|“Konuşma!” hangisidir?|{ნუ ლაპარაკობ!}|{არა ლაპარაკი!};{ლაპარაკობ!};{არის ლაპარაკი!}|Yasaklarken {ნუ} kullanılır.
+dinle|{გახსენით წიგნი!}|Kitabı açın!|Kitabı kapatın!;Kitabı okuyun!;Kitabı alın!|{გახსენით} açın demektir.
+sirala|“Kapıyı kapat lütfen.”|{დახურე კარი, თუ შეიძლება.}|{გახსენი}|{დახურე} kapat demektir.
+esle|Eşleştir.|{ადექი}=kalk;{წადი}=git;{დაწერე}=yaz;{წაიკითხე}=oku||Dört emir.
+
+@ 4|Konuşma|Anlamadım, öğretmenim!
+soz: არ მესმის = anlamıyorum
+soz: გაიმეორეთ = tekrar edin
+soz: ნელა = yavaşça
+soz: როგორ იწერება? = Nasıl yazılır?
+kon: მასწავლებელი: ელენე, წაიკითხე, თუ შეიძლება. = Elene, okur musun lütfen?
+kon: ელენე: უკაცრავად, არ მესმის ეს სიტყვა. = Affedersiniz, bu sözcüğü anlamıyorum.
+kon: მასწავლებელი: „პეპელა“. = “Kelebek”.
+kon: ელენე: გაიმეორეთ, თუ შეიძლება. ნელა. = Tekrar edin lütfen. Yavaşça.
+kon: მასწავლებელი: პე-პე-ლა. = Ke-le-bek.
+kon: ელენე: ახლა მესმის! როგორ იწერება? = Şimdi anladım! Nasıl yazılır?
+kon: მასწავლებელი: მოდი დაფასთან და დაწერე! = Tahtaya gel ve yaz!
+soz: სიტყვა = sözcük
+soz: ახლა = şimdi
+[dene]
+dinle|{არ მესმის.}|Anlamıyorum.|Bilmek istiyorum.;Duymuyorum bile.;Yazamam.|Derste en çok işine yarayacak cümle.
+sec|Öğretmen çok hızlı konuştu. Ne dersin?|{გაიმეორეთ, თუ შეიძლება.}|{დახურეთ, თუ შეიძლება.};{დაჯექი!};{გილოცავ!}|“Tekrar edin lütfen.”
+sec|{სიტყვა} ne demektir?|sözcük|cümle;ders;harf|{სიტყვა} sözcük demektir.
+[test]
+sec|Elene hangi sözcüğü anlamadı?|{პეპელა}|{ბაყაყი};{დაფა};{წიგნი}|Kelebek demektir.
+sec|Öğretmen Eleneʼyi nereye çağırdı?|tahtaya|kapıya;bahçeye;sırasına|{მოდი დაფასთან}
+sirala|“Bu sözcük nasıl yazılır?”|{ეს სიტყვა როგორ იწერება?}|{მესმის}|{როგორ} nasıl demektir.
+dinle|{ნელა, თუ შეიძლება.}|Yavaşça lütfen.|Tekrar lütfen.;Sessizce lütfen.;Hızlı lütfen.|{ნელა} yavaşça demektir.
+sec|{ახლა მესმის!} ne demektir?|Şimdi anlıyorum!|Hâlâ anlamıyorum!;Şimdi yazıyorum!;Sonra anlarım!|{მესმის} anlıyorum demektir.
+
+@ 5|Sözcük|Birinci ders, ikinci ders
+resim: foto/1f4c6
+soz: პირველი = birinci
+soz: მეორე = ikinci
+soz: მესამე = üçüncü
+soz: მეოთხე = dördüncü
+soz: მეხუთე = beşinci
+anlat: “Birinci” dışında hepsi aynı kalıpla kurulur: başa {მე-}, sona {-ე}. {სამი} → {მესამე}, {ოთხი} → {მეოთხე}, {ათი} → {მეათე}.
+orn: პირველი გაკვეთილი მათემატიკაა. = Birinci ders matematik.
+orn: მეორე გაკვეთილი ისტორიაა. = İkinci ders tarih.
+orn: მე მეხუთე კლასში ვარ. = Ben beşinci sınıftayım.
+soz: შესვენება = teneffüs
+orn: მერე შესვენებაა! = Sonra teneffüs var!
+[dene]
+sec|{მესამე} hangi sayıdan gelir?|{სამი}|{ოთხი};{ხუთი};{ექვსი}|{მე-} + {სამ} + {-ე}
+dinle|{მეორე}|ikinci|birinci;dördüncü;iki|{ორი} iki, {მეორე} ikinci.
+sec|{რვა} (sekiz) sayısından “sekizinci” nasıl kurulur?|{მერვე}|{რვამე};{მერვა};{რვაე}|{მე-} + {რვ} + {-ე}
+[test]
+sec|{პირველი} ne demektir?|birinci|bir;ilkokul;ikinci|Kurala uymayan tek sıra sayısıdır.
+sec|“Dördüncü ders” hangisidir?|{მეოთხე გაკვეთილი}|{ოთხი გაკვეთილი};{მეორე გაკვეთილი};{გაკვეთილი ოთხე}|{ოთხი გაკვეთილი} “dört ders” demektir.
+dinle|{მეხუთე კლასი}|beşinci sınıf|beş sınıf;üçüncü sınıf;birinci sınıf|{ხუთი} beş, {მეხუთე} beşinci.
+sirala|“Birinci ders müziktir.”|{პირველი გაკვეთილი მუსიკა არის.}|{ერთი}|{პირველი} birinci demektir.
+sec|{შესვენება} ne zaman olur?|iki ders arasında|gece;derste;tatilde|Teneffüs demektir.
+
+@ 6|Okuma|Sabaʼnın okul günü
+resim: kesif/ok-bahce
+soz: ეძებს = arıyor
+soz: ზარი = zil|foto/1f514
+oku: საბა მეხუთე კლასშია. = Saba beşinci sınıfta.
+oku: პირველი გაკვეთილი ქართული ენაა. მასწავლებელი ამბობს: „გახსენით წიგნი!“ = Birinci ders Gürcüce. Öğretmen “Kitabı açın!” diyor.
+oku: საბა ჩანთაში ეძებს. იქ არ არის წიგნი. იქ კატაა! = Saba çantasında arıyor. Orada kitap yok. Orada kedi var!
+oku: მასწავლებელი კითხულობს: „კატას კითხვა შეუძლია?“ = Öğretmen soruyor: “Kedi okuyabiliyor mu?”
+oku: „არა, მაგრამ მოსმენა შეუძლია!“ – ამბობს საბა. = “Hayır ama dinleyebiliyor!” diyor Saba.
+oku: ყველა იცინის. კატა მაგიდაზე ზის და უსმენს. = Herkes gülüyor. Kedi masada oturuyor ve dinliyor.
+oku: მერე ზარი რეკავს. შესვენებაა! = Sonra zil çalıyor. Teneffüs!
+soz: კითხულობს = okuyor; soruyor
+soz: მოსმენა = dinleme
+soz: ზის = oturuyor
+soz: უსმენს = dinliyor
+soz: რეკავს = çalıyor (zil)
+anlat: {კითხულობს} hem “okuyor” hem “soruyor” demektir. {კითხვა} da hem “okuma” hem “soru”dur.
+kultur: Gürcistanʼda 14 Nisan Ana Dili Günüʼdür. O gün okullarda Gürcü dili ve alfabesi için etkinlikler yapılır.
+anlat: Şimdi sen yaz: En sevdiğin ders hangisi? Neyi yapabilirsin? İki cümle kur.
+[dene]
+sec|Saba kaçıncı sınıfta?|beşinci|üçüncü;birinci;dördüncü|{მეხუთე კლასშია.}
+sec|Çantada ne varmış?|kedi|kitap;elma;top|{იქ კატაა!}
+sec|Birinci ders hangisi?|Gürcüce|matematik;müzik;tarih|{ქართული ენა}
+[test]
+sec|Sabaʼya göre kedi ne yapabiliyor?|dinleyebiliyor|okuyabiliyor;yazabiliyor;yüzebiliyor|{მოსმენა შეუძლია!}
+sec|Kedi nerede oturuyor?|masada|çantada;sandalyede;pencerede|{კატა მაგიდაზე ზის.}
+sec|Zil çalınca ne oluyor?|teneffüs|ders;sınav;öğle yemeği|{შესვენებაა!}
+sec|Gürcistanʼda Ana Dili Günü ne zamandır?|14 Nisan|1 Ocak;5 Mayıs;23 Kasım|O gün alfabe ve dil kutlanır.
+sirala|“Kedi okuyamaz.”|{კატას კითხვა არ შეუძლია.}|{შემიძლია}|Yapabilen (ya da yapamayan) kişiye {-ს} gelir.
+
+@@ünite testi
+dinle|{მათემატიკა}|matematik|müzik;tarih;coğrafya|{მათემატიკა} matematik demektir.
+sec|Boşluğa ne gelir? {მე ცეკვა ___.}|{შემიძლია}|{შეგიძლია};{შეუძლია};{ვარ}|İçindeki {მ} beni gösterir.
+sec|“Kalk!” hangisidir?|{ადექი!}|{დაჯექი!};{წადი!};{დახურე!}|{ადექი} kalk, {დაჯექი} otur.
+sirala|“Kitabı aç lütfen.”|{გახსენი წიგნი, თუ შეიძლება.}|{დახურე}|{გახსენი} aç demektir.
+dinle|{გაიმეორეთ, თუ შეიძლება.}|Tekrar edin lütfen.|Yavaşça lütfen.;Yazın lütfen.;Oturun lütfen.|{გაიმეორეთ} tekrar edin demektir.
+sec|{მეექვსე} ne demektir?|altıncı|altı;on altı;altmış|{ექვსი} altı.
+sec|“Koşma!” hangi sözcükle başlar?|{ნუ}|{არ};{არა};{აი}|Yasaklarken {ნუ} kullanılır.
+sec|Bir sözcüğü anlamadın. Ne dersin?|{არ მესმის.}|{არ მშია.};{არ მინდა.};{არ მყავს.}|{მესმის} anlıyorum demektir.
+esle|Eşleştir.|{პირველი}=birinci;{მეორე}=ikinci;{მესამე}=üçüncü;{მეოთხე}=dördüncü||Sıra sayıları.
+yaz|“Ders” sözcüğünün çoğulu {გაკვეთილები}. Tekilini yaz.|{გაკვეთილი}||{-ები} yerine {-ი} gelir.
