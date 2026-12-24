@@ -1,0 +1,172 @@
+# ünite|A1|01|{გამარჯობა!}|Merhaba!
+
+@ 1|Konuşma|Selamlaşma
+resim: foto/1f44b
+anlat: Bu derste harfleri bilmeden, yalnız duyarak selamlaşmayı öğreneceksin. Her sözcüğü dinle ve yüksek sesle tekrar et.
+soz: გამარჯობა = merhaba|foto/1f44b
+anlat: {გამარჯობა} günün her saatinde söylenir. Tanıdık tanımadık herkese söyleyebilirsin.
+soz: ნახვამდის = hoşça kal, görüşürüz
+soz: მადლობა = teşekkürler
+soz: დიახ = evet (kibar)
+soz: კი = evet (günlük)
+soz: არა = hayır
+anlat: İki tane “evet” var. Büyüklerine ve yeni tanıştığın kişilere {დიახ}, arkadaşlarına {კი} de.
+kon: ნინო: გამარჯობა! = Merhaba!
+kon: ლუკა: გამარჯობა, ნინო! = Merhaba Nino!
+kon: ნინო: როგორ ხარ? = Nasılsın?
+kon: ლუკა: კარგად, მადლობა. = İyiyim, teşekkürler.
+kon: ნინო: ნახვამდის! = Görüşürüz!
+kon: ლუკა: ნახვამდის! = Görüşürüz!
+[dene]
+dinle|{გამარჯობა}|merhaba|teşekkürler;hayır;hoşça kal|{გამარჯობა} merhaba demektir.
+sec|Arkadaşından ayrılırken ne dersin?|{ნახვამდის}|{გამარჯობა};{არა};{კი}|{ნახვამდის} “görüşünceye kadar” anlamına gelir.
+sec|Sana su veren kişiye ne dersin?|{მადლობა}|{ნახვამდის};{არა};{გამარჯობა}|{მადლობა} teşekkür sözüdür.
+[test]
+dinle|{ნახვამდის}|hoşça kal|merhaba;evet;teşekkürler|{ნახვამდის} ayrılırken söylenir.
+dinle|{არა}|hayır|evet;merhaba;teşekkürler|{არა} hayır demektir.
+sec|Öğretmenine kibarca nasıl “evet” dersin?|{დიახ}|{არა};{მადლობა};{ნახვამდის}|{დიახ} kibar “evet”tir.
+sec|Biri {როგორ ხარ?} diye sorarsa ne yanıt verirsin?|{კარგად, მადლობა.}|{ნახვამდის!};{გამარჯობა!};{არა.}|Sana “Nasılsın?” diye sordu. “İyiyim, teşekkürler.” dersin.
+esle|Eşleştir.|{კი}=evet;{არა}=hayır;{მადლობა}=teşekkürler;{გამარჯობა}=merhaba||Dört sözcük de her gün kullanılır.
+
+@ 2|Harf ve Ses|İlk yedi harf
+anlat: Gürcü alfabesinde 33 harf vardır. Büyük harf yoktur. Her harf tek bir sesi gösterir, yani yazıldığı gibi okunur.
+harf: ა|a|
+harf: ნ|n|ანა = Ana (ad)
+harf: ი|i|ია = menekşe
+harf: ე|e|ენა = dil
+harf: მ|m|მამა = baba
+harf: ო|o|ნინო = Nino (ad)
+harf: უ|u|
+anlat: {ა ე ი ო უ} Gürcücenin bütün ünlüleridir. Türkçedeki ı, ö ve ü sesleri Gürcücede yoktur.
+soz: მამა = baba|foto/1f468
+soz: მე = ben
+soz: ენა = dil
+soz: ია = menekşe
+anlat: Dikkat et: {მამა} “anne” değil, “baba” demektir!
+[dene]
+dinle|{ა}|{ა}|{ე};{ო};{ი}|Bu harf a okunur.
+sec|{ნ} harfi nasıl okunur?|n|m;u;o|{ნ} harfi n, {მ} harfi m okunur.
+yaz|“Ben” sözcüğünü Gürcüce yaz.|{მე}||{მ} ve {ე} harflerini yan yana yaz.
+[test]
+dinle|{უ}|{უ}|{ო};{ი};{ე}|Bu harf u okunur.
+sec|{მამა} kimdir?|baba|anne;nine;dede|{მამა} baba demektir. Anneyi sonraki derste göreceksin.
+sec|Hangisi “menekşe” demektir?|{ია}|{ენა};{მე};{მამა}|{ია} yalnız iki ünlüden oluşur.
+sec|Gürcü alfabesinde hangisi yoktur?|büyük harfler|ünlüler;ünsüzler;sesler|Cümle başında ve adlarda da aynı harfler kullanılır.
+esle|Harfi okunuşuyla eşleştir.|{ე}=e;{ო}=o;{მ}=m;{ნ}=n||Her harf tek ses gösterir.
+
+@ 3|Harf ve Ses|Beş harf daha
+harf: დ|d|დედა = anne
+harf: ბ|b|ბაბუა = dede
+harf: ლ|l|ლომი = aslan
+harf: ს|s|სამი = üç
+harf: რ|r|ირემი = geyik
+soz: დედა = anne|foto/1f469
+soz: ბებია = nine|foto/1f475
+soz: ბაბუა = dede|foto/1f474
+soz: ლომი = aslan|foto/1f981
+soz: ლიმონი = limon|foto/1f34b
+soz: ბანანი = muz|foto/1f34c
+soz: მანდარინი = mandalina|foto/1f34a
+soz: მარილი = tuz|foto/1f9c2
+soz: სიმინდი = mısır|foto/1f33d
+soz: რადიო = radyo|foto/1f4fb
+anlat: Artık 12 harf biliyorsun ve bu sözcüklerin hepsini okuyabilirsin. {ლიმონი}, {ბანანი} ve {რადიო} sana tanıdık gelmiş olmalı.
+[dene]
+resim|foto/1f981|{ლომი}|{ლიმონი};{ირემი};{სამი}|Resimdeki {ლომი}, yani aslan.
+dinle|{ბებია}|nine|dede;anne;baba|{ბებია} nine, {ბაბუა} dede demektir.
+yaz|“Anne” sözcüğünü Gürcüce yaz.|{დედა}||{დ ე დ ა}
+[test]
+resim|foto/1f34b|{ლიმონი}|{ბანანი};{სიმინდი};{მარილი}|Limon {ლიმონი} diye yazılır.
+resim|foto/1f34c|{ბანანი}|{მანდარინი};{ლომი};{რადიო}|Muz {ბანანი} demektir.
+dinle|{მარილი}|tuz|mısır;mandalina;radyo|{მარილი} tuz demektir.
+sec|{დ} harfi nasıl okunur?|d|b;l;s|{დ} harfi {დედა} sözcüğünün ilk harfidir.
+esle|Eşleştir.|{დედა}=anne;{მამა}=baba;{ბებია}=nine;{ბაბუა}=dede||Aileden dört kişi.
+
+@ 4|Dil Bilgisi|Bu ne? — {ეს არის ...}
+anlat: Bir şeyi göstermek için {ეს} deriz: “bu”. {არის} ise “-dır” demektir.
+soz: ეს = bu
+soz: არის = -dır, bulunuyor
+soz: აი = işte
+soz: რა = ne
+soz: სად = nerede
+orn: ეს არის დედა. = Bu annedir.
+orn: ეს არის ლომი. = Bu aslandır.
+orn: რა არის ეს? = Bu ne?
+orn: ეს არის რადიო. = Bu radyodur.
+anlat: Türkçede “-dır” sözcüğe yapışır. Gürcücede {არის} ayrı yazılır.
+anlat: Gürcücede “o” derken kadın ve erkek ayrılmaz, Türkçedeki gibidir. Sözcüklerin de dişisi ve erkeği yoktur.
+orn: სად არის მამა? = Baba nerede?
+orn: აი, მამა! = İşte baba!
+[dene]
+sec|“Bu aslandır.” hangisidir?|{ეს არის ლომი.}|{რა არის ეს?};{სად არის ლომი?};{აი, ლომი!}|{ეს} bu, {არის} -dır demektir.
+sirala|“Bu annedir.”|{ეს არის დედა.}|{რა}|Bu dizilişi örnek al: {ეს} + {არის} + sözcük.
+sec|{რა არის ეს?} ne demektir?|Bu ne?|Bu kim?;Bu nerede?;Bu iyi mi?|{რა} ne demektir.
+[test]
+dinle|{სად არის მამა?}|Baba nerede?|Bu baba mı?;İşte baba!;Baba kim?|{სად} nerede demektir.
+sirala|“Bu limondur.”|{ეს არის ლიმონი.}|{სად}|{ეს} + {არის} + {ლიმონი}
+sec|Boşluğa ne gelir? {ეს ___ ბებია.}|{არის}|{სად};{აი};{რა}|“Bu ninedir.” demek için {არის} gerekir.
+sec|“İşte dede!” hangisidir?|{აი, ბაბუა!}|{სად არის ბაბუა?};{რა არის ეს?};{ეს არის ბებია.}|{აი} işte demektir.
+yaz|“Bu” sözcüğünü Gürcüce yaz.|{ეს}||{ე} ve {ს}
+
+@ 5|Dil Bilgisi|Hayır, değil — {არ არის}
+anlat: “Değil” demek için {არის} sözcüğünden önce {არ} getir.
+soz: არა = hayır
+soz: არ = değil, -me
+orn: ეს არ არის ლომი. = Bu aslan değildir.
+orn: არა, ეს არ არის ლიმონი. = Hayır, bu limon değildir.
+orn: ეს არის მანდარინი. = Bu mandalinadır.
+anlat: {არა} tek başına “hayır” demektir. {არ} ise tek başına kullanılmaz, arkasından bir fiil gelir.
+kon: ბებია: ეს ლიმონი არის? = Bu limon mu?
+kon: ნინო: არა, ეს არ არის ლიმონი. = Hayır, bu limon değil.
+kon: ბებია: რა არის ეს? = Bu ne?
+kon: ნინო: ეს არის ბანანი. = Bu muz.
+anlat: Soru sorarken sözcük eklemen gerekmez. Sesini yükseltmen ve soru işareti koyman yeter.
+[dene]
+sec|“Bu tuz değildir.” hangisidir?|{ეს არ არის მარილი.}|{ეს არის მარილი.};{სად არის მარილი?};{აი, მარილი!}|{არ} sözcüğü {არის} sözcüğünden önce gelir.
+sirala|“Bu radyo değildir.”|{ეს არ არის რადიო.}|{არა}|{ეს} + {არ} + {არის} + sözcük
+sec|Tek başına “hayır” hangisidir?|{არა}|{არ};{აი};{არის}|{არ} tek başına kullanılmaz.
+[test]
+resim|foto/1f34c|{ეს არ არის ლიმონი.}|{ეს არ არის ბანანი.};{ეს არის ლიმონი.};{ეს არის მარილი.}|Resimde muz var, yani limon değil.
+sec|Boşluğa ne gelir? {ეს ___ არის დედა.} (Bu anne değildir.)|{არ}|{არა};{აი};{რა}|Fiilden önce {არ} gelir.
+dinle|{არა, ეს არ არის ლომი.}|Hayır, bu aslan değildir.|Evet, bu aslandır.;Bu aslan nerede?;İşte aslan!|İki olumsuz sözcük duydun: {არა} ve {არ}.
+sirala|“Bu mandalina değildir.”|{ეს არ არის მანდარინი.}|{სად}|{არ} sözcüğünü {არის} sözcüğünden önce koy.
+yaz|“Hayır” sözcüğünü Gürcüce yaz.|{არა}||{ა რ ა}
+
+@ 6|Okuma|İlk okuma parçan
+anlat: Bu parçada yalnız bildiğin 12 harf var. Önce dinle, sonra kendin oku. Bilmediğin sözcüğe dokunursan anlamı altta görünür.
+soz: და = ve
+soz: ესენი = bunlar
+soz: არიან = -dırlar
+soz: დიდი = büyük
+oku: ეს არის ნინო. = Bu Ninoʼdur.
+oku: ეს არის დედა და ეს არის მამა. = Bu annedir ve bu babadır.
+oku: ესენი არიან ბებია და ბაბუა. = Bunlar nine ve dededir.
+oku: სად არის ლომი? = Aslan nerede?
+oku: აი, დიდი ლომი! = İşte büyük aslan!
+oku: ლომი და ირემი ... არა, ეს არ არის ირემი! = Aslan ve geyik... Hayır, bu geyik değil!
+oku: რა არის ეს? = Bu ne?
+oku: ეს ბაბუა არის! = Bu dede!
+anlat: {და} iki anlama gelir: “ve” ile “kız kardeş”. Hangisi olduğunu cümleden anlarsın.
+kultur: {გამარჯობა} sözcüğü “zafer” anlamındaki {გამარჯვება} sözcüğüyle aynı kökten gelir. Gürcüler selam verirken aslında birbirine zafer diler.
+[dene]
+sec|Parçadaki kızın adı nedir?|{ნინო}|{ანა};{ბებია};{ირემი}|İlk cümle: {ეს არის ნინო.}
+sec|{ესენი არიან ...} ne demektir?|Bunlar ...|Bu ... değildir;Nerede ...;İşte ...|Birden çok kişi için {ესენი არიან} denir.
+sirala|“Anne ve baba”|{დედა და მამა}|{არ}|İki sözcüğü {და} birleştirir.
+[test]
+sec|Parçada aslan nasıldır?|büyük|küçük;yaşlı;hasta|{დიდი ლომი} büyük aslan demektir.
+sec|Sonunda “geyik” sanılan kimmiş?|dede|baba;nine;anne|{ეს ბაბუა არის!}
+sec|Boşluğa ne gelir? {ბებია ___ ბაბუა} (nine ve dede)|{და}|{არ};{ეს};{რა}|{და} ve demektir.
+dinle|{ესენი არიან დედა და მამა.}|Bunlar anne ve babadır.|Bunlar nine ve dededir.;Anne ve baba nerede?;Bu anne değildir.|{ესენი} bunlar demektir.
+sec|{გამარჯობა} hangi anlamdaki sözcükle ilgilidir?|zafer|yemek;deniz;uyku|{გამარჯვება} zafer demektir.
+
+@@ünite testi
+dinle|{მადლობა}|teşekkürler|merhaba;hoşça kal;evet|{მადლობა} teşekkür sözüdür.
+sec|{მამა} ne demektir?|baba|anne;dede;nine|Türkçedeki “mama”ya benzese de baba demektir.
+resim|foto/1f33d|{სიმინდი}|{მარილი};{ლიმონი};{მანდარინი}|Mısır {სიმინდი} demektir.
+esle|Harfi okunuşuyla eşleştir.|{ბ}=b;{ლ}=l;{ს}=s;{რ}=r||Üçüncü derste öğrendiğin harfler.
+yaz|“Baba” sözcüğünü Gürcüce yaz.|{მამა}||{მ ა მ ა}
+sirala|“Bu aslan değildir.”|{ეს არ არის ლომი.}|{არა}|{არ} sözcüğü {არის} sözcüğünden önce gelir.
+sec|“Nine nerede?” hangisidir?|{სად არის ბებია?}|{რა არის ეს?};{აი, ბებია!};{ეს არის ბებია.}|{სად} nerede demektir.
+dinle|{ეს არის მანდარინი.}|Bu mandalinadır.|Bu limondur.;Bu muzdur.;Bu mısırdır.|{მანდარინი} mandalina demektir.
+sec|Gürcücede kaç ünlü vardır?|beş|üç;sekiz;otuz üç|{ა ე ი ო უ}
+sec|Büyüklerine kibarca “evet” derken hangisini söylersin?|{დიახ}|{არა};{აი};{და}|Arkadaşlar arasında {კი} de olur.
