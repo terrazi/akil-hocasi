@@ -1,0 +1,157 @@
+# ünite|A1|04|{My family}|Ailem
+
+@ 1|Sözcük|Aile bireyleri
+resim: foto/1f468-200d-1f469-200d-1f467-200d-1f466
+soz: family = aile
+soz: mother = anne|foto/1f469
+soz: father = baba|foto/1f468
+soz: sister = kız kardeş, abla
+soz: brother = erkek kardeş, ağabey
+soz: grandmother = nine|foto/1f475
+soz: grandfather = dede|foto/1f474
+soz: baby = bebek|foto/1f476
+soz: aunt = hala, teyze, yenge
+soz: uncle = amca, dayı, enişte
+soz: cousin = kuzen
+anlat: Günlük konuşmada {mum} (anneciğim), {dad} (babacığım), {grandma} ve {grandpa} denir.
+kultur: İngilizcede “abla” ve “ağabey” için ayrı sözcük yoktur. Büyükse {big sister} ya da {big brother} denir. Teyze ile hala da tek sözcüktür: {aunt}.
+[dene]
+resim|foto/1f474|{grandfather}|{grandmother};{father};{uncle}|Dede {grandfather} demektir.
+dinle|{sister}|kız kardeş|erkek kardeş;kuzen;teyze|{Sister} kız kardeş ya da abladır.
+sec|Babanın erkek kardeşi İngilizcede nedir?|{uncle}|{aunt};{cousin};{brother}|Amca ve dayı için aynı sözcük kullanılır.
+[test]
+resim|foto/1f476|{baby}|{brother};{father};{cousin}|Bebek {baby} demektir.
+dinle|{aunt}|hala, teyze|amca, dayı;nine;kuzen|{Aunt} hem hala hem teyzedir.
+sec|“Ağabey” nasıl söylenir?|{big brother}|{big sister};{grandfather};{old uncle}|{Big} büyük demektir.
+sec|{Dad} kimdir?|baba|anne;dede;amca|{Father} sözcüğünün günlük biçimidir.
+esle|Eşleştir.|{mother}=anne;{brother}=erkek kardeş;{grandmother}=nine;{cousin}=kuzen||Aile sözcükleri.
+
+@ 2|Dil Bilgisi|{my, your, his, her}
+soz: my = benim
+soz: your = senin, sizin
+soz: his = onun (erkek)
+soz: her = onun (kadın)
+soz: its = onun (hayvan, eşya)
+orn: This is my mother. = Bu benim annem.
+orn: Is this your brother? = Bu senin erkek kardeşin mi?
+orn: Tom is here. His sister is at school. = Tom burada. Kız kardeşi okulda.
+orn: Emma is here. Her brother is at home. = Emma burada. Erkek kardeşi evde.
+anlat: Türkçede “annem” derken sona ek gelir. İngilizcede sözcük değişmez, önüne {my} gelir.
+anlat: {His} ya da {her} seçerken sahibine bak! Tomʼun kız kardeşi {his sister} olur, çünkü sahibi Tomʼdur.
+[dene]
+sec|Tomʼun annesi hangisidir?|{his mother}|{her mother};{he mother};{my mother}|Sahibi erkek olduğu için {his} gelir.
+sec|Boşluğa ne gelir? {I'm Elif. This is ___ family.}|{my}|{I};{his};{me}|“Benim ailem” {my family} demektir.
+sirala|“Bu senin kız kardeşin mi?”|{Is this your sister?}|{you}|{Your} senin demektir.
+[test]
+sec|Emmaʼnın babası hangisidir?|{her father}|{his father};{she father};{its father}|Sahibi kız olduğu için {her} gelir.
+sec|Boşluğa ne gelir? {He's my friend. ___ name is Jack.}|{His}|{Her};{He};{My}|Erkek için {his} kullanılır.
+dinle|{Her brother is ten.}|Onun erkek kardeşi on yaşında. (kız)|Onun kız kardeşi on yaşında.;Benim erkek kardeşim on yaşında.;O on yaşında.|{Her} kızlar ve kadınlar içindir.
+sirala|“Onun adı Emma.”|{Her name is Emma.}|{She}|{Her name} onun adı demektir.
+sec|Kedinin adını söylerken hangisi doğrudur?|{Its name is Pamuk.}|{It name is Pamuk.};{It's name is Pamuk.};{Is name Pamuk.}|{Its} onun demektir, kesme işareti almaz.
+
+@ 3|Dil Bilgisi|{Tom's sister} — sahiplik
+anlat: “Tomʼun kız kardeşi” derken ada {'s} eklenir: {Tom's sister}.
+orn: Tom's bag = Tomʼun çantası
+orn: my mother's name = annemin adı
+orn: Emma's cat is black. = Emmaʼnın kedisi siyah.
+anlat: Türkçede iki ek vardır: Tomʼun (1) çantası (2). İngilizcede yalnız sahibine ek gelir.
+anlat: Karıştırma! {Tom's bag} “Tomʼun çantası”, {Tom's here} ise “Tom burada” demektir. İkincisi {Tom is} kısaltmasıdır.
+soz: whose = kimin
+orn: Whose book is it? It's Jack's. = Bu kitap kimin? Jackʼin.
+[dene]
+sec|“Emmaʼnın kitabı” hangisidir?|{Emma's book}|{Emma book};{book Emma's};{Emmas book's}|Sahibine {'s} eklenir.
+sec|{Tom's here.} cümlesinde {'s} nedir?|{is}|{his};{has got};{was}|“Tom burada.” demektir.
+sirala|“Jackʼin ablası”|{Jack's big sister}|{his}|Önce sahibi, sonra sahip olunan gelir.
+[test]
+sec|“babamın adı” hangisidir?|{my father's name}|{my father name};{my name father's};{father's my name}|{Father} sözcüğüne {'s} eklenir.
+dinle|{Whose bag is it?}|Bu çanta kimin?|Bu çanta nerede?;Bu çanta ne renk?;Bu bir çanta mı?|{Whose} kimin demektir.
+sirala|“Tomʼun kedisi beyaz.”|{Tom's cat is white.}|{his}|{Tom's cat} Tomʼun kedisi demektir.
+sec|{Whose book is it?} sorusunun yanıtı hangisidir?|{It's Emma's.}|{She's Emma.};{It's a book.};{It's blue.}|Kitabın sahibi soruluyor.
+sec|{My aunt's son} kimdir?|teyzemin (halamın) oğlu|oğlumun teyzesi;teyzemin kızı;kardeşimin oğlu|{Son} oğul demektir. Yani kuzenin!
+
+@ 4|Dil Bilgisi|{our, their}
+soz: our = bizim
+soz: their = onların
+soz: home = ev, yuva
+soz: son = oğul
+soz: daughter = kız evlat
+orn: This is our home. = Bu bizim evimiz.
+orn: Their father is a pilot. = Onların babası pilot.
+orn: Mr Brown's daughter is a doctor. = Bay Brownʼın kızı doktor.
+anlat: Hepsi bir arada: {I – my, you – your, he – his, she – her, it – its, we – our, they – their}.
+anlat: {Their} ile {they're} aynı duyulur ama anlamları farklıdır: “onların” ve “onlar ...dır”.
+[dene]
+sec|Boşluğa ne gelir? {We love ___ grandma.}|{our}|{we};{us};{their}|“Bizim ninemiz” {our grandma} demektir.
+sec|Boşluğa ne gelir? {They are my cousins. ___ house is big.}|{Their}|{They};{They're};{Our}|“Onların evi” {their house} demektir.
+dinle|{daughter}|kız evlat|oğul;kız kardeş;teyze|{Gh} okunmaz.
+[test]
+esle|Eşleştir.|{I}={my};{we}={our};{they}={their};{she}={her}||Kişi ve sahiplik sözcükleri.
+sirala|“Bu bizim köpeğimiz.”|{This is our dog.}|{we}|{Our} bizim demektir.
+sec|Hangisi doğrudur?|{Their mother is a teacher.}|{They mother is a teacher.};{They're mother is a teacher.};{Them mother is a teacher.}|{Their} onların demektir.
+dinle|{Our house is small.}|Evimiz küçük.|Evimiz büyük.;Onların evi küçük.;Evim küçük.|{Our} bizim, {small} küçük demektir.
+sec|{Son} kimdir?|oğul|baba;kız evlat;dede|{Son} oğul, {daughter} kız evlat demektir.
+
+@ 5|Konuşma|Bu fotoğrafta kim var?
+resim: foto/1f468-200d-1f469-200d-1f467-200d-1f466
+soz: photo = fotoğraf
+soz: tall = uzun boylu
+soz: short = kısa
+soz: young = genç
+soz: old = yaşlı, eski
+soz: funny = komik
+kon: Emma: Is this your family? = Bu senin ailen mi?
+kon: Jack: Yes, it is. This is my mum, and this is my dad. = Evet. Bu annem, bu da babam.
+kon: Emma: He's very tall! Who's this girl? = Çok uzun boylu! Bu kız kim?
+kon: Jack: That's my sister, Lucy. She's six. = O kız kardeşim Lucy. Altı yaşında.
+kon: Emma: And this old man? = Ya bu yaşlı adam?
+kon: Jack: That's not a man. That's our cat in grandpa's hat! = O adam değil. O dedemin şapkasını takmış kedimiz!
+anlat: Sıfat İngilizcede hiç değişmez: {a tall boy}, {tall girls}. Çoğul eki almaz.
+[dene]
+sec|{Tall} sözcüğünün karşıtı hangisidir?|{short}|{old};{funny};{young}|{Tall} uzun, {short} kısa demektir.
+dinle|{Who's this girl?}|Bu kız kim?|Bu kız nerede?;Bu kız kaç yaşında?;Bu kimin kızı?|{Who's} = {who is}
+sec|“uzun boylu kızlar” hangisidir?|{tall girls}|{talls girls};{girls tall};{tall girl}|Sıfat çoğul eki almaz.
+[test]
+sec|Fotoğraftaki “yaşlı adam” aslında kimmiş?|kedi|dede;baba;amca|{That's our cat in grandpa's hat!}
+sec|{Young} sözcüğünün karşıtı hangisidir?|{old}|{short};{tall};{small}|{Young} genç, {old} yaşlı demektir.
+sirala|“O çok komik.” (kız)|{She is very funny.}|{her}|{Very} çok demektir.
+dinle|{My dad is tall.}|Babam uzun boylu.|Babam yaşlı.;Dedem uzun boylu.;Babam kısa boylu.|{Tall} uzun boylu demektir.
+sec|Lucy kaç yaşında?|altı|yedi;on;on altı|{She's six.}
+
+@ 6|Okuma|{My family tree} — Soy ağacım
+resim: foto/1f333
+soz: family tree = soy ağacı
+soz: married = evli
+soz: twins = ikizler
+soz: near = yakında
+oku: This is my family tree. = Bu benim soy ağacım.
+oku: My grandparents are Mary and George. = Büyükannem ve büyükbabam Mary ile George.
+oku: They have two children: my mum, Anna, and my uncle, Ben. = İki çocukları var: annem Anna ve dayım Ben.
+oku: My mum and dad have three children. = Annemle babamın üç çocuğu var.
+oku: I'm Lucy, and Jack and Sam are my brothers. They're twins! = Ben Lucy. Jack ve Sam erkek kardeşlerim. Onlar ikiz!
+oku: Uncle Ben is married. His wife is Aunt Sue. = Ben Dayı evli. Karısı Sue Yenge.
+oku: Their daughter is my cousin, Kate. = Onların kızı kuzenim Kate.
+oku: Our house is near their house, so we play every day. = Evimiz onların evine yakın, bu yüzden her gün oynarız.
+soz: wife = karı, eş
+anlat: Şimdi sen yaz: Ailenden üç kişiyi {This is my ...} diye tanıt.
+[dene]
+sec|Ben, Lucyʼnin nesi?|dayısı|babası;dedesi;kuzeni|{my uncle, Ben}
+sec|{Twins} ne demektir?|ikizler|kuzenler;arkadaşlar;kardeşler|Jack ve Sam ikizdir.
+sec|Kateʼin annesi kim?|{Sue}|{Anna};{Mary};{Lucy}|Kate, Ben ile Sueʼnun kızı.
+[test]
+sec|Lucyʼnin annesinin adı nedir?|{Anna}|{Sue};{Mary};{Kate}|{my mum, Anna}
+sec|Lucyʼnin kaç erkek kardeşi var?|iki|bir;üç;dört|Jack ve Sam.
+sec|Mary, Kateʼin nesi?|ninesi|annesi;teyzesi;kuzeni|Mary, Benʼin annesidir. Ben de Kateʼin babası.
+sirala|“Kate benim kuzenim.”|{Kate is my cousin.}|{our}|{My cousin} kuzenim demektir.
+sec|Neden her gün birlikte oynuyorlar?|Evleri yakın.|Aynı evde oturuyorlar.;Aynı sınıftalar.;İkizler.|{Our house is near their house.}
+
+@@ünite testi
+dinle|{grandmother}|nine|anne;dede;teyze|{Grandmother} nine demektir.
+sec|Jackʼin kız kardeşi hangisidir?|{Jack's sister}|{Jack sister};{sister's Jack};{Jack is sister}|Sahibine {'s} eklenir.
+sec|Boşluğa ne gelir? {Emma is my friend. ___ mum is a doctor.}|{Her}|{His};{She};{My}|Emma kız olduğu için {her} gelir.
+sirala|“Bu bizim ailemiz.”|{This is our family.}|{their}|{Our} bizim demektir.
+resim|foto/1f475|{grandmother}|{grandfather};{baby};{father}|Nine {grandmother} demektir.
+sec|{Whose cat is it?} neyi sorar?|kedinin sahibini|kedinin rengini;kedinin yerini;kedinin adını|{Whose} kimin demektir.
+sec|“Onların babası” hangisidir?|{their father}|{they father};{they're father};{his father}|{Their} onların demektir.
+dinle|{My uncle is young.}|Amcam (dayım) genç.|Teyzem genç.;Amcam yaşlı.;Amcam uzun boylu.|{Young} genç demektir.
+esle|Eşleştir.|{tall}=uzun boylu;{short}=kısa;{old}=yaşlı;{funny}=komik||Kişileri anlatan sıfatlar.
+yaz|“Aile” sözcüğünü İngilizce yaz.|{family}||{f a m i l y}

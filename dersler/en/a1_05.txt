@@ -1,0 +1,160 @@
+# ünite|A1|05|{My things}|Eşyalarım
+
+@ 1|Sözcük|Çantamda ne var?
+soz: phone = telefon|foto/1f4f1
+soz: key = anahtar|foto/1f511
+soz: glasses = gözlük|foto/1f453
+soz: notebook = defter|foto/1f4d3
+soz: scissors = makas|foto/2702
+soz: ruler = cetvel|foto/1f4cf
+soz: hat = şapka|foto/1f3a9
+soz: camera = fotoğraf makinesi|foto/1f4f7
+soz: ball = top|foto/26bd
+soz: box = kutu|foto/1f4e6
+anlat: {Glasses} ve {scissors} iki parçalı eşyalardır, bu yüzden hep çoğul kullanılır: {My glasses are here.} Gözlüğüm burada.
+orn: What's in your bag? = Çantanda ne var?
+orn: My keys and my phone. = Anahtarlarım ve telefonum.
+[dene]
+resim|foto/1f511|{key}|{ruler};{box};{hat}|Anahtar {key} demektir.
+dinle|{glasses}|gözlük|makas;kutu;defter|{Glasses} hep çoğuldur.
+sec|Çizgi çizerken hangisini kullanırsın?|{ruler}|{camera};{hat};{ball}|{Ruler} cetvel demektir.
+[test]
+resim|foto/2702|{scissors}|{glasses};{key};{ruler}|Makas {scissors} demektir.
+resim|foto/1f4f7|{camera}|{phone};{box};{notebook}|Fotoğraf makinesi {camera} demektir.
+dinle|{box}|kutu|top;şapka;anahtar|{Box} kutu demektir.
+sec|Boşluğa ne gelir? {My glasses ___ on the desk.}|{are}|{is};{am};{a}|{Glasses} çoğul olduğu için {are} gelir.
+yaz|“Anahtar” sözcüğünü İngilizce yaz.|{key}||{k e y}
+
+@ 2|Dil Bilgisi|Çoğul
+anlat: Çoğu sözcüğe {-s} eklenir: {book – books, key – keys}.
+anlat: {-s, -x, -ch, -sh} ile bitenlere {-es} eklenir: {box – boxes, watch – watches}.
+anlat: Ünsüz + {y} ile bitenlerde {y} düşer, {-ies} gelir: {baby – babies, family – families}.
+anlat: Bazıları kurala uymaz, ezberlemek gerekir:
+soz: man, men = adam, adamlar
+soz: woman, women = kadın, kadınlar
+soz: child, children = çocuk, çocuklar
+soz: foot, feet = ayak, ayaklar|foto/1f9b6
+soz: tooth, teeth = diş, dişler|foto/1f9b7
+soz: mouse, mice = fare, fareler
+orn: Two boxes and three keys. = İki kutu ve üç anahtar.
+[dene]
+sec|{box} sözcüğünün çoğulu hangisidir?|{boxes}|{boxs};{boxies};{box}|{-x} ile bitenlere {-es} eklenir.
+sec|{child} sözcüğünün çoğulu hangisidir?|{children}|{childs};{childes};{childrens}|Kurala uymaz, ezberle.
+dinle|{women}|kadınlar|kadın;adamlar;çocuklar|{Women} “vimin” gibi, dudak yuvarlayarak söylenir.
+[test]
+sec|{baby} sözcüğünün çoğulu hangisidir?|{babies}|{babys};{babyes};{baby}|{y} düşer, {-ies} gelir.
+sec|{tooth} sözcüğünün çoğulu hangisidir?|{teeth}|{tooths};{toothes};{teeths}|Kurala uymaz.
+sec|{watch} sözcüğünün çoğulu hangisidir?|{watches}|{watchs};{watchies};{watch}|{-ch} ile bitenlere {-es} eklenir.
+dinle|{three men}|üç adam|üç kadın;üç çocuk;bir adam|{Men}, {man} sözcüğünün çoğuludur.
+esle|Eşleştir.|{man}={men};{foot}={feet};{mouse}={mice};{key}={keys}||Tekil ve çoğul.
+
+@ 3|Dil Bilgisi|{this, that, these, those}
+soz: this = bu
+soz: that = şu, o
+soz: these = bunlar, bu ...lar
+soz: those = şunlar, şu ...lar
+soz: here = burada
+soz: there = orada
+orn: This is my pen. = Bu benim kalemim. (elimde)
+orn: That is your pen. = Şu senin kalemin. (uzakta)
+orn: These are my keys. = Bunlar benim anahtarlarım.
+orn: Those are Tom's shoes. = Şunlar Tomʼun ayakkabıları.
+anlat: Yakındaysa {this} (tek) ya da {these} (çok), uzaktaysa {that} (tek) ya da {those} (çok) denir.
+soz: shoes = ayakkabı|foto/1f45f
+soz: pen = tükenmez kalem|foto/1f58b
+[dene]
+sec|Elinde iki anahtar var. Ne dersin?|{These are my keys.}|{This is my keys.};{That is my key.};{Those are my key.}|Yakın ve çoğul: {these}.
+sec|Uzaktaki bir evi gösteriyorsun. Ne dersin?|{That is my house.}|{This is my house.};{These are my house.};{Those is my house.}|Uzak ve tekil: {that}.
+dinle|{Those are my shoes.}|Şunlar benim ayakkabılarım.|Bu benim ayakkabım.;Bunlar benim ayakkabılarım.;Ayakkabılarım nerede?|{Those} uzaktaki çok şey içindir.
+[test]
+sec|Boşluğa ne gelir? {___ is my brother.} (yanında duruyor)|{This}|{These};{Those};{They}|Yakın ve tekil.
+sec|Boşluğa ne gelir? {___ are my books.} (uzakta)|{Those}|{That};{This};{These is}|Uzak ve çoğul.
+dinle|{These}|bunlar|bu;şunlar;şu|{This} kısa, {these} uzun “i” ile söylenir.
+sirala|“Bunlar senin gözlüğün mü?”|{Are these your glasses?}|{this}|{Glasses} çoğuldur.
+sec|{That} sözcüğünün çoğulu hangisidir?|{those}|{these};{thats};{this}|{this – these, that – those}
+
+@ 4|Sözcük|Renkler
+soz: colour = renk|foto/1f3a8
+soz: red = kırmızı|foto/1f534
+soz: blue = mavi|foto/1f535
+soz: yellow = sarı|foto/1f7e1
+soz: green = yeşil|foto/1f7e2
+soz: black = siyah|foto/26ab
+soz: white = beyaz|foto/26aa
+soz: orange = turuncu; portakal|foto/1f7e0
+soz: brown = kahverengi|foto/1f7eb
+orn: What colour is your bag? = Çantan ne renk?
+orn: It's blue and white. = Mavi ve beyaz.
+orn: I have a red hat. = Kırmızı bir şapkam var.
+anlat: Renk, eşyadan önce gelir ve değişmez: {two red hats}, iki kırmızı şapka.
+kultur: Bu sözcük İngiltereʼde {colour}, Amerikaʼda {color} diye yazılır. İki yazılış da doğrudur ama bir yazıda hep aynısını kullan.
+[dene]
+resim|foto/1f7e1|{yellow}|{green};{orange};{white}|Sarı {yellow} demektir.
+sirala|“Çantan ne renk?”|{What colour is your bag?}|{are}|{What colour} ne renk demektir.
+sec|“iki yeşil kutu” hangisidir?|{two green boxes}|{two greens boxes};{two boxes green};{green two boxes}|Renk çoğul eki almaz ve eşyadan önce gelir.
+[test]
+resim|foto/1f7eb|{brown}|{black};{orange};{red}|Kahverengi {brown} demektir.
+dinle|{white}|beyaz|siyah;sarı;mavi|{White} beyaz demektir.
+sec|{Red} + {yellow} karışınca hangi renk olur?|{orange}|{green};{brown};{blue}|Kırmızı ve sarı turuncu olur.
+sec|{What colour is it?} sorusunun yanıtı hangisidir?|{It's green.}|{It's a hat.};{It's Tom's.};{It's here.}|Rengini sordu.
+esle|Eşleştir.|{red}=kırmızı;{blue}=mavi;{black}=siyah;{green}=yeşil||Dört renk.
+
+@ 5|Harf ve Ses|Çoğul eki nasıl okunur?
+anlat: Çoğul eki hep {s} harfidir ama üç ayrı biçimde okunur.
+anlat: 1) {p, t, k, f} seslerinden sonra “s” okunur: {books, hats, cups}.
+anlat: 2) Öbür seslerin çoğundan sonra “z” okunur: {keys, pens, balls}.
+anlat: 3) “s, z, ş, ç, c” seslerinden sonra ayrı bir hece olur ve “iz” okunur: {boxes, watches, buses}.
+soz: cup = fincan
+soz: bus = otobüs|foto/1f68c
+orn: Six books, seven keys, eight boxes. = Altı kitap, yedi anahtar, sekiz kutu.
+anlat: Türkçe konuşanlar çoğu zaman hepsini “s” okur. Boğazına dokun: “z” derken titreşim hissedersin.
+[dene]
+dinle|{boxes}|kutular|kutu;kitaplar;anahtarlar|Ek ayrı bir hece olur.
+sec|{keys} sözcüğünün sonu nasıl okunur?|z|s;iz;okunmaz|Ünlü sesten sonra “z” okunur.
+sec|{hats} sözcüğünün sonu nasıl okunur?|s|z;iz;ş|“t” sesinden sonra “s” okunur.
+[test]
+sec|Hangisinin sonu “iz” diye okunur?|{watches}|{pens};{books};{keys}|“ç” sesinden sonra ek ayrı hece olur.
+sec|Hangisinin sonu “s” diye okunur?|{cups}|{balls};{boxes};{pens}|“p” sesinden sonra “s” okunur.
+sec|Hangisinin sonu “z” diye okunur?|{pens}|{books};{hats};{buses}|“n” sesinden sonra “z” okunur.
+dinle|{buses}|otobüsler|otobüs;kutular;fincanlar|{Bus} + {-es}
+sec|{buses} kaç hecedir?|iki|bir;üç;dört|{Bus} bir hece, ek bir hece.
+
+@ 6|Okuma|{Lost and found} — Kayıp eşya
+resim: kesif/ok-koridor
+soz: lost = kayıp
+soz: found = bulunmuş
+soz: office = büro, ofis
+soz: maybe = belki
+kon: Woman: Good morning. Can I help you? = Günaydın. Yardım edebilir miyim?
+kon: Tom: Yes, please. My bag is lost. = Evet, lütfen. Çantam kayıp.
+kon: Woman: What colour is it? = Ne renk?
+kon: Tom: It's green, and it's very big. = Yeşil ve çok büyük.
+kon: Woman: What's in it? = İçinde ne var?
+kon: Tom: Two notebooks, my keys and an apple. = İki defter, anahtarlarım ve bir elma.
+kon: Woman: Is this your bag? = Bu senin çantan mı?
+kon: Tom: No, that's a small bag. Oh, what's that on the chair? = Hayır, o küçük bir çanta. Aa, sandalyedeki ne?
+kon: Woman: It's a green bag, but there isn't an apple in it. = Yeşil bir çanta ama içinde elma yok.
+kon: Tom: Hmm. Whose dog is this? = Hımm. Bu köpek kimin?
+anlat: Şimdi sen yaz: Kaybettiğin bir eşyayı iki cümleyle anlat. Rengini ve büyüklüğünü söyle.
+[dene]
+sec|Tomʼun çantası ne renk?|yeşil|mavi;kırmızı;siyah|{It's green.}
+sec|Çantada kaç defter var?|iki|bir;üç;dört|{two notebooks}
+sec|{My bag is lost.} ne demektir?|Çantam kayıp.|Çantam yeni.;Çantam büyük.;Çantam burada.|{Lost} kayıp demektir.
+[test]
+sec|Yeşil çanta nerede duruyordu?|sandalyede|masada;yerde;sokakta|{on the chair}
+sec|Çantada ne eksik?|elma|anahtarlar;defterler;telefon|{There isn't an apple in it.}
+sec|Elmayı büyük olasılıkla kim yedi?|köpek|Tom;kadın;kedi|Tom bu yüzden {Whose dog is this?} diye sordu.
+sirala|“Bu senin çantan mı?”|{Is this your bag?}|{these}|Tekil ve yakın: {this}.
+dinle|{What's in it?}|İçinde ne var?|Ne renk?;Nerede?;Kimin?|{In it} onun içinde demektir.
+
+@@ünite testi
+resim|foto/1f453|{glasses}|{scissors};{camera};{ruler}|Gözlük {glasses} demektir.
+sec|{family} sözcüğünün çoğulu hangisidir?|{families}|{familys};{familyes};{family}|{y} düşer, {-ies} gelir.
+sec|Boşluğa ne gelir? {___ are my pens.} (elimde)|{These}|{This};{That};{Those is}|Yakın ve çoğul.
+dinle|{children}|çocuklar|çocuk;adamlar;ayaklar|{Child} sözcüğünün çoğuludur.
+sirala|“Şu kırmızı bir şapka.”|{That is a red hat.}|{those}|Uzak ve tekil.
+resim|foto/26aa|{white}|{black};{yellow};{blue}|Beyaz {white} demektir.
+sec|{What colour is your bag?} sorusunun yanıtı hangisidir?|{It's black.}|{It's a bag.};{It's on the desk.};{It's Emma's.}|Rengini sordu.
+sec|{bus} sözcüğünün çoğulu hangisidir?|{buses}|{buss};{busies};{bus}|{-s} ile bitenlere {-es} eklenir.
+esle|Eşleştir.|{this}=bu;{that}=şu;{these}=bunlar;{those}=şunlar||Yakın ve uzak, tek ve çok.
+yaz|“Mavi” sözcüğünü İngilizce yaz.|{blue}||{b l u e}

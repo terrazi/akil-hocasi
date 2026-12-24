@@ -1,0 +1,168 @@
+# ünite|A1|04|{ერთი, ორი, სამი}|Bir, iki, üç
+
+@ 1|Harf ve Ses|{ჩ}, {ც}, {ძ}
+harf: ჩ|ç (nefesli)|ჩაი = çay
+harf: ც|ts (nefesli)|ცა = gökyüzü
+harf: ძ|dz|ძმა = erkek kardeş
+soz: ჩაი = çay|foto/1f375
+soz: ჩანთა = çanta|foto/1f392
+soz: ცხენი = at|foto/1f434
+soz: ცხვირი = burun|foto/1f443
+soz: ძროხა = inek|foto/1f404
+soz: ძმა = erkek kardeş
+soz: და = kız kardeş
+anlat: {ც} tek harftir ama Türkçedeki “t” ve “s” bitişik söylenmiş gibi duyulur. “Tsunami” derken çıkan sesi düşün.
+anlat: {ძ} de “d” ve “z” bitişik gibidir. İkisini de araya ünlü koymadan söyle.
+[dene]
+resim|foto/1f434|{ცხენი}|{ძროხა};{ცხვირი};{ჩანთა}|At {ცხენი} demektir.
+sec|{ც} harfi nasıl okunur?|ts|dz;ç;s|“Tsunami” sözcüğünün başındaki ses gibidir.
+yaz|“Çay” sözcüğünü Gürcüce yaz.|{ჩაი}||{ჩ ა ი}
+[test]
+resim|foto/1f404|{ძროხა}|{ცხენი};{ძმა};{ცა}|İnek {ძროხა} demektir.
+resim|foto/1f392|{ჩანთა}|{ჩაი};{კატა};{ცხვირი}|Çanta {ჩანთა} demektir.
+dinle|{ცხვირი}|burun|at;gökyüzü;çay|{ცხვირი} burun demektir.
+dinle|{ძმა}|erkek kardeş|kız kardeş;inek;baba|{ძმა} erkek kardeş, {და} kız kardeş demektir.
+sec|{ძ} harfi nasıl okunur?|dz|ts;c;z|{ძმა} ve {ძროხა} sözcüklerinin ilk harfidir.
+
+@ 2|Harf ve Ses|{წ}, {ჭ}
+harf: წ|ts (sert, nefessiz)|წიგნი = kitap
+harf: ჭ|ç (sert, nefessiz)|ბიჭი = erkek çocuk
+soz: წიგნი = kitap|foto/1f4d6
+soz: წყალი = su|foto/1f4a7
+soz: წვიმა = yağmur|foto/1f327
+soz: ბიჭი = erkek çocuk|foto/1f466
+soz: ჭიანჭველა = karınca|foto/1f41c
+soz: ჭიქა = bardak|foto/1f95b
+anlat: Gürcücede sesler çoğu zaman üçlü takım hâlindedir: {დ თ ტ}, {გ ქ კ}, {ბ ფ პ}, {ძ ც წ}, {ჯ ჩ ჭ}. Birincisi yumuşak, ikincisi nefesli, üçüncüsü sert ve nefessizdir.
+anlat: {წყალი} zor bir sözcüktür, çünkü iki sert ses yan yana gelir. Yavaşça dene: წ-ყა-ლი.
+[dene]
+resim|foto/1f4d6|{წიგნი}|{წყალი};{წვიმა};{ჭიქა}|Kitap {წიგნი} demektir.
+sec|Hangisi sert, nefessiz “ç” sesidir?|{ჭ}|{ჩ};{ჯ};{შ}|{ბიჭი} sözcüğündeki harftir.
+dinle|{წყალი}|su|kitap;yağmur;karınca|{წყალი} su demektir.
+[test]
+resim|foto/1f327|{წვიმა}|{წიგნი};{თოვლი};{ჭიქა}|Yağmur {წვიმა} demektir.
+resim|foto/1f41c|{ჭიანჭველა}|{პეპელა};{ბაყაყი};{ცხენი}|Karınca {ჭიანჭველა} demektir.
+dinle|{ბიჭი}|erkek çocuk|kız çocuk;bardak;erkek kardeş|{ბიჭი} erkek çocuk, {გოგო} kız çocuk demektir.
+sec|{წ} harfinin nefesli kardeşi hangisidir?|{ც}|{ჩ};{ძ};{თ}|{ძ ც წ} takımının ortadaki sesidir.
+yaz|“Kitap” sözcüğünü Gürcüce yaz.|{წიგნი}||{წ ი გ ნ ი}
+
+@ 3|Sözcük|1ʼden 10ʼa sayılar
+soz: ერთი = bir|foto/31-20e3
+soz: ორი = iki|foto/32-20e3
+soz: სამი = üç|foto/33-20e3
+soz: ოთხი = dört|foto/34-20e3
+soz: ხუთი = beş|foto/35-20e3
+soz: ექვსი = altı|foto/36-20e3
+soz: შვიდი = yedi|foto/37-20e3
+soz: რვა = sekiz|foto/38-20e3
+soz: ცხრა = dokuz|foto/39-20e3
+soz: ათი = on|foto/1f51f
+orn: ერთი წიგნი = bir kitap
+orn: ორი წიგნი = iki kitap
+orn: ხუთი კატა = beş kedi
+anlat: Sayıdan sonra sözcük tekil kalır. Türkçedeki gibi! “Beş kediler” demezsin.
+orn: რამდენი კატაა? = Kaç kedi var?
+orn: სამი კატაა. = Üç kedi var.
+soz: რამდენი = kaç
+[dene]
+resim|foto/33-20e3|{სამი}|{ორი};{ათი};{რვა}|Üç {სამი} demektir.
+dinle|{შვიდი}|yedi|altı;dört;dokuz|{შვიდი} yedi demektir.
+sec|“iki kedi” hangisidir?|{ორი კატა}|{კატა ორი};{ერთი კატა};{ორია კატა}|Önce sayı, sonra tekil sözcük gelir.
+[test]
+resim|foto/38-20e3|{რვა}|{ცხრა};{ხუთი};{ექვსი}|Sekiz {რვა} demektir.
+dinle|{ოთხი}|dört|beş;on;bir|{ოთხი} dört demektir.
+sec|{ორი} + {სამი} kaç eder?|{ხუთი}|{ოთხი};{ექვსი};{შვიდი}|2 + 3 = 5
+sec|{ათი} - {ერთი} kaç eder?|{ცხრა}|{რვა};{შვიდი};{ორი}|10 - 1 = 9
+sec|{რამდენი} ne demektir?|kaç|kim;nerede;ne|{რამდენი კატაა?} Kaç kedi var?
+
+@ 4|Sözcük|11ʼden 20ʼye ve yirmilik düzen
+soz: თერთმეტი = on bir
+soz: თორმეტი = on iki
+soz: ცამეტი = on üç
+soz: თოთხმეტი = on dört
+soz: თხუთმეტი = on beş
+soz: თექვსმეტი = on altı
+soz: ჩვიდმეტი = on yedi
+soz: თვრამეტი = on sekiz
+soz: ცხრამეტი = on dokuz
+soz: ოცი = yirmi
+anlat: Hepsinin sonunda {-მეტი} vardır. {მეტი} “fazla” demektir: “ondan üç fazla” gibi düşünebilirsin.
+soz: ოცდაერთი = yirmi bir
+soz: ოცდაათი = otuz
+soz: ორმოცი = kırk
+kultur: Gürcücede sayma yirmişer yirmişer ilerler. 30 için “yirmi ve on” ({ოცდაათი}), 40 için “iki kere yirmi” ({ორმოცი}) denir. 33 harfi Gürcüler {ოცდაცამეტი}, yani “yirmi ve on üç” diye sayar.
+[dene]
+dinle|{ოცი}|20|10;2;12|{ოცი} yirmi demektir.
+sec|On bir ile on dokuz arasındaki sayıların sonunda ne vardır?|{-მეტი}|{-ოცი};{-ათი};{-დან}|{მეტი} fazla demektir.
+sec|{ოცდაათი} sözcüğü sözcüğüne ne demektir?|yirmi ve on|üç kere on;on ve yirmi bir;iki kere on|20 + 10 = 30
+[test]
+dinle|{თორმეტი}|12|11;20;13|{თორმეტი} on iki demektir.
+dinle|{თხუთმეტი}|15|5;14;16|{ხუთი} beş, {თხუთმეტი} on beştir.
+sec|{ოცდაერთი} kaçtır?|21|20;12;31|Yirmi ve bir.
+sec|{ოცდახუთი} kaçtır?|25|15;35;20|Yirmi ve beş.
+esle|Eşleştir.|{ცამეტი}=13;{ცხრამეტი}=19;{ოცი}=20;{ორმოცი}=40||Kırk, “iki kere yirmi”dir.
+
+@ 5|Konuşma|Kaç yaşındasın?
+resim: foto/1f382
+soz: რამდენი წლის ხარ? = Kaç yaşındasın?
+soz: წლის = yaşında
+orn: ათი წლის ვარ. = On yaşındayım.
+orn: ის თორმეტი წლისაა. = O on iki yaşında.
+kon: გიორგი: რამდენი წლის ხარ, ელენე? = Kaç yaşındasın Elene?
+kon: ელენე: თერთმეტი წლის ვარ. შენ? = On bir yaşındayım. Sen?
+kon: გიორგი: მე ათი წლის ვარ. = Ben on yaşındayım.
+kon: ელენე: შენი ძმა რამდენი წლისაა? = Erkek kardeşin kaç yaşında?
+kon: გიორგი: ხუთი წლისაა. = Beş yaşında.
+anlat: {წლის} sözcüğü {წელი} (yıl) sözcüğünden gelir. “On yılın” gibi düşün. Yaş büyüse de {წლის} değişmez.
+soz: გილოცავ! = Kutlarım! Kutlu olsun!
+[dene]
+dinle|{რამდენი წლის ხარ?}|Kaç yaşındasın?|Kaç kedi var?;Nasılsın?;Nerelisin?|{წლის} yaşında demektir.
+sirala|“On yaşındayım.”|{ათი წლის ვარ.}|{ხარ}|Sayı + {წლის} + {ვარ}
+sec|Doğum günü olan arkadaşına ne dersin?|{გილოცავ!}|{ნახვამდის!};{სასიამოვნოა!};{არა!}|{გილოცავ} kutlarım demektir.
+[test]
+sec|{რამდენი წლის ხარ?} sorusunun yanıtı hangisidir?|{თორმეტი წლის ვარ.}|{თურქეთიდან ვარ.};{კარგად, მადლობა.};{მე მქვია გიორგი.}|Yaşını sordu.
+dinle|{ის ხუთი წლისაა.}|O beş yaşında.|O on beş yaşında.;Ben beş yaşındayım.;Beş kitap var.|{ხუთი} beş demektir.
+sirala|“Sen kaç yaşındasın?”|{შენ რამდენი წლის ხარ?}|{ვარ}|{შენ} ile {ხარ} kullanılır.
+sec|Boşluğa ne gelir? {მე ცხრა ___ ვარ.}|{წლის}|{წიგნი};{რამდენი};{წვიმა}|Yaş söylerken {წლის} gerekir.
+sec|Konuşmada Giorgiʼnin kardeşi kaç yaşında?|{ხუთი}|{ათი};{თერთმეტი};{ორი}|{ხუთი წლისაა.}
+
+@ 6|Okuma|Giorgi ve hayvanları
+resim: kesif/do-ciftlik
+anlat: Bu parçada öğrendiğin 29 harf var. Yalnız dört harf kaldı!
+soz: ჩემი = benim
+soz: ჩვენ = biz
+soz: გვყავს = (bizim) var — canlılar için
+soz: თეთრი = beyaz
+soz: შავი = siyah
+oku: მე ვარ გიორგი. ათი წლის ვარ. = Ben Giorgiʼyim. On yaşındayım.
+oku: ეს ჩემი და არის, ნინო. ის რვა წლისაა. = Bu benim kız kardeşim Nino. O sekiz yaşında.
+oku: ჩვენ ერთი ცხენი და ორი კატა გვყავს. = Bizim bir atımız ve iki kedimiz var.
+oku: ცხენი თეთრია. ის თორმეტი წლისაა. = At beyaz. On iki yaşında.
+oku: ერთი კატა შავია, მეორე თეთრია. = Kedinin biri siyah, öbürü beyaz.
+oku: ცხენს ვაშლი უნდა. = At elma istiyor.
+oku: კატას რა უნდა? = Kedi ne istiyor?
+oku: კატას ჩემი სკამი უნდა! = Kedi benim sandalyemi istiyor!
+soz: მეორე = ikinci, öbür
+kultur: Tuşeti ve Hevsureti gibi dağ bölgelerinde at bugün de önemlidir. Çocuklar küçük yaşta ata binmeyi öğrenir.
+[dene]
+sec|Giorgi kaç yaşında?|on|sekiz;on iki;iki|{ათი წლის ვარ.}
+sec|Kaç kedi var?|iki|bir;üç;on|{ორი კატა}
+sirala|“At elma istiyor.”|{ცხენს ვაშლი უნდა.}|{კატას}|{უნდა} istiyor demektir.
+[test]
+sec|At ne renk?|beyaz|siyah;kırmızı;sarı|{ცხენი თეთრია.}
+sec|Nino Giorgiʼnin nesi?|kız kardeşi|annesi;arkadaşı;ninesi|{ეს ჩემი და არის.} Burada {და} kız kardeş demektir.
+sec|Kedi ne istiyor?|Giorgiʼnin sandalyesini|bir elma;su;peynir|{კატას ჩემი სკამი უნდა!}
+dinle|{ჩვენ ერთი ცხენი გვყავს.}|Bizim bir atımız var.|Bizim iki atımız var.;At bir yaşında.;At nerede?|{გვყავს} canlılar için “bizim var” demektir.
+yaz|“At” sözcüğünü Gürcüce yaz.|{ცხენი}||{ც ხ ე ნ ი}
+
+@@ünite testi
+resim|foto/1f4a7|{წყალი}|{ჩაი};{წიგნი};{წვიმა}|Su {წყალი} demektir.
+dinle|{ცხრა}|dokuz|üç;sekiz;yirmi|{ცხრა} dokuz demektir.
+sec|{ოთხი} + {ოთხი} kaç eder?|{რვა}|{შვიდი};{ცხრა};{ათი}|4 + 4 = 8
+esle|Harfi okunuşuyla eşleştir.|{ჩ}=ç;{ც}=ts;{ძ}=dz;{ჯ}=c||{ჯ} önceki ünitedendi.
+sec|“üç kitap” hangisidir?|{სამი წიგნი}|{წიგნი სამი};{სამი წყალი};{ორი წიგნი}|Sayıdan sonra sözcük tekil kalır.
+sirala|“O sekiz yaşındadır.”|{ის რვა წლის არის.}|{ვარ}|Sayı + {წლის} + {არის}
+dinle|{თერთმეტი}|11|12;1;19|{თერთმეტი} on bir demektir.
+resim|foto/1f466|{ბიჭი}|{გოგო};{ძმა};{ძროხა}|Erkek çocuk {ბიჭი} demektir.
+yaz|“On” sayısını Gürcüce yaz.|{ათი}||{ა თ ი}
+sec|{ორმოცი} (40) nasıl kurulmuştur?|iki kere yirmi|dört kere on;yirmi ve on;otuz ve on|Gürcücede sayma yirmişer ilerler.

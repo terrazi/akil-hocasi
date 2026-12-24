@@ -14,13 +14,13 @@ def hata(*a):
     global h; h+=1; print('HATA',*a)
 for d in ('ka','en'):
     L=sozluk(d); harf=set(); eks={}; top=0
-    for f in sorted(glob.glob(B+d+'/a*_[0-9]*.txt')):
+    for f in sorted(glob.glob(B+d+'/a*_[0-9]*.txt')+glob.glob(B+d+'/*_ara*.txt')+glob.glob(B+d+'/*_bitirme.txt')):
         ad=os.path.basename(f); bol=None; say={}; ders=[]
         for n,l in enumerate(open(f,encoding='utf8'),1):
             l=l.rstrip('\n'); y=(ad,n)
             if not l: continue
             if l[0]=='#': assert len(l.split('|'))==5,y; continue
-            if l.startswith('@@'): bol='unite'; ders.append('Ü'); say['Ü','unite']=0; continue
+            if l.startswith('@@'): bol='unite'; ders.append('Ü'); say['Ü','unite']=0; bek={'@@ara':25,'@@bitirme':40}.get(l,10); continue
             if l[0]=='@':
                 assert len(l.split('|'))==3,y; ders.append(l[2:].split('|')[0]); bol='izle'; continue
             if l in('[dene]','[test]'): bol=l[1:-1]; say[ders[-1],bol]=0; continue
@@ -75,7 +75,7 @@ for d in ('ka','en'):
                     if len(w)>1 and w.lower() not in L and w.lower().replace("'",'ʼ') not in L: eks.setdefault(w,y)
         for k in ders:
             if k=='Ü':
-                if say['Ü','unite']!=10: hata(ad,'ünite testi',say['Ü','unite'])
+                if say['Ü','unite']!=bek: hata(ad,'ünite testi',say['Ü','unite'])
             elif (say.get((k,'dene')),say.get((k,'test')))!=(3,5): hata(ad,'ders',k,say.get((k,'dene')),say.get((k,'test')))
         print(ad,'ders',len([k for k in ders if k!='Ü']),'soru',top)
     print(d,'harf',len(harf),'sözlükte olmayan',len(eks),sorted(eks))
