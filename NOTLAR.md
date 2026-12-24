@@ -39,3 +39,4 @@ YARIŞMA (kullanıcı 23.12 21:27 önerdi, olumlu yanıtlandı): Gürcüce dersi
 İLERLEME: ka_01-32 (159) + en_01-32 (159) + 2 örnek = 320/400 (24.12 öğleden sonra). Sırada ka_33/en_33.
 İLERLEME: ka_01-33 (164) + en_01-33 (164) + 2 örnek = 330/400 (24.12 öğleden sonra). Sırada ka_34/en_34.
 İLERLEME: ka_01-34 (169) + en_01-34 (169) + 2 örnek = 340/400 (24.12 öğleden sonra). Sırada ka_35/en_35.
+İLERLEME: ka_01-35 (174) + en_01-35 (174) + 2 örnek = 350/400 (24.12 öğleden sonra). Sırada ka_36/en_36.
