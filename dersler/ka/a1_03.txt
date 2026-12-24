@@ -1,0 +1,164 @@
+# ünite|A1|03|{ჩვენი სახლი}|Evimiz
+
+@ 1|Harf ve Ses|{ზ}, {ტ}, {ქ}
+harf: ზ|z|ზარი = zil, çan
+harf: ტ|t (sert, nefessiz)|კატა = kedi
+harf: ქ|k (yumuşak, nefesli)|ქუდი = şapka
+soz: კატა = kedi|foto/1f431
+soz: ბურთი = top|foto/26bd
+soz: ზარი = zil, çan|foto/1f514
+soz: ქუდი = şapka|foto/1f3a9
+soz: მატარებელი = tren|foto/1f682
+soz: ტელევიზორი = televizyon|foto/1f4fa
+soz: ქალაქი = şehir|foto/1f3d9
+anlat: Artık iki “t” ve iki “k” biliyorsun. {თ} ve {ქ} nefesli, {ტ} ve {კ} nefessizdir.
+anlat: Elini ağzının önüne tut. {ქუდი} derken nefesini hissedersin, {კატა} derken hissetmezsin.
+[dene]
+resim|foto/1f431|{კატა}|{ქუდი};{ზარი};{ბურთი}|Kedi {კატა} demektir.
+sec|Hangisi nefesli “k” sesidir?|{ქ}|{კ};{ტ};{ზ}|{ქ} nefesli, {კ} nefessizdir.
+yaz|“Kedi” sözcüğünü Gürcüce yaz.|{კატა}||{კ ა ტ ა}
+[test]
+resim|foto/1f514|{ზარი}|{კარი};{ქუდი};{კატა}|Zil ve çan {ზარი} demektir.
+resim|foto/1f3a9|{ქუდი}|{სკამი};{გული};{ქალაქი}|Şapka {ქუდი} demektir.
+dinle|{მატარებელი}|tren|televizyon;şehir;top|{მატარებელი} tren demektir.
+dinle|{ქალაქი}|şehir|okul;tren;zil|{ქალაქი} şehir demektir.
+sec|{კატა} sözcüğündeki “t” hangi harftir?|{ტ}|{თ};{დ};{ზ}|Nefessiz, sert olandır.
+
+@ 2|Harf ve Ses|{ყ}, {პ}, {ჯ}
+harf: ყ|k (boğazdan, sert)|ყური = kulak
+harf: პ|p (sert, nefessiz)|პური = ekmek
+harf: ჯ|c|ჯამი = kâse
+soz: პური = ekmek|foto/1f35e
+soz: ყველი = peynir|foto/1f9c0
+soz: ყური = kulak|foto/1f442
+soz: პომიდორი = domates|foto/1f345
+soz: სპილო = fil|foto/1f418
+soz: პეპელა = kelebek|foto/1f98b
+soz: ჯამი = kâse|foto/1f963
+anlat: {ყ} Gürcücenin en zor sesidir ve Türkçede yoktur. Boğazın en gerisinde küçük bir patlama gibi çıkar. Hemen olmazsa üzülme, her gün biraz dinleyip tekrar et.
+anlat: Bu sesle ünlü bir tekerleme vardır: {ბაყაყი წყალში ყიყინებს} “Kurbağa suda vıraklıyor” demektir. Dinle ve sen de dene!
+soz: ბაყაყი = kurbağa|foto/1f438
+[dene]
+resim|foto/1f35e|{პური}|{ყური};{ყველი};{ჯამი}|Ekmek {პური} demektir.
+dinle|{ყველი}|peynir|ekmek;kulak;fil|{ყველი} peynir demektir.
+sec|{ჯ} harfi nasıl okunur?|c|j;ç;ş|Türkçedeki “c” ile aynıdır.
+[test]
+resim|foto/1f442|{ყური}|{პური};{ყველი};{თვალი}|Kulak {ყური}, ekmek {პური}. Yalnız ilk harfleri farklıdır.
+resim|foto/1f98b|{პეპელა}|{ბაყაყი};{სპილო};{პომიდორი}|Kelebek {პეპელა} demektir.
+resim|foto/1f438|{ბაყაყი}|{პეპელა};{კატა};{კუ}|Kurbağa {ბაყაყი} demektir.
+dinle|{სპილო}|fil|kelebek;kurbağa;domates|{სპილო} fil demektir.
+yaz|“Ekmek” sözcüğünü Gürcüce yaz.|{პური}||{პ უ რ ი}
+
+@ 3|Dil Bilgisi|Kısa yol: {-ა}
+anlat: {არის} yerine sözcüğün sonuna kısaca {-ა} ekleyebilirsin. Konuşurken en çok bu kullanılır.
+orn: ეს სახლი არის. = Bu evdir.
+orn: ეს სახლია. = Bu evdir.
+orn: ეს კატაა. = Bu kedidir.
+orn: ეს ლუკაა. = Bu Lukaʼdır.
+anlat: Sözcük {ა} ile bitse bile {-ა} yine eklenir. İki {ა} yan yana yazılır: {კატა} → {კატაა}.
+soz: დიდი = büyük
+soz: პატარა = küçük
+soz: ლამაზი = güzel
+orn: სახლი დიდია. = Ev büyüktür.
+orn: კატა პატარაა. = Kedi küçüktür.
+orn: ქალაქი ლამაზია. = Şehir güzeldir.
+orn: ეს არ არის დიდი. = Bu büyük değildir.
+[dene]
+sec|{ეს პურია.} ne demektir?|Bu ekmektir.|Bu ekmek değildir.;Ekmek nerede?;Ekmek büyüktür.|{პური} + {-ა}
+sec|{კატა} sözcüğüne {-ა} eklenince ne olur?|{კატაა}|{კატია};{კატა};{კატები}|İki {ა} yan yana yazılır.
+sirala|“Bu ev büyüktür.”|{ეს სახლი დიდია.}|{არ}|{დიდი} + {-ა} = {დიდია}
+[test]
+sec|{სახლი არის} kısaca nasıl söylenir?|{სახლია}|{სახლაა};{სახლში};{სახლი}|{-ა} sözcüğün sonuna eklenir.
+dinle|{კატა პატარაა.}|Kedi küçüktür.|Kedi büyüktür.;Kedi güzeldir.;Bu kedidir.|{პატარა} küçük demektir.
+sec|“Şehir güzeldir.” hangisidir?|{ქალაქი ლამაზია.}|{ქალაქი დიდია.};{ლამაზი ქალაქი};{ქალაქი პატარაა.}|{ლამაზი} güzel demektir.
+sirala|“Bu ekmek değildir.”|{ეს არ არის პური.}|{პურია}|Olumsuzda {არ არის} ayrı yazılır.
+resim|foto/1f418|{სპილო დიდია.}|{სპილო პატარაა.};{კატა დიდია.};{ეს არ არის სპილო.}|Fil büyük bir hayvandır.
+
+@ 4|Sözcük|Evde
+resim: kesif/ev-salon
+anlat: Bu dersteki birkaç sözcükte henüz öğrenmediğin harfler var. Onları duyarak öğren.
+soz: ოთახი = oda
+soz: სამზარეულო = mutfak
+soz: მაგიდა = masa
+soz: ფანჯარა = pencere|foto/1fa9f
+soz: საწოლი = yatak|foto/1f6cf
+soz: დივანი = kanepe|foto/1f6cb
+soz: სარკე = ayna|foto/1fa9e
+soz: სურათი = resim|foto/1f5bc
+soz: ლამპა = lamba
+soz: აივანი = balkon
+orn: ეს ჩემი ოთახია. = Bu benim odam.
+orn: ფანჯარა დიდია. = Pencere büyüktür.
+orn: აი, ახალი დივანი! = İşte yeni kanepe!
+[dene]
+resim|foto/1fa9e|{სარკე}|{სურათი};{ფანჯარა};{დივანი}|Ayna {სარკე} demektir.
+dinle|{ოთახი}|oda|mutfak;masa;balkon|{ოთახი} oda demektir.
+sec|Yemek nerede pişer?|{სამზარეულო}|{აივანი};{საწოლი};{სარკე}|{სამზარეულო} mutfak demektir.
+[test]
+resim|foto/1f6cf|{საწოლი}|{დივანი};{მაგიდა};{ლამპა}|Yatak {საწოლი} demektir.
+resim|foto/1fa9f|{ფანჯარა}|{კარი};{სარკე};{სურათი}|Pencere {ფანჯარა} demektir.
+dinle|{მაგიდა}|masa|sandalye;yatak;ayna|{მაგიდა} masa demektir.
+resim|foto/1f5bc|{სურათი}|{სარკე};{ფანჯარა};{ლამპა}|Duvara asılan resim {სურათი} demektir.
+esle|Eşleştir.|{ოთახი}=oda;{აივანი}=balkon;{დივანი}=kanepe;{სამზარეულო}=mutfak||Evin bölümleri ve bir eşya.
+
+@ 5|Dil Bilgisi|Nerede? — {-ში} ve {-ზე}
+anlat: {-ში} “içinde, -de” demektir. {-ზე} “üstünde” demektir. İkisi de sözcüğün sonuna yapışır.
+orn: დედა სახლშია. = Anne evde.
+orn: კატა სკამზეა. = Kedi sandalyenin üstünde.
+orn: პური მაგიდაზეა. = Ekmek masanın üstünde.
+anlat: Sözcük {ი} ile bitiyorsa ek gelirken {ი} düşer: {სახლი} → {სახლში}, {სკამი} → {სკამზე}. Öbür ünlüler düşmez: {მაგიდა} → {მაგიდაზე}.
+kon: ბებია: სად არის ლუკა? = Luka nerede?
+kon: დედა: ლუკა სკოლაშია. = Luka okulda.
+kon: ბებია: კატა სად არის? = Kedi nerede?
+kon: დედა: კატა დივანზეა! = Kedi kanepenin üstünde!
+[dene]
+sec|“evde” hangisidir?|{სახლში}|{სახლზე};{სახლია};{სახლი}|{-ში} içinde demektir.
+sec|“masanın üstünde” hangisidir?|{მაგიდაზე}|{მაგიდაში};{მაგიდაა};{მაგიდა}|{-ზე} üstünde demektir.
+sirala|“Kedi nerede?”|{სად არის კატა?}|{რა}|{სად} nerede demektir.
+[test]
+dinle|{ლუკა სკოლაშია.}|Luka okulda.|Luka evde.;Luka sandalyede.;Luka nerede?|{სკოლა} + {-ში} + {-ა}
+sec|{სკამი} + {-ზე} nasıl yazılır?|{სკამზე}|{სკამიზე};{სკამაზე};{სკამში}|Sondaki {ი} düşer.
+sec|Boşluğa ne gelir? {პური მაგიდა___ არის.}|{-ზე}|{-დან};{-ია};{-ში}|Ekmek masanın üstündedir.
+sirala|“Anne nerede?”|{სად არის დედა?}|{ვინ}|Önce soru sözcüğü gelir.
+esle|Eşleştir.|{სახლში}=evde;{სკოლაში}=okulda;{სკამზე}=sandalyede;{მაგიდაზე}=masada||Oturulan ve üstüne konulan yerlerde {-ზე} kullanılır.
+
+@ 6|Okuma|Kedi nerede?
+resim: kesif/ev-salon
+anlat: Bu parçada öğrendiğin 24 harf var. Kediyi sen de ara!
+soz: აქ = burada
+soz: და = ve
+soz: უნდა = istiyor
+oku: ეს არის სახლი. = Bu evdir.
+oku: სახლი დიდი და ლამაზია. = Ev büyük ve güzeldir.
+oku: აქ არის ოთახი. = Burada oda var.
+oku: ოთახში არის დივანი და მაგიდა. = Odada kanepe ve masa var.
+oku: მაგიდაზე არის პური და ყველი. = Masanın üstünde ekmek ve peynir var.
+oku: ბებია სამზარეულოშია. = Nine mutfakta.
+oku: სად არის კატა? = Kedi nerede?
+oku: სკამზე არ არის. = Sandalyenin üstünde değil.
+oku: დივანზე არ არის. = Kanepenin üstünde değil.
+oku: აი, კატა! კატა მაგიდაზეა! = İşte kedi! Kedi masanın üstünde!
+oku: კატას ყველი უნდა. = Kedi peynir istiyor.
+kultur: Eski Tiflis evlerinin en güzel yanı oymalı ahşap balkonlarıdır. Balkona {აივანი} denir. Komşular eskiden avluya bakan bu balkonlarda sohbet ederdi.
+[dene]
+sec|Nine nerede?|mutfakta|okulda;kanepede;balkonda|{ბებია სამზარეულოშია.}
+sec|Masanın üstünde ne var?|ekmek ve peynir|elma ve limon;şapka ve top;tuz ve ekmek|{პური და ყველი}
+sirala|“Kedi peynir istiyor.”|{კატას ყველი უნდა.}|{პური}|{უნდა} istiyor demektir.
+[test]
+sec|Kedi neredeymiş?|masanın üstünde|kanepenin üstünde;sandalyenin üstünde;mutfakta|{კატა მაგიდაზეა!}
+sec|Ev nasıl bir ev?|büyük ve güzel|küçük ve güzel;eski ve büyük;yeni ve küçük|{სახლი დიდი და ლამაზია.}
+sec|{აივანი} nedir?|balkon|mutfak;ayna;bahçe|Eski Tiflis evlerinin balkonları ünlüdür.
+dinle|{ოთახში არის დივანი.}|Odada kanepe var.|Kanepe balkonda.;Odada masa var.;Kanepe nerede?|{ოთახი} + {-ში}
+yaz|“Evde” sözcüğünü Gürcüce yaz.|{სახლში}||{სახლი} sözcüğünden {ი} düşer, {-ში} eklenir.
+
+@@ünite testi
+resim|foto/1f9c0|{ყველი}|{პური};{ყური};{ჯამი}|Peynir {ყველი} demektir.
+dinle|{ბურთი}|top|şapka;zil;kâse|{ბურთი} top demektir.
+sec|Hangisi nefessiz, sert “t” harfidir?|{ტ}|{თ};{ქ};{დ}|{კატა} sözcüğündeki harftir.
+sec|{ეს ქუდია.} ne demektir?|Bu şapkadır.|Bu şapka değildir.;Şapka nerede?;Şapka büyüktür.|{ქუდი} + {-ა}
+sirala|“Şehir çok büyüktür.”|{ქალაქი ძალიან დიდია.}|{პატარა}|{ძალიან} çok demektir.
+sec|“odada” hangisidir?|{ოთახში}|{ოთახზე};{ოთახია};{ოთახი}|{-ში} içinde demektir.
+dinle|{კატა სკამზეა.}|Kedi sandalyenin üstünde.|Kedi masanın üstünde.;Kedi evde.;Kedi küçüktür.|{სკამი} + {-ზე}
+yaz|“Şapka” sözcüğünü Gürcüce yaz.|{ქუდი}||Nefesli {ქ} ile başlar.
+esle|Harfi okunuşuyla eşleştir.|{ზ}=z;{პ}=p;{ჯ}=c;{ტ}=t||Bu ünitenin harfleri.
+sec|“Anne mutfakta.” hangisidir?|{დედა სამზარეულოშია.}|{დედა სკოლაშია.};{დედა აივანზეა.};{სად არის დედა?}|{სამზარეულო} mutfak demektir.

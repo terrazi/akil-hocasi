@@ -1,0 +1,165 @@
+# ünite|A1|02|{რა გქვია?}|Adın ne?
+
+@ 1|Konuşma|Tanışma
+resim: foto/1f91d
+anlat: Bu derste adını söylemeyi ve sormayı öğreneceksin. Bazı harfleri henüz bilmiyorsun, bu yüzden dinleyip tekrar et.
+soz: რა გქვია? = Adın ne?
+soz: მე მქვია ... = Benim adım ...
+soz: სასიამოვნოა = memnun oldum
+soz: შენ = sen
+kon: ლუკა: გამარჯობა! მე მქვია ლუკა. = Merhaba! Benim adım Luka.
+kon: ლუკა: შენ რა გქვია? = Senin adın ne?
+kon: ელენე: მე მქვია ელენე. = Benim adım Elene.
+kon: ლუკა: სასიამოვნოა! = Memnun oldum!
+kon: ელენე: ჩემთვისაც სასიამოვნოა! = Ben de memnun oldum!
+anlat: {გქვია} “senin adın”, {მქვია} “benim adım” demektir. Yalnız ilk harf değişir: {გ} sen, {მ} ben.
+kon: ნინო: მას რა ჰქვია? = Onun adı ne?
+kon: ლუკა: მას ჰქვია დათო. = Onun adı Dato.
+[dene]
+dinle|{რა გქვია?}|Adın ne?|Nasılsın?;Bu ne?;Neredesin?|{გქვია} senin adın demektir.
+sec|“Benim adım Elene.” hangisidir?|{მე მქვია ელენე.}|{შენ გქვია ელენე.};{მას ჰქვია ელენე.};{რა გქვია?}|Kendinden söz ederken {მქვია} dersin.
+sec|Yeni tanıştığın birine ne dersin?|{სასიამოვნოა!}|{ნახვამდის!};{არა!};{აი!}|{სასიამოვნოა} memnun oldum demektir.
+[test]
+dinle|{მე მქვია ლუკა.}|Benim adım Luka.|Senin adın Luka.;Onun adı Luka.;Luka nerede?|{მქვია} benim adım demektir.
+sec|Boşluğa ne gelir? {შენ რა ___?}|{გქვია}|{მქვია};{ჰქვია};{არის}|{შენ} ile {გქვია} kullanılır.
+sec|{სასიამოვნოა} ne zaman söylenir?|tanışınca|ayrılırken;uyumadan önce;yemekten sonra|Memnun oldum demektir.
+sec|{მას რა ჰქვია?} neyi sorar?|onun adını|senin adını;benim adımı;senin yaşını|{ჰქვია} onun adı demektir.
+esle|Eşleştir.|{მქვია}=benim adım;{გქვია}=senin adın;{ჰქვია}=onun adı;{შენ}=sen||İlk harf kişiyi gösterir.
+
+@ 2|Harf ve Ses|{გ}, {ვ}, {თ}
+harf: გ|g|გული = kalp
+harf: ვ|v|ვარდი = gül
+harf: თ|t (yumuşak, nefesli)|თოვლი = kar
+soz: გოგო = kız çocuk|foto/1f467
+soz: გული = kalp|foto/2764
+soz: მგელი = kurt|foto/1f43a
+soz: ვარდი = gül|foto/1f339
+soz: თვალი = göz|foto/1f441
+soz: თოვლი = kar|foto/2744
+soz: დათვი = ayı
+anlat: {თ} harfi Türkçedeki “t”ye benzer, ağzından biraz nefes çıkar. Gürcücede nefessiz, sert bir “t” daha vardır. Onu 3. ünitede göreceksin.
+anlat: {მგელი} sözcüğünde iki ünsüz yan yana gelir. Araya “ı” koymadan söylemeye çalış: mgeli.
+[dene]
+resim|foto/1f339|{ვარდი}|{გული};{თოვლი};{თვალი}|Gül {ვარდი} demektir.
+dinle|{თვალი}|göz|kalp;kar;kurt|{თვალი} göz demektir.
+yaz|“Kız çocuk” sözcüğünü Gürcüce yaz.|{გოგო}||{გ ო გ ო}
+[test]
+resim|foto/1f43a|{მგელი}|{დათვი};{ლომი};{ირემი}|Kurt {მგელი} demektir.
+resim|foto/2744|{თოვლი}|{თვალი};{ვარდი};{გული}|Kar {თოვლი} demektir.
+dinle|{გული}|kalp|gül;göz;kız çocuk|{გული} kalp, {ვარდი} gül demektir. Türkçedeki “gül” ile karıştırma!
+sec|{ვ} harfi nasıl okunur?|v|g;t;b|{ვარდი} sözcüğünün ilk harfidir.
+esle|Harfi okunuşuyla eşleştir.|{გ}=g;{ვ}=v;{თ}=t;{დ}=d||Üçü bu dersten, biri önceki üniteden.
+
+@ 3|Harf ve Ses|{კ}, {ხ}, {შ}
+harf: კ|k (sert, nefessiz)|კარი = kapı
+harf: ხ|h (boğazdan, hırıltılı)|ხე = ağaç
+harf: შ|ş|შენ = sen
+soz: კარი = kapı|foto/1f6aa
+soz: სკამი = sandalye|foto/1fa91
+soz: სკოლა = okul|foto/1f3eb
+soz: კუ = kaplumbağa|foto/1f422
+soz: ხე = ağaç|foto/1f333
+soz: სახლი = ev|foto/1f3e0
+soz: ვაშლი = elma|foto/1f34e
+soz: შვილი = çocuk, evlat
+anlat: {ხ} Türkçedeki “h”den daha boğazdan çıkar. Kahkaha atarken çıkan sesi düşün.
+anlat: {კ} söylenirken ağızdan nefes çıkmaz. Elini ağzının önüne tut: {კარი} derken elinde hava hissetmemelisin.
+[dene]
+resim|foto/1f3e0|{სახლი}|{სკოლა};{სკამი};{კარი}|Ev {სახლი} demektir.
+sec|{ხ} harfi nasıl bir sestir?|boğazdan gelen h|yumuşak g;ince ş;sert k|{ხე} ve {სახლი} sözcüklerinde duyulur.
+yaz|“Ağaç” sözcüğünü Gürcüce yaz.|{ხე}||Yalnız iki harf.
+[test]
+resim|foto/1f34e|{ვაშლი}|{ხე};{ლიმონი};{შვილი}|Elma {ვაშლი} demektir.
+resim|foto/1fa91|{სკამი}|{სკოლა};{კარი};{კუ}|Sandalye {სკამი} demektir.
+dinle|{სკოლა}|okul|ev;kapı;ağaç|{სკოლა} okul demektir.
+dinle|{კარი}|kapı|sandalye;kaplumbağa;elma|{კარი} kapı demektir.
+esle|Harfi okunuşuyla eşleştir.|{კ}=k;{ხ}=h;{შ}=ş;{ს}=s||{ს} ile {შ} harflerini karıştırma.
+
+@ 4|Dil Bilgisi|Ben ...im — {მე ვარ, შენ ხარ}
+anlat: “-im, -sin, -dir” ekleri Gürcücede ayrı sözcüktür ve kişiye göre değişir.
+soz: მე ვარ = ben ...im
+soz: შენ ხარ = sen ...sin
+soz: ის არის = o ...dir
+orn: მე ვარ ნინო. = Ben Ninoʼyum.
+orn: შენ ხარ გოგო. = Sen kızsın.
+orn: ის არის ლუკა. = O Lukaʼdır.
+anlat: Fiil kişiyi zaten gösterir. Bu yüzden {მე} ya da {შენ} çoğu zaman söylenmeyebilir, Türkçedeki gibi.
+orn: ვინ ხარ? = Kimsin?
+orn: ნინო ვარ. = Ninoʼyum.
+orn: მე არ ვარ ლუკა. = Ben Luka değilim.
+soz: ვინ = kim
+[dene]
+sec|Boşluğa ne gelir? {მე ___ ანა.}|{ვარ}|{ხარ};{არის};{არიან}|{მე} ile {ვარ} kullanılır.
+sirala|“Sen kimsin?”|{შენ ვინ ხარ?}|{ვარ}|{ვინ} kim, {ხარ} -sin demektir.
+sec|“Ben Luka değilim.” hangisidir?|{მე არ ვარ ლუკა.}|{მე ვარ ლუკა.};{შენ არ ხარ ლუკა.};{ის არის ლუკა.}|Fiilden önce {არ} gelir.
+[test]
+sec|Boşluğa ne gelir? {შენ ___ ელენე.}|{ხარ}|{ვარ};{არის};{არ}|{შენ} ile {ხარ} kullanılır.
+sec|Boşluğa ne gelir? {ის ___ დათო.}|{არის}|{ვარ};{ხარ};{მე}|{ის} ile {არის} kullanılır.
+dinle|{ვინ ხარ?}|Kimsin?|Nasılsın?;Neredesin?;Bu kim?|{ვინ} kim demektir.
+sirala|“Ben Ana değilim.”|{მე არ ვარ ანა.}|{ხარ}|{არ} fiilden önce gelir.
+esle|Eşleştir.|{ვარ}=-im;{ხარ}=-sin;{არის}=-dir;{ვინ}=kim||Üç fiil biçimi ve bir soru sözcüğü.
+
+@ 5|Sözcük|Nerelisin? — ülkeler
+resim: foto/1f310
+anlat: Ülke adlarının çoğunda henüz öğrenmediğin harfler var. Bu derste onları duyarak öğren.
+soz: საქართველო = Gürcistan
+soz: თურქეთი = Türkiye|foto/1f1f9-1f1f7
+soz: გერმანია = Almanya|foto/1f1e9-1f1ea
+soz: საიდან ხარ? = Nerelisin?
+orn: თურქეთიდან ვარ. = Türkiyeʼdenim.
+orn: ლუკა საქართველოდან არის. = Luka Gürcistanʼdandır.
+anlat: Sona gelen {-დან} eki Türkçedeki “-den, -dan” ile aynı işi görür. Bu yüzden aklında tutman kolaydır.
+soz: ქართველი = Gürcü (kişi)
+soz: თურქი = Türk (kişi)
+soz: ქართული = Gürcüce, Gürcü (dil, yemek ...)
+orn: ელენე ქართველია. = Elene Gürcüdür.
+orn: მე თურქი ვარ. = Ben Türkʼüm.
+anlat: Kişi için {ქართველი}, dil için {ქართული} denir. İkisi ayrı sözcüktür.
+[dene]
+sec|{საიდან ხარ?} ne demektir?|Nerelisin?|Kimsin?;Nasılsın?;Kaç yaşındasın?|{-დან} “-den” anlamı verir.
+dinle|{თურქეთიდან ვარ.}|Türkiyeʼdenim.|Türkiye nerede?;Türkiyeʼye gidiyorum.;Gürcistanʼdanım.|{თურქეთი} Türkiye demektir.
+sec|Gürcülerin dili hangisidir?|{ქართული}|{ქართველი};{საქართველო};{თურქი}|{ქართველი} kişidir, {ქართული} dildir.
+[test]
+resim|foto/1f1f9-1f1f7|{თურქეთი}|{გერმანია};{საქართველო};{ქართველი}|Türkiyeʼnin Gürcücesi {თურქეთი}.
+dinle|{საქართველო}|Gürcistan|Gürcü;Gürcüce;Almanya|{საქართველო} Gürcülerin ülkesi demektir.
+sec|“Gürcistanʼdanım.” hangisidir?|{საქართველოდან ვარ.}|{თურქეთიდან ვარ.};{საქართველო არის.};{საიდან ხარ?}|Ülke adına {-დან} eklenir.
+sec|Boşluğa ne gelir? {თურქეთი___ ვარ.} (Türkiyeʼdenim.)|{-დან}|{-ში};{-ზე};{-ია}|{-დან} “-den” demektir.
+sec|Elene Tiflisʼte doğmuş bir Gürcü. O nedir?|{ქართველი}|{ქართული};{თურქი};{საქართველო}|Kişi için {ქართველი} denir.
+
+@ 6|Okuma|Ben kimim?
+resim: foto/1f3eb
+anlat: Bu parçada yalnız öğrendiğin 18 harf var. Önce dinle, sonra kendin oku.
+soz: მინდა = istiyorum
+soz: უნდა = istiyor
+soz: ვის = kim (istiyor), kimi
+oku: მე ვარ ნინო. = Ben Ninoʼyum.
+oku: ეს არის სკოლა. = Bu okuldur.
+oku: ეს გოგო ელენე არის. = Bu kız Eleneʼdir.
+oku: შენ ვინ ხარ? = Sen kimsin?
+oku: მე ვარ ლუკა. = Ben Lukaʼyım.
+oku: აი, დიდი ვაშლი! ვის უნდა ვაშლი? = İşte büyük bir elma! Kim elma istiyor?
+oku: მე მინდა! = Ben istiyorum!
+oku: არა, ლუკა, ეს ელენეს ვაშლი არის. = Hayır Luka, bu Eleneʼnin elması.
+kultur: Gürcü soyadlarının çoğu {-შვილი} ya da {-ძე} ile biter. {-შვილი} “çocuğu”, {-ძე} “oğlu” demektir. Türkçedeki “-oğlu” ile biten soyadlarına benzer. Örneğin {ბარათაშვილი} ve {აბულაძე}.
+[dene]
+sec|Parçada “Bu okuldur.” hangisidir?|{ეს არის სკოლა.}|{ეს არის სახლი.};{მე ვარ ნინო.};{შენ ვინ ხარ?}|{სკოლა} okul demektir.
+sec|{მე მინდა!} ne demektir?|Ben istiyorum!|Ben geldim!;Ben biliyorum!;Ben buradayım!|{მინდა} istiyorum demektir.
+sirala|“Kim elma istiyor?”|{ვის უნდა ვაშლი?}|{მინდა}|{უნდა} istiyor demektir.
+[test]
+sec|Elma kiminmiş?|Eleneʼnin|Lukaʼnın;Ninoʼnun;öğretmenin|{ეს ელენეს ვაშლი არის.}
+sec|Elma nasıl bir elma?|büyük|küçük;yeşil;ekşi|{დიდი ვაშლი} büyük elma demektir.
+sec|{-შვილი} ile biten soyadında bu ek ne demektir?|çocuğu|evi;ülkesi;arkadaşı|{შვილი} çocuk, evlat demektir.
+dinle|{შენ ვინ ხარ?}|Sen kimsin?|O kim?;Ben kimim?;Sen neredesin?|{შენ} sen, {ვინ} kim demektir.
+yaz|“Ev” sözcüğünü Gürcüce yaz.|{სახლი}||{ს ა ხ ლ ი}
+
+@@ünite testi
+dinle|{სასიამოვნოა!}|Memnun oldum!|Teşekkürler!;Hoşça kal!;Günaydın!|Tanışınca söylenir.
+sec|{რა გქვია?} sorusunun yanıtı hangisidir?|{მე მქვია ნინო.}|{თურქეთიდან ვარ.};{კარგად, მადლობა.};{ეს არის ნინო.}|Sana adını sordu.
+resim|foto/1f333|{ხე}|{კუ};{სახლი};{ვარდი}|Ağaç {ხე} demektir.
+esle|Harfi okunuşuyla eşleştir.|{გ}=g;{ხ}=h;{შ}=ş;{ვ}=v||Bu ünitenin harfleri.
+sec|Boşluğa ne gelir? {მე ___ თურქი.}|{ვარ}|{ხარ};{არის};{ის}|{მე} ile {ვარ} kullanılır.
+sirala|“O Luka değildir.”|{ის არ არის ლუკა.}|{ვარ}|{არ} fiilden önce gelir.
+dinle|{საიდან ხარ?}|Nerelisin?|Kimsin?;Adın ne?;Nasılsın?|Yanıtta {-დან} eki kullanılır.
+yaz|“Sen” sözcüğünü Gürcüce yaz.|{შენ}||{შ ე ნ}
+resim|foto/1f441|{თვალი}|{თოვლი};{გული};{დათვი}|Göz {თვალი} demektir.
+sec|Gürcüce dilinin adı nedir?|{ქართული}|{ქართველი};{საქართველო};{თურქეთი}|Dil için {ქართული} denir.

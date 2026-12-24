@@ -1,0 +1,163 @@
+# ünite|A1|02|{Where are you from?}|Nerelisin?
+
+@ 1|Konuşma|Tanışma
+resim: foto/1f91d
+soz: Where are you from? = Nerelisin?
+soz: I'm from Turkey. = Türkiyeʼdenim.
+soz: Nice to meet you. = Tanıştığımıza memnun oldum.
+soz: too = de, da
+kon: Jack: Hi! I'm Jack. What's your name? = Selam! Ben Jack. Adın ne?
+kon: Elif: Hello, Jack. My name is Elif. = Merhaba Jack. Benim adım Elif.
+kon: Jack: Nice to meet you, Elif. = Memnun oldum Elif.
+kon: Elif: Nice to meet you, too. = Ben de memnun oldum.
+kon: Jack: Where are you from? = Nerelisin?
+kon: Elif: I'm from Turkey. And you? = Türkiyeʼdenim. Ya sen?
+kon: Jack: I'm from England. = İngiltereʼdenim.
+anlat: {From} “-den, -dan” anlamına gelir ama Türkçedeki gibi sona yapışmaz, ülke adından önce gelir: {from Turkey}.
+[dene]
+dinle|{Where are you from?}|Nerelisin?|Adın ne?;Nasılsın?;Neredesin?|{From} -den demektir.
+sirala|“Türkiyeʼdenim.”|{I am from Turkey.}|{is}|{From} ülke adından önce gelir.
+sec|Biri {Nice to meet you.} derse ne yanıt verirsin?|{Nice to meet you, too.}|{I'm from Turkey.};{Good night!};{No, it isn't.}|{Too} “de, da” demektir.
+[test]
+dinle|{I'm from England.}|İngiltereʼdenim.|İngiltere nerede?;İngilizce bilirim.;Türkiyeʼdenim.|{England} İngiltere demektir.
+sec|{Where are you from?} sorusunun yanıtı hangisidir?|{I'm from Turkey.}|{I'm fine, thank you.};{My name is Elif.};{Nice to meet you.}|Nereli olduğunu sordu.
+sec|Boşluğa ne gelir? {I'm ___ Turkey.}|{from}|{too};{to};{a}|{From} -den demektir.
+sirala|“Tanıştığımıza memnun oldum.”|{Nice to meet you.}|{from}|Bu söz kalıptır, olduğu gibi öğren.
+sec|Yeni tanıştığın birine ne dersin?|{Nice to meet you.}|{Goodbye.};{Good night.};{It's a book.}|Tanışınca söylenir.
+
+@ 2|Dil Bilgisi|{we are, they are}
+soz: we = biz
+soz: you = sen, siz
+soz: they = onlar
+orn: We are friends. = Biz arkadaşız.
+orn: You are students. = Siz öğrencisiniz.
+orn: They are from London. = Onlar Londraʼdan.
+anlat: {We}, {you} ve {they} ile hep {are} kullanılır. Kısaca: {we're}, {you're}, {they're}.
+orn: We aren't teachers. = Biz öğretmen değiliz.
+orn: Are they from Turkey? = Onlar Türkiyeʼden mi?
+orn: Yes, they are. = Evet, öyle.
+orn: No, they aren't. = Hayır, değil.
+anlat: {You} hem “sen” hem “siz” demektir. İngilizcede kibar “siz” için ayrı bir sözcük yoktur.
+[dene]
+sec|Boşluğa ne gelir? {We ___ friends.}|{are}|{is};{am};{a}|{We} ile {are} kullanılır.
+sec|“Onlar öğrenci değil.” hangisidir?|{They aren't students.}|{They isn't students.};{They are students.};{Are they students?}|{Are not} kısaca {aren't} olur.
+sirala|“Onlar Londraʼdan mı?”|{Are they from London?}|{is}|Soruda {are} başa gelir.
+[test]
+sec|Tom ve Emma için hangi sözcüğü kullanırsın?|{they}|{he};{she};{it}|Birden çok kişi için {they} denir.
+sec|“Sen ve ben” yerine hangisi gelir?|{we}|{they};{you};{he}|{We} biz demektir.
+dinle|{They're from Turkey.}|Onlar Türkiyeʼden.|Biz Türkiyeʼdeniz.;Sen Türkiyeʼdensin.;O Türkiyeʼden.|{They're} = {they are}
+sirala|“Biz öğretmen değiliz.”|{We aren't teachers.}|{isn't}|{We} ile {aren't} kullanılır.
+sec|{Are you students?} sorusuna “Evet” yanıtı hangisidir?|{Yes, we are.}|{Yes, they are.};{Yes, I are.};{Yes, it is.}|Birden çok kişiye soruldu, “biz” diye yanıt verilir.
+
+@ 3|Sözcük|Ülkeler ve diller
+resim: foto/1f310
+soz: Turkey = Türkiye|foto/1f1f9-1f1f7
+soz: Turkish = Türk, Türkçe
+soz: England = İngiltere
+soz: English = İngiliz, İngilizce
+soz: Germany = Almanya|foto/1f1e9-1f1ea
+soz: German = Alman, Almanca
+soz: Japan = Japonya|foto/1f1ef-1f1f5
+soz: Japanese = Japon, Japonca
+soz: country = ülke
+orn: I'm from Turkey. I'm Turkish. = Türkiyeʼdenim. Türkʼüm.
+orn: Yuki is from Japan. She's Japanese. = Yuki Japonyaʼdan. O Japon.
+orn: Is it an English book? = Bu İngilizce bir kitap mı?
+anlat: Ülke, dil ve milliyet adları İngilizcede her zaman büyük harfle başlar: {English}, {Turkish}.
+anlat: Türkiyeʼnin adını uluslararası yazışmalarda {Türkiye} diye de görebilirsin. İkisi de aynı ülkedir.
+[dene]
+resim|foto/1f1ef-1f1f5|{Japan}|{Germany};{Turkey};{England}|Japonya {Japan} demektir.
+sec|Hans Almanyaʼdan. O nedir?|{German}|{Germany};{English};{Japanese}|{Germany} ülke, {German} milliyettir.
+sec|Hangisi doğru yazılmıştır?|{I'm Turkish.}|{I'm turkish.};{i'm Turkish.};{I'm Turkey.}|Milliyet adı büyük harfle başlar.
+[test]
+resim|foto/1f1f9-1f1f7|{Turkey}|{Japan};{Germany};{English}|Türkiye {Turkey} demektir.
+dinle|{Japanese}|Japon, Japonca|Japonya;Alman, Almanca;İngiliz, İngilizce|{Japan} ülke, {Japanese} milliyet ve dildir.
+sec|Boşluğa ne gelir? {Emma is from England. She's ___.}|{English}|{England};{German};{Turkey}|İngiliz {English} demektir.
+sirala|“O Almanyaʼdan.” (erkek)|{He is from Germany.}|{German}|{From} sözcüğünden sonra ülke adı gelir.
+esle|Eşleştir.|{Turkey}=Türkiye;{Turkish}=Türkçe;{Germany}=Almanya;{country}=ülke||Ülke ile dili birbirinden ayır.
+
+@ 4|Dil Bilgisi|Soru sözcükleri — {what, where, who}
+soz: what = ne
+soz: where = nerede, nereye
+soz: who = kim
+orn: What is it? It's a map. = Bu ne? Bu bir harita.
+orn: Where is my bag? It's on the desk. = Çantam nerede? Sıranın üstünde.
+orn: Who is she? She's my teacher. = O kim? O benim öğretmenim.
+anlat: Soru sözcüğü başa gelir, arkasından {is} ya da {are} gelir.
+anlat: Konuşurken kısalır: {What's}, {Where's}, {Who's}.
+soz: map = harita|foto/1f5fa
+kon: Emma: Who's that boy? = O çocuk kim?
+kon: Tom: That's Jack. He's from London. = O Jack. Londraʼdan.
+kon: Emma: Where's his bag? = Çantası nerede?
+kon: Tom: I don't know! = Bilmiyorum!
+[dene]
+sec|Boşluğa ne gelir? {___ is she? She's my friend.}|{Who}|{What};{Where};{How}|Yanıt bir kişi, bu yüzden {Who} sorulur.
+sec|{Where's my book?} neyi sorar?|kitabın yerini|kitabın adını;kitabın sahibini;kitabın rengini|{Where} nerede demektir.
+sirala|“Bu ne?”|{What is it?}|{Who}|Önce soru sözcüğü, sonra {is}.
+[test]
+sec|Boşluğa ne gelir? {___ is your bag? It's on the desk.}|{Where}|{Who};{What};{How}|Yanıt bir yer.
+sec|Boşluğa ne gelir? {___ is it? It's a globe.}|{What}|{Who};{Where};{How}|Yanıt bir eşya.
+dinle|{Who's he?}|O kim?|O nerede?;Bu ne?;O nasıl?|{Who's} = {who is}
+sirala|“Tom nerede?”|{Where is Tom?}|{What}|{Where} başa gelir.
+esle|Eşleştir.|{what}=ne;{where}=nerede;{who}=kim;{how}=nasıl||Dört soru sözcüğü.
+
+@ 5|Harf ve Ses|{w} ve {v}
+anlat: Türkçede tek bir “v” sesi vardır. İngilizcede iki ayrı ses vardır.
+anlat: {W} için dudaklarını “u” der gibi yuvarla, dişlerin dudağına değmesin: {what, where, we, water}.
+anlat: {V} için üst dişlerini alt dudağına değdir: {very, video, violin}.
+soz: water = su|foto/1f4a7
+soz: watch = kol saati|foto/231a
+soz: window = pencere|foto/1fa9f
+soz: violin = keman|foto/1f3bb
+soz: vet = veteriner
+soz: wet = ıslak
+orn: The vet is wet. = Veteriner ıslak.
+orn: We are very well. = Çok iyiyiz.
+anlat: {Who} sözcüğünde {w} okunmaz, “huu” gibi duyulur.
+[dene]
+dinle|{wet}|ıslak|veteriner;pencere;su|Dudaklar yuvarlak: {w}.
+dinle|{vet}|veteriner|ıslak;keman;saat|Dişler dudağa değiyor: {v}.
+sec|Hangisinde {w} harfi okunmaz?|{who}|{water};{we};{window}|{Who} “huu” gibi okunur.
+[test]
+resim|foto/1f4a7|{water}|{watch};{window};{violin}|Su {water} demektir.
+resim|foto/1f3bb|{violin}|{vet};{water};{wet}|Keman {violin} demektir.
+dinle|{window}|pencere|su;kol saati;ıslak|{Window} pencere demektir.
+sec|{W} sesi çıkarken dudaklar nasıldır?|yuvarlak|kapalı;dişlere değiyor;yana çekik|“U” der gibi yuvarlanır.
+resim|foto/231a|{watch}|{water};{wet};{window}|Kol saati {watch} demektir.
+
+@ 6|Okuma|{My friends} — Arkadaşlarım
+resim: kesif/ok-bahce
+soz: school = okul
+soz: also = ayrıca, de
+
+oku: Hello! I'm Elif. I'm from Turkey. = Merhaba! Ben Elif. Türkiyeʼdenim.
+oku: I'm a student at a school in London. = Londraʼda bir okulda öğrenciyim.
+oku: These are my friends, Jack and Yuki. = Bunlar arkadaşlarım Jack ve Yuki.
+oku: Jack is English. He's from York. = Jack İngiliz. Yorkʼtan.
+oku: Yuki is from Japan. She's very funny. = Yuki Japonyaʼdan. Çok komik biri.
+oku: Our teacher is Mr Evans. He isn't English. He's from Wales! = Öğretmenimiz Bay Evans. O İngiliz değil. Gallerʼden!
+oku: We are from four countries, and we are friends. = Dört ayrı ülkeden geliyoruz ve arkadaşız.
+kultur: Birleşik Krallıkʼta ({the United Kingdom}) dört ülke vardır: {England}, {Scotland}, {Wales} ve {Northern Ireland}. Bu yüzden Gallerʼden ya da İskoçyaʼdan birine “İngiliz” denmez. Hepsi için {British} denebilir.
+anlat: Şimdi sen yaz: Adını, ülkeni ve bir arkadaşını üç cümleyle anlat.
+[dene]
+sec|Yuki nereli?|Japonyaʼdan|Türkiyeʼden;Gallerʼden;Almanyaʼdan|{Yuki is from Japan.}
+sec|Okul hangi şehirde?|Londraʼda|Yorkʼta;İstanbulʼda;Tokyoʼda|{a school in London}
+sec|Mr Evans nereli?|{Wales}|{England};{Japan};{Turkey}|{He's from Wales!}
+[test]
+sec|Jack nereli?|Yorkʼtan|Londraʼdan;Gallerʼden;İskoçyaʼdan|{He's from York.}
+sec|Kim çok komik biri?|{Yuki}|{Jack};{Elif};{Mr Evans}|{She's very funny.}
+sec|Birleşik Krallıkʼta kaç ülke vardır?|dört|iki;üç;yedi|İngiltere, İskoçya, Galler ve Kuzey İrlanda.
+sec|İskoçyaʼdan birine ne denebilir?|{British}|{English};{German};{Turkish}|{English} yalnız İngiltereʼden olanlar içindir.
+sirala|“Onlar benim arkadaşlarım.”|{They are my friends.}|{is}|{They} ile {are} kullanılır.
+
+@@ünite testi
+dinle|{Nice to meet you.}|Tanıştığımıza memnun oldum.|Nerelisin?;Nasılsın?;Görüşürüz.|Tanışınca söylenir.
+sec|{Where are you from?} neyi sorar?|nereli olduğunu|nasıl olduğunu;adını;yaşını|{From} -den demektir.
+sec|Boşluğa ne gelir? {They ___ from Japan.}|{are}|{is};{am};{a}|{They} ile {are} kullanılır.
+sirala|“Biz Türkiyeʼdeniz.”|{We are from Turkey.}|{Turkish}|{From} sözcüğünden sonra ülke adı gelir.
+sec|{She's from Germany. She's ___.}|{German}|{Germany};{English};{Japanese}|Alman {German} demektir.
+sec|{Who is he?} sorusunun yanıtı hangisidir?|{He's my teacher.}|{It's a map.};{It's on the desk.};{I'm fine.}|{Who} bir kişiyi sorar.
+dinle|{Where's the map?}|Harita nerede?|Bu harita mı?;Harita kimin?;Bu ne?|{Where's} = {where is}
+resim|foto/1f5fa|{map}|{watch};{globe};{window}|Harita {map} demektir.
+yaz|“Su” sözcüğünü İngilizce yaz.|{water}||{w} ile başlar.
+sec|Hangisi doğrudur?|{We aren't English.}|{We isn't English.};{We not English.};{We no are English.}|{Are not} kısaca {aren't} olur.

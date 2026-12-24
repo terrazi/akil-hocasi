@@ -1,0 +1,168 @@
+# ünite|A1|03|{How old are you?}|Kaç yaşındasın?
+
+@ 1|Sözcük|0ʼdan 10ʼa sayılar
+soz: zero = sıfır
+soz: one = bir|foto/31-20e3
+soz: two = iki|foto/32-20e3
+soz: three = üç|foto/33-20e3
+soz: four = dört|foto/34-20e3
+soz: five = beş|foto/35-20e3
+soz: six = altı|foto/36-20e3
+soz: seven = yedi|foto/37-20e3
+soz: eight = sekiz|foto/38-20e3
+soz: nine = dokuz|foto/39-20e3
+soz: ten = on|foto/1f51f
+anlat: {Two} sözcüğünde {w}, {eight} sözcüğünde {gh} okunmaz. {One} ise “van” değil, dudak yuvarlayarak “wan” gibi başlar.
+orn: One book, two books, three books. = Bir kitap, iki kitap, üç kitap.
+anlat: Türkçede “iki kitap” deriz. İngilizcede birden çoksa sözcüğe {-s} eklenir: {two books}.
+[dene]
+resim|foto/33-20e3|{three}|{two};{ten};{six}|Üç {three} demektir.
+dinle|{eight}|sekiz|dokuz;altı;on|{Eight} sözcüğünde {gh} okunmaz.
+sec|“iki kitap” hangisidir?|{two books}|{two book};{twos book};{a two book}|Birden çoksa {-s} eklenir.
+[test]
+resim|foto/37-20e3|{seven}|{six};{nine};{five}|Yedi {seven} demektir.
+dinle|{nine}|dokuz|beş;on;bir|{Nine} dokuz demektir.
+sec|{two} + {three} kaç eder?|{five}|{four};{six};{seven}|2 + 3 = 5
+sec|{ten} - {one} kaç eder?|{nine}|{eight};{seven};{zero}|10 - 1 = 9
+yaz|“Dört” sözcüğünü İngilizce yaz.|{four}||{u} harfini unutma.
+
+@ 2|Sözcük|11ʼden 100ʼe
+soz: eleven = on bir
+soz: twelve = on iki
+soz: thirteen = on üç
+soz: fifteen = on beş
+soz: eighteen = on sekiz
+soz: twenty = yirmi
+soz: thirty = otuz
+soz: forty = kırk
+soz: fifty = elli
+soz: hundred = yüz
+anlat: 13ʼten 19ʼa kadar sayılar {-teen} ile biter: {fourteen, sixteen, seventeen, nineteen}.
+anlat: Onluklar {-ty} ile biter: {sixty, seventy, eighty, ninety}. Aralarına kısa çizgi konur: {twenty-one} = 21.
+orn: Thirteen or thirty? = On üç mü, otuz mu?
+anlat: En çok bunlar karışır! {-teen} sözcüğünde vurgu sondadır: thirTEEN. {-ty} sözcüğünde vurgu baştadır: THIRty.
+anlat: Dikkat: {four} ve {fourteen} sözcüklerinde {u} vardır, {forty} sözcüğünde yoktur.
+[dene]
+dinle|{thirty}|30|13;33;20|Vurgu başta: THIRty.
+dinle|{fifteen}|15|50;5;55|Vurgu sonda: fifTEEN.
+sec|21 nasıl yazılır?|{twenty-one}|{twelve-one};{two-one};{twenty-ten}|Onluk, kısa çizgi ve birlik.
+[test]
+dinle|{twelve}|12|20;11;2|{Twelve} on iki, {twenty} yirmi demektir.
+dinle|{forty}|40|14;4;44|Vurgu baştaysa onluktur.
+sec|{sixty-five} kaçtır?|65|56;605;15|{Sixty} altmış, {five} beş.
+sec|{one hundred} kaçtır?|100|10;1000;11|{Hundred} yüz demektir.
+esle|Eşleştir.|{thirteen}=13;{thirty}=30;{eighteen}=18;{eighty}=80||{-teen} ile {-ty} eklerine dikkat et.
+
+@ 3|Dil Bilgisi|{How old are you?}
+resim: foto/1f382
+soz: How old are you? = Kaç yaşındasın?
+soz: years old = yaşında
+orn: I'm nine years old. = Dokuz yaşındayım.
+orn: I'm nine. = Dokuz yaşındayım.
+orn: How old is she? = O kaç yaşında?
+orn: She's thirty-two. = Otuz iki yaşında.
+anlat: Yaş söylerken {am, is, are} kullanılır. {I have} denmez.
+kon: Jack: How old are you, Elif? = Kaç yaşındasın Elif?
+kon: Elif: I'm twelve. And you? = On iki yaşındayım. Ya sen?
+kon: Jack: I'm eleven. My birthday is tomorrow! = On bir. Doğum günüm yarın!
+kon: Elif: Happy birthday, Jack! = Doğum günün kutlu olsun Jack!
+kultur: İngiltereʼde yeni tanıştığın bir yetişkine yaşını sormak kaba sayılabilir. Çocuklar arasında ise bu soru çok olağandır.
+[dene]
+dinle|{How old are you?}|Kaç yaşındasın?|Nasılsın?;Nerelisin?;Kimsin?|{Old} yaşlı, eski demektir. {How old} ise yaşı sorar.
+sirala|“On yaşındayım.”|{I am ten years old.}|{have}|Yaş için {am} kullanılır.
+sec|Doğum günü olan arkadaşına ne dersin?|{Happy birthday!}|{Good night!};{How old!};{Goodbye!}|“Doğum günün kutlu olsun!”
+[test]
+sec|{How old are you?} sorusunun yanıtı hangisidir?|{I'm eleven.}|{I'm fine.};{I'm Tom.};{I'm from York.}|Yaşını sordu.
+sec|Hangisi doğrudur?|{He is six years old.}|{He has six years old.};{He are six years old.};{He six years.}|Yaş {is} ile söylenir.
+dinle|{She's twenty.}|O yirmi yaşında.|O on iki yaşında.;Ben yirmi yaşındayım.;O seksen yaşında.|{Twenty} yirmi demektir.
+sirala|“O kaç yaşında?” (erkek)|{How old is he?}|{are}|{He} ile {is} kullanılır.
+sec|İngiltereʼde yeni tanıştığın bir yetişkine hangisini sormamak daha kibardır?|{How old are you?}|{How are you?};{What's your name?};{Where are you from?}|Yetişkine yaş sormak kaba sayılabilir.
+
+@ 4|Harf ve Ses|{th} sesleri
+anlat: {Th} Türkçede olmayan bir sestir. Dilinin ucunu dişlerinin arasına koy ve hava üfle: {three, thank you, thirteen}.
+anlat: Bazı sözcüklerde aynı biçimde durup sesini de katarsın: {this, that, they, mother}.
+soz: three = üç|foto/33-20e3
+soz: thing = şey
+soz: tooth = diş|foto/1f9b7
+soz: bath = küvet, banyo|foto/1f6c1
+soz: mother = anne
+soz: tree = ağaç|foto/1f333
+orn: Three trees. = Üç ağaç.
+orn: This is my mother. = Bu benim annem.
+anlat: {Three} yerine {tree} dersen “ağaç” demiş olursun!
+[dene]
+dinle|{three}|üç|ağaç;diş;şey|Dil dişlerin arasındadır.
+dinle|{tree}|ağaç|üç;küvet;anne|Burada düz bir {t} var.
+sec|{Th} derken dilin ucu nerededir?|dişlerin arasında|boğazda;damakta;dudakta|Hafifçe üfle.
+[test]
+resim|foto/1f9b7|{tooth}|{bath};{tree};{thing}|Diş {tooth} demektir.
+resim|foto/1f6c1|{bath}|{tooth};{three};{mother}|Küvet {bath} demektir.
+dinle|{mother}|anne|üç;şey;diş|{Mother} anne demektir.
+sirala|“Bu benim annem.”|{This is my mother.}|{are}|{This} bu demektir.
+sec|“Üç ağaç” hangisidir?|{three trees}|{tree threes};{three tree};{trees three}|Önce sayı, sonra çoğul sözcük gelir.
+
+@ 5|Dinleme|Telefon numaran kaç?
+resim: foto/1f4de
+soz: phone number = telefon numarası
+soz: What's your phone number? = Telefon numaran kaç?
+soz: again = yine, tekrar
+soz: slowly = yavaşça
+orn: My number is 0-7-5-3-6. = Numaram 0-7-5-3-6.
+anlat: Telefon numarasında rakamlar tek tek okunur. 0 için {zero} ya da {oh} denir. Aynı rakam iki kez gelirse {double} denir: 44 → {double four}.
+soz: double = çift, iki kez
+kon: Nurse: What's your name? = Adın ne?
+kon: Elif: Elif Kaya. = Elif Kaya.
+kon: Nurse: How do you spell "Kaya"? = “Kaya” nasıl yazılıyor?
+kon: Elif: K, A, Y, A. = K, A, Y, A.
+kon: Nurse: And your phone number? = Peki telefon numaran?
+kon: Elif: Oh, two, double seven, five. = Sıfır, iki, yedi yedi, beş.
+kon: Nurse: Again, please. Slowly. = Tekrar lütfen. Yavaşça.
+[dene]
+dinle|{double five}|55|15;50;5|{Double} aynı rakam iki kez demektir.
+dinle|{oh, two, nine}|029|129;290;092|{Oh} telefon numarasında sıfırdır.
+sec|Karşındaki çok hızlı konuştu. Ne dersin?|{Again, please.}|{Goodbye.};{I'm ten.};{Happy birthday!}|{Again} tekrar demektir.
+[test]
+dinle|{three, double eight, one}|3881|3811;8831;3818|{Double eight} 88 demektir.
+dinle|{six, oh, four}|604|640;614;504|{Oh} sıfır demektir.
+sec|{What's your phone number?} neyi sorar?|telefon numaranı|telefonunun rengini;adresini;yaşını|{Phone number} telefon numarası demektir.
+sec|Konuşmada Elifʼin numarası hangisidir?|02775|02757;22775;02705|{Oh, two, double seven, five.}
+sirala|“Adın nasıl yazılıyor?”|{How do you spell your name?}|{are}|{Spell} harf harf söylemektir.
+
+@ 6|Okuma|{My ID card} — Kimlik kartım
+resim: foto/1faaa
+soz: first name = ad
+soz: surname = soyadı
+soz: age = yaş
+soz: class = sınıf
+soz: address = adres
+oku: This is my school card. = Bu benim okul kartım.
+oku: First name: Elif. Surname: Kaya. = Ad: Elif. Soyadı: Kaya.
+oku: Age: twelve. Class: 7B. = Yaş: on iki. Sınıf: 7B.
+oku: Country: Turkey. = Ülke: Türkiye.
+oku: Address: 15 Green Street, London. = Adres: Green Street No. 15, Londra.
+oku: My house is number fifteen, not fifty! = Evim on beş numara, elli değil!
+oku: Jack is always at the wrong house. = Jack hep yanlış eve gidiyor.
+kultur: İngiltereʼde adres yazarken önce kapı numarası, sonra sokak adı gelir: {15 Green Street}. Türkiyeʼde ise önce sokak adı yazılır.
+anlat: Şimdi sen yaz: Bu kartı kendi bilgilerinle doldur. Gerçek adresini ve telefonunu internette kimseyle paylaşma.
+[dene]
+sec|Elifʼin soyadı nedir?|{Kaya}|{Elif};{Green};{London}|{Surname} soyadı demektir.
+sec|Elifʼin evi kaç numara?|15|50;12;7|{My house is number fifteen.}
+sec|{Age} ne demektir?|yaş|ad;adres;ülke|{Age: twelve.}
+[test]
+sec|Elif hangi sınıfta?|7B|12B;15A;7A|{Class: 7B.}
+sec|Jack neden yanlış eve gidiyor?|15 ile 50ʼyi karıştırıyor.|Sokağı bilmiyor.;Kartı kaybetti.;Londraʼda değil.|{Fifteen} ve {fifty} çok benzer duyulur.
+sec|İngiltereʼde adreste önce ne yazılır?|kapı numarası|ülke;şehir;soyadı|{15 Green Street}
+sirala|“Bu benim okul kartım.”|{This is my school card.}|{am}|{This is} bu ...dır demektir.
+sec|Forma soyadını nereye yazarsın?|{Surname}|{First name};{Age};{Class}|{First name} adındır.
+
+@@ünite testi
+dinle|{How old is she?}|O kaç yaşında?|O nasıl?;O kim?;Sen kaç yaşındasın?|{How old} yaşı sorar.
+dinle|{fourteen}|14|40;4;44|Vurgu sonda: fourTEEN.
+sec|{seven} + {four} kaç eder?|{eleven}|{twelve};{ten};{seventeen}|7 + 4 = 11
+sirala|“On iki yaşındayım.”|{I'm twelve years old.}|{have}|Yaş için {I'm} kullanılır.
+sec|98 nasıl yazılır?|{ninety-eight}|{nineteen-eight};{eighty-nine};{nine-eight}|{Ninety} doksan demektir.
+resim|foto/38-20e3|{eight}|{three};{six};{eighty}|Sekiz {eight} demektir.
+dinle|{double two, five}|225|252;25;2225|{Double two} 22 demektir.
+yaz|“Üç” sözcüğünü İngilizce yaz.|{three}||{th} ile başlar.
+sec|“beş kitap” hangisidir?|{five books}|{five book};{a five books};{fives book}|Birden çoksa {-s} eklenir.
+sec|{Surname} ne demektir?|soyadı|ad;takma ad;adres|{First name} ad, {surname} soyadı demektir.
