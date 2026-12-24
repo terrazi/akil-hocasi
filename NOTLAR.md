@@ -52,3 +52,4 @@ YARIŞMA 2. grup yazıldı (24.12 20:30): toplam 45+45 soru. "genel bilgi" ile b
 YARIŞMA 3. grup yazıldı (24.12 21:20): toplam 75+75. Kaynak eklemek için yarisma/kaynakla.py. Kalan "genel bilgi" satırları sonraki grupta kontrol edilecek.
 ZAMANLAMA (kullanıcı 24.12 21:21): her iş bitince saate bak, sıradaki işi 1 DAKİKA sonrasına kur (15 dk değil).
 YARIŞMA 4. grup yazıldı (24.12 21:40): toplam 108+108. Kaynaksız 7 satır kaldı (Londra başkent, üç aslan, Buckingham, Cornwall, Nightingale, Cook, Kavkasioni).
+YARIŞMA 5. grup yazıldı (24.12 22:10): toplam ka 143 + en 144 = 287. Kaynaksız yalnız 2 satır (ka_05: masal başlangıcı, salamuri).
