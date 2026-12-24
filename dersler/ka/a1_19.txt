@@ -1,0 +1,175 @@
+# ünite|A1|19|{იყო და არა იყო რა}|İlk masalım
+
+@ 1|Edebiyat|Masal ülkesi
+resim: kesif/ma-sato
+soz: ზღაპარი = masal
+soz: მეფე = kral
+soz: დედოფალი = kraliçe
+soz: დევი = dev
+soz: გმირი = kahraman
+soz: სასახლე = saray
+soz: გვირგვინი = taç|foto/1f451
+soz: ჯადოსნური = sihirli
+soz: ძლიერი = güçlü
+soz: ჭკვიანი = akıllı
+soz: კეთილი = iyi yürekli
+soz: ბოროტი = kötü yürekli
+anlat: Tanıdık bir sözcük buldun mu? {დევი} Türkçede de “dev”!
+orn: მეფე სასახლეში ცხოვრობს. = Kral sarayda yaşar.
+orn: დევი ძლიერია, მაგრამ ჭკვიანი არ არის. = Dev güçlüdür ama akıllı değildir.
+[dene]
+resim|foto/1f451|{გვირგვინი}|{სასახლე};{ქუდი};{ზღაპარი}|Taç {გვირგვინი} demektir.
+dinle|{სასახლე}|saray|taç;dev;masal|İçinde {სახლი} sözcüğüne benzeyen bir parça var!
+sec|{კეთილი} sözcüğünün karşıtı hangisidir?|{ბოროტი}|{ძლიერი};{ჭკვიანი};{ჯადოსნური}|İyi ve kötü yürekli.
+[test]
+sec|{დევი} ne demektir?|dev|deve;kral;kahraman|Türkçedekiyle aynı!
+sec|Sarayda kim yaşar?|{მეფე და დედოფალი}|{ექიმი და მოლარე};{მძღოლი და მგზავრი};{მასწავლებელი და მოსწავლე}|Kral ve kraliçe.
+dinle|{ჭკვიანი}|akıllı|güçlü;sihirli;kötü yürekli|{ჭკვიანი} akıllı demektir.
+sirala|“Kral büyük bir sarayda yaşar.”|{მეფე დიდ სასახლეში ცხოვრობს.}|{დიდი}|{დიდი} → {დიდ სასახლეში}
+esle|Eşleştir.|{ზღაპარი}=masal;{გმირი}=kahraman;{ძლიერი}=güçlü;{ჯადოსნური}=sihirli||Masal sözcükleri.
+
+@ 2|Dil Bilgisi|Neden? Çünkü ...
+soz: რატომ? = neden?
+soz: იმიტომ რომ = çünkü
+soz: ამიტომ = bu yüzden
+soz: იცინი = gülüyorsun
+soz: ვიცინი = gülüyorum
+soz: სასაცილო = komik
+soz: მოწყენილი = üzgün, keyifsiz
+orn: რატომ იცინი? = Neden gülüyorsun?
+orn: იმიტომ რომ ფილმი სასაცილოა. = Çünkü film komik.
+orn: ავად ვარ, ამიტომ სახლში ვარ. = Hastayım, bu yüzden evdeyim.
+anlat: {იმიტომ რომ} nedenin önüne, {ამიტომ} sonucun önüne gelir.
+kon: დედა: ლუკა, რატომ ხარ მოწყენილი? = Luka, neden keyifsizsin?
+kon: ლუკა: იმიტომ რომ დღეს კვირაა. = Çünkü bugün pazar.
+kon: დედა: კვირა კარგი დღეა! = Pazar güzel bir gün!
+kon: ლუკა: დიახ, მაგრამ ხვალ ორშაბათია! = Evet ama yarın pazartesi!
+[dene]
+sec|Luka neden keyifsiz?|Yarın pazartesi.|Hava kötü.;Karnı aç.;Topu kayboldu.|{ხვალ ორშაბათია!}
+sec|Boşluğa ne gelir? {ქურთუკი მაცვია, ___ ცივა.}|{იმიტომ რომ}|{ამიტომ};{რატომ};{მაგრამ}|Soğuk olması nedendir.
+dinle|{რატომ იცინი?}|Neden gülüyorsun?|Neden üzgünsün?;Neye gülüyor?;Ne zaman geldin?|{რატომ} neden demektir.
+[test]
+sec|Boşluğa ne gelir? {წვიმს, ___ ქოლგა მაქვს.}|{ამიტომ}|{იმიტომ რომ};{რატომ};{როდის}|Şemsiye sonuçtur.
+sirala|“Gülüyorum çünkü film komik.”|{ვიცინი, იმიტომ რომ ფილმი სასაცილოა.}|{ამიტომ}|{იმიტომ რომ} çünkü demektir.
+sec|{რატომ?} sorusunun yanıtı neyle başlar?|{იმიტომ რომ ...}|{როდის ...};{სად ...};{გილოცავ ...}|“Çünkü ...”
+dinle|{ავად ვარ, ამიტომ სახლში ვარ.}|Hastayım, bu yüzden evdeyim.|Evdeyim ama hasta değilim.;Hastaydım, okula gittim.;Hastayım çünkü soğuk.|{ამიტომ} bu yüzden demektir.
+sec|{სასაცილო} ne demektir?|komik|sıkıcı;üzgün;korkunç|{იცინი} gülüyorsun sözcüğüyle akrabadır.
+
+@ 3|Dil Bilgisi|Vardı, istiyordu, dedi
+soz: ჰქონდა = vardı (onun bir şeyi)
+soz: ჰყავდა = vardı (onun bir kişisi, hayvanı)
+soz: უნდოდა = istiyordu
+soz: მქონდა = vardı (benim)
+soz: მინდოდა = istiyordum
+soz: თქვა = dedi
+anlat: {აქვს} vardır → {ჰქონდა} vardı. {ჰყავს} vardır → {ჰყავდა} vardı. {უნდა} istiyor → {უნდოდა} istiyordu.
+orn: კაცს ერთი ცხენი ჰყავდა. = Adamın bir atı vardı.
+orn: მეფეს დიდი სასახლე ჰქონდა. = Kralın büyük bir sarayı vardı.
+orn: გოგოს ყვავილი უნდოდა. = Kız çiçek istiyordu.
+orn: „მოდი!“ თქვა მეფემ. = “Gel!” dedi kral.
+anlat: {თქვა} da geçmiş zaman fiilidir, bu yüzden söyleyen {-მ/-მა} alır: {მეფემ თქვა, დევმა თქვა}.
+[dene]
+sec|“Kralın bir atı vardı.” hangisidir?|{მეფეს ერთი ცხენი ჰყავდა.}|{მეფეს ერთი ცხენი ჰქონდა.};{მეფემ ერთი ცხენი თქვა.};{მეფე ერთი ცხენი იყო.}|At canlıdır: {ჰყავდა}.
+dinle|{წყალი მინდოდა.}|Su istiyordum.|Su istiyorum.;Suyu içtim.;Su istiyordu.|{მინდა} istiyorum, {მინდოდა} istiyordum.
+sec|Boşluğa ne gelir? {„არა!“ თქვა დევ___.}|{-მა}|{-ს};{-ში};{-ი}|Söyleyen kişi {-მა} alır.
+[test]
+sec|Boşluğa ne gelir? {ბიჭს ჯადოსნური წიგნი ___.}|{ჰქონდა}|{ჰყავდა};{იყვნენ};{თქვა}|Kitap cansızdır.
+sirala|“Kız elma istiyordu.”|{გოგოს ვაშლი უნდოდა.}|{გოგომ}|İsteyen kişi {-ს} alır.
+sec|“Gel!” dedi nine. Hangisi doğrudur?|{„მოდი!“ თქვა ბებიამ.}|{„მოდი!“ თქვა ბებიას.};{„მოდი!“ უნდოდა ბებიამ.};{„მოდი!“ თქვა ბებიაში.}|Söyleyen {-მ} alır.
+dinle|{მეფეს სასახლე ჰქონდა.}|Kralın bir sarayı vardı.|Kralın bir sarayı var.;Kral saray istiyordu.;Kral saraydaydı.|{ჰქონდა} vardı demektir.
+esle|Eşleştir.|{თქვა}=dedi;{უნდოდა}=istiyordu;{იყო}=idi;{ნახა}=gördü||Masal fiilleri.
+
+@ 4|Okuma|Natsarkekia ile dev
+resim: kesif/do-magara
+soz: გზა = yol
+soz: ქვა = taş|foto/1faa8
+soz: ყველი = peynir|foto/1f9c0
+soz: შეეშინდა = korktu
+soz: გაიქცა = kaçtı
+oku: იყო და არა იყო რა, იყო ერთი ბიჭი, ნაცარქექია. = Bir varmış bir yokmuş, Natsarkekia adında bir oğlan varmış.
+oku: ის პატარა იყო, მაგრამ ძალიან ჭკვიანი. = Küçükmüş ama çok akıllıymış.
+oku: ერთ დღეს გზაზე დევი ნახა. = Bir gün yolda bir dev görmüş.
+oku: „მე ყველაზე ძლიერი ვარ!“ თქვა დევმა. = “En güçlü benim!” demiş dev.
+oku: ნაცარქექიას ჯიბეში ყველი ჰქონდა. = Natsarkekiaʼnın cebinde peynir varmış.
+oku: „ნახე, ეს ქვაა“, თქვა ბიჭმა. = “Bak, bu bir taş” demiş oğlan.
+oku: ყველიდან წყალი წამოვიდა! = Peynirden su akmış!
+oku: დევს შეეშინდა და გაიქცა. = Dev korkmuş ve kaçmış.
+soz: წამოვიდა = aktı, geldi
+kultur: {ნაცარქექია} “kül eşeleyen” demektir. Bütün gün ocak başında oturan ama devleri aklıyla yenen bir halk masalı kahramanıdır. Türk masallarındaki Keloğlanʼa çok benzer!
+[dene]
+sec|Natsarkekiaʼnın cebinde ne vardı?|{ყველი}|{ქვა};{წყალი};{ფული}|{ჯიბეში ყველი ჰქონდა.}
+sec|Dev elindekini ne sandı?|taş|peynir;ekmek;elma|{ეს ქვაა!}
+sec|Natsarkekia hangi Türk masal kahramanına benzer?|Keloğlan|Nasreddin Hocaʼnın eşeği;Kırmızı Başlıklı Kız;Padişah|İkisi de aklıyla kazanır.
+[test]
+sec|Dev neden kaçtı?|Oğlanın taşı sıkıp su çıkardığını sandı.|Yağmur yağdı.;Oğlan ona vurdu.;Karnı acıktı.|{დევს შეეშინდა.}
+sec|Bu masalın öğüdü ne olabilir?|Akıl, güçten üstün olabilir.|Peynir yemek iyidir.;Yolda yürümek tehlikelidir.;Büyük olan hep kazanır.|Küçük oğlan deve karşı aklını kullandı.
+sirala|“Bir gün bir dev gördü.”|{ერთ დღეს დევი ნახა.}|{ერთი}|{ერთი} → {ერთ დღეს}
+dinle|{დევს შეეშინდა.}|Dev korktu.|Dev kaçtı.;Dev güldü.;Devden korktu.|{შეეშინდა} korktu demektir.
+sec|{ნაცარქექია} ne demektir?|kül eşeleyen|dev yenen;peynir satan;yolda yürüyen|Kültür notuna bak.
+
+@ 5|Edebiyat|Ninni: {იავნანა}
+resim: foto/1f319
+soz: იავნანა = Gürcü ninnisi
+soz: სიმღერა = şarkı
+soz: დაიძინე = uyu
+soz: სძინავს = uyuyor
+soz: ცა = gökyüzü
+soz: ბრწყინავს = parlıyor
+anlat: Gürcü ninnilerinde yumuşak {ნანა} sesi yinelenir. Aşağıdaki kısa ninniyi bu ders için yazdık.
+oku: მთვარე უკვე ცაზეა, = Ay artık gökte,
+oku: ჩიტს ბუდეში სძინავს. = Kuş yuvasında uyuyor.
+oku: დაიძინე, პატარავ, = Uyu küçüğüm,
+oku: ვარსკვლავი ბრწყინავს. = Yıldız parlıyor.
+soz: ბუდე = yuva|foto/1fab9
+soz: პატარავ = küçüğüm (seslenirken)
+anlat: Son ses benzerliğine kafiye denir: {სძინავს – ბრწყინავს}. İkisi de {-ინავს} ile bitiyor.
+kultur: Eskiden {იავნანა} yalnız uyutmak için değil, hasta çocukları iyileştirmek umuduyla da söylenirdi. Yazar İakob Gogebaşviliʼnin ünlü öyküsünde, küçükken ailesinden ayrı düşen Keto annesini söylediği ninniden tanır.
+[dene]
+sec|{იავნანა} nedir?|ninni|dans;yemek;masal devi|Çocukları uyutmak için söylenir.
+sec|Ninnide kuş nerede uyuyor?|{ბუდეში}|{ცაზე};{სახლში};{ხეზე}|{ჩიტს ბუდეში სძინავს.}
+dinle|{დაიძინე!}|Uyu!|Uyan!;Dinlen!;Şarkı söyle!|{დაიძინე} uyu demektir.
+[test]
+sec|{სძინავს} ile kafiyeli olan hangisidir?|{ბრწყინავს}|{ვარსკვლავი};{ცაზეა};{მთვარე}|İkisi de {-ინავს} ile biter.
+sec|Gogebaşviliʼnin öyküsünde Keto annesini neyle tanır?|ninnisiyle|yüzüyle;mektubuyla;elbisesiyle|Kültür notuna bak.
+sirala|“Ay artık gökte.”|{მთვარე უკვე ცაზე არის.}|{მზე}|{მთვარე} gökteki ay demektir.
+dinle|{ვარსკვლავი ბრწყინავს.}|Yıldız parlıyor.|Güneş parlıyor.;Yıldız uyuyor.;Ay parlıyor.|{ბრწყინავს} parlıyor demektir.
+sec|{ჩიტს სძინავს} cümlesinde uyuyan hangi eki alır?|{-ს}|{-მ};{-ში};{-ით}|Uyuyan kişi ya da hayvan {-ს} alır.
+
+@ 6|Yazma|Kendi masalını yaz
+resim: foto/1f408
+soz: ერთ დღეს = bir gün
+soz: უცებ = birden
+soz: ჯერ = önce
+soz: მერე = sonra
+soz: ბოლოს = sonunda
+oku: იყო და არა იყო რა, იყო ერთი პატარა კატა. = Bir varmış bir yokmuş, küçük bir kedi varmış.
+oku: კატას თევზი უნდოდა. = Kedi balık istiyormuş.
+oku: ერთ დღეს მდინარესთან წავიდა. = Bir gün nehre gitmiş.
+oku: უცებ წყალში მთვარე ნახა. = Birden suda ayı görmüş.
+oku: „რა დიდი ყველია!“ თქვა კატამ. = “Ne büyük bir peynir!” demiş kedi.
+oku: მაგრამ წყალი ძალიან ცივი იყო. = Ama su çok soğukmuş.
+oku: ბოლოს კატა სახლში წავიდა და თქვა: „მთვარე გემრიელი არ არის!“ = Sonunda kedi eve gitmiş ve “Ay lezzetli değil!” demiş.
+kultur: Gürcü masallarının ünlü bir bitiş sözü vardır: {ჭირი იქა, ლხინი აქა!} “Dert orada kalsın, neşe burada olsun!” Türkçede “gökten üç elma düştü” dememiz gibi.
+anlat: Şimdi sen yaz: 1) {იყო და არა იყო რა ...} 2) kahramanın ne istiyordu? 3) {ერთ დღეს ...} 4) {უცებ ...} 5) {ბოლოს ...} 6) {ჭირი იქა, ლხინი აქა!}
+[dene]
+sec|Kedi ayı ne sandı?|{ყველი}|{თევზი};{ბურთი};{პური}|{რა დიდი ყველია!}
+sec|Ay gerçekte neredeydi?|gökte|suda;evde;nehrin altında|Kedi suda yalnız ayın yansımasını gördü.
+sec|Hangisi masal bitirir?|{ჭირი იქა, ლხინი აქა!}|{იყო და არა იყო რა!};{ერთ დღეს!};{უცებ!}|“Dert orada, neşe burada!”
+[test]
+sec|Masalı hangi sırayla kurarsın?|{ერთ დღეს – უცებ – ბოლოს}|{ბოლოს – უცებ – ერთ დღეს};{უცებ – ბოლოს – ერთ დღეს};{ბოლოს – ერთ დღეს – უცებ}|Bir gün, birden, sonunda.
+dinle|{უცებ}|birden|sonunda;önce;her gün|{უცებ} birden demektir.
+sirala|“Kedi balık istiyordu.”|{კატას თევზი უნდოდა.}|{კატამ}|İsteyen {-ს} alır.
+sec|Boşluğa ne gelir? {„მოდი!“ თქვა კატა___.}|{-მ}|{-ს};{-ში};{-ზე}|Söyleyen {-მ} alır.
+dinle|{ბოლოს სახლში წავიდა.}|Sonunda eve gitti.|Önce eve gitti.;Sonunda evden çıktı.;Birden eve geldi.|{ბოლოს} sonunda demektir.
+
+@@ünite testi
+sec|{ზღაპარი} ne demektir?|masal|şarkı;saray;yol|{ზღაპარი} masal demektir.
+sec|Boşluğa ne gelir? {სახლში ვარ, ___ წვიმს.}|{იმიტომ რომ}|{ამიტომ};{რატომ};{ბოლოს}|Yağmur nedendir.
+dinle|{„წადი!“ თქვა მეფემ.}|“Git!” dedi kral.|“Gel!” dedi kral.;Kral gitti.;“Git!” dedi dev.|{მეფე} kral demektir.
+sirala|“Kralın bir atı vardı.”|{მეფეს ერთი ცხენი ჰყავდა.}|{მეფემ}|Sahip olan {-ს} alır.
+sec|{ძლიერი} ne demektir?|güçlü|akıllı;kötü yürekli;küçük|{ძლიერი} güçlü demektir.
+sec|{მინდა} geçmişte ne olur?|{მინდოდა}|{მინდი};{მქონდა};{უნდა}|İstiyorum → istiyordum.
+dinle|{რატომ ხარ მოწყენილი?}|Neden keyifsizsin?|Neden gülüyorsun?;Neden geç kaldın?;Kim keyifsiz?|{მოწყენილი} keyifsiz demektir.
+sec|Masal nasıl başlar?|{იყო და არა იყო რა}|{ჭირი იქა, ლხინი აქა};{გისურვებ ბედნიერებას};{დღეს რა რიცხვია}|“Bir varmış bir yokmuş.”
+esle|Eşleştir.|{მეფე}=kral;{დევი}=dev;{ქვა}=taş;{ცა}=gökyüzü||Masal sözcükleri.
+yaz|“Kral” sözcüğünü Gürcüce yaz.|{მეფე}||{მ ე ფ ე}

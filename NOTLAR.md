@@ -73,3 +73,4 @@ DERS A1 10-11. üniteler + Ara sınav 2 yazıldı (25.12 02:35): dil başına 11
 DERS A1 12-13. üniteler yazıldı (25.12 02:41): dil başına 13/20 ünite, 754 ders sorusu; HATA 0. Sırada 14. ve 15. ünite + Ara sınav 3 (11-15).
 DERS A1 14-15. üniteler + Ara sınav 3 yazıldı (25.12 02:47): dil başına 15/20 ünite, 870 ders sorusu + 75 sınav sorusu; HATA 0. Gürcüce geçmiş zaman: yapan kişi -მ/-მა alır, წავიდა/მოვიდა/იყო/დაიღალა ile almaz. Sırada 16. ve 17. ünite.
 DERS A1 16-17. üniteler yazıldı (25.12 02:53): dil başına 17/20 ünite, 986 ders sorusu; HATA 0. Gürcüce gelecek zaman: nesne -ს alır, yapan kişi ek almaz; cansız çoğul özne tekil fiil alır. Sırada 18. ve 19. ünite.
+DERS A1 18-19. üniteler yazıldı (25.12 02:59): dil başına 19/20 ünite, 1102 ders sorusu; HATA 0. Ninni ve Natsarkekia metni özgün/kendi anlatımımız; en'de Hickory Dickory Dock (halk ürünü). Sırada 20. ünite + A1 bitirme sınavı (40 soru).

@@ -1,0 +1,170 @@
+# ünite|A1|18|{დღესასწაული}|Bayramlar
+
+@ 1|Sözcük|On iki ay
+resim: foto/1f4c5
+soz: იანვარი = ocak
+soz: თებერვალი = şubat
+soz: მარტი = mart
+soz: აპრილი = nisan
+soz: მაისი = mayıs
+soz: ივნისი = haziran
+soz: ივლისი = temmuz
+soz: აგვისტო = ağustos
+soz: სექტემბერი = eylül
+soz: ოქტომბერი = ekim
+soz: ნოემბერი = kasım
+soz: დეკემბერი = aralık
+soz: თვე = ay (takvimde)
+anlat: Takvimdeki ay {თვე}, gökteki ay {მთვარე} demektir. İki sözcük birbirine benzer, çünkü eskiden aylar gökteki aya bakılarak sayılırdı.
+anlat: “Ocakta” demek için {-ში} gelir: {იანვარში, მაისში, აგვისტოში}.
+orn: დეკემბერში თოვს. = Aralıkta kar yağar.
+orn: აგვისტოში ზღვაზე ვართ. = Ağustosta denizdeyiz.
+[dene]
+dinle|{ივლისი}|temmuz|haziran;ağustos;ocak|{ივნისი} haziran, {ივლისი} temmuz. Tek harf farklı!
+sec|“Mayısta” hangisidir?|{მაისში}|{მაისზე};{მაისით};{მაისს}|Aylara {-ში} gelir.
+sec|{მარტი} ayından sonra hangisi gelir?|{აპრილი}|{თებერვალი};{ივნისი};{მაისი}|Marttan sonra nisan gelir.
+[test]
+sec|Yılın ilk ayı hangisidir?|{იანვარი}|{დეკემბერი};{თებერვალი};{სექტემბერი}|Yıl ocakta başlar.
+dinle|{ოქტომბერი}|ekim|kasım;eylül;aralık|{ოქტომბერი} ekim demektir.
+sec|{თვე} ne demektir?|takvimdeki ay|gökteki ay;yıl;hafta|Gökteki ay {მთვარე}.
+sirala|“Şubatta hava soğuktur.”|{თებერვალში ცივი ამინდია.}|{ცხელი}|{ამინდი} hava durumu demektir.
+esle|Eşleştir.|{სექტემბერი}=eylül;{ივნისი}=haziran;{აპრილი}=nisan;{დეკემბერი}=aralık||Aylar.
+
+@ 2|Dil Bilgisi|Bugün ayın kaçı?
+soz: რიცხვი = sayı; ayın günü
+soz: დღეს რა რიცხვია? = Bugün ayın kaçı?
+soz: დაბადების დღე = doğum günü|foto/1f382
+soz: მომავალი = gelecek (sıfat)
+orn: დღეს ხუთი მაისია. = Bugün beş mayıs.
+orn: დღეს პირველი იანვარია. = Bugün bir ocak.
+orn: ხვალ ოცდახუთი დეკემბერია. = Yarın yirmi beş aralık.
+anlat: Ayın yalnız ilk günü sıra sayısıyla söylenir: {პირველი}, “birinci”. Öteki günlerde sayının kendisi kullanılır: {ორი, სამი, ოცი}.
+anlat: “Beş mayısta” derken sayının sonundaki {ი} düşer, ay ise {-ს} alır: {ხუთ მაისს}. “Bir ocakta”: {პირველ იანვარს}.
+orn: ჩემი დაბადების დღე ხუთ მაისს არის. = Doğum günüm beş mayısta.
+[dene]
+sec|“Bugün bir ocak.” hangisidir?|{დღეს პირველი იანვარია.}|{დღეს ერთი იანვარია.};{დღეს იანვარი ერთია.};{დღეს პირველში იანვარია.}|Ayın ilk günü {პირველი} ile söylenir.
+dinle|{დღეს რა რიცხვია?}|Bugün ayın kaçı?|Bugün günlerden ne?;Saat kaç?;Kaç yaşındasın?|{რიცხვი} burada ayın günü demektir.
+sec|{ათი ივლისი} hangi gündür?|10 temmuz|10 haziran;7 ekim;1 temmuz|{ათი} on demektir.
+[test]
+sec|“Üç martta” hangisidir?|{სამ მარტს}|{სამი მარტი};{სამში მარტი};{მესამე მარტში}|{ი} düşer, ay {-ს} alır.
+sirala|“Bugün yirmi kasım.”|{დღეს ოცი ნოემბერი არის.}|{მეოცე}|Sıra sayısı yalnız ayın ilk gününde gelir.
+dinle|{თორმეტი აპრილი}|12 nisan|2 nisan;12 ağustos;20 nisan|{თორმეტი} on iki demektir.
+resim|foto/1f382|{დაბადების დღე}|{ახალი წელი};{მომავალი კვირა};{პირველი გაკვეთილი}|Doğum günü {დაბადების დღე} demektir.
+sec|Boşluğa ne gelir? {პირველ სექტემბერ___ სკოლაში წავალ.}|{-ს}|{-ში};{-ზე};{-ი}|Günü belli tarihte ay {-ს} alır.
+
+@ 3|Konuşma|Kutlu olsun!
+resim: kesif/ku-dogumgunu
+soz: დაბადების დღეს გილოცავ! = Doğum günün kutlu olsun!
+soz: გისურვებ = sana diliyorum
+soz: ჯანმრთელობა = sağlık
+soz: ბედნიერება = mutluluk
+soz: საჩუქარი = armağan|foto/1f381
+soz: ტორტი = pasta|foto/1f370
+anlat: Dilenen şey {-ს} alır: {გისურვებ ბედნიერებას!} Sana mutluluk dilerim!
+kon: ლუკა: ნინო, დაბადების დღეს გილოცავ! = Nino, doğum günün kutlu olsun!
+kon: ნინო: დიდი მადლობა, ლუკა! = Çok teşekkürler Luka!
+kon: ლუკა: გისურვებ ჯანმრთელობას და ბედნიერებას! = Sana sağlık ve mutluluk dilerim!
+kon: ნინო: რა ლამაზია! და საჩუქარი სად არის? = Ne güzel! Peki armağan nerede?
+kon: ლუკა: აი, საჩუქარი! ტორტია! = İşte armağan! Pasta!
+kon: ნინო: მაგრამ ... ტორტის ნახევარი სად არის? = Ama ... pastanın yarısı nerede?
+kon: ლუკა: გემრიელი იყო! = Çok lezzetliydi!
+soz: ნახევარი = yarım, yarısı
+soz: აი = işte
+[dene]
+sec|“Doğum günün kutlu olsun!” hangisidir?|{დაბადების დღეს გილოცავ!}|{გემრიელად მიირთვი!};{მალე გამოჯანმრთელდი!};{კარგ მგზავრობას გისურვებ!}|{გილოცავ} kutlarım demektir.
+sec|Luka ne getirdi?|pasta|top;kitap;çiçek|{ტორტია!}
+dinle|{გისურვებ ბედნიერებას!}|Sana mutluluk dilerim!|Sana sağlık dilerim!;Doğum günün kutlu olsun!;İyi yolculuklar!|{ბედნიერება} mutluluk demektir.
+[test]
+sec|Pastanın yarısına ne oldu?|Luka yedi.|Nino sakladı.;Yere düştü.;Kedi yedi.|{გემრიელი იყო!}
+sec|Boşluğa ne gelir? {გისურვებ ჯანმრთელობა___!}|{-ს}|{-მ};{-ში};{-ზე}|Dilenen şey {-ს} alır.
+resim|foto/1f381|{საჩუქარი}|{ტორტი};{ბურთი};{წიგნი}|Armağan {საჩუქარი} demektir.
+sirala|“Armağan nerede?”|{სად არის საჩუქარი?}|{როდის}|{სად} nerede demektir.
+dinle|{ტორტის ნახევარი}|pastanın yarısı|pastanın tamamı;yarım saat;büyük pasta|{ნახევარი} yarısı demektir. Saatte de duymuştun!
+
+@ 4|Dil Bilgisi|Kim, kime, ne armağan etti?
+soz: ვაჩუქებ = armağan edeceğim
+soz: ვაჩუქე = armağan ettim
+soz: აჩუქა = armağan etti (ona)
+soz: მაჩუქა = bana armağan etti
+orn: დედას ყვავილს ვაჩუქებ. = Anneme çiçek armağan edeceğim.
+orn: დედას ყვავილი ვაჩუქე. = Anneme çiçek armağan ettim.
+orn: ბებიამ წიგნი მაჩუქა. = Ninem bana kitap armağan etti.
+orn: ლუკამ ნინოს ტორტი აჩუქა. = Luka Ninoʼya pasta armağan etti.
+anlat: Geçmişte üç oyuncu, üç biçim: veren {-მ/-მა} alır ({ლუკამ}), alan {-ს} alır ({ნინოს}), armağan ise ek almaz ({ტორტი}).
+anlat: “Bana” için ayrı bir sözcük gerekmez. Fiilin başındaki {მ-} bunu söyler: {მაჩუქა}.
+[dene]
+sec|{ლუკამ ნინოს წიგნი აჩუქა.} Armağanı kim aldı?|{ნინო}|{ლუკა};{ბებია};{დედა}|Alan kişi {-ს} alır: {ნინოს}.
+dinle|{ბაბუამ ბურთი მაჩუქა.}|Dedem bana top armağan etti.|Dedeme top armağan ettim.;Dedem top aldı.;Dedem ona top armağan etti.|{მ-} bana demektir.
+sec|Boşluğa ne gelir? {ნინო___ დედას ყვავილი აჩუქა.}|{-მ}|{-ს};{-ში};{-ით}|Geçmişte veren kişi {-მ} alır.
+[test]
+sec|“Anneme kitap armağan ettim.” hangisidir?|{დედას წიგნი ვაჩუქე.}|{დედამ წიგნი მაჩუქა.};{დედა წიგნს ვაჩუქე.};{დედას წიგნი აჩუქა.}|Alan kişi {-ს} alır, {ვ-} beni gösterir.
+sirala|“Baba bana gitar armağan etti.”|{მამამ გიტარა მაჩუქა.}|{მამას}|Veren kişi {-მ} alır.
+sec|{ბებიას საჩუქარს ვაჩუქებ.} ne zaman olacak?|gelecekte|dün;geçen yıl;hiçbir zaman|{ვაჩუქებ} edeceğim, {ვაჩუქე} ettim.
+dinle|{რა აჩუქა ლუკამ?}|Luka ne armağan etti?|Lukaʼya ne armağan ettin?;Luka ne istedi?;Lukaʼnın armağanı nerede?|{ლუკამ} veren kişidir.
+esle|Eşleştir.|{ვაჩუქებ}=armağan edeceğim;{ვაჩუქე}=armağan ettim;{მაჩუქა}=bana armağan etti;{აჩუქა}=ona armağan etti||Armağan fiili.
+
+@ 5|Okuma|Yılbaşı gecesi
+resim: kesif/ku-yilbasi
+soz: ახალი წელი = yeni yıl, yılbaşı
+soz: ჩიჩილაკი = çiçilaki (yontma ağaç süs)
+soz: გოზინაყი = gozinaki (ballı ceviz tatlısı)
+soz: ნიგოზი = ceviz
+soz: მეკვლე = mekvle (yılın ilk konuğu)
+oku: დღეს ოცდათერთმეტი დეკემბერია. = Bugün otuz bir aralık.
+oku: სახლში ჩიჩილაკი დგას. ის თეთრი და ლამაზია. = Evde çiçilaki duruyor. O, beyaz ve güzel.
+oku: ბებია გოზინაყს აკეთებს. თაფლი და ნიგოზი! = Ninem gozinaki yapıyor. Bal ve ceviz!
+oku: თორმეტ საათზე ყველა ამბობს: „გილოცავთ ახალ წელს!“ = Saat on ikide herkes “Yeni yılınız kutlu olsun!” diyor.
+oku: დილით კართან ბაბუა დგას. ბაბუა ჩვენი მეკვლეა. = Sabah kapıda dedem duruyor. Dedem bizim mekvlemiz.
+oku: „გისურვებთ ტკბილ წელს!“ ამბობს ბაბუა. ჯიბეში კანფეტები აქვს. = “Size tatlı bir yıl dilerim!” diyor dedem. Cebinde şekerler var.
+oku: „ბაბუა, ხვალაც მოდი!“ ამბობს ლუკა. = “Dede, yarın da gel!” diyor Luka.
+soz: დგას = duruyor
+soz: კართან = kapıda, kapının yanında
+kultur: {ჩიჩილაკი} fındık dalından yontulur ve kıvırcık beyaz bir sakala benzer. Yeni yılda eve ilk giren kişiye {მეკვლე} denir ve onun uğur getirdiğine inanılır. Gürcüler yılbaşını iki kez kutlar: 1 ocakta ve “Eski Yeni Yıl” olan 14 ocakta!
+[dene]
+sec|Gozinaki neyle yapılır?|bal ve ceviz|süt ve peynir;elma ve şeker;un ve tuz|{თაფლი და ნიგოზი!}
+sec|{მეკვლე} kimdir?|Yeni yılda eve ilk giren kişi.|Tatlıyı yapan kişi.;Evin en küçüğü.;Ağacı süsleyen kişi.|Uğur getirdiğine inanılır.
+sec|Ailenin mekvlesi kim?|dede|nine;Luka;baba|{ბაბუა ჩვენი მეკვლეა.}
+[test]
+sec|{ჩიჩილაკი} neden yapılır?|fındık dalından|camdan;kâğıttan;kardan|Kültür notuna bak.
+sec|Luka neden dedesinin yarın da gelmesini istiyor?|Şeker getirdiği için.|Çok ödevi olduğu için.;Dedesi hasta olduğu için.;Kapı kilitli olduğu için.|{ჯიბეში კანფეტები აქვს.}
+sec|“Eski Yeni Yıl” hangi gündür?|{თოთხმეტი იანვარი}|{პირველი იანვარი};{შვიდი თებერვალი};{ოცი მარტი}|14 ocak.
+sirala|“Yeni yılını kutlarım!”|{ახალ წელს გილოცავ, ნინო!}|{ახალი}|{ახალი წელი} → {ახალ წელს}
+dinle|{გისურვებთ ტკბილ წელს!}|Size tatlı bir yıl dilerim!|Size iyi bir gün dilerim!;Yeni yılımız kutlu olsun!;Tatlı ister misiniz?|{ტკბილი} tatlı demektir.
+
+@ 6|Kültür|Yılın özel günleri
+resim: foto/1f389
+soz: დღესასწაული = bayram
+soz: შობა = Noel (Gürcistanʼda 7 ocak)
+soz: აღდგომა = Paskalya
+soz: დედის დღე = Anneler Günü (3 mart)
+soz: დამოუკიდებლობის დღე = Bağımsızlık Günü (26 mayıs)
+soz: დროშა = bayrak
+soz: სუფრა = şölen sofrası
+orn: შვიდ იანვარს შობაა. = Yedi ocakta Noel var.
+orn: ოცდაექვს მაისს ქუჩაში ბევრი დროშაა. = Yirmi altı mayısta sokakta çok bayrak var.
+orn: სამ მარტს დედას ყვავილს ვაჩუქებ. = Üç martta anneme çiçek armağan edeceğim.
+orn: აღდგომას წითელი კვერცხი გვაქვს. = Paskalyada kırmızı yumurtamız olur.
+kultur: Gürcistanʼda herkes kendi bayramını kutlar. Acaraʼdaki Müslüman aileler Ramazan ve Kurban bayramlarını, Ortodoks aileler Paskalyaʼyı kutlar. {სუფრა} sözcüğü iki dilde de vardır: Türkçede “sofra”!
+anlat: Şimdi sen yaz: Bir arkadaşının doğum günü için üç cümlelik bir kart hazırla. {გილოცავ, გისურვებ, საჩუქარი} sözcüklerini kullan.
+[dene]
+sec|Bağımsızlık Günü ne zamandır?|{ოცდაექვსი მაისი}|{სამი მარტი};{შვიდი იანვარი};{პირველი სექტემბერი}|26 mayıs.
+sec|{სუფრა} hangi Türkçe sözcüğe benzer?|sofra|sıfır;süpürge;safra|Anlamları da yakındır.
+dinle|{დედის დღე}|Anneler Günü|doğum günü;yeni yıl;Bağımsızlık Günü|{დედა} anne demektir.
+[test]
+sec|3 martta kime çiçek verilir?|{დედა}|{ექიმი};{მეკვლე};{მძღოლი}|{დედის დღე}
+sec|Paskalya yumurtası ne renktir?|{წითელი}|{შავი};{მწვანე};{ლურჯი}|{წითელი კვერცხი}
+sirala|“Yedi ocakta Noel var.”|{შვიდ იანვარს შობა არის.}|{შვიდი}|{შვიდი} → {შვიდ იანვარს}
+dinle|{ქუჩაში ბევრი დროშაა.}|Sokakta çok bayrak var.|Sokakta çok insan var.;Evde bir bayrak var.;Sokakta çok araba var.|{დროშა} bayrak demektir.
+sec|{დღესასწაული} ne demektir?|bayram|ders;yolculuk;hafta|{დღე} gün sözcüğü başında duruyor.
+
+@@ünite testi
+sec|{აგვისტო} hangi aydır?|ağustos|nisan;eylül;ekim|{აგვისტო} ağustos demektir.
+sec|“Bir mayıs” hangisidir?|{პირველი მაისი}|{ერთი მაისი};{მეერთე მაისი};{მაისი ერთში}|Ayın ilk günü {პირველი}.
+dinle|{დღეს რვა მარტია.}|Bugün 8 mart.|Bugün 3 mart.;Yarın 8 mart.;Bugün 8 mayıs.|{რვა} sekiz demektir.
+sec|“Yeni yılın kutlu olsun!” hangisidir?|{ახალ წელს გილოცავ!}|{დაბადების დღეს გილოცავ!};{ახალი წელი მაქვს!};{ახალ სკოლას გილოცავ!}|{ახალი წელი} yeni yıl demektir.
+sirala|“Nine bana kitap armağan etti.”|{ბებიამ წიგნი მაჩუქა.}|{ბებიას}|Veren kişi {-მ} alır.
+sec|{ლუკამ დედას ყვავილი აჩუქა.} Çiçeği kim verdi?|{ლუკა}|{დედა};{ნინო};{ბაბუა}|{-მ} vereni gösterir.
+resim|foto/1f370|{ტორტი}|{საჩუქარი};{ყველი};{პური}|Pasta {ტორტი} demektir.
+dinle|{გისურვებ ჯანმრთელობას!}|Sana sağlık dilerim!|Sana mutluluk dilerim!;Geçmiş olsun!;Kutlu olsun!|{ჯანმრთელობა} sağlık demektir.
+esle|Eşleştir.|{იანვარი}=ocak;{მაისი}=mayıs;{ივლისი}=temmuz;{ნოემბერი}=kasım||Aylar.
+yaz|“Ay” (takvimdeki) sözcüğünü Gürcüce yaz.|{თვე}||{თ ვ ე}

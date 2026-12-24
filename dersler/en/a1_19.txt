@@ -1,0 +1,170 @@
+# ünite|A1|19|{Once upon a time}|Bir varmış bir yokmuş
+
+@ 1|Edebiyat|Masal ülkesi
+resim: kesif/ma-sato
+soz: fairy tale = masal
+soz: king = kral
+soz: queen = kraliçe
+soz: prince = prens
+soz: princess = prenses
+soz: castle = kale, şato
+soz: dragon = ejderha|kesif/ma-ejderha
+soz: crown = taç|foto/1f451
+soz: magic = sihirli; sihir
+soz: brave = cesur
+soz: kind = iyi yürekli
+soz: Once upon a time ... = Bir varmış bir yokmuş ...
+anlat: {Castle} “kaasıl” diye okunur, {t} okunmaz.
+orn: Once upon a time there was a brave princess. = Bir varmış bir yokmuş, cesur bir prenses varmış.
+orn: The dragon lived in a cold castle. = Ejderha soğuk bir şatoda yaşarmış.
+[dene]
+resim|foto/1f451|{crown}|{castle};{queen};{magic}|Taç {crown} demektir.
+dinle|{dragon}|ejderha|prens;şato;kral|{Dragon} ejderha demektir.
+sec|{castle} sözcüğünde hangi harf okunmaz?|{t}|{c};{s};{l}|“Kaasıl” diye okunur.
+[test]
+sec|{Once upon a time} masalın neresinde söylenir?|başında|sonunda;ortasında;adında|“Bir varmış bir yokmuş.”
+dinle|{a brave queen}|cesur bir kraliçe|kötü bir kraliçe;cesur bir kral;sihirli bir taç|{Brave} cesur demektir.
+resim|kesif/ma-ejderha|{dragon}|{horse};{king};{crown}|Ejderha {dragon} demektir.
+sirala|“Kral eski bir şatoda yaşardı.”|{The king lived in an old castle.}|{a}|{Old} ünlüyle başladığı için {an}.
+esle|Eşleştir.|{king}=kral;{magic}=sihirli;{fairy tale}=masal;{kind}=iyi yürekli||Masal sözcükleri.
+
+@ 2|Dil Bilgisi|{bigger than}
+anlat: İki şeyi karşılaştırırken kısa sıfatlara {-er} eklenir, ardından {than} gelir.
+orn: The dragon is bigger than the horse. = Ejderha attan daha büyük.
+orn: I'm taller than Sam. = Samʼden daha uzunum.
+orn: A train is faster than a bus. = Tren otobüsten daha hızlıdır.
+anlat: Yazım: {big – bigger} (son harf iki kez), {nice – nicer} (yalnız {-r}), {happy – happier} ({y} yerine {i}).
+anlat: Uzun sıfatlarda {more} kullanılır: {more beautiful than}, {more dangerous than}.
+anlat: İki özel sıfat: {good – better}, {bad – worse}.
+soz: than = -den, -dan (karşılaştırmada)
+soz: taller = daha uzun boylu
+soz: more = daha, daha çok
+[dene]
+sec|{big} sözcüğünün karşılaştırma biçimi hangisidir?|{bigger}|{biger};{more big};{bigier}|Son harf iki kez yazılır.
+sec|Boşluğa ne gelir? {A cat is smaller ___ a horse.}|{than}|{that};{then};{from}|Karşılaştırmada {than}.
+dinle|{My bag is heavier.}|Çantam daha ağır.|Çantam ağır.;Çantam daha hafif.;Çantam çok büyük.|{Heavy – heavier}
+[test]
+sec|{good} sözcüğünün karşılaştırma biçimi hangisidir?|{better}|{gooder};{more good};{best than}|{Good – better}
+sec|“Daha güzel” hangisidir?|{more beautiful}|{beautifuler};{beautifuller};{much beautifuler}|Uzun sıfatlarda {more}.
+sirala|“Fil inekten daha büyüktür.”|{An elephant is bigger than a cow.}|{more}|{Bigger than}
+sec|{happy} sözcüğünün karşılaştırma biçimi hangisidir?|{happier}|{happyer};{more happyer};{hapier}|{y} yerine {i} gelir.
+dinle|{The king is older than the queen.}|Kral kraliçeden daha yaşlı.|Kraliçe kraldan daha yaşlı.;Kral çok yaşlı.;Kral kraliçeden daha genç.|{Older than} -den daha yaşlı.
+
+@ 3|Dil Bilgisi|{because} ve {so}
+orn: Why are you sad? = Neden üzgünsün?
+orn: Because my dog is ill. = Çünkü köpeğim hasta.
+orn: I'm happy because it's Friday. = Mutluyum çünkü bugün cuma.
+orn: It was cold, so I wore a coat. = Hava soğuktu, bu yüzden mont giydim.
+anlat: {Because} nedenin önüne, {so} sonucun önüne gelir.
+kon: Mum: Why are you wearing a crown, Sam? = Neden taç takıyorsun Sam?
+kon: Sam: Because I'm a king. = Çünkü ben bir kralım.
+kon: Mum: And why is the cat wearing a crown? = Peki kedi neden taç takıyor?
+kon: Sam: Because she's the queen, of course! = Çünkü o da kraliçe, elbette!
+kon: Mum: I see. And who's going to clean the castle? = Anlıyorum. Peki şatoyu kim temizleyecek?
+kon: Sam: Er ... the dragon! = Şey ... ejderha!
+soz: because = çünkü
+soz: so = bu yüzden
+soz: clean = temizlemek|kesif/x-temizlik
+[dene]
+sec|{Why?} sorusunun yanıtı neyle başlar?|{Because}|{So};{But};{Than}|“Çünkü ...”
+sec|Kedi neden taç takıyor?|Samʼin oyununda kraliçe.|Kedi üşüyor.;Doğum günü var.;Taç yeni.|{Because she's the queen!}
+sirala|“Üzgünüm çünkü o hasta.”|{I'm sad because he's ill.}|{so}|{Because} çünkü demektir.
+[test]
+sec|Boşluğa ne gelir? {It's raining, ___ I've got an umbrella.}|{so}|{because};{why};{than}|Şemsiye sonuçtur.
+sec|Boşluğa ne gelir? {She's tired ___ she worked all day.}|{because}|{so};{but};{why}|Çalışmak nedendir.
+dinle|{Why are you happy?}|Neden mutlusun?|Neden üzgünsün?;Mutlu musun?;Kim mutlu?|{Why} neden demektir.
+sec|Şatoyu kim temizleyecekmiş?|{the dragon}|{Mum};{the cat};{Sam}|Samʼin yanıtı şaka!
+dinle|{I was hungry, so I ate.}|Açtım, bu yüzden yedim.|Yedim çünkü lezzetliydi.;Aç değildim.;Yedim ama hâlâ açım.|{So} bu yüzden demektir.
+
+@ 4|Okuma|{The Hare and the Tortoise} — Tavşan ile Kaplumbağa
+resim: foto/1f422
+soz: hare = yaban tavşanı
+soz: tortoise = kara kaplumbağası|foto/1f422
+soz: race = yarış
+soz: win – won = kazanmak – kazandı
+soz: run – ran = koşmak – koştu
+soz: sleep – slept = uyumak – uyudu
+oku: Once upon a time there was a hare. He was faster than all the animals. = Bir varmış bir yokmuş, bir tavşan varmış. Bütün hayvanlardan hızlıymış.
+oku: "You're so slow!" he said to the tortoise. = “Ne kadar yavaşsın!” demiş kaplumbağaya.
+oku: "Let's have a race," said the tortoise quietly. = “Hadi yarışalım” demiş kaplumbağa sessizce.
+oku: The hare ran and ran. Then he stopped under a tree. = Tavşan koşmuş da koşmuş. Sonra bir ağacın altında durmuş.
+oku: "I've got a lot of time," he said, and he slept. = “Çok zamanım var” demiş ve uyumuş.
+oku: The tortoise walked and walked. She didn't stop. = Kaplumbağa yürümüş de yürümüş. Hiç durmamış.
+oku: The hare opened his eyes. Too late! The tortoise won! = Tavşan gözlerini açmış. Çok geç! Kaplumbağa kazanmış!
+kultur: Bu masal, 2.500 yıl kadar önce yaşadığı söylenen Ezopʼun adıyla anılır. İngilizcede bugün hâlâ {Slow and steady wins the race} denir: Yavaş ama durmadan giden yarışı kazanır.
+[dene]
+sec|Yarışı kim kazandı?|{the tortoise}|{the hare};{the fox};{nobody}|{The tortoise won!}
+sec|Tavşan neden kaybetti?|Uyudu.|Hastaydı.;Yolu bulamadı.;Ayağı ağrıdı.|{He slept.}
+dinle|{Let's have a race.}|Hadi yarışalım.|Hadi uyuyalım.;Yarışı kazandım.;Yavaş yürü.|{Race} yarış demektir.
+[test]
+sec|{win} fiilinin geçmişi hangisidir?|{won}|{winned};{wan};{wins}|{Win – won}
+sec|Masalın öğüdü nedir?|Durmadan çalışan başarır.|Uyumak kötüdür.;Hızlı olan hep kazanır.;Hayvanlar yarışmaz.|{Slow and steady wins the race.}
+sirala|“Kaplumbağa hiç durmadı.”|{The tortoise didn't stop.}|{stopped}|{Didn't} + yalın fiil
+sec|{He was faster than all the animals.} Kim?|{the hare}|{the tortoise};{the dragon};{the horse}|Tavşan çok hızlıydı.
+esle|Eşleştir.|{ran}=koştu;{slept}=uyudu;{won}=kazandı;{said}=dedi||Düzensiz fiiller.
+
+@ 5|Edebiyat|Tekerleme: {Hickory Dickory Dock}
+resim: foto/1f570
+soz: nursery rhyme = çocuk tekerlemesi
+soz: rhyme = kafiye
+soz: mouse = fare
+soz: clock = duvar saati|foto/1f570
+soz: strike – struck = çalmak (saat) – çaldı
+oku: Hickory, dickory, dock, = (Saatin tik tak sesi gibi, anlamsız sözcükler)
+oku: The mouse ran up the clock. = Fare saate tırmandı.
+oku: The clock struck one, = Saat biri çaldı,
+oku: The mouse ran down, = Fare aşağı indi,
+oku: Hickory, dickory, dock. = (Tik tak!)
+anlat: Aynı sesle biten sözcükler kafiyelidir: {dock – clock}. Kafiye, yazıya değil sese bakar: {blue – shoe} da kafiyelidir!
+anlat: Tekerlemeyi önce yavaş, sonra hızlı söyle. Vurgulu hecelerde el çırp.
+kultur: Bu tekerleme 1700ʼlü yıllardan beri söylenir. Yazarı bilinmez, yani halk ürünüdür.
+[dene]
+sec|{clock} ile kafiyeli olan hangisidir?|{sock}|{cake};{clean};{lake}|İkisi de “-ok” sesiyle biter.
+sec|Saat kaçı çaldı?|biri|ikiyi;üçü;on ikiyi|{The clock struck one.}
+dinle|{The mouse ran down.}|Fare aşağı indi.|Fare yukarı çıktı.;Fare kayboldu.;Saat durdu.|{Down} aşağı demektir.
+[test]
+sec|{blue} ile kafiyeli olan hangisidir?|{shoe}|{bus};{glass};{black}|Yazılışları farklı ama sesleri aynı biter.
+sec|{king} ile kafiyeli olan hangisidir?|{ring}|{kind};{kiss};{queen}|İkisi de “-ing” ile biter.
+resim|foto/1f570|{clock}|{mouse};{sock};{castle}|Saat {clock} demektir.
+sirala|“Fare saate tırmandı.”|{The mouse ran up the clock.}|{down}|{Up} yukarı demektir.
+sec|{Nursery rhyme} nedir?|çocuk tekerlemesi|uzun bir masal;bir oyun;bir mektup|{Rhyme} kafiye demektir.
+
+@ 6|Yazma|Kendi masalını yaz
+resim: foto/270f
+soz: One day ... = Bir gün ...
+soz: suddenly = birden
+soz: first = önce
+soz: then = sonra
+soz: in the end = sonunda
+soz: happily ever after = sonsuza dek mutlu
+soz: find – found = bulmak – buldu
+oku: Once upon a time there was a small dragon. She was afraid of fire! = Bir varmış bir yokmuş, küçük bir ejderha varmış. Ateşten korkarmış!
+oku: One day she met a cold princess. = Bir gün üşüyen bir prensese rastlamış.
+oku: "Can you make a fire?" asked the princess. = “Ateş yakabilir misin?” diye sormuş prenses.
+oku: "No, but I can make tea," said the dragon. = “Hayır ama çay yapabilirim” demiş ejderha.
+oku: "Then who made the water hot?" The dragon laughed: "Oh! I did!" = “Peki suyu kim ısıttı?” Ejderha gülmüş: “A! Ben yaptım!”
+oku: They lived happily ever after. = Sonsuza dek mutlu yaşamışlar.
+soz: meet – met = rastlamak – rastladı
+anlat: Şimdi sen yaz: 1) {Once upon a time there was ...} 2) {One day ...} 3) {Suddenly ...} 4) {In the end ...} 5) {They lived happily ever after.}
+[dene]
+sec|Ejderha neden korkuyordu?|ateşten|karanlıktan;prensesten;sudan|{She was afraid of fire!}
+sec|Suyu kim ısıttı?|{the dragon}|{the princess};{the king};{the sun}|{I did!}
+sec|{They lived happily ever after.} nerede söylenir?|masalın sonunda|masalın başında;mektupta;alışverişte|“Onlar ermiş muradına” gibi.
+[test]
+sec|Hangi sıra doğrudur?|{One day – Suddenly – In the end}|{In the end – One day – Suddenly};{Suddenly – In the end – One day};{In the end – Suddenly – One day}|Bir gün, birden, sonunda.
+sec|{find} fiilinin geçmişi hangisidir?|{found}|{finded};{finds};{fond}|{Find – found}
+dinle|{One day she met a king.}|Bir gün bir krala rastladı.|Her gün kralla buluşur.;Bir gün kraliçe oldu.;Bir kral görmek istiyor.|{Meet – met}
+sirala|“Küçük bir ejderha varmış.”|{There was a small dragon.}|{were}|{A dragon} tekildir.
+sec|{in the end} ne demektir?|sonunda|başında;birden;önce|{End} son demektir.
+
+@@ünite testi
+sec|{Queen} ne demektir?|kraliçe|prenses;taç;şato|{Queen} kraliçe demektir.
+sec|{small} sözcüğünün karşılaştırma biçimi hangisidir?|{smaller}|{more small};{smallier};{small than}|{Small} + {-er}
+sirala|“Uçak trenden daha hızlıdır.”|{A plane is faster than a train.}|{more}|{Faster than}
+dinle|{I'm sad because I'm ill.}|Üzgünüm çünkü hastayım.|Hastayım çünkü üzgünüm.;Üzgünüm ama hasta değilim.;Mutluyum çünkü iyiyim.|{Because} nedenin önüne gelir.
+sec|Boşluğa ne gelir? {Lions are more dangerous ___ cats.}|{than}|{then};{that};{as}|Karşılaştırmada {than}.
+sec|{sleep} fiilinin geçmişi hangisidir?|{slept}|{sleeped};{sleeps};{slipt}|{Sleep – slept}
+sec|{cat} ile kafiyeli olan hangisidir?|{hat}|{cake};{dog};{cut}|İkisi de aynı sesle biter.
+dinle|{Once upon a time}|Bir varmış bir yokmuş|Bir gün;Sonsuza dek mutlu;Sonunda|Masal başı sözüdür.
+esle|Eşleştir.|{better}=daha iyi;{worse}=daha kötü;{bigger}=daha büyük;{more}=daha çok||Karşılaştırma.
+yaz|“Kral” sözcüğünü İngilizce yaz.|{king}||{k i n g}
