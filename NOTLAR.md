@@ -54,3 +54,4 @@ ZAMANLAMA (kullanıcı 24.12 21:21): her iş bitince saate bak, sıradaki işi 1
 YARIŞMA 4. grup yazıldı (24.12 21:40): toplam 108+108. Kaynaksız 7 satır kaldı (Londra başkent, üç aslan, Buckingham, Cornwall, Nightingale, Cook, Kavkasioni).
 YARIŞMA 5. grup yazıldı (24.12 22:10): toplam ka 143 + en 144 = 287. Kaynaksız yalnız 2 satır (ka_05: masal başlangıcı, salamuri).
 YARIŞMA 6. grup yazıldı (24.12 22:40): toplam ka 179 + en 180 = 359. Bütün satırlarda kaynak var. Domuz/şarap geçen soru yazma.
+YARIŞMA 7. grup yazıldı (24.12 23:04): ka 214 soru {'1': 29, '2': 37, '3': 46, '4': 56, '5': 46} yinelenen [] en 216 soru {'1': 32, '2': 35, '3': 49, '4': 54, '5': 46} yinelenen [] 
