@@ -1,0 +1,170 @@
+# ünite|A1|08|{ბაზარში}|Çarşıda
+
+@ 1|Sözcük|Meyve ve sebze
+resim: kesif/se-pazar
+soz: ხილი = meyve
+soz: მსხალი = armut|foto/1f350
+soz: ყურძენი = üzüm|foto/1f347
+soz: ატამი = şeftali|foto/1f351
+soz: მარწყვი = çilek|foto/1f353
+soz: საზამთრო = karpuz|foto/1f349
+soz: ბოსტნეული = sebze
+soz: კიტრი = salatalık|foto/1f952
+soz: სტაფილო = havuç|foto/1f955
+soz: ხახვი = soğan|foto/1f9c5
+soz: ბადრიჯანი = patlıcan|foto/1f346
+anlat: {საზამთრო} sözcüğünün içinde {ზამთარი} (kış) saklıdır ama karpuz yazın yenir! {ბადრიჯანი} ise “patlıcan” sözcüğünün akrabasıdır.
+[dene]
+resim|foto/1f347|{ყურძენი}|{მსხალი};{ატამი};{ხახვი}|Üzüm {ყურძენი} demektir.
+dinle|{კიტრი}|salatalık|havuç;soğan;şeftali|{კიტრი} salatalık demektir.
+sec|Hangisi meyvedir?|{ატამი}|{სტაფილო};{ხახვი};{კიტრი}|{ატამი} şeftali demektir.
+[test]
+resim|foto/1f349|{საზამთრო}|{ყურძენი};{ბადრიჯანი};{მარწყვი}|Karpuz {საზამთრო} demektir.
+resim|foto/1f955|{სტაფილო}|{კიტრი};{მსხალი};{ხახვი}|Havuç {სტაფილო} demektir.
+dinle|{მარწყვი}|çilek|armut;üzüm;patlıcan|{მარწყვი} çilek demektir.
+sec|{ბოსტნეული} ne demektir?|sebze|meyve;çarşı;bahçe|{ხილი} meyve, {ბოსტნეული} sebze demektir.
+esle|Eşleştir.|{მსხალი}=armut;{ატამი}=şeftali;{ხახვი}=soğan;{ბადრიჯანი}=patlıcan||İki meyve, iki sebze.
+
+@ 2|Sözcük|20ʼden 100ʼe sayılar
+soz: ოცი = 20
+soz: ოცდაათი = 30
+soz: ორმოცი = 40
+soz: ორმოცდაათი = 50
+soz: სამოცი = 60
+soz: სამოცდაათი = 70
+soz: ოთხმოცი = 80
+soz: ოთხმოცდაათი = 90
+soz: ასი = 100
+anlat: Yalnız dört temel sayı var: {ოცი} (20), {ორმოცი} (2×20), {სამოცი} (3×20), {ოთხმოცი} (4×20). Aradakiler için {და} (ve) ile 1ʼden 19ʼa kadar eklersin.
+orn: ოცდახუთი = 25 (20 + 5)
+orn: ორმოცდასამი = 43 (40 + 3)
+orn: სამოცდათორმეტი = 72 (60 + 12)
+orn: ოთხმოცდაცხრამეტი = 99 (80 + 19)
+anlat: Bulmaca gibidir: Duyduğun iki sayıyı topla!
+[dene]
+dinle|{ორმოცი}|40|20;60;14|“İki kere yirmi.”
+sec|{ოცდაათი} kaçtır?|30|20;10;40|20 + 10
+sec|75 nasıl kurulur?|60 + 15|70 + 5;50 + 25;80 - 5|{სამოცდათხუთმეტი}
+[test]
+dinle|{ასი}|100|10;1000;20|{ასი} yüz demektir.
+sec|{ორმოცდაათი} kaçtır?|50|40;60;14|40 + 10
+sec|{ოთხმოცდახუთი} kaçtır?|85|45;65;58|80 + 5
+sec|{სამოცდათორმეტი} kaçtır?|72|62;612;82|60 + 12
+esle|Eşleştir.|{ოცი}=20;{სამოცი}=60;{ოთხმოცი}=80;{ოცდაერთი}=21||Yirmilik düzen.
+
+@ 3|Dil Bilgisi|İstiyorum — {მინდა}
+soz: მინდა = istiyorum
+soz: გინდა = istiyorsun
+soz: უნდა = istiyor
+soz: გვინდა = istiyoruz
+orn: მე ვაშლი მინდა. = Ben elma istiyorum.
+orn: რა გინდა? = Ne istiyorsun?
+orn: ნინოს მარწყვი უნდა. = Nino çilek istiyor.
+orn: საზამთრო არ მინდა. = Karpuz istemiyorum.
+anlat: Yine aynı kalıp: {მ} ben, {გ} sen, {გვ} biz. “O” için ise {უნდა} denir ve isteyenin adına {-ს} eklenir.
+anlat: Büyüklere ve satıcıya kibarca sorarken {გნებავთ} denir: {რა გნებავთ?} Ne arzu edersiniz?
+[dene]
+sec|“Üzüm istiyorum.” hangisidir?|{ყურძენი მინდა.}|{ყურძენი გინდა.};{ყურძენი უნდა.};{ყურძენი ვარ.}|{მ-} beni gösterir.
+dinle|{რა გინდა?}|Ne istiyorsun?|Ne istiyor?;Ne yapıyorsun?;Neredesin?|{გ-} seni gösterir.
+sirala|“Soğan istemiyorum.”|{ხახვი არ მინდა.}|{არა}|{არ} fiilden önce gelir.
+[test]
+sec|Boşluğa ne gelir? {ელენეს წყალი ___.}|{უნდა}|{მინდა};{გინდა};{გვინდა}|Elene “o”dur.
+sec|Boşluğa ne gelir? {ჩვენ პური ___.}|{გვინდა}|{მინდა};{უნდა};{გინდა}|{გვ-} bizi gösterir.
+dinle|{ლუკას ატამი უნდა.}|Luka şeftali istiyor.|Luka armut istiyor.;Şeftali istiyorum.;Lukaʼnın şeftalisi var.|{ლუკა} + {-ს}
+sirala|“Sen karpuz istiyor musun?”|{შენ საზამთრო გინდა?}|{მინდა}|{გ-} seni gösterir.
+sec|Satıcı sana kibarca nasıl sorar?|{რა გნებავთ?}|{ვინ ხარ?};{სად არის?};{რომელი საათია?}|“Ne arzu edersiniz?”
+
+@ 4|Dil Bilgisi|Kaç para? — {რა ღირს?}
+soz: ღირს = değeri, fiyatı ...dır
+soz: ლარი = lari
+soz: თეთრი = tetri (kuruş)
+soz: კილო = kilo
+soz: ძვირი = pahalı
+soz: იაფი = ucuz
+orn: რა ღირს ვაშლი? = Elma kaç para?
+orn: ერთი კილო სამი ლარი ღირს. = Bir kilosu üç lari.
+orn: ეს ძვირია! = Bu pahalı!
+orn: კიტრი იაფია. = Salatalık ucuz.
+anlat: Türkçede “iki lira” deriz, “iki liralar” demeyiz. Gürcücede de öyledir: {ორი ლარი}, {ორი კილო}.
+anlat: {თეთრი} hem “beyaz” hem de paranın küçük birimidir. Yüz tetri bir lari eder.
+[dene]
+dinle|{რა ღირს?}|Kaç para?|Ne istiyorsun?;Saat kaç?;Nerede?|{ღირს} fiyat sorarken kullanılır.
+sec|{ხუთი ლარი ღირს.} ne demektir?|Beş lari.|Elli lari.;Beş kilo.;Beş tane.|{ხუთი} beş demektir.
+sec|{ძვირი} sözcüğünün karşıtı hangisidir?|{იაფი}|{დიდი};{ახალი};{თეთრი}|Pahalı ve ucuz.
+[test]
+sirala|“Domates kaç para?”|{რა ღირს პომიდორი ახლა?}|{უნდა}|{ახლა} şimdi demektir. Önce {რა ღირს} gelir.
+sec|Bir laride kaç tetri vardır?|{ასი}|{ათი};{ოცი};{ორმოცი}|Yüz tetri bir laridir.
+dinle|{ეს ძალიან ძვირია.}|Bu çok pahalı.|Bu çok ucuz.;Bu çok büyük.;Bu çok güzel.|{ძვირი} pahalı demektir.
+sec|Elmanın kilosu 3 lari. İki kilo kaç eder?|{ექვსი ლარი}|{ხუთი ლარი};{სამი ლარი};{რვა ლარი}|2 × 3 = 6
+sec|“iki kilo” hangisidir?|{ორი კილო}|{ორი კილოები};{კილო ორი};{ორები კილო}|Sayıdan sonra sözcük tekil kalır.
+
+@ 5|Konuşma|Pazarda
+resim: kesif/se-manav
+soz: გამყიდველი = satıcı
+soz: მომეცით = bana verin
+soz: თუ შეიძლება = lütfen (mümkünse)
+soz: გასინჯეთ = tadına bakın
+soz: ტკბილი = tatlı
+soz: კიდევ = daha, başka
+kon: გამყიდველი: გამარჯობა! რა გნებავთ? = Merhaba! Ne arzu edersiniz?
+kon: ელენე: გამარჯობა! რა ღირს მსხალი? = Merhaba! Armut kaç para?
+kon: გამყიდველი: ოთხი ლარი. გასინჯეთ, ძალიან ტკბილია! = Dört lari. Tadına bakın, çok tatlı!
+kon: ელენე: გემრიელია! ერთი კილო მომეცით, თუ შეიძლება. = Lezzetliymiş! Bir kilo verin lütfen.
+kon: გამყიდველი: კიდევ რა გნებავთ? = Başka ne arzu edersiniz?
+kon: ელენე: სულ ეს არის. = Hepsi bu.
+kon: გამყიდველი: აი, ერთი ატამი საჩუქრად! = Bir şeftali de hediye!
+soz: გემრიელი = lezzetli
+soz: საჩუქრად = hediye olarak
+kultur: Gürcü pazarlarında satıcılar meyvenin tadına bakmanı ister. {გასინჯეთ!} sözünü sık sık duyarsın. Teşekkür edip küçük bir parça tatmak ayıp değildir.
+[dene]
+sec|{გასინჯეთ!} diyen satıcı ne ister?|Tadına bakmanı.|Para vermeni.;Gitmeni.;Beklemeni.|{გასინჯეთ} tadına bakın demektir.
+dinle|{მომეცით, თუ შეიძლება.}|Verin lütfen.|Tadına bakın lütfen.;Bakın lütfen.;Bekleyin lütfen.|{მომეცით} bana verin demektir.
+sec|Armut kaç para?|{ოთხი ლარი}|{ერთი ლარი};{ხუთი ლარი};{ათი ლარი}|Satıcı {ოთხი ლარი} dedi.
+[test]
+sec|Elene ne kadar armut aldı?|bir kilo|iki kilo;dört kilo;yarım kilo|{ერთი კილო მომეცით.}
+sec|Satıcı ne hediye etti?|bir şeftali|bir armut;bir elma;bir karpuz|{ერთი ატამი საჩუქრად!}
+sirala|“Bana bir kilo elma verin.”|{ერთი კილო ვაშლი მომეცით.}|{მინდა}|{მომეცით} bana verin demektir.
+sec|{ტკბილი} hangisi için söylenir?|bal|limon;tuz;soğan|{ტკბილი} tatlı demektir.
+sec|Alışverişin bitti. Ne dersin?|{სულ ეს არის.}|{რა ღირს?};{გასინჯეთ!};{რა გნებავთ?}|“Hepsi bu.”
+
+@ 6|Okuma|Dedenin alışveriş listesi
+resim: kesif/se-market
+soz: სია = liste
+soz: ყიდულობს = satın alıyor
+oku: დღეს შაბათია. ბაბუა ბაზარში მიდის. = Bugün cumartesi. Dede pazara gidiyor.
+oku: ბებია სიას წერს: პური, ყველი, კიტრი და ხახვი. = Nine liste yazıyor: ekmek, peynir, salatalık ve soğan.
+oku: ბაზარში ბევრი ხილია. = Pazarda çok meyve var.
+oku: ბაბუა ამბობს: „რა ლამაზი საზამთროა!“ = Dede “Ne güzel karpuz!” diyor.
+oku: საზამთრო დიდი და მძიმეა. ის ათი ლარი ღირს. = Karpuz büyük ve ağır. On lari.
+oku: ბაბუა საზამთროს ყიდულობს და სახლში ბრუნდება. = Dede karpuzu alıyor ve eve dönüyor.
+oku: ბებია ეკითხება: „პური სად არის?“ = Nine soruyor: “Ekmek nerede?”
+oku: ბაბუა პასუხობს: „სია სახლში დამრჩა!“ = Dede yanıtlıyor: “Liste evde kalmış!”
+soz: მიდის = gidiyor
+soz: ამბობს = diyor
+soz: მძიმე = ağır
+soz: ეკითხება = soruyor
+soz: პასუხობს = yanıtlıyor
+soz: დამრჩა = (bende) kaldı, unuttum
+anlat: Şimdi sen yaz: Dört şeyden oluşan bir alışveriş listesi hazırla.
+[dene]
+sec|Dede hangi gün pazara gidiyor?|cumartesi|pazar;cuma;pazartesi|{დღეს შაბათია.}
+sec|Listede ne yoktu?|karpuz|ekmek;soğan;peynir|Karpuzu dede kendisi beğendi.
+sec|Karpuz kaç para?|on lari|iki lari;beş lari;yirmi lari|{ათი ლარი ღირს.}
+[test]
+sec|Listeyi kim yazdı?|nine|dede;satıcı;Elene|{ბებია სიას წერს.}
+sec|Dede ne aldı?|yalnız karpuz|listedeki her şeyi;ekmek ve peynir;hiçbir şey|{საზამთროს ყიდულობს.}
+sec|Liste neredeymiş?|evde|pazarda;çantada;dükkânda|{სია სახლში დამრჩა!}
+dinle|{საზამთრო დიდი და მძიმეა.}|Karpuz büyük ve ağır.|Karpuz küçük ve tatlı.;Karpuz pahalı.;Karpuz büyük ve ucuz.|{მძიმე} ağır demektir.
+sirala|“Pazarda çok meyve var.”|{ბაზარში ბევრი ხილი არის.}|{ერთი}|{ბევრი} çok demektir.
+
+@@ünite testi
+resim|foto/1f350|{მსხალი}|{ვაშლი};{ატამი};{ყურძენი}|Armut {მსხალი} demektir.
+dinle|{სამოცი}|60|40;80;16|“Üç kere yirmi.”
+sec|Boşluğa ne gelir? {მე ორი კილო კიტრი ___.}|{მინდა}|{გინდა};{უნდა};{ღირს}|{მ-} beni gösterir.
+sirala|“Karpuz kaç para?”|{საზამთრო რა ღირს დღეს?}|{ვინ}|{დღეს} bugün demektir.
+sec|{იაფი} ne demektir?|ucuz|pahalı;tatlı;ağır|{ძვირი} pahalı, {იაფი} ucuz.
+dinle|{ერთი კილო მომეცით.}|Bir kilo verin.|Bir kilo istemiyorum.;Bir lari verin.;İki kilo verin.|{მომეცით} bana verin demektir.
+sec|{ოცდათხუთმეტი} kaçtır?|35|25;215;45|20 + 15
+resim|foto/1f9c5|{ხახვი}|{სტაფილო};{ბადრიჯანი};{კიტრი}|Soğan {ხახვი} demektir.
+esle|Eşleştir.|{ლარი}=lari;{კილო}=kilo;{ბაზარი}=pazar;{გამყიდველი}=satıcı||Alışveriş sözcükleri.
+yaz|“İstiyorum” sözcüğünü Gürcüce yaz.|{მინდა}||{მ ი ნ დ ა}

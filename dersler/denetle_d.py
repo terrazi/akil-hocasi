@@ -44,7 +44,7 @@ for d in ('ka','en'):
                         if not gorsel(g): hata(y,'görsel',g)
                     a,tr=m.rsplit(' = ',1); hed=[a]
                     if d=='ka' and t=='oku':
-                        x=set(re.sub(r'[ .,!?:…-]','',a))-harf
+                        x=set(re.sub(r'[ .,!?:…„“”–-]','',a))-harf
                         if x: hata(y,'öğrenilmemiş harf',x,a)
             else:
                 p=l.split('|')
@@ -71,7 +71,7 @@ for d in ('ka','en'):
             elif re.search('[ა-ჰ]',l): hata(y,'İngilizce dersinde Gürcüce')
             if re.search('domuz|şarap|ღორ|ღვინ|pork|wine',l,re.I): hata(y,'yasak sözcük')
             for x in hed:
-                for w in re.sub(r'[.,!?:…“”"„]|\.\.\.','',x.replace('___','')).split():
+                for w in re.sub(r'[.,!?:…“”"„–]|\.\.\.','',x.replace('___','')).split():
                     if len(w)>1 and w.lower() not in L and w.lower().replace("'",'ʼ') not in L: eks.setdefault(w,y)
         for k in ders:
             if k=='Ü':

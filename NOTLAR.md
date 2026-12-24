@@ -68,3 +68,4 @@ DERSLER BAŞLADI (25.12 02:06): dersler/BICIM.md (biçim), ka/plan_A1.md ve en/p
 DERS A1 2-3. üniteler yazıldı (25.12 02:12): dil başına 3/20 ünite, 174 soru; HATA 0. Dikkat: -ია ile biten ülke adında ek გერმანია→გერმანიიდან. Sırada 4. ve 5. ünite + Ara sınav 1 (ka/a1_ara1.txt, en/a1_ara1.txt).
 DERS A1 4-5. üniteler + Ara sınav 1 yazıldı (25.12 02:18): dil başına 5/20 ünite, 290 ders sorusu + 25 sınav sorusu; HATA 0. Gürcü alfabesi 33 harf tamam. denetle_d.py artık *_ara*.txt (25) ve *_bitirme.txt (40) dosyalarını da denetler. Sırada 6. ve 7. ünite.
 DERS A1 6-7. üniteler yazıldı (25.12 02:23): dil başına 7/20 ünite, 406 ders sorusu; HATA 0. Sırada 8. ve 9. ünite.
+DERS A1 8-9. üniteler yazıldı (25.12 02:29): dil başına 9/20 ünite, 522 ders sorusu; HATA 0. Sırada 10. ünite + Ara sınav 2 (6-10) ve 11. ünite.

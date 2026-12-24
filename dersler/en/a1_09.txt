@@ -1,0 +1,169 @@
+# ünite|A1|09|{Food and drink}|Yiyecek ve içecek
+
+@ 1|Sözcük|Mutfakta ne var?
+resim: kesif/ev-mutfak
+soz: bread = ekmek|foto/1f35e
+soz: cheese = peynir|foto/1f9c0
+soz: egg = yumurta|foto/1f95a
+soz: rice = pirinç, pilav|foto/1f35a
+soz: chicken = tavuk|foto/1f357
+soz: soup = çorba|foto/1f372
+soz: potato = patates|foto/1f954
+soz: carrot = havuç|foto/1f955
+soz: cake = pasta, kek|foto/1f370
+soz: juice = meyve suyu|foto/1f9c3
+soz: water = su|foto/1f4a7
+soz: honey = bal|foto/1f36f
+orn: I'm hungry. = Karnım aç.
+orn: I'm thirsty. = Susadım.
+anlat: Türkçede “karnım aç”, “susadım” deriz. İngilizcede ikisi de {I'm} ile söylenir.
+[dene]
+resim|foto/1f9c0|{cheese}|{bread};{cake};{honey}|Peynir {cheese} demektir.
+dinle|{juice}|meyve suyu|çorba;su;bal|{Juice} meyve suyu demektir.
+sec|{I'm thirsty.} diyen kişiye ne verirsin?|{water}|{bread};{rice};{cheese}|Susamış.
+[test]
+resim|foto/1f954|{potato}|{carrot};{egg};{rice}|Patates {potato} demektir.
+resim|foto/1f372|{soup}|{juice};{chicken};{cake}|Çorba {soup} demektir.
+dinle|{chicken}|tavuk|peynir;patates;ekmek|{Chicken} tavuk demektir.
+sec|Hangisi içilir?|{juice}|{rice};{carrot};{bread}|Meyve suyu içilir.
+sec|“Karnım aç.” nasıl söylenir?|{I'm hungry.}|{I'm thirsty.};{I have hungry.};{I hungry am.}|{I'm} + {hungry}
+
+@ 2|Dil Bilgisi|Sayılır mı, sayılmaz mı?
+anlat: Bazı şeyleri tek tek sayabilirsin: {one egg, two eggs}. Bazılarını sayamazsın: {water, rice, bread, cheese}.
+anlat: Sayılmayanların önüne {a} gelmez ve çoğul eki almazlar. {Two breads} denmez.
+orn: There is an egg on the table. = Masada bir yumurta var.
+orn: There are three carrots. = Üç havuç var.
+orn: There is some water in the glass. = Bardakta biraz su var.
+anlat: Sayılmayanları ölçmek için kap ya da parça söylersin: {a glass of water, a piece of cake, a slice of bread}.
+soz: glass = bardak
+soz: a piece of = bir parça
+soz: a slice of = bir dilim
+soz: a cup of = bir fincan
+[dene]
+sec|Hangisi sayılır?|{egg}|{water};{rice};{honey}|{One egg, two eggs} denebilir.
+sec|“bir bardak su” hangisidir?|{a glass of water}|{a water glass of};{one waters};{a slice of water}|Kabı önce söylersin.
+dinle|{a piece of cake}|bir parça pasta|bir dilim ekmek;bir fincan çay;iki pasta|{Piece} parça demektir.
+[test]
+sec|Hangisi sayılmaz?|{cheese}|{potato};{carrot};{egg}|{Two cheeses} yerine {two pieces of cheese} denir.
+sec|Boşluğa ne gelir? {a ___ of bread}|{slice}|{glass};{cup};{juice}|Ekmek dilimlenir.
+sec|Hangisi doğrudur?|{There is some rice.}|{There are some rices.};{There is a rice.};{There are rice two.}|{Rice} sayılmaz, {is} ile kullanılır.
+sirala|“Bir fincan çay lütfen.”|{A cup of tea, please.}|{slice}|{A cup of} bir fincan demektir.
+esle|Eşleştir.|{a glass of}={water};{a slice of}={bread};{a cup of}={tea};{a piece of}={cake}||Hangi ölçü neye uyar?
+
+@ 3|Dil Bilgisi|{some, any}
+anlat: {Some} “biraz, birkaç” demektir ve olumlu cümlede kullanılır.
+anlat: {Any} soruda “hiç”, olumsuzda “hiç” anlamı verir.
+orn: I have some cheese. = Biraz peynirim var.
+orn: There are some eggs. = Birkaç yumurta var.
+orn: Is there any milk? = Hiç süt var mı?
+orn: There isn't any bread. = Hiç ekmek yok.
+anlat: Bir istisna var: Bir şey ikram ederken ya da isterken soruda da {some} kullanılır.
+orn: Would you like some cake? = Biraz pasta ister misin?
+kon: Dad: Is there any juice in the fridge? = Buzdolabında meyve suyu var mı?
+kon: Lucy: No, there isn't any juice. There's some milk. = Hayır, meyve suyu yok. Biraz süt var.
+kon: Dad: Are there any eggs? = Yumurta var mı?
+kon: Lucy: Yes, there are some eggs. = Evet, birkaç yumurta var.
+kon: Dad: Good! Let's make a cake. = Güzel! Hadi kek yapalım.
+[dene]
+sec|Boşluğa ne gelir? {There isn't ___ bread.}|{any}|{some};{a};{an}|Olumsuzda {any} kullanılır.
+sec|Boşluğa ne gelir? {I have ___ honey.}|{some}|{any};{an};{many}|Olumlu cümlede {some} kullanılır.
+sirala|“Süt var mı?”|{Is there any milk?}|{some}|Soruda {any} kullanılır.
+[test]
+sec|Buzdolabında ne yok?|meyve suyu|süt;yumurta;ikisi de|{There isn't any juice.}
+sec|Konuğuna pasta ikram ediyorsun. Ne dersin?|{Would you like some cake?}|{Is there any cake?};{There isn't any cake.};{Do you cake?}|İkramda {some} kullanılır.
+dinle|{There aren't any potatoes.}|Hiç patates yok.|Birkaç patates var.;Patates var mı?;Üç patates var.|{Aren't any} hiç yok demektir.
+sirala|“Birkaç havuç var.”|{There are some carrots.}|{any}|Olumlu cümlede {some}.
+sec|Boşluğa ne gelir? {Are there ___ apples?}|{any}|{a};{an};{is}|Soruda {any} kullanılır.
+
+@ 4|Konuşma|Kafede
+resim: kesif/se-kafe
+soz: I'd like ... = ... istiyorum (kibar)
+soz: Can I have ...? = ... alabilir miyim?
+soz: anything else = başka bir şey
+soz: Here you are. = Buyurun.
+soz: menu = menü
+kon: Waiter: Hello! What would you like? = Merhaba! Ne istersiniz?
+kon: Emma: I'd like a cheese sandwich, please. = Peynirli sandviç istiyorum lütfen.
+kon: Waiter: Anything to drink? = İçecek bir şey?
+kon: Emma: Can I have a glass of apple juice? = Bir bardak elma suyu alabilir miyim?
+kon: Waiter: Of course. Anything else? = Elbette. Başka bir şey?
+kon: Emma: No, thank you. That's all. = Hayır, teşekkürler. Hepsi bu.
+kon: Waiter: Here you are. Enjoy your meal! = Buyurun. Afiyet olsun!
+anlat: {I want} yerine {I'd like} demek çok daha kibardır. {I'd}, {I would} sözünün kısaltmasıdır.
+soz: sandwich = sandviç|foto/1f96a
+soz: Enjoy your meal! = Afiyet olsun!
+[dene]
+sec|Hangisi daha kibardır?|{I'd like a tea, please.}|{I want tea!};{Give me tea!};{Tea now!}|{I'd like} kibar istek biçimidir.
+dinle|{Here you are.}|Buyurun.|Buradasınız.;Neredesiniz?;Hepsi bu.|Bir şey verirken söylenir.
+sec|Emma ne içecek?|elma suyu|su;çay;süt|{a glass of apple juice}
+[test]
+sec|Garson {Anything else?} derse ne soruyor?|Başka bir şey isteyip istemediğini.|Hesabı isteyip istemediğini.;Adını.;Saati.|{Else} başka demektir.
+sirala|“Çorba alabilir miyim?”|{Can I have some soup?}|{any}|Bir şey isterken {some} kullanılır.
+sec|{That's all.} ne demektir?|Hepsi bu.|Hepsi güzel.;Bu ne?;Afiyet olsun.|Siparişin bittiğini anlatır.
+dinle|{I'd like an egg sandwich.}|Yumurtalı sandviç istiyorum.|Peynirli sandviç istiyorum.;Yumurta sevmem.;Sandviç var mı?|{I'd like} istiyorum demektir.
+sec|Yemeğe başlayan birine ne denir?|{Enjoy your meal!}|{Anything else?};{That's all!};{Good night!}|“Afiyet olsun!”
+
+@ 5|Sözcük|Tadı nasıl?
+soz: delicious = çok lezzetli
+soz: sweet = tatlı
+soz: salty = tuzlu
+soz: sour = ekşi
+soz: hot = sıcak; acı
+soz: cold = soğuk
+soz: fresh = taze
+soz: horrible = berbat
+orn: This soup is delicious! = Bu çorba çok lezzetli!
+orn: Lemons are sour. = Limonlar ekşidir.
+orn: It's too hot! = Fazla sıcak!
+anlat: {Hot} hem “sıcak” hem “acı” demektir. Acı biber için {hot pepper} denir. Karışmasın diye acı yemeğe {spicy} de denir.
+anlat: {Very hot} “çok sıcak”, {too hot} “fazla sıcak, içilmez” demektir.
+soz: spicy = acılı, baharatlı
+[dene]
+sec|Limon nasıldır?|{sour}|{sweet};{salty};{spicy}|{Sour} ekşi demektir.
+dinle|{fresh}|taze|tatlı;soğuk;berbat|{Fresh} taze demektir.
+sec|{Delicious} sözcüğünün karşıtı hangisidir?|{horrible}|{fresh};{hot};{sweet}|Çok lezzetli ve berbat.
+[test]
+sec|Bal nasıldır?|{sweet}|{sour};{salty};{cold}|{Sweet} tatlı demektir.
+sec|Çorba o kadar sıcak ki içemiyorsun. Ne dersin?|{It's too hot!}|{It's fresh!};{It's cold!};{It's sweet!}|{Too} fazla demektir.
+dinle|{The soup is salty.}|Çorba tuzlu.|Çorba tatlı.;Çorba soğuk.;Çorba acı.|{Salt} tuz, {salty} tuzlu.
+sirala|“Bu pasta çok lezzetli.”|{This cake is delicious.}|{horrible}|{Delicious} çok lezzetli demektir.
+esle|Eşleştir.|{hot}=sıcak;{cold}=soğuk;{sour}=ekşi;{salty}=tuzlu||Tat ve ısı sözcükleri.
+
+@ 6|Okuma|{Breakfast for Mum} — Anneye kahvaltı
+resim: kesif/yi-kahvalti
+soz: surprise = sürpriz
+soz: burnt = yanmış
+soz: floor = yer, zemin
+soz: smile = gülümsemek
+oku: It's Sunday morning. Mum is asleep. = Pazar sabahı. Annem uyuyor.
+oku: Lucy and her brothers are in the kitchen. = Lucy ve erkek kardeşleri mutfakta.
+oku: "Let's make a surprise breakfast!" says Lucy. = “Hadi sürpriz bir kahvaltı hazırlayalım!” diyor Lucy.
+oku: Jack makes some toast, but it's burnt. = Jack biraz ekmek kızartıyor ama yanıyor.
+oku: Sam cooks two eggs, but one egg is on the floor. = Sam iki yumurta pişiriyor ama yumurtanın biri yerde.
+oku: Lucy makes a cup of tea, but there isn't any milk. = Lucy bir fincan çay yapıyor ama hiç süt yok.
+oku: Mum opens her eyes. "One egg, black toast and cold tea?" = Annem gözlerini açıyor. “Bir yumurta, kara ekmek ve soğuk çay mı?”
+oku: She smiles. "It's the best breakfast in the world!" = Gülümsüyor. “Dünyanın en güzel kahvaltısı!”
+kultur: İngiltereʼde sabah en çok kahvaltılık gevrek, kızarmış ekmek ve yulaf lapası ({porridge}) yenir. Çaya süt koymak çok yaygındır. {Baked beans on toast} ise kızarmış ekmek üstünde domatesli fasulyedir.
+anlat: Şimdi sen yaz: Kahvaltıda ne yersin, ne içersin? {I have ... for breakfast.} ile üç cümle kur.
+[dene]
+sec|Bugün hangi gün?|pazar|cumartesi;pazartesi;cuma|{It's Sunday morning.}
+sec|Yumurtanın biri nerede?|yerde|tabakta;buzdolabında;kutuda|{one egg is on the floor}
+sec|{Burnt} ne demektir?|yanmış|taze;soğuk;tatlı|Jackʼin ekmeği yandı.
+[test]
+sec|Çayda ne eksik?|süt|şeker;bal;limon|{there isn't any milk}
+sec|Anne kahvaltıyı nasıl buldu?|Dünyanın en güzeli dedi.|Berbat dedi.;Yemedi.;Kızdı.|{It's the best breakfast in the world!}
+sec|{Baked beans on toast} nedir?|ekmek üstünde fasulye|yanmış ekmek;yulaf lapası;yumurtalı ekmek|{Beans} fasulye demektir.
+sirala|“Hiç süt yok.”|{There isn't any milk.}|{some}|Olumsuzda {any}.
+dinle|{Let's make breakfast!}|Hadi kahvaltı hazırlayalım!|Kahvaltı hazır!;Kahvaltı ettin mi?;Hadi yatalım!|{Let's} hadi ...alım demektir.
+
+@@ünite testi
+resim|foto/1f35e|{bread}|{cheese};{rice};{cake}|Ekmek {bread} demektir.
+sec|Hangisi sayılmaz?|{honey}|{egg};{carrot};{potato}|{Two honeys} denmez.
+sec|Boşluğa ne gelir? {There are ___ eggs in the fridge.}|{some}|{any};{a};{an}|Olumlu cümlede {some}.
+sirala|“Ekmek var mı?”|{Is there any bread?}|{some}|Soruda {any}.
+dinle|{Anything else?}|Başka bir şey?|Hepsi bu mu?;Ne istersiniz?;Buyurun.|Garsonun sorusudur.
+sec|“Çorba istiyorum lütfen.” hangisidir?|{I'd like some soup, please.}|{I like soup is please.};{I'd soup, please.};{Would soup like I?}|{I'd like} kibar istektir.
+dinle|{I'm hungry.}|Karnım aç.|Susadım.;Yorgunum.;Üşüyorum.|{Hungry} aç demektir.
+sec|{Cold} sözcüğünün karşıtı hangisidir?|{hot}|{sour};{fresh};{salty}|Soğuk ve sıcak.
+esle|Eşleştir.|{a slice of bread}=bir dilim ekmek;{a glass of water}=bir bardak su;{a cup of tea}=bir fincan çay;{a piece of cake}=bir parça pasta||Ölçü sözcükleri.
+yaz|“Yumurta” sözcüğünü İngilizce yaz.|{egg}||İki tane {g} var.

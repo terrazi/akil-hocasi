@@ -1,0 +1,166 @@
+# ünite|A1|09|{გემრიელად მიირთვით!}|Yemekte
+
+@ 1|Sözcük|Yiyecek ve içecek
+resim: kesif/se-lokanta
+soz: საჭმელი = yiyecek, yemek
+soz: სუპი = çorba|foto/1f372
+soz: ქათამი = tavuk|foto/1f357
+soz: თევზი = balık|foto/1f41f
+soz: კვერცხი = yumurta|foto/1f95a
+soz: სალათი = salata|foto/1f957
+soz: ბრინჯი = pirinç, pilav|foto/1f35a
+soz: ტორტი = pasta|foto/1f370
+soz: რძე = süt|foto/1f95b
+soz: წვენი = meyve suyu|foto/1f9c3
+soz: ყავა = kahve
+soz: ნაყინი = dondurma|kesif/yi-dondurma
+soz: მშია = karnım aç
+soz: მწყურია = susadım
+orn: მშია! სუპი მინდა. = Karnım aç! Çorba istiyorum.
+orn: მწყურია. წყალი მინდა. = Susadım. Su istiyorum.
+[dene]
+resim|foto/1f95b|{რძე}|{წვენი};{ყავა};{სუპი}|Süt {რძე} demektir.
+dinle|{მშია}|karnım aç|susadım;üşüyorum;uykum var|{მშია} karnım aç demektir.
+sec|{მწყურია} diyen kişiye ne verirsin?|{წყალი}|{პური};{კვერცხი};{ბრინჯი}|Susamış.
+[test]
+resim|foto/1f41f|{თევზი}|{ქათამი};{კვერცხი};{რძე}|Balık {თევზი} demektir.
+resim|foto/1f370|{ტორტი}|{სალათი};{სუპი};{ბრინჯი}|Pasta {ტორტი} demektir.
+dinle|{კვერცხი}|yumurta|pirinç;salata;kahve|{კვერცხი} yumurta demektir.
+sec|Hangisi içilir?|{წვენი}|{ბრინჯი};{ტორტი};{თევზი}|{წვენი} meyve suyu demektir.
+esle|Eşleştir.|{სუპი}=çorba;{ქათამი}=tavuk;{ნაყინი}=dondurma;{ყავა}=kahve||Yiyecek ve içecekler.
+
+@ 2|Dil Bilgisi|Seviyorum — {მიყვარს}, {მომწონს}
+soz: მიყვარს = seviyorum
+soz: გიყვარს = seviyorsun
+soz: უყვარს = seviyor
+soz: მომწონს = beğeniyorum, hoşuma gidiyor
+soz: მოგწონს = beğeniyorsun
+orn: მე ხაჭაპური მიყვარს. = Ben haçapuriyi severim.
+orn: ნაყინი გიყვარს? = Dondurma sever misin?
+orn: ლუკას თევზი არ უყვარს. = Luka balık sevmez.
+orn: ეს სალათი მომწონს. = Bu salatayı beğendim.
+anlat: {მიყვარს} derin sevgi içindir: ailen, en sevdiğin yemek. {მომწონს} ise “hoşuma gidiyor” demektir: yeni bir şarkı, bir renk, ilk kez tattığın yemek.
+anlat: Kalıbı tanıdın mı? {მიყვარს, გიყვარს, უყვარს} tıpkı {მინდა, გინდა, უნდა} gibidir.
+[dene]
+sec|“Dondurma severim.” hangisidir?|{ნაყინი მიყვარს.}|{ნაყინი გიყვარს.};{ნაყინი უყვარს.};{ნაყინი მაქვს.}|{მ-} beni gösterir.
+dinle|{ყავა გიყვარს?}|Kahve sever misin?|Kahve ister misin?;Kahve severim.;Kahve var mı?|{გ-} seni gösterir.
+sirala|“Ben balık sevmem.”|{მე თევზი არ მიყვარს.}|{უყვარს}|{არ} fiilden önce gelir.
+[test]
+sec|Boşluğa ne gelir? {ნინოს ტორტი ___.}|{უყვარს}|{მიყვარს};{გიყვარს};{მომწონს}|Nino “o”dur.
+sec|İlk kez tattığın bir çorba hoşuna gitti. Ne dersin?|{მომწონს!}|{მშია!};{ძვირია!};{მწყურია!}|{მომწონს} hoşuma gidiyor demektir.
+dinle|{დედა მიყვარს.}|Annemi seviyorum.|Annem beni seviyor.;Annemi istiyorum.;Annem var.|{მიყვარს} seviyorum demektir.
+sirala|“Haçapuri sever misin?”|{შენ ხაჭაპური გიყვარს?}|{მიყვარს}|{გ-} seni gösterir.
+esle|Eşleştir.|{მიყვარს}=seviyorum;{გიყვარს}=seviyorsun;{უყვარს}=seviyor;{მომწონს}=hoşuma gidiyor||Baştaki harfe bak.
+
+@ 3|Dil Bilgisi|{-ს} eki nerede kullanılır?
+anlat: {-ს} ekini birkaç yerde gördün. Şimdi hepsini bir araya getirelim.
+anlat: 1) Yaptığın işin nesnesinde: {სუპს ვჭამ}, çorba içiyorum. {რძეს ვსვამ}, süt içiyorum.
+anlat: 2) İsteyen, seven ya da sahip olan kişide: {ნინოს უნდა}, {ნინოს უყვარს}, {ნინოს აქვს}.
+anlat: 3) Gün adlarında: {შაბათს}, cumartesi günü.
+anlat: Sözcük {ი} ile bitiyorsa {ი} düşer: {სუპი} → {სუპს}. Başka ünlüyle bitiyorsa yalnız {-ს} eklenir: {რძე} → {რძეს}, {ყავა} → {ყავას}.
+orn: კატა თევზს ჭამს. = Kedi balık yiyor.
+orn: კატას თევზი უნდა. = Kedi balık istiyor.
+anlat: Bu iki cümleyi karşılaştır! “Yiyor” derken {-ს} balığa, “istiyor” derken {-ს} kediye gelir.
+[dene]
+sec|{ყავა} sözcüğüne {-ს} eklenince ne olur?|{ყავას}|{ყავს};{ყავაის};{ყავის}|{ა} düşmez.
+sec|Boşluğa ne gelir? {მე ___ ვჭამ.} (yumurta)|{კვერცხს}|{კვერცხი};{კვერცხში};{კვერცხები}|Nesneye {-ს} gelir, {ი} düşer.
+sec|Boşluğa ne gelir? {___ პური უნდა.} (Luka)|{ლუკას}|{ლუკა};{ლუკაა};{ლუკაში}|İsteyen kişiye {-ს} gelir.
+[test]
+sec|Boşluğa ne gelir? {ბავშვი ___ სვამს.} (süt)|{რძეს}|{რძე};{რძეში};{რძია}|İçilen şeye {-ს} gelir.
+sec|“Kedi balık istiyor.” hangisidir?|{კატას თევზი უნდა.}|{კატა თევზს უნდა.};{კატა თევზი უნდა.};{კატას თევზს ჭამს.}|İsteyen kediye {-ს} gelir.
+sirala|“Kedi balık yiyor.”|{კატა თევზს ჭამს.}|{კატას}|Yenen balığa {-ს} gelir.
+dinle|{ნინო სუპს ჭამს.}|Nino çorba içiyor.|Nino çorba istiyor.;Nino çorba seviyor.;Çorba içiyorum.|Gürcücede çorba “yenir”: {ჭამს}.
+sec|{თევზი} + {-ს} nasıl yazılır?|{თევზს}|{თევზის};{თევზიას};{თევზი ს}|{ი} düşer.
+
+@ 4|Konuşma|Lokantada
+resim: kesif/se-kafe
+soz: მიმტანი = garson
+soz: მენიუ = menü
+soz: რას მიირთმევთ? = Ne alırsınız? (kibar)
+soz: ანგარიში = hesap
+soz: გემრიელად მიირთვით! = Afiyet olsun!
+kon: მიმტანი: საღამო მშვიდობისა! რას მიირთმევთ? = İyi akşamlar! Ne alırsınız?
+kon: მამა: ათი ხინკალი და ერთი ხაჭაპური, თუ შეიძლება. = On hinkali ve bir haçapuri lütfen.
+kon: მიმტანი: და რას დალევთ? = Ne içersiniz?
+kon: ელენე: მე წვენი მინდა. = Ben meyve suyu istiyorum.
+kon: მამა: მე წყალი. = Ben su.
+kon: მიმტანი: გემრიელად მიირთვით! = Afiyet olsun!
+kon: მამა: მადლობა, ძალიან გემრიელი იყო. ანგარიში, თუ შეიძლება. = Teşekkürler, çok lezzetliydi. Hesap lütfen.
+soz: იყო = idi
+[dene]
+sec|{რას მიირთმევთ?} sorusunu kim sorar?|garson|aşçı;müşteri;satıcı çocuk|“Ne alırsınız?” demektir.
+dinle|{ანგარიში, თუ შეიძლება.}|Hesap lütfen.|Menü lütfen.;Su lütfen.;Afiyet olsun.|{ანგარიში} hesap demektir.
+sec|Yemeğe başlayan birine ne dersin?|{გემრიელად მიირთვით!}|{ანგარიში!};{ნახვამდის!};{მწყურია!}|Afiyet olsun demektir.
+[test]
+sec|Baba kaç hinkali istedi?|on|bir;iki;beş|{ათი ხინკალი}
+sec|Elene ne içecek?|meyve suyu|su;süt;çay|{მე წვენი მინდა.}
+sirala|“Bir haçapuri lütfen.”|{ერთი ხაჭაპური, თუ შეიძლება.}|{უნდა}|{თუ შეიძლება} lütfen demektir.
+dinle|{ძალიან გემრიელი იყო.}|Çok lezzetliydi.|Çok pahalıydı.;Çok sıcaktı.;Çok lezzetli değil.|{იყო} idi demektir.
+sec|Yemek bitti ve ödemek istiyorsun. Ne istersin?|{ანგარიში}|{მენიუ};{მიმტანი};{ხინკალი}|{ანგარიში} hesap demektir.
+
+@ 5|Sözcük|Tadı nasıl?
+soz: გემრიელი = lezzetli
+soz: ტკბილი = tatlı
+soz: მჟავე = ekşi
+soz: მლაშე = tuzlu
+soz: ცხარე = acı
+soz: ცხელი = sıcak
+soz: ცივი = soğuk
+soz: უგემური = tatsız
+orn: ლიმონი მჟავეა. = Limon ekşi.
+orn: სუპი ძალიან ცხელია! = Çorba çok sıcak!
+orn: ნაყინი ცივი და ტკბილია. = Dondurma soğuk ve tatlı.
+anlat: “Çorba tuzlu mu?” demek için: {სუპი მლაშეა?} Yanıtlar: {კი, მლაშეა.} ya da {არა, არ არის მლაშე.}
+[dene]
+sec|Limon nasıldır?|{მჟავე}|{ტკბილი};{ცხელი};{მლაშე}|{მჟავე} ekşi demektir.
+dinle|{ცხელი}|sıcak|soğuk;acı;tuzlu|{ცხელი} sıcak, {ცივი} soğuk demektir.
+sec|{უგემური} ne demektir?|tatsız|çok tatlı;çok sıcak;lezzetli|{უ-} “-sız” anlamı verir.
+[test]
+sec|Bal nasıldır?|{ტკბილი}|{მჟავე};{მლაშე};{ცხარე}|{ტკბილი} tatlı demektir.
+sec|{ცხელი} sözcüğünün karşıtı hangisidir?|{ცივი}|{ტკბილი};{გემრიელი};{ცხარე}|Sıcak ve soğuk.
+dinle|{სუპი მლაშეა.}|Çorba tuzlu.|Çorba tatlı.;Çorba soğuk.;Çorba acı.|{მლაშე} tuzlu demektir.
+sirala|“Dondurma çok soğuktur.”|{ნაყინი ძალიან ცივი არის.}|{ცხელი}|{ძალიან} çok demektir.
+esle|Eşleştir.|{მჟავე}=ekşi;{ცხარე}=acı;{ცივი}=soğuk;{გემრიელი}=lezzetli||Tat sözcükleri.
+
+@ 6|Okuma|Hinkali nasıl yenir?
+resim: kesif/ev-yemek
+soz: ხინკალი = hinkali
+soz: ხაჭაპური = haçapuri
+soz: ხორცი = et
+soz: ხელი = el
+oku: დღეს კვირაა. მთელი ოჯახი მაგიდასთანაა. = Bugün pazar. Bütün aile masanın başında.
+oku: მაგიდაზე ხინკალი, ხაჭაპური და სალათია. = Masada hinkali, haçapuri ve salata var.
+oku: ხინკალში ხორცი და ცხელი წვენია. = Hinkalinin içinde et ve sıcak bir su var.
+oku: ხინკალს ხელით ჭამენ. = Hinkali elle yenir.
+oku: ჩვენი სტუმარი თომა ხინკალს პირველად ჭამს. = Konuğumuz Toma ilk kez hinkali yiyor.
+oku: თომა დანას იღებს. „არა, არა! ხელით!“ – ამბობს ბებია. = Toma bıçağı alıyor. “Hayır, hayır! Elinle!” diyor nine.
+oku: თომა ჭამს. წვენი მაისურზეა! = Toma yiyor. Hinkalinin suyu tişörtünde!
+oku: ყველა იცინის. „გემრიელია!“ – ამბობს თომა. = Herkes gülüyor. “Çok lezzetli!” diyor Toma.
+soz: დანა = bıçak
+soz: იღებს = alıyor
+soz: ყველა = herkes
+soz: იცინის = gülüyor
+soz: მაისური = tişört|foto/1f455
+kultur: Hinkali elle, sapından tutularak yenir. Önce küçük bir ısırık alınır ve içindeki sıcak su içilir. Sap kısmı çoğu zaman yenmez, tabakta bırakılır. Böylece kaç tane yediğini sayabilirsin!
+[dene]
+sec|Hinkali neyle yenir?|elle|bıçakla;kaşıkla;çatalla|{ხელით ჭამენ.}
+sec|Hinkalinin içinde ne var?|et ve sıcak su|peynir ve bal;balık;çikolata|{ხორცი და ცხელი წვენი}
+sec|Toma önce ne aldı?|bıçağı|tabağı;suyu;ekmeği|{თომა დანას იღებს.}
+[test]
+sec|Bugün hangi gün?|pazar|cumartesi;cuma;pazartesi|{დღეს კვირაა.}
+sec|Tomaʼın tişörtünde ne var?|hinkalinin suyu|çay;süt;bal|{წვენი მაისურზეა!}
+sec|Hinkalinin sapı neden işe yarar?|Kaç tane yediğini sayarsın.|En tatlı yeridir.;Bıçak yerine geçer.;Ona su konur.|Saplar tabakta bırakılır.
+dinle|{ყველა იცინის.}|Herkes gülüyor.|Herkes yiyor.;Nine gülüyor.;Herkes masada.|{ყველა} herkes demektir.
+sirala|“Çocuk elle yiyor.”|{ბავშვი ხელით ჭამს.}|{ხელი}|{ხელი} + {-ით} = {ხელით}
+
+@@ünite testi
+resim|foto/1f957|{სალათი}|{სუპი};{ბრინჯი};{ტორტი}|Salata {სალათი} demektir.
+sec|Boşluğa ne gelir? {მე შოკოლადი ძალიან ___.}|{მიყვარს}|{გიყვარს};{უყვარს};{მაქვს}|{მ-} beni gösterir.
+sec|Boşluğa ne gelir? {ლუკა ___ სვამს.} (kahve)|{ყავას}|{ყავა};{ყავაში};{ყავაა}|İçilen şeye {-ს} gelir.
+dinle|{მწყურია}|susadım|karnım aç;hoşuma gidiyor;doydum|{მწყურია} susadım demektir.
+sirala|“Çorba çok lezzetlidir.”|{სუპი ძალიან გემრიელი არის.}|{უგემური}|{გემრიელი} lezzetli demektir.
+sec|{მლაშე} ne demektir?|tuzlu|tatlı;acı;soğuk|{მარილი} tuz, {მლაშე} tuzlu.
+dinle|{რას მიირთმევთ?}|Ne alırsınız?|Hesap ister misiniz?;Kaç para?;Karnınız aç mı?|Garsonun kibar sorusudur.
+resim|foto/1f95a|{კვერცხი}|{თევზი};{ბრინჯი};{ქათამი}|Yumurta {კვერცხი} demektir.
+sec|“Nino balık seviyor.” hangisidir?|{ნინოს თევზი უყვარს.}|{ნინო თევზს უყვარს.};{ნინოს თევზს უყვარს.};{ნინო თევზი მიყვარს.}|Seven kişiye {-ს} gelir.
+yaz|“Süt” sözcüğünü Gürcüce yaz.|{რძე}||{რ ძ ე}
