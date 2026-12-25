@@ -1,0 +1,198 @@
+# ünite|B2|2|{სარკეში}|Aynadaki bey
+
+@ 1|Dil Bilgisi|Biri, bir şey, herhangi biri
+anlat: “Biri geldi” ile “Biri var mı?” Türkçede aynı sözcükle söylenir. Gürcüce ayırır! Üç satırlık tablo:
+anlat: {-ღაც}: belli ama adını söylemediğim. {-მე}: herhangi biri, belirsiz (soru, olasılık, istek). {არა-, ვერა-}: hiç.
+soz: ვიღაც – ვინმე – არავინ = (belli) biri – herhangi biri – hiç kimse
+soz: რაღაც – რამე – არაფერი = (belli) bir şey – herhangi bir şey – hiçbir şey
+soz: სადღაც – სადმე – არსად = bir yerde – herhangi bir yerde – hiçbir yerde
+soz: ოდესღაც – ოდესმე – არასოდეს = bir zamanlar – herhangi bir zaman – hiçbir zaman
+orn: ვიღაც მოვიდა. = Biri geldi. (gördüm, tanımıyorum)
+orn: ვინმე მოვიდა? = Biri geldi mi? (herhangi biri)
+orn: არავინ მოსულა. = Hiç kimse gelmedi.
+anlat: {ნებისმიერი} ise “hangisi olursa olsun” demektir:
+orn: ნებისმიერი წიგნი აიღე. = İstediğin kitabı al.
+soz: ნებისმიერი = herhangi bir, hangisi olursa
+[dene]
+sec|Kapıda sesler var, soruyorsun: “Biri mi geldi?” Hangisi?|{ვინმე მოვიდა?}|{ვიღაც მოვიდა!};{არავინ მოვიდა?};{ყველა მოვიდა?}|Soruda {-მე}.
+sec|{სადღაც} ne demektir?|(belli) bir yerde|hiçbir yerde;her yerde;nerede|{-ღაც}
+dinle|{არასოდეს მითქვამს!}|Hiçbir zaman söylemedim!|Bir zamanlar söylemiştim!;Her zaman söylerim!;Ne zaman söyledim?|{არასოდეს}
+[test]
+sec|Boşluğa ne gelir? {___ გინდა? ჩაი, ყავა?}|{რამე}|{არაფერი};{სადმე};{არსად}|Herhangi bir şey.
+sec|Boşluğa ne gelir? {ეს სახე ___ მინახავს ...}|{სადღაც}|{სადმე};{არსად};{ოდესმე}|Bir yerde gördüm ama neresi?
+sirala|“Bugün kimse gelmedi.”|{დღეს არავინ მოსულა.}|{ვინმე}|Olumsuzda {არავინ}.
+sec|{ნებისმიერი} ne anlatır?|hangisi olursa olsun|hiçbiri;yalnız biri;ikisi|Seçim serbest.
+esle|Üçlüleri eşleştir.|{ვიღაც}={არავინ};{რაღაც}={არაფერი};{სადღაც}={არსად};{ოდესღაც}={არასოდეს}||Belli ↔ hiç.
+
+@ 2|Dil Bilgisi|İroni ve “değil, …”
+soz: ირონია = ironi
+soz: სასახლე = saray
+soz: შრომისმოყვარე = çalışkan
+anlat: {… კი არა, …} kalıbı “… değil, …” demektir. Hem düzeltir hem abartır:
+orn: ეს სახლი კი არა, სასახლეა! = Bu ev değil, saray!
+orn: მე კი არა, შენ დაგავიწყდა! = Ben değil, sen unuttun!
+anlat: Yazıda daha resmîsi: {არა …, არამედ …} (… değil, aksine …).
+soz: არამედ = aksine, tersine
+orn: მას არა ფული, არამედ დრო აკლდა. = Onun parası değil, zamanı eksikti.
+soz: აკლდა = eksikti
+anlat: İroni, sözün tersini kastetmektir. Üç ipucu verir: 1) duruma aşırı uymayan övgü 2) abartılı ünlem 3) ağırbaşlı sözcükle küçücük iş.
+orn: რა შრომისმოყვარეა: უკვე შუადღეა და თვალი გაახილა! = Ne çalışkan: Öğle olmuş, gözünü açmış!
+soz: გაახილა = (gözünü) açtı
+anlat: İroni ile yalan aynı değildir. Yalancı inanmanı ister, ironi yapan anlamanı!
+[dene]
+sec|{ეს სახლი კი არა, სასახლეა!} ne demektir?|Bu ev değil, saray!|Bu saray değil, ev!;Bu ne ev ne saray!;Bu ev saraya yakın!|{კი არა}
+sec|Bütün gün yatan birine {რა შრომისმოყვარეა!} demek nedir?|ironi|övgü;bilgi;özür|Tersi kastediliyor.
+dinle|{მე კი არა, შენ დაგავიწყდა!}|Ben değil, sen unuttun!|Ben unuttum, sen değil!;İkimiz de unuttuk!;Unutma beni!|{მე კი არა}
+[test]
+sec|Boşluğa ne gelir? {არა მე, ___ ის დაბრუნდა.}|{არამედ}|{თუმცა};{რადგან};{ამიტომ}|{არა … არამედ …}
+sec|İroni ile yalanı ayıran nedir?|İroni yapan anlaşılmak ister.|İroni hep kısadır.;Yalan komiktir.;Ayıran bir şey yoktur.|Yalancı gizler.
+sirala|“Bu ev değil, saray!”|{ეს სახლი კი არა, სასახლეა!}|{არამედ}|Günlük kalıp.
+sec|İroninin ipuçlarından biri hangisidir?|duruma uymayan aşırı övgü|kısa cümle;büyük harf;soru sözcüğü|Uyumsuzluk.
+sec|{მას არა ფული, არამედ დრო აკლდა.} Eksik olan neydi?|zaman|para;ikisi de;hiçbiri|{არამედ}ʼden sonrası doğrudur.
+
+@ 3|Sözcük|Huy aynası
+resim: foto/1fa9e
+soz: ზარმაცი = tembel
+soz: უსაქმური = aylak, işsiz güçsüz
+soz: ბეჯითი = çalışkan, özenli
+soz: ამპარტავანი = kibirli
+soz: თავმდაბალი = alçakgönüllü
+soz: ძუნწი = cimri
+soz: ხელგაშლილი = eli açık
+soz: გულუბრყვილო = saf, safdil
+soz: ჯიუტი = inatçı
+anlat: Sözcüğün içine bak: {თავმდაბალი} = {თავი} (baş) + {დაბალი} (alçak): başı alçak. {ხელგაშლილი} = {ხელი} (el) + {გაშლილი} (açılmış): eli açık. Türkçeyle aynı beden dili!
+anlat: Tembellik deyimleri:
+soz: თითი თითზე არ დაუკარებია = parmağını bile oynatmamış (parmağı parmağa değdirmemiş)
+soz: ფულს ქარს ატანს = parayı savuruyor (yele veriyor)
+soz: ცაში დაფრინავს = ayakları yere basmıyor (gökte uçuyor)
+orn: მთელი დღე თითი თითზე არ დაუკარებია. = Bütün gün parmağını bile oynatmamış.
+[dene]
+sec|{თავმდაბალი} kişi nasıldır?|alçakgönüllü|kısa boylu;baş ağrılı;kibirli|{თავი} + {დაბალი}
+sec|{ხელგაშლილი} sözünün karşıtı hangisidir?|{ძუნწი}|{ბეჯითი};{ჯიუტი};{ზარმაცი}|Eli açık – cimri.
+dinle|{ის ფულს ქარს ატანს.}|Parayı savuruyor.|Parasını saklıyor.;Rüzgârda yürüyor.;Para kazanıyor.|Deyim.
+[test]
+sec|{თითი თითზე არ დაუკარებია} neyi anlatır?|hiç iş yapmadığını|parmağının ağrıdığını;piyano çaldığını;el sıkışmadığını|Tembellik.
+sec|Her şeye kolayca inanan kişi nasıldır?|{გულუბრყვილო}|{ამპარტავანი};{ძუნწი};{ჯიუტი}|Safdil.
+sirala|“Kardeşim çok inatçıdır.”|{ჩემი ძმა ძალიან ჯიუტია.}|{ძმას}|{ჯიუტი} + {ა}
+sec|{უსაქმური} sözcüğündeki {საქმე} ne demektir?|iş|para;söz;ev|{უ-საქმ-ური} işsiz güçsüz.
+esle|Karşıtları eşleştir.|{ზარმაცი}={ბეჯითი};{ძუნწი}={ხელგაშლილი};{ამპარტავანი}={თავმდაბალი};{გულუბრყვილო}={ცბიერი}||Huy terazisi.
+
+@ 4|Konuşma|Pencereyi kim kapatacak?
+resim: foto/2744
+soz: ნაბიჯი = adım
+soz: გუშინწინ = önceki gün
+soz: დიდი საქმე! = büyük iş! (alaycı)
+soz: საბანი = yorgan, battaniye
+soz: მომაწოდე = bana uzat
+kon: ქმარი: ფანჯარა ღიაა. = Pencere açık.
+kon: ცოლი: ვხედავ. ვინმემ უნდა დახუროს. = Görüyorum. Birinin kapatması gerek.
+kon: ქმარი: ნამდვილად. ვინმემ. = Kesinlikle. Birinin.
+kon: ცოლი: შენ უფრო ახლოს ხარ. = Sen daha yakınsın.
+kon: ქმარი: მე კი არა, შენ! ორი ნაბიჯით! = Ben değil, sen! İki adım!
+kon: ცოლი: მე უკვე გუშინ დავხურე. = Ben dün kapatmıştım.
+kon: ქმარი: დიდი საქმე! მე გუშინწინ გავაღე! = Büyük iş! Ben önceki gün açmıştım!
+kon: ცოლი: თოვს. = Kar yağıyor.
+kon: ქმარი: ოთახშიც. = Odada da.
+kon: ცოლი: ლამაზია, არა? = Güzel, değil mi?
+kon: ქმარი: ძალიან. ოღონდ საბანი მომაწოდე. = Çok. Yalnız, battaniyeyi uzat.
+kon: ცოლი: საბანი შენს გვერდითაა! = Battaniye senin yanında!
+anlat: Güldüren ne? {ვინმე} (herhangi biri) sözü! İkisi de “birinin” derken “ben değil” demek istiyor. Belirsizlik sözcüğü, sorumluluktan kaçmanın en kibar yoludur.
+anlat: Şimdi sen konuş: “{ვინმემ უნდა …}” diye başlayan bir ev içi sahne kur. Kimse açıkça “yapmam” demesin!
+[dene]
+sec|Karı koca neyi yapmak istemiyor?|pencereyi kapatmayı|yemek yapmayı;uyumayı;konuşmayı|{ფანჯარა ღიაა.}
+sec|Kocanın önceki gün yaptığı “iş” neydi?|pencereyi açmak|pencereyi kapatmak;karı küremek;battaniye almak|{გუშინწინ გავაღე!}
+dinle|{საბანი მომაწოდე.}|Battaniyeyi bana uzat.|Battaniyeyi kaldır.;Battaniye nerede?;Battaniye ıslak.|{მომაწოდე}
+[test]
+sec|{ვინმემ უნდა დახუროს} cümlesinin gerçek anlamı ne? (çıkarım)|Ben kapatmayacağım, sen kapat.|Kim olursa kapatabilir.;Pencere bozuk.;Kapatmak yasak.|Örtük söz.
+sec|{ლამაზია, არა?} sözü neyi gösterir? (çıkarım)|Kalkmamak için durumu güzelleştirdiklerini.|Karı ilk kez gördüklerini.;Barıştıklarını.;Üşümediklerini.|Bahaneye övgü.
+sirala|“Birinin pencereyi kapatması gerek.”|{ვინმემ ფანჯარა უნდა დახუროს.}|{არავინ}|{უნდა} + istek biçimi, yapan {-მ}.
+sec|{დიდი საქმე!} burada nasıl söylenir?|alaycı|hayran;korkulu;resmî|Küçümseme.
+sec|Sahnenin gülünçlüğü neye dayanır?|küçücük işe gösterilen büyük dirence|yüksek sese;yanlış sözcüğe;hızlı konuşmaya|Orantısızlık.
+
+@ 5|Okuma|Bay Yarın
+resim: foto/1f6cb
+soz: ხვალინდელი = yarınki
+soz: დაკავებული = meşgul
+soz: გეგმა = plan
+soz: სია = liste
+soz: ჭერი = tavan
+soz: პუნქტი = madde
+soz: შესთავაზა = önerdi
+soz: გაფითრდა = beti benzi attı
+soz: ჩამოინგრა = çöktü (yukarıdan)
+soz: გადარჩა = sağ kaldı, kurtuldu
+oku: ჩვენს ქუჩაზე ბატონი ხვალინდელი ცხოვრობს. = Sokağımızda Bay Yarın yaşar.
+oku: ის ძალიან დაკავებული კაცია: მთელი დღე გეგმებს ადგენს. = Çok meşgul bir adamdır: Bütün gün plan yapar.
+oku: დილით გვიან იღვიძებს, რადგან ადრე ადგომას ხვალ იწყებს. = Sabahları geç uyanır, çünkü erken kalkmaya yarın başlayacaktır.
+oku: მის კედელზე დიდი სია ჰკიდია: „შევაკეთო სახურავი. დავწერო წიგნი. დავიწყო სპორტი.“ = Duvarında kocaman bir liste asılıdır: “Çatıyı onar. Kitap yaz. Spora başla.”
+oku: სია ისეთი ლამაზია, რომ სტუმრები მას სურათივით ათვალიერებენ. = Liste o kadar güzeldir ki konuklar onu tablo gibi inceler.
+oku: „რა შრომისმოყვარე კაცია!“ ამბობენ ისინი. = “Ne çalışkan adam!” derler.
+oku: როცა წვიმს, ბატონი ხვალინდელი ვედროს დგამს და ჭერს უყურებს. = Yağmur yağınca Bay Yarın yere bir kova koyar ve tavanı izler.
+oku: „სახურავი? სიაში პირველი პუნქტია!“ ამბობს ამაყად. = “Çatı mı? Listede birinci madde!” der gururla.
+oku: ერთხელ მეზობელმა შესთავაზა: „დაგეხმარები. დღესვე დავიწყოთ!“ = Bir gün komşusu önerdi: “Sana yardım edeyim. Hemen bugün başlayalım!”
+oku: ბატონი ხვალინდელი გაფითრდა. „დღეს? დღეს არ შემიძლია, სიას ვასწორებ!“ = Bay Yarınʼın beti benzi attı. “Bugün mü? Bugün olmaz, listeyi düzeltiyorum!”
+oku: გუშინ ჭერი ჩამოინგრა. საბედნიეროდ, სია გადარჩა. = Dün tavan çöktü. Neyse ki liste kurtuldu.
+oku: ბატონმა ხვალინდელმა მას ახალი პუნქტი დაამატა: „ჭერი“. = Bay Yarın ona yeni bir madde ekledi: “Tavan.”
+soz: დღესვე = hemen bugün
+soz: საბედნიეროდ = neyse ki
+soz: ამაყად = gururla
+anlat: Taşlamanın araçları: 1) konuşan ad ({ხვალინდელი}) 2) ironik övgü ({დაკავებული კაცი}) 3) ağırbaşlı ton, gülünç olay 4) yanlış öncelik ({სია გადარჩა}).
+anlat: En keskin sözcük {საბედნიეროდ}: Anlatıcı Bay Yarınʼın gözünden sevinir, biz başımızı sallarız. Anlatıcı ile okur arasında gizli bir göz kırpma!
+anlat: Şimdi sen yaz: Bir huyu (acelecilik, dedikodu, unutkanlık) konuşan adla kişileştir: “Bay …” Hiç eleştirme, yalnız ciddi ciddi öv. On cümle.
+soz: ადგენს = (plan) yapıyor, düzenliyor
+[dene]
+sec|Bay Yarın bütün gün ne yapar?|{გეგმებს ადგენს}|{სახურავს აკეთებს};{წიგნს წერს};{სპორტს მისდევს}|Plan.
+sec|Yağmur yağınca ne yapar?|kova koyup tavanı izler|çatıyı onarır;komşuyu çağırır;listeyi yırtar|{ვედროს დგამს}
+dinle|{დღესვე დავიწყოთ!}|Hemen bugün başlayalım!|Yarın başlarız!;Bugün bitirelim!;Bugün dinlenelim!|{დღესვე}
+[test]
+sec|Komşunun önerisi onu neden korkuttu? (çıkarım)|Planın gerçekten yapılması gerekecekti.|Komşusunu sevmiyordu.;Çatıya çıkmak yasaktı.;Parası yoktu.|{გაფითრდა}
+sec|{საბედნიეროდ, სია გადარჩა} cümlesindeki ironi nedir? (çıkarım)|Asıl değerli olan yıkılmış, değersiz olan kurtulmuş.|Liste çok pahalıydı.;Tavan zaten eskiydi.;Liste yanmıştı.|Yanlış öncelik.
+sirala|“Konuklar listeyi tablo gibi inceler.”|{სტუმრები სიას სურათივით ათვალიერებენ.}|{ხედავენ}|1. ünitedeki ince ayrım!
+sec|Kahramanın adı neden {ხვალინდელი}?|Her işi yarına bıraktığı için.|Yarın doğduğu için.;Geleceği bildiği için.;Yarın taşınacağı için.|Konuşan ad.
+sec|Taşlamada anlatıcının tonu nasıldır?|ciddi görünür, sezdirir|öfkeyle bağırır;ağlar;hiç konuşmaz|Göz kırpma.
+
+@ 6|Edebiyat|{„კაცია-ადამიანი?!“}: İnsan mı bu?!
+resim: foto/1f4d6
+soz: სატირული = yergili, hicivli
+soz: რეალიზმი = gerçekçilik
+soz: მწარე = acı
+soz: ნიშანი = işaret; not
+soz: ძრახავს = kınıyor
+soz: მოყვარე = dost, seven
+soz: მტერი = düşman
+oku: „კაცია-ადამიანი?!“ ილია ჭავჭავაძის სატირული მოთხრობაა. = “İnsan mı bu?!” Ilia Çavçavadzeʼnin yergili bir öyküsüdür.
+oku: ის ათას რვაას სამოცდასამ წელს დაიბეჭდა. = 1863 yılında basıldı.
+oku: მთავარი გმირები ლუარსაბ თათქარიძე და მისი ცოლი, დარეჯანი, არიან. = Başkahramanlar Luarsab Tatkaridze ile karısı Darecanʼdır.
+oku: ისინი ჭამენ, იძინებენ და ისევ ჭამენ. = Yerler, uyurlar, yine yerler.
+oku: ლუარსაბი ბოროტი არ არის, მაგრამ არც არაფერს აკეთებს და არც არაფერს კითხულობს. = Luarsab kötü biri değildir ama ne bir iş yapar ne bir şey sorar.
+oku: ავტორი იცინის, თუმცა ეს სიცილი მწარეა. = Yazar güler, ama bu gülüş acıdır.
+soz: ცოლი = karı, eş
+soz: სიცილი = gülüş
+kultur: Öykünün başında bir atasözü durur: Dostu yüzüne karşı, düşmanı arkasından kına. Ilia böylece okura der ki: Size kızmam, sizi dost bildiğim içindir. Yayımlandığında kimi okurlar kendini aynada görüp gücendi. Yazar bunu daha başta tahmin etmişti!
+anlat: Başlıktaki {?!} iki işarettir: soru (Bu insan mı?) ve haykırış (İnsan bu mu olmalı!). Ilia için “insan” olmak doğuştan gelen bir ad değil, her gün hak edilen bir iştir.
+anlat: Eleştirel gerçekçilik ({კრიტიკული რეალიზმი}): 1) kahraman sıradan, tipik 2) çevre ayrıntılı: ev, yemek, eşya kişiyi anlatır 3) yazar öğüt vermez, gösterir. Bay Yarın, Luarsabʼın uzak torunudur!
+soz: კრიტიკული = eleştirel
+anlat: Şimdi sen tartış: Hiç kimseye zararı olmayan ama hiçbir şey de yapmayan biri kınanmalı mı? {ერთი მხრივ … მეორე მხრივ …} ile altı cümle yaz.
+[dene]
+sec|Öykünün kahramanı kimdir?|{ლუარსაბ თათქარიძე}|{აკაკი წერეთელი};{სულხან-საბა};{ნატო ბებია}|Karısı Darecanʼdır.
+sec|Başlıktaki iki işaret hangileridir?|soru ve ünlem|nokta ve virgül;tırnak ve ayraç;iki nokta ve çizgi|{?!}
+dinle|{ეს სიცილი მწარეა.}|Bu gülüş acıdır.|Bu yemek acı.;Bu gülüş tatlıdır.;Kimse gülmüyor.|{მწარე} acı.
+[test]
+sec|Baştaki atasözü yazarın tutumunu nasıl açıklar? (çıkarım)|Eleştirisi dostçadır, iyileştirmek ister.|Okuru düşman sayar.;Gizlice dedikodu yapar.;Eleştiriden kaçar.|Dostu yüzüne karşı kına.
+sec|Eleştirel gerçekçilikte ev ve eşya neden ayrıntılı anlatılır?|Kişinin yaşamını ve huyunu gösterdiği için.|Sayfa doldurmak için.;Satmak için.;Eşya kahraman olduğu için.|Göstermek, söylememek.
+sirala|“Luarsab kötü biri değildir.”|{ლუარსაბი ბოროტი კაცი არ არის.}|{კაცს}|Ad cümlesi.
+sec|Yazara göre “insan” olmak nedir? (çıkarım)|Emek ve düşünceyle hak edilen bir şey|soylu doğmak;çok yemek;zengin olmak|Başlıktaki soru.
+esle|Eşleştir.|{სატირული}=yergili;{მტერი}=düşman;{მოყვარე}=dost;{მწარე}=acı||Yerginin sözcükleri.
+
+@@ünite testi
+sec|Boşluğa ne gelir? {სახლში ___ არის? კარი ღიაა!}|{ვინმე}|{არავინ};{სადმე};{არსად}|Soruda {-მე}.
+sec|{ოდესღაც} ne demektir?|bir zamanlar|hiçbir zaman;herhangi bir zaman;yarın|{-ღაც}
+dinle|{ეს ბინა კი არა, სასახლეა!}|Bu daire değil, saray!|Bu saray değil, daire!;Saray nerede?;Bu daire küçük.|{კი არა}
+sirala|“İstediğin kitabı al.”|{ნებისმიერი წიგნი აიღე.}|{არცერთი}|{ნებისმიერი}
+sec|{ამპარტავანი} nasıl biridir?|kibirli|cimri;saf;inatçı|Karşıtı {თავმდაბალი}.
+sec|{გუშინწინ} ne zamandır?|önceki gün|dün akşam;yarından sonra;geçen yıl|Dünden önce.
+sec|“İnsan mı bu?!” hangi akımın örneğidir?|eleştirel gerçekçilik|romantizm;destan;fabl|Tipik kişi, ayrıntılı çevre.
+dinle|{მთელი დღე გეგმებს ადგენს.}|Bütün gün plan yapar.|Bütün gün çalışır.;Bütün gün uyur.;Planı bozdu.|{გეგმა} plan.
+esle|Eşleştir.|{ჭერი}=tavan;{სია}=liste;{ნაბიჯი}=adım;{საბანი}=battaniye||Ünitenin sözcükleri.
+yaz|“Ayna” sözcüğünü Gürcüce yaz.|{სარკე}||{ს ა რ კ ე}
