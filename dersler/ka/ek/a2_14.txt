@@ -1,0 +1,283 @@
+@ 1
+tablo: Ekranda ne yaparım?|İş;Emir|açmak;{ჩართე!}|kapatmak;{გამორთე!}|basmak;{დააჭირე!}|indirmek;{ჩამოტვირთე!}|kaydetmek;{შეინახე!}|silmek;{წაშალე!}|göndermek;{გაგზავნე!}
+anlat: Bilgisayar sözcüklerinin bir bölümü uluslararasıdır ({ინტერნეტი, ვიდეო, კამერა}), bir bölümü ise öz Gürcücedir: {ღილაკი} küçük düğme, {ბმული} bağlanmış olan, {ეკრანი} ekran.
+yanlis: {დააჭირე წითელი ღილაკი!}|{დააჭირე წითელ ღილაკს!}|{დააჭირე} fiilinde basılan şey {-ს} alır.
+yanlis: {კომპიუტერი გააღე!}|{კომპიუტერი ჩართე!}|Kapı {გააღე}, aygıt {ჩართე}
+soz: შეინახე! = kaydet!, sakla!
+soz: წაშალე! = sil!
+soz: ჩამოტვირთე! = indir!
+soz: ფაილი = dosya
+soz: კლავიატურა = klavye
+soz: ყურსასმენი = kulaklık|foto/1f3a7
+soz: აპლიკაცია = uygulama
+soz: ძალიან ხმამაღალი = çok yüksek sesli
+orn: ფაილი შეინახე, მერე გამორთე! = Dosyayı kaydet, sonra kapat!
+orn: ყურსასმენი სად არის? = Kulaklık nerede?
+orn: ეს სურათი შემთხვევით წავშალე. = Bu resmi yanlışlıkla sildim.
+orn: კატა კლავიატურაზე დაჯდა და წერილი გაგზავნა! = Kedi klavyeye oturdu ve mesaj gönderdi!
+soz: შემთხვევით = yanlışlıkla, rastlantıyla
+soz: წავშალე = sildim
+kon: მაია: ლევან, რა მომწერე? „აააააოოო“? = Levan, bana ne yazdın? “Aaaaaooo” mu?
+kon: ლევანი: მე არ დამიწერია! = Ben yazmadım!
+kon: მაია: შენი ტელეფონიდან მოვიდა. = Senin telefonundan geldi.
+kon: ლევანი: ჩემი კატაა. კლავიატურაზე დადის. = Kedimdir. Klavyenin üstünde dolaşıyor.
+kon: მაია: ჩემმა კატამ უპასუხა! = Benim kedim yanıtladı!
+kon: ლევანი: რა უპასუხა? = Ne yanıtladı?
+kon: მაია: „ოოოააა“. მგონი, მეგობრობენ! = “Oooaaa”. Galiba arkadaş oldular!
+soz: მეგობრობენ = arkadaşlık ediyorlar
+[dene]
+sec|“Kırmızı düğmeye bas!” hangisidir?|{დააჭირე წითელ ღილაკს!}|{დააჭირე წითელი ღილაკი!};{ჩართე წითელ ღილაკს!};{წითელი ღილაკით დააჭირე!}|Basılan şey {-ს} alır.
+sec|Mesajı kim yazmış?|Levanʼın kedisi|Levan;Maia;bir yabancı|{კლავიატურაზე დადის}
+[test]
+esle|Emri eşleştir.|{შეინახე!}=kaydet!;{წაშალე!}=sil!;{გაგზავნე!}=gönder!;{ჩამოტვირთე!}=indir!||Ekranda dört iş
+sirala|“Dosyayı kaydet, sonra kapat!”|{ფაილი შეინახე, მერე გამორთე!}|{ჩართე}|{გამორთე} kapat
+dinle|{ყურსასმენი სად არის?}|Kulaklık nerede?|Klavye nerede?;Kulaklık bozuk mu?;Ses nereden geliyor?|{ყურსასმენი} kulaklık
+
+@ 2
+tablo: Fiilden ada|Fiil;İş adı;Örnek|{ვცურავ};{ცურვა};{ცურვა მიყვარს}|{ვმღერი};{სიმღერა};{სიმღერა დავიწყე}|{ვთამაშობ};{თამაში};{თამაში შევწყვიტე}|{ვფიქრობ};{ფიქრი};{ფიქრი საჭიროა}
+anlat: İş adı cümlede ad gibi davranır ve ek alır: {კითხვის შემდეგ} okuduktan sonra, {ჭამის წინ} yemeden önce, {ლაპარაკის დროს} konuşurken.
+yanlis: {მიყვარს ვკითხულობ.}|{მიყვარს კითხვა.}|“Okumayı” için iş adı gerekir.
+yanlis: {ჭამა შემდეგ}|{ჭამის შემდეგ}|“-den sonra”: {-ის შემდეგ}
+soz: ფიქრი = düşünme
+soz: კითხვის შემდეგ = okuduktan sonra
+soz: ჭამის წინ = yemekten önce
+soz: ლაპარაკის დროს = konuşma sırasında
+soz: გადაღება = çekme (fotoğraf, film)
+soz: დაბეჭდვა = basma, yazdırma
+soz: შევწყვიტოთ = keselim, bırakalım
+orn: სურათის გადაღება შეიძლება? = Fotoğraf çekmek serbest mi?
+orn: ჭამის წინ ხელები დაიბანე! = Yemekten önce ellerini yıka!
+orn: ფიქრის შემდეგ პასუხი დაწერა. = Düşündükten sonra yanıtını yazdı.
+orn: ლოდინი არ მიყვარს. = Beklemeyi sevmem.
+soz: ლოდინი = bekleme
+kon: ეკა: რა გიყვართ, ილია? = Ne yapmayı seversiniz, İlia?
+kon: ილია: ფუტკრების მოსმენა და ჩუმად ჯდომა. = Arıları dinlemeyi ve sessizce oturmayı.
+kon: ეკა: და ტელევიზორის ყურება? = Ya televizyon izlemeyi?
+kon: ილია: ფუტკრები უკეთესია. რეკლამა არ აქვთ! = Arılar daha iyi. Reklamları yok!
+kon: ეკა: მე კი სერიალების ყურება მიყვარს. = Ben ise dizi izlemeyi severim.
+kon: ილია: რამდენი სერია აქვს? = Kaç bölümü var?
+kon: ეკა: ორასი. = İki yüz.
+kon: ილია: ჩემს სკაში ორმოცი ათასი ფუტკარია! = Benim kovanımda kırk bin arı var!
+soz: მოსმენა = dinleme
+soz: ყურება = izleme
+soz: ფუტკარი = arı|foto/1f41d
+soz: რეკლამა = reklam
+soz: სკა = arı kovanı
+[dene]
+sec|“Yemekten sonra” hangisidir?|{ჭამის შემდეგ}|{ჭამა შემდეგ};{ჭამის წინ};{ჭამით შემდეგ}|{-ის შემდეგ}
+sec|İlia arıları neden televizyona yeğliyor?|Reklamları yok.|Bal veriyorlar.;Sessizler.;Televizyonu yok.|{რეკლამა არ აქვთ!}
+[test]
+esle|Fiili iş adıyla eşleştir.|{ვცურავ}={ცურვა};{ვთამაშობ}={თამაში};{ვფიქრობ}={ფიქრი};{ვმღერი}={სიმღერა}||Fiilden ad
+sirala|“Burada fotoğraf çekmek serbest mi?”|{აქ სურათის გადაღება შეიძლება?}|{ვიღებ}|İş adı + {შეიძლება}
+sec|{ლოდინი} ne demektir?|bekleme|dinleme;gülme;arama|{ველოდები} bekliyorum
+
+@ 3
+tablo: Zaman çizgisi|Sıra;Bağlaç|önce;{სანამ ...}|aynı anda;{როცა ...}|hemen ardından;{როგორც კი ...}|sonra;{მას შემდეგ, რაც ...}|o zamana dek;{მანამდე}
+anlat: {სანამ} iki işe yarar: “-meden önce” ({სანამ დაიძინებ} uyumadan önce) ve “-dikçe, sürece” ({სანამ წვიმს, აქ დავრჩეთ} yağmur yağdığı sürece burada kalalım). Anlamı fiilin zamanı belirler.
+yanlis: {როცა კი მოვალ, დაგირეკავ.}|{როგორც კი მოვალ, დაგირეკავ.}|“-er -mez”: {როგორც კი}
+yanlis: {სანამ დაიძინე, კბილები გაიხეხე!}|{სანამ დაიძინებ, კბილები გაიხეხე!}|{სანამ} ardından gelecek biçim
+soz: მანამდე = o zamana kadar
+soz: იმავე დროს = aynı zamanda
+soz: გაიხეხე! = fırçala! (dişini)
+soz: ვტენი = şarj ediyorum
+soz: დამუხტული = şarjlı, dolu
+soz: მაშინვე = hemen, o anda
+orn: სანამ წვიმს, აქ დავრჩეთ. = Yağmur yağdığı sürece burada kalalım.
+orn: როგორც კი ტელეფონი დამუხტული იქნება, მოგწერ. = Telefon şarj olur olmaz sana yazacağım.
+orn: როცა ვთამაშობ, დრო სწრაფად გადის. = Oynarken zaman hızlı geçiyor.
+orn: სანამ გაგზავნი, ერთხელ კიდევ წაიკითხე! = Göndermeden önce bir kez daha oku!
+soz: ერთხელ კიდევ = bir kez daha
+kon: დედა: ლუკა, სანამ ითამაშებ, გაკვეთილები გააკეთე! = Luka, oynamadan önce derslerini yap!
+kon: ლუკა: როგორც კი დავამთავრებ ამ თამაშს, გავაკეთებ! = Bu oyunu bitirir bitirmez yaparım!
+kon: დედა: როდის დაამთავრებ? = Ne zaman bitireceksin?
+kon: ლუკა: როცა მოვიგებ. = Kazanınca.
+kon: დედა: და როდის მოიგებ? = Peki ne zaman kazanacaksın?
+kon: ლუკა: ... უკვე სამი თვეა, ვცდილობ. = ... Üç aydır çabalıyorum.
+kon: დედა: მაშინ გაკვეთილები უფრო ადვილია! = O zaman dersler daha kolay!
+soz: ვცდილობ = çabalıyorum, deniyorum
+soz: გაკვეთილი = ders
+[dene]
+sec|“Gelir gelmez” hangisidir?|{როგორც კი მოვალ}|{სანამ მოვალ};{მას შემდეგ, რაც მოვედი};{როცა მოვდიოდი}|{როგორც კი} -er -mez
+sec|Luka ne zamandır kazanmaya çalışıyor?|üç aydır|üç gündür;bir saattir;hiç oynamadı|{უკვე სამი თვეა}
+[test]
+sirala|“Göndermeden önce bir kez daha oku!”|{სანამ გაგზავნი, ერთხელ კიდევ წაიკითხე!}|{როგორც}|{სანამ} -meden önce
+esle|Bağlacı anlamıyla eşleştir.|{სანამ}=-meden önce;{როცა}=-diğinde;{როგორც კი}=-er -mez;{მას შემდეგ, რაც}=-dikten sonra||Zaman çizgisi
+dinle|{სანამ წვიმს, აქ დავრჩეთ.}|Yağmur yağdığı sürece burada kalalım.|Yağmur yağmadan gidelim.;Yağmur dinince çıkarız.;Yağmurda yürüyelim.|{სანამ} burada “-diği sürece”
+
+@ 4
+tablo: Teknik sorunlar|Sorun;Çözüm|{არ ირთვება};{შეაერთე}|{ეკრანი გაიყინა};{გადატვირთე}|{პაროლი დამავიწყდა};{შეცვალე}|{ინტერნეტი ნელია};{დაელოდე}|{ხმა არ აქვს};{ხმა აუწიე}
+anlat: Ekran “donunca” Gürcüler de öyle der: {ეკრანი გაიყინა}, buz tuttu. Aynı fiil göl için de kullanılır: {ტბა გაიყინა}.
+yanlis: {ეკრანი არ არის მუშაობს.}|{ეკრანი არ მუშაობს.}|Fiilin önüne yalnız {არ} gelir.
+soz: გაიყინა = dondu
+soz: შეაერთე! = bağla!, tak!
+soz: შეცვალე! = değiştir!
+soz: დაელოდე! = bekle!
+soz: აუწიე! = (sesini) aç!, yükselt!
+soz: დაუწიე! = (sesini) kıs!
+soz: ხელოსანი = usta, tamirci
+soz: შევაკეთებ = onaracağım
+orn: მუსიკას დაუწიე, თუ შეიძლება! = Müziği kıs lütfen!
+orn: კომპიუტერი ისევ გაიყინა. = Bilgisayar yine dondu.
+orn: პაროლი უნდა შეცვალო. = Parolanı değiştirmelisin.
+orn: ხელოსანმა თქვა, რომ ხვალ შეაკეთებს. = Tamirci yarın onaracağını söyledi.
+kon: ნანა: ლუკა, შვილო, როგორ გავუგზავნო სურათი შენს ბიძას? = Luka, evladım, amcana nasıl resim göndereyim?
+kon: ლუკა: დააჭირე აქ, აირჩიე სურათი და გაგზავნე. = Buraya bas, resmi seç ve gönder.
+kon: ნანა: გავგზავნე! = Gönderdim!
+kon: ლუკა: ბებო ... ეს სურათი ვის გაუგზავნე? = Nine ... bu resmi kime gönderdin?
+kon: ნანა: ბიძას. ჩემი ფეხის სურათი, რომ ნახოს, როგორ მტკივა. = Amcana. Ayağımın resmi, nasıl ağrıdığını görsün.
+kon: ლუკა: ეს ბიძა არ არის. ეს ჯგუფია: „ჩვენი ქუჩა“. ას ოცი კაცი! = Bu amcam değil. Bu bir grup: “Bizim Sokak”. Yüz yirmi kişi!
+kon: ნანა: კარგი. ერთი მაინც ექიმი იქნება! = İyi. İçlerinden biri doktordur herhâlde!
+soz: აირჩიე! = seç!
+soz: გაუგზავნე = (ona) gönderdin
+[dene]
+sec|Resim kime gitti?|bütün sokağa|amcaya;doktora;Lukaʼya|{ეს ჯგუფია: „ჩვენი ქუჩა“}
+sec|“Müziği kıs!” hangisidir?|{მუსიკას დაუწიე!}|{მუსიკას აუწიე!};{მუსიკა წაშალე!};{მუსიკა ჩართე!}|{დაუწიე} kıs, {აუწიე} yükselt
+[test]
+esle|Sorunu çözümle eşleştir.|{არ ირთვება}={შეაერთე};{გაიყინა}={გადატვირთე};{ხმა არ აქვს}={აუწიე};{ნელია}={დაელოდე}||Teknik destek
+sirala|“Bilgisayar yine dondu.”|{ეს კომპიუტერი ისევ გაიყინა.}|{იყინება}|{ისევ} yine
+dinle|{პაროლი უნდა შეცვალო.}|Parolanı değiştirmelisin.|Parolanı söylemelisin.;Parolan yanlış.;Parolamı unuttum.|{შეცვალო} değiştiresin
+
+@ 5
+tablo: Yönergede emir (siz)|Gürcüce;Türkçe|{გახსენით};açın (kutuyu)|{შეაერთეთ};bağlayın|{დაელოდეთ};bekleyin|{შეინახეთ};saklayın|{ნუ შეეხებით};dokunmayın
+anlat: İkinci yönerge: Konuşan saksı! Okurken “önce, sonra, ama” sözcüklerini işaretle.
+oku: ინსტრუქცია: მოლაპარაკე ყვავილი „ფუ-ფუ“ = Yönerge: Konuşan çiçek “Fu-Fu”
+oku: გახსენით ყუთი და დადეთ ყვავილი ფანჯარასთან. = Kutuyu açın ve çiçeği pencerenin yanına koyun.
+oku: როცა წყალი სჭირდება, „ფუ-ფუ“ იტყვის: „მწყურია!“ = Su gerektiğinde Fu-Fu “Susadım!” diyecek.
+oku: თუ ძალიან ბევრ წყალს დაასხამთ, იტყვის: „ცურვა არ ვიცი!“ = Çok fazla su dökerseniz “Yüzme bilmiyorum!” diyecek.
+oku: ღამით გამორთეთ, თორემ სიმღერას დაიწყებს. = Geceleyin kapatın, yoksa şarkı söylemeye başlar.
+oku: გაფრთხილება: ნუ დადებთ კატასთან ახლოს. ისინი კამათობენ. = Uyarı: Kedinin yakınına koymayın. Tartışıyorlar.
+oku: გარანტია: ორი წელი, ან ასი სიმღერა. = Garanti: iki yıl ya da yüz şarkı.
+soz: გახსენით! = açın! (paketi, kutuyu)
+soz: დაასხამთ = dökeceksiniz
+soz: თორემ = yoksa
+soz: კამათობენ = tartışıyorlar
+soz: ახლოს = yakın, yakınında
+soz: იტყვის = diyecek
+yanlis: {ნუ დადეთ კატასთან!}|{ნუ დადებთ კატასთან!}|Yasak: {ნუ} + şimdiki ya da gelecek biçim
+orn: იჩქარე, თორემ დაგვაგვიანდება! = Acele et, yoksa geç kalacağız!
+orn: ჯერ წაიკითხეთ, მერე დააჭირეთ. = Önce okuyun, sonra basın.
+[dene]
+sec|Fu-Fu çok su dökülünce ne diyor?|Yüzme bilmiyorum!|Susadım!;Teşekkürler!;Üşüdüm!|{ცურვა არ ვიცი!}
+sec|{თორემ} ne demektir?|yoksa|çünkü;sonra;eğer|{იჩქარე, თორემ ...}
+[test]
+sirala|“Acele et, yoksa geç kalacağız!”|{იჩქარე, თორემ დაგვაგვიანდება!}|{მაშინ}|{თორემ} yoksa
+sec|Çiçek geceleyin neden kapatılmalı?|Şarkı söylüyor.|Isınıyor.;Kediyi korkutuyor.;Su istiyor.|{სიმღერას დაიწყებს}
+dinle|{დადეთ ფანჯარასთან.}|Pencerenin yanına koyun.|Pencereyi açın.;Pencereye dokunmayın.;Pencereden bakın.|{დადეთ} koyun
+
+@ 6
+tablo: Güvenilir mi?|İyi işaret;Kötü işaret|{ავტორი წერია};{ავტორი არ ჩანს}|{თარიღი აქვს};{თარიღი არ აქვს}|{სხვაგანაც წერია};{მხოლოდ აქ წერია}|{მშვიდი ენა};{სასწრაფოდ გააზიარე!!!}
+anlat: {სასწრაფოდ გააზიარე!} (Hemen paylaş!) diye bağıran bir ileti seni acele ettirmek ister. Acele eden az düşünür. Önce dur, sonra sor, en son paylaş.
+yanlis: {ინტერნეტში წერია, ესე იგი სიმართლეა.}|{ინტერნეტში წერია, მაგრამ უნდა გადავამოწმო.}|Yazılı olan her şey doğru değildir.
+soz: გააზიარე! = paylaş!
+soz: სიმართლე = doğru, gerçek
+soz: ტყუილი = yalan
+soz: ახალი ამბავი = haber
+soz: თარიღი = tarih (gün)
+soz: სხვაგანაც = başka yerde de
+soz: გადავამოწმო = doğrulayayım, kontrol edeyim
+orn: ეს სიმართლეა თუ ტყუილი? = Bu doğru mu, yalan mı?
+orn: სანამ გააზიარებ, გადაამოწმე! = Paylaşmadan önce doğrula!
+orn: ამ ამბავს თარიღი არ აქვს. = Bu haberin tarihi yok.
+orn: უცნობს შენი მისამართი არ მისცე! = Yabancıya adresini verme!
+soz: არ მისცე! = verme! (ona)
+kon: ელენე: ნახე! „ხვალ ცა მწვანე იქნება!“ = Bak! “Yarın gökyüzü yeşil olacak!”
+kon: საბა: ვინ დაწერა? = Kim yazmış?
+kon: ელენე: „ცნობილმა მეცნიერმა“. = “Ünlü bir bilim insanı”.
+kon: საბა: სახელი აქვს? = Adı var mı?
+kon: ელენე: არა. = Yok.
+kon: საბა: თარიღი? = Tarih?
+kon: ელენე: ორი წლის წინ ... = İki yıl önce ...
+kon: საბა: ესე იგი, ცა უკვე მწვანე იყო და ვერ შევამჩნიეთ! = Demek ki gökyüzü çoktan yeşil olmuş da fark etmemişiz!
+soz: ესე იგი = demek ki, yani
+soz: შევამჩნიეთ = fark ettik
+kultur: Klavyede Gürcüce yazmak için birçok kişi Latin harfli tuşların Gürcü karşılıklarını kullanır: {ა} için A, {ბ} için B. Harfi olmayan sesler için Shift tuşuna basılır: T {ტ}, Shift+T {თ}; S {ს}, Shift+S {შ}; C {ც}, Shift+C {ჩ}.
+[dene]
+sec|Haberin en büyük kuşkulu yanı ne?|yazanın adı yok ve tarihi eski|çok uzun;resmi yok;Gürcüce yazılmış|{სახელი ... არა}, {ორი წლის წინ}
+sec|Paylaşmadan önce ne yapmalısın?|{გადაამოწმე!}|{გააზიარე!};{წაშალე!};{აუწიე!}|Dur, sor, sonra paylaş.
+[test]
+esle|Karşıtını bul.|{სიმართლე}={ტყუილი};{სანდო}={ყალბი};{ჩართე}={გამორთე};{შეინახე}={წაშალე}||Haberin ve ekranın karşıtları
+sirala|“Bu haberin tarihi yok.”|{ამ ამბავს თარიღი არ აქვს.}|{ეს}|“Bunun … yok”: {ამ ...ს}
+dinle|{ეს სიმართლეა თუ ტყუილი?}|Bu doğru mu, yalan mı?|Bunu kim söyledi?;Bu yeni mi, eski mi?;Bu doğru yol mu?|{ტყუილი} yalan demektir.
+
+@ 7|Yazma|Mesaj mı, mektup mu?
+anlat: Aynı haber iki ayrı kişiye iki ayrı dille yazılır. Önce Elifʼin arkadaşına, sonra öğretmenine yazdığını oku.
+oku: ანა! ტელეფონი დამეკარგა. ელფოსტით მომწერე! = Ana! Telefonum kayboldu. Bana e-postayla yaz!
+oku: პატივცემულო ქალბატონო ნინო! = Sayın Nino Hanım!
+oku: სამწუხაროდ, ტელეფონი დამეკარგა, ამიტომ დავალების სურათი ვერ გამოგიგზავნეთ. = Ne yazık ki telefonumu kaybettim, bu yüzden ödevin resmini size gönderemedim.
+oku: თუ შეიძლება, დავალებას ხვალ, სკოლაში მოგცემთ. = Uygunsa ödevi size yarın okulda vereceğim.
+oku: პატივისცემით, ელიფი = Saygılarımla, Elif
+oku: ელიფ, ტელეფონი ჩემს მაგიდაზეა. დავალება კი სად არის? ნინო მასწავლებელი = Elif, telefonun benim masamda. Peki ödevin nerede? Nino Öğretmen
+soz: დამეკარგა = kaybettim (elimde olmadan)
+soz: ელფოსტა = e-posta
+soz: დავალება = ödev, görev
+soz: გამოგიგზავნეთ = size gönderdim
+soz: მოგცემთ = size vereceğim
+soz: მიიღეთ = aldınız; kabul edin
+tablo: Arkadaşa ve öğretmene|Arkadaşa;Öğretmene|{გამარჯობა!};{პატივცემულო ...!}|{მომწერე};{მომწერეთ, თუ შეიძლება}|{მაპატიე};{ბოდიშს გიხდით}|{კოცნით};{პატივისცემით}
+yanlis: {ქალბატონო ნინო, მომწერე!}|{ქალბატონო ნინო, მომწერეთ!}|Saygılı seslenince “siz”: {-თ}
+orn: ჩემი ელფოსტა მიიღეთ? = E-postamı aldınız mı?
+orn: ფაილს ხვალ გამოგიგზავნით. = Dosyayı size yarın göndereceğim.
+soz: გამოგიგზავნით = size göndereceğim
+anlat: {დავკარგე} “ben kaybettim” (suç bende), {დამეკარგა} “benim ... kayboldu” (elimde değildi) demektir. Türkçedeki “kaybettim” ile “kayboldu” gibi, incelikli bir ayrım!
+anlat: Yazma görevi: “Toplantıya geç kalacağım” haberini iki kez yaz: önce arkadaşına, sonra müdürüne.
+[dene]
+sec|Telefon neredeymiş?|öğretmenin masasında|evde;Anaʼda;otobüste|{ტელეფონი ჩემს მაგიდაზეა}
+sec|Öğretmene hangisi uygundur?|{ბოდიშს გიხდით.}|{მაპატიე!};{არა უშავს!};{მოდი!}|Saygılı biçim
+sirala|“Dosyayı size yarın göndereceğim.”|{ფაილს ხვალ გამოგიგზავნით.}|{გამოგიგზავნეთ}|Gelecek: {-ით}
+yaz|“Parola” sözcüğünü Gürcüce yaz.|{პაროლი}||{პა-რო-ლი}
+dinle|{ტელეფონი დამეკარგა.}|Telefonum kayboldu.|Telefonum bozuldu.;Telefonumu buldum.;Telefonumu sattım.|{დამეკარგა} kayboldu (benim)
+[test]
+sec|{დამეკარგა} ile {დავკარგე} farkı ne?|Birincide elimde olmadan kayboldu.|Birincisi yarın olacak.;Fark yoktur.;İkincisi sorudur.|“Kayboldu” – “kaybettim”
+esle|Arkadaşa ve öğretmene söyleneni eşleştir.|{მაპატიე}={მაპატიეთ};{მომწერე}={მომწერეთ};{შენ}={თქვენ};{გმადლობ}={გმადლობთ}||Saygı bir harfle gelir: {-თ}
+dinle|{ჩემი ელფოსტა მიიღეთ?}|E-postamı aldınız mı?|E-postanız var mı?;E-postayı kim yazdı?;E-postam nerede?|{მიიღეთ?} aldınız mı?
+sirala|“Bana e-postayla yaz!”|{მალე ელფოსტით მომწერე!}|{მისწერე}|Bana: {მომწერე}
+yaz|“Ekran” sözcüğünü Gürcüce yaz.|{ეკრანი}||{ეკ-რა-ნი}
+sec|Boşluğa ne gelir? {ჭამ___ შემდეგ გნახავ.}|{ის}|{ა};{ით};{ში}|{-ის შემდეგ}
+sec|Resmî mektup nasıl başlar?|{პატივცემულო ...!}|{ანა!};{მოდი!};{კოცნით!}|{პატივცემულო} sayın
+sec|Öğretmenin son sorusu ne anlatıyor?|Ödevi hâlâ bekliyor.|Telefonu geri istiyor.;Elifʼe kızgın değil.;Ödevi buldu.|{დავალება კი სად არის?}
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özeti oku. Sonra bir büyüğüne, telefonunda yeni bir şey yapmayı Gürcüce dört adımda anlat.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Emir;{ჩართე, შეინახე, წაშალე}|İş adı;{წერა, კითხვა, ყურება}|Zaman;{სანამ, როცა, როგორც კი}|Sonra, önce;{-ის შემდეგ, -ის წინ}|Yoksa;{თორემ}|Saygı;{გამოგიგზავნით}
+anlat: Türkçe “okumadan” ile “okumadan önce” farklıdır: “okumadan imzaladı” → {წაუკითხავად}, “okumadan önce sordu” → {სანამ წაიკითხავდა}. Çevirirken “önce” sözcüğü var mı, bak.
+orn: ნუ მოაწერ ხელს წაუკითხავად! = Okumadan imzalama!
+orn: ტელეფონის გარეშე დღე: შენც სცადე! = Telefonsuz bir gün: Sen de dene!
+orn: მანქანა სწრაფია, ადამიანი კი – ჭკვიანი. = Makine hızlıdır, insan ise akıllı.
+soz: წაუკითხავად = okumadan
+soz: მანქანა = araba; makine
+kultur: Gürcücenin kendi harfleri 2016ʼda UNESCOʼnun Somut Olmayan Kültürel Miras listesine girdi: üç ayrı Gürcü yazısının yaşayan kültürü. Bugün telefonlarda kullandığımız {მხედრული} bunların en gencidir.
+oku: რობოტი, რომელმაც წიგნი წაიკითხა = Kitap okuyan robot
+oku: გიას რობოტი ჰყავდა, რომელიც იატაკს წმენდდა. = Giaʼnın yerleri silen bir robotu vardı.
+oku: ერთ დღეს რობოტმა მაგიდის ქვეშ წიგნი იპოვა. = Bir gün robot masanın altında bir kitap buldu.
+oku: მან პირველი გვერდი წაიკითხა, მერე მეორე, და იატაკი დაავიწყდა. = İlk sayfayı okudu, sonra ikinciyi, ve yeri unuttu.
+oku: საღამოს გიამ ჰკითხა: „რატომ არის აქ მტვერი?“ = Akşam Gia “Burada neden toz var?” diye sordu.
+oku: „სანამ არ დავამთავრებ, ვერ დავწმენდ“, უპასუხა რობოტმა. = “Bitirene kadar silemem” diye yanıtladı robot.
+oku: გიამ ცოცხი აიღო. რობოტი კი ხმამაღლა უკითხავდა. = Gia süpürgeyi aldı. Robot ise ona yüksek sesle okuyordu.
+soz: წმენდდა = siliyordu, temizliyordu
+soz: გვერდი = sayfa
+soz: ცოცხი = süpürge|foto/1f9f9
+soz: უკითხავდა = ona okuyordu
+yanlis: {რობოტი წიგნი იპოვა.}|{რობოტმა წიგნი იპოვა.}|Kısa geçmişte yapan {-მა} alır.
+anlat: Yazma görevi: Bir aygıtın kendi işini bırakıp başka bir şeye merak sardığı altı cümlelik bir öykü yaz (ör. buzdolabı şarkıcı olmak istiyor!).
+[dene]
+sec|Yeri sonunda kim süpürdü?|Gia|robot;kedi;kimse|{გიამ ცოცხი აიღო}
+sec|“Okuduktan sonra” hangisidir?|{წაკითხვის შემდეგ}|{წაკითხვა შემდეგ};{წაკითხვის წინ};{წაუკითხავად}|{-ის შემდეგ}
+sirala|“Okumadan imzalama!”|{ნუ მოაწერ ხელს წაუკითხავად!}|{წაიკითხე}|{წაუკითხავად} okumadan
+yaz|“Bilgisayar” sözcüğünü Gürcüce yaz.|{კომპიუტერი}||{კომ-პი-უ-ტე-რი}
+dinle|{ერთხელ კიდევ წაიკითხე!}|Bir kez daha oku!|Bir daha okuma!;İlk kez okudun!;Birini oku!|{ერთხელ კიდევ} bir kez daha
+[test]
+sec|Robot neden yeri silmedi?|Kitap okuyordu.|Bozulmuştu.;Şarjı bitmişti.;Gia kapatmıştı.|{იატაკი დაავიწყდა}
+sirala|“Paylaşmadan önce doğrula!”|{სანამ გააზიარებ, გადაამოწმე!}|{გააზიარე}|{სანამ} + gelecek biçim
+dinle|{ტელეფონი დაჯდა.}|Telefonun şarjı bitti.|Telefon oturuyor.;Telefon çalıyor.;Telefon düştü.|“Telefon oturdu” der Gürcüler!
+sec|Boşluğa ne gelir? {სანამ ___, კბილები გაიხეხე!}|{დაიძინებ}|{დაიძინე};{გძინავს};{დაგეძინა}|{სანამ} + gelecek biçim
+yaz|“Düğme” sözcüğünü Gürcüce yaz.|{ღილაკი}||{ღი-ლა-კი}
+sec|Hangisi iş adıdır?|{ყურება}|{ვუყურებ};{უყურე};{ვუყურებდი}|Fiilden yapılmış ad
+esle|Sözcüğü eşleştir.|{ფაილი}=dosya;{ბმული}=bağlantı;{აპლიკაცია}=uygulama;{ელფოსტა}=e-posta||Bilgisayar sözlüğü
+sec|{თორემ} hangi cümleye uyar?|{იჩქარე, ___ დაგვაგვიანდება!}|{მიყვარს, ___ კარგია.};{ვინ ___ მოვა?};{ეს ___ წიგნია.}|{თორემ} yoksa
+
+@@
+sec|Boşluğa ne gelir? {დააჭირე ამ ღილაკ___!}|{ს}|{ი};{ის};{ში}|{დააჭირე} + {-ს}
+dinle|{როგორც კი მოვალ, მოგწერ.}|Gelir gelmez sana yazacağım.|Gelmeden önce yazacağım.;Geldiğimde yazıyordun.;Gelmezsem yaz.|{როგორც კი} -er -mez
+sirala|“Kitap okumayı çok severim.”|{წიგნის კითხვა ძალიან მიყვარს.}|{ვკითხულობ}|İş adı: {კითხვა}
+sec|{ეკრანი გაიყინა} ne demektir?|Ekran dondu.|Ekran kırıldı.;Ekran kapandı.;Ekran parladı.|{ყინული} buz
+yaz|“Kaynak” sözcüğünü Gürcüce yaz.|{წყარო}||{წყა-რო}

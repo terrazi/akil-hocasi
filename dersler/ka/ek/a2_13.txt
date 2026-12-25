@@ -1,0 +1,285 @@
+@ 1
+tablo: Yüz ne söylüyor?|Belirti;Duygu|{იცინის};{უხარია}|{ტირის};{სწყინს}|{კანკალებს};{ეშინია}|{წითლდება};{რცხვენია}|{ყვირის};{ბრაზობს}
+anlat: Duygunun gücünü değiştir: {ცოტა} biraz, {ძალიან} çok, {საშინლად} korkunç derecede: {ცოტა მეშინია}, {ძალიან მიხარია}, {საშინლად მშია}.
+yanlis: {ძაღლს მეშინია.}|{ძაღლის მეშინია.}|Korkulan şey “-in” biçimindedir.
+yanlis: {მე ვხარობ, რომ აქ ხარ.} (günlük dilde)|{მიხარია, რომ აქ ხარ.}|Günlük dilde {მიხარია} denir.
+soz: კანკალებს = titriyor
+soz: წითლდება = kızarıyor
+soz: მოწყენილი = üzgün, canı sıkkın
+soz: გაბრაზებული = kızgın
+soz: მშვიდად = sakince
+soz: საშინლად = korkunç derecede
+soz: განწყობა = ruh hâli
+soz: ჭექა-ქუხილი = gök gürültüsü
+orn: დღეს კარგ განწყობაზე ვარ! = Bugün keyfim yerinde!
+orn: რატომ ხარ მოწყენილი? = Neden üzgünsün?
+orn: ჩემს ძაღლს ჭექა-ქუხილის ეშინია. = Köpeğim gök gürültüsünden korkuyor.
+orn: გაბრაზებული ვარ, მაგრამ მაინც მიყვარხარ. = Kızgınım ama yine de seni seviyorum.
+kon: ზურა: დედა, საწოლის ქვეშ ვიღაცაა! = Anne, yatağın altında biri var!
+kon: დედა: ნუ გეშინია. ვნახოთ ერთად. = Korkma. Birlikte bakalım.
+kon: ზურა: სუნთქავს! = Nefes alıyor!
+kon: დედა: ... ზურა, ეს ლუკაა. = ... Zura, bu Luka.
+kon: ზურა: ლუკა, აქ რას აკეთებ? = Luka, burada ne yapıyorsun?
+kon: ლუკა: ჭექა-ქუხილის მეშინია ... = Gök gürültüsünden korkuyorum ...
+kon: ზურა: მოდი ჩემთან. მე დაგიცავ! = Yanıma gel. Ben seni korurum!
+soz: ვიღაც = biri
+soz: დაგიცავ = seni koruyacağım
+soz: საწოლი = yatak
+[dene]
+sec|Yatağın altında kim var?|Luka|bir canavar;kedi;Gia|{ეს ლუკაა}
+sec|“Karanlıktan korkuyorum.” hangisidir?|{სიბნელის მეშინია.}|{სიბნელეს მეშინია.};{სიბნელე მეშინია.};{სიბნელეში ვშიშობ.}|Korkulan: “-in”
+[test]
+esle|Belirtiyi duyguyla eşleştir.|{იცინის}=seviniyor;{ტირის}=üzülüyor;{კანკალებს}=korkuyor;{წითლდება}=utanıyor||Yüz ve beden konuşur.
+sirala|“Köpeğim gök gürültüsünden korkuyor.”|{ჩემს ძაღლს ჭექა-ქუხილის ეშინია.}|{მეშინია}|O: {ეშინია}
+dinle|{დღეს კარგ განწყობაზე ვარ!}|Bugün keyfim yerinde!|Bugün çok üzgünüm!;Bugün hava güzel!;Bugün iyi bir gün mü?|{განწყობა} ruh hâli
+
+@ 2
+tablo: Üç duygu, üç kişi|Bana;Sana;Ona|{მიხარია};{გიხარია};{უხარია}|{მწყინს};{გწყინს};{სწყინს}|{მიკვირს};{გიკვირს};{უკვირს}|{მენატრება};{გენატრება};{ენატრება}
+anlat: Neye sevindiğini üç yolla söyle: 1) ad ile: {შენი წერილი მიხარია}. 2) {რომ} ile: {მიხარია, რომ მოხვედი}. 3) {როცა} ile: {მიხარია, როცა მღერი}.
+yanlis: {ნინო უხარია.}|{ნინოს უხარია.}|Duygu “ona” gelir: {-ს}
+yanlis: {მე ბებია ვენატრები.} (özlüyorum)|{ბებია მენატრება.}|“Onu özlüyorum”: {მენატრება}
+soz: გვენატრება = özlüyoruz (onu)
+soz: გიკვირს = şaşırıyorsun
+soz: უკვირს = şaşırıyor
+soz: სწყინს = kırılıyor, üzülüyor
+soz: მოსწონს = hoşuna gidiyor
+soz: ეზარება = üşeniyor
+soz: მეზარება = üşeniyorum
+orn: ბებიას უხარია, როცა მოვდივართ. = Ninem geldiğimizde seviniyor.
+orn: დღეს ადგომა მეზარება. = Bugün kalkmaya üşeniyorum.
+orn: გიკვირს, რომ ქართულად ვლაპარაკობ? = Gürcüce konuşmama şaşırıyor musun?
+orn: თბილისი ძალიან გვენატრება. = Tiflisʼi çok özlüyoruz.
+kon: დედა: ლუკა, ადექი! = Luka, kalk!
+kon: ლუკა: მეზარება. = Üşeniyorum.
+kon: დედა: ჭურჭელი გარეცხე! = Bulaşığı yıka!
+kon: ლუკა: მეზარება. = Üşeniyorum.
+kon: დედა: მაცივარში ნაყინია. = Buzdolabında dondurma var.
+kon: ლუკა: სად?! უკვე ავდექი! = Nerede?! Kalktım bile!
+kon: დედა: მიკვირს! ნაყინი არ გეზარება? = Şaşırdım! Dondurmaya üşenmiyor musun?
+soz: ჭურჭელი = bulaşık, kap kacak
+[dene]
+sec|Boşluğa ne gelir? {ლუკა___ უხარია.}|{ს}|{მ};{ის};{თან}|“Ona”: {-ს}
+sec|Luka hangi işe üşenmiyor?|dondurma yemeye|kalkmaya;bulaşık yıkamaya;ders çalışmaya|{უკვე ავდექი!}
+[test]
+esle|Kişiyi biçimle eşleştir.|bana={მიხარია};sana={გიხარია};ona={უხარია};bize={გვიხარია}||{მ-, გ-, უ-, გვ-}
+sirala|“Ninem geldiğimizde seviniyor.”|{ბებიას უხარია, როცა მოვდივართ.}|{ბებია}|“Ona”: {ბებიას}
+sec|{მეზარება} ne demektir?|üşeniyorum|özlüyorum;üşüyorum;şaşırıyorum|{მცივა} üşüyorum
+
+@ 3
+tablo: Şimdi ve dün|Şimdi;Dün|{მიხარია};{გამიხარდა}|{მწყინს};{მეწყინა}|{მეშინია};{შემეშინდა}|{მიკვირს};{გამიკვირდა}|{ვბრაზობ};{გავბრაზდი}
+anlat: Dün biçimi duygunun başladığı ânı gösterir: {მეშინოდა} korkuyordum (uzun sürdü), {შემეშინდა} korktum (birden). Bir öyküde ikisini birlikte kullan!
+yanlis: {ნინო გაუხარდა.}|{ნინოს გაუხარდა.}|Dün de duygu “ona” gelir: {-ს}
+yanlis: {გუშინ მიხარია.}|{გუშინ გამიხარდა.}|Dün: {გამიხარდა}
+soz: გაუხარდა = sevindi (o)
+soz: შეეშინდა = korktu (o)
+soz: მეშინოდა = korkuyordum
+soz: უცებ = birden
+soz: დავმშვიდდი = sakinleştim
+soz: გავწითლდი = kızardım
+soz: გული = kalp|foto/2764
+orn: უცებ კარი გაიღო და შემეშინდა. = Birden kapı açıldı ve korktum.
+orn: მასწავლებელმა შემაქო და გავწითლდი. = Öğretmen beni övdü, kızardım.
+orn: დედამ ხელი მომკიდა და დავმშვიდდი. = Annem elimi tuttu ve sakinleştim.
+orn: ბებიას საჩუქარი ძალიან გაუხარდა. = Ninem armağana çok sevindi.
+soz: შემაქო = beni övdü
+soz: გაიღო = açıldı
+soz: მომკიდა = (elimi) tuttu
+oku: უცნაური ხმა = Garip bir ses
+oku: ღამე იყო. საწოლში ვიწექი და წიგნს ვკითხულობდი. = Geceydi. Yatakta yatıyor ve kitap okuyordum.
+oku: უცებ სამზარეულოში რაღაც დაეცა. ძალიან შემეშინდა! = Birden mutfakta bir şey düştü. Çok korktum!
+oku: ნელა ავდექი და კარი გავაღე. გული სწრაფად მიცემდა. = Yavaşça kalktım ve kapıyı açtım. Kalbim hızla çarpıyordu.
+oku: იქ მამა იდგა, ხელში ტორტი ეჭირა. = Orada babam duruyordu, elinde pasta vardı.
+oku: მასაც შეეშინდა და გაწითლდა. = O da korktu ve kızardı.
+oku: „დედას ნუ ეტყვი“, თქვა ჩუმად და მეორე კოვზი მომცა. = Sessizce “Annene söyleme” dedi ve bana ikinci kaşığı verdi.
+soz: ვიწექი = yatıyordum
+soz: დაეცა = düştü
+soz: მიცემდა = çarpıyordu (kalbim)
+[dene]
+sec|Mutfakta kim vardı?|baba|hırsız;kedi;anne|{იქ მამა იდგა}
+sec|“Birden korktum.” hangisidir?|{უცებ შემეშინდა.}|{უცებ მეშინია.};{ხვალ შემეშინდება.};{უცებ გამიხარდა.}|{შემეშინდა} korktum
+[test]
+esle|Şimdiyi dünle eşleştir.|{მიხარია}={გამიხარდა};{მეშინია}={შემეშინდა};{მიკვირს}={გამიკვირდა};{მწყინს}={მეწყინა}||Duygunun iki zamanı
+sirala|“Ninem armağana çok sevindi.”|{ბებიას საჩუქარი ძალიან გაუხარდა.}|{ბებიამ}|Duyguda {-ს}
+sec|Baba neden kızardı?|Gizlice pasta yerken yakalandı.|Koşmuştu.;Hastaydı.;Kızgındı.|{ხელში ტორტი ეჭირა}
+
+@ 4
+tablo: Ne dersin?|Durum;Söz|küçük bir kusur;{უკაცრავად!}|gerçek bir hata;{მაპატიე, ჩემი ბრალია.}|biri üzgün;{მესმის შენი.}|biri kaygılı;{ყველაფერი კარგად იქნება!}|özrü kabul;{არა უშავს, გაპატიე.}
+anlat: {უკაცრავად} yolda birine çarpınca ya da soru sorarken, {ბოდიში} gerçekten özür dilerken söylenir. Saygılı biçimi {ბოდიშს გიხდით}ʼdir.
+yanlis: {მაპატიე, ეს შენი ბრალია!}|{მაპატიე, ეს ჩემი ბრალია.}|Özür dilerken suçu başkasına atma!
+soz: გაპატიე = seni affettim
+soz: ბოდიშს გიხდით = sizden özür dilerim
+soz: ჩაგეხუტები = sana sarılacağım
+soz: შევრიგდეთ! = barışalım!
+soz: ვიჩხუბეთ = kavga ettik
+soz: აღარ გავაკეთებ = bir daha yapmam
+soz: ნამდვილად = gerçekten
+orn: გუშინ ვიჩხუბეთ, დღეს კი შევრიგდით. = Dün kavga ettik, bugün ise barıştık.
+orn: მაპატიე, აღარ გავაკეთებ. = Affet, bir daha yapmam.
+orn: მოდი, შევრიგდეთ! = Haydi barışalım!
+orn: თუ გინდა, ცოტა ხანს შენთან დავრჩები. = İstersen biraz yanında kalırım.
+soz: შევრიგდით = barıştık
+kon: საბა: შენთან აღარ ვლაპარაკობ! = Artık seninle konuşmuyorum!
+kon: გიორგი: რატომ? = Neden?
+kon: საბა: ჩემი ნაყინი შეჭამე! = Dondurmamı yedin!
+kon: გიორგი: მაპატიე. დნებოდა და შემეცოდა! = Affet. Eriyordu, ona acıdım!
+kon: საბა: ეს ბოდიში არ არის! = Bu özür değil!
+kon: გიორგი: კარგი. ბოდიში, ჩემი ბრალია. ხვალ ორს გიყიდი. = Peki. Özür dilerim, benim suçum. Yarın sana iki tane alırım.
+kon: საბა: სამს. = Üç.
+kon: გიორგი: სამს. შევრიგდეთ? = Üç. Barışalım mı?
+kon: საბა: შევრიგდით! = Barıştık!
+soz: დნებოდა = eriyordu
+soz: შემეცოდა = acıdım (ona)
+[dene]
+sec|Giorgi kaç dondurma alacak?|üç|iki;bir;hiç|{სამს. შევრიგდეთ?}
+sec|“Barışalım!” hangisidir?|{შევრიგდეთ!}|{ვიჩხუბეთ!};{შევხვდეთ!};{გავიქცეთ!}|{შევრიგდეთ} barışalım
+[test]
+sirala|“Affet, bir daha yapmam.”|{მაპატიე, ამას აღარ გავაკეთებ.}|{გავაკეთე}|{აღარ} artık değil
+esle|Durumu sözle eşleştir.|hata yaptın={ჩემი ბრალია.};arkadaşın kaygılı={ნუ ღელავ!};özür diledi={არა უშავს.};küstünüz={შევრიგდეთ!}||İyi söz her kapıyı açar.
+dinle|{მესმის შენი.}|Seni anlıyorum.|Seni duymuyorum.;Seni bekliyorum.;Beni anlamıyorsun.|{მესმის} burada anlıyorum
+
+@ 5
+tablo: Duyguyu söyle ya da göster|Söylemek;Göstermek|{ვღელავდი};{ხელები მიკანკალებდა}|{მეშინოდა};{საბანი თავზე დავიფარე}|{გამიხარდა};{სიმღერა დავიწყე}|{მეწყინა};{ჩუმად ვიჯექი}
+anlat: Mektuba yanıt yazarken önce okuduğunu göster: {შენი წერილი მივიღე და ძალიან გამიხარდა.} Sonra bir soru sor: Mektup iki kişilik bir oyundur!
+yanlis: {მომწერე მას!} (bana)|{მომწერე!}|{მომწერე} zaten “bana yaz” demektir.
+oku: ძვირფასო ელენე! შენი წერილი მივიღე და ძალიან გამიხარდა. = Sevgili Elene! Mektubunu aldım ve çok sevindim.
+oku: ჩვენთან ყველაფერი ძველებურადაა. შენი სკამი ისევ ცარიელია. = Burada her şey eskisi gibi. Senin sıran hâlâ boş.
+oku: პირველ კვირას იქ არავინ იჯდა. მერე ლუკამ თავისი ქურთუკი დადო. = İlk hafta oraya kimse oturmadı. Sonra Luka montunu koydu.
+oku: ახლა ქურთუკს „ელენე“ ჰქვია! = Şimdi montun adı “Elene”!
+oku: მასწავლებელმა გუშინ ჰკითხა: „ელენე, გაკვეთილი იცი?“ = Öğretmen dün ona “Elene, dersini biliyor musun?” diye sordu.
+oku: ქურთუკმა არაფერი უპასუხა. ბევრი ვიცინეთ, მერე კი ცოტა მოვიწყინეთ. = Mont hiçbir şey yanıtlamadı. Çok güldük, sonra biraz üzüldük.
+oku: როდის ჩამოხვალ? ანასაც ჩამოიყვანე! შენი თამარი = Ne zaman geleceksin? Anaʼyı da getir! Senin Tamar
+soz: მივიღე = aldım (mektup, armağan)
+soz: ძველებურად = eskisi gibi
+soz: ქურთუკი = mont
+soz: მოვიწყინეთ = üzüldük, canımız sıkıldı
+soz: ჩამოხვალ = (bize) geleceksin
+soz: ჩამოიყვანე! = getir! (kişiyi)
+soz: დავიფარე = üstüme örttüm
+orn: გუშინ შენი წერილი მივიღე. = Dün mektubunu aldım.
+orn: ხელები მიკანკალებდა, როცა სცენაზე ავედი. = Sahneye çıktığımda ellerim titriyordu.
+soz: სცენა = sahne
+[dene]
+sec|“Elene” adını kime verdiler?|bir monta|yeni kıza;kediye;sandalyeye|{ახლა ქურთუკს „ელენე“ ჰქვია!}
+sec|Hangisi duyguyu “gösterir”?|{ხელები მიკანკალებდა.}|{ვღელავდი.};{მეშინოდა.};{მეწყინა.}|Titreyen el, kaygıyı gösterir.
+[test]
+sirala|“Dün mektubunu aldım.”|{გუშინ შენი წერილი მივიღე.}|{წერილს}|Kısa geçmişte nesne ek almaz.
+sec|Tamar kimi davet ediyor?|Elene ile Anaʼyı|yalnız Lukaʼyı;öğretmeni;kimseyi|{ანასაც ჩამოიყვანე!}
+dinle|{როდის ჩამოხვალ?}|Ne zaman geleceksin?|Ne zaman gittin?;Nereye ineceksin?;Ne zaman geldiler?|{ჩამოხვალ} (buraya) geleceksin
+
+@ 6
+tablo: Benzetme yapmak|Kalıp;Örnek|{როგორც} ... gibi;{როგორც ზღვა}|{-ივით} ... gibi;{ზღვასავით}|{თითქოს} sanki;{თითქოს ზღვაა}
+anlat: “Gibi” için en kısa yol {-ივით} ekidir: {ჩიტი} kuş → {ჩიტივით} kuş gibi, {თოვლი} → {თოვლივით} kar gibi. Ünlüyle biten sözcüklerde {-სავით}: {ზღვა} → {ზღვასავით}.
+yanlis: {ჩიტი მღერის როგორც.}|{ჩიტივით მღერის.}|“Kuş gibi”: {-ივით}
+soz: ჩიტივით = kuş gibi
+soz: თოვლივით = kar gibi
+soz: ვარსკვლავივით = yıldız gibi
+soz: თითქოს = sanki
+soz: მარტოობა = yalnızlık
+soz: იმედი = umut
+soz: სევდა = hüzün
+orn: შენი თვალები ვარსკვლავივით ანათებს. = Gözlerin yıldız gibi parlıyor.
+orn: ბავშვი ჩიტივით მღერის. = Çocuk kuş gibi şakıyor.
+orn: იმედი ფანჯარაა, რომელიც ბნელ ოთახშია. = Umut, karanlık odadaki penceredir.
+orn: ქალაქი ღამით ზღვასავითაა. = Şehir geceleyin deniz gibidir.
+anlat: Bu ikinci kısa şiiri de ders için yazdık. İçindeki iki benzetmeyi bul:
+oku: სევდა ღრუბელივით მოდის, = Hüzün bulut gibi gelir,
+oku: ცოტა წვიმს და მერე მიდის. = Biraz yağar, sonra gider.
+oku: იმედი კი მარცვალს ჰგავს: = Umut ise bir tohuma benzer:
+oku: პატარაა, მაგრამ ყვავის. = Küçüktür ama çiçek açar.
+soz: მარცვალი = tohum, tane; hece
+soz: ყვავის = çiçek açıyor
+[dene]
+sec|Şiirde hüzün neye benzetiliyor?|buluta|tohuma;denize;pencereye|{ღრუბელივით}
+sec|“Kar gibi” hangisidir?|{თოვლივით}|{თოვლით};{თოვლში};{თოვლის}|{-ივით} gibi
+[test]
+esle|Sözcüğü “gibi” biçimiyle eşleştir.|{ჩიტი}={ჩიტივით};{ზღვა}={ზღვასავით};{თოვლი}={თოვლივით};{დედა}={დედასავით}||{-ივით, -სავით}
+sirala|“Çocuk kuş gibi şakıyor.”|{ბავშვი ჩიტივით მღერის.}|{ჩიტი}|{-ივით} gibi
+sec|{იმედი} ne demektir?|umut|hüzün;korku;şarkı|Şiirde tohuma benzetiliyor.
+
+@ 7|Konuşma|Duygu sözcüksüz oynanır mı?
+anlat: Müzisyen Levan bir oyun öneriyor: Tek bir sözcüğü ayrı duygularla söylemek. Dinle, sonra sen dene.
+kon: ლევანი: ერთი სიტყვა გვაქვს: „მოხვედი“. თქვით სიხარულით! = Bir sözcüğümüz var: “Geldin”. Sevinçle söyleyin!
+kon: ნინო: მოხვედი! = Geldin!
+kon: ლევანი: კარგია. ახლა – გაბრაზებით. = Güzel. Şimdi kızgınlıkla.
+kon: ლუკა: მოხვედი ...! = Geldin ...!
+kon: ლევანი: შესანიშნავია! გაკვირვებით? = Harika! Şaşkınlıkla?
+kon: ნინო: მოხვედი?! = Geldin mi?!
+kon: ლევანი: და შიშით? = Ya korkuyla?
+kon: ლუკა: მო-მო-მოხვედი ... = Ge-ge-geldin ...
+kon: დედა: მოხვედით? სად იყავით ამდენ ხანს?! = Geldiniz mi? Bunca zamandır neredeydiniz?!
+kon: ლევანი: აი, ბავშვებო, ეს ყველა გრძნობა ერთადაა! = İşte çocuklar, bu bütün duygular bir arada!
+soz: სიხარული = sevinç
+soz: გაბრაზება = kızgınlık
+soz: გაკვირვება = şaşkınlık
+soz: შიში = korku
+soz: ამდენ ხანს = bunca zaman
+tablo: Nasıl söyledi?|Ad;“-le”|{სიხარული};{სიხარულით}|{შიში};{შიშით}|{სიყვარული};{სიყვარულით}|{სიფრთხილე};{სიფრთხილით}
+anlat: “Sevinçle, korkuyla” derken {-ით} yeter. Mektup sonlarındaki {სიყვარულით} (sevgiyle) sözünü şimdi kendin kurabilirsin!
+yanlis: {სიხარულში თქვა.} (sevinçle)|{სიხარულით თქვა.}|“-le”: {-ით}
+orn: ბავშვმა სიხარულით იყვირა. = Çocuk sevinçle bağırdı.
+orn: კატა სიფრთხილით გადადის ქუჩაზე. = Kedi dikkatle karşıya geçiyor.
+soz: სიფრთხილე = dikkat, sakınma
+anlat: Konuşma görevi: {გამარჯობა}, {კარგი} ve {მოდი} sözlerini dört duyguyla söyle: sevinç, kızgınlık, şaşkınlık, korku. Dinleyen duyguyu bilsin!
+[dene]
+sec|Bütün duyguları bir arada kim söyledi?|anne|Nino;Luka;Levan|{ეს ყველა გრძნობა ერთადაა!}
+sec|“Korkuyla” hangisidir?|{შიშით}|{შიში};{შიშის};{შიშში}|“-le”: {-ით}
+dinle|{ბავშვმა სიხარულით იყვირა.}|Çocuk sevinçle bağırdı.|Çocuk korkuyla kaçtı.;Çocuk sessizce güldü.;Çocuk annesini çağırdı.|{სიხარული} sevinç
+sirala|“Kedi dikkatle karşıya geçiyor.”|{კატა სიფრთხილით გადადის ქუჩაზე.}|{შიშით}|{სიფრთხილე} dikkat
+yaz|“Korku” sözcüğünü Gürcüce yaz.|{შიში}||{ში-ში}
+[test]
+esle|Duyguyu fiille eşleştir.|{სიხარული}={უხარია};{შიში}={ეშინია};{გაკვირვება}={უკვირს};{გაბრაზება}={ბრაზობს}||Ad ve fiil
+sec|{სიყვარულით} nerede sık görülür?|mektup sonunda|yol levhasında;fişte;hava raporunda|“Sevgiyle”
+dinle|{სად იყავით ამდენ ხანს?}|Bunca zamandır neredeydiniz?|Ne kadar kalacaksınız?;Nereye gidiyorsunuz?;Ne zaman döndünüz?|{ამდენ ხანს} bunca zaman
+sirala|“Öğretmen sevinçle gülümsedi.”|{მასწავლებელმა სიხარულით გაიღიმა.}|{სიხარული}|“-le”: {-ით}
+yaz|“Sevinç” sözcüğünü Gürcüce yaz.|{სიხარული}||{სი-ხა-რუ-ლი}
+sec|Boşluğa ne gelir? {დედამ სიყვარულ___ მაკოცა.}|{ით}|{ში};{ს};{ის}|“Sevgiyle öptü”
+sec|{მოხვედი?!} hangi duyguyla söylenir?|şaşkınlıkla|uykuyla;açlıkla;üşenerek|Soru ve ünlem birlikte
+sec|Aynı sözcüğün anlamını ne değiştirir?|ses tonu|yazılışı;harf sayısı;cümledeki yeri|Bir sözcük, dört duygu!
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özeti oku. Sonra bugün yaşadığın üç duyguyu, nedenleriyle birlikte Gürcüce söyle.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Duygu;{მიხარია, მეშინია}|Kime?;{ნინოს უხარია}|Dün;{გამიხარდა, შემეშინდა}|Neden?;{მიხარია, რომ ...}|Barışma;{ბოდიში, შევრიგდეთ!}|Gibi;{ჩიტივით}
+anlat: Türkçe “Seni özledim” geçmiş biçimindedir ama anlam şimdidir: Gürcücesi {მენატრები}. Fiilin zamanını değil, duygunun ne zaman yaşandığını çevir.
+orn: როცა გნახე, მეც გამიხარდა. = Seni görünce ben de sevindim.
+orn: ყველას ეშინია ხოლმე. ესეც ნორმალურია. = Herkes zaman zaman korkar. Bu da normaldir.
+orn: კარგი მეგობარი ჩუმადაც გვერდით გიზის. = İyi arkadaş, susarak da yanında oturur.
+soz: ხოლმე = zaman zaman, alışkanlıkla
+soz: გვერდით = yanında
+kultur: Gürcücede “Seni seviyorum” {მიყვარხარ}ʼdır. Arkadaşa, anneye, sevgiliye, hatta kediye bile aynı söz söylenir. Son bölümü {-ხარ} “sen ...sin” demektir: {ხარ} fiilini burada yeniden görürsün.
+oku: ყუთი, რომელიც ბრაზს ჭამდა = Öfke yiyen kutu
+oku: ზურა ხშირად ბრაზობდა და სათამაშოებს ისროდა. = Zura sık sık kızar, oyuncaklarını fırlatırdı.
+oku: ერთ დღეს ბებიამ მას ძველი ყუთი მისცა. = Bir gün ninesi ona eski bir kutu verdi.
+oku: „როცა გაბრაზდები, აქ ჩაიყვირე“, უთხრა მან. = “Kızdığında bunun içine bağır” dedi.
+oku: პირველ დღეს ზურამ ყუთში ათჯერ ჩაიყვირა. = İlk gün Zura kutuya on kez bağırdı.
+oku: მეორე დღეს – ხუთჯერ. მესამე დღეს ყუთი გახსნა და გაიცინა. = İkinci gün beş kez. Üçüncü gün kutuyu açtı ve güldü.
+oku: „ბებია, ცარიელია! ვინ შეჭამა ჩემი ბრაზი?“ = “Nine, boş! Öfkemi kim yedi?”
+oku: ახლა ამ ყუთში გია ყვირის, როცა საშინაო დავალება აქვს. = Şimdi o kutuya, ev ödevi olunca Gia bağırıyor.
+soz: ბრაზი = öfke
+soz: ყუთი = kutu
+soz: ისროდა = fırlatırdı
+soz: ჩაიყვირე! = içine bağır!
+soz: საშინაო დავალება = ev ödevi
+yanlis: {ბებია მას ყუთი მისცა.}|{ბებიამ მას ყუთი მისცა.}|Kısa geçmişte yapan {-მ} alır.
+anlat: Yazma görevi: Bir duygu ve bir eşya seç (öfke–kutu, korku–lamba, sevinç–balon ...) ve altı cümlelik küçük bir masal yaz.
+[dene]
+sec|Kutuya şimdi kim bağırıyor?|Gia|Zura;nine;Luka|{ამ ყუთში გია ყვირის}
+sec|“Seni özledim.” nasıl söylenir?|{მენატრები.}|{გენატრები.};{მომენატრება.};{ვნატრობდი.}|{მენატრები} seni özlüyorum
+sirala|“Seni görünce ben de sevindim.”|{როცა გნახე, მეც გამიხარდა.}|{მიხარია}|Dün: {გამიხარდა}
+yaz|“Umut” sözcüğünü Gürcüce yaz.|{იმედი}||{ი-მე-დი}
+dinle|{ყველაფერი კარგად იქნება!}|Her şey iyi olacak!|Her şey iyiydi!;Her şey nerede?;Hepsi iyi mi?|{იქნება} olacak
+[test]
+sec|Zura öfkesini nereye döktü?|bir kutuya|deftere;yastığa;bahçeye|{ყუთში ჩაიყვირა}
+sirala|“Affet, bu benim suçum.”|{მაპატიე, ეს ჩემი ბრალია.}|{შენი}|{ჩემი ბრალია}
+dinle|{რატომ ხარ მოწყენილი?}|Neden üzgünsün?|Neden kızgınsın?;Neden geç kaldın?;Neden yalnızsın?|{მოწყენილი} üzgün
+sec|Boşluğa ne gelir? {მამა___ გაუხარდა.}|{ს}|{მ};{ის};{დან}|Duyguda {-ს}
+yaz|“Kalp” sözcüğünü Gürcüce yaz.|{გული}||{გუ-ლი}
+sec|{გმადლობ, დედასავით კარგი ხარ} sözünde ne var?|benzetme|soru;yasak;hava raporu|{-სავით} gibi
+esle|Olayı duyguyla eşleştir.|{საჩუქარი მივიღე}={გამიხარდა};{სიბნელეში ხმა გავიგონე}={შემეშინდა};{მეგობარმა დამივიწყა}={მეწყინა};{სპილო ეზოში დგას!}={გამიკვირდა}||Hangi olay ne hissettirir?
+sec|{ხოლმე} ne katar?|alışkanlık, “zaman zaman”|kesinlik;yasak;gelecek|{ეშინია ხოლმე} zaman zaman korkar
+
+@@
+sec|Boşluğa ne gelir? {ბავშვს სიბნელ___ ეშინია.}|{ის}|{ეს};{ით};{ში}|Korkulan: “-in”
+dinle|{უცებ შემეშინდა.}|Birden korktum.|Hep korkarım.;Birden sevindim.;Hiç korkmadım.|{უცებ} birden
+sirala|“Arkadaşlarımı özlüyorum.”|{ჩემი მეგობრები მენატრებიან.}|{ვენატრები}|Çoğul: {მენატრებიან}
+sec|{შევრიგდით!} ne demektir?|Barıştık!|Kavga ettik!;Buluştuk!;Anlaşamadık!|Karşıtı: {ვიჩხუბეთ}
+yaz|“Duygu” sözcüğünü Gürcüce yaz.|{გრძნობა}||{გრძნო-ბა}

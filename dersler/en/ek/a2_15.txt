@@ -1,0 +1,273 @@
+@ 1
+tablo: Ne kutluyoruz?|Gün;Ne denir?|doğum günü;{Happy birthday!}|düğün;{Congratulations!}|yeni yıl;{Happy New Year!}|sınavı geçmek;{Well done!}|yeni ev;{Good luck in your new home!}
+anlat: {Marry} doğrudan kişiyle gelir: {She married Tom.} Tomʼla evlendi. {Get married to} de olur: {She got married to Tom.} Türkçedeki “-le evlenmek” yüzünden {with} deme!
+yanlis: {She married with a doctor.}|{She married a doctor.}|{marry} + kişi
+yanlis: {Congratulations for your wedding!}|{Congratulations on your wedding!}|{Congratulations on}
+soz: birthday = doğum günü|foto/1f382
+soz: candle = mum|foto/1f56f
+soz: balloon = balon|foto/1f388
+soz: decorate = süslemek
+soz: celebrate = kutlamak
+soz: invite = davet etmek
+soz: tradition = gelenek
+soz: Congratulations! = Tebrikler!
+orn: Congratulations on your new job! = Yeni işin için tebrikler!
+orn: We decorated the kitchen with balloons. = Mutfağı balonlarla süsledik.
+orn: How many people did you invite? = Kaç kişi davet ettin?
+orn: It's a family tradition. = Bu bir aile geleneği.
+kon: Lucy: It's Jack and Sam's birthday tomorrow. It's a surprise party! = Yarın Jack ile Samʼin doğum günü. Sürpriz parti!
+kon: Tom: Where are you going to hide the cake? = Pastayı nereye saklayacaksın?
+kon: Lucy: In the shower. = Duşa.
+kon: Tom: In the shower?! = Duşa mı?!
+kon: Lucy: Yes. Jack never goes in there. = Evet. Jack oraya hiç girmez.
+kon: Tom: And Sam? = Ya Sam?
+kon: Lucy: ... Oh no. Sam! Wait! Don't turn on the water! = ... Eyvah. Sam! Dur! Suyu açma!
+soz: hide = saklamak
+soz: shower = duş|foto/1f6bf
+[dene]
+sec|{She married ___ pilot.}|{a}|{with a};{to a};{by a}|{marry} + kişi
+sec|Lucyʼnin planı neden suya düştü?|Sam duşa girdi.|Jack pastayı buldu.;Tom söyledi.;Pasta eridi.|{Don't turn on the water!}
+[test]
+esle|Kutlamayı sözle eşleştir.|{a birthday}={Happy birthday!};{a wedding}={Congratulations!};{1st January}={Happy New Year!};{a good test}={Well done!}||Doğru gün, doğru söz
+sirala|“Mutfağı balonlarla süsledik.”|{We decorated the kitchen with balloons.}|{by}|{decorate with}
+dinle|{Congratulations on your new job!}|Yeni işin için tebrikler!|Yeni bir iş arıyorum!;İşini kutladık mı?;Yeni işine geç kaldın!|{Congratulations on}
+
+@ 2
+tablo: Kibar mı, düz mü?|Düz;Kibar|{I want tea.};{I'd like some tea, please.}|{Do you want to dance?};{Would you like to dance?}|{What do you want?};{What would you like?}|{Sit here!};{Would you like to sit here?}
+anlat: Başkasının bir şey yapmasını isterken: {I'd like you to help me.} Bana yardım etmeni isterim. Kalıp: {would like} + kişi + {to} + fiil.
+yanlis: {I'd like that you come.}|{I'd like you to come.}|Kişi + {to} + fiil
+yanlis: {Would you like dancing?}|{Would you like to dance?}|Şimdiki istek: {to dance}
+soz: menu = mönü
+soz: starter = başlangıç yemeği
+soz: main course = ana yemek
+soz: dessert = tatlı
+soz: bill = hesap (lokantada)
+soz: Anything else? = Başka bir şey?
+soz: still or sparkling = gazsız mı, gazlı mı
+orn: What would you like for dessert? = Tatlı olarak ne alırsınız?
+orn: I'd like you to meet my cousin. = Kuzenimle tanışmanı isterim.
+orn: Could we have the bill, please? = Hesabı alabilir miyiz lütfen?
+orn: Would you like still or sparkling water? = Gazsız mı istersiniz, gazlı mı?
+kon: Waiter: Would you like to see the menu? = Mönüyü görmek ister misiniz?
+kon: Mr Cole: No, thank you. I'd like fish and chips. = Hayır, teşekkürler. Balık ve patates istiyorum.
+kon: Waiter: I'm sorry, sir, we haven't got any fish. = Üzgünüm efendim, balığımız yok.
+kon: Mr Cole: Then I'd like chicken. = O zaman tavuk alayım.
+kon: Waiter: We haven't got any chicken, either. = Tavuk da yok.
+kon: Mr Cole: What HAVE you got? = Peki NEYİNİZ var?
+kon: Waiter: A very nice menu. Would you like to see it? = Çok güzel bir mönümüz. Görmek ister misiniz?
+soz: either = de (olumsuzda)
+[dene]
+sec|{I'd like ___ me.}|{you to help}|{that you help};{you help};{you helping}|{would like} + kişi + {to}
+sec|Lokantada ne var?|yalnız mönü|balık;tavuk;patates|{A very nice menu.}
+[test]
+sirala|“Kuzenimle tanışmanı isterim.”|{I'd like you to meet my cousin.}|{that}|Kişi + {to} + fiil
+esle|Sırayı eşleştir.|{starter}=ilk;{main course}=ikinci;{dessert}=üçüncü;{bill}=en son||Lokantada yemek sırası
+dinle|{Could we have the bill, please?}|Hesabı alabilir miyiz lütfen?|Billʼi görebilir miyiz?;Mönüyü alabilir miyiz?;Hesabı ödediniz mi?|{Bill} hesap
+
+@ 3
+tablo: Davete yanıt|Yanıt;Söz|sevinçle evet;{I'd love to!}|evet, bir soruyla;{Great! What can I bring?}|belki;{Can I let you know tomorrow?}|kibar hayır;{I'd love to, but I'm working.}|geç kalırım;{I might be a bit late.}
+anlat: {Might} “-ebilir, belki” demektir: {I might come.} Belki gelirim. {Will} kadar kesin değildir. {She} ile de {-s} almaz: {She might come.}
+yanlis: {I'd love to come, but I can't to.}|{I'd love to come, but I can't.}|{can't} sonda tek başına kalır.
+yanlis: {She mights come.}|{She might come.}|{might} hiç {-s} almaz.
+soz: might = -ebilir (belki)
+soz: let me know = bana haber ver
+soz: bring = getirmek
+soz: free = boş, müsait; ücretsiz
+soz: plans = planlar
+soz: have a good time = iyi vakit geçirmek
+soz: I can't wait! = Sabırsızlanıyorum!
+orn: Are you free on Friday evening? = Cuma akşamı boş musun?
+orn: Let me know if you can come. = Gelebilirsen bana haber ver.
+orn: It might rain, so bring a coat. = Yağmur yağabilir, palto getir.
+orn: I can't wait to see you! = Seni görmek için sabırsızlanıyorum!
+kon: Kay: Ben, would you like to come to my poetry evening? = Ben, şiir geceme gelmek ister misin?
+kon: Ben: Oh ... I'd love to, but I have to wash my hair. = Ay ... çok isterdim ama saçımı yıkamam gerek.
+kon: Kay: Ben, you haven't got any hair. = Ben, senin saçın yok.
+kon: Ben: Er ... my dog's hair. = Şey ... köpeğimin tüylerini.
+kon: Kay: Betty's making her chocolate cake. = Betty çikolatalı kekini yapıyor.
+kon: Ben: What time does the poetry start? = Şiir kaçta başlıyor?
+kon: Kay: And your dog? = Ya köpeğin?
+kon: Ben: He loves poetry too! = O da şiiri çok sever!
+soz: poetry = şiir
+[dene]
+sec|{I ___ come. I'm not sure.}|{might}|{will};{must};{mights}|Belki: {might}
+sec|Benʼin bahanesi neden tutmuyor?|Saçı yok.|Köpeği yok.;Suyu yok.;Şiir sever.|{you haven't got any hair}
+[test]
+sirala|“Gelebilirsen bana haber ver.”|{Let me know if you can come.}|{to}|{let me know}
+esle|Yanıtı anlamıyla eşleştir.|{I'd love to!}=çok isterim;{I'm afraid I can't.}=ne yazık ki hayır;{I might come.}=belki gelirim;{What can I bring?}=ne getireyim?||Davete dört yanıt
+dinle|{I can't wait to see you!}|Seni görmek için sabırsızlanıyorum!|Seni bekleyemem!;Seni göremiyorum!;Beni bekleme!|{I can't wait} sabırsızlanmak
+
+@ 4
+tablo: Düğün sözleri|Kim? Ne?;İngilizcesi|sağdıç;{best man}|nedime;{bridesmaid}|çiçek demeti;{bouquet}|pasta;{wedding cake}|balayı;{honeymoon}
+anlat: Öyküde önceki olay için {had} + üçüncü biçim: {Nobody had invited the goat.} Keçi gelmeden önce, kimse çağırmamıştı. Türkçedeki “-mişti” ile aynıdır.
+yanlis: {The bride throwed the flowers.}|{The bride threw the flowers.}|{throw – threw}
+oku: The flying bouquet = Uçan çiçek demeti
+oku: At the end of the wedding, the bride threw her flowers. = Düğünün sonunda gelin çiçeklerini fırlattı.
+oku: All her friends had their hands up. = Bütün arkadaşları ellerini kaldırmıştı.
+oku: But she threw them too hard. They flew over the friends, over the cake and over the fence. = Ama çok sert fırlattı. Çiçekler arkadaşların, pastanın ve çitin üstünden uçtu.
+oku: On the other side of the fence, an old farmer was milking his cow. = Çitin öteki yanında yaşlı bir çiftçi ineğini sağıyordu.
+oku: The flowers landed on his head. He looked at them, looked at the cow, and smiled. = Çiçekler başına kondu. Çiçeklere baktı, ineğe baktı ve gülümsedi.
+oku: Two weeks later he married the baker. The cow wore flowers too. = İki hafta sonra fırıncıyla evlendi. İnek de çiçek takmıştı.
+soz: best man = sağdıç
+soz: bridesmaid = nedime
+soz: honeymoon = balayı
+soz: fence = çit
+soz: land = konmak, inmek
+soz: throw – threw – thrown = atmak
+soz: hard = sert, güçlü; zor
+orn: They went to Wales for their honeymoon. = Balayı için Gallerʼe gittiler.
+orn: The best man lost the ring! = Sağdıç yüzüğü kaybetti!
+[dene]
+sec|Çiçekler sonunda kime kondu?|çiftçiye|ineğe;arkadaşlara;pastaya|{landed on his head}
+sec|{Nobody had invited the goat.} ne demektir?|Keçiyi kimse davet etmemişti.|Keçi kimseyi davet etmedi.;Keçiyi herkes sever.;Keçi davetliydi.|{had} + üçüncü biçim: -mişti
+[test]
+sirala|“Balayı için Gallerʼe gittiler.”|{They went to Wales for their honeymoon.}|{gone}|{go – went}
+esle|Düğünde kim ne yapar?|{bride}={throws the flowers};{best man}={keeps the ring};{guests}={bring presents};{musicians}={play music}||Düğündeki kişiler
+sec|Çiçekler neyin üstünden uçmadı?|evin|pastanın;çitin;arkadaşların|{over the friends, the cake, the fence}
+
+@ 5
+tablo: Kart yazmak|Durum;Söz|doğum günü;{Wishing you a wonderful birthday!}|düğün;{Wishing you a lifetime of love!}|hasta arkadaş;{Get well soon!}|veda;{We'll miss you!}|teşekkür;{Thank you for the lovely present.}
+anlat: Armağan için teşekkür ederken neyi beğendiğini de yaz: {Thank you for the scarf. It's so warm, and I love the colour!} Yalnız “teşekkürler” yazmaktan çok daha içtendir.
+yanlis: {Thank you for the present lovely.}|{Thank you for the lovely present.}|Sıfat adın önünde
+yanlis: {Get well sooner!}|{Get well soon!}|Kalıp: {Get well soon!}
+oku: Dear Uncle Ben, = Sevgili Ben dayı,
+oku: Thank you very much for the birthday present. I've never had a singing hat before! = Doğum günü armağanı için çok teşekkürler. Daha önce hiç şarkı söyleyen şapkam olmamıştı!
+oku: I wore it to school on Monday. It sang in maths, in English and in the library. = Pazartesi okula taktım. Matematikte, İngilizcede ve kütüphanede şarkı söyledi.
+oku: Mrs Brown would like to meet you. She says it's important. = Mrs Brown sizinle tanışmak istiyor. Önemli olduğunu söylüyor.
+oku: How do I turn it off? Please write back soon! = Onu nasıl kapatacağım? Lütfen çabuk yanıt yazın!
+oku: Lots of love, Elif = Çok sevgiler, Elif
+soz: wish = dilemek; dilek
+soz: Get well soon! = Geçmiş olsun!
+soz: present = armağan|foto/1f381
+soz: envelope = zarf|foto/2709
+soz: stamp = pul
+soz: write back = yanıt yazmak
+soz: lifetime = ömür
+orn: Get well soon! We all miss you. = Geçmiş olsun! Hepimiz seni özlüyoruz.
+orn: Don't forget the stamp! = Pulu unutma!
+[dene]
+sec|Mrs Brown neden Ben dayıyla tanışmak istiyor olabilir?|Şapka dersi bozuyor.|Şapkadan almak istiyor.;Onu özledi.;Doğum günü var.|{It sang in maths ...}
+sec|Hasta arkadaşına ne yazarsın?|{Get well soon!}|{Happy New Year!};{Congratulations!};{Well done!}|Geçmiş olsun!
+[test]
+sirala|“Güzel armağan için teşekkürler.”|{Thank you for the lovely present.}|{to}|{Thank you for}
+esle|Karta uygun sözü bul.|{birthday}={Wishing you a wonderful day!};{illness}={Get well soon!};{goodbye}={We'll miss you!};{exam}={Good luck!}||{Illness} hastalık
+dinle|{Please write back soon!}|Lütfen çabuk yanıt yaz!|Lütfen geri dön!;Lütfen doğru yaz!;Yakında yazacağım!|{Write back} yanıt yazmak
+
+@ 6
+tablo: Dört ülke, dört gün|Ülke;Özel günü|{England};{St George's Day, 23rd April}|{Scotland};{St Andrew's Day, 30th November}|{Wales};{St David's Day, 1st March}|{Northern Ireland};{St Patrick's Day, 17th March}
+anlat: Galce, İngilizceden bambaşka bir dildir: {Croeso} hoş geldiniz, {Diolch} teşekkürler, {Bore da} günaydın. Gallerʼde yol levhaları iki dilde yazılır.
+yanlis: {Wales is a city in England.}|{Wales is a country in the UK.}|Galler ayrı bir ülkedir.
+soz: country = ülke
+soz: language = dil
+soz: road sign = yol levhası
+soz: legend = söylence
+soz: castle = kale, şato
+soz: choir = koro
+soz: stone = taş
+orn: Wales has got more than four hundred castles. = Gallerʼde dört yüzden çok kale vardır.
+orn: The road signs are in two languages. = Yol levhaları iki dildedir.
+orn: Welsh choirs are famous all over the world. = Galler koroları dünyaca ünlüdür.
+orn: The stones look like giant steps. = Taşlar dev basamaklara benziyor.
+kon: Can: What does "ARAF" mean? It's on the road everywhere! = “ARAF” ne demek? Yolda her yerde yazıyor!
+kon: Aunt May: It's Welsh. It means "slow". = Galce. “Yavaş” demek.
+kon: Can: And that very long word on the station? = Peki istasyondaki şu upuzun sözcük?
+kon: Aunt May: That's the name of the village. It's got fifty-eight letters. = Köyün adı. Elli sekiz harfli.
+kon: Can: Can you say it? = Söyleyebilir misin?
+kon: Aunt May: Of course. "Lucy, wake up, we're here!" = Elbette. “Lucy, uyan, geldik!”
+kon: Can: That's not the name! = Bu, adı değil ki!
+kon: Aunt May: No, but it's much shorter! = Değil ama çok daha kısa!
+kultur: Gallerʼin Anglesey adasındaki bu köyün uzun adı 58 harflidir ve {Llanfair} diye başlar. Adın bu uzun biçimi 19. yüzyılda, gezginlerin ilgisini çekmek için uyduruldu. İşe yaradı: Turistler bugün hâlâ istasyon levhasının önünde fotoğraf çektiriyor! Köylüler ise kısaca {Llanfairpwll} der.
+[dene]
+sec|{ARAF} yolda ne anlatır?|yavaş|dur;sola dön;köy|Galce “yavaş”
+sec|Uzun ad neden uyduruldu?|Gezgin çekmek için|Haritaya sığsın diye;Kralın isteğiyle;Yarışma için|Kültür kutusunda anlatıldı.
+[test]
+esle|Ülkeyi simgesiyle eşleştir.|{Wales}={red dragon};{Scotland}={unicorn};{England}={red rose};{Northern Ireland}={Giant's Causeway}||Birleşik Krallıkʼın dört ülkesi
+sirala|“Yol levhaları iki dildedir.”|{The road signs are in two languages.}|{is}|Çoğul: {are}
+dinle|{Welsh choirs are famous.}|Galler koroları ünlüdür.|Galler kaleleri ünlüdür.;Galler çok küçüktür.;Bu koro Galli değil.|{Choir} “kuayır” diye okunur.
+
+@ 7|Konuşma|Sağdıç konuşması
+anlat: Bir düğünde sağdıç konuşuyor. İyi bir konuşmanın parçalarını dinle: selam, küçük bir öykü, dilek.
+kon: Best man: Good evening, everybody! I'm Luke's best man, and I'll be quick. = Herkese iyi akşamlar! Ben Lukeʼun sağdıcıyım, kısa keseceğim.
+kon: Guests: Hooray! = Yaşasın!
+kon: Best man: I've known Luke since we were six. On the first day of school he gave me half his sandwich. = Lukeʼu altı yaşımızdan beri tanırım. Okulun ilk günü bana sandviçinin yarısını verdi.
+kon: Best man: On the second day he wanted it back. = İkinci gün onu geri istedi.
+kon: Luke: It was a very good sandwich! = Çok güzel bir sandviçti!
+kon: Best man: Anna, today he's giving you his whole heart. Don't worry: he won't want it back! = Anna, bugün sana bütün kalbini veriyor. Merak etme: Geri istemez!
+kon: Anna: And the sandwiches? = Ya sandviçler?
+kon: Best man: Half. Always half. Ladies and gentlemen: to Anna and Luke! = Yarısını. Hep yarısını. Hanımlar, beyler: Anna ile Lukeʼa!
+soz: heart = kalp|foto/2764
+soz: half = yarım, yarısı
+soz: Ladies and gentlemen = Hanımlar, beyler
+soz: quick = çabuk, kısa
+soz: I've known him since ... = Onu ... beri tanırım
+soz: cheer = alkışlamak, tezahürat
+tablo: Kısa konuşma planı|Bölüm;Kalıp|selam;{Good evening, everybody!}|kimsin;{I'm ...'s friend / cousin.}|öykü;{I'll never forget the day when ...}|övgü;{She's the kindest person I know.}|dilek;{I'd like to wish you ...}
+yanlis: {I know him since ten years.}|{I've known him for ten years.}|Hâlâ süren: {have known} + {for}
+orn: She's the kindest person I know. = Tanıdığım en iyi yürekli insan o.
+orn: I'll never forget the day when we met. = Tanıştığımız günü hiç unutmayacağım.
+soz: kind = iyi yürekli
+anlat: Konuşma görevi: Bir arkadaşının doğum gününde bir dakikalık konuşma yap: selam, küçük komik bir öykü, içten bir övgü, dilek.
+[dene]
+sec|Luke okulun ikinci günü ne istedi?|sandviçinin yarısını geri|yeni bir arkadaş;kitabını;özür|{he wanted it back}
+sec|{to Anna and Luke!} ne zaman söylenir?|birinin onuruna söz kaldırılırken|telefon açarken;yol sorarken;kapı çalarken|Şerefine, mutluluğuna
+dinle|{She's the kindest person I know.}|Tanıdığım en iyi yürekli insan o.|Onu iyi tanımıyorum.;Tanıdığım en yaşlı kişi o.;O kişiyi kim tanıyor?|{Kindest} en iyi yürekli
+sirala|“Tanıştığımız günü hiç unutmayacağım.”|{I'll never forget the day we met.}|{don't}|{never} tek başına olumsuz
+yaz|“Konuk” sözcüğünü İngilizce yaz.|{guest}||{u} okunmaz: “gest”
+[test]
+sec|Sağdıç Lukeʼu ne zamandır tanıyor?|altı yaşından beri|altı yıldır;dünden beri;okul bitince|{since we were six}
+sirala|“Size mutluluk dilemek isterim.”|{I'd like to wish you happiness.}|{wishing}|{would like to} + fiil
+dinle|{I'll be quick.}|Kısa keseceğim.|Çabuk ol.;Hemen geldim.;Yavaş olacağım.|{Quick} çabuk
+esle|Konuşmanın bölümünü cümleyle eşleştir.|selam={Good evening!};öykü={One day we got lost.};övgü={He's a great friend.};dilek={I wish you happiness.}||İyi konuşmanın iskeleti
+yaz|“Yüzük” sözcüğünü İngilizce yaz.|{ring}||Dört harf; telefon için “çalmak” da demektir.
+sec|{Anna, he won't want it back!} cümlesinde {it} nedir?|kalbi|sandviç;yüzük;ev|{his whole heart}
+sec|{___ and gentlemen}|{Ladies}|{Women};{Girls};{Guests}|Kalıp
+sec|İyi konuşma nasıl olmalı?|kısa ve içten|uzun ve resmî;ezber ve hızlı;sessiz|{I'll be quick.}
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özeti oku. Sonra en yakın arkadaşının doğum günü için İngilizce bir kart yaz.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Kibar istek;{I'd like to ... / I'd like you to ...}|Davet;{Would you like to come?}|Belki;{I might be late.}|Tebrik;{Congratulations on ...!}|Kart;{Get well soon!}|Önceki olay;{Nobody had invited ...}
+anlat: Türkçe “Eline sağlık, kolay gelsin, geçmiş olsun, hayırlı olsun” gibi kalıpların çoğunun İngilizcede tek sözcüklük karşılığı yoktur. Görevini çevir: “Eline sağlık” → {That was delicious!}, “Hayırlı olsun” → {Congratulations!}
+orn: That was delicious! = Eline sağlık! (Çok lezzetliydi!)
+orn: Have a safe journey! = İyi yolculuklar!
+orn: Make a wish and blow out the candles! = Dilek tut ve mumları üfle!
+soz: make a wish = dilek tutmak
+soz: blow out = üflemek (mumu)
+soz: journey = yolculuk
+kultur: İngiliz gelinleri eski bir tekerlemeye uyar: Üstlerinde “eski bir şey, yeni bir şey, ödünç bir şey ve mavi bir şey” taşırlar. Eski geçmişi, yeni geleceği, ödünç dostluğu, mavi ise bağlılığı simgeler.
+oku: The birthday that lasted three days = Üç gün süren doğum günü
+oku: Grandma Rose was ninety on Friday, but her family made a mistake. = Rose nine cuma günü doksan yaşına bastı ama ailesi bir yanlış yaptı.
+oku: Her son thought it was on Saturday, and her daughter wrote "Sunday" in her diary. = Oğlu cumartesi sanıyordu, kızı ise günlüğüne “pazar” yazmıştı.
+oku: On Friday Rose blew out one candle alone and made a wish. = Cuma günü Rose tek başına bir mum üfledi ve dilek tuttu.
+oku: On Saturday her son came with ten people and a chocolate cake. "Surprise!" = Cumartesi oğlu on kişi ve çikolatalı pastayla geldi. “Sürpriz!”
+oku: On Sunday her daughter came with twenty people and a lemon cake. "Surprise!" = Pazar günü kızı yirmi kişi ve limonlu pastayla geldi. “Sürpriz!”
+oku: Rose didn't tell anyone about the mistake. "What did you wish for?" asked her daughter. = Rose yanlışı kimseye söylemedi. “Ne dilemiştin?” diye sordu kızı.
+oku: "A longer birthday," she said. = “Daha uzun bir doğum günü” dedi.
+soz: last – lasted = sürmek – sürdü
+soz: mistake = yanlış, hata
+soz: wish for = dilemek
+soz: daughter = kız (evlat)
+soz: son = oğul
+yanlis: {She made a wish that long.}|{She made a wish for a longer birthday.}|{wish for} + ad
+anlat: Yazma görevi: Bir yanlışlık yüzünden daha güzel geçen bir günü altı cümleyle anlat. Bir {might}, bir {would like} kullan.
+[dene]
+sec|Roseʼun dileği gerçekleşti mi?|Evet, doğum günü üç gün sürdü.|Hayır, kimse gelmedi.;Hayır, pasta yandı.;Bilmiyoruz.|{A longer birthday}
+sec|“Geçmiş olsun!” (hastaya) hangisidir?|{Get well soon!}|{Well done!};{Make a wish!};{Have a safe journey!}|Kalıp söz
+sirala|“Bizimle gelmeni isterim.”|{I'd like you to come with us.}|{that}|{would like} + kişi + {to}
+yaz|“Armağan” sözcüğünü İngilizce yaz.|{present}||{pres-ent}
+dinle|{Make a wish!}|Dilek tut!|Bulaşıkları yıka!;Balık yap!;Yemek yap!|{Wish} dilek
+[test]
+sec|Rose cuma günü ne yaptı?|tek mum üfledi|parti verdi;gezmeye gitti;pasta yaptı|{blew out one candle alone}
+sirala|“Yeni evin için tebrikler!”|{Congratulations on your new house!}|{for}|{Congratulations on}
+dinle|{It might rain tomorrow.}|Yarın yağmur yağabilir.|Yarın kesinlikle yağmur yağacak.;Dün yağmur yağdı.;Yarın yağmur yağmaz.|{Might} belki
+sec|{Would you like ___ something?}|{to drink}|{drink};{drinking};{drank}|{would like} + {to}
+yaz|“Düğün” sözcüğünü İngilizce yaz.|{wedding}||İki {d}
+sec|Gelinin üstündeki “mavi” neyi simgeler?|bağlılığı|parayı;geçmişi;yağmuru|Kültür kutusunda anlatıldı.
+esle|Türkçe sözü görevdeş İngilizceyle eşleştir.|Geçmiş olsun!={Get well soon!};Eline sağlık!={That was delicious!};İyi yolculuklar!={Have a safe journey!};Hayırlı olsun!={Congratulations!}||Sözcüğü değil, görevi çevir.
+sec|{The party ___ three hours.}|{lasted}|{latest};{lost};{last}|{last – lasted} sürmek
+
+@@
+sec|{I'd like you ___ my friend.}|{to meet}|{meet};{meeting};{met}|{would like} + kişi + {to}
+dinle|{Let me know tomorrow.}|Yarın bana haber ver.|Yarın bana izin ver.;Yarın öğreneceğim.;Yarını biliyorum.|{Let me know} haber ver
+sirala|“Belki biraz geç kalırım.”|{I might be a bit late.}|{to}|{might} + yalın fiil
+sec|{They got married ___ June.}|{in}|{on};{at};{to}|Ay adıyla {in}
+yaz|“Mum” sözcüğünü İngilizce yaz.|{candle}||{can-dle}

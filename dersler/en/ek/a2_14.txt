@@ -1,0 +1,275 @@
+@ 1
+tablo: Ekranda işler|İş;İngilizcesi|dosyayı kaydet;{save the file}|fotoğrafı sil;{delete the photo}|uygulamayı aç;{open the app}|ekranı kaydır;{scroll down}|sesi kıs;{turn the volume down}|yazdır;{print the page}
+anlat: Bir aletin ne işe yaradığını {for} + {-ing} ile söyle: {This key is for deleting.} Bu tuş silmek için. {What's this for?} Bu ne işe yarar?
+yanlis: {Open the light!}|{Turn on the light!}|Işık, televizyon: {turn on / turn off}
+yanlis: {This app is for learn English.}|{This app is for learning English.}|{for} ardından {-ing}
+soz: app = uygulama
+soz: file = dosya
+soz: keyboard = klavye
+soz: headphones = kulaklık|foto/1f3a7
+soz: volume = ses düzeyi
+soz: scroll = kaydırmak (ekranı)
+soz: print = yazdırmak
+soz: What's this for? = Bu ne işe yarar?
+orn: Can you turn the volume down, please? = Sesi kısar mısın lütfen?
+orn: I deleted the photo by mistake. = Fotoğrafı yanlışlıkla sildim.
+orn: This button is for taking pictures. = Bu düğme fotoğraf çekmek için.
+orn: Save your work before you go! = Gitmeden önce çalışmanı kaydet!
+soz: by mistake = yanlışlıkla
+kon: Elif: Toby, can you print my homework? = Toby, ödevimi yazdırır mısın?
+kon: Toby: Printing ... Done! One hundred copies. = Yazdırılıyor ... Bitti! Yüz kopya.
+kon: Elif: A hundred?! I need one! = Yüz mü?! Bana bir tane gerekli!
+kon: Toby: Sorry. My "one" button is broken. = Özür dilerim. “Bir” düğmem bozuk.
+kon: Elif: What am I going to do with the other ninety-nine? = Öteki doksan dokuzunu ne yapacağım?
+kon: Toby: Paper planes! I've already made forty. = Kâğıt uçak! Kırk tane yaptım bile.
+soz: copy = kopya
+soz: paper plane = kâğıt uçak
+[dene]
+sec|“Bu ne işe yarar?” hangisidir?|{What's this for?}|{What's this do?};{Why is this?};{Who is this for him?}|{What ... for?}
+sec|Toby kaç kopya bastı?|yüz|bir;kırk;doksan dokuz|{One hundred copies.}
+[test]
+esle|Fiili nesneyle eşleştir.|{turn down}={the volume};{save}={the file};{take}={a photo};{charge}={the battery}||Ekranda dört iş
+sirala|“Bu düğme fotoğraf çekmek için.”|{This button is for taking photos.}|{take}|{for} + {-ing}
+dinle|{I deleted it by mistake.}|Yanlışlıkla sildim.|Bilerek sildim.;Silmeyi unuttum.;Yanlışı düzelttim.|{By mistake} yanlışlıkla
+
+@ 2
+tablo: Hangi biçim gelir?|{-ing} ister;{to} ister|{enjoy reading};{want to read}|{finish working};{need to work}|{stop talking};{decide to go}|{keep trying};{learn to swim}|{don't mind waiting};{forget to call}
+anlat: {Stop} iki biçimle iki ayrı anlam verir: {He stopped eating.} Yemeyi bıraktı. {He stopped to eat.} Yemek için durdu.
+yanlis: {I enjoy to play chess.}|{I enjoy playing chess.}|{enjoy} + {-ing}
+yanlis: {I want going home.}|{I want to go home.}|{want} + {to}
+soz: enjoy = -den hoşlanmak, tadını çıkarmak
+soz: finish = bitirmek
+soz: keep trying = denemeyi sürdürmek
+soz: I don't mind. = Fark etmez, benim için sorun değil.
+soz: decide = karar vermek
+soz: learn to = -meyi öğrenmek
+soz: online = çevrimiçi, internette
+orn: I enjoy playing chess online. = İnternette satranç oynamaktan hoşlanırım.
+orn: Have you finished reading? = Okumayı bitirdin mi?
+orn: Keep trying! You're nearly there. = Denemeyi sürdür! Az kaldı.
+orn: I don't mind waiting. = Beklemek benim için sorun değil.
+soz: nearly = neredeyse
+kon: Kay: Betty, have you learned to use your new phone yet? = Betty, yeni telefonunu kullanmayı öğrendin mi?
+kon: Betty: Yes! I enjoy sending photos. = Evet! Fotoğraf göndermekten hoşlanıyorum.
+kon: Kay: I know. You've sent me fifty photos of your thumb. = Biliyorum. Bana başparmağının elli fotoğrafını gönderdin.
+kon: Betty: Oh! I thought it was the sunset. = Ay! Ben gün batımı sanmıştım.
+kon: Kay: It's a very nice thumb. = Çok hoş bir başparmak.
+kon: Betty: Thank you. I'll keep trying! = Teşekkürler. Denemeyi sürdüreceğim!
+soz: thumb = başparmak|foto/1f44d
+soz: sunset = gün batımı|foto/1f305
+[dene]
+sec|{I enjoy ___ films.}|{watching}|{to watch};{watch};{watched}|{enjoy} + {-ing}
+sec|Betty aslında neyin fotoğrafını çekmiş?|başparmağının|gün batımının;Kayʼin;denizin|{fifty photos of your thumb}
+[test]
+sirala|“Beklemek benim için sorun değil.”|{I don't mind waiting.}|{to}|{mind} + {-ing}
+esle|Cümleyi tamamla.|{I want}={to sleep.};{I enjoy}={reading.};{Stop}={shouting!};{Don't forget}={to call me.}||{to} mu, {-ing} mi?
+sec|{He stopped to drink.} ne demektir?|İçmek için durdu.|İçmeyi bıraktı.;İçip durdu.;Hiç içmedi.|{stop to} -mek için durmak
+
+@ 3
+tablo: Haber ve ayrıntı|Haber (sonuç);Ayrıntı (ne zaman)|{I've broken my phone.};{I dropped it last night.}|{She's found a job.};{She found it in May.}|{We've moved house.};{We moved two weeks ago.}|{He's lost his key.};{He lost it on the bus.}
+anlat: Konuşmada haberle başlarız ({have}), karşımızdaki ayrıntı sorar (düz geçmiş): {I've bought a car! – When did you buy it?} Soru {When} ile başlıyorsa {have} kullanma.
+yanlis: {When have you lost it?}|{When did you lose it?}|{When} + düz geçmiş
+yanlis: {I've seen him yesterday.}|{I saw him yesterday.}|{yesterday} + düz geçmiş
+soz: drop – dropped = düşürmek – düşürdü
+soz: move house = taşınmak
+soz: news = haber (tekil!)
+soz: repair = onarmak
+soz: arrive = varmak, gelmek
+soz: recently = son zamanlarda
+orn: I've got some good news! = İyi bir haberim var!
+orn: Have you seen any good films recently? = Son zamanlarda iyi bir film izledin mi?
+orn: The parcel has arrived! – Great! When did it come? = Paket geldi! – Harika! Ne zaman geldi?
+orn: He's repaired the clock, but now it goes backwards. = Saati onardı ama şimdi geriye doğru gidiyor.
+soz: backwards = geriye doğru
+kon: Ravi: I've got news! = Haberlerim var!
+kon: Priya: Good or bad? = İyi mi, kötü mü?
+kon: Ravi: I've fixed the oven! = Fırını onardım!
+kon: Priya: Wonderful! When did you do it? = Harika! Ne zaman yaptın?
+kon: Ravi: This morning. And I've broken the fridge. = Bu sabah. Bir de buzdolabını bozdum.
+kon: Priya: How did you do that? = Onu nasıl yaptın?
+kon: Ravi: I needed a part for the oven ... = Fırın için bir parça gerekiyordu ...
+soz: fix = onarmak, düzeltmek
+soz: part = parça
+[dene]
+sec|{When ___ you buy it?}|{did}|{have};{has};{are}|{When} + düz geçmiş
+sec|Ravi buzdolabını neden bozdu?|Fırın için parça aldı.|Kapısını çarptı.;Taşırken düşürdü.;Temizlerken ıslattı.|{I needed a part for the oven}
+[test]
+sirala|“Son zamanlarda iyi bir film izledin mi?”|{Have you seen any good films recently?}|{did}|{recently} + {have}
+esle|Haberi ayrıntıyla eşleştir.|{I've lost my bag.}={I left it on the train.};{She's had a baby.}={It was born on Monday.};{He's passed his test.}={He took it yesterday.};{We've moved.}={We moved in June.}||Önce haber, sonra ayrıntı
+sec|{The news ___ good.}|{is}|{are};{have};{were}|{News} tekildir.
+
+@ 4
+tablo: Teknik destek dili|Müşteri;Uzman|{It won't switch on.};{Is it plugged in?}|{The screen has frozen.};{Try restarting it.}|{I can't hear anything.};{Turn the volume up.}|{It's very slow.};{Close some apps.}|{I've forgotten my password.};{Click "Forgot password".}
+anlat: {It won't ...} “-mıyor, inat ediyor” demektir: {The car won't start.} Araba bir türlü çalışmıyor. Eşya sanki istemiyor gibi!
+yanlis: {Try restart it.}|{Try restarting it.}|Öneri: {try} + {-ing}
+soz: freeze – froze – frozen = donmak
+soz: It won't start. = Çalışmıyor (inat ediyor).
+soz: error = hata
+soz: cable = kablo
+soz: connected = bağlı
+soz: Wi-Fi = kablosuz ağ, Wi-Fi
+soz: turn up = (sesi) açmak
+orn: My screen has frozen again. = Ekranım yine dondu.
+orn: Have you tried charging it? = Şarj etmeyi denedin mi?
+orn: The printer won't work today. = Yazıcı bugün çalışmıyor.
+orn: Is the cable connected? = Kablo bağlı mı?
+kon: Mrs Hill: Hello? My phone keeps saying "No". = Alo? Telefonum durmadan “Hayır” diyor.
+kon: Helpdesk: What exactly does it say, madam? = Tam olarak ne diyor hanımefendi?
+kon: Mrs Hill: I say "Call Kay", and it says "No! No! No!" = “Kayʼi ara” diyorum, “Hayır! Hayır! Hayır!” diyor.
+kon: Helpdesk: Is there anyone else in the room? = Odada başka biri var mı?
+kon: Mrs Hill: Only my parrot. = Yalnız papağanım.
+kon: Helpdesk: Madam ... = Hanımefendi ...
+kon: Mrs Hill: Oh! Pirate, be quiet! = Ay! Korsan, sus!
+kon: Helpdesk: Have a nice day! = İyi günler!
+soz: exactly = tam olarak
+soz: anyone else = başka biri
+[dene]
+sec|“Hayır!” diyen kim?|papağan|telefon;Kay;uzman|{Only my parrot.}
+sec|{My car ___ start this morning.} (inat etti)|{wouldn't}|{won't to};{isn't};{hasn't}|Geçmişte: {wouldn't}
+[test]
+esle|Sorunu çözümle eşleştir.|{The battery's dead.}={Charge it.};{It's too quiet.}={Turn it up.};{It has frozen.}={Restart it.};{It's too loud.}={Turn it down.}||Teknik destek
+sirala|“Şarj etmeyi denedin mi?”|{Have you tried charging it?}|{charge}|{try} + {-ing}
+dinle|{Is the cable connected?}|Kablo bağlı mı?|Kablo kısa mı?;Kablo nerede?;Kabloyu kim aldı?|{Connected} bağlı
+
+@ 5
+tablo: Yönergede sıra ve uyarı|İş;Kalıp|önce;{Before you start, ...}|sırada;{While it's charging, ...}|hemen sonra;{As soon as the light is green, ...}|koşul;{If it gets hot, ...}|uyarı;{Never ... / Do not ...}
+anlat: Resmî yönergede kısaltma yapılmaz: {Don't} yerine {Do not} yazılır. {Never} ise en güçlü uyarıdır: {Never put it in water!}
+oku: SINGING KETTLE 2000: Instructions = ŞARKI SÖYLEYEN SU ISITICISI 2000: Yönerge
+oku: Before you start, wash the kettle with warm water. = Başlamadan önce ısıtıcıyı ılık suyla yıkayın.
+oku: Fill it with water and press the blue button. = Suyla doldurup mavi düğmeye basın.
+oku: As soon as the water is hot, the kettle will sing. = Su ısınır ısınmaz ısıtıcı şarkı söyleyecek.
+oku: To change the song, press the button twice. There are three songs, and they are all about tea. = Şarkıyı değiştirmek için düğmeye iki kez basın. Üç şarkı var ve hepsi çay üzerine.
+oku: Do not sing with the kettle. It gets jealous and stops. = Isıtıcıyla birlikte şarkı söylemeyin. Kıskanıp durur.
+oku: If it sings at night, somebody in your house is making tea. Ask for a cup! = Geceleyin şarkı söylerse evinizde biri çay yapıyordur. Bir fincan isteyin!
+soz: fill = doldurmak
+soz: kettle = su ısıtıcı
+soz: twice = iki kez
+soz: hot = sıcak
+soz: never = asla
+soz: device = aygıt
+yanlis: {As soon as the water will be hot, ...}|{As soon as the water is hot, ...}|{as soon as} ardından {will} gelmez.
+orn: Never put it in water! = Asla suya sokmayın!
+orn: While it's charging, the light is red. = Şarj olurken ışığı kırmızıdır.
+[dene]
+sec|Isıtıcı ne zaman şarkı söylüyor?|su ısınınca|düğmeye basınca;gece yarısı;boşalınca|{As soon as the water is hot}
+sec|Onunla neden şarkı söylenmemeli?|Kıskanıyor.|Kırılıyor.;Isınıyor.;Şarkıyı unutuyor.|{It gets jealous and stops.}
+[test]
+sirala|“Asla suya sokmayın!”|{Never put this in water!}|{don't}|{Never} tek başına yeter.
+sec|{As soon as you ___ home, call me.}|{get}|{will get};{got};{getting}|{as soon as} + geniş zaman
+dinle|{Press the button twice.}|Düğmeye iki kez basın.|İki düğmeye basın.;Düğmeyi ikinci kez denediniz.;Düğmeye basmayın.|{Twice} iki kez
+
+@ 6
+tablo: Başlık dili|Başlık;Tam cümle|{DOG SAVES BOY};{A dog has saved a boy.}|{QUEEN TO VISIT BATH};{The Queen is going to visit Bath.}|{TWO LOST IN SNOW};{Two people are lost in the snow.}|{NEW PARK OPENS};{A new park has opened.}
+anlat: Gelecekteki olaylar başlıkta {to} + fiil ile yazılır: {SCHOOL TO CLOSE EARLY} “Okul erken kapanacak”.
+yanlis: {The news are fake.}|{The news is fake.}|{News} tekildir.
+soz: true = doğru, gerçek
+soz: false = yanlış, yalan
+soz: rumour = söylenti
+soz: evidence = kanıt
+soz: website = internet sitesi
+soz: believe = inanmak
+soz: warn = uyarmak
+orn: Don't believe everything you read. = Okuduğun her şeye inanma.
+orn: Where's the evidence? = Kanıtı nerede?
+orn: I checked three websites before I shared it. = Paylaşmadan önce üç siteye baktım.
+orn: It's only a rumour. = Yalnızca bir söylenti.
+kon: Zoe: "Drink this water and you'll grow ten centimetres!" = “Bu suyu iç, on santim uza!”
+kon: Mum: Who says that? = Bunu kim söylüyor?
+kon: Zoe: A website. = Bir site.
+kon: Mum: And what does the website sell? = Peki o site ne satıyor?
+kon: Zoe: ... Water. = ... Su.
+kon: Mum: Ah. And how much is it? = Hah. Ne kadar?
+kon: Zoe: Forty pounds. = Kırk sterlin.
+kon: Mum: The only thing that will grow is their money! = Uzayacak tek şey onların parası!
+kultur: 1 nisan 1957ʼde BBC ciddi bir haber programında İsviçreʼde “ağaçta yetişen spagetti”yi gösterdi! O yıllarda Britanyaʼda spagetti az bilinirdi; bazı izleyiciler arayıp kendi spagetti ağaçlarını nasıl yetiştireceklerini sordu. Bu, tarihin en ünlü 1 nisan şakalarından biridir.
+[dene]
+sec|Zoeʼnin annesi asıl neyi soruyor?|Bunu söyleyenin çıkarı ne?|Su soğuk mu?;Site hangi dilde?;Zoe kaç yaşında?|{what does the website sell?}
+sec|BBCʼnin 1957ʼdeki şakası neydi?|spagetti ağacı|uçan penguen;konuşan köpek;yeşil gökyüzü|Kültür kutusunda anlatıldı.
+[test]
+esle|Başlığı anlamıyla eşleştir.|{DOG SAVES BOY}=köpek oğlanı kurtardı;{SCHOOL TO CLOSE}=okul kapanacak;{NEW PARK OPENS}=yeni park açıldı;{TWO LOST IN SNOW}=iki kişi karda kayboldu||Kısa başlık dili
+sirala|“Okuduğun her şeye inanma.”|{Don't believe everything you read.}|{it}|Nesne yinelenmez.
+dinle|{It's only a rumour.}|Yalnızca bir söylenti.|Tek bir oda var.;Bu gerçek bir haber.;Kimse duymadı.|{Rumour} söylenti
+
+@ 7|Yazma|İki mesaj, iki dil
+anlat: Aynı haberi arkadaşına ve müdürüne yazarken dil değişir. Kateʼin iki mesajını karşılaştır.
+oku: Hi Omar! Phone's broken :( Can't come tonight. Sorry! K = Selam Omar! Telefon bozuldu :( Bu akşam gelemem. Kusura bakma! K
+oku: Dear Dr Stone, I'm writing to tell you that my phone has broken. = Sayın Dr. Stone, telefonumun bozulduğunu bildirmek için yazıyorum.
+oku: I'm afraid I can't join the online meeting this evening. = Korkarım bu akşamki çevrimiçi toplantıya katılamayacağım.
+oku: Could you please send me the notes? I'm sorry for the trouble. = Notları bana gönderebilir misiniz lütfen? Verdiğim rahatsızlık için özür dilerim.
+oku: Best wishes, Kate Little = En iyi dileklerimle, Kate Little
+oku: Dear Kate, no problem. By the way, how did you send this email? Dr Stone = Sevgili Kate, sorun değil. Bu arada, bu e-postayı nasıl gönderdiniz? Dr. Stone
+soz: meeting = toplantı
+soz: join = katılmak
+soz: trouble = sorun, rahatsızlık
+soz: by the way = bu arada
+soz: formal = resmî
+soz: informal = samimi, resmî olmayan
+soz: I'm writing to tell you ... = ... bildirmek için yazıyorum.
+tablo: Samimi ve resmî|Samimi;Resmî|{Hi Omar!};{Dear Dr Stone,}|{Can't come.};{I'm afraid I can't come.}|{Send me the notes!};{Could you please send me the notes?}|{Sorry!};{I'm sorry for the trouble.}|{K};{Best wishes, Kate}
+yanlis: {Hi Dr Stone! Send me the notes!}|{Dear Dr Stone, Could you please send me the notes?}|Resmî yazıda kibar istek
+orn: By the way, have you got my charger? = Bu arada, şarj aletim sende mi?
+orn: Could you please reply today? = Lütfen bugün yanıt verebilir misiniz?
+soz: reply = yanıtlamak
+anlat: Yazma görevi: “Yarınki derse geç kalacağım” haberini iki kez yaz: önce sınıf arkadaşına üç sözcükle, sonra öğretmenine dört cümleyle.
+[dene]
+sec|Dr Stone neyi merak ediyor?|Telefonu bozuk olan Kate e-postayı nasıl gönderdi?|Kate neden geç kaldı?;Notlar nerede?;Toplantı ne zaman?|{how did you send this email?}
+sec|Hangisi resmîdir?|{I'm afraid I can't come.}|{Can't come, sorry!};{No way!};{See ya!}|Tam ve kibar cümle
+sirala|“Notları bana gönderebilir misiniz lütfen?”|{Could you please send me the notes?}|{give to}|{Could you please ...?}
+yaz|“Parola” sözcüğünü İngilizce yaz.|{password}||{pass} + {word}
+dinle|{By the way, where's my charger?}|Bu arada, şarj aletim nerede?|Yolda şarj aletim kayboldu.;Şarj aletin yolda mı?;Şarj aleti almadım.|{By the way} bu arada
+[test]
+esle|Samimi sözü resmî karşılığıyla eşleştir.|{Hi!}={Dear Mr Bell,};{Thanks!}={Thank you very much.};{Sorry!}={I'm sorry for the trouble.};{Bye!}={Best wishes,}||İki dil, iki okur
+sec|{I'm writing ___ tell you ...}|{to}|{for};{at};{of}|Amaç: {to} + fiil
+dinle|{Could you please reply today?}|Lütfen bugün yanıt verebilir misiniz?|Bugün oynayabilir misiniz?;Bugün yanıt geldi mi?;Lütfen bugün ödeyin.|{Reply} yanıtlamak
+sirala|“Korkarım toplantıya katılamam.”|{I'm afraid I can't join the meeting.}|{don't}|{I'm afraid} kibar ret
+yaz|“E-posta” sözcüğünü İngilizce yaz.|{email}||{e} + {mail}
+sec|{Sorry for the trouble.} ne demektir?|Verdiğim rahatsızlık için özür dilerim.|Kötü haber için üzgünüm.;Sorunu çözemedim.;Yolu bulamadım.|{Trouble} rahatsızlık
+sec|Patronuna yazdığın e-posta nasıl başlar?|{Dear Ms Reid,}|{Hey!};{Yo!};{What's up?}|Resmî selam
+sec|{informal} ne demektir?|samimi, resmî olmayan|bilgili;yanlış;yazılı|{in-} olumsuzluk eki
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özeti oku. Sonra ninene ya da dedene bir aygıtı İngilizce dört adımda anlatır gibi konuş.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Ne işe yarar?;{It's for cleaning.}|{-ing} mi, {to} mu?;{enjoy reading, want to read}|Haber – ayrıntı;{I've lost it. I lost it today.}|İnat;{It won't start.}|Sıra;{Before ..., As soon as ...}|Başlık;{DOG SAVES BOY}
+anlat: Türkçe “kapatmak” hem kapı hem televizyon hem telefon içindir. İngilizcede: {close the door}, {turn off the TV}, {hang up the phone}. Çevirirken nesneye bak, fiili ona göre seç.
+orn: Don't hang up, please! = Kapatmayın lütfen! (telefonu)
+orn: The internet is a good servant but a bad master. = İnternet iyi bir hizmetçi ama kötü bir efendidir.
+orn: I'd like to spend a day without screens. = Ekransız bir gün geçirmek isterim.
+soz: hang up = telefonu kapatmak
+soz: spend = geçirmek (zaman); harcamak
+soz: without = -siz, olmadan
+kultur: {World Wide Web}, yani bugün kullandığımız web, bir İngilizin buluşudur: Tim Berners-Lee 1989ʼda İsviçreʼdeki CERNʼde çalışırken önerdi. Dünyanın ilk internet sitesi, webʼin ne olduğunu anlatan yalın bir metin sayfasıydı.
+oku: The phone that wanted a holiday = Tatil isteyen telefon
+oku: Sofia's phone worked day and night: calls, photos, maps, music, alarms. = Sofiaʼnın telefonu gece gündüz çalışırdı: aramalar, fotoğraflar, haritalar, müzik, alarmlar.
+oku: One morning there was a message on the screen: "I've gone on holiday. Back on Sunday." = Bir sabah ekranda bir ileti vardı: “Tatile çıktım. Pazar dönerim.”
+oku: Sofia tried everything, but the phone wouldn't switch on. = Sofia her şeyi denedi ama telefon bir türlü açılmadı.
+oku: On Monday she got lost and talked to three strangers. On Tuesday she read a whole book. = Pazartesi yolunu kaybetti ve üç yabancıyla konuştu. Salı günü bütün bir kitap okudu.
+oku: On Friday she looked up and saw a shooting star. = Cuma günü başını kaldırdı ve bir yıldız kaydığını gördü.
+oku: On Sunday the phone came back. "Did you miss me?" "A little," said Sofia. "Take another week!" = Pazar günü telefon döndü. “Beni özledin mi?” “Biraz” dedi Sofia. “Bir hafta daha izin yap!”
+soz: stranger = yabancı (tanınmayan)
+soz: shooting star = kayan yıldız|foto/1f320
+soz: message = ileti, mesaj
+soz: whole = bütün
+yanlis: {The phone didn't wanted to work.}|{The phone didn't want to work.}|{didn't} ardından yalın fiil
+anlat: Yazma görevi: Bir aygıtın “izne çıktığını” düşün: televizyon, asansör, trafik ışığı ... Ne olur? Altı cümle yaz.
+[dene]
+sec|Sofia telefonun dönmesini neden istemiyor?|Telefonsuz hafta güzel geçti.|Telefon bozuldu.;Yeni telefon aldı.;Telefon çok gürültülü.|{Take another week!}
+sec|“Telefonu kapatmayın!” (görüşmede) hangisidir?|{Don't hang up!}|{Don't close it!};{Don't turn round!};{Don't switch!}|Görüşme: {hang up}
+sirala|“Telefon bir türlü açılmadı.”|{The phone wouldn't switch on.}|{didn't to}|Geçmişte inat: {wouldn't}
+yaz|“Ekran” sözcüğünü İngilizce yaz.|{screen}||İki {e}
+dinle|{I've gone on holiday.}|Tatile çıktım.|Tatilden döndüm.;Tatilim bitti.;Tatil çok güzeldi.|{Gone} gitmiş
+[test]
+sec|Webʼi kim önerdi?|Tim Berners-Lee|Ada Lovelace;Alan Turing;Isaac Newton|1989, CERN
+sirala|“Okumayı bitirdin mi?”|{Have you finished reading the book?}|{to read}|{finish} + {-ing}
+dinle|{She read a whole book.}|Bütün bir kitap okudu.|Delikli bir kitap buldu.;Bir kitap daha aldı.;Kitabın yarısını okudu.|{Whole} bütün
+sec|{I've decided ___ a new laptop.}|{to buy}|{buying};{buy};{bought}|{decide} + {to}
+yaz|“İnternette, çevrimiçi” sözcüğünü İngilizce yaz.|{online}||{on} + {line}
+sec|{SCHOOL TO CLOSE EARLY} ne demektir?|Okul erken kapanacak.|Okul erken kapandı.;Okulu erken kapatın!;Okul çok yakın.|Başlıkta {to}: gelecek
+esle|Fiili nesneyle eşleştir.|{hang up}={the phone};{turn off}={the TV};{close}={the door};{put out}={the fire}||Dört ayrı “kapatmak, söndürmek”
+sec|{What's this button for?} sorusunun yanıtı hangisi?|{It's for calling help.}|{It's for call help.};{It's to calling help.};{It's a red.}|{for} + {-ing}
+
+@@
+sec|{He stopped ___, because his mum came in.}|{shouting}|{to shout};{shout};{shouted}|{stop} + {-ing}: bırakmak
+dinle|{Turn the volume down, please.}|Sesi kısar mısın lütfen.|Sesi aç lütfen.;Sayfayı çevir lütfen.;Sese dönün lütfen.|{Turn down} kısmak
+sirala|“Yeni telefonumu yere düşürdüm.”|{I've dropped my new phone on the floor.}|{fallen}|{drop} düşürmek
+sec|{As soon as I ___, I'll text you.}|{arrive}|{will arrive};{arrived};{arriving}|{as soon as} + geniş zaman
+yaz|“Kaydetmek” fiilini İngilizce yaz.|{save}||Aynı fiil “kurtarmak” da demektir.

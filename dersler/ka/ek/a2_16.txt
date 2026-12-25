@@ -1,0 +1,277 @@
+@ 1
+tablo: Yılları okumak|Yıl;Parçalar|1184;{ათას ას ოთხმოცდაოთხი}|1801;{ათას რვაას ერთი}|1950;{ათას ცხრაას ორმოცდაათი}|1991;{ათას ცხრაას ოთხმოცდათერთმეტი}|2026;{ორი ათას ოცდაექვსი}
+anlat: “1950 yılında” derken son sayının {-ი} sesi düşer ve {წელს} gelir: {ორმოცდაათი} → {ორმოცდაათ წელს}. “Yılından beri” ise {წლიდან}: {ორი ათასი წლიდან}, 2000 yılından beri.
+anlat: “Önce” ve “sonra”: {ასი წლის წინ} yüz yıl önce, {ათი წლის შემდეგ} on yıl sonra. Sayı ile {წლის} birlikte gider.
+yanlis: {ასი წელი წინ}|{ასი წლის წინ}|“Önce”: {წლის წინ}
+yanlis: {ორმოცდაათი წელში}|{ორმოცდაათ წელს}|“Yılında”: {წელს}
+soz: ათასწლეული = bin yıl
+soz: თარიღი = tarih (gün, ay, yıl)
+soz: ეპოქა = çağ, dönem
+soz: წინაპარი = ata
+soz: ძველად = eskiden
+soz: მომავალში = gelecekte
+soz: ასი წლის წინ = yüz yıl önce
+orn: ასი წლის წინ ამ ქუჩაზე ცხენები დადიოდნენ. = Yüz yıl önce bu sokakta atlar dolaşırdı.
+orn: ჩვენი სახლი ათას ცხრაას ოცდაათ წელს აშენდა. = Evimiz 1930 yılında yapıldı.
+orn: ათი წლის შემდეგ დიდი ვიქნები. = On yıl sonra büyümüş olacağım.
+orn: ძველად წერილი ერთი თვე მოდიოდა. = Eskiden bir mektup bir ayda gelirdi.
+kon: გია: ბაბუა, შენ რომელ საუკუნეში დაიბადე? = Dede, sen hangi yüzyılda doğdun?
+kon: ბაბუა: მეოცე საუკუნეში. = Yirminci yüzyılda.
+kon: გია: დინოზავრები გახსოვს? = Dinozorları hatırlıyor musun?
+kon: ბაბუა: არა! მაგრამ პირველი ტელევიზორი მახსოვს. = Hayır! Ama ilk televizyonu hatırlıyorum.
+kon: გია: დინოზავრივით დიდი იყო? = Dinozor gibi büyük müydü?
+kon: ბაბუა: უფრო დიდი. და მთელი ქუჩა მის წინ იჯდა! = Daha büyük. Bütün sokak da önünde otururdu!
+soz: გახსოვს? = hatırlıyor musun?
+soz: მახსოვს = hatırlıyorum
+soz: დინოზავრი = dinozor|foto/1f996
+[dene]
+sec|“Yüz yıl önce” hangisidir?|{ასი წლის წინ}|{ასი წელი წინ};{ასი წლის შემდეგ};{ას წელს}|{წლის წინ}
+sec|{მეოცე საუკუნე} ne demektir?|yirminci yüzyıl|yirmi yıl;iki yüzyıl;on ikinci yüzyıl|{ოცი} yirmi
+[test]
+esle|Sayıyı okunuşuyla eşleştir.|1900={ათას ცხრაასი};1800={ათას რვაასი};2000={ორი ათასი};1100={ათას ასი}||Bin, sonra yüz
+sirala|“On yıl sonra büyümüş olacağım.”|{ათი წლის შემდეგ დიდი ვიქნები.}|{წელი}|{წლის შემდეგ}
+dinle|{ძველად აქ ტყე იყო.}|Eskiden burada orman vardı.|Şimdi burada orman var.;Ormanda eski bir ev var.;Burası eski bir köy.|{ძველად} eskiden
+
+@ 2
+tablo: Olmak: idi, oldu, olacak|Kişi;idi;oldu|{მე};{ვიყავი};{გავხდი}|{შენ};{იყავი};{გახდი}|{ის};{იყო};{გახდა}|{ჩვენ};{ვიყავით};{გავხდით}|{თქვენ};{იყავით};{გახდით}|{ისინი};{იყვნენ};{გახდნენ}
+anlat: {გახდა} sıfatla da kullanılır: {ცნობილი გახდა} ünlü oldu, {მდიდარი გახდა} zengin oldu, {ავად გახდა} hastalandı.
+yanlis: {ნინომ მასწავლებელი გახდა.}|{ნინო მასწავლებელი გახდა.}|{გახდა} ile yapan ek almaz.
+yanlis: {ის ცნობილად გახდა.}|{ის ცნობილი გახდა.}|{გახდა} yanında sıfat yalın kalır.
+soz: მდიდარი = zengin
+soz: ღარიბი = yoksul
+soz: ავად გახდა = hastalandı
+soz: გახდნენ = oldular
+soz: გამოჩენილი = seçkin, ünlü
+soz: დაოჯახდა = evlendi, yuva kurdu
+soz: გაიზარდა = büyüdü
+orn: ლევანი სოფელში გაიზარდა და მუსიკოსი გახდა. = Levan köyde büyüdü ve müzisyen oldu.
+orn: ისინი მეგობრები გახდნენ. = Onlar arkadaş oldular.
+orn: ღარიბი ბიჭი დიდი მხატვარი გახდა. = Yoksul oğlan büyük bir ressam oldu.
+orn: გუშინ ავად გავხდი. = Dün hastalandım.
+kon: ნათია: სანდრო, ვინ გინდა გახდე? = Sandro, ne olmak istiyorsun?
+kon: სანდრო: პენსიონერი! = Emekli!
+kon: ნათია: პენსიონერი?! რატომ? = Emekli mi?! Neden?
+kon: სანდრო: ბაბუა დილით გვიან დგება, თევზაობს და ნაყინს ჭამს. = Dedem sabah geç kalkıyor, balık tutuyor, dondurma yiyor.
+kon: ნათია: მაგრამ ჯერ ორმოცი წელი იმუშავა! = Ama önce kırk yıl çalıştı!
+kon: სანდრო: მაშინ ... მოლარე ნაყინის მაღაზიაში! = O zaman ... dondurmacıda kasiyer!
+soz: თევზაობს = balık tutuyor
+soz: მოლარე = kasiyer
+[dene]
+sec|Boşluğa ne gelir? {ლუკა ექიმი ___.} (oldu)|{გახდა}|{გახდი};{გახდნენ};{გავხდი}|O: {გახდა}
+sec|Sandro neden emekli olmak istiyor?|Dedesinin yaşamını beğeniyor.|Çalışmak istiyor.;Balıkları seviyor.;Yorgun.|{ბაბუა ... თევზაობს}
+[test]
+sirala|“Onlar arkadaş oldular.”|{ისინი კარგი მეგობრები გახდნენ.}|{გახდა}|Çoğul: {გახდნენ}
+esle|Kişiyi biçimle eşleştir.|{მე}={გავხდი};{შენ}={გახდი};{ის}={გახდა};{ისინი}={გახდნენ}||Oldum, oldun, oldu, oldular
+sec|{ავად გახდა} ne demektir?|hastalandı|iyileşti;doktor oldu;büyüdü|{ავად} hasta
+
+@ 3
+tablo: Müzede sorular|Türkçe;Gürcüce|Bu ne zaman yapıldı?;{ეს როდის გაკეთდა?}|Kimin?;{ვისია?}|Neyden yapılmış?;{რისგან არის?}|Dokunulur mu?;{შეხება შეიძლება?}|Fotoğraf çekilir mi?;{სურათის გადაღება შეიძლება?}
+anlat: “-den yapılmış” için {-სგან} ya da {-ის}: {ოქროსგან არის გაკეთებული} altından yapılmış, {ოქროს ბეჭედი} altın yüzük.
+yanlis: {ეს გვირგვინი ოქროში არის.} (altından)|{ეს გვირგვინი ოქროსია.}|Madde “-in” biçimindedir.
+soz: ოქრო = altın (maden)
+soz: ვერცხლი = gümüş
+soz: გვირგვინი = taç
+soz: ხმალი = kılıç
+soz: ნამდვილი = gerçek, sahici
+soz: ასლი = kopya
+soz: დარბაზი = salon
+soz: შეხება = dokunma
+orn: ეს გვირგვინი ოქროსია. = Bu taç altındandır.
+orn: ნამდვილია თუ ასლია? = Gerçek mi, kopya mı?
+orn: შემდეგ დარბაზში ძველი ხმლებია. = Sonraki salonda eski kılıçlar var.
+orn: ეს კოლხური მონეტა ორი ათას ხუთასი წლისაა. = Bu Kolhis parası iki bin beş yüz yaşında.
+soz: მონეტა = madeni para
+kon: გიდი: ეს ხმალი რვაასი წლისაა. = Bu kılıç sekiz yüz yaşında.
+kon: საბა: შეიძლება ხელი მოვკიდო? = Tutabilir miyim?
+kon: გიდი: არა, რა თქმა უნდა! = Hayır, elbette!
+kon: საბა: და ეს? = Ya bu?
+kon: გიდი: არც ეს. = Bu da olmaz.
+kon: საბა: ამ მუზეუმში რისი შეხება შეიძლება? = Bu müzede neye dokunulabilir?
+kon: გიდი: ... კარის. გასასვლელი იქით არის! = ... Kapıya. Çıkış o yanda!
+soz: გასასვლელი = çıkış
+soz: არც ეს = bu da değil
+kultur: Tiflisʼteki Gürcistan Ulusal Müzesiʼnde Kolhis altınları sergilenir. İnce taneciklerle süslü küpeler, taçlar ve kolyeler iki bin yıldan daha eskidir. Yunan söylencesindeki “Altın Post” da Kolhisʼte, yani bugünkü Batı Gürcistanʼda geçer!
+[dene]
+sec|Rehbere göre neye dokunulabilir?|kapıya|kılıca;taca;paralara|{კარის. გასასვლელი იქით არის!}
+sec|“Altın Post” söylencesi nerede geçer?|Kolhisʼte|Tiflisʼte;Kahetiʼde;Svanetiʼde|Bugünkü Batı Gürcistan
+[test]
+esle|Maddeyi eşyayla eşleştir.|{ოქრო}={ბეჭედი};{ხე}={მაგიდა};{მინა}={ფანჯარა};{ქაღალდი}={წიგნი}||Neden yapılmış?
+sirala|“Bu taç altındandır.”|{ეს ლამაზი გვირგვინი ოქროსია.}|{ვერცხლის}|Madde: {ოქროსი}
+dinle|{ნამდვილია თუ ასლია?}|Gerçek mi, kopya mı?|Yeni mi, eski mi?;Altın mı, gümüş mü?;Pahalı mı, ucuz mu?|{ასლი} kopya
+
+@ 4
+tablo: Tamarʼın zamanı|Kim? Ne?;Bilgi|{თამარი};1184–1213 hüküm sürdü|{გიორგი მესამე};babası|{შოთა რუსთაველი};dönemin büyük şairi|{ვარძია};kayaya oyulmuş manastır|{ვეფხისტყაოსანი};Rustaveliʼnin destanı
+anlat: “Yapıldı, yazıldı” derken yapanı söylemeyebilirsin: {აშენდა} yapıldı, {დაიწერა} yazıldı, {გაიხსნა} açıldı. Yapanı söylersen fiil değişir: {რუსთაველმა დაწერა} Rustaveli yazdı.
+yanlis: {წიგნი რუსთაველმა დაიწერა.}|{წიგნი რუსთაველმა დაწერა.}|Yapan söylenince {დაწერა}
+oku: ვარძია: ქალაქი კლდეში = Vardzia: kayadaki şehir
+oku: ვარძია საქართველოს სამხრეთშია, მდინარე მტკვართან. = Vardzia Gürcistanʼın güneyinde, Mtkvari Nehriʼnin kıyısındadır.
+oku: ის ნამდვილი ქალაქია, რომელიც კლდეში გამოკვეთეს. = Kayaya oyulmuş gerçek bir şehirdir.
+oku: იქ ასობით ოთახი, გვირაბი და ერთი ლამაზი ეკლესია იყო. = Orada yüzlerce oda, tünel ve güzel bir kilise vardı.
+oku: მშენებლობა თამარის მამამ დაიწყო, თამარმა კი გააგრძელა. = Yapımını Tamarʼın babası başlattı, Tamar sürdürdü.
+oku: მეცამეტე საუკუნეში მიწისძვრამ კლდის ნაწილი დაანგრია. = On üçüncü yüzyılda bir deprem kayanın bir bölümünü yıktı.
+oku: ამიტომ დღეს ოთახები გარედან ჩანს, თითქოს კლდეს ათასი თვალი აქვს! = Bu yüzden bugün odalar dışarıdan görünür; sanki kayanın bin gözü vardır!
+soz: სამხრეთი = güney
+soz: გვირაბი = tünel
+soz: გამოკვეთეს = oydular
+soz: მშენებლობა = yapım, inşaat
+soz: გააგრძელა = sürdürdü
+soz: მიწისძვრა = deprem
+soz: დაანგრია = yıktı
+orn: ეს ხიდი მეთორმეტე საუკუნეში აშენდა. = Bu köprü on ikinci yüzyılda yapıldı.
+orn: მუზეუმი გუშინ გაიხსნა. = Müze dün açıldı.
+soz: გაიხსნა = açıldı
+[dene]
+sec|Vardziaʼnın odaları neden dışarıdan görünüyor?|Deprem kayanın önünü yıktı.|Pencereleri çok büyük.;Hiç duvar yapılmadı.;Turistler için açıldı.|{მიწისძვრამ კლდის ნაწილი დაანგრია}
+sec|“Köprü yapıldı.” hangisidir?|{ხიდი აშენდა.}|{ხიდი ააშენა.};{ხიდმა აშენდა.};{ხიდს აშენდა.}|Yapan söylenmiyor: {აშენდა}
+[test]
+sirala|“Müze dün açıldı.”|{ახალი მუზეუმი გუშინ გაიხსნა.}|{გახსნა}|Yapan yok: {გაიხსნა}
+esle|Yapan yok, yapan var|{დაიწერა}={დაწერა};{აშენდა}={ააშენა};{გაიხსნა}={გახსნა};{დაიხატა}={დახატა}||Yazıldı – yazdı
+sec|Vardziaʼnın yapımını kim başlattı?|Tamarʼın babası|Tamar;Rustaveli;Vahtang|{თამარის მამამ დაიწყო}
+
+@ 5
+tablo: Söyleşi soruları|Soru;Türkçe|{სად და როდის დაიბადე?};Nerede, ne zaman doğdun?|{ბავშვობაში რა გიყვარდა?};Çocukken neyi severdin?|{პირველად სად მუშაობდი?};İlk nerede çalıştın?|{ყველაზე ბედნიერი დღე?};En mutlu gün?|{რას მირჩევ?};Bana ne öğüt verirsin?
+anlat: Yaşam öyküsünde bağlayan sözler: {ჯერ} önce, {შემდეგ} sonra, {იმ დროს} o zamanlar, {საბოლოოდ} sonunda, {დღემდე} bugüne kadar.
+yanlis: {ბავშვობაში მიყვარს თოჯინები.}|{ბავშვობაში მიყვარდა თოჯინები.}|Geçmişte süren duygu: {მიყვარდა}
+oku: ნოდარი მეფუნთუშის ოჯახში დაიბადა. ბავშვობაში პური არ უყვარდა! = Nodar bir fırıncı ailesinde doğdu. Çocukken ekmeği sevmezdi!
+oku: მას უნდოდა, რომ მეზღვაური გამხდარიყო. = Denizci olmak istiyordu.
+oku: თვრამეტი წლის ასაკში გემზე დაიწყო მუშაობა, სამზარეულოში. = On sekiz yaşında bir gemide çalışmaya başladı, mutfakta.
+oku: იქ ყოველდღე ... პურს აცხობდა. = Orada her gün ... ekmek pişiriyordu.
+oku: ხუთი წლის შემდეგ სახლში დაბრუნდა და საცხობი გახსნა. = Beş yıl sonra eve döndü ve bir fırın açtı.
+oku: მის საცხობს „გემი“ ჰქვია. კედელზე დიდი ღუზა ჰკიდია. = Fırınının adı “Gemi”. Duvarında kocaman bir çıpa asılı.
+soz: მეზღვაური = denizci
+soz: გამხდარიყო = olsun (istek, geçmiş)
+soz: ასაკში = yaşında
+soz: დაბრუნდა = geri döndü
+soz: ღუზა = çıpa|foto/2693
+soz: ჰკიდია = asılı duruyor
+soz: ბავშვობა = çocukluk
+orn: ბავშვობაში ძალიან მორცხვი ვიყავი. = Çocukken çok utangaçtım.
+orn: ოცი წლის ასაკში თბილისში გადავიდა. = Yirmi yaşında Tiflisʼe taşındı.
+soz: გადავიდა = taşındı; karşıya geçti
+[dene]
+sec|Nodar gemide ne iş yaptı?|ekmek pişirdi|dümen tuttu;balık tuttu;yelken açtı|{პურს აცხობდა}
+sec|“Çocukken” hangisidir?|{ბავშვობაში}|{ბავშვთან};{ბავშვების};{ბავშვივით}|{ბავშვობა} çocukluk
+[test]
+sirala|“Çocukken çok utangaçtım.”|{ბავშვობაში ძალიან მორცხვი ვიყავი.}|{ვარ}|Geçmiş: {ვიყავი}
+sec|Fırının adı neden “Gemi”?|Nodar eskiden gemide çalıştı.|Deniz kıyısında.;Gemi biçiminde.;Gemicilere ekmek satıyor.|{გემზე დაიწყო მუშაობა}
+dinle|{ხუთი წლის შემდეგ სახლში დაბრუნდა.}|Beş yıl sonra eve döndü.|Beş yıl önce evden çıktı.;Beş yaşında ev değiştirdi.;Beş yıldır evde.|{დაბრუნდა} geri döndü
+
+@ 6
+tablo: Gördüm mü, duydum mu?|Kaynak;Söz|gözüyle görmüş;{ჩემი თვალით ვნახე}|birinden duymuş;{გავიგე, რომ ...}|kitapta okumuş;{წიგნში წავიკითხე}|emin değil;{ამბობენ, რომ ...}|söylence;{ლეგენდის მიხედვით}
+anlat: Gürcücede duyulan bilgi için sona küçük bir {-ო} de eklenebilir: {მოდისო} “geliyormuş (öyle diyor)”. Türkçedeki “-miş” ekine benzer: Sözü başkasından aktardığını gösterir!
+yanlis: {ამბობენ, რომ მე ვნახე.} (kendi gördüğün)|{ჩემი თვალით ვნახე.}|Kendi gördüğün için {ვნახე} yeter.
+soz: გავიგე = duydum, öğrendim
+soz: მოდისო = geliyormuş (öyle diyor)
+soz: მოწმე = tanık
+soz: ბრძოლა = savaş, çarpışma
+soz: გაიმარჯვა = kazandı
+soz: ჯარი = ordu
+soz: მშვიდობიანი = barış içinde, barışçıl
+orn: დედამ თქვა, ბებია მოდისო. = Annem, ninem geliyormuş dedi.
+orn: ამბობენ, რომ აქ ოდესღაც ზღვა იყო. = Derler ki burada bir zamanlar deniz varmış.
+orn: წიგნში წავიკითხე, რომ მეფე ღამით წერდა. = Kitapta kralın geceleri yazdığını okudum.
+orn: ეს ჩემი თვალით ვნახე! = Bunu kendi gözümle gördüm!
+soz: ოდესღაც = bir zamanlar
+kon: მემატიანე: რა მოხდა ბრძოლაში? = Savaşta ne oldu?
+kon: ჯარისკაცი: ჩვენ გავიმარჯვეთ! მტერი ათასი კაცი იყო! = Biz kazandık! Düşman bin kişiydi!
+kon: მემატიანე: შენ ნახე? = Sen gördün mü?
+kon: ჯარისკაცი: არა, ძმამ მითხრა. მან თქვა: ხუთასი. = Hayır, kardeşim söyledi. O beş yüz dedi.
+kon: მემატიანე: და ძმამ ნახა? = Peki kardeşin gördü mü?
+kon: ჯარისკაცი: მას მეზობელმა უთხრა. მან თქვა: ასი. = Ona komşu söyledi. O yüz dedi.
+kon: მემატიანე: ვწერ: „ბევრი იყვნენ, ამბობენ“. = Şöyle yazıyorum: “Çoktular, öyle derler.”
+soz: ჯარისკაცი = asker
+soz: მტერი = düşman
+[dene]
+sec|Tarih yazıcısı sayıyı neden yazmıyor?|Kimse görmemiş, herkes duymuş.|Saymayı bilmiyor.;Mürekkebi bitmiş.;Asker izin vermiyor.|{ძმამ მითხრა ... მეზობელმა უთხრა}
+sec|{მოდისო} neyi anlatır?|başkasından aktarmayı|soruyu;yasağı;geleceği|Türkçedeki “-miş” gibi
+[test]
+sirala|“Bunu kendi gözümle gördüm!”|{ეს ჩემი თვალით ვნახე!}|{თვალში}|“Gözümle”: {-ით}
+esle|Sözü güvenilirliğiyle eşleştir.|{ვნახე}=kendi gözüyle;{მითხრეს}=duymuş;{წავიკითხე}=okumuş;{ლეგენდის მიხედვით}=söylence||Kaynağı sor!
+dinle|{ამბობენ, რომ აქ ზღვა იყო.}|Derler ki burada deniz varmış.|Burada deniz görünüyor.;Denize gidelim, diyorlar.;Deniz buraya uzak.|{ამბობენ} derler
+
+@ 7|Konuşma|Zaman makinesi
+anlat: Saba bir oyun buldu: Zaman makinesi! Geçmişten biri geliyor ve sorular soruyor. Dinle, sonra siz oynayın.
+kon: საბა: გამარჯობა! ვინ ბრძანდებით? = Merhaba! Kimsiniz?
+kon: ელენე: მე მეთორმეტე საუკუნიდან მოვედი. ეს რა შუქია? = Ben on ikinci yüzyıldan geldim. Bu ne ışığı?
+kon: საბა: ეს ნათურაა. ღილაკს დააჭირე და აინთება. = O ampul. Düğmeye basarsın, yanar.
+kon: ელენე: ცეცხლის გარეშე?! და ეს პატარა შავი ქვა? = Ateş olmadan mı?! Ya bu küçük kara taş?
+kon: საბა: ტელეფონია. ამით შორს მყოფ ადამიანს ველაპარაკებით. = Telefon. Bununla uzaktaki biriyle konuşuruz.
+kon: ელენე: მშვენიერია! და შენ ვის ელაპარაკები? = Harika! Peki sen kiminle konuşuyorsun?
+kon: საბა: არავის. კატების ვიდეოებს ვუყურებ. = Hiç kimseyle. Kedi videoları izliyorum.
+kon: ელენე: რვაასი წელი ... კატებისთვის?! = Sekiz yüz yıl ... kediler için mi?!
+soz: ნათურა = ampul|foto/1f4a1
+soz: აინთება = yanar (ışık)
+soz: გარეშე = -siz, olmadan
+soz: ველაპარაკები = onunla konuşuyorum
+soz: მშვენიერი = harika, çok güzel
+soz: ვიდეო = video
+soz: გამოგონება = buluş, icat
+tablo: Eskiden ve şimdi|Eskiden;Şimdi|{სანთელი};{ნათურა}|{ცხენი};{მანქანა}|{წერილი};{ელფოსტა}|{კალამი};{კლავიატურა}|{ჭა};{ონკანი}
+soz: ონკანი = musluk
+soz: ჭა = kuyu
+yanlis: {ძველად ცხენებით დადიან.}|{ძველად ცხენებით დადიოდნენ.}|Eskiden süren iş: {-ოდნენ}
+orn: ძველად წყალი ჭიდან მოჰქონდათ. = Eskiden suyu kuyudan getirirlerdi.
+orn: რომელი გამოგონებაა ყველაზე მნიშვნელოვანი? = En önemli buluş hangisi?
+anlat: Konuşma görevi: Biriniz geçmişten (ya da gelecekten!) gelsin. Beş eşyayı sorsun; öteki her birini tek cümleyle anlatsın.
+[dene]
+sec|Saba telefonla ne yapıyor?|kedi videoları izliyor|annesiyle konuşuyor;mektup yazıyor;müzik dinliyor|{კატების ვიდეოებს ვუყურებ}
+sec|{ცეცხლის გარეშე} ne demektir?|ateş olmadan|ateşle;ateşin yanında;ateşten sonra|{გარეშე} -siz
+dinle|{ძველად წყალი ჭიდან მოჰქონდათ.}|Eskiden suyu kuyudan getirirlerdi.|Kuyuda artık su yok.;Su musluktan gelir.;Kuyu çok derindi.|{ჭა} kuyu
+sirala|“Eskiden atlarla dolaşırlardı.”|{ძველად ცხენებით დადიოდნენ.}|{დადიან}|Eskiden: {-ოდნენ}
+yaz|“Telefon” sözcüğünü Gürcüce yaz.|{ტელეფონი}||{ტე-ლე-ფო-ნი}
+[test]
+sec|Elene hangi yüzyıldan “geldi”?|on ikinci|yirminci;yirmi ikinci;ikinci|{მეთორმეტე საუკუნიდან}
+esle|Eskiyi yeniyle eşleştir.|{სანთელი}={ნათურა};{ცხენი}={მანქანა};{წერილი}={ელფოსტა};{ჭა}={ონკანი}||Zaman makinesi
+dinle|{ეს რა შუქია?}|Bu ne ışığı?|Bu ne sesi?;Işığı kim yaktı?;Işık nerede?|{შუქი} ışık
+sirala|“En önemli buluş hangisi?”|{რომელი გამოგონებაა ყველაზე მნიშვნელოვანი?}|{ვინ}|{გამოგონება} buluş
+yaz|“Işık” sözcüğünü Gürcüce yaz.|{შუქი}||{შუ-ქი}
+sec|Elene sonunda neye şaşıyor?|telefonun kediler için kullanılmasına|ampulün parlaklığına;arabanın hızına;evin büyüklüğüne|{კატებისთვის?!}
+sec|Boşluğa ne gelir? {შაქრ___ გარეშე ჩაი}|{ის}|{ით};{ში};{ად}|{-ის გარეშე}: -siz
+sec|“Eskiden” hangisidir?|{ძველად}|{მალე};{ზეგ};{ახლა}|{ძველი} eski
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özeti oku. Sonra kendi yaşamının beş önemli yılını yaz ve her biri için bir Gürcüce cümle kur.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Yıl;{... წელს, ... წლის წინ}|Oldu;{ცნობილი გახდა}|Yapıldı;{აშენდა, დაიწერა}|Çocukken;{ბავშვობაში}|Aktarma;{ამბობენ, რომ ...}|Maddeden;{ოქროსია}
+anlat: Türkçe “-di” ile “-miş” ayrımını Gürcüceye çevirirken kaynağı ekle: “Kral burada kalmış” → {ამბობენ, რომ მეფე აქ ცხოვრობდა}. Yalnız {ცხოვრობდა} dersen kesin bilgi vermiş olursun.
+orn: ისტორია მასწავლებელია, რომელსაც ბევრი მოსწავლე არ უსმენს. = Tarih, birçok öğrencinin dinlemediği bir öğretmendir.
+orn: ეს წიგნი ხუთასი წლის წინ დაიწერა. = Bu kitap beş yüz yıl önce yazıldı.
+orn: დიდი ადამიანებიც ოდესღაც ბავშვები იყვნენ. = Büyük insanlar da bir zamanlar çocuktu.
+kultur: Davit Ağmaşenebeli, yani “Kurucu Davit”, 1089ʼdan 1125ʼe kadar hüküm sürdü ve ülkeyi birleştirdi. Kutaisi yakınındaki Gelati Manastırıʼnı ve oradaki akademiyi kurdu. Mezarının, herkes üzerinden geçsin diye kapının altında olduğu anlatılır.
+oku: ქვა, რომელიც ლაპარაკობს = Konuşan taş
+oku: გურამმა ბაღში მიწა თხარა და ძველი ქვა იპოვა. = Guram bahçede toprağı kazdı ve eski bir taş buldu.
+oku: ქვაზე ასოები იყო. გურამმა გაიფიქრა: „ოქრო მალეა!“ = Taşın üstünde harfler vardı. Guram “Altın yakın!” diye düşündü.
+oku: მუზეუმიდან მეცნიერი მოვიდა და დიდხანს კითხულობდა. = Müzeden bir bilim insanı geldi ve uzun uzun okudu.
+oku: „რა წერია?“ – იკითხა გურამმა. „ეს სამასი წლისაა“, თქვა მეცნიერმა. = “Ne yazıyor?” diye sordu Guram. “Bu üç yüz yaşında” dedi bilim insanı.
+oku: „აქ წერია: ნუ თხრი! აქ ხეს დავრგავ“. = “Burada şöyle yazıyor: Kazma! Buraya ağaç dikeceğim.”
+oku: გურამმა ქვა უკან დადო და იქ ვაშლის ხე დარგო. = Guram taşı geri koydu ve oraya bir elma ağacı dikti.
+oku: სამასი წლის დაგვიანებით! = Üç yüz yıl gecikmeyle!
+soz: თხარა = kazdı
+soz: გაიფიქრა = içinden düşündü
+soz: დიდხანს = uzun süre
+soz: დავრგავ = dikeceğim (bitki)
+soz: დარგო = dikti
+soz: დაგვიანება = gecikme
+yanlis: {გურამი ქვა იპოვა.}|{გურამმა ქვა იპოვა.}|Kısa geçmişte yapan {-მა} alır.
+anlat: Yazma görevi: Toprağın altından bir eşya çıkar (taş, kutu, anahtar ...). Kimindi, ne zaman saklandı, üstünde ne yazıyor? Altı cümle yaz.
+[dene]
+sec|Taşın üstünde ne yazıyordu?|Buraya ağaç dikileceği|Altının yeri;Kralın adı;Bir şiir|{აქ ხეს დავრგავ}
+sec|“Beş yüz yıl önce yazıldı.” hangisidir?|{ხუთასი წლის წინ დაიწერა.}|{ხუთასი წლის შემდეგ დაიწერა.};{ხუთას წელს დაწერა.};{ხუთასი წელი დაიწერება.}|{წლის წინ} önce
+sirala|“Büyük insanlar da bir zamanlar çocuktu.”|{დიდი ადამიანებიც ოდესღაც ბავშვები იყვნენ.}|{არიან}|Geçmiş: {იყვნენ}
+yaz|“Kral” sözcüğünü Gürcüce yaz.|{მეფე}||{მე-ფე}
+dinle|{ამბობენ, რომ ეს ხე სამასი წლისაა.}|Bu ağacın üç yüz yaşında olduğunu söylerler.|Bu ağaç üç yaşında.;Üç yüz ağaç diktiler.;Bu ağaç üç yıl önce kurudu.|{სამასი} üç yüz
+[test]
+sec|Guram sonunda ne yaptı?|elma ağacı dikti|altın buldu;taşı sattı;müzeye gitti|{ვაშლის ხე დარგო}
+sirala|“Bu ev yüz yıl önce yapıldı.”|{ეს სახლი ასი წლის წინ აშენდა.}|{ააშენა}|Yapan yok: {აშენდა}
+dinle|{ის ცნობილი მწერალი გახდა.}|Ünlü bir yazar oldu.|Ünlü bir yazarla tanıştı.;O, yazar değildi.;Yazmayı bıraktı.|{გახდა} oldu
+sec|Boşluğa ne gelir? {ლევან___ სიმღერა დაწერა.}|{მა}|{ი};{ს};{ის}|Yapan {-მა} alır.
+yaz|“Tarih” (geçmişin bilimi) sözcüğünü Gürcüce yaz.|{ისტორია}||{ის-ტო-რი-ა}
+sec|“Kurucu” diye anılan kral kimdir?|Davit|Vahtang;Giorgi;Luka|{აღმაშენებელი} kurucu
+esle|Fiili karşıtıyla eşleştir.|{ააშენა}={დაანგრია};{დაიბადა}={გარდაიცვალა};{დაიწყო}={დაამთავრა};{იპოვა}={დაკარგა}||Tarihin karşıt fiilleri
+sec|{ოდესღაც} ne demektir?|bir zamanlar|hiçbir zaman;her zaman;yarın|Masallarda da görülür.
+
+@@
+sec|Boşluğa ne gelir? {ათი წლ___ წინ აქ ვცხოვრობდი.}|{ის}|{ი};{ში};{ით}|{წლის წინ}
+dinle|{ეს ტაძარი მეთორმეტე საუკუნეში აშენდა.}|Bu tapınak on ikinci yüzyılda yapıldı.|Bu tapınak on iki yıl önce yapıldı.;Bu tapınağı iki kral yaptı.;Bu tapınak artık yok.|{მეთორმეტე} on ikinci
+sirala|“Levan ünlü bir müzisyen oldu.”|{ლევანი ცნობილი მუსიკოსი გახდა.}|{ლევანმა}|{გახდა} ile yapan ek almaz.
+sec|{ამბობენ, რომ ...} ne zaman kullanılır?|duyduğunu aktarırken|kendi gördüğünü anlatırken;soru sorarken;emir verirken|{ამბობენ} derler
+yaz|“Yüzyıl” sözcüğünü Gürcüce yaz.|{საუკუნე}||{სა-უ-კუ-ნე}

@@ -1,0 +1,274 @@
+@ 1
+tablo: Duygu ve küçük sözcüğü|Duygu;Edat;Örnek|{worried};{about};{worried about the exam}|{proud};{of};{proud of you}|{angry};{with};{angry with me}|{good};{at};{good at hiding fear}|{tired};{of};{tired of waiting}|{interested};{in};{interested in space}
+anlat: Duygunun derecesini değiştir: {a bit} biraz, {quite} oldukça, {really} gerçekten, {extremely} son derece: {I'm a bit nervous. I'm really proud.}
+yanlis: {I'm angry to my brother.}|{I'm angry with my brother.}|Kişiye kızmak: {angry with}
+yanlis: {I'm interested to music.}|{I'm interested in music.}|{interested in}
+soz: interested in = -e ilgi duyan
+soz: tired of = -den bıkmış
+soz: afraid of = -den korkan
+soz: upset = üzgün, keyfi kaçmış
+soz: relaxed = rahat, gevşemiş
+soz: cheerful = neşeli
+soz: feeling = duygu
+soz: quite = oldukça
+orn: I'm tired of this rain! = Bu yağmurdan bıktım!
+orn: Are you interested in dinosaurs? = Dinozorlara ilgi duyuyor musun?
+orn: He was upset because nobody called him. = Kimse aramadığı için keyfi kaçmıştı.
+orn: I always feel relaxed near the sea. = Denizin yanında kendimi hep rahat hissederim.
+kon: Mum: How was your first day, Yuki? = İlk günün nasıldı, Yuki?
+kon: Yuki: I was quite nervous in the morning. = Sabah oldukça gergindim.
+kon: Mum: And then? = Sonra?
+kon: Yuki: Then I was surprised. The teacher forgot HIS name! = Sonra şaşırdım. Öğretmen KENDİ adını unuttu!
+kon: Mum: His own name? = Kendi adını mı?
+kon: Yuki: Yes. It was his first day too! = Evet. Onun da ilk günüymüş!
+[dene]
+sec|{She's really proud ___ her son.}|{of}|{with};{about};{at}|{proud of}
+sec|Öğretmen neden adını unuttu?|O da gergindi.|Çok yaşlıydı.;Şaka yapıyordu.;Yukiʼye kızmıştı.|{It was his first day too!}
+[test]
+esle|Duyguyu edatıyla eşleştir.|{worried}={about};{afraid}={of};{interested}={in};{angry}={with}||Küçük sözcükler önemlidir.
+sirala|“Bu yağmurdan bıktım!”|{I'm tired of this rain!}|{about}|{tired of}
+dinle|{Are you interested in music?}|Müziğe ilgi duyuyor musun?|Müzik çalıyor mu?;Müzikten bıktın mı?;Bu müzik ilginç mi?|{Interested in}
+
+@ 2
+tablo: Ben mi, o mu?|Sen ({-ed});Şey ({-ing})|{I'm tired.};{The walk was tiring.}|{I'm confused.};{This map is confusing.}|{I'm amazed.};{The view is amazing.}|{I'm annoyed.};{That noise is annoying.}|{I'm relaxed.};{This bath is relaxing.}
+anlat: Kişi de duygu uyandırabilir: {He's a very interesting man.} İlginç bir adam (dinlemek hoş). {He's interested.} İlgileniyor.
+yanlis: {I'm very interesting in history.}|{I'm very interested in history.}|Duyan sensin: {-ed}
+yanlis: {The noise was annoyed.}|{The noise was annoying.}|Şey: {-ing}
+soz: confusing = kafa karıştırıcı
+soz: annoying = sinir bozucu
+soz: amazing = harika, şaşırtıcı
+soz: relaxing = dinlendirici
+soz: tiring = yorucu
+soz: map = harita|foto/1f5fa
+soz: noise = gürültü
+orn: This map is really confusing. = Bu harita gerçekten kafa karıştırıcı.
+orn: I was amazed when I saw the stars. = Yıldızları görünce hayran kaldım.
+orn: Stop that annoying noise, please! = Şu sinir bozucu gürültüyü kes lütfen!
+orn: A long bath is so relaxing. = Uzun bir banyo çok dinlendirici.
+kon: Leo: This instruction book is confusing. = Bu yönerge kitabı kafa karıştırıcı.
+kon: Mia: No, YOU are confused. The book is upside down. = Hayır, kafası karışık olan SENSİN. Kitap ters duruyor.
+kon: Leo: Oh! Now it's quite interesting. = Aa! Şimdi oldukça ilginç.
+kon: Mia: What does it say? = Ne yazıyor?
+kon: Leo: "Do not build this chair alone. Ask your sister." = “Bu sandalyeyi tek başına kurma. Kız kardeşine sor.”
+kon: Mia: It doesn't say that! = Öyle yazmıyor!
+kon: Leo: It's very small. You can't see it. = Çok küçük yazmış. Göremezsin.
+soz: upside down = ters, baş aşağı
+soz: alone = yalnız başına
+[dene]
+sec|{The film was ___. We slept.}|{boring}|{bored};{bores};{to bore}|Film duyguyu uyandırır: {-ing}
+sec|Leo neden yönergeyi anlamıyor?|Kitabı ters tutuyor.|Dili farklı.;Gözlüğü yok.;Sayfası yırtık.|{The book is upside down.}
+[test]
+esle|Kişiyi ve şeyi eşleştir.|{tired}={tiring};{amazed}={amazing};{bored}={boring};{annoyed}={annoying}||{-ed} ben, {-ing} o
+sirala|“Bu harita gerçekten kafa karıştırıcı.”|{This map is really confusing.}|{confused}|Şey: {-ing}
+sec|“Tarihe ilgi duyuyorum.” hangisidir?|{I'm interested in history.}|{I'm interesting in history.};{History is interested.};{I'm interested to history.}|Duyan: {-ed} + {in}
+
+@ 3
+tablo: {make} ile iki kalıp|Kalıp;Örnek|{make} + kişi + sıfat;{You make me happy.}|{make} + kişi + fiil;{You make me laugh.}
+anlat: {Make} zorlamayı da anlatır: {Mum made me tidy my room.} Annem odamı toplattı. İzin için {let}: {Mum let me stay up late.} Annem geç yatmama izin verdi.
+yanlis: {It makes me to cry.}|{It makes me cry.}|Arada {to} yok
+yanlis: {Music makes me happily.}|{Music makes me happy.}|Sıfat gelir: {happy}
+soz: let – let = izin vermek – izin verdi
+soz: stay up late = geç yatmak
+soz: smile = gülümsemek
+soz: hungry = aç
+soz: sleepy = uykulu
+soz: joke = şaka, fıkra
+soz: onion = soğan|foto/1f9c5
+orn: Onions make me cry. = Soğan beni ağlatır.
+orn: Her jokes always make us smile. = Onun şakaları bizi hep gülümsetir.
+orn: My parents let me have a cat. = Annemle babam kedi beslememe izin verdi.
+orn: This smell makes me hungry. = Bu koku beni acıktırıyor.
+kon: Grandad: What are you listening to? = Ne dinliyorsun?
+kon: Lily: Rain music. It makes me sleepy. = Yağmur müziği. Uykumu getiriyor.
+kon: Grandad: In my day we didn't have rain music. = Benim zamanımda yağmur müziği yoktu.
+kon: Lily: What did you have? = Neyiniz vardı?
+kon: Grandad: Rain. And a hole in the roof! = Yağmur. Bir de çatıda bir delik!
+kon: Lily: Did that make you sleepy? = O da uykunuzu getirir miydi?
+kon: Grandad: No, it made me wet! = Hayır, beni ıslatırdı!
+soz: roof = çatı
+soz: wet = ıslak
+[dene]
+sec|{This song makes me ___.}|{dance}|{to dance};{dancing};{danced}|{make} + kişi + yalın fiil
+sec|“Annem geç yatmama izin verdi.” hangisidir?|{Mum let me stay up late.}|{Mum made me to stay up late.};{Mum lets me stayed up late.};{Mum let me to stay up late.}|{let} + kişi + fiil
+[test]
+sirala|“Soğan beni hep ağlatır.”|{Onions always make me cry.}|{to}|{make me cry}
+esle|Nedeni sonuçla eşleştir.|{onions}={make me cry};{jokes}={make me laugh};{long walks}={make me tired};{thunder}={makes me afraid}||{Thunder} gök gürültüsü
+dinle|{You make me smile.}|Beni gülümsetiyorsun.|Bana gülüyorsun.;Gülüşün güzel.;Bana gülümsedin mi?|{Smile} gülümsemek
+
+@ 4
+tablo: Ne zaman ne denir?|Durum;Söz|küçük kaza;{Oops, sorry!}|ciddi hata;{I'm really sorry. It was my fault.}|sözünü keserken;{Sorry to interrupt.}|kötü haber duyunca;{I'm sorry to hear that.}|özrü kabul;{Don't worry about it.}
+anlat: İngilizler {sorry} sözcüğünü çok kullanır: Yol isterken, soru sorarken, hatta ayağına sen bassan bile! Çoğunda özür değil, nezaket vardır.
+yanlis: {I'm sorry for be late.}|{I'm sorry for being late.}|{for} + {-ing}; ya da {I'm sorry I'm late.}
+yanlis: {I'm sorry about your cat!} (başarı duyunca)|{Congratulations!}|{Sorry} kötü haberde
+soz: apologise = özür dilemek
+soz: interrupt = sözünü kesmek
+soz: forgive – forgave = affetmek – affetti
+soz: make up = barışmak
+soz: argue = tartışmak
+soz: hug = sarılmak; kucaklama
+soz: on purpose = bilerek
+orn: I didn't do it on purpose. = Bilerek yapmadım.
+orn: We argued yesterday, but we've made up. = Dün tartıştık ama barıştık.
+orn: Please forgive me! = Lütfen affet beni!
+orn: Do you want a hug? = Sarılmak ister misin?
+kon: Emma: You didn't come to my party. I was really upset. = Partime gelmedin. Çok üzüldüm.
+kon: Tom: I'm so sorry. I came on Saturday ... = Çok özür dilerim. Cumartesi geldim ...
+kon: Emma: It was on Friday! = Cumaydı!
+kon: Tom: I know that now. Your dad gave me some cake and we washed the car together. = Artık biliyorum. Baban bana kek verdi, birlikte arabayı yıkadık.
+kon: Emma: So THAT'S why he likes you! = Demek seni BU YÜZDEN seviyor!
+kon: Tom: Can you forgive me? = Beni affeder misin?
+kon: Emma: OK. But next year I'll write the date on your hand. = Peki. Ama gelecek yıl tarihi eline yazacağım.
+[dene]
+sec|Kötü haber duyan ne der?|{I'm sorry to hear that.}|{Congratulations!};{Well done!};{Never mind you!}|Üzüldüm anlamında
+sec|Tom neden partiyi kaçırdı?|Yanlış gün geldi.|Hastaydı.;Araba bozuldu.;Davet edilmedi.|{I came on Saturday ... It was on Friday!}
+[test]
+sirala|“Bilerek yapmadım.”|{I didn't do it on purpose.}|{did}|{on purpose} bilerek
+esle|Sözü eşleştir.|{argue}=tartışmak;{make up}=barışmak;{forgive}=affetmek;{apologise}=özür dilemek||Küslükten barışmaya
+dinle|{Sorry to interrupt.}|Sözünüzü kestiğim için özür dilerim.|Özür dilerim, geç kaldım.;Üzgünüm, bilmiyorum.;Rahatsız olmayın.|{Interrupt} sözünü kesmek
+
+@ 5
+tablo: Söyleme, göster!|Söylemek;Göstermek|{I was nervous.};{My hands were shaking.}|{She was angry.};{She closed the door loudly.}|{He was happy.};{He sang all the way home.}|{I was bored.};{I counted the windows twice.}
+anlat: Mektuba yanıt verirken önce okuduğunu göster ({Thanks for your letter!}), sonra duyguna ortak ol ({I'm so glad you've found a friend}), en sonda soru sor.
+oku: Dear Lily, thank you for your letter. I read it three times. = Sevgili Lily, mektubun için teşekkürler. Üç kez okudum.
+oku: I'm so glad you've met Bea. I love her already! = Beaʼyla tanışmana çok sevindim. Onu şimdiden sevdim!
+oku: Here everything is the same, but your chair is empty. = Burada her şey aynı ama sandalyen boş.
+oku: On Monday I put my bag on it. On Tuesday I put my coat on it. = Pazartesi üstüne çantamı koydum. Salı günü paltomu.
+oku: On Wednesday the teacher said, "Hana, who is sitting there?" I said, "Lily's holiday." = Çarşamba öğretmen “Hana, orada kim oturuyor?” dedi. “Lilyʼnin tatili” dedim.
+oku: Everybody laughed, but my throat felt funny. = Herkes güldü ama benim boğazım düğümlendi.
+oku: Come and visit soon, and bring Bea. She can sit on the coat! Love, Hana = Yakında ziyarete gel, Beaʼyı da getir. Paltonun üstüne oturabilir! Sevgiler, Hana
+soz: glad = memnun, sevinçli
+soz: shake – shook = titremek, sallamak – titredi
+soz: throat = boğaz
+soz: loudly = gürültüyle, yüksek sesle
+soz: empty = boş
+soz: visit = ziyaret etmek
+yanlis: {I'm glad for you came.}|{I'm glad you came.}|{glad} + cümle
+orn: I'm glad you're here. = Burada olmana sevindim.
+orn: My hands were shaking when I opened the letter. = Mektubu açarken ellerim titriyordu.
+[dene]
+sec|Hana gerçekte ne hissediyor?|Lilyʼyi özlüyor.|Beaʼyı kıskanıyor.;Öğretmene kızgın.;Canı sıkılıyor.|{your chair is empty}, {my throat felt funny}
+sec|Hangisi duyguyu “gösterir”?|{Her hands were shaking.}|{She was nervous.};{She was very nervous.};{She felt nervous.}|Beden konuşuyor
+[test]
+sirala|“Burada olmana çok sevindim.”|{I'm so glad you're here.}|{for}|{glad} + cümle
+sec|Hana sandalyeye önce ne koydu?|çantasını|paltosunu;kitabını;keki|{On Monday I put my bag on it.}
+dinle|{Come and visit soon!}|Yakında ziyarete gel!|Yakında döneceğim!;Beni ne zaman ziyaret ettin?;Ziyaret çok güzeldi!|{Visit} ziyaret etmek
+
+@ 6
+tablo: Benzetmeler|İngilizce;Türkçe|{as brave as a lion};aslan gibi cesur|{as light as a feather};tüy gibi hafif|{as white as snow};kar gibi beyaz|{as cold as ice};buz gibi soğuk|{to sleep like a log};kütük gibi uyumak
+anlat: Kalıplaşmış benzetmeler günlük dilde işe yarar ama şiirde yenisini bul! “Buz gibi” herkesin; “eski bir anahtar kadar soğuk” yalnız senin.
+yanlis: {He's as brave than a lion.}|{He's as brave as a lion.}|{as ... as}
+soz: feather = tüy
+soz: ice = buz|foto/1f9ca
+soz: log = kütük|foto/1fab5
+soz: lion = aslan|foto/1f981
+soz: hope = umut; ummak
+soz: seed = tohum
+soz: grow – grew = büyümek – büyüdü
+orn: I slept like a log last night. = Dün gece kütük gibi uyudum.
+orn: Her voice is as warm as fresh bread. = Sesi taze ekmek kadar sıcak.
+orn: The city at night is like a box of jewels. = Şehir geceleyin bir mücevher kutusu gibidir.
+orn: Hope is a very small seed. = Umut çok küçük bir tohumdur.
+soz: jewel = mücevher
+anlat: Bu ikinci küçük şiiri de ders için biz yazdık. İki benzetmeyi ve kafiyeyi bul:
+oku: My fear is like a tiny mouse, = Korkum minicik bir fare gibi,
+oku: It only runs when night is here. = Yalnız gece gelince koşar.
+oku: I turn the light on in the house = Evde ışığı yakarım
+oku: And see how small it is, my fear. = Ve ne kadar küçük olduğunu görürüm korkumun.
+soz: tiny = minicik
+soz: fear = korku
+soz: night = gece|foto/1f319
+[dene]
+sec|Şiirde korku neye benzetiliyor?|fareye|geceye;eve;ışığa|{like a tiny mouse}
+sec|“Kütük gibi uyumak” hangisidir?|{sleep like a log}|{sleep like a lion};{sleep as snow};{sleep like ice}|Çok derin uyumak
+[test]
+esle|Benzetmeyi tamamla.|{as brave as}={a lion};{as white as}={snow};{as cold as}={ice};{as light as}={a feather}||Kalıp benzetmeler
+sec|Şiirde hangi iki sözcük kafiyelidir?|{mouse – house}|{mouse – night};{runs – fear};{light – small}|{here – fear} de kafiyeli
+sirala|“Dün gece kütük gibi uyudum.”|{I slept like a log last night.}|{sleep}|{sleep – slept}
+
+@ 7|Dinleme|Duygu dedektifi
+anlat: Oyuncu Sofia çocuklara ses tonunu öğretiyor: Aynı cümle, dört duygu. Dinle, sonra sen dene.
+kon: Sofia: The sentence is "You're here." Say it happily! = Cümlemiz “Buradasın.” Sevinçle söyleyin!
+kon: Ella: You're here! = Buradasın!
+kon: Sofia: Lovely. Now you're surprised. = Çok güzel. Şimdi şaşkınsınız.
+kon: Joe: You're ... here?! = Bura ... dasın?!
+kon: Sofia: Now you're angry. Very angry. = Şimdi kızgınsınız. Çok kızgın.
+kon: Ella: You're HERE. = BURADASIN.
+kon: Sofia: Excellent! And now, very tired. = Harika! Şimdi de çok yorgun.
+kon: Joe: You're ... zzz. = Bura ... zzz.
+kon: Gran: Joe! You're here! It's nine o'clock! Everybody's looking for you! = Joe! Buradasın! Saat dokuz! Herkes seni arıyor!
+kon: Sofia: And THAT was all four feelings together! = İşte BU, dört duygunun hepsiydi!
+soz: sentence = cümle
+soz: happily = sevinçle
+soz: angrily = kızgınlıkla
+soz: excellent = mükemmel, harika
+soz: tone = ton
+soz: detective = dedektif
+tablo: Nasıl söyledi?|Sıfat;“-ce, -le” biçimi|{happy};{happily}|{sad};{sadly}|{angry};{angrily}|{quiet};{quietly}|{nervous};{nervously}
+anlat: Fiili anlatırken sıfata {-ly} gelir: {She spoke quietly.} {y} ile bitenlerde {-ily}: {happy – happily, angry – angrily}. {Good} ise {well} olur: {She sings well.}
+yanlis: {He answered angry.}|{He answered angrily.}|Fiili anlatan: {-ly}
+orn: "I'm fine," she said sadly. = “İyiyim” dedi üzgünce.
+orn: He knocked nervously on the door. = Gergin bir hâlde kapıyı çaldı.
+soz: knock = kapıyı çalmak
+anlat: Konuşma görevi: {Good morning}, {Thank you} ve {What a surprise} sözlerini üç ayrı duyguyla söyle. Dinleyen dedektif duyguyu bulsun!
+[dene]
+sec|Bütün duyguları bir arada kim söyledi?|{Gran}|{Joe};{Ella};{Sofia}|Hem sevinçli hem kızgın hem şaşkın!
+sec|{She spoke ___.}|{quietly}|{quiet};{quieter};{quite}|Fiili anlatan: {-ly}
+dinle|{Everybody's looking for you!}|Herkes seni arıyor!|Herkes sana bakıyor!;Herkes sana benziyor!;Herkes seni bekledi!|{Look for} aramak
+sirala|“Soruyu kızgınlıkla yanıtladı.”|{He answered the question angrily.}|{angry}|Fiili anlatan: {-ly}
+yaz|“Mutlu” sözcüğünü İngilizce yaz.|{happy}||İki {p}
+[test]
+esle|Sıfatı {-ly} biçimiyle eşleştir.|{sad}={sadly};{happy}={happily};{good}={well};{quiet}={quietly}||{good – well} kural dışı
+sec|Aynı cümlenin anlamını ne değiştirir?|ses tonu|harf sayısı;yazı rengi;sözcük sırası|{tone}
+dinle|{She said it nervously.}|Gergin bir hâlde söyledi.|Neşeyle söyledi.;Hiç söylemedi.;Yüksek sesle söyledi.|{Nervously} gergince
+sirala|“Kapıyı sessizce kapattı.”|{She closed the door quietly.}|{quiet}|Fiili anlatan: {-ly}
+yaz|“Şaşırmış” sözcüğünü İngilizce yaz.|{surprised}||{sur-prised}, {r} iki yerde!
+sec|{He sings ___.}|{well}|{good};{goodly};{nice}|{good – well}
+sec|Granʼin sesindeki duygu hangisi değildi?|can sıkıntısı|sevinç;kızgınlık;kaygı|Herkes Joeʼyu arıyordu!
+sec|“Sevinçle” hangisidir?|{happily}|{happy};{happiness};{happier}|{y} → {ily}
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özeti oku. Sonra bugün sana bir şey hissettiren üç şeyi {It makes me ...} ile söyle.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Duygu;{worried about, proud of}|Ben / o;{I'm bored. It's boring.}|Yaptırma;{It makes me laugh.}|İzin;{They let me go.}|Özür;{It was my fault.}|Nasıl;{quietly, angrily, well}
+anlat: Türkçe “canım sıkıldı, içim sıkıldı, keyfim kaçtı” der; İngilizcede özne hep {I}ʼdir: {I'm bored. I'm upset.} Deyimi sözcük sözcük çevirme: “Gözüm korktu” {My eye was afraid} değil, {It scared me}.
+orn: I felt like crying, but I smiled. = Ağlayacak gibiydim ama gülümsedim.
+orn: Don't bottle up your feelings! = Duygularını içine atma!
+orn: You're not alone. = Yalnız değilsin.
+soz: bottle up = içine atmak (duyguyu)
+soz: scare = korkutmak
+kultur: İngilizcede duygular bazen renklidir: {I'm feeling blue} üzgünüm, {green with envy} kıskançlıktan yemyeşil, {to see red} öfkeden gözü dönmek. Türkçede ise öfkeden “kıpkırmızı”, korkudan “sapsarı” oluruz!
+oku: The worry jar = Kaygı kavanozu
+oku: Max worried about everything: tests, dogs, rain, and the moon. = Max her şey için kaygılanırdı: sınavlar, köpekler, yağmur ve ay.
+oku: His grandmother gave him an empty jar. "Write your worries on paper and put them in here," she said. = Ninesi ona boş bir kavanoz verdi. “Kaygılarını kâğıda yazıp buraya koy” dedi.
+oku: On the first day he wrote eleven worries. The jar was full. = İlk gün on bir kaygı yazdı. Kavanoz doldu.
+oku: On Sunday they opened it together and read them. = Pazar günü birlikte açıp okudular.
+oku: "The dog wasn't angry. The test was easy. The moon is still there," Max said slowly. = “Köpek kızgın değilmiş. Sınav kolaydı. Ay hâlâ orada” dedi Max yavaşça.
+oku: Only one worry was real, so they talked about that one for a long time. = Yalnız bir kaygı gerçekti; onu uzun uzun konuştular.
+oku: Now the jar has got biscuits in it. The worries didn't need it any more. = Şimdi kavanozda bisküvi var. Kaygıların artık ona gereksinimi kalmadı.
+soz: worry = kaygı; kaygılanmak
+soz: real = gerçek
+soz: not ... any more = artık ... değil
+soz: moon = ay (gökteki)|foto/1f319
+yanlis: {He explained me the problem.}|{He explained the problem to me.}|{explain ... to me}
+anlat: Yazma görevi: Bir duyguyu bir kaba koy (kavanoz, cep, çekmece ...) ve sonra ne olduğunu altı cümleyle anlat.
+[dene]
+sec|On bir kaygıdan kaçı gerçekti?|bir|hiçbiri;beş;hepsi|{Only one worry was real}
+sec|{I'm feeling blue.} ne demektir?|Üzgünüm.|Üşüyorum.;Mavi giydim.;Kıskandım.|Renkli duygu
+sirala|“Duygularını içine atma!”|{Don't bottle up your feelings!}|{to}|{bottle up} içine atmak
+yaz|“Üzgün” sözcüğünü İngilizce yaz.|{sad}||Üç harf
+dinle|{You're not alone.}|Yalnız değilsin.|Yalnız mısın?;Uzun değilsin.;Yalnız kalma.|{Alone} yalnız
+[test]
+sec|Kavanozda şimdi ne var?|bisküvi|kaygılar;para;su|{Now the jar has got biscuits in it.}
+sirala|“Şakaları bizi hep güldürür.”|{Her jokes always make us laugh.}|{to}|{make us laugh}
+dinle|{It was my fault.}|Benim suçumdu.|Benim yanlışım yoktu.;Hepsi bitti.;Benim sıramdı.|{Fault} suç, kusur
+sec|{The news was ___. I was shocked.}|{shocking}|{shocked};{shock};{shocks}|Haber: {-ing}
+yaz|“Gürültü” sözcüğünü İngilizce yaz.|{noise}||{oi} “oy” okunur.
+sec|{let} hangi anlamı verir?|izin vermek|zorlamak;istemek;sormak|{They let me go.}
+esle|Olayı duyguyla eşleştir.|{I won the race!}={proud};{I lost my dog.}={sad};{A spider is on my arm!}={afraid};{My sister got a new bike.}={jealous}||Hangi olay, hangi duygu?
+sec|{green with envy} ne demektir?|çok kıskanmış|çok hasta;çok genç;çok sakin|{envy} kıskançlık
+
+@@
+sec|{I'm worried ___ my exam.}|{about}|{of};{with};{in}|{worried about}
+dinle|{That noise is really annoying.}|O gürültü gerçekten sinir bozucu.|Gerçekten çok sinirlendim.;O ses çok güzel.;Orada gürültü yok.|Şey: {-ing}
+sirala|“Seni gerçekten ne mutlu eder?”|{What makes you really happy?}|{do}|{What makes you ...?}
+sec|{He spoke ___ to the baby.}|{softly}|{soft};{softer};{softest}|Fiili anlatan: {-ly}
+yaz|“Gururlu” sözcüğünü İngilizce yaz.|{proud}||{ou} “au” okunur.

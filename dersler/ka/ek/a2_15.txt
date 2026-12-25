@@ -1,0 +1,282 @@
+@ 1
+tablo: Kutlama takvimi|Kutlama;Ne denir?|doğum günü;{გილოცავ დაბადების დღეს!}|yeni yıl;{გილოცავ ახალ წელს!}|düğün;{იყავით ბედნიერები!}|yeni ev;{ახალი სახლი გილოცავთ!}|sınav başarısı;{ყოჩაღ, გილოცავ!}
+anlat: {გილოცავ} “seni kutlarım” demektir; kutlanan şey ek alır: {დაბადების დღეს}. Birden çok kişiye ya da saygıyla: {გილოცავთ}.
+yanlis: {გილოცავ ახალი წელი!}|{გილოცავ ახალ წელს!}|Kutlanan şey {-ს} alır.
+yanlis: {ქორწილი მივდივართ.}|{ქორწილში მივდივართ.}|“Düğüne”: {-ში}
+soz: გილოცავ! = kutlarım! (seni)
+soz: დაბადების დღე = doğum günü|foto/1f382
+soz: იუბილე = yıl dönümü, jübile
+soz: ბუშტი = balon|foto/1f388
+soz: სანთელი = mum|foto/1f56f
+soz: თაიგული = çiçek demeti
+soz: დღესასწაული = bayram, şenlik
+soz: ტრადიცია = gelenek
+orn: გილოცავთ ქორწინებას! = Evliliğinizi kutlarız!
+orn: ნიშნობა მაისში იყო, ქორწილი კი აგვისტოშია. = Nişan mayıstaydı, düğün ise ağustosta.
+orn: ბავშვებმა ოთახი ბუშტებით მორთეს. = Çocuklar odayı balonlarla süsledi.
+orn: ეს ჩვენი ოჯახის ტრადიციაა. = Bu, ailemizin geleneğidir.
+soz: ქორწინება = evlilik
+soz: ნიშნობა = nişan
+soz: მორთეს = süslediler
+kon: ელენე: საიდუმლოა! ხვალ ნინოს დაბადების დღეა. სიურპრიზი გვინდა! = Bu bir sır! Yarın Ninoʼnun doğum günü. Sürpriz yapmak istiyoruz!
+kon: საბა: მე ტორტს მოვიტან. = Ben pasta getiririm.
+kon: გიორგი: მე – ბუშტებს. = Ben balon.
+kon: ლუკა: და მე ნინოს მოვიყვან! = Ben de Ninoʼyu getiririm!
+kon: ელენე: კარგი. რას ეტყვი? = Güzel. Ona ne diyeceksin?
+kon: ლუკა: „წამოდი, ელენეს სახლში შენთვის სიურპრიზია!“ = “Gel, Eleneʼnin evinde sana sürpriz var!” diyeceğim.
+kon: ელენე: ლუკა!!! = Luka!!!
+soz: სიურპრიზი = sürpriz
+soz: მოვიყვან = getireceğim (kişiyi)
+soz: მოვიტან = getireceğim (şeyi)
+[dene]
+sec|“Yeni yılını kutlarım!” hangisidir?|{გილოცავ ახალ წელს!}|{გილოცავ ახალი წელი!};{გილოცავ ახალ წელში!};{ახალი წელი გილოცავს!}|Kutlanan {-ს} alır.
+sec|Lukaʼnın planı neden kötü?|Sürprizi söyleyecek.|Pastayı unutacak.;Geç kalacak.;Ninoʼyu tanımıyor.|{შენთვის სიურპრიზია!}
+[test]
+esle|Kutlamayı eşyayla eşleştir.|{დაბადების დღე}={სანთლები};{ქორწილი}={ბეჭედი};{ახალი წელი}={ნაძვის ხე};{სკოლის პირველი დღე}={ზურგჩანთა}||{ნაძვის ხე} yılbaşı ağacı
+sirala|“Çocuklar odayı balonlarla süsledi.”|{ბავშვებმა ოთახი ბუშტებით მორთეს.}|{ბუშტებს}|“-larla”: {-ით}
+dinle|{ეს ჩვენი ოჯახის ტრადიციაა.}|Bu, ailemizin geleneğidir.|Bu, ailemizin evidir.;Bu eski bir öyküdür.;Ailemiz çok kalabalıktır.|{ტრადიცია} gelenek
+
+@ 2
+tablo: Kime?|Bana;Sana;Ona|{მომცა} verdi;{მოგცა} verdi;{მისცა} verdi|{მომწერა} yazdı;{მოგწერა} yazdı;{მისწერა} yazdı|{მითხრა} söyledi;{გითხრა} söyledi;{უთხრა} söyledi|{მაჩუქა} armağan etti;{გაჩუქა} armağan etti;{აჩუქა} armağan etti
+anlat: Geçmişte üç oyuncu vardır: yapan {-მ}, alan {-ს}, verilen ek almaz: {ბებიამ ლუკას წიგნი აჩუქა.} Ninem (yapan) Lukaʼya (alan) kitap (verilen) armağan etti.
+yanlis: {ბებია ლუკა წიგნს აჩუქა.}|{ბებიამ ლუკას წიგნი აჩუქა.}|Yapan {-მ}, alan {-ს}, verilen eksiz
+yanlis: {ნინოს მომეცი წიგნი!} (ona)|{ნინოს მიეცი წიგნი!}|{მომეცი} yalnız “bana ver”
+soz: მომცა = bana verdi
+soz: მისცა = ona verdi
+soz: მითხრა = bana söyledi
+soz: უთხრა = ona söyledi
+soz: მაჩუქა = bana armağan etti
+soz: მაჩვენა = bana gösterdi
+soz: დამიბრუნე! = bana geri ver!
+orn: დედამ მითხრა, რომ სტუმრები მოდიან. = Annem bana konukların geldiğini söyledi.
+orn: ბიძამ საათი მაჩუქა. = Amcam bana saat armağan etti.
+orn: ჩემი წიგნი დამიბრუნე, თუ შეიძლება! = Kitabımı bana geri ver lütfen!
+orn: ლუკამ ნინოს საიდუმლო უთხრა. = Luka Ninoʼya sırrı söyledi.
+soz: საიდუმლო = sır
+kon: გია: დედას უთხარი, რომ პური არ გვაქვს! = Anneme söyle, ekmeğimiz yok!
+kon: ზურა: დედა! გიამ მითხრა, რომ ... პური არ გვიყვარს! = Anne! Gia bana dedi ki ... ekmeği sevmiyormuşuz!
+kon: გია: არა! „არ გვაქვს!“ = Hayır! “Yok!”
+kon: ზურა: დედა, გიამ მითხრა, რომ არაფერი გვაქვს! = Anne, Gia hiçbir şeyimiz yok dedi!
+kon: დედა: რა ხდება?! = Neler oluyor?!
+kon: გია: ამიერიდან წერილს მოგწერ, დედა! = Bundan sonra sana mektup yazacağım anne!
+soz: ამიერიდან = bundan sonra
+[dene]
+sec|Boşluğa ne gelir? {ბებიამ ლუკა___ ტორტი მისცა.}|{ს}|{მ};{ის};{ში}|Alan kişi: {-ს}
+sec|Zura ne iş yapıyor gibi?|haberleri yanlış taşıyor|ekmek alıyor;mektup yazıyor;yemek pişiriyor|{პური არ გვიყვარს!}
+[test]
+esle|Kime?|{მომცა}=bana verdi;{მოგცა}=sana verdi;{მისცა}=ona verdi;{მოგვცა}=bize verdi||{მ-, გ-, ს-, გვ-}
+sirala|“Amcam bana saat armağan etti.”|{ბიძაჩემმა საათი მაჩუქა.}|{აჩუქა}|Bana: {მაჩუქა}
+sec|Hangisi doğrudur?|{დედამ ნინოს წერილი მისწერა.}|{დედა ნინოს წერილს მისწერა.};{დედამ ნინო წერილს მისწერა.};{დედას ნინომ წერილი მისწერა.}|Yapan {-მ}, alan {-ს}, verilen eksiz
+
+@ 3
+tablo: Davete yanıt|Yanıt;Söz|kesin evet;{აუცილებლად მოვალ!}|belki;{შევეცდები, რომ მოვიდე.}|hayır;{სამწუხაროდ, ვერ მოვალ.}|soru;{რა მოვიტანო?}|gecikme;{ცოტა დავიგვიანებ.}
+anlat: {არ მოვალ} “gelmeyeceğim” (istemiyorum), {ვერ მოვალ} “gelemeyeceğim” (olanağım yok) demektir. Kibar ret için {ვერ} kullan!
+yanlis: {სამწუხაროდ, არ მოვალ.}|{სამწუხაროდ, ვერ მოვალ.}|Olanak yoksa {ვერ}
+soz: შევეცდები = çabalayacağım, deneyeceğim
+soz: რა მოვიტანო? = ne getireyim?
+soz: ხელცარიელი = eli boş
+soz: მიზეზი = neden
+soz: დროულად = zamanında
+soz: ვნანობ = üzülüyorum, pişmanım
+soz: დამპატიჟა = beni davet etti
+orn: შევეცდები, რომ დროულად მოვიდე. = Zamanında gelmeye çalışacağım.
+orn: რა მოვიტანო? არაფერი, მხოლოდ კარგი ხასიათი! = Ne getireyim? Hiçbir şey, yalnız neşeni!
+orn: ხელცარიელი ვერ მოვალ. = Eli boş gelemem.
+orn: მეზობელმა ვახშამზე დამპატიჟა. = Komşum beni akşam yemeğine davet etti.
+soz: ვახშამი = akşam yemeği
+kon: ნათელა: დავით, დღეს ჩემთან ვახშამია. მოხვალ? = Davit, bugün bende akşam yemeği var. Gelir misin?
+kon: დავითი: გმადლობთ! შევეცდები. = Teşekkürler! Denerim.
+kon: ნათელა: „შევეცდები“ რას ნიშნავს? = “Denerim” ne demek?
+kon: დავითი: მგონი, ლიფტი არ მუშაობს ... = Galiba asansör çalışmıyor ...
+kon: ნათელა: დავით! შენ მეხუთე სართულზე ხარ, მე – მეექვსეზე! = Davit! Sen beşinci kattasın, ben altıncıda!
+kon: დავითი: მართალია. მაშინ ... ცოტა დავიგვიანებ. = Doğru. O zaman ... biraz gecikirim.
+kon: ნათელა: ხაჭაპურია! = Haçapuri var!
+kon: დავითი: უკვე კართან ვარ! = Kapıdayım bile!
+soz: ნიშნავს = demek, anlamına geliyor
+[dene]
+sec|“Gelemeyeceğim” (olanağım yok) hangisidir?|{ვერ მოვალ}|{არ მოვალ};{ნუ მოვალ};{ვერ მოვედი}|{ვერ} = -eme
+sec|Davitʼi ne hızlandırdı?|haçapuri|asansör;Natelaʼnın kızması;yağmur|{უკვე კართან ვარ!}
+[test]
+sirala|“Zamanında gelmeye çalışacağım.”|{შევეცდები, რომ დროულად მოვიდე.}|{მოვალ}|{რომ} + istek biçimi
+esle|Yanıtı eşleştir.|{აუცილებლად!}=kesinlikle;{შევეცდები}=denerim;{ვერ მოვალ}=gelemem;{რა მოვიტანო?}=ne getireyim?||Davete dört yanıt
+dinle|{ხელცარიელი ვერ მოვალ.}|Eli boş gelemem.|Elim ağrıyor, gelemem.;Boş zamanım yok.;Yarın geleceğim.|{ხელი} el + {ცარიელი} boş
+
+@ 4
+tablo: Düğünde kim ne yapar?|Kişi;İş|{სიძე};{პატარძალს ხელს უწვდის}|{პატარძალი};{თაიგულს ისვრის}|{თამადა};{სიტყვას ამბობს}|{მეჯვარე};{სიძეს ეხმარება}|{მუსიკოსები};{დოლს უკრავენ}
+anlat: Sağdıç {მეჯვარე} Gürcü düğününde çok önemlidir: Damadın ya da gelinin en güvendiği kişidir ve o günden sonra aileden sayılır.
+yanlis: {პატარძალი ცეკვავდნენ.}|{პატარძალი ცეკვავდა.}|Tek kişi: {-და}
+soz: მეჯვარე = sağdıç, nikâh tanığı
+soz: დოლი = davul|foto/1f941
+soz: უკრავენ = çalıyorlar (müzik)
+soz: ისვრის = atıyor, fırlatıyor
+soz: დაიჭირა = yakaladı
+soz: რიგი = sıra
+soz: ფეხზე = ayakta; ayağına
+oku: თაიგულის ამბავი = Çiçek demetinin öyküsü
+oku: ქორწილის ბოლოს პატარძალმა თაიგული ისროლა. = Düğünün sonunda gelin çiçeği fırlattı.
+oku: ყველა გოგო რიგში იდგა და ხელებს სწევდა. = Bütün kızlar sıraya dizilmiş, ellerini kaldırıyordu.
+oku: მაგრამ თაიგული ძალიან მაღლა ავარდა. = Ama çiçek çok yükseğe fırladı.
+oku: ჯერ ხეს მოხვდა, მერე – დოლს, და ბოლოს ბაბუას კალთაში ჩავარდა. = Önce ağaca, sonra davula çarptı ve sonunda dedemin kucağına düştü.
+oku: ბაბუას ეძინა. გაიღვიძა და თქვა: „გმადლობთ, მაგრამ უკვე დაქორწინებული ვარ!“ = Dedem uyuyordu. Uyandı ve “Teşekkürler ama ben zaten evliyim!” dedi.
+oku: ბებიამ თაიგული აიღო და წყალში ჩადო. დღემდე ლამაზია. = Ninem çiçeği aldı ve suya koydu. Bugün hâlâ güzel.
+soz: ისროლა = fırlattı
+soz: მოხვდა = çarptı, isabet etti
+soz: კალთა = kucak, etek
+soz: დაქორწინებული = evli
+soz: დღემდე = bugüne kadar
+orn: მუსიკოსებმა მთელი ღამე დაუკრეს. = Müzisyenler bütün gece çaldı.
+orn: ბურთი დაიჭირე! = Topu yakala!
+soz: დაუკრეს = çaldılar
+[dene]
+sec|Çiçek sonunda kime geldi?|dedeye|gelinin arkadaşına;müzisyene;köpeğe|{ბაბუას კალთაში ჩავარდა}
+sec|{მეჯვარე} kimdir?|sağdıç|gelin;tamada;müzisyen|Damadın en güvendiği kişi
+[test]
+sirala|“Müzisyenler bütün gece çaldı.”|{მუსიკოსებმა მთელი ღამე დაუკრეს.}|{მუსიკოსები}|Yapan {-მა} alır.
+sec|Çiçek ilk neye çarptı?|ağaca|davula;dedeye;masaya|{ჯერ ხეს მოხვდა}
+dinle|{უკვე დაქორწინებული ვარ.}|Ben zaten evliyim.|Yakında evleneceğim.;Düğüne gidiyorum.;Düğün bitti.|{დაქორწინებული} evli
+
+@ 5
+tablo: Dilek sözleri|Gürcüce;Türkçe|{გაუმარჯოს!};yaşasın!|{იყავით ჯანმრთელად!};sağlıklı olun!|{გისურვებთ სიხარულს!};size sevinç dilerim!|{ბევრს დაესწარით!};nicelerine!|{მშვიდობა თქვენს სახლს!};evinize barış!
+anlat: Dilerken {გისურვებ} (sana dilerim) kullanılır; dilenen şey {-ს} alır: {გისურვებ ბედნიერებას!} Sana mutluluk dilerim!
+yanlis: {გისურვებ ბედნიერება!}|{გისურვებ ბედნიერებას!}|Dilenen şey {-ს} alır.
+soz: გისურვებ = sana dilerim
+soz: ბედნიერება = mutluluk
+soz: ჯანმრთელობა = sağlık
+soz: წარმატება = başarı
+soz: მადლიერი = minnettar
+soz: სიტყვა = söz, sözcük; konuşma
+soz: მოკლედ = kısaca
+orn: გისურვებ ჯანმრთელობას და წარმატებას! = Sana sağlık ve başarı dilerim!
+orn: მადლიერი ვარ, რომ დღეს ერთად ვართ. = Bugün birlikte olduğumuz için minnettarım.
+orn: კარგი სიტყვა მოკლეა. = İyi konuşma kısadır.
+orn: გაუმარჯოს ჩვენს დედებს! = Yaşasın annelerimiz!
+kon: თამადა: მეგობრებო, მოკლედ ვიტყვი ... = Arkadaşlar, kısaca söyleyeceğim ...
+kon: ზურა: დედა, „მოკლედ“ რას ნიშნავს? = Anne, “kısaca” ne demek?
+kon: დედა: ჩუმად, ზურა. = Sus Zura.
+kon: თამადა: ... და ასე, ათას ცხრაას სამოც წელს, ბაბუაჩემმა ... = ... ve böylece 1960 yılında dedem ...
+kon: ზურა: დედა, სუპი გაცივდა. = Anne, çorba soğudu.
+kon: თამადა: ... და ახლა მეორე ამბავი! = ... şimdi de ikinci öykü!
+kon: ზურა: სუპს გაუმარჯოს! = Yaşasın çorba!
+kon: ყველა: გაუმარჯოს! = Yaşasın!
+[dene]
+sec|Zura konuşmayı nasıl bitirdi?|“Yaşasın çorba!” diyerek|ağlayarak;uyuyarak;şarkı söyleyerek|{სუპს გაუმარჯოს!}
+sec|Boşluğa ne gelir? {გისურვებ წარმატება___!}|{ს}|{მ};{ით};{ში}|Dilenen {-ს} alır.
+[test]
+sirala|“Sana sağlık ve mutluluk dilerim!”|{გისურვებ ჯანმრთელობას და ბედნიერებას!}|{ბედნიერება}|Dilenen {-ს} alır.
+esle|Dileği eşleştir.|{ბედნიერება}=mutluluk;{ჯანმრთელობა}=sağlık;{წარმატება}=başarı;{მშვიდობა}=barış||Dört güzel dilek
+dinle|{კარგი სიტყვა მოკლეა.}|İyi konuşma kısadır.|İyi söz pahalıdır.;Kısa yol iyidir.;Konuşma çok uzundu.|{მოკლე} kısa
+
+@ 6
+tablo: Davetiyenin parçaları|Parça;Örnek|kime;{ძვირფასო მეგობრებო!}|ne için;{ლუკა ათი წლის ხდება!}|ne zaman;{შაბათს, ხუთ საათზე}|nerede;{ჩვენს ეზოში}|not;{საჩუქარი აუცილებელი არ არის}
+anlat: “On yaşına giriyor” derken {ხდება} (oluyor) kullanılır: {ათი წლის ხდება}. Geçmişi {გახდა}: {ათი წლის გახდა} on yaşına bastı.
+yanlis: {ლუკა ათი წელი ხდება.}|{ლუკა ათი წლის ხდება.}|Yaş “-in” biçimindedir: {წლის}
+oku: ძვირფასო მეგობრებო! ჩვენი ძაღლი ბური სამი წლის ხდება! = Sevgili arkadaşlar! Köpeğimiz Buri üç yaşına giriyor!
+oku: გეპატიჟებით კვირას, თორმეტ საათზე, პარკში, დიდ ხესთან. = Sizi pazar günü saat on ikide parka, büyük ağacın yanına davet ediyoruz.
+oku: მოიყვანეთ თქვენი ძაღლებიც! კატები, სამწუხაროდ, ვერ მოვლენ. = Köpeklerinizi de getirin! Kediler ne yazık ki gelemeyecek.
+oku: საჩუქარი აუცილებელი არ არის, მაგრამ ბურს ძვლები ძალიან უყვარს. = Armağan gerekmez ama Buri kemikleri çok sever.
+oku: ტორტი გვექნება: ერთი ადამიანებისთვის, ერთი ძაღლებისთვის. ნუ აურევთ! = Pastamız olacak: biri insanlar için, biri köpekler için. Karıştırmayın!
+oku: გელოდებით! საბა და ბური = Sizi bekliyoruz! Saba ile Buri
+soz: ხდება = oluyor; (yaşına) giriyor
+soz: მოიყვანეთ! = getirin! (canlıyı)
+soz: ძვალი = kemik|foto/1f9b4
+soz: გვექნება = bizde olacak
+soz: ადამიანებისთვის = insanlar için
+soz: ნუ აურევთ! = karıştırmayın!
+orn: მადლობა საჩუქრისთვის, ზუსტად ეს მინდოდა! = Armağan için teşekkürler, tam da bunu istiyordum!
+orn: ჩემი და ხვალ ხუთი წლის ხდება. = Kız kardeşim yarın beş yaşına giriyor.
+soz: ზუსტად = tam, tam olarak
+[dene]
+sec|Partide neyi karıştırmamak gerekiyor?|iki pastayı|köpekleri;armağanları;saatleri|{ერთი ძაღლებისთვის}
+sec|“Beş yaşına giriyor.” hangisidir?|{ხუთი წლის ხდება.}|{ხუთი წელი ხდება.};{მეხუთე წელს არის.};{ხუთ წელში ხდება.}|{წლის ხდება}
+[test]
+sirala|“Armağan için teşekkürler!”|{დიდი მადლობა ლამაზი საჩუქრისთვის!}|{საჩუქარი}|“İçin”: {-ისთვის}
+sec|Köpek getirmek için hangi fiil?|{მოიყვანეთ}|{მოიტანეთ};{მოიხურეთ};{მოისმინეთ}|Canlı: {მოყვანა}, eşya: {მოტანა}
+dinle|{საჩუქარი აუცილებელი არ არის.}|Armağan gerekmez.|Armağan çok güzel.;Armağanı unutma.;Armağan henüz gelmedi.|{აუცილებელი} şart
+
+@ 7|Dinleme|Kutlama telefonları
+anlat: Nana Hanımʼın doğum günü. Telefon durmadan çalıyor. Dinle: Kim arıyor, ne diliyor, kim yanlış numara?
+kon: ეკა: ქალბატონო ნანა, გილოცავთ დაბადების დღეს! = Nana Hanım, doğum gününüzü kutlarım!
+kon: ნანა: გმადლობთ, ეკა! = Teşekkürler Eka!
+kon: ეკა: გისურვებთ ჯანმრთელობას და მხიარულებას! = Size sağlık ve neşe dilerim!
+kon: კაცი: ალო? გილოცავთ! = Alo? Kutlarım!
+kon: ნანა: დიდი მადლობა! ვინ ბრძანდებით? = Çok teşekkürler! Kimsiniz?
+kon: კაცი: მე ვანო ვარ. პიცა მზად არის? = Ben Vano. Pizza hazır mı?
+kon: ნანა: აქ პიცერია არ არის! = Burası pizzacı değil!
+kon: კაცი: და რატომ მადლობა მითხარით? = Peki neden bana teşekkür ettiniz?
+kon: ნანა: დღეს ჩემი დაბადების დღეა! = Bugün benim doğum günüm!
+kon: კაცი: მაშინ მართლა გილოცავთ! და პიცა? = O zaman gerçekten kutlarım! Ya pizza?
+soz: მხიარულება = neşe
+soz: ვინ ბრძანდებით? = kimsiniz? (saygılı)
+soz: მართლა = gerçekten
+soz: პიცერია = pizzacı
+soz: შეცდით = yanıldınız
+soz: ნომერი = numara
+tablo: Telefonda|Türkçe;Gürcüce|Kiminle görüşüyorum?;{ვინ ბრძანდებით?}|... ile görüşebilir miyim?;{შეიძლება ... ვთხოვო?}|Yanlış numara.;{ნომერი შეგეშალათ.}|Biraz sonra arayın.;{ცოტა ხანში დარეკეთ.}|Hoşça kalın!;{ნახვამდის!}
+yanlis: {ვინ ხარ?} (telefonda, yabancıya)|{ვინ ბრძანდებით?}|Saygılı soru
+orn: შეიძლება ქალბატონ ნანას ვთხოვო? = Nana Hanımʼla görüşebilir miyim?
+orn: უკაცრავად, ნომერი შეგეშალათ. = Affedersiniz, yanlış numara.
+soz: შეგეშალათ = yanıldınız (elinizde olmadan)
+soz: ვთხოვო = rica edeyim
+anlat: Konuşma görevi: Üç kutlama telefonu oyna: biri doğum günü, biri yeni ev, biri yanlış numara. Her birinde bir dilek ve bir teşekkür olsun.
+[dene]
+sec|Vano aslında kimi arıyordu?|pizzacıyı|Ekaʼyı;Nanaʼyı;doktoru|{პიცა მზად არის?}
+sec|Saygılı “Kimsiniz?” hangisidir?|{ვინ ბრძანდებით?}|{ვინ ხარ?};{ვინ იყო?};{ვის გინდა?}|{ბრძანდებით} saygılı “siniz”
+dinle|{ნომერი შეგეშალათ.}|Yanlış numara.|Numaranız ne?;Numarayı yazın.;Numara meşgul.|{შეგეშალათ} yanıldınız
+sirala|“Doğum gününüzü kutlarım!”|{გილოცავთ დაბადების დღეს!}|{დღე}|Kutlanan {-ს} alır.
+yaz|“Armağan” sözcüğünü Gürcüce yaz.|{საჩუქარი}||{სა-ჩუ-ქა-რი}
+[test]
+sec|Eka ne diledi?|sağlık ve neşe|para;pizza;uzun yolculuk|{ჯანმრთელობას და მხიარულებას}
+sirala|“Nana Hanımʼla görüşebilir miyim?”|{შეიძლება ქალბატონ ნანას ვთხოვო?}|{ნანა}|Telefon kalıbı
+dinle|{ცოტა ხანში დარეკეთ.}|Biraz sonra arayın.|Biraz önce aradılar.;Az konuşun.;Yarın gelin.|{ცოტა ხანში} biraz sonra
+sec|Eşya için “getireceğim” hangisidir?|{მოვიტან}|{მოვიყვან};{მოვალ};{მოვისმენ}|Canlı: {მოვიყვან}
+yaz|“Pasta” sözcüğünü Gürcüce yaz.|{ტორტი}||{ტორ-ტი}
+esle|Telefon sözünü eşleştir.|{ალო?}=alo?;{ვინ ბრძანდებით?}=kimsiniz?;{ნახვამდის!}=hoşça kalın!;{გისმენთ}=sizi dinliyorum||Telefonda dört söz
+sec|{მართლა?} ne demektir?|Gerçekten mi?|Sağ mı?;Kim o?;Ne zaman?|{მართალი} doğru
+sec|Boşluğa ne gelir? {გილოცავთ ახალ სახლ___!}|{ს}|{ი};{ში};{ის}|Kutlanan {-ს} alır.
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özeti oku. Sonra en yakın doğum günü için Gürcüce bir kutlama mesajı yaz.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Kutlama;{გილოცავ ...ს!}|Dilek;{გისურვებ ...ს!}|Kime?;{მომცა, მოგცა, მისცა}|Davet;{გეპატიჟებით}|Kibar ret;{სამწუხაროდ, ვერ მოვალ}|Yaş;{ათი წლის ხდება}
+anlat: Türkçe “Nice yıllara!” Gürcüceye sözcük sözcük çevrilmez; aynı görevi {ბევრს დაესწარი!} (nicelerine eriş!) görür. Kutlama sözlerinde sözcüğü değil, dileği çevir.
+orn: ბევრს დაესწარი, ბებო! = Nice yıllara nineciğim!
+orn: სტუმარი ღვთისაა, ამბობენ საქართველოში. = Gürcistanʼda “Konuk Tanrıʼnındır” derler.
+orn: ყველაზე კარგი საჩუქარი დროა. = En iyi armağan zamandır.
+soz: ბევრს დაესწარი! = nice yıllara! (nicelerine eriş!)
+soz: ამბობენ = derler, diyorlar
+kultur: {სტუმარი ღვთისაა} “Konuk Tanrıʼnındır” sözü Gürcü konukseverliğini özetler. Türkçedeki “Tanrı misafiri” deyimiyle neredeyse aynıdır! İki dil, aynı kapı: Beklenmeyen konuğa da sofrada yer açılır.
+oku: მოულოდნელი სტუმარი = Beklenmedik konuk
+oku: ერთ საღამოს ნოდარის ოჯახი სუფრასთან იჯდა. უცებ კარზე დააკაკუნეს. = Bir akşam Nodarʼın ailesi sofradaydı. Birden kapı çalındı.
+oku: კართან უცნობი კაცი იდგა: „მანქანა გამიფუჭდა. ტელეფონი გაქვთ?“ = Kapıda yabancı bir adam duruyordu: “Arabam bozuldu. Telefonunuz var mı?”
+oku: „ჯერ ჭამეთ, მერე დარეკეთ“, უთხრა ნოდარმა. = Nodar “Önce yiyin, sonra ararsınız” dedi.
+oku: კაცმა სამი ხინკალი შეჭამა, მერე ხუთი, მერე ერთი სიმღერა იმღერა. = Adam üç hinkali yedi, sonra beş, sonra bir şarkı söyledi.
+oku: შუაღამისას გაახსენდა: „მანქანა!“ = Gece yarısı anımsadı: “Araba!”
+oku: ახლა ის ნოდარის მეგობარია და ყოველ წელს იმავე დღეს „მანქანა უფუჭდება“. = Şimdi o Nodarʼın arkadaşı ve her yıl aynı gün “arabası bozuluyor”.
+soz: მოულოდნელი = beklenmedik
+soz: დააკაკუნეს = kapıyı çaldılar
+soz: გამიფუჭდა = (benim) bozuldu
+soz: გაახსენდა = anımsadı, aklına geldi
+soz: შუაღამე = gece yarısı
+yanlis: {კაცი სამი ხინკალი შეჭამა.}|{კაცმა სამი ხინკალი შეჭამა.}|Kısa geçmişte yapan {-მა} alır.
+anlat: Yazma görevi: Beklenmedik bir konuğun öyküsünü yaz: kim geldi, neden, sonra ne oldu? Altı cümle; en az bir dilek sözü olsun.
+[dene]
+sec|Adamın arabası her yıl neden “bozuluyor”?|Yine sofraya gelmek için|Araba çok eski olduğu için;Yol kötü olduğu için;Kaza yaptığı için|Tırnak işaretine dikkat!
+sec|“Nice yıllara!” anlamında ne denir?|{ბევრს დაესწარი!}|{ნახვამდის!};{უკაცრავად!};{გმადლობ!}|Doğum gününde söylenir.
+sirala|“En iyi armağan zamandır.”|{ყველაზე კარგი საჩუქარი დროა.}|{დრო}|{-ა} -dır
+yaz|“Konuk” sözcüğünü Gürcüce yaz.|{სტუმარი}||{სტუ-მა-რი}
+dinle|{კარზე დააკაკუნეს.}|Kapı çalındı.|Kapıyı kapattılar.;Kapı açıktı.;Kapıda beklediler.|{დააკაკუნეს} tıklattılar
+[test]
+sec|Nodar yabancıya önce ne dedi?|Önce yiyin.|Gidin.;Telefon yok.;Araba nerede?|{ჯერ ჭამეთ}
+sirala|“Seni cumartesi düğüne davet ediyorum.”|{შაბათს ქორწილში გეპატიჟები.}|{ქორწილი}|“Düğüne”: {-ში}
+dinle|{გილოცავ, ყოჩაღ!}|Kutlarım, aferin!|Teşekkürler, sağ ol!;Özür dilerim!;Güle güle!|{ყოჩაღ} aferin
+sec|Boşluğa ne gelir? {ბიძა___ ველოსიპედი მაჩუქა.}|{მ}|{ს};{ის};{ი}|Yapan {-მ} alır.
+yaz|“Düğün” sözcüğünü Gürcüce yaz.|{ქორწილი}||{ქორ-წი-ლი}
+sec|{სტუმარი ღვთისაა} hangi değeri anlatır?|konukseverlik|cesaret;temizlik;sabır|“Tanrı misafiri”
+esle|Durumu sözle eşleştir.|doğum günü={გილოცავ!};sofrada kaldırılan söz={გაუმარჯოს!};başarı={ყოჩაღ!};ayrılırken={ნახვამდის!}||Doğru an, doğru söz
+sec|{ვერ მოვალ} ile {არ მოვალ} farkı ne?|Birincide olanak yok, ikincide istek yok.|Fark yok.;Birincisi geçmiş, ikincisi gelecek.;Birincisi soru.|{ვერ} -eme
+
+@@
+sec|Boşluğa ne gelir? {მასწავლებელმა ნინო___ წიგნი მისცა.}|{ს}|{მ};{თი};{ის}|Alan kişi {-ს}
+dinle|{რა მოვიტანო?}|Ne getireyim?|Ne getirdin?;Kim geliyor?;Nereye koyayım?|{მოვიტანო} getireyim
+sirala|“Sana mutluluk dilerim!”|{შენ ბედნიერებას გისურვებ!}|{ბედნიერება}|Dilenen {-ს} alır.
+sec|{ხელცარიელი} ne demektir?|eli boş|elinden tutan;cömert;solak|{ცარიელი} boş
+yaz|“Gelin” (düğünde) sözcüğünü Gürcüce yaz.|{პატარძალი}||{პა-ტარ-ძა-ლი}
