@@ -1,0 +1,180 @@
+# ünite|B1|11|{ახალი ამბები}|Gazete sayfası
+
+@ 1|Dil Bilgisi|Haber dili: Biliniyor ki…
+anlat: Haberci “ben” demez, bilginin nereden geldiğini söyler. Bunun hazır kalıpları vardır:
+soz: ცნობილია, რომ … = biliniyor ki …
+soz: უცნობია, ვინ … = kimin … bilinmiyor
+soz: გაზეთი წერს, რომ … = gazete … diye yazıyor
+soz: გაზეთის ცნობით = gazetenin haberine göre
+soz: მისი თქმით = onun dediğine göre
+soz: სავარაუდოდ = tahminen, büyük olasılıkla
+anlat: {ცნობით} ve {თქმით} sözcüklerindeki {-ით} “-e göre” anlamı verir. Kişinin adı {-ის} alır: {დირექტორის თქმით}.
+orn: ცნობილია, რომ მუზეუმი ხვალ გაიხსნება. = Müzenin yarın açılacağı biliniyor.
+orn: უცნობია, ვინ დახატა ეს სურათი. = Bu resmi kimin yaptığı bilinmiyor.
+orn: დირექტორის თქმით, სკოლა მზად არის. = Müdürün dediğine göre okul hazır.
+orn: სავარაუდოდ, ხვალ იწვიმებს. = Büyük olasılıkla yarın yağmur yağacak.
+[dene]
+sec|“Biliniyor ki” hangisidir?|{ცნობილია, რომ}|{უცნობია, ვინ};{მისი თქმით};{ჩემი აზრით}|{უ-} olumsuz yapar.
+sec|{ცნობილი} ünlü, bilinen demektir. {უცნობი}?|bilinmeyen|çok ünlü;bilgili;haberci|{უ-} -siz, -meyen.
+dinle|{დირექტორის თქმით, სკოლა მზად არის.}|Müdürün dediğine göre okul hazır.|Müdür okula geldi.;Müdür hazır değil.;Okulun müdürü yok.|{თქმით} dediğine göre.
+[test]
+sec|Boşluğa ne gelir? {მასწავლებლ___ თქმით, გამოცდა ადვილია.}|{ის}|{მა};{ს};{ი}|{-ის თქმით}
+sec|Resmi kimin yaptığını kimse bilmiyor. Haberci ne der?|{უცნობია, ვინ დახატა სურათი.}|{ცნობილია, ვინ დახატა სურათი.};{ჩემი აზრით, სურათი ლამაზია.};{სურათი მე დავხატე.}|Bilinmiyor.
+sirala|“Büyük olasılıkla yarın yağmur yağacak.”|{სავარაუდოდ, ხვალ იწვიმებს.}|{იწვიმა}|{სავარაუდოდ} tahminen.
+sec|{სავარაუდოდ} sözcüğü haberciyi neden korur?|Kesin olmadığını belirtir.|Haberi uzatır.;Kaynağı gizler.;Yalan söyletir.|Olasılık bildirir.
+esle|Eşleştir.|{ცნობილია}=biliniyor;{უცნობია}=bilinmiyor;{თქმით}=dediğine göre;{ცნობით}=haberine göre||Kaynak gösterme.
+
+@ 2|Dil Bilgisi|Olgu mu, görüş mü?
+soz: ფაქტი = olgu
+soz: აზრი = düşünce, görüş
+soz: ჩემი აზრით = bence
+soz: მგონია, რომ … = bana öyle geliyor ki …
+soz: ობიექტური = nesnel
+soz: სუბიექტური = öznel
+anlat: Olgu ({ფაქტი}) kanıtlanabilir: {მატარებელი რვა საათზე მოვიდა.} (Tren saat sekizde geldi.) Görüş ({აზრი}) kişiye bağlıdır: {მატარებელი ძალიან ლამაზია.} (Tren çok güzel.)
+anlat: Haberde olay, köşe yazısında görüş bulunur. İyi okur ikisini ayırır!
+orn: ჩემი აზრით, ეს ფილმი მოსაწყენია. = Bence bu film sıkıcı.
+orn: მგონია, რომ ის მართალია. = Bana öyle geliyor ki o haklı.
+orn: ფილმი ორი საათი გრძელდება. = Film iki saat sürüyor.
+soz: გრძელდება = sürüyor
+soz: მოსაწყენი = sıkıcı
+[dene]
+sec|Hangisi olgudur?|{ფილმი ორი საათი გრძელდება.}|{ფილმი მოსაწყენია.};{ფილმი მშვენიერია.};{ჩემი აზრით, ფილმი კარგია.}|Süre ölçülebilir.
+sec|Hangi sözcük bir görüşün habercisidir?|{ჩემი აზრით}|{ათ საათზე};{თბილისში};{ორი კილო}|Bence.
+dinle|{მგონია, რომ ის მართალია.}|Bana öyle geliyor ki o haklı.|O haklı olduğunu söylüyor.;Haklı olduğu biliniyor.;O haklı değil.|{მგონია} bana öyle geliyor.
+[test]
+sec|Hangisi görüştür?|{ეს ქალაქი ყველაზე ლამაზია.}|{ეს ქალაქი ზღვასთან არის.};{ქალაქში ორი მუზეუმია.};{ქალაქში მატარებელი დადის.}|“En güzel” kişiye göre değişir.
+sec|{ობიექტური} haber nasıldır?|nesnel, kişisel duygu katmaz|çok uzun;yazarı öven;şakalı|Olguya dayanır.
+sirala|“Bence bu kitap ilginç.”|{ჩემი აზრით, ეს წიგნი საინტერესოა.}|{აზრი}|{ჩემი აზრით} bence.
+sec|“Ne yazık ki tren geç kaldı” cümlesinde görüş hangi bölümdedir?|“ne yazık ki”|“tren”;“geç kaldı”;hiçbirinde|Duygu katan söz.
+esle|Eşleştir.|{ფაქტი}=olgu;{აზრი}=görüş;{ობიექტური}=nesnel;{სუბიექტური}=öznel||İki tür bilgi.
+
+@ 3|Sözcük|Basının sözcükleri
+resim: foto/1f4f0
+soz: გაზეთი = gazete|foto/1f4f0
+soz: სტატია = makale, yazı
+soz: სათაური = başlık
+soz: ჟურნალისტი = gazeteci
+soz: რედაქტორი = yayın yönetmeni, editör
+soz: რედაქცია = yazı işleri
+soz: მკითხველი = okur
+soz: ახალი ამბავი = haber (yeni olay)
+soz: წყარო = kaynak; pınar
+soz: ინტერვიუ = söyleşi
+anlat: {წყარო} iki anlamlıdır: dağdaki pınar ve haberin kaynağı. Türkçedeki “kaynak” da öyle! İkisi de bir şeyin çıktığı yerdir.
+anlat: {ახალი ამბავი} tam tamına “yeni öykü”dür. Haber, dünün masalıdır!
+orn: სტატიას კარგი სათაური აქვს. = Yazının iyi bir başlığı var.
+orn: ჟურნალისტი წყაროს ეძებს. = Gazeteci kaynak arıyor.
+[dene]
+sec|{წყარო} hangi iki anlama gelir?|pınar ve kaynak|haber ve okur;başlık ve taş;dağ ve gazete|Türkçedeki gibi.
+sec|Gazeteyi okuyan kimdir?|{მკითხველი}|{რედაქტორი};{ჟურნალისტი};{წყარო}|{კითხვა} okuma.
+dinle|{სათაური ძალიან გრძელია.}|Başlık çok uzun.|Yazı çok kısa.;Gazete çok eski.;Başlık yok.|{სათაური} başlık.
+[test]
+sec|{რედაქტორი} ne yapar?|yazıları seçer ve düzeltir|gazeteyi satar;resim çizer;haber okur, geçer|Yayın yönetmeni.
+sec|Yazının en üstünde ne bulunur?|{სათაური}|{წყარო};{რედაქცია};{ინტერვიუ}|Başlık.
+sirala|“Gazeteci kaynak arıyor.”|{ჟურნალისტი წყაროს ეძებს.}|{წყარომ}|Nesne {-ს} alır.
+sec|{ახალი ამბავი} tam tamına ne demektir?|yeni öykü|eski gazete;kötü haber;büyük harf|Haber.
+esle|Eşleştir.|{გაზეთი}=gazete;{სტატია}=makale;{ინტერვიუ}=söyleşi;{ჟურნალისტი}=gazeteci||Basın sözcükleri.
+
+@ 4|Konuşma|Canlı yayın: Müzedeki kedi
+resim: kesif/sa-muze
+soz: სტუდია = stüdyo
+soz: დარაჯი = bekçi
+soz: ტახტი = taht
+soz: დააზიანა = zarar verdi
+soz: წესრიგშია = düzenli, yolunda
+soz: ვისია? = kimin?
+kon: სტუდია: ნინო მუზეუმთან დგას. ნინო, რა მოხდა? = Nino müzenin önünde. Nino, ne oldu?
+kon: ნინო: დღეს დილით მუზეუმში კატა შევიდა. = Bu sabah müzeye bir kedi girdi.
+kon: სტუდია: კატა? = Kedi mi?
+kon: ნინო: დიახ. დარაჯის თქმით, მას მეფის ტახტზე ეძინა. = Evet. Bekçinin dediğine göre kral tahtında uyuyormuş.
+kon: სტუდია: რამე დააზიანა? = Bir şeye zarar vermiş mi?
+kon: ნინო: არა, ყველაფერი წესრიგშია. = Hayır, her şey yolunda.
+kon: სტუდია: ვისია კატა? = Kedi kimin?
+kon: ნინო: ჯერ უცნობია. მაგრამ დირექტორმა თქვა, რომ კატა მუზეუმში დარჩება. = Henüz bilinmiyor. Ama müdür kedinin müzede kalacağını söyledi.
+kon: სტუდია: რატომ? = Neden?
+kon: ნინო: მისი თქმით, დღეს ყველაზე ბევრი სტუმარი მოვიდა! = Onun dediğine göre bugün en çok ziyaretçi gelmiş!
+anlat: Haberin beş sorusu: {რა? სად? როდის? ვინ? რატომ?} (ne, nerede, ne zaman, kim, neden). İlk cümle bunların en az üçünü yanıtlamalı.
+anlat: Şimdi sen konuş: Evinde ya da sokağında olan küçük bir olayı haberci gibi bir dakikada sun. {-ის თქმით} kalıbını en az bir kez kullan.
+[dene]
+sec|Kedi nerede uyuyordu?|{ტახტზე}|{კარზე};{სკამზე};{სურათზე}|Kral tahtında.
+sec|Kedinin sahibi kim?|henüz bilinmiyor|bekçi;müdür;Nino|{ჯერ უცნობია}
+dinle|{ყველაფერი წესრიგშია.}|Her şey yolunda.|Her şey bitti.;Hiçbir şey yok.;Her şey pahalı.|{წესრიგი} düzen.
+[test]
+sec|Müdür kediyi neden müzede tutuyor? (çıkarım)|Ziyaretçi çektiği için.|Fare olduğu için.;Kedi hasta olduğu için.;Sahibi istediği için.|{ყველაზე ბევრი სტუმარი}
+sec|Nino bilgiyi kimlerden aldı?|bekçi ve müdürden|kediden;stüdyodan;kraldan|{-ის თქმით}
+sirala|“Bu sabah müzeye bir kedi girdi.”|{დღეს დილით მუზეუმში კატა შევიდა.}|{კატამ}|Geçişsiz fiilde yapan ek almaz.
+sec|Haberin ilk cümlesinde hangi sorular yanıtlandı?|ne zaman, nerede, kim, ne|yalnız neden;yalnız kim;hiçbiri|Bu sabah – müze – kedi – girdi.
+sec|{ვისია?} ne sorar?|sahibini|nedenini;zamanını;yerini|Kimin?
+
+@ 5|Okuma|“Bugün hiçbir şey olmadı”
+resim: foto/1f4f0
+soz: გამოდიოდა = yayımlanıyordu, çıkıyordu
+soz: ქურდი = hırsız
+soz: ხანძარი = yangın
+soz: ასო = harf
+soz: მეპურე = fırıncı
+soz: კნუტი = yavru kedi
+soz: პირველად = ilk kez
+oku: პატარა ქალაქში ერთი გაზეთი გამოდიოდა. = Küçük bir kentte bir gazete çıkardı.
+oku: რედაქტორი გივი ყოველ დღე ახალ ამბებს ეძებდა. = Yayın yönetmeni Givi her gün haber arardı.
+oku: ერთ დღეს ახალი ამბავი არ იყო: არც ქურდი, არც ხანძარი. = Bir gün haber yoktu: ne hırsız, ne yangın.
+oku: გივიმ დიდი ასოებით დაწერა: „დღეს არაფერი მომხდარა“. = Givi büyük harflerle yazdı: “Bugün hiçbir şey olmadı”.
+oku: მეორე დილით რედაქციაში ხალხი მოვიდა. = Ertesi sabah yazı işlerine insanlar geldi.
+oku: „როგორ თუ არაფერი?“ თქვა მეპურემ. „გუშინ ჩემმა შვილმა პირველი პური გამოაცხო!“ = “Nasıl hiçbir şey?” dedi fırıncı. “Dün çocuğum ilk ekmeğini pişirdi!”
+oku: „ბებიაჩემი პირველად ველოსიპედზე დაჯდა!“ იყვირა ერთმა გოგომ. = “Ninem ilk kez bisiklete bindi!” diye bağırdı bir kız.
+oku: „ჩვენს ეზოში ორი კნუტი დაიბადა“, თქვა მეზობელმა. = “Bizim avluda iki yavru kedi doğdu,” dedi bir komşu.
+oku: გივი წერდა და წერდა. = Givi yazdı da yazdı.
+oku: მეორე დღეს გაზეთს ახალი სათაური ჰქონდა: „გუშინ ყველაფერი მოხდა!“ = Ertesi gün gazetenin yeni bir başlığı vardı: “Dün her şey oldu!”
+anlat: Haber yazmak seçmektir. Neyin haber olduğuna kim karar veriyor? Öykü bunu iki başlıkla sorar.
+anlat: Şimdi sen yaz: Bugün çevrende olan iyi bir şeyi beş cümlelik bir haber yap. Bir başlık bul, beş soruyu yanıtla, bir kişinin sözünü aktar.
+[dene]
+sec|Giviʼnin işi neydi?|{რედაქტორი}|{მეპურე};{დარაჯი};{ქურდი}|Yayın yönetmeni.
+sec|Fırıncının haberi neydi?|Çocuğu ilk ekmeğini pişirdi.|Fırını yandı.;Ekmek pahalandı.;Bisiklet aldı.|{პირველი პური}
+dinle|{დღეს არაფერი მომხდარა.}|Bugün hiçbir şey olmadı.|Bugün her şey oldu.;Dün bir şey oldu.;Bugün kimse gelmedi.|{არაფერი} hiçbir şey.
+[test]
+sec|Givi ne öğrendi? (çıkarım)|Küçük mutluluklar da haberdir.|Yalnız yangın haberdir.;Gazete kapanmalıdır.;Okurlar gazete sevmez.|İki başlığı karşılaştır.
+sec|{როგორ თუ არაფერი?} hangi duyguyu taşır?|şaşkın bir itiraz|korku;uyku;teşekkür|“Nasıl hiçbir şey?”
+sirala|“Avluda iki yavru kedi doğdu.”|{ეზოში ორი კნუტი დაიბადა.}|{კნუტები}|Sayıdan sonra tekil.
+sec|{არც ქურდი, არც ხანძარი} ne demektir?|ne hırsız ne yangın|hem hırsız hem yangın;ya hırsız ya yangın;hırsız yangın çıkardı|{არც … არც …}
+sec|Olaylar hangi sırayla geçti?|başlık – itiraz – yeni başlık|itiraz – başlık – yangın;yeni başlık – uyku – itiraz;yangın – hırsız – ekmek|Öykünün yapısı.
+
+@ 6|Edebiyat|Ilia Çavçavadze ve “İveria”
+resim: foto/1f58d
+soz: დააარსა = kurdu
+soz: ყოველდღე = her gün
+soz: საზოგადოება = toplum; dernek
+soz: თავმჯდომარე = başkan
+soz: დამფუძნებელი = kurucu
+oku: ილია ჭავჭავაძე მწერალი, პოეტი და ჟურნალისტი იყო. = Ilia Çavçavadze yazar, şair ve gazeteciydi.
+oku: ის ათას რვაას ოცდაჩვიდმეტ წელს ყვარელში დაიბადა. = 1837 yılında Kvareliʼde doğdu.
+oku: ათას რვაას სამოცდაჩვიდმეტ წელს მან გაზეთი „ივერია“ დააარსა. = 1877 yılında “İveria” gazetesini kurdu.
+oku: გაზეთი ჯერ კვირაში ერთხელ გამოდიოდა, მერე ყოველდღე. = Gazete önce haftada bir, sonra her gün çıktı.
+oku: „ივერია“ სკოლაზე, ენაზე და ისტორიაზე წერდა. = “İveria” okul, dil ve tarih üzerine yazardı.
+oku: ილია წერა-კითხვის საზოგადოების ერთ-ერთი დამფუძნებელი იყო. = Ilia, okuma yazma derneğinin kurucularından biriydi.
+kultur: “İveria”, Gürcistanʼın eski adı “İberya”dan gelir. 1877ʼde haftalık başladı, bir süre dergi olarak çıktı, 1886ʼda günlük gazete oldu, 1906ʼda kapandı. Okuma yazma derneği 1879ʼda kuruldu, okullar ve kitaplıklar açtı. Kurucuları arasında Gogebaşvili de vardı!
+anlat: Bir dilin yaşaması için yalnız şiir yetmez: ders kitabı, sözlük ve gazete de gerekir. Gogebaşvili birincisini, Sulhan-Saba ikincisini, Ilia üçüncüsünü verdi.
+anlat: Dil köşesi: {დამფუძნებელი} (kurucu) sözcüğünde {ფუძე} (temel, kök) vardır. Kurucu, temel atandır!
+soz: ფუძე = temel, kök
+[dene]
+sec|“İveria” gazetesini kim kurdu?|Ilia Çavçavadze|Şota Rustaveli;Barbare Corcadze;Sulhan-Saba Orbeliani|{დააარსა} kurdu.
+sec|“İveria” ilk olarak ne sıklıkla çıkardı?|haftada bir|her gün;yılda bir;ayda iki|{კვირაში ერთხელ}
+dinle|{გაზეთი ყოველდღე გამოდიოდა.}|Gazete her gün çıkardı.|Gazete dün çıktı.;Gazete artık çıkmıyor.;Gazete her yıl çıkardı.|{ყოველდღე} her gün.
+[test]
+sec|Gazete hangi konulara önem veriyordu?|okul, dil, tarih|spor, moda, yemek;yalnız hava durumu;yalnız masallar|{სკოლაზე, ენაზე და ისტორიაზე}
+sec|Okuma yazma derneği gazeteye nasıl yardım etmiş olur? (çıkarım)|Okuma bilenler artınca okur da artar.|Gazeteyi bedava basar.;Haberleri çizer.;Gazeteyi kapatır.|Okur yoksa gazete de yok.
+sirala|“Ilia yazar ve gazeteciydi.”|{ილია მწერალი და ჟურნალისტი იყო.}|{ილიამ}|{იყო} ile yapan ek almaz.
+sec|{დამფუძნებელი} ne demektir?|kurucu|okur;yıkıcı;öğrenci|{ფუძე} temel.
+esle|Eşleştir.|{დააარსა}=kurdu;{საზოგადოება}=dernek;{თავმჯდომარე}=başkan;{ყოველდღე}=her gün||Basın tarihi.
+
+@@ünite testi
+sec|Boşluğa ne gelir? {დარაჯ___ თქმით, კარი ღია იყო.}|{ის}|{მა};{ი};{ზე}|Bekçinin dediğine göre.
+sec|{უცნობია} ne demektir?|bilinmiyor|biliniyor;ünlüdür;bence|{უ-}
+dinle|{ჩემი აზრით, სტატია კარგია.}|Bence yazı iyi.|Yazı kötü.;Yazıyı ben yazdım.;Yazı benim değil.|{ჩემი აზრით} bence.
+sirala|“Gazete her gün çıkıyor.”|{გაზეთი ყოველდღე გამოდის.}|{გაზეთმა}|{გამოდის} çıkıyor.
+sec|Hangisi olgudur?|{მუზეუმი ათ საათზე იხსნება.}|{მუზეუმი მოსაწყენია.};{მუზეუმი მშვენიერია.};{მგონია, მუზეუმი დიდია.}|Kanıtlanabilir.
+sec|{სათაური} nedir?|başlık|kaynak;okur;yangın|Yazının üstü.
+sec|Haberin beş sorusundan biri hangisidir?|{როდის?}|{რა ღირს?};{გცივა?};{გინდა?}|Ne zaman?
+dinle|{რა მოხდა?}|Ne oldu?|Kim geldi?;Ne istiyorsun?;Ne zaman?|{მოხდა} oldu.
+esle|Eşleştir.|{ხანძარი}=yangın;{ქურდი}=hırsız;{მეპურე}=fırıncı;{დარაჯი}=bekçi||Haber kahramanları.
+yaz|“Gazete” sözcüğünü Gürcüce yaz.|{გაზეთი}||{გ ა ზ ე თ ი}
