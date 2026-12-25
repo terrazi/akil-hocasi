@@ -1,0 +1,286 @@
+@ 1
+tablo: Soru nasıl aktarılır?|Asıl soru;Aktarılmışı|{სად ცხოვრობ?};{მკითხა, სად ვცხოვრობ}|{რა გქვია?};{მკითხა, რა მქვია}|{მოხვალ?};{მკითხა, მოვალ თუ არა}|{რატომ იცინი?};{მკითხა, რატომ ვიცინი}
+anlat: Kişi değişimi Türkçedekiyle aynıdır: “Nerede oturuyorsun?” → “Nerede oturduğumu sordu.” Yalnız Gürcücede fiil çekimli kalır, Türkçede “-duğu” olur.
+anlat: Dolaylı soru yalnız “sordu” ile gelmez: {არ ვიცი} (bilmiyorum), {მაინტერესებს} (merak ediyorum), {ვერ გავიგე} (anlayamadım), {მითხარი} (söyle bana) da aynı kalıbı ister.
+yanlis: {მკითხა, რომ სად ვცხოვრობ.}|{მკითხა, სად ვცხოვრობ.}|Soru sözcüğü varsa {რომ} gerekmez.
+yanlis: {არ ვიცი, თუ მოვა.}|{არ ვიცი, მოვა თუ არა.}|“-ip -mediği”: {... თუ არა}
+soz: ვერ გავიგე = anlayamadım
+soz: მითხარი = bana söyle
+soz: შემეკითხა = bana sordu, danıştı
+soz: დაკითხვა = sorgu
+soz: საიდან = nereden
+soz: რამდენი ხანი = ne kadar süre
+soz: გაარკვია = araştırıp buldu, açıklığa kavuşturdu
+orn: ვერ გავიგე, საიდან მოდიოდა ხმა. = Sesin nereden geldiğini anlayamadım.
+orn: მითხარი, რა მოხდა! = Bana ne olduğunu söyle!
+orn: ექიმმა მკითხა, რამდენი ხანი მტკიოდა თავი. = Doktor bana başımın ne kadar süredir ağrıdığını sordu.
+orn: პოლიციელმა გაარკვია, ვინ დარეკა. = Polis kimin aradığını buldu.
+soz: მოხდა = oldu, gerçekleşti
+kon: ბებია: ექიმმა რა გკითხა? = Doktor sana ne sordu?
+kon: ბაბუა: მკითხა, ვსვამ თუ არა წამალს. = İlacı içip içmediğimi sordu.
+kon: ბებია: და რა უთხარი? = Sen ne dedin?
+kon: ბაბუა: ვუთხარი, რომ ვსვამ. = İçtiğimi söyledim.
+kon: ბებია: მართლა სვამ? = Gerçekten içiyor musun?
+kon: ბაბუა: ... მან არ მკითხა, რომელს. = ... O bana hangisini diye sormadı.
+soz: ვსვამ = içiyorum
+soz: წამალი = ilaç
+[dene]
+sec|{„რა გქვია?“} sorusu nasıl aktarılır?|{მკითხა, რა მქვია.}|{მკითხა, რა გქვია.};{მკითხა, რომ რა მქვია.};{მითხრა, რა ჰქვია.}|Kişi değişir: {მქვია}
+sec|Dede doktora neyi söylemedi?|hangi ilacı içtiğini|adını;yaşını;evini|{მან არ მკითხა, რომელს}
+[test]
+esle|Soruyu aktarılmış biçimiyle eşleştir.|{სად მიდიხარ?}={სად მივდივარ};{მოხვალ?}={მოვალ თუ არა};{ვინ ხარ?}={ვინ ვარ};{რა გინდა?}={რა მინდა}||Bana sordu: ...
+sirala|“Bana ne olduğunu söyle!”|{მითხარი, რა მოხდა!}|{რომ}|Soru sözcüğü bağlar.
+sec|Boşluğa ne gelir? {მაინტერესებს, მოვა ___.}|{თუ არა}|{რომ};{ან};{რა}|gelip gelmeyeceğini
+
+@ 2
+tablo: “Dedi”nin ses düğmesi|Ses;Fiil|çok alçak;{დაიჩურჩულა}|normal;{თქვა}|yüksek;{იყვირა}|kızgın;{დაიღრიალა}|gülerek;{იხუმრა}|düşünerek;{ჩაილაპარაკა}
+tablo: Söz ve tutum|Fiil;Ardından|{დაჰპირდა};{რომ დაეხმარება}|{აღიარა};{რომ შეცდა}|{იუარა};{რომ იქ იყო}|{გააფრთხილა};{რომ მოყინულია}
+anlat: Bu fiiller sözün yanında tutumu da taşır: {აღიარა} dersen, anlatıcı “suçluydu” demiş olur; {თქვა} dersen yorumsuz kalır. Haber dili {თქვა} sever, öykü dili ötekileri.
+yanlis: {დედამ დაჰპირდა.}|{დედა დაჰპირდა.}|{დაჰპირდა}: söz veren ek almaz.
+yanlis: {ლუკამ სთხოვა ანა წიგნი.}|{ლუკამ ანას წიგნი სთხოვა.}|Rica edilen kişi {-ს} alır.
+soz: დაიღრიალა = kükredi, haykırdı
+soz: იხუმრა = şaka yaptı
+soz: გააფრთხილა = (onu) uyardı
+soz: დაეთანხმა = ona hak verdi
+soz: შეეკამათა = ona karşı çıktı, tartıştı
+soz: დაამატა = ekledi
+soz: განაცხადა = bildirdi, açıkladı
+orn: „და ნაყინიც!“ – დაამატა ზურამ. = Zura “Bir de dondurma!” diye ekledi.
+orn: მძღოლმა გაგვაფრთხილა, რომ გზა მოყინულია. = Sürücü yolun buzlu olduğu konusunda bizi uyardı.
+orn: დირექტორმა განაცხადა, რომ ხვალ გაკვეთილები არ იქნება. = Müdür yarın ders olmayacağını açıkladı.
+orn: ანა ჯერ შეეკამათა, მერე დაეთანხმა. = Ana önce karşı çıktı, sonra hak verdi.
+soz: მოყინულია = buzludur
+soz: გაგვაფრთხილა = bizi uyardı
+[dene]
+sec|Bir sır söylenirken hangi fiil uyar?|{დაიჩურჩულა}|{დაიღრიალა};{განაცხადა};{იყვირა}|fısıldadı
+sec|“Bir de ...” diyen kişi ne yapmış olur?|{დაამატა}|{იუარა};{სთხოვა};{გააფრთხილა}|ekledi
+[test]
+esle|Fiili anlamıyla eşleştir.|{აღიარა}=itiraf etti;{იუარა}=inkâr etti;{იხუმრა}=şaka yaptı;{დაეთანხმა}=hak verdi||Dediden fazlası
+sirala|“Müdür yarın ders olmayacağını açıkladı.”|{დირექტორმა განაცხადა, რომ ხვალ გაკვეთილები არ იქნება.}|{დირექტორი}|{განაცხადა}: açıklayan {-მა}
+sec|Tarafsız haberde hangisi yeğlenir?|{თქვა}|{აღიარა};{დაიღრიალა};{იუარა}|Yorum katmaz.
+
+@ 3
+tablo: Doğru ailesi, yalan ailesi|Doğru;Yalan|{სიმართლე};{ტყუილი}|{მართალი};{მატყუარა}|{ნამდვილი};{ყალბი}|{გულწრფელი};{ცბიერი}|{ნდობა};{ეჭვი}
+anlat: “Beyaz yalan” Gürcücede de {თეთრი ტყუილი} diye bilinir: kimseyi incitmemek için söylenen küçük yalan. Sence zararsız mı? {ჩემი აზრით ...} ile bir tümce kur.
+yanlis: {შენ სიმართლე ხარ.} (haklısın)|{შენ მართალი ხარ.}|{მართალი} haklı (sıfat), {სიმართლე} gerçek (ad)
+soz: ყალბი = sahte
+soz: ნდობა = güven
+soz: ეჭვი = kuşku
+soz: მოწმე = tanık
+soz: დანაშაული = suç
+soz: უდანაშაულო = suçsuz
+soz: სასამართლო = mahkeme
+soz: ფიცი = ant, yemin
+orn: ნდობა წლობით შენდება და ერთ წუთში ინგრევა. = Güven yıllarca kurulur, bir dakikada yıkılır.
+orn: მოწმემ თქვა, რომ არაფერი უნახავს. = Tanık hiçbir şey görmediğini söyledi.
+orn: მოსამართლემ ის უდანაშაულოდ ცნო. = Yargıç onu suçsuz buldu.
+orn: ყალბი ფული ვერ გავარჩიე. = Sahte parayı ayırt edemedim.
+soz: ინგრევა = yıkılıyor
+soz: ცნო = (öyle) kabul etti, tanıdı
+soz: გავარჩიე = ayırt ettim
+kultur: Yunanlı düşünür Epimenidesʼe bağlanan ünlü bir bilmece vardır: Giritli biri “Bütün Giritliler yalancıdır” derse doğru mu söyler, yalan mı? Doğruysa yalandır, yalansa ... İki bin beş yüz yıldır düşünürleri uğraştıran bu bilmeceye “yalancı paradoksu” denir.
+[dene]
+sec|“Haklısın.” hangisidir?|{მართალი ხარ.}|{სიმართლე ხარ.};{ტყუილი ხარ.};{მოწმე ხარ.}|{მართალი} haklı
+sec|{ყალბი} para nasıldır?|sahte|yeni;eski;yabancı|{ნამდვილი} gerçek
+[test]
+esle|Karşıtları eşleştir.|{სიმართლე}={ტყუილი};{ნამდვილი}={ყალბი};{ნდობა}={ეჭვი};{დამნაშავე}={უდანაშაულო}||Doğru ve yalan
+sirala|“Tanık hiçbir şey görmediğini söyledi.”|{მოწმემ თქვა, რომ არაფერი უნახავს.}|{მოწმე}|Söyleyen: {-მ}
+dinle|{ნდობა ერთ წუთში ინგრევა.}|Güven bir dakikada yıkılır.|Güven bir dakikada kurulur.;Bir dakika bekle.;Evi bir günde yıktılar.|{ნდობა} güven
+
+@ 4
+tablo: Sorgu soruları|Neyi öğrenir?;Soru|yer;{სად იყავი რვა საათზე?}|tanık;{ვინ იყო შენთან?}|ayrıntı;{რა ფერის იყო?}|sıra;{მერე რა მოხდა?}|emin mi?;{დარწმუნებული ხარ?}
+anlat: Doğru anlatan “Hatırlamıyorum” diyebilir, bu normaldir. Uyduran ise her şeye çabucak yanıt verir ve öyküsünü hep aynı sözcüklerle anlatır. Onun için sondan başa anlattır!
+yanlis: {სად იყავი, როცა რვა საათი?}|{სად იყავი რვა საათზე?}|Saat: {-ზე}
+soz: ალიბი = kanıtlı mazeret, alibi
+soz: დეტალი = ayrıntı
+soz: დაბნა = şaşırttı, aklını karıştırdı
+soz: ერთი და იგივე = aynı, tıpatıp aynı
+soz: შეთანხმდნენ = anlaştılar
+soz: დამტკიცება = kanıtlama
+soz: მონათხრობი = anlatılan, anlatı
+orn: დეტალები სიმართლეს ამბობენ. = Ayrıntılar gerçeği söyler.
+orn: ბიჭები წინასწარ შეთანხმდნენ. = Oğlanlar önceden anlaşmıştı.
+orn: ორივემ ერთი და იგივე თქვა, სიტყვასიტყვით. = İkisi de sözcüğü sözcüğüne aynı şeyi söyledi.
+orn: შეგიძლია, ამბავი ბოლოდან მომიყვე? = Olayı bana sondan anlatabilir misin?
+soz: წინასწარ = önceden
+soz: მომიყვე = bana anlat, anlatasın
+kon: დედა: ვინ დახატა კედელზე? = Duvara kim resim yaptı?
+kon: ზურა: მე არა. კატამ. = Ben değil. Kedi.
+kon: დედა: კატამ? და რა დახატა? = Kedi mi? Ne çizmiş?
+kon: ზურა: თავისი თავი. = Kendini.
+kon: დედა: აქ შენი სახელი წერია. = Burada senin adın yazıyor.
+kon: ზურა: ჰო ... მან მაჩუქა. = Ha ... Bana armağan etti.
+kon: დედა: ძალიან ნიჭიერი კატა გვყავს. = Çok yetenekli bir kedimiz var.
+kon: ზურა: კი, მაგრამ კედელს მე გავრეცხავ. = Evet ama duvarı ben yıkayacağım.
+soz: მაჩუქა = bana armağan etti
+soz: ნიჭიერი = yetenekli
+soz: გავრეცხავ = yıkayacağım
+[dene]
+sec|Zura sonunda dolaylı yoldan ne yaptı?|Suçunu kabul etti.|Kediyi kovdu.;Annesini suçladı.;Ağladı.|{კედელს მე გავრეცხავ}
+sec|Uyduran birini nasıl yakalarsın?|Öyküyü sondan anlattırırım.|Bağırırım.;Hiç sormam.;Aynı soruyu fısıldarım.|Sırayı değiştirmek zorlar.
+[test]
+esle|Soruyu amacıyla eşleştir.|{სად იყავი?}=yer;{ვინ იყო შენთან?}=tanık;{რა ფერის იყო?}=ayrıntı;{დარწმუნებული ხარ?}=kesinlik||Sorgu
+sirala|“Ayrıntılar her zaman gerçeği söyler.”|{დეტალები ყოველთვის სიმართლეს ამბობენ.}|{სიმართლე}|{ამბობენ}: söylenen {-ს}
+sec|{წინასწარ შეთანხმდნენ} ne demektir?|önceden anlaşmışlar|sonradan kavga etmişler;birlikte gitmişler;anlamamışlar|{წინასწარ} önceden
+
+@ 5
+tablo: Köylünün tuzağı|Kral ne derse?;Sonuç|{ტყუილია!};{ოქროს ვაშლი}|{მართალია!};{ერთი ქოთანი ოქრო}
+anlat: Bu düzene mantıkta “ikilem” ({დილემა}) denir: İki kapı da aynı yere çıkar. Köylü kazanmayı değil, kralın kaybetmemesini olanaksız kıldı.
+anlat: Bir kral daha! Sulhan-Sabaʼnın kitabındaki bir kıssadan esinlenerek, kendi sözlerimizle:
+oku: ერთ მეფეს ცალი თვალი არ ჰქონდა და კოჭლობდა. = Bir kralın bir gözü yoktu ve topallıyordu.
+oku: მან მხატვარი დაიბარა: „დამხატე, მაგრამ კარგად!“ = Ressam çağırttı: “Beni çiz ama güzel çiz!”
+oku: პირველმა მხატვარმა მეფე ისეთი დახატა, როგორიც იყო. მეფე გაბრაზდა: „შენ მე დამცინი!“ = Birinci ressam kralı nasılsa öyle çizdi. Kral kızdı: “Benimle alay ediyorsun!”
+oku: მეორემ ლამაზი მეფე დახატა, ორი თვალით და სწორი ფეხებით. „ეს ტყუილია!“ – იყვირა მეფემ. = İkincisi iki gözlü, düzgün bacaklı güzel bir kral çizdi. Kral “Bu yalan!” diye bağırdı.
+oku: მესამე მხატვარი დიდხანს ფიქრობდა. = Üçüncü ressam uzun uzun düşündü.
+oku: მან მეფე ნადირობისას დახატა: მუხლი ქვაზე ედო, ცალი თვალი კი დახუჭული ჰქონდა, რადგან ისარს უმიზნებდა. = Kralı avda çizdi: Dizini bir taşa dayamıştı, bir gözü ise kapalıydı, çünkü okla nişan alıyordu.
+oku: სურათში ტყუილი არ იყო. შეურაცხყოფაც არ იყო. = Resimde yalan yoktu. Aşağılama da yoktu.
+oku: მეფემ დიდხანს უყურა და გაიღიმა. = Kral uzun uzun baktı ve gülümsedi.
+soz: ცალი = tek, bir tanesi
+soz: კოჭლობდა = topallıyordu
+soz: დამცინი = benimle alay ediyorsun
+soz: ნადირობა = av, avlanma
+soz: მუხლი = diz
+soz: უმიზნებდა = nişan alıyordu
+soz: ისარი = ok
+soz: შეურაცხყოფა = aşağılama, hakaret
+yanlis: {მხატვარი მეფე დახატა.}|{მხატვარმა მეფე დახატა.}|Çizen {-მა}, çizilen ek almaz.
+orn: სიმართლის თქმაც ხელოვნებაა. = Gerçeği söylemek de bir sanattır.
+orn: ნუ დამცინი, მე ვცდილობ! = Benimle alay etme, çabalıyorum!
+soz: ხელოვნება = sanat
+soz: ვცდილობ = çabalıyorum
+[dene]
+sec|Üçüncü ressam kralı nasıl çizdi?|avda nişan alırken|uyurken;tahtında;atının üstünde|{ნადირობისას}
+sec|İkinci ressamın yanlışı neydi?|gerçeği gizledi|kralı çirkin çizdi;resmi bitirmedi;boya kullanmadı|{ეს ტყუილია!}
+[test]
+sirala|“Gerçeği söylemek de bir sanattır.”|{სიმართლის თქმაც ხელოვნებაა.}|{ტყუილი}|“Gerçeğin söylenmesi”: {სიმართლის თქმა}
+sec|Bu kıssanın dersi nedir? (çıkarım)|Gerçek, incitmeden de söylenebilir.|Krallar resim sevmez.;Yalan her zaman kazanır.;Ressamlar avlanmalıdır.|Doğru bakış açısını seçti.
+esle|Ressamı sonucuyla eşleştir.|birinci={შენ მე დამცინი!};ikinci={ეს ტყუილია!};üçüncü={გაიღიმა};kral={დამხატე!}||Üç resim, bir kral
+
+@ 6
+tablo: Kıssa, masal, fabl|Tür;Kahraman;Amaç|{იგავი};insan ya da hayvan;ders|{ზღაპარი};dev, prens ...;eğlence|{იგავ-არაკი};hayvan;ders
+anlat: Sabaʼnın kıssaları çok kısadır; çoğu yarım sayfayı geçmez. Kısalığın gücü: Okur boşlukları kendi doldurur ve dersi kendi bulmuş gibi olur.
+yanlis: {საბა ლექსიკონი შეადგინა.}|{საბამ ლექსიკონი შეადგინა.}|Bitmiş geçişli iş: {-მ}
+soz: მორალი = kıssadan hisse, ders
+soz: არაკი = kısa öğretici öykü
+soz: ელჩი = elçi
+soz: გამოგზავნა = gönderdi
+soz: დახმარება = yardım
+soz: მოკლედ = kısaca
+soz: გადამწყვეტი = belirleyici
+orn: ამ იგავის მორალი მარტივია: ჯერ მოუსმინე. = Bu kıssanın dersi yalındır: Önce dinle.
+orn: საბა ქართველი ელჩი იყო ევროპაში. = Saba, Avrupaʼda Gürcü elçisiydi.
+orn: მოკლედ რომ ვთქვა, დაგვაგვიანდა. = Kısacası geç kaldık.
+orn: კარგი იგავი კითხვით მთავრდება. = İyi kıssa soruyla biter.
+kultur: Saba 1713–1714ʼte Kral VI. Vahtang için yardım aramaya Avrupaʼya gitti. İstanbul ve Marsilya üzerinden Parisʼe vardı, Fransa Kralı XIV. Louis onu kabul etti. Yolculuğunu bir gezi kitabında anlattı.
+kon: ელენე: საბა საფრანგეთის მეფეს შეხვდა?! = Saba Fransa kralıyla mı görüştü?!
+kon: მასწავლებელი: დიახ, ლუი მეთოთხმეტეს. = Evet, On Dördüncü Louis ile.
+kon: ელენე: და რა ენაზე ლაპარაკობდნენ? = Hangi dilde konuşuyorlardı?
+kon: მასწავლებელი: თარჯიმანი ჰყავდათ. = Çevirmenleri vardı.
+kon: ელენე: ნეტავ თარჯიმანი რას ფიქრობდა? = Acaba çevirmen ne düşünüyordu?
+kon: მასწავლებელი: აი, შესანიშნავი თემა იგავისთვის! = İşte kıssa için harika bir konu!
+soz: თარჯიმანი = çevirmen (sözlü)
+soz: ნეტავ = acaba; keşke
+[dene]
+sec|Saba Parisʼte kiminle görüştü?|Fransa Kralı XIV. Louis ile|Rustaveli ile;Wardrop ile;Papa ile Parisʼte|1714
+sec|{მორალი} öyküde nedir?|çıkarılan ders|kahraman;başlık;yazarın adı|kıssadan hisse
+[test]
+esle|Türü tanımıyla eşleştir.|{იგავი}=ders veren kısa öykü;{ლექსიკონი}=sözcükler kitabı;{ზღაპარი}=masal;{ანდაზა}=atasözü||Söz türleri
+sirala|“İyi kıssa soruyla biter.”|{კარგი იგავი კითხვით მთავრდება.}|{კითხვა}|{-ით} ile
+sec|{მოკლედ რომ ვთქვა} ne zaman söylenir?|özetlerken|başlarken;özür dilerken;vedalaşırken|kısacası
+
+@ 7|Konuşma|Pasta mahkemesi
+anlat: Sınıfta canlandırma: Öğretmenler odasındaki pasta kaybolmuş! Yargıç Medea, sanık Gia, tanıklar Nino ve temizlikçi Tina. Dinle, kararı sen ver.
+kon: მედეა: ბრალდებულო, გისმენთ. სად იყავით სამ საათზე? = Sanık, sizi dinliyoruz. Saat üçte neredeydiniz?
+kon: გია: ბიბლიოთეკაში, თქვენო პატიოსნებავ. = Kitaplıktaydım, sayın yargıç.
+kon: მედეა: მოწმე ნინო, მართალია? = Tanık Nino, doğru mu?
+kon: ნინო: ის იქ იყო, მაგრამ მკითხა, სად ინახება კოვზები. = Oradaydı ama bana kaşıkların nerede durduğunu sordu.
+kon: მედეა: ბიბლიოთეკაში?! = Kitaplıkta mı?!
+kon: გია: ჩაისთვის! ჩაისთვის მინდოდა! = Çay için! Çay için istemiştim!
+kon: მედეა: ქალბატონო თინა, თქვენ რა ნახეთ? = Tina Hanım, siz ne gördünüz?
+kon: თინა: ვნახე, რომ ტორტი უკვე დილით აღარ იყო. სამ საათზე არა! = Pastanın daha sabahtan olmadığını gördüm. Saat üçte değil!
+kon: მედეა: მაშ ვინ შეჭამა? = O zaman kim yedi?
+kon: თინა: ... თქვენო პატიოსნებავ, თქვენს მანტიაზე კრემია. = ... Sayın yargıç, cübbenizde krema var.
+kon: მედეა: სხდომა დახურულია! = Oturum kapanmıştır!
+soz: ბრალდებული = sanık
+soz: თქვენო პატიოსნებავ = sayın yargıç (seslenirken)
+soz: მანტია = cübbe
+soz: კრემი = krema
+soz: სხდომა = oturum
+soz: განაჩენი = karar, hüküm
+soz: ინახება = saklanıyor, duruyor
+soz: დამლაგებელი = temizlik görevlisi
+tablo: Mahkeme dili|Kim?;Söz|{მოსამართლე};{გისმენთ! / განაჩენი ...}|{ბრალდებული};{მე უდანაშაულო ვარ!}|{მოწმე};{მე ვნახე, რომ ...}|{ადვოკატი};{გთხოვთ, გაითვალისწინოთ ...}
+yanlis: {მოწმემ ვნახე, რომ ...}|{მოწმემ ნახა, რომ ...}|Tanık: üçüncü kişi {ნახა}
+soz: გაითვალისწინოთ = göz önüne alasınız
+soz: ადვოკატი = avukat
+orn: მე უდანაშაულო ვარ, თქვენო პატიოსნებავ! = Ben suçsuzum, sayın yargıç!
+orn: განაჩენი: ერთი თვე უტორტოდ. = Karar: bir ay pastasız.
+anlat: Konuşma görevi: Kendi mahkemenizi kurun: yargıç, sanık, iki tanık. Suç küçük ve komik olsun. Her tanık en az bir {რომ}, bir dolaylı soru kullansın. Karar şaşırtsın!
+[dene]
+sec|Pastayı kim yemiş olabilir?|yargıç Medea|Gia;Nino;Tina|{თქვენს მანტიაზე კრემია}
+sec|Giaʼyı ne kuşkulu gösterdi?|kitaplıkta kaşık sorması|koşması;kremalı elleri;gülmesi|{სად ინახება კოვზები}
+dinle|{მე უდანაშაულო ვარ!}|Ben suçsuzum!|Ben tanığım!;Ben yargıcım!;Suç senin!|{უდანაშაულო}
+sirala|“Tanık krema gördüğünü söyledi.”|{მოწმემ თქვა, რომ კრემი ნახა.}|{მოწმე}|{-მ ... რომ ...}
+yaz|“Tanık” sözcüğünü Gürcüce yaz.|{მოწმე}||{მოწ-მე}
+[test]
+sec|Tinaʼnın sözü neden önemliydi?|Pasta sabahtan kayıptı.|Giaʼyı gördü.;Kaşığı buldu.;Pastayı o yaptı.|{უკვე დილით აღარ იყო}
+esle|Kişiyi rolüyle eşleştir.|{მედეა}={მოსამართლე};{გია}={ბრალდებული};{ნინო}={მოწმე};{თინა}={დამლაგებელი}||Pasta mahkemesi
+dinle|{სხდომა დახურულია!}|Oturum kapanmıştır!|Kapıyı kapatın!;Mahkeme açıldı!;Dükkân kapalı!|{დახურულია} kapalıdır
+sirala|“Kaşıkların nerede durduğunu sordu.”|{მან მკითხა, სად ინახება კოვზები.}|{რომ}|Soru sözcüğü bağlar.
+yaz|“Yargıç” sözcüğünü Gürcüce yaz.|{მოსამართლე}||{მო-სა-მართ-ლე}
+sec|{უტორტოდ} ne demektir?|pastasız|pastalı;pastacı;pasta gibi|{უ-...-ოდ}
+sec|Adil bir yargıç önce ne yapar?|iki tarafı da dinler|kararı açıklar;tanığı kovar;güler|{გისმენთ}
+sec|Bu sahnede güldüren ne?|Yargılayanın suçlu çıkması|Pastanın çok büyük olması;Kaşığın kaybolması;Kitaplığın kapalı olması|Tersine dönüş
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özeti oku. Sonra dün duyduğun bir konuşmayı aktarma kalıplarıyla anlat.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Soru aktarma;{მკითხა, სად ვცხოვრობ}|-ip -mediği;{მოვა თუ არა}|Merak;{მაინტერესებს, ვინ ...}|İtiraf;{აღიარა, რომ ...}|Uyarı;{გააფრთხილა, რომ ...}|Haklısın;{მართალი ხარ}|Kısacası;{მოკლედ რომ ვთქვა}
+anlat: Çeviri tuzağı: Türkçe “sordu” bir kişiyle “-e”, Gürcücede de {-ს} ister: {ნინოს ჰკითხა} (Ninoʼya sordu). Ama “rica etti”de Türkçe “-den”, Gürcüce yine {-ს}: {ნინოს სთხოვა} (Ninoʼdan rica etti).
+yanlis: {ნინოსგან სთხოვა წიგნი.}|{ნინოს წიგნი სთხოვა.}|Rica edilen kişi: {-ს}
+orn: ვინც სულ იმართლებს თავს, ეჭვს იწვევს. = Durmadan kendini savunan kuşku uyandırır.
+orn: ბრძენი ბევრს კითხულობს და ცოტას ამბობს. = Bilge çok sorar, az söyler.
+orn: არ ვიცი, დაიჯერებ თუ არა, მაგრამ სიმართლეს ვამბობ. = İnanır mısın bilmem ama doğruyu söylüyorum.
+soz: იმართლებს თავს = kendini savunuyor
+soz: იწვევს = yol açıyor, uyandırıyor
+soz: დაიჯერებ = inanacaksın
+kultur: Nasrettin Hoca Güney Kafkasyaʼda “Molla Nasreddin” ({მოლა ნასრედინი}) adıyla tanınır. 1906ʼda Tiflisʼte onun adını taşıyan ünlü bir mizah dergisi çıkmaya başladı; Celil Memmedkuluzadeʼnin yönettiği dergi Azerbaycan Türkçesiyle yayımlanıyor, çizimleriyle bütün bölgeyi hem güldürüyor hem düşündürüyordu.
+oku: სამი კითხვა ბრძენს = Bilgeye üç soru
+oku: ერთი მდიდარი კაცი ბრძენთან მივიდა: „სამი კითხვა მაქვს. კარგად გადაგიხდი.“ = Zengin bir adam bilgeye gitti: “Üç sorum var. İyi para veririm.”
+oku: „ჯერ მითხარი, რამდენ ხანს ვიცოცხლებ.“ = “Önce ne kadar yaşayacağımı söyle.”
+oku: „სანამ არ მოკვდები“, – უპასუხა ბრძენმა. = Bilge “Ölünceye kadar,” diye yanıtladı.
+oku: კაცმა წარბები შეკრა: „მეორე: ვის ვუყვარვარ ნამდვილად?“ = Adam kaşlarını çattı: “İkincisi: Beni gerçekten kim seviyor?”
+oku: „ჰკითხე, როცა ფული აღარ გექნება“. = “Paran kalmayınca sor.”
+oku: „და მესამე: როგორ გავხდე ბრძენი?“ = “Üçüncüsü: Nasıl bilge olurum?”
+oku: ბრძენი დიდხანს დუმდა. კაცი ელოდა. ჩიტი გალობდა, ქარი უბერავდა. = Bilge uzun süre sustu. Adam bekledi. Kuş ötüyor, rüzgâr esiyordu.
+oku: „რატომ არ მპასუხობ?“ – იკითხა ბოლოს. = Sonunda “Neden yanıt vermiyorsun?” diye sordu.
+oku: „უკვე გიპასუხე“, – გაიღიმა ბრძენმა. – „ახლა პირველად მოუსმინე.“ = Bilge gülümsedi: “Yanıtladım bile. Şimdi ilk kez dinledin.”
+soz: გადაგიხდი = sana öderim
+soz: ვიცოცხლებ = yaşayacağım
+soz: წარბები შეკრა = kaşlarını çattı
+soz: დუმდა = susuyordu
+soz: გალობდა = ötüyordu
+soz: უბერავდა = esiyordu
+soz: მოუსმინე = dinledin; dinle!
+anlat: Yazma görevi: Sen bilge ol! Birinin sana sorduğu üç soruyu ve yanıtlarını aktarma kalıplarıyla yaz ({მკითხა, ...}, {ვუპასუხე, რომ ...}). Üçüncü yanıtın sözsüz olsun.
+[dene]
+sec|Bilgenin üçüncü yanıtı neydi?|susmak|uzun bir öğüt;bir kitap;gülmek|{დიდხანს დუმდა}
+sec|“Ninoʼdan kitap rica etti.” hangisidir?|{ნინოს წიგნი სთხოვა.}|{ნინოსგან წიგნი სთხოვა.};{ნინომ წიგნი სთხოვა.};{ნინოზე წიგნი სთხოვა.}|Rica edilen: {-ს}
+sirala|“Bilge çok sorar, az söyler.”|{ბრძენი ბევრს კითხულობს და ცოტას ამბობს.}|{ბრძენმა}|Şimdiki zaman: ek yok
+yaz|“Gerçek” (doğruluk) sözcüğünü Gürcüce yaz.|{სიმართლე}||{სი-მართ-ლე}
+dinle|{მითხარი სიმართლე!}|Bana gerçeği söyle!|Gerçeği biliyorum!;Yalan söyleme!;Haklısın!|{მითხარი} bana söyle
+[test]
+sec|“Beni gerçekten kim seviyor?” sorusunun yanıtı neyi anlatıyor?|Gerçek dost zor günde belli olur.|Para mutluluk getirir.;Kimse kimseyi sevmez.;Dostlar para ister.|{როცა ფული აღარ გექნება}
+sirala|“Gelip gelmeyeceğini merak ediyorum.”|{მაინტერესებს, მოვა თუ არა.}|{რომ}|{თუ არა}
+dinle|{უკვე გიპასუხე.}|Sana çoktan yanıt verdim.|Bana yanıt ver.;Yanıtı bilmiyorum.;Sorumu anladın mı?|{გიპასუხე} sana yanıt verdim
+sec|{აღიარა} ile {იუარა} arasındaki fark ne?|biri itiraf, öteki inkâr|ikisi aynı;biri soru;biri söz verme|Tutum fiilleri
+yaz|“Yalan” sözcüğünü Gürcüce yaz.|{ტყუილი}||{ტყუ-ი-ლი}
+sec|Boşluğa ne gelir? {ექიმმა მკითხა, რა ___.}|{მტკიოდა}|{გტკივა};{რომ};{სტკიოდა}|Bana sordu: neyimin ağrıdığını
+esle|İki yarıyı birleştir.|{მკითხა,}={სად ვცხოვრობ};{აღიარა,}={რომ ტორტი შეჭამა};{არ ვიცი,}={მოვა თუ არა};{მოკლედ}={რომ ვთქვა}||Aktarma kalıpları
+sec|“Yalancı paradoksu” neden çözülemez?|Doğruysa yalan, yalansa doğru olur.|Çok uzundur.;Yunancadır.;Kimse duymamıştır.|Kültür kutusunda anlatıldı.
+
+@@
+sec|{„რატომ იცინი?“} nasıl aktarılır?|{მკითხა, რატომ ვიცინი.}|{მკითხა, რატომ იცინი.};{მკითხა, რომ ვიცინი.};{მითხრა, იცინე.}|Kişi değişir.
+dinle|{მართალი ხარ.}|Haklısın.|Yalan söylüyorsun.;Suçsuzsun.;Doğru mu?|{მართალი}
+sirala|“Luka pastayı yediğini itiraf etti.”|{ლუკამ აღიარა, რომ ტორტი შეჭამა.}|{ლუკა}|{აღიარა}
+sec|{იხუმრა} ne demektir?|şaka yaptı|bağırdı;fısıldadı;söz verdi|{ხუმრობა} şaka
+yaz|“Kuşku” sözcüğünü Gürcüce yaz.|{ეჭვი}||{ეჭ-ვი}

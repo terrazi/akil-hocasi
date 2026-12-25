@@ -1,0 +1,280 @@
+@ 1
+tablo: Which tag?|Sentence;Tag|{It's cold,};{isn't it?}|{You like tea,};{don't you?}|{She left,};{didn't she?}|{They can swim,};{can't they?}|{He hasn't eaten,};{has he?}|{You won't tell,};{will you?}
+tablo: Two melodies|Voice;Meaning|alçalır ↘;“Biliyorum, sen de onayla.”|yükselir ↗;“Emin değilim, gerçekten soruyorum.”
+anlat: İki özel ek daha: {Let's go, shall we?} (gidelim mi, ne dersin?) ve {Be quiet, will you?} (sessiz ol, olur mu?). Kalıp hâlinde öğren.
+yanlis: {You like tea, isn't it?}|{You like tea, don't you?}|{like} → {do}
+yanlis: {Nobody came, didn't they?}|{Nobody came, did they?}|{nobody} zaten olumsuz
+soz: tag = ek; etiket
+soz: shall we? = ne dersin, yapalım mı?
+soz: agree = katılmak, onaylamak
+soz: certain = emin, kesin
+soz: weather = hava durumu
+soz: lovely = çok hoş
+soz: queue = kuyruk (sıra)
+orn: Let's start again, shall we? = Yeniden başlayalım, ne dersin?
+orn: You haven't seen my glasses, have you? = Gözlüğümü görmedin, değil mi?
+orn: Nobody told him, did they? = Ona kimse söylemedi, değil mi?
+orn: It was a good film, wasn't it? = İyi filmdi, değil mi?
+kon: Man: Lovely day, isn't it? = Güzel bir gün, değil mi?
+kon: Woman: It's raining. = Yağmur yağıyor.
+kon: Man: Well, it isn't snowing, is it? = Eh, kar yağmıyor, değil mi?
+kon: Woman: No, it isn't. = Hayır, yağmıyor.
+kon: Man: And the bus is only forty minutes late, isn't it? = Otobüs de yalnız kırk dakika gecikti, değil mi?
+kon: Woman: You're always this happy, aren't you? = Siz hep böyle mutlusunuz, değil mi?
+kon: Man: I'm not waiting for the bus. I like queues. = Otobüs beklemiyorum. Kuyrukları severim.
+kultur: İngilizler tanımadıklarıyla söze çoğu zaman havadan girer: {Lovely day, isn't it?} Bu bir hava raporu değil, “merhaba, dost musun?” demektir. Beklenen yanıt onaydır: {Yes, isn't it?}
+[dene]
+sec|{Nobody came, ___ they?}|{did}|{didn't};{do};{don't}|{nobody} olumsuzdur.
+sec|{Let's dance, ___?}|{shall we}|{don't we};{will you};{isn't it}|{Let's ... shall we?}
+[test]
+esle|Tümceyi ekiyle eşleştir.|{She left,}={didn't she?};{They can swim,}={can't they?};{He hasn't eaten,}={has he?};{Let's go,}={shall we?}||Ek soru
+sirala|“İyi filmdi, değil mi?”|{It was a good film, wasn't it?}|{isn't}|Geçmiş: {wasn't it}
+sec|Ses yükselirse ek soru ne anlatır?|Gerçekten soruyorum.|Kesin biliyorum.;Kızgınım.;Konu bitti.|↗ emin değilim
+
+@ 2
+tablo: Same sound, two spellings|One;Other|{flour} (un);{flower} (çiçek)|{hole} (delik);{whole} (bütün)|{meat} (et);{meet} (buluşmak)|{plane} (uçak);{plain} (sade)|{wait} (beklemek);{weight} (ağırlık)
+tablo: One word, two meanings|Word;Meanings|{bat};yarasa, beyzbol sopası|{bank};banka, ırmak kıyısı|{light};ışık, hafif|{match};maç, kibrit|{letter};mektup, harf
+anlat: Sözcük oyunu ({pun}) iki kapılı oda gibidir: Dinleyen birinci kapıdan girer, son sözcükte ikinci kapı açılır. Türkçedeki “Yüz yüz elliye yüz” gibi!
+yanlis: {I ate the hole cake.}|{I ate the whole cake.}|{hole} delik, {whole} bütün
+soz: pun = sözcük oyunu
+soz: whole = bütün, tamamı
+soz: hole = delik
+soz: weight = ağırlık
+soz: bat = yarasa|foto/1f987
+soz: bank = banka; ırmak kıyısı
+soz: groan = inlemek, oflamak
+soz: riddle = bilmece
+orn: What gets wetter as it dries? A towel! = Kuruladıkça ıslanan nedir? Havlu!
+orn: The whole class groaned at my pun. = Sözcük oyunuma bütün sınıf ofladı.
+orn: Which letter is always hot? T! = Hangi harf hep sıcaktır? T (çay)!
+orn: Why did the bank feel sad? Because it was alone (a loan). = Banka neden üzgündü? Çünkü yalnızdı (a loan: kredi).
+soz: towel = havlu
+soz: loan = kredi, ödünç
+kon: Ollie: What has hands but can't clap? = Elleri olup da alkışlayamayan nedir?
+kon: Dad: A clock. = Saat.
+kon: Ollie: What has a neck but no head? = Boynu olup başı olmayan nedir?
+kon: Dad: A bottle. = Şişe.
+kon: Ollie: What has teeth but can't bite? = Dişleri olup ısıramayan nedir?
+kon: Dad: A comb. Or your grandfather. = Tarak. Ya da deden.
+kon: Grandpa: I heard that! = Bunu duydum!
+soz: clap = alkışlamak
+soz: comb = tarak
+[dene]
+sec|{plane} ile aynı okunan hangisi?|{plain}|{plan};{plant};{play}|uçak – sade
+sec|{What has a neck but no head?}|{a bottle}|{a clock};{a comb};{a giraffe}|şişe
+[test]
+esle|Aynı okunan çiftleri eşleştir.|{flour}={flower};{hole}={whole};{meat}={meet};{wait}={weight}||Sesteşler
+sirala|“Bütün pastayı yedim.”|{I ate the whole cake.}|{hole}|{whole} bütün
+sec|{We sat on the bank and watched the ducks.} Burada {bank} nedir?|ırmak kıyısı|banka;sandalye;köprü|ördekler ipucu
+
+@ 3
+tablo: In a theatre|Word;Türkçe|{stage};sahne (yer)|{scene};sahne (bölüm)|{costume};giysi|{curtain};perde|{audience};seyirci|{applause};alkış
+tablo: Magic verbs|Verb;Example|{turn into};{The frog turned into a prince.}|{disappear};{The coin disappeared.}|{fall under a spell};{She fell under a spell.}|{wake up};{He woke up with long ears.}
+anlat: {stage} ile {scene} ikisi de Türkçede “sahne”dir. {stage} üstünde durduğun tahta zemin, {scene} oyunun bir parçasıdır: {Act 2, Scene 1}. {on the stage}, {in the scene} denir.
+yanlis: {The actors stood on the scene.}|{The actors stood on the stage.}|Zemin: {stage}
+yanlis: {The audience are clapping their hands loud.}|{The audience is clapping loudly.}|Fiili niteleyen: {-ly}
+soz: turn into = -e dönüşmek
+soz: costume = sahne giysisi
+soz: curtain = perde
+soz: applause = alkış
+soz: coin = madeni para
+soz: backstage = kulis
+soz: whisper = fısıldamak
+soz: prompt = (unutulan sözü) fısıldamak
+orn: The curtain opened and everyone stopped talking. = Perde açıldı, herkes sustu.
+orn: He forgot his words, so I whispered them. = Sözlerini unuttu, ben de fısıldadım.
+orn: The costume was so big that two actors could wear it. = Giysi öyle büyüktü ki içine iki oyuncu sığabilirdi.
+orn: Backstage it was darker than in the forest. = Kulis ormandan daha karanlıktı.
+[dene]
+sec|Oyuncular nerede durur?|{on the stage}|{on the scene};{in the applause};{under the audience}|sahne zemini
+sec|{The frog turned into a prince.} ne oldu?|Kurbağa prense dönüştü.|Kurbağa prensi gördü.;Prens kurbağaya döndü.;Prens geri döndü.|{turn into}
+[test]
+esle|Sözcüğü karşılığıyla eşleştir.|{stage}=sahne (zemin);{scene}=sahne (bölüm);{curtain}=perde;{applause}=alkış||Tiyatro
+sirala|“Kurbağa bir prense dönüştü.”|{The frog turned into a prince.}|{turned back}|{turn into}
+sec|Perdenin arkasındaki yere ne denir?|{backstage}|{audience};{ticket};{interval}|kulis
+
+@ 4
+tablo: Giving directions to actors|Say;Meaning|{From the top!};Baştan!|{Louder, please.};Daha yüksek sesle.|{Face the audience.};Seyirciye dön.|{Take five!};Beş dakika ara!|{That's a wrap!};Bitti!
+anlat: Yönetmen eleştirirken önce iyiyi söyler: {That was great, but could you ...?} Buna “sandviç” denir: övgü + istek + övgü. Bottom gibi oyuncularla çalışırken çok işe yarar!
+yanlis: {You were bad. Again!}|{That was a good start. Could you try it more slowly?}|Övgü + kibar istek
+yanlis: {Could you to speak louder?}|{Could you speak louder?}|{could} + yalın fiil
+soz: from the top = baştan (yeniden)
+soz: louder = daha yüksek sesle
+soz: face = -e dönmek, yüzünü dönmek
+soz: take a break = ara vermek
+soz: line = (oyunda) söz, replik
+soz: role = rol
+soz: on purpose = bilerek
+orn: Once more from the top, please! = Baştan bir kez daha lütfen!
+orn: Don't turn your back on the audience. = Seyirciye sırtını dönme.
+orn: Did you fall on purpose or by accident? = Bilerek mi düştün, yanlışlıkla mı?
+orn: She learned all her lines in two days. = Bütün sözlerini iki günde öğrendi.
+kon: Director: You're the wall. Walls don't talk. = Sen duvarsın. Duvarlar konuşmaz.
+kon: Wall: What about a small line? “Hello, I am a wall”? = Küçük bir söz olsa? “Merhaba, ben duvarım”?
+kon: Director: Fine. One line. = Peki. Tek söz.
+kon: Wall: “Hello! I'm a wall. I was built in 1402 by my father ...” = “Merhaba! Ben duvarım. 1402ʼde babam tarafından yapıldım ...”
+kon: Director: Stop! That's four lines! = Dur! Bu dört söz!
+kon: Wall: It's a long wall. = Uzun bir duvar.
+kon: Director: Take five, everybody. I need tea. = Herkese beş dakika ara. Bana çay gerek.
+[dene]
+sec|{From the top!} ne demektir?|Baştan!|Yukarı bak!;Bitti!;Daha sessiz!|Provayı yeniden başlat
+sec|Duvar neden çok konuşuyor?|“Uzun bir duvar” olduğu için|metinde yazdığı için;yönetmen istediği için;hasta olduğu için|{It's a long wall.}
+[test]
+esle|Yönetmenin sözünü anlamıyla eşleştir.|{Take five!}=ara;{From the top!}=baştan;{Louder, please.}=yüksek sesle;{That's a wrap!}=bitti||Prova dili
+sirala|“Bilerek mi düştün?”|{Did you fall on purpose?}|{fell}|{did} + yalın fiil
+sec|Hangisi iyi bir eleştiridir?|{Good start! Could you try it more slowly?}|{That was terrible.};{Why are you here?};{Stop acting.}|Övgü + istek
+
+@ 5
+tablo: Who loves whom?|Moment;Love|{at the start};{Lysander → Hermia}|{after the magic};{Lysander → Helena}|{after more magic};{Demetrius → Helena too}|{at the end};{two happy pairs}
+anlat: Oyunun gülmecesi yanlış anlamadan doğar: Helena sonunda iki genç tarafından da sevilir ama inanmaz, alay ettiklerini sanır. İstediğin şey bir anda gelirse sen de kuşkulanmaz mıydın?
+anlat: Ormandaki sabahı bir de Bottomʼın ağzından okuyalım (ders için yazıldı):
+oku: I am Nick Bottom, a weaver, and I have had a most strange dream. = Ben dokumacı Nick Bottom, pek tuhaf bir düş gördüm.
+oku: In my dream I was handsome, which is normal. But my ears were long, which is not. = Düşümde yakışıklıydım, bu olağan. Ama kulaklarım uzundu, bu değil.
+oku: A queen with wings gave me flowers and asked what I wanted to eat. = Kanatlı bir kraliçe bana çiçekler verdi, ne yemek istediğimi sordu.
+oku: I could have asked for gold. I asked for hay. = Altın isteyebilirdim. Saman istedim.
+oku: Her fairies scratched my head all night. Nobody has ever listened to me so kindly. = Perileri bütün gece başımı kaşıdı. Kimse beni bu kadar sevecenlikle dinlememişti.
+oku: When I woke up, my friends were happy, my head was normal, and the forest was only a forest. = Uyandığımda arkadaşlarım mutluydu, başım olağandı, orman ise yalnızca bir ormandı.
+oku: I told them nothing. But there is a piece of hay in my pocket. = Onlara hiçbir şey anlatmadım. Ama cebimde bir tutam saman var.
+soz: weaver = dokumacı
+soz: hay = saman, kuru ot
+soz: handsome = yakışıklı
+soz: strange = tuhaf
+soz: wings = kanatlar
+soz: pocket = cep
+soz: piece = parça
+yanlis: {I had seen a dream.}|{I had a dream.}|Düş “görülmez”: {have a dream}
+orn: I had a strange dream about a talking spoon. = Konuşan bir kaşıkla ilgili tuhaf bir düş gördüm.
+orn: He looked in his pocket and stopped smiling. = Cebine baktı ve gülümsemesi kesildi.
+[dene]
+sec|Bottom kraliçeden ne istedi?|{hay}|{gold};{flowers};{a crown}|saman
+sec|Cebindeki saman neyi sezdirir?|Belki düş değildi.|Aç olduğunu;Çiftçi olduğunu;Yalan söylediğini|Son tümcenin gücü
+[test]
+sirala|“Tuhaf bir düş gördüm.”|{I had a strange dream.}|{saw}|{have a dream}
+sec|Helena sevildiğine neden inanmaz?|Alay ettiklerini sanır.|Uyuyordur.;Kör olmuştur.;Perileri görmüştür.|Yanlış anlama
+dinle|{Nobody has ever listened to me so kindly.}|Kimse beni bu kadar sevecenlikle dinlememişti.|Beni kimse duymuyor.;Lütfen beni dinle.;Kimseyi dinlemem.|{so kindly}
+
+@ 6
+tablo: Shakespeare's English today|Then;Now|{thou art};{you are}|{thy hand};{your hand}|{wherefore?};{why?}|{farewell};{goodbye}|{aye};{yes}
+tablo: His phrases, our life|Phrase;Meaning|{break the ice};buzları eritmek|{a heart of gold};altın yürek|{in a pickle};başı dertte|{wild-goose chase};boş yere koşturma|{love is blind};aşkın gözü kördür
+anlat: Dikkat: {Wherefore art thou Romeo?} “Neredesin Romeo?” değil, “Neden Romeoʼsun?” demektir. Juliet onu aramıyor; adına, yani aileler arasındaki kavgaya kızıyor.
+yanlis: {wherefore} = nerede|{wherefore} = neden|{where} gibi görünür ama nedeni sorar.
+soz: farewell = elveda
+soz: break the ice = buzları eritmek (ilk sözü etmek)
+soz: heart of gold = altın yürek
+soz: in a pickle = başı dertte
+soz: wild-goose chase = boş yere koşturma
+soz: moon = ay, uydu
+soz: planet = gezegen
+orn: He told a joke to break the ice. = Buzları eritmek için bir fıkra anlattı.
+orn: I've lost my keys and my phone. I'm in a pickle! = Anahtarımı da telefonumu da kaybettim. Başım dertte!
+orn: She shouts a lot, but she has a heart of gold. = Çok bağırır ama altın yüreklidir.
+orn: Looking for that shop was a wild-goose chase. = O dükkânı aramak boş yere koşturmaktı.
+kultur: Uranüsʼün uydularının çoğu adını mitolojiden değil, Shakespeareʼin oyunlarından alır: {Titania}, {Oberon}, {Puck}, {Juliet}, {Ophelia} ... William Herschel ilk ikisini 1787ʼde buldu. Yani periler kralı ile kraliçesi bugün gerçekten gökyüzünde dönüyor!
+kon: Ela: Which planet has a moon called Puck? = Hangi gezegenin Puck adlı uydusu var?
+kon: Sam: Uranus. = Uranüsʼün.
+kon: Ela: And is there a moon called Bottom? = Bottom adlı bir uydu var mı?
+kon: Sam: Not yet. = Henüz yok.
+kon: Ela: He would be so angry. = Çok kızardı.
+kon: Sam: He would want to be the planet! = Gezegenin kendisi olmak isterdi!
+[dene]
+sec|{Wherefore art thou Romeo?} ne sorar?|neden|nerede;ne zaman;kim|{wherefore} = {why}
+sec|Titania ve Oberon hangi gezegenin uydularıdır?|{Uranus}|{Mars};{Jupiter};{Saturn}|1787, Herschel
+[test]
+esle|Deyimi anlamıyla eşleştir.|{break the ice}=buzları eritmek;{in a pickle}=başı dertte;{a heart of gold}=altın yürek;{wild-goose chase}=boş yere koşturma||Shakespeareʼden bugüne
+sirala|“Altın yüreklidir.” (kadın)|{She has a heart of gold.}|{is}|{have a heart of gold}
+sec|{farewell} bugün nasıl söylenir?|{goodbye}|{hello};{well done};{thank you}|elveda
+
+@ 7|Dinleme|Radio play: The night bus to Fairyland
+anlat: Önce metne bakmadan dinle ve şunu bul: Yolcu neyi unutmuş? Sonra satır satır oku. Tiyatro radyoda oynanırsa dekor yoktur; her şeyi ses anlatır.
+kon: Announcer: This is Radio Moonlight. Tonight's play begins at a bus stop, at midnight. = Burası Ayışığı Radyosu. Bu geceki oyun gece yarısı bir durakta başlıyor.
+kon: Holly: Excuse me, this is the number 12, isn't it? = Affedersiniz, bu 12 numara, değil mi?
+kon: Driver: It was, until midnight. Now it's the bus to Fairyland. = Gece yarısına kadar öyleydi. Şimdi Periler Ülkesi otobüsü.
+kon: Holly: You're joking, aren't you? = Şaka yapıyorsunuz, değil mi?
+kon: Driver: Look at the other passengers. = Öteki yolculara bakın.
+kon: Holly: That man has got wings! = Şu adamın kanatları var!
+kon: Passenger: They're new. Do you like them? = Yeni. Beğendiniz mi?
+kon: Holly: They're ... lovely. How much is a ticket? = Çok ... hoş. Bilet kaça?
+kon: Driver: One forgotten thing. = Unutulmuş bir şey.
+kon: Holly: I don't understand. = Anlamadım.
+kon: Driver: Remember something you have forgotten, and tell me. That's the price. = Unuttuğunuz bir şeyi anımsayıp bana söyleyin. Ücret bu.
+kon: Holly: I used to ... I used to sing in the bath. Every day. When did I stop? = Eskiden ... eskiden banyoda şarkı söylerdim. Her gün. Ne zaman bıraktım?
+kon: Driver: That's a return ticket, madam. Sit down, please. = Bu gidiş dönüş bilet eder hanımefendi. Buyurun, oturun.
+kon: Announcer: And if you hear somebody singing on the last bus tonight, sing with her, won't you? = Bu gece son otobüste birinin şarkı söylediğini duyarsanız siz de katılın, olur mu?
+soz: passenger = yolcu
+soz: price = fiyat, ücret
+soz: return ticket = gidiş dönüş bilet
+soz: forgotten = unutulmuş
+soz: announcer = spiker
+soz: madam = hanımefendi
+soz: moonlight = ayışığı
+soz: fairyland = periler ülkesi
+tablo: Listening for tags|Tag;What does she feel?|{isn't it?};pek emin değil|{aren't you?};inanmıyor|{won't you?};kibarca rica ediyor
+anlat: Dinleme ipucu: Radyo oyununda duraklamaları dinle. {They're ... lovely.} arasındaki sessizlik, sözcükten çok şey anlatır: Holly aslında ne diyeceğini bilemiyor.
+yanlis: {How much is cost a ticket?}|{How much does a ticket cost?}|Ya {How much is ...?} ya {How much does ... cost?}
+orn: Two return tickets to York, please. = Yorkʼa iki gidiş dönüş bilet lütfen.
+orn: The last bus leaves at midnight. = Son otobüs gece yarısı kalkıyor.
+[dene]
+sec|Bilet ücreti neydi?|Unutulmuş bir şeyi anımsamak|iki pound;bir şarkı;bir çift kanat|{One forgotten thing.}
+sec|Holly neyi unutmuştu?|Banyoda şarkı söylediğini|biletini;evin yolunu;şemsiyesini|{I used to sing in the bath}
+dinle|{You're joking, aren't you?}|Şaka yapıyorsunuz, değil mi?|Şakayı anladınız mı?;Bana şaka yapmayın.;Şaka yapmıyorum.|Ek soru
+sirala|“Son otobüs gece yarısı kalkıyor.”|{The last bus leaves at midnight.}|{leave}|{the bus}: {-s}
+yaz|“Yolcu” sözcüğünü İngilizce yaz.|{passenger}||{pas-sen-ger}
+[test]
+sec|{They're ... lovely.} içindeki sessizlik neyi gösterir?|Holly şaşkındır.|Holly uyuyakaldı.;Otobüs durdu.;Radyo bozuldu.|Duraklamanın anlamı
+dinle|{How much is a return ticket?}|Gidiş dönüş bilet ne kadar?|Bilet nerede satılıyor?;Ne zaman döneceksin?;Biletini geri ver.|{return ticket}
+sirala|“Eskiden banyoda şarkı söylerdim.”|{I used to sing in the bath.}|{sang}|{used to} + yalın
+esle|Kişiyi sözüyle eşleştir.|{Holly}={That man has got wings!};{Passenger}={They're new.};{Driver}={One forgotten thing.};{Announcer}={This is Radio Moonlight.}||Kim ne dedi?
+yaz|“Gece yarısı” sözcüğünü İngilizce yaz.|{midnight}||{mid} + {night}
+sec|Otobüs ne zaman Periler Ülkesi otobüsü oluyor?|gece yarısından sonra|sabah;yağmur yağınca;her zaman|{until midnight}
+sec|{sing with her, won't you?} ne anlatır?|kibar bir rica|kızgınlık;yasak;kuşku|olur mu?
+sec|Radyo oyununda dekoru ne yapar?|sesler|resimler;ışıklar;giysiler|Dinleyerek görürüz.
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özeti oku. Sonra beş tümce kur ve her birine doğru eki tak.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Değil mi?;{isn't it? don't you?}|Ne dersin?;{shall we?}|Dönüşmek;{turn into}|Bilerek;{on purpose}|Düş görmek;{have a dream}|Buz kırmak;{break the ice}|Sahne;{on the stage, in this scene}
+anlat: Çeviri tuzağı: Türkçenin “değil mi?”si her tümceye uyar; İngilizcede ise ek, fiile göre değişir. Önce ana fiili bul, sonra tersini kur: {She sings → doesn't she?}
+yanlis: {You are coming, right not?}|{You're coming, aren't you?}|“Değil mi?” sözcük sözcük çevrilmez.
+orn: You can keep a secret, can't you? = Sır tutabilirsin, değil mi?
+orn: The donkey was the best actor in the play. = Oyundaki en iyi oyuncu eşekti.
+orn: Dreams don't need tickets. = Düşler bilet istemez.
+soz: secret = sır
+soz: keep = tutmak, saklamak
+kultur: {Midsummer} yaz gündönümü zamanıdır: Kuzey yarımkürede en uzun gün 21 Haziran dolaylarına düşer. Eskiden o gece perilerin dolaştığına inanılırdı. Shakespeareʼin oyununun adı da büyülü bir atmosferi böyle tek sözcükle kurar.
+oku: The understudy = Yedek oyuncu
+oku: For three years Rose had been the understudy. She knew every line of every role. = Rose üç yıldır yedek oyuncuydu. Her rolün her sözünü biliyordu.
+oku: Nobody was ever ill. The actors at the Moon Theatre were terribly healthy. = Kimse hiç hastalanmazdı. Ay Tiyatrosuʼnun oyuncuları korkunç sağlıklıydı.
+oku: Every night she stood in the dark and moved her lips with the others. = Her gece karanlıkta durur, ötekilerle birlikte dudaklarını oynatırdı.
+oku: One evening the queen stopped in the middle of her speech. Her face went white. She had forgotten everything. = Bir akşam kraliçe konuşmasının ortasında durdu. Yüzü bembeyaz oldu. Her şeyi unutmuştu.
+oku: The silence was long. Then, from the dark, a quiet voice gave her the next word. And the next. = Sessizlik uzundu. Sonra karanlıktan kısık bir ses ona sıradaki sözü verdi. Sonra bir sonrakini.
+oku: After the applause the queen didn't bow. She walked into the dark and came back with Rose. = Alkıştan sonra kraliçe selam vermedi. Karanlığa yürüyüp Roseʼla döndü.
+oku: “This is the lady who knows us all by heart,” she said. = “Bu, hepimizi ezbere bilen hanımefendi,” dedi.
+soz: understudy = yedek oyuncu
+soz: healthy = sağlıklı
+soz: speech = konuşma
+soz: silence = sessizlik
+soz: bow = selam vermek (eğilerek)
+soz: know by heart = ezbere bilmek
+anlat: Sözcük oyunu gizli: {bow} “eğilerek selam vermek” olunca “bau” diye, “yay” olunca “bou” diye okunur. Yazılışı aynı, sesi başka! {know by heart} ise tam karşılığıyla “yürekten bilmek”tir.
+anlat: Yazma görevi: Ertesi gece Rose nerede durdu? Sekiz tümceyle yaz. İçinde iki ek soru ve bir Shakespeare deyimi olsun.
+[dene]
+sec|Rose kraliçeye nasıl yardım etti?|Sözlerini fısıldadı.|Sahneye çıktı.;Perdeyi kapattı.;Alkışladı.|{gave her the next word}
+sec|{She can dance, ___?}|{can't she}|{isn't she};{doesn't she};{can she}|{can} → {can't}
+sirala|“Sır tutabilirsin, değil mi?”|{You can keep a secret, can't you?}|{don't}|{can} → {can't}
+yaz|“Sessizlik” sözcüğünü İngilizce yaz.|{silence}||{si-lence}
+dinle|{She knows it by heart.}|Onu ezbere biliyor.|Yüreği ağrıyor.;Onu çok seviyor.;Onu unuttu.|{by heart}
+[test]
+sec|{knows us all by heart} neden iki anlamlıdır?|Ezbere bilir ve yürekten tanır.|Hastadır ve üzgündür.;Doktordur.;Çok uyur.|{heart} yürek
+sirala|“Herkes sustu ve perde açıldı.”|{Everyone went quiet and the curtain opened.}|{quietly}|{go quiet} susmak
+dinle|{Did you do that on purpose?}|Bunu bilerek mi yaptın?|Bunu ne zaman yaptın?;Bunu benim için mi yaptın?;Bunu yapabilir misin?|{on purpose}
+sec|Boşluğa ne gelir? {The coach ___ a pumpkin.} (balkabağına dönüştü)|{turned into}|{turned off};{turned on};{turned up}|dönüşmek
+yaz|“Seyirci” sözcüğünü İngilizce yaz.|{audience}||{au-di-ence}
+sec|{midsummer} ne zamandır?|haziran sonu dolayları|aralık;mart başı;ekim|En uzun gün
+esle|İki yarıyı birleştir.|{He told a joke}={to break the ice.};{Let's go home,}={shall we?};{I had a dream}={about a talking spoon.};{Nobody laughed,}={did they?}||Ünitenin kalıpları
+sec|“Düş gördüm.” hangisidir?|{I had a dream.}|{I saw a dream.};{I made a dream.};{I looked a dream.}|{have a dream}
+
+@@
+sec|{He hasn't finished, ___?}|{has he}|{hasn't he};{did he};{is he}|Olumsuz → olumlu ek
+dinle|{Let's break the ice, shall we?}|Buzları eritelim, ne dersin?|Buz kırıldı mı?;Dondurma yiyelim.;Hava çok soğuk.|{break the ice}
+sirala|“Oyuncular sahnede duruyor.”|{The actors are standing on the stage.}|{scene}|Zemin: {stage}
+sec|{whole} ile aynı okunan hangisi?|{hole}|{hall};{while};{who}|delik
+yaz|“Perde” sözcüğünü İngilizce yaz.|{curtain}||{cur-tain}

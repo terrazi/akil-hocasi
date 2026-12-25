@@ -45,7 +45,7 @@ function Uygulama(kok) {
     try { await (s || dilSayfa)(D, dil, n); } catch (e) { if (n === no) hata(e); }
     if (n === no) window.scrollTo(0, 0);
   }
-  function hata(e) { temizle(); if (Kaynak.gom.yalniz) { const k = cerceve('Denemede yok', true); h('p', { class: 'ack' }, k, 'Bu deneme sayfasına ilk iki ünite ile birkaç diyalog kondu. Programın kendisinde hepsi var.'); return; } const k = cerceve('Bir sorun oldu', true); h('p', { class: 'ack' }, k, 'Bu bölümün dosyası bulunamadı ya da okunamadı. Programın bütün klasörünün birlikte durduğundan emin ol.'); h('p', { class: 'ack' }, k, 'Ayrıntı: ' + (e && e.message || e)); }
+  function hata(e) { temizle(); if (Kaynak.gom.yalniz) { const k = cerceve('Denemede yok', true); h('p', { class: 'ack' }, k, 'Bu deneme sayfasına yalnız birkaç ünite ve diyalog kondu. Programın kendisinde hepsi var.'); return; } const k = cerceve('Bir sorun oldu', true); h('p', { class: 'ack' }, k, 'Bu bölümün dosyası bulunamadı ya da okunamadı. Programın bütün klasörünün birlikte durduğundan emin ol.'); h('p', { class: 'ack' }, k, 'Ayrıntı: ' + (e && e.message || e)); }
 
   /* ---- dilin verisi ---- */
   const seviye = {};

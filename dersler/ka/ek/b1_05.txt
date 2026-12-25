@@ -1,0 +1,281 @@
+@ 1
+tablo: Bir iş, üç an|Sürüyor;Bitti;Sonuç|{შენდება};{აშენდა};{აშენებულია}|{იხატება};{დაიხატა};{დახატულია}|{იბეჭდება};{დაიბეჭდა};{დაბეჭდილია}|{იხსნება};{გაიხსნა};{გახსნილია}
+anlat: Neden edilgen? Çünkü bazen asıl merak ettiğimiz iştir, yapan değil. {სკოლა აშენდა} (okul yapıldı) dediğimizde okulu düşünürüz; ustayı söylemek istersek etken kurarız: {ვანომ სკოლა ააშენა.}
+anlat: Üçüncü sütun iki parçadır: {აშენებული + არის → აშენებულია}. Geçmişte {იყო} gelir: {კარი დაკეტილი იყო} (kapı kapalıydı).
+yanlis: {სახლმა აშენდა.}|{სახლი აშენდა.}|Edilgende özne ek almaz.
+yanlis: {წიგნი დაწერა.} (yazıldı)|{წიგნი დაიწერა.}|{დაწერა} yazdı, {დაიწერა} yazıldı
+soz: შენდება = inşa ediliyor
+soz: იბეჭდება = basılıyor
+soz: დაიბეჭდა = basıldı
+soz: იხსნება = açılıyor
+soz: დაკეტილია = kapalıdır, kilitlidir
+soz: განცხადება = ilan, duyuru
+soz: აკრძალულია = yasaktır
+orn: აქ ახალი ბიბლიოთეკა შენდება. = Burada yeni bir kitaplık yapılıyor.
+orn: მუზეუმი ათ საათზე იხსნება. = Müze saat onda açılıyor.
+orn: გაზეთი ყოველ დილით იბეჭდება. = Gazete her sabah basılıyor.
+orn: შესვლა აკრძალულია! = Girmek yasaktır!
+soz: შესვლა = girme
+kon: გივი: ამ განცხადებაში წერია: „იყიდება სახლი“. = Bu ilanda “Satılık ev” yazıyor.
+kon: ლია: როგორია? = Nasıl bir evmiş?
+kon: გივი: „აშენებულია ძველად, შეღებილია ნახევრად, გახსნილია ყოველთვის.“ = “Eskiden yapılmış, yarısı boyanmış, her zaman açık.”
+kon: ლია: ყოველთვის? = Her zaman mı?
+kon: გივი: კარი არ აქვს. = Kapısı yok.
+kon: ლია: და ფანჯრები? = Ya pencereleri?
+kon: გივი: „ხედი შესანიშნავია ყველა კედლიდან.“ = “Bütün duvarlardan manzara harika.”
+soz: შეღებილია = boyanmıştır
+soz: ნახევრად = yarı yarıya
+soz: ყველა კედლიდან = bütün duvarlardan
+[dene]
+sec|“Kitaplık yapılıyor (şu anda).” hangisidir?|{ბიბლიოთეკა შენდება.}|{ბიბლიოთეკა აშენდა.};{ბიბლიოთეკა აშენებულია.};{ბიბლიოთეკამ ააშენა.}|İş sürüyor: {შენდება}
+sec|İlandaki evin asıl durumu ne?|Yıkık dökük|Yepyeni;Çok pahalı;Çok küçük|Kapısı yok, duvarları delik!
+[test]
+esle|Fiili anlamıyla eşleştir.|{შენდება}=yapılıyor;{აშენდა}=yapıldı;{აშენებულია}=yapılmış durumda;{ააშენა}=(o) yaptı||Bir iş, dört yüz
+sirala|“Müze saat onda açılıyor.”|{მუზეუმი ათ საათზე იხსნება.}|{მუზეუმმა}|Edilgende özne eksizdir.
+sec|Kapıda {აკრძალულია} yazıyor. Ne yaparsın?|Girmem.|Kapıyı çalarım.;Zile basarım.;Bilet alırım.|yasaktır
+
+@ 2
+tablo: Bitmiş işin sıfatı|Fiil;Sıfat;Örnek|{შეწვა};{შემწვარი};{შემწვარი თევზი}|{მოხარშა};{მოხარშული};{მოხარშული კვერცხი}|{გაყინა};{გაყინული};{გაყინული ტბა}|{დაღალა};{დაღლილი};{დაღლილი კაცი}
+tablo: “... tarafından”|Kişi;Kalıp|{ოსტატი};{ოსტატის მიერ}|{ბებია};{ბებიის მიერ}|{ხალხი};{ხალხის მიერ}|{მე};{ჩემ მიერ}|{ჩვენ};{ჩვენ მიერ}
+anlat: {-ული} mi, {-ილი} mi? Tek satırlık bir kuralı yok; fiilin türüne bağlıdır. En iyi yol, sık geçen on sıfatı adıyla birlikte ezberlemektir: {გატეხილი ჭიქა} (kırık bardak), {დაკარგული გასაღები} (kayıp anahtar).
+yanlis: {ოსტატი მიერ გაკეთებული}|{ოსტატის მიერ გაკეთებული}|{მიერ} önünde {-ის}
+yanlis: {მე მიერ დახატული}|{ჩემ მიერ დახატული}|“Benim tarafımdan”: {ჩემ მიერ}
+soz: შემწვარი = kızarmış
+soz: მოხარშული = haşlanmış
+soz: დაღლილი = yorgun (yorulmuş)
+soz: დაწვრილებული = ayrıntılı
+soz: ნაპოვნი = bulunmuş
+soz: მოპარული = çalınmış
+soz: ჩემ მიერ = benim tarafımdan
+orn: ეს სუპი ჩემ მიერ არის მოხარშული. = Bu çorba benim tarafımdan pişirildi.
+orn: მოპარული ველოსიპედი მეორე დღეს იპოვეს. = Çalınan bisikleti ertesi gün buldular.
+orn: შემწვარი კარტოფილი გაცივდა. = Kızarmış patates soğudu.
+orn: ხალხის მიერ შექმნილი სიმღერები = halkın yarattığı şarkılar
+soz: გაცივდა = soğudu
+soz: შექმნილი = yaratılmış
+[dene]
+sec|“Haşlanmış yumurta” hangisidir?|{მოხარშული კვერცხი}|{გატეხილი კვერცხი};{შემწვარი კვერცხი};{გაყინული კვერცხი}|{მოხარშა} haşladı
+sec|“Halk tarafından” nasıl denir?|{ხალხის მიერ}|{ხალხი მიერ};{ხალხით მიერ};{ხალხში}|{-ის მიერ}
+[test]
+esle|Sıfatı adla eşleştir.|{გატეხილი}={ვაზა};{დაკარგული}={გასაღები};{შემწვარი}={თევზი};{გახსნილი}={ფანჯარა}||Bitmiş işin izi
+sirala|“Çalınan bisikleti buldular.”|{მოპარული ველოსიპედი იპოვეს.}|{მოიპარეს}|Sıfat: {მოპარული}
+sec|{დაღლილი} kişi ne ister?|dinlenmek|yemek;yüzmek;koşmak|yorgun
+
+@ 3
+tablo: Neyden yapılır?|Eşya;Madde|{ბეჭედი};{ოქროსგან}|{ქოთანი};{თიხისგან}|{პალტო};{შალისგან}|{ფანჯარა};{მინისგან}|{წიგნი};{ქაღალდისგან}
+anlat: {-გან} iki ayrı iş görür: madde ({ხისგან} tahtadan) ve kişiden gelme ({დედისგან} anneden). Yer için ise {-იდან}: {თბილისიდან}. “Neyden, kimden” → {-გან}; “nereden” → {-იდან}.
+anlat: Gürcü el sanatlarının üç gözdesi: {მინანქარი} (mine: renkli camla süslenmiş maden), {ჭედური} (kabartma maden) ve {თექა} (keçe).
+yanlis: {თიხიდან გაკეთებული ქოთანი}|{თიხისგან გაკეთებული ქოთანი}|Madde: {-გან}
+soz: ბეჭედი = yüzük; mühür
+soz: ქოთანი = çömlek, saksı
+soz: შალი = yün
+soz: მინა = cam
+soz: მინანქარი = mine (süsleme)
+soz: თექა = keçe
+soz: ნაქარგი = işleme, nakış
+soz: სახელოსნო = atölye
+orn: ბებიამ შალისგან თბილი წინდები მოქსოვა. = Ninem yünden sıcak çoraplar ördü.
+orn: სახელოსნოში საღებავის სუნია. = Atölyede boya kokusu var.
+orn: ეს ბეჭედი ბებიისგან მაქვს. = Bu yüzük bana ninemden kaldı.
+orn: თიხის ქოთანი ცეცხლში მაგრდება. = Kil çömlek ateşte sertleşir.
+soz: მოქსოვა = ördü
+soz: საღებავი = boya
+kultur: Ortaçağ ustalarının çoğu adsız kaldı. Bir ayrıcalık: 12. yüzyılın sonunda yaşayan kuyumcu Beka Opizari yapıtına adını yazdı. “Opizari”, “Opizalı” demektir: Opiza bugün Artvinʼdedir! Elinden çıkan gümüş kitap kapağı Tiflisʼte korunuyor.
+[dene]
+sec|“Yünden” nasıl denir?|{შალისგან}|{შალიდან};{შალში};{შალზე}|Madde: {-გან}
+sec|Beka Opizari neyle ünlüdür?|kuyumculukla|şarkıyla;yemekle;dağcılıkla|Kültür kutusunda anlatıldı.
+[test]
+esle|Eşyayı maddesiyle eşleştir.|{ბეჭედი}={ოქრო};{ქოთანი}={თიხა};{წინდა}={შალი};{წიგნი}={ქაღალდი}||Neyden yapılır?
+sirala|“Bu yüzük bana ninemden kaldı.”|{ეს ბეჭედი ბებიისგან მაქვს.}|{ბებიიდან}|Kişiden: {-გან}
+sec|{სახელოსნო} nedir?|atölye|sergi;kuyumcu;okul|{ხელოსანი} zanaatkâr
+
+@ 4
+tablo: Rehberin beş tümcesi|Soru;Kalıp|ne?;{ეს არის ...}|neyden?;{... -გან არის გაკეთებული}|kim?;{... -ის მიერ}|ne zaman?;{... საუკუნეში}|ne işe yarardı?;{... -თვის გამოიყენებოდა}
+anlat: Müzede sormanın kibar yolu: {ბოდიში, შეიძლება გკითხოთ?} (Affedersiniz, sorabilir miyim?). Bilmiyorsan utanma; iyi rehber sorudan hoşlanır.
+yanlis: {ეს თასი რა გაკეთებულია?}|{ეს თასი რისგან არის გაკეთებული?}|“Neyden?”: {რისგან?}
+soz: რისგან? = neyden?
+soz: გამოიყენებოდა = kullanılırdı
+soz: ექსკურსია = gezi, tur
+soz: ექსპონატი = sergilenen eser
+soz: ასლი = kopya
+soz: ნამდვილი = gerçek, asıl
+soz: ფასდაუდებელი = paha biçilmez
+orn: ეს ჭურჭელი წყლისთვის გამოიყენებოდა. = Bu kap su için kullanılırdı.
+orn: ნამდვილი მუზეუმშია, ეს ასლია. = Aslı müzede, bu kopyası.
+orn: ეს ექსპონატი ფასდაუდებელია. = Bu eser paha biçilmezdir.
+orn: ბოდიში, შეიძლება გკითხოთ? = Affedersiniz, sorabilir miyim?
+soz: ჭურჭელი = kap kacak
+kon: ბებია: ჩემო კარგო, ეს ქოთანი რა ღირს? = Canım, bu çömlek kaça?
+kon: გიდი: ქალბატონო, ეს მუზეუმია. = Hanımefendi, burası müze.
+kon: ბებია: ვიცი, მაგრამ მე ზუსტად ასეთი მაქვს. შიგ მწნილია. = Biliyorum ama bende tam bunun gibi var. İçinde turşu duruyor.
+kon: გიდი: ზუსტად ასეთი?! ეს ორი ათასი წლისაა! = Tam bunun gibi mi?! Bu iki bin yaşında!
+kon: ბებია: ჩემიც ძველია. ბებიაჩემისგან მაქვს. = Benimki de eski. Bana ninemden kaldı.
+kon: გიდი: ქალბატონო ... შეიძლება, თქვენთან სტუმრად მოვიდე? = Hanımefendi ... size konuk gelebilir miyim?
+kon: ბებია: რა თქმა უნდა. მწნილს გაგასინჯებ. = Elbette. Sana turşu tattırırım.
+soz: ზუსტად = tam olarak
+soz: მწნილი = turşu
+soz: გაგასინჯებ = sana tattırırım
+[dene]
+sec|Rehber neden konuk gelmek istiyor?|çömleği görmek için|turşu yemek için;yolu bilmediği için;dinlenmek için|Çok eski bir çömlek olabilir!
+sec|“Neyden yapılmış?” hangisidir?|{რისგან არის გაკეთებული?}|{ვის მიერ არის გაკეთებული?};{როდის გაკეთდა?};{სად არის?}|{რისგან} neyden
+[test]
+esle|Soruyu yanıtla eşleştir.|{რისგან?}={თიხისგან};{ვის მიერ?}={ოსტატის მიერ};{როდის?}={მეათე საუკუნეში};{რისთვის?}={წყლისთვის}||Müzede dört soru
+sirala|“Bu kap su için kullanılırdı.”|{ეს ჭურჭელი წყლისთვის გამოიყენებოდა.}|{წყლისგან}|Amaç: {-თვის}
+sec|{ასლი} nedir?|kopya|asıl eser;sergi;rehber|{ნამდვილი} aslı
+
+@ 5
+tablo: Harfin yaşam öyküsü|Dönem;Adı;Nerede?|çocukluk;{ასომთავრული};{ქვაზე}|gençlik;{ნუსხური};{წიგნში}|bugün;{მხედრული};{ტელეფონში}
+anlat: Nesneyi konuşturmanın üç kuralı: 1) {მე} diye başlat. 2) Nesnenin gördüğü gibi gör (harf duvardan bakar!). 3) Bir isteği olsun. İsteği olmayan kahraman sıkıcıdır.
+anlat: Bu kez bir vazo konuşuyor (ders için yazıldı). Kırıklarını nasıl anlatıyor?
+oku: მე ვაზა ვარ, თიხისგან გაკეთებული. = Ben bir vazoyum, kilden yapılmış.
+oku: ერთი ახალგაზრდა ოსტატის მიერ ვარ შექმნილი. ის მღეროდა, როცა მაკეთებდა. = Genç bir usta tarafından yaratıldım. Beni yaparken şarkı söylerdi.
+oku: ბევრი ყვავილი მინახავს და ერთი ქორწილი. = Pek çok çiçek gördüm, bir de düğün.
+oku: მერე მიწა იძრა და მე გავტყდი. = Sonra yer sarsıldı ve ben kırıldım.
+oku: ორი ათასი წელი მიწაში ვიყავი. იქ ბნელოდა და არავინ მღეროდა. = İki bin yıl toprağın altında kaldım. Orası karanlıktı, kimse şarkı söylemiyordu.
+oku: ერთ დღეს ფუნჯმა შემეხო. „ნახეთ!“ – იყვირა ვიღაცამ. = Bir gün bana bir fırça dokundu. Biri “Bakın!” diye bağırdı.
+oku: ახლა მინის უკან ვდგავარ. ოცდასამი ნაწილისგან ვარ შეწებებული. = Şimdi camın arkasında duruyorum. Yirmi üç parçadan yapıştırıldım.
+oku: ხალხი ამბობს: „საწყალი, გატეხილია“. = İnsanlar “Zavallı, kırık,” diyor.
+oku: მე კი ვფიქრობ: ყოველი ნაპრალი ჩემი ამბავია. = Bense düşünüyorum: Her çatlak benim öyküm.
+soz: ქორწილი = düğün
+soz: იძრა = sarsıldı, kımıldadı
+soz: გავტყდი = kırıldım
+soz: ფუნჯი = fırça
+soz: შემეხო = bana dokundu
+soz: ნაწილი = parça
+soz: შეწებებული = yapıştırılmış
+soz: ნაპრალი = çatlak
+yanlis: {მე ოსტატმა ვარ შექმნილი.}|{მე ოსტატის მიერ ვარ შექმნილი.}|“Usta tarafından”: {ოსტატის მიერ}
+orn: მიწისძვრის შემდეგ ბევრი სახლი შეკეთდა. = Depremden sonra pek çok ev onarıldı.
+orn: ყოველ ძველ ნივთს თავისი ამბავი აქვს. = Her eski eşyanın kendi öyküsü vardır.
+soz: მიწისძვრა = deprem
+soz: ნივთი = eşya, nesne
+[dene]
+sec|Vazo kaç parçadan yapıştırılmış?|yirmi üç|iki bin;üç;on iki|{ოცდასამი ნაწილისგან}
+sec|Vazo çatlaklarını nasıl görüyor?|yaşam öyküsü olarak|utanç olarak;tehlike olarak;süs hatası olarak|{ყოველი ნაპრალი ჩემი ამბავია}
+[test]
+sirala|“Her eski eşyanın bir öyküsü vardır.”|{ყოველ ძველ ნივთს თავისი ამბავი აქვს.}|{ნივთი}|“Var”: sahibi {-ს} alır.
+sec|Usta vazoyu yaparken ne yapıyordu?|şarkı söylüyordu|uyuyordu;ağlıyordu;konuşuyordu|{ის მღეროდა}
+dinle|{ის ოცდასამი ნაწილისგან არის შეწებებული.}|Yirmi üç parçadan yapıştırılmış.|Yirmi üç yaşında kırılmış.;Yirmi üç vazo yapılmış.;Üç parçası kayıp.|{-სგან} -den
+
+@ 6
+tablo: Bir harfin üç yüzü|Harf;Eski ad;Şimdiki sesi|{ა};{ან};a|{ბ};{ბან};b|{გ};{გან};g|{დ};{დონ};d|{ე};{ენ};e
+anlat: Harflerin eski adları vardır: {ან, ბან, გან, დონ, ენ ...}. {ანბანი} (alfabe) sözcüğü ilk iki addan doğdu: {ან} + {ბან}! Türkçedeki “alfabe” de Yunanca ilk iki harften (alfa, beta) gelir. Aynı fikir, iki ülke!
+yanlis: {ქართულ ანბანში ოცდაცამეტი ასოები არის.}|{ქართულ ანბანში ოცდაცამეტი ასოა.}|Sayıdan sonra tekil
+soz: დამწერლობა = yazı (sistemi)
+soz: ხელწერა = el yazısı
+soz: ბგერა = ses (dilde)
+soz: სათაური = başlık
+soz: აბზაცი = paragraf
+soz: სტრიქონი = satır; dize
+soz: კითხვის ნიშანი = soru işareti
+orn: ექიმის ხელწერას ვერავინ კითხულობს. = Doktorun el yazısını kimse okuyamıyor.
+orn: ყოველ ასოს ერთი ბგერა აქვს. = Her harfin bir sesi vardır.
+orn: სათაური ბოლოს დავწერე. = Başlığı en son yazdım.
+orn: კითხვის ნიშანი დაგავიწყდა. = Soru işaretini unuttun.
+kon: საბა: მასწავლებელო, ქართულში დიდი ასოები რატომ არ არის? = Öğretmenim, Gürcücede neden büyük harf yok?
+kon: მასწავლებელი: იმიტომ, რომ ყველა ასო თანასწორია. = Çünkü bütün harfler eşittir.
+kon: საბა: და ჩემი სახელი? მეც პატარა ასოთი ვიწერები? = Ya benim adım? Ben de mi küçük harfle yazılıyorum?
+kon: მასწავლებელი: კი. მეფეც პატარა ასოთი იწერებოდა. = Evet. Kral da küçük harfle yazılırdı.
+kon: საბა: მაშინ კარგია! = O zaman iyi!
+soz: თანასწორი = eşit
+soz: ვიწერები = yazılıyorum
+soz: იწერებოდა = yazılırdı
+[dene]
+sec|{ანბანი} sözcüğü nereden gelir?|ilk iki harfin adından|bir kralın adından;taştan;bir kentten|{ან + ბან}
+sec|Gürcücede özel adlar nasıl yazılır?|öteki sözcükler gibi|büyük harfle;altı çizili;tırnak içinde|Büyük harf yok.
+[test]
+esle|Yazı sözcüğünü anlamıyla eşleştir.|{სათაური}=başlık;{აბზაცი}=paragraf;{სტრიქონი}=satır;{ბგერა}=ses||Yazının parçaları
+sirala|“Her harfin bir sesi vardır.”|{ყოველ ასოს ერთი ბგერა აქვს.}|{ასო}|Sahip {-ს} alır.
+dinle|{ექიმის ხელწერას ვერავინ კითხულობს.}|Doktorun yazısını kimse okuyamıyor.|Doktor çok okuyor.;Doktor kimseyi görmüyor.;Doktora yazdım.|{ხელწერა} el yazısı
+
+@ 7|Dinleme|Müzede telsiz konuşması
+anlat: Gece bekçisi Vahtang ile müze müdürü telsizle konuşuyor. Bir şey eksik! Dinle ve not al: Ne kayıp, nerede bulundu?
+kon: ვახტანგი: ქალბატონო მზია, ოქროს თასი აღარ არის! = Mzia Hanım, altın tas yok artık!
+kon: მზია: რა?! ფანჯარა გატეხილია? = Ne?! Pencere kırık mı?
+kon: ვახტანგი: არა. ყველაფერი დაკეტილია. = Hayır. Her şey kilitli.
+kon: მზია: კამერა ჩართულია? = Kamera açık mı?
+kon: ვახტანგი: ჩართულია, მაგრამ ... დაფარულია. = Açık ama ... örtülü.
+kon: მზია: რით? = Neyle?
+kon: ვახტანგი: ჩემი ქურთუკით. ციოდა და ... = Benim ceketimle. Hava soğuktu ve...
+kon: მზია: და თასი? იფიქრე, ვახტანგ! = Peki tas? Düşün Vahtang!
+kon: ვახტანგი: აა! ვიპოვე. სარეცხში იყო. = Haa! Buldum. Bulaşıkların arasındaydı.
+kon: მზია: ბულიონი დალიე ორი ათასი წლის თასით?! = İki bin yıllık tastan çorba mı içtin?!
+kon: ვახტანგი: ძალიან გემრიელი იყო. = Çok lezzetliydi.
+soz: დირექტორი = müdür
+soz: დარაჯი = bekçi
+soz: ჩართულია = açık (alet), çalışıyor
+soz: დაფარულია = örtülüdür
+soz: სარეცხი = yıkanacak şeyler
+soz: ბულიონი = et suyu, çorba
+soz: იფიქრე! = düşün!
+soz: რით? = neyle?
+tablo: Durum bildiren sıfatlar|Gürcüce;Türkçe|{დაკეტილია};kilitli|{გატეხილია};kırık|{ჩართულია};açık (alet)|{გამორთულია};kapalı (alet)|{დაფარულია};örtülü
+yanlis: {კამერა ღიაა.} (çalışıyor)|{კამერა ჩართულია.}|Alet “açık”: {ჩართული}; kapı açık: {ღია}
+soz: გამორთულია = kapalı (alet)
+orn: ტელევიზორი ჩართულია, მაგრამ არავინ უყურებს. = Televizyon açık ama kimse izlemiyor.
+orn: ტელეფონი გამორთულია. = Telefon kapalı.
+anlat: Dinleme görevi: Evindeki bir odanın durumunu bir arkadaşına telefonda beş tümceyle anlat: ne açık, ne kapalı, ne kırık, ne boş? O da çizsin!
+[dene]
+sec|Altın tas neredeydi?|bulaşıkların arasında|çalınmıştı;kamerada;bahçede|{სარეცხში იყო}
+sec|Kamera neden bir şey göstermiyor?|Ceketle örtülü|Bozuk;Kapalı;Çalınmış|{დაფარულია ... ქურთუკით}
+dinle|{ყველაფერი დაკეტილია.}|Her şey kilitli.|Her şey açık.;Her şey kırık.;Her şey bitti.|{დაკეტილი} kilitli
+sirala|“Televizyon açık ama kimse izlemiyor.”|{ტელევიზორი ჩართულია, მაგრამ არავინ უყურებს.}|{ღიაა}|Alet: {ჩართული}
+yaz|“Usta” sözcüğünü Gürcüce yaz.|{ოსტატი}||{ოს-ტა-ტი}
+[test]
+sec|Vahtang tasla ne yapmış?|çorba içmiş|satmış;boyamış;kırmış|{ბულიონი დალიე ...?!}
+esle|Karşıtları eşleştir.|{ჩართული}={გამორთული};{ღია}={დაკეტილი};{ნამდვილი}={ასლი};{სველი}={მშრალი}||Dört karşıtlık
+dinle|{ტელეფონი გამორთულია.}|Telefon kapalı.|Telefon çalıyor.;Telefon kayıp.;Telefon yeni.|{გამორთული} kapalı (alet)
+sirala|“Tas bulaşıkların arasındaydı.”|{თასი სარეცხში იყო.}|{სარეცხი}|{-ში}
+yaz|“Heykel” sözcüğünü Gürcüce yaz.|{ქანდაკება}||{ქან-და-კე-ბა}
+sec|Lambanın yandığını nasıl söylersin?|{ნათურა ჩართულია.}|{ნათურა ღიაა.};{ნათურა დაკეტილია.};{ნათურა გატეხილია.}|Alet: {ჩართული}
+sec|{რით?} neyi sorar?|araç: neyle?|yer: nerede?;zaman: ne zaman?;kişi: kim?|{-ით}
+sec|Müdür neden dehşete düştü?|Tas paha biçilmezdi.|Çorba soğuktu.;Bekçi uyuyordu.;Kapı açıktı.|İki bin yıllık
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özeti oku. Sonra evindeki en eski eşyayı bir müze levhası gibi yaz ve oku.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Sürüyor;{წიგნი იწერება}|Bitti;{წიგნი დაიწერა}|Sonuç;{წიგნი დაწერილია}|Tarafından;{ოსტატის მიერ}|Neyden;{თიხისგან}|Alet açık;{ჩართულია}|İçin;{წყლისთვის}
+anlat: Çeviri tuzağı: Türkçe “kapı açıldı” ile “kapı açık” ayrı tümcelerdir, Gürcücede de: {კარი გაიხსნა} (olay), {კარი ღიაა / გახსნილია} (durum). Önce sor: Bir olay mı, bir durum mu anlatıyorum?
+yanlis: {ეს სურათი ფიროსმანი დახატა.}|{ეს სურათი ფიროსმანმა დახატა.}|Etken: {-მა}; edilgen: {ფიროსმანის მიერ}
+orn: ეს სურათი ფიროსმანმა დახატა. = Bu resmi Pirosmani yaptı.
+orn: ეს სურათი ფიროსმანის მიერ არის დახატული. = Bu resim Pirosmani tarafından yapılmış.
+orn: რაც ხელით კეთდება, იმას გული ახსოვს. = Elle yapılanı yürek unutmaz.
+soz: კეთდება = yapılıyor
+kultur: Pirosmani ({ფიროსმანი}) yoksul bir halk ressamıydı. Tiflis dükkânlarına tabela yapar, çoğu kez siyah muşamba üstüne çizerdi. Yaşarken değeri pek bilinmedi; bugün Gürcistanʼın en sevilen ressamıdır.
+oku: ხელმოწერა = İmza
+oku: ერთ სახელოსნოში მოხუცი ოსტატი და ახალგაზრდა მოსწავლე მუშაობდნენ. = Bir atölyede yaşlı bir usta ile genç bir çırak çalışırdı.
+oku: ერთხელ მოსწავლემ შესანიშნავი თასი გააკეთა. = Bir gün çırak harika bir tas yaptı.
+oku: „აქ შენი სახელი დაწერე“, – უთხრა ოსტატს. – „ასე ძვირად გაიყიდება“. = Ustaya “Buraya senin adını yaz,” dedi. “Öyle pahalıya satılır.”
+oku: ოსტატმა თავი გააქნია: „ეს თასი შენ მიერ არის გაკეთებული“. = Usta başını salladı: “Bu tas senin tarafından yapıldı.”
+oku: „მაგრამ მე არავინ მიცნობს!“ = “Ama beni kimse tanımıyor!”
+oku: „მეც არავინ მიცნობდა, სანამ ჩემი პირველი თასი არ გატყდა“, – თქვა მოხუცმა. = Yaşlı adam “İlk tasım kırılıncaya kadar beni de kimse tanımazdı,” dedi.
+oku: „გატყდა?“ – „კი. პატრონმა შეკეთება მთხოვა. შიგნით ჩემი სახელი იპოვა“. = “Kırıldı mı?” – “Evet. Sahibi onarmamı istedi. İçinde adımı buldu.”
+oku: იმ დღიდან მოსწავლე თავის სახელს შიგნით წერს, სადაც მხოლოდ ისინი იპოვიან, ვისაც ნამდვილად უყვარს. = O günden beri çırak adını içeriye yazar; yalnız gerçekten sevenlerin bulacağı yere.
+soz: ხელმოწერა = imza
+soz: გაიყიდება = satılacak
+soz: თავი გააქნია = başını (iki yana) salladı
+soz: პატრონი = sahip
+soz: შეკეთება = onarma
+soz: მიცნობს = beni tanıyor
+anlat: Yazma görevi: Tasın içindeki adı yıllar sonra kim buldu? Sekiz tümcelik bir devam yaz. En az üç edilgen biçim ve bir {-ის მიერ} kullan.
+[dene]
+sec|Çırak adını nereye yazıyor?|tasın içine|altına;kapıya;hiçbir yere|{შიგნით}
+sec|“Bu resmi Pirosmani yaptı.” (etken) hangisidir?|{ეს სურათი ფიროსმანმა დახატა.}|{ეს სურათი ფიროსმანი დახატა.};{ეს სურათი დაიხატა.};{ეს სურათი ფიროსმანის მიერ.}|{-მა}
+sirala|“Bu tas senin tarafından yapıldı.”|{ეს თასი შენ მიერ არის გაკეთებული.}|{შენი}|{შენ მიერ}
+yaz|“Altın” sözcüğünü Gürcüce yaz.|{ოქრო}||{ოქ-რო}
+dinle|{აქ შენი სახელი დაწერე.}|Buraya adını yaz.|Adın burada yazılı.;Adını unuttum.;Adını buraya kim yazdı?|{დაწერე} yaz!
+[test]
+sec|Usta neden kendi adını yazmak istemedi?|Tası çırak yapmıştı.|Yazı bilmiyordu.;Tas çirkindi.;Kalemi yoktu.|{შენ მიერ არის გაკეთებული}
+sirala|“Bu kitap Gürcüce yazılmıştır.”|{ეს წიგნი ქართულად არის დაწერილი.}|{დაწერა}|Sonuç: {დაწერილი}
+dinle|{სახლი იყიდება.}|Ev satılık.|Evi aldık.;Ev satıldı.;Ev boş.|{იყიდება}
+sec|Boşluğa ne gelir? {კარი ___, ვერ შევდივართ.}|{დაკეტილია}|{გახსნილია};{აშენდა};{იწერება}|Giremiyoruz: kilitli
+yaz|“Harf” sözcüğünü Gürcüce yaz.|{ასო}||{ა-სო}
+sec|Pirosmani resimlerini sık sık neyin üstüne yapardı?|siyah muşamba|altın;taş;cam kapı|Kültür kutusunda anlatıldı.
+esle|İki yarıyı birleştir.|{ბეჭედი ოქროსგან}={არის გაკეთებული};{სურათი ოსტატის}={მიერ არის დახატული};{წიგნი მეხუთე}={საუკუნეში დაიწერა};{ტელეფონი}={გამორთულია}||Ünitenin kalıpları
+sec|“Kapı açıldı.” (olay) hangisidir?|{კარი გაიხსნა.}|{კარი ღიაა.};{კარი ღია იყო.};{კარი იხსნება ხოლმე.}|Olay: {გაიხსნა}
+
+@@
+sec|Boşluğa ne gelir? {ხიდი ახლა ___.} (yapılıyor)|{შენდება}|{აშენდა};{აშენებულია};{ააშენა}|Şu anda sürüyor.
+dinle|{ტელევიზორი ჩართულია.}|Televizyon açık.|Televizyon kapalı.;Televizyon bozuk.;Televizyon satıldı.|{ჩართული}
+sirala|“Bu çömlek kilden yapılmış.”|{ეს ქოთანი თიხისგან არის გაკეთებული.}|{თიხიდან}|Madde: {-გან}
+sec|{რისგან?} ne sorar?|neyden?|kim?;nerede?;ne zaman?|{რა} + {-სგან}
+yaz|“Yüzük” sözcüğünü Gürcüce yaz.|{ბეჭედი}||{ბე-ჭე-დი}

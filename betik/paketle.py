@@ -1,6 +1,6 @@
 # Programı bir araya getirir.
 #   python3 paketle.py klasor            → program/cikti/ (index.html + veri/ + resim/ + ses/), internetsiz, doğrudan dosyadan açılır
-#   python3 paketle.py onizle [ünite | ilk-son]    → program/onizleme/Program deneme.html (tek dosya; iki dilin A1 ilk üniteleri gömülü)
+#   python3 paketle.py onizle [ünite | ilk-son] [düzey]    → program/onizleme/Program deneme.html (tek dosya; iki dilin seçilen düzeydeki üniteleri gömülü; düzey verilmezse a1)
 import json,base64,io,hashlib,os,re,glob,sys,shutil
 from PIL import Image
 D='/home/claude/dil/'; C=D+'program/cikti/'; b64=lambda x:base64.b64encode(x).decode(); J=lambda x:json.dumps(x,ensure_ascii=False,separators=(',',':')); R=lambda f:open(D+f,encoding='utf8').read(); Y=lambda f:json.loads(R(f))
@@ -162,10 +162,10 @@ elif KIP=='klasor':
     for i,h in enumerate(HARF): shutil.copy(D+f'ders_ses/harf/{h}_ses.mp3',C+'ses/ha/harf%02d.mp3'%i)
     open(C+'index.html','w',encoding='utf8').write(sayfa()); print('klasör: görsel',len(RE),'ses',len(SES))
 else:
-    SR=set(); KUC=set(); a_=(sys.argv[2] if len(sys.argv)>2 else '2').split('-'); N0,N=(1,int(a_[0])) if len(a_)==1 else map(int,a_); ek=[]; RE=set('foto/'+x for x in YUZ+BOL+['balon-mavi','balon-sari','saat-kadran']); SES={}
+    SR=set(); KUC=set(); a_=(sys.argv[2] if len(sys.argv)>2 else '2').split('-'); N0,N=(1,int(a_[0])) if len(a_)==1 else map(int,a_); DUZ=sys.argv[3] if len(sys.argv)>3 else 'a1'; ek=[]; RE=set('foto/'+x for x in YUZ+BOL+['balon-mavi','balon-sari','saat-kadran']); SES={}
     V=lambda ad,o: ek.append(f'VERI({J(ad)},{J(o)});')
     for l in('ka','en'):
-        X=dizin(l); V('dizin_'+l,X); SZ=Y(f'program/veri/sozluk_{l}.json'); s=soz(l); M=harita(l,'a1'); top=''; ds=sorted(glob.glob(D+f'program/veri/ders/{l}_a1_[0-2]*.json'))[N0-1:N]
+        X=dizin(l); V('dizin_'+l,X); SZ=Y(f'program/veri/sozluk_{l}.json'); s=soz(l); M=harita(l,DUZ); top=''; ds=sorted(glob.glob(D+f'program/veri/ders/{l}_{DUZ}_[0-2]*.json'))[N0-1:N]
         RE|={u['r'] for k in('a1','a2') for u in X[k]['u'] if u.get('r')}
         for k in DZ:
             for u in X[k]['u']:
@@ -173,7 +173,7 @@ else:
         for f in ds: U=json.load(open(f)); V(os.path.basename(f)[:-5],U); RE|=set(resimler(U)); top+=J(U)
         rx=r"[ა-ჰ]+(?:-[ა-ჰ]+)*" if l=='ka' else r"[A-Za-z]+(?:['ʼ’-][A-Za-z]+)*"; W=set(re.findall(rx,top)); W|={w.lower() for w in W}
         V('sozluk_'+l,{w:v for w,v in SZ.items() if w in W})
-        top+=re.sub(r'(?<=[ა-ჰ])-(?=[ა-ჰ])','',top) if l=='ka' else ''; K={t:h for t,h in M.items() if J(t.split('|')[0])[1:-1].replace('...','…') in top or J(t.split('|')[0])[1:-1] in top}; V('ses_'+l+'_a1',K); [SES.setdefault(h,h) for h in K.values()]
+        top+=re.sub(r'(?<=[ა-ჰ])-(?=[ა-ჰ])','',top) if l=='ka' else ''; K={t:h for t,h in M.items() if J(t.split('|')[0])[1:-1].replace('...','…') in top or J(t.split('|')[0])[1:-1] in top}; V('ses_'+l+'_'+DUZ,K); [SES.setdefault(h,h) for h in K.values()]
         s['oyun']=s['oyun'][:70]; s['ses']={x[0]:s['ses'][x[0]] for x in s['oyun']}
         if l=='ka':
             for q in s['ornek'].values():

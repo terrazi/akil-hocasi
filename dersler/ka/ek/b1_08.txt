@@ -1,0 +1,288 @@
+@ 1
+tablo: Tek ünlü, altı kişi|Kimin için?;Biçim|bana;{მიშენებს}|sana;{გიშენებს}|ona;{უშენებს}|bize;{გვიშენებს}|size;{გიშენებთ}|kendine;{იშენებს}
+tablo: Başka fiillerde|Yalın;Kendine;Ona|{ვხატავ};{ვიხატავ};{ვუხატავ}|{ვკერავ};{ვიკერავ};{ვუკერავ}|{ვხარშავ};{ვიხარშავ};{ვუხარშავ}|{ვამზადებ};{ვიმზადებ};{ვუმზადებ}
+anlat: Neden bu kadar küçük bir ses bu kadar önemli? Çünkü Gürcüce “kimin yararına?” sorusunu fiilin içinde yanıtlar. Yanlış ünlü, pastayı yanlış kişiye verir!
+yanlis: {ბებიას სახლს ვიშენებ.}|{ბებიას სახლს ვუშენებ.}|Ona: {უ}
+yanlis: {ჩემთვის სახლს ვუშენებ.}|{სახლს ვიშენებ.}|Kendime: {ი}
+soz: ვკერავ – ვიკერავ – ვუკერავ = dikiyorum – kendime – ona
+soz: ვხატავ – ვიხატავ – ვუხატავ = çiziyorum – kendime – ona
+soz: ვუყიდი = ona satın alacağım
+soz: მიყიდა = bana satın aldı
+soz: გიმზადებ = sana hazırlıyorum
+soz: საჩუქარი = armağan
+soz: კაბა = elbise (kadın)
+soz: ზომა = beden; ölçü
+orn: ჩემს დას კაბას ვუკერავ, ჩემთვის კი ჯიბეს ვიკერავ. = Kız kardeşime elbise dikiyorum, kendime ise cep dikiyorum.
+orn: რას გიმზადებ, იცი? = Sana ne hazırlıyorum, biliyor musun?
+orn: მამამ ველოსიპედი მიყიდა. = Babam bana bisiklet aldı.
+orn: ბავშვები დედას საჩუქარს უხატავენ. = Çocuklar annelerine armağan çiziyor.
+kon: ნინო: რას აცხობ? = Ne pişiriyorsun?
+kon: გიორგი: ტორტს ვაცხობ. = Pasta yapıyorum.
+kon: ნინო: ვის უცხობ? = Kime yapıyorsun?
+kon: გიორგი: არავის. ვიცხობ. = Kimseye. Kendime yapıyorum.
+kon: ნინო: ასე დიდს?! = Bu kadar büyüğünü mü?!
+kon: გიორგი: კარგი, შენც გიცხობ. ერთ ნაჭერს. = Tamam, sana da yapıyorum. Bir dilim.
+kon: ნინო: ერთი ხმოვანი და უკვე ნაჭერი მაქვს! = Tek bir ünlüyle bir dilimim oldu!
+soz: ნაჭერი = dilim, parça
+[dene]
+sec|{გიმზადებ} kimin için?|senin|benim;onun;kendim|{გი-} sana
+sec|Giorgi pastayı önce kime yapıyordu?|kendine|Ninoʼya;annesine;kimseye satmak için|{ვიცხობ}
+[test]
+esle|Biçimi kişiyle eşleştir.|{მიშენებს}=bana;{გიშენებს}=sana;{უშენებს}=ona;{იშენებს}=kendine||Tek ünlü!
+sirala|“Babam bana bisiklet aldı.”|{მამამ ველოსიპედი მიყიდა.}|{უყიდა}|{მი-} bana
+sec|Boşluğa ne gelir? {ბებიას წინდებს ___.} (ona örüyorum)|{ვუქსოვ}|{ვიქსოვ};{მიქსოვს};{ვქსოვ}|Ona: {უ}
+
+@ 2
+tablo: Sabah sırası|Sıra;Kendime|1;{ვიღვიძებ}|2;{ხელ-პირს ვიბან}|3;{კბილებს ვიხეხავ}|4;{თმას ვივარცხნი}|5;{ვიცვამ}|6;{ქუდს ვიხურავ}
+tablo: Giyim fiilleri|Kendi;Başkasına|{ჩაიცვა};{ჩააცვა}|{გაიხადა};{გახადა}|{დაიხურა};{დაახურა}|{გაიკეთა};{გაუკეთა}
+anlat: Gürcücede nerene ne giydiğin fiili değiştirir: giysi {ჩაიცვა} (giydi), şapka {დაიხურა} (başına taktı), gözlük, atkı, saat {გაიკეთა} (taktı). Türkçedeki “giymek – takmak” ayrımının daha incesi!
+yanlis: {ქუდი ჩავიცვი.}|{ქუდი დავიხურე.}|Şapka “örtülür”: {დაიხურა}
+yanlis: {ჩემი ხელი ჩემთვის დავიბანე.}|{ხელი დავიბანე.}|{ი} zaten “benim” der.
+soz: ქუდი დავიხურე = şapkamı taktım
+soz: სათვალე გავიკეთე = gözlüğümü taktım
+soz: ფეხსაცმელი გავიხადე = ayakkabımı çıkardım
+soz: კბილები გავიხეხე = dişlerimi fırçaladım
+soz: გავიღვიძე = uyandım
+soz: სარკე = ayna
+soz: ღილი = düğme
+orn: სარკეში ჩავიხედე და გავიღიმე. = Aynaya baktım ve gülümsedim.
+orn: ბაბუამ სათვალე გაიკეთა და გაზეთი აიღო. = Dedem gözlüğünü taktı ve gazeteyi aldı.
+orn: სახლში რომ შეხვალ, ფეხსაცმელი გაიხადე! = Eve girince ayakkabını çıkar!
+orn: ერთი ღილი მაკლია. = Bir düğmem eksik.
+soz: ჩავიხედე = içine baktım
+soz: მაკლია = bende eksik
+kon: დედა: ზურა, ჩაიცვი? = Zura, giyindin mi?
+kon: ზურა: ჩავიცვი! = Giyindim!
+kon: დედა: კბილები გაიხეხე? = Dişlerini fırçaladın mı?
+kon: ზურა: გავიხეხე! = Fırçaladım!
+kon: დედა: ქუდი დაიხურე? = Şapkanı taktın mı?
+kon: ზურა: დავიხურე! = Taktım!
+kon: დედა: მაშ რატომ დგახარ კართან ასე? = O zaman neden kapıda öyle duruyorsun?
+kon: ზურა: შარვალი დამავიწყდა. = Pantolonumu unuttum.
+soz: შარვალი = pantolon|foto/1f456
+soz: მაშ = öyleyse, peki
+[dene]
+sec|“Şapkamı taktım.” hangisidir?|{ქუდი დავიხურე.}|{ქუდი ჩავიცვი.};{ქუდი გავიხადე.};{ქუდი ვიყიდე.}|{დაიხურა}
+sec|Zura neyi unutmuştu?|pantolonunu|şapkasını;dişlerini fırçalamayı;çantasını|{შარვალი დამავიწყდა}
+[test]
+esle|Eşyayı fiiliyle eşleştir.|{ქურთუკი}={ჩავიცვი};{ქუდი}={დავიხურე};{სათვალე}={გავიკეთე};{კბილები}={გავიხეხე}||Nereye ne?
+sirala|“Dedem gözlüğünü taktı.”|{ბაბუამ სათვალე გაიკეთა.}|{ბაბუა}|{გაიკეთა} taktı
+sec|{დედამ ბავშვს ქუდი დაახურა.} kim şapka taktı?|çocuk (annesi taktı)|anne;ikisi de;kimse|{ა}: başkasına
+
+@ 3
+tablo: Alet ve işi|Alet;İşi|{ხერხი};{ხეს ვხერხავთ}|{ჩაქუჩი};{ლურსმანს ვაჭედებთ}|{ფუნჯი};{კედელს ვღებავთ}|{კიბე};{მაღლა ავდივართ}|{ქანჩი};{ხრახნს ვამაგრებთ}
+tablo: Evin parçaları|Yukarıdan aşağı;Türkçe|{სახურავი};çatı|{ჭერი};tavan|{კედელი};duvar|{იატაკი};döşeme|{საძირკველი};temel
+anlat: {სა-...-ელი / -ავი} “bir işe yarayan” demektir: {სახურავი} örten → çatı, {საკეტი} kilitleyen → kilit, {სახელური} elle tutulan → kapı kolu ({ხელი} el!).
+yanlis: {ხერხი მოიფიქრა} = testere düşündü|{ხერხი მოიფიქრა} = bir çare buldu|{ხერხი} iki anlamlı: testere, yöntem
+soz: საკეტი = kilit|foto/1f512
+soz: სახელური = kapı kolu, sap
+soz: იატაკი = döşeme, yer
+soz: ფიცარი = tahta (kesilmiş)
+soz: ვღებავთ = boyuyoruz
+soz: ხელსაწყო = alet
+soz: შეკეთება = onarım
+soz: მოიფიქრა = düşünüp buldu
+orn: ხელსაწყოები სარდაფშია. = Aletler bodrumda.
+orn: კედელს ცისფრად ვღებავთ. = Duvarı gök mavisine boyuyoruz.
+orn: საკეტი გაფუჭდა, სახელური კი დარჩა ხელში. = Kilit bozuldu, kapı kolu ise elimde kaldı.
+orn: ვანომ კარგი ხერხი მოიფიქრა. = Vano iyi bir çare buldu.
+soz: სარდაფი = bodrum
+[dene]
+sec|Duvarı boyamak için ne gerekir?|{ფუნჯი}|{ჩაქუჩი};{საკეტი};{ხერხი}|fırça
+sec|{სახელური} hangi sözcükten gelir?|{ხელი}|{სახლი};{სახელი};{ხე}|elle tutulan
+[test]
+esle|Aleti işiyle eşleştir.|{ხერხი}=kesmek;{ჩაქუჩი}=çivi çakmak;{ფუნჯი}=boyamak;{კიბე}=yukarı çıkmak||Ustanın çantası
+sirala|“Duvarı gök mavisine boyuyoruz.”|{კედელს ცისფრად ვღებავთ.}|{კედელი}|Süren iş: nesne {-ს}
+sec|Evin en altında ne bulunur?|{საძირკველი}|{სახურავი};{ჭერი};{კედელი}|temel
+
+@ 4
+tablo: Usta çağırmak|Adım;Kalıp|sorun;{ონკანი წვეთავს}|adres;{... ქუჩა, მესამე სართული}|zaman;{როდის შეძლებთ მოსვლას?}|ücret;{რა დაჯდება?}|teşekkür;{წინასწარ გმადლობთ!}
+anlat: “Kaça mal olur?” için {რა დაჯდება?} (kaça oturur?) denir. Türkçedeki “Bize kaça patlar?” gibi, para burada “oturur”! {რა ღირს?} ise hazır malın fiyatını sorar.
+yanlis: {თქვენ შემიკეთებ?}|{თქვენ შემიკეთებთ?}|“Siz” ise {-თ}
+soz: რა დაჯდება? = kaça mal olur?
+soz: შეძლებთ = yapabileceksiniz
+soz: მოსვლა = gelme
+soz: უფასოდ = ücretsiz
+soz: გარანტია = güvence, garanti
+soz: მეზობლად = komşuda, yakında
+soz: სასწრაფოდ = acele, hemen
+orn: როდის შეძლებთ მოსვლას? = Ne zaman gelebilirsiniz?
+orn: შეკეთება ოცი ლარი დაჯდება. = Onarım yirmi lariye mal olur.
+orn: სასწრაფოდ მჭირდება ხელოსანი! = Acele bir usta gerekiyor!
+orn: წინასწარ გმადლობთ დახმარებისთვის. = Yardımınız için şimdiden teşekkürler.
+kon: ქალბატონი: ალო! ლიფტი გაჩერდა და შიგნით ვარ! = Alo! Asansör durdu ve içindeyim!
+kon: ხელოსანი: რომელ სართულზე ხართ? = Hangi kattasınız?
+kon: ქალბატონი: სადღაც, მეორესა და მესამეს შორის. = İkinciyle üçüncü arasında bir yerde.
+kon: ხელოსანი: მარტო ხართ? = Yalnız mısınız?
+kon: ქალბატონი: არა. ერთ ბატონთან და ერთ საზამთროსთან ერთად. = Hayır. Bir beyefendi ve bir karpuzla birlikte.
+kon: ხელოსანი: ათ წუთში მოვალ. = On dakikaya gelirim.
+kon: ქალბატონი: ნუ იჩქარებთ. საზამთროს ვჭრით. = Acele etmeyin. Karpuzu kesiyoruz.
+soz: ლიფტი = asansör
+soz: საზამთრო = karpuz|foto/1f349
+soz: ნუ იჩქარებთ = acele etmeyin
+[dene]
+sec|“Kaça mal olur?” hangisidir?|{რა დაჯდება?}|{რა მოხდა?};{რა გქვია?};{რა დრო არის?}|İşin ücreti
+sec|Asansörde kaç kişi vardı?|iki kişi ve bir karpuz|bir kişi;üç kişi;hiç kimse|{ერთ ბატონთან და ერთ საზამთროსთან}
+[test]
+esle|Adımı kalıbıyla eşleştir.|sorun={ონკანი წვეთავს};zaman={როდის შეძლებთ?};ücret={რა დაჯდება?};teşekkür={წინასწარ გმადლობთ}||Usta çağırmak
+sirala|“Ne zaman gelebilirsiniz?”|{თქვენ როდის შეძლებთ მოსვლას?}|{შეძლებ}|Siz: {-თ}
+dinle|{ათ წუთში მოვალ.}|On dakikaya gelirim.|On dakikadır buradayım.;On dakika sürer.;Saat onda gelirim.|{-ში} içinde, sonra
+
+@ 5
+tablo: Vanoʼnun dört fiili|Fiil;Kim, kime?|{უშენებდა};o, ona|{აიშენებ};sen, kendine|{გვიშენებდი};sen, bize|{აგიშენებთ};biz, sana
+anlat: Vanoʼnun yeni evi hazır. Peki ilk gece ne oldu? (ders için yazıldı)
+oku: ვანომ ახალ სახლში პირველ ღამეს ვერ დაიძინა. = Vano yeni evinde ilk gece uyuyamadı.
+oku: სახლი ძალიან დიდი იყო, კედლები კი ძალიან სწორი. = Ev çok büyüktü, duvarlar ise dümdüzdü.
+oku: „აქ არაფერი წვეთავს, არაფერი ჭრიალებს“, – გაიფიქრა მან. – „რა უნდა შევაკეთო?“ = “Burada hiçbir şey damlamıyor, hiçbir şey gıcırdamıyor,” diye düşündü. “Neyi onaracağım?”
+oku: დილით კარზე ვიღაცამ დააკაკუნა. = Sabah biri kapıyı çaldı.
+oku: პატარა გოგონა იდგა, გატეხილი სათამაშოთი: „ძია ვანო, შემიკეთებ?“ = Kırık bir oyuncakla küçük bir kız duruyordu: “Vano Amca, onarır mısın?”
+oku: ნახევარ საათში ეზოში რიგი იდგა: სკამები, საათები, ერთი ქოლგა. = Yarım saat içinde avluda kuyruk vardı: sandalyeler, saatler, bir şemsiye.
+oku: ბოლოს ბებია ელისო მიუახლოვდა: „მე არაფერი გამიფუჭდა. მხოლოდ ლობიო მოგიტანე.“ = Eliso Nine en son yaklaştı: “Benim bozulan bir şeyim yok. Yalnız sana fasulye getirdim.”
+oku: იმ საღამოს ვანომ კარზე ახალი წარწერა დაამატა: „შემოდით. ღიაა.“ = O akşam Vano kapıya yeni bir yazı ekledi: “Girin. Açık.”
+soz: ჭრიალებს = gıcırdıyor
+soz: დააკაკუნა = (kapıyı) çaldı, tıklattı
+soz: სათამაშო = oyuncak
+soz: ძია = amca (seslenirken)
+soz: მიუახლოვდა = ona yaklaştı
+soz: გამიფუჭდა = (benimki) bozuldu
+soz: მოგიტანე = sana getirdim
+soz: სწორი = düz; doğru
+yanlis: {ბებიამ მიუახლოვდა.}|{ბებია მიუახლოვდა.}|Yaklaşma geçişsizdir: ek yok
+orn: ვიღაცამ დააკაკუნა, მაგრამ კართან არავინ იყო. = Biri kapıyı çaldı ama kapıda kimse yoktu.
+orn: საათი გამიფუჭდა და ახლა დრო აღარ ვიცი. = Saatim bozuldu, artık vakti bilmiyorum.
+[dene]
+sec|Vano ilk gece neden uyuyamadı?|Onaracak bir şey yoktu.|Çatı akıyordu.;Üşüdü.;Komşular gürültü yaptı.|{რა უნდა შევაკეთო?}
+sec|Eliso Nine neden geldi?|fasulye getirmek için|sandalye onartmak için;evi görmek için;para istemek için|{ლობიო მოგიტანე}
+[test]
+sirala|“Saatim çoktan bozuldu.”|{ჩემი საათი უკვე გამიფუჭდა.}|{საათმა}|{გამი-}: benimki
+sec|Kapıdaki yeni yazı neyi gösterir? (çıkarım)|Vano artık yalnız değil.|Vano taşınıyor.;Kapı bozuk.;Ev satılık.|{შემოდით. ღიაა.}
+dinle|{არაფერი წვეთავს, არაფერი ჭრიალებს.}|Hiçbir şey damlamıyor, gıcırdamıyor.|Her şey damlıyor.;Kapı çok gıcırdıyor.;Hiçbir şey görmüyorum.|{არაფერი} hiçbir şey
+
+@ 6
+tablo: Coğrafya ve ev|Yöre;Ev;Neden?|{სვანეთი};{კოშკი};tehlike ve kar|{ქართლი};{დარბაზი};ısıyı korumak|{სამეგრელო};{ოდა};yağmur ve nem|{თუშეთი};{კოშკი};uzak vadiler
+anlat: Batı Gürcistan çok yağmurludur; bu yüzden {ოდა} adlı ahşap ev ayaklar üstünde durur, altından hava geçer. Doğuda kış kuru ve soğuktur; bu yüzden {დარბაზი} yarı yarıya toprağa gömülür.
+yanlis: {კოშკს ხუთი სართულები აქვს.}|{კოშკს ხუთი სართული აქვს.}|Sayıdan sonra tekil
+soz: ოდა = oda (Batı Gürcü ahşap evi)
+soz: დარბაზი = darbazi (kubbeli eski ev); salon
+soz: დედაბოძი = ana direk
+soz: გვირგვინი = taç; (evde) basamaklı kubbe
+soz: კერა = ocak (evin ortasında)
+soz: ნესტი = nem
+soz: ჰავა = iklim
+orn: კერა ოჯახის გული იყო. = Ocak ailenin yüreğiydi.
+orn: ნესტის გამო სახლი ბოძებზე დგას. = Nem yüzünden ev direkler üstünde durur.
+orn: ჰავა ცვლის სახლს, სახლი კი – ხასიათს. = İklim evi değiştirir, ev ise huyu.
+orn: დედაბოძზე მზის ნიშანი იყო ამოჭრილი. = Ana direğe güneş işareti oyulmuştu.
+soz: ბოძი = direk
+soz: ამოჭრილი = oyulmuş
+kultur: {დარბაზი} denen eski Gürcü evinin çatısı üst üste daralan kirişlerden oluşan bir kubbedir; adı “taç”tır ({გვირგვინი}). Tepesindeki delikten ışık girer, ocağın dumanı çıkar. Çatıyı taşıyan oymalı direğe ise {დედაბოძი}, “ana direk” denir: Evi ayakta tutan, annedir!
+kon: ელიფი: ეს ნახვრეტი სახურავში რატომ არის? = Çatıdaki bu delik neden var?
+kon: გიდი: სინათლისთვის და კვამლისთვის. = Işık ve duman için.
+kon: ელიფი: და თუ წვიმს? = Ya yağmur yağarsa?
+kon: გიდი: მაშინ სუპი ცოტა მეტი ხდება. = O zaman çorba biraz çoğalır.
+kon: ელიფი: ეს ხუმრობაა? = Bu şaka mı?
+kon: გიდი: ნახევრად. ბებიაჩემი ასე ამბობდა. = Yarı yarıya. Ninem öyle derdi.
+soz: ნახვრეტი = delik
+soz: კვამლი = duman
+soz: სინათლე = ışık
+[dene]
+sec|{დედაბოძი} evin neresidir?|çatıyı taşıyan ana direk|kapısı;penceresi;bahçesi|{დედა} + {ბოძი}
+sec|Batıda evler neden ayaklar üstündedir?|nem ve yağmur yüzünden|deprem yüzünden;manzara için;ucuz olduğu için|Altından hava geçer.
+[test]
+esle|Yöreyi eviyle eşleştir.|{სვანეთი}={კოშკი};{სამეგრელო}={ოდა};{ქართლი}={დარბაზი};{ქალაქი}={ბინა}||Coğrafya ve ev
+sirala|“Ocak ailenin yüreğiydi.”|{კერა ოჯახის გული იყო.}|{ოჯახი}|“Ailenin”: {-ის}
+sec|Çatıdaki deliğin iki işi neydi?|ışık almak, duman çıkarmak|yağmur toplamak, su satmak;kuş beslemek;süs|{სინათლისთვის და კვამლისთვის}
+
+@ 7|Yazma|Bir ustaya mektup ve teşekkür
+anlat: İki kısa metin yazacağız: bir istek mesajı ve iş bitince bir teşekkür. Önce örnekleri oku. Hangisi daha resmî?
+oku: მოგესალმებით! მე ნათელა ვარ, მესამე სართულიდან. = Merhabalar! Ben Natela, üçüncü kattan.
+oku: აივნის კარი არ იკეტება და ღამით ქარი შემოდის. = Balkon kapısı kapanmıyor, gece rüzgâr giriyor.
+oku: შეძლებთ ამ კვირაში შემიკეთოთ? საღამოს ექვსის შემდეგ სახლში ვარ. = Bu hafta onarabilir misiniz? Akşam altıdan sonra evdeyim.
+oku: გთხოვთ, მომწეროთ, რა დაჯდება. წინასწარ გმადლობთ! = Kaça mal olacağını yazmanızı rica ederim. Şimdiden teşekkürler!
+oku: ორი დღის შემდეგ: = İki gün sonra:
+oku: ბატონო გურამ, კარი ისე ჩუმად იკეტება, რომ კატაც ვერ ამჩნევს! = Guram Bey, kapı öyle sessiz kapanıyor ki kedi bile fark etmiyor!
+oku: ნამცხვარი გამოგიცხვეთ. კართან დაგიტოვეთ. = Size kek pişirdim. Kapınıza bıraktım.
+oku: დიდი მადლობა. ღამე მშვიდად მძინავს. ნათელა. = Çok teşekkürler. Geceleri rahat uyuyorum. Natela.
+soz: მოგესალმებით = merhabalar (resmî)
+soz: იკეტება = kapanıyor, kilitleniyor
+soz: შემიკეთოთ = benim için onarasınız
+soz: ამჩნევს = fark ediyor
+soz: გამოგიცხვეთ = size pişirdim
+soz: დაგიტოვეთ = size bıraktım
+soz: აივანი = balkon
+soz: მშვიდად = rahatça
+tablo: Mesajın beş parçası|Sıra;Ne?|1;selam ve kim olduğun|2;sorun, tek tümceyle|3;ne zaman uygun|4;ücret sorusu|5;teşekkür
+anlat: Teşekkürün sırrı ayrıntıdır: “Çok teşekkürler” unutulur, “kedi bile fark etmiyor” unutulmaz. Neyin değiştiğini göster!
+yanlis: {ნამცხვარი გამოვიცხვე შენთვის.}|{ნამცხვარი გამოგიცხვე.}|Sana: {გი-}
+orn: გთხოვთ, დამირეკოთ. = Beni aramanızı rica ederim.
+orn: სტუმრებს კარი ღია დავუტოვე. = Konuklara kapıyı açık bıraktım.
+anlat: Yazma görevi: Evinde bozuk bir şey seç. Beş parçalı istek mesajını yaz, sonra onarıldığını düşünüp ayrıntılı bir teşekkür yaz. En az iki {გი-} ya da {მი-} ünlülü fiil kullan.
+[dene]
+sec|Natelaʼnın sorunu neydi?|balkon kapısı kapanmıyordu|musluk damlıyordu;kedi kaçmıştı;ışık yanmıyordu|{აივნის კარი არ იკეტება}
+sec|Teşekkürü unutulmaz yapan ne?|kedi ayrıntısı|uzunluğu;resmî oluşu;ücreti|{კატაც ვერ ამჩნევს}
+dinle|{გთხოვთ, დამირეკოთ.}|Beni aramanızı rica ederim.|Beni aramayın lütfen.;Sizi arayacağım.;Telefonunuz çalıyor.|{დამირეკოთ} beni arayasınız
+sirala|“Size kek pişirdim.”|{მე თქვენ ნამცხვარი გამოგიცხვეთ.}|{გამოვიცხვე}|{გი- ... -თ} size
+yaz|“Balkon” sözcüğünü Gürcüce yaz.|{აივანი}||{აი-ვა-ნი}
+[test]
+sec|{მოგესალმებით} nasıl bir selamdır?|resmî|çok samimi;şaka;veda|Resmî yazışma
+esle|Mesajın parçasını kalıbıyla eşleştir.|selam={მოგესალმებით!};sorun={კარი არ იკეტება};ücret={რა დაჯდება?};teşekkür={წინასწარ გმადლობთ!}||İstek mesajı
+dinle|{კატაც ვერ ამჩნევს!}|Kedi bile fark etmiyor!|Kedi kapıda bekliyor!;Kediyi göremiyorum!;Kedi çok kızgın!|{ამჩნევს} fark ediyor
+sirala|“Geceleri rahat uyuyorum.”|{მე ღამე მშვიდად მძინავს.}|{ვიღვიძებ}|{მძინავს} uyuyorum
+yaz|“Armağan” sözcüğünü Gürcüce yaz.|{საჩუქარი}||{სა-ჩუ-ქა-რი}
+sec|{დაგიტოვეთ} kime bıraktım?|size|bana;ona;kendime|{გი- ... -თ}
+sec|İstek mesajında ücret nasıl kibarca sorulur?|{გთხოვთ, მომწეროთ, რა დაჯდება.}|{იაფად გინდათ!};{ფული არ მაქვს!};{რატომ ასე ძვირი?}|rica ederim
+sec|Sorun kaç tümceyle anlatılmalı?|bir|on;hiç;beş sayfa|Kısa ve açık
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özeti oku. Sonra bugün kendin için ve başkası için yaptığın birer işi ünlüleriyle söyle.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Kendime;{ვიშენებ, ვიკერავ}|Ona;{ვუშენებ, ვუკერავ}|Bana, sana;{მიშენებს, გიშენებს}|Giyinmek;{ჩავიცვი, დავიხურე}|Ücret;{რა დაჯდება?}|İstek;{შემიკეთებთ?}|Benimki bozuldu;{გამიფუჭდა}
+anlat: Çeviri tuzağı: “Saatim bozuldu” sözünü {ჩემი საათი გაფუჭდა} diye çevirebilirsin ama en doğalı {საათი გამიფუჭდა}dır: İyelik adda değil, fiildedir!
+yanlis: {ჩემმა საათმა გაფუჭდა.}|{საათი გამიფუჭდა.}|Bozulma geçişsizdir.
+orn: გული გამითბა. = Yüreğim ısındı.
+orn: ვინც სხვას უშენებს, ის თავისთვისაც აშენებს. = Başkasına yapan, kendine de yapar.
+orn: ცოლს ყავა მოუდუღა, თავისთვის კი ჩაი მოიდუღა. = Eşine kahve pişirdi, kendine ise çay demledi.
+soz: გამითბა = (benimki) ısındı
+soz: მოუდუღა = ona pişirdi (kaynattı)
+soz: მოიდუღა = kendine pişirdi
+kultur: Batı Gürcistan köylerinde ortak çalışmanın adı {ნადი}dir: Komşular bir ailenin mısır tarlasını birlikte çapalar, sonra aynı sofraya oturur. Karadenizʼdeki “imece”nin kardeşi! Bu çalışmalar sırasında söylenen çok sesli iş şarkılarına {ნადური} denir.
+soz: ნადი = imece
+soz: ნადური = naduri (imece şarkısı)
+oku: კიბე = Merdiven
+oku: ორ მეზობელს ერთი კედელი ჰქონდათ. და ერთი ძველი ჩხუბი. = İki komşunun ortak bir duvarı vardı. Bir de eski bir kavgası.
+oku: ერთ დღეს პირველმა კედელი უფრო მაღლა აიშენა. = Bir gün birincisi duvarı kendine daha da yükseltti.
+oku: მეორემაც აიშენა. კედელი იზრდებოდა, მზე კი პატარავდებოდა. = İkincisi de yükseltti. Duvar büyüyor, güneş ise küçülüyordu.
+oku: ხელოსანი დაიბარეს: „კიდევ ერთი მეტრი!“ = Ustayı çağırttılar: “Bir metre daha!”
+oku: ხელოსანმა მთელი დღე იმუშავა. საღამოს მეზობლებმა ნახეს: კედელი იგივე იყო, მაგრამ ორივე მხარეს კიბე იდგა. = Usta bütün gün çalıştı. Akşam komşular gördü: Duvar aynıydı ama iki yanında da merdiven duruyordu.
+oku: „ეს რისთვის?!“ – „თქვენ მითხარით: მაღლა!“ = “Bu ne için?!” – “Bana yukarı dediniz!”
+oku: ორივე ავიდა, რომ ეჩხუბა. ზემოდან კი მზის ჩასვლა დაინახეს. = İkisi de kavga etmek için çıktı. Yukarıdan ise günbatımını gördüler.
+oku: დიდხანს ისხდნენ ჩუმად. მერე ერთმა თქვა: „ყავას მოგიდუღებ“. = Uzun süre sessizce oturdular. Sonra biri “Sana kahve pişireyim,” dedi.
+soz: ჩხუბი = kavga
+soz: იზრდებოდა = büyüyordu
+soz: პატარავდებოდა = küçülüyordu
+soz: მხარე = yan, taraf
+soz: მზის ჩასვლა = günbatımı
+soz: ისხდნენ = oturuyorlardı
+soz: მოგიდუღებ = sana pişireceğim
+anlat: Yazma görevi: Duvarın üstündeki ilk kahve sohbetini yaz (sekiz tümce). En az üç ünlülü fiil ({მი-, გი-, უ-, ი-}) kullan. Eski kavganın nedeni çok küçük bir şey çıksın!
+[dene]
+sec|Usta duvarı neden yükseltmedi?|Onları buluşturmak istedi.|Tuğla bitmişti.;Tembeldi.;Yanlış anladı, gerçekten!|İki yana merdiven koydu.
+sec|“Saatim bozuldu.” için en doğal söyleyiş hangisi?|{საათი გამიფუჭდა.}|{ჩემმა საათმა გაფუჭდა.};{საათს ვაფუჭებ.};{საათი ვუფუჭებ.}|İyelik fiilde
+sirala|“Sana kahve pişireyim.”|{მე შენ ყავას მოგიდუღებ.}|{მოიდუღა}|{გი-} sana
+yaz|“Merdiven” sözcüğünü Gürcüce yaz.|{კიბე}||{კი-ბე}
+dinle|{გული გამითბა.}|Yüreğim ısındı.|Yüreğim ağrıyor.;Hava ısındı.;Çorbam soğudu.|{გამითბა} benimki ısındı
+[test]
+sec|{ნადი} Türkçede neye karşılık gelir?|imeceye|düğüne;pazara;bayrama|Birlikte çalışma
+sirala|“Duvar büyüyor, güneş küçülüyordu.”|{კედელი იზრდებოდა, მზე კი პატარავდებოდა.}|{კედელმა}|Süren geçmiş
+dinle|{ყავას მოგიდუღებ.}|Sana kahve pişireyim.|Kahve içtin mi?;Kahvem soğudu.;Bana kahve yap.|{მოგი-} sana
+sec|Boşluğa ne gelir? {დედამ ბავშვს ქურთუკი ჩა___ცვა.}|{ა}|{ი};{უ};{ე}|Başkasına giydirdi
+yaz|“Duvar” sözcüğünü Gürcüce yaz.|{კედელი}||{კე-დე-ლი}
+sec|{„რა დაჯდება?“} Bunu soran kişi ne öğrenmek istiyor?|ücreti|saati;yolu;adı|Kaça mal olur?
+esle|İki yarıyı birleştir.|{ქუდი}={დავიხურე};{საათი}={გამიფუჭდა};{ბებიას სახლს}={ვუშენებ};{როდის}={შეძლებთ მოსვლას?}||Ünitenin kalıpları
+sec|Komşular yukarıda ne gördü?|günbatımını|ustayı;yeni bir ev;kediyi|{მზის ჩასვლა}
+
+@@
+sec|{ვიკერავ} kimin için?|kendim|onun;senin;bizim|{ი} kendime
+dinle|{საათი გამიფუჭდა.}|Saatim bozuldu.|Saat kaç?;Saati onardım.;Saatini unuttu.|{გამი-}
+sirala|“Şapkamı taktım ve çıktım.”|{ქუდი დავიხურე და გავედი.}|{ჩავიცვი}|Şapka: {დავიხურე}
+sec|“Ana direk” hangisidir?|{დედაბოძი}|{დედაქალაქი};{დედამიწა};{დედაენა}|{ბოძი} direk
+yaz|“Çatı” sözcüğünü Gürcüce yaz.|{სახურავი}||{სა-ხუ-რა-ვი}
