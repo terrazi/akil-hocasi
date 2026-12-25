@@ -1,0 +1,200 @@
+# ünite|C2|14|{ძალაუფლება სცენაზე}|Sahnede iktidar
+
+@ 1|Dil Bilgisi|Hitabet: nutkun müziği
+anlat: Kürsüden konuşan üç kapıyı çalar: akıl (kanıt), yürek (duygu), güven (ben kimim?). Gürcücenin hitabet araçları:
+soz: ორატორი = hatip
+soz: მიმართვა = hitap, sesleniş
+soz: განმეორება = yineleme
+soz: დაპირისპირება = karşıtlık kurma
+orn: მეგობრებო! მეზობლებო! ადამიანებო! = Dostlar! Komşular! İnsanlar! (seslenme, üçlü yükselen)
+orn: ჩვენ ვაშენებდით, როცა ანგრევდნენ. ჩვენ ვმღეროდით, როცა დუმდნენ. = Onlar yıkarken biz yapıyorduk. Onlar susarken biz söylüyorduk. (karşıtlık ve yineleme)
+orn: განა ეს არის ის, რასაც ველოდით? = Beklediğimiz bu muydu? (yanıtı içinde soru)
+anlat: {ჩვენ} (biz) en güçlü ve en kaygan sözcüktür: Kimi içine alır, kimi dışarıda bırakır? Her “biz”de çevrene bak.
+anlat: Araç ne iyi ne kötüdür. Aynı üçlü yineleme bir düğünde sevinç, bir ağıtta avuntu, bir meydanda öfke taşır. Sorulacak soru: Araç kanıtın yanında mı duruyor, yerinde mi?
+orn: ლამაზი წინადადება ჯერ კიდევ არ არის სიმართლე. = Güzel cümle henüz gerçek değildir.
+[dene]
+sec|Yanıtı içinde olan soru hangi sözcükle başlıyor?|{განა}|{როდის};{საიდან};{რამდენი}|… muydu ki?
+sec|{მეგობრებო!} nasıl bir biçimdir?|seslenme|geçmiş zaman;istek kipi;sayı|{-ებ-ო}
+dinle|{ლამაზი წინადადება ჯერ კიდევ არ არის სიმართლე.}|Güzel cümle henüz gerçek değildir.|Gerçek her zaman güzeldir.;Güzel bir cümle yaz.;Cümle gerçekten güzel.|Uyarı.
+[test]
+sec|“Biz” sözcüğünde neye bakılmalı?|{ვინ რჩება გარეთ}|{რამდენი ასოა};{რომელ საათზე თქვეს};{ვინ დაბეჭდა}|Kim dışarıda kalıyor?
+sec|Hitabet aracı ne zaman tehlikeli olur? (çıkarım)|{როცა საბუთის ადგილს იკავებს}|{როცა ხმამაღალია};{როცა მოკლეა};{როცა ქორწილში ისმის}|Kanıtın yerini aldığında.
+sirala|“Hatip aynı sözü üç kez yineledi.”|{ორატორმა ერთი და იგივე სიტყვა სამჯერ გაიმეორა.}|{ორატორი}|2. dizi.
+sec|Yükselen üçlü neden etkilidir? (çıkarım)|{ყოველი საფეხური წინას აძლიერებს}|{სამი იაფი რიცხვია};{მეოთხე აკრძალულია};{ხალხს სძინავს}|Her basamak öncekini güçlendirir.
+esle|Eşleştir.|{მიმართვა}=sesleniş;{განმეორება}=yineleme;{დაპირისპირება}=karşıtlık;{ორატორი}=hatip||Hitabet.
+
+@ 2|Dil Bilgisi|Komedide güç: boş sözün gürültüsü
+anlat: Komedi kurnazı nasıl konuşturur? Sözü büyük, içi boş; dün dediğini bugün unutur. Üslup araçları:
+soz: ტრაბახი = böbürlenme
+soz: ლაქუცი = yaltaklanma
+soz: ნიღაბი = maske
+soz: კომედია = komedi
+orn: მე ყოველთვის იმას ვამბობდი, რასაც ხვალ ვიტყვი. = Ben hep yarın söyleyeceğimi söylerdim. (zaman oyunu)
+orn: ჩემზე ბევრს ლაპარაკობენ. მეც. = Benden çok söz ediyorlar. Ben de. (kısa vuruş)
+orn: ვინ გაიქცა? მე უკან მივიწევდი წინ. = Kim kaçmış? Ben geriye doğru ilerliyordum. (ters mantık)
+anlat: Gülmenin yeri: Kişi kendini büyütürken sözcükleri küçültür. Seyirci iki şeyi aynı anda görür: maskeyi ve ipini.
+anlat: Asıl keskin taşlama kurnaza değil, onu alkışlayana bakar: Boş söz neden işe yarıyor? Çünkü biri duymak istiyor.
+orn: ცარიელი კასრი ხმაურობს, მაგრამ ვიღაც აგორებს. = Boş fıçı gürültü çıkarır, ama onu biri yuvarlar.
+soz: კასრი = fıçı
+[dene]
+sec|“Böbürlenme” hangisidir?|{ტრაბახი}|{ლაქუცი};{ნიღაბი};{დუმილი}|Kendini övme.
+sec|{მე უკან მივიწევდი წინ} neden komiktir?|{გაქცევას გამარჯვებად ასაღებს}|{მიმართულება არ იცის გრამატიკამ};{ძალიან ჩუმია};{ლექსია}|Kaçışı zafer diye sunar.
+dinle|{ჩემზე ბევრს ლაპარაკობენ. მეც.}|Benden çok söz ediyorlar. Ben de.|Çok konuşma.;Benimle konuşmuyorlar.;Herkes kendinden söz eder.|Kısa vuruş.
+[test]
+sec|Fıçıyı yuvarlayan kimdir? (çıkarım)|{ისინი, ვისაც ცარიელი სიტყვა აწყობთ}|{მხოლოდ მსახიობი};{ქარი};{არავინ}|Boş sözden yararlananlar.
+sec|Seyirci hangi iki şeyi birden görür?|{ნიღაბსა და მის თოკს}|{ფასსა და თარიღს};{წვიმასა და მზეს};{წიგნსა და კალამს}|Maskeyi ve ipini.
+sirala|“Kurnaz dünkü sözünü bugün unuttu.”|{ეშმაკს გუშინდელი სიტყვა დღეს დაავიწყდა.}|{ეშმაკმა}|{დაავიწყდა} + kişi {-ს}
+sec|Kısa vuruş ({მეც.}) neden cümlenin sonunda tek başına durur?|{პაუზა დარტყმას ამზადებს}|{ადგილი აღარ იყო};{ავტორი დაიღალა};{წესი კრძალავს გრძელს}|Duraklama vuruşu hazırlar.
+esle|Eşleştir.|{ნიღაბი}=maske;{ლაქუცი}=yaltaklanma;{კომედია}=komedi;{კასრი}=fıçı||Boş söz.
+
+@ 3|Sözcük|İktidar, maske, seyirci
+resim: foto/1f3ad
+soz: ძალაუფლება = iktidar, güç
+soz: მმართველი = yönetici
+soz: ტირანი = tiran
+soz: ქვეშევრდომი = tebaa, uyruk
+soz: მაყურებელი = seyirci
+soz: ტაში = alkış
+soz: ფარდა = perde
+soz: კულისები = kulis
+soz: სუფლიორი = suflör
+soz: როლი = rol
+soz: დრამატურგი = oyun yazarı
+soz: მედროვე = fırsatçı, devrin adamı
+anlat: {ძალაუფლება} = {ძალა} (güç) + {უფლება} (hak): “hak kılınmış güç”. Gücün haktan ayrıldığı yerde sözcük ikiye bölünür: yalnız {ძალა} kalır.
+anlat: {მაყურებელი} ({ყურება}: bakmak) yalnız “bakan”dır; tiyatro ise bakanı düşünene çevirmek ister.
+anlat: {მედროვე} ({დრო}: zaman) “zamana uyan”: rüzgâra göre dönen kişi. Türkçedeki “devrin adamı” ile aynı düşünce.
+orn: მსახიობი ნიღაბს ღამით იხსნის, მედროვე არასოდეს. = Oyuncu maskesini gece çıkarır, fırsatçı hiçbir zaman.
+[dene]
+sec|{ძალაუფლება} hangi iki sözcükten kuruludur?|güç ve hak|baş ve efendi;el ve yürek;ses ve yüz|{ძალა + უფლება}
+sec|“Devrin adamı” hangisidir?|{მედროვე}|{მაყურებელი};{სუფლიორი};{დრამატურგი}|{დრო}: zaman
+dinle|{მსახიობი ნიღაბს ღამით იხსნის.}|Oyuncu maskesini gece çıkarır.|Oyuncu gece maske takar.;Maske kayboldu.;Oyuncu gece gülmez.|İlk yarı.
+[test]
+sec|Suflör ne yapar?|{დავიწყებულ სიტყვას ჩურჩულით ახსენებს}|{ბილეთს ყიდის};{ფარდას კერავს};{ტაშს ითვლის}|Unutulan sözü fısıldar.
+sec|Güç haktan ayrılınca ne kalır? (çıkarım)|{მხოლოდ ძალა, რომელსაც გამართლება არ აქვს}|{უფრო დიდი უფლება};{ახალი კანონი};{სრული სიჩუმე}|Yalnız haklılığı olmayan güç.
+sirala|“Seyirciler uzun süre alkışladı.”|{მაყურებლები დიდხანს უკრავდნენ ტაშს.}|{მაყურებლებმა}|Sürekli geçmiş: yapan yalın.
+sec|Fırsatçı maskesini neden hiç çıkarmaz? (çıkarım)|{მის ქვეშ აღარავინ დარჩა}|{ნიღაბი ლამაზია};{ფარდა დახურულია};{ღამე მოკლეა}|Altında kimse kalmamıştır.
+esle|Eşleştir.|{ტაში}=alkış;{როლი}=rol;{კულისები}=kulis;{ტირანი}=tiran||Tiyatro.
+
+@ 4|Konuşma|Basın toplantısı: düşsel ülke
+resim: foto/1f4e3
+soz: ჟურნალისტი = gazeteci
+soz: მინისტრი = bakan
+soz: ღრუბელი = bulut
+anlat: Sınıf oyunu. Düşsel “Günlük Güneşlik” ülkesinin Hava Bakanı, üç haftadır süren yağmur üzerine konuşuyor. Gerçek bir ülke ya da kişi değildir. Görev: gazeteci sakin kalacak, tek soruyu bırakmayacak.
+kon: მინისტრი: ჩვენს ქვეყანაში ყოველთვის მზეა! = Ülkemizde her zaman güneş var!
+kon: ჟურნალისტი: ბატონო მინისტრო, თქვენ ქოლგა გიჭირავთ. = Sayın bakan, elinizde şemsiye var.
+kon: მინისტრი: ეს ქოლგა მზისგან მიცავს. = Bu şemsiye beni güneşten koruyor.
+kon: ჟურნალისტი: ის სველია. = Islak.
+kon: მინისტრი: ხალხის სიხარულის ცრემლებია. = Halkın sevinç gözyaşları.
+kon: ჟურნალისტი: სოფელში ხიდი წაიღო წყალმა. ხალხი როგორ გადავიდეს? = Köyde köprüyü su götürdü. İnsanlar nasıl geçecek?
+kon: მინისტრი: შესანიშნავი კითხვაა. შემდეგი! = Mükemmel bir soru. Sıradaki!
+kon: მეორე ჟურნალისტი: შემდეგი მე ვარ. ხალხი როგორ გადავიდეს? = Sıradaki benim. İnsanlar nasıl geçecek?
+kon: მესამე ჟურნალისტი: მეც იგივე კითხვა მაქვს. = Bende de aynı soru var.
+kon: მინისტრი: ... ხიდი დაინგრა? = ... Köprü yıkıldı mı?
+kon: ჟურნალისტი: სამი კვირის წინ. = Üç hafta önce.
+kon: მინისტრი: ქოლგა გამომართვით, ვინმემ. ჩავიწერ. = Biri şu şemsiyeyi alsın. Not alacağım.
+soz: ქოლგა = şemsiye
+soz: ცრემლი = gözyaşı
+soz: სველი = ıslak
+anlat: Gazetecilerin yöntemi: 1) Gördüğünü söyle (şemsiye, ıslak). 2) Etkilenen insanı an (köy, köprü). 3) Soruyu birbirine devret. Güç tek sorudan kaçar, üç kez aynı sorudan kaçamaz.
+anlat: Bakan şemsiyeyi bırakınca ıslanır: Komedi burada ciddileşir. Dinlemek, biraz ıslanmaktır.
+anlat: Şimdi sen konuş: Üç kişilik oyun kurun: düşsel bir yönetici ve iki gazeteci. Konu gülünç olsun (kayıp çoraplar, küskün saat), soru ise gerçek.
+[dene]
+sec|Bakanın elinde ne var?|{ქოლგა}|{ხიდი};{კალამი};{ქუდი}|Hem de ıslak.
+sec|Köydeki sorun nedir?|{წყალმა ხიდი წაიღო}|{მზე აღარ ჩანს};{ქოლგები გაძვირდა};{ჟურნალისტი დაიკარგა}|Köprü gitti.
+dinle|{მეც იგივე კითხვა მაქვს.}|Bende de aynı soru var.|Başka sorum yok.;Soruyu anlamadım.;Yanıt hep aynı.|Dayanışma.
+[test]
+sec|{„შესანიშნავი კითხვაა. შემდეგი!“} ne yapar?|{აქებს, რომ არ უპასუხოს}|{ზუსტად პასუხობს};{ბოდიშს იხდის};{კითხვას წერს}|Yanıtlamamak için över.
+sec|Aynı sorunun devredilmesi neden işe yarar? (çıkarım)|{ერთი ადამიანის გაჩუმება აღარ კმარა}|{კითხვა უფრო გრძელდება};{მინისტრს მოსწონს};{წვიმა წყდება}|Tek kişiyi susturmak artık yetmez.
+sirala|“Bakan ıslak şemsiyeyi bıraktı.”|{მინისტრმა სველი ქოლგა გადადო.}|{ქოლგას}|2. dizi: nesne yalın.
+sec|“Dinlemek, biraz ıslanmaktır” ne demektir? (çıkarım)|{სიმართლის მოსმენა დაცულობას გვართმევს}|{წვიმაში სიარული სასარგებლოა};{ქოლგა ცუდი ნივთია};{ყველა სველი უნდა იყოს}|Gerçeği dinlemek korunaklılığı elimizden alır.
+esle|Eşleştir.|{ქოლგა}=şemsiye;{ცრემლი}=gözyaşı;{სველი}=ıslak;{ჟურნალისტი}=gazeteci||Düşsel ülke.
+
+@ 5|Okuma|{სუფლიორის პაუზა}
+resim: kesif/sa-tiyatro
+soz: სპექტაკლი = temsil, oyun gösterimi
+soz: დაიჩოქეთ = diz çökün
+soz: გვირგვინი = taç
+soz: რეპლიკა = replik
+soz: ჯიხური = kulübe; (suflör) yuvası
+anlat: Bu öykü bu ders için yazıldı; kişiler ve oyun düşseldir. Suflör anlatıyor. İki sahne iç içe: oyundaki kral ve kuliste kendini kral sanan oyuncu.
+oku: ორმოცი წელი სუფლიორი ვიყავი. სცენის ქვეშ, პატარა ჯიხურში, და მხოლოდ ფეხებს ვხედავდი. = Kırk yıl suflördüm. Sahnenin altında, küçük bir yuvada; yalnız ayakları görürdüm.
+oku: ფეხები არ ტყუიან. მეფის ჩექმებში ხშირად კანკალებდნენ. = Ayaklar yalan söylemez. Kralın çizmelerinde sık sık titrerlerdi.
+oku: იმ წელს ტირანს ბადრი თამაშობდა. მეოთხე მოქმედებაში ამბობდა: „დაიჩოქეთ!“ და ყველა იჩოქებდა. = O yıl tiranı Badri oynuyordu. Dördüncü perdede “Diz çökün!” derdi ve herkes diz çökerdi.
+oku: თავიდან ეს როლი იყო. მერე ბადრიმ გვირგვინი სახლშიც წაიღო. = Başta bu bir roldü. Sonra Badri tacı eve de götürdü.
+oku: ბუფეტში რიგში აღარ დგებოდა. ახალგაზრდა მსახიობები ადგილს უთმობდნენ, ჯერ ხუმრობით, მერე უხუმროდ. = Kantinde sıraya girmez oldu. Genç oyuncular yer veriyordu, önce şakayla, sonra şakasız.
+oku: „ხმა უკეთესია, როცა ეშინიათ,“ მითხრა ერთხელ. ფეხები აღარ უკანკალებდა. = “Korktuklarında ses daha iyi oluyor,” dedi bana bir kez. Ayakları artık titremiyordu.
+oku: ბოლო სპექტაკლზე დარბაზი სავსე იყო. მეოთხე მოქმედება. ბადრი წინ გამოვიდა და გაჩერდა. = Son gösterimde salon doluydu. Dördüncü perde. Badri öne çıktı ve durdu.
+oku: დაავიწყდა. ერთადერთი სიტყვა. = Unutmuştu. O tek sözcüğü.
+oku: ფეხები ჩემკენ შემობრუნდა. ვიცოდი, რას ითხოვდა. = Ayaklar bana doğru döndü. Ne istediğini biliyordum.
+oku: ტექსტი ხელში მეჭირა. დაიჩოქეთ. ერთი ჩურჩული. = Metin elimdeydi. Diz çökün. Bir fısıltılık söz.
+oku: პირი გავაღე და ვუთხარი: „პაუზა.“ = Ağzımı açtım ve dedim ki: “Duraklama.”
+oku: ის იდგა. ჯარისკაცები იდგნენ. არავინ იჩოქებდა, რადგან არავის უბრძანებია. = O duruyordu. Askerler duruyordu. Kimse diz çökmüyordu, çünkü kimse buyurmamıştı.
+oku: ათი წამი. ოცი. დარბაზში ვიღაცამ ამოისუნთქა. = On saniye. Yirmi. Salonda biri soluğunu bıraktı.
+oku: მერე ფეხები აკანკალდნენ. ნელა, მარცხენა, მერე მარჯვენა. და მეფემ თვითონ დაიჩოქა. = Sonra ayaklar titremeye başladı. Yavaşça, sol, sonra sağ. Ve kral kendisi diz çöktü.
+oku: ასეთი ტაში ჩვენს თეატრს არ ახსოვს. კრიტიკოსებმა დაწერეს: „გენიალური მიგნება.“ = Tiyatromuz böyle bir alkış anımsamaz. Eleştirmenler yazdı: “Dâhice bir buluş.”
+oku: ბადრი ჯიხურთან ჩამოვიდა. გვირგვინი ხელში ეჭირა, როგორც ქუდი. „მადლობა,“ თქვა. „კარნახისთვის.“ = Badri yuvanın yanına indi. Tacı elinde, şapka gibi tutuyordu. “Teşekkür ederim,” dedi. “Suflen için.”
+soz: ჩექმა = çizme
+soz: მოქმედება = eylem; (oyunda) perde
+soz: კარნახი = sufle; dikte
+soz: ამოისუნთქა = soluğunu bıraktı
+soz: გენიალური = dâhice
+anlat: Buyruğun gücü sesindedir; ses kesilince kimse diz çökmez. Yirmi saniyelik sessizlik iktidarın yapıldığı malzemeyi gösterir: başkalarının inanmayı sürdürmesi.
+anlat: Suflör yalan söylemez, metni de okumaz: “Duraklama” gerçekten tiyatro sözcüğüdür. En küçük kişinin elindeki en büyük güç: fısıldamamak.
+orn: ზოგჯერ დახმარება სიტყვის არმიცემაა. = Kimi zaman yardım, sözü vermemektir.
+anlat: Şimdi sen yaz: Yirmi–yirmi beş cümle: Bir taşlama sahnesi. Güçlü kişi, gücünü sağlayan küçücük bir şeyi (düğme, mikrofon, sandalye, kapıcı) yitirsin. Olayı en alttaki kişi anlatsın.
+[dene]
+sec|Suflör sahnede neyi görürdü?|{ფეხებს}|{სახეებს};{ფარდას};{მაყურებელს}|Yalnız ayakları.
+sec|Badri hangi sözcüğü unuttu?|{დაიჩოქეთ}|{პაუზა};{მადლობა};{გვირგვინი}|Buyruk.
+dinle|{ფეხები არ ტყუიან.}|Ayaklar yalan söylemez.|Ayakları üşüyordu.;Yalanın ayağı kısadır.;Ayakta durmayın.|Suflörün bilgisi.
+[test]
+sec|Suflör neden “Duraklama” dedi? (çıkarım)|{უნდოდა, ბადრის საკუთარი თავი ენახა}|{ტექსტი დაკარგა};{ბადრის გაგდება უნდოდა};{თვითონაც დაავიწყდა}|Badriʼnin kendini görmesini istedi.
+sec|Badriʼnin değiştiğini hangi kanıt gösterir?|{გვირგვინი ქუდივით ეჭირა}|{დარბაზი სავსე იყო};{კრიტიკოსებმა დაწერეს};{გვირგვინი სახლში წაიღო}|Kanıt hangisi? Tacı şapka gibi tutuyor.
+sec|{„ჯერ ხუმრობით, მერე უხუმროდ“} neyi anlatır? (çıkarım)|{ძალაუფლება ჩვევად იქცევა}|{ხუმრობა ძვირია};{ბუფეტი დაიხურა};{მსახიობები დაიღალნენ}|İktidar alışkanlığa dönüşür.
+sec|Kralın diz çökmesini iki türlü okuyabiliriz. Nasıl?|{როგორც მსახიობის მიგნება ან როგორც ადამიანის სინანული}|{როგორც შეცდომა რეცეპტში ან ამინდი};{როგორც რეკლამა ან კანონი};{როგორც სიზმარი ან რუკა}|İki okuma: oyunculuk buluşu ya da pişmanlık.
+sirala|“Kimse diz çökmedi, çünkü kimse buyurmadı.”|{არავინ დაიჩოქა რადგან არავინ ბრძანა.}|{ბრძანებს}|2. dizi: {ბრძანა}
+
+@ 6|Edebiyat|{პოლიკარპე კაკაბაძე}: “Kvarkvare Tutaberi”
+resim: kesif/ok-sahne
+soz: პიესა = tiyatro oyunu
+soz: დადგმა = sahneleme
+soz: ინტერპრეტაცია = yorum
+soz: ეპოქა = çağ, dönem
+oku: პოლიკარპე კაკაბაძემ „ყვარყვარე თუთაბერი“ ათას ცხრაას ოციანი წლების ბოლოს დაწერა. = Polikarpe Kakabadze “Kvarkvare Tutaberi”yi 1920ʼlerin sonunda yazdı.
+oku: გმირი ზარმაცი და მხდალია, მაგრამ ენა უჭრის. = Kahraman tembel ve ödlektir, ama dili kuvvetlidir.
+oku: არეულ დროში შემთხვევა მას მაღლა სწევს: ხალხი ცარიელ სიტყვას სიმამაცედ იღებს. = Karışık zamanlarda rastlantı onu yükseltir: İnsanlar boş sözü yiğitlik sanır.
+oku: პიესა პირველად კოტე მარჯანიშვილმა დადგა. = Oyunu ilk sahneleyen Kote Marcanişviliʼdir.
+oku: ათას ცხრაას სამოცდათოთხმეტ წელს რუსთაველის თეატრში რობერტ სტურუამ ახალი დადგმა შექმნა. = 1974ʼte Rustaveli Tiyatrosuʼnda Robert Sturua yeni bir sahneleme yaptı.
+oku: მან მარტო ყვარყვარე კი არა, ის საზოგადოებაც აჩვენა, რომელიც მას იტანს. = Yalnız Kvarkvareʼyi değil, ona katlanan toplumu da gösterdi.
+soz: ზარმაცი = tembel
+soz: მხდალი = korkak, ödlek
+soz: იტანს = katlanıyor
+kultur: “Kvarkvare” adı Gürcücede zamanla bir tipe dönüştü: her dönemde ortaya çıkabilen fırsatçı. Türkçede “Tartüf” ya da “Şaban” denince ne anlaşılıyorsa öyle: Kişi oyundan çıkıp dile yerleşti. Yapıtın metninden alıntı yapmıyoruz.
+anlat: Klasik neden yeniden sahnelenir? Metin aynı kalır, seyircinin çağı değişir. Sturuaʼnın yöntemi: başka oyunlardan parçalar katmak, müzik, maske, gülünçle ürkütücüyü yan yana getirmek. Bertolt Brecht ile akrabalığı sık anılır.
+anlat: Dikkat: Bu oyunu belirli bir kişiye ya da partiye yapıştırmak kolaydır; her taraf ötekini Kvarkvare sayar! Oyunun asıl sorusu daha rahatsız edicidir: “Ben onu ne zaman alkışladım?”
+orn: კლასიკა ყოველ ეპოქაში თავიდან იცინის. = Klasik, her çağda baştan güler.
+anlat: Karşılaştır: Haldun Tanerʼin “Keşanlı Ali Destanı”: Yapmadığı işle ün kazanan bir kahraman ve ona gereksinimi olan bir mahalle.
+anlat: Şimdi sen yaz: Yirmi cümle: “Boş sözü kim büyütür: söyleyen mi, dinleyen mi?” Oyundan, 5. dersteki öyküden ve gündelik yaşamdan birer örnek kullan; kişi ve parti adı verme.
+[dene]
+sec|Kvarkvare nasıl biridir?|{ზარმაცი და მხდალი}|{მუყაითი და ჩუმი};{ბრძენი და მოკრძალებული};{ძლიერი და მართალი}|Ama dili kuvvetli.
+sec|1974 sahnelemesini kim yaptı?|{რობერტ სტურუამ}|{კოტე მარჯანიშვილმა};{რეზო ჭეიშვილმა};{ელდარ შენგელაიამ}|Rustaveli Tiyatrosu.
+dinle|{კლასიკა ყოველ ეპოქაში თავიდან იცინის.}|Klasik, her çağda baştan güler.|Klasiklere kimse gülmez.;Her çağ bir klasik yazar.;Klasik oyun bitti.|Yeniden sahneleme.
+[test]
+sec|Bir kişi adının tipe dönüşmesi neyi gösterir? (çıkarım)|{ხალხმა მასში საერთო ნიშანი იცნო}|{მწერალი დაავიწყდათ};{სახელი აკრძალულია};{პიესა ცუდი იყო}|Halk onda ortak bir özellik tanıdı.
+sec|Oyunun en rahatsız edici sorusu nedir?|{როდის დავუკარი მას ტაში}|{რა ღირს ბილეთი};{ვინ არის ყვარყვარე სხვა პარტიაში};{როდის იხურება თეატრი}|Onu ne zaman alkışladım?
+sirala|“Yönetmen oyuna yeni bir yorum verdi.”|{რეჟისორმა პიესას ახალი ინტერპრეტაცია მისცა.}|{პიესა}|{-ს}: oyuna
+sec|Metin aynı kalırken oyun neden değişir? (çıkarım)|{მაყურებელს თავისი დრო მოაქვს}|{მსახიობებს ტექსტი ავიწყდებათ};{ფარდა ახალია};{სცენა პატარაა}|Seyirci kendi çağını getirir.
+esle|Eşleştir.|{პიესა}=oyun;{ეპოქა}=çağ;{ზარმაცი}=tembel;{მხდალი}=korkak||Kakabadze dersi.
+
+@@ünite testi
+sec|Hangi araç yanıtı içinde taşıyan sorudur?|{განა ეს სამართალია?}|{სად არის ხიდი?};{რომელი საათია?};{ვინ მოვიდა?}|{განა}
+sec|{ტაში} nedir?|alkış|maske;taç;perde|Seyirciden gelir.
+dinle|{ჩვენ ვაშენებდით, როცა ანგრევდნენ.}|Onlar yıkarken biz yapıyorduk.|Biz yıkarken onlar yaptı.;Yapmadan yıktık.;Yıkılanı kim yapacak?|Karşıtlık.
+sirala|“Suflör sözcüğü fısıldamadı.”|{სუფლიორმა სიტყვა არ უკარნახა.}|{სიტყვას}|2. dizi: nesne yalın.
+sec|{კასრი} benzetmesinde boş olan nedir?|{სიტყვა}|{დარბაზი};{ჯიბე};{გვირგვინი}|Boş söz gürültü çıkarır.
+sec|Komedide en keskin bakış kime yönelir?|{იმას, ვინც ტაშს უკრავს}|{იმას, ვინც ბილეთს ყიდის};{იმას, ვინც სძინავს};{იმას, ვინც გარეთაა}|Alkışlayana.
+sec|Öyküde iktidar neyle ayakta duruyordu?|{სხვების მორჩილებით}|{ხის სცენით};{მძიმე ჩექმებით};{განათებით}|Başkalarının itaatiyle.
+dinle|{ხმა უკეთესია, როცა ეშინიათ.}|Korktuklarında ses daha iyi oluyor.|Sesten korkuyorlar.;Ses kısıldı.;Korkunca susarlar.|Badri, değişmeden önce.
+esle|Eşleştir.|{გვირგვინი}=taç;{ჩექმა}=çizme;{სუფლიორი}=suflör;{სპექტაკლი}=temsil||Ünitenin sözcükleri.
+yaz|“Maske” sözcüğünü Gürcüce yaz.|{ნიღაბი}||{ნ ი ღ ა ბ ი}
