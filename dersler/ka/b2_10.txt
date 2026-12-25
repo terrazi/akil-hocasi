@@ -1,0 +1,202 @@
+# ünite|B2|10|{ფარდა იხსნება}|Sahne açılıyor
+
+@ 1|Dil Bilgisi|Kitap dili, sokak dili
+anlat: Sahnede kişiler kitap gibi konuşursa kimse inanmaz. Günlük Gürcüce sözcükleri kısaltır, sesleri yutar. Yazıda doğrusunu kullan, kulağın ise ikisini de tanısın!
+soz: ახლა → ეხლა = şimdi (ölçünlü → günlük)
+soz: რომ → რო = ki, -se (ölçünlü → günlük)
+soz: არის → არი = -dir (ölçünlü → günlük)
+soz: კარგი → კაი = iyi, tamam (ölçünlü → günlük)
+soz: ძალიან → ძაან = çok (ölçünlü → günlük)
+anlat: Ünlemler duyguyu tek seste söyler:
+soz: ვაი! = eyvah!
+soz: უი! = ay! ups!
+soz: ოჰო! = oo! vay!
+soz: აბა! = hadi bakalım!
+soz: ეჰ! = ah, of
+orn: უი, დამავიწყდა! = Ay, unuttum!
+orn: ვაი, რა დამემართა! = Eyvah, başıma ne geldi!
+orn: ოჰო, რა კაბაა! = Oo, elbiseye bak!
+anlat: {ბიჭო!} (çocuk! oğlum!) günlük dilde şaşkınlık ünlemidir, Türkçedeki “oğlum” gibi. Yalnız yakın arkadaşa söylenir!
+soz: ბიჭო! = oğlum! yahu! (teklifsiz)
+[dene]
+sec|{ეხლა} sözcüğünün ölçünlü biçimi nedir?|{ახლა}|{ახალი};{იქ};{ხვალ}|Şimdi.
+sec|Bir şeyi unuttuğunu fark edince hangisi uygundur?|{უი!}|{ოჰო!};{აბა!};{ტაში!}|Ay!
+dinle|{კაი, წავედით!}|Tamam, gittik!|Gitmeyelim!;Nereye gittin?;İyi ki geldin!|{კაი} = {კარგი}.
+[test]
+sec|Hangisi dilekçeye yakışmaz?|{კაი, მოვალ.}|{მოვალ.};{გთხოვთ, დამეხმაროთ.};{პატივისცემით}|Günlük basamak.
+sec|{ოჰო, რა კაბაა!} hangi duyguyu taşır?|hayranlık|korku;pişmanlık;yas|Vay!
+sirala|“Ay, unuttum!”|{უი, სულ დამავიწყდა!}|{ვაი}|{სულ} bütünüyle.
+sec|Oyun yazarı neden günlük biçimleri kullanır?|Kişiler gerçek duyulsun diye|Yanlış bildiği için;Yer kazanmak için;Seyirci duymasın diye|Sahnenin kulağı.
+esle|Günlük biçimi ölçünlüsüyle eşleştir.|{არი}={არის};{რო}={რომ};{კაი}={კარგი};{ძაან}={ძალიან}||İki dil bir ağızda.
+
+@ 2|Dil Bilgisi|Buyruğun tonları
+anlat: Aynı isteği yedi tonla söyleyebilirsin. “Otur” sözcüğünü merdivene dizelim:
+soz: დაჯექი! = otur! (doğrudan)
+soz: დაჯექი, რა! = otursana! (yakın, ısrarlı)
+soz: მოდი, დავსხდეთ. = gel, oturalım.
+soz: ხომ არ დაჯდებოდი? = oturmaz mıydın?
+soz: დაბრძანდით! = buyurun, oturun! (saygılı)
+soz: გთხოვთ, დაბრძანდეთ. = rica ederim, oturun. (resmî)
+anlat: Günlük dilde sona eklenen {რა} sihirlidir: buyruğu yumuşatıp yalvarmaya çevirir. {მომე, რა!} (Versene!)
+orn: დამეხმარე, რა! = Yardım etsene, ne olur!
+anlat: Ters ton da vardır: saygılı söz, kızgın ses. {დიახ, ბატონო, ბრძანეთ!} (Evet efendim, buyurun!) buz gibi söylenirse alay olur.
+soz: ბრძანეთ = buyurun (söyleyin)
+anlat: Tiyatroda aynı söz, tonla bambaşka bir kişi yaratır. Kral {დაჯექი} derse buyruk, anne derse şefkat.
+[dene]
+sec|En saygılısı hangisidir?|{დაბრძანდით!}|{დაჯექი!};{დაჯექი, რა!};{ჯდები?}|Buyurun.
+sec|{დამეხმარე, რა!} sonundaki {რა} ne yapar?|buyruğu ricaya çevirir|soru sorar;olumsuz yapar;geçmişe taşır|Yumuşatır.
+dinle|{მოდი, დავსხდეთ.}|Gel, oturalım.|Gelme, otur.;Oturduk ve geldik.;Git, otursun.|{დავსხდეთ} oturalım.
+[test]
+sec|{ხომ არ დაჯდებოდი?} nasıl bir istektir?|dolaylı ve nazik|sert buyruk;yasak;alay|Oturmaz mıydın?
+sec|Saygılı söz kızgın sesle söylenince ne olur?|alay|övgü;sessizlik;şiir|Ton sözü çevirir.
+sirala|“Yardım etsene, ne olur!”|{ახლა დამეხმარე, რა!}|{დამეხმარა}|{დამეხმარე} buyruk.
+sec|Yakın arkadaşına hangisini dersin?|{დაჯექი, რა!}|{გთხოვთ, დაბრძანდეთ.};{ბრძანეთ!};{დაბრძანდით!}|Teklifsiz.
+esle|Tonu eşleştir.|{დაჯექი!}=doğrudan;{დაჯექი, რა!}=ısrarlı ve yakın;{დაბრძანდით!}=saygılı;{ხომ არ დაჯდებოდი?}=dolaylı||Buyruk merdiveni.
+
+@ 3|Sözcük|Perde arkası
+resim: kesif/sa-tiyatro
+soz: ფარდა = perde
+soz: პიესა = oyun (metin)
+soz: მოქმედება = perde, bölüm; eylem
+soz: სცენა = sahne
+soz: კომედია = komedi
+soz: ტრაგედია = tragedya
+soz: რეჟისორი = yönetmen
+soz: მსახიობი = oyuncu
+soz: როლი = rol
+soz: რემარკა = sahne notu (oyun metninde)
+soz: სუფლიორი = suflör
+soz: მაყურებელი = seyirci
+soz: ტაში = alkış
+anlat: {მაყურებელი} sözcüğünü aç: {უყურებს} (bakıyor) fiilinden, “bakan kişi”. {მსახიობი} ise eski {სახიობა} (eğlence, gösteri) sözcüğünden.
+anlat: Sahne notu ayraç içinde, kısa ve şimdiki zamanla yazılır: {(შემოდის. იცინის.)} (Girer. Güler.)
+soz: შემოდის – გადის = girer – çıkar
+orn: ფარდა იხსნება. მაყურებელი ჩუმდება. = Perde açılır. Seyirci susar.
+soz: იხსნება = açılıyor
+soz: ჩუმდება = susuyor
+[dene]
+sec|{მაყურებელი} kimdir?|seyirci|oyuncu;yönetmen;yazar|Bakan kişi.
+sec|{რემარკა} nedir?|sahne notu|alkış;bilet;perde kumaşı|{(შემოდის.)}
+dinle|{ფარდა იხსნება.}|Perde açılıyor.|Perde kapanıyor.;Kapı açılıyor.;Perde yırtıldı.|{იხსნება}
+[test]
+sec|Oyuncuya unuttuğu sözü kim fısıldar?|{სუფლიორი}|{რეჟისორი};{მაყურებელი};{მეფე}|Suflör.
+sec|{მოქმედება} tiyatroda ne demektir?|perde, bölüm|kulis;kostüm;alkış|Eylem anlamı da var.
+sirala|“Seyirci uzun süre alkışladı.”|{მაყურებელმა დიდხანს დაუკრა ტაში.}|{მაყურებელი}|2. dizi: {-მა}.
+sec|{გადის} notunu gören oyuncu ne yapar?|sahneden çıkar|girer;oturur;güler|Çıkış.
+esle|Eşleştir.|{ფარდა}=perde;{ტაში}=alkış;{როლი}=rol;{პიესა}=oyun||Perde arkası.
+
+@ 4|Konuşma|Suflör hapşırınca
+resim: kesif/ok-sahne
+soz: დააცემინა = hapşırdı
+soz: ჩურჩულებს = fısıldıyor
+kon: მეფე: მე ვარ მეფე! და ჩემს ქვეყანაში ... ჩემს ქვეყანაში ... = Ben kralım! Ve benim ülkemde... benim ülkemde...
+kon: სუფლიორი: (ჩურჩულებს) ყველა ბედნიერია! = (fısıldar) Herkes mutlu!
+kon: მეფე: ყველა ბედნიერია! და ჩემი ერთადერთი ოცნებაა ... = Herkes mutlu! Ve benim tek düşüm...
+kon: სუფლიორი: მშვიდო ... აფჩი! = Bar... hapşu!
+kon: მეფე: ჩემი ერთადერთი ოცნებაა ... აფჩი! = Benim tek düşüm... hapşu!
+kon: მსახური: დიდებულო მეფეო! მთელი ქვეყანა გისურვებთ ჯანმრთელობას! = Yüce kralım! Bütün ülke size sağlık diler!
+kon: მეფე: (იღიმის) აი, რატომ არის ჩემი ქვეყანა ბედნიერი. = (gülümser) İşte ülkem bu yüzden mutlu.
+kon: რეჟისორი: (კულისებიდან) ეს პიესაში არ იყო! = (kulisten) Bu, oyunda yoktu!
+kon: სუფლიორი: ეხლა იქნება. = Bundan sonra olacak.
+soz: ერთადერთი = biricik, tek
+soz: გისურვებთ = size dilerim, diler
+soz: მსახური = uşak, hizmetçi
+soz: კულისები = kulis
+soz: იღიმის = gülümsüyor
+anlat: Uşağın yaptığına doğaçlama ({იმპროვიზაცია}) denir: Hatayı reddetmez, oyunun içine alır. Sahnedeki altın kural: “Evet, ve…”
+soz: იმპროვიზაცია = doğaçlama
+anlat: Şimdi sen konuş: İki kişilik bir sahnede bir şey ters gitsin (telefon çalsın, dekor düşsün). “Evet, ve…” kuralıyla kurtar.
+[dene]
+sec|Kral neden hapşırdı?|Suflörün hapşırığını replik sandı.|Hastaydı.;Oyunda yazıyordu.;Toz vardı.|{აფჩი!}
+sec|Sahneyi kim kurtardı?|{მსახურმა}|{რეჟისორმა};{სუფლიორმა};{მაყურებელმა}|Sağlık dileyen uşak.
+dinle|{ეს პიესაში არ იყო!}|Bu, oyunda yoktu!|Bu oyun çok güzel!;Oyun bitti!;Oyunu okumadım!|Yönetmenin sesi.
+[test]
+sec|Suflörün son sözü ne sezdirir? (çıkarım)|Kaza öyle güzeldi ki oyuna eklenecek.|Suflör işten çıkacak.;Oyun iptal edilecek.;Kral değişecek.|{ეხლა იქნება}
+sec|Doğaçlamanın altın kuralı nedir?|hatayı oyunun içine almak|sahneden kaçmak;durup özür dilemek;ışığı söndürmek|“Evet, ve…”
+sirala|“Suflör sözü fısıldadı.”|{სუფლიორმა სიტყვა ჩურჩულით უთხრა.}|{სუფლიორი}|{ჩურჩულით} fısıltıyla.
+sec|{ერთადერთი} ne demektir?|biricik|birinci;yalnız başına kalan;birlikte|Tek ve tek.
+esle|Eşleştir.|{მსახური}=uşak;{კულისები}=kulis;{ერთადერთი}=biricik;{იღიმის}=gülümsüyor||Kaza anı.
+
+@ 5|Okuma|İki çöpçatan, bir damat
+resim: foto/1f3ad
+soz: მაჭანკალი = çöpçatan
+soz: სასიძო = damat adayı
+soz: საცოლე = gelin adayı
+soz: მზითევი = çeyiz
+soz: ვაჭარი = tüccar
+soz: ჩხუბობენ = kavga ediyorlar
+anlat: Bu sahne bu ders için yazıldı. Tsagareliʼnin “Hanuma” komedisindeki çöpçatan yarışından esinlenir; kişiler ve sözler başkadır.
+oku: თბილისი. ეზო. შუადღე. ორი აივანი ერთმანეთს უყურებს. = Tiflis. Bir avlu. Öğle. İki balkon birbirine bakıyor.
+oku: ბარბალე აივნიდან: თავადს საცოლე ვუპოვე! ლამაზი, ჭკვიანი, მდიდარი! = Barbale balkondan: Prense gelin buldum! Güzel, akıllı, zengin!
+oku: სიდონია მეორე აივნიდან: მეც! უფრო ლამაზი, უფრო ჭკვიანი, უფრო მდიდარი! = Sidonia öteki balkondan: Ben de! Daha güzel, daha akıllı, daha zengin!
+oku: ბარბალე: ჩემსას მზითევში ორი სახლი აქვს! = Barbale: Benimkinin çeyizinde iki ev var!
+oku: სიდონია: ჩემსას – სამი! და ერთი წისქვილი! = Sidonia: Benimkinin üç! Bir de değirmen!
+oku: შემოდის თავადი. ფეხსაცმელი გახეული აქვს, ულვაში კი – შესანიშნავი. = (Prens girer. Ayakkabısı yırtık, bıyığı ise mükemmeldir.)
+oku: თავადი: ქალბატონებო! მე სიყვარული მინდა ... და წისქვილიც. = Prens: Hanımlar! Ben sevgi istiyorum... bir de değirmen.
+oku: ბარბალე: ჩემს საცოლეს ნატალია ჰქვია! = Barbale: Benim gelinin adı Natalia!
+oku: სიდონია: უცნაურია. ჩემსასაც. = Sidonia: Tuhaf. Benimkinin de.
+oku: პაუზა. ორივე ერთმანეთს უყურებს. შემოდის ნატალია, ხელში ჩემოდანი. = (Duraklama. İkisi birbirine bakar. Natalia girer, elinde bavul.)
+oku: ნატალია: გამარჯობა, ქალბატონებო! თავადს უთხარით, რომ წისქვილი მე თვითონ მჭირდება. = Natalia: Merhaba hanımlar! Prense söyleyin, değirmen bana gerekli.
+oku: გადის. თავადი ულვაშს ეფერება. ფარდა. = (Çıkar. Prens bıyığını okşar. Perde.)
+soz: ჩემსას = benimkinin
+soz: წისქვილი = değirmen
+soz: ულვაში = bıyık
+soz: გახეული = yırtık
+soz: ეფერება = okşuyor
+anlat: Gülmecenin düzeneği: 1) yarış yükselir (iki – üç – değirmen) 2) çelişki görünür (yırtık ayakkabı, kusursuz bıyık) 3) duraklama 4) beklenmeyen kişi her şeyi çevirir.
+anlat: Sahne notları işin yarısını yapar: Prensin yoksul olduğunu kimse söylemez, ayakkabı söyler.
+anlat: Şimdi sen yaz: On iki satırlık bir sahne. İki kişi aynı şeyi istiyor, üçüncü kişi girince her şey değişiyor. En az üç sahne notu.
+[dene]
+sec|İki kadının işi nedir?|{მაჭანკალი}|{მსახიობი};{ექიმი};{მასწავლებელი}|Çöpçatan.
+sec|Prens sevgiden başka ne istiyor?|{წისქვილი}|{ჩემოდანი};{აივანი};{წიგნი}|Değirmen.
+dinle|{წისქვილი მე თვითონ მჭირდება.}|Değirmen bana kendime gerekli.|Değirmeni sattım.;Değirmen çok eski.;Değirmene gidiyorum.|{მჭირდება}
+[test]
+sec|Prensin yoksulluğunu ne ele veriyor? (çıkarım)|yırtık ayakkabı|bıyık;balkon;bavul|Sahne notu.
+sec|Nataliaʼnın çıkışı neden zaferdir? (çıkarım)|Alınıp verilecek biri değil, kendi kararını veren biri.|Prensi zengin etti.;Çöpçatan oldu.;Balkonu satın aldı.|Bavul ve değirmen.
+sirala|“Prense gelin buldum.”|{თავადს საცოლე ვუპოვე.}|{თავადი}|Ona: {-ს}.
+sec|{(პაუზა.)} notu burada ne işe yarar?|Gülmecenin patlamasını hazırlar.|Oyunu bitirir.;Oyuncuyu dinlendirir.;Bilet satılır.|Sessizlik de konuşur.
+sec|Yarış nasıl yükseliyor?|her replikte bir artırarak|susarak;ağlayarak;aynı sözü yineleyerek|İki ev, üç ev, bir değirmen.
+
+@ 6|Edebiyat|Gürcü tiyatrosu nasıl doğdu?
+resim: foto/1f3ab
+soz: დაარსება = kuruluş
+soz: გაყრა = paylaşıp ayrılma
+soz: დაცინვა = alay etme
+soz: წარმოდგენა = gösteri, temsil
+soz: ოპერა = opera
+soz: ცრუ = sahte
+oku: ათას რვაას ორმოცდაათი წლის თოთხმეტ იანვარს თბილისში ფარდა გაიხსნა. = 14 Ocak 1850ʼde Tiflisʼte perde açıldı.
+oku: გიორგი ერისთავმა თავისი კომედია „გაყრა“ წარმოადგინა. = Giorgi Eristavi kendi komedisi “Paylaşma”yı sahneledi.
+oku: პიესაში ძმები სახლს იყოფენ და ყველაფერზე ჩხუბობენ. = Oyunda kardeşler evi bölüşür ve her şey için kavga eder.
+oku: დღეს თოთხმეტი იანვარი ქართული თეატრის დღეა. = Bugün 14 Ocak, Gürcü Tiyatrosu Günüʼdür.
+oku: ათას რვაას ოთხმოცდაორ წელს ავქსენტი ცაგარელის „ხანუმა“ დაიდგა. = 1882ʼde Avksenti Tsagareliʼnin “Hanuma”sı sahnelendi.
+oku: მისი გმირი, მაჭანკალი ხანუმა, ყველაზე ჭკვიანია ქალაქში. = Kahramanı çöpçatan Hanuma, kentin en akıllısıdır.
+oku: ამ კომედიიდან ოპერაც დაიბადა: „ქეთო და კოტე“. = Bu komediden bir opera da doğdu: “Keto ile Kote”.
+soz: წარმოადგინა = sundu, sahneledi
+soz: იყოფენ = bölüşüyorlar
+kultur: “Hanuma”da soylu bir bey unvanını, zengin bir tüccar parasını pazara çıkarır; ikisi evlilikle değiş tokuş yapmak ister. Gençler ise birbirini sever. Hanuma hile ve kahkahayla parayı değil, sevgiyi kazandırır. Oyun bugün de oynanıyor.
+anlat: Neden önce komedi? Seyirci sahnede ilk kez kendi avlusunu, kendi dilini, kendi komşusunu gördü. Gülmek en kısa tanışma yoludur.
+anlat: Hatırla: “İnsan mı bu?!” ayna tutuyordu ve “Gül, ama kendine” diyordu. Tiyatro aynı aynayı salona yerleştirir: Yüz kişi birlikte bakar.
+anlat: Şimdi sen tartış: Bir kusuru düzeltmek için gülmek mi, öğüt vermek mi daha etkilidir? İki örnek ver, sekiz cümle.
+[dene]
+sec|Gürcü Tiyatrosu Günü ne zamandır?|{თოთხმეტი იანვარი}|{ერთი მაისი};{რვა მარტი};{ათი ოქტომბერი}|1850ʼden.
+sec|“Hanuma”nın başkişisi ne iş yapar?|{მაჭანკალია}|{მეფეა};{ვაჭარია};{მომღერალია}|Çöpçatandır.
+dinle|{პიესაში ძმები სახლს იყოფენ.}|Oyunda kardeşler evi bölüşüyor.|Kardeşler ev yapıyor.;Kardeşler oyun yazıyor.;Ev kardeşlere büyük geliyor.|{იყოფენ}
+[test]
+sec|Hanumaʼda hangi iki şey pazara çıkar?|unvan ile para|ev ile bahçe;kılıç ile kitap;şarkı ile dans|Evlilikle değiş tokuş.
+sec|İlk oyunların komedi olması neden etkiliydi? (çıkarım)|Seyirci kendi yaşamını sahnede tanıdı.|Tragedya yasaktı.;Oyuncular ağlayamıyordu.;Salon küçüktü.|Kendi avlusu, kendi dili.
+sirala|“Tiflisʼte perde açıldı.”|{თბილისში ფარდა გაიხსნა.}|{გახსნა}|Kendiliğinden: {გაიხსნა}.
+sec|“Hanuma”dan hangi tür yapıt doğdu?|opera|destan;sözlük;gazete|{„ქეთო და კოტე“}
+esle|Eşleştir.|{დაარსება}=kuruluş;{წარმოდგენა}=temsil;{დაცინვა}=alay etme;{ოპერა}=opera||Tiyatronun tarihi.
+
+@@ünite testi
+sec|{რო} günlük biçimi neyin kısasıdır?|{რომ}|{როცა};{რომელი};{რატომ}|Ki, -se.
+sec|“Buyurun, oturun!” hangisidir?|{დაბრძანდით!}|{დაჯექი, რა!};{ადექით!};{წადით!}|Saygılı.
+dinle|{უი, დამავიწყდა!}|Ay, unuttum!|Oo, ne güzel!;Eyvah, düştüm!;Hatırladım!|{უი}
+sirala|“Perde açıldı ve seyirci sustu.”|{ფარდა გაიხსნა და მაყურებელი გაჩუმდა.}|{მაყურებელმა}|Geçişsiz: yalın.
+sec|Metinde {(შემოდის.)} nedir?|{რემარკა}|{როლი};{ტაში};{ფარდა}|Sahne notu.
+sec|{მზითევი} ne demektir?|çeyiz|damat;tüccar;değirmen|Yarışın konusu.
+sec|Gürcü profesyonel tiyatrosunu kim başlattı?|{გიორგი ერისთავმა}|{ბესიკმა};{ილია ჭავჭავაძემ};{ვაჟა-ფშაველამ}|1850
+dinle|{ორივე ერთმანეთს უყურებს.}|İkisi birbirine bakıyor.|İkisi de sana bakıyor.;İkisi ayrıldı.;Birbirlerini sevmiyorlar.|{ერთმანეთს}
+esle|Eşleştir.|{ულვაში}=bıyık;{წისქვილი}=değirmen;{ვაჭარი}=tüccar;{ცრუ}=sahte||Ünitenin sözcükleri.
+yaz|“Oyuncu” sözcüğünü Gürcüce yaz.|{მსახიობი}||{მ ს ა ხ ი ო ბ ი}
