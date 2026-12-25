@@ -1,0 +1,291 @@
+@ 1
+tablo: Active to passive|Active;Passive|{They make cheese here.};{Cheese is made here.}|{Somebody stole my bike.};{My bike was stolen.}|{They are building a bridge.};{A bridge is being built.}|{They will open the park.};{The park will be opened.}|{Someone has moved my cup.};{My cup has been moved.}
+anlat: Bir hile: Etken tümcede {be} hangi biçimdeyse edilgende onu {be} üzerinde taşı, sonra üçüncü biçimi ekle. Fiilin kendisi hiç değişmez: hep üçüncü biçim!
+anlat: Ne zaman edilgen kullanırız? 1) Yapan bilinmiyorsa ({My bike was stolen}). 2) Yapan önemli değilse ({Coffee is grown in Brazil}). 3) Suçu gizlemek istiyorsan: {The window was broken ...} Kim kırdı acaba?
+yanlis: {The window was broke by the ball.}|{The window was broken by the ball.}|Üçüncü biçim: {broken}
+yanlis: {My bike was stole.}|{My bike was stolen.}|{steal – stole – stolen}
+soz: is being built = yapılmakta
+soz: will be opened = açılacak
+soz: has been moved = yeri değiştirilmiş
+soz: discover = keşfetmek
+soz: invent = icat etmek
+soz: produce = üretmek
+soz: damage = zarar vermek; hasar
+soz: rescue = kurtarmak
+orn: The cat was rescued from the tree by two firefighters. = Kedi iki itfaiyeci tarafından ağaçtan kurtarıldı.
+orn: A new library is being built near our school. = Okulumuzun yakınında yeni bir kitaplık yapılıyor.
+orn: The results will be announced on Friday. = Sonuçlar cuma günü duyurulacak.
+orn: Glass is made from sand. = Cam kumdan yapılır.
+soz: announce = duyurmak
+soz: glass = cam; bardak
+kon: Mum: What happened to the biscuits? = Bisküvilere ne oldu?
+kon: Danny: They were eaten. = Yendiler.
+kon: Mum: By who? = Kim tarafından?
+kon: Danny: The information is not known at this time. = Bu bilgi şu an için bilinmiyor.
+kon: Mum: Is there chocolate on your nose? = Burnunda çikolata mı var?
+kon: Danny: It was put there. = Oraya kondu.
+kon: Mum: You will be sent to your room. = Odana gönderileceksin.
+kon: Danny: ... That was understood. = ... Anlaşıldı.
+soz: information = bilgi (sayılmaz)
+[dene]
+sec|Danny neden edilgen kullanıyor?|suçu gizlemek için|kibar olmak için;hızlı konuşmak için;soru sormak için|{They were eaten.}
+sec|{They will open the park.} edilgeni hangisi?|{The park will be opened.}|{The park will open them.};{The park is opened.};{The park was opened.}|{will be} + üçüncü biçim
+[test]
+esle|Etkeni edilgeniyle eşleştir.|{They make it.}={It is made.};{They made it.}={It was made.};{They will make it.}={It will be made.};{They have made it.}={It has been made.}||Zamanı {be} taşır.
+sirala|“Cam kumdan yapılır.”|{Glass is made from sand.}|{by}|{made from}
+sec|Boşluğa ne gelir? {A new school ___ in our street now.}|{is being built}|{is building};{was built};{builds}|Şu anda yapılmakta
+
+@ 2
+tablo: Everyday or formal?|Everyday;Formal|{ask};{question / inquire}|{end};{finish / conclude}|{get};{receive}|{need};{require}|{tell};{inform}|{go up};{ascend}
+tablo: More animals, more meat|In the field;On the table|{cow};{beef}|{sheep};{mutton}|{calf};{veal}|{deer};{venison}|{hen};{poultry}
+anlat: Kısa ve uzun sözcükler iki ayrı giysi gibidir: {need} ev kıyafeti, {require} takım elbise. Yanlış yerde giyersen gülünç olur: {Mum, I require a biscuit.}
+yanlis: {I would like to purchase an ice cream, mate.}|{I'd like to buy an ice cream, please.}|Günlük yerde günlük sözcük
+soz: receive = almak (resmî)
+soz: require = gerektirmek, gereksinmek
+soz: inform = bilgilendirmek
+soz: conclude = sonuçlandırmak
+soz: formal = resmî
+soz: informal = günlük, teklifsiz
+soz: servant = hizmetçi
+soz: noble = soylu
+orn: Passengers are required to wear a seat belt. = Yolcuların emniyet kemeri takması gerekir.
+orn: We are pleased to inform you that you have won. = Kazandığınızı size memnuniyetle bildiririz.
+orn: Hey, guess what? You won! = Hey, bil bakalım ne oldu? Kazandın!
+orn: The same idea can wear different clothes. = Aynı düşünce değişik giysiler giyebilir.
+soz: seat belt = emniyet kemeri
+kon: Rosie: Father, I require assistance. = Sayın babam, yardıma gereksinim duyuyorum.
+kon: Dad: Why are you talking like a letter from the bank? = Neden bankadan gelen mektup gibi konuşuyorsun?
+kon: Rosie: I'm practising my formal English. = Resmî İngilizcemi çalışıyorum.
+kon: Dad: I see. Your request has been received. = Anlıyorum. Talebiniz alınmıştır.
+kon: Rosie: And? = Peki?
+kon: Dad: It will be answered in five to seven days. = Beş ile yedi gün içinde yanıtlanacaktır.
+kon: Rosie: Dad! Help! The spider is on my book! = Baba! İmdat! Örümcek kitabımın üstünde!
+kon: Dad: Now that's English. = İşte bu İngilizce.
+soz: request = istek, talep
+[dene]
+sec|{require} sözcüğünün günlük karşılığı hangisi?|{need}|{go};{ask};{end}|gereksinmek
+sec|Rosie sonunda neden günlük dile döndü?|Acelesi vardı.|Resmî dili unuttu.;Babası kızdı.;Ders bitti.|Örümcek beklemez!
+[test]
+esle|Resmî sözcüğü günlüğüyle eşleştir.|{receive}={get};{inform}={tell};{require}={need};{purchase}={buy}||Takım elbise, ev kıyafeti
+sirala|“Size memnuniyetle bildiririz ki kazandınız.”|{We are pleased to inform you that you have won.}|{tell}|Resmî mektup
+sec|Bir uçak duyurusunda hangisini duyarsın?|{Passengers are required to sit down.}|{Hey, sit down, everybody!};{Sit, sit, sit!};{Wanna sit?}|Resmî ve edilgen
+
+@ 3
+tablo: Hear the layer|Clue;Layer;Words|short, daily;Germanic;{bread, wife}|sk-;Viking;{skill, sky}|-tion, -age;French;{nation, village}|ph, -ology;Greek;{photo, geology}
+tablo: Doublets|Word 1;Word 2;Same root!|{chief};{chef};baş, önder|{royal};{regal};krala ait|{guard};{ward};korumak|{dish};{desk};düz tabak, masa
+anlat: Aynı kökten gelip iki ayrı sözcüğe dönüşenlere ikiz sözcük ({doublet}) denir. {dish} ile {desk} aynı Latince “discus”tan gelir: yuvarlak düz nesne. Biri mutfağa, öteki okula gitti!
+yanlis: {fotograf, telefon}|{photograph, telephone}|Yunanca kökenlide f sesi {ph} yazılır.
+soz: root = kök
+soz: royal = krala ait
+soz: skill = beceri
+soz: wife = karı, eş
+soz: guard = korumak; nöbetçi
+soz: nation = ulus
+soz: geology = yerbilim, jeoloji
+soz: trace = iz
+orn: Words travel without a passport. = Sözcükler pasaportsuz yolculuk eder.
+orn: The word “desk” has the same root as “dish”. = “Desk” sözcüğü “dish” ile aynı köktendir.
+orn: Every invader left a trace in the language. = Her istilacı dilde bir iz bıraktı.
+orn: Cooking is a skill, not a talent. = Yemek yapmak yetenek değil, beceridir.
+soz: talent = yetenek
+[dene]
+sec|{dish} ile {desk} neden ikizdir?|Aynı kökten gelirler.|Aynı okunurlar.;İkisi de mutfaktadır.;İkisi de Vikingʼdir.|{discus}
+sec|{geology} hangi katmandandır?|{Greek}|{Viking};{Germanic};{French}|{-ology}
+[test]
+esle|İpucunu katmanla eşleştir.|{sk-}=Viking;{ph}=Yunanca;{-tion}=Fransızca;kısa ve günlük=Germen||Kulağın tarih bilir.
+sirala|“Her istilacı dilde bir iz bıraktı.”|{Every invader left a trace in the language.}|{leave}|{leave – left}
+sec|{village} sözcüğündeki {-age} neyi düşündürür?|Fransızca kökeni|Viking kökenini;Kelt kökenini;yeni bir icadı|{-tion, -age}
+
+@ 4
+tablo: In a restaurant|Guest;Waiter|{Can we see the menu, please?};{Here you are.}|{What do you recommend?};{The fish is very fresh.}|{Is it spicy?};{Only a little.}|{Could we have the bill?};{Of course. Card or cash?}
+anlat: Kibar sipariş üç basamaklıdır: {I'd like ...} (isterim), {Could I have ...?} (alabilir miyim?), {please} (lütfen). {I want} doğru İngilizcedir ama lokantada kaba duyulur.
+yanlis: {I want a soup!}|{Could I have the soup, please?}|Kibarca iste.
+yanlis: {Can you bring the account?}|{Could we have the bill, please?}|Hesap (lokantada): {bill}
+soz: bill = hesap, fatura
+soz: recommend = önermek
+soz: spicy = acılı, baharatlı
+soz: starter = başlangıç yemeği
+soz: main course = ana yemek
+soz: dessert = tatlı
+soz: tip = bahşiş
+soz: cash = nakit
+orn: What would you recommend for a hungry historian? = Aç bir tarihçiye ne önerirsiniz?
+orn: Is service included? = Servis dâhil mi?
+orn: We'd like to share a dessert, please. = Bir tatlıyı paylaşmak istiyoruz lütfen.
+orn: The pie was invented here, but the potato was brought from America. = Turta burada icat edildi ama patates Amerikaʼdan getirildi.
+soz: include = içermek, dâhil etmek
+kon: Grandpa: Excuse me, where was this chicken born? = Affedersiniz, bu tavuk nerede doğdu?
+kon: Waiter: On a farm in Kent, sir. = Kentʼte bir çiftlikte efendim.
+kon: Grandpa: And what was its name? = Peki adı neydi?
+kon: Waiter: ... I'm afraid it wasn't written on the menu. = ... Korkarım listede yazmıyordu.
+kon: Rosie: Grandpa, please. We'd like two soups. = Dede, lütfen. İki çorba rica ediyoruz.
+kon: Waiter: Certainly. They were made this morning by our chef. = Elbette. Bu sabah şefimiz tarafından yapıldı.
+kon: Grandpa: And what's his name? = Onun adı ne?
+kon: Waiter: Gordon. = Gordon.
+kon: Grandpa: Finally, some history! = Nihayet biraz tarih!
+soz: certainly = elbette
+[dene]
+sec|Lokantada hesap nasıl istenir?|{Could we have the bill, please?}|{Give me the money!};{Where is the account?};{I want to pay you.}|{bill}
+sec|Dede tavuk hakkında ne öğrenemedi?|adını|yerini;fiyatını;tadını|{it wasn't written on the menu}
+[test]
+esle|Soruyu yanıtla eşleştir.|{Is it spicy?}={Only a little.};{Can we see the menu?}={Here you are.};{What do you recommend?}={The fish.};{Card or cash?}={Card, please.}||Lokantada
+sirala|“Çorba bu sabah yapıldı.”|{The soup was made this morning.}|{did}|Edilgen: {was made}
+dinle|{Is service included?}|Servis dâhil mi?|Servis bozuk mu?;Garson nerede?;Hizmet iyi miydi?|{included} dâhil
+
+@ 5
+tablo: A timeline of English|When?;What happened?|{before 400};{Celtic languages}|{about 450};{Angles and Saxons came}|{about 800};{Vikings came}|{1066};{Normans came}|{1476};{printing came}|{today};{the whole world}
+anlat: Zaman çizelgesi olan bir metni okurken yılları kenara yaz. Olayları kendi sözlerinle birer edilgen tümceye çevir: {In 1066 England was conquered.}
+anlat: Öykünün bir halkası daha: sözcükleri toplayanlar. Bu metin gerçek bir olayı anlatır.
+oku: In 1857 some people in London had a simple plan: to write down every English word. = 1857ʼde Londraʼda bazı insanların yalın bir planı vardı: Bütün İngilizce sözcükleri yazmak.
+oku: They thought it would take ten years. = On yıl süreceğini düşündüler.
+oku: Thousands of volunteers were asked to read old books and send words on small pieces of paper. = Binlerce gönüllüden eski kitapları okuyup sözcükleri küçük kâğıtlarda göndermesi istendi.
+oku: The papers were kept in a small building in the editor's garden. = Kâğıtlar, yayın yönetmeninin bahçesindeki küçük bir yapıda saklandı.
+oku: After five years of hard work, the team had only reached the word “ant”. = Beş yıllık yoğun çalışmadan sonra ekip ancak “ant” (karınca) sözcüğüne ulaşmıştı.
+oku: The last part of the Oxford English Dictionary was finished in 1928. = Oxford İngilizce Sözlüğüʼnün son bölümü 1928ʼde bitirildi.
+oku: The editor, James Murray, never saw it. He had died in 1915. = Yayın yönetmeni James Murray onu göremedi. 1915ʼte ölmüştü.
+oku: And of course, by 1928 thousands of new words had been born. = Elbette 1928ʼe gelindiğinde binlerce yeni sözcük doğmuştu bile.
+soz: volunteer = gönüllü
+soz: editor = yayın yönetmeni, editör
+soz: reach = ulaşmak
+soz: ant = karınca|foto/1f41c
+soz: team = ekip, takım
+soz: conquer = fethetmek
+soz: simple = yalın, basit
+yanlis: {It will take ten years, they thought.} (1857ʼde)|{They thought it would take ten years.}|Geçmişten geleceğe: {would}
+orn: The dictionary was written by thousands of hands. = Sözlük binlerce el tarafından yazıldı.
+orn: How long will it take? = Ne kadar sürer?
+[dene]
+sec|Ekip beş yılda hangi sözcüğe ulaştı?|{ant}|{zoo};{ox};{word}|A harfinin başları!
+sec|Sözcükleri kimler topladı?|gönüllüler|krallar;Vikingler;öğrenciler yalnız|{Thousands of volunteers}
+[test]
+esle|Yılı olayla eşleştir.|{1066}=Normanlar;{1476}=basım;{1857}=sözlük düşüncesi;{1928}=sözlüğün bitişi||Dilin zaman çizelgesi
+sirala|“On yıl süreceğini düşündüler.”|{They thought it would take ten years.}|{will}|{thought ... would}
+sec|Bir sözlük neden hiç bitmez? (çıkarım)|Yeni sözcükler doğar.|Kâğıt biter.;Harf sayısı artar.;Kimse okumaz.|Dil canlıdır.
+
+@ 6
+tablo: More secrets on the map|Ending;Meaning;Example|{-mouth};ırmak ağzı;{Plymouth}|{-ford};geçit;{Oxford}|{-bridge};köprü;{Cambridge}|{-pool};havuz, gölcük;{Liverpool}|{-shire};il, bölge;{Yorkshire}
+anlat: {Oxford} adını parçala: {ox} (öküz) + {ford} (ırmağın yürünerek geçilen sığ yeri). Demek ki ünlü üniversite kenti bir zamanlar öküzlerin geçtiği bir dereydi!
+anlat: Okunuş tuzağı: Yer adları yutulur. {Leicester} “lester”, {Worcester} “vuster”, {Edinburgh} “edinbıra” gibi okunur. Yazıldığı gibi okursan turist olduğun anlaşılır!
+yanlis: {Oxford is lying on a river Thames.}|{Oxford is on the River Thames.}|Irmak adıyla {the}
+soz: ox = öküz
+soz: bridge = köprü|foto/1f309
+soz: shallow = sığ
+soz: cross = karşıya geçmek
+soz: harbour = liman
+soz: mouth = ağız
+soz: university = üniversite
+soz: tourist = turist
+orn: The river was shallow there, so oxen could cross it. = Irmak orada sığdı, bu yüzden öküzler geçebiliyordu.
+orn: Plymouth is at the mouth of the River Plym. = Plymouth, Plym Irmağıʼnın ağzındadır.
+orn: How is this name pronounced? = Bu ad nasıl okunur?
+orn: Place names are older than most houses. = Yer adları evlerin çoğundan yaşlıdır.
+soz: oxen = öküzler
+kon: Tourist: Excuse me, how do I get to Lie-chester? = Affedersiniz, Lay-çesterʼe nasıl giderim?
+kon: Woman: Where? = Nereye?
+kon: Tourist: L-E-I-C-E-S-T-E-R. = L-E-I-C-E-S-T-E-R.
+kon: Woman: Oh, Leicester! You take the train to Loughborough. = Ha, Leicester! Loughborough trenine binersiniz.
+kon: Tourist: How is that written? = O nasıl yazılıyor?
+kon: Woman: I'll write it. But please, don't read it aloud. = Yazarım. Ama lütfen yüksek sesle okumayın.
+[dene]
+sec|{Oxford} adı ne anlatır?|öküzlerin geçtiği sığ yer|öküz pazarı;eski okul;öküz köprüsü|{ox} + {ford}
+sec|{Leicester} nasıl okunur?|“lester”|“lay-çes-ter”;“liçester”;“leykester”|Heceler yutulur.
+[test]
+esle|Eki anlamıyla eşleştir.|{-mouth}=ırmak ağzı;{-ford}=sığ geçit;{-bridge}=köprü;{-shire}=il||Haritanın ekleri
+sirala|“Plymouth bir ırmağın ağzındadır.”|{Plymouth is at the mouth of a river.}|{on}|{at the mouth of}
+sec|Bir kentin adı {-mouth} ile bitiyorsa nerededir?|ırmağın denize döküldüğü yerde|dağın tepesinde;ormanda;çölde|ağız
+
+@ 7|Dinleme|Word detectives
+anlat: Radyoda “Sözcük Dedektifleri” yarışması. Sunucu bir sözcük söylüyor, yarışmacılar nereden geldiğini buluyor. Sen de yarış!
+kon: Host: Welcome to Word Detectives! First word: “kiosk”. = Sözcük Dedektifleriʼne hoş geldiniz! İlk sözcük: “kiosk”.
+kon: Amir: Is it Greek? = Yunanca mı?
+kon: Host: Close, but no. = Yakın ama hayır.
+kon: Bella: Turkish! It was a garden house. “Köşk”! = Türkçe! Bir bahçe eviydi. “Köşk”!
+kon: Host: Correct! One point. Next word: “robot”. = Doğru! Bir puan. Sıradaki: “robot”.
+kon: Amir: Japanese? = Japonca mı?
+kon: Host: No. It was first used in a Czech play in 1920. = Hayır. İlk kez 1920ʼde bir Çek oyununda kullanıldı.
+kon: Bella: And what did it mean? = Peki ne demekti?
+kon: Host: Something like “hard, unpaid work”. = “Ağır, karşılıksız çalışma” gibi bir şey.
+kon: Amir: So my school bag is a robot. = O zaman benim okul çantam bir robot.
+kon: Host: Last word! “Ketchup”. = Son sözcük! “Ketçap”.
+kon: Bella: American? = Amerikan mı?
+kon: Host: No! It was probably a fish sauce from Asia. No tomatoes! = Hayır! Büyük olasılıkla Asyaʼdan bir balık sosuydu. Domates yoktu!
+soz: host = sunucu; ev sahibi
+soz: correct = doğru
+soz: point = puan; nokta
+soz: probably = büyük olasılıkla
+soz: sauce = sos
+soz: unpaid = karşılıksız, ücretsiz
+soz: play = tiyatro oyunu
+soz: contestant = yarışmacı
+tablo: Where are they from?|Word;Language;First meaning|{kiosk};Turkish;garden house|{robot};Czech;hard work|{ketchup};Asian;fish sauce|{pyjamas};Hindi;leg clothes
+yanlis: {The word was came from Turkish.}|{The word came from Turkish.}|{come} edilgen olmaz.
+orn: Nobody knows exactly where some words were born. = Bazı sözcüklerin tam olarak nerede doğduğunu kimse bilmez.
+orn: Ketchup was made without tomatoes at first. = Ketçap başta domatessiz yapılıyordu.
+soz: at first = başlangıçta
+soz: exactly = tam olarak
+anlat: Dinleme görevi: Evde bir yarışma düzenle. Türkçede kullandığımız beş sözcük seç (örneğin çorba, pantolon, telefon ...), nereden geldiklerini bir sözlükten bul ve ailene sor.
+[dene]
+sec|{kiosk} hangi dilden geldi?|Türkçe|Yunanca;Çekçe;Japonca|“Köşk”
+sec|İlk ketçapta ne yoktu?|domates|balık;tuz;su|{No tomatoes!}
+dinle|{Close, but no.}|Yakın ama hayır.|Kapat ama gitme.;Hayır, uzak.;Kapı kapalı.|{close} burada “yakın”
+sirala|“Bu sözcük bir oyunda kullanıldı.”|{This word was used in a play.}|{use}|Edilgen: {was used}
+yaz|“Doğru” (yanıt için) sözcüğünü İngilizce yaz.|{correct}||{c-o-r-r-e-c-t}
+[test]
+sec|{robot} ilk nerede kullanıldı?|bir Çek oyununda|bir Japon filminde;bir fabrikada;bir sözlükte|1920
+esle|Sözcüğü ilk anlamıyla eşleştir.|{kiosk}=bahçe evi;{robot}=ağır çalışma;{ketchup}=balık sosu;{pyjamas}=bacak giysisi||Sözcüklerin çocukluğu
+dinle|{What did it mean?}|Ne demekti?|Ne yapmıştı?;Kim söylemişti?;Neredeydi?|{mean} anlamına gelmek
+sirala|“Sunucu Bellaʼya bir puan verdi.”|{The host gave Bella one point.}|{to}|Kişi önce: {to} yok.
+yaz|“Sos” sözcüğünü İngilizce yaz.|{sauce}||{s-a-u-c-e}
+sec|Hangisi yanlıştır?|{The word was come from Hindi.}|{The word came from Hindi.};{The word was taken from Hindi.};{The word is from Hindi.}|{come} edilgen olmaz.
+sec|{probably} ne katar?|olasılık|kesinlik;yasak;zaman|büyük olasılıkla
+sec|Amirʼin şakası ne anlatıyor?|Çantası çok ağır.|Çantası konuşuyor.;Çantası yeni.;Çantasını kaybetti.|{hard work}
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özeti oku. Sonra evindeki bir nesnenin öyküsünü edilgen tümcelerle anlat: nerede yapıldı, kim getirdi?
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Edilgen;{is made, was built}|Süren edilgen;{is being built}|Gelecek;{will be opened}|Resmî, günlük;{require, need}|Köken;{was borrowed from}|Sığ geçit;{Ox-ford}|Kibar istek;{Could we have ...?}
+anlat: Çeviri tuzağı: Türkçede edilgene çok kolay kayarız: “Burada balık yenir, oraya gidilmez.” İngilizcede yapan bilinmiyorsa {you} ya da {people} de kullanılır: {You can eat fish here. People don't go there.}
+yanlis: {Here fish is eaten good.}|{You can eat good fish here.}|“Burada iyi balık yenir.”
+orn: You can't smoke here. = Burada sigara içilmez.
+orn: People say that this bridge is haunted. = Bu köprünün hayaletli olduğu söylenir.
+orn: Rome wasn't built in a day. = Roma bir günde kurulmadı.
+soz: haunted = hayaletli, perili
+kultur: {Rome wasn't built in a day} İngilizcenin en sevilen edilgen atasözüdür: Büyük işler zaman ister. Türkçedeki “Acele işe şeytan karışır” ile “Sabreden derviş muradına ermiş” arasında bir yerde durur.
+oku: The letter that was never opened = Hiç açılmamış mektup
+oku: When the old post office was closed, a letter was found behind a wall. = Eski postane kapatıldığında bir duvarın arkasında bir mektup bulundu.
+oku: It had been written in 1953, and it had never been delivered. = 1953ʼte yazılmış ve hiç ulaştırılmamıştı.
+oku: The name on it was “Miss Rose Miller, 4 Bridge Street”. = Üstündeki ad “Bayan Rose Miller, Bridge Sokağı 4” idi.
+oku: Rose was found too. She was ninety-one, and she still lived there. = Rose da bulundu. Doksan bir yaşındaydı ve hâlâ orada yaşıyordu.
+oku: “It's from my best friend, Joan,” she said. “We had a fight in 1953. She never wrote to me, so I never wrote to her.” = “En iyi arkadaşım Joanʼdan,” dedi. “1953ʼte kavga etmiştik. Bana hiç yazmadı, ben de ona yazmadım.”
+oku: The letter was opened with a butter knife. There was only one line: “I'm sorry. Tea on Sunday?” = Mektup bir tereyağı bıçağıyla açıldı. Yalnız bir satır vardı: “Özür dilerim. Pazar günü çay?”
+oku: Rose picked up the phone. It was answered after two rings. = Rose telefonu eline aldı. İki çalıştan sonra açıldı.
+oku: “Joan?” she said. “Yes. I'd love to.” = “Joan?” dedi. “Evet. Çok isterim.”
+soz: post office = postane
+soz: deliver = ulaştırmak, teslim etmek
+soz: fight = kavga
+soz: pick up = eline almak, kaldırmak
+soz: butter knife = tereyağı bıçağı
+soz: ring = çalış (telefon); yüzük
+soz: still = hâlâ
+anlat: Yazma görevi: Pazar günü çayda neler konuşuldu? Sekiz tümcelik bir sahne yaz. En az üç edilgen tümce ({was made, was invited, had been lost ...}) kullan.
+[dene]
+sec|Mektup neden 1953ʼten beri okunmadı?|Hiç ulaştırılmamıştı.|Rose onu yaktı.;Joan göndermedi.;Yazısı okunmuyordu.|{it had never been delivered}
+sec|“Burada sigara içilmez.” nasıl çevrilir?|{You can't smoke here.}|{Here isn't smoked.};{Smoke is not here.};{I don't smoke here.}|Genel kişi: {you}
+sirala|“Roma bir günde kurulmadı.”|{Rome wasn't built in a day.}|{didn't}|Edilgen: {wasn't built}
+yaz|“Mektup” sözcüğünü İngilizce yaz.|{letter}||{l-e-t-t-e-r}
+dinle|{It was answered after two rings.}|İki çalıştan sonra açıldı.|İki yüzük bulundu.;İki kez aradı.;İki saat sonra geldi.|{ring} telefonun çalışı
+[test]
+sec|Roseʼun son sözü neyin yanıtıydı?|mektuptaki çay çağrısının|telefon numarasının;postacının sorusunun;bir reklamın|{Tea on Sunday?} – {I'd love to.}
+sirala|“Duvarın arkasında bir mektup bulundu.”|{A letter was found behind a wall.}|{find}|{find – found – found}
+dinle|{The park will be opened on Friday.}|Park cuma günü açılacak.|Park cuma günü kapandı.;Parkı cuma günü gördük.;Cuma günü parka gidelim.|{will be opened}
+sec|{Rome wasn't built in a day.} ne öğütler?|sabırlı olmayı|Romaʼya gitmeyi;hızlı olmayı;ev yapmayı|Büyük iş zaman ister.
+yaz|“Köprü” sözcüğünü İngilizce yaz.|{bridge}||{b-r-i-d-g-e}
+sec|Boşluğa ne gelir? {My homework ___ by the dog!}|{was eaten}|{was ate};{is eat};{has eaten}|{eat – ate – eaten}
+esle|İki yarıyı birleştir.|{Glass is made}={from sand.};{The word was borrowed}={from Turkish.};{Rome wasn't built}={in a day.};{The cat was rescued}={by a firefighter.}||Edilgenin edatları
+sec|Edilgende zamanı hangi sözcük gösterir?|{be}|{by};ana fiil;özne|{is, was, will be}
+
+@@
+sec|Boşluğa ne gelir? {The bridge ___ at the moment.}|{is being repaired}|{is repairing};{was repaired};{repairs}|Şu anda sürüyor.
+dinle|{Could we have the bill, please?}|Hesabı alabilir miyiz lütfen?|Bill gelebilir mi?;Yemek listesi var mı?;Masa boş mu?|{bill} hesap
+sirala|“Kedi ağaçtan kurtarıldı.”|{The cat was rescued from the tree.}|{rescue}|{was rescued}
+sec|{inform} sözcüğünün günlük karşılığı hangisi?|{tell}|{ask};{need};{go}|bildirmek – söylemek
+yaz|“Karınca” sözcüğünü İngilizce yaz.|{ant}||{a-n-t}

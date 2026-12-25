@@ -1,0 +1,287 @@
+@ 1
+tablo: Which came first?|Sentence;First|{When I arrived, she left.};I arrived|{When I arrived, she had left.};she left|{I ate because I was hungry.};hungry|{I was full because I had eaten.};I ate
+tablo: Signal words|Word;Example|{already};{The bus had already gone.}|{just};{I had just sat down.}|{never ... before};{I had never seen snow before.}|{by the time};{By the time we came, it had ended.}
+anlat: Neden iki geçmiş gerekir? Çünkü öyküler düz bir çizgide akmaz. {had}, okura “bir adım geri gel” der. Geriye bir kez döndükten sonra yeniden yalın geçmişle ilerleyebilirsin.
+yanlis: {When we arrived, the film has started.}|{When we arrived, the film had started.}|İki olay da geçmişte: {had}
+yanlis: {After she had finished, she had gone home.}|{After she had finished, she went home.}|İkinci adım yalın geçmiş
+soz: already = çoktan
+soz: just = az önce, daha yeni
+soz: until = -e kadar
+soz: realise = farkına varmak
+soz: disappear = ortadan kaybolmak
+soz: empty = boş
+soz: footprint = ayak izi|foto/1f463
+orn: I had just sat down when the phone rang. = Tam oturmuştum ki telefon çaldı.
+orn: She realised that she had forgotten her keys. = Anahtarlarını unuttuğunun farkına vardı.
+orn: The ground was white. It had snowed all night. = Yer bembeyazdı. Bütün gece kar yağmıştı.
+orn: Nobody had cleaned the castle for a hundred years. = Yüz yıldır kimse şatoyu temizlememişti.
+kon: Knight: I have come to save you, Princess! = Sizi kurtarmaya geldim Prenses!
+kon: Princess: From what? = Neyden?
+kon: Knight: From the dragon! = Ejderhadan!
+kon: Princess: Oh, I had already talked to him before you came. = Ha, siz gelmeden ben onunla çoktan konuşmuştum.
+kon: Knight: Talked?! = Konuşmak mı?!
+kon: Princess: Yes. Nobody had ever asked him what he wanted. = Evet. Ona ne istediğini hiç kimse sormamıştı.
+kon: Knight: And what did he want? = Peki ne istiyormuş?
+kon: Princess: A blanket. = Bir battaniye.
+soz: princess = prenses
+soz: save = kurtarmak
+soz: blanket = battaniye
+[dene]
+sec|{I had just sat down when the phone rang.} Önce ne oldu?|Oturdum.|Telefon çaldı.;İkisi aynı anda oldu.;Telefon kapandı.|{had sat} daha önce
+sec|Ejderha ne istiyordu?|bir battaniye|altın;bir prenses;yemek|{A blanket.}
+[test]
+sirala|“Anahtarlarını unuttuğunun farkına vardı.”|{She realised that she had forgotten her keys.}|{has}|{realised} – {had forgotten}
+esle|İki yarıyı birleştir.|{The ground was wet because}={it had rained.};{I wasn't hungry because}={I had just eaten.};{She was happy because}={she had won.};{He was lost because}={he had left his map.}||Önceki olay: {had}
+sec|Boşluğa ne gelir? {By the time I got up, everybody ___ breakfast.}|{had had}|{has had};{have};{had have}|Geçmişin geçmişi
+
+@ 2
+tablo: Short and long|Short;Long|{ship};{sheep}|{full};{fool}|{live};{leave}|{chip};{cheap}|{pull};{pool}
+tablo: Where does schwa hide?|Word;Weak part|{about};a-|{teacher};-er|{banana};ba-, -na|{today};to-|{sofa};-a
+anlat: Neden schwa? İngilizce konuşurken yalnız önemli heceler enerji alır, ötekiler hızla geçilir. Bu yüzden {a cup of tea} neredeyse “ıkapıtii” gibi tek sözcük duyulur!
+anlat: Sözlükte vurgu işareti ('), vurgulanan heceden önce konur. Bir sözcüğü öğrenirken sesiyle birlikte vurgusunu da yaz: yanlış vurgu, yanlış sesten daha çok anlaşılmazlık yaratır.
+yanlis: {I live my house at eight.}|{I leave my house at eight.}|{live} kısa (yaşamak), {leave} uzun (ayrılmak)
+yanlis: {This shop is very chip.}|{This shop is very cheap.}|{chip} patates, {cheap} ucuz
+soz: vowel = ünlü (harf, ses)
+soz: consonant = ünsüz
+soz: stress = vurgu
+soz: pronounce = söylemek, telaffuz etmek
+soz: accent = aksan, şive
+soz: cheap = ucuz
+soz: pool = havuz
+soz: leave = ayrılmak, bırakmak
+orn: How do you pronounce this word? = Bu sözcük nasıl okunur?
+orn: Every accent has its own music. = Her şivenin kendi ezgisi vardır.
+orn: The chips were cheap but cold. = Patatesler ucuz ama soğuktu.
+orn: Please don't leave your sheep on the ship. = Lütfen koyununuzu gemide bırakmayın.
+kon: Lola: I'd like to buy that ship, please. = Şu gemiyi satın almak istiyorum lütfen.
+kon: Farmer: That's a sheep. = O bir koyun.
+kon: Lola: Yes, a ship. How much is it? = Evet, gemi. Kaç para?
+kon: Farmer: It's very cheap. = Çok ucuz.
+kon: Lola: It has got chips?! = Patatesi mi var?!
+kon: Farmer: ... I think you need a dictionary, not a sheep. = ... Bence size koyun değil, sözlük gerek.
+[dene]
+dinle|{cheap}|ucuz|patates kızartması;gemi;koyun|Uzun ses
+sec|{today} sözcüğünde hangi hece zayıftır?|{to}|{day};ikisi de;hiçbiri|Vurgu {day} üzerinde
+[test]
+esle|Kısa sesliyi uzun kardeşiyle eşleştir.|{ship}={sheep};{full}={fool};{live}={leave};{chip}={cheap}||Uzunluk anlamı değiştirir.
+sirala|“Bu sözcük nasıl okunur?”|{How do you pronounce this word?}|{say}|{pronounce} telaffuz etmek
+sec|{schwa} nerede bulunur?|vurgusuz hecelerde|vurgulu hecelerde;yalnız sözcük başında;yalnız adlarda|Zayıf, kısacık ses
+
+@ 3
+tablo: From adjective to noun|Adjective;Noun|{brave};{bravery}|{loyal};{loyalty}|{strong};{strength}|{wise};{wisdom}|{proud};{pride}|{honest};{honesty}
+tablo: Weak or strong?|Weak;Strong|{brave};{fearless}|{big};{gigantic}|{old};{ancient}|{angry};{furious}
+anlat: Kahramanı anlatırken güçlü sözcük seç ama abartma: Her şey {gigantic} olursa hiçbir şey büyük görünmez. İyi yazar güçlü sözcüğü tek bir yerde kullanır.
+yanlis: {She has a big strong.}|{She has great strength.}|Ad biçimi: {strength}
+yanlis: {He is very furious.}|{He is furious.}|{furious} zaten “çok kızgın”; {very} almaz.
+soz: fearless = korkusuz
+soz: gigantic = dev gibi
+soz: ancient = çok eski
+soz: furious = öfkeden kudurmuş
+soz: armour = zırh
+soz: honesty = dürüstlük
+soz: victory = zafer
+soz: enemy = düşman
+orn: The gate was gigantic and the hero was tiny. = Kapı dev gibiydi, kahraman ise ufacık.
+orn: Her greatest strength was honesty. = En büyük gücü dürüstlüğüydü.
+orn: After the victory they all fell asleep. = Zaferden sonra hepsi uyuyakaldı.
+orn: He turned his enemy into a friend. = Düşmanını dosta çevirdi.
+soz: gate = büyük kapı
+soz: tiny = ufacık
+kultur: 1939ʼda İngiltereʼnin doğusunda, Sutton Hooʼda bir tepenin altından toprağa gömülmüş dev bir gemi çıktı. İçinde altınlar, kılıçlar ve yüzü örten demir bir miğfer vardı. Beowulfʼun dünyasından kalma bu miğfer bugün Londraʼdaki British Museumʼdadır.
+[dene]
+sec|{angry} sözcüğünün güçlü biçimi hangisi?|{furious}|{gigantic};{ancient};{tiny}|çok kızgın
+sec|Sutton Hooʼda ne bulundu?|gömülü bir gemi|bir ejderha kemiği;Beowulfʼun el yazması;bir şato|1939
+[test]
+esle|Sıfatı adıyla eşleştir.|{wise}={wisdom};{strong}={strength};{proud}={pride};{honest}={honesty}||Sıfat ve ad
+sirala|“Düşmanını dosta çevirdi.”|{He turned his enemy into a friend.}|{to}|{turn into}
+sec|Hangisi doğru?|{He was furious.}|{He was very furious.};{He was more furious than angry very.};{He had furious.}|Güçlü sıfat {very} almaz.
+
+@ 4
+tablo: Keep the listener|Job;Phrase|start;{You won't believe this, but ...}|go back;{I'd forgotten to tell you that ...}|surprise;{Suddenly, ...}|end;{It turned out that ...}|listener;{No way! / And then?}
+anlat: Dinleyen de öyküyü taşır: {Really? No way! And then?} demezsen anlatıcı susar. İyi bir dinleyici her üç tümcede bir ses verir.
+yanlis: {It turned out that it is a cat.}|{It turned out that it was a cat.}|Geçmişe geçmiş
+soz: believe = inanmak
+soz: no way! = yok artık!
+soz: noise = gürültü, ses
+soz: burglar = ev hırsızı
+soz: torch = el feneri|foto/1f526
+soz: whisper = fısıldamak
+soz: to be honest = dürüst olmak gerekirse
+orn: You won't believe this, but the burglar was our dog. = İnanmayacaksın ama hırsız bizim köpekti.
+orn: To be honest, I was a little afraid. = Dürüst olmak gerekirse biraz korkmuştum.
+orn: I'd forgotten to tell you that it was dark. = Karanlık olduğunu söylemeyi unutmuştum.
+orn: Suddenly, somebody whispered my name. = Birden biri adımı fısıldadı.
+kon: Mrs Patel: Finn, have you seen my cat? = Finn, kedimi gördün mü?
+kon: Finn: The monster? I mean, yes. She was in our kitchen. = Canavarı mı? Yani, evet. Mutfağımızdaydı.
+kon: Mrs Patel: Oh no. Had she eaten anything? = Eyvah. Bir şey yemiş miydi?
+kon: Finn: She had eaten the fish, the cheese and half of my cake. = Balığı, peyniri ve pastamın yarısını yemişti.
+kon: Mrs Patel: That's strange. She had already had dinner. = Tuhaf. Akşam yemeğini çoktan yemişti.
+kon: Finn: At three houses, I think. = Üç evde, sanırım.
+kon: Mrs Patel: Three?! = Üç mü?!
+kon: Finn: It turned out that everybody in our street feeds her. = Meğer sokağımızda herkes onu besliyormuş.
+soz: feed = beslemek
+[dene]
+sec|Kedi neden tok gelmişti?|Sokakta herkes onu besliyordu.|Fare yakalamıştı.;Hastaydı.;Aç değildi, uykusu vardı.|{everybody in our street feeds her}
+sec|Dinleyici olarak ne dersin?|{No way! And then?}|{I'm going home.};{Be quiet!};{That's wrong.}|Anlatanı yüreklendir.
+[test]
+esle|Kalıbı göreviyle eşleştir.|{You won't believe this}=başlatır;{Suddenly}=şaşırtır;{I'd forgotten to tell you}=geri döner;{It turned out that}=sonucu açıklar||Öykü anlatma
+sirala|“Birden biri adımı fısıldadı.”|{Suddenly, somebody whispered my name.}|{had}|Sırayla anlatım: yalın geçmiş
+dinle|{To be honest, I was afraid.}|Dürüst olmak gerekirse korkmuştum.|Dürüst insanlardan korkarım.;Hiç korkmadım.;Korkma, dürüst ol.|{to be honest}
+
+@ 5
+tablo: Three fights|Monster;Where?;How?|{Grendel};{in the hall};{with his hands}|{the mother};{under a lake};{with an old sword}|{the dragon};{near a cave};{with Wiglaf}
+anlat: Üç dövüş, bir yaşam: gençlik, olgunluk, yaşlılık. Beowulf her seferinde daha derine ve daha yalnız iner. Destan, dövüşten çok zamanı anlatır.
+anlat: Aynı öykü, başka göz! Aşağıda Grendel konuşuyor (ders için yazıldı). Ona hak veriyor musun?
+oku: Nobody had ever asked me my name. = Kimse bana adımı hiç sormamıştı.
+oku: I had lived by the dark lake for a hundred years before the king built his hall. = Kral salonunu yaptırmadan önce o karanlık gölün kıyısında yüz yıl yaşamıştım.
+oku: It had been a quiet place. I knew every frog. = Sessiz bir yerdi. Her kurbağayı tanırdım.
+oku: Then the music started. Every night! The drums, the songs, the laughing. = Sonra müzik başladı. Her gece! Davullar, şarkılar, gülüşmeler.
+oku: I stood outside in the rain and looked at the yellow windows. = Dışarıda yağmurun altında durup sarı pencerelere bakardım.
+oku: I didn't want to eat anybody. I wanted a chair by the fire. = Kimseyi yemek istemiyordum. Ateşin başında bir sandalye istiyordum.
+oku: But when I opened the door, they screamed. So I screamed too. = Ama kapıyı açınca çığlık attılar. Ben de çığlık attım.
+oku: They wrote a poem about that night. Nobody asked me what had really happened. = O gece hakkında bir şiir yazdılar. Gerçekte ne olduğunu kimse bana sormadı.
+soz: quiet = sessiz
+soz: drum = davul|foto/1f941
+soz: laugh = gülmek
+soz: scream = çığlık (atmak)
+soz: happen = olmak, gerçekleşmek
+soz: point of view = bakış açısı
+soz: frog = kurbağa|foto/1f438
+yanlis: {They wrote a poem on that night.} (hakkında)|{They wrote a poem about that night.}|Konusu: {about}
+orn: Every story has another side. = Her öykünün bir de öbür yüzü vardır.
+orn: What really happened that night? = O gece gerçekte ne oldu?
+soz: side = yan, taraf
+[dene]
+sec|Bu metinde Grendel ne istiyordu?|ateşin başında bir yer|kralın altınını;insan yemeyi;davul çalmayı|{I wanted a chair by the fire.}
+sec|Anlatıcı değişince ne değişti?|Canavara acımaya başladık.|Olayın yeri değişti.;Beowulf kaybetti.;Öykü geleceğe taşındı.|{point of view}
+[test]
+sirala|“Her öykünün bir öbür yüzü vardır.”|{Every story has another side.}|{other}|{another} + tekil ad
+sec|Grendel salona geldiğinde insanlar ne yaptı?|çığlık attı|ona yer verdi;şarkı söyledi;uyudu|{they screamed}
+dinle|{Nobody had ever asked me my name.}|Kimse bana adımı hiç sormamıştı.|Adımı herkes biliyordu.;Adımı unutmuştum.;Kimse adını söylemedi.|{had ever asked}
+
+@ 6
+tablo: What makes an epic?|Feature;In Beowulf|{long poem};{3,182 lines}|{a hero};{Beowulf}|{a journey};{across the sea}|{monsters};{three}|{values};{loyalty, bravery}
+anlat: Eski İngilizce şiirin bir oyunu daha var: {kenning}. Nesnenin adını söylemez, onu iki sözcükle resmeder: deniz için {whale-road} (balina yolu), güneş için {sky-candle} (gök mumu).
+anlat: Kendi kenningʼini kurmak kolaydır: iki ad, bir kısa çizgi. Telefon: {pocket-window}. Kitap: {paper-door}. Sen de üç tane dene!
+yanlis: {Its a very old poem.}|{It's a very old poem.}|{it's} = {it is}; {its} = onun
+soz: whale = balina|foto/1f40b
+soz: candle = mum|foto/1f56f
+soz: riddle = bilmece
+soz: value = değer
+soz: survive = günümüze ulaşmak, sağ kalmak
+soz: translate = çevirmek (dilden dile)
+soz: generation = kuşak
+orn: Only one copy of the poem has survived. = Şiirin yalnız bir kopyası günümüze ulaştı.
+orn: The poets called the sea “the whale-road”. = Ozanlar denize “balina yolu” derdi.
+orn: Every generation translates Beowulf again. = Her kuşak Beowulfʼu yeniden çevirir.
+orn: What is a “sky-candle”? The sun! = “Gök mumu” nedir? Güneş!
+kultur: “Yüzüklerin Efendisi”nin yazarı J. R. R. Tolkien, Oxfordʼda Eski İngilizce dersleri veriyordu. Beowulfʼu genç yaşta düzyazıya çevirdi ama çevirisini yayımlamadı; kitap ancak 2014ʼte, ölümünden çok sonra basıldı. Ejderhalarının atası bu şiirdedir!
+kon: Max: What's a “sleep-thief”? = “Uyku hırsızı” nedir?
+kon: Iris: An alarm clock! = Çalar saat!
+kon: Max: Right. And a “sock-eater”? = Doğru. Ya “çorap yiyen”?
+kon: Iris: Our washing machine. = Bizim çamaşır makinesi.
+kon: Max: And a “homework-dog”? = Peki “ödev köpeği”?
+kon: Iris: Your favourite excuse! = Senin en sevdiğin bahane!
+soz: excuse = bahane
+soz: washing machine = çamaşır makinesi
+[dene]
+sec|{whale-road} nedir?|deniz|balina;yol haritası;gemi|Balinanın yolu
+sec|{sleep-thief} hangi nesne için söylendi?|{an alarm clock}|{a bed};{a cat};{a blanket}|Uykunu çalar.
+[test]
+esle|Kenningʼi nesnesiyle eşleştir.|{whale-road}=deniz;{sky-candle}=güneş;{sock-eater}=çamaşır makinesi;{pocket-window}=telefon||İki sözcüklü resim
+sirala|“Şiirin yalnız bir kopyası günümüze ulaştı.”|{Only one copy of the poem has survived.}|{have}|{one copy}: tekil
+sec|Tolkienʼin Beowulf çevirisi ne zaman basıldı?|2014|1066;1731;1954|Ölümünden çok sonra
+
+@ 7|Dinleme|The mystery hour
+anlat: Radyoda “Gizem Saati”. Müzeden bir kupa kaybolmuş! Dedektif Dot tanıkları dinliyor. Sen de not al: Kim, saat kaçta, ne yapmıştı?
+kon: Dot: Where were you at nine o'clock, Mr Finch? = Saat dokuzda neredeydiniz Bay Finch?
+kon: Mr Finch: At home. I had left the museum at eight. = Evde. Müzeden sekizde çıkmıştım.
+kon: Dot: Had you locked the door? = Kapıyı kilitlemiş miydiniz?
+kon: Mr Finch: Of course! I had locked it twice. = Elbette! İki kez kilitlemiştim.
+kon: Dot: And you, Miss Plum? = Ya siz Bayan Plum?
+kon: Miss Plum: I came back at nine because I had forgotten my umbrella. = Şemsiyemi unuttuğum için dokuzda geri döndüm.
+kon: Dot: How did you get in? Mr Finch had locked the door! = İçeri nasıl girdiniz? Bay Finch kapıyı kilitlemişti!
+kon: Miss Plum: Well ... the window was open. = Şey ... pencere açıktı.
+kon: Dot: And the cup? = Peki kupa?
+kon: Miss Plum: I had taken it home to wash it. It was so dirty! = Yıkamak için eve götürmüştüm. Öyle kirliydi ki!
+kon: Mr Finch: That dirt was a thousand years old! = O kir bin yıllıktı!
+soz: mystery = gizem
+soz: witness = tanık
+soz: lock = kilitlemek; kilit|foto/1f512
+soz: dirt = kir, toprak
+soz: clue = ipucu
+soz: suspect = şüpheli
+soz: detective = dedektif
+soz: twice = iki kez
+tablo: Dot's notes|Time;What had happened?|{8.00};{Mr Finch had left.}|{before 9.00};{The door had been locked.}|{9.00};{Miss Plum came back.}|{later};{She washed the cup!}
+yanlis: {She came back because she forgot her umbrella before.}|{She came back because she had forgotten her umbrella.}|Önceki olay: {had forgotten}
+orn: The detective found a clue under the table. = Dedektif masanın altında bir ipucu buldu.
+orn: The window had been open all night. = Pencere bütün gece açık kalmıştı.
+anlat: Dinleme görevi: Üç kişilik bir gizem oynayın: dedektif ve iki tanık. Dedektif {Had you ...?} ile en az dört soru sorsun. Suçlu sonunda komik bir neden söylesin!
+[dene]
+sec|Kupa neden kayıptı?|Yıkanmak için eve götürülmüştü.|Çalınmıştı.;Kırılmıştı.;Satılmıştı.|{I had taken it home to wash it.}
+sec|Bay Finch neden üzgün?|Bin yıllık kir gitti.|Şemsiyesi kayboldu.;Kapı bozuldu.;Geç kaldı.|{That dirt was a thousand years old!}
+dinle|{Had you locked the door?}|Kapıyı kilitlemiş miydiniz?|Kapıyı açar mısınız?;Kapı nerede?;Kapıyı kim çaldı?|{Had you locked}
+sirala|“Kapıyı iki kez kilitlemiştim.”|{I had locked the door twice.}|{two}|{twice} iki kez
+yaz|“İpucu” sözcüğünü İngilizce yaz.|{clue}||{c-l-u-e}
+[test]
+sec|Miss Plum içeri nasıl girdi?|pencereden|kapıdan;bacadan;anahtarla|{the window was open}
+esle|Saati olayla eşleştir.|{8.00}=Mr Finch çıktı;{9.00}=Miss Plum döndü;daha sonra=kupa yıkandı;bin yıl önce=kir oluştu||Dedektifin notları
+dinle|{She had forgotten her umbrella.}|Şemsiyesini unutmuştu.|Şemsiyesini buldu.;Şemsiye alacaktı.;Şemsiyesi kırıldı.|{had forgotten}
+sirala|“Müzeden sekizde çıkmıştım.”|{I had left the museum at eight.}|{leave}|{leave – left – left}
+yaz|“Gizem” sözcüğünü İngilizce yaz.|{mystery}||{m-y-s-t-e-r-y}
+sec|{witness} kimdir?|olayı gören kişi|suçu işleyen;soru soran;müzenin sahibi|tanık
+sec|Boşluğa ne gelir? {When Dot arrived, the cup ___.}|{had disappeared}|{has disappeared};{disappears};{had disappear}|Önce kayboldu.
+sec|İyi bir dinleyici not alırken neye bakar?|kim, ne zaman, ne|yalnız uzun sözcüklere;yazım hatalarına;sesin güzelliğine|Üç soru yeter.
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özeti oku. Sonra küçük bir kahramanlık öyküsünü bir dakikada, bir kez geriye dönerek anlat.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Geçmişin geçmişi;{had left}|O zamana dek;{by the time}|Meğer;{It turned out that ...}|Ad türetme;{strong – strength}|Zayıf ses;{a-BOUT}|İki sözcüklü resim;{whale-road}
+anlat: Çeviri tuzağı: Türkçe “-mişti” çoğu kez {had} ister, ama “-miş” (duydum, sonradan öğrendim) için İngilizcede ayrı bir ek yoktur. Onu sözle eklersin: {apparently, it turned out that, they say}.
+yanlis: {My grandmother had been a doctor.} (meğer doktormuş)|{It turned out that my grandmother was a doctor.}|“Meğer ... -miş”: {it turned out that}
+orn: It turned out that the ghost was a white towel. = Hayalet meğer beyaz bir havluymuş.
+orn: Apparently, it had rained in the night. = Görünüşe göre gece yağmur yağmış.
+orn: The best heroes are often afraid. = En iyi kahramanlar çoğu kez korkar.
+soz: ghost = hayalet
+soz: towel = havlu
+soz: apparently = görünüşe göre
+kultur: Bugünkü İngilizcede Eski İngilizceden kalan sözcükler azdır ama en sık kullandıklarımız onlardır: {I, you, and, the, is, water, bread, love, night}. Bir tümcede kaç tane olduklarını say, şaşıracaksın!
+oku: The giant who couldn't sleep = Uyuyamayan dev
+oku: A giant lived on a high mountain. Every night he sighed so loudly that nobody in the village could sleep. = Yüksek bir dağda bir dev yaşardı. Her gece öyle yüksek sesle iç çekerdi ki köyde kimse uyuyamazdı.
+oku: “Perhaps he is hungry,” said the baker, and sent him forty loaves of bread. The giant said thank you and sighed. = Fırıncı “Belki açtır,” deyip ona kırk ekmek gönderdi. Dev teşekkür edip iç çekti.
+oku: “Perhaps he is cold,” said the tailor, and sent him a coat as big as a field. He sighed again. = Terzi “Belki üşüyordur,” deyip tarla kadar bir palto gönderdi. Dev yine iç çekti.
+oku: On the third night a small girl climbed the mountain and asked, “What's wrong?” = Üçüncü gece küçük bir kız dağa tırmanıp “Neyin var?” diye sordu.
+oku: Nobody had asked him that before. = Bunu ona daha önce kimse sormamıştı.
+oku: “Nobody tells me a story at bedtime,” said the giant. = Dev “Uyku vakti kimse bana masal anlatmıyor,” dedi.
+oku: So she sat down and began: “Once upon a time there was a giant ...” = Kız da oturup başladı: “Bir varmış bir yokmuş, bir dev varmış...”
+oku: By the time she had finished the first page, the giant was asleep. And so was the village. = Kız ilk sayfayı bitirdiğinde dev uyumuştu. Köy de öyle.
+soz: giant = dev
+soz: sigh = iç çekmek
+soz: loaf = somun (ekmek)|foto/1f35e
+soz: tailor = terzi
+soz: climb = tırmanmak
+soz: bedtime = uyku vakti
+soz: perhaps = belki
+anlat: Yazma görevi: Devin öyküsünün dördüncü gecesini yaz (en az sekiz tümce). Bir {had}, bir {by the time} ve bir {it turned out that} kullan.
+[dene]
+sec|Küçük kız ötekilerden farklı ne yaptı?|Sordu.|Ekmek götürdü.;Bağırdı.;Kaçtı.|{What's wrong?}
+sec|“Hayalet meğer havluymuş.” nasıl çevrilir?|{It turned out that the ghost was a towel.}|{The ghost had a towel.};{The ghost will be a towel.};{The ghost was a towel before.}|{it turned out that}
+sirala|“Bunu ona daha önce kimse sormamıştı.”|{Nobody had asked him that before.}|{didn't}|{nobody} + olumlu fiil
+yaz|“Dev” (masal kişisi) sözcüğünü İngilizce yaz.|{giant}||{g-i-a-n-t}
+dinle|{What's wrong?}|Neyin var?|Hangisi yanlış?;Ne istiyorsun?;Yanlış mı?|{wrong} yanlış; burada “derdin ne?”
+[test]
+sec|Dev neden iç çekiyordu?|Kimse ona masal anlatmıyordu.|Açtı.;Üşüyordu.;Köyü sevmiyordu.|{Nobody tells me a story}
+sirala|“Kız bitirdiğinde dev uyumuştu.”|{By the time she finished, the giant was asleep.}|{until}|{by the time}
+dinle|{Once upon a time there was a giant.}|Bir varmış bir yokmuş, bir dev varmış.|Dev bir kez geldi.;Zaman çok geçti.;Devin zamanı yok.|{Once upon a time}
+sec|Boşluğa ne gelir? {I couldn't get in because I ___ my key.}|{had lost}|{have lost};{lose};{was losing}|Önce kaybettim.
+yaz|“Kahraman” sözcüğünü İngilizce yaz.|{hero}||{h-e-r-o}
+sec|{bread, water, night} sözcükleri nereden gelir?|Eski İngilizceden|Fransızcadan;Latinceden;Japoncadan|En sık, en eski sözcükler
+esle|İki yarıyı birleştir.|{When I got home,}={Dad had cooked.};{It turned out that}={it was a cat.};{I had never}={flown before.};{Once upon}={a time ...}||Ünitenin kalıpları
+sec|Fırıncı ile terzinin yanlışı neydi?|Sormadan tahmin ettiler.|Çok geç kaldılar.;Deve kızdılar.;Hiçbir şey vermediler.|{Perhaps ...}
+
+@@
+sec|Boşluğa ne gelir? {We were hungry because we ___ lunch.}|{hadn't had}|{haven't had};{don't have};{hadn't have}|{had not} + {had}
+dinle|{It turned out that it was a cat.}|Meğer bir kediymiş.|Kedi dışarı çıktı.;Kedi döndü.;O bir kedi olacak.|{turned out}
+sirala|“Tam oturmuştum ki telefon çaldı.”|{I had just sat down when the phone rang.}|{has}|{had just}
+sec|{loyal} sıfatının adı hangisi?|{loyalty}|{loyalness};{loyally};{loyaler}|sadakat
+yaz|“Ucuz” sözcüğünü İngilizce yaz.|{cheap}||{c-h-e-a-p}

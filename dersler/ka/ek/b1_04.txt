@@ -1,0 +1,292 @@
+@ 1
+tablo: Özne hangi eki alır?|Fiil türü;Özne;Örnek|şimdi, gelecek;ek yok;{ბიჭი წერს}|bitmiş, geçişli;{-მა / -მ};{ბიჭმა დაწერა}|“-miş”;{-ს};{ბიჭს დაუწერია}|duygu, sahiplik;{-ს};{ბიჭს უყვარს}|geçişsiz;ek yok;{ბიჭი მოვიდა}
+anlat: Şaşırtıcı ama güzel bir benzerlik: “sevmek, istemek, üşümek, sahip olmak” da {-ს} ister: {ბიჭს უყვარს, ბიჭს უნდა, ბიჭს სცივა, ბიჭს აქვს}. Bunları “kişi yapmıyor, kişinin başına geliyor” diye düşün.
+anlat: Bir tümceyi çözmenin yolu: 1) Fiili bul. 2) Türünü sor: bitmiş mi, geçişli mi, duygu mu? 3) Özne hangi ekteyse onu ara. Sıraya değil eke bak!
+yanlis: {ნინოს წერილი დაწერა.}|{ნინომ წერილი დაწერა.}|Bitmiş geçişli iş: {-მ}
+yanlis: {ნინო უყვარს მუსიკა.}|{ნინოს უყვარს მუსიკა.}|Duygu fiili: seven {-ს} alır.
+soz: ზმნა = fiil
+soz: არსებითი სახელი = ad, isim
+soz: დაბოლოება = sözcük sonu, ek
+soz: აჩუქა = armağan etti
+soz: გაუგზავნა = ona gönderdi
+soz: უყიდა = ona satın aldı
+soz: ასწავლის = öğretiyor
+orn: ბაბუამ შვილიშვილს კომპასი აჩუქა. = Dede torununa pusula armağan etti.
+orn: ბაბუა შვილიშვილს კომპასს ჩუქნის. = Dede torununa pusula armağan ediyor.
+orn: ბაბუას შვილიშვილისთვის კომპასი უჩუქებია. = Dede torununa pusula armağan etmiş.
+orn: შვილიშვილს ეს კომპასი ძალიან უყვარს. = Torun bu pusulayı çok seviyor.
+soz: შვილიშვილი = torun
+soz: ჩუქნის = armağan ediyor
+soz: უჩუქებია = armağan etmiş
+kon: მასწავლებელი: საბა, იპოვე ქვემდებარე: „თაგვს ყველი უყვარს.“ = Saba, özneyi bul: “Fare peyniri sever.”
+kon: საბა: ყველი! მას ბოლოში ი აქვს. = Peynir! Sonunda “i” var.
+kon: მასწავლებელი: ანუ ყველს თაგვი უყვარს? = Yani peynir mi fareyi seviyor?
+kon: საბა: ... საწყალი ყველი. = ... Zavallı peynir.
+kon: მასწავლებელი: ვის უყვარს? = Kim seviyor?
+kon: საბა: აა! თაგვს! დაბოლოება ს ეკუთვნის იმას, ვინც გრძნობს! = Haa! Fare! “s” eki hissedene ait!
+soz: ანუ = yani
+soz: საწყალი = zavallı
+soz: გრძნობს = hissediyor
+soz: ეკუთვნის = (ona) aittir
+[dene]
+sec|{თაგვს ყველი უყვარს} tümcesinde seven kim?|fare|peynir;ikisi de;belli değil|Duygu fiilinde seven {-ს} alır.
+sec|Boşluğa ne gelir? {ბაბუა___ კომპასი აჩუქა.}|{მ}|{ს};{თან};{ზე}|Bitmiş, geçişli: {-მ}
+[test]
+esle|Özneyi fiille eşleştir.|{ნინო}={წერს};{ნინომ}={დაწერა};{ნინოს}={დაუწერია};{ბავშვები}={წერენ}||Ek, fiili ele verir.
+sirala|“Dede torununa pusula armağan etti.”|{ბაბუამ შვილიშვილს კომპასი აჩუქა.}|{კომპასს}|Bitmiş geçmişte nesne ek almaz.
+sec|{ბიჭს სცივა} tümcesinde özne neden {-ს} alır?|Duyu fiili olduğu için|Çoğul olduğu için;Gelecek olduğu için;Emir olduğu için|Üşümek “başa gelir”.
+
+@ 2
+tablo: Neden mi, sonuç mu?|Bağlaç;Ardından ne gelir?|{რადგან};neden|{იმიტომ, რომ};neden|{ამიტომ};sonuç|{ასე რომ};sonuç|{-ის გამო};neden (adla)
+tablo: Beklenenin tersi|Kalıp;Örnek|{მაგრამ};{წვიმდა, მაგრამ წავედით.}|{თუმცა};{წავედით, თუმცა წვიმდა.}|{მიუხედავად ამისა};{წვიმდა, მიუხედავად ამისა, წავედით.}
+anlat: {რატომ?} sorusunun en doğal yanıtı {იმიტომ, რომ ...} ile başlar. Konuşurken {იმიტომ} kısmını vurgula, sonra kısa bir durak ver.
+yanlis: {წვიმა გამო დავრჩით.}|{წვიმის გამო დავრჩით.}|Ad {-ის} alır.
+yanlis: {რადგან წვიმდა, ამიტომ რომ დავრჩით.}|{რადგან წვიმდა, დავრჩით.}|Tek bağlaç yeter.
+soz: იმიტომ, რომ = çünkü
+soz: ასე რომ = öyle ki, demek ki
+soz: მიუხედავად ამისა = buna karşın
+soz: თუმცა = oysa, gerçi
+soz: გამოიწვია = yol açtı
+soz: ახსნა = açıklama; açıkladı
+soz: მიხვდა = anladı, kavradı
+orn: რატომ იცინი? – იმიტომ, რომ ეს სასაცილოა! = Neden gülüyorsun? – Çünkü bu komik!
+orn: ძლიერმა ქარმა ხანძარი გამოიწვია. = Kuvvetli rüzgâr yangına yol açtı.
+orn: დაღლილი იყო, მიუხედავად ამისა, მწვერვალზე ავიდა. = Yorgundu, buna karşın doruğa çıktı.
+orn: ავტობუსი აღარ მოდის, ასე რომ ფეხით წავიდეთ. = Otobüs artık gelmiyor, öyleyse yürüyelim.
+soz: ხანძარი = yangın
+soz: დაღლილი = yorgun
+kon: მასწავლებელი: რატომ დააგვიანე, ლუკა? = Neden geciktin Luka?
+kon: ლუკა: ძაღლის გამო. = Köpek yüzünden.
+kon: მასწავლებელი: ძაღლი გაგექცა? = Köpeğin mi kaçtı?
+kon: ლუკა: არა. ძაღლი მოვიდა, ამიტომ კატა ხეზე ავიდა. = Hayır. Köpek geldi, bu yüzden kedi ağaca çıktı.
+kon: მასწავლებელი: და შენ? = Ya sen?
+kon: ლუკა: კატა ხეზე იყო, ასე რომ მეც ავედი. = Kedi ağaçtaydı, ben de çıktım.
+kon: მასწავლებელი: და მერე? = Sonra?
+kon: ლუკა: კატა ჩამოვიდა. მე – ვერა. = Kedi indi. Ben inemedim.
+soz: გაგექცა = senden kaçtı
+soz: ჩამოვიდა = aşağı indi; geldi
+[dene]
+sec|Lukaʼnın gecikmesinin son nedeni ne?|Ağaçtan inemedi.|Köpek ısırdı.;Kedi kayboldu.;Otobüsü kaçırdı.|{მე – ვერა}
+sec|{რატომ?} sorusuna hangisiyle başlarsın?|{იმიტომ, რომ ...}|{ამიტომ ...};{ასე რომ ...};{თუ ...}|çünkü
+[test]
+esle|Bağlacı göreviyle eşleştir.|{რადგან}=neden;{ამიტომ}=sonuç;{თუ}=koşul;{თუმცა}=karşıtlık||Dört yol levhası
+sirala|“Yağmur yağıyordu, buna karşın yola çıktık.”|{წვიმდა, მიუხედავად ამისა, გზას გავუდექით.}|{რადგან}|Beklenenin tersi
+sec|Boşluğa ne gelir? {ხმაურ___ გამო ვერ დავიძინე.}|{ის}|{ს};{მა};{ით}|{-ის გამო}
+
+@ 3
+tablo: Madenler|Gürcüce;Türkçe;Rengi|{ოქრო};altın;{ყვითელი}|{ვერცხლი};gümüş;{ნაცრისფერი}|{რკინა};demir;{შავი}|{სპილენძი};bakır;{წითელი}|{ფოლადი};çelik;{მოლურჯო}
+anlat: Madenler dilde huya dönüşür: {ოქროს ხელები} (altın eller) becerikli usta için, {რკინის ნერვები} (demir sinirler) soğukkanlı kişi için söylenir. Türkçedeki “altın kalpli” gibi!
+anlat: Maddeden yapılanı {-ის} ya da ünlüden sonra {-ს} gösterir: {რკინის კარი} demir kapı, {ხის კოვზი} tahta kaşık, {ოქროს ბეჭედი} altın yüzük.
+yanlis: {რკინა კარი}|{რკინის კარი}|Maddeden: {-ის}
+soz: რკინა = demir
+soz: ოქრო = altın
+soz: ვერცხლი = gümüş
+soz: სპილენძი = bakır
+soz: ფოლადი = çelik
+soz: დნება = eriyor
+soz: იყინება = donuyor
+soz: ცხელდება = ısınıyor
+orn: გაზაფხულზე ყინული დნება. = İlkbaharda buz erir.
+orn: რკინა ცეცხლში წითლდება. = Demir ateşte kızarır.
+orn: მჭედელს ოქროს ხელები აქვს. = Demircinin altın gibi elleri var.
+orn: ზამთარში პატარა ტბა იყინება. = Kışın küçük göl donar.
+soz: წითლდება = kızarıyor
+kultur: Kafkasyaʼnın güneyi, insanların madeni ilk işlediği bölgelerden biridir. Gürcistanʼın Kolhis bölgesi eski Yunanlarca altınıyla tanınırdı. Altın Post söylencesinin burada geçmesi de rastlantı değildir.
+[dene]
+sec|“Tahta kaşık” nasıl denir?|{ხის კოვზი}|{ხე კოვზი};{ხეში კოვზი};{კოვზის ხე}|Maddeden: {-ის}
+sec|{ოქროს ხელები აქვს} kime söylenir?|becerikli ustaya|zengine;hırsıza;kuyumcuya yalnız|Altın gibi elleri var.
+[test]
+esle|Eşyayı maddesiyle eşleştir.|{ბეჭედი}={ოქრო};{ჯაჭვი}={რკინა};{კოვზი}={ხე};{ფანჯარა}={მინა}||Ne neden yapılır?
+sirala|“İlkbaharda buz erir.”|{გაზაფხულზე ყინული დნება.}|{იყინება}|{დნება} eriyor
+sec|{იყინება} sözcüğünün karşıtı hangisi?|{დნება}|{ცივა};{მაგრდება};{თხელდება}|donuyor – eriyor
+
+@ 4
+tablo: Tahmin basamakları|Ne kadar eminim?;Kalıp|%100;{ნამდვილად}|%80;{ალბათ}|%50;{შეიძლება}|%30;{იქნებ}|%0;{შეუძლებელია}
+anlat: {-ღაც} ailesi büyüyor: {ვიღაც} biri, {რაღაც} bir şey, {სადღაც} bir yer, {როდისღაც} bir zaman, {რატომღაც} nedense. Soru sözcüğü + {-ღაც} = bilinmeyen!
+yanlis: {ვიღაცა რაღაც უთხრა.}|{ვიღაცამ რაღაც უთხრა.}|“Biri” işi yapınca: {ვიღაცამ}
+soz: იქნებ = belki de
+soz: შეუძლებელია = olanaksız
+soz: როდისღაც = bir zamanlar, bir ara
+soz: რატომღაც = nedense
+soz: ექო = yankı
+soz: ხრამი = vadi, derin uçurum
+soz: ზვავი = çığ
+soz: ფრთხილად = dikkatle
+orn: ვიღაცამ სადღაც ჩემი ჩექმა დატოვა. = Biri bir yerlerde çizmemi bırakmış.
+orn: რატომღაც დღეს მთა ჩუმადაა. = Nedense bugün dağ sessiz.
+orn: იქნებ ეს მხოლოდ ექო იყო? = Belki de yalnız yankıydı?
+orn: ფრთხილად, აქ ზვავი შეიძლება ჩამოვიდეს! = Dikkat, burada çığ düşebilir!
+kon: ტურისტი: ეჰეი! ვინ არის იქ? = Ehey! Kim var orada?
+kon: ექო: ... იქ ... იქ ... = ... orada ... orada ...
+kon: ტურისტი: გიდო, ვიღაცამ მიპასუხა! = Rehber, biri bana yanıt verdi!
+kon: გიდი: ეს ექოა. = Bu yankı.
+kon: ტურისტი: გამარჯობა, ექო! როგორ ხარ? = Merhaba yankı! Nasılsın?
+kon: ექო: ... ხარ ... ხარ ... = ... sın ... sın ...
+kon: ტურისტი: ძალიან თავაზიანია. ისიც მეკითხება! = Çok kibar. O da bana soruyor!
+kon: გიდი: წავიდეთ. კიდევ სამი მთა გვაქვს. = Gidelim. Daha üç dağımız var.
+soz: თავაზიანი = kibar
+soz: მეკითხება = bana soruyor
+[dene]
+sec|Turiste kim yanıt veriyordu?|yankı|Amirani;rehberin kardeşi;bir çoban|{ეს ექოა.}
+sec|{რატომღაც} ne demektir?|nedense|niçin;hiçbir zaman;bir yerde|{რატომ} + {-ღაც}
+[test]
+esle|Belirsiz sözcüğü sorusuyla eşleştir.|{ვინ}={ვიღაც};{რა}={რაღაც};{სად}={სადღაც};{როდის}={როდისღაც}||{-ღაც} ailesi
+sirala|“Belki de yalnız yankıydı.”|{იქნებ ეს მხოლოდ ექო იყო.}|{ნამდვილად}|{იქნებ} belki de
+sec|Hangisi en emin söyleyiştir?|{ნამდვილად მჭედელია.}|{იქნებ მჭედელია.};{შეიძლება, მჭედელია.};{ალბათ მჭედელია.}|{ნამდვილად} kesinlikle
+
+@ 5
+tablo: Söylencenin zinciri|Neden;Sonuç|{ღმერთებს შეეჯიბრა};{მიაჯაჭვეს}|{ყურშა ლოკავს};{ჯაჭვი თხელდება}|{მჭედლები ურტყამენ};{ჯაჭვი მაგრდება}
+anlat: Aynı öyküyü başka gözden anlatmak yeni bir öykü doğurur. Aşağıda köpek Kurşa anlatıyor (ders için yazıldı). Anlatıcı değişince ne değişiyor?
+oku: მე ყურშა ვარ, ამირანის ძაღლი. = Ben Kurşa, Amiraniʼnin köpeği.
+oku: ადამიანები ამბობენ, რომ ჯაჭვს ვლოკავ, რადგან ერთგული ვარ. ეს მართალია. = İnsanlar, sadık olduğum için zinciri yaladığımı söyler. Doğru.
+oku: მაგრამ არის კიდევ ერთი მიზეზი: ბნელ გამოქვაბულში ძალიან მოსაწყენია! = Ama bir neden daha var: Karanlık mağarada can çok sıkılıyor!
+oku: ამირანი ღამით ვარსკვლავებზე მიყვება, დღისით კი დუმს. = Amirani geceleri bana yıldızları anlatır, gündüzleri susar.
+oku: არწივიც მოდის. ჩვენ არ ვმეგობრობთ, თუმცა ამბებს ის მოგვიტანს ხოლმე. = Kartal da gelir. Dost değiliz ama haberleri hep o getirir.
+oku: წელიწადში ერთხელ შორიდან მესმის: კაკ, კუკ, კაკ! მჭედლები! = Yılda bir kez uzaktan duyarım: tak, tuk, tak! Demirciler!
+oku: მაშინ ვიცი, რომ ყველაფერი თავიდან უნდა დავიწყო. = O zaman her şeye baştan başlamam gerektiğini bilirim.
+oku: „დაიღალე?“ – მეკითხება ამირანი. = Amirani bana “Yoruldun mu?” diye sorar.
+oku: მე კუდს ვაქიცინებ. ძაღლებმა სიტყვა „დანებება“ არ იციან. = Kuyruğumu sallarım. Köpekler “vazgeçmek” sözcüğünü bilmez.
+soz: ვლოკავ = yalıyorum
+soz: მოსაწყენი = sıkıcı
+soz: დუმს = susuyor
+soz: ვმეგობრობთ = arkadaşlık ediyoruz
+soz: ხოლმე = hep, genellikle (alışkanlık)
+soz: კუდს ვაქიცინებ = kuyruk sallıyorum
+soz: დანებება = vazgeçme, teslim olma
+soz: შორიდან = uzaktan
+yanlis: {ძაღლები ეს სიტყვა არ იციან.}|{ძაღლებმა ეს სიტყვა არ იციან.}|{იცის / იციან}: bilen {-მა} alır.
+orn: საღამოს ბაბუა ხოლმე ზღაპარს გვიყვება. = Akşamları dedem bize hep masal anlatır.
+orn: დანებება ადვილია, გაგრძელება – ძნელი. = Vazgeçmek kolay, sürdürmek zordur.
+soz: გაგრძელება = sürdürme, devam
+[dene]
+sec|Kurşaʼnın zinciri yalamasının ikinci nedeni ne?|can sıkıntısı|açlık;soğuk;korku|{ძალიან მოსაწყენია!}
+sec|Mağaraya haberleri kim getiriyor?|{არწივი}|{მჭედელი};{ღმერთი};{მონადირე}|Kartal
+[test]
+sirala|“Her şeye baştan başlamalıyım.”|{ყველაფერი თავიდან უნდა დავიწყო.}|{დავიწყე}|{უნდა} + {დავიწყო}
+sec|Bu metinde anlatıcı kim?|Kurşa|Amirani;yazarın kendisi;demirci|{მე ყურშა ვარ}
+dinle|{დანებება ადვილია.}|Vazgeçmek kolaydır.|Vazgeçmek yok.;Kazanmak kolaydır.;Dinlenmek güzeldir.|{დანებება} vazgeçme
+
+@ 6
+tablo: Karşılaştırma tablosu|Ölçüt;{ამირანი};{პრომეთე}|ateş;{მისცა};{მოიპარა}|dağ;{კავკასიონი};{კავკასიონი}|yoldaş;{ყურშა};{არავინ}|son;{ელოდება};{თავისუფალია}
+tablo: Karşılaştırma kalıpları|İş;Kalıp|benzetme;{ორივე ...}|benzetme;{როგორც ... , ისე ...}|ayırma;{პირველი ... , მეორე კი ...}|ayırma;{განსხვავებით ...}
+anlat: Karşılaştırmada önce ölçüt seç, sonra iki yana aynı soruyu sor. Tablo burada en iyi taslaktır: Her satır bir paragraf olur.
+yanlis: {ორივე გმირები ძლიერია.}|{ორივე გმირი ძლიერია.}|{ორივე} ardından ad tekil
+soz: როგორც ..., ისე ... = nasıl ... ise öyle ..., hem ... hem ...
+soz: განსხვავებით = -den farklı olarak
+soz: საერთო = ortak
+soz: შედარება = karşılaştırma
+soz: თავისუფალი = özgür
+soz: ხასიათი = huy, karakter
+soz: გამბედაობა = cesaret, gözü peklik
+orn: ამ ორ მითს ბევრი საერთო აქვს. = Bu iki söylencenin çok ortak yanı var.
+orn: პრომეთესგან განსხვავებით, ამირანს ძაღლი ჰყავს. = Prometheusʼtan farklı olarak Amiraniʼnin köpeği var.
+orn: როგორც ამირანი, ისე პრომეთე ადამიანებს ეხმარებოდა. = Hem Amirani hem Prometheus insanlara yardım ederdi.
+orn: პირველი ძლიერია, მეორე კი ჭკვიანი. = Birincisi güçlü, ikincisi ise akıllı.
+anlat: Örnek yazı: İki masal kahramanı yan yana. Ölçütleri bulabilir misin?
+oku: ამირანი და ნაცარქექია ძალიან განსხვავდებიან ერთმანეთისგან. = Amirani ile Natsarkekia birbirinden çok farklıdır.
+oku: ამირანი ღონით იმარჯვებს, ნაცარქექია კი – ჭკუით. = Amirani kuvvetiyle kazanır, Natsarkekia ise aklıyla.
+oku: პირველი მთაში ცხოვრობს, მეორე – ბუხართან. = Birincisi dağda yaşar, ikincisi ocak başında.
+oku: მიუხედავად ამისა, საერთოც აქვთ: ორივეს დევები ეშინიათ. = Buna karşın ortak yanları da var: Devler ikisinden de korkar.
+oku: ჩემი აზრით, კარგ გმირს ორივე სჭირდება: ღონეც და ჭკუაც. = Bence iyi bir kahramana ikisi de gerekir: kuvvet de akıl da.
+soz: ღონე = kuvvet
+soz: ჭკუა = akıl
+soz: ერთმანეთისგან = birbirinden
+[dene]
+sec|Yazıya göre Natsarkekia neyle kazanır?|{ჭკუით}|{ღონით};{ოქროთი};{ჩაქუჩით}|akılla
+sec|İki kahramanın ortak yanı ne?|Devler ikisinden de korkar.|İkisi de dağda yaşar.;İkisinin de köpeği var.;İkisi de tembeldir.|{საერთოც აქვთ}
+[test]
+esle|Kahramanı özelliğiyle eşleştir.|{ამირანი}={ღონე};{ნაცარქექია}={ჭკუა};{ყურშა}={ერთგულება};{პრომეთე}={ცეცხლი}||Dört kahraman
+sirala|“Birincisi güçlü, ikincisi ise akıllı.”|{პირველი ძლიერია, მეორე კი ჭკვიანი.}|{ორივე}|{კი} ise
+sec|Hangisi ortak yön bildirir?|{ორივე}|{განსხვავებით};{თუმცა};{კი}|ikisi de
+
+@ 7|Yazma|Mağarayı beş duyuyla anlatmak
+anlat: Bir yer betimlemesi yazacağız. Önce bir öğrencinin iki taslağını karşılaştır. Hangisinde mağarayı görebiliyorsun?
+oku: პირველი ვარიანტი: გამოქვაბული დიდი და ლამაზი იყო. მომეწონა. = Birinci taslak: Mağara büyük ve güzeldi. Beğendim.
+oku: მეორე ვარიანტი: კიბეზე ჩავედი და უცებ სიცივემ ლოყებზე ხელი მომკიდა. = İkinci taslak: Merdivenden indim ve birden soğuk yanaklarımı tuttu.
+oku: სადღაც შორს წყალი წვეთავდა: წკაპ, წკაპ. = Uzakta bir yerde su damlıyordu: şıp, şıp.
+oku: ჰაერს სველი ქვის სუნი ჰქონდა. = Havada ıslak taş kokusu vardı.
+oku: ჭერიდან ქვის ფარდები ეშვებოდა, კედლები კი ისე ბრწყინავდა, თითქოს ვარსკვლავები მიწის ქვეშ ცხოვრობენ. = Tavandan taş perdeler iniyordu, duvarlar ise yıldızlar yerin altında yaşıyormuş gibi parlıyordu.
+oku: ხელი კლდეს დავადე: გლუვი იყო და გაყინული. = Elimi kayaya koydum: pürüzsüz ve buz gibiydi.
+soz: სიცივე = soğuk (ad)
+soz: ლოყა = yanak
+soz: წვეთავდა = damlıyordu
+soz: სუნი = koku
+soz: ჭერი = tavan
+soz: ბრწყინავდა = parlıyordu
+soz: თითქოს = sanki, -mış gibi
+soz: გლუვი = pürüzsüz
+tablo: Beş duyu|Duyu;Sözcükler|görme;{ბრწყინავს, ბნელა}|duyma;{წვეთავს, ექო}|koklama;{სველი ქვის სუნი}|dokunma;{გლუვი, გაყინული}|tatma;{ლითონის გემო}
+anlat: İkinci taslağın üç sırrı: 1) “güzel” demiyor, gösteriyor. 2) Soğuğu kişi gibi davranıyor ({ხელი მომკიდა}). 3) {თითქოს} ile şaşırtıcı bir benzetme kuruyor.
+yanlis: {თითქოს ვარსკვლავები რომ ცხოვრობენ}|{თითქოს ვარსკვლავები ცხოვრობენ}|{თითქოს} yeter, {რომ} gerekmez.
+orn: ისე ჩუმად იყო, თითქოს დრო გაჩერდა. = Öyle sessizdi ki sanki zaman durmuştu.
+orn: პურს ბავშვობის სუნი აქვს. = Ekmeğin çocukluk kokusu var.
+soz: გემო = tat
+soz: გაჩერდა = durdu
+anlat: Yazma görevi: Evinizdeki bir köşeyi (bodrum, balkon, dolap içi) altı tümceyle betimle. “Güzel, kötü, büyük” yasak! En az üç duyu ve bir {თითქოს} kullan.
+[dene]
+sec|İkinci taslak neden daha iyi?|Duyularla gösteriyor.|Daha çok övüyor.;Daha kısa.;Daha resmî.|Göster, söyleme!
+sec|Boşluğa ne gelir? {ისე ბრწყინავს, ___ ოქროა.}|{თითქოს}|{რადგან};{თუ};{ამიტომ}|sanki
+dinle|{სადღაც შორს წყალი წვეთავდა.}|Uzakta bir yerde su damlıyordu.|Uzakta bir göl vardı.;Su çok soğuktu.;Biri su içiyordu.|{წვეთავდა} damlıyordu
+sirala|“Sanki zaman durmuştu.”|{თითქოს დრო უცებ გაჩერდა.}|{რომ}|{თითქოს} sanki
+yaz|“Koku” sözcüğünü Gürcüce yaz.|{სუნი}||{სუ-ნი}
+[test]
+sec|“Soğuk yanaklarımı tuttu.” tümcesinde ne var?|kişileştirme|abartısız bilgi;soru;kafiye|Soğuk, insan gibi davranıyor.
+esle|Sözcüğü duyusuyla eşleştir.|{ბრწყინავს}=görme;{ექო}=duyma;{სუნი}=koklama;{გლუვი}=dokunma||Beş duyudan dördü
+dinle|{კლდე გლუვი იყო და გაყინული.}|Kaya pürüzsüz ve buz gibiydi.|Kaya çok yüksekti.;Kaya sıcak ve kuruydu.;Kaya düştü.|{გლუვი} pürüzsüz
+sirala|“Havada ıslak taş kokusu vardı.”|{ჰაერს სველი ქვის სუნი ჰქონდა.}|{ქვა}|“Taşın kokusu”: {ქვის სუნი}
+yaz|“Tavan” sözcüğünü Gürcüce yaz.|{ჭერი}||{ჭე-რი}
+sec|Betimlemede hangi sözcükten kaçınmalı?|“güzel”|“ıslak”;“pürüzsüz”;“damlıyordu”|Çok genel, resim çizmez.
+sec|{თითქოს} ne işe yarar?|benzetme kurar|neden bildirir;soru sorar;yasak koyar|sanki
+sec|Birinci taslağın sorunu ne?|Okur hiçbir şey görmüyor.|Çok uzun.;Çok ayrıntılı.;Yanlış yazılmış.|“Büyük ve güzeldi” yetmez.
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özeti oku. Sonra Amirani söylencesini neden–sonuç bağlaçlarıyla bir dakikada anlat.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Üç dizi;{ბიჭი, ბიჭმა, ბიჭს}|Çünkü;{იმიტომ, რომ}|Yüzünden;{წვიმის გამო}|Buna karşın;{მიუხედავად ამისა}|Belirsiz;{ვიღაც, რაღაც}|Sanki;{თითქოს}|Farklı olarak;{-სგან განსხვავებით}
+anlat: Çeviri tuzağı: “Çocuk mektubu yazmış” tümcesinde Türkçe özne eksizdir, Gürcücede {ბიჭს} olur. Çevirmeden önce fiilin dizisini seç; ekler ardından kendiliğinden gelir.
+yanlis: {ამირანი ადამიანებს ცეცხლი მისცა.}|{ამირანმა ადამიანებს ცეცხლი მისცა.}|Bitmiş, geçişli: {-მა}
+orn: მითები მეცნიერება არ არის, მაგრამ კითხვებს სვამს. = Söylenceler bilim değildir ama soru sorar.
+orn: ცეცხლი ათბობს, მაგრამ წვავს კიდეც. = Ateş ısıtır ama yakar da.
+orn: იმედი ძალიან თხელი ჯაჭვია, მაგრამ მაინც არ წყდება. = Umut çok ince bir zincirdir ama yine de kopmaz.
+soz: მეცნიერება = bilim
+soz: ათბობს = ısıtıyor
+soz: წვავს = yakıyor
+soz: წყდება = kopuyor
+kultur: Batı Gürcistanʼda, Tskaltubo yakınındaki büyük bir mağaraya Prometheus Mağarası adı verildi. 1980ʼlerde mağarabilimciler buldu, 2011ʼde gezginlere açıldı. Bilinen yirmi iki salonundan altısı gezilebilir; içinden bir yeraltı ırmağı akar.
+oku: მჭედელი, რომელმაც ჩაქუჩი დადო = Çekicini bırakan demirci
+oku: ერთ სოფელში მოხუცი მჭედელი ცხოვრობდა. = Bir köyde yaşlı bir demirci yaşardı.
+oku: წელიწადში ერთხელ ისიც ჩაქუჩს არტყამდა, როგორც მამამისი და ბაბუამისი. = Yılda bir kez o da çekiç vururdu, babası ve dedesi gibi.
+oku: ერთხელ შვილიშვილმა ჰკითხა: „ბაბუ, რატომ არტყამ? არაფერს აკეთებ!“ = Bir gün torunu “Dede, neden vuruyorsun? Hiçbir şey yapmıyorsun ki!” diye sordu.
+oku: „იმიტომ, რომ ამირანი არ გათავისუფლდეს“, – უპასუხა მჭედელმა. = Demirci “Amirani özgür kalmasın diye,” diye yanıtladı.
+oku: „და თუ კარგია?“ – თქვა ბავშვმა. – „მან ხომ ცეცხლი მოგვცა!“ = Çocuk “Ya iyi biriyse?” dedi. “Bize ateşi o verdi ya!”
+oku: მჭედელმა ცეცხლს შეხედა. შემდეგ – თავის ჩაქუჩს. = Demirci ateşe baktı. Sonra çekicine.
+oku: იმ ღამეს სოფელში პირველად სიჩუმე იყო. = O gece köyde ilk kez sessizlik vardı.
+oku: და სადღაც, შორს, მთებში, ერთმა ძაღლმა დაიყეფა. = Ve uzaklarda bir yerde, dağlarda bir köpek havladı.
+soz: დადო = koydu, bıraktı
+soz: შეხედა = baktı (ona)
+soz: ხომ = ya, değil mi
+soz: მოგვცა = bize verdi
+soz: დაიყეფა = havladı
+soz: სიჩუმე = sessizlik
+anlat: Yazma görevi: Köpek neden havladı? Öyküyü altı tümceyle sürdür. Bir {ამიტომ}, bir {მიუხედავად ამისა}, bir {თითქოს} kullan.
+[dene]
+sec|Demirci o yıl neden çekiç vurmadı?|Torununun sorusu onu düşündürdü.|Çekici kırıldı.;Uyuyakaldı.;Hastalandı.|{და თუ კარგია?}
+sec|Sondaki havlama neyi sezdiriyor?|Kurşaʼnın sevincini|Yaklaşan bir kurdu;Demircinin köpeğini;Fırtınayı|Zincir bu kez sağlamlaşmadı.
+sirala|“Umut ince bir zincirdir.”|{იმედი ძალიან თხელი ჯაჭვია.}|{ჯაჭვს}|{-ა} -dır
+yaz|“Ateş” sözcüğünü Gürcüce yaz.|{ცეცხლი}||{ცეცხ-ლი}
+dinle|{მან ხომ ცეცხლი მოგვცა!}|Bize ateşi o verdi ya!|Ateşi söndürdü!;Bize ateş ver!;Ateş nerede?|{მოგვცა} bize verdi
+[test]
+sec|Prometheus Mağarası nerededir?|Tskaltubo yakınında|Tiflisʼin ortasında;Batum kıyısında;Mestiaʼda|Kültür kutusunda anlatıldı.
+sirala|“O gece köyde sessizlik vardı.”|{იმ ღამეს სოფელში სიჩუმე იყო.}|{ხმაური}|{სიჩუმე} sessizlik
+dinle|{შორს ერთმა ძაღლმა დაიყეფა.}|Uzakta bir köpek havladı.|Köpek uzağa kaçtı.;Köpek eve döndü.;Bir köpek uyudu.|{დაიყეფა} havladı
+sec|Boşluğa ne gelir? {შვილიშვილ___ ჰკითხა: „რატომ?“}|{მა}|{ი};{ს};{ით}|Soran {-მა} alır.
+yaz|“Demirci” sözcüğünü Gürcüce yaz.|{მჭედელი}||{მჭე-დე-ლი}
+sec|“Çünkü” hangisidir?|{იმიტომ, რომ}|{ამიტომ};{ასე რომ};{მიუხედავად ამისა}|Neden getirir.
+esle|İki yarıyı birleştir.|{წვიმის გამო}={სახლში დავრჩით};{წვიმდა, თუმცა}={გარეთ წავედით};{თუ იწვიმებს,}={დავრჩებით};{რატომ? – იმიტომ,}={რომ წვიმს}||Yağmurla dört tümce
+sec|“Ateş ısıtır ama yakar da.” sözü neyi anlatır?|Her armağanın bir sorumluluğu vardır.|Ateş kötüdür.;Ateş yakmak kolaydır.;Kış soğuktur.|İki yüzlü bir güç
+
+@@
+sec|Boşluğa ne gelir? {ბიჭ___ მუსიკა უყვარს.}|{ს}|{მა};{ი};{ით}|Duygu fiilinde seven {-ს}
+dinle|{იმიტომ, რომ ეს სასაცილოა!}|Çünkü bu komik!|Bu yüzden komik!;Bu komik mi?;Komik değil!|{იმიტომ, რომ} çünkü
+sirala|“Yağmur yüzünden evde kaldık.”|{წვიმის გამო სახლში დავრჩით.}|{ამიტომ}|{-ის გამო}
+sec|{თითქოს} ne demektir?|sanki|çünkü;belki;oysa|Benzetme kurar.
+yaz|“Yankı” sözcüğünü Gürcüce yaz.|{ექო}||{ე-ქო}

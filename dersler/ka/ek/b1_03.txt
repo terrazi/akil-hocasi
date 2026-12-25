@@ -1,0 +1,283 @@
+@ 1
+tablo: Koşulun dört yüzü|Zaman;Örnek|şu an var;{თუ გცივა, ჩაიცვი.}|olabilir;{თუ მოხვალ, დაგხვდები.}|olur da;{თუ დაგჭირდა, დარეკე.}|yoksa;{იჩქარე, თუ არა ...}
+anlat: {თუ} iki ayrı iş görür: “eğer” ve “-ip -mediği”: {არ ვიცი, მოვა თუ არა.} (Gelip gelmeyeceğini bilmiyorum.) Soruda ise “yoksa” olur: {ჩაი გინდა თუ ყავა?}
+anlat: Türkçede “-se” fiilin sonundadır, Gürcücede {თუ} tümcenin başında durur. Bu yüzden Gürcüce dinlerken koşulu daha baştan duyarsın; Türkçede sonunu beklemen gerekir!
+yanlis: {თუ ხვალ მოხვედი, კინოში წავალთ.} (olağan plan)|{თუ ხვალ მოხვალ, კინოში წავალთ.}|Plan yaparken gelecek zaman
+yanlis: {არ ვიცი, რომ მოვა თუ არა.}|{არ ვიცი, მოვა თუ არა.}|{თუ არა} varken {რომ} gerekmez.
+soz: დაგხვდები = seni karşılarım
+soz: დაგჭირდა = sana gerekti
+soz: პირობა = koşul; söz
+soz: შემთხვევა = durum, olay
+soz: ყოველ შემთხვევაში = her durumda, en azından
+soz: დაგეხმარები = sana yardım edeceğim
+soz: დათანხმდა = razı oldu
+orn: თუ დაგჭირდა, ღამითაც დამირეკე. = Gerekirse gece bile ara beni.
+orn: არ ვიცი, მოვა თუ არა. = Gelip gelmeyeceğini bilmiyorum.
+orn: თუ დამეხმარები, ერთ საათში დავამთავრებთ. = Bana yardım edersen bir saatte bitiririz.
+orn: ყოველი შემთხვევისთვის ქოლგა წაიღე. = Her olasılığa karşı şemsiye al.
+soz: დამეხმარები = bana yardım edeceksin
+soz: დავამთავრებთ = bitireceğiz
+kon: დედა: თუ ოთახს დაალაგებ, კინოში წავალთ. = Odanı toplarsan sinemaya gideriz.
+kon: გიორგი: და თუ ნახევარს დავალაგებ? = Ya yarısını toplarsam?
+kon: დედა: მაშინ ფილმის ნახევარს ნახავ. = O zaman filmin yarısını görürsün.
+kon: გიორგი: რომელ ნახევარს? = Hangi yarısını?
+kon: დედა: რეკლამებს! = Reklamları!
+kon: გიორგი: ... სად არის ცოცხი? = ... Süpürge nerede?
+soz: დაალაგებ = toplayacaksın (düzenleyeceksin)
+soz: რეკლამა = reklam
+soz: ცოცხი = süpürge|foto/1f9f9
+[dene]
+sec|“Gelip gelmeyeceğini bilmiyorum.” hangisidir?|{არ ვიცი, მოვა თუ არა.}|{არ ვიცი, თუ მოვიდა.};{ვიცი, რომ არ მოვა.};{თუ არ ვიცი, მოვა.}|{... თუ არა} -ip -mediği
+sec|Giorgi odanın yarısını toplarsa ne görecek?|reklamları|filmin sonunu;hiçbir şeyi;bütün filmi|{რეკლამებს!}
+[test]
+esle|Koşulu sonucuyla eşleştir.|{თუ გცივა}={ჩაიცვი};{თუ დაგჭირდა}={დარეკე};{თუ დაალაგებ}={კინოში წავალთ};{თუ წვიმს}={ქოლგა წაიღე}||Eğer ...
+sirala|“Gerekirse gece bile ara beni.”|{თუ დაგჭირდა, ღამითაც დამირეკე.}|{რომ}|Biçim geçmiş, anlam gelecek
+sec|{ჩაი გინდა თუ ყავა?} sorusunda {თუ} ne demektir?|yoksa|eğer;çünkü;ki|Seçenek sorusu
+
+@ 2
+tablo: Öğüt merdiveni|Sertlik;Kalıp|çok sert;{ნუ წახვალ!}|sert;{არ უნდა წახვიდე.}|yumuşak;{სჯობს, არ წახვიდე.}|kibar;{გირჩევ, რომ არ წახვიდე.}|en kibar;{შენს ადგილას არ წავიდოდი.}
+anlat: Yeni bir basamak: {შენს ადგილას} (senin yerinde olsam). Ardından gelen biçim {-დი} ile biter: {წავიდოდი} giderdim, {დავისვენებდი} dinlenirdim, {ვიტყოდი} söylerdim. Şimdilik kalıp olarak öğren.
+yanlis: {სჯობს დაისვენებ.}|{სჯობს, დაისვენო.}|{სჯობს} istek biçimi ister: {-ო}
+yanlis: {ცოდნა სიმდიდრე სჯობს.}|{ცოდნა სიმდიდრეს სჯობს.}|Geçilen {-ს} alır.
+soz: შენს ადგილას = senin yerinde olsam
+soz: დავისვენებდი = dinlenirdim
+soz: ვიტყოდი = söylerdim
+soz: წავიდოდი = giderdim
+soz: ურჩია = ona öğütledi
+soz: ჭკუის სწავლება = akıl verme
+soz: საჭიროა = gereklidir
+orn: შენს ადგილას სიმართლეს ვიტყოდი. = Yerinde olsam gerçeği söylerdim.
+orn: შენს ადგილას ადრე დავიძინებდი. = Yerinde olsam erken yatardım.
+orn: ექიმმა ბაბუას სეირნობა ურჩია. = Doktor dedeme yürüyüş öğütledi.
+orn: გვიან სჯობს, ვიდრე არასდროს. = Geç olması hiç olmamasından iyidir.
+soz: დავიძინებდი = uyurdum, yatardım
+soz: არასდროს = hiçbir zaman
+anlat: Son örnek yaygın bir özdeyiştir: “Geç olsun da güç olmasın”ın akrabası. {ვიდრე} burada “-mektense, -den” anlamı taşır.
+[dene]
+sec|“Yerinde olsam gerçeği söylerdim.” hangisidir?|{შენს ადგილას სიმართლეს ვიტყოდი.}|{შენი ადგილი სიმართლეა.};{სიმართლე უნდა თქვა!};{შენ სიმართლეს იტყვი.}|{შენს ადგილას} + {-დი}
+sec|Hangisi en sert öğüttür?|{ნუ წახვალ!}|{სჯობს, არ წახვიდე.};{გირჩევ, რომ არ წახვიდე.};{შენს ადგილას არ წავიდოდი.}|Doğrudan yasak
+[test]
+sirala|“Yerinde olsam erken yatardım.”|{შენს ადგილას ადრე დავიძინებდი.}|{უნდა}|{-დი}: -rdım
+esle|Sorunu öğütle eşleştir.|{დავიღალე}={სჯობს, დაისვენო};{მცივა}={თბილად ჩაიცვი};{თავი მტკივა}={გირჩევ, წყალი დალიო};{დავაგვიანე}={ბოდიში მოიხადე}||Uygun öğüdü bul.
+sec|{გვიან სჯობს, ვიდრე არასდროს.} ne anlatır?|Geç kalmak hiç yapmamaktan iyidir.|Geç kalan hiç gelmesin.;Erken kalkan yol alır.;Geç yatmak iyidir.|{ვიდრე} -den
+
+@ 3
+tablo: Dört atasözü daha|Gürcüce;Türkçe kardeşi|{წვეთ-წვეთ ტბა დადგება};Damlaya damlaya göl olur|{ვინც ეძებს, ის პოულობს};Arayan bulur|{ერთი მერცხალი გაზაფხულს ვერ მოიყვანს};Bir çiçekle yaz gelmez|{ძალა ერთობაშია};Birlikten kuvvet doğar
+anlat: Atasözleri aynı düşünceyi başka resimle anlatır: Türkçede bir “çiçek”, Gürcücede bir “kırlangıç” yazı getiremez. Çevirirken resmi değil, düşünceyi taşı.
+anlat: Yüreğin deyimleri: Gürcücede duygular {გული} (yürek) ile söylenir: {გული მწყდება} üzülüyorum, {გულზე მომეშვა} yüreğim ferahladı, {გულღია} açık yürekli.
+yanlis: {ძალა ერთობა არის.}|{ძალა ერთობაშია.}|“Birliktedir”: {-ში + ა}
+soz: წვეთი = damla
+soz: მერცხალი = kırlangıç
+soz: ერთობა = birlik
+soz: პოულობს = buluyor
+soz: გული მწყდება = üzülüyorum
+soz: გულზე მომეშვა = yüreğim ferahladı
+soz: გულღია = açık yürekli
+soz: ყურადღება მიაქციე = dikkat et
+orn: გული მწყდება, რომ ვერ მოხვალ. = Gelemeyeceğine üzülüyorum.
+orn: როცა ბავშვი ვიპოვეთ, გულზე მომეშვა. = Çocuğu bulunca yüreğim ferahladı.
+orn: ყოველდღე ათ სიტყვას ვსწავლობ: წვეთ-წვეთ ტბა დადგება! = Her gün on sözcük öğreniyorum: Damlaya damlaya göl olur!
+orn: ანა გულღია ადამიანია. = Ana açık yürekli biri.
+[dene]
+sec|{ერთი მერცხალი გაზაფხულს ვერ მოიყვანს} Türkçede hangisine benzer?|Bir çiçekle yaz gelmez|Damlaya damlaya göl olur;Dilin kemiği yok;Arayan bulur|Tek belirti yetmez.
+sec|{გულზე მომეშვა} diyen ne hissediyor?|rahatlama|öfke;kıskançlık;açlık|Yüreği ferahlamış.
+[test]
+esle|Atasözünü kardeşiyle eşleştir.|{წვეთ-წვეთ ტბა დადგება}=damlaya damlaya göl olur;{ვინც ეძებს, ის პოულობს}=arayan bulur;{ძალა ერთობაშია}=birlikten kuvvet doğar;{ენას ძვალი არ აქვს}=dilin kemiği yok||Aynı düşünce, iki dil
+sirala|“Gelemeyeceğine üzülüyorum.”|{გული მწყდება, რომ ვერ მოხვალ.}|{მომეშვა}|{გული მწყდება} üzülüyorum
+sec|Her gün biraz birikim yapana ne dersin?|{წვეთ-წვეთ ტბა დადგება}|{ენას ძვალი არ აქვს};{კოვზი ნაცარში ჩაუვარდა};{სტუმარი ღვთისაა}|Azar azar çoğalır.
+
+@ 4
+tablo: İyi özür, kötü özür|İyi;Kötü|{ბოდიში, ვიჩქარე.};{ბოდიში, მაგრამ შენც ...}|{ჩემი ბრალია.};{ეს შენი ბრალია!}|{როგორ გამოვასწორო?};{კარგი, დაივიწყე.}
+anlat: İyi özrün üç parçası: 1) ne yaptığını söyle 2) suçu üstlen ({ჩემი ბრალია}) 3) düzeltmeyi öner ({როგორ გამოვასწორო?}). “Ama” sözcüğü özrü siler!
+yanlis: {ბოდიშს გიხდი, მაგრამ შენი ბრალია.}|{ბოდიშს გიხდი, ჩემი ბრალია.}|Özür, suçu geri vermez.
+soz: ბრალი = suç, kabahat
+soz: გამოვასწორო = düzelteyim
+soz: ბოდიშს გიხდი = senden özür dilerim
+soz: ვიჩქარე = acele ettim
+soz: შერიგდნენ = barıştılar
+soz: ეწყინა = gücendi, alındı
+soz: საყვედური = sitem
+orn: ჩემი ბრალია, უნდა მეკითხა. = Benim suçum, sormam gerekirdi.
+orn: ნატას ეწყინა, მაგრამ მალე შერიგდნენ. = Nata gücendi ama çabuk barıştılar.
+orn: ბოდიშს გიხდი, რომ დაგავიწყდი. = Seni unuttuğum için özür dilerim.
+orn: გამოსწორება ლაპარაკს სჯობს. = Düzeltmek konuşmaktan iyidir.
+kon: თორნიკე: ნატა, მე ვიჩქარე. ჩემი ბრალია. = Nata, ben acele ettim. Benim suçum.
+kon: ნატა: მერე? = Sonra?
+kon: თორნიკე: შენი ვარცხნილობა ... თავისებურია. = Saçın ... kendine özgü.
+kon: ნატა: „თავისებური“ კარგია თუ ცუდი? = “Kendine özgü” iyi mi kötü mü?
+kon: თორნიკე: ერთი წუთი, ბაბუას უნდა დავურეკო. = Bir dakika, dedemi aramam gerek.
+kon: ნატა: ჰა-ჰა! კარგი, გაპატიე. = Ha ha! Tamam, seni bağışladım.
+kon: თორნიკე: მართლა? როგორ გამოვასწორო? = Gerçekten mi? Nasıl düzelteyim?
+kon: ნატა: შენც იგივე ვარცხნილობა გაიკეთე! = Sen de aynı saçı yaptır!
+soz: თავისებური = kendine özgü
+soz: გაპატიე = seni bağışladım
+soz: იგივე = aynı
+[dene]
+sec|Nata özrü kabul ederken ne istiyor?|Tornikeʼnin de aynı saçı yaptırmasını|yeni bir şapka;dedeyi aramasını;çiçek|{შენც იგივე ვარცხნილობა გაიკეთე!}
+sec|Hangi sözcük özrü bozar?|{მაგრამ}|{ბოდიში};{ჩემი};{გმადლობ}|“Özür dilerim ama ...”
+[test]
+esle|Özrün parçasını kalıbıyla eşleştir.|ne yaptım={ვიჩქარე};suç kimin={ჩემი ბრალია};düzeltme={როგორ გამოვასწორო?};bağışlama={გაპატიე}||İyi bir özür
+sirala|“Nata gücendi ama barıştılar.”|{ნატას ეწყინა, მაგრამ შერიგდნენ.}|{ნატა}|{ეწყინა}: gücenen {-ს} alır.
+sec|{თავისებური} sözü neden tehlikeliydi?|İyi mi kötü mü belli değil.|Yasak bir sözcük.;Çok uzun.;Kimse bilmiyor.|Nata da bunu soruyor.
+
+@ 5
+tablo: Öykünün dönüm noktaları|An;Gela ne yaptı?|{დავალება};{არ გაზომა}|{შეცდომა};{სახელო მოკლე გამოვიდა}|{გადარჩენა};{„ახალი მოდაა!“}|{გაკვეთილი};{ახლა ასჯერ ზომავს}
+anlat: Öykü sürüyor! Kısa kol modası kışa dayanır mı? Bu bölümü okurken {ამიტომ} ve {რადგან} sözcüklerine dikkat et.
+oku: გავიდა ერთი თვე და მოვიდა ზამთარი. = Bir ay geçti ve kış geldi.
+oku: მთელ ქალაქს მოკლე სახელოები ეცვა, ამიტომ ყველას ხელები სციოდა. = Bütün kent kısa kollu giyiyordu, bu yüzden herkesin elleri üşüyordu.
+oku: მეფეც კანკალებდა, მაგრამ არავის ეუბნებოდა, რადგან „მოდა მოდაა“. = Kral da titriyordu ama kimseye söylemiyordu, çünkü “moda modadır”.
+oku: გელა მეფესთან მივიდა: „თქვენო უდიდებულესობავ, ახალი იდეა მაქვს.“ = Gela krala gitti: “Majesteleri, yeni bir fikrim var.”
+oku: მან ჩანთიდან გრძელი, თბილი ხელთათმანები ამოიღო. იდაყვამდე! = Çantasından uzun, sıcak eldivenler çıkardı. Dirseğe kadar!
+oku: „ეს რა არის?“ – „ზამთრის მოდა“, – უპასუხა გელამ. = “Bu nedir?” – Gela “Kış modası,” diye yanıtladı.
+oku: მოხუცმა მკერავმა ჩუმად გაიცინა: „ახლა ნამდვილი ოსტატი ხარ“. = Yaşlı terzi sessizce güldü: “Şimdi gerçek bir ustasın.”
+oku: „რატომ?“ – „რადგან შენი შეცდომა თვითონ გამოასწორე“. = “Neden?” – “Çünkü yanlışını kendin düzelttin.”
+soz: კანკალებდა = titriyordu
+soz: ხელთათმანი = eldiven|foto/1f9e4
+soz: იდაყვი = dirsek
+soz: ამოიღო = içinden çıkardı
+soz: იდეა = fikir
+soz: ოსტატი = usta
+soz: თვითონ = kendisi, kendin
+soz: გამოასწორე = düzelttin
+yanlis: {გელა ხელთათმანები ამოიღო.}|{გელამ ხელთათმანები ამოიღო.}|Bitmiş geçişli işte yapan {-მ} alır.
+orn: ხელთათმანები სად დავტოვე? = Eldivenlerimi nerede bıraktım?
+orn: ოსტატიც უშვებს შეცდომას, მაგრამ თვითონ ასწორებს. = Usta da yanlış yapar ama kendi düzeltir.
+[dene]
+sec|Gela üşüme sorununu nasıl çözdü?|uzun eldivenlerle|yeni paltoyla;ateşle;modayı yasaklayarak|{გრძელი, თბილი ხელთათმანები}
+sec|Kral üşüdüğünü neden söylemedi?|Modaya aykırı olurdu.|Dili tutulmuştu.;Üşümüyordu.;Gelaʼya kızmıştı.|{მოდა მოდაა}
+[test]
+sirala|“Herkesin elleri çok üşüyordu.”|{ყველას ხელები ძალიან სციოდა.}|{ყველა}|{სციოდა}: üşüyen {-ს} alır.
+sec|Yaşlı terziye göre usta kimdir?|yanlışını kendi düzelten|hiç yanlış yapmayan;krala yakın olan;en hızlı kesen|{შენი შეცდომა თვითონ გამოასწორე}
+esle|Nedeni sonuçla eşleştir.|{არ გაზომა}={სახელო მოკლე გამოვიდა};{მეფეს მოეწონა}={მოდა გახდა};{ზამთარი მოვიდა}={ხელები სციოდა};{შეცდომა გამოასწორა}={ოსტატი გახდა}||Öykünün zinciri
+
+@ 6
+tablo: Bilmece kurma kalıpları|Kalıp;Türkçe|{თვალი აქვს, მაგრამ ვერ ხედავს};gözü var ama görmez|{ფეხი აქვს, მაგრამ ვერ დადის};ayağı var ama yürümez|{კბილი აქვს, მაგრამ ვერ კბენს};dişi var ama ısırmaz
+anlat: Tablodaki kalıbın adı “yalancı eksiklik”tir: Canlılara ait bir organı nesneye verir, sonra işini elinden alırsın. İğnenin “gözü”, masanın “ayağı”, tarağın “dişi” vardır.
+anlat: Yanıtları buldun mu? Sırasıyla iğne, masa, tarak. Şimdi üç yeni bilmece:
+oku: ასი წიგნი აქვს და არცერთი წაუკითხავს. რა არის? = Yüz kitabı var ama hiçbirini okumamış. Nedir? (Raf)
+oku: როცა მშრალია, დაკეცილია, როცა სველია, გაშლილი. რა არის? = Kuruyken katlıdır, ıslakken açık. Nedir? (Şemsiye)
+oku: ყოველდღე დადის და ადგილიდან არ იძვრის. რა არის? = Her gün yürür ama yerinden kımıldamaz. Nedir? (Saat)
+yanlis: {თვალი აქვს, მაგრამ არ ხედავს.} (göremez)|{თვალი აქვს, მაგრამ ვერ ხედავს.}|Gücü yetmez: {ვერ}
+soz: ნემსი = iğne
+soz: სავარცხელი = tarak
+soz: კბილი = diş|foto/1f9b7
+soz: დაკეცილი = katlı, katlanmış
+soz: გაშლილი = açılmış
+soz: მშრალი = kuru
+soz: იძვრის = kımıldıyor
+soz: არცერთი = hiçbiri
+orn: გამოიცანი, რა მიჭირავს ხელში! = Bil bakalım elimde ne tutuyorum!
+orn: ეს გამოცანა ვერ გამოვიცანი. = Bu bilmeceyi bilemedim.
+orn: ნემსს თვალი აქვს, მაგრამ ვერ ხედავს. = İğnenin gözü var ama görmez.
+orn: დავნებდი! პასუხი მითხარი. = Pes ettim! Yanıtı söyle.
+soz: გამოიცანი! = bil bakalım!
+soz: დავნებდი = pes ettim
+soz: მითხარი = bana söyle
+kon: ბაბუა: გამოიცანი: დილით სავსეა, ღამით ცარიელი. = Bil bakalım: Sabah dolu, gece boş.
+kon: ნატა: სკოლა! = Okul!
+kon: ბაბუა: კარგი პასუხია, მაგრამ არა. = Güzel yanıt ama değil.
+kon: ნატა: ფეხსაცმელი! = Ayakkabı!
+kon: ბაბუა: ესეც კარგია! არა. = Bu da güzel! Değil.
+kon: ნატა: დავნებდი. რა არის? = Pes ettim. Nedir?
+kon: ბაბუა: ნამცხვრების ყუთი. ვიღაც ჭამს ... = Kurabiye kutusu. Biri yiyor ...
+kon: ნატა: ეს გამოცანა არ არის, ეს გამოძიებაა! = Bu bilmece değil, bu soruşturma!
+soz: სავსე = dolu
+soz: ნამცხვარი = kurabiye, kek
+[dene]
+sec|“Dişi var ama ısırmaz.” Nedir?|{სავარცხელი}|{ნემსი};{მაგიდა};{საათი}|Tarak
+sec|“Her gün yürür, yerinden kımıldamaz.” Nedir?|{საათი}|{ძაღლი};{მატარებელი};{კარი}|Saat
+[test]
+esle|Bilmeceyi yanıtla eşleştir.|{თვალი აქვს, ვერ ხედავს}={ნემსი};{ფეხი აქვს, ვერ დადის}={მაგიდა};{სველია – გაშლილია}={ქოლგა};{ასი წიგნი აქვს}={თარო}||Bilmece çözücü
+sirala|“İğnenin gözü var ama göremez.”|{ნემსს თვალი აქვს, მაგრამ ვერ ხედავს.}|{ნემსი}|Sahip {-ს} alır.
+sec|{დავნებდი!} ne zaman söylenir?|yanıtı bulamayınca|yanıtı bulunca;bilmece sorarken;kazanınca|Pes ettim!
+
+@ 7|Konuşma|Öğüt köşesi
+anlat: Radyoda “Öğüt Köşesi” programı. Dinleyiciler arıyor, bilge Medea yanıtlıyor. Kimin derdi ne, hangi atasözü ona uyuyor?
+kon: მედეა: გისმენთ! ვინ გვირეკავს? = Dinliyorum! Bizi kim arıyor?
+kon: ლადო: მე ლადო ვარ. სამი დღეა, ახალ ველოსიპედს ვირჩევ და ვერ ავირჩიე. = Ben Lado. Üç gündür yeni bisiklet seçiyorum, seçemedim.
+kon: მედეა: ასჯერ გაზომე, ერთხელ გაჭერი! მაგრამ ას მეერთედ უკვე გაჭერი, ლადო! = Yüz kez ölç, bir kez kes! Ama yüz birincide artık kes, Lado!
+kon: ქეთი: გამარჯობა, მე ქეთი ვარ. ჩემს დას საიდუმლო ვუთხარი და ახლა მთელმა კლასმა იცის. = Merhaba, ben Keti. Kız kardeşime bir sır söyledim, şimdi bütün sınıf biliyor.
+kon: მედეა: ენას ძვალი არ აქვს! შენს ადგილას მას ვეტყოდი, რა იგრძენი. = Dilin kemiği yok! Yerinde olsam ona ne hissettiğini söylerdim.
+kon: გოჩა: მე გოჩა ვარ. ათი წელია, მეზობელს არ ველაპარაკები. = Ben Goça. On yıldır komşumla konuşmuyorum.
+kon: მედეა: რატომ? = Neden?
+kon: გოჩა: აღარ მახსოვს. = Artık hatırlamıyorum.
+kon: მედეა: მაშინ, გოჩა, დღეს ტორტი გამოაცხვეთ. გვიან სჯობს, ვიდრე არასდროს! = Öyleyse Goça, bugün bir pasta yapın. Geç olması hiç olmamasından iyidir!
+soz: ვირჩევ = seçiyorum
+soz: ავირჩიე = seçtim
+soz: საიდუმლო = sır
+soz: ვეტყოდი = ona söylerdim
+soz: ველაპარაკები = onunla konuşuyorum
+soz: აღარ მახსოვს = artık hatırlamıyorum
+soz: გამოაცხვეთ = pişirin (fırında)
+tablo: Öğüt konuşmasının akışı|Adım;Kalıp|dinle;{გისმენთ!}|sor;{რატომ? / როდიდან?}|anla;{მესმის, ეს ძნელია.}|öner;{შენს ადგილას ...}|özetle;atasözü
+yanlis: {მე მეზობელი არ ველაპარაკები.}|{მე მეზობელს არ ველაპარაკები.}|Konuşulan kişi {-ს} alır.
+orn: მესმის, ეს ადვილი არ არის. = Anlıyorum, bu kolay değil.
+orn: საიდუმლო მხოლოდ ბალიშს უთხარი! = Sırrını yalnız yastığına söyle!
+anlat: Konuşma görevi: İki kişi: biri arayan, öteki Medea. Bir dert uydur (küçük ve komik olabilir). Medea önce iki soru sorsun, sonra öğüt versin ve bir atasözüyle bitirsin.
+[dene]
+sec|Goçaʼnın durumu neden komik?|Küslüğün nedenini unutmuş.|Komşusu yokmuş.;Pasta sevmiyormuş.;Radyosu bozukmuş.|{აღარ მახსოვს}
+sec|Medea Ladoʼya ne diyor?|Artık karar ver.|Hiç bisiklet alma.;Üç gün daha bekle.;Bana sor.|{ას მეერთედ უკვე გაჭერი}
+dinle|{საიდუმლო მხოლოდ ბალიშს უთხარი!}|Sırrını yalnız yastığına söyle!|Sırrını herkese anlat!;Yastığın altına bak!;Bu bir sır değil!|{საიდუმლო} sır
+sirala|“Komşumla artık konuşmuyorum.”|{მე მეზობელს აღარ ველაპარაკები.}|{მეზობელი}|{ველაპარაკები}: konuşulan {-ს} alır.
+yaz|“Sır” sözcüğünü Gürcüce yaz.|{საიდუმლო}||{სა-ი-დუმ-ლო}
+[test]
+sec|Ketiʼye hangi atasözü uydu?|{ენას ძვალი არ აქვს}|{ძალა ერთობაშია};{წვეთ-წვეთ ტბა დადგება};{სტუმარი ღვთისაა}|Sır yayıldı.
+esle|Arayanı derdiyle eşleştir.|{ლადო}=karar verememek;{ქეთი}=yayılan sır;{გოჩა}=eski küslük;{მედეა}=öğüt veren||Öğüt köşesi
+dinle|{აღარ მახსოვს.}|Artık hatırlamıyorum.|Hep hatırlarım.;Hatırladın mı?;Unutma!|{აღარ} artık değil
+sirala|“Anlıyorum, bu kolay değil.”|{მესმის, ეს ადვილი არ არის.}|{ძნელი}|{ადვილი} kolay
+yaz|“Öğüt” sözcüğünü Gürcüce yaz.|{რჩევა}||{რჩე-ვა}
+sec|Öğüt vermeden önce ne yapmalı?|dinlemeli ve sormalı|hemen atasözü söylemeli;gülmeli;konuyu değiştirmeli|{გისმენთ! ... რატომ?}
+sec|{ათი წელია, ...} kalıbı ne anlatır?|on yıldır|on yıl önce;on yıl sonra;on yaşında|Hâlâ süren bir iş
+sec|Boşluğa ne gelir? {შენს ___ სიმართლეს ვიტყოდი.}|{ადგილას}|{გარდა};{შორის};{გარეშე}|Senin yerinde
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özeti oku. Sonra bugün başına gelen bir olaya uygun bir atasözü bul.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Koşul;{თუ მოხვალ, ...}|-ip -mediği;{მოვა თუ არა}|Yoksa;{იჩქარე, თუ არა ...}|Öğüt;{სჯობს, დაისვენო}|Yerinde olsam;{შენს ადგილას ...}|Özür;{ჩემი ბრალია}|Ne kadar ... o kadar;{რაც უფრო ..., მით უფრო ...}
+anlat: Atasözü çevirmenin üç yolu: 1) kardeşini bul (“Damlaya damlaya göl olur”) 2) yoksa resmini koru, anlamını açıkla (“Bir kırlangıç bahar getirmez”) 3) ikisi de olmuyorsa düşünceyi düz söyle. Çevirmenin en keyifli bulmacası!
+yanlis: {კოვზი ნაცარში ჩაუვარდა} = kaşığını düşürdü|{კოვზი ნაცარში ჩაუვარდა} = planı suya düştü|Deyim bütünüyle çevrilir.
+orn: ანდაზა ხალხის პატარა წიგნია. = Atasözü halkın küçük kitabıdır.
+orn: რაც უფრო მეტს ვკითხულობ, მით უფრო მეტი მინდა ვიცოდე. = Ne kadar çok okursam o kadar çok bilmek istiyorum.
+orn: ამ იდიომს თურქულად ვერ ვთარგმნი. = Bu deyimi Türkçeye çeviremiyorum.
+soz: ვიცოდე = bileyim
+soz: ვთარგმნი = çeviriyorum
+kultur: Gürcücenin ilk büyük açıklamalı sözlüğünü Sulhan-Saba Orbeliani hazırladı. Adı {სიტყვის კონა}, yani “Söz Demeti”dir: Sözcükleri çiçek gibi toplayıp bağlamış! Bu sözlük bugün de araştırmacıların başvuru kaynağıdır.
+soz: კონა = demet
+oku: სიტყვების გამყიდველი = Sözcük satıcısı
+oku: ბაზარში ერთი უცნაური კაცი იჯდა. წინ პატარა ყუთები ედო. = Pazarda tuhaf bir adam otururdu. Önünde küçük kutular dururdu.
+oku: „რას ყიდით?“ – ჰკითხა ერთმა ვაჭარმა. „სიტყვებს“, – უპასუხა მან. = Bir tüccar “Ne satıyorsunuz?” diye sordu. “Sözcük,” diye yanıtladı.
+oku: ვაჭარმა გაიცინა, მაგრამ ერთი ყუთი იყიდა. შიგნით ეწერა: „ბოდიში“. = Tüccar güldü ama bir kutu aldı. İçinde “Özür dilerim” yazıyordu.
+oku: „ეს რად მინდა?“ – თქვა და ჯიბეში ჩაიდო. = “Bu ne işime yarar?” deyip cebine koydu.
+oku: საღამოს ძმასთან იჩხუბა. გაბრაზებულმა ხელი ჯიბეში ჩაიყო და ქაღალდი იპოვა. = Akşam kardeşiyle kavga etti. Öfkeyle elini cebine soktu ve kâğıdı buldu.
+oku: დიდხანს უყურებდა. მერე ხმამაღლა წაიკითხა. = Uzun uzun baktı. Sonra yüksek sesle okudu.
+oku: მეორე დღეს ის ისევ ბაზარში მივიდა: „კიდევ ათი ყუთი მომეცით!“ = Ertesi gün yine pazara gitti: “On kutu daha verin bana!”
+oku: „აღარ მაქვს“, – გაიღიმა კაცმა. – „მაგრამ ის ერთი არასოდეს თავდება“. = Adam gülümsedi: “Kalmadı. Ama o bir tanesi hiç bitmez.”
+soz: ვაჭარი = tüccar
+soz: ყუთი = kutu|foto/1f4e6
+soz: ეწერა = yazılıydı
+soz: იჩხუბა = kavga etti
+soz: ქაღალდი = kâğıt
+soz: გაბრაზებული = öfkeli
+soz: რად მინდა? = neyime gerek?
+anlat: Yazma görevi: Sen de bir sözcük kutusu aç! Kutuda hangi sözcük var? Onu alan kişinin gününü anlatan altı tümcelik bir öykü yaz. Bir atasözüyle bitir.
+[dene]
+sec|Kutudan hangi sözcük çıktı?|{ბოდიში}|{გმადლობთ};{გამარჯობა};{ხვალ}|Özür dilerim
+sec|Hiç bitmeyen şey neydi?|özür sözü|kutular;para;pazar|Söz kullanıldıkça azalmaz.
+sirala|“Ne kadar çok okursam o kadar çok öğrenirim.”|{რაც უფრო მეტს ვკითხულობ, მით უფრო მეტს ვსწავლობ.}|{თუ}|{რაც უფრო ..., მით უფრო ...}
+yaz|“Usta” sözcüğünü Gürcüce yaz.|{ოსტატი}||{ოს-ტა-ტი}
+dinle|{რას ყიდით?}|Ne satıyorsunuz?|Ne alıyorsunuz?;Kaç para?;Nereye gidiyorsunuz?|{ყიდით} satıyorsunuz
+[test]
+sec|Tüccar neden on kutu daha istedi?|Sözün işe yaradığını gördü.|Kâğıdı kaybetti.;Kardeşine satacaktı.;Kutuları sevdi.|Kardeşiyle barıştı.
+sirala|“Akşam kardeşiyle kavga etti.”|{საღამოს ძმასთან იჩხუბა.}|{ძმას}|{-სთან} ile
+dinle|{ის ერთი არასოდეს თავდება.}|O bir tanesi hiç bitmez.|O bir daha gelmez.;Bir tane bile yok.;Hepsi bitti.|{თავდება} bitiyor
+sec|“Söz Demeti” nedir?|Orbelianiʼnin sözlüğü|bir şiir;bir çiçekçi;bir masal|{სიტყვის კონა}
+yaz|“Kutu” sözcüğünü Gürcüce yaz.|{ყუთი}||{ყუ-თი}
+sec|Deyim çevirirken en önemlisi nedir?|anlamı taşımak|sözcük sayısı;kafiye;sözcük sırası|Resim değişebilir.
+esle|İki yarıyı birleştir.|{წვეთ-წვეთ}={ტბა დადგება};{ენას}={ძვალი არ აქვს};{ასჯერ გაზომე,}={ერთხელ გაჭერი};{ვინც ეძებს,}={ის პოულობს}||Dört atasözü
+sec|Boşluğa ne gelir? {არ ვიცი, მოვა ___ არა.}|{თუ}|{რომ};{და};{ან}|{თუ არა}
+
+@@
+sec|Boşluğa ne gelir? {შენს ადგილას ადრე ___.}|{დავიძინებდი}|{დავიძინო};{დავიძინე};{დავიძინებ}|“-rdım”: {-დი}
+dinle|{ჩემი ბრალია.}|Benim suçum.|Senin suçun.;Suç değil.;Kimin suçu?|{ბრალი} suç
+sirala|“Gelip gelmeyeceğini bilmiyorum.”|{არ ვიცი, მოვა თუ არა.}|{რომ}|{თუ არა}
+sec|{წვეთ-წვეთ ტბა დადგება} ne öğütler?|azar azar biriktirmeyi|göle gitmeyi;susmayı;acele etmeyi|Damlaya damlaya göl olur.
+yaz|“Eldiven” sözcüğünü Gürcüce yaz.|{ხელთათმანი}||{ხელ-თათ-მა-ნი}

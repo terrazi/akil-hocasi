@@ -1,0 +1,274 @@
+@ 1
+tablo: “Bulunmak”ın altı kişisi|Kişi;Biçim|ben;{ვყოფილვარ}|sen;{ყოფილხარ}|o;{ყოფილა}|biz;{ვყოფილვართ}|siz;{ყოფილხართ}|onlar;{ყოფილან}
+tablo: Hayatında hiç ...?|Soru;Yanıt|{გიცურავია?};{კი, მიცურავია.}|{გიმღერია?};{კი, მიმღერია.}|{გისწავლია?};{კი, მისწავლია.}|{დაკარგულხარ?};{არა, არ დავკარგულვარ.}
+anlat: Neden Türkçede “gördüm” ile “görmüşlüğüm var” ayrı duruyor? Çünkü biri olayı, öteki deneyimi anlatır. {ვნახე} bir güne aittir, {მინახავს} sana aittir: artık yaşamının bir parçasıdır.
+yanlis: {შენ თბილისში გყოფილხარ?}|{შენ თბილისში ყოფილხარ?}|Geçişsiz: {გ-} gelmez, kişi sondadır: {-ხარ}
+yanlis: {მე მინახე ზღვა.}|{მე მინახავს ზღვა.}|{ვნახე} ya da {მინახავს}; ikisi karışmaz.
+soz: მიცურავია = yüzmüşlüğüm var
+soz: მიმღერია = şarkı söylemişliğim var
+soz: მისწავლია = öğrenmişliğim var
+soz: გამისინჯავს = tatmışlığım var
+soz: დავკარგულვარ = kaybolmuşluğum var
+soz: გამოცდილება = deneyim
+soz: ცხოვრებაში = hayatta, yaşamda
+orn: ცხოვრებაში ერთხელ დავკარგულვარ, ისიც საკუთარ ქუჩაზე! = Hayatımda bir kez kayboldum, o da kendi sokağımda!
+orn: თხის რძე გაგისინჯავს? = Hiç keçi sütü tattın mı?
+orn: ჩვენ ამ მუზეუმში ორჯერ ვყოფილვართ. = Biz bu müzede iki kez bulunduk.
+orn: სცენაზე არასოდეს მიმღერია. = Sahnede hiç şarkı söylemedim.
+soz: საკუთარი = kendi
+soz: თხა = keçi|foto/1f410
+[dene]
+sec|“Biz bulunduk (hayatımızda).” hangisidir?|{ვყოფილვართ}|{ყოფილხართ};{ყოფილან};{ვყოფილვარ}|{ვ- ... -ვართ} biz
+sec|{გაგისინჯავს?} ne sorar?|Hiç tattın mı?|Hiç gördün mü?;Tadacak mısın?;Tadı nasıl?|{გასინჯვა} tatmak
+[test]
+esle|Kişiyi biçimle eşleştir.|ben={ვყოფილვარ};sen={ყოფილხარ};biz={ვყოფილვართ};onlar={ყოფილან}||“Bulunmak”
+sirala|“Sahnede hiç şarkı söylemedim.”|{სცენაზე მე არასოდეს მიმღერია.}|{ვიმღერე}|Deneyim: {მიმღერია}
+sec|Hangisi deneyim anlatır?|{ზღვაში მიცურავია.}|{გუშინ ვიცურავე.};{ხვალ ვიცურავებ.};{ახლა ვცურავ.}|Ne zaman olduğu önemli değil.
+
+@ 2
+tablo: Hangi sözcük hangi zamanı çağırır?|Deneyim dizisi;Düz geçmiş|{უკვე};{გუშინ}|{ჯერ არ};{შარშან}|{არასოდეს};{ორი დღის წინ}|{ერთხელ მაინც};{ზაფხულში}
+tablo: Ne kadar sık?|Kez;Gürcüce|0;{არასოდეს}|1;{ერთხელ}|2;{ორჯერ}|birkaç;{რამდენჯერმე}|çok;{ბევრჯერ}
+anlat: {ჯერ} sözcüğünün iki yüzü var: {ჯერ არ} “henüz değil”, tek başına {ჯერ} ise “önce, ilkin”: {ჯერ ვჭამოთ, მერე ვითამაშოთ.} (Önce yiyelim, sonra oynayalım.)
+yanlis: {შარშან ბათუმში ვყოფილვარ.}|{შარშან ბათუმში ვიყავი.}|{შარშან} varsa düz geçmiş
+yanlis: {უკვე არ მიჭამია.} (henüz)|{ჯერ არ მიჭამია.}|“Henüz değil”: {ჯერ არ}
+soz: რამდენჯერმე = birkaç kez
+soz: ერთხელ მაინც = en az bir kez
+soz: მაინც = yine de; en azından
+soz: ორი დღის წინ = iki gün önce
+soz: ჩანაწერი = kayıt, not
+soz: სია = liste
+soz: ოცნება = düş, hayal
+orn: ცხოვრებაში ერთხელ მაინც მინდა ჩრდილოეთის ციალი ვნახო. = Hayatımda en az bir kez kuzey ışıklarını görmek istiyorum.
+orn: ეს წიგნი რამდენჯერმე წამიკითხავს. = Bu kitabı birkaç kez okudum.
+orn: ორი დღის წინ პირველად ვნახე ვეშაპი. = İki gün önce ilk kez balina gördüm.
+orn: ჯერ არ გადამიწყვეტია. = Henüz karar vermedim.
+soz: ჩრდილოეთის ციალი = kuzey ışıkları
+soz: გადამიწყვეტია = karar vermişliğim var, karar verdim
+kon: ნინო: ჩემს ოცნებების სიაში ათი რამეა. = Düşler listemde on şey var.
+kon: დათო: და რამდენი გაგიკეთებია? = Kaçını yaptın?
+kon: ნინო: უკვე სამი! აქლემზე ვმჯდარვარ, მთაში მიმღერია და ზღვაში ღამით მიცურავია. = Üçünü yaptım bile! Deveye bindim, dağda şarkı söyledim, denizde gece yüzdüm.
+kon: დათო: ვაა! ჩემს სიაში მხოლოდ ერთია. = Vay! Benim listemde yalnız bir şey var.
+kon: ნინო: რა? = Ne?
+kon: დათო: ერთხელ მაინც მშვიდად დავიძინო, სანამ შენ მანქანას მართავ! = Sen araba sürerken en az bir kez rahatça uyumak!
+soz: აქლემი = deve
+soz: ვმჯდარვარ = oturmuşluğum, binmişliğim var
+soz: მართავ = (araba) sürüyorsun; yönetiyorsun
+soz: მშვიდად = rahatça, sakince
+[dene]
+sec|Datoʼnun listesindeki tek şey ne?|arabada rahatça uyumak|deveye binmek;dağa çıkmak;gece yüzmek|{ერთხელ მაინც მშვიდად დავიძინო}
+sec|Boşluğa ne gelir? {ორი დღის წინ ის ___.}|{ვნახე}|{მინახავს};{ვნახავ};{გინახავს}|{... წინ} düz geçmiş ister.
+[test]
+esle|Sözcüğü zamanıyla eşleştir.|{გუშინ}={ვნახე};{არასოდეს}={მინახავს};{ხვალ}={ვნახავ};{ახლა}={ვხედავ}||Zamanı sözcük seçer.
+sirala|“Bu kitabı birkaç kez okudum.”|{ეს წიგნი რამდენჯერმე წამიკითხავს.}|{წავიკითხე}|Deneyim, zaman yok
+sec|{ერთხელ მაინც} ne demektir?|en az bir kez|yalnız bir kez;bir daha asla;ilk kez|{მაინც} en azından
+
+@ 3
+tablo: Gezginin çantası|Gürcüce;Ne işe yarar?|{რუკა};{გზას გვაჩვენებს}|{ფანარი};{ღამით გვინათებს}|{თოკი};{კლდეზე გვეხმარება}|{კომპასი};{ჩრდილოეთს გვიჩვენებს}|{ჩანთა};{ყველაფერს იტევს}
+anlat: Yön sözcükleri: {ჩრდილოეთი} kuzey, {სამხრეთი} güney, {აღმოსავლეთი} doğu, {დასავლეთი} batı. İçlerine bak: {ჩრდილი} gölge (kuzeyde gölge çoktur), {აღმო-} yukarı çıkan (güneş), {და-} aşağı inen!
+yanlis: {ჩვენ სვლა ვაკეთეთ მთაში.}|{ჩვენ მთაში ვიარეთ.}|“Yürüdük”: tek fiil yeter.
+soz: რუკა = harita|foto/1f5fa
+soz: ფანარი = fener|foto/1f526
+soz: თოკი = ip, halat
+soz: კომპასი = pusula|foto/1f9ed
+soz: ჩრდილოეთი = kuzey
+soz: სამხრეთი = güney
+soz: აღმოსავლეთი = doğu
+soz: დასავლეთი = batı
+orn: მზე აღმოსავლეთით ამოდის და დასავლეთით ჩადის. = Güneş doğudan doğar, batıdan batar.
+orn: კომპასის გარეშე ტყეში ნუ შეხვალ! = Pusulasız ormana girme!
+orn: ფანარი ზურგჩანთაში ჩავდე. = Feneri sırt çantasına koydum.
+orn: ამ ბილიკით ტბამდე ორი საათია. = Bu patikadan göle iki saat.
+soz: გარეშე = -siz, olmadan
+soz: ჩავდე = içine koydum
+[dene]
+resim|foto/1f9ed|{კომპასი}|{ფანარი};{რუკა};{თოკი}|Pusula
+sec|Güneş nereden doğar?|{აღმოსავლეთით}|{დასავლეთით};{ჩრდილოეთით};{ქვემოთ}|{აღმო-} yukarı çıkan
+[test]
+esle|Yönü anlamıyla eşleştir.|{ჩრდილოეთი}=kuzey;{სამხრეთი}=güney;{აღმოსავლეთი}=doğu;{დასავლეთი}=batı||Dört yön
+sirala|“Pusulasız ormana girme!”|{კომპასის გარეშე ტყეში ნუ შეხვალ!}|{კომპასი}|{-ის გარეშე} -siz
+sec|Gece yürürken ne gerekir?|{ფანარი}|{ქოლგა};{წიგნი};{სათვალე}|Fener
+
+@ 4
+tablo: Sohbeti derinleştiren sorular|Amaç;Soru|deneyim;{გინახავს?}|yer;{სად ნახე?}|zaman;{როდის იყო?}|duygu;{რა იგრძენი?}|yineleme;{კიდევ გინდა?}
+anlat: Kuşku duyduğunu kibarca göstermenin yolları: {მართლა?} (gerçekten mi?), {ნუთუ?!} (olur mu öyle şey?!), {არ მჯერა!} (inanmıyorum!). Sesin gülümserse kimse alınmaz.
+yanlis: {სად გინახავს ვეშაპი გუშინ?}|{სად ნახე ვეშაპი გუშინ?}|{გუშინ} varsa düz geçmiş
+soz: იგრძენი = hissettin
+soz: ნუთუ = olur mu ki, gerçekten mi
+soz: არ მჯერა = inanmıyorum
+soz: გაზვიადება = abartı
+soz: სინამდვილეში = gerçekte
+soz: მოიგონა = uydurdu; anımsadı
+soz: ტრაბახი = övünme, böbürlenme
+orn: რა იგრძენი, როცა მწვერვალზე ახვედი? = Doruğa çıkınca ne hissettin?
+orn: სინამდვილეში ის ზღვაზე არასოდეს ყოფილა. = Gerçekte o hiç denizde bulunmamış.
+orn: ნუთუ ეს შენ დახატე?! = Bunu gerçekten sen mi çizdin?!
+orn: ლევანს ტრაბახი უყვარს, მაგრამ კეთილია. = Levan övünmeyi sever ama iyi yüreklidir.
+kon: ანა: ლევან, სპილოზე ვმჯდარვარო, თქვი? = Levan, file bindim mi dedin?
+kon: ლევანი: კი! ინდოეთში! = Evet! Hindistanʼda!
+kon: ანა: როდის იყავი ინდოეთში? = Ne zaman Hindistanʼdaydın?
+kon: ლევანი: ... სანამ პარკი დაიკეტებოდა. = ... Park kapanmadan önce.
+kon: ანა: პარკი?! = Park mı?!
+kon: ლევანი: კარუსელს „ინდოეთი“ ერქვა. სპილო კი ხის იყო. = Atlıkarıncanın adı “Hindistan”dı. Fil de tahtadandı.
+kon: ანა: და რა იგრძენი? = Peki ne hissettin?
+kon: ლევანი: ნამდვილი თავგადასავალი! თავბრუ დამეხვა. = Gerçek bir serüven! Başım döndü.
+soz: სპილო = fil|foto/1f418
+soz: კარუსელი = atlıkarınca
+soz: თავბრუ დამეხვა = başım döndü
+soz: ერქვა = adı ... idi
+[dene]
+sec|Levanʼın bindiği fil neydi?|atlıkarıncadaki tahta fil|gerçek bir fil;bir film;bir oyuncak|{სპილო კი ხის იყო}
+sec|Kuşkunu hangi sözle gösterirsin?|{ნუთუ?!}|{გმადლობთ!};{კარგად იყავი!};{გემრიელად!}|Olur mu öyle şey?!
+[test]
+esle|Soruyu amacıyla eşleştir.|{გინახავს?}=deneyim;{სად ნახე?}=yer;{როდის იყო?}=zaman;{რა იგრძენი?}=duygu||Sohbeti derinleştir.
+sirala|“Gerçekte hiç denizde bulunmamış.”|{სინამდვილეში ზღვაზე არასოდეს ყოფილა.}|{ნუთუ}|{სინამდვილეში} gerçekte
+dinle|{თავბრუ დამეხვა!}|Başım döndü!|Başımı çarptım!;Başladım!;Geri döndüm!|{თავი} baş
+
+@ 5
+tablo: Günlük mü, mektup mu?|Özellik;Günlük;Mektup|kime?;kendine;başkasına|başı;{პირველი დღე};{გამარჯობა!}|tümce;kısa;uzun|sonu;olmayabilir;{გკოცნი!}
+anlat: Bir betimleme numarası: Sayı ver! “Çok yüksek” yerine {ხუთსართულიან სახლზე მაღალი} (beş katlı evden yüksek). Sayı, okurun gözünün önüne resim koyar.
+anlat: Günlük sürüyor. Yol açılınca neler oldu?
+oku: მეოთხე დღე. დილით მთელმა სოფელმა ნიჩბები აიღო და გზის გაწმენდა დაიწყო. = Dördüncü gün. Sabah bütün köy kürekleri alıp yolu temizlemeye başladı.
+oku: ჩვენც დავეხმარეთ. ასეთი ცივი ხელები არასოდეს მქონია! = Biz de yardım ettik. Ellerim hiç bu kadar üşümemişti!
+oku: შუადღისას დიასახლისმა ყველას ცხელი სუპი მოგვიტანა. = Öğleyin ev sahibesi hepimize sıcak çorba getirdi.
+oku: მეხუთე დღე. გზა გაიხსნა. მძღოლმა მანქანა მოიყვანა, დათო კი გაქრა. = Beşinci gün. Yol açıldı. Sürücü arabayı getirdi, Dato ise ortadan kayboldu.
+oku: ერთი საათი ვეძებდით. ბოლოს კოშკში ვიპოვეთ, მეოთხე სართულზე. = Bir saat aradık. Sonunda onu kulede, dördüncü katta bulduk.
+oku: „აქედან ისეთი ლამაზი ხედია!“ – თქვა მან. – „აქ დავრჩები.“ = “Buradan manzara öyle güzel ki!” dedi. “Burada kalacağım.”
+oku: დიასახლისმა გაიცინა: „კოშკი ძველად სწორედ ამისთვის ააშენეს: შეშინებულებისთვის!“ = Ev sahibesi güldü: “Kuleyi eskiden tam da bunun için yapmışlar: korkanlar için!”
+oku: დათომ ისევ დახუჭა თვალები და მანქანაში ჩაჯდა. = Dato yine gözlerini kapayıp arabaya bindi.
+soz: გაწმენდა = temizleme
+soz: მოგვიტანა = bize getirdi
+soz: გაიხსნა = açıldı
+soz: გაქრა = ortadan kayboldu
+soz: კოშკი = kule
+soz: სართული = kat
+soz: ხედი = manzara
+soz: შეშინებული = korkmuş
+yanlis: {დათომ გაქრა.}|{დათო გაქრა.}|Geçişsiz fiilde yapan ek almaz.
+orn: მთიდან ხედი შესანიშნავია. = Dağdan manzara harika.
+orn: კოშკი ოცი მეტრი სიმაღლისაა. = Kule yirmi metre yüksekliğinde.
+[dene]
+sec|Dato nerede bulundu?|kulenin dördüncü katında|arabada;ormanda;mutfakta|{კოშკში ვიპოვეთ, მეოთხე სართულზე}
+sec|Ev sahibesinin şakası ne?|Kuleler korkanlar için yapılmıştır.|Dato kuleyi satın almalı.;Kule yıkılacak.;Kule çok sıcak.|{შეშინებულებისთვის!}
+[test]
+sirala|“Biz de yolu temizlemeye yardım ettik.”|{ჩვენც გზის გაწმენდაში დავეხმარეთ.}|{გზა}|“Yolun temizlenmesi”: {გზის გაწმენდა}
+sec|Dato neden “Burada kalacağım” dedi? (çıkarım)|Arabaya binmek istemiyordu.|Manzarayı ilk kez gördü.;Kulede yemek vardı.;Köye taşınacaktı.|Uçurumlu yoldan korkuyor.
+dinle|{აქედან ისეთი ლამაზი ხედია!}|Buradan manzara öyle güzel ki!|Buradan yol çok uzun!;Burada güzel bir ev var!;Buradan bir şey görünmüyor!|{ხედი} manzara
+
+@ 6
+tablo: Kendi başına dil öğrenmek|Adım;Gürcüce|her gün biraz;{ყოველდღე ცოტა}|yüksek sesle;{ხმამაღლა}|defterle;{რვეულით}|sevdiğin konuyla;{საყვარელი თემით}|hatadan korkmadan;{შეცდომის შიშის გარეშე}
+anlat: Yılları okumak: Gürcücede sayı yirmişerlidir! 87: {ოთხმოცდაშვიდი} = {ოთხ-მოც-და-შვიდი}, yani “dört yirmi ve yedi”. 94: {ოთხმოცდათოთხმეტი}, “dört yirmi ve on dört”.
+yanlis: {მან წიგნს თარგმნა.}|{მან წიგნი თარგმნა.}|Bitmiş geçmişte nesne ek almaz.
+soz: მთარგმნელი = çevirmen
+soz: თარგმანი = çeviri
+soz: თემა = konu
+soz: გამოსცა = yayımladı
+soz: წვლილი = katkı
+soz: მოთმინება = sabır
+soz: შეცდომა = hata
+orn: კარგი მთარგმნელი ორ ქვეყანას შორის ხიდია. = İyi çevirmen iki ülke arasında köprüdür.
+orn: თარგმანს მოთმინება სჭირდება. = Çeviri sabır ister.
+orn: მარჯორიმ დიდი წვლილი შეიტანა. = Marjory büyük bir katkı yaptı.
+orn: ეს წიგნი მისმა ძმამ გამოსცა. = Bu kitabı ağabeyi yayımladı.
+soz: ხიდი = köprü|foto/1f309
+soz: შორის = arasında
+kon: საბა: როგორ ისწავლა მარჯორიმ ქართული? = Marjory Gürcüceyi nasıl öğrendi?
+kon: მასწავლებელი: მარტო, სახლში, წიგნებით. = Tek başına, evde, kitaplarla.
+kon: საბა: ინტერნეტის გარეშე?! = İnternetsiz mi?!
+kon: მასწავლებელი: დიახ. და ტელეფონის გარეშეც. = Evet. Telefonsuz da.
+kon: საბა: მაშინ მას ბევრი დრო ჰქონდა! = O zaman çok vakti varmış!
+kon: მასწავლებელი: არა, საბა. მას ბევრი სურვილი ჰქონდა. = Hayır Saba. Çok isteği varmış.
+soz: სურვილი = istek, dilek
+[dene]
+sec|{ოთხმოცდაშვიდი} kaçtır?|87|47;78;407|4 × 20 + 7
+sec|Öğretmene göre Marjoryʼnin en çok nesi vardı?|isteği|vakti;parası;öğretmeni|{ბევრი სურვილი ჰქონდა}
+[test]
+esle|Sayıyı eşleştir.|{ოცდაათი}=30;{ორმოცდახუთი}=45;{სამოცდაათი}=70;{ოთხმოცდაცხრა}=89||Yirmişer yirmişer say.
+sirala|“Çeviri sabır ister.”|{თარგმანს მოთმინება სჭირდება.}|{თარგმანი}|{სჭირდება}: gereksinen {-ს} alır.
+sec|“İyi çevirmen köprüdür.” sözü ne anlatır?|İki halkı birbirine bağlar.|Köprü üstünde çalışır.;Köprü yapar.;Çok yol yürür.|Benzetme
+
+@ 7|Yazma|Uzaktan bir kartpostal
+anlat: Kartpostal küçüktür: beş tümceye bir bütün gezi sığar. Önce bir örnek oku. Kim yazıyor, nereden, kime?
+oku: ძვირფასო ბებო! = Sevgili nineciğim!
+oku: უკვე სამი დღეა, მესტიაში ვარ. ასეთი თეთრი მთები არასოდეს მინახავს. = Üç gündür Mestiaʼdayım. Bu kadar beyaz dağları hiç görmedim.
+oku: გუშინ ერთ ძველ კოშკში ავედი და ზემოდან მთელი ხეობა დავინახე. = Dün eski bir kuleye çıktım ve yukarıdan bütün vadiyi gördüm.
+oku: კუბდარი უკვე გამისინჯავს: ცხელია, ცხარე და ძალიან გემრიელი! = Kubdariʼyi tattım bile: sıcak, acı ve çok lezzetli!
+oku: შენი თბილი წინდები ყოველდღე მაცვია. შენ გარდა ყველაფერი აქ არის! = Sıcak çoraplarını her gün giyiyorum. Burada senden başka her şey var!
+oku: მაგრად გკოცნი, შენი ნატა. = Kocaman öperim, Natan.
+soz: ხეობა = vadi
+soz: კუბდარი = kubdari (Svan etli böreği)
+soz: ცხარე = acı (baharatlı)
+soz: გარდა = -den başka
+soz: მაგრად = sıkıca, kuvvetle
+soz: გკოცნი = seni öpüyorum
+soz: მისამართი = adres
+soz: მარკა = pul
+tablo: Kartpostalın beş tümcesi|Sıra;Ne yazılır?|1;neredeyim, ne zamandır|2;hiç görmediğim bir şey|3;dün ne yaptım|4;tat, ses ya da koku|5;sana özel bir söz
+anlat: Dikkat: 2. tümcede deneyim dizisi ({არასოდეს მინახავს}), 3. tümcede düz geçmiş ({გუშინ ავედი}) var. Kartpostal, bu ünitenin en iyi alıştırmasıdır!
+yanlis: {გუშინ ერთ კოშკში ავსულვარ.}|{გუშინ ერთ კოშკში ავედი.}|{გუშინ} düz geçmiş ister.
+orn: შენ გარდა ყველამ მომწერა. = Senden başka herkes bana yazdı.
+orn: მარკა დამავიწყდა! = Pulu unuttum!
+anlat: Yazma görevi: Hayalindeki yerden birine kartpostal yaz. Beş tümce; bir {არასოდეს}, bir {გუშინ}, bir {უკვე} kullan. Sonra yüksek sesle oku.
+[dene]
+sec|Kartpostalı kim, kime yazıyor?|Nata, ninesine|nine, Nataʼya;Dato, annesine;Nata, öğretmenine|{ძვირფასო ბებო ... შენი ნატა}
+sec|Kubdari nasılmış?|sıcak ve acı|soğuk ve tatlı;tuzsuz;yumuşak ve ekşi|{ცხელია, ცხარე}
+dinle|{შენ გარდა ყველაფერი აქ არის!}|Burada senden başka her şey var!|Burada hiçbir şey yok!;Her şeyi sana getirdim!;Sen de buradasın!|{გარდა} -den başka
+sirala|“Dün eski bir kuleye çıktım.”|{გუშინ ერთ ძველ კოშკში ავედი.}|{ავსულვარ}|{გუშინ} + düz geçmiş
+yaz|“Pul” sözcüğünü Gürcüce yaz.|{მარკა}||{მარ-კა}
+[test]
+sec|Nata neyi her gün giyiyor?|ninesinin çoraplarını|yeni paltosunu;şapkasını;eldivenini|{შენი თბილი წინდები}
+sec|Kartpostal nasıl bitirilir?|{მაგრად გკოცნი!}|{იყო და არა იყო რა};{რა ღირს?};{გისმენთ!}|Kocaman öperim!
+dinle|{ასეთი თეთრი მთები არასოდეს მინახავს.}|Bu kadar beyaz dağları hiç görmedim.|Bu dağlar çok uzak.;Dağları dün gördüm.;Dağlarda hiç kar yok.|{არასოდეს მინახავს}
+sirala|“Üç gündür Mestiaʼdayım.”|{უკვე სამი დღეა, მესტიაში ვარ.}|{ვიყავი}|Hâlâ sürüyor: {ვარ}
+esle|Tümceyi göreviyle eşleştir.|{სამი დღეა, აქ ვარ}=ne zamandır;{არასოდეს მინახავს}=deneyim;{გუშინ ავედი}=dünkü olay;{გკოცნი}=veda||Kartpostalın iskeleti
+yaz|“Vadi” sözcüğünü Gürcüce yaz.|{ხეობა}||{ხე-ო-ბა}
+sec|Boşluğa ne gelir? {შენ ___ ყველა მოვიდა.}|{გარდა}|{გარეშე};{შორის};{მაინც}|Senden başka
+sec|İyi bir kartpostalda ne olmalı?|tek bir canlı ayrıntı|bütün gezinin listesi;hava durumu tablosu;yalnız adres|Kısa ama canlı!
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özeti oku. Sonra bir arkadaşınla “Hiç yaptın mı?” oyunu oynayın: Her soruya bir ayrıntı sorusu daha!
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Deneyim;{მინახავს}|Bulunmak;{ვყოფილვარ}|Henüz değil;{ჯერ არ მიჭამია}|En az bir kez;{ერთხელ მაინც}|Zamanı belli;{გუშინ ვნახე}|Olmadan;{კომპასის გარეშე}|Başka;{შენ გარდა}
+anlat: Çeviri tuzağı: Türkçe “gördüm” iki kapıya açılır. Yanına “hiç, hayatımda” ekleyebiliyorsan {მინახავს}; “dün, geçen yıl” ekleyebiliyorsan {ვნახე}.
+yanlis: {ეს ფილმი ვნახე უკვე ბევრჯერ ცხოვრებაში.}|{ეს ფილმი უკვე ბევრჯერ მინახავს.}|Deneyim: {მინახავს}
+orn: ბევრი ქვეყანა მინახავს, მაგრამ ჩემი ქუჩა მაინც ყველაზე ლამაზია. = Çok ülke gördüm ama yine de en güzeli benim sokağım.
+orn: გემით ჯერ არ მიმოგზაურია. = Gemiyle henüz yolculuk yapmadım.
+orn: ვინც მოგზაურობს, ის ორჯერ ცხოვრობს. = Gezen, iki kez yaşar.
+kultur: Svanetili dağcı Miheil Hergiani 1932ʼde Mestiaʼda doğdu. Kayalara öyle hızlı ve çevik tırmanırdı ki yabancı dağcılar ona “Kayaların Kaplanı” dedi. Mestiaʼdaki baba evi bugün müzedir; halatları, kazmaları ve fotoğrafları orada durur.
+oku: ადამიანი, რომელსაც ყველაფერი ენახა = Her şeyi görmüş olan adam
+oku: ერთ პატარა სადგურში მოხუცი მელოტი კაცი მუშაობდა. ის ბილეთებს ყიდდა. = Küçük bir istasyonda yaşlı, kel bir adam çalışırdı. Bilet satardı.
+oku: მოგზაურები ხშირად ეკითხებოდნენ: „პარიზში ყოფილხართ? ზღვა გინახავთ?“ = Yolcular ona sık sık “Hiç Parisʼte bulundunuz mu? Denizi gördünüz mü?” diye sorardı.
+oku: „არა“, – პასუხობდა ის, – „მაგრამ მიამბეთ!“ = “Hayır,” derdi, “ama anlatın bana!”
+oku: და ისინი უამბობდნენ: ქალაქებზე, ქარიშხლებზე, უცნაურ ხილზე. = Onlar da anlatırdı: kentleri, fırtınaları, tuhaf meyveleri.
+oku: მოხუცი ყველაფერს ერთ დიდ რვეულში წერდა. = Yaşlı adam her şeyi büyük bir deftere yazardı.
+oku: ერთ დღეს ახალგაზრდა ქალმა ჰკითხა: „საინტერესო წიგნი რომელი წაგიკითხავთ?“ = Bir gün genç bir kadın ona “İlginç hangi kitabı okudunuz?” diye sordu.
+oku: მან რვეული აჩვენა: „ეს. ასი ავტორი ჰყავს და ჯერ არ დამთავრებულა“. = O, defteri gösterdi: “Bunu. Yüz yazarı var ve daha bitmedi.”
+oku: სადგურიდან არასოდეს წასულა, მაგრამ მთელი მსოფლიო მასთან მოდიოდა. = İstasyondan hiç ayrılmamıştı ama bütün dünya ona geliyordu.
+soz: სადგური = istasyon
+soz: მიამბეთ! = bana anlatın!
+soz: ქარიშხალი = fırtına
+soz: უცნაური = tuhaf
+soz: მსოფლიო = dünya
+soz: ავტორი = yazar
+soz: ყიდდა = satardı
+anlat: Yazma görevi: Yaşlı adamın defterine bir sayfa ekle. Bir yolcu ol ve gördüğün tuhaf bir şeyi altı tümceyle anlat: bir {მინახავს}, iki düz geçmiş, bir {ისეთი ... რომ}.
+[dene]
+sec|Defterin neden yüz yazarı var?|Yolcuların anlattıkları yazılı olduğu için|Yaşlı adam yüz kişi olduğu için;Kitaplıktan alındığı için;Yüz sayfa olduğu için|Her yolcu bir öykü bıraktı.
+sec|“Hiç görmedim” ile “dün görmedim” arasındaki fark ne?|biri deneyim, öteki tek olay|ikisi aynı;biri soru;biri gelecek|{არასოდეს მინახავს} deneyim, {გუშინ არ ვნახე} tek olay
+sirala|“Gemiyle henüz yolculuk yapmadım.”|{გემით მე ჯერ არ მიმოგზაურია.}|{უკვე}|{ჯერ არ} henüz değil
+yaz|“İstasyon” sözcüğünü Gürcüce yaz.|{სადგური}||{სად-გუ-რი}
+dinle|{ზღვა გინახავთ?}|Denizi gördünüz mü?|Denize gidiyor musunuz?;Deniz nerede?;Denizi sever misiniz?|{გინახავთ} siz
+[test]
+sec|Yaşlı adam dünyayı nasıl tanıdı?|dinleyerek ve yazarak|trenle gezerek;televizyondan;harita çizerek|{მიამბეთ!}
+sirala|“Gezen iki kez yaşar.”|{ვინც მოგზაურობს, ის ორჯერ ცხოვრობს.}|{რომელი}|{ვინც ... ის}
+dinle|{პარიზში ყოფილხართ?}|Hiç Parisʼte bulundunuz mu?|Parisʼe gidecek misiniz?;Parisli misiniz?;Paris uzak mı?|{ყოფილხართ} siz
+sec|Miheil Hergianiʼye ne ad verildi?|Kayaların Kaplanı|Dağların Kartalı;Svanʼın Aslanı;Kulelerin Kralı|Kültür kutusunda anlatıldı.
+yaz|“Harita” sözcüğünü Gürcüce yaz.|{რუკა}||{რუ-კა}
+sec|Boşluğa ne gelir? {წყლის ___ მთაში ნუ წახვალ!}|{გარეშე}|{შორის};{გარდა};{წინ}|Susuz
+esle|İki yarıyı birleştir.|{ჯერ არ}={მიჭამია};{გუშინ}={ვჭამე};{ხვალ}={შევჭამ};{ახლა}={ვჭამ}||Dört zaman, tek fiil
+sec|“Yine de en güzeli benim sokağım.” cümlesinde “yine de” hangisidir?|{მაინც}|{უკვე};{ჯერ};{ამიტომ}|{მაინც} yine de
+
+@@
+sec|Boşluğa ne gelir? {ჩვენ იქ ორჯერ ___.}|{ვყოფილვართ}|{ყოფილხართ};{ყოფილან};{ყოფილა}|{ვ- ... -ვართ} biz
+dinle|{მზე დასავლეთით ჩადის.}|Güneş batıdan batar.|Güneş doğudan doğar.;Güneş batıda doğar.;Güneş çok sıcak.|{დასავლეთი} batı
+sirala|“Hayatımda bir kez kayboldum.”|{ცხოვრებაში ერთხელ დავკარგულვარ.}|{ორჯერ}|Deneyim, geçişsiz
+sec|{შენ გარდა} ne demektir?|senden başka|sensiz;seninle;senin için|{გარდა} -den başka
+yaz|“Pusula” sözcüğünü Gürcüce yaz.|{კომპასი}||{კომ-პა-სი}

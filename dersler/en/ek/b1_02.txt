@@ -1,0 +1,281 @@
+@ 1
+tablo: Which question does it answer?|Sentence;Meaning|{The boy who won is my friend.};hangisi? (kazanan)|{Tom, who won, is my friend.};ek bilgi|{The film that I saw was long.};hangisi? (gördüğüm)|{Jaws, which I saw twice, is old.};ek bilgi
+tablo: Choose the word|For;Without comma;With comma|person;{who / that};{who}|thing;{which / that};{which}|owner;{whose};{whose}|place;{where};{where}
+anlat: Bir hile: Virgüllü bölümü parmağınla kapat. Tümce hâlâ anlamlıysa doğru yapmışsın. {Tom, (who won), is my friend.} Çalışıyor!
+anlat: Özel adlardan sonra neredeyse hep virgül gelir, çünkü “hangi Tom?” diye sormayız: {London, which ...; My mum, who ...; Leo, whose ...}.
+yanlis: {My father who is a baker gets up early.}|{My father, who is a baker, gets up early.}|Tek babam var: virgül gerekir.
+yanlis: {The book which I bought it is funny.}|{The book which I bought is funny.}|{it} yinelenmez.
+soz: comma = virgül
+soz: extra = fazladan, ek
+soz: necessary = gerekli
+soz: neighbour = komşu
+soz: famous = ünlü
+soz: terrible = korkunç
+soz: gap = boşluk, ara
+orn: Our neighbour, whose parrot sings, never sleeps. = Papağanı şarkı söyleyen komşumuz hiç uyumaz.
+orn: The village where I was born has one shop. = Doğduğum köyün tek bir dükkânı var.
+orn: My bike, which is older than me, still works. = Benden yaşlı olan bisikletim hâlâ çalışıyor.
+orn: People who laugh a lot live longer, they say. = Çok gülenler uzun yaşar derler.
+kon: Teacher: Max, make a sentence with “who”. = Max, “who” ile bir tümce kur.
+kon: Max: My brother who eats everything is asleep. = Her şeyi yiyen kardeşim uyuyor.
+kon: Teacher: How many brothers have you got? = Kaç kardeşin var?
+kon: Max: One. = Bir.
+kon: Teacher: Then you need commas! = O zaman virgül gerek!
+kon: Max: My brother, who eats everything, is asleep. = Kardeşim, ki her şeyi yer, uyuyor.
+kon: Teacher: Perfect. And what has he eaten? = Kusursuz. Peki ne yemiş?
+kon: Max: The commas, I think. = Virgülleri, sanırım.
+soz: perfect = kusursuz
+[dene]
+sec|Hangi tümcede birden çok kız kardeş var?|{My sister who lives in Rome is a cook.}|{My sister, who lives in Rome, is a cook.};{My only sister lives in Rome.};{My sister is a cook.}|Virgülsüz: “hangisi?”
+sec|Boşluğa ne gelir? {Leo, ___ dog can dance, is famous.}|{whose}|{who};{which};{that}|Leoʼnun köpeği
+[test]
+sirala|“Doğduğum köyün tek dükkânı var.”|{The village where I was born has one shop.}|{which}|Yer: {where}
+esle|Sözcüğü göreviyle eşleştir.|{who}=kişi;{which}=nesne;{whose}=sahiplik;{where}=yer||İlgi sözcükleri
+sec|Virgüllü ek bilgide hangisi kullanılmaz?|{that}|{who};{which};{whose}|Virgülden sonra {that} yok.
+
+@ 2
+tablo: Silent letter families|Pattern;Words|kn-;{knee, know, knight}|wr-;{write, wrong, wrap}|-mb;{lamb, thumb, climb}|-st-;{castle, listen, whistle}|-gh;{night, daughter, high}|gu-;{guess, guitar, guest}
+tablo: Same sound, two spellings|Word 1;Word 2|{know};{no}|{write};{right}|{knight};{night}|{whole};{hole}|{hour};{our}
+anlat: Sessiz harf bazen işe yarar: {knight} ile {night} aynı okunur ama yazıda ayrılır. Yazım, okura “bu gece değil, şövalye” der.
+anlat: Bazı sessiz harfler akrabada konuşur: {sign} (im) içinde g susar, {signal} içinde duyulur. {bomb} – {bombard}, {autumn} – {autumnal}. Harf uyuyor, ölmüyor!
+yanlis: {I no the answer.}|{I know the answer.}|{know} bilmek, {no} hayır
+yanlis: {Turn write at the corner.}|{Turn right at the corner.}|{right} sağ, {write} yazmak
+soz: guess = tahmin etmek
+soz: wrap = sarmak, paketlemek
+soz: whistle = ıslık (çalmak)
+soz: daughter = kız evlat
+soz: whole = bütün
+soz: hole = delik|foto/1f573
+soz: sign = işaret; imzalamak
+soz: listen = dinlemek
+orn: The knight rode all night. = Şövalye bütün gece at sürdü.
+orn: He ate the whole cake, except the hole. = Bütün keki yedi, deliği dışında.
+orn: Listen! Somebody is whistling. = Dinle! Biri ıslık çalıyor.
+orn: Guess what's in the box! = Kutuda ne olduğunu tahmin et!
+kon: Iris: How do you spell “knight”? = “Knight” nasıl yazılır?
+kon: Max: N-I-G-H-T. = N-I-G-H-T.
+kon: Iris: That's the dark one. I need the one with a sword. = O karanlık olan. Bana kılıçlı olanı gerek.
+kon: Max: Oh. Put a K in front of it. = Ha. Önüne bir K koy.
+kon: Iris: What does the K do? = K ne yapıyor?
+kon: Max: Nothing. It just stands there in its armour. = Hiçbir şey. Zırhıyla öylece duruyor.
+soz: armour = zırh
+soz: in front of = önünde
+[dene]
+dinle|{listen}|dinlemek|liste;ıslık;dudak|T okunmaz.
+sec|{hour} hangi sözcükle aynı okunur?|{our}|{hire};{hair};{house}|H susar.
+[test]
+esle|Aynı okunan çiftleri bul.|{know}={no};{write}={right};{knight}={night};{whole}={hole}||Ses bir, yazı iki
+sirala|“Kutuda ne olduğunu tahmin et!”|{Guess what is in the box!}|{does}|{guess}: u okunmaz.
+sec|{daughter} sözcüğünde hangi harfler okunmaz?|{gh}|{da};{te};{er}|{-gh-} susar.
+
+@ 3
+tablo: Greek and Roman names|Job;Greek;Roman|king of the gods;{Zeus};{Jupiter}|sea;{Poseidon};{Neptune}|war;{Ares};{Mars}|love;{Aphrodite};{Venus}|messenger;{Hermes};{Mercury}
+tablo: Myths in everyday words|Word;From|{panic};the god Pan|{ocean};the Titan Oceanus|{echo};the nymph Echo
+anlat: Neden iki ad var? Romalılar Yunan tanrılarını kendi tanrılarıyla eşleştirdi. Gökbilimciler Latince kullandığı için gezegenler Romalı adlarla kaldı; yalnız {Uranus} Yunanca kökenlidir.
+yanlis: {The most big planet is Jupiter.}|{The biggest planet is Jupiter.}|Kısa sıfat: {-est}
+soz: messenger = haberci
+soz: lightning bolt = yıldırım
+soz: temple = tapınak|foto/1f3db
+soz: powerful = güçlü
+soz: throne = taht
+soz: curse = lanet
+soz: brave = cesur
+soz: panic = panik
+orn: Poseidon, who ruled the sea, was often angry. = Denizi yöneten Poseidon sık sık öfkelenirdi.
+orn: The temple stands on a hill above the city. = Tapınak kentin üstündeki bir tepede durur.
+orn: Don't panic! It's only thunder. = Panik yok! Yalnızca gök gürültüsü.
+orn: On a clear night you can see Venus without a telescope. = Açık bir gecede Venüsʼü teleskopsuz görebilirsin.
+soz: telescope = teleskop|foto/1f52d
+soz: rule = yönetmek; kural
+kultur: Yunan söylencelerinin birçoğu bugünkü Türkiye topraklarında geçer: Troya Çanakkaleʼdedir, Midas kral olarak Gordionʼda (Ankara yakını) hüküm sürmüştür, Efesʼteki Artemis Tapınağı Antik Çağʼın yedi harikasından biriydi.
+[dene]
+sec|Romalıların Poseidonʼa verdiği ad hangisi?|{Neptune}|{Mars};{Jupiter};{Mercury}|Deniz tanrısı
+sec|{panic} sözcüğü kimden gelir?|{Pan}|{Zeus};{Echo};{Venus}|Kır tanrısı Pan
+[test]
+esle|Yunan adını Roma adıyla eşleştir.|{Zeus}={Jupiter};{Ares}={Mars};{Aphrodite}={Venus};{Hermes}={Mercury}||İki ad, bir görev
+sirala|“Venüsʼü teleskopsuz görebilirsin.”|{You can see Venus without a telescope.}|{with}|{without} -siz
+sec|Troya bugün nerededir?|Çanakkaleʼde|Atinaʼda;Romaʼda;Mısırʼda|Kültür kutusunda anlatıldı.
+
+@ 4
+tablo: Telling a myth|Step;Phrase|time;{Long ago, when gods lived on mountains ...}|person;{There was a king who ...}|mistake;{One day he said that ...}|punishment;{So the goddess turned him into ...}|today;{That's why ... even now.}
+anlat: “Neden” söylenceleri hep aynı yere varır: {That's why ...} (işte bu yüzden). Sonu bilirsen başını kurmak kolaydır. Önce “bugün ne var?” diye sor, sonra geriye git.
+yanlis: {She turned him to a frog.}|{She turned him into a frog.}|{turn into}
+soz: That's why = işte bu yüzden
+soz: even now = bugün bile
+soz: punishment = ceza
+soz: gold = altın
+soz: touch = dokunmak
+soz: greedy = açgözlü
+soz: wish = dilek
+orn: That's why cats hate water. = İşte bu yüzden kediler suyu sevmez.
+orn: He wished that everything he touched would turn into gold. = Dokunduğu her şeyin altına dönüşmesini diledi.
+orn: His dinner turned into gold too. = Akşam yemeği de altına dönüştü.
+orn: Be careful what you wish for! = Ne dilediğine dikkat et!
+soz: careful = dikkatli
+kon: Max: My turn! There was a king called Midas, who loved gold. = Sıra bende! Midas adlı bir kral vardı, altına bayılırdı.
+kon: Iris: I know him. Everything he touched turned into gold. = Onu biliyorum. Dokunduğu her şey altına dönüştü.
+kon: Max: Yes! His cup, his chair, his socks ... = Evet! Kupası, sandalyesi, çorapları...
+kon: Iris: His socks? That isn't in the story. = Çorapları mı? Bu öyküde yok.
+kon: Max: Think about it. He got dressed every morning! = Düşünsene. Her sabah giyiniyordu!
+kon: Iris: Poor Midas. Heavy socks and no breakfast. = Zavallı Midas. Ağır çoraplar, kahvaltı da yok.
+soz: heavy = ağır
+soz: get dressed = giyinmek
+[dene]
+sec|Midasʼın dileği neydi?|Dokunduğu her şey altın olsun.|Çok yaşasın.;Kuş gibi uçsun.;Herkes onu sevsin.|{turn into gold}
+sec|“İşte bu yüzden” nasıl denir?|{That's why}|{Because of};{Even now};{So that}|Söylencenin son tümcesi
+[test]
+esle|Söylencenin adımını kalıbıyla eşleştir.|zaman={Long ago ...};kişi={There was a king who ...};ceza={turned him into ...};bugün={That's why ...}||Söylence iskeleti
+sirala|“İşte bu yüzden kediler suyu sevmez.”|{That's why cats hate water.}|{because}|{that's why}
+dinle|{Be careful what you wish for!}|Ne dilediğine dikkat et!|Dileğin gerçek oldu!;Bir dilek tut!;Dikkat et, su var!|{wish for} dilemek
+
+@ 5
+tablo: The middle way|Too low;Just right;Too high|{wet wings};{home};{melted wax}|{fear};{courage};{pride}
+anlat: Daidalosʼun öğüdü bir uçuş tarifi gibidir: {neither too low nor too high}. İngilizcede {neither ... nor ...} “ne ... ne ...” demektir.
+anlat: Öykünün unuttuğumuz bir kişisi var: Daidalos. O, uçmayı başardı! Aşağıda, yıllar sonra bir çocukla konuşuyor (ders için yazıldı).
+oku: An old man was sitting on the beach. A boy sat down next to him. = Kumsalda yaşlı bir adam oturuyordu. Bir çocuk yanına oturdu.
+oku: “Is it true that you can fly?” the boy asked. = Çocuk “Uçabildiğiniz doğru mu?” diye sordu.
+oku: “I could,” said the old man. “I flew from Crete to Sicily, which is a very long way.” = “Uçabilirdim,” dedi yaşlı adam. “Giritʼten Sicilyaʼya uçtum, çok uzun bir yoldur.”
+oku: “Why did you stop?” = “Neden bıraktınız?”
+oku: The old man looked at the sea for a long time. = Yaşlı adam uzun süre denize baktı.
+oku: “My wings were perfect,” he said. “My words weren't. I told my son the rules, but I didn't tell him why I was afraid.” = “Kanatlarım kusursuzdu,” dedi. “Sözlerim değildi. Oğluma kuralları söyledim ama neden korktuğumu söylemedim.”
+oku: The boy thought about this. “Will you teach me?” = Çocuk bunu düşündü. “Bana öğretir misiniz?”
+oku: “First,” said Daedalus, “tell me what you want to see from up there.” = “Önce,” dedi Daidalos, “yukarıdan ne görmek istediğini söyle.”
+soz: beach = kumsal
+soz: a long way = uzun bir yol
+soz: neither ... nor ... = ne ... ne ...
+soz: courage = cesaret
+soz: pride = gurur
+soz: advice = öğüt
+soz: up there = orada, yukarıda
+yanlis: {Neither my mother or my father can swim.}|{Neither my mother nor my father can swim.}|{neither ... nor}
+orn: Neither the king nor his ships could stop them. = Onları ne kral ne de gemileri durdurabildi.
+orn: The water was neither hot nor cold. = Su ne sıcaktı ne soğuk.
+[dene]
+sec|Daidalos hangi yanlışını anlatıyor?|Kuralı söyledi, nedenini söylemedi.|Kanatları kötü yaptı.;Oğlunu uyarmadı.;Yolu şaşırdı.|{I didn't tell him why I was afraid}
+sec|{neither ... nor ...} ne demektir?|ne ... ne ...|hem ... hem ...;ya ... ya ...;-den daha|İki olumsuz
+[test]
+sirala|“Su ne sıcaktı ne soğuk.”|{The water was neither hot nor cold.}|{or}|{neither ... nor}
+sec|Daidalosʼun son sorusu neden önemli? (çıkarım)|Artık önce dinlemeyi öğrendi.|Çocuğu sınava çekiyor.;Uçmayı unuttu.;Manzarayı merak ediyor.|{tell me what you want}
+dinle|{Is it true that you can fly?}|Uçabildiğiniz doğru mu?|Uçak ne zaman kalkıyor?;Uçmayı sever misiniz?;Uçuşunuz iyi miydi?|{Is it true that ...?}
+
+@ 6
+tablo: Seven days, seven names|Day;Named after|{Monday};{the Moon}|{Tuesday};{Tiw}|{Wednesday};{Woden}|{Thursday};{Thor}|{Friday};{Frigg}|{Saturday};{Saturn}|{Sunday};{the Sun}
+tablo: Months too!|Month;Named after|{January};{Janus, god of doors}|{March};{Mars}|{July};{Julius Caesar}|{August};{Augustus}|{October};{octo = eight}
+anlat: {October} “sekiz” demekse neden onuncu ay? Çünkü en eski Roma takviminde yıl martla başlardı! Mart birinciyse ekim sekizinci olur: {September} 7, {October} 8, {November} 9, {December} 10.
+yanlis: {January is named after of Janus.}|{January is named after Janus.}|{named after} + ad
+soz: calendar = takvim
+soz: month = ay (takvim)
+soz: emperor = imparator
+soz: face = yüz
+soz: past = geçmiş
+soz: future = gelecek
+soz: remain = kalmak
+orn: Janus had two faces: one looked at the past, the other at the future. = Janusʼun iki yüzü vardı: biri geçmişe, öteki geleceğe bakardı.
+orn: The Roman year began in March. = Roma yılı martta başlardı.
+orn: Old names remain, even when their meaning is lost. = Anlamı yitse de eski adlar kalır.
+orn: My cat is named after a Greek philosopher. = Kedim adını bir Yunan filozofundan alıyor.
+soz: meaning = anlam
+soz: philosopher = filozof, düşünür
+kon: Max: What's your cat called? = Kedinin adı ne?
+kon: Iris: Plato. = Platon.
+kon: Max: After the philosopher? = Filozoftan mı?
+kon: Iris: No, after the plate. He always sits on it. = Hayır, tabaktan. Hep onun üstünde oturur.
+kon: Max: So he is a deep thinker. = Demek derin bir düşünür.
+kon: Iris: He's a deep sleeper. = Derin bir uyuyucu.
+soz: deep = derin
+[dene]
+sec|{October} adındaki {octo} kaç demektir?|sekiz|on;yedi;dokuz|Yıl martla başlardı.
+sec|Janus neyin tanrısıydı?|kapıların|savaşın;denizin;uykunun|{god of doors}
+[test]
+esle|Ayı kaynağıyla eşleştir.|{January}={Janus};{March}={Mars};{July}={Julius Caesar};{October}={octo}||Takvimdeki Roma
+sirala|“Kedim adını bir filozoftan alıyor.”|{My cat is named after a philosopher.}|{of}|{named after}
+sec|Eski Roma yılı hangi ayda başlardı?|{March}|{January};{October};{July}|Bu yüzden ekim “sekiz”
+
+@ 7|Yazma|Write your own myth
+anlat: Bir “neden” söylencesi yazacağız. Önce bir öğrencinin yazdığını oku. Adımları bulabilir misin: zaman, kişi, hata, ceza, bugün?
+oku: Why the moon changes = Ay neden değişir?
+oku: Long ago the Moon, who was very round and very proud, looked at himself in every lake. = Çok eskiden, yusyuvarlak ve çok gururlu olan Ay, her gölde kendine bakardı.
+oku: “I am more beautiful than the Sun,” he said every night. = Her gece “Ben Güneşʼten daha güzelim,” derdi.
+oku: The Night, whose job was to keep everything quiet, was tired of him. = İşi her şeyi sessiz tutmak olan Gece ondan bıkmıştı.
+oku: So she took a small bite of him, just to make him silent. = Onu biraz sustursun diye ondan küçük bir ısırık aldı.
+oku: He tasted like cheese! She took another bite, and another. = Tadı peynir gibiydi! Bir ısırık daha aldı, bir daha.
+oku: When there was only a thin piece left, she felt sorry and let him grow again. = Yalnız ince bir dilim kalınca acıdı ve yeniden büyümesine izin verdi.
+oku: That's why the Moon gets thin every month, and why he doesn't talk any more. = İşte bu yüzden Ay her ay incelir ve artık konuşmaz.
+soz: round = yuvarlak
+soz: bite = ısırık; ısırmak
+soz: taste = tadı olmak; tatmak
+soz: thin = ince
+soz: feel sorry = acımak, üzülmek
+soz: grow = büyümek
+soz: not ... any more = artık ... değil
+soz: change = değişmek
+tablo: Plan your myth|Step;Ask yourself|1;{What do I see today?}|2;{Who lived then?}|3;{What did they do wrong?}|4;{Who punished them? How?}|5;{That's why ...}
+anlat: Yazarın üç sırrı: 1) Virgüllü {who, whose} tümceleriyle kişileri hızlıca tanıtıyor. 2) Şaşırtan bir ayrıntı ekliyor (peynir!). 3) Sonu başlıkla buluşuyor.
+yanlis: {He doesn't talk no more.}|{He doesn't talk any more.}|İki olumsuz yan yana gelmez.
+orn: The Sun, who had heard everything, laughed. = Her şeyi duymuş olan Güneş güldü.
+orn: Nobody believed him any more. = Artık ona kimse inanmıyordu.
+anlat: Yazma görevi: Bir soru seç: “Zebra neden çizgili? Deniz neden tuzlu? Kaplumbağa neden yavaş?” En az sekiz tümcelik bir söylence yaz. İki virgüllü ilgi tümcesi kullan ve {That's why ...} ile bitir.
+[dene]
+sec|Gece neden Ayʼı ısırdı?|Onu susturmak için|Çok açtı;Güneş istedi;Onu kıskandı|{to make him silent}
+sec|Söylencenin son tümcesi nasıl başlar?|{That's why}|{Once upon a time};{Suddenly};{First of all}|İşte bu yüzden
+dinle|{He tasted like cheese!}|Tadı peynir gibiydi!|Peynir yemek istedi!;Peyniri sevmezdi!;Peynir kokuyordu!|{taste like}
+sirala|“Artık ona kimse inanmıyordu.”|{Nobody believed him any more.}|{no}|{any more} artık
+yaz|“Yuvarlak” sözcüğünü İngilizce yaz.|{round}||{r-o-u-n-d}
+[test]
+sec|{The Night, whose job was ...} tümcesinde {whose} neyi gösterir?|Geceʼnin işini|gecenin kaç olduğunu;Ayʼın yaşını;yeri|{whose job}: onun işi
+esle|Adımı tümcesiyle eşleştir.|hata={I am more beautiful than the Sun};ceza={She took a bite};pişmanlık={She felt sorry};bugün={That's why the Moon gets thin}||Söylencenin adımları
+dinle|{She let him grow again.}|Yeniden büyümesine izin verdi.|Yeniden ısırdı.;Onu bir daha görmedi.;Büyüyünce geldi.|{let} + yalın fiil
+sirala|“İşte bu yüzden deniz tuzludur.”|{That's why the sea is salty.}|{because}|{that's why}
+yaz|“Ay” (gökteki) sözcüğünü İngilizce yaz.|{moon}||{m-o-o-n}
+sec|Boşluğa ne gelir? {The Sun, ___ had heard everything, laughed.}|{who}|{that};{which};{whose}|Kişileşmiş Güneş; virgül var.
+sec|Hangisi doğru?|{He doesn't talk any more.}|{He doesn't talk no more.};{He don't talk any more.};{He not talks any more.}|Tek olumsuz
+sec|Bir söylenceyi akılda kalıcı yapan nedir?|beklenmedik bir ayrıntı|çok uzun olması;çok ad bulunması;tarih verilmesi|Peynir gibi!
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özeti oku. Sonra bir gökyüzü söylencesini bir dakikada anlat; ek bilgilerde sesini alçalt.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Ek bilgi;{My mum, who is a pilot, ...}|Sahiplik;{whose dog}|Dönüşmek;{turn into}|Öyle ... ki;{so ... that}|Ne ... ne ...;{neither ... nor}|Adını almak;{named after}|İşte bu yüzden;{That's why}
+anlat: Çeviri tuzağı: Türkçede ilgi tümcesi addan önce gelir (“pilot olan annem”), İngilizcede addan sonra ({my mum, who is a pilot}). Çevirirken önce adı bul, sonra ona yapışan bilgiyi arkasına as.
+yanlis: {The in Rome living my brother is a cook.}|{My brother, who lives in Rome, is a cook.}|Bilgi addan sonra gelir.
+orn: The man whose hat flew away ran after it. = Şapkası uçan adam peşinden koştu.
+orn: The stars that we see tonight may be very old light. = Bu gece gördüğümüz yıldızlar çok eski ışıklar olabilir.
+orn: Every culture has drawn pictures in the same sky. = Her kültür aynı gökyüzüne resimler çizmiştir.
+soz: culture = kültür
+soz: draw – drew – drawn = çizmek
+kultur: Söylenceler uzaya da çıktı: İnsanı 1969ʼda Ayʼa indiren programın adı Apolloʼydu. Yeni Ay programına onun ikiz kız kardeşinin adı verildi: Artemis! Nisan 2026ʼda Artemis II ile dört astronot Ayʼın çevresinden dolaşıp Dünyaʼya döndü.
+oku: The astronomer's mistake = Gökbilimcinin yanlışı
+oku: There was once a young astronomer, whose eyes were not very good. = Bir zamanlar gözleri pek iyi görmeyen genç bir gökbilimci vardı.
+oku: One night she found a new star, which was bigger and brighter than all the others. = Bir gece ötekilerin hepsinden büyük ve parlak, yeni bir yıldız buldu.
+oku: She was so excited that she woke the whole village. = Öyle heyecanlandı ki bütün köyü uyandırdı.
+oku: Everybody climbed the hill in their pyjamas. = Herkes pijamalarıyla tepeye tırmandı.
+oku: A small boy, who had very good eyes, looked through the telescope. = Gözleri çok iyi gören küçük bir çocuk teleskoptan baktı.
+oku: “That's our kitchen,” he said. “My dad has left the light on.” = “O bizim mutfak,” dedi. “Babam ışığı açık bırakmış.”
+oku: Nobody laughed. They stood there, looked at the real stars, and saw them for the first time in years. = Kimse gülmedi. Orada durup gerçek yıldızlara baktılar ve onları yıllar sonra ilk kez gördüler.
+oku: Since then, on the first of every month, the village turns off its lights. = O günden beri köy, her ayın birinde ışıklarını söndürür.
+soz: astronomer = gökbilimci
+soz: bright = parlak
+soz: wake – woke – woken = uyandırmak
+soz: turn off = kapatmak (ışık, alet)
+soz: for the first time = ilk kez
+anlat: Yazma görevi: Köydeki küçük çocuk büyüyünce ne oldu? Altı tümceyle anlat. Bir {who / whose}, bir {so ... that} kullan.
+[dene]
+sec|“Yıldız” aslında neydi?|bir mutfak ışığı|bir gezegen;bir uçak;Ay|{That's our kitchen}
+sec|Köylüler neden gülmedi?|Yıldızları yeniden görmüşlerdi.|Çok kızmışlardı.;Uyuyorlardı.;Çocuğu duymadılar.|{saw them for the first time in years}
+sirala|“Şapkası uçan adam peşinden koştu.”|{The man whose hat flew away ran after it.}|{who}|{whose hat}
+yaz|“Yıldız” sözcüğünü İngilizce yaz.|{star}||{s-t-a-r}
+dinle|{She woke the whole village.}|Bütün köyü uyandırdı.|Köyde bir delik buldu.;Bütün köy uyudu.;Köye yürüdü.|{wake – woke}
+[test]
+sec|{My dad has left the light on.} ne demektir?|Babam ışığı açık bırakmış.|Babam ışığı söndürmüş.;Babam soldan gitti.;Babam hafif yürür.|{leave on} açık bırakmak
+sirala|“Öyle heyecanlandı ki herkesi uyandırdı.”|{She was so excited that she woke everybody.}|{very}|{so ... that}
+dinle|{The village turns off its lights.}|Köy ışıklarını söndürür.|Köy ışıklarını yakar.;Köyden dön!;Köyün ışığı yok.|{turn off} kapatmak
+sec|Ay programının yeni adı nedir?|{Artemis}|{Athena};{Venus};{Juno}|Apolloʼnun ikizi
+yaz|“Kanat” sözcüğünü İngilizce yaz.|{wing}||{w-i-n-g}
+sec|“Romaʼda yaşayan (tek) ağabeyim” nasıl çevrilir?|{my brother, who lives in Rome,}|{my in Rome living brother};{my brother who lives in Rome};{who lives in Rome my brother}|Tek kişi: virgül
+esle|İki yarıyı birleştir.|{Neither the king}={nor his ships};{He was so tired}={that he fell asleep};{That's why}={the sea is salty};{My cat, who}={hates water, ...}||Ünitenin kalıpları
+sec|{so ... that} ne anlatır?|öyle ... ki|ne ... ne;-den beri;-mek için|Derece ve sonuç
+
+@@
+sec|Boşluğa ne gelir? {My mum, ___ is a pilot, travels a lot.}|{who}|{that};{which};{whose}|Virgülden sonra {that} yok.
+dinle|{He turned into a frog.}|Kurbağaya dönüştü.|Kurbağayı döndürdü.;Kurbağa geri döndü.;Kurbağa gördü.|{turn into}
+sirala|“Ne annem ne babam yüzebilir.”|{Neither my mother nor my father can swim.}|{or}|{neither ... nor}
+sec|{write} hangisiyle aynı okunur?|{right}|{wrote};{rate};{white}|W susar.
+yaz|“Takvim” sözcüğünü İngilizce yaz.|{calendar}||{cal-en-dar}

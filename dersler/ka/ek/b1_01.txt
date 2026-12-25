@@ -1,0 +1,281 @@
+@ 1
+tablo: Beş aile, on beş ses|Yumuşak;Soluklu;Patlamalı|{ბურთი};{ფული};{პური}|{დათვი};{თოვლი};{ტორტი}|{გული};{ქუდი};{კატა}|{ძაღლი};{ცა};{წყალი}|{ჯიბე};{ჩაი};{ჭიქა}
+anlat: Neden bu kadar önemli? Çünkü tek ses anlamı değiştirir: {ქუდი} şapkadır, {კუდი} kuyruk. “Kuyruğumu unuttum” dememek için soluğuna dikkat et!
+anlat: Mum deneyi: Yanan bir mumu ya da ince bir kâğıdı ağzının önüne tut. {ფ, თ, ქ} derken kıpırdar, {პ, ტ, კ} derken kıpırdamaz. (Mumla denerken yanında bir büyük olsun.)
+soz: კუდი – ქუდი = kuyruk – şapka
+soz: წერი – ცერი = yazıyorsun – başparmak
+soz: გორი – ქორი = Gori (kent) – atmaca
+soz: ჯამი – ჭამა = kâse – yeme, yemek yemek
+soz: თანხმოვანი = ünsüz
+soz: ხმოვანი = ünlü
+soz: გამოთქმა = söyleyiş; deyiş
+yanlis: {ჩემი კუდი სად არის?} (şapkan için)|{ჩემი ქუდი სად არის?}|{ქ} soluklu: şapka; {კ} patlamalı: kuyruk
+orn: კატას გრძელი კუდი აქვს, ბაბუას კი – დიდი ქუდი. = Kedinin uzun bir kuyruğu var, dedemin ise büyük bir şapkası.
+orn: ჯერ ნელა თქვი, მერე სწრაფად. = Önce yavaş söyle, sonra hızlı.
+orn: შენი გამოთქმა დღითი დღე უკეთესი ხდება. = Söyleyişin günden güne daha iyi oluyor.
+orn: ამ სიტყვაში ოთხი თანხმოვანი ერთად დგას. = Bu sözcükte dört ünsüz yan yana duruyor.
+soz: დღითი დღე = günden güne
+kon: ნატა: ბაბუა, შენი კუდი მოგიტანე! = Dede, kuyruğunu getirdim!
+kon: ბაბუა: ჩემი ... რა? = Benim ... neyimi?
+kon: ნატა: კუდი! ის, რომელიც თავზე გახურავს. = Kuyruğunu! Hani başına taktığın.
+kon: ბაბუა: აა, ქუდი! კუდი მე არ მაქვს. = Haa, şapka! Benim kuyruğum yok.
+kon: ნატა: და კატას? = Ya kedinin?
+kon: ბაბუა: კატას კუდი აქვს, მაგრამ ქუდი არ აქვს. = Kedinin kuyruğu var ama şapkası yok.
+soz: გახურავს = başında (takılı) duruyor
+[dene]
+dinle|{ქუდი}|şapka|kuyruk;ekmek;kapı|{ქ} soluklu
+sec|Mum deneyinde hangi ses alevi kıpırdatır?|{თ}|{ტ};{კ};{პ}|Soluklu ses hava çıkarır.
+[test]
+sec|{ჯ} ile {ჩ} hangi patlamalı sesle aile kurar?|{ჭ}|{წ};{კ};{ტ}|{ჯ – ჩ – ჭ}
+sirala|“Kedinin uzun bir kuyruğu var.”|{კატას გრძელი კუდი აქვს.}|{ქუდი}|{კუდი} kuyruk
+esle|Sözcüğü anlamıyla eşleştir.|{კუდი}=kuyruk;{ქუდი}=şapka;{ჯამი}=kâse;{ჭიქა}=bardak||Bir ses, bir anlam
+
+@ 2
+tablo: Gördüm mü, öğrendim mi?|Gördüm;Öğrendim|{მან გატეხა};{მას გაუტეხია}|{მან მოიპარა};{მას მოუპარავს}|{მან თქვა};{მას უთქვამს}|{ის დაიკარგა};{ის დაკარგულა}|{ის გაიქცა};{ის გაქცეულა}
+tablo: Kime göre değişir?|Kişi;“yazmış”|ben;{დამიწერია}|sen;{დაგიწერია}|o;{დაუწერია}|biz;{დაგვიწერია}|siz;{დაგიწერიათ}|onlar;{დაუწერიათ}
+anlat: Neden {-ს}? Bu dizide iş sanki kişinin “üstünde kalmış” bir ize benzer: {ნინოს დაუწერია}, sözcüğü sözcüğüne “Ninoʼda yazılmışlık var”. {ნინოს აქვს} (Ninoʼnun var) ile aynı kapıya çıkar.
+yanlis: {ნინომ წერილი დაუწერია.}|{ნინოს წერილი დაუწერია.}|“-miş” dizisinde yapan {-ს} alır.
+yanlis: {ბავშვს დაკარგულა.} (çocuk kaybolmuş)|{ბავშვი დაკარგულა.}|Geçişsiz fiilde yapan ek almaz.
+soz: გაუტეხია = kırmış
+soz: მოუპარავს = çalmış
+soz: უთქვამს = söylemiş
+soz: დაკარგულა = kaybolmuş
+soz: გაქცეულა = kaçmış
+soz: ამდგარა = kalkmış
+soz: დაუძინია = uyumuş
+soz: როგორც ჩანს = görünüşe göre
+orn: როგორც ჩანს, ღამით უწვიმია. = Görünüşe göre gece yağmur yağmış.
+orn: ბავშვებს ფანჯარა გაუტეხიათ. = Çocuklar camı kırmış.
+orn: თურმე ძაღლი ეზოდან გაქცეულა. = Meğer köpek avludan kaçmış.
+orn: ბებიას ჩემთვის არაფერი უთქვამს. = Ninem bana hiçbir şey söylememiş.
+soz: უწვიმია = yağmur yağmış
+[dene]
+sec|Yerde ıslaklık gördün. Ne dersin?|{ღამით უწვიმია.}|{ღამით იწვიმებს.};{ღამით წვიმს.};{ღამით იწვიმოს.}|İzden çıkarım: “-miş”
+sec|{დაგიწერია} kimden söz eder?|senden|benden;ondan;onlardan|{გ-} sen
+[test]
+esle|Gördüğünü öğrendiğinle eşleştir.|{გატეხა}={გაუტეხია};{თქვა}={უთქვამს};{დაიკარგა}={დაკარგულა};{გაიქცა}={გაქცეულა}||Düz geçmiş ve duyulan geçmiş
+sirala|“Çocuklar camı kırmış.”|{ბავშვებს ფანჯარა გაუტეხიათ.}|{ბავშვებმა}|Çoğul yapan: {-ებს ... -იათ}
+sec|Boşluğa ne gelir? {თურმე კატა___ სახლიდან გაქცეულა.}|ek gelmez|{ს};{მ};{ზე}|{გაქცეულა} geçişsizdir.
+
+@ 3
+tablo: Masal kişileri ve huyları|Kişi;Nasıldır?|{დევი};{ძლიერი, მაგრამ სულელი}|{მელა};{ცბიერი}|{უმცროსი ძმა};{კეთილი და მოხერხებული}|{მეფე};{კაპრიზული}|{დედაბერი};{ბრძენი}
+anlat: Masalda huylar karşıt çiftler hâlinde gelir: güçlü ama aptal, zayıf ama akıllı. Karşıtlık {მაგრამ} (ama) ile kurulur ve öykünün düğümünü baştan söyler.
+yanlis: {ცბიერი მელა ყვავი მოატყუა.}|{ცბიერმა მელამ ყვავი მოატყუა.}|Sıfat da ada uyar: {-მა ... -მ}
+soz: უმცროსი = daha küçük (yaşça)
+soz: უფროსი = daha büyük (yaşça)
+soz: სულელი = aptal
+soz: ბრძენი = bilge
+soz: დედაბერი = kocakarı, ihtiyar kadın
+soz: სასახლე = saray|kesif/ma-sato
+soz: საგანძური = hazine
+soz: ხმალი = kılıç
+soz: კაპრიზული = kaprisli
+orn: უმცროსმა ძმამ დევს სამი კითხვა დაუსვა. = Küçük kardeş deve üç soru sordu.
+orn: დევი ძლიერი იყო, მაგრამ დათვლა არ იცოდა. = Dev güçlüydü ama saymayı bilmiyordu.
+orn: ბრძენმა დედაბერმა გზა აჩვენა. = Bilge ihtiyar kadın yolu gösterdi.
+orn: საგანძური მთის ქვეშ იმალებოდა. = Hazine dağın altında saklıydı.
+soz: დაუსვა = (soru) sordu, yöneltti
+soz: დათვლა = sayma
+soz: აჩვენა = gösterdi (ona)
+soz: იმალებოდა = saklanıyordu
+[dene]
+sec|Masalda dev genellikle nasıldır?|{ძლიერი, მაგრამ სულელი}|{პატარა და ბრძენი};{ზარმაცი და კეთილი};{ლამაზი და ჩუმი}|Güçlü ama akılsız
+sec|{უმცროსი} sözcüğünün karşıtı hangisidir?|{უფროსი}|{ბრძენი};{სულელი};{მოხუცი}|küçük – büyük
+[test]
+sirala|“Bilge ihtiyar kadın yolu gösterdi.”|{ბრძენმა დედაბერმა გზა აჩვენა.}|{ბრძენი}|Sıfat da {-მა} alır.
+esle|Kişiyi huyuyla eşleştir.|{მელა}={ცბიერი};{დევი}={სულელი};{დედაბერი}={ბრძენი};{უმცროსი ძმა}={მოხერხებული}||Masal kişileri
+sec|“Dev güçlüydü ama saymayı bilmiyordu.” cümlesinde karşıtlığı hangi sözcük kurar?|{მაგრამ}|{ამიტომ};{რადგან};{თუ}|ama
+
+@ 4
+tablo: Kanıttan sonuca|İz;Sonuç|{სველი ქოლგა};{უწვიმია}|{ცარიელი თეფში};{ვიღაცას შეუჭამია}|{ღია კარი};{ვიღაც შემოსულა}|{ცივი ჩაი};{დიდი ხანია, წასულა}
+anlat: Dedektif gibi konuşmanın üç basamağı: 1) izi göster ({აი, კვალი!}) 2) sonuca var ({თურმე ...}) 3) ne kadar emin olduğunu söyle ({ალბათ} belki, {ნამდვილად} kesinlikle).
+yanlis: {ვიღაცმა ტორტი შეუჭამია.}|{ვიღაცას ტორტი შეუჭამია.}|“Biri” de {-ს} alır: {ვიღაცას}
+soz: მტკიცებულება = kanıt
+soz: ეჭვი = kuşku
+soz: ნამდვილად = kesinlikle, gerçekten
+soz: ეჭვმიტანილი = şüpheli
+soz: ნამცეცი = kırıntı
+soz: ულვაში = bıyık
+soz: აღიარა = itiraf etti
+soz: სველი = ıslak
+orn: მაგიდაზე ნამცეცები დარჩენილა. = Masada kırıntılar kalmış.
+orn: ეჭვი მაქვს, რომ ეს კატა არ იყო. = Kedi olduğundan kuşkuluyum.
+orn: ბოლოს გიამ ყველაფერი აღიარა. = Sonunda Gia her şeyi itiraf etti.
+orn: მტკიცებულება ულვაშზეა! = Kanıt bıyığında!
+soz: დარჩენილა = kalmış
+kon: მაია: ტელეფონი სად არის? = Telefon nerede?
+kon: ბებია: თურმე ვიღაცას მაცივარში დაუდია! = Meğer biri buzdolabına koymuş!
+kon: მაია: მაცივარში? ვის? = Buzdolabına mı? Kim?
+kon: ბებია: არ ვიცი. იქ ჩემი სათვალეც ყოფილა. = Bilmiyorum. Gözlüğüm de oradaymış.
+kon: მაია: ბებო ... და შენი ჩანთა? = Nine ... Ya çantan?
+kon: ბებია: ჩანთა ღუმელში აღმოჩნდა. = Çanta fırından çıktı.
+kon: მაია: როგორც ჩანს, ქურდი ძალიან დაბნეულია. = Görünüşe göre hırsız çok dalgın.
+kon: ბებია: კი. და ძალიან მგავს მე! = Evet. Bana da çok benziyor!
+soz: დაუდია = koymuş
+soz: მაცივარი = buzdolabı
+soz: ღუმელი = fırın
+soz: აღმოჩნდა = (orada) çıktı, bulundu
+soz: დაბნეული = dalgın, şaşkın
+soz: მგავს = bana benziyor
+[dene]
+sec|Telefonu buzdolabına kim koymuş?|ninenin kendisi|Maia;kedi;bir hırsız|{ძალიან მგავს მე!}
+sec|Çay buz gibi. Ne sonuç çıkarırsın?|{დიდი ხანია, წასულა.}|{ახლა მოდის.};{ხვალ წავა.};{აქ არასოდეს ყოფილა.}|Soğuması uzun sürer.
+[test]
+esle|İzi sonuçla eşleştir.|{სველი ქოლგა}={უწვიმია};{ცარიელი თეფში}={შეუჭამია};{ღია კარი}={შემოსულა};{გატეხილი ჭიქა}={გაუტეხია}||Dedektif gibi düşün.
+sirala|“Masada kırıntılar kalmış.”|{მაგიდაზე ნამცეცები დარჩენილა.}|{ნამცეცებს}|{დარჩენილა} geçişsiz
+sec|Hangisi en kesin anlatımdır?|{ეს ნამდვილად გია იყო.}|{ალბათ გია იყო.};{მგონი, გია იყო.};{იქნებ გია იყო.}|{ნამდვილად} kesinlikle
+
+@ 5
+tablo: Devi korkutan üç oyun|Söz;Gerçek|{ქვას ვწურავ};{ყველი იყო}|{ჰაერს ვაბნელებ};{ნაცარი იყო}|{ძლიერი ვარ};{ჭკვიანი იყო}
+anlat: Masalın gücü iki bilgiden gelir: Biz peynir olduğunu biliriz, dev bilmez. Dinleyenin kişiden çok bildiği bu duruma edebiyatta “dramatik ironi” denir. Gülmemizin nedeni odur.
+anlat: Devin evindeki ikinci gece. Bu bölümü ders için, masalın havasında biz yazdık:
+oku: იმ ღამეს ნაცარქექია დევის სახლში დარჩა. = O gece Natsarkekia devin evinde kaldı.
+oku: დევმა უთხრა: „ხვალ ერთად ვისადილოთ. შენ წყალი მოიტანე, მე შეშას მოვიტან“. = Dev ona “Yarın birlikte yemek yiyelim. Sen su getir, ben odun getireyim,” dedi.
+oku: დევის ქვევრი კი სახლის სიმაღლე იყო. = Devin küpü ise ev yüksekliğindeydi.
+oku: ნაცარქექიამ ნიჩაბი აიღო და ჭის გარშემო თხრა დაიწყო. = Natsarkekia bir kürek alıp kuyunun çevresini kazmaya başladı.
+oku: „რას აკეთებ?“ – ჰკითხა დევმა. = Dev “Ne yapıyorsun?” diye sordu.
+oku: „რატომ ვიარო ათჯერ? მთელ ჭას მოვიტან!“ = “Neden on kez gidip geleyim? Bütün kuyuyu getireceğim!”
+oku: დევს ფერი დაეკარგა: „არა, არა! წყალს მე მოვიტან, შენ დაისვენე!“ = Devin rengi attı: “Hayır, hayır! Suyu ben getiririm, sen dinlen!”
+oku: ნაცარქექიამ თვალები დახუჭა და გაიღიმა. = Natsarkekia gözlerini yumup gülümsedi.
+soz: შეშა = odun
+soz: ქვევრი = büyük toprak küp
+soz: ნიჩაბი = kürek
+soz: ჭა = kuyu
+soz: თხრა = kazma
+soz: გარშემო = çevresinde
+soz: სიმაღლე = yükseklik
+soz: გაიღიმა = gülümsedi
+yanlis: {დევი უთხრა: „დაისვენე!“}|{დევმა უთხრა: „დაისვენე!“}|{უთხრა} (ona dedi): söyleyen {-მა} alır.
+orn: ჭა ღრმაა და წყალი ცივი. = Kuyu derin, suyu soğuk.
+orn: ბაბუამ ზამთრისთვის შეშა მოამზადა. = Dedem kış için odun hazırladı.
+soz: ღრმა = derin
+soz: მოამზადა = hazırladı
+[dene]
+sec|Natsarkekia neden kuyunun çevresini kazdı?|Suyu taşımaktan kurtulmak için|Hazine aramak için;Kuyuyu onarmak için;Devi düşürmek için|Dev korkup işi üstlendi.
+sec|“Dramatik ironi” nedir?|Dinleyenin kişiden çok bilmesi|Kişinin çok konuşması;Masalın kötü bitmesi;Kafiyeli anlatım|Biz peyniri biliyoruz, dev bilmiyor.
+[test]
+sirala|“Dev ona suyu ben getiririm, dedi.”|{დევმა უთხრა: წყალს მე მოვიტან.}|{დევი}|Söyleyen {-მა} alır.
+sec|Natsarkekiaʼnın gerçek gücü nedir?|aklı|kasları;kılıcı;hazinesi|Hiç güç kullanmadı.
+dinle|{მთელ ჭას მოვიტან!}|Bütün kuyuyu getireceğim!|Bütün gün bekleyeceğim!;Kuyu çok derin!;Kuyuya düştüm!|{ჭა} kuyu
+
+@ 6
+tablo: Masalın iskeleti|Bölüm;Kalıp|giriş;{იყო და არა იყო რა}|düğüm;{ერთ დღეს ...}|üç deneme;{პირველად, მეორედ, მესამედ}|çözüm;{ბოლოს ...}|çıkış;{ჭირი იქა, ლხინი აქა}
+anlat: Neden üç? Birinci deneme kuralı öğretir, ikincisi yineler, üçüncüsü şaşırtır. Dinleyen “yine öyle olacak” derken masal yön değiştirir. Fıkralar da böyle kurulur!
+yanlis: {სამი ძმები იყვნენ.}|{სამი ძმა იყო.}|Sayıdan sonra ad tekil, fiil de tekil
+soz: პირველად = ilk kez, önce
+soz: მეორედ = ikinci kez
+soz: მესამედ = üçüncü kez
+soz: კვანძი = düğüm
+soz: ხალხი = halk
+soz: თაობა = kuşak, nesil
+soz: ზეპირი = sözlü
+orn: პირველად დამარცხდა, მეორედ დამარცხდა, მესამედ გაიმარჯვა. = Birincide yenildi, ikincide yenildi, üçüncüde kazandı.
+orn: ზღაპარი თაობიდან თაობაზე გადადის. = Masal kuşaktan kuşağa geçer.
+orn: ბებიები ზღაპრებს ზეპირად ჰყვებოდნენ. = Nineler masalları ezberden anlatırdı.
+orn: ამ ზღაპარს ბევრი ვარიანტი აქვს. = Bu masalın pek çok değişkesi var.
+soz: დამარცხდა = yenildi
+soz: გაიმარჯვა = kazandı, zafer kazandı
+soz: ჰყვებოდნენ = anlatırlardı
+kultur: Gürcü edebiyatının en sevilen öykü kitaplarından biri Sulhan-Saba Orbelianiʼnin “Yalanın Bilgeliği” ({სიბრძნე სიცრუისა}) adlı yapıtıdır. 17. yüzyılın sonlarında yazılmış masal, fıkra ve öğütlü kısa öykülerden oluşur. Adı bir bilmece gibidir: Masal uydurmadır, ama söylediği doğrudur!
+soz: სიცრუე = yalan
+[dene]
+sec|Masalda neden üç deneme olur?|Kural kurulur, yinelenir, üçüncüde bozulur.|Üç sayısı en büyük sayıdır.;Masal kısa kalsın diye.;Dinleyen uyusun diye.|Üçüncüsü şaşırtır.
+sec|“Yalanın Bilgeliği” kitabını kim yazdı?|Sulhan-Saba Orbeliani|Şota Rustaveli;Akaki Tsereteli;Marjory Wardrop|Kültür kutusunda anlatıldı.
+[test]
+esle|Bölümü kalıbıyla eşleştir.|giriş={იყო და არა იყო რა};düğüm={ერთ დღეს};çözüm={ბოლოს};çıkış={ჭირი იქა, ლხინი აქა}||Masalın iskeleti
+sirala|“Masal kuşaktan kuşağa geçer.”|{ზღაპარი თაობიდან თაობაზე გადადის.}|{თაობას}|{-იდან ... -ზე}
+sec|{მესამედ გაიმარჯვა} ne demektir?|üçüncü kez denediğinde kazandı|üç kez kazandı;üçüncü oldu;üç kişi kazandı|{მესამედ} üçüncüde
+
+@ 7|Dinleme|Radyoda masal saati
+anlat: Radyoda sunucu Lia, dinleyicilerle birlikte masal kuruyor. Herkes bir cümle ekliyor! Dinle: Masal nereden nereye gidiyor?
+kon: ლია: იყო და არა იყო რა, იყო ერთი ბაყაყი. გისმენთ, საბა! = Bir varmış bir yokmuş, bir kurbağa varmış. Seni dinliyoruz Saba!
+kon: საბა: ამ ბაყაყს ძალიან უნდოდა სიმღერა, მაგრამ მხოლოდ ყიყინებდა. = Bu kurbağa şarkı söylemeyi çok istermiş ama yalnız vıraklarmış.
+kon: ლია: შესანიშნავია! ახლა ნინო. = Harika! Şimdi Nino.
+kon: ნინო: ერთ დღეს ის ბულბულთან მივიდა და უთხრა: „მასწავლე!“ = Bir gün bülbüle gidip “Bana öğret!” demiş.
+kon: ლია: და ბულბულმა? ბაბუა ილია, გისმენთ! = Peki bülbül? İlia Dede, sizi dinliyoruz!
+kon: ილია: ბულბულმა უპასუხა: „მე ღამით ვმღერი. ღამით მოდი“. = Bülbül “Ben gece öterim. Gece gel,” diye yanıtlamış.
+kon: საბა: ბაყაყი მოვიდა, მაგრამ სანამ ბულბული მღეროდა, მას ჩაეძინა! = Kurbağa gelmiş ama bülbül öterken uyuyakalmış!
+kon: ნინო: და ასე ყოველ ღამე! = Her gece de böyle olmuş!
+kon: ილია: ამიტომ დღემდე ვერ ისწავლა. ჭირი იქა, ლხინი აქა! = Bu yüzden bugün bile öğrenememiş. Dert orada, şenlik burada!
+soz: მასწავლე! = bana öğret!
+soz: გისმენთ = sizi (seni) dinliyoruz
+soz: უნდოდა = istiyordu
+soz: ყიყინებდა = vıraklıyordu
+soz: ბულბული = bülbül
+soz: ჩაეძინა = uyuyakaldı
+soz: დღემდე = bugüne dek
+soz: გადაცემა = yayın, program
+tablo: Kim ne ekledi?|Kişi;Görevi|{ლია};girişi yaptı|{საბა};kahramanın dileğini verdi|{ნინო};yola çıkardı|{ილია};sonucu bağladı
+yanlis: {სანამ ბულბულმა მღეროდა}|{სანამ ბულბული მღეროდა}|Süren geçmişte yapan ek almaz.
+orn: სანამ დედა ამზადებდა, მე მაგიდა გავაწყვე. = Annem hazırlarken ben sofrayı kurdum.
+orn: ამ გადაცემას ყოველ კვირა საღამოს ვუსმენ. = Bu yayını her pazar akşamı dinlerim.
+soz: სანამ = -ken; -e kadar
+soz: გავაწყვე = (sofrayı) kurdum
+anlat: Dinleme görevi: Ailenle ya da arkadaşlarınla zincir masal kurun: Her kişi tek cümle eklesin, üç turda bitsin. Sonra masalı sen baştan anlat.
+[dene]
+sec|Kurbağa ne istiyordu?|şarkı söylemeyi|uçmayı;uyumayı;yüzmeyi|{ძალიან უნდოდა სიმღერა}
+sec|Kurbağa neden öğrenemedi?|Bülbül öterken uyuyakaldı.|Bülbül gelmedi.;Sesi kısıldı.;Geç kaldı.|{მას ჩაეძინა}
+dinle|{ღამით მოდი!}|Gece gel!|Gece git!;Gece uyu!;Gündüz gel!|{ღამით} geceleyin
+sirala|“Kurbağa şarkı söylemeyi çok istiyordu.”|{ბაყაყს ძალიან უნდოდა სიმღერა.}|{ბაყაყი}|{უნდოდა}: isteyen {-ს} alır.
+yaz|“Kurbağa” sözcüğünü Gürcüce yaz.|{ბაყაყი}||{ბა-ყა-ყი}
+[test]
+sec|Bülbül neden “gece gel” dedi?|Gece öttüğü için|Gündüz sıcak olduğu için;Kurbağadan korktuğu için;Gündüz uyuduğu için|{მე ღამით ვმღერი}
+dinle|{ამიტომ დღემდე ვერ ისწავლა.}|Bu yüzden bugün bile öğrenemedi.|Bu yüzden bugün öğreniyor.;Çünkü dün öğrendi.;Öğrenince sevindi.|{დღემდე} bugüne dek
+esle|Kişiyi eklediğiyle eşleştir.|{ლია}=giriş;{საბა}=dilek;{ნინო}=bülbüle gidiş;{ილია}=bitiş||Zincir masal
+sirala|“Bülbül öterken kurbağa uyuyakaldı.”|{სანამ ბულბული მღეროდა, ბაყაყს ჩაეძინა.}|{ბულბულმა}|{სანამ} -ken
+sec|Boşluğa ne gelir? {___ დედა ამზადებდა, მე ვთამაშობდი.}|{სანამ}|{თუ};{ამიტომ};{რომელიც}|-ken
+yaz|“Bülbül” sözcüğünü Gürcüce yaz.|{ბულბული}||{ბულ-ბუ-ლი}
+sec|Bu masal hangi soruyu yanıtlar?|Kurbağa neden vıraklar?|Bülbül neden uçar?;Gece neden karanlıktır?;Radyo nasıl çalışır?|“Neden” masalı
+sec|{ვერ ისწავლა} ile {არ ისწავლა} farkı nedir?|biri öğrenemedi, öteki öğrenmedi|ikisi aynı;biri gelecek zaman;biri soru|{ვერ} yapamamak, {არ} yapmamak
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özeti oku. Sonra masalını yüksek sesle, girişi ve çıkışı söyleyerek anlat.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Üç kardeş ses;{ბ – ფ – პ}|Duyulan geçmiş;{ნინოს დაუწერია}|Geçişsiz;{წასულა, დაკარგულა}|Meğer;{თურმე ...}|Görünüşe göre;{როგორც ჩანს}|-ken;{სანამ ბულბული მღეროდა}
+anlat: Çeviri tuzağı: Türkçe masal “-miş”le akar: “Bir dev varmış, dağda yaşarmış.” Gürcüceye düz ve süren geçmişle çevir: {იყო ერთი დევი, მთაში ცხოვრობდა.} “-miş” dizisini yalnız şaşırma ve çıkarım için sakla.
+yanlis: {ერთი დევი ყოფილა და მთაში უცხოვრია.} (masal anlatırken)|{იყო ერთი დევი, მთაში ცხოვრობდა.}|Masalın zamanı: düz ve süren geçmiş
+orn: იყო ერთი დევი, რომელიც ბავშვებს ზღაპრებს უყვებოდა. = Bir dev varmış, çocuklara masal anlatırmış.
+orn: თურმე ეს დევი ძალიან მარტო ყოფილა. = Meğer bu dev çok yalnızmış.
+orn: მას შემდეგ სოფელს აღარ ეშინოდა. = O günden sonra köy artık korkmazmış.
+soz: უყვებოდა = (ona) anlatırdı
+soz: მარტო = yalnız
+soz: ეშინოდა = korkuyordu
+soz: მას შემდეგ = o zamandan beri
+oku: დევი, რომელსაც არ ეძინა = Uyuyamayan dev
+oku: მაღალ მთაზე ერთი დევი ცხოვრობდა. ყოველ ღამე ის ისე ხმამაღლა ოხრავდა, რომ სოფელს არ ეძინა. = Yüksek bir dağda bir dev yaşarmış. Her gece öyle yüksek sesle iç çekermiş ki köy uyuyamazmış.
+oku: „ალბათ მშიერია“, – თქვა მეფუნთუშემ და პური გაუგზავნა. დევი ისევ ოხრავდა. = Fırıncı “Herhâlde aç,” deyip ekmek göndermiş. Dev yine iç çekmiş.
+oku: „ალბათ სცივა“, – თქვა მკერავმა და საბანი გაუგზავნა. ისევ ოხრავდა. = Terzi “Herhâlde üşüyor,” deyip yorgan göndermiş. Yine iç çekmiş.
+oku: მესამე ღამეს პატარა გოგონა ავიდა მთაზე და პირდაპირ ჰკითხა: „რა გაწუხებს?“ = Üçüncü gece küçük bir kız dağa çıkıp doğrudan “Seni üzen ne?” diye sormuş.
+oku: „არავინ მიყვება ძილის წინ ზღაპარს“, – უპასუხა დევმა. = Dev “Uykudan önce kimse bana masal anlatmıyor,” diye yanıtlamış.
+oku: გოგონამ დაიწყო: „იყო და არა იყო რა, იყო ერთი დევი ...“ = Kız “Bir varmış bir yokmuş, bir dev varmış...” diye başlamış.
+oku: მეორე სტრიქონზე დევს უკვე ეძინა. და სოფელსაც. = İkinci tümcede dev uyumuş bile. Köy de.
+soz: ოხრავდა = iç çekiyordu
+soz: საბანი = yorgan
+soz: მეფუნთუშე = fırıncı
+soz: პირდაპირ = doğrudan
+soz: რა გაწუხებს? = seni rahatsız eden ne?
+soz: ძილის წინ = uykudan önce
+soz: მშიერი = aç
+kultur: Gürcüce masalların devi {დევი} her zaman kötü değildir; çoğu kez saf ve kandırılmaya yatkındır. Türkçedeki “dev” ile aynı sözcüktür: İkisi de Farsça “dîv”den gelir. Bir sözcük, iki dilde aynı masal kişisine dönüşmüş!
+anlat: Yazma görevi: Bu masalın dördüncü gecesini yaz (en az sekiz cümle). Bir {თურმე}, bir {სანამ}, bir {მას შემდეგ} kullan.
+[dene]
+sec|Dev neden uyuyamıyordu?|Kimse ona masal anlatmıyordu.|Açtı.;Üşüyordu.;Köyden korkuyordu.|{არავინ მიყვება ... ზღაპარს}
+sec|Küçük kız ötekilerden farklı ne yaptı?|Doğrudan sordu.|Ekmek götürdü.;Bağırdı.;Kaçtı.|{პირდაპირ ჰკითხა}
+sirala|“Meğer bu dev çok yalnızmış.”|{თურმე ეს დევი ძალიან მარტო ყოფილა.}|{იყო}|{თურმე ... ყოფილა}
+yaz|“Dev” sözcüğünü Gürcüce yaz.|{დევი}||{დე-ვი}
+dinle|{რა გაწუხებს?}|Seni üzen ne?|Ne istiyorsun?;Neredesin?;Ne içiyorsun?|{გაწუხებს} seni rahatsız ediyor
+[test]
+sec|Fırıncı ile terzinin yanlışı neydi?|Sormadan tahmin ettiler.|Çok geç kaldılar.;Deve kızdılar.;Hediye vermediler.|{ალბათ ...}
+sirala|“Dağda bir dev yaşardı.”|{მთაზე ერთი დევი ცხოვრობდა.}|{დევმა}|Süren geçmişte yapan ek almaz.
+dinle|{მას შემდეგ სოფელს აღარ ეშინოდა.}|O günden sonra köy artık korkmadı.|Köy çok korktu.;Köy uzaktaydı.;O gün köye gittiler.|{აღარ} artık değil
+sec|Masal çevirirken Türkçe “-miş” için hangi biçimi seçersin?|düz ve süren geçmiş|gelecek zaman;yalnız “-miş” dizisi;emir|{იყო, ცხოვრობდა}
+yaz|“Masal” sözcüğünü Gürcüce yaz.|{ზღაპარი}||{ზღა-პა-რი}
+sec|Boşluğa ne gelir? {როგორც ___, ღამით უწვიმია.}|{ჩანს}|{იყო};{თურმე};{მინდა}|Görünüşe göre
+esle|İki yarıyı birleştir.|{თურმე კატა}={გაქცეულა};{ნინოს წერილი}={დაუწერია};{იყო და}={არა იყო რა};{სანამ მღეროდა,}={ჩაეძინა}||Ünitenin kalıpları
+sec|{დევი} sözcüğü Türkçeyle neden ortaktır?|İkisi de Farsçadan geldiği için|Rastlantı olduğu için;Gürcüceden alındığı için;İkisi de Latince olduğu için|“dîv”
+
+@@
+sec|{დაგვიწერია} kimin işidir?|bizim|benim;senin;onların|{გვ-} biz
+dinle|{თურმე ძაღლი გაქცეულა.}|Meğer köpek kaçmış.|Köpek koşuyor.;Köpek kaçacak.;Meğer köpek uyumuş.|{გაქცეულა} kaçmış
+sirala|“Görünüşe göre gece yağmur yağmış.”|{როგორც ჩანს, ღამით უწვიმია.}|{იწვიმებს}|{უწვიმია} yağmış
+sec|{კუდი} ile {ქუდი} hangi sesle ayrılır?|patlamalı ve soluklu “k” ile|ünlüyle;son sesle;vurguyla|{კ – ქ}
+yaz|“Kuyruk” sözcüğünü Gürcüce yaz.|{კუდი}||patlamalı {კ}

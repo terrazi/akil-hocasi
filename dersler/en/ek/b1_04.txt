@@ -1,0 +1,284 @@
+@ 1
+tablo: Result or activity?|Result: have done;Activity: have been doing|{I've painted the door. (Look!)};{I've been painting. (My hands!)}|{She's written two letters.};{She's been writing all day.}|{He's read the book.};{He's been reading it for a week.}
+tablo: Since or for?|since + start;for + length|{since Monday};{for three days}|{since 2020};{for six years}|{since breakfast};{for two hours}|{since I was born};{for ages}
+anlat: Bir hile: Soruda {How long ...?} varsa yanıt çoğu kez {have been ... -ing} olur. Soruda {How many ...?} varsa sonuç sayılıyordur: {have done}. {How long have you been reading? How many pages have you read?}
+yanlis: {I am waiting here since two o'clock.}|{I've been waiting here since two o'clock.}|{since} varsa {have been}
+yanlis: {I've been having this cat for years.}|{I've had this cat for years.}|Sahip olmak: durum fiili
+soz: for ages = çok uzun zamandır
+soz: lately = son zamanlarda
+soz: recently = yakınlarda, son günlerde
+soz: breath = nefes
+soz: tired = yorgun
+soz: paint = boyamak
+soz: practise = alıştırma yapmak
+orn: I've been feeling tired lately. = Son zamanlarda kendimi yorgun hissediyorum.
+orn: How many pages have you read so far? = Şimdiye dek kaç sayfa okudun?
+orn: She's been practising the same song for ages. = Çok uzun zamandır aynı şarkıyı çalışıyor.
+orn: They've known each other since they were babies. = Bebekliklerinden beri birbirlerini tanıyorlar.
+soz: so far = şimdiye dek
+kon: Mum: Why are you out of breath? = Neden nefes nefesesin?
+kon: Lola: I've been cleaning my room. = Odamı temizliyordum.
+kon: Mum: Wonderful! Have you finished? = Harika! Bitirdin mi?
+kon: Lola: Not yet. I've been cleaning it since breakfast. = Henüz değil. Kahvaltıdan beri temizliyorum.
+kon: Mum: And how much have you cleaned? = Peki ne kadarını temizledin?
+kon: Lola: One shelf. I found my old comics. = Bir raf. Eski çizgi romanlarımı buldum.
+kon: Mum: So you've been reading. = Yani okuyordun.
+kon: Lola: I've been checking them for dust! = Tozlu mu diye bakıyordum!
+soz: dust = toz
+soz: comic = çizgi roman
+[dene]
+sec|Lola aslında ne yapıyordu?|çizgi roman okuyordu|uyuyordu;yemek yapıyordu;dans ediyordu|{So you've been reading.}
+sec|Boşluğa ne gelir? {She's lived here ___ 2020.}|{since}|{for};{from};{ago}|Başlangıç noktası: {since}
+[test]
+esle|Süreyi sözcükle eşleştir.|{Monday}={since};{three days}={for};{yesterday}={saw};{at the moment}={am seeing}||Zaman sözcüğü fiili seçer.
+sirala|“Şimdiye dek kaç sayfa okudun?”|{How many pages have you read so far?}|{long}|Sayı: {have read}
+sec|Hangisi doğru?|{I've had this bag for years.}|{I've been having this bag for years.};{I'm having this bag for years.};{I have this bag since years.}|{have} (sahip olmak) durum fiilidir.
+
+@ 2
+tablo: The order of an English sentence|Who?;Does;What?;Where?;When?|{Tom};{ate};{a pie};{in the park};{today}|{We};{saw};{a film};{at home};{last night}|{She};{plays};{chess};{at school};{on Fridays}
+tablo: Two objects, two ways|Person first;Thing first|{Give me the map.};{Give the map to me.}|{I sent Ann a card.};{I sent a card to Ann.}|{He bought her a hat.};{He bought a hat for her.}
+anlat: {to} mu, {for} mu? Bir şey elden ele geçiyorsa {to} ({give, send, show, tell}); birisi için yapılıyor ya da alınıyorsa {for} ({buy, make, cook, find}).
+yanlis: {He explained me the rule.}|{He explained the rule to me.}|{explain} kişi önce almaz.
+yanlis: {I like very much this song.}|{I like this song very much.}|Fiil ile nesnenin arası boş kalır.
+soz: explain = açıklamak
+soz: order = sıra; sipariş
+soz: adverb = zarf, belirteç
+soz: adjective = sıfat, önad
+soz: preposition = edat, ilgeç
+soz: chase = kovalamak
+soz: headline = manşet
+orn: She made me a cup of tea. = Bana bir fincan çay yaptı.
+orn: She made a cup of tea for me. = Benim için bir fincan çay yaptı.
+orn: Can you explain this sentence to me? = Bana bu tümceyi açıklar mısın?
+orn: The headline was “Man bites dog”. = Manşet “Adam köpeği ısırdı” idi.
+kon: Finn: The mouse chased the cat. = Fare kediyi kovaladı.
+kon: Lola: You mean the cat chased the mouse. = Kedi fareyi kovaladı demek istiyorsun.
+kon: Finn: No. I mean what I say. = Hayır. Ne diyorsam onu.
+kon: Lola: But the cat is ten times bigger! = Ama kedi on kat büyük!
+kon: Finn: Yes. And the mouse had a drum. = Evet. Farenin de davulu vardı.
+kon: Lola: OK. The word order was right. The world wasn't. = Tamam. Sözcük sırası doğruymuş. Dünya değilmiş.
+[dene]
+sec|{The mouse chased the cat.} Kim kaçıyor?|kedi|fare;ikisi de;kimse|Özne fare, nesne kedi
+sec|Boşluğa ne gelir? {She bought a scarf ___ him.}|{for}|{to};{at};{of}|Almak: {for}
+[test]
+esle|Fiili edatıyla eşleştir.|{give it}={to me};{make it}={for me};{explain it}={to her};{cook it}={for them}||{to} mu, {for} mu?
+sirala|“Bana bu kuralı açıklar mısın?”|{Can you explain this rule to me?}|{for}|{explain ... to}
+sec|Hangi sıra doğrudur?|{She plays chess at school on Fridays.}|{She plays at school chess on Fridays.};{She on Fridays plays chess at school.};{On Fridays plays she chess at school.}|Kim, ne yapar, neyi, nerede, ne zaman
+
+@ 3
+tablo: Trip words|Word;Meaning;Example|{journey};A'dan B'ye;{a long train journey}|{trip};git, dön;{a school trip}|{voyage};deniz, uzay;{a voyage to Mars}|{tour};gezip görmek;{a tour of the castle}|{travel};genel;{I love travelling.}
+tablo: Medieval jobs, modern surnames|Job;Surname|{makes bread};{Baker}|{works with metal};{Smith}|{makes barrels};{Cooper}|{makes clothes};{Taylor}|{builds roofs};{Thatcher}
+anlat: Bugün İngilterede en yaygın soyadı {Smith}tir, çünkü her köyde bir demirci vardı. {Taylor} ise {tailor} (terzi) sözcüğünün eski yazımıdır: soyadlar eski yazımı saklar!
+yanlis: {We had a good travel.}|{We had a good trip.}|{travel} ad olarak tek bir gezi için kullanılmaz.
+yanlis: {I travelled on horse.}|{I travelled on horseback.}|Kalıp: {on horseback}
+soz: tour = tur, gezi
+soz: surname = soyadı
+soz: blacksmith = demirci
+soz: tailor = terzi
+soz: roof = çatı
+soz: barrel = fıçı
+soz: route = yol, güzergâh
+soz: destination = varış yeri
+orn: The journey matters more than the destination. = Yolculuk, varılacak yerden daha önemlidir.
+orn: Our guide gave us a tour of the old inn. = Rehberimiz bize eski hanı gezdirdi.
+orn: His surname is Baker, but he can't boil an egg. = Soyadı Baker (Fırıncı) ama yumurta bile haşlayamaz.
+orn: Which route shall we take? = Hangi yoldan gidelim?
+soz: matter = önemli olmak
+soz: boil = haşlamak, kaynatmak
+[dene]
+sec|Uzaya yapılan uzun yolculuk için hangisi?|{voyage}|{trip};{tour};{inn}|deniz ya da uzay
+sec|{Taylor} soyadının atası ne iş yapardı?|terzilik|fırıncılık;demircilik;çatıcılık|{tailor}
+[test]
+esle|Mesleği soyadıyla eşleştir.|{metal}={Smith};{bread}={Baker};{clothes}={Taylor};{barrels}={Cooper}||Soyadlar meslek saklar.
+sirala|“Hangi yoldan gidelim?”|{Which route shall we take?}|{will}|Öneri sorusu: {shall we}
+sec|Boşluğa ne gelir? {Did you have a good ___?} (kısa gezi)|{trip}|{travel};{voyage to sea};{travelling a}|{have a good trip}
+
+@ 4
+tablo: Keep the chat alive|Do;Example|answer + detail;{I'm a nurse. I work at night.}|ask back;{And you?}|show interest;{Really? That sounds hard.}|find common ground;{Me too!}|end politely;{It was lovely talking to you.}
+anlat: İngilizler yabancıyla en çok hava durumunu konuşur: {Lovely day, isn't it?} Bu bir bilgi sorusu değil, “seninle konuşmaya hazırım” demektir. Yanıt hep olumludur: {Yes, it is!}
+yanlis: {What is your job? How much money do you earn?}|{What do you do? Do you enjoy it?}|Yabancıya parayı sormak kaba sayılır.
+yanlis: {It's a lovely day, is it?}|{It's a lovely day, isn't it?}|Olumluya olumsuz kuyruk
+soz: small talk = havadan sudan konuşma
+soz: stranger = yabancı (tanımadık)
+soz: weather = hava durumu
+soz: polite = kibar
+soz: common = ortak; yaygın
+soz: earn = kazanmak (para)
+soz: seat = koltuk, oturacak yer
+orn: Is this seat taken? = Burası dolu mu?
+orn: That sounds interesting! = İlginç duruyor!
+orn: Lovely day, isn't it? = Ne güzel gün, değil mi?
+orn: It was lovely talking to you. = Sizinle konuşmak güzeldi.
+kon: Woman: Lovely day, isn't it? = Ne güzel gün, değil mi?
+kon: Can: It's raining. = Yağmur yağıyor.
+kon: Woman: Yes, but it's warm rain. = Evet ama ılık bir yağmur.
+kon: Can: I've been waiting for the bus for forty minutes. = Kırk dakikadır otobüs bekliyorum.
+kon: Woman: Oh, this isn't a bus stop, dear. = Ah, burası otobüs durağı değil canım.
+kon: Can: What?! Then what are you waiting for? = Ne?! O zaman siz ne bekliyorsunuz?
+kon: Woman: Somebody to talk to! = Konuşacak birini!
+kon: Can: ... Lovely day, isn't it? = ... Ne güzel gün, değil mi?
+soz: bus stop = otobüs durağı
+[dene]
+sec|Kadın ne bekliyordu?|konuşacak birini|otobüsü;yağmurun dinmesini;kocasını|{Somebody to talk to!}
+sec|{Lovely day, isn't it?} aslında ne demektir?|Konuşalım mı?|Hava raporu ver!;Şemsiyen var mı?;Gitmem gerek.|Sohbet kapısı
+[test]
+esle|Sözü göreviyle eşleştir.|{And you?}=soruyu geri verir;{Really?}=ilgi gösterir;{Me too!}=ortak yön bulur;{It was lovely talking to you}=kibarca bitirir||Sohbetin dört aracı
+sirala|“Ne güzel bir gün, değil mi?”|{It is a lovely day, isn't it?}|{does}|Kuyruk soru
+dinle|{Is this seat taken?}|Burası dolu mu?|Koltuğu aldınız mı?;Oturmaz mısınız?;Bu koltuk kırık mı?|{taken} dolu
+
+@ 5
+tablo: Same mistake, twice|Who?;What weakness?;Result|{the cock};{pride};{caught by the fox}|{the fox};{pride};{lost his dinner}
+anlat: Masal bir ayna gibi kurulmuş: Tilki horozu övgüyle, horoz da tilkiyi övgüyle kandırır. Aynı silah el değiştirir. Buna “simetrik kurgu” denir.
+anlat: Pertelote ne düşündü? Tavuğun günlüğünden bir sayfa (ders için yazıldı):
+oku: Dear diary, what a day! = Sevgili günlük, ne gündü ama!
+oku: Last night Chanticleer woke me up at three. He had been dreaming about a red animal. = Dün gece Chanticleer beni üçte uyandırdı. Düşünde kırmızı bir hayvan görüyormuş.
+oku: “It's only your dinner,” I said. “You've been eating too many worms.” = “Yalnızca yemekten,” dedim. “Çok solucan yiyorsun.”
+oku: I was wrong, but I'm not going to tell him. = Yanılmışım ama ona söylemeyeceğim.
+oku: This morning the red animal came. It had a bushy tail and very good manners. = Bu sabah kırmızı hayvan geldi. Gür bir kuyruğu ve çok iyi görgüsü vardı.
+oku: I've been thinking about it all evening. The fox didn't use his teeth. He used his tongue. = Bütün akşam bunu düşünüyorum. Tilki dişlerini kullanmadı. Dilini kullandı.
+oku: Chanticleer has been sitting in the tree since noon. He says that he is “guarding us”. = Chanticleer öğleden beri ağaçta oturuyor. “Bizi koruduğunu” söylüyor.
+oku: I've put some corn on the lowest branch. He'll come down when he's hungry. Heroes always do. = En alçak dala biraz mısır koydum. Acıkınca iner. Kahramanlar hep iner.
+soz: diary = günlük (defter)
+soz: worm = solucan|foto/1fab1
+soz: manners = görgü, davranış
+soz: bushy = gür, çalı gibi
+soz: branch = dal
+soz: corn = mısır, tahıl|foto/1f33d
+soz: noon = öğle
+soz: guard = korumak, nöbet tutmak
+yanlis: {He is sitting in the tree since noon.}|{He has been sitting in the tree since noon.}|{since} + {has been}
+orn: Good manners cost nothing. = Görgü bedavadır.
+orn: Never trust a stranger who loves your voice too much. = Sesine fazla bayılan yabancıya asla güvenme.
+soz: trust = güvenmek
+[dene]
+sec|Pertelote düşün nedenini ne sanmıştı?|çok yemek|korku;hava;hastalık|{too many worms}
+sec|Tilkinin asıl silahı neydi?|{his tongue}|{his teeth};{his tail};{his legs}|tatlı dil
+[test]
+sirala|“Öğleden beri ağaçta oturuyor.”|{He has been sitting in the tree since noon.}|{for}|Başlangıç: {since}
+sec|Pertelote mısırı neden alçak dala koydu? (çıkarım)|Onun kolayca inmesini istiyor.|Tilkiyi yakalamak istiyor.;Kendisi yiyecek.;Kuşlara veriyor.|{He'll come down when he's hungry}
+dinle|{Good manners cost nothing.}|Görgü bedavadır.|Güzel giysiler pahalıdır.;Bir şeye para verme.;İyi adam azdır.|{manners} görgü
+
+@ 6
+tablo: Chaucer's trick: one small detail|Person;Detail|{the miller};{a mouth like an oven}|{the squire};{a coat full of flowers}|{the nun};{perfect table manners}|{the clerk};{a horse as thin as a rake}
+anlat: Tek ayrıntı neden yeter? Çünkü okur gerisini kendisi tamamlar. “Bay Finch dikkatli biridir” dersen unutulur. “Bay Finch şemsiyesine şemsiye kılıfı, kılıfına da adını dikmiş” dersen unutulmaz.
+yanlis: {He was a man with thin.}|{He was a thin man.}|Sıfat addan önce
+soz: detail = ayrıntı
+soz: oven = fırın
+soz: portrait = portre
+soz: reader = okur
+soz: print = basmak (kitap)
+soz: press = baskı makinesi; basmak
+soz: copy = kopya, nüsha
+soz: laugh at = -e gülmek
+orn: One small detail is better than ten adjectives. = Küçük bir ayrıntı on sıfattan iyidir.
+orn: His mouth was as big as an oven. = Ağzı bir fırın kadar büyüktü.
+orn: Chaucer laughs at people, but he likes them. = Chaucer insanlara güler ama onları sever.
+orn: Readers have been laughing at these jokes for six hundred years. = Okurlar altı yüz yıldır bu şakalara gülüyor.
+kultur: William Caxton, İngiltereʼnin ilk basımevini 1476ʼda Westminsterʼda kurdu. Orada bastığı ilk büyük kitap “Canterbury Öyküleri” oldu! Bu ilk baskıdan bugün yalnız çok az sayıda kitap kalmıştır.
+anlat: Bir portre örneği. Ayrıntıyı bul:
+oku: My neighbour Mr Gray has been wearing the same hat since 1998. = Komşum Bay Gray 1998ʼden beri aynı şapkayı takıyor.
+oku: It's green, and there is a small bird on it. The bird isn't real, but he says good morning to it. = Yeşildir ve üstünde küçük bir kuş vardır. Kuş gerçek değildir ama o ona günaydın der.
+oku: He has never told me why. = Bana nedenini hiç söylemedi.
+oku: Last winter the hat blew away. The whole street ran after it. = Geçen kış şapka uçtu. Bütün sokak peşinden koştu.
+oku: Then I understood: it wasn't his hat any more. It was ours. = O zaman anladım: O artık onun şapkası değildi. Bizimdi.
+soz: blow – blew – blown = uçurmak, esmek
+soz: ours = bizimki
+[dene]
+sec|Bay Grayʼi unutulmaz yapan ayrıntı ne?|kuşlu şapkası|sesi;evi;arabası|{he says good morning to it}
+sec|Caxtonʼın bastığı ilk büyük kitap hangisiydi?|“Canterbury Öyküleri”|“Beowulf”;bir sözlük;bir gazete|1476
+[test]
+esle|Kişiyi ayrıntısıyla eşleştir.|{the miller}=fırın gibi ağız;{the squire}=çiçekli giysi;{the clerk}=sıska at;{Mr Gray}=kuşlu şapka||Küçük ayrıntı, büyük portre
+sirala|“1998ʼden beri aynı şapkayı takıyor.”|{He has been wearing the same hat since 1998.}|{for}|{since} + yıl
+sec|Son tümcedeki {ours} ne anlatıyor?|Şapka sokağın ortak anısı oldu.|Şapkayı satın aldılar.;Şapkayı çaldılar.;Şapka kayboldu.|Bütün sokak peşinden koştu.
+
+@ 7|Konuşma|The storytelling contest
+anlat: Bir handa öykü yarışması! Hancı Bess üç konuğu dinliyor. Ödül bir kase çorba. Kim kazanmalı?
+kon: Bess: Rules! One minute each, and no real names. Who's first? = Kurallar! Herkese bir dakika, gerçek ad yok. İlk kim?
+kon: Merchant: I've been selling hats for twenty years. Once I sold a hat to a horse. = Yirmi yıldır şapka satıyorum. Bir keresinde bir ata şapka sattım.
+kon: Bess: How did it pay? = Nasıl ödedi?
+kon: Merchant: It didn't. I'm still running after it. = Ödemedi. Hâlâ peşinden koşuyorum.
+kon: Bess: Not bad! Next! = Fena değil! Sıradaki!
+kon: Nurse: A man came to me and said, “I've been invisible since Monday.” = Bir adam gelip “Pazartesiden beri görünmezim,” dedi.
+kon: Bess: And what did you say? = Siz ne dediniz?
+kon: Nurse: I said, “Tell him I can't see him now.” = “Ona söyleyin, şu an kendisini göremem,” dedim.
+kon: Bess: Ha! And you, sir, in the corner? = Ha! Ya siz, köşedeki bey?
+kon: Old man: I've been listening to stories in this inn for sixty years. I've never told one. = Altmış yıldır bu handa öykü dinliyorum. Hiç anlatmadım.
+kon: Bess: Why not? = Neden?
+kon: Old man: Somebody has to listen. = Birinin dinlemesi gerek.
+kon: Bess: ... Give that man the soup. = ... O adama çorbayı verin.
+soz: contest = yarışma
+soz: invisible = görünmez
+soz: corner = köşe
+soz: rule = kural
+soz: each = her biri
+soz: bowl = kase|foto/1f963
+soz: run after = peşinden koşmak
+tablo: Build a one-minute story|Seconds;What to say|0–10;{I've been ... for ... years.}|10–30;{Once ...}|30–50;{But then ...}|50–60;{one short last line}
+yanlis: {Somebody have to listen.}|{Somebody has to listen.}|{somebody} tekildir.
+orn: The best last line is short. = En iyi son tümce kısadır.
+orn: I've been telling this joke for years, and it still works. = Bu fıkrayı yıllardır anlatıyorum, hâlâ işe yarıyor.
+anlat: Konuşma görevi: Bir dakikalık öykünü kur ve anlat. {I've been ... for ...} ile başla. Bir arkadaşın Bess olsun: en az iki soru sorsun, sonra çorbayı kimin aldığını açıklasın.
+[dene]
+sec|Yaşlı adam neden kazandı?|Yıllarca dinlediği için|En uzun öyküyü anlattığı için;Hancı kardeşi olduğu için;Aç olduğu için|{Somebody has to listen.}
+sec|Hemşirenin şakası hangi sözcükle oynuyor?|{see}|{hear};{Monday};{man}|görmek ve kabul etmek
+dinle|{I'm still running after it.}|Hâlâ peşinden koşuyorum.|Artık koşmuyorum.;Koşmayı severim.;O beni kovalıyor.|{run after}
+sirala|“Birinin dinlemesi gerek.”|{Somebody has to listen.}|{have}|{somebody has}
+yaz|“Yarışma” (öykü yarışması) sözcüğünü İngilizce yaz.|{contest}||{c-o-n-t-e-s-t}
+[test]
+sec|Tüccar ata ne satmış?|bir şapka|bir çorba;bir ayna;bir öykü|{I sold a hat to a horse}
+esle|Konuğu öyküsüyle eşleştir.|{merchant}=ödemeyen at;{nurse}=görünmez adam;{old man}=dinleyen;{Bess}=hancı||Yarışmanın konukları
+dinle|{I've been invisible since Monday.}|Pazartesiden beri görünmezim.|Pazartesi görüşelim.;Pazartesi hiç kimse yoktu.;Pazartesiyi sevmem.|{invisible} görünmez
+sirala|“Yirmi yıldır şapka satıyorum.”|{I've been selling hats for twenty years.}|{since}|Süre: {for}
+yaz|“Köşe” sözcüğünü İngilizce yaz.|{corner}||{c-o-r-n-e-r}
+sec|Bir dakikalık öykünün sonu nasıl olmalı?|kısa ve şaşırtıcı|uzun ve açıklamalı;sessiz;hep aynı|{one short last line}
+sec|Boşluğa ne gelir? {Everybody ___ a story.}|{has}|{have};{are};{having}|{everybody} tekildir.
+sec|İyi dinleyici ne yapar?|kısa sorular sorar|hep kendi öyküsünü anlatır;telefonuna bakar;erken güler|{How did it pay?}
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özeti oku. Sonra bir arkadaşına “ne zamandır” yaptığın üç şeyi anlat.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Ne zamandır;{have been waiting}|Sonuç;{have finished}|Başlangıç, süre;{since, for}|İki nesne;{give me the map}|Sıra;{who – does – what – where – when}|Kuyruk soru;{isn't it?}|Portre;{one small detail}
+anlat: Çeviri tuzağı: Türkçe “bekliyorum” iki tümceye çevrilir. “Şu an bekliyorum”: {I'm waiting.} “Bir saattir bekliyorum”: {I've been waiting for an hour.} Süre girince İngilizce zamanı değişir, Türkçeninki değişmez!
+yanlis: {I know him for ten years.}|{I've known him for ten years.}|Süre varsa {have}
+orn: We've been friends since the first day of school. = Okulun ilk gününden beri arkadaşız.
+orn: It has been snowing for three days, and the road has disappeared. = Üç gündür kar yağıyor, yol da kayboldu.
+orn: Every road is a story that people have walked. = Her yol, insanların yürüdüğü bir öyküdür.
+soz: disappear = kaybolmak
+soz: road = yol
+kultur: Canterburyʼye giden eski yol bugün de yürünür. Londraʼdan Canterburyʼye yaklaşık yüz kilometredir ve yürüyerek birkaç gün sürer. Kentteki katedral, UNESCO Dünya Mirası listesindedir.
+oku: The last story = Son öykü
+oku: Eight people were sitting in a train that had stopped in the snow. = Karda duran bir trende sekiz kişi oturuyordu.
+oku: They had been waiting for five hours. Nobody had spoken. Everybody was looking at a phone. = Beş saattir bekliyorlardı. Kimse konuşmamıştı. Herkes bir telefona bakıyordu.
+oku: Then, one by one, the phones died. = Sonra telefonlar teker teker söndü.
+oku: It was very quiet. A small girl looked around and said, “Has anybody got a story?” = Çok sessizdi. Küçük bir kız çevresine bakıp “Kimsede öykü var mı?” dedi.
+oku: A tired nurse told them about a cat that had taken the bus to work every day. = Yorgun bir hemşire her gün otobüsle işe giden bir kediyi anlattı.
+oku: A soldier told them about his grandmother's soup. A student sang. = Bir asker ninesinin çorbasını anlattı. Bir öğrenci şarkı söyledi.
+oku: When the train started again, nobody noticed. = Tren yeniden hareket edince kimse fark etmedi.
+oku: At the last station they stood on the platform for a minute. “Same time next year?” asked the girl. = Son istasyonda bir dakika peronda durdular. Kız “Seneye aynı saatte mi?” diye sordu.
+soz: soldier = asker
+soz: notice = fark etmek
+soz: one by one = teker teker
+soz: platform = peron
+soz: snow = kar
+anlat: Yazma görevi: Trendeki yedinci yolcu sensin. Anlattığın öyküyü sekiz tümceyle yaz. Bir {had been ... -ing}, bir {since} ya da {for} kullan ve kısa bir son tümce bul.
+[dene]
+sec|Yolcular ne zaman konuşmaya başladı?|telefonlar sönünce|tren hareket edince;istasyonda;ilk saatte|{the phones died}
+sec|“Onu on yıldır tanıyorum.” hangisidir?|{I've known him for ten years.}|{I know him for ten years.};{I've been knowing him ten years.};{I knew him since ten years.}|{know} durum fiilidir.
+sirala|“Beş saattir bekliyorlardı.”|{They had been waiting for five hours.}|{since}|{had been waiting}
+yaz|“Yol” sözcüğünü İngilizce yaz.|{road}||{r-o-a-d}
+dinle|{Has anybody got a story?}|Kimsede öykü var mı?|Öyküyü kim yazdı?;Herkes öyküyü biliyor mu?;Bu öykü kimin?|{anybody} kimse
+[test]
+sec|Tren hareket edince neden kimse fark etmedi?|Öykülere dalmışlardı.|Uyuyorlardı.;Karanlıktı.;İnmişlerdi.|{nobody noticed}
+sirala|“Okulun ilk gününden beri arkadaşız.”|{We've been friends since the first day of school.}|{for}|{since} + başlangıç
+dinle|{The phones died one by one.}|Telefonlar teker teker söndü.|Telefon bir kez çaldı.;Telefonlar birden çaldı.;Bir telefon kayboldu.|{one by one}
+sec|“Bir saattir bekliyorum.” nasıl çevrilir?|{I've been waiting for an hour.}|{I'm waiting for an hour.};{I wait since an hour.};{I waited an hour.}|Süre: {have been}
+yaz|“Kar” sözcüğünü İngilizce yaz.|{snow}||{s-n-o-w}
+sec|Boşluğa ne gelir? {It's cold, ___?}|{isn't it}|{is it};{doesn't it};{isn't this}|Kuyruk soru
+esle|İki yarıyı birleştir.|{I've been waiting}={for an hour.};{She explained the rule}={to me.};{Lovely day,}={isn't it?};{He bought a hat}={for her.}||Ünitenin kalıpları
+sec|Küçük kızın son sorusu ne anlatıyor?|O geceyi yinelemek istiyor.|Saatini bozuk sanıyor.;Trene kızıyor.;Yolu soruyor.|{Same time next year?}
+
+@@
+sec|Boşluğa ne gelir? {We ___ each other for years.}|{have known}|{have been knowing};{are knowing};{know since}|Durum fiili
+dinle|{How long have you been standing here?}|Ne zamandır burada duruyorsun?|Burada ne kadar duracaksın?;Neden ayaktasın?;Durak nerede?|{How long have you been ...?}
+sirala|“Bana bir fincan çay yaptı.”|{She made me a cup of tea.}|{for}|Kişi önce: edat yok
+sec|{Taylor} soyadı hangi meslekten gelir?|terzi|fırıncı;demirci;değirmenci|{tailor}
+yaz|“Yabancı” (tanımadık kişi) sözcüğünü İngilizce yaz.|{stranger}||{s-t-r-a-n-g-e-r}
