@@ -1,0 +1,174 @@
+# ünite|A2|06|{როგორ მივიდე?}|Nasıl giderim?
+
+@ 1|Dil Bilgisi|Küçük heceler, büyük yolculuk
+resim: foto/1f9ed
+anlat: Gürcücede yön, fiilin başındaki küçük bir heceyle anlatılır. Kök aynı kalır, hece değişir!
+soz: მი-ვდივარ = gidiyorum (oraya)
+soz: მო-ვდივარ = geliyorum (buraya)
+soz: შე-ვდივარ = içeri giriyorum
+soz: გა-ვდივარ = dışarı çıkıyorum
+soz: ა-ვდივარ = yukarı çıkıyorum
+soz: ჩა-ვდივარ = aşağı iniyorum
+soz: გადა-ვდივარ = karşıya geçiyorum
+anlat: Yazarken çizgi konmaz: {შევდივარ, გავდივარ}. Çizgiyi heceyi görmen için koyduk.
+orn: სახლში შევდივარ. = Eve giriyorum.
+orn: სახლიდან გავდივარ. = Evden çıkıyorum.
+orn: მეხუთე სართულზე ავდივარ. = Beşinci kata çıkıyorum.
+[dene]
+sec|{შე-} hangi yönü anlatır?|içeri|dışarı;yukarı;karşıya|{შევდივარ} içeri giriyorum.
+sec|{ავდივარ} fiilinin karşıtı hangisidir?|{ჩავდივარ}|{შევდივარ};{გადავდივარ};{მოვდივარ}|Yukarı ve aşağı.
+dinle|{გავდივარ}|dışarı çıkıyorum|içeri giriyorum;aşağı iniyorum;geliyorum|{გა-} dışarı demektir.
+[test]
+sec|Boşluğa ne gelir? {კიბეზე ___, სახურავზე.} (yukarı)|{ავდივარ}|{ჩავდივარ};{შევდივარ};{გავდივარ}|{ა-} yukarı demektir.
+sec|Boşluğa ne gelir? {ქუჩაზე ___.} (karşıya)|{გადავდივარ}|{შევდივარ};{ავდივარ};{ჩავდივარ}|{გადა-} karşıya demektir.
+sirala|“Okuldan çıkıyorum.”|{ახლა სკოლიდან გავდივარ.}|{შევდივარ}|{-დან} ile {გა-} iyi anlaşır.
+sec|{მოვდივარ} ile {მივდივარ} farkı ne?|Biri buraya, biri oraya.|Biri hızlı, biri yavaş.;Biri geçmiş, biri gelecek.;Fark yoktur.|{მო-} buraya doğru.
+esle|Eşleştir.|{შევდივარ}=giriyorum;{გავდივარ}=çıkıyorum;{ავდივარ}=yukarı çıkıyorum;{ჩავდივარ}=iniyorum||Yön heceleri.
+
+@ 2|Dil Bilgisi|Gir! Çık! İn! — ve {-მო-}
+anlat: Emirde de aynı heceler vardır:
+soz: შედი! – შედით! = İçeri gir! – Girin!
+soz: გადი! – გადით! = Dışarı çık! – Çıkın!
+soz: ადი! – ადით! = Yukarı çık! – Çıkın!
+soz: ჩადი! – ჩადით! = Aşağı in! – İnin!
+soz: გადადი! – გადადით! = Karşıya geç! – Geçin!
+anlat: Araya {მო} girerse hareket konuşana doğrudur: {შედი!} içeri gir (ben dışarıdayım), {შემოდი!} içeri gel (ben içerideyim)!
+soz: შემოდი! = İçeri gel!
+soz: გამოდი! = Dışarı gel!
+soz: ამოდი! = Yukarı gel!
+soz: ჩამოდი! = Aşağı gel!
+kon: ლუკა: ნინო, ჩამოდი! ვითამაშოთ! = Nino, aşağı gel! Oynayalım!
+kon: ნინო: არა, შენ ამოდი! = Hayır, sen yukarı gel!
+kon: ლუკა: არა, შენ ჩამოდი! = Hayır, sen aşağı gel!
+kon: ბებია: ორივე ჩემთან მოდით! ტორტი მაქვს! = İkiniz de bana gelin! Pastam var!
+soz: ორივე = ikisi de
+[dene]
+sec|Evdesin, kapı çalındı. Ne dersin?|{შემოდი!}|{შედი!};{გადი!};{ჩადი!}|Sen içeridesin: {შემოდი}.
+sec|Arkadaşınla dışarıdasınız, onu dükkâna yolluyorsun. Ne dersin?|{შედი!}|{შემოდი!};{გამოდი!};{ამოდი!}|Sen dışarıda kalıyorsun.
+dinle|{ჩამოდი!}|Aşağı gel!|Yukarı gel!;İçeri gel!;Aşağı in, git!|{ჩა} aşağı, {მო} bana doğru.
+[test]
+sec|Nine ikisine ne söylüyor?|{ჩემთან მოდით!}|{სახლში შედით!};{ქუჩაზე გადადით!};{სახურავზე ადით!}|{ორივე ჩემთან მოდით!}
+sec|{გამოდი!} diyen kişi nerede?|dışarıda|içeride;yukarıda;aşağıda|{მო} hareketi konuşana çeker.
+sirala|“Şimdi karşıya geçin!”|{ახლა ქუჩაზე გადადით!}|{ჩადით}|{გადა-} karşıya demektir.
+dinle|{შემოდით, თუ შეიძლება!}|İçeri buyurun lütfen!|Dışarı çıkın lütfen!;Yukarı çıkın lütfen!;Oturun lütfen!|{-თ} saygı bildirir.
+esle|Eşleştir.|{შემოდი}=içeri gel;{გამოდი}=dışarı gel;{ამოდი}=yukarı gel;{ჩამოდი}=aşağı gel||{მო} ile emirler.
+
+@ 3|Sözcük|Şehirde ulaşım
+resim: kesif/ul-metro
+soz: მეტრო = metro|foto/1f687
+soz: სადგური = istasyon
+soz: გაჩერება = durak|kesif/ul-otobusdurak
+soz: შუქნიშანი = trafik ışığı|foto/1f6a6
+soz: ხიდი = köprü
+soz: გადასასვლელი = yaya geçidi
+soz: პირდაპირ = dümdüz
+soz: მოუხვიეთ! = Dönün!
+soz: გაიარეთ! = Geçin, yürüyün!
+soz: ჩაჯექი! = Bin! (araca)
+soz: მანძილი = mesafe
+orn: პირდაპირ გაიარეთ და მარჯვნივ მოუხვიეთ. = Dümdüz yürüyün ve sağa dönün.
+orn: მესამე გაჩერებაზე ჩამოდით. = Üçüncü durakta inin.
+orn: წითელზე ნუ გადადიხართ! = Kırmızıda geçmeyin!
+[dene]
+resim|foto/1f6a6|{შუქნიშანი}|{ხიდი};{გაჩერება};{მეტრო}|Trafik ışığı {შუქნიშანი} demektir.
+dinle|{მარჯვნივ მოუხვიეთ!}|Sağa dönün!|Sola dönün!;Dümdüz gidin!;Karşıya geçin!|{მარჯვნივ} sağa demektir.
+sec|{პირდაპირ} ne demektir?|dümdüz|geriye;karşıda;yakında|{პირდაპირ} dümdüz demektir.
+[test]
+sec|Otobüs nerede durur?|{გაჩერებაზე}|{ხიდზე};{წყალში};{სახურავზე}|{გაჩერება} durak demektir.
+sec|{წითელზე ნუ გადადიხართ!} neyi yasaklar?|kırmızıda geçmeyi|sağa dönmeyi;metroya binmeyi;koşmayı|{ნუ} + şimdiki zaman
+sirala|“İkinci durakta inin.”|{მეორე გაჩერებაზე ჩამოდით.}|{ადით}|Araçtan inmek {ჩამოდით}.
+resim|foto/1f687|{მეტრო}|{ტაქსი};{ავტობუსი};{თვითმფრინავი}|Metro.
+esle|Eşleştir.|{ხიდი}=köprü;{სადგური}=istasyon;{შუქნიშანი}=trafik ışığı;{გადასასვლელი}=yaya geçidi||Şehir.
+
+@ 4|Dinleme|Kaybolan turist
+resim: foto/1f5fa
+soz: ტურისტი = turist
+soz: დავიკარგე = kayboldum
+soz: უკან = geri, arkada
+soz: ახლოს = yakında
+kon: ტურისტი: უკაცრავად, დავიკარგე! როგორ მივიდე მუზეუმში? = Affedersiniz, kayboldum! Müzeye nasıl giderim?
+kon: ქალი: პირდაპირ გაიარეთ, მერე ხიდზე გადადით. = Dümdüz yürüyün, sonra köprüden geçin.
+kon: ტურისტი: ხიდზე. კარგი. = Köprüden. Tamam.
+kon: ქალი: მერე მარცხნივ მოუხვიეთ. იქ დიდი ეზოა. ეზოში შედით. = Sonra sola dönün. Orada büyük bir avlu var. Avluya girin.
+kon: ტურისტი: და იქ მუზეუმია? = Müze orada mı?
+kon: ქალი: არა, იქ ჩემი სახლია! ჯერ ყავა დალიეთ, მუზეუმი დღეს დაკეტილია! = Hayır, orada benim evim var! Önce bir kahve için, müze bugün kapalı!
+[dene]
+sec|Turist nereye gitmek istiyor?|{მუზეუმში}|{ბაზარში};{სკოლაში};{სადგურზე}|{როგორ მივიდე მუზეუმში?}
+sec|Köprüden sonra ne tarafa dönecek?|{მარცხნივ}|{მარჯვნივ};{პირდაპირ};{უკან}|{მარცხნივ მოუხვიეთ.}
+dinle|{დავიკარგე!}|Kayboldum!|Kaybettim!;Buldum!;Yoruldum!|{დავკარგე} kaybettim, {დავიკარგე} kayboldum. Tek harf!
+[test]
+sec|Kadın turisti nereye yolluyor?|kendi evine|müzeye;metroya;otele|{იქ ჩემი სახლია!}
+sec|Neden müzeye yollamıyor?|Müze kapalı.|Müze uzak.;Yolu bilmiyor.;Yağmur yağıyor.|{მუზეუმი დღეს დაკეტილია!}
+sirala|“Müzeye nasıl giderim?”|{როგორ მივიდე მუზეუმში?}|{როდის}|{როგორ} nasıl demektir.
+sec|{დავკარგე} ile {დავიკარგე} farkı ne?|kaybettim / kayboldum|buldum / kaybettim;kayboldu / buldu;fark yok|Bir harf anlamı değiştirir.
+dinle|{ხიდზე გადადით.}|Köprüden geçin.|Köprünün altından geçin.;Köprüde bekleyin.;Köprüye bakın.|{გადა-} karşıya demektir.
+
+@ 5|Okuma|Tiflisʼte bir gün
+resim: foto/1f6a1
+soz: საბაგირო = teleferik|foto/1f6a1
+soz: ციხე = kale
+soz: აბანო = hamam
+soz: ესკალატორი = yürüyen merdiven
+soz: ზემოდან = yukarıdan
+soz: საფეხური = basamak
+oku: დილით მეტროში ჩავედი. ესკალატორი ძალიან გრძელი იყო. = Sabah metroya indim. Yürüyen merdiven çok uzundu.
+oku: „თავისუფლების მოედანზე“ გამოვედი და ძველ ქალაქში წავედი. = “Özgürlük Meydanı”nda çıktım ve eski şehre gittim.
+oku: მერე საბაგიროთი ნარიყალის ციხესთან ავედი. = Sonra teleferikle Narikala Kalesiʼnin yanına çıktım.
+oku: ზემოდან მთელი თბილისი ჩანს: მდინარე, ხიდები და აბანოები. = Yukarıdan bütün Tiflis görünüyor: nehir, köprüler ve hamamlar.
+oku: ქვემოთ ფეხით ჩამოვედი. ათასი საფეხური იყო! = Aşağı yürüyerek indim. Bin basamak vardı!
+oku: საღამოს ფეხები მტკიოდა, მაგრამ ბედნიერი ვიყავი. = Akşam ayaklarım ağrıyordu ama mutluydum.
+soz: მთელი = bütün
+soz: ქვემოთ = aşağı, aşağıda
+soz: მოედანი = meydan
+soz: ბედნიერი = mutlu
+anlat: Geçmişte de yön heceleri kalır: {ჩავედი} indim, {ავედი} çıktım, {გამოვედი} dışarı çıktım, {შევედი} girdim, {გადავედი} karşıya geçtim.
+anlat: Şimdi sen yaz: Yaşadığın yerde bir gün geçir. En az dört yön hecesi kullan.
+[dene]
+sec|Kaleye neyle çıktı?|{საბაგიროთი}|{მეტროთი};{ტაქსით};{ფეხით}|{საბაგიროთი ... ავედი.}
+sec|{ავედი} ne demektir?|yukarı çıktım|aşağı indim;içeri girdim;karşıya geçtim|{ა-} yukarı demektir.
+dinle|{ფეხით ჩამოვედი.}|Yürüyerek indim.|Yürüyerek çıktım.;Teleferikle indim.;Koşarak geldim.|{ჩა} aşağı demektir.
+[test]
+sec|Yukarıdan ne görünüyordu?|bütün Tiflis|deniz;yalnız bir ev;Batum|{მთელი თბილისი ჩანს}
+sec|Akşam neden ayakları ağrıyordu?|Çok merdiven inmişti.|Düşmüştü.;Ayakkabısı yoktu.;Koşu yapmıştı.|{ათასი საფეხური იყო!}
+sirala|“Metroya indim.”|{დილით მეტროში ჩავედი.}|{ავედი}|{ჩა-} aşağı demektir.
+esle|Eşleştir.|{შევედი}=girdim;{გავედი}=çıktım (dışarı);{ავედი}=çıktım (yukarı);{გადავედი}=karşıya geçtim||Geçmişte yön.
+resim|foto/1f6a1|{საბაგირო}|{მეტრო};{ხიდი};{ციხე}|Teleferik {საბაგირო} demektir.
+
+@ 6|Kültür|Tiflis semtleri
+soz: უბანი = mahalle, semt
+soz: გოგირდი = kükürt
+soz: ფუნიკულიორი = füniküler
+soz: ქუჩა = sokak
+orn: აბანოთუბანი = Abanotubani: “hamam mahallesi”
+orn: მთაწმინდა = Mtatsminda: “kutsal dağ”
+orn: ავლაბარი = Avlabari: nehrin öteki yakası
+anlat: Yer adlarını çöz: {აბანო} hamam + {უბანი} mahalle. {მთა} dağ + {წმინდა} kutsal. Artık haritadaki adlar sana bir şey anlatıyor!
+kultur: Abanotubaniʼdeki kükürtlü sıcak su hamamlarının yalnız tuğla kubbeleri görünür, kendileri yerin altındadır. Rike Parkıʼndan Narikala Kalesiʼnin tepesine teleferikle, Mtatsminda Dağıʼna ise 1905ʼten beri fünikülerle çıkılır.
+kon: ნინო: რომელ უბანში ცხოვრობ? = Hangi mahallede oturuyorsun?
+kon: დავითი: მთაწმინდაზე. ყოველდღე მთაზე ავდივარ! = Mtatsmindaʼda. Her gün dağa çıkıyorum!
+kon: ნინო: კარგი ვარჯიშია! = İyi spor!
+kon: დავითი: დიახ, მაგრამ პურს ყოველთვის მეზობელი მაძლევს! = Evet ama ekmeği hep komşum veriyor!
+soz: ვარჯიში = egzersiz, spor
+soz: მაძლევს = bana veriyor
+[dene]
+sec|{აბანოთუბანი} adı ne anlama gelir?|hamam mahallesi|kutsal dağ;eski köprü;yeni pazar|{აბანო} hamam, {უბანი} mahalle.
+sec|Mtatsminda Dağıʼna neyle çıkılır?|fünikülerle|metroyla;vapurla;trenle|Kültür notuna bak.
+dinle|{რომელ უბანში ცხოვრობ?}|Hangi mahallede oturuyorsun?|Hangi katta oturuyorsun?;Hangi şehirde yaşıyorsun?;Mahallen güzel mi?|{უბანი} mahalle demektir.
+[test]
+sec|Hamamların sokaktan görünen yeri hangisidir?|kubbeleri|pencereleri;havuzları;kapıcıları|Kendileri yerin altındadır.
+sec|{მთა} + {წმინდა} ne eder?|kutsal dağ|sıcak su;büyük meydan;hamam yolu|{მთაწმინდა}
+sec|Davit ekmeği neden komşudan alıyor?|Dağdan inip çıkmak yorucu.|Ekmek sevmiyor.;Fırın kapalı.;Parası yok.|{ყოველდღე მთაზე ავდივარ!}
+sirala|“Hangi sokakta oturuyorsun?”|{რომელ ქუჩაზე ცხოვრობ?}|{რომელი}|{რომელი} → {რომელ ქუჩაზე}
+sec|{უბანი} ne demektir?|mahalle|kale;durak;köprü|{უბანი} mahalle, semt demektir.
+
+@@ünite testi
+sec|Boşluğa ne gelir? {მაღაზიაში ___ და პურს ვიყიდი.} (giriyorum)|{შევდივარ}|{ავდივარ};{გადავდივარ};{ჩავდივარ}|{შე-} içeri demektir.
+sec|Sen yukarıdasın, arkadaşın aşağıda. Onu nasıl çağırırsın?|{ამოდი!}|{ადი!};{ჩამოდი!};{ჩადი!}|{ა} yukarı + {მო} bana doğru.
+dinle|{მარცხნივ მოუხვიეთ!}|Sola dönün!|Sağa dönün!;Geri dönün!;Dümdüz gidin!|{მარცხნივ} sola demektir.
+sirala|“Dördüncü durakta inin.”|{მეოთხე გაჩერებაზე ჩამოდით.}|{ადით}|Araçtan inmek {ჩამოდით}.
+sec|{გადავედი} ne demektir?|karşıya geçtim|aşağı indim;içeri girdim;geri döndüm|{გადა-} karşıya demektir.
+sec|{დავიკარგე} diyen kişiye nasıl yardım edersin?|yol tarif ederim|yemek veririm;doktor çağırırım;armağan alırım|“Kayboldum.”
+dinle|{საბაგიროთი ავედი.}|Teleferikle çıktım.|Teleferikle indim.;Metroyla geldim.;Teleferik bozuktu.|{ა-} yukarı demektir.
+sec|{შუქნიშანი} kırmızıysa ne yaparsın?|dururum|geçerim;koşarım;dönerim|Trafik ışığı.
+esle|Eşleştir.|{უბანი}=mahalle;{მოედანი}=meydan;{ციხე}=kale;{აბანო}=hamam||Tiflis sözcükleri.
+yaz|“Köprü” sözcüğünü Gürcüce yaz.|{ხიდი}||{ხ ი დ ი}

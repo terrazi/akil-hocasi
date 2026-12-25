@@ -78,3 +78,4 @@ DERS A1 TAMAM (metin) (25.12 03:04): dil başına 20 ünite, 120 ders, 1160 ders
 DERS A2 planları yazıldı (ka/en plan_A2.md, 20'şer ünite); A2 1. ünite yazıldı (25.12 03:09): dil başına 58 soru; HATA 0. Sırada A2 2. ve 3. ünite.
 DERS A2 2-3. üniteler yazıldı (25.12 03:15): dil başına A2 3/20 ünite, 174 soru; HATA 0. ნუ + şimdiki zaman biçimi (ნუ უკრავთ). Sırada A2 4-5 + Ara sınav 1 (1-5).
 DERS A2 4-5. üniteler + A2 Ara sınav 1 yazıldı (25.12 03:21): dil başına A2 5/20 ünite, 290 ders + 25 sınav sorusu; HATA 0. ka a2_04 'კუ და მორიელი' Saba'ya atfedildi (web'de doğrudan metin bulunamadı, metin okunurken doğrulanacak). Sırada A2 6-7.
+DERS A2 6-7. üniteler yazıldı (25.12 03:27): dil başına A2 7/20 ünite, 406 ders sorusu; HATA 0. Seslendirirken 'მი-ვდივარ' gibi soz satırlarında çizgi okunmayacak. Sırada A2 8-9.
