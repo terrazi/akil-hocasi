@@ -1,0 +1,190 @@
+# ünite|B2|12|{ბუნება ლაპარაკობს}|Doğa konuşuyor
+
+@ 1|Dil Bilgisi|Ses çıkaran fiiller
+anlat: Gürcüce doğayı dinleyip sözcüğe çevirmiş. Bu fiillerde kök sesin kendisidir, çoğu kez de iki kez yinelenir:
+soz: ჩუხჩუხებს = şırıl şırıl akar (küçük su)
+soz: შრიალებს = hışırdar (yaprak)
+soz: ზუზუნებს = uğuldar (rüzgâr)
+soz: ბზუის = vızıldar (arı)
+soz: გრგვინავს = gürler (gök)
+soz: ტკაცუნებს = çıtırdar (ateş)
+soz: წკრიალებს = çınlar (zil, cam)
+soz: ჭრიალებს = gıcırdar (kapı)
+anlat: Sesin inceliği de anlam taşır: {ჩუხჩუხ} (küçük su), {ჩხრიალ} (taşlı dere). Kulağın büyüdükçe sözcüğün de büyür!
+orn: წყარო ჩუხჩუხებს, ფოთლები შრიალებს. = Pınar şırıldıyor, yapraklar hışırdıyor.
+orn: შორს ცა გრგვინავს. = Uzakta gök gürlüyor.
+anlat: Dikkat: {ფოთლები შრიალებს}. Cansız çoğul özne, tekil fiil!
+[dene]
+sec|{ფოთლები} hangi fiili sever?|{შრიალებს}|{გრგვინავს};{ბზუის};{წკრიალებს}|Yaprak hışırdar.
+sec|{ცა გრგვინავს} dendiğinde ne beklersin?|yağmur|kar;güneş;sessizlik|Gök gürlüyor.
+dinle|{ცეცხლი ტკაცუნებს.}|Ateş çıtırdıyor.|Ateş söndü.;Ateş yakın.;Kapı gıcırdıyor.|{ტკაცუნი}
+[test]
+sec|Kapının sesi hangisidir?|{ჭრიალებს}|{ჩუხჩუხებს};{ბზუის};{შრიალებს}|Gıcırdar.
+sec|Boşluğa ne gelir? {ფუტკარი ___.}|{ბზუის}|{გრგვინავს};{ტკაცუნებს};{ჭრიალებს}|Arı vızıldar.
+sirala|“Pınar şırıldıyor.”|{პატარა წყარო ნელა ჩუხჩუხებს.}|{შრიალებს}|Küçük su.
+sec|{ფოთლები შრიალებს} cümlesinde fiil neden tekildir?|Özne cansız çoğuldur.|Tek yaprak vardır.;Yanlıştır.;Geçmiştir.|Kural.
+esle|Sesi kaynağıyla eşleştir.|{ჩუხჩუხი}=pınar;{გრგვინვა}=gök;{ტკაცუნი}=ateş;{ზუზუნი}=rüzgâr||Doğanın orkestrası.
+
+@ 2|Dil Bilgisi|Sıfat-fiil zinciri ve kişileştirme
+anlat: Sesli fiilden sıfat yapmak için {მო-…-ე}:
+soz: ჩუხჩუხებს → მოჩუხჩუხე = şırıldar → şırıldayan
+soz: შრიალებს → მოშრიალე = hışırdar → hışırdayan
+soz: ცურავს → მოცურავე = yüzer → yüzen
+anlat: Öteki kalıp {მ-…-არე / -არი}:
+soz: იცინის → მომცინარი = güler → gülen, güleç
+soz: ძინავს → მძინარე = uyur → uyuyan
+soz: დგას → მდგარი = durur → duran
+orn: მძინარე ტყე = uyuyan orman
+orn: მოჩუხჩუხე წყარო მომცინარ ბავშვს ჰგავს. = Şırıldayan pınar gülen bir çocuğa benziyor.
+anlat: Kişileştirme ({გაპიროვნება}): İnsan fiilini doğaya vermek: {მთა ფიქრობს} (dağ düşünüyor), {ქარი ტირის} (rüzgâr ağlıyor).
+soz: გაპიროვნება = kişileştirme
+anlat: Usta kişileştirme, varlığın kendi huyundan doğar. Dağ düşünür (kıpırdamaz), dere konuşur (susmaz). Tersini yazarsan, okur nedenini merak eder!
+[dene]
+sec|“Uyuyan orman” hangisidir?|{მძინარე ტყე}|{ძილი ტყე};{ტყის ძილი};{დაძინებული ხე}|{მ-…-არე}
+sec|{მთა ფიქრობს} nedir?|kişileştirme|benzetme;abartma;soru|İnsan fiili dağda.
+dinle|{მოცურავე გედი}|yüzen kuğu|uçan kuğu;uyuyan kuğu;beyaz kuğu|{მოცურავე}
+[test]
+sec|{მოშრიალე} ne demektir?|hışırdayan|hışırtısız;hışırdadı;hışırdamak|{მო-…-ე}
+sec|Hangi kişileştirme varlığın kendi huyuna uyar?|{მდინარე ჩქარობს}|{ქვა ცეკვავს};{მთა გარბის};{ხე ცურავს}|Irmak acele eder.
+sirala|“Dağ sessizce düşünüyor.”|{მთა ჩუმად ფიქრობს.}|{მთას}|Dağ insan gibi.
+sec|{მომცინარი} hangi fiilden gelir?|{იცინის}|{ცივა};{ცურავს};{იცის}|Gülmek.
+esle|Eşleştir.|{მძინარე}=uyuyan;{მოჩუხჩუხე}=şırıldayan;{მომცინარი}=gülen;{მდგარი}=duran||Zincirin halkaları.
+
+@ 3|Sözcük|Dağın ve ormanın dili
+resim: kesif/do-orman
+soz: წიფელი = kayın ağacı
+soz: ია = menekşe
+soz: ხავსი = yosun
+soz: ტოტი = dal
+soz: ფესვი = kök
+soz: ღრუბელი = bulut
+soz: ნისლი = sis
+soz: ცვარი = çiy
+soz: ზვავი = çığ
+soz: მწვერვალი = doruk
+soz: ხმელი = kuru, kurumuş
+soz: კვირტი = tomurcuk
+anlat: {მწვერვალი} (doruk) sözcüğü {წვერი} (uç; sakal!) kökünden gelir. Dağın ucu, yüzün ucu!
+anlat: {ხმელი} yaşlı ağaç için, {მშრალი} çamaşır ya da toprak için “kuru” demektir. İnce ayrım!
+orn: ხმელ ტოტზე ახალი კვირტი გამოჩნდა. = Kuru dalda yeni bir tomurcuk belirdi.
+soz: გამოჩნდა = belirdi, göründü
+[dene]
+sec|{მწვერვალი} nerededir?|dağın en üstünde|ağacın altında;derenin içinde;evin damında|Doruk.
+sec|Kurumuş ağaç için hangisi uygundur?|{ხმელი}|{მშრალი};{ცარიელი};{სველი}|İnce ayrım.
+dinle|{ტოტზე კვირტი გამოჩნდა.}|Dalda tomurcuk belirdi.|Dal kırıldı.;Dalda kuş uyudu.;Tomurcuk düştü.|{კვირტი}
+[test]
+sec|{ია} nedir?|menekşe|gül;papatya;lale|Vajaʼnın küçük kahramanı.
+sec|Sabah otların üstündeki damla hangisidir?|{ცვარი}|{ზვავი};{ნისლი};{ხავსი}|Çiy.
+sirala|“Dorukta sis vardı.”|{მწვერვალზე ნისლი იყო.}|{ნისლმა}|{-ზე}: üstünde.
+sec|Dağda en tehlikelisi hangisidir?|{ზვავი}|{ია};{ცვარი};{კვირტი}|Çığ.
+esle|Eşleştir.|{ფესვი}=kök;{ტოტი}=dal;{ხავსი}=yosun;{წიფელი}=kayın||Ormanın sözlüğü.
+
+@ 4|Konuşma|Gözlerini kapat, ne duyuyorsun?
+resim: kesif/do-selale
+soz: დახუჭე თვალები = gözlerini kapat
+soz: ყური მიადე = kulağını daya
+soz: ხის ქერქი = ağaç kabuğu
+soz: მოთმინება = sabır
+kon: ბაბუა: დახუჭე თვალები. რა გესმის? = Gözlerini kapat. Ne duyuyorsun?
+kon: ანა: არაფერი. = Hiçbir şey.
+kon: ბაბუა: კარგი დასაწყისია. ახლა? = İyi bir başlangıç. Şimdi?
+kon: ანა: წყალი ... შორს. ჩუხჩუხებს. = Su... uzakta. Şırıldıyor.
+kon: ბაბუა: კიდევ? = Daha?
+kon: ანა: ფოთლები შრიალებს. და ... რაღაც აკაკუნებს! = Yapraklar hışırdıyor. Ve... bir şey tıklatıyor!
+kon: ბაბუა: კოდალაა. ხეს ეკითხება: „სახლში ხარ?“ = Ağaçkakan. Ağaca soruyor: “Evde misin?”
+kon: ანა: და ხე რას პასუხობს? = Peki ağaç ne yanıt veriyor?
+kon: ბაბუა: ყური მიადე ქერქს. = Kulağını kabuğa daya.
+kon: ანა: ... ბაბუ, ეს ჩემი გულია! = ... Dedeciğim, bu benim kalbim!
+kon: ბაბუა: ხომ გითხარი, პასუხობს. = Demiştim ya, yanıt veriyor.
+soz: კოდალა = ağaçkakan
+soz: დასაწყისი = başlangıç
+anlat: Sesli betimleme sırası: önce sessizlik, sonra uzak ses, yakın ses, en sonda içerideki ses. Kamera değil, kulak yürür!
+anlat: Şimdi sen konuş: Gözlerini bir dakika kapat. Duyduğun dört sesi uzaktan yakına sırala, her birine ses çıkaran bir fiil ver.
+[dene]
+sec|Ağacı kim tıklatıyordu?|{კოდალა}|{ბაბუა};{ქარი};{ანა}|Ağaçkakan.
+sec|Ana kulağını kabuğa dayayınca ne duydu?|{თავის გულს}|{წყალს};{ქარს};{ჩიტს}|Kendi kalbini.
+dinle|{დახუჭე თვალები.}|Gözlerini kapat.|Gözlerini aç.;Gözlerin güzel.;Kapıyı kapat.|{დახუჭე}
+[test]
+sec|Dede “hiçbir şey” yanıtına neden “iyi bir başlangıç” diyor? (çıkarım)|Sessizliği fark etmek dinlemenin ilk adımıdır.|Ana yanılıyor.;Dede de sağırdır.;Eve gitmek istiyor.|Önce sessizlik.
+sec|Dedenin son sözü neyi öğretiyor? (çıkarım)|Doğayı dinlerken kendini de duyarsın.|Ağaçlar kalp hastasıdır.;Ağaçkakan yalan söyler.;Kabuk yumuşaktır.|Yanıt senin kalbin.
+sirala|“Kulağını ağaca daya.”|{ყური ხეს მიადე.}|{ხემ}|Ona: {-ს}.
+sec|Sesli betimlemede sıra nasıl kuruldu?|uzaktan yakına|yakından uzağa;yukarıdan aşağı;rastgele|Son ses içeride.
+esle|Eşleştir.|{ქერქი}=kabuk;{მოთმინება}=sabır;{დასაწყისი}=başlangıç;{კოდალა}=ağaçkakan||Dinleme dersi.
+
+@ 5|Okuma|Yaşlı ağacın düşü
+resim: foto/1f333
+soz: ნაჯახი = balta
+soz: ბუდე = yuva
+soz: ჩრდილი = gölge
+anlat: Bu düzyazı şiir bu ders için yazıldı. Vaja-Pşavelaʼnın konuşan ağaçlarından esinlenir.
+oku: მე ხმელი ხე ვარ. ჩემზე ფოთოლი აღარ შრიალებს. = Ben kuru bir ağacım. Üstümde artık yaprak hışırdamıyor.
+oku: ოდესღაც ნისლი მხრებზე მეჯდა და ღრუბელი თმას მივარცხნიდა. = Bir zamanlar sis omuzlarımda otururdu, bulut saçımı tarardı.
+oku: ახლა ქარი ჩემში ცარიელ სახლს ეძებს. = Şimdi rüzgâr içimde boş bir ev arıyor.
+oku: გუშინ კაცი მოვიდა ნაჯახით. დიდხანს მიყურა. = Dün bir adam baltayla geldi. Uzun uzun bana baktı.
+oku: „ხმელია“, თქვა მან. „მხოლოდ ცეცხლისთვის ვარგა.“ = “Kurumuş,” dedi. “Yalnız ateşe yarar.”
+oku: არ შემეშინია. ცეცხლიც ხომ ლაპარაკობს. = Korkmadım. Ateş de konuşur ya.
+oku: მაგრამ ამ დროს კოდალა მოფრინდა და ჩემს მხარზე დააკაკუნა. = Ama tam o sırada ağaçkakan uçup geldi ve omzumu tıklattı.
+oku: კაცმა ზემოთ აიხედა. ჩემს გულში ბუდე იყო და ბუდეში სამი ღია პირი. = Adam yukarı baktı. Kalbimde bir yuva, yuvada üç açık ağız vardı.
+oku: კაცი დაჯდა, პური ამოიღო და ჩემს ფესვებს მოეყრდნო. = Adam oturdu, ekmeğini çıkardı ve köklerime yaslandı.
+oku: „კარგი“, თქვა მან. „გაზაფხულზე მოვალ.“ = “Peki,” dedi. “İlkbaharda gelirim.”
+oku: მან იცის, რომ გაზაფხულზეც არ მომჭრის. მეც ვიცი. = İlkbaharda da beni kesmeyeceğini biliyor. Ben de biliyorum.
+oku: მე ხმელი ხე ვარ. სამი პატარა ხმა ჩემგან ცას უყურებს. = Ben kuru bir ağacım. Üç küçük ses benden göğe bakıyor.
+soz: ვარგა = işe yarar
+soz: მოფრინდა = uçup geldi
+soz: აიხედა = yukarı baktı
+soz: მოეყრდნო = yaslandı
+anlat: Düzyazı şiirin üç işareti: kısa paragraf, yineleme ({მე ხმელი ხე ვარ} iki kez), ağır imge. Yinelenen cümle sonda aynı değildir: Artık “yararsız” değil, “ev” demektir.
+anlat: Kişileştirme burada ağacın gözünden: Sis omuzda oturur, bulut saç tarar. Bakış yukarıdan aşağıya değil, içeriden dışarıya.
+anlat: Şimdi sen yaz: On iki cümlelik düzyazı şiir. Konuşan: bir taş, bir köprü ya da eski bir bank. İlk cümleni sonda yinele, ama anlamı değişmiş olsun.
+[dene]
+sec|Adam ağacı neden kesmedi?|İçinde yuva vardı.|Balta kırıldı.;Yağmur başladı.;Ağaç yeşerdi.|{სამი ღია პირი}
+sec|Adam ne zaman geleceğini söyledi?|{გაზაფხულზე}|{ზამთარში};{ხვალ};{ღამით}|İlkbaharda.
+dinle|{ცეცხლიც ხომ ლაპარაკობს.}|Ateş de konuşur ya.|Ateş söndü ya.;Ateşi yakalım mı?;Ateşle oynama.|{ხომ}: ortaklık.
+[test]
+sec|{მე ხმელი ხე ვარ} sonda neden farklı duyulur? (çıkarım)|Ağaç artık bir yuvanın taşıyıcısıdır.|Ağaç yeniden yeşermiştir.;Konuşan değişmiştir.;Yazım yanlışıdır.|Yararsızdan eve.
+sec|Adam “ilkbaharda gelirim” derken aslında ne diyor? (çıkarım)|Seni kesmeyeceğim.|Baltayı bileyeceğim.;Seni sulayacağım.;Yolu unuttum.|İkisi de biliyor.
+sirala|“Kalbimde bir yuva vardı.”|{ჩემს გულში ბუდე იყო.}|{ჩემი}|{-ში}: -de; {ჩემს}.
+sec|{ნისლი მხრებზე მეჯდა} imgesi ağacın neresini anlatır?|üst dallarını|köklerini;gölgesini;kabuğunun içini|Omuz = dal.
+sec|{ოდესღაც} ile {ახლა} karşıtlığı ne kurar?|geçmişteki görkem ile bugünkü boşluğu|gündüz ile geceyi;yaz ile kışı;ağaç ile adamı|2. ünitedeki {-ღაც}.
+
+@ 6|Edebiyat|Vajaʼnın düzyazıları
+resim: kesif/do-dag
+soz: მთანი მაღალნი = yüksek dağlar (eski çoğul)
+soz: დგანან და ელიან = dururlar ve beklerler
+soz: მოთხრობა = öykü
+soz: წვეთი = damla
+soz: ადამიანი = insan
+oku: ვაჟა-ფშაველა მთაში ცხოვრობდა და თვითონ ხნავდა მიწას. = Vaja-Pşavela dağda yaşar, toprağını kendisi sürerdi.
+oku: მის მოთხრობებში ხე, წყარო და ყვავილი თვითონ ლაპარაკობენ. = Öykülerinde ağaç, pınar ve çiçek kendileri konuşur.
+oku: „ია“ პატარა ყვავილის ხმით გვიყვება თავის მოკლე სიცოცხლეს. = “Menekşe”, küçük bir çiçeğin sesiyle bize kısa yaşamını anlatır.
+oku: „ხმელი წიფელი“ ბებერი ხის ფიქრებია. = “Kuru Kayın”, yaşlı bir ağacın düşünceleridir.
+oku: „მთანი მაღალნი“ კი ასე იწყება: დგანან და ელიან. = “Yüksek Dağlar” ise şöyle başlar: Dururlar ve beklerler.
+oku: ვაჟასთვის ადამიანი ბუნების მეფე კი არა, მეზობელია. = Vaja için insan doğanın kralı değil, komşusudur.
+soz: ხნავდა = (toprağı) sürerdi
+soz: სიცოცხლე = yaşam, can
+kultur: Eski çoğulu tanıdın mı? {მთანი მაღალნი}: hem ad hem sıfat {-ნი} almış, sıfat da arkada. Vaja dağları “eski dille” çağırır; çünkü onlar dilden de yaşlıdır.
+anlat: Dağlar neyi bekler? Yazar söylemez. Yüz otuz yıldır okurlar yanıtlıyor: baharı, yağmuru, özgürlüğü, bizi. Boş bırakılan yer, metnin en geniş odasıdır.
+anlat: Karşılaştır: Hardyʼnin doğası umursamaz, Vajaʼnınki konuşkandır. Biri susarak korkutur, öteki konuşarak sorumlu kılar.
+anlat: Şimdi sen yaz: {„დგანან და ელიან“} ile başla. Dağların neyi beklediğini altı cümlede anlat, ama adını hiç söyleme.
+[dene]
+sec|“Menekşe” öyküsünü kim anlatır?|{ია}|{მთა};{ვაჟა};{წიფელი}|Çiçeğin kendisi.
+sec|{„დგანან და ელიან“} kimleri anlatır?|{მთებს}|{ხალხს};{ხეებს};{ღრუბლებს}|Yüksek dağları.
+dinle|{ადამიანი ბუნების მეზობელია.}|İnsan doğanın komşusudur.|İnsan doğanın kralıdır.;Komşu doğayı sever.;İnsan doğadan korkar.|{მეზობელი}
+[test]
+sec|Yazar dağların neyi beklediğini neden söylemez? (çıkarım)|Yanıtı okura bırakmak için|Unuttuğu için;Sayfa bittiği için;Dağlar uzak olduğu için|Boş oda.
+sec|{„მეფე კი არა, მეზობელია“} düşüncesi insana ne yükler? (çıkarım)|sorumluluk ve saygı|sahiplik;korku;üstünlük|Komşu hakkı!
+sirala|“Dağlar durur ve bekler.”|{მთები დგანან და ელიან.}|{მთებმა}|Kişileştirme: fiil çoğul!
+sec|{მთანი მაღალნი} bugünkü dille nasıldır?|{მაღალი მთები}|{მაღალი მთა};{მთის მაღლობი};{მთები მაღლა}|Eski çoğul.
+esle|Eşleştir.|{სიცოცხლე}=yaşam;{მოთხრობა}=öykü;{წვეთი}=damla;{ადამიანი}=insan||Vajaʼnın dünyası.
+
+@@ünite testi
+sec|{ქარი} hangi fiille konuşur?|{ზუზუნებს}|{ბზუის};{ტკაცუნებს};{ჩუხჩუხებს}|Uğuldar.
+sec|“Şırıldayan” hangisidir?|{მოჩუხჩუხე}|{ჩუხჩუხებს};{ჩუხჩუხი};{ჩუხჩუხით}|{მო-…-ე}
+dinle|{კარი ჭრიალებს.}|Kapı gıcırdıyor.|Kapı kapandı.;Kapı çalınıyor.;Yaprak hışırdıyor.|{ჭრიალი}
+sirala|“Uyuyan orman sessizdi.”|{მძინარე ტყე ჩუმი იყო.}|{ძინავს}|{მძინარე}
+sec|{გაპიროვნება} nedir?|doğaya insan özelliği vermek|insanı hayvana benzetmek;sesleri saymak;uyak yapmak|{მთა ფიქრობს}
+sec|{ფესვი} ağacın neresidir?|kökü|dalı;kabuğu;tepesi|Toprağın altında.
+sec|Vajaʼya göre insan doğanın nesidir?|komşusu|kralı;konuğu;düşmanı|{მეზობელია}
+dinle|{ყური მიადე.}|Kulağını daya.|Kulağın ağrıyor mu?;Kulağını kapat.;Sesini aç.|{ყური}
+esle|Eşleştir.|{ნაჯახი}=balta;{ბუდე}=yuva;{ნისლი}=sis;{ზვავი}=çığ||Ünitenin sözcükleri.
+yaz|“Doruk” sözcüğünü Gürcüce yaz.|{მწვერვალი}||{მ წ ვ ე რ ვ ა ლ ი}
