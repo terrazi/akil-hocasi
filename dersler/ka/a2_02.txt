@@ -1,0 +1,174 @@
+# ünite|A2|02|{ჩემი მეზობლები}|Komşularım
+
+@ 1|Sözcük|Bizim apartman
+resim: foto/1f3e2
+soz: მეზობელი = komşu
+soz: სართული = kat
+soz: ბინა = daire
+soz: ლიფტი = asansör
+soz: კიბე = merdiven
+soz: ეზო = avlu, bahçe
+soz: სახურავი = çatı
+soz: გასაღები = anahtar|foto/1f511
+soz: ხმაური = gürültü
+soz: წყნარი = sakin, sessiz
+orn: მესამე სართულზე ვცხოვრობ. = Üçüncü katta oturuyorum.
+orn: ჩვენი ეზო წყნარია. = Avlumuz sakindir.
+anlat: Kat söylerken sıra sayısı ve {-ზე} gelir: {მეორე სართულზე, მეხუთე სართულზე}.
+kon: ელენე: გამარჯობა! ახალი მეზობელი ხართ? = Merhaba! Yeni komşu musunuz?
+kon: დავითი: დიახ, მეხუთე სართულზე ვცხოვრობ. = Evet, beşinci katta oturuyorum.
+kon: ელენე: მე მეოთხეზე. კეთილი იყოს თქვენი მობრძანება! = Ben dördüncüde. Hoş geldiniz!
+kon: დავითი: დიდი მადლობა! ლიფტი მუშაობს? = Çok teşekkürler! Asansör çalışıyor mu?
+kon: ელენე: ზოგჯერ. იშვიათად! = Bazen. Seyrek!
+[dene]
+resim|foto/1f511|{გასაღები}|{კიბე};{ბინა};{ლიფტი}|Anahtar {გასაღები} demektir.
+dinle|{სართული}|kat|asansör;çatı;merdiven|{სართული} kat demektir.
+sec|Davit kaçıncı katta oturuyor?|{მეხუთე}|{მეოთხე};{მესამე};{პირველი}|{მეხუთე სართულზე ვცხოვრობ.}
+[test]
+sec|{ხმაური} sözcüğüne anlamca karşıt olan hangisidir?|{სიჩუმე}|{კიბე};{ეზო};{სახურავი}|{სიჩუმე} sessizlik demektir, {ჩუმად} sözcüğünden tanıyorsun.
+sec|Asansör bozuksa neyi kullanırsın?|{კიბე}|{სახურავი};{გასაღები};{ბინა}|Merdiven.
+sirala|“İkinci katta oturuyorum.”|{მეორე სართულზე ვცხოვრობ.}|{ორი}|Kat için sıra sayısı gelir.
+dinle|{ჩვენი ეზო წყნარია.}|Avlumuz sakin.|Avlumuz büyük.;Dairemiz sakin.;Avlumuz gürültülü.|{წყნარი} sakin demektir.
+esle|Eşleştir.|{ბინა}=daire;{ეზო}=avlu;{სახურავი}=çatı;{ლიფტი}=asansör||Apartman.
+
+@ 2|Dil Bilgisi|Kimin için? — {-თვის}
+anlat: “İçin” demek için adın “-in” biçimine {-თვის} eklenir. Önce “-in” biçimini hatırla: {დედის} annenin, {ნინოს} Ninoʼnun.
+orn: დედა → დედისთვის = anne → anne için
+orn: მეგობარი → მეგობრისთვის = arkadaş → arkadaş için
+orn: ბავშვი → ბავშვისთვის = çocuk → çocuk için
+orn: ნინო → ნინოსთვის = Nino → Nino için
+soz: ჩემთვის = benim için
+soz: შენთვის = senin için
+soz: მისთვის = onun için
+soz: ჩვენთვის = bizim için
+soz: თქვენთვის = sizin için
+soz: მათთვის = onlar için
+orn: ეს წერილი შენთვის არის. = Bu mektup senin için.
+orn: ვისთვის არის ეს ტორტი? = Bu pasta kimin için?
+anlat: Kişi adılları kolaydır: {ჩემი} “benim” → {ჩემთვის} “benim için”.
+[dene]
+sec|“Anne için” hangisidir?|{დედისთვის}|{დედათვის};{დედასთან};{დედისგან}|{დედის} + {თვის}
+sec|{შენთვის} ne demektir?|senin için|benim için;seninle;sensiz|{შენი} senin demektir.
+dinle|{ვისთვის?}|kimin için?|kiminle?;kim?;kimin?|{ვინ} kim, {ვისთვის} kimin için.
+[test]
+sec|Boşluğa ne gelir? {ეს საჩუქარი ნინო___ არის.}|{-სთვის}|{-ისთვის};{-თვის};{-მთვის}|{ნინოს} + {თვის}
+sirala|“Bu çay senin için.”|{ეს ჩაი შენთვის არის.}|{შენი}|{შენთვის} senin için demektir.
+sec|“Çocuk için” hangisidir?|{ბავშვისთვის}|{ბავშვითვის};{ბავშვმათვის};{ბავშვშითვის}|{ბავშვის} + {თვის}
+dinle|{ჩვენთვის ძალიან რთულია.}|Bizim için çok zor.|Sizin için çok zor.;Benim için kolay.;Onlar için çok zor.|{ჩვენთვის} bizim için demektir.
+esle|Eşleştir.|{ჩემთვის}=benim için;{მისთვის}=onun için;{თქვენთვის}=sizin için;{მათთვის}=onlar için||Kimin için?
+
+@ 3|Dil Bilgisi|Kimden? — {-გან} ve {თვითონ}
+anlat: Bir kişiden bir şey gelince {-გან} kullanılır. Yerden gelince ise A1ʼde öğrendiğin {-დან}: {სოფლიდან} köyden, {დედისგან} anneden.
+soz: ვისგან? = kimden?
+soz: ჩემგან = benden
+soz: შენგან = senden
+soz: მისგან = ondan
+soz: თვითონ = kendisi, kendi başına
+soz: მივიღე = aldım (bana geldi)
+orn: წერილი მეგობრისგან მივიღე. = Arkadaşımdan mektup aldım.
+orn: ეს საჩუქარი ბაბუასგან არის. = Bu armağan dededen.
+orn: ლუკამ ტორტი თვითონ გააკეთა. = Luka pastayı kendisi yaptı.
+anlat: {თვითონ} hiç değişmez: {მე თვითონ} ben kendim, {ის თვითონ} o kendisi.
+[dene]
+sec|“Arkadaştan” hangisidir?|{მეგობრისგან}|{მეგობრიდან};{მეგობრისთვის};{მეგობარში}|Kişiden gelince {-გან}.
+sec|{თვითონ გავაკეთე.} ne demektir?|Kendim yaptım.|Onun için yaptım.;Ondan aldım.;Birlikte yaptık.|{თვითონ} kendi başına demektir.
+dinle|{ვისგან არის?}|Kimden?|Kimin için?;Nereden?;Kim?|{ვისგან} kimden demektir.
+[test]
+sec|Boşluğa ne gelir? {ეს წერილი დედის___ არის.} (anneden)|{-გან}|{-თვის};{-დან};{-თან}|Kişiden gelince {-გან}.
+sec|Boşluğa ne gelir? {ლუკა სოფლი___ მოვიდა.} (köyden)|{-დან}|{-გან};{-თვის};{-სგან}|Yerden gelince {-დან}.
+sirala|“Senden mektup aldım.”|{შენგან წერილი მივიღე.}|{შენთვის}|{შენგან} senden demektir.
+sec|Kim yaptı? {ნინომ სუპი თვითონ მოამზადა.}|Nino, kendi başına|Ninoʼnun annesi;Nino ve Luka;Belli değil|{თვითონ} kendisi demektir.
+dinle|{ეს ჩემგან არის.}|Bu benden.|Bu benim için.;Bu benim.;Bu ondan.|{ჩემგან} benden demektir.
+
+@ 4|Okuma|Asansördeki notlar
+resim: foto/1f4dd
+soz: განცხადება = duyuru, ilan
+soz: ხელოსანი = usta, tamirci
+soz: გაფუჭდა = bozuldu
+soz: დავკარგე = kaybettim
+soz: ვიპოვე = buldum
+oku: განცხადება: ლიფტი გაფუჭდა. ხელოსანი ხვალ მოვა. = Duyuru: Asansör bozuldu. Usta yarın gelecek.
+oku: „ხვალ“? ეს განცხადება ერთი თვეა აქ არის! ნათელა, მეექვსე სართული = “Yarın” mı? Bu duyuru bir aydır burada! Natela, altıncı kat
+oku: ფეხით სიარული კარგია ჯანმრთელობისთვის! გიორგი, პირველი სართული = Yürümek sağlık için iyidir! Giorgi, birinci kat
+oku: გიორგი, თქვენ პირველ სართულზე ცხოვრობთ! ნათელა = Giorgi, siz birinci katta oturuyorsunuz! Natela
+oku: გასაღები დავკარგე. ლუკა, მესამე სართული = Anahtarımı kaybettim. Luka, üçüncü kat
+oku: ლუკა, გასაღები კატისგან მივიღეთ. მოდი ჩვენთან! ელენე, მეოთხე სართული = Luka, anahtarı kediden aldık. Bize gel! Elene, dördüncü kat
+soz: სიარული = yürüme, yürümek
+soz: მივიღეთ = aldık
+[dene]
+sec|Asansöre ne oldu?|Bozuldu.|Temizleniyor.;Yenilendi.;Kayboldu.|{ლიფტი გაფუჭდა.}
+sec|Luka ne kaybetti?|{გასაღები}|{ტელეფონი};{კატა};{წიგნი}|{გასაღები დავკარგე.}
+sec|Natela neden kızgın?|“Yarın” yazısı bir aydır duruyor.|Kedi kaçtı.;Giorgi gürültü yaptı.;Anahtarı kayboldu.|{ერთი თვეა აქ არის!}
+[test]
+sec|Giorgi yürümeyi neden kolayca övüyor?|Birinci katta oturuyor.|Sporcu.;Asansörü sevmiyor.;Usta o.|{პირველ სართულზე ცხოვრობთ!}
+sec|Anahtar kimdeydi?|{კატა}|{ელენე};{ნათელა};{ხელოსანი}|{კატისგან მივიღეთ.}
+sirala|“Usta yarın gelecek.”|{ხელოსანი ხვალ მოვა.}|{მოვიდა}|{მოვა} gelecek demektir.
+dinle|{ტელეფონი დავკარგე.}|Telefonumu kaybettim.|Telefonumu buldum.;Telefonum bozuldu.;Telefon aldım.|{დავკარგე} kaybettim demektir.
+sec|{დავკარგე} sözcüğünün karşıtı hangisidir?|{ვიპოვე}|{მივიღე};{გაფუჭდა};{ვიყიდე}|Kaybettim ve buldum.
+
+@ 5|Yazma|Kibarca rica etmek
+resim: foto/1f4dd
+soz: გთხოვთ = rica ederim, lütfen (resmî)
+soz: პატივისცემით = saygılarımla
+soz: პატივცემულო = sayın
+soz: ხმამაღლა = yüksek sesle
+soz: წინასწარ = önceden
+anlat: Komşuya not yazarken üç adım: 1) Saygılı seslen: {პატივცემულო მეზობელო!} 2) Sorunu söyle, suçlama. 3) Rica et ve teşekkürle bitir.
+oku: პატივცემულო მეზობელო! = Sayın komşum!
+oku: მე მეორე სართულზე ვცხოვრობ. პატარა ბავშვი მყავს. = İkinci katta oturuyorum. Küçük bir çocuğum var.
+oku: ღამით დოლის ხმა ძალიან ხმამაღალია და ბავშვს არ სძინავს. = Geceleri davul sesi çok yüksek ve çocuk uyumuyor.
+oku: გთხოვთ, ღამით ნუ უკრავთ. = Lütfen geceleri çalmayın.
+oku: წინასწარ მადლობას გიხდით! = Şimdiden teşekkür ederim!
+oku: პატივისცემით, თამარი = Saygılarımla, Tamar
+soz: ხმა = ses
+soz: ხმამაღალი = yüksek sesli
+soz: მადლობას გიხდით = size teşekkür ederim
+anlat: Şimdi sen yaz: Üst komşun her sabah altıda topla oynuyor. Ona kibar bir not yaz.
+[dene]
+sec|Not nasıl başlıyor?|{პატივცემულო მეზობელო!}|{გკოცნი, მეზობელო!};{პატივისცემით, მეზობელო!};{ნახვამდის, მეზობელო!}|{პატივცემულო} sayın demektir.
+sec|Sorun ne?|gece davul sesi|bozuk asansör;kayıp kedi;kirli merdiven|{დოლის ხმა ძალიან ხმამაღალია}
+dinle|{გთხოვთ}|rica ederim|teşekkürler;özür dilerim;sayın|Resmî “lütfen”.
+[test]
+sec|Kibar bir notta hangisi olmaz?|{თქვენ ცუდი ხართ!}|{გთხოვთ ...};{მადლობას გიხდით!};{პატივისცემით ...}|Suçlamak yerine sorunu anlat.
+sec|{პატივისცემით} nereye yazılır?|sona, addan önce|başa;ortaya;zarfın dışına|Saygılarımla.
+sirala|“Çocuk geceleri uyumuyor.”|{ბავშვს ღამით არ სძინავს.}|{ბავშვი}|Uyuyan kişi {-ს} alır.
+dinle|{წინასწარ მადლობას გიხდით!}|Şimdiden teşekkür ederim!|Lütfen çalmayın!;Saygılarımla!;Dün teşekkür ettim!|{წინასწარ} önceden demektir.
+sec|{ხმამაღლა} sözcüğünün karşıtı hangisidir?|{ჩუმად}|{ხშირად};{მალე};{ადრე}|Yüksek sesle ve sessizce.
+
+@ 6|Kültür|Tiflisʼin “İtalyan avluları”
+soz: აივანი = balkon|kesif/ev-balkon
+soz: საერთო = ortak
+soz: ძველებური = eski tarz
+soz: ყვირის = bağırıyor
+oku: ძველ თბილისში ბევრი ლამაზი ეზოა. = Eski Tiflisʼte çok güzel avlu vardır.
+oku: ერთ ეზოში ბევრი ოჯახი ცხოვრობს. = Bir avluda çok aile yaşar.
+oku: ხის აივნებიდან ყველა ყველაფერს ხედავს. = Ahşap balkonlardan herkes her şeyi görür.
+oku: ერთი მეზობელი ყავას სვამს, მეორე სარეცხს ფენს. = Bir komşu kahve içer, öteki çamaşır asar.
+oku: „ნანა, მარილი გაქვს?“ ყვირის ერთი. = “Nana, tuzun var mı?” diye bağırır biri.
+oku: „მაქვს! და ახალი ამბავიც მაქვს!“ პასუხობს მეორე. = “Var! Yeni haberim de var!” diye yanıtlar öteki.
+soz: სარეცხი = çamaşır
+soz: პასუხობს = yanıtlıyor
+soz: ხედავს = görüyor
+kultur: Tiflisʼte ahşap balkonlu bu ortak avlulara {იტალიური ეზო}, “İtalyan avlusu” denir. İtalyaʼda aynısı yoktur! Bu ada, avluların İtalyan filmlerindeki gibi canlı ve gürültülü olması yol açmış diye anlatılır.
+[dene]
+sec|Tiflis avlularına neden “İtalyan” denir?|Canlı ve gürültülü oldukları için.|İtalyanlar yaptığı için.;İtalyaʼda aynısı olduğu için.;Pizza satıldığı için.|Kültür notuna bak.
+sec|Komşu ne istiyor?|{მარილი}|{ყავა};{შაქარი};{პური}|{მარილი გაქვს?}
+resim|kesif/ev-balkon|{აივანი}|{კიბე};{სახურავი};{ლიფტი}|Balkon {აივანი} demektir.
+[test]
+sec|{საერთო} ne demektir?|ortak|özel;yeni;gizli|Ortak avlu: {საერთო ეზო}.
+sec|{ხის აივანი} neyden yapılmıştır?|ağaçtan|taştan;camdan;demirden|{ხე} ağaç demektir.
+sirala|“Bir avluda çok aile yaşar.”|{ერთ ეზოში ბევრი ოჯახი ცხოვრობს.}|{ერთი}|{ერთი} → {ერთ ეზოში}
+dinle|{ახალი ამბავი მაქვს!}|Yeni haberim var!|Yeni avlum var!;Tuzum var!;Eski bir öykü!|{ამბავი} haber demektir.
+sec|{ბევრი ოჯახი} derken {ოჯახი} neden tekil?|{ბევრი} sözcüğünden sonra ad tekil kalır.|Yalnız bir aile vardır.;Yazım yanlışı var.;Çoğul biçimi yoktur.|Türkçedeki “çok aile” gibi!
+
+@@ünite testi
+sec|“Beşinci katta” hangisidir?|{მეხუთე სართულზე}|{ხუთი სართულში};{მეხუთე სართულისგან};{ხუთ სართულთან}|Sıra sayısı + {-ზე}
+sec|{მეგობრისთვის} ne demektir?|arkadaş için|arkadaştan;arkadaşla;arkadaşın yanında|{-თვის} için demektir.
+sec|Boşluğa ne gelir? {ეს წიგნი ბებიის___ მივიღე.} (nineden)|{-გან}|{-თვის};{-დან};{-ზე}|Kişiden gelince {-გან}.
+dinle|{ვისთვის არის ეს ყვავილი?}|Bu çiçek kimin için?|Bu çiçek kimden?;Bu çiçek nerede?;Bu çiçeği kim aldı?|{ვისთვის} kimin için demektir.
+sirala|“Bu pasta senin için.”|{ეს ტორტი შენთვის არის.}|{შენგან}|{შენთვის} senin için demektir.
+sec|{თვითონ} ne demektir?|kendisi|herkes;hiç kimse;birlikte|{მე თვითონ} ben kendim.
+dinle|{ლიფტი გაფუჭდა.}|Asansör bozuldu.|Asansör geldi.;Asansör çalışıyor.;Kapı bozuldu.|{გაფუჭდა} bozuldu demektir.
+sec|Resmî bir notun sonuna ne yazılır?|{პატივისცემით}|{პატივცემულო};{გამარჯობა};{იცოცხლე}|Saygılarımla.
+esle|Eşleştir.|{ხმაური}=gürültü;{კიბე}=merdiven;{აივანი}=balkon;{განცხადება}=duyuru||Apartman sözcükleri.
+yaz|“Komşu” sözcüğünü Gürcüce yaz.|{მეზობელი}||{მ ე ზ ო ბ ე ლ ი}

@@ -76,3 +76,4 @@ DERS A1 16-17. üniteler yazıldı (25.12 02:53): dil başına 17/20 ünite, 986
 DERS A1 18-19. üniteler yazıldı (25.12 02:59): dil başına 19/20 ünite, 1102 ders sorusu; HATA 0. Ninni ve Natsarkekia metni özgün/kendi anlatımımız; en'de Hickory Dickory Dock (halk ürünü). Sırada 20. ünite + A1 bitirme sınavı (40 soru).
 DERS A1 TAMAM (metin) (25.12 03:04): dil başına 20 ünite, 120 ders, 1160 ders sorusu + 3 ara sınav (75) + bitirme sınavı (40) = 1275 soru; HATA 0. Sırada A2 planı (plan_A2.md) ve A2 dersleri.
 DERS A2 planları yazıldı (ka/en plan_A2.md, 20'şer ünite); A2 1. ünite yazıldı (25.12 03:09): dil başına 58 soru; HATA 0. Sırada A2 2. ve 3. ünite.
+DERS A2 2-3. üniteler yazıldı (25.12 03:15): dil başına A2 3/20 ünite, 174 soru; HATA 0. ნუ + şimdiki zaman biçimi (ნუ უკრავთ). Sırada A2 4-5 + Ara sınav 1 (1-5).
