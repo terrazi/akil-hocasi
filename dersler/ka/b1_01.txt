@@ -1,0 +1,178 @@
+# ünite|B1|1|{იყო და არა იყო რა}|Masal başlıyor
+
+@ 1|Harf ve Ses|Üç kardeş ses ve ünsüz yığılmaları
+resim: foto/1f3b5
+anlat: Gürcücede ünsüzler üçlü aileler kurar. Her ailede bir yumuşak, bir soluklu, bir de “patlamalı” ses vardır: {ბ – ფ – პ}, {დ – თ – ტ}, {გ – ქ – კ}, {ძ – ც – წ}, {ჯ – ჩ – ჭ}.
+anlat: Elini ağzının önüne tut. Soluklu seste ({ფ, თ, ქ, ც, ჩ}) sıcak hava duyarsın. Patlamalı seste ({პ, ტ, კ, წ, ჭ}) hiç hava çıkmaz, ses boğazda kısa bir “tık” gibi kopar.
+soz: ქარი – კარი = rüzgâr – kapı
+soz: ძელი – ცელი – წელი = kalas – tırpan – yıl
+soz: დარი – თარი – ტარი = güzel hava – tar (çalgı) – sap
+soz: ჩირი – ჭირი = kuru meyve – dert, bela
+anlat: Türkçede “p, t, k” solukludur. Bu yüzden {პური} derken soluk vermemeye çalış.
+anlat: Ünsüzler yan yana da dizilir: {მწვანე} (yeşil), {ბრტყელი} (yassı), {მწვრთნელი} (antrenör). Araya ünlü katma! Yavaş başla, sonra hızlan.
+soz: ბაყაყი წყალში ყიყინებს = kurbağa suda vıraklıyor
+anlat: Bu, ünlü bir Gürcü tekerlemesidir. {ყ} sesini çalışmak için üç kez hızlı söyle!
+[dene]
+dinle|{წელი}|yıl|tırpan;kalas;sap|{წ} patlamalı, soluksuzdur.
+sec|Hangi aile doğrudur?|{დ – თ – ტ}|{დ – ფ – კ};{ბ – თ – წ};{გ – ჩ – ტ}|Aynı yerde çıkan üç ses.
+sec|Soluklu (hava çıkan) ses hangisidir?|{ქ}|{კ};{გ};{ყ}|Elinle havayı duyarsın.
+[test]
+dinle|{ქარი}|rüzgâr|kapı;yıl;dert|{ქ} soluklu, {კ} patlamalıdır.
+sec|{პ} sesinin soluklu kardeşi hangisidir?|{ფ}|{თ};{ქ};{ც}|{ბ – ფ – პ}
+sec|{მწვრთნელი} sözcüğünü söylerken ne yapılmaz?|Araya ünlü katılmaz.|Yavaş başlanmaz.;Hece sayılmaz.;Dinlenmez.|Ünsüzler doğrudan bağlanır.
+dinle|{ჭირი}|dert, bela|kuru meyve;kapı;tırpan|{ჭ} patlamalıdır.
+esle|Yumuşak sesi patlamalı kardeşiyle eşleştir.|{ბ}={პ};{დ}={ტ};{გ}={კ};{ძ}={წ}||Aynı aileden sesler.
+
+@ 2|Dil Bilgisi|{თურმე}: Meğer öyleymiş
+anlat: Görmediğin ama izinden anladığın ya da duyduğun bir olayı anlatırken Türkçede “-miş” dersin. Gürcücede bunun için ayrı bir fiil dizisi vardır, çoğu kez yanında {თურმე} (meğer) gelir.
+soz: ნინომ წერილი დაწერა = Nino mektup yazdı (gördüm)
+soz: ნინოს წერილი დაუწერია = Nino mektup yazmış (izinden anladım)
+anlat: Büyük değişiklik: İşi yapan artık {-მა} değil {-ს} alır! {ნინომ} → {ნინოს}. Yapılan şey ise eksizdir.
+soz: გააკეთა → გაუკეთებია = yaptı → yapmış
+soz: იყიდა → უყიდია = satın aldı → satın almış
+soz: შეჭამა → შეუჭამია = yedi → yemiş
+soz: დაკარგა → დაუკარგავს = kaybetti → kaybetmiş
+anlat: “Gitmek, gelmek, olmak” gibi geçişsiz fiillerde yapan ek almaz, sonda {-ულა} ya da {-ილა} görürsün:
+soz: წავიდა → წასულა = gitti → gitmiş
+soz: მოვიდა → მოსულა = geldi → gelmiş
+soz: იყო → ყოფილა = idi → imiş, -ymiş
+orn: თურმე ბებია ექიმი ყოფილა! = Meğer ninem doktormuş!
+orn: ლუკას ჩანთა დაუკარგავს. = Luka çantasını kaybetmiş.
+[dene]
+sec|“Gia pastayı yemiş.” hangisidir?|{გიას ტორტი შეუჭამია.}|{გიამ ტორტი შეუჭამია.};{გიამ ტორტი შეჭამა.};{გია ტორტს ჭამს.}|Yapan {-ს} alır, fiil {შეუჭამია}.
+sec|{წავიდა} fiilinin “-miş” biçimi hangisidir?|{წასულა}|{წავა};{წავიდეს};{მიდის}|Gitti → gitmiş.
+dinle|{თურმე ექიმი ყოფილა!}|Meğer doktormuş!|Doktora gitti!;Doktor olacak!;Doktor değil!|{ყოფილა} imiş.
+[test]
+sec|Kar izlerini gördün, komşu gitmiş. Ne dersin?|{მეზობელი წასულა.}|{მეზობელს წასულა.};{მეზობელი მიდის.};{მეზობელმა წასულა.}|Geçişsizde yapan ek almaz.
+sec|Boşluğa ne gelir? {დედა___ პური უყიდია.}|{ს}|{მ};{ში};{ზე}|“-miş” dizisinde yapan {-ს} alır.
+sirala|“Nino mektup yazmış.”|{ნინოს წერილი დაუწერია.}|{ნინომ}|{-მ} değil {-ს}.
+sec|{თურმე} ne katar?|“meğer” anlamı|soru;emir;çokluk|Sonradan öğrenilen bilgi.
+esle|Eşleştir.|{უყიდია}=satın almış;{გაუკეთებია}=yapmış;{მოსულა}=gelmiş;{დაუკარგავს}=kaybetmiş||Duyulan geçmiş.
+
+@ 3|Sözcük|Masalın kahramanları
+soz: ზღაპარი = masal
+soz: დევი = dev
+soz: მოხუცი = yaşlı
+soz: ზარმაცი = tembel
+soz: მოხერხებული = becerikli, açıkgöz
+soz: ცბიერი = kurnaz
+soz: უზარმაზარი = kocaman, devasa
+soz: ჯადოსნური = büyülü
+soz: მოატყუა = kandırdı
+soz: დაამარცხა = yendi
+anlat: {მოხერხებული} ile {ცბიერი} arasındaki ince fark: Birincisi zekâsıyla çözüm bulur ve övülür, ikincisi başkasını kandırır ve yerilir. Türkçedeki “açıkgöz” ile “kurnaz” gibi.
+orn: ცბიერმა მელამ ყვავი მოატყუა. = Kurnaz tilki kargayı kandırdı.
+orn: პატარა ბიჭმა უზარმაზარი დევი დაამარცხა. = Küçük çocuk kocaman devi yendi.
+anlat: Sözcük ailesi: {ჯადო} büyü, {ჯადოსნური} büyülü, {ჯადოქარი} büyücü.
+soz: მელა = tilki|foto/1f98a
+soz: ყვავი = karga
+[dene]
+dinle|{უზარმაზარი}|kocaman|kurnaz;tembel;büyülü|Uzun sözcük, büyük anlam!
+sec|Hangisi övgüdür?|{მოხერხებული}|{ზარმაცი};{ცბიერი};{ცუდი}|Becerikli, çözüm bulan.
+sec|{ჯადოსნური} hangi aileden gelir?|{ჯადო}|{ჯადოქარი};{ჯიბე};{ჯერ}|Kök: büyü.
+[test]
+sec|{დაამარცხა} ne demektir?|yendi|kandırdı;kayboldu;uyudu|{დევი დაამარცხა} devi yendi.
+sec|Bütün gün yatan biri nasıldır?|{ზარმაცი}|{მოხერხებული};{ჯადოსნური};{ერთგული}|Tembel.
+sirala|“Tilki kargayı kandırdı.”|{მელამ ყვავი მოატყუა.}|{ყვავმა}|Kandıran {-მ} alır.
+resim|foto/1f98a|{მელა}|{ყვავი};{დევი};{კატა}|Tilki {მელა} demektir.
+esle|Eşleştir.|{მოხუცი}=yaşlı;{ცბიერი}=kurnaz;{ზღაპარი}=masal;{ჯადოქარი}=büyücü||Masal sözcükleri.
+
+@ 4|Konuşma|Pastayı kim yemiş?
+resim: kesif/ev-mutfak
+soz: ვიღაც = biri, birisi
+soz: ღია = açık
+soz: კვალი = iz
+soz: შემოსულა = içeri girmiş
+soz: გამოძიება = soruşturma
+kon: მაია: ტორტი სად არის? = Pasta nerede?
+kon: გია: თურმე ვიღაცას შეუჭამია! = Meğer biri yemiş!
+kon: მაია: ვის? = Kim?
+kon: გია: არ ვიცი. ფანჯარა ღია ყოფილა. კატა შემოსულა ... = Bilmiyorum. Pencere açıkmış. Kedi girmiş...
+kon: მაია: და კატას კოვზით უჭამია? = Kedi de kaşıkla mı yemiş?
+kon: გია: ... ჭკვიანი კატაა. = ... Akıllı kedi.
+kon: მაია: და ჩაიც დაულევია? = Çay da mı içmiş?
+kon: გია: ... ძალიან ჭკვიანი კატაა. = ... Çok akıllı kedi.
+anlat: Gia bütün fiilleri “-miş” dizisinden seçiyor: “Ben görmedim” demek için! Bu biçim bazen sorumluluktan kaçmaya da yarar.
+anlat: Şimdi sen konuş: Evde bir şey kaybolmuş ya da kırılmış. İzlere bakarak ne olduğunu {თურმე} ile dört cümlede anlat.
+[dene]
+sec|Pastayı gerçekte kim yedi?|{გიამ}|{კატამ};{მაიამ};{ბებიამ}|Kaşık ve çay onu ele veriyor.
+sec|Giaʼya göre kedi nereden girmiş?|pencereden|kapıdan;bacadan;bodrumdan|{ფანჯარა ღია ყოფილა.}
+dinle|{ჩაი დაულევია.}|Çay içmiş.|Çay içiyor.;Çay yapmış.;Çay dökülmüş.|{დალია → დაულევია}
+[test]
+sec|Gia neden “-miş” dizisini kullanıyor?|Görmediğini söylemek için.|Geleceği anlatmak için.;Emir vermek için.;Özür dilemek için.|Suçu üstünden atıyor.
+sec|{ვიღაცას შეუჭამია} cümlesinde yapan kimdir?|biri|kedi;pasta;hiç kimse|{ვიღაც} biri + {ს}
+sirala|“Meğer pencere açıkmış.”|{თურმე ფანჯარა ღია ყოფილა.}|{იყო}|{თურმე} meğer demektir.
+sec|Maia sorularıyla ne yapıyor?|Giaʼnın yalanını ortaya çıkarıyor.|Kediyi övüyor.;Pasta istiyor.;Pencereyi kapatıyor.|Çıkarım: Kedi kaşık tutamaz.
+sec|{კვალი} ne demektir?|iz|kaşık;yalan;soru|Soruşturmada iz aranır.
+
+@ 5|Okuma|{ნაცარქექია}
+resim: foto/1f9c0
+soz: ნაცარი = kül
+soz: ქექავდა = eşeliyordu
+soz: რძალი = gelin (kardeşin eşi)
+soz: ტომარა = çuval
+soz: დაინახა = gördü, fark etti
+soz: ვწურავ = sıkıyorum (suyunu)
+soz: მოუჭირა = sıktı (elle)
+soz: დაპატიჟა = davet etti
+oku: იყო და არა იყო რა, იყო ერთი ზარმაცი კაცი. = Bir varmış bir yokmuş, tembel bir adam varmış.
+oku: ის მთელი დღე ბუხართან იჯდა და ნაცარს ქექავდა. ამიტომ მას ნაცარქექია ერქვა. = Bütün gün ocağın başında oturur, külü eşelermiş. Bu yüzden adı Natsarkekia (Kül Eşeleyen) imiş.
+oku: ერთ დღეს რძალმა უთხრა: „წადი და იმუშავე!“ = Bir gün yengesi ona “Git de çalış!” demiş.
+oku: ნაცარქექიამ ახალი ყველი და ერთი ტომარა ნაცარი აიღო და წავიდა. = Natsarkekia taze bir peynir ile bir çuval kül alıp gitmiş.
+oku: მდინარესთან უზარმაზარი დევი დაინახა. = Irmağın yanında kocaman bir dev görmüş.
+oku: „მე ქვას ვწურავ!“ უთხრა მან დევს და ყველს ხელი მოუჭირა. ყველიდან წყალი წამოვიდა. = Deve “Ben taşı sıkıp suyunu çıkarırım!” demiş ve peyniri sıkmış. Peynirden su akmış.
+oku: მერე ტომარას ფეხი დაარტყა და ნაცარი ჰაერში ავარდა. = Sonra çuvala bir tekme atmış, kül havaya savrulmuş.
+oku: დევს შეეშინდა: „რა ძლიერი კაცი ყოფილა!“ = Dev korkmuş: “Ne güçlü adammış!”
+oku: მან ნაცარქექია სახლში დაპატიჟა. = Natsarkekiaʼyı evine davet etmiş.
+oku: ბოლოს დევი შიშით გაიქცა, და მისი დიდი სახლი ნაცარქექიას დარჩა. = Sonunda dev korkudan kaçmış ve koca evi Natsarkekiaʼya kalmış.
+anlat: Gürcüce masalda ana olaylar düz geçmişle anlatılır ({წავიდა, აიღო}), Türkçede ise “-miş” ile. Çevirirken buna dikkat! Yalnız devin şaşkınlığında “-miş” dizisi var: {ყოფილა}.
+anlat: Şimdi sen yaz: Masalı beş cümleyle özetle. Sonra bir cümleyle söyle: Sence Natsarkekia {მოხერხებული} mi, {ცბიერი} mi?
+[dene]
+sec|{ნაცარქექია} adı ne anlatır?|külü eşeleyen|dev yenen;peynir seven;taş sıkan|{ნაცარი} kül + {ქექავს} eşeliyor.
+sec|Natsarkekia gerçekte neyi sıktı?|{ყველს}|{ქვას};{ტომარას};{დევს}|Taş sandırdı.
+dinle|{რა ძლიერი კაცი ყოფილა!}|Ne güçlü adammış!|Ne tembel adam!;Güçlü adam nerede?;Adam güçlenmiş mi?|{ყოფილა} şaşkınlık bildirir.
+[test]
+sec|Dev neden korktu?|Onu çok güçlü sandı.|Peyniri zehirli sandı.;Külden hastalandı.;Yengeden korktu.|{რა ძლიერი კაცი ყოფილა!}
+sec|Metinden ne çıkarabiliriz?|Akıl, kaba güce üstün gelebilir.|Devler her zaman kazanır.;Tembellik her zaman ödüllendirilir.;Peynir taştan serttir.|Güçlü dev, zayıf adama yeniliyor.
+sirala|“Dev kocaman evden kaçtı.”|{დევი დიდი სახლიდან გაიქცა.}|{დევმა}|{გაიქცა} geçişsizdir, yapan ek almaz.
+sec|Çuvalda ne vardı?|{ნაცარი}|{ფქვილი};{ოქრო};{ქვა}|{ერთი ტომარა ნაცარი}
+sec|Masalın sonunda ev kime kaldı?|{ნაცარქექიას}|{რძალს};{დევს};{არავის}|{მისი დიდი სახლი ნაცარქექიას დარჩა.}
+
+@ 6|Edebiyat|Masal nasıl kurulur?
+resim: foto/1f4d6
+soz: ხალხური = halka ait, halk …
+soz: დასაწყისი = başlangıç
+soz: დასასრული = son
+soz: ვარიანტი = değişke, çeşitleme
+soz: ლხინი = şenlik, sevinç
+soz: ფქვილი = un
+soz: ქატო = kepek
+oku: ქართული ხალხური ზღაპარი ხშირად ასე იწყება: „იყო და არა იყო რა ...“ = Gürcü halk masalı çoğu kez şöyle başlar: “Vardı ve yoktu...”
+oku: ბოლოს მთხრობელი ამბობს: „ჭირი იქა, ლხინი აქა, ქატო იქა, ფქვილი აქა!“ = Sonunda anlatıcı der ki: “Dert orada, şenlik burada; kepek orada, un burada!”
+anlat: Bu kalıplara tekerleme denir. Türkçede “Bir varmış bir yokmuş” ile “Gökten üç elma düşmüş” aynı işi görür: Dinleyeni masal dünyasına sokar ve oradan çıkarır.
+anlat: Halk masalının dört özelliği: 1) Yazarı belli değildir. 2) Ağızdan ağıza değişir, her yörenin bir {ვარიანტი} (değişke) vardır. 3) Üç sayısı sevilir: üç kardeş, üç gün, üç soru. 4) Zayıf görünen kazanır.
+kultur: Marjory Wardrop 1894ʼte Gürcü masallarını İngilizceye çevirdi. Kitabındaki bir masalda da tembel bir ihtiyar, un ve yumurtayla bir devi kandırır; bir değişkede yumurtanın yerini peynir alır. Aynı oyun, başka kahraman!
+soz: მთხრობელი = anlatıcı
+anlat: Şimdi sen yaz: {იყო და არა იყო რა} ile başlayıp {ჭირი იქა, ლხინი აქა} ile biten altı cümlelik küçük bir masal yaz. Kahramanın zayıf ama akıllı olsun.
+[dene]
+sec|{იყო და არა იყო რა} hangi Türkçe söze karşılık gelir?|Bir varmış bir yokmuş|Gökten üç elma düşmüş;Az gittik uz gittik;Kıssadan hisse|Başlangıç tekerlemesi.
+sec|Halk masalının yazarı kimdir?|belli değildir|Rustaveli;Wardrop;Akaki|Halkın ortak ürünü.
+dinle|{ლხინი აქა!}|Şenlik burada!|Dert burada!;Un nerede?;Kepek orada!|{ლხინი} şenlik demektir.
+[test]
+sec|{ვარიანტი} nedir?|masalın başka bir anlatılışı|masalın yazarı;masalın kahramanı;masalın resmi|Ağızdan ağıza değişir.
+sec|Bitiş tekerlemesinde dinleyenlere ne dileniyor?|şenlik ve un|dert ve kepek;altın ve gümüş;uyku ve düş|{ლხინი აქა, ფქვილი აქა}
+sec|Masallarda hangi sayı çok sevilir?|üç|dört;on bir;yirmi|Üç kardeş, üç gün.
+sirala|“Masal çoğu kez böyle başlar.”|{ზღაპარი ხშირად ასე იწყება.}|{იწყებს}|{ხშირად} çoğu kez.
+esle|Eşleştir.|{დასაწყისი}=başlangıç;{დასასრული}=son;{მთხრობელი}=anlatıcı;{ხალხური}=halka ait||Edebiyat terimleri.
+
+@@ünite testi
+sec|Boşluğa ne gelir? {ბებია___ ხაჭაპური გაუკეთებია.}|{ს}|{მ};{თან};{დან}|“-miş” dizisinde yapan {-ს} alır.
+sec|{იყო} fiilinin “-miş” biçimi hangisidir?|{ყოფილა}|{იქნება};{არის};{იყოს}|İmiş.
+dinle|{ვიღაც მოსულა.}|Biri gelmiş.|Biri gidiyor.;Kimse gelmedi.;Biri gelecek.|{მოვიდა → მოსულა}
+sec|Hangisi patlamalı sestir?|{წ}|{ც};{ძ};{ს}|Soluk çıkmaz.
+sirala|“Meğer Luka çantasını kaybetmiş.”|{თურმე ლუკას ჩანთა დაუკარგავს.}|{ლუკამ}|{დაუკარგავს} kaybetmiş.
+sec|{ცბიერი} ne demektir?|kurnaz|tembel;yaşlı;kocaman|{ცბიერი მელა}
+sec|Natsarkekia devi neyle kandırdı?|peynir ve külle|altınla;şarkıyla;kılıçla|{ყველი და ნაცარი}
+dinle|{იყო ერთი მოხუცი კაცი.}|Yaşlı bir adam vardı.|Yaşlı bir adam geldi.;Tembel bir adam vardı.;Adam yaşlandı.|{მოხუცი} yaşlı.
+esle|Eşleştir.|{ქარი}=rüzgâr;{კარი}=kapı;{ჩირი}=kuru meyve;{ჭირი}=dert||Bir ses, bir anlam!
+yaz|“Masal” sözcüğünü Gürcüce yaz.|{ზღაპარი}||{ზ ღ ა პ ა რ ი}

@@ -14,7 +14,7 @@ def hata(*a):
     global h; h+=1; print('HATA',*a)
 for d in ('ka','en'):
     L=sozluk(d); harf=set(); eks={}; top=0
-    for f in sorted(glob.glob(B+d+'/a*_[0-9]*.txt')+glob.glob(B+d+'/*_ara*.txt')+glob.glob(B+d+'/*_bitirme.txt')):
+    for f in sorted(glob.glob(B+d+'/[abc]*_[0-9]*.txt')+glob.glob(B+d+'/*_ara*.txt')+glob.glob(B+d+'/*_bitirme.txt')):
         ad=os.path.basename(f); bol=None; say={}; ders=[]
         for n,l in enumerate(open(f,encoding='utf8'),1):
             l=l.rstrip('\n'); y=(ad,n)
