@@ -1,0 +1,228 @@
+@ 1
+tablo: Aile sözcükleri çift çift|Erkek;Kadın;İkisi birden|{father};{mother};{parents}|{grandfather};{grandmother};{grandparents}|{brother};{sister};{brothers and sisters}|{son};{daughter};{children}|{uncle};{aunt};—|{husband};{wife};—
+anlat: Türkçede “hala, teyze, yenge” ayrı ayrıdır, İngilizcede üçü de {aunt}. Hangisi olduğunu belirtmek istersen {my mother's sister} “annemin kız kardeşi” dersin.
+yanlis: {My grandmother and grandfather are my parents.}|{My grandmother and grandfather are my grandparents.}|{Parents} yalnız anne ve babadır.
+anlat: İngilizcede ablana ya da ağabeyine “abla, ağabey” diye seslenilmez, yalnız adı söylenir.
+soz: parents = anne baba
+soz: grandparents = nine ve dede
+soz: husband = koca, eş
+soz: wife = karı, eş
+soz: only child = tek çocuk
+soz: relative = akraba
+orn: My parents are at work. = Annem babam işte.
+orn: I'm an only child. = Ben tek çocuğum.
+orn: My aunt has two sons. = Teyzemin iki oğlu var.
+orn: Our grandparents are from Izmir. = Ninemiz ve dedemiz İzmirli.
+orn: She is my father's sister, my aunt. = O babamın kız kardeşi, yani halam.
+[dene]
+sec|Anne ve baba birlikte nasıl söylenir?|{parents}|{grandparents};{children};{uncles}|{Parents} “ebeveyn” demektir.
+dinle|{grandparents}|nine ve dede|anne ve baba;amca ve teyze;torunlar|{Grand-} bir kuşak büyüğü gösterir.
+[test]
+sec|{My mother's brother} kimdir?|dayım|amcam;ağabeyim;dedem|Annenin erkek kardeşi dayıdır.
+sec|Kardeşi olmayan biri ne der?|{I'm an only child.}|{I'm a big brother.};{I'm a parent.};{I'm an aunt.}|{Only child} tek çocuk demektir.
+sirala|“Annem babam işte.”|{My parents are at work.}|{is}|{Parents} çoğuldur.
+
+@ 2
+tablo: Kim, kimin?|Kişi;Kimin?;Örnek|{I};{my};{my phone}|{you};{your};{your phone}|{he};{his};{his phone}|{she};{her};{her phone}|{it};{its};{its name}
+anlat: Seçerken yalnız sahibine bak, sahip olunana bakma. Emmaʼnın babası erkektir ama sahibi Emma olduğu için {her father} denir.
+yanlis: {Emma is with his brother.}|{Emma is with her brother.}|Emma kız olduğu için {her} gerekir. Kardeşin erkek olması bir şeyi değiştirmez.
+yanlis: {He name is Tom.}|{His name is Tom.}|“Onun adı” derken {he} değil {his} gelir.
+yanlis: {the dog and it's ball}|{the dog and its ball}|{It's} “o ...dır” demektir. “Onun” anlamındaki {its} kesme işareti almaz.
+soz: phone = telefon|foto/1f4f1
+soz: birthday = doğum günü
+soz: desk = çalışma masası
+soz: job = iş, meslek
+soz: hair = saç
+orn: Her hair is long. = Onun saçı uzun. (kız)
+orn: What is your father's job? = Babanın mesleği ne?
+orn: His birthday is in May. = Onun doğum günü mayısta. (erkek)
+orn: The cat is in its bed. = Kedi yatağında.
+kon: Emma: Who's that man? = Şu adam kim?
+kon: Tom: That's my uncle. His name is Dan. = O benim dayım. Adı Dan.
+kon: Emma: And who's the woman next to him? = Yanındaki kadın kim?
+kon: Tom: That's his wife. Her name is Grace. = O onun karısı. Adı Grace.
+[dene]
+sec|Boşluğa ne gelir? {Tom and ___ mother are here.}|{his}|{her};{he};{its}|Sahibi Tomʼdur.
+sirala|“Onun saçı uzun.” (kız)|{Her hair is long.}|{She}|{Her hair} onun saçı demektir.
+[test]
+sec|Kuşun kanadı kırık: {The bird and ___ wing.} Boşluğa ne gelir?|{its}|{it's};{his is};{it}|Hayvan için {its}.
+dinle|{His birthday is in May.}|Onun doğum günü mayısta. (erkek)|Onun doğum günü mayısta. (kız);Benim doğum günüm mayısta.;Senin doğum günün ne zaman?|{His} erkek içindir.
+sec|Dan ile Grace kimdir?|karı koca|kardeş;baba kız;arkadaş|{That's his wife.}
+
+@ 3
+tablo: {'s} nerede kullanılır?|Durum;Örnek;Türkçe|bir kişi;{Jack's room};Jackʼin odası|{-s} ile biten ad;{James's room};Jamesʼin odası|birden çok kişi;{my parents' room};annemle babamın odası|iki kişi birlikte;{Tom and Emma's teacher};Tom ile Emmaʼnın öğretmeni
+anlat: Çoğul sözcük zaten {-s} ile bitiyorsa yalnız kesme işareti konur: {my parents' car}. Söylenişi değişmez.
+anlat: Eşyalar için çoğunlukla {of} kullanılır: {the door of the house} evin kapısı, {the name of the book} kitabın adı.
+yanlis: {the car of my father}|{my father's car}|Sahip bir kişiyse {'s} daha doğaldır.
+yanlis: {Toms bag}|{Tom's bag}|Kesme işareti unutulursa “Tomlar” gibi okunur.
+soz: room = oda
+soz: name = ad
+soz: end = son
+soz: page = sayfa
+soz: neighbour = komşu
+orn: It's my parents' room. = Burası annemle babamın odası.
+orn: Our neighbour's dog is very noisy. = Komşumuzun köpeği çok gürültücü.
+orn: What's the name of this street? = Bu sokağın adı ne?
+orn: Is this James's coat? = Bu Jamesʼin paltosu mu?
+orn: The end of the story is funny. = Öykünün sonu komik.
+soz: story = öykü
+kon: Mum: Whose shoes are these? = Bu ayakkabılar kimin?
+kon: Jack: They aren't my shoes. They're Sam's. = Benim değil. Samʼin.
+kon: Sam: No, they're Dad's! = Hayır, babamın!
+kon: Mum: But they're very small. Lucy, are they your shoes? = Ama çok küçükler. Lucy, senin ayakkabıların mı?
+kon: Lucy: Oh yes! Sorry, Mum. = Aa evet! Pardon anne.
+[dene]
+sec|“Kitabın adı” en doğal nasıl söylenir?|{the name of the book}|{the book name's};{the name's book};{book of the name}|Eşyalarda {of} kullanılır.
+sec|“Annemle babamın arabası” hangisidir?|{my parents' car}|{my parent's car};{my parents car};{my car parents'}|Çoğul {-s} üstüne yalnız kesme işareti gelir.
+[test]
+sec|Ayakkabılar kiminmiş?|{Lucy}|{Jack};{Sam};{Dad}|Sonunda Lucy özür diledi.
+dinle|{our neighbour's dog}|komşumuzun köpeği|komşumuz ve köpeği;köpeğimizin adı;komşularımız|{Neighbour} komşu demektir.
+sirala|“Bu Emmaʼnın odası.”|{This is Emma's room.}|{of}|Sahip kişiyse {'s} kullanılır.
+
+@ 4
+tablo: Bütün sahiplik sözcükleri|Kişi;Sahiplik;Örnek|{I};{my};{my home}|{you};{your};{your home}|{he, she, it};{his, her, its};{her home}|{we};{our};{our home}|{they};{their};{their home}
+anlat: {House} yapı olan evdir, {home} ise senin yuvandır. {Our house is big.} evin büyüklüğünü, {I'm at home.} evinde olduğunu anlatır.
+yanlis: {They house is new.}|{Their house is new.}|“Onların” derken {their} gerekir.
+yanlis: {Their my friends.}|{They're my friends.}|“Onlar ...dır” derken {they're} yazılır. Sesleri aynı, yazılışları farklıdır.
+yanlis: {I'm at my home.}|{I'm at home.}|“Evdeyim” derken {my} gerekmez.
+soz: pilot = pilot
+soz: nurse = hemşire
+soz: farmer = çiftçi
+soz: engineer = mühendis
+soz: car = araba|foto/1f697
+orn: Our teacher is from Ireland. = Öğretmenimiz İrlandalı.
+orn: Their son is an engineer. = Oğulları mühendis.
+orn: They're at home, but their car isn't here. = Onlar evde ama arabaları burada değil.
+orn: Is your aunt a nurse? = Teyzen hemşire mi?
+[dene]
+sec|Boşluğa ne gelir? {___ late today.} (Onlar bugün geç kaldı.)|{They're}|{Their};{There};{Them}|“Onlar ...dır” anlamı gerekir.
+sirala|“Oğulları mühendis.”|{Their son is an engineer.}|{They}|{Engineer} ünlü sesle başlar, {an} gelir.
+[test]
+dinle|{They're at home.}|Onlar evde.|Onların evi.;Orada bir ev var.;Evleri büyük.|{At home} evde demektir.
+sec|{Nurse} nerede çalışır?|hastanede|okulda;çiftlikte;uçakta|{Nurse} hemşire demektir.
+sec|Hangi cümle doğrudur?|{Their dog is black.}|{They're dog is black.};{There dog is black.};{They dog is black.}|{Their dog} onların köpeği.
+
+@ 5
+tablo: Kişi anlatan sıfatlar|Sıfat;Türkçe;Karşıtı|{tall};uzun boylu;{short}|{young};genç;{old}|{long} hair;uzun saç;{short} hair|{happy};mutlu;{sad}|{quiet};sessiz;{noisy}|{strong};güçlü;{weak}
+anlat: Boy için {tall}, saç ya da yol için {long} denir. İkisinin karşıtı da {short} olur.
+yanlis: {She is long.}|{She is tall.}|İnsanın boyu için {tall} kullanılır.
+yanlis: {two olds men}|{two old men}|Sıfat çoğul eki almaz.
+soz: long = uzun
+soz: curly = kıvırcık
+soz: straight = düz
+soz: beard = sakal
+soz: glasses = gözlük|foto/1f453
+soz: friendly = cana yakın
+soz: quiet = sessiz
+orn: My grandfather has a long white beard. = Dedemin uzun beyaz bir sakalı var.
+orn: She has short curly hair. = Onun kısa kıvırcık saçı var.
+orn: Who's the tall boy with glasses? = Gözlüklü uzun boylu çocuk kim?
+orn: What is your brother like? He's quiet but friendly. = Erkek kardeşin nasıl biri? Sessiz ama cana yakın.
+anlat: {What is he like?} “Nasıl biri?” diye sorar. {How is he?} ise “Şu an nasıl, iyi mi?” demektir. İkisi karışır, dikkat et.
+kon: Yuki: What is your new teacher like? = Yeni öğretmenin nasıl biri?
+kon: Tom: She's young, and she's very friendly. = Genç ve çok cana yakın.
+kon: Yuki: Is she tall? = Uzun boylu mu?
+kon: Tom: Yes, she is. She has long black hair. = Evet. Uzun siyah saçı var.
+[dene]
+sec|{What is she like?} sorusunun yanıtı hangisidir?|{She's quiet and friendly.}|{She's fine, thanks.};{She's at school.};{She likes cats.}|Nasıl biri olduğu soruluyor.
+sec|“Uzun saç” hangisidir?|{long hair}|{tall hair};{big hair};{high hair}|Saç için {long} denir.
+[test]
+sec|Tomʼun yeni öğretmeni nasıl?|genç, uzun boylu ve cana yakın|yaşlı ve sessiz;kısa boylu ve komik;genç ve üzgün|{She's young, and she's very friendly.}
+dinle|{She has short curly hair.}|Kısa kıvırcık saçı var.|Uzun düz saçı var.;Kısa boylu.;Saçı siyah.|{Curly} kıvırcık demektir.
+esle|Karşıtıyla eşleştir.|{tall}={short};{young}={old};{happy}={sad};{strong}={weak}||Sıfatları çift çift öğren.
+
+@ 6
+anlat: İkinci parçada Yuki kendi ailesini anlatıyor. {Has} “(onda) var” demektir, {she has} ve {he has} biçiminde kullanılır.
+oku: My family is small. = Ailem küçük.
+oku: There are four people: my parents, my little brother and me. = Dört kişiyiz: annem babam, küçük kardeşim ve ben.
+oku: My father is an engineer, and my mother is a nurse. = Babam mühendis, annem hemşire.
+oku: My brother's name is Ken. He's five, and he's very noisy! = Kardeşimin adı Ken. Beş yaşında ve çok gürültücü!
+oku: My grandparents live in Japan. Their house is near the sea. = Ninem ve dedem Japonyaʼda yaşıyor. Evleri denize yakın.
+oku: My grandmother has a white cat. Its name is Yuki, too! = Ninemin beyaz bir kedisi var. Onun adı da Yuki!
+soz: people = insanlar, kişi
+soz: little = küçük
+soz: live = yaşamak, oturmak
+soz: has = (onda) var
+[dene]
+sec|Ken kaç yaşında?|beş|dört;altı;on iki|{He's five.}
+sec|Kimin adı da Yuki?|ninenin kedisi|kardeşi;annesi;komşusu|{Its name is Yuki, too!}
+[test]
+sec|Yukiʼnin annesi ne iş yapıyor?|hemşire|öğretmen;mühendis;pilot|{my mother is a nurse}
+sec|{Their house is near the sea.} cümlesinde {their} kimin yerine geçer?|nine ve dedenin|anne ve babanın;Ken ile Yukiʼnin;komşuların|Bir önceki cümleye bak.
+sirala|“Ailemde dört kişi var.”|{There are four people in my family.}|{is}|{People} çoğuldur.
+
+@ 7|Yazma|Ailemi anlatıyorum
+anlat: Bu derste aileni anlatan bir paragraf yazacaksın. Yazmadan önce soruları yanıtla: Kaç kişisiniz? Kim kimdir? Nasıl biridir?
+tablo: Paragraf planı|Soru;Kalıp|Kaç kişi?;{There are ... people in my family.}|Kim?;{This is my mother. Her name is ...}|Yaşı, işi?;{He is ... years old. She is a ...}|Nasıl biri?;{He is very friendly.}|Görünüşü?;{She has long hair.}|Son cümle;{I love my family!}
+oku: There are five people in my family. = Ailemde beş kişi var.
+oku: My mother's name is Zeynep. She's a teacher. = Annemin adı Zeynep. O öğretmen.
+oku: My father's name is Murat. He's tall, and he's very funny. = Babamın adı Murat. Uzun boylu ve çok komik.
+oku: I have a big sister and a baby brother. = Bir ablam ve bebek bir kardeşim var.
+oku: My sister has long hair, and my brother has no hair! = Ablamın uzun saçı var, kardeşimin hiç saçı yok!
+oku: I love my family. = Ailemi seviyorum.
+anlat: {I have} ama {he has}, {she has}. “Var” sözcüğü “o” ile kullanılınca {has} olur.
+tablo: {have} ve {has}|Kişi;“Var”;Örnek|{I, you, we, they};{have};{I have a sister.}|{he, she, it};{has};{She has a cat.}
+yanlis: {My sister have long hair.}|{My sister has long hair.}|{My sister} = {she}, bu yüzden {has}.
+soz: have = (bende) var
+soz: love = sevmek
+soz: big sister = abla
+anlat: Bağlayıcı kullan: {and} “ve”, {but} “ama”. İki kısa cümleyi birleştirince yazın daha akıcı olur: {He's old, but he's strong.}
+[dene]
+sec|Boşluğa ne gelir? {My brother ___ a red bike.}|{has}|{have};{is};{are}|{My brother} = {he}
+sirala|“Ailemde beş kişi var.”|{There are five people in my family.}|{is}|Çoğul olduğu için {are}.
+sec|Paragrafta kimin saçı yok?|bebek kardeşin|babanın;ablanın;annenin|{My brother has no hair!}
+yaz|“Ama” sözcüğünü İngilizce yaz.|{but}||{b u t}
+dinle|{I have a big sister.}|Bir ablam var.|Ablam uzun boylu.;Bir ağabeyim var.;Ablam nerede?|{Big sister} abla demektir.
+[test]
+sec|Zeynep ne iş yapıyor?|öğretmen|doktor;hemşire;mühendis|{She's a teacher.}
+sec|İki cümleyi birleştir: {He's old. He's strong.}|{He's old, but he's strong.}|{He's old, he strong.};{He's old but strong he.};{But he's old he's strong.}|{But} iki karşıt düşünceyi bağlar.
+sirala|“Annemin uzun saçı var.”|{My mother has long hair.}|{have}|{My mother} = {she}
+dinle|{My father is tall and funny.}|Babam uzun boylu ve komik.|Babam yaşlı ve komik.;Dedem uzun boylu.;Babamın saçı uzun.|{Tall} uzun boylu, {funny} komik.
+yaz|“Anne ve baba” anlamındaki tek sözcüğü yaz.|{parents}||{p} ile başlar.
+sec|Boşluğa ne gelir? {They ___ two cats.}|{have}|{has};{is};{are}|{They} ile {have} kullanılır.
+sec|{My father's name is Murat.} cümlesinde {'s} neyi gösterir?|sahipliği|{is} kısaltmasını;çoğulu;soruyu|“Babamın adı” demektir.
+esle|Eşleştir.|{I}={have};{she}={has};{I am}={I'm};{she is}={she's}||{Have} ve {be} fiilleri.
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Ünitenin özetini oku ve her satırı kendi ailenden bir örnekle söyle.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Sahiplik;{my, your, his, her, its, our, their}|Birinin;{Tom's bag, my parents' room}|Kimin?;{Whose bag is it? It's Tom's.}|Nasıl biri?;{What is she like?}|Var;{I have, she has}
+anlat: Türkçede “onun” hem kadın hem erkek içindir. İngilizceye çevirirken önce kimden söz edildiğini bul. “Aliʼnin ablası onun odasında.” → {Ali's sister is in his room.} Oda Aliʼninse {his}, ablasınınsa {her} dersin.
+orn: Whose turn is it? It's Emma's. = Sıra kimde? Emmaʼda.
+orn: My cousin's cat has blue eyes. = Kuzenimin kedisinin mavi gözleri var.
+orn: Our neighbours are very friendly. = Komşularımız çok cana yakın.
+orn: His sister is taller than him! = Kız kardeşi ondan uzun!
+soz: eyes = gözler
+soz: turn = sıra
+kon: Elif: Is this your family photo, Jack? = Bu senin aile fotoğrafın mı Jack?
+kon: Jack: Yes. This is my mum, Anna, and this is Uncle Ben. = Evet. Bu annem Anna, bu da Ben Dayı.
+kon: Elif: Who are the two boys? = İki erkek çocuk kim?
+kon: Jack: That's me, and that's my brother, Sam. = Biri benim, öbürü kardeşim Sam.
+kon: Elif: You have the same hair and the same eyes! = Saçınız ve gözleriniz aynı!
+kon: Jack: Of course! We're twins. = Tabii! Biz ikiziz.
+soz: same = aynı
+soz: of course = tabii, elbette
+kultur: İngilizcede akrabalara seslenirken {Uncle} ve {Aunt} sözcükleri addan önce gelir: {Uncle Ben}, {Aunt Sue}. Türkçede ise addan sonra gelir: Ben Dayı.
+yanlis: {Ben Uncle is here.}|{Uncle Ben is here.}|Unvan addan önce gelir.
+anlat: Konuşma görevi: Bir aile fotoğrafı al. Bir arkadaşın sana {Who's this?} ve {What is he like?} diye sorsun, sen anlat.
+[dene]
+sec|“Ben Dayı” nasıl söylenir?|{Uncle Ben}|{Ben Uncle};{Ben's uncle};{Uncle's Ben}|{Uncle} addan önce gelir.
+sirala|“Saçımız aynı.”|{We have the same hair.}|{has}|{We} ile {have}
+sec|Jack ile Sam nedir?|{twins}|{cousins};{parents};{neighbours}|{We're twins.}
+yaz|“Aynı” sözcüğünü İngilizce yaz.|{same}||{the same hair}
+dinle|{Whose turn is it?}|Sıra kimde?|Bu kimin çantası?;Sıra bende.;Kim o?|{Whose} kimin, {turn} sıra demektir.
+[test]
+sec|“Komşularımız cana yakın.” hangisidir?|{Our neighbours are friendly.}|{We neighbours are friendly.};{Our neighbours is friendly.};{Their neighbours are friendly.}|{Our} bizim, {neighbours} çoğul.
+sirala|“Kuzenimin mavi gözleri var.”|{My cousin has blue eyes.}|{have}|{My cousin} = {he} ya da {she}
+dinle|{You have the same eyes!}|Gözleriniz aynı!|Gözlerin çok güzel!;Aynı gözlük sende de var!;Gözlerin mavi mi?|{Same} aynı demektir.
+sec|{Ali's sister is in his room.} Oda kimin?|Aliʼnin|Aliʼnin ablasının;konuşanın;annenin|{His} Aliʼyi gösterir.
+yaz|“Onların” sözcüğünü İngilizce yaz.|{their}||{th} ile başlar.
+sec|{It's Emma's.} cümlesindeki ilk {'s} nedir?|{is}|{has};{his};{was}|{It is Emma's.}
+sec|Hangi cümle yanlıştır?|{She have a dog.}|{She has a dog.};{They have a dog.};{I have a dog.}|{She} ile {has} gerekir.
+esle|Eşleştir.|{husband}=koca;{wife}=karı;{neighbour}=komşu;{twins}=ikizler||Çevrendeki insanlar.
+
+@@
+sec|Boşluğa ne gelir? {My grandparents love ___ garden.}|{their}|{they};{his};{our's}|{Grandparents} = {they} → {their}
+sec|{What is your sister like?} neyi sorar?|nasıl biri olduğunu|neyi sevdiğini;nerede olduğunu;kaç yaşında olduğunu|{like} burada “gibi” demektir.
+dinle|{my parents' room}|annemle babamın odası|annemin odası;babamın odası;odamız|{Parents} anne babadır.
+sirala|“Ablamın iki kedisi var.”|{My sister has two cats.}|{have}|{My sister} = {she} → {has}
+yaz|“Oğul” sözcüğünü İngilizce yaz.|{son}||{o} harfi burada “a” gibi duyulur.

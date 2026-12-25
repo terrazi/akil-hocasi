@@ -1,0 +1,230 @@
+@ 1
+tablo: Hangi odada ne yaparız?|Oda;Ne yaparız?|{kitchen};{We cook here.}|{living room};{We watch TV here.}|{bedroom};{We sleep here.}|{bathroom};{We have a shower here.}|{garden};{We play here.}
+anlat: Kat adlarına dikkat: İngiltereʼde zemin kat {ground floor}, bir üstü {first floor} diye söylenir. Türkçedeki sayma da çoğunlukla böyledir. Amerikaʼda ise zemin kata {first floor} denir.
+anlat: {Upstairs} ve {downstairs} sözcüklerinin önüne {in} ya da {at} gelmez: {My room is upstairs.}
+yanlis: {My room is in upstairs.}|{My room is upstairs.}|{Upstairs} tek başına “üst katta” demektir.
+soz: ground floor = zemin kat
+soz: first floor = birinci kat
+soz: stairs = merdiven
+soz: balcony = balkon
+soz: garage = garaj
+soz: dining room = yemek odası
+soz: cook = yemek pişirmek
+soz: sleep = uyumak
+orn: Our flat is on the first floor. = Dairemiz birinci katta.
+orn: The dining room is next to the kitchen. = Yemek odası mutfağın yanında.
+orn: The car is in the garage. = Araba garajda.
+orn: We have breakfast on the balcony. = Kahvaltıyı balkonda yaparız.
+kon: Lucy: Mum, where are you? = Anne, neredesin?
+kon: Mum: I'm upstairs, in the bathroom! = Üst kattayım, banyoda!
+kon: Lucy: Is Dad upstairs, too? = Babam da mı üst katta?
+kon: Mum: No, he's in the garden. = Hayır, bahçede.
+[dene]
+sec|{We cook here.} hangi oda için söylenir?|{kitchen}|{bedroom};{garage};{bathroom}|{Cook} yemek pişirmek demektir.
+dinle|{ground floor}|zemin kat|birinci kat;üst kat;yemek odası|{Ground} zemin demektir.
+[test]
+sec|Hangisi doğrudur?|{The bedroom is upstairs.}|{The bedroom is in upstairs.};{The bedroom is on upstairs.};{The bedroom upstairs is.}|{Upstairs} önüne ilgeç almaz.
+sec|Araba nerede durur?|{in the garage}|{in the bathroom};{on the stairs};{in the dining room}|{Garage} garaj demektir.
+sirala|“Dairemiz birinci katta.”|{Our flat is on the first floor.}|{in}|Kat için {on} kullanılır.
+
+@ 2
+tablo: {a} mı {the} mı?|Durum;Örnek;Neden?|ilk kez söylüyorum;{There's a dog in the garden.};hangi köpek, bilmiyorsun|yeniden söylüyorum;{The dog is black.};artık biliyorsun|tek olan;{The sun is hot.};bir tane var|evdeki belli eşya;{Close the door, please.};hangisi olduğu belli
+anlat: Kısa yol: “Hangi?” sorusunun yanıtı belliyse {the}, belli değilse {a} ya da {an} kullan.
+yanlis: {Open a window, please.} (tek pencere varsa)|{Open the window, please.}|Hangi pencere olduğu belli.
+yanlis: {The my bed is new.}|{My bed is new.}|{My, your, his} varsa {the} gelmez.
+soz: shelf = raf
+soz: cupboard = dolap
+soz: carpet = halı
+soz: curtain = perde
+soz: clock = duvar saati|foto/1f55b
+soz: sink = lavabo, evye
+soz: clean = temiz
+soz: dirty = kirli
+soz: comfortable = rahat
+orn: The books are on the shelf. = Kitaplar rafta.
+orn: This sofa is very comfortable. = Bu kanepe çok rahat.
+orn: The glasses in the cupboard are clean. = Dolaptaki bardaklar temiz.
+orn: Close the curtains, please. = Perdeleri kapat lütfen.
+anlat: {Glasses} hem “gözlük” hem “bardaklar” demektir. Hangisi olduğunu cümleden anlarsın.
+[dene]
+sec|Boşluğa ne gelir? {There's a cat on the sofa. ___ cat is white.}|{The}|{A};{An};{My the}|Hangi kedi olduğu artık belli.
+sec|{Clean} sözcüğünün karşıtı hangisidir?|{dirty}|{old};{closed};{small}|Temiz ve kirli.
+[test]
+sec|Hangisi doğrudur?|{The sun is yellow.}|{A sun is yellow.};{An sun is yellow.};{Sun the is yellow.}|Güneş tektir, {the} alır.
+dinle|{The curtains are closed.}|Perdeler kapalı.|Perdeler açık.;Pencere kapalı.;Kapılar kapalı.|{Curtain} perde demektir.
+sirala|“Kitaplar rafta.”|{The books are on the shelf.}|{is}|{Books} çoğuldur.
+
+@ 3
+tablo: {there is} ve {there are}|Tür;Tek;Çok|Olumlu;{There is a lamp.};{There are two lamps.}|Olumsuz;{There isn't a lamp.};{There aren't any lamps.}|Soru;{Is there a lamp?};{Are there any lamps?}
+anlat: {Some} “birkaç, biraz” olumlu cümlede, {any} “hiç” olumsuzda ve soruda kullanılır: {There are some books.} {There aren't any books.}
+anlat: Bir liste sayarken fiil ilk eşyaya uyar: {There is a bed, a desk and two chairs.}
+yanlis: {There is two beds.}|{There are two beds.}|İki yatak çoğuldur.
+yanlis: {In my room has a bed.}|{There is a bed in my room.}|Yer için {has} değil {there is} kullanılır.
+yanlis: {It is a cat in the garden.}|{There is a cat in the garden.}|“Var” derken {it is} denmez.
+soz: some = birkaç, biraz
+soz: any = hiç
+soz: a lot of = çok
+soz: toy = oyuncak
+orn: There are some eggs in the fridge. = Buzdolabında birkaç yumurta var.
+orn: There isn't any milk. = Hiç süt yok.
+orn: There are a lot of books in the living room. = Oturma odasında çok kitap var.
+orn: There's a clock, a mirror and two pictures on the wall. = Duvarda bir saat, bir ayna ve iki resim var.
+kon: Dad: What's in the fridge? = Buzdolabında ne var?
+kon: Sam: There are some eggs, and there's some cheese. = Birkaç yumurta ve biraz peynir var.
+kon: Dad: Is there any milk? = Süt var mı?
+kon: Sam: No, there isn't. = Hayır, yok.
+[dene]
+sec|Boşluğa ne gelir? {There are ___ apples on the table.}|{some}|{any};{a};{is}|Olumlu cümlede {some}.
+sec|Boşluğa ne gelir? {There isn't ___ milk.}|{any}|{some};{a};{no}|Olumsuz cümlede {any}.
+[test]
+sec|Hangisi doğrudur?|{There are some books in my bag.}|{There is some books in my bag.};{My bag has there books.};{There are any books in my bag.}|Çoğul ve olumlu.
+sirala|“Buzdolabında peynir var mı?”|{Is there any cheese in the fridge?}|{are}|Soruda {is} başa gelir, {any} kullanılır.
+dinle|{There are a lot of books.}|Çok kitap var.|Hiç kitap yok.;Bir kitap var.;Kitaplar nerede?|{A lot of} çok demektir.
+
+@ 4
+tablo: Yer sözcükleri|Sözcük;Türkçe;Örnek|{between};arasında;{between the bed and the door}|{above};yukarısında;{above the desk}|{opposite};karşısında;{opposite the window}|{near};yakınında;{near the garden}|{in the corner};köşede;{in the corner of the room}
+anlat: {On} yüzeye değen, {above} değmeden yukarıda duran şey içindir: {The book is on the desk. The lamp is above the desk.}
+anlat: {Between} iki şey ister: {between the sofa and the table} “kanepe ile masanın arasında”.
+yanlis: {next the bed}|{next to the bed}|{Next to} iki sözcüktür, {to} düşmez.
+yanlis: {in front the house}|{in front of the house}|{Of} unutulmaz.
+soz: between = arasında
+soz: above = yukarısında
+soz: opposite = karşısında
+soz: corner = köşe
+soz: wall = duvar
+soz: floor = yer, zemin; kat
+orn: The clock is above the door. = Saat kapının üstünde (değmeden).
+orn: There's a plant in the corner. = Köşede bir bitki var.
+orn: My desk is between the bed and the window. = Masam yatak ile pencerenin arasında.
+orn: The bus stop is opposite our house. = Otobüs durağı evimizin karşısında.
+soz: bus stop = otobüs durağı
+[dene]
+sec|Lamba masaya değmeden tepede asılı. Hangisi?|{above the desk}|{on the desk};{under the desk};{in the desk}|Değmiyorsa {above}.
+sirala|“Kedi iki sandalyenin arasında.”|{The cat is between the two chairs.}|{on}|{Between} arasında demektir.
+[test]
+sec|Boşluğa ne gelir? {The car is in front ___ the house.}|{of}|{to};{at};{the}|{In front of} birlikte kullanılır.
+dinle|{opposite the school}|okulun karşısında|okulun yanında;okulun arkasında;okulun içinde|{Opposite} karşısında demektir.
+sec|{Under} ile {above} nedir?|karşıt anlamlı|aynı anlamda;ikisi de soru sözcüğü;ikisi de renk|Biri altında, biri yukarısında.
+
+@ 5
+tablo: Evi sorma|Soru;Kısa yanıt|{Is there a garden?};{Yes, there is. / No, there isn't.}|{Are there any shops near here?};{Yes, there are. / No, there aren't.}|{How many rooms are there?};{There are four.}|{What's your room like?};{It's small but sunny.}|{Is it quiet?};{Yes, it is.}
+soz: sunny = güneşli, güneş alan
+soz: modern = modern
+soz: cheap = ucuz
+soz: expensive = pahalı
+soz: shop = dükkân
+soz: neighbour = komşu
+soz: lift = asansör
+anlat: Evi beğendiğini söylemek için {lovely} ve {beautiful} kullanılır: {What a lovely room!} “Ne hoş bir oda!”
+soz: lovely = hoş, çok güzel
+soz: What a ...! = Ne ... bir ...!
+orn: What a beautiful garden! = Ne güzel bir bahçe!
+orn: Is there a lift? No, there are only stairs. = Asansör var mı? Hayır, yalnız merdiven var.
+orn: The flat is modern, but it's expensive. = Daire modern ama pahalı.
+orn: There are two shops near our house. = Evimizin yakınında iki dükkân var.
+yanlis: {How many room are there?}|{How many rooms are there?}|{How many} sözcüğünden sonra ad çoğul olur.
+yanlis: {Yes, there's.}|{Yes, there is.}|“Evet” yanıtında kısaltma yapılmaz.
+[dene]
+sec|{How many bedrooms are there?} sorusuna uygun yanıt hangisidir?|{There are three.}|{Yes, there are.};{It's upstairs.};{Yes, it is.}|Sayı soruldu.
+sec|Bir bahçeyi çok beğendin. Ne dersin?|{What a lovely garden!}|{Where is the garden?};{Is there a garden?};{What garden is it?}|{What a ...!} beğeni bildirir.
+[test]
+sec|{Cheap} sözcüğünün karşıtı hangisidir?|{expensive}|{modern};{sunny};{quiet}|Ucuz ve pahalı.
+dinle|{Is there a lift?}|Asansör var mı?|Merdiven var mı?;Asansör nerede?;Solda mı?|{Lift} asansör demektir.
+sirala|“Evimizin yakınında iki dükkân var.”|{There are two shops near our house.}|{is}|Çoğul ve {near} yakınında.
+
+@ 6
+anlat: İkinci metin bir ilan. Ev ilanlarında önemli bilgiler kısa yazılır.
+oku: FLAT TO RENT in York. = Yorkʼta KİRALIK DAİRE.
+oku: Two bedrooms, a living room, a small kitchen and a bathroom. = İki yatak odası, bir oturma odası, küçük bir mutfak ve banyo.
+oku: It's on the second floor, and there is a lift. = İkinci katta, asansör var.
+oku: The living room is big and sunny. = Oturma odası büyük ve güneşli.
+oku: There isn't a garden, but there is a park opposite the flat. = Bahçe yok ama dairenin karşısında bir park var.
+oku: No pets, please. Call Mr Green for information. = Evcil hayvan kabul edilmez. Bilgi için Bay Greenʼi arayın.
+soz: rent = kiralamak, kira
+soz: second = ikinci
+soz: pet = evcil hayvan
+[dene]
+sec|Daire kaçıncı katta?|ikinci|birinci;zemin;üçüncü|{It's on the second floor}
+sec|Dairenin karşısında ne var?|park|okul;bahçe;dükkân|{there is a park opposite the flat}
+[test]
+sec|Bu daireyi kim tutamaz?|kedisi olan biri|iki çocuklu bir aile;bir öğretmen;genç biri|{No pets, please.}
+sec|Dairede ne yok?|bahçe|asansör;banyo;mutfak|{There isn't a garden}
+sirala|“Oturma odası büyük ve güneşli.”|{The living room is big and sunny.}|{are}|Tek oda, {is}.
+
+@ 7|Dinleme|Oda planı çiziyorum
+anlat: Emma odasını telefonda anlatıyor. Kâğıda bir kare çiz ve dinlerken eşyaları yerine yerleştir.
+kon: Emma: Hi, Yuki! I'm in my new room. = Selam Yuki! Yeni odamdayım.
+kon: Yuki: Great! What's it like? = Harika! Nasıl bir yer?
+kon: Emma: It's small, but it's lovely. My bed is next to the window. = Küçük ama çok hoş. Yatağım pencerenin yanında.
+kon: Yuki: Where's your desk? = Masan nerede?
+kon: Emma: It's opposite the bed. There's a lamp on it. = Yatağın karşısında. Üstünde bir lamba var.
+kon: Yuki: Are there any shelves? = Raf var mı?
+kon: Emma: Yes, there are two shelves above the desk. = Evet, masanın yukarısında iki raf var.
+kon: Yuki: And where are your clothes? = Peki giysilerin nerede?
+kon: Emma: They're on the floor! There isn't a cupboard. = Yerde! Dolap yok.
+soz: clothes = giysiler
+soz: shelves = raflar
+soz: great = harika
+tablo: Emmaʼnın odası|Eşya;Yeri|{bed};{next to the window}|{desk};{opposite the bed}|{lamp};{on the desk}|{shelves};{above the desk}|{clothes};{on the floor}
+anlat: Planını tabloyla karşılaştır. Yanlış yerleştirdiğin eşyayı bul ve o cümleyi yeniden dinle.
+yanlis: {two shelfs}|{two shelves}|{Shelf} sözcüğünün çoğulu {shelves} olur.
+anlat: Yazma görevi: Kendi odanı aynı düzenle beş cümleyle anlat. Arkadaşın cümlelerini dinleyip planını çizsin.
+[dene]
+sec|Emmaʼnın yatağı nerede?|pencerenin yanında|kapının arkasında;masanın yanında;köşede|{My bed is next to the window.}
+sec|Rafların yeri neresi?|{above the desk}|{under the bed};{on the floor};{next to the window}|{two shelves above the desk}
+dinle|{There's a lamp on it.}|Üstünde bir lamba var.|Yanında bir lamba var.;Lamba yerde.;Lamba yok.|{On it} onun üstünde demektir.
+sirala|“Giysilerim yerde.”|{My clothes are on the floor.}|{is}|{Clothes} çoğuldur.
+yaz|“Pencere” sözcüğünü İngilizce yaz.|{window}||{w} ile başlar, {w} ile biter.
+[test]
+sec|Giysiler neden yerde?|dolap olmadığı için|yıkandığı için;oda küçük olduğu için;raflar dolu olduğu için|{There isn't a cupboard.}
+sec|{What's it like?} neyi sorar?|nasıl bir yer olduğunu|neyi sevdiğini;nerede olduğunu;kimin olduğunu|Betimleme ister.
+dinle|{My desk is opposite the door.}|Masam kapının karşısında.|Masam kapının yanında.;Masam pencerenin karşısında.;Kapı masanın arkasında.|{Opposite} karşısında demektir.
+sirala|“Masanın üstünde bir lamba var.”|{There is a lamp on the desk.}|{are}|Tek lamba: {there is}
+sec|{shelf} sözcüğünün çoğulu hangisidir?|{shelves}|{shelfs};{shelfes};{shelve}|{f} harfi {v} olur.
+yaz|“Yatak” sözcüğünü İngilizce yaz.|{bed}||Üç harflidir.
+sec|Emma odasını beğeniyor mu?|evet, çok hoş diyor|hayır, çok eski diyor;hayır, çok gürültülü diyor;bilmiyoruz|{it's lovely}
+esle|Eşleştir.|{above}=yukarısında;{between}=arasında;{opposite}=karşısında;{near}=yakınında||Yer sözcükleri.
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Ünitenin özetini oku. Her kalıpla kendi evinden bir cümle söyle.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Odalar;{kitchen, bedroom, living room}|Var, yok;{There is ... There aren't any ...}|Yer;{in, on, under, between, above}|Belli eşya;{a door → the door}|Soru;{Is there ...? How many ...?}
+anlat: Türkçe cümlede yer başta, “var” sondadır: “Masanın üstünde iki kitap var.” İngilizcede tam tersinden kur: önce {There are}, sonra {two books}, en sonda {on the table}.
+orn: There is a big tree in front of our house. = Evimizin önünde büyük bir ağaç var.
+orn: Are there any chairs in the garden? = Bahçede sandalye var mı?
+orn: The children's room is upstairs. = Çocukların odası üst katta.
+orn: There aren't any curtains in the kitchen. = Mutfakta perde yok.
+kultur: İngiliz evlerinin çoğunda çamaşır makinesi mutfakta durur, banyoda değil. Ayrıca birçok banyoda ışık düğmesi yerine tavandan sarkan bir ip bulunur.
+soz: washing machine = çamaşır makinesi
+soz: light = ışık
+kon: Elif: Your house is lovely, Jack! = Eviniz çok hoş Jack!
+kon: Jack: Thank you. Come upstairs. This is our room. = Teşekkürler. Yukarı gel. Burası bizim odamız.
+kon: Elif: Two beds, two desks ... and is that a tent? = İki yatak, iki masa... şu bir çadır mı?
+kon: Jack: Yes! Sam's bed is in the tent. = Evet! Samʼin yatağı çadırın içinde.
+kon: Elif: And what's under your bed? = Peki yatağının altında ne var?
+kon: Jack: Er ... don't look! = Şey... bakma!
+soz: tent = çadır
+soz: look = bakmak
+yanlis: {On the table there two books.}|{There are two books on the table.}|{Are} düşmez, yer sona gider.
+anlat: Konuşma görevi: Bir arkadaşına evini gezdir. Kapıdan başla: {This is the hall. Next to it there is ...} Her odada iki eşya söyle.
+[dene]
+sirala|“Evimizin önünde bir ağaç var.”|{There is a tree in front of our house.}|{are}|Yer sona gider.
+sec|“Mutfakta perde yok.” hangisidir?|{There aren't any curtains in the kitchen.}|{There isn't curtains in the kitchen.};{The kitchen no curtains.};{There aren't some curtains in the kitchen.}|Çoğul olumsuz: {aren't any}
+sec|Samʼin yatağı nerede?|çadırın içinde|pencerenin altında;kapının arkasında;üst katta|{Sam's bed is in the tent.}
+yaz|“Mutfak” sözcüğünü İngilizce yaz.|{kitchen}||{k i t c h e n}
+dinle|{Come upstairs!}|Yukarı gel!|Aşağı gel!;İçeri gel!;Bahçeye gel!|{Upstairs} üst kat demektir.
+[test]
+sec|“Bahçede sandalye var mı?” hangisidir?|{Are there any chairs in the garden?}|{Is there chairs in the garden?};{There are chairs in the garden?};{Any chairs are in the garden?}|Çoğul soruda {are there any}.
+sirala|“Kaç pencere var?”|{How many windows are there?}|{is}|{How many} + çoğul ad
+dinle|{There isn't any light in the bathroom.}|Banyoda ışık yok.|Banyoda ışık var.;Banyo aydınlık.;Işık mutfakta.|{Isn't any} hiç yok demektir.
+sec|Boşluğa ne gelir? {There's a sofa in the hall. ___ sofa is blue.}|{The}|{A};{An};{Some}|İkinci kez söylendiği için belli.
+yaz|“Bahçe” sözcüğünü İngilizce yaz.|{garden}||{gar-den}
+sec|“Çocukların odası” hangisidir?|{the children's room}|{the childrens room};{the childs' room};{the room children}|{Children} {-s} ile bitmez, {'s} alır.
+sec|İngiltereʼde {first floor} neresidir?|zemin katın bir üstü|zemin kat;çatı katı;bodrum|Zemin kat {ground floor} diye söylenir.
+esle|Karşıtıyla eşleştir.|{upstairs}={downstairs};{open}={closed};{clean}={dirty};{cheap}={expensive}||Evi anlatırken işine yarar.
+
+@@
+sec|Boşluğa ne gelir? {There aren't ___ chairs in the hall.}|{any}|{some};{a};{the one}|Olumsuz çoğulda {any}.
+dinle|{between the door and the window}|kapı ile pencerenin arasında|kapının ve pencerenin yanında;kapının karşısında;pencerenin altında|{Between} arasında demektir.
+sirala|“Buzdolabında birkaç yumurta var.”|{There are some eggs in the fridge.}|{any}|Olumlu cümlede {some}.
+sec|{The lamp is above the table.} Lamba nerede?|masaya değmeden yukarısında|masanın üstünde duruyor;masanın altında;masanın yanında|{Above} yukarısında demektir.
+yaz|“Kapı” sözcüğünü İngilizce yaz.|{door}||İki {o} vardır.

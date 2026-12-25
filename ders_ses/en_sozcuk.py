@@ -7,8 +7,8 @@ elif os.environ.get('TUR')=='cumle':   # anlatıcının 4+ sözcüklük metinler
     sys.path.insert(0,Y); from topla import topla
     W=sorted({t for t,k,_ in topla('en',ne)[0] if k is None and (len(t.split())>3 or not re.fullmatch(r"[A-Za-z'’ ,.!?-]+",t)) and len(t)>1})
 else:
-    sys.path.insert(0,Y); from topla import topla
-    W=sorted({t for t,k,_ in topla('en',ne)[0] if k is None and len(t)>1 and len(t.split())<=3 and re.fullmatch(r"[A-Za-z'’ ,.!?-]+",t)})   # tek sözcük ve en çok 3 sözcüklük öbekler (4+ sözcükte sorun yok)
+    sys.path.insert(0,Y); from topla import topla; from ton import ton; TN=ton('en')   # sesi tanımlı olmayan kişinin kısa sözleri de burada üretilir
+    W=sorted({t for t,k,_ in topla('en',ne)[0] if (k is None or k not in TN) and len(t)>1 and len(t.split())<=3 and re.fullmatch(r"[A-Za-z'’ ,.!?-]+",t)})   # tek sözcük ve en çok 3 sözcüklük öbekler (4+ sözcükte sorun yok)
 w=I+'sherpa-onnx-whisper-base.en/base.en-'; R=s.OfflineRecognizer.from_whisper(encoder=w+'encoder.int8.onnx',decoder=w+'decoder.int8.onnx',tokens=w+'tokens.txt',num_threads=1)
 def duy(x,sr):
     st=R.create_stream(); st.accept_waveform(sr,np.concatenate([np.zeros(sr//4),x/max(1e-6,abs(x).max())*.7,np.zeros(sr//2)]).astype('float32')); R.decode_stream(st); return st.result.text.strip()

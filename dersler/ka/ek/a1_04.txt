@@ -1,0 +1,214 @@
+@ 1
+anlat: Bu üç harf Türkçede tek bir sesle karşılanmaz. {ც} için “t” ile “s” yi, {ძ} için “d” ile “z” yi tek nefeste söyle. {ჩ} ise Türkçedeki “ç”nin nefesli hâlidir.
+tablo: Üç harf, üç ses|Harf;Ses;Örnek|{ჩ};ç;{ჩანთა}|{ც};ts;{ცა}|{ძ};dz;{ძმა}
+tablo: Hece tablosu| ;{ა};{ე};{ი};{ო};{უ}|{ჩ};{ჩა};{ჩე};{ჩი};{ჩო};{ჩუ}|{ც};{ცა};{ცე};{ცი};{ცო};{ცუ}|{ძ};{ძა};{ძე};{ძი};{ძო};{ძუ}
+yanlis: {სხენი}|{ცხენი}|{ც} harfini “s” diye okursan sözcük değişir. Başta kısa bir “t” duyulmalı.
+soz: ჩიტი = kuş|foto/1f426
+soz: ცეცხლი = ateş|foto/1f525
+soz: ცივი = soğuk
+soz: ძველი = eski
+soz: ძილი = uyku
+soz: ჩემი = benim
+orn: ეს ჩემი ჩანთაა. = Bu benim çantam.
+orn: ჩაი ცივია! = Çay soğuk!
+orn: ძველი ძროხა = yaşlı inek
+orn: აი, თეთრი ცხენი! = İşte beyaz bir at!
+[dene]
+resim|foto/1f426|{ჩიტი}|{ცხენი};{ძროხა};{ჩაი}|Kuş {ჩიტი} demektir.
+yaz|“Benim” sözcüğünü Gürcüce yaz.|{ჩემი}||{ჩე-მი}
+[test]
+dinle|{ცივი}|soğuk|eski;uyku;benim|{ცივი} soğuk demektir.
+sec|{ცა} sözcüğü nasıl okunur?|tsa|dza;ça;sa|{ც} “ts” okunur.
+sirala|“Bu benim çantam.”|{ეს ჩემი ჩანთაა.}|{არის}|{ჩანთა} + {-ა}
+
+@ 2
+tablo: Üçlü ses takımı|Titreşimli;Nefesli;Nefessiz, sert|{დ} ({და});{თ} ({თოვლი});{ტ} ({ტბა})|{გ} ({გული});{ქ} ({ქუდი});{კ} ({კარი})|{ძ} ({ძმა});{ც} ({ცა});{წ} ({წიგნი})|{ჯ} ({ჯამი});{ჩ} ({ჩაი});{ჭ} ({ჭიქა})
+anlat: Nefessiz sesleri çalışmak için ağzının önüne ince bir kâğıt tut. {ცა} derken kâğıt kıpırdar, {წიგნი} derken kıpırdamamalıdır.
+tablo: Hece tablosu| ;{ა};{ე};{ი};{ო};{უ}|{წ};{წა};{წე};{წი};{წო};{წუ}|{ჭ};{ჭა};{ჭე};{ჭი};{ჭო};{ჭუ}
+soz: წითელი = kırmızı
+soz: მწვანე = yeşil
+soz: წერილი = mektup|foto/2709
+soz: წელი = yıl
+soz: ჭადრაკი = satranç
+soz: ცაცხვი = ıhlamur
+soz: წვენი = meyve suyu|foto/1f9c3
+orn: წიგნი წითელია. = Kitap kırmızı.
+orn: ჭიქაში წვენია. = Bardakta meyve suyu var.
+orn: ეს წყალი ცივია. = Bu su soğuk.
+orn: ბიჭი და წიგნი = erkek çocuk ve kitap
+yanlis: {ციგნი}|{წიგნი}|Baştaki ses nefessizdir. {ც} yazarsan yanlış olur.
+[dene]
+dinle|{წელი}|yıl|soğuk;kırmızı;mektup|{წელი} yıl demektir.
+yaz|“Su” sözcüğünü Gürcüce yaz.|{წყალი}||{წყა-ლი}
+[test]
+sec|{ძ ც წ} takımında nefessiz olan hangisidir?|{წ}|{ძ};{ც};{თ}|Üçüncü harf serttir.
+dinle|{წვენი}|meyve suyu|yağmur;kitap;su|{წვენი} meyve suyu, {წვიმა} yağmurdur.
+sirala|“Bu kitap kırmızı.”|{ეს წიგნი წითელია.}|{არის}|{წითელი} + {-ა}
+
+@ 3
+tablo: Sayı ve ad|Sayı;Örnek;Türkçe|{ერთი};{ერთი ჩიტი};bir kuş|{ორი};{ორი ჩანთა};iki çanta|{სამი};{სამი წიგნი};üç kitap|{ათი};{ათი ლარი};on lari
+yanlis: {ორი კატები}|{ორი კატა}|Sayıdan sonra çoğul eki kullanılmaz, Türkçedeki gibi.
+anlat: Sayıları iki yönde de söyle: önce birden ona, sonra ondan bire. Tersten sayabiliyorsan gerçekten öğrenmişsindir.
+soz: ნული = sıfır
+soz: ცოტა = az, biraz
+soz: ბევრი = çok
+soz: ყველა = herkes, hepsi
+soz: ლარი = lari (Gürcistan parası)
+orn: ცხრა ჩიტი ხეზეა. = Dokuz kuş ağaçta.
+orn: რამდენი წიგნი გაქვს? = Kaç kitabın var?
+orn: ბევრი წიგნი მაქვს. = Çok kitabım var.
+orn: ერთი ჩაი, თუ შეიძლება. = Bir çay, lütfen.
+soz: თუ შეიძლება = lütfen, mümkünse
+kon: ბებია: რამდენი ვაშლი გინდა? = Kaç elma istiyorsun?
+kon: ლუკა: ორი ვაშლი, თუ შეიძლება. = İki elma, lütfen.
+kon: ბებია: აი, სამი ვაშლი! = İşte üç elma!
+kon: ლუკა: დიდი მადლობა, ბებია! = Çok teşekkürler nine!
+[dene]
+sec|“On kedi” hangisidir?|{ათი კატა}|{ათი კატები};{კატა ათი};{ათია კატა}|Sayıdan sonra ad tekil kalır.
+sec|{ცხრა} + {ერთი} kaç eder?|{ათი}|{რვა};{შვიდი};{ექვსი}|9 + 1 = 10
+[test]
+sec|Nine Lukaʼya kaç elma verdi?|{სამი}|{ორი};{ერთი};{ოთხი}|{აი, სამი ვაშლი!}
+dinle|{ბევრი წიგნი მაქვს.}|Çok kitabım var.|Kaç kitabım var?;Az kitabım var.;Kitabım yok.|{ბევრი} çok demektir.
+yaz|“Yedi” sayısını Gürcüce yaz.|{შვიდი}||{შვი-დი}
+
+@ 4
+anlat: 20ʼden sonra düzen hep aynıdır: yirmilik + {და} (ve) + kalan sayı. Kalan sayı 1 ile 19 arasında olabilir.
+tablo: Yirmilik düzen|Sayı;Kuruluş;Gürcüce|21;20 + 1;{ოცდაერთი}|30;20 + 10;{ოცდაათი}|35;20 + 15;{ოცდათხუთმეტი}|40;2 × 20;{ორმოცი}|50;40 + 10;{ორმოცდაათი}|60;3 × 20;{სამოცი}|70;60 + 10;{სამოცდაათი}|80;4 × 20;{ოთხმოცი}|90;80 + 10;{ოთხმოცდაათი}|100;—;{ასი}
+anlat: Bir sayıyı kurmak için kendine sor: İçinde kaç tane yirmi var? 75 → üç yirmi (60) ve 15 → {სამოცდათხუთმეტი}.
+yanlis: {სამათი}|{ოცდაათი}|30 için “üç on” denmez, “yirmi ve on” denir.
+soz: ორმოცდაათი = elli
+soz: სამოცი = altmış
+soz: სამოცდაათი = yetmiş
+soz: ოთხმოცი = seksen
+soz: ოთხმოცდაათი = doksan
+soz: ასი = yüz
+orn: ბებია სამოცდაათი წლისაა. = Nine yetmiş yaşında.
+orn: ეს წიგნი ოცი ლარია. = Bu kitap yirmi lari.
+orn: კლასში ოცდახუთი ბავშვია. = Sınıfta yirmi beş çocuk var.
+kultur: Yirmişer sayma başka dillerde de görülür. İnsanların el ve ayak parmaklarının toplamı yirmi olduğu için bu düzenin buradan geldiği düşünülür.
+[dene]
+sec|{ორმოცდაათი} kaçtır?|50|40;14;60|40 + 10 = 50
+sec|80 nasıl kurulur?|{ოთხმოცი}, dört kere yirmi|sekiz kere on;iki kere kırk ve on;altmış ve on|4 × 20 = 80
+[test]
+dinle|{სამოცი}|60|30;70;16|3 × 20 = 60
+sec|{სამოცდათხუთმეტი} kaçtır?|75|65;35;85|60 + 15 = 75
+sec|{ოთხმოცდაათი} kaçtır?|90|80;18;49|80 + 10 = 90
+
+@ 5
+tablo: Yaş sorma ve söyleme|Kime?;Soru;Yanıt|sen;{რამდენი წლის ხარ?};{ათი წლის ვარ.}|siz;{რამდენი წლის ხართ?};{ორმოცი წლის ვარ.}|o;{რამდენი წლისაა?};{ხუთი წლისაა.}
+yanlis: {ათი წელი ვარ.}|{ათი წლის ვარ.}|Yaş söylerken {წელი} değil {წლის} kullanılır.
+anlat: Sayı {-ი} ile bitse de değişmez: {ხუთი წლის}, {ათი წლის}. Yalnız {წელი} sözcüğü {წლის} olur.
+soz: დაბადების დღე = doğum günü|foto/1f382
+soz: დღეს = bugün
+soz: ხვალ = yarın
+soz: საჩუქარი = armağan|foto/1f381
+soz: უკვე = artık, çoktan
+orn: დღეს ჩემი დაბადების დღეა! = Bugün benim doğum günüm!
+orn: ბაბუა ოთხმოცი წლისაა. = Dede seksen yaşında.
+orn: უკვე თორმეტი წლის ხარ? = Artık on iki yaşında mısın?
+orn: გილოცავ დაბადების დღეს! = Doğum günün kutlu olsun!
+kon: ნინო: დედა, რამდენი წლის ხარ? = Anne, kaç yaşındasın?
+kon: დედა: ოცდათხუთმეტი წლის. = Otuz beş.
+kon: ნინო: ბებია? = Ya nine?
+kon: დედა: ბებია სამოცდაერთი წლისაა. = Nine altmış bir yaşında.
+kon: ნინო: მე უკვე რვა წლის ვარ! = Ben artık sekiz yaşındayım!
+[dene]
+sec|Bir büyüğün yaşını kibarca nasıl sorarsın?|{რამდენი წლის ხართ?}|{რამდენი წლის ხარ?};{რამდენი წელი ხარ?};{ვინ ხართ?}|Kibar biçim {-თ} ile biter.
+sirala|“Doğum günün kutlu olsun!”|{გილოცავ დაბადების დღეს!}|{ხვალ}|Kutladığın şeyin sonuna {-ს} gelir: {დღეს}
+[test]
+sec|Anne kaç yaşında?|35|45;25;61|{ოცდათხუთმეტი} = 20 + 15
+dinle|{ბაბუა ოთხმოცი წლისაა.}|Dede seksen yaşında.|Dede kırk yaşında.;Nine seksen yaşında.;Dede sekiz yaşında.|{ოთხმოცი} seksendir.
+sec|{საჩუქარი} ne demektir?|armağan|pasta;doğum günü;yarın|Doğum gününde {საჩუქარი} verilir.
+
+@ 6
+anlat: İkinci parça: Nino doğum gününü anlatıyor. Sayıları bul ve altlarını çiz.
+oku: ნინო დილიდან ბედნიერია. = Nino sabahtan beri mutlu.
+oku: ნინო რვა წლისაა. = Nino sekiz yaşında.
+oku: სახლში თორმეტი ბავშვია. = Evde on iki çocuk var.
+oku: მაგიდაზე დიდი ტორტია. = Masanın üstünde büyük bir pasta var.
+oku: ტორტზე რვა სანთელია. = Pastanın üstünde sekiz mum var.
+oku: ძმა ნინოს წიგნს აძლევს. = Erkek kardeşi Ninoʼya kitap veriyor.
+oku: „გილოცავ, ნინო!“ = “Kutlu olsun Nino!”
+soz: სანთელი = mum|foto/1f56f
+soz: აძლევს = veriyor
+soz: ბედნიერი = mutlu
+soz: დილიდან = sabahtan beri
+[dene]
+sec|Pastada kaç mum var?|sekiz|on iki;on;yedi|{რვა სანთელია.}
+sec|Erkek kardeşi Ninoʼya ne veriyor?|kitap|pasta;çanta;at|{წიგნს აძლევს.}
+[test]
+sec|Evde kaç çocuk var?|on iki|sekiz;yirmi;iki|{თორმეტი ბავშვია.}
+yaz|“Bugün” değil “yarın”! “Yarın” sözcüğünü Gürcüce yaz.|{ხვალ}||{ხ ვ ა ლ}
+dinle|{ტორტზე რვა სანთელია.}|Pastanın üstünde sekiz mum var.|Masada sekiz pasta var.;Pasta sekiz lari.;Pastada on mum var.|{სანთელი} mum demektir.
+
+@ 7|Dinleme|Telefon numarası ve adres
+anlat: Bu derste numara dinleyip yazacaksın. Kâğıt kalem hazırla. Gürcistanʼda telefon numarası çoğunlukla ikişer ikişer ya da tek tek söylenir.
+soz: ტელეფონი = telefon|foto/1f4f1
+soz: ნომერი = numara
+soz: ქუჩა = sokak, cadde
+soz: ბინა = daire
+soz: გაიმეორეთ = yineleyin
+soz: ნელა = yavaş
+kon: ქალი: რა არის თქვენი ტელეფონის ნომერი? = Telefon numaranız ne?
+kon: დათო: ხუთი, ხუთი, ხუთი, ორი, ცხრა, ერთი. = Beş, beş, beş, iki, dokuz, bir.
+kon: ქალი: ნელა, თუ შეიძლება. გაიმეორეთ. = Yavaş, lütfen. Yineleyin.
+kon: დათო: ხუთი, ხუთი, ხუთი ... ორი, ცხრა, ერთი. = Beş, beş, beş... iki, dokuz, bir.
+kon: ქალი: და მისამართი? = Peki adres?
+kon: დათო: რუსთაველის ქუჩა, თორმეტი, ბინა რვა. = Rustaveli Caddesi, on iki, daire sekiz.
+kon: ქალი: დიდი მადლობა! = Çok teşekkürler!
+soz: მისამართი = adres
+tablo: Anlamadığında ne dersin?|Gürcüce;Türkçe|{ნელა, თუ შეიძლება.};Yavaş, lütfen.|{გაიმეორეთ.};Yineleyin.|{ვერ გავიგე.};Anlayamadım.|{ერთი წუთით.};Bir dakika.
+anlat: Adreste önce sokak adı, sonra numara gelir: {რუსთაველის ქუჩა, თორმეტი}. Bu sıra Türkçedekiyle aynıdır.
+kultur: Şota Rustaveli Orta Çağʼda yaşamış büyük bir Gürcü şairidir. Tiflisʼin en ünlü caddesi de onun adını taşır.
+[dene]
+sec|Datoʼnun numarasında hangi rakam üç kez geçiyor?|5|2;9;1|{ხუთი, ხუთი, ხუთი}
+sec|Karşındakini anlayamadın. Ne dersin?|{გაიმეორეთ, თუ შეიძლება.}|{გილოცავ!};{ნახვამდის!};{ბევრი.}|Yinelemesini istersin.
+dinle|{ცხრა, ორი, ოთხი}|9-2-4|9-4-2;2-9-4;8-2-4|Rakamlar tek tek söylendi.
+sirala|“Bir çay lütfen.”|{ერთი ჩაი, თუ შეიძლება.}|{ორი}|{თუ შეიძლება} isteği kibarlaştırır.
+yaz|“Numara” sözcüğünü Gürcüce yaz.|{ნომერი}||{ნო-მე-რი}
+[test]
+sec|Dato hangi dairede oturuyor?|8|12;5;9|{ბინა რვა}
+dinle|{შვიდი, ნული, ექვსი}|7-0-6|6-0-7;7-6-0;8-0-6|{ნული} sıfırdır.
+sec|{ნელა} ne demektir?|yavaş|hızlı;tekrar;lütfen|Biri çok hızlı konuşunca söylersin.
+sec|Adreste sıra nasıldır?|önce sokak, sonra numara|önce numara, sonra sokak;yalnız numara;önce daire, sonra sokak|{რუსთაველის ქუჩა, თორმეტი}
+dinle|{ვერ გავიგე.}|Anlayamadım.|Yavaş lütfen.;Teşekkürler.;Bir dakika.|{ვერ} “-emedim” anlamı katar.
+yaz|“Sıfır” sözcüğünü Gürcüce yaz.|{ნული}||{ნუ-ლი}
+sec|{რუსთაველი} kimdir?|şair|ressam;kral;şarkıcı|Orta Çağʼın büyük Gürcü şairidir.
+esle|Eşleştir.|{ქუჩა}=sokak;{ბინა}=daire;{ნომერი}=numara;{ქალაქი}=şehir||Adres yazarken gerekir.
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Ünitenin özetini oku. Sayıları önce Gürcüce, sonra Türkçe söyle.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|1–10;{ერთი ... ათი}|11–19;{თერთმეტი ... ცხრამეტი}|Yirmilikler;{ოცი, ორმოცი, სამოცი, ოთხმოცი}|Kaç?;{რამდენი კატაა?}|Yaş;{რამდენი წლის ხარ? ათი წლის ვარ.}|Rica;{თუ შეიძლება}
+anlat: Türkçe “otuz yedi”yi çevirirken doğrudan sözcük arama, önce yirmilere ayır: 37 = 20 + 17 → {ოცდაჩვიდმეტი}. Bir süre sonra bu hesabı düşünmeden yaparsın.
+orn: ჩვენს სახლში ხუთი ოთახია. = Evimizde beş oda var.
+orn: მამა ორმოცდაორი წლისაა. = Baba kırk iki yaşında.
+orn: ჩანთაში სამი წიგნი და ერთი ფანქარია. = Çantada üç kitap ve bir kurşun kalem var.
+orn: რამდენი ლარია ეს ჭიქა? = Bu bardak kaç lari?
+orn: ეს ჭიქა შვიდი ლარია. = Bu bardak yedi lari.
+yanlis: {რამდენი კატები?}|{რამდენი კატაა?}|{რამდენი} “kaç” sözcüğünden sonra da ad tekil kalır.
+anlat: Sayı oyunu: Bir arkadaşın 1 ile 100 arasında bir sayı tutsun. Sen tahmin et. O {მეტი} “daha çok” ya da {ნაკლები} “daha az” desin. Bulunca {სწორია!} “doğru!” diye bağırır.
+soz: მეტი = daha çok
+soz: ნაკლები = daha az
+soz: სწორია = doğru
+[dene]
+sec|37 hangisidir?|{ოცდაჩვიდმეტი}|{ოცდაშვიდი};{ორმოცდაშვიდი};{ჩვიდმეტი}|20 + 17 = 37
+sirala|“Bu bardak yedi lari.”|{ეს ჭიქა შვიდი ლარია.}|{წლის}|{ლარი} + {-ა}
+sec|Tuttuğun sayı 60, arkadaşın 40 dedi. Ne dersin?|{მეტი}|{ნაკლები};{სწორია};{ცოტა}|Sayı daha büyük olmalı.
+yaz|“On” ile “yirmi” arasından “on iki” sayısını yaz.|{თორმეტი}||{თორ-მე-ტი}
+dinle|{მამა ორმოცდაორი წლისაა.}|Baba kırk iki yaşında.|Baba yirmi iki yaşında.;Baba kırk yaşında.;Baba altmış iki yaşında.|40 + 2
+[test]
+sirala|“Sınıfta yirmi çocuk var.”|{კლასში ოცი ბავშვი არის.}|{ბავშვები}|Sayıdan sonra ad tekildir.
+dinle|{ოცდაათი}|30|20;10;50|20 + 10
+sec|“Beş kitap kaç lari?” sorusunda “kaç” hangisidir?|{რამდენი}|{რა};{სად};{ვინ}|{რამდენი} sayı ve miktar sorar.
+sec|Hangisi en büyük sayıdır?|{ოთხმოცი}|{სამოცი};{ორმოცდაათი};{ოცდაცხრამეტი}|80, 60, 50 ve 39.
+yaz|“Dört” sayısını Gürcüce yaz.|{ოთხი}||{ოთ-ხი}
+dinle|{ერთი წუთით.}|Bir dakika.|Bir yıl.;Bir lari.;Birinci.|{წუთი} dakika demektir.
+sec|{ცოტა} sözcüğünün karşıtı hangisidir?|{ბევრი}|{ყველა};{ნული};{ნელა}|Az ve çok.
+esle|Eşleştir.|{სამოცი}=60;{ოთხმოცი}=80;{ასი}=100;{ორმოცდაათი}=50||Yirmilikleri düşün.
+
+@@
+dinle|{ოთხმოცდაათი}|90|80;14;40|80 + 10
+sec|“Yavaş, lütfen.” hangisidir?|{ნელა, თუ შეიძლება.}|{ერთი წუთით.};{დიდი მადლობა.};{რამდენი წლის ხარ?}|{ნელა} yavaş demektir.
+resim|foto/1f426|{ჩიტი}|{ჭიანჭველა};{ცხენი};{წიგნი}|Kuş {ჩიტი} demektir.
+sirala|“Bugün benim doğum günüm.”|{დღეს ჩემი დაბადების დღეა.}|{ხვალ}|{დღეს} bugün demektir.
+yaz|“Kırmızı” sözcüğünü Gürcüce yaz.|{წითელი}||{წი-თე-ლი}

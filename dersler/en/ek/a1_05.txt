@@ -1,0 +1,239 @@
+@ 1
+tablo: Hep çoğul kullanılan eşyalar|Eşya;Türkçe;Örnek|{glasses};gözlük;{My glasses are new.}|{scissors};makas;{The scissors are here.}|{trousers};pantolon;{These trousers are long.}|{jeans};kot pantolon;{My jeans are blue.}
+anlat: Bu eşyaların iki eş parçası vardır: iki cam, iki bıçak, iki bacak. Bir tane olduğunu söylemek için {a pair of} “bir çift” kullanılır: {a pair of glasses}.
+yanlis: {My glasses is on the desk.}|{My glasses are on the desk.}|{Glasses} tek gözlük olsa da {are} ister.
+yanlis: {a scissors}|{a pair of scissors}|Başına doğrudan {a} gelmez.
+soz: trousers = pantolon
+soz: jeans = kot pantolon|foto/1f456
+soz: wallet = cüzdan
+soz: water bottle = su matarası, su şişesi
+soz: rubber = silgi
+soz: tissue = kâğıt mendil
+orn: There's a wallet in my bag. = Çantamda bir cüzdan var.
+orn: I need a pair of scissors. = Bir makasa gereksinimim var.
+orn: Your water bottle is on the chair. = Su şişen sandalyenin üstünde.
+orn: Where are my jeans? They're in the box. = Kot pantolonum nerede? Kutuda.
+soz: need = gereksinim duymak
+kon: Emma: What's in your bag, Tom? = Çantanda ne var Tom?
+kon: Tom: Two notebooks, a ruler and a sandwich. = İki defter, bir cetvel ve bir sandviç.
+kon: Emma: Is there a rubber? = Silgi var mı?
+kon: Tom: Yes, here you are. = Evet, buyur.
+soz: here you are = buyur, al
+[dene]
+sec|Birine istediği şeyi uzatırken ne dersin?|{Here you are.}|{How are you?};{Where are you?};{Who are you?}|{Here you are} buyur demektir.
+sirala|“Kot pantolonum kutuda.”|{My jeans are in the box.}|{is}|{Jeans} çoğuldur.
+[test]
+sec|“Bir gözlük” hangisidir?|{a pair of glasses}|{a glasses};{one glasses};{a glass pair}|{A pair of} bir çift demektir.
+dinle|{I need a pair of scissors.}|Bir makasa gereksinimim var.|Makasım yeni.;Makas nerede?;İki makasım var.|{Need} gereksinim duymak demektir.
+sec|Boşluğa ne gelir? {These trousers ___ very long.}|{are}|{is};{am};{has}|{Trousers} çoğuldur.
+
+@ 2
+tablo: Çoğul kuralları|Sonu;Tekil;Çoğul|çoğu sözcük;{key};{keys}|{-s, -x, -ch, -sh};{box};{boxes}|ünsüz + {y};{baby};{babies}|ünlü + {y};{boy};{boys}|{-f, -fe};{knife};{knives}|kural dışı;{person};{people}
+anlat: {y} harfinden önce ünlü varsa bir şey değişmez: {boy – boys, key – keys}. Ünsüz varsa {y} düşer: {city – cities}.
+yanlis: {two womans}|{two women}|{Woman} kural dışıdır.
+yanlis: {many peoples}|{many people}|{People} zaten çoğuldur, {-s} almaz.
+yanlis: {three keyes}|{three keys}|{-ey} ile bitenlere yalnız {-s} gelir.
+soz: person = kişi
+soz: people = insanlar, kişiler
+soz: knife = bıçak
+soz: knives = bıçaklar
+soz: city = şehir
+soz: cities = şehirler
+soz: leaf = yaprak
+soz: leaves = yapraklar|foto/1f343
+orn: Three women and two men are in the photo. = Fotoğrafta üç kadın ve iki adam var.
+orn: London and York are cities. = Londra ile York şehirdir.
+orn: The knives are in the kitchen. = Bıçaklar mutfakta.
+orn: Brush your teeth, children! = Dişlerinizi fırçalayın çocuklar!
+orn: How many people are there? = Kaç kişi var?
+[dene]
+sec|{city} sözcüğünün çoğulu hangisidir?|{cities}|{citys};{cityes};{city}|Ünsüz + {y}: {y} düşer, {-ies} gelir.
+sec|{knife} sözcüğünün çoğulu hangisidir?|{knives}|{knifes};{knifees};{knife}|{f} harfi {v} olur.
+[test]
+sec|Hangisi doğrudur?|{two boys and three babies}|{two boies and three babies};{two boys and three babys};{two boy and three baby}|Ünlüden sonra {y} kalır, ünsüzden sonra değişir.
+dinle|{people}|insanlar|kişi;çocuklar;kadınlar|{Person} kişi, {people} insanlar.
+sirala|“Kaç kişi var?”|{How many people are there?}|{is}|{People} çoğuldur.
+
+@ 3
+tablo: Yakın ve uzak|;Tek;Çok|yakın (burada);{this};{these}|uzak (orada);{that};{those}
+anlat: Türkçede “şu kitaplar” derken “şu” değişmez. İngilizcede işaret sözcüğü de çoğul olur: {that book – those books}.
+yanlis: {this books}|{these books}|Çoğul adla {these} gerekir.
+yanlis: {These is my pens.}|{These are my pens.}|{These} ve {those} ile {are} gelir.
+anlat: Telefonda kendini {This is ...} diye tanıtırsın: {Hello, this is Emma.} “Alo, ben Emma.” {I am Emma} denmez.
+soz: over there = şurada, ötede
+soz: picture = resim|foto/1f5bc
+soz: bird = kuş|foto/1f426
+soz: star = yıldız|foto/2b50
+orn: Look at those birds! = Şu kuşlara bak!
+orn: Is that your bike over there? = Oradaki senin bisikletin mi?
+orn: These pictures are beautiful. = Bu resimler çok güzel.
+orn: Hello, this is Tom. Is Emma there? = Alo, ben Tom. Emma orada mı?
+kon: Lucy: What are those, Grandpa? = Şunlar ne dede?
+kon: Grandpa: Those are stars, and that is the moon. = Şunlar yıldız, şu da ay.
+kon: Lucy: And what's this in my hand? = Peki elimdeki bu ne?
+kon: Grandpa: That's my old watch! = O benim eski saatim!
+soz: moon = ay (gökteki)
+soz: hand = el
+[dene]
+sec|Boşluğa ne gelir? {Look at ___ stars!}|{those}|{that};{this};{these is}|Yıldızlar uzakta ve çok.
+sec|Telefonda kendini nasıl tanıtırsın?|{Hello, this is Emma.}|{Hello, I Emma.};{Hello, that is Emma.};{Hello, here is Emma's.}|Telefonda {This is ...} denir.
+[test]
+sec|Hangisi doğrudur?|{These shoes are new.}|{This shoes are new.};{These shoes is new.};{That shoes are new.}|{These} + çoğul ad + {are}
+dinle|{Is that your bike over there?}|Oradaki senin bisikletin mi?|Bu benim bisikletim.;Bisikletin nerede?;Bisikletin yeni mi?|{Over there} şurada, ötede demektir.
+sirala|“Bu resimler çok güzel.”|{These pictures are very beautiful.}|{this}|Çoğul ve yakın.
+
+@ 4
+tablo: Renkler|Renk;Türkçe;Örnek|{pink};pembe;{a pink flower}|{purple};mor;{purple grapes}|{grey};gri;{a grey elephant}|{light blue};açık mavi;{a light blue sky}|{dark green};koyu yeşil;{dark green trees}
+anlat: {Light} “açık”, {dark} “koyu” demektir ve renkten önce gelir: {light green}, {dark blue}.
+anlat: İki sıfat yan yana gelince önce büyüklük, sonra renk söylenir: {a big red bag} “büyük kırmızı bir çanta”. Sıra Türkçeyle aynıdır.
+yanlis: {a bag red}|{a red bag}|Renk addan önce gelir.
+yanlis: {two reds bags}|{two red bags}|Renge {-s} eklenmez.
+yanlis: {a red small ball}|{a small red ball}|Önce büyüklük, sonra renk.
+soz: pink = pembe
+soz: purple = mor
+soz: grey = gri
+soz: light = açık (renk)
+soz: dark = koyu, karanlık
+soz: flower = çiçek|foto/1f337
+soz: sky = gökyüzü
+soz: grass = çimen
+orn: My favourite colour is purple. = En sevdiğim renk mor.
+orn: The sky is grey today. = Gökyüzü bugün gri.
+orn: The grass is green, and the flowers are pink. = Çimen yeşil, çiçekler pembe.
+orn: I have a small black cat. = Küçük siyah bir kedim var.
+soz: favourite = en sevilen
+kon: Yuki: What's your favourite colour? = En sevdiğin renk ne?
+kon: Jack: It's blue. And yours? = Mavi. Ya seninki?
+kon: Yuki: Yellow. My room is yellow, my bag is yellow ... = Sarı. Odam sarı, çantam sarı...
+kon: Jack: Are your shoes yellow, too? = Ayakkabıların da mı sarı?
+kon: Yuki: No, they're light green! = Hayır, açık yeşil!
+[dene]
+sec|“Büyük kırmızı bir top” hangisidir?|{a big red ball}|{a red big ball};{a ball big red};{a big ball red}|Önce büyüklük, sonra renk.
+sec|{Blue} + {red} karışınca hangi renk olur?|{purple}|{green};{orange};{grey}|Mavi ve kırmızı mor olur.
+[test]
+sec|Yukiʼnin ayakkabıları ne renk?|açık yeşil|sarı;koyu yeşil;mavi|{they're light green}
+dinle|{a dark blue coat}|koyu mavi bir palto|açık mavi bir palto;siyah bir palto;mavi bir şapka|{Dark} koyu demektir.
+sirala|“En sevdiğim renk mor.”|{My favourite colour is purple.}|{are}|{Favourite} en sevilen demektir.
+
+@ 5
+tablo: {-s} nasıl okunur?|“s”;“z”;“iz”|{books};{keys};{boxes}|{cups};{pens};{buses}|{hats};{dogs};{watches}|{desks};{babies};{brushes}
+anlat: Kısa yol: Sözcüğün son sesi fısıldanarak çıkıyorsa (p, t, k, f) ek de fısıltılıdır: “s”. Son ses sesliyse ek de seslidir: “z”.
+anlat: {Glasses, pages, boxes} gibi sözcüklerde ek ayrı bir hecedir. Elini çırparak say: {box} bir, {box-es} iki.
+yanlis: {boxs}|{boxes}|{x} harfinden sonra “s” söylenemez, araya “i” sesi girer.
+soz: brush = fırça
+soz: dish = tabak, yemek
+soz: orange = portakal
+soz: page = sayfa
+soz: horse = at|foto/1f434
+soz: horses = atlar
+orn: Dogs, cats and horses. = Köpekler, kediler ve atlar.
+orn: Three oranges and two apples. = Üç portakal ve iki elma.
+orn: The dishes are in the box. = Tabaklar kutuda.
+orn: This book has sixty pages. = Bu kitapta altmış sayfa var.
+anlat: Tekerleme: {Six boxes, seven buses, eight brushes.} Önce yavaş, sonra hızlı söyle. Her sözcüğün sonundaki “iz” sesini duyur.
+[dene]
+sec|{horses} kaç hecedir?|iki|bir;üç;dört|{Horse} bir hece, ek bir hece.
+sec|{dogs} sözcüğünün sonu nasıl okunur?|z|s;iz;ş|{g} titreşimli bir sestir.
+[test]
+sec|Hangi üçlünün hepsi “s” ile okunur?|{cups, hats, books}|{keys, pens, dogs};{boxes, buses, pages};{cups, keys, boxes}|{p, t, k} seslerinden sonra “s”.
+dinle|{pages}|sayfalar|sayfa;fırçalar;tabaklar|{Page} + {-s}: “iz” diye okunur.
+sirala|“Bu kitapta altmış sayfa var.”|{This book has sixty pages.}|{have}|{Book} = {it} → {has}
+
+@ 6
+anlat: İkinci metin okul panosundaki bir duyuru. Duyurularda kısa cümle kurulur.
+oku: LOST: a blue pencil case. = KAYIP: mavi bir kalem kutusu.
+oku: There are ten coloured pencils and a small ruler in it. = İçinde on boya kalemi ve küçük bir cetvel var.
+oku: My name is on it: Yuki Tanaka, Class 7B. = Üstünde adım yazıyor: Yuki Tanaka, 7B sınıfı.
+oku: FOUND: one red shoe. = BULUNDU: bir tane kırmızı ayakkabı.
+oku: It's very small, and there's a yellow star on it. = Çok küçük ve üstünde sarı bir yıldız var.
+oku: Whose is it? Please come to Room 5. = Kimin? Lütfen 5 numaralı odaya gelin.
+soz: pencil case = kalem kutusu
+soz: coloured pencils = boya kalemleri
+soz: come = gelmek
+anlat: Yazma görevi: Sen de bir kayıp duyurusu yaz: {LOST: a ... . It's ... and ... . There is ... in it. My name is ... .}
+[dene]
+sec|Yuki ne kaybetmiş?|kalem kutusu|ayakkabı;çanta;cetvel|{a blue pencil case}
+sec|Bulunan ayakkabının üstünde ne var?|sarı bir yıldız|bir ad;kırmızı bir top;mavi bir çiçek|{a yellow star}
+[test]
+sec|Ayakkabısını arayan nereye gitmeli?|5 numaralı odaya|7B sınıfına;müdüre;bahçeye|{Please come to Room 5.}
+dinle|{There's a small ruler in it.}|İçinde küçük bir cetvel var.|Üstünde küçük bir cetvel var.;Cetvelim küçük.;İçinde kalem yok.|{In it} içinde demektir.
+sirala|“Üstünde adım var.”|{My name is on it.}|{in}|{On it} üstünde demektir.
+
+@ 7|Konuşma|Ödünç isteme ve ikram
+anlat: Bu derste bir eşyayı kibarca istemeyi, vermeyi ve teşekkür etmeyi çalışacaksın. Kibarlık {please} ve ses tonuyla başlar.
+tablo: İsteme ve verme|Ne yapıyorsun?;Kalıp|İstemek;{Can I have a pen, please?}|Ödünç istemek;{Can I borrow your ruler?}|Vermek;{Here you are.}|Teşekkür;{Thank you very much.}|Karşılık;{You're welcome.}|Olmaz demek;{Sorry, I need it.}
+soz: borrow = ödünç almak
+soz: you're welcome = bir şey değil, rica ederim
+soz: Can I ...? = ...-ebilir miyim?
+soz: give back = geri vermek
+kon: Emma: Excuse me, Jack. Can I borrow your ruler? = Affedersin Jack. Cetvelini ödünç alabilir miyim?
+kon: Jack: Sure. Here you are. = Tabii. Buyur.
+kon: Emma: Thank you! And can I have a red pencil, please? = Teşekkürler! Bir de kırmızı kalem alabilir miyim lütfen?
+kon: Jack: Sorry, my red pencil is lost. Is an orange one OK? = Üzgünüm, kırmızı kalemim kayıp. Turuncu olur mu?
+kon: Emma: Yes, that's fine. Thanks, Jack. = Evet, olur. Teşekkürler Jack.
+kon: Jack: You're welcome. = Bir şey değil.
+soz: excuse me = affedersin(iz)
+soz: sure = tabii
+anlat: Aynı adı yinelememek için {one} kullanılır: {a red pencil or an orange one} “kırmızı kalem ya da turuncusu”. Çoğulu {ones} olur.
+yanlis: {Give me a pen.}|{Can I have a pen, please?}|Emir cümlesi kaba duyulur, {Can I ... please?} kibardır.
+yanlis: {Can I borrow you a pen?}|{Can I borrow your pen?}|{Borrow} “ödünç almak”tır, vermek değil.
+kultur: İngiltereʼde {please}, {thank you} ve {sorry} gün içinde çok sık duyulur. Biri sana çarpsa bile çoğu kişi {sorry} der.
+anlat: Konuşma görevi: Bir arkadaşınla rol yapın. Biri üç eşya ödünç istesin, öbürü ikisini versin, birini kibarca geri çevirsin.
+[dene]
+sec|Bir kalemi kibarca nasıl istersin?|{Can I have a pen, please?}|{Give me a pen.};{A pen!};{I pen please.}|{Can I ... please?} kibar bir kalıptır.
+sec|{Thank you!} sözüne ne yanıt verilir?|{You're welcome.}|{Here you are.};{Excuse me.};{Sorry.}|“Rica ederim” demektir.
+sirala|“Cetvelini ödünç alabilir miyim?”|{Can I borrow your ruler?}|{you}|“Senin cetvelin” {your ruler}
+yaz|“Lütfen” sözcüğünü İngilizce yaz.|{please}||{ea} “i” gibi duyulur.
+dinle|{Sorry, I need it.}|Üzgünüm, bana gerekli.|Üzgünüm, kayboldu.;Buyur, al.;Teşekkürler.|{I need it} bana gerekli demektir.
+[test]
+sec|Jack kırmızı kalemini neden vermedi?|kaybolduğu için|kırıldığı için;kendisi kullandığı için;evde unuttuğu için|{my red pencil is lost}
+sec|{an orange one} sözünde {one} neyin yerine geçer?|{pencil}|{ruler};{Emma};{orange}|Kalem sözcüğü yinelenmez.
+dinle|{Excuse me. Can I have some water?}|Affedersiniz, biraz su alabilir miyim?|Su nerede?;Suyunuzu alın.;Teşekkürler, su istemem.|{Excuse me} affedersiniz demektir.
+sirala|“Çok teşekkür ederim.”|{Thank you very much.}|{please}|{Very much} çok demektir.
+sec|Birine kalemi uzatıyorsun. Ne dersin?|{Here you are.}|{You're welcome.};{Excuse me.};{Can I borrow it?}|Önce {Here you are}, teşekkürden sonra {You're welcome}.
+yaz|“Ödünç almak” sözcüğünü İngilizce yaz.|{borrow}||İki {r} vardır.
+sec|Hangisi en kibardır?|{Can I borrow your pen, please?}|{I want your pen.};{Give me your pen.};{Your pen, now!}|Soru ve {please} birlikte en kibarıdır.
+esle|Eşleştir.|{Excuse me}=affedersin;{Here you are}=buyur;{You're welcome}=rica ederim;{Sorry}=üzgünüm||Günlük kibarlık sözleri.
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Ünitenin özetini oku. Her satır için çantandan bir eşyayla örnek ver.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Çoğul;{keys, boxes, babies, children}|Bu, şu;{this, that, these, those}|Renk;{What colour is it? It's green.}|Sıfat sırası;{a small red ball}|İstemek;{Can I borrow ...?}
+anlat: Türkçede “Bunlar benim kalemlerim.” cümlesinde çoğul üç yerde görünür. İngilizcede de öyle: {These are my pencils.} İşaret sözcüğü, fiil ve ad, üçü birden çoğul olmalı.
+orn: These are my brother's shoes. = Bunlar kardeşimin ayakkabıları.
+orn: Is this blue pen yours? = Bu mavi kalem senin mi?
+orn: Those old books are my grandfather's. = Şu eski kitaplar dedemin.
+orn: There are two brown boxes under the desk. = Masanın altında iki kahverengi kutu var.
+soz: yours = seninki, senin
+soz: mine = benimki, benim
+tablo: {my} mi {mine} mi?|Addan önce;Tek başına|{my book};{It's mine.}|{your book};{It's yours.}|{his book};{It's his.}|{her book};{It's hers.}
+yanlis: {This pen is my.}|{This pen is mine.}|Ardından ad gelmiyorsa {mine} kullanılır.
+kon: Teacher: Whose pencil case is this? Is it yours, Yuki? = Bu kalem kutusu kimin? Senin mi Yuki?
+kon: Yuki: Yes, it's mine! Where was it? = Evet, benim! Neredeydi?
+kon: Teacher: It was under Tom's desk. = Tomʼun sırasının altındaydı.
+kon: Yuki: Thank you, Mrs Brown! = Teşekkürler Bayan Brown!
+kon: Teacher: And these scissors? Are they yours, too? = Peki bu makas? O da mı senin?
+kon: Yuki: No, they're Emma's. = Hayır, Emmaʼnın.
+soz: was = -idi (geçmiş)
+anlat: Konuşma görevi: Beş eşyayı masaya koy. Her biri için {This is mine.} ya da {That's my ...'s.} de. Rengini de ekle.
+[dene]
+sirala|“Bu mavi kalem senin mi?”|{Is this blue pen yours?}|{your}|Ardından ad gelmediği için {yours}.
+sec|“Bunlar benim.” hangisidir?|{These are mine.}|{These are my.};{This is mine.};{These is mine.}|Çoğul: {these are}. Tek başına: {mine}.
+sec|Kalem kutusu nerede bulunmuş?|Tomʼun sırasının altında|sınıfın kapısında;Emmaʼnın çantasında;bahçede|{under Tom's desk}
+yaz|“Renk” sözcüğünü İngiliz yazımıyla yaz.|{colour}||{ou} ile yazılır.
+dinle|{Those old books are my grandfather's.}|Şu eski kitaplar dedemin.|Dedemin kitapları yeni.;Bu eski kitap dedemin.;Dedem kitap okuyor.|{Those} şunlar, uzakta ve çok.
+[test]
+sec|Boşluğa ne gelir? {It's not my bag. It's ___.}|{yours}|{your};{you};{my}|Ardından ad yok.
+sirala|“Bunlar kardeşimin ayakkabıları.”|{These are my brother's shoes.}|{this}|Çoğul: {these are}
+dinle|{Is it yours?}|Senin mi?|Benim mi?;Kimin?;Nerede?|{Yours} senin, seninki demektir.
+sec|“Küçük yeşil kutular” hangisidir?|{small green boxes}|{smalls green boxes};{green small boxes};{boxes small green}|Önce büyüklük, sonra renk; {-s} yalnız adda.
+yaz|“Kadınlar” sözcüğünü İngilizce yaz.|{women}||{Woman} sözcüğünde {a}, çoğulunda {e} vardır.
+sec|{This is hers.} ne demektir?|Bu onun. (kız)|Bu benim.;Bu onun. (erkek);Bu senin.|{Her} → {hers}
+sec|Hangi cümlede yanlış var?|{That books are red.}|{Those books are red.};{That book is red.};{These books are red.}|Çoğul için {those} gerekir.
+esle|Eşleştir.|{mine}=benim;{yours}=senin;{his}=onun (erkek);{hers}=onun (kadın)||Tek başına kullanılır.
+
+@@
+sec|“Bir çift ayakkabı” hangisidir?|{a pair of shoes}|{a shoes};{one shoes};{a pair shoes}|{A pair of} bir çift demektir.
+dinle|{Can I borrow your pencil?}|Kalemini ödünç alabilir miyim?|Kalemim nerede?;Bu senin kalemin mi?;Kalemini bana ver.|{Borrow} ödünç almak demektir.
+sec|{leaf} sözcüğünün çoğulu hangisidir?|{leaves}|{leafs};{leafes};{leavs}|{f} harfi {v} olur.
+sirala|“Şu yıldızlar çok güzel.”|{Those stars are very beautiful.}|{that}|Uzak ve çoğul.
+yaz|“Turuncu” sözcüğünü İngilizce yaz.|{orange}||Portakal ile aynı sözcüktür.

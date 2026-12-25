@@ -1,0 +1,221 @@
+@ 1
+tablo: {ხ} ve {ღ}|Harf;Ses;Örnek|{ხ};titreşimsiz, hırıltılı;{ხე}|{ღ};titreşimli, gargara gibi;{ღამე}
+anlat: Elini boğazına koy. {ხე} derken titreşim hissetmezsin, {ღამე} derken hissedersin. {ძაღლი} sözcüğünde {ღ} ile {ლ} yan yana gelir, araya “ı” koyma.
+tablo: Hece tablosu| ;{ა};{ე};{ი};{ო};{უ}|{ჟ};{ჟა};{ჟე};{ჟი};{ჟო};{ჟუ}|{ღ};{ღა};{ღე};{ღი};{ღო};{ღუ}
+yanlis: {ძახლი}|{ძაღლი}|“Köpek” sözcüğünde {ხ} değil, titreşimli {ღ} vardır.
+soz: დღე = gün
+soz: დღეს = bugün
+soz: მთვარე = ay (gökteki)|foto/1f319
+soz: ვარსკვლავი = yıldız|foto/2b50
+soz: გარაჟი = garaj
+soz: ღია = açık
+soz: ტყე = orman|foto/1f332
+orn: ღამეა, ცაზე მთვარეა. = Gece, gökte ay var.
+orn: დღეს ღრუბელი არ არის. = Bugün bulut yok.
+orn: ჩემი ძაღლი შავია. = Köpeğim siyah.
+orn: მაღაზია სახლთანაა. = Dükkân evin yanında.
+[dene]
+sec|{დღე} ile {ღამე} nedir?|gün ve gece|ay ve yıldız;sabah ve akşam;bugün ve yarın|{დღე} gün, {ღამე} gecedir.
+yaz|“Gün” sözcüğünü Gürcüce yaz.|{დღე}||{დ} ve {ღ} yan yana gelir.
+[test]
+dinle|{ტყე}|orman|gün;ağaç;gece|{ტყე} orman, {ხე} ağaçtır.
+sec|{ღ} söylenirken ne olur?|boğaz titrer|ses çıkmaz;dudaklar kapanır;dil dişe değer|{ღ} titreşimli bir sestir.
+sirala|“Bugün bulut yok.”|{დღეს ღრუბელი არ არის.}|{არა}|Fiilden önce {არ} gelir.
+
+@ 2
+tablo: Üç “p” benzeri ses|Harf;Ses;Örnek|{ბ};b;{ბუ}|{ფ};nefesli p;{ფული}|{პ};nefessiz p;{პური}
+tablo: Hece tablosu| ;{ა};{ე};{ი};{ო};{უ}|{ფ};{ფა};{ფე};{ფი};{ფო};{ფუ}|{ჰ};{ჰა};{ჰე};{ჰი};{ჰო};{ჰუ}
+anlat: Yabancı sözcükler Gürcüceye geçerken f sesi {ფ} olur: {ფოტო} fotoğraf, {ფილმი} film, {ტელეფონი} telefon. Türkçesini bildiğin için bu sözcükleri hemen tanırsın.
+soz: ფოტო = fotoğraf|foto/1f5bc
+soz: ფილმი = film
+soz: ტელეფონი = telefon|foto/1f4f1
+soz: ფანჯარა = pencere
+soz: ფოთოლი = yaprak|foto/1f343
+soz: ფრთა = kanat
+soz: აფრიკა = Afrika
+orn: ჟირაფი აფრიკაში ცხოვრობს. = Zürafa Afrikaʼda yaşar.
+orn: ფული მაქვს. = Param var.
+orn: ეს ძველი ფოტოა. = Bu eski bir fotoğraf.
+orn: ფეხბურთი მიყვარს. = Futbolu severim.
+soz: მიყვარს = severim, seviyorum
+anlat: Alfabe sırasını ezberlemek sözlük kullanırken çok işine yarar. Harfleri beşerli gruplar hâlinde söyle: {ა ბ გ დ ე}, {ვ ზ თ ი კ}, {ლ მ ნ ო პ}, {ჟ რ ს ტ უ}, {ფ ქ ღ ყ შ}, {ჩ ც ძ წ ჭ}, {ხ ჯ ჰ}.
+yanlis: {ფური}|{პური}|“Ekmek” nefessiz {პ} ile başlar.
+[dene]
+sec|Alfabede {ა ბ გ} harflerinden sonra hangisi gelir?|{დ}|{ე};{ვ};{ზ}|{ა ბ გ დ ე}
+dinle|{ფოტო}|fotoğraf|yaprak;film;telefon|{ფოტო} fotoğraf demektir.
+[test]
+resim|foto/1f343|{ფოთოლი}|{ფული};{ფრთა};{ფეხი}|Yaprak {ფოთოლი} demektir.
+yaz|“Film” sözcüğünü Gürcüce yaz.|{ფილმი}||Sonuna {-ი} gelir.
+sec|Hangi iki sözcük yalnız ilk sesin nefesiyle ayrılır?|{ფული} ve {პური} gibi {ფ} ile {პ}|{ბუ} ve {ხე};{მთა} ve {ცა};{დღე} ve {ტყე}|{ფ} nefesli, {პ} nefessizdir.
+
+@ 3
+tablo: Çoğul nasıl yapılır?|Sonu;Tekil;Çoğul;Ne olur?|{-ი};{სახლი};{სახლები};{ი} düşer|{-ა};{კატა};{კატები};{ა} düşer|{-ე};{ხე};{ხეები};düşmez|{-ო};{გოგო};{გოგოები};düşmez|{-უ};{ბუ};{ბუები};düşmez
+anlat: Türkçede “-ler / -lar” seçerken ünlüye bakarız. Gürcücede tek ek vardır: {-ები}. Yalnız sözcüğün son sesine dikkat edersin.
+yanlis: {სამი წიგნები}|{სამი წიგნი}|Sayı varsa {-ები} gelmez.
+yanlis: {წიგნები მაგიდაზე არიან.}|{წიგნები მაგიდაზეა.}|Eşyalar çoğul olsa da fiil çoğunlukla tekildir.
+soz: ხელი = el
+soz: ხელები = eller
+soz: თვალები = gözler
+soz: ყვავილი = çiçek|foto/1f337
+soz: ყვავილები = çiçekler
+soz: მშობლები = anne baba
+orn: ბაღში ლამაზი ყვავილებია. = Bahçede güzel çiçekler var.
+orn: ბავშვები სკოლაში არიან. = Çocuklar okulda.
+orn: ჩემი თვალები შავია. = Gözlerim siyah.
+orn: ჩიტები ხეზე არიან. = Kuşlar ağaçta.
+soz: ბაღი = bahçe
+[dene]
+sec|{ყვავილი} sözcüğünün çoğulu hangisidir?|{ყვავილები}|{ყვავილიები};{ყვავილაები};{ყვავილოები}|{ი} düşer.
+sirala|“Çocuklar bahçede.”|{ბავშვები ბაღში არიან.}|{არის}|Canlıların çoğulunda {არიან} gelir.
+[test]
+sec|Hangi cümle doğrudur?|{წიგნები ჩანთაშია.}|{წიგნები ჩანთაში არიან.};{ორი წიგნები ჩანთაშია.};{წიგნიები ჩანთაშია.}|Eşyalarda fiil tekil kalır.
+yaz|“Kediler” sözcüğünü Gürcüce yaz.|{კატები}||{ა} düşer, {-ები} gelir.
+dinle|{ჩიტები ხეზე არიან.}|Kuşlar ağaçta.|Kuş ağaçta.;Üç kuş var.;Kuşlar evde.|{ჩიტები} kuşlar demektir.
+
+@ 4
+tablo: Renk adları|Gürcüce;Türkçe;Nereden gelir?|{ყავისფერი};kahverengi;{ყავა} kahve|{ვარდისფერი};pembe;{ვარდი} gül|{ნაცრისფერი};gri;{ნაცარი} kül|{იისფერი};mor;{ია} menekşe|{ცისფერი};açık mavi;{ცა} gökyüzü
+anlat: Bu düzeni bilirsen yeni bir rengi duyunca anlamını kendin çıkarabilirsin: {-ისფერი} “... renginde” demektir.
+soz: ყავისფერი = kahverengi
+soz: ვარდისფერი = pembe
+soz: ნაცრისფერი = gri
+soz: იისფერი = mor
+soz: ცისფერი = açık mavi
+soz: ღია = açık
+soz: მუქი = koyu
+orn: მუქი ლურჯი = koyu mavi, lacivert
+orn: ღია მწვანე = açık yeşil
+orn: რა ფერი გიყვარს? = Hangi rengi seversin?
+orn: ყვითელი მიყვარს. = Sarıyı severim.
+orn: სპილო ნაცრისფერია. = Fil gridir.
+kon: ელენე: რა ფერისაა შენი ველოსიპედი? = Bisikletin ne renk?
+kon: გიორგი: წითელი და შავია. შენი? = Kırmızı ve siyah. Seninki?
+kon: ელენე: ჩემი ვარდისფერია. = Benimki pembe.
+kon: გიორგი: და ველოსიპედის ზარი? = Peki bisikletin zili?
+kon: ელენე: ზარი ყვითელია! = Zili sarı!
+kultur: Gürcistanʼın bayrağı beyazdır ve üzerinde beş kırmızı haç vardır. Bu yüzden ona {ხუთჯვრიანი დროშა}, yani “beş haçlı bayrak” denir.
+soz: დროშა = bayrak
+[dene]
+sec|{ვარდი} gül ise {ვარდისფერი} ne renktir?|pembe|mor;kahverengi;gri|“Gül renginde” demektir.
+sec|{მუქი მწვანე} ne demektir?|koyu yeşil|açık yeşil;koyu mavi;yeşil çanta|{მუქი} koyu demektir.
+[test]
+sec|Eleneʼnin bisikleti ne renk?|pembe|kırmızı;sarı;siyah|{ჩემი ვარდისფერია.}
+dinle|{რა ფერი გიყვარს?}|Hangi rengi seversin?|Bu ne renk?;Renkli kalemin var mı?;Sarıyı severim.|{გიყვარს} seversin demektir.
+sirala|“Sarıyı severim.”|{მე ყვითელი მიყვარს.}|{გიყვარს}|{მიყვარს} severim demektir.
+
+@ 5
+tablo: Öğretmen ne diyor?|Gürcüce;Türkçe|{გახსენით წიგნები.};Kitapları açın.|{დახურეთ წიგნები.};Kitapları kapatın.|{მოუსმინეთ.};Dinleyin.|{გაიმეორეთ.};Yineleyin.|{წაიკითხეთ.};Okuyun.|{დაწერეთ.};Yazın.
+anlat: Öğretmen bütün sınıfa seslendiği için sözler {-თ} ile biter. Tek bir arkadaşına söylerken {-თ} düşer: {გახსენი წიგნი.} Kitabı aç.
+soz: საშლელი = silgi
+soz: სახაზავი = cetvel
+soz: ფურცელი = kâğıt, yaprak
+soz: გაკვეთილი = ders
+soz: კითხვა = soru
+soz: პასუხი = yanıt
+orn: კითხვა მაქვს. = Bir sorum var.
+orn: საშლელი გაქვს? = Silgin var mı?
+orn: აი, ჩემი პასუხი. = İşte yanıtım.
+orn: გაკვეთილი დამთავრდა. = Ders bitti.
+soz: დამთავრდა = bitti
+kon: მასწავლებელი: გახსენით რვეულები და დაწერეთ! = Defterleri açın ve yazın!
+kon: ელენე: მასწავლებელო, კითხვა მაქვს. = Öğretmenim, bir sorum var.
+kon: მასწავლებელი: გისმენ, ელენე. = Dinliyorum Elene.
+kon: ელენე: როგორ იწერება „ჭიანჭველა“? = “Karınca” nasıl yazılıyor?
+kon: მასწავლებელი: მოდი დაფასთან და დაწერე! = Tahtaya gel ve yaz!
+yanlis: {გახსენი წიგნები, ბავშვებო!}|{გახსენით წიგნები, ბავშვებო!}|Birden çok kişiye seslenirken {-თ} gerekir.
+[dene]
+sec|Öğretmen {მოუსმინეთ} dedi. Ne yaparsın?|dinlerim|yazarım;kitabı kapatırım;dışarı çıkarım|{მოუსმინეთ} dinleyin demektir.
+sec|“Bir sorum var.” hangisidir?|{კითხვა მაქვს.}|{პასუხი მაქვს.};{კითხვა რა არის?};{გაკვეთილი დამთავრდა.}|{კითხვა} soru demektir.
+[test]
+dinle|{გახსენით წიგნები.}|Kitapları açın.|Kitapları kapatın.;Kitapları okuyun.;Kitaplar nerede?|{გახსენით} açın demektir.
+sec|Elene hangi sözcüğün yazılışını sordu?|karınca|köpek;zürafa;defter|{ჭიანჭველა} karınca demektir.
+yaz|“Soru” sözcüğünü Gürcüce yaz.|{კითხვა}||{კი-თხვა}: {თ ხ ვ} yan yana gelir.
+
+@ 6
+anlat: İkinci parçada Elene sokakta yürüyor ve gördüklerini söylüyor. Tabelaları bulmaya çalış.
+oku: ელენე ქუჩაშია. = Elene sokakta.
+oku: „აი, დიდი წიგნის მაღაზია!“ = “İşte büyük bir kitapçı!”
+oku: კარზე წერია: ღიაა. = Kapıda yazıyor: Açık.
+oku: მაღაზიაში ბევრი ფერადი წიგნია. = Dükkânda çok renkli kitap var.
+oku: „ეს ლურჯი წიგნი რა ღირს?“ = “Bu mavi kitap ne kadar?”
+oku: „თორმეტი ლარი.“ = “On iki lari.”
+oku: ელენეს ათი ლარი აქვს. = Eleneʼnin on larisi var.
+oku: „მაშინ ეს პატარა ყვითელი წიგნი მინდა!“ = “Öyleyse şu küçük sarı kitabı istiyorum!”
+soz: წერია = yazıyor
+soz: ფერადი = renkli
+soz: რა ღირს? = Ne kadar? Kaça?
+soz: მაშინ = öyleyse, o zaman
+[dene]
+sec|Mavi kitap kaç lari?|12|10;20;2|{თორმეტი ლარი.}
+sec|Elene hangi kitabı istiyor?|küçük sarı kitabı|büyük mavi kitabı;kırmızı kitabı;hiçbirini|{ეს პატარა ყვითელი წიგნი მინდა!}
+[test]
+sec|Elene neden mavi kitabı almadı?|parası yetmedi|kitap eskiydi;dükkân kapalıydı;rengini sevmedi|{ელენეს ათი ლარი აქვს.}
+dinle|{ეს რა ღირს?}|Bu ne kadar?|Bu ne renk?;Bu ne?;Bu kimin?|{რა ღირს?} fiyat sorar.
+sirala|“Dükkânda çok kitap var.”|{მაღაზიაში ბევრი წიგნი არის.}|{წიგნები}|{ბევრი} sözcüğünden sonra ad tekil kalır.
+
+@ 7|Yazma|Gürcüce klavye ve ilk mektubum
+anlat: Artık bütün harfleri biliyorsun, yani her şeyi yazabilirsin. Bu derste kısa bir mektup okuyup kendi mektubunu yazacaksın.
+oku: ძვირფასო ელენე! = Sevgili Elene!
+oku: როგორ ხარ? მე კარგად ვარ. = Nasılsın? Ben iyiyim.
+oku: ახლა ბათუმში ვარ, ზღვასთან. = Şimdi Batumʼdayım, denizin yanında.
+oku: ზღვა ლურჯია და თბილია. = Deniz mavi ve ılık.
+oku: აქ ბევრი ხე და ყვავილია. = Burada çok ağaç ve çiçek var.
+oku: მალე გნახავ! = Yakında görüşürüz!
+oku: შენი მეგობარი, დათო = Arkadaşın Dato
+soz: ძვირფასო = sevgili (seslenirken)
+soz: ახლა = şimdi
+soz: მალე = yakında
+soz: გნახავ = seni göreceğim
+tablo: Mektup kalıbı|Bölüm;Kalıp|Başlangıç;{ძვირფასო ...!}|Hâl;{როგორ ხარ? მე კარგად ვარ.}|Neredeyim?;{ახლა ...-ში ვარ.}|Nasıl bir yer?;{აქ ...}|Bitiş;{მალე გნახავ! შენი მეგობარი, ...}
+anlat: Bilgisayarda Gürcüce klavyede harflerin çoğu, sesine en yakın Latin harfinin tuşundadır: {ა} A tuşunda, {ბ} B tuşunda. Sığmayan harfler Shift tuşuyla yazılır, örneğin {თ} için Shift + T.
+yanlis: {ძვირფასი ელენე!}|{ძვირფასო ელენე!}|Seslenirken {-ი} yerine {-ო} gelir.
+anlat: Yazma görevi: Bir arkadaşına beş cümlelik mektup yaz. Nerede olduğunu, orada neler gördüğünü ve renklerini anlat.
+[dene]
+sec|Dato nerede?|Batumʼda|Tiflisʼte;okulda;köyde|{ახლა ბათუმში ვარ.}
+sec|Mektuba nasıl başlanır?|{ძვირფასო ...!}|{მალე გნახავ!};{შენი მეგობარი};{რა ღირს?}|{ძვირფასო} sevgili demektir.
+yaz|“Deniz” sözcüğünü Gürcüce yaz.|{ზღვა}||{ზ ღ ვ} yan yana gelir.
+dinle|{ზღვა ლურჯია და თბილია.}|Deniz mavi ve ılık.|Deniz mavi ve soğuk.;Gökyüzü mavi.;Deniz nerede?|{თბილი} ılık demektir.
+sirala|“Ben şimdi Batumʼdayım.”|{მე ახლა ბათუმში ვარ.}|{ხარ}|{ბათუმი} + {-ში}
+[test]
+sec|Mektup kime yazılmış?|Eleneʼye|Datoʼya;Ninoʼya;öğretmene|{ძვირფასო ელენე!}
+dinle|{მალე გნახავ!}|Yakında görüşürüz!|Şimdi geliyorum!;Nasılsın?;İyi geceler!|{მალე} yakında demektir.
+yaz|“Şimdi” sözcüğünü Gürcüce yaz.|{ახლა}||{ა-ხლა}
+sec|“Batumʼda çok ağaç var.” derken “çok” hangisidir?|{ბევრი}|{ძალიან};{ყველა};{ცოტა}|Sayılabilen şeyler için {ბევრი} denir. {ძალიან} sıfatla kullanılır.
+sirala|“Burada çok çiçek var.”|{აქ ბევრი ყვავილი არის.}|{ყვავილები}|{ბევრი} sözcüğünden sonra tekil.
+sec|Mektubun sonuna ne yazılır?|{შენი მეგობარი, დათო}|{გამარჯობა, დათო!};{ვინ არის დათო?};{დათო სად არის?}|“Arkadaşın Dato” demektir.
+yaz|“Çiçek” sözcüğünü Gürcüce yaz.|{ყვავილი}||{ყვა-ვი-ლი}
+esle|Eşleştir.|{ახლა}=şimdi;{მალე}=yakında;{დღეს}=bugün;{ხვალ}=yarın||Dört zaman sözcüğü.
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Alfabe bitti! Bu ünite A1ʼin ilk büyük durağıdır. Önce özeti, sonra harf öbeklerini gözden geçir.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Çoğul;{წიგნი → წიგნები}|Renk;{რა ფერისაა? წითელია.}|Sınıf;{გახსენით, დაწერეთ, მოუსმინეთ}|Tabela;{ღიაა, დაკეტილია}|Fiyat;{რა ღირს? ათი ლარი.}
+tablo: Zor harfleri karıştırma|Grup;Harfler|“t”;{თ ტ}|“k”;{ქ კ ყ}|“p”;{ფ პ}|“ts, dz”;{ც წ ძ}|“ç, c”;{ჩ ჭ ჯ}|boğaz;{ხ ღ ჰ}
+anlat: Çeviride çoğula dikkat: Türkçe “çantalar yeşil” derken de fiil tekildir, Gürcüce {ჩანთები მწვანეა} derken de. Ama canlılarda ayrılır: “Çocuklar okulda” → {ბავშვები სკოლაში არიან}.
+orn: ჩემი ფანქრები ფერადია. = Kurşun kalemlerim renkli.
+orn: შენი თვალები მწვანეა. = Gözlerin yeşil.
+orn: აფთიაქი დღეს ღიაა? = Eczane bugün açık mı?
+orn: არა, დღეს დაკეტილია. = Hayır, bugün kapalı.
+anlat: {ფანქარი} sözcüğünün çoğulunda {ა} da düşer: {ფანქრები}. Bazı sözcüklerde böyle kısalma olur. Bunları gördükçe öğreneceksin.
+kultur: 2016ʼda Gürcülerin üç yazısının yaşayan kültürü UNESCOʼnun İnsanlığın Somut Olmayan Kültürel Mirası listesine alındı. Üç yazı da bugün yaşar: {მხედრული} günlük hayatta, ötekiler en çok dinî metinlerde görülür.
+anlat: Konuşma görevi: Bulunduğun odada beş eşya göster. Her birinin adını, rengini ve yerini söyle: {ეს ... არის. ... ფერისაა. ... ზეა.}
+[dene]
+sec|“Kalemlerim renkli.” hangisidir?|{ჩემი ფანქრები ფერადია.}|{ჩემი ფანქარი ფერი არის.};{შენი ფანქრები ფერადია.};{ჩემი ფანქრები ფერადი არიან.}|Eşyada fiil tekildir.
+sec|{ქ კ ყ} harflerinin ortak yanı nedir?|üçü de “k”ye benzer|üçü de ünlüdür;üçü de “s”ye benzer;üçü de okunmaz|Nefesli, nefessiz ve boğazdan.
+sirala|“Eczane bugün kapalı.”|{აფთიაქი დღეს დაკეტილია.}|{ღიაა}|{დაკეტილი} kapalı demektir.
+yaz|“Eczane” sözcüğünü Gürcüce yaz.|{აფთიაქი}||{აფ-თი-ა-ქი}
+dinle|{შენი თვალები მწვანეა.}|Gözlerin yeşil.|Gözlerim yeşil.;Gözleri mavi.;Senin gözlüğün yeşil.|{თვალები} gözler demektir.
+[test]
+sec|Hangi dizi alfabe sırasındadır?|{ჟ რ ს ტ უ}|{რ ს ტ ჟ უ};{ტ უ რ ს ჟ};{უ ტ ს რ ჟ}|{ჟ} harfi {პ} harfinden sonra gelir.
+sirala|“Çocuklar bugün okulda.”|{ბავშვები დღეს სკოლაში არიან.}|{არის}|Canlıların çoğulunda {არიან}.
+dinle|{აფთიაქი დღეს ღიაა?}|Eczane bugün açık mı?|Eczane bugün kapalı.;Eczane nerede?;Dükkân bugün açık mı?|{ღია} açık demektir.
+yaz|“Çantalar” sözcüğünü Gürcüce yaz.|{ჩანთები}||{ა} düşer, {-ები} gelir.
+sec|{იისფერი} hangi çiçeğin adından gelir?|menekşe|gül;lale;papatya|{ია} menekşe demektir.
+sec|“Kitapları açın.” hangisidir?|{გახსენით წიგნები.}|{დახურეთ წიგნები.};{წაიკითხეთ წიგნები.};{წიგნები ღიაა.}|{გახსენით} açın demektir.
+dinle|{მაღაზიაში ბევრი წიგნია.}|Dükkânda çok kitap var.|Dükkân çok büyük.;Dükkânda kitap yok.;Kitaplar pahalı.|{ბევრი} çok demektir.
+esle|Eşleştir.|{ღია}=açık;{დაკეტილი}=kapalı;{მუქი}=koyu;{ფერადი}=renkli||{ღია} renklerde “açık renk” anlamına da gelir.
+
+@@
+sec|{თვალი} sözcüğünün çoğulu hangisidir?|{თვალები}|{თვალიები};{თვალაები};{თვალი}|{ი} düşer.
+dinle|{დაწერეთ!}|Yazın!|Okuyun!;Dinleyin!;Açın!|{დაწერეთ} yazın demektir.
+sec|“Kahverengi” hangisidir?|{ყავისფერი}|{ვარდისფერი};{ნაცრისფერი};{ცისფერი}|{ყავა} kahve demektir.
+sirala|“Bu kitap ne kadar?”|{ეს წიგნი რა ღირს?}|{რამდენი}|{რა ღირს} fiyat sorar.
+yaz|“Telefon” sözcüğünü Gürcüce yaz.|{ტელეფონი}||f sesi {ფ} ile yazılır.

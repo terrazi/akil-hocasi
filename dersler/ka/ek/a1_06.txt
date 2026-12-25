@@ -1,0 +1,211 @@
+@ 1
+tablo: Aile sözcükleri nasıl kurulmuş?|Sözcük;Parçaları;Türkçe|{მამიდა};{მამა} + {და};hala|{დეიდა};{დედა} + {და};teyze|{ბიძაშვილი};{ბიძა} + {შვილი};amca ya da dayı çocuğu|{დეიდაშვილი};{დეიდა} + {შვილი};teyze çocuğu|{მამიდაშვილი};{მამიდა} + {შვილი};hala çocuğu|{შვილიშვილი};{შვილი} + {შვილი};torun
+anlat: Türkçede hepsine “kuzen” diyebiliriz. Gürcücede kuzenin kimin çocuğu olduğu sözcükten anlaşılır.
+anlat: {ბიძა} hem amca hem dayıdır. Hangisi olduğunu belirtmek istersen {დედის ძმა} “annenin erkek kardeşi” ya da {მამის ძმა} “babanın erkek kardeşi” dersin.
+soz: ქალიშვილი = kız evlat
+soz: ვაჟი = oğul
+soz: ცოლი = karı, eş
+soz: ქმარი = koca, eş
+soz: ტყუპები = ikizler
+soz: და-ძმა = kardeşler (kız ve erkek)
+orn: ჩემი დეიდა მასწავლებელია. = Teyzem öğretmen.
+orn: დათო და გია ძმები არიან. = Dato ile Gia erkek kardeştir.
+orn: ბებიას ხუთი შვილიშვილი ჰყავს. = Ninenin beş torunu var.
+orn: ისინი ტყუპები არიან! = Onlar ikiz!
+[dene]
+sec|Teyzenin çocuğu senin neyindir?|{დეიდაშვილი}|{მამიდაშვილი};{შვილიშვილი};{დეიდა}|{დეიდა} + {შვილი}
+dinle|{ქალიშვილი}|kız evlat|oğul;kadın;torun|{ქალი} kadın, {ქალიშვილი} kız evlattır.
+[test]
+sec|{მამიდა} sözcüğü hangi iki sözcükten kurulmuştur?|baba ve kız kardeş|anne ve kız kardeş;baba ve erkek kardeş;dede ve nine|{მამა} + {და}
+dinle|{ისინი ტყუპები არიან.}|Onlar ikiz.|Onlar kuzen.;Onlar kardeş değil.;İki kardeşim var.|{ტყუპები} ikizler demektir.
+yaz|“Teyze” sözcüğünü Gürcüce yaz.|{დეიდა}||{დე-ი-და}
+
+@ 2
+tablo: Sahiplik sözcükleri|Kişi;Kimin?;Örnek|{მე};{ჩემი};{ჩემი სახლი}|{შენ};{შენი};{შენი სახლი}|{ის};{მისი};{მისი სახლი}|{ჩვენ};{ჩვენი};{ჩვენი სახლი}|{თქვენ};{თქვენი};{თქვენი სახლი}|{ისინი};{მათი};{მათი სახლი}
+anlat: Dikkat edersen düzen kolaydır: {ჩვენ} → {ჩვენი}, {შენ} → {შენი}, {თქვენ} → {თქვენი}. Yalnız {ჩემი}, {მისი} ve {მათი} ayrıca ezberlenir.
+yanlis: {მე სახლი}|{ჩემი სახლი}|“Benim” derken {მე} değil {ჩემი} gerekir.
+yanlis: {თქვენ ძმა ექიმია?}|{თქვენი ძმა ექიმია?}|“Sizin” derken sona {-ი} gelir: {თქვენი}.
+orn: თქვენი ბაღი ძალიან ლამაზია. = Bahçeniz çok güzel.
+orn: მათი მანქანა ახალია. = Onların arabası yeni.
+orn: ეს ვისი ძაღლია? ჩემი. = Bu kimin köpeği? Benim.
+orn: მისი სახელი ანაა. = Onun adı Ana.
+anlat: Kişinin adıyla da söyleyebilirsin: ada {-ს} ya da {-ის} eklenir. {ნინო} → {ნინოს ძმა}, {გიორგი} → {გიორგის და}.
+kon: ნინო: ვისია ეს წითელი ქოლგა? = Bu kırmızı şemsiye kimin?
+kon: ლუკა: ელენესია. = Eleneʼnin.
+kon: ნინო: და ეს შავი? = Ya bu siyah?
+kon: ლუკა: ეს ჩემია! = O benim!
+soz: ქოლგა = şemsiye|foto/2602
+[dene]
+sec|“Sizin eviniz” hangisidir?|{თქვენი სახლი}|{ჩვენი სახლი};{მათი სახლი};{თქვენ სახლი}|{თქვენ} siz, {თქვენი} sizin.
+sirala|“Onun annesi doktor.”|{მისი დედა ექიმია.}|{მათი}|{მისი} onun, {მათი} onların demektir.
+[test]
+sec|Kırmızı şemsiye kimin?|{ელენე}|{ნინო};{ლუკა};{გიორგი}|{ელენესია.}
+sec|{გიორგის და} ne demektir?|Giorgiʼnin kız kardeşi|Giorgi ve kız kardeşi;Giorgiʼnin annesi;Giorgi kardeşimdir|{-ს} sahibini gösterir.
+dinle|{თქვენი ბაღი ლამაზია.}|Bahçeniz güzel.|Bahçemiz güzel.;Bahçeleri güzel.;Bahçem güzel.|{თქვენი} sizin demektir.
+
+@ 3
+tablo: {მყავს} — canlılar için “var”|Kişi;Var;Yok|{მე};{მყავს};{არ მყავს}|{შენ};{გყავს};{არ გყავს}|{მას};{ჰყავს};{არ ჰყავს}|{ჩვენ};{გვყავს};{არ გვყავს}|{თქვენ};{გყავთ};{არ გყავთ}|{მათ};{ჰყავთ};{არ ჰყავთ}
+anlat: “Siz” ve “onlar” biçimlerinde sona {-თ} gelir: {გყავს} → {გყავთ}, {ჰყავს} → {ჰყავთ}. {-თ} yine çoğulu gösteriyor.
+yanlis: {ნინო კატა ჰყავს.}|{ნინოს კატა ჰყავს.}|Sahibin adı {-ს} alır.
+yanlis: {ორი ძმები მყავს.}|{ორი ძმა მყავს.}|Sayıdan sonra ad tekil kalır.
+soz: ცხოველი = hayvan
+soz: თუთიყუში = papağan|foto/1f99c
+soz: თევზი = balık|foto/1f41f
+soz: ბევრი = çok
+orn: რამდენი და-ძმა გყავს? = Kaç kardeşin var?
+orn: ცხოველი გყავთ? = Hayvanınız var mı?
+orn: დიახ, თუთიყუში გვყავს. = Evet, papağanımız var.
+orn: გიორგის ბევრი მეგობარი ჰყავს. = Giorgiʼnin çok arkadaşı var.
+kon: ელენე: და-ძმა გყავს, ლუკა? = Kardeşin var mı Luka?
+kon: ლუკა: კი, ორი ძმა მყავს. შენ? = Evet, iki erkek kardeşim var. Senin?
+kon: ელენე: ერთი და და ერთი ძმა. კატაც მყავს! = Bir kız, bir erkek kardeşim. Kedim de var!
+kon: ლუკა: რა ჰქვია კატას? = Kedinin adı ne?
+kon: ელენე: მისი სახელი ფისოა. = Onun adı Piso.
+[dene]
+sec|“Kaç kardeşin var?” hangisidir?|{რამდენი და-ძმა გყავს?}|{რამდენი და-ძმა გაქვს?};{რამდენი და-ძმა ხარ?};{რამდენი და-ძმები მყავს?}|Kardeş canlıdır, “sen” için {გ-} gelir.
+sirala|“Ninoʼnun kedisi yok.”|{ნინოს კატა არ ჰყავს.}|{აქვს}|{არ} fiilden önce gelir.
+[test]
+sec|Boşluğa ne gelir? {თქვენ ძაღლი ___?}|{გყავთ}|{გყავს};{ჰყავთ};{გვყავს}|“Siz” için {გ-} ve {-თ}
+dinle|{ორი ძმა მყავს.}|İki erkek kardeşim var.|İki kız kardeşim var.;İki erkek kardeşin var.;Erkek kardeşim yok.|{მ-} beni gösterir.
+resim|foto/1f99c|{თუთიყუში}|{თევზი};{ქათამი};{კატა}|Papağan {თუთიყუში} demektir.
+
+@ 4
+tablo: {მაქვს} ve {მყავს} yan yana|Kişi;Eşya;Canlı|{მე};{მაქვს};{მყავს}|{შენ};{გაქვს};{გყავს}|{მას};{აქვს};{ჰყავს}|{ჩვენ};{გვაქვს};{გვყავს}|{თქვენ};{გაქვთ};{გყავთ}|{მათ};{აქვთ};{ჰყავთ}
+anlat: Seçerken kendine sor: Kendi kendine hareket ediyor mu? İnsan ve hayvan için {მყავს}. Araba da yürüdüğü için {მყავს} alır. Kitap, para, zaman, ev, soru için {მაქვს}.
+yanlis: {ძაღლი მაქვს.}|{ძაღლი მყავს.}|Köpek canlıdır.
+yanlis: {დრო არ მყავს.}|{დრო არ მაქვს.}|Zaman canlı değildir.
+soz: საათი = saat
+soz: ფოტოაპარატი = fotoğraf makinesi|foto/1f4f7
+soz: ველოსიპედი = bisiklet|foto/1f6b2
+soz: კითხვა = soru
+soz: იდეა = fikir
+orn: კარგი იდეა მაქვს! = İyi bir fikrim var!
+orn: კითხვა გაქვთ? = Sorunuz var mı?
+orn: ჩვენ არ გვაქვს პური. = Ekmeğimiz yok.
+orn: მათ დიდი ბაღი აქვთ. = Onların büyük bir bahçesi var.
+orn: თავი მტკივა, წამალი გაქვს? = Başım ağrıyor, ilacın var mı?
+[dene]
+sec|Boşluğa ne gelir? {ლუკას ველოსიპედი ___.}|{აქვს}|{ჰყავს};{მაქვს};{აქვთ}|Bisiklet eşyadır, Luka tek kişidir.
+sec|Boşluğa ne gelir? {მამას მანქანა ___.}|{ჰყავს}|{აქვს};{მყავს};{ჰყავთ}|Araba {ჰყავს} ile söylenir.
+[test]
+sec|Hangisi {მაქვს} ile söylenir?|{იდეა}|{მეგობარი};{ცხენი};{ბიძა}|Fikir canlı değildir.
+dinle|{კითხვა გაქვთ?}|Sorunuz var mı?|Bir sorum var.;Kitabınız var mı?;Soru nedir?|{გაქვთ} “sizde var” demektir.
+sirala|“Onların büyük bahçesi var.”|{მათ დიდი ბაღი აქვთ.}|{ჰყავთ}|{მათ} ile {აქვთ}
+
+@ 5
+tablo: Kişi anlatan sıfatlar|Sıfat;Türkçe;Karşıtı|{მაღალი};uzun boylu;{დაბალი}|{ახალგაზრდა};genç;{მოხუცი}|{მხიარული};neşeli;{სევდიანი}|{ძლიერი};güçlü;{სუსტი}|{შრომისმოყვარე};çalışkan;{ზარმაცი}
+soz: მხიარული = neşeli
+soz: სევდიანი = üzgün
+soz: ძლიერი = güçlü
+soz: ლამაზი = güzel
+soz: ჭკვიანი = akıllı
+soz: თმა = saç
+soz: გრძელი = uzun (eşya)
+soz: მოკლე = kısa (eşya)
+anlat: Türkçede “uzun” hem saç hem boy için kullanılır. Gürcücede ayrılır: boy için {მაღალი}, saç ya da yol için {გრძელი}.
+yanlis: {მაღალი თმა}|{გრძელი თმა}|Saç için {გრძელი} denir.
+orn: ჩემს დას გრძელი შავი თმა აქვს. = Kız kardeşimin uzun siyah saçı var.
+orn: ბაბუა მოხუცია, მაგრამ ძლიერია. = Dedem yaşlı ama güçlü.
+orn: ეს გოგო ძალიან ჭკვიანია. = Bu kız çok akıllı.
+orn: შენი ძმა მხიარულია! = Kardeşin neşeli!
+kon: ნინო: როგორია შენი მასწავლებელი? = Öğretmenin nasıl biri?
+kon: ლუკა: ახალგაზრდაა და ძალიან მხიარული. = Genç ve çok neşeli.
+kon: ნინო: მაღალია? = Uzun boylu mu?
+kon: ლუკა: არა, დაბალია. მოკლე თმა აქვს. = Hayır, kısa boylu. Kısa saçı var.
+soz: როგორია? = nasıl (biri, bir şey)?
+[dene]
+sec|“Uzun saç” hangisidir?|{გრძელი თმა}|{მაღალი თმა};{დიდი თმა};{მოკლე თმა}|Saç için {გრძელი} kullanılır.
+dinle|{ის ძალიან მხიარულია.}|O çok neşeli.|O çok üzgün.;O çok güçlü.;O çok uzun.|{მხიარული} neşeli demektir.
+[test]
+sec|Lukaʼnın öğretmeni nasıl?|genç, neşeli ve kısa saçlı|yaşlı ve üzgün;uzun boylu ve genç;uzun saçlı ve ciddi|{მოკლე თმა აქვს.}
+sirala|“Öğretmenin nasıl biri?”|{როგორია შენი მასწავლებელი?}|{ვინ}|{როგორია} nasıl biri demektir.
+esle|Karşıtıyla eşleştir.|{მაღალი}={დაბალი};{გრძელი}={მოკლე};{ახალგაზრდა}={მოხუცი};{მხიარული}={სევდიანი}||Sıfatları çift çift öğren.
+
+@ 6
+anlat: İkinci parça: Luka ailesini anlatıyor. Canlılar ve eşyalar için hangi “var” kullanılmış, dikkat et.
+oku: მე ლუკა ვარ. ათი წლის ვარ. = Ben Lukaʼyım. On yaşındayım.
+oku: ორი ძმა მყავს, გია და ზურა. = İki erkek kardeşim var, Gia ve Zura.
+oku: გია თხუთმეტი წლისაა, მაღალი და ძლიერია. = Gia on beş yaşında, uzun boylu ve güçlü.
+oku: ზურა პატარაა, სამი წლისაა. = Zura küçük, üç yaşında.
+oku: მამა მძღოლია, დედა კი ექიმი. = Babam şoför, annem ise doktor.
+oku: ჩვენ დიდი სახლი არ გვაქვს, მაგრამ დიდი ეზო გვაქვს. = Büyük evimiz yok ama büyük avlumuz var.
+oku: ეზოში ძაღლი და ორი კატა ცხოვრობს. = Avluda bir köpek ve iki kedi yaşıyor.
+oku: საღამოს ყველა ერთად ვართ. = Akşamları hep birlikteyiz.
+soz: ეზო = avlu
+soz: ერთად = birlikte
+soz: საღამოს = akşamleyin
+[dene]
+sec|Lukaʼnın en büyük kardeşi kim?|{გია}|{ზურა};{დათო};{გიორგი}|{თხუთმეტი წლისაა.}
+sec|Annesinin mesleği ne?|doktor|öğretmen;şoför;aşçı|{დედა კი ექიმი.}
+[test]
+sec|Ailenin neyi yok?|büyük evi|büyük avlusu;köpeği;kedileri|{დიდი სახლი არ გვაქვს.}
+sec|Avluda kaç hayvan yaşıyor?|üç|iki;dört;bir|Bir köpek ve iki kedi.
+sirala|“Akşamları hep birlikteyiz.”|{საღამოს ყველა ერთად ვართ.}|{ხართ}|{ერთად} birlikte demektir.
+
+@ 7|Yazma|Ailemi anlatıyorum
+anlat: Bu derste aileni anlatan bir paragraf yazacaksın. Önce bir plan yap: Kaç kişisiniz? Adları ne? Kaç yaşındalar? Nasıllar?
+tablo: Paragraf planı|Soru;Kalıp|Aile büyük mü?;{ჩემი ოჯახი დიდია / პატარაა.}|Kimler var?;{მყავს დედა, მამა და ...}|Yaşı kaç?;{ის ... წლისაა.}|Nasıl biri?;{ის ძალიან ... არის.}|Hayvan var mı?;{... გვყავს.}|Son cümle;{ჩემი ოჯახი ძალიან მიყვარს!}
+oku: ჩემი ოჯახი პატარაა. = Ailem küçük.
+oku: მყავს დედა, მამა და ერთი და. = Annem, babam ve bir kız kardeşim var.
+oku: ჩემს დას მარიამი ჰქვია. = Kız kardeşimin adı Mariam.
+oku: ის ექვსი წლისაა და ძალიან მხიარულია. = Altı yaşında ve çok neşeli.
+oku: ჩვენ თეთრი ძაღლი გვყავს. = Beyaz bir köpeğimiz var.
+oku: ჩემი ოჯახი ძალიან მიყვარს! = Ailemi çok seviyorum!
+anlat: {ჩემი} sözcüğü bazı kalıplarda {ჩემს} olur: {ჩემს დას ჰქვია ...}, {ჩემს ძმას აქვს ...}. “Kız kardeşim-in adı” derken Türkçede de ek gelir. Bunu şimdilik kalıp olarak öğren.
+yanlis: {ჩემი და ჰქვია მარიამი.}|{ჩემს დას მარიამი ჰქვია.}|{ჰქვია, აქვს, ჰყავს} fiillerinde kişi {-ს} alır.
+soz: პატარა = küçük
+soz: ჩემს დას = kız kardeşimin
+soz: ჩემს ძმას = erkek kardeşimin
+anlat: Yazdıktan sonra üç şeyi denetle: Sayılardan sonra ad tekil mi? Canlıya {მყავს}, eşyaya {მაქვს} dedin mi? Cümle sonunda {-ა} var mı?
+[dene]
+sirala|“Kız kardeşimin adı Mariam.”|{ჩემს დას მარიამი ჰქვია.}|{ჩემი}|Kişi {-ს} alır.
+sec|Paragrafın ailesinde kaç kişi var?|dört|üç;beş;iki|Anne, baba, kız kardeş ve yazan kişi.
+sec|“Ailemi çok seviyorum!” hangisidir?|{ჩემი ოჯახი ძალიან მიყვარს!}|{ჩემი ოჯახი ძალიან დიდია!};{ჩემი ოჯახი სად არის?};{ოჯახი არ მყავს.}|{მიყვარს} seviyorum demektir.
+yaz|“Birlikte” sözcüğünü Gürcüce yaz.|{ერთად}||{ერ-თად}
+dinle|{ჩვენ თეთრი ძაღლი გვყავს.}|Beyaz bir köpeğimiz var.|Beyaz bir köpeğim var.;Köpeğimiz siyah.;Beyaz bir evimiz var.|{გვყავს} “bizde var” demektir.
+[test]
+sec|Mariam kaç yaşında?|altı|yedi;üç;on|{ის ექვსი წლისაა.}
+sec|Boşluğa ne gelir? {ჩემს ძმას ახალი ბურთი ___.}|{აქვს}|{ჰყავს};{მაქვს};{გაქვს}|Top eşyadır.
+sirala|“Bir kız kardeşim var.”|{მე ერთი და მყავს.}|{მაქვს}|Kardeş canlıdır.
+yaz|“Seviyorum” sözcüğünü Gürcüce yaz.|{მიყვარს}||{მი-ყვარს}
+sec|Hangi cümle doğrudur?|{ჩემს დას გრძელი თმა აქვს.}|{ჩემი და გრძელი თმა აქვს.};{ჩემს დას გრძელი თმა ჰყავს.};{ჩემს დას მაღალი თმა აქვს.}|Kişi {-ს} alır, saç eşya gibi sayılır.
+dinle|{ის ექვსი წლისაა.}|O altı yaşında.|O on altı yaşında.;Altı yaşındayım.;O yedi yaşında.|{ექვსი} altıdır.
+sec|Paragrafı nasıl bitirebilirsin?|{ჩემი ოჯახი ძალიან მიყვარს!}|{გამარჯობა!};{რა გქვია?};{რამდენი წლის ხარ?}|Duygunu söyleyen bir cümle iyi bir bitiştir.
+esle|Eşleştir.|{მე}={ჩემი};{ჩვენ}={ჩვენი};{ის}={მისი};{ისინი}={მათი}||Kişi ve sahiplik.
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Ünitenin özetini oku. Her satırı kendi ailen için bir cümleyle söyle.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Sahiplik;{ჩემი, შენი, მისი, ჩვენი, თქვენი, მათი}|Canlı var;{მყავს, გყავს, ჰყავს}|Eşya var;{მაქვს, გაქვს, აქვს}|Nasıl biri?;{როგორია? მხიარულია.}|Birinin;{ნინოს ძმა, გიორგის და}
+anlat: “Var” cümlesini çevirirken iki adım izle. Önce sahibi bul ve {-ს} ekle. Sonra sahip olunana bak: canlı mı, eşya mı? “Annemin arabası var” → {დედაჩემს მანქანა ჰყავს.}
+orn: ბავშვს ახალი სათამაშო აქვს. = Çocuğun yeni bir oyuncağı var.
+orn: მასწავლებელს ორი ვაჟი ჰყავს. = Öğretmenin iki oğlu var.
+orn: ბაბუას ძველი საათი აქვს. = Dedenin eski bir saati var.
+orn: ჩვენს მეზობელს პატარა კატა ჰყავს. = Komşumuzun küçük bir kedisi var.
+soz: სათამაშო = oyuncak
+soz: მეზობელი = komşu
+kultur: Gürcücede anne babaya seslenirken şaşırtıcı bir alışkanlık vardır: Anne çocuğuna sevgiyle {დედიკო}, baba da {მამიკო} diyebilir. Yani büyükler kendi adlarını çocuğa geri verir. Türkçede de anneler çocuklarına “anneciğim” der!
+soz: დედიკო = anneciğim
+soz: მამიკო = babacığım
+anlat: Konuşma görevi: Bir aile fotoğrafı bul. Bir dakika boyunca anlat: Kim kimdir, kaç yaşındadır, nasıl biridir, nesi vardır?
+[dene]
+sec|“Dedenin eski bir saati var.” hangisidir?|{ბაბუას ძველი საათი აქვს.}|{ბაბუა ძველი საათი აქვს.};{ბაბუას ძველი საათი ჰყავს.};{ბაბუას საათი ძველია.}|Sahibi {-ს} alır, saat eşyadır.
+sirala|“Öğretmenin iki oğlu var.”|{მასწავლებელს ორი ვაჟი ჰყავს.}|{აქვს}|Oğul canlıdır.
+sec|{მეზობელი} kimdir?|komşu|kuzen;konuk;öğretmen|{ჩვენი მეზობელი} komşumuz demektir.
+yaz|“Oğul” sözcüğünü Gürcüce yaz.|{ვაჟი}||İçinde az kullanılan {ჟ} harfi var.
+dinle|{ბავშვს ახალი სათამაშო აქვს.}|Çocuğun yeni bir oyuncağı var.|Çocuğun yeni bir kitabı var.;Çocuk oyun oynuyor.;Oyuncak eski.|{სათამაშო} oyuncak demektir.
+[test]
+sec|Boşluğa ne gelir? {ჩვენს მეზობელს ორი ძაღლი ___.}|{ჰყავს}|{აქვს};{მყავს};{გვყავს}|Köpek canlıdır, komşu “o”dur.
+sirala|“Senin annen nasıl biri?”|{როგორია შენი დედა?}|{ვინ}|{როგორია} nasıl biri demektir.
+dinle|{დედაჩემს მანქანა ჰყავს.}|Annemin arabası var.|Annenin arabası var.;Annem arabada.;Babamın arabası var.|Araba {ჰყავს} ile söylenir.
+yaz|“Komşu” sözcüğünü Gürcüce yaz.|{მეზობელი}||{მე-ზო-ბე-ლი}
+sec|Hangi cümle yanlıştır?|{ლუკა ორი ძმა ჰყავს.}|{ლუკას ორი ძმა ჰყავს.};{მე ორი ძმა მყავს.};{ორი ძმა გყავს?}|Sahibin adı {-ს} almalıdır.
+sec|“Bu bizim komşumuzun bahçesi.” cümlesinde “bizim” hangisidir?|{ჩვენი}|{თქვენი};{მათი};{ჩემი}|{ჩვენ} biz, {ჩვენი} bizim.
+dinle|{ჩვენს მეზობელს კატა ჰყავს.}|Komşumuzun kedisi var.|Komşumuz kedi seviyor.;Kedimiz komşuda.;Komşumuzun köpeği var.|{მეზობელი} komşu demektir.
+esle|Doğru “var” ile eşleştir.|{მე ძმა}={მყავს};{მე წიგნი}={მაქვს};{ნინოს კატა}={ჰყავს};{ნინოს ბურთი}={აქვს}||Canlı ve eşya, ben ve o.
+
+@@
+sec|{გყავთ} hangi kişiyi gösterir?|siz|ben;o;biz|{გ-} ve {-თ} birlikte “siz” demektir.
+sec|“Babamın kız kardeşinin çocuğu” kimdir?|{მამიდაშვილი}|{დეიდაშვილი};{ბიძაშვილი};{შვილიშვილი}|{მამიდა} hala demektir.
+dinle|{კარგი იდეა მაქვს!}|İyi bir fikrim var!|İyi bir kitabım var!;Fikrin var mı?;Çok iyiyim!|{იდეა} fikir demektir.
+sirala|“Dedem yaşlı ama güçlü.”|{ბაბუა მოხუცია, მაგრამ ძლიერია.}|{და}|{მაგრამ} ama demektir.
+yaz|“Kız kardeş” sözcüğünü Gürcüce yaz.|{და}||“Ve” sözcüğüyle aynı yazılır.
