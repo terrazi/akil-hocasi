@@ -1,0 +1,282 @@
+@ 1
+tablo: Nasıl biri?|Sıfat;Adı|{მამაცი};{სიმამაცე}|{ერთგული};{ერთგულება}|{გულუხვი};{გულუხვობა}|{ბრძენი};{სიბრძნე}|{ძლიერი};{ძალა}
+anlat: Sıfattan ad yaparken {სი- ... -ე} çerçevesi sık görülür: {მამაცი → სიმამაცე}, {ლამაზი → სილამაზე}, {თბილი → სითბო} (kimi {-ო} ile).
+yanlis: {ის ძალიან სიმამაცეა.}|{ის ძალიან მამაცია.}|Kişi için sıfat: {მამაცი}
+yanlis: {რაინდი ხელში ხმალი უჭირავს.}|{რაინდს ხელში ხმალი უჭირავს.}|Tutan kişi {-ს} alır.
+soz: სიმამაცე = cesaret
+soz: ერთგულება = sadakat
+soz: გულუხვი = cömert
+soz: ხმალი = kılıç
+soz: ფარი = kalkan|foto/1f6e1
+soz: მეფე = kral|foto/1f451
+soz: უჭირავს = (elinde) tutuyor
+soz: ძალა = güç
+orn: მამაცი ის არის, ვინც შიშს სძლევს. = Cesur, korkusunu yenendir.
+orn: რაინდს ხელში ხმალი და ფარი უჭირავს. = Şövalyenin elinde kılıç ve kalkan var.
+orn: გულუხვი ადამიანი ბევრს არ ლაპარაკობს. = Cömert insan çok konuşmaz.
+orn: ერთგული მეგობარი ოქროზე ძვირფასია. = Sadık dost altından değerlidir.
+soz: სძლევს = yeniyor
+kon: გიორგი: მე რაინდი ვარ! = Ben şövalyeyim!
+kon: ნინო: და სად არის შენი ხმალი? = Peki kılıcın nerede?
+kon: გიორგი: აი, კოვზი! = İşte, kaşık!
+kon: ნინო: და ფარი? = Ya kalkanın?
+kon: გიორგი: ქვაბის თავსახური! = Tencere kapağı!
+kon: დედა: რაინდო, სუპი იწვის! = Şövalye, çorba yanıyor!
+soz: თავსახური = kapak
+soz: იწვის = yanıyor
+[dene]
+sec|Giorgiʼnin kalkanı nedir?|tencere kapağı|kaşık;kitap;tabak|{ქვაბის თავსახური!}
+sec|“Cesaret” hangisidir?|{სიმამაცე}|{მამაცი};{ერთგული};{ძალა}|{სი- ... -ე}
+[test]
+esle|Sıfatı adıyla eşleştir.|{მამაცი}={სიმამაცე};{ერთგული}={ერთგულება};{ბრძენი}={სიბრძნე};{ლამაზი}={სილამაზე}||Sıfat ve ad
+sirala|“Şövalyenin elinde kılıç var.”|{რაინდს ხელში ხმალი უჭირავს.}|{რაინდი}|Tutan: {-ს}
+dinle|{ერთგული მეგობარი ოქროზე ძვირფასია.}|Sadık dost altından değerlidir.|Altın çok pahalı.;Dostum altın aldı.;Cesur dost azdır.|{-ზე} karşılaştırma
+
+@ 2
+tablo: Üç aktarma yolu|Yol;Örnek|tırnak;{ნინომ თქვა: „მოვდივარ“.}|{რომ};{ნინომ თქვა, რომ მოდის.}|{-ო};{ნინომ თქვა, მოვდივარო.}
+anlat: {რომ} ile kişi değişir (ben → o); tırnakta ve {-ო} ile söyleyenin sözü olduğu gibi kalır.
+anlat: Soruyu aktarırken: {მკითხა, სად ცხოვრობო} (“nerede yaşıyorsun” diye sordu) ya da {მკითხა, სად ვცხოვრობ} (nerede yaşadığımı sordu).
+yanlis: {ნინომ თქვა, რომ მოვდივარ.} (Nino geliyor)|{ნინომ თქვა, რომ მოდის.}|{რომ} ile kişi değişir.
+yanlis: {დედამ თქვა, რომ სადილი მზადააო.}|{დედამ თქვა, სადილი მზადააო.}|{-ო} varken {რომ} kullanma.
+soz: მკითხა = bana sordu
+soz: მითხრა = bana söyledi
+soz: უთხრა = ona söyledi
+soz: უპასუხა = ona yanıt verdi
+soz: დამპირდა = bana söz verdi
+soz: გამაფრთხილა = beni uyardı
+soz: სიტყვასიტყვით = sözcüğü sözcüğüne
+orn: მასწავლებელმა მკითხა, რატომ დავიგვიანე. = Öğretmen bana neden geciktiğimi sordu.
+orn: მეგობარი დამპირდა, რომ დამეხმარება. = Arkadaşım bana yardım edeceğine söz verdi.
+orn: ბებიამ გამაფრთხილა, ცივაო. = Ninem beni uyardı: “Soğuk” diye.
+orn: ლუკამ უპასუხა, არ ვიციო. = Luka “Bilmiyorum” diye yanıt verdi.
+soz: დამეხმარება = bana yardım edecek
+kon: დავითი: თამარმა რა თქვა? = Tamar ne dedi?
+kon: ეკა: თქვა, ექვსზე მოვალო. = “Altıda geleceğim” dedi.
+kon: დავითი: ახლა შვიდია. = Şimdi yedi.
+kon: ეკა: მერე თქვა, შვიდზე მოვალო. = Sonra “Yedide geleceğim” dedi.
+kon: დავითი: და ახლა რა მოგწერა? = Peki şimdi sana ne yazdı?
+kon: ეკა: „ვის სახლში ვხვდებით?“ = “Kimin evinde buluşuyoruz?”
+soz: ვხვდებით = buluşuyoruz
+[dene]
+sec|“Nino geleceğini söyledi.” hangisidir?|{ნინომ თქვა, რომ მოვა.}|{ნინომ თქვა, რომ მოვალ.};{ნინო თქვა, რომ მოვა.};{ნინომ თქვა, რომ მოვიდა.}|{რომ} ile kişi değişir: {მოვა}
+sec|Tamar neyi bilmiyordu?|nereye geleceğini|saati;Ekaʼnın adını;günü|{ვის სახლში ვხვდებით?}
+[test]
+sirala|“Öğretmen bana neden geciktiğimi sordu.”|{მასწავლებელმა მკითხა, რატომ დავიგვიანე.}|{მითხრა}|{მკითხა} bana sordu
+esle|Fiili anlamıyla eşleştir.|{მკითხა}=bana sordu;{მითხრა}=bana söyledi;{დამპირდა}=bana söz verdi;{გამაფრთხილა}=beni uyardı||Söz söyleme fiilleri
+sec|Boşluğa ne gelir? {ლუკამ თქვა, მცივა___.}|{ო}|{ა};{ს};{რომ}|Aktarma eki: {-ო}
+
+@ 3
+tablo: Haber nasıl değişir?|Kişi;Ne dedi?|{ნანა};{ერთი თევზი დავიჭირე}|{ვანო};{ათი თევზი დაიჭირა}|{გრიშა};{ზვიგენი დაიჭირა}|{მაია};{ზვიგენმა ნანა დაიჭირა!}
+anlat: Kimden duyduğunu belirt: {ვანომ მითხრა, რომ ...} Vano bana ... söyledi. Duyup emin olmadığın şey için: {თურმე ...} meğer / söylenene göre ...
+yanlis: {ნანა ზვიგენი დაიჭირა.}|{ნანამ ზვიგენი დაიჭირა.}|Bitmiş işte yapan {-მ / -მა} alır.
+soz: ჭორი = dedikodu
+soz: თურმე = meğer; söylenene göre
+soz: ზვიგენი = köpek balığı|foto/1f988
+soz: შევამოწმოთ = denetleyelim, doğrulayalım
+soz: ყური = kulak|foto/1f442
+soz: გავრცელდა = yayıldı
+orn: ჭორი სწრაფად გავრცელდა. = Dedikodu hızla yayıldı.
+orn: თურმე ეს ამბავი სიმართლე არ იყო. = Meğer bu haber doğru değilmiş.
+orn: ჯერ შევამოწმოთ, მერე ვთქვათ. = Önce doğrulayalım, sonra söyleyelim.
+orn: ჩემი ყურით გავიგონე! = Kendi kulağımla duydum!
+kon: გრიშა: ნანა, მართალია, რომ ზვიგენი დაიჭირე? = Nana, köpek balığı tuttuğun doğru mu?
+kon: ნანა: ვინ გითხრა? = Kim söyledi sana?
+kon: გრიშა: ვანომ თქვა, მაიამ მითხრაო. = Vano, “Maia bana söyledi” dedi.
+kon: ნანა: მდინარეში ზვიგენი სად არის! = Irmakta köpek balığı ne gezer!
+kon: გრიშა: მაშ რა დაიჭირე? = Peki ne tuttun?
+kon: ნანა: ძველი ჩექმა. = Eski bir çizme.
+kon: გრიშა: მაია! ვანო! ნანამ გემი დაიჭირა! = Maia! Vano! Nana bir gemi tutmuş!
+[dene]
+sec|Nana gerçekte ne tuttu?|eski bir çizme|köpek balığı;on balık;bir gemi|{ძველი ჩექმა}
+sec|{თურმე} ne zaman söylenir?|sonradan öğrenince|söz verirken;emir verirken;teşekkür ederken|“Meğer”
+[test]
+sirala|“Bu dedikodu hızla yayıldı.”|{ეს ჭორი სწრაფად გავრცელდა.}|{ჭორს}|{გავრცელდა} yayıldı
+dinle|{თურმე ეს ამბავი სიმართლე არ იყო.}|Meğer bu haber doğru değilmiş.|Bu haber çok doğru.;Bu haberi kim getirdi?;Haber dün geldi.|{თურმე} meğer
+sec|Bir haberi yaymadan önce ne yapmalı?|{შევამოწმოთ}|{ვიყვიროთ};{დავივიწყოთ};{გავიქცეთ}|Önce doğrula!
+
+@ 4
+tablo: Destanın kişileri|Kişi;Kim?|{თინათინი};Arabistan kraliçesi|{ავთანდილი};onun komutanı ve sevdiği|{ტარიელი};kaplan postlu şövalye|{ნესტანი};Tarielʼin sevdiği|{ფრიდონი};deniz kıyısının kralı
+anlat: Şimdi öykünün son bölümünü okuyacaksın. Fiiller hep bitmiş geçmişte: Kişilerin sonundaki {-მა / -მ} ekine dikkat et.
+oku: ქაჯეთის ციხე = Kaceti Kalesi
+oku: ავთანდილმა წერილი იპოვა: ნესტანი ქაჯეთის ციხეში იყო. = Avtandil bir mektup buldu: Nestan, Kaceti Kalesiʼndeydi.
+oku: ციხე მაღალ კლდეზე იდგა და ათასობით მცველი ჰყავდა. = Kale yüksek bir kayanın üstünde duruyordu ve binlerce muhafızı vardı.
+oku: სამმა მეგობარმა გეგმა შეადგინა. = Üç arkadaş bir plan yaptı.
+oku: დილით ისინი სამი მხრიდან მივიდნენ. = Sabah üç yandan yaklaştılar.
+oku: კარი გატყდა და ტარიელი პირველი შევიდა. = Kapı kırıldı ve ilk olarak Tariel girdi.
+oku: კოშკში ნესტანი ელოდა. = Kulede Nestan bekliyordu.
+oku: მზე და მთვარე ერთმანეთს შეხვდნენ, – ამბობს პოეტი. = Şair, “Güneş ile ay buluştu” der.
+soz: კლდე = kaya, yar
+soz: მცველი = muhafız, koruyucu
+soz: ათასობით = binlerce
+soz: გეგმა = plan
+soz: შეადგინა = hazırladı, yaptı (plan)
+soz: მხრიდან = yandan, taraftan
+soz: გატყდა = kırıldı
+soz: ერთმანეთს = birbirini, birbirine
+yanlis: {სამმა მეგობრებმა გეგმა შეადგინა.}|{სამმა მეგობარმა გეგმა შეადგინა.}|Sayıdan sonra ad tekil: {მეგობარმა}
+orn: მეგობრები ერთმანეთს დაეხმარნენ. = Arkadaşlar birbirine yardım etti.
+orn: გეგმა კარგი იყო, მაგრამ მეგობრობა – უკეთესი. = Plan iyiydi ama dostluk daha iyi.
+[dene]
+sec|Üç arkadaş kaleye nasıl geldi?|üç yandan|gece tek sıra;gemiyle;tünelden|{სამი მხრიდან}
+sec|Şair kimlere “güneş ile ay” diyor?|Nestan ile Tarielʼe|Tinatin ile Pridonʼa;iki muhafıza;Avtandilʼe|Buluşan iki sevgili
+[test]
+sirala|“Üç arkadaş bir plan yaptı.”|{სამმა მეგობარმა გეგმა შეადგინა.}|{მეგობრებმა}|Sayıdan sonra tekil
+esle|Kişiyi tanımla eşleştir.|{ტარიელი}=kaplan postlu şövalye;{ნესტანი}=kuledeki tutsak;{ავთანდილი}=komutan;{თინათინი}=kraliçe||Destanın dört kişisi
+dinle|{მეგობრები ერთმანეთს დაეხმარნენ.}|Arkadaşlar birbirine yardım etti.|Arkadaşlar birbirini aradı.;Arkadaşım bana yardım etti.;Arkadaşlar gitti.|{ერთმანეთს} birbirine
+
+@ 5
+tablo: Destandan bilgelikler|Konu;Düşünce|cömertlik;Verdiğin senindir.|kadın–erkek;Aslanın yavruları eşittir.|dostluk;Dost, dostu için yola çıkar.|sabır;Zorlukta kaya gibi dur.
+anlat: Destanın en çok anılan dizelerinden biri şudur: {ლეკვი ლომისა სწორია, ძუ იყოს, თუნდა ხვადია}. “Aslanın yavruları eşittir, ister dişi olsun ister erkek.” Kral, tahtı kızı Tinatinʼe bırakırken söylenir. Sekiz yüzyıl önce!
+soz: ლეკვი = yavru (köpek, aslan)
+soz: ლომი = aslan|foto/1f981
+soz: სწორია = eşittir; doğrudur
+soz: თანასწორი = eşit
+soz: საუკუნე = yüzyıl
+soz: აფორიზმი = özdeyiş
+orn: გოგო და ბიჭი თანასწორნი არიან. = Kız ve oğlan eşittir.
+orn: ეს წიგნი მეთორმეტე საუკუნის ბოლოს დაიწერა. = Bu kitap on ikinci yüzyılın sonunda yazıldı.
+orn: ბევრმა ქართველმა ეს ლექსი ზეპირად იცის. = Pek çok Gürcü bu şiiri ezbere bilir.
+yanlis: {წიგნი მეთორმეტე საუკუნეში დაწერა.}|{წიგნი მეთორმეტე საუკუნეში დაიწერა.}|{დაიწერა} yazıldı; {დაწერა} yazdı
+soz: დაიწერა = yazıldı
+kultur: Destan ilk kez 1712ʼde Tiflisʼte, Kral VI. Vahtangʼın kurduğu basımevinde basıldı. O güne kadar el yazmalarıyla çoğaltılmıştı. Eskiden gelinlerin çeyizine konduğu anlatılır.
+kon: ელიფი: ეს წიგნი რამდენი წლისაა? = Bu kitap kaç yaşında?
+kon: ელენე: რვაასზე მეტის! = Sekiz yüzden fazla!
+kon: ელიფი: და დღესაც კითხულობენ? = Bugün de okuyorlar mı?
+kon: ელენე: ჩემმა ბაბუამ ნახევარი ზეპირად იცის. = Dedem yarısını ezbere bilir.
+kon: ელიფი: და მეორე ნახევარი? = Ya öbür yarısını?
+kon: ელენე: ბებიამ! = Ninem!
+soz: ნახევარი = yarım, yarısı
+soz: რვაასი = sekiz yüz
+[dene]
+sec|Aslan yavruları dizesi neyi savunur?|kız ve oğlanın eşitliğini|aslanların gücünü;avlanmayı;zenginliği|“İster dişi ister erkek”
+sec|Destan ilk kez ne zaman basıldı?|1712|1200;1895;1979|Kral VI. Vahtangʼın basımevinde
+[test]
+esle|Sayıyı bilgisiyle eşleştir.|1712=ilk baskı;16=dizedeki hece;800+=destanın yaşı;1600+=dörtlük sayısı||Destanın sayıları
+sirala|“Dedem bu şiiri ezbere bilir.”|{ბაბუამ ეს ლექსი ზეპირად იცის.}|{ბაბუა}|{იცის}: bilen {-მ} alır.
+sec|“Yazıldı” hangisidir?|{დაიწერა}|{დაწერა};{დავწერე};{წერს}|{და-ი-წერ-ა}
+
+@ 6
+tablo: Kahramanını anlat|Bölüm;Kalıp|kim?;{ჩემი გმირია ...}|nasıl biri?;{ის ... და ... ადამიანია}|ne yaptı?;{ერთხელ მან ...}|sana etkisi?;{მისგან ვისწავლე, რომ ...}
+anlat: {მან} “o” demektir ama bitmiş geçmişte, işi yapan için: {ის მიდის} gidiyor, {მან გააკეთა} yaptı.
+yanlis: {ერთხელ ის კატა გადაარჩინა.}|{ერთხელ მან კატა გადაარჩინა.}|Bitmiş işte: {მან}
+soz: გმირი = kahraman
+soz: მან = o (bitmiş işi yapan)
+soz: მისგან = ondan
+soz: ვისწავლე = öğrendim
+soz: მაგალითი = örnek
+soz: ვამაყობ = gurur duyuyorum
+soz: მედდა = hemşire
+orn: ჩემი გმირი ჩემი დედაა. = Kahramanım annem.
+orn: მან მთელი ღამე ავადმყოფებს მიხედა. = O, bütün gece hastalarla ilgilendi.
+orn: მისგან მოთმინება ვისწავლე. = Ondan sabrı öğrendim.
+orn: მე მისით ვამაყობ. = Onunla gurur duyuyorum.
+soz: მოთმინება = sabır
+soz: მიხედა = ilgilendi, baktı (birine)
+anlat: Başka bir kahraman: Natia hemşire. Oğlu Sandro anlatıyor.
+oku: ჩემი გმირი ხმალს არ ატარებს. მას თერმომეტრი აქვს. = Kahramanım kılıç taşımaz. Onun termometresi var.
+oku: დედაჩემი მედდაა და ხშირად ღამით მუშაობს. = Annem hemşire ve sık sık gece çalışır.
+oku: ერთხელ დიდი თოვლი მოვიდა და გზა დაიკეტა. = Bir keresinde çok kar yağdı ve yol kapandı.
+oku: მან საავადმყოფოში ფეხით იარა, ორი საათი. = O, hastaneye yürüyerek gitti, iki saat.
+oku: „რატომ?“ – ვკითხე. „იქ მელოდნენ“, – მიპასუხა. = “Neden?” diye sordum. “Orada beni bekliyorlardı,” diye yanıtladı.
+oku: მისგან ვისწავლე, რომ სიმამაცე ზოგჯერ თბილი ჩექმებია. = Ondan öğrendim ki cesaret bazen sıcak çizmelerdir.
+soz: ატარებს = taşıyor, giyiyor
+soz: თერმომეტრი = termometre
+soz: დაიკეტა = kapandı
+[dene]
+sec|Sandroʼnun annesi neden yürüdü?|Hastaları bekliyordu.|Arabası yoktu.;Spor yapıyordu.;Kaybolmuştu.|{„იქ მელოდნენ“}
+sec|Boşluğa ne gelir? {___ წიგნი დაწერა.}|{მან}|{ის};{მას};{მისი}|Bitmiş işi yapan: {მან}
+[test]
+sirala|“Onunla çok gurur duyuyorum.”|{მე ძალიან ვამაყობ მისით.}|{მისგან}|{მისით} onunla
+sec|{მისგან ვისწავლე ...} ne demektir?|ondan öğrendim|ona öğrettim;onunla gittim;onu unuttum|{-გან} -den
+dinle|{ჩემი გმირი ჩემი დედაა.}|Kahramanım annem.|Annem bir kitap okuyor.;Annemin kahramanı benim.;Kahraman çok yaşlı.|{გმირი} kahraman
+
+@ 7|Dinleme|Müzede bir el yazması
+anlat: Elif ile Elene müzede eski bir kitabın önünde. Rehber anlatıyor. Kaç kişi konuşuyor, kitapta ne var?
+kon: გიდი: ეს ხელნაწერი ოთხასი წლისაა. ხელით დაწერეს და დახატეს. = Bu el yazması dört yüz yaşında. Elle yazıp resimlediler.
+kon: ელიფი: რამდენ ხანს წერდნენ ერთ წიგნს? = Bir kitabı ne kadar sürede yazıyorlardı?
+kon: გიდი: ზოგჯერ ერთ წელს. = Bazen bir yılda.
+kon: ელენე: და თუ შეცდომა დაუშვეს? = Ya hata yaptılarsa?
+kon: გიდი: მაშინ ფრთხილად ფხეკდნენ და თავიდან წერდნენ. = O zaman dikkatle kazıyıp yeniden yazıyorlardı.
+kon: ელიფი: ნახე, აქ ტარიელია! ვეფხვის ტყავი აცვია. = Bak, burada Tariel var! Kaplan postu giymiş.
+kon: ელენე: და აქ ვიღაცამ პატარა კატა დახატა! = Burada da biri küçük bir kedi çizmiş!
+kon: გიდი: მწერალიც ადამიანია: ალბათ მოიწყინა! = Yazıcı da insan: Herhâlde canı sıkılmış!
+soz: ხელნაწერი = el yazması
+soz: შეცდომა = hata
+soz: შეცდომა დაუშვეს = hata yaptılar
+soz: ფხეკდნენ = kazıyorlardı
+soz: აცვია = giymiş, üstünde var
+soz: ვიღაცამ = biri (yapan)
+soz: მოიწყინა = canı sıkıldı
+soz: ოთხასი = dört yüz
+tablo: Kitabın yolculuğu|Zaman;Nasıl?|eski çağ;{ხელით წერდნენ}|1712;{თბილისში დაბეჭდეს}|bugün;{ტელეფონში კითხულობენ}
+yanlis: {მას ვეფხვის ტყავს აცვია.}|{მას ვეფხვის ტყავი აცვია.}|Giyen {-ს / მას}, giysi yalın
+orn: ამ წიგნში ოცდაათი სურათია. = Bu kitapta otuz resim var.
+orn: შეცდომა ყველას მოსდის. = Herkes hata yapar.
+soz: მოსდის = başına gelir, yapar
+soz: ხელით = elle
+soz: დაბეჭდეს = bastılar (kitap)
+anlat: Dinleme görevi: Bir yetişkinden çocukluğundaki bir kitabı anlatmasını iste. Sonra onun sözlerini {თქვა, რომ ...} ile üç cümlede aktar.
+[dene]
+sec|El yazması kaç yaşında?|dört yüz|sekiz yüz;yüz;kırk|{ოთხასი წლისაა}
+sec|Yazıcı kediyi neden çizmiş olabilir?|canı sıkıldığı için|kral istediği için;hata yaptığı için;kedi satın aldığı için|{ალბათ მოიწყინა!}
+dinle|{შეცდომა ყველას მოსდის.}|Herkes hata yapar.|Hata yok.;Herkes biliyor.;Bu büyük bir hata.|{შეცდომა} hata
+sirala|“Bu kitapta otuz resim var.”|{ამ წიგნში ოცდაათი სურათია.}|{სურათები}|Sayıdan sonra tekil
+yaz|“Kaplan” sözcüğünü Gürcüce yaz.|{ვეფხვი}||{ვეფ-ხვი}
+[test]
+sec|Hata yapınca ne yapıyorlardı?|kazıyıp yeniden yazıyorlardı|kitabı atıyorlardı;silgi kullanıyorlardı;gülüyorlardı|{ფხეკდნენ და თავიდან წერდნენ}
+esle|İşi zamanıyla eşleştir.|{ხელით წერდნენ}=eski çağda;{დაბეჭდეს}=1712ʼde;{კითხულობენ}=bugün;{წაიკითხავენ}=yarın||Kitabın yolculuğu
+dinle|{მას ვეფხვის ტყავი აცვია.}|Üstünde kaplan postu var.|Kaplanı o yakaladı.;Kaplandan korkuyor.;Kaplan çok güzel.|{აცვია} giymiş
+sirala|“Burada biri küçük bir kedi çizmiş.”|{აქ ვიღაცამ პატარა კატა დახატა.}|{ვიღაც}|Bitmiş işi yapan: {ვიღაცამ}
+yaz|“Şövalye” sözcüğünü Gürcüce yaz.|{რაინდი}||{რა-ინ-დი}
+sec|{ხელნაწერი} hangi iki sözcükten oluşur?|el + yazılmış|kitap + eski;kral + söz;kalem + kâğıt|{ხელი} + {ნაწერი}
+sec|Boşluğa ne gelir? {გიდმა თქვა, ___ წიგნი ძველია.}|{რომ}|{თუ};{ო};{რა}|{თქვა, რომ}
+sec|“Elle” nasıl denir?|{ხელით}|{ხელში};{ხელზე};{ხელის}|Araç: {-ით}
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özeti oku. Sonra destanı arkadaşına beş cümleyle, bitmiş geçmişle anlat.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Huy;{მამაცი → სიმამაცე}|Aktarma;{თქვა, რომ მოდის}|Aktarma eki;{თქვა, მოვდივარო}|Meğer;{თურმე ...}|Yapan “o”;{მან გააკეთა}|Birbirine;{ერთმანეთს}
+anlat: Türkçe “-miş” iki iş görür: aktarma (“Gelecekmiş”) ve sonradan fark etme (“Yağmur yağmış”). Gürcücede bunun için ayrı araçlar vardır: söz için {-ო}, söylenti için {თურმე}. Çevirirken hangi “-miş” olduğunu sor.
+orn: ამბობენ, ხვალ თოვსო. = Yarın kar yağacakmış (diyorlar).
+orn: თურმე მას ჩემი სახელი ახსოვს! = Meğer adımı hatırlıyormuş!
+orn: ყველა დიდი გზა ერთი მეგობრით იწყება. = Her büyük yol bir dostla başlar.
+soz: ახსოვს = hatırlıyor
+soz: ამბობენ = diyorlar
+kultur: Şota Rustaveli Tiflisʼin ana caddesine, bir metro durağına, devlet tiyatrosuna ve ülkenin en büyük sanat ödülüne adını vermiştir. Gürcistanʼda pek çok evde destanın süslü bir baskısı bulunur ve özel günlerde armağan edilir.
+oku: ერთგული მეზობელი = Sadık komşu
+oku: მეფემ სამი რაინდი დაიბარა: „ვინ არის თქვენ შორის ყველაზე მამაცი?“ = Kral üç şövalyeyi çağırdı: “Aranızda en cesur kim?”
+oku: პირველმა თქვა, დრაკონი დავამარცხეო. = Birincisi “Bir ejderha yendim” dedi.
+oku: მეორემ თქვა, ზღვა გადავცურეო. = İkincisi “Denizi yüzerek geçtim” dedi.
+oku: მესამე ჩუმად იყო. „და შენ?“ – ჰკითხა მეფემ. = Üçüncüsü susuyordu. Kral “Ya sen?” diye sordu.
+oku: „მე მეზობელს ბოდიში მოვუხადე“, – უპასუხა რაინდმა. = Şövalye “Ben komşumdan özür diledim,” diye yanıtladı.
+oku: მეფე დიდხანს ფიქრობდა. = Kral uzun uzun düşündü.
+oku: მერე ადგა, გარეთ გავიდა და თვითონაც მეზობელთან წავიდა. = Sonra kalktı, dışarı çıktı ve o da komşusuna gitti.
+soz: დაიბარა = çağırttı
+soz: დრაკონი = ejderha
+soz: დავამარცხე = yendim
+soz: გადავცურე = yüzerek geçtim
+soz: ბოდიში მოვუხადე = (ondan) özür diledim
+soz: თვითონაც = kendisi de
+yanlis: {მეფე თქვა, ვინ არის მამაცი?}|{მეფემ იკითხა: „ვინ არის მამაცი?“}|Soruda {იკითხა / ჰკითხა}; yapan {-მ}
+anlat: Yazma görevi: Dördüncü şövalyeyi sen uydur! Ne yaptığını {-ო} ekiyle söylesin, kral da yanıt versin (altı cümle).
+[dene]
+sec|Üçüncü şövalye ne yapmıştı?|komşusundan özür dilemişti|ejderha yenmişti;denizi geçmişti;kaçmıştı|{ბოდიში მოვუხადე}
+sec|Kral neden dışarı çıktı?|O da komşusuna gitti.|Ejderhayı aradı.;Kızdı.;Uyumaya gitti.|{თვითონაც მეზობელთან წავიდა}
+sirala|“Birincisi, ejderha yendim, dedi.”|{პირველმა თქვა, დრაკონი დავამარცხეო.}|{რომ}|Aktarma eki: {-ო}
+yaz|“Kral” sözcüğünü Gürcüce yaz.|{მეფე}||{მე-ფე}
+dinle|{ამბობენ, ხვალ თოვსო.}|Yarın kar yağacakmış.|Dün kar yağdı.;Yarın kar yağmaz.;Karı severler.|{ამბობენ ... -ო}
+[test]
+sec|{თურმე} Türkçeye nasıl çevrilir?|meğer|asla;belki;keşke|Sonradan öğrenilen
+sirala|“Kral üç şövalyeyi çağırdı.”|{მეფემ სამი რაინდი დაიბარა.}|{რაინდები}|Sayıdan sonra tekil
+dinle|{მე მეზობელს ბოდიში მოვუხადე.}|Komşumdan özür diledim.|Komşum bana kızdı.;Komşuma hediye aldım.;Komşumu gördüm.|{ბოდიში} özür
+sec|“Nino acıktığını söyledi.” hangisidir?|{ნინომ თქვა, რომ შია.}|{ნინო თქვა, რომ შია.};{ნინომ თქვა, რომ შიაო.};{ნინოს თქვა, რომ შია.}|“Nino acıktığını söyledi.”
+yaz|“Dost, arkadaş” sözcüğünü Gürcüce yaz.|{მეგობარი}||{მე-გო-ბა-რი}
+sec|{სილამაზე} hangi sıfattan gelir?|{ლამაზი}|{ლამპა};{მამაცი};{მაღალი}|{სი- ... -ე}
+esle|Söyleyeni sözüyle eşleştir.|birinci şövalye={დრაკონი დავამარცხეო};ikinci şövalye={ზღვა გადავცურეო};üçüncü şövalye={ბოდიში მოვუხადე};kral={და შენ?}||Öykünün dört sesi
+sec|Destanın yazarı kim?|{შოთა რუსთაველი}|{აკაკი წერეთელი};{ვახტანგ მეექვსე};{ნიკო ფიროსმანი}|On ikinci yüzyıl sonu
+
+@@
+sec|Boşluğa ne gelir? {___ ზღვა გადაცურა.}|{მან}|{ის};{მას};{მისგან}|Bitmiş işi yapan: {მან}
+dinle|{ნინომ თქვა, რომ მოდის.}|Nino geldiğini söyledi.|Nino gelmedi.;Nino gelecek misin dedi.;Nino gitti.|{რომ}
+sirala|“Önce doğrulayalım, sonra söyleyelim.”|{ჯერ შევამოწმოთ, მერე ვთქვათ.}|{თურმე}|{ჯერ ... მერე} önce ... sonra
+sec|{გულუხვი} nasıl biridir?|verir, paylaşır|korkar;yalan söyler;uyur|Cömert
+yaz|“Aslan” sözcüğünü Gürcüce yaz.|{ლომი}||{ლო-მი}

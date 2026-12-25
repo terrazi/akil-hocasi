@@ -1,0 +1,266 @@
+@ 1
+tablo: Kaç hece?|Sözcük;Bölünüş;Hece|{დედა};{დე-და};2|{მასწავლებელი};{მას-წავ-ლე-ბე-ლი};5|{ბაყაყი};{ბა-ყა-ყი};3|{მზე};{მზე};1|{გვფრცქვნი};{გვფრცქვნი};1
+anlat: Son satırdaki sözcük dilbilimcilerin gözdesidir: {გვფრცქვნი} “bizi soyuyorsun”. Sekiz ünsüz arka arkaya, tek hece! Günlük dilde duymazsın ama Gürcülerin gurur duyduğu bir şakadır.
+anlat: Tekerlemeler dili açar. Bu tekerlemede {ყ} sesini bol bol kullan: {ბაყაყი წყალში ყიყინებს}, kurbağa suda vıraklıyor.
+yanlis: {მთვარე = მ-თვა-რე} (üç hece)|{მთვა-რე}|Hece sayısı ünlü sayısı kadardır: iki.
+soz: თანხმოვანი = ünsüz harf
+soz: ბაყაყი = kurbağa|foto/1f438
+soz: ყიყინებს = vıraklıyor
+soz: ენის გასატეხი = tekerleme (dil dolaştıran)
+soz: გაიმეორე! = yinele!
+soz: სწრაფად = hızla
+soz: მახვილი = vurgu
+orn: ბაყაყი წყალში ყიყინებს. = Kurbağa suda vıraklıyor.
+orn: სამჯერ სწრაფად გაიმეორე! = Üç kez hızla yinele!
+orn: ამ სიტყვაში სამი ხმოვანია. = Bu sözcükte üç ünlü var.
+orn: „თითი“ და „თითი“: ორი ხელი, ათი თითი. = “Parmak” ve “parmak”: iki el, on parmak.
+soz: თითი = parmak
+kon: ელიფი: „ბაყაყი“ ... „ბახახი“ ... = “Baqaqi” ... “Bahahi” ...
+kon: ელენე: უფრო ღრმად: ყ, ყ! = Daha derinden: ყ, ყ!
+kon: ელიფი: „ბა-ყა-ყი“! = “Ba-ყa-ყi”!
+kon: ელენე: ყოჩაღ! ახლა: „ბაყაყი წყალში ყიყინებს“. = Aferin! Şimdi: “Kurbağa suda vıraklıyor.”
+kon: ელიფი: ჩემი ყელი უკვე ყიყინებს! = Benim boğazım vıraklıyor artık!
+kon: ელენე: მაშინ სწორია! = O zaman doğru söylüyorsun!
+soz: ყელი = boğaz
+[dene]
+sec|{საქართველო} kaç hecedir?|dört|üç;beş;altı|Dört ünlü: {ა, ა, ე, ო}
+sec|{გვფრცქვნი} neden ünlüdür?|sekiz ünsüzle başladığı için|çok uzun olduğu için;eski olduğu için;şarkıda geçtiği için|Tek hece!
+[test]
+esle|Sözcüğü hece sayısıyla eşleştir.|{მზე}=1;{დედა}=2;{ბაყაყი}=3;{მასწავლებელი}=5||Ünlüleri say!
+sirala|“Küçük kurbağa suda vıraklıyor.”|{პატარა ბაყაყი წყალში ყიყინებს.}|{წყალი}|Suda: {-ში}
+dinle|{სამჯერ სწრაფად გაიმეორე!}|Üç kez hızla yinele!|Üç kez yavaşça oku!;Üçüncüyü yinele!;Hızlı koş!|{სამჯერ} üç kez
+
+@ 2
+tablo: Seslenme biçimi|Yalın;Seslenirken|{მეგობარი};{მეგობარო!}|{დედა};{დედა! / დედავ!}|{ბავშვები};{ბავშვებო!}|{ქალბატონი};{ქალბატონო!}|{ჩემი ძმა};{ჩემო ძმაო!}
+anlat: Ünsüzle biten adlarda {-ო}, ünlüyle biten kimi kısa adlarda {-ო} ya da {-ვ} gelir: {ძმა → ძმაო, დედა → დედავ} (şiirde). Özel adlarda ise günlük dilde çoğunlukla ek yoktur: {ნინო! ლუკა!}
+yanlis: {ბავშვები, მოდით!}|{ბავშვებო, მოდით!}|Seslenirken {-ო}
+yanlis: {ჩემი მეგობარო!}|{ჩემო მეგობარო!}|“Benim” de seslenme biçimine girer: {ჩემო}
+soz: ბატონო! = beyefendi! (seslenirken)
+soz: ქალბატონო! = hanımefendi! (seslenirken)
+soz: ძვირფასო! = sevgilim!, değerli!
+soz: ხალხო! = ey insanlar!, millet!
+soz: მეზობელო! = komşu! (seslenirken)
+soz: ზღვაო! = ey deniz!
+soz: მიმართვა = seslenme, hitap
+orn: ბავშვებო, სადილი მზადაა! = Çocuklar, yemek hazır!
+orn: მეზობელო, მარილი ხომ არ გაქვს? = Komşu, tuzun var mı acaba?
+orn: ზღვაო, რატომ ხარ მოწყენილი? = Ey deniz, neden üzgünsün?
+orn: ხალხო, ნახეთ, თოვს! = Millet, bakın, kar yağıyor!
+soz: ხომ არ = ... mı acaba? (kibar soru)
+kon: ნათელა: დავით! ... ბატონო დავით! = Davit! ... Davit Bey!
+kon: დავითი: გისმენთ, მეზობელო! = Sizi dinliyorum komşu!
+kon: ნათელა: მარილი ხომ არ გაქვთ? = Tuzunuz var mı acaba?
+kon: დავითი: მაქვს. = Var.
+kon: ნათელა: და კვერცხი? ფქვილი? რძე? = Ya yumurta? Un? Süt?
+kon: დავითი: ქალბატონო ნათელა, თქვენ რა გაქვთ? = Natela Hanım, sizde ne var?
+kon: ნათელა: რეცეპტი! = Tarif var!
+[dene]
+sec|“Çocuklar!” diye seslenirken ne dersin?|{ბავშვებო!}|{ბავშვები!};{ბავშვებს!};{ბავშვებმა!}|{-ო}
+sec|Natelaʼnın evinde ne var?|yalnız tarif|un;süt;yumurta|{რეცეპტი!}
+[test]
+esle|Yalın biçimi seslenmeyle eşleştir.|{მეზობელი}={მეზობელო!};{ძმა}={ძმაო!};{ბატონი}={ბატონო!};{ჩემი}={ჩემო!}||Seslenirken {-ო}
+sirala|“Çocuklar, yemek çoktan hazır!”|{ბავშვებო, სადილი უკვე მზადაა!}|{ბავშვები}|Seslenme: {-ო}
+sec|{ზღვაო!} nerede görülür?|şiirde|alışveriş listesinde;fişte;hava raporunda|Denize seslenen şairdir.
+
+@ 3
+tablo: Duygu ve rengi|Duygu;Sıfatı;Ne gibi?|{სიხარული};{მხიარული};{მზე}|{სევდა};{სევდიანი};{წვიმა}|{შიში};{საშიში};{სიბნელე}|{იმედი};{იმედიანი};{ყვავილი}|{სიყვარული};{საყვარელი};{ვარდი}
+anlat: {საყვარელი} hem “sevimli” hem “sevilen, en sevdiğim” demektir: {საყვარელი კატა} sevimli kedi, {ჩემი საყვარელი წიგნი} en sevdiğim kitap.
+yanlis: {ეს სევდა სიმღერაა.}|{ეს სევდიანი სიმღერაა.}|“Hüzünlü”: {-იანი}
+soz: საყვარელი = sevimli; en sevilen
+soz: საშიში = korkunç, tehlikeli
+soz: ნაზი = nazik, narin
+soz: ტკბილი = tatlı
+soz: მარტოსული = yapayalnız (kişi)
+soz: განწყობა = ruh hâli
+soz: მელოდია = ezgi
+orn: ეს მელოდია ძალიან ნაზია. = Bu ezgi çok narin.
+orn: რომელია შენი საყვარელი სიმღერა? = En sevdiğin şarkı hangisi?
+orn: სევდიანი ლექსი ზოგჯერ კარგი მეგობარია. = Hüzünlü bir şiir bazen iyi bir arkadaştır.
+orn: ეს მუსიკა მე კარგ განწყობაზე მაყენებს. = Bu müzik keyfimi yerine getiriyor.
+soz: მაყენებს = beni ... hâle getiriyor
+kon: ლევანი: ახალი სიმღერა დავწერე. = Yeni bir şarkı yazdım.
+kon: მაია: მხიარული თუ სევდიანი? = Neşeli mi, hüzünlü mü?
+kon: ლევანი: დასაწყისი მხიარულია: „მე ტორტი მაქვს ...“ = Başı neşeli: “Bir pastam var ...”
+kon: მაია: და მერე? = Sonra?
+kon: ლევანი: მერე სევდიანი: „ის შენ შეჭამე ...“ = Sonra hüzünlü: “Onu sen yedin ...”
+kon: მაია: და დასასრული? = Ya sonu?
+kon: ლევანი: დასასრული იმედიანია: „ხვალ ახალს ვიყიდი!“ = Sonu umutlu: “Yarın yenisini alacağım!”
+[dene]
+sec|“En sevdiğim şarkı” hangisidir?|{ჩემი საყვარელი სიმღერა}|{ჩემი სიყვარული სიმღერა};{ჩემი სევდიანი სიმღერა};{ჩემი სიმღერის სიყვარული}|{საყვარელი} en sevilen
+sec|Levanʼın şarkısının sonu nasıl?|umutlu|hüzünlü;korkunç;kızgın|{დასასრული იმედიანია}
+[test]
+esle|Duyguyu sıfatıyla eşleştir.|{სევდა}={სევდიანი};{იმედი}={იმედიანი};{შიში}={საშიში};{სიყვარული}={საყვარელი}||Ad ve sıfat
+sirala|“Bu ezgi çok narin.”|{ეს მელოდია ძალიან ნაზია.}|{სევდა}|{ნაზი} narin
+dinle|{რომელია შენი საყვარელი სიმღერა?}|En sevdiğin şarkı hangisi?|Bu şarkıyı kim yazdı?;Şarkı söyler misin?;Şarkın çok mu uzun?|{საყვარელი} en sevilen
+
+@ 4
+tablo: Üç ses, bir şarkı|Ses;Görevi|{პირველი ხმა};ezgiyi başlatır|{მეორე ხმა};eşlik eder|{ბანი};en kalın ses, temel
+anlat: {ბანი} (bas) bazen tek bir sesi uzun uzun tutar; öteki iki ses onun üstünde gezinir. {ბანს აძლევს} (bas veriyor) deyimi günlük dilde “birini destekliyor, dediğini onaylıyor” anlamına da gelir.
+yanlis: {სიმღერას ვმღერ სამი ხმაში.}|{სიმღერას ვმღერი სამ ხმაში.}|{-ში} önünde {სამი} sözcüğünün {ი}ʼsi düşer.
+oku: ხმა, რომელიც აკლდა = Eksik olan ses
+oku: კახეთის ერთ სოფელში სამი მეგობარი მღეროდა: ილია, ნოდარი და ვანო. = Kahetiʼnin bir köyünde üç arkadaş şarkı söylerdi: İlia, Nodar ve Vano.
+oku: ილიას მაღალი ხმა ჰქონდა, ნოდარს – საშუალო, ვანოს კი – ღრმა ბანი. = İliaʼnın sesi tizdi, Nodarʼınki orta, Vanoʼnunki ise derin bir bas.
+oku: ერთ ზამთარს ვანო ქალაქში წავიდა. სიმღერა ცარიელი გახდა. = Bir kış Vano şehre gitti. Şarkı boşaldı.
+oku: ილიამ და ნოდარმა სცადეს, მაგრამ რაღაც აკლდა. = İlia ile Nodar denedi ama bir şey eksikti.
+oku: ერთ საღამოს ტელეფონმა დარეკა. „დაიწყეთ!“ – თქვა ვანომ ქალაქიდან. = Bir akşam telefon çaldı. Vano şehirden “Başlayın!” dedi.
+oku: იმ ღამეს სოფელმა სამი ხმა გაიგონა: ორი ახლოდან, ერთი – შორიდან. = O gece köy üç ses duydu: ikisi yakından, biri uzaktan.
+soz: ბანი = bas (en kalın ses)
+soz: საშუალო = orta
+soz: აკლდა = eksikti
+soz: რაღაც = bir şey
+soz: სცადეს = denediler
+soz: ახლოდან = yakından
+soz: შორიდან = uzaktan
+soz: გუნდი = koro; takım
+orn: ჩვენს გუნდში ოცი ბავშვი მღერის. = Koromuzda yirmi çocuk şarkı söylüyor.
+orn: ამ სიმღერას ბანი აკლია. = Bu şarkıda bas eksik.
+[dene]
+sec|Vano şarkıya nasıl katıldı?|telefonla|trenle gelerek;mektupla;televizyonla|{ტელეფონმა დარეკა}
+sec|{ბანი} nedir?|en kalın ses|en tiz ses;bir çalgı;bir dans|Şarkının temeli
+[test]
+sirala|“Koromuzda yirmi çocuk şarkı söylüyor.”|{ჩვენს გუნდში ოცი ბავშვი მღერის.}|{ბავშვები}|Sayıdan sonra ad tekil
+sec|Boşluğa ne gelir? {სიმღერას სამ ხმა___ ვმღერით.}|{ში}|{ს};{ით};{ზე}|“Üç sesle”: {სამ ხმაში}
+dinle|{რაღაც აკლდა.}|Bir şey eksikti.|Bir şey buldular.;Hiçbir şey yoktu.;Bir şey düştü.|{აკლდა} eksikti
+
+@ 5
+tablo: Bir ağaç, bir insan gibi|Doğa;Ne yapıyor? (şiirde)|{ვარდი};{წითლდება}|{ბულბული};{ტირის}|{მთვარე};{გვიყურებს}|{ქარი};{ყვება ამბავს}
+anlat: “Suliko”nun öyküsünü çözelim: Şair sorar, gül başını eğer, bülbül kanat çırpar, yıldız parlar. Yani yanıt sözle değil, hareketle gelir. İyi şiir her şeyi söylemez, okura bırakır.
+yanlis: {ვარდი ლაპარაკობენ.}|{ვარდი ლაპარაკობს.}|Tekil ad, tekil fiil
+soz: ყვება = anlatıyor
+soz: ფრთა = kanat
+soz: დახარა = eğdi (başını)
+soz: ბაღი = bahçe
+soz: სიჩუმე = sessizlik
+soz: პასუხობს = yanıtlıyor
+orn: ვარდმა თავი დახარა. = Gül başını eğdi.
+orn: ქარი ძველ ამბავს ყვება. = Rüzgâr eski bir öykü anlatıyor.
+orn: სიჩუმეც პასუხია. = Sessizlik de bir yanıttır.
+orn: ბულბული ღამით მღერის, რადგან დღისით ყველა ხმაურობს. = Bülbül gece öter, çünkü gündüz herkes gürültü yapar.
+anlat: Bu kısa şiiri ders için yazdık. İçinde kim soruyor, kim yanıtlıyor?
+oku: ვკითხე ქარს: „სად არის ზღვა?“ = Rüzgâra sordum: “Deniz nerede?”
+oku: ქარმა ფანჯარა გააღო. = Rüzgâr pencereyi açtı.
+oku: ვკითხე მთას: „სად არის გზა?“ = Dağa sordum: “Yol nerede?”
+oku: მთამ ჩუმად გაიღო კარი. = Dağ sessizce kapısını açtı.
+soz: ვკითხე = sordum (ona)
+soz: გააღო = açtı
+[dene]
+sec|Şiirde rüzgâr soruyu nasıl yanıtlıyor?|pencereyi açarak|şarkı söyleyerek;susarak;yağmurla|{ქარმა ფანჯარა გააღო}
+sec|“Gül başını eğdi.” cümlesinde ne var?|kişileştirme|soru;kafiye;abartı|Gül, insan gibi davranıyor.
+[test]
+esle|Doğayı insan fiiliyle eşleştir.|{ქარი}={ყვება};{ვარდი}={წითლდება};{მთვარე}={გვიყურებს};{ღრუბელი}={ტირის}||Kişileştirme
+sirala|“Rüzgâr eski bir öykü anlatıyor.”|{ქარი ძველ ამბავს ყვება.}|{ამბავი}|Şimdiki zamanda nesne {-ს} alır.
+sec|{სიჩუმე} ne demektir?|sessizlik|gürültü;soru;kanat|Karşıtı: {ხმაური}
+
+@ 6
+tablo: Kafiye sepeti|Sözcük;Kafiyesi|{ზარი};{კარი, ქარი}|{მზე};{ხე, ტყე}|{ვარდი};{დარდი}|{ბედი};{იმედი}|{ზღვა};{გზა} (yarım)
+anlat: Tam kafiye bulamazsan yarım kafiye de olur: Son ünlüler aynı, ünsüzler farklıdır: {ზღვა – გზა}. Kulağa hoş gelen her benzerlik işe yarar.
+yanlis: {ზარი – ზარი} (kafiye)|{ზარი – კარი}|Aynı sözcüğü yinelemek kafiye sayılmaz.
+soz: ბედი = kader, talih
+soz: შაირი = şairi (halk dörtlüğü; 16 heceli ölçü)
+soz: ხუმრობა = şaka
+soz: ზომა = ölçü; beden
+soz: გულწრფელი = içten
+soz: ცარიელი ფურცელი = boş kâğıt
+soz: ფურცელი = kâğıt, yaprak
+orn: ცარიელი ფურცელი არ მაშინებს. = Boş kâğıt beni korkutmaz.
+orn: ჯერ რითმა იპოვე, მერე სტრიქონი ააშენე. = Önce kafiye bul, sonra dizeyi kur.
+orn: კარგი ლექსი გულწრფელია. = İyi şiir içtendir.
+orn: ეს ხუმრობა იყო! = Bu bir şakaydı!
+anlat: Örnek ikinci dörtlük (ders için yazıldı). Yine yedişer hece; dört dize de {ე} ile bitiyor:
+oku: ეზოში დგას ერთი ხე, = Avluda bir ağaç duruyor,
+oku: ხეზე ზის პატარა მზე, = ağaçta küçük bir güneş oturuyor,
+oku: მივედი, ახლოს ვნახე: = gittim, yakından baktım:
+oku: ვაშლი ყოფილა მწვანე! = meğer yeşil bir elmaymış!
+soz: ყოფილა = meğer ... imiş
+[dene]
+sec|Dörtlükteki “küçük güneş” aslında neydi?|elma|ay;kuş;top|{ვაშლი ყოფილა}
+sec|Hangi ikili tam kafiyelidir?|{ხე – ტყე}|{ხე – სახლი};{ზარი – ვაშლი};{მზე – ქარი}|Son hece aynı
+[test]
+esle|Kafiyeli çiftleri bul.|{ზარი}={კარი};{მზე}={ხე};{ვარდი}={დარდი};{მთვარე}={მწარე}||Kulağına güven!
+sirala|“Önce kafiye bul, sonra dizeyi kur.”|{ჯერ რითმა იპოვე, მერე სტრიქონი ააშენე.}|{რითმას}|Emirde nesne ek almaz.
+sec|{ყოფილა} dizede ne katıyor?|“meğer” anlamı|yasak;gelecek;soru|Beklenmeyeni fark etme
+
+@ 7|Dinleme|Şiir akşamı
+anlat: Köy kitaplığında şiir akşamı var. Dinle: Kim hangi konuda okuyor, kim ne diyor?
+kon: ეკა: კეთილი იყოს თქვენი მობრძანება! დღეს სამი პოეტი გვყავს. = Hoş geldiniz! Bugün üç şairimiz var.
+kon: ეკა: პირველი: ბაბუა ილია! = Birincisi: İlia Dede!
+kon: ილია: ჩემი ლექსი ფუტკარზეა: „ზზზ, ზზზ, თაფლი!“ = Şiirim arı üzerine: “Zzz, zzz, bal!”
+kon: ეკა: ... ეს სულ ესაა? = ... Bu kadar mı?
+kon: ილია: ფუტკარი ბევრს არ ლაპარაკობს. = Arı çok konuşmaz.
+kon: ეკა: მეორე: ლუკა! = İkincisi: Luka!
+kon: ლუკა: „გაკვეთილი დილით არის, ბალიში კი თბილი არის ...“ = “Ders sabahtadır, yastık ise sıcaktır ...”
+kon: ბებია: ეს პოეზია არ არის, ეს სიმართლეა! = Bu şiir değil, bu gerçek!
+soz: თაფლი = bal|foto/1f36f
+soz: სულ ესაა? = bu kadar mı?
+soz: პოეზია = şiir (sanat)
+soz: სიმართლე = gerçek, doğru
+soz: ბიბლიოთეკა = kitaplık, kütüphane
+soz: მოკლე = kısa
+tablo: Şiir üzerine konuşmak|Soru;Kalıp|ne üzerine?;{ლექსი ... -ზეა}|duygusu?;{ლექსი სევდიანია}|en iyi dize?;{ეს სტრიქონი მომეწონა}|kaç hece?;{შვიდი მარცვალია}
+yanlis: {ლექსი ფუტკარია.} (üzerine)|{ლექსი ფუტკარზეა.}|“Üzerine”: {-ზე}
+orn: ეს ლექსი მეგობრობაზეა. = Bu şiir dostluk üzerine.
+orn: ეს სტრიქონი ძალიან მომეწონა. = Bu dizeyi çok beğendim.
+anlat: Konuşma görevi: Kendi şiir akşamını düzenle. Dörtlüğünü ayakta, yavaş, sondaki kafiyeyi duyurarak oku. Dinleyenler tek cümleyle ne hissettiklerini söylesin.
+[dene]
+sec|İliaʼnın şiiri neden kısa?|Arı çok konuşmaz.|Unuttu.;Uyudu.;Kâğıdını kaybetti.|{ფუტკარი ბევრს არ ლაპარაკობს.}
+sec|“Dostluk üzerine” hangisidir?|{მეგობრობაზე}|{მეგობრობით};{მეგობრობის};{მეგობრობაში}|{-ზე}
+dinle|{ეს სტრიქონი მომეწონა.}|Bu dizeyi beğendim.|Bu dizeyi unuttum.;Bu şarkıyı beğendim.;Bu dize çok uzun.|{სტრიქონი} dize
+sirala|“Bu şiir dostluk üzerine.”|{ეს ლექსი მეგობრობაზეა.}|{მეგობრობა}|“Üzerine”: {-ზე}
+yaz|“Şiir” sözcüğünü Gürcüce yaz.|{ლექსი}||{ლექ-სი}
+[test]
+sec|Nine Lukaʼnın şiiri için ne diyor?|Bu gerçek!|Çok uzun!;Çok hüzünlü!;Anlamadım!|{ეს სიმართლეა!}
+esle|Şiirin sözlüğünü eşleştir.|{სტრიქონი}=dize;{რითმა}=kafiye;{მარცვალი}=hece;{პოეტი}=şair||Şiir akşamına hazırsın.
+dinle|{დღეს სამი პოეტი გვყავს.}|Bugün üç şairimiz var.|Bugün üç şiir yazdık.;Bugün şair gelmedi.;Üç gün şiir okuduk.|{პოეტი} şair
+sirala|“Bu dizeyi çok beğendim.”|{ეს სტრიქონი ძალიან მომეწონა.}|{სტრიქონს}|Beğenilen şey ek almaz.
+yaz|“Bal” sözcüğünü Gürcüce yaz.|{თაფლი}||{თაფ-ლი}
+sec|{სულ ესაა?} ne demektir?|Bu kadar mı?|Hepsi bizim mi?;Kim bu?;Neden böyle?|Kısa şiire şaşırınca!
+sec|{პოეზია} ile {პოემა} farkı ne?|biri şiir sanatı, öteki uzun şiir|ikisi aynı;biri şair, öteki şarkı;biri dize, öteki hece|{პოემა} destan
+sec|Şiir okurken ne yapmalı?|yavaş ve duyarak okumalı|çok hızlı okumalı;sırtını dönmeli;fısıldamalı|Kafiyeyi duyur!
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özeti oku. Sonra sevdiğin bir kısa Gürcüce sözü ezberle ve yüksek sesle söyle.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Hece;{სა-ქარ-თვე-ლო}|Kafiye;{ზარი – კარი}|Seslenme;{ჩემო მეგობარო!}|Duygu sıfatı;{სევდიანი, იმედიანი}|Üzerine;{ლექსი ზღვაზეა}|Meğer;{ვაშლი ყოფილა}
+anlat: Şiir çevirirken üç şey yarışır: anlam, ses ve ölçü. Üçünü birden taşımak çok zordur. Önce anlamı düz yazıyla çevir, sonra kafiyeyi ara. Kaybettiğini de bil!
+orn: ლექსის თარგმნა რთულია, მაგრამ სასიამოვნო. = Şiir çevirmek zor ama keyiflidir.
+orn: რითმა დავკარგე, აზრი კი დარჩა. = Kafiyeyi yitirdim ama anlam kaldı.
+orn: კარგი სიმღერა საზღვრებს არ ცნობს. = İyi şarkı sınır tanımaz.
+soz: თარგმნა = çevirme
+soz: რთული = zor, karmaşık
+soz: სასიამოვნო = keyifli, hoş
+kultur: “Çakrulo” adlı Kaheti halk şarkısı 1977ʼde “Voyager” uzay araçlarındaki altın plağa kaydedildi. Bugün Dünyaʼdan milyarlarca kilometre uzakta, yıldızların arasında yol alan bir Gürcü şarkısı var!
+oku: სიმღერა, რომელსაც ბოლო არ ჰქონდა = Sonu olmayan şarkı
+oku: ნანა შვილიშვილებს ყოველ საღამოს ერთ სიმღერას უმღეროდა. = Nana torunlarına her akşam bir şarkı söylerdi.
+oku: ერთ დღეს ზურამ ჰკითხა: „ბებო, ეს სიმღერა როგორ მთავრდება?“ = Bir gün Zura “Nine, bu şarkı nasıl bitiyor?” diye sordu.
+oku: ნანამ გაიღიმა: „არ ვიცი. ჩემს ბებიასთანაც ყოველთვის მეძინებოდა“. = Nana gülümsedi: “Bilmiyorum. Kendi ninemin yanında da hep uyuyakalırdım.”
+oku: ზურამ გადაწყვიტა, რომ არ დაიძინებდა. = Zura uyumamaya karar verdi.
+oku: მაგრამ მეორე სტრიქონზე უკვე ეძინა. = Ama ikinci dizede uyumuştu bile.
+oku: ამიტომ ეს სიმღერა დღემდე არ დამთავრებულა. = Bu yüzden o şarkı bugün hâlâ bitmedi.
+soz: შვილიშვილი = torun
+soz: მთავრდება = bitiyor
+soz: მეძინებოდა = uykum gelirdi, uyuyakalırdım
+soz: დამთავრებულა = bitmiş
+soz: გაიღიმა = gülümsedi
+yanlis: {ნანა შვილიშვილებს სიმღერა უმღეროდა.}|{ნანა შვილიშვილებს სიმღერას უმღეროდა.}|Süren geçmişte nesne {-ს} alır.
+anlat: Yazma görevi: Ailende söylenen bir ninniyi, şarkıyı ya da tekerlemeyi altı cümleyle anlat: kim söylerdi, ne zaman, sana ne hissettirirdi?
+[dene]
+sec|Şarkının sonu neden bilinmiyor?|Herkes dinlerken uyuyakalıyor.|Kâğıdı kayboldu.;Nana unuttu.;Çok hüzünlü.|{მეორე სტრიქონზე უკვე ეძინა}
+sec|Uzaya giden Gürcü şarkısı hangisi?|“Çakrulo”|“Suliko”;“İavnana”;“Tbiliso”|Kültür kutusunda anlatıldı.
+sirala|“Şiir çevirmek zor ama keyiflidir.”|{ლექსის თარგმნა რთულია, მაგრამ სასიამოვნო.}|{ლექსი}|“Şiirin çevrilmesi”: {-ის}
+yaz|“Ay” (gökteki) sözcüğünü Gürcüce yaz.|{მთვარე}||{მთვა-რე}
+dinle|{ბავშვებო, ჩუმად!}|Çocuklar, sessiz olun!|Çocuklar nerede?;Çocuklar uyuyor.;Çocuklara söyle!|Seslenme: {-ო}
+[test]
+sec|{ჩემო კარგო!} kime söylenir?|sevilen birine|yabancıya;polise;satıcıya|“Benim iyim”
+sirala|“İyi şarkı sınır tanımaz.”|{კარგი სიმღერა საზღვრებს არ ცნობს.}|{საზღვრები}|Nesne {-ს} alır.
+dinle|{ეს სიმღერა როგორ მთავრდება?}|Bu şarkı nasıl bitiyor?|Bu şarkı nasıl başlıyor?;Bu şarkıyı kim söylüyor?;Bu şarkı neden uzun?|{მთავრდება} bitiyor
+sec|{სტუმარი ქარი ყოფილა.} ne demektir?|Meğer konuk rüzgârmış.|Konuk rüzgârda gelmiş.;Konuk rüzgârı sever.;Rüzgâr konuğu götürmüş.|{ყოფილა} meğer ... imiş
+yaz|“Rüzgâr” sözcüğünü Gürcüce yaz.|{ქარი}||Kafiyesi: {კარი}
+sec|{შვილიშვილი} sözcüğünün yapısı neyi anlatır?|çocuğun çocuğu|iki kardeş;küçük çocuk;çocukların annesi|{შვილი} + {შვილი}
+esle|Eski biçimi yenisiyle eşleştir.|{სადა}={სად};{ვითარ}={როგორ};{ესე}={ეს};{არს}={არის}||Şiirin eski dili
+sec|Hangisi seslenme biçimidir?|{მეგობარო}|{მეგობარი};{მეგობარს};{მეგობრის}|{-ო}
+
+@@
+sec|{ბულბული} kaç hecedir?|üç|iki;dört;beş|{ბულ-ბუ-ლი}
+dinle|{ლექსი ზღვაზეა.}|Şiir deniz üzerine.|Şiir denizde yazıldı.;Şair denizde.;Deniz çok güzel.|“Üzerine”: {-ზე}
+sirala|“Komşu, tuzun var mı acaba?”|{მეზობელო, მარილი ხომ არ გაქვს?}|{მეზობელი}|Seslenme: {-ო}
+sec|{სევდიანი} sözcüğünün karşıtı hangisidir?|{მხიარული}|{ნაზი};{მოკლე};{რთული}|{მხიარული} neşeli
+yaz|“Kafiye” sözcüğünü Gürcüce yaz.|{რითმა}||{რით-მა}

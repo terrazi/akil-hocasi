@@ -1,0 +1,285 @@
+@ 1
+tablo: Fiilin dört hâli|Dün;Şimdi;Yarın;Gerek|{ვჭამე};{ვჭამ};{შევჭამ};{უნდა შევჭამო}|{ვნახე};{ვხედავ};{ვნახავ};{უნდა ვნახო}|{წავედი};{მივდივარ};{წავალ};{უნდა წავიდე}
+tablo: Süren geçmiş|Şimdi;Eskiden hep|{ვკითხულობ};{ვკითხულობდი}|{ვთამაშობ};{ვთამაშობდი}|{მიყვარს};{მიყვარდა}
+anlat: Zaman sözcüğü fiili ele verir: {გუშინ} (dün) bitmiş geçmişi, {ბავშვობაში} (çocuklukta) süren geçmişi, {ხვალ} (yarın) geleceği çağırır.
+yanlis: {ბავშვობაში ბევრი ვითამაშე ყოველდღე.}|{ბავშვობაში ყოველდღე ვთამაშობდი.}|Hep yapılan iş: süren geçmiş
+yanlis: {ხვალ წიგნს ვკითხულობდი.}|{ხვალ წიგნს წავიკითხავ.}|{ხვალ} geleceği ister.
+soz: აწმყო = şimdiki zaman
+soz: წარსული = geçmiş
+soz: მომავალი = gelecek
+soz: ბავშვობაში = çocuklukta
+soz: უკვე = çoktan, artık
+soz: ჯერ არა = henüz değil
+soz: ახლახან = az önce, yakınlarda
+orn: ახლახან ვჭამე და უკვე მშია! = Az önce yedim, şimdiden açım!
+orn: ბავშვობაში ზღვასთან ვცხოვრობდი. = Çocukluğumda deniz kıyısında yaşardım.
+orn: ხვალ ექიმთან უნდა წავიდე. = Yarın doktora gitmem gerek.
+orn: ეს ფილმი ჯერ არ მინახავს. = Bu filmi daha görmedim.
+kon: მასწავლებელი: გიორგი, თქვი წინადადება მომავალში. = Giorgi, gelecekte bir tümce söyle.
+kon: გიორგი: ხვალ საშინაო დავალებას გავაკეთებ. = Yarın ödevimi yapacağım.
+kon: მასწავლებელი: კარგი. ახლა წარსულში! = Güzel. Şimdi geçmişte!
+kon: გიორგი: გუშინ საშინაო დავალება არ გავაკეთე. = Dün ödevimi yapmadım.
+kon: მასწავლებელი: და აწმყოში? = Peki şimdiki zamanda?
+kon: გიორგი: ახლა ... ძალიან მრცხვენია. = Şimdi ... çok utanıyorum.
+soz: წინადადება = tümce, cümle
+soz: მრცხვენია = utanıyorum
+[dene]
+sec|Boşluğa ne gelir? {ბავშვობაში ბევრს ვ___.}|{თამაშობდი}|{ითამაშე};{ითამაშებ};{თამაშობ}|Hep yapılan: {ვთამაშობდი}
+sec|Giorgi dün ne yapmadı?|ödevini|temizliği;kahvaltıyı;alışverişi|{დავალება არ გავაკეთე}
+[test]
+esle|Zaman sözcüğünü fiille eşleştir.|{გუშინ}={წავედი};{ახლა}={მივდივარ};{ხვალ}={წავალ};{ბავშვობაში ხშირად}={დავდიოდი}||Aynı fiil, dört zaman
+sirala|“Yarın doktora gitmem gerek.”|{ხვალ ექიმთან უნდა წავიდე.}|{წავალ}|{უნდა} + {წავიდე}
+sec|{ახლახან} ne demektir?|az önce|hiçbir zaman;yarın;her gün|{ახლა} şimdi
+
+@ 2
+tablo: Bir ev, sekiz ek|Ek;Örnek;Türkçe|{-ის};{სახლის კარი};evin kapısı|{-ს};{სახლს ვხედავ};evi görüyorum|{-ით};{სახლით ვამაყობ};evle|{-ში};{სახლში};evde, eve|{-ზე};{სახლზე};evin üstünde|{-თან};{სახლთან};evin yanında|{-იდან};{სახლიდან};evden|{-ამდე};{სახლამდე};eve kadar
+anlat: Türkçedeki “-e” ve “-de” Gürcücede tek ektir: {სახლში ვარ} evdeyim, {სახლში მივდივარ} eve gidiyorum. Farkı fiil söyler.
+yanlis: {ბებიაში მივდივარ.}|{ბებიასთან მივდივარ.}|İnsana gidilir: {-სთან}
+yanlis: {სკოლაზე ვსწავლობ.}|{სკოლაში ვსწავლობ.}|İçinde: {-ში}
+soz: მიმართულება = yön
+soz: დაბოლოება = sözcük sonu, ek
+soz: ჭერი = tavan
+soz: იატაკი = yer, döşeme
+soz: სხვენი = çatı katı
+soz: სარდაფი = bodrum
+soz: მოპირდაპირე = karşıdaki
+orn: კატა სხვენიდან სარდაფამდე დარბის. = Kedi çatı katından bodruma kadar koşuyor.
+orn: ბურთი დივნის ქვეშაა. = Top kanepenin altında.
+orn: ბებიასთან ყოველთვის გემრიელი სუნია. = Ninemin evinde hep güzel bir koku olur.
+orn: მოპირდაპირე სახლში ახალი მეზობლები არიან. = Karşıdaki evde yeni komşular var.
+soz: დარბის = koşturuyor
+kon: მანანა: სად არის ჩემი კატა? = Kedim nerede?
+kon: ვანო: სკამზეა? = Sandalyenin üstünde mi?
+kon: მანანა: არა. = Hayır.
+kon: ვანო: სკამის ქვეშ? კარადაში? ფანჯარასთან? = Sandalyenin altında? Dolapta? Pencerenin yanında?
+kon: მანანა: არა, არა და არა! = Hayır, hayır ve hayır!
+kon: ვანო: ქალბატონო მანანა ... თქვენს თავზეა! = Manana Hanım ... Başınızın üstünde!
+kon: მანანა: ვაიმე! მეგონა, ქუდი მეხურა! = Aman! Şapka taktığımı sanıyordum!
+soz: მეგონა = sanıyordum
+soz: მეხურა = (başımda) takılıydı
+soz: ვაიმე! = aman!, eyvah!
+[dene]
+sec|Kedi neredeydi?|Mananaʼnın başında|dolapta;sandalyenin altında;bahçede|{თქვენს თავზეა!}
+sec|“Nineme gidiyorum.” hangisidir?|{ბებიასთან მივდივარ.}|{ბებიაში მივდივარ.};{ბებიაზე მივდივარ.};{ბებიით მივდივარ.}|İnsana: {-სთან}
+[test]
+esle|Eki anlamıyla eşleştir.|{სახლის}=evin;{სახლიდან}=evden;{სახლამდე}=eve kadar;{სახლთან}=evin yanında||Bir ev, dört ek
+sirala|“Kedi kanepenin altında uyuyor.”|{კატას დივნის ქვეშ სძინავს.}|{დივანი}|“-in altında”: {-ის ქვეშ}
+dinle|{ბურთი დივნის ქვეშაა.}|Top kanepenin altında.|Top kanepenin üstünde.;Kanepe topun yanında.;Top dolapta.|{ქვეშ} altında
+
+@ 3
+tablo: Sunumun iskeleti|Sıra;Kalıp|1;{დღეს მინდა გიამბოთ ...}|2;{პირველ რიგში ...}|3;{გარდა ამისა ...}|4;{მაგალითად ...}|5;{დასასრულ ...}|6;{მადლობა ყურადღებისთვის!}
+anlat: Sunumda bağlaçlar yol levhasıdır: Dinleyen nerede olduğunu bilir. Tümcelerini kısa tut, her adımda bir nefes ver.
+yanlis: {დღეს მინდა გიამბოთ ჩემი კატა.}|{დღეს მინდა ჩემს კატაზე გიამბოთ.}|“Hakkında”: {-ზე}
+soz: გიამბოთ = size anlatayım
+soz: პირველ რიგში = ilk olarak
+soz: გარდა ამისა = bundan başka
+soz: მაგალითად = örneğin
+soz: დასასრულ = son olarak
+soz: ყურადღება = dikkat
+soz: მოხსენება = sunum
+anlat: Örnek sunum: Saba, çoban köpeği Buriʼyi anlatıyor.
+oku: გამარჯობა! დღეს მინდა ჩემს ძაღლზე, ბურიზე გიამბოთ. = Merhaba! Bugün size köpeğim Buriʼyi anlatmak istiyorum.
+oku: პირველ რიგში, ბური ძალიან ჭკვიანია: ოცდაათ ცხვარს სახელით იცნობს! = İlk olarak, Buri çok akıllı: Otuz koyunu adıyla tanıyor!
+oku: გარდა ამისა, ის მამაცია. ერთხელ მგელი გააგდო. = Bundan başka, cesur. Bir keresinde bir kurdu kovdu.
+oku: თუმცა ერთი რამის ეშინია: მტვერსასრუტის. = Ama bir şeyden korkuyor: elektrik süpürgesinden.
+oku: დასასრულ, ერთი რჩევა: თუ ბურის ნახავთ, ყველი ჯიბეში არ დამალოთ! = Son olarak bir öğüt: Buriʼyi görürseniz peyniri cebinizde saklamayın!
+oku: მადლობა ყურადღებისთვის! = Dikkatiniz için teşekkürler!
+soz: ჭკვიანი = akıllı
+soz: მგელი = kurt|foto/1f43a
+soz: გააგდო = kovdu
+soz: მტვერსასრუტი = elektrik süpürgesi
+orn: მაგალითად, ჩემს კატას მუსიკა უყვარს. = Örneğin kedim müziği sever.
+orn: გისმენთ დიდი ყურადღებით. = Sizi büyük bir dikkatle dinliyoruz.
+[dene]
+sec|Buri neyden korkuyor?|elektrik süpürgesinden|kurttan;koyundan;sudan|{ერთი რამის ეშინია: მტვერსასრუტის}
+sec|Sunumun sonunda ne denir?|{მადლობა ყურადღებისთვის!}|{გამარჯობა!};{პირველ რიგში};{მაგალითად}|Dikkatiniz için teşekkürler
+[test]
+esle|Kalıbı görevine göre eşleştir.|{პირველ რიგში}=başlatır;{გარდა ამისა}=ekler;{მაგალითად}=örnek verir;{დასასრულ}=bitirir||Sunumun yol levhaları
+sirala|“Bugün size kedimi anlatmak istiyorum.”|{დღეს მინდა ჩემს კატაზე გიამბოთ.}|{ჩემი}|“Hakkında”: {-ზე}
+dinle|{გარდა ამისა, ის მამაცია.}|Bundan başka, o cesur.|Ama o cesur değil.;İlk olarak, o küçük.;Bu yüzden korkuyor.|{გარდა ამისა} bundan başka
+
+@ 4
+tablo: Beş soru, beş paragraf|Paragraf;Soru|1;{ვინ ვარ?}|2;{სად ვცხოვრობ?}|3;{რა მიყვარს?}|4;{რა მახსოვს?}|5;{რა მინდა?}
+anlat: Kendini tanıtırken tek tek liste yapma; ayrıntı ver. “Kitap severim” yerine {ბალიშის ქვეშ ყოველთვის წიგნი მაქვს} (yastığımın altında hep bir kitap olur) de.
+yanlis: {მე მაქვს თორმეტი წლის.}|{მე თორმეტი წლის ვარ.}|Yaş: {... წლის ვარ}
+oku: მე თამარი ვარ და თბილისში, ძველ უბანში ვცხოვრობ. = Ben Tamar, Tiflisʼte, eski bir mahallede yaşıyorum.
+oku: ჩემი ფანჯრიდან ერთი ხე და სამი აივანი ჩანს. = Penceremden bir ağaç ve üç balkon görünür.
+oku: დილით საცხობში ვმუშაობ, საღამოს კი ვსწავლობ. = Sabahları fırında çalışırım, akşamları ise ders çalışırım.
+oku: მიყვარს ახალი პურის სუნი და ძველი სიმღერები. = Taze ekmek kokusunu ve eski şarkıları severim.
+oku: ბავშვობიდან ერთი დღე მახსოვს: პირველად ვნახე ზღვა და ვიტირე. = Çocukluğumdan bir gün hatırlıyorum: Denizi ilk kez gördüm ve ağladım.
+oku: ერთ დღეს მინდა პატარა კაფე გავხსნა. სახელი უკვე ვიცი: „აივანი“. = Bir gün küçük bir kafe açmak istiyorum. Adını biliyorum bile: “Balkon”.
+soz: უბანი = mahalle
+soz: ჩანს = görünüyor
+soz: მახსოვს = hatırlıyorum
+soz: ბავშვობიდან = çocukluktan
+soz: გავხსნა = açayım
+soz: ვიტირე = ağladım
+soz: ოცნება = düş, hayal
+orn: ჩემი ოცნებაა, მთელი მსოფლიო ვნახო. = Düşüm bütün dünyayı görmek.
+orn: ბავშვობიდან ერთი სიმღერა მახსოვს. = Çocukluğumdan bir şarkı hatırlıyorum.
+soz: მსოფლიო = dünya (bütün ülkeler)
+[dene]
+sec|Tamar denizi görünce ne yaptı?|ağladı|güldü;yüzdü;kaçtı|{ვიტირე}
+sec|Kafesinin adı ne olacak?|Balkon|Ekmek;Deniz;Tiflis|{სახელი უკვე ვიცი: „აივანი“}
+[test]
+sirala|“Çocukluğumdan bir şarkı hatırlıyorum.”|{ბავშვობიდან ერთი სიმღერა მახსოვს.}|{სიმღერას}|{მახსოვს}: hatırlanan şey ek almaz.
+esle|Soruyu yanıtla eşleştir.|{ვინ ხარ?}={მე თამარი ვარ};{სად ცხოვრობ?}={ძველ უბანში};{რა გიყვარს?}={პურის სუნი};{რა გინდა?}={კაფე გავხსნა}||Beş sorudan dördü
+sec|“On iki yaşındayım.” hangisidir?|{თორმეტი წლის ვარ.}|{თორმეტი წელი მაქვს.};{თორმეტი წელი ვარ.};{თორმეტ წელზე ვარ.}|{წლის ვარ}
+
+@ 5
+tablo: Sözcüğe değil, anlama çevir|Gürcüce;Sözcüğü sözcüğüne;Asıl anlamı|{თვალი დაადო};göz koydu;gözüne kestirdi|{გული გამისკდა};yüreğim çatladı;ödüm koptu|{ხელი შემიშალა};bana el karıştırdı;bana engel oldu
+anlat: Çevirinin dört adımı: 1. Tümceyi bütün oku. 2. Fiili bul. 3. Anlamı kendi sözlerinle söyle. 4. Yüksek sesle oku: Bir Türk böyle der miydi?
+yanlis: {მე მაქვს ცივი.}|{მე მცივა.}|“Üşüyorum” tek fiildir.
+yanlis: {ავიღე შხაპი.}|{შხაპი მივიღე.}|Duş “kabul edilir”: {მივიღე}
+soz: მთარგმნელი = çevirmen
+soz: თარგმანი = çeviri
+soz: მნიშვნელობა = anlam
+soz: გამოთქმა = deyim; söyleyiş
+soz: შხაპი = duş|foto/1f6bf
+soz: მივიღე = aldım, kabul ettim
+soz: ლექსიკონი = sözlük
+orn: ამ სიტყვას ორი მნიშვნელობა აქვს. = Bu sözcüğün iki anlamı var.
+orn: კარგი თარგმანი თარგმანს არ ჰგავს. = İyi çeviri, çeviriye benzemez.
+orn: ლექსიკონი მეგობარია, მაგრამ არა უფროსი. = Sözlük arkadaştır ama patron değildir.
+orn: გული გამისკდა, როცა ტელეფონმა დარეკა! = Telefon çalınca ödüm koptu!
+soz: უფროსი = büyük; patron
+soz: ჰგავს = benziyor
+kon: ელიფი: „გული გამისკდა“. გული ... გასკდა?! ექიმი მოვიყვანოთ! = “Yüreğim çatladı.” Yürek ... çatladı mı?! Doktor getirelim!
+kon: ელენე: არა! ეს ნიშნავს: „შემეშინდა“. = Hayır! Bu “Korktum” demek.
+kon: ელიფი: აა! ჩვენ ვამბობთ: „ჭკუა გამომივიდა“. = Haa! Biz “aklım çıktı” deriz.
+kon: ელენე: ჭკუა გამოვიდა? და სად წავიდა? = Akıl çıktı mı? Peki nereye gitti?
+kon: ელიფი: არ ვიცი, ჯერ არ დაბრუნებულა! = Bilmiyorum, daha dönmedi!
+soz: შემეშინდა = korktum
+soz: ჭკუა = akıl
+soz: ნიშნავს = anlamına geliyor
+[dene]
+sec|{გული გამისკდა!} diyen ne yapmıştır?|korkmuştur|hastalanmıştır;sevinmiştir;âşık olmuştur|“Ödüm koptu”
+sec|“Duş aldım.” hangisidir?|{შხაპი მივიღე.}|{შხაპი ავიღე.};{შხაპი ვიყიდე.};{შხაპი ვჭამე.}|{მივიღე} kabul ettim
+[test]
+sirala|“Bu sözcüğün iki anlamı var.”|{ამ სიტყვას ორი მნიშვნელობა აქვს.}|{სიტყვა}|“Var”: sahibi {-ს} alır.
+esle|Deyimi anlamıyla eşleştir.|{გული გამისკდა}=ödüm koptu;{თვალი დაადო}=gözüne kestirdi;{შხაპი მივიღე}=duş aldım;{მცივა}=üşüyorum||Anlamı çevir!
+sec|{ეს რას ნიშნავს?} ne zaman sorulur?|bir sözcüğün anlamını bilmeyince|saati öğrenmek için;yol sorarken;hesap isterken|{ნიშნავს} anlamına geliyor
+
+@ 6
+tablo: Defterimin kapakları|A1ʼin başında;A2ʼnin sonunda|{გამარჯობა!};{როგორ მოგეწონა?}|{მე ვარ ...};{ბავშვობაში ვიყავი ...}|{მინდა წყალი};{შეიძლება წყალი მომიტანოთ?}|{კარგია};{ჩემი აზრით, ბრწყინვალეა}
+anlat: Geriye bakmak ilerlemeyi görünür kılar. Eski defterinin ilk sayfasını aç, oradaki üç tümceyi bugünkü bilginle yeniden yaz.
+yanlis: {მე ახლა უკეთესი ვლაპარაკობ.}|{მე ახლა უკეთ ვლაპარაკობ.}|Fiili anlatan: {უკეთ}; adı anlatan: {უკეთესი}
+soz: უკეთ = daha iyi (biçimde)
+soz: დღიური = günlük, anı defteri
+soz: გვერდი = sayfa; yan
+soz: წინსვლა = ilerleme
+soz: მიზანი = amaç, hedef
+soz: თანდათან = yavaş yavaş, giderek
+orn: თანდათან ყველაფერი გასაგები ხდება. = Yavaş yavaş her şey anlaşılır oluyor.
+orn: ჩემი მიზანია, ყოველდღე ერთი გვერდი წავიკითხო. = Hedefim her gün bir sayfa okumak.
+orn: შეცდომები კიბის საფეხურებია. = Hatalar merdivenin basamaklarıdır.
+orn: უკვე უკეთ ვლაპარაკობ, ვიდრე შარშან. = Geçen yıldan daha iyi konuşuyorum artık.
+soz: საფეხური = basamak
+soz: შარშან = geçen yıl
+soz: ვიდრე = -den (karşılaştırmada)
+oku: პირველი დღე, პირველი გვერდი: „მე ელიფი. მე კარგი.“ = Birinci gün, ilk sayfa: “Ben Elif. Ben iyi.”
+oku: დღეს ამ გვერდს ვუყურებ და ვიცინი. = Bugün bu sayfaya bakıp gülüyorum.
+oku: მაშინ ასოები პატარა ნახატებს ჰგავდნენ. = O zaman harfler küçük resimlere benziyordu.
+oku: ახლა ისინი ჩემთან ლაპარაკობენ. = Şimdi benimle konuşuyorlar.
+oku: ბევრი რამ ჯერ არ ვიცი, მაგრამ ერთი რამ ვიცი: = Henüz çok şey bilmiyorum ama bir şeyi biliyorum:
+oku: ახალი ენა ახალი ფანჯარაა, და მე ის გავაღე. = Yeni bir dil yeni bir penceredir ve ben onu açtım.
+soz: ასო = harf
+soz: გავაღე = açtım
+[dene]
+sec|Elif ilk sayfaya bakınca neden gülüyor?|Çok kısa ve hatalı olduğu için|Resim olduğu için;Fıkra yazdığı için;Boş olduğu için|{„მე ელიფი. მე კარგი.“}
+sec|Boşluğa ne gelir? {ის ___ მღერის, ვიდრე მე.}|{უკეთ}|{უკეთესი};{კარგი};{საუკეთესო}|Fiili anlatan: {უკეთ}
+[test]
+sirala|“Hatalar merdivenin basamaklarıdır.”|{შეცდომები კიბის საფეხურებია.}|{კიბე}|“Merdivenin”: {კიბის}
+esle|Yalın sözü gelişmiş biçimiyle eşleştir.|{მინდა წყალი}={შეიძლება წყალი?};{კარგია}={ბრწყინვალეა};{არა}={სამწუხაროდ, არა};{კი}={რა თქმა უნდა}||Defterin başı ve sonu
+dinle|{თანდათან ყველაფერი გასაგები ხდება.}|Yavaş yavaş her şey anlaşılır oluyor.|Hiçbir şey anlamıyorum.;Her şey hızla bitti.;Her gün anlatıyorum.|{თანდათან} yavaş yavaş
+
+@ 7|Konuşma|Veda çayı
+anlat: Kurs bitti! Elif, Elene, Luka ve öğretmenleri veda çayında. Herkes bir anı anlatıyor. Kimin anısı en komik?
+kon: მასწავლებელი: მოგონებების დროა! ვინ დაიწყებს? = Anı zamanı! Kim başlayacak?
+kon: ელენე: მახსოვს, ლუკამ „თაფლის“ ნაცვლად „ტაფა“ ითხოვა. = Lukaʼnın “bal” (tapli) yerine “tava” (tapa) istediğini hatırlıyorum.
+kon: ლუკა: და ტაფა მომიტანეს! ჩაისთვის! = Ve bana tava getirdiler! Çayım için!
+kon: ელიფი: მე ერთხელ ელენეს დავურეკე: „გამარჯობა, მე ავტობუსი ვარ!“ = Ben bir keresinde Eleneʼyi aradım: “Merhaba, ben otobüsüm!”
+kon: მასწავლებელი: რისი თქმა გინდოდა? = Ne demek istiyordun?
+kon: ელიფი: „ავტობუსში ვარ!“ = “Otobüsteyim!”
+kon: მასწავლებელი: და ელენემ რა გიპასუხა? = Peki Elene sana ne yanıt verdi?
+kon: ელენე: „სასიამოვნოა, მე ელენე ვარ!“ = “Memnun oldum, ben de Elene!”
+soz: მოგონება = anı
+soz: ნაცვლად = yerine
+soz: ტაფა = tava|foto/1f373
+soz: ითხოვა = istedi
+soz: დავურეკე = (onu) telefonla aradım
+soz: მომიტანეს = bana getirdiler
+soz: გემრიელად! = afiyet olsun!
+yanlis: {მე ავტობუსი ვარ.} (otobüsteyim)|{მე ავტობუსში ვარ.}|Bir ek, koca bir fark: {-ში}
+tablo: Anı anlatmak|İş;Kalıp|başla;{მახსოვს, ერთხელ ...}|zaman ver;{ეს ზაფხულში იყო}|düğüm;{უცებ ...}|bitir;{დღემდე მეცინება!}
+yanlis: {თაფლი ნაცვლად ტაფა}|{თაფლის ნაცვლად ტაფა}|“-in yerine”: {-ის ნაცვლად}
+soz: მეცინება = güleceğim geliyor
+orn: ჩაის ნაცვლად რძე დავლიე. = Çay yerine süt içtim.
+orn: ამ ამბავზე დღემდე მეცინება. = Bu olaya bugün bile güleceğim geliyor.
+anlat: Konuşma görevi: Bir dil öğrenirken yaptığın en komik hatayı anlat. {მახსოვს, ერთხელ ...} ile başla, {დღემდე მეცინება!} ile bitir.
+[dene]
+sec|Luka çayına ne istemişti?|bal|tava;süt;patates|{თაფლი} yerine {ტაფა} dedi.
+sec|Elif hangi eki unutmuştu?|{-ში}|{-ზე};{-დან};{-ით}|{ავტობუსი ვარ} otobüsüm; {ავტობუსში ვარ} otobüsteyim
+dinle|{ჩაის ნაცვლად რძე დავლიე.}|Çay yerine süt içtim.|Çayla süt içtim.;Çayı sevmem.;Sütlü çay istiyorum.|{ნაცვლად} yerine
+sirala|“Bir keresinde otobüste uyuyakaldım.”|{ერთხელ ავტობუსში ჩამეძინა.}|{ავტობუსი}|{ჩამეძინა} uyuyakaldım
+yaz|“Anı” sözcüğünü Gürcüce yaz.|{მოგონება}||{მო-გო-ნე-ბა}
+[test]
+sec|Anıya nasıl başlanır?|{მახსოვს, ერთხელ ...}|{მადლობა ყურადღებისთვის!};{რა ღირს?};{გემრიელად!}|Hatırlıyorum, bir keresinde ...
+esle|Benzer sözcükleri anlamıyla eşleştir.|{თაფლი}=bal;{ტაფა}=tava;{ტალახი}=çamur;{თაგვი}=fare||Benzer ses, ayrı anlam
+dinle|{მოგონებების დროა!}|Anı zamanı!|Anneler günü!;Zaman bitti!;Çay zamanı!|{მოგონება} anı
+sirala|“Bu olaya bugün bile güleceğim geliyor.”|{ამ ამბავზე მე დღემდე მეცინება.}|{ამბავი}|{ამბავზე} olaya
+yaz|“Tava” sözcüğünü Gürcüce yaz.|{ტაფა}||{ტა-ფა}
+sec|Boşluğa ne gelir? {ყავ___ ნაცვლად ჩაი მინდა.}|{ის}|{ა};{ას};{ით}|{-ის ნაცვლად}
+sec|{გინდოდა} hangi zamanda?|geçmiş|şimdi;gelecek;emir|{გინდა} istiyorsun
+sec|Dil öğrenirken hata yapınca en iyisi ne?|gülüp devam etmek|susmak;kitabı kapatmak;kızmak|Hatalar basamaktır!
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: A2ʼnin son atölyesi! Tabloyu oku; her satırdan bir tümce kur. Takıldığın satırın ünitesine dön.
+tablo: A2ʼde öğrendiklerim|Yapabiliyorum;Kalıp|geçmişi anlatmak;{წავედი, ვნახე}|çocukluğu anlatmak;{ვთამაშობდი}|plan yapmak;{წავალ, გავაკეთებ}|gerek, izin;{უნდა, შეიძლება}|koşul;{თუ ...}|karşılaştırma;{უფრო, ყველაზე}|aktarma;{თქვა, რომ / -ო}|görüş;{ვფიქრობ, რომ}
+anlat: Çeviri sınavı: “Çocukken köyde yaşardım; bir gün göle gittim ve dev bir kurbağa gördüm.” Hangi fiil süren, hangisi bitmiş? {ვცხოვრობდი} – {წავედი} – {ვნახე}.
+orn: ბავშვობაში სოფელში ვცხოვრობდი. = Çocukken köyde yaşardım.
+orn: ერთ დღეს ტბაზე წავედი და უზარმაზარი ბაყაყი ვნახე. = Bir gün göle gittim ve dev bir kurbağa gördüm.
+orn: თუ ყოველდღე ათ წუთს ივარჯიშებ, ერთ წელიწადში თავისუფლად ილაპარაკებ. = Her gün on dakika çalışırsan bir yılda rahatça konuşursun.
+soz: უზარმაზარი = dev, kocaman
+soz: თავისუფლად = rahatça, özgürce
+soz: ივარჯიშებ = alıştırma yapacaksın
+kultur: Gürcücede üç yazı vardır: Eski kiliselerin duvarlarındaki {ასომთავრული}, kitaplardaki {ნუსხური} ve bugün okuduğun {მხედრული}. Üçü birlikte 2016ʼda UNESCOʼnun Somut Olmayan Kültürel Miras listesine girdi. Sen artık bu mirasın bir okurusun!
+soz: მხედრული = Mhedruli (bugünkü Gürcü yazısı)
+oku: ლექსიკონი და ბავშვი = Sözlük ile çocuk
+oku: ძველ თაროზე ლექსიკონი ცხოვრობდა. ის ყველა სიტყვას იცნობდა. = Eski bir rafta bir sözlük yaşardı. Bütün sözcükleri tanırdı.
+oku: „მე ყველაფერი ვიცი“, – ამბობდა ის. = “Ben her şeyi bilirim,” derdi.
+oku: ერთ დღეს ბავშვმა გახსნა და სიტყვა „ზღვა“ იპოვა. = Bir gün bir çocuk onu açtı ve “deniz” sözcüğünü buldu.
+oku: „რა ფერია ზღვა? როგორი სუნი აქვს?“ – ჰკითხა. = “Deniz ne renk? Nasıl kokar?” diye sordu.
+oku: ლექსიკონი გაჩუმდა. მან ზღვა არასოდეს ნახა. = Sözlük sustu. O, denizi hiç görmemişti.
+oku: ზაფხულში ბავშვმა ლექსიკონი ჩანთაში ჩადო და ზღვაზე წაიღო. = Yazın çocuk sözlüğü çantasına koyup denize götürdü.
+oku: მას შემდეგ „ზღვის“ გვერდზე ცოტა ქვიშაა. = O günden beri “deniz” sayfasında biraz kum var.
+soz: თარო = raf
+soz: გაჩუმდა = sustu
+soz: ჩადო = içine koydu
+soz: წაიღო = götürdü
+soz: ქვიშა = kum
+soz: მას შემდეგ = o zamandan beri
+yanlis: {ბავშვი ლექსიკონი გახსნა.}|{ბავშვმა ლექსიკონი გახსნა.}|Bitmiş işte yapan {-მა} alır.
+anlat: Yazma görevi: Geleceğe mektup! Bir yıl sonraki kendine on tümcelik bir mektup yaz: bugün ne biliyorsun, ne istiyorsun, ona ne sormak istersin?
+[dene]
+sec|“Deniz” sayfasında ne var?|biraz kum|bir resim;su;bir balık|{ცოტა ქვიშაა}
+sec|Öykü bize ne anlatıyor?|Sözcük, yaşanınca tamamlanır.|Sözlük gereksizdir.;Deniz tehlikelidir.;Kitap denize götürülmez.|Sözlük denizi görünce öğrendi.
+sirala|“Çocukken köyde yaşardım.”|{ბავშვობაში მე სოფელში ვცხოვრობდი.}|{ვცხოვრობ}|Süren geçmiş: {-დი}
+yaz|“Sözlük” sözcüğünü Gürcüce yaz.|{ლექსიკონი}||{ლექ-სი-კო-ნი}
+dinle|{ერთ დღეს უზარმაზარი ბაყაყი ვნახე.}|Bir gün dev bir kurbağa gördüm.|Her gün kurbağa görürüm.;Bir gün kurbağa olacağım.;Kurbağa beni gördü.|{უზარმაზარი} dev
+[test]
+sec|Bugün okuduğun Gürcü yazısının adı ne?|{მხედრული}|{ნუსხური};{ასომთავრული};{ლათინური}|Üç yazıdan bugünkü
+sirala|“Dün eski bir sözlük buldum.”|{გუშინ ძველი ლექსიკონი ვიპოვე.}|{ვპოულობ}|Bitmiş geçmiş: {ვიპოვე}
+dinle|{თუ დრო მექნება, მოვალ.}|Vaktim olursa gelirim.|Vaktim yok, gelmem.;Geldim, vaktin var mı?;Vaktinde geldim.|{თუ ... მექნება}
+sec|Boşluğa ne gelir? {ბავშვ___ ლექსიკონი ჩანთაში ჩადო.}|{მა}|{ი};{ს};{ის}|Bitmiş işi yapan
+yaz|“Kum” sözcüğünü Gürcüce yaz.|{ქვიშა}||{ქვი-შა}
+sec|Hangisi doğru?|{დღეს უფრო ცივა, ვიდრე გუშინ.}|{დღეს ყველაზე ცივა, ვიდრე გუშინ.};{დღეს უფრო ცივა, თუ გუშინ.};{დღეს ცივი უფრო გუშინ.}|{უფრო ... ვიდრე}
+esle|İki yarıyı birleştir.|{თუ გცივა,}={ქურთუკი ჩაიცვი};{როცა პატარა ვიყავი,}={სოფელში ვცხოვრობდი};{ვფიქრობ, რომ}={ეს კარგი აზრია};{ხვალ}={მუზეუმში წავალ}||A2ʼnin dört tümcesi
+sec|Bundan sonra ne geliyor?|B1 düzeyi|A1 düzeyi;A2 düzeyi;C2 düzeyi|Sıradaki basamak!
+
+@@
+sec|Boşluğa ne gelir? {ბავშვობაში ხშირად ტბაზე ___.}|{დავდიოდი}|{წავალ};{მივდივარ};{წავიდე}|Hep yapılan iş
+dinle|{დღეს მინდა ჩემს ძაღლზე გიამბოთ.}|Bugün size köpeğimi anlatmak istiyorum.|Bugün köpeğimi gezdireceğim.;Köpeğim size gelmek istiyor.;Köpeğiniz çok güzel.|{-ზე გიამბოთ}
+sirala|“Çocuk sözlüğü çantasına koydu.”|{ბავშვმა ლექსიკონი ჩანთაში ჩადო.}|{ბავშვი}|Bitmiş işi yapan: {-მა}
+sec|{უკეთ} ile {უკეთესი} farkı ne?|biri fiili, öteki adı anlatır|ikisi aynı;biri geçmiş, öteki gelecek;biri çoğul|{უკეთ ვლაპარაკობ – უკეთესი წიგნი}
+yaz|“Harf” sözcüğünü Gürcüce yaz.|{ასო}||{ა-სო}

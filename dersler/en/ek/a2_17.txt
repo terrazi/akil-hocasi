@@ -1,0 +1,278 @@
+@ 1
+tablo: Who does what?|Person;Job|{an actor};{plays a role}|{a director};{directs the play}|{a musician};{plays the music}|{a dancer};{dances}|{the audience};{watches and claps}
+anlat: Rol için {play} kullanılır: {She plays the queen.} Kraliçeyi oynuyor. “Rolünü” demek istersen {the role of}: {He plays the role of the king.}
+yanlis: {She makes the queen.}|{She plays the queen.}|Rol: {play}
+yanlis: {The audience clap their hands to the end.}|{The audience claps at the end.}|Kısaca {clap}; sonunda: {at the end}
+soz: costume = kostüm
+soz: mask = maske
+soz: rehearsal = prova
+soz: orchestra = orkestra
+soz: musical = müzikal
+soz: puppet = kukla
+soz: backstage = kulis, sahne arkası
+soz: spotlight = sahne ışığı, spot
+orn: The rehearsal starts at two. = Prova ikide başlıyor.
+orn: My grandmother made my costume. = Kostümümü ninem yaptı.
+orn: There are no empty seats tonight. = Bu gece boş koltuk yok.
+orn: The puppets are older than me! = Kuklalar benden yaşlı!
+kon: Sofia: Leo, you play a tree. = Leo, sen bir ağacı oynuyorsun.
+kon: Leo: Does the tree speak? = Ağaç konuşuyor mu?
+kon: Sofia: No. It stands and says nothing. = Hayır. Duruyor ve hiçbir şey söylemiyor.
+kon: Leo: Can it move? = Hareket edebilir mi?
+kon: Sofia: Only when it's windy. = Yalnız rüzgâr esince.
+kon: Leo: Then I want a very windy play! = O zaman çok rüzgârlı bir oyun istiyorum!
+[dene]
+sec|“Kraliçeyi oynuyor.” hangisidir?|{She plays the queen.}|{She makes the queen.};{She does the queen.};{She is playing with the queen.}|Rol: {play}
+sec|Leo neden rüzgâr istiyor?|Hareket edebilmek için|Uçmak için;Konuşmak için;Kaçmak için|{Only when it's windy.}
+[test]
+esle|Kişiyi işiyle eşleştir.|{actor}={plays a role};{director}={directs};{musician}={plays music};{audience}={claps}||Sahnenin dört kişisi
+sirala|“Kostümümü ninem yaptı.”|{My grandmother made my costume.}|{did}|Dikmek, üretmek: {make}
+dinle|{There are no empty seats tonight.}|Bu gece boş koltuk yok.|Bu gece çok boş koltuk var.;Koltuklar çok rahat.;Bu gece oyun yok.|{empty} boş
+
+@ 2
+tablo: Agree or not?|How much?;Phrase|100%;{I totally agree!}|80%;{I think so too.}|50%;{I'm not sure.}|20%;{I see your point, but ...}|0%;{I don't agree.}
+anlat: Kısa yanıtta yardımcı fiil soruya uyar: {I can swim. – So can I.} {I was tired. – So was I.} {I didn't like it. – Neither did I.}
+yanlis: {I am agree.}|{I agree.}|{agree} zaten fiildir; {am} istemez.
+yanlis: {I loved it. – So do I.}|{I loved it. – So did I.}|Geçmişe geçmiş: {did}
+soz: totally = tümüyle
+soz: opinion = görüş
+soz: reason = neden
+soz: point = nokta; düşünce
+soz: probably = büyük olasılıkla
+soz: exactly = tam olarak; aynen
+soz: fair enough = hakkın var, tamam
+soz: so was I = ben de öyleydim
+orn: What's your opinion? = Senin görüşün ne?
+orn: I see your point, but it was too long. = Ne dediğini anlıyorum ama çok uzundu.
+orn: I was tired. – So was I. = Yorgundum. – Ben de.
+orn: I can't dance. – Neither can I. = Dans edemem. – Ben de.
+kon: Ravi: I think this play is too long. = Bence bu oyun çok uzun.
+kon: Priya: I don't agree. = Katılmıyorum.
+kon: Ravi: And too sad. = Çok da hüzünlü.
+kon: Priya: I don't agree with that either. = Buna da katılmıyorum.
+kon: Ravi: I think we need ice cream. = Bence dondurma gerek bize.
+kon: Priya: I totally agree! = Tümüyle katılıyorum!
+[dene]
+sec|{I can sing.} cümlesine “Ben de” nasıl dersin?|{So can I.}|{So do I.};{So am I.};{Neither can I.}|{can} – {So can I}
+sec|İkisi neyde anlaşıyor?|dondurmada|oyunun uzunluğunda;hüzünde;hiçbir şeyde|{I totally agree!}
+[test]
+esle|Cümleyi yanıtla eşleştir.|{I love tea.}={So do I.};{I was cold.}={So was I.};{I can cook.}={So can I.};{I don't ski.}={Neither do I.}||Yardımcı fiil uyar.
+sirala|“Senin görüşünü anlıyorum ama katılmıyorum.”|{I see your point, but I don't agree.}|{am}|{agree} fiildir.
+sec|Boşluğa ne gelir? {I didn't sleep. – Neither ___ I.}|{did}|{do};{was};{am}|Geçmişe geçmiş
+
+@ 3
+tablo: Was it good?|Good;Not so good|{brilliant};{boring}|{exciting};{slow}|{funny};{silly}|{moving};{confusing}
+anlat: Film {boring}, sen {bored}: {The film was boring, so I was bored.} {-ing} nesneyi, {-ed} duyguyu anlatır. {moving} burada “dokunaklı” demektir.
+yanlis: {I was boring at the cinema.}|{I was bored at the cinema.}|{I am boring} “sıkıcı biriyim” demektir!
+soz: brilliant = harika, parlak
+soz: moving = dokunaklı
+soz: confusing = kafa karıştırıcı
+soz: silly = saçma, aptalca
+soz: comedy = komedi
+soz: cartoon = çizgi film
+soz: horror film = korku filmi
+soz: detective story = polisiye öykü
+orn: The cartoon was silly but very funny. = Çizgi film saçmaydı ama çok komikti.
+orn: The end was confusing. = Sonu kafa karıştırıcıydı.
+orn: The book was much better than the film. = Kitap filmden çok daha iyiydi.
+orn: I always cry at moving films. = Dokunaklı filmlerde hep ağlarım.
+kon: Mia: How was the horror film? = Korku filmi nasıldı?
+kon: Leo: Funny! = Komikti!
+kon: Mia: Funny?! You were under the seat! = Komik mi?! Koltuğun altındaydın!
+kon: Leo: I was looking for my popcorn. = Patlamış mısırımı arıyordum.
+kon: Mia: For two hours? = İki saat boyunca mı?
+kon: Leo: It was a big popcorn! = Büyük boy mısırdı!
+kon: Mia: And why did you scream? = Peki neden çığlık attın?
+kon: Leo: I was calling the popcorn! = Mısırı çağırıyordum!
+soz: scream = çığlık atmak
+[dene]
+sec|Leo aslında ne yapıyordu?|korkudan saklanıyordu|mısır topluyordu;uyuyordu;film çekiyordu|{You were under the seat!}
+sec|“Canım sıkıldı.” hangisidir?|{I was bored.}|{I was boring.};{It was bored.};{I bored it.}|Duygu: {-ed}
+[test]
+esle|Türü tanımla eşleştir.|{comedy}=güldürür;{horror film}=korkutur;{detective story}=suçluyu aratır;{cartoon}=çizilerek yapılır||Film türleri
+sirala|“Kitap filmden çok daha iyiydi.”|{The book was much better than the film.}|{more}|{much better than}
+dinle|{The end was confusing.}|Sonu kafa karıştırıcıydı.|Sonu çok komikti.;Sonunu görmedim.;Sonunda uyudum.|{confusing} kafa karıştıran
+
+@ 4
+tablo: Review phrases|Part;Phrase|type;{It is a comedy.}|story;{The film is about ...}|people;{The main character is ...}|opinion;{The best part was ...}|advice;{I recommend it to ...}
+anlat: İkinci tanıtım: bu kez bir kukla oyunu. Yazar neyi övüyor, neyi eleştiriyor?
+oku: “The Little Cloud” is a puppet play for children and adults. = “Küçük Bulut” çocuklar ve yetişkinler için bir kukla oyunu.
+oku: It is about a cloud who is afraid of rain. = Yağmurdan korkan bir bulut hakkında.
+oku: He travels across the sky and looks for a friend. = Gökyüzünü baştan başa dolaşıp bir arkadaş arıyor.
+oku: In the end he finds a very dry village, and ... I'm not going to tell you! = Sonunda çok kurak bir köy buluyor ve ... size söylemeyeceğim!
+oku: The best part was the music: one flute and the sound of rain. = En iyi yanı müzikti: tek bir flüt ve yağmur sesi.
+oku: Unfortunately, the theatre was small and very hot. = Ne yazık ki tiyatro küçük ve çok sıcaktı.
+oku: I recommend it to everyone with an umbrella: in the last scene it really rains! = Şemsiyesi olan herkese öneririm: Son sahnede gerçekten yağmur yağıyor!
+soz: adult = yetişkin
+soz: across the sky = gökyüzünü boydan boya
+soz: dry = kuru, kurak
+soz: flute = flüt
+soz: unfortunately = ne yazık ki
+soz: recommend = önermek
+soz: main character = ana karakter
+yanlis: {a cloud which afraid of rain}|{a cloud who is afraid of rain}|{is} unutulmaz; masal kişisi olduğu için {who}
+yanlis: {I recommend you this film.}|{I recommend this film to you.}|{recommend} + şey + {to} + kişi
+orn: The main character is a very old tortoise. = Ana karakter çok yaşlı bir kaplumbağa.
+orn: I recommend this book to all cat lovers. = Bu kitabı bütün kedi severlere öneririm.
+soz: tortoise = kaplumbağa (kara)|foto/1f422
+[dene]
+sec|Yazar neyi eleştiriyor?|salonu|müziği;kuklaları;öyküyü|{small and very hot}
+sec|Neden şemsiye gerekir?|Son sahnede yağmur yağıyor.|Çatı yok.;Kuklalar şemsiyeli.;Dışarıda kar var.|{it really rains!}
+[test]
+sirala|“Film iki arkadaş hakkında.”|{The film is about two friends.}|{on}|Konusu: {about}
+sec|Bulut neyden korkuyor?|yağmurdan|güneşten;kuşlardan;köyden|{afraid of rain}
+dinle|{I recommend it to everyone.}|Onu herkese öneririm.|Onu kimse sevmedi.;Onu bir kez izledim.;Herkes onu biliyor.|{recommend} önermek
+
+@ 5
+tablo: At the box office|English;Türkçe|{Are there any tickets left?};Bilet kaldı mı?|{Which row?};Hangi sıra?|{Two seats together};Yan yana iki yer|{Is there a student discount?};Öğrenci indirimi var mı?|{When is the interval?};Ara ne zaman?
+anlat: İngilterede oyunun arasına {interval}, Amerikada {intermission} denir. Alt kat {stalls}, balkon {balcony}dir.
+yanlis: {The play starts in seven o'clock.}|{The play starts at seven o'clock.}|Saat: {at}
+yanlis: {There aren't tickets left any.}|{There aren't any tickets left.}|{any} addan önce, {left} sonda
+soz: box office = gişe
+soz: interval = ara, perde arası
+soz: discount = indirim
+soz: sold out = tümü satılmış
+soz: balcony = balkon
+soz: stalls = salonun alt katı
+soz: cloakroom = vestiyer
+soz: binoculars = dürbün
+orn: Tonight's show is sold out. = Bu geceki gösterinin biletleri tükendi.
+orn: Can we have two seats together, please? = Yan yana iki yer alabilir miyiz lütfen?
+orn: The interval is twenty minutes. = Ara yirmi dakika.
+orn: You can leave your coat in the cloakroom. = Paltonuzu vestiyere bırakabilirsiniz.
+kon: Mr Cole: Two tickets for “Hamlet”, please. = “Hamlet”e iki bilet lütfen.
+kon: Clerk: We only have the balcony left. = Yalnız balkon kaldı.
+kon: Mr Cole: Can we see well from there? = Oradan iyi görebilir miyiz?
+kon: Clerk: You can see the stage very well. The actors are very small. = Sahneyi çok iyi görürsünüz. Oyuncular çok küçüktür.
+kon: Mr Cole: Do you have binoculars? = Dürbününüz var mı?
+kon: Clerk: Yes, two pounds. = Evet, iki pound.
+kon: Mr Cole: And can we hear them? = Peki onları duyabilir miyiz?
+kon: Clerk: If the person next to you doesn't snore, yes! = Yanınızdaki horlamazsa evet!
+soz: snore = horlamak
+[dene]
+sec|Balkondaki sorun ne?|Oyuncular küçük görünüyor.|Sahne görünmüyor.;Yer yok.;Çok soğuk.|{The actors are very small.}
+sec|{sold out} ne demektir?|biletleri tükenmiş|indirimde;ertelenmiş;bedava|{sell – sold}
+[test]
+sirala|“Bu akşam için bilet kaldı mı?”|{Are there any tickets left for tonight?}|{some}|Soruda {any}
+esle|Soruyu yanıtla eşleştir.|{Which row?}={Row C.};{How much is it?}={Twelve pounds.};{When does it start?}={At eight.};{How many tickets?}={Two, please.}||Gişede dört soru
+dinle|{The interval is twenty minutes.}|Ara yirmi dakika.|Oyun yirmi dakika.;Yirminci sıra boş.;Ara yok.|{interval} ara
+
+@ 6
+tablo: Shakespeare's words today|Phrase;Meaning|{break the ice};buzları eritmek|{wild-goose chase};boş yere koşturma|{in a pickle};zor durumda|{heart of gold};altın gibi yürek
+anlat: Bu deyimlerin çoğu Shakespeareʼin oyunlarıyla yayıldı. {in a pickle} sözünü sözcük sözcük çevirsen “turşunun içinde” olur; anlamı “başı dertte”dir.
+yanlis: {He writed many plays.}|{He wrote many plays.}|{write – wrote}
+soz: playwright = oyun yazarı
+soz: tragedy = tragedya, trajedi
+soz: poet = şair
+soz: in a pickle = zor durumda
+soz: heart of gold = altın gibi yürek
+soz: wild-goose chase = boş yere koşturma
+soz: twin = ikiz
+orn: Shakespeare wrote more than thirty plays. = Shakespeare otuzdan çok oyun yazdı.
+orn: I lost my keys and my phone. I'm in a pickle! = Anahtarlarımı ve telefonumu kaybettim. Başım dertte!
+orn: Rita has a heart of gold. = Ritaʼnın altın gibi yüreği var.
+orn: In his time, boys played the women's roles. = Onun zamanında kadın rollerini oğlanlar oynardı.
+kon: Selin: Did Shakespeare have a cat? = Shakespeareʼin kedisi var mıydı?
+kon: Ella: Nobody knows. = Kimse bilmiyor.
+kon: Selin: Where was he born? = Nerede doğdu?
+kon: Ella: In Stratford-upon-Avon, in 1564. = Stratford-upon-Avonʼda, 1564ʼte.
+kon: Selin: And how did he spell his name? = Peki adını nasıl yazardı?
+kon: Ella: In many different ways! = Birçok değişik biçimde!
+kon: Selin: So Shakespeare made spelling mistakes too? = Yani Shakespeare de yazım hatası mı yapıyordu?
+kon: Ella: Yes! Don't tell our teacher. = Evet! Öğretmenimize söyleme.
+soz: spell = harflerini söylemek, yazmak
+soz: spelling mistake = yazım hatası
+kultur: William Shakespeare 1564ʼte Stratford-upon-Avonʼda doğdu, 1616ʼda orada öldü. Otuzdan çok oyun, 154 sone yazdı. Günümüze kalan altı imzasında adını her zaman aynı biçimde yazmamıştır: O zamanlar yazım kuralları bugünkü gibi sabit değildi.
+[dene]
+sec|{I'm in a pickle!} diyen kişi ne durumda?|başı dertte|acıkmış;turşu yapıyor;çok mutlu|Zor durumda
+sec|Shakespeare nerede doğdu?|Stratford-upon-Avon|Londra;Edinburgh;Oxford|1564
+[test]
+esle|Deyimi anlamıyla eşleştir.|{break the ice}=buzları eritmek;{in a pickle}=zor durumda;{heart of gold}=altın gibi yürek;{wild-goose chase}=boş yere koşturma||Sahneden dile
+sirala|“Shakespeare otuzdan çok oyun yazdı.”|{Shakespeare wrote more than thirty plays.}|{written}|Geçmiş: {wrote}
+sec|O dönemde kadın rollerini kim oynardı?|oğlanlar|kraliçe;kuklalar;yazarın kendisi|{boys played the women's roles}
+
+@ 7|Konuşma|At the rehearsal
+anlat: Mahalle küçük bir oyun hazırlıyor: “The Golden Fish”. Yönetmen Sofia. Prova nasıl gidiyor? Dinle, sonra siz oynayın.
+kon: Sofia: Places, everyone! We're starting! One, two, three! = Herkes yerine! Başlıyoruz! Bir, iki, üç!
+kon: Omar: I am a poor fisherman. I haven't got a fish or a friend. = Ben yoksul bir balıkçıyım. Ne balığım var ne arkadaşım.
+kon: Mia: I am the golden fish. Let me go and I'll give you three wishes! = Ben altın balığım. Beni bırak, sana üç dilek vereyim!
+kon: Omar: My first wish is ... er ... I forgot my line! = Birinci dileğim ... şey ... sözümü unuttum!
+kon: Sofia: “A new boat!” = “Yeni bir kayık!”
+kon: Omar: Yes! And my second wish is a better memory! = Evet! İkinci dileğim de daha iyi bir bellek!
+kon: Mia: That's not in the script! = Bu metinde yok!
+kon: Sofia: Leave it in. It's better! = Kalsın. Daha iyi!
+soz: script = oyun metni
+soz: line = replik; satır
+soz: wish = dilek
+soz: memory = bellek; anı
+soz: fisherman = balıkçı
+soz: let me go = beni bırak
+soz: golden = altın (renkli)
+tablo: The director says|English;Türkçe|{Places, everyone!};Herkes yerine!|{Louder, please!};Daha yüksek sesle!|{Slow down!};Yavaşla!|{From the top!};Baştan!|{Well done!};Aferin!
+yanlis: {Speak more loud, please!}|{Speak louder, please!}|{loud – louder}
+yanlis: {Let me to go!}|{Let me go!}|{let} + kişi + yalın fiil
+orn: Speak louder! The last row can't hear you. = Daha yüksek sesle konuş! Son sıra seni duyamıyor.
+orn: Let's do it again from the top. = Baştan bir daha yapalım.
+anlat: Konuşma görevi: Üç kişilik mini oyun: balıkçı, altın balık, yönetmen. Üç dilek uydurun. Yönetmen en az üç kez araya girsin!
+[dene]
+sec|Omar neyi unuttu?|sözünü|kostümünü;kayığını;provayı|{I forgot my line!}
+sec|Yönetmen yeni dileği neden bırakıyor?|Daha iyi buldu.|Metinde vardı.;Zaman yoktu.;Duymadı.|{It's better!}
+dinle|{Let's do it again from the top.}|Baştan bir daha yapalım.|Yukarı çıkalım.;Üstünü örtelim.;Bir daha yapmayalım.|{from the top} baştan
+sirala|“Beni bırak, sana üç dilek vereyim.”|{Let me go and I'll give you three wishes.}|{to}|{let me go}
+yaz|“Dilek” sözcüğünü İngilizce yaz.|{wish}||{w-i-s-h}
+[test]
+sec|Balık kaç dilek veriyor?|üç|bir;iki;yedi|{three wishes}
+esle|Yönetmenin sözünü eşleştir.|{Louder!}=daha yüksek sesle!;{Slow down!}=yavaşla!;{From the top!}=baştan!;{Well done!}=aferin!||Provada dört söz
+dinle|{The last row can't hear you.}|Son sıra seni duyamıyor.|Son sıra boş.;Son sırada otur.;Seni sıraya koydular.|{can't hear}
+sirala|“Yine repliğimi unuttum!”|{I forgot my line again!}|{forget}|{forget – forgot}
+yaz|“Maske” sözcüğünü İngilizce yaz.|{mask}||{m-a-s-k}
+sec|Boşluğa ne gelir? {Let me ___!}|{go}|{to go};{going};{went}|{let} + yalın fiil
+sec|{line} provada ne demektir?|replik|hat;kuyruk;kablo|Oyuncunun sözü
+sec|“Daha yüksek sesle konuş!” hangisidir?|{Speak louder!}|{Speak more loud!};{Speak loudest!};{Speak high!}|{loud – louder}
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özeti oku. Sonra son izlediğin filmi İngilizce bir dakikada anlat.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Rol;{She plays the queen.}|Ben de;{So do I. / Neither do I.}|Katılma;{I see your point, but ...}|Sıkıcı, sıkkın;{boring, bored}|Öneri;{I recommend it to ...}|Gişe;{Any tickets left?}
+anlat: Türkçe “oyun” sözcüğü İngilizcede ikiye ayrılır: sahnedeki {play}, sokaktaki ya da masadaki {game}. {We watched a play and then played a game.}
+yanlis: {We watched a game at the theatre.}|{We watched a play at the theatre.}|Sahnedeki oyun: {play}
+orn: A good actor is first a good listener. = İyi bir oyuncu önce iyi bir dinleyicidir.
+orn: After the play, everybody clapped for five minutes. = Oyundan sonra herkes beş dakika alkışladı.
+orn: Grandpa always cries at the cinema. = Dedem sinemada hep ağlar.
+soz: listener = dinleyici
+kultur: Londrada Agatha Christieʼnin “The Mousetrap” (Fare Kapanı) adlı oyunu 1952ʼden beri sahnededir (salgında bir süre ara verildi). Dünyanın en uzun süre oynanan oyunudur. Oyunun sonunda seyirciden bir ricada bulunulur: Katilin kim olduğunu kimseye söylemeyin!
+oku: The prompter = Suflör
+oku: In an old theatre there was a prompter. Nobody ever saw him. = Eski bir tiyatroda bir suflör vardı. Onu kimse görmezdi.
+oku: When an actor forgot a line, he quietly said it from his little box. = Bir oyuncu repliğini unutunca o, küçük kutusundan sessizce söylerdi.
+oku: After thirty years he knew every role in every play. = Otuz yıl sonra her oyundaki her rolü biliyordu.
+oku: One evening the main actor was ill. = Bir akşam başrol oyuncusu hastaydı.
+oku: “Who knows this role?” shouted the director. = Yönetmen “Bu rolü kim biliyor?” diye bağırdı.
+oku: The prompter walked onto the stage and played it brilliantly. = Suflör sahneye çıktı ve harika oynadı.
+oku: There was only one problem: he whispered the whole play! = Yalnız bir sorun vardı: Bütün oyunu fısıldadı!
+soz: prompter = suflör
+soz: quietly = sessizce
+soz: whisper = fısıldamak
+soz: whole = bütün
+soz: brilliantly = harika biçimde
+anlat: Yazma görevi: Tiyatroda kimsenin görmediği birinin (ışıkçı, terzi, temizlikçi ...) altı cümlelik öyküsünü yaz. Bir gün sahneye çıksın!
+[dene]
+sec|Suflörün oyunundaki sorun neydi?|Fısıldadı.|Unuttu.;Düştü.;Uyudu.|{he whispered the whole play!}
+sec|Tiyatroda ne izleriz?|{a play}|{a game};{a toy};{a match}|Sahnedeki oyun
+sirala|“Oyundan sonra herkes alkışladı.”|{Everybody clapped after the play.}|{game}|{play} sahne oyunu
+yaz|“Bilet” sözcüğünü İngilizce yaz.|{ticket}||{t-i-c-k-e-t}
+dinle|{Break a leg!}|Başarılar! (sahnede)|Bacağın kırıldı mı?;Dikkat et!;Çabuk koş!|Oyunculara böyle şans dilenir.
+[test]
+sec|Suflör rolü nereden biliyordu?|Yıllarca metni izlemişti.|Dün ezberledi.;Kendi yazdı.;Bilmiyordu.|{After thirty years he knew every role}
+sirala|“Bence kitap daha iyi.”|{In my opinion, the book is better.}|{best}|{in my opinion} bence
+dinle|{What did you think of the play?}|Oyunu nasıl buldun?|Oyun ne zaman?;Oyun nerede?;Oyunu kim yazdı?|{think of} hakkında düşünmek
+sec|Boşluğa ne gelir? {The film was boring, so I was ___.}|{bored}|{boring};{bore};{bores}|Duygu: {-ed}
+yaz|“Oyuncu” sözcüğünü İngilizce yaz.|{actor}||{a-c-t-o-r}
+sec|“The Mousetrap”in seyircisinden ne istenir?|Sonunu söylememesi|Alkışlamaması;Fare getirmesi;Erken gelmesi|Sır saklanır!
+esle|İki yarıyı birleştir.|{I love the theatre.}={So do I.};{I don't like opera.}={Neither do I.};{It was too long.}={I agree.};{Shall we go tomorrow?}={I'd love to!}||Uygun yanıtı bul.
+sec|{I agree} neden {am} almaz?|{agree} zaten fiildir|geçmiş olduğu için;soru olduğu için;çoğul olduğu için|{I agree.}
+
+@@
+sec|Boşluğa ne gelir? {I can swim. – So ___ I.}|{can}|{do};{am};{did}|Yardımcı fiil uyar.
+dinle|{Tonight's show is sold out.}|Bu geceki biletler tükendi.|Bu gece gösteri yok.;Bu gece bilet ucuz.;Gösteri dışarıda.|{sold out}
+sirala|“Oyun saat sekizde başlıyor.”|{The play starts at eight o'clock.}|{in}|Saat: {at}
+sec|{rehearsal} ne demektir?|prova|ara;perde;alkış|Oyundan önce yapılır.
+yaz|“Sahne” (oyuncuların çıktığı yer) sözcüğünü İngilizce yaz.|{stage}||{s-t-a-g-e}

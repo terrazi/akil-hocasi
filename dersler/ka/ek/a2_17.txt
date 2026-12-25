@@ -1,0 +1,274 @@
+@ 1
+tablo: Sahnede kim ne yapar?|Kişi;İş|{მსახიობი};{როლს თამაშობს}|{რეჟისორი};{სპექტაკლს დგამს}|{მუსიკოსი};{მუსიკას უკრავს}|{მაყურებელი};{უყურებს და ტაშს უკრავს}|{მხატვარი};{დეკორაციას ხატავს}
+anlat: Rol oynarken kimi oynadığın “-in rolü” ile söylenir: {მეფის როლს თამაშობს} kral rolünü oynuyor.
+yanlis: {ის მეფე როლს თამაშობს.}|{ის მეფის როლს თამაშობს.}|“Kralın rolü”: {-ის}
+yanlis: {მაყურებელი ტაში უკრავს.}|{მაყურებელი ტაშს უკრავს.}|“Alkış tutmak”: {ტაშს}
+soz: დეკორაცია = dekor
+soz: კოსტიუმი = kostüm
+soz: ნიღაბი = maske
+soz: რეპეტიცია = prova
+soz: ოპერა = opera
+soz: ბალეტი = bale
+soz: დარბაზი = salon
+soz: თოჯინების თეატრი = kukla tiyatrosu
+orn: ნინო დედოფლის როლს თამაშობს. = Nino kraliçe rolünü oynuyor.
+orn: რეპეტიცია ორ საათზე დაიწყება. = Prova saat ikide başlayacak.
+orn: დარბაზში თავისუფალი ადგილი აღარ არის. = Salonda boş yer kalmadı.
+orn: კოსტიუმი ბებიამ შემიკერა. = Kostümümü ninem dikti.
+soz: შემიკერა = bana dikti
+kon: მასწავლებელი: ლუკა, შენ ხის როლს თამაშობ. = Luka, sen ağaç rolünü oynuyorsun.
+kon: ლუკა: ხე ლაპარაკობს? = Ağaç konuşuyor mu?
+kon: მასწავლებელი: არა. ჩუმად დგას. = Hayır. Sessizce duruyor.
+kon: ლუკა: მოძრაობს? = Hareket ediyor mu?
+kon: მასწავლებელი: მხოლოდ მაშინ, როცა ქარია. = Yalnız rüzgâr varsa.
+kon: ლუკა: მაშინ დიდი ქარი მინდა! = O zaman çok rüzgâr istiyorum!
+[dene]
+sec|“Kral rolünü oynuyor.” hangisidir?|{მეფის როლს თამაშობს.}|{მეფე როლს თამაშობს.};{მეფის როლი თამაშობს.};{მეფეს როლი თამაშობს.}|“-in rolünü”: {-ის როლს}
+sec|Luka neden çok rüzgâr istiyor?|Hareket etmek için|Üşümek için;Konuşmak için;Uçmak için|{მხოლოდ მაშინ, როცა ქარია.}
+[test]
+esle|Kişiyi işiyle eşleştir.|{მსახიობი}={თამაშობს};{მუსიკოსი}={უკრავს};{მხატვარი}={ხატავს};{მაყურებელი}={უყურებს}||Sahnenin dört kişisi
+sirala|“Prova saat ikide başlayacak.”|{რეპეტიცია ორ საათზე დაიწყება.}|{დაიწყო}|Gelecek: {დაიწყება}
+dinle|{დარბაზში თავისუფალი ადგილი არ არის.}|Salonda boş yer yok.|Salon çok büyük.;Salon kapalı.;Salonda kimse yok.|{თავისუფალი} boş
+
+@ 2
+tablo: Katılmak, katılmamak|Derece;Söz|tam katılıyorum;{სრულიად გეთანხმები!}|katılıyorum;{მართალი ხარ.}|kısmen;{ნაწილობრივ გეთანხმები.}|emin değilim;{არ ვარ დარწმუნებული.}|katılmıyorum;{სხვანაირად ვფიქრობ.}
+anlat: Kibarca karşı çıkarken önce karşındakinin haklı yanını söyle: {მართალი ხარ, მაგრამ ...} Haklısın ama ...
+yanlis: {ვფიქრობ ეს წიგნი კარგია.}|{ვფიქრობ, რომ ეს წიგნი კარგია.}|{ვფიქრობ, რომ}: virgül ve {რომ}
+yanlis: {მე არ მომწონს. – მეც!}|{მე არ მომწონს. – არც მე!}|Olumsuza {არც მე}
+soz: სრულიად = tümüyle
+soz: ნაწილობრივ = kısmen
+soz: დარწმუნებული = emin
+soz: სხვანაირად = başka türlü
+soz: აზრი = düşünce, görüş
+soz: მიზეზი = neden
+soz: მართალი ხარ = haklısın
+soz: შეიძლება = olabilir
+orn: შენი აზრი რა არის? = Senin görüşün ne?
+orn: მართალი ხარ, მაგრამ დასასრული სუსტია. = Haklısın ama sonu zayıf.
+orn: დარწმუნებული ვარ, რომ მოგეწონება. = Beğeneceğinden eminim.
+orn: ყველას თავისი აზრი აქვს. = Herkesin kendi görüşü var.
+soz: მოგეწონება = hoşuna gidecek
+kon: დავითი: ვფიქრობ, რომ ეს პიესა ძალიან გრძელია. = Bence bu oyun çok uzun.
+kon: თამარი: არ გეთანხმები. = Katılmıyorum.
+kon: დავითი: და ძალიან სევდიანი. = Ve çok hüzünlü.
+kon: თამარი: არც აქ გეთანხმები. = Buna da katılmıyorum.
+kon: დავითი: ვფიქრობ, რომ ნაყინი უნდა ვიყიდოთ. = Bence dondurma almalıyız.
+kon: თამარი: სრულიად გეთანხმები! = Tümüyle katılıyorum!
+soz: პიესა = tiyatro oyunu (metin)
+[dene]
+sec|{მე არ მიყვარს ხმაური.} cümlesine “Ben de” nasıl dersin?|{არც მე!}|{მეც!};{შენც!};{მე კი!}|Olumsuz: {არც მე}
+sec|İkisi neyde anlaşıyor?|dondurmada|oyunun uzunluğunda;hüzünde;hiçbir şeyde|{სრულიად გეთანხმები!}
+[test]
+sirala|“Herkesin kendi görüşü var.”|{ყველას თავისი აზრი აქვს.}|{ყველა}|“Var” için {-ს}: {ყველას}
+esle|Sözü derecesiyle eşleştir.|{სრულიად გეთანხმები}=tümüyle evet;{ნაწილობრივ}=kısmen;{არ ვარ დარწმუნებული}=emin değilim;{არ გეთანხმები}=hayır||Görüşün dereceleri
+dinle|{მართალი ხარ.}|Haklısın.|Sağdasın.;Emin misin?;Yanılıyorsun.|{მართალი} doğru, haklı
+
+@ 3
+tablo: Nasıl buldun?|Övgü;Eleştiri|{ბრწყინვალე};{მოსაწყენი}|{სასაცილო};{უხერხული}|{საინტერესო};{გაუგებარი}|{ამაღელვებელი};{ძალიან გრძელი}
+anlat: {მოსაწყენი} (sıkıcı) film, {მოწყენილი} (canı sıkkın) kişi için kullanılır: {ფილმი მოსაწყენია, მე მოწყენილი ვარ.}
+yanlis: {მე მოსაწყენი ვარ.} (canım sıkkın)|{მე მოწყენილი ვარ.}|{მოსაწყენი} “sıkıcı” demektir!
+soz: სასაცილო = gülünç, komik
+soz: გაუგებარი = anlaşılmaz
+soz: ამაღელვებელი = heyecan verici
+soz: ამბავი = öykü, olay
+soz: საშინელება = korku (filmi); korkunç şey
+soz: მულტფილმი = çizgi film
+soz: დეტექტივი = polisiye; dedektif
+orn: ეს მულტფილმი ძალიან სასაცილოა. = Bu çizgi film çok komik.
+orn: დასასრული გაუგებარი იყო. = Sonu anlaşılmazdı.
+orn: დეტექტივებს ყოველთვის ბოლომდე ვუყურებ. = Polisiyeleri hep sonuna kadar izlerim.
+orn: წიგნი ფილმზე ბევრად საინტერესო იყო. = Kitap filmden çok daha ilginçti.
+kon: ნინო: როგორ მოგეწონა საშინელება? = Korku filmini nasıl buldun?
+kon: საბა: სასაცილო იყო! = Komikti!
+kon: ნინო: სასაცილო?! შენ სკამის ქვეშ იჯექი! = Komik mi?! Sen sandalyenin altında oturuyordun!
+kon: საბა: პოპკორნს ვეძებდი. = Patlamış mısır arıyordum.
+kon: ნინო: ორი საათი? = İki saat mi?
+kon: საბა: ბევრი პოპკორნი იყო! = Çok patlamış mısır vardı!
+kon: ნინო: და რატომ ყვიროდი? = Peki neden bağırıyordun?
+kon: საბა: პოპკორნს ვეძახდი! = Patlamış mısırı çağırıyordum!
+soz: ვეძახდი = çağırıyordum
+[dene]
+sec|Saba aslında ne yapıyordu?|korkudan saklanıyordu|mısır topluyordu;uyuyordu;filmi çekiyordu|{სკამის ქვეშ იჯექი!}
+sec|“Canım sıkkın.” hangisidir?|{მოწყენილი ვარ.}|{მოსაწყენი ვარ.};{მოწყენა ვარ.};{მოიწყინა ვარ.}|{მოწყენილი} kişi için
+[test]
+esle|Türü tanımla eşleştir.|{კომედია}=güldürür;{საშინელება}=korkutur;{დეტექტივი}=suçluyu aratır;{მულტფილმი}=çizilerek yapılır||Film türleri
+sirala|“Bu çizgi film çok komik.”|{ეს მულტფილმი ძალიან სასაცილოა.}|{მოსაწყენია}|{სასაცილო} komik
+sec|{გაუგებარი} ne demektir?|anlaşılmaz|ilginç;uzun;gülünç|{მესმის} anlıyorum
+
+@ 4
+tablo: Tanıtım yazısı kalıpları|Bölüm;Kalıp|tür;{ეს არის კომედია ...}|konu;{ფილმი მოგვითხრობს ...}|kahraman;{მთავარი გმირი ...}|görüş;{ყველაზე მეტად მომეწონა ...}|öneri;{გირჩევთ, თუ ...}
+anlat: İkinci tanıtım: bu kez bir kukla oyunu. Yazar neyi övüyor, neyi eleştiriyor?
+oku: „პატარა ღრუბელი“ თოჯინების სპექტაკლია ბავშვებისა და დიდებისთვის. = “Küçük Bulut” çocuklar ve büyükler için bir kukla oyunu.
+oku: სპექტაკლი მოგვითხრობს ღრუბელზე, რომელსაც წვიმის ეშინია. = Oyun, yağmurdan korkan bir bulutu anlatıyor.
+oku: ის მთელ ცაზე დადის და მეგობარს ეძებს. = Bütün gökyüzünü dolaşıp bir arkadaş arıyor.
+oku: ბოლოს მშრალ სოფელს ხედავს და ... აღარ გეტყვით! = Sonunda kurak bir köy görüyor ve ... artık söylemeyeceğim!
+oku: ყველაზე მეტად მუსიკა მომეწონა: ერთი ფლეიტა და წვიმის ხმა. = En çok müziği beğendim: tek bir flüt ve yağmur sesi.
+oku: სამწუხაროდ, დარბაზი პატარა და ცხელი იყო. = Ne yazık ki salon küçük ve sıcaktı.
+oku: გირჩევთ, თუ ქოლგა გაქვთ: ბოლო სცენაზე ნამდვილად წვიმს! = Şemsiyeniz varsa öneririm: Son sahnede gerçekten yağmur yağıyor!
+soz: მოგვითხრობს = bize anlatıyor
+soz: მშრალი = kuru, kurak
+soz: ფლეიტა = flüt
+soz: გეტყვით = size söyleyeceğim
+soz: ყველაზე მეტად = en çok
+soz: ცხელი = sıcak
+yanlis: {ღრუბელი, რომელსაც წვიმა ეშინია}|{ღრუბელი, რომელსაც წვიმის ეშინია}|Korkulan şey “-in” biçimindedir.
+orn: ყველაზე მეტად დეკორაცია მომეწონა. = En çok dekoru beğendim.
+orn: ფილმი მოგვითხრობს ორ მეგობარზე. = Film iki arkadaşı anlatıyor.
+[dene]
+sec|Yazar neyi eleştiriyor?|salonu|müziği;kuklaları;öyküyü|{დარბაზი პატარა და ცხელი იყო}
+sec|Neden şemsiye gerekebilir?|Son sahnede yağmur yağıyor.|Salonun çatısı yok.;Kuklalar şemsiyeli.;Dışarıda kar var.|{ბოლო სცენაზე ნამდვილად წვიმს!}
+[test]
+sirala|“En çok müziği beğendim.”|{ყველაზე მეტად მუსიკა მომეწონა.}|{მუსიკას}|Beğenilen şey ek almaz.
+sec|Bulut neyden korkuyor?|yağmurdan|güneşten;kuşlardan;köyden|{წვიმის ეშინია}
+dinle|{ფილმი ორ მეგობარზე მოგვითხრობს.}|Film iki arkadaşı anlatıyor.|Filmi iki arkadaş çekti.;İki arkadaş film izliyor.;Filmde iki sahne var.|{მოგვითხრობს} anlatıyor
+
+@ 5
+tablo: Gişede|Türkçe;Gürcüce|Bilet kaldı mı?;{ბილეთები დარჩა?}|Hangi sıra?;{რომელი რიგი?}|Yan yana iki yer;{ორი ადგილი გვერდიგვერდ}|Öğrenci indirimi var mı?;{მოსწავლეებისთვის ფასდაკლება არის?}|Ara ne zaman?;{ანტრაქტი როდის არის?}
+anlat: “-den -e kadar” kalıbı: {შვიდიდან ათამდე} yediden ona kadar; {დილიდან საღამომდე} sabahtan akşama kadar.
+yanlis: {სპექტაკლი შვიდი საათი იწყება.}|{სპექტაკლი შვიდ საათზე იწყება.}|Saat: {-ზე}
+soz: ანტრაქტი = ara (oyunda), antrakt
+soz: გვერდიგვერდ = yan yana
+soz: დარჩა = kaldı
+soz: გაიყიდა = satıldı
+soz: დღევანდელი = bugünkü
+soz: აივანი = balkon
+soz: გარდერობი = vestiyer, gardırop
+orn: დღევანდელი ბილეთები უკვე გაიყიდა. = Bugünkü biletler satıldı bile.
+orn: ორი ადგილი გვინდა, გვერდიგვერდ. = İki yer istiyoruz, yan yana.
+orn: ანტრაქტი ოცი წუთია. = Ara yirmi dakika.
+orn: პალტო გარდერობში დატოვეთ. = Paltonuzu vestiyere bırakın.
+kon: გურამი: ორი ბილეთი „ჰამლეტზე“, თუ შეიძლება. = “Hamlet”e iki bilet lütfen.
+kon: მოლარე: მხოლოდ აივანზე დარჩა. = Yalnız balkonda kaldı.
+kon: გურამი: იქიდან კარგად ჩანს? = Oradan iyi görünüyor mu?
+kon: მოლარე: სცენა კარგად ჩანს. მსახიობები კი პატარები არიან. = Sahne iyi görünüyor. Oyuncular ise küçücük.
+kon: გურამი: და ბინოკლი? = Ya dürbün?
+kon: მოლარე: ბინოკლი ხუთი ლარი ღირს. = Dürbün beş lari.
+kon: გურამი: ხმა ისმის? = Ses duyuluyor mu?
+kon: მოლარე: თუ მეზობელი არ ხვრინავს, ისმის! = Yanınızdaki horlamazsa duyulur!
+soz: ბინოკლი = dürbün
+soz: ისმის = duyuluyor
+soz: ხვრინავს = horluyor
+[dene]
+sec|Balkondaki sorun ne?|Oyuncular küçük görünüyor.|Sahne görünmüyor.;Yer yok.;Çok soğuk.|{მსახიობები კი პატარები არიან}
+sec|“Yan yana” hangisidir?|{გვერდიგვერდ}|{გვერდით};{ერთად};{ზემოდან}|{გვერდი} yan
+[test]
+sirala|“Bugünkü biletler satıldı bile.”|{დღევანდელი ბილეთები უკვე გაიყიდა.}|{ვიყიდე}|{გაიყიდა} satıldı
+esle|Soruyu yanıtla eşleştir.|{რომელი რიგი?}={მეხუთე};{რა ღირს?}={ათი ლარი};{როდის იწყება?}={რვა საათზე};{რამდენი ბილეთი?}={ორი}||Gişede dört soru
+dinle|{ანტრაქტი ოცი წუთია.}|Ara yirmi dakika.|Oyun yirmide başlıyor.;Yirminci sıra boş.;Ara yok.|{ანტრაქტი} ara
+
+@ 6
+tablo: Tiflisʼte sanat durakları|Yer;Ne var?|{ოპერის თეატრი};{ოპერა და ბალეტი}|{მარჯანიშვილის თეატრი};{დრამა}|{გაბრიაძის თეატრი};{თოჯინები და კოშკი}|{კონსერვატორია};{კლასიკური მუსიკა}
+anlat: {-ის სახელობის} “... adına” demektir: {რუსთაველის სახელობის თეატრი} Rustaveli adına tiyatro. Okul, sokak ve kütüphane adlarında da görürsün.
+yanlis: {თეატრი რუსთაველი}|{რუსთაველის თეატრი}|“Rustaveliʼnin tiyatrosu”: {-ის} önde
+soz: დრამა = dram
+soz: ანგელოზი = melek
+soz: კოშკი = kule
+soz: ტრადიცია = gelenek
+soz: კლასიკური = klasik
+orn: გაბრიაძის თეატრთან დახრილი კოშკი დგას. = Gabriadze Tiyatrosuʼnun yanında eğik bir kule durur.
+orn: ყოველ საათში კოშკიდან ანგელოზი გამოდის და ზარს რეკავს. = Her saat başı kuleden bir melek çıkıp çanı çalar.
+orn: ბალეტი ოპერის თეატრშია. = Bale, opera tiyatrosunda.
+orn: ქართული ცეკვა ძალიან სწრაფია! = Gürcü dansı çok hızlıdır!
+soz: დახრილი = eğik
+soz: ზარს რეკავს = çan çalıyor
+kon: ელიფი: ეს კოშკი რატომ არის დახრილი? = Bu kule neden eğik?
+kon: ელენე: თოჯინების ოსტატმა ააშენა. = Onu bir kukla ustası yaptı.
+kon: ელიფი: და არ დაეცემა? = Düşmez mi?
+kon: ელენე: არა. უბრალოდ ცნობისმოყვარეა და ქუჩას უყურებს! = Hayır. Yalnızca meraklı, sokağa bakıyor!
+kon: ელიფი: აი, ანგელოზი გამოვიდა! = İşte, melek çıktı!
+kon: ელენე: თორმეტი საათია. ახლა პატარა თეატრი დაიწყება. = Saat on iki. Şimdi küçük tiyatro başlayacak.
+soz: ოსტატი = usta
+soz: დაეცემა = düşecek
+kultur: Eski Tiflisʼteki eğik saat kulesini kukla ustası Rezo Gabriadze yaptı ve 2010ʼda tamamladı. Kulenin üstünde her gün, küçük kuklalarla doğumdan ölüme bir yaşam öyküsü canlanır. Yanındaki tiyatro, dünyanın dört yanında kukla oyunları sergilemiştir.
+[dene]
+sec|Kulenin meleği ne yapar?|çanı çalar|dans eder;şarkı söyler;kapıyı açar|{ზარს რეკავს}
+sec|Eleneʼye göre kule neden eğik?|meraklı olduğu için|deprem yüzünden;eski olduğu için;yanlış yapıldığı için|{ცნობისმოყვარეა და ქუჩას უყურებს!}
+[test]
+esle|Yeri sanatla eşleştir.|{ოპერის თეატრი}={ბალეტი};{გაბრიაძის თეატრი}={თოჯინები};{კონსერვატორია}={კლასიკური მუსიკა};{კინოთეატრი}={ფილმი}||Tiflisʼte bir akşam
+sirala|“Kulenin üstünde bir melek duruyor.”|{კოშკზე ერთი ანგელოზი დგას.}|{კოშკში}|Üstünde: {-ზე}
+dinle|{ქართული ცეკვა ძალიან სწრაფია!}|Gürcü dansı çok hızlıdır!|Gürcü dansı çok zordur!;Gürcü şarkısı çok uzun!;Dans çok yavaştı!|{სწრაფი} hızlı
+
+@ 7|Konuşma|Provada
+anlat: Sınıf küçük bir oyun hazırlıyor: “Altın Balık”. Yönetmen Nino. Prova nasıl gidiyor? Dinle, sonra siz oynayın.
+kon: ნინო: ყველა ადგილზე! ვიწყებთ! ერთი, ორი, სამი! = Herkes yerine! Başlıyoruz! Bir, iki, üç!
+kon: გიორგი: მე ღარიბი მეთევზე ვარ. სამი დღეა, თევზი ვერ დავიჭირე. = Ben yoksul bir balıkçıyım. Üç gündür balık tutamadım.
+kon: ელენე: მე ოქროს თევზი ვარ. გამიშვი და სამ სურვილს შეგისრულებ! = Ben altın balığım. Beni bırak, üç dileğini yerine getireyim!
+kon: გიორგი: პირველი სურვილი ... მმმ ... დამავიწყდა ტექსტი! = Birinci dilek ... hmm ... metni unuttum!
+kon: ნინო: შენი პირველი სურვილია: „ახალი ნავი!“ = Birinci dileğin: “Yeni bir kayık!”
+kon: გიორგი: კი! და მეორე სურვილი: კარგი მეხსიერება! = Evet! İkinci dileğim de: iyi bir bellek!
+kon: ელენე: ეს ტექსტში არ წერია! = Bu metinde yazmıyor!
+kon: ნინო: დავტოვოთ. უკეთესია! = Bırakalım. Daha iyi oldu!
+soz: ტექსტი = metin
+soz: გამიშვი! = beni bırak!
+soz: სურვილი = dilek
+soz: შეგისრულებ = yerine getireceğim (sana)
+soz: მეხსიერება = bellek
+soz: დავტოვოთ = bırakalım
+soz: ოქროს = altın (maddeden)
+tablo: Yönetmenin sözleri|Gürcüce;Türkçe|{ვიწყებთ!};başlıyoruz!|{უფრო ხმამაღლა!};daha yüksek sesle!|{უფრო ნელა!};daha yavaş!|{თავიდან!};baştan!|{შესანიშნავია!};harika!
+yanlis: {უფრო ხმამაღალი ილაპარაკე!}|{უფრო ხმამაღლა ილაპარაკე!}|Fiili anlatan: {ხმამაღლა}
+orn: უფრო ხმამაღლა ილაპარაკე, ბოლო რიგს არ ესმის! = Daha yüksek sesle konuş, son sıra duymuyor!
+orn: თავიდან დავიწყოთ! = Baştan başlayalım!
+anlat: Konuşma görevi: Üç kişilik mini oyun: balıkçı, altın balık, yönetmen. Üç dilek uydurun. Yönetmen en az üç kez araya girsin!
+[dene]
+sec|Giorgi neyi unuttu?|metnini|kostümünü;kayığını;provayı|{დამავიწყდა ტექსტი!}
+sec|Yönetmen yeni dileği neden bırakıyor?|Daha iyi buldu.|Metinde yazıyordu.;Zaman yoktu.;Duymadı.|{უკეთესია!}
+dinle|{თავიდან დავიწყოთ!}|Baştan başlayalım!|Başım ağrıyor!;Sonra başlarız!;Bitirelim!|{თავიდან} baştan
+sirala|“Lütfen daha yüksek sesle konuş!”|{გთხოვ, უფრო ხმამაღლა ილაპარაკე!}|{ხმამაღალი}|Fiili anlatan: {-ა}
+yaz|“Sahne” sözcüğünü Gürcüce yaz.|{სცენა}||{სცე-ნა}
+[test]
+sec|Altın balık kaç dilek veriyor?|üç|bir;iki;yedi|{სამ სურვილს}
+esle|Yönetmenin sözünü eşleştir.|{ვიწყებთ!}=başlıyoruz!;{თავიდან!}=baştan!;{უფრო ნელა!}=daha yavaş!;{შესანიშნავია!}=harika!||Provada dört söz
+dinle|{ბოლო რიგს არ ესმის!}|Son sıra duymuyor!|Son sıra boş!;Son sırada oturun!;Sıra sonunda bitti!|{ესმის} duyuyor
+sirala|“Metni yine unuttum!”|{მე ტექსტი ისევ დამავიწყდა!}|{ტექსტს}|{დამავიწყდა}: unutulan ek almaz.
+yaz|“Rol” sözcüğünü Gürcüce yaz.|{როლი}||{რო-ლი}
+sec|{სურვილი} ne demektir?|dilek|balık;metin;kayık|Doğum günü mumunda da tutulur.
+sec|Boşluğa ne gelir? {ოქრო___ თევზი}|{ს}|{ში};{ით};{დან}|Maddeden: {ოქროს}
+sec|“Beni bırak!” hangisidir?|{გამიშვი!}|{დამიჭირე!};{მომეცი!};{დამელოდე!}|{გაუშვი} onu bırak
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özeti oku. Sonra son izlediğin filmi Gürcüce bir dakikada anlat.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Rol;{მეფის როლს თამაშობს}|Görüş;{ვფიქრობ, რომ ... / ჩემი აზრით}|Ben de;{მეც! / არც მე!}|Katılma;{მართალი ხარ, მაგრამ ...}|Sıkıcı, sıkkın;{მოსაწყენი, მოწყენილი}|Gişe;{გვერდიგვერდ, ანტრაქტი}
+anlat: Türkçe “bence” tek sözcüktür; Gürcücede {ჩემი აზრით} (benim düşüncemle) iki sözcük, {მგონი} ise “sanırım” demektir ve daha az kesindir. Çevirirken ne kadar emin olduğuna bak.
+orn: ჩემი აზრით, კარგი მსახიობი ჯერ კარგი მსმენელია. = Bence iyi oyuncu önce iyi bir dinleyicidir.
+orn: სპექტაკლის შემდეგ ყველა დიდხანს უკრავდა ტაშს. = Oyundan sonra herkes uzun süre alkışladı.
+orn: ფილმის ყურებისას ბაბუა ყოველთვის ტირის. = Dedem film izlerken hep ağlar.
+soz: ყურებისას = izlerken
+kultur: Gürcücede sahneye çıkacak birine {წარმატებები!} (başarılar!) denir. Oyunun sonunda seyirciler beğendiklerinde {ბრავო!} diye bağırır; bu sözcük pek çok dilde aynıdır.
+oku: სუფლიორი = Suflör
+oku: ძველ თეატრში ერთი სუფლიორი მუშაობდა. მას არავინ ხედავდა. = Eski bir tiyatroda bir suflör çalışırdı. Onu kimse görmezdi.
+oku: როცა მსახიობს სიტყვა ავიწყდებოდა, ის ჩუმად ეუბნებოდა. = Oyuncu bir sözcüğü unutunca ona sessizce söylerdi.
+oku: ოცდაათი წელი ყველა როლი ზეპირად იცოდა. = Otuz yıl boyunca bütün rolleri ezbere bilirdi.
+oku: ერთ საღამოს მთავარი მსახიობი ავად გახდა. = Bir akşam başrol oyuncusu hastalandı.
+oku: „ვინ იცის ეს როლი?“ – იყვირა რეჟისორმა. = Yönetmen “Bu rolü kim biliyor?” diye bağırdı.
+oku: სუფლიორი სცენაზე ავიდა და ბრწყინვალედ ითამაშა. = Suflör sahneye çıktı ve harika oynadı.
+oku: მხოლოდ ერთი პრობლემა იყო: მთელი საღამო ჩურჩულებდა! = Yalnız bir sorun vardı: Bütün akşam fısıldadı!
+soz: სუფლიორი = suflör
+soz: ავიწყდებოდა = unuturdu
+soz: ეუბნებოდა = ona söylerdi
+soz: ჩურჩულებდა = fısıldıyordu
+soz: ბრწყინვალედ = parlak biçimde, harika
+yanlis: {სუფლიორმა სცენაზე ავიდა.}|{სუფლიორი სცენაზე ავიდა.}|Gitme, çıkma fiillerinde yapan ek almaz.
+anlat: Yazma görevi: Tiyatroda kimsenin görmediği birinin (perdeci, ışıkçı, temizlikçi ...) altı cümlelik öyküsünü yaz. Bir gün sahneye çıksın!
+[dene]
+sec|Suflörün oyunundaki sorun neydi?|Fısıldadı.|Unuttu.;Düştü.;Uyudu.|{მთელი საღამო ჩურჩულებდა!}
+sec|“Bence” hangisidir?|{ჩემი აზრით}|{ჩემი სახლი};{ჩემთან};{ჩემთვის}|{აზრი} görüş
+sirala|“Oyundan sonra herkes alkışladı.”|{სპექტაკლის შემდეგ ყველამ ტაში დაუკრა.}|{სპექტაკლი}|“-den sonra”: {-ის შემდეგ}
+yaz|“Bilet” sözcüğünü Gürcüce yaz.|{ბილეთი}||{ბი-ლე-თი}
+dinle|{წარმატებები!}|Başarılar!|Afiyet olsun!;Güle güle!;Kutlarım!|Sahneye çıkacak kişiye söylenir.
+[test]
+sec|Suflör rolü nereden biliyordu?|Yıllarca metni izlemişti.|Dün ezberledi.;Kendi yazdı.;Bilmiyordu.|{ოცდაათი წელი ყველა როლი ზეპირად იცოდა}
+sirala|“Bence kitap daha iyi.”|{ჩემი აზრით, წიგნი უკეთესია.}|{ვფიქრობ}|{ჩემი აზრით} bence
+dinle|{როგორ მოგეწონა სპექტაკლი?}|Oyunu nasıl buldun?|Oyun ne zaman?;Oyun nerede oynanıyor?;Oyunu kim yazdı?|{როგორ მოგეწონა?} nasıl buldun?
+sec|Boşluğa ne gelir? {ნინო ექიმ___ როლს თამაშობს.}|{ის}|{ი};{ს};{ად}|“-in rolü”
+yaz|“Oyuncu” sözcüğünü Gürcüce yaz.|{მსახიობი}||{მსა-ხი-ო-ბი}
+sec|{მოსაწყენი} neyi anlatır?|sıkıcı bir şeyi|canı sıkılan kişiyi;komik filmi;boş salonu|{მოწყენილი} kişi için
+esle|İki yarıyı birleştir.|{მე მიყვარს კინო.}={მეც!};{მე არ მიყვარს ოპერა.}={არც მე!};{ეს ფილმი გრძელია.}={მართალი ხარ.};{ხვალ თეატრში წავიდეთ?}={სიამოვნებით!}||Uygun yanıtı bul.
+sec|Eğik saat kulesini kim yaptı?|kukla ustası Rezo Gabriadze|Robert Sturua;Şota Rustaveli;Niko Pirosmani|Kültür kutusunda anlatıldı.
+
+@@
+sec|Boşluğa ne gelir? {ვფიქრობ, ___ ეს მართალია.}|{რომ}|{რომელიც};{თუ};{როცა}|{ვფიქრობ, რომ}
+dinle|{დღევანდელი ბილეთები გაიყიდა.}|Bugünkü biletler satıldı.|Bugün bilet aldım.;Biletler yarın satılacak.;Bugünkü oyun ertelendi.|{გაიყიდა} satıldı
+sirala|“Oyun saat sekizde bitiyor.”|{სპექტაკლი რვა საათზე თავდება.}|{იწყება}|{თავდება} bitiyor
+sec|{რეპეტიცია} ne demektir?|prova|ara;perde;alkış|Oyundan önce yapılır.
+yaz|“Alkış” sözcüğünü Gürcüce yaz.|{ტაში}||{ტა-ში}
