@@ -71,7 +71,7 @@ soz: გამოჩნდა = belirdi, göründü
 [dene]
 sec|{მწვერვალი} nerededir?|dağın en üstünde|ağacın altında;derenin içinde;evin damında|Doruk.
 sec|Kurumuş ağaç için hangisi uygundur?|{ხმელი}|{მშრალი};{ცარიელი};{სველი}|İnce ayrım.
-dinle|{ტოტზე კვირტი გამოჩნდა.}|Dalda tomurcuk belirdi.|Dal kırıldı.;Dalda kuş uyudu.;Tomurcuk düştü.|{კვირტი}
+dinle|{ტოტზე კვირტი გამოჩნდა.}|Dalda tomurcuk belirdi.|Ağacın dalı kırıldı.;Dalda bir kuş uyudu.;Tomurcuk yere düştü.|{კვირტი}
 [test]
 sec|{ია} nedir?|menekşe|gül;papatya;lale|Vajaʼnın küçük kahramanı.
 sec|Sabah otların üstündeki damla hangisidir?|{ცვარი}|{ზვავი};{ნისლი};{ხავსი}|Çiy.
@@ -105,8 +105,8 @@ sec|Ağacı kim tıklatıyordu?|{კოდალა}|{ბაბუა};{ქა�
 sec|Ana kulağını kabuğa dayayınca ne duydu?|{თავის გულს}|{წყალს};{ქარს};{ჩიტს}|Kendi kalbini.
 dinle|{დახუჭე თვალები.}|Gözlerini kapat.|Gözlerini aç.;Gözlerin güzel.;Kapıyı kapat.|{დახუჭე}
 [test]
-sec|Dede “hiçbir şey” yanıtına neden “iyi bir başlangıç” diyor? (çıkarım)|Sessizliği fark etmek dinlemenin ilk adımıdır.|Ana yanılıyor.;Dede de sağırdır.;Eve gitmek istiyor.|Önce sessizlik.
-sec|Dedenin son sözü neyi öğretiyor? (çıkarım)|Doğayı dinlerken kendini de duyarsın.|Ağaçlar kalp hastasıdır.;Ağaçkakan yalan söyler.;Kabuk yumuşaktır.|Yanıt senin kalbin.
+sec|Dede “hiçbir şey” yanıtına neden “iyi bir başlangıç” diyor? (çıkarım)|Sessizliği fark etmek dinlemenin ilk adımıdır.|Ana yanılıyor, dede onunla alay ediyor.;Dedenin kulakları da artık duymuyor.;Dede bir an önce eve gitmek istiyor.|Önce sessizlik.
+sec|Dedenin son sözü neyi öğretiyor? (çıkarım)|Doğayı dinlerken kendini de duyarsın.|Bütün yaşlı ağaçlar kalp hastasıdır.;Ağaçkakan ormanda hep yalan söyler.;Ağacın kabuğu çok yumuşaktır.|Yanıt senin kalbin.
 sirala|“Kulağını ağaca daya.”|{ყური ხეს მიადე.}|{ხემ}|Ona: {-ს}.
 sec|Sesli betimlemede sıra nasıl kuruldu?|uzaktan yakına|yakından uzağa;yukarıdan aşağı;rastgele|Son ses içeride.
 esle|Eşleştir.|{ქერქი}=kabuk;{მოთმინება}=sabır;{დასაწყისი}=başlangıç;{კოდალა}=ağaçkakan||Dinleme dersi.
@@ -141,11 +141,11 @@ sec|Adam ağacı neden kesmedi?|İçinde yuva vardı.|Balta kırıldı.;Yağmur 
 sec|Adam ne zaman geleceğini söyledi?|{გაზაფხულზე}|{ზამთარში};{ხვალ};{ღამით}|İlkbaharda.
 dinle|{ცეცხლიც ხომ ლაპარაკობს.}|Ateş de konuşur ya.|Ateş söndü ya.;Ateşi yakalım mı?;Ateşle oynama.|{ხომ}: ortaklık.
 [test]
-sec|{მე ხმელი ხე ვარ} sonda neden farklı duyulur? (çıkarım)|Ağaç artık bir yuvanın taşıyıcısıdır.|Ağaç yeniden yeşermiştir.;Konuşan değişmiştir.;Yazım yanlışıdır.|Yararsızdan eve.
+sec|{მე ხმელი ხე ვარ} sonda neden farklı duyulur? (çıkarım)|Ağaç artık bir yuvanın taşıyıcısıdır.|Ağaç o gece yeniden yeşermiştir.;Konuşan artık ağaç değildir.;Yazarın bir yazım yanlışıdır.|Yararsızdan eve.
 sec|Adam “ilkbaharda gelirim” derken aslında ne diyor? (çıkarım)|Seni kesmeyeceğim.|Baltayı bileyeceğim.;Seni sulayacağım.;Yolu unuttum.|İkisi de biliyor.
 sirala|“Kalbimde bir yuva vardı.”|{ჩემს გულში ბუდე იყო.}|{ჩემი}|{-ში}: -de; {ჩემს}.
 sec|{ნისლი მხრებზე მეჯდა} imgesi ağacın neresini anlatır?|üst dallarını|köklerini;gölgesini;kabuğunun içini|Omuz = dal.
-sec|{ოდესღაც} ile {ახლა} karşıtlığı ne kurar?|geçmişteki görkem ile bugünkü boşluğu|gündüz ile geceyi;yaz ile kışı;ağaç ile adamı|2. ünitedeki {-ღაც}.
+sec|{ოდესღაც} ile {ახლა} karşıtlığı ne kurar?|geçmişteki görkem ile bugünkü boşluğu|uzun gündüz ile karanlık geceyi;sıcak yaz ile soğuk kışı;ağaç ile yaşlı adamı|2. ünitedeki {-ღაც}.
 
 @ 6|Edebiyat|Vajaʼnın düzyazıları
 resim: kesif/do-dag
@@ -172,7 +172,7 @@ sec|{„დგანან და ელიან“} kimleri anlatır?|{მთ�
 dinle|{ადამიანი ბუნების მეზობელია.}|İnsan doğanın komşusudur.|İnsan doğanın kralıdır.;Komşu doğayı sever.;İnsan doğadan korkar.|{მეზობელი}
 [test]
 sec|Yazar dağların neyi beklediğini neden söylemez? (çıkarım)|Yanıtı okura bırakmak için|Unuttuğu için;Sayfa bittiği için;Dağlar uzak olduğu için|Boş oda.
-sec|{„მეფე კი არა, მეზობელია“} düşüncesi insana ne yükler? (çıkarım)|sorumluluk ve saygı|sahiplik;korku;üstünlük|Komşu hakkı!
+sec|{„მეფე კი არა, მეზობელია“} düşüncesi insana ne yükler? (çıkarım)|sorumluluk ve saygı|sahiplik ve kazanç;korku ve kaçış;üstünlük|Komşu hakkı!
 sirala|“Dağlar durur ve bekler.”|{მთები დგანან და ელიან.}|{მთებმა}|Kişileştirme: fiil çoğul!
 sec|{მთანი მაღალნი} bugünkü dille nasıldır?|{მაღალი მთები}|{მაღალი მთა};{მთის მაღლობი};{მთები მაღლა}|Eski çoğul.
 esle|Eşleştir.|{სიცოცხლე}=yaşam;{მოთხრობა}=öykü;{წვეთი}=damla;{ადამიანი}=insan||Vajaʼnın dünyası.

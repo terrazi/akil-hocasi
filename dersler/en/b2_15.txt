@@ -17,7 +17,7 @@ anlat: Ölçü: Her cümleyi vurgularsan hiçbiri vurgulu olmaz. Bir konuşmada 
 [dene]
 sec|{I do like it!} ne anlatır?|Gerçekten beğendim.|Beğendin mi?;Bunu yapmayı severim.;Beğenmedim.|{do} vurgusu.
 sec|Boşluğa ne gelir? {___ I ask is a little patience.}|{All}|{Every};{Whole};{That}|Tek istediğim.
-dinle|{It wasn't until I left that I understood.}|Ancak ayrıldıktan sonra anladım.|Anlamadan ayrıldım.;Ayrılınca anlaşmadık.;Anlayana kadar kaldım.|Geciken anlayış.
+dinle|{It wasn't until I left that I understood.}|Ancak ayrıldıktan sonra anladım.|Anlamadan oradan ayrıldım.;Ayrıldıktan sonra hiç anlaşmadık.;Her şeyi anlayana kadar kaldım.|Geciken anlayış.
 [test]
 sec|Hangisi doğrudur?|{She did tell me.}|{She did told me.};{She do told me.};{She does told me.}|{did} + yalın
 sec|{The reason why I'm calling is ___.} için en uygunu?|{to say thank you}|{thanked you};{because of I thank};{you thank}|Neden + amaç.
@@ -43,12 +43,12 @@ anlat: Uyanık dinleyici de aynı araçları tanır: Ses güzel mi, yoksa kanıt
 [dene]
 sec|{pathos} neye seslenir?|duyguya|mantığa;yasaya;belleğe|Üç ayaktan biri.
 sec|{We can wait. We can complain. Or we can begin.} hangi araçtır?|baş yineleme|uyak;edilgen;özet|{We can …}
-dinle|{If not now, when?}|Şimdi değilse ne zaman?|Şimdi mi geldin?;Ne zaman istersen.;Bilmiyorsan sus.|Yanıtsız soru.
+dinle|{If not now, when?}|Şimdi değilse ne zaman?|Şimdi mi geldin buraya?;Ne zaman istersen gel.;Bilmiyorsan şimdi sus.|Yanıtsız soru.
 [test]
 sec|Bir doktor “Yirmi yıldır bu hastanede çalışıyorum” diyerek ne kurar?|{ethos}|{logos};{pathos};{chaos}|Güvenilirlik.
 sec|“Çalışmaya göre 100 kişiden 80ʼi iyileşti” neye örnektir?|{logos}|{ethos};{pathos};{tricolon}|Kanıt.
 sirala|“Geldik, gördük, kaldık.”|{We came, we saw, we stayed.}|{come}|Üçleme.
-sec|Hitabet araçlarını bilmek dinleyene ne kazandırır? (çıkarım)|Güzel söz ile kanıtı ayırma gücü|Daha yüksek ses;Uzun uyku;Oy hakkı|Uyanık dinleyici.
+sec|Hitabet araçlarını bilmek dinleyene ne kazandırır? (çıkarım)|Güzel söz ile kanıtı ayırma gücü|Daha yüksek sesle konuşma gücü;Geceleri daha uzun uyuma alışkanlığı;Seçimde oy kullanma hakkı|Uyanık dinleyici.
 esle|Eşleştir.|{ethos}=güvenilirlik;{logos}=mantık;{pathos}=duygu;{tricolon}=üçleme||Kürsünün ayakları.
 
 @ 3|Sözcük|Yurttaşlık
@@ -73,12 +73,12 @@ anlat: Dil notu: Bu dersin konusu hak ve oy sözcükleridir; hangi görüşün d
 [dene]
 sec|{have a say} ne demektir?|söz hakkı olmak|bir şey söylemek zorunda olmak;atasözü bilmek;sessiz kalmak|Karara katılmak.
 sec|{the right to speak} içinde {right} nedir?|hak|sağ;doğru;yön|{right to}
-dinle|{They signed the petition.}|Toplu dilekçeyi imzaladılar.|Dilekçeyi yırttılar.;Rekabeti kazandılar.;Resmi çizdiler.|{Petition}
+dinle|{They signed the petition.}|Toplu dilekçeyi imzaladılar.|Toplu dilekçeyi yırttılar.;Büyük yarışmayı kazandılar.;Duvardaki resmi çizdiler.|{Petition}
 [test]
 sec|{duty} ile {right} arasındaki ilişki nedir?|ödev – hak|sol – sağ;gümrük – yol;yanlış – doğru|Madalyonun iki yüzü.
 sec|{She gave them a voice.} ne anlatır?|Onların sözünü duyurdu.|Onlara şarkı öğretti.;Sesini kaybetti.;Onlara bağırdı.|{Voice} iki anlamlı.
 sirala|“Her üyenin konuşma hakkı vardır.”|{Every member has the right to speak.}|{have}|{Every} + tekil
-sec|{representative} ne yapar?|bir topluluk adına konuşur|yasaları siler;resim sergiler;soruları yineler|Temsilci.
+sec|{representative} ne yapar?|bir topluluk adına konuşur|eski yasaları tek tek siler;müzede resim sergiler;herkesin sorusunu yineler|Temsilci.
 esle|Eşleştir.|{citizen}=yurttaş;{equal}=eşit;{community}=topluluk;{campaign}=kampanya||Meydanın sözcükleri.
 
 @ 4|Konuşma|Kütüphane cumartesi açık olsun!
@@ -101,14 +101,14 @@ anlat: Üç ayağı bul: {pathos} (dört kardeş, tek sandalye), {logos} (62 imz
 anlat: Son hamle: küçük istek. “Hep açılsın” değil “bir ay deneyin”. Denemesi kolay olana evet demek de kolaydır.
 anlat: Şimdi sen konuş: Okulun, işyerin ya da mahallen için küçük bir değişiklik iste. Üç dakika, üç ayak, bir karşı soruya dürüst yanıt, bir deneme önerisi.
 [dene]
-sec|Sana ne istiyor?|kütüphanenin cumartesi de açılmasını|yeni kitap;daha çok sandalye;öğretmen değişikliği|{the sixth}
+sec|Sana ne istiyor?|kütüphanenin cumartesi de açılmasını|kütüphaneye yeni kitaplar alınmasını;salona daha çok sandalye konmasını;öğretmenlerin değişmesini|{the sixth}
 sec|Kaç öğrenci imza verdi?|{62}|{26};{11};{9}|Altmış iki.
 dinle|{On one condition.}|Tek koşulla.|İyi durumda.;Hiçbir koşulda.;Klima açık.|{Condition}
 [test]
-sec|Sana {To be fair, that's a good question} diyerek ne kazanıyor? (çıkarım)|Karşısındakinin kaygısını ciddiye alıp güven kuruyor.|Zaman geçiriyor.;Soruyu yanıtsız bırakıyor.;Müdürü küçümsüyor.|{Ethos}
-sec|“Bir ay deneyin” önerisi neden akıllıca? (çıkarım)|Riski küçültür, karar geri alınabilir.|Sınavlar bir ay sonra.;Müdür tatile çıkacak.;Kütüphane küçük.|Küçük istek.
+sec|Sana {To be fair, that's a good question} diyerek ne kazanıyor? (çıkarım)|Karşısındakinin kaygısını ciddiye alıp güven kuruyor.|Yanıtı bilmediği için konuşarak zaman geçiriyor.;Soruyu bilerek yanıtsız bırakıp konuyu değiştiriyor.;Müdürü herkesin önünde küçük düşürüyor.|{Ethos}
+sec|“Bir ay deneyin” önerisi neden akıllıca? (çıkarım)|Riski küçültür, karar geri alınabilir.|Sınavlar tam bir ay sonra başlıyor.;Müdür bir ay tatilde olacak.;Kütüphane bir aylık kitap alıyor.|Küçük istek.
 sirala|“İstediğimiz altıncı gün.”|{What we are asking for is the sixth day.}|{that}|{What … is}
-sec|{Then three students will have had a quiet chair.} karşı kanıtı neye çevirir?|başarının küçük ama gerçek bir ölçüsüne|bir özre;bir tehdide;bir şakaya|{will have had}
+sec|{Then three students will have had a quiet chair.} karşı kanıtı neye çevirir?|başarının küçük ama gerçek bir ölçüsüne|dilenmesi gereken bir özre;müdüre yapılan bir tehdide;herkesi güldüren bir şakaya|{will have had}
 esle|Sanaʼnın sözlerini eşleştir.|tek sessiz sandalye=duygu;62 imza=kanıt;“iyi soru” demek=güven;bir ay deneyin=küçük istek||Konuşmanın iskeleti.
 
 @ 5|Okuma|{The Empty Chair}
@@ -140,13 +140,13 @@ anlat: Küçük konu, büyük söz: Bank yalnız bank değildir. Ama Bayan Marsh
 anlat: Şimdi sen yaz: Açık mektup. Küçük ve somut bir istek için bir kuruma yaz: kimsin, ne istiyorsun, üç “bununla şunu yapabilirim”, karşı soruya yanıt, tek cümlelik kapanış. On iki cümle.
 [dene]
 sec|Bayan Marsh ne istiyor?|{a bench}|{a road};{a hospital};{a shop}|Duracak bir yer.
-sec|Kimler ayağa kalktı?|o banka oturmuş olanlar|yalnız yaşlılar;yalnız postacılar;kurul üyeleri|Neredeyse bütün salon.
+sec|Kimler ayağa kalktı?|o banka oturmuş olanlar|salondaki bütün yaşlılar;emekli postacılar;kurulun üyeleri|Neredeyse bütün salon.
 dinle|{Without it, the hill is a wall.}|O olmadan tepe bir duvardır.|Tepede bir duvar var.;Duvarın ardında tepe var.;Tepe onsuz da güzel.|Eğretileme.
 [test]
 sec|Alkışın gecikmesi neyi gösterir? (çıkarım)|Salonun çok duygulandığını|Konuşmanın beğenilmediğini;Işıkların söndüğünü;Toplantının bittiğini|Mendil arıyorlar.
-sec|{tired in the sun instead of tired in my kitchen} neyi anlatır? (çıkarım)|İnsanların arasında olmakla yalnız kalmak arasındaki farkı|Mutfağın soğuk olduğunu;Güneşin zararlı olduğunu;Yemek yapmayı sevmediğini|Yorgunluk aynı, yer başka.
+sec|{tired in the sun instead of tired in my kitchen} neyi anlatır? (çıkarım)|İnsanların arasında olmakla yalnız kalmak arasındaki farkı|Mutfağın kışın çok soğuk olduğunu, ısınmadığını;Güneşin altında uzun süre oturmanın zararlı olduğunu;Mutfakta yemek yapmayı hiç sevmediğini|Yorgunluk aynı, yer başka.
 sirala|“Tek istediğim duracak bir yer.”|{All I ask is a place to stop.}|{what}|{All I ask is}
-sec|{Not a hospital. Not a road. A bench.} ne yapar?|Beklentiyi küçültüp dikkati toplar.|Konuyu değiştirir.;Kurulu suçlar.;Uyak kurar.|Karşıtlık + üçleme.
+sec|{Not a hospital. Not a road. A bench.} ne yapar?|Beklentiyi küçültüp dikkati toplar.|Konuyu birden başka yöne çeker.;Kuruldaki herkesi açıkça suçlar.;Üç sözcük arasında uyak kurar.|Karşıtlık + üçleme.
 sec|Konuşmanın en güçlü kanıtı hangisidir?|ayağa kalkan insanlar|Bayan Marshʼın yaşı;mikrofon;değirmenin adı|{Logos} canlanıyor.
 
 @ 6|Edebiyat|{Mary Wollstonecraft} ve ikna sanatı
@@ -174,20 +174,20 @@ sec|“Kadın Haklarının Savunusu” ne zaman yayımlandı?|{1792}|{1667};{189
 sec|Kızı hangi kitabı yazdı?|{Frankenstein}|{Middlemarch};{Emma};{Jane Eyre}|Mary Shelley.
 dinle|{She taught herself.}|Kendi kendini yetiştirdi.|Kendi okulunda okudu.;Kızına ders verdi.;Hiç okumadı.|{Teach oneself}
 [test]
-sec|{not … over men, but over themselves} yapısı ne sağlar? (çıkarım)|Yanlış anlaşılmayı baştan önler.|Cümleyi uzatır.;Karşıtını över.;Konuyu kapatır.|İtirazı önceden karşılamak.
-sec|Wollstonecraftʼın savı nasıl sınanabilir? (çıkarım)|Eşit eğitim verip sonuca bakarak|Oylama yaparak;Kitabı kısaltarak;Susup bekleyerek|Başka açıklama – sınama.
+sec|{not … over men, but over themselves} yapısı ne sağlar? (çıkarım)|Yanlış anlaşılmayı baştan önler.|Cümleyi olabildiğince uzatır.;Karşı görüşü açıkça över.;Konuyu orada bütünüyle kapatır.|İtirazı önceden karşılamak.
+sec|Wollstonecraftʼın savı nasıl sınanabilir? (çıkarım)|Eşit eğitim verip sonuca bakarak|Bütün ülkede oylama yaparak;Kitabı yarı yarıya kısaltarak;Hiçbir şey yapmadan bekleyerek|Başka açıklama – sınama.
 sirala|“Kendi kendini yetiştirdi.”|{She taught herself.}|{teached}|{teach – taught}
 sec|{argument} bu metinde ne demektir?|sav|kavga;soru;özet|İki anlamından biri.
 esle|Eşleştir.|{governess}=mürebbiye;{educate}=eğitmek;{ignorance}=bilgisizlik;{publish}=yayımlamak||İkna tarihi.
 
 @@ünite testi
 sec|Boşluğa ne gelir? {It wasn't until midnight ___ he called.}|{that}|{what};{which};{did}|{It wasn't until … that}
-sec|{I did lock the door!} hangi durumda söylenir?|Biri kilitlemediğini sanıyorsa|Kapı yoksa;Kilit satın alırken;Kapıyı ilk görünce|Vurgulu {did}
+sec|{I did lock the door!} hangi durumda söylenir?|Biri kilitlemediğini sanıyorsa|Evde hiç kapı yoksa;Çarşıdan kilit satın alırken;Kapıyı ilk kez görünce|Vurgulu {did}
 dinle|{All I ask is one chance.}|Tek istediğim bir fırsat.|Herkese bir şans sordum.;Bana her şeyi sor.;Hiç şansım yok.|{All I ask is}
 sirala|“Çocukların da söz hakkı olmalı.”|{Children should have a say, too.}|{says}|{Have a say}
 sec|Konuşanın güvenilirliğine ne denir?|{ethos}|{logos};{pathos};{echo}|Üç ayak.
 sec|{With a bench … With a bench … With a bench …} nedir?|baş yineleme|uyak;edilgen;kısaltma|{Anaphora}
-sec|Bayan Marsh neden “özgürlük” yerine “dükkâna yürümek” der?|Somut söz daha etkilidir.|Sözcüğü bilmez.;Kurul yasaklamıştır.;Dükkân sahibidir.|Küçük konu, büyük söz.
-dinle|{Would you please stand up?}|Ayağa kalkar mısınız lütfen?|Lütfen oturur musunuz?;Ayakta mı durdunuz?;Lütfen dışarı çıkın.|{Stand up}
+sec|Bayan Marsh neden “özgürlük” yerine “dükkâna yürümek” der?|Somut söz daha etkilidir.|“Özgürlük” sözcüğünü bilmez.;Kurul o sözcüğü yasaklamıştır.;Kendisi dükkânın sahibidir.|Küçük konu, büyük söz.
+dinle|{Would you please stand up?}|Ayağa kalkar mısınız lütfen?|Yerinize oturur musunuz lütfen?;Neden ayakta duruyorsunuz?;Hemen dışarı çıkar mısınız?|{Stand up}
 esle|Eşleştir.|{bench}=bank;{applause}=alkış;{budget}=bütçe;{duty}=ödev||Ünitenin sözcükleri.
 yaz|“Yurttaş” sözcüğünü İngilizce yaz.|{citizen}||{c i t i z e n}

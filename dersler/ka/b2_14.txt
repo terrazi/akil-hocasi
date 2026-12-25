@@ -16,11 +16,11 @@ orn: არ მოვიდა, რადგან ავად იყო. = Gel
 anlat: Tuzak: “Ardından geldi” demek “yüzünden oldu” demek değildir. Horoz öttü, güneş doğdu. Güneşi horoz doğurmaz!
 soz: დაკეტილი = kilitli
 [dene]
-sec|{მაშასადამე} ne getirir?|çıkarılan sonucu|nedeni;örneği;özrü|Demek ki.
+sec|{მაშასადამე} ne getirir?|çıkarılan sonucu|olayın nedenini;verilen örneği;dilenen özrü|Demek ki.
 sec|Boşluğa ne gelir? {წვიმდა, ___ სახლში დავრჩით.}|{ამიტომ}|{რადგან};{მაგალითად};{თუმცა}|Sonuç.
 dinle|{არ მოვიდა, რადგან ავად იყო.}|Gelmedi, çünkü hastaydı.|Geldi ama hastaydı.;Hasta olunca geldi.;Hastaydı, yine de geldi.|{რადგან}
 [test]
-sec|“Horoz öttü, sonra güneş doğdu; demek ki güneşi horoz doğurdu.” Bu çıkarımın yanlışı ne?|Art arda gelmeyi neden sanıyor.|Horoz ötmez.;Güneş batıyor.;Cümle uzun.|Sıra ≠ neden.
+sec|“Horoz öttü, sonra güneş doğdu; demek ki güneşi horoz doğurdu.” Bu çıkarımın yanlışı ne?|Art arda gelmeyi neden sanıyor.|Horozların sabah öttüğünü bilmiyor.;Güneşin battığını söylüyor.;Cümleyi gereğinden uzun kuruyor.|Sıra ≠ neden.
 sec|Savunmaya hangisiyle başlanır?|{უპირველეს ყოვლისა}|{საბოლოოდ};{გარდა ამისა};{ამიტომ}|Her şeyden önce.
 sirala|“Hastaydı, bu yüzden gelmedi.”|{ავად იყო, ამიტომ არ მოვიდა.}|{რადგან}|Neden + {ამიტომ} + sonuç
 sec|{გარდა ამისა} ne yapar?|yeni kanıt ekler|kanıtı siler;soruyu yanıtlar;konuyu bitirir|Bundan başka.
@@ -46,7 +46,7 @@ sec|{გადაწყდა} ne demektir?|karar verildi|karar verdim;karar ver
 sec|Belge eklerken hangisi yazılır?|{თან ვურთავ}|{არ ვეთანხმები};{ხომ გითხარი};{კაი, აიღეთ}|Ekte sunuyorum.
 dinle|{ამ გადაწყვეტილებას არ ვეთანხმები.}|Bu karara katılmıyorum.|Bu kararı ben verdim.;Kararımı değiştirdim.;Karar çok geç kaldı.|{არ ვეთანხმები}
 [test]
-sec|“Bir hata yapıldı” cümlesi neyi gizler?|hatayı kimin yaptığını|hatanın varlığını;zamanı;dili|Edilgenin perdesi.
+sec|“Bir hata yapıldı” cümlesi neyi gizler?|hatayı kimin yaptığını|hatanın hiç olmadığını;hatanın ne zaman yapıldığını;hangi dilde yazıldığını|Edilgenin perdesi.
 sec|İtiraz dilekçesinde kanıttan sonra ne gelir?|istek|selam;şaka;başlık|Ne istiyorum?
 sirala|“Şikâyetimi incelemenizi rica ederim.”|{გთხოვთ, განიხილოთ ჩემი საჩივარი.}|{ვთხოვე}|{გთხოვთ} + istek biçimi.
 sec|{განხილულ იქნა} hangi basamaktandır?|çok resmî|sokak;şiir;çocuk dili|Kurum dili.
@@ -105,10 +105,10 @@ anlat: Şimdi sen konuş: Bir masal kişisini savun (kurt, üvey anne, karga). �
 [dene]
 sec|Camı aslında ne kırdı?|{ქარი}|{ბურთი};{სანდრო};{მოწმე}|Rüzgâr kapıyı çarptı.
 sec|Top neden önemli kanıttı?|Kuruydu.|Kırmızıydı.;Patlaktı.;Pahalıydı.|Yer ıslaktı.
-dinle|{ეს ფაქტია თუ ვარაუდი?}|Bu bir olgu mu, varsayım mı?|Bu doğru mu, güzel mi?;Bu kimin topu?;Olay ne zaman oldu?|{ფაქტი, ვარაუდი}
+dinle|{ეს ფაქტია თუ ვარაუდი?}|Bu bir olgu mu, varsayım mı?|Bu cevap doğru mu, güzel mi?;Bu top kimin, biliyor musun?;Bu olay ne zaman oldu?|{ფაქტი, ვარაუდი}
 [test]
-sec|{„მას ხელში ბურთი ეჭირა, მაშასადამე, მან გატეხა“} zinciri neden kopuk? (çıkarım)|Topu tutmak, camı kırdığını kanıtlamaz.|Top yoktu.;Cam sağlamdı.;Sandro uyuyordu.|Olgu ≠ sonuç.
-sec|Camların dışarıda olması neyi gösterir? (çıkarım)|Darbenin içeriden geldiğini|Yağmur yağdığını;Topun büyük olduğunu;Camın kalın olduğunu|Yön.
+sec|{„მას ხელში ბურთი ეჭირა, მაშასადამე, მან გატეხა“} zinciri neden kopuk? (çıkarım)|Topu tutmak, camı kırdığını kanıtlamaz.|Sandroʼnun elinde aslında top yoktu.;Pencerenin camı hâlâ sapasağlamdı.;Sandro o sırada evde uyuyordu.|Olgu ≠ sonuç.
+sec|Camların dışarıda olması neyi gösterir? (çıkarım)|Darbenin içeriden geldiğini|O gün çok yağmur yağdığını;Topun çok büyük olduğunu;Camın çok kalın olduğunu|Yön.
 sirala|“Camı kim kırdı?”|{ფანჯარა ვინ გატეხა?}|{ვის}|2. dizi: {ვინ} yapan.
 sec|{მოწმე} kimdir?|tanık|savcı;sanık;yargıç|Gören ya da duyan.
 esle|Eşleştir.|{ფაქტი}=olgu;{ვარაუდი}=varsayım;{მოწმე}=tanık;{ბრალდებული}=sanık||Sınıf mahkemesi.
@@ -146,10 +146,10 @@ sec|Karışıklığın nedeni neydi?|iki benzer soyadı|kötü hava;çalınan de
 dinle|{შეცდომა გასწორებულ იქნა.}|Hata düzeltilmiştir.|Hata yapmayın.;Hatayı ben yaptım.;Hata büyüktü.|Resmî edilgen.
 [test]
 sec|{„ვინ შეცდა, არ ეწერა“} cümlesindeki eleştiri nedir? (çıkarım)|Kurum hatasını üstlenmiyor.|Mektup okunmuyor.;Mürekkep bitmiş.;Yargıç Gürcüce bilmiyor.|Edilgenin perdesi.
-sec|Gogia neden harfi öğrenmek istiyor? (çıkarım)|Yazının gücünü ve onsuz savunmasız kaldığını gördü.|Canı sıkılıyor.;Memur olmak istiyor.;İneğe ad yazacak.|Kâğıt ineği götürdü, kâğıt getirdi.
+sec|Gogia neden harfi öğrenmek istiyor? (çıkarım)|Yazının gücünü ve onsuz savunmasız kaldığını gördü.|Köyde canı sıkılıyor, kendine yeni bir uğraş arıyor.;İleride kentte memur olup çok para kazanmak istiyor.;İneğinin boynuna adını yazıp asmak istiyor.|Kâğıt ineği götürdü, kâğıt getirdi.
 sirala|“Köyümüzde iki Gogia var.”|{ჩვენს სოფელში ორი გოგიაა.}|{სოფელი}|Sayıdan sonra tekil.
-sec|Marineʼnin mektubu neden etkili oldu?|Bağırmak yerine kanıt gösterdi.|Çok uzundu.;Uyaklıydı.;Memuru övdü.|Tek harf.
-sec|Başlıktaki “Kâğıttan daha ağır” neyi düşündürür? (çıkarım)|Bir satır yazı bir ailenin yaşamını değiştirebilir.|Defter çok büyüktür.;İnek ağırdır.;Kâğıt ıslaktır.|Yazının ağırlığı.
+sec|Marineʼnin mektubu neden etkili oldu?|Bağırmak yerine kanıt gösterdi.|Öbür mektuplardan çok uzundu.;Baştan sona uyaklı yazılmıştı.;Memuru uzun uzun övdü.|Tek harf.
+sec|Başlıktaki “Kâğıttan daha ağır” neyi düşündürür? (çıkarım)|Bir satır yazı bir ailenin yaşamını değiştirebilir.|Memurun masasındaki defter çok büyük ve ağırdır.;Köylünün ineği kâğıttan çok daha ağırdır.;Yağmurda ıslanan kâğıt taşınamaz olur.|Yazının ağırlığı.
 
 @ 6|Edebiyat|{ეგნატე ნინოშვილი}
 resim: kesif/do-gol
@@ -173,10 +173,10 @@ anlat: Şimdi sen tartış: Bir yazar anlattığı yaşamı yaşamış olmalı m
 [dene]
 sec|Ninoşvili hangi bölgede doğdu?|{გურიაში}|{კახეთში};{სვანეთში};{თბილისში}|Batı Gürcistan.
 sec|Kahramanları kimlerdir?|{უბრალო ადამიანები}|{მეფეები};{რაინდები};{მსახიობები}|Sıradan insanlar.
-dinle|{ის ღარიბი გლეხის ოჯახში დაიბადა.}|Yoksul bir köylü ailesinde doğdu.|Zengin bir ailede büyüdü.;Köylüler onu tanımazdı.;Ailesi kente taşındı.|{ღარიბი გლეხი}
+dinle|{ის ღარიბი გლეხის ოჯახში დაიბადა.}|Yoksul bir köylü ailesinde doğdu.|Zengin bir kent ailesinde büyüdü.;Köylüler onu hiç tanımazdı.;Ailesi sonradan kente taşındı.|{ღარიბი გლეხი}
 [test]
 sec|Ninoşviliʼyi Iliaʼdan ayıran bakış nedir?|Köyü içeriden anlatması|Destan yazması;Yalnız gülmece yazması;Hiç köy anlatmaması|Yaşamış olmak.
-sec|Acının yanına küçük bir güzel ayrıntı koymak ne sağlar? (çıkarım)|Okurun hem dayanmasını hem yitirileni görmesini|Öykünün kısalmasını;Uyak kurulmasını;Kahramanın kazanmasını|Göldeki ışık.
+sec|Acının yanına küçük bir güzel ayrıntı koymak ne sağlar? (çıkarım)|Okurun hem dayanmasını hem yitirileni görmesini|Öykünün daha kısa ve daha hızlı bitmesini;Cümlelerin arasında gizli bir uyak kurulmasını;Kahramanın sonunda her şeyi kazanmasını|Göldeki ışık.
 sirala|“Köyün zor yaşamını betimler.”|{ის სოფლის მძიმე ცხოვრებას აღწერს.}|{ცხოვრებამ}|1. dizi: nesne {-ს}.
 sec|1890ʼların yazarları bakışlarını nereye çevirdi?|saraydan sokağa|sokaktan saraya;yerden göğe;şiirden müziğe|Gerçekçilik.
 esle|Eşleştir.|{ტბა}=göl;{უბრალო}=sıradan;{აღწერს}=betimliyor;{ყოველდღიური}=günlük||Ninoşviliʼnin dünyası.
@@ -189,6 +189,6 @@ sirala|“Yasa herkes için birdir.”|{კანონი ყველასთ
 sec|{საჩივარი} nedir?|şikâyet|övgü;vergi;fatura|Dilekçe türü.
 sec|Hangisi olgudur?|“Top kuruydu.”|“O kırmıştır.”;“Bence suçlu.”;“Kesin kaçmıştır.”|{ფაქტი}
 sec|“Paliastomi Gölü”nü kim yazdı?|{ეგნატე ნინოშვილმა}|{ვაჟა-ფშაველამ};{იოსებ გრიშაშვილმა};{აკაკი წერეთელმა}|Guriaʼdan.
-dinle|{ერთმა ასომ ძროხა წაიყვანა.}|Tek bir harf ineği götürdü.|İnek bir harf yedi.;Birisi ineği sattı.;Harfi inek yazdı.|{ასო} harf.
+dinle|{ერთმა ასომ ძროხა წაიყვანა.}|Tek bir harf ineği götürdü.|İnek bir harf yedi, doydu.;Birisi ineği pazarda sattı.;Tek bir inek harfi yazdı.|{ასო} harf.
 esle|Eşleştir.|{ბეჭედი}=mühür;{შეცდომა}=hata;{გვარი}=soyadı;{მინა}=cam||Ünitenin sözcükleri.
 yaz|“Adalet” sözcüğünü Gürcüce yaz.|{სამართლიანობა}||{ს ა მ ა რ თ ლ ი ა ნ ო ბ ა}

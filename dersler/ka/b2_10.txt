@@ -26,7 +26,7 @@ dinle|{კაი, წავედით!}|Tamam, gittik!|Gitmeyelim!;Nereye gitt
 sec|Hangisi dilekçeye yakışmaz?|{კაი, მოვალ.}|{მოვალ.};{გთხოვთ, დამეხმაროთ.};{პატივისცემით}|Günlük basamak.
 sec|{ოჰო, რა კაბაა!} hangi duyguyu taşır?|hayranlık|korku;pişmanlık;yas|Vay!
 sirala|“Ay, unuttum!”|{უი, სულ დამავიწყდა!}|{ვაი}|{სულ} bütünüyle.
-sec|Oyun yazarı neden günlük biçimleri kullanır?|Kişiler gerçek duyulsun diye|Yanlış bildiği için;Yer kazanmak için;Seyirci duymasın diye|Sahnenin kulağı.
+sec|Oyun yazarı neden günlük biçimleri kullanır?|Kişiler gerçek duyulsun diye|Doğrusunu bilmediği için;Sayfada yer kazanmak için;Seyirci duymasın diye|Sahnenin kulağı.
 esle|Günlük biçimi ölçünlüsüyle eşleştir.|{არი}={არის};{რო}={რომ};{კაი}={კარგი};{ძაან}={ძალიან}||İki dil bir ağızda.
 
 @ 2|Dil Bilgisi|Buyruğun tonları
@@ -44,10 +44,10 @@ soz: ბრძანეთ = buyurun (söyleyin)
 anlat: Tiyatroda aynı söz, tonla bambaşka bir kişi yaratır. Kral {დაჯექი} derse buyruk, anne derse şefkat.
 [dene]
 sec|En saygılısı hangisidir?|{დაბრძანდით!}|{დაჯექი!};{დაჯექი, რა!};{ჯდები?}|Buyurun.
-sec|{დამეხმარე, რა!} sonundaki {რა} ne yapar?|buyruğu ricaya çevirir|soru sorar;olumsuz yapar;geçmişe taşır|Yumuşatır.
+sec|{დამეხმარე, რა!} sonundaki {რა} ne yapar?|buyruğu ricaya çevirir|cümleyi soruya çevirir;buyruğu olumsuz yapar;geçmiş zamana taşır|Yumuşatır.
 dinle|{მოდი, დავსხდეთ.}|Gel, oturalım.|Gelme, otur.;Oturduk ve geldik.;Git, otursun.|{დავსხდეთ} oturalım.
 [test]
-sec|{ხომ არ დაჯდებოდი?} nasıl bir istektir?|dolaylı ve nazik|sert buyruk;yasak;alay|Oturmaz mıydın?
+sec|{ხომ არ დაჯდებოდი?} nasıl bir istektir?|dolaylı ve nazik|sert bir buyruk;kesin bir yasak;alaycı ve kaba|Oturmaz mıydın?
 sec|Saygılı söz kızgın sesle söylenince ne olur?|alay|övgü;sessizlik;şiir|Ton sözü çevirir.
 sirala|“Yardım etsene, ne olur!”|{ახლა დამეხმარე, რა!}|{დამეხმარა}|{დამეხმარე} buyruk.
 sec|Yakın arkadaşına hangisini dersin?|{დაჯექი, რა!}|{გთხოვთ, დაბრძანდეთ.};{ბრძანეთ!};{დაბრძანდით!}|Teklifsiz.
@@ -80,9 +80,9 @@ sec|{რემარკა} nedir?|sahne notu|alkış;bilet;perde kumaşı|{(შ
 dinle|{ფარდა იხსნება.}|Perde açılıyor.|Perde kapanıyor.;Kapı açılıyor.;Perde yırtıldı.|{იხსნება}
 [test]
 sec|Oyuncuya unuttuğu sözü kim fısıldar?|{სუფლიორი}|{რეჟისორი};{მაყურებელი};{მეფე}|Suflör.
-sec|{მოქმედება} tiyatroda ne demektir?|perde, bölüm|kulis;kostüm;alkış|Eylem anlamı da var.
+sec|{მოქმედება} tiyatroda ne demektir?|perde, bölüm|sahne arkası;oyuncu giysisi;uzun alkış|Eylem anlamı da var.
 sirala|“Seyirci uzun süre alkışladı.”|{მაყურებელმა დიდხანს დაუკრა ტაში.}|{მაყურებელი}|2. dizi: {-მა}.
-sec|{გადის} notunu gören oyuncu ne yapar?|sahneden çıkar|girer;oturur;güler|Çıkış.
+sec|{გადის} notunu gören oyuncu ne yapar?|sahneden çıkar|sahneye girer;yere oturur;yüksek sesle güler|Çıkış.
 esle|Eşleştir.|{ფარდა}=perde;{ტაში}=alkış;{როლი}=rol;{პიესა}=oyun||Perde arkası.
 
 @ 4|Konuşma|Suflör hapşırınca
@@ -107,12 +107,12 @@ anlat: Uşağın yaptığına doğaçlama ({იმპროვიზაცია
 soz: იმპროვიზაცია = doğaçlama
 anlat: Şimdi sen konuş: İki kişilik bir sahnede bir şey ters gitsin (telefon çalsın, dekor düşsün). “Evet, ve…” kuralıyla kurtar.
 [dene]
-sec|Kral neden hapşırdı?|Suflörün hapşırığını replik sandı.|Hastaydı.;Oyunda yazıyordu.;Toz vardı.|{აფჩი!}
+sec|Kral neden hapşırdı?|Suflörün hapşırığını replik sandı.|O akşam gerçekten çok hastaydı.;Oyunun metninde öyle yazıyordu.;Tahtın üstü toz içindeydi.|{აფჩი!}
 sec|Sahneyi kim kurtardı?|{მსახურმა}|{რეჟისორმა};{სუფლიორმა};{მაყურებელმა}|Sağlık dileyen uşak.
 dinle|{ეს პიესაში არ იყო!}|Bu, oyunda yoktu!|Bu oyun çok güzel!;Oyun bitti!;Oyunu okumadım!|Yönetmenin sesi.
 [test]
-sec|Suflörün son sözü ne sezdirir? (çıkarım)|Kaza öyle güzeldi ki oyuna eklenecek.|Suflör işten çıkacak.;Oyun iptal edilecek.;Kral değişecek.|{ეხლა იქნება}
-sec|Doğaçlamanın altın kuralı nedir?|hatayı oyunun içine almak|sahneden kaçmak;durup özür dilemek;ışığı söndürmek|“Evet, ve…”
+sec|Suflörün son sözü ne sezdirir? (çıkarım)|Kaza öyle güzeldi ki oyuna eklenecek.|Suflör ertesi gün işten çıkarılacak.;Oyun bundan sonra hiç oynanmayacak.;Kral rolünü başka biri alacak.|{ეხლა იქნება}
+sec|Doğaçlamanın altın kuralı nedir?|hatayı oyunun içine almak|hemen sahneden kaçmak;durup seyirciden özür dilemek;sahnenin ışığını söndürmek|“Evet, ve…”
 sirala|“Suflör sözü fısıldadı.”|{სუფლიორმა სიტყვა ჩურჩულით უთხრა.}|{სუფლიორი}|{ჩურჩულით} fısıltıyla.
 sec|{ერთადერთი} ne demektir?|biricik|birinci;yalnız başına kalan;birlikte|Tek ve tek.
 esle|Eşleştir.|{მსახური}=uşak;{კულისები}=kulis;{ერთადერთი}=biricik;{იღიმის}=gülümsüyor||Kaza anı.
@@ -149,12 +149,12 @@ anlat: Şimdi sen yaz: On iki satırlık bir sahne. İki kişi aynı şeyi istiy
 [dene]
 sec|İki kadının işi nedir?|{მაჭანკალი}|{მსახიობი};{ექიმი};{მასწავლებელი}|Çöpçatan.
 sec|Prens sevgiden başka ne istiyor?|{წისქვილი}|{ჩემოდანი};{აივანი};{წიგნი}|Değirmen.
-dinle|{წისქვილი მე თვითონ მჭირდება.}|Değirmen bana kendime gerekli.|Değirmeni sattım.;Değirmen çok eski.;Değirmene gidiyorum.|{მჭირდება}
+dinle|{წისქვილი მე თვითონ მჭირდება.}|Değirmen bana kendime gerekli.|Değirmeni dün komşuya sattım.;Değirmen artık çok eski.;Ben kendim değirmene gidiyorum.|{მჭირდება}
 [test]
 sec|Prensin yoksulluğunu ne ele veriyor? (çıkarım)|yırtık ayakkabı|bıyık;balkon;bavul|Sahne notu.
-sec|Nataliaʼnın çıkışı neden zaferdir? (çıkarım)|Alınıp verilecek biri değil, kendi kararını veren biri.|Prensi zengin etti.;Çöpçatan oldu.;Balkonu satın aldı.|Bavul ve değirmen.
+sec|Nataliaʼnın çıkışı neden zaferdir? (çıkarım)|Alınıp verilecek biri değil, kendi kararını veren biri.|Prensi bir günde zengin etmeyi başaran biri.;Köyün en iyi çöpçatanı olmaya karar veren biri.;Evin balkonunu kendi parasıyla satın alan biri.|Bavul ve değirmen.
 sirala|“Prense gelin buldum.”|{თავადს საცოლე ვუპოვე.}|{თავადი}|Ona: {-ს}.
-sec|{(პაუზა.)} notu burada ne işe yarar?|Gülmecenin patlamasını hazırlar.|Oyunu bitirir.;Oyuncuyu dinlendirir.;Bilet satılır.|Sessizlik de konuşur.
+sec|{(პაუზა.)} notu burada ne işe yarar?|Gülmecenin patlamasını hazırlar.|Oyunun bittiğini haber verir.;Yorulan oyuncuyu dinlendirir.;Bu sırada bilet satılır.|Sessizlik de konuşur.
 sec|Yarış nasıl yükseliyor?|her replikte bir artırarak|susarak;ağlayarak;aynı sözü yineleyerek|İki ev, üç ev, bir değirmen.
 
 @ 6|Edebiyat|Gürcü tiyatrosu nasıl doğdu?
@@ -184,7 +184,7 @@ sec|“Hanuma”nın başkişisi ne iş yapar?|{მაჭანკალია}|
 dinle|{პიესაში ძმები სახლს იყოფენ.}|Oyunda kardeşler evi bölüşüyor.|Kardeşler ev yapıyor.;Kardeşler oyun yazıyor.;Ev kardeşlere büyük geliyor.|{იყოფენ}
 [test]
 sec|Hanumaʼda hangi iki şey pazara çıkar?|unvan ile para|ev ile bahçe;kılıç ile kitap;şarkı ile dans|Evlilikle değiş tokuş.
-sec|İlk oyunların komedi olması neden etkiliydi? (çıkarım)|Seyirci kendi yaşamını sahnede tanıdı.|Tragedya yasaktı.;Oyuncular ağlayamıyordu.;Salon küçüktü.|Kendi avlusu, kendi dili.
+sec|İlk oyunların komedi olması neden etkiliydi? (çıkarım)|Seyirci kendi yaşamını sahnede tanıdı.|O dönemde tragedya oynamak yasaktı.;Oyuncular sahnede ağlayamıyordu.;Tiyatro salonu çok küçüktü.|Kendi avlusu, kendi dili.
 sirala|“Tiflisʼte perde açıldı.”|{თბილისში ფარდა გაიხსნა.}|{გახსნა}|Kendiliğinden: {გაიხსნა}.
 sec|“Hanuma”dan hangi tür yapıt doğdu?|opera|destan;sözlük;gazete|{„ქეთო და კოტე“}
 esle|Eşleştir.|{დაარსება}=kuruluş;{წარმოდგენა}=temsil;{დაცინვა}=alay etme;{ოპერა}=opera||Tiyatronun tarihi.

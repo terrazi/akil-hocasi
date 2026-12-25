@@ -43,7 +43,7 @@ sec|{knight} başındaki {k} neden yazılır?|Eskiden okunurdu.|Süs için.;Yanl
 dinle|{The geese are in the field.}|Kazlar tarlada.|Kaz tarlada.;Konuklar tarlada.;Kazlar gölde.|{goose – geese}
 [test]
 sec|{thou} bugünkü İngilizcede neyin yerini tutardı?|tek kişiye “sen”|“onlar”;“biz”;“siz” (çoğul)|Yitirilen sen.
-sec|{foot → feet} değişiminin nedeni nedir?|Düşen ekin sesi köke iz bıraktı.|Yazıcı hatası.;Latince kuralı.;Uyak zorunluluğu.|Ünlü değişimi.
+sec|{foot → feet} değişiminin nedeni nedir?|Düşen ekin sesi köke iz bıraktı.|Yazıcıların yaptığı bir hataydı.;Latinceden alınan bir kuraldı.;Şiirde uyak kurma zorunluluğuydu.|Ünlü değişimi.
 sirala|“Öküzler tarlada duruyor.”|{The oxen are standing in the field.}|{is}|Çoğul: {oxen are}.
 sec|Hangi sözcükte eskiden okunan sessiz harf vardır?|{know}|{cat};{map};{sun}|{k}
 esle|Tekili çoğuluyla eşleştir.|{child}={children};{ox}={oxen};{goose}={geese};{foot}={feet}||Eski çoğullar.
@@ -70,12 +70,12 @@ anlat: Vurgu ayrımı: Ad olan {REcord}, fiil olan {reCORD}.
 [dene]
 sec|{date back to} ne demektir?|-e uzanmak (tarih)|randevuyu ertelemek;geri dönmek;tarihi silmek|{It dates back to …}
 sec|{ask – question – interrogate} sıralamasında en sert olan hangisidir?|{interrogate}|{ask};{question};üçü de aynı|Sorguya çekmek.
-dinle|{They found evidence of a settlement.}|Bir yerleşimin kanıtını buldular.|Bir yerleşim kurdular.;Tanığı buldular.;Bir anlaşma yaptılar.|{Evidence, settlement}
+dinle|{They found evidence of a settlement.}|Bir yerleşimin kanıtını buldular.|Orada yeni bir yerleşim kurdular.;Olayı gören tanığı buldular.;Komşularıyla bir anlaşma yaptılar.|{Evidence, settlement}
 [test]
 sec|{egg} ve {sky} hangi katmandan gelir?|Viking|Norman;Latin;Yunan|Kuzeyden gelenler.
 sec|{ancestor} kimdir?|ata|torun;komşu;kral|Senden önce gelen.
 sirala|“Kilise on birinci yüzyıla uzanır.”|{The church dates back to the eleventh century.}|{from}|{Date back to}
-sec|{survey} hangi iki anlama gelir?|ölçüm-inceleme ve anket|katman ve taş;fetih ve barış;kayıt ve silme|Bağlama bak.
+sec|{survey} hangi iki anlama gelir?|ölçüm-inceleme ve anket|toprak katmanı ve taş;fetih ve barış;kayıt ve silme|Bağlama bak.
 esle|Eşleştir.|{layer}=katman;{conquest}=fetih;{remains}=kalıntılar;{record}=kayıt||Kazıcının çantası.
 
 @ 4|Konuşma|Belgesel anlatımı
@@ -103,10 +103,10 @@ sec|Topraktaki koyu çizgi neydi?|{a wall}|{a road};{a river};{a snake}|{That li
 sec|Ne buldular?|{a comb}|{a crown};{a sword};{a coin}|Tarak.
 dinle|{Bear with me.}|Biraz sabret.|Ayı benimle.;Benimle gel.;Beni taşı.|Kibar bir rica.
 [test]
-sec|{Kings leave castles. Ordinary people leave combs.} neyi savunur? (çıkarım)|Tarih, küçük insanların izlerinde de okunur.|Krallar taranmaz.;Kaleler değersizdir.;Tarak kaleden pahalıdır.|Koşut yapı.
-sec|{Should I wipe my feet?} neden hem komik hem saygılı? (çıkarım)|Bin yıllık mutfağı hâlâ birinin evi gibi görüyor.|Ayakları kirli olduğu için utanıyor.;Tarladan çıkmak istiyor.;Doktora kızıyor.|Geçmişe konuk olmak.
+sec|{Kings leave castles. Ordinary people leave combs.} neyi savunur? (çıkarım)|Tarih, küçük insanların izlerinde de okunur.|Krallar saçlarını hiç taramazdı.;Eski kalelerin bugün hiç değeri yoktur.;Eski bir tarak kaleden daha pahalıdır.|Koşut yapı.
+sec|{Should I wipe my feet?} neden hem komik hem saygılı? (çıkarım)|Bin yıllık mutfağı hâlâ birinin evi gibi görüyor.|Ayakkabıları çok kirli olduğu için herkesten utanıyor.;Yağmurlu tarladan bir an önce çıkmak istiyor.;Dr Ames onu azarladığı için ona kızıyor.|Geçmişe konuk olmak.
 sirala|“Biri her yerde aramış olmalı.”|{Someone must have looked for it everywhere.}|{should}|Ünite 4: geçmişe çıkarım.
-sec|Belgesel neden {Standing in this field ...} diye başlar?|İzleyiciyi sahneye yerleştirmek için|Tarlayı satmak için;Dil bilgisi öğretmek için;Yağmuru anlatmak için|Birinci adım.
+sec|Belgesel neden {Standing in this field ...} diye başlar?|İzleyiciyi sahneye yerleştirmek için|Tarlayı izleyicilere satmak için;Dil bilgisi kuralı öğretmek için;O günkü yağmuru anlatmak için|Birinci adım.
 esle|Eşleştir.|{soil}=toprak;{comb}=tarak;{ditch}=hendek;{trowel}=mala||Kazı alanında.
 
 @ 5|Okuma|{The Village That Kept Its Name}
@@ -135,12 +135,12 @@ anlat: Bu metin bu ders için yazıldı, köy düşseldir. Ama yazmanın sorular
 anlat: Yer adı okumayı öğren: {-by} (köy, Viking: {Derby}), {-ton} (çiftlik: {Brighton}), {-ham} (yurt: {Nottingham}), {-chester} (Roma karargâhı: {Manchester}).
 anlat: Şimdi sen yaz: Bildiğin bir yerin adı ne saklıyor? Yer tarihi yaz: ad, ilk insanlar, değişim, bugün kalan iz. On iki cümle, en az iki ortaçlı yapı.
 [dene]
-sec|{Thornby} ne anlama gelir?|dikenli ağacın yanındaki çiftlik|kralın değirmeni;otoyol köyü;balıkçı limanı|{thorn + by}
+sec|{Thornby} ne anlama gelir?|dikenli ağacın yanındaki çiftlik|kralın eski su değirmeni;otoyolun kenarındaki yeni köy;balıkçıların küçük limanı|{thorn + by}
 sec|Yazman neyi yazmadı?|{the songs and jokes}|{the oxen};{the mills};{the fish}|Sayılamayanları.
 dinle|{It's in the name.}|Adının içinde.|Adı aynı.;Adım bu.;Adını bilmiyorum.|Kızın yanıtı.
 [test]
-sec|Kızın çizimi neyi gösteriyor? (çıkarım)|Sözcüklerin yok olan şeyleri yaşattığını|Kızın yalan söylediğini;Ağacın yeniden dikildiğini;Okulun eski olduğunu|Ağaç adda yaşıyor.
-sec|Yazar yazmanın yazmadıklarını neden sayıyor? (çıkarım)|Resmî kaydın yaşamın tümünü tutamadığını sezdirmek için|Yazmanın tembel olduğunu söylemek için;Latinceyi övmek için;Balıkların önemini anlatmak için|Sayı ve şarkı.
+sec|Kızın çizimi neyi gösteriyor? (çıkarım)|Sözcüklerin yok olan şeyleri yaşattığını|Kızın baştan beri yalan söylediğini;Ağacın aynı yere yeniden dikildiğini;Okul binasının çok eski olduğunu|Ağaç adda yaşıyor.
+sec|Yazar yazmanın yazmadıklarını neden sayıyor? (çıkarım)|Resmî kaydın yaşamın tümünü tutamadığını sezdirmek için|Yazmanın tembel ve dikkatsiz biri olduğunu göstermek için;Latincenin İngilizceden üstün olduğunu savunmak için;Köydeki balıkların önemini anlatmak için|Sayı ve şarkı.
 sirala|“Dört satır yazıp gitti.”|{Having written four lines, he rode away.}|{wrote}|{Having} + 3. biçim.
 sec|{Driving north, you will pass ...} ortacının öznesi kimdir?|{you}|{Thornby};{a small sign};{the road}|Ana cümlenin öznesi.
 sec|{-chester} ile biten bir kentte neyin izi beklenir?|bir Roma karargâhının|bir Viking gemisinin;bir Norman tiyatrosunun;bir otoyolun|{Manchester}
@@ -167,12 +167,12 @@ anlat: İki kitap, iki erk: Alfredʼin kitabı halka açılır, kendi diliyle ko
 anlat: Çeviri tartışması: {It's raining cats and dogs.} sözcüğü sözcüğüne “Kedi köpek yağıyor”, anlamı anlamına “Bardaktan boşanıyor”. Alfredʼin ikilemi bugün de çevirmenin ikilemidir!
 anlat: Şimdi sen yap: Üç Türkçe deyimi önce sözcüğü sözcüğüne, sonra anlamı anlamına İngilizceye çevir. Hangisi okuru gülümsetir, hangisi anlatır?
 [dene]
-sec|Alfred neden çeviri başlattı?|Latince bilen çok az kaldığı için|Fransızca öğrenmek için;Kitap satmak için;Vikingler istediği için|Kitapları insanlara getirmek.
+sec|Alfred neden çeviri başlattı?|Latince bilen çok az kaldığı için|Kendisi Fransızca öğrenmek için;Kitap satıp para kazanmak için;Vikingler ondan istediği için|Kitapları insanlara getirmek.
 sec|{Domesday} adı neye gönderme yapar?|Yargı Günüʼne|bir kubbeye;bir kente;bir çiçeğe|Karşı çıkılamaz kayıt.
 dinle|{He translated it sense for sense.}|Onu anlamı anlamına çevirdi.|Onu sözcüğü sözcüğüne çevirdi.;Onu hiç anlamadı.;Onu iki kez okudu.|{Sense for sense}
 [test]
-sec|Alfredʼin ve Williamʼın kitapları nasıl ayrılır? (çıkarım)|Biri halka bilgi verir, öteki halktan bilgi alır.|Biri uzun, öteki kısadır.;İkisi de şiirdir.;Biri yandı, öteki çalındı.|İki erk.
-sec|“Belge ne dendiğini gösterir” sözü neye karşı uyarır?|Her yazılana olduğu gibi inanmaya|Arşive gitmeye;Çeviri yapmaya;Latince öğrenmeye|Eleştirel okuma.
+sec|Alfredʼin ve Williamʼın kitapları nasıl ayrılır? (çıkarım)|Biri halka bilgi verir, öteki halktan bilgi alır.|Biri çok uzun, öteki yalnız bir sayfalıktır.;İkisi de uyaklı uzun şiirlerden oluşur.;Biri yangında yandı, öteki çalındı.|İki erk.
+sec|“Belge ne dendiğini gösterir” sözü neye karşı uyarır?|Her yazılana olduğu gibi inanmaya|Eski belgeler için arşive gitmeye;Yabancı dilden çeviri yapmaya;Okulda Latince öğrenmeye|Eleştirel okuma.
 sirala|“Kitapları insanlara getir.”|{Bring the books to the people.}|{take}|{Bring … to}
 sec|“Bardaktan boşanıyor” diye çevirmek hangi yöntemdir?|{sense for sense}|{word for word};{letter for letter};{line for line}|Anlamı anlamına.
 esle|Eşleştir.|{decay}=gerileme;{bishop}=piskopos;{treasury}=hazine;{judgement}=yargı||Eski çağın sözcükleri.

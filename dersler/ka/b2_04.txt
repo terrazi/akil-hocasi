@@ -39,14 +39,14 @@ anlat: Şimdiki zamana geçiş, sinemada yakın çekim gibidir. Sık kullanırsa
 anlat: Gözlem ({დაკვირვება}) ile yorumu ayır: “Çoban sopasına yaslandı” gözlem, “Yorgundu” yorumdur. Önce gözlemi ver, yorumu okur yapsın.
 soz: დაკვირვება = gözlem
 [dene]
-sec|Okuru sahnenin içine çeken zaman hangisidir?|canlı şimdiki zaman|gelecek;emir;dilek|Yakın çekim.
+sec|Okuru sahnenin içine çeken zaman hangisidir?|canlı şimdiki zaman|uzak gelecek zaman;sert emir kipi;dilek ve istek kipi|Yakın çekim.
 sec|“Elleri titriyordu” nedir?|gözlem|yorum;özet;başlık|Gördüğümüz şey.
-dinle|{მივდივარ და უცებ მთას ვხედავ!}|Gidiyorum ve birden dağı görüyorum!|Dağa gideceğim.;Dağı görmeden geçtim.;Dağ uzaktaydı.|Şimdiki zaman, canlılık.
+dinle|{მივდივარ და უცებ მთას ვხედავ!}|Gidiyorum ve birden dağı görüyorum!|Dağa gidiyorum, akşama varacağım!;Dağı görmeden geçip gittim!;Dağ birden gözden kayboldu!|Şimdiki zaman, canlılık.
 [test]
 sec|{ქარი უბერავდა} metinde ne işe yarar?|sahneyi kurar|sonucu bildirir;soru sorar;kişiyi tanıtır|Süren geçmiş.
 sec|Hangisi yorumdur?|“Çok üzgündü.”|“Yere bakıyordu.”;“Sesi alçaktı.”;“Çayını içmedi.”|Ötekiler gözlem.
 sirala|“Oturuyorum ve suya bakıyorum.”|{მე ვზივარ და წყალს ვუყურებ.}|{ვუყურებდი}|Canlı şimdiki zaman.
-sec|Şimdiki zamana geçiş neden seyrek yapılmalı?|Çok kullanılırsa etkisi kaybolur.|Yasaktır.;Okur anlamaz.;Yazım zordur.|Yakın çekim örneği.
+sec|Şimdiki zamana geçiş neden seyrek yapılmalı?|Çok kullanılırsa etkisi kaybolur.|Dil kuralları bunu tümüyle yasaklar.;Okur şimdiki zamanı hiç anlamaz.;Yazımı geçmiş zamandan zordur.|Yakın çekim örneği.
 esle|Eşleştir.|{აწმყო}=şimdiki zaman;{წარსული}=geçmiş;{დაკვირვება}=gözlem;{შთაბეჭდილება}=izlenim||Gezi yazısı.
 
 @ 3|Sözcük|Irmak, sınır, yurt
@@ -71,7 +71,7 @@ soz: წამალი = ilaç
 [dene]
 sec|{სამშობლო} hangi sözcükten kurulur?|{მშობელი}|{მოძმე};{სამი};{მდინარე}|Doğuran, doğulan yer.
 sec|Dünyayı gezen kişiye ne denir?|{მოგზაური}|{მეზობელი};{მწყემსი};{მძღოლი}|Gezgin.
-dinle|{მდინარე ჩქარა მიედინება.}|Irmak hızlı akıyor.|Irmak kurudu.;Irmak dondu.;Irmağı geçtik.|{მიედინება}
+dinle|{მდინარე ჩქარა მიედინება.}|Irmak hızlı akıyor.|Irmak yazın kurudu.;Irmak kışın dondu.;Irmağı yüzerek geçtik.|{მიედინება}
 [test]
 sec|{უძრავი} sözcüğünün karşıtı olabilecek hangisidir?|{მოძრავი}|{მაღალი};{ცივი};{მშვიდი}|Kıpırtısız – hareketli.
 sec|{უცხოეთი} neresidir?|yabancı ülke|köy;sınır;deniz kıyısı|{უცხო} yabancı.
@@ -101,12 +101,12 @@ anlat: Şimdi sen konuş: Uzun bir ayrılıktan sonra bir yere (ev, okul, köy) 
 [dene]
 sec|Tina ne zamandır uzaktaydı?|{ოთხი წელი}|{ოთხი თვე};{ერთი წელი};{ათი წელი}|Dört yıl.
 sec|Yolcuya göre anne Tinaʼyı neyle karşılayacak?|{ცრემლით}|{წიგნით};{სიჩუმით};{კითხვით}|Gözyaşıyla.
-dinle|{საზღვარი აქ გადის.}|Sınır buradan geçiyor.|Sınır kapalı.;Sınırı geçtik.;Sınır çok uzak.|{გადის} geçiyor.
+dinle|{საზღვარი აქ გადის.}|Sınır buradan geçiyor.|Sınır bugün kapalı.;Sınırı dün geçtik.;Sınır buraya çok uzak.|{გადის} geçiyor.
 [test]
-sec|Tinaʼnın sorusunda hangi korku saklı? (çıkarım)|Ülkesine yabancılaşmış olma korkusu|yol parasının yetmemesi;annesinin kızması;ırmakta boğulma|İki yönlü soru.
-sec|{სახე შეგეცვალათ} sözü neyi gösterir? (çıkarım)|Sınırı geçince duygularının yüzüne yansıdığını|Hastalandığını;Yaşlandığını;Boyandığını|Su aynı, insan değil.
+sec|Tinaʼnın sorusunda hangi korku saklı? (çıkarım)|Ülkesine yabancılaşmış olma korkusu|Yol parasının yetmemesi korkusu;Annesinin ona kızması korkusu;Irmakta boğulma korkusu|İki yönlü soru.
+sec|{სახე შეგეცვალათ} sözü neyi gösterir? (çıkarım)|Sınırı geçince duygularının yüzüne yansıdığını|Yolda üşütüp hastalandığını, solduğunu;Bir günde birden yaşlanıverdiğini;Tiyatro için yüzünün boyandığını|Su aynı, insan değil.
 sirala|“Su burada da aynı.”|{წყალი აქაც იგივეა.}|{წყალს}|{აქ} + {-ც}
-sec|Tinaʼnın {„და ხაჭაპურით!“} sözü konuşmaya ne katar?|gerilimi gülümsemeyle yumuşatır|konuyu kapatır;tartışma başlatır;bilgi verir|Denge.
+sec|Tinaʼnın {„და ხაჭაპურით!“} sözü konuşmaya ne katar?|gerilimi gülümsemeyle yumuşatır|konuyu tümüyle kapatır;sert bir tartışma başlatır;yemek hakkında bilgi verir|Denge.
 sec|{რამდენი ხანია} ne sorar?|ne zamandır|kaç kişi;ne kadar para;kaçıncı|Süre.
 
 @ 5|Okuma|Dağ ile ırmak
@@ -140,13 +140,13 @@ anlat: Üstü çizilen satır küçük bir ayrıntı gibi görünür, ama metnin
 anlat: Şimdi sen yaz: Bir yer hakkında önce yanlış, sonra düzelttiğin bir izlenimi anlat. Bir satırın üstünü çiz! On iki cümle, en az bir canlı şimdiki zaman.
 [dene]
 sec|Anlatıcı nerede oturuyor?|{მდინარის ნაპირას}|{მთის მწვერვალზე};{სახლში};{ხიდზე}|Irmağın kıyısında.
-sec|Defterde neyin üstünü çizdi?|dağ hakkındaki cümlenin|çobanın adının;ırmağın resminin;tarihin|{„მთა ამაყია და ცივი“}
+sec|Defterde neyin üstünü çizdi?|dağ hakkındaki cümlenin|yaşlı çobanın adının;çizdiği ırmak resminin;sayfadaki tarihin|{„მთა ამაყია და ცივი“}
 dinle|{თოვლი დნება.}|Kar eriyor.|Kar yağıyor.;Kar temiz.;Kar dondu.|{დნება} eriyor.
 [test]
-sec|Çobanın yanıtı neden güçlü? (çıkarım)|Karşıt sandığımız iki şeyin bir olduğunu gösteriyor.|Dağı ırmaktan çok sevdiğini söylüyor.;Soruyu anlamadığını gösteriyor.;Sürüsünü övüyor.|Dağ olmasa ırmak olmaz.
-sec|{„მთაც მოდის, ოღონდ ნელა“} ne demektir? (çıkarım)|Durağan görünen de kendi hızında değişir.|Dağ deprem yapıyor.;Dağa çıkmak zordur.;Irmak dağa akar.|Kar → ırmak.
+sec|Çobanın yanıtı neden güçlü? (çıkarım)|Karşıt sandığımız iki şeyin bir olduğunu gösteriyor.|Dağı ırmaktan çok daha fazla sevdiğini söylüyor.;Sorulan soruyu hiç anlamadığını gösteriyor.;Kendi sürüsünü ve köpeklerini övüyor.|Dağ olmasa ırmak olmaz.
+sec|{„მთაც მოდის, ოღონდ ნელა“} ne demektir? (çıkarım)|Durağan görünen de kendi hızında değişir.|Dağın altında her gece deprem olur.;Dağa çıkmak yavaş ve zor bir iştir.;Irmağın suyu geri dağa doğru akar.|Kar → ırmak.
 sirala|“Ben defterimi açtım.”|{მე რვეული გავხსენი.}|{რვეულს}|2. dizi: nesne yalın.
-sec|{ჩემი კითხვა უცებ პატარა გახდა} hangi duyguyu anlatır?|alçakgönüllü bir uyanışı|öfkeyi;sevinç çığlığını;korkuyu|Soru değil, bakış küçülmüştü.
+sec|{ჩემი კითხვა უცებ პატარა გახდა} hangi duyguyu anlatır?|alçakgönüllü bir uyanışı|büyük bir öfkeyi;coşkulu bir sevinç çığlığını;karanlık bir korkuyu|Soru değil, bakış küçülmüştü.
 sec|İlk paragrafta neden şimdiki zaman kullanılmış?|Okuru sahnenin yanına oturtmak için.|Olay gelecekte geçtiği için.;Yazar geçmişi bilmediği için.;Çeviri olduğu için.|Yakın çekim.
 
 @ 6|Edebiyat|{„მგზავრის წერილები“}: Bir Yolcunun Mektupları
@@ -168,14 +168,14 @@ anlat: Dağlı Lelt Ğunia kendi ağzıyla konuşur. Yazar onun dilini düzeltme
 anlat: Türün adı {მოგზაურობის ჟანრი} (gezi yazısı). Üç katmanı vardır: yol (dışarıda ne var?), karşılaşma (kim konuşuyor?), düşünce (ben nasıl değiştim?). “Dağ ile ırmak” metninde üçünü de bul!
 anlat: Karşılaştır: Ilia dağı soğuk, ırmağı canlı bulur. Bizim gezginimiz de öyle başlar, ama çobanı dinleyince değiştirir. Metinler birbirleriyle konuşur!
 [dene]
-sec|“Terek içenler” kimlerdi?|öğrenim için ırmağı geçip dönen genç kuşak|ırmakta balık tutanlar;çobanlar;tüccarlar|{თერგდალეულები}
+sec|“Terek içenler” kimlerdi?|öğrenim için ırmağı geçip dönen genç kuşak|ırmak kıyısında gece gündüz balık tutanlar;sürüsünü ırmaktan geçiren dağ çobanları;kervanla ipek taşıyan tüccarlar|{თერგდალეულები}
 sec|Yolcu dağda kiminle tanışır?|{ლელთ ღუნიასთან}|{ლუარსაბთან};{აკაკისთან};{მართასთან}|Hevili dağlı.
 dinle|{თერგი ცოცხალი მდინარეა.}|Terek canlı bir ırmaktır.|Terek kuru bir ırmaktır.;Terek uzak bir dağdır.;Terek eski bir köprüdür.|{ცოცხალი} canlı.
 [test]
-sec|Yazar dağlının ağzını neden düzeltmeden yazdı? (çıkarım)|Halkın gerçek sesini edebiyata taşımak için.|Yanlışlarını göstermek için.;Zamanı olmadığı için.;Dağlı istemediği için.|Yeni bir adım.
+sec|Yazar dağlının ağzını neden düzeltmeden yazdı? (çıkarım)|Halkın gerçek sesini edebiyata taşımak için.|Dağlıların dil yanlışlarını göstermek için.;Metni düzeltecek zamanı olmadığı için.;Dağlı adam düzeltmesini istemediği için.|Yeni bir adım.
 sec|Gezi yazısının üç katmanı hangileridir?|yol, karşılaşma, düşünce|bilet, otel, yemek;giriş, gelişme, uyak;harita, tarih, imza|Dışarısı – öteki – ben.
 sirala|“Genç adam yurduna dönüyor.”|{ახალგაზრდა კაცი სამშობლოში ბრუნდება.}|{კაცმა}|{ბრუნდება}: yapan yalın.
-sec|Irmağı geçmek neden “düşünsel eşik” sayılır? (çıkarım)|Giden, yeni düşüncelerle değişmiş olarak dönüyordu.|Irmak çok derindi.;Orada okul vardı.;Köprü pahalıydı.|Coğrafya ve düşünce.
+sec|Irmağı geçmek neden “düşünsel eşik” sayılır? (çıkarım)|Giden, yeni düşüncelerle değişmiş olarak dönüyordu.|Irmak çok derindi, geçen herkes ıslanıyordu.;Tam ırmağın kıyısında büyük bir okul vardı.;Köprüden geçmek o dönemde çok pahalıydı.|Coğrafya ve düşünce.
 esle|Eşleştir.|{ადრეული}=erken dönem;{შორეული}=uzak;{ცოცხალი}=canlı;{მოხევე}=Hevili dağlı||Mektupların dünyası.
 
 @@ünite testi

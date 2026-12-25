@@ -15,13 +15,13 @@ orn: ნებისმიერი წიგნი აიღე. = İstediğin 
 soz: ნებისმიერი = herhangi bir, hangisi olursa
 [dene]
 sec|Kapıda sesler var, soruyorsun: “Biri mi geldi?” Hangisi?|{ვინმე მოვიდა?}|{ვიღაც მოვიდა!};{არავინ მოვიდა?};{ყველა მოვიდა?}|Soruda {-მე}.
-sec|{სადღაც} ne demektir?|(belli) bir yerde|hiçbir yerde;her yerde;nerede|{-ღაც}
+sec|{სადღაც} ne demektir?|(belli) bir yerde|(hiç) bir yerde değil;her yerde birden;(tam) nerede|{-ღაც}
 dinle|{არასოდეს მითქვამს!}|Hiçbir zaman söylemedim!|Bir zamanlar söylemiştim!;Her zaman söylerim!;Ne zaman söyledim?|{არასოდეს}
 [test]
 sec|Boşluğa ne gelir? {___ გინდა? ჩაი, ყავა?}|{რამე}|{არაფერი};{სადმე};{არსად}|Herhangi bir şey.
 sec|Boşluğa ne gelir? {ეს სახე ___ მინახავს ...}|{სადღაც}|{სადმე};{არსად};{ოდესმე}|Bir yerde gördüm ama neresi?
 sirala|“Bugün kimse gelmedi.”|{დღეს არავინ მოსულა.}|{ვინმე}|Olumsuzda {არავინ}.
-sec|{ნებისმიერი} ne anlatır?|hangisi olursa olsun|hiçbiri;yalnız biri;ikisi|Seçim serbest.
+sec|{ნებისმიერი} ne anlatır?|hangisi olursa olsun|hiçbiri olmasın;yalnız bir tanesi;ikisi birden|Seçim serbest.
 esle|Üçlüleri eşleştir.|{ვიღაც}={არავინ};{რაღაც}={არაფერი};{სადღაც}={არსად};{ოდესღაც}={არასოდეს}||Belli ↔ hiç.
 
 @ 2|Dil Bilgisi|İroni ve “değil, …”
@@ -45,9 +45,9 @@ sec|Bütün gün yatan birine {რა შრომისმოყვარეა
 dinle|{მე კი არა, შენ დაგავიწყდა!}|Ben değil, sen unuttun!|Ben unuttum, sen değil!;İkimiz de unuttuk!;Unutma beni!|{მე კი არა}
 [test]
 sec|Boşluğa ne gelir? {არა მე, ___ ის დაბრუნდა.}|{არამედ}|{თუმცა};{რადგან};{ამიტომ}|{არა … არამედ …}
-sec|İroni ile yalanı ayıran nedir?|İroni yapan anlaşılmak ister.|İroni hep kısadır.;Yalan komiktir.;Ayıran bir şey yoktur.|Yalancı gizler.
+sec|İroni ile yalanı ayıran nedir?|İroni yapan anlaşılmak ister.|İroni her zaman daha kısadır.;Yalan her zaman komiktir.;Aralarında hiç fark yoktur.|Yalancı gizler.
 sirala|“Bu ev değil, saray!”|{ეს სახლი კი არა, სასახლეა!}|{არამედ}|Günlük kalıp.
-sec|İroninin ipuçlarından biri hangisidir?|duruma uymayan aşırı övgü|kısa cümle;büyük harf;soru sözcüğü|Uyumsuzluk.
+sec|İroninin ipuçlarından biri hangisidir?|duruma uymayan aşırı övgü|çok kısa kurulmuş cümle;büyük harfle yazılan ad;sonda duran soru sözcüğü|Uyumsuzluk.
 sec|{მას არა ფული, არამედ დრო აკლდა.} Eksik olan neydi?|zaman|para;ikisi de;hiçbiri|{არამედ}ʼden sonrası doğrudur.
 
 @ 3|Sözcük|Huy aynası
@@ -100,15 +100,15 @@ kon: ცოლი: საბანი შენს გვერდითაა! 
 anlat: Güldüren ne? {ვინმე} (herhangi biri) sözü! İkisi de “birinin” derken “ben değil” demek istiyor. Belirsizlik sözcüğü, sorumluluktan kaçmanın en kibar yoludur.
 anlat: Şimdi sen konuş: “{ვინმემ უნდა …}” diye başlayan bir ev içi sahne kur. Kimse açıkça “yapmam” demesin!
 [dene]
-sec|Karı koca neyi yapmak istemiyor?|pencereyi kapatmayı|yemek yapmayı;uyumayı;konuşmayı|{ფანჯარა ღიაა.}
+sec|Karı koca neyi yapmak istemiyor?|pencereyi kapatmayı|akşam yemeği yapmayı;erkenden uyumayı;birbiriyle konuşmayı|{ფანჯარა ღიაა.}
 sec|Kocanın önceki gün yaptığı “iş” neydi?|pencereyi açmak|pencereyi kapatmak;karı küremek;battaniye almak|{გუშინწინ გავაღე!}
 dinle|{საბანი მომაწოდე.}|Battaniyeyi bana uzat.|Battaniyeyi kaldır.;Battaniye nerede?;Battaniye ıslak.|{მომაწოდე}
 [test]
-sec|{ვინმემ უნდა დახუროს} cümlesinin gerçek anlamı ne? (çıkarım)|Ben kapatmayacağım, sen kapat.|Kim olursa kapatabilir.;Pencere bozuk.;Kapatmak yasak.|Örtük söz.
-sec|{ლამაზია, არა?} sözü neyi gösterir? (çıkarım)|Kalkmamak için durumu güzelleştirdiklerini.|Karı ilk kez gördüklerini.;Barıştıklarını.;Üşümediklerini.|Bahaneye övgü.
+sec|{ვინმემ უნდა დახუროს} cümlesinin gerçek anlamı ne? (çıkarım)|Ben kapatmayacağım, sen kapat.|Pencereyi kim isterse o kapatabilir.;Pencerenin kolu bozuk, kapanmaz.;Kapatmak bu evde yasak.|Örtük söz.
+sec|{ლამაზია, არა?} sözü neyi gösterir? (çıkarım)|Kalkmamak için durumu güzelleştirdiklerini.|Karın yağdığını ilk kez gördüklerini.;Kavgadan sonra sonunda barıştıklarını.;Odada hiç üşümediklerini.|Bahaneye övgü.
 sirala|“Birinin pencereyi kapatması gerek.”|{ვინმემ ფანჯარა უნდა დახუროს.}|{არავინ}|{უნდა} + istek biçimi, yapan {-მ}.
 sec|{დიდი საქმე!} burada nasıl söylenir?|alaycı|hayran;korkulu;resmî|Küçümseme.
-sec|Sahnenin gülünçlüğü neye dayanır?|küçücük işe gösterilen büyük dirence|yüksek sese;yanlış sözcüğe;hızlı konuşmaya|Orantısızlık.
+sec|Sahnenin gülünçlüğü neye dayanır?|küçücük işe gösterilen büyük dirence|oyuncuların sesini çok yükseltmesine;yanlış söylenen bir sözcüğe;herkesin çok hızlı konuşmasına|Orantısızlık.
 
 @ 5|Okuma|Bay Yarın
 resim: foto/1f6cb
@@ -143,14 +143,14 @@ anlat: Şimdi sen yaz: Bir huyu (acelecilik, dedikodu, unutkanlık) konuşan adl
 soz: ადგენს = (plan) yapıyor, düzenliyor
 [dene]
 sec|Bay Yarın bütün gün ne yapar?|{გეგმებს ადგენს}|{სახურავს აკეთებს};{წიგნს წერს};{სპორტს მისდევს}|Plan.
-sec|Yağmur yağınca ne yapar?|kova koyup tavanı izler|çatıyı onarır;komşuyu çağırır;listeyi yırtar|{ვედროს დგამს}
-dinle|{დღესვე დავიწყოთ!}|Hemen bugün başlayalım!|Yarın başlarız!;Bugün bitirelim!;Bugün dinlenelim!|{დღესვე}
+sec|Yağmur yağınca ne yapar?|kova koyup tavanı izler|çatıya çıkıp onarır;komşusunu yardıma çağırır;listeyi yırtıp atar|{ვედროს დგამს}
+dinle|{დღესვე დავიწყოთ!}|Hemen bugün başlayalım!|Yarın sabah başlarız!;Bugün bitirelim artık!;Bugün iyice dinlenelim!|{დღესვე}
 [test]
-sec|Komşunun önerisi onu neden korkuttu? (çıkarım)|Planın gerçekten yapılması gerekecekti.|Komşusunu sevmiyordu.;Çatıya çıkmak yasaktı.;Parası yoktu.|{გაფითრდა}
-sec|{საბედნიეროდ, სია გადარჩა} cümlesindeki ironi nedir? (çıkarım)|Asıl değerli olan yıkılmış, değersiz olan kurtulmuş.|Liste çok pahalıydı.;Tavan zaten eskiydi.;Liste yanmıştı.|Yanlış öncelik.
+sec|Komşunun önerisi onu neden korkuttu? (çıkarım)|Planın gerçekten yapılması gerekecekti.|Komşusunu öteden beri sevmiyordu.;Çatıya çıkmak köyde yasaktı.;Cebinde hiç parası yoktu.|{გაფითრდა}
+sec|{საბედნიეროდ, სია გადარჩა} cümlesindeki ironi nedir? (çıkarım)|Asıl değerli olan yıkılmış, değersiz olan kurtulmuş.|Liste çok pahalı bir kâğıda yazılmıştı, ona üzüldü.;Tavan zaten çok eskiydi, kimse önem vermedi.;Liste aslında çoktan yanmıştı.|Yanlış öncelik.
 sirala|“Konuklar listeyi tablo gibi inceler.”|{სტუმრები სიას სურათივით ათვალიერებენ.}|{ხედავენ}|1. ünitedeki ince ayrım!
-sec|Kahramanın adı neden {ხვალინდელი}?|Her işi yarına bıraktığı için.|Yarın doğduğu için.;Geleceği bildiği için.;Yarın taşınacağı için.|Konuşan ad.
-sec|Taşlamada anlatıcının tonu nasıldır?|ciddi görünür, sezdirir|öfkeyle bağırır;ağlar;hiç konuşmaz|Göz kırpma.
+sec|Kahramanın adı neden {ხვალინდელი}?|Her işi yarına bıraktığı için.|Ayın son günü doğduğu için.;Geleceği görebildiği için.;Yarın başka eve taşınacağı için.|Konuşan ad.
+sec|Taşlamada anlatıcının tonu nasıldır?|ciddi görünür, sezdirir|öfkeyle bağırır, suçlar;sürekli ağlar, yakınır;hiç konuşmaz, susar|Göz kırpma.
 
 @ 6|Edebiyat|{„კაცია-ადამიანი?!“}: İnsan mı bu?!
 resim: foto/1f4d6
@@ -179,10 +179,10 @@ sec|Öykünün kahramanı kimdir?|{ლუარსაბ თათქარი�
 sec|Başlıktaki iki işaret hangileridir?|soru ve ünlem|nokta ve virgül;tırnak ve ayraç;iki nokta ve çizgi|{?!}
 dinle|{ეს სიცილი მწარეა.}|Bu gülüş acıdır.|Bu yemek acı.;Bu gülüş tatlıdır.;Kimse gülmüyor.|{მწარე} acı.
 [test]
-sec|Baştaki atasözü yazarın tutumunu nasıl açıklar? (çıkarım)|Eleştirisi dostçadır, iyileştirmek ister.|Okuru düşman sayar.;Gizlice dedikodu yapar.;Eleştiriden kaçar.|Dostu yüzüne karşı kına.
-sec|Eleştirel gerçekçilikte ev ve eşya neden ayrıntılı anlatılır?|Kişinin yaşamını ve huyunu gösterdiği için.|Sayfa doldurmak için.;Satmak için.;Eşya kahraman olduğu için.|Göstermek, söylememek.
+sec|Baştaki atasözü yazarın tutumunu nasıl açıklar? (çıkarım)|Eleştirisi dostçadır, iyileştirmek ister.|Okuru düşman sayar, ona öfkeyle saldırır.;Herkesin arkasından gizlice dedikodu yapar.;Eleştiriden kaçar, yalnız över.|Dostu yüzüne karşı kına.
+sec|Eleştirel gerçekçilikte ev ve eşya neden ayrıntılı anlatılır?|Kişinin yaşamını ve huyunu gösterdiği için.|Kitabın sayfa sayısını artırmak için.;Eşyaları okura satmaya çalıştığı için.;Eşyalar öykünün kahramanı olduğu için.|Göstermek, söylememek.
 sirala|“Luarsab kötü biri değildir.”|{ლუარსაბი ბოროტი კაცი არ არის.}|{კაცს}|Ad cümlesi.
-sec|Yazara göre “insan” olmak nedir? (çıkarım)|Emek ve düşünceyle hak edilen bir şey|soylu doğmak;çok yemek;zengin olmak|Başlıktaki soru.
+sec|Yazara göre “insan” olmak nedir? (çıkarım)|Emek ve düşünceyle hak edilen bir şey|Yalnız soylu ailede doğana verilen bir ad;Çok yiyip iyi uyumakla gelen bir rahatlık;Zengin olunca kazanılan bir hak|Başlıktaki soru.
 esle|Eşleştir.|{სატირული}=yergili;{მტერი}=düşman;{მოყვარე}=dost;{მწარე}=acı||Yerginin sözcükleri.
 
 @@ünite testi
@@ -192,7 +192,7 @@ dinle|{ეს ბინა კი არა, სასახლეა!}|Bu daire
 sirala|“İstediğin kitabı al.”|{ნებისმიერი წიგნი აიღე.}|{არცერთი}|{ნებისმიერი}
 sec|{ამპარტავანი} nasıl biridir?|kibirli|cimri;saf;inatçı|Karşıtı {თავმდაბალი}.
 sec|{გუშინწინ} ne zamandır?|önceki gün|dün akşam;yarından sonra;geçen yıl|Dünden önce.
-sec|“İnsan mı bu?!” hangi akımın örneğidir?|eleştirel gerçekçilik|romantizm;destan;fabl|Tipik kişi, ayrıntılı çevre.
+sec|“İnsan mı bu?!” hangi akımın örneğidir?|eleştirel gerçekçilik|romantik şiir akımı;eski kahramanlık destanı;hayvanlı kısa fabl|Tipik kişi, ayrıntılı çevre.
 dinle|{მთელი დღე გეგმებს ადგენს.}|Bütün gün plan yapar.|Bütün gün çalışır.;Bütün gün uyur.;Planı bozdu.|{გეგმა} plan.
 esle|Eşleştir.|{ჭერი}=tavan;{სია}=liste;{ნაბიჯი}=adım;{საბანი}=battaniye||Ünitenin sözcükleri.
 yaz|“Ayna” sözcüğünü Gürcüce yaz.|{სარკე}||{ს ა რ კ ე}

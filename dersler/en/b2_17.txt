@@ -13,12 +13,12 @@ anlat: Tanıma ipuçları: geçmiş zaman + {now, tomorrow, here}: {Tomorrow was
 orn: She looked at the clock. He would not come now. = Saate baktı. Artık gelmezdi.
 anlat: Jane Austen bu yolu ironi için, Joyce kişinin zihnine sokulmak için kullanır: Anlatıcı, anlattığı kişinin sözcükleriyle konuşmaya başlar.
 [dene]
-sec|Hangisi özgür dolaylıdır?|{She closed the letter. Why had he lied?}|{"Why did he lie?" she asked.};{She asked why he had lied.};{She wrote a letter.}|Tırnak yok, soru var.
-sec|{Tomorrow was Monday.} neden ilginçtir?|Geçmiş zaman ile kişinin “yarın”ı birleşir.|Dil bilgisi yanlıştır.;Pazartesi yoktur.;Gelecek anlatılır.|İki ses.
+sec|Hangisi özgür dolaylıdır?|{She closed the letter. Why had he lied?}|{"Why did he lie to me?" she asked.};{She asked him why he had lied to her.};{She wrote him a long letter.}|Tırnak yok, soru var.
+sec|{Tomorrow was Monday.} neden ilginçtir?|Geçmiş zaman ile kişinin “yarın”ı birleşir.|Dil bilgisi yönünden bütünüyle yanlıştır.;O takvimde pazartesi günü yoktur.;Uzak bir gelecek anlatılır.|İki ses.
 dinle|{He would not come now.}|Artık gelmezdi.|Şimdi geliyor.;Hemen gelmesini istedi.;Gelmeyi unuttu.|{now} + geçmiş.
 [test]
 sec|Özgür dolaylı anlatımda kişi zamiri nasıldır?|{he} ya da {she}|yalnız {I};yalnız {you};zamir yoktur|Anlatıcının kişisi.
-sec|{He looked at his shoes. Of course they were wet. They were always wet.} kimin sesidir?|kahramanın, anlatıcının ağzından|ayakkabıcının;okurun;hava durumunun|{Of course}
+sec|{He looked at his shoes. Of course they were wet. They were always wet.} kimin sesidir?|kahramanın, anlatıcının ağzından|dükkândaki ayakkabıcının kendi sesi;kitabı okuyan kişinin sesi;radyodaki hava durumunun|{Of course}
 sirala|“Ne aptaldı!”|{What a fool he was!}|{is}|Ünlem + geçmiş.
 sec|Bu yöntem okura ne sağlar? (çıkarım)|Zihne girer ama kararı kendisi verir.|Olayın özetini hızlıca alır.;Yazarın adresini öğrenir.;Kişiyi hiç tanımaz.|Yakın ve bağımsız.
 sec|Dolaysız {"I am late!" he thought.} nasıl özgür dolaylı olur?|{He was late!}|{I am late, he thought.};{He thinks I am late.};{Late am I!}|Zaman ve kişi kayar.
@@ -40,13 +40,13 @@ anlat: Aydınlanma anı ({epiphany}): Küçük bir şey (bir ses, bir ışığı
 soz: epiphany = ani kavrayış, aydınlanma anı
 [dene]
 sec|Yazar ne yapar, okur ne yapar?|{implies / infers}|{infers / implies};{hides / sleeps};{asks / answers}|Atan ve tutan.
-sec|{epiphany} nedir?|küçük bir anda gelen kavrayış|büyük bir savaş;bir şarkı türü;uzun açıklama|Bakış değişir.
+sec|{epiphany} nedir?|küçük bir anda gelen kavrayış|yıllarca süren büyük bir savaş;halk arasında bir şarkı türü;sayfalarca uzun bir açıklama|Bakış değişir.
 dinle|{Drink your tea.}|Çayını iç.|Çay içer misin?;Çayın bitti.;Çayı kim yaptı?|Konuyu kapatan söz.
 [test]
-sec|{He was always very ... Well. Drink your tea.} konuşan ne yapıyor? (çıkarım)|Söylemek istemediği bir şeyi yarıda kesiyor.|Çayı övüyor.;Kişiyi tanımıyor.;Şaka yapıyor.|Yarım söz.
-sec|Anlatıcının tozdan üç kez söz etmesi ne sezdirebilir?|değişmeyen, durgun bir yaşamı|temizlik reklamını;yağmurlu havayı;zengin bir evi|Fazla ayrıntı.
+sec|{He was always very ... Well. Drink your tea.} konuşan ne yapıyor? (çıkarım)|Söylemek istemediği bir şeyi yarıda kesiyor.|Önündeki çayın tadını övüyor.;Sözü edilen kişiyi hiç tanımıyor.;Karşısındakine şaka yapıyor.|Yarım söz.
+sec|Anlatıcının tozdan üç kez söz etmesi ne sezdirebilir?|değişmeyen, durgun bir yaşamı|yeni bir temizlik ürününün reklamını;dışarıdaki yağmurlu havayı;çok zengin bir evi|Fazla ayrıntı.
 sirala|“Yaşlı olduğunu sezdirdi.”|{He implied that she was old.}|{inferred}|Konuşan sezdirir.
-sec|Yanıtlanmayan soru metinde neden kalır?|Yanıtın verilememesi de bir bilgidir.|Yazar unutmuştur.;Sayfa bitmiştir.;Soru önemsizdir.|Boşluk konuşur.
+sec|Yanıtlanmayan soru metinde neden kalır?|Yanıtın verilememesi de bir bilgidir.|Yazar yanıtı yazmayı unutmuştur.;Sayfada yazacak yer kalmamıştır.;Soru zaten çok önemsizdir.|Boşluk konuşur.
 esle|Eşleştir.|{gap}=boşluk;{hint}=ipucu;{silence}=sessizlik;{imply}=sezdirmek||Söylenmeyenin sözlüğü.
 
 @ 3|Sözcük|Kent, an, suskunluk
@@ -68,7 +68,7 @@ anlat: Durma fiilleri ailesi: {stop} (dur), {pause} (ara ver), {linger} (ayrıla
 orn: He lingered at the gate. = Bahçe kapısında oyalandı.
 orn: She waited in vain. = Boşuna bekledi.
 [dene]
-sec|{linger} ne anlatır?|ayrılmak istemeyip oyalanmayı|koşmayı;sevinmeyi;çalışmayı|Kapıda kalmak.
+sec|{linger} ne anlatır?|ayrılmak istemeyip oyalanmayı|hızlı hızlı koşmayı;yüksek sesle sevinmeyi;geceleri çalışmayı|Kapıda kalmak.
 sec|{in vain} ne demektir?|boşuna|kibirle;damarda;içtenlikle|Sonuçsuz.
 dinle|{She waited in vain.}|Boşuna bekledi.|Trende bekledi.;Kibirle bekledi.;Uzun süre beklemedi.|{In vain}
 [test]
@@ -103,10 +103,10 @@ sec|Frank nerede görülmüş?|{at the station}|{at the table};{at school};{at s
 sec|Teyze konuyu değiştirmek için neyi kullanıyor?|yemeği|havayı;müziği;saati|{Potatoes, salt}
 dinle|{He asked how we all were.}|Hepimizin nasıl olduğunu sordu.|Hepimize nerede olduğumuzu sordu.;Kaç kişi olduğumuzu sordu.;Hepimiz ona sorduk.|{how we were}
 [test]
-sec|{He asked, and then he asked again.} ne sezdirir? (çıkarım)|Asıl merak ettiği tek bir kişi vardı.|Kulağı iyi duymuyordu.;Unutkandı.;Yolunu kaybetmişti.|İkinci soru Maggie için.
-sec|Teyzenin son sözündeki duraksama neyi ele verir? (çıkarım)|Kendisini kaptırıp yanlış bir şey yaptığını fark ettiğini|Tuzun bittiğini;Maggieʼyi tanımadığını;Karnının doyduğunu|{No. No, of course …}
+sec|{He asked, and then he asked again.} ne sezdirir? (çıkarım)|Asıl merak ettiği tek bir kişi vardı.|Kulakları iyi duymadığı için yineledi.;Az önce sorduğunu hemen unuttu.;Kentte yolunu kaybetmişti.|İkinci soru Maggie için.
+sec|Teyzenin son sözündeki duraksama neyi ele verir? (çıkarım)|Kendisini kaptırıp yanlış bir şey yaptığını fark ettiğini|Sofradaki tuzun birden bittiğini anladığını;Maggieʼyi aslında hiç tanımadığını sezdiğini;Karnının çoktan doyduğunu fark ettiğini|{No. No, of course …}
 sirala|“Yıllardır tuz kullanmıyorum.”|{I haven't taken salt for years.}|{since}|Süre: {for}
-sec|İyi bir çıkarım nasıl savunulur?|metindeki ipuçlarının çoğunu açıklayarak|en ilginç yanıtı seçerek;yazara sorarak;sesi yükselterek|Kanıt.
+sec|İyi bir çıkarım nasıl savunulur?|metindeki ipuçlarının çoğunu açıklayarak|akla gelen en ilginç yanıtı seçerek;kitabın yazarına mektupla sorarak;tartışırken sesi yükselterek|Kanıt.
 esle|Eşleştir.|{mention}=sözünü etmek;{gate}=bahçe kapısı;{station}=istasyon;{potatoes}=patates||Sofranın sözcükleri.
 
 @ 5|Okuma|{The Last Lamp}
@@ -142,10 +142,10 @@ sec|Vazolar neden alınamazdı?|{They cost too much.}|{They were broken.};{They 
 dinle|{Half the lamps were already out.}|Lambaların yarısı sönmüştü bile.|Lambaların hepsi yanıyordu.;Yarım saat sonra lamba söndü.;Lambalar dışarıdaydı.|{Out}: sönük.
 [test]
 sec|{Nine was nothing. Nine was early.} cümlelerinde çocuk ne yapıyor? (çıkarım)|Geç kaldığını kendinden saklıyor.|Saati öğreniyor.;Babasına kızıyor.;Uykusunun geldiğini söylüyor.|Avuntu.
-sec|{How small they were.} yalnız paraları mı anlatıyor? (çıkarım)|Çocuğun kendi gücünü ve düşünü de anlatıyor.|Evet, yalnız paraları.;Vazoları anlatıyor.;Lambaları anlatıyor.|Aydınlanma anı.
+sec|{How small they were.} yalnız paraları mı anlatıyor? (çıkarım)|Çocuğun kendi gücünü ve düşünü de anlatıyor.|Evet, yalnız iki küçük bozuk parayı anlatıyor.;Raftaki porselen vazoları anlatıyor.;Sönmekte olan lambaları anlatıyor.|Aydınlanma anı.
 sirala|“Ona bir şey getirecekti.”|{He would bring her something.}|{will}|Geçmişteki gelecek.
-sec|{in the voice people use for closing a door} benzetmesi neyi anlatır?|onu istemeyen soğuk bir kibarlığı|yüksek bir sesi;şarkı söylemeyi;kapının gıcırtısını|Benzetme.
-sec|Öyküde neden “büyük” bir olay yoktur?|Asıl olay çocuğun kendini görmesidir.|Yazar unutmuştur.;Pazar kapalıydı.;Öykü yarımdır.|{Epiphany}
+sec|{in the voice people use for closing a door} benzetmesi neyi anlatır?|onu istemeyen soğuk bir kibarlığı|kulağı sağır eden yüksek bir sesi;neşeyle söylenen bir şarkıyı;eski kapının gıcırtısını|Benzetme.
+sec|Öyküde neden “büyük” bir olay yoktur?|Asıl olay çocuğun kendini görmesidir.|Yazar olayı eklemeyi unutmuştur.;Pazar o gün bütünüyle kapalıydı.;Öykü yarıda bırakılmıştır.|{Epiphany}
 
 @ 6|Edebiyat|{James Joyce}: {Dubliners}
 resim: foto/1f4da
@@ -170,21 +170,21 @@ anlat: Şimdi sen yaz: Yaşadığın kente “parlak bir ayna” tut. Gerçek bi
 [dene]
 sec|“Dublinliler”de kaç öykü vardır?|{fifteen}|{five};{fifty};{twelve}|On beş.
 sec|Kitap kaç yıl yayıncı aradı?|{nine}|{two};{twenty};{one}|1905–1914
-dinle|{The book was rejected again and again.}|Kitap tekrar tekrar geri çevrildi.|Kitap yeniden basıldı.;Kitap hemen satıldı.;Kitap tekrar yazıldı.|{Reject}
+dinle|{The book was rejected again and again.}|Kitap tekrar tekrar geri çevrildi.|Kitap defalarca yeniden basıldı.;Kitap çıkar çıkmaz hemen satıldı.;Kitap baştan sona yeniden yazıldı.|{Reject}
 [test]
-sec|Yayıncıların gerçek adlardan korkması neyi gösterir? (çıkarım)|Kitabın kente rahatsız edecek kadar yakın olduğunu|Joyceʼun yazım yanlışı yaptığını;Dublinʼin küçük olduğunu;Kitabın masal olduğunu|Ayna.
-sec|“Felç” sözü kişilerde neyi anlatır?|değişmek isteyip kıpırdayamamayı|bacak hastalığını;hızlı yaşamı;öfkeyi|Eveline.
+sec|Yayıncıların gerçek adlardan korkması neyi gösterir? (çıkarım)|Kitabın kente rahatsız edecek kadar yakın olduğunu|Joyceʼun çok fazla yazım yanlışı yaptığını;Dublinʼin haritada çok küçük olduğunu;Kitabın çocuklar için bir masal olduğunu|Ayna.
+sec|“Felç” sözü kişilerde neyi anlatır?|değişmek isteyip kıpırdayamamayı|bacaklarda başlayan bir hastalığı;kentteki çok hızlı yaşamı;birden parlayan öfkeyi|Eveline.
 sirala|“Kitap Haziran 1914ʼte yayımlandı.”|{The book appeared in June 1914.}|{at}|Ay ve yıl: {in}
-sec|Joyce neden uzakta yaşayıp hep Dublinʼi yazdı? (çıkarım)|Uzaklık kenti daha açık görmesini sağladı.|Başka kent bilmiyordu.;Yayıncısı istedi.;Dublinʼi unutmuştu.|Sürgün ve bellek.
+sec|Joyce neden uzakta yaşayıp hep Dublinʼi yazdı? (çıkarım)|Uzaklık kenti daha açık görmesini sağladı.|Dublinʼden başka hiçbir kenti bilmiyordu.;Yayıncısı ondan yalnız bunu istedi.;Dublinʼi çoktan unutmuştu.|Sürgün ve bellek.
 esle|Eşleştir.|{collection}=derleme;{publisher}=yayıncı;{exile}=sürgün;{paralysis}=felç||Joyceʼun masası.
 
 @@ünite testi
 sec|Özgür dolaylı anlatım hangisidir?|{He sat down. Where was she?}|{"Where is she?" he said.};{He asked where she was.};{Where are you, he shouted.}|İki ses.
-sec|{imply} ile {infer} arasındaki fark nedir?|sezdirmek – çıkarsamak|yazmak – silmek;sormak – susmak;fark yoktur|Atan, tutan.
+sec|{imply} ile {infer} arasındaki fark nedir?|sezdirmek – çıkarsamak|yazmak – silmek;sormak – susmak;açmak – kapamak|Atan, tutan.
 dinle|{What a fool he was!}|Ne aptaldı!|Aptal mı?;Ona aptal dedi.;O aptal değildi.|Ünlem.
 sirala|“Kapıda uzun süre oyalandı.”|{She lingered at the door for a long time.}|{since}|Süre: {for}
 sec|{epiphany} öyküde nasıl gelir?|küçük bir ayrıntıyla|büyük bir patlamayla;uzun bir konuşmayla;hep mektupla|Son lamba.
-sec|{in vain} hangi cümleye uyar?|Çok uğraştı ama … (sonuç yok).|Çok çabuk bitirdi.;Çok güldü.;Çok uyudu.|Boşuna.
+sec|{in vain} hangi cümleye uyar?|Çok uğraştı ama … (sonuç yok).|Çok çabuk bitirdi, … (sevindi).;Çok güldü, … (karnı ağrıdı).;Çok uyudu, … (dinlendi).|Boşuna.
 sec|“Dublinliler”i kim yazdı?|{James Joyce}|{G. B. Shaw};{H. G. Wells};{Thomas Hardy}|1914
 dinle|{He asked, and then he asked again.}|Sordu, sonra bir daha sordu.|Sordu ama yanıt almadı.;Sormadan önce bekledi.;Bir kez sordu.|İkinci soru önemli.
 esle|Eşleştir.|{tram}=tramvay;{stall}=tezgâh;{vase}=vazo;{pavement}=kaldırım||Ünitenin sözcükleri.

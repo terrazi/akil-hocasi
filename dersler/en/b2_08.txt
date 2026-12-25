@@ -16,7 +16,7 @@ anlat: Tuzak: Kısaltınca fiil ile ortaç karışabilir. {The horse raced past 
 [dene]
 sec|{The girl who is singing is Mia.} nasıl kısalır?|{The girl singing is Mia.}|{The girl sung is Mia.};{The girl sings is Mia.};{The girl is sing Mia.}|{-ing} etken.
 sec|Boşluğa ne gelir? {The bridge ___ in 1850 is still open.}|{built}|{building};{was built};{builds}|Edilgen: 3. biçim.
-dinle|{I need someone to talk to.}|Konuşacak birine gereksinimim var.|Biriyle konuştum.;Konuşmak istemiyorum.;Birinin konuşması gerek.|{someone to talk to}
+dinle|{I need someone to talk to.}|Konuşacak birine gereksinimim var.|Dün biriyle uzun uzun konuştum.;Kimseyle konuşmak istemiyorum.;Birinin benimle konuşması yasak.|{someone to talk to}
 [test]
 sec|Boşluğa ne gelir? {He was the last ___ the ship.}|{to leave}|{leave};{left};{leaves}|{the last to …}
 sec|{the people invited to the party} kimlerdir?|partiye çağrılanlar|partiye çağıranlar;partiden gidenler;parti yapanlar|Edilgen.
@@ -40,10 +40,10 @@ sec|{Conceit} sıradan eğretilemeden nasıl ayrılır?|Benzerliği adım adım 
 sec|Pergelin sabit ayağı kimdir?|kalan kişi|giden kişi;şair;denizci|Merkez.
 dinle|{Time is a thief.}|Zaman hırsızdır.|Hırsız zamanında geldi.;Vakit nakittir.;Zaman yavaştır.|Eğretileme.
 [test]
-sec|Pergel benzetmesi ayrılığı nasıl gösterir? (çıkarım)|kopma değil, genişleyen bir bağ olarak|kesin bir son olarak;kavga olarak;bir yarış olarak|Eğilen ayak.
+sec|Pergel benzetmesi ayrılığı nasıl gösterir? (çıkarım)|kopma değil, genişleyen bir bağ olarak|geri dönüşü olmayan kesin bir son olarak;iki kişi arasında bitmeyen bir kavga olarak;kazananı olan bir yarış olarak|Eğilen ayak.
 sec|{conceited} biri nasıldır?|kibirli|yaratıcı;şaşkın;alçakgönüllü|Yalancı dost.
 sirala|“Pergelin iki ayağı vardır.”|{A compass has two feet.}|{foot}|Çoğul: {feet}
-sec|Uzak iki şeyi benzetmenin yararı nedir?|Alışılmış duyguyu yeni gözle gösterir.|Okuru uyutur.;Dili basitleştirir.;Dizeyi kısaltır.|Şaşırtıp düşündürmek.
+sec|Uzak iki şeyi benzetmenin yararı nedir?|Alışılmış duyguyu yeni gözle gösterir.|Yorgun okuru yavaş yavaş uyutur.;Şiirin dilini iyice basitleştirir.;Dizeyi olabildiğince kısaltır.|Şaşırtıp düşündürmek.
 sec|{far-fetched} bir benzetme nasıldır?|zorlama|çok yerinde;yakından alınmış;eski|Uzaktan getirilmiş.
 
 @ 3|Sözcük|İnanç, zaman, sınır
@@ -70,7 +70,7 @@ sec|{eternal} sözcüğünün karşıtı olabilecek hangisidir?|{brief}|{holy};{
 dinle|{Her letters were a comfort to him.}|Mektupları onun için bir avuntuydu.|Mektupları rahatça okudu.;Mektuplar kayboldu.;Ona rahat bir koltuk yolladı.|{Comfort}
 [test]
 sec|{diminish} ne yapar?|azaltır|büyütür;bitirir;süsler|{minus, mini} ile akraba.
-sec|{toll} hem çanla hem de hangi yerle ilgilidir?|paralı köprü ya da yolla|okulla;mutfakla;tiyatroyla|Geçiş ücreti.
+sec|{toll} hem çanla hem de hangi yerle ilgilidir?|paralı köprü ya da yolla|okul ve sınıfla;mutfak ve ocakla;tiyatro sahnesiyle|Geçiş ücreti.
 sirala|“Bütün insanlar ölümlüdür.”|{All men are mortal.}|{is}|Klasik mantık cümlesi.
 sec|Hangi sözcük Eski İngilizceden gelir ve daha sıcak duyulur?|{soul}|{eternal};{mortal};{humanity}|Germen kökenli.
 esle|Eşleştir.|{faith}=inanç;{grief}=yas;{brief}=kısa;{mankind}=insanlık||Büyük sözcükler.
@@ -97,12 +97,12 @@ anlat: Şimdi sen konuş: “İnsan yalnız da mutlu olabilir” görüşünü s
 [dene]
 sec|Omar savını nasıl kuruyor?|soru sorarak|bağırarak;kitap okuyarak;konuyu değiştirerek|Sokratik yöntem.
 sec|{Fair point.} ne anlama gelir?|Haklısın.|Fuar noktası.;Adil değil.;Güzel uç.|Kabul.
-dinle|{Even islands are joined.}|Adalar bile birleşiktir.|Adalar çok uzaktır.;Adaya katıldım.;Ada bile yalnızdır.|{Even} bile.
+dinle|{Even islands are joined.}|Adalar bile birleşiktir.|Adalar çok uzaktadır.;Ben de adaya katıldım.;Bir ada bile yalnızdır.|{Even} bile.
 [test]
-sec|Omarʼın üç kezle ilgili sorusu neyi ortaya çıkarır? (çıkarım)|Tessʼin birine anlatma gereksinimini|Tessʼin unutkanlığını;Omarʼın sıkıldığını;haftanın uzunluğunu|Anlatmak bağ kurmaktır.
-sec|{Under the water} son sözü ne sezdirir? (çıkarım)|Bağlar görünmese de vardır.|Yüzmek gerekir.;Adalar batıyor.;Su çok derin.|Görünmeyen kara.
+sec|Omarʼın üç kezle ilgili sorusu neyi ortaya çıkarır? (çıkarım)|Tessʼin birine anlatma gereksinimini|Tessʼin her şeyi çabuk unuttuğunu;Omarʼın bu konudan çok sıkıldığını;haftanın çok uzun geçtiğini|Anlatmak bağ kurmaktır.
+sec|{Under the water} son sözü ne sezdirir? (çıkarım)|Bağlar görünmese de vardır.|Adaya varmak için yüzmek gerekir.;Adalar yavaş yavaş batıyor.;Buradaki su çok derindir.|Görünmeyen kara.
 sirala|“Kimseye gereksinimim yok.”|{I don't need anyone.}|{nobody}|{don't … anyone}
-sec|{in other words} ne zaman kullanılır?|aynı şeyi başka biçimde söylerken|konu değiştirirken;vedalaşırken;itiraz ederken|Başka bir deyişle.
+sec|{in other words} ne zaman kullanılır?|aynı şeyi başka biçimde söylerken|konuyu birden değiştirirken;akşam arkadaşla vedalaşırken;karşı tarafa itiraz ederken|Başka bir deyişle.
 esle|Eşleştir.|{continent}=kıta;{rely on}=-e güvenmek;{self-sufficient}=kendine yeten;{fair point}=haklısın||Ada tartışması.
 
 @ 5|Okuma|{The Bell}
@@ -138,10 +138,10 @@ sec|Hasta sonunda ne yaptı?|{He wrote a book.}|{He moved to the sea.};{He bough
 dinle|{The bell is still ringing.}|Çan hâlâ çalıyor.|Çan sustu.;Zil bozuk.;Çanı yeniden çaldı.|{Still} hâlâ.
 [test]
 sec|{I am smaller} ne anlatır? (çıkarım)|Her kayıp bizi de eksiltir.|Hasta zayıfladı.;Yatak çok büyüktü.;Yaşlandıkça boyu kısaldı.|Tek kıta.
-sec|{The bell is still ringing.} son cümlesi neyi kasteder? (çıkarım)|Düşünce bugün de bize sesleniyor.|Kilise onarılmadı.;Hasta iyileşmedi.;Saat bozuldu.|Söz yaşar.
+sec|{The bell is still ringing.} son cümlesi neyi kasteder? (çıkarım)|Düşünce bugün de bize sesleniyor.|Kilisenin çanı hâlâ onarılmadı.;Yan evdeki hasta iyileşmedi.;Kuledeki saat yine bozuldu.|Söz yaşar.
 sirala|“Doktorlar okumasını yasaklamıştı.”|{The doctors had forbidden him to read.}|{reading}|{Forbid somebody to do}
-sec|{Carts. Dogs. Rain.} neden fiilsizdir?|Dinleyenin algısını olduğu gibi vermek için|Yazar fiil bilmediği için;Yer dar olduğu için;Soru olduğu için|Kulağın notları.
-sec|“Bölüm daha iyi bir dile çevrilir” benzetmesi hangi düşünceyi avutucu kılar?|son sandığımızın dönüşüm olabileceğini|çevirinin ucuz olduğunu;kitapların yandığını;dillerin öldüğünü|Kitap imgesi.
+sec|{Carts. Dogs. Rain.} neden fiilsizdir?|Dinleyenin algısını olduğu gibi vermek için|Yazar İngilizce fiil bilmediği için;Sayfada yer çok dar olduğu için;Üçü de soru cümlesi olduğu için|Kulağın notları.
+sec|“Bölüm daha iyi bir dile çevrilir” benzetmesi hangi düşünceyi avutucu kılar?|son sandığımızın dönüşüm olabileceğini|çeviri yapmanın çok ucuz olduğunu;eski kitapların yangında yandığını;eski dillerin öldüğünü|Kitap imgesi.
 
 @ 6|Edebiyat|{John Donne} ve metafizik şairler
 resim: foto/1f4d6
@@ -166,8 +166,8 @@ sec|Donneʼun şiirleri ilk nasıl yayıldı?|{by hand}|{on the radio};{in a new
 sec|“Metafizik şairler” adını kim verdi?|{Samuel Johnson}|{John Donne};{Hemingway};{King James}|Övgü değildi.
 dinle|{No man is an island.}|Hiç kimse ada değildir.|Adada kimse yok.;Bu ada benim.;İnsanlar adayı sever.|Donne, 1624.
 [test]
-sec|{It was not a compliment.} ile ne anlıyoruz? (çıkarım)|Johnson bu üslubu eleştiriyordu.|Johnson çok kibardı.;Şairler sevinmişti.;Kimse duymadı.|Etiket sonradan onura döndü.
-sec|Bugün bu şairler neden seviliyor?|Uzak düşünceleri birleştirmeleri yüzünden|Çok basit oldukları için;Hep neşeli oldukları için;Kısa boylu dizeleri için|Eleştirilen yan, güçlü yan.
+sec|{It was not a compliment.} ile ne anlıyoruz? (çıkarım)|Johnson bu üslubu eleştiriyordu.|Johnson herkese çok kibar davranırdı.;Şairler bu söze çok sevinmişti.;Bu sözü o gün kimse duymadı.|Etiket sonradan onura döndü.
+sec|Bugün bu şairler neden seviliyor?|Uzak düşünceleri birleştirmeleri yüzünden|Dilleri çok basit ve yalın olduğu için;Şiirleri hep neşeli bittiği için;Dizeleri çok kısa olduğu için|Eleştirilen yan, güçlü yan.
 sirala|“Her insan kıtanın bir parçasıdır.”|{Every man is a piece of the continent.}|{are}|{Every} + tekil
 sec|Metafizik şiirde akıl ile duygu nasıldır?|birlikte çalışır|düşmandır;hiç yoktur;sırayla uyur|Pergel örneği.
 esle|Eşleştir.|{wit}=nükte;{label}=etiket;{compliment}=övgü;{follower}=ardıl||Donneʼun çevresi.
@@ -177,9 +177,9 @@ sec|{The woman who is waiting outside is a doctor.} nasıl kısalır?|{The woman
 sec|Boşluğa ne gelir? {She was the first ___ me.}|{to help}|{help};{helped to};{helps}|{the first to …}
 dinle|{There is nothing to fear.}|Korkacak bir şey yok.|Korkudan bir şey yapamadı.;Her şeyden korkar.;Burada kimse yok.|{nothing to fear}
 sirala|“Konuşacak birine gereksinimim var.”|{I need someone to talk to.}|{speaking}|Sondaki {to} düşmez.
-sec|{conceit} şiirde nedir?|uzatılmış, şaşırtıcı eğretileme|kısa uyak;şiirin adı;sessizlik|Pergel gibi.
+sec|{conceit} şiirde nedir?|uzatılmış, şaşırtıcı eğretileme|dize sonundaki kısa uyak;şiirin ilk başlığı;dizeler arası sessizlik|Pergel gibi.
 sec|{comfort} sözcüğü mektup için söylenince ne demektir?|avuntu|koltuk;zarf;hız|Konfordan geniş.
-sec|“Hiç kimse ada değildir” sözü neyi savunur?|insanların birbirine bağlı olduğunu|adaların boş olduğunu;denizin tehlikesini;yalnızlığın güzelliğini|Tek kıta.
+sec|“Hiç kimse ada değildir” sözü neyi savunur?|insanların birbirine bağlı olduğunu|adaların bugün boş olduğunu;denizin tehlikeli olduğunu;yalnızlığın güzel olduğunu|Tek kıta.
 dinle|{He was forbidden to read.}|Okuması yasaklandı.|Okumayı unuttu.;Okumayı reddetti.;Ona kitap okudular.|{Forbidden}
 esle|Eşleştir.|{soul}=ruh;{fever}=ateş;{ceiling}=tavan;{chapter}=bölüm||Ünitenin sözcükleri.
 yaz|“Kıta” sözcüğünü İngilizce yaz.|{continent}||{c o n t i n e n t}

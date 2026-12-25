@@ -74,7 +74,7 @@ anlat: Türkçede “Tanrı misafiri” deriz. İki halk, aynı kapı!
 [dene]
 sec|{სტუმართმოყვარეობა} içindeki {მოყვარე} ne demektir?|seven|gelen;kapı;eski|Rustaveliʼden tanıyorsun.
 sec|{ადათი} Türkçedeki hangi sözcükle aynıdır?|âdet|ada;adam;adalet|Töre.
-dinle|{სტუმარი ღვთისაა.}|Konuk Tanrıʼnındır.|Konuk gitti.;Konuk açtır.;Konuk benim.|Tanrı misafiri.
+dinle|{სტუმარი ღვთისაა.}|Konuk Tanrıʼnındır.|Konuk sonunda gitti.;Konuğun karnı aç.;Konuk benim kardeşim.|Tanrı misafiri.
 [test]
 sec|{შურისძიება} sözcüğünün karşıtı olabilecek hangisidir?|{პატიება}|{მტრობა};{ადათი};{ზღურბლი}|Öç – bağışlama.
 sec|Kapının altındaki sınır hangisidir?|{ზღურბლი}|{ჭერი};{ფანჯარა};{ეზო}|Eşik.
@@ -109,7 +109,7 @@ sec|Datoʼnun ilk çözümü nedir?|Gitmesini söylemek|Köye haber vermek;Kapı
 dinle|{ეგ ჩემი ბრალი არ არის.}|Bu benim suçum değil.|Bu benim evim değil.;Suçu ben işledim.;Bana suç atma.|{ბრალი}
 [test]
 sec|Maiaʼnın son sözü hangi teraziyi kullanır? (çıkarım)|kişilik|sonuç;para;zaman|Böyle yaparsam kim olurum?
-sec|“Ben hiçbir şey demedim” savunması neden zayıf? (çıkarım)|Davranışlar da söz verir.|Dato sağırdır.;Köy uzaktır.;Konuk uyuyordur.|Kapı da konuşur.
+sec|“Ben hiçbir şey demedim” savunması neden zayıf? (çıkarım)|Davranışlar da söz verir.|Dato zaten iyi duymuyordur.;Köy buraya çok uzaktır.;Konuk o sırada uyuyordu.|Kapı da konuşur.
 sirala|“Açılan kapı da bir sözdür.”|{გახსნილი კარიც სიტყვაა.}|{კარმა}|{-ც} de.
 sec|{უმრავლესობა} ne demektir?|çoğunluk|azınlık;konuk;sessizlik|Çok kişi haklı olmak demek değildir.
 esle|Eşleştir.|{მოღალატე}=hain;{ბრალი}=suç;{ვალდებული}=yükümlü;{წინააღმდეგ}=karşı||Tartışmanın sözcükleri.
@@ -146,12 +146,12 @@ anlat: Şimdi sen yaz: Deneme. “Çoğunluk yanılıyorsa ne yapmalı?” Bir �
 [dene]
 sec|İki köy ne için anlaşamıyordu?|{წყლისთვის}|{ტყისთვის};{ფულისთვის};{გზისთვის}|Su.
 sec|Gela geceyi nerede geçirdi?|{ზღურბლზე}|{კერასთან};{ტყეში};{მეზობელთან}|Eşikte.
-dinle|{ამაღამ ის ჩემი სტუმარია.}|Bu gece o benim konuğumdur.|Yarın konuk gelecek.;Konuk bu gece gitti.;Bu gece konuğum yok.|{ამაღამ}
+dinle|{ამაღამ ის ჩემი სტუმარია.}|Bu gece o benim konuğumdur.|Yarın bana bir konuk gelecek.;Konuğum bu gece yola çıktı.;Bu gece hiç konuğum yok.|{ამაღამ}
 [test]
-sec|Son cümledeki su sesi ne anlatıyor? (çıkarım)|Konuk suyu açtı, iki köy yakınlaşıyor.|Sel geliyor.;Çorba kaynıyor.;Kar yeniden yağıyor.|Söylenmeyen barış.
-sec|Gelaʼnın adını sormaması neden önemli? (çıkarım)|Konukluk hakkı kimliğe bağlı değildir.|Adını zaten biliyordu.;Kaba bir adamdı.;Fırtınadan duyamadı.|Önce kapı, sonra ad.
+sec|Son cümledeki su sesi ne anlatıyor? (çıkarım)|Konuk suyu açtı, iki köy yakınlaşıyor.|Dağdan köye doğru büyük bir sel geliyor.;Ocaktaki çorba taşmak üzere kaynıyor.;Dışarıda yeniden kar yağmaya başlıyor.|Söylenmeyen barış.
+sec|Gelaʼnın adını sormaması neden önemli? (çıkarım)|Konukluk hakkı kimliğe bağlı değildir.|Konuğun adını önceden biliyordu.;Kimseye soru sormayan kaba biriydi.;Fırtınanın sesinden duyamadı.|Önce kapı, sonra ad.
 sirala|“Adını sormadı.”|{მან სახელი არ ჰკითხა.}|{ის}|2. dizi: {მან}.
-sec|Eşik neden ikilemin simgesidir?|İçerisi ile dışarısının sınırıdır.|Soğuk bir taştır.;Köyün en yüksek yeridir.;Ocak oradadır.|Ne içeride ne dışarıda.
+sec|Eşik neden ikilemin simgesidir?|İçerisi ile dışarısının sınırıdır.|Kışın en soğuk duran taştır.;Evin en yüksek ve en eski yeridir.;Ocak tam eşiğin üstünde yanar.|Ne içeride ne dışarıda.
 sec|Yamçının omuza örtülmesi hangi sözün yerini tutar?|teşekkürün|vedanın;tehdidin;sorunun|Söz yerine davranış.
 
 @ 6|Edebiyat|{ვაჟა-ფშაველა}: {„სტუმარ-მასპინძელი“}
@@ -180,9 +180,9 @@ sec|Yapıt ne zaman basıldı?|1893|1712;1850;1787|{ათას რვაას
 dinle|{ის მარტო რჩება.}|Tek başına kalıyor.|Marttan beri burada.;Yalnız gidiyor.;Kimse kalmadı.|{რჩება}
 [test]
 sec|Destan neden tragedya sayılır?|Herkesin kendi haklılığı vardır.|Kimse konuşmaz.;Kötüler kazanır, iyiler yoktur.;Uyaksızdır.|İki doğru çarpışır.
-sec|Ağazaʼnın gözyaşı neyi gösterir? (çıkarım)|Acımanın düşmanlık sınırını aştığını|Soğan doğradığını;Köyden korktuğunu;Kocasına kızdığını|Yasayı bilmeyen gözyaşı.
+sec|Ağazaʼnın gözyaşı neyi gösterir? (çıkarım)|Acımanın düşmanlık sınırını aştığını|Mutfakta soğan doğradığını;Köyün karanlığından korktuğunu;Kocasına çok kızgın olduğunu|Yasayı bilmeyen gözyaşı.
 sirala|“Cokola konuğunu korudu.”|{ჯოყოლამ თავისი სტუმარი დაიცვა.}|{ჯოყოლა}|2. dizi: {-მ}.
-sec|Avtandil ile Cokola hangi yönden benzer?|Verilen sözü güce karşı korurlar.|İkisi de kraldır.;İkisi de şairdir.;İkisi de kaçar.|Söz mü, kalabalık mı?
+sec|Avtandil ile Cokola hangi yönden benzer?|Verilen sözü güce karşı korurlar.|İkisi de bir ülkenin kralıdır.;İkisi de tanınmış bir şairdir.;İkisi de savaştan kaçar.|Söz mü, kalabalık mı?
 esle|Eşleştir.|{პიროვნება}=birey;{თანაგრძნობა}=duygudaşlık;{სიმართლე}=haklılık;{დაიცვა}=korudu||Destanın kavramları.
 
 @@ünite testi
@@ -192,7 +192,7 @@ dinle|{ერთი მხრივ მართალი ხარ.}|Bir yandan
 sirala|“Buna karşın kapıyı açtı.”|{მიუხედავად ამისა, მან კარი გააღო.}|{ამიტომ}|Karşı ağırlık.
 sec|{ზღურბლი} nedir?|eşik|çatı;ocak;vadi|Kapının altı.
 sec|{არ გასცა} ile {ვერ გასცა} arasındaki fark nedir?|vermedi – veremedi|verdi – vermedi;verir – verecek;fark yoktur|Karar ve olanak.
-sec|“Konuk ile Ev Sahibi”nde hangi iki değer çarpışır?|konukluk hakkı ile topluluğun isteği|para ile sevgi;kent ile köy;gençlik ile yaşlılık|Birey ve topluluk.
-dinle|{კერასთან დაჯექი!}|Ocağın yanına otur!|Ocağı söndür!;Eşikte bekle!;Kapıyı kapat!|{კერა} ocak.
+sec|“Konuk ile Ev Sahibi”nde hangi iki değer çarpışır?|konukluk hakkı ile topluluğun isteği|para kazanma ile sevgi;kent yaşamı ile köy yaşamı;gençlik ile yaşlılık|Birey ve topluluk.
+dinle|{კერასთან დაჯექი!}|Ocağın yanına otur!|Ocağın ateşini söndür!;Eşikte biraz bekle!;Kapıyı arkandan kapat!|{კერა} ocak.
 esle|Eşleştir.|{ხეობა}=vadi;{ქარბუქი}=tipi;{ჯოხი}=sopa;{დავა}=anlaşmazlık||Ünitenin sözcükleri.
 yaz|“Ev sahibi” sözcüğünü Gürcüce yaz.|{მასპინძელი}||{მ ა ს პ ი ნ ძ ე ლ ი}

@@ -75,7 +75,7 @@ orn: სიმართლეს თვალი გაუსწორა. = Ger
 [dene]
 sec|{გულისყური} hangi iki sözcükten kurulur?|kalp ve kulak|göz ve kulak;kalp ve göz;el ve dil|Dikkat.
 sec|{თვალი დახუჭა} deyim olarak ne demektir?|görmezden geldi|uyandı;gözlük taktı;çok beğendi|Gözünü yumdu.
-dinle|{გულისყურით მისმინე!}|Beni can kulağıyla dinle!|Kalbimi kırma!;Kulağım ağrıyor!;Bana şarkı söyle!|{გულისყური}
+dinle|{გულისყურით მისმინე!}|Beni can kulağıyla dinle!|Kalbimi bir daha kırma!;Kulağım bugün çok ağrıyor!;Bana güzel bir şarkı söyle!|{გულისყური}
 [test]
 sec|Kötü haber yanlış çıktı. Ne dersin?|{გულზე მომეშვა.}|{გული გამიტყდა.};{გულგრილი ვარ.};{თვალი დავხუჭე.}|İçim rahatladı.
 sec|Her şeyi unutan kişi nasıldır?|{გულმავიწყი}|{გულახდილი};{გულკეთილი};{გულჩვილი}|Yürek unutur.
@@ -109,8 +109,8 @@ sec|{შენი ჭირიმე} ne anlatır?|sevgi|hastalık;kızgınlık;
 sec|Selin aslında ne demek istiyordu?|Doydum.|Boğazım ağrıyor.;Bıktım.;Açım.|{დავნაყრდი}
 dinle|{სუფრა გაშლილია!}|Sofra kurulu!|Sofra toplandı!;Çiçekler açtı!;Örtü yırtıldı!|Sofra “açılır”.
 [test]
-sec|Nine neden {რა გაწყენინე?} diye soruyor? (çıkarım)|Selinʼin kızdığını sandığı için|Selin ağladığı için;Yemek yandığı için;Nika gittiği için|{ყელში ამომივიდა}
-sec|Son replik nineyi nasıl gösterir? (çıkarım)|“Doydum” sözünü sofrada pek ciddiye almaz.|Konuğu göndermek ister.;Deyimlere kızar.;Yemeği bitmiştir.|Bir haçapuri daha!
+sec|Nine neden {რა გაწყენინე?} diye soruyor? (çıkarım)|Selinʼin kızdığını sandığı için|Selin sofrada birden ağladığı için;Ocaktaki yemek yandığı için;Nika erken gittiği için|{ყელში ამომივიდა}
+sec|Son replik nineyi nasıl gösterir? (çıkarım)|“Doydum” sözünü sofrada pek ciddiye almaz.|Konuğu bir an önce göndermek ister.;Deyimlerle konuşanlara çok kızar.;Tenceredeki yemeği bitmiştir.|Bir haçapuri daha!
 sirala|“Ye canım, çekinme.”|{ჭამე, გენაცვალე, ნუ გერიდება.}|{ვერ}|{ნუ}: yapma.
 sec|Bir deyimden emin değilsen hangisi güvenlidir?|düz sözcük|bağırmak;deyimi iki kez söylemek;susup gitmek|Güvenlik adımı.
 esle|Eşleştir.|{დავნაყრდი}=doydum;{ნუ გერიდება}=çekinme;{გენაცვალე}=canım;{ყელში ამომივიდა}=canıma tak etti||Sofra sözleri.
@@ -141,14 +141,14 @@ anlat: Deyimden öyküye üç adım: Bir deyim seç → biri onu sözcüğü sö
 anlat: Şimdi sen yaz: {ენა დაება} ya da {თავი ხელში აიყვანა} deyiminden on iki cümlelik bir öykü kur.
 [dene]
 sec|Elene odaya ne götürüyor?|{წებო}|{საათი};{წყალი};{წიგნი}|Kalbi yapıştırmak için.
-sec|Saat kimindi?|dedenin babasının|ustanın;ninenin;Eleneʼnin|{მამაჩემის საათია}
+sec|Saat kimindi?|dedenin babasının|saat ustasının;ninenin annesinin;Eleneʼnin|{მამაჩემის საათია}
 dinle|{ხელოსანმა ხელი ჩაიქნია.}|Usta umudu kesti.|Usta el sıkıştı.;Usta elini yıkadı.;Usta yardım etti.|Elini salladı.
 [test]
-sec|Dedenin kalbi aslında neden kırılmıştı? (çıkarım)|Babasından kalan anının sustuğunu düşündüğü için|Saat pahalı olduğu için;Elene geç kaldığı için;Usta kaba olduğu için|Saat = baba.
-sec|Saat hâlâ çalışmıyorken dedenin içi neden rahatladı? (çıkarım)|Torunu durmayı uykuya çevirip onu güldürdü.|Yeni bir saat aldı.;Usta geri geldi.;Saati sattı.|“Uyuyor.”
+sec|Dedenin kalbi aslında neden kırılmıştı? (çıkarım)|Babasından kalan anının sustuğunu düşündüğü için|Saatin çok pahalı olduğunu yeni öğrendiği için;Elene o akşam eve çok geç kaldığı için;Usta onunla kaba konuştuğu için|Saat = baba.
+sec|Saat hâlâ çalışmıyorken dedenin içi neden rahatladı? (çıkarım)|Torunu durmayı uykuya çevirip onu güldürdü.|Torunu ona çarşıdan yeni bir saat aldı.;Usta geri gelip saati onarmaya söz verdi.;Saati iyi bir fiyata sattı.|“Uyuyor.”
 sirala|“Elene kulağını saate dayadı.”|{ელენემ საათს ყური დაადო.}|{ელენეს}|Yapan: {-მ}
 sec|{რა ცუდი ხელოსანი ყოფილა!} cümlesindeki {ყოფილა} ne katar?|“-mış” anlamı|gelecek;emir;olumsuzluk|Sonradan anlama.
-sec|{წებო არც დამჭირვებია} sözü neden hoştur?|Hem gerçek hem mecaz olarak doğrudur.|Yapıştırıcı kurumuştur.;Elene yalan söyler.;Nine yapıştırıcı istemiştir.|İki anlam.
+sec|{წებო არც დამჭირვებია} sözü neden hoştur?|Hem gerçek hem mecaz olarak doğrudur.|Kutudaki yapıştırıcı çoktan kurumuştur.;Elene dedesine bilerek yalan söyler.;Yapıştırıcıyı aslında nine istemiştir.|İki anlam.
 
 @ 6|Kültür|Deyimin geldiği yer
 resim: foto/1f4da
@@ -178,7 +178,7 @@ dinle|{სხეული ყველას აქვს.}|Beden herkeste vard�
 sec|Bir deyimin hoş köken öyküsünü duydun. Ne yaparsın?|Belge ararım.|Hemen kesin sayarım.;Deyimi yasaklarım.;Öyküyü uzatırım.|Hoş ≠ doğru.
 sec|{ხელგაშლილი} hangi Türkçe deyimin eşidir?|eli açık|eli uzun;elden düşme;eli ağır|Cömert.
 sirala|“Birçok deyiş bedenden gelir.”|{ბევრი გამოთქმა სხეულიდან მოდის.}|{სხეულში}|{-დან}: -den
-sec|Komşu dillerin deyimleri neden benzeyebilir? (çıkarım)|Ortak beden, ortak yaşam ve sürekli temas yüzünden|Aynı alfabeyi kullandıkları için;Aynı sözlüğü bastıkları için;Benzerlik yasa olduğu için|Komşuluk.
+sec|Komşu dillerin deyimleri neden benzeyebilir? (çıkarım)|Ortak beden, ortak yaşam ve sürekli temas yüzünden|İki dil de aynı alfabeyi kullandığı için;Aynı sözlüğü birlikte bastıkları için;Benzerlik yasayla zorunlu olduğu için|Komşuluk.
 esle|Eşleştir.|{ხელმოკლე}=yoksul;{უხვი}=cömert;{ენამოსწრებული}=hazırcevap;{გამოთქმა}=deyiş||Söz hazinesi.
 
 @@ünite testi

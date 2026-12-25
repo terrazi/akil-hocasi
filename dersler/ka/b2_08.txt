@@ -16,13 +16,13 @@ soz: დღესვე = hemen bugün
 anlat: Türkçede “bana, sana, ona” ayrı sözcüktür. Gürcüce hepsini fiilin içine sığdırır. Bir sözcük, bir cümle!
 [dene]
 sec|“Bana yazdı” hangisidir?|{მომწერა}|{მისწერა};{მოგწერა};{მივწერე}|{მო-მ-}: buraya, bana.
-sec|{მოგწერ} ne demektir?|sana yazacağım|bana yaz;ona yazdı;yazıldı|{გ}: sana.
+sec|{მოგწერ} ne demektir?|sana yazacağım|bana yazacaksın;ona yazdım;bize yazıldı|{გ}: sana.
 dinle|{ხშირად მომწერე!}|Bana sık sık yaz!|Ona sık sık yaz!;Sana sık yazdım.;Bana seyrek yazdı.|{მომწერე}
 [test]
 sec|Boşluğa ne gelir? {ლუკამ ბებიას წერილი ___.}|{მისწერა}|{მომწერა};{მოგწერა};{მომწერე}|Üçüncü kişiye: {მი-}.
 sec|{მოგწერა} sözcüğünde {გ} neyi gösterir?|sana|bana;ona;bize|Alıcı.
 sirala|“Anneme yarın yazacağım.”|{დედას ხვალ მივწერ.}|{მომწერ}|Ona giden: {მი-}.
-sec|{მო-} ile {მი-} arasındaki fark nedir?|gelen yön – giden yön|geçmiş – gelecek;tekil – çoğul;olumlu – olumsuz|Yön ekleri.
+sec|{მო-} ile {მი-} arasındaki fark nedir?|gelen yön – giden yön|geçmiş zaman – gelecek zaman;tek kişi – çok kişi;olumlu – olumsuz|Yön ekleri.
 esle|Eşleştir.|{მომწერა}=bana yazdı;{მოგწერა}=sana yazdı;{მისწერა}=ona yazdı;{მოგწერე}=sana yazdım||Fiilin adresleri.
 
 @ 2|Dil Bilgisi|Yanıt beklemeyen soru
@@ -46,7 +46,7 @@ dinle|{ნუთუ დაგავიწყდი?}|Yoksa beni unuttun mu?|Beni
 sec|{ვინ არის უნაკლო?} sorusunun gizli yanıtı nedir?|Hiç kimse.|Ben.;Komşum.;Şair.|Yanıtı içinde.
 sec|Onay beklerken hangisi kullanılır?|{ხომ}|{ნუთუ};{განა არა};{ნეტავ}|… değil mi?
 sirala|“Bu kolay mı ki?”|{განა ეს ადვილია?}|{ხომ}|{განა}
-sec|Bu tür sorular mektupta neden güçlüdür?|Okur yanıtı kendi içinden verir.|Yazar bilgi toplar.;Mektup kısalır.;Yanıt postayla gelir.|Söz okura geçer.
+sec|Bu tür sorular mektupta neden güçlüdür?|Okur yanıtı kendi içinden verir.|Yazar böylece okurdan bilgi toplar.;Mektup soru sayesinde kısalır.;Yanıt ertesi gün postayla gelir.|Söz okura geçer.
 esle|Eşleştir.|{განა}=karşı çıkma;{ნუთუ}=şaşkınlık;{ხომ}=onay bekleme;{უნაკლო}=kusursuz||Soru sözcükleri.
 
 @ 3|Sözcük|Ayrılık ve yurt özlemi
@@ -70,7 +70,7 @@ orn: უცხო მხარეში ნაცნობი ხმა წა�
 orn: იმედი ბოლოს კვდება. = Umut en son ölür.
 soz: ბოლოს = en son, sonunda
 [dene]
-sec|{თავისუფლება} sözcüğüne göre özgür kimdir?|kendi kendinin efendisi|uzağa giden;çok parası olan;yalnız yaşayan|{თავის + უფალი}
+sec|{თავისუფლება} sözcüğüne göre özgür kimdir?|kendi kendinin efendisi|en uzağa giden kişi;çok parası olan kişi;dağda yalnız yaşayan|{თავის + უფალი}
 sec|{დარდი} Türkçedeki hangi sözcükle akrabadır?|dert|ders;dere;dört|Ortak kaynak: Farsça.
 dinle|{იმედი ბოლოს კვდება.}|Umut en son ölür.|Umut hemen biter.;Umudum yok.;Sonunda umutlandım.|{იმედი}
 [test]
@@ -104,12 +104,12 @@ anlat: Şimdi sen konuş: Birini özlediğini “özledim” demeden söyle. Bir
 [dene]
 sec|Mektubu kim yazmıştı?|{ბაბუის ძმამ}|{ბაბუამ};{მაკამ};{მეზობელმა}|Dedenin kardeşi.
 sec|Kardeş nerede çalışıyordu?|{გემზე}|{ბაღში};{სკოლაში};{ბაზარში}|Gemide.
-dinle|{ჩვენი წყარო მენატრება.}|Bizim pınarı özlüyorum.|Pınarımız kurudu.;Pınarı buldum.;Suyumuz soğuk.|{მენატრება}
+dinle|{ჩვენი წყარო მენატრება.}|Bizim pınarı özlüyorum.|Bizim pınar kurudu.;Yeni bir pınar buldum.;Pınarın suyu çok soğuk.|{მენატრება}
 [test]
 sec|{„აყვავდა, მაგრამ უხალისოდ“} yanıtının altında ne var? (çıkarım)|Biz de seni özledik.|Ağaç hastalandı.;Bahar gelmedi.;Elmalar satıldı.|Ağaç üzerinden konuşmak.
 sec|Kardeşin sorusundaki gizli korku nedir? (çıkarım)|Evin onsuz da sürmesi|Elmaların çürümesi;Geminin batması;Mektubun kaybolması|{უჩემოდ} bensiz.
 sirala|“Bu mektubu sana kim yazdı?”|{ეს წერილი ვინ მოგწერა?}|{მისწერა}|{მოგ-}: sana.
-sec|{უ-…-ოდ} kalıbı ne katar? ({უჩემოდ, უხალისოდ})|-siz, -sizin|-li;çok;yeniden|Yokluk.
+sec|{უ-…-ოდ} kalıbı ne katar? ({უჩემოდ, უხალისოდ})|-siz, -sizin|-li, -lı ile;çok, pek çok;yeniden, bir daha|Yokluk.
 esle|Eşleştir.|{მელანი}=mürekkep;{აყვავდა}=çiçek açtı;{უჩემოდ}=bensiz;{ახლობელი}=yakın kişi||Mektubun sözcükleri.
 
 @ 5|Okuma|Bir sözcüğün kurtardığı adam
@@ -180,10 +180,10 @@ sec|Guramişvili nerede öldü ve gömüldü?|Ukraynaʼda|Tiflisʼte;Romaʼda;Ku
 sec|Yurduna ne döndü?|{ლექსები}|{ცხენი};{გემი};{ოქრო}|Şiirleri.
 dinle|{სწავლის ძირი მწარე არის.}|Öğrenmenin kökü acıdır.|Okulun kapısı açıktır.;Kök sebze acıdır.;Öğrenmek tatlıdır.|{ძირი} kök.
 [test]
-sec|{„პოეტი დარჩა, ლექსები კი დაბრუნდა“} cümlesinin gücü nereden gelir? (çıkarım)|kalan ile dönenin karşıtlığından|uzunluğundan;uyağından;yer adından|{კი} karşıtlık kurar.
+sec|{„პოეტი დარჩა, ლექსები კი დაბრუნდა“} cümlesinin gücü nereden gelir? (çıkarım)|kalan ile dönenin karşıtlığından|cümlenin çok uzun olmasından;iki uyağın art arda gelmesinden;içindeki yer adından|{კი} karşıtlık kurar.
 sec|Guramişviliʼyi destan geleneğinden ayıran nedir?|kendi yaşamını yazması|kaplanları anlatması;hiç uyak kullanmaması;yalnız kralları övmesi|“Ben” sahnede.
 sirala|“Şair şiirlerini topladı.”|{პოეტმა თავისი ლექსები შეკრიბა.}|{პოეტი}|2. dizi: {-მა}.
-sec|Dizedeki bitki imgesi neyi anlatır?|emeğin sonradan ödüllendirileceğini|bahçe işini;açlığı;ağaç kesmeyi|Kök ve uç.
+sec|Dizedeki bitki imgesi neyi anlatır?|emeğin sonradan ödüllendirileceğini|bahçe işinin çok yorucu olduğunu;ülkedeki büyük bir açlığı;ağaç kesmenin yasak olduğunu|Kök ve uç.
 esle|Eşleştir.|{ძირი}=kök;{მწარე}=acı;{კრებული}=derleme;{უფლისწული}=prens||Şairin dünyası.
 
 @@ünite testi

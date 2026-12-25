@@ -5,7 +5,7 @@ Y='/home/claude/dil/ders_ses/'; I='/home/claude/dil/indir/'; ne,dk,PC=sys.argv[1
 if ne.endswith('.json'): W=list(json.load(open(ne)))
 else:
     sys.path.insert(0,Y); from topla import topla
-    W=sorted({t for t,k,_ in topla('en',ne)[0] if k is None and re.fullmatch(r"[A-Za-z]+(['’-][A-Za-z]+)?",t) and len(t)>1})
+    W=sorted({t for t,k,_ in topla('en',ne)[0] if k is None and len(t)>1 and len(t.split())<=3 and re.fullmatch(r"[A-Za-z'’ ,.!?-]+",t)})   # tek sözcük ve en çok 3 sözcüklük öbekler (4+ sözcükte sorun yok)
 w=I+'sherpa-onnx-whisper-base.en/base.en-'; R=s.OfflineRecognizer.from_whisper(encoder=w+'encoder.int8.onnx',decoder=w+'decoder.int8.onnx',tokens=w+'tokens.txt',num_threads=1)
 def duy(x,sr):
     st=R.create_stream(); st.accept_waveform(sr,np.concatenate([np.zeros(sr//4),x/max(1e-6,abs(x).max())*.7,np.zeros(sr//2)]).astype('float32')); R.decode_stream(st); return st.result.text.strip()
@@ -28,7 +28,7 @@ def zaman(x,sr):
     return o
 def soyle(t,k):   # k. deneme: (ses, hız) ya da None
     ts=t.lower()[0] in 'szcjxg' or t.lower()[:2] in('sh','ch','th'); isl=re.match('s|z|ci|ce|cy',t.lower()) is not None; K=[KALIP[i] for i in((2,4,5,2,4,5) if isl else (1,4,2,5,0,3) if ts else (0,1,4,2,3,5))]; kl,c=K[k%6]
-    a=KT.generate(kl.format(t),sid=KSID,speed=(.88,.82,.94)[k//2%3]); x=np.array(a.samples); sr=a.sample_rate; Z=zaman(x,sr); i=next((n for n,z in enumerate(Z) if z[0]==c),None)
+    g=t.strip(); so=g[-1] if g[-1] in '!?' else ''; g=g.rstrip('.,!?;: '); a=KT.generate((kl.format(g) if not so else kl.rstrip('.!').format(g)+so),sid=KSID,speed=(.88,.82,.94)[k//2%3]); x=np.array(a.samples); sr=a.sample_rate; Z=zaman(x,sr); i=next((n for n,z in enumerate(Z) if z[0]==c),None)
     if i is None or i+1>=len(Z): return None
     p,q=int((Z[i][1]+.12)*sr),int((Z[i+1][1]+.06)*sr); d=sr//200; q=min(q,len(x)-d)
     if q-p<4*d: return None
@@ -55,7 +55,7 @@ def uz(a,b):
 def puan(t,h):
     a=nrm(t).replace(' ',''); b=nrm(h)
     if b.replace(' ','')==a or b in ESI.get(t.lower(),'').split(): return 0
-    return uz(a,b.replace(' ',''))/len(a)+.5*(len(b.split())-1 if b else 1)     # fazladan sözcük ağır cezalı
+    return uz(a,b.replace(' ',''))/max(1,len(a))+.5*(abs(len(b.split())-len(nrm(t).split())) if b else 1)     # fazladan sözcük ağır cezalı
 def kirp(x,sr):   # baştaki ve sondaki boşluğu at
     k=sr//100; e=np.array([np.sqrt(np.mean(x[i:i+k]**2)) for i in range(0,len(x)-k,k)]); v=np.where(e>.02*e.max())[0]; a=max(0,v[0]*k-int(.03*sr)); b=min(len(x),(v[-1]+1)*k+int(.06*sr)); return x[a:b]
 def isle(x,sr,hedef):   # son dosyaya giden işleme; dönen ses, dosyadan yeniden okunmuş hâlidir
@@ -76,6 +76,6 @@ for n,t in enumerate(W):
         if p<en[0]: en=(p,x,sr,h,k)
         if p<=.05: break
     if en[1] is None: continue
-    u=t if t[-1] in '.!?' else t+'.'; hs=hashlib.md5(('en'+u+'None').encode()).hexdigest(); isle(en[1],en[2],(os.environ.get('CIK') or Y+'ses/')+(t if os.environ.get('CIK') else hs)+'.mp3')
+    u=t if t[-1] in '.!?' else t.rstrip(',:;')+'.'; hs=hashlib.md5(('en'+u+'None').encode()).hexdigest(); isle(en[1],en[2],(os.environ.get('CIK') or Y+'ses/')+(t if os.environ.get('CIK') else hs)+'.mp3')
     RAP[t]=[round(en[0],2),en[3],en[4]]; json.dump(RAP,open(RF,'w'),ensure_ascii=False)
 print(ne,'yapılan',len(RAP),'kalan',max(0,len(W)-n-1) if W else 0,'temiz',sum(v[0]<=.05 for v in RAP.values()),'sorunlu',{t:v[1] for t,v in RAP.items() if v[0]>.05})

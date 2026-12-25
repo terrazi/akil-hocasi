@@ -15,7 +15,7 @@ soz: is said to = -diği söyleniyor
 soz: is thought to have = -diği sanılıyor
 anlat: Gazeteci bu kalıbı sever: Bilgiyi verir, sorumluluğu almaz. Okur sormalı: Kim söylüyor? Kim sanıyor?
 [dene]
-sec|Yerde ıslak ayak izleri, dışarıda yağmur yok. Hangisi?|{Someone must have been swimming.}|{Someone must be swim.};{Someone should have swum.};{Someone can swimming.}|Süren geçmiş çıkarım.
+sec|Yerde ıslak ayak izleri, dışarıda yağmur yok. Hangisi?|{Someone must have been swimming.}|{Someone must be swim here now.};{Someone should have swam in it.};{Someone can swimming here.}|Süren geçmiş çıkarım.
 sec|{He is said to be rich.} ne demektir?|Zengin olduğu söyleniyor.|Zenginim, dedi.;Zengin olması gerek.;Zengin olduğunu söyledi mi?|Söylenti.
 dinle|{The letter may have been stolen.}|Mektup çalınmış olabilir.|Mektubu o çaldı.;Mektup mayısta geldi.;Mektup çalınamaz.|{may have been} + 3.
 [test]
@@ -43,7 +43,7 @@ soz: sinister = uğursuz, tekin olmayan
 anlat: Neden işe yarar? Korkunun en güçlüsü, tam görülmeyendir. Okur boşluğu kendi korkusuyla doldurur.
 [dene]
 sec|{a blind forehead of dirty wall} neyi anlatır?|penceresiz bir duvarı|görmeyen bir adamı;kirli bir aynayı;alnı terli birini|Kişileştirme.
-sec|Tanığın {I can't say what} demesi neden ürkütür?|Belirsizlik düş gücünü çalıştırır.|Dil bilmediğini gösterir.;Yalan söylüyordur.;Konu değişir.|Boşluk.
+sec|Tanığın {I can't say what} demesi neden ürkütür?|Belirsizlik düş gücünü çalıştırır.|İngilizceyi iyi bilmediğini gösterir.;Polise bilerek yalan söylüyordur.;Konuyu birden değiştirmek istiyordur.|Boşluk.
 dinle|{The light was pale and dim.}|Işık solgun ve loştu.|Işık çok parlaktı.;Işık söndü.;Işığı yaktım.|{Pale, dim}
 [test]
 sec|{respectable} sözcüğünün gotik karşıtı hangisidir?|{sinister}|{polite};{famous};{tidy}|Saygın – uğursuz.
@@ -71,13 +71,13 @@ anlat: {conceal – reveal} uyaklıdır, ama anlamları terstir. {Reveal} içind
 orn: Every family has a skeleton in the cupboard. = Her ailenin sakladığı bir sırrı vardır.
 [dene]
 sec|{hypocrite} sözcüğünün eski anlamı neydi?|oyuncu|hekim;kral;hırsız|Maske takan.
-sec|{reveal} ne yapar?|açığa çıkarır|gizler;böler;onarır|Peçeyi kaldırmak.
+sec|{reveal} ne yapar?|açığa çıkarır|iyice gizler;ikiye böler;onarır|Peçeyi kaldırmak.
 dinle|{He has a bad temper.}|Çabuk öfkelenir.|Ateşi yüksek.;Havası kötü.;Kötü bir tapınağı var.|{Temper}
 [test]
-sec|{They keep up appearances.} ne demektir?|Dışarıya düzgün görünmeyi sürdürüyorlar.|Sık sık ortaya çıkıyorlar.;Giysi satıyorlar.;Ayna topluyorlar.|Görünüşü korumak.
+sec|{They keep up appearances.} ne demektir?|Dışarıya düzgün görünmeyi sürdürüyorlar.|Sık sık sokakta ortaya çıkıyorlar.;Dükkânda pahalı giysiler satıyorlar.;Evlerinde eski aynalar topluyorlar.|Görünüşü korumak.
 sec|“Dolaptaki iskelet” neyin deyimidir?|saklanan bir sırrın|kemik hastalığının;eski giysilerin;korku filminin|Aile sırrı.
 sirala|“Gerçeği gizledi.”|{She concealed the truth.}|{revealed}|{Conceal}
-sec|{He's a real Jekyll and Hyde.} kime denir?|bir anda bambaşka biri olana|iki işi olana;doktor olana;ikiz kardeşe|Kitaptan dile.
+sec|{He's a real Jekyll and Hyde.} kime denir?|bir anda bambaşka biri olana|iki ayrı işte birden çalışana;hastanede doktor olana;ikiz kardeşi olana|Kitaptan dile.
 esle|Eşleştir.|{identity}=kimlik;{reputation}=saygınlık;{disguise}=kılık değiştirme;{split}=bölünmek||Aynanın iki yüzü.
 
 @ 4|Konuşma|Gündüz marangoz, gece hırsız
@@ -101,14 +101,14 @@ anlat: Rehberin oltası: iki yaşamı iki kısa cümleyle verir ({By day … By 
 anlat: Şimdi sen konuş: Tartış: Herkesin gizli bir yanı olması normal mi? “Özel” ({private}) ile “gizli” ({secret}) arasındaki sınırı bir örnekle çiz.
 soz: private = özel, kişisel
 [dene]
-sec|Brodie müşterilerinin evine nasıl girerdi?|anahtarlarını kopyalayarak|camdan;davetle;bacadan|Kapıları o yapmıştı.
+sec|Brodie müşterilerinin evine nasıl girerdi?|anahtarlarını kopyalayarak|açık bıraktıkları camdan;onların davetiyle;bacadan inerek|Kapıları o yapmıştı.
 sec|Dolabın yanında kim uyurdu?|{Robert Louis Stevenson}|{Deacon Brodie};{Theo};{Dr Jekyll}|Küçük bir çocuk.
 dinle|{He robbed his customers.}|Müşterilerini soyardı.|Müşterilerini sevindirirdi.;Müşterileri onu soydu.;Müşterisi azdı.|{Rob}
 [test]
-sec|Brodie ile Stevenson bağlantısı neyi düşündürür? (çıkarım)|Bir çocuğun gördüğü nesne, yıllar sonra bir öyküye dönüşebilir.|Dolaplar tehlikelidir.;Stevenson da marangozdu.;Brodie roman yazdı.|{He must have wondered.}
-sec|Rehber neden {He is said to} diyor?|Kesin bilgi değil, söylenti olduğu için|Şarkı söylediği için;Kibar olmak için;Geçmiş zaman bilmediği için|Kaynak belirsiz.
+sec|Brodie ile Stevenson bağlantısı neyi düşündürür? (çıkarım)|Bir çocuğun gördüğü nesne, yıllar sonra bir öyküye dönüşebilir.|Eski dolapların çocuk odasında durması çok tehlikelidir.;Stevenson da gençliğinde Brodie gibi iyi bir marangozdu.;Brodie geceleri evinde gizlice roman yazıyordu.|{He must have wondered.}
+sec|Rehber neden {He is said to} diyor?|Kesin bilgi değil, söylenti olduğu için|Brodieʼnin iyi şarkı söylediği için;Gezenlere çok kibar davranmak için;Geçmiş zamanı bilmediği için|Kaynak belirsiz.
 sirala|“Zaten zengin olmalıydı.”|{He must have been rich already.}|{should}|Çıkarım.
-sec|{private} ile {secret} arasındaki fark nedir?|kişiye özel – bilerek gizlenen|ucuz – pahalı;yeni – eski;fark yoktur|Her özel şey suç değildir!
+sec|{private} ile {secret} arasındaki fark nedir?|kişiye özel – bilerek gizlenen|çok ucuz – çok pahalı;yeni alınmış – eski kalmış;hiç fark yoktur|Her özel şey suç değildir!
 esle|Eşleştir.|{council}=kurul;{burglar}=ev hırsızı;{wardrobe}=gardırop;{private}=özel||İki yaşam.
 
 @ 5|Okuma|{The Door in the Side Street}
@@ -142,11 +142,11 @@ sec|Evin arkasında ne yoktu?|{a bell}|{a door};{a wall};{a key}|Ne zil ne ad.
 sec|İki mektupta ortak olan neydi?|{the tail of the g}|{the colour of the ink};{the paper};{the slope}|Gizlenemeyen alışkanlık.
 dinle|{All the same, I shivered.}|Yine de ürperdim.|Hepsi aynıydı.;Hepimiz titredik.;Aynı anda güldüm.|{All the same} yine de.
 [test]
-sec|Yazman neyi anladı? (çıkarım)|İki yazının tek kişinin elinden çıktığını|Doktorun hasta olduğunu;Kasanın boş olduğunu;Mektupların kaybolduğunu|Aynı g, aynı t.
-sec|Son iki cümle birlikte neyi anlatır? (çıkarım)|Aynı kişi önden çıkıp arkadan başka biri olarak giriyor.|Eve hırsız giriyor.;Doktor anahtarını unuttu.;Yazman düş görüyor.|Ön kapı, arka kapı.
+sec|Yazman neyi anladı? (çıkarım)|İki yazının tek kişinin elinden çıktığını|Doktorun çok ağır hasta olduğunu;Bürodaki kasanın boş olduğunu;Mektupların postada kaybolduğunu|Aynı g, aynı t.
+sec|Son iki cümle birlikte neyi anlatır? (çıkarım)|Aynı kişi önden çıkıp arkadan başka biri olarak giriyor.|Eve geceleyin bir hırsız giriyor, kimse görmüyor.;Doktor anahtarını evde unutup kapıda kalıyor.;Yazman bütün bunları düşünde görüyor.|Ön kapı, arka kapı.
 sirala|“İki mektubu yan yana koydu.”|{He laid the two letters side by side.}|{lay}|{lay – laid} koymak.
-sec|{slowly} sözcüğünün virgüller arasında olması ne yapar?|Okuma hızını düşürüp gerilimi artırır.|Yanlışı düzeltir.;Cümleyi soru yapar.;Anlamı siler.|Noktalama da konuşur.
-sec|Evin önü ile arkası neyi simgeler?|kişinin gösterdiği ve gizlediği yanını|zengin ile yoksulu;yaz ile kışı;geçmiş ile geleceği|Tek ev, iki yüz.
+sec|{slowly} sözcüğünün virgüller arasında olması ne yapar?|Okuma hızını düşürüp gerilimi artırır.|Önceki cümledeki yanlışı düzeltir.;Cümleyi soru cümlesine çevirir.;Sözcüğün anlamını bütünüyle siler.|Noktalama da konuşur.
+sec|Evin önü ile arkası neyi simgeler?|kişinin gösterdiği ve gizlediği yanını|kentteki zengin ile yoksulu;sıcak yaz ile soğuk kışı;geçmiş ile geleceği|Tek ev, iki yüz.
 
 @ 6|Edebiyat|{R. L. Stevenson}: {Jekyll and Hyde}
 resim: foto/1f4d6
@@ -170,21 +170,21 @@ anlat: Karşılaştır: Macbeth ne yaptığını bilir ve uyuyamaz. Jekyll bilme
 [dene]
 sec|Öykünün düşüncesi nereden geldi?|{from a dream}|{from a newspaper};{from the king};{from a song}|Karabasan.
 sec|İlk taslağa ne oldu?|Yandı.|Çalındı.;Satıldı.;Denize düştü.|{fireplace}
-dinle|{It made him famous almost overnight.}|Onu neredeyse bir gecede ünlü yaptı.|Geceleri ünlüydü.;Bütün gece çalıştı.;Ün onu uyutmadı.|{Overnight}
+dinle|{It made him famous almost overnight.}|Onu neredeyse bir gecede ünlü yaptı.|O yalnız geceleri ünlüydü.;Bütün gece uyumadan çalıştı.;Ün onu geceleri uyutmadı.|{Overnight}
 [test]
-sec|Jekyllʼin asıl yanlışı nedir? (çıkarım)|Yaptıklarının sorumluluğunu “başka biri”ne yüklemek|Fazla çalışmak;Arka kapıyı boyamamak;Kötü mektup yazmak|“O ben değilim.”
-sec|Taslağı kimin, neden yaktığı neden kesin değildir?|Tanıklar farklı anlatır.|Taslak hiç olmadı.;Kimse yazmadı.;Kitap basılmadı.|Kaynakları karşılaştır.
+sec|Jekyllʼin asıl yanlışı nedir? (çıkarım)|Yaptıklarının sorumluluğunu “başka biri”ne yüklemek|Laboratuvarda gereğinden fazla çalışmak;Evin arka kapısını yıllarca boyamamak;Arkadaşlarına kötü mektuplar yazmak|“O ben değilim.”
+sec|Taslağı kimin, neden yaktığı neden kesin değildir?|Tanıklar farklı anlatır.|Taslak aslında hiç var olmadı.;O günlerde kimse not yazmadı.;Kitap sonunda hiç basılmadı.|Kaynakları karşılaştır.
 sirala|“İnsan gerçekte bir değil, ikidir.”|{Man is not truly one, but truly two.}|{or}|{not … but …}
-sec|{He is said to have answered ...} neden dürüst bir anlatımdır?|Söylenti olduğunu belli eder.|Kesinlik katar.;Sözü uzatır.;Yazarı över.|{Is said to}
+sec|{He is said to have answered ...} neden dürüst bir anlatımdır?|Söylenti olduğunu belli eder.|Söze tam bir kesinlik katar.;Cümleyi gereksiz yere uzatır.;Yazarı okura uzun uzun över.|{Is said to}
 esle|Eşleştir.|{draft}=taslak;{nightmare}=karabasan;{potion}=iksir;{novella}=uzun öykü||Stevensonʼın gecesi.
 
 @@ünite testi
 sec|Boşluğa ne gelir? {His hair is wet. He must have ___ swimming.}|{been}|{be};{being};{was}|{must have been} + -ing
-sec|{The key can't have been copied.} ne demektir?|Anahtar kopyalanmış olamaz.|Anahtarı kopyalama.;Anahtar kopyalanamaz.;Anahtar kopyadır.|Edilgen, olumsuz çıkarım.
+sec|{The key can't have been copied.} ne demektir?|Anahtar kopyalanmış olamaz.|Bu anahtarı sakın kopyalama.;Anahtar artık kopyalanmayacak.;Bu anahtar bir kopyadır.|Edilgen, olumsuz çıkarım.
 dinle|{She is said to live abroad.}|Yurt dışında yaşadığı söyleniyor.|Yurt dışında yaşıyorum, dedi.;Yurt dışına çıkması gerek.;Hiç yurt dışına çıkmadı.|{Is said to}
 sirala|“Kapı zorlanmış olmalı.”|{The door must have been forced.}|{force}|{must have been} + 3.
 sec|{sinister} ne demektir?|uğursuz|kız kardeş;solak;sessiz|Gotik sıfat.
-sec|{to keep up appearances} kimin işidir?|dışarıya düzgün görünmek isteyenin|sahneye çıkanın;resim yapanın;geç kalanın|Görünüş.
+sec|{to keep up appearances} kimin işidir?|dışarıya düzgün görünmek isteyenin|sahneye çıkan oyuncunun;her gün resim yapanın;toplantıya geç kalanın|Görünüş.
 sec|“Jekyll ve Hyde” ne zaman yayımlandı?|{1886}|{1798};{1711};{1912}|Ocak ayında.
 dinle|{He laid the letters side by side.}|Mektupları yan yana koydu.|Mektupların yanına uzandı.;Mektupları yaktı.;Mektupları sırayla okudu.|{Side by side}
 esle|Eşleştir.|{signature}=imza;{drawer}=çekmece;{conceal}=gizlemek;{shiver}=ürpermek||Ünitenin sözcükleri.

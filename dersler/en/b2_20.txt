@@ -13,7 +13,7 @@ anlat: Uyarı: Vurgu tuz gibidir. Her cümle vurguluysa hiçbiri vurgulu değild
 [dene]
 sec|“Bulan kişi Ruthʼtu” anlamını hangisi verir?|{It was Ruth who found it.}|{Ruth found it slowly.};{Did Ruth find it?};{Ruth was finding it.}|Vurgu cümlesi.
 sec|Arkadaşın “Ruth bulmadı” diyor. Hangisiyle karşı çıkarsın?|{She did find it!}|{Having found it.};{What she found.};{She finds it?}|Vurgulu {did}
-dinle|{What Ruth found was a letter.}|Ruthʼun bulduğu şey bir mektuptu.|Ruth neyi arıyordu?;Mektubu Ruth yazmıştı.;Ruth mektubu bulamadı.|{What … was}
+dinle|{What Ruth found was a letter.}|Ruthʼun bulduğu şey bir mektuptu.|Ruthʼun aradığı şey neydi?;Mektubu Ruth kendisi yazmıştı.;Ruth mektubu hiçbir yerde bulamadı.|{What … was}
 [test]
 sec|Boşluğa ne gelir? {Never ___ I seen such a storm.}|{had}|{have been};{was};{I}|Devrik.
 sec|Boşluğa ne gelir? {The window must have ___ broken last night.}|{been}|{be};{being};{was}|{must have been} + 3. biçim
@@ -34,11 +34,11 @@ orn: If in doubt, cut it out. = Kuşkun varsa çıkar at.
 anlat: Bir gün bekle, sonra yüksek sesle oku. Soluğun kesiliyorsa cümle uzundur.
 [dene]
 sec|{She went slowly along the beach.} için en güçlü tek fiil hangisidir?|{strolled}|{ran};{stared};{jumped}|Ağır ağır gezindi.
-sec|Bilimsel yazıya hangisi yakışır?|{The results appear to support this.}|{Everybody knows this!};{It's totally true.};{No way it's wrong.}|Ölçülü söz.
+sec|Bilimsel yazıya hangisi yakışır?|{The results appear to support this.}|{Everybody knows this is right!};{It's totally true, believe me.};{There's no way it's wrong.}|Ölçülü söz.
 dinle|{If in doubt, cut it out.}|Kuşkun varsa çıkar at.|Kapıyı kesip çık.;Kuşkulanma, yaz.;Makası dışarı bırak.|{Cut out}
 [test]
 sec|{He read the same line three times.} ne gösterir? (çıkarım)|zihninin başka yerde olduğunu|satırın çok güzel olduğunu;okumayı yeni öğrendiğini;kitabın üç sayfa olduğunu|Söyleme, göster.
-sec|{in my own personal opinion, I think} neden zayıftır?|Aynı şeyi üç kez söyler.|Çok resmîdir.;Fiili yoktur.;Yanlış yazılmıştır.|{Cut!}
+sec|{in my own personal opinion, I think} neden zayıftır?|Aynı şeyi üç kez söyler.|Günlük konuşma için çok resmîdir.;Cümlenin içinde hiç fiil yoktur.;Sözcükler yanlış yazılmıştır.|{Cut!}
 sirala|“Çocuklar öykünmeye yatkındır.”|{Children tend to copy others.}|{copying}|{tend to} + yalın
 sec|{I'd like a cake, a small ___.} yinelemeyi hangisi önler?|{one}|{cake};{so};{it}|Yerine koyma.
 esle|Eşleştir.|{edit}=düzeltmek;{cut}=çıkarmak;{stroll}=ağır ağır gezinmek;{nervous}=gergin||Editörün masası.
@@ -65,7 +65,7 @@ dinle|{He denied it.}|Yadsıdı.|Kabul etti.;Denedi.;Onu gizledi.|{Deny}
 sec|{She was very sympathetic when I failed.} nasıldı?|anlayışlı|sempatik ve şakacı;hasta;ilgisiz|Yalancı dost.
 sec|{hindsight} hangi düğümdedir?|zihin|yer;deniz;yemek|Sonradan görme.
 sirala|“Yüzü tersini sezdiriyordu.”|{His face implied the opposite.}|{inferred}|Gösteren {implies}.
-sec|{ambition} neden iki yüzlüdür?|Hem azim hem hırs olabilir.|İki kez yazılır.;İki dilden gelir.;İki okunuşu vardır.|Bağlama bak.
+sec|{ambition} neden iki yüzlüdür?|Hem azim hem hırs olabilir.|Cümlede hep iki kez yazılır.;İki ayrı dilden alınmıştır.;İki değişik okunuşu vardır.|Bağlama bak.
 esle|Eşleştir.|{conscience}=vicdan;{claim}=öne sürmek;{ruin}=yıkıntı;{context}=bağlam||Ağın düğümleri.
 
 @ 4|Konuşma|Konuşma sanatı: Üç dakika
@@ -89,13 +89,13 @@ anlat: Üçleme: {on Mondays, on Fridays, … for ever}. İlk ikisi kalıbı kur
 anlat: Şimdi sen konuş: Üç dakikalık bir konuşma hazırla. İlk cümlen bir sahne olsun, bir üçleme ve bir duraklama kullan. Son cümlen ilk sahneye dönsün.
 [dene]
 sec|Kitaplık Amara için neydi?|{the only warm place}|{the largest building};{a noisy school};{her first job}|Tek sıcak yer.
-sec|Antrenör neden “dur” dedi?|En iyi açılışı bulduğu için|Süre bittiği için;Theo uyuduğu için;Yanlış söylediği için|{That's your first sentence.}
+sec|Antrenör neden “dur” dedi?|En iyi açılışı bulduğu için|Konuşma süresi bittiği için;Theo koltukta uyuduğu için;Adını yanlış söylediği için|{That's your first sentence.}
 dinle|{He has a point.}|Haklı bir yanı var.|Kalemi sivri.;Bir puan aldı.;Parmağıyla gösterdi.|Deyim.
 [test]
-sec|{Closed on Mondays, on Fridays, … for ever} neden etkilidir? (çıkarım)|Üçüncü parça beklenen kalıbı kırar.|Günler alfabe sırasındadır.;Çok uzundur.;Şakalıdır.|Üçleme.
-sec|Theoʼnun {"I felt that."} sözü neyi gösterir? (çıkarım)|Alay eden dinleyici kazanılmıştır.|Theo üşümüştür.;Theo uyanmak istemez.;Konuşma bitmiştir.|Önce uyuyordu.
+sec|{Closed on Mondays, on Fridays, … for ever} neden etkilidir? (çıkarım)|Üçüncü parça beklenen kalıbı kırar.|Günler alfabe sırasına göre dizilmiştir.;Cümle okunamayacak kadar uzundur.;Günlerin adı yanlış yazılmıştır.|Üçleme.
+sec|Theoʼnun {"I felt that."} sözü neyi gösterir? (çıkarım)|Alay eden dinleyici kazanılmıştır.|Theo açık pencereden üşümüştür.;Theo uykusundan uyanmak istemez.;Konuşma çoktan bitmiştir.|Önce uyuyordu.
 sirala|“Sürdürmeden önce üçe kadar say.”|{Count to three before you go on.}|{until}|{Count to}
-sec|İyi bir kapanış ne yapar?|açılıştaki sahneye döner|yeni bir konu açar;özür diler;kaynakça okur|Halka.
+sec|İyi bir kapanış ne yapar?|açılıştaki sahneye döner|yepyeni bir konu açar;dinleyenden özür diler;kaynakçayı baştan okur|Halka.
 esle|Eşleştir.|{audience}=dinleyiciler;{pause}=duraklama;{rehearsal}=prova;{for ever}=sonsuza dek||Kürsünün sözcükleri.
 
 @ 5|Okuma|{A Few Words}
@@ -126,13 +126,13 @@ anlat: Şimdi sen yaz: On iki cümlelik özgün bir deneme: “Söylemek isteyip
 [dene]
 sec|Cebindeki zarfta ne vardı?|{the gas bill}|{the speech};{a birthday card};{some money}|Gaz faturası.
 sec|Anlatıcı altı yaşında ne yapmış?|{broken a window}|{lost a ball};{eaten the cake};{written a speech}|Pencereyi kırmış.
-dinle|{Never had I prepared anything so carefully.}|Hiçbir şeyi bu kadar özenle hazırlamamıştım.|Hiç hazırlık yapmadım.;Özenle hazırlanmanı istemedim.;Her zaman dikkatliydim.|Devrik.
+dinle|{Never had I prepared anything so carefully.}|Hiçbir şeyi bu kadar özenle hazırlamamıştım.|Bugüne kadar hiçbir şey hazırlamadım.;Bu kadar özenle hazırlanmanı istemedim.;Her zaman her şeyi özenle hazırlarım.|Devrik.
 [test]
 sec|{My grandfather was busy with his napkin.} ne sezdirir? (çıkarım)|Gözyaşını gizliyordu.|Üstüne pasta dökmüştü.;Sıkılmıştı.;Konuşmayı duymamıştı.|Söyleme, göster.
-sec|“Topu uzatmak” burada neyi simgeler? (çıkarım)|kızmak yerine yeniden denemeye güvenmeyi|spor yapmayı;sorumluluğu başkasına atmayı;oyunu bitirmeyi|{always handed me the ball}
+sec|“Topu uzatmak” burada neyi simgeler? (çıkarım)|kızmak yerine yeniden denemeye güvenmeyi|bahçede her gün spor yapmayı;sorumluluğu başka birine atmayı;oyunu erkenden bitirmeyi|{always handed me the ball}
 sirala|“Bir dakikadan az sürmüştü.”|{It had taken less than a minute.}|{took}|Geçmişin geçmişi.
-sec|{The speech must have been on the hall table} ne anlatır?|geçmişe dönük güçlü tahmin|emir;pişmanlık;gelecek planı|{must have been}
-sec|{somebody laughed; then somebody stopped} neden iyidir?|Gülmeden duyguya geçişi tek satırda gösterir.|Kaç kişi olduğunu sayar.;Şakayı açıklar.;Kuralı anlatır.|Hava değişti.
+sec|{The speech must have been on the hall table} ne anlatır?|geçmişe dönük güçlü tahmin|birine verilen kesin emir;duyulan derin pişmanlık;yarın için bir plan|{must have been}
+sec|{somebody laughed; then somebody stopped} neden iyidir?|Gülmeden duyguya geçişi tek satırda gösterir.|Salonda tam kaç kişi olduğunu sayar.;Yapılan şakayı uzun uzun açıklar.;Bir dil bilgisi kuralını anlatır.|Hava değişti.
 
 @ 6|Çeviri|Edebî düzyazı atölyesi
 resim: foto/270f
@@ -155,8 +155,8 @@ sec|“Şapkasını düzeltti” hangisidir?|{She straightened her hat.}|{She co
 sec|{being met} ne demektir?|karşılanmak|karşılamak;buluşturmak;ölçmek|Edilgen {-ing}
 dinle|{Who are you waiting for?}|Kimi bekliyorsunuz?|Neden bekliyorsunuz?;Kim bekledi?;Ne zaman geleceksiniz?|{wait for}
 [test]
-sec|Kadının son sözü neyi sezdirir? (çıkarım)|Yalnızdır ama umudunu nükteyle taşır.|Treni kaçırmıştır.;Anlatıcıyı tanır.;Şapkasını satmak ister.|Kimse gelmeyecek, yine de bekler.
-sec|Türkçenin “-mişti”si neden burada {was} oldu?|İngilizcede anlam için yeterli olduğu için|Yanlışlıkla;{had} yasak olduğu için;Gelecek anlattığı için|Zaman değil, anlam.
+sec|Kadının son sözü neyi sezdirir? (çıkarım)|Yalnızdır ama umudunu nükteyle taşır.|Trenini kaçırmıştır ve çok kızgındır.;Anlatıcıyı çocukluğundan beri tanır.;Başındaki şapkasını satmak ister.|Kimse gelmeyecek, yine de bekler.
+sec|Türkçenin “-mişti”si neden burada {was} oldu?|İngilizcede anlam için yeterli olduğu için|Çevirmen dikkatsizlik ettiği için;İngilizcede {had} yasak olduğu için;Cümle geleceği anlattığı için|Zaman değil, anlam.
 sirala|“Yaşlı kadın bavulunun üstüne oturdu.”|{The old woman sat down on her suitcase.}|{sit}|Geçmiş: {sat}
 sec|Çeviride “yüksek sesle okuma” neyi yakalar?|takılan ritmi|kapak yanlışını;baskı sayısını;yazarın yaşını|Kulak son yargıçtır.
 esle|Eşleştir.|{suitcase}=bavul;{straighten}=düzeltmek;{nobody}=hiç kimse;{late}=gecikmiş||Atölyenin sözcükleri.
@@ -164,7 +164,7 @@ esle|Eşleştir.|{suitcase}=bavul;{straighten}=düzeltmek;{nobody}=hiç kimse;{l
 @@ünite testi
 sec|Boşluğa ne gelir? {___ was the dog that opened the gate.}|{It}|{What};{There};{He}|Vurgu cümlesi.
 sec|Boşluğa ne gelir? {Seldom ___ he speak in public.}|{does}|{is};{has};{he}|Devrik.
-dinle|{She did find the letter!}|Mektubu gerçekten buldu!|Mektubu buldu mu?;Mektubu bulmadı.;Mektup onu buldu.|Vurgulu {did}
+dinle|{She did find the letter!}|Mektubu gerçekten buldu!|Mektubu buldu mu acaba?;Mektubu hiç bulamadı.;Mektup sonunda onu buldu.|Vurgulu {did}
 sirala|“Dün beni aramış olmalı.”|{He must have called me yesterday.}|{call}|{must have} + 3. biçim
 sec|“Kesip çıkarmak” editörün hangi sözüdür?|{cut}|{claim};{hand};{glance}|En zor araç.
 sec|Üçlemede üçüncü parça ne yapar?|kalıbı kırar|kalıbı siler;ilk parçayı yineler;özür diler|{… for ever}

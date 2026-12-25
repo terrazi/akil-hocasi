@@ -14,11 +14,11 @@ anlat: Denemenin adı birçok dilde “denemek”ten gelir: Yazar bir düşünce
 soz: ვცადოთ = deneyelim
 [dene]
 sec|Okuru yanına alan hangisidir?|{ჩვენ ხშირად გვავიწყდება}|{ამბობენ, რომ};{მე ვფიქრობ};{ის ამტკიცებს}|“Biz”.
-sec|{ზოგჯერ} neden kapıyı aralık bırakır?|Genellemeyi yumuşatır.|Cümleyi uzatır.;Zamanı siler.;Soru sorar.|Bazen.
+sec|{ზოგჯერ} neden kapıyı aralık bırakır?|Genellemeyi yumuşatır.|Cümleyi gereksiz uzatır.;Olayın zamanını siler.;Okura soru sorar.|Bazen.
 dinle|{ჩვენ ხშირად გვავიწყდება მოსმენა.}|Dinlemeyi sık sık unutuyoruz.|Bizi sık sık dinlerler.;Sık sık unutuluruz.;Dinlemeyi hiç unutmayız.|{გვავიწყდება}
 [test]
-sec|{ამბობენ, რომ ...} yazan kişi neyi sezdirebilir?|kendisinin emin olmadığını|kesin kanıtı;özrünü;sevincini|Uzak ses.
-sec|“Biz hepimiz bencil insanlarız” cümlesindeki tehlike nedir?|Okur kendini dışarıda bırakabilir.|Çok kısadır.;Uyağı yoktur.;Edilgendir.|Zorla “biz”.
+sec|{ამბობენ, რომ ...} yazan kişi neyi sezdirebilir?|kendisinin emin olmadığını|elinde kesin kanıt olduğunu;yaptığı için özür dilediğini;çok sevindiğini|Uzak ses.
+sec|“Biz hepimiz bencil insanlarız” cümlesindeki tehlike nedir?|Okur kendini dışarıda bırakabilir.|Okunamayacak kadar kısa bir cümledir.;Sonunda hiç uyak yoktur.;Cümle edilgen kurulmuştur.|Zorla “biz”.
 sirala|“Bence bu önemlidir.”|{მე ვფიქრობ, რომ ეს მნიშვნელოვანია.}|{ვფიქრობდი}|Sorumluluk bende.
 sec|Deneme bir düşünceye ne yapar?|onu dener|onu yasaklar;onu kanıtlar ve kapatır;onu ezberletir|Adında yazıyor.
 esle|Eşleştir.|{მე ვფიქრობ}=bence;{ჩვენ გვავიწყდება}=biz unutuyoruz;{ადამიანს უნდა}=insan ister;{ამბობენ}=derler||Dört ses.
@@ -40,12 +40,12 @@ anlat: Eski – yeni kuralı: Cümleye bilinenle başla, yeniyi sona koy. Bir so
 [dene]
 sec|{ერთი სიტყვით} ne zaman kullanılır?|toparlarken|örnek verirken;itiraz ederken;selamlarken|Kısacası.
 sec|{ეს უკანასკნელი} hangisini gösterir?|son anılanı|ilk anılanı;hepsini;hiçbirini|Bu sonuncusu.
-dinle|{სხვა სიტყვებით, უარი თქვა.}|Başka bir deyişle, reddetti.|Başka sözü yok.;Sözünü tuttu.;Başkasına söyledi.|{სხვა სიტყვებით}
+dinle|{სხვა სიტყვებით, უარი თქვა.}|Başka bir deyişle, reddetti.|Aslında başka sözü yok.;Verdiği sözü tuttu.;Bunu başkasına söyledi.|{სხვა სიტყვებით}
 [test]
 sec|Boşluğa ne gelir? {ბევრი ენა იცის, ___ ქართული, ინგლისური და თურქული.}|{კერძოდ}|{ერთი სიტყვით};{თუმცა};{ამიტომ}|Ayrıntıya giriş.
 sec|Eski – yeni kuralına göre yeni bilgi nereye konur?|cümlenin sonuna|başına;ayraç içine;dipnota|Zincir.
 sirala|“Tam da bunu unutuyoruz.”|{სწორედ ეს გვავიწყდება.}|{ამას}|Unutulan yalındır.
-sec|Beş kez yinelenen sözcük yerine ne yapılır?|zamir ya da eş anlamlı konur|altıncı kez yazılır;cümle silinir;büyük harfle yazılır|Görünmez dikiş.
+sec|Beş kez yinelenen sözcük yerine ne yapılır?|zamir ya da eş anlamlı konur|aynı sözcük altıncı kez yazılır;bütün cümle silinir;sözcük büyük harfle yazılır|Görünmez dikiş.
 esle|Eşleştir.|{კერძოდ}=özellikle;{შესაბამისად}=buna bağlı olarak;{სწორედ}=tam da;{ხსენებული}=anılan||İplik kutusu.
 
 @ 3|Sözcük|Düşünce ve kültür
@@ -100,10 +100,10 @@ anlat: Üç dakikalık sunuş: 1) başlık ve merak 2) küçük sahne 3) düşü
 anlat: Şimdi sen konuş: Gündelik bir şey seç (asansör, şemsiye, çay). Bu dört adımla üç dakikalık deneme sunuşu yap.
 [dene]
 sec|Anaʼnın denemesinin başlığı nedir?|{რიგი}|{პური};{პროფესორი};{გზა}|Kuyruk.
-sec|Kuyruktaki eşitlik ne zaman bozulur?|Biri öne geçmek isteyince|Ekmek bitince;Yağmur yağınca;Akşam olunca|{„მე მხოლოდ ერთი რამ მინდა“}
-dinle|{სწორედ მანდ იწყება.}|Tam da orada başlıyor.|Orada bitiyor.;Hemen başlıyoruz.;Orada kimse yok.|{სწორედ}
+sec|Kuyruktaki eşitlik ne zaman bozulur?|Biri öne geçmek isteyince|Fırında ekmek bitince;Birden yağmur yağınca;Akşam karanlığı çökünce|{„მე მხოლოდ ერთი რამ მინდა“}
+dinle|{სწორედ მანდ იწყება.}|Tam da orada başlıyor.|Tam da orada bitiyor.;Hemen şimdi başlıyoruz.;Orada kimse kalmamış.|{სწორედ}
 [test]
-sec|Yaşlı kadının sözü ne demektir? (çıkarım)|Acele eden, sandığı kadar kazançlı değildir.|Yol kapalıdır.;Kadın adamı tanıyor.;Ekmek bitmiştir.|{მაინც ვერსად მიდის}
+sec|Yaşlı kadının sözü ne demektir? (çıkarım)|Acele eden, sandığı kadar kazançlı değildir.|İleride yol kapalıdır, geçilmez.;Kadın o adamı çocukluğundan tanıyor.;Fırındaki son ekmek de bitmiştir.|{მაინც ვერსად მიდის}
 sec|{„არ ვიცი. ამიტომ დავწერე.“} neden denemenin özüdür? (çıkarım)|Deneme yazarak düşünmektir.|Ana çalışmamıştır.;Öğretmen kızmıştır.;Deneme kısa olmalıdır.|Aramak.
 sirala|“Kuyrukta herkes eşittir.”|{რიგში ყველა თანასწორია.}|{ყველას}|{ყველა} yalın.
 sec|Dinleyene açık kapı bırakmak ne sağlar?|düşünme sürer|sunuş uzar;not düşer;konu kapanır|Bir soru.
@@ -141,11 +141,11 @@ sec|Yazara ne geri döndü?|{წიგნი}|{ჩემოდანი};{წე
 sec|Yüzüncü sayfada ne vardı?|{ჩაის ლაქა}|{ყვავილი};{ფული};{სურათი}|Çay lekesi.
 dinle|{ჯერ გავბრაზდი.}|Önce kızdım.|Hâlâ kızgınım.;Bir kez güldüm.;Sonra kızdım.|{ჯერ} önce.
 [test]
-sec|Son cümle neyi büyütüyor? (çıkarım)|Kitabın bilinmeyen birçok okurdan geçtiğini|Dostun yalan söylediğini;Çayın döküldüğünü;Kitabın çalındığını|Leke zinciri.
-sec|“Konuktan sonra sandalyeler başka türlü durur” benzetmesi neyi anlatır? (çıkarım)|Başkasının okuması kitabı bize yeniden açar.|Konuklar dağınıktır.;Kitaplar ağırdır.;Ev küçüktür.|Yeni göz.
+sec|Son cümle neyi büyütüyor? (çıkarım)|Kitabın bilinmeyen birçok okurdan geçtiğini|Dostun baştan beri yalan söylediğini;Kitabın üstüne çay döküldüğünü;Kitabın kütüphaneden çalındığını|Leke zinciri.
+sec|“Konuktan sonra sandalyeler başka türlü durur” benzetmesi neyi anlatır? (çıkarım)|Başkasının okuması kitabı bize yeniden açar.|Eve gelen konuklar hep dağınıktır.;Kalın kitaplar taşınmayacak kadar ağırdır.;Ev, konuk ağırlamak için küçüktür.|Yeni göz.
 sirala|“Önce kızdım, sonra okudum.”|{ჯერ გავბრაზდი, მერე წავიკითხე.}|{ხვალ}|{ჯერ … მერე}
-sec|{აღმოჩნდა, რომ ... გამომრჩენია} yapısı ne gösterir?|sonradan fark edilen gerçeği|kesin planı;emri;dileği|Meğer.
-sec|{ჩვენ ხშირად გვგონია} neden okuru kırmaz?|Yazar kendini de içine katar ve “sık sık” der.|Okuru över.;Okuru bilmez.;Edilgendir.|Biz + bazen.
+sec|{აღმოჩნდა, რომ ... გამომრჩენია} yapısı ne gösterir?|sonradan fark edilen gerçeği|önceden yapılmış kesin planı;birine verilen sert emri;gerçekleşmeyen bir dileği|Meğer.
+sec|{ჩვენ ხშირად გვგონია} neden okuru kırmaz?|Yazar kendini de içine katar ve “sık sık” der.|Her cümlede okuru uzun uzun över.;Okurun kim olduğunu hiç bilmez.;Cümleyi edilgen kurup özneyi siler.|Biz + bazen.
 
 @ 6|Edebiyat|{კიტა აბაშიძე} ve {გერონტი ქიქოძე}
 resim: foto/1f58d
@@ -172,7 +172,7 @@ sec|Abaşidze Gürcü yazarları neyle karşılaştırdı?|{ევროპუ�
 sec|Eleştirinin ilk işi nedir?|betimlemek|değerlendirmek;yasaklamak;övmek|Ne var?
 dinle|{კრიტიკოსი მკითხველია.}|Eleştirmen okurdur.|Eleştirmen yargıçtır.;Okur eleştirmeni sevmez.;Eleştirmen okumaz.|{მკითხველი}
 [test]
-sec|“Yargıç değil, okur” sözü ne öğütler? (çıkarım)|Önce anlamayı, sonra değerlendirmeyi|Hiç görüş bildirmemeyi;Yazarı cezalandırmayı;Hızlı okumayı|Üç iş.
+sec|“Yargıç değil, okur” sözü ne öğütler? (çıkarım)|Önce anlamayı, sonra değerlendirmeyi|Hiçbir konuda görüş bildirmemeyi;Yanlış yapan yazarı cezalandırmayı;Kitabı bir günde bitirmeyi|Üç iş.
 sec|Yalnız “kötü bir kitap” diyen kişi hangi basamakları atlamıştır?|betimleme ve yorumu|başlık ve imzayı;uyak ve ölçüyü;yalnız sonucu|Doğrudan yargı.
 sirala|“Yazarları karşılaştırdı.”|{მან მწერლები ერთმანეთს შეადარა.}|{ის}|“Birbiriyle”: {ერთმანეთს}. 2. dizi.
 sec|Kikodze nasıl yazardı?|açık ve kısa cümlelerle|çok uzun cümlelerle;yalnız uyakla;resimle|{ნათელი, მოკლე}
@@ -184,7 +184,7 @@ sec|{ადამიანს უნდა, რომ ...} kimin adına konuşur
 dinle|{ჩემი აზრით, მართალი ხარ.}|Bence haklısın.|Düşüncem değişti.;Senin görüşün yanlış.;Haklı olan benim.|{ჩემი აზრით}
 sirala|“Bir düşünceyi deneyelim.”|{ვცადოთ ერთი აზრი.}|{აზრმა}|{ვცადოთ} deneyelim.
 sec|{ცნობისმოყვარეობა} nedir?|merak|miras;alışkanlık;gelenek|Bilgi sevgisi.
-sec|Deneme ile makale arasındaki fark nedir?|arayan – kanıtlayan|kısa – resimli;eski – yeni;fark yoktur|“Bilmiyorum, bu yüzden yazdım.”
+sec|Deneme ile makale arasındaki fark nedir?|arayan – kanıtlayan|kısa – uzun;eski – yeni;resimli – resimsiz|“Bilmiyorum, bu yüzden yazdım.”
 sec|19. yüzyıl edebiyatı üzerine “etütler”i kim yazdı?|{კიტა აბაშიძემ}|{გალაკტიონმა};{ბესიკმა};{ვაჟა-ფშაველამ}|Eleştirmen.
 dinle|{წიგნი დამიბრუნდა.}|Kitabım geri döndü.|Kitabı geri verdim.;Kitabımı kaybettim.;Kitap satın aldım.|{დამიბრუნდა}
 esle|Eşleştir.|{ნათხოვარი}=ödünç alınmış;{სულელი}=budala;{მფლობელი}=sahip;{ნათელი}=aydınlık||Ünitenin sözcükleri.

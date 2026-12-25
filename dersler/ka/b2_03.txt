@@ -16,7 +16,7 @@ orn: ის რომ წასულიყო, ვერ ნახავდი.
 soz: მცოდნოდა = bilseydim, bilmiş olsaydım
 [dene]
 sec|“Söylemeliydim (ama söylemedim)” hangisidir?|{უნდა მეთქვა}|{უნდა ვთქვა};{უნდა ეთქვა};{ვიტყვი}|{მ-} ben.
-sec|{უნდა დაეწერა} diyen ne anlatır?|Yazması gerekirdi, yazmadı.|Yarın yazacak.;Şimdi yazıyor.;Yazmış bitirmiş.|Gerçekleşmemiş gereklilik.
+sec|{უნდა დაეწერა} diyen ne anlatır?|Yazması gerekirdi, yazmadı.|Yazmamıştı, yarın yazacak.;Şu anda oturmuş yazıyor.;Yazısını çoktan bitirdi.|Gerçekleşmemiş gereklilik.
 dinle|{რომ მცოდნოდა, გეტყოდი.}|Bilseydim sana söylerdim.|Bilirsem söylerim.;Biliyordum, söyledim.;Bildiğini söyle.|Geçmişe dönük düş.
 [test]
 sec|Boşluğa ne gelir? {ნინო___ წერილი უნდა დაეწერა.}|{ს}|{მ};{ი};{ის}|3. dizi: yapan {-ს}.
@@ -45,7 +45,7 @@ sec|{ეჰ, ნეტავ მეთქვა!} hangi duyguyu taşır?|pişman
 dinle|{რატომ გავჩუმდი?}|Neden sustum?|Neden sustun?;Neden konuştum?;Neden sustu?|{გავჩუმდი} sustum.
 [test]
 sec|Hangi cümle iç konuşmadır?|{„რატომ არ დავურეკე? რატომ?!“}|{ეკა ნანობდა.};{ეკა ფიქრობდა, რომ უნდა დაერეკა.};{ეკა სახლში წავიდა.}|Birinci kişi, soru, yineleme.
-sec|İç konuşmada yarım cümleler neden doğaldır?|İnsan kendi kendine tam cümlelerle düşünmez.|Yazar yorulmuştur.;Kural böyledir.;Okur anlamasın diye.|Düşüncenin ritmi.
+sec|İç konuşmada yarım cümleler neden doğaldır?|İnsan kendi kendine tam cümlelerle düşünmez.|Yazar uzun cümle kurmaktan yorulmuştur.;Dil kuralları tam cümleyi yasaklar.;Okur hiçbir şey anlamasın diye.|Düşüncenin ritmi.
 sirala|“Ah, keşke söyleseydim!”|{ეჰ, ნეტავ ეს მეთქვა!}|{ვთქვი}|{ნეტავ} + 3. dizi biçimi.
 sec|{სინანული} ne demektir?|pişmanlık|sevinç;kıskançlık;yorgunluk|{ნანობს} pişman.
 esle|Anlatım uzaklığını eşleştir.|bildirme=en uzak;aktarma=orta;iç konuşma=en yakın;sessizlik=okura bırakma||Uzaklık ayarı.
@@ -71,13 +71,13 @@ orn: სინდისი არ მაძლევს ძილის სა�
 soz: საშუალება = olanak
 [dene]
 sec|{გულწრფელი} biri nasıldır?|içten|soğuk;kaba;saf ve kanar|Saf kalpli.
-sec|{სინდისი} ne yapar?|İçimizden doğruyu yanlışı söyler.|Para biriktirir.;Yemek pişirir.;Yolu gösteren levhadır.|Vicdan.
-dinle|{ის უხეშია, მაგრამ გულჩვილი.}|Kabadır ama yufka yüreklidir.|Kibardır ama soğuktur.;Zengindir ama cimridir.;Güçlüdür ama tembeldir.|Kabuk ve çekirdek.
+sec|{სინდისი} ne yapar?|İçimizden doğruyu yanlışı söyler.|Ay sonuna para biriktirir.;Akşamları güzel yemek pişirir.;Yolda yönü gösteren levhadır.|Vicdan.
+dinle|{ის უხეშია, მაგრამ გულჩვილი.}|Kabadır ama yufka yüreklidir.|Çok kibardır ama soğuk yüreklidir.;Çok zengindir ama cimridir.;Güçlüdür ama tembel yüreklidir.|Kabuk ve çekirdek.
 [test]
 sec|{გულცივი} sözünün karşıtı hangisidir?|{გულჩვილი}|{უხეში};{ამაყი};{ჯიუტი}|Soğuk – yumuşak yürekli.
 sec|{ოფლი} sözcüğü {შრომა} ile neden yan yana gelir?|Emek ter ister.|İkisi de yemektir.;İkisi de duygudur.;Uyaklıdırlar.|Alın teri.
 sirala|“Onurunu paradan çok sever.”|{მას ღირსება ფულზე მეტად უყვარს.}|{ის}|Seven {-ს} alır: {მას}.
-sec|{ამპარტავნობა} ile {ღირსება} arasındaki fark nedir?|biri tepeden bakma, öteki özsaygı|aynıdır;biri korku, öteki sevinç;biri para, öteki emek|Gururun iki yüzü.
+sec|{ამპარტავნობა} ile {ღირსება} arasındaki fark nedir?|biri tepeden bakma, öteki özsaygı|ikisi de aynı duygunun adıdır;biri korku, öteki sevinçtir;biri para, öteki emek demektir|Gururun iki yüzü.
 esle|Eşleştir.|{ვალი}=borç;{ქვრივი}=dul;{მადლიერი}=minnettar;{უხეში}=kaba||Emek ve onur.
 
 @ 4|Konuşma|“Ayakkabını sil!”
@@ -103,11 +103,11 @@ sec|Kitapların parasını kim ödemişti?|{მართამ}|{სკოლა
 sec|Marta neyi yasakladı?|yardımının söylenmesini|ayakkabı giymeyi;merdiveni kullanmayı;kitap almayı|{თუ იტყვით ...}
 dinle|{ფეხსაცმელი გაიწმინდე!}|Ayakkabını sil!|Ayakkabını çıkar!;Ayakkabın güzel!;Ayakkabımı bul!|{გაიწმინდე}
 [test]
-sec|Marta yardımını neden gizliyor? (çıkarım)|Minnet beklemiyor, gösterişten hoşlanmıyor.|Parayı çaldı.;Ekaʼdan korkuyor.;Yardım ettiğine pişman.|Sert kabuk.
-sec|Nodarʼın son cümlesi neden iyi bir kapanış? (çıkarım)|Minnetle birlikte Martaʼnın kuralını da ciddiye alıyor.|Ekaʼyı azarlıyor.;Konuyu değiştiriyor.;Merdiven kirli.|İki yanını da kabul etmek.
+sec|Marta yardımını neden gizliyor? (çıkarım)|Minnet beklemiyor, gösterişten hoşlanmıyor.|Parayı çaldığı ortaya çıkar diye korkuyor.;Ekaʼdan çekiniyor, onunla küsmek istiyor.;Yardım ettiğine şimdi çok pişman.|Sert kabuk.
+sec|Nodarʼın son cümlesi neden iyi bir kapanış? (çıkarım)|Minnetle birlikte Martaʼnın kuralını da ciddiye alıyor.|Ekaʼyı herkesin önünde sert biçimde azarlıyor.;Konuyu birden bambaşka bir şeye çeviriyor.;Merdivenin kirli olduğundan yakınıyor.|İki yanını da kabul etmek.
 sirala|“Okul değil, Marta ödedi.”|{სკოლამ კი არა, მართამ გადაიხადა.}|{მართა}|{კი არა}
-sec|{ხმას აღარ გაგცემთ} ne demektir?|sizinle bir daha konuşmam|sesinizi duymuyorum;size şarkı söylerim;sesinizi beğendim|Deyim: ses vermek.
-sec|Ekaʼnın Marta hakkındaki düşüncesi nasıl değişti?|kızgınlıktan pişmanlığa|sevgiden öfkeye;korkudan alaya;hiç değişmedi|{უნდა მეთქვა ...}
+sec|{ხმას აღარ გაგცემთ} ne demektir?|sizinle bir daha konuşmam|sesinizi hiç duymuyorum;size bir şarkı söylerim;sesinizi çok beğendim|Deyim: ses vermek.
+sec|Ekaʼnın Marta hakkındaki düşüncesi nasıl değişti?|kızgınlıktan pişmanlığa|sevgiden büyük bir öfkeye;korkudan ince bir alaya;hiç değişmedi, aynı kaldı|{უნდა მეთქვა ...}
 
 @ 5|Okuma|Karda izler
 resim: kesif/mv-kis
@@ -143,13 +143,13 @@ anlat: Şimdi sen yaz: Dışı ile içi farklı bir kişi. Dışını sözleriyl
 [dene]
 sec|Her sabah kapıda ne duruyordu?|{შეშა}|{პური};{წერილი};{ყვავილები}|Yarılmış odun.
 sec|Gizi ne açığa çıkardı?|{თოვლი}|{წვიმა};{ძაღლი};{მეზობელი}|Kardaki izler.
-dinle|{გულის ადგილას ქვა აქვს!}|Kalbinin yerinde taş var!|Kalbi çok ağrıyor!;Taşı kalbine attı!;Yerinde duramıyor!|İncinmiş bir söz.
+dinle|{გულის ადგილას ქვა აქვს!}|Kalbinin yerinde taş var!|Kalbi bugün çok ağrıyor!;Taşı onun kalbine attı!;Yerinde bir an duramıyor!|İncinmiş bir söz.
 [test]
-sec|Marta duman bahanesini neden uyduruyor? (çıkarım)|İyiliğinin görülmesinden utanıyor.|Dumandan hastalanıyor.;Komşusuna kızgın.;Odunu satmak istiyor.|Sert kabuğunu koruyor.
+sec|Marta duman bahanesini neden uyduruyor? (çıkarım)|İyiliğinin görülmesinden utanıyor.|Dumandan gerçekten hastalanıyor.;Komşusuna eskiden beri kızgın.;Odunları gizlice satmak istiyor.|Sert kabuğunu koruyor.
 sec|{„თავს უნდა მოფრთხილებოდი!“} sözü gerçekte ne anlatıyor? (çıkarım)|Senin için kaygılanıyorum.|Hasta olman iyi oldu.;Benden uzak dur.;Gürültü yapma.|Azar kılığında sevgi.
 sirala|“Sabah karda ayak izleri görünüyordu.”|{დილით თოვლში ნაკვალევი ჩანდა.}|{დაინახა}|{ჩანდა} görünüyordu.
 sec|Son cümleyi kim biliyor?|yalnız okur|bütün köy;komşu;hiç kimse|Bize açılan pencere.
-sec|“Gözyaşı sudur, emek ekmek” sözü Martaʼnın neyini özetler?|Duyguyu eylemle göstermesini|Su sevgisini;Fırıncılığını;Ağlamayı sevmesini|Söz değil, iş.
+sec|“Gözyaşı sudur, emek ekmek” sözü Martaʼnın neyini özetler?|Duyguyu eylemle göstermesini|Irmak suyunu çok sevmesini;İyi bir fırıncı olmasını;Sık sık ağlamayı sevmesini|Söz değil, iş.
 
 @ 6|Edebiyat|{„ოტარაანთ ქვრივი“}: Dul Otaraant
 resim: foto/1f4d6
@@ -172,12 +172,12 @@ anlat: Ruh çözümlemesi ({ფსიქოლოგიზმი}): Yazar kişil
 soz: ფსიქოლოგიზმი = ruh çözümlemesi
 anlat: Şimdi sen yaz: Giorgiʼnin Kesoʼya hiç göndermediği mektubu yaz. Altı cümle, içinde bir {უნდა მეთქვა} olsun.
 [dene]
-sec|“Çökmüş köprü” neyi simgeler?|toplumun iki kesimi arasındaki kopukluğu|eski bir yapıyı;ırmağın gücünü;savaşı|Anlaşamama.
+sec|“Çökmüş köprü” neyi simgeler?|toplumun iki kesimi arasındaki kopukluğu|yüzyıllar önce yapılan eski bir yapıyı;ilkbaharda taşan ırmağın gücünü;yeni bitmiş bir savaşı|Anlaşamama.
 sec|Giorgi neyi saklar?|{სიყვარულს}|{ფულს};{წიგნს};{შიმშილს}|Sessiz sevgi.
 dinle|{ხიდი ჩატეხილია.}|Köprü çökmüş.|Köprü yeni yapıldı.;Köprüden geçtik.;Köprü çok uzun.|{ჩატეხილი}
 [test]
-sec|Bu öyküde trajedi neden doğar? (çıkarım)|Söylenmeyen sözlerden ve anlaşılamamaktan|bir savaştan;açlıktan;bir hırsızlıktan|Herkes susar.
-sec|“İnsan mı bu?!” ile “Dul Otaraant” nasıl birbirini tamamlar? (çıkarım)|Biri boş, öteki dolu yaşamı göstererek aynı soruyu sorar.|İkisi de aynı kişiyi anlatır.;Biri şiir, öteki oyundur.;İkisi de gülmecedir.|İnsan nasıl olmalı?
+sec|Bu öyküde trajedi neden doğar? (çıkarım)|Söylenmeyen sözlerden ve anlaşılamamaktan|Yıllarca süren kanlı bir savaştan;Köyü vuran büyük bir açlıktan;Gece yapılan bir hırsızlıktan|Herkes susar.
+sec|“İnsan mı bu?!” ile “Dul Otaraant” nasıl birbirini tamamlar? (çıkarım)|Biri boş, öteki dolu yaşamı göstererek aynı soruyu sorar.|İkisi de aynı köyde yaşayan tek bir kişiyi anlatır.;Biri uyaklı şiir, öteki sahnelenen bir oyundur.;İkisi de okuru yalnız güldürmek için yazılmıştır.|İnsan nasıl olmalı?
 sirala|“Köy ona saygı duyar.”|{სოფელი მას პატივს სცემს.}|{სოფელმა}|1. dizi: yapan yalın.
 sec|Başkahramanın iki yanı nedir?|sert söz, yumuşak kalp|yumuşak söz, taş kalp;zengin ev, yoksul giysi;genç yüz, yaşlı ses|Ünitenin başlığı.
 esle|Eşleştir.|{ჩატეხილი}=çökmüş;{რბილი}=yumuşak;{შორის}=arasında;{ფსიქოლოგიზმი}=ruh çözümlemesi||Öykünün anahtarları.
@@ -185,11 +185,11 @@ esle|Eşleştir.|{ჩატეხილი}=çökmüş;{რბილი}=yumuşa
 @@ünite testi
 sec|“Gitmeliydi” hangisidir?|{უნდა წასულიყო}|{უნდა წავიდეს};{უნდა წავა};{უნდა წავიდა}|Gerçekleşmemiş gereklilik.
 sec|Boşluğa ne gelir? {რომ ___, გეტყოდი.}|{მცოდნოდა}|{ვიცი};{ვიცოდი};{იცის}|Bilseydim.
-dinle|{უნდა გეთქვა!}|Söylemeliydin!|Söyle!;Söyledin!;Söyleme!|Sitem.
+dinle|{უნდა გეთქვა!}|Söylemeliydin!|Hemen söyle!;İyi ki söyledin!;Sakın söyleme!|Sitem.
 sirala|“Luka annesine telefon etmeliydi.”|{ლუკას დედისთვის უნდა დაერეკა.}|{ლუკამ}|3. dizi: {-ს}.
 sec|{გულჩვილი} ne demektir?|yufka yürekli|kalp hastası;soğuk;kaba|{ჩვილი} yumuşak, bebek.
 sec|Kahramanın düşüncesini kendi sesiyle vermeye ne denir?|iç konuşma|özet;betimleme;başlık|{შინაგანი მონოლოგი}
 sec|“Karda izler” öyküsünde gerçeği ne ele verir?|{ნაკვალევი}|{კვამლი};{წერილი};{ხმა}|Ayak izleri.
-dinle|{სინდისი მაწუხებს.}|Vicdanım beni rahatsız ediyor.|Vicdanım rahat.;Dişim ağrıyor.;Seni rahatsız ettim.|{სინდისი} vicdan.
+dinle|{სინდისი მაწუხებს.}|Vicdanım beni rahatsız ediyor.|Vicdanım bugün çok rahat.;Dişim beni uyutmuyor.;Seni rahatsız ettim, bağışla.|{სინდისი} vicdan.
 esle|Eşleştir.|{შეშა}=odun;{ღობე}=çit;{ოფლი}=ter;{შრომა}=emek||Ünitenin sözcükleri.
 yaz|“Onur” sözcüğünü Gürcüce yaz.|{ღირსება}||{ღ ი რ ს ე ბ ა}
