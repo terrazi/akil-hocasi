@@ -91,14 +91,14 @@ kon: Noah: You. You've got the knife, the rope and the matches. = Seni. Bıçak,
 anlat: Düşsel konuşmayı sürdürmenin yolu: {Why would you …?}, {What if …?}, {I'd rather …}. Her seçimin bir nedeni olsun: {because it would help me to …}
 anlat: Şimdi sen konuş: Issız adaya götüreceğin üç şeyi seç ve her birini {because} ile savun. Birini daha az işe yarar ama çok sevdiğin bir şey yap!
 [dene]
-sec|Noahʼnın ilk listesinin sorunu ne?|{There's no electricity.}|{It's too heavy.};{It's too cheap.};{There's no water.}|Elektrik yok.
+sec|Noahʼnın ilk listesinin sorunu ne?|{There's no electricity.}|{It's too heavy to carry.};{It's too cheap.};{There's no water there.}|Elektrik yok.
 sec|Noah sonunda neyi seçti?|{Ela}|{a knife};{a charger};{matches}|{You.}
 dinle|{I'd rather stay here.}|Burada kalmayı yeğlerim.|Burada kalmak zorundayım.;Burada kalamam.;Daha önce burada kaldım.|{Would rather}
 [test]
-sec|Noahʼnın son yanıtı neden akıllıca?|Elaʼyla birlikte bütün araçları da almış oluyor.|Ela yüzebiliyor.;Elaʼnın telefonu var.;Kuralları değiştirdi.|Bir seçimle dört şey!
+sec|Noahʼnın son yanıtı neden akıllıca?|Elaʼyla birlikte bütün araçları da almış oluyor.|Ela adadan yüzerek kaçabiliyor.;Elaʼnın yanında çalışan bir telefon var.;Oyunun kurallarını gizlice değiştirdi.|Bir seçimle dört şey!
 sec|Boşluğa ne gelir? {I'd ___ walk than swim with sharks!}|{rather}|{better};{prefer};{more}|{Would rather … than …}
 sirala|“Yanına ne alırdın?”|{What would you take with you?}|{will}|Düşsel: {would}.
-sec|{Fair point.} ne zaman söylenir?|haklı bir itirazda|vedada;kızınca;puan alınca|Haklısın.
+sec|{Fair point.} ne zaman söylenir?|haklı bir itirazda|vedalaşma anında;çok kızınca;maçta gol olunca|Haklısın.
 sec|{matches} burada ne demektir?|kibrit|maçlar;eşleşmeler;arkadaşlar|Ateş yakmak için.
 
 @ 5|Okuma|{Robinson Crusoe}
@@ -130,10 +130,10 @@ sec|Robinson adaya hangi adı verdi?|{the Island of Despair}|{Friday Island};{Go
 sec|Direğe neden çizgi attı?|günleri saymak için|resim yapmak için;yol göstermek için;ateş yakmak için|{lose count of time}
 dinle|{It was the only voice he heard.}|Duyduğu tek ses buydu.|Sesini duyuramadı.;Yalnız başına şarkı söyledi.;Hiçbir şey duymadı.|Papağanın sesi.
 [test]
-sec|Ayak izi onu neden bu kadar sarstı? (çıkarım)|Adada yalnız olmadığını anladı.|Ayakkabısı kaybolmuştu.;İz çok büyüktü.;Kum kirlenmişti.|{It wasn't his.}
+sec|Ayak izi onu neden bu kadar sarstı? (çıkarım)|Adada yalnız olmadığını anladı.|Ayakkabısının çalındığını anladı.;İz bir devin ayağı kadardı.;Temiz kumun kirlendiğini gördü.|{It wasn't his.}
 sec|“İyi şeyler” listesi ne işine yarıyordu?|umudunu korumaya|yiyecek saymaya;gemi yapmaya;ad seçmeye|{But I'm alive.}
 sirala|“Papağana adını söylemeyi öğretti.”|{He taught a parrot to say his name.}|{learned}|{Teach – taught} öğretmek.
-sec|Metindeki eleştirel soru neyi düşündürür?|Öykünün Cumaʼnın gözünden nasıl olacağını.|Adanın yerini.;Kitabın fiyatını.;Papağanın yaşını.|Aynı olay, başka anlatıcı.
+sec|Metindeki eleştirel soru neyi düşündürür?|Öykünün Cumaʼnın gözünden nasıl olacağını.|Adanın haritada nerede olduğunu.;Kitabın o yıllarda kaça satıldığını.;Papağanın kaç yaşında olduğunu.|Aynı olay, başka anlatıcı.
 sec|{had warned} neden {warned} değil?|Uyarı kazadan önceydi.|Baba hâlâ konuşuyor.;Cümle edilgen.;Uyarı gelecekte.|Geçmişin geçmişi.
 
 @ 6|Edebiyat|{Daniel Defoe} ve romanın doğuşu
@@ -157,14 +157,14 @@ anlat: Anlatıcı türleri: {first person} “ben” diliyle, içeriden: {I buil
 kultur: Selkirkʼin yaşadığı Şili adasının adı 1966ʼda “Robinson Crusoe Adası” yapıldı. Bir romanın kahramanı, gerçek bir haritaya girdi!
 anlat: Şimdi sen yaz: Bugün yaptığın çok sıradan bir işi (çay demlemek, çanta hazırlamak) Defoe gibi, küçük ayrıntılarla ve {I} diliyle beş cümlede anlat.
 [dene]
-sec|İlk okurlar kitabı ne sandı?|gerçek bir yaşam öyküsü|bir masal;bir oyun;bir harita|{a true story}
-sec|Selkirk adaya nasıl düştü?|Kendi isteğiyle gemiden indi.|Gemisi battı.;Korsanlar bıraktı.;Uçaktan atladı.|Sonra pişman oldu!
+sec|İlk okurlar kitabı ne sandı?|gerçek bir yaşam öyküsü|çocuklar için bir masal;sahnelenecek bir oyun;deniz haritası|{a true story}
+sec|Selkirk adaya nasıl düştü?|Kendi isteğiyle gemiden indi.|Gemisi fırtınada battı.;Korsanlar onu oraya bıraktı.;Dalgalar onu denize attı.|Sonra pişman oldu!
 dinle|{He changed his mind.}|Fikrini değiştirdi.|Üstünü değiştirdi.;Aklını yitirdi.;Para bozdurdu.|{Change your mind}
 [test]
 sec|{I built a fence.} hangi anlatıcıdır?|{first person}|{third person};{no person};{second person}|“Ben” dili.
 sec|Defoe adını neden kitaba koymamış olabilir? (çıkarım)|Öykü gerçek sanılsın diye.|Adını unuttuğu için.;Kitabı beğenmediği için.;Başkası yazdığı için.|Anlatıcı “Crusoe” görünüyordu.
 sirala|“Dört yıl tek başına yaşamıştı.”|{He had lived alone for four years.}|{since}|{Had lived} + {for}
-sec|Romanı destandan ayıran nedir?|sıradan insan ve küçük ayrıntı|kısa olması;kafiyeli olması;tanrılar|Gerçekçilik.
+sec|Romanı destandan ayıran nedir?|sıradan insan ve küçük ayrıntı|çok daha kısa olması;kafiyeli yazılması;tanrılar ve canavarlar|Gerçekçilik.
 sec|Selkirkʼin adasına bugün hangi ad verilir?|{Robinson Crusoe Island}|{Defoe Island};{London Island};{Friday Island}|1966ʼdan beri.
 
 @@ünite testi

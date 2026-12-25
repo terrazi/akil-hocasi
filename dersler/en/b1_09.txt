@@ -35,14 +35,14 @@ orn: I was wondering if you could open the window. = Acaba pencereyi açabilir m
 anlat: Tuzak: {Would you mind …?} sorusuna “evet” demek “sakıncası var” demektir! Yardım edeceksen {Not at all} ya da {Of course not} de.
 anlat: Eleştiriyi yumuşatmak: {It's bad} yerine {It's not very good}, {I'm not sure about the ending}. Bir İngiliz {That's interesting ...} diyorsa bazen “beğenmedim” demektir!
 [dene]
-sec|En kibar rica hangisidir?|{I was wondering if you could help me.}|{Help me!};{Can you help me?};{You help me, OK?}|En dolaylı olan.
+sec|En kibar rica hangisidir?|{I was wondering if you could help me.}|{Help me with this, now!};{Can you help me with this?};{You help me, OK?}|En dolaylı olan.
 sec|{Would you mind waiting?} Beklersen ne dersin?|{Not at all.}|{Yes, I would.};{Yes!};{I mind.}|“Hiç sakıncası yok.”
-dinle|{Could you say that again, please?}|Yineleyebilir misiniz lütfen?|Bunu kim söyledi?;Bir daha söyleme.;Ne diyebilirsin ki?|Kibar rica.
+dinle|{Could you say that again, please?}|Yineleyebilir misiniz lütfen?|Bunu az önce kim söyledi?;Bunu bir daha söyleme.;Buna ne diyebilirsin ki?|Kibar rica.
 [test]
 sec|İngilizcede rica nasıl kibarlaşır?|dolaylı ve uzun söyleyerek|yüksek sesle söyleyerek;kısaltarak;{please} sözcüğünü iki kez kullanarak|Dolaylılık.
 sec|{Would you mind ...?} sorusuna {Yes} demek ne anlatır?|sakıncası olduğunu|seve seve yapacağını;anlamadığını;teşekkür ettiğini|Tuzak!
 sirala|“Kapıyı kapatmanızın sakıncası var mı?”|{Would you mind closing the door?}|{close}|{Mind} + {-ing}
-sec|Arkadaşının öyküsünü pek beğenmedin. En nazik söz hangisi?|{I'm not sure about the ending.}|{It's terrible.};{Nobody will read it.};{Stop writing.}|Yumuşatılmış eleştiri.
+sec|Arkadaşının öyküsünü pek beğenmedin. En nazik söz hangisi?|{I'm not sure about the ending.}|{It's a terrible story.};{Nobody will ever read it.};{Stop writing, please.}|Yumuşatılmış eleştiri.
 esle|Sözü duruma eşleştir.|{Pass the salt!}=acele eden aile üyesi;{Can you pass the salt?}=arkadaş;{Could you pass the salt, please?}=lokantada yabancı;{I was wondering if ...}=çok resmî||Kime, nasıl?
 
 @ 3|Sözcük|Görgü ve karakter
@@ -124,14 +124,14 @@ oku: When he asks her again, her answer is different. = Ona yeniden sorduğunda 
 anlat: Başlıktaki soru: {Pride} kimde, {prejudice} kimde? İlk bakışta gurur Darcyʼde, önyargı Elizabethʼte. Ama iyi düşünürsen ikisinde de ikisi vardır!
 anlat: Şimdi sen yaz: Birine karşı ilk izlenimin yanlış çıktığı bir olayı anlatan kısa bir mektup yaz: {At first I thought …, but then I learned …, Now …}
 [dene]
-sec|Darcy baloda Elizabeth için ne dedi?|Yeterince güzel değil.|Çok zeki.;Çok kaba.;Çok genç.|{She isn't pretty enough for me.}
+sec|Darcy baloda Elizabeth için ne dedi?|Yeterince güzel değil.|Herkesten daha zeki.;Çok kaba konuşuyor.;Evlenmek için çok genç.|{She isn't pretty enough for me.}
 sec|Elizabethʼin düşüncesini ne değiştirdi?|{a letter}|{a ball};{a rumour};{a dance}|Mektup her şeyi açıkladı.
-dinle|{She overheard him.}|Söylediklerine kulak misafiri oldu.|Onu duymadı.;Onun üstünden atladı.;Onu dinlemek istemedi.|{Overhear} kulak misafiri olmak.
+dinle|{She overheard him.}|Söylediklerine kulak misafiri oldu.|Söylediklerini hiç duymadı.;Onun üstünden atlayıp geçti.;Onu dinlemek istemedi.|{Overhear} kulak misafiri olmak.
 [test]
-sec|{I didn't know myself.} sözü ne anlatır? (çıkarım)|Elizabeth kendi önyargısını fark etti.|Belleğini yitirdi.;Darcyʼyi tanımıyordu.;Aynaya bakmamıştı.|Kendini yanlış tanımış.
-sec|Darcyʼnin ilk evlenme önerisi neden reddedildi?|Kötü ve kırıcı bir biçimde yaptı.|Fakirdi.;Mektupla yaptı.;Çok geç kaldı.|{he does it so badly}
+sec|{I didn't know myself.} sözü ne anlatır? (çıkarım)|Elizabeth kendi önyargısını fark etti.|Elizabeth belleğini yitirdi.;Elizabeth Darcyʼyi hiç görmedi.;Elizabeth aynaya bakmamıştı.|Kendini yanlış tanımış.
+sec|Darcyʼnin ilk evlenme önerisi neden reddedildi?|Kötü ve kırıcı bir biçimde yaptı.|Ailesini geçindiremeyecek kadar fakirdi.;Öneriyi kısa bir mektupla yaptı.;Elizabeth evlenmişti, geç kaldı.|{he does it so badly}
 sirala|“Çabuk yargılamamayı öğrendi.”|{She learned not to judge so quickly.}|{judging}|{Learn not to} + fiil
-sec|Darcy aileye yardımını neden gizli tuttu?|Karşılık beklemediği için.|Utandığı için.;Yasak olduğu için.;Unuttuğu için.|{asks for nothing}
+sec|Darcy aileye yardımını neden gizli tuttu?|Karşılık beklemediği için.|Yaptığından utandığı için.;Yasalar yasakladığı için.;Söylemeyi unuttuğu için.|{asks for nothing}
 sec|Başlıktaki iki kusur kimdedir?|bir ölçüde ikisinde de|yalnız Darcyʼde;yalnız Elizabethʼte;Bayan Bennetʼte|Dersin en ilginç sorusu.
 
 @ 6|Edebiyat|{Jane Austen}: Adı “Bir Hanım”
@@ -156,10 +156,10 @@ sec|İlk kitabında yazar adı yerine ne yazıyordu?|{By a Lady}|{By Jane Austen
 sec|“Gurur ve Önyargı” hangi yıl çıktı?|1813|1775;1913;1713|{came out in 1813}
 dinle|{The book was anonymous.}|Kitap imzasızdı.|Kitap ünlüydü.;Kitap kayıptı.;Kitap pahalıydı.|{Anonymous} adsız.
 [test]
-sec|Romanın ünlü ilk cümlesi neden ironiktir?|Asıl eş arayan zengin adam değil, annelerdir.|Zengin adam yoktur.;Cümle çok kısadır.;Herkes evlidir.|Söylenenin tersi.
-sec|Austenʼin konuları neden önemliydi? (çıkarım)|Sıradan yaşamın da büyük edebiyat olabileceğini gösterdi.|Savaşları anlattı.;Yalnız çocuklara yazdı.;Tarih kitabı yazdı.|Ziyaretler, mektuplar, yürüyüşler.
+sec|Romanın ünlü ilk cümlesi neden ironiktir?|Asıl eş arayan zengin adam değil, annelerdir.|O kentte hiç zengin adam yaşamıyordur.;Cümle bir roman için çok kısadır.;Romandaki herkes baştan evlidir.|Söylenenin tersi.
+sec|Austenʼin konuları neden önemliydi? (çıkarım)|Sıradan yaşamın da büyük edebiyat olabileceğini gösterdi.|Büyük savaşları ve komutanları ayrıntısıyla anlattı.;Yalnız çocuklar için masallar yazdı.;İlk tarih kitabını yazdı.|Ziyaretler, mektuplar, yürüyüşler.
 sirala|“Kitap iki yüz yıldır okunuyor.”|{The book has been read for two hundred years.}|{since}|Edilgen: {has been read}.
-sec|O çağda evlilik kadınlar için neden önemliydi?|Gelirleri çoğu kez ona bağlıydı.|Yazmak için gerekliydi.;Balolar içindi.;Yasa zorunlu kılıyordu.|Mülk erkek akrabaya kalırdı.
+sec|O çağda evlilik kadınlar için neden önemliydi?|Gelirleri çoğu kez ona bağlıydı.|Kitap yazmak için gerekliydi.;Balolara yalnız evliler girerdi.;Yasa herkesi zorunlu kılıyordu.|Mülk erkek akrabaya kalırdı.
 sec|{novelist} kimdir?|roman yazarı|roman okuru;haberci;yenilikçi|{Novel} + {-ist}
 
 @@ünite testi
@@ -167,9 +167,9 @@ sec|Boşluğa ne gelir? {I'm not sure, but he ___ be in the garden.}|{might}|{wi
 sec|{Would you mind helping me?} Yardım edeceksin. Ne dersin?|{Of course not.}|{Yes, I mind.};{No help.};{I would.}|“Elbette sakıncası yok.”
 dinle|{She may be right.}|Haklı olabilir.|Mayısta geliyor.;Kesinlikle haklı.;Sağa dönebilir.|{May be} olabilir.
 sirala|“Pencereyi açabilir misiniz lütfen?”|{Could you open the window, please?}|{opening}|{Could you} + yalın fiil
-sec|{sensible} ne demektir?|aklı başında|duyarlı;kibirli;kaba|{Sensitive} ile karıştırma.
+sec|{sensible} ne demektir?|aklı başında|çok duyarlı;kibirli;kaba saba|{Sensitive} ile karıştırma.
 sec|Boşluğa ne gelir? {She ___ ill.}|{may be}|{maybe};{may is};{maybe be}|Fiilse iki sözcük yazılır.
-sec|Elizabeth Darcyʼyi neden yanlış yargıladı?|İlk izlenime ve söylentilere inandı.|Onu hiç görmedi.;Mektubunu yırttı.;Dili farklıydı.|{believes every bad rumour}
+sec|Elizabeth Darcyʼyi neden yanlış yargıladı?|İlk izlenime ve söylentilere inandı.|Onu hiç görmeden karar verdi.;Yazdığı mektubu okumadan yırttı.;Başka bir dil konuşuyordu.|{believes every bad rumour}
 dinle|{Don't be so rude!}|Bu kadar kaba olma!|Bu kadar gururlu olma!;Yolda durma!;Çok üzülme!|{Rude} kaba.
 esle|Eşleştir.|{society}=toplum;{marriage}=evlilik;{rumour}=söylenti;{judge}=yargılamak||Ünitenin sözcükleri.
 yaz|“Gurur” sözcüğünü İngilizce yaz.|{pride}||{p r i d e}

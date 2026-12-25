@@ -17,7 +17,7 @@ anlat: Tek başına {Whatever!} ise “Aman, neyse!” demektir ve kaba kaçabil
 [dene]
 sec|Boşluğa ne gelir? {It was ___ a funny story that everybody laughed.}|{such}|{so};{very};{too}|{such a} + sıfat + ad
 sec|Boşluğa ne gelir? {The box was ___ heavy that I couldn't lift it.}|{so}|{such};{such a};{very}|{so} + sıfat
-dinle|{Whoever wins can choose the film.}|Kim kazanırsa filmi o seçebilir.|Filmi kim kazandı?;Kimse film seçmedi.;Kazanan filmi izledi.|{Whoever}
+dinle|{Whoever wins can choose the film.}|Kim kazanırsa filmi o seçebilir.|Geçen hafta filmi kim kazandı?;Kimse film seçmek istemiyor.;Yarışı kazanan filmi izledi.|{Whoever}
 [test]
 sec|{Take whatever you want.} ne demektir?|Ne istersen al.|Hiçbir şey alma.;Bir şey ister misin?;İstediğimi al.|{Whatever} her ne.
 sec|Boşluğa ne gelir? {There were ___ many people that we couldn't move.}|{so}|{such};{too};{very}|{so many}
@@ -75,7 +75,7 @@ dinle|{The boys ran away.}|Çocuklar kaçtı.|Çocuklar yarıştı.;Çocuklar ge
 sec|{upstream} hangi yöndür?|akıntıya karşı|akıntı yönünde;suyun dibine;kıyıya doğru|{up} + {stream}
 sec|{He's in trouble.} ne demektir?|Başı dertte.|Irmakta.;Çok mutlu.;Evde.|{Trouble} dert.
 sirala|“Bir salla ırmak boyunca süzüldüler.”|{They floated down the river on a raft.}|{under}|{On a raft}
-sec|{to swim against the current} mecaz olarak ne demektir?|herkesin tersine davranmak|çok iyi yüzmek;tembellik etmek;susamak|Akıntıya karşı.
+sec|{to swim against the current} mecaz olarak ne demektir?|herkesin tersine davranmak|yarışta çok iyi yüzmek;işten kaçıp yatmak;çok susamak|Akıntıya karşı.
 esle|Eşleştir.|{fence}=çit;{steamboat}=buharlı gemi;{brush}=fırça;{current}=akıntı||Irmak kıyısı.
 
 @ 4|Konuşma|Londralı ile New Yorklu
@@ -101,8 +101,8 @@ sec|Tyler {pants} derken neyi kastediyordu?|{trousers}|{shoes};{a coat};{a bag}|
 sec|Londraʼda {chips} isteyince ne gelir?|patates kızartması|soğuk cips;bisküvi;çikolata|{fries}
 dinle|{How was the flight?}|Uçuş nasıldı?|Kavga nasıldı?;Işık nasıldı?;Yemek nasıldı?|{Flight}
 [test]
-sec|Tyler neden {Oh no} dedi?|Taksiciye yanlış anlaşılacak bir şey söylemişti.|Uçağı kaçırmıştı.;Bavulunu unutmuştu.;Aç değildi.|{I told the taxi driver too.}
-sec|Emma nasıl davranıyor? (çıkarım)|Yanlışı incitmeden, gülümseyerek düzeltiyor.|Alay edip gidiyor.;Tylerʼı anlamıyor.;Taksiciye kızıyor.|{Don't worry.}
+sec|Tyler neden {Oh no} dedi?|Taksiciye yanlış anlaşılacak bir şey söylemişti.|Eve dönüş uçağını kaçırdığını fark etmişti.;Bavulunu takside unutmuştu.;Yemekten önce tıka basa doymuştu.|{I told the taxi driver too.}
+sec|Emma nasıl davranıyor? (çıkarım)|Yanlışı incitmeden, gülümseyerek düzeltiyor.|Yanlışıyla alay edip yanından gidiyor.;Tylerʼın ne dediğini hiç anlamıyor.;Taksiciye kızıp bağırıyor.|{Don't worry.}
 sirala|“O kadar uzundu ki uyudum.”|{It was so long that I slept.}|{such}|{so} + sıfat
 sec|Britanyaʼda kuyruğa ne denir?|{queue}|{row};{fries};{lift}|Amerikalı {line} der.
 sec|Britanyaʼda paketteki soğuk cipse ne denir?|{crisps}|{chips};{fries};{cookies}|Üç sözcük, iki ülke.
@@ -135,8 +135,8 @@ sec|Tom cumartesi günü ne yapmak zorundaydı?|{whitewash a fence}|{paint a boa
 sec|Ben fırça için ne verdi?|{an apple}|{a kite};{a key};{a cat}|Elmasını.
 dinle|{He pretended to be busy.}|Meşgulmüş gibi yaptı.|Çok meşguldü.;İşi bırakmak istedi.;Otobüsü bekledi.|{Pretend}
 [test]
-sec|{sadness on his face and joy in his heart} ne anlatır?|İçinden sevindiğini saklıyor.|Gerçekten üzgün.;Bir hastalığı var.;Benʼi özleyecek.|Oyun yapıyor.
-sec|Tomʼun başarısının sırrı nedir? (çıkarım)|İşi ayrıcalık gibi göstermesi|Hızlı boyaması;Para ödemesi;Çocukları korkutması|{one boy in a thousand}
+sec|{sadness on his face and joy in his heart} ne anlatır?|İçinden sevindiğini saklıyor.|Gerçekten çok üzgün.;Ağır bir hastalığı var.;Benʼi çok özleyecek.|Oyun yapıyor.
+sec|Tomʼun başarısının sırrı nedir? (çıkarım)|İşi ayrıcalık gibi göstermesi|Çiti herkesten hızlı boyaması;Çocuklara para ödemesi;Çocukları korkutması|{one boy in a thousand}
 sirala|“Gülmek için geldiler ama boyamak için kaldılar.”|{They came to laugh but stayed to paint.}|{laughing}|{to} amaç.
 sec|{Ben stopped eating.} ne demektir?|Yemeyi bıraktı.|Yemek için durdu.;Yemeye başladı.;Elmayı sakladı.|16. ünite: {stop} + {-ing}
 sec|Bugün bu yöntemi en çok kim kullanır?|reklamcılar|çobanlar;itfaiyeciler;pilotlar|“Yalnız bugün!”
@@ -162,12 +162,12 @@ anlat: Neden yeni bir çığır açtı? O güne dek romanlar “kitap dili” il
 anlat: Anlatıcı sesi oyunu: Aynı cümleyi iki ağızla söyle. {I am not going to the party.} – {I ain't goin' to no party.} İkincisini anla, ama sınavda yazma!
 anlat: Şimdi sen yaz: On yaşında, çok konuşan bir anlatıcının ağzından dört cümlelik bir giriş yaz.
 [dene]
-sec|{mark twain} ırmak dilinde ne demekti?|iki kulaç, güvenli derinlik|geri dön;iki gemi var;fırtına geliyor|{two fathoms deep}
+sec|{mark twain} ırmak dilinde ne demekti?|iki kulaç, güvenli derinlik|gemiyi hemen geri döndür;ırmakta iki gemi var;fırtına yaklaşıyor|{two fathoms deep}
 sec|“Huckleberry Finn”i kim anlatır?|{a poor boy}|{a pilot};{an aunt};{a king}|Kendi sesiyle.
-dinle|{He took these words as his pen name.}|Bu sözleri kendine yazar adı yaptı.|Bu kalemi aldı.;Bu sözleri unuttu.;Adını değiştirmek istemedi.|{Pen name}
+dinle|{He took these words as his pen name.}|Bu sözleri kendine yazar adı yaptı.|Bu sözleri sevdiği kaleme yazdı.;Bu sözleri kısa sürede unuttu.;Bu sözleri kızına ad yaptı.|{Pen name}
 [test]
-sec|Twain roman diline ne getirdi?|gerçek konuşma ağızlarını|Latince sözcükleri;uyaklı dizeleri;haritaları|İnsanları dinleyerek yazdı.
-sec|{I ain't got nothing} romanda neden değerlidir? (çıkarım)|Konuşanın kim olduğunu gösterir.|Dil bilgisi kusursuzdur.;Sınavda çıkar.;Çok eski bir sözdür.|Ses = kişilik.
+sec|Twain roman diline ne getirdi?|gerçek konuşma ağızlarını|eski Latince sözcükleri;uyaklı ve ölçülü dizeleri;ırmak haritalarını|İnsanları dinleyerek yazdı.
+sec|{I ain't got nothing} romanda neden değerlidir? (çıkarım)|Konuşanın kim olduğunu gösterir.|Dil bilgisi yönünden kusursuzdur.;Okul sınavlarında çıkar.;Çok eski bir atasözüdür.|Ses = kişilik.
 sirala|“Küçük bir kasabada büyüdü.”|{He grew up in a small town.}|{grown}|{Grow up}
 sec|Twainʼin yaşamı ile hangi gök olayı anılır?|{Halley's Comet}|{a solar eclipse};{the northern lights};{a full moon}|1835 ve 1910.
 sec|{narrator} kimdir?|anlatıcı|gemici;çizer;teyze|Öyküyü anlatan.
@@ -180,6 +180,6 @@ sirala|“O kadar yorgundum ki uyudum.”|{I was so tired that I slept.}|{such}|
 sec|Amerikalı {vacation} der. İngiliz ne der?|{holiday}|{autumn};{weekday};{flat}|Tatil.
 sec|{raft} nedir?|sal|çit;raf;kürek|Irmakta yüzer.
 sec|Tom fırçayı neden hemen vermedi?|İsteği artırmak için.|Boyamayı sevdiği için.;Teyzesi baktığı için.;Fırça kırık olduğu için.|{people want whatever is hard to get}
-dinle|{He got into trouble at school.}|Okulda başını derde soktu.|Okulda birinci oldu.;Okula geç kaldı.;Okulu bitirdi.|{Get into trouble}
+dinle|{He got into trouble at school.}|Okulda başını derde soktu.|Okulda birinci oldu.;O gün okula geç kaldı.;Okulu iyi dereceyle bitirdi.|{Get into trouble}
 esle|Eşleştir.|{kite}=uçurtma;{comet}=kuyruklu yıldız;{jealous}=kıskanç;{punish}=cezalandırmak||Ünitenin sözcükleri.
 yaz|“Çit” sözcüğünü İngilizce yaz.|{fence}||{f e n c e}

@@ -22,7 +22,7 @@ dinle|{მე ტყეში დავიბადე.}|Ben ormanda doğdum.|O 
 sec|Hangi cümle birinci kişiyle anlatılmıştır?|{მე წყარო ვნახე.}|{მან წყარო ნახა.};{ნუკრმა წყარო ნახა.};{მათ წყარო ნახეს.}|{მე} ben.
 sec|Boşluğa ne gelir? {მე მეშინია, მას ___.}|{ეშინია}|{მეშინია};{გეშინია};{გვეშინია}|Korkuyor.
 sirala|“O, annesini seviyor.”|{მას დედა უყვარს.}|{მიყვარს}|{უყვარს} o seviyor.
-sec|Birinci kişi anlatıcı neyi bilemez?|başkasının aklından geçeni|kendi korkusunu;kendi gördüğünü;kendi adını|Yalnız kendi gözü vardır.
+sec|Birinci kişi anlatıcı neyi bilemez?|başkasının aklından geçeni|kendi korkusunu;kendi gözüyle gördüğünü;kendi adını|Yalnız kendi gözü vardır.
 esle|Eşleştir.|{ვნახე}=gördüm;{ნახა}=gördü;{დავიბადე}=doğdum;{დაიბადა}=doğdu||Ben ve o.
 
 @ 2|Dil Bilgisi|Koşmanın yönleri
@@ -42,7 +42,7 @@ anlat: Küçük bir ayrım: {ირბინა} ile yapan {-მა} alır ({კ
 [dene]
 sec|“Koşup içeri girdi” hangisidir?|{შეირბინა}|{გაირბინა};{აირბინა};{გადაირბინა}|{შე-} içeri.
 sec|{ჩა-} ön eki hangi yönü gösterir?|aşağı|yukarı;karşı;içeri|{ჩავიდა} indi.
-dinle|{კატამ ქუჩა გადაირბინა.}|Kedi sokağı koşarak geçti.|Kedi sokakta uyudu.;Kedi eve girdi.;Kedi ağaca çıktı.|{გადა-} karşıya.
+dinle|{კატამ ქუჩა გადაირბინა.}|Kedi sokağı koşarak geçti.|Kedi sokakta uyuyakaldı.;Kedi koşarak eve girdi.;Kedi ağaca tırmandı.|{გადა-} karşıya.
 [test]
 sec|Çocuk merdiveni koşarak çıktı. Hangi fiil?|{აირბინა}|{ჩაირბინა};{შეირბინა};{მოირბინა}|{ა-} yukarı.
 sec|Boşluğa ne gelir? {კატა___ ეზოში შეირბინა.}|{მ}|{ს};{ის};{თან}|{ირბინა} ile yapan ek alır.
@@ -69,12 +69,12 @@ orn: გოგომ ჩიტს მოუარა. = Kız kuşa baktı.
 [dene]
 sec|{ნუკრი} hangi hayvanın yavrusudur?|{შველი}|{დათვი};{კატა};{ჩიტი}|Karaca.
 sec|Kar üstünde hayvanın bıraktığı nedir?|{კვალი}|{რქა};{ბუდე};{ფოთოლი}|İz.
-dinle|{გოგომ დაჭრილ ჩიტს მოუარა.}|Kız yaralı kuşa baktı.|Kız kuşu kovdu.;Kuş kıza geldi.;Kız kuşu çizdi.|{მოუარა} baktı.
+dinle|{გოგომ დაჭრილ ჩიტს მოუარა.}|Kız yaralı kuşa baktı.|Kız kuşu pencereden kovdu.;Yaralı kuş kıza geldi.;Kız kuşun resmini çizdi.|{მოუარა} baktı.
 [test]
 sec|{სიბრალული} ne demektir?|merhamet|korku;öfke;merak|Acıma duygusu.
 sec|Boşluğa ne gelir? {ბიჭ___ ჩიტი შეეცოდა.}|{ს}|{მა};{ი};{ის}|Acıyan kişi {-ს} alır.
 sirala|“Oğlan yaralı kuşa acıdı.”|{ბიჭს დაჭრილი ჩიტი შეეცოდა.}|{ბიჭმა}|Acınan yalın kalır.
-sec|{ობოლი} kimdir?|anası babası olmayan|yaralı olan;yavrusu olan;ormanda yaşayan|Öksüz, yetim.
+sec|{ობოლი} kimdir?|anası babası olmayan|ayağı yaralı olan;üç yavrusu olan;ormanda yaşayan|Öksüz, yetim.
 esle|Eşleştir.|{რქა}=boynuz;{ბუდე}=yuva;{ფოთოლი}=yaprak;{კვალი}=iz||Orman.
 
 @ 4|Konuşma|Canlandırma: Yavru annesini arıyor
@@ -98,13 +98,13 @@ anlat: Şimdi sen konuş: Köpeğin rolüne gir. Karga onunla ne konuştu? Altı
 [dene]
 sec|Anne neredeydi?|{მდინარესთან}|{ბუდეში};{სახლში};{მთაზე}|Irmağın kıyısında.
 sec|Yolu kim gösterecek?|{კურდღელი}|{ყვავი};{ძაღლი};{დედა}|{გზას მე გაჩვენებ}
-dinle|{დედა მდინარესთან გეძებს.}|Annen seni ırmağın kıyısında arıyor.|Annen ırmağa düştü.;Annen seni unuttu.;Annen ırmağı geçti.|{გეძებს} seni arıyor.
+dinle|{დედა მდინარესთან გეძებს.}|Annen seni ırmağın kıyısında arıyor.|Annen ırmağın suyuna düştü.;Annen seni çoktan unuttu.;Annen yüzerek ırmağı geçti.|{გეძებს} seni arıyor.
 [test]
 sec|Karga neden köpekle konuşmayı önerdi? (çıkarım)|Onu oyalamak için.|Köpek dostu olduğu için.;Acıktığı için.;Yolu bilmediği için.|{ჩვენ კი გავიქცევით!}
 sec|{აქ არასოდეს მინახავხარ} ne demektir?|seni burada hiç görmedim|seni her gün görürüm;beni burada gördün;burada kimse yok|{მინახავხარ} seni gördüm (deneyim).
 sirala|“Yolu ben göstereyim.”|{გზას მე გაჩვენებ.}|{გაჩვენა}|{გაჩვენებ} sana göstereceğim.
 sec|Karganın sesi canlandırmada nasıl olmalı?|kalın ve gururlu|ince ve titrek;hiç duyulmayan;ağlamaklı|Her şeyi gördüğünü söylüyor.
-sec|{წამო!} ne zaman söylenir?|birlikte gitmeye çağırırken|uyurken;yemek yerken;özür dilerken|Hadi gidelim!
+sec|{წამო!} ne zaman söylenir?|birlikte gitmeye çağırırken|gece uyumadan önce;sofrada yemek yerken;birinden özür dilerken|Hadi gidelim!
 
 @ 5|Okuma|Yavrunun ağzından
 resim: kesif/do-orman
@@ -130,13 +130,13 @@ anlat: Yazar “avcı kötüdür” demiyor. Yalnızca bir yavrunun sorusunu duy
 anlat: Şimdi sen yaz: Aynı olayı avcının köpeğinin ağzından altı cümleyle anlat. “Ben” diye başla.
 [dene]
 sec|Öyküyü kim anlatıyor?|{ნუკრი}|{მონადირე};{დედა};{ჩიტი}|{მე პატარა ნუკრი ვარ.}
-sec|Annenin öğüdü neydi?|Yavaş yürü, iyi dinle.|Hızlı koş, bağır.;Köye git.;Hiç uyuma.|{ნელა იარე და კარგად მოუსმინე!}
+sec|Annenin öğüdü neydi?|Yavaş yürü, iyi dinle.|Hızlı koş, çok bağır.;Köye in, insan bul.;Gece hiç uyuma.|{ნელა იარე და კარგად მოუსმინე!}
 dinle|{უცებ ჩიტები აფრინდნენ.}|Birden kuşlar havalandı.|Kuşlar yavaşça kondu.;Kuşlar şarkı söyledi.;Kuşlar yuvadaydı.|{აფრინდნენ}
 [test]
 sec|Metinde gürültünün nedeni açıkça söylenmez. Ne düşünürüz? (çıkarım)|Bir avcı vardı.|Yağmur yağdı.;Bir düğün vardı.;Kuşlar kavga etti.|Son sorudaki {ადამიანო} ipucudur.
-sec|Yavru neden nedeni söylemiyor?|O da bilmiyor, birinci kişi anlatıyor.|Yalan söylüyor.;Unuttu.;Önemsiz buluyor.|Yalnız gördüğünü bilir.
+sec|Yavru neden nedeni söylemiyor?|O da bilmiyor, birinci kişi anlatıyor.|Avcıya bilerek yalan söylüyor.;Aslında biliyordu, sonra unuttu.;Okur sormadı, önemsiz buluyor.|Yalnız gördüğünü bilir.
 sirala|“Döndüğümde annem orada değildi.”|{როცა დავბრუნდი, დედა იქ არ იყო.}|{დაბრუნდა}|{დავბრუნდი} döndüm.
-sec|Son iki cümle kime sesleniyor?|insana, yani okura|anneye;kuşlara;ormana|{ადამიანო}: seslenme.
+sec|Son iki cümle kime sesleniyor?|insana, yani okura|dönmeyen annesine;daldaki kuşlara;ormana|{ადამიანო}: seslenme.
 sec|{ტყე ლამაზია, მაგრამ საშიშიც.} cümlesindeki {-ც} ne katar?|“de” anlamı|olumsuzluk;çoğul;soru|{საშიშიც} tehlikeli de.
 
 @ 6|Edebiyat|{ვაჟა-ფშაველა}: Her şey konuşur
@@ -161,8 +161,8 @@ sec|Vaja-Pşavelaʼnın gerçek adı nedir?|Luka Razikaşvili|İakob Gogebaşvil
 sec|Okur ormanı kimin gözüyle görür?|yavrunun|avcının;yazarın annesinin;kartalın|{ნუკრის თვალით}
 dinle|{ხეც, მთაც და წყაროც ლაპარაკობს.}|Ağaç da dağ da pınar da konuşur.|Ağaç dağda, pınarın yanında.;Ne ağaç konuşur ne dağ.;Dağdaki ağaç kurudu.|{-ც … -ც}
 [test]
-sec|Fabldaki tilki ile Vajaʼnın yavrusu arasındaki fark nedir?|Tilki insanı temsil eder, yavru gerçekten hayvandır.|Tilki küçüktür, yavru büyüktür.;İkisi aynıdır.;Yavru ders verir, tilki korkar.|Kişileştirme ve bakış açısı.
-sec|Bir hayvana “ben” dedirtmek okurda ne uyandırır? (çıkarım)|onun yerine koyma duygusu|uyku;öfke;av isteği|Merhamet burada başlar.
+sec|Fabldaki tilki ile Vajaʼnın yavrusu arasındaki fark nedir?|Tilki insanı temsil eder, yavru gerçekten hayvandır.|Tilki küçük bir hayvandır, yavru büyüktür.;İkisi de aynı biçimde insanı temsil eder.;Yavru okura ders verir, tilki korkar.|Kişileştirme ve bakış açısı.
+sec|Bir hayvana “ben” dedirtmek okurda ne uyandırır? (çıkarım)|onun yerine koyma duygusu|derin bir uyku;hayvana karşı öfke;ava çıkma isteği|Merhamet burada başlar.
 sirala|“Öyküyü yavrunun kendisi anlatıyor.”|{ამბავს ნუკრი თვითონ ჰყვება.}|{ნუკრმა}|Şimdiki zamanda yapan yalın.
 sec|{ნამდვილი სახელი} ne demektir?|gerçek ad|takma ad;soyadı;eski ad|{ნამდვილი} gerçek.
 esle|Eşleştir.|{ნაამბობი}=öykü;{თვალით}=gözüyle;{ახალგაზრდობა}=gençlik;{ნამდვილი}=gerçek||Yazarın dünyası.

@@ -17,12 +17,12 @@ anlat: Gerçek olmayan benzetmede istek biçimi gelir: {თითქოს ი�
 [dene]
 sec|“Geleceksin, değil mi?” hangisidir?|{ხომ მოხვალ?}|{განა მოხვალ!};{თითქოს მოხვალ.};{ნეტავ მოხვიდე!}|{ხომ} onay ister.
 sec|{განა ეს ძნელია?} diyen ne düşünüyor?|Kolay olduğunu.|Çok zor olduğunu.;Hiçbir şey.;Yarın olacağını.|Yanıtı belli soru.
-dinle|{თითქოს წვიმს.}|Sanki yağmur yağıyor.|Yağmur yağmıyor.;Yarın yağacak.;Çok yağdı.|{თითქოს} sanki.
+dinle|{თითქოს წვიმს.}|Sanki yağmur yağıyor.|Yağmur hiç yağmıyor.;Yarın yağmur yağacak.;Dün çok yağdı.|{თითქოს} sanki.
 [test]
 sec|Boşluğa ne gelir? {ისე იცინის, ___ პატარა იყოს.}|{თითქოს}|{ხომ};{განა};{ამიტომ}|Küçükmüş gibi.
 sec|Arkadaşının bilmesi gereken bir şeyi anımsatıyorsun. Hangi söz uygun?|{ხომ}|{თითქოს};{განა};{ნეტავ}|“Hani, ya.”
 sirala|“Bunu bilmiyor muydun yani?”|{განა ეს არ იცოდი?}|{თითქოს}|{განა} şaşkınlık. ({ეს} bunu)
-sec|{შენ ხომ ჩემი მეგობარი ხარ!} en iyi nasıl çevrilir?|Sen benim arkadaşımsın ya!|Sen arkadaşım mısın?;Sanki arkadaşımsın.;Arkadaşım olsan.|Düz cümlede “ya”.
+sec|{შენ ხომ ჩემი მეგობარი ხარ!} en iyi nasıl çevrilir?|Sen benim arkadaşımsın ya!|Sen benim arkadaşım mısın?;Sanki arkadaşımsın.;Keşke arkadaşım olsan!|Düz cümlede “ya”.
 esle|Eşleştir.|{ხომ}=değil mi;{თითქოს}=sanki;{ნეტავ}=keşke;{აბა}=hadi||Küçük sözler.
 
 @ 2|Dil Bilgisi|Bir dil, birçok ağız
@@ -45,9 +45,9 @@ sec|{რავა ხარ?} ne sorar?|Nasılsın?|Neredesin?;Kimsin?;Kaç yaş
 dinle|{აგერ, ჩვენი სახლი!}|İşte bizim ev!|Evimiz uzak.;Ev nerede?;Yeni ev aldık.|{აგერ} işte.
 [test]
 sec|Dilekçede hangisini yazarsın?|{არ არის}|{არაა};{კაი};{ხო}|Resmî yazıda tam biçim.
-sec|Svanca nedir?|Gürcücenin kardeşi olan ayrı bir dil|Gürcücenin bir ağzı;Türkçenin bir ağzı;bir alfabe|Megrelce ve Lazca gibi.
+sec|Svanca nedir?|Gürcücenin kardeşi olan ayrı bir dil|Gürcücenin dağda konuşulan ağzı;Türkçenin Karadenizʼdeki bir ağzı;Gürcülerin eski bir alfabesi|Megrelce ve Lazca gibi.
 sirala|“Bu ev uzak değil.”|{ეს სახლი შორს არაა.}|{ხო}|{არაა} = {არ არის}
-sec|Dağ ağızları neden eski sesleri korumuş olabilir? (çıkarım)|Dağ köyleri uzun süre dışarıya kapalıydı.|Dağlılar az konuşur.;Orada okul yoktur.;Hava soğuktur.|Uzaklık değişimi yavaşlatır.
+sec|Dağ ağızları neden eski sesleri korumuş olabilir? (çıkarım)|Dağ köyleri uzun süre dışarıya kapalıydı.|Dağda yaşayanlar daha az konuşur.;Dağ köylerinde hiç insan yoktur.;Soğuk hava sesleri dondurur.|Uzaklık değişimi yavaşlatır.
 sec|{კილო} hangi iki anlama gelir?|ağız ve kilo|dağ ve taş;ses ve söz;evet ve hayır|Bağlama bak.
 
 @ 3|Sözcük|Dağ, çoban, konuk
@@ -75,7 +75,7 @@ dinle|{მწვერვალი თოვლიანია.}|Doruk karlı.|V
 sec|{მყინვარწვერი} adı ne anlatır?|buzul tepesi|karanlık vadi;çoban yolu;eski kale|{მყინვარი} + {წვერი}
 sec|Koyunların hepsine birden ne denir?|{ფარა}|{ნაბადი};{ცხენი};{მასპინძელი}|Sürü.
 sirala|“Çoban dağda yaşıyor.”|{მწყემსი მთაში ცხოვრობს.}|{მწყემსმა}|Şimdiki zamanda yapan yalın.
-sec|{სტუმარი} ile {მასპინძელი} nasıl bir ikilidir?|konuk ve ev sahibi|çoban ve sürü;dağ ve vadi;usta ve çırak|Birbirini tamamlar.
+sec|{სტუმარი} ile {მასპინძელი} nasıl bir ikilidir?|konuk ve ev sahibi|çoban ve sürüsü;dağ ve vadi;usta ve çırağı|Birbirini tamamlar.
 esle|Eşleştir.|{მწყემსი}=çoban;{ხეობა}=vadi;{უღელტეხილი}=dağ geçidi;{მყინვარი}=buzul||Dağ sözcükleri.
 
 @ 4|Konuşma|“Doruk yakın mı?”
@@ -97,11 +97,11 @@ kon: მწყემსი: მთა არსად გაიქცევა. 
 anlat: {სტუმარი ღვთისაა} ünlü bir atasözüdür. Türkçedeki “Tanrı misafiri” ile aynı düşünce!
 anlat: Şimdi sen konuş: Yolda karşılaştığın bir çobanla sekiz cümlelik konuşma kur. {ხომ} ve {განა} sözlerini birer kez kullan.
 [dene]
-sec|Konuklar neden “yarın” varacak?|Önce yemeğe kalacaklar.|Yol kapalı.;Hava kötü.;Ayakları ağrıyor.|{ჯერ ხომ ჩვენთან ისადილებთ!}
+sec|Konuklar neden “yarın” varacak?|Önce yemeğe kalacaklar.|Dağ yolu kapalı.;Hava çok kötü.;Ayakları ağrıyor.|{ჯერ ხომ ჩვენთან ისადილებთ!}
 sec|{სტუმარი ღვთისაა} Türkçede neye benzer?|Tanrı misafiri|Damlaya damlaya göl olur;Acele işe şeytan karışır;Ayağını yorganına göre uzat|Konukseverlik.
 dinle|{მთა არსად გაიქცევა.}|Dağ bir yere kaçmaz.|Dağa koşarak çıkılır.;Dağ çok uzakta.;Dağdan kaçtılar.|{არსად} hiçbir yere.
 [test]
-sec|Çoban nasıl biri? (çıkarım)|şakacı ve konuksever|öfkeli ve cimri;korkak;aceleci|Yanıtlarına bak.
+sec|Çoban nasıl biri? (çıkarım)|şakacı ve konuksever|öfkeli ve cimri;korkak ve sessiz;aceleci ve kaba|Yanıtlarına bak.
 sec|{მთა არსად გაიქცევა} neyi öğütler?|acele etmemeyi|hızlı koşmayı;dağdan korkmayı;geri dönmeyi|Doruk bekler, sofra beklemez.
 sirala|“Ne kadar sürede varırız?”|{რამდენ ხანში მივალთ?}|{წუთი}|{ხანში} sürede.
 sec|{დასხედით} kime söylenir?|birkaç kişiye|tek bir çocuğa;kendine;koyunlara|Çoğul “oturun”.
@@ -137,11 +137,11 @@ sec|Dede neden az konuşuyordu?|Dağ yaşamı böyleydi.|Levanʼa kızgındı.;H
 sec|Levanʼı eve ne ulaştırdı?|{ზარის ხმა}|{ვარსკვლავი};{ძაღლი};{რუკა}|Çanın sesi.
 dinle|{ნისლი ჩამოწვა.}|Sis çöktü.|Sis dağıldı.;Kar yağdı.;Gece oldu.|{ნისლი} sis.
 [test]
-sec|Levan neden sonunda sessizliği sevdi? (çıkarım)|Sessizliğin de bir dil olduğunu anladı.|Yorulmuştu.;Dedesinden korktu.;Söyleyecek yalanı kalmadı.|Başlığı anımsa: Dağın dili.
+sec|Levan neden sonunda sessizliği sevdi? (çıkarım)|Sessizliğin de bir dil olduğunu anladı.|Yürümekten çok yorulmuştu.;Dedesinin kızmasından korktu.;Söyleyecek bir yalanı kalmadı.|Başlığı anımsa: Dağın dili.
 sec|{თითქოს მთა გაქრა} gerçekten ne oldu?|Sis dağı örttü.|Dağ yıkıldı.;Levan uyudu.;Dağ patladı.|Sanki.
 sirala|“Levan yolunu kaybetti.”|{ლევანმა გზა დაკარგა.}|{ლევანი}|Geçişli geçmiş: {-მა}.
-sec|İzlenim yazısının amacı nedir?|yerin bıraktığı duyguyu aktarmak|bilet fiyatı vermek;kural koymak;haber geçmek|Duyular.
-sec|Dedenin çan çalarak yavaş gelmesi ne gösterir?|sakin ve deneyimli olduğunu|tembel olduğunu;kaybolduğunu;umursamadığını|Ses yol gösterir.
+sec|İzlenim yazısının amacı nedir?|yerin bıraktığı duyguyu aktarmak|bilet ve otel fiyatı vermek;uyulacak kural koymak;son haberi geçmek|Duyular.
+sec|Dedenin çan çalarak yavaş gelmesi ne gösterir?|sakin ve deneyimli olduğunu|çok tembel olduğunu;yolda kaybolduğunu;kimseyi umursamadığını|Ses yol gösterir.
 
 @ 6|Edebiyat|{ალექსანდრე ყაზბეგი}: Çoban yazar
 resim: foto/1f3d4
@@ -164,11 +164,11 @@ anlat: Yazarlık dersi: Bilmediğin yaşamı anlatmak için git, bak, dinle, ça
 anlat: Şimdi sen yaz: Tanıdığın bir mesleği “içinden” anlatmak için o kişiye soracağın beş soruyu Gürcüce yaz.
 [dene]
 sec|Kazbegi yedi yıl ne yaptı?|çobanlık|öğretmenlik;fırıncılık;gemicilik|{მწყემსად მუშაობდა}
-sec|{ხევისბერი} kimdir?|dağ topluluğunun bilge önderi|bir hırsız;bir turist;bir şarkıcı|Vadi + yaşlı.
+sec|{ხევისბერი} kimdir?|dağ topluluğunun bilge önderi|yolda bekleyen bir hırsız;dağa çıkan bir turist;köy köy gezen bir şarkıcı|Vadi + yaşlı.
 dinle|{ის მთაში დაბრუნდა.}|O dağa döndü.|O dağdan indi.;O kente gitti.;O dağı çizdi.|{დაბრუნდა} döndü.
 [test]
-sec|Kazbegi neden çoban oldu?|Halkın yaşamını içinden tanımak için.|Parasız kaldığı için.;Okulu sevmediği için.;Koyun satmak için.|Yazarlık dersi.
-sec|Yaşam öyküsünde şaşırtıcı olan nedir? (çıkarım)|Rahat yaşamı bırakıp zor olanı seçmesi|Uzakta okuması;Dağda doğması;Öykü yazması|Zengin aile, çoban sopası.
+sec|Kazbegi neden çoban oldu?|Halkın yaşamını içinden tanımak için.|Parasız ve işsiz kaldığı için.;Okulu bir türlü sevmediği için.;Kentte koyun satmak için.|Yazarlık dersi.
+sec|Yaşam öyküsünde şaşırtıcı olan nedir? (çıkarım)|Rahat yaşamı bırakıp zor olanı seçmesi|Okumak için uzak bir kente gitmesi;Yüksek bir dağ köyünde doğması;Gençken öykü yazmaya başlaması|Zengin aile, çoban sopası.
 sirala|“O, zengin bir ailenin çocuğuydu.”|{ის მდიდარი ოჯახის შვილი იყო.}|{შვილმა}|{იყო} ile yapan ek almaz.
 sec|“Hevisberi Goça” kimlerin öyküsüdür?|baba ile oğulun|iki çobanın;kral ile köylünün;nine ile torunun|{მამისა და შვილის}
 esle|Eşleştir.|{მდიდარი}=zengin;{მოგონება}=anı;{ოჯახი}=aile;{ხალხი}=halk||Yazarın yaşamı.
@@ -176,7 +176,7 @@ esle|Eşleştir.|{მდიდარი}=zengin;{მოგონება}=anı;
 @@ünite testi
 sec|Boşluğa ne gelir? {შენ ___ იცი, სად ვცხოვრობ!}|{ხომ}|{თითქოს};{ნეტავ};{თუ}|Biliyorsun ya!
 sec|{თითქოს} ne demektir?|sanki|keşke;değil mi;işte|Benzetme.
-dinle|{განა არ გიყვარს მთა?}|Dağı sevmez misin ki?|Dağı seviyorum.;Dağ nerede?;Dağa gidelim.|{განა}
+dinle|{განა არ გიყვარს მთა?}|Dağı sevmez misin ki?|Ben dağı çok seviyorum.;Senin dağın nerede?;Yarın dağa gidelim.|{განა}
 sirala|“Çoban bizi yemeğe davet etti.”|{მწყემსმა სადილად დაგვპატიჟა.}|{მწყემსი}|{დაგვ-} bizi.
 sec|{არაა} neyin kısasıdır?|{არ არის}|{არავინ};{არსად};{არაფერი}|Konuşma dili.
 sec|{ნაბადი} nedir?|keçe pelerin|koyun sürüsü;dağ geçidi;çan|Çobanın giysisi.

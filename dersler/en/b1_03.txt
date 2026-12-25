@@ -41,9 +41,9 @@ anlat: Arkadaşına {Can you help me?} dersin. Bir duyuruda ise {Our staff will 
 [dene]
 sec|{beef} hangi hayvandan gelir?|{cow}|{sheep};{deer};{hen}|İnek → sığır eti.
 sec|Hangisi daha resmîdir?|{purchase}|{buy};{get};{ask}|Fransızca kökenli.
-dinle|{Our staff will assist you.}|Görevlilerimiz size yardımcı olacaktır.|Görevlilerimiz sizi bekliyor.;Personel aranıyor.;Size soru soracağız.|{Assist} yardımcı olmak.
+dinle|{Our staff will assist you.}|Görevlilerimiz size yardımcı olacaktır.|Görevlilerimiz sizi kapıda bekliyor.;Yeni görevliler aranıyor.;Size birkaç soru soracağız.|{Assist} yardımcı olmak.
 [test]
-sec|Eti anlatan sözcükler neden Fransızca kökenli?|Eti soylular yiyordu, onlar Fransızca konuşuyordu.|Fransaʼda inek yoktu.;Köylüler Fransızdı.;İngilizler et yemezdi.|1066ʼdan sonra iki dil.
+sec|Eti anlatan sözcükler neden Fransızca kökenli?|Eti soylular yiyordu, onlar Fransızca konuşuyordu.|O dönemde Fransaʼda hiç inek yoktu.;Hayvanlara bakan köylüler Fransızca konuşuyordu.;İngilizler hiç et yemezdi.|1066ʼdan sonra iki dil.
 sec|{mutton} hangi hayvanın etidir?|{sheep}|{calf};{cow};{deer}|Koyun.
 sirala|“Yolculuk dokuzda başlayacak.”|{The journey will begin at nine.}|{commence}|Günlük sözcük: {begin}.
 sec|Küçük kardeşinle konuşurken hangisi doğaldır?|{Can you help me?}|{Could you assist me in this matter?};{I wish to commence.};{I shall purchase a sweet.}|Günlük dil.
@@ -68,9 +68,9 @@ sec|{photograph} sözcüğünde “ph” nasıl okunur?|f gibi|p gibi;h gibi;oku
 dinle|{skirt}|etek|gömlek;deri;gök|{Shirt} gömlek, {skirt} etek.
 [test]
 sec|İngilizcenin en eski katmanından hangisi?|{water}|{telephone};{hotel};{music}|Günlük, kısa, Germen kökenli.
-sec|{shirt} ile {skirt} arasındaki ilişki nedir?|Aynı kökten iki söyleyiş.|Hiç ilişkileri yok.;Biri Fransızca.;Biri çoğul.|“sh” ve “sk”.
+sec|{shirt} ile {skirt} arasındaki ilişki nedir?|Aynı kökten iki söyleyiş.|Aralarında hiç ilişki yok.;İkisi de Fransızcadan.;Biri ötekinin çoğulu.|“sh” ve “sk”.
 sirala|“Bu sözcük Vikingler tarafından getirildi.”|{This word was brought by the Vikings.}|{bring}|{Bring – brought – brought}
-sec|{biology} hangi katmandandır?|bilginlerin getirdiği Yunanca|Viking;Germen;Kelt|Bilim sözcükleri.
+sec|{biology} hangi katmandandır?|bilginlerin getirdiği Yunanca|Vikinglerin getirdiği sözcükler;en eski Germen sözcükleri;Kelt yer adları|Bilim sözcükleri.
 esle|Sözcüğü katmanıyla eşleştir.|{mother}=Germen;{egg}=Viking;{dinner}=Fransızca;{bicycle}=Yunanca||Kat kat bir dil.
 
 @ 4|Konuşma|Lokantada tarih dersi
@@ -93,12 +93,12 @@ anlat: {brought} ile {bought} çok karışır! {Bring – brought} getirmek, {bu
 anlat: Şimdi sen konuş: Bir sözcük seç ve bir dakikada öyküsünü anlat: {This word was borrowed from …, It was brought by …, Originally it meant …}
 soz: originally = başlangıçta, aslında
 [dene]
-sec|Garson neyi yanlış anladı?|Sözcükten değil etten söz edildiğini sandı.|Dedenin adını.;Masanın yerini.;Saatin kaç olduğunu.|{the word, not the meat}
+sec|Garson neyi yanlış anladı?|Sözcükten değil etten söz edildiğini sandı.|Dedenin adını başka bir ad sandı.;Müşterilerin başka masa istediğini sandı.;Saatin kaç olduğunun sorulduğunu sandı.|{the word, not the meat}
 sec|Dedeye göre listede hangileri İngilizce kökenli?|{bread and water}|{soup and table};{beef and soup};{table and restaurant}|Son yanıtı.
 dinle|{Our bread was bought this morning.}|Ekmeğimiz bu sabah alındı.|Ekmeğimiz bu sabah yendi.;Ekmeği bu sabah getirdik.;Ekmek yarın alınacak.|{Buy – bought}
 [test]
 sec|{brought} hangi fiilin geçmişidir?|{bring}|{buy};{break};{build}|Getirmek.
-sec|Rosie {I'd like some history, please} derken ne yapıyor?|Dedesiyle şakalaşıyor.|Kitap istiyor.;Garsona kızıyor.;Hesap istiyor.|Listede yalnız tarih konuşuldu!
+sec|Rosie {I'd like some history, please} derken ne yapıyor?|Dedesiyle şakalaşıyor.|Yeni kitap istiyor.;Garsona kızıyor.;Hesabı istiyor.|Listede yalnız tarih konuşuldu!
 sirala|“Eti değil, sözcüğü kastediyor.”|{He means the word, not the meat.}|{meet}|{Meat} et, {meet} tanışmak.
 sec|Boşluğa ne gelir? {Originally the word "nice" ___ "silly".}|{meant}|{means};{mean};{meaning}|Geçmiş: {meant}. Bu gerçekten doğru!
 sec|Et yemeyen birine ne denir?|{vegetarian}|{century};{waiter};{thief}|{Vegetable} ile akraba.
@@ -126,14 +126,14 @@ soz: continent = kıta
 anlat: Şimdi sen yaz: Türkçe için bir bilgi paragrafı yaz: Hangi dillerden sözcük aldı? Üç örnek ver. En az iki edilgen cümle kullan ({was borrowed, is spoken}).
 [dene]
 sec|{England} adı kimden gelir?|{the Angles}|{the Vikings};{the Celts};{the Normans}|{the land of the Angles}
-sec|1066ʼda ne oldu?|Normanlar İngiltereʼyi ele geçirdi.|Vikingler gitti.;Matbaa geldi.;Keltler kral oldu.|{William of Normandy}
+sec|1066ʼda ne oldu?|Normanlar İngiltereʼyi ele geçirdi.|Vikingler adadan tümüyle gitti.;İngiltereʼye matbaa geldi.;Bir Kelt İngiltere kralı oldu.|{William of Normandy}
 dinle|{The two languages were mixed.}|İki dil karıştı.|İki dil unutuldu.;İki dil öğrenildi.;İki dil yasaklandı.|{Were mixed} karıştı.
 [test]
-sec|Yazar İngilizceyi neye benzetiyor?|evlerine dönmeyen konuklara|bir gemiye;bir orduya;eski bir şatoya|Son cümle.
-sec|Kralların Fransızca konuşmasına karşın İngilizce neden yok olmadı? (çıkarım)|Halkın büyük çoğunluğu onu konuşmayı sürdürdü.|Krallar onu korudu.;Fransızca yasaklandı.;Vikingler geri geldi.|{ordinary people spoke English}
+sec|Yazar İngilizceyi neye benzetiyor?|evlerine dönmeyen konuklara|limandan ayrılan bir gemiye;savaşan bir orduya;eski bir şatoya|Son cümle.
+sec|Kralların Fransızca konuşmasına karşın İngilizce neden yok olmadı? (çıkarım)|Halkın büyük çoğunluğu onu konuşmayı sürdürdü.|Krallar onu yasayla korudu.;Fransızca kısa sürede yasaklandı.;Vikingler geri gelip onu öğretti.|{ordinary people spoke English}
 sirala|“Binlerce sözcük eklendi.”|{Thousands of words were added.}|{was}|Çoğul: {were}.
 sec|İngilizceye Türkçeden giren sözcük hangisi?|{yoghurt}|{tea};{pyjamas};{window}|Metne bak.
-sec|En son hangisi oldu?|Gemiler İngilizceyi başka kıtalara taşıdı.|Saksonlar geldi.;Vikingler geldi.;William kral oldu.|Zaman sırası.
+sec|En son hangisi oldu?|Gemiler İngilizceyi başka kıtalara taşıdı.|Saksonlar gemilerle adaya geldi.;Vikingler kuzeye yerleşti.;William İngiltere kralı oldu.|Zaman sırası.
 
 @ 6|Kültür|Haritadaki gizli sözcükler
 resim: foto/1f5fa
@@ -153,7 +153,7 @@ anlat: Türkiyeʼde de durum böyledir: İzmir, Ankara, Trabzon gibi adlar Türk
 anlat: Şimdi sen yaz: Yaşadığın yerin adını araştır ve dört cümleyle anlat: {It is named after …, It was called …, It means …}
 [dene]
 sec|{Derby} adını kim verdi?|Vikingler|Romalılar;Normanlar;Keltler|{-by} köy demekti.
-sec|{River Avon} neden komiktir?|“Irmak Irmak” demek olduğu için.|Kuru olduğu için.;Adı uzun olduğu için.;İki ırmak olduğu için.|{Avon} zaten ırmak demekti.
+sec|{River Avon} neden komiktir?|“Irmak Irmak” demek olduğu için.|Yazın kuruduğu için.;Adı çok uzun olduğu için.;Aslında göl olduğu için.|{Avon} zaten ırmak demekti.
 dinle|{a place name}|yer adı|bir yer;ad günü;boş yer|{Place} yer.
 [test]
 sec|{-chester} eki neyi gösterir?|eski bir Roma kampını|bir Viking köyünü;bir çiftliği;bir ırmağı|Latince kökenli.

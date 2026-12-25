@@ -24,8 +24,8 @@ dinle|{A new school has been opened.}|Yeni bir okul açıldı.|Yeni bir okul aç
 sec|{They have cancelled the match.} edilgeni hangisidir?|{The match has been cancelled.}|{The match has cancelled.};{The match is cancelling.};{The match have been cancelled.}|{has been} + 3. biçim
 sec|Boşluğa ne gelir? {This picture can ___ from two sides.}|{be seen}|{see};{been seen};{to be seen}|{can be} + 3. biçim
 sirala|“Üç kişi kurtarıldı.”|{Three people have been rescued.}|{has}|Çoğul: {have}.
-sec|{Mistakes were made.} cümlesinde ne saklanıyor?|yanlışı kimin yaptığı|yanlışın olduğu;cümlenin zamanı;hiçbir şey|İyi okur sorar.
-sec|Haberciler edilgeni neden sık kullanır?|Olay, yapandan önemli olduğu için.|Daha kısa olduğu için.;Yasak olduğu için.;Soru sormak için.|{Three people have been rescued.}
+sec|{Mistakes were made.} cümlesinde ne saklanıyor?|yanlışı kimin yaptığı|yanlışın yapılıp yapılmadığı;olayın geçmişte olduğu;hiçbir şey|İyi okur sorar.
+sec|Haberciler edilgeni neden sık kullanır?|Olay, yapandan önemli olduğu için.|Cümle hep daha kısa olduğu için.;Etken cümle yasak olduğu için.;Okura soru sormak için.|{Three people have been rescued.}
 
 @ 2|Dil Bilgisi|Başlıkların gizli dili
 anlat: İngilizce gazete başlığının kendi dil bilgisi vardır:
@@ -40,11 +40,11 @@ soz: vow = ant içmek
 anlat: Şakaya dikkat: Kısaltma iki anlam doğurabilir. {KIDS MAKE TASTY SNACKS} “Çocuklar lezzetli atıştırmalık yapıyor” mu, yoksa “Çocuklardan lezzetli atıştırmalık olur” mu?
 [dene]
 sec|{MAYOR TO OPEN PARK} ne demektir?|Başkan parkı açacak.|Başkan parkı açtı.;Başkan parkta.;Park başkanı kovdu.|{to} = gelecek
-sec|{DOG FOUND IN LIBRARY} tam cümlesi hangisidir?|{A dog has been found in a library.}|{A dog has found a library.};{A dog finds in library.};{The library found by dog.}|Edilgen kısalmış.
+sec|{DOG FOUND IN LIBRARY} tam cümlesi hangisidir?|{A dog has been found in a library.}|{A dog has found a new library.};{A dog finds in the library.};{The library was found by a dog.}|Edilgen kısalmış.
 dinle|{Man wins prize.}|Bir adam ödül kazandı.|Bir adam ödülü satacak.;Adam ödülü kaybetti.;Ödül çok büyük.|Başlıkta şimdiki zaman = olmuş olay.
 [test]
 sec|Başlıkta hangi sözcükler genellikle düşer?|{a, the, is, are}|fiiller;adlar;sayılar|Yer kazanmak için.
-sec|{SCHOOL CLOSED BY SNOW} ne demektir?|Okul kar yüzünden kapandı.|Okul karı kapattı.;Okul karda açıldı.;Kar okulda bitti.|{The school has been closed by snow.}
+sec|{SCHOOL CLOSED BY SNOW} ne demektir?|Okul kar yüzünden kapandı.|Okul kar için kapıyı kapattı.;Okul karlı günde açıldı.;Okulda kar topu yasaklandı.|{The school has been closed by snow.}
 sirala|“Bir kedi çatıdan kurtarıldı.” (tam cümle)|{A cat has been rescued from a roof.}|{rescues}|Başlık değil, tam cümle.
 sec|{headline} nedir?|manşet|baş ağrısı;satır sonu;sayfa numarası|Haberin başlığı.
 esle|Başlık sözcüğünü eşleştir.|{quit}=ayrılmak;{vow}=ant içmek;{row}=kavga;{hit}=vurmak||Kısa ve sert.
@@ -70,10 +70,10 @@ orn: Is this source reliable? = Bu kaynak güvenilir mi?
 [dene]
 sec|Boşluğa ne gelir? {The news ___ good today.}|{is}|{are};{were};{have}|{News} tekildir.
 sec|{reliable} ne demektir?|güvenilir|yalancı;yavaş;pahalı|{rely on} güvenmek.
-dinle|{According to the police, nobody was hurt.}|Polise göre kimse yaralanmadı.|Polis kimseyi bulamadı.;Polis yaralandı.;Herkes polisi aradı.|{According to}
+dinle|{According to the police, nobody was hurt.}|Polise göre kimse yaralanmadı.|Polise göre herkes yaralandı.;Polis olay yerinde kimseyi bulamadı.;Yaralanan kişi polisti.|{According to}
 [test]
 sec|{“This is the best film ever.”} nedir?|{an opinion}|{a fact};{a source};{an advert break}|Görüş.
-sec|{hoax} nedir?|insanları kandıran uydurma haber|gerçek haber;hava durumu;spor yayını|1 Nisan haberleri gibi.
+sec|{hoax} nedir?|insanları kandıran uydurma haber|doğrulanmış önemli haber;yarının hava durumu haberi;canlı spor yayını|1 Nisan haberleri gibi.
 sirala|“Bu kaynak güvenilir mi?”|{Is this source reliable?}|{does}|{Is} + özne + sıfat
 sec|Haberi okuyunca ilk hangi soruyu sormalısın?|{Who says so?}|{How much is it?};{Is it long?};{What colour is it?}|Kaynağı ara.
 esle|Eşleştir.|{viewer}=izleyici;{editor}=yayın yönetmeni;{rumour}=söylenti;{broadcast}=yayın||Medya.
@@ -101,9 +101,9 @@ anlat: Şimdi sen konuş: Çevrende olan küçük bir olayı 30 saniyelik haber 
 [dene]
 sec|Havuzdaki neydi?|{a frog}|{a monster};{a boy};{a camera}|Çok büyük bir kurbağa.
 sec|Maxʼin haberi neden basılmadı?|Kaynağı yoktu.|Çok kısaydı.;Fotoğrafı güzeldi.;Çok eskiydi.|{That's a rumour, not a source.}
-dinle|{Has anybody checked this?}|Bunu denetleyen oldu mu?|Bunu kim yazdı?;Bunu kimse okumadı.;Bu çek kimin?|{Check} denetlemek.
+dinle|{Has anybody checked this?}|Bunu denetleyen oldu mu?|Bunu gazeteye kim yazdı?;Bunu daha okuyan olmadı mı?;Bu çek kimin adına?|{Check} denetlemek.
 [test]
-sec|Nia ile Max arasındaki fark nedir? (çıkarım)|Nia gidip bakıyor, Max duyduğunu abartıyor.|Nia tembel, Max çalışkan.;İkisi de aynı şeyi yaptı.;Max fotoğrafçı, Nia yazar.|Gazetecilik gidip bakmaktır.
+sec|Nia ile Max arasındaki fark nedir? (çıkarım)|Nia gidip bakıyor, Max duyduğunu abartıyor.|Nia hep geç kalıyor, Max çok çalışıyor.;İkisi de olay yerine gidip bakıyor.;Max fotoğraf çekiyor, Nia yalnız yazıyor.|Gazetecilik gidip bakmaktır.
 sec|İyi haberde ilk ölçü nedir?|{true}|{short};{interesting};{funny}|Sıra önemli.
 sirala|“Okul havuzunda bir kurbağa bulundu.”|{A frog was found in the school pond.}|{found by}|Edilgen.
 sec|{deadline} ne demektir?|son teslim zamanı|ölüm haberi;ilk sayfa;uzun kuyruk|Bir saat sonra!
@@ -134,14 +134,14 @@ anlat: Bir yalanı inandırıcı kılan üç şey: 1) güvenilen bir ses 2) cidd
 anlat: Şimdi sen yaz: Zararsız bir 1 Nisan haberi yaz (altı cümle). Ciddi bir sesle, en az iki edilgen cümleyle. Sonuna mutlaka gerçeği ekle!
 [dene]
 sec|Program hangi gün yayımlandı?|{1 April}|{1 January};{25 December};{4 July}|1 Nisan!
-sec|Birçok izleyici ne sordu?|{Where can I buy a spaghetti tree?}|{What time is it?};{Who is the cook?};{Is Switzerland far?}|İnanmışlardı.
+sec|Birçok izleyici ne sordu?|{Where can I buy a spaghetti tree?}|{What time does the show start?};{Who is the cook in the film?};{Is Switzerland far from here?}|İnanmışlardı.
 dinle|{It has never been forgotten.}|Hiç unutulmadı.|Çabuk unutuldu.;Unutmayı severim.;Kimse hatırlamıyor.|Edilgen, {has been}.
 [test]
-sec|İzleyiciler neden inandı?|Konuyu bilmiyorlardı ve sese güveniyorlardı.|Ağacı görmüşlerdi.;İsviçreliydiler.;Program çok uzundu.|{the voice was trusted by everybody}
+sec|İzleyiciler neden inandı?|Konuyu bilmiyorlardı ve sese güveniyorlardı.|Böyle bir ağacı daha önce görmüşlerdi.;Çoğu İsviçreʼde büyümüştü.;Program çok uzun sürmüştü.|{the voice was trusted by everybody}
 sec|BBCʼnin telefondaki yanıtı nasıldı? (çıkarım)|Şakayı sürdüren bir yanıttı.|Öfkeli bir yanıttı.;Bilimsel bir yanıttı.;Özür dileyen bir yanıttı.|Domates sosunda ağaç yetişmez!
 sirala|“Spagetti güneşte kurutuldu.”|{The spaghetti was dried in the sun.}|{dries}|Edilgen geçmiş.
-sec|Bu olay bugün bize ne öğretir?|Ciddi görünen haberi de denetle.|Hiç haber izleme.;Spagetti yeme.;Telefon etme.|{Who says so?}
-sec|Kimi izleyiciler neden kızdı?|Haber programında şaka beklemiyorlardı.|Spagetti pahalıydı.;Program erken bitti.;Ses çok yüksekti.|{This is a news programme!}
+sec|Bu olay bugün bize ne öğretir?|Ciddi görünen haberi de denetle.|Televizyonda hiç haber izleme.;Dışarıda spagetti yeme.;Televizyona telefon etme.|{Who says so?}
+sec|Kimi izleyiciler neden kızdı?|Haber programında şaka beklemiyorlardı.|Spagetti o yıl çok pahalıydı.;Program beklenenden erken bitti.;Televizyonun sesi yüksekti.|{This is a news programme!}
 
 @ 6|Kültür|İngiliz basınının kısa öyküsü
 resim: foto/1f4fb
@@ -165,7 +165,7 @@ sec|İngiltereʼnin ilk günlük gazetesini kim çıkardı?|{Elizabeth Mallet}|{
 sec|BBC önce ne için kuruldu?|{radio}|{television};{newspapers};{cinema}|1922, radyo.
 dinle|{The company was founded in 1922.}|Şirket 1922ʼde kuruldu.|Şirket 1922ʼde bulundu.;Şirket 1922ʼde kapandı.;Şirketi 1922 kişi kurdu.|{Found – founded}
 [test]
-sec|Mallet haberleri neden yorumsuz bastı?|Okurların kendi başına düşünebileceğine inanıyordu.|Yazmayı bilmiyordu.;Mürekkebi bitmişti.;Okurları yoktu.|{readers could think for themselves}
+sec|Mallet haberleri neden yorumsuz bastı?|Okurların kendi başına düşünebileceğine inanıyordu.|Uzun cümle yazmayı bilmediğini düşünüyordu.;Yorumlara yetecek mürekkebi yoktu.;Gazetesini kimsenin okumadığına inanıyordu.|{readers could think for themselves}
 sec|{The treasure was ___ in a cave.} (bulundu)|{found}|{founded};{find};{finded}|{Find – found – found}
 sirala|“BBC 1922ʼde kuruldu.”|{The BBC was founded in 1922.}|{found}|{Founded} kuruldu.
 sec|Reithʼin üç görevinden biri hangisidir?|{to educate}|{to sell};{to win};{to frighten}|Bilgilendir, eğit, eğlendir.
@@ -179,6 +179,6 @@ sirala|“Kazanan yarın açıklanacak.”|{The winner will be announced tomorro
 sec|{TWO LIONS FOUND IN PARK} hangi cümlenin başlığıdır?|{Two lions have been found in a park.}|{Two lions have found a park.};{Two lions will find a park.};{A park found two lions.}|Edilgen başlık.
 sec|{opinion} nedir?|görüş|olgu;kaynak;yayın|{fact} olgudur.
 sec|1957ʼdeki ünlü BBC şakası neydi?|{spaghetti trees}|{a giant frog};{a talking dog};{a blue lion}|İsviçreʼde hasat!
-dinle|{Is this source reliable?}|Bu kaynak güvenilir mi?|Bu sos taze mi?;Bu haber eski mi?;Bu kaynak nerede?|{Reliable}
+dinle|{Is this source reliable?}|Bu kaynak güvenilir mi?|Bu sos gerçekten taze mi?;Bu haber çok mu eski?;Bu su kaynağı nerede?|{Reliable}
 esle|Eşleştir.|{headline}=manşet;{harvest}=hasat;{pond}=havuz;{daily}=günlük||Ünitenin sözcükleri.
 yaz|“Dal” sözcüğünü İngilizce yaz.|{branch}||{b r a n c h}

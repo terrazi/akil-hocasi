@@ -103,8 +103,8 @@ sec|Emre ne almak istiyordu?|{თაფლი}|{ბალი};{ჩანთა};
 sec|Satıcı ne verdi?|kiraz|bal;çay;şeker|{ბალი}
 dinle|{თითქმის იგივეა!}|Neredeyse aynı!|Hiç benzemiyor!;Çok pahalı!;Aynısından istemem!|{თითქმის} neredeyse.
 [test]
-sec|Satıcı yanlış mı yaptı?|Hayır, istenen sözcüğün karşılığını verdi.|Evet, malı değiştirdi.;Evet, eksik tarttı.;Hayır, bal kalmamıştı.|{ბალი მთხოვე და ბალი მოგეცი!}
-sec|Bu konuşmadan ne öğreniriz? (çıkarım)|Benzerlik yardımcıdır ama denetlenmelidir.|Pazarda konuşmamalı.;Türkçe ile Gürcüce aynı dildir.;Kiraz çaya konur.|Güven, ama sor.
+sec|Satıcı yanlış mı yaptı?|Hayır, istenen sözcüğün karşılığını verdi.|Evet, malı gizlice değiştirdi.;Evet, terazide eksik tarttı.;Hayır, dükkânda bal kalmamıştı.|{ბალი მთხოვე და ბალი მოგეცი!}
+sec|Bu konuşmadan ne öğreniriz? (çıkarım)|Benzerlik yardımcıdır ama denetlenmelidir.|Pazarda yabancıyla konuşulmamalıdır.;Türkçe ile Gürcüce aynı dildir.;Kiraz reçeli çaya konmalıdır.|Güven, ama sor.
 sirala|“Ben bal istiyordum.”|{მე თაფლი მინდოდა.}|{ბალი}|{მინდოდა} istiyordum.
 sec|{თურქულად} ne demektir?|Türkçede|Türkiyeʼde;Türkler;Türkçeden|{-ად} dil adlarında “-ce”.
 sec|Emre neden {ვიცი!} dedi?|Kendine güveni arttı.|Kızdı.;Satıcıyı tanıyordu.;Gitmek istedi.|İki sözcük tanıdık çıktı.
@@ -135,11 +135,11 @@ anlat: Yanıt: {ფანჯარა}! İstanbulʼda kalan kız kardeşi “pen
 anlat: Şimdi sen yaz: Bir sözcüğü “ben” diye konuştur: {ჩაი, შაქარი} ya da {ჯიბე}. Nereden geldi, kimlerle yolculuk etti, bugün nerede yaşıyor?
 [dene]
 sec|Metindeki sözcük hangisidir?|{ფანჯარა}|{კარი};{ჯიბე};{ჩანთა}|Camı var, ışık getirir.
-sec|İstanbulʼda kalan “kız kardeş” kimdir?|“pencere” sözcüğü|bir deve;bir tüccar;bir nine|Aynı kökten.
+sec|İstanbulʼda kalan “kız kardeş” kimdir?|“pencere” sözcüğü|yolda ölen bir deve;ipek satan bir tüccar;yaşlı bir nine|Aynı kökten.
 dinle|{თავიდან უცხო ვიყავი.}|Başta yabancıydım.|Hep yabancıyım.;Yabancı bir ülkeye gittim.;Başım ağrıyordu.|{უცხო} yabancı.
 [test]
 sec|{დღეს ყველას ჰგონია, რომ აქ დავიბადე} ne anlatır?|Alıntı olduğu unutulmuş.|Herkes kökenini biliyor.;Sözcük kullanılmıyor.;Sözcük yeni.|Dilin yerlisi olmuş.
-sec|Metin göçmenler hakkında da bir şey söylüyor olabilir. Ne? (çıkarım)|Yeni gelen zamanla evin üyesi olur.|Herkes geri döner.;Yabancı hep yabancı kalır.;Yolculuk tehlikelidir.|Önce yabancı, sonra masalda.
+sec|Metin göçmenler hakkında da bir şey söylüyor olabilir. Ne? (çıkarım)|Yeni gelen zamanla evin üyesi olur.|Göç eden herkes sonunda geri döner.;Yabancı her zaman yabancı kalır.;Uzun yolculuklar hep tehlikelidir.|Önce yabancı, sonra masalda.
 sirala|“Başta yabancıydım.”|{თავიდან უცხო ვიყავი.}|{იყო}|{ვიყავი} idim.
 sec|Sözcüğün “adının biraz değişmesi” dilbiliminde nedir?|ses uyarlaması|yazım yanlışı;çeviri;kısaltma|p → {ფ}
 sec|Bu metnin anlatıcısı kaçıncı kişidir?|birinci|ikinci;üçüncü;anlatıcı yok|{მე სიტყვა ვარ.}
@@ -166,9 +166,9 @@ sec|{წევრი} ne demektir?|üye|çocuk;konuk;komşu|{ოჯახის 
 dinle|{ეს სიტყვა თურქულიდან მოვიდა.}|Bu sözcük Türkçeden geldi.|Bu sözcük Türkçeye gitti.;Bu sözcük Türkçede yok.;Türkler geldi.|{-იდან} -den.
 [test]
 sec|Sulhan-Saba sözlüğünde ne yaptı?|Yabancı sözcükleri de belirtti.|Yabancı sözcükleri sildi.;Yalnız Türkçe yazdı.;Resim çizdi.|{უცხო სიტყვებიც აღნიშნა}
-sec|Bir dilde en zor ödünç alınan nedir?|fiil yapısı ve ekler|yemek adları;eşya adları;hayvan adları|Dilin iskeleti.
+sec|Bir dilde en zor ödünç alınan nedir?|fiil yapısı ve ekler|yemek ve meyve adları;ev eşyası adları;hayvan adları|Dilin iskeleti.
 sirala|“Alıntı sözcük konuğa benzer.”|{ნასესხები სიტყვა სტუმარს ჰგავს.}|{სტუმარი}|{ჰგავს} ile {-ს}.
-sec|Türkçe ile Gürcücenin çoğu ortak sözcüğü neden Farsça ya da Arapça kökenlidir? (çıkarım)|İki dil de aynı büyük kültürlerle komşuydu.|İki dil akrabadır.;Sözcükler rastlantıyla benzer.;Kitaplar yanlış yazılmıştır.|Aynı kaynaktan içtiler.
+sec|Türkçe ile Gürcücenin çoğu ortak sözcüğü neden Farsça ya da Arapça kökenlidir? (çıkarım)|İki dil de aynı büyük kültürlerle komşuydu.|İki dil aynı aileden gelen akrabadır.;Sözcükler yalnız rastlantıyla benzer.;Eski kitaplar bilerek yanlış yazılmıştır.|Aynı kaynaktan içtiler.
 esle|Eşleştir.|{სუფრა}=sofra;{ჯიბე}=cep;{ფანჯარა}=pencere;{საათი}=saat||Ortak sandık.
 
 @@ünite testi

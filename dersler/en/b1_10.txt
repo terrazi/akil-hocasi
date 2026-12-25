@@ -14,7 +14,7 @@ soz: insect = böcek
 [dene]
 sec|Boşluğa ne gelir? {Look at ___ moon!}|{the}|{a};{an};{one}|Tek ay var.
 sec|Boşluğa ne gelir? {It took ___ hour.}|{an}|{a};{the};{some}|{H} okunmaz, ünlüyle başlar.
-dinle|{I saw a fox. The fox saw me too.}|Bir tilki gördüm. Tilki de beni gördü.|Tilki kutuyu gördü.;İki tilki gördüm.;Tilki beni görmedi.|Önce {a}, sonra {the}.
+dinle|{I saw a fox. The fox saw me too.}|Bir tilki gördüm. Tilki de beni gördü.|Bir tilki gördüm. Kutuya girdi.;İki tilki gördüm. Biri kaçtı.;Tilki geldi. Beni görmedi.|Önce {a}, sonra {the}.
 [test]
 sec|Hangisi doğrudur?|{I love music.}|{I love the musics.};{I love a music.};{I love musics.}|Genel konuşurken bir şey almaz.
 sec|Boşluğa ne gelir? {___ Alps are beautiful.}|{The}|{A};{An};{One}|Sıradağlar {the} alır.
@@ -41,7 +41,7 @@ sec|{trees} ile uyaklı olan hangisidir?|{breeze}|{bread};{three};{dress}|Aynı 
 sec|İngiliz şiirinde temel birim nedir?|vurgu|hece sayısı;harf sayısı;noktalama|{da-DUM}
 dinle|{cloud}|bulut|kalabalık;palyaço;yüksek sesli|{cloud – crowd – clown – loud}
 [test]
-sec|{love} ile {move} neden tam uyak değildir?|Yazılışları benzer ama sesleri farklıdır.|Harf sayıları farklıdır.;Biri fiildir.;Biri çok uzundur.|Göz uyağı.
+sec|{love} ile {move} neden tam uyak değildir?|Yazılışları benzer ama sesleri farklıdır.|Harf sayıları birbirinden farklıdır.;Biri ad, öteki yalnızca sıfattır.;Biri ötekinden çok uzundur.|Göz uyağı.
 sec|{da-DUM} düzeninde güçlü hece hangisidir?|ikinci|birinci;ikisi de;hiçbiri|Zayıf-GÜÇLÜ.
 esle|Uyaklı olanları eşleştir.|{cloud}={crowd};{trees}={breeze};{night}={light};{moon}={June}||Sesle karar ver.
 sirala|“Bu iki dize uyaklı.”|{These two lines rhyme.}|{rhythm}|{Rhyme} fiil de olur.
@@ -95,13 +95,13 @@ anlat: Sesli okumanın üç kuralı: 1) Noktalamada dur, dize sonunda değil. 2)
 anlat: Şimdi sen oku: {I wandered lonely as a cloud / That floats on high o'er vales and hills} dizelerini üç kez oku: önce yavaş, sonra öykü gibi, sonra ezberden. ({o'er = over}, {vales = valleys})
 [dene]
 sec|Öğretmene göre nerede durulur?|noktalama işaretinde|her dizenin sonunda;her sözcükten sonra;hiçbir yerde|{a comma or a full stop}
-sec|Benʼe şiiri anlatan ne oldu?|{one small cloud in a big sky}|{a storm};{a photo};{a song}|Miaʼnın çizdiği görüntü.
+sec|Benʼe şiiri anlatan ne oldu?|{one small cloud in a big sky}|{a big storm at sea};{an old photo of his house};{a song on the radio}|Miaʼnın çizdiği görüntü.
 dinle|{Could you read it aloud?}|Sesli okur musun?|İçinden okur musun?;Bunu yazar mısın?;Okuman bitti mi?|{Aloud} sesli.
 [test]
 sec|{image} şiirde nedir?|sözle çizilen görüntü|kitaptaki fotoğraf;uyak;şairin adı|İmge.
 sec|{o'er} hangi sözcüğün şiirdeki kısa biçimidir?|{over}|{our};{or};{other}|Ölçü için bir hece kazanır.
 sirala|“Bir bulut yalnız olabilir mi?”|{Can a cloud be lonely?}|{an}|{Can} + özne + fiil
-sec|Ben hakkında ne söyleyebiliriz? (çıkarım)|Kendini küçümsüyordu ama iyi bir soru sordu.|Şiiri ezbere biliyordu.;Derse gelmek istemedi.;Miaʼya kızdı.|Soru sormak anlamaktır.
+sec|Ben hakkında ne söyleyebiliriz? (çıkarım)|Kendini küçümsüyordu ama iyi bir soru sordu.|Şiiri baştan sona ezbere biliyordu.;Derse gelmeyi hiç istemedi.;Miaʼya kızıp onunla konuşmadı.|Soru sormak anlamaktır.
 sec|{pause} ne demektir?|duraklamak|bağırmak;ezberlemek;alkışlamak|Kısa ara.
 
 @ 5|Okuma|{A walk by the lake}
@@ -130,7 +130,7 @@ sec|O akşam günlüğe kim yazdı?|{Dorothy}|{William};ikisi de;hiçbiri|{Dorot
 dinle|{He wrote it two years later.}|İki yıl sonra yazdı.|İki yılda yazdı.;İki yıl önce yazdı.;İki kez yazdı.|{Two years later}
 [test]
 sec|Şiir gerçeği nerede değiştirir?|Şair orada yalnızdır.|Çiçekler kırmızıdır.;Göl denizdir.;Mevsim kıştır.|Gerçekte Dorothy de yanındaydı.
-sec|Metnin son iki cümlesi ne düşündürüyor? (çıkarım)|Dorothyʼnin katkısı az biliniyor.|Şiir kötüdür.;Günlük kayboldu.;William yalan söyledi.|{Fewer people know about the journal.}
+sec|Metnin son iki cümlesi ne düşündürüyor? (çıkarım)|Dorothyʼnin katkısı az biliniyor.|Bu şiir aslında kötü.;Dorothyʼnin günlüğü kayboldu.;William nergis görmemişti.|{Fewer people know about the journal.}
 sirala|“Çiçekler rüzgârda dans ediyordu.”|{The flowers were dancing in the wind.}|{danced}|Sürekli geçmiş.
 sec|{dancing daffodils} hangi söz sanatıdır?|kişileştirme|abartma;soru;yansıma|Çiçek insan gibi dans eder.
 sec|Son kıtada çiçekler nasıl geri gelir?|bellekte|rüzgârla;bir hediye olarak;düşte postayla|Anı.
@@ -158,10 +158,10 @@ anlat: Şimdi sen yaz: Bir kuşa ya da çiçeğe dört dizelik İngilizce bir ö
 [dene]
 sec|Romantik şairler neye önem verirdi?|{nature and feeling}|{money and trade};{rules and machines};{maps and laws}|Doğa ve duygu.
 sec|{ode} nedir?|övgü şiiri|masal;tiyatro;mektup|Bir şeye seslenir.
-dinle|{He sat under a plum tree.}|Bir erik ağacının altında oturdu.|Bir çam ağacına tırmandı.;Ağaçtan erik topladı.;Ağacın altında uyudu.|{Plum} erik.
+dinle|{He sat under a plum tree.}|Bir erik ağacının altında oturdu.|Bir çam ağacına tırmandı.;Ağaçtan bir sepet erik topladı.;Bahçeye bir erik ağacı dikti.|{Plum} erik.
 [test]
 sec|{writ in water} imgesi ne anlatır?|unutulma korkusunu|yüzme sevgisini;deniz yolculuğunu;susuzluğu|Suya yazılan silinir.
-sec|Bülbülün şarkısı neden “ölümsüz”?|Kuşaklar değişir, şarkı aynı kalır.|Kuş hiç ölmez.;Şarkı kaydedilmiştir.;Şair onu besler.|{the bird's song is always the same}
+sec|Bülbülün şarkısı neden “ölümsüz”?|Kuşaklar değişir, şarkı aynı kalır.|Bu kuş türü hiç ölmez.;Şarkı bir kez kaydedilmiştir.;Şair kuşu evinde besler.|{the bird's song is always the same}
 sirala|“Bir bülbül yakına yuva yapmıştı.”|{A nightingale had built its nest nearby.}|{has}|Geçmişin geçmişi: {had built}.
 sec|Bugün Keatsʼi okuyor olmamız neden ironiktir? (çıkarım)|Unutulacağını sanıyordu.|Hiç şiir yazmamıştı.;Kuş sevmezdi.;Yaşlı bir şairdi.|Adı suya yazılmamış!
 sec|Divan şiirinde bülbül kime âşıktır?|güle|aya;nergise;göle|Gül ile bülbül.

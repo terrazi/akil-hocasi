@@ -17,7 +17,7 @@ orn: დედამ ბავშვს სუპი აჭამა. = Annem ç
 anlat: Kendisine yaptırılan kişi {-ს} alır: {ბავშვს}.
 [dene]
 sec|“Yazdırıyorum” hangisidir?|{ვაწერინებ}|{ვწერ};{მიწერია};{იწერება}|{ა-…-ინებ}
-sec|{გაიცინა} kendisi güldü. {გააცინა}?|başkasını güldürdü|çok güldü;gülmedi;gülümsüyor|{ი → ა}
+sec|{გაიცინა} kendisi güldü. {გააცინა}?|başkasını güldürdü|çok yüksek sesle güldü;hiç gülmedi;şimdi gülümsüyor|{ი → ა}
 dinle|{დედამ ბავშვი დააძინა.}|Annem çocuğu uyuttu.|Çocuk uyudu.;Annem uyudu.;Annem çocuğu uyandırdı.|{დააძინა} uyuttu.
 [test]
 sec|{ვასწავლი} ne demektir?|öğretiyorum|öğreniyorum;öğrendim;öğrenci|{ვსწავლობ} öğreniyorum.
@@ -106,7 +106,7 @@ sec|{არავინ სწავლობს} ne demektir?|hiç kimse çalı
 sec|Lana ile Dato görüşlerini hangi yapıyla savundu?|{თუ …}|{რომელიც …};{თურმე …};{სანამ …}|Koşul cümlesi.
 sirala|“İyi öğretmen adil olmalı.”|{კარგი მასწავლებელი სამართლიანი უნდა იყოს.}|{არის}|{უნდა იყოს} olmalı.
 sec|Kısa denemenin sonuç bölümünde ne bulunur?|tek güçlü cümle|yeni bir konu;soru listesi;adres|Görüşü pekiştirir.
-sec|Lanaʼnın son yanıtı ne gösterir? (çıkarım)|Fırsatı şakaya çevirdi.|Öğretmene kızdı.;Ödevini yapmış.;Datoʼyu sevmiyor.|Tartışma birden değişti!
+sec|Lanaʼnın son yanıtı ne gösterir? (çıkarım)|Fırsatı şakaya çevirdi.|Öğretmenine çok kızdı.;Ödevini eksiksiz yapmış.;Datoʼyu hiç sevmiyor.|Tartışma birden değişti!
 
 @ 5|Okuma|{აი ია}
 resim: foto/1f338
@@ -133,11 +133,11 @@ oku: წერილის გვერდით პატარა ია ი�
 anlat: {აი ია} yalnız iki harfle yazılır: {ა} ve {ი}. Gürcü çocuklar okumaya bu cümleyle başlar!
 anlat: Şimdi sen yaz: Birine bir şey öğrettiğin (ya da birinin sana öğrettiği) günü altı cümleyle anlat. {მასწავლა} (bana öğretti) ya da {ვასწავლე} (ona öğrettim) fiilini kullan.
 [dene]
-sec|Nato Nine neden okuma yazma bilmiyordu?|Onu okula bırakmamışlardı.|Okulu sevmiyordu.;Gözleri görmüyordu.;Köyde kitap yoktu.|{სკოლაში არ უშვებდნენ}
+sec|Nato Nine neden okuma yazma bilmiyordu?|Onu okula bırakmamışlardı.|Okula gitmeyi hiç sevmiyordu.;Gözleri iyi görmüyordu.;Köyde bir tek kitap yoktu.|{სკოლაში არ უშვებდნენ}
 sec|Ona kim öğretti?|{შვილიშვილმა}|{მასწავლებელმა};{შვილმა};{მეზობელმა}|Torunu Maia.
 dinle|{აი ია.}|İşte menekşe.|Menekşe nerede?;Bu benim.;İşte buradayım.|İlk ders cümlesi.
 [test]
-sec|Mektubun yanındaki menekşe ne anlatıyor? (çıkarım)|Ninenin ilk derse duyduğu minneti.|Baharı sevmediğini.;Çiçek sattığını.;Bahçeyi suladığını.|{აი ია} ilk öğrendiği cümleydi.
+sec|Mektubun yanındaki menekşe ne anlatıyor? (çıkarım)|Ninenin ilk derse duyduğu minneti.|Baharı hiç sevmediğini.;Pazarda çiçek sattığını.;Her gün bahçeyi suladığını.|{აი ია} ilk öğrendiği cümleydi.
 sec|{გვიანია, შვილო} sözünde “geç” ne demektir?|Bu yaşta öğrenemem.|Saat geç oldu.;Otobüs kaçtı.;Akşam yemeği geçti.|Mecaz.
 sirala|“Maia ona her akşam bir harf yazdırırdı.”|{მაია მას ყოველ საღამოს ასოს აწერინებდა.}|{მაიამ}|Sürekli geçmişte yapan ek almaz.
 sec|Harfler neden eğri büğrüydü?|Yazmayı yeni öğrenmişti.|Kalem kırıktı.;Karanlıkta yazmıştı.;Şaka yapıyordu.|İlk mektubu!
@@ -169,7 +169,7 @@ sec|{საბავშვო} ne demektir?|çocuklar için|çocukluk;çocuksuz;
 dinle|{ჯერ მარტივი, მერე რთული.}|Önce kolay, sonra zor.|Önce zor, sonra kolay.;Hem kolay hem zor.;Ne kolay ne zor.|{მარტივი} kolay, {რთული} zor.
 [test]
 sec|Gogebaşviliʼnin yöntemindeki yenilik neydi?|İki harfle hemen cümle kurdurmak.|Bütün alfabeyi ezberletmek.;Kitapsız öğretmek.;Yalnız şarkı söyletmek.|{აი ია}
-sec|Bu yöntem çocuğa neden iyi gelir? (çıkarım)|İlk günden başarı duygusu verir.|Daha çok ödev verir.;Resim gerektirmez.;Öğretmene gerek bırakmaz.|“Okuyabiliyorum!”
+sec|Bu yöntem çocuğa neden iyi gelir? (çıkarım)|İlk günden başarı duygusu verir.|Eve daha çok ödev verir.;Ders için resim gerektirmez.;Öğretmene hiç gerek bırakmaz.|“Okuyabiliyorum!”
 sirala|“Kitap basit sözcüklerle başlar.”|{წიგნი მარტივი სიტყვებით იწყება.}|{სიტყვები}|{-ით} ile.
 sec|{თაობა} ne demektir?|kuşak|öykü;eğitim;köy|{ბევრმა თაობამ}
 esle|Eşleştir.|{მარტივი}=kolay;{რთული}=zor;{მოთხრობა}=öykü;{პედაგოგი}=eğitimci||Eğitim tarihi.

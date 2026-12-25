@@ -15,7 +15,7 @@ soz: ანათებს = parlıyor, ışık saçıyor
 [dene]
 sec|“Yağmura karşın” hangisidir?|{წვიმის მიუხედავად}|{წვიმის გამო};{წვიმაში};{წვიმამდე}|{გამო} yüzünden demekti.
 sec|{მაინც} ne demektir?|yine de|çünkü;asla;önce|Beklenenin tersi.
-dinle|{ცივა, თუმცა მზე ანათებს.}|Güneş parlasa da hava soğuk.|Hava sıcak, güneş var.;Güneş yok, hava soğuk.;Soğukta güneş doğdu.|{თუმცა}
+dinle|{ცივა, თუმცა მზე ანათებს.}|Güneş parlasa da hava soğuk.|Hava sıcak, güneş de var.;Güneş yok, hava çok soğuk.;Soğukta güneş yeni doğdu.|{თუმცა}
 [test]
 sec|Boşluğa ne gelir? {მიუხედავად ___, რომ დაღლილი იყო, იმუშავა.}|{იმისა}|{ის};{მას};{იქ}|Kalıp: {მიუხედავად იმისა, რომ}
 sec|Hasta olduğu hâlde geldi. Hangi bağlaç uygun?|{მიუხედავად იმისა, რომ}|{რადგან};{ამიტომ};{თუ}|Nedene meydan okuma.
@@ -65,7 +65,7 @@ orn: დასავლეთში ჰავა ნოტიოა, აღმ�
 [dene]
 sec|Güneş nereden doğar?|{აღმოსავლეთიდან}|{დასავლეთიდან};{ჩრდილოეთიდან};{სამხრეთიდან}|Doğudan.
 sec|{მშრალი} sözcüğünün karşıtı hangisidir?|{ნოტიო}|{ვაკე};{ცივი};{მაღალი}|Kuru ve nemli.
-dinle|{ჩრდილოეთში მაღალი მთებია.}|Kuzeyde yüksek dağlar var.|Güneyde deniz var.;Kuzeyde çöl var.;Doğuda ova var.|{ჩრდილოეთი} kuzey.
+dinle|{ჩრდილოეთში მაღალი მთებია.}|Kuzeyde yüksek dağlar var.|Güneyde derin bir deniz var.;Kuzeyde geniş çöller var.;Doğuda büyük bir ova var.|{ჩრდილოეთი} kuzey.
 [test]
 sec|{სანაპირო} neresidir?|kıyı|çöl;doruk;düzlük|{ნაპირი} kenar, kıyı.
 sec|Çok az yağmur yağan kumlu yer?|{უდაბნო}|{სანაპირო};{ტყე};{ტბა}|Çöl.
@@ -95,11 +95,11 @@ sec|Zuraʼya göre Svanetiʼnin güzel yanı nedir?|{სუფთა ჰაე�
 sec|Hangi bölgede hem deniz hem dağ var?|{აჭარაში}|{კახეთში};{სვანეთში};{თუშეთში}|{ზღვაც არის და მთაც}
 dinle|{ერთი კვირა არ მეყოფა!}|Bir hafta bana yetmez!|Bir hafta çok uzun!;Bir hafta sonra gel!;Bir haftadır buradayım!|{მეყოფა} bana yeter.
 [test]
-sec|Konuşanların ortak yanı nedir? (çıkarım)|Herkes kendi yöresini seviyor.|Hepsi dağcı.;Kimse konuğu istemiyor.;Hepsi Tiflisli.|Her biri kendi bölgesini önerdi.
-sec|Zura soğuk eleştirisini nasıl karşıladı?|Kabul edip bir üstünlük ekledi.|Yalan dedi.;Konuyu değiştirdi.;Kızıp gitti.|{ცივა, თუმცა …}
+sec|Konuşanların ortak yanı nedir? (çıkarım)|Herkes kendi yöresini seviyor.|Hepsi dağ köyünde doğmuş.;Hiçbiri konuk istemiyor.;Hepsi Tiflisʼte yaşıyor.|Her biri kendi bölgesini önerdi.
+sec|Zura soğuk eleştirisini nasıl karşıladı?|Kabul edip bir üstünlük ekledi.|Yalan söylediğini ileri sürdü.;Hemen başka konuya geçti.;Kızıp odadan çıktı gitti.|{ცივა, თუმცა …}
 sirala|“Dağa mı gideyim, denize mi?”|{მთაში წავიდე თუ ზღვაზე?}|{წავედი}|{თუ} seçim sorusunda “mi, yoksa”.
-sec|{აქ ყველა ბრუნდება} ne anlatır?|Burayı gören yeniden gelir.|Yol yuvarlaktır.;Otobüs geri döner.;Kimse gelmez.|Övgü.
-sec|{ჰაერი} ile {ჰავა} arasındaki fark nedir?|soluduğumuz hava – iklim|sıcak – soğuk;gündüz – gece;kar – yağmur|{სუფთა ჰაერი} temiz hava.
+sec|{აქ ყველა ბრუნდება} ne anlatır?|Burayı gören yeniden gelir.|Buradaki yol yuvarlaktır.;Otobüs hep geri döner.;Buraya kimse gelmez.|Övgü.
+sec|{ჰაერი} ile {ჰავა} arasındaki fark nedir?|soluduğumuz hava – iklim|sıcak hava – soğuk hava;gündüz – gece;kar – yağmur|{სუფთა ჰაერი} temiz hava.
 
 @ 5|Okuma|Bir sözcük, bir kervan
 resim: foto/1f9f5
@@ -132,11 +132,11 @@ sec|Tüccar Tiflisʼte neden durdu?|Kar yolu kapattı.|Parası bitti.;Hastaland�
 sec|Eteri konuklardan ne istiyordu?|{ერთ სიტყვას}|{ოქროს};{აბრეშუმს};{პურს}|Bir sözcük.
 dinle|{ბევრი ენა ისმოდა.}|Birçok dil duyuluyordu.|Kimse konuşmuyordu.;Çok ses vardı ama dil yoktu.;Dil öğrenmek zordu.|{ისმოდა} duyuluyordu.
 [test]
-sec|Tüccarın son sözü ne anlatır? (çıkarım)|Bilgi paylaşılınca eksilmez, mal ise tükenir.|İpek çok ucuzdur.;Eteri zengin olmuştur.;Tüccar konuşmayı unutmuştur.|{შენ კი სიტყვები დაგრჩა.}
+sec|Tüccarın son sözü ne anlatır? (çıkarım)|Bilgi paylaşılınca eksilmez, mal ise tükenir.|İpek ve baharat artık çok ucuzdur.;Eteri bu yolculukta zengin olmuştur.;Tüccar konuşmayı unutmuştur.|{შენ კი სიტყვები დაგრჩა.}
 sec|Kapıdaki genç kadın kimdi? (çıkarım)|büyümüş Eteri|tüccarın kızı;yeni bir konuk;bir kraliçe|Tüccarın dilini biliyordu.
 sirala|“Kar yolu kapattı.”|{თოვლმა გზა ჩაკეტა.}|{თოვლი}|Yapan {-მა} alır.
 sec|{აბრეშუმი} ile Türkçe hangi sözcük kardeştir?|ibrişim|bahar;üzüm;şemsiye|Farsçadan iki dile.
-sec|{ქარვასლა} neresidir?|kervanların konakladığı yer|dağ geçidi;ipek tarlası;deniz kıyısı|Kervansaray.
+sec|{ქარვასლა} neresidir?|kervanların konakladığı yer|dağların arasındaki geçit;ipek dokunan yer;deniz kıyısındaki liman|Kervansaray.
 
 @ 6|Kültür|İpek Yolu Kafkasyaʼdan geçerken
 resim: kesif/do-dag
@@ -161,10 +161,10 @@ sec|İpek Yolu nereleri bağlardı?|{ჩინეთს და დასავ�
 sec|Kafkasya yolu ana yola göre nasıldı?|{უფრო რთული}|{უფრო მოკლე და იაფი};{უფრო ვაკე};{უფრო თბილი}|Daha zor.
 dinle|{ვაჭრებმა ახალი გზა იპოვეს.}|Tüccarlar yeni bir yol buldu.|Tüccarlar yolu kaybetti.;Yol yeniden yapıldı.;Tüccarlar yeni mal aldı.|{იპოვეს} buldular.
 [test]
-sec|Zor olduğu hâlde bu yol neden kullanıldı?|O dönemde elverişliydi.|Manzarası güzeldi.;Kısa sürerdi.;Hiç dağ yoktu.|{თუმცა იმ დროს ხელსაყრელი}
-sec|Yoldan maldan başka ne geçti?|sözcükler, şarkılar, öyküler|yalnız atlar;hiçbir şey;yalnız su|Kültür de taşınır.
+sec|Zor olduğu hâlde bu yol neden kullanıldı?|O dönemde elverişliydi.|Yolun manzarası güzeldi.;Yol çok kısa sürüyordu.;Üzerinde hiç dağ yoktu.|{თუმცა იმ დროს ხელსაყრელი}
+sec|Yoldan maldan başka ne geçti?|sözcükler, şarkılar, öyküler|yalnız atlar ve develer;hiçbir şey geçmedi;yalnız su ve tuz|Kültür de taşınır.
 sirala|“Yol Kafkasyaʼdan geçerdi.”|{გზა კავკასიაზე გადიოდა.}|{კავკასია}|{-ზე გადიოდა} üzerinden geçerdi.
-sec|{ბაზარი, ჩაი, ჯიბე} sözcüklerinin ortak yanı nedir?|Türkçede de benzerleri vardır.|Hepsi yemektir.;Hepsi Çincedir.;Hepsi fiildir.|Pazar, çay, cep.
+sec|{ბაზარი, ჩაი, ჯიბე} sözcüklerinin ortak yanı nedir?|Türkçede de benzerleri vardır.|Üçü de yemek adıdır.;Üçü de Çinceden gelmiştir.;Üçü de iş bildiren fiildir.|Pazar, çay, cep.
 esle|Eşleştir.|{საქონელი}=mal;{ვაჭრობა}=ticaret;{მთავარი}=başlıca;{ჩინეთი}=Çin||İpek Yolu.
 
 @@ünite testi

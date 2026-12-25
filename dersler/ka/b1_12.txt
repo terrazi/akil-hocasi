@@ -21,7 +21,7 @@ dinle|{როგორ ბრძანდებით?}|Nasılsınız?|Neredesin
 sec|En saygılı “evet” hangisidir?|{დიახ}|{ჰო};{კი};{აბა}|Üç basamaklı evet.
 sec|Sofradaki konuğa “yiyin” nasıl denir?|{მიირთვით!}|{ჭამე!};{მობრძანდით!};{ინებეთ კალამი!}|Kibar “ye”.
 sirala|“Buyurun gelin, buyurun oturun!”|{მობრძანდით და დაბრძანდით!}|{დაჯექი}|{და} ve.
-sec|{ინებეთ} hangi durumda söylenir?|birine bir şey uzatırken|birini kovarken;uyurken;hesap sorarken|Buyurun, alın.
+sec|{ინებეთ} hangi durumda söylenir?|birine bir şey uzatırken|birini evden kovarken;gece uyurken;lokantada hesap sorarken|Buyurun, alın.
 esle|Eşleştir.|{გინდა}={გნებავთ};{მოდი}={მობრძანდით};{ჭამე}={მიირთვით};{ხარ}={ბრძანდებით}||Günlük ve kibar.
 
 @ 2|Dil Bilgisi|Rica ve şikâyet
@@ -44,7 +44,7 @@ sec|Boşluğa ne gelir? {გთხოვთ, ___.}|{დამეხმარო�
 sec|{სამწუხაროდ} ne demektir?|ne yazık ki|neyse ki;mümkünse;hemen|Üzüntü bildirir.
 dinle|{თუ შეიძლება, კარი დახურეთ.}|Mümkünse kapıyı kapatın.|Kapı kapalıysa gidin.;Kapıyı kim kapattı?;Kapıyı açmayın.|{თუ შეიძლება} mümkünse.
 [test]
-sec|Hangisi en etkili şikâyettir?|{უკვე ერთი კვირაა, ლიფტი არ მუშაობს. გთხოვთ, შეაკეთოთ.}|{თქვენ არაფერს აკეთებთ!};{ლიფტი! ლიფტი! ლიფტი!};{არ ვიცი, რა მინდა.}|Olgu + süre + rica.
+sec|Hangisi en etkili şikâyettir?|{უკვე ერთი კვირაა, ლიფტი არ მუშაობს. გთხოვთ, შეაკეთოთ.}|{თქვენ არასოდეს არაფერს აკეთებთ! ეს სირცხვილია!};{ლიფტი! ლიფტი! ლიფტი!};{არ ვიცი, რა მინდა, მაგრამ ძალიან ვბრაზობ.}|Olgu + süre + rica.
 sec|{უკმაყოფილო} hangi sözcükten gelir?|{კმაყოფილი} (memnun)|{უკვე} (artık);{ყოფილა} (varmış);{კილო} (kilo)|{უ-…-ო} olumsuz.
 sirala|“Lütfen asansörü onarın.”|{გთხოვთ, ლიფტი შეაკეთოთ.}|{შეაკეთა}|{გთხოვთ} + istek biçimi.
 sec|Şikâyette ilk adım nedir?|olguyu söylemek|bağırmak;özür dilemek;şaka yapmak|Ne oldu?
@@ -101,7 +101,7 @@ sec|Eleneʼnin dilekçesinde ne eksikti?|tarih ve imza|ad ve adres;mühür;resim
 sec|Belge ne zaman hazır olacak?|{ხვალ}|{დღეს};{გუშინ};{ახლავე}|Yarın.
 dinle|{რით შემიძლია დაგეხმაროთ?}|Size nasıl yardımcı olabilirim?|Bana yardım eder misiniz?;Kime yardım ettiniz?;Yardım istemiyorum.|Görevlinin sorusu.
 [test]
-sec|{მაქვს, ოღონდ სახლში} yanıtı neden gülümsetir?|Evdeki kalem şimdi işe yaramaz.|Evi çok uzaktır.;Kalemi yeni almıştır.;Görevli kalem satar.|Var ama yok!
+sec|{მაქვს, ოღონდ სახლში} yanıtı neden gülümsetir?|Evdeki kalem şimdi işe yaramaz.|Evi buraya çok uzaktadır.;Kalemini daha yeni almıştır.;Görevli de kalem satıyordur.|Var ama yok!
 sec|Görevli nasıl biri? (çıkarım)|yardımsever|öfkeli;aceleci;unutkan|Kendi kalemini verdi.
 sirala|“Belge yarın hazır olacak.”|{ცნობა ხვალ მზად იქნება.}|{იყო}|{იქნება} olacak.
 sec|Elene neden {დიახ} dedi?|Resmî bir yerde olduğu için.|Şaka yaptığı için.;Bilmediği için.;Arkadaşıyla konuştuğu için.|Saygılı evet.
@@ -137,7 +137,7 @@ sec|Bank ne zamandır kırıktı?|{ერთი წელი}|{ერთი კ�
 dinle|{ზღაპრები მოკლე გახდა.}|Masallar kısaldı.|Masallar bitti.;Masallar güzeldi.;Masallar uzadı.|{მოკლე} kısa.
 [test]
 sec|Masallar neden kısaldı? (çıkarım)|Dede ayakta yoruluyordu.|Dede masalları unuttu.;Saba masal sevmiyordu.;Park kapandı.|{ის ფეხზე დგას}
-sec|Banktaki yazı neyi gösterir?|Başkan mektubu gerçekten anlamış.|Bank çok uzundur.;Kitap satılmaktadır.;Oturmak yasaktır.|{გრძელი ზღაპრებისთვის}
+sec|Banktaki yazı neyi gösterir?|Başkan mektubu gerçekten anlamış.|Bank çok uzun yapılmış.;Bankta kitap satılıyormuş.;Banka oturmak yasakmış.|{გრძელი ზღაპრებისთვის}
 sirala|“Başkan mektubu iki kez okudu.”|{მერმა წერილი ორჯერ წაიკითხა.}|{წერილს}|Geçmişte nesne eksiz.
 sec|{პატივცემულო ბატონო მერო!} mektubun neresidir?|seslenme|imza;sonuç;tarih|{-ო} seslenme eki.
 sec|{პარკის სახელით} ne demektir?|park adına|parkın yanında;parkın adı;park için para|{სახელი} ad.
@@ -177,7 +177,7 @@ esle|Eşleştir.|{უფასოა}=ücretsizdir;{იკრძალება}
 @@ünite testi
 sec|{მობრძანდით} hangi sözün kibarıdır?|{მოდი}|{დაჯექი};{ჭამე};{წადი}|Buyurun, gelin.
 sec|Resmî mektubun sonuna ne yazılır?|{პატივისცემით}|{ჰო};{გაუმარჯოს};{იყო და არა იყო რა}|Saygılarımla.
-dinle|{ცნობა მჭირდება.}|Bir belgeye ihtiyacım var.|Belgeyi kaybettim.;Belge hazır.;Belge istemiyorum.|{მჭირდება} ihtiyacım var.
+dinle|{ცნობა მჭირდება.}|Bir belgeye ihtiyacım var.|Belgemi yolda kaybettim.;Belgeniz yarın hazır.;Belge istemiyorum.|{მჭირდება} ihtiyacım var.
 sirala|“Bir haftadır asansör çalışmıyor.”|{უკვე ერთი კვირაა ლიფტი არ მუშაობს.}|{იმუშავა}|{უკვე ერთი კვირაა}
 sec|{ასლი} nedir?|kopya|imza;asansör;tarih|Belgenin aynısı.
 sec|Boşluğa ne gelir? {გთხოვთ, საბუთი ___.}|{გამომიგზავნოთ}|{გამომიგზავნა};{გამოგზავნილია};{ვგზავნი}|{გთხოვთ} + istek biçimi.

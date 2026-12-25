@@ -12,7 +12,7 @@ anlat: Edattan sonra her zaman {-ing}: {I'm good at drawing. Thanks for coming. 
 [dene]
 sec|Boşluğa ne gelir? {I've finished ___ my room.}|{painting}|{to paint};{paint};{painted}|{Finish} + {-ing}
 sec|Boşluğa ne gelir? {They promised ___ on time.}|{to come}|{coming};{come};{came}|{Promise} + {to}
-dinle|{Do you mind waiting?}|Beklemenin sakıncası var mı?|Neden bekliyorsun?;Beni bekledin mi?;Bekleyen kim?|{Mind} + {-ing}
+dinle|{Do you mind waiting?}|Beklemenin sakıncası var mı?|Neden burada bekliyorsun?;Dün beni bekledin mi?;Kapıda bekleyen kim?|{Mind} + {-ing}
 [test]
 sec|Boşluğa ne gelir? {She left without ___ goodbye.}|{saying}|{to say};{say};{said}|Edattan sonra {-ing}.
 sec|Hangisi yanlıştır?|{I want going home.}|{I want to go home.};{I enjoy going home.};{I hope to go home.}|{Want} + {to}
@@ -93,8 +93,8 @@ sec|Uykuyaʼda ne yasak?|{alarm clocks}|{pillows};{cats};{islands}|Çalar saatle
 sec|Ülkenin kralı kim?|{Sam's cat}|{Sam};{the teacher};{nobody}|Kedisi!
 dinle|{Alarm clocks are banned.}|Çalar saatler yasak.|Çalar saat bozuldu.;Saat kaçta kalkarız?;Alarmı kapat.|{Ban} yasaklamak.
 [test]
-sec|Son yanıttaki şaka nedir?|İşi düşünmeyi bile erteliyorlar.|Çok çalışkanlar.;Yarın tatil.;Söz vermeyi bilmiyorlar.|{Tomorrow.}
-sec|Samʼin ülkesi gerçek dünyadan neye takılıyor? (çıkarım)|erken kalkma zorunluluğuna|deniz kirliliğine;pahalı biletlere;kötü havaya|{sleep until eleven}
+sec|Son yanıttaki şaka nedir?|İşi düşünmeyi bile erteliyorlar.|Herkesten çok çalışıyorlar.;Yarının tatil olduğunu biliyorlar.;Hiç söz vermiyorlar.|{Tomorrow.}
+sec|Samʼin ülkesi gerçek dünyadan neye takılıyor? (çıkarım)|erken kalkma zorunluluğuna|denizlerin çok kirli olmasına;uçak biletlerinin pahalılığına;havanın hep kötü olmasına|{sleep until eleven}
 sirala|“Telefonlar okulda yasak.”|{Phones are banned at school.}|{ban}|Edilgen: {are banned}.
 sec|{capital} burada ne demektir?|başkent|sermaye;büyük harf;kaptan|Ülkenin merkezi.
 sec|{citizen} kimdir?|yurttaş|kentli turist;kral;denizci|Bir ülkenin insanı.
@@ -126,14 +126,14 @@ anlat: Yumurta savaşı gülünç görünür, ama yazar sorar: Gerçek savaşlar
 anlat: Şimdi sen yaz: Bir yergi paragrafı yaz: Çok önemsiz bir konuyu (çay önce mi dökülür süt mü?) dünyanın en ciddi sorunuymuş gibi anlat.
 [dene]
 sec|Lilliput halkı ne kadar boydaydı?|{less than six inches}|{six feet};{as tall as a tower};{one metre}|15 cmʼden kısa.
-sec|Savaşın nedeni neydi?|yumurtanın hangi ucundan kırılacağı|toprak;altın;bir gemi|{Eggs}
+sec|Savaşın nedeni neydi?|yumurtanın hangi ucundan kırılacağı|verimli toprakların kime kalacağı;kayıp altınların kimde olduğu;batan bir gemi|{Eggs}
 dinle|{He refused to help.}|Yardım etmeyi reddetti.|Yardım etmeye karar verdi.;Yardım istedi.;Yardım etmeyi unuttu.|{Refuse} reddetmek.
 [test]
-sec|Gulliver neden artık kahraman sayılmadı?|İmparatorun buyruğunu reddetti.|Çok yedi.;Donanmayı kaybetti.;Yumurtayı yanlış kırdı.|{he refused}
-sec|Yazar yumurta savaşıyla neyi eleştiriyor? (çıkarım)|insanların önemsiz nedenlerle savaşmasını|yumurta yemeyi;küçük ülkeleri;kötü aşçıları|Yergi: gülünçle gerçeği göstermek.
+sec|Gulliver neden artık kahraman sayılmadı?|İmparatorun buyruğunu reddetti.|Bütün yiyecekleri tüketti.;Donanmayı denizde kaybetti.;Yumurtayı yanlış uçtan kırdı.|{he refused}
+sec|Yazar yumurta savaşıyla neyi eleştiriyor? (çıkarım)|insanların önemsiz nedenlerle savaşmasını|insanların çok yumurta yemesini;küçük ülkelerin yoksul olmasını;saraydaki kötü aşçıları|Yergi: gülünçle gerçeği göstermek.
 sirala|“Kimseyi incitmeyeceğine söz verdi.”|{He promised not to hurt anybody.}|{hurting}|{Promise not to} + fiil
-sec|Gulliverʼin sonra minicik duruma düşmesi ne düşündürür?|Büyüklük baktığın yere göre değişir.|Uzun olmak iyidir.;Yolculuk tehlikelidir.;Kuleler yüksektir.|Göreli boyut.
-sec|{he ate as much as an army} hangi söz sanatıdır?|abartma ve benzetme|kafiye;soru;kişileştirme|Bir ordu kadar.
+sec|Gulliverʼin sonra minicik duruma düşmesi ne düşündürür?|Büyüklük baktığın yere göre değişir.|Uzun boylu olmak her yerde iyidir.;Deniz yolculuğu tehlikelidir.;Kuleler hep yüksek yapılır.|Göreli boyut.
+sec|{he ate as much as an army} hangi söz sanatıdır?|abartma ve benzetme|kafiye ve ölçü;soru sorma sanatı;ses yinelemesi|Bir ordu kadar.
 
 @ 6|Edebiyat|{Jonathan Swift} ve yergi
 resim: foto/1f4d6
@@ -153,12 +153,12 @@ anlat: İroni örneği: Sağanak yağmurda {What lovely weather!} demek. Sözün
 kultur: Türkçede de güçlü bir yergi geleneği vardır: Nasrettin Hoca fıkraları, Karagöz oyunları, taşlamalar. Swift Dublinʼde doğdu ve uzun yıllar orada görev yaptı. {Lilliputian} sözcüğü bugün İngilizcede “minicik” anlamında kullanılır.
 anlat: Şimdi sen yaz: {How to be always late} (Her zaman geç kalmanın yolları) başlıklı ironik bir yönerge yaz. Beş ciddi “öğüt” ver, hepsi tersini anlatsın!
 [dene]
-sec|{satire} nedir?|gülünç duruma düşürerek eleştirmek|aşk şiiri;tarih kitabı;uzun yolculuk|Yergi.
+sec|{satire} nedir?|gülünç duruma düşürerek eleştirmek|duyguları anlatan aşk şiiri yazmak;geçmişi belgeyle aktarmak;uzun bir yolculuğu anlatmak|Yergi.
 sec|Yağmurda {What lovely weather!} demek nedir?|ironi|kafiye;yalan;soru|Söylenenin tersi kastedilir.
 dinle|{It was sold out within a week.}|Bir haftada tükendi.|Bir hafta sonra çıktı.;Haftada bir satılıyor.;Bir hafta okundu.|{Sold out}
 [test]
-sec|Swift kitaba neden adını koymadı?|Güçlü kişilerle alay ediyordu.|Adını sevmiyordu.;Kitabı başkası yazmıştı.;Yer kalmamıştı.|{laughing at powerful people}
-sec|{a serious book in funny clothes} sözü ne anlatır?|Gülünç görünür ama ciddi düşünceler taşır.|Kapağı renklidir.;Terziler okur.;Hiç komik değildir.|Benzetme.
+sec|Swift kitaba neden adını koymadı?|Güçlü kişilerle alay ediyordu.|Kendi adını sevmiyordu.;Kitabı bir dostu yazmıştı.;Kapakta yer kalmamıştı.|{laughing at powerful people}
+sec|{a serious book in funny clothes} sözü ne anlatır?|Gülünç görünür ama ciddi düşünceler taşır.|Kapağı renkli, içi resimlidir.;Terziler için yazılmış bir kitaptır.;Baştan sona hiç komik değildir.|Benzetme.
 sirala|“Güçlü kişilere gülüyordu.”|{He was laughing at powerful people.}|{to}|{Laugh at} -e gülmek.
 sec|Hangisi Türk yergi geleneğindendir?|Nasrettin Hoca fıkraları|Dede Korkut destanları;ninniler;ağıtlar|Gülerek düşündürür.
 sec|{Lilliputian} bugün ne demektir?|minicik|dev gibi;kibar;ada halkı|Romandan dile geçti.

@@ -38,12 +38,12 @@ anlat: Şimdi sen tasarla: Bir kişi + bir istek + bir engel + bir ipucu + bir d
 [dene]
 sec|Öykünün en gergin anına ne denir?|{climax}|{setting};{hint};{detail}|Doruk.
 sec|{setting} nedir?|yer ve zaman|kahraman;son;başlık|Nerede, ne zaman?
-dinle|{Nobody expected that twist.}|O dönüşü kimse beklemiyordu.|Kimse dans etmedi.;Herkes sonu biliyordu.;Kimse geri dönmedi.|{Twist}
+dinle|{Nobody expected that twist.}|O dönüşü kimse beklemiyordu.|Partide kimse dans etmedi.;O sonu herkes biliyordu.;Oradan kimse geri dönmedi.|{Twist}
 [test]
 sec|İyi bir {twist} için baştan ne bırakılır?|{a hint}|{a mistake};{a map};{an empty page}|Küçük ipucu.
 sec|Basamakların doğru sırası hangisidir?|başlangıç – sorun – doruk – son|son – sorun – başlangıç – doruk;doruk – son – sorun – başlangıç;sorun – son – doruk – başlangıç|Dağ gibi.
 sirala|“Her ayrıntının bir görevi olmalı.”|{Every detail should have a job.}|{has}|{should} + yalın fiil
-sec|Kısa öyküde neden az kişi bulunur?|Yer dardır, odak dağılmasın diye.|Adlar pahalıdır.;Yasa böyledir.;Okur saymayı sevmez.|Her ayrıntı işe yarar.
+sec|Kısa öyküde neden az kişi bulunur?|Yer dardır, odak dağılmasın diye.|Ad bulmak yazar için pahalıdır.;Yasa en çok üç kişiye izin verir.;Okur saymayı sevmez.|Her ayrıntı işe yarar.
 esle|Eşleştir.|{plot}=olay örgüsü;{twist}=beklenmedik dönüş;{detail}=ayrıntı;{hint}=ipucu||Öykü atölyesi.
 
 @ 3|Sözcük|Armağan, para, sevgi
@@ -65,7 +65,7 @@ orn: I can't afford a new bike, so I'm saving up. = Yeni bisiklete param yetmiyo
 [dene]
 sec|Boşluğa ne gelir? {She ___ money by washing cars.}|{earns}|{wins};{affords};{wraps}|Çalışarak kazanmak.
 sec|{I can't afford it.} ne demektir?|Param yetmiyor.|Hoşuma gitmiyor.;Taşıyamıyorum.;Bulamıyorum.|{Afford}
-dinle|{I'm saving up for a guitar.}|Gitar için para biriktiriyorum.|Gitarımı sattım.;Gitarı kurtardım.;Gitar çalıyorum.|{Save up for}
+dinle|{I'm saving up for a guitar.}|Gitar için para biriktiriyorum.|Gitarımı satıp para kazandım.;Gitarı yangından kurtardım.;Her akşam gitar çalıyorum.|{Save up for}
 [test]
 sec|Armağanı kâğıda sarmak nedir?|{wrap}|{earn};{comb};{chain}|Paketlemek.
 sec|{It's the thought that counts.} ne zaman söylenir?|küçük bir armağan için|sınavda;para sayarken;yarış kazanınca|Önemli olan düşünmek.
@@ -95,11 +95,11 @@ sec|Oğlan kitabı almak için ne sattı?|{his skateboard}|{his bike};{his phone
 sec|Kitap ne üzerineydi?|{skateboarding tricks}|{cooking};{space};{horses}|İpucu!
 dinle|{Go on.}|Devam et, anlat.|Git buradan.;Üstüne koy.;Dur artık.|{Go on} sürdürmek.
 [test]
-sec|Kız neden ağladı?|Birlikte kaymak istiyordu ama kaykay satılmıştı.|Kitabı sevmedi.;Kitap ondaydı.;Kaykaydan düştü.|{so that she could skate with him}
-sec|Jackʼin önerdiği son neden daha iyi? (çıkarım)|Üzüntüden ortak bir umuda geçiyor.|Daha kısa.;Kimse konuşmuyor.;Kitabı geri veriyor.|{save up together}
+sec|Kız neden ağladı?|Birlikte kaymak istiyordu ama kaykay satılmıştı.|Armağan edilen kitabı hiç beğenmemişti.;Aynı kitap onda zaten vardı.;Kaykaydan düşüp dizini incitmişti.|{so that she could skate with him}
+sec|Jackʼin önerdiği son neden daha iyi? (çıkarım)|Üzüntüden ortak bir umuda geçiyor.|Öncekinden çok daha kısa.;Sonunda hiç kimse konuşmuyor.;Kız kitabı geri veriyor.|{save up together}
 sirala|“Bu, benimkinden çok daha iyi bir son.”|{This is a much better ending than mine.}|{more}|{much better than}
 sec|{swap} ne demektir?|takas etmek|satmak;süpürmek;yüzmek|Değiş tokuş.
-sec|{What a coincidence!} ne zaman söylenir?|beklenmedik bir rastlantıda|vedalaşırken;yemekten önce;özür dilerken|Ne rastlantı!
+sec|{What a coincidence!} ne zaman söylenir?|beklenmedik bir rastlantıda|arkadaşınla vedalaşırken;yemeğe başlamadan önce;özür dilerken|Ne rastlantı!
 
 @ 5|Okuma|{The Gift of the Magi}
 resim: foto/1f381
@@ -125,10 +125,10 @@ sec|Dellaʼnın hazinesi neydi?|{her hair}|{her coat};{her watch};{her chain}|Uz
 sec|Jim tarakları almak için ne sattı?|{his watch}|{his coat};{his hair};{the chain}|Altın saatini.
 dinle|{She had her hair cut.}|Saçını kestirdi.|Saçı uzundu.;Saçını taradı.;Saçını kendi kesti.|{have} + nesne + 3. biçim
 [test]
-sec|Öykünün ironisi nedir?|Her biri ötekinin armağanını işe yarar kılan şeyi sattı.|İkisi de armağan almayı unuttu.;İkisi aynı armağanı aldı.;Armağanlar çalındı.|Zincir saatsiz, tarak saçsız.
-sec|Yazar onlara neden “en bilge” diyor? (çıkarım)|En değerli şeylerini sevgi için verdiler.|Parayı iyi yönettiler.;Pazarlık yaptılar.;Ne alacaklarını biliyorlardı.|Değer, yarardan büyüktür.
+sec|Öykünün ironisi nedir?|Her biri ötekinin armağanını işe yarar kılan şeyi sattı.|İkisi de o yıl armağan almayı tümüyle unuttu.;İkisi dükkândan birbirinin aynısı olan armağanı aldı.;Aldıkları armağanlar eve gelmeden çalındı.|Zincir saatsiz, tarak saçsız.
+sec|Yazar onlara neden “en bilge” diyor? (çıkarım)|En değerli şeylerini sevgi için verdiler.|Paralarını çok iyi yönettiler.;Dükkânda sıkı pazarlık yaptılar.;Ne alacaklarını önceden biliyorlardı.|Değer, yarardan büyüktür.
 sirala|“Açınca anlarsın.”|{You will understand when you open it.}|{will open}|{When} ardından geniş zaman.
-sec|Jimʼin “tuhaf” bakışı neyin ipucuydu?|tarakların artık işe yaramayacağının|kızgın olduğunun;hasta olduğunun;Dellaʼyı tanımadığının|Paketin içindekini biliyordu.
+sec|Jimʼin “tuhaf” bakışı neyin ipucuydu?|tarakların artık işe yaramayacağının|Dellaʼya çok kızgın olduğunun;o akşam hasta olduğunun;Dellaʼyı tanıyamadığının|Paketin içindekini biliyordu.
 sec|{like a brown river} hangi söz sanatıdır?|benzetme|ironi;kafiye;soru|{like} gibi.
 
 @ 6|Edebiyat|{O. Henry} ve beklenmedik son
@@ -155,7 +155,7 @@ dinle|{The last leaf never fell.}|Son yaprak hiç düşmedi.|Son yaprak dün dü
 sec|Della ile Jimʼin öyküsündeki son hangi türdendir?|{irony}|{a dream};{a mistake of the writer};{a mystery with a thief}|Yaptığı istediğinin tersini doğurur.
 sec|“Son Yaprak”taki ipucuna göre yaprak neden düşmemiş olabilir? (çıkarım)|Yaşlı ressam onu çizmiştir.|Rüzgâr hiç esmemiştir.;Kız yaprağı yapıştırmıştır.;Mevsim yazdır.|“Bir gün başyapıtımı çizeceğim.”
 sirala|“Sıradan insanlar üzerine yazdı.”|{He wrote about ordinary people.}|{with}|{Write about}
-sec|Bir sürpriz sonun hile olmadığını nasıl anlarsın?|İkinci okuyuşta da güzeldir.|Çok kısadır.;Kimse anlamaz.;Başlığı uzundur.|İpuçları baştan oradadır.
+sec|Bir sürpriz sonun hile olmadığını nasıl anlarsın?|İkinci okuyuşta da güzeldir.|Son cümle çok kısadır.;Sonu kimse anlamaz.;Başlığı çok uzundur.|İpuçları baştan oradadır.
 sec|{coincidence} ne demektir?|rastlantı|sonuç;para;güven|Beklenmedik denk geliş.
 
 @@ünite testi
@@ -166,6 +166,6 @@ sirala|“Gitar için para biriktiriyorum.”|{I am saving up for a guitar.}|{to
 sec|{twist} öyküde nedir?|beklenmedik dönüş|ilk cümle;yer;kahramanın adı|Sürpriz.
 sec|Boşluğa ne gelir? {She ___ first prize.}|{won}|{earned};{saved};{spent}|Yarışarak kazanmak.
 sec|Della Jimʼe ne aldı?|{a watch chain}|{combs};{a coat};{a wig}|Saat zinciri.
-dinle|{Were you disappointed?}|Düş kırıklığına uğradın mı?|Randevun var mıydı?;Kayboldun mu?;Görevlendirildin mi?|{Disappointed}
+dinle|{Were you disappointed?}|Düş kırıklığına uğradın mı?|Doktorda randevun var mıydı?;Yolda kayboldun mu?;Yeni işe atandın mı?|{Disappointed}
 esle|Eşleştir.|{leaf}=yaprak;{wise}=bilge;{wrap}=paketlemek;{plot}=olay örgüsü||Ünitenin sözcükleri.
 yaz|“Tarak” sözcüğünü İngilizce yaz.|{comb}||{c o m b}: sondaki {b} okunmaz!

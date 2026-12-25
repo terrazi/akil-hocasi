@@ -13,7 +13,7 @@ anlat: Konuşurken virgülü ses verir: Ek bilgiden önce ve sonra kısaca durur
 [dene]
 sec|Hangisinde ek bilgi var?|{Paris, which I love, is expensive.}|{The city that I love is expensive.};{I love cities that are old.};{The book I bought is new.}|Virgüllerin arasını çıkarabilirsin.
 sec|Boşluğa ne gelir? {My mum, ___ is a pilot, travels a lot.}|{who}|{that};{which};{whose}|Virgülden sonra {that} olmaz.
-dinle|{a girl whose dog can dance}|köpeği dans edebilen bir kız|dans edebilen bir kız;köpekle dans eden kız;kızın dansı|{Whose} sahiplik bildirir.
+dinle|{a girl whose dog can dance}|köpeği dans edebilen bir kız|dans etmeyi seven bir kız;köpeğiyle dans eden bir kız;kızın köpeği|{Whose} sahiplik bildirir.
 [test]
 sec|{My sister, who is ten, plays chess.} Kaç kız kardeşim var?|bir|iki;en az üç;bilinmez, birden çok|Virgül: tek kız kardeş, ek bilgi.
 sec|Hangisi yanlıştır?|{The Sun, that is a star, is hot.}|{The Sun, which is a star, is hot.};{The star that I saw was red.};{The star I saw was red.}|Virgüllü cümlede {that} olmaz.
@@ -42,7 +42,7 @@ sec|{knife} sözcüğünde hangi harf okunmaz?|{k}|{n};{f};{i}|{kn-} başta k su
 sec|{lamb} sözcüğünde hangi harf okunmaz?|{b}|{l};{m};{a}|{-mb} sonda b susar.
 dinle|{castle}|şato|kasa;ada;sığır|T okunmaz: “kaasıl”.
 [test]
-sec|{island} sözcüğündeki s neden var?|Bilginler yanlış köken düşündü.|Eskiden okunuyordu.;Çoğul yapıyor.;Vurguyu gösteriyor.|Latince “insula” sanıldı.
+sec|{island} sözcüğündeki s neden var?|Bilginler yanlış köken düşündü.|Bugün de açıkça okunuyor.;Sözcüğü çoğul yapıyor.;Vurgunun yerini gösteriyor.|Latince “insula” sanıldı.
 sec|Hangisinde {w} okunmaz?|{write}|{water};{win};{away}|{wr-}
 sec|{know} hangi sözcükle aynı okunur?|{no}|{now};{new};{knew}|K susar: /nəʊ/
 dinle|{knee}|diz|yeni;gece;tarak|K okunmaz.
@@ -103,7 +103,7 @@ sec|Arakne neyde ustaydı?|{weaving}|{singing};{running};{cooking}|{a brilliant 
 sec|Athena Arakneʼyi neye dönüştürdü?|{a spider}|{a fly};{a tree};{a star}|{turned Arachne into a spider}
 dinle|{No way!}|Yok artık!|Yol yok!;Hayır, teşekkürler!;Bu taraftan!|Şaşkınlık bildirir.
 [test]
-sec|{Go on!} ne işe yarar?|anlatana devam etmesini söyler|gitmesini söyler;susmasını söyler;yarışı başlatır|İyi dinleyici sözü.
+sec|{Go on!} ne işe yarar?|anlatana devam etmesini söyler|anlatanın gitmesini söyler;herkesin susmasını söyler;yarışı başlatır|İyi dinleyici sözü.
 sec|Arakneʼnin asıl hatası neydi? (çıkarım)|kendini beğenmişlik|kötü dokumak;geç kalmak;örümcekten korkmak|Tanrıçadan üstün olduğunu söyledi.
 sirala|“Onu örümceğe dönüştürdü.”|{She turned her into a spider.}|{in}|{Turn … into …}
 sec|{weave} fiilinin geçmişi hangisidir?|{wove}|{weaving};{woven};{weft}|{Weave – wove – woven}
@@ -134,14 +134,14 @@ kultur: İkarya adası Ege Deniziʼnde, Sisam adasının batısındadır. Türki
 anlat: Şimdi sen yaz: İkarosʼun yerinde ol. Uçarken neler hissettin, neden daha yükseğe çıktın? Beş cümleyle yaz. Bir virgüllü {which} cümlesi kullan.
 [dene]
 sec|Kanatlar neyle birleştirildi?|{wax}|{rope};{metal};{water}|{joined them with wax}
-sec|Daidalos neden gökten kaçmayı seçti?|Kral yalnız karayı ve denizi yönetiyordu.|Gemisi yoktu ama yüzebiliyordu.;Kuşları seviyordu.;Oğlu uçmak istedi.|{he doesn't control the sky}
+sec|Daidalos neden gökten kaçmayı seçti?|Kral yalnız karayı ve denizi yönetiyordu.|Gemisi yoktu ama çok iyi yüzebiliyordu.;Kuşları insanlardan çok seviyordu.;Oğlu uçmayı ondan istemişti.|{he doesn't control the sky}
 dinle|{Don't fly too high!}|Çok yüksek uçma!|Çok hızlı uçma!;Çok alçak uçma!;Uçmaktan korkma!|{High} yüksek.
 [test]
-sec|Kral Daidalosʼu neden adada tuttu?|Labirentin sırrı duyulmasın diye.|Yeni gemi yapsın diye.;Onu çok sevdiği için.;Borcu olduğu için.|{didn't want anybody to learn its secret}
+sec|Kral Daidalosʼu neden adada tuttu?|Labirentin sırrı duyulmasın diye.|Yeni bir gemi yapsın diye.;Onu oğlu gibi sevdiği için.;Krala borcu olduğu için.|{didn't want anybody to learn its secret}
 sec|Babanın öğüdü tek cümleyle nedir? (çıkarım)|Ortayı bul, aşırıya kaçma.|Her zaman en yükseğe çık.;Asla deneme.;Kimseye güvenme.|Ne çok alçak ne çok yüksek.
 sirala|“Balmumu eridi ve tüyler düştü.”|{The wax melted and the feathers fell.}|{fall}|{Fall – fell}
 sec|{so excited that he forgot} ne demektir?|öyle heyecanlıydı ki unuttu|heyecanlıydı ama unutmadı;unutmak için heyecanlandı;heyecanlanmadan önce unuttu|{So … that …}
-sec|{She flew too close to the sun.} deyimi ne anlatır?|gözü fazla yükseklerdeydi|çok bronzlaştı;pilot oldu;erken kalktı|İkarosʼtan kalan deyim.
+sec|{She flew too close to the sun.} deyimi ne anlatır?|gözü fazla yükseklerdeydi|güneşte çok bronzlaştı;pilot olmayı başardı;sabah erken kalktı|İkarosʼtan kalan deyim.
 
 @ 6|Kültür|Günlerin adları nereden gelir?
 resim: foto/1f4c5
@@ -169,17 +169,17 @@ dinle|{It's named after a god.}|Bir tanrının adını taşır.|Bir tanrıdan so
 sec|{Wednesday} sözcüğündeki d nereden kalma?|{Woden}|{wet};{Wales};{wedding}|{Woden's day}
 sec|Saksonlar kaç günün adını değiştirdi?|dört|iki;beş;yedi|Salı, çarşamba, perşembe, cuma.
 sirala|“Salı bir savaş tanrısının adını taşır.”|{Tuesday is named after a god of war.}|{from}|{Named after}
-sec|Bu metinden ne çıkarabiliriz?|Diller birbirinden alır ama kendine uyarlar.|Romalılar İngilizce konuşurdu.;Gün adları rastgele seçildi.;Saksonların tanrısı yoktu.|Kalıp Romaʼdan, adlar Saksonlardan.
+sec|Bu metinden ne çıkarabiliriz?|Diller birbirinden alır ama kendine uyarlar.|İngilizceyi ilk kez Romalılar konuştu.;Gün adları rastgele seçilmiş sözcüklerdir.;Saksonların hiç tanrısı yoktu.|Kalıp Romaʼdan, adlar Saksonlardan.
 esle|Eşleştir.|{Monday}=Ay;{Sunday}=Güneş;{Friday}=Frigg;{Thursday}=Thor||Günlerin sahipleri.
 
 @@ünite testi
 sec|Boşluğa ne gelir? {London, ___ is a very old city, has nine million people.}|{which}|{that};{who};{where it}|Virgül: {that} olmaz.
 sec|Boşluğa ne gelir? {That's the boy ___ bike was stolen.}|{whose}|{who};{which};{who his}|Çocuğun bisikleti.
-dinle|{My uncle, who is a pilot, lives in Oslo.}|Pilot olan amcam Osloʼda yaşıyor.|Amcam pilotla yaşıyor.;Oslolu pilot amcam değil.;Amcam Osloʼya uçtu.|Ek bilgi.
+dinle|{My uncle, who is a pilot, lives in Oslo.}|Pilot olan amcam Osloʼda yaşıyor.|Amcam Osloʼda bir pilotla yaşıyor.;Oslolu pilot benim amcam değil.;Amcam dün Osloʼya uçtu.|Ek bilgi.
 sirala|“Öyle yorgundu ki uyuyakaldı.”|{She was so tired that she fell asleep.}|{very}|{So … that …}
 sec|{thumb} sözcüğünde hangi harf okunmaz?|{b}|{t};{m};{u}|{-mb}
 sec|{thunder} nedir?|gök gürültüsü|şimşek;gezegen;yağmur|Ses olan.
-sec|İkarosʼun kanatları neden bozuldu?|Güneş balmumunu eritti.|Kuşlar saldırdı.;Yağmur yağdı.;Kral ok attı.|{The wax melted}
+sec|İkarosʼun kanatları neden bozuldu?|Güneş balmumunu eritti.|Kuşlar ona saldırdı.;Yağmur tüyleri ıslattı.;Kral ona ok attı.|{The wax melted}
 dinle|{She warned her son.}|Oğlunu uyardı.|Oğlunu cezalandırdı.;Oğlunu ısıttı.;Oğlunu aradı.|{Warn} uyarmak.
 esle|Eşleştir.|{inventor}=mucit;{maze}=labirent;{wing}=kanat;{hammer}=çekiç||Ünitenin sözcükleri.
 yaz|“Ada” sözcüğünü İngilizce yaz.|{island}||{i s l a n d} (s okunmaz)

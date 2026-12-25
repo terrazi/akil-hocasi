@@ -96,7 +96,7 @@ sec|{გამარჯობა} sözcüğünün içinde ne saklıdır?|zafer|g
 dinle|{გმადლობთ ყურადღებისთვის.}|İlginiz için teşekkür ederim.|Dikkat edin!;Geldiğiniz için teşekkürler.;Lütfen susun.|{ყურადღება} ilgi.
 [test]
 sec|{დაბოლოს} sunumun neresinde söylenir?|sonunda|başında;ortasında;hiçbir yerinde|{ბოლო} son.
-sec|Öğretmen neden şaşırdı? (çıkarım)|Her gün söylediği söze hiç dikkat etmemişti.|Sözcüğü bilmiyordu.;Sunum çok uzundu.;Salome Türkçe konuştu.|{არასოდეს მიფიქრია ამაზე}
+sec|Öğretmen neden şaşırdı? (çıkarım)|Her gün söylediği söze hiç dikkat etmemişti.|Tahtadaki sözcüğün anlamını bilmiyordu.;Öğrencinin sunumu çok uzun sürmüştü.;Salome sunumda Türkçe konuşmuştu.|{არასოდეს მიფიქრია ამაზე}
 sirala|“Bugün size bir kitap üzerine konuşmak istiyorum.”|{დღეს მინდა გესაუბროთ ერთ წიგნზე.}|{წიგნს}|{-ზე} üzerine.
 sec|{მითქვამს} hangi dizidendir?|üçüncü|birinci;ikinci;hiçbiri|Söylemişliğim var.
 sec|{გაგიმარჯოს!} neye yanıttır?|{გამარჯობა!}|{ნახვამდის!};{მადლობა!};{ბოდიში!}|Zafer sana da!
@@ -127,11 +127,11 @@ sec|Tilki kuyuda ne gördüğünü sandı?|{ყველი}|{მთვარე
 sec|Türkçe masal çevirisinde hangi zaman kullanılır?|“-mış”|“-yor”;“-ecek”;“-se”|Masal sesi.
 dinle|{მელამ მგელი მოატყუა.}|Tilki kurdu kandırdı.|Kurt tilkiyi kandırdı.;Tilki kurttan kaçtı.;Kurt tilkiyi gördü.|{მოატყუა} kandırdı.
 [test]
-sec|Tilki kuyudan nasıl çıktı?|Kurdun inen kovası onunkini yukarı çekti.|Merdivenle çıktı.;Kurt onu bilerek çekti.;Su yükseldi.|İki kova.
-sec|{იყო და არა იყო რა} neden sözcük sözcük çevrilmez?|Türkçede yerleşik bir karşılığı var.|Anlamı yok.;Çok uzun.;Yanlış yazılmış.|Bir varmış bir yokmuş.
+sec|Tilki kuyudan nasıl çıktı?|Kurdun inen kovası onunkini yukarı çekti.|Duvara dayalı merdivenle yukarı çıktı.;Kurt onu acıyıp bilerek çekti.;Kuyunun suyu yükselip onu çıkardı.|İki kova.
+sec|{იყო და არა იყო რა} neden sözcük sözcük çevrilmez?|Türkçede yerleşik bir karşılığı var.|Sözlerin hiçbir anlamı yok.;Türkçeye sığmayacak kadar uzun.;Kitapta yanlış yazılmış.|Bir varmış bir yokmuş.
 sirala|“Bir gece kuyuda ayı gördü.”|{ერთ ღამეს მან ჭაში მთვარე დაინახა.}|{მთვარეს}|2. dizide nesne yalın.
 sec|{შენც გაჭმევ!} hangi yapıdır?|ettirgen (yedireceğim)|edilgen;soru;koşul|9. ünite.
-sec|Masal tilki hakkında ne düşündürüyor? (çıkarım)|Kendi yanlışından başkasını aldatarak kurtuldu.|Kurda yardım etmek istedi.;Peynir gerçekten vardı.;Kurtla dost oldular.|Masalın eleştirel yanı.
+sec|Masal tilki hakkında ne düşündürüyor? (çıkarım)|Kendi yanlışından başkasını aldatarak kurtuldu.|Kurda gerçekten yardım etmek istedi.;Kuyuda peynir olduğuna inanıyordu.;Kurtla yaşam boyu dost oldular.|Masalın eleştirel yanı.
 
 @ 6|Okuma|Çevrilmeyen sözcük
 resim: foto/1f58d
@@ -165,9 +165,9 @@ sec|Hangi sözcüğü çeviremiyordu?|{შემომეჭამა}|{უნ�
 dinle|{უცებ თეფში ცარიელი იყო.}|Birden tabak bomboştu.|Tabak birden kırıldı.;Tabak hâlâ doluydu.;Tabağı yıkadı.|{ცარიელი} boş.
 [test]
 sec|Natalia sözcüğü nasıl anladı? (çıkarım)|Kendisi yaşayarak.|Sözlükten bularak.;Ninesine sorarak.;Vazgeçerek.|Üç dilim ve boş tabak.
-sec|{ზოგი სიტყვა ლექსიკონში კი არა, თეფშზეა} ne anlatır?|Kimi anlam ancak yaşanınca kavranır.|Sözlük mutfakta durmalı.;Tabaklarda yazı vardır.;Yemek kitapları sözlüktür.|Mecaz.
+sec|{ზოგი სიტყვა ლექსიკონში კი არა, თეფშზეა} ne anlatır?|Kimi anlam ancak yaşanınca kavranır.|Sözlük hep mutfakta durmalıdır.;Tabakların altında yazı vardır.;Yemek kitapları da sözlüktür.|Mecaz.
 sirala|“Natalia masaya döndü.”|{ნატალია მაგიდასთან დაბრუნდა.}|{ნატალიამ}|Nesnesiz fiil: yapan yalın.
-sec|“İstemeden yedim” çevirisini neden beğenmedi?|Sözcüğün gülümseyen tonunu taşımıyordu.|Yazımı yanlıştı.;Çok kısaydı.;Gürcüce değildi.|Anlam + ton.
+sec|“İstemeden yedim” çevirisini neden beğenmedi?|Sözcüğün gülümseyen tonunu taşımıyordu.|Çeviride yazım yanlışı vardı.;Cümle gereğinden çok kısaydı.;Çeviri Gürcüce değildi.|Anlam + ton.
 sec|Hangi cümlede yapan {-მ} aldı?|{ნატალიამ გაიცინა.}|{ნატალია დაბრუნდა.};{ნატალია მუშაობდა.};{ნატალია გავიდა.}|{გაიცინა} fiili yapana ek ister.
 
 @@ünite testi
@@ -176,8 +176,8 @@ sec|“Çocuk mektup yazmış.” hangisidir?|{ბავშვს წერი�
 dinle|{ვერ მოვდივარ.}|Gelemiyorum.|Gelmiyorum, istemiyorum.;Geliyorum.;Gelme!|{ვერ}
 sirala|“İlginiz için çok teşekkürler.”|{დიდი მადლობა ყურადღებისთვის.}|{ყურადღებას}|Sunumun sonu.
 sec|{სიჩქარე} ne demektir?|hız|iyilik;sessizlik;dikkat|{ჩქარა} çabuk.
-sec|{მთარგმნელი} ne iş yapar?|bir dilden ötekine çevirir|yemek pişirir;kitap satar;masal toplar|Çevirmen.
-sec|Çeviride kalıp söz nasıl aktarılır?|yerleşik karşılığı bulunarak|sözcük sözcük;atlanarak;açıklama yazılarak|{იყო და არა იყო რა}
+sec|{მთარგმნელი} ne iş yapar?|bir dilden ötekine çevirir|yabancı yemekler pişirir;eski kitaplar satar;köylerden masal toplar|Çevirmen.
+sec|Çeviride kalıp söz nasıl aktarılır?|yerleşik karşılığı bulunarak|sözcük sözcük çevrilerek;metinden atlanarak;uzun açıklama yazılarak|{იყო და არა იყო რა}
 dinle|{რა დიდი ყველია!}|Ne kocaman bir peynir!|Peynir nerede?;Ne büyük bir ay!;Peyniri kim yedi?|{ყველი} peynir.
 esle|Eşleştir.|{ჭა}=kuyu;{თეფში}=tabak;{სავსე}=dolu;{მშიერი}=aç||Ünitenin sözcükleri.
 yaz|“Çevirmen” sözcüğünü Gürcüce yaz.|{მთარგმნელი}||{მ თ ა რ გ მ ნ ე ლ ი}

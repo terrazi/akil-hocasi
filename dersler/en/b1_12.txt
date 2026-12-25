@@ -36,7 +36,7 @@ orn: The wind howled around the house, and somewhere a door slammed. = Rüzgâr 
 orn: The room smelled of dust and old apples. = Oda toz ve eski elma kokuyordu.
 soz: dust = toz
 [dene]
-sec|Hangisi “gösteriyor”?|{Her hands were shaking.}|{She was afraid.};{It was scary.};{She felt bad.}|Elleri titriyordu: korkuyu biz çıkarırız.
+sec|Hangisi “gösteriyor”?|{Her hands were shaking.}|{She was very afraid.};{It was a scary night.};{She felt really bad.}|Elleri titriyordu: korkuyu biz çıkarırız.
 sec|Doğru sıfat sırası hangisidir?|{a small old wooden box}|{a wooden old small box};{an old wooden small box};{a wooden small old box}|Boyut – yaş – malzeme.
 dinle|{The door slammed.}|Kapı çarparak kapandı.|Kapı yavaşça açıldı.;Kapı gıcırdadı.;Kapıyı çaldılar.|{Slam}
 [test]
@@ -96,9 +96,9 @@ sec|Kadının ilk sorusu ne hakkındaydı?|{the dark}|{money};{children};{food}|
 dinle|{I asked how many children there were.}|Kaç çocuk olduğunu sordum.|Kaç çocuğu olduğunu söyledim.;Çocukları saydım.;Çocuklar nerede diye sordum.|Dolaylı soru.
 [test]
 sec|Kadının Kateʼe sorduğu özgün soru hangisiydi?|{"Are you afraid of the dark?"}|{"Were you afraid of the dark?"};{"If you are afraid?"};{"Is it dark?"}|Aktarırken {are → was}.
-sec|Kate hakkında ne söyleyebiliriz? (çıkarım)|Meraklı ve gözü pek.|Çok korkak.;İşi istemiyor.;Lilyʼye kızgın.|{I start on Monday.}
+sec|Kate hakkında ne söyleyebiliriz? (çıkarım)|Meraklı ve gözü pek.|Her şeyden korkuyor.;Bu işi hiç istemiyor.;Lilyʼye çok kızgın.|{I start on Monday.}
 sirala|“Uykumda yürüyüp yürümediğimi sordu.”|{She asked whether I walked in my sleep.}|{do}|{Whether} = {if}
-sec|{“One. Usually.”} yanıtı neden ürkütücü?|Çocuk sayısı değişiyor gibi.|Çocuk çok yaramaz.;Çocuk uyuyor.;Çocuk okulda.|Söylenmeyen şey korkutur.
+sec|{“One. Usually.”} yanıtı neden ürkütücü?|Çocuk sayısı değişiyor gibi.|Çocuk çok yaramazmış.;Çocuk şu anda uyuyormuş.;Çocuk okuldaymış.|Söylenmeyen şey korkutur.
 sec|{interview} iş dünyasında ne demektir?|iş görüşmesi|genel görünüm;maaş;toplantı salonu|Aynı zamanda söyleşi.
 
 @ 5|Okuma|{Jane Eyre}
@@ -130,11 +130,11 @@ sec|Jane Thornfieldʼde ne iş yapıyor?|{governess}|{housekeeper};{nurse};{ride
 sec|Tuhaf gülüş nereden geliyordu?|{the third floor}|{the kitchen};{the garden};{the road}|Kilitli kapının ardı.
 dinle|{He asked her not to tell anybody.}|Ondan kimseye söylememesini rica etti.|Ona kimsenin bilmediğini söyledi.;Kimseye sormadı.;Herkese anlattı.|{not to}
 [test]
-sec|{I am no bird, and no net ensnares me.} ne anlatır?|Özgürüm, beni kimse tutamaz.|Kuşları severim.;Uçmak istiyorum.;Balığa gidiyorum.|Eğretileme.
+sec|{I am no bird, and no net ensnares me.} ne anlatır?|Özgürüm, beni kimse tutamaz.|Kuşları çok severim, beslerim.;Bir gün uçmak istiyorum.;Ağ alıp balığa gidiyorum.|Eğretileme.
 sec|Janeʼin {“No, sir”} yanıtı neyi gösterir?|dürüstlüğünü|kabalığını;korkusunu;yalancılığını|Güçlü birine de doğruyu söyler.
 sirala|“Ona nerede oturduğunu sorar.”|{He asks her where she lives.}|{does}|Dolaylı soruda düz sıra.
-sec|{“Only a servant”} yanıtına inanmalı mıyız? (çıkarım)|Hayır, bir şey gizleniyor.|Evet, kesinlikle.;Jane öyle söyledi.;Hizmetçi yok ki.|Kilitli kapı ve yangın.
-sec|Puslu akşam ve buzlu yol neyi hazırlar?|gizemli bir karşılaşmayı|bir düğünü;bir sınavı;bir yemeği|Hava, olaya eşlik eder.
+sec|{“Only a servant”} yanıtına inanmalı mıyız? (çıkarım)|Hayır, bir şey gizleniyor.|Evet, evde yalnız o var.;Evet, Jane onu tanıyor.;Hayır, evde hiç kimse yok.|Kilitli kapı ve yangın.
+sec|Puslu akşam ve buzlu yol neyi hazırlar?|gizemli bir karşılaşmayı|neşeli bir düğünü;zor bir sınavı;sıcak bir aile yemeğini|Hava, olaya eşlik eder.
 
 @ 6|Edebiyat|{The Brontë sisters}: Üç kız kardeş, üç takma ad
 resim: foto/1f58d
@@ -160,11 +160,11 @@ sec|“Ellis Bell” kimdi?|{Emily}|{Charlotte};{Anne};{Branwell}|Baş harf ayn�
 sec|Minicik kitaplar kimin içindi?|{toy soldiers}|{teachers};{birds};{publishers}|Oyuncak askerler.
 dinle|{They used pen names.}|Takma ad kullandılar.|Kalem sattılar.;Adlarını unuttular.;Yeni kalem aldılar.|{Pen name}
 [test]
-sec|Kız kardeşler neden takma ad kullandı?|Kadın oldukları için haksız yargılanmaktan çekindiler.|Adlarını sevmiyorlardı.;Yayıncı öyle istedi.;Şaka yapıyorlardı.|{judge women writers unfairly}
+sec|Kız kardeşler neden takma ad kullandı?|Kadın oldukları için haksız yargılanmaktan çekindiler.|Kendi adlarını çok çirkin buldukları için.;Yayıncı kısa adlar istediği için.;Babalarına şaka yapmak istedikleri için.|{judge women writers unfairly}
 sec|“Uğultulu Tepeler”i kim yazdı?|{Emily Brontë}|{Jane Austen};{Mary Shelley};{Anne Brontë}|{Wuthering Heights}
 sirala|“Herkes Bellʼlerin kim olduğunu sordu.”|{Everybody asked who the Bells were.}|{did}|Dolaylı soru: {were} sonda.
-sec|Fundalık romanlara nasıl yansımış olabilir? (çıkarım)|ıssız evler ve rüzgârlı sahneler olarak|kalabalık kentler olarak;sıcak kumsallar olarak;uzay gemileri olarak|Yaşadıkları yer.
-sec|{sibling} kimdir?|kız ya da erkek kardeş|kuzen;komşu;yayıncı|İki cins için ortak sözcük.
+sec|Fundalık romanlara nasıl yansımış olabilir? (çıkarım)|ıssız evler ve rüzgârlı sahneler olarak|kalabalık ve gürültülü kentler olarak;sıcak kumsallar ve palmiyeler olarak;uzay gemileri olarak|Yaşadıkları yer.
+sec|{sibling} kimdir?|kız ya da erkek kardeş|amcanın çocuğu;yan evdeki komşu;kitabı basan kişi|İki cins için ortak sözcük.
 
 @@ünite testi
 sec|Boşluğa ne gelir? {She asked me where I ___.}|{lived}|{do live};{did live};{am live}|Düz sıra, bir adım geri.
@@ -174,6 +174,6 @@ sirala|“Bize beklememizi söyledi.”|{He told us to wait.}|{waiting}|{tell} +
 sec|Doğru sıfat sırası hangisidir?|{a big old black dog}|{a black old big dog};{an old black big dog};{a black big old dog}|Boyut – yaş – renk.
 sec|{gloomy} ne demektir?|kasvetli|sıcacık;inatçı;ıssız|Karanlık ve üzünçlü.
 sec|“Jane Eyre”i kim yazdı?|{Charlotte Brontë}|{Emily Brontë};{Mary Shelley};{Jane Austen}|Currer Bell adıyla.
-dinle|{The wind howled all night.}|Rüzgâr bütün gece uludu.|Rüzgâr hiç esmedi.;Kurtlar geldi.;Bütün gece yürüdük.|{Howl} ulumak.
+dinle|{The wind howled all night.}|Rüzgâr bütün gece uludu.|Rüzgâr bütün gece hiç esmedi.;Geceleyin kurtlar geldi.;Bütün gece yürüdük.|{Howl} ulumak.
 esle|Eşleştir.|{candle}=mum;{attic}=tavan arası;{equal}=eşit;{dust}=toz||Ünitenin sözcükleri.
 yaz|“İnatçı” sözcüğünü İngilizce yaz.|{stubborn}||{s t u b b o r n}

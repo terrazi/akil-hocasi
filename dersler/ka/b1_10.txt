@@ -17,7 +17,7 @@ anlat: Sonuna {-ა} (dır) gelince gereklilik bildirir: {წერილი დ
 [dene]
 sec|“Okunacak kitap” hangisidir?|{წასაკითხი წიგნი}|{წაკითხული წიგნი};{წიგნი წაიკითხა};{მკითხველი წიგნი}|{წა-სა-კითხ-ი}
 sec|{წაკითხული} okunmuş demekti. {წასაკითხი}?|okunacak|okuyan;okumuş;okunmaz|Biri bitti, öbürü bekliyor.
-dinle|{ბევრი საქმე მაქვს გასაკეთებელი.}|Yapacak çok işim var.|İşimi bitirdim.;İşe gidiyorum.;Hiç işim yok.|{გასაკეთებელი} yapılacak.
+dinle|{ბევრი საქმე მაქვს გასაკეთებელი.}|Yapacak çok işim var.|Bütün işlerimi bitirdim.;Şimdi işe gidiyorum.;Bugün hiç işim yok.|{გასაკეთებელი} yapılacak.
 [test]
 sec|Mutfakta kirli tabaklar duruyor. Ne dersin?|{ჭურჭელი გასარეცხია.}|{ჭურჭელი გარეცხილია.};{ჭურჭელი საყიდელია.};{ჭურჭელი დასაწერია.}|Yıkanması gerek.
 sec|{სასმელი} sözcüğünün tam anlamı nedir?|içilecek şey|içen kişi;içilmiş şey;içme yeri|{სა-სმ-ელ-ი}
@@ -41,8 +41,8 @@ orn: ეს წიგნი წასაკითხად ავიღე. = Bu
 anlat: Türkçedeki “almaya gitmek, görmeye gelmek” ile aynı düşünce! {რომ} ile de söylenir: {წავიდა, რომ პური იყიდოს.}
 [dene]
 sec|Boşluğa ne gelir? {დათო წყლის ___ წავიდა.}|{მოსატანად}|{მოიტანა};{მოტანილი};{მოაქვს}|Su getirmeye gitti.
-sec|{პურის საყიდლად} ne demektir?|ekmek almak için|ekmek satan;ekmek aldı;ekmekle|{-ად} amaç.
-dinle|{ბებიის სანახავად მოვედით.}|Ninemizi görmeye geldik.|Ninemiz bizi gördü.;Ninemizle geldik.;Ninemiz geldi.|{სანახავად} görmek için.
+sec|{პურის საყიდლად} ne demektir?|ekmek almak için|ekmek satan kişi;ekmek aldı;ekmekle birlikte|{-ად} amaç.
+dinle|{ბებიის სანახავად მოვედით.}|Ninemizi görmeye geldik.|Ninemiz bizi görmeye geldi.;Buraya ninemizle geldik.;Ninemiz bizi gördü.|{სანახავად} görmek için.
 [test]
 sec|{გასაკეთებელი} sözcüğünün amaç biçimi hangisidir?|{გასაკეთებლად}|{გასაკეთებელად};{გაკეთებულად};{გაკეთებაში}|{ე} düşer.
 sec|Boşluğa ne gelir? {წიგნ___ წასაკითხად ბიბლიოთეკაში წავედი.}|{ის}|{მა};{ი};{ით}|Nesne {-ის} alır.
@@ -112,7 +112,7 @@ sec|Nine ölçüyü nasıl veriyor?|göz kararı|gramla;bardakla;kitaptan|{რ�
 sec|Nine tarifin nerede olduğunu söylüyor?|{ხელებში}|{წიგნში};{რვეულში};{ქვაბში}|Ellerde.
 dinle|{ზუსტად მითხარი!}|Tam olarak söyle!|Yavaş söyle!;Bana söyleme!;Yüksek sesle söyle!|{ზუსტად} tam olarak.
 [test]
-sec|{ხელებში, შვილო} sözü ne anlatır? (çıkarım)|Yemek yapmak yaparak öğrenilir.|Tarif avucunda yazılı.;Eller kirli.;Nine tarifi unutmuş.|Kalem değil, el!
+sec|{ხელებში, შვილო} sözü ne anlatır? (çıkarım)|Yemek yapmak yaparak öğrenilir.|Tarif avucunun içinde yazılı.;Hamura kirli elle dokunulmaz.;Nine tarifi çoktan unutmuş.|Kalem değil, el!
 sec|“Dünkünden biraz fazla” yanıtı neden işe yaramadı?|Nino dün orada değildi.|Nino uyuyordu.;Un bitmişti.;Nine yanlış hatırladı.|{გუშინ აქ არ ვიყავი!}
 sirala|“Kalemi bırak ve ellerini yıka.”|{კალამი დადე და ხელები დაიბანე.}|{დაბანე}|{დაიბანე} kendi elini yıka.
 sec|{რამდენიც საჭიროა} ne demektir?|gerektiği kadar|hiç gerekmez;çok pahalı;iki kat|{რამდენი} ne kadar.
@@ -151,7 +151,7 @@ sec|İlk haçapuride eksik olan neydi? (çıkarım)|paylaşmak|tuz;peynir;un|Kom
 sec|{ეს კერძი მარტო არ იჭმევა} ne demektir?|Bu yemek tek başına yenmez.|Bu yemek yalnız yenir.;Bu yemek hiç yenmez.;Bu yemek soğuk yenir.|{იჭმევა} yenir (edilgen).
 sirala|“Salome komşularını davet etti.”|{სალომემ მეზობლები დაპატიჟა.}|{სალომე}|Geçişli geçmiş: {-მ}.
 sec|Boşluğa ne gelir? {რვეულში რეცეპტები ___.}|{ეწერა}|{წერდა};{დაწერა};{წერს}|Yazılıydı.
-sec|Bu yazı neden yalnızca bir tarif değildir?|Anı ve duygu taşıyor.|Ölçü vermiyor.;Çok kısa.;Resmi yok.|Yemek yazısı.
+sec|Bu yazı neden yalnızca bir tarif değildir?|Anı ve duygu taşıyor.|İçinde hiç ölçü yok.;Bir cümlelik bir yazı.;Yemeğin resmi konmamış.|Yemek yazısı.
 
 @ 6|Edebiyat|Barbare Corcadze: Mutfak ve kalem
 resim: foto/1f58d
@@ -191,7 +191,7 @@ dinle|{ჯერ აურიე, ბოლოს დაამატე.}|Önce 
 sirala|“Bugün yapacak çok işim var.”|{დღეს ბევრი საქმე მაქვს გასაკეთებელი.}|{გააკეთა}|{გასაკეთებელი} yapılacak.
 sec|“Yarım kilo peynir” hangisidir?|{ნახევარი კილო ყველი}|{ორი კილო ყველი};{ნახევარი ჭიქა ფქვილი};{კილო ყველები}|{ნახევარი} yarım.
 sec|{ტაფა} ne işe yarar?|kızartmaya|yazmaya;ölçmeye;kesmeye|Tava.
-sec|Corcadze kimdi?|yazar ve yemek kitabı yazarı|kraliçe;ressam;mimar|1874
-dinle|{მხოლოდ ერთი გვერდი დარჩა.}|Yalnızca bir sayfa kaldı.|Bir sayfa kayboldu.;İlk sayfayı oku.;Defter bitti.|{მხოლოდ} yalnızca.
+sec|Corcadze kimdi?|yazar ve yemek kitabı yazarı|kraliçe ve besteci;ressam ve heykelci;saray mimarı|1874
+dinle|{მხოლოდ ერთი გვერდი დარჩა.}|Yalnızca bir sayfa kaldı.|Bir sayfası kaybolmuş.;Yalnızca ilk sayfayı oku.;Defterin sayfaları bitti.|{მხოლოდ} yalnızca.
 esle|Eşleştir.|{რვეული}=defter;{რეცეპტი}=tarif;{ცომი}=hamur;{კერძი}=yemek||Ünitenin sözcükleri.
 yaz|“Tat” sözcüğünü Gürcüce yaz.|{გემო}||{გ ე მ ო}

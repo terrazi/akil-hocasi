@@ -16,12 +16,12 @@ orn: სავარაუდოდ, ხვალ იწვიმებს. = B�
 [dene]
 sec|“Biliniyor ki” hangisidir?|{ცნობილია, რომ}|{უცნობია, ვინ};{მისი თქმით};{ჩემი აზრით}|{უ-} olumsuz yapar.
 sec|{ცნობილი} ünlü, bilinen demektir. {უცნობი}?|bilinmeyen|çok ünlü;bilgili;haberci|{უ-} -siz, -meyen.
-dinle|{დირექტორის თქმით, სკოლა მზად არის.}|Müdürün dediğine göre okul hazır.|Müdür okula geldi.;Müdür hazır değil.;Okulun müdürü yok.|{თქმით} dediğine göre.
+dinle|{დირექტორის თქმით, სკოლა მზად არის.}|Müdürün dediğine göre okul hazır.|Müdür bugün okula geldi, hazırlandı.;Müdür daha hazır değil, okul kapalı.;Bu okulun bir müdürü yok.|{თქმით} dediğine göre.
 [test]
 sec|Boşluğa ne gelir? {მასწავლებლ___ თქმით, გამოცდა ადვილია.}|{ის}|{მა};{ს};{ი}|{-ის თქმით}
 sec|Resmi kimin yaptığını kimse bilmiyor. Haberci ne der?|{უცნობია, ვინ დახატა სურათი.}|{ცნობილია, ვინ დახატა სურათი.};{ჩემი აზრით, სურათი ლამაზია.};{სურათი მე დავხატე.}|Bilinmiyor.
 sirala|“Büyük olasılıkla yarın yağmur yağacak.”|{სავარაუდოდ, ხვალ იწვიმებს.}|{იწვიმა}|{სავარაუდოდ} tahminen.
-sec|{სავარაუდოდ} sözcüğü haberciyi neden korur?|Kesin olmadığını belirtir.|Haberi uzatır.;Kaynağı gizler.;Yalan söyletir.|Olasılık bildirir.
+sec|{სავარაუდოდ} sözcüğü haberciyi neden korur?|Kesin olmadığını belirtir.|Haberi uzun gösterir.;Kaynağın adını gizler.;Yalan söylemesini sağlar.|Olasılık bildirir.
 esle|Eşleştir.|{ცნობილია}=biliniyor;{უცნობია}=bilinmiyor;{თქმით}=dediğine göre;{ცნობით}=haberine göre||Kaynak gösterme.
 
 @ 2|Dil Bilgisi|Olgu mu, görüş mü?
@@ -44,7 +44,7 @@ sec|Hangi sözcük bir görüşün habercisidir?|{ჩემი აზრით}|
 dinle|{მგონია, რომ ის მართალია.}|Bana öyle geliyor ki o haklı.|O haklı olduğunu söylüyor.;Haklı olduğu biliniyor.;O haklı değil.|{მგონია} bana öyle geliyor.
 [test]
 sec|Hangisi görüştür?|{ეს ქალაქი ყველაზე ლამაზია.}|{ეს ქალაქი ზღვასთან არის.};{ქალაქში ორი მუზეუმია.};{ქალაქში მატარებელი დადის.}|“En güzel” kişiye göre değişir.
-sec|{ობიექტური} haber nasıldır?|nesnel, kişisel duygu katmaz|çok uzun;yazarı öven;şakalı|Olguya dayanır.
+sec|{ობიექტური} haber nasıldır?|nesnel, kişisel duygu katmaz|çok uzun ve ayrıntılı;yazarını öven;şakalı ve abartılı|Olguya dayanır.
 sirala|“Bence bu kitap ilginç.”|{ჩემი აზრით, ეს წიგნი საინტერესოა.}|{აზრი}|{ჩემი აზრით} bence.
 sec|“Ne yazık ki tren geç kaldı” cümlesinde görüş hangi bölümdedir?|“ne yazık ki”|“tren”;“geç kaldı”;hiçbirinde|Duygu katan söz.
 esle|Eşleştir.|{ფაქტი}=olgu;{აზრი}=görüş;{ობიექტური}=nesnel;{სუბიექტური}=öznel||İki tür bilgi.
@@ -70,7 +70,7 @@ sec|{წყარო} hangi iki anlama gelir?|pınar ve kaynak|haber ve okur;ba�
 sec|Gazeteyi okuyan kimdir?|{მკითხველი}|{რედაქტორი};{ჟურნალისტი};{წყარო}|{კითხვა} okuma.
 dinle|{სათაური ძალიან გრძელია.}|Başlık çok uzun.|Yazı çok kısa.;Gazete çok eski.;Başlık yok.|{სათაური} başlık.
 [test]
-sec|{რედაქტორი} ne yapar?|yazıları seçer ve düzeltir|gazeteyi satar;resim çizer;haber okur, geçer|Yayın yönetmeni.
+sec|{რედაქტორი} ne yapar?|yazıları seçer ve düzeltir|sokakta gazete satar;habere resim çizer;haberi televizyonda okur|Yayın yönetmeni.
 sec|Yazının en üstünde ne bulunur?|{სათაური}|{წყარო};{რედაქცია};{ინტერვიუ}|Başlık.
 sirala|“Gazeteci kaynak arıyor.”|{ჟურნალისტი წყაროს ეძებს.}|{წყარომ}|Nesne {-ს} alır.
 sec|{ახალი ამბავი} tam tamına ne demektir?|yeni öykü|eski gazete;kötü haber;büyük harf|Haber.
@@ -98,13 +98,13 @@ anlat: Haberin beş sorusu: {რა? სად? როდის? ვინ? რ�
 anlat: Şimdi sen konuş: Evinde ya da sokağında olan küçük bir olayı haberci gibi bir dakikada sun. {-ის თქმით} kalıbını en az bir kez kullan.
 [dene]
 sec|Kedi nerede uyuyordu?|{ტახტზე}|{კარზე};{სკამზე};{სურათზე}|Kral tahtında.
-sec|Kedinin sahibi kim?|henüz bilinmiyor|bekçi;müdür;Nino|{ჯერ უცნობია}
+sec|Kedinin sahibi kim?|henüz bilinmiyor|gece bekçisi;okul müdürü;Nino|{ჯერ უცნობია}
 dinle|{ყველაფერი წესრიგშია.}|Her şey yolunda.|Her şey bitti.;Hiçbir şey yok.;Her şey pahalı.|{წესრიგი} düzen.
 [test]
 sec|Müdür kediyi neden müzede tutuyor? (çıkarım)|Ziyaretçi çektiği için.|Fare olduğu için.;Kedi hasta olduğu için.;Sahibi istediği için.|{ყველაზე ბევრი სტუმარი}
-sec|Nino bilgiyi kimlerden aldı?|bekçi ve müdürden|kediden;stüdyodan;kraldan|{-ის თქმით}
+sec|Nino bilgiyi kimlerden aldı?|bekçi ve müdürden|kediden ve kuştan;stüdyodaki sunucudan;kraldan|{-ის თქმით}
 sirala|“Bu sabah müzeye bir kedi girdi.”|{დღეს დილით მუზეუმში კატა შევიდა.}|{კატამ}|Geçişsiz fiilde yapan ek almaz.
-sec|Haberin ilk cümlesinde hangi sorular yanıtlandı?|ne zaman, nerede, kim, ne|yalnız neden;yalnız kim;hiçbiri|Bu sabah – müze – kedi – girdi.
+sec|Haberin ilk cümlesinde hangi sorular yanıtlandı?|ne zaman, nerede, kim, ne|yalnız neden ve nasıl;yalnız kim;hiçbiri yanıtlanmadı|Bu sabah – müze – kedi – girdi.
 sec|{ვისია?} ne sorar?|sahibini|nedenini;zamanını;yerini|Kimin?
 
 @ 5|Okuma|“Bugün hiçbir şey olmadı”
@@ -130,10 +130,10 @@ anlat: Haber yazmak seçmektir. Neyin haber olduğuna kim karar veriyor? Öykü 
 anlat: Şimdi sen yaz: Bugün çevrende olan iyi bir şeyi beş cümlelik bir haber yap. Bir başlık bul, beş soruyu yanıtla, bir kişinin sözünü aktar.
 [dene]
 sec|Giviʼnin işi neydi?|{რედაქტორი}|{მეპურე};{დარაჯი};{ქურდი}|Yayın yönetmeni.
-sec|Fırıncının haberi neydi?|Çocuğu ilk ekmeğini pişirdi.|Fırını yandı.;Ekmek pahalandı.;Bisiklet aldı.|{პირველი პური}
+sec|Fırıncının haberi neydi?|Çocuğu ilk ekmeğini pişirdi.|Fırını gece yandı.;Ekmek yine pahalandı.;Kendine bisiklet aldı.|{პირველი პური}
 dinle|{დღეს არაფერი მომხდარა.}|Bugün hiçbir şey olmadı.|Bugün her şey oldu.;Dün bir şey oldu.;Bugün kimse gelmedi.|{არაფერი} hiçbir şey.
 [test]
-sec|Givi ne öğrendi? (çıkarım)|Küçük mutluluklar da haberdir.|Yalnız yangın haberdir.;Gazete kapanmalıdır.;Okurlar gazete sevmez.|İki başlığı karşılaştır.
+sec|Givi ne öğrendi? (çıkarım)|Küçük mutluluklar da haberdir.|Yalnız yangın ve kaza haberdir.;Gazete artık kapanmalıdır.;Okurlar gazeteyi sevmez.|İki başlığı karşılaştır.
 sec|{როგორ თუ არაფერი?} hangi duyguyu taşır?|şaşkın bir itiraz|korku;uyku;teşekkür|“Nasıl hiçbir şey?”
 sirala|“Avluda iki yavru kedi doğdu.”|{ეზოში ორი კნუტი დაიბადა.}|{კნუტები}|Sayıdan sonra tekil.
 sec|{არც ქურდი, არც ხანძარი} ne demektir?|ne hırsız ne yangın|hem hırsız hem yangın;ya hırsız ya yangın;hırsız yangın çıkardı|{არც … არც …}
@@ -162,7 +162,7 @@ sec|“İveria” ilk olarak ne sıklıkla çıkardı?|haftada bir|her gün;yıl
 dinle|{გაზეთი ყოველდღე გამოდიოდა.}|Gazete her gün çıkardı.|Gazete dün çıktı.;Gazete artık çıkmıyor.;Gazete her yıl çıkardı.|{ყოველდღე} her gün.
 [test]
 sec|Gazete hangi konulara önem veriyordu?|okul, dil, tarih|spor, moda, yemek;yalnız hava durumu;yalnız masallar|{სკოლაზე, ენაზე და ისტორიაზე}
-sec|Okuma yazma derneği gazeteye nasıl yardım etmiş olur? (çıkarım)|Okuma bilenler artınca okur da artar.|Gazeteyi bedava basar.;Haberleri çizer.;Gazeteyi kapatır.|Okur yoksa gazete de yok.
+sec|Okuma yazma derneği gazeteye nasıl yardım etmiş olur? (çıkarım)|Okuma bilenler artınca okur da artar.|Dernek gazeteyi bedava basar.;Üyeleri haberlere resim çizer.;Gazetenin kapanmasını sağlar.|Okur yoksa gazete de yok.
 sirala|“Ilia yazar ve gazeteciydi.”|{ილია მწერალი და ჟურნალისტი იყო.}|{ილიამ}|{იყო} ile yapan ek almaz.
 sec|{დამფუძნებელი} ne demektir?|kurucu|okur;yıkıcı;öğrenci|{ფუძე} temel.
 esle|Eşleştir.|{დააარსა}=kurdu;{საზოგადოება}=dernek;{თავმჯდომარე}=başkan;{ყოველდღე}=her gün||Basın tarihi.

@@ -13,7 +13,7 @@ sec|Boşluğa ne gelir? {If I ___ the news, I would have called you.}|{had heard
 sec|{If she had studied, she would have passed.} Sınavı geçti mi?|Hayır.|Evet.;Belli değil.;Sınav yarın.|Olmamış bir şeyi düşünüyoruz.
 dinle|{I would have helped you.}|Sana yardım ederdim.|Sana yardım edeceğim.;Sana yardım ettim.;Bana yardım ettin.|{would have} + 3. biçim
 [test]
-sec|Boşluğa ne gelir? {If they had run, they ___ the bus.}|{would have caught}|{will catch};{caught};{would caught}|{would have} + 3. biçim
+sec|Boşluğa ne gelir? {If they had run, they ___ the bus.}|{would have caught}|{would caught};{will have catch};{had caught}|{would have} + 3. biçim
 sec|{If I had known} hangi zamandan söz eder?|geçmişten|şimdiden;yarından;her zamandan|Artık değişmez.
 sirala|“Bilseydim gelirdim.”|{If I had known, I would have come.}|{knew}|Geçmişin düşü.
 sec|{I'd told him} cümlesinde {'d} nedir?|{had}|{would};{did};{could}|Ardından 3. biçim, {have} yok.
@@ -64,7 +64,7 @@ orn: Every action has consequences. = Her eylemin sonuçları vardır.
 [dene]
 sec|Boşluğa ne gelir? {Who ___ the telephone?}|{invented}|{discovered};{abandoned};{regretted}|Yeni bir şey yapmak.
 sec|{abandon} ne demektir?|terk etmek|bağlamak;yaratmak;korumak|Bırakıp gitmek.
-dinle|{You are responsible for your actions.}|Eylemlerinden sen sorumlusun.|Çok hareketlisin.;Sorulara yanıt ver.;Oyunda rol alıyorsun.|{responsible for}
+dinle|{You are responsible for your actions.}|Eylemlerinden sen sorumlusun.|Bugün çok hareketlisin.;Bütün sorulara yanıt ver.;Oyunda bir rol alıyorsun.|{responsible for}
 [test]
 sec|Boşluğa ne gelir? {Penguins were ___ by explorers.}|{discovered}|{invented};{created};{responsible}|Zaten vardı.
 sec|{irresponsible} biri nasıldır?|sorumsuz|sorumlu;yaratıcı;pişman|{ir-} olumsuz yapar.
@@ -93,7 +93,7 @@ anlat: Şimdi sen konuş: “Robotlar öğretmenlerin yerini almalı mı?” Bir
 [dene]
 sec|Ada hangi örneği verdi?|{vaccines}|{robots};{telephones};{ships}|Aşılar.
 sec|Omar önce hangi sorunun sorulmasını istiyor?|{Should we do it?}|{Can we do it?};{Who did it?};{When did we do it?}|Yapmalı mıyız?
-dinle|{I see your point, but I disagree.}|Seni anlıyorum ama katılmıyorum.|Noktayı görmüyorum.;Sana tümüyle katılıyorum.;Kalemini gördüm.|Kibar karşı çıkış.
+dinle|{I see your point, but I disagree.}|Seni anlıyorum ama katılmıyorum.|Noktayı göremiyorum, silinmiş.;Seni anlıyorum ve katılıyorum.;Kalemini gördüm ama almadım.|Kibar karşı çıkış.
 [test]
 sec|Ada ve Omar sonunda neyde buluştu?|“Yapmalı mıyız?” sorusunun gerekli olduğunda|bilimin durması gerektiğinde;aşıların kötü olduğunda;ödev olmaması gerektiğinde|{I agree with that.}
 sec|Öğretmenin tutumu nasıl? (çıkarım)|Taraf tutmuyor, düşündürüyor.|Omarʼı azarlıyor.;Konuyu kapatıyor.;Adaʼyı sınıftan çıkarıyor.|{Good point.}
@@ -127,11 +127,11 @@ anlat: Romanın sorusu: Asıl yanlış neydi? Yaratmak mı, terk etmek mi? Düş
 anlat: Şimdi sen yaz: {Victor should have … because …} diye başlayan bir tartışma yazısı yaz: görüş, iki neden, karşı görüş, sonuç.
 [dene]
 sec|Yaratık gözlerini açınca Victor ne yaptı?|{He ran away.}|{He gave it a name.};{He called his family.};{He taught it to read.}|Kaçtı.
-sec|Yaratık konuşmayı nasıl öğrendi?|{by listening to a family}|{at school};{from Victor};{from a captain}|Dinleyerek.
+sec|Yaratık konuşmayı nasıl öğrendi?|{by listening to a family}|{by going to school};{from Victor's letters};{from a ship's captain}|Dinleyerek.
 dinle|{He broke his promise.}|Sözünü tutmadı.|Söz verdi.;Pencereyi kırdı.;Sözünü tuttu.|{Break a promise}
 [test]
-sec|Yaşlı baba neden korkmadı? (çıkarım)|Yüzünü göremediği için onu sözleriyle tanıdı.|Çok güçlüydü.;Onu daha önce tanıyordu.;Uyuyordu.|{blind}
-sec|Yaratığın öfkesi nereden doğdu?|terk edilmekten ve dışlanmaktan|açgözlülükten;altın sevgisinden;can sıkıntısından|{you left me}
+sec|Yaşlı baba neden korkmadı? (çıkarım)|Yüzünü göremediği için onu sözleriyle tanıdı.|Yaratıktan çok daha güçlü olduğunu biliyordu.;Onu çocukluğundan beri tanıyordu.;O sırada uyuyordu.|{blind}
+sec|Yaratığın öfkesi nereden doğdu?|terk edilmekten ve dışlanmaktan|para ve yemek hırsından;altına olan sevgisinden;can sıkıntısından|{you left me}
 sirala|“Victor kalsaydı farklı olurdu.”|{If Victor had stayed, it would have been different.}|{stays}|Üçüncü koşul.
 sec|Gizlice odun getirmesi neyi gösterir?|iyi yürekli olduğunu|hırsız olduğunu;ormanı sevmediğini;üşümediğini|Karşılık beklemedi.
 sec|Victor öyküsünü kaptana neden anlattı?|uyarmak için|para istemek için;gemiyi almak için;eğlendirmek için|{as a warning}
@@ -166,13 +166,13 @@ sec|Yaratığın adsız olması ne anlatıyor olabilir? (çıkarım)|Kimsenin on
 sec|{Modern Prometheus} alt başlığı neyi anımsatır?|sınırı aşan ve bedel ödeyen kişiyi|komik bir uşağı;âşık bir kraliçeyi;tembel bir denizciyi|Ateşi insana veren.
 
 @@ünite testi
-sec|Boşluğa ne gelir? {If you had asked, I ___ yes.}|{would have said}|{will say};{said};{would said}|{would have} + 3. biçim
+sec|Boşluğa ne gelir? {If you had asked, I ___ yes.}|{would have said}|{would said};{will have say};{had said}|{would have} + 3. biçim
 sec|{You shouldn't have gone.} Gitti mi?|Evet, gitti.|Hayır.;Belli değil.;Yarın gidecek.|Gitmemeliydi ama gitti.
 dinle|{It was because of the rain.}|Yağmur yüzündendi.|Yağmur yağmadı.;Yağmurda oldu.;Yağmurdan önceydi.|{because of} + ad
 sirala|“Daha erken gelmeliydin.”|{You should have come earlier.}|{came}|{should have} + 3. biçim
 sec|Boşluğa ne gelir? {Columbus didn't ___ the telephone!}|{invent}|{discover};{abandon};{regret}|Makine icat edilir.
 sec|{consequence} ne demektir?|sonuç|neden;deney;sınır|{Every action has consequences.}
-sec|Frankenstein kimdir?|yaratığı yapan öğrenci|yaratık;gemi kaptanı;yaşlı baba|En yaygın yanlış!
+sec|Frankenstein kimdir?|yaratığı yapan öğrenci|yaratığın kendisi;geminin kaptanı;kör yaşlı baba|En yaygın yanlış!
 dinle|{He was horrified.}|Dehşete düştü.|Çok sevindi.;Çok yoruldu.;Atına bindi.|{Horrified}
 esle|Eşleştir.|{guest}=konuk;{warning}=uyarı;{revenge}=öç;{gentle}=yumuşak huylu||Ünitenin sözcükleri.
 yaz|“Deney” sözcüğünü İngilizce yaz.|{experiment}||{e x p e r i m e n t}
