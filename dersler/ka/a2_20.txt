@@ -1,0 +1,177 @@
+# ünite|A2|20|{გახსოვს?}|Hatırla
+
+@ 1|Dil Bilgisi|Zaman haritası
+resim: foto/1f4c5
+soz: გახსოვს? = Hatırlıyor musun?
+anlat: Bir fiilin dört yüzünü artık tanıyorsun: şimdi, geçmiş, gelecek ve “-meliyim” biçimi.
+soz: ვწერ – დავწერე – დავწერ – უნდა დავწერო = yazıyorum – yazdım – yazacağım – yazmalıyım
+soz: ვყიდულობ – ვიყიდე – ვიყიდი – უნდა ვიყიდო = satın alıyorum – aldım – alacağım – almalıyım
+soz: მივდივარ – წავედი – წავალ – უნდა წავიდე = gidiyorum – gittim – gideceğim – gitmeliyim
+anlat: Küçük farklara bak: {დავწერე} yazdım, {დავწერ} yazacağım. Tek bir {ე} geçmişle geleceği ayırır!
+orn: გუშინ წერილი დავწერე. = Dün mektup yazdım.
+orn: ხვალ წერილს დავწერ. = Yarın mektup yazacağım.
+anlat: Nesneye de bak: geçmişte ek almaz ({წერილი}), gelecekte {-ს} alır ({წერილს}). İşi yapan da değişir: {ნინომ დაწერა} ama {ნინო დაწერს}.
+[dene]
+sec|“Yazacağım” hangisidir?|{დავწერ}|{დავწერე};{ვწერ};{ვწერდი}|Sonda {ე} yok: gelecek.
+sec|Boşluğa ne gelir? {გუშინ ბაზარში ___.} (gittim)|{წავედი}|{წავალ};{მივდივარ};{წავიდე}|{გუშინ} dün demektir.
+dinle|{უნდა წავიდე.}|Gitmeliyim.|Gittim.;Gideceğim.;Gidiyorum.|{უნდა} gereklilik bildirir.
+[test]
+sec|Boşluğa ne gelir? {ხვალ პურს ___.}|{ვიყიდი}|{ვიყიდე};{ვიყიდო};{იყიდა}|{ხვალ} yarın: gelecek.
+sec|Hangi cümle geçmiştedir?|{ნინომ წერილი დაწერა.}|{ნინო წერილს დაწერს.};{ნინო წერილს წერს.};{ნინომ წერილი უნდა დაწეროს.}|{-მ} + eksiz nesne + {დაწერა}
+sirala|“Yarın mektup yazacağım.”|{ხვალ წერილს დავწერ.}|{დავწერე}|Gelecekte nesne {-ს} alır.
+sec|{უნდა ვიყიდო} ne demektir?|satın almalıyım|satın aldım;satın alıyorum;satın alma!|{უნდა} + istek biçimi.
+esle|Eşleştir.|{მივდივარ}=gidiyorum;{წავედი}=gittim;{წავალ}=gideceğim;{წავიდე}=gideyim||Bir fiilin dört yüzü.
+
+@ 2|Dil Bilgisi|Ek haritası
+anlat: Gürcücede küçük ekler büyük iş görür. Hepsi bir arada, tek bir sözcükle: {სახლი} ev.
+soz: სახლში = evde, eve
+soz: სახლზე = evin üstünde; ev hakkında
+soz: სახლთან = evin yanında
+soz: სახლიდან = evden
+soz: სახლამდე = eve kadar
+soz: სახლისთვის = ev için
+anlat: Kişiden gelen şey için {-გან}: {დედისგან} annemden. Araç için {-ით}: {ავტობუსით} otobüsle.
+kon: ნიკა: სად იყავი? = Neredeydin?
+kon: ელენე: ბებიასთან. = Ninemin yanında.
+kon: ნიკა: საიდან მოდიხარ? = Nereden geliyorsun?
+kon: ელენე: ბებიისგან! = Ninemden!
+kon: ნიკა: და ეს ტორტი ვისთვის არის? = Peki bu pasta kimin için?
+kon: ელენე: შენთვის. მაგრამ სახლამდე ვეღარ მოვიტანე ... მთელი. = Senin için. Ama eve kadar getiremedim... bütün olarak.
+soz: ვეღარ = artık … -emedi
+soz: მთელი = bütün
+[dene]
+sec|“Evden” hangisidir?|{სახლიდან}|{სახლში};{სახლთან};{სახლამდე}|{-იდან} -den.
+sec|Pastaya ne olmuş?|Bir parçası yolda yenmiş.|Unutulmuş.;Yanmış.;Satılmış.|{ვეღარ მოვიტანე ... მთელი}
+dinle|{შენთვის}|senin için|senden;seninle;sana kadar|{-თვის} için demektir.
+[test]
+sec|{ავტობუსით} ne demektir?|otobüsle|otobüste;otobüsten;otobüse kadar|{-ით} araç bildirir.
+sec|Boşluğa ne gelir? {ეს წერილი ბებიის___ არის.} (nineden)|{გან}|{თვის};{ზე};{ში}|Kişiden: {-გან}.
+sec|“Okula kadar” hangisidir?|{სკოლამდე}|{სკოლაში};{სკოლიდან};{სკოლასთან}|{-მდე} -e kadar.
+sirala|“Kedi evin yanında.”|{კატა სახლთან არის.}|{სახლში}|{-თან} yanında demektir.
+esle|Eşleştir.|{სახლში}=evde;{სახლიდან}=evden;{სახლთან}=evin yanında;{სახლისთვის}=ev için||Ekler anlamı değiştirir.
+
+@ 3|Konuşma|Küçük bir sunum
+resim: kesif/ok-sinif
+soz: პრეზენტაცია = sunum
+soz: თემა = konu
+soz: მოგიყვებით = size anlatacağım
+soz: პირველ რიგში = öncelikle
+soz: შემდეგ = sonra
+soz: ბოლოს = son olarak
+soz: გმადლობთ ყურადღებისთვის! = İlginiz için teşekkür ederim!
+soz: შეკითხვა = soru
+kon: ლუკა: გამარჯობა! დღეს ჩემს კატაზე მოგიყვებით. = Merhaba! Bugün size kedimi anlatacağım.
+kon: ლუკა: პირველ რიგში, მას მიშკა ჰქვია. = Öncelikle, adı Mişka.
+kon: ლუკა: შემდეგ: მას ყოველდღე თექვსმეტი საათი სძინავს. = Sonra: Her gün on altı saat uyur.
+kon: ლუკა: ბოლოს: როცა მშია, მასაც შია. = Son olarak: Ben acıkınca o da acıkır.
+kon: ლუკა: გმადლობთ ყურადღებისთვის! შეკითხვები გაქვთ? = İlginiz için teşekkürler! Sorunuz var mı?
+kon: ნინო: კი! სად არის შენი საშინაო დავალება? = Evet! Ev ödevin nerede?
+kon: ლუკა: კატამ შეჭამა. = Kedi yedi.
+soz: საშინაო დავალება = ev ödevi
+anlat: Sunumun iskeleti: selam ve konu → {პირველ რიგში} → {შემდეგ} → {ბოლოს} → teşekkür ve sorular. Her bölümde tek düşünce söyle, dinleyenlere bak, yavaş konuş.
+anlat: Şimdi sen konuş: Bir dakikalık bir sunum hazırla: hayvanın, kentin ya da en sevdiğin oyun. Kendini kaydet ve dinle.
+[dene]
+sec|Lukaʼnın konusu ne?|{კატა}|{სკოლა};{ფეხბურთი};{ბებია}|{ჩემს კატაზე მოგიყვებით}
+sec|Sunum nasıl biter?|{გმადლობთ ყურადღებისთვის!}|{პირველ რიგში ...};{შემდეგ ...};{გემრიელად მიირთვით!}|Teşekkürle.
+dinle|{შეკითხვები გაქვთ?}|Sorunuz var mı?|Sorunu sorabilir miyim?;Yanıtınız var mı?;Vaktiniz var mı?|{შეკითხვა} soru demektir.
+[test]
+sec|{ბოლოს} sunumun neresinde söylenir?|sonunda|başında;ortasında;hiçbir yerinde|Son olarak.
+sec|Lukaʼya göre ödevine ne oldu?|Kedi yedi.|Evde kaldı.;Yağmurda ıslandı.;Bitti.|{კატამ შეჭამა.}
+sirala|“İlginiz için teşekkür ederim.”|{დიდი მადლობა ყურადღებისთვის.}|{ყურადღება}|{-თვის} için demektir.
+sec|{თემა} ne demektir?|konu|soru;son;kayıt|Türkçedeki “tema” gibi.
+sec|{კატამ შეჭამა} Neden {კატამ}?|Geçmişte işi yapan {-მ} alır.|Kedi çoğul olduğu için.;Soru olduğu için.;Gelecek olduğu için.|{კატა} + {მ}
+
+@ 4|Yazma|Kendini tanıtan yazı
+resim: foto/1f4dd
+soz: ჩემ შესახებ = benim hakkımda
+soz: დამოუკიდებლად = kendi başına, bağımsız
+soz: ვოცნებობ = hayal kuruyorum
+soz: შევძლებ = yapabileceğim
+oku: გამარჯობა! მე ელიფი ვარ, სტამბოლში ვცხოვრობ. = Merhaba! Ben Elif, İstanbulʼda yaşıyorum.
+oku: ბავშვობაში ძალიან მორცხვი ვიყავი, ახლა კი ბევრს ვლაპარაკობ. = Çocukken çok utangaçtım, şimdiyse çok konuşuyorum.
+oku: თავისუფალ დროს ვხატავ და ქართულს ვსწავლობ. = Boş zamanımda resim yapıyor ve Gürcüce öğreniyorum.
+oku: მომწონს ადამიანები, რომლებიც ბევრს იცინიან. = Çok gülen insanları severim.
+oku: ზაფხულში თბილისში წავალ. = Yazın Tiflisʼe gideceğim.
+oku: მინდა, ბაზარში ქართულად ვილაპარაკო! = Pazarda Gürcüce konuşmak istiyorum!
+soz: მორცხვი = utangaç
+soz: ვილაპარაკო = konuşayım
+soz: იცინიან = gülüyorlar
+anlat: Bu kısa yazıda beş yapı var: geçmiş ({ვიყავი}), şimdi ({ვცხოვრობ}), {რომლებიც}, gelecek ({წავალ}) ve istek ({მინდა ... ვილაპარაკო}). Hepsi bir insanı anlatmaya yetiyor!
+anlat: Şimdi sen yaz: Sekiz cümleyle kendini tanıt: kimsin, çocukken nasıldın, şimdi neler yaparsın, kimleri seversin, gelecekte ne istersin? Yazını sakla. B1 bitince yeniden oku!
+[dene]
+sec|Elif çocukken nasıldı?|{მორცხვი}|{ძლიერი};{ზარმაცი};{ცნობილი}|{ძალიან მორცხვი ვიყავი}
+sec|Yazın nereye gidecek?|{თბილისში}|{ბათუმში};{სოფელში};{სტამბოლში}|{თბილისში წავალ}
+dinle|{ქართულს ვსწავლობ.}|Gürcüce öğreniyorum.|Gürcüce konuşuyorum.;Gürcüce biliyordum.;Gürcüce kitabım var.|{ვსწავლობ} öğreniyorum.
+[test]
+sec|Boşluğa ne gelir? {ადამიანები, ___ ბევრს იცინიან}|{რომლებიც}|{რომელიც};{სადაც};{რომელსაც}|Çoğul: {რომლებიც}.
+sec|{ბავშვობაში} cümlesiyle hangisi uyar?|{მორცხვი ვიყავი}|{თბილისში წავალ};{მინდა წავიდე};{ახლა ვხატავ}|Çocuklukta: geçmiş.
+sirala|“Yazın Tiflisʼe gideceğim.”|{ზაფხულში თბილისში წავალ.}|{წავედი}|{წავალ} gideceğim.
+sec|{თავისუფალი დრო} ne demektir?|boş zaman|iş saati;geçmiş zaman;yaz tatili|Elif bu zamanda resim yapıyor.
+sec|{მინდა ... ვილაპარაკო} neyi bildirir?|isteği|geçmişi;yasağı;karşılaştırmayı|Konuşmak istiyorum.
+
+@ 5|Çeviri|Çeviri atölyesi
+resim: foto/1f4d6
+soz: თარგმანი = çeviri
+soz: სიტყვასიტყვით = sözcüğü sözcüğüne
+anlat: Altın kural: Sözcüğü değil, anlamı çevir! Sözcüğü sözcüğüne çeviri gülünç olabilir:
+orn: ტელეფონი დაჯდა. = Telefonun şarjı bitti. (“Telefon oturdu.” değil)
+orn: მშია. = Acıktım. (tek sözcük, koca bir cümle)
+orn: ნინო მომწონს. = Ninoʼyu beğeniyorum. (Beğenilen {ნინო} eksizdir)
+orn: ათი წლის ვარ. = On yaşındayım.
+orn: დილა მშვიდობისა! = Günaydın! (“Barışın sabahı!” değil)
+anlat: Türkçeden Gürcüceye giderken üç soru sor: 1) Kim yapıyor? Geçmişteyse {-მ/-მა}. 2) Duygu mu? O zaman {მ-, გ-, უ-} kapısı. 3) Hangi küçük ek?
+kon: მასწავლებელი: თარგმნე: „სტუმარი მოვიდა.“ = Türkçeye çevir: “Konuk geldi.”
+kon: გია: „კატამ დავალება შეჭამა!“ = “Kedi ödevi yedi!”
+kon: მასწავლებელი: გია, ეს თარგმანი არ არის! = Gia, bu çeviri değil!
+kon: გია: ვიცი. ეს ახსნაა. = Biliyorum. Bu açıklama.
+soz: თარგმნე! = Çevir!
+soz: ახსნა = açıklama
+[dene]
+sec|“Acıktım.” nasıl çevrilir?|{მშია.}|{მე შია ვარ.};{შიმშილი ვარ.};{მცივა.}|Tek sözcük yeter.
+sec|{ტელეფონი დაჯდა.} doğru çevirisi hangisidir?|Telefonun şarjı bitti.|Telefon oturdu.;Telefon düştü.;Telefon çaldı.|Anlamı çevir.
+dinle|{თარგმნე!}|Çevir!|Oku!;Yaz!;Dinle!|{თარგმანი} çeviri ile akraba.
+[test]
+sec|“Kitabı Luka aldı.” hangisidir?|{წიგნი ლუკამ იყიდა.}|{წიგნს ლუკა იყიდა.};{წიგნმა ლუკა იყიდა.};{წიგნი ლუკას იყიდა.}|Geçmişte yapan {-მ}, nesne eksiz.
+sec|“Çayı seviyorum.” hangisidir?|{ჩაი მიყვარს.}|{ჩაის მიყვარს.};{მე ჩაის ვარ.};{ჩაიმ მიყვარს.}|Sevilen şey eksizdir.
+sirala|“Seni çok özledim.”|{შენ ძალიან მომენატრე.}|{მიხარია}|{მომენატრე} seni özledim demektir.
+sec|{ბინა} sözcüğünü nasıl çevirirsin?|daire|bina;bin;bıçak|Yalancı dost!
+sec|İyi bir çevirmen neyi çevirir?|anlamı|yalnız sözcükleri;yalnız harfleri;yalnız sesleri|Altın kural.
+
+@ 6|Okuma|Gürcüce günlüğüm: İkinci defter
+resim: foto/1f4d3
+soz: რვეული = defter|foto/1f4d3
+soz: დავიბენი = şaşırdım, kafam karıştı
+soz: თარჯიმანი = sözlü çevirmen
+soz: ვამაყობ = gurur duyuyorum
+oku: დღეს მეორე რვეული დავამთავრე. = Bugün ikinci defteri bitirdim.
+oku: ერთი წლის წინ მხოლოდ მოკლე წინადადებები ვიცოდი. = Bir yıl önce yalnız kısa cümleler biliyordum.
+oku: გუშინ ქუჩაში ქართველმა ტურისტმა მკითხა: „სად არის მუზეუმი?“ = Dün sokakta Gürcü bir turist bana “Müze nerede?” diye sordu.
+oku: თავიდან დავიბენი, მაგრამ მერე ვუთხარი: „პირდაპირ წადით, მერე მარჯვნივ!“ = Önce şaşırdım, ama sonra ona “Düz gidin, sonra sağa!” dedim.
+oku: მან თქვა, ძალიან კარგად ლაპარაკობო! = “Çok iyi konuşuyorsun!” dedi.
+oku: ძალიან ვამაყობ! მაგრამ მუზეუმი მარცხნივ იყო ... = Çok gururluyum! Ama müze soldaydı...
+soz: წინადადება = cümle
+soz: მკითხა = bana sordu
+soz: ვუთხარი = ona dedim
+anlat: Tebrikler! A2ʼyi tamamladın. Şimdi seni kırk soruluk bitirme sınavı bekliyor. Ondan sonra B1: daha uzun metinler, gerçek edebiyat ve kendi görüşlerin!
+[dene]
+sec|Turist ne sordu?|müzenin yerini|saati;adını;hava durumunu|{სად არის მუზეუმი?}
+sec|Müze gerçekte neredeydi?|{მარცხნივ}|{მარჯვნივ};{პირდაპირ};{შორს}|{მუზეუმი მარცხნივ იყო}
+dinle|{ძალიან ვამაყობ!}|Çok gururluyum!|Çok üzgünüm!;Çok yorgunum!;Çok şaşkınım!|{ვამაყობ} gurur duyuyorum.
+[test]
+sec|{კარგად ლაპარაკობო} kimin sözüdür?|turistin|yazarın;öğretmenin;rehberin|{მან თქვა ... -ო}
+sec|Yazar bir yıl önce neyi biliyordu?|kısa cümleleri|uzun romanları;hiçbir şeyi;bütün şiirleri|{მოკლე წინადადებები}
+sirala|“Bugün ikinci defteri bitirdim.”|{დღეს მეორე რვეული დავამთავრე.}|{რვეულს}|Geçmişte nesne ek almaz.
+sec|{მარჯვნივ} sözcüğünün karşıtı hangisidir?|{მარცხნივ}|{პირდაპირ};{ახლოს};{ზემოთ}|Sağa ve sola.
+sec|Yazar yanlış yol göstermesine karşın neden gururlu?|Gürcüce konuşabildiği için.|Müzeyi gezdiği için.;Para kazandığı için.;Turisti tanıdığı için.|Yanlış yapmak öğrenmenin parçasıdır.
+
+@@ünite testi
+sec|Boşluğa ne gelir? {ხვალ თბილისში ___.}|{წავალ}|{წავედი};{წავიდა};{მივდიოდი}|Yarın: gelecek.
+sec|Boşluğa ne gelir? {ნინო___ ტორტი გააკეთა.}|{მ}|{ს};{ს-თვის};{ზე}|Geçmişte yapan {-მ}.
+dinle|{უნდა დავწერო.}|Yazmalıyım.|Yazdım.;Yazacağım.;Yazma!|{უნდა} gereklilik.
+sirala|“Bu mektup ninemden.”|{ეს წერილი ბებიისგან არის.}|{ბებია}|{-გან} kişiden.
+sec|{სკოლიდან} ne demektir?|okuldan|okula;okulda;okul için|{-იდან} -den.
+sec|Sunumda ilk hangisi söylenir?|{პირველ რიგში}|{ბოლოს};{გმადლობთ ყურადღებისთვის};{შეკითხვები გაქვთ?}|Öncelikle.
+dinle|{ბავშვობაში მორცხვი ვიყავი.}|Çocukken utangaçtım.|Çocuklar utangaçtır.;Çocukken yaramazdım.;Şimdi utangacım.|{მორცხვი} utangaç.
+sec|“Günaydın!” sözcüğü sözcüğüne ne demektir? {დილა მშვიდობისა!}|barışın sabahı|güzel güneş;erken uyanış;yeni gün|Anlamı çevir!
+esle|Eşleştir.|{თემა}=konu;{შეკითხვა}=soru;{თარგმანი}=çeviri;{რვეული}=defter||Ünitenin sözcükleri.
+yaz|“Defter” sözcüğünü Gürcüce yaz.|{რვეული}||{რ ვ ე უ ლ ი}
