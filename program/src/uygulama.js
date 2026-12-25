@@ -41,11 +41,11 @@ function Uygulama(kok) {
     if (!yol.length) { diller(); return; }
     const dil = yol[0]; if (!DILLER[dil]) { git([], true); return; }
     let D; try { D = await hazirla(dil); } catch (e) { if (n === no) hata(e); return; } if (n !== no) return;
-    const s = { undefined: dilSayfa, dersler: yol.length > 4 ? dersAc : yol.length === 4 ? unite : dersler, sinav: yol.length > 3 ? sinavAc : sinavlar, alfabe: alfabe, oyun: yol.length > 2 ? oyunAc : oyunlar }[yol[1]];
+    const s = { undefined: dilSayfa, dersler: yol.length > 4 ? dersAc : yol.length === 4 ? unite : dersler, sinav: yol.length > 3 ? sinavAc : sinavlar, alfabe: alfabe, oyun: yol.length > 2 ? oyunAc : oyunlar, diyalog: yol.length > 2 ? diyalogAc : diyaloglar }[yol[1]];
     try { await (s || dilSayfa)(D, dil, n); } catch (e) { if (n === no) hata(e); }
     if (n === no) window.scrollTo(0, 0);
   }
-  function hata(e) { temizle(); if (Kaynak.gom.yalniz) { const k = cerceve('Denemede yok', true); h('p', { class: 'ack' }, k, 'Bu deneme sayfasına yalnız ilk iki ünite kondu. Programın kendisinde hepsi var.'); return; } const k = cerceve('Bir sorun oldu', true); h('p', { class: 'ack' }, k, 'Bu bölümün dosyası bulunamadı ya da okunamadı. Programın bütün klasörünün birlikte durduğundan emin ol.'); h('p', { class: 'ack' }, k, 'Ayrıntı: ' + (e && e.message || e)); }
+  function hata(e) { temizle(); if (Kaynak.gom.yalniz) { const k = cerceve('Denemede yok', true); h('p', { class: 'ack' }, k, 'Bu deneme sayfasına ilk iki ünite ile birkaç diyalog kondu. Programın kendisinde hepsi var.'); return; } const k = cerceve('Bir sorun oldu', true); h('p', { class: 'ack' }, k, 'Bu bölümün dosyası bulunamadı ya da okunamadı. Programın bütün klasörünün birlikte durduğundan emin ol.'); h('p', { class: 'ack' }, k, 'Ayrıntı: ' + (e && e.message || e)); }
 
   /* ---- dilin verisi ---- */
   const seviye = {};
@@ -53,7 +53,7 @@ function Uygulama(kok) {
   function kur(dil, sozluk, S) {   /* S: { ses:{sözcük:karma}, harf:{ა:{w,v}}, harfSes:{ა:karma}, ornek:{…}, oyun:[[sözcük,Türkçe,resim]] } */
     const tem = function (t) { return t.replace(/…/g, '...').replace(/\s+/g, ' ').trim(); };
     return { dil: dil, sozluk: sozluk, harf: S.harf, ornek: S.ornek, resim: Kaynak.resim, harfSes: function (c) { return Kaynak.ses((S.harfSes || {})[c]); }, sozSes: function (s) { return Kaynak.ses(S.ses[s]); },
-      ses: function (t, kim) { const a = tem(t), M = seviye[dil] || {}; return Kaynak.ses(kim ? M[a + '|' + kim] : M[a] || S.ses[a]); }, oyun: S.oyun.map(function (x) { return { s: x[0], t: x[1], r: Kaynak.resim(x[2]) }; }) };
+      sesKarma: Kaynak.ses, ses: function (t, kim) { const a = tem(t), M = seviye[dil] || {}; return Kaynak.ses(kim ? M[a + '|' + kim] : M[a] || S.ses[a]); }, oyun: S.oyun.map(function (x) { return { s: x[0], t: x[1], r: Kaynak.resim(x[2]) }; }) };
   }
   async function sesler(dil, k) { seviye[dil] = await Kaynak.veri('ses_' + dil + '_' + k).catch(function () { return {}; }); }
 
@@ -101,7 +101,7 @@ function Uygulama(kok) {
     P('dersler', '1f4da', 'Dersler', 'A1–C2 arası konular', function () { git([dil, 'dersler', s ? s.k : 'a1']); });
     if (dil === 'ka') P('alfabe', '270f', 'Alfabe', '33 harfi dinle, izle, yaz', function () { git([dil, 'alfabe']); });
     P('oyun', '1f9e9', 'Oyunlar', 'Oynayarak pekiştir', function () { git([dil, 'oyun']); });
-    P('diyalog', '1f4ac', 'Diyaloglar', '200 yerde karşılıklı konuşma'); P('oku', '1f4d6', 'Oku ve dinle', 'Kısa öykü ve fıkralar'); P('kesfet', '1f9ed', 'Keşfet', 'Yerleri gez, sözcükleri öğren');
+    P('diyalog', '1f4ac', 'Diyaloglar', '200 yerde karşılıklı konuşma', function () { git([dil, 'diyalog']); }); P('oku', '1f4d6', 'Oku ve dinle', 'Kısa öykü ve fıkralar'); P('kesfet', '1f9ed', 'Keşfet', 'Yerleri gez, sözcükleri öğren');
     P('sozluk', '1f4d8', 'Sözlük', dil === 'ka' ? 'Gürcüce ↔ Türkçe' : 'İngilizce ↔ Türkçe'); P('sinav', '1f4dd', 'Sınavlar', 'Ara sınavlar ve bitirme sınavları', function () { git([dil, 'sinav', s ? s.k : 'a1']); });
     P('yarisma', '1f3c6', 'Yarışma', dil === 'ka' ? 'Gürcistan’ı tanıyor musun?' : 'İngiltere’yi tanıyor musun?');
   }
@@ -147,6 +147,26 @@ function Uygulama(kok) {
     const dz = yol[2] = D[yol[2]] ? yol[2] : 'a1', k = cerceve('Sınavlar', true, dil), P = puanlar(dil), L = function (d) { return D[d].ara.concat(D[d].bitirme || []); };
     sekmeler(k, D, dil, 'sinav', function (d) { return L(d).filter(function (u) { return P[d + '_' + u.n]; }).length + ' / ' + L(d).length; }); h('h2', { class: 'dzad' }, k, dz.toUpperCase() + ' · ' + DUZEY[dz]); h('p', { class: 'ack' }, k, 'Her ara sınav beş üniteyi, bitirme sınavı bütün düzeyi kapsar. İstediğin zaman yeniden girebilirsin.');
     const g = h('div', { class: 'liste' }, k); L(dz).forEach(function (u) { const p = P[dz + '_' + u.n], c = dugme(g, p ? 'ok' : '', 'sinav-' + u.n, function () { git([dil, 'sinav', dz, u.n]); }); img(c, u.n === 'bitirme' ? '1f3c6' : '1f4dd'); const s = h('span', {}, c); h('b', {}, s, u.tr); h('small', {}, s, u.s + ' soru, geçmek için ' + gecme(u.s) + ' doğru'); if (p) h('em', {}, c, p + ' / ' + u.s); });
+  }
+
+  /* ---- diyaloglar ---- */
+  const YER = { ev: 'Evde', se: 'Şehirde', yi: 'Yiyecek ve içecek', gi: 'Giyim', ok: 'Okulda', is: 'İş başında', ul: 'Yolda', vu: 'Sağlık', do: 'Doğada', dz: 'Deniz kıyısında', mv: 'Mevsimler', hv: 'Hayvanlarla', sa: 'Sanat ve eğlence', mu: 'Müzik', sp: 'Spor', ku: 'Kutlamalar', 'x-': 'Aile', ma: 'Masal dünyası', uz: 'Uzay' };
+  const kucuk = function (id) { return Kaynak.resim('kucuk/' + id.replace(/-2$/, '')); }, suzgec = {};
+  async function diyaloglar(D, dil, n) {
+    const B = await Kaynak.veri('diyalog_' + dil); if (n !== no) return; const k = cerceve('Diyaloglar', true, dil), P = Depo.al('diy_' + dil) || {}, f = suzgec[dil] = suzgec[dil] || { sev: '', yer: '' };
+    const a = h('div', { class: 'suz' }, k), dz = h('div', { class: 'cip', role: 'group', 'aria-label': 'Düzey' }, a); [''].concat(['A1', 'A2', 'B1', 'B2'].filter(function (s) { return B.some(function (x) { return x[1] === s; }); })).forEach(function (s) { const b = dugme(dz, '', 'sev-' + s, function () { f.sev = s; ciz_(); }); b.textContent = s || 'Hepsi'; b.dataset.s = s; });
+    const y = h('select', { 'aria-label': 'Yer', 'data-is': 'yer' }, a); h('option', { value: '' }, y, 'Bütün yerler'); Object.keys(YER).forEach(function (x) { if (B.some(function (z) { return z[0].slice(0, 2) === x; })) h('option', { value: x }, y, YER[x]); }); y.value = f.yer; y.onchange = function () { f.yer = y.value; ciz_(); };
+    const say_ = h('p', { class: 'ack' }, k), g = h('div', { class: 'sahneler' }, k);
+    function ciz_() {
+      dz.querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.s === f.sev)); }); const L = B.filter(function (x) { return (!f.sev || x[1] === f.sev) && (!f.yer || x[0].slice(0, 2) === f.yer); }); say_.textContent = L.length + ' diyalog' + (say(P) ? ', ' + L.filter(function (x) { return P[x[0]]; }).length + ' tanesini dinledin' : ''); g.textContent = '';
+      L.forEach(function (x) { const b = dugme(g, 'sahnek' + (P[x[0]] ? ' ok' : ''), 'diy-' + x[0], function () { git([dil, 'diyalog', x[0]]); }); h('img', { src: kucuk(x[0]), alt: '', loading: 'lazy', draggable: 'false' }, b); const s = h('span', {}, b); h('b', { lang: dil }, s, x[2]); h('span', {}, s, x[3]); h('small', {}, s, x[1] + ' · ' + x[4] + ' kişi' + (P[x[0]] ? ' · dinledin' : '')); });
+    }
+    ciz_();
+  }
+  async function diyalogAc(D, dil, n) {
+    const id = yol[2], r = await Promise.all([Kaynak.veri('diy_' + dil + '_' + id), Kaynak.veri('diyalog_' + dil), sesler(dil, 'a1')]); if (n !== no) return; const B = r[1], f = suzgec[dil] || {}, L = B.filter(function (x) { return (!f.sev || x[1] === f.sev) && (!f.yer || x[0].slice(0, 2) === f.yer); }), i = L.findIndex(function (x) { return x[0] === id; }), s = i >= 0 && L[i + 1];
+    simgeli(dugme(h('div', { class: 'tek tam' }, kok), 'yuv', 'geri', function () { git([dil, 'diyalog']); }), 'geri', 'Diyaloglar');
+    acik = Diyalog(h('div', {}, kok), r[0], V, { dinlendi: function () { const P = Depo.al('diy_' + dil) || {}; P[id] = 1; Depo.yaz('diy_' + dil, P); }, sonraki: s ? function () { git([dil, 'diyalog', s[0]]); } : null });
   }
 
   /* ---- alfabe ve oyunlar ---- */
