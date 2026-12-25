@@ -17,12 +17,12 @@ soz: beg the question = kanıtlanacak şeyi kanıt saymak
 [dene]
 sec|“Öncül” hangisidir?|{premise}|{promise};{conclusion};{province}|Sonuçtan önce gelir.
 sec|Hangisi kanıtlanacak şeyi kanıt sayar?|{He is honest because he says so.}|{He is late because the bus broke down.};{It is wet because it rained.};{She is tired because she ran.}|{beg the question}
-dinle|{It does not follow that it has rained.}|Yağmur yağdığı sonucu çıkmaz.|Yağmur bizi izliyor.;Yağmurdan sonra çıktık.;Yağmur yağmayacak.|{it follows that}
+dinle|{It does not follow that it has rained.}|Yağmur yağdığı sonucu çıkmaz.|Bu yağmur bütün gün bizi izliyor.;Yağmur dinince hep birlikte çıktık.;Bugün artık hiç yağmur yağmayacak.|{it follows that}
 [test]
 sec|Penguen savı nedir?|{valid but not sound}|{sound but not valid};{neither valid nor an argument};{a proverb}|Mantığı geçerli, öncülü yanlış.
 sec|En güçlü bağı hangi fiil kurar?|{entail}|{suggest};{hint};{mention}|Zorunlu kılar.
 sirala|“Yer ıslaksa yağmur yağmış olabilir.”|{If the ground is wet it may have rained.}|{must}|{may have} + 3. biçim
-sec|Fiil seçimi neden dürüstlük işidir? (çıkarım)|{a strong verb claims more proof than we may have}|{long verbs are rude};{verbs are always true};{readers skip them}|Güçlü fiil, elimizdekinden çok kanıt iddia eder.
+sec|Fiil seçimi neden dürüstlük işidir? (çıkarım)|{a strong verb claims more proof than we may have}|{long verbs are always rude to the reader};{every verb is true by its very nature};{most readers skip the verbs anyway}|Güçlü fiil, elimizdekinden çok kanıt iddia eder.
 esle|Eşleştir.|{valid}=geçerli;{sound}=sağlam;{conclusion}=sonuç;{entail}=gerektirmek||Mantık.
 
 @ 2|Dil Bilgisi|Samandan adam, çelikten adam
@@ -39,12 +39,12 @@ orn: Win against the best of them, or do not say that you have won. = En iyileri
 [dene]
 sec|Karşı savı en güçlü biçimiyle kurmaya ne denir?|{steel man}|{straw man};{scapegoat};{footnote}|Çelikten adam.
 sec|{Have I put it fairly?} neyi sorar?|adil özetleyip özetlemediğimi|adil paylaşıp paylaşmadığımı;fuara gidip gitmediğimi;haklı olup olmadığımı|{put it}: dile getirmek
-dinle|{A reasonable person might say so.}|Aklı başında biri böyle diyebilir.|Akıllı insanlar susar.;Bunu kimse söylemez.;Nedenini söyle.|Kalıp.
+dinle|{A reasonable person might say so.}|Aklı başında biri böyle diyebilir.|Akıllı insanlar hiçbir zaman konuşmaz.;Böyle bir şeyi hiç kimse söylemez.;Bana bunun nedenini hemen söyle.|Kalıp.
 [test]
-sec|{So you want children to learn nothing!} neden hiledir?|{it replaces the view with a sillier one}|{it is a question};{it uses a statistic};{it agrees too quickly}|Görüşü saçmasıyla değiştirir.
-sec|Çelikten adam yapmanın en “pahalı” kazancı nedir? (çıkarım)|{discovering that you were wrong}|{a louder voice};{a longer speech};{a new enemy}|Yanıldığını görmek.
+sec|{So you want children to learn nothing!} neden hiledir?|{it replaces the view with a sillier one}|{it is a question and not a statement};{it uses a statistic nobody has heard};{it agrees with the other side too quickly}|Görüşü saçmasıyla değiştirir.
+sec|Çelikten adam yapmanın en “pahalı” kazancı nedir? (çıkarım)|{discovering that you were wrong}|{getting a much louder voice};{giving a much longer speech};{making one more new enemy}|Yanıldığını görmek.
 sirala|“Bu görüşün en güçlü biçimi şudur.”|{The strongest form of this view is this.}|{strong}|Üstünlük: {the strongest}
-sec|Zayıf biçimini yıkmak neden zafer değildir? (çıkarım)|{the real argument is still standing}|{the judge is absent};{straw is cheap};{victory needs a prize}|Asıl sav hâlâ ayaktadır.
+sec|Zayıf biçimini yıkmak neden zafer değildir? (çıkarım)|{the real argument is still standing}|{the judge has already gone home};{straw is cheap and burns easily};{a victory always needs a prize}|Asıl sav hâlâ ayaktadır.
 esle|Eşleştir.|{refute}=çürütmek;{charitable}=iyi niyetli;{reasonable}=makul;{fairly}=adilce||İki heykel.
 
 @ 3|Sözcük|Özgürlük, kanıt, yanılgı
@@ -68,12 +68,12 @@ orn: Nobody is infallible, and that includes the person who says so. = Kimse yan
 [dene]
 sec|“İtiraz” hangisidir?|{objection}|{object lesson};{motion};{certainty}|Karşı çıkış.
 sec|{motion} münazarada nedir?|önerge|devinim;duygu;oy pusulası|Tartışılan cümle.
-dinle|{Nobody is infallible.}|Kimse yanılmaz değildir.|Kimse düşmedi.;Kimse suçlu değil.;Herkes haklıdır.|Bu cümle de!
+dinle|{Nobody is infallible.}|Kimse yanılmaz değildir.|O gün hiç kimse düşmedi.;Burada hiç kimse suçlu değil.;Bu konuda herkes haklıdır.|Bu cümle de!
 [test]
 sec|{dissent} kök olarak ne demektir?|ayrı duyumsamak|yüksek sesle konuşmak;aşağı inmek;geri dönmek|{dis- + sentire}
-sec|Yanılmaz olduğunu düşünen neden düzeltilemez? (çıkarım)|{he will not hear the correction as one}|{he is always silent};{he has no opinions};{he lives far away}|Düzeltmeyi düzeltme diye duymaz.
+sec|Yanılmaz olduğunu düşünen neden düzeltilemez? (çıkarım)|{he will not hear the correction as one}|{he is always silent in a discussion};{he has no opinions about anything};{he lives too far away to be reached}|Düzeltmeyi düzeltme diye duymaz.
 sirala|“Rakibinin itirazını dikkatle dinledi.”|{She listened carefully to her opponent's objection.}|{heard}|{listen to}
-sec|{concession} iyi bir savda neden zayıflık değildir?|{it shows that the speaker can weigh evidence}|{it ends the debate};{it hides the claim};{it flatters the judge}|Kanıtı tartabildiğini gösterir.
+sec|{concession} iyi bir savda neden zayıflık değildir?|{it shows that the speaker can weigh evidence}|{it brings the whole debate to an end};{it hides the real claim from everyone};{it flatters the judge at the right time}|Kanıtı tartabildiğini gösterir.
 esle|Eşleştir.|{liberty}=özgürlük;{opponent}=rakip;{bias}=yanlılık;{motion}=önerge||Münazara.
 
 @ 4|Konuşma|Münazara: Yer değiştirin!
@@ -101,13 +101,13 @@ anlat: Not: Sayılar ve hayvanat bahçesi bu ders için uyduruldu. Gerçek bir t
 anlat: Şimdi sen konuş: Bir arkadaşınla konu seç (okul üniforması, evde hayvan). İkişer dakika konuşun, sonra yer değiştirin. Kural: Karşı tarafın en iyi cümlesiyle başla.
 [dene]
 sec|Önerge neydi?|{to close the zoo}|{to buy a tiger};{to change the chairs};{to plant a forest}|{This house would …}
-sec|Hocanın kuralı nedir?|{begin with the other side's best sentence}|{speak louder each time};{never use numbers};{let the judge speak first}|En iyi cümleyle başla.
+sec|Hocanın kuralı nedir?|{begin with the other side's best sentence}|{speak a little louder each time you stand up};{never use any numbers in a speech};{let the judge speak before both teams}|En iyi cümleyle başla.
 dinle|{Now change chairs.}|Şimdi yer değiştirin.|Sandalyeleri kaldırın.;Şimdi oturun.;Fikrinizi değiştirmeyin.|Dönüm noktası.
 [test]
-sec|{It's the receipt} benzetmesi ne anlatır? (çıkarım)|{the zoo records a loss we have already paid for}|{the ticket is expensive};{the tiger was bought};{the shop is closed}|Yitirdiğimizin belgesi.
-sec|Tariqʼin eklediği cümle Meganʼın savını nasıl güçlendirir?|{it answers his own first argument}|{it changes the motion};{it repeats her words only};{it attacks the coach}|Kendi savına yanıt verir.
+sec|{It's the receipt} benzetmesi ne anlatır? (çıkarım)|{the zoo records a loss we have already paid for}|{the ticket for the zoo has become very expensive};{the tiger was bought in a shop with a receipt};{the shop at the zoo gate is closed today}|Yitirdiğimizin belgesi.
+sec|Tariqʼin eklediği cümle Meganʼın savını nasıl güçlendirir?|{it answers his own first argument}|{it changes the motion of the debate};{it repeats her own words exactly};{it attacks the coach and not the case}|Kendi savına yanıt verir.
 sirala|“Kimse kazanmadı ama herkes bir şey öğrendi.”|{Nobody won but everyone learned something.}|{anything}|Olumlu: {something}
-sec|“Şimdi düşünmeye başlayabiliriz” ne demektir? (çıkarım)|{thinking begins when both cases are at full strength}|{the debate was useless};{the coach was asleep};{the tiger must decide}|İki sav da en güçlü hâlindeyken.
+sec|“Şimdi düşünmeye başlayabiliriz” ne demektir? (çıkarım)|{thinking begins when both cases are at full strength}|{the whole debate was a complete waste of time for everyone};{the coach was asleep and heard nothing of what they said};{in the end only the tiger can decide}|İki sav da en güçlü hâlindeyken.
 esle|Eşleştir.|{debate}=münazara;{species}=tür;{receipt}=fiş;{coach}=çalıştırıcı||Münazara.
 
 @ 5|Okuma|{The Case Against My Mother}
@@ -143,14 +143,14 @@ anlat: Son dönüş: En güçlü karşı savı bilen kişi, ikisinden birini se�
 orn: She had been preparing that second page for years. = O ikinci sayfayı yıllardır hazırlıyordu.
 anlat: Şimdi sen yaz: Yirmi–yirmi beş cümle: İnandığın bir şeyin karşı savını en güçlü biçimiyle yaz (yarısı). Sonra “kâğıdı çevir”: Karşı savı çürütmeden, onu da içine alan bir öneri getir.
 [dene]
-sec|Anyaʼnın savunmak zorunda olduğu görüş neydi?|{that the library should be closed}|{that nurses should read};{that the clinic is too big};{that buses are late}|{For}
+sec|Anyaʼnın savunmak zorunda olduğu görüş neydi?|{that the library should be closed}|{that every nurse should read more};{that the new clinic is far too big};{that the evening buses are late}|{For}
 sec|Kütüphane gerçekte kaç hemşire kadar maliyetliydi?|{three}|{two};{eleven};{six}|Annesi düzeltir.
-dinle|{If you're going to use it, use the real one.}|Kullanacaksan gerçeğini kullan.|Gerçeği kullanma.;Onu kullanırsan kırılır.;Gerçek olan benim.|Sayı üzerine.
+dinle|{If you're going to use it, use the real one.}|Kullanacaksan gerçeğini kullan.|Gerçeğini sakın hiçbir yerde kullanma.;Onu böyle kullanırsan hemen kırılır.;Buradaki tek gerçek olan benim.|Sayı üzerine.
 [test]
-sec|{That's a man on a bus} ne demektir? (çıkarım)|{it is an opinion repeated without thought}|{it is a famous speech};{it is about transport};{it is a true story}|Düşünmeden yinelenen görüş.
+sec|{That's a man on a bus} ne demektir? (çıkarım)|{it is an opinion repeated without thought}|{it is a famous speech from an old film};{it is a remark about public transport};{it is a true story about a neighbour}|Düşünmeden yinelenen görüş.
 sec|Annenin karşı savı yıllardır taşıdığını hangi kanıt gösterir?|{That's the one that keeps me awake.}|{Read me what you've got.};{She went on peeling a potato.};{In March the council met.}|Kanıt hangisi?
-sec|Sayıyı neden kendi aleyhine düzeltir? (çıkarım)|{a case won against false numbers is worth nothing}|{she cannot count};{she wants to lose her job};{she dislikes nurses}|Yanlış sayıya karşı kazanmak değersizdir.
-sec|{the best case for closing me} sözünü iki türlü okuyabiliriz. Nasıl?|{as a clever tactic and as a painful honesty}|{as a recipe and as a map};{as a joke and as a price};{as a dream and as a law}|İki okuma: taktik ve acı dürüstlük.
+sec|Sayıyı neden kendi aleyhine düzeltir? (çıkarım)|{a case won against false numbers is worth nothing}|{she has never learned to count large numbers};{she is tired of her job and wants to lose it};{she dislikes the nurses and their new clinic}|Yanlış sayıya karşı kazanmak değersizdir.
+sec|{the best case for closing me} sözünü iki türlü okuyabiliriz. Nasıl?|{as a clever tactic and as a painful honesty}|{as a recipe for soup and as a map of the town};{as a private joke and as the price of a book};{as a strange dream and as an old law}|İki okuma: taktik ve acı dürüstlük.
 sirala|“Annem kâğıdı çevirdi ve yeniden başladı.”|{My mother turned the paper over and began again.}|{begun}|Geçmiş: {began}
 
 @ 6|Edebiyat|{John Stuart Mill}: “Özgürlük Üzerine”
@@ -175,12 +175,12 @@ anlat: Şimdi sen yaz: Yirmi cümlelik felsefi deneme: “Yanlış olduğundan e
 [dene]
 sec|“Özgürlük Üzerine” hangi yıl yayımlandı?|1859|1726;1920;1946|Eşinin ölümünden sonra.
 sec|Kitap kime adandı?|{Harriet, his wife}|{the East India Company};{Henry James};{his father}|Birlikte çalışmışlardı.
-dinle|{He who knows only his own side of the case, knows little of that.}|Davanın yalnız kendi tarafını bilen, onu da az bilir.|Kendini bilen herkesi bilir.;Dava az bilinen biriyle ilgili.;Kendi tarafını bilen kazanır.|Mill.
+dinle|{He who knows only his own side of the case, knows little of that.}|Davanın yalnız kendi tarafını bilen, onu da az bilir.|Kendini iyi bilen insan, yanındaki herkesi de iyi bilir.;Bu dava, kimsenin pek az tanıdığı biriyle ilgilidir.;Kendi tarafını iyi bilen, davayı her zaman kazanır.|Mill.
 [test]
-sec|Bütünüyle yanlış bir görüşü dinlemenin yararı nedir?|{it keeps our own belief awake}|{it proves we are kind};{it fills the time};{it makes it true}|Kendi inancımızı uyanık tutar.
-sec|Millʼin ilkesini Millʼe uygulamak ne gösterir? (çıkarım)|{an idea can be larger than its author}|{his book is worthless};{ideas belong to companies};{authors are infallible}|Düşünce, sahibinden büyük olabilir.
+sec|Bütünüyle yanlış bir görüşü dinlemenin yararı nedir?|{it keeps our own belief awake}|{it proves that we are kind};{it fills the empty time};{it makes that view true}|Kendi inancımızı uyanık tutar.
+sec|Millʼin ilkesini Millʼe uygulamak ne gösterir? (çıkarım)|{an idea can be larger than its author}|{his famous book is completely worthless};{every idea belongs to a large company};{authors never make any mistakes}|Düşünce, sahibinden büyük olabilir.
 sirala|“Hiç sorgulanmayan görüş uykuya dalar.”|{An opinion that is never questioned falls asleep.}|{sleeping}|{fall asleep}
-sec|{the harm principle} neden tartışmayı bitirmez? (çıkarım)|{people disagree about what counts as harm}|{it has no author};{it is written in Latin};{harm never happens}|Neyin zarar sayılacağında ayrılık var.
+sec|{the harm principle} neden tartışmayı bitirmez? (çıkarım)|{people disagree about what counts as harm}|{the principle has no known author};{it was written in Latin long ago};{real harm never happens to anybody}|Neyin zarar sayılacağında ayrılık var.
 esle|Eşleştir.|{philosopher}=filozof;{truth}=hakikat;{harm}=zarar;{dedicate}=adamak||Mill dersi.
 
 @@ünite testi
@@ -190,7 +190,7 @@ dinle|{Have I put it fairly?}|Adil özetledim mi?|Doğru yere mi koydum?;Fuarda 
 sirala|“Öncüller doğruysa sonuç da doğrudur.”|{If the premises are true the conclusion is true.}|{premise}|Çoğul özne: {are}
 sec|“İnsanlar yanılabilir” cümlesine en uygun ad nedir?|{fallible}|{infallible};{valid};{certain}|{in-}: olumsuz
 sec|Tartışmada ödün vermek neyi kazandırır?|{trust}|{time only};{applause always};{silence}|Güven.
-sec|Öyküde annenin önerisi nasıl bir yoldu?|{a third way that kept both needs}|{a complete surrender};{an attack on the clinic};{a change of subject}|Üçüncü yol.
+sec|Öyküde annenin önerisi nasıl bir yoldu?|{a third way that kept both needs}|{a complete surrender of the library};{an open attack on the new clinic};{a clever change of subject}|Üçüncü yol.
 dinle|{I drew the wrong side.}|Kurada bana yanlış taraf çıktı.|Yanlış yere resim çizdim.;Yanlış yandan geldim.;Karşı taraf haksız.|{draw}: kura çekmek
 esle|Eşleştir.|{nurse}=hemşire;{budget}=bütçe;{peel}=soymak;{sheet}=yaprak||Ünitenin sözcükleri.
 yaz|“İtiraz” sözcüğünü İngilizce yaz.|{objection}||{o b j e c t i o n}

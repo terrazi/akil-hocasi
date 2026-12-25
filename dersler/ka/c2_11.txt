@@ -39,12 +39,12 @@ soz: მარტივი = basit, yalın
 [dene]
 sec|“Para cezası” hangisidir?|{ჯარიმა}|{ვადა};{ქირა};{მხარე}|Gecikirsen ödersin.
 sec|Yalınlaştırmanın ilk adımı nedir?|{სახელი ზმნად ვაქციოთ}|{სიტყვები დავამატოთ};{თარიღი წავშალოთ};{სათაური გავზარდოთ}|Adı fiile çevirmek.
-dinle|{თუ დროზე არ გადაიხდით, ჯარიმას გადაიხდით.}|Zamanında ödemezseniz ceza ödersiniz.|Zamanınız kalmadı.;Ceza ödemeyeceksiniz.;Ödeme için erken.|Yalın.
+dinle|{თუ დროზე არ გადაიხდით, ჯარიმას გადაიხდით.}|Zamanında ödemezseniz ceza ödersiniz.|Ödeme yapmak için artık zamanınız kalmadı.;Geç ödeseniz bile hiç ceza ödemeyeceksiniz.;Bu ödemeyi yapmak için daha çok erken.|Yalın.
 [test]
-sec|“Taraf” yerine “siz” yazmak ne değiştirir? (çıkarım)|{მკითხველი პასუხისმგებლობას თავის თავზე ხედავს}|{კანონი უქმდება};{ჯარიმა მცირდება};{ტექსტი უფრო ძველი ხდება}|Okur sorumluluğu üstünde görür.
-sec|{მემკვიდრეობა} gibi terim neden bırakılır?|{მას ზუსტი იურიდიული აზრი აქვს}|{ის ლამაზად ჟღერს};{ის ყველაზე მოკლეა};{ის უცხო სიტყვაა}|Kesin hukuki anlamı var.
+sec|“Taraf” yerine “siz” yazmak ne değiştirir? (çıkarım)|{მკითხველი პასუხისმგებლობას თავის თავზე ხედავს}|{ასეთი კანონი მაშინვე და სრულად უქმდება};{გადასახდელი ჯარიმა ორჯერ მცირდება};{დოკუმენტის ტექსტი უფრო ძველი ხდება}|Okur sorumluluğu üstünde görür.
+sec|{მემკვიდრეობა} gibi terim neden bırakılır?|{მას ზუსტი იურიდიული აზრი აქვს}|{ეს სიტყვა ძალიან ლამაზად ჟღერს};{ის კანონში ყველაზე მოკლეა};{ის უცხო ენიდან არის ნასესხები}|Kesin hukuki anlamı var.
 sirala|“Yeni yasa daha yalın bir dille yazıldı.”|{ახალი კანონი უფრო მარტივი ენით დაიწერა.}|{კანონმა}|Edilgen: özne yalın.
-sec|Karmaşık dil kimin işine yarayabilir? (çıkarım)|{იმის, ვისაც განმმარტებელი ჰყავს}|{იმის, ვინც მარტოა};{ბავშვების};{არავის}|Yorumlatacak birini tutabilenin.
+sec|Karmaşık dil kimin işine yarayabilir? (çıkarım)|{იმის, ვისაც განმმარტებელი ჰყავს}|{იმის, ვინც სრულიად მარტოა};{იმ ბავშვების, ვინც თამაშობს};{საერთოდ არავის}|Yorumlatacak birini tutabilenin.
 esle|Eşleştir.|{ვადა}=süre;{დარღვევა}=ihlal;{მარტივი}=yalın;{მემკვიდრეობა}=miras||Yalın dil.
 
 @ 3|Sözcük|Sözleşme, hak, ceza
@@ -71,7 +71,7 @@ sec|“Yürürlüktedir” hangisidir?|{ძალაშია}|{გაუქმ�
 dinle|{ბეჭედი და ხელმოწერა}|mühür ve imza|borç ve miras;yüzük ve el;dava ve yanıt|Belge.
 [test]
 sec|{ხელშეკრულება} hangi eski jesti saklar?|{ხელების შეკვრას}|{თავის დაკვრას};{კარის გაღებას};{ფეხის დადგმას}|Ellerin bağlanması.
-sec|{ხელი აიღო} deyimi neden hem gündelik hem hukuki kullanılabilir? (çıkarım)|{ორივეგან უფლებაზე უარია}|{ორივეგან კალამია};{ორივე ბრძანებაა};{ორივე სიმღერაა}|İkisinde de bir haktan vazgeçiştir.
+sec|{ხელი აიღო} deyimi neden hem gündelik hem hukuki kullanılabilir? (çıkarım)|{ორივეგან უფლებაზე უარია}|{ორივეგან კალამია საჭირო};{ორივე მკაცრი ბრძანებაა};{ორივე ძველი სიმღერაა}|İkisinde de bir haktan vazgeçiştir.
 sirala|“İki taraf da sözleşmeyi imzaladı.”|{ორივე მხარემ ხელშეკრულებას ხელი მოაწერა.}|{ხელშეკრულება}|{ხელი მოაწერა} + {-ს}
 sec|“İptal” hangisidir?|{გაუქმება}|{გირაო};{ვალი};{ვადა}|Yürürlükten kaldırma.
 esle|Eşleştir.|{მოსარჩელე}=davacı;{ვალი}=borç;{გირაო}=depozito;{მემკვიდრე}=mirasçı||Hukuk sözcükleri.
@@ -105,10 +105,10 @@ sec|Mari hangi sözcüğe takılıyor?|{ნებისმიერი}|{და�
 sec|Önerdiği istisna nedir?|{ბუნებრივი ცვეთა}|{კატის საკვები};{ზაფხულის თვე};{ახალი ონკანი}|Doğal aşınma.
 dinle|{მე პატიოსანი კაცი ვარ.}|Ben dürüst adamım.|Ben yoksul adamım.;Adam dürüst değil.;Dürüst bir adam arıyorum.|Vahtang.
 [test]
-sec|“İkimizin de unutacağı gün” sözü neden ustacadır? (çıkarım)|{არავის ადანაშაულებს}|{დროს წელავს};{ფასს ამცირებს};{კანონს აუქმებს}|Kimseyi suçlamaz.
-sec|Sözlü açıklama ile metin arasındaki fark hangi soruyu doğurur?|{სასამართლოში რომელი დარჩება}|{ვინ უფრო მაღალია};{რა ღირს ქაღალდი};{ვინ მოიტანა კალამი}|Mahkemede hangisi kalır?
+sec|“İkimizin de unutacağı gün” sözü neden ustacadır? (çıkarım)|{არავის ადანაშაულებს}|{ვადას ერთი წლით წელავს};{ბინის ფასს ამცირებს};{ძველ კანონს აუქმებს}|Kimseyi suçlamaz.
+sec|Sözlü açıklama ile metin arasındaki fark hangi soruyu doğurur?|{სასამართლოში რომელი დარჩება}|{რომელი მათგანია უფრო მაღალი};{რამდენი ღირს კარგი ქაღალდი};{ვინ მოიტანა ეს კალამი}|Mahkemede hangisi kalır?
 sirala|“Mari sözleşmeye bir madde ekledi.”|{მარიმ ხელშეკრულებას ერთი მუხლი დაუმატა.}|{მარი}|{-ს}: sözleşmeye
-sec|Kedinin yazılı olmaması ne sezdirir? (çıkarım)|{ყველაზე მნიშვნელოვანს ხშირად ვერ ვწერთ}|{კატა არ არსებობს};{ვახტანგი ატყუებს};{კატას ხელმოწერა აქვს}|En önemlisi çoğu kez yazılmaz.
+sec|Kedinin yazılı olmaması ne sezdirir? (çıkarım)|{ყველაზე მნიშვნელოვანს ხშირად ვერ ვწერთ}|{ასეთი კატა სინამდვილეში არ არსებობს};{ვახტანგი მას განზრახ ატყუებს};{კატას თავისი საკუთარი ხელმოწერა აქვს}|En önemlisi çoğu kez yazılmaz.
 esle|Eşleştir.|{ონკანი}=musluk;{ბინა}=daire;{ცვეთა}=aşınma;{დაზიანება}=hasar||Kira.
 
 @ 5|Okuma|{კატის ხელშეკრულება}
@@ -147,12 +147,12 @@ anlat: Şimdi sen yaz: Yirmi–yirmi beş cümle: Bir sözleşme ya da ev kurall
 [dene]
 sec|Kedi salı günü nerede uyuyordu?|{შოთასთან}|{თინასთან};{ქუჩაში};{კიბეზე}|Sözleşmeye aykırı!
 sec|Dördüncü ekte ne yağmur sayıldı?|{ღრუბელი}|{თოვლი};{ქარი};{ღამე}|Bulut.
-dinle|{ხელშეკრულება ძალაშია კატის გარეშეც.}|Sözleşme kedi olmadan da yürürlüktedir.|Kedisiz sözleşme olmaz.;Kedi sözleşmeyi yırttı.;Sözleşme bitti.|Yeni madde.
+dinle|{ხელშეკრულება ძალაშია კატის გარეშეც.}|Sözleşme kedi olmadan da yürürlüktedir.|Kedi olmadan bu sözleşme geçerli sayılmaz.;Kedi, imzalanan sözleşmeyi pençesiyle yırttı.;Sözleşmenin süresi kediyle birlikte bitti.|Yeni madde.
 [test]
-sec|On bir yıllık boş sayfalar ne anlatır? (çıkarım)|{ერთად ყოფნას საბაბი აღარ სჭირდებოდა}|{ფანქარი დაიკარგა};{ისინი აღარ ლაპარაკობდნენ};{კატა გაიქცა}|Birlikte olmak için bahane gerekmiyordu.
+sec|On bir yıllık boş sayfalar ne anlatır? (çıkarım)|{ერთად ყოფნას საბაბი აღარ სჭირდებოდა}|{ფანქარი დაიკარგა და ვეღარ ჩაწერეს};{ისინი ერთმანეთს აღარ ელაპარაკებოდნენ};{კატა სახლიდან გაიქცა და არ დაბრუნდა}|Birlikte olmak için bahane gerekmiyordu.
 sec|Tinaʼnın da beklediğini hangi kanıt gösterir?|{კარი შიგნიდან გაიღო}|{კატა მოხუცდა};{ბევრი წვიმდა};{კიბეზე მოაწერეს}|Kanıt hangisi? Çalınmadan açılıyor.
 sec|Son {„ღრუბელია“} sözcüğü ne demektir? (çıkarım)|{დარჩი}|{წადი};{ფანჯარა დახურე};{გვიან არის}|Ek dörde göre: Kal.
-sec|Metni iki türlü okuyabiliriz. Hangileri?|{იურიდიული დოკუმენტის პაროდია ან სიყვარულის ისტორია}|{ამინდის ცნობა ან რეცეპტი};{ზღაპარი ან კანონი ტყეზე};{მუქარა ან სარეკლამო ტექსტი}|İki okuma.
+sec|Metni iki türlü okuyabiliriz. Hangileri?|{იურიდიული დოკუმენტის პაროდია ან სიყვარულის ისტორია}|{ხვალინდელი ამინდის ზუსტი ცნობა ან კერძის რეცეპტი};{საბავშვო ზღაპარი ან ახალი კანონი ტყის შესახებ};{ანონიმური მუქარა ან მაღაზიის სარეკლამო ტექსტი}|İki okuma.
 sirala|“Kedi sözleşmeyi okumadı.”|{კატამ ხელშეკრულება არ წაიკითხა.}|{კატა}|2. dizi: {-მ}
 
 @ 6|Edebiyat|{ვახტანგ მეექვსე}: Yasaları toplamak
@@ -181,10 +181,10 @@ sec|Derlemenin son bölümü kimin yasalarıdır?|{ვახტანგის}|
 sec|Vahtang Tiflisʼte neyi kurdu?|{სტამბას}|{თეატრს};{უნივერსიტეტს};{ბანკს}|Basımevi.
 dinle|{ძველი კანონი ამბავს ჰყვებოდა.}|Eski yasa olay anlatırdı.|Eski olay yasaktı.;Yasa eskidi.;Yasayı kimse anlatmazdı.|Somut dil.
 [test]
-sec|Komşu halkların yasalarını yan yana koymak neyi gösterir? (çıkarım)|{შედარებას ცოდნად თვლიდა}|{საკუთარი არ ჰქონდა};{ყველა ერთნაირი იყო};{წიგნი სქელი უნდოდა}|Karşılaştırmayı bilgi sayıyordu.
-sec|“Saygıyla okumak, bugün için doğru saymak değildir” hangi tutumdur?|{ისტორიული და კრიტიკული ერთდროულად}|{უარყოფა წაკითხვის გარეშე};{ბრმა ქება};{გულგრილობა}|Hem tarihsel hem eleştirel.
+sec|Komşu halkların yasalarını yan yana koymak neyi gösterir? (çıkarım)|{შედარებას ცოდნად თვლიდა}|{საკუთარი კანონი არ ჰქონდა};{ყველა კანონი ერთნაირი იყო};{სქელი წიგნის გამოცემა უნდოდა}|Karşılaştırmayı bilgi sayıyordu.
+sec|“Saygıyla okumak, bugün için doğru saymak değildir” hangi tutumdur?|{ისტორიული და კრიტიკული ერთდროულად}|{უარყოფა ტექსტის წაკითხვის გარეშე};{ძველის ბრმა და უსაზღვრო ქება};{სრული გულგრილობა წარსულისადმი}|Hem tarihsel hem eleştirel.
 sirala|“Kral ilk basımevini kurdu.”|{მეფემ პირველი სტამბა დაარსა.}|{მეფე}|2. dizi.
-sec|Kısa ve somut eski yasa neyi iyi yapar, neyi yapamaz? (çıkarım)|{გასაგებია, მაგრამ ახალ შემთხვევას ვერ ითვალისწინებს}|{ბუნდოვანია, მაგრამ სრული};{გრძელია, მაგრამ ცარიელი};{ლამაზია, მაგრამ უცხო}|Anlaşılır ama yeni durumu öngöremez.
+sec|Kısa ve somut eski yasa neyi iyi yapar, neyi yapamaz? (çıkarım)|{გასაგებია, მაგრამ ახალ შემთხვევას ვერ ითვალისწინებს}|{ბუნდოვანია, მაგრამ ყველა შემთხვევას სრულად მოიცავს};{ძალიან გრძელია, მაგრამ შინაარსით სულ ცარიელი};{ლამაზად ჟღერს, მაგრამ უცხო ენაზეა დაწერილი}|Anlaşılır ama yeni durumu öngöremez.
 esle|Eşleştir.|{სტამბა}=basımevi;{კრებული}=derleme;{საუკუნე}=yüzyıl;{მეცნიერი}=bilgin||Vahtang dersi.
 
 @@ünite testi

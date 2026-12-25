@@ -16,11 +16,11 @@ anlat: Ustalık sınavı: Yanlış odanın dilini bilerek, şaka olsun diye kull
 soz: discontinue = üretimden kaldırmak, sona erdirmek
 [dene]
 sec|{Lift's dead again} hangi odadadır?|arkadaş sohbeti|resmî duyuru;yasa;ansiklopedi|Kısaltma ve abartı.
-sec|{Residents are advised that …} yerine komşu nasıl der?|{You might want to take the stairs, love.}|{Notice is hereby given.};{The lift is non-functional.};{See Appendix B.}|Yardım önerir.
-dinle|{There were six floors between her and the kettle.}|Onunla çaydanlık arasında altı kat vardı.|Çaydanlık altıncı katta patladı.;Altı çaydanlığı vardı.;Altı kat çay içti.|Edebî oda.
+sec|{Residents are advised that …} yerine komşu nasıl der?|{You might want to take the stairs, love.}|{Notice is hereby given to all residents.};{The lift is currently non-functional.};{See Appendix B for further details.}|Yardım önerir.
+dinle|{There were six floors between her and the kettle.}|Onunla çaydanlık arasında altı kat vardı.|Çaydanlık apartmanın altıncı katında patladı.;Mutfağında tam altı çaydanlık vardı.;O sabah altı bardak çay içmişti.|Edebî oda.
 [test]
-sec|Komşunun cümlesinde asansör neden geçmez? (çıkarım)|{she begins from what the listener needs}|{she has forgotten the word};{she dislikes the lift};{it would be impolite}|Dinleyenin gereksiniminden başlar.
-sec|{the jam has been discontinued} neden komiktir? (çıkarım)|{the tone is far too large for the event}|{jam is a funny word};{the grammar is wrong};{nobody eats jam}|Ton olaya göre fazla büyüktür.
+sec|Komşunun cümlesinde asansör neden geçmez? (çıkarım)|{she begins from what the listener needs}|{she has simply forgotten the word};{she has never liked using the lift};{it would be impolite to say it}|Dinleyenin gereksiniminden başlar.
+sec|{the jam has been discontinued} neden komiktir? (çıkarım)|{the tone is far too large for the event}|{jam is a funny word in every language};{the grammar of the sentence is wrong};{nobody in the house ever eats jam}|Ton olaya göre fazla büyüktür.
 sirala|“İyi yazar tonunu okura göre ayarlar.”|{A good writer tailors the tone to the reader.}|{tailor}|Tekil özne.
 sec|“Rahat, sıkılmadan” hangisidir?|{at ease}|{at once};{at risk};{at sea}|Evinde gibi.
 esle|Eşleştir.|{register}=dil düzlemi;{tone}=ton;{tailor}=uyarlamak;{lift}=asansör||Odalar.
@@ -40,13 +40,13 @@ anlat: 4) Gereksinim: Tekil {they} yüzyıllardır var: {Somebody has left their
 orn: A language that has stopped changing has stopped being spoken. = Değişmeyi bırakan dil, konuşulmayı bırakmıştır.
 [dene]
 sec|{an apron} eskiden nasıldı?|{a napron}|{a prawn};{an iron};{a pron}|n yer değiştirdi.
-sec|{nice} sözcüğünün ilk anlamı neydi?|bilgisiz, budala|güzel;pahalı;soğuk|Latince “bilmeyen”.
+sec|{nice} sözcüğünün ilk anlamı neydi?|bilgisiz, budala|güzel, hoş;pahalı, değerli;soğuk, buzlu|Latince “bilmeyen”.
 dinle|{Somebody has left their umbrella.}|Biri şemsiyesini unutmuş.|Şemsiyeleri yok.;Herkes şemsiyesini aldı.;Şemsiyeyi onlara bıraktı.|Tekil {they}.
 [test]
-sec|{went} neden düzensiz kalmıştır? (çıkarım)|{people use it too often to forget it}|{it is a new word};{it is hard to spell};{kings forbade the change}|Unutulamayacak kadar sık kullanılır.
+sec|{went} neden düzensiz kalmıştır? (çıkarım)|{people use it too often to forget it}|{it is a new word that came from abroad};{it is very hard to spell correctly};{a king once forbade the change}|Unutulamayacak kadar sık kullanılır.
 sec|{newt} sözcüğünde n nereden geldi?|{from the article before it}|{from Latin};{from a printer's joke};{from the word net}|{an ewt}
 sirala|“Sözcüklerin anlamı yüzyıllar içinde kayar.”|{The meanings of words shift over the centuries.}|{shifts}|Çoğul özne: {meanings}
-sec|“Dil çürüyor” savına en iyi karşılık nedir? (çıkarım)|{yesterday's errors are the rules used to complain}|{nobody speaks any more};{old books are wrong};{rules do not exist}|Yakınırken kullandığı kurallar dünün yanlışlarıdır.
+sec|“Dil çürüyor” savına en iyi karşılık nedir? (çıkarım)|{yesterday's errors are the rules used to complain}|{nobody really speaks the language any more};{everything written in old books is wrong};{a language does not have any rules}|Yakınırken kullandığı kurallar dünün yanlışlarıdır.
 esle|Eşleştir.|{apron}=önlük;{mishear}=yanlış duymak;{shift}=kayma;{decay}=çürüme||Dil tarihi.
 
 @ 3|Sözcük|C2 sözcük ağı
@@ -70,12 +70,12 @@ orn: Fluency gets you into the room, and restraint gets you asked back. = Akıc�
 [dene]
 sec|“Alt metin” hangisidir?|{subtext}|{subtitle};{context};{textbook}|{sub-}: alt
 sec|{understated} nasıl bir üsluptur?|abartısız|bağıran;yanlış;eski|Alçak perdeden.
-dinle|{Fluency gets you into the room, and restraint gets you asked back.}|Akıcılık seni odaya sokar, ölçülülük yeniden çağrılmanı sağlar.|Odaya girmek için bekle.;Çok konuşan geri çağrılır.;Ölçülü ol, odadan çık.|İki erdem.
+dinle|{Fluency gets you into the room, and restraint gets you asked back.}|Akıcılık seni odaya sokar, ölçülülük yeniden çağrılmanı sağlar.|Odaya girmek istiyorsan önce kapıda sessizce beklemelisin.;Çok konuşan insan, bir sonraki toplantıya hep yeniden çağrılır.;Biraz ölçülü ol, sonra da sessizce odadan çık.|İki erdem.
 [test]
-sec|{the garden, the debts and the dog} sıralamasında köpek neden sondadır? (çıkarım)|{the smallest thing lands with the most weight}|{dogs come last in law};{the list is alphabetical};{the dog is unimportant}|En küçük şey en ağır yere düşer.
+sec|{the garden, the debts and the dog} sıralamasında köpek neden sondadır? (çıkarım)|{the smallest thing lands with the most weight}|{by law a dog must always come last in a list};{the three things are in alphabetical order};{the dog is not important to anyone}|En küçük şey en ağır yere düşer.
 sec|{fluency} ile {mastery} arasındaki fark nedir?|{speed against choice}|{reading against writing};{old against new};{loud against quiet}|Hız ve seçim.
 sirala|“Son dize okurda yankı uyandırıyor.”|{The last line resonates with the reader.}|{resonate}|Tekil özne.
-sec|Yalnız {candour} olup {tact} yoksa ne olur? (çıkarım)|{the truth is told and nobody stays to hear it}|{everyone feels at ease};{no truth is told};{the sentence is too short}|Gerçek söylenir, dinleyen kalmaz.
+sec|Yalnız {candour} olup {tact} yoksa ne olur? (çıkarım)|{the truth is told and nobody stays to hear it}|{everyone in the room feels at ease};{no truth is ever told to anybody};{the sentence is too short to understand}|Gerçek söylenir, dinleyen kalmaz.
 esle|Eşleştir.|{wit}=nükte;{mastery}=ustalık;{nuance}=ince ayrım;{cadence}=tümcenin ezgisi||Ağ.
 
 @ 4|Konuşma|Ustalık konuşması
@@ -100,14 +100,14 @@ anlat: Moiraʼnın sorusu bir varsayım taşır: “Çevirmeyi bırakmak = ustal
 anlat: {I didn't know it very fluently}: {know … fluently} eşdizimi bilerek bozulur; şaka oradadır (8. ünite).
 anlat: Şimdi sen konuş: Moiraʼnın sorusunu bir dakikada yanıtla. Tek sahne, tek nesne, son cümle hazır.
 [dene]
-sec|Tarikʼin dönüm noktası neydi?|{a dropped plate}|{a bus ride};{a lost map};{an exam}|İngilizce söylendi.
+sec|Tarikʼin dönüm noktası neydi?|{a dropped plate}|{a long bus ride};{a lost map};{an oral exam}|İngilizce söylendi.
 sec|Defne çevirmeyi neden bırakmak istemiyor?|{she has two of everything}|{she is afraid of plates};{she needs money};{she forgot English}|Yarım saniyelik zenginlik.
-dinle|{But I didn't know it very fluently.}|Ama çok akıcı biçimde bilmiyordum.|Yolu iyi biliyordum.;Akıcı konuşamadım.;Bildiğimi söylemedim.|Bora.
+dinle|{But I didn't know it very fluently.}|Ama çok akıcı biçimde bilmiyordum.|Oraya giden yolu zaten çok iyi biliyordum.;O gün heyecandan akıcı konuşamadım.;Bildiğim şeyi onlara söylemedim.|Bora.
 [test]
-sec|Moiraʼnın sorusunda hangi varsayım gizlidir? (çıkarım)|{that translating is a stage to be left behind}|{that plates are cheap};{that everybody is a tourist};{that English is easy}|Çevirmenin geride bırakılacak bir evre olduğu.
-sec|{eavesdrop … without meaning to} neden ileri bir belirtidir? (çıkarım)|{understanding has become impossible to switch off}|{buses are quiet};{it is a crime};{she was bored}|Anlamak artık kapatılamıyor.
+sec|Moiraʼnın sorusunda hangi varsayım gizlidir? (çıkarım)|{that translating is a stage to be left behind}|{that plates in that country are very cheap};{that everybody in the room is a tourist};{that English is an easy language}|Çevirmenin geride bırakılacak bir evre olduğu.
+sec|{eavesdrop … without meaning to} neden ileri bir belirtidir? (çıkarım)|{understanding has become impossible to switch off}|{the evening buses are always very quiet};{listening to other people is a crime};{she was bored on the long way home}|Anlamak artık kapatılamıyor.
 sirala|“İstemeden konuşmalarına kulak misafiri oldum.”|{I eavesdropped on them without meaning to.}|{mean}|{without} + -ing
-sec|{outgrow} hangi resmi taşır?|{clothes that have become too small}|{a tree that has fallen};{a road with no end};{a plate in pieces}|Küçük gelen giysi.
+sec|{outgrow} hangi resmi taşır?|{clothes that have become too small}|{a tree that has fallen in a storm};{a long road that has no end};{a plate that lies in pieces}|Küçük gelen giysi.
 esle|Eşleştir.|{milestone}=dönüm noktası;{plate}=tabak;{mildly}=hafifçe;{outgrow}=içine sığmamak||Son akşam.
 
 @ 5|Okuma|{Self-correction}
@@ -145,13 +145,13 @@ orn: She had the garden, and now the garden has him. = Bahçe onundu, şimdi ada
 anlat: Şimdi sen yaz: Yirmi–yirmi beş cümle: Bir form ya da sınav ile bir insan. Form kendi sözcükleriyle konuşsun. Tek bir dilbilgisi değişikliği (zaman, zamir, tekil–çoğul) öyküyü taşısın.
 [dene]
 sec|Adayın mesleği neydi?|{a bus driver}|{a gardener};{an examiner};{a beekeeper}|Altmış bir yaşında.
-sec|Kart ne istiyordu?|{a place he knows well}|{a famous person};{a recipe};{a long journey}|İyi bildiği bir yer.
-dinle|{It comes up anyway.}|Yine de bitiyor, çıkıyor.|Yine de gelmedi.;Yukarı çıkalım.;Nasıl olsa biter.|Bahçe.
+sec|Kart ne istiyordu?|{a place he knows well}|{a very famous person};{a favourite recipe};{a long sea journey}|İyi bildiği bir yer.
+dinle|{It comes up anyway.}|Yine de bitiyor, çıkıyor.|Çağırdım ama yine de gelmedi.;Haydi, birlikte yukarı çıkalım.;Bu iş nasıl olsa bugün biter.|Bahçe.
 [test]
 sec|{has} neden {had} oldu? (çıkarım)|{his wife is no longer alive}|{he sold the garden};{he was nervous about grammar};{the garden was a dream}|Karısı artık yaşamıyor.
-sec|Görevlinin de sarsıldığını hangi kanıt gösterir?|{We both let it ring for longer than the rules allow.}|{The card said: Describe a place.};{I started the timer.};{He had ironed his shirt himself.}|Kanıt hangisi?
-sec|Çiçeğin adını söylemek neden bir armağandır? (çıkarım)|{it gives him a word of hers that he never had}|{it raises his mark};{it ends the exam};{it corrects his accent}|Karısına ait, hiç bilmediği bir sözcük.
-sec|{Tenses. Accurate.} iki türlü okunabilir. Nasıl?|{as a mark for grammar and as a quiet word of respect}|{as a price and as a date};{as a warning and as a joke};{as a recipe and as a law}|İki okuma: not ve sessiz saygı.
+sec|Görevlinin de sarsıldığını hangi kanıt gösterir?|{We both let it ring for longer than the rules allow.}|{The card on the table said: Describe a place you know.};{I started the timer and asked him to begin.};{He had ironed his own shirt that morning.}|Kanıt hangisi?
+sec|Çiçeğin adını söylemek neden bir armağandır? (çıkarım)|{it gives him a word of hers that he never had}|{it raises his final mark by one point};{it brings the exam to an early end};{it corrects his accent in a friendly way}|Karısına ait, hiç bilmediği bir sözcük.
+sec|{Tenses. Accurate.} iki türlü okunabilir. Nasıl?|{as a mark for grammar and as a quiet word of respect}|{as the price of a lesson and as a date};{as a warning to the student and as a joke};{as an old recipe and as a strict law}|İki okuma: not ve sessiz saygı.
 sirala|“Gömleğini kendi ütülemişti.”|{He had ironed his shirt himself.}|{iron}|{had} + 3. biçim
 
 @ 6|Yazma|Bitirme atölyesi: kendi seçkinin önsözü
@@ -176,22 +176,22 @@ soz: on the latch = kapalı ama kilitsiz (kapı)
 [dene]
 sec|{anthology} sözcüğünün kökündeki resim nedir?|{gathering flowers}|{locking doors};{counting stairs};{cutting wood}|Güldeste.
 sec|Derleyen kaç parçayı savunabiliyor?|{five}|{six};{one};{none}|Altıncısını sevdi yalnızca.
-dinle|{Then compile your own, and leave me out.}|Sonra kendinizinkini derleyin ve beni dışarıda bırakın.|Beni de listeye ekleyin.;Kendi başına çıkma.;Kitabı bana bırakın.|Son çağrı.
+dinle|{Then compile your own, and leave me out.}|Sonra kendinizinkini derleyin ve beni dışarıda bırakın.|Beni de o listenin en başına ekleyin.;Bundan böyle tek başına dışarı çıkma.;Okuduğunuz bu kitabı bana bırakın.|Son çağrı.
 [test]
-sec|Savunulamayan altıncı parça neyi gösterir? (çıkarım)|{taste begins where argument ends}|{the editor was careless};{six is unlucky};{the stairs are noisy}|Beğeni, gerekçenin bittiği yerde başlar.
-sec|{any order but the one I have given} ne demektir?|{every order except mine}|{only my order};{no order at all};{the order of dates}|{but}: dışında
+sec|Savunulamayan altıncı parça neyi gösterir? (çıkarım)|{taste begins where argument ends}|{the editor was careless with the list};{the number six is always unlucky};{the stairs in the building are noisy}|Beğeni, gerekçenin bittiği yerde başlar.
+sec|{any order but the one I have given} ne demektir?|{every order except mine}|{only my own order};{no order at all};{the order of the dates}|{but}: dışında
 sirala|“Her seçki bir şeyi dışarıda bırakır.”|{Every anthology leaves something out.}|{leave}|{every} + tekil fiil
-sec|{leave me out} neden iyi bir öğretmen sözüdür? (çıkarım)|{the best teaching makes itself unnecessary}|{the teacher is tired};{the book is short};{the reader is rude}|En iyi öğretim kendini gereksiz kılar.
+sec|{leave me out} neden iyi bir öğretmen sözüdür? (çıkarım)|{the best teaching makes itself unnecessary}|{the old teacher is tired of his students};{the book is too short for his name};{the reader has been rude to him}|En iyi öğretim kendini gereksiz kılar.
 esle|Eşleştir.|{compile}=derlemek;{omit}=dışarıda bırakmak;{thread}=izlek;{tidy}=düzenli||Bitirme.
 
 @@ünite testi
 sec|{Residents are advised that …} hangi düzlemdedir?|resmî|gündelik;şiirsel;çocukça|Duyuru dili.
 sec|{an ewt → a newt} hangi yola örnektir?|yanlış bölme|anlam kayması;ödünç alma;kısaltma|n yer değiştirdi.
-dinle|{A language that has stopped changing has stopped being spoken.}|Değişmeyi bırakan dil, konuşulmayı bırakmıştır.|Konuşmayı bırakınca dil değişti.;Dil değişince susarız.;Bu dil hiç değişmedi.|Dil tarihi.
+dinle|{A language that has stopped changing has stopped being spoken.}|Değişmeyi bırakan dil, konuşulmayı bırakmıştır.|İnsanlar konuşmayı bıraktıkları için dil çok değişti.;Dil çok değişince insanlar artık susmayı seçer.;Konuştuğumuz bu dil yüzyıllardır hiç değişmedi.|Dil tarihi.
 sirala|“Biri önlüğünü mutfakta bırakmış.”|{Somebody has left their apron in the kitchen.}|{leave}|Tekil {they}
 sec|{silly} sözcüğü nasıl kaydı?|{from blessed to foolish}|{from foolish to nice};{from small to large};{from new to old}|“Kutlu”dan “aptal”a.
 sec|Güçlü sözcük cümlede nereye konur?|{at the end}|{after the article};{in brackets};{nowhere}|{cadence}
 sec|Öyküde form “kendini düzeltir” derken adam ne yapıyordu?|{accepting a loss again}|{learning a new tense};{asking for more time};{telling a joke}|{has → had}
-dinle|{I have two of everything.}|Her şeyden iki tane oluyor bende.|İki kez söyledim.;Her şeyi ikiye böldüm.;İkisi de bende değil.|Defne.
+dinle|{I have two of everything.}|Her şeyden iki tane oluyor bende.|Sana bunu iki kez söyledim.;Elimdeki her şeyi ikiye böldüm.;İkisi de artık bende değil.|Defne.
 esle|Eşleştir.|{restraint}=ölçülülük;{subtext}=alt metin;{fluency}=akıcılık;{candour}=açık sözlülük||Ünitenin sözcükleri.
 yaz|“Ustalık” sözcüğünü İngilizce yaz.|{mastery}||{m a s t e r y}

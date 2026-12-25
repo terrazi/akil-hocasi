@@ -17,12 +17,12 @@ soz: გაცნობებთ = size bildiriyorum
 [dene]
 sec|“Ev sahibi” hangisidir?|{მასპინძელი}|{სტუმარი};{მეზობელი};{გამვლელი}|Konuk ağırlayan.
 sec|{გაცნობებთ, რომ ...} hangi odanın dilidir?|resmî yazışma|ninni;şaka fıkrası;dua|Size bildiriyoruz.
-dinle|{გაცნობებთ, რომ რძე დამთავრდა.}|Sütün bittiğini bilginize sunarım.|Süt almayı unutma.;Sütü ben içmedim.;Süt taze değil.|Kahvaltıda resmî dil: şaka.
+dinle|{გაცნობებთ, რომ რძე დამთავრდა.}|Sütün bittiğini bilginize sunarım.|Eve gelirken süt almayı unutma.;Dolaptaki sütü ben içmedim.;Aldığın süt hiç taze değil.|Kahvaltıda resmî dil: şaka.
 [test]
-sec|Kahvaltıda resmî dil neden komiktir? (çıkarım)|{სტილი და სიტუაცია ერთმანეთს ეჯახება}|{რძე სასაცილო სიტყვაა};{წინადადება არასწორია};{სტუმარი არ ესმის}|Üslup ile durum çarpışır.
+sec|Kahvaltıda resmî dil neden komiktir? (çıkarım)|{სტილი და სიტუაცია ერთმანეთს ეჯახება}|{„რძე“ თავისთავად სასაცილო სიტყვაა};{წინადადება გრამატიკულად არასწორია};{სტუმარს ქართული ენა არ ესმის}|Üslup ile durum çarpışır.
 sec|Hangi cümle arkadaşçadır?|{ხალხო, სახლში წადით!}|{სხდომა გადაიდო.};{გაცნობებთ გადაწყვეტილებას.};{იხილეთ დანართი.}|Seslenme, kısa emir.
 sirala|“Ev sahibi her odanın dilini bilir.”|{მასპინძელმა ყველა ოთახის ენა იცის.}|{მასპინძელი}|{იცის}: bilen {-მა} alır.
-sec|Nineye “toplantı ertelendi” yerine “erken geleceğim” demek neyi gösterir? (çıkarım)|{მოსაუბრე მსმენელის საჭიროებიდან იწყებს}|{ის სიმართლეს მალავს};{ის ენას ივიწყებს};{ის ჩქარობს}|Konuşan, dinleyenin gereksiniminden başlar.
+sec|Nineye “toplantı ertelendi” yerine “erken geleceğim” demek neyi gösterir? (çıkarım)|{მოსაუბრე მსმენელის საჭიროებიდან იწყებს}|{ის ბებიას სიმართლეს განზრახ უმალავს};{ის ოფისის ენას ნელ-ნელა ივიწყებს};{ის ჩქარობს და მოკლედ ლაპარაკობს}|Konuşan, dinleyenin gereksiniminden başlar.
 esle|Eşleştir.|{სტილი}=üslup;{მოქნილობა}=esneklik;{რეგისტრი}=kullanım düzeyi;{სტუმარი}=konuk||Odalar.
 
 @ 2|Dil Bilgisi|Yanlışın tarihi: dil nasıl değişir?
@@ -44,8 +44,8 @@ sec|{ჴელი} bugün nasıl yazılır?|{ხელი}|{ყელი};{ვ�
 sec|{ძალიან} sözcüğünün içinde hangi sözcük vardır?|{ძალა}|{ძილი};{ძაღლი};{ზალი}|Güç.
 dinle|{საშინლად კარგია!}|Korkunç iyi!|İyi ama korkutucu değil.;Hiç iyi değil.;İyiden korkma.|Anlam aşınması.
 [test]
-sec|Eski çoğul {კაცნი} bugün nerede yaşar?|{საზეიმო ტექსტებსა და ანდაზებში}|{ტელეფონის საუბარში};{მენიუში};{არსად}|Törensel metin ve atasözü.
-sec|“Tembellik değil, kullanımın parlatması” ne demektir? (çıkarım)|{ხშირი სიტყვა ბუნებრივად მოკლდება}|{ხალხი აღარ მუშაობს};{ქვა მოკლდება};{სიტყვები იკარგება}|Sık sözcük doğal olarak kısalır.
+sec|Eski çoğul {კაცნი} bugün nerede yaşar?|{საზეიმო ტექსტებსა და ანდაზებში}|{ყოველდღიურ სატელეფონო საუბარში};{რესტორნის ახალ მენიუში};{არსად, სრულიად გაქრა}|Törensel metin ve atasözü.
+sec|“Tembellik değil, kullanımın parlatması” ne demektir? (çıkarım)|{ხშირი სიტყვა ბუნებრივად მოკლდება}|{ხალხს ლაპარაკი აღარ უნდა};{მდინარეში ქვა მოკლდება};{ძველი სიტყვები სრულად იკარგება}|Sık sözcük doğal olarak kısalır.
 sirala|“Dil her gün biraz değişir.”|{ენა ყოველდღე ცოტათი იცვლება.}|{ენას}|Edilgen: özne yalın.
 sec|“Dil bozuluyor” yakınmasının her çağda bulunması neyi düşündürür? (çıkarım)|{ცვლილება ავადმყოფობა კი არა, სიცოცხლეა}|{ენა დიდი ხანია მკვდარია};{ყველა თაობა ერთნაირად ლაპარაკობს};{წესები არ არსებობს}|Değişme hastalık değil, yaşamdır.
 esle|Eşleştir.|{ცვლილება}=değişiklik;{მართლწერა}=yazım;{ძველებური}=eski tarzda;{ნორმა}=ölçün||Dil tarihi.
@@ -71,12 +71,12 @@ orn: ოსტატობა ისაა, როცა შრომა აღ�
 [dene]
 sec|“Alt metin” hangisidir?|{ქვეტექსტი}|{კონტექსტი};{სათაური};{ქსელი}|{ქვე-}: alt
 sec|{-ობა} eki ne yapar?|soyut ad|çoğul;olumsuzluk;emir|{მეგობრობა}
-dinle|{ოსტატობა ისაა, როცა შრომა აღარ ჩანს.}|Ustalık, emeğin artık görünmemesidir.|Usta bugün çalışmıyor.;Emek vermeden usta olunur.;Ustayı göremedim.|Bu ders için kuruldu.
+dinle|{ოსტატობა ისაა, როცა შრომა აღარ ჩანს.}|Ustalık, emeğin artık görünmemesidir.|Usta, bugün yorgun olduğu için çalışmıyor.;İnsan hiç emek vermeden de usta olabilir.;Bütün gün aradım ama ustayı göremedim.|Bu ders için kuruldu.
 [test]
-sec|{თავშეკავება} hangi yazıda görülür?|{სადაც ავტორი ნაკლებს ამბობს, ვიდრე გრძნობს}|{სადაც ბევრი ძახილის ნიშანია};{სადაც ყველაფერი ახსნილია};{სადაც ავტორი ყვირის}|Duyduğundan azını söylediği yerde.
+sec|{თავშეკავება} hangi yazıda görülür?|{სადაც ავტორი ნაკლებს ამბობს, ვიდრე გრძნობს}|{სადაც ყოველ სტრიქონში ბევრი ძახილის ნიშანია};{სადაც ავტორს ყველაფერი ბოლომდე აქვს ახსნილი};{სადაც ავტორი მკითხველს ხმამაღლა უყვირის}|Duyduğundan azını söylediği yerde.
 sec|Bağlamı bilmeyen okur neyi kaçırabilir? (çıkarım)|{ირონიას}|{ასოებს};{გვერდის ნომერს};{ქაღალდს}|İroni bağlam ister.
 sirala|“İyi okur alt metni de duyar.”|{კარგ მკითხველს ქვეტექსტიც ესმის.}|{მკითხველი}|{ესმის}: duyan {-ს}
-sec|“İkisini gergin tutar” öğüdü ne ister? (çıkarım)|{გამბედაობაც და ზომიერებაც ერთად}|{მხოლოდ სიმკაცრეს};{მხოლოდ ლამაზ სიტყვებს};{მოკლე სათაურს}|Hem cesaret hem ölçü.
+sec|“İkisini gergin tutar” öğüdü ne ister? (çıkarım)|{გამბედაობაც და ზომიერებაც ერთად}|{მხოლოდ სრულ სიმკაცრეს};{მხოლოდ ლამაზ, იშვიათ სიტყვებს};{წიგნის მოკლე სათაურს}|Hem cesaret hem ölçü.
 esle|Eşleştir.|{ნიუანსი}=ince ayrım;{მინიშნება}=ima;{შთაგონება}=esin;{გემოვნება}=beğeni||Ağ.
 
 @ 4|Konuşma|Ustalık konuşması
@@ -104,10 +104,10 @@ anlat: Şimdi sen konuş: Eteriʼnin sorusunu bir dakikada yanıtla. Not alma, t
 [dene]
 sec|Canerʼin ölçütü neydi?|{ტაქსის ფასი}|{სიზმარი};{გამოცდა};{ჭურჭელი}|Fiyat yükselmedi.
 sec|Melek kendini neye benzetiyor?|{სტუმარს}|{მძღოლს};{მასწავლებელს};{მეზობელს}|Bulaşık yıkayan konuk.
-dinle|{ჩვენთან ასეთ სტუმარს შინაურს ეძახიან.}|Bizde böyle konuğa “evden biri” derler.|Konuğa bulaşık yıkatılmaz.;Bizde konuk az gelir.;Evden biri konuğu çağırdı.|Eteri.
+dinle|{ჩვენთან ასეთ სტუმარს შინაურს ეძახიან.}|Bizde böyle konuğa “evden biri” derler.|Bizde konuğa hiçbir zaman bulaşık yıkatılmaz.;Bizim eve böyle konuk çok az gelir.;Evden biri, konuğu sofraya çağırdı.|Eteri.
 [test]
-sec|Bulaşık yıkamak neyin simgesidir? (çıkarım)|{პასუხისმგებლობის და სიახლოვის}|{სიღარიბის};{დაგვიანების};{სასჯელის}|Sorumluluk ve yakınlık.
-sec|Komik olmayan şakayı anlamak neden ileri bir ölçüttür? (çıkarım)|{გესმის ისიც, რა უნდა ყოფილიყო სასაცილო}|{ხუმრობა გრძელია};{მას არავინ ყვება};{ის ყოველთვის უცხოა}|Neyin komik olması gerektiğini de anlarsın.
+sec|Bulaşık yıkamak neyin simgesidir? (çıkarım)|{პასუხისმგებლობის და სიახლოვის}|{ოჯახის სიღარიბის};{სტუმრის დაგვიანების};{უსამართლო სასჯელის}|Sorumluluk ve yakınlık.
+sec|Komik olmayan şakayı anlamak neden ileri bir ölçüttür? (çıkarım)|{გესმის ისიც, რა უნდა ყოფილიყო სასაცილო}|{უსიამოვნო ხუმრობა ყოველთვის გრძელია};{ასეთ ხუმრობას არავინ არასოდეს ყვება};{ხუმრობა ყოველთვის უცხო ენიდან მოდის}|Neyin komik olması gerektiğini de anlarsın.
 sirala|“Öğretmen yalnız tek soru sordu.”|{მასწავლებელმა მხოლოდ ერთი კითხვა დასვა.}|{კითხვას}|2. dizi: nesne yalın.
 sec|Bir dakikalık konuşmada ne önerilir?|{ერთი სცენა}|{გრძელი სია};{ათი ციტატა};{ბოდიში}|Tek sahne.
 esle|Eşleştir.|{აუდიტორია}=dinleyiciler;{ღიმილი}=gülümseme;{ზღურბლი}=eşik;{შინაური}=evden biri||Son gün.
@@ -147,12 +147,12 @@ anlat: Şimdi sen yaz: Yirmi–yirmi beş cümle: Bir dil yanlışının bir top
 [dene]
 sec|Anlatıcı işe giderken ne diye bağırdı?|{„მოვედი!“}|{„წავედი!“};{„გამარჯობა!“};{„საით?“}|Yanlış sözcük.
 sec|Öğrenci biçimin nereden geldiğini sandı?|{მთიდან}|{ზღვიდან};{თურქეთიდან};{წიგნიდან}|Dağdan.
-dinle|{მობრძანდი, შვილო. საით?}|Hoş geldin yavrum. Nereye?|Yavrum, geç kaldın.;Gitme, burada kal.;Nereden geliyorsun?|Nazi Hanım.
+dinle|{მობრძანდი, შვილო. საით?}|Hoş geldin yavrum. Nereye?|Yavrum, yine çok geç kaldın.;Gitme, bu gece burada kal.;Hoş geldin. Nereden böyle?|Nazi Hanım.
 [test]
-sec|{„წავედი“} neden {„ცუდად ჟღერს“}? (çıkarım)|{მასში დაბრუნების დაპირება არ ისმის}|{ის გრამატიკულად მცდარია};{ის უცხო სიტყვაა};{ის გრძელია}|İçinde dönüş sözü duyulmaz.
-sec|Yanlışın artık kural olduğunu hangi kanıt gösterir?|{„ახალ მეზობლებს უკვე აღარავინ უხსნიდა“}|{„სამსახურში რომ მივდიოდი“};{„მე ჩაის ჩავხედე“};{„კიბეზე საკაცე შეჩერდა“}|Kanıt hangisi?
-sec|Anlatıcı neden çayına bakar? (çıkarım)|{საიდუმლო იცის და ღიმილს მალავს}|{ჩაი გაცივდა};{სტუდენტი არ მოსწონს};{ქართული დაავიწყდა}|Sırrı bilir, gülümsemesini saklar.
-sec|Son {„მოვედი“} iki türlü okunabilir. Nasıl?|{როგორც ჩვეული ხუმრობა ან როგორც დაბრუნების პირობა}|{როგორც ფასი ან მისამართი};{როგორც ბრძანება ან რეცეპტი};{როგორც საყვედური ან რუკა}|İki okuma: alışılmış şaka ya da dönme sözü.
+sec|{„წავედი“} neden {„ცუდად ჟღერს“}? (çıkarım)|{მასში დაბრუნების დაპირება არ ისმის}|{ის გრამატიკულად სრულიად მცდარია};{ის უცხო ენიდან მოსული სიტყვაა};{ის ძალიან გრძელი სიტყვაა}|İçinde dönüş sözü duyulmaz.
+sec|Yanlışın artık kural olduğunu hangi kanıt gösterir?|{„ახალ მეზობლებს უკვე აღარავინ უხსნიდა“}|{„დილით სამსახურში რომ მივდიოდი“};{„მე ჩუმად ჩემს ჩაის ჩავხედე“};{„კიბეზე უცებ საკაცე შეჩერდა“}|Kanıt hangisi?
+sec|Anlatıcı neden çayına bakar? (çıkarım)|{საიდუმლო იცის და ღიმილს მალავს}|{ჩაი გაცივდა და აღარ სვამს};{ახალი სტუდენტი არ მოსწონს};{ქართული სიტყვა დაავიწყდა}|Sırrı bilir, gülümsemesini saklar.
+sec|Son {„მოვედი“} iki türlü okunabilir. Nasıl?|{როგორც ჩვეული ხუმრობა ან როგორც დაბრუნების პირობა}|{როგორც ბინის ფასი ან როგორც ახალი მისამართი};{როგორც მკაცრი ბრძანება ან როგორც რეცეპტი};{როგორც მწარე საყვედური ან როგორც რუკა}|İki okuma: alışılmış şaka ya da dönme sözü.
 sirala|“Bütün avlu yabancının yanlışını sevdi.”|{მთელმა ეზომ უცხოელის შეცდომა შეიყვარა.}|{შეცდომას}|2. dizi: nesne yalın.
 
 @ 6|Yazma|Bitirme atölyesi: kendi seçkinin önsözü
@@ -175,21 +175,21 @@ orn: ბოლო გვერდი კარია და არა კედ�
 anlat: Şimdi sen yaz: Yirmi beş cümle: Bu programda okuduğun metinlerden (öykü, şiir, konuşma) altısını seç ve seçkine önsöz yaz. Ölçütün ne? Neyi dışarıda bıraktın? Okurdan ne istiyorsun?
 [dene]
 sec|“Derleyen” hangisidir?|{შემდგენელი}|{მთარგმნელი};{გამომცემელი};{მკითხველი}|Seçkiyi yapan.
-sec|Önsöz okurdan ne istiyor?|{ერთი წინადადება ხმამაღლა წაიკითხოს}|{წიგნი იყიდოს};{სია დაწეროს};{ავტორს დაურეკოს}|Boş odada, yüksek sesle.
-dinle|{ბოლო გვერდი კარია და არა კედელი.}|Son sayfa kapıdır, duvar değil.|Son sayfa yırtılmış.;Kapıyı duvara yaptılar.;Son sayfayı okumadım.|Kapanış.
+sec|Önsöz okurdan ne istiyor?|{ერთი წინადადება ხმამაღლა წაიკითხოს}|{ყველა მეგობარს ეს წიგნი უყიდოს};{ახალი სიტყვების გრძელი სია დაწეროს};{საღამოს წიგნის ავტორს დაურეკოს}|Boş odada, yüksek sesle.
+dinle|{ბოლო გვერდი კარია და არა კედელი.}|Son sayfa kapıdır, duvar değil.|Kitabın son sayfası yırtılmış.;Eski kapının yerine duvar ördüler.;Son sayfayı daha okumadım.|Kapanış.
 [test]
-sec|Seçim neden “haksızlık” sayılıyor? (çıkarım)|{ყოველი არჩევანი რაღაცას გარეთ ტოვებს}|{წიგნი ძვირია};{ავტორები ჩხუბობენ};{ტექსტები ცუდია}|Her seçim bir şeyi dışarıda bırakır.
+sec|Seçim neden “haksızlık” sayılıyor? (çıkarım)|{ყოველი არჩევანი რაღაცას გარეთ ტოვებს}|{ასეთი წიგნის ყიდვა ძალიან ძვირია};{რჩეული ავტორები ერთმანეთს ეჩხუბებიან};{ამ წიგნის ყველა ტექსტი ცუდია}|Her seçim bir şeyi dışarıda bırakır.
 sec|Kaç metin dışarıda kaldı?|{ასი}|{ათი};{ერთი};{ოცი}|On alındı.
 sirala|“Derleyen on metin seçti.”|{შემდგენელმა ათი ტექსტი აირჩია.}|{ტექსტები}|Sayıdan sonra tekil.
-sec|Metinleri “birbirine karşı oturtmak” ne sağlar? (çıkarım)|{ტექსტები ერთმანეთს პასუხობენ}|{წიგნი თხელდება};{გვერდები იკარგება};{სათაური მოკლდება}|Metinler birbirine yanıt verir.
+sec|Metinleri “birbirine karşı oturtmak” ne sağlar? (çıkarım)|{ტექსტები ერთმანეთს პასუხობენ}|{წიგნი უფრო თხელი ხდება};{ზოგი გვერდი იკარგება};{წიგნის სათაური მოკლდება}|Metinler birbirine yanıt verir.
 esle|Eşleştir.|{რჩეული}=seçki;{გზამკვლევი}=kılavuz;{უსამართლობა}=haksızlık;{ანთოლოგია}=antoloji||Bitirme.
 
 @@ünite testi
-sec|Hangisi resmî düzlemdedir?|{გაცნობებთ, რომ სხდომა გადაიდო.}|{ხალხო, წადით!};{ბებო, მოვალ.};{რაა ეს?}|Bilginize sunarız.
+sec|Hangisi resmî düzlemdedir?|{გაცნობებთ, რომ სხდომა გადაიდო.}|{ხალხო, კრება აღარ არის, წადით!};{ბებო, დღეს ადრე მოვალ სახლში.};{რაა ეს, ისევ გადადეს?}|Bilginize sunarız.
 sec|{რაა} hangi kalıbın kısasıdır?|{რა არის}|{რა უნდა};{რამე არის};{რატომ არა}|Kullanım parlatır.
-dinle|{კრება გადაიდო, ლოდინი კი დარჩა.}|Toplantı ertelendi, beklemek ise kaldı.|Toplantıda çok bekledik.;Beklemeden gittiler.;Toplantı bitti, kimse kalmadı.|Edebî üslup.
+dinle|{კრება გადაიდო, ლოდინი კი დარჩა.}|Toplantı ertelendi, beklemek ise kaldı.|Dünkü toplantıda saatlerce çok bekledik.;Toplantıyı hiç beklemeden çıkıp gittiler.;Toplantı bitti, salonda kimse kalmadı.|Edebî üslup.
 sirala|“Dil hepimizin evidir.”|{ენა ყველა ჩვენგანის სახლია.}|{სახლში}|Tekil yüklem.
-sec|{ქვეტექსტი} nerededir?|sözün altında, söylenmeyende|sayfa numarasında;kapakta;sözlükte|Alt metin.
+sec|{ქვეტექსტი} nerededir?|sözün altında, söylenmeyende|sayfanın altında, dipnotta;kapağın üstünde, başlıkta;sözlükte, tanımın içinde|Alt metin.
 sec|Melekʼe Eteri hangi adı verir?|{შინაური}|{უცხო};{მძღოლი};{აუდიტორია}|Evden biri.
 sec|Öyküde yanlışın dört evresinden sonuncusu nedir?|kural|gaf;şaka;özür|Gaf, şaka, alışkanlık, kural.
 dinle|{ცუდად ჟღერს.}|Kulağa kötü geliyor.|Kötü duyuyorum.;Çok gürültü var.;Kötü çalıyor saat.|Nazi Hanım.

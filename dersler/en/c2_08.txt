@@ -15,10 +15,10 @@ soz: blatant = apaçık, utanmazca açık
 [dene]
 sec|Doğal olan hangisidir?|{make a decision}|{do a decision};{give a decision to make};{say a decision}|Karar vermek.
 sec|“Yoğun sis” nasıl denir?|{thick fog}|{heavy fog rain};{strong fog};{big fog}|Eşdizim.
-dinle|{Pay attention to the neighbours of a word.}|Sözcüğün komşularına dikkat et.|Komşuna para öde.;Sözcükleri sayma.;Komşular sözünü tutmadı.|Dersin özü.
+dinle|{Pay attention to the neighbours of a word.}|Sözcüğün komşularına dikkat et.|Komşuna olan borcunu bugün öde.;Cümledeki sözcükleri tek tek sayma.;Komşular verdikleri sözü tutmadı.|Dersin özü.
 [test]
 sec|{blatant} yanında en çok hangisini bekleriz?|{lie}|{kindness};{breakfast};{sunset}|Apaçık yalan.
-sec|Eşdizim yanlışı neden anlaşılır ama yabancı kalır? (çıkarım)|{it breaks a habit and not a rule}|{it is always rude};{it changes the tense};{it has no meaning}|Kuralı değil, alışkanlığı bozar.
+sec|Eşdizim yanlışı neden anlaşılır ama yabancı kalır? (çıkarım)|{it breaks a habit and not a rule}|{it is always rude to the listener};{it changes the tense of the verb};{it has no meaning in any language}|Kuralı değil, alışkanlığı bozar.
 sirala|“Bilgisayar her sözcüğün komşularını saydı.”|{The computer counted the neighbours of every word.}|{count}|Geçmiş zaman.
 sec|Külliyat ne tür cümlelerden oluşur?|{sentences people really used}|{sentences invented by teachers};{sentences from one poem only};{sentences without verbs}|Gerçek kullanım.
 esle|Eşleştir.|{corpus}=külliyat;{frequency}=sıklık;{collocation}=eşdizim;{neighbour}=komşu||Külliyat.
@@ -39,12 +39,12 @@ soz: break out = patlak vermek
 [dene]
 sec|{cause} yanında hangisi en doğaldır?|{damage}|{joy};{success};{friendship}|Hasara yol açmak.
 sec|{notorious} kime denir?|kötülüğüyle ünlü olana|ödüllü bir bilim insanına;yeni gelen konuğa;utangaç kişiye|Hava olumsuz.
-dinle|{Peace broke out.}|Barış patlak verdi.|Barış bozuldu.;Savaş bitmedi.;Parçayı kırdı.|İroni.
+dinle|{Peace broke out.}|Barış patlak verdi.|Barış yine bozuldu.;Savaş hâlâ bitmedi.;O parçayı ben kırdım.|İroni.
 [test]
-sec|{Peace broke out} neden gülümsetir? (çıkarım)|{it treats good news as a disaster}|{it is ungrammatical};{it is a wedding toast};{it rhymes}|İyi haberi felaket gibi verir.
+sec|{Peace broke out} neden gülümsetir? (çıkarım)|{it treats good news as a disaster}|{the sentence is ungrammatical};{it is an old wedding toast};{the two words rhyme badly}|İyi haberi felaket gibi verir.
 sec|Hangisi {set in} için en uygundur?|{panic}|{laughter};{applause};{a birthday}|Kötü ve kalıcı.
 sirala|“Yağmurlu hava büyük gecikmelere yol açtı.”|{The wet weather caused long delays.}|{happiness}|{cause} + olumsuz
-sec|Anlam havası sözlükte neden kolay görünmez? (çıkarım)|{it lives in hundreds of examples and not in one definition}|{dictionaries hide it on purpose};{it is only spoken};{it changes every morning}|Tek tanımda değil, yüzlerce örnekte yaşar.
+sec|Anlam havası sözlükte neden kolay görünmez? (çıkarım)|{it lives in hundreds of examples and not in one definition}|{the people who make dictionaries hide it from readers on purpose};{it exists only in spoken language and is never written down};{it changes every morning before the dictionary can be printed}|Tek tanımda değil, yüzlerce örnekte yaşar.
 esle|Eşleştir.|{neutral}=yansız;{utterly}=büsbütün;{delay}=gecikme;{damage}=hasar||Sözcüğün havası.
 
 @ 3|Sözcük|Veri, sıklık, örüntü
@@ -71,7 +71,7 @@ sec|“Madde başı” hangisidir?|{headword}|{headline};{password};{keyboard}|S
 dinle|{The sample is small and biased.}|Örneklem küçük ve yanlı.|Örnek çok büyük.;Basit bir örnek verdi.;Küçük bir yalan söyledi.|Eleştiri.
 [test]
 sec|Bilim yazısında hangisi daha olasıdır?|{the data show}|{the datas shows};{a data show};{the data is showing off}|{data} çoğul.
-sec|{random} bir örneklem neden değerlidir? (çıkarım)|{the researcher cannot choose what suits him}|{it is always larger};{it costs nothing};{it is printed in colour}|Araştırmacı işine geleni seçemez.
+sec|{random} bir örneklem neden değerlidir? (çıkarım)|{the researcher cannot choose what suits him}|{a random sample is always much larger than any other};{it costs the researcher nothing at all};{it is usually printed in bright colours}|Araştırmacı işine geleni seçemez.
 sirala|“Kanıt bu eğilimi destekliyor.”|{The evidence supports this trend.}|{evidences}|{evidence} sayılmaz.
 sec|Fişler bugünün hangi aracının atasıdır?|{the corpus}|{the footnote};{the bookmark};{the envelope}|Külliyat.
 esle|Eşleştir.|{sample}=örneklem;{random}=rastgele;{biased}=yanlı;{tally}=çetele||Veri sözlüğü.
@@ -104,7 +104,7 @@ sec|En ilginç komşu hangisi çıktı?|{loss of}|{centre};{support};{forty}|Yit
 dinle|{Five times more talk.}|Beş kat fazla söz.|Beş kez konuştum.;Daha beş dakika var.;Beşinci söz benim.|Sıklık sözü ölçer.
 [test]
 sec|Aynı gazeteyle sınamak neden yetersizdir? (çıkarım)|{one source may have its own habits}|{newspapers are always wrong};{the paper has closed};{numbers get tired}|Tek kaynağın kendi alışkanlığı olabilir.
-sec|{may} sözcüğü burada ne işe yarar?|{it marks the step from fact to interpretation}|{it asks for permission};{it names a month};{it makes the claim stronger}|Yorumu işaretler.
+sec|{may} sözcüğü burada ne işe yarar?|{it marks the step from fact to interpretation}|{it politely asks the reader for permission};{it gives the name of a month in spring};{it makes the whole claim much stronger}|Yorumu işaretler.
 sirala|“Bu varsayımı nasıl sınardın?”|{How would you test this hypothesis?}|{testing}|{would} + yalın fiil
 sec|Bir evde “huzur” sözünün çok geçmesi ne gösterebilir? (çıkarım)|{that it is missing}|{that nobody knows the word};{that the house is large};{that they are linguists}|Eksikliğini.
 esle|Eşleştir.|{spike}=sıçrama;{claim}=sav;{wish}=dilek;{hypothesis}=varsayım||Sunum.
@@ -147,10 +147,10 @@ sec|Mektuplar kime yazılmıştı?|{her sister}|{her son};{her grandson};{a ling
 sec|{fine}ʼın sağında en çok ne vardı?|{only}|{and};{very};{Ruth}|İki yüz altı kez.
 dinle|{I am a linguist, so I did not read them. I scanned them.}|Dilbilimciyim, o yüzden okumadım. Taradım.|Dilini bilmediğim için okuyamadım.;Okudum ve ağladım.;Mektupları tarayıp attım.|Acı alay.
 [test]
-sec|{fine, only …} kalıbı neyi ele verir? (çıkarım)|{each reassurance carried a trouble behind it}|{she liked short words};{she was a careless writer};{the roof was new}|Her “iyi”nin ardında bir dert.
+sec|{fine, only …} kalıbı neyi ele verir? (çıkarım)|{each reassurance carried a trouble behind it}|{she liked short words more than long ones};{she was a careless writer who was in a hurry};{the roof of the house was still quite new}|Her “iyi”nin ardında bir dert.
 sec|Torunun değiştiğini hangi kanıt gösterir?|{I began at the beginning.}|{I was pleased with the format.};{It took a month.};{FINE: 412.}|Kanıt hangisi? Taramaktan okumaya.
-sec|Çaydanlık neden konmuştu? (çıkarım)|{so that its noise would cover her crying}|{because guests were coming};{because Ruth asked for tea};{because the house was cold}|Sesini örtsün diye.
-sec|Öyküyü iki türlü okuyabiliriz. Hangileri?|{as a warning about counting and as praise of it}|{as a recipe and as a law};{as a joke and as a map};{as a price list and as a prayer}|İki okuma: Sayım körleştirir, sayım gösterir.
+sec|Çaydanlık neden konmuştu? (çıkarım)|{so that its noise would cover her crying}|{because some guests were coming for tea};{because Ruth had asked her for a cup of tea};{because the kitchen was cold in the morning}|Sesini örtsün diye.
+sec|Öyküyü iki türlü okuyabiliriz. Hangileri?|{as a warning about counting and as praise of it}|{as a recipe for good tea and as a law};{as a private joke and as a map of a town};{as a list of prices and as a prayer}|İki okuma: Sayım körleştirir, sayım gösterir.
 sirala|“Onun yakındığını kimse hiç duymamıştı.”|{Nobody had ever heard her complain.}|{complained}|{hear somebody do}
 
 @ 6|Edebiyat|Fişten külliyata: Sözcük arkadaşından tanınır
@@ -174,22 +174,22 @@ anlat: Şimdi sen yaz: Yirmi cümle: Bir sözcük seç (İngilizce). Arama motor
 [dene]
 sec|Brown Külliyatı kaç sözcükten oluşuyordu?|{one million}|{one thousand};{four hundred and twelve};{one billion}|1961 metinleri.
 sec|“Nasıl denmeli” diyen anlayış hangisidir?|{prescriptive}|{descriptive};{random};{neutral}|Kural koyucu.
-dinle|{Somebody, somewhere, had really said them.}|Birisi, bir yerde, onları gerçekten söylemişti.|Kimse bir yere gitmedi.;Bir yerde duydum ama yalan.;Biri onları uydurdu.|Gerçek örnekler.
+dinle|{Somebody, somewhere, had really said them.}|Birisi, bir yerde, onları gerçekten söylemişti.|O gün hiç kimse, hiçbir yere gitmemişti.;Bunu bir yerde duydum ama yalanmış.;Bu sözleri baştan sona biri uydurmuştu.|Gerçek örnekler.
 [test]
-sec|Külliyatın “yok” dememesi ne demektir? (çıkarım)|{absence from the sample is not absence from the language}|{the computer is polite};{every word exists};{the corpus is broken}|Örneklemde olmaması, dilde olmaması değildir.
-sec|Öğrenen kişi neden kural da ister?|{some situations will judge the form used}|{rules are more fun};{corpora are secret};{he dislikes examples}|Sınav, iş, resmî yazı.
+sec|Külliyatın “yok” dememesi ne demektir? (çıkarım)|{absence from the sample is not absence from the language}|{the computer is too polite to say no to anybody};{every word you can imagine really exists somewhere};{the corpus is broken and must be repaired first}|Örneklemde olmaması, dilde olmaması değildir.
+sec|Öğrenen kişi neden kural da ister?|{some situations will judge the form used}|{learning rules is always more fun};{every corpus is kept secret from learners};{he dislikes looking at examples}|Sınav, iş, resmî yazı.
 sirala|“Örnekler uydurma değildi.”|{The examples were not invented.}|{invent}|Edilgen: {were not invented}
-sec|“Sözcük arkadaşından tanınır” sözü hangi Türkçe atasözünü andırır?|Bana arkadaşını söyle, sana kim olduğunu söyleyeyim.|Damlaya damlaya göl olur.;Sakla samanı, gelir zamanı.;Dil kılıçtan keskindir.|Aynı düşünce, sözcükler için.
+sec|“Sözcük arkadaşından tanınır” sözü hangi Türkçe atasözünü andırır?|Bana arkadaşını söyle, sana kim olduğunu söyleyeyim.|Bir fincan kahvenin kırk yıl hatırı vardır.;Tatlı dil yılanı deliğinden çıkarır.;Bir elin nesi var, iki elin sesi var.|Aynı düşünce, sözcükler için.
 esle|Eşleştir.|{lexicographer}=sözlükçü;{descriptive}=betimleyici;{learner}=öğrenen;{billion}=milyar||Külliyat dersi.
 
 @@ünite testi
 sec|Hangisi doğal eşdizimdir?|{pay attention}|{do attention};{make attention};{say attention}|Dikkat etmek.
-sec|{set in} hangi haberle gelir?|kötü ve kalıcı bir durum|kısa bir sevinç;yeni bir arkadaş;doğum günü|Anlam havası.
-dinle|{The data show a clear trend.}|Veriler açık bir eğilim gösteriyor.|Veriler kayboldu.;Eğilim yanlıştı.;Tarihi göster.|Bilim dili.
+sec|{set in} hangi haberle gelir?|kötü ve kalıcı bir durum|kısa süren bir sevinç;yeni tanışılan bir arkadaş;mutlu bir doğum günü|Anlam havası.
+dinle|{The data show a clear trend.}|Veriler açık bir eğilim gösteriyor.|Toplanan verilerin hepsi kayboldu.;Verilerdeki eğilim yanlış çıktı.;Bana bugünün tarihini göster.|Bilim dili.
 sirala|“Sayım ona nereye bakacağını söyledi.”|{The count told him where to look.}|{looking}|{where to} + fiil
 sec|Olgu, örüntü, yorum: Hangisi yorumdur?|{people may feel more alone}|{the word appears ninety times};{its neighbour is often loss};{the sample has two thousand texts}|{may}
-sec|{outlier} için doğru tutum hangisidir?|{look closer before you throw it away}|{always delete it};{print it in red};{call it a rule}|Yanlış da olabilir, haberci de.
+sec|{outlier} için doğru tutum hangisidir?|{look closer before you throw it away}|{always delete it immediately};{print it in bright red ink};{call it the general rule}|Yanlış da olabilir, haberci de.
 sec|{notorious} yerine övgü için hangisi seçilir?|{famous}|{blatant};{biased};{utterly}|Yansız–olumlu ün.
-dinle|{I have put the kettle on so that they will not hear.}|Duymasınlar diye çaydanlığı koydum.|Çaydanlığın sesini duymadım.;Çay hazır, gelsinler.;Çaydanlığı kim kapattı?|1961
+dinle|{I have put the kettle on so that they will not hear.}|Duymasınlar diye çaydanlığı koydum.|Çaydanlığın sesini hiç duymadım, kusura bakma.;Çay hazır oldu, artık içeri gelsinler.;Ocaktaki çaydanlığı az önce kim kapattı?|1961
 esle|Eşleştir.|{curtain}=perde;{rail}=tırabzan;{string}=ip;{archive}=arşiv||Ünitenin sözcükleri.
 yaz|“Kanıt” sözcüğünü İngilizce yaz.|{evidence}||{e v i d e n c e}

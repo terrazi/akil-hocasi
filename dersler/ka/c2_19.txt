@@ -16,13 +16,13 @@ soz: წინამდებარე = elinizdeki, işbu
 soz: ნაშრომი = çalışma, eser
 [dene]
 sec|“Boşluk” hangisidir?|{ხარვეზი}|{დასკვნა};{ნაშრომი};{მიზანი}|Bilgideki eksik yer.
-sec|{თუმცა} burada ne işe yarar?|bilinenle bilinmeyeni karşı karşıya koyar|sonucu özetler;teşekkür bildirir;örnek ekler|Ancak.
+sec|{თუმცა} burada ne işe yarar?|bilinenle bilinmeyeni karşı karşıya koyar|önceki bölümün sonucunu kısaca özetler;yardım eden kişilere teşekkür bildirir;konuya yeni bir örnek ekler|Ancak.
 dinle|{ეს საკითხი კარგადაა შესწავლილი.}|Bu konu iyi incelenmiştir.|Bu konuyu kimse bilmiyor.;Bu soruyu iyi yanıtladın.;Konu değişti.|Bilinen.
 [test]
-sec|“Kimse bakmadı” neden tek başına zayıf bir gerekçedir? (çıkarım)|{იქნებ საკითხი საინტერესო არ არის}|{ყველამ უკვე ნახა};{ის ძალიან გრძელია};{რეცენზენტი ბრაზობს}|Belki konu ilgi çekici değildir.
-sec|Yanıtı yalnız “evet” olabilen soru neden araştırma sorusu değildir? (çıkarım)|{ის ვერაფერს ამოწმებს}|{ის ზრდილობიანია};{ის მოკლეა};{ის ძველია}|Hiçbir şeyi sınamaz.
+sec|“Kimse bakmadı” neden tek başına zayıf bir gerekçedir? (çıkarım)|{იქნებ საკითხი საინტერესო არ არის}|{ყველა მეცნიერმა ეს უკვე ნახა};{ასეთი წინადადება ძალიან გრძელია};{ამაზე რეცენზენტი ყოველთვის ბრაზობს}|Belki konu ilgi çekici değildir.
+sec|Yanıtı yalnız “evet” olabilen soru neden araştırma sorusu değildir? (çıkarım)|{ის ვერაფერს ამოწმებს}|{ის ძალიან ზრდილობიანია};{ის ძალიან მოკლეა};{ის უკვე ძველია}|Hiçbir şeyi sınamaz.
 sirala|“Çalışma bu boşluğu dolduruyor.”|{ნაშრომი ამ ხარვეზს ავსებს.}|{ნაშრომმა}|1. dizi: nesne {-ს}
-sec|“Zaman içinde” hangisidir?|{დროთა განმავლობაში}|{დროებით};{უდროოდ};{დროულად}|Kalıp.
+sec|“Zaman içinde” hangisidir?|{დროთა განმავლობაში}|{მხოლოდ დროებით};{სრულიად უდროოდ};{ზუსტად დროულად}|Kalıp.
 esle|Eşleştir.|{კვლევა}=araştırma;{უცნობია}=bilinmiyor;{წინამდებარე}=elinizdeki;{ნაშრომი}=çalışma||Giriş dili.
 
 @ 2|Dil Bilgisi|Yöntem, bulgu ve hakeme yanıt
@@ -41,11 +41,11 @@ soz: რეცენზენტი = hakem (dergi)
 soz: იხილეთ = bakınız
 [dene]
 sec|En güçlü savı hangi fiil bildirir?|{ამტკიცებს}|{მიუთითებს};{შესაძლოა};{აჩვენებს}|Kanıtlıyor.
-sec|{იხილეთ} nerede kullanılır?|okuru bir sayfaya yönlendirirken|veda ederken;sayı sayarken;özür dilerken|Bakınız.
+sec|{იხილეთ} nerede kullanılır?|okuru bir sayfaya yönlendirirken|konuşmanın sonunda veda ederken;tablodaki sayıları tek tek sayarken;yapılan yanlış için özür dilerken|Bakınız.
 dinle|{გამოკითხვა ჩატარდა ორ სოფელში.}|Anket iki köyde yapıldı.|İki köy anketi reddetti.;Anketi iki kişi hazırladı.;İkinci köye gidilmedi.|Yöntem.
 [test]
 sec|Yirmi kişilik ankete hangi fiil yakışır?|{მიუთითებს}|{საბოლოოდ ამტკიცებს};{ყველას აიძულებს};{უარყოფს ყოველგვარ ეჭვს}|Küçük veri, ölçülü fiil.
-sec|Hakeme sayfa numarası vermek neden kibarlıktır? (çıkarım)|{ის რეცენზენტის დროს ზოგავს}|{ის ტექსტს აგრძელებს};{ის შეცდომას მალავს};{ის ქებას ითხოვს}|Onun zamanını korur.
+sec|Hakeme sayfa numarası vermek neden kibarlıktır? (çıkarım)|{ის რეცენზენტის დროს ზოგავს}|{ის პასუხის ტექსტს აგრძელებს};{ის ავტორის შეცდომას მალავს};{ის რეცენზენტისგან ქებას ითხოვს}|Onun zamanını korur.
 sirala|“Hakemin uyarısını dikkate aldık.”|{რეცენზენტის შენიშვნა გავითვალისწინეთ.}|{შენიშვნას}|2. dizi: nesne yalın.
 sec|Hakeme karşı çıkarken ne zorunludur?|{მიზეზი}|{ბოდიში};{ხუმრობა};{სიჩუმე}|Gerekçe.
 esle|Eşleştir.|{მეთოდი}=yöntem;{შედეგი}=bulgu;{ჩატარდა}=yapıldı;{შესაძლოა}=olabilir||Makale.
@@ -71,12 +71,12 @@ orn: შეზღუდვის აღიარება სისუსტე 
 [dene]
 sec|“Gözlem” hangisidir?|{დაკვირვება}|{გაზომვა};{ციტირება};{დაცვა}|Uzun bakmak.
 sec|{საკვანძო} hangi sözcükten gelir?|düğüm|anahtar;kapı;baş|{კვანძი}
-dinle|{შეზღუდვის აღიარება სისუსტე არ არის.}|Sınırlılığı kabul etmek zayıflık değildir.|Zayıf çalışma sınırlandırıldı.;Sınırı aşmak yasak.;Zayıflığını itiraf etti.|Dürüstlük.
+dinle|{შეზღუდვის აღიარება სისუსტე არ არის.}|Sınırlılığı kabul etmek zayıflık değildir.|Zayıf bulunan çalışma sonradan sınırlandırıldı.;Belirlenen sınırı aşmak kesinlikle yasaktır.;Kendi zayıflığını herkesin önünde itiraf etti.|Dürüstlük.
 [test]
 sec|Kaynak göstermeden alıntılamak nedir?|{პლაგიატი}|{ანოტაცია};{შერჩევა};{ჰიპოთეზა}|İntihal.
-sec|Hangisi örneklemle ilgilidir?|{ვინ გამოვკითხეთ და რატომ ისინი}|{როდის დაიბეჭდა წიგნი};{რა ფერისაა ყდა};{ვინ დაიცვა თეზისი}|Kime sorduk, neden onlara?
+sec|Hangisi örneklemle ilgilidir?|{ვინ გამოვკითხეთ და რატომ ისინი}|{როდის დაიბეჭდა ეს წიგნი};{რა ფერისაა წიგნის ყდა};{ვინ და სად დაიცვა თეზისი}|Kime sorduk, neden onlara?
 sirala|“Veriler varsayımı doğrulamadı.”|{მონაცემებმა ჰიპოთეზა არ დაადასტურა.}|{ჰიპოთეზას}|2. dizi: nesne yalın.
-sec|Sınırlılığı yazmak okura ne kazandırır? (çıkarım)|{იცის, სადამდე შეიძლება შედეგის ნდობა}|{ნაკლებს კითხულობს};{ავტორს ეცოდება};{კვლევას აღარ სჭირდება მეთოდი}|Sonuca nereye dek güvenebileceğini bilir.
+sec|Sınırlılığı yazmak okura ne kazandırır? (çıkarım)|{იცის, სადამდე შეიძლება შედეგის ნდობა}|{მეთოდის თავს აღარ კითხულობს და დროს ზოგავს};{გულში ავტორი ძალიან ეცოდება};{ასეთ კვლევას მეთოდი აღარ სჭირდება}|Sonuca nereye dek güvenebileceğini bilir.
 esle|Eşleştir.|{მონაცემები}=veriler;{გაზომვა}=ölçme;{ჰიპოთეზა}=varsayım;{ანოტაცია}=özet||Araştırma.
 
 @ 4|Konuşma|Tez savunması
@@ -106,9 +106,9 @@ anlat: Şimdi sen konuş: Yaptığın (ya da düşlediğin) küçük bir araşt�
 [dene]
 sec|Lali kaç çeşme betimledi?|{ოთხმოცი}|{ასი};{ოცი};{ორმოცდაათი}|Yirmisi kurumuştu.
 sec|Kurumuş çeşmelerin listesi nerede?|{დანართში}|{ანოტაციაში};{სათაურში};{ყდაზე}|Ekte.
-dinle|{მაქვს სამი ვარაუდი და არც ერთი საბუთი.}|Üç tahminim var, tek bir kanıtım yok.|Üç kanıtım var.;Tahmin etmek yasak.;Kanıtı üçüncü bölümde.|Dürüst yanıt.
+dinle|{მაქვს სამი ვარაუდი და არც ერთი საბუთი.}|Üç tahminim var, tek bir kanıtım yok.|Elimde üç sağlam kanıt var, tahminim yok.;Burada kanıtsız tahmin yapmak yasaktır.;Kanıtları tezin üçüncü bölümünde verdim.|Dürüst yanıt.
 [test]
-sec|Profesör neden {„ეს პასუხი საკმარისია“} diyor? (çıkarım)|{ლალი ცოდნასა და ვარაუდს ერთმანეთისგან ასხვავებს}|{დრო ამოიწურა};{თემა არ მოსწონს};{ლალიმ ყველაფერი იცის}|Bilgi ile tahmini ayırıyor.
+sec|Profesör neden {„ეს პასუხი საკმარისია“} diyor? (çıkarım)|{ლალი ცოდნასა და ვარაუდს ერთმანეთისგან ასხვავებს}|{დაცვისთვის გამოყოფილი დრო უკვე სრულად ამოიწურა};{პროფესორს ნაშრომის თემა საერთოდ არ მოსწონს};{ლალიმ ყველა კითხვის ზუსტი პასუხი იცის}|Bilgi ile tahmini ayırıyor.
 sec|“Adlar rastgeledir” savına yanıt nasıl verildi?|{რიცხვით}|{ხუმრობით};{ბოდიშით};{სურათით}|Elli çeşme.
 sirala|“Kurul tezi oy birliğiyle kabul etti.”|{კომისიამ დისერტაცია ერთხმად მიიღო.}|{დისერტაციას}|2. dizi: nesne yalın.
 sec|Özetin üçüncü cümlesi ne olmalı?|{მეთოდი}|{მადლობა};{ავტორის ბიოგრაფია};{ციტატა}|Konu, boşluk, yöntem …
@@ -148,12 +148,12 @@ anlat: Şimdi sen yaz: Yirmi–yirmi beş cümle: Rapor biçiminde bir öykü. B
 [dene]
 sec|Söylenceye göre yankı ne yapar?|{ერთ სიტყვას უმატებს}|{ხმას მალავს};{სახელს იპარავს};{სიმღერას იწყებს}|Bir sözcük ekler.
 sec|İnsanlar yankıdan sonra ortalama ne kadar bekliyordu?|{ორმოც წამს}|{სამ წამს};{ერთ საათს};{ოთხ წუთს}|Zedaheviʼde.
-dinle|{უარყოფითი შედეგიც შედეგია.}|Olumsuz sonuç da sonuçtur.|Sonuç olumlu çıktı.;Hiçbir sonuç yok.;Sonucu reddettiler.|Danışman.
+dinle|{უარყოფითი შედეგიც შედეგია.}|Olumsuz sonuç da sonuçtur.|Bulunan sonuç olumlu çıktı.;Elimizde hiçbir sonuç yok.;Dergi bu sonucu reddetti.|Danışman.
 [test]
-sec|Komşu köyle karşılaştırma neyi gösterir? (çıkarım)|{მოსმენას ლეგენდა ასწავლის და არა კლდე}|{იქ ამინდი ცუდია};{იქ ხალხი ყრუა};{მიკროფონი გაფუჭდა}|Dinlemeyi kaya değil, söylence öğretir.
+sec|Komşu köyle karşılaştırma neyi gösterir? (çıkarım)|{მოსმენას ლეგენდა ასწავლის და არა კლდე}|{იმ სოფელში ყოველთვის ცუდი ამინდია};{იმ სოფელში ყველა მოხუცი ყრუა};{მკვლევრის მიკროფონი იქ გაფუჭდა}|Dinlemeyi kaya değil, söylence öğretir.
 sec|Araştırmacının da köylüler gibi olduğunu hangi kanıt gösterir?|{„მხოლოდ დრო მითხრა: ერთი საათი“}|{„ოთხი მიკროფონი, სამი ზაფხული“};{„დაწერეთ და დაბრუნდით“};{„ორივეს გაგვეცინა“}|Kanıt hangisi?
-sec|Bulguyu neden hiçbir bölüme koyamadı? (çıkarım)|{ის კითხვის პასუხი არ იყო, რომელიც დასვა}|{ქაღალდი აღარ ჰქონდა};{ვანომ აუკრძალა};{რიცხვი დაკარგა}|Sorduğu sorunun yanıtı değildi.
-sec|{„შეზღუდვა: ერთი დაკვირვება“} iki türlü okunabilir. Nasıl?|{როგორც მეცნიერული სიფრთხილე ან როგორც პირადი საიდუმლო}|{როგორც ფასი ან რეცეპტი};{როგორც ბრძანება ან რუკა};{როგორც ხუმრობა ან მუქარა}|İki okuma: bilimsel özen ya da kişisel sır.
+sec|Bulguyu neden hiçbir bölüme koyamadı? (çıkarım)|{ის კითხვის პასუხი არ იყო, რომელიც დასვა}|{თავისუფალი ქაღალდი აღარ ჰქონდა და ვერ ჩაწერა};{ვანომ ამის დაწერა მკაცრად აუკრძალა};{ჩანაწერებში ზუსტი რიცხვი დაკარგა}|Sorduğu sorunun yanıtı değildi.
+sec|{„შეზღუდვა: ერთი დაკვირვება“} iki türlü okunabilir. Nasıl?|{როგორც მეცნიერული სიფრთხილე ან როგორც პირადი საიდუმლო}|{როგორც ნაშრომის ფასი ან როგორც კერძის რეცეპტი};{როგორც მკაცრი ბრძანება ან როგორც სოფლის რუკა};{როგორც უხეში ხუმრობა ან როგორც მუქარა}|İki okuma: bilimsel özen ya da kişisel sır.
 sirala|“Araştırmacı sessizliği de ölçtü.”|{მკვლევარმა სიჩუმეც გაზომა.}|{სიჩუმეს}|2. dizi: nesne yalın.
 
 @ 6|Yazma|Araştırma yazısı atölyesi: özet ve giriş
@@ -177,7 +177,7 @@ anlat: Şimdi sen yaz: 1) Beş cümlelik özet. 2) Yirmi cümlelik giriş. Sonra
 [dene]
 sec|Özetin ikinci cümlesi ne bildiriyor?|{ხარვეზს}|{მეთოდს};{შედეგს};{მადლობას}|{უცნობია}
 sec|Kaç çocuk gözlemlendi?|{ოცდაათი}|{სამი};{ასი};{თორმეტი}|Bir yıl boyunca.
-dinle|{ჩვევა ენის ცოდნაზე ძლიერია.}|Alışkanlık dil bilgisinden güçlüdür.|Dil bilmek alışkanlık ister.;Güçlü bir dil biliyor.;Alışkanlık dili bozar.|Bulgunun anlamı.
+dinle|{ჩვევა ენის ცოდნაზე ძლიერია.}|Alışkanlık dil bilgisinden güçlüdür.|Dil öğrenmek yıllar süren bir alışkanlık ister.;Bu adam, güçlü ve zengin bir dil biliyor.;Kötü alışkanlıklar insanın dilini bozar.|Bulgunun anlamı.
 [test]
 sec|Neden {ამტკიცებს} değil {მიუთითებს}? (çıkarım)|{შერჩევა მცირეა}|{სიტყვა უფრო ლამაზია};{ბავშვები ტყუიან};{წელი მოკლეა ყოველთვის}|Örneklem küçük.
 sec|Huninin en dar yerinde ne vardır?|{კვლევის კითხვა}|{კაცობრიობის ისტორია};{სათაური};{ავტორის ასაკი}|Araştırma sorusu.
@@ -188,11 +188,11 @@ esle|Eşleştir.|{შესავალი}=giriş;{უმრავლესო�
 @@ünite testi
 sec|{წინამდებარე ნაშრომი} nedir?|elinizdeki çalışma|önceki çalışma;yitik eser;ders kitabı|Akademik kalıp.
 sec|Hangisi en ölçülü ifadedir?|{შესაძლოა}|{უეჭველად};{ამტკიცებს};{ყოველთვის}|Olabilir.
-dinle|{უცნობია, როგორ იცვლება ის დროთა განმავლობაში.}|Zaman içinde nasıl değiştiği bilinmiyor.|Zamanla değişmediği kanıtlandı.;Ne zaman değiştiğini biliyoruz.;Hiç değişmez.|Boşluk.
+dinle|{უცნობია, როგორ იცვლება ის დროთა განმავლობაში.}|Zaman içinde nasıl değiştiği bilinmiyor.|Zaman geçtikçe değişmediği kesin olarak kanıtlandı.;Ne zaman ve nasıl değiştiğini iyi biliyoruz.;Aradan yıllar geçse de hiç değişmez.|Boşluk.
 sirala|“Metni düzelttik ve gerekçeyi ekledik.”|{ტექსტი შევასწორეთ და მიზეზი დავამატეთ.}|{ტექსტს}|2. dizi: nesne yalın.
 sec|{პლაგიატი} nasıl önlenir?|{წყაროს მითითებით}|{სიჩუმით};{უფრო დიდი ასოებით};{მოკლე სათაურით}|Kaynak göstererek.
 sec|Laliʼnin çeşmelerinden kaçı kadın adı taşıyordu?|{ორმოცდაათი}|{ოთხმოცი};{ოცი};{სამი}|Rastgele değil.
 sec|Öyküde söylencenin gerçek etkisi neydi?|{ხალხს მოსმენას აჩვევდა}|{ექოს აძლიერებდა};{კლდეს ცვლიდა};{ტურისტებს აშინებდა}|İnsanları dinlemeye alıştırıyordu.
-dinle|{ეს შეზღუდვა მესამე თავში მიწერია.}|Bu sınırlılığı üçüncü bölümde yazdım.|Üçüncü bölüm sınırsızdır.;Sınırı üç kez aştım.;Bunu yazmayı unuttum.|Savunma.
+dinle|{ეს შეზღუდვა მესამე თავში მიწერია.}|Bu sınırlılığı üçüncü bölümde yazdım.|Tezimin üçüncü bölümünde sınırlılık yoktur.;Konulan bu sınırı üç kez aştım.;Bu sınırlılığı yazmayı bütünüyle unuttum.|Savunma.
 esle|Eşleştir.|{დაკვირვება}=gözlem;{ხარვეზი}=boşluk;{დაცვა}=savunma;{შეზღუდვა}=sınırlılık||Ünitenin sözcükleri.
 yaz|“Yöntem” sözcüğünü Gürcüce yaz.|{მეთოდი}||{მ ე თ ო დ ი}

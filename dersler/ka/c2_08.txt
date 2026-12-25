@@ -14,12 +14,12 @@ orn: კაცი ნაპირზე იდგა. = Adam kıyıda duruyordu.
 orn: კაცი, რომელსაც სახელი ჯერ არავის ეთქვა, ნაპირზე იდგა, სანამ ზღვა ფერს იცვლიდა. = Adını henüz kimsenin söylemediği adam, deniz renk değiştirirken kıyıda duruyordu.
 soz: ნაპირი = kıyı
 [dene]
-sec|{სანამ} ne demektir?|…-ene dek, …-ken|çünkü;yine de;belki|Zaman bağlacı.
+sec|{სანამ} ne demektir?|…-ene dek, …-ken|çünkü, zira;yine de, ama;belki de|Zaman bağlacı.
 sec|Geçmişin geçmişi hangisidir?|{დაევიწყებინა}|{დაავიწყდება};{ავიწყდება};{დაივიწყე}|Unutmuştu.
 dinle|{ქარი სხვა მხრიდან უბერავს.}|Rüzgâr başka yandan esiyor.|Rüzgâr dindi.;Rüzgârı duymuyorum.;Öteki kıyıda rüzgâr yok.|{უბერავს}: esiyor
 [test]
 sec|{ხოლო} nerede daha çok kullanılır?|{წერილობით ენაში}|{მხოლოდ ხუმრობაში};{სატელეფონო საუბარში};{ბრძანებაში}|Yazı dili: ise.
-sec|Söylence cümlesi neden birkaç zamanı birden taşır? (çıkarım)|{აწმყოს ძველი ამბის გაგრძელებად აჩვენებს}|{ავტორს ეჩქარება};{ზმნები ცოტაა};{მკითხველს დრო არ აინტერესებს}|Şimdiyi eski bir olayın süreği olarak gösterir.
+sec|Söylence cümlesi neden birkaç zamanı birden taşır? (çıkarım)|{აწმყოს ძველი ამბის გაგრძელებად აჩვენებს}|{ავტორს ძალიან ეჩქარება და შეცდომას უშვებს};{ქართულ ენაში ზმნები ძალიან ცოტაა};{მკითხველს დრო საერთოდ არ აინტერესებს}|Şimdiyi eski bir olayın süreği olarak gösterir.
 sirala|“Gemi gelene dek herkes uyuyordu.”|{სანამ გემი მოვიდოდა ყველას ეძინა.}|{ყველამ}|{ეძინა}: uyuyan {-ს}
 sec|Omurga cümlesi hangi soruya yanıt verir?|{ვინ რა გააკეთა?}|{რა ღირს?};{რომელი ფერია?};{რატომ არ თქვა?}|Kim, ne yaptı?
 esle|Eşleştir.|{სანამ}=…-ene dek;{ხოლო}=ise;{ნაპირი}=kıyı;{ვიდრე}=…-meden önce||Zaman bağları.
@@ -40,10 +40,10 @@ soz: წაიღეს = alıp götürdüler
 [dene]
 sec|“Bakış açısı” hangisidir?|{თვალსაზრისი}|{დუმილი};{მითი};{მთხრობელი}|{თვალი}: göz
 sec|{მოვიპოვე} ile {წაიღეს} neyi gösterir?|anlatanın tarafını|olayın saatini;kişi sayısını yalnız;yerin adını|Fiil tarafı söyler.
-dinle|{მითი მხოლოდ მთხრობელს იცვლის.}|Söylence yalnızca anlatıcı değiştirir.|Anlatıcı söylenceyi bitirdi.;Söylenceyi kimse anlatmaz.;Anlatıcı hep aynıdır.|Yeniden yazmak.
+dinle|{მითი მხოლოდ მთხრობელს იცვლის.}|Söylence yalnızca anlatıcı değiştirir.|Anlatıcı, söylenceyi sonunda bitirdi.;Bu söylenceyi artık kimse anlatmaz.;Söylencede anlatıcı hep aynı kalır.|Yeniden yazmak.
 [test]
 sec|Yeni anlatıcı seçerken ilk soru hangisidir?|{ვინ დუმს ძველ ამბავში?}|{რამდენი გვერდია?};{ვინ არის ყველაზე ლამაზი?};{რა ღირს წიგნი?}|Kim susuyor?
-sec|İskelete neden dokunulmamalı? (çıkarım)|{ნაცნობი ფონის გარეშე სიახლე არ ჩანს}|{კანონი კრძალავს};{ძველი ყოველთვის უკეთესია};{მკითხველი ბრაზდება}|Tanıdık zemin olmadan yenilik görünmez.
+sec|İskelete neden dokunulmamalı? (çıkarım)|{ნაცნობი ფონის გარეშე სიახლე არ ჩანს}|{ჩონჩხის შეცვლას კანონი მკაცრად კრძალავს};{ძველი ამბავი ყოველთვის უკეთესია};{მკითხველი ავტორზე ძალიან ბრაზდება}|Tanıdık zemin olmadan yenilik görünmez.
 sirala|“Çoban aynı olayı başka anlattı.”|{მწყემსმა იგივე ამბავი სხვანაირად მოყვა.}|{მწყემსი}|2. dizi: {-მა}
 sec|Olay suskun kişi için neden daha geç biter? (çıkarım)|{შედეგებთან ის რჩება}|{ის ნელა ლაპარაკობს};{მას საათი არ აქვს};{გმირი ბრუნდება}|Sonuçlarla kalan odur.
 esle|Eşleştir.|{მითი}=söylence;{მთხრობელი}=anlatıcı;{დუმილი}=suskunluk;{მწყემსი}=çoban||Yeniden yazma.
@@ -72,7 +72,7 @@ sec|“Altın Post” hangisidir?|{ოქროს საწმისი}|{ო�
 dinle|{ჰორიზონტი იმათია, ვინც ელოდება.}|Ufuk, bekleyenlerindir.|Ufukta bir gemi var.;Kim ufku bekliyor?;Bekleyenler ufku görmez.|Bekleyiş.
 [test]
 sec|Yabancı ne zaman konuk olur?|{როცა სუფრასთან სვამენ}|{როცა ფულს იხდის მხოლოდ};{როცა მიდის};{როცა დუმს}|Sofraya oturtulunca.
-sec|Yelken ile kürek arasındaki fark yol öyküsünde ne simgeleyebilir? (çıkarım)|{ბედის ქარსა და საკუთარ ძალას}|{სიმდიდრესა და წიგნს};{დღესა და ფერს};{ორ სტუმარს}|Yazgının rüzgârı ile kendi gücü.
+sec|Yelken ile kürek arasındaki fark yol öyküsünde ne simgeleyebilir? (çıkarım)|{ბედის ქარსა და საკუთარ ძალას}|{სიმდიდრესა და ძველ წიგნს};{დღის შუქსა და მუქ ფერს};{ორ უცნობ სტუმარს სახლში}|Yazgının rüzgârı ile kendi gücü.
 sirala|“Kent kapıyı yabancıya açtı.”|{ქალაქმა კარიბჭე უცხოს გაუღო.}|{კარიბჭეს}|2. dizi: nesne yalın.
 sec|{სადგური} tek başına nedir?|istasyon|gemi;duvar;dalga|Tren için de.
 esle|Eşleştir.|{იალქანი}=yelken;{ნიჩაბი}=kürek;{ვერძი}=koç;{გალავანი}=sur||Deniz ve kent.
@@ -104,10 +104,10 @@ sec|Giorgi ilk ihaneti kime yüklüyor?|{მასპინძელს}|{მე
 sec|Lelaʼya göre konuğun armağanı kimindir?|{სახლის}|{სტუმრის};{გემის};{არავის}|Evin.
 dinle|{ასე ბერძნები ყვებოდნენ.}|Yunanlar öyle anlatırdı.|Yunanlar böyle yapmadı.;Yunanca konuşuyordu.;Yunanlara anlattık.|Anlatıcıyı gösterir.
 [test]
-sec|Yöneticinin sorusu tartışmayı nasıl değiştirir? (çıkarım)|{ნივთიდან ადამიანზე გადააქვს}|{დებატს ამთავრებს};{იასონს ამართლებს};{სხვა ენაზე გადადის}|Nesneden insana taşır.
+sec|Yöneticinin sorusu tartışmayı nasıl değiştirir? (çıkarım)|{ნივთიდან ადამიანზე გადააქვს}|{დებატს მაშინვე ამთავრებს};{იასონს ბოლომდე ამართლებს};{საუბარი სხვა ენაზე გადააქვს}|Nesneden insana taşır.
 sec|“Yunanlar öyle anlatırdı” sözü ne yapar?|{წყაროს ხილულს ხდის}|{მითს კრძალავს};{საუბარს ამოკლებს};{მეფეს აქებს}|Kaynağı görünür kılar.
 sirala|“Kral sözünü tutmadı.”|{მეფემ თავისი დაპირება არ შეასრულა.}|{მეფე}|2. dizi.
-sec|“O bir yol” sözü Medeaʼyı nasıl gösterir? (çıkarım)|{ორ სამყაროს შორის მოძრავს}|{მოპარულ ნივთად};{უსახელო სტუმრად};{ქალაქის კედლად}|İki dünya arasında yürüyen.
+sec|“O bir yol” sözü Medeaʼyı nasıl gösterir? (çıkarım)|{ორ სამყაროს შორის მოძრავს}|{ვიღაცის მოპარულ ნივთად};{უსახელო სტუმრად სახლში};{ქალაქის მაღალ კედლად}|İki dünya arasında yürüyen.
 esle|Eşleştir.|{მასპინძელი}=ev sahibi;{მოღალატე}=hain;{დაპირება}=söz, vaat;{ბერძნული}=Yunan||Tartışma.
 
 @ 5|Okuma|{ვერძის სახელი}
@@ -148,10 +148,10 @@ sec|Kız ne sordu?|{ცხვრის სახელი}|{საწმის�
 sec|Çoban gece ne yapardı?|{ბეწვს ვარცხნიდა}|{ოქროს ითვლიდა};{გემს აშენებდა};{მეფეს ელაპარაკებოდა}|Tüyünü tarardı.
 dinle|{ეს ცხოველი ახლა ნიშანია.}|Bu hayvan artık bir simge.|Bu hayvan şimdi hasta.;Hayvana işaret koyun.;Bu hayvan kimin?|Kralın adamları.
 [test]
-sec|{„როგორ შეიძლება ნიშანმა ბალახი ჭამოს“} ne anlatır? (çıkarım)|{სიმბოლო ცოცხალს ავიწყებს}|{ვერძი ავადაა};{მწყემსი უცოდინარია};{ბალახი ძვირია}|Simge, canlıyı unutturur.
+sec|{„როგორ შეიძლება ნიშანმა ბალახი ჭამოს“} ne anlatır? (çıkarım)|{სიმბოლო ცოცხალს ავიწყებს}|{ვერძი მძიმედ ავადაა};{მწყემსი უცოდინარი კაცია};{მთაში ბალახი ძვირია}|Simge, canlıyı unutturur.
 sec|Çobanın sevgisinin altınla ilgisi olmadığını hangi kanıt gösterir?|{გემს სახელი მიაძახა}|{ქალაქი ოქროს ტიროდა};{ხალხი იჩოქებდა};{გიდმა არ იცოდა}|Kanıt hangisi?
-sec|Kürekçilerin yanlış anlaması ne düşündürür? (çıkarım)|{ისტორიას ხშირად გაუგებრობა წერს}|{ქარი მათი მეგობარია};{მწყემსი ბოროტი იყო};{გემი ჩაიძირა}|Tarihi çoğu kez yanlış anlama yazar.
-sec|Kızın aynı adı bulmasını iki türlü okuyabiliriz. Hangileri?|{უბრალო დამთხვევა ან შემონახული ხსოვნა}|{ხუმრობა ან კანონი};{შეცდომა ან ფასი};{სიზმარი ან მუქარა}|İki okuma: rastlantı ya da saklanmış bellek.
+sec|Kürekçilerin yanlış anlaması ne düşündürür? (çıkarım)|{ისტორიას ხშირად გაუგებრობა წერს}|{ქარი მეზღვაურების მეგობარია};{მწყემსი ბოროტი კაცი იყო};{მათი გემი ზღვაში ჩაიძირა}|Tarihi çoğu kez yanlış anlama yazar.
+sec|Kızın aynı adı bulmasını iki türlü okuyabiliriz. Hangileri?|{უბრალო დამთხვევა ან შემონახული ხსოვნა}|{მეგობრული ხუმრობა ან მკაცრი კანონი};{ბეჭდვის შეცდომა ან წიგნის ფასი};{საშინელი სიზმარი ან მუქარა}|İki okuma: rastlantı ya da saklanmış bellek.
 sirala|“Çoban koça bir ad verdi.”|{მწყემსმა ვერძს სახელი დაარქვა.}|{სახელს}|{ვერძს}: koça
 
 @ 6|Edebiyat|{ოთარ ჭილაძე}: Söylencenin içinden bugün
@@ -177,12 +177,12 @@ anlat: Şimdi sen yaz: Yirmi cümle: “Sıradan insanlar söylencede neden susa
 [dene]
 sec|İlk romanı hangi yıl çıktı?|1973|1933;2009;1912|“Yolda Bir Adam Gidiyordu”
 sec|Roman hangi eski kentte başlar?|{ვანში}|{სიღნაღში};{ბათუმში};{თბილისში}|Kolhis kenti.
-dinle|{გზაზე ერთი კაცი მიდიოდა.}|Yolda bir adam gidiyordu.|Adam yolunu yitirdi.;Yolda kimse yoktu.;Bir adam yolu yaptı.|Romanın adı.
+dinle|{გზაზე ერთი კაცი მიდიოდა.}|Yolda bir adam gidiyordu.|Adam yolda paltosunu yitirdi.;O saatte yolda kimse yoktu.;Bu yolu bir adam yaptı.|Romanın adı.
 [test]
 sec|Romanın ilgisi kahramanlardan kimlere kayar?|{მათზე, ვინც რჩება}|{მათზე, ვინც გემს მართავს};{მხოლოდ მეფეებზე};{ღმერთებზე}|Kalanlara.
-sec|Söylence neden iki katlı okunabilir? (çıkarım)|{შორეული ამბავი დღევანდელსაც ამბობს}|{წიგნი ორ ენაზეა};{ორი ავტორი ჰყავს};{ორჯერ დაიბეჭდა}|Uzak olay bugünü de söyler.
+sec|Söylence neden iki katlı okunabilir? (çıkarım)|{შორეული ამბავი დღევანდელსაც ამბობს}|{წიგნი ორ სხვადასხვა ენაზეა};{ამბავს ორი ავტორი ჰყავს};{წიგნი ორჯერ დაიბეჭდა უცხოეთში}|Uzak olay bugünü de söyler.
 sirala|“Okur söylencede kendi çağını tanıdı.”|{მკითხველმა მითში თავისი დრო ამოიცნო.}|{მკითხველი}|2. dizi.
-sec|“Hangi kıyıya ait?” yerine “nasıl anlatılıyor?” sorusu ne kazandırır? (çıkarım)|{შედარებას დავის ნაცვლად}|{ფულს};{მოკლე პასუხს};{ახალ რუკას}|Çekişme yerine karşılaştırma.
+sec|“Hangi kıyıya ait?” yerine “nasıl anlatılıyor?” sorusu ne kazandırır? (çıkarım)|{შედარებას დავის ნაცვლად}|{ფულს მოგების სახით};{მოკლე და მზა პასუხს};{ზღვის ახალ რუკას}|Çekişme yerine karşılaştırma.
 esle|Eşleştir.|{პროზა}=düzyazı;{ალეგორია}=alegori;{ამოიცნო}=tanıdı;{ყურადღება}=ilgi, dikkat||Çiladze dersi.
 
 @@ünite testi

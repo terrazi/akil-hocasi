@@ -16,12 +16,12 @@ anlat: Kibar eleştiri: Önceki çalışma “yanlış” değildir; {did not co
 [dene]
 sec|Boşluğu hangisi gösterir?|{Little is known about this.}|{A little is known about this.};{Much is known about this.};{All is known about this.}|{a} yok.
 sec|{aim} ne demektir?|amaç|örnek;özet;kaynak|{gap, aim, method, finding}
-dinle|{It remains unclear whether the two are linked.}|İkisinin bağlantılı olup olmadığı belirsizliğini koruyor.|İkisi kesinlikle bağlantılı.;Bağlantı açıkça görüldü.;İkisini bağladık.|Boşluk.
+dinle|{It remains unclear whether the two are linked.}|İkisinin bağlantılı olup olmadığı belirsizliğini koruyor.|İkisinin birbirine bağlı olduğu kesin olarak kanıtlandı.;Aralarındaki bağlantı bütün verilerde açıkça görüldü.;Yaptığımız deneyde ikisini birbirine biz bağladık.|Boşluk.
 [test]
 sec|{was limited to one city} neden kibar bir eleştiridir? (çıkarım)|{it names the edge and not a fault}|{it praises the city};{it hides the author};{it is written in the future}|Kusuru değil, sınırı adlandırır.
 sec|Tek bir çalışmanın bulgusu hangi zamanla verilir?|{Kaya found that …}|{Kaya will find that …};{Kaya has been finding that …};{Kaya find that …}|Geçmiş zaman.
 sirala|“Bu konuda pek az şey biliniyor.”|{Little is known about this subject.}|{knew}|Edilgen: {is known}
-sec|Boşluğu göstermeden amacı yazmak okurda hangi soruyu doğurur? (çıkarım)|{why should anyone do this}|{who printed this};{what colour is it};{when is lunch}|“Bu neden yapılsın ki?”
+sec|Boşluğu göstermeden amacı yazmak okurda hangi soruyu doğurur? (çıkarım)|{why should anyone do this}|{who printed this article};{what colour is the cover};{when will lunch be served}|“Bu neden yapılsın ki?”
 esle|Eşleştir.|{gap}=boşluk;{aim}=amaç;{research}=araştırma;{unclear}=belirsiz||Giriş.
 
 @ 2|Dil Bilgisi|Yöntem, bulgu, ölçü ve hakeme yanıt
@@ -43,12 +43,12 @@ soz: reword = başka sözlerle yeniden yazmak
 [dene]
 sec|En ölçülü fiil hangisidir?|{suggest}|{prove};{show};{demonstrate}|İşaret ediyor.
 sec|{replicate} neyi gerektirir?|{a clear method}|{a famous author};{a long title};{a kind reviewer}|Yinelenebilir yöntem.
-dinle|{We respectfully disagree, for two reasons.}|Saygıyla katılmıyoruz; iki nedenle.|İki noktada anlaştık.;Saygısızlık ettiniz.;İki kez teşekkür ettik.|Hakeme yanıt.
+dinle|{We respectfully disagree, for two reasons.}|Saygıyla katılmıyoruz; iki nedenle.|Sonunda iki noktada da sizinle anlaştık.;Bize karşı iki kez saygısızlık ettiniz.;İki ayrı mektupla size teşekkür ettik.|Hakeme yanıt.
 [test]
-sec|{may possibly suggest} neden zayıftır? (çıkarım)|{three hedges leave nothing to test}|{it is too short};{it is rude};{it uses the past tense}|Üç çit, sınanacak sav bırakmaz.
-sec|Hakem yanlış anladıysa en iyi yanıt nedir?|{We have reworded the sentence.}|{Please read it again.};{This is obvious.};{You are wrong.}|Suç metinde.
+sec|{may possibly suggest} neden zayıftır? (çıkarım)|{three hedges leave nothing to test}|{the phrase is much too short};{it is rude to the other authors};{it puts the verb in the past tense}|Üç çit, sınanacak sav bırakmaz.
+sec|Hakem yanlış anladıysa en iyi yanıt nedir?|{We have reworded the sentence.}|{Please read the sentence again.};{This is quite obvious to us.};{You are completely wrong here.}|Suç metinde.
 sirala|“Kuşları her sabah yedide saydık.”|{We counted the birds at seven every morning.}|{counting}|Yöntem: geçmiş zaman.
-sec|Yöntem neden tarife benzer?|{someone else must be able to follow it}|{it needs salt};{it is always tasty};{it is kept secret}|Başkası izleyebilmeli.
+sec|Yöntem neden tarife benzer?|{someone else must be able to follow it}|{it always needs a little more salt};{it is good only when it tastes nice};{it must be kept secret from others}|Başkası izleyebilmeli.
 esle|Eşleştir.|{method}=yöntem;{finding}=bulgu;{reviewer}=hakem;{hedge}=savı yumuşatma||Makale.
 
 @ 3|Sözcük|Araştırma terimleri
@@ -70,11 +70,11 @@ anlat: {evidence} sayılamaz: {an evidence} yok, {a piece of evidence} var. {res
 anlat: {outlier}: Ötekilerden uzak düşen değer. Silmek kolaydır; ama bazen bulgunun kendisidir (5. dersi bekle).
 orn: Before you delete the outlier, ask it where it has been. = Aykırı değeri silmeden önce ona nereden geldiğini sor.
 [dene]
-sec|Dondurma ile güneş yanığı neyin örneğidir?|{correlation without causation}|{plagiarism};{peer review};{a good sample}|Ortak neden: yaz.
-sec|Hangisi doğrudur?|{a piece of evidence}|{an evidence};{two evidences};{many evidences}|Sayılamaz.
-dinle|{Before you delete the outlier, ask it where it has been.}|Aykırı değeri silmeden önce ona nereden geldiğini sor.|Aykırı değeri hemen sil.;Sormadan dışarı çıkma.;Nerede olduğunu bilmiyorum.|Öğüt.
+sec|Dondurma ile güneş yanığı neyin örneğidir?|{correlation without causation}|{plagiarism from the internet};{a careful peer review};{a good random sample}|Ortak neden: yaz.
+sec|Hangisi doğrudur?|{a piece of evidence}|{an evidence for it};{two evidences};{many evidences}|Sayılamaz.
+dinle|{Before you delete the outlier, ask it where it has been.}|Aykırı değeri silmeden önce ona nereden geldiğini sor.|Aykırı değeri görür görmez tablodan hemen sil.;Nereye gittiğini bana sormadan dışarı çıkma.;Şimdi onun nerede olduğunu ben de bilmiyorum.|Öğüt.
 [test]
-sec|{outlier} neden değerli olabilir? (çıkarım)|{it may show a cause nobody has thought of}|{it is always wrong};{it makes the table longer};{it is easy to print}|Kimsenin düşünmediği nedeni gösterebilir.
+sec|{outlier} neden değerli olabilir? (çıkarım)|{it may show a cause nobody has thought of}|{it is always the result of an error};{it makes the table a little longer};{it is easy to print in a table}|Kimsenin düşünmediği nedeni gösterebilir.
 sec|“Sınırlılık” hangisidir?|{limitation}|{citation};{causation};{variable}|Dürüst bölüm.
 sirala|“Tek bir örnekten sonuç çıkaramayız.”|{We cannot draw a conclusion from a single case.}|{drew}|{cannot} + yalın fiil
 sec|Kaynak göstermeden alıntı yapmak nedir?|{plagiarism}|{peer review};{correlation};{sampling}|İntihal.
@@ -107,10 +107,10 @@ sec|Mert kaç bekleme odasında oturdu?|{forty}|{ten};{three};{four}|Onunda deft
 sec|Saat kaç odada bozuktu?|{three}|{ten};{forty};{none}|Küçük cümle.
 dinle|{It's the one I can carry.}|Taşıyabildiğim cümle bu.|Bavulumu taşıyamam.;Onu birine verdim.;Taşımak zorunda değilim.|Ölçülü sav.
 [test]
-sec|{they talk} yerine {they talked} demek neyi değiştirir? (çıkarım)|{a general law becomes a particular observation}|{a fact becomes a lie};{a question becomes an order};{nothing at all}|Genel yasa, tek gözleme iner.
-sec|{Stop some clocks} neden iyi bir yöntem yanıtıdır? (çıkarım)|{it would turn an observation into an experiment}|{clocks are expensive};{time would stand still};{the examiner is late}|Gözlemi deneye çevirir.
+sec|{they talk} yerine {they talked} demek neyi değiştirir? (çıkarım)|{a general law becomes a particular observation}|{a proven fact becomes a careless lie};{a polite question becomes an order};{nothing changes in the meaning at all}|Genel yasa, tek gözleme iner.
+sec|{Stop some clocks} neden iyi bir yöntem yanıtıdır? (çıkarım)|{it would turn an observation into an experiment}|{old clocks are expensive and hard to find};{time would really stand still in the village};{the examiner had arrived late that morning}|Gözlemi deneye çevirir.
 sirala|“Odada olmam sonucu etkilemiş olabilir.”|{My being there may have changed the result.}|{changing}|{may have} + 3. biçim
-sec|Bir olgu nasıl hem sınırlılık hem bulgu olabilir?|{the notebook's effect is itself something learned}|{the page is printed twice};{the author forgot it};{the reviewer asked for two copies}|Defterin etkisi de bir bilgidir.
+sec|Bir olgu nasıl hem sınırlılık hem bulgu olabilir?|{the notebook's effect is itself something learned}|{the same page has been printed twice by mistake};{the author forgot to mention it anywhere};{the reviewer asked for two copies of it}|Defterin etkisi de bir bilgidir.
 esle|Eşleştir.|{candidate}=aday;{supervisor}=danışman;{claim}=sav;{stranger}=yabancı||Savunma.
 
 @ 5|Okuma|{Reviewer Two}
@@ -151,9 +151,9 @@ sec|Kadın nerede otururdu?|{on the second bench}|{under the bell};{in the libra
 dinle|{It was a Tuesday.}|Bir salıydı.|Salı günü kapalıyız.;Salıya dek bekle.;Hangi gündü?|Dil çatlıyor.
 [test]
 sec|Hakem kadını neden bu kadar iyi biliyor? (çıkarım)|{she was close to the reviewer}|{he read about her in the paper};{he invented her as a test};{she wrote the paper}|Ona yakın biriydi.
-sec|Hakemin rapor dilini istemeden bıraktığını hangi kanıt gösterir?|{I apologise. That is not a comment on the manuscript.}|{The paper is competent.};{All four are measured with care.};{Reviewers are anonymous.}|Kanıt hangisi?
-sec|{It is one more sentence than she had} ne anlatır? (çıkarım)|{her work had never been recorded before}|{she disliked long books};{the paper is too long};{she spoke very little English}|Emeği daha önce hiç yazıya geçmemişti.
-sec|{I bring the bag} sözünü iki türlü okuyabiliriz. Nasıl?|{as an invitation to the author and as a duty taken over from her}|{as a price and as a rule};{as a threat and as a joke};{as a recipe and as a map}|İki okuma: davet ve ondan devralınan görev.
+sec|Hakemin rapor dilini istemeden bıraktığını hangi kanıt gösterir?|{I apologise. That is not a comment on the manuscript.}|{The paper is competent, and the English is clear.};{All four of them are measured with great care.};{Reviewers are anonymous, and that is a good rule.}|Kanıt hangisi?
+sec|{It is one more sentence than she had} ne anlatır? (çıkarım)|{her work had never been recorded before}|{she had always disliked long books};{the paper is one sentence too long};{she spoke very little English herself}|Emeği daha önce hiç yazıya geçmemişti.
+sec|{I bring the bag} sözünü iki türlü okuyabiliriz. Nasıl?|{as an invitation to the author and as a duty taken over from her}|{as the price of a bag and as a strict rule about the shared garden};{as a threat to the reviewer and as a joke between two old friends};{as a recipe for a picnic and as a map of the park}|İki okuma: davet ve ondan devralınan görev.
 sirala|“Hakem makalenin yayımlanmasını önerdi.”|{The reviewer recommended that the paper be published.}|{is}|İstek kipi: {be}
 
 @ 6|Yazma|Araştırma yazısı atölyesi: özet ve giriş
@@ -177,22 +177,22 @@ anlat: Şimdi sen yaz: 1) Yüz sözcüklük, beş cümlelik özet. 2) Yirmi cüm
 [dene]
 sec|Özetin ikinci cümlesi hangi görevi yapıyor?|{the gap}|{the method};{the finding};{the thanks}|{Little is known}
 sec|Konuşma en çabuk nerede başladı?|{where something was broken}|{where the chairs were soft};{where it was dark};{where music played}|Ortak küçük sorun.
-dinle|{Cut your first sentence, and see whether anyone misses it.}|İlk cümleni kes, bakalım arayan olacak mı?|İlk cümleyi iki kez yaz.;Cümleni kimse kesemez.;İlk cümleyi özledim.|Atölye öğüdü.
+dinle|{Cut your first sentence, and see whether anyone misses it.}|İlk cümleni kes, bakalım arayan olacak mı?|İlk cümleni iki kez yaz, okuyan iyice anlasın.;Yazdığın cümleyi senden başka kimse kesemez.;Kitabın o güzel ilk cümlesini çok özledim.|Atölye öğüdü.
 [test]
 sec|{The results are discussed in the paper} özet için neden kötüdür? (çıkarım)|{it promises news and gives none}|{it is grammatically wrong};{it is too exciting};{it contains a number}|Haber vaat eder, vermez.
 sec|Hangisi huninin en dar yeridir?|{the research question}|{the history of the world};{the title page};{the list of thanks}|Soru.
 sirala|“Kırk bekleme odasını iki kış gözlemledik.”|{We observed forty waiting rooms over two winters.}|{observing}|Yöntem cümlesi.
-sec|Kendi yazına hakem olmak ne kazandırır? (çıkarım)|{you meet the reader's doubts before the reader does}|{you save paper};{you need no evidence};{you may skip the method}|Okurun kuşkularıyla ondan önce tanışırsın.
+sec|Kendi yazına hakem olmak ne kazandırır? (çıkarım)|{you meet the reader's doubts before the reader does}|{you save some paper and a lot of printing time};{you no longer need any evidence for your claims};{you may skip the whole chapter on method}|Okurun kuşkularıyla ondan önce tanışırsın.
 esle|Eşleştir.|{concise}=özlü;{funnel}=huni;{observe}=gözlemlemek;{shared}=ortak||Atölye.
 
 @@ünite testi
 sec|{gap, aim, method, finding} sırası nedir?|boşluk, amaç, yöntem, bulgu|amaç, özet, ek, kaynak;soru, yanıt, not, atıf;giriş, övgü, sonuç, ad|Araştırma iskeleti.
 sec|{A little is known} makaleye neden zarar verir?|{it closes the gap you need}|{it is a spelling error};{it is impolite};{it is in the past tense}|{a} farkı.
-dinle|{Correlation is not causation.}|Birlikte değişme, nedensellik değildir.|Nedenini bilmiyoruz.;İkisi aynı şeydir.;İlişki kurmak kolaydır.|Temel ilke.
+dinle|{Correlation is not causation.}|Birlikte değişme, nedensellik değildir.|Bunun nedenini hiçbirimiz bilmiyoruz.;Bu iki sözcük aynı anlama gelir.;İnsanlarla ilişki kurmak kolaydır.|Temel ilke.
 sirala|“Hakeme teşekkür eder, saygıyla katılmayız.”|{We thank the reviewer and respectfully disagree.}|{thanks}|Çoğul özne.
-sec|Hangi sav taşınabilir boydadır?|{They talked in the three rooms we saw.}|{People always talk.};{Clocks destroy friendship.};{Nobody ever waits.}|Gözlemin sınırı.
+sec|Hangi sav taşınabilir boydadır?|{They talked in the three rooms we saw.}|{People always talk to each other.};{All clocks destroy friendship.};{Nobody ever waits in silence.}|Gözlemin sınırı.
 sec|{evidence} için hangisi yanlıştır?|{an evidence}|{some evidence};{strong evidence};{a piece of evidence}|Sayılamaz.
 sec|Öyküde yazarın eklediği cümle nerede yer aldı?|{in the discussion}|{in the title};{in the abstract};{on the bench}|Tartışma bölümü.
-dinle|{We could find no woman in the literature.}|Alanyazında hiçbir kadına rastlayamadık.|Edebiyatta çok kadın var.;Kadın kitabı bulamadı.;Kitaplıkta kimse yoktu.|Resmî dil.
+dinle|{We could find no woman in the literature.}|Alanyazında hiçbir kadına rastlayamadık.|Edebiyat dünyasında birçok kadın yazar var.;Kadın, aradığı kitabı orada bulamadı.;O gün kitaplıkta hiç kimse yoktu.|Resmî dil.
 esle|Eşleştir.|{limitation}=sınırlılık;{bench}=bank;{manuscript}=makale metni;{outlier}=aykırı değer||Ünitenin sözcükleri.
 yaz|“Yöntem” sözcüğünü İngilizce yaz.|{method}||{m e t h o d}

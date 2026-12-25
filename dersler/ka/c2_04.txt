@@ -16,10 +16,10 @@ soz: ნაბიჯი = adım
 [dene]
 sec|{მაღალი შაირი} hangi öbeklerden oluşur?|4+4+4+4|5+3+5+3;5+4+5;8+6|Eşit adımlar.
 sec|5+4+5 ölçüsü kimin adını taşır?|{ბესიკი}|{რუსთაველი};{ვაჟა};{ილია}|{ბესიკური}
-dinle|{თოვლი მოვიდა, ქალაქს სძინავს, ღამე ანთია.}|Kar geldi, kent uyuyor, gece yanıyor.|Kar durdu, kent uyandı.;Gece kar yanar mı?;Kente gece gelindi.|On dört hece.
+dinle|{თოვლი მოვიდა, ქალაქს სძინავს, ღამე ანთია.}|Kar geldi, kent uyuyor, gece yanıyor.|Kar durdu, kent uyandı, gece bitti.;Gece karda bir ateş mi yanıyor?;Kente gece vakti karla geldik.|On dört hece.
 [test]
 sec|{„ქარი მღერის“} kaç hecedir?|{ოთხი}|{სამი};{ხუთი};{ექვსი}|{ქა-რი-მღე-რის}
-sec|Beş–üç dizisi neden “salınır”? (çıkarım)|{გრძელი და მოკლე ნაბიჯი ენაცვლება ერთმანეთს}|{ყველა ნაბიჯი თანაბარია};{რითმა არ აქვს};{სიტყვები უცხოა}|Uzun ve kısa adım nöbetleşir.
+sec|Beş–üç dizisi neden “salınır”? (çıkarım)|{გრძელი და მოკლე ნაბიჯი ენაცვლება ერთმანეთს}|{ყველა ნაბიჯი ერთმანეთის ტოლია};{ამ სტრიქონს რითმა სულ არ აქვს};{სტრიქონში ყველა სიტყვა უცხოა}|Uzun ve kısa adım nöbetleşir.
 sirala|“Her ölçünün kendi nabzı vardır.”|{ყველა საზომს თავისი მაჯისცემა აქვს.}|{საზომი}|Sahip olan {-ს}
 sec|Rustaveli hızlı sahnede hangisini yeğleyebilir?|{მაღალ შაირს}|{თავისუფალ ლექსს};{პროზას};{ბესიკურს}|Koşan ölçü.
 esle|Eşleştir.|{ცეზურა}=durak;{ნაბიჯი}=adım;{საზომი}=ölçü;{მაჯისცემა}=nabız||Ölçü bilgisi.
@@ -38,12 +38,12 @@ orn: თავისუფალი ლექსი თავისუფალ�
 [dene]
 sec|{შ, ჩ, ს} sesleri hangi duyguya yakındır?|{ჩურჩულს}|{ყვირილს};{ჭექას};{სიცილს}|Fısıltı.
 sec|“Serbest koşuk” hangisidir?|{ვერლიბრი}|{შაირი};{ცეზურა};{ოდა}|Her dizede yeni yasa.
-dinle|{ის ყოველ ჯერზე ახალ კანონს წერს.}|Her seferinde yeni bir yasa yazar.|Yasalar her zaman aynıdır.;Yeni yasayı kimse okumadı.;Her sefer yasa çiğner.|Serbest şiir.
+dinle|{ის ყოველ ჯერზე ახალ კანონს წერს.}|Her seferinde yeni bir yasa yazar.|Yasalar her zaman aynı kalır.;Yeni yasayı kimse okumadı.;Her seferinde yasayı çiğner.|Serbest şiir.
 [test]
-sec|Şair beklenen ölçüyü kırdığı yere ne koyar?|{ყველაზე მნიშვნელოვან სიტყვას}|{თავის სახელს};{შემთხვევით სიტყვას};{სქოლიოს}|En önemli sözcüğü.
-sec|Ölçüyü atan şair neden daha az değil daha çok çalışır? (çıkarım)|{დაკარგულ წესრიგს სხვა საშუალებით ქმნის}|{ლექსი უფრო გრძელია};{რითმას ვერ პოულობს};{მკითხველი არ ჰყავს}|Yiten düzeni başka araçla kurar.
+sec|Şair beklenen ölçüyü kırdığı yere ne koyar?|{ყველაზე მნიშვნელოვან სიტყვას}|{თავის სახელს და გვარს};{სრულიად შემთხვევით სიტყვას};{ვრცელ განმარტებას}|En önemli sözcüğü.
+sec|Ölçüyü atan şair neden daha az değil daha çok çalışır? (çıkarım)|{დაკარგულ წესრიგს სხვა საშუალებით ქმნის}|{თავისუფალი ლექსი ყოველთვის უფრო გრძელია};{შესაფერის რითმას ვერსად პოულობს};{ასეთ ლექსს მკითხველი არასოდეს ჰყავს}|Yiten düzeni başka araçla kurar.
 sirala|“Işık camın içine sessizce iniyor.”|{შუქი შუშაში ჩუმად ჩადის.}|{შუქმა}|1. dizi: yapan yalın.
-sec|“Ses taklit etmez, çağrıştırır” uyarısı neyi önler?|{ყოველ ბგერას მუდმივი აზრის მიწერას}|{ლექსის წაკითხვას};{რითმის ძებნას};{სიჩუმეს}|Her sese değişmez anlam yüklemeyi.
+sec|“Ses taklit etmez, çağrıştırır” uyarısı neyi önler?|{ყოველ ბგერას მუდმივი აზრის მიწერას}|{ლექსის ხმამაღლა წაკითხვას};{სტრიქონში რითმის ძებნას};{სტრიქონებს შორის სიჩუმეს}|Her sese değişmez anlam yüklemeyi.
 esle|Eşleştir.|{ალიტერაცია}=ses yinelemesi;{შუშა}=cam;{გრგვინვა}=gök gürlemesi;{ვერლიბრი}=serbest koşuk||Ses kutusu.
 
 @ 3|Sözcük|Ses, renk, gece
@@ -69,10 +69,10 @@ sec|Gece mavisi hangisidir?|{ლურჯი}|{ცისფერი};{იას
 sec|{სევდა} Gürcücede ne demektir?|hüzün|sevgi;öfke;uyku|Türkçedeki akrabasından ayrıldı.
 dinle|{სევდა ჩუმად ჟღერს.}|Hüzün sessizce tınlar.|Hüzün geçti.;Sevda şarkı ister.;Sessizlik üzücüdür.|{ჟღერს}
 [test]
-sec|{ბინდი} ile {განთიადი} ortak yanı nedir?|{ღამისა და დღის საზღვარზე დგანან}|{ორივე შუადღეა};{ორივე ფერია};{ორივე ქარია}|Eşikteki saatler.
-sec|{სევდა} ile “sevda” neden “aynı bavul, iki ev”dir? (çıkarım)|{ერთი სიტყვა ორ ენაში სხვადასხვა აზრით დასახლდა}|{ორივე ქართულია};{ორივე ახალია};{არც ერთი არ იხმარება}|Bir sözcük, iki dile ayrı anlamla yerleşti.
+sec|{ბინდი} ile {განთიადი} ortak yanı nedir?|{ღამისა და დღის საზღვარზე დგანან}|{ორივე შუადღეს ნიშნავს};{ორივე მუქი ფერის სახელია};{ორივე ძლიერი ქარის სახელია}|Eşikteki saatler.
+sec|{სევდა} ile “sevda” neden “aynı bavul, iki ev”dir? (çıkarım)|{ერთი სიტყვა ორ ენაში სხვადასხვა აზრით დასახლდა}|{ორივე სიტყვა მხოლოდ და მხოლოდ ქართულია};{ორივე სიტყვა სულ ახლახან შეიქმნა};{არც ერთი სიტყვა დღეს აღარ იხმარება}|Bir sözcük, iki dile ayrı anlamla yerleşti.
 sirala|“Şafakta leylak rengi bir ışık yandı.”|{განთიადზე იასამნისფერი შუქი აინთო.}|{შუქმა}|Geçişsiz: yalın.
-sec|Simgeci şiir eşik saatlerini neden sever? (çıkarım)|{საგნები მაშინ ზუსტ სახეს კარგავენ}|{მაშინ ყველას სძინავს};{მაშინ თოვს};{მაშინ წიგნი იაფია}|Nesneler kesin biçimini yitirir.
+sec|Simgeci şiir eşik saatlerini neden sever? (çıkarım)|{საგნები მაშინ ზუსტ სახეს კარგავენ}|{ამ დროს ყველა ადამიანს სძინავს};{ამ დროს ქალაქში ყოველთვის თოვს};{ამ დროს წიგნები უფრო იაფია}|Nesneler kesin biçimini yitirir.
 esle|Eşleştir.|{ბინდი}=alacakaranlık;{განთიადი}=şafak;{მკრთალი}=solgun;{მღელვარება}=coşku||Gecenin sözcükleri.
 
 @ 4|Konuşma|Şiir çözümleme semineri
@@ -102,10 +102,10 @@ sec|İkinci sürümün ölçüsü nedir?|5+5+5|5+4+5;4+4+4;5+3+5|{„ხუთ�
 sec|Salome değişikliği nasıl duydu?|{სუნთქვით}|{რუკით};{ლექსიკონით};{ფერით}|Soluğu yetmedi.
 dinle|{თოვლმა უნდა იკოჭლოს.}|Kar topallamalı.|Kar yağmamalı.;Karda düşmemeliyiz.;Kar hızlı yağmalı.|Giorgi.
 [test]
-sec|Dizeyi bozmak neden iyi bir çözümleme yoludur? (çıkarım)|{ცვლილება აჩვენებს, რას აკეთებდა თითოეული სიტყვა}|{ლექსი უკეთესი ხდება};{ავტორს სცემს პასუხს};{დრო სწრაფად გადის}|Her sözcüğün işini gösterir.
+sec|Dizeyi bozmak neden iyi bir çözümleme yoludur? (çıkarım)|{ცვლილება აჩვენებს, რას აკეთებდა თითოეული სიტყვა}|{შეცვლილი ლექსი ყოველთვის უკეთესი ხდება};{ასე ავტორს მის წერილზე პასუხს ვცემთ};{გაკვეთილზე დრო უფრო სწრაფად გადის}|Her sözcüğün işini gösterir.
 sec|“Anlam artık aynı değil” sonucu ne üzerinedir?|{საზომი აზრის ნაწილია}|{საზომი ზედმეტია};{აზრი არ არსებობს};{სიტყვა ცუდია}|Ölçü anlamın parçasıdır.
 sirala|“Öğrenci eski dizeyi yavaşça okudu.”|{სტუდენტმა ძველი სტრიქონი ნელა წაიკითხა.}|{სტრიქონს}|2. dizi: nesne yalın.
-sec|Sayı ile soluk nasıl çalışıyor?|{ორივე ერთსა და იმავე ადგილს პოულობს}|{ერთი მეორეს გამორიცხავს};{ორივე ცდება};{მხოლოდ რიცხვია სწორი}|İkisi aynı yeri bulur.
+sec|Sayı ile soluk nasıl çalışıyor?|{ორივე ერთსა და იმავე ადგილს პოულობს}|{ერთი მეორეს ყოველთვის გამორიცხავს};{ორივე ერთნაირად ცდება აქ};{მათგან მხოლოდ რიცხვია სწორი}|İkisi aynı yeri bulur.
 esle|Eşleştir.|{სუნთქვა}=soluk;{კოჭლობს}=topallıyor;{ვარიანტი}=sürüm;{სტრიქონი}=dize||Seminer.
 
 @ 5|Okuma|{საათოსტატი და პოეტი}
@@ -145,9 +145,9 @@ sec|Saat hangi sırayla tıklıyor?|{ხუთი, ოთხი, ხუთი}|{
 sec|İoseb neyi düzeltmiyor?|{კოჭლობას}|{კარს};{კიბეს};{ლექსს}|Çünkü ses odur.
 dinle|{ხმამაღლა წამიკითხეთ.}|Bana yüksek sesle okuyun.|Yüksek sesle konuşmayın.;Bana sessizce yazın.;Sesimi duyuyor musunuz?|Rica.
 [test]
-sec|İoseb şiirin neden merdivende okunmasını istiyor? (çıkarım)|{ელისოს ნაბიჯების კვლავ გაგონება უნდა}|{ოთახში ბნელა};{პოეტს სკამი არ აქვს};{კიბე ახალია}|Elisoʼnun adımlarını yeniden duymak.
+sec|İoseb şiirin neden merdivende okunmasını istiyor? (çıkarım)|{ელისოს ნაბიჯების კვლავ გაგონება უნდა}|{ოთახში ბნელა და ვერაფერს ხედავს};{პოეტს ოთახში სკამი არ აქვს};{სახლში კიბე სულ ახლახან გააკეთეს}|Elisoʼnun adımlarını yeniden duymak.
 sec|Bekleyişin sürdüğünü hangi kanıt gösterir?|{ზედა სართულზე კარი ღია იყო}|{კბილანა გაცვეთილი იყო};{სამი დღე მჭირდება};{საათი გაუწოდა}|Kanıt hangisi?
-sec|Şairin korkusu neydi? (çıkarım)|{ლექსი მისი საკუთარი არ იქნებოდა}|{საათი გატყდებოდა};{იოსები გაბრაზდებოდა};{თოვლი მოვიდოდა}|Şiir kendisinin olmazdı.
+sec|Şairin korkusu neydi? (çıkarım)|{ლექსი მისი საკუთარი არ იქნებოდა}|{კედელზე ძველი საათი გატყდებოდა};{იოსები მასზე ძალიან გაბრაზდებოდა};{ღამით დიდი თოვლი მოვიდოდა}|Şiir kendisinin olmazdı.
 sec|Öyküyü “ölçü dersi” ve “özlem öyküsü” diye okumak neden çelişmez?|{ორივეს ერთი რიტმი ატარებს}|{ორივე მოკლეა};{ერთი მათგანი მცდარია};{პოეტი ორია}|İki okuma: aynı ritim.
 sirala|“Usta kulağını saate dayadı.”|{ოსტატმა ყური საათს მიადო.}|{ყურს}|2. dizi; {-ს}: saate
 
@@ -173,12 +173,12 @@ anlat: Şimdi sen yaz: Sekiz dizelik ölçülü bir şiir (4+4+4+4 ya da 5+4+5; 
 [dene]
 sec|İkinci kitap ne zaman çıktı?|1919|1914;1893;1939|“Sanatlı Çiçekler”.
 sec|Galaktion eski ölçülere ne yaptı?|{შიგნიდან განაახლა}|{აკრძალა};{დაივიწყა};{უცხოთი შეცვალა}|İçeriden yeniledi.
-dinle|{ერთი სიტყვა მელოდიასავით ბრუნდება.}|Tek bir sözcük bir ezgi gibi geri döner.|Ezgi hiç bitmez.;Sözcük bir kez geçer.;Ezgiyi unuttum.|Yineleme.
+dinle|{ერთი სიტყვა მელოდიასავით ბრუნდება.}|Tek bir sözcük bir ezgi gibi geri döner.|Bu ezgi hiçbir zaman bitmiyor.;O sözcük yalnız bir kez geçiyor.;Ezgiyi unuttum, sözcük kaldı.|Yineleme.
 [test]
-sec|“Her halka öncekini içine alır” ne demektir? (çıkarım)|{სიახლე ტრადიციის ცოდნას ეყრდნობა}|{ძველი უნდა წავშალოთ};{ყველა პოეტი ერთნაირია};{ახალი საზომი არ არსებობს}|Yenilik, geleneği bilmeye dayanır.
-sec|Ders neden Galaktionʼdan alıntı yapmıyor?|{ტექსტი წყაროსთან შემოწმებული არ არის}|{ლექსი ცუდია};{პოეტი უცნობია};{ლექსი ძალიან მოკლეა}|Metin kaynağıyla denetlenmedi.
+sec|“Her halka öncekini içine alır” ne demektir? (çıkarım)|{სიახლე ტრადიციის ცოდნას ეყრდნობა}|{ყველა ძველი ლექსი უნდა წავშალოთ};{ყველა დიდი პოეტი ერთნაირად წერს};{ახალი საზომი საერთოდ არ არსებობს}|Yenilik, geleneği bilmeye dayanır.
+sec|Ders neden Galaktionʼdan alıntı yapmıyor?|{ტექსტი წყაროსთან შემოწმებული არ არის}|{მისი ეს ლექსი ძალიან ცუდია};{პოეტი მკითხველისთვის უცნობია};{ეს ლექსი ციტატისთვის მოკლეა}|Metin kaynağıyla denetlenmedi.
 sirala|“Şair eski ölçüyü yeniledi.”|{პოეტმა ძველი საზომი განაახლა.}|{საზომს}|2. dizi: nesne yalın.
-sec|“Hece mi, vurgu mu?” tartışması neyi gösterir? (çıkarım)|{ხელოვნება თეორიაზე ადრე არსებობს}|{ლექსი აღარ იწერება};{მეცნიერება უსარგებლოა};{ყველა მარცვალი ერთნაირია}|Sanat kuramdan önce gelir.
+sec|“Hece mi, vurgu mu?” tartışması neyi gösterir? (çıkarım)|{ხელოვნება თეორიაზე ადრე არსებობს}|{ლექსს დღეს უკვე აღარავინ წერს};{ლექსის მეცნიერება სრულიად უსარგებლოა};{ყველა მარცვალი ერთნაირად ისმის}|Sanat kuramdan önce gelir.
 esle|Eşleştir.|{კრებული}=şiir kitabı;{მელოდია}=ezgi;{განახლება}=yenilenme;{რეფორმა}=yenileştirme||Galaktion.
 
 @@ünite testi
@@ -187,8 +187,8 @@ sec|{ცეზურა} nedir?|{პაუზა სტრიქონში}|{�
 dinle|{ქარი დაბრუნდა მთებიდან.}|Rüzgâr dağlardan döndü.|Rüzgâr dağa çıktı.;Dağda rüzgâr yok.;Rüzgâr dağları yıktı.|5+3
 sirala|“Gece kar sessizce geldi.”|{ღამით თოვლი ჩუმად მოვიდა.}|{თოვლმა}|Geçişsiz: yalın.
 sec|{„ქალაქს სძინავს“} kaç hecedir?|{ოთხი}|{ორი};{სამი};{ხუთი}|{ქა-ლაქს-სძი-ნავს}
-sec|Öyküdeki 5–4–5 en son neyin sesidir?|{ლექსისა და ნაბიჯების}|{წვიმის};{მატარებლის};{ზარის}|Şiir ve adımlar.
+sec|Öyküdeki 5–4–5 en son neyin sesidir?|{ლექსისა და ნაბიჯების}|{წვიმის და ქარის};{ღამის მატარებლის};{სკოლის ზარის}|Şiir ve adımlar.
 sec|Alacakaranlık hangisidir?|{ბინდი}|{შუქი};{ბგერა};{სევდა}|Eşik saati.
-dinle|{საზომი აზრის ნაწილია.}|Ölçü anlamın parçasıdır.|Ölçü anlamı bozar.;Anlam ölçülemez.;Ölçü yarım kaldı.|Seminerin sonucu.
+dinle|{საზომი აზრის ნაწილია.}|Ölçü anlamın parçasıdır.|Ölçü, anlamı her zaman bozar.;Anlam hiçbir zaman ölçülemez.;Aldığım ölçü yarım kaldı.|Seminerin sonucu.
 esle|Eşleştir.|{საფეხური}=basamak;{თხოვნა}=rica;{სართული}=kat;{კბილანა}=dişli||Ünitenin sözcükleri.
 yaz|“Işık” sözcüğünü Gürcüce yaz.|{შუქი}||{შ უ ქ ი}

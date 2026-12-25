@@ -20,9 +20,9 @@ sec|“Yüklem” hangisidir?|{შემასმენელი}|{ქვემ�
 dinle|{ბიჭს ქილა გაუტეხია.}|Oğlan kavanozu kırmış.|Oğlan kavanozu kırıyor.;Kavanoz oğlanın elinde.;Oğlana kavanoz verdiler.|3. dizi.
 [test]
 sec|Hangi cümlede nesne {-ს} alır?|{ბიჭი ქილას ტეხს.}|{ბიჭმა ქილა გატეხა.};{ბიჭს ქილა გაუტეხია.};{ქილა გატყდა.}|1. dizi.
-sec|Gürcücede özneyi yalnız eke bakarak bulmak neden yanıltır? (çıkarım)|{ერთი და იგივე მოქმედი სამ ბრუნვაში დგება}|{ქვემდებარე ყოველთვის იკარგება};{ბრუნვა არ არსებობს};{ზმნა არ იცვლება}|Aynı yapan üç durumda durur.
+sec|Gürcücede özneyi yalnız eke bakarak bulmak neden yanıltır? (çıkarım)|{ერთი და იგივე მოქმედი სამ ბრუნვაში დგება}|{წინადადებაში ქვემდებარე ყოველთვის იკარგება};{ქართულში ბრუნვა საერთოდ არ არსებობს};{ზმნა არც ერთ დროში არ იცვლება}|Aynı yapan üç durumda durur.
 sirala|“Kız mektubu çoktan yazmış.”|{გოგოს წერილი უკვე დაუწერია.}|{გოგომ}|3. dizi: yapan {-ს}
-sec|{გაუტეხია} fiilinde yapanı gösteren işaret neden şaşırtıcıdır?|{ის ჩვეულებრივ დამატებას აღნიშნავს}|{ის მრავლობითია};{ის კითხვას სვამს};{ის უცხო ენიდან მოდის}|Alışılmışta nesneyi gösterir.
+sec|{გაუტეხია} fiilinde yapanı gösteren işaret neden şaşırtıcıdır?|{ის ჩვეულებრივ დამატებას აღნიშნავს}|{ის მხოლოდ მრავლობითს აღნიშნავს};{ის მსმენელს კითხვას უსვამს};{ის უცხო ენიდან არის ნასესხები}|Alışılmışta nesneyi gösterir.
 esle|Eşleştir.|{ქვემდებარე}=özne;{დამატება}=nesne;{შემასმენელი}=yüklem;{ბრუნვა}=ad durumu||Cümlenin üyeleri.
 
 @ 2|Dil Bilgisi|Sorumluluğun dilbilgisi: kırdım, kırıldı, elimde kaldı
@@ -46,10 +46,10 @@ sec|Kimsenin adını vermeyen hangisidir?|{გატყდა}|{გავტე�
 sec|“İstemedim ama benim” anlamını hangisi taşır?|{გამიტყდა}|{გატეხე};{გავტეხე};{გატეხილია}|{მი-}
 dinle|{ქილა ბიჭმა გატეხა.}|Kavanozu oğlan kırdı.|Oğlan kavanozu aldı.;Kavanoz oğlanı korkuttu.;Kavanoz kırılmadı.|Odak: oğlan.
 [test]
-sec|Resmî açıklamada {„შეცდომა მოხდა“} (hata oldu) neyi gizler?|{ვინ დაუშვა შეცდომა}|{როდის მოხდა};{რამდენია};{სად წერია}|Kim yaptı?
+sec|Resmî açıklamada {„შეცდომა მოხდა“} (hata oldu) neyi gizler?|{ვინ დაუშვა შეცდომა}|{როდის მოხდა ეს შეცდომა};{რამდენი შეცდომაა სულ};{სად წერია ეს ამბავი}|Kim yaptı?
 sec|Odak Gürcücede genellikle nerededir?|{უშუალოდ ზმნის წინ}|{ზმნის შემდეგ ბოლოში};{სათაურში};{ფრჩხილებში}|Türkçedeki gibi: fiilin hemen önünde.
 sirala|“Anahtarı istemeden kaybettim.”|{გასაღები უნებლიეთ დამეკარგა.}|{დავკარგე}|{დამ-ე-კარგა}: başıma geldi
-sec|Dört cümle de doğruyken aralarında seçim yapmak neden ahlaki bir iştir? (çıkarım)|{ფორმა პასუხისმგებლობას ანაწილებს}|{ერთი მათგანი უფრო გრძელია};{მხოლოდ ერთია ლამაზი};{გრამატიკა კრძალავს}|Biçim, sorumluluğu paylaştırır.
+sec|Dört cümle de doğruyken aralarında seçim yapmak neden ahlaki bir iştir? (çıkarım)|{ფორმა პასუხისმგებლობას ანაწილებს}|{ერთი მათგანი სხვებზე გრძელია};{მხოლოდ ერთი მათგანია ლამაზი};{დანარჩენებს გრამატიკა კრძალავს}|Biçim, sorumluluğu paylaştırır.
 esle|Eşleştir.|{გავტეხე}=kırdım;{გატყდა}=kırıldı;{გამიტყდა}=elimde kırıldı;{ფოკუსი}=odak||Dört sorumluluk.
 
 @ 3|Sözcük|Söz diziminin sözcükleri
@@ -72,7 +72,7 @@ orn: ქართულში ზმნა და სახელი ერთ�
 [dene]
 sec|Eylemi nesneye geçen fiil nasıldır?|{გარდამავალი}|{გარდაუვალი};{ერგატიული};{სახელობითი}|Geçişli.
 sec|{მართვის მოწმობა} nedir?|sürücü belgesi|dilbilgisi kitabı;nüfus kâğıdı;yönetici koltuğu|Yaşamdaki {მართვა}.
-dinle|{ზმნა და სახელი ერთმანეთს ირჩევენ.}|Fiil ile ad birbirini seçer.|Fiil adı siler.;Ad fiilden önce gelir.;Adını seçtin mi?|Karşılıklı bağ.
+dinle|{ზმნა და სახელი ერთმანეთს ირჩევენ.}|Fiil ile ad birbirini seçer.|Fiil, adı cümleden siler.;Ad hep fiilden önce gelir.;Sen adını kendin mi seçtin?|Karşılıklı bağ.
 [test]
 sec|{„ქილა გატყდა“} cümlesinin fiili hangisidir?|{გარდაუვალი}|{გარდამავალი};{ერგატიული};{უარყოფითი}|Nesne yok.
 sec|{თანხმობა} nerede görülür?|{ზმნის პირსა და სახელს შორის}|{ორ წიგნს შორის};{სათაურსა და ფასს შორის};{მხოლოდ კითხვაში}|Fiilin kişisi ile ad arasında.
@@ -105,12 +105,12 @@ anlat: Şimdi sen konuş: Aynı davayı Türkçe bir cümleyle kur: “Bana bu i
 [dene]
 sec|Ana hangi ölçüte dayanıyor?|{ბრუნვას}|{აზრს};{სიტყვათა რიგს};{ხმას}|Yalın durum.
 sec|Levanʼın deneyinde kaçan kimdir?|{ბიჭი}|{ქილა};{მოსამართლე};{ანა}|Gizli yapan.
-dinle|{აზრს ვუყურებ და არა დაბოლოებას.}|Ben anlama bakıyorum, eke değil.|Eke bakmadan anlamam.;Anlamı sonunda bulurum.;Bakışın anlamı yok.|Savunma.
+dinle|{აზრს ვუყურებ და არა დაბოლოებას.}|Ben anlama bakıyorum, eke değil.|Eke bakmadan hiçbir şey anlamam.;Anlamı cümlenin sonunda buluyorum.;Bu bakışının hiçbir anlamı yok.|Savunma.
 [test]
-sec|Bağlama deneyi neden sezgiden güçlüdür? (çıkarım)|{შედეგი ყველა მოსაუბრეს შეუძლია შეამოწმოს}|{ის უფრო მოკლეა};{მოსამართლეს უყვარს};{ქილა ვერ ლაპარაკობს}|Herkes denetleyebilir.
-sec|Yargıcın kararı ne der?|{მხარეები სხვადასხვა კითხვას პასუხობენ}|{ანა ცდება};{ლევანი ცდება};{კითხვა უაზროა}|İki ayrı soru.
+sec|Bağlama deneyi neden sezgiden güçlüdür? (çıkarım)|{შედეგი ყველა მოსაუბრეს შეუძლია შეამოწმოს}|{ის ინტუიციაზე გაცილებით უფრო მოკლეა};{ეს ცდა დებატის მოსამართლეს უყვარს};{ქილა თავის აზრს თვითონ ვერ იტყვის}|Herkes denetleyebilir.
+sec|Yargıcın kararı ne der?|{მხარეები სხვადასხვა კითხვას პასუხობენ}|{ანა ყველა კითხვაში ცდება};{ლევანი თავიდანვე ცდებოდა};{დასმული კითხვა უაზროა}|İki ayrı soru.
 sirala|“Yargıç iki tarafı da dinledi.”|{მოსამართლემ ორივე მხარეს მოუსმინა.}|{მხარე}|{მოუსმინა}: dinlenen {-ს}
-sec|Anaʼnın {„ეს კარგი საბუთია“} demesi neyi gösterir?|{მეტოქის არგუმენტის აღიარებას}|{დამარცხების შიშს};{ხუმრობას};{დაღლილობას}|Karşı kanıtı kabul.
+sec|Anaʼnın {„ეს კარგი საბუთია“} demesi neyi gösterir?|{მეტოქის არგუმენტის აღიარებას}|{დამარცხების დიდ შიშს};{მეტოქის დაცინვას};{საღამოს დაღლილობას}|Karşı kanıtı kabul.
 esle|Eşleştir.|{მოსამართლე}=yargıç;{საბუთი}=kanıt;{დაბოლოება}=ek;{დამცველი}=savunan||Mahkeme.
 
 @ 5|Okuma|{ვინ გატეხა?}
@@ -150,10 +150,10 @@ sec|Giaʼnın ilk cümlesinde özne neydi?|{ქილა}|{გია};{კატ
 sec|Levan hangi sözcükle görmediğini ele veriyor?|{თურმე}|{სინამდვილეში};{ოდნავ};{თითო}|Meğer.
 dinle|{არ მინდოდა, მაგრამ ჩემია.}|İstemedim, ama benim.|İstedim ama vermediler.;Benim değil, istemem.;İsteseydim benim olurdu.|{გამიტყდა}
 [test]
-sec|Nutsaʼnın sözünden sonra ağabeyleri neden konuşuyor? (çıkarım)|{პატარას სიმართლემ დააფიქრა ისინი}|{ბებიამ დაემუქრა};{კატა დაბრუნდა};{ბურთი იპოვეს}|Küçüğün doğruluğu onları düşündürdü.
+sec|Nutsaʼnın sözünden sonra ağabeyleri neden konuşuyor? (çıkarım)|{პატარას სიმართლემ დააფიქრა ისინი}|{ბებია მათ მკაცრად დაემუქრა};{დაკარგული კატა დაბრუნდა};{ეზოში ძველი ბურთი იპოვეს}|Küçüğün doğruluğu onları düşündürdü.
 sec|Ninenin de sorumluluğu paylaştığını hangi kanıt gösterir?|{ოთხივემ შეაწება}|{რვეულში ჩაწერა};{კატა აღარ გვყავს};{კალამი დადო}|Kanıt hangisi? Üç değil, dört.
-sec|Kavanozun artık kalem tutması ne düşündürür? (çıkarım)|{გატეხილმა ნივთმა ახალი აზრი მიიღო}|{ბებიას წყალი არ უყვარს};{ქილა ახალია};{კალმები ძვირია}|Kırılan şey yeni anlam kazandı.
-sec|“Dilbilgisi dersi” ve “ahlak dersi” okumaları nerede birleşir?|{ზმნის ფორმის არჩევაში}|{ქილის ფერში};{კატის სახელში};{თაროს სიმაღლეში}|İki okuma: fiil seçimi.
+sec|Kavanozun artık kalem tutması ne düşündürür? (çıkarım)|{გატეხილმა ნივთმა ახალი აზრი მიიღო}|{ბებიას ცივი წყალი არასოდეს უყვარდა};{ქილა მაღაზიაში ახლახან იყიდეს};{კარგი კალმები ძალიან ძვირია}|Kırılan şey yeni anlam kazandı.
+sec|“Dilbilgisi dersi” ve “ahlak dersi” okumaları nerede birleşir?|{ზმნის ფორმის არჩევაში}|{ქილის ლურჯ ფერში};{კატის უცნაურ სახელში};{თაროს სიმაღლეში}|İki okuma: fiil seçimi.
 sirala|“Top ortancanın elinden uçtu.”|{ბურთი შუათანას ხელიდან გაუფრინდა.}|{ბურთმა}|{გაუ-}: onun elinden, istemeden
 
 @ 6|Edebiyat|{ჩიქობავა} ile {შანიძე}: Verimli bir tartışma
@@ -176,12 +176,12 @@ anlat: Bugünkü durum: Gürcücenin {-მა} durumunun “ergatif” mi, “et
 orn: ბიჭმა იცინა, მაგრამ ბიჭი წავიდა. = Oğlan güldü, ama oğlan gitti. (iki nesnesiz fiil, iki ayrı durum)
 anlat: Şimdi sen yaz: Yirmi cümlelik çözümleme raporu: {„მე წიგნი მომწონს“} (Kitabı beğeniyorum) cümlesinin öznesini iki yöntemle ara. Kanıtını, karşı kanıtını, bağlama deneyini ve ölçülü sonucunu yaz.
 [dene]
-sec|Çikobavaʼnın ana sorusu neydi?|{საიდან მოდის კონსტრუქცია?}|{ვინ დაწერა წიგნი?};{რა ღირს ლექსიკონი?};{როგორ ისმის ლექსი?}|Köken.
-sec|Şanidze en çok neyle tanınır?|{ზმნის აღწერით}|{რუკებით};{ლექსებით};{ფილმებით}|Fiilin betimlenmesi.
-dinle|{დავა დღემდე გრძელდება.}|Tartışma bugün de sürüyor.|Dava dün bitti.;Tartışma yasaklandı.;Uzun bir gündü.|{დავა}
+sec|Çikobavaʼnın ana sorusu neydi?|{საიდან მოდის კონსტრუქცია?}|{ვინ დაწერა პირველი წიგნი?};{რა ღირს ახალი ლექსიკონი?};{როგორ ისმის კარგი ლექსი?}|Köken.
+sec|Şanidze en çok neyle tanınır?|{ზმნის აღწერით}|{ძველი რუკებით};{სატრფიალო ლექსებით};{მოკლე ფილმებით}|Fiilin betimlenmesi.
+dinle|{დავა დღემდე გრძელდება.}|Tartışma bugün de sürüyor.|Dava dün akşam bitti.;Bu tartışma artık yasak.;Çok uzun bir gündü.|{დავა}
 [test]
-sec|{„ბიჭმა იცინა“} örneği ergatif kuramı neden zorlar?|{ზმნა გარდაუვალია, ბრუნვა კი მოთხრობითი}|{ზმნა გარდამავალია};{ბიჭი მრავლობითია};{წინადადება კითხვაა}|Geçişsiz fiil, {-მა}lı yapan.
-sec|“Bir dil kurama fazla gelebilir” ne demektir? (çıkarım)|{ფაქტებმა თეორია უნდა შეცვალოს}|{ენა ძალიან გრძელია};{თეორია აკრძალულია};{ფაქტები უნდა დავმალოთ}|Olgular kuramı değiştirmeli.
+sec|{„ბიჭმა იცინა“} örneği ergatif kuramı neden zorlar?|{ზმნა გარდაუვალია, ბრუნვა კი მოთხრობითი}|{ზმნა გარდამავალია, ბრუნვა კი სახელობითი};{სიტყვა „ბიჭი“ მრავლობით რიცხვშია};{ეს წინადადება სინამდვილეში კითხვაა}|Geçişsiz fiil, {-მა}lı yapan.
+sec|“Bir dil kurama fazla gelebilir” ne demektir? (çıkarım)|{ფაქტებმა თეორია უნდა შეცვალოს}|{ყველა ენა ძალიან გრძელია};{ახალი თეორია აკრძალულია};{უხერხული ფაქტები უნდა დავმალოთ}|Olgular kuramı değiştirmeli.
 sirala|“Bilgin eski kuruluşları karşılaştırdı.”|{მეცნიერმა ძველი კონსტრუქციები შეადარა.}|{კონსტრუქციებს}|2. dizi: nesne yalın.
 sec|“Kanıt nerede?” sorusu neden cesaret isteyebilir? (çıkarım)|{გავრცელებულ აზრს ძალა უდგას უკან}|{კითხვა გრძელია};{საბუთი არასოდეს არსებობს};{მეცნიერებს არ უყვართ კითხვა}|Yaygın görüşün ardında güç olabilir.
 esle|Eşleştir.|{აღწერა}=betimleme;{წარმოშობა}=köken;{დავა}=tartışma;{სკოლა}=düşünce okulu||İki bilgin.
@@ -191,9 +191,9 @@ sec|{მიცემითი} durum hangi ekle görülür?|{-ს}|{-მა};{-�
 sec|Odak hangi cümlede “kız”dır?|{წერილი გოგომ დაწერა.}|{გოგომ წერილი დაწერა.};{წერილი დაიწერა.};{გოგომ დაწერა წერილი გუშინ.}|Fiilin hemen önü.
 dinle|{დამავიწყდა.}|Unuttum (istemeden).|Unut gitsin.;Bana unutturdular.;Unutmam.|{დამ-ა-}
 sirala|“Nine üç torununu dinledi.”|{ბებიამ სამ შვილიშვილს მოუსმინა.}|{შვილიშვილი}|Dinlenen {-ს}
-sec|Bağlama deneyinde neye bakılır?|{მეორე ზმნის დაფარულ მოქმედს}|{სათაურს};{მარცვლების რაოდენობას};{ავტორის ხმას}|Gizli yapan.
+sec|Bağlama deneyinde neye bakılır?|{მეორე ზმნის დაფარულ მოქმედს}|{წიგნის მოკლე სათაურს};{მარცვლების რაოდენობას};{ავტორის ხმის სიმაღლეს}|Gizli yapan.
 sec|{გარდაუვალი} fiil hangisidir?|{წავიდა}|{დაწერა};{გატეხა};{იპოვა}|Gitti.
-sec|{„თურმე გაუტეხია“} diyen kişi neyi bilmiyor?|{საკუთარი თვალით არ უნახავს}|{სახელი არ იცის};{ქილა არ იცის};{ენა არ იცის}|Kendi gözüyle görmedi.
+sec|{„თურმე გაუტეხია“} diyen kişi neyi bilmiyor?|{საკუთარი თვალით არ უნახავს}|{ბიჭის სახელი არ იცის};{არ იცის, რა არის ქილა};{ქართული ენა არ იცის}|Kendi gözüyle görmedi.
 dinle|{ბურთი ჩემი იყო.}|Top benimdi.|Topu ben attım.;Topum kayboldu.;Top kimindi?|Giaʼnın payı.
 esle|Eşleştir.|{ქილა}=kavanoz;{ნამსხვრევი}=kırık parça;{შუათანა}=ortanca;{ოდნავ}=azıcık||Ünitenin sözcükleri.
 yaz|“Söz dizimi” sözcüğünü Gürcüce yaz.|{სინტაქსი}||{ს ი ნ ტ ა ქ ს ი}

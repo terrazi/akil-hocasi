@@ -17,12 +17,12 @@ anlat: Uyarı: Yabancı biri olarak önce anla, sonra kullan. Kendini alaya alma
 [dene]
 sec|{შე ეშმაკო!} nasıl bir sözdür?|sevgiyle takılma|resmî suçlama;dua;teşekkür|{შე} + seslenme
 sec|“Alay” hangisidir?|{დაცინვა}|{ხუმრობა};{თამაში};{სიცილი}|Duvar ören.
-dinle|{ხუმრობა ხიდია, დაცინვა კი კედელი.}|Şaka köprüdür, alaysa duvar.|Köprüde şaka olmaz.;Duvara güldüler.;Alay da şakadır.|{კი}: ise
+dinle|{ხუმრობა ხიდია, დაცინვა კი კედელი.}|Şaka köprüdür, alaysa duvar.|Köprünün üstünde şaka yapılmaz.;Duvara bakıp uzun uzun güldüler.;Alay etmek de bir şakadır.|{კი}: ise
 [test]
-sec|Hangisi sıcak takılma için gerekli değildir?|{მაღალი თანამდებობა}|{სიახლოვე};{თბილი ხმა};{ორმხრივობა}|Yüksek makam gerekmez.
-sec|{ეშმაკია} ile {შე ეშმაკო} arasındaki fark nedir?|{ერთი აფასებს, მეორე ეფერება}|{ერთი კითხვაა};{მეორე მრავლობითია};{განსხვავება არ არის}|Biri yargılar, öteki okşar.
+sec|Hangisi sıcak takılma için gerekli değildir?|{მაღალი თანამდებობა}|{ნამდვილი სიახლოვე};{ხმის თბილი ტონი};{ორმხრივი თანხმობა}|Yüksek makam gerekmez.
+sec|{ეშმაკია} ile {შე ეშმაკო} arasındaki fark nedir?|{ერთი აფასებს, მეორე ეფერება}|{ერთი კითხვაა, მეორე პასუხი};{ერთი მხოლობითია, მეორე მრავლობითი};{მათ შორის განსხვავება არ არის}|Biri yargılar, öteki okşar.
 sirala|“Nine toruna gülerek takıldı.”|{ბებიამ შვილიშვილს სიცილით გაეხუმრა.}|{შვილიშვილმა}|{გაეხუმრა}: şaka yaptı, takıldı
-sec|Karşılıklılık neden önemlidir? (çıkarım)|{ცალმხრივი ხუმრობა ძალაუფლებად იქცევა}|{ხუმრობა ძვირია};{ორ კაცს მეტი ახსოვს};{წესია და მორჩა}|Tek yönlü şaka güce dönüşür.
+sec|Karşılıklılık neden önemlidir? (çıkarım)|{ცალმხრივი ხუმრობა ძალაუფლებად იქცევა}|{კარგი ხუმრობა ყოველთვის ძვირი ღირს};{ორ კაცს ერთზე მეტი ახსოვს ხოლმე};{ასეთია ძველი წესი და მორჩა}|Tek yönlü şaka güce dönüşür.
 esle|Eşleştir.|{ხუმრობა}=şaka;{დაცინვა}=alay;{ეშმაკი}=şeytan;{სიახლოვე}=yakınlık||Takılmanın dili.
 
 @ 2|Dil Bilgisi|Mizahın kurgusu
@@ -45,8 +45,8 @@ sec|“Üç şeyi severdi …” örneği hangi düzenektir?|beklentiyi kırma|g
 sec|Vuruş sözcüğü nerede durmalı?|{ბოლოში}|{თავში};{შუაში};{სათაურში}|En sonda.
 dinle|{ჭიას ცურვას ვასწავლი.}|Solucana yüzme öğretiyorum.|Balıkla yüzüyorum.;Solucanı yıkıyorum.;Yüzmeyi balıktan öğrendim.|Ters mantık.
 [test]
-sec|Mahkeme diliyle horoz davası neden komiktir?|{დიდი სტილი პატარა საგანს ხვდება}|{მამალი ლაპარაკობს};{მოსამართლე ბავშვია};{კანონი უცხოა}|Üslup–konu uçurumu.
-sec|Şakayı açıklamak neden öldürür? (çıkarım)|{მკითხველს აღმოჩენას ართმევს}|{ძალიან მოკლეა};{ხმა აღარ ისმის};{გრამატიკა ირღვევა}|Okurun elinden keşfi alır.
+sec|Mahkeme diliyle horoz davası neden komiktir?|{დიდი სტილი პატარა საგანს ხვდება}|{სასამართლოში მამალი ლაპარაკობს};{საქმის მოსამართლე პატარა ბავშვია};{ეს კანონი უცხო ქვეყნისაა}|Üslup–konu uçurumu.
+sec|Şakayı açıklamak neden öldürür? (çıkarım)|{მკითხველს აღმოჩენას ართმევს}|{ახსნა ძალიან მოკლე გამოდის};{მთხრობელის ხმა აღარ ისმის};{წინადადების გრამატიკა ირღვევა}|Okurun elinden keşfi alır.
 sirala|“Herkes güldü, yalnız horoz sustu.”|{ყველამ გაიცინა, მხოლოდ მამალი დადუმდა.}|{ყველა}|{გაიცინა}: yapan {-მა}
 sec|Gülmenin ortasındaki kederli cümle ne sağlar? (çıkarım)|{სიცილს სიღრმეს აძლევს}|{ამბავს ამოკლებს};{ხუმრობას კრძალავს};{სახელებს ცვლის}|Gülmeye derinlik verir.
 esle|Eşleştir.|{მოლოდინი}=beklenti;{ლოგიკა}=mantık;{სერიოზული}=ciddi;{ჭია}=solucan||Mizah atölyesi.
@@ -75,7 +75,7 @@ sec|{ღობე} nedir?|çit|ocak;kuyu;değnek|Komşular arasında.
 dinle|{კარგი მეზობელი ღობეზე კარს აკეთებს.}|İyi komşu çite kapı açar.|Komşu çiti yıktı.;Kapıda komşu bekliyor.;Çit iyi yapılmış.|Bu ders için kurulmuş söz.
 [test]
 sec|{კისკისი} hangi kişiye en çok yakışır?|{ბავშვს}|{მოსამართლეს};{მთას};{მამალს}|Çınlayan gülüş.
-sec|Çit neden hem ayırır hem birleştirir? (çıkarım)|{საზღვარი შეხვედრის ადგილიცაა}|{ღობე ძალიან მაღალია};{მეზობელს ღობე არ აქვს};{ღობე ხისაა}|Sınır, buluşma yeridir de.
+sec|Çit neden hem ayırır hem birleştirir? (çıkarım)|{საზღვარი შეხვედრის ადგილიცაა}|{ღობე გადასახედად ძალიან მაღალია};{მეზობელს თავისი ღობე არ აქვს};{ეს ღობე ძველი ხისგან არის გაკეთებული}|Sınır, buluşma yeridir de.
 sirala|“Komşular kavgadan sonra barıştı.”|{მეზობლები ჩხუბის შემდეგ შერიგდნენ.}|{მეზობლებმა}|Geçişsiz: yalın.
 sec|{შერიგება} hangi sözcükten gelir?|{რიგი}|{რუკა};{გრიგალი};{რქა}|Düzen, sıra.
 esle|Eşleştir.|{მამალი}=horoz;{ბუხარი}=ocak;{ონავარი}=yaramaz;{ჯოხი}=değnek||Köy sözlüğü.
@@ -108,10 +108,10 @@ sec|Dato ayakkabıları nerede taşıdı?|{ხელში}|{ჩანთაშ�
 sec|Öğretmen ne yaptı?|{თვითონაც გაიხადა}|{ბავშვი დასაჯა};{ბებიას დაურეკა};{გაიცინა}|O da çıkardı.
 dinle|{რომ არავის გაეცინა.}|Kimse gülmesin diye.|Herkes gülsün diye.;Kimse gülmedi.;Neden güldünüz?|Dönüş noktası.
 [test]
-sec|Datoʼnun yanlışı neden sevimlidir? (çıkarım)|{სიტყვას ზუსტად, მაგრამ უცნაურად შეასრულა}|{ბებიას არ დაუჯერა};{ფეხსაცმელი დაკარგა};{სკოლაში არ წავიდა}|Öğüde tam, ama tuhaf uydu.
+sec|Datoʼnun yanlışı neden sevimlidir? (çıkarım)|{სიტყვას ზუსტად, მაგრამ უცნაურად შეასრულა}|{ბებიას განზრახ არ დაუჯერა და გაიქცა};{თავისი ახალი ფეხსაცმელი სადღაც დაკარგა};{იმ დღეს სკოლაში საერთოდ არ წავიდა}|Öğüde tam, ama tuhaf uydu.
 sec|Nanaʼnın üç noktası ne anlatır?|{სიცილი შეჩერდა}|{მოწყინდა};{წავიდა};{ვერ გაიგონა}|Gülme durdu, duygu geldi.
 sirala|“Öğretmen ayakkabısını sessizce çıkardı.”|{მასწავლებელმა ფეხსაცმელი ჩუმად გაიხადა.}|{მასწავლებელს}|2. dizi.
-sec|Dato neden “Öğretmenim çok iyi biriydi” demiyor? (çıkarım)|{საქციელი თვითონ ლაპარაკობს}|{ეჭვი აქვს};{სახელი დაავიწყდა};{ნანამ აუკრძალა}|Davranış kendisi konuşur.
+sec|Dato neden “Öğretmenim çok iyi biriydi” demiyor? (çıkarım)|{საქციელი თვითონ ლაპარაკობს}|{ამაში თვითონაც ეჭვი აქვს};{მასწავლებლის სახელი დაავიწყდა};{ამის თქმა ნანამ აუკრძალა}|Davranış kendisi konuşur.
 esle|Eşleştir.|{ფეხშიშველი}=yalınayak;{მოკლედ}=kısacası;{ფეხსაცმელი}=ayakkabı;{ნოემბერი}=kasım||Anı.
 
 @ 5|Okuma|{მამლის საქმე}
@@ -149,13 +149,13 @@ anlat: İki düşman birbirine hiç “teşekkür ederim” demez. Dil hep kavga
 orn: მათი სიტყვები ჩხუბობდნენ, საქციელი კი ვერა. = Sözleri kavga ediyordu, davranışlarıysa edemiyordu.
 anlat: Şimdi sen yaz: Yirmi–yirmi beş cümle: Hiç anlaşamayan iki kişi. Bütün konuşmaları kavga olsun; bir eylem tersini söylesin. Gerçeği yalnız son cümleden anlayalım.
 [dene]
-sec|Mahkeme neredeydi?|{ბებიის სამზარეულოში}|{სკოლაში};{ქალაქში};{ეზოში}|Önlüklü yargıç.
+sec|Mahkeme neredeydi?|{ბებიის სამზარეულოში}|{სოფლის სკოლაში};{ქალაქის სასამართლოში};{ვარლამის ეზოში}|Önlüklü yargıç.
 sec|Ninenin hükmü neydi?|{მამლების გაცვლა}|{მამლის გაყიდვა};{ღობის დანგრევა};{ჯარიმა}|Horozları değiştirmek.
 dinle|{მამალმა მაინც დაიყივლა.}|Horoz yine de öttü.|Horoz bu sabah susmuş.;Horoz kaçtı.;Horoz geç uyandı.|Ama hangi horoz?
 [test]
-sec|Hüküm neden işe yaradı? (çıkarım)|{საკუთარი მამლის ხმა ხელს აღარ უშლის}|{მამალმა სიჩუმე ისწავლა};{ბებიამ ფული მისცა};{ვარლამი დაყრუვდა}|İnsan kendi horozundan rahatsız olmaz.
+sec|Hüküm neden işe yaradı? (çıkarım)|{საკუთარი მამლის ხმა ხელს აღარ უშლის}|{მამალმა განაჩენის შემდეგ სიჩუმე ისწავლა};{ბებიამ ვარლამს დიდი ფული გადაუხადა};{ვარლამი ხანში შევიდა და დაყრუვდა}|İnsan kendi horozundan rahatsız olmaz.
 sec|Epifaneʼnin gerçeği bildiğini hangi kanıt gösterir?|{„ეგ კაცი გაცივდება“}|{„მისი მამალი ოთხ საათზე ყივის“};{„გაცვალეთ მამლები“};{„მამალმა საათი რა იცის“}|Kanıt hangisi?
-sec|Varlam neden horozun öldüğünü saklıyor? (çıkarım)|{ავადმყოფს ჩვეული დილა არ უნდა დაეკარგოს}|{ჯარიმის ეშინია};{ახალი მამალი იყიდა};{ბებიას ატყუებს}|Hasta, alıştığı sabahı yitirmesin.
+sec|Varlam neden horozun öldüğünü saklıyor? (çıkarım)|{ავადმყოფს ჩვეული დილა არ უნდა დაეკარგოს}|{სასამართლოს დიდი ჯარიმის ძალიან ეშინია};{ბაზარში უკვე ახალი მამალი იყიდა};{ბებიას ატყუებს, რომ მასზე იცინოს}|Hasta, alıştığı sabahı yitirmesin.
 sec|Öyküyü “köy güldürüsü” ve “dostluk öyküsü” diye okumak hangi noktada birleşir?|{ჩხუბი მათი სიყვარულის ენაა}|{მამალი მთავარი მტერია};{ბებია ცდება};{ზამთარი მოკლეა}|İki okuma: Kavga, sevgilerinin dilidir.
 sirala|“Komşu karda horoz gibi öttü.”|{მეზობელმა თოვლში მამალივით დაიყივლა.}|{მეზობელი}|{-ივით}: gibi
 
@@ -181,12 +181,12 @@ anlat: Şimdi sen yaz: Yirmi cümle: “Acı bir olay mizahla anlatılabilir mi?
 [dene]
 sec|İlk roman ne zaman çıktı?|1960|1928;1984;1912|“Ben, Ninem, İliko ve İlarion”
 sec|Oğlan kiminle büyür?|{ბებიასთან}|{მასწავლებელთან};{ბიძასთან ქალაქში};{მარტო}|Ninesiyle.
-dinle|{ყველაფერი აკლიათ სიცილის გარდა.}|Gülmekten başka her şeyleri eksik.|Her şeye gülüyorlar.;Gülmeyi unuttular.;Hiçbir şeyleri eksik değil.|Savaş yılları.
+dinle|{ყველაფერი აკლიათ სიცილის გარდა.}|Gülmekten başka her şeyleri eksik.|Her şeye uzun uzun gülüyorlar.;Zorluk yüzünden gülmeyi unuttular.;Gülmek dışında her şeyleri var.|Savaş yılları.
 [test]
-sec|“Hiçbir şaka güçsüze yönelmez” ne sağlar? (çıkarım)|{სიცილი თბილი რჩება და არ ამცირებს}|{რომანი მოკლდება};{ყველა ტირის};{მეზობლები მიდიან}|Gülme sıcak kalır, küçültmez.
+sec|“Hiçbir şaka güçsüze yönelmez” ne sağlar? (çıkarım)|{სიცილი თბილი რჩება და არ ამცირებს}|{სქელი რომანი ამით უფრო მოკლდება};{წიგნის ბოლოს ყველა გმირი ტირის};{მეზობლები სოფლიდან მიდიან}|Gülme sıcak kalır, küçültmez.
 sec|İki komşunun ilişkisi hangi öykümüze esin verdi?|{„მამლის საქმე“}|{„ზედმეტი სიტყვა“};{„ვინ გატეხა?“};{„წაშლილი სიტყვები“}|Varlam ile Epifane.
 sirala|“Yazar köyü sevgiyle anlattı.”|{მწერალმა სოფელი სიყვარულით აღწერა.}|{სოფელს}|2. dizi: nesne yalın.
-sec|“Gülmek unutmak değildir” savını hangisi destekler? (çıkarım)|{ხუმრობა ტკივილს სახელს არქმევს და უძლებს}|{ვინც იცინის, არაფერი ახსოვს};{ომი სასაცილოა};{წიგნი ძველია}|Şaka acıyı adlandırır ve ona dayanır.
+sec|“Gülmek unutmak değildir” savını hangisi destekler? (çıkarım)|{ხუმრობა ტკივილს სახელს არქმევს და უძლებს}|{ვინც ხმამაღლა იცინის, მას არაფერი ახსოვს};{ომი თავისთავად ძალიან სასაცილო ამბავია};{ეს წიგნი დღეს უკვე ძალიან ძველია}|Şaka acıyı adlandırır ve ona dayanır.
 esle|Eşleştir.|{ობოლი}=yetim;{მარადისობა}=sonsuzluk;{გამუდმებით}=durmadan;{ეკრანიზაცია}=filme uyarlama||Dumbadze dersi.
 
 @@ünite testi
@@ -196,7 +196,7 @@ dinle|{გაცვალეთ მამლები.}|Horozları değiştirin.
 sirala|“Komşu çite küçük bir kapı yaptı.”|{მეზობელმა ღობეზე პატარა კარი გააკეთა.}|{კარს}|2. dizi.
 sec|{ტკბილ-მწარე} ne demektir?|acı-tatlı|çok tatlı;çok acı;tatsız|{ტკბილი + მწარე}
 sec|“Balık tutmuyorum, solucana yüzme öğretiyorum” hangi düzenektir?|ters mantık|geç gelen söz;ciddi ses;ağıt|Yanlış öncül.
-sec|Varlamʼın öksürüğü öyküde ne işe yarar?|{მკითხველს სიმართლეს ახვედრებს}|{მამალს აღვიძებს};{ბებიას აშინებს};{ამინდს აღწერს}|Okura gerçeği sezdirir.
-dinle|{ღიმილი და ხარხარი}|gülümseme ve kahkaha|kavga ve barış;horoz ve çit;şaka ve alay|Gülmenin iki ucu.
+sec|Varlamʼın öksürüğü öyküde ne işe yarar?|{მკითხველს სიმართლეს ახვედრებს}|{ღობეზე მძინარე მამალს აღვიძებს};{ავადმყოფ ბებიას აშინებს};{ცივ ამინდს აღწერს}|Okura gerçeği sezdirir.
+dinle|{ღიმილი და ხარხარი}|gülümseme ve kahkaha|kavga ve ardından barış;horoz ve bahçe çiti;kısa şaka ve alay|Gülmenin iki ucu.
 esle|Eşleştir.|{განაჩენი}=hüküm;{წინსაფარი}=önlük;{ჩხუბი}=kavga;{შერიგება}=barışma||Ünitenin sözcükleri.
 yaz|“Şaka” sözcüğünü Gürcüce yaz.|{ხუმრობა}||{ხ უ მ რ ო ბ ა}

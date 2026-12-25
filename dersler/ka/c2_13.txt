@@ -20,7 +20,7 @@ sec|“Dilekçe” hangisidir?|{განცხადება}|{განხი
 dinle|{მიღებული იქნება ზომები.}|Önlemler alınacaktır.|Önlem aldık.;Ölçüsünü aldılar.;Önleme gerek yok.|Sahipsiz gelecek.
 [test]
 sec|Sisi dağıtan iki soru hangisidir?|{ვინ და როდის}|{სად და რამდენი};{რა ფერის და რა ზომის};{საიდან და საით}|Kim, ne zaman?
-sec|Edilgen ne zaman haklıdır? (çıkarım)|{როცა მოქმედის ვინაობას მნიშვნელობა არ აქვს}|{როცა ვინმე იმალება};{როცა ვადა გავიდა};{ყოველთვის}|Yapanın kimliği önemsizse.
+sec|Edilgen ne zaman haklıdır? (çıkarım)|{როცა მოქმედის ვინაობას მნიშვნელობა არ აქვს}|{როცა დამნაშავე განზრახ იმალება};{როცა ვადა უკვე დიდი ხანია გავიდა};{ყოველთვის და ყველა ტექსტში}|Yapanın kimliği önemsizse.
 sirala|“Nino dilekçeyi yarın okuyacak.”|{ნინო განცხადებას ხვალ წაიკითხავს.}|{ნინომ}|1. dizi: yapan yalın, nesne {-ს}
 sec|{განხილულია} biçimi okura ne yapar? (çıkarım)|{კარს ხურავს ახსნის გარეშე}|{პასუხს ზუსტად უხსნის};{საუბარს იწყებს};{ბოდიშს უხდის}|Açıklamadan kapıyı kapatır.
 esle|Eşleştir.|{საკითხი}=konu;{ზომები}=önlemler;{პროცესი}=süreç;{განხილვა}=inceleme||Resmî sözcükler.
@@ -42,13 +42,13 @@ anlat: Etik sınır: Kişiyi değil, düzeni hedef al. Memur da o düzenin için
 orn: სატირა სარკეა, რომელშიც ყველა სხვას ხედავს. = Taşlama, herkesin başkasını gördüğü bir aynadır.
 [dene]
 sec|“Tutanak” hangisidir?|{ოქმი}|{თათბირი};{ქუდი};{ჭერი}|Dördüncü memur yazıyordu.
-sec|“Tavan çöktü ve toplantı ertelendi” hangi araçtır?|felaketle sıradanlığı yan yana koyma|uyak;ağıt;kişileştirme|Ton uçurumu.
+sec|“Tavan çöktü ve toplantı ertelendi” hangi araçtır?|felaketle sıradanlığı yan yana koyma|dize sonunda uyak kullanma;ölenin ardından ağıt yakma;tavanı kişi gibi konuşturma|Ton uçurumu.
 dinle|{მისი ქუდი მუშაობდა.}|Şapkası çalışırdı.|Şapkasını arıyordu.;Çalışırken şapka takardı.;Şapkası kayboldu.|Müdürün yerine.
 [test]
 sec|Taşlamada anlatan neden gülmez?|{სიცილი მკითხველის საქმეა}|{მას არ ესმის ხუმრობა};{ის ავად არის};{კანონი უკრძალავს}|Gülmek okurun işidir.
-sec|“Herkesin başkasını gördüğü ayna” ne demektir? (çıkarım)|{ხალხი თავს იშვიათად ცნობს კრიტიკაში}|{სარკე გატეხილია};{სატირა უსარგებლოა};{სხვები უფრო ლამაზები არიან}|İnsan eleştiride kendini seyrek tanır.
+sec|“Herkesin başkasını gördüğü ayna” ne demektir? (çıkarım)|{ხალხი თავს იშვიათად ცნობს კრიტიკაში}|{ეს სარკე დიდი ხანია გატეხილია};{სატირა ყოველთვის სრულიად უსარგებლოა};{სხვები ჩვენზე გაცილებით ლამაზები არიან}|İnsan eleştiride kendini seyrek tanır.
 sirala|“Müdür toplantıyı yine erteledi.”|{უფროსმა თათბირი ისევ გადადო.}|{თათბირს}|2. dizi: nesne yalın.
-sec|Hedef neden kişi değil, düzen olmalı? (çıkarım)|{თანამშრომელიც იმავე წესის მსხვერპლია}|{ადამიანები უინტერესოა};{წესებს გრძნობა აქვთ};{ეს უფრო მოკლეა}|Memur da aynı düzenin kurbanıdır.
+sec|Hedef neden kişi değil, düzen olmalı? (çıkarım)|{თანამშრომელიც იმავე წესის მსხვერპლია}|{ადამიანები სატირისთვის უინტერესოა};{წესებსაც ადამიანივით გრძნობა აქვთ};{წესის აღწერა ყოველთვის უფრო მოკლეა}|Memur da aynı düzenin kurbanıdır.
 esle|Eşleştir.|{სატირა}=taşlama;{თათბირი}=toplantı;{თანამშრომელი}=çalışan;{აბსურდი}=saçma||Taşlama kutusu.
 
 @ 3|Sözcük|Kurum, evrak, imza
@@ -72,10 +72,10 @@ orn: ნებართვის გამცემი შვებულებ�
 [dene]
 sec|Tatil anlamındaki izin hangisidir?|{შვებულება}|{ნებართვა};{უარი};{ასლი}|Görevli orada.
 sec|{საქაღალდე} sözcüğünde {სა-…-ე} ne bildirir?|yer, kap|küçültme;olumsuzluk;çoğul|Kâğıtlık.
-dinle|{ნებართვის გამცემი შვებულებაშია.}|İzin belgesini veren, izinde.|İzin belgesi hazır.;Tatile izin yok.;İzni ben verdim.|İki “izin”.
+dinle|{ნებართვის გამცემი შვებულებაშია.}|İzin belgesini veren, izinde.|İzin belgeniz artık hazır, alabilirsiniz.;Bu ay hiç kimseye tatil izni yok.;O izni ona geçen hafta ben verdim.|İki “izin”.
 [test]
 sec|“Kopya” hangisidir?|{ასლი}|{დედანი};{ბეჭედი};{რიგი}|Aslının sureti.
-sec|{მოხელე} sözcüğünün kökü ne düşündürür? (çıkarım)|{თანამდებობა ოდესღაც საქმის ცოდნას ნიშნავდა}|{მოხელეს ხელები არ აქვს};{სიტყვა უცხოა};{ის მხოლოდ კანონს ნიშნავს}|Görev bir zamanlar iş bilmek demekti.
+sec|{მოხელე} sözcüğünün kökü ne düşündürür? (çıkarım)|{თანამდებობა ოდესღაც საქმის ცოდნას ნიშნავდა}|{მოხელეს სინამდვილეში ხელები არ აქვს};{ეს სიტყვა მთლიანად უცხო ენიდან მოდის};{ეს სიტყვა მხოლოდ კანონს ნიშნავს}|Görev bir zamanlar iş bilmek demekti.
 sirala|“Dosya masada yıllarca durdu.”|{საქაღალდე მაგიდაზე წლობით იდო.}|{საქაღალდემ}|{იდო}: duruyordu, özne yalın
 sec|Süresi geçmiş belge nasıldır?|{ვადაგასული}|{ლურჯი};{ღია};{ნამდვილი}|{ვადა}: süre
 esle|Eşleştir.|{კაბინეტი}=makam odası;{საჩივარი}=şikâyet;{უარი}=ret;{რიგი}=kuyruk||Kurum.
@@ -109,10 +109,10 @@ sec|Liaʼnın sorunu nedir?|{ამანათი დაიკარგა}|{�
 sec|Davit kendi paketi için kimi arardı?|{მანანას}|{ლიას};{უფროსს};{არავის}|Depodan.
 dinle|{ვინ ეძებს?}|Kim arıyor?|Kimi arıyorsunuz?;Ne arıyor?;Nerede arıyor?|Sisi dağıtır.
 [test]
-sec|Görevlinin adını sormak neyi değiştirir? (çıkarım)|{სამსახური ისევ ადამიანად იქცევა}|{რიგი მოკლდება};{ფორმა იცვლება};{ამანათი მსუბუქდება}|Birim yeniden insan olur.
+sec|Görevlinin adını sormak neyi değiştirir? (çıkarım)|{სამსახური ისევ ადამიანად იქცევა}|{ფოსტაში რიგი ორჯერ მოკლდება};{შესავსები ფორმა იცვლება};{მძიმე ამანათი მსუბუქდება}|Birim yeniden insan olur.
 sec|{თქვენი ამანათი რომ დაკარგულიყო} nasıl bir cümledir?|{არარეალური პირობა}|{ბრძანება};{საჩივარი};{ამბის გადმოცემა}|Gerçek olmayan koşul.
 sirala|“Görevli depoyu hemen aradı.”|{მოხელემ საწყობში მაშინვე დარეკა.}|{მოხელე}|2. dizi: {-მ}
-sec|Sandalye üzerine söz neden önemlidir? (çıkarım)|{ეს პირველი საკუთარი სიტყვებია}|{სკამი ძვირია};{ლია დაიღალა};{ფორმაში ეწერა}|İlk kendi sözleri.
+sec|Sandalye üzerine söz neden önemlidir? (çıkarım)|{ეს პირველი საკუთარი სიტყვებია}|{ფოსტის ძველი სკამი ძალიან ძვირია};{ლია დაღლილია და დაჯდომა უნდა};{ეს სიტყვები ფორმაში ეწერა}|İlk kendi sözleri.
 esle|Eşleştir.|{ამანათი}=paket;{საწყობი}=depo;{სარკმელი}=gişe;{ფორმა}=form||Gişede.
 
 @ 5|Okuma|{ნათურის საქმე}
@@ -148,14 +148,14 @@ anlat: Vano ampulü hep cebinde mi taşıyordu? Öyleyse üç yıl boyunca neyi 
 orn: ქაღალდი ბოლოს და ბოლოს გამოსადეგი აღმოჩნდა. = Kâğıt en sonunda işe yaradı.
 anlat: Şimdi sen yaz: Yirmi–yirmi beş cümle: Resmî yazı parodisi. Çok küçük bir istek (kapı kolu, çay kaşığı, güneş) beş yanıtla büyüsün. Son cümlede evrak beklenmedik bir işe yarasın.
 [dene]
-sec|Vano ne istiyor?|{ნათურის გამოცვლას}|{ახალ კიბეს};{შვებულებას};{ხელფასს}|Ampul.
+sec|Vano ne istiyor?|{ნათურის გამოცვლას}|{ახალ მაღალ კიბეს};{ორკვირიან შვებულებას};{ხელფასის მომატებას}|Ampul.
 sec|“Işığın amacı” sorusuna ne yazdı?|{ადამიანები}|{კომისია};{უფროსი};{არ ვიცი}|İnsanlar.
 dinle|{სიმაღლე ზუსტად ეყო.}|Yüksekliği tam yetti.|Boyu çok uzundu.;Yükseklikten korktu.;Yükseği göremedi.|Dosyanın üstünde.
 [test]
-sec|{„განხილვის პროცესშია“} yanıtı neden güldürür? (çıkarım)|{დაწესებულებას თავისი სიტყვები უბრუნდება}|{ვანომ არ იცის პასუხი};{უფროსს არ ესმის ქართული};{კიბე გრძელია}|Kurum kendi sözlerini geri alır.
-sec|Vanoʼnun beklemek zorunda olmadığını hangi kanıt gösterir?|{ჯიბიდან ახალი ნათურა ამოიღო}|{საქაღალდე ლურჯი იყო};{კომისია მოვიდა};{უფროსი დაეცა}|Kanıt hangisi?
-sec|Müdür dosyayı neden kendisi indirdi? (çıkarım)|{სიბნელე საკუთარ თავზე იგრძნო}|{ვანო დასასჯელად};{კომისიის ბრძანებით};{ქაღალდის გასაყიდად}|Karanlığı kendi üstünde duydu.
-sec|Vanoʼyu iki türlü okuyabiliriz. Nasıl?|{მომთმენი კაცი ან ჩუმი დამცინავი}|{ქურდი ან მოსამართლე};{პოეტი ან ექიმი};{უფროსი ან კომისია}|İki okuma: sabırlı adam ya da sessiz alaycı.
+sec|{„განხილვის პროცესშია“} yanıtı neden güldürür? (çıkarım)|{დაწესებულებას თავისი სიტყვები უბრუნდება}|{ვანომ პასუხი არ იცის და ამას მალავს};{უფროსს ქართული ენა ცუდად ესმის};{ვანოს კიბე ძალიან გრძელი და მძიმეა}|Kurum kendi sözlerini geri alır.
+sec|Vanoʼnun beklemek zorunda olmadığını hangi kanıt gösterir?|{ჯიბიდან ახალი ნათურა ამოიღო}|{მაგიდაზე ლურჯი საქაღალდე იდო};{ბოლოს კომისია მაინც მოვიდა};{უფროსი სიბნელეში დაეცა}|Kanıt hangisi?
+sec|Müdür dosyayı neden kendisi indirdi? (çıkarım)|{სიბნელე საკუთარ თავზე იგრძნო}|{ვანოს მკაცრად დასასჯელად};{კომისიის წერილობითი ბრძანებით};{ძველი ქაღალდის გასაყიდად}|Karanlığı kendi üstünde duydu.
+sec|Vanoʼyu iki türlü okuyabiliriz. Nasıl?|{მომთმენი კაცი ან ჩუმი დამცინავი}|{ღამის ქურდი ან მოსამართლე};{ცნობილი პოეტი ან ექიმი};{ახალი უფროსი ან კომისია}|İki okuma: sabırlı adam ya da sessiz alaycı.
 sirala|“Kurul karanlıkta ampulü bulamadı.”|{კომისიამ სიბნელეში ნათურა ვერ იპოვა.}|{ნათურას}|2. dizi: nesne yalın.
 
 @ 6|Edebiyat|{რეზო ჭეიშვილი} ve “Mavi Dağlar”
@@ -183,20 +183,20 @@ sec|Film hangi yıl çekildi?|1983|1933;2015;1953|“Mavi Dağlar”.
 sec|Yazar yayınevine ne götürür?|{ხელნაწერს}|{ნათურას};{ამანათს};{საჩივარს}|Müsveddesini.
 dinle|{ხელნაწერი არავის წაუკითხავს.}|Müsveddeyi okuyan olmamış.|Müsvedde çok güzelmiş.;Yazıyı herkes okudu.;Kimse yazamadı.|3. dizi.
 [test]
-sec|Filmde kötü kişi olmaması neden ürkütücüdür? (çıkarım)|{მაშინ დამნაშავე წესია და ყველა მისი ნაწილია}|{მაშინ ფილმი მოსაწყენია};{მაშინ მწერალი ცდება};{მაშინ შენობა ახალია}|O zaman suçlu düzendir, herkes de parçası.
-sec|Çatlak neyi simgeleyebilir?|{სისტემის დაშლას, რომელსაც არავინ ამჩნევს}|{ახალ ფანჯარას};{მწერლის სიხარულს};{ამინდის გამოსწორებას}|Kimsenin görmediği çöküş.
+sec|Filmde kötü kişi olmaması neden ürkütücüdür? (çıkarım)|{მაშინ დამნაშავე წესია და ყველა მისი ნაწილია}|{მაშინ მთელი ფილმი მოსაწყენი და გრძელია};{მაშინ სცენარის ავტორი აუცილებლად ცდება};{მაშინ გადაღების შენობა ახალი და ლამაზია}|O zaman suçlu düzendir, herkes de parçası.
+sec|Çatlak neyi simgeleyebilir?|{სისტემის დაშლას, რომელსაც არავინ ამჩნევს}|{ახალ ფანჯარას, რომელსაც ხვალ ჩასვამენ};{ახალგაზრდა მწერლის დიდ სიხარულს};{ზამთრის შემდეგ ამინდის გამოსწორებას}|Kimsenin görmediği çöküş.
 sirala|“Yönetmen öyküden bir film çekti.”|{რეჟისორმა მოთხრობის მიხედვით ფილმი გადაიღო.}|{ფილმს}|2. dizi: nesne yalın.
-sec|Seyirci çözümü neden “kendi masasında” arar? (çıkarım)|{ფილმი მზა პასუხს არ აძლევს}|{კინოთეატრი დახურულია};{მაგიდა ძვირია};{ფილმი უხმოა}|Film hazır yanıt vermez.
+sec|Seyirci çözümü neden “kendi masasında” arar? (çıkarım)|{ფილმი მზა პასუხს არ აძლევს}|{კინოთეატრი იმ დღეს დახურულია};{სახლის მაგიდა უფრო ძვირია};{ეს ფილმი სრულიად უხმოა}|Film hazır yanıt vermez.
 esle|Eşleştir.|{სცენარი}=senaryo;{რეჟისორი}=yönetmen;{ბზარი}=çatlak;{თავაზიანი}=kibar||“Mavi Dağlar”.
 
 @@ünite testi
 sec|Hangi cümlede yapan bellidir?|{ნინომ წერილი წაიკითხა.}|{წერილი განხილულია.};{მიღებული იქნება ზომები.};{საკითხი პროცესშია.}|Nino.
-sec|{ოქმი} ne işe yarar?|toplantıda konuşulanı yazmaya|kapıyı açmaya;ampul takmaya;paket göndermeye|Tutanak.
-dinle|{ყველა თავაზიანია და ყველა დაკავებული.}|Herkes kibar ve herkes meşgul.|Herkes kaba ve boşta.;Kimse orada değil.;Herkes izinde.|Yayınevi.
+sec|{ოქმი} ne işe yarar?|toplantıda konuşulanı yazmaya|kilitli kapıyı açmaya;yanan ampulü değiştirmeye;postadan paket göndermeye|Tutanak.
+dinle|{ყველა თავაზიანია და ყველა დაკავებული.}|Herkes kibar ve herkes meşgul.|Burada herkes kaba ve herkes boşta.;Şu anda hiç kimse yerinde değil.;Bugün bütün görevliler izinde.|Yayınevi.
 sirala|“Bekçi yeni ampulü taktı.”|{დარაჯმა ახალი ნათურა ჩაახრახნა.}|{დარაჯი}|{ჩაახრახნა}: vidalayıp taktı
 sec|İzin belgesi hangisidir?|{ნებართვა}|{შვებულება};{უარი};{რიგი}|Yapabilirsin.
 sec|Vano dosyayı sonunda ne olarak kullandı?|{საფეხურად}|{ბალიშად};{ფანჯრად};{საჩივრად}|Basamak olarak.
-sec|Taşlamayla alay arasındaki fark nedir?|{სატირა წესს უმიზნებს, დაცინვა ადამიანს}|{სატირა უფრო გრძელია};{დაცინვა მხოლოდ წერილობითია};{განსხვავება არ არის}|Düzen ve kişi.
+sec|Taşlamayla alay arasındaki fark nedir?|{სატირა წესს უმიზნებს, დაცინვა ადამიანს}|{სატირა ყოველთვის უფრო გრძელია, დაცინვა მოკლე};{სატირა იწერება, დაცინვა მხოლოდ იმღერება};{მათ შორის განსხვავება საერთოდ არ არის}|Düzen ve kişi.
 dinle|{გთხოვთ, დააზუსტოთ.}|Lütfen belirtiniz.|Lütfen oturun.;Lütfen bekleyin.;Lütfen gidin.|Kurumun sesi.
 esle|Eşleştir.|{ნათურა}=ampul;{დარაჯი}=bekçi;{აგური}=tuğla;{საქაღალდე}=dosya||Ünitenin sözcükleri.
 yaz|“Kopya, suret” sözcüğünü Gürcüce yaz.|{ასლი}||{ა ს ლ ი}
