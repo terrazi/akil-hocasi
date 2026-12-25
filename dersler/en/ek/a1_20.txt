@@ -1,0 +1,238 @@
+@ 1
+tablo: Tanışmanın on sorusu — 1|Soru;Yanıt|{What's your name?};{My name's ...}|{Where are you from?};{I'm from Türkiye.}|{How old are you?};{I'm ... years old.}|{Where do you live?};{I live in ...}|{Have you got any brothers or sisters?};{Yes, I've got a brother.}
+tablo: Tanışmanın on sorusu — 2|Soru;Yanıt|{What do you like?};{I like music.}|{What can you do?};{I can swim.}|{What do you do in your free time?};{I play chess.}|{When were you born?};{I was born in May.}|{Why are you learning English?};{Because I want to travel.}
+yanlis: {I speak a little English language.}|{I speak a little English.}|{Language} eklemek gerekmez.
+yanlis: {My English is well.}|{My English is good.}|{Be} ardından {good} gelir.
+soz: free time = boş zaman
+soz: hobby = hobi
+soz: travel = seyahat etmek
+soz: accent = aksan
+soz: easy = kolay
+soz: difficult = zor
+soz: tell me about = bana ... anlat
+orn: Tell me about your family. = Bana ailenden söz et.
+orn: What's your favourite hobby? = En sevdiğin hobi ne?
+orn: English spelling is difficult, but the grammar is easy. = İngilizce yazım zor ama dil bilgisi kolay.
+orn: I'm learning English because I want to travel. = Seyahat etmek istediğim için İngilizce öğreniyorum.
+kon: Tom: Hi, Deniz! I'm Tom, Emma's friend. = Selam Deniz! Ben Tom, Emmaʼnın arkadaşı.
+kon: Deniz: Nice to meet you, Tom. Emma told me about you. = Memnun oldum Tom. Emma senden söz etti.
+kon: Tom: Really? What did she say? = Gerçekten mi? Ne dedi?
+kon: Deniz: "Tom is funny, and he always loses his bag." = “Tom komiktir ve çantasını hep kaybeder.”
+kon: Tom: That's not true! ... Wait. Where's my bag? = Bu doğru değil! ... Dur. Çantam nerede?
+soz: true = doğru
+[dene]
+sec|Emmaʼya göre Tom neyi hep kaybediyor?|çantasını|köpeğini;gözlüğünü;kalemini|{he always loses his bag}
+sec|{Tell me about your family.} dendi. Ne yaparsın?|ailemi anlatırım|ailemi çağırırım;ailemi ararım;ailemle otururum|{Tell me about ...} bana anlat demektir.
+[test]
+esle|Soruyu yanıtıyla eşleştir.|{How old are you?}={I'm twelve.};{Where are you from?}={Türkiye.};{What can you do?}={I can swim.};{When were you born?}={In May.}||Tanışma soruları.
+sirala|“Neden İngilizce öğreniyorsun?”|{Why are you learning English?}|{do}|{Are} + {-ing}
+dinle|{What do you do in your free time?}|Boş zamanında ne yaparsın?|Bugün boş musun?;Ne zaman boş olursun?;Saat kaçta işin var?|{Free time} boş zaman demektir.
+
+@ 2
+tablo: Dört zaman, bir fiil|Zaman;Olumlu;Olumsuz;Soru|her gün;{I read.};{I don't read.};{Do you read?}|şu anda;{I'm reading.};{I'm not reading.};{Are you reading?}|dün;{I read.};{I didn't read.};{Did you read?}|yarın;{I'm going to read.};{I'm not going to read.};{Are you going to read?}
+tablo: İpucu sözcükleri|Zaman;Sözcükler|her gün;{always, usually, on Mondays}|şu anda;{now, at the moment, Look!}|dün;{yesterday, last week, two days ago}|yarın;{tomorrow, next week, tonight}
+anlat: {Read} geçmişte de {read} yazılır ama ayrı okunur: şimdi “riid”, geçmişte “red”. Hangisi olduğunu zaman sözcüğü söyler.
+yanlis: {Yesterday I am going to the park.}|{Yesterday I went to the park.}|Zaman sözcüğü ile fiil uyuşmalı.
+yanlis: {Did he played?}|{Did he play?}|{Did} varsa fiil yalındır.
+soz: read – read = okumak – okudu
+soz: habit = alışkanlık
+soz: grammar = dil bilgisi
+soz: verb = fiil
+soz: next week = gelecek hafta
+soz: usually = genellikle
+orn: I usually walk, but yesterday I took the bus. = Genellikle yürürüm ama dün otobüse bindim.
+orn: Look! It's snowing again! = Bak! Yine kar yağıyor!
+orn: Next week we're going to have a test. = Gelecek hafta sınav olacağız.
+orn: Did you read the book? No, I'm reading it now. = Kitabı okudun mu? Hayır, şimdi okuyorum.
+[dene]
+sec|Boşluğa ne gelir? {Yuki ___ the violin every evening.}|{plays}|{is playing};{played};{play}|{Every evening}: alışkanlık, {-s}
+sec|{Next week} hangi zamanla kullanılır?|{I'm going to visit ...}|{I visited ...};{I didn't visit ...};{I visit ... yesterday}|Gelecek plan
+[test]
+sec|Boşluğa ne gelir? {Shh! The baby ___.}|{is sleeping}|{sleeps};{slept};{sleep}|Şu anda oluyor.
+sec|Boşluğa ne gelir? {They ___ to Scotland last month.}|{went}|{go};{are going};{goes}|{Last month}: geçmiş
+sirala|“Genellikle yürürüm ama dün otobüse bindim.”|{I usually walk, but yesterday I took the bus.}|{take}|{Take – took}
+
+@ 3
+tablo: Soru kurma makinesi|Soru sözcüğü;Yardımcı;Kişi;Fiil|{Where};{do};{you};{live?}|{What};{does};{she};{like?}|{When};{did};{they};{arrive?}|{Why};{are};{you};{laughing?}|{How};{can};{I};{help?}
+anlat: Yardımcı fiil sorunun motorudur. Cümlede {am, is, are, can, was, were} varsa onu öne al. Yoksa {do, does} ya da {did} çağır.
+yanlis: {Where you live?}|{Where do you live?}|Motor eksik: {do}
+yanlis: {What did she said?}|{What did she say?}|{Did} geçmişi zaten gösterir.
+soz: how often = ne sıklıkta
+soz: how far = ne kadar uzak
+soz: how long = ne kadar süre
+soz: what time = saat kaçta
+soz: what kind of = ne tür
+soz: ask = sormak
+orn: How often do you read? Every day! = Ne sıklıkta okursun? Her gün!
+orn: How far is the sea from here? = Deniz buradan ne kadar uzak?
+orn: What kind of music do you like? = Ne tür müzik seversin?
+orn: Who told you that? = Bunu sana kim söyledi?
+kon: Lucy: Dad, why is the sky blue? = Baba, gökyüzü neden mavi?
+kon: Dad: That's a good question. = İyi soru.
+kon: Lucy: And how do birds fly? = Peki kuşlar nasıl uçar?
+kon: Dad: That's a very good question. = Çok iyi soru.
+kon: Lucy: Dad, do you know any answers? = Baba, hiç yanıt biliyor musun?
+kon: Dad: Yes! Ask your mum! = Evet! Annene sor!
+[dene]
+sec|Boşluğa ne gelir? {What ___ your brother like?}|{does}|{do};{is};{are}|{Your brother} = {he} → {does}
+sec|Ne sıklıkta olduğunu soran hangisidir?|{How often?}|{How far?};{How long?};{How many?}|{Often} sık demektir.
+[test]
+sirala|“Ne tür kitaplar seversin?”|{What kind of books do you like?}|{does}|{What kind of} ne tür demektir.
+esle|Soruyu yanıtıyla eşleştir.|{How often?}={twice a week};{How far?}={ten miles};{How long?}={for an hour};{What time?}={at six}||{How} ile dört ayrı soru.
+sec|Hangisi doğrudur?|{Where did you find it?}|{Where did you found it?};{Where you found it?};{Where do you found it?}|{Did} + yalın fiil
+
+@ 4
+tablo: Mektup mu, e-posta mı, ileti mi?|Parça;Mektup;Kısa ileti|başlangıç;{Dear Lucy,};{Hi Lucy!}|giriş;{Thank you for your letter.};{Thanks!}|bitiş;{Best wishes,};{See you!}|ad;{Deniz};{D.}
+anlat: Mektupta {I am, I have} gibi uzun biçimler daha resmî, {I'm, I've} daha içten durur. Arkadaşına yazarken kısa biçimleri rahatça kullan.
+yanlis: {I'm waiting your letter.}|{I'm waiting for your letter.}|{Wait} ardından {for} gelir.
+yanlis: {Thank you for you wrote me.}|{Thank you for your letter.}|{For} ardından ad gelir.
+soz: email = e-posta
+soz: Thank you for = ... için teşekkürler
+soz: I'm looking forward to = dört gözle bekliyorum
+soz: news = haber
+soz: answer = yanıt
+soz: both = ikisi de
+orn: What's your news? = Senden ne haber?
+orn: I'm looking forward to the summer! = Yazı dört gözle bekliyorum!
+orn: Thank you for the lovely photo. = Güzel fotoğraf için teşekkürler.
+orn: Write soon! = Çabuk yaz!
+oku: Dear Deniz, = Sevgili Deniz,
+oku: Thank you for your letter. I read it to my family! = Mektubun için teşekkürler. Onu aileme okudum!
+oku: I'm very happy because you're going to come to London. = Londraʼya geleceğin için çok mutluyum.
+oku: We're going to take you to the Natural History Museum. Jack loves the dinosaurs, and I love the shop! = Seni Doğa Tarihi Müzesiʼne götüreceğiz. Jack dinozorları çok sever, ben de dükkânını!
+oku: Can your baby sister say "Lucy" now? = Bebek kardeşin artık “Lucy” diyebiliyor mu?
+oku: I'm looking forward to seeing you! Love, Lucy = Seni görmeyi dört gözle bekliyorum! Sevgiler, Lucy
+[dene]
+sec|Lucy müzede en çok neyi seviyor?|dükkânı|dinozorları;balinayı;kafeyi|{I love the shop!}
+sec|{I'm looking forward to the summer!} ne demektir?|Yazı dört gözle bekliyorum!|Yaza hazır değilim!;Yazı özledim, bitti!;Yaz çok uzak!|Sevinçle beklemeyi anlatır.
+[test]
+sirala|“Mektubunu bekliyorum.”|{I'm waiting for your letter.}|{to}|{Wait for} beklemek
+sec|Bir arkadaşına kısa ileti yazıyorsun. Nasıl başlarsın?|{Hi Lucy!}|{Dear Sir,};{Best wishes,};{Yours, D.}|Kısa ve içten.
+dinle|{Thank you for the lovely photo.}|Güzel fotoğraf için teşekkürler.|Güzel mektup için teşekkürler.;Fotoğrafı çok beğendim.;Bana bir fotoğraf gönder.|{Lovely} hoş, güzel demektir.
+
+@ 5
+tablo: Deyimler: sözcük sözcük ve gerçek|İngilizce;Sözcük sözcük;Gerçek anlam|{It's raining cats and dogs.};kedi köpek yağıyor;çok yağıyor|{It's a piece of cake.};bir dilim pasta;çok kolay|{I'm all ears.};bütünüyle kulağım;dikkatle dinliyorum|{Break a leg!};bacağını kır!;başarılar! (sahneye çıkana)|{once in a blue moon};mavi ayda bir;kırk yılda bir
+anlat: Türkçede de “kulak kesildim” deriz, {I'm all ears} ile neredeyse aynı! Ama {Break a leg!} sözünü sözcüğü sözcüğüne çevirirsen arkadaşın kızabilir.
+yanlis: {I'm ten years.}|{I'm ten years old.}|Yaş kalıbı eksiksiz söylenir.
+yanlis: {I opened the light.}|{I turned on the light.}|Işık İngilizcede “açılmaz”, {turn on} edilir.
+soz: idiom = deyim
+soz: meaning = anlam
+soz: mean – meant = anlamına gelmek
+soz: word for word = sözcüğü sözcüğüne
+soz: dictionary = sözlük
+soz: sentence = cümle
+orn: What does this word mean? = Bu sözcük ne anlama geliyor?
+orn: Don't translate word for word. = Sözcüğü sözcüğüne çevirme.
+orn: The test was a piece of cake! = Sınav çocuk oyuncağıydı!
+orn: We eat pizza once in a blue moon. = Kırk yılda bir pizza yeriz.
+kon: Mrs Brown: Are you listening, Tom? = Dinliyor musun Tom?
+kon: Tom: Yes, Mrs Brown. I'm all ears! = Evet Bayan Brown. Kulak kesildim!
+kon: Mrs Brown: Good. What did I say? = Güzel. Ne dedim?
+kon: Tom: You said ... "Are you listening, Tom?" = “Dinliyor musun Tom?” dediniz.
+[dene]
+sec|Sahneye çıkacak arkadaşına ne dersin?|{Break a leg!}|{I'm all ears!};{Never mind!};{Get well soon!}|“Başarılar!” anlamına gelir.
+sec|{It's a piece of cake.} ne demektir?|Çok kolay.|Çok lezzetli.;Çok küçük.;Pasta bitti.|Deyimdir.
+[test]
+esle|Deyimi anlamıyla eşleştir.|{a piece of cake}=çok kolay;{all ears}=dikkatle dinleyen;{once in a blue moon}=çok seyrek;{cats and dogs}=bardaktan boşanırcasına||Sözcüğü sözcüğüne çevirme!
+sirala|“Bu sözcük ne anlama geliyor?”|{What does this word mean?}|{is}|{Mean} fiildir, {does} ister.
+sec|“Işığı aç!” hangisidir?|{Turn on the light!}|{Open the light!};{Make the light!};{Put the light!}|Düğmeli şeylerde {turn on}
+
+@ 6
+anlat: İkinci metin: Denizʼin yeni günlüğü, Londraʼdaki ilk günü.
+oku: 3rd July. I'm in London! I can't believe it! = 3 temmuz. Londraʼdayım! İnanamıyorum!
+oku: Lucy and Jack met me at the airport with a big sign: "Welcome, Chicken!" = Lucy ile Jack beni havaalanında büyük bir yazıyla karşıladı: “Hoş geldin Tavuk!”
+oku: They read my old diary! I laughed all the way to their house. = Eski günlüğümü okumuşlar! Evlerine kadar yol boyunca güldüm.
+oku: In the evening I ordered fish and chips. = Akşam balık ve patates ısmarladım.
+oku: "I'd like fish and chips, please," I said slowly. = Yavaşça “Balık ve patates istiyorum lütfen” dedim.
+oku: The waiter said, "Your English is excellent!" = Garson “İngilizceniz mükemmel!” dedi.
+oku: Today I was the happiest chicken in London. = Bugün Londraʼnın en mutlu tavuğuydum.
+soz: believe = inanmak
+soz: sign = tabela, yazı
+soz: welcome = hoş geldin
+soz: excellent = mükemmel
+soz: all the way = yol boyunca
+soz: happiest = en mutlu
+tablo: Dil öğrenenin beş kuralı|İngilizce;Türkçe|{Listen every day.};Her gün dinle.|{Speak, don't be shy.};Konuş, utanma.|{Make mistakes and laugh.};Yanlış yap ve gül.|{Read easy books.};Kolay kitaplar oku.|{Never give up!};Hiç vazgeçme!
+yanlis: {I can't to believe it!}|{I can't believe it!}|{Can't} ardından yalın fiil gelir.
+soz: give up = vazgeçmek
+soz: shy = utangaç
+[dene]
+sec|Tabelada neden “Chicken” yazıyordu?|Denizʼin eski yanlışıyla şakalaştıkları için|tavuk yiyecekleri için;adı böyle olduğu için;tavuk sattıkları için|{I'm chicken} demişti!
+sec|Deniz akşam ne ısmarladı?|balık ve patates|tavuk;pizza;çorba|{fish and chips}
+[test]
+sec|{Never give up!} ne demektir?|Hiç vazgeçme!|Hiç verme!;Yukarı çıkma!;Hemen bırak!|{Give up} vazgeçmek demektir.
+sirala|“İngilizcen mükemmel!”|{Your English is excellent!}|{are}|{Your English} tekildir.
+sec|{Welcome!} ne zaman söylenir?|birini karşılarken|birini uğurlarken;özür dilerken;hapşırınca|“Hoş geldin!”
+
+@ 7|Konuşma|Bir dakika İngilizce!
+anlat: A1ʼin en güzel ödevi: Bir dakika boyunca Türkçe sözcük kullanmadan konuş. Önce Denizʼin konuşmasını dinle.
+oku: Hello! My name's Deniz and I'm ten years old. = Merhaba! Adım Deniz, on yaşındayım.
+oku: I live in Türkiye with my mum, my dad and my baby sister. = Türkiyeʼde annem, babam ve bebek kardeşimle yaşıyorum.
+oku: I like reading and I can swim very well. = Okumayı severim ve çok iyi yüzebilirim.
+oku: Last summer I learned to ride a horse. = Geçen yaz ata binmeyi öğrendim.
+oku: Now I'm learning English because I've got friends in London. = Şimdi İngilizce öğreniyorum, çünkü Londraʼda arkadaşlarım var.
+oku: Next year I'm going to read a long English book. = Gelecek yıl uzun bir İngilizce kitap okuyacağım.
+oku: Thank you for listening! = Dinlediğiniz için teşekkürler!
+tablo: Konuşmanın iskeleti|Sıra;Söz|1;{Hello! My name's ... I'm ...}|2;{I live in ... with ...}|3;{I like ... I can ...}|4;{Last ... I ...}|5;{Now I'm ...}|6;{Next ... I'm going to ...}|7;{Thank you for listening!}
+soz: speech = konuşma
+soz: speaker = konuşmacı
+soz: practise = alıştırma yapmak
+soz: minute = dakika
+yanlis: {Thank you for listen!}|{Thank you for listening!}|{For} ardından {-ing} gelir.
+anlat: Takılırsan ne yaparsın? {How do you say ... in English?} diye sor ya da zaman kazan: {Well ... Let me think ...} Susma, sürdür!
+soz: Let me think. = Bir düşüneyim.
+anlat: Konuşma görevi: Yedi satırlık kendi konuşmanı yaz, üç kez yüksek sesle oku, sonra bakmadan söyle. Sesini kaydet ve bir ay sonra yeniden dinle: Ne kadar ilerlediğine şaşacaksın!
+[dene]
+sec|Deniz geçen yaz ne öğrendi?|ata binmeyi|yüzmeyi;İngilizceyi;kitap yazmayı|{I learned to ride a horse}
+sec|Zaman kazanmak için ne dersin?|{Let me think ...}|{Thank you for listening!};{Never mind!};{Good night!}|“Bir düşüneyim...”
+dinle|{Thank you for listening!}|Dinlediğiniz için teşekkürler!|Mektubun için teşekkürler!;Beni dinle lütfen!;Yardımın için teşekkürler!|{Listen} dinlemek demektir.
+sirala|“Çok iyi yüzebilirim.”|{I can swim very well.}|{good}|İşi anlatan sözcük {well}
+yaz|“Arkadaş” sözcüğünü İngilizce yaz.|{friend}||{i} önce, {e} sonra: fri-end
+[test]
+sec|Konuşmadaki hangi cümle plan bildirir?|{I'm going to read a long English book.}|{I like reading.};{I live in Türkiye.};{I learned to ride a horse.}|{Be going to}
+sec|Bir sözcüğü unuttun. Ne dersin?|{How do you say ... in English?}|{What time is it?};{Where do you live?};{Can I sit here?}|“İngilizcesi nasıl?”
+dinle|{Last summer I learned to ride a horse.}|Geçen yaz ata binmeyi öğrendim.|Gelecek yaz ata bineceğim.;Geçen yaz bir at gördüm.;Ata binmeyi severim.|{Learned} öğrendim demektir.
+sirala|“Şimdi İngilizce öğreniyorum.”|{Now I am learning English.}|{learn}|Şu anda: {am} + {-ing}
+yaz|“Dakika” sözcüğünü İngilizce yaz.|{minute}||{mi-nute}
+sec|Boşluğa ne gelir? {I live ___ my grandparents.}|{with}|{for};{than};{to}|{With} ile, birlikte
+sec|Konuşmayı hangi söz bitirir?|{Thank you for listening!}|{Nice to meet you!};{Excuse me!};{Let me think.}|Dinleyicilere teşekkür edilir.
+esle|Zamanı fiille eşleştir.|{every day}={I read};{now}={I'm reading};{last week}={I finished};{next week}={I'm going to start}||Dört zaman, dört biçim.
+
+@ 8|Çeviri|Düzey atölyesi: A1 bitti!
+anlat: Yirmi ünite, yüzlerce sözcük! Aşağıdaki listede yapabildiklerini işaretle. İşaretlemediğin varsa o üniteye geri dön.
+tablo: Yapabiliyorum!|Ünite;Ne yapabiliyorum?|1–3;Selamlaşır, kendimi tanıtırım.|4–6;Ailemi, eşyamı, evimi anlatırım.|7, 8;Günümü ve sevdiklerimi söylerim.|9, 10;Yemek ister, yol sorarım.|11, 12;Becerimi ve şu anı anlatırım.|13, 14;Alışveriş yapar, hayvanları anlatırım.|15, 16;Dünü ve gezilerimi anlatırım.|17–19;Öğüt verir, kutlar, masal anlatırım.
+anlat: Çeviri alıştırması: Aşağıdaki dört cümleyi önce Türkçesinden İngilizceye kendin çevir, sonra karşılaştır.
+orn: Yesterday I was at home, but today I'm going to see my friends. = Dün evdeydim ama bugün arkadaşlarımı göreceğim.
+orn: My brother has got a dog, and it's bigger than me! = Kardeşimin bir köpeği var ve benden büyük!
+orn: You should rest because you've got a cold. = Nezle olduğun için dinlenmelisin.
+orn: How much are these gloves? They're beautiful. = Bu eldivenler ne kadar? Çok güzeller.
+kultur: Sıradan bir yazıda geçen İngilizce sözcüklerin yaklaşık yarısı, en sık kullanılan yüz sözcükten oluşur: {the, be, to, of, and, a, in ...} Sen bunların hepsini zaten biliyorsun!
+kon: Emma: Deniz, you finished A1! Congratulations! = Deniz, A1ʼi bitirdin! Tebrikler!
+kon: Deniz: Thanks! What was your first Turkish word, Emma? = Teşekkürler! Senin ilk Türkçe sözcüğün neydi Emma?
+kon: Emma: "Merhaba". And the second one was "baklava". = “Merhaba”. İkincisi de “baklava”ydı.
+kon: Deniz: That's all you need! = Sana gereken bu kadar zaten!
+yanlis: {I finished to read the book.}|{I finished reading the book.}|{Finish} ardından {-ing} gelir.
+anlat: Yazma görevi: Kendine bir kutlama kartı yaz: {Congratulations! You can speak English! Next stop: A2!}
+soz: next stop = sonraki durak
+[dene]
+sec|Emmaʼnın ikinci Türkçe sözcüğü neydi?|baklava|merhaba;teşekkürler;simit|{the second one was "baklava"}
+sirala|“Nezle olduğun için dinlenmelisin.”|{You should rest because you've got a cold.}|{so}|{Because} neden bildirir.
+sec|“Bu eldivenler ne kadar?” hangisidir?|{How much are these gloves?}|{How much is these gloves?};{How many are this gloves?};{How much these gloves?}|{Gloves} çoğuldur.
+yaz|“Öğrenmek” fiilini İngilizce yaz.|{learn}||{ea} ile yazılır.
+dinle|{It's bigger than me!}|Benden büyük!|Benim kadar büyük!;Benden küçük!;Benim için büyük!|{Than} -den demektir.
+[test]
+sec|Hangi cümlede yanlış yok?|{She doesn't like fish.}|{She don't like fish.};{She doesn't likes fish.};{She not like fish.}|{Doesn't} + yalın fiil
+sec|Boşluğa ne gelir? {There ___ some milk in the fridge.}|{is}|{are};{has};{have}|Süt sayılmaz.
+dinle|{You should rest.}|Dinlenmelisin.|Dinleniyorsun.;Dinlenebilir misin?;Dinlenme!|{Should} öğüt verir.
+sirala|“Dün arkadaşlarımı gördüm.”|{I saw my friends yesterday.}|{see}|{See – saw}
+yaz|“Teşekkürler” (tek sözcük) nasıl yazılır?|{thanks}||{thank} + {s}
+sec|{I'm more taller than my mum.} cümlesinde hangi sözcük fazladır?|{more}|{than};{my};{mum}|{Taller} zaten “daha uzun” demektir.
+sec|{Can I have the bill, please?} nerede söylenir?|lokantada|otobüste;okulda;hastanede|{Bill} hesap demektir.
+esle|Yeri sözle eşleştir.|{doctor's}={My head hurts.};{café}={I'd like a tea, please.};{street}={Excuse me, where's the station?};{shop}={Can I try it on?}||A1ʼin dört sahnesi.
+
+@@
+sec|Boşluğa ne gelir? {What ___ you doing at the moment?}|{are}|{do};{did};{is}|Şu anda: {are} + {-ing}
+dinle|{I'm looking forward to the summer!}|Yazı dört gözle bekliyorum!|Yazın çok gezdim!;Yaz ne zaman?;Yaza bakıyorum!|{Look forward to} dört gözle beklemek
+sirala|“Bu kimin şemsiyesi?”|{Whose umbrella is this?}|{who}|{Whose} kimin demektir.
+sec|{How often do you go swimming?} sorusuna yanıt hangisidir?|{Twice a week.}|{Two miles.};{For two hours.};{At two o'clock.}|{How often} ne sıklıkta
+yaz|“Sözcük” sözcüğünü İngilizce yaz.|{word}||{w o r d}

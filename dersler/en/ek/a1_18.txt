@@ -1,0 +1,241 @@
+@ 1
+tablo: Mevsimler ve aylar|Mevsim;Aylar|{spring};{March, April, May}|{summer};{June, July, August}|{autumn};{September, October, November}|{winter};{December, January, February}
+tablo: {in, on, at}|Sözcük;Ne ile?;Örnek|{in};ay, mevsim, yıl;{in May, in spring, in 2026}|{on};gün, tarih;{on Monday, on 5th May}|{at};saat, bayram zamanı;{at six o'clock, at Christmas}
+anlat: Üç sözcüğü büyükten küçüğe bir huni gibi düşün: {in} geniş zaman dilimi, {on} tek gün, {at} tam bir an.
+yanlis: {My birthday is on May.}|{My birthday is in May.}|Ayda {in} kullanılır.
+yanlis: {in april}|{in April}|Ay adları büyük harfle başlar.
+soz: month = ay
+soz: calendar = takvim
+soz: at the beginning of = -in başında
+soz: at the end of = -in sonunda
+soz: leap year = artık yıl
+soz: season = mevsim
+orn: There are twelve months in a year. = Bir yılda on iki ay vardır.
+orn: School starts at the beginning of September. = Okul eylülün başında açılır.
+orn: February has 28 days, but 29 in a leap year. = Şubat 28 gündür, artık yılda ise 29.
+orn: Which month is your favourite? = En sevdiğin ay hangisi?
+anlat: İngiliz çocuklar ayların kaç gün çektiğini eski bir tekerlemeyle öğrenir. Sen de ezberle!
+oku: Thirty days has September, = Eylül otuz çeker,
+oku: April, June and November. = Nisan, haziran ve kasım da.
+oku: All the rest have thirty-one, = Kalanların hepsi otuz bir,
+oku: Except for February alone. = Yalnız şubat dışında.
+soz: except for = -in dışında
+soz: the rest = kalanlar
+[dene]
+sec|Hangi ay otuz gün çeker?|{June}|{July};{August};{March}|{April, June and November}
+sec|Boşluğa ne gelir? {We go to the seaside ___ summer.}|{in}|{on};{at};{by}|Mevsimde {in}
+[test]
+esle|Ayı mevsimiyle eşleştir.|{January}={winter};{April}={spring};{July}={summer};{October}={autumn}||Her mevsimde üç ay var.
+sec|Boşluğa ne gelir? {The film starts ___ seven o'clock.}|{at}|{in};{on};{by}|Saatte {at}
+sirala|“Bir yılda on iki ay vardır.”|{There are twelve months in a year.}|{is}|{Twelve months} çoğuldur.
+
+@ 2
+tablo: Sıra sayıları nasıl yazılır?|Rakamla;Yazıyla|{1st};{first}|{2nd};{second}|{3rd};{third}|{5th};{fifth}|{9th};{ninth}|{12th};{twelfth}|{21st};{twenty-first}|{30th};{thirtieth}
+tablo: Yıllar nasıl okunur?|Yıl;Okunuş|1995;{nineteen ninety-five}|2007;{two thousand and seven}|2026;{twenty twenty-six}
+yanlis: {in 5th May}|{on 5th May}|Tam tarihte {on} kullanılır.
+yanlis: {I born in 2015.}|{I was born in 2015.}|“Doğdum” kalıbı {I was born}dur.
+soz: I was born in ... = ...de doğdum
+soz: date of birth = doğum tarihi
+soz: century = yüzyıl
+soz: ninth = dokuzuncu
+soz: thirtieth = otuzuncu
+soz: same = aynı
+orn: When were you born? I was born on 14th May. = Ne zaman doğdun? On dört mayısta doğdum.
+orn: My sister was born in 2019. = Kız kardeşim 2019ʼda doğdu.
+orn: Jack and Sam were born on the same day. = Jack ile Sam aynı gün doğdu.
+orn: Today is the thirty-first of December. = Bugün otuz bir aralık.
+anlat: Dikkat: Amerikaʼda önce ay, sonra gün yazılır. {5/6} İngiltereʼde 5 haziran, Amerikaʼda 6 mayıstır!
+[dene]
+sec|{21st} nasıl okunur?|{twenty-first}|{twenty-oneth};{twenty-one};{twelfth}|Sonu birle bitenler {first} olur.
+sec|“Ne zaman doğdun?” hangisidir?|{When were you born?}|{When did you born?};{When you born?};{When are you born?}|{were ... born}
+[test]
+dinle|{the twelfth of June}|12 haziran|20 haziran;2 haziran;12 temmuz|{Twelfth} on ikincidir.
+sec|İngiliz bir arkadaşın 4/7 yazdı. Hangi tarih?|4 temmuz|7 nisan;4 haziran;7 temmuz|İngiltereʼde önce gün yazılır.
+sirala|“Ben 2015ʼte doğdum.”|{I was born in two thousand and fifteen.}|{on}|Yılda {in}
+
+@ 3
+tablo: {be going to} altı kişiyle|Kişi;Olumlu;Soru|{I};{I'm going to sing.};{Am I going to sing?}|{he, she, it};{She's going to sing.};{Is she going to sing?}|{you, we, they};{We're going to sing.};{Are we going to sing?}
+tablo: Parti hazırlığı|İngilizce;Türkçe|{decorate the room};odayı süslemek|{wrap the presents};armağanları paketlemek|{order a pizza};pizza ısmarlamak|{choose the music};müzik seçmek
+yanlis: {I going to dance.}|{I'm going to dance.}|{Am, is, are} unutulmaz.
+yanlis: {She's going to dancing.}|{She's going to dance.}|{To} sözcüğünden sonra yalın fiil gelir.
+soz: decorate = süslemek
+soz: wrap = paketlemek
+soz: choose = seçmek
+soz: tidy = toplamak
+soz: guest = konuk
+soz: surprise = şaşırtmak; sürpriz
+orn: We're going to decorate the room with balloons. = Odayı balonlarla süsleyeceğiz.
+orn: Who's going to choose the music? = Müziği kim seçecek?
+orn: I'm not going to tell Grandpa. It's a surprise! = Dedeme söylemeyeceğim. Bu bir sürpriz!
+orn: What are you going to wear? = Ne giyeceksin?
+kon: Kate: Lucy, are you going to make the cake? = Lucy, pastayı sen mi yapacaksın?
+kon: Lucy: No, Mum's going to make it. I'm going to eat it! = Hayır, annem yapacak. Ben yiyeceğim!
+kon: Kate: And who's going to tidy the kitchen? = Peki mutfağı kim toplayacak?
+kon: Lucy: Look! It's going to rain! = Bak! Yağmur yağacak!
+anlat: Lucy soruyu yanıtlamak istemiyor! {It's going to rain}: Gökyüzüne bakıp gördüğü işaretten sonuç çıkarıyor.
+[dene]
+sec|Pastayı kim yapacak?|{Mum}|{Lucy};{Kate};{Grandpa}|{Mum's going to make it.}
+sirala|“Ne giyeceksin?”|{What are you going to wear?}|{do}|{are} + kişi + {going to}
+[test]
+sec|Boşluğa ne gelir? {They ___ going to order a pizza.}|{are}|{is};{do};{will}|{They} ile {are}
+sec|Hangisi doğrudur?|{He isn't going to come.}|{He doesn't going to come.};{He isn't going to comes.};{He not going come.}|{isn't} + {going to} + yalın fiil
+dinle|{We're going to decorate the room.}|Odayı süsleyeceğiz.|Odayı süsledik.;Odayı temizleyeceğiz.;Oda çok süslü.|{Decorate} süslemek demektir.
+
+@ 4
+tablo: Çağrıya yanıt|Durum;Söz|gelebiliyorsun;{Thank you! I'd love to come.}|gelemiyorsun;{I'm sorry, I can't come.}|nedenini söyle;{I'm going to visit my grandparents.}|iyi dilek;{Have a great party!}|soru;{Can I bring my sister?}
+yanlis: {I'd love come.}|{I'd love to come.}|{I'd love} ardından {to} gelir.
+yanlis: {Please come to me.}|{Please come to my house.}|“Bize gel” derken {my house} denir.
+soz: I'd love to = çok isterim
+soz: reply = yanıt; yanıtlamak
+soz: start = başlamak
+soz: finish = bitmek
+soz: Have a great party! = İyi eğlenceler!
+soz: place = yer
+orn: The party starts at three and finishes at six. = Parti üçte başlar, altıda biter.
+orn: Can I bring a friend? = Bir arkadaşımı getirebilir miyim?
+orn: Please reply before Friday. = Lütfen cumadan önce yanıtla.
+orn: I'm sorry, but I'm going to be in Scotland. = Üzgünüm ama İskoçyaʼda olacağım.
+oku: Dear Jack, = Sevgili Jack,
+oku: Thank you for the invitation. I'd love to come! = Çağrın için teşekkürler. Gelmeyi çok isterim!
+oku: Can I bring my violin? I want to play "Happy Birthday" for you and Sam. = Kemanımı getirebilir miyim? Sen ve Sam için “Happy Birthday” çalmak istiyorum.
+oku: I haven't got a swimsuit because I can't swim. = Mayom yok, çünkü yüzme bilmiyorum.
+oku: Is the water in the paddling pool very deep? = Şişme havuzun suyu çok derin mi?
+oku: See you on Saturday! Yuki = Cumartesi görüşürüz! Yuki
+soz: deep = derin
+[dene]
+sec|Yuki partiye ne getirmek istiyor?|kemanını|mayosunu;pasta;balon|{Can I bring my violin?}
+sec|Gelemiyorsun. Nasıl başlarsın?|{I'm sorry, I can't come.}|{I'd love to come.};{See you on Saturday!};{Happy birthday!}|Kibarca geri çevirirsin.
+[test]
+sec|Parti ne kadar sürüyor? {It starts at three and finishes at six.}|üç saat|altı saat;dokuz saat;bir saat|6 - 3 = 3
+sirala|“Gelmeyi çok isterim.”|{I'd love to come.}|{coming}|{I'd love to} + yalın fiil
+dinle|{Please reply before Friday.}|Lütfen cumadan önce yanıtla.|Lütfen cuma günü gel.;Lütfen cumadan sonra ara.;Lütfen bana cuma yaz.|{Reply} yanıtlamak, {before} önce
+
+@ 5
+tablo: Kutlama sözleri|Durum;Söz|doğum günü;{Happy birthday!}|yeni yıl;{Happy New Year!}|Noel;{Merry Christmas!}|bayram;{Eid Mubarak!}|başarı;{Congratulations! Well done!}|sınavdan önce;{Good luck!}
+yanlis: {I celebrate your birthday!}|{Happy birthday!}|Türkçedeki “kutlarım” böyle çevrilmez.
+yanlis: {Good birthday!}|{Happy birthday!}|Kalıp {Happy} ile kurulur.
+soz: guess = tahmin etmek
+soz: keep a secret = sır saklamak
+soz: turn off the lights = ışıkları kapatmak
+soz: whisper = fısıldamak
+soz: shout = bağırmak
+soz: excited = heyecanlı
+soz: Well done! = Aferin!
+orn: Can you keep a secret? = Sır saklayabilir misin?
+orn: Guess what! We're going to have a party! = Bil bakalım! Parti yapacağız!
+orn: Turn off the lights. They're coming! = Işıkları kapat. Geliyorlar!
+orn: Blow out the candles and make a wish! = Mumları üfle ve bir dilek tut!
+kon: Emma: Tom, can you keep a secret? = Tom, sır saklayabilir misin?
+kon: Tom: Of course I can! = Elbette!
+kon: Emma: We're going to have a surprise party for Elif. = Elifʼe sürpriz parti yapacağız.
+kon: Tom: Great! Hey, Elif! What size is your party hat? = Harika! Hey Elif! Parti şapkan kaç beden?
+kon: Emma: Tom! = Tom!
+kon: Elif: What party? = Hangi parti?
+[dene]
+sec|Tom neyi yapamadı?|sırrı saklayamadı|pastayı yiyemedi;Elifʼi bulamadı;ışığı kapatamadı|Elifʼe parti şapkasını sordu!
+sec|Bir arkadaşın yarışmayı kazandı. Ne dersin?|{Congratulations!}|{Good luck!};{Happy birthday!};{Never mind!}|{Good luck} yarışmadan önce söylenir.
+[test]
+esle|Durumu sözle eşleştir.|{birthday}={Happy birthday!};{exam tomorrow}={Good luck!};{1st January}={Happy New Year!};{you won}={Well done!}||Doğru anda doğru söz.
+dinle|{Make a wish!}|Bir dilek tut!|Pastayı kes!;Işıkları kapat!;Bana haber ver!|{Wish} dilek demektir.
+sirala|“Sır saklayabilir misin?”|{Can you keep a secret?}|{keeps}|{Can} + yalın fiil
+
+@ 6
+tablo: İngiltereʼnin takvimi|Tarih;Gün|{1st January};{New Year's Day}|{31st October};{Halloween}|{5th November};{Bonfire Night}|{25th December};{Christmas Day}|{26th December};{Boxing Day}
+anlat: Bazı günlerin tarihi her yıl değişir: Paskalya ({Easter}) ilkbaharda bir pazar günüdür, Ramazan ve Kurban bayramları da her yıl yaklaşık on bir gün erkene gelir.
+yanlis: {in Christmas Day}|{on Christmas Day}|Tek bir günde {on} kullanılır.
+soz: Easter = Paskalya
+soz: Halloween = Cadılar Bayramı
+soz: pumpkin = balkabağı|foto/1f383
+soz: costume = kostüm
+soz: New Year's Eve = yılbaşı gecesi
+soz: pancake = krep
+soz: tradition = gelenek
+orn: On Halloween, children wear funny costumes. = Cadılar Bayramıʼnda çocuklar komik kostümler giyer.
+orn: We make a face on a pumpkin. = Balkabağına yüz yaparız.
+orn: At Easter, children look for chocolate eggs in the garden. = Paskalyada çocuklar bahçede çikolata yumurta arar.
+orn: On New Year's Eve we stay up until midnight. = Yılbaşı gecesi gece yarısına kadar otururuz.
+soz: stay up = geç saate kadar oturmak
+kultur: Şubat ya da mart ayında bir salı günü {Pancake Day} kutlanır. Herkes krep pişirir. Bazı kentlerde yarış da yapılır: Koşarken tavadaki krepi havaya atıp yeniden yakalamak gerekir!
+kon: Tom: What are you going to be for Halloween, Elif? = Cadılar Bayramıʼnda ne olacaksın Elif?
+kon: Elif: I'm going to be a cat. And you? = Kedi olacağım. Ya sen?
+kon: Tom: I'm going to be a ghost. It's easy: one old sheet! = Hayalet olacağım. Kolay: bir eski çarşaf!
+kon: Elif: Did you ask your mum? = Annene sordun mu?
+kon: Tom: Er ... it was her best sheet. = Şey... en güzel çarşafıydı.
+soz: ghost = hayalet
+soz: sheet = çarşaf
+[dene]
+sec|Tomʼun kostümü neyden?|çarşaftan|kâğıttan;balkabağından;battaniyeden|{one old sheet!}
+resim|foto/1f383|{pumpkin}|{candle};{balloon};{pancake}|{Pumpkin} balkabağı demektir.
+[test]
+sec|{Pancake Day} yarışında ne yapılır?|koşarken krep havaya atılır|krep yenir;yumurta aranır;ateş yakılır|Kültür kutusunda anlatıldı.
+sirala|“Çocuklar komik kostümler giyer.”|{Children wear funny costumes.}|{wears}|{Children} çoğuldur.
+sec|Boşluğa ne gelir? {We visit our grandparents ___ New Year's Day.}|{on}|{in};{at the};{by}|Tek gün: {on}
+
+@ 7|Dinleme|Telesekreterde üç ileti
+anlat: Jackʼin doğum gününden önce üç kişi ileti bıraktı. Her ileti için yaz: Kim? Geliyor mu? Ne getiriyor?
+kon: Kate: Hi, Jack! It's Kate. I'd love to come to your party. = Selam Jack! Ben Kate. Partine gelmeyi çok isterim.
+kon: Kate: I'm going to bring some fruit juice. See you on Saturday! = Meyve suyu getireceğim. Cumartesi görüşürüz!
+kon: Tom: Hello, Jack. This is Tom. I can come, but I'm going to be late. = Merhaba Jack. Ben Tom. Gelebilirim ama geç kalacağım.
+kon: Tom: I've got a dentist's appointment at half past two. = İki buçukta dişçi randevum var.
+kon: Oliver: Hi, it's Oliver. I'm sorry, but I can't come. I'm in Leeds. = Selam, ben Oliver. Üzgünüm ama gelemem. Leedsʼteyim.
+kon: Oliver: Your present is in the post. Don't shake it! Happy birthday! = Armağanın postada. Sakın sallama! Doğum günün kutlu olsun!
+soz: appointment = randevu
+soz: shake = sallamak
+soz: message = ileti
+soz: in the post = postada
+tablo: Yanıtını denetle|Kim?;Geliyor mu?;Ne?|{Kate};{yes};{fruit juice}|{Tom};{yes, but late};{dentist at 2.30}|{Oliver};{no};{a present in the post}
+yanlis: {Hello, I'm Tom speaking.}|{Hello, this is Tom.}|Telefonda kendini {This is ...} ile tanıtırsın.
+anlat: Konuşma görevi: Sen de bir ileti bırak: selam ver, kim olduğunu söyle, gelip gelmeyeceğini ve nedenini anlat, güzel bir sözle bitir. Yirmi saniyeyi geçme!
+[dene]
+sec|Kim partiye gelemiyor?|{Oliver}|{Kate};{Tom};{Lucy}|{I can't come. I'm in Leeds.}
+sec|Kate ne getirecek?|meyve suyu|pasta;keman;balon|{some fruit juice}
+dinle|{I'm going to be late.}|Geç kalacağım.|Geç kaldım.;Yarın geleceğim.;Erken geleceğim.|{Late} geç demektir.
+sirala|“Armağanın postada.”|{Your present is in the post.}|{on}|{In the post} postada
+yaz|“Armağan” sözcüğünü İngilizce yaz.|{present}||{pre-sent}
+[test]
+sec|Tom neden geç kalacak?|dişçi randevusu var|köpeğini gezdirecek;treni gecikecek;ödevi var|{a dentist's appointment}
+sec|Armağana ne yapılmamalı?|sallanmamalı|açılmamalı;ıslatılmamalı;satılmamalı|{Don't shake it!}
+dinle|{This is Kate.}|Ben Kate.|Bu Kateʼin.;Kate nerede?;Kate geliyor.|Telefonda kendini böyle tanıtırsın.
+sirala|“Üzgünüm ama gelemem.”|{I'm sorry, but I can't come.}|{don't}|{Can't} + yalın fiil
+yaz|“Doğum günü” sözcüğünü İngilizce yaz.|{birthday}||{birth} + {day}
+sec|Oliver telefon ettiğinde neredeydi?|{in Leeds}|{in London};{at the dentist's};{at the party}|{I'm in Leeds.}
+sec|{Appointment} ne demektir?|randevu|armağan;ileti;parti|Dişçi ya da doktor için alınır.
+esle|Kişiyi iletisiyle eşleştir.|{Kate}=meyve suyu getiriyor;{Tom}=geç kalacak;{Oliver}=gelemiyor;{Yuki}=keman çalacak||İletileri ve 4. dersi anımsa.
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Ünitenin özetini oku. Sonra düşlerindeki partiyi {going to} ile planla: beş cümle!
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Tarih;{on 5th May, in May}|Doğdum;{I was born in ...}|Plan;{I'm going to bake a cake.}|Çağrı;{Please come to my party!}|Yanıt;{I'd love to come.}|Kutlama;{Happy birthday! Well done!}
+anlat: Türkçede “Yarın pasta yapıyorum” deyip geleceği anlatabiliriz. İngilizcede önceden verilmiş kararlar için {I'm going to bake} denir. Yalnız {I bake} dersen “hep pişiririm” anlaşılır.
+orn: My grandma was born in 1950. = Ninem 1950ʼde doğdu.
+orn: Are you going to invite Oliver? = Oliverʼı davet edecek misin?
+orn: The shops aren't going to open on Christmas Day. = Dükkânlar Noel günü açılmayacak.
+kultur: İngiltereʼde doğum günü pastasında genellikle yaş sayısı kadar mum olur. Mumlar tek üflemede söndürülmeli ve tutulan dilek kimseye söylenmemelidir, yoksa gerçekleşmez denir. Yüz yaşına basanlara ise kraldan kutlama kartı gelir!
+kon: Mum: Jack, Sam, happy birthday! Twelve candles for you! = Jack, Sam, doğum gününüz kutlu olsun! Size on iki mum!
+kon: Jack: Thanks, Mum! Who's going to blow them out? = Teşekkürler anne! Kim üfleyecek?
+kon: Sam: Six for you and six for me. = Altısı sana, altısı bana.
+kon: Lucy: Too late! I did it! = Geç kaldınız! Ben üfledim!
+yanlis: {What are you going to do in Saturday?}|{What are you going to do on Saturday?}|Günlerde {on} kullanılır.
+anlat: Yazma görevi: Bir arkadaşına kart yaz: {Dear ..., Happy birthday! I hope you have a great day. Love, ...}
+soz: hope = ummak
+[dene]
+sec|Mumları kim üfledi?|{Lucy}|{Jack};{Sam};{Mum}|{Too late! I did it!}
+sirala|“Oliverʼı davet edecek misin?”|{Are you going to invite Oliver?}|{do}|{Are} başa geçer.
+sec|“Ninem 1950ʼde doğdu.” hangisidir?|{My grandma was born in 1950.}|{My grandma borned in 1950.};{My grandma is born on 1950.};{My grandma born in 1950.}|{was born in}
+yaz|“Takvim” sözcüğünü İngilizce yaz.|{calendar}||{ca-len-dar}
+dinle|{Twelve candles for you!}|Size on iki mum!|Size yirmi mum!;On iki armağan!;Mumları söndür!|{Candle} mum demektir.
+[test]
+sec|“Cumartesi ne yapacaksın?” hangisidir?|{What are you going to do on Saturday?}|{What do you going on Saturday?};{What are you do in Saturday?};{What you going to do at Saturday?}|{are ... going to do}
+sec|Boşluğa ne gelir? {I was born ___ 3rd March.}|{on}|{in};{at};{by}|Tam tarih: {on}
+dinle|{Happy New Year!}|Mutlu yıllar!|Yeni evin kutlu olsun!;Doğum günün kutlu olsun!;Kaç yaşındasın?|{New Year} yeni yıl demektir.
+sirala|“Konuklar saat üçte gelecek.”|{The guests are going to come at three.}|{is}|{Guests} çoğul: {are}
+yaz|“Ocak” ayını İngilizce yaz.|{January}||Büyük harfle başlar.
+sec|İngiltereʼde yüz yaşına basanlara ne gelir?|kraldan kart|bir ev;bir at;altın para|Kültür kutusunda anlatıldı.
+sec|{I'd love to come, but I can't.} ne demektir?|Çok isterdim ama gelemem.|Gelmeyi sevmem.;Seve seve gelirim.;Gelmek zorundayım.|{But} sonrasına dikkat.
+esle|Fiili nesnesiyle eşleştir.|{blow out}={the candles};{wrap}={the present};{decorate}={the room};{invite}={your friends}||Parti hazırlığı.
+
+@@
+sec|Boşluğa ne gelir? {It ___ going to snow tonight.}|{is}|{are};{does};{has}|{It} ile {is}
+dinle|{the thirtieth of August}|30 ağustos|13 ağustos;3 ağustos;30 nisan|{Thirtieth} otuzuncudur.
+sirala|“Pizza ısmarlayacak mıyız?”|{Are we going to order a pizza?}|{Do}|{Are} başa geçer.
+sec|{Can I bring a friend?} neyi sorar?|yanında arkadaş getirip getiremeyeceğini|arkadaşının kim olduğunu;armağan getirip getirmeyeceğini;partinin yerini|{Bring} getirmek demektir.
+yaz|“Şubat” ayını İngilizce yaz.|{February}||{Feb-ru-ary}

@@ -1,0 +1,240 @@
+@ 1
+tablo: Mevsimler ve aylar|Mevsim;Aylar|{გაზაფხული};{მარტი, აპრილი, მაისი}|{ზაფხული};{ივნისი, ივლისი, აგვისტო}|{შემოდგომა};{სექტემბერი, ოქტომბერი, ნოემბერი}|{ზამთარი};{დეკემბერი, იანვარი, თებერვალი}
+tablo: Ay adları ek alınca|Ay;-de;-in|{მარტი};{მარტში};{მარტის}|{იანვარი};{იანვარში};{იანვრის}|{სექტემბერი};{სექტემბერში};{სექტემბრის}|{აგვისტო};{აგვისტოში};{აგვისტოს}
+anlat: {-ის} eki gelince bazı aylarda bir ünlü düşer: {იანვარი} → {იანვრის}, {სექტემბერი} → {სექტემბრის}. Türkçede “burun – burnun” derken olduğu gibi!
+yanlis: {იანვარზე თოვს.}|{იანვარში თოვს.}|Aylarda {-ში} kullanılır.
+yanlis: {სამი თვეები}|{სამი თვე}|Sayıdan sonra isim tekil kalır.
+soz: დასაწყისი = başlangıç
+soz: არდადეგები = okul tatili
+soz: რთველი = bağbozumu
+soz: მოსავალი = ürün, hasat
+soz: მთვარე = ay (gökteki)|foto/1f319
+soz: ყოველ წელს = her yıl
+orn: ივნისში არდადეგები იწყება! = Haziranda okul tatili başlıyor!
+orn: თებერვალი ყველაზე მოკლე თვეა. = Şubat en kısa aydır.
+orn: ოქტომბერში სოფელში რთველია. = Ekimde köyde bağbozumu var.
+orn: ყოველ წელს აგვისტოში ზღვაზე მივდივართ. = Her yıl ağustosta denize gideriz.
+[dene]
+sec|Hangisi sonbahar ayıdır?|{ოქტომბერი}|{აპრილი};{ივლისი};{იანვარი}|Eylül, ekim, kasım
+sec|“Ocağın” hangisidir?|{იანვრის}|{იანვარის};{იანვარში};{იანვარს}|{ა} düşer: {იანვრის}
+[test]
+sec|{არდადეგები} ne zaman başlar?|okul kapanınca|okul açılınca;sınavda;sabahları|Okul tatili demektir.
+dinle|{თებერვალი ყველაზე მოკლე თვეა.}|Şubat en kısa aydır.|Şubat en soğuk aydır.;Ocak en uzun aydır.;Şubatta tatil var.|{მოკლე} kısa demektir.
+esle|Ayı mevsimiyle eşleştir.|{იანვარი}={ზამთარი};{აპრილი}={გაზაფხული};{ივლისი}={ზაფხული};{ნოემბერი}={შემოდგომა}||Her mevsimde üç ay var.
+
+@ 2
+tablo: Tarihi oku|Yazılış;Bugün ...;... tarihinde|1.I;{პირველი იანვარი};{პირველ იანვარს}|3.III;{სამი მარტი};{სამ მარტს}|10.VI;{ათი ივნისი};{ათ ივნისს}|26.V;{ოცდაექვსი მაისი};{ოცდაექვს მაისს}
+tablo: Doğmak|Kişi;Fiil|{მე};{დავიბადე}|{შენ};{დაიბადე}|{ის};{დაიბადა}
+anlat: Yılı söylerken en sona {წელი} gelir: {ორი ათას ოცდაექვსი წელი}, 2026 yılı. “2026ʼda” derken {ორი ათას ოცდაექვს წელს} olur.
+yanlis: {ხუთი მაისს}|{ხუთ მაისს}|“... tarihinde” derken sayının {ი} harfi de düşer.
+yanlis: {ერთი იანვარი}|{პირველი იანვარი}|Ayın ilk günü “birinci”dir.
+soz: დავიბადე = doğdum
+soz: დაიბადე = doğdun
+soz: დაიბადა = doğdu
+soz: ათასი = bin
+soz: საუკუნე = yüzyıl
+soz: ზუსტად = tam, kesin olarak
+orn: როდის დაიბადე? = Ne zaman doğdun?
+orn: მე მარტში დავიბადე. = Ben martta doğdum.
+orn: ჩემი და თორმეტ ივლისს დაიბადა. = Kız kardeşim on iki temmuzda doğdu.
+orn: დღეს ზუსტად ათი წლის ვარ! = Bugün tam on yaşındayım!
+[dene]
+sec|“Dört nisanda” hangisidir?|{ოთხ აპრილს}|{ოთხი აპრილი};{ოთხი აპრილს};{მეოთხე აპრილში}|Sayıda {ი} düşer, ay {-ს} alır.
+sec|“Doğdum.” hangisidir?|{დავიბადე}|{დაიბადე};{დაიბადა};{დავბრუნდი}|“Ben” için {ვ}.
+[test]
+sirala|“Kız kardeşim martta doğdu.”|{ჩემი და მარტში დაიბადა.}|{დავიბადე}|“O doğdu”: {დაიბადა}
+dinle|{როდის დაიბადე?}|Ne zaman doğdun?|Nerede doğdun?;Ne zaman geldin?;Doğum günün kutlu olsun!|{დაიბადე} doğdun demektir.
+sec|1.V tarihi nasıl okunur?|{პირველი მაისი}|{ერთი მაისი};{მაისი ერთი};{პირველი მარტი}|Ayın ilk günü: {პირველი}
+
+@ 3
+tablo: Ne zaman ne denir?|Durum;Söz|doğum günü;{დაბადების დღეს გილოცავ!}|yılbaşı;{ახალ წელს გილოცავ!}|başarı;{გილოცავ! ყოჩაღ!}|sınavdan önce;{წარმატებებს გისურვებ!}|yola çıkana;{გზა მშვიდობისა!}|yemekte;{გემრიელად მიირთვით!}
+anlat: Büyüklerine ya da birden çok kişiye söylerken sona {-თ} ekle: {გილოცავთ, გისურვებთ}.
+yanlis: {გისურვებ ბედნიერება!}|{გისურვებ ბედნიერებას!}|Dilenen şey {-ს} alır.
+yanlis: {დაბადების დღე გილოცავ!}|{დაბადების დღეს გილოცავ!}|Kutlanan gün de {-ს} alır.
+soz: სანთელი = mum|foto/1f56f
+soz: ბუშტი = balon|foto/1f388
+soz: სურვილი = dilek, istek
+soz: ჩააქრე! = söndür!
+soz: საიდუმლო = sır
+soz: გზა მშვიდობისა! = İyi yolculuklar!
+soz: გემრიელად მიირთვით! = Afiyet olsun!
+orn: წარმატებებს გისურვებ გამოცდაზე! = Sınavda başarılar dilerim!
+orn: ტორტზე თერთმეტი სანთელია. = Pastanın üstünde on bir mum var.
+orn: ბებია, დაბადების დღეს გილოცავთ! = Nine, doğum gününüz kutlu olsun!
+orn: რა სურვილი გაქვს? = Dileğin ne?
+kon: ნინო: ელენე, ჩააქრე სანთლები! = Elene, mumları söndür!
+kon: ელენე: ჯერ სურვილი! ... უკვე მაქვს. = Önce dilek! ... Tuttum bile.
+kon: ლუკა: რა სურვილი გაქვს? = Dileğin ne?
+kon: ელენე: საიდუმლოა! = Sır!
+kon: ლუკა: მე ვიცი. ტორტის დიდი ნაჭერი! = Ben biliyorum. Pastanın büyük dilimi!
+kon: ელენე: არა, ლუკა. ეს შენი სურვილია! = Hayır Luka. O senin dileğin!
+soz: ნაჭერი = dilim, parça
+soz: სანთლები = mumlar
+[dene]
+sec|Pastanın büyük dilimini kim istiyor?|{ლუკა}|{ელენე};{ნინო};{ბებია}|{ეს შენი სურვილია!}
+sec|Yola çıkan birine ne dersin?|{გზა მშვიდობისა!}|{გემრიელად მიირთვით!};{დაბადების დღეს გილოცავ!};{ძილი ნებისა!}|“İyi yolculuklar!”
+[test]
+sec|Boşluğa ne gelir? {ახალ წელ___ გილოცავ!}|{ს}|{ი};{ში};{ზე}|Kutlanan şey {-ს} alır.
+dinle|{წარმატებებს გისურვებ!}|Başarılar dilerim!|Mutluluk dilerim!;Afiyet olsun!;İyi yolculuklar!|{წარმატება} başarı demektir.
+esle|Durumu sözle eşleştir.|{ტორტი}={გილოცავ!};{გზა}={გზა მშვიდობისა!};{სუფრა}={გემრიელად მიირთვით!};{ღამე}={ძილი ნებისა!}||Her durumun kendi sözü var.
+
+@ 4
+tablo: Fiil “kime?” sorusunu da yanıtlar|Bana;Sana;Ona|{მაჩუქა};{გაჩუქა};{აჩუქა}|{მომცა};{მოგცა};{მისცა}|{მაჩვენა};{გაჩვენა};{აჩვენა}
+tablo: Üç oyunculu cümle|Kim?;Kime?;Ne?;Fiil|{ლუკამ};{ნინოს};{ტორტი};{აჩუქა}|{დედამ};{გიორგის};{წიგნი};{მისცა}|{ბაბუამ};—;{ბურთი};{მაჩუქა}
+yanlis: {ლუკა ნინო ტორტი აჩუქა.}|{ლუკამ ნინოს ტორტი აჩუქა.}|Veren {-მ}, alan {-ს} alır.
+yanlis: {ბებიამ მე წიგნი აჩუქა.}|{ბებიამ წიგნი მაჩუქა.}|“Bana” anlamını fiildeki {მ-} verir.
+soz: მომცა = bana verdi
+soz: მოგცა = sana verdi
+soz: მისცა = ona verdi
+soz: გაჩუქა = sana armağan etti
+soz: მოეწონა = beğendi, hoşuna gitti
+soz: გახსნა = açtı
+soz: ყუთი = kutu
+orn: ვინ მოგცა ეს წერილი? = Bu mektubu sana kim verdi?
+orn: მასწავლებელმა ახალი წიგნი მომცა. = Öğretmen bana yeni bir kitap verdi.
+orn: ნინომ ყუთი გახსნა. = Nino kutuyu açtı.
+orn: საჩუქარი ძალიან მოეწონა. = Armağan çok hoşuna gitti.
+kon: ნინო: გია, დაბადების დღეზე რა გაჩუქეს? = Gia, doğum gününde sana ne armağan ettiler?
+kon: გია: ლუკამ მუსიკა მაჩუქა. = Luka bana müzik armağan etti.
+kon: ნინო: რა ლამაზია! = Ne hoş!
+kon: გია: დილის ექვს საათზე. დოლზე! = Sabahın altısında. Davulla!
+soz: გაჩუქეს = sana armağan ettiler
+[dene]
+sec|{მომცა} ne demektir?|bana verdi|sana verdi;ona verdi;verdim|{მო-მ-ცა}: {მ} “bana”
+sec|Lukaʼnın armağanı neydi?|davulla müzik|kitap;pasta;top|{დილის ექვს საათზე. დოლზე!}
+[test]
+esle|Fiili anlamıyla eşleştir.|{მაჩუქა}=bana armağan etti;{გაჩუქა}=sana armağan etti;{აჩუქა}=ona armağan etti;{მისცა}=ona verdi||{მ-} bana, {გ-} sana
+sec|Boşluğa ne gelir? {დედამ გიორგი___ ველოსიპედი აჩუქა.}|{ს}|{მ};{მა};{თი}|Alan kişi {-ს} alır.
+sirala|“Nino büyük kutuyu açtı.”|{ნინომ დიდი ყუთი გახსნა.}|{ნინოს}|Yapan kişi {-მ} alır.
+
+@ 5
+tablo: Yılbaşı sofrası|Yemek;Nedir?|{საცივი};cevizli soslu soğuk tavuk ya da hindi|{გოზინაყი};ballı ceviz tatlısı|{ჩურჩხელა};üzüm suyuna batırılmış cevizli tatlı|{ხაჭაპური};peynirli börek
+anlat: “Yeni yılda” derken {ახალ წელს} denir. {ახალი} sıfatının {ი} harfi düşer, {წელი} ise {-ს} alır.
+yanlis: {ახალი წელს გილოცავ!}|{ახალ წელს გილოცავ!}|Sıfatın da {ი} harfi düşer.
+soz: თოვლის ბაბუა = Noel Baba (Kar Dede)
+soz: შუაღამე = gece yarısı
+soz: ფეიერვერკი = havai fişek|foto/1f386
+soz: საცივი = satsivi (cevizli tavuk)
+soz: ჩურჩხელა = çurçhela (cevizli sucuk)
+soz: ქვეშ = altında
+soz: მოუარეთ = iyi bakın
+orn: შუაღამეს ფეიერვერკია! = Gece yarısı havai fişek var!
+orn: ბებიას საცივი ყველაზე გემრიელია. = Ninenin satsivisi en lezzetlisidir.
+orn: ჩიჩილაკის ქვეშ საჩუქრებია. = Çiçilakinin altında armağanlar var.
+soz: საჩუქრები = armağanlar
+oku: ნინო თოვლის ბაბუას წერილს წერს. = Nino, Noel Babaʼya mektup yazıyor.
+oku: „გამარჯობა! მე კარგი გოგო ვიყავი. = “Merhaba! Ben iyi bir kız oldum.
+oku: მინდა ახალი ფანქრები და ერთი პატარა ძაღლი.“ = Yeni boya kalemleri ve küçük bir köpek istiyorum.”
+oku: დილით ჩიჩილაკის ქვეშ ორი ყუთია. = Sabah çiçilakinin altında iki kutu var.
+oku: ერთ ყუთში ფანქრებია. = Bir kutuda boya kalemleri var.
+oku: მეორე ყუთში წერილია: „ნინო, ძაღლი უკვე გყავთ! კარგად მოუარეთ!“ = İkinci kutuda bir mektup var: “Nino, zaten köpeğiniz var! Ona iyi bakın!”
+[dene]
+sec|İkinci kutudan ne çıktı?|bir mektup|bir köpek;boya kalemi;pasta|{მეორე ყუთში წერილია}
+sec|{საცივი} neyle yapılır?|cevizli sosla|çikolatayla;balıkla;pirinçle|Yılbaşı sofrasının yemeğidir.
+[test]
+dinle|{შუაღამეს ფეიერვერკია!}|Gece yarısı havai fişek var!|Gece yarısı uyuyoruz!;Sabah kar var!;Gece yarısı konuk var!|{შუაღამე} gece yarısı demektir.
+sirala|“Ağacın altında çok armağan var.”|{ხის ქვეშ ბევრი საჩუქარია.}|{ზემოთ}|{ქვეშ} altında demektir.
+sec|Boşluğa ne gelir? {___ წელს გილოცავთ!}|{ახალ}|{ახალი};{ახალს};{ახლა}|Sıfatın {ი} harfi düşer.
+
+@ 6
+tablo: Özel günler takvimi|Tarih;Gün|{პირველი იანვარი};{ახალი წელი}|{შვიდი იანვარი};{შობა}|{სამი მარტი};{დედის დღე}|{რვა მარტი};{ქალთა დღე}|{ოცდაექვსი მაისი};{დამოუკიდებლობის დღე}
+anlat: Bu günlerin hepsini {გილოცავ} ile kutlayabilirsin. Kutladığın günü söyle, {-ს} ekle, sonuna {გილოცავ} koy: {დედის დღეს გილოცავ!}
+yanlis: {შვიდი იანვარს შობაა.}|{შვიდ იანვარს შობაა.}|Tarihte sayının {ი} harfi düşer.
+soz: ქალთა დღე = Kadınlar Günü (8 mart)
+soz: თბილისობა = Tbilisoba (Tiflis kent şenliği)
+soz: ბაირამი = bayram (Müslümanların)
+soz: ზეიმობენ = kutluyorlar
+soz: ეროვნული = ulusal
+soz: ტრადიცია = gelenek
+orn: ოქტომბერში თბილისში თბილისობაა. = Ekimde Tiflisʼte Tbilisoba var.
+orn: ბაირამს გილოცავთ! = Bayramınız kutlu olsun!
+orn: რვა მარტს დას ყვავილი ვაჩუქე. = Sekiz martta kız kardeşime çiçek armağan ettim.
+orn: ეს ძალიან ძველი ტრადიციაა. = Bu çok eski bir gelenek.
+kultur: {თბილისობა} Tiflisʼin kent şenliğidir ve her yıl sonbaharda, çoğunlukla ekimde yapılır. Meydanlarda dans gösterileri olur, bölgeler kendi yemeklerini, meyvelerini ve el işlerini sergiler.
+kon: გიორგი: დედა, დღეს რა რიცხვია? = Anne, bugün ayın kaçı?
+kon: დედა: სამი მარტი. = Üç mart.
+kon: გიორგი: ვაიმე! ერთი წუთით! = Eyvah! Bir dakika!
+kon: დედა: სად მიდიხარ? = Nereye gidiyorsun?
+kon: გიორგი: ბაღში ... ყვავილები ... არაფერი! = Bahçeye... çiçekler... hiçbir şey!
+[dene]
+sec|Giorgi neyi unutmuştu?|Anneler Gününü|ödevini;kendi doğum gününü;sınavı|{სამი მარტი} Anneler Günüʼdür.
+sec|{თბილისობა} nerede yapılır?|Tiflisʼte|Batumʼda;Svanetiʼde;Kutaisiʼde|Adında kentin adı var.
+[test]
+sec|“Bayramınız kutlu olsun!” hangisidir?|{ბაირამს გილოცავთ!}|{ბაირამი გილოცავ!};{ბაირამში გისურვებ!};{ბაირამია ხვალ!}|{-ს} + {გილოცავთ}
+esle|Tarihi günüyle eşleştir.|1.I=yılbaşı;7.I=Noel;3.III=Anneler Günü;26.V=Bağımsızlık Günü||Takvimi yeniden oku.
+sirala|“Bu çok eski bir gelenek.”|{ეს ძალიან ძველი ტრადიციაა.}|{ახალი}|{ძველი} eski demektir.
+
+@ 7|Dinleme|Kim ne zaman doğdu?
+anlat: Kâğıda dört ad yaz: {ნინო, გიორგი, ელენე, ლუკა}. Dinle ve her adın yanına doğum gününü yaz.
+kon: მასწავლებელი: ბავშვებო, როდის არის თქვენი დაბადების დღე? = Çocuklar, doğum gününüz ne zaman?
+kon: ნინო: ჩემი დაბადების დღე ხუთ მაისს არის. = Benim doğum günüm beş mayısta.
+kon: გიორგი: ჩემი კი პირველ იანვარს. იმ დღეს ყველა ყველას ულოცავს! = Benimki bir ocakta. O gün herkes herkesi kutlar!
+kon: ელენე: მე თორმეტ აპრილს დავიბადე. = Ben on iki nisanda doğdum.
+kon: ლუკა: მე კი ოცდაცხრა თებერვალს. = Ben de yirmi dokuz şubatta.
+kon: მასწავლებელი: ეს თარიღი ოთხ წელიწადში მხოლოდ ერთხელ მოდის! = Bu tarih dört yılda yalnız bir kez gelir!
+kon: ლუკა: დიახ. ამიტომ მხოლოდ ორი და ნახევარი წლის ვარ! = Evet. Bu yüzden yalnız iki buçuk yaşındayım!
+soz: ულოცავს = kutluyor (onu)
+soz: იმ დღეს = o gün
+soz: ორი და ნახევარი = iki buçuk
+tablo: Yanıtını denetle|Ad;Doğum günü|{ნინო};{ხუთი მაისი}|{გიორგი};{პირველი იანვარი}|{ელენე};{თორმეტი აპრილი}|{ლუკა};{ოცდაცხრა თებერვალი}
+yanlis: {მე მაისში ხუთი დავიბადე.}|{მე ხუთ მაისს დავიბადე.}|Önce gün, sonra ay söylenir.
+anlat: Konuşma görevi: Ailendeki herkesin doğum gününü Gürcüce söyle ve bir doğum günü takvimi yap.
+[dene]
+sec|Eleneʼnin doğum günü hangi ayda?|nisan|mayıs;ocak;şubat|{თორმეტ აპრილს}
+sec|Luka gerçekte kaç yaşında?|on|iki buçuk;dört;yirmi dokuz|2,5 × 4 = 10
+sirala|“Benim doğum günüm beş mayısta.”|{ჩემი დაბადების დღე ხუთ მაისს არის.}|{ხუთი}|Tarihte {ხუთ}
+yaz|“Mayıs” sözcüğünü Gürcüce yaz.|{მაისი}||{მა-ი-სი}
+dinle|{მე თორმეტ აპრილს დავიბადე.}|Ben on iki nisanda doğdum.|Ben iki nisanda doğdum.;Ben on iki ağustosta doğdum.;O on iki nisanda doğdu.|{თორმეტი} on ikidir.
+[test]
+sec|Kimin doğum günü yılbaşında?|{გიორგი}|{ნინო};{ელენე};{ლუკა}|{პირველ იანვარს}
+sec|29 şubat kaç yılda bir gelir?|dört|iki;on;her yıl|{ოთხ წელიწადში მხოლოდ ერთხელ}
+dinle|{ოცდაცხრა თებერვალი}|29 şubat|19 şubat;29 eylül;20 şubat|{ოცდაცხრა} yirmi dokuzdur.
+sirala|“O gün herkes onu kutluyor.”|{იმ დღეს ყველა მას ულოცავს.}|{გილოცავ}|“O kutluyor”: {ულოცავს}
+yaz|“Ay” (takvimdeki) sözcüğünü Gürcüce yaz.|{თვე}||{თ ვ ე}
+sec|{თვე} ile {მთვარე} farkı nedir?|{თვე} takvimdeki, {მთვარე} gökteki ay|ikisi aynıdır;{თვე} gökteki, {მთვარე} takvimdeki ay;{თვე} yıl, {მთვარე} gün|Ünitenin ilk dersini anımsa.
+sec|Ninoʼnun doğum günü hangi mevsimde?|{გაზაფხული}|{ზაფხული};{შემოდგომა};{ზამთარი}|Mayıs ilkbahar ayıdır.
+esle|Ayı numarasıyla eşleştir.|{მარტი}=3;{ივნისი}=6;{სექტემბერი}=9;{დეკემბერი}=12||Yılın aylarını sırayla say.
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Ünitenin özetini oku. Sonra sevdiğin birine Gürcüce bir kutlama iletisi yaz.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Tarih;{ხუთი მაისი, ხუთ მაისს}|Doğdum;{მარტში დავიბადე}|Kutlama;{... გილოცავ!}|Dilek;{გისურვებ ...ს!}|Armağan;{მაჩუქა, გაჩუქა, აჩუქა}|Kim, kime?;{ლუკამ ნინოს}
+anlat: Türkçede “doğum günün kutlu olsun” derken gün özne olur. Gürcücede ise “sana doğum gününü kutluyorum” denir: {დაბადების დღეს გილოცავ}. Kutlayan sensin!
+orn: დედის დღეს გილოცავ, დედა! = Anneler günün kutlu olsun anne!
+orn: ბაბუამ ახალი ფეხსაცმელი მაჩუქა. = Dedem bana yeni ayakkabı armağan etti.
+orn: რა დღეს დაიბადა შენი ძმა? = Erkek kardeşin hangi gün doğdu?
+kultur: Gürcü sofrasını yöneten kişiye {თამადა} denir. Tamada sırayla barışa, konuklara, anne babalara güzel sözler söyler, sofradakiler de ona katılır. İyi bir tamada hem şiir bilir hem şaka yapar.
+soz: თამადა = tamada (sofra yöneten)
+soz: მშვიდობა = barış
+oku: დაბადების დღის ბარათი = Doğum günü kartı
+oku: ძვირფასო ბებია! = Sevgili nineciğim!
+oku: დაბადების დღეს გილოცავ! = Doğum günün kutlu olsun!
+oku: გისურვებ ჯანმრთელობას, სიხარულს და ბევრ ვარდს. = Sana sağlık, sevinç ve çok gül dilerim.
+oku: შენ მსოფლიოში საუკეთესო ხინკალს აკეთებ! = Dünyanın en iyi hinkalisini sen yapıyorsun!
+oku: გკოცნი, შენი გიორგი = Öperim, senin Giorgin
+soz: ბარათი = kart
+soz: სიხარული = sevinç
+soz: ვარდი = gül
+yanlis: {ჩემი დაბადების დღე არის მაისი ხუთი.}|{ჩემი დაბადების დღე ხუთ მაისს არის.}|Önce gün, sonra ay.
+anlat: Konuşma görevi: Bir doğum günü partisi canlandırın. Biri kapıyı açsın, konuklar kutlasın, armağan versin, doğum günü olan kişi teşekkür etsin.
+[dene]
+sec|Kart kime yazılmış?|nineye|anneye;öğretmene;Giorgiʼye|{ძვირფასო ბებია!}
+sirala|“Sana sağlık ve sevinç dilerim!”|{გისურვებ ჯანმრთელობას და სიხარულს!}|{სიხარული}|Dilenen şey {-ს} alır.
+sec|{თამადა} ne yapar?|sofrayı yönetir|yemek pişirir;dans öğretir;armağan dağıtır|Kültür kutusunda anlatıldı.
+yaz|“Pasta” değil, “armağan”! “Armağan” sözcüğünü Gürcüce yaz.|{საჩუქარი}||{სა-ჩუ-ქა-რი}
+dinle|{დედის დღეს გილოცავ!}|Anneler günün kutlu olsun!|Doğum günün kutlu olsun!;Bayramın kutlu olsun!;Yeni yılın kutlu olsun!|{დედა} anne demektir.
+[test]
+sec|“Dedem bana top armağan etti.” hangisidir?|{ბაბუამ ბურთი მაჩუქა.}|{ბაბუა ბურთი აჩუქა.};{ბაბუას ბურთს მაჩუქა.};{ბაბუამ მე ბურთს გაჩუქა.}|Veren {-მ}, “bana” {მ-}
+sec|Boşluğa ne gelir? {გისურვებ სიხარულ___!}|{ს}|{ი};{მა};{ში}|Dilenen şey {-ს} alır.
+dinle|{ახალ წელს გილოცავთ!}|Yeni yılınız kutlu olsun!|Yeni eviniz kutlu olsun!;Bayramınız kutlu olsun!;Geçen yıl güzeldi!|{წელი} yıl demektir.
+sirala|“Ben de mayısta doğdum.”|{მეც მაისში დავიბადე.}|{დაიბადა}|{მეც} ben de demektir.
+yaz|“Yıl” sözcüğünü Gürcüce yaz.|{წელი}||{წე-ლი}
+sec|{მოეწონა} ne demektir?|hoşuna gitti|unuttu;aldı;kutladı|{საჩუქარი მოეწონა} armağanı beğendi
+sec|Sınava giren arkadaşına ne dersin?|{წარმატებებს გისურვებ!}|{გემრიელად მიირთვით!};{ძილი ნებისა!};{იცოცხლე!}|“Başarılar dilerim!”
+esle|Eşleştir.|{სანთელი}=mum;{ბუშტი}=balon;{საჩუქარი}=armağan;{სტუმარი}=konuk||Doğum gününde görürsün.
+
+@@
+sec|Boşluğa ne gelir? {ბებია___ ნინოს კაბა აჩუქა.}|{მ}|{ს};{ი};{თი}|Veren kişi {-მ} alır.
+dinle|{მე ოქტომბერში დავიბადე.}|Ben ekimde doğdum.|Ben ekimde döndüm.;O ekimde doğdu.;Ben eylülde doğdum.|{ოქტომბერი} ekim demektir.
+sirala|“Öğretmen bana bir kitap verdi.”|{მასწავლებელმა ერთი წიგნი მომცა.}|{მისცა}|“Bana verdi”: {მომცა}
+sec|Yemeğe başlayanlara ne denir?|{გემრიელად მიირთვით!}|{გზა მშვიდობისა!};{ჩუმად!};{ნახვამდის!}|“Afiyet olsun!”
+yaz|“Ocak” ayını Gürcüce yaz.|{იანვარი}||{ი-ან-ვა-რი}

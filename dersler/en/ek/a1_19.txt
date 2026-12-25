@@ -1,0 +1,238 @@
+@ 1
+tablo: Masal kişileri|İyi yanı;Karşıtı|{kind};{cruel}|{brave};{scared}|{clever};{silly}|{rich};{poor}|{beautiful};{ugly}
+tablo: Kim, nerede yaşar?|Kişi;Yer|{the king};{in a palace}|{the giant};{in the mountains}|{the witch};{in the dark forest}|{the dragon};{in a cave}
+anlat: Masal kişilerinin önüne ilk kez {a}, ikinci kez {the} gelir: {There was a giant. The giant was poor.} İlkinde yeni tanışıyoruz, ikincisinde artık onu tanıyoruz.
+yanlis: {Once upon a time there was king.}|{Once upon a time there was a king.}|İlk kez söylenen tekil ada {a} gerekir.
+yanlis: {Once upon a time there is a king.}|{Once upon a time there was a king.}|Masal geçmiş zamanla anlatılır.
+soz: giant = dev
+soz: witch = cadı
+soz: forest = orman
+soz: palace = saray
+soz: treasure = hazine
+soz: poor = yoksul
+soz: rich = zengin
+soz: silly = şapşal, aptalca
+orn: The giant was poor, but he was very kind. = Dev yoksuldu ama çok iyi yürekliydi.
+orn: The witch lived in a dark forest. = Cadı karanlık bir ormanda yaşıyordu.
+orn: The prince looked for the treasure for a year. = Prens hazineyi bir yıl aradı.
+orn: The queen wasn't scared of the dragon. = Kraliçe ejderhadan korkmuyordu.
+soz: scared of = -den korkan
+[dene]
+sec|{Rich} sözcüğünün karşıtı hangisidir?|{poor}|{kind};{brave};{silly}|zengin – yoksul
+sec|Boşluğa ne gelir? {There was a dragon. ___ dragon was very small.}|{The}|{A};{An};{Some}|Artık onu tanıyoruz.
+[test]
+esle|Karşıtıyla eşleştir.|{kind}={cruel};{clever}={silly};{brave}={scared};{rich}={poor}||Masalların karşıtlıkları.
+sirala|“Dev yoksul ama iyi yürekliydi.”|{The giant was poor but kind.}|{is}|Masal geçmişle anlatılır.
+dinle|{The witch lived in a dark forest.}|Cadı karanlık bir ormanda yaşıyordu.|Cadı büyük bir sarayda yaşıyordu.;Cadı ormandan korkuyordu.;Orman çok uzaktı.|{Forest} orman demektir.
+
+@ 2
+tablo: {-er} yazım kuralları|Kural;Sıfat;Daha|çoğu;{old};{older}|{e} ile biten;{nice};{nicer}|kısa ünlü + tek ünsüz;{hot};{hotter}|{y} ile biten;{heavy};{heavier}|uzun sıfat;{difficult};{more difficult}|kural dışı;{good, bad};{better, worse}
+tablo: Karşılaştır|Cümle;Türkçe|{Yuki is as tall as Elif.};Yuki, Elif kadar uzun.|{Lucy is shorter than Jack.};Lucy, Jackʼten kısa.|{Mum is older than Uncle Ben.};Annem, Ben dayıdan büyük.
+yanlis: {more bigger}|{bigger}|{-er} ile {more} birlikte kullanılmaz.
+yanlis: {bigger from me}|{bigger than me}|“-den” anlamını {than} verir.
+yanlis: {gooder}|{better}|{Good} kural dışıdır.
+soz: older = daha yaşlı, daha büyük
+soz: younger = daha genç, daha küçük
+soz: heavier = daha ağır
+soz: easier = daha kolay
+soz: as tall as = -kadar uzun
+soz: worse = daha kötü
+orn: English is easier than maths. = İngilizce matematikten daha kolay.
+orn: My bag is heavier than yours. = Benim çantam seninkinden ağır.
+orn: Today's weather is worse than yesterday's. = Bugünkü hava dünkünden kötü.
+orn: This book is more interesting than the film. = Bu kitap filmden daha ilginç.
+kon: Sam: I'm stronger than you! = Ben senden güçlüyüm!
+kon: Jack: No, you aren't. I'm faster than you! = Hayır, değilsin. Ben senden hızlıyım!
+kon: Sam: I'm cleverer than you! = Ben senden zekiyim!
+kon: Lucy: And I'm quieter than both of you! = Ben de ikinizden sessizim!
+soz: both of you = ikiniz
+[dene]
+sec|{Hot} sözcüğünün “daha”sı hangisidir?|{hotter}|{hoter};{more hot};{hottier}|Son harf ikizlenir.
+sec|Boşluğa ne gelir? {A plane is faster ___ a train.}|{than}|{from};{as};{then}|Karşılaştırmada {than}
+[test]
+sec|Hangisi doğrudur?|{This test is more difficult than that one.}|{This test is difficulter than that one.};{This test is more difficulter than that one.};{This test is difficult than that one.}|Uzun sıfatta {more}
+yaz|{Heavy} sözcüğünün “daha” biçimini yaz.|{heavier}||{y} → {ier}
+sirala|“İngilizce matematikten daha kolay.”|{English is easier than maths.}|{more}|{easy – easier}
+
+@ 3
+tablo: Neden mi, sonuç mu?|Cümle;Türü|{I stayed at home because I was ill.};{because} + neden|{I was ill, so I stayed at home.};{so} + sonuç
+tablo: Duygu ve neden|Duygu;Neden|{I'm proud};{because I finished the book}|{I'm worried};{because I've got a test}|{I'm lonely};{because my friend isn't here}|{I'm bored};{because it's raining}
+yanlis: {Because I was ill, so I stayed at home.}|{I was ill, so I stayed at home.}|{Because} ile {so} aynı cümlede birlikte kullanılmaz.
+yanlis: {Why you are sad?}|{Why are you sad?}|Soruda {are} öne geçer.
+soz: proud = gururlu
+soz: worried = endişeli
+soz: lonely = yalnız (yalnızlık çeken)
+soz: scared = korkmuş
+soz: reason = neden
+soz: that's why = işte bu yüzden
+orn: She's proud because she can swim now. = Gururlu, çünkü artık yüzebiliyor.
+orn: The dragon was lonely, so he wrote a letter. = Ejderha yalnızdı, bu yüzden mektup yazdı.
+orn: Why are you worried? = Neden endişelisin?
+orn: It's late. That's why I'm tired. = Geç oldu. İşte bu yüzden yorgunum.
+anlat: {Because} sözcüğü “bikoz” diye okunur, vurgu ikinci hecededir. Konuşurken kısalıp yalnız “koz” gibi de duyulur.
+kon: Yuki: Why is your dog hiding under the bed, Tom? = Köpeğin neden yatağın altına saklanıyor Tom?
+kon: Tom: Because he's scared of the cat. = Çünkü kediden korkuyor.
+kon: Yuki: But your dog is bigger than the cat! = Ama köpeğin kediden büyük!
+kon: Tom: I know. Please don't tell him! = Biliyorum. Lütfen ona söyleme!
+[dene]
+sec|Tomʼun köpeği neden saklanıyor?|kediden korktuğu için|uykusu geldiği için;üşüdüğü için;oyun oynadığı için|{he's scared of the cat}
+sec|Boşluğa ne gelir? {It was dark, ___ we took a torch.}|{so}|{because};{than};{why}|Sonuç bildirir.
+[test]
+sec|Boşluğa ne gelir? {He's crying ___ he lost his ball.}|{because}|{so};{that's why};{but}|Neden bildirir.
+sirala|“Neden endişelisin?”|{Why are you worried?}|{do}|{Why} + {are} + kişi
+dinle|{She's proud of her picture.}|Resmiyle gurur duyuyor.|Resmini arıyor.;Resmi çok pahalı.;Resmi için endişeli.|{Proud} gururlu demektir.
+
+@ 4
+anlat: Ezopʼtan ikinci masal: Aslan ile fare. Küçükler de büyüklere yardım edebilir mi?
+oku: One hot day a big lion was asleep under a tree. = Sıcak bir gün büyük bir aslan ağacın altında uyuyordu.
+oku: A little mouse ran over his nose. The lion opened his eyes! = Küçük bir fare burnunun üstünden koştu. Aslan gözlerini açtı!
+oku: "Please don't eat me," said the mouse. "One day I can help you." = “Lütfen beni yeme” dedi fare. “Bir gün sana yardım edebilirim.”
+oku: The lion laughed. "You? You're smaller than my ear!" But he let her go. = Aslan güldü. “Sen mi? Kulağımdan küçüksün!” Ama onu bıraktı.
+oku: The next week the lion was in a net. He couldn't move. = Ertesi hafta aslan bir ağa düştü. Kımıldayamıyordu.
+oku: The little mouse came and cut the net with her teeth. = Küçük fare geldi ve ağı dişleriyle kesti.
+oku: "Thank you!" said the lion. "Small friends can be great friends." = “Teşekkür ederim!” dedi aslan. “Küçük dostlar büyük dost olabilir.”
+soz: asleep = uykuda
+soz: let – let = bırakmak, izin vermek – bıraktı
+soz: net = ağ
+soz: couldn't = -emedi, -emiyordu
+soz: next week = ertesi hafta, gelecek hafta
+soz: say – said = söylemek – söyledi
+tablo: Masalın basamakları|Sıra;Olay|1;{The mouse ran over the lion's nose.}|2;{The lion let her go.}|3;{The lion was in a net.}|4;{The mouse cut the net.}
+yanlis: {The lion can't move yesterday.}|{The lion couldn't move yesterday.}|{Can} fiilinin geçmişi {could}, olumsuzu {couldn't}dır.
+[dene]
+sec|Fare ağı neyle kesti?|dişleriyle|makasla;taşla;pençesiyle|{with her teeth}
+sec|Aslan ilk başta neden güldü?|fare çok küçük olduğu için|fare komik konuştuğu için;fare dans ettiği için;karnı tok olduğu için|{You're smaller than my ear!}
+[test]
+sec|Bu masalın öğüdü hangisidir?|Küçükler de yardım edebilir.|Güçlü olan hep haklıdır.;Aslana yaklaşma.;Erken uyuma.|{Small friends can be great friends.}
+sirala|“Lütfen beni yeme.”|{Please don't eat me.}|{doesn't}|Olumsuz emir: {don't}
+sec|{He couldn't move.} ne demektir?|Kımıldayamıyordu.|Kımıldamak istemedi.;Kımıldayabilir.;Taşındı.|{Couldn't}, {can't} sözcüğünün geçmişidir.
+
+@ 5
+tablo: Kafiyeli çiftler|Sözcük;Kafiyesi|{star};{are}|{high};{sky}|{bear};{chair}|{moon};{spoon}|{two};{shoe}|{eight};{gate}
+anlat: Bak: {bear} ile {chair}, {eight} ile {gate} ayrı yazılır ama aynı sesle biter. İngilizcede kafiyeyi göz değil, kulak bulur.
+yanlis: {move} – {love} (kafiyeli sanmak)|{love} – {glove}|Yazılışı aynı olan her çift kafiyeli değildir.
+soz: twinkle = pırıldamak
+soz: star = yıldız
+soz: wonder = merak etmek
+soz: above = üstünde, yukarısında
+soz: world = dünya
+soz: diamond = elmas|foto/1f48e
+soz: like = gibi; sevmek
+oku: Twinkle, twinkle, little star, = Pırılda, pırılda küçük yıldız,
+oku: How I wonder what you are! = Ne olduğunu öyle merak ediyorum ki!
+oku: Up above the world so high, = Dünyanın üstünde, öyle yüksekte,
+oku: Like a diamond in the sky. = Gökyüzünde bir elmas gibi.
+kultur: Bu ünlü çocuk şiirini İngiliz yazar Jane Taylor yazdı ve 1806ʼda {The Star} adıyla yayımlandı. Ezgisi ise eski bir Fransız şarkısından gelir. Aynı ezgiyle alfabe şarkısı da söylenir!
+orn: The sky is full of stars tonight. = Bu gece gökyüzü yıldız dolu.
+orn: I wonder what's in the box. = Kutuda ne var, merak ediyorum.
+orn: Her eyes shine like diamonds. = Gözleri elmas gibi parlıyor.
+soz: shine = parlamak
+[dene]
+sec|{High} sözcüğüyle hangisi kafiyelidir?|{sky}|{star};{night};{hat}|İkisi de “ay” sesiyle biter.
+sec|Şiirde yıldız neye benzetiliyor?|elmasa|aya;göze;lambaya|{Like a diamond in the sky.}
+[test]
+esle|Kafiyeli çiftleri eşleştir.|{moon}={spoon};{bear}={chair};{two}={shoe};{star}={are}||Kulağınla bul.
+dinle|{I wonder what's in the box.}|Kutuda ne var, merak ediyorum.|Kutuda ne olduğunu biliyorum.;Kutu çok güzel.;Kutuyu kim aldı?|{Wonder} merak etmek demektir.
+sirala|“Bu gece gökyüzü yıldız dolu.”|{The sky is full of stars tonight.}|{are}|{The sky} tekildir.
+
+@ 6
+tablo: Masal kurma kutusu|Bölüm;Seç|kahraman;{a brave mouse, a silly giant, a kind witch}|yer;{in a cold castle, in a dark forest}|istek;{He wanted a friend. She wanted to fly.}|sorun;{He was lost. The door was closed.}|yardım;{A small bird helped him.}|son;{They lived happily ever after.}
+anlat: Bir masal bir merdiven gibidir: Kahraman ister, dener, zorlanır, yardım bulur, başarır. Kutudan birer söz seç, basamakları doldur.
+yanlis: {Suddenly he sees a dragon.} (geçmiş masalda)|{Suddenly he saw a dragon.}|Masal boyunca aynı zamanı koru.
+soz: want – wanted = istemek – istedi
+soz: hear – heard = duymak – duydu
+soz: open = açmak; açık
+soz: spell = büyü
+soz: lost = kaybolmuş
+soz: after that = ondan sonra
+orn: Suddenly she heard a noise. = Birden bir gürültü duydu.
+orn: After that, the giant wasn't lonely. = Ondan sonra dev yalnız değildi.
+orn: He wanted to be a bird. = Kuş olmak istiyordu.
+orn: The door was closed, but the window was open. = Kapı kapalıydı ama pencere açıktı.
+oku: Once upon a time there was a witch. Her spells were terrible! = Bir varmış bir yokmuş, bir cadı varmış. Büyüleri berbatmış!
+oku: She wanted a cat, but she got a hat. = Kedi istemiş ama şapka çıkmış.
+oku: She wanted a house, but she got a mouse. = Ev istemiş ama fare çıkmış.
+oku: One day a boy laughed. "Your spells rhyme! You aren't a bad witch. You're a poet!" = Bir gün bir çocuk gülmüş. “Büyülerin kafiyeli! Sen kötü bir cadı değilsin. Sen bir şairsin!”
+oku: After that, she wrote funny poems, and everybody loved them. = Ondan sonra komik şiirler yazmış ve herkes çok sevmiş.
+soz: poet = şair
+soz: poem = şiir
+[dene]
+sec|Cadı ev isteyince ne çıktı?|fare|şapka;kedi;kuş|{house – mouse} kafiyelidir.
+sec|Çocuk cadıya ne dedi?|şair olduğunu|kötü olduğunu;kaybolduğunu;güzel olduğunu|{You're a poet!}
+[test]
+sec|{Hear} fiilinin geçmişi hangisidir?|{heard}|{heared};{hear};{hard}|Kural dışıdır.
+sirala|“Birden bir gürültü duydu.”|{Suddenly she heard a noise.}|{hears}|Masal geçmişle anlatılır.
+sec|Cadının büyülerindeki kural neydi?|istediğiyle kafiyeli bir şey çıkıyordu|hep hayvan çıkıyordu;hep büyük şey çıkıyordu;hiçbir şey çıkmıyordu|{cat – hat, house – mouse}
+
+@ 7|Konuşma|Masal tiyatrosu: Köprüdeki keçiler
+anlat: Eski bir Kuzey masalını üç kişiyle canlandırın. Küçük keçinin sesi ince, büyük keçininki kalın, köprü devininki korkunç olsun!
+kon: Troll: Who's walking on my bridge? = Köprümde kim yürüyor?
+kon: Small goat: It's only me, the small goat. Please don't eat me! = Yalnız ben, küçük keçi. Lütfen beni yeme!
+kon: Small goat: My brother is coming. He's bigger than me! = Ağabeyim geliyor. O benden büyük!
+kon: Troll: Good! Then I'm going to wait for him. = Güzel! O zaman onu bekleyeceğim.
+kon: Big goat: Hello! Did you wait for me? = Merhaba! Beni mi bekledin?
+kon: Troll: Yes! I'm going to eat you! = Evet! Seni yiyeceğim!
+kon: Big goat: Look at my horns. They're bigger than your nose! = Boynuzlarıma bak. Senin burnundan büyükler!
+kon: Troll: Oh dear. I'm going to have soup today! = Eyvah. Ben bugün çorba içeceğim!
+soz: troll = köprü devi (masal yaratığı)
+soz: goat = keçi|foto/1f410
+soz: scene = sahne
+soz: actor = oyuncu
+tablo: Oyuncuya yönergeler|İngilizce;Türkçe|{loudly};yüksek sesle|{quietly};sessizce|{slowly};yavaşça|{angrily};kızgınca|{happily};mutlulukla
+yanlis: {He speaks loud and angry way.}|{He speaks loudly and angrily.}|İşi anlatan sözcük çoğunlukla {-ly} alır.
+anlat: Konuşma görevi: Rolleri değiştirin. Sonra yeni bir hayvan ekleyin: En büyük keçiden sonra köprüye kim gelir?
+[dene]
+sec|Küçük keçi devden nasıl kurtuldu?|daha büyük kardeşini söyleyerek|koşarak;uçarak;çorba vererek|{He's bigger than me!}
+sec|Dev sonunda ne yiyecek?|çorba|küçük keçi;büyük keçi;ot|{I'm going to have soup today!}
+dinle|{Who's walking on my bridge?}|Köprümde kim yürüyor?|Köprüm nerede?;Köprüyü kim yaptı?;Kim köprüden düştü?|{Bridge} köprü demektir.
+sirala|“O benden büyük.”|{He is bigger than me.}|{from}|{Than} -den demektir.
+yaz|“Keçi” sözcüğünü İngilizce yaz.|{goat}||{oa} ile yazılır.
+[test]
+sec|{Angrily} nasıl demektir?|kızgınca|açça;yavaşça;üzgünce|{angry} + {-ly}
+sec|Büyük keçinin boynuzları neden büyük?|devin burnundan büyük|köprüden büyük;kardeşinden büyük;ağaçtan büyük|{bigger than your nose}
+dinle|{I'm going to wait for him.}|Onu bekleyeceğim.|Onu bekledim.;O beni bekliyor.;Onu yiyeceğim.|{Wait for} beklemek demektir.
+sirala|“Beni mi bekledin?”|{Did you wait for me?}|{waited}|{Did} + yalın fiil
+yaz|“Köprü” sözcüğünü İngilizce yaz.|{bridge}||{bri-dge}
+sec|Sessizce söylenecek satırın yanına ne yazılır?|{quietly}|{loudly};{angrily};{quickly}|{Quiet} sessiz demektir.
+sec|{It's only me.} ne demektir?|Yalnız benim.|Yalnızım.;Bu benim değil.;Bana benziyor.|{Only} yalnızca demektir.
+esle|Sıfatı zarfıyla eşleştir.|{slow}={slowly};{happy}={happily};{good}={well};{angry}={angrily}||{Good} kural dışıdır.
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Ünitenin özetini oku. Sonra bu gece birine İngilizce masal anlat. Beş cümle yeter!
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Başlangıç;{Once upon a time there was ...}|Karşılaştırma;{bigger than, more beautiful than}|Neden, sonuç;{because, so}|Sıra;{One day ... Suddenly ... In the end ...}|Bitiş;{They lived happily ever after.}|Kafiye;{star – are, cat – hat}
+anlat: Türkçe masal “-miş” ile anlatılır. İngilizcede masal için ayrı bir ek yoktur, düz geçmiş zaman kullanılır: {She lived in a castle} hem “yaşadı” hem “yaşarmış” diye çevrilir.
+orn: The princess was cleverer than the king. = Prenses kraldan daha akıllıymış.
+orn: The giant was tired, so he sat on a hill. = Dev yorgunmuş, bu yüzden bir tepeye oturmuş.
+orn: In the end, they found the treasure. = Sonunda hazineyi bulmuşlar.
+soz: sit – sat = oturmak – oturdu
+kultur: Beatrix Potter, Tavşan Peterʼın öyküsünü ({The Tale of Peter Rabbit}) önce hasta bir çocuğa resimli mektup olarak yazdı. Kitap 1902ʼde yayımlandı ve bugün dünyanın en çok okunan çocuk kitaplarından biri.
+soz: tale = masal, öykü
+kon: Lucy: Dad, can you tell me a story? = Baba, bana masal anlatır mısın?
+kon: Dad: OK. Once upon a time there was a girl. Her name was Lucy. = Peki. Bir varmış bir yokmuş, bir kız varmış. Adı Lucyʼymiş.
+kon: Lucy: That's me! Was I a princess? = Bu benim! Prenses miymişim?
+kon: Dad: No, you were a dragon. You ate everything in the fridge. = Hayır, ejderhaymışsın. Buzdolabındaki her şeyi yemişsin.
+kon: Lucy: Dad! That was Jack! = Baba! O Jackʼti!
+yanlis: {She was more clever and more kinder.}|{She was cleverer and kinder.}|{More} ile {-er} birlikte kullanılmaz.
+anlat: Yazma görevi: Bildiğin bir Keloğlan masalını İngilizceye taşı. Adını çevirme, onun nasıl biri olduğunu anlat: {Keloğlan was poor, but he was very clever.}
+[dene]
+sec|“Prenses kraldan daha akıllıymış.” hangisidir?|{The princess was cleverer than the king.}|{The princess was more cleverer from the king.};{The princess is clever than king.};{The princess was as clever from the king.}|{-er} + {than}
+sec|Babaya göre Lucy masalda neydi?|ejderha|prenses;cadı;kraliçe|{you were a dragon}
+sirala|“Bana masal anlatır mısın?”|{Can you tell me a story?}|{say}|{Tell me} bana anlat demektir.
+yaz|“Kral” sözcüğünü İngilizce yaz.|{king}||{ng} ile biter.
+dinle|{In the end, they found the treasure.}|Sonunda hazineyi bulmuşlar.|Önce hazineyi aramışlar.;Hazineyi kaybetmişler.;Hazine çok uzaktaymış.|{In the end} sonunda demektir.
+[test]
+sec|{She lived in a castle.} masalda nasıl çevrilir?|Bir şatoda yaşarmış.|Bir şatoda yaşayacak.;Bir şatoda yaşıyor.;Şatosu yokmuş.|Masal dili “-miş”tir.
+sirala|“Dev yorgundu, bu yüzden oturdu.”|{The giant was tired, so he sat down.}|{because}|{So} sonuç bildirir.
+dinle|{Mine is better than yours.}|Benimki seninkinden iyi.|Seninki benimkinden iyi.;Benimki seninki gibi.;İkisi de iyi.|{Better} daha iyi demektir.
+sec|Hangi çift kafiyelidir?|{eight – gate}|{love – move};{star – bear};{high – hill}|Kulağınla dinle.
+yaz|“Çünkü” sözcüğünü İngilizce yaz.|{because}||{be-cause}
+sec|Tavşan Peterʼın öyküsü ilk başta neydi?|bir mektup|bir şarkı;bir film;bir oyun|Kültür kutusunda anlatıldı.
+sec|Boşluğa ne gelir? {My soup is ___ than yours.} (daha sıcak)|{hotter}|{hot};{hoter};{more hot}|Son harf ikizlenir.
+esle|Fiili geçmişiyle eşleştir.|{hear}={heard};{sit}={sat};{tell}={told};{say}={said}||Masalların dört düzensiz fiili.
+
+@@
+sec|Boşluğa ne gelir? {Yuki is ___ tall as Elif.}|{as}|{than};{more};{so}|{as ... as} kadar demektir.
+dinle|{The poor boy found a treasure.}|Yoksul çocuk bir hazine buldu.|Zengin çocuk bir hazine arıyordu.;Yoksul çocuk hazineyi kaybetti.;Çocuk hazineden korktu.|{Poor} yoksul demektir.
+sirala|“Tren otobüsten daha pahalı.”|{The train is more expensive than the bus.}|{from}|Uzun sıfatta {more}
+sec|{They lived happily ever after.} masalın neresinde söylenir?|sonunda|başında;ortasında;adında|“Sonsuza dek mutlu yaşamışlar.”
+yaz|{Good} sözcüğünün “daha” biçimini yaz.|{better}||Kural dışıdır.
