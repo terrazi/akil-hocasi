@@ -16,7 +16,7 @@ COZ='''window.coz=async(kok,ders,V,ops)=>{const o={ders:0,soru:0,kotu:[],tasan:[
 async def m():
     async with async_playwright() as p:
         b=await p.chromium.launch(); g=await b.new_page(viewport=dict(width=360,height=740)); er=[]; g.on('pageerror',lambda e:er.append(str(e)[:200]))
-        await g.goto('file:///home/claude/dil/program/onizleme/Gürcü alfabesi bölümü.html'); await g.evaluate('()=>{'+COZ+";Ses.cal=async()=>{await 0;return true};window.V0={harfSes:()=>'',harf:{},resim:()=>'data:image/gif;base64,R0lGODlhAQABAAAAACw=',ses:()=>'x',sozSes:()=>'x',sozluk:{}}}")
+        await g.goto('file:///home/claude/dil/program/cikti/index.html'); await g.evaluate('()=>{'+COZ+";Ses.cal=async()=>{await 0;return true};window.V0={harfSes:()=>'',harf:{},resim:()=>'data:image/gif;base64,R0lGODlhAQABAAAAACw=',ses:()=>'x',sozSes:()=>'x',sozluk:{}}}")
         for d in('ka','en'):
             L=[]
             for f in sorted(glob.glob(f'/home/claude/dil/program/veri/ders/{d}_{DZ}_*.json')):

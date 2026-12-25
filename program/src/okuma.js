@@ -7,7 +7,7 @@ function Okuma(kok, T, V, o) {
   const dg = h('div', { class: 'dug5' }, kok), bHep = h('button', { class: 'ana', 'data-is': 'hepsi' }, dg), bTr = h('button', { 'data-is': 'turkce' }, dg); bHep.onclick = function () { if (calan) dur(); else hepsi(0); }; bTr.onclick = function () { tr = !tr; Depo.yaz('okutr_' + dil, tr ? 1 : 0); durum(); };
   const g = h('div', { class: 'metin5' }, kok), C = T.c.map(function (c, i) {
     const s = h('div', { class: 'cum5', 'data-i': i }, g), ses = simgeli(h('button', { class: 'ses5', 'data-is': 'cumle', 'aria-label': (i + 1) + '. cümleyi dinle ve Türkçesini gör' }, s), 'ses'), p = h('p', { lang: dil }, h('div', {}, s)); const W = []; c[0].split(/(\s+)/).forEach(function (t) { if (!t.trim()) { p.append(t); return; } const g = h('span', { class: 'by5' }, p); let son = 0; t.replace(RX, function (w, yer) { if (yer > son) g.append(t.slice(son, yer)); const b = h('button', { class: 'w5', 'data-w': w }, g, w), k = W.length; b.onclick = function () { sozcuk(i, k); }; W.push(b); son = yer + w.length; return w; }); if (son < t.length) g.append(t.slice(son)); });   /* noktalama sözcükten kopmasın */
-    const t = h('p', { class: 'tr5' }, p.parentNode, c[1]); ses.onclick = function () { dur(); s.classList.toggle('acik5', true); cumle(i); }; return { e: s, W: W, t: t, ses: ses };
+    const t = h('p', { class: 'tr5' }, p.parentNode, c[1]); ses.onclick = function () { dur(); if (!o.soru) s.classList.add('acik5'); cumle(i); }; return { e: s, W: W, t: t, ses: ses };
   });
   const alt = h('div', { class: 'alt5', role: 'status', hidden: '' }, kok);
   function durum() { kok.classList.toggle('tr-acik', tr); bTr.textContent = tr ? 'Türkçesini gizle' : 'Türkçesini göster'; bTr.setAttribute('aria-pressed', String(tr)); simgeli(bHep, calan ? 'durdur' : 'oynat', calan ? 'Durdur' : 'Baştan dinle'); }
@@ -37,6 +37,6 @@ function Okuma(kok, T, V, o) {
   const sr = h('section', { class: 'sor5' }, kok); let dogru = 0, kalan = T.q.length; if (T.q.length) h('h2', {}, sr, 'Anladın mı?');
   T.q.forEach(function (q, n) { const s = h('div', { class: 'soru5' }, sr); parcala(h('p', {}, s, n + 1 + '. '), q.s); const S_ = OY.kar([q.d].concat(q.y)), k = h('div', { class: 'siklar' }, s); S_.forEach(function (y) { const b = h('button', { 'data-d': y === q.d ? 1 : 0 }, k); parcala(b, y); b.onclick = function () { for (const z of k.children) { z.disabled = true; if (z.dataset.d === '1') z.classList.add('ok'); } if (y === q.d) dogru++; else b.classList.add('yan'); if (!--kalan) { sonuc.textContent = T.q.length + ' sorudan ' + dogru + ' doğru.'; if (o.bitti) o.bitti(dogru, T.q.length); } }; }); });
   const sonuc = h('p', { class: 'son5', 'aria-live': 'polite' }, sr); if (o.sonraki) { const b = h('button', { class: 'ana', 'data-is': 'sonraki' }, h('div', { class: 'dug5' }, kok), 'Sonraki metin'); b.onclick = o.sonraki; }
-  if (o.sade) { bas.remove(); sr.remove(); if (T.c.length < 2) bHep.remove(); }
+  if (o.sade) { bas.remove(); sr.remove(); if (T.c.length < 2) bHep.remove(); } if (o.soru) { dg.remove(); tr = false; }
   durum(); return { hepsi: hepsi, sozcuk: sozcuk, C: C, T: T, kapat: function () { calan = 0; no++; Ses.dur(); }, geri: function () { if (alt.hidden) return false; kapatAlt(); return true; } };
 }

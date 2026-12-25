@@ -1,0 +1,225 @@
+@ 1
+anlat: Tanışırken sıra hep aynıdır: selam ver, adını söyle, karşındakinin adını sor, {Nice to meet you} de, sonra nereli olduğunu sor.
+tablo: Tanışma adımları|Adım;Sen;Yanıt|Ad;{What's your name?};{I'm Elif.}|Memnunluk;{Nice to meet you.};{Nice to meet you, too.}|Ülke;{Where are you from?};{I'm from Turkey.}|Şehir;{Where in Turkey?};{I'm from Izmir.}
+yanlis: {I from Turkey.}|{I'm from Turkey.}|“Türkiyeʼdenim” derken {am} unutulmaz.
+yanlis: {I'm from the Turkey.}|{I'm from Turkey.}|Ülke adlarının çoğunun önüne {the} gelmez.
+soz: this is = bu (birini tanıtırken)
+soz: friend = arkadaş
+soz: city = şehir
+soz: near = yakın
+orn: This is my friend, Elif. = Bu arkadaşım Elif.
+orn: I'm from Ankara. It's a big city. = Ankaraʼdanım. Büyük bir şehir.
+orn: Where in England are you from? = İngiltereʼnin neresindensin?
+orn: I'm from a small town near Oxford. = Oxford yakınında küçük bir kasabadanım.
+soz: town = kasaba
+kon: Jack: Mum, this is Elif. She's from Turkey. = Anne, bu Elif. Türkiyeʼden.
+kon: Mum: Hello, Elif! Nice to meet you. = Merhaba Elif! Memnun oldum.
+kon: Elif: Nice to meet you, too, Mrs Hill. = Ben de memnun oldum Bayan Hill.
+kon: Mum: Where in Turkey are you from? = Türkiyeʼnin neresindensin?
+kon: Elif: I'm from Trabzon. It's near the sea. = Trabzonʼdanım. Denize yakın.
+soz: sea = deniz
+[dene]
+sec|Bir arkadaşını annene tanıtıyorsun. Nasıl başlarsın?|{This is my friend.}|{Where is my friend?};{I'm my friend.};{She from my friend.}|Tanıtırken {This is ...} denir.
+sirala|“Nerelisin?”|{Where are you from?}|{is}|{From} sona gelir.
+[test]
+sec|{Nice to meet you.} sözüne ne yanıt verirsin?|{Nice to meet you, too.}|{I'm from London.};{Yes, I am.};{Good night.}|{Too} “ben de” anlamını katar.
+sec|Hangi cümle doğrudur?|{She's from Turkey.}|{She from Turkey.};{She's from the Turkey.};{She's Turkey from.}|{She's} + {from} + ülke
+dinle|{I'm from a small town.}|Küçük bir kasabadanım.|Büyük bir şehirdenim.;Şehrin nerede?;Küçük bir evim var.|{Town} kasaba demektir.
+
+@ 2
+tablo: {Be} fiilinin çoğulu|Kişi;Uzun;Kısa;Olumsuz;Soru|biz;{we are};{we're};{we aren't};{Are we ...?}|siz;{you are};{you're};{you aren't};{Are you ...?}|onlar;{they are};{they're};{they aren't};{Are they ...?}
+anlat: Birden çok kişi ya da eşyadan söz ederken adın sonuna {-s} gelir: {a friend} → {friends}, {a book} → {books}. Çoğulda {a} kullanılmaz.
+yanlis: {We are a students.}|{We are students.}|Çoğulda {a} ya da {an} olmaz.
+yanlis: {They is my friends.}|{They are my friends.}|{They} ile her zaman {are} gelir.
+soz: friends = arkadaşlar
+soz: brother = erkek kardeş, ağabey
+soz: sister = kız kardeş, abla
+soz: here = burada
+soz: together = birlikte
+orn: Tom and I are friends. = Tomʼla ben arkadaşız.
+orn: Emma and Jack are here. They're early. = Emma ile Jack burada. Erken geldiler.
+orn: Are you brothers? = Kardeş misiniz?
+orn: We aren't from London. We're from York. = Londraʼdan değiliz. Yorkʼtanız.
+orn: The books are on the desk. = Kitaplar sıranın üstünde.
+anlat: İki kişi adı yan yana gelince hangi sözcüğü kullanacağını şöyle bul: “Emma ve Jack” = onlar = {they}. “Tom ve ben” = biz = {we}.
+[dene]
+sec|{Emma and Tom} yerine hangi sözcük gelir?|{they}|{we};{she};{he}|İki kişi, ben içinde değilim: {they}.
+sec|{My sister and I} yerine hangi sözcük gelir?|{we}|{they};{she};{you}|İçinde ben de varım: {we}.
+[test]
+sirala|“Onlar öğretmen değil.”|{They aren't teachers.}|{a}|Çoğulda {a} olmaz.
+sec|Boşluğa ne gelir? {Tom and Emma ___ here.}|{are}|{is};{am};{be}|İki kişi olduğu için {are}.
+dinle|{Are you brothers?}|Kardeş misiniz?|Kardeşin nerede?;Siz arkadaşsınız.;Onlar kardeş.|{Brothers} sonundaki {-s} çoğul yapar.
+
+@ 3
+anlat: Ülke ile milliyet adı arasında birkaç sık düzen vardır. Sondaki eke bakarak kolayca öğrenebilirsin.
+tablo: Ülke ve milliyet|Ek;Ülke;Milliyet, dil|{-ish};{Turkey};{Turkish}|{-ish};{Spain};{Spanish}|{-an};{Germany};{German}|{-ian};{Italy};{Italian}|{-ese};{Japan};{Japanese}|farklı;{France};{French}
+yanlis: {I'm Turkey.}|{I'm Turkish.}|{Turkey} ülkedir. Kendin için {Turkish} dersin.
+yanlis: {I speak turkish.}|{I speak Turkish.}|Dil ve milliyet adları büyük harfle başlar.
+soz: Italy = İtalya
+soz: Italian = İtalyan, İtalyanca
+soz: Spain = İspanya
+soz: Spanish = İspanyol, İspanyolca
+soz: France = Fransa
+soz: French = Fransız, Fransızca
+soz: flag = bayrak
+soz: speak = konuşmak (dil)
+orn: I speak Turkish and English. = Türkçe ve İngilizce konuşurum.
+orn: Marco is Italian. He's from Rome. = Marco İtalyan. Romaʼdan.
+orn: Is she French? No, she's Spanish. = O Fransız mı? Hayır, İspanyol.
+orn: The Turkish flag is red and white. = Türk bayrağı kırmızı ve beyazdır.
+kultur: {English} yalnız İngilterelileri anlatır. İskoçyalı birine {Scottish}, Gallerli birine {Welsh} denir. Emin değilsen bütün Birleşik Krallık için {British} diyebilirsin.
+[dene]
+sec|Boşluğa ne gelir? {Marco is from Italy. He is ___.}|{Italian}|{Italy};{Italish};{Italiese}|{Italy} → {Italian}
+sec|Hangi yazım doğrudur?|{I speak English.}|{I speak english.};{i speak English.};{I Speak english.}|Hem {I} hem dil adı büyük harflidir.
+[test]
+sec|{Spain} ülkesinden biri hangisidir?|{Spanish}|{Spainese};{Spain};{Spanian}|{-ish} ekini alır.
+dinle|{I speak Turkish and English.}|Türkçe ve İngilizce konuşurum.|Türkiyeʼden ve İngiltereʼden geliyorum.;Türkçe konuşur musun?;İngilizce öğretmeniyim.|{Speak} bir dili konuşmak demektir.
+esle|Ülkeyi milliyetiyle eşleştir.|{France}={French};{Japan}={Japanese};{Germany}={German};{Turkey}={Turkish}||{French} öteki düzenlere uymaz, ezberle.
+
+@ 4
+tablo: Soru sözcükleri|Sözcük;Ne sorar?;Örnek|{What};eşya, ad;{What is this?}|{Where};yer;{Where is Tom?}|{Who};kişi;{Who is she?}|{How};hâl;{How are you?}|{How old};yaş;{How old are you?}
+anlat: Yanıta bak, soru sözcüğünü bul. Yanıt bir kişiyse {who}, bir yerse {where}, bir eşyaysa {what} gerekir.
+yanlis: {Where you are from?}|{Where are you from?}|Soru sözcüğünden sonra önce {are} ya da {is}, sonra kişi gelir.
+soz: how old = kaç yaşında
+soz: that = şu, o
+soz: under = altında
+soz: in = içinde
+soz: on = üstünde
+orn: How old are you? I'm ten. = Kaç yaşındasın? On yaşındayım.
+orn: What's that? It's a clock. = Şu ne? Bir saat.
+orn: Where are my glasses? They're on your head! = Gözlüğüm nerede? Başının üstünde!
+orn: Who are they? They're my cousins. = Onlar kim? Kuzenlerim.
+soz: glasses = gözlük|foto/1f453
+soz: cousin = kuzen
+anlat: {Glasses} tek bir eşya olsa da İngilizcede hep çoğuldur, bu yüzden {are} ile kullanılır.
+[dene]
+sec|Yanıt {He's my brother.} ise soru hangisidir?|{Who is he?}|{Where is he?};{What is it?};{How is he?}|Yanıt bir kişiyi tanıtıyor.
+sec|Yanıt {It's under the chair.} ise soru hangisidir?|{Where is my bag?}|{What is my bag?};{Who is my bag?};{How old is my bag?}|Yanıt bir yer bildiriyor.
+[test]
+sirala|“Kaç yaşındasın?”|{How old are you?}|{is}|{How old} birlikte kullanılır.
+sec|Boşluğa ne gelir? {___ is that girl? She's Emma.}|{Who}|{What};{Where};{How}|Kişi soruluyor.
+dinle|{Where are my glasses?}|Gözlüğüm nerede?|Bu gözlük kimin?;Gözlüğün var mı?;Bu ne gözlüğü?|{Glasses} çoğul olduğu için {are} gelir.
+
+@ 5
+anlat: Alıştırmayı aynanın karşısında yap. {V} derken üst dişlerin alt dudağına değmeli. {W} derken dudakların küçük bir halka olmalı, dişlerin görünmemeli.
+tablo: {V} ve {W} çiftleri|{v};Türkçe;{w};Türkçe|{vet};veteriner;{wet};ıslak|{vest};atlet, yelek;{west};batı|{very};çok;{well};iyi
+soz: very = çok
+soz: well = iyi
+soz: west = batı
+soz: vegetable = sebze|foto/1f966
+soz: visitor = ziyaretçi
+soz: wall = duvar
+soz: warm = ılık, sıcak
+orn: Vera is a very good vet. = Vera çok iyi bir veteriner.
+orn: The water is warm. = Su ılık.
+orn: We want seven violets. = Yedi menekşe istiyoruz.
+orn: What's on the wall? = Duvarda ne var?
+anlat: Bazı sözcüklerde {w} yazılır ama okunmaz: {who, write, two}. Bunları sesleriyle birlikte ezberle.
+soz: two = iki
+soz: write = yazmak
+yanlis: {vater}|{water}|{W} yerine “v” dersen sözcük değişmiş gibi duyulur.
+[dene]
+dinle|{wet}|ıslak|veteriner;su;batı|{Wet} ıslak, {vet} veterinerdir.
+sec|Hangisinde {w} okunmaz?|{write}|{water};{window};{warm}|{Write}, {who} ve {two} sözcüklerinde {w} sessizdir.
+[test]
+dinle|{vet}|veteriner|ıslak;pencere;duvar|{V} sesinde diş dudağa değer.
+sec|{W} sesini çıkarırken ne yaparsın?|dudaklarımı yuvarlarım|dişimi dudağıma değdiririm;dilimi ısırırım;ağzımı kapatırım|“U” der gibi başlarsın.
+sirala|“Su ılık.”|{The water is warm.}|{are}|{Water} tekildir.
+
+@ 6
+anlat: İkinci parça: Elif annesine kısa bir ileti yazıyor. Kısa cümlelerle nasıl anlattığına dikkat et.
+oku: Hi, Mum! I'm at school now. = Selam anne! Şimdi okuldayım.
+oku: My new school is big, and my classroom is warm. = Yeni okulum büyük, sınıfım da sıcak.
+oku: My friends are very nice. = Arkadaşlarım çok iyi.
+oku: Jack is eleven, and Yuki is twelve. = Jack on bir yaşında, Yuki on iki.
+oku: Their English is very good. My English is not bad! = Onların İngilizcesi çok iyi. Benim İngilizcem fena değil!
+oku: How are you and Dad? Love, Elif = Sen ve babam nasılsınız? Sevgiler, Elif
+soz: now = şimdi
+soz: nice = iyi, hoş
+soz: their = onların
+soz: love = sevgi, sevgiler
+anlat: Yakınlarına yazdığın iletiyi {Love} ile bitirebilirsin. Arkadaşa yazarken {See you soon} da olur.
+[dene]
+sec|Elif iletiyi nereden yazıyor?|okuldan|evden;parktan;otobüsten|{I'm at school now.}
+sec|Kim on bir yaşında?|{Jack}|{Yuki};{Elif};{Mr Evans}|{Jack is eleven.}
+[test]
+sec|Elifʼin İngilizcesi nasıl?|fena değil|çok kötü;çok iyi;hiç yok|{My English is not bad!}
+sec|{Their} ne demektir?|onların|benim;senin;bizim|{They} onlar, {their} onların.
+dinle|{My friends are very nice.}|Arkadaşlarım çok iyi.|Arkadaşlarım çok komik.;Arkadaşım nerede?;Yeni arkadaşlarım var.|{Nice} iyi, hoş demektir.
+
+@ 7|Yazma|Tanışma kartım
+anlat: Bu derste kendini tanıtan bir kart yazacaksın. Önce örnek kartı dinle, sonra kalıba kendi bilgilerini koy.
+oku: Hello! My name is Elif Kaya. = Merhaba! Benim adım Elif Kaya.
+oku: I'm twelve years old. = On iki yaşındayım.
+oku: I'm from Trabzon, Turkey. = Trabzonʼdanım, Türkiye.
+oku: I'm Turkish, and I speak Turkish and English. = Türkʼüm, Türkçe ve İngilizce konuşurum.
+oku: I'm a student at Hill School. = Hill Okuluʼnda öğrenciyim.
+oku: This is my friend, Yuki. She's from Japan. = Bu arkadaşım Yuki. Japonyaʼdan.
+tablo: Kart kalıbı|Bilgi;Kalıp|Ad;{My name is ...}|Yaş;{I'm ... years old.}|Yer;{I'm from ...}|Milliyet;{I'm ...}|Dil;{I speak ...}|Okul ya da iş;{I'm a student at ...}
+anlat: Yazım kuralları: Cümle büyük harfle başlar, nokta ile biter. {I}, kişi, şehir, ülke, dil ve milliyet adları her zaman büyük harflidir.
+yanlis: {i'm from izmir.}|{I'm from Izmir.}|{I} ve şehir adı büyük harfle yazılır.
+yanlis: {I'm ten years.}|{I'm ten years old.}|Ya {I'm ten} ya da {I'm ten years old} denir.
+soz: years old = yaşında
+soz: eleven = on bir
+soz: twelve = on iki
+soz: surname = soyadı
+soz: first name = ad
+kultur: İngilizce formlarda {First name} adın, {Surname} ya da {Last name} soyadın içindir. Tarih yazılırken önce gün, sonra ay gelir. Bu, Türkçedeki sırayla aynıdır.
+anlat: Kartını deftere yaz, sonra büyük harfleri ve noktaları bir kez daha denetle. En sonunda bakmadan yüksek sesle söyle.
+[dene]
+sirala|“On yaşındayım.”|{I'm ten years old.}|{is}|{years old} birlikte kullanılır.
+sec|Hangi yazım doğrudur?|{I'm from Ankara.}|{I'm from ankara.};{i'm from Ankara.};{I'm From Ankara.}|{I} ve şehir adı büyük harflidir.
+sec|Formda {Surname} yazan yere ne yazarsın?|soyadımı|adımı;yaşımı;okulumu|{First name} ad, {Surname} soyadıdır.
+yaz|Kartına ülkeni yazacaksın: “-den, -dan” sözcüğünü İngilizce yaz.|{from}||{from Turkey}
+dinle|{I'm a student at Hill School.}|Hill Okuluʼnda öğrenciyim.|Hill Okuluʼnda öğretmenim.;Hill Okulu nerede?;Okulum Hillʼde değil.|{At} burada “-de, -da” demektir.
+[test]
+sec|Elif kaç dil konuşuyor?|iki|bir;üç;dört|{I speak Turkish and English.}
+sec|Hangi cümle doğrudur?|{I'm eleven years old.}|{I'm eleven years.};{I have eleven years.};{I'm eleven old.}|Yaş söylerken {be} fiili kullanılır.
+sirala|“Türkçe ve İngilizce konuşurum.”|{I speak Turkish and English.}|{am}|{Speak} zaten fiildir, {am} gerekmez.
+yaz|“Ad” sözcüğünü İngilizce yaz.|{name}||{My name is ...}
+sec|Hangi sözcük her zaman büyük harfle yazılır?|{I}|{my};{you};{he}|“Ben” anlamındaki {I} her yerde büyüktür.
+dinle|{This is my friend, Yuki.}|Bu arkadaşım Yuki.|Yuki benim kız kardeşim.;Bu Yukiʼnin arkadaşı.;Yuki nerede?|Birini tanıtırken {This is} denir.
+sec|Boşluğa ne gelir? {She ___ from Japan.}|{is}|{am};{are};{from}|{She} ile {is} kullanılır.
+esle|Eşleştir.|{first name}=ad;{surname}=soyadı;{country}=ülke;{city}=şehir||Formlarda bu sözcükleri görürsün.
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Ünitenin özetini oku ve her satır için kendi cümleni söyle.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Nereli?;{Where are you from? I'm from ...}|Çoğul kişiler;{we are, you are, they are}|Milliyet;{Turkish, English, Japanese}|Soru sözcükleri;{what, where, who, how old}|Ses;{v} ve {w}
+anlat: Çeviride en sık unutulan şey {are} ve {is} sözcükleridir. Türkçe cümlede görünmezler: “Onlar arkadaş.” derken bir fiil yok gibi durur ama İngilizcesi {They are friends.} olur.
+orn: They are my new friends. = Onlar yeni arkadaşlarım.
+orn: Where is your teacher from? = Öğretmenin nereli?
+orn: We're Turkish, but our friend is Italian. = Biz Türkʼüz ama arkadaşımız İtalyan.
+orn: Who is that? That's my cousin. = Şu kim? Kuzenim.
+soz: but = ama
+soz: our = bizim
+kon: Teacher: Good afternoon! Are you two new students? = Tünaydın! Siz ikiniz yeni öğrenci misiniz?
+kon: Elif: Yes, we are. I'm Elif, and this is Yuki. = Evet, öyleyiz. Ben Elif, bu da Yuki.
+kon: Teacher: Nice to meet you both. Are you sisters? = İkinizle de tanıştığıma memnun oldum. Kardeş misiniz?
+kon: Yuki: No, we aren't! We're friends. = Hayır, değiliz! Biz arkadaşız.
+kon: Teacher: Where are you from, Yuki? = Nerelisin Yuki?
+kon: Yuki: I'm from Japan, but Elif is from Turkey. = Ben Japonyaʼdanım ama Elif Türkiyeʼden.
+soz: both = ikisi de, ikiniz de
+yanlis: {We from Turkey.}|{We're from Turkey.}|{We are} ya da {we're} gerekir.
+anlat: Konuşma görevi: Üç kişilik bir tanışma sahnesi kur. İki arkadaşını birbirine tanıt: {Tom, this is Elif. Elif, this is Tom.}
+[dene]
+sirala|“Onlar benim arkadaşlarım.”|{They are my friends.}|{is}|{They} ile {are} gelir.
+sec|“Öğretmenin nereli?” hangisidir?|{Where is your teacher from?}|{Where your teacher is from?};{From where your teacher?};{Who is your teacher?}|{Where} + {is} + kişi + {from}
+sec|Elif ile Yuki kardeş mi?|hayır, arkadaşlar|evet, kardeşler;hayır, kuzenler;evet, ikizler|{We're friends.}
+yaz|“Biz” sözcüğünü İngilizce yaz.|{we}||{we are}
+dinle|{We're Turkish, but our friend is Italian.}|Biz Türkʼüz ama arkadaşımız İtalyan.|Biz İtalyanız ama arkadaşımız Türk.;Arkadaşlarımız Türk ve İtalyan.;Biz Türkçe ve İtalyanca konuşuruz.|{But} ama demektir.
+[test]
+sec|Boşluğa ne gelir? {Elif and I ___ students.}|{are}|{am};{is};{be}|{Elif and I} = {we}
+sirala|“Biz Londraʼdan değiliz.”|{We aren't from London.}|{isn't}|{We} ile {aren't} gelir.
+sec|{That's my cousin.} hangi sorunun yanıtıdır?|{Who is that?}|{Where is that?};{How old is that?};{How are you?}|Bir kişi soruluyor.
+dinle|{Are you two new students?}|Siz ikiniz yeni öğrenci misiniz?|İki yeni öğretmen var mı?;Yeni öğrenci nerede?;Siz iki arkadaşsınız.|{You two} siz ikiniz demektir.
+yaz|“Onlar” sözcüğünü İngilizce yaz.|{they}||{th} ile başlar.
+sec|Hangi cümle yanlıştır?|{They is Japanese.}|{She is Japanese.};{We are Japanese.};{I am Japanese.}|{They} ile {are} gerekir.
+sec|“Bizim” hangisidir?|{our}|{we};{their};{your}|{We} biz, {our} bizim.
+esle|Eşleştir.|{we}=biz;{they}=onlar;{our}=bizim;{their}=onların||Sağdaki iki sözcük addan önce gelir.
+
+@@
+sec|Boşluğa ne gelir? {Marco is from Italy. He's ___.}|{Italian}|{Italy};{Italish};{italian}|Milliyet adı büyük harfle başlar.
+dinle|{How old is your sister?}|Kız kardeşin kaç yaşında?|Kız kardeşin nerede?;Kız kardeşinin adı ne?;Kız kardeşin nasıl?|{How old} yaş sorar.
+sirala|“Kitaplar sıranın üstünde.”|{The books are on the desk.}|{is}|{Books} çoğuldur.
+sec|{Tom and I} yerine hangi sözcük gelir?|{we}|{they};{he};{you}|İçinde ben de varım.
+yaz|“Şehir” sözcüğünü İngilizce yaz.|{city}||{c} harfi burada “s” gibi duyulur.

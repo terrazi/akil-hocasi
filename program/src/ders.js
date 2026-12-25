@@ -34,7 +34,8 @@ function Ders(kok, ders, V, S) {
   function sayfala(L) {
     const P = []; let c = [], w = 0; const bos = function () { if (c.length) P.push(c); c = []; w = 0; }, son = function () { return c.length ? c[c.length - 1].t : ''; };
     L.forEach(function (s, i) {
-      const metinli = s.t === 'anlat' || s.t === 'kultur', uzun = s.t === 'kon' || s.t === 'oku', ag = metinli ? Math.max(1.5, (s.m || '').length / 90) : s.t === 'resim' ? 2 : s.t === 'soz' ? 1 : 1.3;
+      if (s.t === 'tablo') { bos(); P.push([s]); return; }
+      const metinli = s.t === 'anlat' || s.t === 'kultur', uzun = s.t === 'kon' || s.t === 'oku', ag = metinli ? Math.max(1.5, (s.m || '').length / 90) : s.t === 'resim' ? 2 : s.t === 'yanlis' ? 2.6 : s.t === 'soz' ? 1 : 1.3;
       if (s.t === 'harf' && ka) { bos(); P.push([s]); return; }
       if (s.t === 'resim' || uzun && son() !== s.t && w > 3 || metinli && c.length && !(son() === 'anlat' || son() === 'kultur' || son() === 'resim')) bos();
       if (!uzun && w + ag > 7.5 || uzun && son() === s.t && c.filter(function (x) { return x.t === s.t; }).length >= 9) bos();
@@ -44,6 +45,12 @@ function Ders(kok, ders, V, S) {
     /* tek başına kalan kısa satırı önceki sayfaya kat */
     const h_ = L.filter(function (s) { return s.t === 'harf'; }).map(function (s) { return s.h; }); if (ka && h_.length) P.push([{ t: 'harfyaz', h: h_ }]); return P;
   }
+  /* karşılaştırma tablosu: hedef dildeki hücreye dokununca okunur */
+  function tabloCiz(g, s) {
+    metin(h('h3', { class: 'tb' }, g), s.m, false); const t = h('table', { class: 'tablo_ s' + s.r[0].length }, h('div', { class: 'tbk' }, g));
+    s.r.forEach(function (r, i) { const tr = h('tr', {}, t); r.forEach(function (c, j) { const e = h(i ? 'td' : 'th', i ? {} : { scope: 'col' }, tr), H = c.match(/\{([^}]*)\}/); metin(e, c, false); if (H && i) { e.className = 'oku_'; e.setAttribute('role', 'button'); e.tabIndex = 0; const f = function () { oku(H[1]); }; e.onclick = f; e.onkeydown = function (v) { if (v.key === 'Enter') f(); }; } }); });
+    if (t.querySelector('.oku_')) h('p', { class: 'tbn' }, g, 'Koyu yazılı bir söze dokun, dinle.');
+  }
   function izleSayfa(P) {
     const g = govde; let kisiler = [], calinir = [];
     if (P[0].t === 'harf' && ka) {
@@ -52,6 +59,8 @@ function Ders(kok, ders, V, S) {
     }
     if (P[0].t === 'harfyaz') { h('p', { class: 'anlat' }, g, 'Şimdi öğrendiğin harfleri kendin yaz. Kırmızı noktadan başla, oku izle.'); hy = HarfYaz(h('div', {}, g), { harf: V.harf, harfler: P[0].h, harfSes: V.harfSes, ornek: V.ornek, resim: V.resim, sozSes: V.sozSes, basla: 'yaz' }); return; }
     P.forEach(function (s) {
+      if (s.t === 'tablo') { tabloCiz(g, s); return; }
+      if (s.t === 'yanlis') { const k = h('div', { class: 'yanlis' }, g); h('b', { class: 'yb' }, k, 'Sık yapılan yanlış'); metin(h('p', { class: 'yy' }, k), s.y, false); metin(h('p', { class: 'yd' }, k), s.s, true); metin(h('p', { class: 'ya' }, k), s.m, true); return; }
       if (s.t === 'resim') { h('img', { class: 'resim', src: V.resim(s.g), alt: '' }, g); return; }
       if (s.t === 'anlat' || s.t === 'kultur') { metin(h('p', { class: 'anlat ' + s.t }, g), s.m, true); return; }
       if (s.t === 'harf') { const r = h('div', { class: 'satir' }, g), y = h('span', {}, r); h('span', { class: 'hd', lang: V.dil }, y, s.h); h('small', {}, y, s.o); return; }

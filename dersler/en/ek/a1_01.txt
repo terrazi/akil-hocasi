@@ -1,0 +1,211 @@
+@ 1
+anlat: {Good} “iyi” demektir. Arkasına günün vaktini koyarsın. Öğlene kadar {morning}, öğleden sonra {afternoon}, akşam {evening} denir.
+tablo: Hangi saatte ne denir?|Vakit;Karşılaşınca;Ayrılırken|Sabah;{Good morning!};{Goodbye!}|Öğleden sonra;{Good afternoon!};{Goodbye!}|Akşam;{Good evening!};{Good night!}|Arkadaşa;{Hi!};{Bye! See you!}
+yanlis: {Good night, Mr Brown! How are you?}|{Good evening, Mr Brown! How are you?}|{Good night} selam değil, vedadır. Akşam karşılaşınca {Good evening} denir.
+soz: see you = görüşürüz
+soz: fine = iyi
+soz: very well = çok iyi
+soz: not bad = fena değil
+orn: See you tomorrow! = Yarın görüşürüz!
+orn: I'm very well, thank you. = Çok iyiyim, teşekkür ederim.
+orn: Not bad, thanks. = Fena değil, teşekkürler.
+orn: Yes, please. = Evet, lütfen.
+orn: No, thank you. = Hayır, teşekkür ederim.
+kon: Mrs Brown: Good morning, children! Sit down, please. = Günaydın çocuklar! Oturun lütfen.
+kon: Emma: Good morning, Mrs Brown! How are you today? = Günaydın Bayan Brown! Bugün nasılsınız?
+kon: Mrs Brown: I'm very well, thank you, Emma. = Çok iyiyim, teşekkür ederim Emma.
+kon: Emma: Goodbye, Mrs Brown! See you tomorrow! = Hoşça kalın Bayan Brown! Yarın görüşürüz!
+[dene]
+dinle|{See you tomorrow!}|Yarın görüşürüz!|Bugün nasılsın?;Günaydın!;Çok iyiyim.|{Tomorrow} yarın demektir.
+sec|Sana su ikram edildi ve istiyorsun. Ne dersin?|{Yes, please.}|{No, thank you.};{Not bad.};{See you!}|İstersen {Yes, please}, istemezsen {No, thank you} denir.
+[test]
+sec|Öğretmeninle öğleden sonra karşılaştın. Ne dersin?|{Good afternoon!}|{Good night!};{Good morning!};{Bye!}|{Afternoon} öğleden sonra demektir.
+dinle|{Not bad, thanks.}|Fena değil, teşekkürler.|Çok iyiyim, teşekkürler.;Hayır, teşekkürler.;Görüşürüz!|{Bad} kötü, {not bad} fena değil demektir.
+sirala|“Çok iyiyim, teşekkür ederim.”|{I'm very well, thank you.}|{please}|{very well} çok iyi demektir.
+
+@ 2
+anlat: Adını harf harf söylemek İngilizcede çok gereklidir. İki aynı harf yan yana gelirse {double} denir: {Emma} = E, double M, A.
+tablo: Ünlü harflerin adı|Harf;Adı şöyle duyulur;Örnek sözcük|{A};ey;{apple}|{E};i;{egg}|{I};ay;{insect}|{O};ou;{orange}|{U};yu;{umbrella}
+anlat: Dikkat: Harfin adı ile sözcük içindeki sesi aynı değildir. {A} harfinin adı “ey”dir ama {apple} sözcüğü “ey” ile başlamaz.
+anlat: {G} ile {J} de karışır. {G} harfinin adı “ci” gibi, {J} harfinin adı “cey” gibi duyulur.
+soz: letter = harf
+soz: name = ad
+soz: spell = harf harf söylemek
+soz: double = çift
+orn: Can you spell your name, please? = Adını harf harf söyler misin lütfen?
+orn: T, O, M. Tom. = T, O, M. Tom.
+orn: It's double L. = Çift L.
+kon: Teacher: What's your name? = Adın ne?
+kon: Holly: My name is Holly. = Benim adım Holly.
+kon: Teacher: How do you spell it? = Nasıl yazılıyor?
+kon: Holly: H, O, double L, Y. = H, O, çift L, Y.
+kon: Teacher: Thank you, Holly. = Teşekkür ederim Holly.
+[dene]
+sec|{Anna} adındaki iki N nasıl söylenir?|{double N}|{two A};{N please};{good N}|Yan yana iki aynı harfe {double} denir.
+dinle|{J}|{J}|{G};{A};{C}|{J} harfinin adı cey gibi duyulur.
+[test]
+dinle|{G}|{G}|{J};{D};{K}|{G} harfinin adı ci gibi duyulur.
+dinle|{H, O, double L, Y}|{Holly}|{Holy};{Polly};{Molly}|Çift L duydun.
+sec|{letter} ne demektir?|harf|ad;okul;çift|Alfabede 26 {letters} vardır.
+
+@ 3
+tablo: {Be} fiili|Kişi;Uzun;Kısa;Olumsuz|ben;{I am};{I'm};{I'm not}|sen, siz;{you are};{you're};{you aren't}|o (erkek);{he is};{he's};{he isn't}|o (kadın);{she is};{she's};{she isn't}|o (eşya, hayvan);{it is};{it's};{it isn't}
+anlat: Türkçede “Doktor.” demek yeter, “o” sözcüğü düşebilir. İngilizcede kişi sözcüğü hiçbir zaman düşmez: {She is a doctor.}
+yanlis: {Is a doctor.}|{He is a doctor.}|Kişi sözcüğü olmadan cümle kurulmaz.
+yanlis: {I am student.}|{I am a student.}|Tek bir kişinin işini söylerken {a} gerekir.
+soz: student = öğrenci
+soz: teacher = öğretmen
+soz: doctor = doktor
+soz: friend = arkadaş
+soz: happy = mutlu
+soz: tired = yorgun
+orn: I'm happy today. = Bugün mutluyum.
+orn: He's tired. = O yorgun. (erkek)
+orn: You're very kind. = Çok naziksin.
+orn: It's a big dog. = O büyük bir köpek.
+orn: She isn't a teacher. She's a student. = O öğretmen değil. Öğrenci.
+[dene]
+sec|Boşluğa ne gelir? {My mother is a doctor. ___ is very kind.}|{She}|{He};{It};{You}|{Mother} kadın olduğu için {she} denir.
+sec|Hangisi doğrudur?|{I am a teacher.}|{I am teacher.};{Am a teacher.};{I is a teacher.}|Kişi, {am} ve {a} sözcüklerinin üçü de gerekir.
+[test]
+sec|Boşluğa ne gelir? {Tom is my friend. ___ tired today.}|{He's}|{She's};{It's};{I'm}|Tom erkektir, bu yüzden {he}.
+dinle|{You're very kind.}|Çok naziksin.|Çok yorgunsun.;O çok nazik.;Çok mutluyum.|{Kind} nazik demektir.
+sirala|“O büyük bir köpek.”|{It's a big dog.}|{he}|Sıfat, Türkçedeki gibi addan önce gelir.
+
+@ 4
+anlat: {A} ya da {an} seçerken harfe değil, sese bak. {Umbrella} “a” gibi bir ünlü sesle başlar, bu yüzden {an umbrella}. {Uniform} ise “yu” sesiyle başlar, bu yüzden {a uniform}.
+tablo: {A} mı {an} mi?|{a} + ünsüz sesi;{an} + ünlü sesi|{a book};{an apple}|{a pencil};{an egg}|{a uniform};{an umbrella}|{a red apple};{an orange bag}
+anlat: Araya sıfat girerse sıfatın ilk sesine bakılır: {an apple} ama {a red apple}.
+yanlis: {It's a umbrella.}|{It's an umbrella.}|{Umbrella} ünlü sesle başlar.
+yanlis: {It's book.}|{It's a book.}|Tek bir eşyadan söz ederken {a} ya da {an} gerekir.
+soz: pen = tükenmez kalem|foto/1f58b
+soz: chair = sandalye|foto/1fa91
+soz: notebook = defter|foto/1f4d3
+soz: ruler = cetvel
+soz: orange = portakal; turuncu
+soz: window = pencere|foto/1fa9f
+orn: It's a red apple. = Bu kırmızı bir elma.
+orn: This is my notebook. = Bu benim defterim.
+orn: It's an orange pencil. = Bu turuncu bir kalem.
+orn: What's this? It's a ruler. = Bu ne? Bir cetvel.
+[dene]
+sec|Boşluğa ne gelir? {It's ___ orange bag.}|{an}|{a};{is};{one a}|{Orange} ünlü sesle başlar.
+resim|foto/1fa91|{a chair}|{an chair};{a window};{a pen}|Sandalye {chair} demektir.
+[test]
+sec|Hangisi doğrudur?|{a red apple}|{an red apple};{a apple};{red an apple}|{Red} ünsüzle başladığı için {a} gelir.
+resim|foto/1f4d3|{a notebook}|{an notebook};{a window};{a chair}|Defter {notebook} demektir.
+sirala|“Bu turuncu bir çanta.”|{It's an orange bag.}|{a}|{Orange} ünlüyle başlar.
+
+@ 5
+tablo: Cümle, soru, kısa yanıt|Cümle;Soru;Evet;Hayır|{You are ...};{Are you ...?};{Yes, I am.};{No, I'm not.}|{He is ...};{Is he ...?};{Yes, he is.};{No, he isn't.}|{She is ...};{Is she ...?};{Yes, she is.};{No, she isn't.}|{It is ...};{Is it ...?};{Yes, it is.};{No, it isn't.}
+anlat: “Evet” yanıtında kısaltma yapılmaz. {Yes, I am.} denir, {Yes, I'm.} denmez. “Hayır” yanıtında ise kısaltma doğaldır.
+yanlis: {Yes, I'm.}|{Yes, I am.}|“Evet” ile biten kısa yanıtta uzun biçim kullanılır.
+yanlis: {You are a student?}|{Are you a student?}|Soruda {are} öne geçer.
+orn: Is he your friend? = O senin arkadaşın mı?
+orn: No, he isn't. He's my brother. = Hayır, değil. O benim erkek kardeşim.
+orn: Is she a new student? = O yeni bir öğrenci mi?
+orn: Are you tired? = Yorgun musun?
+orn: Yes, I am. Very tired! = Evet, öyleyim. Çok yorgunum!
+kon: Tom: Are you happy today? = Bugün mutlu musun?
+kon: Emma: Yes, I am! It's my birthday. = Evet, mutluyum! Bugün benim doğum günüm.
+kon: Tom: Is this your cake? = Bu senin pastan mı?
+kon: Emma: Yes, it is. Is it a big cake? = Evet, öyle. Büyük bir pasta mı?
+kon: Tom: Yes, it is! Happy birthday, Emma! = Evet, öyle! Doğum günün kutlu olsun Emma!
+[dene]
+sec|{Is she your teacher?} sorusuna “Evet” yanıtı hangisidir?|{Yes, she is.}|{Yes, she's.};{Yes, he is.};{Yes, I am.}|Kısa yanıtta {she is} kısaltılmaz.
+sirala|“Yorgun musun?”|{Are you tired?}|{is}|{Are} başa gelir.
+[test]
+sec|Boşluğa ne gelir? {Is he a doctor? No, he ___.}|{isn't}|{is};{am not};{not}|“Hayır” yanıtında {isn't} gelir.
+dinle|{Is it a big cake?}|Büyük bir pasta mı?|Bu büyük bir pasta.;Pasta nerede?;Bu pasta değil.|{Is} başta olduğu için bu bir sorudur.
+sec|Hangi kısa yanıt yanlıştır?|{Yes, it's.}|{Yes, it is.};{No, it isn't.};{No, I'm not.}|“Evet” yanıtında kısaltma olmaz.
+
+@ 6
+anlat: İkinci parçada öğretmen Bayan Brown kendini tanıtıyor. Önce kitaba bakmadan dinle.
+oku: Good morning, everyone! I'm Mrs Brown. = Herkese günaydın! Ben Bayan Brown.
+oku: I'm your new English teacher. = Ben yeni İngilizce öğretmeninizim.
+oku: This is our classroom. It's very big! = Burası sınıfımız. Çok büyük!
+oku: This is a globe, and this is an old map. = Bu bir yerküre, bu da eski bir harita.
+oku: Is it a new map? No, it isn't. It's very old. = Yeni bir harita mı? Hayır, değil. Çok eski.
+oku: Are you ready? Good! = Hazır mısınız? Güzel!
+soz: everyone = herkes
+soz: classroom = sınıf
+soz: old = eski, yaşlı
+soz: new = yeni
+soz: ready = hazır
+anlat: Yazma görevi: Sınıfından ya da odandan üç eşya seç. Her biri için iki cümle yaz: {This is a ... . It's very ... .}
+[dene]
+sec|Bayan Brown hangi dersin öğretmenidir?|İngilizce|resim;müzik;matematik|{I'm your new English teacher.}
+sec|Harita nasıl?|eski|yeni;küçük;kırmızı|{It's very old.}
+[test]
+sec|{Are you ready?} ne demektir?|Hazır mısınız?|Yorgun musunuz?;Mutlu musunuz?;Nerelisiniz?|{Ready} hazır demektir.
+sirala|“Bu eski bir harita.”|{This is an old map.}|{a}|{Old} ünlüyle başladığı için {an} gelir.
+dinle|{It's very big!}|Çok büyük!|Çok eski!;Çok yeni!;Çok nazik!|{Big} büyük demektir.
+
+@ 7|Dinleme|Dinle, yakala, yaz
+anlat: Bu derste önce dinle, sonra duyduğunu yaz. İlk dinleyişte yazıya bakma. İkinci dinleyişte satırları izle.
+kon: Ben: Hi! I'm Ben. Are you a new student? = Selam! Ben Ben. Yeni öğrenci misin?
+kon: Amy: Yes, I am. My name is Amy. = Evet, öyleyim. Benim adım Amy.
+kon: Ben: How do you spell it? = Nasıl yazılıyor?
+kon: Amy: A, M, Y. = A, M, Y.
+kon: Ben: Is this your bag, Amy? = Bu senin çantan mı Amy?
+kon: Amy: No, it isn't. My bag is green. = Hayır, değil. Benim çantam yeşil.
+kon: Ben: Oh, it's my bag! Sorry! = Aa, benim çantammış! Pardon!
+kon: Amy: That's OK. See you, Ben! = Sorun değil. Görüşürüz Ben!
+soz: sorry = pardon, üzgünüm
+soz: that's OK = sorun değil
+soz: green = yeşil
+soz: my = benim
+soz: your = senin
+tablo: Kimin?|Kişi;Kimin?;Örnek|{I};{my};{my bag}|{you};{your};{your bag}|{he};{his};{his bag}|{she};{her};{her bag}
+yanlis: {This is you bag.}|{This is your bag.}|“Senin” derken {you} değil {your} gelir.
+anlat: Yazarken sözcüğün görünüşünü de aklında tut. İngilizcede {my} ve {hi} aynı sesle biter ama ayrı yazılır.
+[dene]
+sec|Amy kimdir?|yeni bir öğrenci|bir öğretmen;Benʼin kardeşi;bir doktor|{Yes, I am.} diye yanıt verdi.
+dinle|{A, M, Y}|{Amy}|{May};{Any};{Emy}|Harfleri sırayla birleştir.
+yaz|Amyʼnin çantası hangi renk? İngilizce yaz.|{green}||İki tane {e} var.
+sirala|“Bu senin çantan mı?”|{Is this your bag?}|{you}|“Senin” için {your} gerekir.
+sec|Birinin ayağına bastın. Ne dersin?|{Sorry!}|{Please!};{Good night!};{Yes, I am.}|{Sorry} özür sözüdür.
+[test]
+sec|Çanta sonunda kiminmiş?|Benʼin|Amyʼnin;öğretmenin;hiç kimsenin|{Oh, it's my bag!}
+dinle|{My bag is green.}|Benim çantam yeşil.|Senin çantan yeşil.;Çantam nerede?;Bu yeşil bir çanta mı?|{My} benim demektir.
+sec|Boşluğa ne gelir? {She is my friend. ___ name is Emma.}|{Her}|{His};{She};{Your}|{She} için “onun” {her} olur.
+sec|{That's OK.} ne zaman söylenir?|biri özür dileyince|birine adını sorunca;yatmaya giderken;bir şey isteyince|“Sorun değil” demektir.
+yaz|“Benim” sözcüğünü İngilizce yaz.|{my}||İki harflidir.
+dinle|{his bag}|onun çantası (erkek)|onun çantası (kadın);senin çantan;benim çantam|{His} erkek için kullanılır.
+sirala|“Onun adı Ben.”|{His name is Ben.}|{he}|“Onun adı” derken {his name} denir.
+esle|Eşleştir.|{my}=benim;{your}=senin;{his}=onun (erkek);{her}=onun (kadın)||Addan önce gelirler.
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Bu ünitenin özetini oku. Emin olmadığın satır varsa o derse dön.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Selam;{Hello! Good morning!}|Hâl sorma;{How are you? I'm fine, thank you.}|Ad;{What's your name? My name is ...}|Ben, sen, o;{I am, you are, he is}|Bir eşya;{It's a ... / It's an ...}|Soru;{Is it ...? Are you ...?}
+anlat: Çeviri yaparken üç şeyi denetle: Kişi sözcüğü var mı? {am, is, are} var mı? Tek eşya ya da meslekte {a} ya da {an} var mı?
+orn: I'm a student. = Öğrenciyim.
+orn: He's a new teacher. = O yeni bir öğretmen.
+orn: Is your bag red? = Çantan kırmızı mı?
+orn: My name isn't Tom. = Benim adım Tom değil.
+orn: It's not an apple. It's an orange. = Bu elma değil, portakal.
+yanlis: {My name Emma.}|{My name is Emma.}|“Adım Emma” derken İngilizcede {is} gerekir.
+kultur: İngilizcede tanıştığın kişiye {How are you?} diye sormak çoğu zaman bir selamdır. Uzun uzun anlatman beklenmez, {Fine, thanks. And you?} yeterlidir.
+anlat: Konuşma görevi: Aynanın karşısında kendini tanıt. Selam ver, adını söyle, harf harf kodla, nasıl olduğunu söyle ve vedalaş.
+[dene]
+sec|“Çantan kırmızı mı?” hangisidir?|{Is your bag red?}|{Your bag is red.};{Is you bag red?};{Are your bag red?}|{Bag} tek eşyadır, bu yüzden {is}.
+sirala|“Benim adım Tom değil.”|{My name isn't Tom.}|{not}|{is not} kısaca {isn't} olur.
+sec|{He's a new teacher.} cümlesinde {he's} neyin kısaltmasıdır?|{he is}|{he has};{his};{he are}|Kesme işareti {i} harfinin yerindedir.
+yaz|“Öğretmen” sözcüğünü İngilizce yaz.|{teacher}||{teach} + {er}
+dinle|{It's not an apple.}|Bu elma değil.|Bu bir elma.;Bu elma mı?;Elma nerede?|{Not} değil demektir.
+[test]
+sirala|“O yeni bir öğrenci.”|{She is a new student.}|{an}|{New} ünsüzle başlar.
+sec|Hangi cümle doğrudur?|{My name is Emma.}|{My name Emma.};{Me name is Emma.};{My name are Emma.}|{My name} + {is}
+sec|“Hayır, yorgun değilim.” hangisidir?|{No, I'm not tired.}|{No, I amn't tired.};{No, he isn't tired.};{No, not I tired.}|{I am not} kısaca {I'm not} olur.
+dinle|{How do you spell your name?}|Adın nasıl yazılıyor?|Adın ne?;Nasılsın?;Adın güzel mi?|{Spell} harf harf söylemek demektir.
+yaz|“Öğrenci” sözcüğünü İngilizce yaz.|{student}||{s} ile başlar, başına “ı” gelmez.
+sec|Boşluğa ne gelir? {It's ___ old book.}|{an}|{a};{is};{my an}|{Old} ünlüyle başlar.
+sec|{How are you?} sorusuna en doğal kısa yanıt hangisidir?|{Fine, thanks. And you?}|{Yes, I am.};{My name is Ali.};{I'm a student.}|Hâlini söyler, sonra sen de sorarsın.
+esle|Eşleştir.|{old}=eski;{new}=yeni;{big}=büyük;{happy}=mutlu||Dört sıfat da addan önce gelir.
+
+@@
+dinle|{See you tomorrow!}|Yarın görüşürüz!|İyi geceler!;Günaydın!;Memnun oldum!|{Tomorrow} yarın demektir.
+sec|Boşluğa ne gelir? {It's ___ red umbrella.}|{a}|{an};{is};{it}|Bakılacak sözcük {red}, ünsüzle başlar.
+sec|{Are you tired?} sorusuna “Evet” yanıtı hangisidir?|{Yes, I am.}|{Yes, I'm.};{Yes, you are.};{Yes, he is.}|Kısa yanıtta uzun biçim kullanılır.
+dinle|{Her name is Amy.}|Onun adı Amy. (kadın)|Onun adı Amy değil.;Benim adım Amy.;Senin adın Amy.|{Her} kadın için kullanılır.
+yaz|“Arkadaş” sözcüğünü İngilizce yaz.|{friend}||{i} harfi {e} harfinden önce gelir.

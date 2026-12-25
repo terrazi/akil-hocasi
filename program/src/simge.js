@@ -2,6 +2,7 @@
 const SIMGE = {
   goz: '<path d="M2 12s3.600-6.500 10-6.500S22 12 22 12s-3.600 6.500-10 6.500S2 12 2 12z"/><circle cx="12" cy="12" r="2.800"/>',
   ampul: '<path d="M9 18h6M10 21h4M12 3a6.200 6.200 0 0 0-3.900 11c.7.600.9 1.200.9 2h6c0-.8.2-1.400.9-2A6.200 6.200 0 0 0 12 3z"/>',
+  sil: '<path d="M9 5h11v14H9l-6-7z"/><path d="M12.500 9.500l5 5M17.500 9.500l-5 5"/>',
   geri: '<path d="M9 14 4 9l5-5M4 9h10.500a5.500 5.500 0 0 1 0 11H11"/>',
   gec: '<path d="M5 5l9 7-9 7z" fill="currentColor"/><path d="M19 5v14"/>',
   kapat: '<path d="M6 6l12 12M18 6 6 18"/>',
@@ -11,6 +12,7 @@ const SIMGE = {
   hepsi: '<path d="M4 5.500 11.500 12 4 18.500zM12.500 5.500 20 12l-7.500 6.500z" fill="currentColor"/>',
   durdur: '<path d="M8.500 5v14M15.500 5v14" stroke-width="3.500"/>',
   kalem: '<path d="M4 20l1-4.500L16.500 4a2.100 2.100 0 0 1 3 0l.500.500a2.100 2.100 0 0 1 0 3L8.500 19z"/><path d="M14.500 6l3.500 3.500"/>',
+  yari: '<circle cx="12" cy="12" r="8.500"/><path d="M12 3.500a8.500 8.500 0 0 1 0 17z" fill="currentColor"/>',
   ok: '<path d="M4 12h15M13 5.500 19.500 12 13 18.500" stroke-width="2.600"/>',
   tamam: '<path d="M4.500 12.500 10 18 19.500 7" stroke-width="3"/>',
   sure: '<circle cx="12" cy="13.500" r="7.500"/><path d="M12 9.500v4l2.600 1.700M9.500 2.500h5"/>'

@@ -1,0 +1,192 @@
+@ 1
+anlat: Günün saatine göre de selam verebilirsin. Bu üç söz de çok duyulur.
+soz: დილა მშვიდობისა = günaydın|foto/1f305
+soz: საღამო მშვიდობისა = iyi akşamlar|foto/1f307
+soz: ღამე მშვიდობისა = iyi geceler|foto/1f319
+anlat: {მშვიდობა} “barış” demektir. Gürcüler “barış dolu sabah”, “barış dolu akşam” diyerek selamlaşır.
+anlat: Bir büyüğüne ya da birden çok kişiye seslenirken fiilin sonuna {-თ} gelir: {როგორ ხარ?} “nasılsın?”, {როგორ ხართ?} “nasılsınız?”
+tablo: Kime nasıl seslenirim?|Durum;Arkadaşa;Büyüğe, yabancıya|Selam;{გამარჯობა};{გამარჯობათ}|Hâl sorma;{როგორ ხარ?};{როგორ ხართ?}|Evet;{კი};{დიახ}|Ayrılma;{ნახვამდის};{ნახვამდის}
+yanlis: {როგორ ხარ, მასწავლებელო?}|{როგორ ხართ, მასწავლებელო?}|Öğretmenine ve tanımadığın büyüklerine {-თ} ile seslen.
+orn: დილა მშვიდობისა, დედა! = Günaydın anne!
+orn: დიახ, კარგად ვარ. = Evet, iyiyim. (kibar)
+orn: არა, მადლობა. = Hayır, teşekkürler.
+orn: დიდი მადლობა! = Çok teşekkürler!
+kon: ელენე: საღამო მშვიდობისა, ბებია! = İyi akşamlar nine!
+kon: ბებია: საღამო მშვიდობისა, ელენე! როგორ ხარ? = İyi akşamlar Elene! Nasılsın?
+kon: ელენე: კარგად ვარ, მადლობა. თქვენ როგორ ხართ? = İyiyim, teşekkürler. Siz nasılsınız?
+kon: ბებია: მეც კარგად ვარ. = Ben de iyiyim.
+kon: ელენე: ღამე მშვიდობისა! = İyi geceler!
+[dene]
+dinle|{დილა მშვიდობისა}|günaydın|iyi akşamlar;iyi geceler;hoşça kal|{დილა} sabah demektir.
+sec|Öğretmenine hâlini nasıl sorarsın?|{როგორ ხართ?}|{როგორ ხარ?};{ნახვამდის!};{არა, მადლობა.}|Kibar seslenişte sona {-თ} gelir.
+[test]
+dinle|{საღამო მშვიდობისა}|iyi akşamlar|günaydın;iyi geceler;çok teşekkürler|{საღამო} akşam demektir.
+sec|Sana ikram edilen elmayı istemiyorsun. Kibarca ne dersin?|{არა, მადლობა.}|{დიახ, კარგად.};{გამარჯობა!};{როგორ ხარ?}|{არა} hayır, {მადლობა} teşekkürler demektir.
+sec|{მეც კარგად ვარ.} ne demektir?|Ben de iyiyim.|Sen nasılsın?;Ben iyi değilim.;Siz iyi misiniz?|{მე} ben, {მეც} ben de demektir.
+
+@ 2
+anlat: Harfleri birleştirerek oku: მა + მა → {მამა}, ნი + ნო → {ნინო}, ე + ნა → {ენა}. Her heceyi önce ayrı, sonra birleştirerek söyle.
+anlat: Birbirine benzeyen iki harfe dikkat: {ი} tek kemerli, {ო} iki kemerlidir. Yazarken kemerleri say.
+tablo: Hece tablosu| ;{ა};{ე};{ი};{ო};{უ}|{მ};{მა};{მე};{მი};{მო};{მუ}|{ნ};{ნა};{ნე};{ნი};{ნო};{ნუ}
+soz: მინა = cam
+soz: ნუ = yapma, etme
+soz: აი = işte
+orn: აი, მამა! = İşte baba!
+orn: აი, ნინო! = İşte Nino!
+orn: აი, ია! = İşte bir menekşe!
+anlat: Gürcücede büyük harf yoktur. Kişi adı da cümle başı da aynı harflerle yazılır: {ნინო}, {ანა}.
+kultur: Çocuklara okumayı öğreten ünlü ders kitabının adı {დედა ენა}, yani “ana dili”dir. {ენა} hem “dil” hem “ağızdaki dil” anlamına gelir, Türkçedeki gibi.
+[dene]
+sec|{აი, მამა!} ne demektir?|İşte baba!|Baba kim?;Ben babayım.;Merhaba baba!|{აი} bir şeyi gösterirken söylenir.
+yaz|“Menekşe” sözcüğünü Gürcüce yaz.|{ია}||{ი} ve {ა}
+[test]
+dinle|{ო}|{ო}|{უ};{ა};{ი}|Bu harf o okunur.
+sec|{ნ} ve {უ} birleşince nasıl okunur?|nu|un;mu;no|{ნუ} “yapma, etme” demektir.
+yaz|“Cam” sözcüğünü Gürcüce yaz.|{მინა}||{მ ი ნ ა}
+
+@ 3
+anlat: Yeni harflerle hece kur, sonra sözcüğe geç: დე + და → {დედა}, ლო + მი → {ლომი}, რა + დი + ო → {რადიო}.
+tablo: Hece tablosu| ;{ა};{ე};{ი};{ო};{უ}|{დ};{და};{დე};{დი};{დო};{დუ}|{ბ};{ბა};{ბე};{ბი};{ბო};{ბუ}|{ლ};{ლა};{ლე};{ლი};{ლო};{ლუ}|{ს};{სა};{სე};{სი};{სო};{სუ}|{რ};{რა};{რე};{რი};{რო};{რუ}
+soz: დილა = sabah|foto/1f305
+soz: ბუ = baykuş|foto/1f989
+soz: ბუდე = yuva|foto/1fab9
+soz: მდინარე = ırmak
+soz: ბინა = daire, ev
+soz: დრო = zaman
+anlat: {მდინარე} ve {დრო} sözcüklerinde ünsüzler yan yana gelir. Araya “ı” koyma: “mıdinare” değil, mdinare.
+anlat: Gürcüce adların çoğu yalın hâlde {-ი} ile biter: {ლომი, ლიმონი, მარილი}. Bu ses adın ekidir. Ünlüyle biten adlarda ise ek yoktur: {დედა, ბუ, რადიო}.
+orn: სამი ლიმონი = üç limon
+orn: დედა და ბებია = anne ve nine
+orn: ბუ და ბუდე = baykuş ve yuva
+[dene]
+resim|foto/1f989|{ბუ}|{ბუდე};{ლომი};{დილა}|Baykuş {ბუ} demektir.
+sec|{ლომი} sözcüğünün sonundaki {-ი} nedir?|yalın hâl eki|çoğul eki;soru eki;“ve” sözcüğü|Ünsüzle biten adlar yalın hâlde {-ი} alır.
+[test]
+dinle|{მდინარე}|ırmak|mandalina;sabah;yuva|{მდინარე} ırmak demektir.
+yaz|“Sabah” sözcüğünü Gürcüce yaz.|{დილა}||{დ ი ლ ა}
+sec|Hangi ad {-ი} eki almamıştır?|{რადიო}|{ლომი};{ბანანი};{მარილი}|{რადიო} ünlüyle biter, bu yüzden ek almaz.
+
+@ 4
+anlat: Bu dersin üç kalıbı her yerde işine yarar. Sözcüğü değiştirerek onlarca cümle kurabilirsin.
+tablo: Üç temel kalıp|Ne için?;Kalıp;Örnek|Göstermek;{ეს არის ...};{ეს არის ბუ.}|Sormak;{რა არის ეს?};{რა არის ეს?}|Yer sormak;{სად არის ...?};{სად არის ბებია?}|İşaret etmek;{აი, ...!};{აი, ბებია!}
+yanlis: {ეს დედა.}|{ეს არის დედა.}|Türkçede “Bu anne.” diyebilirsin. Gürcücede {არის} unutulmaz.
+orn: ეს არის დიდი მდინარე. = Bu büyük bir ırmaktır.
+orn: სად არის ბუ? = Baykuş nerede?
+orn: აი, ბუ! = İşte baykuş!
+orn: ეს არის ბებია და ეს არის ბაბუა. = Bu ninedir ve bu dededir.
+kon: ლუკა: რა არის ეს? = Bu ne?
+kon: ნინო: ეს არის ბუდე. = Bu bir yuva.
+kon: ლუკა: სად არის ბუ? = Baykuş nerede?
+kon: ნინო: აი, ბუ! = İşte baykuş!
+[dene]
+sec|“Baykuş nerede?” hangisidir?|{სად არის ბუ?}|{რა არის ბუ?};{აი, ბუ!};{ეს არის ბუ.}|{სად} nerede demektir.
+sirala|“Bu büyük bir ırmaktır.”|{ეს არის დიდი მდინარე.}|{სად}|Sıfat, Türkçedeki gibi addan önce gelir.
+[test]
+resim|foto/1f989|{ეს არის ბუ.}|{ეს არის ლომი.};{რა არის ეს?};{ეს არის ბუდე.}|Resimde baykuş var.
+sec|Hangisi soru cümlesidir?|{რა არის ეს?}|{ეს არის რადიო.};{აი, რადიო!};{ეს რადიო არის.}|{რა} “ne” demektir ve soru kurar.
+dinle|{ეს არის დიდი ლომი.}|Bu büyük bir aslandır.|Büyük aslan nerede?;Bu bir aslan mı?;Bu aslan değildir.|{დიდი} büyük demektir.
+
+@ 5
+tablo: Olumlu, olumsuz, soru|Tür;Gürcüce;Türkçe|Olumlu;{ეს არის ბუ.};Bu baykuştur.|Olumsuz;{ეს არ არის ბუ.};Bu baykuş değildir.|Soru;{ეს ბუ არის?};Bu baykuş mu?
+anlat: Soruya yanıt verirken önce {კი} ya da {არა} de, sonra cümleyi kur. Tek başına “hayır” demek de yeter ama tam cümle daha kibardır.
+yanlis: {ეს არა არის ლომი.}|{ეს არ არის ლომი.}|Fiilden önce {არა} değil, {არ} gelir.
+orn: ეს ბებია არის? = Bu nine mi?
+orn: კი, ეს ბებია არის. = Evet, bu ninedir.
+orn: ეს არ არის ბინა. = Bu daire değildir.
+orn: არა, ეს არ არის ბანანი. = Hayır, bu muz değil.
+kon: ლუკა: ეს ლომი არის? = Bu aslan mı?
+kon: ნინო: არა, ეს არ არის ლომი. ეს არის ირემი. = Hayır, bu aslan değil. Bu geyik.
+kon: ლუკა: და ეს რა არის? = Peki bu ne?
+kon: ნინო: ეს ბუ არის. = Bu baykuş.
+[dene]
+sec|{ეს ბებია არის?} sorusuna “Evet” yanıtı hangisidir?|{კი, ეს ბებია არის.}|{არა, ეს არ არის ბებია.};{აი, ბაბუა!};{სად არის ბებია?}|{კი} evet demektir.
+sirala|“Hayır, bu geyik değildir.”|{არა, ეს არ არის ირემი.}|{სად}|Başta {არა}, fiilden önce {არ} vardır.
+[test]
+resim|foto/1f981|{ეს ლომი არის.}|{ეს არ არის ლომი.};{ეს ბუ არის.};{სად არის ლომი?}|Resimde aslan var.
+sec|Hangi cümle yanlıştır?|{ეს არა არის რადიო.}|{ეს არ არის რადიო.};{არა, ეს რადიო არ არის.};{ეს რადიო არის?}|Fiilden önce {არ} gelir.
+dinle|{ეს ლიმონი არის?}|Bu limon mu?|Bu limondur.;Bu limon değildir.;Limon nerede?|Sonda ses yükselir, bu bir sorudur.
+
+@ 6
+anlat: İkinci parça biraz daha uzun. Okurken her noktada dur, her soru işaretinde sesini yükselt.
+oku: დილა არის. = Sabah vakti.
+oku: ეს არის დიდი მდინარე. = Bu büyük bir ırmaktır.
+oku: აი, ბუდე! = İşte bir yuva!
+oku: სად არის ბუ? = Baykuş nerede?
+oku: რა არის ეს? ეს ბუ არის? = Bu ne? Bu baykuş mu?
+oku: არა, ეს არ არის ბუ. = Hayır, bu baykuş değil.
+oku: ეს არის ბებერი ირემი! = Bu yaşlı bir geyik!
+soz: ბებერი = yaşlı (hayvan)
+anlat: Okuduktan sonra parçayı kapat ve kendi sözlerinle üç cümle kur: {ეს არის ...}, {აი, ...!}, {სად არის ...?}
+[dene]
+sec|İkinci parça günün hangi vaktinde geçiyor?|sabah|akşam;gece;öğle|{დილა არის.}
+sec|Baykuş sanılan hayvan hangisidir?|{ირემი}|{ლომი};{ბუ};{ბებია}|{ეს არის ბებერი ირემი!}
+[test]
+sec|{ბუდე} ne demektir?|yuva|baykuş;ırmak;geyik|{ბუ} baykuş, {ბუდე} yuvadır.
+dinle|{ეს არის დიდი მდინარე.}|Bu büyük bir ırmaktır.|Bu büyük bir aslandır.;Irmak nerede?;Bu ırmak değildir.|{მდინარე} ırmak demektir.
+sirala|“Baykuş nerede?”|{სად არის ბუ?}|{ეს}|Soru sözcüğü başa gelir.
+
+@ 7|Dinleme|Dinle, yakala, yaz
+anlat: Bu derste önce dinleyeceksin, sonra duyduğunu yazacaksın. İlk dinleyişte yazıya bakma. İkinci dinleyişte izleyerek dinle.
+kon: დათო: გამარჯობა! = Merhaba!
+kon: ანა: გამარჯობა, დათო! როგორ ხარ? = Merhaba Dato! Nasılsın?
+kon: დათო: კარგად, მადლობა. შენ? = İyiyim, teşekkürler. Sen?
+kon: ანა: მეც კარგად ვარ. = Ben de iyiyim.
+kon: დათო: ეს რა არის? = Bu ne?
+kon: ანა: ეს არის ლიმონი. = Bu limon.
+kon: დათო: და ეს? ესეც ლიმონი არის? = Peki bu? Bu da mı limon?
+kon: ანა: არა! ეს არის მანდარინი. = Hayır! Bu mandalina.
+kon: დათო: მადლობა, ანა! ნახვამდის! = Teşekkürler Ana! Görüşürüz!
+soz: ესეც = bu da
+anlat: {-ც} eki Türkçedeki “de, da” gibidir ama sözcüğe yapışır: {მე} ben, {მეც} ben de; {ეს} bu, {ესეც} bu da.
+tablo: “De, da” eki {-ც}|Yalın;Ekli;Türkçe|{მე};{მეც};ben de|{ეს};{ესეც};bu da|{დედა};{დედაც};anne de|{ბაბუა};{ბაბუაც};dede de
+anlat: Yazma alıştırması için ipucu: Sözcüğü önce hecelerine ayır, her heceyi sesli söyleyerek yaz: ლი-მო-ნი, მან-და-რი-ნი.
+[dene]
+sec|Konuşmada Ana nasıl?|iyi|hasta;üzgün;yorgun|{მეც კარგად ვარ.}
+dinle|{ესეც ლიმონი არის?}|Bu da mı limon?|Bu limon değil mi?;Limon nerede?;Bu mandalina mı?|{ესეც} bu da demektir.
+yaz|Dinlediğin meyvelerden “mandalina”yı yaz.|{მანდარინი}||{მან-და-რი-ნი}
+sirala|“Bu da limon mu?”|{ესეც ლიმონი არის?}|{არა}|{ესეც} + sözcük + {არის?}
+sec|{დედაც} ne demektir?|anne de|anne mi;annesiz;iki anne|{-ც} “de, da” demektir.
+[test]
+sec|Dato ikinci olarak neyi sordu?|mandalinayı|limonu;muzu;mısırı|{ეს არის მანდარინი.}
+dinle|{მადლობა, ანა! ნახვამდის!}|Teşekkürler Ana! Görüşürüz!|Merhaba Ana! Nasılsın?;Hayır Ana, bu limon.;Günaydın Ana!|İki söz duydun: teşekkür ve ayrılma.
+yaz|“Limon” sözcüğünü Gürcüce yaz.|{ლიმონი}||{ლი-მო-ნი}
+sec|“Ben de” nasıl söylenir?|{მეც}|{მე};{ესეც};{დედაც}|{მე} + {-ც}
+dinle|{ბაბუაც}|dede de|dede;nine de;baba da|{ბაბუა} dede, sonundaki {-ც} “de” demektir.
+sirala|“Ben de iyiyim.”|{მეც კარგად ვარ.}|{ეს}|{მეც} başa gelir.
+sec|{შენ?} tek başına sorulursa ne anlama gelir?|Ya sen?|Kim o?;Nerede?;Ne zaman?|Sana sorulan soruyu geri sorarsın.
+esle|Eşleştir.|{მეც}=ben de;{ესეც}=bu da;{აი}=işte;{სად}=nerede||İkisinde {-ც} eki var.
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Bu ünitenin özetini oku. Bilmediğin satır kalırsa o derse dön.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Selam ve ayrılma;{გამარჯობა, ნახვამდის}|Hâl sorma;{როგორ ხარ? კარგად, მადლობა.}|Gösterme;{ეს არის ...}|Olumsuz;{ეს არ არის ...}|Yer sorma;{სად არის ...?}|“De, da”;{-ც}
+anlat: Çeviri yaparken sözcük sözcük gitme. Önce Türkçe cümlenin ne dediğini düşün, sonra Gürcüce kalıbını seç. “-dır” eki için {არის}, “değil” için {არ არის} gelir.
+orn: ეს ბებია არის, ეს კი ბაბუა. = Bu nine, bu ise dede.
+orn: დედაც აქ არის და მამაც. = Anne de burada, baba da.
+orn: სად არის დიდი რადიო? = Büyük radyo nerede?
+orn: ეს არ არის ლომი, ეს ირემია. = Bu aslan değil, geyik.
+soz: აქ = burada
+soz: კი = evet; ise
+anlat: Son cümlede {ირემია} gördün. {არის} kısalıp {-ა} olarak sözcüğe yapışabilir. Bunu üçüncü ünitede ayrıntılı göreceksin.
+anlat: Konuşma görevi: Evde üç eşya göster ve her biri için {ეს არის ...} de. Sonra birine yanlış ad ver ve kendini düzelt: {არა, ეს არ არის ...}
+[dene]
+sirala|“Büyük radyo nerede?”|{სად არის დიდი რადიო?}|{აი}|{სად} başta, {დიდი} addan önce.
+sec|“Anne de burada.” hangisidir?|{დედაც აქ არის.}|{დედა სად არის?};{დედა არ არის აქ.};{ეს არის დედა.}|{აქ} burada, {-ც} de demektir.
+sec|{ეს არ არის ლომი, ეს ირემია.} ne demektir?|Bu aslan değil, geyik.|Bu geyik değil, aslan.;Aslan da burada, geyik de.;Bu aslan mı, geyik mi?|{ირემია} = {ირემი არის}
+yaz|“Nerede” sözcüğünü Gürcüce yaz.|{სად}||{ს ა დ}
+dinle|{ბებია აქ არის.}|Nine burada.|Nine nerede?;Bu ninedir.;Nine burada değil.|{აქ} burada demektir.
+[test]
+sirala|“Bu nine değildir.”|{ეს არ არის ბებია.}|{არა}|Fiilden önce {არ}
+sec|“İyi geceler” hangisidir?|{ღამე მშვიდობისა}|{დილა მშვიდობისა};{საღამო მშვიდობისა};{ნახვამდის}|{ღამე} gece demektir.
+dinle|{მამაც აქ არის.}|Baba da burada.|Baba nerede?;Bu babadır.;Baba burada değil.|{მამაც} baba da demektir.
+sec|Boşluğa ne gelir? {___ არის ბაბუა? აი, ბაბუა!}|{სად}|{რა};{არ};{ეს}|Yanıt bir yer gösteriyor.
+yaz|“Aslan” sözcüğünü Gürcüce yaz.|{ლომი}||{ლო-მი}
+sec|Hangisi kibar bir sorudur?|{როგორ ხართ?}|{როგორ ხარ?};{კარგად!};{კი.}|{-თ} kibarlık ekidir.
+esle|Eşleştir.|{აქ}=burada;{რა}=ne;{არა}=hayır;{დიდი}=büyük||Bu dört sözcük çok sık geçer.
+sec|“Bu tuz değil, mısır.” cümlesinde hangi iki söz gerekir?|{არ არის} ve {არის}|{არა} ve {კი};{სად} ve {აი};{მეც} ve {ესეც}|Önce olumsuz, sonra olumlu cümle kurulur.
+
+@@
+dinle|{ღამე მშვიდობისა}|iyi geceler|günaydın;iyi akşamlar;hoşça kal|{ღამე} gece demektir.
+resim|foto/1f989|{ბუ}|{ბუდე};{ლომი};{ირემი}|Baykuş {ბუ} demektir.
+sec|{მეც} ne demektir?|ben de|bu da;ben;sen de|{-ც} eki “de, da” demektir.
+sirala|“İşte büyük bir ırmak!”|{აი, დიდი მდინარე!}|{სად}|{აი} göstermek için başa gelir.
+yaz|“Ne” sözcüğünü Gürcüce yaz.|{რა}||İki harflidir: {რ} ve {ა}

@@ -25,7 +25,7 @@ function Uygulama(kok) {
     const s = sonra || Depo.al('son_' + dil); let i = s ? L.findIndex(function (x) { return x.id === s; }) : 0; if (i < 0) i = 0; if (sonra) return L[i + 1] || null;
     for (let j = 0; j < L.length; j++) { const x = L[(i + j) % L.length]; if (!P[x.id]) return x; } return null;
   }
-  const gecme = function (n) { return n >= 40 ? 32 : n >= 25 ? 20 : n >= 10 ? 8 : 4; };
+  const gecme = function (n) { return Math.round(n * .8); };
 
   /* ---- gezinme ---- */
   function git(y, sessiz) { yol = y.slice(); if (!sessiz) try { history.pushState({ y: yol }, ''); } catch (e) { } ciz(); }
@@ -41,7 +41,7 @@ function Uygulama(kok) {
     if (!yol.length) { diller(); return; }
     const dil = yol[0]; if (!DILLER[dil]) { git([], true); return; }
     let D; try { D = await hazirla(dil); } catch (e) { if (n === no) hata(e); return; } if (n !== no) return;
-    const s = { undefined: dilSayfa, dersler: yol.length > 4 ? dersAc : yol.length === 4 ? unite : dersler, sinav: yol.length > 3 ? sinavAc : sinavlar, alfabe: alfabe, oyun: yol.length > 2 ? oyunAc : oyunlar, diyalog: yol.length > 2 ? diyalogAc : diyaloglar, oku: yol.length > 2 ? okuAc : okumalar, kesfet: yol.length > 2 ? kesifAc : kesifler, sozluk: yol.length > 2 ? sozlukAc : sozlukler, ses: dil === 'en' ? sesler_ : null }[yol[1]];
+    const s = { undefined: dilSayfa, dersler: yol.length > 4 ? dersAc : yol.length === 4 ? unite : dersler, sinav: yol.length > 3 ? sinavAc : sinavlar, alfabe: alfabe, oyun: yol.length > 2 ? oyunAc : oyunlar, diyalog: yol.length > 2 ? diyalogAc : diyaloglar, oku: yol.length > 2 ? okuAc : okumalar, kesfet: yol.length > 2 ? kesifAc : kesifler, yarisma: yarismaAc, sozluk: yol.length > 2 ? sozlukAc : sozlukler, ses: dil === 'en' ? sesler_ : null }[yol[1]];
     try { await (s || dilSayfa)(D, dil, n); } catch (e) { if (n === no) hata(e); }
     if (n === no) window.scrollTo(0, 0);
   }
@@ -106,7 +106,7 @@ function Uygulama(kok) {
     P('oyun', '1f9e9', 'Oyunlar', 'Oynayarak pekiştir', function () { git([dil, 'oyun']); });
     P('diyalog', '1f4ac', 'Diyaloglar', '200 yerde karşılıklı konuşma', function () { git([dil, 'diyalog']); }); P('oku', '1f4d6', 'Oku ve dinle', 'Fıkra, öykü ve edebiyat metinleri', function () { git([dil, 'oku']); }); P('kesfet', '1f9ed', 'Keşfet', '199 yer; resme dokun, adını duy', function () { git([dil, 'kesfet']); });
     P('sozluk', '1f4d8', 'Sözlük', 'İki yönde ara, dinle, biriktir', function () { git([dil, 'sozluk']); }); P('sinav', '1f4dd', 'Sınavlar', 'Ara sınavlar ve bitirme sınavları', function () { git([dil, 'sinav', s ? s.k : 'a1']); });
-    P('yarisma', '1f3c6', 'Yarışma', dil === 'ka' ? 'Gürcistan’ı tanıyor musun?' : 'İngiltere’yi tanıyor musun?');
+    P('yarisma', '1f3c6', 'Yarışma', dil === 'ka' ? 'Gürcistan’ı tanıyor musun?' : 'İngiltere’yi tanıyor musun?', function () { git([dil, 'yarisma']); });
   }
   function ac(dil, s) { git(s.d ? [dil, 'dersler', s.k, s.u.n, String(s.d.no)] : s.u.d ? [dil, 'dersler', s.k, s.u.n, 'test'] : [dil, 'sinav', s.k, s.u.n]); }
 
@@ -217,6 +217,12 @@ function Uygulama(kok) {
     simgeli(dugme(h('div', { class: 'tek genis' }, kok), 'yuv', 'geri', function () { git([dil, 'kesfet']); }), 'geri', 'Yerler'); acik = Kesif(h('div', {}, kok), r[0], V, { bitti: function (p) { const Q = Depo.al(A) || {}; if (p > (Q[id] || 0)) { Q[id] = p; Depo.yaz(A, Q); } }, sonraki: s ? function () { git([dil, 'kesfet', s[0]]); } : null, yildiz: yildizlar(dil) });
   }
 
+  /* ---- yarışma ---- */
+  async function yarismaAc(D, dil, n) {
+    const S = (await Promise.all([Kaynak.veri('yaris_' + dil), sesler(dil, 'yaris')]))[0]; if (n !== no) return; const A = 'yaris_' + dil, d = (siradaki(D, dil) || { k: 'c2' }).k;
+    simgeli(dugme(h('div', { class: 'tek' }, kok), 'yuv', 'geri', function () { git([dil]); }), 'geri', DILLER[dil].ad); acik = Yarisma(h('div', {}, kok), S, V, { ad: dil === 'ka' ? 'Gürcistan’ı Tanıyor musun?' : 'İngiltere’yi Tanıyor musun?', ack: S.length + ' soruluk bilgi yarışması. Sorular gittikçe zorlaşır; sözcüklere dokunup Türkçesini görebilirsin.', oyuncu: Depo.profil().ad, yardim: d[0] === 'a' ? 'acik' : d[0] === 'b' ? 'iste' : 'joker', kayit: { al: function () { return Depo.al(A) || {}; }, koy: function (v) { Depo.yaz(A, v); } }, yildiz: yildizlar(dil) });
+  }
+
   /* ---- sözlükler: her yön ayrı sözlük, ayrı açılır ---- */
   const sozDurum = {};
   function sozlukler(D, dil) {
@@ -251,12 +257,27 @@ function Uygulama(kok) {
     { is: 'sesavcisi', r: '1f442', ad: 'Ses Avcısı', ack: 'Sesi yakın sözcüklerden duyduğunu bul.', dil: 'ka en', veri: 'sozluk4', f: function (y, S) { return SesAvcisi(y, { dil: V.dil, sozcuk: OY.sozcukler(V.dil, S.M) }); } },
     { is: 'karma', r: '1f524', ad: 'Karışık Harfler', ack: 'Karışan harflerden sözcüğü kur.', dil: 'ka en', veri: 'sozluk4', f: function (y, S) { return KarisikHarfler(y, { dil: V.dil, sozcuk: OY.sozcukler(V.dil, S.M) }); } },
     { is: 'dogruyanlis', r: '2705', ad: 'Doğru mu Yanlış mı', ack: 'Sözcük ile anlamı uyuyor mu, çabuk karar ver.', dil: 'ka en', veri: 'sozluk4', f: function (y, S) { return DogruYanlis(y, { dil: V.dil, sozcuk: OY.sozcukler(V.dil, S.M) }); } },
+    { is: 'sepet', r: '1f9fa', ad: 'Sepetlere Ayır', ack: 'Sözcükleri konularına göre sepetlere sürükle.', dil: 'ka en', veri: 'oyunek', f: function (y, S) { return Sepet(y, { dil: V.dil, ek: S }); } },
+    { is: 'fark', r: '1f50d', ad: 'Farklı Olanı Bul', ack: 'Ötekilerle aynı gruptan olmayanı seç.', dil: 'ka en', veri: 'oyunek', f: function (y, S) { return FarkliyiBul(y, { dil: V.dil, ek: S }); } },
+    { is: 'zit', r: '2696', ad: 'Zıt Anlamlılar', ack: 'Sözcüğün karşıtını bul.', dil: 'ka en', veri: 'oyunek', f: function (y, S) { return ZitAnlam(y, { dil: V.dil, ek: S }); } },
+    { is: 'ben', r: '1f914', ad: 'Ben Neyim?', ack: 'İpuçlarından kim ya da ne olduğumu bul.', dil: 'ka en', veri: 'oyunek', f: function (y, S) { return BenNeyim(y, { dil: V.dil, ek: S }); } },
+    { is: 'sayi', r: '1f522', ad: 'Sayıyı Bul', ack: 'Duyduğun ya da okuduğun sayıyı seç.', dil: 'ka en', veri: 'oyunek', f: function (y, S) { return SayiBul(y, { dil: V.dil, ek: S }); } },
+    { is: 'saat', r: '1f550', ad: 'Saat Kaç?', ack: 'Söylenen saati kadranda bul.', dil: 'ka en', veri: 'oyunek', f: function (y, S) { return SaatKac(y, { dil: V.dil, ek: S }); } },
+    { is: 'sirala', r: '1f4c5', ad: 'Sıraya Diz', ack: 'Sayıları, günleri, ayları sırasına koy.', dil: 'ka en', veri: 'oyunek', f: function (y, S) { return SirayaDiz(y, { dil: V.dil, ek: S }); } },
+    { is: 'zincir', r: '1f517', ad: 'Sözcük Zinciri', ack: 'Renkli harfle başlayan sözcükle zinciri sürdür.', dil: 'ka en', veri: 'sozluk4', f: function (y, S) { return SozcukZinciri(y, { dil: V.dil, sozcuk: OY.sozcukler(V.dil, S.M) }); } },
+    { is: 'parca', r: '1f9f1', ad: 'Parçaları Birleştir', ack: 'Karışan parçalardan sözcükleri kur.', dil: 'ka en', veri: 'sozluk4', f: function (y, S) { return ParcaBirlestir(y, { dil: V.dil, sozcuk: OY.sozcukler(V.dil, S.M) }); } },
+    { is: 'gizli', r: '1f510', ad: 'Gizli Sözcük', ack: 'Gizli sözcüğü altı denemede bul.', dil: 'ka en', veri: 'sozluk4', f: function (y, S) { return GizliSozcuk(y, { dil: V.dil, sozcuk: OY.sozcukler(V.dil, S.M) }); } },
+    { is: 'hizli', r: '1f440', ad: 'Hızlı Göz', ack: 'Bir an görünen sözcüğü tanı.', dil: 'ka en', veri: 'sozluk4', f: function (y, S) { return HizliGoz(y, { dil: V.dil, sozcuk: OY.sozcukler(V.dil, S.M) }); } },
+    { is: 'dinleanla', r: '1f4e2', ad: 'Dinle ve Anla', ack: 'Cümleyi dinle, ne dediğini bul.', dil: 'ka en', veri: 'cumle', f: function (y, S) { return DinleAnla(y, { dil: V.dil, cumle: S }); } },
+    { is: 'atasozu', r: '1f4dc', ad: 'Atasözünü Tamamla', ack: 'Eksik sözcüğü bul, atasözünü öğren.', dil: 'ka en', veri: 'oyunek', f: function (y, S) { return Atasozu(y, { dil: V.dil, ek: S }); } },
+    { is: 'fiil', r: '23f0', ad: 'Fiil Çekimi', ack: 'Kişiye ve zamana uyan biçimi bul.', dil: 'ka', veri: 'oyunek', f: function (y, S) { return FiilOyunu(y, { dil: V.dil, ek: S }); } },
+    { is: 'fiil', r: '23f0', ad: 'Düzensiz Fiiller', ack: 'go – went – gone: istenen biçimi bul.', dil: 'en', veri: 'oyunek', f: function (y, S) { return FiilOyunu(y, { dil: V.dil, ek: S }); } },
     { is: 'sozcukyaz', r: '270f', ad: 'Sözcük Yaz', ack: 'Harflerin üzerinden geçerek sözcüğü süre bitmeden yaz.', dil: 'ka', f: function (y) { return SozcukYaz(y, { dil: V.dil, harf: V.harf, sozcuk: V.oyun, harfSes: V.harfSes, sozSes: V.sozSes }); } }
   ];
   function oyunlar(D, dil) {
     const k = cerceve('Oyunlar', true, dil), g = h('div', { class: 'oyunlar' }, k); OYUN.filter(function (o) { return o.dil.indexOf(dil) >= 0; }).forEach(function (o) { const b = dugme(g, 'oyunk', 'oyun-' + o.is, function () { git([dil, 'oyun', o.is]); }); img(b, o.r); const s = h('span', {}, b); h('b', {}, s, o.ad); h('small', {}, s, o.ack); });
   }
-  async function oyunAc(D, dil, n) { const o = OYUN.find(function (x) { return x.is === yol[2]; }), ek = o.veri ? await Kaynak.veri(o.veri + '_' + dil) : null; if (n !== no) return; simgeli(dugme(h('div', { class: o.tam ? 'tek tam' : 'tek genis' }, kok), 'yuv', 'geri', function () { git([dil, 'oyun']); }), 'geri', 'Oyunlar'); acik = o.f(h('div', {}, kok), ek, (siradaki(D, dil) || { k: 'c2' }).k) || null; }
+  async function oyunAc(D, dil, n) { const o = OYUN.find(function (x) { return x.is === yol[2] && x.dil.indexOf(dil) >= 0; }), ek = o.veri ? await Kaynak.veri(o.veri + '_' + dil) : null; if (n !== no) return; simgeli(dugme(h('div', { class: o.tam ? 'tek tam' : 'tek genis' }, kok), 'yuv', 'geri', function () { git([dil, 'oyun']); }), 'geri', 'Oyunlar'); acik = o.f(h('div', {}, kok), ek, (siradaki(D, dil) || { k: 'c2' }).k) || null; }
 
   try { if (history.state && history.state.y) yol = history.state.y; else history.replaceState({ y: [] }, ''); } catch (e) { }
   ciz();

@@ -1,0 +1,208 @@
+@ 1
+anlat: Bu fiil Türkçedeki “adım, adın, adı” gibi kişiye göre değişir. Değişiklik sözcüğün başındadır.
+tablo: Ad söyleme|Kim?;Biçim;Örnek|ben;{მქვია};{მე მქვია ლუკა.}|sen;{გქვია};{შენ გქვია ელენე.}|o;{ჰქვია};{მას ჰქვია დათო.}|biz;{გვქვია};{რა გვქვია?}|siz;{გქვიათ};{თქვენ რა გქვიათ?}
+anlat: Bir büyüğün adını sorarken {რა გქვიათ?} denir. Sondaki {-თ} yine kibarlık ekidir.
+yanlis: {შენ რა მქვია?}|{შენ რა გქვია?}|{მ} “ben”, {გ} “sen” demektir. Soruda karşındakini soruyorsun.
+soz: რა გქვიათ? = Adınız ne? (kibar)
+soz: სახელი = ad
+soz: გვარი = soyadı
+orn: ჩემი სახელი არის ანა. = Benim adım Ana.
+orn: თქვენ რა გქვიათ? = Sizin adınız ne?
+orn: ჩემს დას ელენე ჰქვია. = Kız kardeşimin adı Elene.
+kon: გიორგი: გამარჯობათ! რა გქვიათ? = Merhaba! Adınız ne?
+kon: ანა: მე ანა მქვია. თქვენ? = Benim adım Ana. Sizin?
+kon: გიორგი: გიორგი. ძალიან სასიამოვნოა! = Giorgi. Çok memnun oldum!
+kon: ანა: ჩემთვისაც. = Ben de.
+soz: ძალიან = çok
+[dene]
+sec|“Onun adı Dato.” hangisidir?|{მას ჰქვია დათო.}|{მე მქვია დათო.};{შენ გქვია დათო.};{რა გქვია, დათო?}|{ჰ} “o” kişisini gösterir.
+dinle|{თქვენ რა გქვიათ?}|Sizin adınız ne?|Onun adı ne?;Benim adım Ana.;Sen nasılsın?|{-თ} kibar “siz”i gösterir.
+[test]
+sec|Boşluğa ne gelir? {მე ___ ელენე.}|{მქვია}|{გქვია};{ჰქვია};{ხარ}|“Benim adım” derken {მ} ile başlar.
+sec|Bir komşunun adını kibarca nasıl sorarsın?|{რა გქვიათ?}|{რა გქვია?};{რა მქვია?};{რა არის ეს?}|Kibar biçim {-თ} ile biter.
+dinle|{ძალიან სასიამოვნოა!}|Çok memnun oldum!|Çok teşekkürler!;Çok iyiyim!;Adın çok güzel!|{ძალიან} çok demektir.
+
+@ 2
+anlat: Artık 15 harf biliyorsun. Yeni sözcükleri önce hecelere böl: თო-ვლი, ვა-რდი, და-თვი. Ünsüz öbeği heceyle birlikte tek nefeste söylenir.
+tablo: Hece tablosu| ;{ა};{ე};{ი};{ო};{უ}|{გ};{გა};{გე};{გი};{გო};{გუ}|{ვ};{ვა};{ვე};{ვი};{ვო};{ვუ}|{თ};{თა};{თე};{თი};{თო};{თუ}
+soz: თითი = parmak
+soz: მთა = dağ|foto/1f3d4
+soz: ვირი = eşek|foto/1facf
+soz: გველი = yılan|foto/1f40d
+soz: გვირგვინი = taç|foto/1f451
+soz: თაგვი = fare
+soz: თამადა = sofra başkanı
+anlat: {მთა} ve {გველი} sözcüklerinin başında iki ünsüz vardır. İkisini araya ünlü koymadan bitiştir.
+orn: ეს არის დიდი მთა. = Bu büyük bir dağdır.
+orn: აი, თეთრი დათვი! = İşte beyaz ayı!
+orn: სად არის ვირი? ვირი მთაში არის. = Eşek nerede? Eşek dağda.
+soz: თეთრი = beyaz
+[dene]
+resim|foto/1f40d|{გველი}|{მგელი};{ვირი};{თაგვი}|{გველი} yılan, {მგელი} kurt demektir.
+yaz|“Dağ” sözcüğünü Gürcüce yaz.|{მთა}||{მ თ ა}
+[test]
+dinle|{თაგვი}|fare|ayı;eşek;yılan|{თაგვი} fare, {დათვი} ayı demektir.
+sec|{გველი} ile {მგელი} arasındaki fark nedir?|yılan ve kurt|kurt ve ayı;fare ve eşek;gül ve kalp|İkisi benzer duyulur, baştaki harflere dikkat et.
+sec|{მთა} sözcüğü nasıl okunur?|mta|mıta;mata;tma|Araya “ı” konmaz.
+
+@ 3
+anlat: Gürcücede üç tür “k” sesi duyacaksın. Şimdilik ikisini tanı: {კ} sert ve nefessizdir. Nefesli kardeşi {ქ} üçüncü ünitede geliyor.
+tablo: Hece tablosu| ;{ა};{ე};{ი};{ო};{უ}|{კ};{კა};{კე};{კი};{კო};{კუ}|{ხ};{ხა};{ხე};{ხი};{ხო};{ხუ}|{შ};{შა};{შე};{ში};{შო};{შუ}
+soz: ხელი = el
+soz: შოკოლადი = çikolata|foto/1f36b
+soz: კაბა = elbise
+soz: მუხა = meşe
+soz: სოკო = mantar|foto/1f344
+soz: კაკალი = ceviz
+soz: ხახვი = soğan|foto/1f9c5
+orn: ეს სკოლა დიდი არის. = Bu okul büyük.
+orn: აი, სახლი და ხე. = İşte ev ve ağaç.
+orn: კუ სად არის? = Kaplumbağa nerede?
+anlat: Sesleri ayırma alıştırması: {ხელი} derken boğazından hırıltılı bir ses çıkar. Türkçedeki “h” ile söylersen de anlaşılırsın ama alışmaya çalış.
+[dene]
+resim|foto/1f344|{სოკო}|{ხახვი};{კაკალი};{კაბა}|Mantar {სოკო} demektir.
+dinle|{ხელი}|el|ağaç;ev;elma|{ხე} ağaç, {ხელი} eldir.
+[test]
+resim|foto/1f9c5|{ხახვი}|{სოკო};{ვაშლი};{შოკოლადი}|Soğan {ხახვი} demektir.
+yaz|“Ağaç” sözcüğünü Gürcüce yaz.|{ხე}||{ხ} ve {ე}
+sec|{კ} harfi söylenirken ne olur?|ağızdan nefes çıkmaz|çok nefes çıkar;dudaklar kapanır;ses titrer|{კ} sert ve nefessizdir.
+
+@ 4
+tablo: “Olmak” fiili|Kişi;Biçim;Türkçe|{მე};{ვარ};-im|{შენ};{ხარ};-sin|{ის};{არის};-dir|{ჩვენ};{ვართ};-iz|{თქვენ};{ხართ};-siniz|{ისინი};{არიან};-dirler
+anlat: Tabloda bir düzen var: “biz” ve “siz” biçimleri, “ben” ve “sen” biçimlerine {-თ} eklenerek yapılır: {ვარ} → {ვართ}, {ხარ} → {ხართ}.
+yanlis: {მე ხარ ლუკა.}|{მე ვარ ლუკა.}|“Ben” ile {ვარ}, “sen” ile {ხარ} gelir.
+orn: ჩვენ ვართ და-ძმა. = Biz kardeşiz.
+orn: თქვენ ვინ ხართ? = Siz kimsiniz?
+orn: ისინი არიან ელენე და ნინო. = Onlar Elene ve Nino.
+orn: შენ კარგი გოგო ხარ. = Sen iyi bir kızsın.
+orn: ის არ არის ლუკა, ის დათო არის. = O Luka değil, o Dato.
+soz: ჩვენ = biz
+soz: თქვენ = siz
+soz: ისინი = onlar
+soz: კარგი = iyi
+kon: ელენე: ვინ არის ის ბიჭი? = O erkek çocuk kim?
+kon: ნინო: ის არის ლუკა. = O Luka.
+kon: ელენე: ლუკა შენი ძმა არის? = Luka senin kardeşin mi?
+kon: ნინო: კი, ჩვენ და-ძმა ვართ. = Evet, biz kardeşiz.
+[dene]
+sec|“Biz ...iz” için hangisi kullanılır?|{ვართ}|{ვარ};{ხართ};{არიან}|{ვარ} + {-თ} = {ვართ}
+sirala|“Siz kimsiniz?”|{თქვენ ვინ ხართ?}|{ვარ}|{თქვენ} ile {ხართ} gelir.
+[test]
+sec|Boşluğa ne gelir? {ისინი ___ ელენე და ნინო.}|{არიან}|{არის};{ვართ};{ხარ}|Birden çok kişi için {არიან} kullanılır.
+dinle|{ჩვენ და-ძმა ვართ.}|Biz kardeşiz.|Siz kardeşsiniz.;Onlar kardeş.;Ben kardeşinim.|{ჩვენ} biz demektir.
+esle|Kişiyi fiiliyle eşleştir.|{მე}={ვარ};{შენ}={ხარ};{ის}={არის};{ისინი}={არიან}||Her kişinin kendi biçimi vardır.
+
+@ 5
+anlat: “Nerelisin?” sorusuna iki biçimde yanıt verebilirsin: ülke adına {-დან} ekleyerek ya da milliyetini söyleyerek.
+tablo: Ülke, kişi, dil|Ülke;Kişi;Dil|{საქართველო};{ქართველი};{ქართული}|{თურქეთი};{თურქი};{თურქული}|{გერმანია};{გერმანელი};{გერმანული}|{საფრანგეთი};{ფრანგი};{ფრანგული}|{იაპონია};{იაპონელი};{იაპონური}
+anlat: Düzene dikkat: dil adları çoğunlukla {-ული} ya da {-ური} ile biter.
+tablo: {-დან} eki|Yalın;“-den”;Türkçe|{საქართველო};{საქართველოდან};Gürcistanʼdan|{თურქეთი};{თურქეთიდან};Türkiyeʼden|{თბილისი};{თბილისიდან};Tiflisʼten|{სტამბოლი};{სტამბოლიდან};İstanbulʼdan
+yanlis: {მე ქართული ვარ.}|{მე ქართველი ვარ.}|{ქართული} dildir ya da eşyadır. Kişi için {ქართველი} denir.
+soz: ქალაქი = şehir|foto/1f3d9
+soz: ქვეყანა = ülke
+soz: თბილისი = Tiflis
+soz: სტამბოლი = İstanbul
+orn: საიდან ხართ? = Nerelisiniz?
+orn: სტამბოლიდან ვარ. = İstanbulʼdanım.
+orn: ჩემი მასწავლებელი თბილისიდან არის. = Öğretmenim Tiflisʼten.
+orn: ეს ქართული წიგნია. = Bu Gürcüce bir kitap.
+[dene]
+sec|“Ben Gürcüyüm.” hangisidir?|{მე ქართველი ვარ.}|{მე ქართული ვარ.};{მე საქართველო ვარ.};{მე ქართულიდან ვარ.}|Kişi için {ქართველი} denir.
+sec|“İstanbulʼdanım” derken hangi ek gerekir?|{-დან}|{-ული};{-თ};{-ც}|{სტამბოლიდან ვარ.}
+[test]
+sec|{თურქული} hangisidir?|Türkçe|Türk (kişi);Türkiye;Türkler|{-ული} dil adı yapar.
+dinle|{ჩემი მასწავლებელი თბილისიდან არის.}|Öğretmenim Tiflisʼten.|Öğretmenim İstanbulʼdan.;Ben Tiflisʼtenim.;Öğretmenim nerede?|{თბილისიდან} Tiflisʼten demektir.
+sirala|“Biz Türkiyeʼdeniz.”|{ჩვენ თურქეთიდან ვართ.}|{ვარ}|{ჩვენ} ile {ვართ} gelir.
+
+@ 6
+anlat: İkinci parça: Okula yeni bir çocuk geliyor. Bu parçada da yalnız bildiğin harfler var.
+soz: ახალი = yeni
+soz: ბავშვი = çocuk
+soz: ბურთი = top|foto/26bd
+soz: ბათუმი = Batum
+oku: ეს არის ახალი ბავშვი. = Bu yeni çocuk.
+oku: ის დათო არის. ის ბათუმიდან არის. = O Dato. O Batumʼdan.
+oku: „დათო, ეს შენი ბურთი არის?“ = “Dato, bu senin topun mu?”
+oku: „არა, ეს ნინოს ბურთი არის.“ = “Hayır, bu Ninoʼnun topu.”
+oku: „დათო, სად არის შენი სახლი?“ = “Dato, evin nerede?”
+oku: „აი, ის დიდი სახლი!“ = “İşte, şu büyük ev!”
+anlat: Kişi adına gelen {-ს} “-nin” anlamı verir: {ნინო} → {ნინოს ბურთი} “Ninoʼnun topu”, {ელენე} → {ელენეს ვაშლი} “Eleneʼnin elması”.
+[dene]
+sec|Dato nereden geliyor?|Batumʼdan|Tiflisʼten;İstanbulʼdan;Almanyaʼdan|{ის ბათუმიდან არის.}
+sec|Top kiminmiş?|Ninoʼnun|Datoʼnun;Lukaʼnın;Eleneʼnin|{ეს ნინოს ბურთი არის.}
+[test]
+sec|“Lukaʼnın evi” hangisidir?|{ლუკას სახლი}|{ლუკა სახლი};{სახლი ლუკა};{ლუკადან სახლი}|Kişi adına {-ს} gelir.
+dinle|{სად არის შენი სახლი?}|Evin nerede?|Bu senin evin mi?;Okulun nerede?;Evin büyük mü?|{შენი} senin, {სახლი} ev demektir.
+yaz|“Yeni” sözcüğünü Gürcüce yaz.|{ახალი}||{ა-ხა-ლი}
+
+@ 7|Yazma|Tanışma kartım
+anlat: Bu derste kendini tanıtan kısa bir kart yazacaksın. Önce örnek kartı dinle, sonra kalıptaki boşlukları kendi bilgilerinle doldur. Kartta henüz öğrenmediğin birkaç harf var, onları dinleyerek çalış.
+orn: მე ვარ ნინო. = Ben Ninoʼyum.
+orn: საქართველოდან ვარ, თბილისიდან. = Gürcistanʼdanım, Tiflisʼten.
+orn: ქართველი ვარ. = Gürcüyüm.
+orn: ჩემი სკოლა დიდი არის. = Okulum büyük.
+soz: ჩემი = benim
+soz: შენი = senin
+soz: ქალი = kadın
+soz: კაცი = erkek, adam
+tablo: Kart kalıbı|Ne yazacağım?;Kalıp|Ad;{მე მქვია ...}|Ülke ya da şehir;{... -დან ვარ.}|Milliyet;{... ვარ.}|Bir arkadaş;{ეს არის ჩემი მეგობარი, ...}
+orn: მე მქვია ალი. = Benim adım Ali.
+orn: თურქეთიდან ვარ, ანკარიდან. = Türkiyeʼdenim, Ankaraʼdan.
+orn: ეს არის ჩემი მეგობარი, ლუკა. = Bu arkadaşım Luka.
+soz: მეგობარი = arkadaş
+anlat: {-ა} ile biten yer adlarında ek gelirken {ა} düşebilir ve {-იდან} olur: {ანკარა} → {ანკარიდან}, {გერმანია} → {გერმანიიდან}.
+yanlis: {მე ვარ თურქეთი.}|{მე ვარ თურქეთიდან.}|Ülke adını ek getirmeden söylersen “Ben Türkiyeʼyim” demiş olursun.
+anlat: Kartını deftere yaz. Sonra aynanın karşısında bakmadan söyle. İkinci gün bir daha söyle: iki gün üst üste söylenen cümle kolay unutulmaz.
+[dene]
+sirala|“Bu benim arkadaşım.”|{ეს არის ჩემი მეგობარი.}|{შენი}|{ჩემი} benim demektir ve addan önce gelir.
+sec|“Ankaraʼdanım.” hangisidir?|{ანკარიდან ვარ.}|{ანკარა ვარ.};{ანკარის ვარ.};{ანკარაც ვარ.}|{ანკარა} → {ანკარიდან}
+sec|Karta adını yazarken hangi kalıbı kullanırsın?|{მე მქვია ...}|{შენ გქვია ...};{რა გქვია?};{მას ჰქვია ...}|{მქვია} “benim adım” demektir.
+yaz|“Senin” sözcüğünü Gürcüce yaz.|{შენი}||{შე-ნი}. {შენ} sen, {შენი} senin.
+dinle|{ეს არის ჩემი მეგობარი, ლუკა.}|Bu arkadaşım Luka.|Bu kardeşim Luka.;Luka senin arkadaşın mı?;Luka benim adım.|{მეგობარი} arkadaş demektir.
+[test]
+sec|Nino hangi şehirden?|{თბილისი}|{ბათუმი};{სტამბოლი};{ანკარა}|{თბილისიდან ვარ.}
+sirala|“Benim adım Ali.”|{მე მქვია ალი.}|{გქვია}|{მქვია} benim adım demektir.
+sec|{შენი} ne demektir?|senin|benim;onun;bizim|{ჩემი} benim, {შენი} senindir.
+dinle|{თურქეთიდან ვარ, ანკარიდან.}|Türkiyeʼdenim, Ankaraʼdan.|Türkiyeʼdenim, İstanbulʼdan.;Ankara Türkiyeʼdedir.;Ankaralı mısın?|İki yer adı da {-დან} aldı.
+sec|Hangi cümle doğrudur?|{მე თურქეთიდან ვარ.}|{მე თურქეთი ვარ.};{მე თურქეთიდან ხარ.};{მე თურქულიდან ვარ.}|{-დან} + {ვარ}
+yaz|“Ben ...im” derken kullanılan fiili yaz.|{ვარ}||{ვ ა რ}
+sec|{გერმანია} sözcüğüne “-dan” eki gelince ne olur?|{გერმანიიდან}|{გერმანიადან};{გერმანიდა};{გერმანულიდან}|{ა} düşer, {-იდან} gelir.
+esle|Eşleştir.|{ჩემი}=benim;{შენი}=senin;{მეგობარი}=arkadaş;{კაცი}=adam||İyelik sözcükleri addan önce gelir.
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Ünitenin özetini oku ve her satır için bir cümle söyle.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Ad sorma;{რა გქვია? მე მქვია ...}|“Olmak”;{ვარ, ხარ, არის}|“Olmak”, çoğul;{ვართ, ხართ, არიან}|Yer;{საიდან ხარ? ...-დან ვარ.}|İyelik;{ჩემი, შენი, ნინოს}
+kon: მასწავლებელი: დილა მშვიდობისა! შენ ახალი მოსწავლე ხარ? = Günaydın! Sen yeni öğrenci misin?
+kon: დათო: დიახ, მასწავლებელო. მე დათო მქვია. = Evet öğretmenim. Benim adım Dato.
+kon: მასწავლებელი: საიდან ხარ, დათო? = Nerelisin Dato?
+kon: დათო: ბათუმიდან ვარ. = Batumʼdanım.
+kon: მასწავლებელი: ეს არის ელენე. ისიც ბათუმიდან არის! = Bu Elene. O da Batumʼdan!
+kon: ელენე: სასიამოვნოა, დათო! = Memnun oldum Dato!
+soz: მოსწავლე = öğrenci (okulda)
+soz: ისიც = o da
+anlat: Birine seslenirken {-ი} düşer ve {-ო} gelir: {მასწავლებელი} → {მასწავლებელო!} Kişi adları seslenirken değişmez: {დათო! ელენე!}
+yanlis: {ჩვენ ვარ თურქეთიდან.}|{ჩვენ ვართ თურქეთიდან.}|“Biz” ile {-თ} unutulmaz.
+kultur: Gürcüler tanıştıktan sonra birbirine çoğunlukla adıyla seslenir. Saygı göstermek için kadınlara {ქალბატონო}, erkeklere {ბატონო} denir. Bu sözler Türkçedeki “hanımefendi” ve “beyefendi” gibidir.
+anlat: Konuşma görevi: İki kişiyi tek başına oyna. Biri sorsun, öbürü yanıtlasın: ad, şehir, milliyet. Sonra kişileri değiştir ve bu kez kibar {-თ} biçimleriyle söyle.
+[dene]
+sec|Datoʼnun yeni arkadaşı nereden?|Batumʼdan|Tiflisʼten;Ankaraʼdan;Almanyaʼdan|{ისიც ბათუმიდან არის!}
+sirala|“Sen yeni öğrenci misin?”|{შენ ახალი მოსწავლე ხარ?}|{ვარ}|{შენ} ile {ხარ} gelir.
+sec|Bir erkeğe saygıyla nasıl seslenirsin?|{ბატონო}|{ქალბატონო};{გოგო};{დედა}|{ბატონო} beyefendi gibidir.
+dinle|{ისიც ბათუმიდან არის.}|O da Batumʼdan.|O Batumʼdan mı?;Ben de Batumʼdanım.;O Batumʼdan değil.|{ისიც} o da demektir.
+yaz|“Kim” sözcüğünü Gürcüce yaz.|{ვინ}||{ვ ი ნ}
+[test]
+sirala|“Biz Türkiyeʼdeniz.”|{ჩვენ თურქეთიდან ვართ.}|{ვარ}|{ჩვენ} + {ვართ}
+sec|“Senin adın ne?” hangisidir?|{შენ რა გქვია?}|{შენ ვინ არის?};{შენ რა მქვია?};{შენ საიდან ხარ?}|{გქვია} senin adın demektir.
+sec|{მასწავლებელო!} hangi durumda söylenir?|öğretmene seslenirken|öğretmenin adını sorarken;öğretmenden söz ederken;vedalaşırken|{-ო} seslenme ekidir.
+dinle|{ის ახალი მოსწავლე არის.}|O yeni öğrenci.|O yeni öğretmen.;Sen yeni öğrencisin.;O öğrenci değil.|{მოსწავლე} öğrenci demektir.
+sec|Boşluğa ne gelir? {ეს ელენე___ ბურთი არის.} (Bu Eleneʼnin topu.)|{ს}|{დან};{თ};{ც}|Kişi adına {-ს} gelir.
+sec|Hangisi dil adıdır?|{ქართული}|{ქართველი};{საქართველო};{თურქი}|{-ული} dil adı yapar.
+yaz|“Ev” sözcüğünü Gürcüce yaz.|{სახლი}||{სა-ხლი}: {ხ} ile {ლ} yan yana gelir.
+esle|Eşleştir.|{ვართ}=biz ...iz;{ხართ}=siz ...siniz;{არიან}=onlar ...dır;{ვარ}=ben ...im||“Biz” ve “siz” biçimleri {-თ} ile biter.
+
+@@
+sec|{თქვენ რა გქვიათ?} sorusu kime sorulur?|yeni tanıştığın bir büyüğe|küçük kardeşine;yakın arkadaşına;kedine|{-თ} kibar “siz”i gösterir.
+sec|Boşluğa ne gelir? {ჩვენ თბილისიდან ___.}|{ვართ}|{ვარ};{ხართ};{არის}|{ჩვენ} biz demektir.
+dinle|{ეს ნინოს სახლი არის.}|Bu Ninoʼnun evi.|Nino evde.;Ninoʼnun evi nerede?;Bu Ninoʼnun okulu.|{ნინოს} Ninoʼnun demektir.
+resim|foto/1f3d4|{მთა}|{სახლი};{ხე};{კარი}|Dağ {მთა} demektir.
+yaz|“Çocuk” sözcüğünü Gürcüce yaz.|{ბავშვი}||{ბა-ვშვი}: üç ünsüz yan yana gelir.

@@ -1,0 +1,202 @@
+@ 1
+tablo: Nefesli ve nefessiz çiftler|Nefesli;Örnek;Nefessiz;Örnek|{თ};{თოვლი};{ტ};{ტბა}|{ქ};{ქუდი};{კ};{კუდი}
+anlat: {ქუდი} “şapka”, {კუდი} “kuyruk” demektir. Aradaki tek fark ilk sestir. Bu yüzden nefesli ve nefessiz sesi ayırmak önemlidir.
+tablo: Hece tablosu| ;{ა};{ე};{ი};{ო};{უ}|{ზ};{ზა};{ზე};{ზი};{ზო};{ზუ}|{ტ};{ტა};{ტე};{ტი};{ტო};{ტუ}|{ქ};{ქა};{ქე};{ქი};{ქო};{ქუ}
+soz: ტბა = göl
+soz: კუდი = kuyruk
+soz: ქარი = rüzgâr|foto/1f32c
+soz: ქვა = taş|foto/1faa8
+soz: ზღვა = deniz|foto/1f30a
+soz: ხუთი = beş
+soz: ტორტი = pasta|foto/1f370
+orn: კატას დიდი კუდი აქვს. = Kedinin büyük bir kuyruğu var.
+orn: ეს ლუკას ქუდი არის. = Bu Lukaʼnın şapkası.
+orn: აი, დიდი ტორტი! = İşte büyük bir pasta!
+[dene]
+dinle|{კუდი}|kuyruk|şapka;göl;taş|{კუდი} kuyruk, {ქუდი} şapkadır.
+yaz|“Şapka” sözcüğünü Gürcüce yaz.|{ქუდი}||İlk harf nefeslidir: {ქ}
+[test]
+dinle|{ქუდი}|şapka|kuyruk;rüzgâr;kedi|{ქ} nefeslidir, {ქუდი} şapkadır.
+sec|Hangi harf nefessizdir?|{ტ}|{თ};{ქ};{შ}|{ტ} ve {კ} söylenirken nefes çıkmaz.
+yaz|“Göl” sözcüğünü Gürcüce yaz.|{ტბა}||{ტ} ve {ბ} yan yana gelir.
+
+@ 2
+anlat: Gürcücede üç ayrı “k” vardır. Sırayla dinle: {ქ} nefesli, {კ} nefessiz, {ყ} boğazın en gerisinden.
+tablo: Üç “k” sesi|Harf;Nasıl?;Örnek|{ქ};nefesli;{ქარი}|{კ};sert, nefessiz;{კარი}|{ყ};boğazdan, sert;{ყური}
+anlat: {ქარი} “rüzgâr”, {კარი} “kapı” demektir. Pencereyi açıp {ქარი} de, kapıyı gösterip {კარი} de. Hareketle öğrenilen sözcük daha zor unutulur.
+tablo: Hece tablosu| ;{ა};{ე};{ი};{ო};{უ}|{ყ};{ყა};{ყე};{ყი};{ყო};{ყუ}|{პ};{პა};{პე};{პი};{პო};{პუ}|{ჯ};{ჯა};{ჯე};{ჯი};{ჯო};{ჯუ}
+soz: ყავა = kahve
+soz: ყურძენი = üzüm|foto/1f347
+soz: პალტო = palto
+soz: პატარა = küçük
+soz: ჯილდო = ödül|foto/1f3c6
+soz: პაპა = dede (bazı yörelerde)
+orn: პური და ყველი = ekmek ve peynir
+orn: სპილოს დიდი ყური აქვს. = Filin büyük kulağı var.
+orn: პატარა პეპელა = küçük kelebek
+[dene]
+dinle|{ქარი}|rüzgâr|kapı;kulak;peynir|{ქარი} rüzgâr, {კარი} kapıdır.
+resim|foto/1f3c6|{ჯილდო}|{ჯამი};{პალტო};{პური}|Ödül {ჯილდო} demektir.
+[test]
+dinle|{კარი}|kapı|rüzgâr;şapka;kulak|{კ} nefessizdir, {კარი} kapıdır.
+yaz|“Peynir” sözcüğünü Gürcüce yaz.|{ყველი}||{ყვე-ლი}
+sec|{ყ} sesi nereden çıkar?|boğazın en gerisinden|dudaklardan;dişlerin arasından;burundan|Bu sesin Türkçede karşılığı yoktur.
+
+@ 3
+tablo: Uzun ve kısa biçim|Sonu;Uzun;Kısa|{-ი};{სახლი არის};{სახლია}|{-ა};{კატა არის};{კატაა}|{-ე};{ხე არის};{ხეა}|{-ო};{რადიო არის};{რადიოა}|{-უ};{ბუ არის};{ბუა}
+anlat: Tabloda tek bir kural var: sözcük {-ი} ile bitse de, başka bir ünlüyle bitse de {-ა} eklenir ve hiçbir ses düşmez.
+anlat: Olumsuzda ve soruda da kısa biçim kullanılır: {ეს კატა არაა.} ya da {ეს არ არის კატა.} “Bu kedi değil.” {ეს კატაა?} “Bu kedi mi?”
+yanlis: {ეს კატა.}|{ეს კატაა.}|Kısa biçimde {-ა} yutulmaz. İki {ა} duyulur ve yazılır.
+yanlis: {სახლი არის დიდია.}|{სახლი დიდია.}|{არის} ile {-ა} aynı anda kullanılmaz, birini seç.
+soz: ახალი = yeni
+soz: ძველი = eski
+soz: თბილი = ılık, sıcak
+soz: ცივი = soğuk
+orn: წყალი ცივია. = Su soğuk.
+orn: ოთახი თბილია. = Oda sıcak.
+orn: ეს სახლი ძველია, ის სახლი ახალია. = Bu ev eski, şu ev yeni.
+orn: პური თბილია? = Ekmek sıcak mı?
+orn: კი, ძალიან თბილია! = Evet, çok sıcak!
+[dene]
+sec|{ხე} sözcüğünün “ağaçtır” biçimi hangisidir?|{ხეა}|{ხე};{ხია};{ხეაა}|Sözcüğe {-ა} eklenir, ses düşmez.
+sirala|“Şu ev yeni.”|{ის სახლი ახალია.}|{არის}|{ახალი} + {-ა}
+[test]
+sec|Hangi cümle yanlıştır?|{კატა არის პატარაა.}|{კატა პატარაა.};{კატა არის პატარა.};{ეს კატაა.}|{არის} ile {-ა} birlikte olmaz.
+dinle|{ოთახი თბილია.}|Oda sıcak.|Oda soğuk.;Oda büyük.;Sıcak oda nerede?|{თბილი} ılık, sıcak demektir.
+yaz|“Bu evdir.” cümlesindeki “evdir” sözcüğünü kısa biçimiyle yaz.|{სახლია}||{სახლი} + {-ა}
+
+@ 4
+anlat: Evdeki sözcükleri odaya göre öğren. Gözünü kapat, evin içinde yürüdüğünü düşün ve gördüğün eşyaları söyle.
+tablo: Hangi odada ne var?|Oda;Eşya|{ოთახი};{დივანი, სკამი, სურათი}|{საძინებელი};{საწოლი, სარკე, ლამპა}|{სამზარეულო};{მაგიდა, მაცივარი, თეფში}|{აბაზანა};{სარკე, წყალი}
+soz: საძინებელი = yatak odası
+soz: აბაზანა = banyo
+soz: მაცივარი = buzdolabı
+soz: თეფში = tabak|foto/1f37d
+soz: კოვზი = kaşık|foto/1f944
+soz: ეზო = avlu, bahçe
+soz: სართული = kat
+soz: გასაღები = anahtar|foto/1f511
+orn: სამზარეულო პატარაა, მაგრამ ლამაზია. = Mutfak küçük ama güzel.
+orn: აი, ჩემი საძინებელი. = İşte yatak odam.
+orn: მაცივარი სამზარეულოშია. = Buzdolabı mutfakta.
+orn: ჩვენი სახლი მეორე სართულზეა. = Evimiz ikinci katta.
+soz: მაგრამ = ama, fakat
+soz: მეორე = ikinci
+[dene]
+sec|{მაცივარი} hangi odadadır?|{სამზარეულო}|{საძინებელი};{აივანი};{ეზო}|{მაცივარი} buzdolabı, {სამზარეულო} mutfaktır.
+resim|foto/1f944|{კოვზი}|{თეფში};{გასაღები};{ლამპა}|Kaşık {კოვზი} demektir.
+[test]
+dinle|{ჩვენი სახლი მეორე სართულზეა.}|Evimiz ikinci katta.|Evimizin iki odası var.;Evimiz çok büyük.;Bu ikinci evimiz.|{სართული} kat demektir.
+resim|foto/1f511|{გასაღები}|{კოვზი};{თეფში};{სურათი}|Anahtar {გასაღები} demektir.
+sec|{სამზარეულო პატარაა, მაგრამ ლამაზია.} ne demektir?|Mutfak küçük ama güzel.|Mutfak büyük ve güzel.;Mutfak küçük ve eski.;Güzel bir mutfak istiyorum.|{მაგრამ} ama demektir.
+
+@ 5
+tablo: Yer ekleri|Yalın;İçinde {-ში};Üstünde {-ზე}|{სახლი};{სახლში};{სახლზე}|{მაგიდა};{მაგიდაში};{მაგიდაზე}|{ხე};{ხეში};{ხეზე}|{ეზო};{ეზოში};{ეზოზე}
+anlat: Bu eklere bir de {-სთან} ya da {-თან} eklenir. “Yanında” demektir: {კარი} → {კართან} “kapının yanında”, {ხე} → {ხესთან} “ağacın yanında”.
+yanlis: {კატა სკამიზეა.}|{კატა სკამზეა.}|{-ი} ile biten adda ek gelirken {ი} düşer.
+yanlis: {ლუკა არის სკოლა.}|{ლუკა სკოლაშია.}|“Okulda” derken {-ში} gerekir.
+soz: ქვეშ = altında
+soz: შიგნით = içeride
+soz: გარეთ = dışarıda
+orn: კატა მაგიდის ქვეშაა. = Kedi masanın altında.
+orn: ბურთი ხესთანაა. = Top ağacın yanında.
+orn: მამა გარეთაა, ეზოში. = Baba dışarıda, bahçede.
+orn: ქუდი სკამზე არ არის. = Şapka sandalyenin üstünde değil.
+kon: ნინო: დედა, სად არის ჩემი ქუდი? = Anne, şapkam nerede?
+kon: დედა: ქუდი სკამზეა. = Şapka sandalyenin üstünde.
+kon: ნინო: სკამზე არ არის. = Sandalyenin üstünde değil.
+kon: დედა: მაგიდის ქვეშ ნახე! = Masanın altına bak!
+kon: ნინო: აი, აქაა! მადლობა! = İşte, burada! Teşekkürler!
+soz: ნახე = bak, gör
+[dene]
+sec|“Ağacın yanında” hangisidir?|{ხესთან}|{ხეზე};{ხეში};{ხე ქვეშ}|{-სთან} yanında demektir.
+sirala|“Top masanın altında.”|{ბურთი მაგიდის ქვეშაა.}|{ზე}|{ქვეშ} altında demektir, sonuna {-ა} gelir.
+[test]
+sec|Ninoʼnun şapkası nerede çıktı?|masanın altında|sandalyenin üstünde;bahçede;dolapta|{მაგიდის ქვეშ ნახე!}
+dinle|{მამა გარეთაა, ეზოში.}|Baba dışarıda, bahçede.|Baba içeride, odada.;Baba nerede?;Baba okulda.|{გარეთ} dışarıda demektir.
+yaz|“Evde” sözcüğünü Gürcüce yaz.|{სახლში}||{სახლი} sözcüğünden {ი} düşer, {-ში} gelir.
+
+@ 6
+anlat: İkinci parça: Ana kendi odasını anlatıyor. Eklere dikkat et: {-ში} ve {-ზე} kaç kez geçiyor?
+oku: ეს ანას ოთახია. = Bu Anaʼnın odası.
+oku: ოთახი პატარაა და თბილია. = Oda küçük ve sıcak.
+oku: ოთახში არის დივანი, მაგიდა და სკამი. = Odada kanepe, masa ve sandalye var.
+oku: მაგიდაზე ლამპა და რადიოა. = Masanın üstünde lamba ve radyo var.
+oku: დივანზე პატარა კატაა. = Kanepenin üstünde küçük bir kedi var.
+oku: კატას ლუსი ქვია. = Kedinin adı Lusi.
+oku: სად არის ანა? ანა აივანზეა! = Ana nerede? Ana balkonda!
+anlat: Parçadaki {ქვია}, {ჰქვია} biçiminin günlük konuşmadaki söylenişidir. Yazarken {ჰქვია} daha doğrudur. {ჰ} harfini beşinci ünitede öğreneceksin.
+[dene]
+sec|Radyo nerede?|masanın üstünde|kanepenin üstünde;balkonda;sandalyenin altında|{მაგიდაზე ლამპა და რადიოა.}
+sec|Ana nerede?|balkonda|odada;mutfakta;okulda|{ანა აივანზეა!}
+[test]
+sec|Anaʼnın odası nasıl?|küçük ve sıcak|büyük ve soğuk;eski ve karanlık;yeni ve büyük|{ოთახი პატარაა და თბილია.}
+sirala|“Kanepenin üstünde küçük bir kedi var.”|{დივანზე პატარა კატაა.}|{ქვეშ}|{დივანი} + {-ზე}
+dinle|{ოთახში არის დივანი და მაგიდა.}|Odada kanepe ve masa var.|Kanepe masanın yanında.;Odada sandalye yok.;Mutfakta masa var.|{ოთახში} odada demektir.
+
+@ 7|Dinleme|Evi gezelim
+anlat: Bir konuk eve geliyor. Dinlerken bir kâğıda evin planını çiz: Hangi oda nerede?
+kon: ელენე: გამარჯობა! ეს ჩემი სახლია. = Merhaba! Bu benim evim.
+kon: დათო: რა ლამაზია! = Ne kadar güzel!
+kon: ელენე: აქ სამზარეულოა. ბებია სამზარეულოშია. = Burası mutfak. Ninem mutfakta.
+kon: დათო: ეს ვისი ოთახია? = Bu kimin odası?
+kon: ელენე: ეს ჩემი ძმის ოთახია. = Bu erkek kardeşimin odası.
+kon: დათო: შენი ოთახი სად არის? = Senin odan nerede?
+kon: ელენე: ჩემი ოთახი იქ არის, აივანთან. = Benim odam orada, balkonun yanında.
+kon: დათო: აივანი დიდია? = Balkon büyük mü?
+kon: ელენე: არა, პატარაა, მაგრამ ძალიან ლამაზია. = Hayır, küçük ama çok güzel.
+soz: ვისი = kimin
+soz: იქ = orada
+soz: რა ლამაზია! = ne güzel!
+tablo: Burada, orada|Sözcük;Türkçe;Örnek|{აქ};burada;{ბებია აქაა.}|{იქ};orada;{დათო იქაა.}|{ვისი};kimin;{ვისი ქუდია?}|{ჩემი};benim;{ჩემი ქუდია.}
+anlat: {რა} “ne” demektir ama sıfattan önce gelince beğeni bildirir: {რა ლამაზია!} “Ne güzel!”, {რა დიდია!} “Ne büyük!”
+[dene]
+sec|Mutfakta kim var?|nine|Dato;Elene;erkek kardeş|{ბებია სამზარეულოშია.}
+sec|Eleneʼnin odası nerede?|balkonun yanında|mutfağın yanında;ikinci katta;bahçede|{აივანთან}
+dinle|{ეს ვისი ოთახია?}|Bu kimin odası?|Bu benim odam.;Odan nerede?;Bu oda büyük mü?|{ვისი} kimin demektir.
+yaz|“Balkon” sözcüğünü Gürcüce yaz.|{აივანი}||{აი-ვა-ნი}
+sirala|“Ne güzel bir ev!”|{რა ლამაზი სახლია!}|{არის}|{რა} burada beğeni bildirir.
+[test]
+sec|Balkon nasıl?|küçük ama güzel|büyük ve güzel;eski ve küçük;yeni ve büyük|{პატარაა, მაგრამ ძალიან ლამაზია.}
+dinle|{ჩემი ოთახი იქ არის.}|Odam orada.|Odam burada.;Odan nerede?;Bu onun odası.|{იქ} orada demektir.
+sec|{აქ} ile {იქ} arasındaki fark nedir?|burada ve orada|içeride ve dışarıda;üstünde ve altında;benim ve senin|İlk harfe dikkat et.
+sirala|“Bu kimin şapkası?”|{ეს ვისი ქუდია?}|{ვინ}|{ვისი} kimin demektir.
+yaz|“Orada” sözcüğünü Gürcüce yaz.|{იქ}||{ი} ve {ქ}
+sec|Bir şeyi çok beğendin. Ne dersin?|{რა ლამაზია!}|{სად არის?};{ვისია?};{არ არის.}|{რა} + sıfat + {-ა}
+dinle|{ბებია სამზარეულოშია.}|Nine mutfakta.|Nine balkonda.;Nine nerede?;Mutfak büyük.|{სამზარეულო} mutfak demektir.
+esle|Eşleştir.|{აქ}=burada;{იქ}=orada;{გარეთ}=dışarıda;{ქვეშ}=altında||Dördü de yer bildirir.
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Ünitenin özetini oku. Her kalıpla kendi evinden bir örnek söyle.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|“-dır”, kısa;{სახლია, კატაა}|İçinde;{სახლში, ოთახში}|Üstünde;{სკამზე, მაგიდაზე}|Altında, yanında;{მაგიდის ქვეშ, კართან}|Kimin?;{ვისი? ჩემი, შენი, ლუკას}
+anlat: Türkçeden Gürcüceye çevirirken yer ekini sözcüğün sonuna yapıştır, sonra “-dır” anlamındaki {-ა} ekini en sona koy: ev + de + dir → {სახლ-ში-ა}. İki dil burada birbirine çok benzer.
+orn: წიგნი მაგიდაზეა. = Kitap masanın üstünde.
+orn: ჩემი ბურთი ეზოშია. = Topum bahçede.
+orn: ვისია ეს ქუდი? = Bu şapka kimin?
+orn: ლუკას ოთახში დიდი ტელევიზორია. = Lukaʼnın odasında büyük bir televizyon var.
+yanlis: {მაგიდაზეაა}|{მაგიდაზეა}|Yer ekinden sonra {-ა} yalnız bir kez gelir.
+kultur: Gürcü evlerinde konuk için hazırlanan sofra evin en önemli köşesidir. Dağ bölgesi Svanetiʼde ise eski evlerin yanında yüksek taş kuleler bulunur. Bunlara {კოშკი} denir. Aileler tehlike anında bu kulelere sığınırdı.
+soz: კოშკი = kule
+anlat: Yazma ve konuşma görevi: Odanı beş cümleyle anlat. Başlangıç: {ეს ჩემი ოთახია. ოთახში არის ...} Her cümlede bir yer eki kullan.
+[dene]
+sirala|“Kitap masanın üstünde.”|{წიგნი მაგიდაზე არის.}|{ქვეშ}|{მაგიდა} + {-ზე}
+sec|{სახლშია} sözcüğü nasıl kurulmuştur?|ev + içinde + dir|ev + üstünde + dir;ev + ler + dir;ev + den + dir|{სახლ-ში-ა}
+sec|“Topum bahçede.” hangisidir?|{ჩემი ბურთი ეზოშია.}|{ჩემი ბურთი ეზოა.};{შენი ბურთი ეზოშია.};{ეზო ჩემი ბურთია.}|{ეზო} + {-ში} + {-ა}
+yaz|“Masanın üstünde” sözünü tek sözcükle yaz.|{მაგიდაზე}||{მაგიდა} + {-ზე}
+dinle|{ვისია ეს ქუდი?}|Bu şapka kimin?|Şapka nerede?;Bu benim şapkam.;Bu şapka yeni mi?|{ვისია} kimindir demektir.
+[test]
+sec|{კოშკი} nedir?|kule|köprü;balkon;kapı|Svanetiʼnin ünlü taş yapılarıdır.
+sirala|“Kedi kanepenin üstünde değil.”|{კატა დივანზე არ არის.}|{არა}|Fiilden önce {არ} gelir.
+dinle|{ლუკას ოთახში ტელევიზორია.}|Lukaʼnın odasında televizyon var.|Luka televizyon izliyor.;Televizyon mutfakta.;Lukaʼnın odası nerede?|{ოთახში} odada demektir.
+sec|Boşluğa ne gelir? {კატა სკამ___ არის.} (Kedi sandalyenin üstünde.)|{ზე}|{ში};{თან};{დან}|{-ზე} üstünde demektir.
+yaz|“Oda” sözcüğünü Gürcüce yaz.|{ოთახი}||{ო-თა-ხი}
+sec|“Yatak odasında” hangisidir?|{საძინებელში}|{საძინებელზე};{საძინებელი};{საძინებლიდან}|{-ში} içinde demektir.
+sec|Hangi cümlede yer eki vardır?|{მამა ეზოშია.}|{ეზო დიდია.};{ეს ეზოა.};{ვისია ეზო?}|{ეზო} + {-ში}
+esle|Eki anlamıyla eşleştir.|{-ში}=içinde;{-ზე}=üstünde;{-თან}=yanında;{-დან}=-den||Dört ek de sözcüğün sonuna gelir.
+
+@@
+dinle|{კუდი}|kuyruk|şapka;kapı;kaplumbağa|{კუდი} nefessiz {კ} ile başlar.
+sec|“Kedi masanın altında.” hangisidir?|{კატა მაგიდის ქვეშაა.}|{კატა მაგიდაზეა.};{კატა მაგიდასთანაა.};{კატა მაგიდაა.}|{ქვეშ} altında demektir.
+sirala|“Bu oda çok güzel.”|{ეს ოთახი ძალიან ლამაზია.}|{არის}|{-ა} varken {არის} gerekmez.
+yaz|“Pencere değil, kapı!” “Kapı” sözcüğünü Gürcüce yaz.|{კარი}||İlk harf nefessiz {კ}
+sec|{ვისი} sözcüğü neyi sorar?|kimin olduğunu|nerede olduğunu;kaç tane olduğunu;ne renk olduğunu|{ვისი ოთახია?} Kimin odası?

@@ -1,0 +1,227 @@
+@ 1
+tablo: Yazılışı ve okunuşu tuzaklı sayılar|Sayı;Dikkat|{one};“w” sesiyle başlar|{two};{w} okunmaz|{three};dil dişlerin arasında|{four};{u} okunmaz|{eight};{gh} okunmaz
+anlat: Çoğul eki {-s} her sözcükte aynı duyulmaz. {Books} sözcüğünde “s”, {bags} sözcüğünde “z”, {boxes} sözcüğünde “iz” gibi duyulur.
+tablo: Çoğul nasıl yapılır?|Tek;Çok;Kural|{a book};{two books};{-s}|{a bag};{three bags};{-s}|{a box};{four boxes};{-es}|{a baby};{five babies};{y} yerine {-ies}|{a child};{six children};özel biçim
+yanlis: {two book}|{two books}|Türkçede “iki kitaplar” denmez ama İngilizcede {-s} gerekir.
+yanlis: {two childs}|{two children}|Bazı sözcüklerin çoğulu özeldir, ezberlenir.
+soz: box = kutu
+soz: child = çocuk
+soz: children = çocuklar
+soz: how many = kaç tane
+orn: How many books? Four books. = Kaç kitap? Dört kitap.
+orn: I have two cats and one dog. = İki kedim ve bir köpeğim var.
+orn: There are seven days in a week. = Bir haftada yedi gün vardır.
+orn: Five children are in the garden. = Bahçede beş çocuk var.
+[dene]
+sec|“Üç kutu” hangisidir?|{three boxes}|{three box};{three boxs};{a three box}|{Box} sözcüğü {-es} alır.
+sec|{Seven} + {two} kaç eder?|{nine}|{eight};{ten};{six}|7 + 2 = 9
+[test]
+sec|“İki çocuk” hangisidir?|{two children}|{two child};{two childs};{two childrens}|{Child} sözcüğünün çoğulu {children} olur.
+dinle|{eight}|8|3;6;1|{Eight} sekizdir, {gh} okunmaz.
+sirala|“Kaç kitap?” sorusuna: “Altı kitap, iki defter.”|{Six books and two notebooks.}|{a}|Çoğulda {-s} gelir.
+
+@ 2
+tablo: {-teen} mi {-ty} mi?|13–19;Onluk|{thirteen} (13);{thirty} (30)|{fourteen} (14);{forty} (40)|{fifteen} (15);{fifty} (50)|{sixteen} (16);{sixty} (60)|{eighteen} (18);{eighty} (80)|{nineteen} (19);{ninety} (90)
+anlat: Yüzden büyük sayılarda İngilizler {and} der: 105 → {a hundred and five}, 230 → {two hundred and thirty}.
+anlat: Sayıyı yazarken onlukla birlik arasına kısa çizgi koy: {forty-two}. Yüzlükten sonra çizgi yoktur.
+yanlis: {two hundreds books}|{two hundred books}|{Hundred} sözcüğü sayıdan sonra {-s} almaz.
+yanlis: {fourty}|{forty}|{Forty} sözcüğünde {u} yoktur.
+soz: fourteen = on dört
+soz: sixteen = on altı
+soz: seventy = yetmiş
+soz: number = sayı, numara
+soz: plus = artı
+soz: minus = eksi
+orn: Twenty plus thirty is fifty. = Yirmi artı otuz, elli eder.
+orn: My grandmother is seventy-five. = Ninem yetmiş beş yaşında.
+orn: There are three hundred students in my school. = Okulumda üç yüz öğrenci var.
+orn: It's page forty-two. = Kırk ikinci sayfa.
+[dene]
+dinle|{fifteen}|15|50;5;55|Vurgu sonda: {-teen}
+sec|{Twenty plus twelve} kaç eder?|{thirty-two}|{twenty-two};{forty-two};{thirty}|20 + 12 = 32
+[test]
+dinle|{sixty}|60|16;6;70|Vurgu başta, {-ty} ile bitiyor.
+sec|205 nasıl okunur?|{two hundred and five}|{two hundreds five};{twenty and five};{two and hundred five}|Yüzlükten sonra {and} gelir.
+yaz|“Kırk” sayısını İngilizce yaz.|{forty}||İçinde {u} yoktur.
+
+@ 3
+tablo: Yaş sorma ve söyleme|Kişi;Soru;Yanıt|sen;{How old are you?};{I'm twelve.}|o (erkek);{How old is he?};{He's five.}|o (kadın);{How old is she?};{She's forty.}|onlar;{How old are they?};{They're ten.}|bir eşya;{How old is your house?};{It's fifty years old.}
+yanlis: {I have twelve years.}|{I'm twelve years old.}|Yaş söylerken {have} kullanılmaz.
+yanlis: {I'm twelve years.}|{I'm twelve.}|Ya yalnız sayıyı ya da {years old} ile bütününü söyle.
+soz: birthday = doğum günü|foto/1f382
+soz: today = bugün
+soz: tomorrow = yarın
+soz: baby = bebek|foto/1f476
+soz: grandfather = dede|foto/1f474
+soz: young = genç
+orn: How old is your brother? = Erkek kardeşin kaç yaşında?
+orn: He's only two. He's a baby! = Daha iki yaşında. O bir bebek!
+orn: My grandfather is eighty, but he's very strong. = Dedem seksen yaşında ama çok güçlü.
+orn: Is it your birthday today? = Bugün senin doğum günün mü?
+kon: Mrs Brown: How old is your sister, Tom? = Kız kardeşin kaç yaşında Tom?
+kon: Tom: She's seven. Her birthday is today! = Yedi. Doğum günü bugün!
+kon: Mrs Brown: Really? Happy birthday to her! = Gerçekten mi? Doğum günü kutlu olsun!
+kon: Tom: Thank you! Her cake is very big. = Teşekkürler! Pastası çok büyük.
+soz: only = yalnız, daha
+soz: really = gerçekten
+[dene]
+sec|Boşluğa ne gelir? {How old ___ your parents?}|{are}|{is};{am};{have}|{Parents} çoğuldur.
+sirala|“Erkek kardeşin kaç yaşında?”|{How old is your brother?}|{are}|Tek kişi için {is}
+[test]
+sec|Hangi yanıt yanlıştır? {How old are you?}|{I have ten.}|{I'm ten.};{I'm ten years old.};{Ten!}|Yaş söylerken {be} kullanılır.
+dinle|{She's seventeen.}|On yedi yaşında.|Yetmiş yaşında.;Yedi yaşında.;On altı yaşında.|{Seventeen} on yedidir.
+sec|Bir arkadaşının doğum günü. Ne dersin?|{Happy birthday!}|{Good night!};{How old!};{Nice to meet you!}|“Doğum günün kutlu olsun!”
+
+@ 4
+anlat: Aynada dene: {Th} derken dilinin ucu dişlerinin arasından biraz görünmeli. Görünmüyorsa “t” ya da “s” demişsindir.
+tablo: Karışan çiftler|{th};Türkçe;Başka ses;Türkçe|{three};üç;{tree};ağaç|{think};düşünmek;{sink};lavabo|{mouth};ağız;{mouse};fare|{they};onlar;{day};gün
+soz: think = düşünmek
+soz: mouth = ağız|foto/1f444
+soz: mouse = fare
+soz: father = baba|foto/1f468
+soz: brother = erkek kardeş
+soz: Thursday = perşembe
+soz: together = birlikte
+orn: My father and my mother are together. = Babam ve annem birlikte.
+orn: I think it's three. = Sanırım üç.
+orn: That thing is thin. = Şu şey ince.
+orn: They are with their brothers. = Onlar erkek kardeşleriyle.
+soz: thin = ince
+soz: with = ile, birlikte
+anlat: Tekerleme: {Three thin things.} Önce yavaş, sonra hızlı söyle. Her sözcükte dilin aynı yere gelmeli.
+yanlis: {sank you}|{thank you}|“S” değil, dil dişlerin arasında {th}.
+[dene]
+dinle|{mouth}|ağız|fare;anne;ay|{Mouth} ağız, {mouse} faredir.
+sec|Hangisinde {th} sesi titreşimlidir, yani sesli çıkar?|{this}|{three};{thing};{thank}|Elini boğazına koy: {this} derken titreşim duyarsın.
+[test]
+dinle|{three}|üç|ağaç;özgür;şey|{Three} üç, {tree} ağaçtır.
+sec|“Fare” hangisidir?|{mouse}|{mouth};{moon};{mother}|{Mouse} faredir, {mouth} ağız demektir.
+sirala|“Sanırım üç.”|{I think it's three.}|{tree}|{Think} ve {three}: ikisi de {th} ile başlar.
+
+@ 5
+anlat: Numara söylerken rakamlar üçerli ya da dörderli gruplanır ve her gruptan sonra kısa bir ara verilir.
+tablo: Anlamadığında ne dersin?|Söz;Türkçe|{Sorry?};Efendim?|{Again, please.};Tekrar lütfen.|{Slowly, please.};Yavaşça lütfen.|{Can you repeat that?};Yineleyebilir misiniz?|{Is that five or nine?};Beş mi, dokuz mu?
+soz: repeat = yinelemek
+soz: right = doğru
+soz: wrong = yanlış
+soz: call = aramak (telefonla)
+soz: message = ileti
+orn: Can you repeat that, please? = Yineleyebilir misiniz lütfen?
+orn: Is that right? Yes, that's right. = Doğru mu? Evet, doğru.
+orn: Sorry, wrong number! = Pardon, yanlış numara!
+orn: Call me tomorrow. = Yarın beni ara.
+kon: Tom: Hello, is that Emma? = Alo, Emma mı?
+kon: Woman: No, it isn't. What number do you want? = Hayır. Hangi numarayı istediniz?
+kon: Tom: Six, double four, nine, one. = Altı, dört dört, dokuz, bir.
+kon: Woman: This is six, double five, nine, one. = Burası altı, beş beş, dokuz, bir.
+kon: Tom: Oh, sorry! Wrong number. = Aa, pardon! Yanlış numara.
+kon: Woman: That's OK. Goodbye. = Sorun değil. Hoşça kalın.
+[dene]
+sec|{six, double four, nine} hangi numaradır?|6-4-4-9|6-4-9;6-2-4-9;6-6-4-9|{Double four} = 4-4
+sec|Karşındakini duyamadın. Ne dersin?|{Again, please.}|{Wrong number!};{Goodbye!};{That's right.}|Yinelemesini istersin.
+[test]
+sec|Tom hangi numarayı arıyordu?|6-4-4-9-1|6-5-5-9-1;6-4-9-1;6-4-4-1-9|{Six, double four, nine, one.}
+dinle|{Sorry, wrong number!}|Pardon, yanlış numara!|Tekrar lütfen!;Numaran kaç?;Evet, doğru.|{Wrong} yanlış demektir.
+sirala|“Yarın beni ara.”|{Call me tomorrow, please.}|{I}|{Call me} beni ara demektir.
+
+@ 6
+anlat: İkinci metin bir kütüphane kartı. Kartlarda tam cümle kurulmaz, bilgi alanları doldurulur.
+oku: Library card. Name: Yuki Tanaka. = Kütüphane kartı. Ad: Yuki Tanaka.
+oku: Age: twelve. Nationality: Japanese. = Yaş: on iki. Uyruk: Japon.
+oku: Address: 38 King Street, London. = Adres: King Street No. 38, Londra.
+oku: Yuki has three books today. = Yukiʼnin bugün üç kitabı var.
+oku: One is a storybook, and two are comics. = Biri öykü kitabı, ikisi çizgi roman.
+oku: The books are for two weeks. = Kitaplar iki haftalığına.
+soz: library = kütüphane
+soz: nationality = uyruk
+soz: storybook = öykü kitabı
+soz: comic = çizgi roman
+soz: week = hafta
+[dene]
+sec|Yukiʼnin kapı numarası kaç?|38|12;83;18|{38 King Street}
+sec|Yuki kaç çizgi roman almış?|iki|bir;üç;hiç|{Two are comics.}
+[test]
+sec|{Nationality} alanına ne yazılır?|uyruk|yaş;adres;sınıf|Yuki için {Japanese} yazıyor.
+sec|Kitaplar ne kadar süre kalabilir?|iki hafta|iki gün;üç hafta;on iki gün|{for two weeks}
+dinle|{Yuki has three books today.}|Yukiʼnin bugün üç kitabı var.|Yuki üç yaşında.;Yuki bugün kütüphanede.;Yukiʼnin otuz kitabı var.|{Three books} üç kitap demektir.
+
+@ 7|Yazma|Form dolduruyorum
+anlat: Spor kulübüne, kursa ya da kütüphaneye yazılırken form doldurursun. Bu derste formdaki alanları tanıyacak ve kendi formunu dolduracaksın.
+tablo: Formdaki alanlar|Alan;Ne yazılır?;Örnek|{First name};ad;{Elif}|{Surname};soyadı;{Kaya}|{Date of birth};doğum tarihi;{14 May 2014}|{Nationality};uyruk;{Turkish}|{Address};adres;{15 Green Street}|{Phone number};telefon;0-2-7-7-5 ...
+kon: Man: Hello! Are you new here? = Merhaba! Burada yeni misin?
+kon: Elif: Yes, I am. I want to join the swimming club. = Evet. Yüzme kulübüne katılmak istiyorum.
+kon: Man: Great! What's your first name? = Harika! Adın ne?
+kon: Elif: Elif. E, L, I, F. = Elif. E, L, I, F.
+kon: Man: And your surname? = Peki soyadın?
+kon: Elif: Kaya. = Kaya.
+kon: Man: How old are you, Elif? = Kaç yaşındasın Elif?
+kon: Elif: I'm twelve. = On iki yaşındayım.
+kon: Man: Thank you. Here is your card! = Teşekkürler. İşte kartın!
+soz: join = katılmak
+soz: club = kulüp
+soz: form = form
+soz: date of birth = doğum tarihi
+soz: here is = işte, buyurun
+anlat: Formu büyük ve okunaklı harflerle doldur. {BLOCK CAPITALS} yazıyorsa bütün harfleri büyük yazman istenir.
+kultur: Birleşik Krallıkʼta tarih önce gün, sonra ay, sonra yıl olarak yazılır: {14/05/2014} 14 Mayıstır. Amerikaʼda ise önce ay yazılır. Karışmaması için ayı yazıyla yazmak iyi bir çözümdür.
+anlat: Yazma görevi: Defterine bir kulüp formu çiz ve doldur. Sonra kendini şu kalıpla tanıt: {My first name is ... . My surname is ... . I'm ... years old.}
+[dene]
+sec|{Date of birth} alanına ne yazarsın?|doğduğun günü|bugünün tarihini;doğduğun şehri;yaşını|{Birth} doğum demektir.
+sec|Elif hangi kulübe katılıyor?|yüzme|satranç;resim;futbol|{the swimming club}
+sirala|“Soyadım Kaya.”|{My surname is Kaya.}|{name}|{Surname} soyadı demektir.
+yaz|“Yaş” sözcüğünü İngilizce yaz.|{age}||Üç harflidir.
+dinle|{What's your surname?}|Soyadın ne?|Adın ne?;Yaşın kaç?;Adresin ne?|{Surname} soyadıdır.
+[test]
+sec|{BLOCK CAPITALS} yazan formu nasıl doldurursun?|bütün harfleri büyük yazarak|küçük harflerle;kırmızı kalemle;yalnız rakamla|Okunaklı olsun diye istenir.
+dinle|{Here is your card!}|İşte kartın!|Kartın nerede?;Bu senin kartın mı?;Kartım yok.|{Here is} işte demektir.
+sec|{03/04/2020} İngiltereʼde hangi gündür?|3 Nisan|4 Mart;3 Mart;4 Nisan|Önce gün, sonra ay yazılır.
+sirala|“Yüzme kulübüne katılmak istiyorum.”|{I want to join the swimming club.}|{am}|{I want to} istiyorum demektir.
+yaz|“Adres” sözcüğünü İngilizce yaz.|{address}||İki {d}, iki {s} vardır.
+sec|Formda {Nationality} için hangisini yazarsın?|{Turkish}|{Turkey};{Ankara};{twelve}|Ülke değil, uyruk yazılır.
+dinle|{I'm new here.}|Burada yeniyim.|Yeni evim burada.;Buraya gel.;Yeni misin?|{New} yeni, {here} burada demektir.
+esle|Alanı örneğiyle eşleştir.|{First name}=Elif;{Age}=12;{Nationality}={Turkish};{Address}={15 Green Street}||Her alana doğru bilgi yazılır.
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Ünitenin özetini oku. Sayıları yüksek sesle, vurgusuna dikkat ederek söyle.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Sayılar;{one ... a hundred}|Çoğul;{books, boxes, children}|Yaş;{How old are you? I'm twelve.}|Telefon;{My number is ...}|Anlamadım;{Again, please. Slowly.}|Ses;{three} ve {tree}
+anlat: Çeviride sayıya dikkat: Türkçede sayıdan sonra ad tekildir, İngilizcede çoğuldur. “Beş kedi” → {five cats}. Tersine çevirirken {-s} ekini Türkçeye “-lar” diye taşıma.
+orn: We are twenty students in the class. = Sınıfta yirmi öğrenciyiz.
+orn: Her phone number is easy. = Onun telefon numarası kolay.
+orn: These two children are my cousins. = Bu iki çocuk kuzenlerim.
+orn: The museum is a hundred and fifty years old. = Müze yüz elli yaşında.
+soz: easy = kolay
+soz: these = bunlar, bu ...lar
+kon: Emma: Let's play a number game! = Haydi bir sayı oyunu oynayalım!
+kon: Jack: OK. What's fifteen plus thirty? = Tamam. On beş artı otuz kaç eder?
+kon: Emma: Forty-five! My turn. What's ninety minus nineteen? = Kırk beş! Sıra bende. Doksan eksi on dokuz kaç eder?
+kon: Jack: Hmm ... sixty-one? = Hımm... altmış bir mi?
+kon: Emma: No! It's seventy-one. = Hayır! Yetmiş bir.
+kon: Jack: You're very good at maths! = Matematikte çok iyisin!
+soz: game = oyun
+soz: turn = sıra
+soz: maths = matematik
+soz: good at = (bir şeyde) iyi
+yanlis: {These is my cousins.}|{These are my cousins.}|{These} çoğuldur, {are} ister.
+anlat: Konuşma görevi: Bir arkadaşınla sayı oyunu oyna. Biri {What's ... plus ...?} diye sorsun, öbürü yanıtlasın. Tek başınaysan saatteki sayıları, sayfa numaralarını İngilizce oku.
+[dene]
+sec|“Bu iki çocuk” hangisidir?|{these two children}|{this two children};{these two child};{these two childs}|Çoğul için {these} ve {children}.
+sec|{What's ninety minus nineteen?} Yanıt hangisidir?|{seventy-one}|{sixty-one};{eighty-one};{seventeen}|90 - 19 = 71
+sirala|“Sıra bende.”|{It is my turn.}|{your}|{Turn} sıra demektir.
+yaz|“Sayı, numara” sözcüğünü İngilizce yaz.|{number}||{phone number}
+dinle|{Her phone number is easy.}|Onun telefon numarası kolay.|Telefon numaram kolay.;Telefonu yeni.;Telefon numarası kaç?|{Easy} kolay demektir.
+[test]
+sec|“Beş kedi” hangisidir?|{five cats}|{five cat};{a five cats};{cats five}|Sayıdan sonra {-s} gelir.
+sirala|“Sınıfta otuz öğrenci var.”|{There are thirty students in the class.}|{student}|{There are} “var” demektir.
+dinle|{fourteen plus forty}|14 + 40|40 + 40;14 + 14;40 + 4|{-teen} ve {-ty} ayrımına dikkat et.
+sec|{You're good at maths.} ne demektir?|Matematikte iyisin.|Matematik kolaydır.;Matematiği seviyorum.;Matematik öğretmenisin.|{Good at} bir işte iyi olmak demektir.
+yaz|“Çocuklar” sözcüğünü İngilizce yaz.|{children}||{child} + {ren}
+sec|100 yaşındaki bir ev için ne dersin?|{It's a hundred years old.}|{It has a hundred years.};{It's hundred old.};{It's a hundred year.}|Eşyanın yaşı da {be} ile söylenir.
+sec|Boşluğa ne gelir? {___ are my books.}|{These}|{This};{It};{That}|{Are} ve {books} çoğul ister.
+esle|Eşleştir.|{thirteen}=13;{thirty}=30;{three}=3;{tree}=ağaç||Dördü de {t} ya da {th} ile başlar.
+
+@@
+dinle|{fifty}|50|15;5;55|{-ty} ile biter, vurgu başta.
+sec|“Dört kutu” hangisidir?|{four boxes}|{four box};{forty boxes};{four boxs}|{Box} sözcüğü {-es} alır.
+sec|Telefonda yanlış yeri aradın. Ne dersin?|{Sorry, wrong number!}|{Happy birthday!};{Here is your card!};{Good evening!}|{Wrong} yanlış demektir.
+sirala|“Ninen kaç yaşında?”|{How old is your grandmother?}|{are}|Tek kişi için {is}
+yaz|“Üç” sayısını İngilizce yaz.|{three}||{th} ile başlar.
