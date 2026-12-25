@@ -1,0 +1,171 @@
+# ünite|A2|15|{დიდი სუფრა}|Büyük sofra
+
+@ 1|Sözcük|Davet ve kutlama
+resim: foto/1f389
+soz: მოწვევა = davet
+soz: გეპატიჟები = seni davet ediyorum
+soz: ქორწილი = düğün
+soz: პატარძალი = gelin
+soz: სიძე = damat
+soz: სუფრა = şölen sofrası
+soz: სტუმარი = konuk
+soz: ნათესავი = akraba
+soz: მუსიკოსი = müzisyen
+soz: ვცეკვავთ = dans ediyoruz
+soz: სურვილი = dilek, istek
+orn: შაბათს ქორწილში გეპატიჟები! = Seni cumartesi düğüne davet ediyorum!
+orn: ასი სტუმარი მოვიდა. = Yüz konuk geldi.
+[dene]
+dinle|{ქორწილი}|düğün|davet;akraba;dilek|{ქორწილი} düğün demektir.
+sec|{პატარძალი} kimdir?|gelin|damat;konuk;müzisyen|{პატარძალი} gelin demektir.
+sec|{გეპატიჟები} ne demektir?|seni davet ediyorum|seni özlüyorum;seni arıyorum;seni bekliyorum|{გე-} sana yöneliktir.
+[test]
+sec|{სტუმარი} sözcüğünün karşı tarafı kimdir?|{მასპინძელი}|{ნათესავი};{მუსიკოსი};{სიძე}|Konuk ve ev sahibi.
+sirala|“Seni doğum günüme davet ediyorum.”|{დაბადების დღეზე გეპატიჟები.}|{მოწვევა}|{-ზე} burada “-e” anlamındadır.
+sec|Amca, teyze, kuzen nedir?|{ნათესავი}|{მეზობელი};{თანამშრომელი};{მუსიკოსი}|Akraba.
+dinle|{ასი სტუმარი}|yüz konuk|altı konuk;yüz akraba;çok konuk|{ასი} yüz demektir.
+esle|Eşleştir.|{სიძე}=damat;{სურვილი}=dilek;{მოწვევა}=davet;{ნათესავი}=akraba||Kutlama.
+
+@ 2|Dil Bilgisi|Bana mı, ona mı? {მო-მ / მი-}
+anlat: “Bana ver” ile “ona ver” Gürcücede iki ayrı biçimdir. {მო-მ} “bana doğru”, {მი-} “ona doğru”:
+soz: მომეცი! – მიეცი! = Bana ver! – Ona ver!
+soz: მომიტანე! – მიუტანე! = Bana getir! – Ona götür!
+soz: მომწერე! – მისწერე! = Bana yaz! – Ona yaz!
+soz: მითხარი! – უთხარი! = Bana söyle! – Ona söyle!
+soz: მაჩვენე! – აჩვენე! = Bana göster! – Ona göster!
+orn: მომეცი პური, თუ შეიძლება. = Bana ekmek ver lütfen.
+orn: ნინოს მიეცი ეს წიგნი! = Bu kitabı Ninoʼya ver!
+anlat: Kime verildiği {-ს} alır ({ნინოს}), verilen şey emirde ek almaz ({წიგნი}).
+anlat: {მ-} bana, {უ-} ona: Bu ikiliyi {მიყვარს – უყვარს} takımından tanıyorsun!
+[dene]
+sec|“Bana söyle!” hangisidir?|{მითხარი!}|{უთხარი!};{თქვა!};{გითხარი!}|{მ-} bana demektir.
+sec|Boşluğa ne gelir? {ლუკას ___ წყალი!} (ona ver)|{მიეცი}|{მომეცი};{მაჩუქა};{მოდი}|{მი-} ona doğru.
+dinle|{მაჩვენე!}|Bana göster!|Ona göster!;Bana ver!;Beni dinle!|{აჩვენე} ona göster, {მაჩვენე} bana göster.
+[test]
+sec|{უთხარი ბებიას!} ne demektir?|Nineye söyle!|Nine söyledi!;Bana nineyi söyle!;Nineyi çağır!|{უ-} ona demektir.
+sec|Boşluğa ne gelir? {___ წერილს, როცა ჩახვალ!} (bana yazacaksın)|{მომწერ}|{მისწერ};{ვწერ};{წერს}|{მომ-} bana doğru.
+sirala|“Bana tuzu ver lütfen!”|{მომეცი მარილი, თუ შეიძლება!}|{მარილს}|Emirde nesne ek almaz.
+sec|{მიუტანე დედას ყვავილი!} Çiçek kime gidecek?|{დედა}|{მე};{შენ};{ყვავილი}|Alan kişi {-ს} alır.
+esle|Eşleştir.|{მომეცი}=bana ver;{მიეცი}=ona ver;{მითხარი}=bana söyle;{უთხარი}=ona söyle||Bana ve ona.
+
+@ 3|Konuşma|Kabul etmek, reddetmek
+soz: სიამოვნებით! = memnuniyetle!
+soz: აუცილებლად მოვალ! = Mutlaka geleceğim!
+soz: სამწუხაროდ, ვერ მოვალ. = Ne yazık ki gelemeyeceğim.
+soz: სხვა დროს = başka zaman
+soz: გმადლობ მოწვევისთვის. = Davet için teşekkürler.
+anlat: Kibarca reddetmek üç adımdır: teşekkür → {სამწუხაროდ} ve kısa neden → başka zaman önerisi.
+kon: ელენე: ლუკა, შაბათს ჩემთან სადილზე გეპატიჟები! = Luka, seni cumartesi bana öğle yemeğine davet ediyorum!
+kon: ლუკა: გმადლობ! სამწუხაროდ, ვერ მოვალ. ფეხბურთი მაქვს. = Teşekkür ederim! Ne yazık ki gelemeyeceğim. Futbolum var.
+kon: ელენე: რა დასანანია! ბებია ხინკალს აკეთებს. = Ne yazık! Ninem hinkali yapıyor.
+kon: ლუკა: ხინკალს? ... რომელ საათზე? = Hinkali mi? ... Saat kaçta?
+kon: ელენე: და ფეხბურთი? = Ya futbol?
+kon: ლუკა: ფეხბურთი ყოველ შაბათს არის. ხინკალი კი არა! = Futbol her cumartesi var. Hinkali ise yok!
+soz: რა დასანანია! = Ne yazık!
+soz: სადილი = öğle yemeği
+[dene]
+sec|Luka önce neden gelemeyeceğini söyledi?|futbolu olduğu için|hasta olduğu için;ödevi olduğu için;uzakta olduğu için|{ფეხბურთი მაქვს.}
+sec|Daveti kabul ederken ne dersin?|{სიამოვნებით!}|{სამწუხაროდ ...};{სხვა დროს.};{რა დასანანია!}|Memnuniyetle.
+dinle|{აუცილებლად მოვალ!}|Mutlaka geleceğim!|Belki gelirim!;Gelemeyeceğim!;Geldim!|{აუცილებლად} mutlaka demektir.
+[test]
+sec|Lukaʼnın fikrini ne değiştirdi?|hinkali|pasta;hava;müzik|{ბებია ხინკალს აკეთებს.}
+sec|Kibarca reddetmenin sırası hangisidir?|teşekkür, neden, başka zaman|neden, kızgınlık, veda;susmak;başka zaman, şikâyet|{გმადლობ ... სამწუხაროდ ... სხვა დროს}
+sirala|“Davet için teşekkür ederim.”|{დიდი მადლობა მოწვევისთვის.}|{მოწვევა}|{-თვის} için demektir.
+sec|{სხვა დროს} ne demektir?|başka zaman|her zaman;son kez;şu anda|{სხვა} başka demektir.
+dinle|{რა დასანანია!}|Ne yazık!|Ne güzel!;Ne komik!;Ne pahalı!|Üzüntü bildirir.
+
+@ 4|Okuma|Kahetiʼde bir düğün
+resim: foto/1f483
+soz: ეზოში = avluda
+soz: მაგიდა გაშალეს = masayı kurdular
+soz: მღეროდნენ = şarkı söylüyorlardı
+soz: ადგა = ayağa kalktı
+soz: დაიღალა = yoruldu
+oku: გასულ ზაფხულს კახეთში, ჩემი ბიძაშვილის ქორწილში ვიყავით. = Geçen yaz Kahetiʼde, kuzenimin düğünündeydik.
+oku: ეზოში გრძელი მაგიდა გაშალეს. ორასი სტუმარი მოვიდა! = Avluya uzun bir masa kurdular. İki yüz konuk geldi!
+oku: ჯერ ბავშვებმა იცეკვეს, მერე კაცებმა სამ ხმაში იმღერეს. = Önce çocuklar dans etti, sonra erkekler üç sesle şarkı söyledi.
+oku: ბაბუა ადგა და თქვა: „იყავით ბედნიერები! და თქვენს სახლში ყოველთვის იყოს სტუმარი!“ = Dedem ayağa kalktı ve “Mutlu olun! Eviniz de hiç konuksuz kalmasın!” dedi.
+oku: პატარძალმა გაიცინა: „ბაბუა, ორასი არა!“ = Gelin güldü: “Dede, iki yüz değil ama!”
+oku: ღამის სამ საათზე ყველა დაიღალა. მხოლოდ ბებია ისევ ცეკვავდა. = Gece saat üçte herkes yorulmuştu. Yalnız ninem hâlâ dans ediyordu.
+soz: ბიძაშვილი = kuzen
+soz: იმღერეს = şarkı söylediler
+soz: იცეკვეს = dans ettiler
+kultur: Gürcü çok sesli şarkıları UNESCOʼnun Somut Olmayan Kültürel Miras listesindedir. Genellikle üç ayrı ses aynı anda farklı ezgiler söyler ve hepsi birbirini tamamlar.
+anlat: Şimdi sen yaz: Katıldığın bir kutlamayı anlat: kimler geldi, ne yapıldı, en komik an neydi?
+[dene]
+sec|Kaç konuk geldi?|{ორასი}|{ასი};{ოცი};{სამი}|{ორასი სტუმარი მოვიდა!}
+sec|Dede ne diledi?|mutluluk ve konuksever bir ev|para;uzun yol;yeni araba|{იყავით ბედნიერები!}
+dinle|{იყავით ბედნიერები!}|Mutlu olun!|Sağ olun!;Sessiz olun!;Mutluydular!|{ბედნიერი} mutlu demektir.
+[test]
+sec|Gece üçte kim hâlâ dans ediyordu?|{ბებია}|{ბაბუა};{პატარძალი};{ბავშვები}|{მხოლოდ ბებია ისევ ცეკვავდა.}
+sec|{სამ ხმაში} şarkı nasıldır?|üç ayrı sesle|üç kez;üç dakika;üç dilde|Çok sesli şarkı.
+sirala|“Erkekler şarkı söylediler.”|{კაცებმა სიმღერა იმღერეს.}|{კაცები}|Geçmişte yapan {-მა} alır.
+sec|Gelin neden “iki yüz değil” dedi?|Her zaman o kadar konuk istemiyor.|Yanlış saymışlar.;Masa kısa.;Düğün bitmiş.|{ბაბუა, ორასი არა!}
+sec|{ბიძაშვილი} kimdir?|kuzen|amca;yeğen;komşu|{ბიძა} amca/dayı + {შვილი} çocuk.
+
+@ 5|Kültür|Tamada: Sözün ustası
+soz: თამადა = tamada (sofrayı yöneten kişi)
+soz: მჭევრმეტყველი = iyi konuşan, hatip
+soz: მშვიდობა = barış|foto/1f54a
+soz: სამშობლო = vatan
+soz: მეგობრობა = dostluk|foto/1f91d
+soz: გაუმარჯოს! = Yaşasın!
+oku: ქართულ სუფრას თამადა უძღვება. = Gürcü sofrasını tamada yönetir.
+oku: თამადა ლამაზად ლაპარაკობს. = Tamada güzel konuşur.
+oku: ის ჯერ მშვიდობაზე ლაპარაკობს, მერე სამშობლოზე, მშობლებზე, ბავშვებზე და მეგობრობაზე. = Önce barıştan söz eder, sonra vatandan, anne babalardan, çocuklardan ve dostluktan.
+oku: სტუმრები უსმენენ და თავის სიტყვას ამატებენ. = Konuklar dinler ve kendi sözlerini ekler.
+oku: „მშვიდობას გაუმარჯოს!“ ამბობს თამადა. = “Yaşasın barış!” der tamada.
+soz: უძღვება = yönetiyor
+soz: უსმენენ = dinliyorlar
+kultur: Tamadayı çoğu kez ev sahibi ya da sofradakiler seçer. İyi bir tamadanın hazırcevap, nazik ve şiir bilen biri olması beklenir. Gürcü sofra geleneği 2017ʼde Gürcistanʼın kendi somut olmayan kültürel miras listesine alındı.
+anlat: Tamada sözü bir küçük konuşmadır: 1) konu 2) kısa bir öykü ya da benzetme 3) dilek.
+anlat: Şimdi sen konuş: Sınıfının tamadası ol! “Dostluk” üzerine üç cümlelik bir dilek konuşması hazırla. {მეგობრობას გაუმარჯოს!} diye bitir.
+[dene]
+sec|Tamada ne yapar?|sofrayı ve konuşmaları yönetir|yemek pişirir;masayı siler;müzik satar|{სუფრას თამადა უძღვება.}
+sec|{მშვიდობა} ne demektir?|barış|dostluk;vatan;sofra|{დილა მშვიდობისა} selamında da bu sözcük var!
+dinle|{მეგობრობას გაუმარჯოს!}|Yaşasın dostluk!|Dostum geldi!;Arkadaşım kazandı!;Yaşasın barış!|{გაუმარჯოს} yaşasın demektir.
+[test]
+sec|Tamada ilk olarak neyden söz ediyor?|{მშვიდობაზე}|{ამინდზე};{ფულზე};{ფეხბურთზე}|{ჯერ მშვიდობაზე ლაპარაკობს}
+sec|{დილა მშვიდობისა} sözcüğü sözcüğüne ne demektir?|barışın sabahı|büyük sabah;erken gün;güneşli hava|{მშვიდობა} barış → {მშვიდობისა} barışın.
+sec|İyi bir tamada için hangisi en önemlidir?|güzel ve nazik konuşmak|çok yemek;yüksek sesle bağırmak;hızlı koşmak|Söz ustasıdır.
+sirala|“Yaşasın çocuklarımız!”|{ჩვენს ბავშვებს გაუმარჯოს!}|{ბავშვები}|Dilek edilen {-ს} alır.
+resim|foto/1f91d|{მეგობრობა}|{სამშობლო};{სუფრა};{ქორწილი}|Dostluk {მეგობრობა} demektir.
+
+@ 6|Yazma|Davetiye ve teşekkür
+resim: foto/1f48c
+soz: გეპატიჟებით = sizi davet ediyoruz
+soz: მობრძანდით! = Buyurun, gelin!
+soz: მასპინძლობა = ev sahipliği
+soz: დაუვიწყარი = unutulmaz
+oku: ძვირფასო მეგობრებო! = Sevgili arkadaşlar!
+oku: გეპატიჟებით ჩვენს ახალ სახლში კვირას, ოთხ საათზე. = Sizi pazar günü saat dörtte yeni evimize davet ediyoruz.
+oku: ყვავილები არ არის საჭირო. სკამები მოიტანეთ! = Çiçeğe gerek yok. Sandalye getirin!
+oku: ველოდებით თქვენს პასუხს: ანა და დათო = Yanıtınızı bekliyoruz: Ana ve Dato
+oku: ძვირფასო ანა და დათო! დიდი მადლობა მასპინძლობისთვის. = Sevgili Ana ve Dato! Ev sahipliğiniz için çok teşekkürler.
+oku: საღამო დაუვიწყარი იყო. ჩვენი სკამი თქვენთან დარჩა. ეს კარგია: ისევ მოვალთ! = Unutulmaz bir akşamdı. Sandalyemiz sizde kaldı. İyi oldu: Yine geleceğiz!
+soz: მეგობრებო = arkadaşlar (seslenirken)
+soz: მოიტანეთ = getirin
+anlat: Teşekkür notu üç bölümdür: ne için teşekkür → en güzel an → yeniden görüşme dileği.
+anlat: Şimdi sen yaz: Gittiğin bir kutlama için üç cümlelik teşekkür notu hazırla.
+[dene]
+sec|Konuklar ne getirmeli?|{სკამი}|{ყვავილი};{ტორტი};{საჩუქარი}|{სკამები მოიტანეთ!}
+sec|Davet hangi gün?|{კვირას}|{შაბათს};{ოთხშაბათს};{ხვალ}|{კვირას, ოთხ საათზე}
+dinle|{საღამო დაუვიწყარი იყო.}|Unutulmaz bir akşamdı.|Akşamı unuttum.;Akşam sıkıcıydı.;Akşam geç oldu.|{დაუვიწყარი} unutulmaz demektir.
+[test]
+sec|Konuklar neden yine gelecek?|Sandalyeleri orada kaldı.|Çiçek getirecekler.;Ev satıldı.;Davet yenilendi.|{ჩვენი სკამი თქვენთან დარჩა.}
+sec|{დამავიწყდა} ile {დაუვიწყარი} hangi anlamı paylaşır?|unutmak|gelmek;davet etmek;yazmak|Unuttum ve unutulmaz.
+sirala|“Sizi yeni evimize davet ediyoruz.”|{გეპატიჟებით ჩვენს ახალ სახლში.}|{ახალი}|{-ში} önünde {ი} düşer.
+sec|Birden çok kişiye seslenirken hangisi doğrudur?|{მეგობრებო!}|{მეგობარი!};{მეგობრებს!};{მეგობრის!}|Seslenirken sona {-ო} gelir.
+sec|Teşekkür notunda hangisi olmaz?|{ფული დამიბრუნე!}|{დიდი მადლობა!};{საღამო ლამაზი იყო.};{მალე შევხვდეთ!}|“Paramı geri ver!”
+
+@@ünite testi
+sec|“Ona ver!” hangisidir?|{მიეცი!}|{მომეცი!};{მაჩვენე!};{მოდი!}|{მი-} ona doğru.
+sec|Boşluğa ne gelir? {___ შენი სახელი!} (bana söyle)|{მითხარი}|{უთხარი};{თქვა};{მისწერე}|{მ-} bana demektir.
+dinle|{სამწუხაროდ, ვერ მოვალ.}|Ne yazık ki gelemeyeceğim.|Memnuniyetle geleceğim.;Neyse ki geldim.;Mutlaka gelirim.|{ვერ} yapamamayı bildirir.
+sirala|“Bana su getir lütfen!”|{მომიტანე წყალი, თუ შეიძლება!}|{წყალს}|Emirde nesne ek almaz.
+sec|{თამადა} kimdir?|sofranın söz ustası|aşçı;damat;garson|Konuşmaları yönetir.
+sec|{სიამოვნებით!} ne zaman söylenir?|daveti kabul ederken|daveti reddederken;özür dilerken;vedalaşırken|Memnuniyetle.
+dinle|{გეპატიჟებით ქორწილში!}|Sizi düğüne davet ediyoruz!|Düğün iptal oldu!;Düğünde görüştük!;Düğüne gidiyoruz!|{ქორწილი} düğün demektir.
+sec|{ბიძაშვილი} hangi iki sözcükten oluşur?|amca/dayı ve çocuk|baba ve kardeş;nine ve ev;arkadaş ve yol|{ბიძა} + {შვილი}
+esle|Eşleştir.|{მშვიდობა}=barış;{სამშობლო}=vatan;{მეგობრობა}=dostluk;{სურვილი}=dilek||Tamadanın konuları.
+yaz|“Düğün” sözcüğünü Gürcüce yaz.|{ქორწილი}||{ქ ო რ წ ი ლ ი}

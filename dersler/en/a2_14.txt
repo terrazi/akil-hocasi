@@ -1,0 +1,171 @@
+# ünite|A2|14|{Technology}|Teknoloji
+
+@ 1|Sözcük|Ekranın önünde
+resim: foto/1f4bb
+soz: laptop = dizüstü bilgisayar|foto/1f4bb
+soz: password = parola|foto/1f510
+soz: charger = şarj aleti|foto/1f50c
+soz: link = bağlantı|foto/1f517
+soz: click = tıklamak
+soz: download = indirmek
+soz: upload = yüklemek
+soz: delete = silmek|foto/1f5d1
+soz: save = kaydetmek
+soz: search = aramak (internette)
+soz: log in = giriş yapmak
+soz: The battery's dead. = Şarjı bitti.
+orn: I can't log in. I've forgotten my password. = Giriş yapamıyorum. Parolamı unuttum.
+anlat: Güçlü parola: uzun ve tahmin edilmesi zor. Adın ya da doğum günün olmasın. Kimseye söyleme!
+[dene]
+resim|foto/1f50c|{charger}|{password};{link};{laptop}|Şarj aleti {charger} demektir.
+dinle|{download}|indirmek|yüklemek;silmek;kaydetmek|{Down} aşağı demektir.
+sec|{The battery's dead.} ne demektir?|Şarjı bitti.|Pil çalındı.;Pil pahalı.;Telefon öldü mü?|Pil “ölmüş”, yani boş.
+[test]
+sec|{upload} sözcüğünün karşıtı hangisidir?|{download}|{delete};{save};{search}|Yüklemek ve indirmek.
+sec|Hangisi güçlü bir paroladır?|{Blue7Cloud!Tiger29}|{1234};{myname};{password}|Uzun ve tahmin edilmesi zor.
+sirala|“Parolamı unuttum.”|{I've forgotten my password.}|{forget}|{Forget – forgot – forgotten}
+sec|İstemediğin bir fotoğrafa ne yaparsın?|{delete it}|{upload it};{save it};{print it}|Silmek.
+esle|Eşleştir.|{click}=tıklamak;{save}=kaydetmek;{link}=bağlantı;{search}=aramak||Teknoloji.
+
+@ 2|Dil Bilgisi|{just, already, yet}
+anlat: 11. ünitede {have you ever} öğrendin. Aynı yapı, “şimdi” ile bağlantılı geçmiş için de kullanılır:
+orn: I've just finished. = Az önce bitirdim.
+orn: I've already done it. = Çoktan yaptım bile.
+orn: Have you finished yet? = Bitirdin mi (artık)?
+orn: I haven't finished yet. = Henüz bitirmedim.
+anlat: Yerleri: {just} ve {already} ortada, {yet} en sonda. {Yet} yalnız soruda ve olumsuzda gelir.
+anlat: Türkçedeki karşılıklarını düşün: {just} az önce, {already} çoktan, {yet} (soruda) artık, (olumsuzda) henüz.
+kon: Mum: Have you tidied your room yet? = Odanı topladın mı?
+kon: Joe: I've already started! = Başladım bile!
+kon: Mum: Really? What have you done? = Sahi mi? Ne yaptın?
+kon: Joe: I've just found the floor. = Az önce yeri buldum.
+soz: tidy = toplamak, düzenlemek
+[dene]
+sec|Boşluğa ne gelir? {I haven't eaten ___.}|{yet}|{already};{just};{ever}|Olumsuzda sonda {yet}.
+sec|{She's just left.} ne demektir?|Az önce çıktı.|Henüz çıkmadı.;Çıkmak üzere.;Hep çıkar.|{Just} az önce demektir.
+dinle|{I've already seen it.}|Onu çoktan gördüm.|Onu henüz görmedim.;Onu gördün mü?;Onu göreceğim.|{Already} çoktan demektir.
+[test]
+sec|Joe odasında ne buldu?|{the floor}|{the door};{his phone};{the cat}|Oda o kadar dağınıkmış!
+sirala|“Henüz başlamadılar.”|{They haven't started yet.}|{already}|{Yet} en sonda.
+sec|Boşluğa ne gelir? {Have you phoned Dad ___?}|{yet}|{just};{never};{ago}|Soruda sonda {yet}.
+sec|Fırından yeni çıkmış ekmek için ne denir?|{It has just come out of the oven.}|{It hasn't come out yet.};{It came out last week.};{It never comes out.}|{Just} az önce demektir.
+sec|Hangisi doğrudur?|{I've already finished.}|{I've finished yet.};{I already have finish.};{I'm already finished it.}|{Already} ortada durur.
+
+@ 3|Dil Bilgisi|{I've done} mı, {I did} mi?
+anlat: Sonuç şimdi önemliyse {have done}: {I've lost my key.} Şu an anahtarım yok. Ne zaman olduğu önemliyse düz geçmiş: {I lost it yesterday.}
+orn: She's broken her arm. = Kolunu kırdı. (hâlâ kırık)
+orn: She broke her arm in 2019. = 2019ʼda kolunu kırdı. (geçti)
+orn: Have you bought the tickets? = Biletleri aldın mı? (elimizde mi?)
+orn: Yes, I bought them this morning. = Evet, bu sabah aldım.
+anlat: Zaman bildiren sözcük varsa ({yesterday, last week, in 2019, two days ago}) {have} kullanma.
+soz: forget – forgot – forgotten = unutmak
+soz: lose – lost – lost = kaybetmek
+soz: buy – bought – bought = satın almak
+soz: find – found – found = bulmak
+[dene]
+sec|Boşluğa ne gelir? {I ___ my phone. Can you call it?}|{have lost}|{lost yesterday};{lose};{was losing}|Telefon şu an kayıp.
+sec|Boşluğa ne gelir? {We ___ this house in 2015.}|{bought}|{have bought};{buy};{have buy}|{In 2015} zamanı bildiriyor.
+dinle|{He's broken the window.}|Camı kırdı.|Camı kıracak.;Cam açık.;Camı onardı.|{'s} burada {has} demektir.
+[test]
+sec|{find} fiilinin üçüncü biçimi hangisidir?|{found}|{finded};{founded};{find}|{Find – found – found}
+sirala|“Biletleri dün aldım.”|{I bought the tickets yesterday.}|{have}|{Yesterday} varsa düz geçmiş.
+sec|{Oh no! I've forgotten my lunch!} Öğle yemeği şimdi nerede?|yanında değil|çantasında;midesinde;masada önünde|Sonuç şimdi sürüyor.
+sec|Hangisi yanlıştır?|{I have seen him two days ago.}|{I saw him two days ago.};{I have seen him.};{I haven't seen him yet.}|{Ago} ile {have} kullanılmaz.
+sec|Boşluğa ne gelir? {___ you post the letter last night?}|{Did}|{Have};{Has};{Were}|{Last night} zamanı bildiriyor.
+
+@ 4|Konuşma|Teknik destek
+soz: screen = ekran
+soz: button = düğme
+soz: plug = fiş (elektrik)
+soz: plug in = fişe takmak
+soz: switch on = açmak
+soz: restart = yeniden başlatmak
+soz: power cut = elektrik kesintisi
+kon: Helpdesk: Good evening. How can I help? = İyi akşamlar. Nasıl yardımcı olabilirim?
+kon: Mr Dodd: My computer has stopped working. The screen's black. = Bilgisayarım çalışmıyor. Ekran kapkara.
+kon: Helpdesk: Have you tried switching it off and on again? = Kapatıp yeniden açmayı denediniz mi?
+kon: Mr Dodd: I can't switch it on. = Açamıyorum.
+kon: Helpdesk: Have you plugged it in? Look behind the desk. = Fişe taktınız mı? Masanın arkasına bakın.
+kon: Mr Dodd: I can't see. It's very dark. There's a power cut. = Göremiyorum. Çok karanlık. Elektrik kesik.
+kon: Helpdesk: ... Have you got a candle and a good book? = ... Mumunuz ve güzel bir kitabınız var mı?
+[dene]
+sec|Bilgisayar neden açılmıyor?|elektrik kesik|ekran kırık;şifre yanlış;klavye kirli|{There's a power cut.}
+sec|{restart} ne demektir?|yeniden başlatmak|dinlenmek;durdurmak;onarmak|{Re-} yeniden, {start} başlamak.
+dinle|{Have you plugged it in?}|Fişe taktınız mı?|Onu kapattınız mı?;Onu aldınız mı?;Onu taşıdınız mı?|{Plug in} fişe takmak.
+[test]
+sec|Görevli sonunda ne öneriyor?|mum yakıp kitap okumayı|yeni bilgisayar almayı;uyumayı;sabahı beklememeyi|{a candle and a good book}
+sec|{switch on} neyin karşıtıdır?|{switch off}|{plug in};{log in};{click on}|Açmak ve kapatmak.
+sirala|“Bilgisayarım çalışmayı durdurdu.”|{My computer has stopped working.}|{work}|{Stop} + {-ing}
+sec|Teknik destekte en ünlü soru hangisidir?|{Have you tried switching it off and on again?}|{Have you ever been to Paris?};{What's your favourite colour?};{Can you swim?}|Çoğu sorunu çözer!
+esle|Eşleştir.|{screen}=ekran;{button}=düğme;{plug}=fiş;{power cut}=elektrik kesintisi||Aygıtlar.
+
+@ 5|Okuma|{How to use your robot} — Robot kullanma kılavuzu
+resim: foto/1f916
+soz: instructions = yönerge
+soz: charge = şarj etmek
+soz: press = basmak
+soz: warning = uyarı|foto/26a0
+soz: before = -meden önce
+soz: as soon as = -er -mez
+soz: floor = yer, döşeme
+oku: TIDYBOT 3: Instructions = TIDYBOT 3: Kullanma yönergesi
+oku: 1. Charge the robot for four hours before you use it. = 1. Kullanmadan önce robotu dört saat şarj edin.
+oku: 2. Put it on the floor and press the green button. = 2. Yere koyun ve yeşil düğmeye basın.
+oku: 3. As soon as it has finished, it will go back to its box. = 3. İşini bitirir bitirmez kutusuna dönecek.
+oku: Warning! Pick up your socks first. TidyBot loves socks. We haven't found out why yet. = Uyarı! Önce çoraplarınızı toplayın. TidyBot çoraplara bayılır. Nedenini henüz bulamadık.
+oku: If a cat sits on the robot, don't worry. This is normal. = Robotun üstüne kedi oturursa merak etmeyin. Bu normaldir.
+oku: Problem? Switch it off and on again. Still a problem? Buy a broom. = Sorun mu var? Kapatıp açın. Hâlâ sorun mu var? Süpürge alın.
+soz: broom = süpürge|foto/1f9f9
+soz: find out = öğrenmek, ortaya çıkarmak
+anlat: Yönerge dili: numaralı adımlar, emir cümleleri, kısa uyarılar. {Before} ve {as soon as} sırayı gösterir.
+anlat: Şimdi sen yaz: Bir aygıt ya da oyun için dört adımlık bir yönerge yaz. Bir uyarı ekle.
+[dene]
+sec|Robot kaç saat şarj edilmeli?|{four}|{three};{fourteen};{forty}|{for four hours}
+sec|Önce ne toplanmalı?|{socks}|{books};{cats};{boxes}|{Pick up your socks first.}
+dinle|{Press the green button.}|Yeşil düğmeye basın.|Yeşil düğmeyi satın alın.;Yeşil ışıkta geçin.;Düğmeyi boyayın.|{Press} basmak demektir.
+[test]
+sec|{As soon as it has finished} ne demektir?|bitirir bitirmez|bitirmeden önce;bitirirse;bitirdiği için|{As soon as} -er -mez.
+sec|Robotun çorap sevgisinin nedeni ne?|Henüz bilinmiyor.|Çoraplar sıcak.;Çoraplar kirli.;Kedi çorap giyiyor.|{We haven't found out why yet.}
+sirala|“Kullanmadan önce şarj edin.”|{Charge it before you use it.}|{after}|{Before} -meden önce.
+resim|foto/26a0|{warning}|{button};{battery};{charger}|Uyarı {warning} demektir.
+sec|Hiçbir şey işe yaramazsa ne öneriliyor?|{a broom}|{a cat};{a new sock};{a bigger box}|{Buy a broom.}
+
+@ 6|Kültür|{Is it true?} — Haber dili
+resim: foto/1f4f0
+soz: headline = haber başlığı
+soz: source = kaynak
+soz: fake = sahte
+soz: check = kontrol etmek
+soz: share = paylaşmak
+soz: expert = uzman
+orn: CAT PASSES DRIVING TEST = KEDİ EHLİYET SINAVINI GEÇTİ
+anlat: İngilizce başlıklarda küçük sözcükler atılır ve olay geçmişte olsa da geniş zaman kullanılır: {CAT PASSES TEST} = {A cat has passed a test}.
+anlat: Bir haber gördüğünde dört soru: 1) {Who wrote it?} 2) {When?} 3) {Is it in other places too?} 4) {Is the photo real?}
+kon: Max: Look! "School closed tomorrow!" = Bak! “Yarın okul kapalı!”
+kon: Ruby: Where did you read that? = Bunu nerede okudun?
+kon: Max: Online! = İnternette!
+kon: Ruby: Who wrote it? = Kim yazmış?
+kon: Max: ... I did. = ... Ben.
+anlat: Güvenlik: Tanımadığın kişiden gelen bağlantıya tıklama. Seni rahatsız eden bir ileti gelirse bir büyüğe göster.
+[dene]
+sec|{MAN FINDS LION IN GARDEN} başlığı ne zaman olan bir şeyi anlatır?|yeni olmuş bir şeyi|yarını;her günü;çocukluğu|Başlıkta geniş zaman yakın geçmişi anlatır.
+sec|{fake} sözcüğünün karşıtı hangisidir?|{real}|{false};{free};{late}|Sahte ve gerçek.
+dinle|{Check the source.}|Kaynağı kontrol et.|Sosu kontrol et.;Okulu ara.;Kaynağı sil.|{Source} kaynak demektir.
+[test]
+sec|Haberi kim yazmış?|{Max}|{Ruby};{the school};{an expert}|{I did.}
+sec|{DOG SAVES BOY} başlığının tam cümlesi hangisidir?|{A dog has saved a boy.}|{A boy has saved a dog.};{Dogs save boys every day.};{A dog will save a boy.}|Küçük sözcükler atılmış.
+sirala|“Paylaşmadan önce kontrol et.”|{Check it before you share it.}|{after}|{Before} -meden önce.
+sec|Tanımadığın biri bağlantı yolladı. Ne yaparsın?|{Don't click it.}|{Click it now!};{Share it!};{Send your password.}|Güvenlik kuralı.
+sec|{source} ne demektir?|kaynak|başlık;uzman;yalan|Bilginin çıktığı yer.
+
+@@ünite testi
+sec|Boşluğa ne gelir? {I've ___ made some tea. Do you want a cup?}|{just}|{yet};{ago};{ever}|Az önce yaptım.
+sec|Boşluğa ne gelir? {Has the bus come ___?}|{yet}|{already yet};{just};{since}|Soruda sonda {yet}.
+dinle|{I haven't decided yet.}|Henüz karar vermedim.|Çoktan karar verdim.;Karar veremem.;Karar verdin mi?|{Not ... yet} henüz değil.
+sirala|“Ödevimi çoktan yaptım.”|{I've already done my homework.}|{yet}|{Already} ortada durur.
+sec|Hangisi doğrudur?|{I lost my hat on Monday.}|{I've lost my hat on Monday.};{I have lose my hat.};{I losed my hat.}|{On Monday} zamanı bildiriyor.
+sec|{plug in} ne demektir?|fişe takmak|fişten çekmek;silmek;kapatmak|{Plug} fiş demektir.
+dinle|{Don't share your password.}|Parolanı paylaşma.|Parolanı değiştir.;Parolanı unutma.;Parolanı yaz.|{Share} paylaşmak demektir.
+sec|{As soon as I get home, I'll call you.} Ne zaman arayacak?|eve varır varmaz|eve varmadan;yarın;hiçbir zaman|{As soon as} -er -mez.
+esle|Eşleştir.|{instructions}=yönerge;{warning}=uyarı;{headline}=başlık;{source}=kaynak||Ünitenin sözcükleri.
+yaz|“Ekran” sözcüğünü İngilizce yaz.|{screen}||{s c r e e n}

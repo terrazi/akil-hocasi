@@ -1,0 +1,171 @@
+# ünite|A2|14|{ტექნოლოგია}|Teknoloji
+
+@ 1|Sözcük|Ekranın önünde
+resim: foto/1f4bb
+soz: კომპიუტერი = bilgisayar|foto/1f4bb
+soz: ეკრანი = ekran
+soz: პაროლი = parola, şifre|foto/1f510
+soz: ღილაკი = düğme, tuş
+soz: დამტენი = şarj aleti|foto/1f50c
+soz: ინტერნეტი = internet
+soz: ბმული = bağlantı, link|foto/1f517
+soz: ჩართე! = Aç! (aygıtı)
+soz: გამორთე! = Kapat! (aygıtı)
+soz: დააჭირე! = Bas!
+soz: ტელეფონი დაჯდა = telefonun şarjı bitti
+orn: დააჭირე წითელ ღილაკს! = Kırmızı düğmeye bas!
+orn: პაროლი დამავიწყდა. = Parolamı unuttum.
+soz: დამავიწყდა = unuttum
+anlat: Pilin bitmesine Gürcüler “telefon oturdu” der: {ტელეფონი დაჯდა}. {დაჯდა} sözcüğünü köpeğin otobüste oturmasından tanıyorsun!
+[dene]
+resim|foto/1f50c|{დამტენი}|{ეკრანი};{პაროლი};{ბმული}|Şarj aleti {დამტენი} demektir.
+dinle|{პაროლი დამავიწყდა.}|Parolamı unuttum.|Parolamı değiştirdim.;Parolam doğru.;Parolanı söyle.|{დამავიწყდა} unuttum demektir.
+sec|{ტელეფონი დაჯდა} ne demektir?|Telefonun şarjı bitti.|Telefon çaldı.;Telefon düştü.;Telefon sandalyede.|Sözcük sözcük “telefon oturdu”.
+[test]
+sec|{ჩართე!} sözünün karşıtı hangisidir?|{გამორთე!}|{დააჭირე!};{დახურე!};{აიღე!}|Aç ve kapat.
+sec|Başkasına söylenmemesi gereken hangisidir?|{პაროლი}|{ეკრანი};{ღილაკი};{დამტენი}|Parolanı kimseyle paylaşma.
+sirala|“Yeşil düğmeye bas!”|{დააჭირე მწვანე ღილაკს!}|{ღილაკი}|Basılan şey {-ს} alır.
+resim|foto/1f4bb|{კომპიუტერი}|{ტელევიზორი};{რადიო};{ტელეფონი}|Bilgisayar.
+esle|Eşleştir.|{ეკრანი}=ekran;{ღილაკი}=düğme;{ბმული}=bağlantı;{ინტერნეტი}=internet||Teknoloji.
+
+@ 2|Dil Bilgisi|İş adları: {-ვა, -ბა}
+anlat: Bir işin adını (“yazma, okuma”) söylemek için fiilden ad yapılır. Bunların bir bölümünü çoktan biliyorsun:
+soz: ვწერ → წერა = yazıyorum → yazma
+soz: ვკითხულობ → კითხვა = okuyorum → okuma
+soz: ვხატავ → ხატვა = çiziyorum → çizme
+soz: ვმუშაობ → მუშაობა = çalışıyorum → çalışma
+soz: ვლაპარაკობ → ლაპარაკი = konuşuyorum → konuşma
+soz: ვეძებ → ძებნა = arıyorum → arama
+soz: ვაგზავნი → გაგზავნა = gönderiyorum → gönderme
+anlat: Nerede kullanılır? 1) {შემიძლია წერა} yazabilirim. 2) {მიყვარს კითხვა} okumayı severim. 3) {დავიწყე მუშაობა} çalışmaya başladım. 4) {შევწყვიტე ლაპარაკი} konuşmayı kestim.
+soz: დავიწყე = başladım
+soz: შევწყვიტე = kestim, bıraktım
+soz: დავამთავრე = bitirdim
+[dene]
+sec|{ვხატავ} fiilinin iş adı hangisidir?|{ხატვა}|{ხატი};{მხატვარი};{ხატავს}|Çiziyorum → çizme.
+sec|“Okumayı seviyorum.” hangisidir?|{კითხვა მიყვარს.}|{ვკითხულობ მიყვარს.};{კითხულობს მიყვარს.};{წავიკითხე მიყვარს.}|Sevilen iş, ad biçimindedir.
+dinle|{დავიწყე წერა.}|Yazmaya başladım.|Yazmayı bitirdim.;Yazmayı seviyorum.;Yazamıyorum.|{დავიწყე} başladım demektir.
+[test]
+sec|{დავიწყე} sözcüğünün karşıtı hangisidir?|{დავამთავრე}|{დავტოვე};{დავჯექი};{დავლიე}|Başladım ve bitirdim.
+sirala|“Çalışmaya başladım bile.”|{მე უკვე დავიწყე მუშაობა.}|{ვმუშაობ}|{უკვე} artık, çoktan demektir.
+sec|{შევწყვიტე ლაპარაკი.} ne demektir?|Konuşmayı kestim.|Konuşmaya başladım.;Konuşmayı severim.;Konuşamıyorum.|{შევწყვიტე} kestim, bıraktım.
+sec|Boşluğa ne gelir? {შეგიძლია ტელეფონით ___?} (arama yapma)|{დარეკვა}|{დარეკა};{ვრეკავ};{რეკავს}|{შეგიძლია} iş adı ister.
+esle|Eşleştir.|{ძებნა}=arama;{გაგზავნა}=gönderme;{წერა}=yazma;{კითხვა}=okuma||İş adları.
+
+@ 3|Dil Bilgisi|{როცა, როგორც კი, სანამ}
+soz: როცა = -diğinde
+soz: როგორც კი = -er -mez
+soz: სანამ = -meden önce; -e kadar
+soz: შემდეგ, რაც = -dikten sonra
+orn: როცა ვმუშაობ, ტელეფონს ვთიშავ. = Çalışırken telefonu kapatırım.
+orn: როგორც კი მოვალ, დაგირეკავ. = Gelir gelmez seni arayacağım.
+orn: სანამ დაიძინებ, გამორთე კომპიუტერი! = Uyumadan önce bilgisayarı kapat!
+orn: მას შემდეგ, რაც ტელეფონი ვიყიდე, ნაკლებს ვკითხულობ. = Telefon aldıktan sonra daha az okuyorum.
+soz: ვთიშავ = kapatıyorum, bağlantısını kesiyorum
+anlat: Dördü de yan cümlenin başına gelir. Zaman çizgisi gibi düşün: {სანამ} önce, {როცა} o sırada, {როგორც კი} hemen ardından, {შემდეგ, რაც} sonra.
+[dene]
+sec|{როგორც კი მოვა} ne demektir?|gelir gelmez|gelmeden önce;gelirse;geldiği için|{როგორც კი} -er -mez demektir.
+sec|Boşluğa ne gelir? {___ წახვალ, კარი დახურე!} (gitmeden önce)|{სანამ}|{როგორც კი};{რადგან};{შემდეგ}|{სანამ} -meden önce demektir.
+dinle|{როცა პატარა ვიყავი}|ben küçükken|küçük olmadan önce;büyür büyümez;küçük olduğum için|{როცა} -diğinde, -ken.
+[test]
+sec|{როგორც კი ფილმი დამთავრდა, დავიძინე.} Ne zaman uyudu?|film biter bitmez|filmden önce;filmin ortasında;ertesi gün|{როგორც კი} hemen ardından.
+sirala|“Uyumadan önce kitap okurum.”|{სანამ დავიძინებ, წიგნს ვკითხულობ.}|{როცა}|{სანამ} -meden önce demektir.
+sec|Hangisi zaman sırasını doğru gösterir?|{სანამ – როცა – შემდეგ}|{შემდეგ – როცა – სანამ};{როცა – შემდეგ – სანამ};{შემდეგ – სანამ – როცა}|Önce, o sırada, sonra.
+sec|{სანამ დაიძინებ, გამორთე ტელეფონი!} ne öğütler?|Uyumadan önce telefonu kapat.|Uyandığında telefonu aç.;Uyurken telefonla konuş.;Telefon çalınca uyan.|{სანამ} -meden önce.
+sec|Boşluğa ne gelir? {___ დედა მოვიდა, ვვახშმობდით.}|{როცა}|{თუ};{ვიდრე};{რადგან}|Annem geldiğinde.
+
+@ 4|Konuşma|Teknik destek
+soz: გისმენთ = sizi dinliyorum
+soz: არ მუშაობს = çalışmıyor
+soz: გადატვირთეთ! = Yeniden başlatın!
+soz: შეერთებულია = takılı, bağlı
+soz: დენი = elektrik (akım)
+kon: ოპერატორი: გამარჯობა, გისმენთ! = Merhaba, sizi dinliyorum!
+kon: ბებია: შვილო, ჩემი კომპიუტერი არ მუშაობს. ეკრანი შავია. = Evladım, bilgisayarım çalışmıyor. Ekranı kapkara.
+kon: ოპერატორი: გადატვირთეთ, თუ შეიძლება. = Yeniden başlatın lütfen.
+kon: ბებია: არ ირთვება. = Açılmıyor.
+kon: ოპერატორი: შეერთებულია? მაგიდის ქვეშ ნახეთ. = Takılı mı? Masanın altına bakın.
+kon: ბებია: ვერ ვხედავ, ბნელა. დენი არ არის! = Göremiyorum, karanlık. Elektrik yok!
+kon: ოპერატორი: ... ბებია, მაშინ სანთელი აანთეთ და წიგნი წაიკითხეთ. = ... Nineciğim, o zaman bir mum yakın ve kitap okuyun.
+soz: ირთვება = açılıyor (aygıt)
+soz: ბნელა = karanlık
+soz: აანთეთ = yakın (ışık, mum)
+[dene]
+sec|Bilgisayarın sorunu ne?|{ეკრანი შავია}|{ხმა მაღალია};{პაროლი არასწორია};{ძველია}|{ეკრანი შავია.}
+sec|Gerçek neden ne?|elektrik kesik|bilgisayar bozuk;kablo kopuk;şifre yanlış|{დენი არ არის!}
+dinle|{გადატვირთეთ!}|Yeniden başlatın!|Kapatın!;Satın alın!;Yükseltin!|{გადატვირთეთ} yeniden başlatın.
+[test]
+sec|Operatör sonunda ne öneriyor?|mum yakıp kitap okumayı|yeni bilgisayar almayı;yatmayı;komşuyu çağırmayı|{წიგნი წაიკითხეთ}
+sec|{ირთვება} hangi sözcükle akrabadır?|{ჩართე}|{რთული};{წერია};{თვითონ}|Açılıyor ve aç!
+sirala|“Bilgisayarım çalışmıyor.”|{ჩემი კომპიუტერი არ მუშაობს.}|{ნუ}|Bilgi verirken {არ}.
+sec|{გისმენთ} ne zaman söylenir?|telefonu açınca|vedalaşırken;yemekte;uyurken|Sizi dinliyorum.
+dinle|{დენი არ არის.}|Elektrik yok.|Para yok.;İnternet yok.;Su yok.|{დენი} elektrik akımı demektir.
+
+@ 5|Okuma|Kullanım yönergesi: Robot süpürge
+resim: foto/1f916
+soz: ინსტრუქცია = yönerge, kullanma kılavuzu
+soz: რობოტი = robot|foto/1f916
+soz: დატენეთ! = Şarj edin!
+soz: ნაბიჯი = adım
+soz: გაფრთხილება = uyarı|foto/26a0
+soz: მტვერი = toz
+oku: ინსტრუქცია: რობოტი „სუფთა“ = Yönerge: Robot “Temiz”
+oku: ნაბიჯი პირველი: დატენეთ რობოტი ოთხი საათი. = Birinci adım: Robotu dört saat şarj edin.
+oku: ნაბიჯი მეორე: დადეთ იატაკზე და დააჭირეთ მწვანე ღილაკს. = İkinci adım: Yere koyun ve yeşil düğmeye basın.
+oku: ნაბიჯი მესამე: როგორც კი დაამთავრებს, რობოტი თვითონ დაბრუნდება. = Üçüncü adım: İşini bitirir bitirmez robot kendi kendine geri dönecek.
+oku: გაფრთხილება! სანამ ჩართავთ, აიღეთ წინდები იატაკიდან. რობოტს წინდები ძალიან უყვარს. = Uyarı! Çalıştırmadan önce çorapları yerden alın. Robot çorapları çok sever.
+oku: თუ კატა რობოტზე ზის, ეს ნორმალურია. = Kedi robotun üstünde oturuyorsa bu normaldir.
+soz: იატაკი = yer, döşeme
+soz: დაბრუნდება = geri dönecek
+anlat: Yönerge dili: numaralı adımlar, “siz” emri, kısa cümle. Uyarılar ayrı ve dikkat çekici yazılır.
+anlat: Şimdi sen yaz: Bir aygıtı ya da oyunu anlatan dört adımlık yönerge hazırla. {სანამ} ve {როგორც კი} kullan.
+[dene]
+sec|Robot kaç saat şarj edilmeli?|{ოთხი}|{ორი};{თოთხმეტი};{რვა}|{ოთხი საათი}
+sec|Hangi düğmeye basılacak?|{მწვანე}|{წითელი};{შავი};{ლურჯი}|{მწვანე ღილაკს}
+dinle|{ნაბიჯი პირველი}|birinci adım|birinci gün;ilk düğme;ikinci adım|{ნაბიჯი} adım demektir.
+[test]
+sec|Çalıştırmadan önce ne yapılmalı?|çoraplar toplanmalı|kedi beslenmeli;pencere açılmalı;ışık yakılmalı|{აიღეთ წინდები იატაკიდან}
+sec|İşi bitince robot ne yapıyor?|kendi kendine dönüyor|bağırıyor;kapanıp kalıyor;çorap yiyor|{თვითონ დაბრუნდება}
+sirala|“Robotu dört saat şarj edin!”|{დატენეთ რობოტი ოთხი საათი!}|{რობოტს}|Emirde nesne ek almaz.
+sec|{გაფრთხილება} ne demektir?|uyarı|tebrik;başlık;fiyat|{გაფრთხილება} uyarı demektir.
+sec|Yönergede hangi cümle türü çoktur?|emir|soru;şiir;anı|{დადეთ, დააჭირეთ, აიღეთ}
+
+@ 6|Kültür|Haberin dili: İnanmalı mı?
+resim: foto/1f4f0
+soz: სათაური = başlık
+soz: წყარო = kaynak
+soz: ყალბი = sahte, yalan
+soz: სანდო = güvenilir
+soz: გადაამოწმე! = Doğrula, kontrol et!
+orn: სათაური: „კატამ უნივერსიტეტი დაამთავრა!“ = Başlık: “Kedi üniversiteyi bitirdi!”
+orn: ვინ დაწერა? როდის? სად არის წყარო? = Kim yazdı? Ne zaman? Kaynağı nerede?
+anlat: {წყარო} sözcüğünü Borcomiʼden tanıyorsun: pınar. Haberde de bilginin çıktığı yerdir, tıpkı Türkçedeki “kaynak” gibi!
+anlat: Bir haber gördüğünde dört soru: 1) Kim yazmış? 2) Ne zaman? 3) Başka yerde de var mı? 4) Resim gerçekten o olaya mı ait?
+kon: ლუკა: ნინო, წაიკითხე! „ხვალ სკოლა დაკეტილია!“ = Nino, oku! “Yarın okul kapalı!”
+kon: ნინო: სად წერია? = Nerede yazıyor?
+kon: ლუკა: ინტერნეტში! = İnternette!
+kon: ნინო: ვინ დაწერა? = Kim yazmış?
+kon: ლუკა: ... მე. = ... Ben.
+anlat: Güvenlik: Parolanı kimseye verme. Tanımadığın kişinin yolladığı bağlantıya basma. Seni rahatsız eden bir ileti gelirse bir büyüğe göster.
+[dene]
+sec|{ყალბი} sözcüğünün karşıtı hangisidir?|{ნამდვილი}|{ძველი};{მოკლე};{საინტერესო}|Sahte ve gerçek. {ნამდვილი} gerçek demektir.
+sec|Haberi kim yazmış?|{ლუკა}|{ნინო};{მასწავლებელი};{გაზეთი}|{ვინ დაწერა? – მე.}
+dinle|{გადაამოწმე!}|Kontrol et!|Gönder!;Sil!;Beğen!|{გადაამოწმე} doğrula demektir.
+[test]
+sec|Bir habere inanmadan önce ne sormalısın?|{სად არის წყარო?}|{რა ფერია?};{რა ღირს?};{გემრიელია?}|Kaynağı nerede?
+sec|{წყარო} hangi iki anlama gelir?|pınar ve haber kaynağı|su ve bardak;gazete ve dergi;nehir ve göl|Türkçedeki “kaynak” gibi.
+sirala|“Bu haberi kim yazdı?”|{ეს ამბავი ვინ დაწერა?}|{ვისგან}|{ვინ} geçmişte de değişmez.
+sec|Tanımadığın biri bağlantı yolladı. Ne yaparsın?|Basmam, büyüğüme gösteririm.|Hemen basarım.;Parolamı yazarım.;Herkese yollarım.|Güvenlik kuralı.
+sec|{სანდო} ne demektir?|güvenilir|sahte;hızlı;gizli|{სანდო წყარო} güvenilir kaynak.
+
+@@ünite testi
+sec|{ვწერ} fiilinin iş adı hangisidir?|{წერა}|{წერილი};{მწერალი};{დაწერა მან}|Yazıyorum → yazma.
+sec|Boşluğa ne gelir? {___ ჩართავ, წაიკითხე ინსტრუქცია!} (-meden önce)|{სანამ}|{როგორც კი};{რადგან};{თუმცა}|{სანამ} -meden önce demektir.
+dinle|{დააჭირე ღილაკს!}|Düğmeye bas!|Düğmeyi al!;Düğme nerede?;Düğmeye basma!|{დააჭირე} bas demektir.
+sirala|“Telefonumun şarjı bitti bile.”|{ჩემი ტელეფონი უკვე დაჯდა.}|{დაჯექი}|“Telefon oturdu.”
+sec|{დავამთავრე კითხვა.} ne demektir?|Okumayı bitirdim.|Okumaya başladım.;Soru sordum.;Okumayı severim.|{დავამთავრე} bitirdim.
+resim|foto/1f510|{პაროლი}|{ეკრანი};{ბმული};{ღილაკი}|Parola.
+sec|{როგორც კი} ne anlatır?|bir şeyin hemen ardından olmayı|neden;koşul;karşılaştırma|-er -mez.
+dinle|{ინტერნეტი არ მუშაობს.}|İnternet çalışmıyor.|İnternet pahalı.;Bilgisayar çalışmıyor.;İnternet yavaş.|{არ მუშაობს} çalışmıyor.
+esle|Eşleştir.|{სათაური}=başlık;{ნაბიჯი}=adım;{გაფრთხილება}=uyarı;{სანდო}=güvenilir||Ünitenin sözcükleri.
+yaz|“Ekran” sözcüğünü Gürcüce yaz.|{ეკრანი}||{ე კ რ ა ნ ი}
