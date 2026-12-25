@@ -12,7 +12,7 @@ function Sozluk(kok, o) {
   const latin = function (s) { return Array.from(s).map(function (c) { return KL[c] || c; }).join(''); };
   const latinGir = function (s) { return yalin(s).replace(/sh/g, 's').replace(/ch/g, 'c').replace(/kh/g, 'h').replace(/gh/g, 'g').replace(/zh/g, 'c').replace(/j/g, 'c').replace(/q/g, 'k').replace(/x/g, 'h').replace(/f/g, 'p').replace(/w/g, 'v'); };
   /* L: ekranda satır olabilecekler { a: madde, k: arama anahtarı, i: sıra, b: biçimler } */
-  const L = dt ? M.map(function (x, i) { return { a: x[0], s: x[1], k: yalin(x[0]), i: i, c: x[7], b: x[5] }; }) : T.map(function (x, i) { return { a: x[0], s: x[1].map(function (j) { return M[j][0]; }).join(', '), k: yalin(x[0]), i: i, b: [] }; });
+  const L = dt ? M.map(function (x, i) { return { a: x[0], s: x[1], k: yalin(x[0]), i: i, c: x[7], b: x[5] }; }) : T.map(function (x, i) { return { a: x[0], s: x[1].map(function (j) { return M[j][0]; }).join(', '), k: yalin(x[0]), i: i, c: x[2], b: [] }; });
   const harf = function (x) { const s = x.a.replace(/^[^\wა-ჰçğıöşüâîûÇĞİÖŞÜ]+/, ''); let c = s[0] || '-'; if (!(dil === 'ka' && dt)) { c = dt ? c.toUpperCase() : c === 'i' ? 'İ' : c.toUpperCase(); c = { Â: 'A', Î: 'İ', Û: 'U' }[c] || c; } return ALF.indexOf(c) < 0 ? ALF[0] : c; };
   const benim = function () { return o.kayit.al(); };
   function bul(q) {

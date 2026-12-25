@@ -3,6 +3,9 @@
 import sys,os,re,glob,json,hashlib,subprocess,time,numpy as np,soundfile as sf,sherpa_onnx as s
 Y='/home/claude/dil/ders_ses/'; I='/home/claude/dil/indir/'; ne,dk,PC=sys.argv[1],float(sys.argv[2]),int(sys.argv[3]); t0=time.time()
 if ne.endswith('.json'): W=list(json.load(open(ne)))
+elif os.environ.get('TUR')=='cumle':   # anlatıcının 4+ sözcüklük metinleri, bütün olarak
+    sys.path.insert(0,Y); from topla import topla
+    W=sorted({t for t,k,_ in topla('en',ne)[0] if k is None and (len(t.split())>3 or not re.fullmatch(r"[A-Za-z'’ ,.!?-]+",t)) and len(t)>1})
 else:
     sys.path.insert(0,Y); from topla import topla
     W=sorted({t for t,k,_ in topla('en',ne)[0] if k is None and len(t)>1 and len(t.split())<=3 and re.fullmatch(r"[A-Za-z'’ ,.!?-]+",t)})   # tek sözcük ve en çok 3 sözcüklük öbekler (4+ sözcükte sorun yok)
@@ -16,7 +19,7 @@ def enpuan(t,x,sr):   # iki tanımadan iyisi; hızlı olan önce
     h=duy2(x,sr); p=puan(t,h)
     if p==0: return p,h
     g=duy(x,sr); return min((p,h),(puan(t,g),g))
-KM=I+'kokoro-multi-lang-v1_0/'; KSID=int(os.environ.get('SID','3'))   # 3 af_heart (Amerikan kadın), 2 af_bella, 16 am_michael, 21 bf_emma (İngiliz)
+KM=I+'kokoro-multi-lang-v1_0/'; AD=os.environ.get('SES','heart'); KSID=int(os.environ.get('SID') or dict(heart=3,bella=2,michael=16,emma=21)[AD])   # 3 af_heart (Amerikan kadın), 2 af_bella, 16 am_michael, 21 bf_emma (İngiliz)
 KT=s.OfflineTts(s.OfflineTtsConfig(model=s.OfflineTtsModelConfig(kokoro=s.OfflineTtsKokoroModelConfig(model=KM+'model.onnx',voices=KM+'voices.bin',tokens=KM+'tokens.txt',data_dir=KM+'espeak-ng-data',lexicon=KM+('lexicon-gb-en.txt' if KSID>=20 else 'lexicon-us-en.txt')),num_threads=1)))
 # Tek başına söylenen sözcükte model fazladan ses ekliyor; sözcük kısa bir kalıbın içinde söyletilip kesilir. (kalıp, kesilecek son sözcük)
 KALIP=[('It is, {0}.','is'),('You said, {0}.','said'),('I know, {0}.','know'),('It is: {0}!','is'),('Now, {0}.','now'),('I mean, {0}.','mean')]
@@ -27,6 +30,7 @@ def zaman(x,sr):
         else: o[-1][0]+=tk
     return o
 def soyle(t,k):   # k. deneme: (ses, hız) ya da None
+    if CUM: a=KT.generate(t.replace('’',"'"),sid=KSID,speed=((.86,.82,.9) if ne in('a1','a2') else (.94,.9,.98))[k%3]); return np.array(a.samples),a.sample_rate
     ts=t.lower()[0] in 'szcjxg' or t.lower()[:2] in('sh','ch','th'); isl=re.match('s|z|ci|ce|cy',t.lower()) is not None; K=[KALIP[i] for i in((2,4,5,2,4,5) if isl else (1,4,2,5,0,3) if ts else (0,1,4,2,3,5))]; kl,c=K[k%6]
     g=t.strip(); so=g[-1] if g[-1] in '!?' else ''; g=g.rstrip('.,!?;: '); a=KT.generate((kl.format(g) if not so else kl.rstrip('.!').format(g)+so),sid=KSID,speed=(.88,.82,.94)[k//2%3]); x=np.array(a.samples); sr=a.sample_rate; Z=zaman(x,sr); i=next((n for n,z in enumerate(Z) if z[0]==c),None)
     if i is None or i+1>=len(Z): return None
@@ -44,6 +48,7 @@ def soyle(t,k):   # k. deneme: (ses, hız) ya da None
         if t.lower()[0] in 'sfhvz' and r-j>=3: en=(r-j,r); break   # 'st, sp, sk' içindeki kapanma boşluğu daha uzun olabilir: ilk boşluktan kes
         j=max(r,j+1)
     y=x[max(0,p+en[1]*d-int((.03 if t.lower()[0] in 'sfhvz' else .012)*sr)):].copy(); n=int(.008*sr); y[:n]*=np.linspace(0,1,n); return y,sr
+CUM=os.environ.get('TUR')=='cumle'; DEN,ESIK=(3,.08) if CUM else (8,.05)
 nrm=lambda t:re.sub("[^a-z0-9 ]",'',t.lower().replace("’","").replace("'",'')).strip()
 ESI=dict(eight='ate 8',two='to too 2',four='for 4',one='won 1',red='read',blue='blew',nose='knows',key='quay',bee='be b',eye='i aye',five='5',six='6',seven='7',ten='10',nine='9',three='3',theatre='theater',colour='color',jeans='genes',horse='hoarse',whale='wail',bear='bare',plane='plain',sea='see c',see='sea c',hi='high',our='hour',hour='our',know='no',no='know',wear='where',where='wear',son='sun',sun='son',right='write',write='right',meet='meat',meat='meet',their='there',there='their',buy='by bye',by='buy bye',new='knew',hear='here',here='hear',week='weak',tea='t',you='u',are='r',why='y',grey='gray',favourite='favorite',centre='center',cheque='check',tyre='tire',mum='mom',pyjamas='pajamas',eleven='11',twelve='12',twenty='20',hundred='100',tail='tale',flour='flower',flower='flour',break_='brake')
 def uz(a,b):
@@ -61,21 +66,22 @@ def kirp(x,sr):   # baştaki ve sondaki boşluğu at
 def isle(x,sr,hedef):   # son dosyaya giden işleme; dönen ses, dosyadan yeniden okunmuş hâlidir
     x=kirp(x,sr); f='/tmp/es_%d.wav'%PC; sf.write(f,x/abs(x).max()*.85,sr); subprocess.run(['ffmpeg','-v','error','-y','-i',f,'-af','highpass=f=70,adelay=40,apad=pad_dur=0.1,loudnorm=I=-18:TP=-2:LRA=7','-ar','24000','-ac','1','-b:a','48k',hedef],check=True)
     return np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',hedef,'-ar','16000','-ac','1','-f','f32le','-'],capture_output=True).stdout,'float32')
-RF=(os.environ.get('CIK') or Y)+f'rapor_en_sozcuk_{PC}.json'; RAP=json.load(open(RF)) if os.path.exists(RF) else {}
-HEP={}; [HEP.update(json.load(open(f))) for f in glob.glob((os.environ.get('CIK') or Y)+'rapor_en_sozcuk_*.json')]
+TR='cumle' if os.environ.get('TUR')=='cumle' else 'sozcuk'; EK='' if AD=='heart' else AD+'_'; CK=os.environ.get('CIK') or Y+('ses/' if AD=='heart' else f'ses_{AD}/'); os.makedirs(CK,exist_ok=True)   # başka sesler ders_ses/ses_<ad>/ içinde, dosya adı aynı
+RF=(os.environ.get('CIK') or Y)+f'rapor_en_{TR}_{EK}{PC}.json'; RAP=json.load(open(RF)) if os.path.exists(RF) else {}
+HEP={}; [HEP.update(json.load(open(f))) for f in glob.glob((os.environ.get('CIK') or Y)+f'rapor_en_{TR}_{EK}[01].json')]
 W=[t for t in W if t not in HEP][PC::2]; HZ=(.85,.8,.92,.75,.88,.82,.95,.78)
 for n,t in enumerate(W):
     if time.time()-t0>dk*60: break
     en=(9,None,0,'')
-    for k in range(8):
+    for k in range(DEN):
         r=soyle(t,k)
         if r is None: continue
         x,sr=r; p,h=enpuan(t,x,sr)
-        if p<=.05:   # iki kez: ham kayıt ve son dosya
+        if p<=.05 and not CUM:   # iki kez: ham kayıt ve son dosya
             p2,h2=enpuan(t,isle(x,sr,'/tmp/es_%d.mp3'%PC),16000); p=max(p,p2); h=h2 if p>.05 else h
         if p<en[0]: en=(p,x,sr,h,k)
-        if p<=.05: break
+        if p<=ESIK: break
     if en[1] is None: continue
-    u=t if t[-1] in '.!?' else t.rstrip(',:;')+'.'; hs=hashlib.md5(('en'+u+'None').encode()).hexdigest(); isle(en[1],en[2],(os.environ.get('CIK') or Y+'ses/')+(t if os.environ.get('CIK') else hs)+'.mp3')
+    u=t if t[-1] in '.!?' else t.rstrip(',:;')+'.'; hs=hashlib.md5(('en'+u+'None').encode()).hexdigest(); isle(en[1],en[2],CK+(t if os.environ.get('CIK') else hs)+'.mp3')
     RAP[t]=[round(en[0],2),en[3],en[4]]; json.dump(RAP,open(RF,'w'),ensure_ascii=False)
 print(ne,'yapılan',len(RAP),'kalan',max(0,len(W)-n-1) if W else 0,'temiz',sum(v[0]<=.05 for v in RAP.values()),'sorunlu',{t:v[1] for t,v in RAP.items() if v[0]>.05})

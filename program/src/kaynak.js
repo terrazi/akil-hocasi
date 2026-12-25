@@ -10,10 +10,14 @@ const Kaynak = (function () {
       s.src = 'veri/' + ad + '.js'; s.onload = s.onerror = son; document.head.append(s);
     });
   }
+  /* seçilen okuyucu ses: { ad, v: o seste kaydı bulunan karmaların ilk 10 harfi }. Kaydı olmayan parça ana sesten okunur */
+  let sec = null;
+  function yol(h, ad) { return ad ? G.ses[ad + ':' + h] || (G.yalniz ? null : 'ses/' + ad + '/' + h.slice(0, 2) + '/' + h + '.mp3') : G.ses[h] || (G.yalniz ? null : 'ses/' + h.slice(0, 2) + '/' + h + '.mp3'); }
   return {
+    sesSec: function (ad, metin) { if (!ad) { sec = null; return; } const v = new Set(); metin = metin || ''; for (let i = 0; i < metin.length; i += 10) v.add(metin.slice(i, i + 10)); sec = { ad: ad, v: v }; }, sesYolu: yol, get sesAdi() { return sec && sec.ad; },
     veri: veri, var_: function (ad) { return ad in hazir; }, gom: G,
     resim: function (ad) { return G.resim[ad] || 'resim/' + ad + '.webp'; },
     resimVar: function (ad) { return !G.yalniz || ad in G.resim; },
-    ses: function (h) { return h ? G.ses[h] || (G.yalniz ? null : 'ses/' + h.slice(0, 2) + '/' + h + '.mp3') : null; }
+    ses: function (h) { return !h ? null : sec && sec.v.has(h.slice(0, 10)) ? yol(h, sec.ad) || yol(h) : yol(h); }
   };
 })();

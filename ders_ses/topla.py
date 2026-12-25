@@ -7,6 +7,8 @@ def temiz(d,t):
     if d=='ka': t=re.sub(r'(?<=[ა-ჰ])-(?=[ა-ჰ])','',t) if re.search(r'[ა-ჰ]-[ა-ჰ]',t) and ' ' not in t.strip() and t.count('-')>=1 and len(t)<14 and not re.fullmatch(r'([ა-ჰ]+)-\1',t) else t
     return re.sub(r'\s+',' ',t).strip()
 def topla(d,k):
+    if k=='soz':   # sözlükte olup derslerde tek başına okunmayanlar (sozluk/ses_liste.py)
+        import json; return [(temiz(d,t),None,'sozcuk') for t in json.load(open(f'/home/claude/dil/ders_ses/soz_{d}.json'))],[]
     O=[];seen=set();at=[]
     def ek(t,kim,tur):
         t=temiz(d,t)

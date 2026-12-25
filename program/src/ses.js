@@ -45,5 +45,5 @@ const Ses = (function () {
       return await new Promise(function (r) { o.onended = o.onpause = o.onerror = function () { r(true); }; });
     } catch (e) { return false; }
   }
-  return { cal: cal, dur: function () { sira++; dur(); }, baglam: baglam };
+  return { bosalt: function () { ANAHTAR.length = 0; for (const k in onbellek) delete onbellek[k]; }, cal: cal, dur: function () { sira++; dur(); }, baglam: baglam };
 })();
