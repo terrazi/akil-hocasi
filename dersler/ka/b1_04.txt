@@ -1,0 +1,187 @@
+# ünite|B1|4|{მთის გმირი}|Dağın kahramanı
+
+@ 1|Dil Bilgisi|Cümlenin haritası
+anlat: Cümlenin ögelerinin Gürcüce adları: {ქვემდებარე} özne, {დამატება} tümleç (nesne), {შემასმენელი} yüklem.
+anlat: Gürcücede özne ve nesnenin eki, fiilin dizisine göre değişir. Aynı olayı üç dizide izle: “Çocuk annesine mektup yazıyor / yazdı / yazmış.”
+orn: ბიჭი დედას წერილს სწერს. = Çocuk annesine mektup yazıyor. (özne eksiz, nesne {-ს})
+orn: ბიჭმა დედას წერილი მისწერა. = Çocuk annesine mektup yazdı. (özne {-მა}, nesne eksiz)
+orn: ბიჭს დედისთვის წერილი მიუწერია. = Çocuk annesine mektup yazmış. (özne {-ს}, nesne eksiz)
+soz: ქვემდებარე = özne
+soz: დამატება = tümleç, nesne
+soz: შემასმენელი = yüklem
+soz: სწერს = ona yazıyor
+soz: მისწერა = ona yazdı
+anlat: Ezber değil mantık: Şimdi ve gelecekte özne serbesttir. Geçmişte “yapan” damgası ({-მა}) alır. Duyulan geçmişte iş sanki kişinin üstünde kalır: {-ს}.
+anlat: Sözcük sırası serbesttir, çünkü ekler kimin ne yaptığını gösterir. En önemli bilgi genellikle fiilin hemen önüne gelir: {წერილი ბიჭმა მისწერა.} (Mektubu yazan çocuktu.)
+[dene]
+sec|{ქვემდებარე} nedir?|özne|yüklem;nesne;sıfat|İşi yapan.
+sec|Boşluğa ne gelir? {ნინო___ პურს ჭამს.}|ek gelmez|{მ};{ს};{თან}|Şimdiki zamanda özne eksizdir.
+sec|{წერილი ბიჭმა მისწერა} cümlesinde ne vurgulanıyor?|yazanın çocuk olması|mektubun uzunluğu;zamanı;annenin adı|Fiilin önündeki öge önemlidir.
+[test]
+sec|Boşluğa ne gelir? {მხატვარ___ სურათი დახატა.}|{მა}|{ი};{ს};{ზე}|Geçmiş: yapan {-მა} alır.
+sec|Boşluğa ne gelir? {მხატვარ___ სურათი დაუხატავს.}|{ს}|{მა};{ი};{თან}|Duyulan geçmiş: {-ს}.
+sirala|“Çocuk annesine mektup yazdı.”|{ბიჭმა დედას წერილი მისწერა.}|{ბიჭი}|Üç öge, üç görev.
+sec|Gürcücede sözcük sırası neden serbesttir?|Ekler görevi gösterir.|Cümleler kısadır.;Fiil yoktur.;Vurgu hep sondadır.|Kimin ne yaptığını ek söyler.
+esle|Dizisiyle eşleştir.|{ბიჭი წერს}=şimdi;{ბიჭმა დაწერა}=geçmiş;{ბიჭს დაუწერია}=duyulan geçmiş;{ბიჭი დაწერს}=gelecek||Özne eki diziyi ele verir.
+
+@ 2|Dil Bilgisi|Neden ve sonuç
+soz: ამიტომ = bu yüzden
+soz: რადგან = çünkü, -diği için
+soz: ამის გამო = bunun yüzünden
+soz: რის გამოც = ki bu yüzden
+soz: შედეგი = sonuç
+soz: მიზეზი = neden, sebep
+orn: წვიმდა, ამიტომ სახლში დავრჩით. = Yağmur yağıyordu, bu yüzden evde kaldık.
+orn: სახლში დავრჩით, რადგან წვიმდა. = Evde kaldık, çünkü yağmur yağıyordu.
+orn: წვიმის გამო სახლში დავრჩით. = Yağmur yüzünden evde kaldık.
+orn: დიდი თოვლი მოვიდა, რის გამოც გზა ჩაიკეტა. = Çok kar yağdı, bu yüzden yol kapandı.
+anlat: {გამო} (yüzünden) bir addan sonra gelir ve o ad {-ის} alır: {წვიმა → წვიმის გამო}, {თოვლი → თოვლის გამო}.
+anlat: Ok yönüne dikkat: {ამიტომ} sonuca, {რადგან} nedene götürür. Cümleyi ters çevirirsen bağlacı da değiştir!
+[dene]
+sec|Boşluğa ne gelir? {მციოდა, ___ პალტო ჩავიცვი.}|{ამიტომ}|{რადგან};{თუ};{სანამ}|Ardından sonuç geliyor.
+sec|“Kar yüzünden” hangisidir?|{თოვლის გამო}|{თოვლი გამო};{თოვლს გამო};{თოვლში გამო}|{-ის} + {გამო}
+dinle|{რადგან წვიმდა}|çünkü yağmur yağıyordu|bu yüzden yağmur yağdı;yağmur yağarsa;yağmurdan önce|{რადგან} çünkü.
+[test]
+sec|{მიზეზი} ile {შედეგი} arasındaki ilişki nedir?|neden ve sonuç|eski ve yeni;soru ve yanıt;kişi ve yer|Önce neden, sonra sonuç.
+sec|Boşluğa ne gelir? {ვერ დავიძინე, ___ ხმაური იყო.}|{რადგან}|{ამიტომ};{რის გამოც};{თუ არა}|Ardından neden geliyor.
+sirala|“Yağmur yüzünden evde kaldık.”|{წვიმის გამო სახლში დავრჩით.}|{წვიმა}|{წვიმა → წვიმის}
+sec|{ხმაურის გამო} ne demektir?|gürültü yüzünden|gürültüsüz;gürültüden sonra;gürültüyle birlikte|{გამო} yüzünden.
+sec|Hangi cümle yanlıştır?|{გვიან ადგა, რადგან დააგვიანა.}|{გვიან ადგა, ამიტომ დააგვიანა.};{დააგვიანა, რადგან გვიან ადგა.};{წვიმის გამო დააგვიანა.}|Neden ile sonuç yer değiştirmiş: Geç kaldığı için geç kalkmaz!
+
+@ 3|Sözcük|Dağ, demir ve ateş
+resim: foto/1f525
+soz: კლდე = kaya, sarp kayalık
+soz: ყინული = buz
+soz: გამოქვაბული = mağara|kesif/do-magara
+soz: ცეცხლი = ateş|foto/1f525
+soz: ლითონი = metal
+soz: ჯაჭვი = zincir
+soz: ჩაქუჩი = çekiç
+soz: მჭედელი = demirci
+soz: არწივი = kartal
+soz: მონადირე = avcı
+soz: მითი = söylence, mit
+anlat: Aileler: {ჯაჭვი} zincir → {მიაჯაჭვა} zincirledi. {ნადირი} yabani hayvan → {მონადირე} avcı. {ჭედავს} demir dövüyor → {მჭედელი} demirci ({მ-…-ელი} kalıbını A2ʼden tanıyorsun!).
+orn: მჭედელი ჩაქუჩით მუშაობს. = Demirci çekiçle çalışır.
+orn: არწივი კლდეზე ზის. = Kartal kayanın üstünde oturuyor.
+anlat: Birçok Gürcü soyadında bu usta yaşıyor: {მჭედლიშვილი}, yani “demirci oğlu”. Türkçedeki Demircioğlu gibi!
+[dene]
+resim|kesif/do-magara|{გამოქვაბული}|{ტყე};{ზღვა};{მდინარე}|Mağara.
+sec|{მჭედელი} neyle çalışır?|{ჩაქუჩით}|{ყინულით};{კოვზით};{ფანქრით}|Çekiçle.
+dinle|{ჯაჭვი}|zincir|çekiç;kaya;buz|{ჯაჭვი} zincir demektir.
+[test]
+sec|{მჭედლიშვილი} soyadı ne demektir?|demirci oğlu|avcı oğlu;kartal yuvası;dağ çocuğu|{მჭედელი} + {შვილი}
+sec|{მონადირე} hangi sözcükten gelir?|{ნადირი}|{ნაცარი};{ნათელი};{ნიკო}|Yabani hayvan → avcı.
+sirala|“Kartal kayanın üstünde oturuyor.”|{არწივი კლდეზე ზის.}|{კლდეში}|{-ზე} üstünde.
+sec|Su donunca ne olur?|{ყინული}|{ცეცხლი};{ლითონი};{ჯაჭვი}|Buz.
+esle|Eşleştir.|{კლდე}=kaya;{ლითონი}=metal;{მიაჯაჭვა}=zincirledi;{მითი}=söylence||Dağın sözcükleri.
+
+@ 4|Konuşma|Bu ne sesi?
+resim: kesif/do-dag
+soz: გესმის? = Duyuyor musun?
+soz: ხმა = ses
+soz: მთა ზანზარებს = dağ titriyor
+soz: ხვრინავს = horluyor
+soz: ლეგენდა = efsane
+kon: ტურისტი: გესმის? მთიდან რაღაც ხმა მოდის! = Duyuyor musun? Dağdan bir ses geliyor!
+kon: გიდი: მესმის. = Duyuyorum.
+kon: ტურისტი: ეს ამირანია! ლეგენდის გმირი! ჯაჭვს წყვეტს! = Bu Amirani! Efsanenin kahramanı! Zinciri koparıyor!
+kon: გიდი: არა მგონია ... = Sanmam...
+kon: ტურისტი: მაშინ მჭედელია! ჩაქუჩის ხმაა! = O zaman demirci! Çekiç sesi bu!
+kon: გიდი: არა, ეს ჩემი ძმაა. კარავში ხვრინავს. = Hayır, bu benim kardeşim. Çadırda horluyor.
+kon: ტურისტი: მთა ზანზარებს! = Dağ titriyor!
+kon: გიდი: კი. ამიტომ სძინავს ცალკე კარავში. = Evet. Bu yüzden ayrı çadırda uyuyor.
+soz: ცალკე = ayrı
+soz: არა მგონია = sanmam
+soz: რაღაც = bir şey, bir … (belirsiz)
+anlat: {რაღაც} “bir şey”, {ვიღაც} “biri”, {სადღაც} “bir yer”. {-ღაც} eki bilinmeyeni gösterir!
+anlat: Şimdi sen konuş: Gece bir ses duydun. Üç tahminde bulun ({მგონი … / ალბათ … / არა მგონია}) ve sonunda gerçek nedeni {ამიტომ} ile açıkla.
+[dene]
+sec|Ses aslında neydi?|{ხვრინვა}|{ჩაქუჩი};{ჯაჭვი};{არწივი}|Horlama.
+sec|Kardeş neden ayrı çadırda?|Çok horladığı için.|Kızgın olduğu için.;Çadır küçük olduğu için.;Dağı sevdiği için.|{ამიტომ სძინავს ცალკე}
+dinle|{არა მგონია.}|Sanmam.|Sanırım.;Eminim.;Bilmiyorum.|{მგონი} sanırım, {არა მგონია} sanmam.
+[test]
+sec|{რაღაც} ne demektir?|bir şey|biri;bir yer;hiç|{-ღაც} bilinmeyeni gösterir.
+sec|{სადღაც} ne demektir?|bir yerde|birisi;bir şey;hiçbir yerde|{სად} + {-ღაც}
+sirala|“Dağdan bir ses geliyor.”|{მთიდან რაღაც ხმა მოდის.}|{მთაში}|{-იდან} -den.
+sec|Turist neden efsaneyi düşündü? (çıkarım)|Amiraniʼnin dağa zincirlendiğini biliyordu.|Rehber ona söyledi.;Zinciri gördü.;Kartal konuştu.|{ლეგენდის გმირი! ჯაჭვს წყვეტს!}
+sec|{გესმის?} sorusuna uygun yanıt hangisidir?|{მესმის.}|{გესმის.};{ვხედავ.};{ესმის.}|{მ-} ben.
+
+@ 5|Okuma|{ამირანი}
+resim: kesif/do-magara
+soz: ქალღმერთი = tanrıça
+soz: იცავდა = koruyordu
+soz: ებრძოდა = savaşıyordu (ona karşı)
+soz: მისცა = verdi (ona)
+soz: შეეჯიბრა = yarıştı, boy ölçüştü
+soz: ლოკავს = yalıyor
+soz: თანდათან = yavaş yavaş
+soz: თხელდება = inceliyor
+soz: მაგრდება = sağlamlaşıyor
+oku: ამირანი ქართული მითის გმირია. = Amirani, Gürcü söylencesinin kahramanıdır.
+oku: მისი დედა ქალღმერთი დალი იყო, მამა კი – მონადირე. = Annesi tanrıça Dali, babası ise bir avcıydı.
+oku: დალი მაღალ კლდეზე ცხოვრობდა და გარეულ ცხოველებს იცავდა. = Dali yüksek bir kayalıkta yaşar, yabani hayvanları korurdu.
+oku: ამირანი ძალიან ძლიერი გაიზარდა. ის დევებს ებრძოდა. = Amirani çok güçlü büyüdü. Devlerle savaşırdı.
+oku: მან ადამიანებს ცეცხლი და ლითონი მისცა. = İnsanlara ateşi ve metali verdi.
+oku: ბოლოს ამირანი ღმერთებსაც შეეჯიბრა. = Sonunda tanrılarla da boy ölçüştü.
+oku: ამის გამო ღმერთებმა ის კავკასიის კლდეზე მიაჯაჭვეს. = Bu yüzden tanrılar onu Kafkasʼta bir kayaya zincirledi.
+oku: მისი ერთგული ძაღლი, ყურშა, მთელი წელი ჯაჭვს ლოკავს, და ჯაჭვი თანდათან თხელდება. = Sadık köpeği Kurşa bütün yıl zinciri yalar ve zincir yavaş yavaş incelir.
+oku: მაგრამ წელიწადში ერთხელ მჭედლები ჩაქუჩს არტყამენ, და ჯაჭვი ისევ მაგრდება. = Ama yılda bir kez demirciler çekiç vurur ve zincir yeniden sağlamlaşır.
+oku: ხალხი ამბობს, რომ ამირანი ერთ დღეს გათავისუფლდება. = Halk, Amiraniʼnin bir gün özgür kalacağını söyler.
+soz: გარეული = yabani
+soz: გათავისუფლდება = özgür kalacak
+anlat: Betimleme alıştırması: İyi bir betimleme beş duyuyu kullanır. Mağarayı düşün: Ne görüyorsun ({ყინული, კლდე}), ne duyuyorsun ({ჯაჭვის ხმა}), ne hissediyorsun ({მცივა})?
+anlat: Şimdi sen yaz: Amiraniʼnin mağarasını beş cümleyle betimle. En az üç duyu kullan.
+[dene]
+sec|Amiraniʼnin annesi kimdi?|{დალი}|{თამარი};{ყურშა};{რუსუდანი}|Tanrıça Dali.
+sec|Kurşa kimdir?|{ძაღლი}|{არწივი};{მჭედელი};{დევი}|Sadık köpek.
+dinle|{ჯაჭვი ისევ მაგრდება.}|Zincir yeniden sağlamlaşıyor.|Zincir koptu.;Zincir inceliyor.;Zincir kayboldu.|{მაგრდება} sağlamlaşıyor.
+[test]
+sec|Zinciri kim yeniden sağlamlaştırıyor?|{მჭედლები}|{მონადირეები};{დევები};{ღმერთები}|Yılda bir kez çekiç vururlar.
+sec|Söylencede ne sürekli yineleniyor? (çıkarım)|umut ve umudun kırılması|bir düğün;bir yarışın kazanılması;kışın bitmesi|Zincir inceliyor, sonra yine sağlamlaşıyor.
+sirala|“İnsanlara ateş verdi.”|{მან ადამიანებს ცეცხლი მისცა.}|{ცეცხლს}|Geçmişte nesne eksiz, alan {-ს} alır.
+sec|Amirani neden cezalandırıldı?|Tanrılarla boy ölçüştü.|Köpeğini bıraktı.;Annesini dinlemedi.;Ateşi söndürdü.|{ღმერთებსაც შეეჯიბრა. ამის გამო ...}
+sec|{მიაჯაჭვეს} fiilinde özne kimdir?|onlar|o;biz;siz|{-ეს} çoğul: tanrılar.
+
+@ 6|Edebiyat|Amirani ile Prometheus
+soz: ბერძენი = Yunan
+soz: ბერძნული = Yunanca, Yunanlara ait
+soz: ტიტანი = titan
+soz: მოიპარა = çaldı
+soz: მსგავსება = benzerlik
+soz: განსხვავება = fark
+soz: ორივე = ikisi de
+oku: პრომეთე ბერძნული მითის ტიტანია. = Prometheus, Yunan söylencesinin titanıdır.
+oku: მან ღმერთებისგან ცეცხლი მოიპარა და ადამიანებს მისცა. = Tanrılardan ateşi çaldı ve insanlara verdi.
+oku: ისიც კავკასიის კლდეზე მიაჯაჭვეს. = Onu da Kafkasʼta bir kayaya zincirlediler.
+oku: ორივე მითში არწივი მოდის. = İki söylencede de bir kartal gelir.
+oku: მაგრამ პრომეთეს ერთგული ძაღლი არ ჰყავს, ამირანს კი ჰყავს. = Ama Prometheusʼun sadık bir köpeği yoktur, Amiraniʼnin ise vardır.
+oku: პრომეთე ჰერაკლემ გაათავისუფლა, ამირანი კი ისევ ელოდება. = Prometheusʼu Herakles kurtardı, Amirani ise hâlâ bekliyor.
+soz: გაათავისუფლა = özgür bıraktı, kurtardı
+soz: ელოდება = bekliyor (onu)
+kultur: Yunanlar Prometheusʼun zincirlendiği yeri Kafkaslar olarak anlatırdı. Araştırmacılar iki söylencenin ilişkisini hâlâ tartışır. Amirani söylencesi yüzyıllarca ağızdan ağıza yaşadı ve bölgeden bölgeye değişen onlarca anlatımı derlendi.
+anlat: Karşılaştırma yazısının iskeleti: 1) iki konuyu tanıt 2) {მსგავსება}: ortak yönler ({ორივე …}) 3) {განსხვავება}: farklar ({… კი …}) 4) kendi düşüncen ({ჩემი აზრით …}).
+anlat: {კი} burada “ise” demektir: {მე ჩაი მიყვარს, შენ კი – ყავა.} Ben çayı severim, sense kahveyi.
+anlat: Şimdi sen yaz: Bildiğin iki masal kahramanını altı cümleyle karşılaştır: iki benzerlik, iki fark.
+[dene]
+sec|İki söylencenin ortak yönü hangisidir?|ateş ve Kafkaslar|sadık köpek;demirciler;tanrıça anne|{ორივე}
+sec|{კი} bu metinde ne demektir?|ise|evet;ve;çünkü|Karşılaştırma yapar.
+dinle|{ორივე გმირი ძლიერია.}|İki kahraman da güçlü.|Bir kahraman güçlü.;Kahramanlar güçsüz.;İki güçlü dev var.|{ორივე} ikisi de; ardından ad tekil gelir.
+[test]
+sec|Yalnız Amiraniʼde olan nedir?|{ერთგული ძაღლი}|{ცეცხლი};{კლდე};{არწივი}|Kurşa.
+sec|Prometheusʼu kim kurtardı?|{ჰერაკლემ}|{დალიმ};{ყურშამ};{მჭედელმა}|{ჰერაკლემ გაათავისუფლა}
+sirala|“Amirani ise hâlâ bekliyor.”|{ამირანი კი ისევ ელოდება.}|{ორივე}|{კი} ise.
+sec|Bu benzerlikten ne çıkarabiliriz?|Halkların öyküleri birbirine dokunur.|Bütün söylenceler aynıdır.;Prometheus gerçekten yaşamıştır.;Söylenceler gerçektir.|Aynı dağ, iki anlatı.
+esle|Eşleştir.|{მსგავსება}=benzerlik;{განსხვავება}=fark;{მოიპარა}=çaldı;{ბერძნული}=Yunanlara ait||Karşılaştırma dili.
+
+@@ünite testi
+sec|Boşluğa ne gelir? {მჭედელ___ ჯაჭვი გააკეთა.}|{მა}|{ს};{ი};{ით}|Geçmiş: yapan {-მა}.
+sec|Boşluğa ne gelir? {თოვლ___ გამო სკოლა დაკეტილია.}|{ის}|{ს};{მა};{ში}|{-ის გამო}
+dinle|{ამიტომ სახლში დავრჩით.}|Bu yüzden evde kaldık.|Çünkü evde kaldık.;Evde kalacağız.;Evden çıktık.|{ამიტომ} bu yüzden.
+sirala|“Tanrılar onu kayaya zincirledi.”|{ღმერთებმა ის კლდეზე მიაჯაჭვეს.}|{ღმერთები}|Çoğul yapan: {-ებმა}.
+sec|{შემასმენელი} nedir?|yüklem|özne;nesne;bağlaç|Cümlenin fiili.
+sec|{ვიღაც} ne demektir?|biri|bir şey;bir yer;bir gün|{ვინ} + {-ღაც}
+dinle|{არწივი კლდეზე ზის.}|Kartal kayada oturuyor.|Kartal gökte uçuyor.;Avcı kayada oturuyor.;Kartal mağarada.|{არწივი} kartal.
+sec|Kurşaʼnın yaptığı iş nedir?|zinciri yalamak|ateş taşımak;kartalı beslemek;çekiç vurmak|{ჯაჭვს ლოკავს}
+esle|Eşleştir.|{მიზეზი}=neden;{შედეგი}=sonuç;{ჩაქუჩი}=çekiç;{ყინული}=buz||Ünitenin sözcükleri.
+yaz|“Zincir” sözcüğünü Gürcüce yaz.|{ჯაჭვი}||{ჯ ა ჭ ვ ი}
