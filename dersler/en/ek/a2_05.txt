@@ -1,0 +1,271 @@
+@ 1
+tablo: Hangi iş, hangi araç?|İş;Araç;Örnek|{chop};{a knife};{Chop the onions.}|{boil};{a saucepan};{Boil the eggs.}|{fry};{a frying pan};{Fry the fish.}|{bake};{the oven};{Bake the bread.}|{grate};{a grater};{Grate the cheese.}|{pour};{a jug};{Pour the milk.}
+anlat: Aracı {with} ile söyleriz: {I cut the bread with a knife.} Pişen yer için {in} kullanılır: {in the oven, in a saucepan, in a frying pan}.
+yanlis: {I cut the bread by a knife.}|{I cut the bread with a knife.}|Araç için {with}
+yanlis: {two knifes}|{two knives}|{-fe} çoğulda {-ves} olur: {knife – knives}
+soz: grate = rendelemek
+soz: grater = rende
+soz: pour = dökmek (sıvı)
+soz: jug = sürahi
+soz: lid = kapak
+soz: sink = lavabo, evye
+soz: cooker = ocak (fırınlı)
+soz: stir = karıştırmak (kaşıkla)
+orn: Put the lid on the saucepan. = Tencerenin kapağını kapat.
+orn: Don't leave dirty plates in the sink! = Lavaboda kirli tabak bırakma!
+orn: She's stirring the soup with a wooden spoon. = Çorbayı tahta kaşıkla karıştırıyor.
+orn: My grandad peels an apple in one long piece. = Dedem elmayı tek parça hâlinde soyar.
+kon: Lily: Grandad, where's the grater? = Dede, rende nerede?
+kon: Grandad: In the sink. = Lavaboda.
+kon: Lily: And the big bowl? = Ya büyük kâse?
+kon: Grandad: In the sink. = Lavaboda.
+kon: Lily: And the clean plates? = Peki temiz tabaklar?
+kon: Grandad: Let's go out for pizza. = Haydi dışarıda pizza yiyelim.
+[dene]
+sec|{Cut it ___ a knife.} boşluğuna ne gelir?|{with}|{by};{in};{from}|Araç için {with}
+sec|Kaşıkla karıştırmak hangisidir?|{stir}|{grate};{peel};{chop}|{Stir the soup.}
+[test]
+esle|İşi araçla eşleştir.|{fry}={frying pan};{boil}={saucepan};{bake}={oven};{grate}={grater}||Her işin kendi aracı var.
+sirala|“Tencerenin kapağını kapat.”|{Put the lid on the saucepan.}|{in}|Kapak üstüne konur: {on}
+dinle|{Where's the grater?}|Rende nerede?|Bardak nerede?;Peynir nerede?;Rende kirli mi?|{Grater} rende demektir.
+
+@ 2
+tablo: Az mı, çok mu?|;Sayılan;Sayılmayan|çok;{lots of eggs};{lots of milk}|yeterince;{enough eggs};{enough milk}|biraz;{a few eggs};{a little milk}|pek az;{few eggs};{little milk}|hiç;{no eggs};{no milk}
+anlat: {Enough} (yeterince) adın önüne, sıfatın ise ardına gelir: {enough sugar} ama {sweet enough}. {Too} (fazla) sıfatın önündedir: {too salty}.
+anlat: {Too much} sayılmayanla, {too many} sayılanla gelir: {too much salt, too many onions}. İkisi de “gereğinden fazla” demektir, övgü değildir!
+yanlis: {There is too many salt.}|{There is too much salt.}|{Salt} sayılmaz: {too much}
+yanlis: {It isn't enough sweet.}|{It isn't sweet enough.}|{Enough} sıfatın ardına gelir.
+soz: enough = yeterince, yeterli
+soz: too much / too many = fazla, gereğinden çok
+soz: too salty = fazla tuzlu
+soz: sweet = tatlı
+soz: sour = ekşi
+soz: spicy = acılı, baharatlı
+soz: bitter = acı (tat)
+orn: We haven't got enough butter for the cake. = Kek için yeterince tereyağımız yok.
+orn: The soup is too salty. = Çorba fazla tuzlu.
+orn: There are too many onions in this salad. = Bu salatada fazla soğan var.
+orn: Is your tea sweet enough? = Çayın yeterince tatlı mı?
+kon: Leo: How is my curry? = Körim nasıl olmuş?
+kon: Mia: It's ... interesting. = İlginç ...
+kon: Leo: Is it spicy enough? = Yeterince acılı mı?
+kon: Mia: Leo, I can't feel my tongue. = Leo, dilimi hissetmiyorum.
+kon: Leo: So there's too much chilli? = Yani biber fazla mı?
+kon: Mia: No, there's too little curry. It's ALL chilli! = Hayır, köri az. Bunun hepsi biber!
+soz: tongue = dil (ağızdaki)
+soz: chilli = acı biber
+[dene]
+sec|{There are too ___ onions.}|{many}|{much};{little};{enough}|{Onions} sayılır: {many}
+sec|“Yeterince tatlı değil.” hangisidir?|{It isn't sweet enough.}|{It isn't enough sweet.};{It isn't too sweet enough.};{It isn't sweet too.}|{Enough} sıfatın ardında
+[test]
+sirala|“Yeterince tereyağımız yok.”|{We haven't got enough butter.}|{many}|{Enough} adın önünde
+esle|Tadı yiyecekle eşleştir.|{sweet}={honey};{sour}={lemon};{salty}={crisps};{spicy}={chilli}||Dört tat
+dinle|{The soup is too salty.}|Çorba fazla tuzlu.|Çorba yeterince sıcak.;Çorba çok lezzetli.;Çorbada tuz yok.|{Too} gereğinden fazla
+
+@ 3
+tablo: Alışveriş listesi|Kap;Ne?|{a bag of};{potatoes, sugar}|{a jar of};{jam, honey}|{a tin of};{beans, tomatoes}|{a box of};{eggs, cereal}|{a carton of};{milk, juice}|{a bar of};{chocolate, soap}|{a loaf of};{bread}
+anlat: {Bread} sayılmadığı için “bir ekmek” {a loaf of bread} olur. Çoğulu {two loaves of bread}: {loaf – loaves}, {knife – knives} gibi.
+yanlis: {I bought two breads.}|{I bought two loaves of bread.}|{Bread} sayılmaz.
+yanlis: {a jar jam}|{a jar of jam}|Arada hep {of} vardır.
+soz: a bag of potatoes = bir torba patates
+soz: a jar of honey = bir kavanoz bal|foto/1f36f
+soz: a tin of beans = bir kutu fasulye konservesi
+soz: a carton of milk = bir karton kutu süt
+soz: a bar of chocolate = bir kalıp çikolata|foto/1f36b
+soz: a loaf of bread = bir somun ekmek|foto/1f35e
+soz: a box of eggs = bir kutu yumurta
+orn: Can you get a loaf of bread on your way home? = Eve gelirken bir ekmek alır mısın?
+orn: She put three jars of jam in the basket. = Sepete üç kavanoz reçel koydu.
+orn: How much is a bag of apples? = Bir torba elma ne kadar?
+orn: There's only half a carton of milk left. = Yalnız yarım kutu süt kalmış.
+soz: left = kalan, kalmış
+soz: basket = sepet
+kon: Mum: Did you get everything on the list? = Listedeki her şeyi aldın mı?
+kon: Ella: Yes! A loaf of bread, a box of eggs ... = Evet! Bir ekmek, bir kutu yumurta ...
+kon: Mum: And a bar of soap? = Ya bir kalıp sabun?
+kon: Ella: I got a bar. But it's not soap. = Bir kalıp aldım. Ama sabun değil.
+kon: Mum: What is it? = Ne peki?
+kon: Ella: It WAS chocolate. = Çikolataydı.
+soz: soap = sabun
+[dene]
+sec|{a ___ of bread}|{loaf}|{jar};{tin};{carton}|Ekmek: {a loaf of bread}
+sec|Ella sabun yerine ne aldı?|çikolata|yumurta;süt;ekmek|{It WAS chocolate.}
+[test]
+esle|Kabı içindekiyle eşleştir.|{a jar of}={honey};{a loaf of}={bread};{a bar of}={chocolate};{a carton of}={milk}||Alışveriş listesi hazır!
+sirala|“Üç kavanoz reçel aldım.”|{I bought three jars of jam.}|{jar}|Çoğul eki kaba gelir.
+sec|Hangisi doğrudur?|{two loaves of bread}|{two breads};{two loafs bread};{two loaf of breads}|{loaf – loaves}
+
+@ 4
+tablo: Tarifin dili|Adım;Söz|başlangıç;{First, ...}|sonra;{Next, ... / Then ...}|bu sırada;{While it's baking, ...}|dikkat;{Be careful, it's hot!}|son;{Finally, ... / Enjoy!}
+anlat: İkinci tarif: Ocak ve fırın gerektirmeyen bir kahvaltı. Emir kiplerini bul: Kaç tane?
+oku: Overnight oats for one = Bir kişilik gece yulafı
+oku: You need: half a cup of oats, half a cup of milk, a few strawberries, a spoonful of honey and an empty jar with a lid. = Gerekenler: yarım bardak yulaf, yarım bardak süt, birkaç çilek, bir kaşık bal ve kapaklı boş bir kavanoz.
+oku: First, put the oats in the jar and pour in the milk. = Önce yulafı kavanoza koyun ve sütü dökün.
+oku: Next, add the honey and stir well. = Sonra balı ekleyip iyice karıştırın.
+oku: Wash the strawberries, cut them into small pieces and put them on top. = Çilekleri yıkayın, küçük parçalara kesin ve üstüne koyun.
+oku: Close the lid and leave the jar in the fridge all night. = Kapağı kapatın ve kavanozu bütün gece buzdolabında bırakın.
+oku: In the morning, breakfast is ready. If the jar is empty, ask your brother! = Sabah kahvaltı hazır. Kavanoz boşsa kardeşinize sorun!
+soz: oats = yulaf
+soz: overnight = gece boyunca
+soz: strawberry = çilek|foto/1f353
+soz: empty = boş
+soz: piece = parça
+soz: on top = üstüne, en üste
+soz: fridge = buzdolabı
+yanlis: {Add to the honey.}|{Add the honey.}|{Add} doğrudan nesne alır: {add honey to the milk}
+orn: Add a little milk to the flour. = Una biraz süt ekle.
+orn: While the cake is baking, wash the bowls. = Kek pişerken kâseleri yıka.
+[dene]
+sec|Kavanoz gece nerede kalır?|{in the fridge}|{in the oven};{on the table};{in the sink}|{leave the jar in the fridge all night}
+sec|Çilekler ne zaman eklenir?|en sonda|en başta;sabah;sütten önce|{put them on top}
+[test]
+sirala|“Una biraz süt ekle.”|{Add a little milk to the flour.}|{few}|{Milk} sayılmaz: {a little}
+sec|Bu tarifte hangisi gerekmez?|fırın|kavanoz;süt;yulaf|Ocak da fırın da gerekmez.
+dinle|{Cut them into small pieces.}|Onları küçük parçalara kes.|Onları küçük kâselere koy.;Onlardan birazını ye.;Onları ince ince soy.|{Pieces} parçalar demektir.
+
+@ 5
+tablo: Mutfak kazaları|Ne oldu?;İngilizcesi|yandı;{It burnt.}|döktüm;{I spilt the milk.}|düşürdüm;{I dropped a plate.}|kırdım;{I broke a glass.}|taştı;{It boiled over.}|unuttum;{I forgot the salt.}
+anlat: Bu fiillerin geçmişi düzensizdir: {burn – burnt, spill – spilt, break – broke, forget – forgot}. {Drop} düzenlidir ama {p} ikilenir: {dropped}.
+yanlis: {I breaked a glass.}|{I broke a glass.}|{break – broke}
+yanlis: {I forgot to added salt.}|{I forgot to add salt.}|{Forget to} + yalın fiil
+soz: spill – spilt = dökmek (kazayla) – döktü
+soz: drop – dropped = düşürmek – düşürdü
+soz: break – broke = kırmak – kırdı
+soz: boil over = taşmak
+soz: by accident = kazayla
+soz: mess = dağınıklık, karmaşa
+soz: tidy up = toplamak, düzenlemek
+orn: I spilt some juice on the recipe. = Tarifin üstüne meyve suyu döktüm.
+orn: Sorry, I broke it by accident. = Özür dilerim, kazayla kırdım.
+orn: What a mess! Who's going to tidy up? = Ne dağınıklık! Kim toplayacak?
+orn: The milk boiled over while I was talking. = Ben konuşurken süt taştı.
+kon: Presenter: Welcome back! Chef Marco is making pancakes now. = Yeniden hoş geldiniz! Şef Marco şimdi krep yapıyor.
+kon: Marco: Watch! I throw the pancake in the air ... = İzleyin! Krepi havaya atıyorum ...
+kon: Presenter: Wonderful! ... Marco, where is it? = Harika! ... Marco, krep nerede?
+kon: Marco: Er ... it didn't come down. = Şey ... aşağı inmedi.
+kon: Presenter: It's on the ceiling! = Tavanda!
+kon: Marco: Yes. That's called a high-quality pancake! = Evet. Buna yüksek kaliteli krep denir!
+soz: pancake = krep
+soz: ceiling = tavan
+soz: throw = atmak
+[dene]
+sec|Marcoʼnun krepi nerede?|tavanda|yerde;tabakta;fırında|{It's on the ceiling!}
+sec|{break} fiilinin geçmişi hangisidir?|{broke}|{breaked};{brake};{broked}|{break – broke}
+[test]
+esle|Fiili geçmişiyle eşleştir.|{spill}={spilt};{break}={broke};{burn}={burnt};{forget}={forgot}||Kazaların geçmişi
+sirala|“Özür dilerim, kazayla kırdım.”|{Sorry, I broke it by accident.}|{breaked}|{by accident} kazayla
+dinle|{What a mess!}|Ne dağınıklık!|Ne lezzet!;Ne sürpriz!;Ne gürültü!|{Mess} dağınıklık demektir.
+
+@ 6
+tablo: Britanya sofrasında dört öğün|Öğün;Saat (yaklaşık)|{breakfast};{between 7 and 9}|{lunch};{about 1 o'clock}|{afternoon tea};{about 4 o'clock}|{dinner / tea};{between 5 and 7}
+anlat: Konukken kibar bir ret: {No, thank you. I'm full.} Kabul ederken: {Yes, please. It's delicious!} {Thanks} tek başına belirsiz kalabilir; {yes, please} ya da {no, thank you} daha açıktır.
+yanlis: {Do you like some tea?} (ister misin)|{Would you like some tea?}|İkram için {would you like}
+soz: I'm full. = Doydum.
+soz: Help yourself! = Buyur, kendin al!
+soz: Cheers! = Teşekkürler! (günlük dil)
+soz: saucer = fincan tabağı
+soz: biscuit = bisküvi
+soz: kettle = su ısıtıcı, çaydanlık
+soz: teabag = poşet çay
+orn: Help yourself to a biscuit! = Buyur, bir bisküvi al!
+orn: Shall I put the kettle on? = Çay suyu koyayım mı?
+orn: How do you take your tea? = Çayını nasıl içersin?
+orn: Just a little milk, no sugar, please. = Yalnız biraz süt, şekersiz lütfen.
+kon: Aunt May: More cake, Can? = Biraz daha kek, Can?
+kon: Can: No, thank you. I'm full. = Hayır, teşekkürler. Doydum.
+kon: Aunt May: Are you sure? It's chocolate. = Emin misin? Çikolatalı.
+kon: Can: Chocolate? = Çikolatalı mı?
+kon: Aunt May: With strawberries. = Çilekli.
+kon: Can: I'm full of sandwiches. But my cake stomach is empty! = Sandviçle doydum. Ama kek midem boş!
+soz: stomach = mide, karın
+kultur: Televizyonda maç arası verilince milyonlarca Britanyalı aynı anda su ısıtıcısını çalıştırır. Elektrik şebekesi çalışanları bu ani artışa hazırlanmak için televizyon programını izler! Buna {TV pickup} denir.
+[dene]
+sec|“Buyur, kendin al!” hangisidir?|{Help yourself!}|{Help me!};{I'm full!};{Get out!}|{Help yourself to a biscuit.}
+sec|{TV pickup} nedir?|elektrik kullanımının ani artışı|bir televizyon dizisi;bir çay markası;bir kamyonet|Herkes aynı anda çay suyu koyar!
+[test]
+sirala|“Çay suyu koyayım mı?”|{Shall I put the kettle on?}|{in}|{put the kettle on}
+sec|İkram ederken hangisi doğrudur?|{Would you like a biscuit?}|{Do you like a biscuit?};{Are you like a biscuit?};{Will you liking a biscuit?}|İkram: {would you like}
+dinle|{How do you take your tea?}|Çayını nasıl içersin?|Çayını ne zaman içersin?;Çayını kim aldı?;Çayı nereden aldın?|Süt ve şeker sorulur.
+
+@ 7|Dinleme|Omarʼın mutfağında bir akşam
+anlat: Aşçı Omarʼın lokantasında çok yoğun bir akşam. Dinle ve yaz: Hangi masa ne istedi, ne yanlış gitti?
+kon: Waiter: Omar! Table four wants a mushroom soup and two salads! = Omar! Dört numara bir mantar çorbası ve iki salata istiyor!
+kon: Omar: The soup's ready. The salads need two minutes. = Çorba hazır. Salatalara iki dakika gerek.
+kon: Waiter: And table six says the fish is too salty. = Altı numara da balığın fazla tuzlu olduğunu söylüyor.
+kon: Omar: Too salty? I didn't put any salt on it! = Fazla tuzlu mu? Üstüne hiç tuz koymadım ki!
+kon: Waiter: Oh ... So who used the white jar? = Ay ... Peki beyaz kavanozu kim kullandı?
+kon: Omar: I did. It's sugar! It says "S"! = Ben. Şeker o! Üstünde “S” yazıyor!
+kon: Waiter: Omar ... "S" is for salt. Sugar is in the blue one. = Omar ... “S” tuz demek. Şeker mavi olanda.
+kon: Omar: Oh no! Quick! Stop the chocolate cake! = Eyvah! Çabuk! Çikolatalı keki durdur!
+soz: waiter = garson
+soz: mushroom = mantar|foto/1f344
+soz: table four = dört numaralı masa
+soz: quick = çabuk
+tablo: Şikâyet ve çözüm|{It's too ...};{I'm sorry. I'll ...}|{The soup is cold.};{I'm sorry. I'll warm it up.}|{The fish is too salty.};{I'm sorry. I'll bring another one.}|{There's no spoon.};{I'm sorry. I'll get you one.}
+yanlis: {The fish is too much salty.}|{The fish is too salty.}|Sıfatın önünde yalnız {too}
+orn: Excuse me, this soup is cold. = Affedersiniz, bu çorba soğuk.
+orn: I'm so sorry. I'll warm it up. = Çok özür dilerim. Isıtayım.
+soz: warm up = ısıtmak
+soz: bring = getirmek
+anlat: Konuşma görevi: Lokantada iki kişisiniz. Biri üç şeyden şikâyet etsin ({It's too ...}), garson kibarca çözüm bulsun ({I'll ...}). Sonra yer değiştirin.
+[dene]
+sec|Balık neden tuzluydu?|Tuzu şeker sanmışlardı.|Deniz balığıydı.;Garson tuz döktü.;Müşteri öyle istedi.|“S” harfi iki sözcüğün de başında!
+sec|Altı numaralı masa ne yiyor?|balık|çorba;salata;kek|{table six says the fish is too salty}
+dinle|{I'll bring another one.}|Bir başkasını getireyim.|Bir tane daha yedim.;Öteki nerede?;Birini getirdin mi?|{Another one} bir başkası
+sirala|“Affedersiniz, bu çorba soğuk.”|{Excuse me, this soup is cold.}|{are}|{Soup} tekildir.
+yaz|“Tuz” sözcüğünü İngilizce yaz.|{salt}||Beyaz, kristal, dört harf
+[test]
+sec|Omar neden keki durdurmak istiyor?|İçine şeker yerine tuz koymuş olabilir.|Kek yanıyor.;Müşteri gitti.;Kek çok büyük.|Beyaz kavanozu kekte de kullanmış!
+sec|Şeker hangi kavanozda?|mavi|beyaz;kırmızı;yeşil|{Sugar is in the blue one.}
+sirala|“Balık fazla tuzlu.”|{The fish is too salty.}|{much}|{too} + sıfat
+dinle|{The salads need two minutes.}|Salatalara iki dakika gerek.|İki salata hazır.;Salatayı iki kişi yedi.;İki dakika önce geldi.|{Need} gerekmek
+esle|Şikâyeti çözümle eşleştir.|{It's cold.}={I'll warm it up.};{There's no fork.}={I'll get you one.};{It's dirty.}={I'll wash it.};{I'm thirsty.}={I'll bring some water.}||Garsonun kibar yanıtları
+yaz|“Çatal” sözcüğünü İngilizce yaz.|{fork}||Dört harf, sofrada solda durur.
+sec|Garson nasıl özür diler?|{I'm so sorry.}|{Help yourself.};{Never mind you.};{It's your fault.}|{I'm so sorry. I'll ...}
+sec|{Table four} ne demektir?|dört numaralı masa|dört masa;dört kişilik masa;dördüncü tabak|{Four tables} dört masa olurdu.
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özeti oku. Sonra mutfağa git ve bir dakikada bulabildiğin kadar eşyanın İngilizcesini söyle.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Az – çok;{a few eggs, a little milk}|Yeterli – fazla;{enough salt, too salty}|Kaplar;{a jar of jam, two loaves of bread}|Tarif;{First ..., Then ..., Finally ...}|Araç;{with a knife}|Kaza;{I spilt it by accident.}
+anlat: Türkçe “tuzlu” ile “fazla tuzlu” ayrımını çoğu kez ses tonuyla yaparız. İngilizcede {salty} yalnız “tuzlu”, {too salty} ise “yenmeyecek kadar tuzlu” demektir. Çevirirken {too} sözcüğünü atlama!
+orn: The dough is too soft. Add a little more flour. = Hamur fazla yumuşak. Biraz daha un ekle.
+orn: My gran never uses a recipe. = Ninem hiç tarif kullanmaz.
+orn: Turn off the oven before you leave the kitchen. = Mutfaktan çıkmadan önce fırını kapat.
+soz: turn off = kapatmak (aygıt)
+soz: dough = hamur
+kultur: Britanyaʼda Büyük Perhizʼden önceki salı {Pancake Day} (Krep Günü) kutlanır. Olney kasabasında kadınlar ellerinde krepli tavayla koşarak yarışır. Söylenceye göre yarış 1445ʼte başlamıştır.
+oku: Grandad's secret soup = Dedenin gizli çorbası
+oku: Every Friday Lily's grandad makes soup, and every Friday he says the same thing: "The recipe is a secret." = Lilyʼnin dedesi her cuma çorba yapar ve her cuma aynı şeyi söyler: “Tarif gizlidir.”
+oku: Last week Lily hid under the kitchen table with a pencil and a notebook. = Geçen hafta Lily elinde kalem ve defterle mutfak masasının altına saklandı.
+oku: She wrote: a few carrots, two onions, lots of water, a pinch of salt ... = Şunları yazdı: birkaç havuç, iki soğan, bol su, bir tutam tuz ...
+oku: Then Grandad opened a cupboard, looked left, looked right, and took out a tin. = Sonra dedesi bir dolap açtı, sola baktı, sağa baktı ve bir konserve çıkardı.
+oku: On the tin she read: "Best Tomato Soup. Just warm it up!" = Kutunun üstünde şunu okudu: “En İyi Domates Çorbası. Yalnızca ısıtın!”
+oku: Lily didn't tell anyone. A secret is a secret. = Lily kimseye söylemedi. Sır sırdır.
+soz: hide – hid = saklanmak – saklandı
+soz: cupboard = dolap
+soz: take out – took out = çıkarmak – çıkardı
+soz: notebook = defter
+yanlis: {She hided under the table.}|{She hid under the table.}|{hide – hid}
+anlat: Yazma görevi: Ailendeki bir “gizli tarif” hakkında altı cümle yaz. {A few, a little, too, enough} sözcüklerinden en az üçünü kullan.
+[dene]
+sec|Dedenin sırrı ne?|Çorba konserveymiş.|Çorbaya şeker koyuyormuş.;Çorbayı Lily yapıyormuş.;Çorba sebzesizmiş.|{Just warm it up!}
+sec|“Fazla tuzlu” hangisidir?|{too salty}|{very salt};{enough salty};{salty too much}|{too} + sıfat
+sirala|“Biraz daha un ekle.”|{Add a little more flour.}|{few}|{Flour} sayılmaz.
+yaz|“Dolap” (mutfak) sözcüğünü İngilizce yaz.|{cupboard}||{p} okunmaz: “kabıd”
+dinle|{Turn off the oven.}|Fırını kapat.|Fırını aç.;Fırına koy.;Fırını temizle.|{Turn off} kapatmak
+[test]
+sec|Lily nerede saklandı?|masanın altında|dolapta;kapının arkasında;bahçede|{under the kitchen table}
+sirala|“Ninem hiç tarif kullanmaz.”|{My gran never uses a recipe.}|{use}|Üçüncü kişi: {uses}
+dinle|{She took out a tin.}|Bir konserve çıkardı.|Bir çay getirdi.;Dışarı çıktı.;Tencereyi kapattı.|{Take out – took out}
+sec|{There is ___ milk in the jug.}|{a little}|{a few};{many};{a}|{Milk} sayılmaz.
+yaz|“Buzdolabı” sözcüğünü İngilizce yaz.|{fridge}||Altı harf: {fr-idge}
+sec|“Krep Günü” yarışında ne taşınır?|tava|çatal;tencere;kavanoz|Kültür kutusunda anlatıldı.
+esle|Soruyu yanıtla eşleştir.|{How many eggs?}={Just a few.};{How much milk?}={Just a little.};{Is it sweet enough?}={Yes, it's perfect.};{Who made this mess?}={Not me!}||Mutfakta dört soru
+sec|{She ___ under the table.} (saklandı)|{hid}|{hided};{hides};{hide}|{hide – hid}
+
+@@
+sec|{We've got too ___ sugar.}|{much}|{many};{few};{enough}|{Sugar} sayılmaz.
+dinle|{I'd like a loaf of bread, please.}|Bir ekmek istiyorum lütfen.|Bir dilim ekmek yedim.;Ekmeği dilimler misiniz?;İki ekmek kaldı.|{A loaf} bir somun
+sirala|“Kek yeterince tatlı değil.”|{The cake isn't sweet enough.}|{too}|{Enough} sıfatın ardında
+sec|{spill} fiilinin geçmişi hangisidir?|{spilt}|{spoke};{spelt};{split}|{spill – spilt}
+yaz|“Boş” sözcüğünü İngilizce yaz.|{empty}||Karşıtı: {full}

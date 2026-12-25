@@ -1,0 +1,278 @@
+@ 1
+tablo: Hareket mi, yer mi?|Yer (duruyor);Hareket (gidiyor)|{in the shop};{into the shop}|{on the table};{onto the table}|{at the park};{to the park}|{out of the box} (dışında);{out of the box} (dışına)
+anlat: {Along} boyunca, {across} bir yandan öbür yana: {Walk along the river, then go across the bridge.} Bir çizgi düşün: {along} çizgiyi izler, {across} çizgiyi keser.
+anlat: {Up} ve {down} yalnız merdiven için değildir: {Go down this street} “bu sokaktan aşağı doğru git” demektir, sokak düz olsa bile!
+yanlis: {The dog ran in the kitchen.} (içine)|{The dog ran into the kitchen.}|Dışarıdan içeriye hareket: {into}
+yanlis: {We went to across the road.}|{We went across the road.}|{Across} önüne {to} gelmez.
+soz: up = yukarı
+soz: down = aşağı
+soz: onto = üstüne (hareket)
+soz: round = çevresinden, köşeden dönerek
+soz: between = arasında
+soz: tunnel = tünel
+soz: gate = büyük kapı, bahçe kapısı
+soz: path = patika, yol
+orn: The ball rolled under the car. = Top arabanın altına yuvarlandı.
+orn: Go through the gate and along the path. = Bahçe kapısından geç ve patika boyunca git.
+orn: The cat jumped onto the table and off again. = Kedi masanın üstüne atladı, sonra yine indi.
+orn: The shop is round the corner. = Dükkân köşeyi dönünce.
+soz: roll = yuvarlanmak
+soz: jump = zıplamak, atlamak
+kon: Joe: Where's the hamster? = Hamster nerede?
+kon: Max: It ran out of the box, across the carpet and under the sofa. = Kutudan çıktı, halının karşısına koştu ve kanepenin altına girdi.
+kon: Joe: And now? = Ya şimdi?
+kon: Max: Now it's going up the curtain. = Şimdi perdeye tırmanıyor.
+kon: Joe: Quick, get it down! = Çabuk, aşağı indir!
+kon: Max: Wait! It's coming towards us ... It's in your pocket! = Dur! Bize doğru geliyor ... Cebinde!
+soz: carpet = halı
+soz: curtain = perde
+soz: pocket = cep
+[dene]
+sec|{The train goes ___ the tunnel.}|{through}|{over};{along};{across}|İçinden: {through}
+sec|Hamster en son nerede?|Joeʼnun cebinde|perdede;kutuda;kanepenin altında|{It's in your pocket!}
+[test]
+esle|Edatı anlamıyla eşleştir.|{into}=içine;{onto}=üstüne;{along}=boyunca;{towards}=-e doğru||Hareketin dört yönü
+sirala|“Bahçe kapısından geç.”|{Go through the garden gate.}|{across}|İçinden: {through}
+dinle|{The shop is round the corner.}|Dükkân köşeyi dönünce.|Dükkân köşede kapalı.;Dükkân yolun karşısında.;Dükkân parkın içinde.|{Round the corner} köşeyi dönünce
+
+@ 2
+tablo: Öbek fiiller nerede ayrılır?|Ayrılmaz;Ayrılabilir|{get on the bus};{turn on the light / turn the light on}|{look for the key};{put on your coat / put your coat on}|{get off the train};{pick up the bag / pick the bag up}
+anlat: {It, them} gibi sözcükler ayrılabilen öbek fiilde mutlaka araya girer: {turn it on, pick them up}. {Turn on it} yanlıştır. Ayrılmayanlarda ise sona gelir: {look for it}.
+yanlis: {Turn on it.}|{Turn it on.}|{It} araya girer.
+yanlis: {I'm looking my phone.} (arıyorum)|{I'm looking for my phone.}|Aramak: {look for}
+soz: pick up = yerden almak; arabayla almak
+soz: drop off = bırakmak (arabayla)
+soz: get back = geri dönmek (eve)
+soz: hurry up = acele etmek
+soz: slow down = yavaşlamak
+soz: break down = bozulmak (araç)
+soz: go past = önünden geçmek
+orn: Mum picks me up from school at half past three. = Annem beni okuldan üç buçukta alır.
+orn: Our car broke down on the motorway. = Arabamız otoyolda bozuldu.
+orn: Hurry up! The bus is coming. = Acele et! Otobüs geliyor.
+orn: What time did you get back? = Saat kaçta döndün?
+soz: motorway = otoyol
+kon: Dad: I'll drop you off at the station at eight. = Seni sekizde istasyona bırakırım.
+kon: Ruby: The train leaves at eight! = Tren sekizde kalkıyor!
+kon: Dad: Then hurry up! Get in the car! = O zaman acele et! Arabaya bin!
+kon: Ruby: Dad ... why aren't we moving? = Baba ... neden hareket etmiyoruz?
+kon: Dad: I'm looking for something. = Bir şey arıyorum.
+kon: Ruby: What? = Neyi?
+kon: Dad: The car keys. = Arabanın anahtarını.
+[dene]
+sec|“Işığı aç → Onu aç” hangisidir?|{Turn it on.}|{Turn on it.};{Turn it.};{It turn on.}|{It} araya girer.
+sec|{Our bus ___ down yesterday.}|{broke}|{breaks};{turned};{looked}|Bozulmak: {break down}
+[test]
+esle|Karşıtını bul.|{get on}={get off};{turn on}={turn off};{hurry up}={slow down};{pick up}={drop off}||İkişer ikişer öğren!
+sirala|“Beni istasyondan alır mısın?”|{Can you pick me up from the station?}|{drop}|{Me} araya girer.
+dinle|{I'm looking for my keys.}|Anahtarlarımı arıyorum.|Anahtarlarıma bakıyorum.;Anahtarlarımı buldum.;Anahtarlar kapıda.|{Look for} aramak
+
+@ 3
+tablo: Bilet gişesinde|Türkçe;İngilizcesi|gidiş dönüş;{a return (ticket)}|tek yön;{a single (ticket)}|Kaçıncı peron?;{Which platform?}|Sıradaki tren ne zaman?;{When's the next train?}|Gecikmeli mi?;{Is it late?}
+anlat: {How long does it take?} “ne kadar sürer?”, {How far is it?} “ne kadar uzakta?”, {How often ...?} “ne sıklıkta?” diye sorar. Yanıtlar da farklıdır: {ten minutes, two miles, every hour}.
+yanlis: {How long time does it take?}|{How long does it take?}|{Time} sözcüğü gerekmez.
+yanlis: {I go to school with bus.}|{I go to school by bus.}|Araçla: {by bus, by train}; yürüyerek: {on foot}
+soz: return ticket = gidiş dönüş bilet
+soz: platform = peron
+soz: next = sonraki
+soz: delayed = gecikmeli
+soz: every ten minutes = on dakikada bir
+soz: on foot = yürüyerek
+soz: free = ücretsiz; boş
+orn: Two returns to York, please. = Yorkʼa iki gidiş dönüş lütfen.
+orn: The next train leaves from platform three. = Sıradaki tren üçüncü perondan kalkıyor.
+orn: Buses run every ten minutes. = Otobüsler on dakikada bir çalışır.
+orn: It's quicker on foot. = Yürüyerek daha çabuk.
+kon: Frank: Tickets, please! = Biletler lütfen!
+kon: Lily: Hello, Grandpa! = Merhaba büyükbaba!
+kon: Frank: On this train I'm the driver AND the ticket man. Ticket, please, miss. = Bu trende hem makinistim HEM biletçi. Bilet lütfen, küçük hanım.
+kon: Lily: I haven't got one. = Biletim yok.
+kon: Frank: Then you have to pay ... one kiss. = O zaman ödemen gereken ... bir öpücük.
+kon: Lily: Single or return? = Tek yön mü, gidiş dönüş mü?
+kon: Frank: Return, of course! = Gidiş dönüş tabii!
+soz: kiss = öpücük
+soz: pay = ödemek
+[dene]
+sec|“Ne kadar uzakta?” hangisidir?|{How far is it?}|{How long is it?};{How often is it?};{How much is it?}|Uzaklık: {how far}
+sec|{We go to school ___ bus.}|{by}|{with};{on foot};{in}|Araçla: {by}
+[test]
+esle|Soruyu yanıtla eşleştir.|{How long does it take?}={Ten minutes.};{How far is it?}={Two miles.};{How often do buses run?}={Every hour.};{Which platform?}={Number five.}||Dört ayrı soru
+sirala|“Sıradaki tren üçüncü perondan kalkıyor.”|{The next train leaves from platform three.}|{leave}|{Train} tekil: {leaves}
+dinle|{A return to Oxford, please.}|Oxfordʼa bir gidiş dönüş lütfen.|Oxfordʼa tek yön lütfen.;Oxfordʼdan dönüyorum.;Oxford treni gecikmeli mi?|{Return} gidiş dönüş
+
+@ 4
+tablo: Yol tarifinin parçaları|Parça;Söz|yön;{go straight on, turn left, turn right}|işaret;{past the bank, opposite the park}|sayı;{the second street on the left}|son;{You can't miss it!}
+anlat: {You can't miss it!} sözcüğü sözcüğüne “onu kaçıramazsın”, yani “gözünden kaçması olanaksız, hemen görürsün” demektir. Tarif edenlerin en sevdiği son sözdür.
+yanlis: {the second street in the left}|{the second street on the left}|Solda, sağda: {on the left, on the right}
+yanlis: {Turn to left.}|{Turn left.}|{Turn} fiilinden sonra {to} gelmez (ama {turn to the left} olur).
+soz: go straight on = dümdüz gitmek
+soz: on the left = solda
+soz: on the right = sağda
+soz: crossroads = dört yol ağzı
+soz: traffic lights = trafik ışıkları|foto/1f6a6
+soz: You can't miss it! = Hemen görürsünüz!
+soz: near here = buralarda
+orn: Take the second street on the left. = Soldan ikinci sokağa girin.
+orn: Go straight on at the traffic lights. = Işıklarda dümdüz gidin.
+orn: Is there a chemist's near here? = Buralarda eczane var mı?
+orn: It's opposite the cinema. You can't miss it! = Sinemanın karşısında. Hemen görürsünüz!
+soz: chemist's = eczane
+kon: Elif: Excuse me, is there a post office near here? = Affedersiniz, buralarda postane var mı?
+kon: Woman: Yes. Go straight on and turn right at the blue door. = Evet. Dümdüz gidip mavi kapıdan sağa dönün.
+kon: Elif: The blue door ... = Mavi kapı ...
+kon: Woman: Wait, they painted it. It's green now. = Durun, orayı boyadılar. Şimdi yeşil.
+kon: Elif: The green door. OK. = Yeşil kapı. Tamam.
+kon: Woman: Then it's next to the big tree. = Sonra büyük ağacın yanında.
+kon: Elif: The big tree. = Büyük ağaç.
+kon: Woman: But they cut the tree down. Anyway, you can't miss it! = Ama ağacı kestiler. Neyse, hemen görürsünüz!
+soz: cut down = kesmek (ağaç)
+soz: anyway = neyse, her neyse
+[dene]
+sec|{The bank is ___ the right.}|{on}|{in};{at};{to}|{on the right / left}
+sec|Kadının tarifi neden işe yaramaz?|Söylediği işaretler artık yok.|Çok hızlı konuşuyor.;Postane kapalı.;Elif yanlış yönde.|Kapı boyanmış, ağaç kesilmiş!
+[test]
+sirala|“Soldan ikinci sokağa girin.”|{Take the second street on the left.}|{two}|Sıra sayısı: {second}
+esle|Eşleştir.|{go straight on}=dümdüz git;{turn right}=sağa dön;{crossroads}=dört yol;{roundabout}=göbekli kavşak||Yolcunun sözleri
+dinle|{Is there a bank near here?}|Buralarda banka var mı?|Banka burada mı?;Bankanın yanında mısın?;Banka açık mı?|{Near here} buralarda
+
+@ 5
+tablo: Öyküde yön|Cümle;Nereye?|{The bus went past the school.};önünden geçti|{It went over a bridge.};üstünden geçti|{It drove out of the city.};dışına çıktı|{It turned round.};geri döndü
+anlat: İkinci öykü: Yanlış trenin sahibi bu kez bir köpek. Okurken köpeğin yolculuğunu bir haritaya çiz.
+oku: The dog who took the train = Trene binen köpek
+oku: Every morning Tina's dog Biscuit walks to the station with her. = Tinaʼnın köpeği Biscuit her sabah onunla istasyona yürür.
+oku: One Tuesday he got on the train too, but nobody saw him. = Bir salı günü o da trene bindi ama kimse onu görmedi.
+oku: Tina got off at Brighton. Biscuit didn't. = Tina Brightonʼda indi. Biscuit inmedi.
+oku: He slept under a seat, through three tunnels and past eight stations. = Bir koltuğun altında uyudu; üç tünelin içinden, sekiz istasyonun önünden geçti.
+oku: At the last stop a guard found him and read the name on his collar. = Son durakta bir görevli onu buldu ve tasmasındaki adı okudu.
+oku: "Biscuit," he said, "you haven't got a ticket. But I've got a sandwich." = “Biscuit” dedi, “biletin yok. Ama benim bir sandviçim var.”
+oku: That evening they came back together. Now Biscuit has a ticket. It's free. = O akşam birlikte döndüler. Şimdi Biscuitʼin bir bileti var. Ücretsiz.
+soz: seat = koltuk
+soz: guard = tren görevlisi
+soz: collar = tasma; yaka
+soz: nobody = hiç kimse
+soz: together = birlikte
+yanlis: {Nobody didn't see him.}|{Nobody saw him.}|{Nobody} zaten olumsuzdur.
+orn: Nobody knows the way. = Yolu kimse bilmiyor.
+orn: We came back together. = Birlikte döndük.
+[dene]
+sec|Biscuit trende ne yaptı?|uyudu|havladı;sandviç çaldı;pencereden baktı|{He slept under a seat}
+sec|{Nobody ___ him.}|{saw}|{didn't see};{not saw};{doesn't see}|İki olumsuz yan yana gelmez.
+[test]
+sec|Görevli köpeğin adını nereden öğrendi?|tasmasından|biletinden;Tinaʼdan;bir ilandan|{read the name on his collar}
+sirala|“Yolu kimse bilmiyor.”|{Nobody knows the way.}|{doesn't}|{Nobody} + olumlu fiil
+dinle|{They came back together.}|Birlikte döndüler.|Birlikte gittiler.;Yine kayboldular.;Trene geri bindi.|{Together} birlikte
+
+@ 6
+tablo: Londraʼnın yedi yolu|Araç;İngilizcesi|metro;{the Tube}|iki katlı otobüs;{double-decker bus}|siyah taksi;{black cab}|nehir vapuru;{river boat}|kiralık bisiklet;{hire bike}|tren;{train}|yürümek;{on foot}
+anlat: İki yerin arasındaki yolu {from ... to ...} ile söyleriz: {from Paddington to Victoria}. Metroda hattın yönü pusulayla belirtilir: {northbound} kuzeye giden, {southbound} güneye giden.
+yanlis: {Stand on the left!} (yürüyen merdivende)|{Stand on the right!}|Sağda dur, soldan yürü.
+soz: black cab = siyah Londra taksisi
+soz: hire = kiralamak
+soz: northbound = kuzeye giden
+soz: southbound = güneye giden
+soz: map = harita|foto/1f5fa
+soz: busy = kalabalık; meşgul
+soz: rush hour = işe gidiş geliş saati, yoğun saat
+orn: Don't travel in the rush hour if you can. = Yapabilirsen yoğun saatte yolculuk etme.
+orn: Which line goes from here to Greenwich? = Buradan Greenwichʼe hangi hat gider?
+orn: The best view is from the river boat. = En güzel manzara nehir vapurundan.
+orn: Is this the northbound platform? = Bu, kuzeye giden peron mu?
+kon: Can: Taxi! How much is it to Big Ben? = Taksi! Big Benʼe ne kadar?
+kon: Driver: You don't need a taxi. = Taksiye gerek yok.
+kon: Can: Is it near? = Yakın mı?
+kon: Driver: Look up. = Yukarı bak.
+kon: Can: ... Oh. It's right behind me. = ... Ay. Tam arkamda.
+kon: Driver: That's free. Have a nice day! = Bu ücretsiz. İyi günler!
+kultur: Siyah taksi şoförleri {The Knowledge} (Bilgi) adlı çok zor bir sınavdan geçer. Londraʼnın merkezindeki binlerce sokağı ve yeri ezbere bilmeleri gerekir. Hazırlanmak çoğu kez üç, dört yıl sürer; adayları motosikletleriyle, önlerinde haritayla sokakları dolaşırken görebilirsin.
+[dene]
+sec|{The Knowledge} nedir?|taksi şoförlerinin sınavı|bir metro hattı;bir kitapçı;bir okul|Kültür kutusunda anlatıldı.
+sec|“Yoğun saat” hangisidir?|{rush hour}|{black cab};{day ticket};{last stop}|{rush} koşuşturma
+[test]
+sirala|“Buradan Greenwichʼe hangi hat gider?”|{Which line goes from here to Greenwich?}|{go}|{Which line} tekil: {goes}
+sec|{Southbound} ne demektir?|güneye giden|güneyden gelen;kuzeye giden;son durak|{South} güney
+dinle|{It's right behind me.}|Tam arkamda.|Sağ tarafımda.;Arkadaşımın yanında.;Benim önümde.|{Right behind} tam arkasında
+
+@ 7|Konuşma|Hazine avı
+anlat: Zoe ile annesi parkta hazine avında. Dinle ve haritayı çiz. Sonra kendi hazine avını hazırla.
+kon: Zoe: What does the first clue say? = İlk ipucu ne diyor?
+kon: Mum: "Start at the gate. Go along the path to the pond." = “Kapıdan başla. Patika boyunca gölete git.”
+kon: Zoe: OK, we're at the pond. And now? = Tamam, göletteyiz. Şimdi?
+kon: Mum: "Go across the little bridge and turn left at the old tree." = “Küçük köprüden geç ve yaşlı ağaçtan sola dön.”
+kon: Zoe: There are twenty old trees here! = Burada yirmi yaşlı ağaç var!
+kon: Mum: "Look under the bench." = “Bankın altına bak.”
+kon: Zoe: Which bench? ... Mum, there's a box! What's in it? = Hangi bank? ... Anne, bir kutu var! İçinde ne var?
+kon: Mum: "Well done! The treasure is ... at home, in the fridge." = “Aferin! Hazine ... evde, buzdolabında.”
+soz: treasure = hazine
+soz: clue = ipucu
+soz: pond = gölet
+soz: bench = bank (oturulan)
+soz: well done = aferin, bravo
+soz: start = başlamak
+tablo: Hazine avı kalıpları|Türkçe;İngilizcesi|... -den başla;{Start at the ...}|on adım at;{Take ten steps.}|... boyunca git;{Go along the ...}|... altına bak;{Look under the ...}|geri dön;{Go back to the ...}
+yanlis: {Take ten step.}|{Take ten steps.}|Sayıdan sonra çoğul: {steps}
+soz: step = adım; basamak
+orn: Take ten steps towards the red door. = Kırmızı kapıya doğru on adım at.
+orn: You're getting warmer! = Yaklaşıyorsun! (sözcüğü sözcüğüne: ısınıyorsun)
+anlat: Saklambaç ve hazine avında {You're getting warmer} “yaklaşıyorsun”, {You're getting colder} “uzaklaşıyorsun” demektir. Türkçedeki “sıcak, soğuk” oyununun aynısı!
+anlat: Konuşma görevi: Evde bir eşya sakla. Bir arkadaşına en az beş hareket edatıyla yol göster. Yaklaşınca {warmer}, uzaklaşınca {colder} de.
+[dene]
+sec|Hazine gerçekte nerede?|evde, buzdolabında|göletin yanında;bankın altında;ağaçta|{at home, in the fridge}
+sec|{You're getting warmer!} oyunda ne demektir?|Yaklaşıyorsun!|Hava ısınıyor!;Terledin!;Uzaklaşıyorsun!|“Sıcak, soğuk” oyunu
+dinle|{Take ten steps towards the door.}|Kapıya doğru on adım at.|Kapıda on dakika bekle.;Kapıdan on adım uzaklaş.;Onuncu kapıya git.|{Towards} -e doğru
+sirala|“Eski bankın altına bak.”|{Look under the old bench.}|{at}|{Look under} altına bakmak
+yaz|“Köprü” sözcüğünü İngilizce yaz.|{bridge}||{d} okunur ama tek ses gibidir: “bric”
+[test]
+sec|İlk ipucu nereye götürüyor?|gölete|köprüye;banka;eve|{Go along the path to the pond.}
+sirala|“Küçük köprüden geç.”|{Go across the little bridge.}|{under}|Karşıya: {across}
+dinle|{Well done!}|Aferin!|İyi misin?;Bitti!;Dikkat!|{Well done} bravo demektir.
+sec|{Start ___ the gate.}|{at}|{on};{into};{through}|Belirli bir nokta: {at}
+yaz|“Harita” sözcüğünü İngilizce yaz.|{map}||Üç harf
+esle|Yeri tarifle eşleştir.|{bridge}={go across it};{tunnel}={go through it};{bench}={look under it};{path}={go along it}||Hangi yere hangi edat?
+sec|{Clue} ne demektir?|ipucu|hazine;adım;kutu|{The first clue}
+sec|Oyunda uzaklaşana ne dersin?|{You're getting colder!}|{You're getting warmer!};{You're late!};{Hurry up!}|{Colder} uzaklaşıyorsun
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özeti oku. Sonra okulundan evine giden yolu İngilizce, bir arkadaşına anlatır gibi söyle.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Hareket;{along, across, through, past}|Binmek – inmek;{get on / off, get in / out of}|Öbek fiil;{turn it on, look for it}|Yol sormak;{How do I get to ...?}|Süre;{It takes ten minutes.}|Araçla;{by bus, on foot}
+anlat: Türkçede “geçmek” tek fiildir: köprüden geçmek, tünelden geçmek, bankanın önünden geçmek. İngilizcede fiil {go} kalır, edat değişir: {go over / across, go through, go past}. Çevirirken önce resmi gözünde canlandır.
+orn: We went over a bridge, through a tunnel and past a castle. = Bir köprüden, bir tünelden ve bir kalenin önünden geçtik.
+orn: It took us three hours to get to Bath. = Bathʼa varmamız üç saat sürdü.
+orn: If you get lost, call me. = Kaybolursan beni ara.
+soz: get lost = kaybolmak
+soz: take – took = sürmek – sürdü (zaman)
+kultur: Britanyaʼda trafik soldan akar. Bu yüzden Londraʼda birçok yaya geçidinde yere {LOOK RIGHT} (sağa bak) ya da {LOOK LEFT} (sola bak) yazılıdır. Yazıyı sev: seni korumak için oradadır!
+oku: Can's map = Canʼın haritası
+oku: Can wanted to go from his hotel to the Science Museum, so he drew a map. = Can otelinden Bilim Müzesiʼne gitmek istiyordu, bu yüzden bir harita çizdi.
+oku: He went along Queen Street, across a square and through a small park. = Queen Sokağı boyunca gitti, bir meydanı ve küçük bir parkı geçti.
+oku: Then he turned left at a red door, and right at a yellow car. = Sonra kırmızı bir kapıdan sola, sarı bir arabadan sağa döndü.
+oku: The museum was wonderful. But going back was a problem. = Müze harikaydı. Ama dönmek sorun oldu.
+oku: The red door was open, so he didn't see it. And the yellow car wasn't there. = Kırmızı kapı açıktı, bu yüzden onu görmedi. Sarı araba da orada değildi.
+oku: "Never put a car on a map," Lucy told him on the phone. = Lucy telefonda ona “Haritaya asla araba koyma” dedi.
+oku: Now Can's maps have only churches, bridges and ... ice cream shops. = Şimdi Canʼın haritalarında yalnız kiliseler, köprüler ve ... dondurmacılar var.
+soz: square = meydan; kare
+soz: draw – drew = çizmek – çizdi
+soz: wonderful = harika
+yanlis: {It took to us three hours.}|{It took us three hours.}|{Take} ardından {to} gelmez.
+anlat: Yazma görevi: Bir arkadaşına evinin yolunu tarif eden bir mesaj yaz. Beş cümle, en az iki işaret noktası; ama araba koyma!
+[dene]
+sec|Can neden yolu bulamadı?|İşaretleri değişmişti.|Haritasını yitirdi.;Yağmur yağdı.;Müze kapandı.|Kapı açık, araba gitmiş!
+sec|“Tünelden geçtik.” hangisidir?|{We went through a tunnel.}|{We went over a tunnel.};{We went past a tunnel.};{We went along to a tunnel.}|İçinden: {through}
+sirala|“Kaybolursan beni ara.”|{If you get lost, call me.}|{will}|{If} bölümünde {will} yok
+yaz|“Sol” sözcüğünü İngilizce yaz.|{left}||Karşıtı: {right}
+dinle|{It took us two hours.}|İki saatimizi aldı.|Saat ikide aldık.;İki saat sonra geliriz.;İki saat bekledi.|{Take – took}
+[test]
+sec|{We went ___ the bank and turned left.} (önünden)|{past}|{through};{into};{over}|Önünden: {past}
+sirala|“Bathʼa varmamız üç saat sürdü.”|{It took us three hours to get to Bath.}|{take}|Geçmiş: {took}
+dinle|{Look right before you cross the road.}|Yolu geçmeden önce sağa bak.|Yolun sağından yürü.;Karşıya geçince sola dön.;Yolda koşma.|{Cross} karşıya geçmek
+sec|{I'll pick ___ at six.} (onları alacağım)|{them up}|{up them};{up they};{they up}|{Them} araya girer.
+yaz|“Tünel” sözcüğünü İngilizce yaz.|{tunnel}||{n} iki kez yazılır.
+sec|Britanyaʼda karşıya geçerken önce nereye bakarsın?|sağa|sola;arkaya;yukarı|Trafik soldan akar.
+esle|Geçmişiyle eşleştir.|{take}={took};{draw}={drew};{get}={got};{find}={found}||Düzensiz fiiller
+sec|Lucyʼnin öğüdü ne?|Haritaya araba koyma.|Taksiye bin.;Haritasız gez.;Kırmızı kapıyı çal.|Araba hareket eder, işaret olmaz.
+
+@@
+sec|{She got ___ the taxi and paid the driver.} (indi)|{out of}|{off};{into};{over}|Taksiden inmek: {get out of}
+dinle|{Take the second street on the right.}|Sağdan ikinci sokağa girin.|Soldan ikinci sokağa girin.;İki sokak geri gidin.;Sağdaki ikinci eve girin.|{Second} ikinci
+sirala|“Otobüsler on dakikada bir çalışır.”|{Buses run every ten minutes.}|{runs}|Çoğul: {run}
+sec|{Look for} ne demektir?|aramak|bakmak;benzemek;ilgilenmek|{I'm looking for my keys.}
+yaz|“Bilet” sözcüğünü İngilizce yaz.|{ticket}||Altı harf: {tick-et}

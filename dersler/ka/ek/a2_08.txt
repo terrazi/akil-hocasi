@@ -1,0 +1,292 @@
+@ 1
+tablo: Üç fiil, altı kişi|Kişi;gitmek;yapmak;olmak|{მე};{წავალ};{გავაკეთებ};{ვიქნები}|{შენ};{წახვალ};{გააკეთებ};{იქნები}|{ის};{წავა};{გააკეთებს};{იქნება}|{ჩვენ};{წავალთ};{გავაკეთებთ};{ვიქნებით}|{თქვენ};{წახვალთ};{გააკეთებთ};{იქნებით}|{ისინი};{წავლენ};{გააკეთებენ};{იქნებიან}
+anlat: Çoğu fiilde gelecek zaman, şimdiki zamanın başına küçük bir hece eklenerek yapılır: {ვწერ → დავწერ}, {ვხატავ → დავხატავ}, {ვაკეთებ → გავაკეთებ}. Heceyi fiille birlikte ezberle.
+yanlis: {ხვალ წერილს ვწერ.} (yazacağım)|{ხვალ წერილს დავწერ.}|Gelecek için başa hece gelir: {და-}
+yanlis: {ისინი ხვალ წავა.}|{ისინი ხვალ წავლენ.}|“Onlar” için {წავლენ}
+soz: დავწერ = yazacağım
+soz: დავხატავ = çizeceğim
+soz: ვიყიდი = satın alacağım
+soz: ვისწავლი = öğreneceğim
+soz: ზეგ = öbür gün
+soz: მომავალი კვირა = gelecek hafta
+soz: მალე = yakında, birazdan
+soz: მომავალი = gelecek
+orn: მომავალ კვირას ახალ სიმღერას ვისწავლი. = Gelecek hafta yeni bir şarkı öğreneceğim.
+orn: ზეგ ბაზარში წავალთ და საზამთროს ვიყიდით. = Öbür gün pazara gideceğiz ve karpuz alacağız.
+orn: როდის დახატავ ჩემს პორტრეტს? = Portremi ne zaman çizeceksin?
+orn: ისინი მალე აქ იქნებიან. = Onlar birazdan burada olacaklar.
+kon: ილია: ხვალიდან ახალ ცხოვრებას დავიწყებ! = Yarından başlayarak yeni bir yaşama başlayacağım!
+kon: მანანა: რას გააკეთებ? = Ne yapacaksın?
+kon: ილია: ექვს საათზე ავდგები, ვივარჯიშებ და მწვანე ჩაის დავლევ. = Altıda kalkacağım, spor yapacağım ve yeşil çay içeceğim.
+kon: მანანა: გასულ კვირასაც ასე თქვი! = Geçen hafta da böyle dedin!
+kon: ილია: გასულ კვირას მწვანე ჩაი არ მქონდა. = Geçen hafta yeşil çayım yoktu.
+kon: მანანა: და ახლა გაქვს? = Peki şimdi var mı?
+kon: ილია: არა. ხვალ ვიყიდი! = Hayır. Yarın alacağım!
+soz: დავიწყებ = başlayacağım
+soz: ავდგები = kalkacağım
+soz: ვივარჯიშებ = spor yapacağım
+soz: გასული = geçen
+[dene]
+sec|“Yazacağım” hangisidir?|{დავწერ}|{ვწერ};{დავწერე};{დაწერს}|Başa {და-} gelir.
+sec|İliaʼnın neyi yok?|yeşil çayı|saati;ayakkabısı;bardağı|{ხვალ ვიყიდი!}
+[test]
+esle|Şimdiyi gelecekle eşleştir.|{ვწერ}={დავწერ};{ვხატავ}={დავხატავ};{ვაკეთებ}={გავაკეთებ};{ვარ}={ვიქნები}||Küçük hece, gelecek zaman!
+sirala|“Onlar birazdan burada olacaklar.”|{ისინი მალე აქ იქნებიან.}|{იქნება}|Onlar: {იქნებიან}
+dinle|{ზეგ ბაზარში წავალთ.}|Öbür gün pazara gideceğiz.|Dün pazara gittik.;Yarın pazara gidecekler.;Öbür gün pazar günü.|{ზეგ} öbür gün demektir.
+
+@ 2
+tablo: Olursa … olacak|{თუ} … ;… sonuç|{თუ დაიღლები};{დაისვენე}|{თუ მოგშივდება};{ხაჭაპური მაცივარშია}|{თუ დაიგვიანებ};{ავტობუსი წავა}|{თუ ბევრს ივარჯიშებ};{მოიგებ}
+anlat: {თუ} aynı zamanda “... mı” diye dolaylı soru da kurar: {არ ვიცი, მოვა თუ არა} “Gelir mi gelmez mi bilmiyorum.” Seçenek sorarken de “yoksa” olur: {ჩაი თუ ყავა?} “Çay mı, kahve mi?”
+yanlis: {თუ წვიმს ხვალ, სახლში დავრჩებით.}|{თუ ხვალ იწვიმებს, სახლში დავრჩებით.}|Yarın için gelecek zaman: {იწვიმებს}
+yanlis: {ჩაი და ყავა გინდა?} (hangisi?)|{ჩაი თუ ყავა გინდა?}|Seçenek sorarken {თუ}
+soz: დაიგვიანებ = geç kalacaksın
+soz: მოიგებ = kazanacaksın
+soz: მოგშივდება = acıkacaksın
+soz: დაიღლები = yorulacaksın
+soz: მაცივარი = buzdolabı
+soz: ყოველ შემთხვევაში = her ihtimale karşı, her durumda
+soz: ქოლგა = şemsiye|foto/2602
+orn: თუ დაიგვიანებ, ავტობუსი წავა. = Geç kalırsan otobüs gidecek.
+orn: თუ მოგშივდება, ხაჭაპური მაცივარშია. = Acıkırsan haçapuri buzdolabında.
+orn: არ ვიცი, ხვალ მოვა თუ არა. = Yarın gelir mi gelmez mi bilmiyorum.
+orn: ყოველ შემთხვევაში ქოლგა წაიღე! = Ne olur ne olmaz, şemsiyeni götür!
+soz: წაიღე! = götür! (yanına al)
+kon: მწვრთნელი: თუ ყოველდღე ივარჯიშებ, მოიგებ! = Her gün çalışırsan kazanırsın!
+kon: ლუკა: და თუ დავიღლები? = Ya yorulursam?
+kon: მწვრთნელი: დაისვენებ და ისევ ივარჯიშებ. = Dinlenir, yeniden çalışırsın.
+kon: ლუკა: და თუ არ მოვიგებ? = Ya kazanamazsam?
+kon: მწვრთნელი: მაშინ სხვა მოიგებს და შენ ტაშს დაუკრავ. = O zaman başkası kazanır, sen de alkışlarsın.
+kon: ლუკა: ტაშს ახლავე დავუკრავ. ვარჯიში საჭიროა? = Hemen şimdi alkışlayayım. Çalışmak gerekli mi?
+soz: მწვრთნელი = antrenör
+soz: ტაში = alkış
+soz: საჭიროა = gerekli
+[dene]
+sec|“Çay mı, kahve mi?” hangisidir?|{ჩაი თუ ყავა?}|{ჩაი და ყავა?};{თუ ჩაი, ყავა?};{ჩაი მაგრამ ყავა?}|Seçenekte {თუ}
+sec|Luka ne yapmak istemiyor?|çalışmak|alkışlamak;dinlenmek;kazanmak|{ვარჯიში საჭიროა?}
+[test]
+sirala|“Geç kalırsan otobüs gidecek.”|{თუ დაიგვიანებ, ავტობუსი წავა.}|{წავალ}|O: {წავა}
+esle|Koşulu sonuçla eşleştir.|{თუ დაიღლები}={დაისვენე};{თუ მოგწყურდება}={წყალი დალიე};{თუ იწვიმებს}={ქოლგა წაიღე};{თუ შეგცივდება}={პალტო ჩაიცვი}||Susarsan, üşürsen ...
+dinle|{არ ვიცი, მოვა თუ არა.}|Gelir mi gelmez mi bilmiyorum.|Gelirse bilirim.;Gelmeyeceğini biliyorum.;Geldiğini bilmiyordum.|{თუ არა} mı, değil mi
+
+@ 3
+tablo: Randevu dili|Ne yapıyorum?;Kalıp|öneri;{იქნებ პარკში წავიდეთ?}|kabul;{სიამოვნებით!}|ret;{სამწუხაროდ, არ შემიძლია.}|başka zaman;{ხუთშაბათი გაწყობს?}|onay;{შევთანხმდით!}
+anlat: “Hayır” derken bir neden ve yeni bir öneri ekle: {სამწუხაროდ, ხვალ არ შემიძლია, მაგრამ ზეგ თავისუფალი ვარ.} Böylece karşındaki kırılmaz.
+yanlis: {ხუთშაბათი მოგწონს?} (sana uygun mu)|{ხუთშაბათი გაწყობს?}|“Sana uygun mu?” için {გაწყობს}
+soz: სიამოვნებით! = memnuniyetle!
+soz: სამწუხაროდ = ne yazık ki
+soz: გაწყობს? = sana uyar mı?
+soz: მაწყობს = bana uyar
+soz: შევთანხმდით! = anlaştık! (karar verildi)
+soz: შეხვედრამდე! = görüşmek üzere!
+soz: ვიზიტი = ziyaret, randevu
+orn: შაბათი საღამო გაწყობს? = Cumartesi akşamı sana uyar mı?
+orn: სამწუხაროდ, არ მაწყობს. = Ne yazık ki bana uymuyor.
+orn: შესასვლელთან შევხვდეთ. = Girişin yanında buluşalım.
+orn: თუ დაგაგვიანდება, მომწერე. = Geç kalırsan bana yaz.
+soz: შესასვლელი = giriş
+soz: დაგაგვიანდება = geç kalacaksın
+soz: მომწერე! = bana yaz!
+kon: ეკა: გამარჯობა! სტომატოლოგთან ვიზიტი მინდა. = Merhaba! Diş hekiminden randevu istiyorum.
+kon: მდივანი: ოთხშაბათი, ათი საათი გაწყობთ? = Çarşamba saat on size uyar mı?
+kon: ეკა: სამწუხაროდ, ოთხშაბათს ვმუშაობ. = Ne yazık ki çarşamba çalışıyorum.
+kon: მდივანი: ხუთშაბათი? = Perşembe?
+kon: ეკა: ხუთშაბათს ... დედა მოდის. = Perşembe ... annem geliyor.
+kon: მდივანი: პარასკევი? = Cuma?
+kon: ეკა: პარასკევს თმას ვიღებავ. = Cuma saçımı boyatıyorum.
+kon: მდივანი: ქალბატონო, სტომატოლოგის გეშინიათ? = Hanımefendi, diş hekiminden korkuyor musunuz?
+kon: ეკა: ძალიან! = Çok!
+soz: სტომატოლოგი = diş hekimi
+soz: მდივანი = sekreter
+[dene]
+sec|Eka neden hep “uymaz” diyor?|Diş hekiminden korkuyor.|Çok çalışıyor.;Annesi hasta.;Parası yok.|{სტომატოლოგის გეშინიათ? ძალიან!}
+sec|Bir çağrıyı sevinerek kabul ederken ne dersin?|{სიამოვნებით!}|{სამწუხაროდ!};{უკაცრავად!};{არ მაწყობს!}|{სიამოვნებით} memnuniyetle
+[test]
+sirala|“Cumartesi akşamı sana uyar mı?”|{შაბათი საღამო შენ გაწყობს?}|{მაწყობს}|Sana: {გ-აწყობს}
+esle|Sözü görevle eşleştir.|{სიამოვნებით!}=kabul;{სამწუხაროდ ...}=ret;{იქნებ წავიდეთ?}=öneri;{მაპატიე!}=özür||Randevunun dört sözü
+dinle|{შესასვლელთან შევხვდეთ.}|Girişin yanında buluşalım.|Çıkışta bekleyin.;Girişte görüştük.;İçeride buluşalım.|{შესასვლელი} giriş demektir.
+
+@ 4
+tablo: Planı sıralamak|Zaman;Örnek|{პირველ დღეს};{მუზეუმში წავალთ}|{მეორე დღეს};{მთაზე ავალთ}|{დილით ადრე};{ავტობუსი გადის}|{შუადღისას};{ვისადილებთ}|{ბოლო დღეს};{საჩუქრებს ვიყიდით}
+anlat: İkinci plan: Tuşeti dağları. Oraya yalnız yazın gidilir, çünkü yol kışın karla kapanır. Ailenin hazırlık listesini oku.
+oku: აგვისტოში თუშეთში წავალთ. ეს მაღალი მთებია აღმოსავლეთ საქართველოში. = Ağustosta Tuşetiʼye gideceğiz. Burası Doğu Gürcistanʼda yüksek dağlardır.
+oku: პირველ დღეს მანქანით ავალთ. გზა ძალიან ვიწროა, ამიტომ მამა ფრთხილად ივლის. = İlk gün arabayla çıkacağız. Yol çok dar, bu yüzden babam dikkatli gidecek.
+oku: მეორე დღეს სოფელ ომალოში ძველ კოშკებს ვნახავთ. = İkinci gün Omalo köyünde eski kuleleri göreceğiz.
+oku: თუ ღრუბელი არ იქნება, ღამით ათას ვარსკვლავს დავითვლით. = Bulut olmazsa gece bin yıldız sayacağız.
+oku: იქ ტელეფონი თითქმის არ იჭერს. დედა ბედნიერია, მე – ნაკლებად. = Orada telefon neredeyse çekmiyor. Annem mutlu, ben daha az.
+oku: ბოლო დღეს მწყემსებისგან გუდის ყველს ვიყიდით. = Son gün çobanlardan guda peyniri alacağız.
+oku: მამა ამბობს, რომ მანქანაში ყველის სუნი ერთი თვე დარჩება! = Babam arabada peynir kokusunun bir ay kalacağını söylüyor!
+soz: აღმოსავლეთი = doğu
+soz: ვიწრო = dar
+soz: ივლის = gidecek, sürecek
+soz: ვარსკვლავი = yıldız|foto/2b50
+soz: დავითვლით = sayacağız
+soz: მწყემსი = çoban
+soz: დარჩება = kalacak
+soz: თითქმის = neredeyse
+yanlis: {აგვისტო თუშეთში წავალთ.}|{აგვისტოში თუშეთში წავალთ.}|“Ağustosta”: {-ში}
+orn: ბოლო დღეს საჩუქრებს ვიყიდით. = Son gün armağan alacağız.
+orn: ღამით ძალიან აცივდება, თბილი ტანსაცმელი წაიღეთ. = Gece çok soğuyacak, kalın giysi götürün.
+soz: აცივდება = soğuyacak (hava)
+[dene]
+sec|Anne neden mutlu?|Telefon çekmiyor.|Yol geniş.;Hava sıcak.;Peynir ucuz.|{იქ ტელეფონი თითქმის არ იჭერს.}
+sec|Omaloʼda ne görecekler?|eski kuleleri|yunusları;bir müzeyi;botanik bahçesini|{ძველ კოშკებს ვნახავთ}
+[test]
+sirala|“Son gün armağan alacağız.”|{ბოლო დღეს საჩუქრებს ვიყიდით.}|{ვიყიდეთ}|Gelecek: {ვიყიდით}
+sec|Yıldızları görmek için ne gerekli?|bulutsuz bir gece|yağmur;telefon;araba|{თუ ღრუბელი არ იქნება}
+sec|{ვიწრო გზა} ne demektir?|dar yol|uzun yol;eski yol;geniş yol|{ვიწრო} dar demektir.
+
+@ 5
+tablo: Mesajda kısa sözler|Durum;Söz|başlarken;{გამარჯობა, თამარ!}|çağırırken;{წამოდი ჩვენთან ერთად!}|sorarken;{რას იტყვი?}|üzülürken;{რა სამწუხაროა!}|bitirirken;{კოცნით, ელენე}
+anlat: Mektup ve mesaj sonunda yakın kişilere {კოცნით} (öpücüklerle) ya da {სიყვარულით} (sevgiyle), resmî kişilere {პატივისცემით} (saygılarımla) yazılır.
+yanlis: {პატივისცემით, შენი ელენე} (arkadaşa)|{კოცნით, შენი ელენე}|{პატივისცემით} resmî yazıda kullanılır.
+oku: ძვირფასო ბებია! = Sevgili nineciğim!
+oku: მომავალ შაბათს შენთან ჩამოვალთ: მე, დედა, მამა, ზურა და გია. = Gelecek cumartesi sana geleceğiz: ben, annem, babam, Zura ve Gia.
+oku: გთხოვ, ბევრი არ მოამზადო! მხოლოდ ხაჭაპური, ხინკალი და ტორტი გვეყოფა. = Lütfen çok şey hazırlama! Yalnız haçapuri, hinkali ve pasta bize yeter.
+oku: თუ დრო გექნება, ვაშლის მურაბაც გააკეთე. = Vaktin olursa elma reçeli de yap.
+oku: მე დაგეხმარები: ყველაფერს გავსინჯავ! = Ben sana yardım edeceğim: her şeyin tadına bakacağım!
+oku: კოცნით, შენი ლუკა = Öpücüklerle, senin Lukaʼn
+soz: ძვირფასო = sevgili, değerli (mektupta)
+soz: ჩამოვალთ = geleceğiz (oraya, sana)
+soz: გთხოვ = lütfen, rica ederim
+soz: გვეყოფა = bize yeter
+soz: მურაბა = reçel
+soz: დაგეხმარები = sana yardım edeceğim
+soz: კოცნით = öpücüklerle
+soz: პატივისცემით = saygılarımla
+orn: რას იტყვი, კვირას წავიდეთ? = Ne dersin, pazar günü gidelim mi?
+orn: პასუხს ველოდები! = Yanıtını bekliyorum!
+soz: რას იტყვი? = ne dersin?
+soz: პასუხი = yanıt
+[dene]
+sec|Luka nasıl yardım edecek?|yemeklerin tadına bakarak|hamur açarak;alışveriş yaparak;bulaşık yıkayarak|{ყველაფერს გავსინჯავ!}
+sec|Öğretmenine yazdığın resmî mektubu nasıl bitirirsin?|{პატივისცემით}|{კოცნით};{რას იტყვი?};{მაპატიე}|{პატივისცემით} saygılarımla
+[test]
+sirala|“Vaktin olursa bana yaz.”|{თუ დრო გექნება, მომწერე.}|{მაქვს}|“Senin olursa”: {გექნება}
+dinle|{პასუხს ველოდები!}|Yanıtını bekliyorum!|Yanıt verdim!;Seni bekliyorum!;Yanıt yanlış!|{პასუხი} yanıt demektir.
+sec|Mektup kime yazılmış?|nineye|anneye;amcaya;arkadaşa|{ძვირფასო ბებია!}
+
+@ 6
+tablo: Karadeniz kıyısında|Yer;Ne var?|{ბათუმი};{პალმები და მაღალი სახლები}|{ქობულეთი};{გრძელი სანაპირო}|{ურეკი};{შავი ქვიშა}|{გონიო};{რომაული ციხე}|{სარფი};{საზღვარი თურქეთთან}
+anlat: Kıyıdaki kasabaları gezmek için {მარშრუტკა} kullanılır: küçük otobüs, dolmuş. Durak aramak gerekmez, el kaldırınca durur. İnerken {გამიჩერეთ!} (Durun, ineceğim!) denir.
+yanlis: {ზღვაში მივდივართ.} (kıyıya)|{ზღვაზე მივდივართ.}|“Denize (tatile) gitmek”: {-ზე}
+soz: ქვიშა = kum
+soz: საზღვარი = sınır
+soz: მარშრუტკა = dolmuş, minibüs
+soz: გამიჩერეთ! = durun, ineceğim!
+soz: ტალღა = dalga|foto/1f30a
+soz: ქოლგის ქვეშ = şemsiyenin altında
+soz: მზის დამცავი = güneş koruyucu
+orn: ურეკში ქვიშა შავია! = Urekiʼde kum siyahtır!
+orn: დღეს დიდი ტალღებია, ნუ იცურავებთ! = Bugün büyük dalgalar var, yüzmeyin!
+orn: შუქნიშანთან გამიჩერეთ, თუ შეიძლება! = Işıkta durun lütfen, ineceğim!
+orn: სარფი საზღვართან მდებარეობს. = Sarpi sınırın yanında bulunur.
+soz: მდებარეობს = bulunur, yer alır
+kon: ელენე: ლუკა, ზღვა როგორია? = Luka, deniz nasıl?
+kon: ლუკა: ცივი! = Soğuk!
+kon: ელენე: უკვე შეხვედი? = Girdin mi bile?
+kon: ლუკა: მხოლოდ ერთი თითით. = Yalnız bir parmağımla.
+kon: ელენე: სამი დღეა, რაც აქ ვართ! = Üç gündür buradayız!
+kon: ლუკა: ხვალ მეორე თითითაც შევალ! = Yarın ikinci parmağımla da gireceğim!
+kultur: Urekiʼnin kumu, içindeki manyetitten ötürü siyahtır; mıknatısa yapışır! Güneyde, Türkiye sınırına yakın Gonioʼda ise yaklaşık iki bin yıllık bir Roma kalesi durur.
+[dene]
+sec|Dolmuşta inmek istiyorsun. Ne dersin?|{გამიჩერეთ!}|{წაიღეთ!};{მომწერეთ!};{ჩაჯექით!}|“Durun, ineceğim!”
+sec|Urekiʼnin kumu nasıldır?|siyah|beyaz;kırmızı;yeşil|{შავი ქვიშა}
+[test]
+esle|Yeri özelliğiyle eşleştir.|{ურეკი}=siyah kum;{გონიო}=Roma kalesi;{სარფი}=sınır;{ბათუმი}=Alfabe Kulesi||Kıyıda dört durak
+sirala|“Bugün denizde büyük dalgalar var.”|{დღეს ზღვაზე დიდი ტალღებია.}|{ქვიშა}|{ტალღა} dalga demektir.
+dinle|{ხვალ ზღვაზე მივდივართ.}|Yarın denize gidiyoruz.|Yarın dağa gidiyoruz.;Dün denize gittik.;Deniz yarın dalgalı.|{ზღვაზე} denize
+
+@ 7|Yazma|Yıllık karar listesi
+anlat: Yılbaşında herkes karar alır. Aşağıdaki listeyi oku ve sonra kendi listeni yaz.
+oku: თამარის გეგმა ახალი წლისთვის = Tamarʼın yeni yıl planı
+oku: პირველი: ყოველდღე ათ ახალ ინგლისურ სიტყვას ვისწავლი. = Bir: Her gün on yeni İngilizce sözcük öğreneceğim.
+oku: მეორე: ტკბილეულს აღარ შევჭამ, შაბათ-კვირის გარდა. = İki: Artık tatlı yemeyeceğim, hafta sonu dışında.
+oku: მესამე: ბებიას ყოველ კვირას დავურეკავ. = Üç: Ninemi her hafta arayacağım.
+oku: მეოთხე: ოთახს თვითონ დავალაგებ, დედის გარეშე. = Dört: Odamı kendim toplayacağım, annem olmadan.
+oku: მეხუთე: ამ სიას არ დავკარგავ, როგორც შარშან! = Beş: Bu listeyi geçen yılki gibi kaybetmeyeceğim!
+soz: ტკბილეული = tatlı, şekerleme
+soz: გარდა = dışında, hariç
+soz: გარეშე = -siz, olmadan
+soz: დავურეკავ = (onu) arayacağım
+soz: დავალაგებ = toplayacağım, düzenleyeceğim
+soz: დავკარგავ = kaybedeceğim
+soz: შარშან = geçen yıl
+soz: სია = liste
+tablo: Karar kalıpları|Olumlu;Olumsuz|{დავლევ} içeceğim;{აღარ დავლევ} artık içmeyeceğim|{ვითამაშებ} oynayacağım;{აღარ ვითამაშებ} artık oynamayacağım|{დავურეკავ} arayacağım;{აღარ დავურეკავ} artık aramayacağım
+anlat: {არ} “-me”, {აღარ} “artık -me”: {არ შევჭამ} yemeyeceğim, {აღარ შევჭამ} artık yemeyeceğim. Bir de {ჯერ არ} “henüz değil” vardır.
+yanlis: {აღარ შევჭამე ხვალ.}|{ხვალ აღარ შევჭამ.}|{შევჭამე} geçmiştir; gelecek {შევჭამ}
+orn: ტელეფონს ღამით აღარ გამოვიყენებ. = Telefonu geceleyin artık kullanmayacağım.
+soz: გამოვიყენებ = kullanacağım
+kon: გია: და შენი გეგმა რა არის? = Peki senin planın ne?
+kon: ზურა: მე ოთხი წლის გავხდები! = Ben dört yaşına gireceğim!
+kon: გია: ეს გეგმა არ არის, თავისით მოხდება. = Bu plan değil, kendiliğinden olur.
+kon: ზურა: ხედავ? ჩემი გეგმა ყველაზე კარგია! = Gördün mü? En iyi plan benimki!
+soz: მოხდება = olacak, gerçekleşecek
+anlat: Yazma görevi: Beş maddelik kendi listeni yaz. En az iki {აღარ} ve bir {თუ} kullan. Altına söz ver: {პირობას ვდებ!}
+soz: პირობას ვდებ = söz veriyorum
+[dene]
+sec|Tamar tatlıyı ne zaman yiyecek?|hafta sonu|her gün;hiçbir zaman;sabahları|{შაბათ-კვირის გარდა}
+sec|“Artık oynamayacağım.” hangisidir?|{აღარ ვითამაშებ.}|{არ ვითამაშე.};{ჯერ არ ვითამაშე.};{ვითამაშებ.}|{აღარ}: artık … değil
+sirala|“Ninemi her hafta arayacağım.”|{ბებიას ყოველ კვირას დავურეკავ.}|{დავურეკე}|Gelecek: {დავურეკავ}
+yaz|“Liste” sözcüğünü Gürcüce yaz.|{სია}||{სი-ა}
+dinle|{პირობას ვდებ!}|Söz veriyorum!|Plan yapıyorum!;Söz verdin!;Yardım ediyorum!|{პირობა} söz, koşul
+[test]
+sec|Zuraʼnın planı neden komik?|Zaten kendiliğinden olacak.|Çok zor.;Çok pahalı.;Geçen yıl oldu.|{თავისით მოხდება}
+sirala|“Odamı kendim toplayacağım.”|{ჩემს ოთახს თვითონ დავალაგებ.}|{დავალაგე}|Gelecek: {დავალაგებ}
+dinle|{ხვალიდან აღარ დავიგვიანებ!}|Yarından sonra artık geç kalmayacağım!|Yarın geç kalacağım!;Dün geç kalmadım!;Yarın erken gelme!|{აღარ}: artık değil
+sec|{შარშან} ne demektir?|geçen yıl|gelecek yıl;bu yıl;her yıl|Karşıtı: {გაისად} gelecek yıl
+yaz|“Plan” sözcüğünü Gürcüce yaz.|{გეგმა}||{გეგ-მა}
+esle|Eşleştir.|{არ}=-me;{აღარ}=artık -me;{ჯერ არ}=henüz -me;{არასოდეს}=hiçbir zaman||Dört “hayır”
+sec|{დედის გარეშე} ne demektir?|annesi olmadan|annesiyle;annesinden sonra;annesi için|{გარეშე}: -siz, olmadan
+sec|Tamar geçen yılki listeyi ne yapmış?|kaybetmiş|bitirmiş;asmış;ninesine vermiş|{ამ სიას არ დავკარგავ, როგორც შარშან!}
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özeti oku. Ardından gelecek cumartesi gününü saat saat Gürcüce planla.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Gelecek;{წავალ, დავწერ, ვიქნები}|Koşul;{თუ იწვიმებს, ...}|Öneri;{იქნებ წავიდეთ?}|Uygun mu?;{გაწყობს?}|Artık değil;{აღარ დავიგვიანებ}|Mektup sonu;{კოცნით}
+anlat: Türkçe “-eceğim” ile “-irim” ayrımını Gürcüce tek biçimle karşılar: “Yarın gelirim” de “Yarın geleceğim” de {ხვალ მოვალ}. Çevirirken cümlenin tonunu bağlamdan seç.
+orn: ხვალ მოვალ და ყველაფერს მოგიყვები. = Yarın gelirim ve sana her şeyi anlatırım.
+orn: თუ გზა ღია იქნება, დილით გავალთ. = Yol açık olursa sabah çıkarız.
+orn: ნუ ინერვიულებ, ყველაფერი კარგად იქნება! = Merak etme, her şey güzel olacak!
+soz: მოგიყვები = sana anlatacağım
+soz: ნუ ინერვიულებ! = merak etme, endişelenme!
+soz: ღია = açık
+kultur: Gürcüce atasözü: {რაც მოგივა დავითაო, ყველა შენი თავითაო.} Kabaca “Başına ne gelirse, Davit, hep kendindendir.” Yani plan yaparken önce kendine bak!
+oku: გურამის დიდი გეგმა = Guramʼın büyük planı
+oku: გურამს დიდი გეგმა აქვს: ზაფხულში ნავით თურქეთში წავა! = Guramʼın büyük bir planı var: yazın kayıkla Türkiyeʼye gidecek!
+oku: „ჯერ ნავს ავაშენებ, მერე ცურვას ვისწავლი“, ამბობს ის. = “Önce kayığı yapacağım, sonra yüzmeyi öğreneceğim” diyor.
+oku: „იქნებ პირიქით სჯობს?“ – ეკითხება მანანა. = “Belki tersi daha iyidir?” diye soruyor Manana.
+oku: გურამი ფიქრობს და ახალ გეგმას წერს: „ავტობუსით წავალ“. = Guram düşünüyor ve yeni bir plan yazıyor: “Otobüsle gideceğim.”
+oku: ბათუმიდან საზღვრამდე ავტობუსი ნახევარ საათში მიდის. = Otobüs Batumʼdan sınıra yarım saatte gider.
+oku: „თუ ადრე ჩავალ, ტრაპიზონში ვისაუზმებ!“ – ხარობს გურამი. = “Erken varırsam Trabzonʼda kahvaltı edeceğim!” diye seviniyor Guram.
+oku: ნავი კი ეზოში დარჩება. იქ ახლა ქათმები ცხოვრობენ. = Kayık ise avluda kalacak. Şimdi orada tavuklar yaşıyor.
+soz: ავაშენებ = inşa edeceğim, yapacağım
+soz: პირიქით = tersine
+soz: სჯობს = daha iyidir
+soz: საზღვრამდე = sınıra kadar
+soz: ხარობს = seviniyor
+soz: ტრაპიზონი = Trabzon
+soz: ვისაუზმებ = kahvaltı edeceğim
+yanlis: {ბათუმიდან საზღვარამდე}|{ბათუმიდან საზღვრამდე}|{საზღვარი} sözcüğünde {ა} düşer.
+anlat: Yazma görevi: “Büyük planım” başlıklı altı cümle yaz. Gerçekleşmesi güç bir plan olsun; son cümlede vazgeç ve daha kolayını seç.
+[dene]
+sec|Kayıkta şimdi kim yaşıyor?|tavuklar|Guram;kedi;balıklar|{იქ ახლა ქათმები ცხოვრობენ.}
+sec|“Yarın gelirim.” nasıl söylenir?|{ხვალ მოვალ.}|{ხვალ მოვედი.};{ხვალ მოვდიოდი.};{ხვალ მოდი.}|Gelecek: {მოვალ}
+sirala|“Merak etme, her şey güzel olacak!”|{ნუ ინერვიულებ, ყველაფერი კარგად იქნება!}|{იყო}|Gelecek: {იქნება}
+yaz|“Yıldız” sözcüğünü Gürcüce yaz.|{ვარსკვლავი}||{ვარ-სკვლა-ვი}
+dinle|{თუ ადრე ჩავალ, დაგირეკავ.}|Erken varırsam seni ararım.|Erken kalkarsam gelirim.;Geç varırsan beni ara.;Erken varınca aradım.|{დაგირეკავ} seni arayacağım
+[test]
+sec|Manana neyi uygun buluyor?|önce yüzme öğrenmeyi|önce kayık yapmayı;uçakla gitmeyi;evde kalmayı|{იქნებ პირიქით სჯობს?}
+sirala|“Bu yaz önce kayığı yapacağım.”|{ამ ზაფხულს ჯერ ნავს ავაშენებ.}|{ავაშენე}|Gelecek: {ავაშენებ}
+dinle|{ნუ ინერვიულებ!}|Merak etme!|Geç kalma!;Unutma!;Konuşma!|{ნუ} yasak bildirir.
+sec|Boşluğa ne gelir? {ისინი ზეგ ___.} (gelecekler)|{მოვლენ}|{მოვა};{მოვალთ};{მოვედით}|Onlar: {მოვლენ}
+yaz|“Dalga” sözcüğünü Gürcüce yaz.|{ტალღა}||{ტალ-ღა}
+sec|Boşluğa ne gelir? {ზღვა___ ერთი კვირა ვიქნებით.}|{ზე}|{თან};{დან};{ით}|“Denizde (kıyıda)”: {-ზე}
+esle|Zamanı fiille eşleştir.|{გუშინ}={წავედი};{ხვალ}={წავალ};{ახლა}={მივდივარ};{ყოველდღე}={დავდივარ}||Her zamanın kendi biçimi
+sec|Batumʼdan sınıra otobüs ne kadar sürüyor?|yarım saat|iki saat;bir gün;beş dakika|{ნახევარ საათში}
+
+@@
+sec|Boşluğa ne gelir? {ბავშვები ხვალ პარკში ___.}|{წავლენ}|{წავალთ};{წავა};{წავიდნენ}|Onlar: {წავლენ}
+dinle|{თუ მოგშივდება, დამირეკე.}|Acıkırsan beni ara.|Yorulursan dinlen.;Acıkınca seni ararım.;Üşürsen eve gel.|{მოგშივდება} acıkacaksın
+sirala|“Bu işi artık yapmayacağım.”|{ამ საქმეს აღარ გავაკეთებ.}|{გავაკეთე}|{აღარ}: artık değil
+sec|{ხუთშაბათი გაწყობს?} ne demektir?|Perşembe sana uyar mı?|Perşembe ne yaptın?;Perşembeyi seviyor musun?;Bugün perşembe mi?|{გაწყობს?} sana uyar mı?
+yaz|“Buzdolabı” sözcüğünü Gürcüce yaz.|{მაცივარი}||{მა-ცი-ვა-რი}

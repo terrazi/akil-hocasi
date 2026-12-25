@@ -1,0 +1,262 @@
+@ 1
+tablo: Bir kök, yedi yön|Hece;Yön;Örnek|{მი-};oraya;{სკოლაში მივდივარ}|{მო-};buraya;{სკოლიდან მოვდივარ}|{შე-};içeri;{ოთახში შევდივარ}|{გა-};dışarı;{ოთახიდან გავდივარ}|{ა-};yukarı;{მთაზე ავდივარ}|{ჩა-};aşağı;{მეტროში ჩავდივარ}|{გადა-};karşıya;{ქუჩაზე გადავდივარ}
+anlat: Bu heceler başka fiillere de takılır: {შემაქვს} içeri taşıyorum, {გამაქვს} dışarı taşıyorum, {ამაქვს} yukarı taşıyorum. Heceyi bir kez öğren, onlarca fiilde kullan!
+anlat: Yer ekleri de yönle uyumludur: içeri girerken {-ში}, dışarı çıkarken {-დან}, yüzeye {-ზე}.
+yanlis: {სახლში გავდივარ.} (çıkıyorum)|{სახლიდან გავდივარ.}|Dışarı çıkarken {-დან} gerekir.
+yanlis: {ქუჩას გადავდივარ.}|{ქუჩაზე გადავდივარ.}|Karşıya geçerken {-ზე}
+soz: გარეთ = dışarı, dışarıda
+soz: შიგნით = içeri, içeride
+soz: ზევით = yukarı
+soz: ქვევით = aşağı
+soz: შემაქვს = içeri taşıyorum
+soz: გამაქვს = dışarı taşıyorum
+soz: კიბე = merdiven
+orn: ნაგავი გარეთ გამაქვს. = Çöpü dışarı çıkarıyorum.
+orn: ლიფტი არ მუშაობს, კიბით ავდივარ. = Asansör çalışmıyor, merdivenle çıkıyorum.
+orn: ბავშვი კიბიდან ნელა ჩადის. = Çocuk merdivenden yavaşça iniyor.
+orn: კატა ფანჯრიდან გადის და კარიდან შემოდის. = Kedi pencereden çıkıyor, kapıdan giriyor.
+soz: ლიფტი = asansör
+soz: ნაგავი = çöp
+[dene]
+sec|“Merdivenle çıkıyorum.” hangisidir?|{კიბით ავდივარ.}|{კიბით ჩავდივარ.};{კიბით შევდივარ.};{კიბით გადავდივარ.}|Yukarı: {ა-}
+sec|{ოთახიდან ___ვდივარ} boşluğuna ne gelir?|{გა}|{შე};{ჩა};{მი}|{-დან} … dışarı: {გა-}
+[test]
+esle|Heceyi yönle eşleştir.|{შე-}=içeri;{გა-}=dışarı;{ა-}=yukarı;{ჩა-}=aşağı||Küçük hece, büyük anlam!
+sirala|“Çöpü zaten dışarı çıkarıyorum.”|{ნაგავი უკვე გარეთ გამაქვს.}|{შემაქვს}|Dışarı: {გა-}
+dinle|{კატა ფანჯრიდან გადის.}|Kedi pencereden çıkıyor.|Kedi pencereden bakıyor.;Kedi kapıdan giriyor.;Kedi pencerenin altında uyuyor.|{გა-} dışarı demektir.
+
+@ 2
+tablo: Nerede duruyorum?|Yön;Oraya (ben burada);Buraya (ben orada)|içeri;{შედი};{შემოდი}|dışarı;{გადი};{გამოდი}|yukarı;{ადი};{ამოდი}|aşağı;{ჩადი};{ჩამოდი}|karşıya;{გადადი};{გადმოდი}
+anlat: Kapı çalınca {შემოდი!} deriz, çünkü biz içerideyiz. Saygılı biçimi {შემობრძანდით!} (buyurun, girin). Oturmak için de {დაბრძანდით!} (buyurun, oturun) denir.
+yanlis: {შედი!} (kapı çalınca, içeriden)|{შემოდი!}|Konuşana doğru hareket: araya {მო} girer.
+yanlis: {შემოდით, დაჯექი!}|{შემოდით, დაბრძანდით!}|“Siz” ile başladıysan “siz” ile sürdür.
+soz: შემობრძანდით! = buyurun, girin! (saygılı)
+soz: დაბრძანდით! = buyurun, oturun! (saygılı)
+soz: გადმოდი! = bu yana geç!
+soz: აქეთ = bu yana
+soz: იქით = o yana
+soz: ფრთხილად! = dikkatli ol!
+orn: შემობრძანდით, კარი ღიაა! = Buyurun girin, kapı açık!
+orn: აქეთ გადმოდი, იქ ტალახია! = Bu yana geç, orası çamur!
+orn: ფრთხილად ჩადი, კიბე სველია. = Dikkatli in, merdiven ıslak.
+orn: ზევით ამოდით, ჩაი მზად არის! = Yukarı gelin, çay hazır!
+soz: ტალახი = çamur
+soz: სველი = ıslak
+kon: ვანო: ვინ არის? = Kim o?
+kon: გრიშა: მე ვარ, გრიშა! = Benim, Grişa!
+kon: ვანო: შემოდი, კარი ღიაა! = Gir, kapı açık!
+kon: გრიშა: ვერ შემოვდივარ. = Giremiyorum.
+kon: ვანო: რატომ? = Neden?
+kon: გრიშა: შენი ბატი კართან დგას. შენ გამოდი! = Senin kaz kapının önünde duruyor. Sen çık!
+kon: ვანო: მეც მეშინია. ფანჯრიდან შემოდი! = Ben de korkuyorum. Pencereden gir!
+[dene]
+sec|Kapı çaldı, içeridesin. Ne dersin?|{შემოდი!}|{შედი!};{გადი!};{ჩადი!}|Bana doğru: {შემო-}
+sec|Grişa neden içeri giremiyor?|Kapıda kaz var.|Kapı kilitli.;Vano uyuyor.;Merdiven ıslak.|{შენი ბატი კართან დგას.}
+[test]
+esle|İki yönü eşleştir: git – gel|{შედი}={შემოდი};{გადი}={გამოდი};{ადი}={ამოდი};{ჩადი}={ჩამოდი}||Araya {მო} girince hareket bana doğrudur.
+sirala|“Dikkatli in, merdiven ıslak.”|{ფრთხილად ჩადი, კიბე სველია.}|{ადი}|Aşağı: {ჩა-}
+sec|Konuğa saygıyla “Oturun” nasıl denir?|{დაბრძანდით!}|{დაჯექი!};{გადადი!};{ადექი!}|{დაბრძანდით} saygılıdır.
+
+@ 3
+tablo: Yolcunun sözlüğü|Ne yapıyorum?;Emir (siz)|dümdüz gitmek;{პირდაპირ იარეთ}|sola dönmek;{მარცხნივ მოუხვიეთ}|binmek;{ჩაჯექით}|inmek;{ჩამოდით}|aktarma yapmak;{გადაჯექით}
+anlat: Bir araçta gitmek için aracın adına {-ით} gelir: {ავტობუსით} otobüsle, {მეტროთი} metroyla, {ტაქსით} taksiyle. Yürüyerek ise {ფეხით}: “ayakla”!
+yanlis: {ავტობუსში მივდივარ სკოლაში.} (otobüsle)|{ავტობუსით მივდივარ სკოლაში.}|“Ne ile?” sorusunun yanıtı {-ით} alır.
+soz: ბილეთი = bilet
+soz: მგზავრი = yolcu
+soz: გადაჯექით! = aktarma yapın!
+soz: რამდენი ხანი? = ne kadar süre?
+soz: საცობი = trafik sıkışıklığı
+soz: კუთხე = köşe
+orn: რომელი ავტობუსი მიდის ცენტრში? = Merkeze hangi otobüs gider?
+orn: მეოთხე გაჩერებაზე ჩამოდით და მეტროში გადაჯექით. = Dördüncü durakta inin ve metroya aktarma yapın.
+orn: ფეხით რამდენი ხანი სჭირდება? = Yürüyerek ne kadar sürer?
+orn: აფთიაქი კუთხეშია, ბანკის მოპირდაპირედ. = Eczane köşede, bankanın karşısında.
+soz: სჭირდება = gerekiyor
+soz: მოპირდაპირედ = tam karşısında
+soz: ცენტრი = merkez
+kon: ეკა: ტაქსი! ცენტრში, თუ შეიძლება. ძალიან მეჩქარება! = Taksi! Merkeze lütfen. Çok acelem var!
+kon: ზაზა: დაბრძანდით. საცობია, ქალბატონო. = Buyurun. Trafik sıkışık hanımefendi.
+kon: ეკა: რამდენი ხანი გვჭირდება? = Ne kadar sürer?
+kon: ზაზა: მანქანით ორმოცი წუთი. = Arabayla kırk dakika.
+kon: ეკა: და ფეხით? = Ya yürüyerek?
+kon: ზაზა: ათი წუთი. = On dakika.
+kon: ეკა: მაშინ რატომ ვზივარ აქ?! = O zaman neden burada oturuyorum?!
+kon: ზაზა: იმიტომ, რომ ჩემთან კარგი მუსიკაა! = Çünkü bende güzel müzik var!
+soz: მეჩქარება = acelem var
+[dene]
+sec|Yürüyerek ne kadar sürüyor?|on dakika|kırk dakika;yarım saat;bir saat|{ათი წუთი.}
+sec|“Metroyla gidiyorum.” hangisidir?|{მეტროთი მივდივარ.}|{მეტროზე მივდივარ.};{მეტროს მივდივარ.};{მეტროდან მივდივარ.}|“Ne ile?”: {-ით / -თი}
+[test]
+sirala|“Siz dördüncü durakta inin.”|{თქვენ მეოთხე გაჩერებაზე ჩამოდით.}|{ადით}|İnmek: {ჩამოდით}
+dinle|{აფთიაქი კუთხეშია.}|Eczane köşede.|Eczane kapalı.;Eczane karşıda.;Eczane uzak.|{კუთხე} köşe demektir.
+esle|Eşleştir.|{ფეხით}=yürüyerek;{ტაქსით}=taksiyle;{ბილეთი}=bilet;{საცობი}=trafik sıkışıklığı||Şehirde işine yarar!
+
+@ 4
+tablo: Yol sorarken|Türkçe;Gürcüce|Affedersiniz;{უკაცრავად}|... nerede?;{სად არის ...?}|... -e nasıl giderim?;{როგორ მივიდე ...?}|Uzak mı?;{შორს არის?}|Yineler misiniz?;{გაიმეორეთ, თუ შეიძლება}|Haritada gösterir misiniz?;{რუკაზე მაჩვენებთ?}
+anlat: {როგორ მივიდე?} “nasıl varayım?” demektir; “gitmem gerekiyor” derken de aynı biçim kullanılır: {სადგურში უნდა მივიდე}.
+yanlis: {როგორ მივდივარ მუზეუმში?}|{როგორ მივიდე მუზეუმში?}|“Nasıl gideyim?” için {მივიდე}
+soz: გაიმეორეთ! = yineleyin!
+soz: რუკა = harita|foto/1f5fa
+soz: მაჩვენებთ? = bana gösterir misiniz?
+soz: შორს = uzak, uzakta
+soz: ადგილობრივი = buralı, yerli
+soz: შენობა = bina
+soz: შემდეგი = sonraki
+orn: უკაცრავად, სადგურში როგორ მივიდე? = Affedersiniz, istasyona nasıl giderim?
+orn: ნელა გაიმეორეთ, თუ შეიძლება. = Yavaşça yineleyin lütfen.
+orn: მე ადგილობრივი არ ვარ. = Ben buralı değilim.
+orn: შემდეგ შუქნიშანთან მარჯვნივ მოუხვიეთ. = Sonraki trafik ışığında sağa dönün.
+kon: ელიფი: უკაცრავად, თეატრში როგორ მივიდე? = Affedersiniz, tiyatroya nasıl giderim?
+kon: კაცი: პირდაპირ, მეორე შუქნიშანთან მარცხნივ. = Dümdüz, ikinci ışıkta sola.
+kon: ელიფი: ნელა გაიმეორეთ, თუ შეიძლება. ქართულს ახლა ვსწავლობ. = Yavaşça yineleyin lütfen. Gürcüceyi yeni öğreniyorum.
+kon: კაცი: პირ-და-პირ, მე-ო-რე შუქ-ნი-შან-თან მარ-ცხნივ! = Düm-düz, i-kin-ci ı-şık-ta so-la!
+kon: ელიფი: გმადლობთ! შორს არის? = Teşekkürler! Uzak mı?
+kon: კაცი: არა, ხუთი წუთი. მეც იქ მივდივარ. წამოდით! = Hayır, beş dakika. Ben de oraya gidiyorum. Gelin!
+kon: ელიფი: თეატრში მუშაობთ? = Tiyatroda mı çalışıyorsunuz?
+kon: კაცი: დიახ, დღეს ჰამლეტს ვთამაშობ და უკვე ვაგვიანებ! = Evet, bugün Hamletʼi oynuyorum ve çoktan geç kaldım!
+soz: ვაგვიანებ = geç kalıyorum
+[dene]
+sec|Adam neden tiyatroya gidiyor?|Orada oynuyor.|Bilet alacak.;Oğlu orada.;Elifʼi tanıyor.|{დღეს ჰამლეტს ვთამაშობ}
+sec|“Yineler misiniz?” anlamında ne dersin?|{გაიმეორეთ, თუ შეიძლება.}|{გაიარეთ, თუ შეიძლება.};{გადადით, თუ შეიძლება.};{გამოდით, თუ შეიძლება.}|{გაიმეორეთ} yineleyin demektir.
+[test]
+sec|Tiyatro nerede?|ikinci ışıktan solda|ikinci ışıktan sağda;ilk ışıkta;köprünün ardında|{მეორე შუქნიშანთან მარცხნივ}
+sirala|“Ben buralı değilim.”|{მე ადგილობრივი არ ვარ.}|{არის}|Ben: {ვარ}
+dinle|{რუკაზე მაჩვენებთ?}|Haritada gösterir misiniz?|Harita nerede?;Haritayı alır mısınız?;Harita kaç lari?|{მაჩვენებთ} bana gösterir misiniz demektir.
+
+@ 5
+tablo: Geçmişte yön|Şimdi;Dün|{ავდივარ};{ავედი}|{ჩავდივარ};{ჩავედი}|{შევდივარ};{შევედი}|{გავდივარ};{გავედი}|{გადავდივარ};{გადავედი}|{მოვდივარ};{მოვედი}
+anlat: İkinci metin: Tamarʼın günlüğü. Kaç yerde yukarı çıkıyor, kaç yerde iniyor? Parmaklarınla say!
+oku: შაბათს მე და მაია მთაწმინდაზე ავედით. = Cumartesi Maia ile Mtatsmindaʼya çıktık.
+oku: ფუნიკულიორში ბევრი ხალხი იყო, ამიტომ ფეხით ავედით. = Füniküler çok kalabalıktı, bu yüzden yürüyerek çıktık.
+oku: გზაში სამჯერ დავსხედით და ორჯერ წყალი დავლიეთ. = Yolda üç kez oturduk ve iki kez su içtik.
+oku: ზევით დიდი პარკია. იქ ეშმაკის ბორბალზე დავსხედით. = Yukarıda büyük bir park var. Orada dönme dolaba bindik.
+oku: მაიამ თვალები დახუჭა და ბოლომდე არ გაახილა! = Maia gözlerini kapattı ve sonuna kadar açmadı!
+oku: „რა ლამაზი ხედია, არა?“ – მკითხა მან ქვემოთ. = Aşağıda bana “Ne güzel manzara, değil mi?” diye sordu.
+oku: საღამოს ფუნიკულიორით ჩამოვედით, რადგან ფეხები აღარ გვემორჩილებოდა. = Akşam fünikülerle indik, çünkü ayaklarımız artık bizi dinlemiyordu.
+soz: ხალხი = insanlar, halk
+soz: ეშმაკის ბორბალი = dönme dolap
+soz: დახუჭა = kapattı (gözünü)
+soz: გაახილა = açtı (gözünü)
+soz: ხედი = manzara
+soz: სამჯერ = üç kez
+soz: ბოლომდე = sonuna kadar
+yanlis: {მთაზე ჩავედი.} (yukarı)|{მთაზე ავედი.}|Yukarı: {ა-}, aşağı: {ჩა-}
+orn: ორჯერ ვიყავი თბილისში. = Tiflisʼe iki kez gittim (orada bulundum).
+orn: ზემოდან ულამაზესი ხედია. = Yukarıdan çok güzel bir manzara var.
+soz: ულამაზესი = en güzel, çok güzel
+[dene]
+sec|Neden yürüyerek çıktılar?|Füniküler kalabalıktı.|Füniküler pahalıydı.;Spor yapmak istediler.;Füniküler bozuktu.|{ფუნიკულიორში ბევრი ხალხი იყო}
+sec|Maia manzarayı gördü mü?|Hayır, gözleri kapalıydı.|Evet, fotoğraf çekti.;Evet, iki kez.;Hayır, uyuyordu.|{თვალები დახუჭა}
+[test]
+sirala|“Akşam fünikülerle indik.”|{საღამოს ფუნიკულიორით ჩამოვედით.}|{ავედით}|İndik: {ჩამოვედით}
+sec|{სამჯერ} ne demektir?|üç kez|üçüncü;üçte;üçer|{-ჯერ}: kez
+sec|Boşluğa ne gelir? {გუშინ მეტროში ___.}|{ჩავედი}|{ჩავდივარ};{ჩადი};{ჩავალ}|Dün: {ჩავედი}
+
+@ 6
+tablo: Adın içindeki anlam|Yer;Parçaları|{ძველი თბილისი};{ძველი} eski + Tiflis|{თავისუფლების მოედანი};{თავისუფლება} özgürlük + meydan|{მშვიდობის ხიდი};{მშვიდობა} barış + köprü|{მწვანე კონცხი};{მწვანე} yeşil + burun|{შავი ზღვა};{შავი} kara + deniz
+anlat: Tiflis adının kendisi de bir öykü taşır: {თბილი} “ılık” demektir. Söylenceye göre Kral Vahtang Gorgasali avlanırken sıcak su kaynağını bulmuş ve şehri burada kurmuş.
+yanlis: {თავისუფლება მოედანი}|{თავისუფლების მოედანი}|“Özgürlüğün meydanı”: ilk sözcük {-ის} alır.
+soz: თბილი = ılık, sıcak
+soz: მშვიდობა = barış
+soz: თავისუფლება = özgürlük
+soz: ლეგენდა = efsane, söylence
+soz: წყარო = kaynak, pınar
+soz: მეფე = kral|foto/1f451
+orn: მშვიდობის ხიდი ღამით ანათებს. = Barış Köprüsü geceleyin ışıldar.
+orn: აბანოში წყალი თავისით ცხელია! = Hamamda su kendiliğinden sıcaktır!
+orn: ლეგენდის მიხედვით, მეფემ აქ ცხელი წყარო იპოვა. = Söylenceye göre kral burada sıcak bir kaynak buldu.
+orn: ამ ქუჩას რა ჰქვია? = Bu sokağın adı ne?
+soz: ანათებს = ışıldıyor, ışık saçıyor
+soz: მიხედვით = ... göre
+soz: თავისით = kendiliğinden
+kultur: Söylencede Kral Vahtang Gorgasaliʼnin avladığı kuş sıcak kükürtlü suya düşer. Kral suyun sıcaklığına şaşar ve buraya bir şehir kurulmasını buyurur. Kralın at üstündeki heykeli bugün nehrin üzerindeki kayalıkta, Metehi Kilisesiʼnin yanında durur.
+[dene]
+sec|Tiflis adı hangi sözcükle ilgilidir?|{თბილი} (ılık)|{თეთრი} (beyaz);{დიდი} (büyük);{ძველი} (eski)|Sıcak kaynaklar şehre adını verdi.
+sec|“Barış Köprüsü” hangisidir?|{მშვიდობის ხიდი}|{მშვიდობა ხიდი};{მშვიდი ხიდი};{ხიდის მშვიდობა}|İlk sözcük {-ის} alır.
+[test]
+esle|Eşleştir.|{მეფე}=kral;{წყარო}=kaynak;{მშვიდობა}=barış;{თავისუფლება}=özgürlük||Yer adlarının içindeki sözcükler.
+dinle|{ამ ქუჩას რა ჰქვია?}|Bu sokağın adı ne?|Bu sokak nerede?;Bu sokakta kim oturuyor?;Bu sokak uzun mu?|{რა ჰქვია?} adı ne?
+sirala|“Kral burada sıcak bir kaynak buldu.”|{მეფემ აქ ცხელი წყარო იპოვა.}|{მეფე}|Kısa geçmişte yapan {-მ} alır.
+
+@ 7|Konuşma|Navigasyon konuşuyor
+anlat: Zazaʼnın yeni navigasyonu biraz tuhaf. Önce dinle, sonra sen navigasyon ol: Evden okula giden yolu tarif et.
+kon: ნავიგატორი: პირდაპირ იარეთ ორასი მეტრი. = İki yüz metre dümdüz gidin.
+kon: ზაზა: კარგი. = Tamam.
+kon: ნავიგატორი: შუქნიშანთან მარჯვნივ მოუხვიეთ. = Trafik ışığında sağa dönün.
+kon: ზაზა: მარჯვნივ მდინარეა! = Sağda nehir var!
+kon: ნავიგატორი: მარჯვნივ მოუხვიეთ! = Sağa dönün!
+kon: ზაზა: არა! მანქანა თევზი არ არის! = Hayır! Araba balık değil!
+kon: ნავიგატორი: გზა შეიცვალა. ახლა უკან დაბრუნდით და ყავა დალიეთ. = Yol değişti. Şimdi geri dönün ve kahve için.
+kon: ზაზა: აი, ეს კარგი რჩევაა! = İşte bu iyi bir öğüt!
+soz: ნავიგატორი = navigasyon
+soz: მეტრი = metre
+soz: შეიცვალა = değişti
+soz: დაბრუნდით! = geri dönün!
+soz: რჩევა = öğüt
+soz: გზა = yol
+tablo: Yol tarifi iskeleti|Adım;Kalıp|başla;{სახლიდან გამოდით და ...}|ilerle;{პირდაპირ იარეთ ...}|dön;{მარჯვნივ / მარცხნივ მოუხვიეთ}|işaret ver;{აფთიაქთან, ხიდთან ...}|bitir;{და უკვე იქ ხართ!}
+anlat: Yol tarif ederken işaret noktaları ver: {აფთიაქთან} eczanenin yanında, {ხიდთან} köprünün yanında, {დიდ ხესთან} büyük ağacın yanında. {-თან} yanında demektir.
+yanlis: {ხიდი თან მოუხვიეთ.}|{ხიდთან მოუხვიეთ.}|{-თან} sözcüğe bitişir ve {ი} düşer.
+orn: დიდ ხესთან მარცხნივ მოუხვიეთ და უკვე იქ ხართ! = Büyük ağacın yanında sola dönün, işte oradasınız!
+anlat: Konuşma görevi: Bir arkadaşınla oyna. Biri gözlerini kapatsın, öteki onu odada yalnız Gürcüce yön sözcükleriyle yürütsün. Dikkat: sandalyelere çarpmayın!
+[dene]
+sec|Navigasyonun söylediği yönde ne var?|nehir|köprü;eczane;okul|{მარჯვნივ მდინარეა!}
+dinle|{უკან დაბრუნდით!}|Geri dönün!|Aşağı inin!;Hızlı gidin!;Burada durun!|{უკან} geri demektir.
+sirala|“Eski köprünün yanında sola dönün.”|{ძველ ხიდთან მარცხნივ მოუხვიეთ.}|{მარჯვნივ}|Sol: {მარცხნივ}
+yaz|“Yol” sözcüğünü Gürcüce yaz.|{გზა}||Üç harf, iki ünsüz yan yana!
+sec|Zaza son öğüdü neden beğeniyor?|Kahve molası veriyor.|Yol kısalıyor.;Nehir güzel.;Müşteri bulacak.|{ყავა დალიეთ}
+[test]
+sec|{აფთიაქთან} ne demektir?|eczanenin yanında|eczaneden;eczaneye doğru;eczanenin içinde|{-თან}: yanında
+sirala|“Evden çıkın ve dümdüz gidin.”|{სახლიდან გამოდით და პირდაპირ იარეთ.}|{სახლში}|{-დან}: -den
+dinle|{ორასი მეტრი პირდაპირ იარეთ.}|İki yüz metre dümdüz gidin.|İki yüz metre sonra sağa dönün.;Üç yüz metre dümdüz gidin.;İki metre geri gidin.|{ორასი} iki yüz
+sec|Zaza “Araba balık değil” derken neyi anlatıyor?|Araba suda gidemez.|Araba çok küçük.;Araba yavaş.;Araba kokuyor.|Navigasyon onu nehre yolluyor!
+yaz|“Köprü” sözcüğünü Gürcüce yaz.|{ხიდი}||{ხი-დი}
+esle|Eşleştir.|{მარჯვნივ}=sağa;{მარცხნივ}=sola;{უკან}=geri;{პირდაპირ}=dümdüz||Navigasyonun dört sözcüğü
+sec|Boşluğa ne gelir? {სკოლა დიდ ხეს___ არის.} (yanında)|{თან}|{ით};{დან};{ზე}|{-თან}: yanında
+sec|Tarifi bitirirken ne dersin?|{და უკვე იქ ხართ!}|{უკაცრავად, დავიკარგე!};{შემობრძანდით!};{სად არის?}|“İşte oradasınız!”
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özeti oku, sonra bir kâğıda okulundan evine giden yolun haritasını çiz ve Gürcüce sözcüklerle işaretle.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Yön heceleri;{შე-, გა-, ა-, ჩა-, გადა-}|Gel / git;{ამოდი! – ადი!}|Araçla;{ავტობუსით, ფეხით}|Yol sorma;{როგორ მივიდე ...?}|Yanında;{ხიდთან}|Geçmiş;{ავედი, ჩავედი}
+anlat: Türkçede “çıktım” tek sözcüktür ama iki anlamı vardır: “evden çıktım” ({გავედი}), “dağa çıktım” ({ავედი}). Çevirirken önce yönü sor: dışarı mı, yukarı mı?
+orn: სახლიდან გავედი და მთაზე ავედი. = Evden çıktım ve dağa çıktım.
+orn: მეტროდან რომ ამოვედი, წვიმდა. = Metrodan çıktığımda yağmur yağıyordu.
+orn: ვისთან მიდიხარ? ბებიასთან. = Kime gidiyorsun? Nineme.
+soz: ვისთან? = kime, kimin yanına?
+kultur: Tiflis metrosunun bazı istasyonları yerin çok altındadır. Yürüyen merdivende insanlar kitap okur, telefonla konuşur. Sağda durulur, acelesi olan soldan yürür.
+oku: ფოსტალიონის დილა = Postacının sabahı
+oku: ფოსტალიონი ვახო დილის რვა საათზე ფოსტიდან გამოდის. = Postacı Vaho sabah sekizde postaneden çıkar.
+oku: ჯერ მეხუთე სართულზე ადის და დავითს წერილს აძლევს. = Önce beşinci kata çıkar ve Davitʼe mektup verir.
+oku: მერე ქვემოთ ჩადის, ქუჩაზე გადადის და პურის მაღაზიაში შედის. = Sonra aşağı iner, karşıya geçer ve fırına girer.
+oku: იქ ნოდარი მას ცხელ პურს აძლევს. = Orada Nodar ona sıcak ekmek verir.
+oku: ბოლოს ხიდზე გადადის და გურამის ეზოში შედის. = En sonda köprüden geçer ve Guramʼın avlusuna girer.
+oku: ეზოდან ძალიან სწრაფად გამოდის, რადგან ძაღლს წერილები არ უყვარს! = Avludan çok hızlı çıkar, çünkü köpek mektupları sevmez!
+soz: ფოსტალიონი = postacı
+soz: წერილი = mektup
+soz: აძლევს = veriyor (ona)
+soz: სართული = kat
+soz: ფოსტა = postane, posta
+yanlis: {სახლიდან ავედი.} (çıktım)|{სახლიდან გავედი.}|“Evden çıktım”: dışarı → {გა-}
+anlat: Yazma görevi: Bir postacının, bir kedinin ya da bir balonun gününü yaz. Altı cümle, en az beş yön hecesi!
+[dene]
+sec|Postacı neden avludan hızlı çıkıyor?|köpek yüzünden|yağmur yüzünden;geç kaldığı için;mektup bittiği için|{ძაღლს წერილები არ უყვარს!}
+sec|“Dağa çıktım.” hangisidir?|{მთაზე ავედი.}|{მთაზე გავედი.};{მთაზე ჩავედი.};{მთაზე შევედი.}|Yukarı: {ა-}
+sirala|“Karşıya geçer ve fırına girer.”|{ქუჩაზე გადადის და საცხობში შედის.}|{ადის}|Karşıya {გადა-}, içeri {შე-}
+yaz|“Merdiven” sözcüğünü Gürcüce yaz.|{კიბე}||{კი-ბე}
+dinle|{ზევით ამოდით!}|Yukarı gelin!|Aşağı gelin!;Dışarı çıkın!;Yukarı bakın!|{ამოდით}: yukarı, bana doğru
+[test]
+sec|Postacı önce nereye gidiyor?|beşinci kata|fırına;köprüye;Guramʼın avlusuna|{ჯერ მეხუთე სართულზე ადის}
+sirala|“Evden çıktım ve metroya indim.”|{სახლიდან გავედი და მეტროში ჩავედი.}|{ავედი}|Dışarı {გა-}, aşağı {ჩა-}
+dinle|{შორს არის? არა, ხუთი წუთი.}|Uzak mı? Hayır, beş dakika.|Yakın mı? Evet, beş metre.;Saat kaç? Beş.;Uzak mı? Evet, beş saat.|{შორს} uzak demektir.
+sec|Boşluğa ne gelir? {სკოლაში ავტობუს___ მივდივარ.}|{ით}|{ში};{ზე};{თან}|“Otobüsle”
+yaz|“Mektup” sözcüğünü Gürcüce yaz.|{წერილი}||{წე-რი-ლი}
+sec|“Nineme gidiyorum.” hangisidir?|{ბებიასთან მივდივარ.}|{ბებიაში მივდივარ.};{ბებიაზე მივდივარ.};{ბებიადან მივდივარ.}|Kişiye giderken {-თან}
+esle|Şimdi ile dünü eşleştir.|{ადის}={ავიდა};{ჩადის}={ჩავიდა};{შედის}={შევიდა};{გადის}={გავიდა}||Hece aynı kalır.
+sec|Fünikülere yetişemedin, birine yol soracaksın. İlk söz?|{უკაცრავად ...}|{მიირთვით ...};{შემოდი ...};{დავნაყრდი ...}|Önce “Affedersiniz”.
+
+@@
+sec|{გადადი!} ne demektir?|karşıya geç!|aşağı in!;içeri gir!;yukarı çık!|{გადა-}: karşıya
+dinle|{ლიფტი არ მუშაობს.}|Asansör çalışmıyor.|Asansör burada değil.;Asansör dolu.;Asansöre binmem.|{ლიფტი} asansör demektir.
+sirala|“Büyük eczanenin yanında sağa dönün.”|{დიდ აფთიაქთან მარჯვნივ მოუხვიეთ.}|{მარცხნივ}|{-თან}: yanında
+sec|Boşluğa ne gelir? {ოთახ___ გამოვედი.}|{იდან}|{ში};{ზე};{თან}|Dışarı çıkarken {-დან}
+yaz|“Harita” sözcüğünü Gürcüce yaz.|{რუკა}||{რუ-კა}

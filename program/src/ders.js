@@ -50,7 +50,16 @@ function Ders(kok, ders, V, S) {
     metin(h('h3', { class: 'tb' }, g), s.m, false); const t = h('table', { class: 'tablo_ s' + s.r[0].length }, h('div', { class: 'tbk' }, g));
     s.r.forEach(function (r, i) { const tr = h('tr', {}, t); r.forEach(function (c, j) { const e = h(i ? 'td' : 'th', i ? {} : { scope: 'col' }, tr), H = c.match(/\{([^}]*)\}/); metin(e, c, false); if (H && i) { e.className = 'oku_'; e.setAttribute('role', 'button'); e.tabIndex = 0; const f = function () { oku(H[1]); }; e.onclick = f; e.onkeydown = function (v) { if (v.key === 'Enter') f(); }; } }); });
     if (t.querySelector('.oku_')) h('p', { class: 'tbn' }, g, 'Koyu yazılı bir söze dokun, dinle.');
+    sigdir(t); if (document.fonts && document.fonts.status !== 'loaded') document.fonts.ready.then(function () { sigdir(t); });
   }
+  /* dar ekranda tablo sığmazsa önce boşluk, sonra yazı küçülür; sözcük ortadan bölünmez (13 piksele kadar) */
+  function sigdir(t) {
+    const k = t.parentNode; if (!k || !k.clientWidth) return; t.classList.remove('sik', 'bol'); t.style.fontSize = '';
+    const tas = function () { return k.scrollWidth > k.clientWidth + 1; }; if (!tas()) return;
+    t.classList.add('sik'); let y = parseFloat(getComputedStyle(t).fontSize); while (tas() && y > 13) { y -= .5; t.style.fontSize = y + 'px'; }
+    if (tas()) t.classList.add('bol');
+  }
+  if (!window.TBS_) { window.TBS_ = 1; window.addEventListener('resize', function () { document.querySelectorAll('.tbk>.tablo_').forEach(sigdir); }); }
   function izleSayfa(P) {
     const g = govde; let kisiler = [], calinir = [];
     if (P[0].t === 'harf' && ka) {

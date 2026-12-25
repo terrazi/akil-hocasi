@@ -1,0 +1,282 @@
+@ 1
+tablo: Yüz ve saç|Parça;Nasıl?|{თმა};{სწორი, ხუჭუჭა, მოკლე}|{თვალები};{შავი, ყავისფერი, ცისფერი}|{ცხვირი};{პატარა, გრძელი}|{წარბები};{სქელი, თხელი}|{სახე};{მრგვალი, გრძელი}
+anlat: Bir kişinin parçalarını anlatırken {აქვს} kullanırız: {მას გრძელი თმა აქვს}. Boy, yaş ve huy için ise {არის}: {ის მაღალია}. Türkçedeki “saçı uzun” kalıbı burada “onun uzun saçı var” olur.
+yanlis: {ის მწვანე თვალები არის.}|{მას მწვანე თვალები აქვს.}|Göz, saç gibi parçalar {აქვს} ile
+yanlis: {ლუკა დედა ჰგავს.}|{ლუკა დედას ჰგავს.}|Benzenen kişi {-ს} alır.
+soz: სწორი თმა = düz saç
+soz: მოკლე = kısa (uzunluk)
+soz: წარბი = kaş
+soz: ჭორფლი = çil
+soz: მელოტი = kel
+soz: ქერა = sarışın
+soz: შავგვრემანი = esmer
+soz: ტყუპები = ikizler
+orn: ბაბუა მელოტია, მაგრამ სქელი წარბები აქვს. = Dedem kel ama kalın kaşları var.
+orn: მაიას სახეზე ჭორფლი აქვს. = Maiaʼnın yüzünde çiller var.
+orn: ჩემი და ქერაა, მე კი შავგვრემანი ვარ. = Kız kardeşim sarışın, ben ise esmerim.
+orn: ტყუპები ერთმანეთს ძალიან ჰგვანან. = İkizler birbirine çok benziyor.
+soz: ჰგვანან = benziyorlar
+soz: სქელი = kalın
+kon: ნინო: სადგურში ვის ელოდები? = İstasyonda kimi bekliyorsun?
+kon: გიორგი: დეიდა ეკას. არასოდეს მინახავს! = Eka teyzeyi. Onu hiç görmedim!
+kon: ნინო: როგორია? = Nasıl biri?
+kon: გიორგი: დედა ამბობს: მაღალია, შავგვრემანი და წითელი ქუდი ახურავს. = Annem diyor ki: uzun boylu, esmer ve başında kırmızı şapka var.
+kon: ნინო: აი, ის! წითელი ქუდი! = İşte o! Kırmızı şapka!
+kon: გიორგი: გამარჯობა, დეიდა ეკა! = Merhaba Eka teyze!
+kon: ქალი: მე დეიდა ეკა არ ვარ. სადგურის უფროსი ვარ! = Ben Eka teyze değilim. İstasyon şefiyim!
+soz: მინახავს = görmüşlüğüm var
+soz: უფროსი = şef, amir; büyük
+[dene]
+sec|“Onun kıvırcık saçı var.” hangisidir?|{მას ხუჭუჭა თმა აქვს.}|{ის ხუჭუჭა თმა არის.};{მას ხუჭუჭა თმა არის.};{ის ხუჭუჭა თმა აქვს.}|{მას} … {აქვს}
+sec|Giorgi neyle yanıldı?|kırmızı şapkayla|uzun saçla;gözlükle;mavi çantayla|{წითელი ქუდი!}
+[test]
+esle|Karşıtını bul.|{მაღალი}={დაბალი};{გრძელი}={მოკლე};{სქელი}={თხელი};{ქერა}={შავგვრემანი}||Karşıtlar birlikte öğrenilir.
+sirala|“İkizler birbirine çok benziyor.”|{ტყუპები ერთმანეთს ძალიან ჰგვანან.}|{ჰგავს}|Onlar: {ჰგვანან}
+dinle|{ბაბუა მელოტია.}|Dedem kel.|Dedem sakallı.;Dedem uzun boylu.;Dedem esmer.|{მელოტი} kel demektir.
+
+@ 2
+tablo: Var mı, yok mu?|Ad;“-li”;“-siz”|{მარილი};{მარილიანი};{უმარილო}|{შაქარი};{შაქრიანი};{უშაქრო}|{ღრუბელი};{ღრუბლიანი};{უღრუბლო}|{გემო};{გემრიელი};{უგემური}|{სახელი};{სახელიანი};{უსახელო}
+anlat: Son sözcüklere dikkat: {გემრიელი} (lezzetli) ile {უგემური} (tatsız) kurala tam uymaz. Bunlar çok kullanılan sözcükler olduğu için ayrıca öğrenilir.
+anlat: Kişinin huyunda da aynı kalıp vardır: {უ-…-ო}: {უგულო} kalpsiz, {უსაქმო} işsiz güçsüz; {-იანი}: {ჭკვიანი} akıllı ({ჭკუა} akıl).
+yanlis: {უმარილი სუპი}|{უმარილო სუპი}|Sözcük iki yandan sarılır: {უ-} ve {-ო}
+yanlis: {წვერი კაცი}|{წვერიანი კაცი}|“Sakallı adam”: {-იანი}
+soz: ჭკვიანი = akıllı
+soz: ულვაშიანი = bıyıklı
+soz: წვიმიანი = yağmurlu
+soz: მზიანი = güneşli
+soz: უღრუბლო = bulutsuz
+soz: უსახელო = adsız
+soz: უგულო = kalpsiz
+orn: ულვაშიანი კაცი ჩემი ბიძაა. = Bıyıklı adam benim amcam.
+orn: დღეს ცა უღრუბლოა. = Bugün gökyüzü bulutsuz.
+orn: ეს უსახელო კატა ჩვენს ეზოში ცხოვრობს. = Bu adsız kedi bizim avluda yaşıyor.
+orn: წვიმიანი დღე წიგნიანი დღეა! = Yağmurlu gün kitaplı gündür!
+soz: წიგნიანი = kitaplı
+kon: მიმტანი: რას მიირთმევთ? = Ne alırsınız?
+kon: გურამი: უშაქრო ჩაი, უმარილო სუპი და უყველო ხაჭაპური. = Şekersiz çay, tuzsuz çorba ve peynirsiz haçapuri.
+kon: მიმტანი: უყველო ხაჭაპური? ეს უბრალოდ პურია! = Peynirsiz haçapuri mi? Bu düpedüz ekmek!
+kon: გურამი: ექიმმა ასე მითხრა. = Doktor bana öyle dedi.
+kon: მიმტანი: და ტორტი? = Ya pasta?
+kon: გურამი: ტორტზე ექიმს არაფერი უთქვამს! = Pasta için doktor bir şey demedi!
+soz: მიირთმევთ = yersiniz, alırsınız (saygılı)
+soz: უბრალოდ = yalnızca, düpedüz
+[dene]
+sec|“Peynirsiz” hangisidir?|{უყველო}|{ყველიანი};{ყველით};{უყველი}|{უ-…-ო}
+sec|“Güneşli gün” hangisidir?|{მზიანი დღე}|{უმზეო დღე};{მზე დღე};{ღრუბლიანი დღე}|{-იანი}: -li
+[test]
+esle|“-li” biçimi “-siz” biçimiyle eşleştir.|{შაქრიანი}={უშაქრო};{მარილიანი}={უმარილო};{ღრუბლიანი}={უღრუბლო};{გემრიელი}={უგემური}||Sözcüğü iki yandan sar!
+sirala|“Bıyıklı adam benim amcam.”|{ულვაშიანი კაცი ჩემი ბიძაა.}|{ულვაში}|{-იანი}: -li
+yaz|“Akıllı” sözcüğünü Gürcüce yaz.|{ჭკვიანი}||{ჭკვი-ა-ნი}
+
+@ 3
+tablo: Hangi ek, hangi biçim?|Durum;Sıfat;Ad|yalın;{ახალი};{მეგობარი}|yapan (dün);{ახალმა};{მეგობარმა}|-e / -i;{ახალ};{მეგობარს}|-in;{ახალი};{მეგობრის}|-le;{ახალი};{მეგობრით}
+anlat: Kestirme yol: Adın ekini söyle, sıfatın sonundaki {-ი} harfine bak. {-ს, -ში, -ზე, -თან, -დან} ailesi gelince {ი} çoğunlukla düşer; “-in” ve “-le” gelince kalır.
+yanlis: {ახალი მეგობარს}|{ახალ მეგობარს}|{-ს} önünde sıfatın {ი}ʼsi düşer.
+yanlis: {ახალი მეგობარმა დამირეკა.}|{ახალმა მეგობარმა დამირეკა.}|Yapan kişi biçiminde sıfat da {-მა} alır.
+soz: საუკეთესო = en iyi
+soz: ძველი მეგობარი = eski arkadaş
+soz: უცნობი = yabancı, tanınmayan
+soz: უცნაური = garip, tuhaf
+soz: ნაცნობი = tanıdık
+soz: თანაკლასელი = sınıf arkadaşı
+orn: ჩემმა ძველმა მეგობარმა წერილი მომწერა. = Eski arkadaşım bana mektup yazdı.
+orn: ახალ თანაკლასელს სალომე ჰქვია. = Yeni sınıf arkadaşının adı Salome.
+orn: დიდ სახლში პატარა კაცი ცხოვრობს. = Büyük evde küçük bir adam yaşıyor.
+orn: უცნობ ადამიანს კარი არ გაუღო! = Yabancı birine kapıyı açma!
+soz: ადამიანი = insan
+soz: ჰქვია = adı ... (dır)
+kon: დედა: ვინ დაგირეკა? = Seni kim aradı?
+kon: ნინო: ახალმა მეგობარმა. = Yeni arkadaşım.
+kon: დედა: და ახალ მეგობარს რა ჰქვია? = Peki yeni arkadaşının adı ne?
+kon: ნინო: არ ვიცი. = Bilmiyorum.
+kon: დედა: ახალი მეგობრის სახელი არ იცი? = Yeni arkadaşının adını bilmiyor musun?
+kon: ნინო: არა. ნომერი შეეშალა, მაგრამ ერთი საათი ვილაპარაკეთ! = Hayır. Yanlış numaraymış ama bir saat konuştuk!
+soz: შეეშალა = yanılmış, yanlış yapmış
+[dene]
+sec|Boşluğa ne gelir? {ახალ___ მეგობარმა დამირეკა.}|{მა}|{ი};{ს};{ის}|İkisi de {-მა} alır.
+sec|Ninoʼyu kim aramış?|yanlış numara çeviren biri|öğretmeni;eski arkadaşı;ninesi|{ნომერი შეეშალა}
+[test]
+sirala|“Büyük evde küçük bir adam yaşıyor.”|{დიდ სახლში პატარა კაცი ცხოვრობს.}|{დიდი}|{-ში} önünde {ი} düşer.
+sec|Hangisi doğrudur?|{ძველ ქალაქში}|{ძველი ქალაქში};{ძველმა ქალაქში};{ძველის ქალაქში}|{-ში} önünde {ი} düşer.
+esle|Durumu biçimle eşleştir.|yalın={კარგი ექიმი};yapan (dün)={კარგმა ექიმმა};-e={კარგ ექიმს};-in={კარგი ექიმის}||Bir sıfat, dört durum
+
+@ 4
+tablo: Huylar ve karşıtları|Huy;Karşıtı|{მხიარული};{მოწყენილი}|{შრომისმოყვარე};{ზარმაცი}|{მამაცი};{მშიშარა}|{თავაზიანი};{უზრდელი}|{ხელგაშლილი};{ძუნწი}
+anlat: {ხელგაშლილი} “cömert” demektir, sözcüğü sözcüğüne “eli açılmış”. Türkçedeki “eli açık” deyimiyle aynı resim!
+anlat: Birini eleştirirken yumuşat: {ცოტა ჯიუტია} (biraz inatçı), {ზოგჯერ ზარმაცია} (bazen tembel). Övgüyü ise güçlendir: {ძალიან გულკეთილია}.
+yanlis: {ის არის მხიარულია.}|{ის მხიარულია.}|{-ა} zaten “-dir” demektir, ikinci kez {არის} gerekmez.
+soz: მამაცი = cesur
+soz: მშიშარა = korkak
+soz: თავაზიანი = nazik, kibar
+soz: უზრდელი = kaba, terbiyesiz
+soz: ხელგაშლილი = cömert, eli açık
+soz: ძუნწი = cimri
+soz: ცნობისმოყვარე = meraklı
+soz: სანდო = güvenilir
+orn: ჩემი ძაღლი დიდია, მაგრამ მშიშარაა. = Köpeğim büyük ama korkak.
+orn: კარგი მეგობარი სანდოა. = İyi arkadaş güvenilirdir.
+orn: ბავშვები ძალიან ცნობისმოყვარეები არიან. = Çocuklar çok meraklıdır.
+orn: ნათელა მკაცრია, მაგრამ ხელგაშლილი. = Natela sert ama cömert.
+soz: მკაცრი = sert, katı
+kon: თამარი: შენ როგორი ადამიანი ხარ, დავით? = Sen nasıl bir insansın, Davit?
+kon: დავითი: მამაცი, ჭკვიანი და თავაზიანი. = Cesur, akıllı ve nazik.
+kon: თამარი: და მოკრძალებული! = Bir de alçak gönüllü!
+kon: დავითი: დიახ, ძალიან! ... თამარ, კედელზე რა არის? = Evet, çok! ... Tamar, duvardaki ne?
+kon: თამარი: პატარა ობობა. = Küçük bir örümcek.
+kon: დავითი: გარეთ გავდივარ! დამირეკე, როცა წავა! = Dışarı çıkıyorum! Gidince beni ara!
+soz: მოკრძალებული = alçak gönüllü
+soz: ობობა = örümcek|foto/1f577
+[dene]
+sec|Davit gerçekte nasıl biri?|biraz korkak|çok cesur;cimri;kaba|Küçük bir örümcekten kaçtı!
+sec|{ხელგაშლილი} ne demektir?|cömert|cimri;yorgun;güçlü|“Eli açık”
+[test]
+esle|Karşıtını bul.|{მამაცი}={მშიშარა};{შრომისმოყვარე}={ზარმაცი};{ხელგაშლილი}={ძუნწი};{თავაზიანი}={უზრდელი}||Huyların iki ucu
+sirala|“Köpeğim büyük ama korkak.”|{ჩემი ძაღლი დიდია, მაგრამ მშიშარაა.}|{მამაცია}|Karşıtlık: {მაგრამ}
+dinle|{კარგი მეგობარი სანდოა.}|İyi arkadaş güvenilirdir.|İyi arkadaş neşelidir.;Yeni arkadaş utangaçtır.;İyi arkadaş uzaktadır.|{სანდო} güvenilir demektir.
+
+@ 5
+tablo: İlanın bölümleri|Bölüm;Örnek|başlık;{ვიპოვეთ ძაღლი!}|görünüş;{თეთრი, მოკლე კუდით}|özel işaret;{ერთი ყური შავია}|yer;{პარკთან ვიპოვეთ}|iletişim;{დაგვირეკეთ საღამოს}
+anlat: Mişka bulundu ama bu kez parkta bir köpek var! İkinci ilanı oku: Şimdi arayan, köpeğin sahibi.
+anlat: {-ით} burada “-li” anlamı da verir: {მოკლე კუდით} “kısa kuyruklu (kısa kuyrukla)”, {გრძელი ყურებით} “uzun kulaklı”.
+oku: ვიპოვეთ ძაღლი! = Köpek bulduk!
+oku: პატარა, თეთრი ძაღლი, მოკლე კუდითა და გრძელი ყურებით. = Küçük beyaz bir köpek; kısa kuyruklu ve uzun kulaklı.
+oku: მარჯვენა ყური შავი აქვს. = Sağ kulağı siyah.
+oku: ძალიან მხიარულია და ყველას იცნობს, მაგრამ სახელს არ ამბობს. = Çok neşeli ve herkesi tanıyor ama adını söylemiyor.
+oku: ხუთშაბათს პარკთან ვიპოვეთ. ჩემი სენდვიჩი უკვე შეჭამა. = Perşembe günü parkın yanında bulduk. Sandviçimi çoktan yedi.
+oku: პატრონო, მალე მოდი! მეორე სენდვიჩიც შეჭამა. = Sahibi, çabuk gel! İkinci sandviçi de yedi.
+oku: დაგვირეკეთ ექვსი საათის შემდეგ. = Bizi saat altıdan sonra arayın.
+soz: პატრონი = sahip (hayvan sahibi)
+soz: იცნობს = tanıyor
+soz: მარჯვენა = sağ (taraftaki)
+soz: მარცხენა = sol (taraftaki)
+soz: სენდვიჩი = sandviç|foto/1f96a
+soz: შემდეგ = sonra
+yanlis: {მარჯვნივ ყური}|{მარჯვენა ყური}|Adın önünde {მარჯვენა}, yön söylerken {მარჯვნივ}
+orn: მარცხენა ხელით ვწერ. = Sol elimle yazıyorum.
+orn: ამ ძაღლის პატრონი ვინ არის? = Bu köpeğin sahibi kim?
+[dene]
+sec|Köpeğin özel işareti ne?|sağ kulağının siyah olması|kuyruğunun uzun olması;gözlerinin mavi olması;bacağının kısa olması|{მარჯვენა ყური შავი აქვს.}
+sec|Köpeği bulan ne yitirdi?|sandviçlerini|telefonunu;anahtarını;parasını|{მეორე სენდვიჩიც შეჭამა.}
+[test]
+sec|Ne zaman aranmalı?|altıdan sonra|altıdan önce;sabah altıda;perşembe günü|{ექვსი საათის შემდეგ}
+sirala|“Ben sol elimle yazıyorum.”|{მე მარცხენა ხელით ვწერ.}|{მარცხნივ}|Adın önünde {მარცხენა}
+dinle|{ვიპოვეთ პატარა თეთრი ძაღლი.}|Küçük beyaz bir köpek bulduk.|Küçük beyaz köpeğimiz kayboldu.;Büyük siyah bir köpek gördük.;Küçük beyaz bir kedi aldık.|{ვიპოვეთ} bulduk demektir.
+
+@ 6
+tablo: Üstünde ne var?|Ne?;Fiil;Örnek|giysi;{აცვია};{კაბა აცვია}|şapka;{ახურავს};{ქუდი ახურავს}|gözlük;{უკეთია};{სათვალე უკეთია}|yüzük;{უკეთია};{ბეჭედი უკეთია}|elinde;{უჭირავს};{ქოლგა უჭირავს}
+anlat: Bir tabloyu betimlerken yeri de söyle: {წინ} önde, {უკან} arkada, {შუაში} ortada, {მარცხნივ} solda, {მარჯვნივ} sağda.
+yanlis: {ის ქუდი აცვია.}|{მას ქუდი ახურავს.}|Giyen {მას} olur; şapka {ახურავს} ister.
+soz: უკეთია = takıyor (gözlük, takı)
+soz: უჭირავს = elinde tutuyor
+soz: ბეჭედი = yüzük
+soz: წინ = önde
+soz: პორტრეტი = portre
+soz: საღებავი = boya
+soz: ჩარჩო = çerçeve
+orn: ქალს კაბა აცვია და ხელში ყვავილები უჭირავს. = Kadın elbise giymiş, elinde çiçek tutuyor.
+orn: სურათის შუაში მაგიდა დგას. = Resmin ortasında bir masa duruyor.
+orn: უკან მთები ჩანს. = Arkada dağlar görünüyor.
+orn: ამ პორტრეტზე ბებიაჩემია! = Bu portredeki benim ninem!
+kon: ელენე: ნახე, შენი პორტრეტი დავხატე! = Bak, senin portreni çizdim!
+kon: ლუკა: ეს მე ვარ? რატომ მაქვს ულვაში? = Bu ben miyim? Neden bıyığım var?
+kon: ელენე: ეს ულვაში არ არის, ღიმილია. = O bıyık değil, gülümseme.
+kon: ლუკა: და გრძელი ყურები? = Ya uzun kulaklar?
+kon: ელენე: ჯერ კატის დახატვა დავიწყე ... = Önce kedi çizmeye başlamıştım ...
+kon: ლუკა: და კუდი?! = Ya kuyruk?!
+kon: ელენე: კუდი ძალიან ლამაზი გამოვიდა, ამიტომ დავტოვე! = Kuyruk çok güzel çıktı, o yüzden bıraktım!
+soz: დავხატე = çizdim
+soz: დავტოვე = bıraktım
+kultur: Pirosmaniʼnin en bilinen resimlerinden biri “Aktris Margarita”dır. Anlatılana göre ressam, sevdiği oyuncu için bütün malını satıp sokağı çiçeklerle doldurmuş. Bunun ne kadarı gerçek, bilinmiyor; ama öykü şarkılara konu oldu.
+[dene]
+sec|“Şapkası var (başında).” hangisidir?|{მას ქუდი ახურავს.}|{მას ქუდი აცვია.};{მას ქუდი უკეთია.};{მას ქუდი უჭირავს.}|Şapka: {ახურავს}
+sec|Lukaʼnın portresinde neden kuyruk var?|Elene önce kedi çizmiş.|Luka öyle istemiş.;Boya dökülmüş.;Resim ters duruyor.|{ჯერ კატის დახატვა დავიწყე}
+[test]
+esle|Eşyayı fiille eşleştir.|{კაბა}={აცვია};{ქუდი}={ახურავს};{სათვალე}={უკეთია};{ქოლგა}={უჭირავს}||Dört ayrı fiil!
+sirala|“Resmin ortasında bir masa duruyor.”|{სურათის შუაში მაგიდა დგას.}|{სურათი}|“Resmin”: {სურათის}
+dinle|{უკან მთები ჩანს.}|Arkada dağlar görünüyor.|Önde evler görünüyor.;Dağlar çok yüksek.;Arkada deniz görünüyor.|{უკან} arkada demektir.
+
+@ 7|Dinleme|Tanık anlatıyor
+anlat: Kafeden bir pasta kayboldu! Polis tanığı dinliyor. Dinlerken pasta hırsızının resmini çiz.
+kon: პოლიციელი: კარგად გაიხსენეთ. როგორი იყო ის? = İyi düşünün. Nasıl biriydi?
+kon: მოწმე: მაღალი არ იყო. დაბალი და მსუქანი. = Uzun boylu değildi. Kısa ve şişman.
+kon: პოლიციელი: თმა? = Saçı?
+kon: მოწმე: ნაცრისფერი, მოკლე. და ულვაში ჰქონდა! = Gri, kısa. Bıyığı da vardı!
+kon: პოლიციელი: რა ეცვა? = Ne giyiyordu?
+kon: მოწმე: არაფერი. = Hiçbir şey.
+kon: პოლიციელი: არაფერი?! ყურები? = Hiçbir şey mi?! Kulakları?
+kon: მოწმე: ძალიან დიდი. და გრძელი კუდი. = Çok büyük. Bir de uzun kuyruk.
+kon: პოლიციელი: ბატონო, ეს თაგვია! = Beyefendi, bu bir fare!
+soz: პოლიციელი = polis memuru
+soz: მოწმე = tanık
+soz: გაიხსენეთ! = anımsayın!
+soz: მსუქანი = şişman
+soz: ჰქონდა = vardı (onda)
+soz: ეცვა = giyiyordu
+soz: თაგვი = fare
+tablo: Şimdi ve geçmişte|Şimdi;Geçmişte|{აქვს};{ჰქონდა}|{აცვია};{ეცვა}|{ახურავს};{ეხურა}|{უჭირავს};{ეჭირა}|{არის};{იყო}
+yanlis: {მას გუშინ შავი ქუდი ახურავს.}|{მას გუშინ შავი ქუდი ეხურა.}|Dün için {ეხურა}
+orn: გუშინ ბებიას ახალი კაბა ეცვა. = Dün ninemin üstünde yeni bir elbise vardı.
+orn: ბაბუას ახალგაზრდობაში გრძელი თმა ჰქონდა! = Dedemin gençliğinde uzun saçı vardı!
+soz: ახალგაზრდობა = gençlik
+anlat: Konuşma görevi: “Kim bu?” oyunu. Sınıftan ya da ailenden birini düşün, adını söyleme. Beş cümleyle anlat, ötekiler bilsin.
+[dene]
+sec|Pastayı kim çalmış?|bir fare|bir kedi;bıyıklı bir adam;bir çocuk|{ეს თაგვია!}
+sec|Hırsızın saçı nasıldı?|gri ve kısa|siyah ve uzun;sarı ve kıvırcık;kahverengi ve düz|{ნაცრისფერი, მოკლე}
+dinle|{გრძელი კუდი ჰქონდა.}|Uzun kuyruğu vardı.|Uzun saçı vardı.;Kısa kuyruğu var.;Uzun boyluydu.|{კუდი} kuyruk demektir.
+sirala|“Dedemin eskiden uzun saçı vardı.”|{ბაბუას ადრე გრძელი თმა ჰქონდა.}|{აქვს}|Geçmişte: {ჰქონდა}
+yaz|“Fare” sözcüğünü Gürcüce yaz.|{თაგვი}||{თაგ-ვი}
+[test]
+sec|{მოწმე} ne demektir?|tanık|hırsız;polis;komşu|Olayı gören kişi
+sec|“Dün siyah şapka takıyordu.” boşluğuna ne gelir? {გუშინ შავი ქუდი ___.}|{ეხურა}|{ახურავს};{აცვია};{უკეთია}|Dün: {ეხურა}
+sirala|“Dün ninemin üstünde yeni bir elbise vardı.”|{გუშინ ბებიას ახალი კაბა ეცვა.}|{აცვია}|Geçmişte: {ეცვა}
+dinle|{დაბალი იყო და სათვალე ეკეთა.}|Kısa boyluydu ve gözlük takıyordu.|Uzun boyluydu ve şapka takıyordu.;Kısa boylu ve gözlüksüz.;Gözlüğünü kaybetti.|{ეკეთა} takıyordu demektir.
+esle|Şimdiyi geçmişle eşleştir.|{აქვს}={ჰქონდა};{აცვია}={ეცვა};{ახურავს}={ეხურა};{არის}={იყო}||Tanık geçmiş zamanla anlatır.
+yaz|“Kuyruk” sözcüğünü Gürcüce yaz.|{კუდი}||{კუ-დი}
+sec|Polis neyi duyunca anladı?|kuyruğu|bıyığı;saçı;boyu|{გრძელი კუდი}
+sec|Hangisi görünüş değil, huydur?|{ჯიუტი}|{მაღალი};{ქერა};{მელოტი}|{ჯიუტი} inatçı demektir.
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Aynanın karşısına geç ve kendini Gürcüce anlat: üç görünüş, iki huy, bir giysi.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Görünüş;{მას გრძელი თმა აქვს}|Benzemek;{დედას ჰგავს}|“-li, -siz”;{შაქრიანი, უშაქრო}|Sıfat + ad;{ახალმა მეგობარმა}|Huy;{ძალიან გულკეთილია}|Üstünde;{აცვია, ახურავს, უკეთია}
+anlat: Türkçe “uzun boylu, gözlüklü bir kadın” der; Gürcüce {მაღალი, სათვალიანი ქალი}. Sıra aynıdır! Ama “gözlük takıyor” derken özne değişir: {ქალს სათვალე უკეთია}.
+orn: ჩემი მეზობელი მკაცრი ჩანს, მაგრამ ძალიან გულკეთილია. = Komşum sert görünür ama çok iyi kalplidir.
+orn: ვის ჰგავს თქვენი შვილი? = Çocuğunuz kime benziyor?
+orn: გარეგნობა მთავარი არ არის. = Dış görünüş önemli değil.
+soz: გარეგნობა = dış görünüş
+soz: ჩანს = görünüyor
+kultur: Gürcücede {გენაცვალე} “kurban olayım, canım” gibi sıcak bir sözdür. Nineler torunlarına, satıcılar bile müşterilerine söyler.
+oku: ჩვენი სართულის მეზობლები = Katımızın komşuları
+oku: მეხუთე სართულზე სამი კარია. პირველში ბატონი დავითი ცხოვრობს. = Beşinci katta üç kapı var. Birincisinde Davit Bey oturuyor.
+oku: ის მაღალი და მშვიდია, მაგრამ ობობების ეშინია. = Uzun boylu ve sakindir ama örümceklerden korkar.
+oku: მეორე კარში ქალბატონი მანანა და მისი ორი კატა არიან. = İkinci kapıda Manana Hanım ve iki kedisi var.
+oku: ერთი კატა მსუქანია, მეორე კი ძალიან ამაყი. = Kedinin biri şişman, öteki ise çok kibirli.
+oku: მესამე კარი ყოველთვის დაკეტილია. იქ ვინ ცხოვრობს, არავინ იცის. = Üçüncü kapı hep kilitli. Orada kimin yaşadığını kimse bilmez.
+oku: მაგრამ ყოველ კვირას კართან ახალი, გემრიელი ნამცხვარი დევს! = Ama her pazar kapının önünde yeni, lezzetli bir kek durur!
+oku: ასეთი უცნობი მეზობელი ყველას უნდა! = Böyle bir gizemli komşuyu herkes ister!
+soz: ამაყი = gururlu, kibirli
+soz: არავინ = hiç kimse
+soz: დევს = duruyor (yatay)
+yanlis: {ყველა არ იცის.} (hiç kimse)|{არავინ იცის.}|“Hiç kimse” tek sözcüktür: {არავინ}
+anlat: Yazma görevi: Kendi komşularını ya da sınıfını anlat. Her kişi için bir görünüş, bir huy ve bir küçük sır yaz (uydurabilirsin!).
+[dene]
+sec|Üçüncü kapıdaki komşu ne yapıyor?|kapıya kek bırakıyor|köpek besliyor;müzik çalıyor;hep kavga ediyor|{ნამცხვარი დევს!}
+sec|“Kadın gözlük takıyor.” hangisidir?|{ქალს სათვალე უკეთია.}|{ქალი სათვალე უკეთია.};{ქალს სათვალე აცვია.};{ქალმა სათვალე ახურავს.}|{ქალს} … {უკეთია}
+sirala|“Küçük çocuğunuz kime benziyor?”|{თქვენი პატარა შვილი ვის ჰგავს?}|{ვინ}|“Kime”: {ვის}
+yaz|“Saç” sözcüğünü Gürcüce yaz.|{თმა}||Üç harf, iki ünsüz yan yana
+dinle|{მაღალი, სათვალიანი ქალი}|uzun boylu, gözlüklü kadın|kısa boylu, gözlüklü kadın;uzun saçlı, neşeli kadın;uzun boylu, sakallı adam|{სათვალიანი} gözlüklü demektir.
+[test]
+sec|Davit Bey neden korkar?|örümceklerden|kedilerden;yükseklikten;karanlıktan|{ობობების ეშინია}
+sirala|“Dış görünüş önemli değil.”|{გარეგნობა მთავარი არ არის.}|{აქვს}|{მთავარი} asıl, önemli
+sec|“Şekersiz çay” hangisidir?|{უშაქრო ჩაი}|{შაქრიანი ჩაი};{უშაქრი ჩაი};{შაქრის ჩაი}|{უ-…-ო}
+dinle|{არავინ იცის.}|Kimse bilmiyor.|Herkes biliyor.;Ben bilmiyorum.;Biri geldi.|{არავინ} hiç kimse demektir.
+yaz|“Gözlük” sözcüğünü Gürcüce yaz.|{სათვალე}||{სა-თვა-ლე}
+sec|Boşluğa ne gelir? {ახალ___ მასწავლებელმა გვითხრა.}|{მა}|{ს};{ი};{ის}|Yapan: sıfat da {-მა} alır.
+esle|Kişiyi özelliğiyle eşleştir.|{მელოტი}=saçı yok;{ძუნწი}=hiç para vermez;{ცნობისმოყვარე}=hep soru sorar;{სანდო}=sözünü tutar||Dört komşu, dört özellik
+sec|{გენაცვალე} ne zaman söylenir?|sevgi gösterirken|yol sorarken;kızınca;telefonu kapatırken|Kültür kutusunda anlatıldı.
+
+@@
+sec|Boşluğa ne gelir? {ნინო ბებია___ ჰგავს.}|{ს}|{მ};{დან};{თი}|Benzenen {-ს} alır.
+dinle|{მას მოკლე, შავი თმა აქვს.}|Kısa siyah saçı var.|Uzun siyah saçı var.;Kısa siyah kaşları var.;Saçını kestirdi.|{მოკლე} kısa demektir.
+sirala|“Yeni arkadaşım beni aradı.”|{ჩემმა ახალმა მეგობარმა დამირეკა.}|{ახალი}|Hepsi {-მა} alır.
+sec|{უგემური} ne demektir?|tatsız|lezzetli;şekerli;tuzlu|{გემო} tat demektir.
+yaz|“İnsan” sözcüğünü Gürcüce yaz.|{ადამიანი}||{ა-და-მი-ა-ნი}

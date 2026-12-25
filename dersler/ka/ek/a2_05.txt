@@ -1,0 +1,270 @@
+@ 1
+tablo: Hangi araçla ne yaparım?|Araç;İş|{დანით};{პურს ვჭრი}|{კოვზით};{ჩაის ვურევ}|{ტაფაზე};{კვერცხს ვწვავ}|{ქვაბში};{მაკარონს ვხარშავ}|{ღუმელში};{ნამცხვარს ვაცხობ}
+anlat: Aracı anlatan ek {-ით}: {დანით} bıçakla, {კოვზით} kaşıkla. İçinde ya da üstünde pişen yer için ise {-ში, -ზე} kullanılır: {ქვაბში, ტაფაზე}.
+yanlis: {პურს დანა ვჭრი.}|{პურს დანით ვჭრი.}|“Bıçakla” derken {-ით} gerekir.
+yanlis: {ქვაბზე ვხარშავ სუპს.}|{ქვაბში ვხარშავ სუპს.}|Çorba tencerenin içindedir: {-ში}
+soz: ვურევ = karıştırıyorum
+soz: ვფცქვნი = soyuyorum
+soz: ვრეცხავ = yıkıyorum
+soz: სახეხი = rende
+soz: თავსახური = kapak
+soz: გაზქურა = ocak
+soz: ნიჟარა = lavabo, evye
+soz: მაკარონი = makarna
+orn: ჯერ კარტოფილს ვრეცხავ, მერე ვფცქვნი. = Önce patatesi yıkıyor, sonra soyuyorum.
+orn: სად არის ქვაბის თავსახური? = Tencerenin kapağı nerede?
+orn: ყველს სახეხით ვხეხავ. = Peyniri rendeyle rendeliyorum.
+orn: თეფშები ნიჟარაშია. = Tabaklar lavaboda.
+soz: ვხეხავ = rendeliyorum
+kon: მანანა: გურამ, რას აკეთებ სამზარეულოში? = Guram, mutfakta ne yapıyorsun?
+kon: გურამი: კარტოფილს ვფცქვნი. = Patates soyuyorum.
+kon: მანანა: კოვზით?! = Kaşıkla mı?!
+kon: გურამი: დანა ვერ ვიპოვე. = Bıçağı bulamadım.
+kon: მანანა: დანა შენს ხელშია! = Bıçak elinde!
+kon: გურამი: ეს დანაა? მე მეგონა, ჩანგალია! = Bu bıçak mı? Ben çatal sanmıştım!
+soz: მეგონა = sanmıştım
+[dene]
+sec|“Kaşıkla karıştırıyorum.” hangisidir?|{კოვზით ვურევ.}|{კოვზში ვურევ.};{კოვზი ვურევ.};{კოვზზე ვურევ.}|Araç: {-ით}
+sec|{ვფცქვნი} ne demektir?|soyuyorum|yıkıyorum;kesiyorum;karıştırıyorum|{კარტოფილს ვფცქვნი} patates soyuyorum
+[test]
+esle|İşi araçla eşleştir.|{ვჭრი}={დანა};{ვხეხავ}={სახეხი};{ვურევ}={კოვზი};{ვწვავ}={ტაფა}||Mutfakta kim ne iş görür?
+sirala|“Çorbayı büyük tencerede pişiriyorum.”|{სუპს დიდ ქვაბში ვხარშავ.}|{ქვაბზე}|İçinde: {-ში}
+dinle|{ქვაბის თავსახური სად არის?}|Tencerenin kapağı nerede?|Tencere nerede?;Tencerenin içinde ne var?;Kapıyı kim kapattı?|{თავსახური} kapak demektir.
+
+@ 2
+tablo: Yap, yapın, yapma|Sen;Siz;Yapma!|{დაჭერი};{დაჭერით};{ნუ დაჭრი}|{დაამატე};{დაამატეთ};{ნუ დაამატებ}|{აურიე};{აურიეთ};{ნუ აურევ}|{გარეცხე};{გარეცხეთ};{ნუ გარეცხავ}|{გამორთე};{გამორთეთ};{ნუ გამორთავ}
+anlat: Tariflerin çoğunda {დაასხით} (dökün: su, süt), {მოაყარეთ} (serpin: tuz, un) ve {დადეთ} (koyun) ayrılır. Sıvı {ასხამენ}, toz {აყრიან}: Türkçedeki “dökmek” ile “serpmek” gibi.
+yanlis: {დაამატეთ მარილს!}|{დაამატეთ მარილი!}|Emirde nesne ek almaz.
+yanlis: {ნუ დაამატეთ მარილი!}|{ნუ დაამატებთ მარილს!}|Yasakta fiil de nesne de değişir.
+soz: დაასხით! = dökün! (sıvı)
+soz: მოაყარეთ! = serpin!
+soz: გაფცქვენით! = soyun!
+soz: გახეხეთ! = rendeleyin!
+soz: გათქვიფეთ! = çırpın!
+soz: გააჩერეთ! = bekletin!
+soz: გარეცხეთ! = yıkayın!
+orn: კვერცხი გათქვიფეთ და რძე დაასხით. = Yumurtayı çırpın ve sütü dökün.
+orn: ზემოდან ყველი მოაყარეთ. = Üstüne peynir serpin.
+orn: ცომი ნახევარი საათი გააჩერეთ. = Hamuru yarım saat bekletin.
+orn: ნუ გამორთავ, ჯერ მზად არ არის! = Kapatma, daha hazır değil!
+[dene]
+sec|Süt için hangi fiil uygundur?|{დაასხით}|{მოაყარეთ};{დაჭერით};{გახეხეთ}|Sıvı dökülür.
+sec|“Tuz ekleme!” hangisidir?|{ნუ დაამატებ მარილს!}|{ნუ დაამატე მარილი!};{არ დაამატე მარილს!};{დაამატე მარილი!}|{ნუ} + şimdiki/gelecek biçim
+[test]
+esle|Emri nesneyle eşleştir.|{დაასხით}={რძე};{მოაყარეთ}={მარილი};{გაფცქვენით}={კარტოფილი};{გათქვიფეთ}={კვერცხი}||Hangi iş neye uyar?
+sirala|“Yumurtayı çırpın ve sütü dökün.”|{კვერცხი გათქვიფეთ და რძე დაასხით.}|{რძეს}|Emirde nesne ek almaz.
+dinle|{ცომი ნახევარი საათი გააჩერეთ.}|Hamuru yarım saat bekletin.|Hamuru yarım saat yoğurun.;Hamuru ikiye bölün.;Hamuru bir saat pişirin.|{გააჩერეთ} bekletin demektir.
+
+@ 3
+tablo: Az ve çok|Ölçü;Örnek|{ერთი წვეთი};{ლიმონი}|{ერთი მწიკვი};{მარილი}|{ერთი მუჭა};{ნიგოზი}|{ერთი ნაჭერი};{ნამცხვარი}|{ნახევარი კილო};{პომიდორი}|{მეოთხედი ლიტრი};{რძე}
+anlat: {ბევრი} ve {ცოტა} sözcüklerinden sonra da ad tekil kalır: {ბევრი კვერცხი}, çok yumurta. Yani sayılar gibi davranırlar.
+yanlis: {ბევრი კვერცხები}|{ბევრი კვერცხი}|{ბევრი} ardından tekil ad gelir.
+yanlis: {ნახევარი ლიტრი რძის}|{ნახევარი ლიტრი რძე}|Ölçüden sonra ad ek almaz.
+soz: წვეთი = damla
+soz: მწიკვი = tutam
+soz: მუჭა = avuç
+soz: მეოთხედი = çeyrek
+soz: აწონეთ = tartın
+soz: მწიფე = olgun (meyve)
+soz: სულ = toplam, hepsi
+orn: ერთი მუჭა ნიგოზი და ერთი მწიკვი მარილი. = Bir avuç ceviz ve bir tutam tuz.
+orn: ნახევარი კილო ყველი ამიწონეთ, თუ შეიძლება. = Yarım kilo peynir tartın lütfen.
+orn: ამ სუპს ლიმონის რამდენიმე წვეთი აკლია. = Bu çorbada birkaç damla limon eksik.
+orn: სულ რამდენი ჭიქა ფქვილი გვჭირდება? = Toplam kaç bardak un gerekiyor?
+soz: ამიწონეთ = bana tartın
+soz: გვჭირდება = bize gerekiyor
+soz: რამდენიმე = birkaç
+kon: თამარი: გამარჯობა! პომიდორი რა ღირს? = Merhaba! Domates ne kadar?
+kon: გამყიდველი: კილო სამი ლარი. ძალიან ტკბილია! = Kilosu üç lari. Çok tatlı!
+kon: თამარი: ნახევარი კილო მინდა. = Yarım kilo istiyorum.
+kon: გამყიდველი: ერთი კილო აიღეთ და ერთ მუჭა ქინძს გაჩუქებთ! = Bir kilo alın, bir avuç kişniş armağan edeyim!
+kon: თამარი: კარგი, მაშინ ერთი კილო. = Peki, o zaman bir kilo.
+kon: გამყიდველი: ორი კილო აიღეთ და ... = İki kilo alın ve ...
+kon: თამარი: არა, არა! მარტო ვცხოვრობ! = Yok yok! Yalnız yaşıyorum!
+soz: ქინძი = kişniş
+soz: გაჩუქებთ = size armağan edeceğim
+[dene]
+sec|Tamar sonunda ne kadar domates alıyor?|bir kilo|yarım kilo;iki kilo;hiç|{კარგი, მაშინ ერთი კილო.}
+sec|“Bir tutam tuz” hangisidir?|{ერთი მწიკვი მარილი}|{ერთი წვეთი მარილი};{ერთი მუჭა მარილი};{ერთი ჭიქა მარილი}|{მწიკვი} tutam demektir.
+[test]
+sec|Hangisi doğrudur?|{ბევრი პომიდორი}|{ბევრი პომიდვრები};{ბევრ პომიდორი};{ბევრის პომიდორი}|{ბევრი} + tekil
+sirala|“Toplam kaç bardak un gerekiyor?”|{სულ რამდენი ჭიქა ფქვილი გვჭირდება?}|{ფქვილის}|Ölçüden sonra ad ek almaz.
+esle|Ölçüyü yiyecekle eşleştir.|{წვეთი}={ლიმონი};{მწიკვი}={მარილი};{ნაჭერი}={ნამცხვარი};{ლიტრი}={რძე}||Ne ile ölçülür?
+
+@ 4
+tablo: Tarifin sıra sözcükleri|Gürcüce;Türkçe|{ჯერ};önce|{შემდეგ};sonra|{ამის მერე};bundan sonra|{ამ დროს};bu sırada|{ბოლოს};en sonunda
+anlat: Bu ikinci tarif: Cevizli domates salatası. Ocak gerekmiyor! Okurken bütün emirleri bul.
+oku: ინგრედიენტები: სამი პომიდორი, ორი კიტრი, ერთი ხახვი, ნახევარი ჭიქა ნიგოზი, ერთი კბილი ნიორი, მწვანილი და მარილი. = Malzemeler: üç domates, iki salatalık, bir soğan, yarım bardak ceviz, bir diş sarımsak, yeşillik ve tuz.
+oku: ჯერ გარეცხეთ პომიდორი და კიტრი, შემდეგ მსხვილ ნაჭრებად დაჭერით. = Önce domatesi ve salatalığı yıkayın, sonra iri parçalar hâlinde kesin.
+oku: ხახვი წვრილად დაჭერით. = Soğanı ince doğrayın.
+oku: ამის მერე ნიგოზი, ნიორი და მარილი დანაყეთ. = Bundan sonra cevizi, sarımsağı ve tuzu dövün.
+oku: ცოტა წყალი დაამატეთ და კარგად აურიეთ. სოუსი მზადაა! = Biraz su ekleyin ve iyice karıştırın. Sos hazır!
+oku: სოუსი სალათს დაასხით და ზემოდან მწვანილი მოაყარეთ. = Sosu salatanın üstüne dökün ve yeşillik serpin.
+oku: მაშინვე მიირთვით. თუ სალათი დარჩება, მეზობელი დაპატიჟეთ! = Hemen yiyin. Salata kalırsa komşunuzu davet edin!
+soz: კიტრი = salatalık
+soz: ნიორი = sarımsak|foto/1f9c4
+soz: მსხვილი = iri, kalın
+soz: წვრილად = ince ince
+soz: დანაყეთ! = dövün, ezin!
+soz: სოუსი = sos
+soz: დაპატიჟეთ! = davet edin!
+yanlis: {პომიდორს გარეცხეთ!}|{პომიდორი გარეცხეთ!}|Emirde nesne ek almaz.
+orn: ნიორი წვრილად დაჭერი. = Sarımsağı ince doğra.
+orn: სალათს მარილი ბოლოს დაუმატეთ. = Salataya tuzu en sonda ekleyin.
+[dene]
+sec|Sosta ne yok?|domates|ceviz;sarımsak;tuz|{ნიგოზი, ნიორი და მარილი დანაყეთ}
+sec|Yeşillik ne zaman eklenir?|en sonda|en başta;sosla birlikte;soğandan önce|{ზემოდან მწვანილი მოაყარეთ}
+[test]
+sirala|“Soğanı çok ince doğrayın.”|{ხახვი ძალიან წვრილად დაჭერით.}|{ხახვს}|Emirde nesne ek almaz.
+sec|{მსხვილ ნაჭრებად} ne demektir?|iri parçalar hâlinde|ince ince;yarısını;iki parça|{მსხვილი} iri demektir.
+sec|Salata artarsa ne yapmalı?|komşu çağırmalı|atmalı;kedisine vermeli;dondurmalı|{მეზობელი დაპატიჟეთ!}
+
+@ 5
+tablo: Mutfakta aksilikler|Gürcüce;Türkçe|{დაიწვა};yandı|{გაცივდა};soğudu|{გადმოვიდა};taştı|{დაიღვარა};döküldü|{გატყდა};kırıldı
+anlat: Bu fiillerde bir suçlu yoktur: {თეფში გატყდა}, tabak kırıldı. Suçluyu söylemek istersen {გატეხა} dersin: {ლუკამ თეფში გატეხა}. Türkçedeki “kırıldı, kırdı” ayrımının aynısı!
+yanlis: {ლუკამ თეფში გატყდა.}|{ლუკამ თეფში გატეხა.}|“Kırdı” için {გატეხა}, “kırıldı” için {გატყდა}
+soz: გაცივდა = soğudu
+soz: გადმოვიდა = taştı
+soz: დაიღვარა = döküldü
+soz: გატყდა = kırıldı
+soz: გასინჯე! = tadına bak!
+soz: მარილიანი = tuzlu
+soz: გემოვნებით = damak zevkine göre
+orn: ჩქარა, რძე გადმოვიდა! = Çabuk, süt taştı!
+orn: ჩაი გაცივდა, ახალს დავასხამ. = Çay soğudu, yenisini koyayım.
+orn: ჩემი საყვარელი ფინჯანი გატყდა. = En sevdiğim fincan kırıldı.
+orn: არა უშავს, ყველას ემართება. = Zararı yok, herkesin başına gelir.
+soz: ფინჯანი = fincan
+soz: ემართება = başına geliyor
+kon: ნინო: გიორგი, სუპი გასინჯე? = Giorgi, çorbanın tadına baktın mı?
+kon: გიორგი: არა, შენ გასინჯე! = Hayır, sen bak!
+kon: ნინო: უჰ! ძალიან მარილიანია! რამდენი მარილი დაამატე? = Of! Çok tuzlu! Ne kadar tuz ekledin?
+kon: გიორგი: რეცეპტში წერია: „მარილი, გემოვნებით“. = Tarifte “Tuz, damak zevkine göre” yazıyor.
+kon: ნინო: მერე? = Ee?
+kon: გიორგი: მე კი მარილი ძალიან მიყვარს! = Ben de tuzu çok severim!
+kon: ნინო: ახლა რა ვქნათ? = Şimdi ne yapalım?
+kon: გიორგი: სუპს „შავი ზღვა“ დავარქვათ! = Çorbanın adını “Karadeniz” koyalım!
+soz: რა ვქნათ? = ne yapalım?
+soz: დავარქვათ = adını koyalım
+[dene]
+sec|Çorbanın sorunu ne?|çok tuzlu|soğuk;yanmış;taşmış|{ძალიან მარილიანია!}
+sec|“Fincan kırıldı.” hangisidir?|{ფინჯანი გატყდა.}|{ფინჯანი გატეხა.};{ფინჯანმა გატყდა.};{ფინჯანს გატეხა.}|Suçlu yok: {გატყდა}
+[test]
+sec|Boşluğa ne gelir? {დედამ ჩემი ფინჯანი ___.} (kırdı)|{გატეხა}|{გატყდა};{გაცივდა};{დაიღვარა}|Kıran belli: {გატეხა}
+sirala|“Çabuk gel, süt taştı!”|{ჩქარა მოდი, რძე გადმოვიდა!}|{რძემ}|{გადმოვიდა} fiilinde ek gelmez.
+esle|Olayı eşyayla eşleştir.|{გატყდა}={თეფში};{გაცივდა}={ჩაი};{დაიღვარა}={წყალი};{დაიწვა}={ნამცხვარი}||Neyin başına ne gelir?
+
+@ 6
+tablo: Sofrada kibar sözler|Durum;Söz|ev sahibi;{მიირთვით, ნუ გერიდებათ!}|överken;{ძალიან გემრიელია!}|isterken;{შეგიძლიათ, პური მომაწოდოთ?}|doyunca;{გმადლობთ, მეტი აღარ შემიძლია.}|yemek bitince;{დიდი მადლობა, ყველაფერი გემრიელი იყო!}
+anlat: Gürcü sofrasında ilk “hayır, teşekkürler” genellikle kabul edilmez! Ev sahibi birkaç kez daha sorar. Gerçekten doyduysan {მეტი აღარ შემიძლია} (daha fazla yiyemem) de ve gülümse.
+yanlis: {პური მომეცი!} (konuklukta)|{შეგიძლიათ, პური მომაწოდოთ?}|Sofrada emir kaba olur.
+soz: მომაწოდოთ = bana uzatasınız
+soz: მეტი = daha fazla
+soz: აჯიკა = acika (acı biber ezmesi)
+soz: დაგემოვნება = tatma
+soz: მასპინძლობა = ev sahipliği
+soz: დავნაყრდი = doydum
+orn: დავნაყრდი, ძალიან გემრიელი იყო! = Doydum, çok lezzetliydi!
+orn: შეგიძლიათ, აჯიკა მომაწოდოთ? = Acikayı uzatır mısınız?
+orn: ეს კერძი ვინ მოამზადა? = Bu yemeği kim hazırladı?
+orn: ასეთი ხინკალი არასოდეს მიჭამია! = Böyle hinkali hiç yemedim!
+soz: კერძი = yemek (çeşit)
+soz: მიჭამია = yemişliğim var
+kon: ნანა: კიდევ ერთი ხაჭაპური, ბატონო ლევან! = Bir haçapuri daha, Levan Bey!
+kon: ლევანი: გმადლობთ, დავნაყრდი. = Teşekkürler, doydum.
+kon: ნანა: მხოლოდ პატარა ნაჭერი! = Yalnız küçük bir dilim!
+kon: ლევანი: ნამდვილად აღარ შემიძლია. = Gerçekten daha fazla yiyemem.
+kon: ნანა: მაშინ ტორტი! = O zaman pasta!
+kon: ლევანი: ტორტი? ... ტორტისთვის ცალკე ადგილი მაქვს! = Pasta mı? ... Pasta için ayrı yerim var!
+soz: ცალკე = ayrı
+kultur: Hinkali çatalla değil, elle yenir. “Kuyruk” denen hamur düğümünden tutulur, önce küçük bir ısırık alınıp içindeki sıcak et suyu içilir. Kuyruklar yenmez, tabakta bırakılır. Böylece kimin kaç hinkali yediği de sayılabilir!
+[dene]
+sec|Hinkalinin neresi yenmez?|hamur düğümü (“kuyruk”)|içi;suyu;tümü yenir|Kültür kutusunda anlatıldı.
+sec|Levan sonunda neyi kabul ediyor?|pastayı|haçapuriyi;hinkaliyi;çorbayı|{ტორტისთვის ცალკე ადგილი მაქვს!}
+[test]
+sec|Doyduğunu nasıl söylersin?|{დავნაყრდი, გმადლობთ.}|{მშია.};{მომაწოდეთ!};{გაცივდა.}|{დავნაყრდი} doydum demektir.
+sirala|“Ekmeği uzatır mısınız?”|{შეგიძლიათ, პური მომაწოდოთ?}|{მომეცი}|Kibar istek
+dinle|{ეს კერძი ვინ მოამზადა?}|Bu yemeği kim hazırladı?|Bu yemek ne zaman hazır olacak?;Bu yemekte ne var?;Bu yemeği kim yedi?|{კერძი} yemek demektir.
+
+@ 7|Dinleme|Televizyon mutfağı: hinkali yarışması
+anlat: İki yarışmacı televizyonda hinkali yapıyor. Dinle ve yaz: Kim ne yaptı, ne yanlış gitti?
+kon: წამყვანი: გამარჯობა! დღეს ხინკალს ზაზა და ეკა აკეთებენ. ეკა, რა არის მთავარი? = Merhaba! Bugün hinkaliyi Zaza ile Eka yapıyor. Eka, en önemlisi ne?
+kon: ეკა: ცომი! ის თხელი, მაგრამ მაგარი უნდა იყოს. = Hamur! İnce ama sağlam olmalı.
+kon: წამყვანი: ზაზა, თქვენ რამდენ ნაოჭს აკეთებთ? = Zaza, siz kaç kat (büzgü) yapıyorsunuz?
+kon: ზაზა: მე? ცხრამეტს! ნახეთ! = Ben mi? On dokuz! Bakın!
+kon: წამყვანი: ლამაზია! და შიგნით რა არის? = Güzel! Peki içinde ne var?
+kon: ზაზა: შიგნით? ... ხორცი! ო, ხორცი დამავიწყდა! = İçinde mi? ... Et! Ah, eti unuttum!
+kon: ეკა: მაშინ ეს ხინკალი კი არა, ქუდია! = O zaman bu hinkali değil, şapka!
+kon: წამყვანი: ეკამ გაიმარჯვა! = Eka kazandı!
+soz: მთავარი = asıl, en önemli
+soz: თხელი = ince
+soz: მაგარი = sağlam, sert; harika
+soz: ნაოჭი = kat, büzgü; kırışık
+soz: ხორცი = et
+soz: გაიმარჯვა = kazandı
+tablo: Hinkali adımları|Sıra;Gürcüce|1;{ცომი მოზილეთ}|2;{წრეებად დაჭერით}|3;{შუაში ხორცი დადეთ}|4;{ნაოჭები გააკეთეთ}|5;{მდუღარე წყალში მოხარშეთ}
+soz: წრე = daire
+soz: მდუღარე = kaynar
+yanlis: {ხორცს დადეთ შუაში!}|{შუაში ხორცი დადეთ!}|Emirde nesne ek almaz.
+anlat: Konuşma görevi: Televizyon aşçısı ol! Bir yemeği adım adım anlat, her adımda bir emir kullan: {აიღეთ, დაჭერით, დაამატეთ ...}
+[dene]
+sec|Zaza neyi unuttu?|eti|hamuru;suyu;tuzu|{ხორცი დამავიწყდა!}
+sec|Ekaʼya göre hamur nasıl olmalı?|ince ama sağlam|kalın ve yumuşak;tatlı;sıcak|{თხელი, მაგრამ მაგარი}
+dinle|{ეკამ გაიმარჯვა!}|Eka kazandı!|Eka unuttu!;Eka başladı!;Eka geç kaldı!|{გაიმარჯვა} kazandı demektir.
+sirala|“Ortasına biraz et koyun.”|{შუაში ცოტა ხორცი დადეთ.}|{ხორცს}|Emirde nesne ek almaz.
+yaz|“Hamur” sözcüğünü Gürcüce yaz.|{ცომი}||{ცო-მი}
+[test]
+sec|Zaza kaç büzgü yaptı?|on dokuz|dokuz;on iki;yirmi|{ცხრამეტს!}
+sec|Eka neden “Bu bir şapka” diyor?|içi boş olduğu için|büyük olduğu için;kötü piştiği için;rengi siyah olduğu için|Et unutulmuş!
+dinle|{მდუღარე წყალში მოხარშეთ.}|Kaynar suda haşlayın.|Soğuk suda yıkayın.;Tavada kızartın.;Suyu kaynatmayın.|{მდუღარე} kaynar demektir.
+sirala|“İyi hamur ince olmalı.”|{კარგი ცომი თხელი უნდა იყოს.}|{არის}|{უნდა იყოს} olmalı demektir.
+yaz|“Et” sözcüğünü Gürcüce yaz.|{ხორცი}||{ხორ-ცი}
+sec|Hinkali nasıl pişirilir?|kaynar suda|fırında;tavada;ızgarada|{მდუღარე წყალში}
+sec|{მაგარი} burada ne anlamda?|sağlam|soğuk;lezzetli;eski|Hamur için “yırtılmayan”
+esle|Adımı sırasıyla eşleştir.|{მოზილეთ}=1;{დაჭერით}=2;{დადეთ}=3;{მოხარშეთ}=4||Hinkalinin yolu.
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Ünitenin özetini oku. Sonra mutfağa gir ve gördüğün on eşyanın Gürcücesini söyle.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Araçla;{დანით, კოვზით}|Tarif emri;{აიღეთ, დაამატეთ}|Yasak;{ნუ დაამატებთ მარილს!}|Ölçü;{ორი ჭიქა ფქვილი}|Aksilik;{დაიწვა, გატყდა}|Sofrada;{დავნაყრდი, გმადლობთ!}
+anlat: Türkçe tarifler “doğranır, eklenir” diye edilgen yazılır. Gürcüce tariflerde ise “siz” emri kullanılır. Çevirirken biçimi değil, görevi taşı: “Soğan doğranır” → {ხახვი დაჭერით}.
+orn: თუ ცომი ძალიან მშრალია, ცოტა წყალი დაამატეთ. = Hamur çok kuruysa biraz su ekleyin.
+orn: ბებიაჩემი ყველაფერს თვალით ზომავს. = Ninem her şeyi göz kararı ölçer.
+orn: ღუმელი გამორთე და ნამცხვარი გამოიღე! = Fırını kapat ve keki çıkar!
+soz: ზომავს = ölçüyor
+soz: გამოიღე! = çıkar!
+kultur: {ჩურჩხელა} Gürcistanʼın en tanınmış tatlılarındandır. Cevizler ipe dizilir, koyu üzüm şırasına birkaç kez batırılır ve asılarak kurutulur. Uzaktan muma benzer! Uzun süre bozulmadığı için eskiden yola çıkanlar yanlarına alırdı.
+oku: ლუკას პირველი სადილი = Lukaʼnın ilk yemeği
+oku: გუშინ დედა ავად იყო, ამიტომ ლუკამ სადილი თვითონ მოამზადა. = Dün annesi hastaydı, bu yüzden yemeği Luka kendisi hazırladı.
+oku: ჯერ კარტოფილი გაფცქვნა. დიდი კარტოფილი ძალიან პატარა გახდა! = Önce patates soydu. Kocaman patates küçücük oldu!
+oku: მერე სუპი მოხარშა, მაგრამ წყალი დაავიწყდა. = Sonra çorba pişirdi ama suyu unuttu.
+oku: ზურამ იატაკზე ფქვილი მოაყარა და თქვა: „თოვს!“ = Zura yere un serpti ve “Kar yağıyor!” dedi.
+oku: ბოლოს ლუკამ პური დაჭრა, ყველი და პომიდორი დადო და დედას მიუტანა. = Sonunda Luka ekmek kesti, peynirle domates koydu ve annesine götürdü.
+oku: „ეს ჩემს ცხოვრებაში ყველაზე გემრიელი სადილია!“ – თქვა დედამ და სამზარეულოში არ შევიდა. = “Bu, hayatımın en lezzetli yemeği!” dedi annesi ve mutfağa girmedi.
+soz: გახდა = oldu, ... hâline geldi
+soz: დაავიწყდა = unuttu (o)
+soz: იატაკი = yer, döşeme
+soz: მიუტანა = ona götürdü
+yanlis: {ლუკა სადილი მოამზადა.}|{ლუკამ სადილი მოამზადა.}|Kısa geçmişte yapan {-მ} alır.
+anlat: Yazma görevi: Sevdiğin bir yemeğin tarifini altı adımda yaz. En az üç ölçü ve bir yasak ({ნუ ...}) olsun.
+[dene]
+sec|Anne neden mutfağa girmedi?|darmadağın olduğunu tahmin ettiği için|uyuduğu için;mutfağı temiz olduğu için;Luka kapattığı için|Yer un içinde, tencerede su yok!
+sec|“Soğan doğranır.” tarifte nasıl çevrilir?|{ხახვი დაჭერით.}|{ხახვს ვჭრი.};{ხახვმა დაჭრა.};{ხახვი დაიჭრა გუშინ.}|Gürcüce tarif “siz” emriyle
+sirala|“Ninem her şeyi göz kararı ölçer.”|{ბებიაჩემი ყველაფერს თვალით ზომავს.}|{თვალში}|Araç: {-ით}
+yaz|“Tuz” sözcüğünü Gürcüce yaz.|{მარილი}||{მა-რი-ლი}
+dinle|{ღუმელი გამორთე!}|Fırını kapat!|Fırını yak!;Fırına koy!;Fırını temizle!|{გამორთე} kapat demektir.
+[test]
+sec|“Lukaʼnın unuttuğu” neydi?|su|tuz;patates;ekmek|{წყალი დაავიწყდა}
+sirala|“Hamura biraz su ekleyin.”|{ცომს ცოტა წყალი დაამატეთ.}|{წყალს}|Eklenen şey ek almaz.
+dinle|{ერთი მუჭა ნიგოზი აიღეთ.}|Bir avuç ceviz alın.|Bir kilo ceviz alın.;Cevizleri kırın.;Cevizi eve götürün.|{მუჭა} avuç demektir.
+sec|Çurçhela neye batırılarak yapılır?|üzüm şırasına|bala;süte;çikolataya|Kültür kutusunda anlatıldı.
+yaz|“Kaşık” sözcüğünü Gürcüce yaz.|{კოვზი}||{კოვ-ზი}
+sec|Boşluğa ne gelir? {ჩაის შაქარი კოვზ___ დაუმატე.}|{ით}|{ში};{ზე};{ს}|“Kaşıkla”
+sec|Boşluğa ne gelir? {თუ სუპი უმარილოა, ცოტა მარილი ___.}|{დაამატე}|{დაასხი};{გაფცქვენი};{გამორთე}|Tuz eklenir.
+esle|Yiyeceği pişirme yoluyla eşleştir.|{სუპი}={მოხარშეთ};{კვერცხი}={შეწვით};{პური}={გამოაცხვეთ};{სალათი}={აურიეთ}||{შეწვით} kızartın demektir.
+
+@@
+sec|Boşluğa ne gelir? {დაამატეთ ორი ჭიქა ___.}|{წყალი}|{წყალს};{წყლის};{წყლით}|Ölçüden sonra ad ek almaz.
+dinle|{ნუ გამორთავ, ჯერ მზად არ არის!}|Kapatma, daha hazır değil!|Kapat, artık hazır!;Açma, daha sıcak!;Bekleme, hazır!|{ნუ} yasak bildirir.
+sirala|“Peyniri büyük rendeyle rendeleyin.”|{ყველი დიდი სახეხით გახეხეთ.}|{სახეხში}|Araç: {-ით}
+sec|{გატყდა} ne demektir?|kırıldı|kırdı;yandı;soğudu|{გატეხა} kırdı demektir.
+yaz|“Tencere” sözcüğünü Gürcüce yaz.|{ქვაბი}||{ქვა-ბი}

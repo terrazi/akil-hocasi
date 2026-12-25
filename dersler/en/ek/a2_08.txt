@@ -1,0 +1,286 @@
+@ 1
+tablo: {will} biçimleri|Olumlu;Olumsuz;Soru|{I'll come};{I won't come};{Will I come?}|{She'll come};{She won't come};{Will she come?}|{They'll come};{They won't come};{Will they come?}
+anlat: Kısa yanıtlar: {Yes, I will. / No, I won't.} Öneride bulunurken {Shall I ...?} (… -eyim mi?) ve {Shall we ...?} (… -elim mi?) kullanılır.
+anlat: Gelecek zaman sözcükleri: {tomorrow, next week, in two days, soon, one day}. {In two days} “iki gün sonra” demektir, “iki günde” değil!
+yanlis: {She will comes.}|{She will come.}|{Will} ardından yalın fiil
+yanlis: {I will to help you.}|{I'll help you.}|{Will} ardından {to} gelmez.
+soz: soon = yakında, birazdan
+soz: one day = bir gün
+soz: next month = gelecek ay
+soz: in two days = iki gün sonra
+soz: Shall we ...? = ... -elim mi?
+soz: definitely = kesinlikle
+soz: hope = ummak
+soz: future = gelecek
+orn: Shall we have lunch in the garden? = Öğle yemeğini bahçede yiyelim mi?
+orn: The train will arrive in ten minutes. = Tren on dakika sonra gelecek.
+orn: I hope you'll like it. = Umarım beğenirsin.
+orn: One day I'll live by the sea. = Bir gün deniz kıyısında yaşayacağım.
+kon: Priya: What will the world be like in a hundred years? = Yüz yıl sonra dünya nasıl olacak?
+kon: Ravi: Robots will do all the work. = Bütün işi robotlar yapacak.
+kon: Priya: Will they bake bread too? = Ekmek de pişirecekler mi?
+kon: Ravi: Definitely. = Kesinlikle.
+kon: Priya: And what will we do? = Peki biz ne yapacağız?
+kon: Ravi: We'll eat it. = Onu yiyeceğiz.
+kon: Priya: I like the future! = Geleceği sevdim!
+soz: world = dünya|foto/1f30d
+soz: robot = robot|foto/1f916
+[dene]
+sec|{She will ___ tomorrow.}|{arrive}|{arrives};{to arrive};{arriving}|{Will} + yalın fiil
+sec|{in two days} ne demektir?|iki gün sonra|iki gündür;iki gün önce;iki günde bir|Gelecek zaman sözcüğü
+[test]
+sirala|“Umarım bu kitabı beğenirsin.”|{I hope you'll like this book.}|{liked}|{I hope} + {will}
+esle|Soruyu kısa yanıtla eşleştir.|{Will she come?}={Yes, she will.};{Will you help me?}={Of course I will.};{Shall we go?}={Yes, let's go.};{Will it rain?}={No, it won't.}||Kısa yanıtlar
+dinle|{I won't be late.}|Geç kalmayacağım.|Geç kalacağım.;Geç kalmak istiyorum.;Geç kaldım.|{Won't}: olumsuz
+
+@ 2
+tablo: Hangisi?|Durum;Kalıp;Örnek|şimdi karar verdim;{will};{I'll have the soup.}|önceden karar verdim;{going to};{I'm going to learn Spanish.}|saati belli, ayarlandı;{am / is / are ...-ing};{I'm seeing the dentist at three.}|tarife, zaman çizelgesi;geniş zaman;{The train leaves at six.}
+anlat: Ajandanda yazan işler için şimdiki zaman kullanılır: {We're flying to Rome on Friday.} Türkçede de “Cuma günü Romaʼya uçuyoruz” deriz.
+yanlis: {The film will starts at eight.}|{The film starts at eight.}|Program ve tarife: geniş zaman
+yanlis: {I'm go to visit my aunt.}|{I'm going to visit my aunt.}|{be going to} + fiil
+soz: diary = ajanda; günlük
+soz: arrange = ayarlamak
+soz: appointment = randevu (doktor, kuaför)
+soz: fly – flew = uçmak – uçtu
+soz: decide = karar vermek
+soz: cancel = iptal etmek
+soz: change my mind = fikrimi değiştirmek
+orn: I've got an appointment at half past two. = Saat iki buçukta randevum var.
+orn: They're getting married in June. = Haziranda evleniyorlar.
+orn: I was going to call you, but I forgot. = Seni arayacaktım ama unuttum.
+orn: The last bus leaves at eleven. = Son otobüs on birde kalkıyor.
+soz: get married = evlenmek
+kon: Tina: I've decided! I'm going to run a marathon. = Karar verdim! Maraton koşacağım.
+kon: Betty: When? = Ne zaman?
+kon: Tina: In April. I'm starting tomorrow at six. = Nisanda. Yarın altıda başlıyorum.
+kon: Betty: Six in the evening? = Akşam altıda mı?
+kon: Tina: In the morning! = Sabah altıda!
+kon: Betty: Look, it's going to snow tonight. = Bak, bu gece kar yağacak.
+kon: Tina: ... Then I'll start on Monday. = ... O zaman pazartesi başlarım.
+soz: marathon = maraton
+[dene]
+sec|Ajandanda yazıyor: Dişçi, 15.00. Ne dersin?|{I'm seeing the dentist at three.}|{I'll maybe see the dentist.};{I see the dentist yesterday.};{I saw the dentist at three.}|Ayarlanmış iş
+sec|Tina neden fikrini değiştirdi?|Kar yağacak.|Hastalandı.;Ayakkabısı yok.;Betty istemedi.|{it's going to snow tonight}
+[test]
+sirala|“Son otobüs on birde kalkıyor.”|{The last bus leaves at eleven.}|{will}|Tarife: geniş zaman
+esle|Durumu cümleyle eşleştir.|şimdi karar={I'll take this one.};önceden plan={I'm going to buy a bike.};tarife={The shop opens at nine.};ajanda={I'm meeting Kay at four.}||Dört gelecek
+dinle|{I've changed my mind.}|Fikrimi değiştirdim.|Aklıma bir şey geldi.;Param bozuldu.;Yerimi değiştirdim.|{Mind} akıl, fikir
+
+@ 3
+tablo: Koşul ve sonuç|{If ...};{... will ...}|{If you're hungry,};{I'll make a sandwich.}|{If we don't hurry,};{we'll miss the train.}|{If it's sunny,};{we'll go to the beach.}|{If she calls,};{tell her I'm out.}
+anlat: {When} ile {if} karışmasın: {When I get home} “eve varınca” (kesin varacağım), {If I get home early} “eve erken varırsam” (belki). İkisinden sonra da {will} gelmez!
+anlat: {Unless} “-medikçe” demektir: {We'll miss it unless we run.} Koşmazsak kaçırırız.
+yanlis: {If it will rain, we'll stay in.}|{If it rains, we'll stay in.}|{If} bölümünde {will} yok
+yanlis: {When I will arrive, I'll call you.}|{When I arrive, I'll call you.}|{When} bölümünde de {will} yok
+soz: when = -ince, -diği zaman
+soz: unless = -medikçe, -mezse
+soz: stay in = evde kalmak, dışarı çıkmamak
+soz: in case = olur diye, -e karşı
+soz: umbrella = şemsiye|foto/2602
+soz: win – won = kazanmak – kazandı
+soz: lose – lost = kaybetmek, yenilmek – kaybetti
+orn: When I arrive, I'll send you a message. = Varınca sana mesaj atarım.
+orn: Take an umbrella in case it rains. = Yağmur yağar diye şemsiye al.
+orn: We won't win unless we practise. = Alıştırma yapmazsak kazanamayız.
+orn: If you can't find it, ask me. = Bulamazsan bana sor.
+soz: practise = alıştırma yapmak
+kon: Joe: If I tidy my room, will you give me ten pounds? = Odamı toplarsam bana on sterlin verir misin?
+kon: Gran: If you tidy your room, I'll give you a biscuit. = Odanı toplarsan sana bir bisküvi veririm.
+kon: Joe: And if I tidy the whole house? = Ya bütün evi toplarsam?
+kon: Gran: Then I'll call the doctor! = O zaman doktor çağırırım!
+soz: whole = bütün, tüm
+[dene]
+sec|{If it ___, we'll play inside.}|{rains}|{will rain};{rained};{raining}|{If} + geniş zaman
+sec|“Eve varınca” (kesin) hangisidir?|{when I get home}|{if I will get home};{unless I get home};{when I will get home}|Kesin olan için {when}
+[test]
+sirala|“Yağmur yağar diye şemsiye al.”|{Take an umbrella in case it rains.}|{will}|{In case} + geniş zaman
+esle|Koşulu sonuçla eşleştir.|{If you're tired,}={go to bed.};{If you're thirsty,}={drink some water.};{If you're cold,}={put on a jumper.};{If you're lost,}={ask somebody.}||Dört öğüt
+dinle|{When I arrive, I'll call you.}|Varınca seni ararım.|Aradığında varmıştım.;Varırsan beni ara.;Geldiğimde aradın.|{When} -ince
+
+@ 4
+tablo: Gezi hazırlığı|İş;İngilizcesi|bilet almak;{book the tickets}|bavul hazırlamak;{pack a suitcase}|pasaport;{take your passport}|otele yerleşmek;{check in}|otelden ayrılmak;{check out}
+anlat: İkinci plan: Galler. Can, Lucy ve May hala hafta sonunu orada geçirecek. Kim ne istiyor, dikkat et.
+oku: A weekend in Wales = Gallerʼde bir hafta sonu
+oku: On Friday evening Aunt May is driving us to Wales. We're staying on a farm! = Cuma akşamı May hala bizi arabayla Gallerʼe götürüyor. Bir çiftlikte kalacağız!
+oku: On Saturday morning we're going to take the little train up Snowdon, the highest mountain in Wales. = Cumartesi sabahı küçük trenle Gallerʼin en yüksek dağı Snowdonʼa çıkacağız.
+oku: If the weather is bad, the train won't go to the top. = Hava kötü olursa tren tepeye kadar gitmeyecek.
+oku: In the afternoon we'll visit Caernarfon Castle and count its towers. = Öğleden sonra Caernarfon Kalesiʼni gezip kulelerini sayacağız.
+oku: Lucy wants to learn ten Welsh words. Aunt May wants to sleep. = Lucy on Galce sözcük öğrenmek istiyor. May hala uyumak istiyor.
+oku: On Sunday we'll have breakfast with the farmer's sheep. I hope they won't eat mine! = Pazar günü çiftçinin koyunlarıyla kahvaltı edeceğiz. Umarım benimkini yemezler!
+soz: farm = çiftlik|foto/1f69c
+soz: Wales = Galler
+soz: Welsh = Galce; Galli
+soz: the highest = en yüksek
+soz: top = tepe, en üst
+soz: tower = kule
+soz: farmer = çiftçi
+soz: pack = bavul hazırlamak
+yanlis: {We'll stay in a farm.}|{We'll stay on a farm.}|“Çiftlikte”: {on a farm}
+orn: Don't forget to pack your toothbrush! = Diş fırçanı bavula koymayı unutma!
+orn: We booked the tickets last month. = Biletleri geçen ay aldık.
+soz: book = yer ayırtmak
+[dene]
+sec|Hava kötü olursa ne olacak?|Tren tepeye çıkmayacak.|Eve dönecekler.;Kaleye gitmeyecekler.;Çiftlik kapanacak.|{the train won't go to the top}
+sec|May hala ne istiyor?|uyumak|Galce öğrenmek;dağa tırmanmak;koyunları beslemek|{Aunt May wants to sleep.}
+[test]
+sirala|“Biletleri geçen ay aldık.”|{We booked the tickets last month.}|{next}|Geçmiş: {booked}
+sec|{We're staying ___ a farm.}|{on}|{in};{to};{into}|{on a farm}
+dinle|{We'll visit the castle in the afternoon.}|Öğleden sonra kaleyi gezeceğiz.|Kaleyi sabah gezdik.;Öğleden sonra dinleneceğiz.;Kale öğleden sonra kapalı.|{Will} + {visit}
+
+@ 5
+tablo: Not ve mesaj dili|Türkçe;İngilizcesi|... için teşekkürler;{Thanks for ...-ing}|lütfen ... unutma;{Please don't forget to ...}|bir şey olursa;{If you need anything, ...}|döneceğim;{I'll be back on ...}|sevgiler;{Love, / Best wishes,}
+anlat: Yakınlara {Love,} ya da {Lots of love,}; tanıdıklara {Best wishes,}; resmî yazıda {Yours sincerely,} yazılır.
+yanlis: {Please don't forget feed the fish.}|{Please don't forget to feed the fish.}|{Forget to} + fiil
+yanlis: {Thank you for look after him.}|{Thank you for looking after him.}|{For} ardından {-ing}
+oku: Hi Billy, = Merhaba Billy,
+oku: Thank you for your note. Shark is fine. He's still two centimetres long. = Notun için teşekkürler. Köpekbalığı iyi. Boyu hâlâ iki santimetre.
+oku: I sang to him on Monday, but he didn't dance. He hid behind the plant. = Pazartesi ona şarkı söyledim ama dans etmedi. Bitkinin arkasına saklandı.
+oku: On Tuesday I played some jazz and he swam round and round for an hour! = Salı günü biraz caz çaldım, bir saat boyunca döne döne yüzdü!
+oku: So I'm going to buy him a tiny saxophone. (I'm joking!) = Bu yüzden ona minicik bir saksofon alacağım. (Şaka yapıyorum!)
+oku: Have a great holiday. We won't miss you. We're too busy dancing. = Tatilin güzel geçsin. Seni özlemeyeceğiz. Dans etmekten vaktimiz yok.
+oku: Lots of love, Aunt Jo = Çok sevgiler, Jo teyze
+soz: note = not
+soz: plant = bitki|foto/1fab4
+soz: tiny = minicik
+soz: I'm joking! = Şaka yapıyorum!
+soz: be back = dönmek, geri gelmek
+soz: Best wishes = En iyi dileklerle
+soz: miss = özlemek; kaçırmak
+orn: I'll be back on Sunday evening. = Pazar akşamı döneceğim.
+orn: If you need anything, just call me. = Bir şeye gereksinimin olursa beni araman yeter.
+soz: anything = herhangi bir şey
+[dene]
+sec|Köpekbalığı hangi müziği sevdi?|caz|Jo teyzenin şarkısını;opera;rock|{I played some jazz}
+sec|{Thank you for ___ me.}|{helping}|{help};{to help};{helped}|{For} + {-ing}
+[test]
+sirala|“Pazar akşamı döneceğim.”|{I'll be back on Sunday evening.}|{in}|Gün adıyla {on}
+esle|Kapanışı kişiyle eşleştir.|{Lots of love,}=ninene;{Best wishes,}=komşuna;{Yours sincerely,}=banka müdürüne;{See you!}=sınıf arkadaşına||Kime ne yazılır?
+dinle|{Please don't forget to feed the cat.}|Lütfen kediyi beslemeyi unutma.|Kediyi beslediğin için sağ ol.;Kediyi unuttun mu?;Kedi yemeğini bitirdi.|{Feed} beslemek
+
+@ 6
+tablo: Birleşik Krallıkʼın dört ülkesi|Ülke;Başkent;Çiçeği|{England};{London};{rose} (gül)|{Scotland};{Edinburgh};{thistle} (devedikeni)|{Wales};{Cardiff};{daffodil} (nergis)|{Northern Ireland};{Belfast};{shamrock} (yonca)
+anlat: Bütün Britanyalılar İngiliz değildir! İskoçyalıya {English} demek onu üzebilir; {Scottish} ya da {British} de. Gallerli {Welsh}, Kuzey İrlandalı {Northern Irish} olur.
+yanlis: {Edinburgh is in England.}|{Edinburgh is in Scotland.}|Dört ayrı ülke, tek krallık
+soz: thistle = devedikeni
+soz: rose = gül|foto/1f339
+soz: unicorn = tek boynuzlu at
+soz: legend = söylence, efsane
+soz: British = Britanyalı
+soz: clan = İskoç boyu, aile topluluğu
+soz: tartan = ekose kumaş
+orn: Every clan has its own tartan. = Her boyun kendi ekosesi vardır.
+orn: Would you like to try haggis? = Haggis denemek ister misin?
+orn: The Highlands are beautiful in autumn. = Yaylalar sonbaharda çok güzeldir.
+orn: Scottish people are famous for their stories. = İskoçlar öyküleriyle ünlüdür.
+kon: Can: What are you going to do at Hogmanay? = Hogmanayʼda ne yapacaksınız?
+kon: Mrs Reid: We'll visit our neighbours after midnight. = Gece yarısından sonra komşularımızı ziyaret edeceğiz.
+kon: Can: After midnight? Won't they be asleep? = Gece yarısından sonra mı? Uyumuyor olacaklar mı?
+kon: Mrs Reid: No! The first visitor brings good luck. = Hayır! İlk konuk uğur getirir.
+kon: Can: What will you take? = Ne götüreceksiniz?
+kon: Mrs Reid: A piece of coal, some bread and a cake. = Bir parça kömür, biraz ekmek ve bir kek.
+kon: Can: I'll be home all night. Please bring the cake to me first! = Ben bütün gece evdeyim. Keki lütfen önce bana getirin!
+soz: midnight = gece yarısı
+soz: visitor = konuk, ziyaretçi
+soz: good luck = şans, uğur
+soz: coal = kömür
+kultur: Yeni yılda eve ilk giren konuğa İskoçyaʼda {first-foot} denir. Kömür evin sıcak, ekmek sofranın dolu olması dileğidir. Gece yarısı el ele tutuşup {Auld Lang Syne} söylenir; sözlerini 1788ʼde İskoç ozanı Robert Burns yazıya geçirmiştir.
+[dene]
+sec|Gallerʼin başkenti hangisidir?|{Cardiff}|{Belfast};{Edinburgh};{London}|{Wales – Cardiff}
+sec|Hogmanayʼda ilk konuk ne getirir?|uğur|kar;gürültü;çiçek|{The first visitor brings good luck.}
+[test]
+esle|Ülkeyi başkentiyle eşleştir.|{England}={London};{Scotland}={Edinburgh};{Wales}={Cardiff};{Northern Ireland}={Belfast}||Dört ülke, dört başkent
+sec|Edinburghʼlu biri kendine ne demez?|{English}|{Scottish};{British};{a Scot}|İskoçya, İngiltere değildir.
+dinle|{We'll visit our neighbours after midnight.}|Gece yarısından sonra komşularımızı ziyaret edeceğiz.|Komşularımız gece yarısı geldi.;Gece yarısına kadar uyuyacağız.;Komşularımız öğleden sonra gelecek.|{Midnight} gece yarısı
+
+@ 7|Yazma|On yıl sonraki bana mektup
+anlat: Selin on yıl sonraki kendisine bir mektup yazdı. Oku, sonra sen de kendi mektubunu yaz ve sakla!
+oku: Dear Future Me, = Sevgili gelecekteki ben,
+oku: Hello from the past! I'm ten years younger than you, so please be nice. = Geçmişten merhaba! Senden on yaş küçüğüm, bu yüzden lütfen nazik ol.
+oku: I think you'll be a scientist. You'll probably have a lab with a coffee machine. = Sanırım bilim insanı olacaksın. Büyük olasılıkla kahve makineli bir laboratuvarın olacak.
+oku: Will you still play the violin? If you don't, please start again. = Hâlâ keman çalıyor olacak mısın? Çalmıyorsan lütfen yeniden başla.
+oku: I promise I'll study hard this year, so you won't be angry with me. = Söz veriyorum, bu yıl çok çalışacağım; böylece bana kızmayacaksın.
+oku: And one more thing: where did I put my blue pen? You'll know the answer! = Bir şey daha: Mavi kalemimi nereye koymuştum? Yanıtını sen bilirsin!
+oku: Love, You = Sevgiler, Sen
+soz: past = geçmiş
+soz: scientist = bilim insanı|foto/1f52c
+soz: lab = laboratuvar
+soz: violin = keman|foto/1f3bb
+soz: study hard = çok çalışmak (ders)
+soz: still = hâlâ
+soz: again = yeniden, yine
+tablo: Ne kadar eminim?|Kesinlik;Söz|yüzde 100;{I'll definitely ...}|yüzde 80;{I'll probably ...}|yüzde 50;{Maybe I'll ... / Perhaps I'll ...}|yüzde 20;{I probably won't ...}|yüzde 0;{I definitely won't ...}
+anlat: Yere dikkat: {I'll probably go} (olumluda {will}ʼden sonra) ama {I probably won't go} (olumsuzda {won't}ʼtan önce).
+yanlis: {I will be probably late.}|{I'll probably be late.}|{will} + {probably} + fiil
+orn: I'll probably be late tonight. = Bu akşam büyük olasılıkla geç kalacağım.
+orn: She probably won't come. = Büyük olasılıkla gelmeyecek.
+orn: Maybe we'll meet again one day. = Belki bir gün yine karşılaşırız.
+kon: Dad: Where will you live in ten years? = On yıl sonra nerede yaşayacaksın?
+kon: Ella: In a big house near the sea. = Deniz kenarında büyük bir evde.
+kon: Dad: That's wonderful! With whom? = Harika! Kiminle?
+kon: Ella: With my dog. = Köpeğimle.
+kon: Dad: And your mum and me? = Ya annenle ben?
+kon: Ella: You'll live next door. I'll need somebody to cook! = Siz yan evde yaşayacaksınız. Yemek yapacak biri gerekecek!
+soz: next door = yan evde, bitişikte
+anlat: Yazma görevi: {Dear Future Me} diye başla. Üç tahmin ({I think you'll ...}), iki söz ({I promise I'll ...}) ve bir soru ({Will you still ...?}) yaz. Bir zarfa koy, üstüne açılacağı yılı yaz.
+[dene]
+sec|Selin neyi bulamıyor?|mavi kalemini|kemanını;defterini;mektubunu|{where did I put my blue pen?}
+sec|“Büyük olasılıkla gelmeyecek.” hangisidir?|{She probably won't come.}|{She won't probably comes.};{She will probably not to come.};{She probably won't comes.}|{probably won't} + yalın fiil
+sirala|“Belki bir gün yine karşılaşırız.”|{Maybe we'll meet again one day.}|{met}|{Will} + {meet}
+yaz|“Gelecek” sözcüğünü İngilizce yaz.|{future}||{fu-ture}, “fyuuçır” diye okunur.
+dinle|{I'll definitely be there.}|Kesinlikle orada olacağım.|Belki orada olurum.;Orada değildim.;Oraya hiç gitmem.|{Definitely} kesinlikle
+[test]
+sec|Hangisi daha kesindir?|{I'll definitely go.}|{I'll probably go.};{Maybe I'll go.};{I think I'll go.}|Yüzde 100
+sec|Ellaʼya göre anne ve babası nerede yaşayacak?|yan evde|aynı evde;başka şehirde;deniz ötesinde|{You'll live next door.}
+sirala|“Bu akşam büyük olasılıkla geç kalacağım.”|{I'll probably be late tonight.}|{am}|{will} + {probably} + {be}
+dinle|{Will you still play the violin?}|Hâlâ keman çalıyor olacak mısın?|Kemanı kim çaldı?;Keman çalmayı seviyor musun?;Kemanını sattın mı?|{Still} hâlâ
+esle|Kesinliği sözle eşleştir.|%100={definitely};%80={probably};%50={maybe};%0={definitely not}||Ne kadar eminsin?
+yaz|“Söz vermek” fiilini İngilizce yaz.|{promise}||{prom-ise}
+sec|Selin bu yıl için ne söz veriyor?|çok çalışacağına|kahve içmeyeceğine;keman alacağına;erken kalkacağına|{I'll study hard this year}
+sec|{I ___ go. I don't like boats.}|{definitely won't}|{will definitely};{probably will};{maybe}|İstemediği belli!
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özeti oku. Sonra gelecek hafta sonu için üç İngilizce cümle kur: bir plan, bir koşul, bir söz.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Anlık karar, söz;{I'll help you.}|Plan;{I'm going to learn Spanish.}|Ajanda;{I'm meeting Kay at four.}|Koşul;{If it rains, we'll stay in.}|-ince;{When I arrive, I'll call.}|Olasılık;{I'll probably ...}
+anlat: Türkçe “Gelince ararım” cümlesinde gelecek eki yoktur, İngilizcede ise ikinci bölüme {will} gerekir: {When I arrive, I'll call you.} Türkçe “-irim” gördüğünde sor: alışkanlık mı ({I call}), gelecek mi ({I'll call})?
+orn: I'll do it tomorrow. I promise! = Yarın yaparım. Söz!
+orn: If I have time, I'll help you with your homework. = Vaktim olursa ödevine yardım ederim.
+orn: When you see the sea, you'll forget the long road. = Denizi görünce uzun yolu unutursun.
+soz: forget – forgot = unutmak – unuttu
+kultur: İngilizlerin yılbaşı kararlarına {New Year's resolutions} denir: “Daha çok spor yapacağım, daha az şeker yiyeceğim ...” Şaka olarak “Yılbaşı kararı, 1 ocakta başlayıp 2 ocakta biten şeydir” derler!
+oku: The promise = Söz
+oku: "If you win the race, I'll dance in the street," Mr Cole told his daughter. = Bay Cole kızına “Yarışı kazanırsan sokakta dans edeceğim” dedi.
+oku: He wasn't worried. She was the smallest girl in the class. = Endişeli değildi. Kızı sınıfın en küçüğüydü.
+oku: On the day of the race it rained. The tall girls slipped in the mud. = Yarış günü yağmur yağdı. Uzun boylu kızlar çamurda kaydı.
+oku: The smallest girl ran slowly and carefully, and she won! = En küçük kız yavaş ve dikkatli koştu, sonunda kazandı!
+oku: That evening the whole street came to their windows. = O akşam bütün sokak pencerelere çıktı.
+oku: Mr Cole danced for ten minutes with his ladder. A promise is a promise. = Bay Cole merdiveniyle on dakika dans etti. Söz sözdür.
+soz: race = yarış
+soz: worried = endişeli, kaygılı
+soz: slip = kaymak
+soz: mud = çamur
+soz: carefully = dikkatle
+soz: ladder = merdiven (taşınır)
+yanlis: {If you will win, I'll dance.}|{If you win, I'll dance.}|{If} bölümünde {will} yok
+anlat: Yazma görevi: Birine verdiğin (ya da sana verilen) bir sözün öyküsünü altı cümleyle yaz. En az bir {If ... will ...} cümlesi olsun.
+[dene]
+sec|Küçük kız nasıl kazandı?|dikkatli koştuğu için|en hızlısı olduğu için;ötekiler gelmediği için;babası yardım ettiği için|{ran slowly and carefully}
+sec|“Gelince ararım.” hangisidir?|{When I arrive, I'll call.}|{When I'll arrive, I call.};{If I will arrive, I'll call.};{When I arrive, I called.}|{When} bölümünde {will} yok
+sirala|“Vaktim olursa sana yardım ederim.”|{If I have time, I'll help you.}|{had}|{If} + geniş zaman
+yaz|“Eğer” sözcüğünü İngilizce yaz.|{if}||İki harf
+dinle|{A promise is a promise.}|Söz sözdür.|Söz verdin mi?;Sözünü unuttun.;Bir söz söyle.|{Promise} söz
+[test]
+sec|Bay Cole neyle dans etti?|merdiveniyle|kızıyla;şemsiyesiyle;komşusuyla|{danced ... with his ladder}
+sirala|“Yarışı kazanırsan sokakta dans edeceğim.”|{If you win the race, I'll dance in the street.}|{won}|{If} + geniş zaman
+dinle|{I was going to call you.}|Seni arayacaktım.|Seni aradım.;Beni arayacaktın.;Seni aramayacağım.|{was going to}: yapacaktı ama yapmadı
+sec|{Look out! You ___ fall!}|{are going to}|{will to};{go to};{going}|Gözle görülen tehlike
+yaz|“Yarın” sözcüğünü İngilizce yaz.|{tomorrow}||Bir {m}, iki {r}
+sec|{New Year's resolutions} nedir?|yılbaşı kararları|yılbaşı armağanları;yeni yıl şarkıları;yılbaşı yemeği|Kültür kutusunda anlatıldı.
+esle|İki yarıyı birleştir.|{If you're late,}={I'll wait for you.};{When it gets dark,}={we'll see the stars.};{If the shop is closed,}={we'll come back tomorrow.};{When she's older,}={she'll be a doctor.}||{If} ve {when}
+sec|{We won't win ___ we practise.}|{unless}|{if};{when};{because}|{Unless} -medikçe
+
+@@
+sec|{I think it ___ tomorrow.}|{will snow}|{snowed};{will snows};{snowing}|{Will} + yalın fiil
+dinle|{Shall we go to the cinema?}|Sinemaya gidelim mi?|Sinemaya gittik mi?;Sinemaya gidiyorlar.;Sinema nerede?|{Shall we ...?} öneri
+sirala|“Koşmazsak treni kaçırırız.”|{We'll miss the train if we don't run.}|{won't}|{If} bölümünde geniş zaman
+sec|{appointment} ne demektir?|randevu|nokta;anlaşma;ayrılık|{an appointment with the doctor}
+yaz|“Ummak” fiilini İngilizce yaz.|{hope}||{e} okunmaz: “houp”

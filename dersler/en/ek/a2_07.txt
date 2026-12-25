@@ -1,0 +1,292 @@
+@ 1
+tablo: Hangi fiil?|{be};{have got};{wear}|{She's tall.};{She's got blue eyes.};{She wears glasses.}|{He's slim.};{He's got a beard.};{He wears a hat.}|{They're young.};{They've got red hair.};{They wear uniforms.}
+anlat: Yaş söylerken kibar ol: {old} yerine {elderly} (yaşlı, saygılı), {middle-aged} (orta yaşlı), {in his twenties} (yirmili yaşlarında). {Fat} kabadır; {well-built} (iri yapılı) daha naziktir.
+yanlis: {She has got tall.}|{She is tall.}|Boy için {be}
+yanlis: {His hairs are black.}|{His hair is black.}|{Hair} sayılmaz.
+soz: elderly = yaşlı (saygılı)
+soz: middle-aged = orta yaşlı
+soz: in her twenties = yirmili yaşlarında (kadın)
+soz: well-built = iri yapılı, kaslı
+soz: bald = kel
+soz: wavy hair = dalgalı saç
+soz: fringe = kâkül
+soz: twins = ikizler
+orn: My uncle is bald, but he's got a long beard. = Amcam kel ama uzun sakalı var.
+orn: The new teacher is in her thirties. = Yeni öğretmen otuzlu yaşlarında.
+orn: She's got short wavy hair with a fringe. = Kısa, dalgalı, kâküllü saçı var.
+orn: An elderly man with a stick helped me. = Bastonlu yaşlı bir adam bana yardım etti.
+soz: stick = baston; sopa, çubuk
+kon: Zoe: I'm meeting my pen friend at the station. = İstasyonda mektup arkadaşımla buluşacağım.
+kon: Mum: What does she look like? = Görünüşü nasıl?
+kon: Zoe: She's tall, with long dark hair. = Uzun boylu, uzun koyu saçlı.
+kon: Mum: There's a tall girl with long dark hair. = Orada uzun boylu, uzun koyu saçlı bir kız var.
+kon: Zoe: And there. And there! = Orada da. Orada da!
+kon: Mum: Oh dear. It's a volleyball team! = Eyvah. Bu bir voleybol takımı!
+kon: Zoe: Look! That one's holding a sign: "ZOE, I'M NOT TALL. SORRY!" = Bak! Şu elinde bir yazı tutuyor: “ZOE, UZUN BOYLU DEĞİLİM. KUSURA BAKMA!”
+soz: sign = işaret, levha, yazı
+soz: hold = tutmak
+soz: team = takım
+[dene]
+sec|{He ___ a beard and glasses.}|{has got}|{is};{is got};{wears got}|Sakal için {have got}
+sec|Mektup arkadaşı gerçekte nasıl?|kısa boylu|uzun boylu;kel;voleybolcu|{I'M NOT TALL.}
+[test]
+esle|Karşıtını bul.|{tall}={short};{old}={young};{curly}={straight};{fair}={dark}||Görünüşün karşıtları
+sirala|“Yeni öğretmen otuzlu yaşlarında.”|{The new teacher is in her thirties.}|{has}|Yaş için {be}
+dinle|{My uncle is bald.}|Amcam kel.|Amcam uzun boylu.;Amcam bıyıklı.;Amcam cesur.|{Bald} kel, {bold} cesur
+
+@ 2
+tablo: Üç soru, üç yanıt|Soru;Neyi sorar?;Yanıt|{What's he like?};huy;{He's friendly.}|{What does he look like?};görünüş;{He's tall and slim.}|{What does he like?};zevk;{He likes football.}
+anlat: Hava, yemek ve yerler için de {What's it like?} sorulur: {What's the weather like?} Hava nasıl? {What's your new school like?} Yeni okulun nasıl?
+anlat: {Look} + sıfat “... görünüyor” demektir: {You look tired.} Adla ise {look like} gelir: {You look like a film star!}
+yanlis: {How is your new teacher like?}|{What is your new teacher like?}|{Like} ile {what} kullanılır.
+yanlis: {You look like tired.}|{You look tired.}|Sıfattan önce {like} yok
+soz: look tired = yorgun görünmek
+soz: sound = kulağa ... gelmek
+soz: smell = kokmak
+soz: feel = hissetmek
+soz: friendly = cana yakın
+soz: strict = sert, kuralcı
+soz: just like = tıpkı ... gibi
+orn: What's the food like? = Yemekler nasıl?
+orn: That sounds interesting! = Kulağa ilginç geliyor!
+orn: You look just like your grandfather. = Tıpkı dedene benziyorsun.
+orn: The kitchen smells like chocolate. = Mutfak çikolata gibi kokuyor.
+kon: Sofia: What's my new part like? = Yeni rolüm nasıl bir rol?
+kon: Director: She's kind, brave and very clever. = İyi yürekli, cesur ve çok zeki.
+kon: Sofia: Wonderful! What does she look like? = Harika! Görünüşü nasıl?
+kon: Director: She's green. = Yeşil.
+kon: Sofia: Green?! = Yeşil mi?!
+kon: Director: She's a frog. But a very kind one! = Bir kurbağa. Ama çok iyi yürekli bir kurbağa!
+soz: part = rol; bölüm
+soz: brave = cesur
+soz: frog = kurbağa|foto/1f438
+soz: director = yönetmen
+[dene]
+sec|Huyunu sormak için ne dersin?|{What's she like?}|{What does she like?};{How does she like?};{What does she look?}|{What is ... like?}
+sec|{You look ___.}|{happy}|{like happy};{happily like};{likes happy}|{look} + sıfat
+[test]
+esle|Soruyu yanıtla eşleştir.|{What's she like?}={She's kind.};{What does she look like?}={She's got red hair.};{What does she like?}={She likes swimming.};{How is she?}={She's fine, thanks.}||Dört benzer soru
+sirala|“Tıpkı dedene benziyorsun.”|{You look just like your grandfather.}|{are}|Benzemek: {look like}
+dinle|{What's the weather like?}|Hava nasıl?|Havayı sever misin?;Hava ne zaman değişir?;Bugün hangi gün?|{What ... like?} nasıl?
+
+@ 3
+tablo: Sıfat sırası|Görüş;Büyüklük, yaş;Renk;Madde;Ad|{lovely};{small};{blue};{wool};{hat}|{nice};{big old};{brown};{wooden};{table}|{ugly};{new};{green};{plastic};{chair}|{beautiful};{long};{black};{silk};{scarf}
+anlat: Sıfatların arasına {and} konmaz: {a big old house}. Yalnız iki renk yan yana gelirse {and} gerekir: {a black and white cat}. Fiilden sonra da {and} gelir: {The house is big and old.}
+yanlis: {a red big ball}|{a big red ball}|Önce büyüklük, sonra renk
+yanlis: {a black white cat}|{a black and white cat}|İki renk arasında {and}
+soz: plastic = plastik
+soz: leather = deri
+soz: metal = metal
+soz: striped = çizgili
+soz: spotted = benekli
+soz: modern = modern, çağdaş
+soz: ancient = çok eski, antik
+orn: She was wearing a long striped scarf. = Uzun, çizgili bir atkı takıyordu.
+orn: I've lost a small black leather wallet. = Küçük siyah deri bir cüzdan kaybettim.
+orn: They live in a lovely little wooden house. = Çok hoş, küçük, ahşap bir evde yaşıyorlar.
+orn: He's got a black and white dog. = Siyah beyaz bir köpeği var.
+soz: wallet = cüzdan
+kon: Officer: What did you lose? = Ne kaybettiniz?
+kon: Billy: A big old brown leather suitcase. = Büyük, eski, kahverengi, deri bir bavul.
+kon: Officer: Is it this one? = Bu mu?
+kon: Billy: No, mine is uglier. = Hayır, benimki daha çirkin.
+kon: Officer: This one? = Bu mu?
+kon: Billy: Even uglier. = Daha da çirkin.
+kon: Officer: Sir ... are you sitting on it? = Beyefendi ... üstünde oturuyor olabilir misiniz?
+soz: suitcase = bavul
+soz: ugly – uglier = çirkin – daha çirkin
+[dene]
+sec|Hangi sıra doğrudur?|{a lovely old wooden house}|{a wooden old lovely house};{an old wooden lovely house};{a lovely wooden old house}|Görüş → yaş → madde
+sec|Billyʼnin bavulu nerede?|altında|evde;trende;memurun arkasında|{are you sitting on it?}
+[test]
+sirala|“Uzun, çizgili bir atkı takıyordu.”|{She was wearing a long striped scarf.}|{and}|Büyüklük, sonra desen
+sec|{a small ___ bag}|{black leather}|{leather black};{black and leather};{leather and black}|Renk → madde
+esle|Maddeyi eşyayla eşleştir.|{wooden}={table};{leather}={wallet};{silk}={scarf};{metal}={spoon}||Ne neden yapılır?
+
+@ 4
+tablo: Huy sıfatları ve karşıtları|Huy;Karşıtı|{polite};{impolite}|{patient};{impatient}|{honest};{dishonest}|{kind};{unkind}|{tidy};{untidy}|{friendly};{unfriendly}
+anlat: Sözcüğün başına {un-, im-, dis-} gelince anlam tersine döner. Hangisinin hangisini aldığı ezberlenir: {unhappy, impossible, dishonest}.
+anlat: Birini eleştirirken İngilizler genellikle yumuşatır: {He's a bit lazy} (biraz tembel), {She isn't very tidy} (pek düzenli değil).
+yanlis: {unpatient}|{impatient}|{p} önünde çoğunlukla {im-}
+yanlis: {He's a honest boy.}|{He's an honest boy.}|{h} okunmaz, bu yüzden {an}
+soz: impatient = sabırsız
+soz: dishonest = dürüst olmayan
+soz: unkind = kırıcı, kaba
+soz: tidy – untidy = düzenli – dağınık
+soz: confident = kendine güvenen
+soz: curious = meraklı
+soz: reliable = güvenilir
+soz: stubborn = inatçı
+orn: She's a bit shy, but very kind. = Biraz utangaç ama çok iyi yürekli.
+orn: Betty is reliable: she never forgets a promise. = Betty güvenilirdir: Verdiği sözü hiç unutmaz.
+orn: Don't be so impatient! = Bu kadar sabırsız olma!
+orn: My cat is curious about every box. = Kedim her kutuyu merak eder.
+kon: Mia: We have to describe ourselves in three words. = Kendimizi üç sözcükle anlatmamız gerekiyor.
+kon: Leo: Easy. Clever, funny ... = Kolay. Zeki, komik ...
+kon: Mia: And? = Ve?
+kon: Leo: Patient. = Sabırlı.
+kon: Mia: Leo, last week you opened a cake box in the lift! = Leo, geçen hafta asansörde pasta kutusunu açtın!
+kon: Leo: It was a very slow lift! = Çok yavaş bir asansördü!
+soz: describe = betimlemek, anlatmak
+soz: ourselves = kendimizi
+soz: lift = asansör
+[dene]
+sec|{patient} sözcüğünün karşıtı|{impatient}|{unpatient};{dispatient};{patientless}|{im-}
+sec|Leo hangi sözcüğe uymuyor?|sabırlı|komik;zeki;hepsine uyuyor|Pastayı asansörde açtı!
+[test]
+esle|Karşıtını bul.|{tidy}={untidy};{honest}={dishonest};{polite}={impolite};{lazy}={hard-working}||Ön eklerle ve sözcüklerle
+sirala|“Biraz utangaç ama çok iyi yürekli.”|{She's a bit shy but very kind.}|{few}|{A bit} biraz
+dinle|{He's an honest man.}|O dürüst bir adam.|O yaşlı bir adam.;O bir saattir burada.;O güzel bir adam.|{h} okunmaz.
+
+@ 5
+tablo: İlanda kısa dil|Tam cümle;İlan dili|{We have lost our cat.};{LOST: cat}|{I saw him last on Monday.};{Last seen Monday}|{If you find him, please call.};{Please call ...}|{We will give a reward.};{REWARD!}
+anlat: İkinci ilan: Bu kez kaybolan bir hayvan değil! Hangi cümlelerde öznenin düştüğüne dikkat et.
+oku: LOST: ONE LEFT GLOVE = KAYIP: BİR TANE SOL ELDİVEN
+oku: Small, warm, red and white wool glove. = Küçük, sıcak tutan, kırmızı beyaz yün eldiven.
+oku: It looks shy, but it's very friendly. = Utangaç görünür ama çok cana yakındır.
+oku: Last seen on Friday, on the number 12 bus. = En son cuma günü, 12 numaralı otobüste görüldü.
+oku: Its right brother is at home and is very sad. = Sağ eldiven kardeşi evde ve çok üzgün.
+oku: If you find it, please don't wear it. It only fits children. = Bulursanız lütfen giymeyin. Yalnız çocuklara olur.
+oku: Reward: my grandmother will make you a pair of socks! = Ödül: Büyükannem size bir çift çorap örecek!
+soz: glove = eldiven|foto/1f9e4
+soz: wool = yün
+soz: fit = uymak, olmak (giysi)
+soz: a pair of socks = bir çift çorap|foto/1f9e6
+soz: find – found = bulmak – buldu
+yanlis: {a socks}|{a pair of socks}|Çift olan şeyler: {a pair of}
+orn: These shoes don't fit me. = Bu ayakkabılar bana olmuyor.
+orn: I need a new pair of jeans. = Yeni bir kot pantolona gereksinimim var.
+kon: Boy: Excuse me, is this your glove? = Affedersiniz, bu sizin eldiveniniz mi?
+kon: Betty: Yes! Where did you find it? = Evet! Nerede buldun?
+kon: Boy: On a snowman, in the park. = Parkta, bir kardan adamda.
+kon: Betty: Oh. Did he need it? = Ah. Ona gerekli miydi?
+kon: Boy: No, he's got two of my dad's! = Hayır, onda babamın iki eldiveni var!
+soz: snowman = kardan adam
+[dene]
+sec|Kaybolan nedir?|sol eldiven|sağ eldiven;bir çift çorap;bir çocuk|{ONE LEFT GLOVE}
+sec|Ödül ne?|el örgüsü çorap|para;eldiven;şapka|{a pair of socks}
+[test]
+sec|Eldiven kime olur?|çocuklara|yetişkinlere;herkese;kardan adama|{It only fits children.}
+sirala|“Bu ayakkabılar bana olmuyor.”|{These shoes don't fit me.}|{doesn't}|{Shoes} çoğul: {don't}
+dinle|{Where did you find it?}|Nerede buldun?|Ne zaman kaybettin?;Nereye koydun?;Kimi buldun?|{Find} bulmak
+
+@ 6
+tablo: Tablo betimlemek|Nerede?;Kalıp|önde;{in the foreground}|arkada;{in the background}|solda;{on the left}|ortada;{in the middle}|köşede;{in the corner}
+anlat: Resimde olanı {be ...-ing} ile anlatırız: {A woman is holding a letter.} Emin değilsek {maybe, I think, it looks like} ekleriz.
+yanlis: {On the picture there is a boy.}|{In the picture there is a boy.}|“Resimde”: {in the picture}
+yanlis: {A woman holds a letter.} (tabloda şu an)|{A woman is holding a letter.}|Resimdeki an için {-ing}
+soz: foreground = ön plan
+soz: in the middle = ortada
+soz: letter = mektup
+soz: artist = sanatçı
+soz: self-portrait = öz portre, kendi portresi
+soz: copy = kopya
+soz: guard = görevli, bekçi
+orn: In the middle of the picture there's a small boat. = Resmin ortasında küçük bir tekne var.
+orn: On the left a boy is feeding the ducks. = Solda bir oğlan ördekleri besliyor.
+orn: It looks like a rainy afternoon. = Yağmurlu bir öğleden sonraya benziyor.
+orn: Maybe she's waiting for good news. = Belki iyi bir haber bekliyor.
+kon: Selin: I love this one. It's so modern! = Buna bayıldım. Çok modern!
+kon: Guard: Which one? = Hangisine?
+kon: Selin: This red box on the white wall. It's strong, but lonely. = Beyaz duvardaki bu kırmızı kutuya. Güçlü ama yalnız.
+kon: Guard: Miss, that's the fire alarm. = Küçük hanım, o yangın alarmı.
+kon: Selin: ... Who's the artist? = ... Sanatçısı kim?
+kon: Guard: The fire service! = İtfaiye!
+soz: lonely = yalnız
+soz: fire alarm = yangın alarmı
+kultur: Londraʼdaki Trafalgar Meydanıʼnda bulunan Ulusal Galeriʼye ({National Gallery}) giriş ücretsizdir. Van Goghʼun “Ayçiçekleri” tablolarından biri orada asılıdır. Britanyaʼda birçok büyük müzeye para ödemeden girilir.
+[dene]
+sec|{___ the picture there's a horse.}|{In}|{On};{At};{By}|{in the picture}
+sec|Selinʼin beğendiği “eser” neydi?|yangın alarmı|bir tablo;bir pencere;bir heykel|{that's the fire alarm}
+[test]
+sirala|“Solda bir oğlan ördekleri besliyor.”|{On the left a boy is feeding the ducks.}|{feeds}|Resimdeki an: {is feeding}
+esle|Yeri eşleştir.|{in the foreground}=önde;{in the background}=arkada;{in the middle}=ortada;{in the corner}=köşede||Tabloda dolaşan gözler
+dinle|{Maybe she's waiting for good news.}|Belki iyi bir haber bekliyor.|Belki kötü bir haber aldı.;İyi haberi o verdi.;Belki yeni bir şey bekliyor.|{Maybe} belki
+
+@ 7|Dinleme|Yeni komşu
+anlat: Mrs Hillʼin apartmanına yeni biri taşınıyor. Dinle ve bir çizelge yap: Komşular onu nasıl hayal ediyor, gerçekte nasıl?
+kon: Mrs Hill: Kay, somebody's moving into number seven! = Kay, yedi numaraya biri taşınıyor!
+kon: Kay: Really? What's he like? = Gerçekten mi? Nasıl biri?
+kon: Mrs Hill: I don't know. But look at his things: a guitar, a drum, a trumpet ... = Bilmiyorum. Ama eşyalarına bak: bir gitar, bir davul, bir trompet ...
+kon: Kay: Oh no. A noisy one. = Eyvah. Gürültücü biri.
+kon: Mrs Hill: He's got long hair and a black leather jacket. = Uzun saçı ve siyah deri ceketi var.
+kon: Kay: Very noisy! = Çok gürültücü!
+kon: Neighbour: Good morning, ladies! I'm Adam Green. I teach music ... to deaf children. = Günaydın hanımlar! Ben Adam Green. Müzik öğretiyorum ... işitme engelli çocuklara.
+kon: Mrs Hill: Oh! How wonderful! How do you do that? = Ah! Ne harika! Bunu nasıl yapıyorsunuz?
+kon: Neighbour: They feel the drum with their hands. I'm a very quiet neighbour, I promise! = Davulu elleriyle hissediyorlar. Çok sessiz bir komşuyumdur, söz!
+soz: move into = taşınmak (bir eve)
+soz: trumpet = trompet|foto/1f3ba
+soz: jacket = ceket
+soz: deaf = işitme engelli, sağır
+soz: quiet = sessiz
+soz: somebody = biri
+tablo: Sandılar ki ... Ama ...|{They thought ...};{But really ...}|{he was noisy};{he's quiet}|{he played loud music};{he teaches children}|{he was unfriendly};{he's very kind}
+anlat: “Dış görünüşe aldanma” demenin İngilizcesi: {Don't judge a book by its cover.} Sözcüğü sözcüğüne: “Bir kitabı kapağına göre yargılama.”
+yanlis: {Somebody are moving in.}|{Somebody is moving in.}|{Somebody} tekildir.
+orn: Somebody is playing the guitar upstairs. = Yukarıda biri gitar çalıyor.
+orn: He seems strict, but he's really very gentle. = Sert görünüyor ama aslında çok yumuşaktır.
+soz: gentle = yumuşak, nazik
+soz: judge = yargılamak
+anlat: Konuşma görevi: İlk gördüğünde yanlış tanıdığın birini anlat: {I thought she was ... , but really she's ...}
+[dene]
+sec|Yeni komşunun işi ne?|müzik öğretmeni|rock müzisyeni;doktor;postacı|{I teach music}
+sec|Komşular başta ne sandı?|gürültücü biri olduğunu|yaşlı olduğunu;zengin olduğunu;hasta olduğunu|{A noisy one.}
+dinle|{He's a very quiet neighbour.}|Çok sessiz bir komşudur.|Oldukça iyi bir komşudur.;Çok gürültücü bir komşudur.;Komşusu çok hızlı.|{Quiet} sessiz, {quite} oldukça
+sirala|“Yukarıda biri gitar çalıyor.”|{Somebody is playing the guitar upstairs.}|{are}|{Somebody} tekildir.
+yaz|“Sakal” sözcüğünü İngilizce yaz.|{beard}||{bird} (kuş) ile karıştırma!
+[test]
+sec|{Don't judge a book by its cover.} ne öğütler?|Dış görünüşe aldanma.|Kitapları iyi sakla.;Kapağı güzel kitap al.;Çok kitap oku.|Komşu Adam Green gibi!
+dinle|{Somebody's moving into number seven.}|Yedi numaraya biri taşınıyor.|Yedi kişi taşınıyor.;Yedi numaradan biri çıkıyor.;Biri yedi numarayı arıyor.|{Move into} taşınmak
+sec|Çocuklar davulu nasıl “duyuyor”?|elleriyle hissederek|gözleriyle;kulaklıkla;notaya bakarak|{They feel the drum with their hands.}
+sirala|“Sert görünüyor ama çok yumuşak.”|{He seems strict but he's very gentle.}|{like}|{seem} + sıfat
+yaz|“Sessiz” sözcüğünü İngilizce yaz.|{quiet}||{qui-et}
+esle|Karşıtını bul.|{noisy}={quiet};{strict}={gentle};{lonely}={popular};{untidy}={tidy}||{Popular} çok sevilen demektir.
+sec|{I ___ he was noisy, but he isn't.}|{thought}|{think};{thinked};{am thinking}|{think – thought}
+sec|Yeni komşunun ceketi nasıl?|{black leather}|{leather black};{long black};{brown leather}|Renk → madde
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özeti oku. Sonra telefonundaki ya da albümündeki bir fotoğrafı seç, içindekileri İngilizce anlat.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Görünüş;{She's tall. She's got curly hair.}|Üç soru;{What is he like? / look like? / What does he like?}|Sıra;{a small black leather bag}|Karşıt;{polite – impolite}|Çift;{a pair of gloves}|Resim;{In the background there's ...}
+anlat: Türkçe “gözlüklü adam” der; İngilizce adın ardına {with} koyar: {the man with glasses}. “Kırmızı şapkalı kız”: {the girl with the red hat}; giysi için {in} de olur: {the girl in the red hat}.
+orn: Who's the man with the big moustache? = Şu koca bıyıklı adam kim?
+orn: The girl in the green coat is my cousin. = Yeşil paltolu kız benim kuzenim.
+orn: He looks angry, but he's just hungry. = Kızgın görünüyor ama yalnızca aç.
+soz: with = ile; -li
+soz: angry = kızgın
+kultur: İngiliz masalındaki “Kırmızı Başlıklı Kız”ın adı {Little Red Riding Hood}ʼdur. {Hood} başlık, kapüşon demektir. “Büyükanne, gözlerin neden bu kadar büyük?” sorusu da görünüş anlatmanın en ünlü örneğidir!
+oku: The best photo = En iyi fotoğraf
+oku: Our class took a photo last week. Everybody wanted to look perfect. = Geçen hafta sınıfça fotoğraf çektirdik. Herkes kusursuz görünmek istiyordu.
+oku: Ruby wore her lovely new silk scarf. Max put lots of water on his curly hair. = Ruby çok hoş, yeni ipek atkısını taktı. Max kıvırcık saçına bol su sürdü.
+oku: Mr Bell, our tall, serious teacher, said, "Nobody move!" = Uzun boylu, ciddi öğretmenimiz Bay Bell “Kimse kıpırdamasın!” dedi.
+oku: At that moment a pigeon sat on his bald head. = O anda bir güvercin onun kel başına kondu.
+oku: In the photo Ruby is laughing, Max is pointing, and Mr Bell looks very surprised. = Fotoğrafta Ruby gülüyor, Max parmağıyla gösteriyor, Bay Bell ise çok şaşkın görünüyor.
+oku: It isn't a perfect photo. It's much better than that. = Kusursuz bir fotoğraf değil. Ondan çok daha iyi.
+soz: perfect = kusursuz
+soz: serious = ciddi
+soz: pigeon = güvercin
+soz: point = parmağıyla göstermek
+soz: surprised = şaşırmış
+yanlis: {Everybody want to look good.}|{Everybody wants to look good.}|{Everybody} tekildir.
+anlat: Yazma görevi: Ailenden ya da arkadaşlarından bir “en komik fotoğraf”ı altı cümleyle anlat. En az iki sıfatlı bir ad ve bir {looks ...} kullan.
+[dene]
+sec|Fotoğrafı güzel yapan ne?|güvercin|ipek atkı;güzel hava;yeni sınıf|{a pigeon sat on his bald head}
+sec|“Yeşil paltolu kız” hangisidir?|{the girl in the green coat}|{the green coat girl's};{the girl of green coat};{the girl has green coat}|Giysi: {in}
+sirala|“Şu koca bıyıklı adam kim?”|{Who's the man with the big moustache?}|{has}|{with}: -li
+yaz|“Gözlük” sözcüğünü İngilizce yaz.|{glasses}||Hep çoğul yazılır.
+dinle|{He looks angry, but he's just hungry.}|Kızgın görünüyor ama yalnızca aç.|Aç görünüyor ama kızgın.;Kızgın ve üzgün.;Yemekten sonra kızdı.|{Angry} kızgın, {hungry} aç
+[test]
+sec|{Everybody ___ to look good.}|{wants}|{want};{are wanting};{wanting}|{Everybody} tekil
+sirala|“Yeşil paltolu kız benim kuzenim.”|{The girl in the green coat is my cousin.}|{are}|{The girl ... is}
+dinle|{She's got a lovely smile.}|Çok hoş bir gülüşü var.|Çok az gülüyor.;Uzun bir burnu var.;Güzel bir evi var.|{Smile} gülüş, gülümseme
+sec|Bay Bell nasıl biri?|uzun boylu ve ciddi|kısa ve neşeli;kıvırcık saçlı;sakallı|{our tall, serious teacher}
+yaz|“Utangaç” sözcüğünü İngilizce yaz.|{shy}||Üç harf
+sec|{Hood} ne demektir?|başlık, kapüşon|orman;kurt;sepet|{Little Red Riding Hood}
+esle|Kişiyi tarifle eşleştir.|{a bald man}=saçı yok;{a generous friend}=hep paylaşır;{a curious child}=hep soru sorar;{a stubborn donkey}=yerinden kıpırdamaz||Dört portre
+sec|{___ your new school like?}|{What's}|{How's};{Who's};{Where's}|{What is ... like?}
+
+@@
+sec|{He's ___ honest boy.}|{an}|{a};{the};{some}|{h} okunmaz.
+dinle|{What does your brother look like?}|Kardeşinin görünüşü nasıl?|Kardeşin neyi sever?;Kardeşin nereye bakıyor?;Kardeşin nasıl, iyi mi?|{Look like} görünüş
+sirala|“Küçük siyah bir deri çantam var.”|{I've got a small black leather bag.}|{and}|Büyüklük → renk → madde
+sec|{tidy} sözcüğünün karşıtı hangisidir?|{untidy}|{distidy};{imtidy};{tidily}|{un-}
+yaz|“Komşu” sözcüğünü İngilizce yaz.|{neighbour}||{neigh-bour}
