@@ -1,0 +1,240 @@
+@ 1
+tablo: Hayvan ve yavrusu|Hayvan;Yavrusu;Türkçe|{ძაღლი};{ლეკვი};köpek yavrusu|{კატა};{კნუტი};kedi yavrusu|{ძროხა};{ხბო};buzağı|{ცხვარი};{ბატკანი};kuzu|{თხა};{თიკანი};oğlak|{ქათამი};{წიწილა};civciv
+tablo: Çiftlikten ne alırız?|Hayvan;Ne verir?|{ძროხა};{რძე}|{ქათამი};{კვერცხი}|{ცხვარი};{მატყლი}|{ფუტკარი};{თაფლი}
+yanlis: {ბაბუას ცხენი აქვს.}|{ბაბუას ცხენი ჰყავს.}|Canlılar için {ჰყავს} kullanılır.
+yanlis: {ათი ცხვრები ჰყავს.}|{ათი ცხვარი ჰყავს.}|Sayıdan sonra isim tekil kalır.
+anlat: {ჰყავს} fiili de kişiye göre değişir: {მყავს} benim var, {გყავს} senin var, {ჰყავს} onun var.
+soz: ძროხა = inek|foto/1f404
+soz: ცხენი = at|foto/1f434
+soz: ფერმა = çiftlik
+soz: ლეკვი = köpek yavrusu
+soz: კნუტი = kedi yavrusu
+soz: ბატკანი = kuzu
+soz: ხბო = buzağı
+soz: მატყლი = yün
+orn: ფერმაში ბევრი ცხოველია. = Çiftlikte çok hayvan var.
+orn: ძროხა რძეს გვაძლევს. = İnek bize süt verir.
+orn: ხბო დილით რძეს სვამს. = Buzağı sabahleyin süt içer.
+orn: ჩემს კატას სამი კნუტი ჰყავს. = Kedimin üç yavrusu var.
+soz: გვაძლევს = bize veriyor
+[dene]
+sec|Koyunun yavrusu hangisidir?|{ბატკანი}|{ხბო};{ლეკვი};{თიკანი}|{ცხვარი} – {ბატკანი}
+resim|foto/1f404|{ძროხა}|{ცხენი};{თხა};{ცხვარი}|{ძროხა} inek demektir.
+[test]
+sec|Boşluğa ne gelir? {ბებიას ოთხი ძროხა ___.}|{ჰყავს}|{აქვს};{არის};{მაქვს}|Canlılar için {ჰყავს}.
+esle|Hayvanı yavrusuyla eşleştir.|{ძაღლი}={ლეკვი};{კატა}={კნუტი};{ძროხა}={ხბო};{თხა}={თიკანი}||Yavruların ayrı adları vardır.
+dinle|{ძროხა რძეს გვაძლევს.}|İnek bize süt verir.|İnek süt içer.;İnek çiftlikte yaşar.;İneğimiz yok.|{რძე} süt demektir.
+
+@ 2
+tablo: Kim nerede yaşar?|Yer;Hayvanlar|{ტყეში};{დათვი, მგელი, ირემი}|{მთაში};{არწივი, ჯიხვი}|{ზღვაში};{დელფინი}|{აფრიკაში};{ლომი, სპილო, ჟირაფი}|{ეზოში};{კატა, ქათამი}
+anlat: Özne birden çok canlıysa fiil de çoğul olur: {დათვი ტყეში ცხოვრობს}, ama {დათვები ტყეში ცხოვრობენ}. Cansızlarda ise fiil çoğunlukla tekil kalır: {სახლები დიდია}.
+yanlis: {დათვები ტყეში ცხოვრობს.}|{დათვები ტყეში ცხოვრობენ.}|Birden çok canlı: çoğul fiil.
+yanlis: {სამი დათვები}|{სამი დათვი}|Sayıdan sonra tekil isim.
+soz: ირემი = geyik
+soz: არწივი = kartal|foto/1f985
+soz: დელფინი = yunus|foto/1f42c
+soz: მაიმუნი = maymun
+soz: ვეფხვი = kaplan
+soz: ჟირაფი = zürafa|foto/1f992
+soz: ჯიხვი = yaban keçisi (Kafkas)
+orn: არწივი მაღლა ფრინავს. = Kartal yüksekte uçar.
+orn: მელას წითელი კუდი აქვს. = Tilkinin kırmızı bir kuyruğu var.
+orn: ვეფხვი აზიაში ცხოვრობს. = Kaplan Asyaʼda yaşar.
+orn: დელფინები ზღვაში ცხოვრობენ. = Yunuslar denizde yaşar.
+soz: ფრინავს = uçuyor
+kultur: Kafkas Dağlarıʼnın yüksek kayalıklarında {ჯიხვი} denen iri boynuzlu yaban keçileri yaşar. Bu hayvan dünyada yalnız Kafkaslarʼda bulunur.
+[dene]
+sec|Hangisi ormanda yaşar?|{ირემი}|{დელფინი};{სპილო};{ჟირაფი}|{ირემი} geyik demektir.
+sec|Boşluğa ne gelir? {ლომები აფრიკაში ___.}|{ცხოვრობენ}|{ცხოვრობს};{ცხოვრობ};{ვცხოვრობ}|Birden çok canlı: {-ენ}
+[test]
+resim|foto/1f985|{არწივი}|{ირემი};{მგელი};{ბუ}|{არწივი} kartal demektir.
+sirala|“Yunuslar büyük denizde yaşar.”|{დელფინები დიდ ზღვაში ცხოვრობენ.}|{ცხოვრობს}|Çoğul özne, çoğul fiil.
+dinle|{არწივი მაღლა ფრინავს.}|Kartal yüksekte uçar.|Kartal dağda uyur.;Kuş alçakta uçar.;Kartalın kanadı var.|{მაღლა} yukarıda, yüksekte demektir.
+
+@ 3
+tablo: Hayvan kartları|Kimin?;Nesi var?|{სპილოს};{გრძელი ხორთუმი აქვს}|{კურდღელს};{გრძელი ყურები აქვს}|{ირემს};{დიდი რქები აქვს}|{ზღარბს};{ეკლები აქვს}|{ფუტკარს};{ოთხი ფრთა აქვს}
+anlat: Sahibi gösteren {-ს}: Ünlüyle bitene doğrudan eklenir ({კატას, სპილოს}). {ი} ile bitende {ი} düşer ({ძაღლი} → {ძაღლს}).
+yanlis: {კატა გრძელი კუდი აქვს.}|{კატას გრძელი კუდი აქვს.}|Sahibin sonuna {-ს} gelir.
+yanlis: {ზღარბს ეკლები ჰყავს.}|{ზღარბს ეკლები აქვს.}|Dikenler canlı sayılmaz.
+soz: ხორთუმი = hortum (fil)
+soz: ეკალი = diken
+soz: ბეწვი = tüy, kürk
+soz: თათი = pati
+soz: ნისკარტი = gaga
+soz: ულვაში = bıyık
+soz: ყური = kulak|foto/1f442
+orn: კატას თეთრი თათები აქვს. = Kedinin beyaz patileri var.
+orn: იხვს ყვითელი ნისკარტი აქვს. = Ördeğin sarı bir gagası var.
+orn: დათვს სქელი ბეწვი აქვს. = Ayının kalın bir kürkü var.
+orn: ჩემს ბაბუას დიდი ულვაში აქვს! = Dedemin kocaman bir bıyığı var!
+soz: სქელი = kalın
+[dene]
+sec|Boşluğa ne gelir? {___ გრძელი ხორთუმი აქვს.}|{სპილოს}|{სპილო};{სპილოში};{სპილოთი}|Sahip {-ს} alır.
+sec|Kimin dikenleri var?|{ზღარბს}|{იხვს};{კატას};{ირემს}|{ეკლები} dikenler demektir.
+[test]
+dinle|{იხვს ყვითელი ნისკარტი აქვს.}|Ördeğin sarı bir gagası var.|Ördeğin sarı tüyleri var.;Civciv sarıdır.;Ördeğin kısa kuyruğu var.|{ნისკარტი} gaga demektir.
+sec|“Geyiğin” hangisidir? (sahip)|{ირემს}|{ირემი};{ირემიში};{ირემიზე}|{ირემი} → {ირემს}
+sirala|“Kedinin beyaz patileri var.”|{კატას თეთრი თათები აქვს.}|{ჰყავს}|Pati canlı sayılmaz: {აქვს}
+
+@ 4
+tablo: Üç basamak|Sıfat;Daha;En|{დიდი};{უფრო დიდი};{ყველაზე დიდი}|{სწრაფი};{უფრო სწრაფი};{ყველაზე სწრაფი}|{კარგი};{უკეთესი};{საუკეთესო}|{ცუდი};{უარესი};{ყველაზე ცუდი}
+anlat: Kısa yol: {ვიდრე} yerine {-ზე} ekini kullan: {სპილო ცხენზე დიდია} = {სპილო უფრო დიდია, ვიდრე ცხენი}. İkisi de “Fil attan büyüktür” demektir.
+yanlis: {სპილო უფრო დიდია ცხენი.}|{სპილო უფრო დიდია, ვიდრე ცხენი.}|Karşılaştırılanın önüne {ვიდრე} gelir.
+yanlis: {ეს ყველაზე უკეთესია.}|{ეს საუკეთესოა.}|“En iyi” için ayrı sözcük vardır.
+soz: სწრაფი = hızlı
+soz: მძიმე = ağır
+soz: მსუბუქი = hafif
+soz: ჭკვიანი = akıllı
+soz: საშიში = tehlikeli
+soz: უკეთესი = daha iyi
+soz: საუკეთესო = en iyi
+soz: ვეშაპი = balina
+orn: ცხენი ვირზე სწრაფია. = At eşekten hızlıdır.
+orn: ლურჯი ვეშაპი ყველაზე დიდი ცხოველია. = Mavi balina en büyük hayvandır.
+orn: დელფინი ძალიან ჭკვიანია. = Yunus çok akıllıdır.
+orn: შენ ჩემი საუკეთესო მეგობარი ხარ. = Sen benim en iyi arkadaşımsın.
+kon: გიორგი: ჩემი ძაღლი შენს კატაზე ჭკვიანია! = Benim köpeğim senin kedinden akıllı!
+kon: ელენე: ნამდვილად? რა შეუძლია? = Gerçekten mi? Ne yapabiliyor?
+kon: გიორგი: ის კარს აღებს. = Kapıyı açıyor.
+kon: ელენე: ჩემი კატა კი შენს ძაღლს ეძახის და ის კარს აღებს! = Benim kedim de senin köpeğini çağırıyor, kapıyı o açıyor!
+soz: ნამდვილად = gerçekten
+soz: აღებს = açıyor
+soz: ეძახის = çağırıyor
+[dene]
+sec|{ვირი ცხენზე ნელია.} ne demektir?|Eşek attan yavaştır.|At eşekten yavaştır.;Eşek atın üstünde.;Eşek at kadar hızlıdır.|{-ზე} burada “-den” anlamı verir.
+sec|“En iyi” hangisidir?|{საუკეთესო}|{უკეთესი};{უფრო კარგი};{უარესი}|{კარგი, უკეთესი, საუკეთესო}
+[test]
+sec|Boşluğa ne gelir? {სპილო უფრო მძიმეა, ___ ცხენი.}|{ვიდრე}|{ყველაზე};{მაგრამ};{და}|“-den” anlamı {ვიდრე} ile verilir.
+dinle|{დელფინი ძალიან ჭკვიანია.}|Yunus çok akıllıdır.|Yunus çok hızlıdır.;Yunus en büyüktür.;Yunus tehlikelidir.|{ჭკვიანი} akıllı demektir.
+esle|Karşıtıyla eşleştir.|{მძიმე}={მსუბუქი};{სწრაფი}={ნელი};{დიდი}={პატარა};{კარგი}={ცუდი}||Karşılaştırmada çok kullanılır.
+
+@ 5
+tablo: Hayvan sesleri için fiiller|Hayvan;Fiil;Türkçe|{ძაღლი};{ყეფს};havlar|{კატა};{კნავის};miyavlar|{ძროხა};{ბღავის};böğürür|{მგელი};{ყმუის};ulur|{ცხენი};{ჭიხვინებს};kişner|{ჩიტი};{გალობს};öter
+anlat: Türkçede olduğu gibi Gürcücede de bu fiillerin çoğu sesin kendisini andırır. Yüksek sesle söyle, hayvanı duyacaksın!
+yanlis: {კატა ყეფს.}|{კატა კნავის.}|{ყეფს} yalnız köpek için söylenir.
+soz: კნავის = miyavlıyor
+soz: ბღავის = böğürüyor
+soz: ყმუის = uluyor
+soz: გალობს = ötüyor
+soz: ხმა = ses
+soz: ჰგავს = benziyor
+soz: ხმაურობს = gürültü yapıyor
+orn: ღამით მგელი ყმუის. = Geceleyin kurt ulur.
+orn: დილით ჩიტები გალობენ. = Sabahleyin kuşlar öter.
+orn: გესმის ეს ხმა? = Bu sesi duyuyor musun?
+orn: მშიერი კატა ხმამაღლა კნავის. = Aç kedi yüksek sesle miyavlar.
+soz: გესმის = duyuyorsun
+kon: ბებია: დიდია. გრძელი ხორთუმი აქვს. ვინ არის? = Büyüktür. Uzun hortumu var. Kim o?
+kon: ნინო: სპილო! = Fil!
+kon: ბებია: ეკლები აქვს და ბურთს ჰგავს. ვინ არის? = Dikenleri var ve topa benziyor. Kim o?
+kon: ნინო: ზღარბი! ახლა მე: ოთხი ფეხი აქვს, მაგრამ არ დადის. = Kirpi! Şimdi ben: Dört ayağı var ama yürümüyor.
+kon: ბებია: ვაიმე! ვინ არის? = Vay canına! Kim o?
+kon: ნინო: ჩვენი მაგიდა! = Bizim masa!
+soz: ვაიმე! = Eyvah! Vay canına!
+[dene]
+sec|Ninoʼnun bilmecesinin yanıtı neydi?|masa|köpek;sandalye;kaplumbağa|{ჩვენი მაგიდა!}
+sec|{ყმუის} fiili hangi hayvana uyar?|{მგელი}|{ჩიტი};{კატა};{ძროხა}|{ყმუის} ulur demektir.
+[test]
+esle|Hayvanı sesiyle eşleştir.|{ძაღლი}={ყეფს};{კატა}={კნავის};{ჩიტი}={გალობს};{ცხენი}={ჭიხვინებს}||Her hayvanın kendi fiili vardır.
+dinle|{დილით ჩიტები გალობენ.}|Sabahleyin kuşlar öter.|Akşam kuşlar uyur.;Sabahleyin horoz öter.;Kuşlar sabahleyin uçar.|{გალობს} öter demektir.
+sirala|“Bu sesi duyuyor musun?”|{შენ გესმის ეს ხმა?}|{გიყვარს}|{ხმა} ses demektir.
+
+@ 6
+anlat: İkinci masal: Kaplumbağa ile tavşan. Kimin kazanacağını biliyorsun ama Gürcüce okumak başka!
+oku: იყო და არა იყო რა, იყვნენ კუ და კურდღელი. = Bir varmış bir yokmuş, bir kaplumbağa ile bir tavşan varmış.
+oku: კურდღელი იცინის: „კუ, შენ ძალიან ნელი ხარ!“ = Tavşan gülüyor: “Kaplumbağa, sen çok yavaşsın!”
+oku: კუ ამბობს: „მოდი, ვნახოთ, ვინ უფრო სწრაფია!“ = Kaplumbağa “Hadi görelim, kim daha hızlı!” diyor.
+oku: კურდღელი სწრაფად გარბის. მერე ხესთან წვება და იძინებს. = Tavşan hızla koşup gidiyor. Sonra ağacın yanına yatıp uyuyor.
+oku: კუ ნელა მიდის, მაგრამ არ ჩერდება. = Kaplumbağa yavaş gidiyor ama durmuyor.
+oku: კურდღელი იღვიძებს და ხედავს: კუ უკვე იქ არის! = Tavşan uyanıyor ve görüyor: Kaplumbağa çoktan orada!
+oku: „ნელა, მაგრამ ბოლომდე!“ – ამბობს კუ. = “Yavaş ama sonuna kadar!” diyor kaplumbağa.
+soz: იყვნენ = vardılar, idiler
+soz: გარბის = koşup gidiyor
+soz: წვება = yatıyor
+soz: იძინებს = uykuya dalıyor
+soz: ჩერდება = duruyor
+soz: უკვე = çoktan, artık
+soz: ბოლომდე = sonuna kadar
+tablo: Masalın haritası|Bölüm;Söz|başlangıç;{იყო და არა იყო რა}|sonra;{მერე}|ama;{მაგრამ}|birden;{უცებ}|son;{ბოლოს}
+soz: უცებ = birden
+soz: ბოლოს = sonunda
+[dene]
+sec|Tavşan neden yenildi?|uyuduğu için|yavaş koştuğu için;yolu bilmediği için;acıktığı için|{ხესთან წვება და იძინებს.}
+sec|{უკვე} ne demektir?|çoktan, artık|henüz;hiç;belki|{კუ უკვე იქ არის!}
+[test]
+sirala|“Kaplumbağa yavaş gidiyor ama durmuyor.”|{კუ ნელა მიდის, მაგრამ არ ჩერდება.}|{სწრაფად}|{ნელა} yavaşça demektir.
+sec|Bu masalın öğüdü hangisidir?|Durmadan çalışan başarır.|Hızlı olan hep kazanır.;Uyku sağlığa iyidir.;Tavşanlar tembeldir.|{ნელა, მაგრამ ბოლომდე!}
+dinle|{მოდი, ვნახოთ, ვინ უფრო სწრაფია!}|Hadi görelim, kim daha hızlı!|Hadi gidelim, çok geç!;Kim daha güçlü, biliyorum!;Sen benden hızlısın!|{სწრაფი} hızlı demektir.
+
+@ 7|Dinleme|Hayvanat bahçesinde
+anlat: Elene ile amcası Dato hayvanat bahçesinde. Önce dinle: Hangi iki hayvanı görüyorlar?
+kon: დათო: აი, ზოოპარკი! რა გინდა, ნახო? = İşte hayvanat bahçesi! Ne görmek istiyorsun?
+kon: ელენე: ჯერ სპილო, მერე მაიმუნები. = Önce fil, sonra maymunlar.
+kon: დათო: სპილო სად არის? ... პირდაპირ, მერე მარჯვნივ, ტბასთან. = Fil nerede? ... Düz, sonra sağa, gölün yanında.
+kon: ელენე: ნახე, რა დიდი ყურები აქვს! და ის პატარა ვინ არის? = Bak, ne büyük kulakları var! Şu küçük kim?
+kon: დათო: ეს მისი შვილია. ჯერ მხოლოდ სამი თვისაა. = O, yavrusu. Daha yalnız üç aylık.
+kon: ელენე: ახლა მაიმუნები! ნახე, ხეზე სხედან. = Şimdi maymunlar! Bak, ağaçta oturuyorlar.
+kon: დათო: ფრთხილად, ელენე! შენი ბანანი! = Dikkat Elene! Muzun!
+kon: ელენე: ვაიმე! ჩემი ბანანი მაიმუნს აქვს! = Eyvah! Muzum maymunda!
+soz: ზოოპარკი = hayvanat bahçesi
+soz: ჯერ = önce; henüz
+soz: სხედან = oturuyorlar
+soz: ტბა = göl
+soz: ბანანი = muz|foto/1f34c
+tablo: Dinlediğini işaretle|Soru;Yanıt|{რა ნახეს ჯერ?};{სპილო}|{სად არის სპილო?};{ტბასთან}|{ვინ ზის ხეზე?};{მაიმუნები}|{ვის აქვს ბანანი?};{მაიმუნს}
+yanlis: {მაიმუნები ხეზე ზის.}|{მაიმუნები ხეზე სხედან.}|“Oturuyor” {ზის}, “oturuyorlar” {სხედან}.
+anlat: Konuşma görevi: Aklından bir hayvan tut. Arkadaşın yalnız “evet, hayır” sorularıyla bulsun: {დიდია? კუდი აქვს? ტყეში ცხოვრობს?}
+[dene]
+sec|Önce hangi hayvanı görüyorlar?|fili|maymunu;aslanı;zürafayı|{ჯერ სპილო, მერე მაიმუნები.}
+sec|Fil nerede?|gölün yanında|kapının yanında;ağacın altında;solda|{ტბასთან}
+sirala|“Maymunlar büyük ağaçta oturuyor.”|{მაიმუნები დიდ ხეზე სხედან.}|{ზის}|Birden çok: {სხედან}
+yaz|“Maymun” sözcüğünü Gürcüce yaz.|{მაიმუნი}||{მაი-მუ-ნი}
+dinle|{ფრთხილად, ეს ცხოველი საშიშია!}|Dikkat, bu hayvan tehlikeli!|Merak etme, bu hayvan küçük!;Bak, ne güzel hayvan!;Bu hayvan uyuyor!|{საშიში} tehlikeli demektir.
+[test]
+sec|Yavru fil kaç aylık?|üç|iki;altı;on|{სამი თვისაა}
+sec|Muz şimdi kimde?|maymunda|Eleneʼde;Datoʼda;filde|{ჩემი ბანანი მაიმუნს აქვს!}
+dinle|{ნახე, რა დიდი ყურები აქვს!}|Bak, ne büyük kulakları var!|Bak, ne uzun kuyruğu var!;Bak, ne büyük filmiş!;Kulakları çok küçük!|{ყურები} kulaklar demektir.
+sirala|“Önce fil, sonra maymunlar!”|{ჯერ სპილო, მერე მაიმუნები!}|{უკვე}|{ჯერ} önce, {მერე} sonra
+sec|“Oturuyorlar” hangisidir?|{სხედან}|{ზის};{ვზივარ};{დაჯექი}|“Oturuyor” ise {ზის}
+yaz|“Fil” sözcüğünü Gürcüce yaz.|{სპილო}||{სპი-ლო}
+sec|Hayvan bulmacasında hangi soru sorulabilir?|{კუდი აქვს?}|{რა ღირს?};{რომელი საათია?};{რა გქვია?}|“Kuyruğu var mı?”
+esle|Eşleştir.|{ტბა}=göl;{ტყე}=orman;{მთა}=dağ;{ზღვა}=deniz||Hayvanların yaşadığı yerler.
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Ünitenin özetini oku. Sonra sevdiğin bir hayvan için dört cümlelik bir kart yaz.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Canlı var;{ძაღლი მყავს.}|Parça var;{კატას კუდი აქვს.}|Daha;{უფრო დიდი, ვიდრე ...}|En;{ყველაზე დიდი}|-den daha;{ცხენზე დიდია}|Masal;{იყო და არა იყო რა ...}
+anlat: Türkçede “kedim var” ile “kuyruğu var” aynı sözcükle söylenir. Gürcücede ikiye ayrılır: canlıysa {ჰყავს}, değilse {აქვს}. Çevirirken önce “Canlı mı?” diye sor.
+orn: ჩემს მეგობარს ორი ძაღლი ჰყავს. = Arkadaşımın iki köpeği var.
+orn: ამ ძაღლს მოკლე კუდი აქვს. = Bu köpeğin kısa bir kuyruğu var.
+orn: ჩემი კატა შენს კატაზე პატარაა. = Benim kedim senin kedinden küçük.
+kultur: Kafkas çoban köpeğine Gürcüce {ნაგაზი} denir. İri, güçlü ve sık tüylüdür. Dağlarda yüzyıllardır koyun sürülerini kurtlardan korur.
+soz: ნაგაზი = Kafkas çoban köpeği
+oku: ეს ბურია. ბური ნაგაზია. = Bu Buri. Buri bir çoban köpeği.
+oku: ის დიდი და თეთრია. სქელი ბეწვი აქვს. = O büyük ve beyaz. Kalın bir kürkü var.
+oku: ბური მთაში ცხოვრობს, ბაბუას ცხვრებთან. = Buri dağda, dedenin koyunlarının yanında yaşıyor.
+oku: ღამით ის არ იძინებს. მგელი მოდის? ბური ყეფს! = Geceleyin uyumuyor. Kurt mu geliyor? Buri havlıyor!
+oku: ბაბუა ამბობს: „ბური ჩემი საუკეთესო მეგობარია.“ = Dede “Buri benim en iyi arkadaşım” diyor.
+yanlis: {მე კატა მაქვს.}|{მე კატა მყავს.}|Kedi canlıdır.
+anlat: Yazma görevi: {ეს ... არის. ... აქვს. ... ცხოვრობს. ... შეუძლია.} Dört boşluğu kendi hayvanın için doldur.
+[dene]
+sec|“Arkadaşımın iki köpeği var.” cümlesinde fiil hangisidir?|{ჰყავს}|{აქვს};{არის};{მყავს}|Köpek canlı, sahip “o”.
+sec|Buri ne iş yapar?|koyunları korur|evi temizler;süt verir;yük taşır|{ნაგაზი} çoban köpeğidir.
+sirala|“Bu köpeğin kısa bir kuyruğu var.”|{ამ ძაღლს მოკლე კუდი აქვს.}|{ჰყავს}|Kuyruk canlı sayılmaz.
+yaz|“Orman” sözcüğünü Gürcüce yaz.|{ტყე}||{ტ ყ ე}
+dinle|{ჩემი კატა შენს კატაზე პატარაა.}|Benim kedim senin kedinden küçük.|Senin kedin benim kedimden küçük.;Benim kedim seninkinden büyük.;İki kedim var.|{-ზე} “-den” anlamı verir.
+[test]
+sec|“Kedim var.” hangisidir?|{კატა მყავს.}|{კატა მაქვს.};{კატა ჰყავს.};{კატა ვარ.}|Canlı ve “ben”: {მყავს}
+sirala|“At eşekten daha hızlıdır.”|{ცხენი უფრო სწრაფია, ვიდრე ვირი.}|{ყველაზე}|{უფრო} ... {ვიდრე} ...
+sec|{ნაგაზი} nedir?|bir çoban köpeği|bir dağ keçisi;bir kuş;bir masal kahramanı|Kültür kutusunda anlatıldı.
+dinle|{ღამით ბური არ იძინებს.}|Geceleyin Buri uyumuyor.|Buri gündüz uyuyor.;Geceleyin Buri havlıyor.;Buri evde uyuyor.|{იძინებს} uykuya dalıyor demektir.
+yaz|“At” sözcüğünü Gürcüce yaz.|{ცხენი}||{ცხე-ნი}
+sec|Boşluğa ne gelir? {ჟირაფი ___ მაღალი ცხოველია.}|{ყველაზე}|{ვიდრე};{უკვე};{მხოლოდ}|En uzun: {ყველაზე მაღალი}
+sec|Boşluğa ne gelir? {ბავშვები მაიმუნებს ხედ___.}|{ავენ}|{ავს};{ავ};{ავარ}|Birden çok kişi: {ხედავენ}
+esle|Hayvanı özelliğiyle eşleştir.|{სპილო}={ხორთუმი};{ზღარბი}={ეკალი};{იხვი}={ნისკარტი};{ირემი}={რქა}||Hayvan kartlarını yeniden oku.
+
+@@
+sec|Boşluğa ne gelir? {ბაბუას ბევრი ცხვარი ___.}|{ჰყავს}|{აქვს};{არის};{ცხოვრობს}|Canlılar için {ჰყავს}.
+dinle|{ირემს დიდი რქები აქვს.}|Geyiğin büyük boynuzları var.|Keçinin küçük boynuzları var.;Geyik çok büyüktür.;Geyiğin boynuzu yok.|{რქა} boynuz demektir.
+sirala|“Yunus çok akıllı bir hayvandır.”|{დელფინი ძალიან ჭკვიანი ცხოველია.}|{საშიში}|{ჭკვიანი} akıllı demektir.
+sec|{ლეკვი} kimin yavrusudur?|köpeğin|kedinin;ineğin;koyunun|{ძაღლი} – {ლეკვი}
+yaz|“İnek” sözcüğünü Gürcüce yaz.|{ძროხა}||{ძრო-ხა}

@@ -1,0 +1,240 @@
+@ 1
+tablo: Spor nasıl söylenir?|Türü;Ben;Türkçe|topla oynanan;{კალათბურთს ვთამაშობ};basketbol oynuyorum|taşla oynanan;{ჭადრაკს ვთამაშობ};satranç oynuyorum|kendi fiili olan;{ვცურავ};yüzüyorum|kendi fiili olan;{დავრბივარ};koşuyorum|taşıtla;{ველოსიპედით დავდივარ};bisiklete biniyorum
+anlat: Yalnız oyunlarda {ვთამაშობ} kullanılır. Yüzmek, koşmak, güreşmek “oynanmaz”, onların kendi fiilleri vardır.
+yanlis: {ფეხბურთი ვთამაშობ.}|{ფეხბურთს ვთამაშობ.}|Oynanan oyuna {-ს} eklenir.
+yanlis: {ცურვას ვთამაშობ.}|{ვცურავ.}|Yüzme bir oyun değildir.
+soz: ფრენბურთი = voleybol
+soz: რაგბი = ragbi
+soz: გუნდი = takım; koro
+soz: ვცურავ = yüzüyorum
+soz: დავრბივარ = koşuyorum
+soz: თხილამურები = kayak (takımı)
+soz: იგებს = kazanıyor
+soz: აგებს = yeniliyor, kaybediyor
+orn: სკოლაში ფრენბურთს ვთამაშობთ. = Okulda voleybol oynuyoruz.
+orn: ჩვენი გუნდი იგებს! = Takımımız kazanıyor!
+orn: დილით პარკში დავრბივარ. = Sabahları parkta koşuyorum.
+orn: ზამთარში თხილამურებით ვსრიალებთ. = Kışın kayak yapıyoruz.
+soz: ვსრიალებთ = kayıyoruz
+kultur: Satranç Gürcistanʼda çok sevilir. Zugdidili Nona Gaprindaşvili 1962–1978 arasında kadınlar dünya şampiyonuydu. 1978ʼde de büyükusta unvanı alan ilk kadın oldu.
+[dene]
+sec|“Yüzüyorum.” hangisidir?|{ვცურავ}|{ცურვას ვთამაშობ};{დავრბივარ};{ვსრიალებთ}|Yüzmenin kendi fiili vardır.
+sec|Nona Gaprindaşvili hangi alanda ünlüdür?|satrançta|futbolda;müzikte;dansta|{ჭადრაკი} satranç demektir.
+[test]
+sec|Boşluğa ne gelir? {ლუკა ჭადრაკ___ თამაშობს.}|{ს}|{ზე};{ით};{ში}|Oynanan oyuna {-ს} eklenir.
+dinle|{ჩვენი გუნდი იგებს!}|Takımımız kazanıyor!|Takımımız kaybediyor!;Takımımız nerede?;Takım oynamıyor!|{იგებს} kazanıyor demektir.
+sirala|“Sabahları büyük parkta koşuyorum.”|{დილით დიდ პარკში დავრბივარ.}|{ვცურავ}|{დავრბივარ} koşuyorum demektir.
+
+@ 2
+tablo: Çalmak ve söylemek|Kişi;Çalmak;Şarkı söylemek|ben;{ვუკრავ};{ვმღერი}|sen;{უკრავ};{მღერი}|o;{უკრავს};{მღერის}|biz;{ვუკრავთ};{ვმღერით}|onlar;{უკრავენ};{მღერიან}
+yanlis: {გიტარას ვუკრავ.}|{გიტარაზე ვუკრავ.}|Çalgıda {-ზე} kullanılır.
+yanlis: {გიტარას ვთამაშობ.}|{გიტარაზე ვუკრავ.}|Çalgı “oynanmaz”.
+soz: საკრავი = çalgı
+soz: ვიოლინო = keman|foto/1f3bb
+soz: ფლეიტა = flüt
+soz: ვმღერი = şarkı söylüyorum
+soz: მღერის = şarkı söylüyor
+soz: ვუსმენ = dinliyorum
+soz: ხმამაღალი = yüksek sesli
+orn: რომელ საკრავზე უკრავ? = Hangi çalgıyı çalıyorsun?
+orn: საღამოს მუსიკას ვუსმენ. = Akşamları müzik dinlerim.
+orn: ბებია ძველ სიმღერას მღერის. = Nine eski bir şarkı söylüyor.
+orn: ჩვენი გუნდი სამ ხმაში მღერის. = Koromuz üç sesli söylüyor.
+kultur: Gürcü halk şarkıları çoğunlukla üç sesle söylenir: her ses ayrı bir ezgi izler, üçü birbirini tamamlar. UNESCO bu geleneği insanlığın somut olmayan kültür mirası sayar.
+kon: გია: ლუკა, რას უსმენ? = Luka, ne dinliyorsun?
+kon: ლუკა: დოლს. ეს ძალიან კარგი სიმღერაა! = Davul. Bu çok güzel bir şarkı!
+kon: გია: ეს სიმღერა არ არის. ეს მეზობელია, კარს აკაკუნებს! = Bu şarkı değil. Komşu, kapıyı çalıyor!
+soz: აკაკუნებს = kapıyı çalıyor (tıklatıyor)
+[dene]
+sec|Lukaʼnın duyduğu ses neydi?|kapıyı çalan komşu|yeni bir şarkı;piyano;yağmur|{ეს მეზობელია, კარს აკაკუნებს!}
+sec|“Şarkı söylüyoruz.” hangisidir?|{ვმღერით}|{ვუკრავთ};{მღერიან};{ვმღერი}|{ვ-...-თ} “biz”i gösterir.
+[test]
+sec|Boşluğa ne gelir? {ნინო პიანინო___ უკრავს.}|{ზე}|{ს};{ით};{ში}|Çalgıda {-ზე}.
+dinle|{საღამოს მუსიკას ვუსმენ.}|Akşamları müzik dinlerim.|Akşamları gitar çalarım.;Bu akşam konser var.;Sabahları müzik dinlerim.|{ვუსმენ} dinliyorum demektir.
+sirala|“Nine eski bir şarkı söylüyor.”|{ბებია ძველ სიმღერას მღერის.}|{უკრავს}|Şarkı söylemek: {მღერის}
+
+@ 3
+tablo: Yapayım, yapasın, yapsın|Türkçe;Ben;Sen;O|oynamak;{ვითამაშო};{ითამაშო};{ითამაშოს}|görmek;{ვნახო};{ნახო};{ნახოს}|gitmek;{წავიდე};{წახვიდე};{წავიდეს}|öğrenmek;{ვისწავლო};{ისწავლო};{ისწავლოს}|çizmek;{დავხატო};{დახატო};{დახატოს}
+anlat: Sıra çok düzenlidir: “ben” başta {ვ} alır, “sen” almaz, “o” sona {-ს} alır.
+anlat: {უნდა} sözcüğüne dikkat! {ნინოს უნდა} “Nino istiyor” demektir. {ნინო უნდა წავიდეს} ise “Nino gitmeli” demektir. Kişide {-ს} varsa istek, yoksa gerekliliktir.
+yanlis: {მინდა მივდივარ.}|{მინდა წავიდე.}|İstekten sonra “yapayım” biçimi gelir.
+yanlis: {გინდა ვითამაშო?}|{გინდა ითამაშო?}|“Sen” için {ვ} düşer.
+soz: ვისწავლო = öğreneyim
+soz: დავისვენო = dinleneyim
+soz: ვიმღერო = şarkı söyleyeyim
+soz: ვიცეკვო = dans edeyim
+soz: წავიკითხო = okuyayım
+soz: დავიძინო = uyuyayım
+orn: მინდა ქართული ვისწავლო. = Gürcüce öğrenmek istiyorum.
+orn: დღეს მინდა დავისვენო. = Bugün dinlenmek istiyorum.
+orn: ნინოს უნდა იცეკვოს. = Nino dans etmek istiyor.
+orn: გინდა ეს წიგნი წაიკითხო? = Bu kitabı okumak ister misin?
+[dene]
+sec|{ლუკას უნდა ითამაშოს.} ne demektir?|Luka oynamak istiyor.|Luka oynamalı.;Luka oynuyor.;Luka oynamıyor.|Kişide {-ს} var: istek.
+sec|“Dinlenmek istiyorum.” hangisidir?|{მინდა დავისვენო.}|{მინდა დავიძინო.};{გინდა დაისვენო?};{უნდა წავიდე.}|{დავისვენო} dinleneyim demektir.
+[test]
+sec|Boşluğa ne gelir? {გინდა ფილმი ___?}|{ნახო}|{ვნახო};{ნახოს};{ვხედავ}|“Sen” için {ვ} düşer.
+sirala|“Gürcüce öğrenmek istiyorum.”|{მინდა ქართული ენა ვისწავლო.}|{ისწავლო}|“Ben” için {ვისწავლო}.
+esle|“Ben”i “sen” biçimiyle eşleştir.|{ვითამაშო}={ითამაშო};{ვნახო}={ნახო};{წავიდე}={წახვიდე};{დავხატო}={დახატო}||Yalnız “gitmek” kural dışıdır.
+
+@ 4
+tablo: Çağrıdan yanıta|Durum;Söz|çağırmak;{მოდი, პარკში წავიდეთ!}|sevinerek kabul;{სიამოვნებით!}|beğenmek;{კარგი იდეაა!}|kibarca geri çevirmek;{სამწუხაროდ, არ მცალია.}|başka gün;{იქნებ ხვალ?}|anlaşmak;{შევთანხმდით!}
+anlat: Kibarca geri çevirirken üç adım kullan: üzüldüğünü söyle ({სამწუხაროდ}), nedenini söyle ({დავალება მაქვს}), başka gün öner ({იქნებ ხვალ?}).
+yanlis: {მოდი, კინოში მივდივართ!}|{მოდი, კინოში წავიდეთ!}|“Hadi gidelim” için {წავიდეთ} gerekir.
+soz: სიამოვნებით = memnuniyetle
+soz: იდეა = fikir
+soz: იქნებ = belki
+soz: შევთანხმდით! = Anlaştık!
+soz: ვისეირნოთ = gezelim, yürüyüş yapalım
+soz: ვჭამოთ = yiyelim
+soz: მოვუსმინოთ = dinleyelim
+orn: მოდი, პარკში ვისეირნოთ! = Hadi parkta gezelim!
+orn: მოდი, ნაყინი ვჭამოთ! = Hadi dondurma yiyelim!
+orn: მოდი, მუსიკას მოვუსმინოთ! = Hadi müzik dinleyelim!
+orn: დღეს არა, იქნებ შაბათს? = Bugün olmaz, belki cumartesi?
+kon: საბა: მოდი, ფეხბურთი ვითამაშოთ! = Hadi futbol oynayalım!
+kon: გიორგი: სამწუხაროდ, დავალება მაქვს. = Ne yazık ki ödevim var.
+kon: საბა: მერე ნაყინიც ვჭამოთ! = Sonra dondurma da yiyelim!
+kon: გიორგი: დავალება? რა დავალება? წავიდეთ! = Ödev mi? Ne ödevi? Gidelim!
+[dene]
+sec|Giorgi neden fikrini değiştirdi?|dondurma yemek için|ödevi bittiği için;hava güzel olduğu için;annesi izin verdiği için|{მერე ნაყინიც ვჭამოთ!}
+sec|Çağrıyı sevinerek kabul ediyorsun. Ne dersin?|{სიამოვნებით!}|{სამწუხაროდ!};{იქნებ ხვალ?};{არ მცალია.}|“Memnuniyetle!”
+[test]
+sec|“Hadi dondurma yiyelim!” hangisidir?|{მოდი, ნაყინი ვჭამოთ!}|{ნაყინს ვჭამ!};{ნაყინი გინდა?};{ნაყინი ვჭამე!}|“-alım” için sona {-თ} gelir.
+dinle|{დღეს არა, იქნებ შაბათს?}|Bugün olmaz, belki cumartesi?|Bugün olur, saat kaçta?;Cumartesi olmaz.;Bugün cumartesi mi?|{იქნებ} belki demektir.
+sirala|“Hadi bugün parkta gezelim!”|{მოდი, დღეს პარკში ვისეირნოთ!}|{ვჭამოთ}|{ვისეირნოთ} gezelim demektir.
+
+@ 5
+tablo: Telefonda|Ne zaman?;Söz|açarken;{ალო! გისმენთ.}|birini isterken;{ნინო სახლშია?}|bekletirken;{ერთი წუთით!}|ileti alırken;{რამე გადავცე?}|kapatırken;{მოგვიანებით დაგირეკავ!}
+anlat: {გისმენთ} sözcüğü sözcüğüne “sizi dinliyorum” demektir. Hem telefonda hem dükkânda “Buyurun” yerine geçer.
+yanlis: {მე ლუკა ლაპარაკობ.}|{ლუკა ვარ.}|Telefonda kendini {... ვარ} ile tanıt.
+soz: ალო! = Alo!
+soz: გისმენთ = buyurun, sizi dinliyorum
+soz: ერთი წუთით = bir dakika
+soz: მოგვიანებით = daha sonra
+soz: დაგირეკავ = seni ararım
+soz: გადავცე = ileteyim
+soz: მოვა = gelecek
+soz: რამე = bir şey
+orn: ალო! გამარჯობა, ლუკა ვარ. = Alo! Merhaba, ben Luka.
+orn: მოგვიანებით დაგირეკავ, ახლა არ მცალია. = Seni sonra ararım, şimdi vaktim yok.
+orn: ერთი წუთით, ახლავე! = Bir dakika, hemen!
+orn: დედა მალე მოვა. = Annem birazdan gelecek.
+soz: ახლავე = hemen şimdi
+soz: მალე = birazdan, yakında
+kon: ლუკა: ალო! გამარჯობა! ნინო სახლშია? = Alo! Merhaba! Nino evde mi?
+kon: დედა: გამარჯობა, ლუკა. არა, ნინო მუსიკაზეა. = Merhaba Luka. Hayır, Nino müzik dersinde.
+kon: ლუკა: როდის მოვა? = Ne zaman gelecek?
+kon: დედა: ექვს საათზე. რამე გადავცე? = Saat altıda. Bir şey ileteyim mi?
+kon: ლუკა: დიახ, თუ შეიძლება. ხვალ ოთხ საათზე ფეხბურთს ვთამაშობთ. = Evet, lütfen. Yarın dörtte futbol oynuyoruz.
+kon: დედა: კარგი, გადავცემ. სად? = Tamam, iletirim. Nerede?
+kon: ლუკა: სკოლის ეზოში. ბურთი ნინოს აქვს! = Okul bahçesinde. Top Ninoʼda!
+[dene]
+sec|Nino saat kaçta eve gelecek?|altıda|dörtte;beşte;yedide|{ექვს საათზე}
+sec|Telefonu açan ne der?|{ალო! გისმენთ.}|{ნახვამდის!};{რამდენი წლის ხარ?};{შევთანხმდით!}|“Alo! Buyurun.”
+[test]
+sec|Futbol nerede oynanacak?|okul bahçesinde|parkta;Lukaʼnın evinde;sokakta|{სკოლის ეზოში}
+dinle|{მოგვიანებით დაგირეკავ!}|Seni sonra ararım!|Beni sonra ara!;Şimdi arıyorum!;Yarın geleceğim!|{დაგირეკავ} seni ararım demektir.
+sirala|“Alo, Elene şimdi evde mi?”|{ალო, ელენე ახლა სახლშია?}|{მივდივარ}|{სახლშია} evde demektir.
+
+@ 6
+anlat: İkinci metin: Lukaʼnın cumartesi günü. Kim ne yapıyor, işaretle.
+oku: დღეს შაბათია. ლუკას თავისუფალი დრო აქვს. = Bugün cumartesi. Lukaʼnın boş zamanı var.
+oku: დილით ის დოლზე უკრავს. მეზობლებს აღარ სძინავთ! = Sabahleyin davul çalıyor. Komşular artık uyumuyor!
+oku: მერე ლუკა და გია ეზოში კალათბურთს თამაშობენ. = Sonra Luka ile Gia bahçede basketbol oynuyor.
+oku: გია მაღალია და უკეთესად თამაშობს. = Gia uzun ve daha iyi oynuyor.
+oku: პატარა ზურასაც უნდა ითამაშოს. = Küçük Zura da oynamak istiyor.
+oku: ზურა ბურთზე ჯდება და აღარ დგება. = Zura topun üstüne oturuyor ve bir daha kalkmıyor.
+oku: „თამაში დამთავრდა!“ – იცინის გია. „ახლა ნაყინის დროა!“ = “Oyun bitti!” diye gülüyor Gia. “Şimdi dondurma zamanı!”
+soz: უკეთესად = daha iyi (biçimde)
+soz: ჯდება = oturuyor (oturma işi)
+soz: დგება = kalkıyor
+soz: დამთავრდა = bitti
+tablo: O ve onlar|O;Onlar|{თამაშობს};{თამაშობენ}|{ცეკვავს};{ცეკვავენ}|{უკრავს};{უკრავენ}|{ხტება};{ხტებიან}|{მღერის};{მღერიან}
+yanlis: {ბავშვები თამაშობს.}|{ბავშვები თამაშობენ.}|Birden çok canlı: çoğul fiil.
+orn: გოგოები ცეკვავენ, ბიჭები მღერიან. = Kızlar dans ediyor, erkekler şarkı söylüyor.
+[dene]
+sec|Komşular neden uyumuyor?|Luka davul çaldığı için|Zura ağladığı için;top sesi yüzünden;sabah olduğu için|{დილით ის დოლზე უკრავს.}
+sec|Oyun neden bitti?|Zura topun üstüne oturduğu için|yağmur yağdığı için;Gia yorulduğu için;top kaybolduğu için|{ზურა ბურთზე ჯდება}
+[test]
+sec|Boşluğa ne gelir? {ბიჭები ხტებ___.}|{იან}|{ა};{ით};{ის}|Birden çok kişi: {ხტებიან}
+sirala|“Gia her zaman daha iyi oynuyor.”|{გია ყოველთვის უკეთესად თამაშობს.}|{თამაშობენ}|Bir kişi: {თამაშობს}
+sec|{დამთავრდა} ne demektir?|bitti|başladı;gitti;oturdu|{თამაში დამთავრდა!} Oyun bitti!
+
+@ 7|Yazma|Doğum günü çağrısı
+anlat: Elene, Lukaʼyı doğum gününe çağırıyor. Çağrıyı ve yanıtı oku, sonra kendi çağrını yaz.
+oku: გამარჯობა, ლუკა! = Merhaba Luka!
+oku: შაბათს ჩემი დაბადების დღეა. = Cumartesi benim doğum günüm.
+oku: მოდი ჩვენთან ხუთ საათზე! = Saat beşte bize gel!
+oku: გვექნება ტორტი, მუსიკა და თამაშები. = Pasta, müzik ve oyunlar olacak.
+oku: წამოიღე შენი დოლი! = Davulunu getir!
+oku: გელოდები. ელენე = Seni bekliyorum. Elene
+oku: გმადლობ, ელენე! სიამოვნებით მოვალ. = Teşekkürler Elene! Memnuniyetle geleceğim.
+oku: დოლი მძიმეა, მაგრამ წამოვიღებ. ლუკა = Davul ağır ama getireceğim. Luka
+soz: დაბადების დღე = doğum günü|foto/1f382
+soz: გვექნება = -imiz olacak
+soz: ტორტი = pasta
+soz: წამოიღე = getir
+soz: წამოვიღებ = getireceğim
+soz: გელოდები = seni bekliyorum
+soz: მოვალ = geleceğim
+tablo: Çağrının parçaları|Soru;Elene ne yazdı?|{რა?};{დაბადების დღეა}|{როდის?};{შაბათს, ხუთ საათზე}|{სად?};{ჩვენთან}|{რა წამოვიღო?};{შენი დოლი}
+yanlis: {შაბათი ხუთი საათი მოდი!}|{შაბათს ხუთ საათზე მოდი!}|Günde {-ს}, saatte {-ზე} kullanılır.
+anlat: Yazma görevi: Kendi çağrını yaz: ne, ne zaman, nerede, ne getirsin? Son satıra {გელოდები!} yaz.
+soz: წამოვიღო = getireyim
+[dene]
+sec|Doğum günü ne zaman?|cumartesi beşte|pazar beşte;cumartesi altıda;cuma dörtte|{შაბათს ... ხუთ საათზე}
+sec|Luka ne getirecek?|davulunu|pasta;top;kedisini|{წამოიღე შენი დოლი!}
+sirala|“Cumartesi benim doğum günüm.”|{შაბათს ჩემი დაბადების დღეა.}|{შენი}|{ჩემი} benim demektir.
+yaz|“Pasta” sözcüğünü Gürcüce yaz.|{ტორტი}||{ტორ-ტი}
+dinle|{სიამოვნებით მოვალ!}|Memnuniyetle geleceğim!|Ne yazık ki gelemem!;Memnun oldum!;Yarın gel!|{მოვალ} geleceğim demektir.
+[test]
+sec|Bu çağrıda hangi bilgi eksik olsaydı gidilemezdi?|{როდის?}|{რატომ?};{რა ფერია?};{რა ღირს?}|“Ne zaman” ve “nerede” mutlaka yazılır.
+sec|Luka davulu için ne diyor?|ağır|yeni;küçük;bozuk|{დოლი მძიმეა}
+dinle|{მოდი ჩვენთან ექვს საათზე!}|Saat altıda bize gel!|Saat beşte size geliriz!;Altı kişi geliyoruz!;Altıda evden çık!|{ჩვენთან} bizde, bize demektir.
+sirala|“Pasta, müzik ve oyunlar olacak.”|{გვექნება ტორტი, მუსიკა და თამაშები.}|{გვაქვს}|{გვექნება} gelecek zamandır.
+yaz|“Ne zaman?” sözcüğünü Gürcüce yaz.|{როდის}||{რო-დის}
+sec|{გელოდები!} ne demektir?|Seni bekliyorum!|Beni bekle!;Seni arıyorum!;Geç kaldın!|{გ-} “seni” demektir.
+sec|Çağrıya gelemiyorsun. Yanıtın nasıl başlar?|{სამწუხაროდ, არ მცალია.}|{სიამოვნებით მოვალ!};{შევთანხმდით!};{კარგი იდეაა!}|“Ne yazık ki vaktim yok.”
+esle|Soruyu yanıtıyla eşleştir.|{რა?}={დაბადების დღე};{როდის?}={შაბათს};{სად?}={ჩვენთან};{ვინ?}={ლუკა}||Çağrının dört sorusu.
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Ünitenin özetini oku. Sonra bir arkadaşınla hafta sonu planı yap.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Oyun;{ფეხბურთს ვთამაშობ}|Çalgı;{გიტარაზე ვუკრავ}|İstek;{მინდა ვითამაშო}|Hadi;{მოდი, ვითამაშოთ!}|Vaktim yok;{სამწუხაროდ, არ მცალია}|Telefon;{ალო! გისმენთ.}
+anlat: Türkçede “oynamak istiyorum” sırası “önce iş, sonra istek”tir. Gürcücede tersidir: önce {მინდა}, sonra {ვითამაშო}. Çeviriye istekten başla.
+orn: შაბათს მინდა კინოში წავიდე. = Cumartesi sinemaya gitmek istiyorum.
+orn: ჩემს ძმას ყოველდღე უნდა ითამაშოს. = Kardeşim her gün oynamak istiyor.
+orn: თავისუფალ დროს წიგნებს ვკითხულობ. = Boş zamanımda kitap okurum.
+orn: მოდი, ერთად ვისწავლოთ! = Hadi birlikte öğrenelim!
+soz: ერთად = birlikte
+kultur: Gürcü dansında erkekler parmak uçlarında dans edebilir ve bunu özel bir ayakkabı ucu olmadan, yumuşak çizmelerle yapar. Bunun için çocukluktan başlayıp yıllarca çalışırlar.
+kon: ნინო: გიორგი, რა გინდა გააკეთო კვირას? = Giorgi, pazar günü ne yapmak istiyorsun?
+kon: გიორგი: მინდა დავისვენო და დავიძინო. = Dinlenmek ve uyumak istiyorum.
+kon: ნინო: მთელი დღე? = Bütün gün mü?
+kon: გიორგი: კი! ეს ჩემი საყვარელი სპორტია! = Evet! Bu benim en sevdiğim spor!
+yanlis: {თავისუფალი დროში ვკითხულობ.}|{თავისუფალ დროს ვკითხულობ.}|“Boş zamanda” kalıbı {თავისუფალ დროს}.
+soz: მთელი = bütün
+soz: გააკეთო = yapasın
+anlat: Konuşma görevi: Üç çağrı yap: birini arkadaşın sevinerek kabul etsin, birini geri çevirsin, birinde başka gün önersin.
+[dene]
+sec|Giorgiʼnin “en sevdiği spor” hangisi?|uyumak|futbol;yüzme;satranç|{მინდა დავისვენო და დავიძინო.}
+sirala|“Cumartesi sinemaya gitmek istiyorum.”|{შაბათს მინდა კინოში წავიდე.}|{წავიდეთ}|“Ben” için {წავიდე}.
+sec|“Boş zamanımda” hangisidir?|{თავისუფალ დროს}|{თავისუფალი დროში};{თავისუფალი დრო};{დროზე}|Kalıptır, öğren.
+yaz|“Oyun” sözcüğünü Gürcüce yaz.|{თამაში}||{თა-მა-ში}
+dinle|{მოდი, ერთად ვისწავლოთ!}|Hadi birlikte öğrenelim!|Birlikte oynuyoruz!;Hadi eve gidelim!;Tek başıma öğreniyorum!|{ერთად} birlikte demektir.
+[test]
+sec|“Basketbol oynamak istiyorum.” hangisidir?|{მინდა კალათბურთი ვითამაშო.}|{მინდა კალათბურთს ვთამაშობ.};{კალათბურთი უნდა.};{გინდა კალათბურთი ითამაშო?}|{მინდა} + {ვითამაშო}
+sec|Boşluğa ne gelir? {მოდი, მუსიკას ___!}|{მოვუსმინოთ}|{ვუსმენ};{უსმენს};{მოსმენა}|“Dinleyelim” anlamı gerekir.
+sirala|“Kardeşim her gün oynamak istiyor.”|{ჩემს ძმას ყოველდღე უნდა ითამაშოს.}|{მინდა}|“O istiyor”: {უნდა}
+dinle|{სამწუხაროდ, კვირას არ მცალია.}|Ne yazık ki pazar günü vaktim yok.|Pazar günü boşum.;Pazar günü geleceğim.;Ne yazık ki bugün pazar.|{არ მცალია} vaktim yok demektir.
+yaz|“Hadi, gidelim!” derken kullanılan “gidelim” sözcüğünü yaz.|{წავიდეთ}||{წავიდე} gideyim, {წავიდეთ} gidelim.
+sec|Gürcü dansında erkekler neyin üstünde dans edebilir?|parmak uçlarının|buzun;suyun;davulun|Kültür kutusunda anlatıldı.
+sec|Hangisi çalgıdır?|{ფლეიტა}|{ფრენბურთი};{რაგბი};{იდეა}|{ფლეიტა} flüt demektir.
+esle|Eşleştir.|{ვუკრავ}={გიტარაზე};{ვთამაშობ}={ჭადრაკს};{ვხატავ}={კატას};{ვჭამ}={ნაყინს}||Fiilin istediği eke bak.
+
+@@
+sec|Boşluğa ne gelir? {ფეხბურთ___ ვთამაშობთ.}|{ს}|{ზე};{ით};{თან}|Oynanan oyuna {-ს}.
+dinle|{ერთი წუთით, დედა მალე მოვა.}|Bir dakika, annem birazdan gelecek.|Annem bir saat sonra gelecek.;Annem evde değil.;Bir dakika bekle, anne!|{მალე} birazdan demektir.
+sirala|“Hadi birlikte şarkı söyleyelim!”|{მოდი, ერთად ვიმღეროთ სიმღერა!}|{ვმღერი}|“-elim” için {ვიმღეროთ}.
+sec|{ნინოს უნდა დაისვენოს.} ne demektir?|Nino dinlenmek istiyor.|Nino dinlenmeli.;Nino dinleniyor.;Nino uyuyor.|Kişide {-ს} varsa istektir.
+yaz|“Belki” sözcüğünü Gürcüce yaz.|{იქნებ}||{იქ-ნებ}

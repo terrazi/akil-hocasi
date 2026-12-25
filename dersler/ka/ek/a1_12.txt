@@ -1,0 +1,235 @@
+@ 1
+tablo: Sabaʼnın ders çizelgesi|Saat;{ორშაბათი};{სამშაბათი}|9.00;{მათემატიკა};{ქართული ენა}|10.00;{ქართული ენა};{ისტორია}|11.00;{ინგლისური ენა};{ბიოლოგია}|12.00;{სპორტი};{ხატვა}
+anlat: Ders adlarının çoğu tanıdık gelir, çünkü birçok dilde benzerdir: {ფიზიკა, ქიმია, ბიოლოგია}. Dinleyince hemen anlarsın.
+yanlis: {ხუთი გაკვეთილები მაქვს.}|{ხუთი გაკვეთილი მაქვს.}|Sayıdan sonra isim tekil kalır.
+yanlis: {ჩემი საყვარელი გაკვეთილი არის მუსიკაში.}|{ჩემი საყვარელი გაკვეთილი მუსიკაა.}|“Müziktir” derken sona yalnız {-ა} gelir.
+soz: ფიზიკა = fizik
+soz: ბიოლოგია = biyoloji
+soz: ინგლისური ენა = İngilizce
+soz: ცხრილი = çizelge
+soz: გამოცდა = sınav
+soz: ადვილი = kolay
+soz: რთული = zor
+soz: საინტერესო = ilginç
+orn: ორშაბათს რა გაკვეთილები გვაქვს? = Pazartesi hangi derslerimiz var?
+orn: მათემატიკა რთულია, მაგრამ საინტერესო. = Matematik zor ama ilginç.
+orn: ხვალ ისტორიის გამოცდა გვაქვს. = Yarın tarih sınavımız var.
+orn: ეს დავალება ძალიან ადვილია. = Bu ödev çok kolay.
+soz: გვაქვს = -imiz var
+[dene]
+sec|Saba salı günü saat onda hangi derste?|{ისტორია}|{ქართული ენა};{ბიოლოგია};{მათემატიკა}|Çizelgede {სამშაბათი} sütununa bak.
+sec|{რთული} sözcüğünün karşıtı hangisidir?|{ადვილი}|{საინტერესო};{ახალი};{დიდი}|zor – kolay
+[test]
+sec|Pazartesi son ders hangisi?|{სპორტი}|{ხატვა};{ინგლისური ენა};{ბიოლოგია}|Saat 12.00ʼye bak.
+dinle|{ხვალ გამოცდა გვაქვს.}|Yarın sınavımız var.|Bugün sınavımız var.;Yarın dersimiz yok.;Sınav çok zor.|{გამოცდა} sınav demektir.
+sirala|“Bu ödev çok kolay.”|{ეს დავალება ძალიან ადვილია.}|{რთული}|{ადვილი} kolay demektir.
+
+@ 2
+tablo: Altı kişi|Kişi;Yapabilir|{მე};{შემიძლია}|{შენ};{შეგიძლია}|{მას};{შეუძლია}|{ჩვენ};{შეგვიძლია}|{თქვენ};{შეგიძლიათ}|{მათ};{შეუძლიათ}
+anlat: Öğrenilen beceriler için {ვიცი} (biliyorum) da çok kullanılır: {ცურვა ვიცი}, yüzme biliyorum. Türkçedeki “yüzme biliyorum” ile tıpatıp aynıdır!
+yanlis: {ნინო ცურვა შეუძლია.}|{ნინოს ცურვა შეუძლია.}|Yapabilen kişiye {-ს} eklenir.
+yanlis: {შემიძლია ვცურავ.}|{ცურვა შემიძლია.}|{შემიძლია} yanında iş, ad biçiminde söylenir: {ცურვა}.
+soz: შეგვიძლია = yapabiliriz
+soz: ვიცი = biliyorum
+soz: იცი = biliyorsun
+soz: თვლა = sayma
+soz: ლაპარაკი = konuşma
+soz: დახმარება = yardım etme, yardım
+soz: მხოლოდ = yalnız
+orn: ქართულად ლაპარაკი შეგიძლია? = Gürcüce konuşabilir misin?
+orn: მხოლოდ ცოტა შემიძლია. = Yalnız biraz yapabilirim.
+orn: ჩვენ ათამდე თვლა შეგვიძლია. = Biz ona kadar sayabiliriz.
+orn: ჩემს ძმას ველოსიპედის ტარება არ შეუძლია. = Kardeşim bisiklet süremiyor.
+soz: ტარება = sürme, taşıma
+kon: გიორგი: ლუკა, ცურვა იცი? = Luka, yüzme biliyor musun?
+kon: ლუკა: კი, კარგად ვიცი. შენ? = Evet, iyi biliyorum. Sen?
+kon: გიორგი: მე მხოლოდ აბაზანაში შემიძლია! = Ben yalnız küvette yüzebiliyorum!
+soz: აბაზანა = banyo, küvet
+[dene]
+sec|“Biz yapabiliriz.” hangisidir?|{შეგვიძლია}|{შემიძლია};{შეუძლიათ};{შეგიძლიათ}|{გვ} “biz”i gösterir.
+sec|Giorgi nerede “yüzebiliyor”?|küvette|denizde;ırmakta;havuzda|{მხოლოდ აბაზანაში}
+[test]
+sec|Boşluğa ne gelir? {___ ცეკვა შეუძლია.}|{ელენეს}|{ელენე};{ელენეა};{ელენეში}|Yapabilen kişiye {-ს} eklenir.
+dinle|{ქართულად ლაპარაკი შეგიძლია?}|Gürcüce konuşabilir misin?|Gürcüce yazabilir misin?;Gürcüce okuyor musun?;Gürcüce zor mu?|{ლაპარაკი} konuşma demektir.
+esle|Kişiyi fiille eşleştir.|{მე}={შემიძლია};{შენ}={შეგიძლია};{მას}={შეუძლია};{ჩვენ}={შეგვიძლია}||Kişi işareti fiilin içindedir.
+
+@ 3
+tablo: Emir ve yasak|Sen;Siz, kibar;Yapma!|{წერე};{წერეთ};{ნუ წერ}|{იკითხე};{იკითხეთ};{ნუ კითხულობ}|{ილაპარაკე};{ილაპარაკეთ};{ნუ ლაპარაკობ}|{ითამაშე};{ითამაშეთ};{ნუ თამაშობ}
+anlat: {წერე} ile {დაწერე} ikisi de “yaz”dır. {დაწერე} “yazıp bitir”, {წერე} ise “yazmayı sürdür” demektir.
+anlat: Kapıda ya da evde konuğa {დაჯექი} denmez, daha kibarı vardır: {დაბრძანდით!} “Buyurun, oturun!”
+yanlis: {არ ლაპარაკობ!} (yasak)|{ნუ ლაპარაკობ!}|{არ ლაპარაკობ} “konuşmuyorsun” demektir.
+yanlis: {გახსენი წიგნი, ბავშვებო!}|{გახსენით წიგნი, ბავშვებო!}|Birden çok kişiye {-თ} eklenir.
+soz: აიღე = al (eline)
+soz: დადე = koy
+soz: მაჩვენე = bana göster
+soz: მომეცი = bana ver
+soz: ჩუმად! = Sessiz!
+soz: დაბრძანდით = buyurun, oturun
+soz: კალამი = kalem
+orn: აიღე კალამი და დაწერე შენი სახელი. = Kalemi al ve adını yaz.
+orn: მაჩვენე დავალება, თუ შეიძლება. = Ödevini göster lütfen.
+orn: დადე წიგნი მაგიდაზე! = Kitabı masaya koy!
+orn: ჩუმად! ბავშვს სძინავს. = Sessiz! Bebek uyuyor.
+orn: ნუ ტირი! = Ağlama!
+soz: სძინავს = uyuyor
+[dene]
+sec|Bir konuk geldi. Ne dersin?|{დაბრძანდით!}|{ადექი!};{ჩუმად!};{წადი!}|“Buyurun, oturun!”
+sec|“Yazma!” hangisidir?|{ნუ წერ!}|{არ წერ.};{დაწერე!};{წერეთ!}|Yasakta {ნუ} kullanılır.
+[test]
+sec|{მომეცი} ne demektir?|Bana ver.|Bana göster.;Masaya koy.;Eline al.|{მომეცი წიგნი!} Bana kitabı ver!
+dinle|{აიღე კალამი და დაწერე!}|Kalemi al ve yaz!|Kalemi koy ve oku!;Kalemi bana ver!;Kalemle çiz!|{აიღე} al demektir.
+sirala|“Kitabı masaya koy lütfen.”|{დადე წიგნი მაგიდაზე, თუ შეიძლება.}|{აიღე}|{დადე} koy demektir.
+
+@ 4
+tablo: Sınıfta can kurtaran sözler|Ne zaman?;Söz|anlamadım;{ვერ გავიგე.}|ne demek?;{რას ნიშნავს ეს სიტყვა?}|bir daha;{კიდევ ერთხელ, თუ შეიძლება.}|daha yüksek;{ხმამაღლა, თუ შეიძლება.}|sorum var;{შეკითხვა მაქვს.}|izin;{შეიძლება, შევიდე?}
+anlat: Bilmediğin bir sözcüğü Gürcüce sor: {რა არის ქართულად} “kelebek”? Yani “Kelebek Gürcüce nedir?” Böylece ders hiç Türkçeye dönmez.
+yanlis: {რა ნიშნავს?}|{რას ნიშნავს?}|“Ne anlama gelir?” derken {რას} kullanılır.
+soz: რას ნიშნავს? = ne demek?
+soz: კიდევ ერთხელ = bir kez daha
+soz: ხმამაღლა = yüksek sesle
+soz: შეკითხვა = soru
+soz: შეიძლება, შევიდე? = Girebilir miyim?
+soz: ვერ გავიგე = anlayamadım
+soz: დაიგვიანე = geç kaldın
+orn: რას ნიშნავს სიტყვა „ეზო“? = “Ezo” sözcüğü ne demek?
+orn: მასწავლებელო, შეკითხვა მაქვს. = Öğretmenim, bir sorum var.
+orn: კიდევ ერთხელ წაიკითხე, ხმამაღლა. = Bir kez daha oku, yüksek sesle.
+orn: გმადლობთ, ახლა ყველაფერი მესმის. = Teşekkürler, şimdi her şeyi anlıyorum.
+soz: ყველაფერი = her şey
+kon: ლუკა: უკაცრავად, შეიძლება, შევიდე? = Affedersiniz, girebilir miyim?
+kon: მასწავლებელი: ლუკა, რატომ დაიგვიანე? = Luka, neden geç kaldın?
+kon: ლუკა: ავტობუსი ძალიან ნელია. = Otobüs çok yavaş.
+kon: მასწავლებელი: კარგი. დაჯექი და გახსენი წიგნი. = Tamam. Otur ve kitabını aç.
+kon: ლუკა: უკაცრავად ... წიგნი ავტობუსშია! = Affedersiniz... kitap otobüste!
+[dene]
+sec|Lukaʼnın kitabı nerede?|otobüste|evde;çantada;masada|{წიგნი ავტობუსშია!}
+sec|Bir sözcüğün anlamını nasıl sorarsın?|{რას ნიშნავს?}|{შეიძლება, შევიდე?};{რომელი საათია?};{როგორ ხარ?}|“Ne demek?”
+[test]
+sec|Geç kaldın, kapıdasın. Ne dersin?|{შეიძლება, შევიდე?}|{შეკითხვა მაქვს.};{ვერ გავიგე.};{კიდევ ერთხელ.}|“Girebilir miyim?”
+dinle|{კიდევ ერთხელ, თუ შეიძლება.}|Bir kez daha lütfen.|Yüksek sesle lütfen.;Yavaş lütfen.;Bir soru lütfen.|{ერთხელ} bir kez demektir.
+sirala|“Öğretmenim, bir sorum var.”|{მასწავლებელო, ერთი შეკითხვა მაქვს.}|{მინდა}|{მაქვს} bende var demektir.
+
+@ 5
+tablo: Altıdan ona|Sayı;Kaçıncı?|{ექვსი};{მეექვსე}|{შვიდი};{მეშვიდე}|{რვა};{მერვე}|{ცხრა};{მეცხრე}|{ათი};{მეათე}|{ოცი};{მეოცე}
+anlat: Kural: sondaki ünlü düşer, başa {მე-}, sona {-ე} gelir: {რვა} → {მერვე}. Yirmiden büyüklerde {მე-} ortaya girer: {ოცდამეერთე}, yirmi birinci.
+anlat: {პირველი} öteki sıfatlar gibi değişir ({პირველ სართულზე}), ama {-ე} ile bitenler değişmez: {მეორე სართულზე}.
+yanlis: {ერთე გაკვეთილი}|{პირველი გაკვეთილი}|“Birinci” kural dışıdır.
+yanlis: {მეორე სართულში}|{მეორე სართულზე}|“Katta” derken {-ზე} kullanılır.
+soz: სართული = kat
+soz: ბოლო = son
+soz: მეექვსე = altıncı
+soz: მეშვიდე = yedinci
+soz: მეათე = onuncu
+soz: ლიფტი = asansör
+orn: ჩვენი კლასი მესამე სართულზეა. = Bizim sınıf üçüncü katta.
+orn: ბოლო გაკვეთილი სპორტია. = Son ders spor.
+orn: ლიფტით მეცხრე სართულზე ავდივარ. = Asansörle dokuzuncu kata çıkıyorum.
+orn: დღეს პირველი სექტემბერია. = Bugün bir eylül.
+soz: ავდივარ = çıkıyorum
+kultur: Gürcistanʼda zemin kat “birinci kat” ({პირველი სართული}) sayılır. Yani “ikinci kat” dendiğinde yalnız bir kat çıkarsın.
+[dene]
+sec|“Sekizinci” hangisidir?|{მერვე}|{მერვა};{რვე};{მეშვიდე}|{რვა} → {მე-რვ-ე}
+sec|Gürcistanʼda “ikinci kat”a çıkmak için zeminden kaç kat çıkarsın?|bir|iki;üç;hiç|Zemin kat birinci sayılır.
+[test]
+sec|“Dokuzuncu katta” hangisidir?|{მეცხრე სართულზე}|{ცხრა სართულში};{მეცხრე სართულში};{მეცხრეზე სართული}|Katta: {-ზე}
+dinle|{ბოლო გაკვეთილი ხატვაა.}|Son ders resim.|İlk ders resim.;Resim dersi bitti.;Son ders müzik.|{ბოლო} son demektir.
+esle|Sayıyı sırasıyla eşleştir.|{ერთი}={პირველი};{ორი}={მეორე};{რვა}={მერვე};{ათი}={მეათე}||Yalnız “birinci” kural dışıdır.
+
+@ 6
+anlat: İkinci metin: Elene okulunu anlatıyor. Okurken katları kâğıda çiz.
+oku: ჩემი სკოლა დიდი და ნათელია. = Okulum büyük ve aydınlık.
+oku: პირველ სართულზე სპორტდარბაზი და სასადილოა. = Birinci katta spor salonu ve yemekhane var.
+oku: მეორე სართულზე ბიბლიოთეკაა. იქ ყოველთვის სიჩუმეა. = İkinci katta kütüphane var. Orada her zaman sessizlik olur.
+oku: ჩვენი კლასი მესამე სართულზეა. ფანჯრიდან მთა ჩანს. = Bizim sınıf üçüncü katta. Pencereden dağ görünüyor.
+oku: გაკვეთილები ცხრა საათზე იწყება და ორ საათზე მთავრდება. = Dersler dokuzda başlıyor, ikide bitiyor.
+oku: ბოლო გაკვეთილი ხატვაა. მე ყოველთვის კატას ვხატავ. = Son ders resim. Ben hep kedi çiziyorum.
+oku: მასწავლებელი ამბობს: „ელენე, დღეს ძაღლი დახატე!“ = Öğretmen “Elene, bugün köpek çiz!” diyor.
+oku: დღეს ვხატავ ძაღლს ... და კატას! = Bugün bir köpek çiziyorum ... ve bir kedi!
+soz: ნათელი = aydınlık
+soz: სპორტდარბაზი = spor salonu
+soz: სასადილო = yemekhane
+soz: სიჩუმე = sessizlik
+soz: მთავრდება = bitiyor
+soz: ვხატავ = çiziyorum, resim yapıyorum
+tablo: Okulda kim nerede?|Kat;Yer|{პირველი};{სპორტდარბაზი, სასადილო}|{მეორე};{ბიბლიოთეკა}|{მესამე};{ჩვენი კლასი}
+[dene]
+sec|Kütüphane kaçıncı katta?|ikinci|birinci;üçüncü;dördüncü|{მეორე სართულზე ბიბლიოთეკაა.}
+sec|Dersler kaçta bitiyor?|ikide|dokuzda;üçte;on ikide|{ორ საათზე მთავრდება}
+[test]
+sec|Öğretmen Eleneʼden ne çizmesini istiyor?|köpek|kedi;dağ;okul|{დღეს ძაღლი დახატე!}
+sirala|“Pencereden büyük dağ görünüyor.”|{ფანჯრიდან დიდი მთა ჩანს.}|{ფანჯარა}|{-იდან} -den demektir.
+sec|{იწყება} sözcüğünün karşıtı hangisidir?|{მთავრდება}|{ვხატავ};{ჩანს};{მიდის}|başlıyor – bitiyor
+
+@ 7|Yazma|Yeni bir mektup arkadaşı
+anlat: Nino bir mektup arkadaşı arıyor. Önce iletisini oku, sonra ona yanıt yaz.
+oku: გამარჯობა! მე ნინო ვარ. რვა წლის ვარ. = Merhaba! Ben Nino. Sekiz yaşındayım.
+oku: მესამე კლასში ვსწავლობ. = Üçüncü sınıfta okuyorum.
+oku: დღეს ოთხი გაკვეთილი მაქვს: ქართული, მათემატიკა, მუსიკა და სპორტი. = Bugün dört dersim var: Gürcüce, matematik, müzik ve spor.
+oku: ყველაზე მეტად მუსიკა მიყვარს. = En çok müziği seviyorum.
+oku: ცურვა ვიცი, მაგრამ კარგად ხატვა არ შემიძლია. = Yüzme biliyorum ama iyi resim yapamıyorum.
+oku: შენ რომელ კლასში ხარ? რა გიყვარს? = Sen kaçıncı sınıftasın? Neyi seviyorsun?
+oku: მომწერე! ნინო = Bana yaz! Nino
+soz: ყველაზე მეტად = en çok
+soz: მომწერე = bana yaz
+soz: რომელ კლასში? = kaçıncı sınıfta?
+tablo: Yanıtının iskeleti|Sıra;Cümle|1;{გამარჯობა, ნინო!}|2;{მე ... ვარ. ... წლის ვარ.}|3;{... კლასში ვსწავლობ.}|4;{ყველაზე მეტად ... მიყვარს.}|5;{... შემიძლია, მაგრამ ... არ შემიძლია.}|6;{ნახვამდის!}
+yanlis: {მესამე კლასზე ვარ.}|{მესამე კლასში ვარ.}|“Sınıfta” derken {-ში} kullanılır.
+anlat: Yazma görevi: İskeletteki boşlukları kendin için doldur. Büyükler “kaçıncı sınıf” yerine işini yazabilir: {ბანკში ვმუშაობ}, bankada çalışıyorum.
+soz: ვმუშაობ = çalışıyorum
+[dene]
+sec|Nino kaçıncı sınıfta?|üçüncü|ikinci;sekizinci;dördüncü|{მესამე კლასში}
+sec|Nino neyi iyi yapamıyor?|resim|yüzme;müzik;spor|{კარგად ხატვა არ შემიძლია}
+sirala|“Üçüncü sınıfta okuyorum.”|{მე მესამე კლასში ვსწავლობ.}|{სამი}|{მესამე} üçüncü demektir.
+yaz|“Ders” sözcüğünü Gürcüce yaz.|{გაკვეთილი}||{გაკ-ვე-თი-ლი}
+dinle|{ყველაზე მეტად სპორტი მიყვარს.}|En çok sporu seviyorum.|Sporu hiç sevmem.;Bugün spor var.;Spor çok zor.|{ყველაზე მეტად} en çok demektir.
+[test]
+sec|Ninoʼnun bugün kaç dersi var?|dört|üç;beş;sekiz|{ოთხი გაკვეთილი}
+sec|{მომწერე!} ne demektir?|Bana yaz!|Yazma!;Yazıyorum!;Bana göster!|{მო-მ-წერე}: buraya, bana, yaz
+sirala|“Yüzme biliyorum ama dans edemiyorum.”|{ცურვა ვიცი, მაგრამ ცეკვა არ შემიძლია.}|{იცი}|{მაგრამ} ama demektir.
+dinle|{შენ რომელ კლასში ხარ?}|Sen kaçıncı sınıftasın?|Senin sınıfın nerede?;Sınıfta kim var?;Sen kaç yaşındasın?|{რომელ} hangi, kaçıncı demektir.
+yaz|“Sınıf” sözcüğünü Gürcüce yaz.|{კლასი}||{კლა-სი}
+sec|Boşluğa ne gelir? {მეხუთე კლას___ ვარ.}|{ში}|{ზე};{ით};{იდან}|“Sınıfta”: {კლასში}
+sec|Mektubun sonunda ne yazılır?|{ნახვამდის!}|{გამარჯობა!};{როგორ ხარ?};{ვინ არის?}|Veda sözüyle biter.
+esle|Eşleştir.|{მიყვარს}=seviyorum;{ვიცი}=biliyorum;{ვსწავლობ}=okuyorum, öğreniyorum;{ვმუშაობ}=çalışıyorum||Kendini anlatan dört fiil.
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Ünitenin özetini oku. Sonra kendi haftalık ders ya da iş çizelgeni Gürcüce yaz.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Dersler;{ხუთი გაკვეთილი მაქვს.}|Yapabilmek;{ცურვა შემიძლია. ცურვა ვიცი.}|Emir;{დაწერე! დაწერეთ!}|Yasak;{ნუ ლაპარაკობ!}|Sıra;{პირველი, მეორე, მესამე}|Anlamadım;{ვერ გავიგე. რას ნიშნავს?}
+anlat: Türkçede “yüzebilirim” tek sözcüktür, Gürcücede iki parçadır: önce iş, sonra yapabilmek. {ცურვა} + {შემიძლია}. Çevirirken “yüzme + yapabilirim” diye düşün.
+orn: ქართულად კითხვა და წერა შემიძლია. = Gürcüce okuyup yazabilirim.
+orn: ნუ ტირი, გამოცდა ადვილია! = Ağlama, sınav kolay!
+orn: გახსენით წიგნი, მეათე გვერდი. = Kitabı açın, onuncu sayfa.
+soz: გვერდი = sayfa
+kultur: Gürcistan okullarında notlar 1ʼden 10ʼa kadar verilir ve en yüksek not 10ʼdur. Öğrenciler öğretmenlerine kadınsa {მასწავლებელო} ya da adıyla {ქალბატონო ნინო} diye seslenir.
+soz: ნიშანი = not (okulda), işaret
+kon: დედა: ნინო, რა ნიშანი გაქვს მათემატიკაში? = Nino, matematikte notun kaç?
+kon: ნინო: რვა. = Sekiz.
+kon: დედა: კარგია! და მუსიკაში? = Güzel! Ya müzikte?
+kon: ნინო: ათი! = On!
+kon: დედა: ყოჩაღ! და სპორტში? = Aferin! Ya sporda?
+kon: ნინო: დედა, დღეს კარგი ამინდია ... = Anne, bugün hava ne güzel...
+soz: ყოჩაღ! = Aferin!
+yanlis: {ნუ არ ლაპარაკობ!}|{ნუ ლაპარაკობ!}|{ნუ} zaten olumsuzdur, yanına {არ} gelmez.
+anlat: Konuşma görevi: Öğretmen ol! Arkadaşına art arda beş emir ver: otur, kalk, kitabı aç, oku, yaz. Doğru yaparsa {ყოჩაღ!} de.
+[dene]
+sec|“Aferin!” hangisidir?|{ყოჩაღ!}|{ჩუმად!};{უკაცრავად!};{წადი!}|Doğru yapana söylenir.
+sirala|“Gürcüce okuyup yazabilirim.”|{ქართულად კითხვა და წერა შემიძლია.}|{წერს}|İş adı + {შემიძლია}
+sec|Nino neden havadan söz etmeye başladı?|spor notu iyi olmadığı için|dışarı çıkmak istediği için;hava kötü olduğu için;annesi sorduğu için|Soruyu yanıtlamak istemiyor!
+yaz|“Zor” sözcüğünü Gürcüce yaz.|{რთული}||{რთუ-ლი}
+dinle|{გახსენით წიგნი, მეათე გვერდი.}|Kitabı açın, onuncu sayfa.|Kitabı kapatın, sayfa on bir.;On kitap açın.;Kitabı okuyun, ikinci sayfa.|{მეათე} onuncu demektir.
+[test]
+sec|“Koşma!” hangisidir?|{ნუ დარბიხარ!}|{არ დარბიხარ.};{ირბინე!};{დარბიხარ?}|Yasakta {ნუ}.
+sec|Gürcistanʼda en yüksek not kaçtır?|10|5;100;12|Kültür kutusunda anlatıldı.
+dinle|{ხვალ ადვილი გამოცდა გვაქვს.}|Yarın kolay bir sınavımız var.|Yarın zor bir sınavımız var.;Dünkü sınav kolaydı.;Yarın sınavımız yok.|{ადვილი} kolay demektir.
+sirala|“Kitabı aç ve yüksek sesle oku.”|{გახსენი წიგნი და ხმამაღლა წაიკითხე.}|{დახურე}|{ხმამაღლა} yüksek sesle demektir.
+sec|Boşluğa ne gelir? {ლუკას ჩოგბურთის თამაში ___.}|{შეუძლია}|{შემიძლია};{შეგიძლია};{შეგვიძლია}|“O” için {შეუძლია}.
+yaz|“Sınav” sözcüğünü Gürcüce yaz.|{გამოცდა}||{გა-მოც-და}
+sec|Hangisi kibar biçimdir?|{წაიკითხეთ}|{წაიკითხე};{დაწერე};{მოდი}|Kibar biçim {-თ} ile biter.
+esle|Emri Türkçesiyle eşleştir.|{აიღე}=al;{დადე}=koy;{მაჩვენე}=göster;{მომეცი}=ver||Sınıfta her gün duyarsın.
+
+@@
+sec|“Üçüncü katta” hangisidir?|{მესამე სართულზე}|{სამი სართულში};{მესამე სართულში};{სამ სართულზე}|{მესამე} + {სართულზე}
+dinle|{ვერ გავიგე. კიდევ ერთხელ, თუ შეიძლება.}|Anlayamadım. Bir kez daha lütfen.|Anladım, teşekkürler.;Duymuyorum, yüksek sesle lütfen.;Sorum var, girebilir miyim?|{ვერ გავიგე} anlayamadım demektir.
+sirala|“Kalemi al ve adını yaz.”|{აიღე კალამი და დაწერე სახელი.}|{წერს}|{აიღე} al demektir.
+sec|{ცურვა ვიცი.} ne demektir?|Yüzme biliyorum.|Yüzmeyi seviyorum.;Yüzmek istiyorum.;Yüzemiyorum.|{ვიცი} biliyorum demektir.
+yaz|“Kolay” sözcüğünü Gürcüce yaz.|{ადვილი}||{ად-ვი-ლი}

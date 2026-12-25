@@ -1,0 +1,226 @@
+@ 1
+tablo: Adı ve sıfatı|Ad;Sıfat;Türkçe|{მზე};{მზიანი};güneşli|{ქარი};{ქარიანი};rüzgârlı|{წვიმა};{წვიმიანი};yağmurlu|{ღრუბელი};{ღრუბლიანი};bulutlu|{ნისლი};{ნისლიანი};sisli
+anlat: {-იანი} eki Türkçedeki “-li, -lı” gibidir: {მზე} güneş, {მზიანი დღე} güneşli gün. Aynı eki başka sözcüklerde de görürsün: {შაქრიანი ჩაი}, şekerli çay.
+yanlis: {დღეს ცივია.} (hava için)|{დღეს ცივა.}|{ცივია} bir nesne için söylenir: {წყალი ცივია}, su soğuk.
+yanlis: {წვიმა არის.}|{წვიმს.}|Yağmur tek bir fiille anlatılır, {არის} gerekmez.
+soz: წვიმა = yağmur
+soz: თოვლი = kar
+soz: ღრუბელი = bulut|foto/2601
+soz: ნისლი = sis
+soz: ცისარტყელა = gökkuşağı|foto/1f308
+soz: ქარიშხალი = fırtına
+soz: მზიანი = güneşli
+soz: ღრუბლიანი = bulutlu
+orn: დღეს მზიანი დღეა. = Bugün güneşli bir gün.
+orn: დილით ნისლი იყო. = Sabah sis vardı.
+orn: ნახე, რა ლამაზი ცისარტყელაა! = Bak, ne güzel bir gökkuşağı!
+orn: ცა ღრუბლიანია, მაგრამ არ წვიმს. = Gökyüzü bulutlu ama yağmur yağmıyor.
+soz: ცა = gökyüzü
+soz: იყო = idi, vardı
+[dene]
+sec|“Rüzgârlı gün” hangisidir?|{ქარიანი დღე}|{ქარი დღე};{მზიანი დღე};{ნისლიანი დღე}|{ქარი} + {-იანი}
+resim|foto/1f308|{ცისარტყელა}|{ღრუბელი};{ქარიშხალი};{ნისლი}|{ცისარტყელა} gökkuşağı demektir.
+[test]
+sec|{შაქრიანი ჩაი} ne demektir?|şekerli çay|şekersiz çay;soğuk çay;çay şekeri|{-იანი} “-li” anlamı verir.
+dinle|{ცა ღრუბლიანია.}|Gökyüzü bulutlu.|Gökyüzü mavi.;Hava sisli.;Yağmur yağıyor.|{ღრუბელი} bulut demektir.
+sirala|“Bugün güneşli bir gün.”|{დღეს მზიანი დღე არის.}|{მზე}|Sıfat isimden önce gelir.
+
+@ 2
+tablo: Mevsimler ve “-de” biçimi|Mevsim;Ne zaman?;Hava|{გაზაფხული};{გაზაფხულზე};{თბილა}|{ზაფხული};{ზაფხულში};{ცხელა}|{შემოდგომა};{შემოდგომაზე};{გრილა}|{ზამთარი};{ზამთარში};{ცივა}
+anlat: Hangi mevsimde {-ში}, hangisinde {-ზე}? Kısa yol: {ზა-} ile başlayan iki mevsim {-ში} alır: {ზაფხულში, ზამთარში}. Öteki ikisi {-ზე} alır.
+yanlis: {გაზაფხულში ყვავილებია.}|{გაზაფხულზე ყვავილებია.}|İlkbaharda {-ზე} kullanılır.
+soz: წელი = yıl
+soz: სეზონი = sezon, mevsim
+soz: ფოთოლი = yaprak
+soz: ყვითელი = sarı
+soz: მოკლე = kısa
+soz: გრძელი = uzun
+orn: წელიწადში ოთხი დროა. = Bir yılda dört mevsim vardır.
+orn: შემოდგომაზე ფოთლები ყვითელია. = Sonbaharda yapraklar sarıdır.
+orn: ზამთარში დღე მოკლეა, ღამე გრძელია. = Kışın gün kısa, gece uzundur.
+orn: ზაფხულში ზღვაზე მივდივართ. = Yazın denize gidiyoruz.
+orn: შენ რომელი დრო გიყვარს? = Sen hangi mevsimi seviyorsun?
+soz: წელიწადი = yıl
+soz: დრო = zaman; mevsim
+anlat: “Mevsim” için {წელიწადის დრო} denir. Sözcüğü sözcüğüne “yılın zamanı”dır.
+kon: გიორგი: შენ რომელი დრო გიყვარს, ნინო? = Sen hangi mevsimi seviyorsun Nino?
+kon: ნინო: ზამთარი! თოვლი მიყვარს. = Kışı! Karı seviyorum.
+kon: გიორგი: მე ზაფხული მიყვარს. ზაფხულში სკოლა არ არის! = Ben yazı seviyorum. Yazın okul yok!
+[dene]
+sec|“Kışın” hangisidir?|{ზამთარში}|{ზამთარზე};{ზაფხულში};{ზამთარი}|{ზამთარი} + {-ში}
+sec|Giorgi yazı neden seviyor?|okul olmadığı için|kar yağdığı için;denizi sevdiği için;hava serin olduğu için|{ზაფხულში სკოლა არ არის!}
+[test]
+sec|Hangisi doğrudur?|{შემოდგომაზე}|{შემოდგომაში};{ზაფხულზე};{გაზაფხულში}|{ზა-} ile başlamayan mevsimler {-ზე} alır.
+dinle|{ზამთარში ღამე გრძელია.}|Kışın gece uzundur.|Kışın gün uzundur.;Yazın gece kısadır.;Kışın gece soğuktur.|{გრძელი} uzun demektir.
+sirala|“Yazın denize gidiyoruz.”|{ზაფხულში ზღვაზე მივდივართ.}|{ზამთარში}|{ზღვაზე} denize demektir.
+
+@ 3
+tablo: Sıfat isimle birlikte nasıl değişir?|Biçim;{დიდი};{პატარა}|yalın;{დიდი სახლი};{პატარა სახლი}|-de, -e;{დიდ სახლში};{პატარა სახლში}|-i, -e ({-ს});{დიდ სახლს};{პატარა სახლს}|-in;{დიდი სახლის};{პატარა სახლის}|-den;{დიდი სახლიდან};{პატარა სახლიდან}
+anlat: Tabloya bak: {ი} yalnız {-ს, -ში, -ზე, -თან} eklerinden önce düşer. {-ის, -ით, -იდან} gibi {ი} ile başlayan eklerde yerinde kalır: {დიდი სახლიდან}.
+yanlis: {დიდი ქალაქში ვცხოვრობ.}|{დიდ ქალაქში ვცხოვრობ.}|{-ში} gelince sıfatın {ი} harfi düşer.
+yanlis: {პატარ ოთახში}|{პატარა ოთახში}|{ა} ile biten sıfat değişmez.
+soz: ახალი = yeni
+soz: ძველი = eski
+soz: სველი = ıslak
+soz: მშრალი = kuru
+soz: ამინდი = hava (durumu)
+orn: ახალ სახლში ვცხოვრობთ. = Yeni evde oturuyoruz.
+orn: ცუდ ამინდში სახლში ვართ. = Kötü havada evdeyiz.
+orn: სველი ქოლგა კართან არის. = Islak şemsiye kapının yanında.
+orn: ამ პატარა სოფელში ბევრი თოვლია. = Bu küçük köyde çok kar var.
+soz: ამ = bu (ek alan ismin önünde)
+anlat: “Bu” sözcüğü de değişir: {ეს სახლი} bu ev, ama {ამ სახლში} bu evde.
+[dene]
+sec|Boşluğa ne gelir? {___ ქალაქში ვცხოვრობ.} (eski)|{ძველ}|{ძველი};{ძველს};{ძველია}|{-ში} önünde sıfat {ი} harfini bırakır.
+sec|“Bu köyde” hangisidir?|{ამ სოფელში}|{ეს სოფელში};{ამ სოფელი};{ის სოფელში}|Ek alan ismin önünde {ეს} → {ამ}
+[test]
+sec|Hangisi doğrudur?|{კარგ სკოლაში}|{კარგი სკოლაში};{კარგს სკოლაში};{კარგში სკოლა}|{კარგი} → {კარგ}
+sec|“Büyük evden” hangisidir?|{დიდი სახლიდან}|{დიდ სახლში};{დიდ სახლს};{დიდი სახლი}|{-იდან} önünde {ი} kalır.
+sirala|“Yeni evde oturuyoruz.”|{ახალ სახლში ვცხოვრობთ.}|{ახალი}|{-ში} önünde {ახალ}.
+
+@ 4
+tablo: “Üzerimde var” üç fiille|Ne?;Ben;Sen;O|giysi, ayakkabı;{მაცვია};{გაცვია};{აცვია}|şapka;{მახურავს};{გახურავს};{ახურავს}|gözlük, atkı;{მიკეთია};{გიკეთია};{უკეთია}
+anlat: Gürcüce, giysinin nasıl takıldığına bakar: içine girilen {მაცვია}, başa konan {მახურავს}, takılan {მიკეთია}.
+yanlis: {ქუდი მაცვია.}|{ქუდი მახურავს.}|Şapka başa “örtülür”.
+yanlis: {სათვალე მაცვია.}|{სათვალე მიკეთია.}|Gözlük “takılır”.
+soz: კაბა = elbise
+soz: პერანგი = gömlek
+soz: სათვალე = gözlük|foto/1f453
+soz: ჩექმა = çizme|foto/1f462
+soz: ტანსაცმელი = giysi, giyecek
+soz: აცვია = üzerinde var
+soz: მახურავს = başımda var
+soz: მიკეთია = takıyorum
+orn: დედას წითელი კაბა აცვია. = Annemin üzerinde kırmızı elbise var.
+orn: ბაბუას სათვალე უკეთია. = Dedem gözlük takıyor.
+orn: შარფი მიკეთია, რადგან ცივა. = Atkı takıyorum, çünkü hava soğuk.
+orn: წვიმს და ჩექმები მაცვია. = Yağmur yağıyor ve çizme giydim.
+soz: რადგან = çünkü
+[dene]
+sec|Dedenin şapkası var. Ne dersin?|{ბაბუას ქუდი ახურავს.}|{ბაბუას ქუდი აცვია.};{ბაბუას ქუდი უკეთია.};{ბაბუას ქუდი მახურავს.}|“O” için {ახურავს}.
+resim|foto/1f453|{სათვალე}|{ჩექმა};{კაბა};{პერანგი}|{სათვალე} gözlük demektir.
+[test]
+sec|Boşluğa ne gelir? {სათვალე ___.} (ben)|{მიკეთია}|{მაცვია};{მახურავს};{უკეთია}|Gözlük “takılır”: {მიკეთია}
+dinle|{დედას წითელი კაბა აცვია.}|Annemin üzerinde kırmızı elbise var.|Annemin kırmızı çantası var.;Annem kırmızı elbise alıyor.;Ablamın üzerinde yeşil elbise var.|{კაბა} elbise demektir.
+esle|Fiili giysiyle eşleştir.|{მაცვია}={შარვალი};{მახურავს}={ქუდი};{მიკეთია}={სათვალე};{მაქვს}={ქოლგა}||Şemsiye giyilmez, elde tutulur.
+
+@ 5
+tablo: Bedenin duydukları|Ben;Sen;O;Türkçe|{მცივა};{გცივა};{სცივა};üşümek|{მცხელა};{გცხელა};{სცხელა};sıcaklamak|{მშია};{გშია};{შია};acıkmak|{მწყურია};{გწყურია};{სწყურია};susamak
+tablo: {-ც}: “de, da”|Yalın;Ekli|{მე};{მეც}|{შენ};{შენც}|{შარფი};{შარფიც}|{დღეს};{დღესაც}|{სახლში};{სახლშიც}
+anlat: Sözcük {ს} ile bitiyorsa araya {ა} girer: {დღეს} → {დღესაც}. Yoksa yalnız {ც} eklenir.
+yanlis: {მე ცივა.}|{მე მცივა.}|{ცივა} hava için, {მცივა} insan içindir.
+soz: მეც = ben de
+soz: შენც = sen de
+soz: ჩაიცვი = giy, giyin
+soz: გაიხადე = çıkar (giysi)
+soz: დაიხურე = tak (şapka)
+orn: მეც მცივა! = Ben de üşüyorum!
+orn: ჩაიცვი ქურთუკი, გარეთ ცივა. = Montunu giy, dışarısı soğuk.
+orn: გცხელა? გაიხადე ქურთუკი. = Sıcakladın mı? Montunu çıkar.
+orn: დღესაც წვიმს. = Bugün de yağmur yağıyor.
+kon: დედა: გიორგი, დაიხურე ქუდი! = Giorgi, şapkanı tak!
+kon: გიორგი: არ მცივა, დედა. = Üşümüyorum anne.
+kon: დედა: მე მცივა. დაიხურე ქუდი! = Ben üşüyorum. Şapkanı tak!
+kon: გიორგი: შენ გცივა და მე მახურავს ქუდი? = Sen üşüyorsun, şapkayı ben mi takıyorum?
+[dene]
+sec|Bu konuşmada kim üşüyor?|anne|Giorgi;ikisi de;hiç kimse|{მე მცივა} diyen annedir.
+sec|“Ben de” hangisidir?|{მეც}|{მე};{შენც};{მესაც}|{მე} + {-ც}
+[test]
+sec|“Üşüyor musun?” hangisidir?|{გცივა?}|{ცივა?};{სცივა?};{მცივა?}|“Sen” için {გ-}.
+dinle|{ჩაიცვი ქურთუკი!}|Montunu giy!|Montunu çıkar!;Montun nerede?;Mont al!|{ჩაიცვი} giy demektir.
+sirala|“Bugün de hava çok soğuk.”|{დღესაც ძალიან ცივა.}|{დღეს}|{დღესაც} bugün de demektir.
+
+@ 6
+anlat: İkinci metin: Giorgi ile Nino karda oynuyor. Önce yalnız Gürcüce dinle, sonra oku.
+oku: ზამთარია. დილიდან თოვს. = Mevsim kış. Sabahtan beri kar yağıyor.
+oku: გიორგი და ნინო ეზოში თოვლის კაცს აკეთებენ. = Giorgi ile Nino avluda kardan adam yapıyor.
+oku: თოვლის კაცს დიდი თავი და გრძელი ცხვირი აქვს. = Kardan adamın büyük bir başı ve uzun bir burnu var.
+oku: ცხვირი სტაფილოა. = Burnu bir havuç.
+oku: „მას სცივა!“ – ამბობს ნინო და შარფს აძლევს. = “O üşüyor!” diyor Nino ve atkı veriyor.
+oku: მერე კურდღელი მოდის და ცხვირს ჭამს! = Sonra bir tavşan geliyor ve burnu yiyor!
+oku: „ახლა კურდღელს აღარ შია!“ – იცინის გიორგი. = “Artık tavşanın karnı aç değil!” diye gülüyor Giorgi.
+soz: ეზო = avlu, bahçe
+soz: თოვლის კაცი = kardan adam|foto/26c4
+soz: ცხვირი = burun
+soz: სტაფილო = havuç|foto/1f955
+soz: კურდღელი = tavşan
+soz: აღარ = artık ... değil
+tablo: Hava raporu|Şehir;Hava;Derece|{თბილისი};{მზიანი};20|{ბათუმი};{წვიმიანი};17|{ქუთაისი};{ღრუბლიანი};18|{სვანეთი};{თოვს};-3
+[dene]
+sec|Kardan adamın burnu nedir?|havuç|elma;taş;dal|{ცხვირი სტაფილოა.}
+sec|Nino kardan adama ne veriyor?|atkı|şapka;eldiven;mont|{შარფს აძლევს}
+[test]
+sec|Burnu kim yedi?|tavşan|köpek;Giorgi;kuş|{კურდღელი მოდის და ცხვირს ჭამს!}
+sec|{აღარ მშია.} ne demektir?|Artık aç değilim.|Hâlâ açım.;Çok açım.;Hiç yemedim.|{აღარ} artık ... değil demektir.
+sirala|“Kışın avluda kar var.”|{ზამთარში ეზოში თოვლი არის.}|{ზაფხულში}|{ეზოში} avluda demektir.
+
+@ 7|Konuşma|Hava durumu sunucusu
+anlat: Bu derste sunucu sensin. Önce örnek yayını dinle, cümle cümle yinele, sonra kendi şehrin için söyle.
+kon: ქალი: დილა მშვიდობისა! დღეს თბილისში მზიანი ამინდია. = Günaydın! Bugün Tiflisʼte hava güneşli.
+kon: ქალი: დილით თორმეტი გრადუსია, დღისით კი ოცი. = Sabah on iki, gündüz ise yirmi derece.
+kon: ქალი: ბათუმში ქარია და წვიმს. = Batumʼda rüzgâr var ve yağmur yağıyor.
+kon: ქალი: მთაში მინუს სამი გრადუსია. ფრთხილად იყავით! = Dağda eksi üç derece. Dikkatli olun!
+kon: ქალი: ხვალ ყველგან თბილა. კარგ დღეს გისურვებთ! = Yarın her yer ılık. İyi günler dilerim!
+soz: დღისით = gündüz
+soz: მინუს = eksi
+soz: ყველგან = her yerde
+soz: ფრთხილად = dikkatle
+soz: კარგ დღეს გისურვებთ! = İyi günler dilerim!
+tablo: Yayın kalıpları|Bölüm;Söz|selam;{დილა მშვიდობისა!}|şehir;{დღეს თბილისში ...}|hava;{მზიანი ამინდია. წვიმს.}|derece;{ოცი გრადუსია.}|öğüt;{ქოლგა აიღეთ!}|veda;{კარგ დღეს გისურვებთ!}
+yanlis: {ოცი გრადუსები}|{ოცი გრადუსი}|Sayıdan sonra isim tekil kalır.
+anlat: Konuşma görevi: Kendi şehrin için dört cümlelik bir yayın hazırla. Aynanın karşısında söyle ya da sesini kaydedip dinle.
+soz: აიღეთ = alın
+[dene]
+sec|Batumʼda hava nasıl?|rüzgârlı ve yağmurlu|güneşli;karlı;sisli|{ქარია და წვიმს.}
+sec|Dağda kaç derece?|-3|3;12;20|{მინუს სამი გრადუსია.}
+dinle|{ქოლგა აიღეთ!}|Şemsiye alın!|Şemsiyeniz nerede?;Şemsiyeyi açın!;Şemsiye pahalı.|{აიღეთ} alın demektir.
+sirala|“Bugün Tiflisʼte hava güneşli.”|{დღეს თბილისში მზიანი ამინდია.}|{მზე}|{მზიანი ამინდი} güneşli hava
+yaz|“Rüzgâr” sözcüğünü Gürcüce yaz.|{ქარი}||{ქა-რი}
+[test]
+sec|Tiflisʼte gündüz kaç derece?|yirmi|on iki;on yedi;üç|{დღისით კი ოცი}
+sec|Yarın hava nasıl olacak?|her yer ılık|her yer karlı;yalnız Batum sıcak;fırtınalı|{ხვალ ყველგან თბილა.}
+dinle|{მინუს ათი გრადუსია.}|Hava eksi on derece.|Hava on derece.;Saat ona on var.;On dakika var.|{მინუს} eksi demektir.
+sec|Yayının sonunda ne denir?|{კარგ დღეს გისურვებთ!}|{დილა მშვიდობისა!};{როგორი ამინდია?};{ვინ არის?}|“İyi günler dilerim!”
+sirala|“Dağda çok soğuk ve kar yağıyor.”|{მთაში ძალიან ცივა და თოვს.}|{ცხელა}|{მთაში} dağda demektir.
+yaz|“Yağmur” sözcüğünü Gürcüce yaz.|{წვიმა}||{წვი-მა}
+sec|{დღისით} sözcüğünün karşıtı hangisidir?|{ღამით}|{დილით};{ხვალ};{დღეს}|Gündüz – geceleyin
+esle|Eşleştir.|{მზიანი}=güneşli;{ქარიანი}=rüzgârlı;{ნისლიანი}=sisli;{წვიმიანი}=yağmurlu||Hepsi {-იანი} ekiyle kurulur.
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Ünitenin özetini oku. Sonra pencereden bak, gördüğün havayı Gürcüce anlat.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Hava;{ცივა. წვიმს. მზიანი დღეა.}|Mevsim;{ზამთარში, გაზაფხულზე}|Sıfat;{დიდი სახლი, დიდ სახლში}|Üzerimde;{მაცვია, მახურავს, მიკეთია}|Üşümek;{მცივა, გცივა?}|de, da;{მეც, შარფიც}
+anlat: Türkçede “hava soğuk” derken “hava” sözcüğünü söyleriz. Gürcücede yalnız {ცივა} yeter. Çeviride fazladan sözcük ekleme.
+orn: გარეთ ცივა, ამიტომ ქურთუკი მაცვია. = Dışarısı soğuk, bu yüzden üzerimde mont var.
+orn: ცუდ ამინდში წიგნს ვკითხულობ. = Kötü havada kitap okurum.
+orn: გაზაფხულზე ხშირად წვიმს, მაგრამ თბილა. = İlkbaharda sık sık yağmur yağar ama hava ılıktır.
+soz: ამიტომ = bu yüzden
+kultur: Gürcistanʼın dağlık bölgelerinde kış uzun sürer. Yüksek köylere giden bazı yollar karla kapandığı için kışın aylarca kullanılamaz. Bu yüzden köylüler kışlık yiyeceklerini sonbaharda hazırlar.
+kon: ელენე: დათო ბიძია, ხვალ სოფელში მივდივართ? = Dato amca, yarın köye gidiyor muyuz?
+kon: დათო: ხვალ თოვლი იქნება. გზა ცუდია. = Yarın kar olacak. Yol kötü.
+kon: ელენე: მაგრამ ბებია გველოდება! = Ama ninem bizi bekliyor!
+kon: დათო: კვირას მზიანი ამინდი იქნება. კვირას წავიდეთ! = Pazar günü hava güneşli olacak. Pazar gidelim!
+soz: გველოდება = bizi bekliyor
+yanlis: {ამინდი ცივა.}|{ცივა.}|“Hava” sözcüğü çevrilmez.
+anlat: Konuşma görevi: Bavulunu hazırla! Bir mevsim söyle, arkadaşın yanına alacağı dört giysiyi saysın. Sonra yer değiştirin.
+[dene]
+sec|“Dışarısı soğuk, bu yüzden üzerimde mont var.” cümlesinde “bu yüzden” hangisidir?|{ამიტომ}|{მაგრამ};{რადგან};{აღარ}|{ამიტომ} bu yüzden, {რადგან} çünkü demektir.
+sirala|“Kötü havada kitap okurum.”|{ცუდ ამინდში წიგნს ვკითხულობ.}|{ცუდი}|{-ში} önünde {ცუდ}.
+sec|Elene ne zaman köye gidecek?|pazar günü|yarın;bugün;kışın|{კვირას წავიდეთ!}
+yaz|“Kar” sözcüğünü Gürcüce yaz.|{თოვლი}||{თოვს} fiiliyle aynı köktendir.
+dinle|{ბებია გველოდება.}|Nine bizi bekliyor.|Nineyi bekliyoruz.;Nine köyde yaşıyor.;Nine geliyor.|{გვ-} “bizi” demektir.
+[test]
+sec|“Hava ılık.” hangisidir?|{თბილა.}|{თბილი ამინდი თბილა.};{თბილი.};{მცხელა.}|Tek sözcük yeter.
+sec|Boşluğa ne gelir? {___ ამინდში სახლში ვართ.} (kötü)|{ცუდ}|{ცუდი};{ცუდს};{ცუდია}|{-ში} önünde {ი} düşer.
+dinle|{გაზაფხულზე ხშირად წვიმს.}|İlkbaharda sık sık yağmur yağar.|Sonbaharda hiç yağmur yağmaz.;İlkbaharda kar yağar.;Yazın yağmur yağmaz.|{ხშირად} sık sık demektir.
+sirala|“Bugün üzerimde yeni bir mont var.”|{დღეს ახალი ქურთუკი მაცვია.}|{მახურავს}|Mont giyilir: {მაცვია}
+yaz|“Kış” sözcüğünü Gürcüce yaz.|{ზამთარი}||{ზამ-თა-რი}
+sec|{რადგან} ne demektir?|çünkü|ama;bu yüzden;belki|Neden bildirir.
+sec|Yüksek köylere giden yollar kışın neden kapanır?|kar yağdığı için|yağmur yağdığı için;tamir edildiği için;sis olduğu için|Kültür kutusunda anlatıldı.
+esle|Karşıtıyla eşleştir.|{ცხელა}={ცივა};{ზამთარი}={ზაფხული};{სველი}={მშრალი};{ახალი}={ძველი}||Karşıt anlamlı sözleri birlikte öğren.
+
+@@
+sec|“Yazın” hangisidir?|{ზაფხულში}|{ზაფხულზე};{ზაფხული};{ზამთარში}|{ზა-} ile başlayan mevsim {-ში} alır.
+dinle|{ბაბუას ქუდი ახურავს.}|Dedemin başında şapka var.|Dedem şapka alıyor.;Dedem gözlük takıyor.;Şapka dedemin değil.|{ახურავს} başında var demektir.
+sirala|“Annemin üzerinde kırmızı elbise var.”|{დედას წითელი კაბა აცვია.}|{ახურავს}|Elbise giyilir: {აცვია}
+sec|{მეც მცივა.} ne demektir?|Ben de üşüyorum.|Hava çok soğuk.;Ben üşümüyorum.;Sen de üşüyor musun?|{-ც} de, da demektir.
+yaz|“Yağmur yağıyor.” tek sözcükle nasıl yazılır?|{წვიმს}||{წვიმა} yağmur, {წვიმს} yağmur yağıyor.

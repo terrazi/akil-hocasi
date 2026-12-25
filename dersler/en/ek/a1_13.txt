@@ -1,0 +1,238 @@
+@ 1
+tablo: Hangi dükkânda ne satılır?|Dükkân;Satılan|{baker's};{bread, cakes}|{butcher's};{meat}|{greengrocer's};{fruit, vegetables}|{newsagent's};{newspapers, sweets}|{toy shop};{toys, games}|{shoe shop};{shoes, boots}
+anlat: “Alışverişe gitmek” için {go shopping}, “alışveriş yapmak” için {do the shopping} denir. Yapılan işe ve torbalara da {shopping} denir.
+yanlis: {I make shopping on Saturdays.}|{I go shopping on Saturdays.}|{Shopping} ile {make} kullanılmaz.
+yanlis: {The shop is close.}|{The shop is closed.}|“Kapalı” {closed}dur. {Close} “yakın” ya da “kapatmak” demektir.
+soz: toy shop = oyuncakçı
+soz: sweets = şekerleme
+soz: newspaper = gazete
+soz: closed = kapalı
+soz: queue = kuyruk (sıra)
+soz: trolley = alışveriş arabası|foto/1f6d2
+soz: go shopping = alışverişe gitmek
+orn: Do you want to go shopping with me? = Benimle alışverişe gitmek ister misin?
+orn: The toy shop opens at nine and closes at six. = Oyuncakçı dokuzda açılır, altıda kapanır.
+orn: There's a long queue at the baker's. = Fırında uzun bir kuyruk var.
+orn: Put the apples in the trolley. = Elmaları alışveriş arabasına koy.
+kultur: İngilizler sırada beklemeye çok önem verir. Sıranın önüne geçmek ({jump the queue}) büyük ayıp sayılır. Emin değilsen sor: {Are you in the queue?}
+[dene]
+sec|Ekmek almak için nereye gidersin?|{the baker's}|{the butcher's};{the toy shop};{the newsagent's}|{Baker} fırıncı demektir.
+resim|foto/1f6d2|{trolley}|{queue};{newspaper};{coin}|{Trolley} alışveriş arabası demektir.
+[test]
+sec|Hangisi doğrudur?|{We go shopping on Fridays.}|{We make shopping on Fridays.};{We go to shopping on Fridays.};{We shopping go on Fridays.}|{Go shopping}
+dinle|{The shop is closed today.}|Dükkân bugün kapalı.|Dükkân bugün açık.;Dükkân çok yakın.;Dükkân yarın kapalı.|{Closed} kapalı demektir.
+sirala|“Fırında uzun bir kuyruk var.”|{There's a long queue at the baker's.}|{have}|“Var” için {There's}
+
+@ 2
+tablo: Fiyat nasıl okunur?|Yazılış;Okunuş|£1.00;{one pound}|£4.25;{four pounds twenty-five}|80p;{eighty pence}|£110;{a hundred and ten pounds}|£1,500;{one thousand five hundred pounds}
+anlat: Dikkat, nokta ile virgül Türkçedekinin tersidir: {£1,500} bin beş yüz sterlin, {£1.50} bir sterlin elli penidir.
+yanlis: {two hundreds pounds}|{two hundred pounds}|{Hundred} ve {thousand} sayıdan sonra {-s} almaz.
+yanlis: {five pound}|{five pounds}|Birden büyükse {pounds}.
+soz: note = kâğıt para; not
+soz: change = para üstü, bozuk para
+soz: altogether = toplam, hepsi
+soz: receipt = fiş
+soz: million = milyon
+soz: purse = cüzdan
+orn: Here's your change: two pounds forty. = Buyurun para üstünüz: iki sterlin kırk peni.
+orn: That's eleven pounds altogether. = Hepsi on bir sterlin.
+orn: Have you got any change? I've only got a note. = Bozuk paran var mı? Bende yalnız kâğıt para var.
+orn: Can I have a receipt, please? = Fiş alabilir miyim lütfen?
+anlat: {Receipt} sözcüğünde {p} okunmaz: “risiit”.
+kon: Sam: That's three pounds sixty, please. = Üç sterlin altmış lütfen.
+kon: Lucy: Here's five pounds. = Buyur, beş sterlin.
+kon: Sam: And here's your change: one pound forty. = Al bakalım para üstün: bir sterlin kırk.
+kon: Lucy: Thank you. I love playing shops! Now it's my turn. = Teşekkürler. Dükkâncılık oynamayı çok seviyorum! Şimdi sıra bende.
+soz: turn = sıra
+[dene]
+sec|£3.60 tuttu, 5 sterlin verdin. Para üstü?|{one pound forty}|{two pounds forty};{one pound sixty};{forty pence}|5.00 - 3.60 = 1.40
+sec|{£2,300} kaç sterlindir?|iki bin üç yüz|iki buçuk;yirmi üç;iki yüz otuz|Virgül binleri ayırır.
+[test]
+dinle|{seven pounds fifteen}|£7.15|£7.50;£17.50;£5.17|{Fifteen} 15, {fifty} 50
+sec|£600 nasıl okunur?|{six hundred pounds}|{six hundreds pounds};{sixty pounds};{six hundred pound}|{Hundred} çoğul almaz.
+sirala|“Fiş alabilir miyim lütfen?”|{Can I have a receipt, please?}|{change}|{Receipt} fiş demektir.
+
+@ 3
+tablo: Dört işaret, iki fiil|Yakın;Uzak|{How much is this hat?};{How much is that hat?}|{How much are these hats?};{How much are those hats?}
+tablo: Fiyat sormanın üç yolu|Tek;Çoğul|{How much is it?};{How much are they?}|{How much does it cost?};{How much do they cost?}|{What's the price of this bag?};{What's the price of these shoes?}
+yanlis: {How much is these shoes?}|{How much are these shoes?}|{Shoes} çoğuldur.
+yanlis: {It's cost ten pounds.}|{It costs ten pounds.}|{Cost} fiildir, yanına {is} gelmez.
+soz: sale = indirim; satış
+soz: half price = yarı fiyat
+soz: each = tanesi, her biri
+soz: free = ücretsiz; boş
+soz: total = toplam
+orn: These apples are thirty pence each. = Bu elmaların tanesi otuz peni.
+orn: All jumpers are half price today! = Bütün kazaklar bugün yarı fiyat!
+orn: Buy two and get one free! = İki tane al, bir tane bedava!
+orn: The museum is free on Sundays. = Müze pazar günleri ücretsiz.
+soz: get = almak, edinmek
+[dene]
+sec|£20ʼlik kazak {half price}. Kaç sterlin ödersin?|{£10}|{£20};{£15};{£5}|{Half} yarım demektir.
+sec|Boşluğa ne gelir? {How much ___ they cost?}|{do}|{does};{are};{is}|{They} ile {do}
+[test]
+sec|{Buy two and get one free!} İki alıp kaç tane eve götürürsün?|üç|iki;bir;dört|{One free}: bir tane bedava
+dinle|{They're fifty pence each.}|Tanesi elli peni.|Hepsi elli peni.;Tanesi on beş peni.;Elli tane var.|{Each} tanesi demektir.
+sirala|“Şu ayakkabılar ne kadar?”|{How much are those shoes?}|{is}|{Those} + {are}
+
+@ 4
+tablo: Çok, az, hiç|Miktar;Sayılır;Sayılmaz|çok;{a lot of coins};{a lot of money}|birkaç, biraz;{a few coins};{a little money}|çok değil;{not many coins};{not much money}|hiç;{no coins};{no money}
+anlat: {A few} sayılanlar için “birkaç”, {a little} sayılmayanlar için “biraz”dır. {No} sözcüğü {not any} ile aynı işi görür: {I've got no money} = {I haven't got any money}.
+yanlis: {I have much friends.}|{I have a lot of friends.}|Olumlu cümlede en doğalı {a lot of}.
+yanlis: {How many money have you got?}|{How much money have you got?}|{Money} İngilizcede sayılmaz.
+soz: a few = birkaç
+soz: too much = fazla (sayılmayan)
+soz: too many = fazla (sayılan)
+soz: pocket money = harçlık
+soz: save = biriktirmek
+soz: spend = harcamak
+soz: week = hafta
+orn: I've got a few coins in my pocket. = Cebimde birkaç madenî para var.
+orn: You eat too many sweets! = Çok fazla şekerleme yiyorsun!
+orn: She saves a little money every week. = Her hafta biraz para biriktirir.
+orn: How much pocket money do you get? = Ne kadar harçlık alıyorsun?
+soz: pocket = cep
+kon: Emma: How much money have you got, Tom? = Ne kadar paran var Tom?
+kon: Tom: Not much. A few coins ... two pounds ten. = Çok değil. Birkaç bozukluk... iki sterlin on.
+kon: Emma: How many cakes can we buy? They're seventy pence each. = Kaç kek alabiliriz? Tanesi yetmiş peni.
+kon: Tom: Three! One for you and two for me. = Üç! Biri sana, ikisi bana.
+kon: Emma: That's too many for you! = Sana fazla o!
+[dene]
+sec|Üç kek kaç para tutuyor?|{£2.10}|{£1.40};{£2.00};{£3.70}|3 × 70p = £2.10
+sec|Boşluğa ne gelir? {I've got a ___ milk.}|{little}|{few};{many};{lot}|Süt sayılmaz: {a little}
+[test]
+sec|Boşluğa ne gelir? {There are only a ___ people here.}|{few}|{little};{much};{lot}|İnsan sayılır: {a few}
+sirala|“Ne kadar paran var?”|{How much money have you got?}|{many}|Para sayılmaz.
+esle|Karşıtıyla eşleştir.|{buy}={sell};{save}={spend};{cheap}={expensive};{open}={closed}||Alışverişin karşıtları.
+
+@ 5
+tablo: Mağazada kim ne der?|Görevli;Müşteri|{Can I help you?};{I'm just looking, thanks.}|{What size are you?};{Medium.}|{How is it?};{It's too tight.}|{What colour would you like?};{Have you got it in blue?}|{Cash or card?};{Card, please.}
+anlat: Bir şey aramıyorsan ama görevli geldiyse {I'm just looking, thanks} de. “Yalnız bakıyorum” demektir ve hiç kaba değildir.
+yanlis: {Can I try on it?}|{Can I try it on?}|{It} araya girer.
+yanlis: {I pay with the card.}|{I'll pay by card.}|Kalıp {by card}dır.
+soz: fitting room = deneme kabini
+soz: tight = dar
+soz: loose = bol
+soz: bigger = daha büyük
+soz: smaller = daha küçük
+soz: cash = nakit
+soz: card = kart
+soz: I'm just looking. = Yalnız bakıyorum.
+orn: Where are the fitting rooms, please? = Deneme kabinleri nerede acaba?
+orn: Have you got this in a bigger size? = Bunun daha büyük bedeni var mı?
+orn: It's too loose. Can I try a smaller one? = Fazla bol. Daha küçüğünü deneyebilir miyim?
+orn: Can I pay by card? = Kartla ödeyebilir miyim?
+kon: Assistant: Hello. Can I help you? = Merhaba. Yardımcı olabilir miyim?
+kon: Elif: Yes, please. Have you got these boots in red? = Evet, lütfen. Bu botun kırmızısı var mı?
+kon: Assistant: Yes, we have. What size are you? = Evet, var. Kaç numara giyiyorsunuz?
+kon: Elif: Thirty-six. = Otuz altı.
+kon: Assistant: In the UK, that's three and a half. Here you are. = İngiltereʼde o üç buçuktur. Buyurun.
+kon: Elif: Three and a half? My feet are very small here! = Üç buçuk mu? Burada ayaklarım çok küçükmüş!
+soz: half = yarım, buçuk
+kultur: Birleşik Krallıkʼta ayakkabı numaraları Türkiyeʼdekinden farklıdır. Bizdeki 36 numara orada yaklaşık 3½, 42 numara yaklaşık 8ʼdir.
+[dene]
+sec|Elif hangi renk bot istiyor?|kırmızı|mavi;siyah;beyaz|{these boots in red}
+sec|Yalnız bakmak istiyorsun. Ne dersin?|{I'm just looking, thanks.}|{It's too tight.};{Cash, please.};{I'll take it.}|{Just} yalnız demektir.
+[test]
+sec|Kazak dar geldi. Ne istersin?|{a bigger size}|{a smaller size};{a cheaper one};{a receipt}|{Bigger} daha büyük
+sirala|“Kartla ödeyebilir miyim?”|{Can I pay by card?}|{with}|{By card}
+dinle|{Have you got this in blue?}|Bunun mavisi var mı?|Bu mavi mi?;Maviyi sever misin?;Mavi olan nerede?|{In blue} mavi renkte demektir.
+
+@ 6
+anlat: İkinci metin: Samʼin harçlığı. Okurken hesabı sen de yap!
+oku: Sam gets three pounds pocket money every week. = Sam her hafta üç sterlin harçlık alıyor.
+oku: He wants a toy dinosaur. It costs fifteen pounds. = Bir oyuncak dinozor istiyor. On beş sterlin.
+oku: "That's five weeks!" he says. He saves all his money. = “Beş hafta eder!” diyor. Bütün parasını biriktiriyor.
+oku: After five weeks, he goes to the toy shop. = Beş hafta sonra oyuncakçıya gidiyor.
+oku: But look! There's a sale. The dinosaur is half price! = Ama bakın! İndirim var. Dinozor yarı fiyat!
+oku: Sam pays seven pounds fifty and he is very happy. = Sam yedi sterlin elli ödüyor ve çok mutlu.
+oku: What can he do with the other seven pounds fifty? = Öteki yedi sterlin elliyle ne yapabilir?
+oku: He buys a second dinosaur. Now his dinosaur has got a friend! = İkinci bir dinozor alıyor. Artık dinozorunun bir arkadaşı var!
+soz: dinosaur = dinozor
+soz: after = sonra
+soz: other = öteki, diğer
+soz: second = ikinci
+tablo: Samʼin hesabı|Adım;İşlem|bir haftada;£3|beş haftada;£3 × 5 = £15|yarı fiyat;£15 ÷ 2 = £7.50|iki dinozor;£7.50 × 2 = £15
+[dene]
+sec|Sam kaç hafta para biriktirdi?|beş|üç;on beş;yedi|{After five weeks}
+sec|Sam kalan parayla ne aldı?|ikinci bir dinozor|dondurma;bir top;hiçbir şey|{He buys a second dinosaur.}
+[test]
+sec|Alışverişten sonra Samʼin kaç parası kaldı?|hiç|{£7.50};{£3.00};{£15}|İki dinozor £15 tuttu.
+sirala|“Bütün parasını biriktiriyor.”|{He saves all his money.}|{save}|{He} ile {saves}
+sec|{There's a sale.} ne demektir?|İndirim var.|Dükkân kapalı.;Kuyruk var.;Satıcı yok.|{Sale} indirim demektir.
+
+@ 7|Yazma|Satılık ilanı
+anlat: Emma eski bisikletini satıyor. İlanını oku, sonra kendi ilanını yaz.
+oku: FOR SALE: a blue bike = SATILIK: mavi bir bisiklet
+oku: It's four years old, but it's in good condition. = Dört yıllık ama iyi durumda.
+oku: It's got a bell and a big basket. = Zili ve büyük bir sepeti var.
+oku: It's perfect for a child of seven or eight. = Yedi sekiz yaşında bir çocuk için çok uygun.
+oku: Only twenty-five pounds! = Yalnız yirmi beş sterlin!
+oku: Please call Emma after four o'clock. = Lütfen saat dörtten sonra Emmaʼyı arayın.
+soz: for sale = satılık
+soz: in good condition = iyi durumda
+soz: bell = zil|foto/1f514
+soz: almost new = neredeyse yeni
+tablo: İlanın iskeleti|Bölüm;Söz|başlık;{FOR SALE: a ...}|nasıl?;{It's ... years old. It's in good condition.}|nesi var?;{It's got ...}|kime?;{It's perfect for ...}|fiyat;{Only ... pounds!}|iletişim;{Please call ...}
+yanlis: {It has four years.}|{It's four years old.}|Yaş {be} ile söylenir.
+kon: Man: Hello. Is the bike still for sale? = Merhaba. Bisiklet hâlâ satılık mı?
+kon: Emma: Yes, it is. = Evet.
+kon: Man: Is twenty pounds OK? = Yirmi sterlin olur mu?
+kon: Emma: Hmm ... twenty-two? = Hmm... yirmi iki?
+kon: Man: OK! It's a present for my daughter. = Tamam! Kızım için armağan.
+anlat: Yazma görevi: Evdeki eski bir eşya için altı satırlık bir ilan yaz. Dürüst ol: kusuru varsa onu da yaz!
+[dene]
+sec|Emmaʼnın bisikleti kaç yıllık?|dört|yedi;sekiz;yirmi beş|{It's four years old}
+sec|Adam sonunda kaç sterlin ödüyor?|{£22}|{£20};{£25};{£18}|{twenty-two? – OK!}
+sirala|“Bisiklet hâlâ satılık mı?”|{Is the bike still for sale?}|{does}|{For sale} satılık demektir.
+yaz|“Fiyat” sözcüğünü İngilizce yaz.|{price}||{pri-ce}
+dinle|{It's in good condition.}|İyi durumda.|Çok pahalı.;Neredeyse bozuk.;İyi bir renk.|{Condition} durum demektir.
+[test]
+sec|Emma ne zaman aranmalı?|saat dörtten sonra|saat dörtten önce;sabah;gece|{after four o'clock}
+sec|Bisikletin nesi var?|zili ve sepeti|lambası ve zili;sepeti ve kilidi;iki selesi|{a bell and a big basket}
+dinle|{Only twenty-five pounds!}|Yalnız yirmi beş sterlin!|Yalnız otuz beş sterlin!;Tam yirmi beş kişi!;Yirmi beş peni!|{Only} yalnız demektir.
+sirala|“Beş yıllık ve iyi durumda.”|{It's five years old and in good condition.}|{has}|Yaş {be} ile
+yaz|“Zil” sözcüğünü İngilizce yaz.|{bell}||{ll} ile biter.
+sec|{Almost new} ne demektir?|neredeyse yeni|yepyeni;çok eski;yeni değil|{Almost} neredeyse demektir.
+sec|{Is twenty pounds OK?} diyen ne istiyor?|daha az ödemek|bisikleti denemek;para üstü;fiş|Pazarlık yapıyor.
+esle|Eşleştir.|{for sale}=satılık;{half price}=yarı fiyat;{free}=ücretsiz;{closed}=kapalı||Dükkân vitrininde görürsün.
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Ünitenin özetini oku. Sonra evde küçük bir dükkân kur ve ailenle İngilizce alışveriş yap.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Fiyat;{How much is it? How much are they?}|Para;{two pounds fifty, eighty pence}|Miktar;{How many? How much?}|Çok, az;{a lot of, a few, a little}|Denemek;{Can I try it on?}|Ödemek;{Can I pay by card?}
+anlat: Türkçede “Bu ne kadar?” hep aynıdır. İngilizcede önce eşyaya bak: tekse {is}, çoğulsa {are}. Pantolon, gözlük, ayakkabı çoğuldur!
+orn: How much are these sunglasses? = Bu güneş gözlüğü ne kadar?
+orn: I haven't got much money, but I've got a lot of time. = Çok param yok ama çok zamanım var.
+orn: Excuse me, how much does this cost? = Affedersiniz, bunun fiyatı ne?
+orn: I'd like the blue one, please. = Mavi olanı istiyorum lütfen.
+kultur: Birleşik Krallıkʼta her kasabada {charity shop} denen dükkânlar vardır. İnsanlar kullanmadıkları giysi ve kitapları buraya bağışlar, eşyalar ucuza satılır, kazanılan para yardım işlerine gider.
+soz: charity shop = yardım dükkânı
+kon: Lucy: Mum, this dress is only two pounds! = Anne, bu elbise yalnız iki sterlin!
+kon: Mum: Lovely! Try it on. = Çok hoş! Dene bakalım.
+kon: Lucy: It's perfect! = Tam oldu!
+kon: Mum: Wait ... this is your old dress, Lucy! = Dur ... bu senin eski elbisen Lucy!
+kon: Lucy: I know. I still like it! = Biliyorum. Hâlâ seviyorum!
+yanlis: {How much is these glasses?}|{How much are these glasses?}|{Glasses} çoğuldur.
+anlat: Konuşma görevi: Pazarlık yap! Satıcı {Ten pounds} desin, sen {That's too expensive. Is seven pounds OK?} de.
+[dene]
+sec|“Bu güneş gözlüğü ne kadar?” hangisidir?|{How much are these sunglasses?}|{How much is this sunglasses?};{How many are these sunglasses?};{How much these sunglasses cost?}|Çoğul: {are these}
+sec|{Charity shop}ta kazanılan para nereye gider?|yardım işlerine|dükkân sahibine;müzeye;okula|{Charity} yardım, hayır işi demektir.
+sirala|“Mavi olanı istiyorum lütfen.”|{I'd like the blue one, please.}|{want}|{One} “olan” anlamı verir.
+yaz|“Ucuz” sözcüğünü İngilizce yaz.|{cheap}||{ch-ea-p}
+dinle|{That's too expensive.}|Bu fazla pahalı.|Bu çok ucuz.;Bu fazla büyük.;Bu yarı fiyat.|{Too} fazla, {expensive} pahalı
+[test]
+sec|“Çok param yok.” hangisidir?|{I haven't got much money.}|{I haven't got many money.};{I've got a little of money no.};{I'm not much money.}|Para sayılmaz: {much}
+sirala|“Bu kaç para?”|{How much does this cost?}|{is}|{Does} + yalın {cost}
+dinle|{two pounds ninety-nine}|£2.99|£2.90;£9.29;£2.19|{Ninety-nine} doksan dokuzdur.
+sec|Fiyat konusunda pazarlık için ne dersin?|{Is seven pounds OK?}|{Here's your change.};{Where are the fitting rooms?};{It's too loose.}|“Yedi sterlin olur mu?”
+yaz|“Pahalı” sözcüğünü İngilizce yaz.|{expensive}||{ex-pen-sive}
+sec|Boşluğa ne gelir? {There aren't ___ people in the shop.}|{many}|{much};{a little};{a lot}|İnsan sayılır.
+sec|Lucy elbiseyi neden biliyordu?|kendi eski elbisesi olduğu için|vitrinde gördüğü için;arkadaşında olduğu için;aynısını aldığı için|{this is your old dress}
+esle|Soruyu yanıtla eşleştir.|{How much?}={ten pounds};{How many?}={three};{What size?}={medium};{Cash or card?}={card}||Kasada dört soru.
+
+@@
+sec|Boşluğa ne gelir? {I've got ___ apples. Would you like one?}|{a few}|{a little};{much};{any}|Elma sayılır: {a few}
+dinle|{Where are the fitting rooms, please?}|Deneme kabinleri nerede?|Kasa nerede?;Bunu deneyebilir miyim?;Odalar kaç para?|{Fitting room} deneme kabini demektir.
+sirala|“Bunun daha büyük bedeni var mı?”|{Have you got this in a bigger size?}|{does}|{Bigger} daha büyük
+sec|{You eat too many sweets.} ne demektir?|Fazla şekerleme yiyorsun.|Şekerleme yemiyorsun.;Şekerlemeler çok güzel.;Biraz şekerleme ye.|{Too many} fazla demektir.
+yaz|“Gazete” sözcüğünü İngilizce yaz.|{newspaper}||{news} + {paper}

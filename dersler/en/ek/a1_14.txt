@@ -1,0 +1,242 @@
+@ 1
+tablo: Hayvan ve yavrusu|Hayvan;Yavrusu;Türkçe|{dog};{puppy};köpek yavrusu|{cat};{kitten};kedi yavrusu|{cow};{calf};buzağı|{sheep};{lamb};kuzu|{horse};{foal};tay|{duck};{duckling};ördek yavrusu
+tablo: Kural dışı çoğullar|Tek;Çok|{one mouse};{two mice}|{one goose};{two geese}|{one calf};{two calves}|{one sheep};{two sheep}|{one fish};{two fish}
+yanlis: {two sheeps}|{two sheep}|{Sheep} çoğulda da değişmez.
+yanlis: {three mouses}|{three mice}|{Mouse} kural dışıdır.
+soz: puppy = köpek yavrusu
+soz: kitten = kedi yavrusu
+soz: lamb = kuzu
+soz: goat = keçi|foto/1f410
+soz: duck = ördek|foto/1f986
+soz: mouse = fare
+soz: mice = fareler
+soz: farm = çiftlik
+orn: The puppy is sleeping next to its mum. = Köpek yavrusu annesinin yanında uyuyor.
+orn: There are twenty sheep and five lambs on the farm. = Çiftlikte yirmi koyun ve beş kuzu var.
+orn: Our cat has three kittens. = Kedimizin üç yavrusu var.
+orn: Mice are afraid of cats. = Fareler kedilerden korkar.
+soz: afraid of = -den korkan
+[dene]
+sec|{Kitten} hangi hayvanın yavrusudur?|{cat}|{dog};{sheep};{duck}|{cat} – {kitten}
+resim|foto/1f986|{duck}|{goat};{mouse};{owl}|{Duck} ördek demektir.
+[test]
+esle|Hayvanı yavrusuyla eşleştir.|{dog}={puppy};{sheep}={lamb};{cow}={calf};{horse}={foal}||Yavruların ayrı adları vardır.
+sec|“Üç fare” hangisidir?|{three mice}|{three mouses};{three mouse};{three mices}|{mouse} → {mice}
+sirala|“Fareler kedilerden korkar.”|{Mice are afraid of cats.}|{is}|{Mice} çoğuldur.
+
+@ 2
+tablo: {have got} altı kişiyle|Kişi;Olumlu;Olumsuz|{I, you, we, they};{I've got};{I haven't got}|{he, she, it};{it's got};{it hasn't got}
+tablo: Hayvan kartları|Hayvan;Nesi var?|{elephant};{a long trunk}|{zebra};{black and white stripes}|{tortoise};{a hard shell}|{owl};{big round eyes}|{goat};{two horns}
+anlat: {'s} iki anlama gelebilir: {It's big} = {It is big}, {It's got a tail} = {It has got a tail}. Arkasında {got} varsa {has}tır.
+yanlis: {She have got a cat.}|{She has got a cat.}|{He, she, it} ile {has}
+yanlis: {A snake doesn't has legs.}|{A snake hasn't got legs.}|{Has got} olumsuzu {hasn't got}dur.
+soz: trunk = hortum (fil)
+soz: stripe = çizgi
+soz: spot = benek
+soz: shell = kabuk
+soz: horn = boynuz
+soz: beak = gaga
+soz: tortoise = kaplumbağa|foto/1f422
+soz: zebra = zebra|foto/1f993
+orn: A giraffe has got brown spots. = Zürafanın kahverengi benekleri vardır.
+orn: Penguins have got wings, but they can't fly. = Penguenlerin kanatları var ama uçamazlar.
+orn: My tortoise hasn't got teeth. = Kaplumbağamın dişi yok.
+orn: The duck has got a yellow beak. = Ördeğin sarı bir gagası var.
+soz: teeth = dişler
+[dene]
+sec|{It's got a long trunk.} Hangi hayvan?|{an elephant}|{a zebra};{a goat};{a tortoise}|{Trunk} hortum demektir.
+sec|{She's got a dog.} cümlesinde {'s} neyin kısaltmasıdır?|{has}|{is};{was};{does}|Arkasında {got} var.
+[test]
+sec|Boşluğa ne gelir? {Zebras ___ got stripes.}|{have}|{has};{are};{do}|{Zebras} = {they} → {have}
+dinle|{It's got two horns.}|İki boynuzu var.|İki kanadı var.;İki yavrusu var.;İki gözü var.|{Horn} boynuz demektir.
+sirala|“Ördeğin sarı bir gagası var.”|{The duck has got a yellow beak.}|{have}|{The duck} = {it} → {has}
+
+@ 3
+tablo: Sor ve yanıtla|Soru;Evet;Hayır|{Have you got a pet?};{Yes, I have.};{No, I haven't.}|{Has she got a cat?};{Yes, she has.};{No, she hasn't.}|{Have they got wings?};{Yes, they have.};{No, they haven't.}
+anlat: Aynı soruyu {do} ile de duyacaksın: {Do you have a pet? Yes, I do.} Amerikaʼda bu daha yaygındır, İngiltereʼde ikisi de kullanılır. Yalnız karıştırma!
+yanlis: {Do you have got a pet?}|{Have you got a pet?}|{Do} ile {got} birlikte kullanılmaz.
+yanlis: {Yes, I've.}|{Yes, I have.}|Kısa yanıtta kısaltma yapılmaz.
+soz: goldfish = süs balığı
+soz: cage = kafes
+soz: paw = pati|foto/1f43e
+soz: whiskers = bıyıklar (kedi)
+soz: feed = beslemek, yem vermek
+soz: look after = bakmak, ilgilenmek
+soz: responsible = sorumlu
+orn: I feed my goldfish every morning. = Süs balığıma her sabah yem veririm.
+orn: Who looks after your dog? = Köpeğine kim bakıyor?
+orn: Has your hamster got a big cage? = Hamsterının büyük bir kafesi var mı?
+orn: The cat is washing its paws. = Kedi patilerini temizliyor.
+kon: Lucy: Mum, can we have a puppy? = Anne, bir köpek yavrusu alabilir miyiz?
+kon: Mum: A puppy is a lot of work, Lucy. = Köpek yavrusu çok iş demek Lucy.
+kon: Lucy: I can feed it every day! = Onu her gün besleyebilirim!
+kon: Mum: And who can take it for a walk in the rain? = Peki yağmurda onu kim gezdirir?
+kon: Lucy: Hmm ... Has a goldfish got legs? = Hmm... Süs balığının bacağı var mı?
+soz: take for a walk = gezdirmek
+[dene]
+sec|Lucy neden süs balığını düşündü?|gezdirmek gerekmediği için|daha ucuz olduğu için;rengini sevdiği için;annesi istediği için|Bacağı olmayan hayvan gezmeye çıkmaz!
+sec|{Have you got a pet?} Varsa yanıt ne?|{Yes, I have.}|{Yes, I've.};{Yes, I got.};{Yes, I am.}|Kısa yanıtta kısaltma olmaz.
+[test]
+sec|Boşluğa ne gelir? {___ your cat got a name?}|{Has}|{Have};{Does};{Is}|{Your cat} = {it} → {has}
+dinle|{Who looks after your dog?}|Köpeğine kim bakıyor?|Köpeğin nereye bakıyor?;Köpeğin kime benziyor?;Köpeğini kim arıyor?|{Look after} ilgilenmek, bakmak demektir.
+sirala|“Süs balığıma her sabah yem veririm.”|{I feed my goldfish every morning.}|{feeding}|Her sabah: yalın fiil
+
+@ 4
+tablo: Sıfatların sırası|Görüş;Büyüklük;Renk;Ad|{a cute};{little};{white};{rabbit}|{a beautiful};{big};{black};{horse}|{a friendly};{small};{brown};{dog}
+anlat: Sıra: önce ne düşündüğün, sonra büyüklük, en son renk. İki sıfattan çoğunu üst üste yığma, kulağa ağır gelir.
+yanlis: {a brown small dog}|{a small brown dog}|Büyüklük renkten önce gelir.
+yanlis: {two bigs dogs}|{two big dogs}|İngilizcede sıfat çoğul olmaz.
+soz: huge = kocaman
+soz: tiny = minicik
+soz: cute = sevimli
+soz: soft = yumuşak
+soz: quiet = sessiz
+soz: noisy = gürültücü
+soz: lazy = tembel
+soz: brave = cesur
+orn: A mouse is tiny, but an elephant is huge. = Fare minicik ama fil kocamandır.
+orn: Rabbits have got soft white fur. = Tavşanların yumuşak beyaz tüyleri vardır.
+orn: Our parrot is very noisy. = Papağanımız çok gürültücü.
+orn: What a cute little kitten! = Ne sevimli küçük bir kedi yavrusu!
+soz: parrot = papağan|foto/1f99c
+anlat: “Ne sevimli bir kedi!” derken {What a ...!} kullanılır: {What a big dog!}
+[dene]
+sec|Hangisi doğru sıradadır?|{a beautiful big white horse}|{a white big beautiful horse};{a big white beautiful horse};{a white beautiful big horse}|görüş, büyüklük, renk
+sec|{Huge} sözcüğünün karşıtı hangisidir?|{tiny}|{noisy};{lazy};{soft}|kocaman – minicik
+[test]
+sirala|“Ne sevimli küçük bir köpek!”|{What a cute little dog!}|{how}|{What a} + sıfat + ad
+esle|Karşıtıyla eşleştir.|{quiet}={noisy};{fast}={slow};{heavy}={light};{wild}={tame}||{Tame} evcilleşmiş demektir.
+dinle|{Our parrot is very noisy.}|Papağanımız çok gürültücü.|Papağanımız çok renkli.;Papağanımız çok sessiz.;Papağanımızın sesi güzel.|{Noisy} gürültücü demektir.
+
+@ 5
+tablo: Sesi anlatan fiiller|Hayvan;Fiil;Türkçe|{dogs};{bark};havlar|{lions};{roar};kükrer|{bees};{buzz};vızıldar|{wolves};{howl};ulur|{birds};{sing};öter|{cats};{purr};mırlar
+anlat: {Buzz, purr, roar} sözcükleri sesin kendisini andırır. Yüksek sesle söyle: {buzzz, purrr, roarrr}!
+yanlis: {The dog barks at the moment.}|{The dog is barking at the moment.}|Şu anda oluyorsa {-ing} gerekir.
+soz: bark = havlamak
+soz: roar = kükremek
+soz: buzz = vızıldamak
+soz: howl = ulumak
+soz: purr = mırlamak
+soz: lion = aslan|foto/1f981
+soz: sound = ses
+orn: Listen! A dog is barking. = Dinle! Bir köpek havlıyor.
+orn: Cats purr when they're happy. = Kediler mutluyken mırlar.
+orn: You can hear a lion's roar from five miles away. = Aslanın kükremesini beş mil öteden duyabilirsin.
+orn: What's that sound? It's only a bee. = O ses ne? Yalnız bir arı.
+soz: mile = mil (yaklaşık 1,6 km)
+kon: Sam: It's yellow and black. It buzzes. What is it? = Sarı siyah. Vızıldıyor. Nedir?
+kon: Lucy: A bee! My turn. It's got a long tail and it hates cats. = Arı! Sıra bende. Uzun kuyruğu var ve kedilerden nefret eder.
+kon: Sam: A mouse! Now: it's big, it's hungry, and it's in the kitchen. = Fare! Şimdi: büyük, aç ve mutfakta.
+kon: Lucy: A bear? = Ayı mı?
+kon: Sam: No, it's Jack! = Hayır, Jack!
+soz: hate = nefret etmek
+soz: bear = ayı
+[dene]
+sec|Mutfaktaki “hayvan” kimdi?|{Jack}|{a bear};{a mouse};{a cat}|{No, it's Jack!}
+sec|Kedi mutluyken ne yapar?|{It purrs.}|{It barks.};{It roars.};{It howls.}|{Purr} mırlamak demektir.
+[test]
+esle|Hayvanı sesiyle eşleştir.|{dog}={bark};{lion}={roar};{bee}={buzz};{wolf}={howl}||Her hayvanın kendi fiili vardır.
+dinle|{Listen! A dog is barking.}|Dinle! Bir köpek havlıyor.|Bak! Bir köpek koşuyor.;Dinle! Bir kuş ötüyor.;Köpekler her gece havlar.|{Bark} havlamak demektir.
+sirala|“Kediler mutluyken mırlar.”|{Cats purr when they're happy.}|{purrs}|{Cats} çoğuldur.
+
+@ 6
+anlat: İkinci metin bilgi veren bir yazı. Bu tür yazılarda genel doğrular yalın fiille anlatılır.
+oku: Penguins are birds, but they can't fly. = Penguenler kuştur ama uçamaz.
+oku: They have got small wings and they swim very fast. = Küçük kanatları vardır ve çok hızlı yüzerler.
+oku: Emperor penguins live in Antarctica. It's very cold there. = İmparator penguenleri Antarktikaʼda yaşar. Orası çok soğuktur.
+oku: In winter, the mother lays one egg. Then she goes to the sea to find food. = Kışın anne bir yumurta yumurtlar. Sonra yiyecek bulmak için denize gider.
+oku: The father holds the egg on his feet, under his warm skin. = Baba yumurtayı ayaklarının üstünde, sıcak derisinin altında tutar.
+oku: He stands in the snow for about two months. He doesn't eat! = Karda yaklaşık iki ay durur. Hiç yemek yemez!
+oku: Then the baby comes out, and the mother comes back. = Sonra yavru çıkar ve anne geri döner.
+soz: emperor penguin = imparator pengueni
+soz: lay = yumurtlamak
+soz: find = bulmak
+soz: skin = deri
+soz: about = yaklaşık; hakkında
+soz: month = ay
+tablo: Penguen bilgi kartı|Soru;Yanıt|{Where do they live?};{in Antarctica}|{What can they do?};{They can swim.}|{What can't they do?};{They can't fly.}|{How many eggs?};{one}
+[dene]
+sec|Yumurtayı kim tutuyor?|baba|anne;yavru;ikisi birlikte|{The father holds the egg}
+sec|Anne neden denize gidiyor?|yiyecek bulmak için|yüzme öğrenmek için;yuva yapmak için;ısınmak için|{to find food}
+[test]
+sec|Baba kaç ay bir şey yemeden bekliyor?|yaklaşık iki|yaklaşık altı;bir;on iki|{for about two months}
+sirala|“Penguenler kuştur ama uçamaz.”|{Penguins are birds, but they can't fly.}|{flies}|{Can't} + yalın fiil
+sec|Penguen yumurtayı nerede tutar?|ayaklarının üstünde|kanatlarının altında;karın içinde;yuvada|{on his feet}
+
+@ 7|Dinleme|Hayvanat bahçesinde
+anlat: Jack, Elif ve Mrs Brown hayvanat bahçesinde. Dinle ve gördükleri hayvanları sırayla yaz.
+kon: Mrs Brown: Welcome to the zoo! Stay together, please. = Hayvanat bahçesine hoş geldiniz! Birlikte kalın lütfen.
+kon: Elif: Look at the giraffes! They're eating leaves. = Zürafalara bakın! Yaprak yiyorlar.
+kon: Jack: That one has got a very long tongue. It's black! = Şunun çok uzun bir dili var. Hem de siyah!
+kon: Elif: Where are the lions? I can't see them. = Aslanlar nerede? Göremiyorum.
+kon: Mrs Brown: They're sleeping under that tree. Lions sleep for twenty hours a day. = Şu ağacın altında uyuyorlar. Aslanlar günde yirmi saat uyur.
+kon: Jack: Twenty hours? I want to be a lion! = Yirmi saat mi? Ben aslan olmak istiyorum!
+kon: Elif: And what are the penguins doing? = Peki penguenler ne yapıyor?
+kon: Mrs Brown: They're waiting for lunch. It's fish. = Öğle yemeğini bekliyorlar. Balık var.
+kon: Jack: OK, I don't want to be a penguin. = Tamam, penguen olmak istemiyorum.
+soz: zoo = hayvanat bahçesi
+soz: tongue = dil (ağızdaki)
+soz: stay = kalmak
+soz: together = birlikte
+soz: map = harita
+tablo: Kim ne yapıyor?|Hayvan;Ne yapıyor?|{the giraffes};{eating leaves}|{the lions};{sleeping}|{the penguins};{waiting for lunch}
+yanlis: {The giraffe has got a long language.}|{The giraffe has got a long tongue.}|Ağızdaki dil {tongue}, konuşulan dil {language}.
+kultur: Londra Hayvanat Bahçesi 1828ʼde açıldı ve dünyanın en eski bilimsel hayvanat bahçesi sayılır. İlk yıllarda yalnız bilim insanları girebiliyordu, halka 1847ʼde açıldı.
+anlat: Konuşma görevi: Bir hayvan seç, adını söyleme. {It's got ... . It can ... . It lives in ... .} diye üç ipucu ver, arkadaşın bulsun.
+[dene]
+sec|Aslanlar ne yapıyor?|ağacın altında uyuyor|yemek yiyor;kükrüyor;yürüyor|{They're sleeping under that tree.}
+sec|Jack neden aslan olmak istiyor?|çok uyudukları için|güçlü oldukları için;et yedikleri için;hızlı koştukları için|{Twenty hours?}
+sirala|“Penguenler ne yapıyor?”|{What are the penguins doing?}|{do}|{Are} + {-ing}
+yaz|“Hayvanat bahçesi” sözcüğünü İngilizce yaz.|{zoo}||Üç harflidir.
+dinle|{They're eating leaves.}|Yaprak yiyorlar.|Balık yiyorlar.;Yaprakların altındalar.;Ağaçta oturuyorlar.|{Leaves} yapraklar demektir.
+[test]
+sec|Zürafanın dili nasıl?|uzun ve siyah|kısa ve pembe;uzun ve kırmızı;yeşil|{a very long tongue ... black}
+sec|Penguenlerin öğle yemeğinde ne var?|balık|yaprak;et;ekmek|{It's fish.}
+dinle|{Stay together, please.}|Birlikte kalın lütfen.|Sessiz olun lütfen.;Burada bekleyin lütfen.;Buraya gelin lütfen.|{Together} birlikte demektir.
+sirala|“Aslanları göremiyorum.”|{I can't see the lions.}|{saw}|{Can't} + yalın fiil
+yaz|“Aslan” sözcüğünü İngilizce yaz.|{lion}||{li-on}
+sec|Ağızdaki dil hangisidir?|{tongue}|{language};{tail};{tooth}|{Language} konuşulan dildir.
+sec|Londra Hayvanat Bahçesi hangi yüzyılda açıldı?|on dokuzuncu|on yedinci;yirminci;yirmi birinci|1828 yılında.
+esle|Hayvanı yiyeceğiyle eşleştir.|{giraffe}={leaves};{penguin}={fish};{lion}={meat};{hedgehog}={insects}||Kim ne yer?
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Ünitenin özetini oku. Sonra evcil hayvanın ya da sevdiğin bir hayvan için bir bilgi kartı yaz.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Var;{I've got a dog. It's got a long tail.}|Yok;{A snake hasn't got legs.}|Soru;{Have you got a pet?}|Sıfat sırası;{a cute small white rabbit}|Çoğul;{mice, sheep, geese}|Sesler;{Dogs bark. Bees buzz.}
+anlat: Türkçede “Kedimin adı var” derken sahip {-in} alır. İngilizcede cümle sahibin kendisiyle başlar: {My cat has got a name.} Çevirirken önce “kimin?” sorusunun yanıtını özne yap.
+orn: My uncle has got a farm with fifty sheep. = Dayımın elli koyunlu bir çiftliği var.
+orn: Has your brother got a pet? = Erkek kardeşinin evcil hayvanı var mı?
+orn: Bats are wild animals, but they aren't dangerous. = Yarasalar yabani hayvandır ama tehlikeli değildir.
+orn: I haven't got a pet, but I look after my neighbour's cat. = Evcil hayvanım yok ama komşumun kedisine bakıyorum.
+soz: bat = yarasa
+soz: neighbour = komşu
+oku: This is Biscuit. He's my neighbour's cat. = Bu Biscuit. Komşumun kedisi.
+oku: He's a big orange cat with green eyes. = Yeşil gözlü, kocaman turuncu bir kedi.
+oku: He's got a home, but he sleeps on our sofa. = Bir evi var ama bizim kanepede uyuyor.
+oku: He eats breakfast at his house and lunch at our house. = Kahvaltısını kendi evinde, öğle yemeğini bizde yiyor.
+oku: I think he's got two families! = Bence onun iki ailesi var!
+soz: orange = turuncu; portakal
+soz: think = düşünmek, sanmak
+yanlis: {My cat's name has Biscuit.}|{My cat's name is Biscuit.}|Ad söylerken {is} kullanılır.
+anlat: Yazma görevi: {This is ... . It's a ... . It's got ... . It can ... . I like it because ... .} Beş boşluğu doldur.
+[dene]
+sec|“Erkek kardeşinin evcil hayvanı var mı?” hangisidir?|{Has your brother got a pet?}|{Have your brother got a pet?};{Is your brother got a pet?};{Does your brother got a pet?}|{Your brother} = {he} → {has}
+sec|Biscuit öğle yemeğini nerede yiyor?|anlatanın evinde|kendi evinde;bahçede;okulda|{lunch at our house}
+sirala|“Dayımın bir çiftliği var.”|{My uncle has got a farm.}|{have}|{My uncle} = {he}
+yaz|“Koyun” sözcüğünü İngilizce yaz.|{sheep}||Çoğulu da aynıdır.
+dinle|{They aren't dangerous.}|Tehlikeli değiller.|Çok tehlikeliler.;Cana yakın değiller.;Orada değiller.|{Dangerous} tehlikeli demektir.
+[test]
+sec|“Yılanın bacakları yoktur.” hangisidir?|{A snake hasn't got legs.}|{A snake haven't got legs.};{A snake isn't got legs.};{A snake got no have legs.}|{It} ile {hasn't got}
+sirala|“Sevimli küçük beyaz bir tavşan”|{a cute small white rabbit}|{rabbits}|görüş, büyüklük, renk
+dinle|{I look after my neighbour's cat.}|Komşumun kedisine bakıyorum.|Komşumun kedisini arıyorum.;Komşum kedime bakıyor.;Kedim komşuya benziyor.|{Look after} ilgilenmek demektir.
+sec|Boşluğa ne gelir? {There are three ___ in the river.}|{geese}|{gooses};{goose};{geeses}|{goose} → {geese}
+yaz|“Fareler” sözcüğünü İngilizce yaz.|{mice}||{mouse} → {mice}
+sec|{I think he's got two families!} cümlesinde {'s} nedir?|{has}|{is};{does};{was}|Arkasında {got} var.
+sec|Bir zürafa için hangisi doğrudur?|{It's got a long neck.}|{It's got a trunk.};{It's got stripes.};{It can fly.}|{Neck} boyun demektir.
+esle|Hayvanı özelliğiyle eşleştir.|{elephant}={trunk};{zebra}={stripes};{tortoise}={shell};{bird}={beak}||Hayvan kartlarını yeniden oku.
+
+@@
+sec|Boşluğa ne gelir? {My dog ___ got brown ears.}|{has}|{have};{is};{does}|{My dog} = {it} → {has}
+dinle|{What a huge elephant!}|Ne kocaman bir fil!|Filin hortumu nerede?;Bu fil çok küçük!;Fil ne yapıyor?|{Huge} kocaman demektir.
+sirala|“Köpeğine kim bakıyor?”|{Who looks after your dog?}|{look}|{Who} ile {looks}
+sec|{Puppy} nedir?|köpek yavrusu|kedi yavrusu;kuzu;civciv|{dog} – {puppy}
+yaz|“Ördek” sözcüğünü İngilizce yaz.|{duck}||{ck} ile biter.
