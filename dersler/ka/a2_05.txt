@@ -1,0 +1,184 @@
+# ünite|A2|05|{სამზარეულოში}|Mutfakta
+
+@ 1|Sözcük|Araçlar ve pişirme
+resim: kesif/ev-mutfak
+soz: დანა = bıçak
+soz: კოვზი = kaşık|foto/1f944
+soz: ჩანგალი = çatal
+soz: თეფში = tabak|nesne/plate
+soz: ქვაბი = tencere|nesne/pot
+soz: ტაფა = tava
+soz: ღუმელი = fırın
+soz: ვხარშავ = haşlıyorum, pişiriyorum (suda)
+soz: ვწვავ = kızartıyorum
+soz: ვაცხობ = fırında pişiriyorum
+soz: ვჭრი = kesiyorum
+orn: ქვაბში კარტოფილს ვხარშავ. = Tencerede patates haşlıyorum.
+orn: ბებია ხაჭაპურს აცხობს. = Ninem haçapuri pişiriyor.
+anlat: Türkçede hepsine “pişirmek” diyebiliriz. Gürcücede yol önemlidir: suda {ვხარშავ}, yağda {ვწვავ}, fırında {ვაცხობ}.
+[dene]
+resim|foto/1f944|{კოვზი}|{დანა};{ჩანგალი};{თეფში}|Kaşık {კოვზი} demektir.
+sec|Ekmek için hangi fiil uygundur?|{ვაცხობ}|{ვხარშავ};{ვჭამ მხოლოდ};{ვსვამ}|Ekmek fırında pişer.
+dinle|{ტაფა}|tava|tencere;tabak;bıçak|{ტაფა} tava demektir.
+[test]
+resim|nesne/pot|{ქვაბი}|{ტაფა};{თეფში};{კოვზი}|Tencere {ქვაბი} demektir.
+sec|Çorba nerede pişer?|{ქვაბში}|{თეფშზე};{ჩანგალში};{დანაზე}|Çorba tencerede haşlanır.
+sec|{ვჭრი} için ne gerekir?|{დანა}|{კოვზი};{ჭიქა};{ქვაბი}|Kesmek için bıçak gerekir.
+sirala|“Patates kızartıyorum.”|{მე კარტოფილს ვწვავ.}|{ვხარშავ}|Yağda pişirmek {ვწვავ}.
+esle|Eşleştir.|{დანა}=bıçak;{ჩანგალი}=çatal;{თეფში}=tabak;{ღუმელი}=fırın||Mutfak.
+
+@ 2|Dil Bilgisi|Tarif dili: Alın, ekleyin, karıştırın
+anlat: Tarifte “siz” emri kullanılır. Bu biçim geçmiş zamandaki “siz” biçimiyle aynıdır: {აიღეთ} hem “aldınız” hem “alın!”. Anlam cümleden çıkar.
+soz: აიღე! – აიღეთ! = Al! – Alın!
+soz: დაამატე! – დაამატეთ! = Ekle! – Ekleyin!
+soz: აურიე! – აურიეთ! = Karıştır! – Karıştırın!
+soz: დაჭერი! – დაჭერით! = Kes! – Kesin!
+soz: გამოაცხვე! – გამოაცხვეთ! = Fırında pişir! – Pişirin!
+soz: მოხარშე! – მოხარშეთ! = Haşla! – Haşlayın!
+orn: აიღეთ ერთი კვერცხი! = Bir yumurta alın!
+orn: დაამატეთ მარილი და აურიეთ! = Tuz ekleyin ve karıştırın!
+anlat: Emirde nesne ek almaz: {დაამატეთ მარილი}. {მარილს} değil!
+anlat: Yasak için {ნუ} ve şimdiki zaman: {ნუ დაამატებთ მარილს!} “Tuz eklemeyin!” Burada nesne yine {-ს} alır.
+[dene]
+sec|“Karıştırın!” hangisidir?|{აურიეთ!}|{აურიე!};{აიღეთ!};{დაამატეთ!}|{-თ} birden çok kişiye ya da saygıyla söylenir.
+dinle|{დაამატეთ მარილი!}|Tuz ekleyin!|Tuz alın!;Tuzu verin!;Tuz ekleme!|{დაამატეთ} ekleyin demektir.
+sec|Boşluğa ne gelir? {აიღეთ ორი ___!} (yumurta)|{კვერცხი}|{კვერცხს};{კვერცხმა};{კვერცხები}|Emirde nesne ek almaz, sayıdan sonra tekil kalır.
+[test]
+sec|{დაჭერით პომიდორი!} ne demektir?|Domatesi kesin!|Domatesi yıkayın!;Domates alın!;Domatesi pişirin!|{ვჭრი} kesiyorum, {დაჭერით} kesin.
+sirala|“Unu alın ve su ekleyin!”|{აიღეთ ფქვილი და დაამატეთ წყალი!}|{აურიეთ}|Önce al, sonra ekle.
+sec|Bir arkadaşına “Al!” demek için hangisi uygundur?|{აიღე!}|{აიღეთ!};{ავიღე!};{აიღეს!}|Tek ve yakın kişiye {-თ} gelmez.
+dinle|{მოხარშეთ კვერცხი!}|Yumurtayı haşlayın!|Yumurtayı kızartın!;Yumurtayı kırın!;Yumurtayı yiyin!|{ვხარშავ} suda pişirmek.
+esle|Eşleştir.|{აიღეთ}=alın;{დაამატეთ}=ekleyin;{აურიეთ}=karıştırın;{დაჭერით}=kesin||Tarif emirleri.
+
+@ 3|Dil Bilgisi|Ne kadar? — Ölçüler
+soz: ჭიქა = bardak
+soz: ცალი = tane
+soz: ნახევარი = yarım
+soz: გრამი = gram
+soz: ლიტრი = litre
+soz: ცოტა = biraz, az
+soz: ბევრი = çok
+soz: საკმარისია = yeter
+soz: ფქვილი = un
+soz: კარაქი = tereyağı
+soz: მაწონი = matsoni (Gürcü yoğurdu)
+orn: ორი ჭიქა ფქვილი = iki bardak un
+orn: ნახევარი ლიტრი რძე = yarım litre süt
+orn: სამი ცალი კვერცხი = üç tane yumurta
+orn: ერთი კოვზი შაქარი = bir kaşık şeker
+anlat: Türkçedeki gibi ölçü ile ad arasına hiçbir şey girmez ve ad tekil kalır.
+kon: ლუკა: რამდენი მარილი დავამატო? = Ne kadar tuz ekleyeyim?
+kon: ბებია: ცოტა. = Biraz.
+kon: ლუკა: ცოტა რამდენია? = Biraz ne kadar?
+kon: ბებია: ცოტა ცოტაა! ბევრი კი ბევრია! = Biraz birazdır! Çok ise çoktur!
+[dene]
+sec|“İki bardak su” hangisidir?|{ორი ჭიქა წყალი}|{ორი ჭიქები წყალი};{წყლის ორი ჭიქები};{ორი წყალი ჭიქა}|Ölçü + ad, ikisi de tekil.
+dinle|{საკმარისია!}|Yeter!|Biraz daha!;Çok az!;Ekleyin!|{საკმარისია} yeterlidir demektir.
+sec|{ნახევარი ლიტრი} ne kadardır?|500 mililitre|100 mililitre;1 litre;250 mililitre|{ნახევარი} yarım demektir.
+[test]
+sec|Boşluğa ne gelir? {სამი ___ კვერცხი}|{ცალი}|{ლიტრი};{ჭიქა ფქვილის};{გრამი}|Yumurta tane ile sayılır.
+sirala|“Bir kaşık şeker ekleyin!”|{დაამატეთ ერთი კოვზი შაქარი!}|{კოვზები}|Ölçü + ad
+sec|Ninenin “biraz” yanıtı Lukaʼya neden yetmiyor?|Kesin bir ölçü istiyor.|Tuzu sevmiyor.;Nineyi duymadı.;Gürcüce bilmiyor.|{ცოტა რამდენია?}
+dinle|{ორასი გრამი ყველი}|200 gram peynir|100 gram peynir;200 gram un;2 kilo peynir|{ორასი} iki yüz demektir.
+sec|{ცოტა} sözcüğünün karşıtı hangisidir?|{ბევრი}|{ცალი};{ნახევარი};{საკმარისი}|Az ve çok.
+
+@ 4|Okuma|İmereti haçapurisi tarifi
+resim: foto/1f9c0
+soz: ინგრედიენტები = malzemeler
+soz: ცომი = hamur
+soz: მოზილეთ! = Yoğurun!
+soz: გააბრტყელეთ! = Açın! (hamuru)
+soz: შუაში = ortasında, ortasına
+soz: დახურეთ! = Kapatın!
+soz: ცხელი = sıcak
+oku: ინგრედიენტები: სამი ჭიქა ფქვილი, ერთი ჭიქა მაწონი, ერთი კვერცხი, ხუთასი გრამი ყველი, ცოტა მარილი. = Malzemeler: üç bardak un, bir bardak matsoni, bir yumurta, beş yüz gram peynir, biraz tuz.
+oku: აურიეთ ფქვილი, მაწონი და მარილი. მოზილეთ ცომი. = 1. Unu, matsoniyi ve tuzu karıştırın. Hamuru yoğurun.
+oku: აურიეთ ყველი და კვერცხი. = 2. Peynir ile yumurtayı karıştırın.
+oku: გააბრტყელეთ ცომი და შუაში დადეთ ყველი. = 3. Hamuru açın ve ortasına peyniri koyun.
+oku: დახურეთ ცომი და ისევ გააბრტყელეთ. = 4. Hamuru kapatın ve yeniden açın.
+oku: ცხელ ტაფაზე გამოაცხვეთ, ჯერ ერთი მხარე, მერე მეორე. = 5. Sıcak tavada önce bir yüzünü, sonra öteki yüzünü pişirin.
+oku: ზემოდან წაუსვით კარაქი. გემრიელად მიირთვით! = 6. Üstüne tereyağı sürün. Afiyet olsun!
+soz: დადეთ! = Koyun!
+soz: ისევ = yeniden
+soz: წაუსვით! = Sürün!
+anlat: Önemli: Çocuklar ocağı ve bıçağı yalnız bir büyükle birlikte kullanır.
+anlat: Şimdi sen yaz: Sevdiğin bir yemeğin tarifini beş adımda yaz. Emirlerin sonuna {-თ} koy.
+[dene]
+sec|Tarife kaç yumurta gerekir?|{ერთი}|{სამი};{ორი};{ხუთი}|{ერთი კვერცხი}
+sec|Peynir hamurun neresine konur?|ortasına|altına;yanına;dışına|{შუაში დადეთ ყველი.}
+dinle|{მოზილეთ ცომი!}|Hamuru yoğurun!|Hamuru açın!;Hamuru pişirin!;Hamuru kapatın!|{ცომი} hamur demektir.
+[test]
+sec|En son ne yapılır?|tereyağı sürülür|un eklenir;yumurta kırılır;hamur yoğrulur|{ზემოდან წაუსვით კარაქი.}
+sec|Doğru sıra hangisidir?|{მოზილეთ – გააბრტყელეთ – გამოაცხვეთ}|{გამოაცხვეთ – მოზილეთ – გააბრტყელეთ};{გააბრტყელეთ – გამოაცხვეთ – მოზილეთ};{გამოაცხვეთ – გააბრტყელეთ – მოზილეთ}|Yoğur, aç, pişir.
+sirala|“Peynir ile yumurtayı karıştırın!”|{აურიეთ ყველი და კვერცხი!}|{დაჭერით}|{აურიეთ} karıştırın demektir.
+sec|Bu tarifte haçapuri nerede pişiyor?|{ტაფაზე}|{ქვაბში};{თეფშზე};{ჭიქაში}|{ცხელ ტაფაზე}
+dinle|{ხუთასი გრამი}|500 gram|50 gram;5 kilo;400 gram|{ხუთასი} beş yüz demektir.
+
+@ 5|Konuşma|Yanan pasta
+resim: foto/1f370
+soz: სუნი = koku
+soz: დაიწვა = yandı
+soz: გამორთე! = Kapat! (ocağı, aygıtı)
+soz: არა უშავს = önemi yok, zararı yok
+soz: ცადე! = Dene!
+kon: დედა: ლუკა, რა სუნია? = Luka, bu ne koku?
+kon: ლუკა: სიურპრიზია! ტორტს ვაცხობ. = Sürpriz! Pasta pişiriyorum.
+kon: დედა: ტორტი დაიწვა! გამორთე ღუმელი! = Pasta yandı! Fırını kapat!
+kon: ლუკა: რეცეპტში წერია: „ორმოცი წუთი“. = Tarifte “kırk dakika” yazıyor.
+kon: დედა: და რამდენი ხანია ღუმელშია? = Peki ne zamandır fırında?
+kon: ლუკა: ორი საათი. მულტფილმს ვუყურებდი! = İki saat. Çizgi film izliyordum!
+kon: დედა: არა უშავს. შიგნით იქნებ კარგია. ცადე! = Zararı yok. Belki içi iyidir. Dene!
+kon: ლუკა: მმმ ... დედა, მოდი, ნაყინი ვჭამოთ! = Mmm ... Anne, hadi dondurma yiyelim!
+soz: რეცეპტი = tarif
+soz: წერია = yazılı, yazıyor
+soz: იქნებ = belki
+soz: ვუყურებდი = izliyordum
+soz: ნაყინი = dondurma
+[dene]
+sec|Pastaya ne oldu?|{დაიწვა}|{დაიკარგა};{გაფუჭდა ლიფტი};{დაეცა}|{ტორტი დაიწვა!}
+sec|Luka o sırada ne yapıyordu?|çizgi film izliyordu|uyuyordu;ödev yapıyordu;top oynuyordu|{მულტფილმს ვუყურებდი!}
+dinle|{არა უშავს.}|Önemi yok.|Çok kötü.;Ne yazık ki.;Bilmiyorum.|Birini rahatlatmak için söylenir.
+[test]
+sec|Pasta kaç dakika pişmeliydi?|{ორმოცი}|{ორი};{თოთხმეტი};{ოცი}|{ორმოცი წუთი}
+sec|Luka neden dondurma önerdi?|Pasta yenecek gibi değildi.|Hava sıcaktı.;Annesi istedi.;Pasta bitmişti.|Tadına baktı!
+sirala|“Fırını kapat, lütfen!”|{გამორთე ღუმელი, თუ შეიძლება!}|{დახურეთ}|Aygıtlar için {გამორთე}.
+sec|{იქნებ} ne demektir?|belki|kesinlikle;asla;yeniden|{იქნებ} belki demektir.
+dinle|{რა სუნია?}|Bu ne koku?|Bu ne ses?;Bu ne renk?;Bu ne tat?|{სუნი} koku demektir.
+
+@ 6|Kültür|Sofra adabı ve üç haçapuri
+soz: სუფრა = şölen sofrası
+soz: სტუმარი = konuk
+soz: მასპინძელი = ev sahibi
+soz: ნავი = kayık
+soz: გემო = tat
+soz: მიირთვით! = Buyurun, yiyin! (saygılı)
+oku: სტუმარი საქართველოში ძალიან მნიშვნელოვანია. = Gürcistanʼda konuk çok önemlidir.
+oku: მასპინძელი ხშირად ამბობს: „მიირთვით, მიირთვით!“ = Ev sahibi sık sık “Buyurun, buyurun!” der.
+oku: თეფში ცარიელია? მასპინძელი მაშინვე ამატებს საჭმელს! = Tabak boş mu? Ev sahibi hemen yemek ekler!
+oku: „მადლობა, საკმარისია“, ამბობს სტუმარი. „ცოტაც!“ პასუხობს მასპინძელი. = “Teşekkürler, yeter” der konuk. “Biraz daha!” diye yanıtlar ev sahibi.
+soz: მნიშვნელოვანი = önemli
+soz: ცარიელი = boş
+soz: მაშინვე = hemen
+kultur: Üç ünlü haçapuri: {იმერული} yuvarlak ve kapalıdır, peynir içindedir. {მეგრული} ona benzer ama üstünde de peynir vardır. {აჭარული} ise kayık biçimindedir ve ortasına yumurta kırılır. {ხაჭაპური} adı {ხაჭო} (lor) ve {პური} (ekmek) sözcüklerinden gelir.
+[dene]
+sec|Kayık biçimindeki haçapuri hangisidir?|{აჭარული}|{იმერული};{მეგრული};{სვანური}|Ortasında yumurta vardır.
+sec|{ხაჭაპური} adındaki iki sözcük ne?|lor ve ekmek|tuz ve su;peynir ve süt;un ve yağ|{ხაჭო} + {პური}
+dinle|{მიირთვით!}|Buyurun, yiyin!|Yeter!;Karıştırın!;Gidin!|Ev sahibi söyler.
+[test]
+sec|{მეგრული} haçapurinin farkı ne?|Üstünde de peynir vardır.|İçi boştur.;Tatlıdır.;Kayık biçimindedir.|Kültür notuna bak.
+sec|Tabağın boşalınca ne olur?|Ev sahibi yemek ekler.|Konuk kalkar.;Tabak yıkanır.;Yemek biter.|{მაშინვე ამატებს საჭმელს!}
+sec|{ცარიელი} sözcüğünün karşıtı hangisidir?|{სავსე}|{ცხელი};{ცოტა};{გემრიელი}|Boş ve dolu.
+sirala|“Teşekkürler, bu yeter.”|{მადლობა, ეს საკმარისია.}|{ცოტა}|{საკმარისია} yeterlidir demektir.
+esle|Eşleştir.|{სტუმარი}=konuk;{მასპინძელი}=ev sahibi;{ნავი}=kayık;{გემო}=tat||Sofra sözcükleri.
+
+@@ünite testi
+sec|Patates suda pişiyor. Hangi fiil?|{ვხარშავ}|{ვწვავ};{ვაცხობ};{ვჭრი}|Suda pişirmek {ვხარშავ}.
+sec|“Un ekleyin!” hangisidir?|{დაამატეთ ფქვილი!}|{დაამატეთ ფქვილს!};{დაამატა ფქვილმა!};{აიღე ფქვილს!}|Emirde nesne ek almaz.
+dinle|{აურიეთ ყველაფერი!}|Her şeyi karıştırın!|Her şeyi kesin!;Her şeyi yiyin!;Her şeyi ekleyin!|{აურიეთ} karıştırın demektir.
+sirala|“Üç bardak süt alın!”|{აიღეთ სამი ჭიქა რძე!}|{ჭიქები}|Sayıdan sonra tekil.
+resim|nesne/plate|{თეფში}|{ტაფა};{ქვაბი};{დანა}|Tabak {თეფში} demektir.
+sec|{ნახევარი ჭიქა} ne demektir?|yarım bardak|iki bardak;boş bardak;bir buçuk bardak|{ნახევარი} yarım demektir.
+sec|Pasta neden yandı?|{ორი საათი ღუმელში იყო.}|{ცივი იყო.};{მარილი არ ჰქონდა.};{ბებიამ ჭამა.}|İki saat fırında kalmıştı.
+dinle|{მადლობა, საკმარისია.}|Teşekkürler, yeter.|Teşekkürler, biraz daha.;Rica ederim.;Afiyet olsun.|{საკმარისია} yeter demektir.
+esle|Eşleştir.|{ცომი}=hamur;{კარაქი}=tereyağı;{ფქვილი}=un;{რეცეპტი}=tarif||Mutfak sözcükleri.
+yaz|“Bıçak” sözcüğünü Gürcüce yaz.|{დანა}||{დ ა ნ ა}
