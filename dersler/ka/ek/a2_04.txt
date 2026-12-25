@@ -1,0 +1,257 @@
+@ 1
+tablo: Haber fiilleri|Ben;O;Türkçe|{დავეცი};{დაეცა};düştü|{გავტეხე};{გატეხა};kırdı|{დავკარგე};{დაკარგა};kaybetti|{ვიპოვე};{იპოვა};buldu|{დავეხმარე};{დაეხმარა};yardım etti|{გადავარჩინე};{გადაარჩინა};kurtardı
+anlat: Tablodaki {დაეცა} ile {დაეხმარა} fiillerinde kişi ek almaz: {ბავშვი დაეცა}, {ბიჭი დაეხმარა}. Ötekilerde alır: {ბიჭმა გატეხა}.
+yanlis: {ბავშვმა დაეცა.}|{ბავშვი დაეცა.}|“Düştü” fiilinde kişi ek almaz.
+yanlis: {ვიღაც ფანჯარა გატეხა.}|{ვიღაცამ ფანჯარა გატეხა.}|“Kırdı” fiilinde kişi {-მ} alır.
+soz: ავარია = kaza (trafik)
+soz: ქურდი = hırsız
+soz: მოიპარა = çaldı (hırsızlık)
+soz: გადაარჩინა = kurtardı
+soz: დაშავდა = yaralandı
+soz: მოწმე = tanık
+soz: სამწუხაროდ = ne yazık ki
+soz: არავინ = hiç kimse
+orn: გუშინ ჩვენს ქუჩაზე ავარია მოხდა. = Dün sokağımızda kaza oldu.
+orn: საბედნიეროდ, არავინ დაშავდა. = Neyse ki kimse yaralanmadı.
+orn: მეხანძრემ კატა ხიდან გადაარჩინა. = İtfaiyeci kediyi ağaçtan kurtardı.
+orn: ვიღაცამ ჩემი ველოსიპედი მოიპარა! = Biri bisikletimi çaldı!
+kon: ლუკა: ჩქარა, დამეხმარეთ! ქურდი! = Çabuk, yardım edin! Hırsız!
+kon: პოლიციელი: სად? რა მოიპარა? = Nerede? Ne çaldı?
+kon: ლუკა: ჩემი სენდვიჩი! = Sandviçimi!
+kon: პოლიციელი: როგორ გამოიყურებოდა ქურდი? = Hırsız nasıl biriydi?
+kon: ლუკა: პატარა, რუხი, გრძელი კუდით ... = Küçük, gri, uzun kuyruklu ...
+kon: პოლიციელი: ეს ჩიტია თუ კატა? = Bu kuş mu, kedi mi?
+kon: ლუკა: ციყვი! = Sincap!
+soz: გამოიყურებოდა = görünüyordu
+soz: ციყვი = sincap
+soz: რუხი = gri
+[dene]
+sec|Hırsız kimdi?|sincap|kedi;kuş;köpek|{ციყვი!}
+sec|Boşluğa ne gelir? {პოლიციელ___ ქურდი დაიჭირა.} (yakaladı)|{მა}|{ი};{ს};{ის}|Kısa geçmişte yapan: {-მა}
+[test]
+esle|“Ben”i “o” biçimiyle eşleştir.|{დავეცი}={დაეცა};{გავტეხე}={გატეხა};{ვიპოვე}={იპოვა};{დავკარგე}={დაკარგა}||Haber fiilleri.
+sirala|“Neyse ki dün kimse yaralanmadı.”|{საბედნიეროდ, გუშინ არავინ დაშავდა.}|{ვიღაც}|{არავინ} hiç kimse demektir.
+dinle|{ვიღაცამ ველოსიპედი მოიპარა!}|Biri bisikleti çaldı!|Biri bisikleti buldu!;Biri bisikletten düştü!;Biri bisiklet aldı!|{მოიპარა} çaldı demektir.
+
+@ 2
+tablo: Üç fiil, altı kişi|Kişi;yemek;yazmak;gitmek|{მე};{ვჭამე};{დავწერე};{წავედი}|{შენ};{ჭამე};{დაწერე};{წახვედი}|{ის};{ჭამა};{დაწერა};{წავიდა}|{ჩვენ};{ვჭამეთ};{დავწერეთ};{წავედით}|{თქვენ};{ჭამეთ};{დაწერეთ};{წახვედით}|{ისინი};{ჭამეს};{დაწერეს};{წავიდნენ}
+anlat: “Onlar” için iki son vardır. Bir şeye yapılan işlerde {-ეს}: {დაწერეს, ნახეს}. Yer değiştirmede {-ნენ}: {წავიდნენ, დაბრუნდნენ}.
+yanlis: {ბავშვებმა ტორტი ჭამა.}|{ბავშვებმა ტორტი ჭამეს.}|Birden çok kişi: {-ეს}
+yanlis: {სტუმრები მოვიდა.}|{სტუმრები მოვიდნენ.}|Birden çok kişi: {-ნენ}
+soz: გააკეთეს = yaptılar
+soz: იყიდეს = satın aldılar
+soz: მოიტანეს = getirdiler
+soz: დაბრუნდნენ = döndüler
+soz: დასხდნენ = oturdular
+soz: გაიქცნენ = kaçtılar
+orn: მშობლებმა ახალი მანქანა იყიდეს. = Annemle babam yeni araba aldılar.
+orn: ტურისტები მთიდან საღამოს დაბრუნდნენ. = Turistler dağdan akşam döndüler.
+orn: ყველანი მაგიდასთან დასხდნენ. = Hepsi masaya oturdu.
+orn: ბავშვებმა ყვავილები მოიტანეს და მასწავლებელს აჩუქეს. = Çocuklar çiçek getirip öğretmene armağan ettiler.
+soz: ყველანი = hepsi (kişiler)
+[dene]
+sec|{იყიდა} fiilinin “onlar” biçimi hangisidir?|{იყიდეს}|{იყიდნენ};{იყიდეთ};{იყიდენ}|Bir şeye yapılan iş: {-ეს}
+sec|Boşluğa ne gelir? {კატები სახურავზე ავიდ___.}|{ნენ}|{ეს};{ა};{ით}|Yer değiştirme: {-ნენ}
+[test]
+esle|“O”yu “onlar”la eşleştir.|{ნახა}={ნახეს};{წავიდა}={წავიდნენ};{თქვა}={თქვეს};{დაბრუნდა}={დაბრუნდნენ}||İki ayrı son.
+sec|Hangisi doğrudur?|{მეზობლებმა კარი გააღეს.}|{მეზობლები კარი გააღეს.};{მეზობლებმა კარი გააღო.};{მეზობლებს კარი გააღეს.}|Çoğul kişi {-მა}, fiil {-ეს}
+sirala|“Annemle babam yeni araba aldılar.”|{მშობლებმა ახალი მანქანა იყიდეს.}|{იყიდა}|“Onlar”: {-ეს}
+
+@ 3
+tablo: Yalından “yapan”a|Yalın;Geçmişte yapan;Türkçe|{დიდი ძაღლი};{დიდმა ძაღლმა};büyük köpek|{პატარა ბიჭი};{პატარა ბიჭმა};küçük oğlan|{ჩემი მეგობარი};{ჩემმა მეგობარმა};arkadaşım|{ეს კაცი};{ამ კაცმა};bu adam|{ის ქალი};{იმ ქალმა};o kadın|{ორი ბიჭი};{ორმა ბიჭმა};iki oğlan
+anlat: {ი} ile biten her şey {-მა} alır: sıfat, sayı, “benim, senin” gibi sözcükler. {ეს} ile {ის} ise bütünüyle değişir: {ამ, იმ}.
+yanlis: {ახალი მასწავლებელმა}|{ახალმა მასწავლებელმა}|Sıfat da {-მა} alır.
+yanlis: {ეს კაცმა თქვა.}|{ამ კაცმა თქვა.}|Ek alan sözcüğün önünde {ეს} → {ამ}
+soz: ამ კაცმა = bu adam (yapan)
+soz: ყველამ = herkes (yapan)
+soz: ზოგმა = bazıları (yapan)
+soz: არავინ = hiç kimse
+soz: შემთხვევით = rastlantıyla, yanlışlıkla
+soz: ერთ-ერთმა = biri, içlerinden biri
+orn: ამ პატარა გოგომ დაკარგული კატა იპოვა. = Bu küçük kız kayıp kediyi buldu.
+orn: ჩემმა საუკეთესო მეგობარმა გამოცდა ჩააბარა. = En iyi arkadaşım sınavı geçti.
+orn: ყველამ იცინა, არავინ გაბრაზდა. = Herkes güldü, kimse kızmadı.
+orn: ორმა მეხანძრემ კიბე მოიტანა. = İki itfaiyeci merdiven getirdi.
+kon: მასწავლებელი: ვინ დახატა ეს დაფაზე? = Bunu tahtaya kim çizdi?
+kon: საბა: არავინ! = Hiç kimse!
+kon: მასწავლებელი: საინტერესოა. „არავინმა“ ძალიან კარგად დახატა ჩემი ცხვირი! = İlginç. “Hiç kimse” burnumu çok iyi çizmiş!
+kon: საბა: გმადლობთ, მასწავლებელო! = Teşekkür ederim öğretmenim!
+soz: დაფა = tahta
+[dene]
+sec|Resmi aslında kim çizmişti?|{საბამ}|{მასწავლებელმა};{არავინ};{ლუკამ}|Teşekkür eden odur!
+sec|“Bu kadın” geçmişte yapan olunca nasıl söylenir?|{ამ ქალმა}|{ეს ქალმა};{ის ქალი};{ამ ქალი}|{ეს} → {ამ}
+[test]
+sec|Boşluğa ne gelir? {კარგ___ ექიმმა წამალი დაწერა.}|{მა}|{ი};{ს};{ის}|Sıfat da {-მა} alır.
+esle|Yalını “yapan”la eşleştir.|{ვიღაც}={ვიღაცამ};{ყველა}={ყველამ};{ის}={მან};{ისინი}={მათ}||Geçmişte işi yapanlar.
+sirala|“Yeni komşum çantamı getirdi.”|{ჩემმა ახალმა მეზობელმა ჩანთა მომიტანა.}|{ახალი}|Üç sözcük de {-მა} alır.
+
+@ 4
+tablo: Bir eşyayı betimlemek|Soru;Yanıt|{რა ფერის არის?};{ლურჯი, წითელი}|{რა ზომის არის?};{დიდი, პატარა}|{რისგან არის?};{ტყავის, ხის}|{რა ფორმის არის?};{მრგვალი, ოთხკუთხა}|{რა იყო შიგნით?};{გასაღები, წიგნი}
+anlat: “Neyden yapılmış?” sorusunun yanıtı “-in” biçimidir: {ხის მაგიდა} ahşap masa (ağacın masası), {ტყავის ჩანთა} deri çanta.
+yanlis: {ხე მაგიდა}|{ხის მაგიდა}|Malzeme “-in” biçiminde söylenir.
+yanlis: {რა ფერი არის?}|{რა ფერის არის?}|Kalıpta {ფერის} kullanılır.
+soz: ზომა = büyüklük, beden
+soz: ფორმა = biçim
+soz: ტყავი = deri
+soz: მრგვალი = yuvarlak
+soz: ოთხკუთხა = dört köşe
+soz: რკინა = demir
+soz: ბლანკი = form
+soz: შეავსეთ = doldurun
+orn: ჩემი ჩანთა ტყავისაა და ოთხკუთხაა. = Çantam deri ve dört köşe.
+orn: გთხოვთ, ეს ბლანკი შეავსეთ. = Lütfen bu formu doldurun.
+orn: სკამი ხისაა, მაგიდა კი რკინის. = Sandalye ahşap, masa ise demir.
+orn: დაკარგულ გასაღებს მრგვალი თავი აქვს. = Kayıp anahtarın yuvarlak bir başı var.
+kon: კაცი: გამარჯობა! თუთიყუში დავკარგე. = Merhaba! Papağanımı kaybettim.
+kon: თანამშრომელი: რა ფერის არის? = Ne renk?
+kon: კაცი: მწვანე, ყვითელი თავით. = Yeşil, başı sarı.
+kon: თანამშრომელი: ლაპარაკობს? = Konuşuyor mu?
+kon: კაცი: დიახ. სულ ერთს ამბობს: „სად არის გოგი?“ = Evet. Hep aynı şeyi söylüyor: “Gogi nerede?”
+kon: თანამშრომელი: გოგი ვინ არის? = Gogi kim?
+kon: კაცი: მე. ახლა კი მე ვამბობ: „სად არის თუთიყუში?“ = Ben. Şimdi ise ben söylüyorum: “Papağan nerede?”
+soz: თუთიყუში = papağan|foto/1f99c
+[dene]
+sec|Papağanın başı ne renk?|sarı|yeşil;mavi;kırmızı|{მწვანე, ყვითელი თავით}
+sec|“Ahşap sandalye” hangisidir?|{ხის სკამი}|{ხე სკამი};{სკამის ხე};{ხით სკამი}|Malzeme “-in” biçiminde
+[test]
+esle|Soruyu yanıtla eşleştir.|{რა ფერის?}={წითელი};{რა ზომის?}={დიდი};{რისგან?}={ტყავის};{რა ფორმის?}={მრგვალი}||Eşya betimleme.
+dinle|{გთხოვთ, ეს ბლანკი შეავსეთ.}|Lütfen bu formu doldurun.|Lütfen bu mektubu okuyun.;Lütfen burayı imzalamayın.;Lütfen bu formu geri verin.|{შეავსეთ} doldurun demektir.
+sirala|“Çantam deri ve yuvarlak.”|{ჩემი ჩანთა ტყავისაა და მრგვალია.}|{ტყავი}|Malzeme: {ტყავის}
+
+@ 5
+anlat: İkinci haber metni. Okumadan önce başlığa bak ve tahmin et: Dükkâna ne için girmiş?
+oku: დათვი თაფლის მაღაზიაში = Bal dükkânında ayı
+oku: გუშინ საღამოს ერთ მთის სოფელში უჩვეულო შემთხვევა მოხდა. = Dün akşam bir dağ köyünde alışılmadık bir olay oldu.
+oku: გამყიდველმა, ქალბატონმა ლიამ, ხმაური გაიგონა და იფიქრა: „კლიენტია!“ = Satıcı Lia Hanım gürültü duydu ve “Müşteri!” diye düşündü.
+oku: მაგრამ მაღაზიაში პატარა დათვი იჯდა და თაფლს ჭამდა. = Ama dükkânda küçük bir ayı oturuyor ve bal yiyordu.
+oku: ლიამ კარი ჩუმად დახურა და პოლიციას დაურეკა. = Lia kapıyı sessizce kapattı ve polisi aradı.
+oku: ნახევარ საათში სპეციალისტები მოვიდნენ. მათ დათვი ტყეში დააბრუნეს. = Yarım saat sonra uzmanlar geldi. Ayıyı ormana geri götürdüler.
+oku: საბედნიეროდ, არავინ დაშავდა, არც დათვი. = Neyse ki kimse yaralanmadı, ayı da.
+oku: „სამი ქილა თაფლი შეჭამა და ფული არ გადაიხადა!“ – თქვა ლიამ და გაიცინა. = “Üç kavanoz bal yedi, parasını da ödemedi!” dedi Lia ve güldü.
+soz: უჩვეულო = alışılmadık
+soz: იფიქრა = düşündü
+soz: იჯდა = oturuyordu
+soz: სპეციალისტი = uzman
+soz: დააბრუნეს = geri götürdüler, geri verdiler
+soz: ქილა = kavanoz
+soz: გადაიხადა = ödedi
+tablo: Haberin beş sorusu|Soru;Yanıt|{რა მოხდა?};{დათვი მაღაზიაში შევიდა}|{სად?};{მთის სოფელში}|{როდის?};{გუშინ საღამოს}|{ვინ დარეკა?};{ლიამ}|{როგორ დამთავრდა?};{დათვი ტყეში დააბრუნეს}
+yanlis: {სპეციალისტები დათვი დააბრუნეს.}|{სპეციალისტებმა დათვი დააბრუნეს.}|Geçmişte yapan çoğul: {-ებმა}
+orn: მაღაზიაში შევიდა და ყველაფერი დაათვალიერა. = Dükkâna girdi ve her şeye göz gezdirdi.
+soz: დაათვალიერა = göz gezdirdi, gezdi
+[dene]
+sec|Lia gürültüyü duyunca kim sandı?|müşteri|hırsız;ayı;kocası|{იფიქრა: „კლიენტია!“}
+sec|Ayıyı ormana kim götürdü?|uzmanlar|Lia;itfaiyeciler;köylüler|{სპეციალისტები მოვიდნენ}
+[test]
+sec|Lia şakayla neden yakınıyor?|ayı parayı ödemediği için|dükkân kirlendiği için;polis geç kaldığı için;bal bittiği için|{ფული არ გადაიხადა!}
+sirala|“Neyse ki ayı da yaralanmadı.”|{საბედნიეროდ, არც დათვი დაშავდა.}|{დათვმა}|{დაშავდა} fiilinde kişi ek almaz.
+sec|{უჩვეულო} ne demektir?|alışılmadık|her günkü;korkunç;üzücü|{ჩვეულებრივ} genellikle, {უჩვეულო} alışılmadık
+
+@ 6
+tablo: Konuşma fiilleri|Fiil;Türkçe|{თქვა};dedi|{უთხრა};ona dedi|{ჰკითხა};ona sordu|{უპასუხა};ona yanıt verdi|{იყვირა};bağırdı|{დაიჩურჩულა};fısıldadı
+anlat: İkinci fabl: Dar bir köprüde iki inatçı keçi. Okurken konuşma fiillerine dikkat et.
+oku: ვიწრო ხიდზე ორი თხა შეხვდა ერთმანეთს: შავი და თეთრი. = Dar bir köprüde iki keçi karşılaştı: biri kara, biri ak.
+oku: „გზა მომეცი!“ – უთხრა შავმა თხამ. = “Bana yol ver!” dedi kara keçi.
+oku: „მე პირველი მოვედი!“ – უპასუხა თეთრმა. = “Önce ben geldim!” diye yanıtladı ak olan.
+oku: არც ერთმა არ დაუთმო. დაეჯახნენ ერთმანეთს და ორივე წყალში ჩავარდა. = Hiçbiri yol vermedi. Birbirlerine çarptılar ve ikisi de suya düştü.
+oku: მეორე დღეს იმავე ხიდზე სხვა თხები შეხვდნენ ერთმანეთს. = Ertesi gün aynı köprüde başka keçiler karşılaştı.
+oku: ერთი ფრთხილად დაწვა, მეორემ კი მას ზემოდან გადაუარა. = Biri dikkatle yattı, öteki de üstünden geçti.
+oku: ორივე სახლში მშრალი მივიდა. = İkisi de eve kuru vardı.
+soz: ვიწრო = dar
+soz: დაუთმო = yol verdi, bıraktı
+soz: ჩავარდა = içine düştü
+soz: ორივე = ikisi de
+soz: იმავე = aynı
+soz: ჯიუტი = inatçı
+soz: იყვირა = bağırdı
+yanlis: {შავი თხამ თქვა.}|{შავმა თხამ თქვა.}|Sıfat da {-მა} alır.
+orn: ჯიუტი თხები სველები დაბრუნდნენ. = İnatçı keçiler ıslak döndüler.
+orn: დაუთმე უფროსს გზა! = Büyüğüne yol ver!
+orn: „ჩუმად!“ – დაიჩურჩულა ელენემ. = “Sessiz!” diye fısıldadı Elene.
+soz: უფროსი = büyük, yaşça büyük; yönetici
+soz: დაიჩურჩულა = fısıldadı
+[dene]
+sec|İlk iki keçi neden suya düştü?|inat ettikleri için|köprü kırıldığı için;yüzmek istedikleri için;kurttan kaçtıkları için|{არც ერთმა არ დაუთმო.}
+sec|Fablın öğüdü hangisidir?|Biri yol verirse ikisi de kazanır.|Köprüden geçme.;Önce gelen haklıdır.;Keçiler yüzemez.|{ორივე სახლში მშრალი მივიდა.}
+[test]
+sec|{ჯიუტი} ne demektir?|inatçı|korkak;ıslak;dar|{ჯიუტი თხები} inatçı keçiler
+sirala|“Bana yol ver, dedi kara keçi.”|{„გზა მომეცი“, უთხრა შავმა თხამ.}|{შავი}|Sıfat da {-მა} alır.
+esle|Fiili anlamıyla eşleştir.|{ჰკითხა}=sordu;{უპასუხა}=yanıtladı;{იყვირა}=bağırdı;{დაიჩურჩულა}=fısıldadı||Öykülerde sık geçer.
+
+@ 7|Konuşma|Tanık konuşuyor
+anlat: Bir polis tanıkla konuşuyor. Dinle ve olayın sırasını kâğıda çiz.
+kon: პოლიციელი: ქალბატონო, რა ნახეთ? = Hanımefendi, ne gördünüz?
+kon: მოწმე: აივანზე ვიდექი და ყავას ვსვამდი, როცა დიდი ხმა გავიგონე. = Balkonda duruyor, kahve içiyordum, birden büyük bir ses duydum.
+kon: პოლიციელი: მერე რა მოხდა? = Sonra ne oldu?
+kon: მოწმე: წითელი მანქანა ყვავილების მაღაზიას დაეჯახა. = Kırmızı bir araba çiçekçiye çarptı.
+kon: პოლიციელი: მძღოლი დაშავდა? = Şoför yaralandı mı?
+kon: მოწმე: არა. მანქანიდან გადმოვიდა, თავზე ვარდები ეყარა! = Hayır. Arabadan indi, başının üstü gül doluydu!
+kon: პოლიციელი: და მერე? = Peki sonra?
+kon: მოწმე: მერე მაღაზიაში შევიდა და ყველა ვარდი იყიდა. გამყიდველმა თქვა: „მადლობა, მაგრამ კარიდანაც შეიძლებოდა!“ = Sonra dükkâna girip bütün gülleri satın aldı. Satıcı “Teşekkürler ama kapıdan da olurdu!” dedi.
+soz: დაეჯახა = çarptı
+soz: გადმოვიდა = indi (araçtan)
+soz: ვიდექი = duruyordum
+soz: მერე რა მოხდა? = sonra ne oldu?
+soz: შეიძლებოდა = olabilirdi
+soz: მიყევით = anlatın (sırayla)
+tablo: Olayın sırası|Sıra;Olay|1;{ყავას ვსვამდი}|2;{დიდი ხმა გავიგონე}|3;{მანქანა მაღაზიას დაეჯახა}|4;{მძღოლი გადმოვიდა}|5;{ყველა ვარდი იყიდა}
+yanlis: {მანქანამ მაღაზიას დაეჯახა.}|{მანქანა მაღაზიას დაეჯახა.}|{დაეჯახა} fiilinde yapan ek almaz.
+anlat: Konuşma görevi: Biri polis, biri tanık olsun. Tanık uydurma bir olay anlatsın, polis en az beş soru sorsun: {სად? როდის? ვინ? რა ფერის? მერე?}
+[dene]
+sec|Tanık olay sırasında ne yapıyordu?|kahve içiyordu|çiçek alıyordu;araba sürüyordu;uyuyordu|{ყავას ვსვამდი}
+sec|Araba neye çarptı?|çiçekçiye|ağaca;otobüse;balkona|{ყვავილების მაღაზიას დაეჯახა}
+dinle|{მერე რა მოხდა?}|Sonra ne oldu?|Ne zaman oldu?;Burada ne var?;Neden oldu?|{მერე} sonra demektir.
+sirala|“Balkonda duruyordum, birden ses duydum.”|{აივანზე ვიდექი, როცა ხმა გავიგონე.}|{ვდგავარ}|Süren iş: {ვიდექი}
+yaz|“Polis memuru” sözcüğünü Gürcüce yaz.|{პოლიციელი}||{პო-ლი-ცი-ე-ლი}
+[test]
+sec|Şoför yaralandı mı?|hayır|evet, başından;evet, elinden;bilinmiyor|{არა.}
+sec|Satıcının sözü neyi anlatıyor?|çiçek almak için kapıdan girilebileceğini|dükkânın kapalı olduğunu;gülleri satmayacağını;arabanın güzel olduğunu|{კარიდანაც შეიძლებოდა!}
+dinle|{წითელი მანქანა მაღაზიას დაეჯახა.}|Kırmızı araba dükkâna çarptı.|Kırmızı araba dükkânın önünde durdu.;Araba kırmızı ışıkta durdu.;Dükkânda kırmızı araba satılıyor.|{დაეჯახა} çarptı demektir.
+sirala|“Şoför bütün gülleri satın aldı.”|{მძღოლმა ყველა ვარდი იყიდა.}|{მძღოლი}|{იყიდა} fiilinde yapan {-მა} alır.
+yaz|“Çanta” sözcüğünü Gürcüce yaz.|{ჩანთა}||{ჩან-თა}
+sec|Hangi cümle süren işi anlatır?|{ყავას ვსვამდი.}|{ხმა გავიგონე.};{მძღოლი გადმოვიდა.};{ვარდი იყიდა.}|{-დი} süren işi gösterir.
+sec|Boşluğa ne gelir? {მოწმე___ ყველაფერი თქვა.}|{მ}|{ს};{მა};{ი}|Ünlüyle biten: {-მ}
+esle|Soruyu yanıtla eşleştir.|{ვინ?}={მძღოლი};{სად?}={ქუჩაში};{როდის?}={გუშინ};{რა ფერის?}={წითელი}||Polisin soruları.
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Ünitenin özetini oku. Sonra bugün gördüğün küçük bir olayı haber gibi anlat.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Olay;{დაეცა, გატეხა, დაიკარგა}|Onlar;{ნახეს, წავიდნენ}|Yapan;{დიდმა კაცმა, მან, მათ}|Süren + kısa;{ვსვამდი, როცა ... გავიგონე}|Betimleme;{რა ფერის? რა ზომის?}|Konuşma;{უთხრა, ჰკითხა, უპასუხა}
+anlat: Türkçede “Camı çocuk kırdı” ile “Çocuk camı kırdı” sıra değiştirince vurgu değişir. Gürcücede de öyledir: {ფანჯარა ბიჭმა გატეხა} “camı kıran çocuktu”. Ek sayesinde kimin yaptığı hep bellidir.
+orn: ამ ბიჭებმა დაკარგული ძაღლი იპოვეს. = Bu çocuklar kayıp köpeği buldular.
+orn: როცა სინათლე ჩაქრა, ყველამ ერთად იყვირა. = Işık sönünce herkes birlikte bağırdı.
+orn: მოწმემ თქვა, რომ მანქანა ლურჯი იყო. = Tanık arabanın mavi olduğunu söyledi.
+soz: ჩაქრა = söndü
+kultur: Yazar İlia Çavçavadze 1877ʼde {ივერია} adlı gazeteyi kurdu. Gazete Gürcü dilinin ve basınının gelişmesinde büyük rol oynadı. Bugün Tiflisʼin en geniş caddelerinden biri onun adını taşır.
+soz: დააარსა = kurdu
+kon: ნინო: გიორგი, რა მოხდა? შენი შარვალი სველია! = Giorgi, ne oldu? Pantolonun ıslak!
+kon: გიორგი: მდინარეში ჩავვარდი. = Nehre düştüm.
+kon: ნინო: როგორ? = Nasıl?
+kon: გიორგი: ხიდზე მივდიოდი და იგავს ვკითხულობდი ორი თხის შესახებ. = Köprüde yürürken iki keçiyle ilgili fablı okuyordum.
+kon: ნინო: და გზა არ დაუთმე? = Yol da mı vermedin?
+kon: გიორგი: დავუთმე! იხვს! = Verdim! Bir ördeğe!
+soz: ჩავვარდი = içine düştüm
+soz: დავუთმე = yol verdim
+yanlis: {დაკარგული ძაღლი ბიჭები იპოვეს.}|{დაკარგული ძაღლი ბიჭებმა იპოვეს.}|Yapan çoğul: {-ებმა}
+anlat: Yazma görevi: “Okulda garip bir gün” başlıklı bir haber yaz. Altı cümle, beş soru, bir tanık sözü.
+[dene]
+sec|Giorgi nehre neden düştü?|okuyarak yürüdüğü için|yüzmek istediği için;köprü dar olduğu için;Nino ittiği için|{იგავს ვკითხულობდი}
+sirala|“Bu çocuklar kayıp köpeği buldular.”|{ამ ბიჭებმა დაკარგული ძაღლი იპოვეს.}|{ეს}|Ek alan sözün önünde {ამ}
+sec|“Tanık her şeyi söyledi.” hangisidir?|{მოწმემ ყველაფერი თქვა.}|{მოწმე ყველაფერი თქვა.};{მოწმეს ყველაფერი თქვა.};{მოწმემ ყველაფერს თქვა.}|Kişi {-მ}, nesne eksiz
+yaz|“Gazete” sözcüğünü Gürcüce yaz.|{გაზეთი}||{გა-ზე-თი}
+dinle|{როცა სინათლე ჩაქრა, ყველამ იყვირა.}|Işık sönünce herkes bağırdı.|Işık yanınca herkes sustu.;Işık sönünce herkes uyudu.;Herkes ışığı söndürdü.|{ჩაქრა} söndü demektir.
+[test]
+sec|“Camı kıran bu oğlandı.” hangisidir?|{ფანჯარა ამ ბიჭმა გატეხა.}|{ფანჯარა ეს ბიჭი გატეხა.};{ფანჯარას ამ ბიჭი გატეხა.};{ფანჯარამ ამ ბიჭი გატეხა.}|Yapan: {ამ ბიჭმა}
+sec|İlia Çavçavadze hangi gazeteyi kurdu?|{ივერია}|{თბილისი};{კავკასია};{დროება}|Kültür kutusunda anlatıldı.
+dinle|{ორმა მეხანძრემ კიბე მოიტანა.}|İki itfaiyeci merdiven getirdi.|İki itfaiyeci merdivenden düştü.;İtfaiyeci iki merdiven aldı.;İki polis merdiveni buldu.|{კიბე} merdiven demektir.
+sirala|“Konuklar akşam geç döndüler.”|{სტუმრები საღამოს გვიან დაბრუნდნენ.}|{დაბრუნდა}|Birden çok kişi: {-ნენ}
+yaz|“Biri” (kim olduğu belirsiz) sözcüğünü Gürcüce yaz.|{ვიღაც}||{ვი-ღაც}
+sec|Boşluğa ne gelir? {„სად იყავი?“ – ___ დედამ ლუკას.}|{ჰკითხა}|{უპასუხა};{იფიქრა};{ჩავარდა}|Soru soran: {ჰკითხა}
+sec|Boşluğa ne gelir? {მათ ბევრი სურათი დახატ___.}|{ეს}|{ნენ};{ა};{ე}|{მათ} “onlar”: {-ეს}
+esle|Süren işi kısa işle eşleştir.|{ვკითხულობდი}={წავიკითხე};{ვწერდი}={დავწერე};{ვჭამდი}={ვჭამე};{მივდიოდი}={წავედი}||İki geçmiş zaman.
+
+@@
+sec|Boşluğa ne gelir? {ჩვენ___ მეზობელმა ქურდი ნახა.}|{მა}|{ი};{ს};{თვის}|{ჩვენი} → {ჩვენმა}
+dinle|{საბედნიეროდ, გასაღები ვიპოვე.}|Neyse ki anahtarı buldum.|Ne yazık ki anahtarı kaybettim.;Neyse ki anahtar cebimdeydi.;Anahtarı kim buldu?|{საბედნიეროდ} neyse ki demektir.
+sirala|“Turistler dağdan geç döndüler.”|{ტურისტები მთიდან გვიან დაბრუნდნენ.}|{ტურისტებმა}|{დაბრუნდნენ} fiilinde kişi ek almaz.
+sec|{რა ზომის არის?} neyi sorar?|büyüklüğünü|rengini;fiyatını;yerini|{ზომა} büyüklük demektir.
+yaz|“Düştü” sözcüğünü Gürcüce yaz.|{დაეცა}||{და-ე-ცა}

@@ -1,0 +1,257 @@
+@ 1
+tablo: Apartmanda nerede?|Gürcüce;Türkçe|{სადარბაზო};apartman girişi|{ზედა სართული};üst kat|{ქვედა სართული};alt kat|{გვერდითა ბინა};yan daire|{სარდაფი};bodrum
+tablo: Dairenin bölümleri|Gürcüce;Türkçe|{მისაღები};salon|{საძინებელი};yatak odası|{სამზარეულო};mutfak|{აბაზანა};banyo|{დერეფანი};koridor
+anlat: {საძინებელი} sözcüğünü çöz: {ძილი} uyku, {სა-...-ელი} “... yeri”. Yani “uyku yeri”! {სამზარეულო} da {მზარეული} (aşçı) sözcüğünden gelir.
+yanlis: {ხუთი სართულზე ვცხოვრობ.}|{მეხუთე სართულზე ვცხოვრობ.}|Katta sıra sayısı gerekir.
+yanlis: {ბინა ორი ოთახი აქვს.}|{ბინას ორი ოთახი აქვს.}|Sahibi gösteren {-ს} unutulmaz.
+soz: სადარბაზო = apartman girişi
+soz: სარდაფი = bodrum
+soz: მისაღები = salon
+soz: საძინებელი = yatak odası
+soz: დერეფანი = koridor
+soz: ქირა = kira
+soz: ვქირაობ = kiralıyorum, kirada oturuyorum
+soz: გადავედი = taşındım
+orn: გასულ თვეს ახალ ბინაში გადავედი. = Geçen ay yeni bir daireye taşındım.
+orn: ჩვენს ბინას სამი ოთახი და დიდი აივანი აქვს. = Dairemizin üç odası ve büyük bir balkonu var.
+orn: ზედა სართულზე ერთი მუსიკოსი ცხოვრობს. = Üst katta bir müzisyen oturuyor.
+orn: ამ ბინას ვქირაობ. ქირა იაფია. = Bu daireyi kiralıyorum. Kirası ucuz.
+soz: იაფი = ucuz
+[dene]
+sec|{ქვედა სართული} neresidir?|alt kat|üst kat;yan daire;bodrum|{ქვემოთ} aşağıda demektir.
+sec|“Dairenin iki odası var.” hangisidir?|{ბინას ორი ოთახი აქვს.}|{ბინა ორი ოთახი აქვს.};{ბინას ორი ოთახი ჰყავს.};{ბინა ორ ოთახს აქვს.}|Sahip {-ს}, oda canlı değil.
+[test]
+esle|Eşyayı odasıyla eşleştir.|{საწოლი}={საძინებელი};{მაცივარი}={სამზარეულო};{დივანი}={მისაღები};{საპონი}={აბაზანა}||Hangi eşya nerede?
+sirala|“Geçen ay yeni daireye taşındım.”|{გასულ თვეს ახალ ბინაში გადავედი.}|{ახალი}|{-ში} önünde {ახალ}
+dinle|{ზედა სართულზე მუსიკოსი ცხოვრობს.}|Üst katta bir müzisyen oturuyor.|Alt katta bir müzisyen oturuyor.;Müzisyen üst kata taşındı.;Yan dairede müzik var.|{ზედა} üst demektir.
+
+@ 2
+tablo: -in, sonra “için”|Yalın;-in;İçin|{დედა};{დედის};{დედისთვის}|{მასწავლებელი};{მასწავლებლის};{მასწავლებლისთვის}|{მეზობელი};{მეზობლის};{მეზობლისთვის}|{ლუკა};{ლუკას};{ლუკასთვის}|{ნინო};{ნინოს};{ნინოსთვის}
+anlat: Kişi adlarında yalnız {-ს} gelir: {ლუკას, ნინოს}. Cins adlarında {-ის}: {დედის}. Sözcük {-ელი, -არი} ile bitiyorsa çoğu kez bir ünlü düşer: {მეზობელი} → {მეზობლის}.
+yanlis: {მეთვის}|{ჩემთვის}|“Benim için” {ჩემი} sözcüğünden türer.
+yanlis: {მეზობელითვის}|{მეზობლისთვის}|Önce “-in” biçimi, sonra {-თვის}.
+soz: რისთვის? = ne için?
+soz: ვისთვის? = kimin için?
+soz: საკმარისი = yeterli
+soz: საჭირო = gerekli
+soz: სასარგებლო = yararlı
+soz: ორივე = ikisi de
+orn: რისთვის გინდა ეს კიბე? = Bu merdiveni ne için istiyorsun?
+orn: სეირნობა ჯანმრთელობისთვის სასარგებლოა. = Yürüyüş sağlık için yararlıdır.
+orn: ერთი ტორტი ათი სტუმრისთვის საკმარისი არ არის. = Bir pasta on konuk için yeterli değil.
+orn: ეს ყავა თქვენთვისაა, ჩაი კი დედაჩემისთვის. = Bu kahve sizin için, çay ise annem için.
+kon: დავითი: ეს ყვავილები ვისთვის არის? = Bu çiçekler kimin için?
+kon: ელენე: ჩვენი მეზობლისთვის. დღეს მისი დაბადების დღეა. = Komşumuz için. Bugün onun doğum günü.
+kon: დავითი: რომელი მეზობლისთვის? = Hangi komşu için?
+kon: ელენე: მეხუთე სართულზე ცხოვრობს, ახალია ... = Beşinci katta oturuyor, yeni ...
+kon: დავითი: მაგრამ ეს მე ვარ! = Ama bu benim!
+kon: ელენე: ვიცი! გილოცავთ! = Biliyorum! Kutlu olsun!
+[dene]
+sec|Çiçekler kimin içindi?|{დავითისთვის}|{ელენესთვის};{დედისთვის};{მასწავლებლისთვის}|{მაგრამ ეს მე ვარ!}
+sec|“Öğretmen için” hangisidir?|{მასწავლებლისთვის}|{მასწავლებელისთვის};{მასწავლებელთვის};{მასწავლებლითვის}|Bir ünlü düşer: {მასწავლებლის}
+[test]
+sirala|“Bu merdiveni ne için istiyorsun?”|{რისთვის გინდა ეს კიბე?}|{ვისგან}|{რისთვის} ne için demektir.
+esle|Kişiyi biçimiyle eşleştir.|{მე}={ჩემთვის};{შენ}={შენთვის};{ის}={მისთვის};{ჩვენ}={ჩვენთვის}||Benim için, senin için ...
+dinle|{ეს ყავა თქვენთვისაა.}|Bu kahve sizin için.|Bu kahve bizim için.;Kahve ister misiniz?;Bu kahve sizden.|{თქვენთვის} sizin için demektir.
+
+@ 3
+tablo: Yerden mi, kişiden mi?|Yerden {-დან};Kişiden {-გან}|{სოფლიდან};{დედისგან}|{სკოლიდან};{მასწავლებლისგან}|{მაღაზიიდან};{გამყიდველისგან}|{საიდან?};{ვისგან?}
+anlat: {თვითონ} “kendisi, kendi başına” demektir ve fiilden önce gelir: {თვითონ გავაკეთე}, kendim yaptım. Yardım almadığını gösterir.
+yanlis: {დედიდან წერილი მივიღე.}|{დედისგან წერილი მივიღე.}|Kişiden gelen: {-გან}
+yanlis: {თვითონმა გააკეთა.}|{თვითონ გააკეთა.}|{თვითონ} hiç ek almaz.
+soz: გავიგე = öğrendim, duydum
+soz: ვისესხე = ödünç aldım
+soz: დავუბრუნე = ona geri verdim
+soz: ერთმანეთისგან = birbirinden
+soz: დახმარება = yardım
+soz: დამოუკიდებლად = kendi başına, bağımsız
+orn: ეს ამბავი ნათელასგან გავიგე. = Bu haberi Natelaʼdan duydum.
+orn: კიბე მეზობლისგან ვითხოვე და საღამოს დავუბრუნე. = Merdiveni komşudan istedim, akşam geri verdim.
+orn: ბავშვი უკვე თვითონ იცვამს. = Çocuk artık kendisi giyiniyor.
+orn: ჩვენ ერთმანეთისგან ბევრს ვსწავლობთ. = Birbirimizden çok şey öğreniyoruz.
+soz: ვითხოვე = ödünç istedim, aldım
+soz: იცვამს = giyiniyor
+kon: დედა: ლუკა, ვინ დაალაგა შენი ოთახი? = Luka, odanı kim topladı?
+kon: ლუკა: მე თვითონ! = Ben kendim!
+kon: დედა: ყოჩაღ! და დახმარება არავისგან მიიღე? = Aferin! Kimseden yardım almadın mı?
+kon: ლუკა: არა. ყველაფერი დივნის ქვეშ თვითონ დავმალე! = Hayır. Her şeyi koltuğun altına kendim sakladım!
+soz: დაალაგა = topladı (odayı)
+soz: დავმალე = sakladım
+[dene]
+sec|Luka odayı nasıl “topladı”?|her şeyi koltuğun altına sakladı|annesiyle birlikte topladı;eşyayı attı;arkadaşını çağırdı|{დივნის ქვეშ დავმალე}
+sec|Boşluğa ne gelir? {წიგნი ბიბლიოთეკ___ მოვიტანე.}|{იდან}|{ისგან};{ისთვის};{ამდე}|Kütüphane bir yerdir.
+[test]
+sec|Boşluğa ne gelir? {საჩუქარი ლუკას___ მივიღე.}|{გან}|{დან};{თვის};{ში}|Kişiden gelen: {-გან}
+sirala|“Bu haberi komşudan duydum.”|{ეს ამბავი მეზობლისგან გავიგე.}|{მეზობელი}|{-გან} -den (kişi)
+dinle|{ყველაფერი თვითონ გავაკეთე.}|Her şeyi kendim yaptım.|Her şeyi birlikte yaptık.;Her şeyi o yaptı.;Hiçbir şey yapmadım.|{თვითონ} kendi başına demektir.
+
+@ 4
+tablo: Bir duyurunun parçaları|Soru;Örnek|{რა?};{ეზოს კრება}|{როდის?};{შაბათს, თერთმეტ საათზე}|{სად?};{ეზოში}|{რატომ?};{ლიფტი, ხმაური, ნაგავი}
+anlat: Duyurularda kısa ve düzgün cümleler kurulur. “Gelsin, getirsin” demek için fiilin sonuna {-ს} eklenir: {მოვიდეს} gelsin, {მოიტანოს} getirsin.
+oku: განცხადება: შაბათს, თერთმეტ საათზე, ეზოში კრებაა. = Duyuru: Cumartesi saat on birde avluda toplantı var.
+oku: თემა: ლიფტი, ხმაური და ნაგავი. გთხოვთ, ყველა მოვიდეს! = Konu: asansör, gürültü ve çöp. Lütfen herkes gelsin!
+oku: მე ვერ მოვალ, შაბათს ვმუშაობ. დავითი, მეხუთე სართული = Ben gelemem, cumartesi çalışıyorum. Davit, beşinci kat
+oku: მე მოვალ და ნამცხვარს მოვიტან. ნათელა, მეექვსე სართული = Ben geleceğim ve kek getireceğim. Natela, altıncı kat
+oku: თუ ნამცხვარი იქნება, მეც მოვალ! დავითი = Kek olacaksa ben de geleceğim! Davit
+oku: ნამცხვარი მხოლოდ მათთვისაა, ვინც სკამს მოიტანს. ნათელა = Kek yalnız sandalye getirenler için. Natela
+oku: ორ სკამს მოვიტან! ორი ნაჭერი მინდა! დავითი = İki sandalye getireceğim! İki dilim istiyorum! Davit
+soz: კრება = toplantı
+soz: თემა = konu
+soz: ნაგავი = çöp
+soz: ნამცხვარი = kek, pasta
+soz: მოვიტან = getireceğim
+soz: ვინც = (o kişi) ki
+yanlis: {გთხოვთ, ყველა მოდის!}|{გთხოვთ, ყველა მოვიდეს!}|Ricada “gelsin” biçimi gerekir.
+orn: გთხოვთ, კარი დახუროთ. = Lütfen kapıyı kapatın.
+orn: ვინც გვიან მოვა, ნამცხვარს ვერ მიიღებს. = Geç gelen kek alamaz.
+[dene]
+sec|Davit neden fikrini değiştirdi?|kek olacağı için|işi bittiği için;asansör için;komşusu çağırdığı için|{თუ ნამცხვარი იქნება, მეც მოვალ!}
+sec|Kek kimler için?|sandalye getirenler|çocuklar;erken gelenler;herkes|{მხოლოდ მათთვისაა, ვინც სკამს მოიტანს}
+[test]
+sec|Toplantı nerede?|avluda|çatıda;altıncı katta;parkta|{ეზოში კრებაა}
+sirala|“Lütfen herkes zamanında gelsin!”|{გთხოვთ, ყველა დროზე მოვიდეს!}|{მოდის}|“Gelsin”: {მოვიდეს}
+sec|{ნაგავი} ne demektir?|çöp|kek;gürültü;konu|Toplantının üç konusundan biri.
+
+@ 5
+tablo: Kabadan kibara|Kaba;Kibar|{მუსიკა გამორთე!};{შეგიძლიათ, მუსიკას დაუწიოთ?}|{კიბე მომეცი!};{შეგიძლიათ, კიბე მათხოვოთ?}|{ჩუმად!};{იქნებ, ცოტა ჩუმად ილაპარაკოთ.}|{მანქანა წაიღე!};{ხომ არ გადააყენებდით მანქანას?}
+anlat: Kibarlık merdiveni: 1) {გთხოვთ} ekle. 2) Emir yerine soru sor: {შეგიძლიათ ...?} 3) En kibarı: {ხომ არ ...-დით?} “... mısınız acaba?”
+yanlis: {პატივცემული მეზობელი!}|{პატივცემულო მეზობელო!}|Seslenirken iki sözcük de {-ო} alır.
+yanlis: {ბოდიში ხმაური.}|{ბოდიშს გიხდით ხმაურისთვის.}|Özür dilenen şeye {-თვის} gelir.
+soz: ბოდიშს გიხდით = özür dilerim (sizden)
+soz: შეწუხება = rahatsızlık
+soz: დაუწიოთ = kısasınız (sesini)
+soz: მათხოვოთ = bana ödünç veresiniz
+soz: იქნებ = belki, acaba
+soz: ამიერიდან = bundan sonra
+soz: გიგზავნით = size gönderiyorum
+orn: ბოდიშს გიხდით შეწუხებისთვის. = Rahatsızlık için özür dilerim.
+orn: შეგიძლიათ, ცოტა მარილი მათხოვოთ? = Biraz tuz verebilir misiniz?
+orn: იქნებ, ხვალ მოხვიდეთ. = Belki yarın gelirsiniz.
+oku: პატივცემულო თამარ! = Sayın Tamar!
+oku: ბოდიშს გიხდით ხმაურისთვის. მე მუსიკოსი ვარ და მალე კონცერტი მაქვს. = Gürültü için özür dilerim. Müzisyenim ve yakında konserim var.
+oku: ამიერიდან მხოლოდ დღისით დავუკრავ. = Bundan sonra yalnız gündüz çalacağım.
+oku: კონცერტის ორ ბილეთს გიგზავნით. იქნებ, თქვენი შვილიც მოვიდეს. იქ დოლზე არ დაიძინებს! = Size konserden iki bilet gönderiyorum. Belki çocuğunuz da gelir. Orada davulla uyumaz!
+oku: პატივისცემით, ლევანი = Saygılarımla, Levan
+[dene]
+sec|Levan bundan sonra ne zaman çalacak?|yalnız gündüz|yalnız gece;hiç;her zaman|{მხოლოდ დღისით დავუკრავ}
+sec|Hangisi en kibarıdır?|{შეგიძლიათ, კიბე მათხოვოთ?}|{კიბე მომეცი!};{კიბე მინდა!};{სად არის კიბე?}|Emir yerine soru
+[test]
+sec|Boşluğa ne gelir? {ბოდიშს გიხდით დაგვიანების___.}|{თვის}|{გან};{დან};{მდე}|Özür dilenen şey: {-თვის}
+dinle|{შეგიძლიათ, მუსიკას დაუწიოთ?}|Müziğin sesini kısabilir misiniz?|Müziği açabilir misiniz?;Müzik dinler misiniz?;Müziği kapattınız mı?|{დაუწიოთ} kısasınız demektir.
+sirala|“Rahatsızlık için çok özür dilerim.”|{დიდ ბოდიშს გიხდით შეწუხებისთვის.}|{შეწუხება}|{-თვის} için
+
+@ 6
+anlat: İtalyan avlusunda bir akşam. Üç balkon, üç komşu, tek bir tencere!
+kon: ნანა: მანანა! მარილი გაქვს? = Manana! Tuzun var mı?
+kon: მანანა: მაქვს! კალათა ჩამოუშვი! = Var! Sepeti sarkıt!
+kon: ნანა: აი, კალათა. და ხახვიც, თუ გაქვს! = İşte sepet. Varsa soğan da!
+kon: მანანა: რას ამზადებ? = Ne hazırlıyorsun?
+kon: ნანა: ჩაქაფულს. მაგრამ ტარხუნაც არ მაქვს ... = Çakapuli. Ama tarhunum da yok ...
+kon: გურამი: მე მაქვს ტარხუნა! ჩემი აივნიდან. = Bende tarhun var! Kendi balkonumdan.
+kon: ნანა: მაშინ ორივე ჩემთან მოდით! ქვაბი დიდია. = O zaman ikiniz de bana gelin! Tencere büyük.
+kon: მანანა: მხოლოდ ქვაბი იყო შენი, ნანა! = Senin olan yalnız tencereymiş Nana!
+soz: კალათა = sepet
+soz: ჩამოუშვი = sarkıt, indir
+soz: ხახვი = soğan
+soz: ტარხუნა = tarhun
+soz: ჩაქაფული = çakapuli (tarhunlu et yemeği)
+soz: ქვაბი = tencere
+tablo: Avluda kim ne yapıyor?|Kim?;Ne?|{ნანა};{სადილს ამზადებს}|{მანანა};{მარილს აძლევს}|{გურამი};{ტარხუნა მოაქვს}
+yanlis: {ყველა ეზოში იკრიბებიან}|{ყველა ეზოში იკრიბება}|{ყველა} “herkes” tekil fiil ister.
+orn: საღამოს ყველა ეზოში იკრიბება. = Akşam herkes avluda toplanır.
+orn: კალათა მესამე სართულიდან ჩამოდის. = Sepet üçüncü kattan iniyor.
+orn: ეზოს შუაში ძველი ონკანი დგას. = Avlunun ortasında eski bir çeşme duruyor.
+orn: აქ ყველა ერთმანეთს იცნობს. = Burada herkes birbirini tanır.
+soz: ონკანი = musluk, çeşme
+soz: შუაში = ortasında
+kultur: Tiflisʼin eski avlularında üst kattan sepet sarkıtmak hâlâ görülür. Aşağıdaki satıcı ya da komşu sepete ekmek, meyve koyar, sepet yukarı çekilir.
+[dene]
+sec|Nanaʼnın kendi evinde ne vardı?|yalnız tencere|tuz ve soğan;tarhun;her şey|{მხოლოდ ქვაბი იყო შენი}
+sec|Tarhun kimdeydi?|{გურამს}|{ნანას};{მანანას};{ელენეს}|{მე მაქვს ტარხუნა!}
+[test]
+sec|Tuz aşağıdan yukarıya nasıl gidiyor?|sepetle|asansörle;merdivenle;kediyle|{კალათა ჩამოუშვი!}
+sirala|“Burada herkes birbirini tanır.”|{აქ ყველა ერთმანეთს იცნობს.}|{იცნობენ}|{ყველა} tekil fiil ister.
+sec|{ონკანი} nedir?|musluk|sepet;tencere;balkon|Avlunun ortasında durur.
+
+@ 7|Konuşma|Yeni komşu kapıda
+anlat: Yeni taşındın, komşunun kapısını çalıyorsun. Önce örneği dinle, sonra iki rolü de oyna.
+kon: თამარი: გამარჯობა! მე თქვენი ახალი მეზობელი ვარ, თამარი. = Merhaba! Ben yeni komşunuz Tamar.
+kon: გურამი: სასიამოვნოა! მე გურამი ვარ. შემოდით, გთხოვთ! = Memnun oldum! Ben Guram. Buyurun, girin!
+kon: თამარი: გმადლობთ, მხოლოდ ერთი წუთით. ერთი თხოვნა მაქვს. = Teşekkürler, yalnız bir dakika. Bir ricam var.
+kon: გურამი: გისმენთ! = Buyurun!
+kon: თამარი: ხომ არ გაქვთ ჩაქუჩი? სურათი უნდა დავკიდო. = Çekiciniz var mı acaba? Bir resim asacağım.
+kon: გურამი: რა თქმა უნდა! აი, ჩაქუჩი. ლურსმანიც გინდათ? = Elbette! İşte çekiç. Çivi de ister misiniz?
+kon: თამარი: დიახ, თუ შეიძლება. საღამოს დაგიბრუნებთ. = Evet, lütfen. Akşam geri veririm.
+kon: გურამი: ნუ ჩქარობთ. ჩემი მეუღლე ამბობს, რომ ჩაქუჩი თქვენთან უფრო უსაფრთხოა! = Acele etmeyin. Eşim çekicin sizde daha güvende olduğunu söylüyor!
+soz: თხოვნა = rica
+soz: შემოდით = girin, buyurun
+soz: ჩაქუჩი = çekiç
+soz: ლურსმანი = çivi
+soz: დავკიდო = asayım
+soz: დაგიბრუნებთ = size geri vereceğim
+soz: მეუღლე = eş
+soz: უსაფრთხო = güvenli
+tablo: Rica konuşmasının adımları|Adım;Söz|selam, tanıtma;{მე თქვენი ახალი მეზობელი ვარ.}|ricayı duyurma;{ერთი თხოვნა მაქვს.}|rica;{ხომ არ გაქვთ ...?}|neden;{... უნდა დავკიდო.}|söz verme;{საღამოს დაგიბრუნებთ.}|teşekkür;{დიდი მადლობა!}
+yanlis: {ჩაქუჩი მომეცი, მეზობელო!}|{ხომ არ გაქვთ ჩაქუჩი?}|İlk tanışmada emir kaba olur.
+anlat: Konuşma görevi: Komşundan şunlardan birini iste: merdiven, tuz, şemsiye, sandalye. Nedenini söyle ve ne zaman geri vereceğini belirt.
+[dene]
+sec|Tamar çekici ne için istiyor?|resim asmak için|masa yapmak için;kapıyı onarmak için;çocuğa oyuncak için|{სურათი უნდა დავკიდო.}
+sec|Guramʼın eşi neden çekicin Tamarʼda kalmasını istiyor?|Guram çekiçle beceriksiz olduğu için|çekiç eski olduğu için;yeni çekiç aldıkları için;Tamarʼı sevdiği için|{ჩაქუჩი თქვენთან უფრო უსაფრთხოა!}
+dinle|{ერთი თხოვნა მაქვს.}|Bir ricam var.|Bir sorum var.;Bir haberim var.;Bir sorunum var.|{თხოვნა} rica demektir.
+sirala|“Bu akşam mutlaka size geri vereceğim.”|{დღეს საღამოს აუცილებლად დაგიბრუნებთ.}|{ვიყიდი}|{დაგიბრუნებთ} size geri vereceğim
+yaz|“Rica” sözcüğünü Gürcüce yaz.|{თხოვნა}||{თხოვ-ნა}
+[test]
+sec|{ხომ არ გაქვთ ...?} neyi anlatır?|kibarca var mı diye sorar|yok olduğunu söyler;yasaklar;şikâyet eder|“... var mı acaba?”
+sec|{შემოდით!} ne demektir?|Girin, buyurun!|Çıkın!;Oturun!;Bekleyin!|{შემო-} içeri ve buraya
+dinle|{ლურსმანიც გინდათ?}|Çivi de ister misiniz?|Çiviniz var mı?;Çivi nerede?;Çekiç de ister misiniz?|{-ც} de, da demektir.
+sirala|“Bir çekiciniz var mı acaba?”|{ხომ არ გაქვთ ერთი ჩაქუჩი?}|{მომეცი}|{ხომ არ} kibar soru kurar.
+yaz|“Yeni” sözcüğünü Gürcüce yaz.|{ახალი}||{ა-ხა-ლი}
+sec|Boşluğa ne gelir? {ეს ჩაქუჩი გურამის___ ვითხოვე.}|{გან}|{დან};{თვის};{თან}|Kişiden: {-გან}
+sec|İlk tanışmada hangisi uygun?|{სასიამოვნოა!}|{ჩქარა!};{ჩუმად!};{წადით!}|“Memnun oldum!”
+esle|Gereksinimi eşyayla eşleştir.|{სურათი}={ჩაქუჩი};{წვიმა}={ქოლგა};{სუპი}={მარილი};{მაღალი ჭერი}={კიბე}||Ne için ne istersin?
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Ünitenin özetini oku. Sonra oturduğun yeri ve komşularını yedi cümleyle anlat.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Yer;{მესამე სართულზე ვცხოვრობ}|İçin;{დედისთვის, ჩემთვის}|Kişiden;{მეზობლისგან, ჩემგან}|Kendisi;{თვითონ გავაკეთე}|Rica;{შეგიძლიათ ...? ხომ არ ...?}|Özür;{ბოდიშს გიხდით ...ისთვის}
+anlat: Türkçede “annemden” derken yer ve kişi aynı eki alır: “evden, annemden”. Gürcücede ikiye ayrılır: {სახლიდან} ama {დედაჩემისგან}. Çevirirken “Bu bir yer mi, kişi mi?” diye sor.
+orn: ეს წერილი ჩემი ძველი მეზობლისგანაა. = Bu mektup eski komşumdan.
+orn: ხმაურისთვის ბოდიშს გიხდით, დღეს დაბადების დღე გვაქვს. = Gürültü için özür dileriz, bugün doğum günümüz var.
+orn: ჩვენი ეზოს კატა ყველასთვის საყვარელია. = Avlumuzun kedisi herkes için sevimli.
+kultur: Bir Gürcü atasözü şöyle der: {ახლო მეზობელი შორეულ ნათესავს სჯობს.} “Yakın komşu uzak akrabadan iyidir.” Türkçedeki “Komşu komşunun külüne muhtaçtır” sözünü anımsatır.
+soz: ახლო = yakın
+soz: შორეული = uzak
+soz: სჯობს = daha iyidir
+oku: ჩვენს სახლში ხუთი სართული და თერთმეტი ოჯახია. = Bizim binada beş kat ve on bir aile var.
+oku: პირველ სართულზე ბაბუა გრიშა ცხოვრობს. ის ეზოს ყვავილებს რწყავს და ყველას ამბავი იცის. = Birinci katta Grişa dede oturuyor. Avlunun çiçeklerini suluyor ve herkesin haberini biliyor.
+oku: მესამე სართულზე ტყუპები არიან: ანა და მარი. მათ ერთმანეთისგან ვერ ვარჩევთ! = Üçüncü katta ikizler var: Ana ve Mari. Onları birbirinden ayıramıyoruz!
+oku: მეხუთე სართულზე მუსიკოსი ცხოვრობს. როცა ის უკრავს, ლიფტიც ჩერდება. = Beşinci katta bir müzisyen oturuyor. O çalınca asansör bile duruyor.
+oku: ზამთარში, როცა სინათლე არ იყო, ყველა ბაბუა გრიშასთან ჩავიდა. მან ჩაი თვითონ მოამზადა. = Kışın elektrik yokken herkes Grişa dedeye indi. Çayı kendisi hazırladı.
+oku: მაშინ მივხვდი: მე თერთმეტი ოჯახი მყავს! = O zaman anladım: Benim on bir ailem var!
+soz: ტყუპები = ikizler
+soz: ვარჩევთ = ayırt ediyoruz
+soz: რწყავს = suluyor
+soz: მივხვდი = anladım, kavradım
+yanlis: {ჩემი დედადან}|{დედაჩემისგან}|“Annemden” kişi olduğu için {-გან} alır.
+anlat: Yazma görevi: “Bizim bina” ya da “Bizim sokak” başlığıyla altı cümle yaz. {-ზე}, {-თვის} ve {-გან} eklerini en az birer kez kullan.
+[dene]
+sec|“Bu mektup eski komşumdan.” hangisidir?|{ეს წერილი ჩემი ძველი მეზობლისგანაა.}|{ეს წერილი ჩემი ძველი მეზობლიდანაა.};{ეს წერილი ჩემი ძველი მეზობლისთვისაა.};{ეს წერილი ძველ მეზობელშია.}|Kişiden: {-გან}
+sec|Elektrik yokken herkes nereye indi?|Grişa dedenin evine|bodruma;avluya;ikizlerin evine|{ყველა ბაბუა გრიშასთან ჩავიდა}
+sirala|“Çayı kendisi hazırladı.”|{ჩაი მან თვითონ მოამზადა.}|{თვითონმა}|{თვითონ} ek almaz.
+yaz|“Balkon” sözcüğünü Gürcüce yaz.|{აივანი}||{აი-ვა-ნი}
+dinle|{ტყუპებს ერთმანეთისგან ვერ ვარჩევთ.}|İkizleri birbirinden ayıramıyoruz.|İkizler birbirini sever.;İkizleri herkes tanır.;İkizler ayrı katlarda oturuyor.|{ერთმანეთისგან} birbirinden demektir.
+[test]
+sec|Atasözüne göre kim daha iyidir?|yakın komşu|uzak akraba;eski arkadaş;zengin akraba|{ახლო მეზობელი ... სჯობს}
+sec|Boşluğa ne gelir? {ეს ტორტი ბავშვების___ არის.}|{თვის}|{გან};{დან};{ზე}|“Çocuklar için”
+dinle|{ხმაურისთვის ბოდიშს გიხდით.}|Gürültü için özür dileriz.|Gürültü çok fazla.;Gürültüden uyuyamıyoruz.;Lütfen gürültü yapmayın.|{ბოდიში} özür demektir.
+sirala|“Üçüncü katta ikizler oturuyor.”|{მესამე სართულზე ტყუპები ცხოვრობენ.}|{ცხოვრობს}|Birden çok kişi: {-ენ}
+yaz|“Asansör” sözcüğünü Gürcüce yaz.|{ლიფტი}||{ლიფ-ტი}
+sec|{მივხვდი} ne demektir?|anladım, kavradım|indim;hazırladım;unuttum|{მაშინ მივხვდი} o zaman anladım
+sec|Boşluğa ne gelir? {კიბე ვის___ ითხოვე?}|{გან}|{თვის};{თან};{ზე}|Kimden: {ვისგან}
+esle|Eki işiyle eşleştir.|{-თვის}=için;{-გან}=kişiden;{-დან}=yerden;{-თან}=yanında||Dört ek, dört iş.
+
+@@
+sec|Boşluğa ne gelir? {ეს გასაღები დავითის___ მივიღე.}|{გან}|{დან};{თვის};{ში}|Kişiden: {-გან}
+dinle|{გადავედი ახალ ბინაში.}|Yeni daireye taşındım.|Yeni daire arıyorum.;Yeni daireyi gördüm.;Yeni daireyi sattım.|{გადავედი} taşındım demektir.
+sirala|“Biraz tuz verebilir misiniz?”|{შეგიძლიათ, ცოტა მარილი მათხოვოთ?}|{მომეცი}|Kibar soru: {შეგიძლიათ}
+sec|{სარდაფი} neresidir?|bodrum|çatı;balkon;salon|En alttadır.
+yaz|“Benim için” sözcüğünü Gürcüce yaz.|{ჩემთვის}||{ჩემ-თვის}

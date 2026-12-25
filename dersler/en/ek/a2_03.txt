@@ -1,0 +1,252 @@
+@ 1
+tablo: Çocuk oyunları|İngilizce;Türkçe|{hide-and-seek};saklambaç|{tag};ebelemece, kovalamaca|{hopscotch};seksek|{skipping};ip atlama|{marbles};misket
+tablo: Parkta|İngilizce;Türkçe|{swing};salıncak|{slide};kaydırak|{seesaw};tahterevalli|{sandpit};kum havuzu
+anlat: {When} cümlenin ortasında olursa virgül gelmez: {I lived in Bursa when I was six.} Başta olursa virgül konur: {When I was six, I lived in Bursa.}
+yanlis: {When I am little, I lived in a village.}|{When I was little, I lived in a village.}|İki bölüm de geçmişte olmalı.
+yanlis: {I growed up in a small town.}|{I grew up in a small town.}|{Grow} düzensizdir.
+soz: tag = ebelemece
+soz: hopscotch = seksek
+soz: swing = salıncak; sallanmak
+soz: slide = kaydırak; kaymak
+soz: secret den = gizli sığınak
+soz: imagine = hayal etmek
+soz: favourite = en sevilen
+orn: We had a secret den behind the garden wall. = Bahçe duvarının arkasında gizli bir sığınağımız vardı.
+orn: What was your favourite toy when you were five? = Beş yaşındayken en sevdiğin oyuncak neydi?
+orn: She fell off the swing, but she didn't cry. = Salıncaktan düştü ama ağlamadı.
+orn: We imagined that the sofa was a ship. = Kanepenin gemi olduğunu hayal ederdik.
+kon: Leo: Dad, what did you play when you were little? = Baba, küçükken ne oynardın?
+kon: Dad: Hide-and-seek. I was the best in our street! = Saklambaç. Sokağımızın en iyisiydim!
+kon: Leo: Where did you hide? = Nereye saklanırdın?
+kon: Dad: In the bakery, behind the flour bags. They never found me. = Fırına, un çuvallarının arkasına. Beni hiç bulamazlardı.
+kon: Leo: Never? = Hiç mi?
+kon: Dad: Well ... once. I came out and everybody shouted, "A ghost!" = Şey ... bir kez. Çıktım, herkes “Hayalet!” diye bağırdı.
+soz: ghost = hayalet
+[dene]
+sec|Çocuklar babayı neden hayalet sandı?|una bulandığı için|gece olduğu için;çarşaf giydiği için;bağırdığı için|{behind the flour bags}
+sec|{Hopscotch} nedir?|seksek|ip atlama;misket;salıncak|Yere kareler çizilir.
+[test]
+sirala|“Küçük bir köyde büyüdüm.”|{I grew up in a small village.}|{grow}|{Grow up – grew up}
+esle|Oyunu gereciyle eşleştir.|{skipping}={rope};{hopscotch}={chalk};{football}={ball};{marbles}={glass balls}||Ne ile oynanır?
+dinle|{She fell off the swing.}|Salıncaktan düştü.|Salıncağa bindi.;Kaydıraktan kaydı.;Salıncağı itti.|{Swing} salıncak demektir.
+
+@ 2
+tablo: Eskiden ve şimdi|Eskiden;Şimdi|{I used to be shy.};{Now I talk to everybody.}|{There used to be a cinema here.};{Now there's a supermarket.}|{He used to hate fish.};{Now he loves it.}
+tablo: Üç biçim|Biçim;Örnek|olumlu;{I used to play the piano.}|olumsuz;{I didn't use to like olives.}|soru;{Did you use to have a pet?}
+yanlis: {I use to live in Izmir.}|{I used to live in Izmir.}|Olumluda {-d} vardır.
+yanlis: {I didn't used to like fish.}|{I didn't use to like fish.}|{Did} geçmişi gösterir, {-d} düşer.
+yanlis: {I used to went there.}|{I used to go there.}|{Used to} ardından yalın fiil gelir.
+soz: there used to be = eskiden ... vardı
+soz: shy = utangaç
+soz: olive = zeytin
+soz: not any more = artık değil
+soz: hairstyle = saç biçimi
+soz: change = değişmek
+orn: There used to be a big tree in front of our house. = Evimizin önünde eskiden büyük bir ağaç vardı.
+orn: Did you use to walk to school? = Eskiden okula yürür müydün?
+orn: I used to be afraid of spiders, but not any more. = Eskiden örümceklerden korkardım ama artık korkmuyorum.
+orn: My town has changed a lot. = Kasabam çok değişti.
+kon: Priya: Is this you in the photo? With green hair? = Fotoğraftaki sen misin? Yeşil saçlı?
+kon: Ravi: Yes. I used to play in a band. = Evet. Eskiden bir grupta çalardım.
+kon: Priya: What did you use to play? = Ne çalardın?
+kon: Ravi: The drums. Very loudly! = Davul. Çok yüksek sesle!
+kon: Priya: And why did you stop? = Neden bıraktın?
+kon: Ravi: Your mum used to live next door. She came to complain ... and stayed for tea! = Annen yan evde otururdu. Şikâyete geldi ... çaya kaldı!
+soz: band = müzik grubu
+[dene]
+sec|Ravi eşiyle nasıl tanıştı?|gürültüden şikâyete geldiğinde|aynı grupta çalarken;okulda;fırında|{She came to complain ... and stayed for tea!}
+sec|Hangisi doğrudur?|{Did you use to have long hair?}|{Did you used to have long hair?};{Used you to have long hair?};{Do you used to have long hair?}|{Did ... use to}
+[test]
+sec|Hangi cümle {used to} ile söylenmez?|{I went to Rome in 2018.}|{I played outside every day.};{I lived in Izmir.};{I had long hair.}|Bir kez olan iş
+sirala|“Evimizin yakınında eskiden bir ağaç vardı.”|{There used to be a tree near our house.}|{was}|{There used to be}
+dinle|{I used to be shy, but not any more.}|Eskiden utangaçtım ama artık değilim.|Hâlâ çok utangacım.;Eskiden mutluydum ama artık değilim.;Utangaç insanları severim.|{Not any more} artık değil
+
+@ 3
+tablo: Geçmişte güç ve zorunluluk|Şimdi;Geçmişte|{I can swim.};{I could swim.}|{I can't drive.};{I couldn't drive.}|{I have to work.};{I had to work.}|{I don't have to go.};{I didn't have to go.}
+tablo: Eski günlerde|Yoktu;Zorundaydık|{We didn't have a fridge.};{We had to buy milk every day.}|{We didn't have a washing machine.};{We had to wash by hand.}|{We didn't have the internet.};{We had to go to the library.}
+yanlis: {I must walked to school.}|{I had to walk to school.}|{Must} geçmişte {had to} olur.
+yanlis: {We couldn't to call them.}|{We couldn't call them.}|{Could} ardından {to} gelmez.
+yanlis: {We hadn't a car.}|{We didn't have a car.}|Olumsuz geçmiş {didn't have} ile kurulur.
+soz: by hand = elle
+soz: washing machine = çamaşır makinesi
+soz: be allowed to = izni olmak
+soz: at that time = o zamanlar
+soz: phone box = telefon kulübesi
+soz: without = -siz, olmadan
+orn: We had to wash everything by hand. = Her şeyi elle yıkamak zorundaydık.
+orn: I wasn't allowed to stay up late. = Geç saate kadar oturmama izin yoktu.
+orn: At that time you could buy a sandwich for ten pence. = O zamanlar on peniye bir sandviç alabilirdin.
+orn: We didn't have to pay for the bus. = Otobüse para ödememiz gerekmiyordu.
+soz: pay = ödemek
+[dene]
+sec|{We didn't have to pay.} ne demektir?|Ödememiz gerekmiyordu.|Ödemek zorundaydık.;Ödeyemedik.;Ödememize izin yoktu.|{Didn't have to} gerekmiyordu
+sec|Buzdolabı yokken ne yapmak gerekiyordu?|her gün süt almak|süt içmemek;sütü satmak;sütü dondurmak|{We had to buy milk every day.}
+[test]
+sec|Boşluğa ne gelir? {It was late, so we ___ take a taxi.}|{had to}|{must};{have to};{could to}|Geçmişte zorunluluk
+sirala|“Her şeyi elle yıkamak zorundaydık.”|{We had to wash everything by hand.}|{must}|{Had to} + yalın fiil
+esle|Şimdikini geçmişle eşleştir.|{can}={could};{can't}={couldn't};{have to}={had to};{am}={was}||Dört kural dışı biçim.
+
+@ 4
+tablo: Okul o zaman ve şimdi|Eskiden;Şimdi|{We used to write with ink.};{We type on a computer.}|{Teachers were very strict.};{Teachers are friendly.}|{There was one book for two children.};{Everybody has got a tablet.}
+anlat: Dinlerken her sözcüğü anlaman gerekmez. Önce konuyu yakala, sonra zaman sözcüklerini: {in those days} o günlerde, {nowadays} günümüzde.
+yanlis: {In that days}|{In those days}|{Days} çoğuldur: {those}
+soz: strict = sert, disiplinli
+soz: ink = mürekkep
+soz: chalk = tebeşir
+soz: blackboard = karatahta
+soz: in those days = o günlerde
+soz: nowadays = günümüzde
+soz: queue up = kuyruğa girmek
+orn: In those days, fifty children sat in one classroom. = O günlerde bir sınıfta elli çocuk otururdu.
+orn: Nowadays most pupils have got a phone. = Günümüzde öğrencilerin çoğunun telefonu var.
+orn: The teacher wrote on the blackboard with chalk. = Öğretmen karatahtaya tebeşirle yazardı.
+orn: We used to queue up for a glass of milk. = Bir bardak süt için kuyruğa girerdik.
+soz: pupil = öğrenci
+kon: Zoe: Grandma, what was your school like? = Büyükanne, okulun nasıldı?
+kon: Grandma: Cold! We had to bring wood for the fire. = Soğuk! Ateş için odun götürmek zorundaydık.
+kon: Zoe: Were your teachers strict? = Öğretmenlerin sert miydi?
+kon: Grandma: Miss Stone was. We weren't allowed to laugh. = Bayan Stone öyleydi. Gülmemize izin yoktu.
+kon: Zoe: Not even a little? = Azıcık bile mi?
+kon: Grandma: One day a mouse ran up her skirt. She danced on the table! = Bir gün eteğine bir fare tırmandı. Masanın üstünde dans etti!
+kon: Zoe: Did you laugh? = Güldün mü?
+kon: Grandma: No. It was MY mouse. I was too scared! = Hayır. BENİM faremdi. Çok korkmuştum!
+[dene]
+sec|Büyükanne neden gülemedi?|fare kendisinin olduğu için|öğretmeni sevdiği için;fareyi görmediği için;hasta olduğu için|{It was MY mouse.}
+sec|{Nowadays} ne demektir?|günümüzde|o günlerde;eskiden;her gün|{In those days} sözünün karşıtı.
+[test]
+sec|Çocuklar okula ne götürürdü?|odun|süt;tebeşir;fare|{We had to bring wood for the fire.}
+sirala|“Gülmemize izin yoktu.”|{We weren't allowed to laugh.}|{laughing}|{Be allowed to} + yalın fiil
+dinle|{Miss Stone was very strict.}|Bayan Stone çok sertti.|Bayan Stone çok gençti.;Bayan Stone çok naziktir.;Bayan Stone geç kaldı.|{Strict} sert demektir.
+
+@ 5
+anlat: İkinci metin: Döşemenin altındaki kutu. Uzun bir metin, acele etme. Önce bir solukta oku, sonra soruları yanıtla.
+oku: Last winter, Zoe and her mum were fixing the floor in the old bedroom. = Geçen kış Zoe ile annesi eski yatak odasının döşemesini onarıyordu.
+oku: Under the floor they found a small tin box. There was a letter in it, some marbles and a photo of a girl. = Döşemenin altında küçük bir teneke kutu buldular. İçinde bir mektup, birkaç misket ve bir kız fotoğrafı vardı.
+oku: "Hello! My name is Betty," said the letter. "It's 1961 and I'm nine. I used to share this room with my sister, but she got married yesterday. Now it's too quiet." = “Merhaba! Adım Betty” diyordu mektup. “Yıl 1961 ve dokuz yaşındayım. Bu odayı ablamla paylaşırdım ama dün evlendi. Artık fazla sessiz.”
+oku: "These are my best marbles. Please look after them. Do children still play marbles in your time?" = “Bunlar en iyi misketlerim. Lütfen onlara iyi bakın. Sizin zamanınızda çocuklar hâlâ misket oynuyor mu?”
+oku: Zoe looked for Betty on the internet for weeks. In the end, she found her in a small town by the sea. = Zoe haftalarca internette Bettyʼyi aradı. Sonunda onu deniz kıyısında küçük bir kasabada buldu.
+oku: Last Saturday they met. Betty was seventy-three, and her hair was white, but Zoe knew her smile from the photo. = Geçen cumartesi buluştular. Betty yetmiş üç yaşındaydı ve saçları beyazdı ama Zoe gülüşünü fotoğraftan tanıdı.
+oku: They didn't talk much. They sat on the floor and played marbles all afternoon. Betty won every game. = Pek konuşmadılar. Yere oturup bütün öğleden sonra misket oynadılar. Her oyunu Betty kazandı.
+soz: tin box = teneke kutu
+soz: get married = evlenmek
+soz: in your time = sizin zamanınızda
+soz: in the end = sonunda
+soz: smile = gülüş; gülümsemek
+soz: all afternoon = bütün öğleden sonra
+tablo: Öykünün iki zamanı|1961;Bugün|{Betty was nine.};{She was seventy-three.}|{She put the box under the floor.};{Zoe found it.}|{She was alone.};{They played together.}
+yanlis: {They were fix the floor.}|{They were fixing the floor.}|{Were} + {-ing}
+[dene]
+sec|Betty kutuyu neden yazdı?|ablası gidince yalnız kaldığı için|taşındığı için;misketleri eski olduğu için;okula başladığı için|{Now it's too quiet.}
+sec|Zoe Bettyʼyi neyinden tanıdı?|gülüşünden|saçından;sesinden;misketlerinden|{Zoe knew her smile from the photo}
+[test]
+sec|Kutuda ne yoktu?|oyuncak bebek|mektup;misketler;fotoğraf|{a letter ... some marbles and a photo}
+sirala|“Bütün öğleden sonra misket oynadılar.”|{They played marbles all afternoon.}|{playing}|{All afternoon} bütün öğleden sonra
+sec|Zoe onu nerede buldu?|deniz kıyısında bir kasabada|aynı evde;Londraʼda;bir okulda|{in a small town by the sea}
+
+@ 6
+tablo: Beş duyuyla yaz|Duyu;Söyleme;Göster|görme;{The room was old.};{The paint was coming off the walls.}|işitme;{It was noisy.};{The pipes sang all night.}|koku;{It smelled nice.};{It smelled of warm bread.}|dokunma;{It was cold.};{My fingers were blue.}|tat;{It was good.};{It tasted of summer.}
+anlat: Yazarların altın kuralı: {Show, don't tell.} “Söyleme, göster.” “Üşüyordum” yerine “Parmaklarım morarmıştı” dersen okur da üşür.
+yanlis: {It smelled like good.}|{It smelled good.}|{Smell} ardından sıfat gelir.
+yanlis: {It smelled from apples.}|{It smelled of apples.}|“... kokuyordu” kalıbı {smell of}
+soz: sense = duyu
+soz: detail = ayrıntı
+soz: taste of = tadı ... gibi olmak
+soz: pipe = boru
+soz: attic = tavan arası
+soz: dust = toz
+oku: I remember our attic. The rain played on the roof like small fingers. = Tavan aramızı hatırlıyorum. Yağmur çatıda küçük parmaklar gibi çalardı.
+oku: It smelled of dust and old letters. = Toz ve eski mektup kokardı.
+oku: There was a trunk with my grandfather's hats. Each hat was a different person: a captain, a doctor, a thief. = Dedemin şapkalarıyla dolu bir sandık vardı. Her şapka başka biriydi: bir kaptan, bir doktor, bir hırsız.
+oku: I used to be all of them before dinner. = Akşam yemeğinden önce hepsi olurdum.
+oku: Last year we sold the house. I kept one hat. When it rains, I still wear it. = Geçen yıl evi sattık. Bir şapkayı sakladım. Yağmur yağınca hâlâ takarım.
+soz: trunk = sandık
+soz: thief = hırsız
+soz: each = her bir
+orn: The soup tasted of garlic and lemon. = Çorbada sarımsak ve limon tadı vardı.
+orn: Good writers use small details. = İyi yazarlar küçük ayrıntılar kullanır.
+orn: The old stairs talked when we walked on them. = Eski merdiven üstünde yürüyünce konuşurdu.
+[dene]
+sec|“Each hat was a different person” cümlesi ne anlatır?|çocuğun şapkalarla rol yaptığını|şapkaların başkalarına ait olduğunu;evde çok kişi yaşadığını;dedenin satıcı olduğunu|{a captain, a doctor, a thief}
+sec|Hangisi “gösteren” cümledir?|{My fingers were blue.}|{It was cold.};{It was nice.};{I was sad.}|{Show, don't tell.}
+[test]
+esle|Duyguyu gösteren cümleyle eşleştir.|{I was scared.}={My knees were shaking.};{I was happy.}={I danced home.};{I was tired.}={My eyes were closing.};{I was cold.}={My fingers were blue.}||Söyleme, göster.
+sirala|“Hep elma kokardı.”|{It always smelled of apples.}|{from}|{Smell of}
+sec|Yazar neden bir şapkayı sakladı?|anıları canlı tutmak için|satmak için;üşüdüğü için;hırsız olmak için|{When it rains, I still wear it.}
+
+@ 7|Yazma|Kasabam: eskiden ve şimdi
+anlat: Bu derste bir yerin değişimini anlatacaksın. Önce Benʼin yazısını oku.
+oku: My town used to be very small. There was only one shop, and everybody knew everybody. = Kasabam eskiden çok küçüktü. Yalnız bir dükkân vardı ve herkes herkesi tanırdı.
+oku: There used to be a cinema in King Street. It had only fifty seats, and the film often stopped in the middle. = King Streetʼte eskiden bir sinema vardı. Yalnız elli koltuğu vardı ve film sık sık ortasında dururdu.
+oku: Now there's a supermarket in its place. We've got a new school, a park and too many cars. = Şimdi yerinde bir süpermarket var. Yeni bir okulumuz, bir parkımız ve fazla arabamız var.
+oku: We used to play football in the road. Today's children can't do that. = Yolda futbol oynardık. Bugünün çocukları bunu yapamaz.
+oku: But one thing is still the same: the baker still gives a free biscuit to every child. = Ama bir şey hâlâ aynı: Fırıncı her çocuğa hâlâ bedava bir bisküvi veriyor.
+soz: in its place = onun yerinde
+soz: in the middle = ortasında
+soz: the same = aynı
+soz: seat = koltuk
+soz: everybody = herkes
+tablo: Yazının iskeleti|Bölüm;Söz|giriş;{My town used to be ...}|eskiden;{There used to be ... We used to ...}|şimdi;{Now there's ... We've got ...}|kayıp;{Today's children can't ...}|değişmeyen;{But one thing is still the same: ...}
+yanlis: {There is used to be a cinema.}|{There used to be a cinema.}|{Is} gerekmez.
+kon: Ben: Dad, what was here before the supermarket? = Baba, süpermarketten önce burada ne vardı?
+kon: Dad: The cinema. I met your mother there. = Sinema. Annenle orada tanıştım.
+kon: Ben: How romantic! = Ne romantik!
+kon: Dad: Not really. She was sitting on my hat! = Pek değil. Şapkamın üstünde oturuyordu!
+soz: romantic = romantik
+anlat: Yazma görevi: Sokağın, okulun ya da kentin için aynı iskeletle sekiz cümle yaz. Bir büyüğünden bilgi al.
+[dene]
+sec|Eski sinemanın yerinde şimdi ne var?|süpermarket|okul;park;fırın|{Now there's a supermarket in its place.}
+sec|Kasabada ne değişmemiş?|fırıncının bedava bisküvisi|sinema;yolda futbol;tek dükkân|{one thing is still the same}
+sirala|“Kasabam eskiden çok küçüktü.”|{My town used to be very small.}|{is}|{Used to be} eskiden ... idi
+yaz|“Aynı” sözcüğünü İngilizce yaz.|{same}||{the same}
+dinle|{Everybody knew everybody.}|Herkes herkesi tanırdı.|Kimse kimseyi tanımazdı.;Herkes her şeyi bilir.;Herkes oradaydı.|{Know – knew}
+[test]
+sec|Boşluğa ne gelir? {There ___ be a river here.}|{used to}|{is used to};{was used};{uses to}|“Eskiden vardı”
+sec|Benʼin babası annesiyle nerede tanıştı?|sinemada|süpermarkette;okulda;fırında|{I met your mother there.}
+dinle|{The film often stopped in the middle.}|Film sık sık ortasında dururdu.|Film çok uzundu.;Filmi ortadan izledik.;Film hiç bitmezdi.|{In the middle} ortasında
+sirala|“Yolda futbol oynardık.”|{We used to play football in the road.}|{played}|{Used to} + yalın fiil
+yaz|“Sinema” sözcüğünü İngilizce yaz.|{cinema}||{ci-ne-ma}
+sec|{Today's children can't do that.} cümlesinde {that} neyi gösterir?|yolda futbol oynamayı|sinemaya gitmeyi;bisküvi yemeyi;okula gitmeyi|Bir önceki cümleye bak.
+sec|Yazıyı hangi cümle güzel bitirir?|{But one thing is still the same.}|{My town used to be small.};{Hello, everybody!};{Once upon a time.}|Değişmeyen bir ayrıntı
+esle|Eskiyi yeniyle eşleştir.|{letters}={emails};{candles}={electric lights};{horses}={cars};{phone box}={mobile phone}||Eskiden ve şimdi.
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Ünitenin özetini oku. Sonra beş yaşındaki seni {used to} ile üç cümlede anlat.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Küçükken;{when I was little}|Eskiden hep;{I used to play outside.}|Eskiden vardı;{There used to be a cinema.}|Yapamazdım;{I couldn't swim.}|Zorundaydık;{We had to walk.}|Kokardı;{It smelled of apples.}
+anlat: Türkçede “oynardım” tek sözcüktür. İngilizceye çevirirken iki seçeneğin var: artık yapmıyorsan {I used to play}, yalnızca geçmişte olduğunu söylüyorsan {I played}. {Every summer} gibi bir söz varsa ikisi de olur.
+orn: When I was a child, I used to talk to my toys. = Çocukken oyuncaklarımla konuşurdum.
+orn: We couldn't watch TV after nine. = Dokuzdan sonra televizyon izleyemezdik.
+orn: My grandfather had to leave school when he was twelve. = Dedem on iki yaşındayken okulu bırakmak zorunda kalmış.
+orn: Did there use to be a park here? = Burada eskiden park mı vardı?
+kultur: İngiltereʼde sonbaharda çocuklar {conkers} oynar: At kestanesini ipe geçirir, sırayla arkadaşlarının kestanesine vururlar. Kestanesi kırılan yenilir. Bu oyunun her yıl bir dünya şampiyonası bile yapılır!
+soz: conker = at kestanesi
+kon: Dad: When I was your age, I used to walk ten miles to school! = Ben senin yaşındayken okula on mil yürürdüm!
+kon: Leo: Ten miles? = On mil mi?
+kon: Dad: Yes! In the snow! Without shoes! = Evet! Karda! Ayakkabısız!
+kon: Leo: But Grandma says you lived next to the school. = Ama büyükannem okulun yanında oturduğunuzu söylüyor.
+kon: Dad: Er ... Grandma used to have a better memory. = Şey ... Büyükannenin belleği eskiden daha iyiydi.
+soz: mile = mil
+soz: when I was your age = senin yaşındayken
+yanlis: {When I was a child, I use to cry a lot.}|{When I was a child, I used to cry a lot.}|Olumluda {used to}
+anlat: Konuşma görevi: “Ben senin yaşındayken ...” oyunu: Biri abartılı bir çocukluk anısı anlatsın, öteki şaşırıp soru sorsun.
+[dene]
+sec|“Burada eskiden park mı vardı?” hangisidir?|{Did there use to be a park here?}|{Was there use to be a park here?};{Did there used to being a park here?};{Used there be a park here?}|{Did there use to be}
+sec|Baba neden yalan söylüyor gibi?|okulun yanında oturuyormuş|ayakkabısı varmış;kar yağmazmış;okula gitmemiş|{you lived next to the school}
+sirala|“Oyuncaklarımla konuşurdum.”|{I used to talk to my toys.}|{talked}|{Used to} + yalın fiil
+yaz|“Çocukluk” sözcüğünü İngilizce yaz.|{childhood}||{child} + {hood}
+dinle|{We couldn't watch TV after nine.}|Dokuzdan sonra televizyon izleyemezdik.|Dokuzda televizyon izlerdik.;Televizyonumuz yoktu.;Dokuza kadar uyurduk.|{Couldn't} -emezdi
+[test]
+sec|{He had to leave school.} ne demektir?|Okulu bırakmak zorunda kaldı.|Okulu bırakabilirdi.;Okuldan kaçtı.;Okulu bitirdi.|{Had to} zorunluluk
+sirala|“Eskiden örümceklerden korkardım.”|{I used to be afraid of spiders.}|{am}|{Used to be}
+dinle|{Did you use to have a pet?}|Eskiden evcil hayvanın var mıydı?|Evcil hayvanın var mı?;Evcil hayvan ister misin?;Evcil hayvanını kullandın mı?|{Use to} eskiden
+sec|{Conkers} oyununda ne kırılır?|at kestanesi|misket;ip;tabak|Kültür kutusunda anlatıldı.
+yaz|“Oyuncak” sözcüğünü İngilizce yaz.|{toy}||Üç harflidir.
+sec|Boşluğa ne gelir? {My mum ___ long hair, but now it's short.}|{used to have}|{use to have};{used to has};{is used to have}|Eskiden – şimdi
+sec|Boşluğa ne gelir? {We didn't have a car, so we ___ walk.}|{had to}|{couldn't};{didn't};{used}|Zorunluluk
+esle|Cümleyi tamamla.|{I used to hate}={spinach, but now I love it.};{We had to walk}={because there was no bus.};{She couldn't swim}={when she was four.};{There used to be}={a cinema here.}||Dört kalıp.
+
+@@
+sec|Boşluğa ne gelir? {Did your dad ___ to have a beard?}|{use}|{used};{using};{uses}|{Did} varsa {-d} düşer.
+dinle|{We had to wash by hand.}|Elle yıkamak zorundaydık.|Ellerimizi yıkadık.;Elle yıkayabilirdik.;Çamaşır makinemiz vardı.|{By hand} elle demektir.
+sirala|“Beş yaşındayken yüzemezdim.”|{I couldn't swim when I was five.}|{can't}|Geçmiş: {couldn't}
+sec|{In those days} ne demektir?|o günlerde|bu günlerde;her gün;iki gün önce|{Nowadays} sözünün karşıtı.
+yaz|“Hatırlamak” fiilini İngilizce yaz.|{remember}||{re-mem-ber}

@@ -1,0 +1,275 @@
+@ 1
+tablo: Kaza fiilleri|Yalın;Geçmiş;Türkçe|{spill};{spilled};döktü|{burn};{burned};yaktı|{cut};{cut};kesti|{fall};{fell};düştü|{tear};{tore};yırttı|{hit};{hit};vurdu, çarptı|{trip over};{tripped over};takılıp düştü
+tablo: Duyguyu belirten sözler|İngilizce;Türkçe|{luckily};neyse ki|{unfortunately};ne yazık ki|{suddenly};birden|{in the end};sonunda|{by mistake};yanlışlıkla
+anlat: {Cut} ve {hit} geçmişte hiç değişmez. Zamanı cümledeki {yesterday} gibi sözlerden anlarsın: {I cut my finger yesterday.}
+yanlis: {How it happened?}|{How did it happen?}|Soruda {did} gerekir.
+yanlis: {I lost the bus.}|{I missed the bus.}|Otobüs “kaybedilmez”, {miss} edilir.
+yanlis: {It happened me.}|{It happened to me.}|{Happen to} birinin başına gelmek
+soz: spill = dökmek
+soz: burn = yakmak
+soz: trip over = takılıp düşmek
+soz: by mistake = yanlışlıkla
+soz: get stuck = sıkışmak
+soz: safe = güvende
+soz: hurt yourself = kendini incitmek
+orn: I spilled tea on my homework. = Ödevime çay döktüm.
+orn: She tripped over the cat and dropped the cake. = Kediye takıldı ve pastayı düşürdü.
+orn: He took my coat by mistake. = Yanlışlıkla benim paltomu aldı.
+orn: Did you hurt yourself? No, I'm fine. = Bir yerin acıdı mı? Hayır, iyiyim.
+kon: Leo: Mum, a terrible thing happened! = Anne, korkunç bir şey oldu!
+kon: Mum: What happened? = Ne oldu?
+kon: Leo: I dropped your blue vase. = Mavi vazonu düşürdüm.
+kon: Mum: Oh no! Did it break? = Olamaz! Kırıldı mı?
+kon: Leo: No. Luckily, it fell on something soft. = Hayır. Neyse ki yumuşak bir şeyin üstüne düştü.
+kon: Mum: What? = Neyin?
+kon: Leo: Your birthday cake. = Doğum günü pastanın.
+soz: vase = vazo
+soz: soft = yumuşak
+[dene]
+sec|Vazo neden kırılmadı?|pastanın üstüne düştüğü için|plastik olduğu için;Leo yakaladığı için;halıya düştüğü için|{it fell on something soft}
+sec|“Otobüsü kaçırdım.” hangisidir?|{I missed the bus.}|{I lost the bus.};{I dropped the bus.};{I left the bus.}|{Miss} kaçırmak
+[test]
+sirala|“Bu nasıl oldu?”|{How did it happen?}|{happened}|{Did} + yalın fiil
+esle|Fiili geçmişiyle eşleştir.|{fall}={fell};{cut}={cut};{tear}={tore};{spill}={spilled}||Dört ayrı biçim.
+dinle|{She tripped over the cat.}|Kediye takılıp düştü.|Kediyi kovaladı.;Kedinin üstünden atladı.;Kedi düştü.|{Trip over} takılıp düşmek
+
+@ 2
+tablo: Altı kişi, üç biçim|Kişi;Olumlu;Olumsuz;Soru|{I, he, she, it};{was reading};{wasn't reading};{Was she reading?}|{you, we, they};{were reading};{weren't reading};{Were they reading?}
+tablo: Fotoğraf anı|Saat 8ʼde;Ne yapıyordu?|{Mum};{was cooking}|{Dad and Leo};{were watching TV}|{the cat};{was sleeping}|{I};{was hiding!}
+anlat: Bir fotoğraf düşün: Tam o anda herkes bir işin ortasında. İşte {was / were + -ing} o anı anlatır. İşin ne zaman başladığı, ne zaman bittiği önemli değildir.
+yanlis: {They was playing.}|{They were playing.}|{They} ile {were}
+yanlis: {I was read a book at nine.}|{I was reading a book at nine.}|{Was} ardından {-ing}
+yanlis: {I was knowing the answer.}|{I knew the answer.}|{Know} geçmişte de {-ing} almaz.
+soz: power cut = elektrik kesintisi
+soz: at that moment = o anda
+soz: hide = saklanmak
+soz: truth = gerçek, doğru
+soz: lie = yalan; yalan söylemek
+soz: suspect = şüpheli
+orn: At midnight everybody was sleeping. = Gece yarısı herkes uyuyordu.
+orn: Were you listening to me? = Beni dinliyor muydun?
+orn: We weren't fighting, Mum. We were dancing! = Kavga etmiyorduk anne. Dans ediyorduk!
+orn: What were you doing during the power cut? = Elektrik kesintisi sırasında ne yapıyordun?
+soz: during = sırasında
+soz: fight = kavga etmek
+kon: Mum: Who ate the biscuits? They were here at four o'clock! = Bisküvileri kim yedi? Dörtte buradaydılar!
+kon: Mia: I was doing my homework at four. = Dörtte ödevimi yapıyordum.
+kon: Dad: I was washing the car. = Ben arabayı yıkıyordum.
+kon: Mum: And you, Leo? What were you doing? = Ya sen Leo? Sen ne yapıyordun?
+kon: Leo: I was ... reading in the kitchen. = Ben ... mutfakta kitap okuyordum.
+kon: Mum: What were you reading? = Ne okuyordun?
+kon: Leo: The biscuit box. = Bisküvi kutusunu.
+[dene]
+sec|Bisküvileri büyük olasılıkla kim yedi?|{Leo}|{Mia};{Dad};{Mum}|{The biscuit box.}
+sec|Boşluğa ne gelir? {What ___ they doing at nine?}|{were}|{was};{did};{are}|{They} ile {were}
+[test]
+sirala|“Beni dinliyor muydun?”|{Were you listening to me?}|{Did}|{Were} + kişi + {-ing}
+sec|Boşluğa ne gelir? {Leo ___ TV at eight. He was asleep.}|{wasn't watching}|{weren't watching};{didn't watching};{wasn't watch}|{He} ile {wasn't}
+dinle|{At midnight everybody was sleeping.}|Gece yarısı herkes uyuyordu.|Gece yarısı herkes uyandı.;Herkes gece yarısı geldi.;Gece kimse uyumadı.|{Midnight} gece yarısı
+
+@ 3
+tablo: Uzun iş ve kısa iş|Sürüyordu;Kesti|{I was having a shower};{when the lights went out.}|{We were walking home};{when it started to snow.}|{She was sleeping};{when the cat jumped on her.}
+tablo: {when} mi, {while} mı?|Sözcük;Ardından;Örnek|{while};uzun iş;{While I was cooking, ...}|{when};kısa iş;{... when the phone rang.}
+anlat: İki uzun iş aynı anda sürüyorsa ikisi de {-ing} alır: {While I was cooking, he was singing.} İki kısa iş arka arkaya olduysa ikisi de düz geçmiştir: {When I opened the door, the cat ran out.}
+yanlis: {While the phone rang, I was eating.}|{While I was eating, the phone rang.}|{While} uzun işin önüne gelir.
+yanlis: {I was breaking the glass when I washed it.}|{I broke the glass while I was washing it.}|Kırmak kısa iştir.
+soz: go out – went out = sönmek – söndü; çıkmak – çıktı
+soz: jump = atlamak
+soz: notice = fark etmek
+soz: shout = bağırmak
+soz: knock on the door = kapıyı çalmak
+soz: just then = tam o sırada
+orn: While I was waiting for the bus, I met an old friend. = Otobüs beklerken eski bir arkadaşa rastladım.
+orn: He was singing in the shower when somebody knocked on the door. = Duşta şarkı söylerken biri kapıyı çaldı.
+orn: Just then, all the lights went out. = Tam o sırada bütün ışıklar söndü.
+orn: When she noticed the spider, she shouted. = Örümceği fark edince bağırdı.
+kon: Omar: Why is there soup on the ceiling? = Tavanda neden çorba var?
+kon: Tina: I was making soup when the phone rang. = Telefon çaldığında çorba yapıyordum.
+kon: Omar: And? = Ee?
+kon: Tina: While I was talking, the soup was boiling. = Ben konuşurken çorba kaynıyordu.
+kon: Omar: And how long were you talking? = Ne kadar konuştun peki?
+kon: Tina: Only two hours! = Yalnızca iki saat!
+soz: ceiling = tavan
+soz: boil = kaynamak
+[dene]
+sec|Çorba neden tavanda?|Tina iki saat telefonda konuştuğu için|tencere küçük olduğu için;Omar döktüğü için;kedi atladığı için|{Only two hours!}
+sec|Boşluğa ne gelir? {___ we were eating, the dog took the chicken.}|{While}|{During};{Until};{Because}|Uzun işin önünde {while}
+[test]
+sec|Boşluğa ne gelir? {I ___ home when I ___ a fox.}|{was walking – saw}|{walked – was seeing};{was walking – was seeing};{walk – saw}|Uzun – kısa
+sirala|“Telefon çaldığında uyuyordum.”|{I was sleeping when the phone rang.}|{ringing}|Kısa iş: {rang}
+dinle|{Just then, the lights went out.}|Tam o sırada ışıklar söndü.|Az önce ışığı kapattım.;Sonra dışarı çıktık.;Işıklar yandı.|{Go out} burada sönmek
+
+@ 4
+tablo: Betimleme sırası|Büyüklük;Renk;Malzeme;Ad|{a small};{red};{plastic};{cup}|{a long};{blue};{cotton};{scarf}|{a big};{brown};{leather};{bag}|{an old};{silver};{metal};{box}
+tablo: Eşyayı anlatmak|Soru;Yanıt|{What does it look like?};{It's round and flat.}|{What's it made of?};{It's made of wood.}|{What's it for?};{It's for opening tins.}|{Has it got your name on it?};{No, it hasn't.}
+anlat: Bir eşyanın adını bilmiyorsan işini anlat: {It's for ...ing}. {It's for cutting paper} dersen herkes makası anlar. Bu, konuşurken en çok işine yarayacak kurtarıcıdır!
+yanlis: {a leather brown big bag}|{a big brown leather bag}|büyüklük, renk, malzeme
+yanlis: {What does it look?}|{What does it look like?}|{Like} unutulmaz.
+soz: look like = -e benzemek, görünmek
+soz: round = yuvarlak
+soz: square = kare; meydan
+soz: plastic = plastik
+soz: wooden = ahşap
+soz: metal = metal
+soz: striped = çizgili
+soz: handle = sap, kulp
+orn: What does your suitcase look like? = Bavulunuz nasıl bir şey?
+orn: It's a small square box with a metal handle. = Metal saplı, küçük, kare bir kutu.
+orn: I'm looking for a thing for opening bottles. = Şişe açmaya yarayan bir şey arıyorum.
+orn: She was wearing a striped cotton shirt. = Çizgili pamuklu bir gömlek giyiyordu.
+soz: cotton = pamuk, pamuklu
+kon: Clerk: Can I help you, sir? = Yardımcı olabilir miyim efendim?
+kon: Man: Yes. I left something on the train this morning. = Evet. Bu sabah trende bir şey unuttum.
+kon: Clerk: What does it look like? = Nasıl bir şey?
+kon: Man: It's long, black and wooden. It's got silver keys. = Uzun, siyah ve ahşap. Gümüş tuşları var.
+kon: Clerk: Is it a clarinet? = Klarnet mi?
+kon: Man: Yes! Have you got it? = Evet! Sizde mi?
+kon: Clerk: We have. My colleague was playing it when you came in. = Bizde. Siz girdiğinizde iş arkadaşım çalıyordu.
+kon: Man: Oh! Was he good? = Aa! İyi miydi bari?
+kon: Clerk: No. Please take it. Quickly! = Hayır. Lütfen alın. Çabuk!
+soz: clarinet = klarnet
+soz: colleague = iş arkadaşı
+[dene]
+sec|Görevli klarneti neden çabuk vermek istiyor?|arkadaşı kötü çaldığı için|büro kapandığı için;adam acele ettiği için;klarnet kırık olduğu için|{No. Please take it. Quickly!}
+sec|{It's for cutting paper.} Nedir?|makas|kalem;kâğıt;masa|{Cut paper} kâğıt kesmek
+[test]
+sec|Doğru sıra hangisidir?|{a small red plastic cup}|{a red small plastic cup};{a plastic red small cup};{a small plastic red cup}|büyüklük, renk, malzeme
+sirala|“Bavulunuz nasıl bir şey?”|{What does your suitcase look like?}|{is}|{Look like} fiili {does} ister.
+esle|Eşyayı malzemesiyle eşleştir.|{window}={glass};{table}={wood};{T-shirt}={cotton};{coin}={metal}||Neyden yapılır?
+
+@ 5
+anlat: İkinci haber. Önce yalnız başlığı ve ilk cümleyi oku: Kim, ne, nerede, ne zaman? Yanıtları bulabildin mi?
+oku: WEDDING CAKE GOES SWIMMING = DÜĞÜN PASTASI YÜZMEYE GİTTİ
+oku: A wedding cake fell into the River Dell in Oakbridge on Saturday afternoon. = Cumartesi öğleden sonra Oakbridgeʼde bir düğün pastası Dell nehrine düştü.
+oku: Two bakers were carrying the cake across the old bridge when a dog ran between their legs. = İki fırıncı pastayı eski köprüden taşırken bir köpek bacaklarının arasına koştu.
+oku: "It was four floors high," said one baker. "For a moment it was flying. Then it was swimming." = “Dört katlıydı” dedi fırıncılardan biri. “Bir an uçuyordu. Sonra yüzüyordu.”
+oku: While people were taking photos, twenty ducks arrived for lunch. = İnsanlar fotoğraf çekerken yirmi ördek öğle yemeğine geldi.
+oku: The bride, Anna Bell, wasn't angry. "The ducks were our first guests," she said. = Gelin Anna Bell kızmadı. “Ördekler ilk konuklarımızdı” dedi.
+oku: In the end, the neighbours helped. Every family brought a cake, and the party had fifteen different ones! = Sonunda komşular yardım etti. Her aile bir pasta getirdi ve düğünde on beş ayrı pasta oldu!
+soz: bride = gelin
+soz: groom = damat
+soz: across = karşıdan karşıya, bir ucundan öbürüne
+soz: for a moment = bir an
+soz: arrive = varmak, gelmek
+soz: different = farklı
+tablo: Haberin beş sorusu|Soru;Yanıt|{Who?};{two bakers and a dog}|{What?};{a cake fell into the river}|{Where?};{in Oakbridge}|{When?};{on Saturday afternoon}|{How?};{a dog ran between their legs}
+yanlis: {The cake falled into the river.}|{The cake fell into the river.}|{Fall} düzensizdir.
+orn: The story was in all the newspapers. = Olay bütün gazetelerdeydi.
+orn: A good headline is short and surprising. = İyi bir başlık kısa ve şaşırtıcıdır.
+soz: surprising = şaşırtıcı
+[dene]
+sec|Pasta neden düştü?|köpek fırıncıların bacakları arasına koştuğu için|köprü kırıldığı için;ördekler saldırdığı için;çok ağır olduğu için|{a dog ran between their legs}
+sec|Düğünde sonunda ne oldu?|komşular on beş pasta getirdi|düğün iptal edildi;pasta kurtarıldı;herkes evine gitti|{Every family brought a cake}
+[test]
+sec|Gelin ördekler için ne dedi?|ilk konuklarımızdı|pastamı yediler, kızgınım;onları kovun;çok gürültücüler|{our first guests}
+sirala|“Bir köpek köprüde koşuyordu.”|{A dog was running across the bridge.}|{ran}|Sürüyordu: {was running}
+sec|{For a moment} ne demektir?|bir an|bir ay;uzun süre;o zaman|{For a moment it was flying.}
+
+@ 6
+tablo: Yalan ve gerçek|İngilizce;Türkçe|{tell a lie};yalan söylemek|{tell the truth};doğruyu söylemek|{believe};inanmak|{trust};güvenmek|{trick};kandırmak
+anlat: İkinci fabl yine Ezopʼtan: Yalancı çoban. Üç kez “Kurt!” sözü geçecek. Her birinde köylülerin ne yaptığına bak.
+oku: A boy was looking after sheep on a hill near his village. = Bir çocuk köyünün yakınındaki tepede koyunlara bakıyordu.
+oku: He was bored, so he ran down and shouted, "Wolf! Wolf!" = Canı sıkılıyordu, bu yüzden aşağı koşup “Kurt! Kurt!” diye bağırdı.
+oku: The villagers stopped their work and ran up the hill. There was no wolf. The boy was laughing. = Köylüler işlerini bırakıp tepeye koştu. Kurt yoktu. Çocuk gülüyordu.
+oku: The next day he did it again. The villagers came again, and they were very angry. = Ertesi gün yine yaptı. Köylüler yine geldi ve çok kızdılar.
+oku: On the third day, while the boy was eating his lunch, a real wolf came out of the forest. = Üçüncü gün, çocuk öğle yemeğini yerken ormandan gerçek bir kurt çıktı.
+oku: "Wolf! Please help me!" he cried. The villagers heard him, but nobody moved. = “Kurt! Lütfen yardım edin!” diye haykırdı. Köylüler onu duydu ama kimse kımıldamadı.
+oku: That evening the boy came home without his sheep. "We didn't believe you," said an old man, "because you taught us not to." = O akşam çocuk eve koyunsuz döndü. “Sana inanmadık” dedi yaşlı bir adam, “çünkü bize inanmamayı sen öğrettin.”
+soz: villager = köylü
+soz: wolf = kurt|foto/1f43a
+soz: real = gerçek
+soz: cry = haykırmak; ağlamak
+soz: trust = güvenmek
+soz: teach – taught = öğretmek – öğretti
+yanlis: {He said a lie.}|{He told a lie.}|“Yalan söylemek” {tell a lie}
+orn: Always tell the truth. = Her zaman doğruyu söyle.
+orn: I don't trust him because he often lies. = Ona güvenmiyorum, çünkü sık sık yalan söyler.
+orn: They thought it was a trick. = Bunun bir oyun olduğunu sandılar.
+kultur: Bu fabl İngilizceye bir deyim bırakmıştır: {to cry wolf}, “boş yere yardım istemek”. Türkçede de “yalancı çoban” deriz.
+[dene]
+sec|Köylüler üçüncü gün neden gelmedi?|çocuğa inanmadıkları için|onu duymadıkları için;kurttan korktukları için;uyudukları için|{We didn't believe you}
+sec|{To cry wolf} ne demektir?|boş yere yardım istemek|kurt gibi ulumak;kurttan korkmak;ormanda ağlamak|Kültür kutusunda anlatıldı.
+[test]
+sec|Fablın öğüdü hangisidir?|Yalancıya doğru söylediğinde de inanılmaz.|Kurtlar tehlikelidir.;Koyunlara iyi bak.;Köylüler kötüdür.|Güven bir kez yitince zor kazanılır.
+sirala|“Her zaman doğruyu söyle.”|{Always tell the truth.}|{say}|{Tell the truth}
+esle|Fiili geçmişiyle eşleştir.|{tell}={told};{teach}={taught};{hear}={heard};{think}={thought}||Dört düzensiz fiil.
+
+@ 7|Konuşma|Tanık konuşuyor
+anlat: Bir polis tanıkla konuşuyor. Dinle ve olayın sırasını kâğıda çiz.
+kon: Police officer: What did you see, madam? = Ne gördünüz hanımefendi?
+kon: Woman: I was sitting in the café when I heard a loud noise. = Kafede otururken büyük bir gürültü duydum.
+kon: Police officer: What happened then? = Sonra ne oldu?
+kon: Woman: A man in a black mask ran out of the bank. = Siyah maskeli bir adam bankadan koşarak çıktı.
+kon: Police officer: What was he carrying? = Ne taşıyordu?
+kon: Woman: A big green bag. While he was running, the bag opened. = Büyük yeşil bir çanta. Koşarken çanta açıldı.
+kon: Police officer: And the money fell out? = Para mı döküldü?
+kon: Woman: No, spiders! Hundreds of plastic spiders! = Hayır, örümcekler! Yüzlerce plastik örümcek!
+kon: Police officer: Ah. What day is it today? = Aa. Bugün günlerden ne?
+kon: Woman: The thirty-first of October. = Otuz bir ekim.
+kon: Police officer: Happy Halloween, madam! = Mutlu Cadılar Bayramı hanımefendi!
+soz: mask = maske
+soz: bank = banka
+soz: madam = hanımefendi
+soz: spider = örümcek
+soz: fall out = dökülmek, içinden düşmek
+soz: witness = tanık
+tablo: Olayın sırası|Sıra;Olay|1;{She was sitting in the café.}|2;{She heard a loud noise.}|3;{A man ran out of the bank.}|4;{The bag opened.}|5;{Spiders fell out.}
+yanlis: {I was hearing a loud noise.}|{I heard a loud noise.}|{Hear} çoğunlukla {-ing} almaz.
+anlat: Konuşma görevi: Biri polis, biri tanık olsun. Tanık uydurma bir olay anlatsın, polis en az beş soru sorsun: {Where were you? What was he wearing? What happened then?}
+[dene]
+sec|Çantadan ne döküldü?|plastik örümcekler|para;şeker;maskeler|{Hundreds of plastic spiders!}
+sec|Polis neden tarihi sordu?|Cadılar Bayramı şakası olduğunu anladığı için|raporu yazmak için;banka kapalı olduğu için;unuttuğu için|{The thirty-first of October}
+dinle|{What happened then?}|Sonra ne oldu?|Ne zaman oldu?;O zaman neredeydin?;Neden oldu?|{Then} sonra demektir.
+sirala|“Ne taşıyordu?”|{What was he carrying?}|{did}|{Was} + kişi + {-ing}
+yaz|“Banka” sözcüğünü İngilizce yaz.|{bank}||{b a n k}
+[test]
+sec|Kadın gürültüyü duyduğunda ne yapıyordu?|kafede oturuyordu|bankaya giriyordu;koşuyordu;yürüyordu|{I was sitting in the café}
+sec|Adam nasıl giyinmişti?|siyah maskeli|yeşil paltolu;şapkalı;üniformalı|{a man in a black mask}
+dinle|{The bag opened while he was running.}|Koşarken çanta açıldı.|Çantayı açıp koştu.;Koşarken çantayı düşürdü.;Çantayı buldu ve açtı.|{While} -ken demektir.
+sirala|“Büyük bir gürültü duydum.”|{I heard a loud noise.}|{hearing}|{Hear – heard}
+yaz|“Örümcek” sözcüğünü İngilizce yaz.|{spider}||{spi-der}
+sec|Boşluğa ne gelir? {What ___ she wearing?}|{was}|{did};{were};{does}|{She} ile {was}
+sec|{Witness} kimdir?|olayı gören kişi|hırsız;polis;bankacı|Tanık demektir.
+esle|Soruyu yanıtla eşleştir.|{Where were you?}={In the café.};{What did you hear?}={A loud noise.};{What was he wearing?}={A black mask.};{When was it?}={At noon.}||Polisin soruları.
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Ünitenin özetini oku. Sonra bugün gördüğün küçük bir olayı haber gibi anlat.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Ne oldu?;{I dropped my phone.}|O anda;{I was reading.}|Uzun + kısa;{I was walking when I saw a fox.}|{while};{While we were eating, ...}|Betimleme;{a big brown leather bag}|Öğüt;{The moral is ...}
+anlat: Türkçede “okuyordum” ile “okudum” farkı İngilizcede de vardır: {I was reading} ile {I read}. Ama dikkat: Türkçede “biliyordum, istiyordum” deriz, İngilizcede {I knew, I wanted} denir, {-ing} gelmez.
+orn: I was looking for my glasses, and they were on my head. = Gözlüğümü arıyordum, başımdaymış.
+orn: While Dad was painting the door, the cat walked past it. Now we have a green cat. = Babam kapıyı boyarken kedi yanından geçti. Artık yeşil bir kedimiz var.
+orn: What were you doing when I called you? = Seni aradığımda ne yapıyordun?
+soz: walk past = yanından geçmek
+kultur: İngiltereʼde ilk basılı gazeteler 1600ʼlü yıllarda çıktı. Bugün de birçok kasabanın kendi yerel gazetesi vardır: Kayıp kediler, okul konserleri, dev kabak yarışmaları bu gazetelerde haber olur.
+soz: local = yerel
+kon: Dad: Mia, why are you wet? = Mia, neden ıslaksın?
+kon: Mia: I was walking past the river when I saw a hat in the water. = Nehrin yanından geçerken suda bir şapka gördüm.
+kon: Dad: And you jumped in? = Sen de mi atladın?
+kon: Mia: Yes! I wanted to help. = Evet! Yardım etmek istedim.
+kon: Dad: That was very kind. Whose hat was it? = Çok naziksin. Kimin şapkasıymış?
+kon: Mia: The swimmer's. He was wearing it! = Yüzücünün. Başındaymış!
+soz: swimmer = yüzücü
+yanlis: {When I was calling you, what did you do?}|{What were you doing when I called you?}|Aramak kısa iş, yapılan uzun iştir.
+anlat: Yazma görevi: “Okulda garip bir gün” başlıklı bir haber yaz: altı cümle, beş soru, bir {while}, bir tanık sözü.
+[dene]
+sec|Mia neden suya atladı?|birinin boğulduğunu sandığı için|yüzmek istediği için;şapkası düştüğü için;hava sıcak olduğu için|{I wanted to help.}
+sirala|“Seni aradığımda ne yapıyordun?”|{What were you doing when I called you?}|{did}|Uzun iş: {were doing}
+sec|“Gözlüğümü arıyordum.” hangisidir?|{I was looking for my glasses.}|{I looked my glasses.};{I was look for my glasses.};{I was looking my glasses at.}|{Was} + {-ing} + {for}
+yaz|“Gazete” sözcüğünü İngilizce yaz.|{newspaper}||{news} + {paper}
+dinle|{Now we have a green cat.}|Artık yeşil bir kedimiz var.|Kedimiz yeşili seviyor.;Yeni bir kedi aldık.;Kedi bahçede.|{Green} yeşil demektir.
+[test]
+sec|“Yanıtı biliyordum.” hangisidir?|{I knew the answer.}|{I was knowing the answer.};{I was know the answer.};{I knowed the answer.}|{Know} {-ing} almaz.
+sirala|“Biz yemek yerken telefon çaldı.”|{While we were eating, the phone rang.}|{ringing}|Kısa iş: {rang}
+dinle|{Unfortunately, it was a real wolf.}|Ne yazık ki gerçek bir kurttu.|Neyse ki kurt değildi.;Ne yazık ki kurt kaçtı.;Gerçekten kurdu gördüm.|{Unfortunately} ne yazık ki
+sec|Yerel gazete ({local newspaper}) neyi anlatır?|kasabanın kendi haberlerini|yalnız dünya haberlerini;yalnız sporu;hava durumunu|{Local} yerel demektir.
+yaz|{Lose} fiilinin geçmişini yaz.|{lost}||Tek {o} ile
+sec|Boşluğa ne gelir? {She ___ her arm while she ___ tennis.}|{broke – was playing}|{was breaking – played};{broke – played};{breaks – was playing}|Kısa – uzun
+sec|Eşyanın adını unuttun. Ne dersin?|{It's for opening bottles.}|{It's open bottles.};{It's opened by bottles.};{It likes bottles.}|{It's for} + {-ing}
+esle|Olayı sonucuyla eşleştir.|{He slipped on the ice.}={He fell.};{She missed the bus.}={She walked.};{I dropped the glass.}={It broke.};{The lights went out.}={It was dark.}||Neden ve sonuç.
+
+@@
+sec|Boşluğa ne gelir? {It ___ when we left the house.}|{was raining}|{were raining};{rains};{is raining}|O anda sürüyordu.
+dinle|{I took your bag by mistake.}|Yanlışlıkla çantanı aldım.|Çantanı bilerek aldım.;Çantan bende değil.;Çantanı otobüste unuttum.|{By mistake} yanlışlıkla
+sirala|“Kediye takılıp pastayı düşürdü.”|{She tripped over the cat and dropped the cake.}|{drop}|{Drop – dropped}
+sec|{What does it look like?} neyi sorar?|nasıl göründüğünü|neyi sevdiğini;nereye baktığını;ne aradığını|{Look like} görünmek
+yaz|“Birden” sözcüğünü İngilizce yaz.|{suddenly}||{sud-den-ly}

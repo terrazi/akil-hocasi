@@ -1,0 +1,250 @@
+@ 1
+tablo: Çocuk oyunları|Gürcüce;Türkçe|{დამალობანა};saklambaç|{დაჭერობანა};kovalamaca|{კლასობანა};seksek|{თოკზე ხტომა};ip atlama|{ბურთის თამაში};top oyunu
+anlat: {-ობანა} eki oyun adı yapar: {დამალვა} saklama → {დამალობანა}, {დაჭერა} yakalama → {დაჭერობანა}. Yeni bir {-ობანა} duyarsan bil ki bir oyundur!
+yanlis: {როცა პატარა ვარ, სოფელში ვცხოვრობდი.}|{როცა პატარა ვიყავი, სოფელში ვცხოვრობდი.}|İki bölüm de geçmişte olmalı.
+yanlis: {პატარა როცა ვიყავი მე}|{როცა პატარა ვიყავი}|{როცა} cümlenin başına gelir.
+soz: დაჭერობანა = kovalamaca
+soz: საქანელა = salıncak
+soz: სასრიალო = kaydırak
+soz: ფრანი = uçurtma
+soz: ცელქი = yaramaz
+soz: დამჯერი = uslu, söz dinleyen
+soz: ვხტებოდი = zıplardım
+orn: მე ძალიან ცელქი ბავშვი ვიყავი. = Çok yaramaz bir çocuktum.
+orn: ჩვენს ეზოში ერთი ძველი საქანელა იყო. = Avlumuzda eski bir salıncak vardı.
+orn: როცა ქარი იყო, ფრანს ვუშვებდით. = Rüzgâr olunca uçurtma uçururduk.
+orn: რა იყო შენი საყვარელი თამაში? = En sevdiğin oyun neydi?
+soz: ვუშვებდით = uçururduk, bırakırdık
+kon: ლუკა: ბებია, დედა ცელქი იყო, როცა პატარა იყო? = Nine, annem küçükken yaramaz mıydı?
+kon: ბებია: დედაშენი? ძალიან! ერთხელ სახურავზე ავიდა! = Annen mi? Çok! Bir keresinde çatıya çıktı!
+kon: ლუკა: დედა კი მეუბნება: „ნუ ხტები სკამიდან!“ = Annem ise bana “Sandalyeden atlama!” diyor.
+kon: ბებია: დიახ. მან იცის, რატომ! = Evet. Nedenini biliyor!
+soz: დედაშენი = senin annen
+soz: მეუბნება = bana diyor
+soz: ერთხელ = bir kez, bir keresinde
+[dene]
+sec|{დაჭერობანა} nedir?|kovalamaca|saklambaç;seksek;uçurtma|{დაჭერა} yakalama demektir.
+sec|Lukaʼnın annesi küçükken nereye çıkmış?|çatıya|ağaca;sandalyeye;salıncağa|{ერთხელ სახურავზე ავიდა!}
+[test]
+sirala|“Küçükken çok yaramazdım.”|{როცა პატარა ვიყავი, ძალიან ცელქი ვიყავი.}|{ვარ}|Geçmiş: {ვიყავი}
+dinle|{ჩვენს ეზოში საქანელა იყო.}|Avlumuzda salıncak vardı.|Avlumuzda kaydırak var.;Avlumuzda oynardık.;Salıncak kırıldı.|{საქანელა} salıncak demektir.
+esle|Karşıtıyla eşleştir.|{ცელქი}={დამჯერი};{პატარა}={დიდი};{ძველად}={ახლა};{ავიდა}={ჩავიდა}||Karşıt sözler.
+
+@ 2
+tablo: Dört fiil “eskiden” biçiminde|Kişi;oynamak;yazmak;gitmek|{მე};{ვთამაშობდი};{ვწერდი};{მივდიოდი}|{შენ};{თამაშობდი};{წერდი};{მიდიოდი}|{ის};{თამაშობდა};{წერდა};{მიდიოდა}|{ჩვენ};{ვთამაშობდით};{ვწერდით};{მივდიოდით}|{თქვენ};{თამაშობდით};{წერდით};{მიდიოდით}|{ისინი};{თამაშობდნენ};{წერდნენ};{მიდიოდნენ}
+anlat: Kalıp: şimdiki zaman + {-დი, -დი, -და, -დით, -დით, -დნენ}. Yalnız “gitmek” kümesinde araya {ოდ} girer: {მივდივარ} → {მივდიოდი}.
+yanlis: {ბაბუამ ქარხანაში მუშაობდა.}|{ბაბუა ქარხანაში მუშაობდა.}|Bu zamanda kişi {-მ} almaz.
+yanlis: {ყოველდღე ფეხბურთი ვითამაშე.}|{ყოველდღე ფეხბურთს ვთამაშობდი.}|“Her gün” yinelenen işi gösterir.
+soz: მივდიოდი = giderdim, gidiyordum
+soz: ვჭამდი = yerdim
+soz: ვსვამდი = içerdim
+soz: ვუყურებდი = izlerdim
+soz: ვკითხულობდი = okurdum
+soz: ვსწავლობდი = öğrenirdim, okurdum
+orn: სკოლაში ფეხით მივდიოდი. = Okula yürüyerek giderdim.
+orn: დილით რძეს ვსვამდი და პურს ვჭამდი. = Sabahları süt içer, ekmek yerdim.
+orn: საღამოს მთელი ოჯახი ერთად ვვახშმობდით. = Akşam bütün aile birlikte yemek yerdik.
+orn: შენ რას უყურებდი ტელევიზორში? = Sen televizyonda ne izlerdin?
+[dene]
+sec|{წერს} fiilinin “eskiden” biçimi (o) hangisidir?|{წერდა}|{წერა};{წერდი};{წერდნენ}|“O”: {-და}
+sec|Boşluğa ne gelir? {ბავშვები ფეხით მიდი___.}|{ოდნენ}|{ოდა};{ოდით};{ენ}|“Onlar”: {-დნენ}
+[test]
+esle|Kişiyi fiille eşleştir.|{მე}={ვთამაშობდი};{შენ}={თამაშობდი};{ის}={თამაშობდა};{ისინი}={თამაშობდნენ}||Dört kişi, dört son.
+sec|Hangisi doğrudur?|{ნინო წიგნს კითხულობდა.}|{ნინომ წიგნს კითხულობდა.};{ნინო წიგნი კითხულობდა.};{ნინომ წიგნი კითხულობდა.}|Kişi eksiz, nesne {-ს}
+sirala|“Okula yürüyerek giderdik.”|{ჩვენ სკოლაში ფეხით მივდიოდით.}|{წავედით}|Yinelenen iş: {მივდიოდით}
+
+@ 3
+tablo: Süren iş ve onu kesen iş|Sürüyordu;Birden oldu|{ვვახშმობდით};{ტელეფონმა დარეკა}|{წვიმდა};{ავტობუსი მოვიდა}|{მეძინა};{ხმა გავიგონე}|{ვსეირნობდი};{მეგობარი ვნახე}
+tablo: Beden ve duygu geçmişte|Şimdi;Eskiden|{მძინავს};{მეძინა}|{მეშინია};{მეშინოდა}|{მახსოვს};{მახსოვდა}|{მომწონს};{მომწონდა}
+anlat: Bir film gibi düşün: {-დი} kameranın çektiği uzun sahnedir, kısa geçmiş ise ekranda birden beliren olaydır.
+yanlis: {ვკითხულობდი, როცა დედა მოდიოდა.} (tek olay)|{ვკითხულობდი, როცა დედა მოვიდა.}|Birden olan iş kısa geçmişle söylenir.
+yanlis: {როცა ტელეფონი დარეკა}|{როცა ტელეფონმა დარეკა}|{დარეკა} kısa geçmiştir, işi yapan {-მა} alır.
+soz: მეძინა = uyuyordum
+soz: მეშინოდა = korkuyordum
+soz: მახსოვს = hatırlıyorum
+soz: გავიგონე = duydum
+soz: ამ დროს = bu sırada
+soz: სწორედ მაშინ = tam o anda
+orn: მეძინა, როცა მიწისძვრა იყო. = Deprem olduğunda uyuyordum.
+orn: ბავშვობაში სიბნელის მეშინოდა. = Çocukken karanlıktan korkardım.
+orn: სწორედ მაშინ ვიღაცამ კარზე დააკაკუნა. = Tam o anda biri kapıyı çaldı.
+orn: მახსოვს შენი პირველი დღე სკოლაში. = Okuldaki ilk gününü hatırlıyorum.
+soz: მიწისძვრა = deprem
+soz: დააკაკუნა = kapıyı çaldı
+kon: ელენე: გუშინ რატომ არ მიპასუხე ტელეფონზე? = Dün telefona neden yanıt vermedin?
+kon: გიორგი: როცა დარეკე, აბაზანაში ვიყავი. = Aradığında banyodaydım.
+kon: ელენე: ათჯერ დავრეკე! = On kez aradım!
+kon: გიორგი: დიახ. აბაზანაში მეძინა ... = Evet. Banyoda uyuyordum ...
+[dene]
+sec|Giorgi telefona neden yanıt vermedi?|banyoda uyuduğu için|telefonu bozuk olduğu için;dışarıda olduğu için;kızgın olduğu için|{აბაზანაში მეძინა}
+sec|Boşluğa ne gelir? {ვსადილობდით, როცა სტუმარი ___.}|{მოვიდა}|{მოდიოდა};{მოდის};{მოვა}|Birden oldu.
+[test]
+sirala|“Kapı çaldığında uyuyordum.”|{მეძინა, როცა კარზე დააკაკუნეს.}|{მძინავს}|Süren iş: {მეძინა}
+dinle|{ბავშვობაში სიბნელის მეშინოდა.}|Çocukken karanlıktan korkardım.|Çocuklar karanlıktan korkar.;Çocukken köpekten korkardım.;Karanlıkta uyurdum.|{მეშინოდა} korkardım demektir.
+sec|{წვიმდა, როცა სახლიდან გავედი.} cümlesinde hangi iş sürüyordu?|yağmur|evden çıkmak;ikisi de;hiçbiri|{წვიმდა}: süren iş
+
+@ 4
+tablo: O zaman ve şimdi|{მაშინ};{ახლა}|{წერილებს ვწერდით};{მესიჯებს ვწერთ}|{რადიოს ვუსმენდით};{ტელეფონში ვუყურებთ}|{ფეხით დავდიოდით};{მანქანით დავდივართ}|{ეზოში ვთამაშობდით};{კომპიუტერით ვთამაშობთ}
+anlat: {დავდივარ} “gidip gelirim, gezerim” demektir, düzenli hareketi anlatır. Geçmişi {დავდიოდი}.
+yanlis: {ძველად ტელევიზორი არ გვაქვს.}|{ძველად ტელევიზორი არ გვქონდა.}|{ძველად} geçmiş ister.
+soz: დავდიოდი = gidip gelirdim, gezerdim
+soz: ვუსმენდით = dinlerdik
+soz: მესიჯი = mesaj
+soz: სადილი = öğle yemeği
+soz: მკაცრი = sert, katı
+soz: რიგი = sıra, kuyruk
+orn: ძველად ხალხი ერთმანეთს წერილებს წერდა. = Eskiden insanlar birbirine mektup yazardı.
+orn: ჩვენი მასწავლებელი მკაცრი იყო, მაგრამ კეთილი. = Öğretmenimiz sertti ama iyi yürekliydi.
+orn: პურისთვის რიგში ვიდექით. = Ekmek için kuyrukta dururduk.
+kon: ნინო: ბებია, შენს სკოლაში სასადილო იყო? = Nine, senin okulunda yemekhane var mıydı?
+kon: ბებია: არა. სადილი სახლიდან მიგვქონდა: პური, ყველი, ვაშლი. = Hayır. Öğle yemeğini evden götürürdük: ekmek, peynir, elma.
+kon: ნინო: ყოველდღე ერთი და იგივე? = Her gün aynı şey mi?
+kon: ბებია: დიახ. ამიტომ ვცვლიდით: ჩემი ვაშლი – შენი ხაჭაპური. = Evet. Bu yüzden değiş tokuş ederdik: benim elmam, senin haçapurin.
+kon: ნინო: ვის ჰქონდა ხაჭაპური? = Haçapuri kimdeydi?
+kon: ბებია: ერთ ბიჭს. კარგი ბიჭი იყო. ახლა ბაბუაშენია! = Bir oğlanda. İyi bir oğlandı. Şimdi senin deden!
+soz: მიგვქონდა = götürürdük
+soz: ერთი და იგივე = aynı, hep aynı
+soz: ვცვლიდით = değiş tokuş ederdik
+soz: ბაბუაშენი = senin deden
+[dene]
+sec|Haçapuri kimdeydi?|dedede|ninede;öğretmende;Ninoʼda|{ახლა ბაბუაშენია!}
+sec|{ერთი და იგივე} ne demektir?|hep aynı|biri ve öteki;bir kez daha;hiçbiri|{ყოველდღე ერთი და იგივე} her gün aynı
+[test]
+sec|Nine okula ne götürürdü?|ekmek, peynir, elma|haçapuri, çay;çorba, pilav;süt, bal|{პური, ყველი, ვაშლი}
+dinle|{ძველად რადიოს ვუსმენდით.}|Eskiden radyo dinlerdik.|Şimdi radyo dinliyoruz.;Eskiden televizyon izlerdik.;Radyomuz eskidi.|{ძველად} eskiden demektir.
+sirala|“Öğretmenimiz sertti ama iyi yürekliydi.”|{ჩვენი მასწავლებელი მკაცრი იყო, მაგრამ კეთილი.}|{არის}|{მკაცრი} sert demektir.
+
+@ 5
+anlat: İkinci metin biraz uzun: babamın ilk bisikleti. Önce yalnız fiillere bak: hangileri {-და} ile, hangileri kısa geçmişle?
+oku: როცა მამაჩემი ათი წლის იყო, ველოსიპედი უნდოდა. = Babam on yaşındayken bisiklet istiyormuş.
+oku: მაგრამ ველოსიპედი ძვირი ღირდა და ოჯახს ბევრი ფული არ ჰქონდა. = Ama bisiklet pahalıymış ve ailenin çok parası yokmuş.
+oku: მთელი ზაფხული მამა მეზობლებს ეხმარებოდა: ბაღს რწყავდა, ხილს კრეფდა. = Bütün yaz babam komşulara yardım etmiş: bahçe sulamış, meyve toplamış.
+oku: სექტემბერში ფული უკვე საკმარისი იყო და ის მაღაზიაში წავიდა. = Eylülde para artık yetiyormuş ve dükkâna gitmiş.
+oku: გზაში მეგობარი, ვანო, ნახა. ვანო ტიროდა: მისი ძროხა ავად იყო და ექიმი ძვირი ღირდა. = Yolda arkadaşı Vanoʼyu görmüş. Vano ağlıyormuş: İneği hastaymış ve doktor pahalıymış.
+oku: მამამ მთელი ფული ვანოს მისცა. სახლში ველოსიპედის გარეშე დაბრუნდა. = Babam bütün parayı Vanoʼya vermiş. Eve bisikletsiz dönmüş.
+oku: დილით ეზოში ველოსიპედი იდგა: ძველი, მაგრამ ლამაზი. = Sabah avluda bir bisiklet duruyormuş: eski ama güzel.
+oku: ბაბუამ ის ღამით თვითონ გააკეთა. „ასეთ ბიჭს ველოსიპედი სჭირდება!“ – თქვა მან. = Dedem onu gece kendisi yapmış. “Böyle bir oğlana bisiklet gerek!” demiş.
+soz: ღირდა = fiyatı ... idi
+soz: ეხმარებოდა = yardım ederdi
+soz: კრეფდა = toplardı (meyve)
+soz: ტიროდა = ağlıyordu
+soz: ასეთი = böyle bir
+tablo: Süren işler, kısa işler|{-და} (sürüyordu);Kısa geçmiş (oldu)|{უნდოდა};{წავიდა}|{ეხმარებოდა};{ნახა}|{ტიროდა};{მისცა}|{იდგა};{გააკეთა}
+[dene]
+sec|Baba parayı kime verdi?|{ვანოს}|{ბაბუას};{მეზობელს};{ექიმს}|{მთელი ფული ვანოს მისცა}
+sec|Bisikleti kim yaptı?|dede|baba;Vano;komşular|{ბაბუამ ის ღამით თვითონ გააკეთა.}
+[test]
+sec|Baba yazın ne yaptı?|komşulara yardım etti|denize gitti;okula gitti;bisiklet sürdü|{მეზობლებს ეხმარებოდა}
+sirala|“Vano ağlıyordu, çünkü ineği hastaydı.”|{ვანო ტიროდა, იმიტომ რომ ძროხა ავად იყო.}|{ამიტომ}|{იმიტომ რომ} çünkü demektir.
+sec|Dede neden bisikleti yaptı?|oğlunun iyiliğini gördüğü için|parası çok olduğu için;oğlu ağladığı için;eski bisikleti satmak için|{ასეთ ბიჭს ველოსიპედი სჭირდება!}
+
+@ 6
+tablo: Beş duyuyla yaz|Duyu;Gürcüce;Örnek|görme;{ფერი};{თეთრი თოვლი}|işitme;{ხმა};{საათის ხმა}|koku;{სუნი};{პურის სუნი}|tat;{გემო};{ტკბილი გემო}|dokunma;{შეხება};{თბილი ხელი}
+anlat: Anı yazarken okura “Güzeldi” deme, göster! “Bahçe güzeldi” yerine “Yere ceviz düşerdi: tuk, tuk!” dersen okur da orada olur.
+oku: მახსოვს ჩვენი ძველი კაკლის ხე. მის ქვეშ ზაფხულშიც გრილოდა. = Eski ceviz ağacımızı hatırlıyorum. Altı yazın bile serin olurdu.
+oku: შემოდგომაზე მიწაზე კაკალი ცვიოდა: ტუკ, ტუკ! = Sonbaharda yere ceviz düşerdi: tuk, tuk!
+oku: ჩვენ მას ვაგროვებდით და ხელები გვიშავდებოდა. = Biz onları toplardık ve ellerimiz kararırdı.
+oku: მასწავლებელი ხელებს გვიყურებდა და იცინოდა: „ისევ კაკალი?“ = Öğretmen ellerimize bakar, gülerdi: “Yine mi ceviz?”
+oku: დღეს ის ხე აღარ არის. მაგრამ მისი სუნი ისევ მახსოვს. = Bugün o ağaç artık yok. Ama kokusunu hâlâ hatırlıyorum.
+soz: კაკალი = ceviz
+soz: მიწა = toprak, yer
+soz: ვაგროვებდით = toplardık
+soz: სუნი = koku
+soz: გემო = tat
+soz: იცინოდა = gülerdi
+soz: შეხება = dokunma
+yanlis: {მახსოვს ის ხეს.}|{მახსოვს ის ხე.}|{მახსოვს} yanında hatırlanan şey ek almaz.
+orn: მახსოვს ბებიის თბილი ხელები. = Ninemin sıcak ellerini hatırlıyorum.
+orn: სკოლის დერეფანში საღებავის სუნი იდგა. = Okul koridorunda boya kokusu olurdu.
+orn: არასოდეს დამავიწყდება ის დღე. = O günü hiç unutmayacağım.
+soz: საღებავი = boya
+soz: დამავიწყდება = unutacağım
+[dene]
+sec|Çocukların elleri neden kararırdı?|ceviz topladıkları için|toprakta oynadıkları için;boya yaptıkları için;yıkamadıkları için|{ხელები გვიშავდებოდა}
+sec|{სუნი} hangi duyudur?|koku|tat;ses;renk|{პურის სუნი} ekmek kokusu
+[test]
+esle|Duyuyu örneğiyle eşleştir.|{ხმა}={ტუკ, ტუკ!};{ფერი}={თეთრი};{გემო}={ტკბილი};{სუნი}={ყვავილის სუნი}||Beş duyudan dördü.
+sirala|“Eski ağacımızı hatırlıyorum.”|{მახსოვს ჩვენი ძველი ხე.}|{ხეს}|Hatırlanan şey ek almaz.
+sec|“Güzeldi” demek yerine ne yapmalı?|duyularla göstermeli|daha uzun yazmalı;“çok güzeldi” demeli;hiç yazmamalı|İyi anı okura gösterir.
+
+@ 7|Yazma|Büyüklere sor: Bir söyleşi
+anlat: Bu derste bir büyüğünle söyleşi yapacaksın. Önce Ninoʼnun hazırladığı soruları ve yanıtları incele.
+tablo: Söyleşi soruları|Konu;Soru|yer;{სად ცხოვრობდით?}|oyun;{რას თამაშობდით?}|okul;{როგორი იყო თქვენი სკოლა?}|yemek;{რა გიყვარდათ ყველაზე მეტად?}|korku;{რისი გეშინოდათ?}|anı;{რა გახსოვთ ყველაზე კარგად?}
+kon: ნინო: ბატონო გრიშა, სად ცხოვრობდით, როცა პატარა იყავით? = Grişa Bey, küçükken nerede yaşardınız?
+kon: გრიშა: პატარა სოფელში, მდინარესთან. = Küçük bir köyde, nehrin yanında.
+kon: ნინო: რას თამაშობდით? = Ne oynardınız?
+kon: გრიშა: ზაფხულში მდინარეში ვცურავდით, ზამთარში ყინულზე ვსრიალებდით. = Yazın nehirde yüzer, kışın buzda kayardık.
+kon: ნინო: რისი გეშინოდათ? = Neden korkardınız?
+kon: გრიშა: მეზობლის ბატის! ყოველ დილით გზაზე მელოდებოდა. = Komşunun kazından! Her sabah yolda beni beklerdi.
+kon: ნინო: და რას აკეთებდით? = Peki ne yapardınız?
+kon: გრიშა: გავრბოდი! ამიტომ სკოლაში ყოველთვის პირველი მივდიოდი. = Kaçardım! Bu yüzden okula hep ilk ben varırdım.
+soz: ყინული = buz
+soz: ვსრიალებდით = kayardık
+soz: ბატი = kaz
+soz: მელოდებოდა = beni beklerdi
+soz: გავრბოდი = koşup kaçardım
+oku: ბატონი გრიშა პატარა სოფელში ცხოვრობდა. = Grişa Bey küçük bir köyde yaşardı.
+oku: ზაფხულში მდინარეში ცურავდა, ზამთარში კი ყინულზე სრიალებდა. = Yazın nehirde yüzer, kışın ise buzda kayardı.
+oku: მას მეზობლის ბატის ეშინოდა, ამიტომ სკოლაში ყოველთვის ადრე მიდიოდა. = Komşunun kazından korkardı, bu yüzden okula hep erken giderdi.
+anlat: Dikkat: Söyleşide “ben” olan fiiller ({ვცურავდი}), yazıya geçince “o” olur ({ცურავდა}).
+yanlis: {გრიშას ბატი ეშინოდა.}|{გრიშას ბატის ეშინოდა.}|Korkulan şey {-ის} alır.
+anlat: Yazma görevi: Bir büyüğüne tablodaki altı soruyu sor. Yanıtlarını “o” diliyle altı cümlelik bir yazıya dönüştür.
+[dene]
+sec|Grişa neden korkardı?|komşunun kazından|karanlıktan;nehirden;öğretmenden|{მეზობლის ბატის!}
+sec|Grişa neden okula ilk varırdı?|kazdan kaçtığı için|okulu sevdiği için;evi yakın olduğu için;bisikleti olduğu için|{გავრბოდი!}
+sirala|“Küçükken nerede yaşardınız?”|{სად ცხოვრობდით, როცა პატარა იყავით?}|{ცხოვრობენ}|“Siz”: {ცხოვრობდით}
+yaz|“Çocukluk” sözcüğünü Gürcüce yaz.|{ბავშვობა}||{ბავშ-ვო-ბა}
+dinle|{ზამთარში ყინულზე ვსრიალებდით.}|Kışın buzda kayardık.|Kışın karda oynardık.;Kışın nehirde yüzerdik.;Kış çok soğuktu.|{ყინული} buz demektir.
+[test]
+sec|{ვცურავდი} fiili “o” olunca ne olur?|{ცურავდა}|{ცურავდი};{ვცურავდა};{ცურავს}|{ვ} düşer, son {-და} olur.
+sec|“Neden korkardınız?” hangisidir?|{რისი გეშინოდათ?}|{რატომ გეშინოდათ?};{ვინ გეშინოდათ?};{რა გიყვარდათ?}|{რისი} hangi şeyden
+dinle|{რა გახსოვთ ყველაზე კარგად?}|En iyi neyi hatırlıyorsunuz?|En çok neyi severdiniz?;En iyi arkadaşınız kimdi?;Neyi unuttunuz?|{გახსოვთ} hatırlıyorsunuz demektir.
+sirala|“Kaz her sabah yolda beni beklerdi.”|{ბატი ყოველ დილით გზაზე მელოდებოდა.}|{ბატმა}|{-და} biçiminde kişi ek almaz.
+yaz|“Okul” sözcüğünü Gürcüce yaz.|{სკოლა}||{სკო-ლა}
+sec|Boşluğa ne gelir? {ბებიას ნაყინი ___.}|{უყვარდა}|{მიყვარდა};{უყვარხარ};{გიყვარდა}|“O severdi”: {უყვარდა}
+sec|Söyleşiyi yazıya geçirirken ne değişir?|fiilin kişisi|olaylar;yerler;adlar|“Ben” dili “o” olur.
+esle|Soruyu yanıtla eşleştir.|{სად?}={სოფელში};{რისი?}={ბატის};{როდის?}={ზამთარში};{როგორ?}={ფეხით}||Söyleşi soruları.
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Ünitenin özetini oku. Sonra beş yaşındaki seni üç cümleyle anlat.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Küçükken;{როცა პატარა ვიყავი ...}|Eskiden hep;{ვთამაშობდი, მივდიოდი}|Birden;{მოვიდა, დარეკა}|İkisi birlikte;{მეძინა, როცა ...}|Vardı, severdim;{მქონდა, მყავდა, მიყვარდა}|Hatırlıyorum;{მახსოვს ...}
+anlat: Türkçede “okurdum” ile “okuyordum” ayrıdır. Gürcücede ikisi de {ვკითხულობდი}. Hangisi olduğunu {ყოველდღე} (her gün) ya da {როცა} gibi sözcükler söyler. Türkçeye çevirirken bu ipuçlarına bak.
+orn: ყოველ ზაფხულს ზღვაზე დავდიოდით. = Her yaz denize giderdik.
+orn: გუშინ, როცა ვსეირნობდი, ძველი მეგობარი ვნახე. = Dün yürürken eski bir arkadaşımı gördüm.
+orn: ბებიას მრგვალი სათვალე და თეთრი თმა ჰქონდა. = Ninemin yuvarlak bir gözlüğü ve beyaz saçları vardı.
+soz: მრგვალი = yuvarlak
+kultur: Gürcü yazar Nodar Dumbadzeʼnin “Ben, Ninem, İliko ve İlarion” ({მე, ბებია, ილიკო და ილარიონი}) romanı bir köyde büyüyen Zurikoʼnun öyküsüdür. Hem güldürür hem hüzünlendirir. Filmi de çekilmiştir.
+soz: რომანი = roman
+kon: მამა: მე შენხელა რომ ვიყავი, სკოლაში ათ კილომეტრს დავდიოდი! = Ben senin kadarken okula on kilometre yürürdüm!
+kon: ლუკა: მართლა? და უკან? = Gerçekten mi? Ya dönüşte?
+kon: მამა: უკანაც ათი! თოვლში! = Dönüşte de on! Karda!
+kon: ლუკა: მაგრამ ბებიამ მითხრა, რომ სკოლა მოპირდაპირე სახლში იყო! = Ama ninem bana okulun karşı evde olduğunu söyledi!
+kon: მამა: ბებიას ... ცუდად ახსოვს! = Ninen ... iyi hatırlamıyor!
+soz: შენხელა = senin kadar
+soz: კილომეტრი = kilometre
+soz: უკან = geri, arkada
+soz: მითხრა = bana dedi
+yanlis: {ყოველ ზაფხულს ზღვაზე წავედით.}|{ყოველ ზაფხულს ზღვაზე დავდიოდით.}|Yinelenen iş {-დი} ile anlatılır.
+anlat: Konuşma görevi: “Ben senin yaşındayken ...” oyunu: Biri abartılı bir çocukluk anısı söylesin, öteki şaşırıp soru sorsun.
+[dene]
+sec|“Her yaz denize giderdik.” hangisidir?|{ყოველ ზაფხულს ზღვაზე დავდიოდით.}|{ყოველ ზაფხულს ზღვაზე წავედით.};{ყოველ ზაფხულს ზღვაზე წავალთ.};{ზაფხულში ზღვაზე ვართ.}|Yinelenen iş
+sec|Babaya göre okul ne kadar uzaktı?|on kilometre|karşı evde;bir kilometre;yüz metre|Ninesi başka söylüyor!
+sirala|“Dün yürürken bir arkadaş gördüm.”|{გუშინ, როცა ვსეირნობდი, მეგობარი ვნახე.}|{ვნახავ}|Kısa iş: {ვნახე}
+yaz|“Eskiden” sözcüğünü Gürcüce yaz.|{ძველად}||{ძვე-ლად}
+dinle|{ბებიას თეთრი თმა ჰქონდა.}|Ninenin beyaz saçları vardı.|Ninenin beyaz elbisesi vardı.;Nine saçını kestirdi.;Ninenin uzun saçları var.|{ჰქონდა} vardı demektir.
+[test]
+sec|{ვკითხულობდი} Türkçeye nasıl çevrilebilir?|okurdum ya da okuyordum|okudum ya da okumuşum;okuyacağım;okuyorum|Bağlama göre ikisi de olur.
+sirala|“Çocukken bir köpeğim vardı.”|{ბავშვობაში ერთი ძაღლი მყავდა.}|{მქონდა}|Canlı: {მყავდა}
+dinle|{მახსოვს ჩვენი ძველი სახლი.}|Eski evimizi hatırlıyorum.|Eski evimiz yıkıldı.;Yeni evimizi seviyorum.;Eski evimizi unuttum.|{მახსოვს} hatırlıyorum demektir.
+sec|Dumbadzeʼnin romanı kimin öyküsüdür?|köyde büyüyen bir çocuğun|bir kralın;bir denizcinin;bir öğretmenin|Kültür kutusunda anlatıldı.
+yaz|“Anı” sözcüğünü Gürcüce yaz.|{მოგონება}||{მო-გო-ნე-ბა}
+sec|Boşluğa ne gelir? {ვვახშმობდით, როცა სინათლე ___.} (söndü)|{ჩაქრა}|{ქრებოდა};{ჩაქრება};{ქრება}|Birden olan iş: kısa geçmiş
+sec|Hangi sözcük “her zamanki iş”i gösterir?|{ყოველდღე}|{უცებ};{ერთხელ};{სწორედ მაშინ}|{ყოველდღე} her gün
+esle|Şimdiki ile eskiyi eşleştir.|{ვცხოვრობ}={ვცხოვრობდი};{მიყვარს}={მიყვარდა};{მაქვს}={მქონდა};{მივდივარ}={მივდიოდი}||Dört çift.
+
+@@
+sec|Boşluğa ne gelir? {ჩვენ ეზოში დამალობანას ვთამაშობ___.}|{დით}|{დნენ};{და};{თ}|“Biz eskiden”: {-დით}
+dinle|{სწორედ მაშინ ტელეფონმა დარეკა.}|Tam o anda telefon çaldı.|O zaman telefon yoktu.;Telefon hep çalardı.;Tam o anda telefonu kapattım.|{სწორედ მაშინ} tam o anda
+sirala|“Dedem büyük bir fabrikada çalışırdı.”|{ბაბუაჩემი დიდ ქარხანაში მუშაობდა.}|{ბაბუამ}|Bu zamanda kişi ek almaz.
+sec|{მეშინოდა} ne demektir?|korkardım|korkmam;üşürdüm;ağlardım|{მეშინია} korkuyorum
+yaz|“O zaman” sözcüğünü Gürcüce yaz.|{მაშინ}||{მა-შინ}

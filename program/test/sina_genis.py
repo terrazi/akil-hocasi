@@ -1,7 +1,7 @@
-# Genişletilmiş derslerin tablo/yanlış sayfaları: üç boyutta taşma ve ekran görüntüsü. python3 sina_genis.py [klasor|onizle] [ünite sayısı]
+# Genişletilmiş derslerin tablo/yanlış sayfaları: üç boyutta taşma ve ekran görüntüsü. python3 sina_genis.py [klasor|onizle] [son ünite] [düzey] [ilk ünite]
 import asyncio,sys
 from playwright.async_api import async_playwright
-K=sys.argv[1] if len(sys.argv)>1 else 'klasor'; N=int(sys.argv[2]) if len(sys.argv)>2 else 2; U='file:///home/claude/dil/program/'+('cikti/index.html' if K=='klasor' else 'onizleme/Program deneme.html')
+K=sys.argv[1] if len(sys.argv)>1 else 'klasor'; N=int(sys.argv[2]) if len(sys.argv)>2 else 2; DZ=sys.argv[3] if len(sys.argv)>3 else 'a1'; N0=int(sys.argv[4]) if len(sys.argv)>4 else 1; U='file:///home/claude/dil/program/'+('cikti/index.html' if K=='klasor' else 'onizleme/Program deneme.html')
 TAS=open('/home/claude/dil/program/test/sina_uygulama.py',encoding='utf8').read().split("TAS='''")[1].split("'''")[0]
 async def m():
     async with async_playwright() as p:
@@ -10,9 +10,9 @@ async def m():
             g=await (await b.new_context(viewport=dict(width=w,height=h))).new_page(); er=[]; tas=[]; n=0; g.on('pageerror',lambda e:er.append(str(e)[:200])); g.on('console',lambda m:er.append(m.text[:160]) if m.type=='error' else None)
             await g.goto(U); await g.click('[data-is=yeni]'); await g.fill('#pad','Nehir'); await g.click('[data-is=kaydet]'); await g.wait_for_selector('.dil'); await g.evaluate("window.S_=[];Ses.cal=(h)=>{S_.push(h);return Promise.resolve(true)}")
             for l in('ka','en'):
-                for u in range(1,N+1):
+                for u in range(N0,N+1):
                     for d in range(1,9):
-                        await g.evaluate(f"UYG.git(['{l}','dersler','a1','{u:02d}','{d}'])"); await g.wait_for_timeout(120); await g.wait_for_function("UYG.acik&&UYG.acik.ders"); S=await g.evaluate("UYG.acik.ders.adim.map((a,i)=>a.t==='izle'&&a.p.some(s=>s.t==='tablo'||s.t==='yanlis')?i:-1).filter(i=>i>=0)")
+                        await g.evaluate(f"UYG.git(['{l}','dersler','{DZ}','{u:02d}','{d}'])"); await g.wait_for_timeout(120); await g.wait_for_function("UYG.acik&&UYG.acik.ders"); S=await g.evaluate("UYG.acik.ders.adim.map((a,i)=>a.t==='izle'&&a.p.some(s=>s.t==='tablo'||s.t==='yanlis')?i:-1).filter(i=>i>=0)")
                         for i in S:
                             await g.evaluate(f'UYG.acik.ders.git({i})'); await g.wait_for_timeout(60); n+=1; t=await g.evaluate(TAS); x=await g.evaluate("[...document.querySelectorAll('.tbk')].filter(e=>e.scrollWidth>e.clientWidth+1).map(e=>e.previousSibling.textContent)")
                             if t or x: tas.append((l,u,d,i,t,x))

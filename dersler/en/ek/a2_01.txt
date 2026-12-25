@@ -1,0 +1,254 @@
+@ 1
+tablo: Kim, nerede, ne yapar?|Meslek;Yer;İş|{a vet};{at an animal clinic};{looks after sick animals}|{a hairdresser};{in a salon};{cuts hair}|{an electrician};{in people's homes};{fixes lights}|{a farmer};{on a farm};{grows vegetables}|{a waiter};{in a restaurant};{serves food}
+tablo: {work} + edat|Kalıp;Ne anlatır?|{work as a chef};hangi işi|{work for a bank};hangi şirket için|{work in an office};nerede|{work with children};kimlerle
+anlat: Meslek söylerken {a / an} unutulmaz: {I'm a dentist}. Türkçede “dişçiyim” derken böyle bir sözcük olmadığı için en sık yapılan yanlışlardan biridir.
+yanlis: {I am dentist.}|{I'm a dentist.}|Meslekten önce {a / an} gerekir.
+yanlis: {What is your work?}|{What do you do?}|İngilizcede meslek böyle sorulur.
+soz: vet = veteriner
+soz: hairdresser = kuaför
+soz: electrician = elektrikçi
+soz: farmer = çiftçi|foto/1f69c
+soz: fix = onarmak
+soz: grow = yetiştirmek; büyümek
+soz: part-time = yarı zamanlı
+soz: full-time = tam zamanlı
+orn: My aunt works as a vet in a small village. = Teyzem küçük bir köyde veteriner olarak çalışıyor.
+orn: He works part-time in a bookshop. = Bir kitapçıda yarı zamanlı çalışıyor.
+orn: She works with old people. = Yaşlılarla çalışıyor.
+orn: What does your father do? = Baban ne iş yapıyor?
+kon: Woman: Is this the queue for the number 24? = 24 numaranın kuyruğu bu mu?
+kon: Man: Yes, it is. It's late again! = Evet. Yine gecikti!
+kon: Woman: It always is. Are you going to work? = Hep öyle. İşe mi gidiyorsunuz?
+kon: Man: Yes. I start at eight. And you? = Evet. Sekizde başlıyorum. Ya siz?
+kon: Woman: Me too. What do you do? = Ben de. Ne iş yapıyorsunuz?
+kon: Man: I'm a bus driver. = Otobüs şoförüyüm.
+kon: Woman: Oh! Which number? = Aa! Hangi numara?
+kon: Man: Er ... the 24. = Şey ... 24.
+[dene]
+sec|Otobüs neden gelmiyor?|şoförü kuyrukta beklediği için|bozulduğu için;trafik olduğu için;pazar günü olduğu için|Adam 24 numaranın şoförü!
+sec|Boşluğa ne gelir? {She works ___ a nurse.}|{as}|{for};{with};{like}|“Olarak”: {as}
+[test]
+esle|Mesleği işle eşleştir.|{vet}={animals};{hairdresser}={hair};{electrician}={lights};{farmer}={vegetables}||Kim neyle uğraşır?
+sirala|“Baban ne iş yapıyor?”|{What does your father do?}|{is}|{Your father} = {he} → {does}
+sec|Hangisi doğrudur?|{I'm an engineer.}|{I'm engineer.};{I'm a engineer.};{I work engineer.}|Ünlüyle başlayan: {an}
+
+@ 2
+tablo: Sürekli mi, geçici mi?|Her zamanki;Şu sıralar|{I live in York.};{I'm living with my cousin this month.}|{He works in a bank.};{He's working at home today.}|{We eat at seven.};{We're eating early this week.}|{She speaks French.};{She's learning Greek now.}
+tablo: {-ing} almayan fiiller|Küme;Fiiller|bilmek;{know, understand, remember, believe}|sevmek;{like, love, hate, prefer}|istemek;{want, need}|sahip olmak;{have, own, belong}|görünmek;{seem, look like}
+anlat: Türkçede “istiyorum, biliyorum, anlıyorum” deriz ve hepsinde “-yor” vardır. İngilizcede bu fiiller durum bildirdiği için yalın kalır: {I want, I know, I understand}.
+yanlis: {I'm wanting a glass of water.}|{I want a glass of water.}|{Want} durum fiilidir.
+yanlis: {I'm not believing you.}|{I don't believe you.}|{Believe} de {-ing} almaz.
+yanlis: {She is work at home today.}|{She is working at home today.}|{Is} varsa fiil {-ing} alır.
+soz: prefer = yeğlemek, daha çok sevmek
+soz: own = sahip olmak
+soz: belong to = -e ait olmak
+soz: seem = gibi görünmek
+soz: hate = nefret etmek
+soz: these days = bu günlerde
+orn: This bag belongs to my sister. = Bu çanta kız kardeşime ait.
+orn: You seem tired today. = Bugün yorgun görünüyorsun.
+orn: I prefer tea, but I'm drinking coffee these days. = Çayı yeğlerim ama bu günlerde kahve içiyorum.
+orn: They own a small shop near the station. = İstasyonun yakınında küçük bir dükkânları var.
+[dene]
+sec|Hangisi doğrudur?|{I don't understand this word.}|{I'm not understanding this word.};{I not understand this word.};{I amn't understand this word.}|{Understand} {-ing} almaz.
+sec|{I'm staying with my aunt.} ne anlatır?|geçici bir durum|sürekli bir durum;geçmişte bir olay;bir istek|Şu sıralar oluyor.
+[test]
+sec|Boşluğa ne gelir? {He usually ___ the bus, but this week he ___ to work.}|{takes – is cycling}|{is taking – cycles};{takes – cycles};{take – cycling}|Genellikle – bu hafta
+sirala|“Bugün yorgun görünüyorsun.”|{You seem very tired today.}|{seeming}|{Seem} durum fiilidir.
+dinle|{This bag belongs to my sister.}|Bu çanta kız kardeşime ait.|Bu çantayı kız kardeşim aldı.;Kız kardeşimin çantası kayboldu.;Bu çanta kız kardeşim için.|{Belong to} -e ait olmak
+
+@ 3
+tablo: Sıklık sözcüğü nereye gelir?|Yer;Örnek|{be} fiilinden sonra;{She is always late.}|asıl fiilden önce;{She always gets up late.}|yardımcı ile fiil arasında;{She doesn't often cook.}|cümle sonunda (uzunlar);{She cooks twice a week.}
+tablo: Kaç kez?|Süre;Örnek|{once};{once a day}|{twice};{twice a month}|{three times};{three times a week}|{every other day};gün aşırı
+yanlis: {I go often to the cinema.}|{I often go to the cinema.}|Asıl fiilden önce gelir.
+yanlis: {I never don't eat meat.}|{I never eat meat.}|{Never} zaten olumsuzdur.
+yanlis: {two times in a week}|{twice a week}|“Haftada iki kez” kalıbı kısadır.
+soz: rarely = seyrek
+soz: from time to time = arada sırada
+soz: every other day = gün aşırı
+soz: at weekends = hafta sonları
+soz: on weekdays = hafta içi
+soz: exercise = egzersiz yapmak
+orn: I rarely drink coffee after six. = Altıdan sonra seyrek kahve içerim.
+orn: From time to time we visit our old neighbours. = Arada sırada eski komşularımızı ziyaret ederiz.
+orn: On weekdays I get up at half past six. = Hafta içi altı buçukta kalkarım.
+orn: He doesn't usually work at weekends. = Genellikle hafta sonları çalışmaz.
+kon: Doctor: How often do you exercise, Omar? = Ne sıklıkta egzersiz yaparsın Omar?
+kon: Omar: Every day, doctor. = Her gün doktor.
+kon: Doctor: Excellent! What do you do? = Mükemmel! Ne yapıyorsun?
+kon: Omar: I run ... = Koşuyorum ...
+kon: Doctor: How far? = Ne kadar uzağa?
+kon: Omar: From the bed to the bus stop. I'm always late! = Yataktan otobüs durağına. Hep geç kalıyorum!
+[dene]
+sec|Omar her gün neden koşuyor?|geç kaldığı için|sağlığı için;yarışa hazırlandığı için;doktoru istediği için|{I'm always late!}
+sirala|“Sık sık sinemaya giderim.”|{I often go to the cinema.}|{times}|Sıklık sözcüğü fiilden önce
+[test]
+sec|{Always} nereye gelir? {He (1) is (2) hungry (3).}|{is} sözcüğünden sonra|{is} sözcüğünden önce;cümlenin sonuna;cümlenin başına|{He is always hungry.}
+sec|{Every other day} ne demektir?|gün aşırı|her gün;başka bir gün;hafta sonu|Bir gün var, bir gün yok.
+dinle|{I rarely drink coffee.}|Seyrek kahve içerim.|Her gün kahve içerim.;Hiç kahve içmem.;Gerçekten kahve severim.|{Rarely} seyrek demektir.
+
+@ 4
+tablo: Söyleşi soruları|Soru;Ne öğrenirsin?|{What's it like?};nasıl bir şey olduğunu|{How long does it take?};ne kadar sürdüğünü|{What do you like about it?};neyini sevdiğini|{What's the hardest part?};en zor yanını|{Would you recommend it?};önerip önermediğini
+anlat: {What's it like?} sorusunda {like} “sevmek” değil “gibi” anlamındadır: “Nasıl bir şey?” Yanıt bir betimlemedir: {It's quiet and windy.}
+yanlis: {How is it like?}|{What's it like?} / {How is it?}|İki kalıbı karıştırma.
+soz: window cleaner = cam silici
+soz: height = yükseklik
+soz: bucket = kova
+soz: view = manzara
+soz: wave = el sallamak; dalga
+soz: hardest = en zor
+soz: recommend = önermek
+orn: What's the hardest part of your job? = İşinizin en zor yanı ne?
+orn: The view from the top is wonderful. = Tepeden manzara harika.
+orn: It takes three days to clean one building. = Bir binayı temizlemek üç gün sürüyor.
+orn: The children always wave at me. = Çocuklar bana hep el sallar.
+kon: Presenter: Mr Cole, you clean the windows of tall buildings. What's it like? = Bay Cole, yüksek binaların camlarını siliyorsunuz. Nasıl bir şey?
+kon: Mr Cole: It's cold and windy, but the view is wonderful. = Soğuk ve rüzgârlı ama manzara harika.
+kon: Presenter: Are you ever scared? = Hiç korkar mısınız?
+kon: Mr Cole: Hardly ever. I always look up, never down. = Neredeyse hiç. Hep yukarı bakarım, aşağı hiç bakmam.
+kon: Presenter: Do people talk to you through the window? = İnsanlar camın arkasından sizinle konuşur mu?
+kon: Mr Cole: They usually wave. But last week a boy held up a piece of paper. = Genellikle el sallarlar. Ama geçen hafta bir çocuk bir kâğıt kaldırdı.
+kon: Presenter: What did it say? = Ne yazıyordu?
+kon: Mr Cole: "Are you a superhero?" = “Süper kahraman mısın?”
+[dene]
+sec|Mr Cole neden aşağı bakmıyor?|korkmamak için|camı görmek için;üşüdüğü için;çocuklara el salladığı için|{I always look up, never down.}
+sec|{What's your town like?} neyi sorar?|kasabanın nasıl olduğunu|kasabayı sevip sevmediğini;kasabanın nerede olduğunu;kasabanın adını|Betimleme ister.
+[test]
+sec|{What's it like?} sorusuna uygun yanıt?|{It's cold but beautiful.}|{Yes, I like it.};{I'd like it, please.};{It likes you.}|Betimleme
+dinle|{What's the hardest part of your job?}|İşinizin en zor yanı ne?|İşinizi seviyor musunuz?;İşiniz nerede?;Kaç saat çalışıyorsunuz?|{Hardest} en zor demektir.
+sirala|“Bir binayı temizlemek üç gün sürüyor.”|{It takes three days to clean one building.}|{spends}|{It takes} + süre + {to}
+
+@ 5
+anlat: İkinci metin: Ritaʼnın günde iki kez yirmi dakika süren işi. Okurken {always, usually, today} sözcüklerine dikkat et.
+oku: Rita is seventy years old, and she stops traffic every day. = Rita yetmiş yaşında ve her gün trafiği durduruyor.
+oku: She isn't a police officer. She helps children to cross the road near the school. = Polis değil. Okulun yakınında çocukların karşıya geçmesine yardım ediyor.
+oku: She always wears a long yellow coat, and she carries a round sign on a pole. It looks like a giant lollipop! = Hep uzun sarı bir palto giyer ve sırık üstünde yuvarlak bir tabela taşır. Dev bir lolipopa benzer!
+oku: That's why people in Britain call her a "lollipop lady". = Bu yüzden Britanyaʼda insanlar ona “lolipop teyze” der.
+oku: She knows every child's name, and she usually knows their secrets, too. = Her çocuğun adını, genellikle de sırlarını bilir.
+oku: Today it's raining hard, but Rita is standing at her place. = Bugün yağmur çok yağıyor ama Rita yerinde duruyor.
+oku: A little boy is running to school without a coat. "Your mum is looking for you!" says Rita. "It's Saturday!" = Küçük bir çocuk paltosuz okula koşuyor. “Annen seni arıyor!” diyor Rita. “Bugün cumartesi!”
+oku: "Then why are you here?" asks the boy. Rita looks at her sign and laughs. = “Öyleyse siz neden buradasınız?” diye soruyor çocuk. Rita tabelasına bakıp gülüyor.
+soz: traffic = trafik
+soz: cross the road = karşıya geçmek
+soz: pole = sırık
+soz: giant = dev gibi
+soz: secret = sır
+soz: without = -siz, olmadan
+tablo: Her zaman, şu anda|Her zaman;Şu anda|{She stops traffic.};{She's standing in the rain.}|{She wears a yellow coat.};{A boy is running.}|{She knows every child.};{His mum is looking for him.}
+yanlis: {She helps children cross the road always.}|{She always helps children cross the road.}|{Always} asıl fiilden önce gelir.
+[dene]
+sec|Ritaʼya neden “lolipop teyze” deniyor?|tabelası lolipopa benzediği için|şeker sattığı için;şeker sevdiği için;adı böyle olduğu için|{It looks like a giant lollipop!}
+sec|Rita sonunda neden gülüyor?|kendisi de günü şaşırdığı için|çocuk düştüğü için;yağmur durduğu için;tabelası kırıldığı için|Cumartesi okul yok!
+[test]
+sec|Rita ne taşıyor?|sırıkta yuvarlak tabela|büyük bir şeker;şemsiye;çocukların çantalarını|{a round sign on a pole}
+sirala|“Küçük bir çocuk okula koşuyor.”|{A little boy is running to school.}|{runs}|Şu anda: {is} + {-ing}
+sec|{Without a coat} ne demektir?|paltosuz|paltosuyla;paltosunun içinde;yeni paltoyla|{Without} olmadan demektir.
+
+@ 6
+tablo: Soyadlarının dört kaynağı|Kaynak;Örnek;Anlam|meslek;{Smith, Baker};demirci, fırıncı|babanın adı;{Johnson, Williams};Johnʼun, Williamʼın|yer;{Hill, Wood};tepe, orman|görünüş;{Short, White};kısa, beyaz
+anlat: Gallerʼde soyadlarının çoğu baba adının sonuna {-s} eklenerek kuruldu: {Jones} (Johnʼun), {Davies} (Davidʼin), {Williams}. Bu yüzden bir Galler köyünde herkesin soyadı {Jones} olabilir!
+yanlis: {My surname means like a baker.}|{My surname means "baker".}|{Mean} doğrudan anlama bağlanır.
+soz: first name = ad
+soz: middle name = ikinci ad
+soz: nickname = takma ad
+soz: common = yaygın
+soz: ancestor = ata
+soz: unusual = alışılmadık
+orn: My surname is very common in Wales. = Soyadım Gallerʼde çok yaygın.
+orn: Everybody calls him Lofty. It's his nickname because he's very tall. = Herkes ona Lofty der. Çok uzun olduğu için takma adı bu.
+orn: What does the "J" stand for? It's my middle name, James. = “J” neyin kısaltması? İkinci adım, James.
+orn: My ancestors came from a small island. = Atalarım küçük bir adadan gelmiş.
+soz: stand for = -in kısaltması olmak
+kon: Postman: Good morning! A letter for Mr Jones. = Günaydın! Bay Jonesʼa mektup var.
+kon: Mr Jones: That's me! = Benim!
+kon: Postman: Mr D. Jones? = Bay D. Jones mu?
+kon: Mr Jones: Ah. Do you want Jones the Bread, Jones the Post or Jones the Milk? = Ah. Ekmekçi Jonesʼu mu, postacı Jonesʼu mu, sütçü Jonesʼu mu istiyorsunuz?
+kon: Postman: I'm new here. Who is Jones the Post? = Burada yeniyim. Postacı Jones kim?
+kon: Mr Jones: You are, now! What's your surname? = Artık sensin! Soyadın ne?
+kon: Postman: Er ... Jones. = Şey ... Jones.
+[dene]
+sec|Köyde insanlar Jonesʼları nasıl ayırıyor?|mesleğini ekleyerek|ev numarasıyla;ikinci adıyla;yaşıyla|{Jones the Bread, Jones the Milk}
+sec|{Nickname} nedir?|takma ad|soyadı;ikinci ad;unvan|Arkadaşların verir.
+[test]
+esle|Soyadını anlamıyla eşleştir.|{Baker}=fırıncı;{Hill}=tepe;{Johnson}=Johnʼun oğlu;{Short}=kısa||Dört ayrı kaynak.
+sec|{My surname is very common.} ne demektir?|Soyadım çok yaygın.|Soyadım çok kısa.;Soyadım çok eski.;Soyadımı kimse bilmez.|{Common} yaygın demektir.
+sirala|“J neyin kısaltması?”|{What does the J stand for?}|{is}|{Stand for} -in kısaltması olmak
+
+@ 7|Dinleme|Mesleğimi bil!
+anlat: Radyoda bir yarışma: Sunucu, konuğun mesleğini sorularla bulmaya çalışıyor. Sen ondan önce bulabilecek misin?
+kon: Presenter: Good evening, Sofia! Do you work outside? = İyi akşamlar Sofia! Dışarıda mı çalışıyorsun?
+kon: Sofia: Sometimes, but I usually work inside. = Bazen, ama genellikle içeride çalışırım.
+kon: Presenter: Do you wear a uniform? = Üniforma giyer misin?
+kon: Sofia: I wear different clothes every week. Last week I was a queen! = Her hafta başka giysiler giyerim. Geçen hafta kraliçeydim!
+kon: Presenter: Interesting! Do you work in the evening? = İlginç! Akşamları mı çalışırsın?
+kon: Sofia: Yes, nearly every evening, and twice on Saturdays. = Evet, neredeyse her akşam, cumartesileri de iki kez.
+kon: Presenter: Do people look at you when you work? = Çalışırken insanlar sana bakar mı?
+kon: Sofia: Yes, but it's dark, so I can't see them. At the end they clap ... if they aren't asleep! = Evet, ama karanlık olduğu için ben onları göremem. Sonunda alkışlarlar ... uyumamışlarsa!
+kon: Presenter: You're an actress! = Sen bir oyuncusun!
+soz: actress = kadın oyuncu
+soz: actor = oyuncu
+soz: nearly = neredeyse
+soz: clothes = giysiler
+soz: clap = alkışlamak
+tablo: Tahmin soruları|Soru;Evet;Hayır|{Do you work outside?};{a farmer};{a dentist}|{Do you work at night?};{a baker};{a teacher}|{Do you wear a uniform?};{a nurse};{an actor}|{Do you use a computer?};{an engineer};{a builder}
+yanlis: {Do you wearing a uniform?}|{Do you wear a uniform?}|{Do} varsa fiil yalındır.
+anlat: Konuşma görevi: Bir meslek seç, adını söyleme. Arkadaşın en çok sekiz {Do you ...?} sorusuyla bulsun.
+[dene]
+sec|Sofia geçen hafta ne olmuş?|kraliçe|hemşire;polis;prenses|{Last week I was a queen!}
+sec|Seyircileri neden göremiyor?|salon karanlık olduğu için|gözlüğü olmadığı için;uzakta oldukları için;uyudukları için|{it's dark, so I can't see them}
+dinle|{Do you work outside?}|Dışarıda mı çalışıyorsun?|Yalnız mı çalışıyorsun?;Ne zaman çalışıyorsun?;İşin zor mu?|{Outside} dışarıda demektir.
+sirala|“Her hafta başka giysiler giyerim.”|{I wear different clothes every week.}|{wearing}|Alışkanlık: yalın fiil
+yaz|“Üniforma” sözcüğünü İngilizce yaz.|{uniform}||{u-ni-form}
+[test]
+sec|Sofia cumartesileri kaç kez sahneye çıkıyor?|iki|bir;üç;hiç|{twice on Saturdays}
+sec|Sofiaʼnın mesleği ne?|oyuncu|kraliçe;terzi;sunucu|{You're an actress!}
+dinle|{At the end they clap.}|Sonunda alkışlarlar.|Sonunda uyurlar.;Başında alkışlarlar.;Sonunda giderler.|{Clap} alkışlamak demektir.
+sirala|“Genellikle içeride çalışırım.”|{I usually work inside.}|{working}|{Usually} asıl fiilden önce
+yaz|“Oyuncu” (erkek ya da genel) sözcüğünü yaz.|{actor}||{ac-tor}
+sec|Boşluğa ne gelir? {___ do you work? – In a school.}|{Where}|{When};{Who};{How often}|Yer soruluyor.
+sec|{Nearly every evening} ne demektir?|neredeyse her akşam|yalnız bir akşam;yakın bir akşam;hiçbir akşam|{Nearly} neredeyse demektir.
+esle|Mesleği yerle eşleştir.|{actor}={theatre};{farmer}={farm};{nurse}={hospital};{waiter}={restaurant}||Kim nerede çalışır?
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Ünitenin özetini oku. Sonra tanıdığın üç kişinin işini ve günlük düzenini anlat.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Meslek;{What do you do? I'm a vet.}|Her zaman;{I live in York.}|Şu sıralar;{I'm staying with my aunt.}|Durum fiili;{I know, I want}|Sıklık;{often, twice a week}|Nasıl bir şey?;{What's it like?}
+anlat: Türkçedeki “-yor” İngilizceye iki ayrı biçimde çevrilir. “Bankada çalışıyor” (sürekli) → {He works in a bank}. “Bugün evde çalışıyor” (geçici) → {He's working at home today}. Çevirmeden önce kendine “Yarın da böyle mi?” diye sor.
+orn: My brother is a waiter, but he's looking for a new job. = Ağabeyim garson ama yeni bir iş arıyor.
+orn: I don't usually eat breakfast, but today I'm really hungry. = Genellikle kahvaltı etmem ama bugün gerçekten açım.
+orn: How often does your grandmother phone you? = Büyükannen seni ne sıklıkta arar?
+orn: What's your new flat like? It's tiny, but I love it. = Yeni dairen nasıl? Minicik ama çok seviyorum.
+kultur: İngilizler yeni tanıştıkları birine maaşını, yaşını ya da kaç kilo olduğunu sormaz. Güvenli konular hava, tatil, yemek ve evcil hayvanlardır. Meslek sorulabilir ama ilk soru olması biraz aceleci görünebilir.
+oku: My neighbour Frank is a train driver. He gets up at four every morning. = Komşum Frank tren makinisti. Her sabah dörtte kalkıyor.
+oku: He loves his job, but he never travels on holiday. "I see enough places from my window," he says. = İşini çok seviyor ama tatilde hiç yolculuk etmiyor. “Penceremden yeterince yer görüyorum” diyor.
+oku: This week he's teaching his granddaughter, Lily, to ride a bike. = Bu hafta torunu Lilyʼye bisiklete binmeyi öğretiyor.
+oku: He walks behind her and says, "Next stop: the red gate! Mind the cat!" = Arkasından yürüyüp “Sonraki durak: kırmızı kapı! Kediye dikkat!” diyor.
+oku: Lily always stops at every tree. "Why?" I ask. "The passengers are getting off!" she says. = Lily her ağaçta duruyor. “Neden?” diye soruyorum. “Yolcular iniyor!” diyor.
+soz: train driver = makinist
+soz: granddaughter = kız torun
+soz: teach = öğretmek
+soz: gate = bahçe kapısı
+soz: Mind the ...! = ... dikkat!
+yanlis: {He is loving his job.}|{He loves his job.}|{Love} durum fiilidir.
+anlat: Yazma görevi: Bir komşunu ya da akrabanı altı cümleyle tanıt: işi, düzeni, bu hafta yaptığı farklı bir şey, sevdiği bir söz.
+[dene]
+sec|“Bugün evde çalışıyor.” hangisidir?|{He's working at home today.}|{He works at home today always.};{He work at home today.};{He's work at home today.}|Geçici durum
+sec|Lily neden her ağaçta duruyor?|makinistlik oynadığı için|yorulduğu için;düştüğü için;yolu bilmediği için|{The passengers are getting off!}
+sirala|“Büyükannen seni ne sıklıkta arar?”|{How often does your grandmother phone you?}|{do}|{Your grandmother} = {she} → {does}
+yaz|“Komşu” sözcüğünü İngilizce yaz.|{neighbour}||{gh} okunmaz.
+dinle|{He's looking for a new job.}|Yeni bir iş arıyor.|Yeni bir işi var.;Yeni işini seviyor.;Yeni işine bakıyor.|{Look for} aramak demektir.
+[test]
+sec|{What's your new teacher like?} neyi sorar?|öğretmenin nasıl biri olduğunu|öğretmenin neyi sevdiğini;öğretmeni sevip sevmediğini;öğretmenin adını|Betimleme ister.
+sirala|“Genellikle kahvaltı etmem.”|{I don't usually eat breakfast.}|{no}|{Don't} + {usually} + fiil
+dinle|{Mind the cat!}|Kediye dikkat!|Kediyi sev!;Kedi benim!;Kedi nerede?|{Mind the ...!} dikkat!
+sec|Yeni tanışılan birine hangisi sorulmaz?|maaşı|hava;tatili;evcil hayvanı|Kültür kutusunda anlatıldı.
+yaz|“Öğretmek” fiilini İngilizce yaz.|{teach}||{ea} ile yazılır.
+sec|Boşluğa ne gelir? {I ___ this song. What's it called?}|{like}|{am liking};{likes};{liking}|Durum fiili yalın kalır.
+sec|Boşluğa ne gelir? {She works ___ a big hospital ___ a doctor.}|{in – as}|{as – in};{for – like};{with – for}|Yer – meslek
+esle|Soruyu yanıtla eşleştir.|{What do you do?}={I'm a chef.};{What are you doing?}={I'm cooking.};{What do you like?}={I like cake.};{What's it like?}={It's hot and noisy.}||Dört benzer soru!
+
+@@
+sec|Boşluğa ne gelir? {I ___ what you mean.}|{understand}|{am understanding};{understands};{understanding}|Durum fiili
+dinle|{She works as a hairdresser.}|Kuaför olarak çalışıyor.|Kuaföre gidiyor.;Kuaför arıyor.;Kuaförü çok seviyor.|{As} olarak demektir.
+sirala|“Haftada iki kez yüzerim.”|{I swim twice a week.}|{times}|Uzun sıklık sözü sona gelir.
+sec|{These days} ne demektir?|bu günlerde|o günlerde;her gün;geçen günlerde|Şu sıraları anlatır.
+yaz|“Asla” sözcüğünü İngilizce yaz.|{never}||{ne-ver}
