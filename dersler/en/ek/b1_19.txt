@@ -1,0 +1,288 @@
+@ 1
+tablo: The whole family of "but"|Word;Followed by|{although, even though};tam tümce|{despite, in spite of};ad ya da {-ing}|{however};virgül ve yeni tümce|{whereas};karşılaştırılan tümce
+tablo: Even though or even if?|Pattern;Is it real?|{Even though it's raining, ...};Evet, şu an yağıyor.|{Even if it rains, ...};Belki yağar, belki yağmaz.
+anlat: İngilizcede tümcenin sonu en güçlü yerdir. {Although it's raining, it's a lovely day} deyince akılda “güzel gün” kalır; tersini söylersen yağmur kalır. Aynı bilgiler, bambaşka bir gün!
+yanlis: {Despite of the rain, we went out.}|{Despite the rain, we went out.}|{despite} yanına {of} almaz
+yanlis: {Despite it was cold, we swam.}|{Although it was cold, we swam.}|Tam tümce: {although}
+soz: even though = -diği hâlde (gerçek)
+soz: even if = -se bile (olası)
+soz: whereas = oysa, ise
+soz: lovely = çok güzel, hoş
+soz: picnic = piknik
+soz: get wet = ıslanmak
+soz: end with = ile bitmek
+orn: Even if it rains, the match will go on. = Yağmur yağsa bile maç sürecek.
+orn: Even though she was tired, she smiled. = Yorgun olduğu hâlde gülümsedi.
+orn: I like tea, whereas my sister prefers coffee. = Ben çayı severim, kız kardeşim ise kahveyi yeğler.
+orn: The story ends with a question. = Öykü bir soruyla bitiyor.
+kon: Joy: Although it's raining, it's a lovely day. = Yağmur yağsa da güzel bir gün.
+kon: Gus: Although it's a lovely day, it's raining. = Güzel bir gün ama yağmur yağıyor.
+kon: Joy: You said the same thing! = Aynı şeyi söyledin!
+kon: Gus: No. Mine ends with rain. = Hayır. Benimki yağmurla bitiyor.
+kon: Joy: Despite the rain, we'll have a picnic. = Yağmura karşın piknik yapacağız.
+kon: Gus: Despite the picnic, we'll get wet. = Pikniğe karşın ıslanacağız.
+kon: Joy: Even if we get wet, we'll laugh. = Islansak bile güleceğiz.
+kon: Gus: ... Even I will laugh. A little. = ... Ben bile gülerim. Biraz.
+[dene]
+sec|{___ it rains, we'll go.} (yağsa bile)|{Even if}|{Even though};{Despite};{However}|olası durum
+sec|Joy ile Gus aynı bilgiyi verdi. Fark neredeydi?|tümcenin sonunda|sözcük sayısında;zamanda;sesin yüksekliğinde|son söz akılda kalır
+[test]
+esle|Bağlacı ardından gelenle eşleştir.|{although}={it was cold};{despite}={the cold};{in spite}={of the cold};{However,}={it was cold.}||Karşın
+sirala|“Yorgun olduğu hâlde gülümsedi.” (kadın)|{Even though she was tired, she smiled.}|{despite}|tam tümce
+sec|{whereas} ne yapar?|iki şeyi karşılaştırır|neden bildirir;zaman bildirir;soru sorar|oysa, ise
+
+@ 2
+tablo: Small sound, big difference|Sound A;Sound B|{ship};{sheep}|{full};{fool}|{cap};{cup}|{hat};{hut}|{live};{leave}
+tablo: Letters that keep quiet|Word;Silent letter|{knee};k|{write};w|{island};s|{climb};b|{castle};t
+anlat: Anlamadığında susma, sor! En işe yarar üç söz: {Could you say that again?} (Bir daha söyler misiniz?), {Could you speak more slowly?} (Daha yavaş konuşur musunuz?), {Did you say “ship” or “sheep”?}
+yanlis: {He speaks with an accent Scottish.}|{He speaks with a Scottish accent.}|Sıfat önde
+yanlis: {Speak more slow, please.}|{Speak more slowly, please.}|Fiili niteler: {-ly}
+soz: ship = gemi|foto/1f6a2
+soz: sheep = koyun|foto/1f411
+soz: silent letter = okunmayan harf
+soz: slowly = yavaşça
+soz: stay = kalmak
+soz: tourist = turist
+soz: castle = şato, kale
+orn: Could you say that again, please? = Bir daha söyler misiniz lütfen?
+orn: The k in “knee” is silent. = “Knee” sözcüğündeki k okunmaz.
+orn: She speaks with a Welsh accent. = Galler aksanıyla konuşuyor.
+orn: Did you say thirteen or thirty? = On üç mü dediniz, otuz mu?
+kon: Tourist: Excuse me, where is the sheep? = Affedersiniz, {the sheep} nerede?
+kon: Sailor: The sheep? On the hill. = Koyun mu? Tepede.
+kon: Tourist: On the hill?! But it leaves at nine! = Tepede mi?! Ama dokuzda kalkıyor!
+kon: Sailor: Sheep don't leave, my friend. They stay and eat. = Koyunlar kalkmaz dostum. Durup otlarlar.
+kon: Tourist: But my ticket says “ship to Orkney”! = Ama biletimde “Orkneyʼe gemi” yazıyor!
+kon: Sailor: Ah, the ship! It's behind you. = Ha, gemi! Arkanızda.
+kon: Tourist: Thank you! And what's that on it? = Teşekkürler! Peki üstündeki ne?
+kon: Sailor: Sheep. = Koyun.
+[dene]
+sec|Turist hangi sözcüğü söylemek istiyordu?|{ship}|{sheep};{shop};{shape}|kısa ünlü
+sec|{island} sözcüğünde hangi harf okunmaz?|s|i;l;d|sessiz harf
+[test]
+esle|Sözcüğü okunmayan harfiyle eşleştir.|{knee}=k;{write}=w;{climb}=b;{castle}=t||Susan harfler
+sirala|“Bir daha söyler misiniz lütfen?”|{Could you say that again, please?}|{tell}|{say that again}
+dinle|{The sheep are on the ship.}|Koyunlar gemide.|Gemiler tepede.;Koyun dükkânda.;Gemi koyda.|{sheep / ship}
+
+@ 3
+tablo: Four more countries|Country;Word|Güney Afrika;{robot} = trafik ışığı|Yeni Zelanda;{jandals} = parmak arası terlik|Kanada;{loonie} = bir dolarlık para|İrlanda;{craic} = eğlence, tatlı sohbet
+tablo: Asking the way|Phrase;Türkçe|{Go straight on.};Dümdüz gidin.|{Turn left at ...};... ʼden sola dönün.|{It's opposite the bank.};Bankanın karşısında.|{You can't miss it!};Görmemeniz olanaksız!
+anlat: Kanadaʼnın {loonie}si adını paranın üstündeki kuştan ({loon}, dalgıçkuşu) alır. İki dolarlık para çıkınca ona ne dediler dersin? {toonie}: {two} + {loonie}!
+yanlis: {Turn to left at the corner.}|{Turn left at the corner.}|{turn left}, {to} yok
+yanlis: {Go straight until the bank.}|{Go straight on as far as the bank.}|Yere kadar: {as far as}
+soz: traffic light = trafik ışığı|foto/1f6a6
+soz: straight on = dümdüz
+soz: opposite = karşısında; karşıt
+soz: corner = köşe
+soz: as far as = -e kadar (yer)
+soz: dangerous = tehlikeli
+soz: driver = sürücü
+orn: Go straight on as far as the bridge. = Köprüye kadar dümdüz gidin.
+orn: Turn left at the corner. = Köşeden sola dönün.
+orn: It's opposite the school. You can't miss it! = Okulun karşısında. Görmemeniz olanaksız!
+orn: Is it dangerous to swim here? = Burada yüzmek tehlikeli mi?
+kon: Driver: Go straight on and turn left at the robot. = Dümdüz git, {robot}tan sola dön.
+kon: Kim: At the what? = Neyden?
+kon: Driver: At the robot. It's red now. = {Robot}tan. Şimdi kırmızı.
+kon: Kim: A red robot? Is it dangerous? = Kırmızı bir robot mu? Tehlikeli mi?
+kon: Driver: Only if you don't stop. = Yalnız durmazsan.
+kon: Kim: I can't see any robots. I can only see a traffic light. = Robot falan göremiyorum. Yalnız bir trafik ışığı görüyorum.
+kon: Driver: That's the robot! = Robot o işte!
+kon: Kim: Does it know? = Kendisinin haberi var mı?
+[dene]
+sec|Güney Afrikaʼda {robot} ne demek olabilir?|trafik ışığı|sürücü;köprü;otobüs|kırmızı, durursun
+sec|“Köşeden sola dönün.” hangisidir?|{Turn left at the corner.}|{Turn to left at the corner.};{Turn the left corner.};{Left turn to corner.}|{turn left}
+[test]
+esle|Sözcüğü ülkesiyle eşleştir.|{robot}=Güney Afrika;{jandals}=Yeni Zelanda;{loonie}=Kanada;{craic}=İrlanda||Dünyanın sözcükleri
+sirala|“Köprüye kadar dümdüz gidin.”|{Go straight on as far as the bridge.}|{until}|yer: {as far as}
+sec|{You can't miss it!} ne demektir?|Mutlaka görürsünüz.|Onu özleyemezsiniz.;Kaçırdınız.;Orayı bilmiyorum.|yol tarifi
+
+@ 4
+tablo: Disagree and stay friends|Step;Phrase|dinledim;{I see your point.}|ama;{That's true. However, ...}|başka türlü;{Let me put it another way.}|örnek iste;{Could you give me an example?}|uzlaş;{Let's agree to disagree.}
+anlat: {Let's agree to disagree} (anlaşamadığımız konusunda anlaşalım) İngilizcenin en kibar son sözüdür. Tartışmayı bitirir, arkadaşlığı değil.
+yanlis: {I'm not agree.}|{I don't agree.}|{agree} fiildir
+soz: point = nokta; düşünce, kanıt
+soz: put it another way = başka türlü söylemek
+soz: agree to disagree = farklı düşünmeyi kabul etmek
+soz: miss = özlemek; kaçırmak
+soz: spell = harflemek, yazılışını söylemek
+soz: just = yalnızca; tam
+soz: fine = peki; iyi
+orn: I see your point, but I don't agree. = Ne demek istediğini anlıyorum ama katılmıyorum.
+orn: Let me put it another way. = Başka türlü söyleyeyim.
+orn: How do you spell your name? = Adın nasıl yazılıyor?
+orn: I'll miss you! = Seni özleyeceğim!
+kon: Ravi: Should we write “colour” or “color” in our project? = Projemizde {“colour”} mı yazalım, {“color”} mı?
+kon: Holly: “Colour”, of course. = Elbette {“colour”}.
+kon: Ravi: Why? What does the U do? = Neden? O {U} ne iş yapıyor?
+kon: Holly: Nothing. It just sits there. = Hiçbir şey. Öylece oturuyor.
+kon: Ravi: Like my brother on Sundays. = Pazarları ağabeyim gibi.
+kon: Holly: Exactly. But if he weren't there, you would miss him. = Aynen. Ama orada olmasa onu özlerdin.
+kon: Ravi: ... Fine. Keep the U. = ... Peki. {U} kalsın.
+[dene]
+sec|{I see your point} ne demektir?|Ne dediğini anlıyorum.|Kalemini görüyorum.;Sana katılıyorum.;Puanın yüksek.|{point}
+sec|Holly {U} harfini nasıl savundu?|Raviʼnin ağabeyine benzeterek|kural kitabı göstererek;susarak;oylama yaparak|benzetme
+[test]
+esle|Kalıbı işiyle eşleştir.|{I see your point.}=dinledim;{However, ...}=karşı çıkma;{Could you give me an example?}=örnek isteme;{Let's agree to disagree.}=barış||Kibar tartışma
+sirala|“Başka türlü söyleyeyim.”|{Let me put it another way.}|{other}|{another} + tekil
+sec|“Katılmıyorum.” hangisidir?|{I don't agree.}|{I'm not agree.};{I not agree.};{I disagreeing.}|{agree} fiildir
+
+@ 5
+tablo: Türkçe nezaket, İngilizce yakını|Türkçe;Closest English|Geçmiş olsun;{Get well soon!}|Eline sağlık;{That was delicious!}|Hayırlı olsun;{Good luck with it!}|Kolay gelsin;(yok!)
+anlat: “Closest” en yakın demektir, aynı değil. {Get well soon} yalnız hastaya söylenir; “Geçmiş olsun” ise kazada, sınavda, taşınmada bile olur. Peki Denizʼin sözcüğüne ne oldu? (ders için yazıldı)
+oku: A year later Deniz got four messages on the same day. = Bir yıl sonra Denizʼe aynı gün dört ileti geldi.
+oku: Isla wrote: “My gran was baking, so I told her your words. She stopped and smiled at me.” = Isla yazmıştı: “Ninem fırında bir şeyler pişiriyordu, ona senin sözlerini söyledim. Durdu ve bana gülümsedi.”
+oku: Arjun wrote: “I said it to the man who repairs our road. Now he waves at me every morning.” = Arjun yazmıştı: “Yolumuzu onaran adama söyledim. Şimdi her sabah bana el sallıyor.”
+oku: Zoe wrote: “Our teacher was marking eighty tests. Now it's on the classroom door.” = Zoe yazmıştı: “Öğretmenimiz seksen sınav kâğıdı okuyordu. Şimdi o söz sınıfın kapısında.”
+oku: The last message was from a stranger in Canada. “Are you the boy with the kind words?” = Son ileti Kanadaʼdan, tanımadığı birindendi. “Güzel sözlü çocuk sen misin?”
+oku: Deniz was studying for an exam that night. He was tired. = Deniz o gece bir sınava çalışıyordu. Yorgundu.
+oku: “Although my English isn't perfect,” he wrote back, “one of my words is travelling.” = “İngilizcem kusursuz olmasa da,” diye yanıtladı, “sözcüklerimden biri yolculuk ediyor.”
+oku: A minute later the answer came: “Kolay gelsin, Deniz.” = Bir dakika sonra yanıt geldi: “Kolay gelsin, Deniz.”
+soz: message = ileti, mesaj
+soz: bake = fırında pişirmek
+soz: wave = el sallamak; dalga
+soz: mark = (sınav) okumak, puanlamak
+soz: stranger = tanımadık kişi
+soz: perfect = kusursuz
+soz: closest = en yakın
+yanlis: {the man which repairs our road}|{the man who repairs our road}|İnsan için {who}
+yanlis: {My english is not perfect.}|{My English is not perfect.}|Dil adı büyük harfle
+orn: She waved at us from the window. = Pencereden bize el salladı.
+orn: Never open the door to a stranger. = Tanımadığın birine kapıyı asla açma.
+orn: Nobody is perfect. = Kimse kusursuz değildir.
+[dene]
+sec|Son iletiyi kim, neden yazdı?|Çalışan Denizʼe söz geri döndü.|Isla şaka yaptı.;Öğretmen ödev verdi.;Annesi uyumasını istedi.|söz sahibine döndü
+sec|“Yolu onaran adam” hangisidir?|{the man who repairs the road}|{the man which repairs the road};{the man repairs the road who};{the man whose repairs the road}|{who}
+[test]
+sirala|“Pencereden bize el salladı.” (kadın)|{She waved at us from the window.}|{to}|{wave at}
+sec|{marking tests} ne demektir?|sınav kâğıdı okumak|sınava girmek;sınav hazırlamak;sınavı saklamak|{mark}
+dinle|{Nobody is perfect.}|Kimse kusursuz değildir.|Herkes mükemmeldir.;Hiçbir şey bitmedi.;Kimse gelmedi.|{perfect}
+
+@ 6
+tablo: How sailors say it|Written;Spoken at sea|{33};{three three}|{9:33};{zero nine three three}|soru;{Question. What is your position?}|uyarı;{Warning. There is ice ahead.}
+anlat: Denizciler neden önce {Question} ya da {Warning} der? Çünkü gürültülü telsizde ilk sözcük dinleyeni hazırlar: “Şimdi bana soru geliyor.” Kısa, açık, tek anlamlı: Az sözcük, çok güven!
+yanlis: {Repeat again, please.}|{Say again, please.}|{repeat} zaten “yinele” demek
+soz: position = konum
+soz: warning = uyarı
+soz: intention = niyet
+soz: ahead = ileride, önde
+soz: whale = balina|foto/1f40b
+soz: captain = kaptan
+soz: radio = telsiz; radyo|foto/1f4fb
+soz: clear = açık, anlaşılır
+orn: There is a rock ahead. = İleride bir kaya var.
+orn: The message was short and clear. = İleti kısa ve açıktı.
+orn: What is your position? = Konumunuz nedir?
+orn: Say again, please. I can't hear you. = Yineleyin lütfen. Sizi duyamıyorum.
+kultur: Her ülkeden denizci birbirini anlasın diye 1983ʼte dilbilimcilerle denizciler {Seaspeak}ʼi hazırladı: sözcükleri sayılı, kuralları açık, telsize göre biçilmiş bir İngilizce. Tümceler {question, warning, intention} gibi bir işaret sözcüğüyle başlar. Bugün denizlerde onun geliştirilmiş biçimi kullanılıyor.
+kon: Blue Star: Question. What is your position? = Soru. Konumunuz nedir?
+kon: Red Moon: Answer. I am near the island. = Yanıt. Adanın yakınındayım.
+kon: Blue Star: Warning. There is a whale ahead of you. = Uyarı. Önünüzde bir balina var.
+kon: Red Moon: Question. How big is it? = Soru. Ne kadar büyük?
+kon: Blue Star: Answer. It is bigger than you. = Yanıt. Sizden büyük.
+kon: Red Moon: Intention. I will wait. = Niyet. Bekleyeceğim.
+kon: Blue Star: Information. The whale is singing. = Bilgi. Balina şarkı söylüyor.
+kon: Red Moon: Intention. I will listen. = Niyet. Dinleyeceğim.
+[dene]
+sec|Denizciler 33 sayısını nasıl söyler?|{three three}|{thirty-three};{double three};{three and three}|tek tek
+sec|{Seaspeak} neden az sözcüklüdür?|Yanlış anlamayı önlemek için|Denizciler tembel olduğu için;Kâğıt az olduğu için;Şarkı söylemek için|güvenlik
+[test]
+esle|İşaret sözcüğünü eşleştir.|{Question}=soru;{Warning}=uyarı;{Information}=bilgi;{Intention}=niyet||Seaspeak
+sirala|“İleti kısa ve açıktı.”|{The message was short and clear.}|{long}|{clear} açık
+sec|Red Moon sonunda ne yapmaya karar verdi?|dinlemeye|kaçmaya;yaklaşmaya;uyumaya|{I will listen.}
+
+@ 7|Dinleme|The end of the bread
+anlat: Bir radyo programı küçücük bir soru soruyor: Ekmeğin ucuna ne dersiniz? Önce metne bakmadan dinle: Kim ne diyor ve kazanan kim?
+kon: Host: Welcome to Word of the Week! Today's question: What do you call the end of the bread? = Haftanın Sözcüğüʼne hoş geldiniz! Bugünkü soru: Ekmeğin ucuna ne dersiniz?
+kon: Host: Morag from Scotland, good morning! = İskoçyaʼdan Morag, günaydın!
+kon: Morag: Morning! We call it the heel. = Günaydın! Biz {the heel} deriz.
+kon: Host: The heel? Like the back of a foot? = Topuk mu? Ayağın arkası gibi?
+kon: Morag: Aye. And my father always gets it. = Evet. Onu hep babam alır.
+kon: Host: Gwen from Wales? = Gallerʼden Gwen?
+kon: Gwen: We say the crust. Nobody eats it, so the ducks are very fat. = Biz {the crust} deriz. Kimse yemez, o yüzden ördekler çok şişman.
+kon: Host: Bruce from Australia! = Avustralyaʼdan Bruce!
+kon: Bruce: G'day! We call it the end. = Selam! Biz ona “son” deriz.
+kon: Host: Just “the end”? = Yalnızca “son” mu?
+kon: Bruce: Yeah. We're busy. = Evet. İşimiz var.
+kon: Host: And our last caller, Leyla from Izmir. = Ve son arayanımız, İzmirʼden Leyla.
+kon: Leyla: My grandmother called it “the baker's kiss”. = Büyükannem ona “fırıncının öpücüğü” derdi.
+kon: Host: Is that a Turkish word? = Bu Türkçe bir söz mü?
+kon: Leyla: No. It's a word from our kitchen. = Hayır. Bizim mutfağın sözü.
+kon: Host: ... Ladies and gentlemen, we have a winner. = ... Bayanlar baylar, kazananımız belli oldu.
+soz: heel = topuk; (ekmeğin) ucu
+soz: crust = kabuk (ekmek)
+soz: fat = şişman; yağ
+soz: caller = telefonla arayan
+soz: kiss = öpücük; öpmek
+soz: baker = fırıncı
+soz: winner = kazanan
+soz: slice = dilim
+tablo: One slice, four names|Who?;Word|{Morag};{the heel}|{Gwen};{the crust}|{Bruce};{the end}|{Leyla};{the baker's kiss}
+anlat: En küçük lehçe tek bir evde konuşulur! Her ailenin, dışarıda kimsenin anlamadığı sözcükleri vardır. Dinleme ipucu: {call} (demek, adlandırmak) duyunca hemen ardından gelen sözcüğü yakala: aradığın odur.
+yanlis: {We call it as the heel.}|{We call it the heel.}|{call} + nesne + ad, {as} yok
+yanlis: {Nobody doesn't eat it.}|{Nobody eats it.}|{nobody} zaten olumsuz
+orn: Would you like a slice of bread? = Bir dilim ekmek ister misin?
+orn: We call our dog Professor. = Köpeğimize “Profesör” deriz.
+[dene]
+sec|Leylaʼnın sözü neden kazandı?|Bir ailenin sevgisini taşıyordu.|En kısasıydı.;Türkçeydi.;En eskisiydi.|{a word from our kitchen}
+sec|Gwenʼe göre ördekler neden şişman?|Ekmek uçlarını onlar yiyor.|Çok uyuyorlar.;Fırıncı besliyor.;Uçamıyorlar.|{Nobody eats it}
+dinle|{We call it the heel.}|Biz ona topuk deriz.|Topuğum acıyor.;Topuklu ayakkabı aldık.;Onu arkadan çağırdık.|{call}
+sirala|“Bir dilim ekmek ister misin?”|{Would you like a slice of bread?}|{breads}|{bread} sayılmaz
+yaz|“Fırıncı” sözcüğünü İngilizce yaz.|{baker}||{bak-er}
+[test]
+sec|Bruce neden kısa konuştu?|{We're busy.}|{He is shy.};{He is asleep.};{He hates bread.}|“İşimiz var.”
+esle|Kişiyi sözüyle eşleştir.|{Morag}={the heel};{Gwen}={the crust};{Bruce}={the end};{Leyla}={the baker's kiss}||Ekmeğin ucu
+dinle|{My grandmother called it the baker's kiss.}|Büyükannem ona fırıncının öpücüğü derdi.|Büyükannem fırıncıyı öptü.;Büyükannem fırıncıyı çağırdı.;Fırıncı büyükannemi aradı.|{called it}
+sirala|“Onu hiç kimse yemez.”|{Nobody ever eats it.}|{doesn't}|{nobody} olumsuz
+yaz|“Kazanan” sözcüğünü İngilizce yaz.|{winner}||{win}, sonra çift n
+sec|{Aye} ne demektir?|evet|hayır;belki;merhaba|İskoçya
+sec|{a word from our kitchen} ne anlatır?|aile içi söz|yemek adı;yabancı sözcük;reklam|en küçük lehçe
+sec|“Köpeğimize Profesör deriz.” hangisidir?|{We call our dog Professor.}|{We call our dog as Professor.};{We say our dog Professor.};{We call to Professor our dog.}|{call}
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özeti oku. Sonra ailenizin yalnızca evde kullandığı bir sözü İngilizce iki tümceyle açıkla.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Gerçek karşıtlık;{even though}|Olası karşıtlık;{even if}|Oysa;{whereas}|Yol tarifi;{turn left at ...}|Adlandırmak;{We call it ...}|Kibarca;{I see your point}|Yinele;{Say again, please.}
+anlat: Çeviri tuzağı: “Yabancı” üç sözcüktür. “Yabancı dil” {a foreign language}, “Tanımadığım biri, yabancı” {a stranger}, “tuhaf” {strange}. {a strange man} tuhaf bir adamdır, yabancı bir adam değil!
+yanlis: “Yabancı dil” = {a stranger language}|“Yabancı dil” = {a foreign language}|başka ülke: {foreign}
+orn: How many foreign languages do you speak? = Kaç yabancı dil konuşuyorsun?
+orn: A stranger helped me find the way. = Tanımadığım biri yolu bulmama yardım etti.
+orn: Even if you make mistakes, keep talking. = Yanlış yapsan bile konuşmayı sürdür.
+kultur: “Hello” sözcüğünün parlaması telefona borçlu! İlk yıllarda telefonu açınca ne denecek, kimse bilmiyordu. Alexander Graham Bell denizcilerin “Ahoy!” sözünü yeğliyordu, Thomas Edison ise “Hello!”yu önerdi. Hangisinin kazandığını biliyorsun.
+oku: The mountain with an accent = Aksanlı dağ
+oku: There is a mountain in the north where the echo has an accent. = Kuzeyde, yankısının aksanı olan bir dağ vardır.
+oku: Shout “Hello!” and it answers, a little later and a little warmer. = “Merhaba!” diye bağır, biraz daha geç ve biraz daha sıcak yanıtlar.
+oku: Scientists came with machines and said it was impossible. = Bilim insanları aygıtlarla geldi ve bunun olanaksız olduğunu söyledi.
+oku: An old shepherd laughed. “People have shouted here for a thousand years,” she said. “The mountain has learned from all of them.” = Yaşlı bir çoban güldü. “İnsanlar burada bin yıldır bağırıyor,” dedi. “Dağ hepsinden öğrendi.”
+oku: A boy from far away shouted in his own language. The mountain was silent for a moment. = Uzaklardan gelen bir çocuk kendi dilinde bağırdı. Dağ bir an sustu.
+oku: Then it answered, slowly and carefully, like a good student. = Sonra yavaş ve özenli, iyi bir öğrenci gibi yanıtladı.
+oku: “It's practising,” said the shepherd. “Come back next year.” = “Alıştırma yapıyor,” dedi çoban. “Seneye yine gel.”
+soz: echo = yankı
+soz: north = kuzey
+soz: scientist = bilim insanı
+soz: machine = makine, aygıt
+soz: shepherd = çoban
+soz: foreign = yabancı (ülke, dil)
+soz: for a moment = bir an
+anlat: Yazma görevi: Çocuk bir yıl sonra geri döner. Dağ ona ne der? Altı tümceyle yaz; içinde bir {even though} ve bir {whereas} olsun.
+[dene]
+sec|Dağın aksanı nereden geliyordu?|bin yıldır bağıran insanlardan|rüzgârdan;aygıtlardan;kardan|{has learned from all of them}
+sec|{a strange man} ne demektir?|tuhaf bir adam|yabancı ülkeden adam;güçlü adam;tanıdık adam|{strange} tuhaf
+sirala|“Kaç yabancı dil konuşuyorsun?”|{How many foreign languages do you speak?}|{much}|{languages} sayılır
+yaz|“Yankı” sözcüğünü İngilizce yaz.|{echo}||{ech-o}
+dinle|{The mountain was silent for a moment.}|Dağ bir an sustu.|Dağ hiç susmadı.;Dağda sessizlik yasaktı.;Dağ bir an sallandı.|{for a moment}
+[test]
+sec|{like a good student} dağı nasıl gösterir?|öğrenmeye istekli|korkunç;öfkeli;yorgun|kişileştirme
+sirala|“Tanımadığım biri yolu bulmama yardım etti.”|{A stranger helped me find the way.}|{strange}|{stranger} kişi
+dinle|{Even if you make mistakes, keep talking.}|Yanlış yapsan bile konuşmayı sürdür.|Yanlış yapınca susarsın.;Konuşurken yanlış yapma.;Yanlışını söyle ve git.|{even if}
+sec|Boşluğa ne gelir? {I love winter, ___ he loves summer.}|{whereas}|{despite};{even if};{in spite}|karşılaştırma
+yaz|“Trafik ışığı”nın ilk sözcüğünü İngilizce yaz.|{traffic}||{traf-fic}
+sec|Bell telefonda ne denmesini istiyordu?|{Ahoy!}|{Hello!};{Goodbye!};{Yes?}|denizci sözü
+esle|İki yarıyı birleştir.|{Despite}={the rain};{Even if}={it rains};{Turn left}={at the corner};{We call it}={the heel}||Ünitenin kalıpları
+sec|{Could you speak more ___?}|{slowly}|{slow};{slowness};{slower than}|fiili niteler
+
+@@
+sec|{___ it was late, she kept working.}|{Even though}|{Despite};{However};{In spite}|tam tümce
+dinle|{There is a rock ahead.}|İleride bir kaya var.|Başımda bir taş var.;Kaya geride kaldı.;Kayaya tırmandık.|{ahead}
+sirala|“Okulun karşısında bir banka var.”|{There is a bank opposite the school.}|{of}|{opposite} + ad
+sec|“Ne demek istediğini anlıyorum ama ...” hangisidir?|{I see your point, but ...}|{I look your point, but ...};{I agree to you, but ...};{I see you point, but ...}|kibar karşı çıkış
+yaz|“Koyun” sözcüğünü İngilizce yaz.|{sheep}||çoğulu da {sheep}

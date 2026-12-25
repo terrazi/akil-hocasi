@@ -1,0 +1,288 @@
+@ 1
+tablo: Üç dizi, tek bakışta|Dizi;Yapan;Nesne|1;{ბავშვი};{წერილს}|2;{ბავშვმა};{წერილი}|3;{ბავშვს};{წერილი}
+tablo: Bir fiil, altı yüz: çizmek|Zaman;Biçim|şimdi;{ხატავს}|süren geçmiş;{ხატავდა}|gelecek;{დახატავს}|biten geçmiş;{დახატა}|istek;{უნდა დახატოს}|duyulan geçmiş;{დაუხატავს}
+anlat: Şapka kuralı: Yapan, her dizide şapka değiştirir (yok, {-მა}, {-ს}). Nesne ise yalnız birinci dizide şapkalıdır. Şapkalara bakarak zamanı, zamana bakarak şapkayı bulursun!
+yanlis: {ბავშვმა წერილს წერს.}|{ბავშვი წერილს წერს.}|1. dizi: yapan yalın
+yanlis: {ბავშვმა წერილი დაუწერია.}|{ბავშვს წერილი დაუწერია.}|3. dizi: yapan {-ს}
+soz: სერია = dizi
+soz: რეჟისორი = yönetmen
+soz: უქუდოდ = şapkasız
+soz: ახურავს = başında (şapka) var
+soz: ეკუთვნის = -e ait
+soz: როლი = rol
+soz: დაუხატავს = çizmiş
+orn: მხატვარს ეს სურათი ღამით დაუხატავს. = Ressam bu resmi gece çizmiş.
+orn: მხატვარმა მთვარე დახატა. = Ressam ayı çizdi.
+orn: მხატვარი მთვარეს ხატავს. = Ressam ayı çiziyor.
+orn: მხატვარმა ზღვაც უნდა დახატოს! = Ressam denizi de çizmeli!
+kon: რეჟისორი: პირველი სერია! „ბავშვი წერილს წერს“. = Birinci dizi! “Çocuk mektup yazıyor.”
+kon: ბავშვი: ქუდი მჭირდება? = Bana şapka gerek mi?
+kon: რეჟისორი: არა, პირველ სერიაში შენ უქუდოდ ხარ. = Hayır, birinci dizide sen şapkasızsın.
+kon: რეჟისორი: მეორე სერია! „ბავშვმა წერილი დაწერა“. = İkinci dizi! “Çocuk mektup yazdı.”
+kon: ბავშვი: აჰა! „მა“ ჩემი ქუდია! = Ha! {„მა“} benim şapkam!
+kon: რეჟისორი: მესამე სერია! „ბავშვს წერილი დაუწერია“. = Üçüncü dizi! “Çocuk mektup yazmış.”
+kon: ბავშვი: რამდენი ქუდი მაქვს! და წერილს? = Ne çok şapkam var! Ya mektubun?
+kon: რეჟისორი: წერილს ქუდი მხოლოდ პირველ სერიაში ახურავს. = Mektubun yalnız birinci dizide şapkası var.
+[dene]
+sec|{___ სურათი დაუხატავს.}|{მხატვარს}|{მხატვარი};{მხატვარმა};{მხატვრის}|3. dizi: {-ს}
+sec|Nesne hangi dizide {-ს} alır?|yalnız birincide|yalnız ikincide;her üçünde;hiçbirinde|{წერილს წერს}
+[test]
+esle|Yapanı fiiliyle eşleştir.|{ბავშვი}={ხატავს};{ბავშვმა}={დახატა};{ბავშვს}={დაუხატავს};{ბავშვებმა}={დახატეს}||Şapkalar
+sirala|“Ressam denizi de çizmeli.”|{მხატვარმა ზღვაც უნდა დახატოს.}|{მხატვარი}|istek: 2. dizi, {-მა}
+sec|{დაუხატავს} neyi anlatır?|sonradan öğrenilen geçmişi|şu anı;geleceği;buyruğu|çizmiş
+
+@ 2
+tablo: Beş “hayır”|Sözcük;Anlamı|{არ};-mez (istemiyor ya da olmuyor)|{ვერ};-amaz (gücü yetmiyor)|{ნუ};yapma!|{აღარ};artık -mez|{ჯერ არ};henüz -medi
+tablo: Kimi mi tanıyorum, neyi mi biliyorum?|Fiil;Örnek|{ვიცი} (bilgi);{ვიცი, სად ცხოვრობს.}|{ვიცნობ} (kişi);{ანას კარგად ვიცნობ.}
+anlat: Kural dışı bir sevimlilik: Gürcücede araba “canlı” sayılır! {მანქანა მყავს} (arabam var) denir, {მაქვს} değil. Çünkü seni taşır, tıpkı at gibi: {ცხენი მყავს}.
+yanlis: {მე ანას ვიცი.}|{მე ანას ვიცნობ.}|Kişiyi tanımak: {ვიცნობ}
+yanlis: {მანქანა მაქვს.}|{მანქანა მყავს.}|Araba da {მყავს} ister
+soz: ვიცნობ = tanıyorum
+soz: აღარ = artık değil
+soz: ჯერ არ = henüz değil
+soz: მანქანა = araba|foto/1f697
+soz: ცოცხალი = canlı
+soz: ყვირის = bağırıyor
+soz: კვდება = ölüyor
+soz: მაინც = yine de
+orn: ჯერ არ დამიმთავრებია. = Henüz bitirmedim.
+orn: ის აქ აღარ ცხოვრობს. = O artık burada yaşamıyor.
+orn: ვიცი, სად არის გასაღები. = Anahtarın nerede olduğunu biliyorum.
+orn: ამ ქალს არ ვიცნობ. = Bu kadını tanımıyorum.
+kon: ჯემი: მე სამი მეგობრები მაქვს. = Üç “arkadaşlarım” var.
+kon: ნინო: სამი მეგობარი! და „მაქვს“ კი არა, „მყავს“. = Üç arkadaş! Hem de {„მაქვს“} değil, {„მყავს“}.
+kon: ჯემი: კარგი. მყავს სამი მეგობარი და მყავს ერთი ტელეფონი. = Peki. Üç arkadaşım var ve bir telefonum “var”.
+kon: ნინო: ტელეფონი ცოცხალია?! = Telefon canlı mı?!
+kon: ჯემი: დილით ყვირის, საღამოს კვდება. = Sabah bağırıyor, akşam ölüyor.
+kon: ნინო: ... მაინც „მაქვს“! = ... Yine de {„მაქვს“}!
+kon: ჯემი: და მანქანა? = Ya araba?
+kon: ნინო: მანქანა – „მყავს“. ნუ მკითხავ, რატომ! = Araba: {„მყავს“}. Nedenini sorma!
+[dene]
+sec|“Henüz gelmedi.” hangisidir?|{ჯერ არ მოსულა.}|{აღარ მოვა.};{ნუ მოდის.};{ვერ წავიდა.}|{ჯერ არ}
+sec|{მანქანა ___.} (Arabam var.)|{მყავს}|{მაქვს};{მიყვარს};{ვარ}|canlı gibi
+[test]
+esle|Olumsuzu anlamıyla eşleştir.|{ვერ}=gücü yetmiyor;{ნუ}=yapma;{აღარ}=artık değil;{ჯერ არ}=henüz değil||Beş “hayır”
+sirala|“O artık burada yaşamıyor.”|{ის აქ აღარ ცხოვრობს.}|{ნუ}|artık değil: {აღარ}
+sec|{ანას ვიცნობ} ne demektir?|Anaʼyı tanıyorum.|Anaʼyı biliyorum, nerede oturur.;Anaʼyı arıyorum.;Ana beni tanıyor.|kişi: {ვიცნობ}
+
+@ 3
+tablo: Üç yeni ağaç|Eylem;Yapan;Araç ya da yer|{თამაში};{მოთამაშე};{სათამაშო}|{სწავლა};{მოსწავლე};{სასწავლებელი}|{ფრენა};{მფრინავი};{საფრენი}
+tablo: Sözcüklerin arkadaşları|Gürcüce;Türkçe|{გადაწყვეტილებას იღებს};karar alıyor|{პირობას ასრულებს};sözünü tutuyor|{შეცდომას უშვებს};hata yapıyor|{ყურადღებას აქცევს};dikkat ediyor
+anlat: {სა-...-ო} “için olan” der: {სათამაშო} (oynamak için → oyuncak), {სასმელი} (içmek için → içecek), {საბავშვო} (çocuk için). Ama dikkat: {საჭმელი} hem “yiyecek” hem “yenecek şey”dir!
+yanlis: {შეცდომა გავაკეთე.}|{შეცდომა დავუშვი.}|Hata “yapılmaz”, salıverilir!
+yanlis: {გადაწყვეტილება გავაკეთე.}|{გადაწყვეტილება მივიღე.}|Karar “alınır”
+soz: მოთამაშე = oyuncu
+soz: სათამაშო = oyuncak
+soz: მფრინავი = pilot, uçan
+soz: სასწავლებელი = okul, eğitim kurumu
+soz: გადაწყვეტილება = karar
+soz: შეცდომა = hata
+soz: პირობა = söz, vaat; koşul
+soz: საბავშვო = çocuklar için
+orn: ყველა უშვებს შეცდომას. = Herkes hata yapar.
+orn: ძნელი გადაწყვეტილება მივიღე. = Zor bir karar aldım.
+orn: პირობა უნდა შევასრულო. = Sözümü tutmalıyım.
+orn: ეს საბავშვო წიგნია, მაგრამ მეც მიყვარს. = Bu bir çocuk kitabı ama ben de severim.
+kon: ნიკა: „მფრინავი“ ვინ არის? = {„მფრინავი“} kimdir?
+kon: ლილე: ის, ვინც ფრინავს. = Uçan kişidir.
+kon: ნიკა: ესე იგი ჩიტიც მფრინავია! = Demek ki kuş da pilot!
+kon: ლილე: ჰმ. და „მძინარე“? = Hım. Ya {„მძინარე“}?
+kon: ნიკა: ის, ვისაც სძინავს. ეს ბაბუაა. = Uyuyan kişi. O, dedemdir.
+kon: ლილე: „მჭამელი“? = {„მჭამელი“}?
+kon: ნიკა: ის, ვინც ჭამს. ეს შენ ხარ! = Yiyen kişi. O, sensin!
+kon: ლილე: და „მომთმენი“? ის, ვინც ითმენს. ეს მე ვარ, როცა შენთან ვთამაშობ! = Ya {„მომთმენი“}? Sabreden. O da benim, seninle oynarken!
+soz: მომთმენი = sabırlı
+[dene]
+sec|“Hata yaptım.” hangisidir?|{შეცდომა დავუშვი.}|{შეცდომა გავაკეთე.};{შეცდომა მივიღე.};{შეცდომა შევასრულე.}|eşdizim
+sec|{სათამაშო} neden “oyuncak” demektir?|oynamak için olduğundan|oynayan kişi olduğundan;oynanmadığından;oyun bittiğinden|{სა-...-ო}
+[test]
+esle|Sözcük arkadaşlarını bul.|{გადაწყვეტილებას}={იღებს};{პირობას}={ასრულებს};{შეცდომას}={უშვებს};{ყურადღებას}={აქცევს}||Eşdizim
+sirala|“Zor bir karar aldım.”|{ძნელი გადაწყვეტილება მივიღე.}|{გავაკეთე}|karar + {მიღება}
+sec|{მომთმენი} nasıl bir kişidir?|sabırlı|uykucu;obur;uçan|{ითმენს} sabrediyor
+
+@ 4
+tablo: Sorular gelince|Durum;Kalıp|zaman kazan;{კარგი შეკითხვაა!}|bilmiyorsan;{ზუსტად არ ვიცი, მაგრამ ვნახავ.}|duymadıysan;{შეგიძლიათ, გაიმეოროთ?}|sonraya;{ამას მოგვიანებით დავუბრუნდები.}
+anlat: “Bilmiyorum” demek sunumu bozmaz, uydurmak bozar! {ზუსტად არ ვიცი, მაგრამ ვნახავ} (tam bilmiyorum ama bakarım) dinleyenin güvenini kazanır.
+yanlis: {დღეს მინდა ვისაუბრებ.}|{დღეს მინდა ვისაუბრო.}|{მინდა} + istek
+soz: მოხსენება = sunum, bildiri
+soz: მოგვიანებით = daha sonra
+soz: გაიმეოროთ = yineleyesiniz
+soz: ზუსტად = tam olarak
+soz: ხმამაღლა = yüksek sesle
+soz: გაჩუმდა = sustu
+soz: ბრწყინვალე = parlak, olağanüstü
+orn: უფრო ხმამაღლა, გთხოვთ! = Daha yüksek sesle lütfen!
+orn: შეგიძლიათ, გაიმეოროთ? = Yineleyebilir misiniz?
+orn: ამას მოგვიანებით დავუბრუნდები. = Buna daha sonra döneceğim.
+orn: ზუსტად არ ვიცი, მაგრამ ვნახავ. = Tam bilmiyorum ama bakacağım.
+kon: ლანა: მოგესალმებით! ჩემი თემაა სიჩუმე. = Merhaba! Konum: sessizlik.
+kon: ბექა: ვერ გვესმის! = Duyamıyoruz!
+kon: ლანა: ჩემი თემაა სიჩუმე. = Konum sessizlik.
+kon: ბექა: უფრო ხმამაღლა! = Daha yüksek sesle!
+kon: ლანა: სიჩუმე! = Sessizlik!
+kon: მასწავლებელი: ბრწყინვალე! ყველა გაჩუმდა. = Olağanüstü! Herkes sustu.
+kon: ლანა: დაბოლოს: ეს იყო ჩემი მოხსენება. გმადლობთ! = Son olarak: Sunumum buydu. Teşekkürler!
+[dene]
+sec|Yanıtı bilmediğin soruya ne dersin?|{ზუსტად არ ვიცი, მაგრამ ვნახავ.}|{გაჩუმდი!};{უფრო ხმამაღლა!};{მოხსენება დამთავრდა.}|dürüst ve kibar
+sec|Lana konusunu nasıl “gösterdi”?|Herkesi susturarak|Resim çizerek;Şarkı söyleyerek;Kitap okuyarak|{ყველა გაჩუმდა}
+[test]
+esle|Durumu kalıbıyla eşleştir.|duymadım={შეგიძლიათ, გაიმეოროთ?};bilmiyorum={ზუსტად არ ვიცი};sonra={მოგვიანებით};övgü={ბრწყინვალე!}||Sunum
+sirala|“Buna daha sonra döneceğim.”|{ამას მოგვიანებით დავუბრუნდები.}|{ახლა}|erteleme
+sec|{ხმამაღლა} nasıl demektir?|yüksek sesle|sessizce;yavaşça;güzelce|{ხმა} + {მაღლა}
+
+@ 5
+tablo: Hayvanlar Gürcüce ne der?|Hayvan;Sesi|horoz;{ყიყლიყო!}|köpek;{ჰავ-ჰავ!}|kedi;{მიაუ!}|inek;{მუუ!}
+anlat: Yansıma sözcükler de çevrilir! Türk horozu “ü-ürü-üü” der, Gürcü horozu {ყიყლიყო}. Çevirmen horozun değil, okurun kulağını düşünür.
+anlat: Kurt kuyuda kalmıştı ... Masalın devamını da bu ders için yazdık:
+oku: მგელი მთელი დღე ცივ ჭაში იჯდა. = Kurt bütün gün soğuk kuyuda oturmuş.
+oku: საღამოს ცაზე ისევ მთვარე გამოჩნდა. = Akşam gökte ay yine görünmüş.
+oku: „აჰა, ყველი ზემოთ ყოფილა!“ გაიფიქრა მგელმა. = “Ya, peynir yukarıdaymış!” diye düşünmüş kurt.
+oku: დილით გოგო წყლისთვის მოვიდა და ვედრო ამოსწია. „რა მძიმე წყალია!“ = Sabah bir kız su almaya gelmiş ve kovayı çekmiş. “Ne ağır su!”
+oku: ვედროდან მგელი ამოძვრა, თავი დაუქნია და ტყეში წავიდა. = Kovadan kurt çıkmış, kıza başıyla selam verip ormana gitmiş.
+oku: მას შემდეგ მგელი ყოველ ღამეს მთვარეს უყმუის: თავის ყველს ითხოვს. = O günden beri kurt her gece aya ulurmuş: Peynirini istermiş.
+soz: გამოჩნდა = göründü, ortaya çıktı
+soz: ზემოთ = yukarıda
+soz: ყოფილა = imiş, varmış
+soz: ამოსწია = yukarı çekti
+soz: ამოძვრა = tırmanıp çıktı
+soz: უყმუის = (ona) uluyor
+soz: ითხოვს = istiyor, talep ediyor
+yanlis: {მგელმა მთელი დღე იჯდა.}|{მგელი მთელი დღე იჯდა.}|{იჯდა} nesnesiz: yapan yalın
+yanlis: “Peynir yukarıdaymış!” = {ყველი ზემოთ იყო!}|“Peynir yukarıdaymış!” = {ყველი ზემოთ ყოფილა!}|Sonradan fark etme: {ყოფილა}
+orn: ეს ჩაი ტკბილი ყოფილა! = Bu çay tatlıymış!
+orn: მამალი ყვირის: „ყიყლიყო!“ = Horoz bağırıyor: “Ü-ürü-üü!”
+orn: ღრუბლებიდან მზე გამოჩნდა. = Bulutların arasından güneş göründü.
+soz: მამალი = horoz|foto/1f413
+[dene]
+sec|{ყოფილა} burada neyi anlatır?|Kurdun yeni fark ettiğini|Kurdun hep bildiğini;Peynirin bittiğini;Ayın battığını|sonradan fark etme
+sec|Masal, kurdun ulumasını nasıl açıklıyor?|Peynirini istiyor.|Tilkiyi arıyor.;Üşüyor.;Kızı çağırıyor.|{ყველს ითხოვს}
+[test]
+sirala|“Bu çay tatlıymış!”|{ეს ჩაი ტკბილი ყოფილა!}|{იქნება}|{ყოფილა}
+esle|Hayvanı sesiyle eşleştir.|{მამალი}={ყიყლიყო!};{ძაღლი}={ჰავ-ჰავ!};{კატა}={მიაუ!};{ძროხა}={მუუ!}||Yansımalar
+sec|Kız suya neden “ağır” dedi?|Kovada kurt vardı.|Su kirliydi.;Kova demirdi.;Kuyu derindi.|{რა მძიმე წყალია!}
+
+@ 6
+tablo: “Suç bende değil” fiilleri|Gürcüce;Türkçe|{შემომეჭამა};yiyivermişim|{დამავიწყდა};unutmuşum|{ჩამეძინა};uyuyakalmışım|{შემომაგვიანდა};geç kalıvermişim
+tablo: Bilerek mi, istemeden mi?|Bilerek;İstemeden|{შევჭამე};{შემომეჭამა}|{დავიძინე};{ჩამეძინა}|{დავიგვიანე};{შემომაგვიანდა}
+anlat: Soldaki sütunda işi ben yaptım ({-ე}). Sağdaki sütunda iş “bana oldu” ({მ-}). Gürcüce, istemeden olanı dil bilgisiyle ayırır. Özür dilerken hangi sütunu seçtiğine dikkat et!
+yanlis: {მე დავივიწყდა.}|{მე დამავიწყდა.}|Bana unutuldu: {დამ-ავიწყდა}
+yanlis: {მე ჩამეძინე.}|{მე ჩამეძინა.}|Bana uyku geldi: {ჩამ-ეძინა}
+soz: ჩამეძინა = uyuyakaldım
+soz: შემომაგვიანდა = istemeden geç kaldım
+soz: დავიგვიანე = geç kaldım
+soz: ტორტი = pasta, turta|foto/1f370
+soz: მოხდა = oldu, gerçekleşti
+soz: ახსნა = açıklama; açıkladı
+soz: თვითონ = kendisi, kendiliğinden
+orn: ავტობუსში ჩამეძინა. = Otobüste uyuyakaldım.
+orn: უკაცრავად, შემომაგვიანდა! = Özür dilerim, geç kalıverdim!
+orn: შენი სახელი დამავიწყდა. = Adını unuttum.
+orn: ეს თვითონ მოხდა. = Bu kendiliğinden oldu.
+kultur: Çevirmen Marjory Wardrop Gürcüceyi Londraʼda öğrendi ve “Kaplan Postlu Şövalye”yi İngilizceye çevirmek için on yedi, on sekiz yıl çalıştı. 1909ʼda öldüğünde yapıt hâlâ çekmecedeydi. Kardeşi Oliver onu 1912ʼde yayımladı. Bugün Tiflisʼte iki kardeşin heykeli yan yana durur.
+kon: დედა: ტორტი სად არის? = Pasta nerede?
+kon: დიტო: შემომეჭამა. = Yiyivermişim.
+kon: დედა: მთელი?! = Tümünü mü?!
+kon: დიტო: თვითონ მოხდა! = Kendiliğinden oldu!
+kon: დედა: და გაკვეთილები? = Ya ödevler?
+kon: დიტო: დამავიწყდა. მერე ჩამეძინა. = Unutmuşum. Sonra uyuyakalmışım.
+kon: დედა: ერთი რამ მაინც შენ გააკეთე? = Hiç değilse bir şeyi sen mi yaptın?
+kon: დიტო: კი! ეს ლამაზი ახსნა. = Evet! Bu güzel açıklamayı.
+[dene]
+sec|“Otobüste uyuyakaldım.” hangisidir?|{ავტობუსში ჩამეძინა.}|{ავტობუსში დავიძინებ.};{ავტობუსში მძინავს.};{ავტობუსში შემომეჭამა.}|istemeden
+sec|Marjory Wardropʼun çevirisini kim yayımladı?|kardeşi Oliver|kendisi;öğretmeni;Rustaveli|1912
+[test]
+esle|Bilerek yapılanı istemeden olanla eşleştir.|{შევჭამე}={შემომეჭამა};{დავიძინე}={ჩამეძინა};{დავიგვიანე}={შემომაგვიანდა};{დავივიწყე}={დამავიწყდა}||Kim yaptı?
+sirala|“Özür dilerim, adını unuttum.”|{უკაცრავად, შენი სახელი დამავიწყდა.}|{მახსოვს}|bana unutuldu
+sec|Dito hangi işi “ben yaptım” diye üstlendi?|açıklamayı|pastayı;ödevi;uykuyu|{ეს ლამაზი ახსნა}
+
+@ 7|Dinleme|Kedi çevirmeni
+anlat: Bir adam, bir kedi, bir de kedi dilini bilen çevirmen. Önce metne bakmadan dinle: Çevirmen kedinin sözlerini olduğu gibi mi aktarıyor?
+kon: კაცი: ჰკითხეთ, რატომ არ ჭამს ახალ საჭმელს. = Sorun bakalım, yeni mamayı neden yemiyor.
+kon: კატა: ეს საჭმელი საშინელია! თვითონ ჭამოს! = Bu mama korkunç! Kendisi yesin!
+kon: მთარგმნელი: ის ამბობს: „გემრიელია, მაგრამ ძველი მენატრება“. = Diyor ki: “Lezzetli ama eskisini özlüyorum.”
+kon: კაცი: ჰკითხეთ, ვუყვარვარ თუ არა. = Sorun, beni seviyor mu?
+kon: კატა: ის ჩემს სკამზე ზის! = Benim sandalyemde oturuyor!
+kon: მთარგმნელი: ის ამბობს: „ერთ სკამზე ჯდომა გვიყვარს“. = Diyor ki: “Aynı sandalyede oturmayı seviyoruz.”
+kon: კაცი: რა საყვარელია! გადაეცით, რომ ხვალ ექიმთან მივდივართ. = Ne tatlı! İletin: Yarın hekime gidiyoruz.
+kon: მთარგმნელი: ... ხვალ სასეირნოდ მიდიხართ. = ... Yarın gezmeye gidiyorsunuz.
+kon: კატა: მოიცა. სიტყვა „ექიმი“ მეც ვიცი! = Bir dakika. “Hekim” sözcüğünü ben de biliyorum!
+kon: კაცი: რა თქვა? სად წავიდა? = Ne dedi? Nereye gitti?
+kon: მთარგმნელი: საწოლის ქვეშ. ამას თარგმნა არ სჭირდება. = Yatağın altına. Bunun çeviriye gereksinimi yok.
+soz: საჭმელი = yiyecek, mama
+soz: საშინელი = korkunç
+soz: გადაეცით = iletin
+soz: სასეირნოდ = gezmeye
+soz: საყვარელი = sevimli, tatlı
+soz: მოიცა = bir dakika, dur
+soz: საწოლი = yatak|foto/1f6cf
+soz: თარგმნა = çevirme, çeviri
+tablo: Kim ne dedi, çevirmen ne dedi?|Kedi;Çevirmen|{საშინელია!};{გემრიელია ...}|{ჩემს სკამზე ზის!};{ერთ სკამზე ...}
+anlat: Çevirmen barışı korumak için sözleri değiştirdi. İyi niyetliydi ama çevirmenin birinci kuralı ({ერთგულება}, sadakat) ne der? Dinleme ipucu: Kısacık duraksama ({...}) çoğu kez gizlenen bir gerçektir.
+yanlis: {ჰკითხეთ, რატომ არ ჭამოს.}|{ჰკითხეთ, რატომ არ ჭამს.}|Dolaylı soruda fiil değişmez
+yanlis: {ამას თარგმნა არ მჭირდება.}|{ამას თარგმნა არ სჭირდება.}|“Bunun” gereksinimi: {სჭირდება}
+soz: ერთგულება = sadakat
+orn: გადაეცით, რომ მალე მოვალ. = Yakında geleceğimi iletin.
+orn: მოიცა, მეც მოვდივარ! = Dur, ben de geliyorum!
+[dene]
+sec|Kedi mamadan gerçekte ne diye söz etti?|korkunç|lezzetli;eski;pahalı|{საშინელია!}
+sec|Çevirmen “hekim”i neye çevirdi?|gezmeye|uykuya;yemeğe;okula|{სასეირნოდ}
+dinle|{გადაეცით, რომ მალე მოვალ.}|Yakında geleceğimi iletin.|Hemen gelmesini söyleyin.;Gelemeyeceğimi iletin.;Bana haber verin.|{გადაეცით}
+sirala|“Kedi benim sandalyemde oturuyor.”|{კატა ჩემს სკამზე ზის.}|{ჩემი}|-de: {ჩემს}
+yaz|“Yatak” sözcüğünü Gürcüce yaz.|{საწოლი}||{სა-წო-ლი}
+[test]
+sec|{ამას თარგმნა არ სჭირდება} neden söylendi?|Kedinin davranışı her şeyi anlattı.|Çevirmen yorulmuştu.;Adam Kedice biliyordu.;Kedi uyuyordu.|yatağın altı
+esle|Kişiyi sözüyle eşleştir.|{კაცი}={რა საყვარელია!};{კატა}={ეს საშინელია!};{მთარგმნელი}={ის ამბობს: „გემრიელია“};{ექიმი}={ხვალ მოდით!}||Kim der?
+dinle|{ხვალ სასეირნოდ მიდიხართ.}|Yarın gezmeye gidiyorsunuz.|Dün gezmeden döndünüz.;Yarın hekime gidiyorsunuz.;Yarın geziyi bitiriyorsunuz.|{სასეირნოდ}
+sirala|“Dur, ben de geliyorum!”|{მოიცა, მეც მოვდივარ!}|{მივდივარ}|buraya: {მოვდივარ}
+yaz|“Korkunç” sözcüğünü Gürcüce yaz.|{საშინელი}||{სა-ში-ნე-ლი}
+sec|Çevirmenin yanlışı neydi?|Sözleri yumuşatıp değiştirdi.|Kediyi duymadı.;Çok hızlı konuştu.;Adama güldü.|{ერთგულება}
+sec|Boşluğa ne gelir? {ჰკითხეთ, სად ___.} (nerede oturuyor)|{ზის}|{იჯდეს};{დაჯდომა};{სკამი}|dolaylı soru
+sec|{მოიცა} ne zaman söylenir?|birini durdururken|vedalaşırken;teşekkür ederken;uyurken|dur, bir dakika
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: B1ʼin son atölyesi! Tabloyu oku. Her satır için içinden “yapabiliyorum” diyorsan, yolun sonundasın; demiyorsan o üniteye bir kez daha uğra.
+tablo: B1 yapabildiklerim|İş;Gürcüce|öykü anlatmak;{ამბის მოყოლა}|görüş savunmak;{აზრის დაცვა}|şaka yapmak;{ხუმრობა}|özür dilemek;{ბოდიშის მოხდა}|haber okumak;{გაზეთის კითხვა}|şiir duymak;{ლექსის გრძნობა}
+anlat: Çeviri tuzağı: Türkçenin tek “-mış”ı Gürcücede üç yola ayrılır. Masalda düz geçmiş: “bir tilki varmış” {იყო ერთი მელა}. Duyulan iş: “yazmış” {დაუწერია}. Yeni fark edilen: “tatlıymış!” {ტკბილი ყოფილა!}
+yanlis: Masalda “gelmiş” = {მოსულა}|Masalda “gelmiş” = {მოვიდა}|Masal sesi Gürcücede düz geçmiştir
+orn: შემიძლია ქართულად ვიხუმრო. = Gürcüce şaka yapabiliyorum.
+orn: ბოდიში, თქვენი სახელი დამავიწყდა. = Özür dilerim, adınızı unuttum.
+orn: ყოველ დღე ერთი ახალი სიტყვა! = Her gün bir yeni sözcük!
+soz: ბოდიში = özür (dilerim)
+soz: ხუმრობა = şaka
+kultur: 30 Eylül Dünya Çeviri Günüʼdür; tarih, çevirmenlerin koruyucusu sayılan Aziz Hieronymusʼtan gelir. Birleşmiş Milletler bu günü 2017ʼde resmen tanıdı; öneriyi sunan on bir ülkeden biri de Türkiyeʼydi. O gün okuduğun kitabın kapağını çevir ve çevirmenin adını ara!
+oku: ბოლო გვერდი = Son sayfa
+oku: რვეულში ერთი ცარიელი გვერდი დარჩა. = Defterde tek bir boş sayfa kaldı.
+oku: ერთი წლის წინ პირველ გვერდზე პირველი ასო დავწერე. ხელი მიკანკალებდა. = Bir yıl önce ilk sayfaya ilk harfi yazmıştım. Elim titriyordu.
+oku: მერე სიტყვები მოვიდნენ: პური, წყალი, მთა, მეგობარი. = Sonra sözcükler geldi: ekmek, su, dağ, arkadaş.
+oku: მერე ადამიანები მოვიდნენ: მაია, ლუკა, ბებია ნატო. = Sonra insanlar geldi: Maia, Luka, Nato Nine.
+oku: დღეს შემიძლია ვიხუმრო, ვიკამათო და ბოდიში მოვიხადო. = Bugün şaka yapabiliyor, tartışabiliyor ve özür dileyebiliyorum.
+oku: ბოლო გვერდზე რა დავწერო? დიდხანს ვიფიქრე. = Son sayfaya ne yazayım? Uzun uzun düşündüm.
+oku: მერე დავწერე: „გაგრძელება იქნება“, და ახალი რვეული გავხსენი. = Sonra “Devamı var” yazdım ve yeni bir defter açtım.
+soz: გვერდი = sayfa; yan
+soz: მიკანკალებდა = titriyordu (elim)
+soz: ვიკამათო = tartışayım
+soz: გაგრძელება = devam
+soz: ადამიანი = insan
+anlat: Yazma görevi: Kendi son sayfanı yaz. Beş tümce yeter: İlk öğrendiğin sözcük, en zor harf, seni güldüren bir söz, bugün yapabildiğin bir şey ve devamı ...
+[dene]
+sec|“Bu çorba lezzetliymiş!” (şimdi tattım) hangisidir?|{ეს სუპი გემრიელი ყოფილა!}|{ეს სუპი გემრიელი იქნება!};{ეს სუპი გემრიელი იყო!};{ეს სუპი გემრიელი უნდა!}|yeni fark etme
+sec|Öyküde yeni defter ne anlatır?|Öğrenmenin sürdüğünü|Defterin bittiğini;Yazının kötü olduğunu;Kalemin yittiğini|{გაგრძელება იქნება}
+sirala|“Gürcüce şaka yapabiliyorum.”|{მე შემიძლია ქართულად ვიხუმრო.}|{ქართული}|Gürcüce: {ქართულად}
+yaz|“İnsan” sözcüğünü Gürcüce yaz.|{ადამიანი}||{ა-და-მი-ა-ნი}
+dinle|{გაგრძელება იქნება.}|Devamı var.|Artık bitti.;Baştan başlayalım.;Sayfa boş kaldı.|{გაგრძელება}
+[test]
+sec|Masalda “bir kral varmış” nasıl denir?|{იყო ერთი მეფე}|{ერთი მეფე იქნება};{ერთი მეფე ყავს};{მეფე იყოს}|masal sesi: düz geçmiş
+sirala|“Her gün bir yeni sözcük öğreniyorum.”|{ყოველ დღე ერთ ახალ სიტყვას ვსწავლობ.}|{სიტყვა}|süren iş: {-ს}
+dinle|{ხელი მიკანკალებდა.}|Elim titriyordu.|Elim yandı.;Elimi yıkadım.;Eli büyüktü.|{მიკანკალებდა}
+sec|{შემიძლია ვიკამათო} ne demektir?|Tartışabilirim.|Tartışmak istemiyorum.;Tartışıyorlar.;Tartıştım.|{შემიძლია} + istek
+yaz|“Sayfa” sözcüğünü Gürcüce yaz.|{გვერდი}||{გვერ-დი}
+sec|Dünya Çeviri Günü ne zamandır?|30 Eylül|1 Nisan;21 Mart;31 Aralık|kültür notu
+esle|İki yarıyı birleştir.|{ბოდიშის}={მოხდა};{აზრის}={დაცვა};{ამბის}={მოყოლა};{გაზეთის}={კითხვა}||B1 yapabildiklerim
+sec|{ის აღარ მოვა} ne demektir?|Artık gelmeyecek.|Henüz gelmedi.;Gelemiyor.;Gelme!|{აღარ}
+
+@@
+sec|{ბავშვს სურათი ___.} (çizmiş)|{დაუხატავს}|{დახატა};{ხატავს};{დახატავს}|yapan {-ს}: 3. dizi
+dinle|{უკაცრავად, შემომაგვიანდა!}|Özür dilerim, geç kalıverdim!|Özür dilerim, erken geldim!;Özür dilerim, uyumuşum!;Özür dilerim, unuttum!|istemeden
+sirala|“Herkes hata yapar.”|{ყველა უშვებს ხოლმე შეცდომას.}|{აკეთებს}|{ხოლმე} alışkanlık
+sec|{ახალი მეგობარი ___.} (yeni bir arkadaşım var)|{მყავს}|{მაქვს};{მიყვარს};{ვიცნობ}|canlı
+yaz|“Karar” sözcüğünü Gürcüce yaz.|{გადაწყვეტილება}||{გადა-წყვეტ-ილ-ება}

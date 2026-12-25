@@ -1,0 +1,283 @@
+@ 1
+tablo: So or such?|{so};{such}|{so hot};{such a hot day}|{so cold};{such cold water}|{so many people};{such a lot of people}|{so quickly};{such a quick answer}
+tablo: Two ways to say "too heavy"|Pattern;Example|{so ... that};{It was so heavy that I couldn't lift it.}|{too ... to};{It was too heavy to lift.}|{not ... enough to};{I wasn't strong enough to lift it.}
+anlat: {-ever} ailesinin iki üyesi daha: {whichever} (hangisi ... -se) ve {however} + sıfat (ne kadar ... -se): {However hard I try, I can't whistle.} (Ne kadar uğraşırsam uğraşayım ıslık çalamıyorum.)
+yanlis: {It was so hot day.}|{It was such a hot day.}|Ardında ad var: {such a}
+yanlis: {It was too heavy to lift it.}|{It was too heavy to lift.}|{too ... to} ardından {it} gelmez
+soz: whichever = hangisi ... -se
+soz: however hard = ne kadar (çok) ... -se
+soz: weigh = ağırlığı olmak
+soz: strong enough = yeterince güçlü
+soz: believe = inanmak
+soz: That's nothing! = O da bir şey mi!
+soz: get bigger = büyümek
+orn: However late it is, call me. = Ne kadar geç olursa olsun beni ara.
+orn: Take whichever cake you like. = Hangi pastayı istersen al.
+orn: The box was too high to reach. = Kutu erişilemeyecek kadar yüksekteydi.
+orn: He is old enough to travel alone. = Tek başına yolculuk edecek yaşta.
+kon: Pete: I once caught such a big fish that I couldn't lift it. = Bir kez o kadar büyük bir balık tuttum ki kaldıramadım.
+kon: Hal: That's nothing. Mine was so big that the photo weighed two kilos. = O da bir şey mi! Benimki o kadar büyüktü ki fotoğrafı iki kilo geldi.
+kon: Pete: When I pulled mine out, the river went down. = Benimkini çekince ırmağın suyu alçaldı.
+kon: Hal: Mine was so clever that it caught me. = Benimki o kadar akıllıydı ki beni o yakaladı.
+kon: Pete: Nobody will believe us. = Bize kimse inanmaz.
+kon: Hal: Whoever doesn't believe us can ask the fish. = Kim inanmazsa balığa sorsun.
+kon: Pete: Where is it now? = Şimdi nerede?
+kon: Hal: Whenever I tell the story, it gets bigger. It doesn't fit in the river any more. = Öyküyü ne zaman anlatsam büyüyor. Artık ırmağa sığmıyor.
+[dene]
+sec|{It was ___ a long film that I fell asleep.}|{such}|{so};{too};{very}|{such a} + sıfat + ad
+sec|Halʼin balığı neden büyüyor?|Öykü her anlatışta abartılıyor.|Çok yiyor.;Irmak küçülüyor.;Balık yavruluyor.|{Whenever I tell the story}
+[test]
+esle|Yarımları birleştir.|{so tired}={that I slept};{such a tired}={man};{too tired}={to walk};{strong enough}={to lift it}||O kadar ki
+sirala|“Kutu erişilemeyecek kadar yüksekteydi.”|{The box was too high to reach.}|{it}|{too ... to}
+sec|{However hard I try} ne demektir?|ne kadar uğraşırsam uğraşayım|ancak çok uğraşıyorum;uğraşmam zor;nasıl uğraşayım|{however} + sıfat/zarf
+
+@ 2
+tablo: More pairs|British;American|{rubbish};{garbage}|{petrol};{gas}|{tap};{faucet}|{torch};{flashlight}|{football};{soccer}
+tablo: Two traps|Written or said;Britain;USA|3/4;3 Nisan;4 Mart|{first floor};birinci kat;zemin kat
+anlat: Tarih tuzağı can yakar! 5/6 yazan bir Britanyalı 5 Haziranʼı, bir Amerikalı 6 Mayısʼı kasteder. Güvenli yol: Ayı sözcükle yaz: {5 June} ya da {June 5}.
+yanlis: {I'm waiting in the first floor.}|{I'm waiting on the first floor.}|Kat: {on}
+yanlis: {the color of the city centre}|{the colour of the city centre}|Bir yazıda tek yazım seç
+soz: rubbish = çöp
+soz: petrol = benzin
+soz: tap = musluk
+soz: torch = el feneri|foto/1f526
+soz: ground floor = zemin kat
+soz: roof = çatı
+soz: agree on = -de anlaşmak
+orn: Our flat is on the third floor. = Dairemiz üçüncü katta.
+orn: Turn off the tap, please. = Lütfen musluğu kapat.
+orn: Write the month as a word. = Ayı sözcükle yaz.
+orn: Bring a torch. It's dark in the cave. = El feneri getir. Mağara karanlık.
+kon: Ruth: Hank, I'm on the first floor. Where are you? = Hank, birinci kattayım. Neredesin?
+kon: Hank: I'm on the first floor too. There's only a flower shop here. = Ben de “birinci kattayım”. Burada yalnız bir çiçekçi var.
+kon: Ruth: That's the ground floor! Come up one floor. = Orası zemin kat! Bir kat yukarı çık.
+kon: Hank: OK. Now I'm on the second floor. = Tamam. Şimdi “ikinci kattayım”.
+kon: Ruth: No, now you're on the first floor! = Hayır, şimdi birinci kattasın!
+kon: Hank: Is there a floor we can agree on? = Üzerinde anlaşabileceğimiz bir kat var mı?
+kon: Ruth: The roof! = Çatı!
+kon: Hank: Great. See you on the roof. = Harika. Çatıda görüşürüz.
+[dene]
+sec|Amerikalı 6/5 yazarsa hangi günü kasteder?|5 Haziran|6 Mayıs;6 Haziran;5 Mayıs|önce ay, sonra gün
+sec|Hank başta aslında neredeydi?|zemin katta|birinci katta;çatıda;ikinci katta|ABDʼde {first floor} = zemin
+[test]
+esle|İngiliz sözcüğünü Amerikan karşılığıyla eşleştir.|{rubbish}={garbage};{petrol}={gas};{tap}={faucet};{torch}={flashlight}||İki ülke, bir dil
+sirala|“Dairemiz üçüncü katta.”|{Our flat is on the third floor.}|{in}|kat: {on}
+sec|Tarihi en güvenli nasıl yazarsın?|{5 June}|{5/6};{6/5};{05.06}|ay sözcükle
+
+@ 3
+tablo: What water does|Verb;Türkçe|{flow};akmak|{drift};sürüklenmek|{splash};su sıçratmak|{flood};taşmak, su basmak|{freeze};donmak
+tablo: Trouble in three moves|Phrase;Meaning|{get into trouble};başını derde sokmak|{be in trouble};başı dertte olmak|{get out of trouble};dertten kurtulmak
+anlat: Irmak sözcükleri yaşama da akar: {time flows} (zaman akar), {drift apart} (zamanla uzaklaşmak), {flooded with letters} (mektup yağmuruna tutulmuş). Suyu gör, mecazı anlarsın!
+yanlis: {The river passes from the city.}|{The river flows through the city.}|İçinden: {through}
+yanlis: {The lake has froze.}|{The lake has frozen.}|{freeze – froze – frozen}
+soz: drift = sürüklenmek
+soz: oar = kürek (sandal)
+soz: shore = kıyı
+soz: island = ada|foto/1f3dd
+soz: waterfall = şelale
+soz: rope = ip, halat
+soz: genius = deha
+soz: at least = hiç değilse
+orn: The river flows through three countries. = Irmak üç ülkenin içinden akar.
+orn: Tie the boat with a rope. = Kayığı bir halatla bağla.
+orn: The boat drifted to a small island. = Kayık küçük bir adaya sürüklendi.
+orn: You'll be in trouble if you're late. = Geç kalırsan başın dertte olur.
+kon: Gil: Moe, we're drifting! Where are the oars? = Moe, sürükleniyoruz! Kürekler nerede?
+kon: Moe: I thought you had them. = Sende sanıyordum.
+kon: Gil: I thought you had them! = Ben de sende sanıyordum!
+kon: Moe: At least we have sandwiches. = Hiç değilse sandviçimiz var.
+kon: Gil: We had sandwiches. The ducks have them now. = Vardı. Şimdi ördeklerde.
+kon: Moe: Then let's ask the ducks the way. = O zaman yolu ördeklere soralım.
+kon: Gil: Look! The current is taking us home! = Bak! Akıntı bizi eve götürüyor!
+kon: Moe: Whoever built this raft is a genius. = Bu salı kim yaptıysa bir deha.
+[dene]
+sec|Irmak kentin içinden akar: {It flows ___ the city.}|{through}|{from};{on};{since}|içinden
+sec|Çocukları eve ne götürdü?|akıntı|kürekler;ördekler;rüzgâr|{the current}
+[test]
+esle|Fiili anlamıyla eşleştir.|{flow}=akmak;{drift}=sürüklenmek;{freeze}=donmak;{flood}=taşmak||Suyun fiilleri
+sirala|“Kayığı bir halatla bağla.”|{Tie the boat with a rope.}|{raft}|{with}: ile
+sec|{We drifted apart.} arkadaşlar için ne demektir?|Zamanla uzaklaştık.|Birlikte yüzdük.;Kavga ettik.;Kayıkla gezdik.|mecaz
+
+@ 4
+tablo: In the café|Britain;USA|{the bill};{the check}|{takeaway};{to go}|{starter};{appetizer}|{jacket potato};{baked potato}|{fizzy drink};{soda}
+anlat: Anlaşılmadığında sesini yükseltme, sözcüğünü değiştir! {I mean ...} (yani) ve {What do you call ...?} (... ʼye ne dersiniz?) her iki ülkede de kurtarıcıdır.
+yanlis: {How do you call this?}|{What do you call this?}|“Buna ne dersiniz?”: {What}
+soz: takeaway = paket servis, dışarı götürmek için
+soz: bill = hesap; fatura
+soz: check = denetlemek; (ABD) hesap
+soz: anything else = başka bir şey
+soz: I mean = yani, demek istediğim
+soz: potato = patates|foto/1f954
+soz: fizzy = gazlı
+orn: What do you call this in English? = Buna İngilizcede ne dersiniz?
+orn: Could we have the bill, please? = Hesabı alabilir miyiz lütfen?
+orn: Two coffees to take away, please. = Paket iki kahve lütfen.
+orn: Would you like anything else? = Başka bir şey ister misiniz?
+kon: Waiter: Eat in or takeaway? = Burada mı, paket mi?
+kon: Tyler: To go, please. = {To go}, lütfen.
+kon: Waiter: To go where? = Nereye gidecek?
+kon: Tyler: No, I mean ... takeaway. = Hayır, yani ... paket.
+kon: Waiter: Anything else? = Başka bir şey?
+kon: Tyler: Just the check. = Yalnız {the check}.
+kon: Waiter: Check what? = Neyi denetleyeyim?
+kon: Tyler: The bill! Sorry, I'm learning English. = Hesap! Özür dilerim, İngilizce öğreniyorum.
+kon: Waiter: Where are you from? = Nerelisiniz?
+kon: Tyler: New York. = New York.
+[dene]
+sec|Britanyaʼda hesabı nasıl istersin?|{Could we have the bill?}|{Could we have the check?};{Could we have the tap?};{Could we have a flat?}|{the bill}
+sec|“Buna ne dersiniz?” hangisidir?|{What do you call this?}|{How do you call this?};{Who do you call this?};{What are you calling?}|{what ... call}
+[test]
+esle|İki ülkenin sözlerini eşleştir.|{the bill}={the check};{takeaway}={to go};{starter}={appetizer};{fizzy drink}={soda}||Lokantada
+sirala|“Başka bir şey ister misiniz?”|{Would you like anything else?}|{more}|{anything else}
+sec|Tylerʼın son sözleri neden komiktir?|Ana dili zaten İngilizce.|New York çok uzak.;Kahveyi sevmiyor.;Garson da New Yorklu.|iki İngilizce
+
+@ 5
+tablo: Two sides of the fence|Tom thinks;Aunt Polly sees|{“A brilliant trick!”};{three layers of paint}|{“She'll never know.”};{one kite, one key, one cat}|{“I worked hard.”};{seven tired boys}
+anlat: O cumartesi Polly Teyze pencereden bakmış olsaydı günlüğüne ne yazardı? (ders için yazıldı)
+oku: Saturday. At nine I gave Tom the whitewash. I expected a lot of noise and very little paint. = Cumartesi. Saat dokuzda Tomʼa badanayı verdim. Çok gürültü, pek az boya bekliyordum.
+oku: At noon I looked out of the window. There were seven boys in my garden, and Tom was sitting under a tree with an apple. = Öğleyin pencereden baktım. Bahçemde yedi oğlan vardı, Tom ise elinde bir elmayla ağacın altında oturuyordu.
+oku: I opened my mouth to shout. Then I saw the fence. = Bağırmak için ağzımı açtım. Sonra çiti gördüm.
+oku: It was so white that it hurt my eyes. = O kadar beyazdı ki gözlerimi acıttı.
+oku: Whatever that boy is, he isn't stupid. = O oğlan her ne ise, aptal değil.
+oku: I gave him the best apple in the house and a long talk about honest work. = Ona evdeki en iyi elmayı ve dürüst çalışma üzerine uzun bir öğüt verdim.
+oku: He listened so politely that I became worried. = Öyle kibarca dinledi ki kaygılandım.
+oku: Later: a cake has disappeared. = Sonra: Bir pasta yok olmuş.
+soz: expect = beklemek, ummak
+soz: noise = gürültü
+soz: garden = bahçe
+soz: honest = dürüst
+soz: politely = kibarca
+soz: stupid = aptal
+soz: hurt = acıtmak, incitmek
+yanlis: {He listened so polite that ...}|{He listened so politely that ...}|Fiili niteleyen: {-ly}
+yanlis: {I expected that he makes noise.}|{I expected him to make noise.}|{expect} + kişi + {to}
+orn: I didn't expect to see you here! = Seni burada görmeyi beklemiyordum!
+orn: To be honest, I ate the cake. = Dürüst olmak gerekirse pastayı ben yedim.
+orn: My shoes hurt my feet. = Ayakkabılarım ayağımı acıtıyor.
+[dene]
+sec|Polly Teyze neden kaygılandı?|Tom fazla kibardı.|Çit kötüydü.;Elma bitmişti.;Hava bozuyordu.|{so politely}
+sec|{He speaks so ___ that I can't hear him.}|{quietly}|{quiet};{quieter};{quietness}|fiili niteler: {-ly}
+[test]
+sirala|“Seni burada görmeyi beklemiyordum.”|{I did not expect to see you here.}|{seeing}|{expect to}
+sec|Günlüğün son satırı neyi sezdirir?|Pastayı Tom aldı.|Polly pasta yaptı.;Çit yıkıldı.;Tom hastalandı.|çıkarım
+dinle|{It was so white that it hurt my eyes.}|O kadar beyazdı ki gözlerimi acıttı.|Gözlerim beyazı seçemedi.;Beyaz bana çok yakıştı.;Gözüme beyaz boya kaçtı.|{so ... that}
+
+@ 6
+tablo: Three kinds of humour|Kind;Example|abartı ({exaggeration});{I've told you a million times!}|küçültme ({understatement});{It's a little wet}, sel basmışken|ciddi yüz ({deadpan});{The cat did my homework.}
+anlat: Twain ciddi yüzle söylenen şakanın ustasıydı: Anlatan hiç gülmez, dinleyen gülünce de şaşırmış gibi yapar. En iyi şakaların sonunda ünlem işareti yoktur.
+yanlis: {I haven't got no pencil.} (okulda)|{I haven't got a pencil.}|Ölçünlü dilde tek olumsuz
+soz: exaggeration = abartı
+soz: motive = amaç, neden
+soz: moral = ders, kıssadan hisse
+soz: warning = uyarı
+soz: pencil = kurşun kalem
+soz: million = milyon
+soz: serious = ciddi
+orn: What is the moral of the story? = Öykünün dersi ne?
+orn: He told the joke with a serious face. = Şakayı ciddi bir yüzle anlattı.
+orn: I've told you a million times! = Sana milyon kez söyledim!
+orn: Read the warning before you open it. = Açmadan önce uyarıyı oku.
+kultur: “Huckleberry Finn” okura bir uyarıyla açılır: Bu öyküde amaç arayan mahkemeye verilecek, ders arayan sürgün edilecek, olay örgüsü arayan ise vurulacaktır! Hemen ardından Twain ciddileşir ve kitaptaki yöre ağızlarını özenle, tek tek ayırdığını açıklar. Önce şaka, sonra titizlik: işte Twain!
+kon: Teacher: Jed, why aren't you writing? = Jed, neden yazmıyorsun?
+kon: Jed: I ain't got no pencil. = {I ain't got no pencil.}
+kon: Teacher: Listen carefully. I haven't got a pencil. You haven't got a pencil. They haven't got any pencils. = Dikkatle dinle. Benim kalemim yok. Senin kalemin yok. Onların kalemi yok.
+kon: Jed: Then who's got all the pencils? = Peki bütün kalemler kimde?
+kon: Teacher: ... Take mine, Jed. = ... Benimkini al Jed.
+kon: Jed: But you haven't got one! You just said so. = Ama sizde yok ki! Daha demin söylediniz.
+[dene]
+sec|Uyarıya göre öyküde ders arayan ne olacak?|sürgün edilecek|ödül alacak;güldürülecek;affedilecek|{moral}
+sec|{I've been waiting for a hundred years!} hangi gülmecedir?|abartı|küçültme;bilmece;sözcük oyunu|{exaggeration}
+[test]
+esle|Türü örneğiyle eşleştir.|{exaggeration}={I'm dying of hunger!};{understatement}={The sea is a bit big.};{warning}={Don't open it!};{moral}={Be kind to everybody.}||Söz türleri
+sirala|“Şakayı ciddi bir yüzle anlattı.” (erkek)|{He told the joke with a serious face.}|{said}|{tell a joke}
+sec|Jed neyi yanlış anladı?|Örnek tümceleri gerçek sandı.|Soruyu duymadı.;Kalemi yitirdi.;Öğretmeni sevmedi.|dil bilgisi örneği
+
+@ 7|Yazma|A tall tale
+anlat: {Tall tale}, ciddi yüzle anlatılan kuyruklu yalandır: Küçük bir gerçekle başlar, adım adım gökyüzüne çıkar. Önce örneği oku. İlk olanaksız şey hangi tümcede başlıyor? (ders için yazıldı)
+oku: My grandfather once grew a tomato so big that the cat got lost behind it. = Dedem bir zamanlar o kadar büyük bir domates yetiştirdi ki kedi arkasında kayboldu.
+oku: It was such a heavy tomato that the table asked for help. = O kadar ağır bir domatesti ki masa yardım istedi.
+oku: On sunny days the whole village sat in its shade. = Güneşli günlerde bütün köy onun gölgesinde otururdu.
+oku: One morning it began to roll. It rolled down the hill, in at the school door and out of the window. = Bir sabah yuvarlanmaya başladı. Tepeden aşağı yuvarlandı, okulun kapısından girip penceresinden çıktı.
+oku: Whoever saw it that day still speaks very slowly. = O gün onu kim gördüyse hâlâ çok yavaş konuşur.
+oku: It reached the river and floated downstream like a red moon. = Irmağa vardı ve kızıl bir ay gibi akıntıyla süzüldü.
+oku: Three towns away, people ate soup for a month. = Üç kasaba ötede insanlar bir ay çorba içti.
+oku: Grandfather looked at the empty garden. “Pity,” he said. “It wasn't ripe yet.” = Dedem boş bahçeye baktı. “Yazık,” dedi. “Daha olgunlaşmamıştı.”
+soz: tall tale = abartılı öykü, palavra
+soz: grow – grew – grown = yetiştirmek, büyümek
+soz: tomato = domates|foto/1f345
+soz: shade = gölge (serin yer)
+soz: roll = yuvarlanmak
+soz: hill = tepe
+soz: ripe = olgun (meyve)
+soz: Pity. = Yazık.
+tablo: The tall-tale machine|Step;In our story|1 küçük gerçek;{He grew a tomato.}|2 {so / such};{so big that the cat got lost}|3 eşya canlanır;{The table asked for help.}|4 yolculuk;{It rolled down the hill.}|5 tanıklar;{Whoever saw it ...}|6 küçücük son;{It wasn't ripe yet.}
+anlat: Son tümcenin gizi {understatement}dır: Bütün o büyüklükten sonra dede yalnızca “olgunlaşmamıştı” der. Dağ gibi öykü, fısıltıyla biter.
+yanlis: {My grandfather grew up a tomato.}|{My grandfather grew a tomato.}|{grow} yetiştirmek, {grow up} büyümek (insan)
+yanlis: {It was so big tomato.}|{It was such a big tomato.}|ad var: {such a}
+orn: Let's sit in the shade. = Gölgede oturalım.
+orn: These bananas aren't ripe. = Bu muzlar olgun değil.
+anlat: Yazma görevi: Küçük bir gerçek seç: bir sivrisinek, bir kar tanesi, ninenin çorbası. Altı adımla sekiz tümcelik bir palavra yaz. Sakın gülme!
+[dene]
+sec|Öykünün son sözü neden komiktir?|Dev olay karşısında çok küçüktür.|Domates acıydı.;Dede ağlıyordu.;Kedi döndü.|{understatement}
+sec|“Domates yetiştiriyoruz.” hangisidir?|{We grow tomatoes.}|{We grow up tomatoes.};{We are growing up tomatoes.};{We bigger tomatoes.}|{grow}
+dinle|{Let's sit in the shade.}|Gölgede oturalım.|Güneşte yürüyelim.;Gölgeye bakalım.;Oturacak yer yok.|{shade}
+sirala|“Bu muzlar daha olgun değil.”|{These bananas are not ripe yet.}|{already}|{not ... yet}
+yaz|“Domates” sözcüğünü İngilizce yaz.|{tomato}||{to-ma-to}
+[test]
+sec|{like a red moon} nedir?|benzetme|soru;abartısız bilgi;uyarı|{like}
+esle|Adımı tümcesiyle eşleştir.|küçük gerçek={He grew a tomato.};eşya canlanır={The table asked for help.};yolculuk={It rolled down the hill.};küçük son={It wasn't ripe yet.}||Palavra makinesi
+dinle|{It rolled down the hill.}|Tepeden aşağı yuvarlandı.|Tepeye tırmandı.;Tepenin arkasına saklandı.;Tepede durdu.|{roll}
+sirala|“Kedi onun arkasında kayboldu.”|{The cat got lost behind it.}|{lose}|{get lost}
+yaz|“Tepe” sözcüğünü İngilizce yaz.|{hill}||{h-i-l-l}
+sec|{Tall tale} nasıl anlatılır?|ciddi yüzle|kahkahayla;şarkıyla;özür dileyerek|{deadpan}
+sec|{Whoever saw it that day still speaks very slowly.} ne işe yarar?|sözde tanık gösterir|domatesi satar;öyküyü bitirir;kediyi bulur|abartıya “kanıt”
+sec|Boşluğa ne gelir? {It was ___ heavy that the table broke.}|{so}|{such};{such a};{too}|yalın sıfat
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özeti oku. Sonra kendi kentin için bir abartı, bir küçültme tümcesi yaz.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|O kadar ... ki;{so big that ...}|O kadar ... bir ... ki;{such a big fish that ...}|-emeyecek kadar;{too heavy to lift}|Ne kadar ... -se;{however hard I try}|İçinden akar;{flows through}|Ne dersiniz?;{What do you call this?}|Beklemek;{expect him to come}
+anlat: Çeviri tuzağı: “O kadar da değil!” {so} ile değil {that} ile söylenir: “O kadar da soğuk değil.” = {It isn't that cold.} Vurgu {that} üstündedir.
+yanlis: “O kadar da zor değil.” = {It isn't so that hard.}|“O kadar da zor değil.” = {It isn't that hard.}|{not that} + sıfat
+orn: Don't worry. It isn't that deep. = Merak etme. O kadar da derin değil.
+orn: She was so happy that she forgot her hat. = O kadar mutluydu ki şapkasını unuttu.
+orn: Wherever you go, send me a postcard. = Nereye gidersen git bana kart gönder.
+kultur: Twainʼin yıldızı Halley, Güneşʼin çevresini yaklaşık yetmiş altı yılda dolaşır. En son 1986ʼda geçti, 2061 yazında yeniden gelecek. Bugün on yaşında olan bir çocuk onu gördüğünde kaç yaşında olur? Hesapla ve takvimine yaz!
+oku: The ferryman = Kayıkçı
+oku: Old Ned took people across the river. He never asked for money. He asked for a sentence. = Yaşlı Ned insanları ırmağın karşısına geçirirdi. Hiç para istemezdi. Bir tümce isterdi.
+oku: “Give me something true,” he said, “and I'll take you over.” = “Bana doğru bir şey söyle,” derdi, “seni karşıya geçireyim.”
+oku: A rich man said, “I have everything.” The boat didn't move. = Zengin bir adam, “Her şeyim var,” dedi. Kayık kımıldamadı.
+oku: A boy said, “I'm afraid of my new school.” The boat was already moving. = Bir çocuk, “Yeni okulumdan korkuyorum,” dedi. Kayık çoktan yola çıkmıştı.
+oku: One evening somebody asked, “And what is your sentence, Ned?” = Bir akşam biri sordu: “Peki senin tümcen ne, Ned?”
+oku: He looked at the two banks for a long time. “I've crossed this river ten thousand times,” he said, “and I've never got off.” = İki kıyıya uzun uzun baktı. “Bu ırmağı on bin kez geçtim,” dedi, “ve hiç inmedim.”
+oku: That night the passengers rowed. Ned sat in the middle like a guest. = O gece kürekleri yolcular çekti. Ned ortada bir konuk gibi oturdu.
+oku: On the other side he got off and said nothing. It was the truest sentence of all. = Karşı kıyıda indi ve hiçbir şey demedi. En doğru tümce buydu.
+soz: ferryman = kayıkçı, salcı
+soz: cross = karşıya geçmek
+soz: get off = inmek
+soz: row = kürek çekmek
+soz: passenger = yolcu
+soz: true = doğru, gerçek
+soz: wide = geniş
+anlat: Yazma görevi: Nedʼin kayığına bindin. Senin “doğru tümcen” ne olurdu? Neden? Beş tümceyle yaz.
+[dene]
+sec|Kayık neden zengin adam için kımıldamadı?|Tümcesi içten değildi.|Çok ağırdı.;Parası yoktu.;Irmak donmuştu.|{something true}
+sec|“O kadar da soğuk değil.” hangisidir?|{It isn't that cold.}|{It isn't so that cold.};{It isn't such cold.};{It isn't too that cold.}|{not that}
+sirala|“Nereye gidersen git bana kart gönder.”|{Wherever you go, send me a postcard.}|{where}|{wherever}
+yaz|“Yolcu” sözcüğünü İngilizce yaz.|{passenger}||{pas-sen-ger}
+dinle|{He never asked for money.}|Hiç para istemezdi.|Para onu hiç sormadı.;Parasını hiç saymazdı.;Hep para isterdi.|{ask for}
+[test]
+sec|Nedʼin “hiç inmedim” sözü ne anlatır?|Hep başkalarını taşımış, kendisi gitmemiş.|Yüzme bilmiyor.;Kayığı çalınmış.;Irmak çok geniş.|çıkarım
+sirala|“Irmak üç ülkenin içinden akar.”|{The river flows through three countries.}|{country}|çoğul: {countries}
+dinle|{She was so happy that she forgot her hat.}|O kadar mutluydu ki şapkasını unuttu.|Şapkasını bulunca mutlu oldu.;Mutluydu, çünkü şapkası yeniydi.;Şapkasını unutunca üzüldü.|{so ... that}
+sec|Boşluğa ne gelir? {I'm not tall ___ to reach it.}|{enough}|{too};{so};{such}|{not ... enough to}
+yaz|“Dürüst” sözcüğünü İngilizce yaz.|{honest}||{hon-est}, {h} okunmaz
+sec|{Take whatever you want.} ne demektir?|Ne istersen al.|Bir şey alma.;Kim isterse alsın.;Nereye istersen koy.|{whatever}
+esle|İki yarıyı birleştir.|{so hot}={that we swam};{such a}={hot day};{too hot}={to eat};{It isn't}={that hot.}||Ünitenin kalıpları
+sec|Halley kuyruklu yıldızı ne zaman yeniden gelecek?|2061|2030;1986;2100|yetmiş altı yılda bir
+
+@@
+sec|{___ wins can choose the music.}|{Whoever}|{Whatever};{Wherever};{However}|kişi
+dinle|{The boat drifted to a small island.}|Kayık küçük bir adaya sürüklendi.|Kayık adadan ayrıldı.;Adada kayık yoktu.;Kayık küçük bir taşa çarptı.|{drift}
+sirala|“Buna İngilizcede ne dersiniz?”|{What do you call this in English?}|{How}|{What ... call}
+sec|{It was too dark to read.} ile aynı anlam hangisidir?|{It was so dark that I couldn't read.}|{It was dark enough to read.};{It was such a dark book.};{It wasn't that dark.}|{too ... to}
+yaz|“Gürültü” sözcüğünü İngilizce yaz.|{noise}||{n-oi-se}

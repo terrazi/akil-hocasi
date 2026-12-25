@@ -1,0 +1,286 @@
+@ 1
+tablo: Mutfak yolcuları|Gürcüce;Türkçe|{ფახლავა};baklava|{ქაბაბი};kebap|{ტოლმა};dolma|{ყაბაყი};kabak|{ჩაიდანი};çaydanlık
+tablo: Yeni giysi, yeni ekler|Yalın;-de;Çoğul|{ბაზარი};{ბაზარში};{ბაზრები}|{ჩანთა};{ჩანთაში};{ჩანთები}|{საათი};{საათში};{საათები}
+anlat: Bir sözcüğün gerçekten “bizden” olduğunu nereden anlarız? Çekilirken ünlü düşürüyorsa! {ბაზარი – ბაზრის, ბაზრები}: eski konuk {ა}ʼsını yitirir. Yeni konuk ise henüz çekingendir: {კომპიუტერი – კომპიუტერის}, hiçbir ünlü düşmez.
+yanlis: {ბაზარები}|{ბაზრები}|Eski alıntı: ünlü düşer
+yanlis: {კომპიუტერ ახალია.}|{კომპიუტერი ახალია.}|Ünsüzle bitene {-ი}
+soz: ფახლავა = baklava
+soz: ქაბაბი = kebap
+soz: ტოლმა = dolma, sarma
+soz: ყაბაყი = kabak
+soz: ჩაიდანი = çaydanlık
+soz: ესე იგი = demek ki, yani
+soz: ვაი = vah, eyvah
+soz: მუშაობს = çalışıyor
+orn: ბებია ყაბაყის ტოლმას აკეთებს. = Nine kabak dolması yapıyor.
+orn: ბაზრები დილით ხმაურიანია. = Pazarlar sabahları gürültülüdür.
+orn: ჩაიდანი უკვე დუღს. = Çaydanlık kaynamaya başladı bile.
+orn: ახალი კომპიუტერის ფასი რა არის? = Yeni bilgisayarın fiyatı ne?
+soz: დუღს = kaynıyor
+kon: ბებია: „ვაი-ფაი“ რა არის? ვინ არის ავად? = “Vay-fay” nedir? Kim hasta?
+kon: ნიკა: არავინ, ბებო. ეს ინტერნეტია. = Kimse, nineciğim. Bu, internet.
+kon: ბებია: მაშინ რატომ ამბობ „ვაი“? = O zaman neden “vay” diyorsun?
+kon: ნიკა: იმიტომ, რომ არ მუშაობს! = Çünkü çalışmıyor!
+kon: ბებია: ესე იგი „ვაი“ ქართულია. = Demek ki “vay” Gürcüce.
+kon: ნიკა: და „ფაი“? = Ya “fay”?
+kon: ბებია: „ფაი“ მაშინ მოდის, როცა მუშაობს. = “Fay” da çalıştığı zaman geliyor.
+[dene]
+sec|“Pazarlar” nasıl denir?|{ბაზრები}|{ბაზარები};{ბაზარი};{ბაზრობს}|{ა} düşer
+sec|Nine “vay” sözcüğünü neden Gürcüce saydı?|Yakınma ünlemi olduğu için|Yeni olduğu için;İnternet Gürcü olduğu için;Uzun olduğu için|{ვაი} = eyvah
+[test]
+esle|Yemeği eşleştir.|{ფახლავა}=baklava;{ქაბაბი}=kebap;{ტოლმა}=dolma;{ყაბაყი}=kabak||Mutfak
+sirala|“Nine kabak dolması yapıyor.”|{ბებია ყაბაყის ტოლმას აკეთებს.}|{ტოლმა}|süren iş: nesne {-ს}
+sec|Yeni alıntılar çekilirken ne yapar?|Ünlülerini korur.|Baş ünsüzü yitirir.;Hiç ek almaz.;Çoğul olmaz.|{კომპიუტერის}
+
+@ 2
+tablo: Dört yeni yalancı|Yalancı dost;Anlamı;Sandığın|{ქარი};rüzgâr;kar|{ბინა};daire;bina|{ყური};kulak;kuru|{ხალი};ben (tende);halı
+tablo: Aradığın sözcük|Türkçe;Gürcüce|kar;{თოვლი}|bina;{შენობა}|kuru;{მშრალი}|halı;{ხალიჩა}
+anlat: Yalancı dostu unutmamanın yolu, onu gülünç bir resme koymaktır: Karda değil rüzgârda uçan bir şapka ({ქარი}), halının üstünde değil yanakta duran bir nokta ({ხალი}) ...
+yanlis: “Kar yağıyor.” = {ქარი მოდის.}|“Kar yağıyor.” = {თოვს.}|{ქარი} rüzgârdır
+yanlis: “Yüksek bina” = {მაღალი ბინა}|“Yüksek bina” = {მაღალი შენობა}|{ბინა} dairedir
+soz: ბინა = daire (ev)
+soz: შენობა = bina
+soz: ქარი = rüzgâr
+soz: ყური = kulak|foto/1f442
+soz: ხალი = ben (tende)
+soz: მშრალი = kuru
+soz: სართული = kat (binada)
+soz: თხილამური = kayak
+orn: ძლიერი ქარი ქრის. = Güçlü bir rüzgâr esiyor.
+orn: ჩვენი ბინა მესამე სართულზეა. = Dairemiz üçüncü katta.
+orn: ყურები გამიცივდა! = Kulaklarım üşüdü!
+orn: ეს პური მშრალია, მაგრამ გემრიელი. = Bu ekmek kuru ama lezzetli.
+soz: ქრის = esiyor
+kon: აგენტი: ეს კარგი ბინაა, მესამე სართულზე. = Bu iyi bir daire, üçüncü katta.
+kon: ჯემი: მთელი ბინა მინდა! რამდენი სართულია? = “Binanın” tamamını istiyorum! Kaç kat?
+kon: აგენტი: ... ბინას ერთი სართული აქვს. = ... Dairenin bir katı olur.
+kon: ჯემი: პატარაა, მაგრამ კარგი. აქ ხშირად არის ქარი? = Küçükmüş ama iyi. Burada sık sık “kar” olur mu?
+kon: აგენტი: ზამთარშიც და ზაფხულშიც! = Kışın da yazın da!
+kon: ჯემი: ზაფხულშიც?! თხილამურები უნდა ვიყიდო! = Yazın da mı?! Kayak almalıyım!
+kon: აგენტი: თხილამურები? ქარისთვის? = Kayak mı? Rüzgâr için mi?
+kon: ჯემი: ... ჯერ ლექსიკონი უნდა ვიყიდო. = ... Önce sözlük almalıyım.
+[dene]
+sec|{ძლიერი ქარი} ne demektir?|güçlü rüzgâr|yoğun kar;büyük bina;kuru hava|{ქარი}
+sec|Cem neden kayak almak istedi?|Rüzgârı kar sandı.|Dağa gidiyordu.;İndirim vardı.;Dairesi küçüktü.|yalancı dost
+[test]
+esle|Sözcüğü gerçek anlamıyla eşleştir.|{ქარი}=rüzgâr;{თოვლი}=kar;{ბინა}=daire;{შენობა}=bina||Yalancı dostlar
+sirala|“Dairemiz üçüncü katta.”|{ჩვენი ბინა მესამე სართულზეა.}|{შენობა}|{სართულზე} katta
+dinle|{ყურები გამიცივდა!}|Kulaklarım üşüdü!|Ekmek kurudu!;Hava kurudu!;Halım ıslandı!|{ყური} kulak
+
+@ 3
+tablo: Çevirerek alınan sözcükler|Sözcük;İçindekiler;Anlamı|{ფეხბურთი};ayak + top;futbol|{კალათბურთი};sepet + top;basketbol|{ხელბურთი};el + top;hentbol
+tablo: Uçak ve gökdelen|Sözcük;İçinde ne var?|{თვითმფრინავი};kendi + uçan|{ცათამბჯენი};göğe + dayanan
+anlat: Yabancı sözcüğü almanın iki yolu vardır: Olduğu gibi alırsın ({ტელეფონი}) ya da parçalarını çevirirsin. {ფეხბურთი} ikinci yolun yolcusudur: Oyun dışarıdan geldi, sözcük burada kuruldu. Türkçedeki “gökdelen” de böyle doğdu!
+yanlis: {ეს სიტყვა რას ნიშნავენ?}|{ეს სიტყვა რას ნიშნავს?}|Bir sözcük: {ნიშნავს}
+yanlis: {სიტყვა თურქულიდან წარმოშობისაა.}|{სიტყვა თურქული წარმოშობისაა.}|“... kökenli”: sıfat + {წარმოშობისაა}
+soz: ფეხბურთი = futbol|foto/26bd
+soz: კალათბურთი = basketbol|foto/1f3c0
+soz: ხელბურთი = hentbol
+soz: კალათა = sepet
+soz: ცხვირი = burun|foto/1f443
+soz: თვითმფრინავი = uçak
+soz: ცათამბჯენი = gökdelen
+soz: დაიბადა = doğdu
+orn: თვითმფრინავი ღრუბლებს ზემოთ მიფრინავს. = Uçak bulutların üstünde uçuyor.
+orn: კალათაში სამი ვაშლი დევს. = Sepette üç elma duruyor.
+orn: ეს სიტყვა საიდან მოვიდა? = Bu sözcük nereden geldi?
+orn: ფეხბურთს ყოველ შაბათს ვთამაშობთ. = Her cumartesi futbol oynuyoruz.
+kon: მასწავლებელი: „ფეხბურთი“ – საიდან მოვიდა ეს სიტყვა? = “Futbol”. Bu sözcük nereden geldi?
+kon: დათო: შორიდან! = Uzaktan!
+kon: მასწავლებელი: თამაში – კი. სიტყვა კი აქ დაიბადა: ფეხი და ბურთი. = Oyun, evet. Sözcük ise burada doğdu: ayak ve top.
+kon: დათო: მაშინ „კალათბურთი“ ... კალათა და ბურთი! = O zaman “basketbol” ... sepet ve top!
+kon: მასწავლებელი: ყოჩაღ! და „ხელბურთი“? = Aferin! Ya “hentbol”?
+kon: დათო: ხელი და ბურთი! მე ახალი თამაში მოვიგონე: „ცხვირბურთი“! = El ve top! Ben yeni bir oyun uydurdum: “buruntopu”!
+kon: მასწავლებელი: ფანჯარასთან ნუ თამაშობ! = Pencerenin yanında oynama!
+soz: მოვიგონე = uydurdum, icat ettim
+[dene]
+sec|{კალათბურთი} hangi iki sözcükten kurulmuştur?|sepet + top|ayak + top;kale + top;el + kale|{კალათა + ბურთი}
+sec|{თვითმფრინავი} sözcüğünün içindeki düşünce nedir?|kendi kendine uçan|göğe dayanan;hızlı koşan;uzağa giden|{თვით-} kendi
+[test]
+esle|Sözcüğü parçalarıyla eşleştir.|{ფეხბურთი}=ayak + top;{ხელბურთი}=el + top;{თვითმფრინავი}=kendi + uçan;{ცათამბჯენი}=göğe + dayanan||Çeviri sözcükler
+sirala|“Bu sözcük nereden geldi?”|{ეს სიტყვა საიდან მოვიდა?}|{სად}|-den: {საიდან}
+sec|{თურქული წარმოშობისაა} ne demektir?|Türkçe kökenlidir.|Türkçeye çevrilmiştir.;Türkler sever.;Türkçesi yoktur.|{წარმოშობა} köken
+
+@ 4
+tablo: Pazarlık sözleri|İş;Kalıp|fiyat;{რა ღირს?}|yakınma;{ცოტა ძვირია!}|indirim;{ცოტა დამიკელით!}|alma;{კარგი, ავიღებ.}|para üstü;{ხურდა დაიტოვეთ!}
+anlat: {ხურდა} bozuk para ve para üstüdür; o da “ufak, kırıntı” anlamlı Farsça bir sözcükten yola çıkmıştır (Türkçede “hurda”!). {ხურდა დაიტოვეთ!}: “Üstü kalsın!”
+yanlis: {ერთი კილო ვაშლები}|{ერთი კილო ვაშლი}|Ölçüden sonra tekil
+yanlis: {რა ღირს ეს ვაშლები?}|{რა ღირს ეს ვაშლი?}|Pazarda tür adı tekil söylenir
+soz: ხურდა = bozuk para, para üstü
+soz: დამიკელით = indirim yapın
+soz: ხილი = meyve
+soz: ჩირი = kuru meyve
+soz: ნახევარი = yarım
+soz: ინებეთ = buyurun
+soz: ავიღებ = alacağım
+orn: ცოტა ძვირია. დამიკელით, გთხოვთ! = Biraz pahalı. Lütfen indirim yapın!
+orn: ნახევარი კილო ჩირი მინდა. = Yarım kilo kuru meyve istiyorum.
+orn: ხურდა არ მაქვს. = Bozuk param yok.
+orn: ინებეთ, თქვენი ხურდა. = Buyurun, paranızın üstü.
+kon: ემრე: დღეს ლექსიკონი მაქვს! ერთი კილო თაფლი, გთხოვთ. = Bugün sözlüğüm var! Bir kilo bal lütfen.
+kon: გამყიდველი: ყოჩაღ! ინებეთ. კიდევ რა გნებავთ? = Aferin! Buyurun. Başka ne istersiniz?
+kon: ემრე: ყურიც მინდა. = “Kuru” da istiyorum.
+kon: გამყიდველი: ყური?! ჩემი ყური?! = Kulak mı?! Benim kulağım mı?!
+kon: ემრე: არა, ხილი ... ყური ხილი! = Hayır, meyve ... “kuru” meyve!
+kon: გამყიდველი: აჰა, ჩირი! = Ha, kuru meyve!
+kon: ემრე: დიახ, ჩირი. ნახევარი კილო. = Evet, kuru meyve. Yarım kilo.
+kon: გამყიდველი: ინებეთ. ყური კი ჩემთან დარჩება! = Buyurun. Kulak ise bende kalacak!
+[dene]
+sec|Emre aslında ne istiyordu?|kuru meyve|kulak;bal;sözlük|{ჩირი}
+sec|“Üstü kalsın!” hangisidir?|{ხურდა დაიტოვეთ!}|{ხურდა მომეცით!};{ცოტა დამიკელით!};{ხურდა არ მაქვს!}|sizde kalsın
+[test]
+esle|İşi sözüyle eşleştir.|fiyat sorma={რა ღირს?};indirim={დამიკელით!};sunma={ინებეთ};alma={ავიღებ}||Pazar
+sirala|“Yarım kilo kuru meyve istiyorum.”|{ნახევარი კილო ჩირი მინდა.}|{ჩირები}|ölçüden sonra tekil
+sec|{ძვირია} sözcüğünün tersi hangisidir?|{იაფია}|{ახალია};{მძიმეა};{გემრიელია}|ucuz
+
+@ 5
+tablo: Seslenirken|Ad;Seslenme|{მეგობარი};{მეგობარო!}|{ფანჯარა};{ფანჯარავ!}|{და};{დაო!}|{ძმა};{ძმაო!}|{ბებია};{ბებო!}
+anlat: Seslenme kuralı: Ünsüz kökler {-ო} alır ({მეგობარ-ო}), çoğu ünlü {-ვ} alır ({ფანჯარა-ვ}), kısacık sözcükler {-ო} ister ({დაო, ძმაო}). Özel adlar ise olduğu gibi kalır: {ნინო! ლუკა!}
+anlat: İstanbulʼda kalan “pencere” kız kardeşine yazmış (ders için yazıldı):
+oku: ძვირფასო დაო ფანჯარავ, მე ისევ სტამბოლში ვარ. = Sevgili kız kardeşim Pancara, ben hâlâ İstanbulʼdayım.
+oku: აქ „პენჯერე“ მქვია. ზღვას ვუყურებ და თოლიებს ვითვლი. = Burada adım “pencere”. Denize bakıyor, martıları sayıyorum.
+oku: ბავშვები ცხვირს მაჭერენ და თოვლს ელოდებიან. = Çocuklar burunlarını bana dayayıp karı bekliyor.
+oku: მითხრეს, რომ შენ „ა“ უფრო გიყვარს. მე „ე“ მირჩევნია. = Dediler ki sen “a”yı daha çok seviyormuşsun. Ben “e”yi yeğlerim.
+oku: როცა ქარი მოდის, მგონია, რომ შენ აკაკუნებ. = Rüzgâr gelince sen vuruyorsun sanıyorum.
+oku: ვინც ორივე ენა იცის, ჩვენ შორის ხიდია. = İki dili de bilen, aramızda köprüdür.
+oku: მომწერე! შენი და, პენჯერე. = Bana yaz! Kız kardeşin, Pencere.
+soz: თოლია = martı
+soz: ელოდება = bekliyor
+soz: მირჩევნია = yeğlerim
+soz: აკაკუნებ = kapıyı vuruyorsun
+soz: მომწერე = bana yaz
+soz: მგონია = sanıyorum
+yanlis: {ძვირფასო მეგობარი!}|{ძვირფასო მეგობარო!}|Seslenirken ikisi de {-ო}
+yanlis: {მე ჩაი მირჩევნია ვიდრე ყავა.}|{მე ჩაი მირჩევნია ყავას.}|“-ye yeğlerim”: {-ს}
+orn: ჩაი მირჩევნია ყავას. = Çayı kahveye yeğlerim.
+orn: მეგობარო, სად მიდიხარ? = Arkadaş, nereye gidiyorsun?
+orn: ავტობუსს უკვე ნახევარი საათია ველოდები. = Yarım saattir otobüs bekliyorum.
+[dene]
+sec|“Sevgili arkadaşım!” hangisidir?|{ძვირფასო მეგობარო!}|{ძვირფასი მეგობარი!};{ძვირფასო მეგობარი!};{ძვირფასს მეგობარს!}|{-ო ... -ო}
+sec|Mektuba göre köprü kimdir?|iki dili de bilen kişi|martı;rüzgâr;tüccar|{ხიდია}
+[test]
+esle|Adı seslenmeyle eşleştir.|{და}={დაო!};{ბებია}={ბებო!};{ფანჯარა}={ფანჯარავ!};{მეგობარი}={მეგობარო!}||Seslenme
+sirala|“Çayı kahveye yeğlerim.”|{ჩაი მირჩევნია ყავას.}|{ყავა}|{-ს}
+dinle|{მგონია, რომ ვიღაც აკაკუნებს.}|Sanırım biri kapıyı vuruyor.|Biri kapıyı kapattı.;Kapıyı kimse açmıyor.;Kim olduğunu biliyorum.|{აკაკუნებს}
+
+@ 6
+tablo: İlk basılı Gürcüce sözlük|Soru;Yanıt|Ne zaman?;1629|Nerede?;Roma|Hangi diller?;{ქართული და იტალიური}|Kaç sözcük?;3.084
+anlat: Bir sözlüğün ilk sayfasını düşün: Dizgicinin önünde yepyeni harfler, yanında o harfleri okuyabilen tek bir kişi var. Aşağıdaki konuşma bir düştür (ders için yazıldı), ama belki de böyle olmuştur!
+yanlis: {ლექსიკონში სამი ათასი სიტყვებია.}|{ლექსიკონში სამი ათასი სიტყვაა.}|Sayıdan sonra tekil
+soz: დაიბეჭდა = basıldı
+soz: ასო = harf
+soz: იკითხება = okunuyor
+soz: იტალიური = İtalyanca
+soz: რომი = Roma
+soz: ბერი = keşiş
+soz: გავაგრძელოთ = sürdürelim
+soz: ყელი = boğaz, boyun
+orn: ეს წიგნი რომში დაიბეჭდა. = Bu kitap Romaʼda basıldı.
+orn: ეს ასო როგორ იკითხება? = Bu harf nasıl okunuyor?
+orn: ლექსიკონში სამი ათასზე მეტი სიტყვაა. = Sözlükte üç binden çok sözcük var.
+orn: ხვალ გავაგრძელოთ! = Yarın sürdürelim!
+kultur: Metal harflerle basılan ilk Gürcüce kitaplar Gürcistanʼda değil Romaʼda çıktı: 1629ʼda küçük bir alfabe kitabı ile Gürcüce–İtalyanca sözlük. Stefano Paoliniʼye sözcükleri, Kral Teimurazʼın elçisi olarak oraya giden Nikoloz Çolokaşvili öğretti. Tiflisʼteki ilk basımevi ise ancak 1709ʼda açıldı.
+kon: სტეფანო: ნიკოლოზ, ეს რა ასოა? = Nikoloz, bu hangi harf?
+kon: ნიკოლოზი: ეს „ყა“ არის. = Bu {ყა}.
+kon: სტეფანო: „კა“? = {კა} mı?
+kon: ნიკოლოზი: არა: „ყა“! ღრმად, ყელიდან! = Hayır: {ყა}! Derinden, boğazdan!
+kon: სტეფანო: „ქა“? = {ქა} mı?
+kon: ნიკოლოზი: დალიე წყალი და ხვალ გავაგრძელოთ. = Su iç, yarın sürdürelim.
+kon: სტეფანო: „წყალი“! აქაც „ყა“ არის! = {წყალი}! Burada da {ყა} var!
+kon: ნიკოლოზი: ხედავ? უკვე ქართულად ლაპარაკობ. = Gördün mü? Gürcüce konuşmaya başladın bile.
+[dene]
+sec|İlk Gürcüce sözlük nerede basıldı?|Romaʼda|Tiflisʼte;İstanbulʼda;Parisʼte|1629
+sec|Stefano hangi sesi çıkaramadı?|boğazdan gelen {ყ}|{მ};{ა};{ლ}|{ყელიდან}
+[test]
+esle|Bilgiyi eşleştir.|1629=ilk sözlük;Roma=basıldığı kent;{იტალიური}=sözlüğün ikinci dili;1709=Tiflisʼte basımevi||Kitabın yolculuğu
+sirala|“Bu harf nasıl okunuyor?”|{ეს ასო როგორ იკითხება?}|{კითხულობს}|edilgen: {იკითხება}
+sec|{დაიბეჭდა} ne demektir?|basıldı|yazıldı;okundu;satıldı|kitap için
+
+@ 7|Yazma|Bir sözcüğün pasaportu
+anlat: Sözcükler sınır geçiyorsa pasaportları da olmalı! Önce örnek pasaportu oku ve dinle. Hangi satır seni gülümsetti? (ders için yazıldı)
+oku: სახელი: ჩაი. = Adı: Çay.
+oku: დაბადების ადგილი: ჩინეთი. = Doğum yeri: Çin.
+oku: ასაკი: წლებს უკვე აღარ ითვლის. = Yaşı: Yılları artık saymıyor.
+oku: ნათესავები: თითქმის ყველა ქვეყანაში ჰყავს. = Akrabaları: Hemen her ülkede var.
+oku: გზა: ქარავნით, მთებსა და უდაბნოებზე. = Yolu: Kervanla, dağların ve çöllerin üstünden.
+oku: პროფესია: მეგობრებს ერთ მაგიდასთან კრებს. = Mesleği: Arkadaşları bir masada toplar.
+oku: საყვარელი ადგილი: ფანჯარასთან, წვიმის დროს. = En sevdiği yer: Pencerenin yanı, yağmur yağarken.
+oku: ვიზა: არ სჭირდება. ყველა სახლში თავისუფლად შედის. = Vizesi: Gerekmez. Her eve özgürce girer.
+soz: პასპორტი = pasaport
+soz: დაბადების ადგილი = doğum yeri
+soz: ასაკი = yaş
+soz: ნათესავი = akraba
+soz: ქარავანი = kervan
+soz: პროფესია = meslek
+soz: ვიზა = vize
+soz: თავისუფლად = özgürce, rahatça
+tablo: Pasaport satırları|Gürcüce;Türkçe|{სახელი};adı|{დაბადების ადგილი};doğum yeri|{ასაკი};yaşı|{ნათესავები};akrabaları|{პროფესია};mesleği|{საყვარელი ადგილი};en sevdiği yer
+anlat: Güçlü pasaportun sırrı: İki satır gerçek olsun (yer, yol), iki satır şiir (meslek, en sevdiği yer), son satır da gülümsetsin.
+yanlis: {ვიზა არ სჭირდება მე.}|{ვიზა არ მჭირდება.}|Bana gerek: {მჭირდება}
+yanlis: {დაბადებული ადგილი}|{დაბადების ადგილი}|doğum + yeri: {-ის}
+orn: რა პროფესიის ხართ? = Mesleğiniz ne?
+orn: ჩემი დაბადების ადგილი რიზეა. = Doğum yerim Rize.
+anlat: Yazma görevi: {შაქარი, ყავა, ჯიბე} ya da {საათი} için sekiz satırlık bir pasaport yaz. Meslek satırında o sözcüğün insanlara ne yaptığını düşün.
+[dene]
+sec|Çayın “mesleği” neydi?|arkadaşları toplamak|yolu göstermek;kervanı sürmek;dağa çıkmak|{მეგობრებს ... კრებს}
+sec|“Doğum yeri” hangisidir?|{დაბადების ადგილი}|{დაბადებული ადგილი};{საყვარელი ადგილი};{დაბადების დღე}|{-ის}
+dinle|{რა პროფესიის ხართ?}|Mesleğiniz ne?|Kaç yaşındasınız?;Nerede doğdunuz?;Vizeniz var mı?|{პროფესია}
+sirala|“Bana vize gerekmiyor.”|{მე ვიზა არ მჭირდება.}|{სჭირდება}|bana: {მჭირდება}
+yaz|“Yaş” (kaç yaşında) sözcüğünü Gürcüce yaz.|{ასაკი}||{ა-სა-კი}
+[test]
+sec|{წლებს უკვე აღარ ითვლის} ne demek ister?|Çok yaşlıdır.|Çok gençtir.;Sayı bilmez.;Yaşını gizler ve korkar.|sevimli abartı
+esle|Satırı eşleştir.|{სახელი}=adı;{ასაკი}=yaşı;{ნათესავები}=akrabaları;{პროფესია}=mesleği||Pasaport
+dinle|{ჩემი დაბადების ადგილი რიზეა.}|Doğum yerim Rize.|Rizeʼde çalışıyorum.;Rizeʼyi çok severim.;Doğum günüm bugün.|{ადგილი}
+sirala|“Her eve özgürce giriyor.”|{ყველა სახლში თავისუფლად შედის.}|{სახლები}|{ყველა} + tekil
+yaz|“Akraba” sözcüğünü Gürcüce yaz.|{ნათესავი}||{ნა-თე-სა-ვი}
+sec|{ქარავნით} nasıl demektir?|kervanla|gemiyle;trenle;yürüyerek|{-ით}
+sec|Hangi satır “şiir”dir?|{მეგობრებს ერთ მაგიდასთან კრებს}|{დაბადების ადგილი: ჩინეთი};{სახელი: ჩაი};{გზა: ქარავნით}|gerçek bilgi değil, imge
+sec|{მჭირდება} ne demektir?|bana gerek|istemiyorum;bende var;hoşuma gider|gereksinim
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özeti oku. Sonra bir ortak sözcük, bir yalancı dost ve bir çeviri sözcük yaz.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Ünlü düşmesi;{ბაზარი – ბაზრები}|Yalancı dost;{ქარი} rüzgâr|Çeviri sözcük;{ფეხბურთი}|Köken;{თურქული წარმოშობისაა}|Seslenme;{მეგობარო!}|Yeğlemek;{ჩაი მირჩევნია ყავას}|Gereksinim;{მჭირდება}
+anlat: Çeviri tuzağı: “Yabancı” üç sözcüğe ayrılır. {უცხო ენა} (yabancı dil), {უცხოელი} (başka ülkeden kişi), {უცნობი} (tanımadığım kişi). “Kapıda bir yabancı var” çoğu kez {უცნობი} ister!
+yanlis: {კართან უცხო ენა დგას.}|{კართან უცნობი დგას.}|Tanımadığım kişi: {უცნობი}
+orn: ქუჩაში უცნობმა კაცმა გამიღიმა. = Sokakta tanımadığım bir adam bana gülümsedi.
+orn: ეს უცხოელი ქართულად მღერის! = Bu yabancı Gürcüce şarkı söylüyor!
+orn: მაგრამ ყველა უცნობი მეგობარი შეიძლება გახდეს. = Ama her tanımadığın, arkadaş olabilir.
+soz: უცხოელი = yabancı (başka ülkeden)
+soz: უცნობი = tanınmayan (kişi)
+kultur: Dünyada çayın adı iki ana yoldan yayıldı. Karadan, İpek Yoluʼyla gelenler “ça” dedi: Türkçe “çay”, Gürcüce {ჩაი}, Farsça “çay”. Denizden, Çinʼin güney kıyısındaki limanlardan gelenler “te” dedi: örneğin Fransızca “thé”, Almanca “Tee”. Bir dilin çaya ne dediğine bak, çayın oraya hangi yoldan geldiğini anla!
+oku: სიტყვა, რომელიც არავის უყვარდა = Kimsenin sevmediği sözcük
+oku: ლექსიკონში სიტყვები ღამით ლაპარაკობდნენ. = Sözlükte sözcükler geceleri konuşurdu.
+oku: „მე ლამაზი ვარ“, ამბობდა „ვარსკვლავი“. „მე თბილი ვარ“, ამბობდა „პური“. = “Ben güzelim,” derdi “yıldız”. “Ben sıcağım,” derdi “ekmek”.
+oku: მხოლოდ „მაგრამ“ დუმდა. „შენ ყველაფერს აფუჭებ!“ უთხრეს მას. = Yalnız “ama” susardı. “Sen her şeyi bozuyorsun!” dediler ona.
+oku: ერთ ღამეს „მაგრამ“ წავიდა. = Bir gece “ama” gitti.
+oku: დილით გოგო წერილს წერდა: „ავად ხარ ... მალე ადგები.“ რაღაც აკლდა. = Sabah bir kız mektup yazıyordu: “Hastasın ... yakında kalkarsın.” Bir şey eksikti.
+oku: სიტყვები შეშინდნენ და გარეთ გაიქცნენ: „დაბრუნდი, გთხოვ!“ = Sözcükler korktu ve dışarı koştu: “Geri dön, lütfen!”
+oku: „ავად ხარ, მაგრამ მალე ადგები“, დაწერა გოგომ. წინადადებამ ამოისუნთქა. = “Hastasın ama yakında kalkarsın,” yazdı kız. Tümce derin bir soluk aldı.
+soz: აფუჭებ = bozuyorsun
+soz: აკლდა = eksikti
+soz: შეშინდნენ = korktular
+soz: წინადადება = tümce; öneri
+soz: ამოისუნთქა = derin soluk aldı
+anlat: Yazma görevi: Sözlükten bir sözcük kaçıyor: {გმადლობთ, თუ} ya da {ხვალ}. O gün neler olur? Altı tümceyle anlat.
+[dene]
+sec|“Ama” olmayınca mektupta ne eksildi?|umut|imza;tarih;harf|{მაგრამ მალე ადგები}
+sec|“Tanımadığım adam” hangisidir?|{უცნობი კაცი}|{უცხო ენა};{უცხოელი კაცი};{ნაცნობი კაცი}|{უცნობი}
+sirala|“Sokakta tanımadığım bir adam gülümsedi.”|{ქუჩაში უცნობმა კაცმა გაიღიმა.}|{უცნობი}|yapan: {-მა}
+yaz|“Tümce” sözcüğünü Gürcüce yaz.|{წინადადება}||{წი-ნა-და-დე-ბა}
+dinle|{ჩაი მირჩევნია ყავას.}|Çayı kahveye yeğlerim.|Kahveyi çaya yeğlerim.;Çay da kahve de içerim.;Çayı kahveyle severim.|{მირჩევნია}
+[test]
+sec|{ჩაი} sözcüğü hangi yolun izini taşır?|kara yolunun|deniz yolunun;hava yolunun;ırmağın|“ça” ailesi
+sirala|“Pazarlar sabahları gürültülüdür.”|{ბაზრები დილით ხმაურიანია.}|{ბაზარი}|çoğul: {ბაზრები}
+dinle|{ეს სიტყვა ბერძნული წარმოშობისაა.}|Bu sözcük Yunanca kökenlidir.|Bu sözcük Yunancaya geçti.;Yunanca zor bir dildir.;Bu sözcüğün kökeni bilinmiyor.|{ბერძნული}
+sec|Boşluğa ne gelir? {შენ რა ___?} (Ne gerekiyor sana?)|{გჭირდება}|{მჭირდება};{სჭირდება};{ჭირდები}|sana: {გ-}
+yaz|“Rüzgâr” sözcüğünü Gürcüce yaz.|{ქარი}||{ქა-რი}
+sec|{„მაგრამ“ დუმდა} ne anlatır?|“Ama” susuyordu.|“Ama” şarkı söylüyordu.;“Ama” gitmişti.;“Ama” gülüyordu.|{დუმდა}
+esle|İki yarıyı birleştir.|{უცხო}={ენა};{უცნობი}={კაცი};{დაბადების}={ადგილი};{ერთი კილო}={ვაშლი}||Ünitenin kalıpları
+sec|{ფეხბურთი} neden özel bir alıntıdır?|Parçaları Gürcüceye çevrilmiştir.|Hiç değişmemiştir.;Türkçeden gelmiştir.;Çok yenidir.|ayak + top
+
+@@
+sec|{ბინა} ne demektir?|daire|bina;bahçe;kat|yalancı dost
+dinle|{ძლიერი ქარი ქრის.}|Güçlü bir rüzgâr esiyor.|Yoğun kar yağıyor.;Kar erimeye başladı.;Rüzgâr dindi.|{ქრის}
+sirala|“Bu kitap Romaʼda basıldı.”|{ეს წიგნი რომში დაიბეჭდა.}|{წიგნმა}|edilgen: yalın
+sec|{ხურდა დაიტოვეთ!} ne demektir?|Üstü kalsın!|Bozuk para verin!;İndirim yapın!;Paramı geri verin!|{დაიტოვეთ}
+yaz|“Futbol” sözcüğünü Gürcüce yaz.|{ფეხბურთი}||{ფეხი} + {ბურთი}

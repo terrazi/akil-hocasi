@@ -1,0 +1,287 @@
+@ 1
+tablo: Ne kadar eminsin?|Gürcüce;Türkçe|{უეჭველად};kuşkusuz|{ალბათ};herhâlde|{შესაძლოა};olabilir ki|{არა მგონია};sanmıyorum
+tablo: Bağlayıcı kutusu|İş;Söz|başka deyişle;{სხვა სიტყვებით}|bu yüzden;{ამიტომ}|buna karşın;{მიუხედავად ამისა}|sonunda;{საბოლოოდ}
+anlat: Görüşünün gücünü ayarla! Her tümceye “kuşkusuz” diyen inandırıcı olmaz. Kanıtın güçlüyse {უეჭველად}, tahminse {ალბათ}, olasılıksa {შესაძლოა} de. {შესაძლოა} ardından istek biçimi gelir: {შესაძლოა, წვიმდეს.}
+yanlis: {მე მომხრე ვარ ეს.}|{მე ამის მომხრე ვარ.}|Neden yana? {-ის}: {ამის}
+yanlis: {ამას წინააღმდეგი ვარ.}|{ამის წინააღმდეგი ვარ.}|Neye karşı? {ამის}
+soz: უეჭველად = kuşkusuz
+soz: შესაძლოა = olabilir ki
+soz: არა მგონია = sanmıyorum
+soz: სხვა სიტყვებით = başka deyişle
+soz: საბოლოოდ = sonunda
+soz: ანანასი = ananas|foto/1f34d
+soz: პიცა = pizza|foto/1f355
+soz: ნაჭერი = dilim, parça
+orn: არა მგონია, რომ დღეს იწვიმოს. = Bugün yağmur yağacağını sanmıyorum.
+orn: შესაძლოა, მართალი იყო. = Haklı olabilirsin.
+orn: ამ გეგმის წინააღმდეგი ვარ. = Bu plana karşıyım.
+orn: სხვა სიტყვებით, ფული არ გვაქვს. = Başka deyişle paramız yok.
+soz: გეგმა = plan
+kon: ლევანი: პიცაზე ანანასი არ უნდა იყოს! = Pizzanın üstünde ananas olmamalı!
+kon: ანა: რატომ? მე მომხრე ვარ. = Neden? Ben yanayım.
+kon: ლევანი: პირველ რიგში, ანანასი ხილია. = Her şeyden önce, ananas meyvedir.
+kon: ანა: პომიდორიც ხილია! = Domates de meyvedir!
+kon: ლევანი: გარდა ამისა, ტკბილია. = Ayrıca tatlıdır.
+kon: ანა: მეორე მხრივ, შენ უკვე სამი ნაჭერი შეჭამე. = Öte yandan, sen çoktan üç dilim yedin.
+kon: ლევანი: ამრიგად ... მეოთხეც მინდა. = Sonuç olarak ... dördüncüyü de istiyorum.
+[dene]
+sec|“Bu plana karşıyım.” hangisidir?|{ამ გეგმის წინააღმდეგი ვარ.}|{ამ გეგმის მომხრე ვარ.};{ამ გეგმას მივდივარ.};{ეს გეგმა მომწონს.}|{-ის წინააღმდეგი}
+sec|Levaniʼnin görüşünü ne çürüttü?|yediği üç dilim|domates;tatlılık;meyve|sözü başka, işi başka
+[test]
+esle|Eminlik sırasını tanı.|{უეჭველად}=kuşkusuz;{ალბათ}=herhâlde;{შესაძლოა}=olabilir ki;{არა მგონია}=sanmıyorum||Ne kadar emin?
+sirala|“Başka deyişle paramız yok.”|{სხვა სიტყვებით, ფული არ გვაქვს.}|{გვყავს}|cansız: {გვაქვს}
+sec|{შესაძლოა} ardından ne gelir?|istek biçimi|buyruk;ad;soru sözcüğü|{წვიმდეს}
+
+@ 2
+tablo: Özet mi, yorum mu?|Tümce;Hangisi?|{ბიჭმა ძაღლი იპოვა.};özet|{ფილმი ძალიან კარგი იყო.};yorum|{გოგო ქალაქში წავიდა.};özet|{ცუდი დასასრული ჰქონდა.};yorum
+tablo: Kaynağı gösterirken|Kalıp;Türkçe|{ავტორის აზრით};yazara göre|{ტექსტის მიხედვით};metne göre|{ავტორი წერს, რომ ...};yazar yazıyor ki ...
+anlat: Özette “ben” yoktur. Görüşünü söylemek istiyorsan özeti bitir, nokta koy, sonra {ჩემი აზრით} diye yeni tümceye başla. Okur kimin konuştuğunu her an bilmelidir.
+yanlis: {ტექსტი მიხედვით}|{ტექსტის მიხედვით}|“-e göre”: {-ის მიხედვით}
+yanlis: {ავტორი აზრით}|{ავტორის აზრით}|Kimin görüşü? {-ის}
+soz: დასასრული = son, bitiş
+soz: მიხედვით = -e göre
+soz: ავტორი = yazar
+soz: მომიყევი = bana anlat
+soz: გრძელდებოდა = sürüyordu
+soz: პოულობს = buluyor
+soz: უფრო მოკლედ = daha kısa
+orn: ავტორის აზრით, წიგნი მეგობარია. = Yazara göre kitap bir arkadaştır.
+orn: ტექსტის მიხედვით, ეს დიდი ხნის წინ მოხდა. = Metne göre bu çok uzun zaman önce oldu.
+orn: ამბავს კარგი დასასრული აქვს. = Öykünün iyi bir sonu var.
+orn: მომიყევი, რა მოხდა! = Ne olduğunu bana anlat!
+kon: დათო: ფილმი ორ საათს გრძელდებოდა. = Film iki saat sürdü.
+kon: მაია: მოკლედ მომიყევი. = Kısaca anlat.
+kon: დათო: ბიჭი ძაღლს კარგავს, ყველგან ეძებს და პოულობს. = Oğlan köpeğini yitiriyor, her yerde arıyor ve buluyor.
+kon: მაია: უფრო მოკლედ! = Daha kısa!
+kon: დათო: ძაღლი! სად არის? აი, აქ! = Köpek! Nerede? İşte burada!
+kon: მაია: კიდევ უფრო მოკლედ! = Daha da kısa!
+kon: დათო: ჰავ! = Hav!
+kon: მაია: ახლა ფილმის ნახვა მინდა. = Şimdi filmi görmek istiyorum.
+[dene]
+sec|Hangisi yorumdur?|{ფილმი მოსაწყენი იყო.}|{ბიჭი სახლში დაბრუნდა.};{ძაღლი იპოვეს.};{ფილმი ორ საათს გრძელდებოდა.}|görüş bildirir
+sec|“Yazara göre” hangisidir?|{ავტორის აზრით}|{ავტორი აზრით};{ავტორთან};{ავტორისთვის წერს}|{-ის აზრით}
+[test]
+sirala|“Öykünün iyi bir sonu var.”|{ამბავს კარგი დასასრული აქვს.}|{ჰყავს}|sahip {-ს} alır
+sec|Datonun son özeti neden komiktir?|Tek bir havlamadır.|Çok uzundur.;Filmle ilgisizdir.;Bir şarkıdır.|{ჰავ!}
+esle|Kalıbı anlamıyla eşleştir.|{მოკლედ}=kısaca;{ტექსტის მიხედვით}=metne göre;{ჩემი აზრით}=bence;{ავტორის აზრით}=yazara göre||Kim konuşuyor?
+
+@ 3
+tablo: Addan fiile|Ad;Fiil;Türkçe|{დაცვა};{იცავს};koruyor|{გამოყენება};{იყენებს};kullanıyor|{დაზოგვა};{ზოგავს};tutumlu davranıyor|{დაბინძურება};{აბინძურებს};kirletiyor
+tablo: Ne, nereye?|Atık;Gürcüce|kâğıt;{ქაღალდი}|cam;{მინა}|plastik;{პლასტმასი}|yemek artığı;{საჭმლის ნარჩენები}
+anlat: Doğa tümcelerinde “koruyan” çoğu kez biziz: {გარემო უნდა დავიცვათ.} (Çevreyi korumalıyız.) Bu kalıpta korunan şey yalın kalır: {გარემო, ტყე, მდინარე}.
+yanlis: {გარემოს უნდა დავიცვათ.}|{გარემო უნდა დავიცვათ.}|İstek biçiminde nesne yalın
+yanlis: {ჩვენ წყალი ვზოგავთ.}|{ჩვენ წყალს ვზოგავთ.}|Süren işte nesne {-ს}
+soz: იცავს = koruyor
+soz: ზოგავს = tutumlu kullanıyor
+soz: აბინძურებს = kirletiyor
+soz: ნარჩენები = artıklar, atıklar
+soz: ურნა = çöp kutusu
+soz: ბოთლი = şişe
+soz: პლასტმასი = plastik
+soz: ჰაერი = hava (soluduğumuz)
+orn: ტყე ჰაერს ასუფთავებს. = Orman havayı temizler.
+orn: ონკანი დაკეტე, წყალი დაზოგე! = Musluğu kapat, suyu tutumlu kullan!
+orn: პლასტმასი ზღვას აბინძურებს. = Plastik denizi kirletiyor.
+orn: ძველი ბოთლი ლარნაკად გამოვიყენე. = Eski şişeyi vazo olarak kullandım.
+soz: ასუფთავებს = temizliyor
+soz: ონკანი = musluk
+kon: ურნა: გმადლობთ! მე ქაღალდს ვჭამ. = Teşekkürler! Ben kâğıt yerim.
+kon: ბიჭი: ურნა ლაპარაკობს?! = Çöp kutusu konuşuyor mu?!
+kon: ურნა: დიახ. მაგრამ ეს ბანანია! ბანანს ჩემი და ჭამს, მწვანე ურნა. = Evet. Ama bu muz! Muzu kız kardeşim yer, yeşil kutu.
+kon: ბიჭი: და ბოთლს? = Ya şişeyi?
+kon: ურნა: ბოთლს – ჩემი ძმა, ყვითელი ურნა. = Şişeyi erkek kardeşim yer, sarı kutu.
+kon: ბიჭი: და ჩემს რვეულს? = Ya benim defterimi?
+kon: ურნა: ქაღალდია ... მაგრამ არა! მასწავლებელმა უკვე დამირეკა. = Kâğıt ... ama olmaz! Öğretmen beni çoktan aradı.
+[dene]
+sec|“Çevreyi korumalıyız.” hangisidir?|{გარემო უნდა დავიცვათ.}|{გარემოს ვაბინძურებთ.};{გარემო არ გვინდა.};{გარემოს უნდა ვცადოთ.}|{დაცვა}
+sec|Muzu hangi kutu yer?|yeşil|sarı;mavi;kırmızı|{მწვანე ურნა}
+[test]
+esle|Adı fiiliyle eşleştir.|{დაცვა}={იცავს};{გამოყენება}={იყენებს};{დაზოგვა}={ზოგავს};{დაბინძურება}={აბინძურებს}||Fiil ailesi
+sirala|“Plastik denizi kirletiyor.”|{პლასტმასი ზღვას აბინძურებს.}|{იცავს}|nesne {-ს}
+sec|{ჰაერი} nedir?|soluduğumuz hava|yağmurlu hava;gökyüzü;rüzgâr|ormanın temizlediği
+
+@ 4
+tablo: Kibarca karşı çıkmak|Kalıp;Türkçe|{ნაწილობრივ გეთანხმები.};Kısmen katılıyorum.|{სხვანაირად ვფიქრობ.};Farklı düşünüyorum.|{ნება მომეცი, დავამატო.};İzin ver, ekleyeyim.|{რით დაამტკიცებ?};Neyle kanıtlarsın?
+anlat: Tartışmada karşındakinin sözünü önce kendi sözcüklerinle yinele: {ანუ შენ ფიქრობ, რომ ...} (Yani düşünüyorsun ki ...). “Beni dinledi” diyen kişi, seni de dinler.
+yanlis: {ამას გეთანხმები.}|{ამაში გეთანხმები.}|“Bunda” katılırım: {ამაში}
+yanlis: {უნდა დავიძინებ.}|{უნდა დავიძინო.}|{უნდა} + istek
+soz: ნაწილობრივ = kısmen
+soz: დავამატო = ekleyeyim
+soz: არგუმენტი = kanıt, gerekçe
+soz: დებატები = münazara
+soz: სადილი = öğle yemeği
+soz: დასრულდა = sona erdi
+soz: სხვანაირად = başka türlü
+orn: ნაწილობრივ გეთანხმები, მაგრამ ... = Kısmen katılıyorum ama ...
+orn: ნება მომეცი, ერთი რამ დავამატო. = İzin ver, bir şey ekleyeyim.
+orn: ეს ძლიერი არგუმენტია. = Bu güçlü bir kanıt.
+orn: სადილის შემდეგ ვისეირნოთ! = Öğle yemeğinden sonra gezelim!
+kon: ნინო: თემა: უნდა დავიძინოთ თუ არა სადილის შემდეგ? = Konu: Öğle yemeğinden sonra uyumalı mıyız?
+kon: ბაბუა: მე მომხრე ვარ. = Ben yanayım.
+kon: ლუკა: მე წინააღმდეგი ვარ. დღე მოკლეა! = Ben karşıyım. Gün kısa!
+kon: ნინო: ბაბუა, თქვენი არგუმენტი? = Dede, sizin kanıtınız?
+kon: ლუკა: ბაბუას უკვე სძინავს! = Dede çoktan uyumuş!
+kon: ნინო: ეს ყველაზე ძლიერი არგუმენტია. = Bu en güçlü kanıt.
+kon: ლუკა: მაშინ მეც დავიძინებ. = O zaman ben de uyuyayım.
+kon: ნინო: ამრიგად, დებატები დასრულდა. ჩუმად! = Sonuç olarak münazara sona erdi. Sessiz olun!
+[dene]
+sec|{ნაწილობრივ გეთანხმები} ne kadar katılmaktır?|biraz|tümüyle;hiç;çoktan|kısmen
+sec|Dedenin kanıtı neydi?|uyuması|uzun bir konuşma;bir kitap;saat|{ბაბუას უკვე სძინავს!}
+[test]
+esle|Kalıbı işiyle eşleştir.|{გეთანხმები}=katılma;{სხვანაირად ვფიქრობ}=karşı çıkma;{ნება მომეცი}=izin isteme;{რით დაამტკიცებ?}=kanıt isteme||Münazara
+sirala|“Bu çok güçlü bir kanıt.”|{ეს ძალიან ძლიერი არგუმენტია.}|{სუსტი}|{ძლიერი} güçlü
+sec|“Uyumalıyım.” hangisidir?|{უნდა დავიძინო.}|{უნდა დავიძინებ.};{უნდა მძინავს.};{მინდა ძილი ვარ.}|{უნდა} + istek
+
+@ 5
+tablo: Gazeteye mektup|Bölüm;Kalıp|seslenme;{პატივცემულო რედაქციავ!}|neden yazıyorum;{გწერთ, რადგან ...}|istek;{გთხოვთ, ...}|kapanış;{პატივისცემით, ...}
+anlat: Fabrika kuruldu, ırmak temiz kaldı. Ama öykü orada bitmedi! Toplantıdaki o anne bir yıl sonra gazeteye yazıyor (ders için yazıldı):
+oku: პატივცემულო რედაქციავ! მე ის დედა ვარ, რომელმაც კრებაზე ხმა ამოიღო. = Sayın yazı işleri! Ben toplantıda sesini yükselten o anneyim.
+oku: ახლა ქარხანაში ვმუშაობ. ყოველ ორშაბათს წყალს ვამოწმებთ. = Şimdi fabrikada çalışıyorum. Her pazartesi suyu denetliyoruz.
+oku: ერთხელ ფილტრი გაფუჭდა. „ხვალ შევაკეთებთ“, თქვა დირექტორმა. = Bir kez filtre bozuldu. “Yarın onarırız,” dedi müdür.
+oku: მე ორი ჭიქა წყალი მივუტანე. მან ორივეს შეხედა და მანქანები მაშინვე გააჩერა. = Ona iki bardak su götürdüm. İkisine de baktı ve makineleri hemen durdurdu.
+oku: კარგი კანონი აუცილებელია. მაგრამ ვიღაცამ ჭიქაც უნდა მოიტანოს. = İyi yasa gereklidir. Ama birinin bardağı da getirmesi gerekir.
+oku: პატივისცემით, მარინე. = Saygılarımla, Marine.
+soz: პატივცემულო = sayın
+soz: რედაქცია = yazı işleri
+soz: კრება = toplantı
+soz: ხმა ამოიღო = sesini çıkardı, konuştu
+soz: გაფუჭდა = bozuldu
+soz: გააჩერა = durdurdu
+soz: აუცილებელი = gerekli
+yanlis: {დირექტორი მანქანები გააჩერა.}|{დირექტორმა მანქანები გააჩერა.}|Bitmiş geçişli iş: {-მა}
+yanlis: {ყველა ორშაბათი ვმუშაობ.}|{ყოველ ორშაბათს ვმუშაობ.}|“Her pazartesi”: {ყოველ -ს}
+orn: გწერთ, რადგან ეს ყველას ეხება. = Size yazıyorum, çünkü bu herkesi ilgilendiriyor.
+orn: ლიფტი ისევ გაფუჭდა! = Asansör yine bozuldu!
+orn: კრება ხუთ საათზე დაიწყება. = Toplantı saat beşte başlayacak.
+soz: ეხება = ilgilendiriyor
+[dene]
+sec|Müdürü ne durdurdu?|iki bardak su|yasa;gazete;para|kanıtın gücü
+sec|{ვიღაცამ ჭიქაც უნდა მოიტანოს} ne demek ister?|Yasa yetmez, sorumluluk alan biri gerekir.|Bardaklar kırılmış.;Herkes susamış.;Müdür su getirmeli.|imge
+[test]
+sirala|“Asansör yine bozuldu.”|{ლიფტი ისევ გაფუჭდა.}|{გააფუჭა}|kendiliğinden: {გაფუჭდა}
+sec|Mektubun sonunda hangisi yazılır?|{პატივისცემით}|{პატივცემულო};{გამარჯობა};{გწერთ}|saygılarımla
+dinle|{კრება ხუთ საათზე დაიწყება.}|Toplantı saat beşte başlayacak.|Toplantı beş saat sürdü.;Toplantı beşte bitti.;Beş toplantı var.|{დაიწყება}
+
+@ 6
+tablo: Hangi tür?|Yapıt;Tür|{ზღაპარი};anlatı|{ლექსი};lirik|{პიესა};dram|{რომანი};anlatı|{აკვნის სიმღერა};lirik
+tablo: Tema bir sözcük, ileti bir tümce|Tema;İleti|{მეგობრობა};{მეგობარი გაჭირვებაში ჩანს.}|{სიმართლე};{სიმართლეს მოკლე გზა აქვს.}|{შრომა};{რასაც დათესავ, იმას მოიმკი.}
+anlat: İletiyi bulmak için kahramanın başta ve sonda söylediği sözleri karşılaştır. Arada ne değiştiyse, ileti oradadır.
+yanlis: {კონფლიქტი გარეშე}|{კონფლიქტის გარეშე}|“-siz”: {-ის გარეშე}
+soz: პიესა = oyun (tiyatro)
+soz: რომანი = roman
+soz: მოთხრობა = öykü
+soz: გაჭირვება = darlık, zor zaman
+soz: პრობლემა = sorun
+soz: თავი = baş; (kitapta) bölüm
+soz: მშვიდად = sakince
+orn: მეგობარი გაჭირვებაში ჩანს. = Dost zor günde belli olur.
+orn: ეს რომანი ოცი თავისგან შედგება. = Bu roman yirmi bölümden oluşuyor.
+orn: პიესა სცენაზე ცოცხლდება. = Oyun sahnede canlanır.
+orn: რასაც დათესავ, იმას მოიმკი. = Ne ekersen onu biçersin.
+soz: შედგება = oluşuyor
+soz: დათესავ = ekersin
+soz: მოიმკი = biçersin
+kultur: Sulhan-Saba Orbelianiʼnin “Yalanın Bilgeliği” adlı kitabında kişiler kavga etmez, öykü anlatarak tartışır! Bir kral, veziri, oğlu, oğlunun öğretmeni Leon ve saraydan Ruka karşı karşıyadır; herkes görüşünü bir masalla savunur. Kitap onlarca kısa öyküden oluşur. Bir münazarada kanıt yerine masal getirmek ... sen olsan ne anlatırdın?
+kon: გმირი: ავტორო, რატომ მაქვს ამდენი პრობლემა? = Yazar, neden bu kadar sorunum var?
+kon: ავტორი: კონფლიქტის გარეშე ამბავი არ არსებობს. = Çatışma olmadan öykü olmaz.
+kon: გმირი: ერთი მშვიდი თავი მაინც დაწერე! = Hiç değilse sakin bir bölüm yaz!
+kon: ავტორი: კარგი: „გმირი მშვიდად სვამდა ჩაის.“ = Peki: “Kahraman sakince çay içiyordu.”
+kon: გმირი: რა კარგია! = Ne güzel!
+kon: ავტორი: „უცებ კარზე დააკაკუნეს.“ = “Birden kapı çalındı.”
+kon: გმირი: ვიცოდი! = Biliyordum!
+[dene]
+sec|Hangisi tema değil iletidir?|{მეგობარი გაჭირვებაში ჩანს.}|{მეგობრობა};{შრომა};{სიმართლე}|ileti bir tümcedir
+sec|Sabaʼnın kitabında kişiler nasıl tartışır?|öykü anlatarak|kılıçla;şarkıyla;susarak|kültür notu
+[test]
+esle|Yapıtı türüyle eşleştir.|{ლექსი}=lirik;{პიესა}=dram;{რომანი}=uzun anlatı;{მოთხრობა}=kısa anlatı||Türler
+sirala|“Oyun sahnede canlanır.”|{პიესა სცენაზე ცოცხლდება.}|{კვდება}|dram
+sec|{კონფლიქტის გარეშე} ne demektir?|çatışma olmadan|çatışma yüzünden;çatışmadan sonra;çatışmaya karşı|{გარეშე}
+
+@ 7|Konuşma|Bir dakika yağmuru savun
+anlat: En zor savunma, kimsenin savunmadığını savunmaktır! Önce örnek konuşmayı dinle ve oku. Hangi neden seni inandırdı? (ders için yazıldı)
+oku: ძვირფასო მსმენელებო! დღეს მე წვიმას ვიცავ. = Sevgili dinleyiciler! Bugün ben yağmuru savunuyorum.
+oku: პირველ რიგში, წვიმის გარეშე პური არ გვექნებოდა. = Her şeyden önce, yağmur olmasa ekmeğimiz olmazdı.
+oku: გარდა ამისა, წვიმაში ორი ადამიანი ერთ ქოლგას იყოფს. ასე იწყება მეგობრობა. = Ayrıca yağmurda iki kişi bir şemsiyeyi paylaşır. Arkadaşlık böyle başlar.
+oku: მართალია, ფეხსაცმელი სველდება. მაგრამ ფეხსაცმელი გაშრება, მოგონება კი დარჩება. = Doğru, ayakkabı ıslanır. Ama ayakkabı kurur, anı ise kalır.
+oku: ზოგი იტყვის: „მზე უფრო მხიარულია“. ნაწილობრივ გეთანხმებით. = Kimileri “Güneş daha neşelidir,” diyecek. Size kısmen katılıyorum.
+oku: მეორე მხრივ, ცისარტყელას ორივე სჭირდება! = Öte yandan, gökkuşağına ikisi de gerekir!
+oku: ამრიგად: წვიმას ნუ ეჩხუბებით. ქოლგა გაშალეთ და მეზობელი დაპატიჟეთ. = Sonuç olarak: Yağmurla kavga etmeyin. Şemsiyenizi açın ve komşunuzu çağırın.
+soz: ვიცავ = savunuyorum, koruyorum
+soz: იყოფს = paylaşıyor
+soz: სველდება = ıslanıyor
+soz: გაშრება = kuruyacak
+soz: მოგონება = anı
+soz: ცისარტყელა = gökkuşağı|foto/1f308
+soz: ქოლგა = şemsiye|foto/2602
+soz: დაპატიჟეთ = davet edin
+tablo: Konuşmanın iskeleti|Adım;Kalıp|1 görüş;{დღეს მე ... ვიცავ}|2 neden;{პირველ რიგში}|3 ikinci neden;{გარდა ამისა}|4 karşı görüş;{ზოგი იტყვის}|5 yanıt;{მეორე მხრივ}|6 sonuç;{ამრიგად}
+anlat: {მართალია, ... მაგრამ ...} (doğru, ... ama ...) münazaranın en güçlü kapısıdır. Karşı görüşü önce sen söylersen, kimse sana karşı kullanamaz!
+yanlis: {მე წვიმა ვიცავ.}|{მე წვიმას ვიცავ.}|Süren iş: nesne {-ს}
+yanlis: {წვიმას ნუ იჩხუბეთ!}|{წვიმას ნუ ეჩხუბებით!}|Yasakta şimdiki biçim
+orn: მართალია, შორსაა, მაგრამ ლამაზია. = Doğru, uzak ama güzel.
+orn: ქოლგა გაშალე, წვიმს! = Şemsiyeni aç, yağmur yağıyor!
+anlat: Konuşma görevi: Şunlardan birini bir dakika savun: pazartesi günü, bulaşık yıkamak, geç kalan otobüs, soğan. Altı adımı izle ve bir gülümsetme ekle.
+[dene]
+sec|Yağmurun arkadaşlık getirmesinin nedeni nedir?|Şemsiye paylaşılır.|Herkes eve koşar.;Hava soğur.;Ekmek pişer.|{ერთ ქოლგას იყოფს}
+sec|{ფეხსაცმელი გაშრება, მოგონება კი დარჩება} hangi adımdır?|karşı görüşü yanıtlama|selamlama;sonuç;soru|{მართალია, ... მაგრამ}
+dinle|{ცისარტყელას ორივე სჭირდება.}|Gökkuşağına ikisi de gerekir.|Gökkuşağı iki renklidir.;Gökkuşağını ikimiz gördük.;İki gökkuşağı var.|{ორივე}
+sirala|“Doğru, uzak ama güzel.”|{მართალია, შორსაა, მაგრამ ლამაზია.}|{ახლოსაა}|{მართალია ... მაგრამ}
+yaz|“Gökkuşağı” sözcüğünü Gürcüce yaz.|{ცისარტყელა}||{ცის} + {სარტყელი}: göğün kuşağı
+[test]
+sec|Konuşmanın son isteği nedir?|Komşunu şemsiyene çağır.|Evde kal.;Yeni ayakkabı al.;Güneşi bekle.|{დაპატიჟეთ}
+esle|Adımı kalıbıyla eşleştir.|neden={პირველ რიგში};karşı görüş={ზოგი იტყვის};yanıt={მეორე მხრივ};sonuç={ამრიგად}||İskelet
+dinle|{ქოლგა გაშალე, წვიმს!}|Şemsiyeni aç, yağmur yağıyor!|Şemsiyeni kapat, yağmur dindi!;Şemsiyem yok, ıslandım!;Yağmur yağarsa şemsiye al!|{გაშალე}
+sirala|“Bugün ben yağmuru savunuyorum.”|{დღეს მე წვიმას ვიცავ.}|{წვიმა}|nesne {-ს}
+yaz|“Anı” sözcüğünü Gürcüce yaz.|{მოგონება}||{მო-გო-ნე-ბა}
+sec|{სველდება} sözcüğünün tersi hangisidir?|{შრება}|{იზრდება};{იწყება};{ცოცხლდება}|kuruyor
+sec|{წვიმას ნუ ეჩხუბებით!} ne ister?|kavga etmemeyi|yağmuru beklemeyi;şemsiye almayı;ıslanmayı|{ნუ}
+sec|Karşı görüşü neden kendin söylemelisin?|Güven kazandırır.|Süre dolar.;Kural öyledir.;Dinleyen uyur.|güçlü savunma
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özeti oku. Sonra “okul bahçesi” üzerine bir görüş, bir neden ve bir karşı görüş yaz.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Yanayım;{ამის მომხრე ვარ}|Karşıyım;{ამის წინააღმდეგი ვარ}|Olabilir ki;{შესაძლოა}|-e göre;{ტექსტის მიხედვით}|Çevre;{გარემო უნდა დავიცვათ}|Katılıyorum;{ამაში გეთანხმები}|-siz;{კონფლიქტის გარეშე}
+anlat: Çeviri tuzağı: “Karşı” dörde ayrılır. Görüşe karşı {წინააღმდეგი}, sokağın karşısı {მოპირდაპირე მხარე}, yağmura karşın {მიუხედავად}, akşama karşı (akşama doğru) {საღამოსკენ}.
+yanlis: {სკოლის წინააღმდეგი ვცხოვრობ.}|{სკოლის პირდაპირ ვცხოვრობ.}|Karşısında: {პირდაპირ}
+orn: სკოლის პირდაპირ ძველი ხეა. = Okulun karşısında eski bir ağaç var.
+orn: საღამოსკენ აცივდა. = Akşama doğru hava soğudu.
+orn: ყველას თავისი აზრი აქვს. = Herkesin kendi görüşü vardır.
+soz: პირდაპირ = karşısında; dümdüz
+soz: საღამოსკენ = akşama doğru
+soz: აცივდა = soğudu (hava)
+oku: უსახელო ხიდი = Adsız köprü
+oku: ორ სოფელს შორის ახალი ხიდი ააშენეს. = İki köyün arasına yeni bir köprü kurdular.
+oku: „ზემო ხიდი დავარქვათ!“ ამბობდნენ ერთნი. „არა, ქვემო ხიდი!“ ამბობდნენ მეორენი. = “Adı Yukarı Köprü olsun!” diyordu birileri. “Hayır, Aşağı Köprü!” diyordu ötekiler.
+oku: ათი წელი კამათობდნენ. ხიდზე კი არავინ დადიოდა. = On yıl tartıştılar. Köprüden ise kimse geçmiyordu.
+oku: ერთ დღეს ქარმა პატარა გოგოს ქუდი მოსტაცა. გოგო ხიდზე გაიქცა. = Bir gün rüzgâr küçük bir kızın şapkasını kaptı. Kız köprüye koştu.
+oku: მეორე მხრიდან ბიჭი მორბოდა. ქუდი მან დაიჭირა. = Öbür yandan bir oğlan koşuyordu. Şapkayı o yakaladı.
+oku: „სად იპოვე?“ ჰკითხა დედამ გოგოს. „იქ, სადაც შევხვდით“, უპასუხა მან. = “Nerede buldun?” diye sordu annesi kıza. “Orada, karşılaştığımız yerde,” dedi kız.
+oku: იმ დღიდან ხიდს ასე ჰქვია: „სადაც შევხვდით“. = O günden beri köprünün adı budur: “Karşılaştığımız Yer”.
+soz: უსახელო = adsız
+soz: დავარქვათ = ad verelim
+soz: მოსტაცა = elinden kaptı
+soz: მორბოდა = koşarak geliyordu
+soz: შევხვდით = karşılaştık
+soz: კამათობდნენ = tartışıyorlardı
+anlat: Yazma görevi: Köprünün yanına asılacak levha için dört tümce yaz: Kim kurdu, neden adsız kaldı, adını kim verdi, geçenden ne istiyoruz?
+[dene]
+sec|Köprünün adını gerçekte ne koydu?|iki çocuğun karşılaşması|başkan;kavga;on yıl|{სადაც შევხვდით}
+sec|“Okulun karşısında” hangisidir?|{სკოლის პირდაპირ}|{სკოლის წინააღმდეგი};{სკოლის მიუხედავად};{სკოლისკენ}|yer: {პირდაპირ}
+sirala|“Akşama doğru hava çok soğudu.”|{საღამოსკენ ძალიან აცივდა.}|{დილით}|{-სკენ} doğru
+yaz|“Adsız” sözcüğünü Gürcüce yaz.|{უსახელო}||{უ-სახელ-ო}
+dinle|{ხიდზე არავინ დადიოდა.}|Köprüden kimse geçmiyordu.|Köprüde herkes yürüyordu.;Köprü yıkılmıştı.;Köprüyü kimse kurmadı.|{არავინ}
+[test]
+sec|Öykünün iletisi hangisidir?|Karşılaşmak, haklı çıkmaktan değerlidir.|Köprü kurmak pahalıdır.;Rüzgâr tehlikelidir.;Adlar uzun olmalıdır.|ileti bir tümcedir
+sirala|“Herkesin kendi görüşü vardır.”|{ყველას თავისი აზრი აქვს.}|{ყველა}|sahip {-ს} alır
+dinle|{არა მგონია, რომ ის მოვიდეს.}|Geleceğini sanmıyorum.|Gelmesini istemiyorum.;Geldiğini biliyorum.;Gelirse sevinirim.|{არა მგონია}
+sec|Boşluğa ne gelir? {წვიმის ___ პური არ იქნება.} (yağmursuz)|{გარეშე}|{გამო};{მიხედვით};{შემდეგ}|{-ის გარეშე}
+yaz|“Toplantı” sözcüğünü Gürcüce yaz.|{კრება}||{კრე-ბა}
+sec|{უსახელო} sözcüğündeki {უ-} ne anlatır?|-siz|çok;yeni;en|{უხმო, უსახელო}
+esle|İki yarıyı birleştir.|{ამის}={მომხრე ვარ};{ამაში}={გეთანხმები};{ტექსტის}={მიხედვით};{შესაძლოა,}={წვიმდეს}||Ünitenin kalıpları
+sec|“Metne göre” hangisidir?|{ტექსტის მიხედვით}|{ტექსტის გარეშე};{ტექსტის პირდაპირ};{ტექსტისკენ}|{მიხედვით}
+
+@@
+sec|{უეჭველად} ne demektir?|kuşkusuz|belki;kısmen;sonunda|çok emin
+dinle|{ამის წინააღმდეგი ვარ.}|Buna karşıyım.|Bundan yanayım.;Bunu isterim.;Bunu bilmiyorum.|{წინააღმდეგი}
+sirala|“Musluğu kapat, suyu tutumlu kullan!”|{ონკანი დაკეტე, წყალი დაზოგე!}|{გააღე}|buyrukta nesne yalın
+sec|{პატივისცემით} nereye yazılır?|mektubun sonuna|mektubun başına;zarfın arkasına;başlığa|saygılarımla
+yaz|“Şemsiye” sözcüğünü Gürcüce yaz.|{ქოლგა}||{ქოლ-გა}

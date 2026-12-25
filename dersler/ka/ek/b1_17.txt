@@ -1,0 +1,291 @@
+@ 1
+tablo: Üç kardeş yan yana|Yapan;Yapılmış;Yapılacak|{მწერალი};{დაწერილი};{დასაწერი}|{მხატვარი};{დახატული};{დასახატი}|{მკერავი};{შეკერილი};{შესაკერი}|{მრეცხავი};{გარეცხილი};{გასარეცხი}
+tablo: Dördüncü kardeş: -mamış|Örnek;Türkçe|{უთქმელი სიტყვა};söylenmemiş söz|{გაუხსნელი წერილი};açılmamış mektup|{დაუწერელი კანონი};yazılı olmayan yasa|{უძინარი ღამე};uykusuz gece
+anlat: Dördüncü kardeş baştaki {უ-} ile tanınır: iş hiç yapılmamıştır. {გახსნილი წერილი} (açılmış), {გაუხსნელი წერილი} (açılmamış). Gürcücenin en sevdiği “-siz, -mamış” kapısı budur.
+yanlis: {წაკითხული წიგნი ხვალ უნდა წავიკითხო.}|{წასაკითხი წიგნი ხვალ უნდა წავიკითხო.}|Daha okunmadı: {წასაკითხი}
+yanlis: {ბავშვი, რომელიც მტირალი}|{ბავშვი, რომელიც ტირის}|{რომელიც} ardından fiil gelir
+soz: დასაწერი = yazılacak
+soz: გარეცხილი = yıkanmış
+soz: გასარეცხი = yıkanacak
+soz: დალაგებული = toplanmış, düzenli
+soz: დასალაგებელი = toplanacak
+soz: შეჭმული = yenmiş
+soz: გაუხსნელი = açılmamış
+soz: ჭურჭელი = bulaşık, kap kacak
+orn: მაგიდაზე გაუხსნელი წერილი დევს. = Masada açılmamış bir mektup duruyor.
+orn: დღეს ბევრი დასაწერი მაქვს. = Bugün yazacak çok şeyim var.
+orn: მომღიმარმა კაცმა კარი გაგვიღო. = Gülümseyen adam bize kapıyı açtı.
+orn: ჭურჭელი უკვე გარეცხილია. = Bulaşık çoktan yıkanmış.
+kon: დედა: გაკვეთილები დაწერილია? = Ödevler yazıldı mı?
+kon: დიტო: დასაწერია. = Yazılacak.
+kon: დედა: ჭურჭელი გარეცხილია? = Bulaşık yıkandı mı?
+kon: დიტო: გასარეცხია. = Yıkanacak.
+kon: დედა: ოთახი დალაგებულია? = Oda toplandı mı?
+kon: დიტო: დასალაგებელია. = Toplanacak.
+kon: დედა: და ნამცხვარი? = Ya pasta?
+kon: დიტო: შეჭმულია! = Yenmiş!
+soz: ნამცხვარი = pasta, hamur tatlısı
+[dene]
+sec|“Yıkanacak bulaşık” hangisidir?|{გასარეცხი ჭურჭელი}|{გარეცხილი ჭურჭელი};{მრეცხავი ჭურჭელი};{გაურეცხავი კაცი}|yapılacak: {გასა-...-ი}
+sec|Dito gerçekten hangi işi bitirmişti?|pastayı yemeyi|ödevi;bulaşığı;odayı|{შეჭმულია!}
+[test]
+esle|Kardeşleri tanı.|{მწერალი}=yazan;{დაწერილი}=yazılmış;{დასაწერი}=yazılacak;{დაუწერელი}=yazılmamış||Tek kök
+sirala|“Bugün yazacak çok şeyim var.”|{დღეს ბევრი დასაწერი მაქვს.}|{დაწერილი}|yapılacak: {დასაწერი}
+sec|{უძინარი ღამე} nedir?|uykusuz gece|uzun gece;uyuyan gece;karanlık gece|{უ-} = -siz
+
+@ 2
+tablo: Önce, sırasında, sonra|Önce;Sırasında;Sonra|{ჭამამდე};{ჭამისას};{ჭამის შემდეგ}|{ძილამდე};{ძილისას};{ძილის შემდეგ}|{გასვლამდე};{გასვლისას};{გასვლის შემდეგ}
+tablo: Kapıdaki yazılar|Yazı;Türkçe|{შესვლისას დააკაკუნე!};Girerken kapıyı vur!|{გასვლისას კარი დაკეტე!};Çıkarken kapıyı kilitle!|{დალევამდე შეანჯღრიე!};İçmeden önce çalkala!
+anlat: İki işi aynı anda yapanı {თან ... თან ...} ile anlat: {თან ჭამს, თან ლაპარაკობს.} (Hem yiyor hem konuşuyor.) Kısa, canlı ve konuşmada çok sık!
+yanlis: {ჭამასას ნუ ლაპარაკობ!}|{ჭამისას ნუ ლაპარაკობ!}|Sondaki {-ა} düşer: {ჭამ-ისას}
+yanlis: {გასვლა შემდეგ}|{გასვლის შემდეგ}|{შემდეგ} ister: {-ის}
+soz: სიარულისას = yürürken
+soz: შესვლისას = girerken
+soz: დააკაკუნე = kapıyı vur
+soz: შეანჯღრიე = çalkala
+soz: შეხება = dokunma
+soz: სუნთქვა = nefes alma, soluma
+soz: მცველი = bekçi, koruma görevlisi
+soz: გასაგებია = anlaşıldı
+orn: ძილამდე ერთ ზღაპარს გიამბობ. = Uykudan önce sana bir masal anlatırım.
+orn: თან მღერის, თან ჭურჭელს რეცხავს. = Hem şarkı söylüyor hem bulaşık yıkıyor.
+orn: გასვლამდე ფანჯარა დაკეტე! = Çıkmadan önce pencereyi kapat!
+orn: კითხვისას დრო სწრაფად გადის. = Okurken zaman hızlı geçer.
+kon: მცველი: შესვლისას ტელეფონი გამორთე! = Girerken telefonu kapat!
+kon: ბიჭი: კარგი. = Peki.
+kon: მცველი: ნახვისას ხელით ნუ შეეხები! = Bakarken elinle dokunma!
+kon: ბიჭი: გასაგებია. = Anlaşıldı.
+kon: მცველი: სიარულისას ნუ დარბიხარ! = Yürürken koşma!
+kon: ბიჭი: სიარულისას როგორ ვირბინო?! = Yürürken nasıl koşayım?!
+kon: მცველი: ... წესი წესია. = ... Kural kuraldır.
+kon: ბიჭი: და სუნთქვისას? = Ya nefes alırken?
+kon: მცველი: ჩუმად! = Sessizce!
+[dene]
+sec|“Uykudan önce” hangisidir?|{ძილამდე}|{ძილისას};{ძილის შემდეგ};{ძილში}|{-მდე}
+sec|{თან ტირის, თან იცინის.} ne demektir?|Hem ağlıyor hem gülüyor.|Ağladıktan sonra gülüyor.;Ne ağlıyor ne gülüyor.;Gülerken susuyor.|aynı anda
+[test]
+esle|Zamanı eşleştir.|{ჭამამდე}=yemekten önce;{ჭამისას}=yemek yerken;{ჭამის შემდეგ}=yemekten sonra;{ჭამის გარეშე}=yemeden||Yemek çevresinde
+sirala|“Çıkmadan önce pencereyi kapat!”|{გასვლამდე ფანჯარა დაკეტე!}|{გასვლისას}|önce: {-მდე}
+sec|{შესვლისას დააკაკუნე!} yazısı nerede olur?|kapıda|şişede;kitapta;tabakta|girerken
+
+@ 3
+tablo: Türkçede bir, Gürcücede kaç?|Türkçe;Gürcüce|saz çalmak;{უკრავს}|zil çalmak;{რეკავს}|cüzdan çalmak;{იპარავს}|halay oynamak;{ცეკვავს}|top oynamak;{თამაშობს}
+tablo: Dört ünlü dans|Dans;Nasıl?|{ქართული};gelinle damadın zarif dansı|{აჭარული};neşeli kıyı dansı|{ხორუმი};savaşçıların dansı|{მთიულური};hızlı dağ dansı
+anlat: Türkçe “çalmak” Gürcücede üç ayrı fiildir, “oynamak” da iki. Önce sor: Müzik mi, zil mi, hırsız mı? Dans mı, oyun mu?
+yanlis: {ბიჭი დოლს თამაშობს.}|{ბიჭი დოლზე უკრავს.}|Çalgı: {-ზე უკრავს}
+yanlis: {ტელეფონი უკრავს.}|{ტელეფონი რეკავს.}|Zil sesi: {რეკავს}
+soz: იპარავს = çalıyor (hırsız)
+soz: ნეფე-პატარძალი = gelin ile damat
+soz: წყვილი = çift
+soz: ნაბიჯი = adım
+soz: ტაში = alkış|foto/1f44f
+soz: გიტარა = gitar|foto/1f3b8
+soz: ჩოხა = çoha (geleneksel giysi)
+soz: ზარი = çan, zil|foto/1f514
+orn: ჩემი და გიტარაზე უკრავს. = Kız kardeşim gitar çalıyor.
+orn: ზარი რეკავს, გაკვეთილი იწყება! = Zil çalıyor, ders başlıyor!
+orn: ნეფე-პატარძალი პირველი ცეკვავს. = Gelinle damat ilk dans eder.
+orn: ვიღაცამ ჩემი ქუდი მოიპარა! = Biri şapkamı çaldı!
+kon: ბექა: ცეკვავთ? = Dans eder misiniz?
+kon: თეკლა: ვცეკვავ, მაგრამ ცუდად. = Ederim ama kötü.
+kon: ბექა: მეც! მაშინ კარგი წყვილი ვართ. = Ben de! O hâlde iyi bir çiftiz.
+kon: თეკლა: ვაი! ეს ჩემი ფეხია! = Ay! Bu benim ayağım!
+kon: ბექა: უკაცრავად! მე მარცხნივ წავედი. = Özür dilerim! Ben sola gittim.
+kon: თეკლა: მე კი მარჯვნივ. = Ben de sağa.
+kon: ბექა: ყველა ტაშს გვიკრავს! = Herkes bizi alkışlıyor!
+kon: თეკლა: ჰგონიათ, რომ ახალი ცეკვაა. = Yeni bir dans sanıyorlar.
+[dene]
+sec|Boşluğa ne gelir? {ქურდი ჩანთას ___.}|{იპარავს}|{უკრავს};{რეკავს};{თამაშობს}|hırsız çalar
+sec|Konuklar neden alkışladı?|Yeni bir dans sandılar.|Müzik güzeldi.;Düğün bitti.;Beka düştü.|{ახალი ცეკვაა}
+[test]
+esle|Fiili işiyle eşleştir.|{უკრავს}=gitar;{რეკავს}=zil;{იპარავს}=hırsız;{თამაშობს}=top||Hangi çalmak?
+sirala|“Kız kardeşim gitar çalıyor.”|{ჩემი და გიტარაზე უკრავს.}|{თამაშობს}|{-ზე უკრავს}
+sec|{ნეფე-პატარძალი} kimlerdir?|gelin ile damat|anne ile baba;iki şarkıcı;iki komşu|düğün
+
+@ 4
+tablo: Sunucunun sözleri|İş;Kalıp|açılış;{ქალბატონებო და ბატონებო!}|tanıtım;{დღეს თქვენთვის იმღერებს ...}|istek;{გთხოვთ, გამორთოთ ტელეფონები!}|alkış;{შევხვდეთ ტაშით!}
+anlat: Bas ses olmasa şarkı yıkılırdı; peki şarkıcılar olmasa sunucu ne yapardı? Aşağıdaki sahne arkasında her dakika bir ses eksiliyor.
+yanlis: {დღეს იმღერებს გუნდს.}|{დღეს იმღერებს გუნდი.}|Gelecekte yapan yalındır
+soz: წამყვანი = sunucu
+soz: უფრო სწორად = daha doğrusu
+soz: დასახვედრად = karşılamaya
+soz: სიჩუმე = sessizlik
+soz: სცენა = sahne
+soz: ულამაზესი = çok güzel, en güzel
+soz: შევხვდეთ ტაშით! = alkışlarla karşılayalım!
+orn: ქალბატონებო და ბატონებო, კონცერტი იწყება! = Bayanlar baylar, konser başlıyor!
+orn: ის ორშაბათს მოდის, უფრო სწორად, სამშაბათს. = Pazartesi geliyor, daha doğrusu salı.
+orn: დარბაზში სიჩუმე იყო. = Salonda sessizlik vardı.
+orn: გთხოვთ, გამორთოთ ტელეფონები! = Lütfen telefonlarınızı kapatın!
+kon: წამყვანი: დღეს თქვენთვის იმღერებს გუნდი „სამი ხმა“! = Bugün sizin için “Üç Ses” topluluğu söyleyecek!
+kon: ბექა: მხოლოდ ორია. მესამე ავტობუსშია. = Yalnız iki kişi var. Üçüncüsü otobüste.
+kon: წამყვანი: უფრო სწორად, გუნდი „ორი ხმა“! = Daha doğrusu “İki Ses” topluluğu!
+kon: ბექა: ახლა ერთია. მეორე მესამის დასახვედრად წავიდა. = Şimdi bir kişi. İkincisi üçüncüyü karşılamaya gitti.
+kon: წამყვანი: ქალბატონებო და ბატონებო, „ერთი ხმა“! = Bayanlar baylar, “Bir Ses”!
+kon: ბექა: და იმ ერთს ხმა დაეკარგა. = O bir kişinin de sesi kısıldı.
+kon: წამყვანი: მაშინ შევხვდეთ ტაშით: „სიჩუმე“! = O zaman alkışlarla karşılayalım: “Sessizlik”!
+kon: ბექა: ულამაზესი სიმღერაა. = Çok güzel bir şarkı.
+[dene]
+sec|{უფრო სწორად} ne zaman söylenir?|sözünü düzeltirken|vedalaşırken;alkışlarken;soru sorarken|daha doğrusu
+sec|Sonunda sahnede ne vardı?|sessizlik|üç şarkıcı;bir davul;otobüs|{„სიჩუმე“}
+[test]
+esle|İşi sözüyle eşleştir.|açılış={ქალბატონებო და ბატონებო!};alkış={შევხვდეთ ტაშით!};düzeltme={უფრო სწორად};istek={გთხოვთ}||Sunucu
+sirala|“Bayanlar baylar, konser başlıyor!”|{ქალბატონებო და ბატონებო, კონცერტი იწყება!}|{მთავრდება}|açılış
+sec|İkinci şarkıcı nereye gitti?|üçüncüyü karşılamaya|eve;yemeğe;hastaneye|{დასახვედრად}
+
+@ 5
+tablo: Bir ses nasıl olur?|Gürcüce;Türkçe|{ღრმა};derin|{მაღალი};tiz, yüksek|{დაბალი};pes, alçak|{თბილი};sıcak|{ხავერდოვანი};kadifemsi
+anlat: Bir yıl sonra Luka çekmecede bir şey buldu (ders için yazıldı):
+oku: ლუკამ ბაბუის უჯრაში ძველი კასეტა იპოვა. = Luka dedesinin çekmecesinde eski bir kaset buldu.
+oku: მან ღილაკს დააჭირა. ჯერ ხმაური ისმოდა, მერე – ბანი. = Düğmeye bastı. Önce cızırtı duyuldu, sonra bas ses.
+oku: ხმა ღრმა და თბილი იყო. = Ses derin ve sıcaktı.
+oku: „ეს ჩემი ხმაა!“ გაუკვირდა ლუკას. = “Bu benim sesim!” diye şaştı Luka.
+oku: ბაბუამ თვალები დახუჭა. „არა, ეს ბაბუაჩემია“, თქვა მან. = Dedesi gözlerini kapadı. “Hayır, bu benim dedem,” dedi.
+oku: ლუკამ კასეტასთან ერთად იმღერა, ბაბუამ კი თითით რიტმი აჩვენა. = Luka kasetle birlikte söyledi, dedesi de parmağıyla ritmi gösterdi.
+oku: ერთ პატარა ოთახში სამი დრო მღეროდა. = Küçücük bir odada üç zaman şarkı söylüyordu.
+soz: კასეტა = kaset
+soz: ღილაკი = düğme
+soz: დააჭირა = bastı
+soz: ისმოდა = duyuluyordu
+soz: გაუკვირდა = şaştı
+soz: დახუჭა = (gözünü) kapadı
+soz: ხავერდოვანი = kadifemsi
+yanlis: {ბაბუა თვალები დახუჭა.}|{ბაბუამ თვალები დახუჭა.}|Bitmiş geçişli iş: {-მ}
+yanlis: {ლუკამ გაუკვირდა.}|{ლუკას გაუკვირდა.}|Şaşan {-ს} alır
+orn: შორიდან სიმღერა ისმოდა. = Uzaktan bir şarkı duyuluyordu.
+orn: თვალები დახუჭე და მოუსმინე! = Gözlerini kapa ve dinle!
+orn: ყველას გაუკვირდა. = Herkes şaşırdı.
+[dene]
+sec|Kasetteki ses kimindi?|dedenin dedesinin|Lukaʼnın;babasının;radyocunun|{ეს ბაბუაჩემია}
+sec|{სამი დრო მღეროდა} ne anlatır?|Kuşaklar bir şarkıda buluştu.|Üç saat söylediler.;Üç şarkı vardı.;Saat üçtü.|imge
+[test]
+sirala|“Uzaktan bir şarkı duyuluyordu.”|{შორიდან ერთი სიმღერა ისმოდა.}|{უსმენდა}|kendiliğinden: {ისმოდა}
+sec|{ხავერდოვანი ხმა} nasıl bir sestir?|yumuşak ve sıcak|tiz ve kırık;çok hızlı;duyulmayan|kadife gibi
+dinle|{თვალები დახუჭე და მოუსმინე!}|Gözlerini kapa ve dinle!|Gözlerini aç ve bak!;Kapıyı kapa ve sus!;Dinle ve söyle!|{დახუჭე}
+
+@ 6
+tablo: Seslerin adları|Ses;Görevi|{მთქმელი};ezgiyi başlatır|{ბანი};alttan taşır|{კრიმანჭული};Guriaʼda en tepede dans eder
+tablo: Birlikte söyleyenler|Kaç kişi?;Gürcüce|tek başına;{მარტო}|ikisi birden;{ორივე}|üçü birden;{სამივე}|hepsi;{ყველა ერთად}
+anlat: {კრიმანჭული} batıdaki Guria bölgesinin gırtlaktan, tiz, kıvrımlı sesidir. İlk duyan insan mı kuş mu olduğunu ayıramaz!
+yanlis: {სამივე ხმები}|{სამივე ხმა}|{სამივე} ardından da tekil
+soz: კოსმოსი = uzay
+soz: პლანეტა = gezegen
+soz: სამივე = üçü birden
+soz: ორივე = ikisi de
+soz: როგორც ჩანს = görünen o ki
+soz: შესაძლებელია = olanaklı, olabilir
+soz: ჩხუბობენ = kavga ediyorlar
+orn: სამივე ხმა ერთად ჟღერს. = Üç ses birlikte tınlıyor.
+orn: როგორც ჩანს, წვიმა იქნება. = Görünen o ki yağmur yağacak.
+orn: ეს შესაძლებელია? = Bu olabilir mi?
+orn: ორივე ძმა ერთ გუნდში მღერის. = İki kardeş de aynı koroda söylüyor.
+soz: ჟღერს = tınlıyor, ses veriyor
+kultur: Voyager araçlarının altın plağında bütün dünyadan yalnızca 27 müzik parçası var; biri Gürcü şarkısı “Çakrulo”. Kaydı Erisioni topluluğu, İlia Zakaidze ve Rostom Saginaşviliʼnin solistliğinde söylemişti. O sesler 1977ʼden beri yolda, bugün Güneş Sistemiʼnin çok ötesinde!
+kon: ზიპი: კოსმოსში რაღაც მღერის! = Uzayda bir şey şarkı söylüyor!
+kon: ზუპი: რამდენი ხმაა? = Kaç ses var?
+kon: ზიპი: სამი. = Üç.
+kon: ზუპი: ჩხუბობენ? = Kavga mı ediyorlar?
+kon: ზიპი: არა. სხვადასხვა რამეს ამბობენ, მაგრამ ერთად. = Hayır. Başka başka şeyler söylüyorlar ama birlikte.
+kon: ზუპი: ეს შესაძლებელია? = Bu olabilir mi?
+kon: ზიპი: როგორც ჩანს, იმ პლანეტაზე – კი. = Görünen o ki o gezegende evet.
+kon: ზუპი: მაშინ იქ გავფრინდეთ! = O zaman oraya uçalım!
+[dene]
+sec|Altın plakta kaç müzik parçası var?|27|3;100;1.977|Voyager
+sec|Uzaylı Zupi neye şaştı?|Farklı sözlerin birlikte söylenmesine|Gezegenin rengine;Şarkının uzunluğuna;Sessizliğe|{მაგრამ ერთად}
+[test]
+esle|Sesi göreviyle eşleştir.|{მთქმელი}=başlatan;{ბანი}=taşıyan;{კრიმანჭული}=tepede dolaşan;{მსმენელი}=dinleyen||Çoksesli
+sirala|“Görünen o ki yağmur yağacak.”|{როგორც ჩანს, წვიმა იქნება.}|{იყო}|gelecek: {იქნება}
+sec|{ორივე ძმა} kaç kişidir?|iki|bir;üç;dört|ikisi de
+
+@ 7|Dinleme|Canlı yayın: Damat nerede?
+anlat: Radyocu Lia bir köy düğününden canlı yayında. Ama bir sorun var! Önce metne bakmadan dinle: Damat ile gelin nerede ve ne yapıyor?
+kon: ლია: გამარჯობა, ძვირფასო მსმენელებო! პირდაპირი ეთერი ქორწილიდან! = Merhaba sevgili dinleyiciler! Düğünden canlı yayın!
+kon: ლია: ბატონო ზურაბ, თქვენ სიძის მამა ხართ? = Bay Zurab, siz damadın babası mısınız?
+kon: ზურაბი: დიახ. სიძე ხომ არ გინახავთ? = Evet. Damadı gördünüz mü?
+kon: ლია: დაიკარგა?! = Kayboldu mu?!
+kon: ზურაბი: ათი წუთის წინ აქ იდგა. = On dakika önce burada duruyordu.
+kon: ლია: ქალბატონო მზია, თქვენ რამე იცით? = Mzia Hanım, siz bir şey biliyor musunuz?
+kon: მზია: სამზარეულოდან სიმღერა ისმის. = Mutfaktan şarkı duyuluyor.
+kon: ლია: ჩვენც იქ მივდივართ ... აი, სიძე! რას აკეთებთ? = Biz de oraya gidiyoruz ... İşte damat! Ne yapıyorsunuz?
+kon: სიძე: ხინკალს ვახვევ! სტუმარი ორასია, მზარეული კი – ერთი. = Hinkali sarıyorum! Konuk iki yüz, aşçı ise bir.
+kon: ლია: და პატარძალი? = Ya gelin?
+kon: პატარძალი: აქ ვარ! მე ვხარშავ. = Buradayım! Ben haşlıyorum.
+kon: ლია: ძვირფასო მსმენელებო, ეს ოჯახი ბედნიერი იქნება! = Sevgili dinleyiciler, bu aile mutlu olacak!
+soz: პირდაპირი ეთერი = canlı yayın
+soz: ისმის = duyuluyor
+soz: ვახვევ = sarıyorum
+soz: ვხარშავ = haşlıyorum
+soz: მზარეული = aşçı
+soz: სტუმარი = konuk
+soz: გინახავთ = gördünüz mü (hiç)
+soz: ბედნიერი = mutlu
+tablo: Radyoda|Kalıp;Türkçe|{ძვირფასო მსმენელებო!};Sevgili dinleyiciler!|{პირდაპირი ეთერი};canlı yayın|{ჩვენი სტუმარია ...};konuğumuz ...|{ხვალამდე!};yarın görüşmek üzere!
+anlat: Dinleme ipucu: {აი} sözcüğü “işte!” demektir ve aranan şeyin bulunduğunu haber verir. {აი, სიძე!} duyunca “bulundu” de!
+yanlis: {ორასი სტუმრები}|{ორასი სტუმარი}|Sayıdan sonra tekil
+yanlis: {მსმენელები, გამარჯობა!}|{მსმენელებო, გამარჯობა!}|Seslenirken {-ო}
+orn: სამზარეულოდან კარგი სუნი მოდის. = Mutfaktan güzel bir koku geliyor.
+orn: ბედნიერები იყავით! = Mutlu olun! (evlenenlere)
+[dene]
+sec|Damat neden ortadan kayboldu?|Aşçıya yardım ediyordu.|Uyuyordu.;Kaçmıştı.;Şarkı yazıyordu.|{ხინკალს ვახვევ!}
+sec|Yeri Lia nasıl buldu?|Mutfaktan gelen şarkıdan|Telefon edip sorarak;Ayak izinden;Haritadan|{სიმღერა ისმის}
+dinle|{ათი წუთის წინ აქ იდგა.}|On dakika önce burada duruyordu.|On dakika sonra gelecek.;On dakikadır burada.;Onda buradan geçti.|{წინ} önce
+sirala|“Konuk iki yüz, aşçı ise bir.”|{სტუმარი ორასია, მზარეული კი ერთი.}|{და}|{კი} = ise
+yaz|“Aşçı” sözcüğünü Gürcüce yaz.|{მზარეული}||{მზა-რე-უ-ლი}
+[test]
+sec|Lia neden “bu aile mutlu olacak” dedi?|İşi birlikte yapıyorlar.|Çok konukları var.;Hinkali ucuz.;Radyoda çıktılar.|biri sarıyor, biri haşlıyor
+esle|Kişiyi sözüyle eşleştir.|{ლია}={პირდაპირი ეთერი!};{ზურაბი}={ათი წუთის წინ აქ იდგა.};{სიძე}={ხინკალს ვახვევ!};{პატარძალი}={მე ვხარშავ.}||Düğün
+dinle|{ბედნიერები იყავით!}|Mutlu olun!|Mutluyuz!;Mutlu musunuz?;Mutluydular!|{იყავით}
+sirala|“Mutfaktan güzel bir koku geliyor.”|{სამზარეულოდან კარგი სუნი მოდის.}|{სამზარეულოში}|-dan: {-დან}
+yaz|“Mutlu” sözcüğünü Gürcüce yaz.|{ბედნიერი}||{ბედ-ნი-ე-რი}
+sec|{პირდაპირი ეთერი} nedir?|canlı yayın|eski kayıt;düğün şarkısı;hava raporu|radyo
+sec|{სიმღერა ისმის} ile {სიმღერას უსმენს} farkı nedir?|duyuluyor – dinliyor|söylüyor – yazıyor;bitti – başladı;yüksek – alçak|kendiliğinden / isteyerek
+sec|Düğünde kaç konuk vardı?|200|10;20;100|{ორასი}
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özeti oku. Sonra bir “-ecek”, bir “-irken” ve bir “hem ... hem” tümcesi yaz.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Yapan;{მომღერალი}|Yapılmış;{ნამღერი, დაწერილი}|Yapılacak;{დასაწერი}|-mamış;{დაუწერელი}|-ken;{ჭამისას}|Hem ... hem;{თან ... თან}|Üçü birden;{სამივე}
+anlat: Çeviri tuzağı: “Söyledi” iki yola ayrılır. Söz söylediyse {თქვა}, şarkı söylediyse {იმღერა}. “Annem bir şarkı söyledi” {დედამ სიმღერა იმღერა}, “Annem bir söz söyledi” {დედამ ერთი სიტყვა თქვა}.
+yanlis: {ბაბუამ სიმღერა თქვა.}|{ბაბუამ სიმღერა იმღერა.}|Şarkı: {იმღერა}
+orn: დაუწერელი კანონი: სტუმარი პირველი ჭამს. = Yazılı olmayan yasa: Önce konuk yer.
+orn: მან ერთი სიტყვა თქვა და წავიდა. = Bir söz söyledi ve gitti.
+orn: ცეკვისას ნაბიჯებს ნუ ითვლი! = Dans ederken adımlarını sayma!
+kultur: {ქართული} adlı düğün dansında erkek, kadına hiç dokunmaz; giysisinin ucu bile değmemelidir. Kadın kuğu gibi süzülür, ayakları uzun eteğin altında görünmez. Erkeğin gövdesi dik kalır, bakışı hep kadındadır. Bütün saygı o küçücük aralıktadır!
+oku: დოლი, რომელიც დუმდა = Susan davul
+oku: ოსტატ შიოს ძველი დოლი ჰქონდა. ერთ გაზაფხულს დოლი აღარ ჟღერდა. = Usta Şioʼnun eski bir davulu vardı. Bir ilkbahar davul artık ses vermiyordu.
+oku: შიომ შიგნით ჩაიხედა: ჩიტს იქ ბუდე გაეკეთებინა. = Şio içine baktı: Bir kuş orada yuva yapmıştı.
+oku: სოფელში ქორწილი იყო. „დოლი მოიტანე!“ სთხოვეს შიოს. = Köyde düğün vardı. “Davulu getir!” diye rica ettiler Şioʼdan.
+oku: „ვერ მოვიტან. დაკავებულია“, უპასუხა მან. = “Getiremem. Dolu,” diye yanıtladı.
+oku: სტუმრებმა გაიცინეს და ტაშით იცეკვეს. = Konuklar güldü ve alkışla dans etti.
+oku: ივნისში ბარტყები გაფრინდნენ. შიომ დოლს ფრთხილად დაარტყა. = Haziranda yavrular uçtu. Şio davula dikkatle vurdu.
+oku: დოლი ისევ ჟღერდა, მაგრამ მასში რაღაც მსუბუქი იყო. = Davul yine ses veriyordu ama içinde hafif bir şey vardı.
+oku: „ეს რა რიტმია?“ ჰკითხეს. „გაფრენა“, თქვა შიომ. = “Bu hangi ritim?” diye sordular. “Uçuş,” dedi Şio.
+soz: დუმდა = susuyordu
+soz: შიგნით = içeriye, içeride
+soz: ბუდე = kuş yuvası
+soz: ბარტყი = kuş yavrusu
+soz: დაკავებული = dolu, meşgul
+soz: დაარტყა = vurdu
+soz: ფრთხილად = dikkatle
+anlat: Yazma görevi: Bir çalgının başından geçeni altı tümceyle anlat. Bir {-ისას}, bir “-mamış” sıfatı ({უ-}) ve bir {აღარ} geçsin.
+[dene]
+sec|Şio davulu neden getirmedi?|İçinde yuva vardı.|Davul kırıktı.;Düğünü sevmiyordu.;Davulu satmıştı.|{დაკავებულია}
+sec|“Dede bir şarkı söyledi.” hangisidir?|{ბაბუამ სიმღერა იმღერა.}|{ბაბუამ სიმღერა თქვა.};{ბაბუა სიმღერა იმღერა.};{ბაბუას სიმღერა მღერის.}|{იმღერა}
+sirala|“Dans ederken adımlarını sayma!”|{ცეკვისას ნაბიჯებს ნუ ითვლი!}|{არ}|yasak: {ნუ}
+yaz|“Yuva” (kuş) sözcüğünü Gürcüce yaz.|{ბუდე}||{ბუ-დე}
+dinle|{დაუწერელი კანონი}|yazılı olmayan yasa|yeni yazılan yasa;yazılacak yasa;yasayı yazan|{უ-}
+[test]
+sec|{რაღაც მსუბუქი} neyi anımsatır?|uçan yavruları|davulun fiyatını;konukları;yağmuru|imge
+sirala|“Üç ses birlikte tınlıyor.”|{სამივე ხმა ერთად ჟღერს.}|{ხმები}|{სამივე} + tekil
+dinle|{ძილამდე ერთ ზღაპარს გიამბობ.}|Uykudan önce sana bir masal anlatırım.|Uyurken masal dinliyorum.;Uykudan sonra bana masal anlat.;Bu masalı anlatma.|{ძილამდე}
+sec|Boşluğa ne gelir? {___ მუსიკა მესმის.} (Yemek yerken)|{ჭამისას}|{ჭამამდე};{ჭამის შემდეგ};{საჭმელი}|sırasında
+yaz|“Sessizlik” sözcüğünü Gürcüce yaz.|{სიჩუმე}||{სი-ჩუ-მე}
+sec|{მომღერალი} hangi sorunun yanıtıdır?|Kim söylüyor?|Ne söylendi?;Ne söylenecek?;Nerede söylendi?|yapan
+esle|İki yarıyı birleştir.|{თან ჭამს}={თან ლაპარაკობს};{დოლზე}={უკრავს};{ზარი}={რეკავს};{გასვლის}={შემდეგ}||Ünitenin kalıpları
+sec|{ქართული} dansında ne yasaktır?|erkeğin kadına dokunması|gülümsemek;müzik;dönmek|kültür notu
+
+@@
+sec|{წასაკითხი წიგნი} nasıl bir kitaptır?|okunacak|okunmuş;okuyan;okunmamış ve yırtık|yapılacak
+dinle|{ზარი რეკავს, გაკვეთილი იწყება!}|Zil çalıyor, ders başlıyor!|Ders bitti, zil çaldı!;Zil bozuk, ders yok!;Dersten önce zil çalmaz!|{რეკავს}
+sirala|“Hem şarkı söylüyor hem gidiyor.”|{თან მღერის, თან მიდის.}|{ან}|{თან ... თან}
+sec|{უფრო სწორად} ne demektir?|daha doğrusu|en doğru;sağa doğru;doğru mu|düzeltme
+yaz|“Alkış” sözcüğünü Gürcüce yaz.|{ტაში}||{ტა-ში}

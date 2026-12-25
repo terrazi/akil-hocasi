@@ -1,0 +1,284 @@
+@ 1
+tablo: Who did the work?|I did it;Somebody did it for me|{I painted my room.};{I had my room painted.}|{I cut my hair.};{I had my hair cut.}|{I fixed the bike.};{I had the bike fixed.}
+tablo: Where do you have it done?|Job;Place|{have your hair cut};{at the hairdresser's}|{have your eyes tested};{at the optician's}|{have the car repaired};{at the garage}|{have your teeth checked};{at the dentist's}
+anlat: Aynı kalıbın bir de üzücü yüzü vardır: başına gelen şeyler. {I had my bike stolen.} (Bisikletim çalındı.) Burada kimse çaldırmak istemedi! Anlamı fiil ele verir.
+yanlis: {I cut my hair at the hairdresser's.}|{I had my hair cut at the hairdresser's.}|Başkası yaptıysa {have ... cut}
+yanlis: {I will have repaired my watch.}|{I will have my watch repaired.}|Nesne ortada: {have + watch + repaired}
+soz: hairdresser = kuaför
+soz: optician = gözlükçü
+soz: garage = oto tamirhanesi; garaj
+soz: butler = uşak, kâhya
+soz: check = denetlemek
+soz: deliver = teslim etmek
+soz: Shall I ...? = ... -eyim mi?
+orn: I'm having my teeth checked on Friday. = Cuma günü dişlerimi muayene ettiriyorum.
+orn: We had pizza delivered. = Eve pizza getirttik.
+orn: Where did you have this coat made? = Bu paltoyu nerede diktirdin?
+orn: She had her bag stolen on the bus. = Otobüste çantası çalındı.
+kon: Lord Finch: I've had my house painted and my garden planted. = Evimi boyattım, bahçemi ektirdim.
+kon: Butler: Very good, sir. = Çok iyi efendim.
+kon: Lord Finch: Now I'm going to have my letters written. = Şimdi de mektuplarımı yazdıracağım.
+kon: Butler: To whom, sir? = Kime efendim?
+kon: Lord Finch: To my friends. = Dostlarıma.
+kon: Butler: Shall I have your friends visited too, sir? = Dostlarınızı da ziyaret ettireyim mi efendim?
+kon: Lord Finch: Yes! And tell them that I'm very happy. = Evet! Çok mutlu olduğumu da söyle.
+kon: Butler: Are you, sir? = Mutlu musunuz efendim?
+kon: Lord Finch: ... Could you have that checked? = ... Onu bir denetletir misin?
+[dene]
+sec|“Bu paltoyu nerede diktirdin?” hangisidir?|{Where did you have this coat made?}|{Where did you make this coat?};{Where did you have made this coat?};{Where have you this coat?}|{have + coat + made}
+sec|Lord Finch neyi başkasına yaptıramaz?|mutlu olmayı|ev boyamayı;bahçe ekmeyi;mektup yazmayı|{Are you, sir?}
+[test]
+esle|İşi yeriyle eşleştir.|{hair cut}={at the hairdresser's};{eyes tested}={at the optician's};{car repaired}={at the garage};{teeth checked}={at the dentist's}||Nerede yaptırırım?
+sirala|“Eve pizza getirttik.”|{We had pizza delivered to our house.}|{deliver}|3. biçim: {delivered}
+sec|{She had her bag stolen.} ne demektir?|Çantası çalındı.|Çanta çaldı.;Çantasını çaldırttı ve sevindi.;Çantasını sattı.|başına gelen
+
+@ 2
+tablo: Four ways to open a story|Way;First sentence|eylem;{The bell rang twice, then stopped.}|söz;{“Don't open it!” she said.}|gizem;{The letter had no name on it.}|yer;{The shop had no door.}
+tablo: Keep one time|Wrong;Right|{He opens the door and saw a cat.};{He opened the door and saw a cat.}|{She was running and falls.};{She was running and fell.}
+anlat: Taslak kötü olabilir, olmalı da! İlk taslak öyküyü kendine anlatmaktır; ikinci taslak okura anlatmaktır. Yazarların çoğu yazmaz, yeniden yazar: {Writing is rewriting.}
+yanlis: {He opens the box and there was a key.}|{He opened the box, and there was a key.}|Bir öyküde tek zaman
+soz: draft = taslak
+soz: rewrite = yeniden yazmak
+soz: character = öykü kişisi
+soz: obstacle = engel
+soz: take down = indirmek, sökmek
+soz: umbrella = şemsiye|foto/2602
+soz: twice = iki kez
+orn: This is only the first draft. = Bu yalnızca ilk taslak.
+orn: The main character wants something. = Başkişi bir şey ister.
+orn: I rewrote the ending twice. = Sonunu iki kez yeniden yazdım.
+orn: The first sentence opens the door. = İlk tümce kapıyı açar.
+kon: Bea: There's a clock on the wall in my story. = Öykümde duvarda bir saat var.
+kon: Rob: Does it ring? = Çalıyor mu?
+kon: Bea: No. = Hayır.
+kon: Rob: Then take it down. Every detail needs a job. = O zaman indir. Her ayrıntıya bir görev gerek.
+kon: Bea: And the umbrella? = Ya şemsiye?
+kon: Rob: Does it rain? = Yağmur yağıyor mu?
+kon: Bea: No, but the cat sleeps in it. = Hayır ama kedi içinde uyuyor.
+kon: Rob: Then it has a job. What is the cat waiting for? = O zaman görevi var. Kedi neyi bekliyor?
+kon: Bea: She's waiting for the clock to ring. = Saatin çalmasını bekliyor.
+kon: Rob: ... Keep the clock. = ... Saat kalsın.
+[dene]
+sec|Saatin sonunda kalmasının nedeni ne?|Kedi onu bekliyor.|Duvar boştu.;Saat pahalı.;Yağmur yağıyor.|her ayrıntının görevi
+sec|{He opened the box and ___ a key.}|{found}|{finds};{find};{is finding}|tek zaman
+[test]
+esle|İlk tümceyi türüyle eşleştir.|{The bell rang twice.}=eylem;{“Don't open it!”}=söz;{The letter had no name.}=gizem;{The shop had no door.}=yer||Açılışlar
+sirala|“Sonunu iki kez yeniden yazdım.”|{I rewrote the ending twice.}|{rewrite}|{rewrite – rewrote}
+sec|{draft} nedir?|taslak|son;kapak;başlık|ilk yazım
+
+@ 3
+tablo: Money verbs|Verb;Türkçe|{save};biriktirmek|{spend};harcamak|{waste};boşa harcamak|{owe};borçlu olmak|{donate};bağışlamak
+tablo: Giving and getting|Who?;Phrase|veren;{I hope you like it.}|alan;{You shouldn't have!}|çekingen;{It's only something small.}|dürüst;{Can I exchange it?}
+anlat: {You shouldn't have!} sözcüğü sözcüğüne “Yapmamalıydın!” demektir, ama kızgınlık değil sevinç anlatır: “Ne zahmet ettin!” Yüz ifadesine bak: Gülümsüyorsa teşekkür ediyordur.
+yanlis: {I won ten pounds by washing cars.}|{I earned ten pounds by washing cars.}|Çalışarak: {earn}
+yanlis: {It's an expensive price.}|{It's a high price.}|Eşya {expensive}, fiyat {high}
+soz: owe = borçlu olmak
+soz: waste = boşa harcamak; israf
+soz: donate = bağışlamak
+soz: exchange = değiştirmek
+soz: jumper = kazak
+soz: rabbit = tavşan|foto/1f407
+soz: round = yuvarlak
+soz: You shouldn't have! = Ne zahmet ettin!
+orn: Don't waste your time. = Zamanını boşa harcama.
+orn: I owe you a coffee. = Sana bir kahve borcum var.
+orn: They donated their old books. = Eski kitaplarını bağışladılar.
+orn: The price is too high for me. = Fiyat benim için çok yüksek.
+kon: Nan: Open it! = Aç bakalım!
+kon: Kit: A jumper! With ... a potato on it? = Bir kazak! Üstünde ... patates mi var?
+kon: Nan: It's a rabbit. = O bir tavşan.
+kon: Kit: Of course! Such a ... round rabbit. = Elbette! Ne kadar da ... yuvarlak bir tavşan.
+kon: Nan: Do you like it? = Beğendin mi?
+kon: Kit: You shouldn't have, Nan. Really. = Hiç zahmet etmeseydin Nan. Gerçekten.
+kon: Nan: I've made one for your friend too. = Arkadaşın için de bir tane ördüm.
+kon: Kit: ... It's the thought that counts. = ... Önemli olan düşünmüş olmak.
+[dene]
+sec|“Sana bir kahve borcum var.” hangisidir?|{I owe you a coffee.}|{I own you a coffee.};{I earn you a coffee.};{I waste you a coffee.}|{owe}
+sec|Kit {Really.} derken gerçekte ne düşünüyor?|Kazağı pek beğenmedi.|Kazağa bayıldı.;Kazak küçük geldi.;Kazağı kendisi ördü.|çift anlam
+[test]
+esle|Fiili anlamıyla eşleştir.|{save}=biriktirmek;{waste}=boşa harcamak;{owe}=borçlu olmak;{donate}=bağışlamak||Para fiilleri
+sirala|“Eski kitaplarını bağışladılar.”|{They donated their old books.}|{sold}|{donate}
+sec|{The ___ is too high.}|{price}|{shop};{expensive};{money}|fiyat {high}
+
+@ 4
+tablo: The good listener|Moment;What you say|başlarken;{Go on!}|şaşınca;{No way!}|tahmin edince;{I knew it!}|dönüşte;{I didn't see that coming!}
+anlat: İyi dinleyici öykünün yarısını yapar! Kısa tepkiler ({Really? And then?}) anlatana “seninleyim” der. Ama sonu tahmin ettiysen dilini tut: Sürpriz, anlatanın hakkıdır.
+yanlis: {I didn't saw that coming!}|{I didn't see that coming!}|{didn't} + yalın
+soz: No way! = Yok artık!
+soz: I knew it! = Biliyordum!
+soz: hiccups = hıçkırık
+soz: scare = korkutmak
+soz: glass = bardak; cam
+soz: leave = ayrılmak, çıkmak
+soz: suddenly = birden
+orn: I didn't see that coming! = Bunu hiç beklemiyordum!
+orn: Go on, what happened next? = Anlat, sonra ne oldu?
+orn: You scared me! = Beni korkuttun!
+orn: Drink some water for your hiccups. = Hıçkırığın için biraz su iç.
+kon: Sara: Here's a riddle. A woman walks into a shop and asks for a glass of water. = İşte bir bilmece. Bir kadın dükkâna girip bir bardak su ister.
+kon: Jack: Go on. = Anlat.
+kon: Sara: The man suddenly shouts “Boo!” She smiles, says thank you and leaves. Why? = Adam birden “Böö!” diye bağırır. Kadın gülümser, teşekkür edip çıkar. Neden?
+kon: Jack: Is she deaf? = Kulağı mı duymuyor?
+kon: Sara: No. She hears him very well. = Hayır. Onu çok iyi duyuyor.
+kon: Jack: Wait ... She had the hiccups! And he scared them away! = Dur ... Hıçkırık tutmuştu! Adam da korkutup geçirdi!
+kon: Sara: I knew you would get it! = Bulacağını biliyordum!
+kon: Jack: I didn't. = Ben bilmiyordum.
+[dene]
+sec|Kadın neden teşekkür etti?|Hıçkırığı geçti.|Su içti.;Adam arkadaşıydı.;Dükkân güzeldi.|{He scared them away.}
+sec|{I didn't ___ that coming!}|{see}|{saw};{seen};{seeing}|{didn't} + yalın
+[test]
+esle|Anı tepkiyle eşleştir.|şaşkınlık={No way!};devam isteme={Go on!};doğru tahmin={I knew it!};beklenmedik son={I didn't see that coming!}||İyi dinleyici
+sirala|“Anlat, sonra ne oldu?”|{Go on, what happened next?}|{did}|özne sorusu
+dinle|{You scared me!}|Beni korkuttun!|Seni korkuttum!;Benden korkma!;Bana kızdın!|{scare}
+
+@ 5
+tablo: The circle of gifts|Who?;Sold;Bought|{Della};{her hair};{a watch chain}|{Jim};{his watch};{the combs}
+anlat: İki armağanı da görmüş biri olsaydı? Dükkâncı anlatıyor (O. Henryʼnin öyküsünde yok, bu ders için yazıldı):
+oku: I buy old watches. I don't ask questions. = Eski saatler alırım. Soru sormam.
+oku: On Christmas Eve a young man put a gold watch on my table. He held it a little too long. = Noel arifesinde genç bir adam masama altın bir saat koydu. Onu elinde biraz fazla tuttu.
+oku: “It was my grandfather's,” he said. I told him the price. He didn't bargain. = “Dedemindi,” dedi. Fiyatı söyledim. Pazarlık etmedi.
+oku: An hour later a woman came in. Her hair was very short, and her eyes were very bright. = Bir saat sonra bir kadın girdi. Saçı çok kısa, gözleri çok parlaktı.
+oku: “I'm looking for a chain,” she said. “For the finest gold watch in the city.” = “Bir zincir arıyorum,” dedi. “Kentin en güzel altın saati için.”
+oku: I opened the drawer, looked at the watch, looked at her, and closed the drawer. = Çekmeceyi açtım, saate baktım, ona baktım ve çekmeceyi kapadım.
+oku: I sold her my best chain for half the price. = En iyi zincirimi ona yarı fiyatına sattım.
+oku: I still have the watch. It isn't for sale. I'm waiting for him to come back. = Saat hâlâ bende. Satılık değil. Adamın geri gelmesini bekliyorum.
+soz: Christmas Eve = Noel arifesi (24 Aralık)
+soz: bright = parlak; zeki
+soz: fine = güzel, iyi, ince
+soz: bargain = pazarlık etmek
+soz: half the price = yarı fiyatına
+soz: for sale = satılık
+soz: hold – held – held = tutmak
+yanlis: {She sold her hair for buy a chain.}|{She sold her hair to buy a chain.}|Amaç: {to}
+yanlis: {I'm waiting that he comes back.}|{I'm waiting for him to come back.}|{wait for} + kişi + {to}
+orn: Is this lamp for sale? = Bu lamba satılık mı?
+orn: I got it for half the price. = Onu yarı fiyatına aldım.
+orn: We're waiting for the rain to stop. = Yağmurun dinmesini bekliyoruz.
+[dene]
+sec|Dükkâncı çekmeceyi neden kapadı?|Gerçeği söylemek armağanı bozardı.|Kadından korktu.;Saat kırıktı.;Zinciri yoktu.|çıkarım
+sec|{He held it a little too long.} neyi gösterir?|Saatten ayrılmak zordu.|Saat ağırdı.;Adam zengindi.;Eli üşümüştü.|küçük ayrıntı
+[test]
+sirala|“Yağmurun dinmesini bekliyoruz.”|{We are waiting for the rain to stop.}|{stops}|{wait for ... to}
+sec|{It isn't for sale.} ne demektir?|Satılık değil.|Yelkenli değil.;İndirimde değil.;Satın alınmış.|{for sale}
+dinle|{I got it for half the price.}|Onu yarı fiyatına aldım.|Fiyatın yarısını sordum.;Yarısını geri verdim.;Yarım saat bekledim.|{half the price}
+
+@ 6
+tablo: Three kinds of surprise|Name;Example|{irony};{He sold the watch, and got a watch chain.}|{coincidence};{They bought the same hat on the same day.}|{twist};{The gardener was the king.}
+anlat: “Rastlantı mı, ironi mi?” Soru şu: Kişinin yaptığı, beklediğinin tam tersini mi getirdi? Evetse {irony}. Yalnızca aynı anda olduysa {coincidence}. İkisini karıştırmak İngilizlerin bile sık düştüğü bir tuzaktır!
+yanlis: {What an irony! We both like tea.}|{What a coincidence! We both like tea.}|Karşıtlık yoksa rastlantıdır
+soz: irony = ironi (beklenenin tersi)
+soz: editor = yayın yönetmeni
+soz: nearly = neredeyse
+soz: title = başlık
+soz: publish = yayımlamak
+soz: legend = söylence; efsane
+soz: newspaper = gazete|foto/1f4f0
+orn: The fire station burned down. = İtfaiye binası yandı. (ironi!)
+orn: Her first story was published in a newspaper. = İlk öyküsü bir gazetede yayımlandı.
+orn: I've nearly finished. = Bitirmek üzereyim.
+orn: What a coincidence! That's my birthday too. = Ne rastlantı! Benim de doğum günüm o gün.
+kultur: Öykü önce bir gazetede, 10 Aralık 1905ʼte çıktı. New Yorkʼtaki Peteʼs adlı lokanta, O. Henryʼnin onu kendi masalarından birinde yazdığını söyler ve o köşeyi hâlâ gösterir. Bir arkadaşı ise kiralık odasında yazdığını anlatmıştır. Kesin belge yok! Öykünün kendisi gibi, iki tarafın da vazgeçemediği bir anısı var.
+kon: Office Boy: The editor wants your story by tonight! = Yönetmen öykünüzü bu akşama istiyor!
+kon: Writer: Tell him it's nearly finished. = Neredeyse bitti, de.
+kon: Office Boy: How much have you written? = Ne kadarını yazdınız?
+kon: Writer: The title. = Başlığını.
+kon: Office Boy: What is it about? = Ne hakkında?
+kon: Writer: I don't know yet. Sit down and be quiet. = Daha bilmiyorum. Otur ve sessiz ol.
+kon: Office Boy: I can't stay. I must sell my skates to buy my sister a present. = Kalamam. Kız kardeşime armağan almak için patenlerimi satmalıyım.
+kon: Writer: ... Sit down, boy. Say that again, slowly. = ... Otur evlat. Onu bir daha söyle, yavaşça.
+soz: skates = paten
+[dene]
+sec|İtfaiye binasının yanması neden ironiktir?|Yangını söndürmesi beklenen yer yandı.|Bina çok eskiydi.;İki yangın aynı günde çıktı.;Kimse şaşırmadı.|beklenenin tersi
+sec|Yazar öykünün konusunu nereden buldu?|çocuğun sözünden|gazeteden;düşünden;yönetmenden|{Say that again, slowly.}
+[test]
+esle|Olayı adıyla eşleştir.|{We were born on the same day!}={coincidence};{The swimming teacher can't swim.}={irony};{The old beggar was the king.}={twist};{There was mud on his shoes.}={hint}||Sürprizler
+sirala|“İlk öyküsü bir gazetede yayımlandı.” (kadın)|{Her first story was published in a newspaper.}|{his}|edilgen
+sec|Öykü önce nerede çıktı?|gazetede|sinemada;radyoda;okul kitabında|10 Aralık 1905
+
+@ 7|Konuşma|A story in one minute
+anlat: Bir dakikalık öykü yarışması! Önce örneği dinle ve oku. En çok nerede gülümsedin? (ders için yazıldı)
+oku: Last winter I bought my dad a pair of gloves for his birthday. = Geçen kış babama doğum günü için bir çift eldiven aldım.
+oku: They were such a good present that I hid them very carefully. = O kadar iyi bir armağandı ki onları çok özenle sakladım.
+oku: So carefully, in fact, that I couldn't find them. = O kadar özenle ki, bulamadım.
+oku: On the day, I gave him a card: “Your present is somewhere in this house.” = O gün ona bir kart verdim: “Armağanın bu evde bir yerde.”
+oku: We looked for it together, all day. We found my old bear, his first guitar and a letter from Grandma. = Bütün gün birlikte aradık. Eski ayıcığımı, onun ilk gitarını ve büyükannemden bir mektup bulduk.
+oku: We didn't find the gloves. “This is the best present I've ever had,” said Dad. = Eldivenleri bulamadık. “Bu, aldığım en güzel armağan,” dedi babam.
+oku: In spring I put on my old boots. Guess what was inside! = İlkbaharda eski çizmelerimi giydim. Bil bakalım içinde ne vardı!
+oku: I put them back. He's already looking forward to next year. = Onları yerine koydum. Babam şimdiden gelecek yılı iple çekiyor.
+soz: gloves = eldiven|foto/1f9e4
+soz: a pair of = bir çift
+soz: hide – hid – hidden = saklamak
+soz: in fact = aslında, hatta
+soz: boots = çizme, bot|foto/1f462
+soz: look forward to = iple çekmek
+soz: Guess what! = Bil bakalım ne oldu!
+soz: put back = yerine koymak
+tablo: The shape of a minute|Second;What to say|0–10;{Last winter ...} (kim, ne zaman)|10–25;{I couldn't find them.} (sorun)|25–45;{We looked ... We found ...} (yolculuk)|45–55;{“This is the best present ...”} (duygu)|55–60;{I put them back.} (son dokunuş)
+anlat: Sözlü öyküde iki hazine: durak ve göz. {Guess what was inside!} de, dinleyene bak, üç saniye sus. O üç saniyede öyküyü dinleyen yazar!
+yanlis: {I'm looking forward to see you.}|{I'm looking forward to seeing you.}|{look forward to} + {-ing}
+yanlis: {I bought a gloves.}|{I bought a pair of gloves.}|çift eşya: {a pair of}
+orn: I need a new pair of glasses. = Yeni bir gözlüğe ihtiyacım var.
+orn: She hid the letter under the bed. = Mektubu yatağın altına sakladı.
+anlat: Konuşma görevi: “Kaybettiğim bir şey” üzerine bir dakikalık öykü anlat. Bir {such ... that}, bir {Guess what!} ve bir durak olsun. Sesini kaydet, dinle, bir kez daha anlat.
+[dene]
+sec|Babanın gerçek armağanı neydi?|birlikte geçen gün|eldivenler;gitar;çizmeler|{the best present}
+sec|{I'm looking forward to ___ you.}|{meeting}|{meet};{met};{to meet}|{to} + {-ing}
+dinle|{She hid the letter under the bed.}|Mektubu yatağın altına sakladı.|Mektup yatağın altından çıktı.;Yatağa mektup yazdı.;Mektubu yatakta okudu.|{hide – hid}
+sirala|“Yeni bir çift eldivene ihtiyacım var.”|{I need a new pair of gloves.}|{glove}|{a pair of}
+yaz|“Eldivenler” sözcüğünü İngilizce yaz.|{gloves}||{gloves}
+[test]
+sec|Anlatan eldivenleri neden yerine koydu?|Aramayı seneye yinelemek için|Yırtık oldukları için;Babası istemediği için;Kaybetmekten korktuğu için|{next year}
+esle|Bölümü tümcesiyle eşleştir.|başlangıç={Last winter ...};sorun={I couldn't find them.};duygu={the best present};son dokunuş={I put them back.}||Bir dakika
+dinle|{Guess what was inside!}|Bil bakalım içinde ne vardı!|İçinde hiçbir şey yoktu!;İçeri girer misin?;Ne koyduğunu söyle!|{Guess}
+sirala|“Bütün gün birlikte aradık.”|{We looked for it together all day.}|{looking}|{look for}
+yaz|“Saklamak” fiilini İngilizce yaz.|{hide}||{h-i-d-e}
+sec|{in fact} ne işe yarar?|sözü güçlendirir|öyküyü bitirir;özür diler;zamanı sorar|hatta, aslında
+sec|Hangisi doğrudur?|{a pair of boots}|{a boots};{a pair boots};{one boots}|çift eşya
+sec|{This is the best present I've ___ had.}|{ever}|{never};{yet};{since}|şimdiye dek
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özeti oku. Sonra bu yıl yaptırdığın bir işi ve aldığın en iyi armağanı yaz.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Yaptırdım;{I had it done}|Başıma geldi;{I had it stolen}|Beklemek (birinin -mesini);{wait for him to come}|İple çekmek;{look forward to -ing}|Bir çift;{a pair of}|Satılık;{for sale}|Rastlantı;{coincidence}
+anlat: Çeviri tuzağı: Türkçenin “-tır” eki dört kapıya açılır. “Güldürdü” {made me laugh}, “boyattı” {had it painted}, “izin verdi, bıraktı” {let me go}, “ikna edip yaptırdı” {got him to help}. Önce sor: zorla mı, parayla mı, izinle mi, dille mi?
+yanlis: “Film beni ağlattı.” = {The film had me cried.}|“Film beni ağlattı.” = {The film made me cry.}|{make} + kişi + yalın
+orn: I got my brother to wash the dishes. = Kardeşime bulaşıkları yıkattım (ikna ettim).
+orn: Her letter made everyone smile. = Mektubu herkesi gülümsetti.
+orn: They let the children stay up late. = Çocukların geç yatmasına izin verdiler.
+kultur: Britanyaʼda 26 Aralık {Boxing Day}ʼdir ve boksla ilgisi yoktur! En yaygın açıklamaya göre ad, o gün hizmetlilere, postacılara ve çıraklara verilen armağan kutularından ({Christmas box}) gelir. Bugün çoğu kişi evde dinlenir, maç izler ya da yürüyüşe çıkar.
+oku: The empty box = Boş kutu
+oku: When I was ten, my grandfather gave me an empty box. “It's full,” he said. = On yaşımdayken dedem bana boş bir kutu verdi. “Dolu,” dedi.
+oku: I was disappointed, but I said thank you and put it on the shelf. = Düş kırıklığına uğradım ama teşekkür edip rafa koydum.
+oku: Every time I was sad, I opened it. There was never anything inside, so I told it my story. = Ne zaman üzülsem onu açtım. İçinde hiçbir şey olmazdı, ben de ona öykümü anlattım.
+oku: When I was twenty, I asked him, “What was in the box?” = Yirmi yaşımdayken ona sordum: “Kutuda ne vardı?”
+oku: “Room,” he said. “I had it made by a very good carpenter.” = “Yer,” dedi. “Onu çok iyi bir marangoza yaptırdım.”
+oku: Now my daughter is ten. Yesterday I wrapped an empty box in blue paper. = Şimdi kızım on yaşında. Dün boş bir kutuyu mavi kâğıda sardım.
+oku: She shook it and listened for a long time. “It's full,” she whispered. She is much cleverer than I was. = Onu salladı ve uzun uzun dinledi. “Dolu,” diye fısıldadı. Benden çok daha akıllı.
+soz: empty = boş
+soz: shelf = raf
+soz: room = yer, boşluk; oda
+soz: carpenter = marangoz
+soz: shake – shook – shaken = sallamak
+soz: whisper = fısıldamak
+anlat: Yazma görevi: Taslağını bitir! Öykünü üçüncü kez yaz: bir ayrıntıyı at, bir ipucu ekle, son tümceyi kısalt. Sonra sesli oku; dilin takıldığı yeri yeniden yaz.
+[dene]
+sec|Dedenin {Room} sözünün iki anlamı nedir?|yer ve oda|kutu ve ev;zaman ve para;ağaç ve kapı|{room}
+sec|“Kardeşime bulaşıkları yıkattım.” (ikna ederek) hangisidir?|{I got my brother to wash the dishes.}|{I got my brother washed the dishes.};{I let my brother washing.};{I had washed my brother.}|{get} + kişi + {to}
+sirala|“Mektubu herkesi gülümsetti.” (kadın)|{Her letter made everyone smile.}|{smiled}|{make} + yalın
+yaz|“Boş” sözcüğünü İngilizce yaz.|{empty}||{emp-ty}
+dinle|{I had it made by a carpenter.}|Onu bir marangoza yaptırdım.|Marangoz olmak istedim.;Marangoz onu aldı.;Onu ben yaptım.|{have it made}
+[test]
+sec|Kız kutuya neden “dolu” dedi?|Armağanın düşüncesini anladı.|İçinde şeker vardı.;Kutu ağırdı.;Şaka yaptı.|çıkarım
+sirala|“Kutuyu mavi kâğıda sardım.”|{I wrapped the box in blue paper.}|{wrap}|{wrap – wrapped}
+dinle|{They let the children stay up late.}|Çocukların geç yatmasına izin verdiler.|Çocuklar geç geldi.;Çocukları erken uyandırdılar.;Çocuklar geç kalktı.|{let}
+sec|Boşluğa ne gelir? {The film made me ___.}|{cry}|{to cry};{crying};{cried}|{make} + yalın
+yaz|“Raf” sözcüğünü İngilizce yaz.|{shelf}||{shelf}, çoğulu {shelves}
+sec|{Boxing Day} adı büyük olasılıkla nereden gelir?|armağan kutularından|boks maçından;boş evlerden;taşınma kutularından|{Christmas box}
+esle|İki yarıyı birleştir.|{I had my hair}={cut.};{I look forward}={to seeing you.};{a pair}={of boots};{It isn't}={for sale.}||Ünitenin kalıpları
+sec|Hangisi “izin vermek” anlatır?|{They let me go.}|{They made me go.};{They got me to go.};{They had me taken.}|{let}
+
+@@
+sec|{We're having the roof ___.}|{repaired}|{repair};{repairing};{to repair}|{have + roof + repaired}
+dinle|{I owe you a coffee.}|Sana bir kahve borcum var.|Bana bir kahve getir.;Kahven soğudu.;Kahveyi sen öde.|{owe}
+sirala|“Bu yalnızca ilk taslak.”|{This is only the first draft.}|{last}|{draft}
+sec|“Ne rastlantı!” hangisidir?|{What a coincidence!}|{What an irony!};{How a coincidence!};{What coincidence is?}|{What a} + ad
+yaz|“Marangoz” sözcüğünü İngilizce yaz.|{carpenter}||{car-pen-ter}
