@@ -1,0 +1,271 @@
+@ 1
+tablo: İki yol, bir anlam|Uzun yol;Kısa yol|{უფრო მაღალი, ვიდრე ლუკა};{ლუკაზე მაღალი}|{უფრო ძვირი, ვიდრე ყველი};{ყველზე ძვირი}|{უფრო სწრაფი, ვიდრე მე};{ჩემზე სწრაფი}
+anlat: Eşitlik için {ისეთივე ... როგორც} kullanılır: {ნინო ისეთივე მაღალია, როგორც გიორგი.} Nino Giorgi kadar uzun. Eşit değilse başa {არ} gelir: {ნინო არ არის ისეთივე მაღალი, როგორც გიორგი.}
+yanlis: {ლუკა ნინოსგან მაღალია.}|{ლუკა ნინოზე მაღალია.}|Karşılaştırmada “-den” için {-ზე}
+yanlis: {ვაშლი უფრო იაფია ყურძენი.}|{ვაშლი უფრო იაფია, ვიდრე ყურძენი.}|{უფრო} … {ვიდრე} birlikte gider.
+soz: ისეთივე = aynı derecede, onun gibi
+soz: სწრაფი = hızlı
+soz: ნელი = yavaş
+soz: მძიმე = ağır
+soz: ძლიერი = güçlü
+soz: სუსტი = zayıf, güçsüz
+soz: მოსახერხებელი = kullanışlı, elverişli
+soz: ბევრად = çok daha
+orn: მატარებელი ავტობუსზე ბევრად სწრაფია. = Tren otobüsten çok daha hızlı.
+orn: ეს ჩანთა იმ ჩანთაზე მძიმეა. = Bu çanta şu çantadan ağır.
+orn: ზურა ისეთივე ჯიუტია, როგორც მამამისი. = Zura babası kadar inatçı.
+orn: დღეს გუშინდელზე ცივა. = Bugün dünden soğuk.
+soz: გუშინდელი = dünkü
+kon: გიორგი: ჩემი ძაღლი შენს კატაზე ძლიერია! = Benim köpeğim senin kedinden güçlü!
+kon: ელენე: ჩემი კატა შენს ძაღლზე ჭკვიანია. = Benim kedim senin köpeğinden akıllı.
+kon: გიორგი: ჩემი ძაღლი უფრო სწრაფია! = Benim köpeğim daha hızlı!
+kon: ელენე: მართალია. = Doğru.
+kon: გიორგი: მეთანხმები? = Bana katılıyor musun?
+kon: ელენე: დიახ. როცა ჩემს კატას ხედავს, ძალიან სწრაფად გარბის! = Evet. Kedimi görünce çok hızlı kaçıyor!
+soz: მეთანხმები? = bana katılıyor musun?
+soz: გარბის = kaçıyor
+[dene]
+sec|“Benden güçlü” hangisidir?|{ჩემზე ძლიერი}|{ჩემთან ძლიერი};{ჩემგან ძლიერი};{მე ძლიერი}|{ჩემზე} benden
+sec|Eleneʼye göre köpek neden hızlı?|Kediden kaçıyor.|Çok genç.;Her gün koşuyor.;Ayakları uzun.|{როცა ჩემს კატას ხედავს ... გარბის!}
+[test]
+esle|Karşıtını bul.|{სწრაფი}={ნელი};{ძლიერი}={სუსტი};{მძიმე}={მსუბუქი};{იაფი}={ძვირი}||Karşılaştırmanın sıfatları
+sirala|“Tren otobüsten çok daha hızlı.”|{მატარებელი ავტობუსზე ბევრად სწრაფია.}|{ავტობუსს}|“-den”: {-ზე}
+dinle|{ეს ჩანთა ძალიან მძიმეა.}|Bu çanta çok ağır.|Bu çanta çok hafif.;Bu çanta çok pahalı.;Bu çanta çok büyük.|{მძიმე} ağır demektir.
+
+@ 2
+tablo: Üç basamak|Sıfat;Daha;En|{კარგი};{უკეთესი};{საუკეთესო}|{ცუდი};{უარესი};{ყველაზე ცუდი}|{დიდი};{უფრო დიდი};{უდიდესი}|{პატარა};{უფრო პატარა};{ყველაზე პატარა}|{ბევრი};{მეტი};{ყველაზე მეტი}|{ცოტა};{ნაკლები};{ყველაზე ცოტა}
+anlat: {უკეთესი} sıfattır (daha iyi bir ev), {უკეთ} ise zarftır (daha iyi şarkı söylüyor): {უკეთესი სახლი}, ama {უკეთ მღერის}. Aynı ayrım {უარესი – უარესად} çiftinde de vardır.
+yanlis: {უფრო უკეთესი სახლი}|{უკეთესი სახლი}|{უკეთესი} zaten “daha iyi” demektir.
+yanlis: {ის უკეთესი მღერის.}|{ის უკეთ მღერის.}|Fiilin yanında {უკეთ}
+soz: მეტი = daha çok
+soz: ნაკლები = daha az
+soz: უკეთ = daha iyi (fiille)
+soz: ყველაზე ცუდი = en kötü
+soz: მსოფლიო = dünya
+soz: უმაღლესი = en yüksek
+soz: უძველესი = en eski, pek eski
+orn: შხარა საქართველოს უმაღლესი მთაა. = Şhara, Gürcistanʼın en yüksek dağıdır.
+orn: დღეს თავს უკეთ ვგრძნობ. = Bugün kendimi daha iyi hissediyorum.
+orn: მეტი დრო გვჭირდება. = Daha çok zamana gereksinimimiz var.
+orn: ეს ჩემი ცხოვრების საუკეთესო დღეა! = Bu, yaşamımın en iyi günü!
+soz: ვგრძნობ = hissediyorum
+[dene]
+sec|“Daha iyi hissediyorum.” hangisidir?|{უკეთ ვგრძნობ თავს.}|{უკეთესი ვგრძნობ თავს.};{საუკეთესო ვგრძნობ თავს.};{კარგი ვგრძნობ თავს.}|Fiilin yanında {უკეთ}
+sec|{ნაკლები} ne demektir?|daha az|daha çok;en iyi;daha eski|Karşıtı: {მეტი}
+[test]
+esle|Sıfatı “en” biçimiyle eşleştir.|{კარგი}={საუკეთესო};{დიდი}={უდიდესი};{მაღალი}={უმაღლესი};{ძველი}={უძველესი}||{უ-} + kök + {-ესი}
+sirala|“Bu, yaşamımın en iyi günü!”|{ეს ჩემი ცხოვრების საუკეთესო დღეა!}|{უფრო}|{საუკეთესო} tek sözcükte “en iyi”
+sec|Gürcistanʼın en yüksek dağı hangisidir?|{შხარა}|{მთაწმინდა};{ყაზბეგი};{უშბა}|{უმაღლესი მთა}
+
+@ 3
+tablo: Mağazada sorular|Türkçe;Gürcüce|Deneyebilir miyim?;{შეიძლება მოვისინჯო?}|Başka renk var mı?;{სხვა ფერი გაქვთ?}|Kaç para?;{რა ღირს?}|İndirim var mı?;{ფასდაკლება გაქვთ?}|Kartla ödeyebilir miyim?;{ბარათით შემიძლია გადავიხადო?}
+anlat: “Bana yakışıyor” ve “hoşuma gidiyor” aynı kalıptadır: beğenen ya da giyen kişi {მ- / გ-} ile gösterilir: {მიხდება} bana yakışıyor, {გიხდება} sana yakışıyor; {მომწონს, მოგწონს}.
+yanlis: {ეს კაბა ვხდები.}|{ეს კაბა მიხდება.}|“Bana yakışıyor”: {მიხდება}
+yanlis: {ორი ფეხსაცმელები მინდა.}|{ორი ფეხსაცმელი მინდა.}|Sayıdan sonra ad tekildir.
+soz: ბარათი = kart
+soz: ნაღდი ფული = nakit para
+soz: გადავიხადო = ödeyeyim
+soz: ხურდა = para üstü, bozuk para
+soz: სარკე = ayna|foto/1fa9e
+soz: შარვალი = pantolon|foto/1f456
+soz: ფეხსაცმელი = ayakkabı|foto/1f45e
+soz: სხვა = başka
+orn: სარკე სად არის? = Ayna nerede?
+orn: ბარათით შემიძლია გადავიხადო? = Kartla ödeyebilir miyim?
+orn: ეს შარვალი ცოტა გრძელია. = Bu pantolon biraz uzun.
+orn: ხურდა დაგავიწყდათ! = Para üstünüzü unuttunuz!
+kon: გურამი: ეს ფეხსაცმელი რა ღირს? = Bu ayakkabı ne kadar?
+kon: გამყიდველი: ოთხმოცი ლარი. დღეს ფასდაკლებაა: ორმოცი! = Seksen lari. Bugün indirim var: kırk!
+kon: გურამი: შესანიშნავია! ... უი, მხოლოდ ერთი ფეხსაცმელია! = Harika! ... Ay, yalnız bir ayakkabı var!
+kon: გამყიდველი: დიახ. ერთი ორმოცი ღირს. = Evet. Tanesi kırk.
+kon: გურამი: და მეორე? = Ya öteki?
+kon: გამყიდველი: მეორეც ორმოცი. = Öteki de kırk.
+kon: გურამი: მაშინ ფასდაკლება სად არის?! = O zaman indirim nerede?!
+soz: შესანიშნავი = harika, mükemmel
+soz: უი! = ay!, eyvah!
+[dene]
+sec|Bir çift ayakkabı kaç lari?|seksen|kırk;yirmi;yüz altmış|{ერთი ორმოცი ... მეორეც ორმოცი}
+sec|“Sana yakışıyor” hangisidir?|{გიხდება}|{მიხდება};{ვხდები};{უხდება}|{გ-} sana
+[test]
+sirala|“Bu mavi pantolon biraz uzun.”|{ეს ლურჯი შარვალი ცოტა გრძელია.}|{მოკლეა}|{გრძელი} uzun demektir.
+esle|Soruyu eşleştir.|{რა ღირს?}=Kaç para?;{სარკე სად არის?}=Ayna nerede?;{რა ზომა გნებავთ?}=Hangi beden?;{სხვა ფერი გაქვთ?}=Başka renk var mı?||Mağazada dört soru
+dinle|{ბარათით შემიძლია გადავიხადო?}|Kartla ödeyebilir miyim?|Nakit ister misiniz?;Kartınız var mı?;Kart ne kadar?|{ბარათი} kart demektir.
+
+@ 4
+tablo: Sorunu anlatmak|Sorun;Gürcüce|çalışmıyor;{არ მუშაობს}|bozuk;{გაფუჭებულია}|kırık;{გატეხილია}|yırtık;{გახეულია}|küçük geldi;{პატარაა ჩემთვის}|eksik var;{ერთი ნაწილი აკლია}
+anlat: Bu sözcükler {-ილი, -ული} ile biter ve “-ık, -mış” anlamı verir: {გატეხილი} kırık, {გახეული} yırtık, {დაკარგული} kayıp. Adın önüne de gelir: {გატეხილი თეფში}, kırık tabak.
+yanlis: {ეს საათი არ არის მუშაობს.}|{ეს საათი არ მუშაობს.}|Fiilin önüne yalnız {არ} gelir.
+yanlis: {ჩემი პატარაა.} (bana küçük)|{ჩემთვის პატარაა.}|“Bana göre, benim için”: {ჩემთვის}
+soz: გატეხილი = kırık
+soz: გახეული = yırtık
+soz: დაკარგული = kayıp
+soz: ნაწილი = parça
+soz: აკლია = eksik
+soz: გარანტია = garanti
+soz: ჩემთვის = benim için
+orn: ეს სვიტერი ჩემთვის პატარაა. = Bu kazak bana küçük.
+orn: ერთი ღილი აკლია. = Bir düğmesi eksik.
+orn: გარანტია ორი წელია. = Garanti iki yıl.
+orn: სხვა ზომაზე გამომიცვალეთ, თუ შეიძლება. = Başka bir bedenle değiştirin lütfen.
+soz: სვიტერი = kazak
+soz: ღილი = düğme
+soz: გამომიცვალეთ = bana değiştirin
+kon: ნათელა: გამარჯობა. ეს ქოლგა გაფუჭებულია. = Merhaba. Bu şemsiye bozuk.
+kon: გამყიდველი: რა სჭირს? = Nesi var?
+kon: ნათელა: წვიმაში იხსნება. = Yağmurda açılıyor.
+kon: გამყიდველი: ქალბატონო, ეს კარგია! = Hanımefendi, bu iyi bir şey!
+kon: ნათელა: და მზეშიც იხსნება. ავტობუსშიც. ლიფტშიც! = Güneşte de açılıyor. Otobüste de. Asansörde de!
+kon: გამყიდველი: შეიძლება ვნახო? = Bakabilir miyim?
+kon: ნათელა: ნუ შეეხებით! ... გვიანია. = Dokunmayın! ... Geç oldu.
+soz: იხსნება = açılıyor
+soz: რა სჭირს? = nesi var?
+soz: ნუ შეეხებით! = dokunmayın!
+[dene]
+sec|Şemsiyenin sorunu ne?|Her yerde kendiliğinden açılıyor.|Hiç açılmıyor.;Yırtık.;Rengi soluyor.|{მზეშიც იხსნება. ავტობუსშიც.}
+sec|“Kırık tabak” hangisidir?|{გატეხილი თეფში}|{გახეული თეფში};{დაკარგული თეფში};{გატყდა თეფში}|{გატეხილი} kırık
+[test]
+esle|Sorunu eşyayla eşleştir.|{გატეხილი}={ფინჯანი};{გახეული}={პერანგი};{დაკარგული}={გასაღები};{არ მუშაობს}={საათი}||Hangi eşyada hangi sorun?
+sirala|“Bu yeni kazak bana küçük.”|{ეს ახალი სვიტერი ჩემთვის პატარაა.}|{ჩემი}|{ჩემთვის} benim için
+sec|{ერთი ღილი აკლია} ne demektir?|Bir düğmesi eksik.|Bir düğmesi büyük.;Bir düğme aldım.;Düğmesi kırmızı.|{აკლია} eksik demektir.
+
+@ 5
+tablo: Artı mı, eksi mi?|Artı;Eksi|{კარგი ხარისხი};{ცუდი ხარისხი}|{იაფია};{ძვირია}|{სწრაფად მოვიდა};{გვიან მოვიდა}|{ლამაზი ფერი აქვს};{ფერი სხვაა}|{გირჩევთ};{არ გირჩევთ}
+anlat: Kötü bir yorum da kibar olabilir. {სამწუხაროდ} (ne yazık ki) ile başla, sorunu söyle, suçlama: {სამწუხაროდ, ზომა არ ემთხვევა.}
+oku: ორი ვარსკვლავი. სამწუხაროდ, ქოლგა ძალიან პატარაა. = İki yıldız. Ne yazık ki şemsiye çok küçük.
+oku: სურათზე მთელი ოჯახი იდგა ქოლგის ქვეშ. = Resimde bütün aile şemsiyenin altında duruyordu.
+oku: სინამდვილეში ქვეშ მხოლოდ ჩემი თავი ეტევა. = Gerçekte altına yalnız başım sığıyor.
+oku: მაგრამ ფერი ლამაზია და ფასიც კარგია. = Ama rengi güzel, fiyatı da iyi.
+oku: მაღაზიის პასუხი: ძვირფასო მყიდველო, სურათზე თოჯინების ოჯახი იყო! = Mağazanın yanıtı: Değerli müşterimiz, resimdeki bir oyuncak bebek ailesiydi!
+oku: შეგიძლიათ დააბრუნოთ ან თოჯინას აჩუქოთ. = Geri verebilir ya da bir oyuncak bebeğe armağan edebilirsiniz.
+oku: პასუხი: თოჯინამ უკვე წაიღო. ახლა ხუთი ვარსკვლავი! = Yanıt: Oyuncak bebek onu çoktan aldı. Artık beş yıldız!
+soz: სინამდვილეში = gerçekte
+soz: ფასი = fiyat
+soz: მყიდველი = müşteri, alıcı
+soz: თოჯინა = oyuncak bebek
+soz: დააბრუნოთ = geri veresiniz
+soz: ემთხვევა = uyuyor, denk geliyor
+yanlis: {მე გირჩევთ ეს წიგნი.}|{ამ წიგნს გირჩევთ.}|Önerilen şey {-ს} alır.
+orn: ამ მაღაზიას ყველას ვურჩევ. = Bu mağazayı herkese öneririm.
+orn: ფასი და ხარისხი ერთმანეთს ემთხვევა. = Fiyatı ve kalitesi birbirine uyuyor.
+soz: ვურჩევ = (ona) öneriyorum
+[dene]
+sec|Şemsiye neden küçüktü?|Oyuncak bebekler içindi.|Yanlış renk gelmişti.;Çocuk şemsiyesiydi.;Yağmurda çekti.|{სურათზე თოჯინების ოჯახი იყო!}
+sec|Kibar bir şikâyet nasıl başlar?|{სამწუხაროდ, ...}|{გასინჯე, ...};{გირჩევთ, ...};{უი, მადლობა ...}|{სამწუხაროდ} ne yazık ki
+[test]
+sirala|“Bu mağazayı herkese öneririm.”|{ამ მაღაზიას ყველას ვურჩევ.}|{მაღაზია}|Önerilen şey {-ს} alır.
+sec|Hangisi eksidir?|{გვიან მოვიდა}|{კარგი ხარისხი};{იაფია};{ყველას გირჩევთ}|{გვიან} geç demektir.
+dinle|{სინამდვილეში ფერი უფრო მუქია.}|Gerçekte rengi daha koyu.|Resimde rengi açık.;Gerçekten çok güzel.;Rengi hiç beğenmedim.|{სინამდვილეში} gerçekte
+
+@ 6
+tablo: Pazarlık adımları|Adım;Söz|sor;{რა ღირს?}|şaşır;{ძვირია!}|öner;{ათ ლარად მომცემთ?}|yumuşa;{თუ ორს ვიყიდი?}|anlaş;{კარგი, ავიღებ!}
+anlat: “On lariye” derken fiyat {-ად} alır: {ათ ლარად}. “Kaça?” sorusu da öyledir: {რამდენად?}
+yanlis: {ათი ლარი მომცემთ?} (on lariye)|{ათ ლარად მომცემთ?}|“-ye satmak, almak”: {-ად}
+soz: მომცემთ? = bana verir misiniz?
+soz: რამდენად? = kaça?
+soz: ავიღებ = alacağım, alıyorum
+soz: კილო = kilo
+soz: აჯიკა = acika
+soz: ხმელი სუნელი = karışık kuru baharat
+soz: ახალი = taze; yeni
+orn: ეს ყველი ახალია? = Bu peynir taze mi?
+orn: რამდენად მომცემთ? = Kaça verirsiniz?
+orn: კარგი, ორივეს ავიღებ! = Tamam, ikisini de alıyorum!
+orn: ნახევარი კილო საკმარისია. = Yarım kilo yeter.
+kon: ბებია: ეს ჩურჩხელა რა ღირს? = Bu çurçhela ne kadar?
+kon: გამყიდველი: ხუთი ლარი, ქალბატონო. = Beş lari hanımefendi.
+kon: ბებია: ძვირია! სამად მომცემთ? = Pahalı! Üçe verir misiniz?
+kon: გამყიდველი: ოთხად. = Dörde.
+kon: ბებია: სამნახევრად. = Üç buçuğa.
+kon: გამყიდველი: კარგი, სამნახევრად! = Peki, üç buçuğa!
+kon: ბებია: მაშინ ათ ცალს ავიღებ. ოცდაათად! = O zaman on tane alıyorum. Otuza!
+kon: გამყიდველი: ქალბატონო, თქვენ აქ უნდა მუშაობდეთ! = Hanımefendi, siz burada çalışmalısınız!
+kultur: Pazarda baharat tezgâhlarında {ხმელი სუნელი} denen karışım satılır: içinde kişniş, mavi çemen otu ve başka kurutulmuş otlar bulunur. Her satıcının karışımı biraz farklıdır; bu yüzden herkes “kendi” satıcısına gider.
+[dene]
+sec|Nine sonunda bir çurçhelayı kaça alıyor?|üç lariye|beş lariye;üç buçuk lariye;dört lariye|On tane, otuz lari!
+sec|“Kaça?” hangisidir?|{რამდენად?}|{რამდენი?};{როდის?};{როგორ?}|Fiyat {-ად} alır.
+[test]
+sirala|“Bunu on lariye verir misiniz?”|{ამას ათ ლარად მომცემთ?}|{ლარი}|“-ye”: {-ად}
+esle|Pazarlık sözünü eşleştir.|{ძვირია!}=pahalı!;{რა ღირს?}=ne kadar?;{ავიღებ!}=alıyorum!;{გასინჯეთ!}=tadına bakın!||Pazarın dört sözü
+dinle|{ეს ყველი ახალია?}|Bu peynir taze mi?|Bu peynir tuzlu mu?;Peynir nerede?;Bu peynir kaç lari?|{ახალი} taze, yeni
+
+@ 7|Konuşma|İkinci el pazarı
+anlat: Tamar evdeki eski eşyaları satıyor. Önce dinle, sonra kendi odandan üç eşya seç ve satmaya çalış!
+kon: თამარი: მობრძანდით! ყველაზე კარგი ნივთები, ყველაზე კარგ ფასად! = Buyurun! En iyi eşyalar, en iyi fiyata!
+kon: დავითი: ეს ლამპა მუშაობს? = Bu lamba çalışıyor mu?
+kon: თამარი: ზოგჯერ. მაგრამ ძალიან ლამაზია! = Bazen. Ama çok güzel!
+kon: დავითი: და ეს სკამი? სამი ფეხი აქვს. = Ya bu sandalye? Üç ayağı var.
+kon: თამარი: ამიტომ ოთხფეხიან სკამზე მსუბუქია! = Bu yüzden dört ayaklı sandalyeden daha hafif!
+kon: დავითი: ამ სურათზე ვინ არის? = Bu resimdeki kim?
+kon: თამარი: შენ, დავით. ეს შენ მაჩუქე! = Sensin, Davit. Bunu bana sen armağan etmiştin!
+kon: დავითი: ო ... მაშინ ვიყიდი! = Ah ... o zaman alıyorum!
+soz: მობრძანდით! = buyurun, gelin!
+soz: ლამპა = lamba
+soz: ზოგჯერ = bazen
+soz: ოთხფეხიანი = dört ayaklı
+soz: მაჩუქე = bana armağan ettin
+soz: მეორადი = ikinci el
+tablo: Eşya tanıtmak|Ne söyleyeyim?;Kalıp|ne olduğu;{ეს არის ...}|yaşı;{ორი წლისაა}|durumu;{თითქმის ახალია}|artısı;{ძალიან მოსახერხებელია}|fiyatı;{მხოლოდ ხუთი ლარი!}
+yanlis: {ორი წელი არის.} (iki yaşında, iki yıllık)|{ორი წლისაა.}|Yaş {-ის} ile: {წლისაა}
+orn: ეს ველოსიპედი თითქმის ახალია. = Bu bisiklet neredeyse yeni.
+orn: მეორადი წიგნები უფრო იაფია. = İkinci el kitaplar daha ucuz.
+anlat: Konuşma görevi: Üç eşyanı sat. Her biri için bir karşılaştırma ({-ზე ...}) ve bir “en” ({ყველაზე ...}) kullan. Alıcı pazarlık etsin!
+[dene]
+sec|Sandalyenin nesi eksik?|bir ayağı|rengi;arkası;hiçbir şeyi|{სამი ფეხი აქვს.}
+sec|Davit resmi neden alıyor?|Kendisi armağan etmişti.|Çok ucuz.;Ünlü bir ressamın.;Çerçevesi güzel.|{ეს შენ მაჩუქე!}
+dinle|{ეს ლამპა მუშაობს?}|Bu lamba çalışıyor mu?|Bu lamba ne kadar?;Bu lamba kimin?;Lamba kırık mı?|{მუშაობს} çalışıyor
+sirala|“Bu bisiklet neredeyse yeni.”|{ეს ველოსიპედი თითქმის ახალია.}|{ძველია}|{თითქმის} neredeyse
+yaz|“Pahalı” sözcüğünü Gürcüce yaz.|{ძვირი}||Karşıtı: {იაფი}
+[test]
+sec|{მეორადი} ne demektir?|ikinci el|ikinci;iki kat;yepyeni|{მეორე} ikinci
+sec|Tamarʼın lambası ne zaman çalışıyor?|bazen|hep;hiç;geceleri|{ზოგჯერ.}
+sirala|“İkinci el kitaplar daha ucuz.”|{მეორადი წიგნები უფრო იაფია.}|{ვიდრე}|{უფრო} daha
+dinle|{თითქმის ახალია!}|Neredeyse yeni!|Yepyeni!;Artık eski!;Yenisi var!|{თითქმის} neredeyse
+yaz|“Ucuz” sözcüğünü Gürcüce yaz.|{იაფი}||{ი-ა-ფი}
+sec|Boşluğa ne gelir? {ეს წიგნი ათ ლარ___ ვიყიდე.}|{ად}|{ში};{ის};{ზე}|“On lariye”
+esle|Eşyayı övgüyle eşleştir.|{სკამი}={მოსახერხებელია};{ველოსიპედი}={სწრაფია};{ლამპა}={ანათებს};{წიგნი}={საინტერესოა}||Her eşyanın bir artısı var.
+sec|“Üç yıllık” hangisidir?|{სამი წლისაა}|{სამი წელია};{მესამე წელია};{სამ წელში}|Yaş: {წლისაა}
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özeti oku. Sonra masandaki iki eşyayı Gürcüce üç ayrı yolla karşılaştır.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Daha;{ლუკაზე მაღალი}|Kadar;{ისეთივე ... როგორც}|En;{ყველაზე კარგი, საუკეთესო}|Yakışıyor;{მიხდება}|Bozuk;{არ მუშაობს}|Fiyatına;{ათ ლარად}
+anlat: Türkçe “Bu daha iyi” ile “Bu en iyisi” arasında tek sözcük fark eder; Gürcücede sözcük değişir: {ეს უკეთესია} – {ეს საუკეთესოა}. Çevirirken önce sor: iki şey mi karşılaştırılıyor, hepsi mi?
+orn: ჩემი ტელეფონი შენსაზე ძველია, მაგრამ უკეთ მუშაობს. = Telefonum seninkinden eski ama daha iyi çalışıyor.
+orn: საჩუქარში ფასი მთავარი არ არის. = Armağanda fiyat önemli değildir.
+orn: რაც იაფია, ყოველთვის კარგი არ არის. = Ucuz olan her zaman iyi değildir.
+soz: შენსაზე = seninkinden
+kultur: Gürcistanʼın parası {ლარი}, küçüğü ise {თეთრი}ʼdir. {თეთრი} “beyaz” demektir; yüz {თეთრი} bir {ლარი} eder. Lari 1995ʼte kullanılmaya başladı.
+oku: მანანას იაფი კაბა = Mananaʼnın ucuz elbisesi
+oku: მანანამ ბაზარში ძალიან იაფი კაბა იყიდა. = Manana pazardan çok ucuz bir elbise aldı.
+oku: სახლში ნახა, რომ კაბა ძალიან გრძელი იყო. = Evde elbisenin çok uzun olduğunu gördü.
+oku: მკერავმა დაამოკლა. ეს კაბაზე ძვირი დაჯდა! = Terzi kısalttı. Bu, elbiseden pahalıya geldi!
+oku: მერე კაბას ახალი ფეხსაცმელი დასჭირდა, ფეხსაცმელს კი – ახალი ჩანთა. = Sonra elbiseye yeni ayakkabı gerekti, ayakkabıya da yeni çanta.
+oku: „ეს ყველაზე ძვირი იაფი კაბაა!“ – ამბობს ახლა მანანა. = Şimdi Manana “Bu, en pahalı ucuz elbise!” diyor.
+oku: მაგრამ ძალიან უხდება და თვითონაც იცის. = Ama ona çok yakışıyor, kendisi de biliyor.
+soz: დაამოკლა = kısalttı
+soz: დაჯდა = mal oldu; oturdu
+soz: დასჭირდა = gerekti
+soz: უხდება = ona yakışıyor
+yanlis: {ეს კაბა ყველაზე საუკეთესოა.}|{ეს კაბა საუკეთესოა.}|{საუკეთესო} içinde “en” zaten vardır.
+anlat: Yazma görevi: “En pahalı ucuz şeyim” ya da “en ucuz pahalı şeyim” başlıklı altı cümle yaz. Üç karşılaştırma kullan.
+[dene]
+sec|Elbise neden pahalıya geldi?|Ardından başka şeyler gerekti.|Terzi elbiseyi kaybetti.;Pazarda pahalıydı.;İki tane aldı.|{ფეხსაცმელი ... ჩანთა}
+sec|“Seninkinden eski” hangisidir?|{შენსაზე ძველი}|{შენზე ძველი};{შენი ძველი};{შენთან ძველი}|{შენსაზე} seninkinden, {შენზე} senden
+sirala|“Armağanda fiyat önemli değildir.”|{საჩუქარში ფასი მთავარი არ არის.}|{საჩუქარს}|“Armağanda”: {-ში}
+yaz|“Fiyat” sözcüğünü Gürcüce yaz.|{ფასი}||{ფა-სი}
+dinle|{ეს საუკეთესო მაღაზიაა.}|Bu en iyi mağaza.|Bu en ucuz mağaza.;Bu mağaza daha iyi.;Bu mağaza kapalı.|{საუკეთესო} en iyi
+[test]
+sec|Bir laride kaç {თეთრი} vardır?|yüz|on;elli;bin|Kültür kutusunda anlatıldı.
+sirala|“Telefonum seninkinden eski.”|{ჩემი ტელეფონი შენსაზე ძველია.}|{შენი}|{შენსაზე} seninkinden
+dinle|{უფრო იაფი გაქვთ?}|Daha ucuzu var mı?|Daha büyüğü var mı?;En ucuzu bu mu?;Ucuz mu?|{უფრო იაფი} daha ucuz
+sec|Boşluğa ne gelir? {ელენე ნინო___ უფროსია.} (-den büyük)|{ზე}|{ს};{სთან};{ში}|Karşılaştırma: {-ზე}
+yaz|“Ayna” sözcüğünü Gürcüce yaz.|{სარკე}||{სარ-კე}
+sec|Hangisi “en iyi”dir?|{საუკეთესო}|{უკეთესი};{უარესი};{კარგი}|Tek sözcükte “en iyi”
+esle|Durumu sözle eşleştir.|{ჩეკი დავკარგე}=fişimi yitirdim;{პატარაა ჩემთვის}=bana küçük;{ძალიან გიხდება}=sana çok yakışıyor;{სად გადავიხადო?}=nerede ödeyeyim?||Mağazada dört durum
+sec|{მეტი} sözcüğünün karşıtı hangisidir?|{ნაკლები}|{უკეთესი};{უარესი};{უდიდესი}|{მეტი} daha çok, {ნაკლები} daha az
+
+@@
+sec|Boşluğa ne gelir? {სპილო ცხენ___ დიდია.}|{ზე}|{ს};{ით};{თან}|Karşılaştırma: {-ზე}
+dinle|{დღეს თავს უკეთ ვგრძნობ.}|Bugün kendimi daha iyi hissediyorum.|Bugün kendimi kötü hissediyorum.;Dün daha iyiydim.;Bugün hava daha iyi.|{უკეთ} daha iyi
+sirala|“Bu, şehrin en eski köprüsü.”|{ეს ქალაქის უძველესი ხიდია.}|{უფრო}|{უძველესი} en eski
+sec|{გატეხილი} ne demektir?|kırık|yırtık;kayıp;ağır|{გატეხილი ფინჯანი} kırık fincan
+yaz|“Dükkân” sözcüğünü Gürcüce yaz.|{მაღაზია}||{მა-ღა-ზი-ა}

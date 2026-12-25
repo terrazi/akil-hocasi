@@ -1,0 +1,279 @@
+@ 1
+tablo: Kim, nerede çalışır?|Meslek;Yer|{nurse};{hospital}|{librarian};{library}|{mechanic};{garage}|{receptionist};{hotel}|{pilot};{plane}|{lawyer};{office}
+anlat: Mesleğin önünde {a / an} vardır: {She's a nurse. He's an actor.} Türkçede “hemşire” deriz, İngilizcede “bir hemşire”.
+anlat: {Job} sayılır ({a new job}), {work} sayılmaz ({I've got a lot of work}). “İşe gitmek” ise {go to work}, {the} olmadan!
+yanlis: {She is nurse.}|{She is a nurse.}|Meslekten önce {a / an}
+yanlis: {I've found a new work.}|{I've found a new job.}|Sayılan “iş”: {job}
+soz: librarian = kütüphaneci
+soz: mechanic = araba tamircisi|kesif/is-tamirci
+soz: receptionist = resepsiyon görevlisi
+soz: lawyer = avukat
+soz: builder = inşaatçı
+soz: firefighter = itfaiyeci
+soz: translator = çevirmen
+soz: retired = emekli
+orn: My aunt is a translator. She speaks five languages. = Teyzem çevirmen. Beş dil konuşuyor.
+orn: What do you do? – I'm a mechanic. = Ne iş yapıyorsunuz? – Araba tamircisiyim.
+orn: Grandad is retired, but he's always busy. = Dedem emekli ama hep meşgul.
+orn: I go to work by bus. = İşe otobüsle gidiyorum.
+kon: Deniz: What do you want to be, Lucy? = Ne olmak istiyorsun, Lucy?
+kon: Lucy: A vet. And a pilot. And a singer. = Veteriner. Ve pilot. Ve şarkıcı.
+kon: Deniz: All three? = Üçü birden mi?
+kon: Lucy: Yes. I'm going to fly to sick animals and sing to them. = Evet. Hasta hayvanlara uçup onlara şarkı söyleyeceğim.
+kon: Deniz: Poor animals! = Zavallı hayvanlar!
+kon: Lucy: Hey! I sing very well! = Hey! Çok güzel söylerim!
+soz: vet = veteriner
+soz: sick = hasta
+soz: poor = zavallı; yoksul
+[dene]
+sec|{My brother is ___ actor.}|{an}|{a};{the of};{one}|Ünlüyle başlar: {an}
+sec|“Ne iş yapıyorsunuz?” hangisidir?|{What do you do?}|{What are you doing?};{How do you do it?};{What do you make?}|{What are you doing?} şu an ne yapıyorsun?
+[test]
+esle|Mesleği yerle eşleştir.|{nurse}={hospital};{librarian}={library};{mechanic}={garage};{teacher}={school}||Kim nerede çalışır?
+sirala|“İşe otobüsle gidiyorum.”|{I go to work by bus.}|{the}|{go to work}
+dinle|{My aunt is a translator.}|Teyzem çevirmen.|Teyzem öğretmen.;Teyzem trafikte.;Teyzem emekli.|{Translator} çevirmen
+
+@ 2
+tablo: Üçüncü biçim aileleri|Kalıp;Örnekler|hiç değişmez;{put – put – put}|son ikisi aynı;{buy – bought – bought}|üçü ayrı;{sing – sang – sung}|{-en} ile biter;{take – took – taken}|başa döner;{come – came – come}
+anlat: {Already} çoktan, {yet} henüz (olumsuz) ya da “... mi artık” (soru), {just} az önce: {I've already eaten. I haven't finished yet. She's just left.}
+yanlis: {I have saw this film.}|{I have seen this film.}|{have} ardından üçüncü biçim
+yanlis: {She have never been to Rome.}|{She has never been to Rome.}|Üçüncü kişi: {has}
+yanlis: {I haven't never eaten snails.}|{I have never eaten snails.}|{never} zaten olumsuzdur.
+soz: already = çoktan, bile
+soz: yet = henüz; artık (soruda)
+soz: just = az önce; yalnızca
+soz: take – took – taken = almak
+soz: sing – sang – sung = şarkı söylemek
+soz: buy – bought – bought = satın almak
+soz: swim – swam – swum = yüzmek
+soz: ride – rode – ridden = binmek (at, bisiklet)
+orn: I've already done my homework. = Ödevimi çoktan yaptım.
+orn: Have you finished yet? = Bitirdin mi artık?
+orn: The train has just left. = Tren az önce kalktı.
+orn: She has never ridden a horse. = Hiç ata binmedi.
+kon: Mum: Have you tidied your room yet? = Odanı topladın mı artık?
+kon: Leo: Yes, I've just finished. = Evet, az önce bitirdim.
+kon: Mum: So why can't I open the door? = O zaman kapıyı neden açamıyorum?
+kon: Leo: Because everything is behind it. = Çünkü her şey onun arkasında.
+kon: Mum: Leo! = Leo!
+kon: Leo: You said "tidy the room", not "open the door"! = “Odayı topla” dedin, “kapıyı aç” demedin!
+soz: everything = her şey
+[dene]
+sec|{Have you ever ___ a camel?}|{ridden}|{rode};{ride};{riding}|{ride – rode – ridden}
+sec|“Tren az önce kalktı.” hangisidir?|{The train has just left.}|{The train has yet left.};{The train just leaves.};{The train has leave.}|{just} az önce
+[test]
+esle|Fiili üçüncü biçimiyle eşleştir.|{take}={taken};{sing}={sung};{buy}={bought};{see}={seen}||Üçüncü sütun
+sirala|“Ödevimi çoktan yaptım.”|{I've already done my homework.}|{did}|{do – did – done}
+sec|{I haven't finished ___.}|{yet}|{already};{just};{ever}|Olumsuzda {yet}
+
+@ 3
+tablo: Hangi zaman?|Zaman sözü;Kalıp|{ever, never};{have been}|{already, yet, just};{have been}|{yesterday, last year};{was / went}|{in 2022, two days ago};{was / went}|{since May, for two years};{have been}
+anlat: Hâlâ süren işlerde {since} başlangıcı, {for} süreyi gösterir: {I've lived here since 2020.} (2020ʼden beri) {I've lived here for six years.} (altı yıldır)
+yanlis: {I have been to London last year.}|{I went to London last year.}|Zaman belli: düz geçmiş
+yanlis: {I live here since 2020.}|{I've lived here since 2020.}|{since} ile {have lived}
+yanlis: {I've lived here since three years.}|{I've lived here for three years.}|Süre için {for}
+soz: for three years = üç yıldır
+soz: since 2020 = 2020ʼden beri
+soz: abroad = yurt dışında
+soz: country = ülke
+soz: trip = gezi
+soz: volcano = yanardağ|foto/1f30b
+soz: climb = tırmanmak
+orn: We've been friends for ten years. = On yıldır arkadaşız.
+orn: He's worked here since January. = Ocaktan beri burada çalışıyor.
+orn: I've never been abroad. = Hiç yurt dışına çıkmadım.
+orn: Have you ever climbed a volcano? – Yes, I climbed Etna in 2019. = Hiç yanardağa tırmandın mı? – Evet, 2019ʼda Etnaʼya tırmandım.
+kon: Kay: Have you ever lost anything important? = Hiç önemli bir şey yitirdin mi?
+kon: Ben: Yes, I have. I lost my wedding ring last summer. = Evet. Geçen yaz evlilik yüzüğümü yitirdim.
+kon: Kay: Oh no! Where did you lose it? = Eyvah! Nerede?
+kon: Ben: In the garden. I looked for it for three days. = Bahçede. Üç gün aradım.
+kon: Kay: Have you found it? = Buldun mu?
+kon: Ben: Yes. Last week, on a carrot! = Evet. Geçen hafta, bir havucun üstünde!
+soz: ring = yüzük
+soz: important = önemli
+soz: wedding = düğün
+[dene]
+sec|{I've known her ___ 2015.}|{since}|{for};{in};{ago}|Başlangıç noktası: {since}
+sec|Ben yüzüğünü nerede buldu?|bir havucun üstünde|evde;ağaçta;arabada|{on a carrot!}
+[test]
+sirala|“On yıldır arkadaşız.”|{We've been friends for ten years.}|{since}|Süre: {for}
+sec|{I ___ to Paris two years ago.}|{went}|{have been};{have gone};{go}|{ago} varsa düz geçmiş
+esle|Zaman sözünü kalıpla eşleştir.|{since}={Monday};{for}={two weeks};{ago}={three days ...};{in}={2022}||{three days ago}, {since Monday}
+
+@ 4
+tablo: Görüşmede sık sorular|Soru;Ne anlatırsın?|{Tell me about yourself.};kendini, kısaca|{Why do you want this job?};nedenini|{What are you good at?};becerilerini|{When can you start?};tarihi|{Have you got any questions?};bir soru sor!
+anlat: {Good at} + ad ya da {-ing}: {I'm good at maths. I'm good at listening.} Karşıtı {bad at}; kibarca {not very good at}.
+yanlis: {I'm good in cooking.}|{I'm good at cooking.}|{good at}
+yanlis: {I can to start on Monday.}|{I can start on Monday.}|{can} ardından {to} yok
+soz: good at = -de iyi
+soz: Tell me about yourself. = Bana kendinizden söz edin.
+soz: team = ekip, takım
+soz: on time = zamanında
+soz: boss = patron
+soz: nervous = gergin, heyecanlı
+soz: uniform = üniforma
+orn: I'm good at working in a team. = Ekip çalışmasında iyiyim.
+orn: I'm always on time. = Her zaman zamanında gelirim.
+orn: I can start next Monday. = Gelecek pazartesi başlayabilirim.
+orn: Don't be nervous. Just be yourself! = Gerilme. Kendin ol yeter!
+kon: Manager: What are you good at, Tina? = Nelerde iyisiniz, Tina?
+kon: Tina: I'm good at making cakes, and I'm learning the drums. = Pasta yapmada iyiyim, bir de davul öğreniyorum.
+kon: Manager: The drums? In a cake shop? = Davul mu? Pastanede?
+kon: Tina: It helps with the eggs. Listen: tap, tap, crack! = Yumurtada işe yarıyor. Dinleyin: tak, tak, çat!
+kon: Manager: Very musical! When can you start? = Çok müzikal! Ne zaman başlayabilirsiniz?
+kon: Tina: I've already started. That was your egg! = Başladım bile. O sizin yumurtanızdı!
+soz: crack = çatlamak, kırmak
+[dene]
+sec|{She's good ___ languages.}|{at}|{in};{on};{for}|{good at}
+sec|Tina kimin yumurtasını kırdı?|müdürün|kendisinin;müşterinin;tavuğun|{That was your egg!}
+[test]
+sirala|“Gelecek pazartesi başlayabilirim.”|{I can start next Monday.}|{to}|{can} + yalın fiil
+esle|Soruyu yanıtla eşleştir.|{What are you good at?}={Listening to people.};{When can you start?}={Next week.};{Why this job?}={I love children.};{Any questions?}={Yes. What are the hours?}||İş görüşmesi
+dinle|{I'm always on time.}|Her zaman zamanında gelirim.|Hep geç kalırım.;Şimdi zamanım yok.;Saatim hep doğru.|{On time} zamanında
+
+@ 5
+tablo: Başvuru e-postası|Bölüm;Kalıp|selam;{Dear Mrs Bell,}|neden;{I'm writing about the job ...}|ben;{I have worked ... for ...}|istek;{I look forward to hearing from you.}|son;{Yours sincerely,}
+anlat: {I look forward to ...-ing} resmî yazıların en sevilen kapanışıdır: “... -i dört gözle bekliyorum.” Buradaki {to} ardından {-ing} gelir!
+yanlis: {I look forward to hear from you.}|{I look forward to hearing from you.}|{look forward to} + {-ing}
+oku: Dear Mrs Bell, = Sayın Bayan Bell,
+oku: I'm writing about the job of dog walker. My name is Max and I'm fifteen. = Köpek gezdirici işi için yazıyorum. Adım Max, on beş yaşındayım.
+oku: I have never had a dog, but I've had a very fast tortoise for eight years. = Hiç köpeğim olmadı ama sekiz yıldır çok hızlı bir kaplumbağam var.
+oku: I'm good at running, and I'm not afraid of rain or mud. = Koşmada iyiyim, yağmurdan ve çamurdan korkmam.
+oku: I can start tomorrow. I've already bought the boots! = Yarın başlayabilirim. Botları aldım bile!
+oku: I look forward to hearing from you. = Yanıtınızı dört gözle bekliyorum.
+oku: Yours sincerely, Max Lee = Saygılarımla, Max Lee
+soz: tortoise = kaplumbağa (kara)|foto/1f422
+soz: look forward to = dört gözle beklemek
+soz: hear from = haber almak
+soz: Yours sincerely, = Saygılarımla,
+soz: be afraid of = -den korkmak
+soz: email = e-posta
+orn: I look forward to meeting you. = Sizinle tanışmayı dört gözle bekliyorum.
+orn: I'm writing about your advert. = İlanınız için yazıyorum.
+soz: advert = ilan, reklam
+[dene]
+sec|Maxʼin hangi hayvanı var?|kaplumbağa|köpek;kedi;papağan|{a very fast tortoise}
+sec|{I look forward to ___ you.}|{meeting}|{meet};{met};{to meet}|{look forward to} + {-ing}
+[test]
+sirala|“Yanıtınızı dört gözle bekliyorum.”|{I look forward to hearing from you.}|{hear}|{to hearing}
+sec|Resmî e-posta nasıl biter?|{Yours sincerely,}|{Lots of love,};{See you!};{Bye!}|Resmî kapanış
+dinle|{I've already bought the boots.}|Botları aldım bile.|Botları alacağım.;Botları daha almadım.;Botları sattım.|{Already} çoktan, bile
+
+@ 6
+tablo: İlandan Türkçeye|İngilizce ilan;Türkçe ilan|{Driver needed};Şoför aranıyor|{Flexible hours};Esnek çalışma saatleri|{Immediate start};Hemen başlayacak|{Must like children};Çocuklarla iyi anlaşan|{Full training given};Eğitim verilir
+anlat: Son satır iyi bir çeviri örneğidir: {Must like children} “çocukları sevmek zorunda” diye çevrilirse kulağa tuhaf gelir. Türkçe ilanın diliyle söyle: “çocuklarla iyi anlaşan”.
+yanlis: {Actually} = “aktüel”|{Actually} = “aslında”|Yalancı dost!
+soz: actually = aslında
+soz: flexible = esnek
+soz: training = eğitim (mesleki); antrenman
+soz: immediate = hemen, ivedi
+soz: chef = aşçıbaşı|kesif/is-asci
+soz: chief = şef, baş
+soz: library = kütüphane
+soz: magazine = dergi
+orn: Actually, I'm a cook, not a waiter. = Aslında ben aşçıyım, garson değil.
+orn: The hours are flexible. = Çalışma saatleri esnek.
+orn: He reads magazines in the library. = Kütüphanede dergi okuyor.
+orn: Chefs work in kitchens; chiefs give orders. = Aşçıbaşılar mutfakta çalışır, şefler buyruk verir.
+soz: order = buyruk; sipariş
+kon: Elif: Uncle Ben, your robot has written an advert! = Ben dayı, robotun bir ilan yazmış!
+kon: Ben: Really? Read it. = Gerçekten mi? Oku bakalım.
+kon: Elif: "WANTED: new uncle. Must cook, must sing, must not press my red button." = “ARANIYOR: yeni dayı. Yemek yapmalı, şarkı söylemeli, kırmızı düğmeme basmamalı.”
+kon: Ben: Toby! I only pressed it once! = Toby! Ona yalnız bir kez bastım!
+kon: Toby: Once a day. = Günde bir kez.
+kon: Ben: What's the salary? = Maaş ne kadar?
+kon: Toby: Two batteries. = İki pil.
+soz: press = basmak (düğmeye)
+soz: button = düğme
+[dene]
+sec|{actually} ne demektir?|aslında|aktüel;etkin;şimdi|Yalancı dost!
+sec|Toby neden yeni dayı arıyor?|Ben kırmızı düğmeye basıyor.|Ben yemek yapmıyor.;Ben taşınıyor.;Pili bitti.|{must not press my red button}
+[test]
+esle|Yalancı dostu gerçek anlamıyla eşleştir.|{actually}=aslında;{magazine}=dergi;{chef}=aşçıbaşı;{sympathetic}=anlayışlı||Benzer ama farklı!
+sirala|“Aslında ben aşçıyım.”|{Actually, I'm a cook.}|{cooker}|{cook} aşçı, {cooker} ocak
+sec|{Driver needed} ilanda nasıl çevrilir?|Şoför aranıyor|Şoför gerekliydi;Sürücü muhtaç;Şoförün ihtiyacı var|Türkçe ilan dili
+
+@ 7|Konuşma|Bir günde üç iş
+anlat: Radyoda Joe Little konuk: Bir günde üç ayrı işte çalışıyor. Dinle ve saatleri yaz.
+kon: Host: Joe, what time does your day start? = Joe, günün saat kaçta başlıyor?
+kon: Joe Little: At four. From four to seven I'm a baker. = Dörtte. Dörtten yediye kadar fırıncıyım.
+kon: Host: And then? = Sonra?
+kon: Joe Little: From nine to three I'm a bus driver. = Dokuzdan üçe kadar otobüs şoförüyüm.
+kon: Host: And in the evening? = Ya akşam?
+kon: Joe Little: In the evening I'm a clown at parties. = Akşamları partilerde palyaçoyum.
+kon: Host: Have you ever mixed them up? = Hiç karıştırdığın oldu mu?
+kon: Joe Little: Once. I drove the bus in my clown shoes. All the passengers were very happy! = Bir kez. Otobüsü palyaço ayakkabılarıyla sürdüm. Bütün yolcular çok mutluydu!
+soz: baker = fırıncı
+soz: clown = palyaço
+soz: mix up = karıştırmak
+soz: host = sunucu
+soz: from ... to ... = -den -e kadar
+soz: shift = vardiya
+tablo: İş günü anlatmak|Soru;Kalıp|Kaçta başlar?;{I start at ...}|Kaça kadar?;{I work from ... to ...}|Ne giyersin?;{I have to wear ...}|En sevdiğin yan?;{The best thing is ...}|En zor yan?;{The hardest thing is ...}
+yanlis: {I work from nine until to five.}|{I work from nine to five.}|{from ... to ...}
+orn: The best thing about my job is the people. = İşimin en güzel yanı insanlar.
+orn: She works the night shift. = Gece vardiyasında çalışıyor.
+orn: I have to get up at five every day. = Her gün beşte kalkmak zorundayım.
+anlat: Konuşma görevi: Düşlediğin işi seç ve bir gününü anlat: ne zaman başlıyor, ne giyiyorsun, en iyi ve en zor yanı ne? Dinleyenler mesleği bilsin!
+[dene]
+sec|Joe sabahları ne iş yapıyor?|fırıncılık|şoförlük;palyaçoluk;öğretmenlik|{From four to seven I'm a baker.}
+sec|Yolcular neden mutluydu?|Şoför palyaço ayakkabısı giymişti.|Otobüs ücretsizdi.;Ekmek dağıtıldı.;Otobüs erken geldi.|{in my clown shoes}
+dinle|{She works the night shift.}|Gece vardiyasında çalışıyor.|Geceleri uyuyamıyor.;Gömleğini gece yıkıyor.;Gündüz çalışıyor.|{Shift} vardiya
+sirala|“Dokuzdan üçe kadar çalışıyorum.”|{I work from nine to three.}|{until}|{from ... to ...}
+yaz|“Maaş” sözcüğünü İngilizce yaz.|{salary}||{sal-a-ry}
+[test]
+sec|Joe saat onda nerede?|otobüste|fırında;partide;evde|{From nine to three I'm a bus driver.}
+sirala|“İşimin en güzel yanı insanlar.”|{The best thing about my job is the people.}|{better}|{the best thing}
+dinle|{Have you ever mixed them up?}|Hiç onları karıştırdın mı?|Onları birleştirdin mi?;Onları hiç gördün mü?;Karışık olanı aldın mı?|{Mix up} karıştırmak
+yaz|“Müşteri” sözcüğünü İngilizce yaz.|{customer}||{cus-tom-er}
+sec|{I have to wear a uniform.} ne anlatır?|Zorunluluk|Yasak;Öğüt;İstek|{have to}
+esle|Mesleği cümlesiyle eşleştir.|{baker}={I make bread.};{pilot}={I fly planes.};{vet}={I help animals.};{gardener}={I grow flowers.}||{Grow} yetiştirmek
+sec|{The ___ thing is getting up early.} (en zor)|{hardest}|{harder};{most hard};{hardly}|Kısa sıfat: {-est}
+sec|{host} kimdir?|sunucu|konuk;müşteri;garson|Radyoda soruları sorar.
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özeti oku. Sonra kendi yaşamından üç {I have ...} ve bir {I have never ...} cümlesi kur.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Meslek;{She's a vet.}|Deneyim;{Have you ever ...?}|Süre;{for ten years, since May}|Az önce, çoktan;{just, already, yet}|Beceri;{good at ...-ing}|E-posta;{I look forward to ...-ing}
+anlat: Türkçe “On yıldır burada çalışıyorum” şimdiki zamandır; İngilizcesi {I've worked here for ten years.} “-dir, -den beri” gördüğünde {have / has} düşün.
+orn: How long have you worked here? = Ne zamandır burada çalışıyorsunuz?
+orn: I've wanted to be a pilot since I was five. = Beş yaşımdan beri pilot olmak istiyorum.
+orn: Good luck with your new job! = Yeni işinde bol şans!
+soz: How long ...? = Ne zamandır, ne kadar süre?
+soz: Good luck! = Bol şans!
+kultur: İngiliz soyadlarının birçoğu eski mesleklerden gelir: {Smith} demirci, {Baker} fırıncı, {Taylor} terzi, {Miller} değirmenci, {Cook} aşçı. {Smith} bugün İngiltereʼnin en yaygın soyadıdır.
+oku: The new night guard = Yeni gece bekçisi
+oku: The museum needed a night guard, and Omar's cousin Sami got the job. = Müzeye gece bekçisi gerekiyordu, işi Omarʼın kuzeni Sami aldı.
+oku: "Have you ever worked at night?" asked the manager. "Never," said Sami. "But I've never slept well." = “Hiç gece çalıştınız mı?” diye sordu müdür. “Hiç” dedi Sami. “Ama hiç iyi uyuyamadım.”
+oku: The first night he walked past the kings, the queens and the dinosaurs. = İlk gece kralların, kraliçelerin ve dinozorların önünden geçti.
+oku: At two o'clock he heard a noise: tap, tap, tap. = Saat ikide bir ses duydu: tak, tak, tak.
+oku: A small mouse was sitting on the desk with his sandwich. = Küçük bir fare sandviçiyle birlikte masanın üstünde oturuyordu.
+oku: Since then, Sami has always brought two sandwiches. And he has never felt alone. = O günden beri Sami hep iki sandviç getiriyor. Ve hiç yalnız hissetmedi.
+soz: guard = bekçi, görevli
+soz: noise = gürültü, ses
+soz: alone = yalnız, tek başına
+soz: feel – felt – felt = hissetmek
+soz: bring – brought – brought = getirmek
+yanlis: {He has brought always two.}|{He has always brought two.}|{always, never} {have} ile fiilin arasında
+anlat: Yazma görevi: Tuhaf bir işte çalışan birinin ilk gecesini ya da ilk gününü altı cümleyle anlat. En az iki {has / have} cümlesi olsun.
+[dene]
+sec|Sami neden iki sandviç getiriyor?|Biri fare için.|Çok acıkıyor.;Biri müdür için.;Biri yedek.|{A small mouse ... with his sandwich}
+sec|“Ne zamandır burada çalışıyorsunuz?” hangisidir?|{How long have you worked here?}|{When do you work here?};{How long do you work here since?};{How much have you worked?}|{How long have you ...?}
+sirala|“Beş yaşımdan beri pilot olmak istiyorum.”|{I've wanted to be a pilot since I was five.}|{for}|Başlangıç noktası: {since}
+yaz|“Deneyim” sözcüğünü İngilizce yaz.|{experience}||{ex-pe-ri-ence}
+dinle|{Good luck with your new job!}|Yeni işinde bol şans!|İşin iyi gidiyor mu?;Yeni işin çok zor!;İşini kaybettin mi?|{Good luck} bol şans
+[test]
+sec|{Taylor} soyadı hangi meslekten gelir?|terzi|demirci;fırıncı;öğretmen|{tailor} terzi
+sirala|“Ne zamandır buradasın?”|{How long have you been here?}|{are}|{How long have you ...?}
+dinle|{She's just left.}|Az önce çıktı.|Solda duruyor.;Daha çıkmadı.;Yarın gidecek.|{Just} az önce
+sec|{I've had this bike ___ three years.}|{for}|{since};{ago};{in}|Süre: {for}
+yaz|“Hiçbir zaman” sözcüğünü İngilizce yaz.|{never}||{ever} önüne {n}
+sec|{He has always ___ two sandwiches.}|{brought}|{bring};{brings};{brung}|{bring – brought – brought}
+esle|Geçmişten üçüncü biçime|{went}={gone};{saw}={seen};{ate}={eaten};{wrote}={written}||İkinci ve üçüncü sütun
+sec|Hangi cümle doğrudur?|{I saw her yesterday.}|{I have seen her yesterday.};{I has seen her yesterday.};{I seen her yesterday.}|{yesterday} varsa düz geçmiş
+
+@@
+sec|{She's worked here ___ 2019.}|{since}|{for};{ago};{from to}|Başlangıç noktası
+dinle|{Have you finished yet?}|Bitirdin mi artık?|Bitirmedin mi hiç?;Ne zaman bitti?;Bitirmek ister misin?|{Yet} soruda “artık”
+sirala|“Hiç deveye bindin mi?”|{Have you ever ridden a camel?}|{rode}|{ride – rode – ridden}
+sec|{I'm good at ___.}|{cooking}|{cook};{to cook};{cooked}|{at} + {-ing}
+yaz|“Aşçı” (yemek yapan kişi) sözcüğünü İngilizce yaz.|{cook}||{cooker} ocaktır!

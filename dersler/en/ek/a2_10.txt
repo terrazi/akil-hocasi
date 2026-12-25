@@ -1,0 +1,277 @@
+@ 1
+tablo: Hangi spora hangi fiil?|{play};{go};{do}|{football};{swimming};{yoga}|{tennis};{cycling};{judo}|{chess};{running};{exercise}|{volleyball};{skating};{gymnastics}
+anlat: Ne sıklıkta? {Once a week} haftada bir, {twice a week} haftada iki, {three times a week} haftada üç, {every other day} gün aşırı.
+yanlis: {I play swimming.}|{I go swimming.}|{-ing} ile bitenlere {go}
+yanlis: {I do football.}|{I play football.}|Top oyunlarına {play}
+soz: once a week = haftada bir kez
+soz: every other day = gün aşırı
+soz: cycling = bisiklete binme|foto/1f6b4
+soz: skating = paten kayma
+soz: gymnastics = jimnastik
+soz: rest = dinlenmek; dinlenme
+soz: fit = formda, zinde
+soz: heart = kalp|foto/2764
+orn: My grandparents go cycling every other day. = Büyükannemle büyükbabam gün aşırı bisiklete biner.
+orn: Walking is good for your heart. = Yürümek kalbe iyi gelir.
+orn: She does gymnastics three times a week. = Haftada üç kez jimnastik yapar.
+orn: How do you keep fit? = Nasıl formda kalıyorsun?
+soz: keep fit = formda kalmak
+kon: Kate: How often do you brush your teeth, Joe? = Dişlerini ne sıklıkta fırçalıyorsun, Joe?
+kon: Joe: Twice. = İki kez.
+kon: Kate: Twice a day? Very good! = Günde iki kez mi? Çok güzel!
+kon: Joe: Er ... no. = Şey ... hayır.
+kon: Kate: Twice a week?! = Haftada iki kez mi?!
+kon: Joe: Twice before I see you. = Sizi görmeye gelmeden önce iki kez.
+kon: Kate: Open your mouth, please. Wide! = Aç ağzını lütfen. Kocaman!
+[dene]
+sec|{She ___ judo on Fridays.}|{does}|{plays};{goes};{makes}|Judo: {do}
+sec|{every other day} ne demektir?|gün aşırı|her gün;öteki gün;haftada bir|Bir gün var, bir gün yok
+[test]
+esle|Sporu fiille eşleştir.|{tennis}={play};{swimming}={go};{yoga}={do};{a shower}={have}||{Have a shower} duş almak
+sirala|“Haftada üç kez jimnastik yapar.”|{She does gymnastics three times a week.}|{plays}|{do gymnastics}
+dinle|{Walking is good for your heart.}|Yürümek kalbe iyi gelir.|Koşmak kalbi yorar.;Kalbin iyi çalışıyor.;Yürümeyi çok severim.|{Good for} -e iyi gelir
+
+@ 2
+tablo: Dört ayrı anlam|Kalıp;Anlam;Örnek|{must};zorunlu;{You must wear a helmet.}|{have to};kural gereği;{I have to get up at six.}|{mustn't};yasak;{You mustn't smoke here.}|{don't have to};gerekmez;{You don't have to pay.}
+anlat: {Must} yalnız şimdi ve gelecek içindir. Dün için {had to}: {I had to walk home.} Eve yürümek zorunda kaldım. Olumsuzu {didn't have to}.
+yanlis: {I must to go.}|{I must go.}|{must} ardından {to} gelmez.
+yanlis: {She have to work today.}|{She has to work today.}|Üçüncü kişi: {has to}
+yanlis: {Yesterday I must stay at home.}|{Yesterday I had to stay at home.}|Geçmiş: {had to}
+soz: had to = -mek zorunda kaldı
+soz: helmet = kask
+soz: allowed = izinli, serbest
+soz: sign = levha, işaret
+soz: towel = havlu
+soz: medicine = ilaç
+soz: dive = dalmak
+orn: You must wear a helmet on a bike. = Bisiklette kask takmalısın.
+orn: Dogs are not allowed in the shop. = Dükkâna köpek giremez.
+orn: We had to wait for two hours. = İki saat beklemek zorunda kaldık.
+orn: You don't have to finish it today. = Bugün bitirmek zorunda değilsin.
+kon: Officer: You mustn't park here, sir. = Buraya park edemezsiniz beyefendi.
+kon: Billy: But the sign says "Fine for parking"! = Ama levhada “Fine for parking” yazıyor!
+kon: Officer: Yes. You have to pay a fine: fifty pounds. = Evet. Ceza ödemek zorundasınız: elli sterlin.
+kon: Billy: Oh! I thought "fine" means "OK"! = Ay! “Fine”ı “uygun” sanmıştım!
+kon: Officer: It does. And it also means money! = Öyledir. Bir de para demektir!
+kon: Billy: English is not fine! = İngilizce hiç de “fine” değil!
+soz: park = park etmek
+soz: fine = iyi, uygun; para cezası
+soz: also = ayrıca, de
+[dene]
+sec|{You ___ come if you're tired.} (gerekmez)|{don't have to}|{mustn't};{must};{had to}|Gerekmez: {don't have to}
+sec|{fine} levhada ne demekti?|para cezası|uygun;güzel;serbest|İki anlamlı sözcük
+[test]
+sirala|“İki saat beklemek zorunda kaldık.”|{We had to wait for two hours.}|{must}|Geçmiş: {had to}
+esle|Kalıbı anlamıyla eşleştir.|{mustn't}=yasak;{don't have to}=gerekmez;{must}=zorunlu;{can}=serbest||En çok karışan dörtlü
+sec|{Tom ___ get up early yesterday.}|{had to}|{must};{has to};{have to}|Dün: {had to}
+
+@ 3
+tablo: Öğüdün gücü|Güç;Kalıp|hafif;{You could try ...}|soru;{Why don't you ...?}|orta;{You should ...}|kişisel;{If I were you, I'd ...}|güçlü;{You must ...}
+anlat: {If I were you, I'd ...} “Yerinde olsam ...” demektir: {If I were you, I'd go to bed.} Kalıp olarak ezberle; dil bilgisini ileride göreceksin.
+yanlis: {You should to rest.}|{You should rest.}|{should} ardından {to} yok
+yanlis: {He shoulds eat more fruit.}|{He should eat more fruit.}|{should} hiç {-s} almaz.
+yanlis: {Why you don't rest?}|{Why don't you rest?}|Soruda {don't you}
+soz: If I were you, I'd ... = Yerinde olsam ...
+soz: a cold = soğuk algınlığı, nezle
+soz: cough = öksürük; öksürmek
+soz: temperature = ateş (vücut); sıcaklık
+soz: tired = yorgun
+soz: rest = dinlenmek
+soz: soup = çorba|foto/1f372
+soz: honey = bal|foto/1f36f
+orn: If I were you, I'd stay in bed. = Yerinde olsam yataktan çıkmazdım.
+orn: You should drink lots of water. = Bol su içmelisin.
+orn: Why don't you have some soup? = Biraz çorba içsene.
+orn: You shouldn't look at your phone in bed. = Yatakta telefonuna bakmamalısın.
+kon: Priya: I've got a terrible cold. = Berbat nezle oldum.
+kon: Ravi: You should stay at home. = Evde kalmalısın.
+kon: Priya: You're right. And you should make me some soup. = Haklısın. Sen de bana çorba yapmalısın.
+kon: Ravi: OK. = Tamam.
+kon: Priya: And you could bring my book, and my blanket, and the cat ... = Bir de kitabımı, battaniyemi ve kediyi getirebilirsin ...
+kon: Ravi: Now I think I'VE got a cold. = Galiba şimdi BEN nezle oldum.
+soz: terrible = berbat, korkunç
+soz: blanket = battaniye
+[dene]
+sec|“Yerinde olsam ...” hangisidir?|{If I were you, ...}|{If you are me, ...};{When I am you, ...};{I should you ...}|Kalıbı ezberle
+sec|Ravi neden “nezle oldum” diyor?|İşlerden kaçmak istiyor.|Gerçekten hasta.;Çorba soğudu.;Kedi hastalandı.|Priya hep bir şey istiyor!
+[test]
+sirala|“Bol su içmelisin.”|{You should drink lots of water.}|{to}|{should} + yalın fiil
+esle|Sorunu öğütle eşleştir.|{I'm tired.}={You should rest.};{I'm hungry.}={Why don't you eat?};{I'm bored.}={You could read a book.};{I'm cold.}={You should wear a jumper.}||Dört sorun, dört öğüt
+dinle|{If I were you, I'd stay in bed.}|Yerinde olsam yataktan çıkmazdım.|Yatakta kaldım.;Sen yatakta mısın?;Yatağını toplamalısın.|{If I were you} yerinde olsam
+
+@ 4
+tablo: Bedenle komutlar|İngilizce;Türkçe|{Stand up straight.};Dik dur.|{Bend your knees.};Dizlerini bük.|{Raise your arms.};Kollarını kaldır.|{Breathe in, breathe out.};Nefes al, nefes ver.|{Hold it for ten seconds.};On saniye öyle kal.
+anlat: Beden parçalarının önünde {the} değil {my, your, his ...} kullanılır: {Bend your knees.} Türkçede ise iyelik eki yeter: “Dizlerini bük.”
+yanlis: {Raise the arm!} (kendi kolunu)|{Raise your arm!}|Beden parçalarında {your}
+yanlis: {My foots hurt.}|{My feet hurt.}|{foot – feet, tooth – teeth}
+soz: bend = bükmek, eğilmek
+soz: raise = kaldırmak
+soz: breathe in = nefes almak
+soz: breathe out = nefes vermek
+soz: knee = diz
+soz: shoulder = omuz
+soz: muscle = kas
+soz: straight = dik, düz
+orn: Raise your arms and breathe in. = Kollarını kaldır ve nefes al.
+orn: My legs hurt after the race. = Yarıştan sonra bacaklarım ağrıyordu.
+orn: Don't lift heavy things alone. = Ağır şeyleri tek başına kaldırma.
+orn: Slow down! It's not a race. = Yavaşla! Bu bir yarış değil.
+soz: lift = kaldırmak (ağırlık)
+kon: Teacher: Close your eyes. Breathe in ... and out. = Gözlerinizi kapatın. Nefes alın ... ve verin.
+kon: Omar: This is wonderful. = Bu harika.
+kon: Teacher: Now you are a tree. Your feet are in the ground. = Şimdi bir ağaçsınız. Ayaklarınız toprağın içinde.
+kon: Omar: Zzz ... = Zzz ...
+kon: Teacher: Omar? The class finished ten minutes ago. = Omar? Ders on dakika önce bitti.
+kon: Omar: I'm a tree. Trees don't move! = Ben ağacım. Ağaçlar kıpırdamaz!
+soz: ground = yer, toprak
+[dene]
+sec|{Bend ___ knees.}|{your}|{the of};{you};{yours}|Beden parçasında {your}
+sec|Omar yoga dersinde ne yaptı?|uyudu|düştü;ağaç dikti;eve gitti|{Zzz ...}
+[test]
+esle|Fiili beden parçasıyla eşleştir.|{bend}={your knees};{raise}={your arms};{close}={your eyes};{brush}={your teeth}||Hangi parçayla ne yapılır?
+sirala|“Kollarını kaldır ve nefes al.”|{Raise your arms and breathe in.}|{out}|{breathe in} nefes almak
+dinle|{Hold it for ten seconds.}|On saniye öyle kal.|On saniye koş.;On dakika bekle.;Onu on kez tut.|{Hold it} öyle kal
+
+@ 5
+tablo: Mektupta öğüt|Bölüm;Kalıp|anlayış göster;{I'm sorry to hear that.}|ilk öğüt;{First, you should ...}|ikinci öğüt;{You could also ...}|yasak;{Try not to ...}|umut ver;{I'm sure you'll feel better soon.}
+anlat: {Try to} “-meye çalış”, {try not to} “-memeye çalış” demektir: {Try not to worry.} Kaygılanmamaya çalış.
+yanlis: {Don't try to worry.} (kaygılanma)|{Try not to worry.}|{not} sözcüğü {to}ʼdan önce gelir.
+oku: Dear Aunt Wise, my little sister sings all day. = Sevgili Bilge Teyze, küçük kız kardeşim bütün gün şarkı söylüyor.
+oku: She sings in the kitchen, in the car and at five in the morning. I'm very tired. What should I do? Lucy's brother, 12 = Mutfakta, arabada ve sabahın beşinde şarkı söylüyor. Çok yorgunum. Ne yapmalıyım? Lucyʼnin ağabeyi, 12
+oku: Dear brother, I'm sorry to hear that. First, you shouldn't shout at her. = Sevgili ağabey, bunu duyduğuma üzüldüm. Önce, ona bağırmamalısın.
+oku: You could ask her to sing quietly before eight o'clock. = Ondan sekizden önce sessizce söylemesini isteyebilirsin.
+oku: You could also join her! Two voices are better than one. = Sen de ona katılabilirsin! İki ses birden iyidir.
+oku: Dear Aunt Wise, we sing together now. My parents are very tired. What should THEY do? = Sevgili Bilge Teyze, artık birlikte söylüyoruz. Annemle babam çok yorgun. ONLAR ne yapmalı?
+soz: shout = bağırmak
+soz: quietly = sessizce
+soz: voice = ses (insan)
+soz: I'm sorry to hear that. = Bunu duyduğuma üzüldüm.
+soz: try not to = -memeye çalışmak
+soz: worry = kaygılanmak, endişelenmek
+orn: Try not to worry before the exam. = Sınavdan önce kaygılanmamaya çalış.
+orn: You could ask your teacher for help. = Öğretmeninden yardım isteyebilirsin.
+[dene]
+sec|Şimdi kim yorgun?|annesiyle babası|Lucy;Bilge Teyze;komşular|{My parents are very tired.}
+sec|“Kaygılanmamaya çalış.” hangisidir?|{Try not to worry.}|{Try to not worries.};{Don't try worry.};{Not try to worry.}|{try not to} + fiil
+[test]
+sirala|“Ona bağırmamalısın.”|{You shouldn't shout at her.}|{to}|{shouldn't} + yalın fiil
+sec|Bilge Teyzeʼnin ikinci önerisi neydi?|şarkıya katılmak|kulak tıkacı;kapıyı kapatmak;başka eve taşınmak|{You could also join her!}
+dinle|{I'm sorry to hear that.}|Bunu duyduğuma üzüldüm.|Seni duyamıyorum.;Özür dilerim, geç kaldım.;Bunu kim söyledi?|Üzücü haberde söylenir.
+
+@ 6
+tablo: Kapıda ve patikada|Yapmalısın;Yapmamalısın|{Close the gate.};{Don't leave litter.}|{Stay on the path.};{Don't pick the flowers.}|{Keep your dog near you.};{Don't feed the horses.}|{Say hello to people.};{Don't play loud music.}
+anlat: Kırda yürürken karşılaştığın kişiye {Good morning!} ya da {Lovely day!} demek âdettir. Yağmur yağıyorsa da: {Nice weather for ducks!} “Ördekler için güzel hava!”
+yanlis: {Don't leaves litter.}|{Don't leave litter.}|Yasakta yalın fiil: {Don't leave}
+soz: countryside = kır, kırsal alan
+soz: boots = bot, çizme
+soz: field = tarla
+soz: stile = çit basamağı
+soz: muddy = çamurlu
+soz: loud = yüksek sesli
+soz: pick flowers = çiçek koparmak
+orn: Our boots were very muddy after the walk. = Yürüyüşten sonra botlarımız çok çamurluydu.
+orn: Please keep your dog on a lead. = Lütfen köpeğinizi tasmayla gezdirin.
+orn: Nice weather for ducks! = Ördekler için güzel hava!
+orn: We had a picnic in a field full of flowers. = Çiçek dolu bir tarlada piknik yaptık.
+soz: lead = tasma kayışı
+kon: Can: Good morning! = Günaydın!
+kon: Walker: Good morning! Lovely day! = Günaydın! Ne güzel gün!
+kon: Can: It's raining! = Yağmur yağıyor!
+kon: Walker: Yes, but it isn't snowing. = Evet ama kar yağmıyor.
+kon: Can: And the wind? = Ya rüzgâr?
+kon: Walker: It's behind us. It helps! = Arkamızdan esiyor. Yardımcı oluyor!
+kon: Can: You British people are very ... positive. = Siz Britanyalılar çok ... olumlusunuz.
+kon: Walker: We have to be! = Olmak zorundayız!
+soz: positive = olumlu
+kultur: İngiltere ve Gallerʼde yaya yolları ({public footpaths}) özel tarlalardan geçse bile herkese açıktır. Sarı bir ok ({yellow arrow}) yolu gösterir. Karşılığında kural yalındır: Kapıları kapat, çöpünü götür, hayvanları rahat bırak.
+[dene]
+sec|{Nice weather for ducks!} ne zaman söylenir?|yağmur yağarken|güneşliyken;kar yağarken;gölde|Ördekler suyu sever!
+sec|Tarla kapısını açtın. Ne yapmalısın?|kapatmalısın|açık bırakmalısın;boyamalısın;kilitlemelisin|{Close the gate.}
+[test]
+sirala|“Lütfen patikadan ayrılmayın.”|{Please stay on the path.}|{leave}|{Stay on} ayrılma
+esle|Sözcüğü eşleştir.|{footpath}=yaya yolu;{gate}=bahçe kapısı;{field}=tarla;{lead}=tasma kayışı||Kırda yürüyüş
+dinle|{Our boots were very muddy.}|Botlarımız çok çamurluydu.|Botlarımız çok pahalıydı.;Teknemiz çamura battı.;Botlarımı kaybettim.|{Muddy} çamurlu
+
+@ 7|Dinleme|Hemşirenin ziyareti
+anlat: Okula hemşire geldi. Çocuklar sorular soruyor. Dinle ve “yapmalı” ile “gerekmez” olanları ayır.
+anlat: Dikkat: Bu bir dil dersi. Kendi sağlığınla ilgili soruları doktoruna ya da okul hemşirene sor.
+kon: Nurse: Hello, everyone! Any questions about healthy habits? = Herkese merhaba! Sağlıklı alışkanlıklar hakkında soru var mı?
+kon: Ruby: Do I have to eat an apple every day? = Her gün elma yemek zorunda mıyım?
+kon: Nurse: No, you don't have to. But you should eat some fruit or vegetables. = Hayır, değilsin. Ama biraz meyve ya da sebze yemelisin.
+kon: Max: Is chocolate cake a fruit? There's an orange on it! = Çikolatalı pasta meyve mi? Üstünde portakal var!
+kon: Nurse: Good try, Max! = İyi denemeydi Max!
+kon: Ruby: And how many hours should I sleep? = Peki kaç saat uyumalıyım?
+kon: Nurse: Children your age usually need nine to twelve hours. = Senin yaşındaki çocuklara genellikle dokuz ile on iki saat gerekir.
+kon: Max: Great! Can I start now? = Harika! Şimdi başlayabilir miyim?
+soz: nurse = hemşire
+soz: fruit = meyve
+soz: usually = genellikle
+soz: question = soru
+soz: need = gereksinimi olmak
+soz: Good try! = İyi denemeydi!
+tablo: Hemşirenin sözleri|Yapmalı;Gerekmez|{You should sleep well.};{You don't have to run fast.}|{You should drink water.};{You don't have to eat apples.}|{You should wash your hands.};{You don't have to be perfect.}
+yanlis: {How many hours I should sleep?}|{How many hours should I sleep?}|Soruda {should} öznenin önüne geçer.
+orn: You don't have to be perfect. = Kusursuz olmak zorunda değilsin.
+orn: Wash your hands before you eat. = Yemekten önce ellerini yıka.
+anlat: Konuşma görevi: Biriniz hemşire, biriniz çocuk olsun. Çocuk üç soru sorsun ({Do I have to ...? / Should I ...?}), hemşire yanıtlasın.
+[dene]
+sec|Ruby her gün elma yemek zorunda mı?|Hayır, ama meyve ya da sebze yemeli.|Evet, bir tane.;Evet, iki tane.;Hayır, meyve gerekmez.|{No, you don't have to. But ...}
+sec|Max neden pastayı meyve sayıyor?|Üstünde portakal var.|İçinde elma var.;Tadı ekşi.;Rengi yeşil.|{There's an orange on it!}
+dinle|{Wash your hands before you eat.}|Yemekten önce ellerini yıka.|Yemekten sonra bulaşıkları yıka.;Ellerini yıkadın mı?;Yemeği elle yeme.|{Before} önce
+sirala|“Kaç saat uyumalıyım?”|{How many hours should I sleep?}|{must to}|Soruda {should I}
+yaz|“Su” sözcüğünü İngilizce yaz.|{water}||Beş harf
+[test]
+sec|{Do I have to go?} sorusunun yanıtı hangisi olabilir?|{No, you don't have to.}|{No, you haven't.};{No, you aren't to.};{No, you mustn't have.}|{don't have to}
+sec|Max neye “şimdi başlamak” istiyor?|uyumaya|koşmaya;yemeye;çalışmaya|{nine to twelve hours} uyku
+sirala|“Kusursuz olmak zorunda değilsin.”|{You don't have to be perfect.}|{mustn't}|Gerekmez: {don't have to}
+dinle|{You should eat some vegetables.}|Biraz sebze yemelisin.|Hiç sebze yememelisin.;Sebze yemek zorunda değilsin.;Sebzeleri yıkadın mı?|{Should} -melisin
+esle|Alışkanlığı zamanla eşleştir.|{wash your hands}={before you eat};{brush your teeth}={twice a day};{go to bed}={early at night};{have breakfast}={in the morning}||Ne zaman ne yapılır?
+yaz|“Meyve” sözcüğünü İngilizce yaz.|{fruit}||{ui} “uu” okunur: “fruut”
+sec|{usually} ne demektir?|genellikle|hiçbir zaman;bazen;yarın|{always – usually – sometimes – never}
+sec|{___ I drink more water?}|{Should}|{Have};{Am};{Ought I}|Soru: {Should I ...?}
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özeti oku. Sonra ailendeki herkese bir İngilizce öğüt ver: {You should ...}
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Spor;{go swimming, play tennis, do yoga}|Zorunlu;{must, have to}|Yasak;{mustn't}|Gerekmez;{don't have to}|Dün;{had to}|Öğüt;{should, If I were you ...}
+anlat: Türkçe “Gelmemelisin” ile “Gelmek zorunda değilsin” birbirine benzer ama anlamları apayrıdır: {You mustn't come} (yasak) – {You don't have to come} (istersen gelme). Çevirirken önce sor: yasak mı, serbest mi?
+orn: You mustn't tell anyone. It's a surprise! = Kimseye söylememelisin. Sürpriz!
+orn: I had to laugh! = Gülmemek elimde değildi!
+orn: An apple a day keeps the doctor away. = Günde bir elma doktoru uzak tutar.
+soz: surprise = sürpriz
+soz: anyone = kimse, herhangi biri
+kultur: {An apple a day keeps the doctor away} eski bir İngiliz atasözüdür. Elma sahiden sihirli değildir; sözün anlattığı, küçük iyi alışkanlıkların zamanla büyük fark yaratmasıdır.
+oku: The slowest runner = En yavaş koşucu
+oku: Mrs Hill is seventy-five. Last spring her doctor said, "You should walk more." = Bayan Hill yetmiş beş yaşında. Geçen ilkbahar doktoru “Daha çok yürümelisiniz” dedi.
+oku: So she joined a running group. She had to buy shoes, because she only had slippers. = O da bir koşu grubuna katıldı. Ayakkabı almak zorunda kaldı, çünkü yalnız terlikleri vardı.
+oku: The first day she was last. "You don't have to come back," said a young man kindly. = İlk gün sonuncu oldu. Genç bir adam nazikçe “Yeniden gelmek zorunda değilsiniz” dedi.
+oku: She came back every Saturday, with her parrot on her shoulder. = Her cumartesi, omzunda papağanıyla yeniden geldi.
+oku: The parrot shouted, "Faster! Faster!" and everybody laughed and ran faster. = Papağan “Daha hızlı! Daha hızlı!” diye bağırdı, herkes güldü ve daha hızlı koştu.
+oku: She's still the slowest runner in the group. But now nobody wants to run without her. = Hâlâ grubun en yavaş koşucusu. Ama artık kimse onsuz koşmak istemiyor.
+soz: slippers = terlik
+soz: kindly = nazikçe
+soz: runner = koşucu
+soz: without = -siz, olmadan
+yanlis: {She must buy shoes last year.}|{She had to buy shoes last year.}|Geçmiş: {had to}
+anlat: Yazma görevi: Bir arkadaşının yeni bir alışkanlığa başlamasını anlatan altı cümle yaz. {Should}, {had to} ve {don't have to} birer kez geçsin.
+[dene]
+sec|Grup neden Mrs Hillʼsiz koşmak istemiyor?|Onunla çok eğleniyorlar.|En hızlısı o.;Kek getiriyor.;Yolu yalnız o biliyor.|{everybody laughed and ran faster}
+sec|“Söylememelisin.” (yasak) hangisidir?|{You mustn't tell.}|{You don't have to tell.};{You didn't tell.};{You haven't to tell.}|Yasak: {mustn't}
+sirala|“Ayakkabı almak zorunda kaldı.”|{She had to buy new shoes.}|{must}|Geçmiş: {had to}
+yaz|“Sağlıklı” sözcüğünü İngilizce yaz.|{healthy}||{health} sağlık + {y}
+dinle|{It's a surprise!}|Sürpriz!|Bu bir ödül!;Bu şaşırtmadı!;Güneş doğuyor!|{Surprise} sürpriz
+[test]
+sec|Papağan ne bağırıyordu?|{Faster!}|{Slower!};{Stop!};{Hello!}|Herkes hızlandı!
+sirala|“Kimse onsuz koşmak istemiyor.”|{Nobody wants to run without her.}|{doesn't}|{Nobody} + olumlu fiil
+dinle|{You don't have to pay.}|Ödemek zorunda değilsin.|Ödememelisin.;Ödemek zorundasın.;Ödemedin mi?|{Don't have to} gerekmez
+sec|{He ___ wear a uniform at work.}|{has to}|{have to};{must to};{having to}|Üçüncü kişi: {has to}
+yaz|“Alışkanlık” sözcüğünü İngilizce yaz.|{habit}||{ha-bit}
+sec|Atasözüne göre ne doktoru uzak tutar?|günde bir elma|günde bir çay;erken kalkmak;bol uyku|{An apple a day ...}
+esle|İki yarıyı birleştir.|{If you're tired,}={you should rest.};{If it's cold,}={you should wear a coat.};{If you're late,}={you should call me.};{If you don't know,}={you should ask.}||{If ... should ...}
+sec|{without} ne demektir?|-siz, olmadan|ile;içinde;dışarı|{without sugar} şekersiz
+
+@@
+sec|{We ___ go to school on Sundays.} (gerekmez)|{don't have to}|{mustn't};{must};{had to}|Pazar günü okul yok!
+dinle|{You mustn't swim here.}|Burada yüzmemelisin.|Burada yüzebilirsin.;Burada yüzmek zorundasın.;Burada yüzmüştün.|{Mustn't} yasak
+sirala|“Yerinde olsam doktora giderdim.”|{If I were you, I'd see a doctor.}|{am}|Kalıp: {If I were you, I'd ...}
+sec|{They ___ skating every winter.}|{go}|{play};{do};{make}|{-ing} ile bitenlere {go}
+yaz|“Diz” sözcüğünü İngilizce yaz.|{knee}||{k} okunmaz: “nii”

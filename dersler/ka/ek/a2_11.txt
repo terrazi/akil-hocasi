@@ -1,0 +1,282 @@
+@ 1
+tablo: İş ve işi yapan|Ne yapıyor?;Kim?|{ხატავს};{მხატვარი}|{წერს};{მწერალი}|{აშენებს};{მშენებელი}|{ყიდის};{გამყიდველი}|{თარგმნის};{მთარგმნელი}|{მართავს};{მძღოლი}
+anlat: Son satır kurala uymaz: “sürüyor” {მართავს}, ama sürücü {მძღოლი}. Dilde her fabrikanın birkaç el yapımı ürünü vardır; onları ayrıca öğren.
+anlat: Mesleğini söylerken iki yol: {მე მასწავლებელი ვარ} (öğretmenim) ya da {მასწავლებლად ვმუშაობ} (öğretmen olarak çalışıyorum). İkincisinde ad {-ად} alır.
+yanlis: {მასწავლებელი ვმუშაობ.}|{მასწავლებლად ვმუშაობ.}|“Olarak”: {-ად}
+yanlis: {ის წერი.} (yazar)|{ის მწერალია.}|Kişi adı {მ-} ile başlar.
+soz: მთარგმნელი = çevirmen
+soz: მშენებელი = inşaatçı
+soz: მეხანძრე = itfaiyeci|foto/1f692
+soz: ელექტრიკოსი = elektrikçi
+soz: ადვოკატი = avukat
+soz: ჟურნალისტი = gazeteci
+soz: პროგრამისტი = programcı
+soz: პენსიონერი = emekli
+orn: მამაჩემი ელექტრიკოსად მუშაობს. = Babam elektrikçi olarak çalışıyor.
+orn: მთარგმნელმა ორი ენა კარგად უნდა იცოდეს. = Çevirmen iki dili iyi bilmeli.
+orn: ბაბუა პენსიონერია, მაგრამ მთელი დღე მუშაობს ბაღში. = Dedem emekli ama bütün gün bahçede çalışıyor.
+orn: მეხანძრეებმა კატა ხიდან ჩამოიყვანეს. = İtfaiyeciler kediyi ağaçtan indirdi.
+soz: ჩამოიყვანეს = indirdiler (canlıyı)
+kon: ზურა: მე მეხანძრე გავხდები! = Ben itfaiyeci olacağım!
+kon: გია: გუშინ მზარეული გინდოდა. = Dün aşçı olmak istiyordun.
+kon: ზურა: მეხანძრე და მზარეული ერთად! = İtfaiyeci ile aşçı birlikte!
+kon: გია: ეს როგორ? = Bu nasıl olacak?
+kon: ზურა: მე მოვამზადებ სადილს ... = Ben yemeği hazırlayacağım ...
+kon: გია: და მერე? = Ee, sonra?
+kon: ზურა: და მერე თვითონ ჩავაქრობ! = Sonra da kendim söndüreceğim!
+soz: გავხდები = olacağım (dönüşeceğim)
+soz: ჩავაქრობ = söndüreceğim
+[dene]
+sec|“Öğretmen olarak çalışıyorum.” hangisidir?|{მასწავლებლად ვმუშაობ.}|{მასწავლებელი ვმუშაობ.};{მასწავლებელს ვმუშაობ.};{მასწავლებლის ვმუშაობ.}|“Olarak”: {-ად}
+sec|Zuraʼnın pişireceği yemeğe ne olacak?|yanacak|donacak;satılacak;kaybolacak|{თვითონ ჩავაქრობ!}
+[test]
+esle|İşi kişiyle eşleştir.|{ხატავს}={მხატვარი};{თარგმნის}={მთარგმნელი};{აშენებს}={მშენებელი};{ყიდის}={გამყიდველი}||Sözcük fabrikası
+sirala|“Babam elektrikçi olarak çalışıyor.”|{მამაჩემი ელექტრიკოსად მუშაობს.}|{ელექტრიკოსი}|“Olarak”: {-ად}
+dinle|{ბაბუა პენსიონერია.}|Dedem emekli.|Dedem doktor.;Dedem elektrikçi.;Dedem bahçıvan.|{პენსიონერი} emekli demektir.
+
+@ 2
+tablo: Neresi, ne için?|Kök;{სა-…-ო}|{ავადმყოფი} hasta;{საავადმყოფო}|{წიგნი} kitap;{საწიგნე} kitaplık|{ფეხი} ayak;{საფეხური} basamak|{ყური} kulak;{საყურე} küpe|{ბეჭედი} mühür;{საბეჭდავი} yazıcı
+anlat: Bu sözcükler “... için olan” diye açılır: {საყურე} “kulak için olan”, yani küpe. Bilmediğin bir {სა-} sözcüğü görünce içindeki kökü ara, anlamın yarısı oradadır.
+yanlis: {ავადმყოფოში მივდივარ.}|{საავადმყოფოში მივდივარ.}|Yer adı {სა-} ile başlar.
+soz: საყურე = küpe
+soz: სათვალე = gözlük (göz için)|foto/1f453
+soz: საათი = saat|foto/23f0
+soz: საბეჭდავი = yazıcı (aygıt)
+soz: საწვიმარი = yağmurluk
+soz: საჭმელი = yiyecek
+soz: სასწავლებელი = öğretim kurumu
+soz: საცურაო = yüzme için olan
+orn: წვიმს, საწვიმარი ჩაიცვი! = Yağmur yağıyor, yağmurluğunu giy!
+orn: საბეჭდავი ისევ არ მუშაობს. = Yazıcı yine çalışmıyor.
+orn: დედას ლამაზი საყურეები აქვს. = Annemin güzel küpeleri var.
+orn: საცურაო აუზი დღეს დაკეტილია. = Yüzme havuzu bugün kapalı.
+soz: ჩაიცვი! = giy!
+kon: ელიფი: „სათვალე“ თვალისთვის არის? = “Gözlük” göz için mi?
+kon: ელენე: დიახ! და „საყურე“ ყურისთვის. = Evet! “Küpe” de kulak için.
+kon: ელიფი: მაშინ „საათი“ ... ათისთვის? = O zaman “saat” ... on için mi?
+kon: ელენე: არა! ეს უბრალოდ საათია. = Hayır! O yalnızca saat.
+kon: ელიფი: ქართული ძალიან ლოგიკურია ... თითქმის! = Gürcüce çok mantıklı ... neredeyse!
+soz: ლოგიკური = mantıklı
+soz: უბრალოდ = yalnızca
+[dene]
+sec|{საყურე} hangi parçanın içindir?|kulak|göz;el;ayak|{ყური} kulak
+sec|{საწვიმარი} ne demektir?|yağmurluk|şemsiyelik;bulut;yağmur suyu|{წვიმა} yağmur
+[test]
+esle|Kökü sözcükle eşleştir.|{თვალი}={სათვალე};{ყური}={საყურე};{წვიმა}={საწვიმარი};{ბეჭედი}={საბეჭდავი}||İçindeki kökü bul!
+sirala|“Yazıcı yine çalışmıyor.”|{ეს საბეჭდავი ისევ არ მუშაობს.}|{არის}|{ისევ} yine
+sec|Hangisi “... için olan” kalıbından gelmez?|{საათი}|{საყურე};{სათვალე};{საჭმელი}|Kurala uymayan yabancı sözcük
+
+@ 3
+tablo: İş görüşmesinde soru ve yanıt|Soru;Yanıt|{რა გამოცდილება გაქვთ?};{ორი წელი ვმუშაობდი ...}|{რა ენები იცით?};{ქართული და თურქული}|{როდის შეგიძლიათ დაწყება?};{ორშაბათიდან}|{კითხვა გაქვთ?};{დიახ, რა არის ხელფასი?}
+anlat: Görüşmede “siz” dili kullanılır. Yapabildiklerini {შემიძლია} (yapabilirim) ve {ვიცი} (biliyorum) ile söyle: {მანქანის მართვა შემიძლია. ინგლისური ვიცი.}
+yanlis: {მე შემიძლია ინგლისური.}|{მე ინგლისური ვიცი.}|Dil için “bilmek”: {ვიცი}
+yanlis: {ვიცი მანქანის მართვა შემიძლია.}|{მანქანის მართვა შემიძლია.}|Tek fiil yeter.
+soz: მართვა = sürme, yönetme
+soz: პასუხისმგებელი = sorumluluk sahibi
+soz: პუნქტუალური = dakik
+soz: გუნდი = takım, ekip
+soz: ძლიერი მხარე = güçlü yan
+soz: სუსტი მხარე = zayıf yan
+soz: ორშაბათიდან = pazartesiden başlayarak
+orn: ჩემი ძლიერი მხარე მოთმინებაა. = Güçlü yanım sabırdır.
+orn: პუნქტუალური ვარ, არასოდეს ვაგვიანებ. = Dakiğim, hiç geç kalmam.
+orn: ორშაბათიდან შემიძლია დაწყება. = Pazartesiden itibaren başlayabilirim.
+orn: გუნდში მუშაობა მიყვარს. = Ekip hâlinde çalışmayı severim.
+soz: მოთმინება = sabır
+kon: უფროსი: თქვენი ძლიერი მხარე რა არის? = Güçlü yanınız ne?
+kon: ეკა: პუნქტუალური ვარ. = Dakiğim.
+kon: უფროსი: გასაუბრება ათზე იყო. ახლა თერთმეტია. = Görüşme ondaydı. Şimdi on bir.
+kon: ეკა: დიახ, ზუსტად თერთმეტია! = Evet, tam on bir!
+kon: უფროსი: და სუსტი მხარე? = Ya zayıf yanınız?
+kon: ეკა: ჩემი საათი. = Saatim.
+kon: უფროსი: კარგი იუმორი გაქვთ. ხვალ მოდით. ათზე! = Mizahınız güzel. Yarın gelin. Onda!
+soz: ზუსტად = tam, tam olarak
+soz: იუმორი = mizah
+[dene]
+sec|Eka görüşmeye ne kadar geç kaldı?|bir saat|on dakika;iki saat;geç kalmadı|{ათზე იყო. ახლა თერთმეტია.}
+sec|“İngilizce biliyorum.” hangisidir?|{ინგლისური ვიცი.}|{ინგლისური შემიძლია.};{ინგლისური მაქვს.};{ინგლისურად ვარ.}|Dil bilmek: {ვიცი}
+[test]
+sirala|“Ben ekip hâlinde çalışmayı severim.”|{მე გუნდში მუშაობა მიყვარს.}|{გუნდს}|“Ekipte”: {-ში}
+esle|Soruyu yanıtla eşleştir.|{რა ენები იცით?}={ინგლისური};{როდის შეგიძლიათ დაწყება?}={ხვალ};{სად მუშაობდით?}={სასტუმროში};{რატომ ეს სამუშაო?}={ხალხი მიყვარს}||İş görüşmesinde dört soru
+dinle|{პუნქტუალური ვარ.}|Dakiğim.|Sabırlıyım.;Deneyimliyim.;Hazırım.|{პუნქტუალური} dakik demektir.
+
+@ 4
+tablo: Başvuru mektubu|Bölüm;Örnek|başlangıç;{პატივცემულო ქალბატონო ნანა,}|neden;{თქვენი განცხადება ვნახე ...}|ben;{ორი წელი ვმუშაობდი ...}|istek;{მსურს შეგხვდეთ}|son;{პატივისცემით, ...}
+anlat: Resmî yazıda {მინდა} yerine {მსურს} (arzu ederim) kullanılır. İkisi aynı işi görür ama {მსურს} daha saygılıdır.
+yanlis: {გამარჯობა, ნანა! სამსახური მინდა.} (başvuruda)|{პატივცემულო ქალბატონო ნანა!}|Resmî yazıda saygılı seslenme gerekir.
+oku: პატივცემულო ქალბატონო ნანა! = Sayın Nana Hanım!
+oku: თქვენი განცხადება გაზეთში ვნახე და მსურს თქვენს საცხობში მუშაობა. = İlanınızı gazetede gördüm ve fırınınızda çalışmak isterim.
+oku: სამი წელი კაფეში ვმუშაობდი. პურის გამოცხობა ბებიამ მასწავლა. = Üç yıl kafede çalıştım. Ekmek pişirmeyi bana ninem öğretti.
+oku: პუნქტუალური და შრომისმოყვარე ვარ. დილით ოთხ საათზე ადგომა შემიძლია. = Dakik ve çalışkanım. Sabah dörtte kalkabilirim.
+oku: თუ შესაძლებელია, მსურს პირადად შეგხვდეთ. = Olanaklıysa sizinle yüz yüze görüşmek isterim.
+oku: პატივისცემით, თამარ ბერიძე = Saygılarımla, Tamar Beridze
+soz: განცხადება = ilan, duyuru
+soz: გაზეთი = gazete|foto/1f4f0
+soz: მსურს = arzu ediyorum, isterim
+soz: მასწავლა = bana öğretti
+soz: ადგომა = kalkma
+soz: პირადად = yüz yüze, kişisel olarak
+soz: შეგხვდეთ = sizinle görüşeyim
+orn: მსურს თქვენს კომპანიაში მუშაობა. = Şirketinizde çalışmak isterim.
+orn: თქვენს პასუხს ველოდები. = Yanıtınızı bekliyorum.
+soz: კომპანია = şirket
+[dene]
+sec|Tamar nerede çalışmak istiyor?|fırında|kafede;otelde;gazetede|{თქვენს საცხობში}
+sec|Resmî “istiyorum” hangisidir?|{მსურს}|{მშია};{მცივა};{მოდი}|{მსურს} = saygılı {მინდა}
+[test]
+sirala|“Ben yanıtınızı bekliyorum.”|{მე თქვენს პასუხს ველოდები.}|{პასუხი}|Beklenen {-ს} alır.
+sec|Mektup nasıl biter?|{პატივისცემით}|{კოცნით};{გამარჯობა};{მოდი}|Resmî kapanış
+dinle|{დილით ოთხ საათზე ადგომა შემიძლია.}|Sabah dörtte kalkabilirim.|Sabah dörtte yatarım.;Dört saat çalışabilirim.;Saat dörtte gelemem.|{ადგომა} kalkma
+
+@ 5
+tablo: İlan sözcükleri|Kısa söz;Anlamı|{სასწრაფოდ!};acele!|{გრაფიკი};çalışma çizelgesi|{ანაზღაურება};ücret|{შვებულება};izin, tatil|{სტაჟირება};staj
+anlat: İlanda {უნდა} ile “zorunlu” olanlar, {სასურველია} ile “olursa iyi olur” denenler ayrılır. Önce zorunlu olanlara bak!
+oku: თოვლის კაცი ეძებს თანაშემწეს! = Kardan adam yardımcı arıyor!
+oku: სამუშაო დრო: დეკემბრიდან თებერვლამდე, მხოლოდ ცივ დღეებში. = Çalışma saatleri: aralıktan şubata kadar, yalnız soğuk günlerde.
+oku: უნდა გქონდეთ სტაფილო და ძველი ქუდი. = Bir havucunuz ve eski bir şapkanız olmalı.
+oku: სასურველია: ცივი ხელები და თბილი გული. = Tercih nedeni: soğuk eller ve sıcak bir yürek.
+oku: ანაზღაურება: ყინული, რამდენიც გინდათ. = Ücret: istediğiniz kadar buz.
+oku: შვებულება: მარტიდან ნოემბრამდე! = İzin: marttan kasıma kadar!
+oku: დაგვირეკეთ სწრაფად, მზე ამოდის! = Bizi çabuk arayın, güneş doğuyor!
+soz: თანაშემწე = yardımcı
+soz: ანაზღაურება = ücret
+soz: შვებულება = izin, tatil
+soz: ყინული = buz|foto/1f9ca
+soz: გქონდეთ = sizde olsun
+soz: გრაფიკი = çalışma çizelgesi
+soz: სასწრაფოდ = acele, ivedi
+yanlis: {უნდა გაქვთ გამოცდილება.}|{უნდა გქონდეთ გამოცდილება.}|{უნდა} ardından istek biçimi: {გქონდეთ}
+orn: შვებულებაში ზღვაზე წავედით. = İzinde denize gittik.
+orn: მოქნილი გრაფიკი მირჩევნია. = Esnek çalışma saatlerini yeğlerim.
+soz: მირჩევნია = yeğlerim, tercih ederim
+soz: მოქნილი = esnek
+[dene]
+sec|Kardan adam ne ödüyor?|buz|havuç;şapka;para|{ანაზღაურება: ყინული}
+sec|“Tercih nedeni” hangisidir?|{სასურველია}|{აუცილებელია};{აკრძალულია};{სასწრაფოდ}|Olursa iyi olur
+[test]
+sec|İzin ne zaman?|marttan kasıma|aralıktan şubata;yalnız pazar;hiç|{მარტიდან ნოემბრამდე}
+sirala|“Deneyiminiz olmalı.”|{თქვენ უნდა გქონდეთ გამოცდილება.}|{გაქვთ}|{უნდა} + {გქონდეთ}
+dinle|{შვებულებაში ვარ.}|İzindeyim.|İşteyim.;İş arıyorum.;Görüşmedeyim.|{შვებულება} izin demektir.
+
+@ 6
+tablo: Çevirmenin tuzakları|Gürcüce;Sanırsın ki;Gerçekte|{ბინა};bina;daire|{მაღაზია};mağaza;dükkân|{ბაზარი};pazar günü;pazar yeri|{ჩანთა};çanta;çanta (doğru!)|{ოდა};oda;ahşap köy evi
+anlat: Türkçe ile Gürcüce yüzyıllardır sözcük alıp verir. Kimi sözcük aynı kalmış ({ჩანთა} çanta), kiminin anlamı kaymıştır ({ბინა} daire). Her benzerliği sözlükte denetle!
+yanlis: “Bu {ბინა} on katlı.” (çeviri: bina)|“Bu daire onuncu katta.”|{ბინა} daire demektir.
+soz: ჩანთა = çanta|foto/1f45c
+soz: თარგმანი = çeviri
+soz: ლექსიკონი = sözlük
+soz: ზეპირი თარგმანი = sözlü çeviri
+soz: წერილობითი = yazılı
+soz: მნიშვნელობა = anlam
+soz: შეცდომა = yanlış, hata
+orn: ამ სიტყვის მნიშვნელობა რა არის? = Bu sözcüğün anlamı ne?
+orn: თარგმანში ერთი შეცდომაა. = Çeviride bir yanlış var.
+orn: კარგი მთარგმნელი ლექსიკონს ხშირად ხსნის. = İyi çevirmen sözlüğü sık açar.
+orn: იქირავება ბინა ცენტრში. = Merkezde kiralık daire.
+soz: ხსნის = açıyor
+soz: იქირავება = kiralıktır
+kon: მუშტარი: ეს განცხადება გადათარგმნეთ, თუ შეიძლება. = Bu ilanı çevirin lütfen.
+kon: მთარგმნელი: „იყიდება სახლი მთაში, წყნარი მეზობლებით“. = “Dağda satılık ev, sessiz komşularla.”
+kon: მუშტარი: და რა წერია პატარა ასოებით? = Peki küçük harflerle ne yazıyor?
+kon: მთარგმნელი: „მეზობლები ათი ცხვარი და ერთი დათვია“. = “Komşular on koyun ve bir ayı.”
+kon: მუშტარი: დათვი?! = Ayı mı?!
+kon: მთარგმნელი: წყნარი დათვი. ასე წერია! = Sessiz bir ayı. Öyle yazıyor!
+soz: გადათარგმნეთ! = çevirin!
+soz: იყიდება = satılıktır
+soz: წყნარი = sessiz, sakin
+soz: ცხვარი = koyun|foto/1f411
+[dene]
+sec|{ბინა} ne demektir?|daire|bina;oda;bahçe|Yalancı dost!
+sec|Evin “küçük harfli” sırrı ne?|Komşulardan biri ayı.|Ev çok eski.;Yolu yok.;Çok pahalı.|{ერთი დათვია}
+[test]
+esle|İlan sözünü eşleştir.|{იყიდება}=satılık;{იქირავება}=kiralık;{ვეძებთ}=aranıyor;{უფასო}=ücretsiz||İlan çevirmeninin dört sözü
+sirala|“Bu çeviride bir yanlış var.”|{ამ თარგმანში ერთი შეცდომაა.}|{თარგმანი}|“-de”: {-ში}
+dinle|{ამ სიტყვის მნიშვნელობა რა არის?}|Bu sözcüğün anlamı ne?|Bu sözcük nasıl yazılır?;Bu sözcüğü kim söyledi?;Bu sözcük önemli mi?|{მნიშვნელობა} anlam demektir.
+
+@ 7|Konuşma|İşte ilk gün
+anlat: Tamar fırında işe başladı. Dinle: Nodar ona hangi görevleri veriyor, hangisi ters gidiyor?
+kon: ნოდარი: კეთილი იყოს შენი მობრძანება, თამარ! აი, შენი წინსაფარი. = Hoş geldin Tamar! İşte önlüğün.
+kon: თამარი: მადლობა! რით დავიწყო? = Teşekkürler! Neyle başlayayım?
+kon: ნოდარი: ჯერ ცომი მოზილე. მერე პურები დაალაგე. = Önce hamuru yoğur. Sonra ekmekleri diz.
+kon: თამარი: მზადაა! პურები დავალაგე. = Hazır! Ekmekleri dizdim.
+kon: ნოდარი: როგორ დაალაგე? = Nasıl dizdin?
+kon: თამარი: სიმაღლის მიხედვით, როგორც წიგნები! = Boylarına göre, kitaplar gibi!
+kon: ნოდარი: მმმ ... და ეს ცარიელი ადგილი რა არის? = Hmm ... ya bu boş yer ne?
+kon: თამარი: აქ „ბესტსელერი“ იყო. ძალიან გემრიელი! = Burada “çok satan” vardı. Çok lezzetliydi!
+soz: წინსაფარი = önlük
+soz: რით = neyle
+soz: დაალაგე! = diz, yerleştir!
+soz: დავალაგე = dizdim, yerleştirdim
+soz: სიმაღლე = boy, yükseklik
+soz: ბესტსელერი = çok satan
+tablo: İşte kibar sorular|Türkçe;Gürcüce|Neyle başlayayım?;{რით დავიწყო?}|Doğru mu yapıyorum?;{სწორად ვაკეთებ?}|Yardım eder misiniz?;{დამეხმარებით?}|Bitirdim, şimdi ne yapayım?;{დავამთავრე, ახლა რა ვქნა?}|Ne zaman mola var?;{შესვენება როდის არის?}
+yanlis: {რა დავიწყო?} (neyle)|{რით დავიწყო?}|“Neyle?”: {რით}
+soz: შესვენება = mola, ara
+soz: სწორად = doğru biçimde
+orn: შესვენება პირველ საათზეა. = Mola saat birde.
+orn: სწორად ვაკეთებ? = Doğru mu yapıyorum?
+orn: დავამთავრე, ახლა რა ვქნა? = Bitirdim, şimdi ne yapayım?
+anlat: Konuşma görevi: Biriniz usta, biriniz çırak olsun. Usta beş görev versin (emir), çırak her birini yapınca {მზადაა!} desin ve bir soru sorsun.
+[dene]
+sec|Tamar ekmekleri nasıl dizmiş?|boylarına göre|renklerine göre;fiyatlarına göre;rastgele|{სიმაღლის მიხედვით}
+sec|Boş yerdeki ekmeğe ne olmuş?|Tamar yemiş.|Satılmış.;Yanmış.;Yere düşmüş.|{ძალიან გემრიელი!}
+dinle|{შესვენება როდის არის?}|Mola ne zaman?|Yemek nerede?;İş ne zaman bitiyor?;Kim ara verdi?|{შესვენება} mola
+sirala|“Bitirdim, şimdi ne yapayım?”|{დავამთავრე, ახლა რა ვქნა?}|{ვაკეთებ}|{რა ვქნა?} ne yapayım?
+yaz|“İş” (iş yeri) sözcüğünü Gürcüce yaz.|{სამსახური}||{სამ-სა-ხუ-რი}
+[test]
+sec|Nodar ilk ne istiyor?|hamuru yoğurmasını|ekmekleri dizmesini;yerleri silmesini;müşteriye bakmasını|{ჯერ ცომი მოზილე}
+sec|“Neyle başlayayım?” hangisidir?|{რით დავიწყო?}|{რა დავიწყო?};{როდის დავიწყო?};{რატომ დავიწყო?}|{რით} neyle
+sirala|“Mola saat birde.”|{დღეს შესვენება პირველ საათზეა.}|{საათი}|Saat: {-ზე}
+dinle|{სწორად ვაკეთებ?}|Doğru mu yapıyorum?|Sağa mı dönüyorum?;Çabuk mu yapıyorum?;Kim yapıyor?|{სწორად} doğru biçimde
+yaz|“Maaş” sözcüğünü Gürcüce yaz.|{ხელფასი}||{ხელ} el + {ფასი} fiyat
+esle|Çırağın sözünü eşleştir.|{მზადაა!}=hazır!;{დამეხმარებით?}=yardım eder misiniz?;{დავამთავრე}=bitirdim;{მაპატიეთ}=affedersiniz||İlk iş gününde gereken sözler
+sec|{ხელფასი} sözcüğünün içinde hangi sözcükler var?|el ve fiyat|baş ve para;gün ve iş;ay ve ödeme|{ხელი} + {ფასი}
+sec|Boşluğa ne gelir? {პურები ფერ___ მიხედვით დაალაგე.}|{ის}|{ში};{ად};{ს}|{-ის მიხედვით}: -e göre
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özeti oku. Sonra tanıdığın üç kişinin mesleğini {-ად მუშაობს} ile söyle.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Meslek;{მწერალი, მებაღე}|Olarak;{ექიმად მუშაობს}|Yer;{საავადმყოფო, საცხობი}|Görüşme;{გამოცდილება მაქვს}|Resmî istek;{მსურს ...}|İlan;{ვეძებთ, იყიდება}
+anlat: Türkçe ilanlar edilgendir (“aranıyor, satılıktır”). Gürcücede ikisi de olur: {ვეძებთ მძღოლს} (biz arıyoruz), {იყიდება სახლი} (satılıktır). Çevirirken ilanın hangi türde olduğuna bak.
+orn: სამუშაოს პოვნა ადვილი არ არის. = İş bulmak kolay değildir.
+orn: რაც გიყვარს, ის აკეთე! = Neyi seviyorsan onu yap!
+orn: ყველა პროფესია საჭიროა. = Her meslek gereklidir.
+soz: პოვნა = bulma
+soz: ადვილი = kolay
+soz: პროფესია = meslek
+kultur: Gürcü ailelerinde meslek çoğu kez soyadına işlemiştir: {მჭედლიშვილი} “demircinin oğlu”, {დურგლიშვილი} “marangozun oğlu” demektir. Soyadının sonundaki {-შვილი} “çocuk” anlamındadır.
+oku: ბებიას სტაჟიორი = Ninenin stajyeri
+oku: ზაფხულში ლუკამ გადაწყვიტა, რომ მუშაობა უნდა დაიწყოს. = Yazın Luka çalışmaya başlaması gerektiğine karar verdi.
+oku: ბებიას განცხადება მისცა: „ვეძებ სამუშაოს. ხელფასი: ნაყინი“. = Ninesine bir ilan verdi: “İş arıyorum. Maaş: dondurma.”
+oku: პირველ დღეს ქათმებს საჭმელი მისცა და კვერცხები შეაგროვა. = İlk gün tavuklara yem verdi ve yumurtaları topladı.
+oku: მეორე დღეს ბაღი მორწყა ... და თვითონაც დასველდა. = İkinci gün bahçeyi suladı ... kendisi de ıslandı.
+oku: მესამე დღეს შვებულება მოითხოვა. = Üçüncü gün izin istedi.
+oku: „კარგი თანამშრომელი ხარ“, უთხრა ბებიამ, „მაგრამ ნაყინს ძალიან სწრაფად იღებ!“ = “İyi bir çalışansın” dedi ninesi, “ama dondurmayı çok hızlı alıyorsun!”
+soz: სტაჟიორი = stajyer
+soz: შეაგროვა = topladı
+soz: მორწყა = suladı
+soz: დასველდა = ıslandı
+soz: მოითხოვა = istedi, talep etti
+yanlis: {ლუკა ბაღი მორწყა.}|{ლუკამ ბაღი მორწყა.}|Kısa geçmişte yapan {-მ} alır.
+anlat: Yazma görevi: Bir hayvan iş arıyor (kedi, papağan, ayı ...). Onun için resmî bir başvuru mektubu yaz: beş cümle, bir {მსურს}, bir {შემიძლია}.
+[dene]
+sec|Luka üçüncü gün ne istedi?|izin|dondurma;para;yeni iş|{შვებულება მოითხოვა}
+sec|“Satılık ev” hangisidir?|{იყიდება სახლი}|{იქირავება სახლი};{ვეძებთ სახლს};{სახლი ვიყიდე}|{იყიდება} satılıktır
+sirala|“Dayım doktor olarak çalışıyor.”|{ბიძაჩემი ექიმად მუშაობს.}|{ექიმი}|“Olarak”: {-ად}
+yaz|“Meslek” sözcüğünü Gürcüce yaz.|{პროფესია}||{პრო-ფე-სი-ა}
+dinle|{ვეძებთ მზარეულს.}|Aşçı arıyoruz.|Aşçı geldi.;Aşçı mısınız?;Aşçıyı bulduk.|{ვეძებთ} arıyoruz
+[test]
+sec|{მჭედლიშვილი} ne anlama gelir?|demircinin oğlu|değirmencinin oğlu;balıkçının oğlu;kralın oğlu|{მჭედელი} demirci
+sirala|“İş bulmak kolay değildir.”|{სამუშაოს პოვნა ადვილი არ არის.}|{ვიპოვე}|{პოვნა} bulma
+dinle|{რა გამოცდილება გაქვთ?}|Ne deneyiminiz var?|Ne kadar maaş istersiniz?;Nerede oturuyorsunuz?;Ne zaman başlarsınız?|{გამოცდილება} deneyim
+sec|Boşluğa ne gelir? {ის ჟურნალისტ___ მუშაობს.}|{ად}|{ი};{ს};{ის}|“Olarak”
+yaz|“Çanta” sözcüğünü Gürcüce yaz.|{ჩანთა}||{ჩან-თა}
+sec|Hangisi mesleği yapan kişidir?|{მთარგმნელი}|{თარგმანი};{თარგმნის};{გადათარგმნა}|{მ-…-ელი}
+esle|Mesleği yerle eşleştir.|{ექიმი}={საავადმყოფო};{მზარეული}={სამზარეულო};{მასწავლებელი}={სკოლა};{მებაღე}={ბაღი}||Kim nerede çalışır?
+sec|Resmî mektuba nasıl başlanır?|{პატივცემულო ...}|{გამარჯობა ...!};{კოცნით ...};{მოდი ...}|{პატივცემულო} sayın
+
+@@
+sec|Boşluğa ne gelir? {დედა ექთნ___ მუშაობს.}|{ად}|{ი};{ს};{ში}|“Hemşire olarak”
+dinle|{იყიდება ბინა ცენტრში.}|Merkezde satılık daire.|Merkezde kiralık daire.;Merkezde satılık bina.;Merkezde dükkân aranıyor.|{ბინა} daire demektir.
+sirala|“Pazartesiden başlayabilirim.”|{ორშაბათიდან შემიძლია დაწყება.}|{ვიწყებ}|{შემიძლია} yapabilirim
+sec|{სა-…-ო} kalıbı ne anlatır?|bir şey için olan yer ya da şey|işi yapan kişi;olmayan şey;küçük olan şey|{სასტუმრო} konuk için
+yaz|“Yazar” sözcüğünü Gürcüce yaz.|{მწერალი}||{მწე-რა-ლი}

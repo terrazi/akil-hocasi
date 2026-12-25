@@ -1,0 +1,276 @@
+@ 1
+tablo: Kim nerede yaşar?|Hayvan;Ev|{bird};{nest}|{bee};{hive}|{rabbit};{burrow}|{spider};{web}|{bear};{cave}|{frog};{pond}
+anlat: Hayvan yavrularının ayrı adları vardır: {duck – duckling, fox – cub, deer – fawn, cat – kitten, frog – tadpole}.
+yanlis: {two deers}|{two deer}|{deer, sheep, fish} çoğulda değişmez.
+yanlis: {Don't throw litters.}|{Don't drop litter.}|{Litter} sayılmaz; “atmak” için {drop}
+soz: nest = kuş yuvası
+soz: hive = arı kovanı
+soz: web = örümcek ağı
+soz: cave = mağara
+soz: leaf – leaves = yaprak – yapraklar|foto/1f341
+soz: branch = dal
+soz: owl = baykuş|foto/1f989
+soz: badger = porsuk
+soz: hedgehog = kirpi|foto/1f994
+orn: There's a nest in that tree. = Şu ağaçta bir yuva var.
+orn: Owls hunt at night. = Baykuşlar gece avlanır.
+orn: The leaves turn red and gold in autumn. = Yapraklar sonbaharda kırmızı ve altın rengine döner.
+orn: A spider has made a web on my bike! = Bir örümcek bisikletime ağ örmüş!
+soz: hunt = avlanmak
+kon: Lily: Sh! Look, there's an owl on that branch. = Şşt! Bak, şu dalda bir baykuş var.
+kon: Frank: Where? = Nerede?
+kon: Lily: There! It's looking at you. = Orada! Sana bakıyor.
+kon: Frank: Hello, owl! ... It isn't moving. = Merhaba baykuş! ... Kıpırdamıyor.
+kon: Lily: Maybe it's asleep. = Belki uyuyordur.
+kon: Frank: Lily ... it's a plastic bag. = Lily ... bu bir plastik torba.
+kon: Lily: Oh. Then let's take it home and recycle it! = Ay. O zaman eve götürüp geri dönüştürelim!
+[dene]
+sec|Arının evi hangisidir?|{hive}|{nest};{web};{cave}|{bee – hive}
+sec|Lilyʼnin “baykuş”u aslında neydi?|plastik torba|yaprak;kedi;uçurtma|{it's a plastic bag}
+[test]
+esle|Hayvanı eviyle eşleştir.|{bird}={nest};{bee}={hive};{spider}={web};{bear}={cave}||Herkesin bir evi var.
+sirala|“Şu ağaçta bir yuva var.”|{There's a nest in that tree.}|{are}|Tek: {There's}
+dinle|{Owls hunt at night.}|Baykuşlar gece avlanır.|Baykuşlar gündüz uyanıktır.;Kurtlar gece ulur.;Baykuşlar ağaçta yaşar.|{Owl} baykuş
+
+@ 2
+tablo: Kim, ne, hangisi?|Tanıtılan;Sözcük;Örnek|kişi;{who};{the boy who won}|şey, hayvan;{which};{the bus which goes there}|ikisi de;{that};{the dog that bites}|birinin ...-i;{whose};{the girl whose cat ran away}
+anlat: {Whose} sahipliği anlatır: {the man whose hat is red} “şapkası kırmızı olan adam”. Türkçede “-i ... olan” ile çevrilir. Ardından hemen ad gelir.
+yanlis: {The girl who she won is my sister.}|{The girl who won is my sister.}|{who} özne yerine geçer, {she} fazladır.
+yanlis: {The man which lives here}|{The man who lives here}|Kişi için {who}
+soz: whose = -i ... olan; kimin
+soz: penguin = penguen|foto/1f427
+soz: kangaroo = kanguru|foto/1f998
+soz: pouch = kese
+soz: insect = böcek
+soz: planet = gezegen
+soz: bite = ısırmak
+soz: creature = yaratık, canlı
+orn: A penguin is a bird which can't fly. = Penguen, uçamayan bir kuştur.
+orn: That's the boy whose dog ate my homework. = Köpeği ödevimi yiyen oğlan bu.
+orn: People who live near the sea often eat fish. = Deniz kenarında yaşayanlar sık sık balık yer.
+orn: I need a coat that is really warm. = Gerçekten sıcak tutan bir palto gerek.
+kon: Mia: I'm thinking of an animal which has got a pouch. = Kesesi olan bir hayvan düşünüyorum.
+kon: Leo: A kangaroo! = Kanguru!
+kon: Mia: Yes! Your turn. = Evet! Sıra sende.
+kon: Leo: I'm thinking of an animal that eats everything and never washes up. = Her şeyi yiyen ve hiç bulaşık yıkamayan bir hayvan düşünüyorum.
+kon: Mia: A goat? = Keçi mi?
+kon: Leo: No. It's got two legs and my jumper on. = Hayır. İki ayağı var ve üstünde benim kazağım.
+kon: Mia: Hey! That's me! = Hey! O benim!
+soz: wash up = bulaşık yıkamak
+soz: turn = sıra; dönmek
+[dene]
+sec|{the woman ___ car is blue}|{whose}|{who};{which};{that}|Arabası mavi olan: {whose}
+sec|Leoʼnun düşündüğü “hayvan” kim?|Mia|kanguru;penguen;Leo|{That's me!}
+[test]
+esle|Hayvanı tanımla eşleştir.|{penguin}={a bird which can't fly};{owl}={a bird which hunts at night};{bee}={an insect that makes honey};{kangaroo}={an animal with a pouch}||Kim bu?
+sirala|“Köpeği ödevimi yiyen oğlan bu.”|{That's the boy whose dog ate my homework.}|{who}|Köpeği ...: {whose}
+sec|{People ___ live near the sea eat fish.}|{who}|{which};{whose};{where}|Kişiler: {who}
+
+@ 3
+tablo: Atılır mı, atılmaz mı?|Cümle;Karar|{the cake that I made};atılır: {the cake I made}|{the cake that was on the table};atılmaz|{the man who I met};atılır: {the man I met}|{the man who called};atılmaz
+anlat: {Where} yer, {when} zaman için: {the day when we met} tanıştığımız gün, {the park where we met} tanıştığımız park.
+yanlis: {the house where I live in}|{the house where I live}|{where} varsa {in} gerekmez.
+yanlis: {the film we saw it}|{the film we saw}|Nesne yinelenmez: {it} fazla
+soz: when = -diği (zaman)
+soz: born = doğmuş
+soz: photo = fotoğraf
+soz: remember = anımsamak
+soz: moment = an
+soz: hut = kulübe
+soz: beach = kumsal|foto/1f3d6
+orn: Do you remember the day when it snowed in May? = Mayısta kar yağdığı günü anımsıyor musun?
+orn: This is the hut where the shepherd sleeps. = Bu, çobanın uyuduğu kulübe.
+orn: The photos you took are beautiful. = Çektiğin fotoğraflar çok güzel.
+orn: Is that the bus we need? = Bize gereken otobüs o mu?
+soz: shepherd = çoban
+kon: Can: This is the hotel where the queen slept. = Bu, kraliçenin uyuduğu otel.
+kon: Lucy: Really? Which queen? = Gerçekten mi? Hangi kraliçe?
+kon: Can: The guide said it. And that's the chair she sat on. = Rehber söyledi. Bu da oturduğu sandalye.
+kon: Lucy: And that's the cup she drank from? = Şu da içtiği fincan mı?
+kon: Can: Yes! How did you know? = Evet! Nereden bildin?
+kon: Lucy: There's a price on it: "Queen's cup, five pounds". = Üstünde fiyatı var: “Kraliçenin fincanı, beş sterlin”.
+kon: Can: And there are forty of them ... = Üstelik kırk tane var ...
+[dene]
+sec|Hangisinde {that} atılabilir?|{the song that she sang}|{the girl that sang};{the dog that barks};{the bus that goes there}|Ardından kişi geliyor: {she}
+sec|“Kraliçenin fincanı”nda kuşkulu olan ne?|Kırk tane var.|Kırık.;Çok pahalı.;Yeni değil.|{there are forty of them}
+[test]
+sirala|“Çektiğin fotoğraflar çok güzel.”|{The photos you took are beautiful.}|{them}|Nesne yinelenmez.
+sec|{I remember the day ___ we met.}|{when}|{where};{who};{whose}|Zaman: {when}
+dinle|{This is the hut where the shepherd sleeps.}|Bu, çobanın uyuduğu kulübe.|Çoban kulübede uyumuyor.;Kulübe çobanın değil.;Çoban şapkasıyla uyuyor.|{Hut} kulübe
+
+@ 4
+tablo: Parkın kuralları|İzin var;Yasak|{You can camp here.};{No fires.}|{You can swim in the lake.};{No litter.}|{Bikes are allowed.};{Don't feed the animals.}|{Dogs on leads.};{Don't pick the flowers.}
+anlat: Levhalarda dil çok kısadır: {No fishing} balık tutmak yasak, {No entry} girilmez, {Keep out!} uzak dur, {Mind your head} başına dikkat et.
+yanlis: {No to swim}|{No swimming}|{No} + {-ing}
+soz: No entry = girilmez
+soz: No fishing = balık tutmak yasaktır
+soz: Keep out! = Uzak dur!, Girme!
+soz: tent = çadır
+soz: torch = el feneri|foto/1f526
+soz: sleeping bag = uyku tulumu
+soz: map = harita|foto/1f5fa
+soz: safe = güvenli
+orn: Mind your head! The door is very low. = Başına dikkat et! Kapı çok alçak.
+orn: We slept in a tent by the river. = Nehir kıyısında bir çadırda uyuduk.
+orn: Is it safe to swim here? = Burada yüzmek güvenli mi?
+orn: Don't forget your torch. It gets very dark. = El fenerini unutma. Çok karanlık olur.
+soz: low = alçak
+kon: Dad: What's that noise outside the tent? = Çadırın dışındaki o ses ne?
+kon: Ella: It's a bear! = Ayı!
+kon: Dad: There aren't any bears in England. Give me the torch. = İngiltereʼde ayı yok. Feneri ver bana.
+kon: Ella: Is it a wolf? = Kurt mu?
+kon: Dad: No wolves, either. ... Ah. = Kurt da yok. ... Aa.
+kon: Ella: What is it? = Neymiş?
+kon: Dad: It's a sheep. It's eating our map! = Bir koyun. Haritamızı yiyor!
+kon: Ella: Now we ARE lost. = İşte şimdi gerçekten kaybolduk.
+[dene]
+sec|{No ___} (balık tutmak yasak)|{fishing}|{fish};{to fish};{fished}|{No} + {-ing}
+sec|Çadırın dışında ne vardı?|koyun|ayı;kurt;tilki|{It's eating our map!}
+[test]
+esle|Levhayı anlamıyla eşleştir.|{No entry}=girilmez;{Keep out!}=uzak dur!;{Mind your head}=başına dikkat et;{No litter}=çöp atma||Kısa levha dili
+sirala|“Burada yüzmek güvenli mi?”|{Is it safe to swim here?}|{swimming}|{safe to} + fiil
+dinle|{Don't forget your torch.}|El fenerini unutma.|Çadırını unutma.;Feneri kapatma.;Harita nerede?|{Torch} el feneri
+
+@ 5
+tablo: Çöpün ömrü (yaklaşık)|Atılan şey;Yok olması|{apple core};birkaç hafta, ay|{paper bag};birkaç hafta, ay|{tin can};onlarca yıl|{plastic bottle};yüzlerce yıl|{glass bottle};çok, çok uzun
+anlat: Üç R: {Reduce} azalt, {reuse} yeniden kullan, {recycle} geri dönüştür. Sıra önemlidir: En iyisi baştan az almak!
+oku: The bottle that came back = Geri gelen şişe
+oku: Selin wrote a letter, put it in a glass bottle and threw it into the sea. = Selin bir mektup yazdı, cam bir şişeye koydu ve denize attı.
+oku: "If you find this, please write to me," it said. = Mektupta “Bunu bulursan lütfen bana yaz” yazıyordu.
+oku: For two years nothing happened. Then a parcel arrived from Norway. = İki yıl hiçbir şey olmadı. Sonra Norveçʼten bir paket geldi.
+oku: In the parcel there was her bottle, a photo of a boy, and a long letter. = Pakette şişesi, bir oğlanın fotoğrafı ve uzun bir mektup vardı.
+oku: "Hello Selin! I found your bottle on the beach that we clean every month. = “Merhaba Selin! Şişeni her ay temizlediğimiz kumsalda buldum.
+oku: It's a lovely idea, but next time, please send an email! Your friend, Lars" = Çok hoş bir fikir ama bir dahaki sefere lütfen e-posta gönder! Arkadaşın Lars”
+soz: reduce = azaltmak
+soz: reuse = yeniden kullanmak
+soz: throw – threw = atmak – attı
+soz: parcel = paket, koli|foto/1f4e6
+soz: happen = olmak, meydana gelmek
+soz: next time = bir dahaki sefere
+soz: idea = fikir
+yanlis: {Nothing didn't happen.}|{Nothing happened.}|{Nothing} zaten olumsuzdur.
+orn: What happened? – Nothing! = Ne oldu? – Hiçbir şey!
+orn: We reuse our jam jars. = Reçel kavanozlarımızı yeniden kullanıyoruz.
+[dene]
+sec|Lars şişeyi nerede buldu?|temizledikleri kumsalda|teknesinde;gölde;postanede|{on the beach that we clean every month}
+sec|Lars neden e-posta öneriyor?|Denize şişe atılmasın diye.|Mektup yavaş diye.;Kâğıt pahalı diye.;Yazısını okuyamadı diye.|Güzel fikir ama yine de çöp!
+[test]
+sirala|“İki yıl hiçbir şey olmadı.”|{For two years nothing happened.}|{didn't}|{Nothing} + olumlu fiil
+esle|Üç Rʼyi eşleştir.|{reduce}=azalt;{reuse}=yeniden kullan;{recycle}=geri dönüştür;{repair}=onar||Dördüncü R: {repair}
+dinle|{A parcel arrived from Norway.}|Norveçʼten bir paket geldi.|Norveçʼe bir paket gönderdik.;Paket daha gelmedi.;Norveçli bir konuk geldi.|{Parcel} paket
+
+@ 6
+tablo: Göl nasıl adlandırılır?|Sözcük;Nerede?|{lake};her yerde|{mere};Göller Bölgesi|{water};Göller Bölgesi|{tarn};küçük dağ gölü|{pond};bahçede, parkta gölet
+anlat: Göller Bölgesiʼnde {fell} dağ ya da yüksek tepe, {beck} küçük dere demektir. Bu sözcükler yüzyıllar önce gelen Vikinglerin dilinden kalmıştır.
+yanlis: {the Lake Windermere}|{Windermere}|Göl adlarının önüne {the} gelmez.
+soz: stream = dere
+soz: Viking = Viking
+soz: rain – rainy = yağmur – yağmurlu
+soz: rabbit = tavşan
+soz: poem = şiir
+soz: daffodil = nergis
+soz: century = yüzyıl
+orn: It rains a lot in the Lake District. That's why there are so many lakes! = Göller Bölgesiʼne çok yağmur yağar. Bu kadar göl de bu yüzden var!
+orn: The Vikings came here in the tenth century. = Vikingler buraya onuncu yüzyılda geldi.
+orn: Wordsworth wrote a famous poem about daffodils. = Wordsworth nergisler üzerine ünlü bir şiir yazdı.
+orn: The book is about a rabbit who wears a blue jacket. = Kitap, mavi ceket giyen bir tavşanı anlatır.
+kon: Mum: When will it stop raining? = Yağmur ne zaman duracak?
+kon: Farmer: Can you see that mountain? = Şu dağı görebiliyor musunuz?
+kon: Mum: Yes, I can. = Evet.
+kon: Farmer: When you can see it, it's going to rain. = Onu görebiliyorsanız yağmur yağacak demektir.
+kon: Mum: And when I can't see it? = Ya göremiyorsam?
+kon: Farmer: Then it's already raining. = O zaman yağıyordur zaten.
+kultur: Beatrix Potter kitaplarından kazandığı parayla Göller Bölgesiʼnde çiftlikler satın aldı. Öldüğünde topraklarının çoğunu, doğayı ve eski yapıları koruyan {National Trust} kuruluşuna bıraktı. Bugün o tepelerde yürüyebilmemizde onun da payı var.
+[dene]
+sec|{tarn} nedir?|küçük dağ gölü|büyük göl;dere;köprü|Göller Bölgesiʼnin sözcüğü
+sec|Çiftçinin şakası ne anlatıyor?|Burada hep yağmur yağar.|Dağ çok uzaktadır.;Yağmur bugün durur.;Dağ görünmez.|Görsen de görmesen de yağmur!
+[test]
+esle|Sözcüğü eşleştir.|{stream}=dere;{pond}=gölet;{lake}=göl;{waterfall}=şelale||Suyun dört hâli
+sirala|“Kitap mavi ceket giyen bir tavşanı anlatır.”|{The book is about a rabbit who wears a blue jacket.}|{wearing it}|Masalda hayvana {who}
+dinle|{It rains a lot here.}|Buraya çok yağmur yağar.|Burada yağmur yok.;Yağmur az önce durdu.;Yarın yağmur yağacak.|{A lot} çok
+
+@ 7|Yazma|Doğa günlüğü
+anlat: Yuki bir hafta boyunca balkonundan gördüklerini yazdı. Oku, sonra sen de penceren için bir doğa günlüğü tut.
+oku: Monday: A bird which I don't know is sitting on my balcony. It's brown with a red chest. = Pazartesi: Balkonumda tanımadığım bir kuş oturuyor. Kahverengi, göğsü kırmızı.
+oku: Tuesday: It's a robin! I found it in a book. It has brought some grass. = Salı: Kızılgerdanmış! Bir kitapta buldum. Biraz ot getirmiş.
+oku: Wednesday: The robin is building a nest in my old boot, the one that I never wear. = Çarşamba: Kızılgerdan eski botumun içine yuva yapıyor, hiç giymediğim botun.
+oku: Thursday: It rained all day. I put an umbrella over the boot. = Perşembe: Bütün gün yağmur yağdı. Botun üstüne bir şemsiye koydum.
+oku: Friday: There are three small blue eggs! = Cuma: Üç küçük mavi yumurta var!
+oku: Saturday: I've told everybody: "Please don't touch the boot. Somebody lives there." = Cumartesi: Herkese söyledim: “Lütfen bota dokunmayın. Orada biri yaşıyor.”
+soz: robin = kızılgerdan
+soz: chest = göğüs
+soz: grass = çimen, ot
+soz: build – built = inşa etmek, yapmak – yaptı
+soz: egg = yumurta|foto/1f95a
+soz: touch = dokunmak
+soz: balcony = balkon
+soz: diary = günlük
+tablo: Günlük tutma|Gün;Yazılacak|ne gördüm;{I saw ... / There is ...}|nasıldı;{It was ... with ...}|ne yapıyordu;{It was ...-ing}|ne düşündüm;{I think ... / Maybe ...}
+yanlis: {It has brown with a red chest.}|{It's brown with a red chest.}|Renk için {be}
+orn: Today I saw something that surprised me. = Bugün beni şaşırtan bir şey gördüm.
+soz: surprise = şaşırtmak; sürpriz
+anlat: Doğada bulduğun yuvaya, yumurtaya dokunma; uzaktan izle. Anne kuş korkarsa geri dönmeyebilir.
+anlat: Yazma görevi: Beş gün boyunca pencerenden gördüğün bir ağacı, kuşu ya da kediyi yaz. Her gün bir ya da iki cümle; en az iki {which / that} kullan.
+[dene]
+sec|Kuş yuvasını nereye yaptı?|eski bir bota|ağaca;şemsiyeye;kitabın içine|{in my old boot}
+sec|Yuki perşembe ne yaptı?|Botun üstüne şemsiye koydu.|Kuşu besledi.;Botu giydi.;Yumurtaları saydı.|{I put an umbrella over the boot}
+sirala|“Lütfen yumurtalara dokunmayın.”|{Please don't touch the eggs.}|{to}|{don't} + fiil
+yaz|“Yuva” (kuş) sözcüğünü İngilizce yaz.|{nest}||Dört harf
+dinle|{There are three small blue eggs.}|Üç küçük mavi yumurta var.|Üç mavi kuş var.;Otuz küçük yumurta var.;Yumurtalar mavi değil.|{Eggs} yumurtalar
+[test]
+sec|{robin} ne renktir?|kahverengi, göğsü kırmızı|mavi;siyah beyaz;yeşil|{brown with a red chest}
+sirala|“Bugün beni şaşırtan bir şey gördüm.”|{Today I saw something that surprised me.}|{it}|{that} özne yerine geçer.
+dinle|{Somebody lives there.}|Orada biri yaşıyor.|Orada kimse yok.;Biri oradan geldi.;Orada biri vardı.|{Somebody} biri
+yaz|“Günlük” sözcüğünü İngilizce yaz.|{diary}||{dairy} ise süt ürünleridir!
+sec|{the boot ___ I never wear}|{that}|{who};{whose};{where}|Eşya: {that / which}
+esle|Fiili geçmişiyle eşleştir.|{build}={built};{find}={found};{bring}={brought};{see}={saw}||Günlükte geçmiş zaman
+sec|Yumurta bulursan ne yapmalısın?|dokunmadan izlemelisin|eve götürmelisin;yıkamalısın;boyamalısın|Anne kuş geri gelsin!
+sec|Yuki herkese ne söyledi?|Bota dokunmayın.|Şemsiyeyi alın.;Kuşu besleyin.;Balkonu temizleyin.|{Please don't touch the boot.}
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özeti oku. Sonra odandaki üç eşyayı {who, which, that, where} ile tanıt; adını söyleme, ötekiler bilsin.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Kişi;{the woman who lives here}|Şey;{a bird which can't fly}|Sahiplik;{the boy whose dog ...}|Yer, zaman;{the place where, the day when}|Düşen;{the film (that) we saw}|Levha;{No entry}
+anlat: Türkçe “-en, -diği, -eceği” ekleri fiili sıfata çevirir ve adın önüne koyar. İngilizcede ad öne geçer. Çevirirken sondan başa doğru git: “Dün parkta gördüğüm köpek” → {the dog (that) I saw in the park yesterday}.
+orn: The dog I saw in the park yesterday was huge. = Dün parkta gördüğüm köpek kocamandı.
+orn: Everything that lives needs water. = Yaşayan her şeye su gerek.
+orn: The Earth is the only home we have. = Dünya, sahip olduğumuz tek evdir.
+soz: huge = kocaman
+soz: Earth = Dünya
+soz: only = tek; yalnızca
+kultur: Birleşik Krallıkʼta her yıl ocak sonunda {Big Garden Birdwatch} yapılır: Yüz binlerce kişi bir saat boyunca bahçesindeki ya da parktaki kuşları sayar ve sonucu gönderir. Böylece hangi kuşların azaldığı anlaşılır.
+oku: The tree that stopped a road = Yolu durduran ağaç
+oku: In our village there's an oak tree which is five hundred years old. = Köyümüzde beş yüz yaşında bir meşe ağacı var.
+oku: One day some men came with a plan for a new road. = Bir gün birkaç adam yeni bir yolun planıyla geldi.
+oku: The road went right through the tree. = Yol tam ağacın içinden geçiyordu.
+oku: Mrs Reid, who was eighty-one, put her chair under it and sat down. = Seksen bir yaşındaki Bayan Reid sandalyesini ağacın altına koyup oturdu.
+oku: The next day there were fifty chairs. The baker brought cakes, and Rita stopped the traffic. = Ertesi gün elli sandalye vardı. Fırıncı kek getirdi, Rita trafiği durdurdu.
+oku: Today the road goes round the tree. On the map it looks like a smile. = Bugün yol ağacın çevresinden dolaşıyor. Haritada bir gülümseme gibi görünüyor.
+soz: oak = meşe
+soz: traffic = trafik
+soz: plan = plan
+soz: village = köy
+soz: road = yol
+yanlis: {an oak tree who is old}|{an oak tree which is old}|Ağaç için {which / that}
+anlat: Yazma görevi: Mahallende korunması gereken bir ağaç, bina ya da bank düşün. Altı cümleyle öyküsünü yaz; en az iki ilgi cümlesi kullan.
+[dene]
+sec|Yol neden ağacın çevresinden dolaşıyor?|Köylüler ağacı korudu.|Ağaç devrildi.;Plan kayboldu.;Harita yanlıştı.|{fifty chairs}
+sec|“Dün gördüğüm köpek” hangisidir?|{the dog I saw yesterday}|{the I saw dog yesterday};{the dog I saw it yesterday};{the dog who saw me yesterday}|Nesnede {that} düşebilir.
+sirala|“Yaşayan her şeye su gerek.”|{Everything that lives needs water.}|{need}|{Everything} tekil: {needs}
+yaz|“Köy” sözcüğünü İngilizce yaz.|{village}||{vil-lage}
+dinle|{The road goes round the tree.}|Yol ağacın çevresinden dolaşıyor.|Yol ağacın içinden geçiyor.;Ağaç yolun üstüne düştü.;Yolda ağaç yok.|{Round} çevresinden
+[test]
+sec|Mrs Reid ne yaptı?|Ağacın altına oturdu.|Ağaca tırmandı.;Yolu çizdi.;Kek yaptı.|{put her chair under it and sat down}
+sirala|“Dünya, sahip olduğumuz tek evdir.”|{The Earth is the only home we have.}|{has}|Biz: {we have}
+dinle|{an oak tree which is five hundred years old}|beş yüz yaşında bir meşe ağacı|beş yıldır orada duran bir ağaç;yüz elli yaşında bir meşe;beş meşe ağacı|{Five hundred} beş yüz
+sec|{Big Garden Birdwatch} nedir?|kuş sayma etkinliği|bahçe yarışması;kuş dükkânı;televizyon dizisi|Bir saat boyunca kuşlar sayılır.
+yaz|“Gezegen” sözcüğünü İngilizce yaz.|{planet}||{plan-et}
+sec|{That's the café ___ we met.}|{where}|{which};{who};{when}|Yer: {where}
+esle|İki yarıyı birleştir.|{A baker is a person}={who makes bread.};{A kettle is a thing}={which boils water.};{A library is a place}={where you can borrow books.};{Night is the time}={when owls hunt.}||Dört tanım
+sec|{huge} ne demektir?|kocaman|küçücük;eski;hızlı|{a huge dog}
+
+@@
+sec|{The girl ___ lives next door is Japanese.}|{who}|{which};{whose};{where}|Kişi: {who}
+dinle|{This is the place where I was born.}|Burası doğduğum yer.|Burası çalıştığım yer.;Doğduğum yeri bilmiyorum.;Burada doğan kim?|{Where I was born} doğduğum
+sirala|“Okuduğum kitap çok uzundu.”|{The book I read was very long.}|{it}|Nesne yinelenmez.
+sec|{No ___} levhası (girilmez)|{entry}|{enter};{entered};{entering in}|{No entry}
+yaz|“Orman” sözcüğünü İngilizce yaz.|{forest}||{for-est}

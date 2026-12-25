@@ -1,0 +1,288 @@
+@ 1
+tablo: Kim nerede yaşar?|Hayvan;Yer|{თევზი};{ტბა}|{არწივი};{კლდე}|{მგელი};{ტყე}|{ბაყაყი};{ჭაობი}|{დათვი};{გამოქვაბული}
+anlat: Hayvan yavrularının ayrı adları vardır: {ბოკვერი} aslan ya da ayı yavrusu, {ლეკვი} köpek ya da kurt yavrusu, {ხბო} buzağı, {ნუკრი} karaca yavrusu.
+yanlis: {ტყეში მგელები ცხოვრობენ.}|{ტყეში მგლები ცხოვრობენ.}|Çoğulda {ე} düşer: {მგელი – მგლები}
+soz: ბაყაყი = kurbağa|foto/1f438
+soz: ჭაობი = bataklık
+soz: გამოქვაბული = mağara
+soz: მდელო = çayır
+soz: ბუდე = yuva
+soz: ფოთოლი = yaprak|foto/1f341
+soz: ლეკვი = köpek yavrusu
+soz: ზღარბი = kirpi|foto/1f994
+orn: არწივის ბუდე მაღალ კლდეზეა. = Kartalın yuvası yüksek bir kayada.
+orn: ზღარბს ფოთლებში სძინავს. = Kirpi yaprakların içinde uyuyor.
+orn: შემოდგომაზე ტყე ოქროსფერია. = Sonbaharda orman altın rengidir.
+orn: ბაყაყი ჭაობში მთელი ღამე მღერის. = Kurbağa bataklıkta bütün gece şarkı söylüyor.
+soz: ოქროსფერი = altın rengi
+kon: ელენე: ჩუმად! იქ ზღარბია. = Sessiz ol! Orada bir kirpi var.
+kon: საბა: სად? ვერ ვხედავ. = Nerede? Göremiyorum.
+kon: ელენე: ფოთლებში. ძალიან პატარაა. = Yaprakların içinde. Çok küçük.
+kon: საბა: აი, ვნახე! მოძრაობს! = İşte, gördüm! Hareket ediyor!
+kon: ელენე: საბა ... ეს გიორგის თმაა. = Saba ... o Giorgiʼnin saçı.
+kon: გიორგი: გამარჯობა! მძინავს აქ. = Merhaba! Burada uyuyorum.
+[dene]
+sec|{მგელი} sözcüğünün çoğulu hangisidir?|{მგლები}|{მგელები};{მგელებს};{მგელნი}|{ე} düşer.
+sec|Saba neyi kirpi sandı?|Giorgiʼnin saçını|bir taşı;bir kediyi;yaprakları|{ეს გიორგის თმაა}
+[test]
+esle|Hayvanı yeriyle eşleştir.|{თევზი}={ტბა};{არწივი}={ბუდე};{ბაყაყი}={ჭაობი};{დათვი}={გამოქვაბული}||Herkesin bir evi var.
+sirala|“Kirpi yaprakların içinde uyuyor.”|{ზღარბს ფოთლებში სძინავს.}|{ზღარბი}|“Uyumak”ta uyuyan {-ს} alır.
+dinle|{შემოდგომაზე ტყე ოქროსფერია.}|Sonbaharda orman altın rengidir.|İlkbaharda orman yeşildir.;Kışın orman beyazdır.;Ormanda altın var.|{შემოდგომა} sonbahar
+
+@ 2
+tablo: Hangi bağlaç?|Neyi tanıtıyor?;Sözcük;Örnek|ad;{რომელიც};{კაცი, რომელიც ...}|yer;{სადაც};{სახლი, სადაც ...}|herkes;{ვინც};{ვინც მოვა ...}|her şey;{რაც};{რაც მინდა ...}|zaman;{როცა};{როცა წვიმს ...}
+anlat: Türkçe “Kitabı okuyan kız gülüyor” der. Gürcücede cümleyi ikiye böl, sonra birleştir: {გოგო იცინის.} + {გოგო წიგნს კითხულობს.} → {გოგო, რომელიც წიგნს კითხულობს, იცინის.}
+yanlis: {კაცი რომელიც აქ ცხოვრობს მხატვარია.}|{კაცი, რომელიც აქ ცხოვრობს, მხატვარია.}|Araya giren bölümün iki yanına virgül konur.
+yanlis: {რაც მოვა, ტორტს მიიღებს.} (kişi)|{ვინც მოვა, ტორტს მიიღებს.}|Kişi için {ვინც}
+soz: როცა = -diği zaman
+soz: იცინის = gülüyor
+soz: ტირის = ağlıyor
+soz: ფრინავს = uçuyor
+soz: ცურავს = yüzüyor
+soz: ხტუნავს = zıplıyor
+soz: უცნაური = garip
+orn: ჩიტი, რომელიც ღამით მღერის, ბულბულია. = Gece öten kuş bülbüldür.
+orn: როცა წვიმს, ლოკოკინები გამოდიან. = Yağmur yağınca salyangozlar çıkar.
+orn: ვინც ეძებს, ის პოულობს. = Arayan bulur.
+orn: ეს ის ადგილია, სადაც დათვი ვნახეთ! = Burası ayıyı gördüğümüz yer!
+soz: ლოკოკინა = salyangoz|foto/1f40c
+soz: ბულბული = bülbül
+soz: პოულობს = buluyor
+kon: მასწავლებელი: რომელი ცხოველია, რომელიც ხტუნავს და ჯიბე აქვს? = Zıplayan ve cebi olan hayvan hangisi?
+kon: საბა: კენგურუ! = Kanguru!
+kon: მასწავლებელი: ყოჩაღ! და ფრინველი, რომელიც არ ფრინავს? = Aferin! Peki uçmayan kuş?
+kon: საბა: პინგვინი! = Penguen!
+kon: მასწავლებელი: და ცხოველი, რომელსაც მთელი დღე სძინავს? = Ya bütün gün uyuyan hayvan?
+kon: საბა: ჩემი კატა! ... და ბიძაჩემი! = Kedim! ... Bir de amcam!
+soz: კენგურუ = kanguru|foto/1f998
+soz: პინგვინი = penguen|foto/1f427
+soz: ფრინველი = kuş (tür olarak)
+[dene]
+sec|“Yağmur yağınca” hangisidir?|{როცა წვიმს}|{სადაც წვიმს};{ვინც წვიმს};{რაც წვიმს}|Zaman: {როცა}
+sec|Boşluğa ne gelir? {სოფელი, ___ დავიბადე}|{სადაც}|{ვინც};{როცა};{რაც}|Yer: {სადაც}
+[test]
+esle|Hayvanı tanımla eşleştir.|{პინგვინი}=uçmayan kuş;{კენგურუ}=cebi olan hayvan;{ბულბული}=gece öten kuş;{თევზი}=suda yaşayan hayvan||Kim bu?
+sirala|“Arayan bulur.”|{ვინც ეძებს, ის პოულობს.}|{რაც}|Kişi: {ვინც}
+sec|{რომელიც} hangi durumda kullanılır?|bir adı tanıtırken|soru sorarken;emir verirken;sayarken|{კაცი, რომელიც ...}
+
+@ 3
+tablo: {რომელიც} çekimi|Görev;Biçim;Örnek|yalın;{რომელიც};... -en|yapan (dün);{რომელმაც};... -miş olan|-e, -i;{რომელსაც};... -i olan|içinde;{რომელშიც};içinde ... -diğim|çoğul;{რომლებიც};... -enler
+anlat: Nesneyi tanıtırken de {რომელიც} gelir ve fiil değişmez: {წიგნი, რომელიც გუშინ ვიყიდე} “dün aldığım kitap”. Türkçedeki “-diğim” için ayrıca bir ek yoktur.
+yanlis: {გოგო, რომელიც გრძელი თმა აქვს}|{გოგო, რომელსაც გრძელი თმა აქვს}|{აქვს} “ona” ister: {რომელსაც}
+yanlis: {სახლი, რომელიც ვცხოვრობ}|{სახლი, რომელშიც ვცხოვრობ}|“İçinde yaşadığım”: {-ში-ც}
+soz: რომლითაც = ki onunla (araç)
+soz: რომელზეც = ki üstünde
+soz: კალამი = kalem (tükenmez, dolma)
+soz: ხე = ağaç|foto/1f333
+soz: ავიდა = yukarı çıktı
+soz: დავიბადე = doğdum
+soz: გადავარჩინეთ = kurtardık
+orn: წიგნი, რომელიც გუშინ ვიყიდე, ძალიან საინტერესოა. = Dün aldığım kitap çok ilginç.
+orn: ხე, რომელზეც კატა ავიდა, მაღალია. = Kedinin çıktığı ağaç yüksek.
+orn: კალამი, რომლითაც ვწერ, ბაბუას აჩუქეს. = Yazdığım kalemi dedeme armağan etmişler.
+orn: ჩიტი, რომელიც გადავარჩინეთ, ისევ ფრინავს! = Kurtardığımız kuş yine uçuyor!
+soz: აჩუქეს = armağan ettiler
+kon: ნინო: იმ ბიჭს იცნობ, რომელსაც მწვანე ქუდი ახურავს? = Yeşil şapkalı şu oğlanı tanıyor musun?
+kon: გიორგი: რომელს? იმას, რომელიც ხეზე ზის? = Hangisini? Ağaçta oturanı mı?
+kon: ნინო: არა, იმას, რომელიც ხის ქვეშ დგას და ყვირის. = Hayır, ağacın altında durup bağıranı.
+kon: გიორგი: კი, ეს საბაა. რატომ ყვირის? = Evet, o Saba. Neden bağırıyor?
+kon: ნინო: იმიტომ, რომ ბიჭმა, რომელიც ხეზე ზის, მისი ფეხსაცმელი წაიღო! = Çünkü ağaçta oturan oğlan onun ayakkabısını aldı!
+kon: გიორგი: და ის ვინ არის? = Peki o kim?
+kon: ნინო: შენი მეგობარი ლუკა! = Senin arkadaşın Luka!
+soz: ყვირის = bağırıyor
+soz: ზის = oturuyor
+[dene]
+sec|Boşluğa ne gelir? {ბიჭი, ___ ძაღლი ჰყავს}|{რომელსაც}|{რომელიც};{რომელმაც};{რომელშიც}|“Olan, sahip olan”: {-ს-აც}
+sec|Ağaçta kim oturuyor?|Luka|Saba;Giorgi;kedi|{შენი მეგობარი ლუკა!}
+[test]
+sirala|“Dün aldığım kitap çok ilginç.”|{წიგნი, რომელიც გუშინ ვიყიდე, საინტერესოა.}|{რომელმაც}|Aldığım: {ვიყიდე}
+esle|Biçimi görevle eşleştir.|{რომელიც}=yalın;{რომელმაც}=işi yapan (dün);{რომელშიც}=içinde;{რომლებიც}=çoğul||Sonda hep {-ც}
+sec|“Kedinin çıktığı ağaç” boşluğuna ne gelir? {ხე, ___ კატა ავიდა}|{რომელზეც}|{რომელშიც};{რომელსაც};{რომელიც}|Üstüne: {-ზე-ც}
+
+@ 4
+tablo: Hava raporu|Olay;Gürcüce|yağmur yağıyor;{წვიმს}|kar yağıyor;{თოვს}|dolu yağıyor;{სეტყვა მოდის}|rüzgâr esiyor;{ქარი ქრის}|gök gürlüyor;{ქუხს}|hava açılıyor;{იდარებს}
+anlat: Bu fiillerde özne yoktur: “yağmur” sözcüğünü söylemezsin, {წვიმს} yeter. Yarın için: {იწვიმებს} yağmur yağacak, {ითოვებს} kar yağacak.
+anlat: Güvenlik: Şimşek çakarken ağacın altında durma, sudan çık, kapalı bir yere gir.
+yanlis: {წვიმა წვიმს.}|{წვიმს.}|Fiil tek başına yeter.
+yanlis: {ხვალ თოვს.} (yağacak)|{ხვალ ითოვებს.}|Gelecek: {ითოვებს}
+soz: ქარი ქრის = rüzgâr esiyor
+soz: იდარებს = hava açacak
+soz: ითოვებს = kar yağacak
+soz: გრადუსი = derece
+soz: ნული = sıfır
+soz: ტემპერატურა = sıcaklık
+soz: ქარიანი = rüzgârlı
+soz: ნოტიო = nemli
+orn: ხვალ მთაში ითოვებს. = Yarın dağda kar yağacak.
+orn: ღამით ტემპერატურა ნულს ქვემოთ იქნება. = Gece sıcaklık sıfırın altında olacak.
+orn: ბათუმში ჰაერი ნოტიოა. = Batumʼda hava nemlidir.
+orn: დილით ნისლი იყო, მაგრამ მერე გამოიდარა. = Sabah sis vardı ama sonra hava açıldı.
+soz: გამოიდარა = hava açıldı
+kon: წამყვანი: ხვალ თბილისში მზიანი ამინდი იქნება, ოცდახუთი გრადუსი. = Yarın Tiflisʼte hava güneşli olacak, yirmi beş derece.
+kon: ბაბუა: ხვალ იწვიმებს. = Yarın yağmur yağacak.
+kon: ნინო: ბაბუა, ტელევიზორმა თქვა, რომ მზე იქნება! = Dede, televizyon güneş olacak dedi!
+kon: ბაბუა: ტელევიზორს მუხლი არ აქვს. ჩემი მუხლი კი მტკივა! = Televizyonun dizi yok. Benim dizim ise ağrıyor!
+kon: ნინო: ბაბუა, ერთი დღე გავიდა და წვიმს! = Dede, bir gün geçti ve yağmur yağıyor!
+kon: ბაბუა: ახლა ტელევიზორს ქოლგა მიეცი! = Şimdi televizyona bir şemsiye ver!
+soz: მიეცი! = ver! (ona)
+[dene]
+sec|Dede yağmuru nereden biliyor?|dizinden|televizyondan;buluttan;gazeteden|{ჩემი მუხლი კი მტკივა!}
+sec|“Kar yağıyor.” hangisidir?|{თოვს.}|{წვიმს.};{ქუხს.};{ქრის.}|{თოვლი} kar
+[test]
+esle|Bugünü yarınla eşleştir.|{წვიმს}={იწვიმებს};{თოვს}={ითოვებს};{ცივა}={აცივდება};{არის}={იქნება}||Hava tahmininde gelecek zaman
+sirala|“Gece sıcaklık sıfırın altında olacak.”|{ღამით ტემპერატურა ნულს ქვემოთ იქნება.}|{იყო}|Gelecek: {იქნება}
+dinle|{დღეს ძლიერი ქარი ქრის.}|Bugün kuvvetli rüzgâr esiyor.|Bugün kuvvetli yağmur yağıyor.;Dün rüzgâr vardı.;Bugün hava sakin.|{ქარი} rüzgâr demektir.
+
+@ 5
+tablo: Doğada ne yapmalı?|Yap;Yapma|{წყალი წაიღეთ};{ნაგავს ნუ დატოვებთ}|{ბილიკზე იარეთ};{ყვავილებს ნუ მოწყვეტთ}|{ჩუმად ილაპარაკეთ};{ცხოველებს ნუ შეაშინებთ}|{ცეცხლი ჩააქრეთ};{ხანძარი ნუ გაგიჩნდებათ}
+anlat: İkinci metin: Nino ile sınıfının ulusal park gezisi. Broşürdeki kurallardan hangisi uygulandı, hangisi unutuldu?
+oku: შაბათს ჩემი კლასი ეროვნულ პარკში წავიდა. = Cumartesi sınıfım ulusal parka gitti.
+oku: გიდმა, რომელსაც ლევანი ერქვა, ყველაფერი გვიჩვენა. = Adı Levan olan rehber bize her şeyi gösterdi.
+oku: ჯერ ჩანჩქერი ვნახეთ, მერე – ხე, რომელიც ხუთასი წლისაა. = Önce bir şelale, sonra beş yüz yaşında bir ağaç gördük.
+oku: „დათვები აქ არიან?“ – ჩუმად იკითხა საბამ. = Saba sessizce “Burada ayılar var mı?” diye sordu.
+oku: „არიან, მაგრამ მათ ხმაური არ უყვართ“, უპასუხა გიდმა. = “Var ama gürültüyü sevmezler” diye yanıtladı rehber.
+oku: მთელი დღე საბა ხმამაღლა მღეროდა. = Saba bütün gün yüksek sesle şarkı söyledi.
+oku: საღამოს ნაგავი ჩანთებში ჩავყარეთ და ტყე სუფთა დავტოვეთ. = Akşam çöpleri çantalara doldurduk ve ormanı temiz bıraktık.
+soz: გიდი = rehber
+soz: ერქვა = adı ... idi
+soz: გვიჩვენა = bize gösterdi
+soz: ხმაური = gürültü
+soz: ხმამაღლა = yüksek sesle
+soz: დავტოვეთ = bıraktık
+soz: ნუ მოწყვეტთ! = koparmayın!
+yanlis: {ნუ მოწყვეტთ ყვავილები!}|{ნუ მოწყვეტთ ყვავილებს!}|Yasakta nesne {-ს} alır.
+orn: ყვავილებს ნუ მოწყვეტთ, დახატეთ! = Çiçekleri koparmayın, resmini yapın!
+orn: ხე ხუთასი წლისაა. = Ağaç beş yüz yaşında.
+[dene]
+sec|Saba neden bütün gün şarkı söyledi?|Ayılar yaklaşmasın diye.|Şarkıyı sevdiği için.;Rehber istediği için.;Korkmadığı için.|{მათ ხმაური არ უყვართ}
+sec|Çöpü ne yaptılar?|çantalara koydular|yaktılar;ağacın altına bıraktılar;suya attılar|{ნაგავი ჩანთებში ჩავყარეთ}
+[test]
+sirala|“Ormanı temiz bıraktık.”|{ჩვენ ტყე სუფთა დავტოვეთ.}|{ტყეს}|Kısa geçmişte nesne ek almaz.
+sec|Ağaç kaç yaşında?|beş yüz|elli;yüz;bin|{ხუთასი წლისაა}
+dinle|{ცხოველებს ხმაური არ უყვართ.}|Hayvanlar gürültüyü sevmez.|Hayvanlar çok gürültücüdür.;Hayvanları kim sevmez?;Hayvanlar korkmaz.|{ხმაური} gürültü
+
+@ 6
+tablo: Doğa konuşursa|Varlık;Ne diyor?|{ხე};{მე ჩრდილს გაძლევთ}|{მდინარე};{მეჩქარება, ზღვა მელოდება}|{მთა};{ყველაფერს ზემოდან ვხედავ}|{ღრუბელი};{დღეს ვიტირებ}
+anlat: Kişileştirmede fiilleri insan fiillerinden seç: dağ {ფიქრობს} düşünür, rüzgâr {ჩურჩულებს} fısıldar, güneş {იღიმის} gülümser.
+yanlis: {ხე ამბობს მე მიყვარს ჩიტები.}|{ხე ამბობს: „მე ჩიტები მიყვარს“.}|Konuşma iki nokta ve tırnakla verilir.
+soz: ჩრდილი = gölge
+soz: ფესვი = kök (bitki)
+soz: ტოტი = dal
+soz: ჩურჩულებს = fısıldıyor
+soz: იღიმის = gülümsüyor
+soz: ფიქრობს = düşünüyor
+soz: ბედნიერი = mutlu
+orn: ქარი ტოტებში ჩურჩულებს. = Rüzgâr dalların arasında fısıldıyor.
+orn: მთა ფიქრობს და დუმს. = Dağ düşünüyor ve susuyor.
+orn: მზე ღრუბლებიდან იღიმის. = Güneş bulutların arasından gülümsüyor.
+orn: ხეს ფესვები მიწაში აქვს, ოცნება კი – ცაში. = Ağacın kökleri toprakta, düşü ise göktedir.
+soz: დუმს = susuyor
+soz: ოცნება = düş, hayal
+soz: მიწა = toprak
+anlat: Aşağıdaki kısa öykü bu ders için yazıldı. Anlatan kim? İpuçlarını bul.
+oku: მე ძალიან ბებერი ვარ, მაგრამ ყოველ გაზაფხულზე ახალი კაბა მაცვია. = Çok yaşlıyım ama her ilkbahar yeni bir elbise giyerim.
+oku: ზაფხულში ბავშვები ჩემს ჩრდილში თამაშობენ. = Yazın çocuklar gölgemde oynar.
+oku: შემოდგომაზე კაბა წითელი ხდება და ქარს მიაქვს. = Sonbaharda elbisem kırmızı olur ve rüzgâr onu götürür.
+oku: ზამთარში შიშველი ვდგავარ, მაგრამ არ მცივა: თოვლი თბილი საბანია. = Kışın çıplak dururum ama üşümem: Kar sıcak bir yorgandır.
+oku: ჩემს ტოტზე ერთი პატარა ჩიტი ცხოვრობს. ის ჩემი საუკეთესო მეგობარია. = Dalımda küçük bir kuş yaşar. O benim en iyi arkadaşımdır.
+soz: ბებერი = yaşlı, ihtiyar
+soz: საბანი = yorgan
+soz: ხდება = ... oluyor
+soz: მიაქვს = götürüyor
+[dene]
+sec|Kısa öyküde anlatan kim?|ağaç|kuş;rüzgâr;çocuk|{ჩემს ტოტზე}, {ჩემს ჩრდილში}
+sec|Ağacın “yeni elbisesi” ne?|yaprakları|karı;kuş yuvası;gölgesi|İlkbaharda gelir, sonbaharda kızarır.
+[test]
+esle|Varlığı insan fiiliyle eşleştir.|{ქარი}={ჩურჩულებს};{მზე}={იღიმის};{მთა}={ფიქრობს};{ღრუბელი}={ტირის}||Kişileştirme
+sirala|“Rüzgâr dalların arasında fısıldıyor.”|{ქარი ტოტებში ჩურჩულებს.}|{ტოტები}|{-ში} içinde, arasında
+sec|“Kar sıcak bir yorgandır” sözü nedir?|benzetme|kural;hava raporu;soru|Kar yorgana benzetiliyor.
+
+@ 7|Yazma|Afiş: Ormanı temizliyoruz!
+anlat: Okulda bir temizlik günü düzenleniyor. Afişi oku, sonra kendi mahallen için bir afiş hazırla.
+oku: ტყეს შენი დახმარება სჭირდება! = Ormanın yardımına gereksinimi var!
+oku: როდის: შაბათს, დილის ათ საათზე. = Ne zaman: cumartesi sabahı saat onda.
+oku: სად: ხიდთან, სადაც დიდი ხე დგას. = Nerede: büyük ağacın durduğu köprünün yanında.
+oku: წამოიღე: ხელთათმანი, წყალი და კარგი ხასიათი. = Yanında getir: eldiven, su ve iyi bir ruh hâli.
+oku: ვინც ყველაზე მეტ ნაგავს შეაგროვებს, ტორტს მიიღებს! = En çok çöpü toplayan pasta kazanacak!
+oku: თუ იწვიმებს, მაინც მოდი. ხეები წვიმაში ბედნიერები არიან! = Yağmur yağarsa yine de gel. Ağaçlar yağmurda mutludur!
+soz: დახმარება = yardım
+soz: ხელთათმანი = eldiven|foto/1f9e4
+soz: წამოიღე! = yanında getir!
+soz: შეაგროვებს = toplayacak
+soz: მიიღებს = alacak, kazanacak
+soz: გარემო = çevre
+soz: პლასტმასა = plastik
+soz: გადამუშავება = geri dönüşüm
+tablo: Afiş planı|Bölüm;Soru|başlık;{რა ხდება?}|zaman;{როდის?}|yer;{სად?}|getirilecekler;{რა წამოვიღო?}|çağrı;{რატომ მოვიდე?}
+yanlis: {ვინც შეაგროვებს ნაგავი}|{ვინც ნაგავს შეაგროვებს}|Nesne {-ს} alır.
+orn: დავიცვათ გარემო! = Çevreyi koruyalım!
+orn: ბოთლი ნაგავში ნუ ჩააგდებ, გადამუშავება შეიძლება. = Şişeyi çöpe atma, geri dönüştürülebilir.
+soz: დავიცვათ = koruyalım
+kon: საბა: მე ერთი ბოთლი ვიპოვე! = Ben bir şişe buldum!
+kon: ელენე: მე – ძველი ჩექმა. = Ben eski bir çizme.
+kon: გიორგი: და მე – ტელეფონი. რეკავს! = Ben de telefon. Çalıyor!
+kon: ელენე: უპასუხე! = Yanıtla!
+kon: გიორგი: ალო? ... მასწავლებელია. თავის ტელეფონს ეძებს! = Alo? ... Öğretmen. Telefonunu arıyor!
+soz: ჩექმა = çizme
+anlat: Yazma görevi: Mahallen, okulun ya da sokağındaki kediler için bir afiş yaz: başlık, zaman, yer, getirilecekler ve bir şaka.
+[dene]
+sec|Nerede buluşulacak?|köprünün yanında|okulda;göl kıyısında;dükkânda|{ხიდთან, სადაც დიდი ხე დგას}
+sec|Giorgi kimin telefonunu buldu?|öğretmenin|Sabaʼnın;Eleneʼnin;kendisinin|{თავის ტელეფონს ეძებს!}
+sirala|“Çevreyi birlikte koruyalım!”|{მოდი, ერთად დავიცვათ გარემო!}|{დავიცავით}|{დავიცვათ} koruyalım
+yaz|“Orman” sözcüğünü Gürcüce yaz.|{ტყე}||Üç harf, iki ünsüz yan yana
+dinle|{თუ იწვიმებს, მაინც მოდი.}|Yağmur yağarsa yine de gel.|Yağmur yağarsa gelme.;Yağmurda geldin mi?;Yağmur dinince gel.|{მაინც} yine de
+[test]
+sec|Pastayı kim alacak?|en çok çöp toplayan|ilk gelen;en yaşlı olan;herkes|{ვინც ყველაზე მეტ ნაგავს შეაგროვებს}
+sec|{წამოიღე} ne demektir?|yanında getir|bırak;at;sat|{წამო-}: birlikte, yanında
+sirala|“Şişeyi çöpe atma.”|{ეს ბოთლი ნაგავში ნუ ჩააგდებ.}|{ჩააგდე}|Yasak: {ნუ}
+dinle|{ტყეს შენი დახმარება სჭირდება!}|Ormanın yardımına gereksinimi var!|Ormanda yardım bulursun!;Orman sana yardım ediyor!;Ormana yardımsız gitme!|{დახმარება} yardım
+yaz|“Çevre” sözcüğünü Gürcüce yaz.|{გარემო}||{გა-რე-მო}
+esle|Afiş bölümünü soruyla eşleştir.|zaman={როდის?};yer={სად?};neden={რატომ?};kim={ვინ?}||İyi afiş dört soruyu yanıtlar.
+sec|{გადამუშავება} ne demektir?|geri dönüşüm|temizlik;çöp kutusu;bahçe işi|{პლასტმასის გადამუშავება}
+sec|Boşluğa ne gelir? {ხიდი, ___ შევხვდებით, ძველია.}|{სადაც}|{ვინც};{რაც};{როცა}|Yer: {სადაც}
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özeti oku. Pencereden dışarı bak ve gördüğün üç şeyi {რომელიც} ile tanıt.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Tanıtma;{კაცი, რომელიც ...}|Yer, zaman;{სადაც, როცა}|Kişi, şey;{ვინც, რაც}|Çekim;{რომელსაც, რომელშიც}|Hava;{წვიმს, თოვს, ქუხს}|Yasak;{ნუ მოწყვეტთ!}
+anlat: “Gölün kıyısında oturan yaşlı adam” Türkçede tek solukta söylenir. Gürcüceye çevirirken önce adamı söyle ({მოხუცი კაცი}), virgül koy, sonra anlat ({რომელიც ტბასთან ზის}).
+orn: მოხუცი კაცი, რომელიც ტბასთან ზის, მეთევზეა. = Göl kıyısında oturan yaşlı adam balıkçıdır.
+orn: მიყვარს დღეები, როცა არაფერს ვაკეთებ. = Hiçbir şey yapmadığım günleri severim.
+orn: რაც ტყეშია, ტყეს ეკუთვნის. = Ormanda ne varsa ormanındır.
+soz: მოხუცი = yaşlı (kişi)
+soz: ეკუთვნის = ait
+kultur: Svanetiʼdeki Uşguli, Avrupaʼda yıl boyu insan yaşayan en yüksek yerleşimlerden biridir (yaklaşık 2.100 metre). Kışın kar yolu kapatabilir. Köyün taş kuleleri UNESCO Dünya Mirası listesindedir.
+oku: ტბა, რომელსაც სახელი არ ჰქონდა = Adı olmayan göl
+oku: მთაში ერთი პატარა ტბა იყო, რომელსაც სახელი არ ჰქონდა. = Dağda adı olmayan küçük bir göl vardı.
+oku: თევზებმა თქვეს: „ეს ჩვენი სახლია“. ირმებმა თქვეს: „ეს ჩვენი ჭიქაა“. = Balıklar “Burası bizim evimiz” dedi. Geyikler “Burası bizim bardağımız” dedi.
+oku: მთვარემ თქვა: „ეს ჩემი სარკეა“. = Ay “Bu benim aynam” dedi.
+oku: ერთ დღეს იქ პატარა გოგო მოვიდა, რომელიც ბილიკზე დაიკარგა. = Bir gün oraya patikada kaybolan küçük bir kız geldi.
+oku: წყალი დალია, დაისვენა და გზა იპოვა. = Su içti, dinlendi ve yolunu buldu.
+oku: სოფელში თქვა: „მთაში მეგობარი მყავს“. = Köyde “Dağda bir arkadaşım var” dedi.
+oku: მას შემდეგ ტბას „მეგობარი“ ჰქვია. = O günden beri gölün adı “Arkadaş”tır.
+soz: მთვარე = ay (gökteki)|foto/1f319
+soz: დაიკარგა = kayboldu
+soz: მას შემდეგ = o günden beri
+yanlis: {ტბა, რომელიც სახელი არ ჰქონდა}|{ტბა, რომელსაც სახელი არ ჰქონდა}|“Olan”: {რომელსაც}
+anlat: Yazma görevi: Adı olmayan bir dağ, ağaç ya da sokak için küçük bir ad öyküsü yaz. En az iki {რომელიც} (ya da çekimi) kullan.
+[dene]
+sec|Göl ay için neydi?|ayna|ev;bardak;arkadaş|{ეს ჩემი სარკეა}
+sec|“Adı olmayan göl” hangisidir?|{ტბა, რომელსაც სახელი არ აქვს}|{ტბა, რომელიც სახელი არ აქვს};{ტბა, სადაც სახელი არ აქვს};{ტბა, რომელმაც სახელი არ აქვს}|{აქვს} + {რომელსაც}
+sirala|“Dağda bir arkadaşım var.”|{მთაში ერთი მეგობარი მყავს.}|{მაქვს}|Canlı için {მყავს}
+yaz|“Göl” sözcüğünü Gürcüce yaz.|{ტბა}||Üç harf
+dinle|{როცა წვიმს, სახლში ვკითხულობ.}|Yağmur yağınca evde okurum.|Yağmur yağarsa eve gelirim.;Evde yağmuru izledim.;Kitabım yağmurda ıslandı.|{როცა} -ince
+[test]
+sec|Küçük kız gölde ne yaptı?|su içip dinlendi|yüzdü;balık tuttu;şarkı söyledi|{წყალი დალია, დაისვენა}
+sirala|“Göl kıyısında oturan adam balıkçıdır.”|{კაცი, რომელიც ტბასთან ზის, მეთევზეა.}|{რომელსაც}|İşi yapan, yalın: {რომელიც}
+dinle|{ხვალ მთაში ითოვებს.}|Yarın dağda kar yağacak.|Yarın dağa çıkacağız.;Dün dağda kar yağdı.;Yarın yağmur yağacak.|{ითოვებს} kar yağacak
+sec|Boşluğa ne gelir? {ჩიტი, ___ ლურჯი ფრთები აქვს}|{რომელსაც}|{რომელიც};{სადაც};{ვინც}|{აქვს} + {რომელსაც}
+yaz|“Kar” sözcüğünü Gürcüce yaz.|{თოვლი}||{თოვ-ლი}
+sec|Kişileştirme hangisidir?|{მთა ფიქრობს.}|{მთა მაღალია.};{მთაზე თოვლია.};{მთაში წავედით.}|Düşünmek insana özgüdür.
+esle|Sözcüğü karşıtıyla eşleştir.|{გარეული}={შინაური};{ხმაური}={სიჩუმე};{იცინის}={ტირის};{ცივა}={ცხელა}||{სიჩუმე} sessizlik demektir.
+sec|Uşguli neyle ünlüdür?|yüksekliği ve taş kuleleriyle|kumsalıyla;metrosuyla;çayıyla|Kültür kutusunda anlatıldı.
+
+@@
+sec|Boşluğa ne gelir? {სახლი, ___ ვცხოვრობ, ძველია.}|{რომელშიც}|{რომელიც};{რომელსაც};{რომელმაც}|İçinde: {-ში-ც}
+dinle|{ბავშვი, რომელიც იცინის, ჩემი ძმაა.}|Gülen çocuk benim kardeşim.|Ağlayan çocuk benim kardeşim.;Kardeşim çocuklara güldü.;Kardeşim çok gülüyor.|{იცინის} gülüyor
+sirala|“Yarın kuvvetli rüzgâr olacak.”|{ხვალ ძლიერი ქარი იქნება.}|{იყო}|Gelecek: {იქნება}
+sec|{ვინც} hangisi için kullanılır?|kişi|yer;zaman;eşya|{ვინც ეძებს, ის პოულობს}
+yaz|“Yaprak” sözcüğünü Gürcüce yaz.|{ფოთოლი}||{ფო-თო-ლი}

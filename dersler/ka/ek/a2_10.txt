@@ -1,0 +1,289 @@
+@ 1
+tablo: İyi alışkanlık, kötü alışkanlık|İyi;Kötü|{ადრე ვიძინებ};{გვიან ვიძინებ}|{წყალს ვსვამ};{მხოლოდ გაზიანს ვსვამ}|{ფეხით დავდივარ};{სულ ლიფტით დავდივარ}|{ბოსტნეულს ვჭამ};{სულ ჩიფსს ვჭამ}
+anlat: Sıklık bildiren sözcükler: {ყოველთვის} her zaman, {ხშირად} sık sık, {ზოგჯერ} bazen, {იშვიათად} seyrek, {არასოდეს} hiçbir zaman. Çoğu kez fiilden önce gelir: {ხშირად დავრბივარ}.
+anlat: “Haftada iki kez” için iki sözcük gerekir: {კვირაში ორჯერ}: {კვირაში} haftada, {ორჯერ} iki kez.
+yanlis: {კვირა ორჯერ ვცურავ.}|{კვირაში ორჯერ ვცურავ.}|“Haftada”: {-ში}
+soz: ხშირად = sık sık
+soz: იშვიათად = seyrek, nadiren
+soz: არასოდეს = hiçbir zaman, asla
+soz: ვცურავ = yüzüyorum
+soz: ვიძინებ = uykuya dalıyorum, yatıyorum
+soz: გაზიანი წყალი = gazlı içecek
+soz: ჩიფსი = cips
+soz: სეირნობს = geziniyor, yürüyüş yapıyor
+soz: ჯანმრთელობა = sağlık
+orn: ბაბუა ყოველ საღამოს სეირნობს. = Dedem her akşam yürüyüş yapar.
+orn: კვირაში სამჯერ ვცურავ. = Haftada üç kez yüzüyorum.
+orn: გაზიან წყალს იშვიათად ვსვამ. = Gazlı içeceği seyrek içerim.
+orn: ჯანმრთელობა ფულზე ძვირია. = Sağlık paradan değerlidir.
+kon: ექიმი: რამდენჯერ ვარჯიშობთ კვირაში? = Haftada kaç kez egzersiz yapıyorsunuz?
+kon: გურამი: შვიდჯერ. = Yedi kez.
+kon: ექიმი: შესანიშნავია! რას აკეთებთ? = Harika! Ne yapıyorsunuz?
+kon: გურამი: ყოველ დილით ჩემს ძაღლს დავსდევ. = Her sabah köpeğimin peşinden koşuyorum.
+kon: ექიმი: და რატომ? = Neden peki?
+kon: გურამი: ჩემს წინდას იპარავს! = Çorabımı çalıyor!
+kon: ექიმი: კარგი მწვრთნელი გყავთ! = İyi bir antrenörünüz var!
+soz: რამდენჯერ = kaç kez
+soz: დავსდევ = peşinden koşuyorum
+soz: იპარავს = çalıyor (hırsızlık)
+soz: წინდა = çorap
+[dene]
+sec|“Haftada iki kez” hangisidir?|{კვირაში ორჯერ}|{ორ კვირაში};{კვირა მეორე};{ორი კვირა}|{კვირაში} + {ორჯერ}
+sec|Guramʼın “antrenörü” kim?|köpeği|doktoru;karısı;komşusu|{კარგი მწვრთნელი გყავთ!}
+[test]
+esle|Sıklığı eşleştir.|{ყოველთვის}=her zaman;{ხშირად}=sık sık;{ზოგჯერ}=bazen;{არასოდეს}=hiçbir zaman||Çoktan aza doğru
+sirala|“Haftada üç kez yüzüyorum.”|{მე კვირაში სამჯერ ვცურავ.}|{სამი}|“Kez”: {-ჯერ}
+dinle|{ჯანმრთელობა ფულზე ძვირია.}|Sağlık paradan değerlidir.|Sağlıklı yiyecek pahalıdır.;Doktor çok para istedi.;Parayla sağlık alınır.|{ჯანმრთელობა} sağlık demektir.
+
+@ 2
+tablo: İstek: kim yapsın?|Kişi;içmek;gitmek|{მე};{დავლიო};{წავიდე}|{შენ};{დალიო};{წახვიდე}|{ის};{დალიოს};{წავიდეს}|{ჩვენ};{დავლიოთ};{წავიდეთ}|{თქვენ};{დალიოთ};{წახვიდეთ}|{ისინი};{დალიონ};{წავიდნენ}
+anlat: “-mek için” derken de bu biçim gelir, başına {რომ}: {ადრე ვდგები, რომ ვივარჯიშო.} Egzersiz yapmak için erken kalkıyorum.
+yanlis: {მინდა, რომ ლუკა წიგნი წაიკითხოს.}|{მინდა, რომ ლუკამ წიგნი წაიკითხოს.}|Nesne alan fiilde yapan {-მ} alır.
+yanlis: {მინდა, რომ ის წავა.}|{მინდა, რომ ის წავიდეს.}|İstekte gelecek değil, istek biçimi: {წავიდეს}
+soz: ვივარჯიშო = egzersiz yapayım
+soz: დავისვენო = dinleneyim
+soz: გამოვჯანმრთელდე = iyileşeyim
+soz: ისწავლოს = öğrensin
+soz: მოუსმინოს = dinlesin
+soz: დაეხმაროს = yardım etsin
+soz: დამშვიდდეს = sakinleşsin
+orn: ადრე ვდგები, რომ ვივარჯიშო. = Egzersiz yapmak için erken kalkıyorum.
+orn: ექიმს უნდა, რომ ბაბუამ მეტი წყალი დალიოს. = Doktor dedemin daha çok su içmesini istiyor.
+orn: გთხოვ, უთხარი ზურას, რომ ჩუმად ითამაშოს. = Lütfen Zuraʼya söyle, sessizce oynasın.
+orn: მოდი, ცოტა გავისეირნოთ. = Haydi biraz gezinelim.
+soz: ჩუმად = sessizce
+soz: გავისეირნოთ = gezinelim
+kon: დედა: მინდა, რომ ზურამ ბოსტნეული ჭამოს. = Zuraʼnın sebze yemesini istiyorum.
+kon: ლუკა: და ზურას უნდა, რომ ბოსტნეულმა ნაყინი ჭამოს. = Zura da sebzelerin dondurma yemesini istiyor.
+kon: დედა: ზურა, ერთი სტაფილო! = Zura, bir havuç!
+kon: ზურა: კურდღელმა ჭამოს! = Tavşan yesin!
+kon: დედა: კურდღელი ამიტომ სწრაფად დარბის. = Tavşan bu yüzden hızlı koşuyor.
+kon: ზურა: მაშინ ორი სტაფილო! = O zaman iki havuç!
+soz: სტაფილო = havuç|foto/1f955
+soz: კურდღელი = tavşan|foto/1f407
+soz: დარბის = koşuyor
+[dene]
+sec|Boşluğa ne gelir? {მინდა, რომ ნინო___ იმღეროს.}|{მ}|{ს};{თი};{ზე}|Yapan {-მ} alır.
+sec|Zura neden fikrini değiştirdi?|Hızlı koşmak istiyor.|Annesi kızdı.;Dondurma bitti.;Havucu sevdi.|{კურდღელი სწრაფად დარბის}
+[test]
+sirala|“Haydi biraz gezinelim.”|{მოდი, ცოტა გავისეირნოთ.}|{გავისეირნებთ}|Öneri: istek biçimi
+esle|Kişiyi biçimle eşleştir.|{მე}={დავლიო};{შენ}={დალიო};{ის}={დალიოს};{ისინი}={დალიონ}||İçeyim, içesin, içsin, içsinler
+sec|“Gitsin” hangisidir?|{წავიდეს}|{წავიდნენ};{წავა};{წავიდე}|O: {წავიდეს}
+
+@ 3
+tablo: Zorunlu mu, olabilir mi?|Anlam;Kalıp;Örnek|-meli;{უნდა};{უნდა დავიძინო}|-memeli;{არ უნდა};{არ უნდა იყვირო}|izin;{შეიძლება};{შეიძლება შემოვიდე?}|olasılık;{შეიძლება};{შეიძლება მოვიდეს}|yasak;{არ შეიძლება};{შესვლა არ შეიძლება}
+anlat: {საჭიროა} “gerekli”, {აუცილებელია} “şart” demektir. İkisi de {რომ} ya da iş adıyla gelir: {დასვენება საჭიროა} Dinlenmek gerekli.
+yanlis: {ლუკა უნდა ჭამოს.}|{ლუკამ უნდა ჭამოს.}|Yemek nesne alan fiildir: yapan {-მ}
+yanlis: {უნდა დავიძინებ.}|{უნდა დავიძინო.}|{უნდა} ardından istek biçimi
+soz: შესვლა = giriş, girme
+soz: ყვირილი = bağırma
+soz: დასვენება = dinlenme
+soz: აუცილებელია = şarttır
+soz: აკრძალულია = yasaktır
+soz: ნებართვა = izin
+soz: შედეგი = sonuç
+orn: ბიბლიოთეკაში ყვირილი არ შეიძლება. = Kütüphanede bağırmak yasaktır.
+orn: ბავშვებმა ხელები უნდა დაიბანონ. = Çocuklar ellerini yıkamalı.
+orn: შეიძლება ხვალ ვერ მოვიდე. = Yarın gelemeyebilirim.
+orn: დასვენება ისეთივე საჭიროა, როგორც ვარჯიში. = Dinlenmek de egzersiz kadar gereklidir.
+soz: დაიბანონ = yıkasınlar (kendi ellerini)
+kon: მცველი: ბატონო, აუზში სირბილი არ შეიძლება! = Beyefendi, havuzda koşmak yasak!
+kon: ვანო: მაპატიეთ. = Özür dilerim.
+kon: მცველი: ჭამაც არ შეიძლება. = Yemek de yasak.
+kon: ვანო: კარგი. = Tamam.
+kon: მცველი: ქუდი უნდა გეხუროთ. = Başınızda bone olmalı.
+kon: ვანო: მახურავს! = Var ya!
+kon: მცველი: ეს კოვბოის ქუდია! = O kovboy şapkası!
+kon: ვანო: ცურვა მაინც შეიძლება? = Bari yüzmek serbest mi?
+soz: აუზი = havuz
+soz: მცველი = bekçi, görevli
+[dene]
+sec|“Koşmak yasaktır.” hangisidir?|{სირბილი არ შეიძლება.}|{სირბილი უნდა.};{სირბილი შეიძლება.};{სირბილი საჭიროა.}|{არ შეიძლება} yasak
+sec|Vanoʼnun başında ne var?|kovboy şapkası|yüzme bonesi;havlu;hiçbir şey|{ეს კოვბოის ქუდია!}
+[test]
+sirala|“Çocuklar ellerini yıkamalı.”|{ბავშვებმა ხელები უნდა დაიბანონ.}|{ბავშვები}|Yapan {-მა} alır.
+esle|Tabelayı yerle eşleştir.|{სირბილი არ შეიძლება}={აუზი};{ყვირილი არ შეიძლება}={ბიბლიოთეკა};{ცხოველებს ნუ აჭმევთ}={ზოოპარკი};{შესვლა მხოლოდ ბილეთით}={კინო}||Hangi tabela nerede?
+sec|{შეიძლება მოვიდეს} burada ne anlatır?|olasılık|yasak;zorunluluk;emir|“Gelebilir, belki gelir”
+
+@ 4
+tablo: Antrenörün emirleri|Emir (siz);Türkçe|{ადექით!};kalkın!|{დაჯექით!};oturun!|{ხელები ზევით!};eller yukarı!|{ღრმად ისუნთქეთ!};derin nefes alın!|{ერთი წუთი შეისვენეთ!};bir dakika dinlenin!
+anlat: Bedenin parçaları ağrıyorsa {მტკივა} (ağrıyor bana): {ფეხი მტკივა}. Antrenmanda abartma! Ağrı varsa dur ve bir büyüğe söyle.
+yanlis: {მე ფეხი ვტკივარ.}|{ფეხი მტკივა.}|Ağrıyan yer özne gibi durur: {მტკივა} “bana ağrıyor”
+soz: ღრმად = derin derin
+soz: ისუნთქეთ! = nefes alın!
+soz: შეისვენეთ! = ara verin, dinlenin!
+soz: კუნთი = kas
+soz: მუხლი = diz
+soz: გუნდი = takım
+soz: კალათბურთი = basketbol|foto/1f3c0
+soz: ჩემპიონი = şampiyon
+orn: ღრმად ისუნთქეთ და ნელა დაჯექით. = Derin nefes alın ve yavaşça oturun.
+orn: ჩვენი გუნდი კალათბურთში ჩემპიონია. = Bizim takım basketbolda şampiyon.
+orn: ვარჯიშის მერე კუნთები მტკივა. = Egzersizden sonra kaslarım ağrıyor.
+orn: თუ მუხლი გტკივა, შეისვენე. = Dizin ağrıyorsa ara ver.
+soz: გტკივა = ağrıyor (senin)
+kon: მწვრთნელი: მარცხენა ფეხი ზევით! = Sol ayak yukarı!
+kon: ჯგუფი: ერთი, ორი! = Bir, iki!
+kon: მწვრთნელი: მარჯვენა ფეხი ზევით! = Sağ ayak yukarı!
+kon: ჯგუფი: სამი, ოთხი! = Üç, dört!
+kon: მწვრთნელი: ახლა ორივე ფეხი ერთად ზევით! = Şimdi iki ayak birden yukarı!
+kon: ლუკა: და მე სად დავდგე?! = Peki ben neyin üstünde durayım?!
+kon: მწვრთნელი: კარგი კითხვაა. ხუთი წუთი შეისვენეთ! = İyi soru. Beş dakika ara verin!
+soz: ჯგუფი = grup
+soz: დავდგე = durayım (ayakta)
+[dene]
+sec|Antrenörün son isteği neden olanaksız?|Ayakta durulacak ayak kalmıyor.|Salon küçük.;Müzik yok.;Luka yorgun.|{ორივე ფეხი ერთად ზევით!}
+sec|“Dizim ağrıyor.” hangisidir?|{მუხლი მტკივა.}|{მუხლი გტკივა.};{მუხლი ვტკივა.};{მუხლს აქვს.}|{მ-ტკივა} bana ağrıyor
+[test]
+esle|Emri Türkçesiyle eşleştir.|{ადექით!}=kalkın!;{დაჯექით!}=oturun!;{შეისვენეთ!}=ara verin!;{ისუნთქეთ!}=nefes alın!||Antrenmanın dört emri
+sirala|“Derin nefes alın ve yavaşça oturun.”|{ღრმად ისუნთქეთ და ნელა დაჯექით.}|{ადექით}|{ნელა} yavaşça
+dinle|{ჩვენი გუნდი ჩემპიონია!}|Bizim takım şampiyon!|Bizim takım yenildi!;Takımımız kaç kişi?;Takım yarın oynuyor!|{გუნდი} takım demektir.
+
+@ 5
+tablo: Öğüt kalıpları|Güç;Kalıp;Örnek|yumuşak;{სცადე ...};{სცადე ჩაი!}|orta;{სჯობს ...};{სჯობს დაიძინო.}|güçlü;{უნდა ...};{უნდა დაიძინო.}|soru;{იქნებ ...?};{იქნებ დაიძინო?}
+anlat: {სჯობს} ardından istek biçimi gelir: {სჯობს სახლში დარჩე.} Evde kalsan daha iyi olur. Kibar öğüt için birebirdir.
+yanlis: {სჯობს დაიძინებ.}|{სჯობს დაიძინო.}|{სჯობს} ardından istek biçimi
+oku: პატივცემულო ჟურნალო! ჩემი ძმა მთელი დღე ტელეფონს უყურებს. = Sayın dergi! Erkek kardeşim bütün gün telefona bakıyor.
+oku: სადილზეც, ეზოშიც, აბაზანაშიც! რა უნდა ვქნა? ნინო = Yemekte de, bahçede de, banyoda da! Ne yapmalıyım? Nino
+oku: პასუხი: ძვირფასო ნინო! სჯობს, ერთად ითამაშოთ. = Yanıt: Sevgili Nino! Birlikte oynasanız daha iyi olur.
+oku: სცადე: საღამოს ყველამ ტელეფონი კალათაში უნდა ჩადოს. = Şunu dene: Akşam herkes telefonunu bir sepete koymalı.
+oku: ერთი კვირის შემდეგ: შესანიშნავი რჩევა იყო! = Bir hafta sonra: Harika bir öğüttü!
+oku: ახლა ჩემი ძმა მთელი დღე კალათას უყურებს. = Şimdi kardeşim bütün gün sepete bakıyor.
+oku: მაგრამ გუშინ შახმატი ვითამაშეთ და მან მოიგო! = Ama dün satranç oynadık ve o kazandı!
+soz: უყურებს = bakıyor, izliyor
+soz: ჩადოს = içine koysun
+soz: კალათა = sepet
+soz: შახმატი = satranç
+soz: მოიგო = kazandı
+soz: აბაზანა = banyo
+soz: რა ვქნა? = ne yapayım?
+orn: სჯობს, ცოტა დაისვენო. = Biraz dinlensen iyi olur.
+orn: სცადე, ადრე დაიძინო! = Erken uyumayı dene!
+[dene]
+sec|Dergi ne öneriyor?|telefonları sepete koymayı|telefonu atmayı;televizyon izlemeyi;doktora gitmeyi|{ტელეფონი კალათაში უნდა ჩადოს}
+sec|En yumuşak öğüt hangisi?|{იქნებ დაისვენო?}|{უნდა დაისვენო.};{დაისვენე!};{აუცილებელია დაისვენო.}|{იქნებ} belki
+[test]
+sirala|“Biraz dinlensen iyi olur.”|{სჯობს, ცოტა დაისვენო.}|{დაისვენებ}|{სჯობს} + istek biçimi
+sec|Kardeşi şimdi neye bakıyor?|sepete|telefona;kitaba;pencereye|{მთელი დღე კალათას უყურებს}
+dinle|{რა უნდა ვქნა?}|Ne yapmalıyım?|Ne yaptın?;Nereye gitmeliyim?;Ne istiyorsun?|{ვქნა} yapayım
+
+@ 6
+tablo: Suyun hâlleri|Gürcüce;Türkçe|{ცივი};soğuk|{თბილი};ılık|{ცხელი};sıcak|{გაზიანი};gazlı|{უგაზო};gazsız|{მლაშე};tuzlu
+anlat: Kaplıca ve su kaynağı adları Gürcistan haritasında sık görülür. {წყალტუბო} kaplıcasının adında {წყალი} (su) sözcüğünü hemen görürsün.
+yanlis: {წყალი გაზი არ მინდა.}|{უგაზო წყალი მინდა.}|“Gazsız”: {უ-…-ო}
+soz: უგაზო = gazsız
+soz: გაზიანი = gazlı
+soz: კურორტი = kaplıca ya da tatil beldesi
+soz: სუფთა = temiz
+soz: ტყე = orman|foto/1f332
+soz: ვაგონი = vagon
+soz: ვიწრო = dar
+orn: უგაზო წყალი, თუ შეიძლება. = Gazsız su lütfen.
+orn: ბორჯომში ჰაერი ძალიან სუფთაა. = Borcomiʼde hava çok temiz.
+orn: პატარა მატარებელი მთაში ნელა ადის. = Küçük tren dağa yavaşça çıkıyor.
+orn: კურორტზე ათი დღე დავრჩით. = Kaplıca beldesinde on gün kaldık.
+soz: დავრჩით = kaldık
+kon: დედა: ლუკა, კიდევ ერთი ჭიქა ბორჯომი? = Luka, bir bardak Borcomi daha?
+kon: ლუკა: არა, გმადლობ! სჯობს, მამამ დალიოს. = Hayır, sağ ol! Babam içse daha iyi olur.
+kon: მამა: მე უკვე სამი დავლიე. = Ben üç bardak içtim bile.
+kon: ლუკა: და როგორ ხარ? = Nasılsın peki?
+kon: მამა: შესანიშნავად! ძალიან ... ჯანსაღად. = Harika! Çok ... sağlıklı.
+kon: დედა: მაშინ მეოთხეც დალიე! = O zaman dördüncüyü de iç!
+kon: მამა: ლუკა, გავიქცეთ! = Luka, kaçalım!
+soz: გავიქცეთ! = kaçalım!
+soz: კიდევ = daha, bir ... daha
+kultur: Borcomi ile dağdaki Bakuriani arasında 1902ʼde dar hatlı bir demir yolu açıldı. Ormanların arasından yavaşça çıkan küçük trenine {კუკუშკა} denir. Sefer 2020ʼde durdu, hat sonra onarıldı; gitmeden önce çalışıp çalışmadığına bak.
+[dene]
+sec|“Gazsız su” hangisidir?|{უგაზო წყალი}|{გაზიანი წყალი};{გაზის წყალი};{უგაზი წყალი}|{უ-…-ო}
+sec|{კუკუშკა} nedir?|dar hatlı küçük bir tren|bir su markası;bir kuş;bir kaplıca|Kültür kutusunda anlatıldı.
+[test]
+esle|Karşıtını bul.|{გაზიანი}={უგაზო};{ცივი}={ცხელი};{სუფთა}={ჭუჭყიანი};{ვიწრო}={განიერი}||{ჭუჭყიანი} kirli demektir.
+sirala|“Küçük tren dağa yavaşça çıkıyor.”|{პატარა მატარებელი მთაში ნელა ადის.}|{ჩადის}|Yukarı: {ა-}
+dinle|{ბორჯომში ჰაერი სუფთაა.}|Borcomiʼde hava temiz.|Borcomiʼde hava soğuk.;Borcomiʼde su ılık.;Borcomi çok uzak.|{ჰაერი} hava demektir.
+
+@ 7|Dinleme|Radyoda sağlık saati
+anlat: Radyoda Doktor Natia dinleyicilerin sorularını yanıtlıyor. Dinle ve yaz: Kim ne soruyor, doktor ne öneriyor?
+anlat: Dikkat: Bu bir dil dersi. Kendi sağlığınla ilgili sorularını doktoruna sorarsın.
+kon: წამყვანი: გამარჯობა! ჩვენთან არის ნათია. პირველი კითხვა! = Merhaba! Konuğumuz Natia. İlk soru!
+kon: მაია: დილით ყოველთვის მეძინება. რა ვქნა? = Sabahları hep uykum geliyor. Ne yapayım?
+kon: ნათია: რომელ საათზე იძინებთ? = Saat kaçta yatıyorsunuz?
+kon: მაია: ორ საათზე. = İkide.
+kon: ნათია: სჯობს, ათზე დაიძინოთ. შემდეგი! = Onda yatsanız daha iyi olur. Sıradaki!
+kon: ილია: მე ათ საათზე ვიძინებ, მაგრამ მეზობელი მამალი ოთხზე ყივის! = Ben onda yatıyorum ama komşunun horozu dörtte ötüyor!
+kon: ნათია: მაშინ მამალმაც ათზე უნდა დაიძინოს! = O zaman horoz da onda yatmalı!
+kon: წამყვანი: მამალს ვინ ეტყვის? = Horoza kim söyleyecek?
+soz: მეძინება = uykum geliyor
+soz: მამალი = horoz|foto/1f413
+soz: ყივის = ötüyor (horoz)
+soz: ეტყვის = (ona) söyleyecek
+soz: მსმენელი = dinleyici
+soz: რადიო = radyo|foto/1f4fb
+tablo: “Bana ...” duyguları|Gürcüce;Türkçe|{მეძინება};uykum geliyor|{მშია};açım|{მწყურია};susadım|{მცივა};üşüyorum|{მცხელა};sıcakladım|{მეშინია};korkuyorum
+anlat: Bu fiillerin hepsi {მ-} ile başlar: “bana uyku geliyor” gibi. Sana sorarken {გ-}: {გშია? გწყურია? გცივა?}
+yanlis: {მე ვშივარ.}|{მშია.}|“Bana açlık var”: {მ-}
+orn: თუ გცივა, ფანჯარას დავხურავ. = Üşüyorsan pencereyi kapatırım.
+orn: გვიანია, მეძინება. = Geç oldu, uykum geliyor.
+anlat: Konuşma görevi: Radyo oyunu oynayın. Biri komik bir sorun anlatsın, öteki {სჯობს / უნდა / სცადე} ile öğüt versin.
+[dene]
+sec|Maia neden sabahları uykulu?|Saat ikide yatıyor.|Horoz ötüyor.;Çok çalışıyor.;Hasta.|{ორ საათზე.}
+sec|İliaʼnın sorunu ne?|komşunun horozu|çalar saati;radyosu;köpeği|{მეზობელი მამალი ოთხზე ყივის}
+dinle|{გვიანია, მეძინება.}|Geç oldu, uykum geliyor.|Geç kaldım, koşuyorum.;Erken, daha uyuyacağım.;Uyuyamıyorum.|{მეძინება} uykum geliyor
+sirala|“Üşüyorsan pencereyi kapatırım.”|{თუ გცივა, ფანჯარას დავხურავ.}|{მცივა}|Sana: {გ-ცივა}
+yaz|“Horoz” sözcüğünü Gürcüce yaz.|{მამალი}||{მა-მა-ლი}
+[test]
+sec|Doktor Maiaʼya ne öneriyor?|saat onda yatmasını|kahve içmesini;daha geç kalkmasını;ilaç almasını|{ათზე დაიძინოთ}
+esle|“Bana ...” sözlerini eşleştir.|{მშია}=açım;{მწყურია}=susadım;{მცივა}=üşüyorum;{მცხელა}=sıcakladım||Hepsi {მ-} ile başlar.
+dinle|{რომელ საათზე იძინებთ?}|Saat kaçta yatıyorsunuz?|Saat kaçta kalkıyorsunuz?;Saat kaç?;Kaç saat uyudunuz?|{იძინებთ} yatıyorsunuz
+sirala|“Horoz da onda yatmalı!”|{მამალმაც ათ საათზე უნდა დაიძინოს!}|{დაიძინებს}|{უნდა} + istek biçimi
+yaz|“Uyku” sözcüğünü Gürcüce yaz.|{ძილი}||{ძი-ლი}
+sec|Susayan biri ne der?|{მწყურია.}|{მშია.};{მცივა.};{მეძინება.}|{წყალი} – {მწყურია}
+sec|{გშია?} ne demektir?|Aç mısın?|Üşüyor musun?;Yorgun musun?;Nerelisin?|{გ-} sana
+sec|Sunucunun son sorusu neden komik?|Horoz söz dinlemez.|Horoz uyuyor.;Saat geç.;Radyo bozuk.|{მამალს ვინ ეტყვის?}
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özeti oku. Sonra ayağa kalk, iki dakika Gürcüce komutlarla egzersiz yap: söyle ve yap!
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Sıklık;{კვირაში ორჯერ}|İstek;{მინდა, რომ წავიდეს}|-meli;{უნდა დავიძინო}|Yasak;{სირბილი არ შეიძლება}|Öğüt;{სჯობს დაისვენო}|Duyum;{მშია, მცივა, მეძინება}
+anlat: Türkçe “yapmalıyım, yapmam gerek, yapmam lazım” der; Gürcüce hepsini {უნდა გავაკეთო} ile karşılar. Zorunluluk çok güçlüyse {აუცილებლად} (mutlaka) ekle: {აუცილებლად უნდა მოხვიდე!}
+orn: აუცილებლად უნდა მოხვიდე! = Mutlaka gelmelisin!
+orn: რაც უფრო მეტს ვვარჯიშობ, მით უფრო მშია. = Ne kadar çok egzersiz yaparsam o kadar acıkıyorum.
+orn: ექიმმა მითხრა, რომ მეტი უნდა ვიარო. = Doktor bana daha çok yürümem gerektiğini söyledi.
+soz: აუცილებლად = mutlaka
+soz: მოხვიდე = gelesin
+soz: ვიარო = yürüyeyim
+kultur: Gürcücede aksırana {იცოცხლე!} (yaşa!) denir. Türkçedeki “Çok yaşa!” ile aynı dilektir. Yanıtı da {გმადლობ} ya da {შენც!} (sen de!) olur.
+oku: გრიშას ახალი ცხოვრება = Grişaʼnın yeni yaşamı
+oku: გრიშამ გადაწყვიტა, რომ ყოველ დილით უნდა ირბინოს. = Grişa her sabah koşması gerektiğine karar verdi.
+oku: პირველ დღეს ხუთი წუთი ირბინა და ერთი საათი ისვენებდა. = İlk gün beş dakika koştu ve bir saat dinlendi.
+oku: მეორე დღეს ვანოს ბატი დაედევნა. = İkinci gün Vanoʼnun kazı onu kovaladı.
+oku: გრიშამ მთელი სოფელი ათ წუთში გაირბინა! = Grişa bütün köyü on dakikada koşup geçti!
+oku: ექიმმა უთხრა: „შესანიშნავია! ეს როგორ შეძელით?“ = Doktor ona “Harika! Bunu nasıl başardınız?” dedi.
+oku: „კარგი მწვრთნელი მყავს“, უპასუხა გრიშამ. „თეთრია, და ძალიან მკაცრი“. = “İyi bir antrenörüm var” diye yanıtladı Grişa. “Beyaz ve çok sert.”
+soz: გადაწყვიტა = karar verdi
+soz: ირბინოს = koşsun
+soz: დაედევნა = peşine düştü, kovaladı
+soz: შეძელით = başardınız
+soz: მკაცრი = sert, katı
+yanlis: {გრიშა უნდა ირბინოს.}|{გრიშამ უნდა ირბინოს.}|Bu fiilde yapan {-მ} alır.
+anlat: Yazma görevi: Kendine haftalık bir sağlık planı yaz. Yedi gün, yedi cümle; en az üç {უნდა} ve bir {სჯობს} kullan.
+[dene]
+sec|Grişaʼnın “antrenörü” kim?|Vanoʼnun kazı|doktoru;Vano;bir öğretmen|{თეთრია, და ძალიან მკაცრი}
+sec|“Mutlaka gelmelisin!” hangisidir?|{აუცილებლად უნდა მოხვიდე!}|{შეიძლება მოხვიდე!};{აუცილებლად მოხვედი!};{სჯობს მოხვიდე!}|{აუცილებლად} mutlaka
+sirala|“Doktor daha çok yürümem gerektiğini söyledi.”|{ექიმმა თქვა, რომ მეტი უნდა ვიარო.}|{ვივლი}|{უნდა} + istek biçimi
+yaz|“Koşma, koşu” sözcüğünü Gürcüce yaz.|{სირბილი}||{სირ-ბი-ლი}
+dinle|{იცოცხლე!}|Çok yaşa!|Güle güle!;Afiyet olsun!;İyi geceler!|Aksırana söylenir.
+[test]
+sec|Grişa ikinci gün neden hızlı koştu?|Kaz onu kovaladı.|Doktor izliyordu.;Yağmur yağdı.;Yarış vardı.|{ვანოს ბატი დაედევნა}
+sirala|“Mutlaka su içmelisin.”|{აუცილებლად უნდა დალიო წყალი.}|{დალევ}|{უნდა} + istek biçimi
+dinle|{აქ ყვირილი არ შეიძლება.}|Burada bağırmak yasak.|Burada koşmak yasak.;Burada bağırabilirsin.;Kim bağırıyor?|{ყვირილი} bağırma
+sec|Boşluğa ne gelir? {ბავშვ___ უნდა დაიძინოს.}|{მა}|{ს};{ი};{ის}|Yapan {-მა} alır.
+yaz|“Su” sözcüğünü Gürcüce yaz.|{წყალი}||{წყა-ლი}
+sec|Boşluğa ne gelir? {სჯობს, სახლში ___.} (kalasın)|{დარჩე}|{დარჩები};{დარჩი};{რჩები}|{სჯობს} + istek biçimi
+esle|Sorunu öğütle eşleştir.|{მეძინება}={ადრე დაიძინე};{მწყურია}={წყალი დალიე};{მცივა}={ქურთუკი ჩაიცვი};{დავიღალე}={დაისვენე}||{ქურთუკი} mont demektir.
+sec|{იშვიათად} ne demektir?|seyrek|sık sık;her zaman;hemen|Karşıtı: {ხშირად}
+
+@@
+sec|Boşluğa ne gelir? {უნდა ადრე ___.} (kalkayım)|{ავდგე}|{ავდგები};{ვდგები};{ავდექი}|{უნდა} + istek biçimi
+dinle|{კვირაში ორჯერ ვვარჯიშობ.}|Haftada iki kez egzersiz yapıyorum.|İki haftada bir yüzüyorum.;Pazar günleri dinleniyorum.;İki hafta egzersiz yaptım.|{ორჯერ} iki kez
+sirala|“Burada koşmak yasaktır.”|{აქ სირბილი არ შეიძლება.}|{ვირბინო}|İş adı + {არ შეიძლება}
+sec|{მცხელა} ne demektir?|sıcakladım|üşüyorum;açım;korkuyorum|Karşıtı: {მცივა}
+yaz|“Alışkanlık” sözcüğünü Gürcüce yaz.|{ჩვევა}||{ჩვე-ვა}

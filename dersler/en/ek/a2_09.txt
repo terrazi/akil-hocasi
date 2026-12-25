@@ -1,0 +1,265 @@
+@ 1
+tablo: Üç basamak|Sıfat;Daha;En|{cheap};{cheaper};{the cheapest}|{big};{bigger};{the biggest}|{heavy};{heavier};{the heaviest}|{useful};{more useful};{the most useful}|{good};{better};{the best}|{bad};{worse};{the worst}
+anlat: “En”den sonra bir yer ya da grup gelir: yerler {in} ile ({the tallest building in Leeds}), gruplar {of} ile ({the youngest of the three}).
+anlat: Azlık için {less} ve {the least}: {less expensive} daha az pahalı, {the least expensive} en az pahalı.
+yanlis: {the most cheapest shop}|{the cheapest shop}|{most} ile {-est} birlikte kullanılmaz.
+yanlis: {She is the taller girl in the class.}|{She is the tallest girl in the class.}|Üç ve üstü arasında {-est}
+soz: useful = kullanışlı, yararlı
+soz: heavy = ağır
+soz: light = hafif; açık (renk)
+soz: the least = en az
+soz: less = daha az
+soz: building = bina
+soz: narrow = dar
+soz: wide = geniş
+orn: It's the heaviest suitcase in the world! = Dünyanın en ağır bavulu!
+orn: Lily is the youngest of the three. = Lily üçünün en küçüğü.
+orn: This is the least expensive ticket. = Bu, en az pahalı bilet.
+orn: What's the most useful thing in your bag? = Çantandaki en kullanışlı şey ne?
+kon: Leo: I've got the worst memory in the family. = Ailede belleği en kötü olan benim.
+kon: Mia: No, Dad has. He forgot my birthday. = Hayır, babam. Doğum günümü unuttu.
+kon: Leo: Mum forgot HER birthday! = Annem KENDİ doğum gününü unuttu!
+kon: Mia: OK, who's the best at remembering things? = Peki, bir şeyleri en iyi anımsayan kim?
+kon: Leo: The dog. He never forgets dinner. = Köpek. Akşam yemeğini hiç unutmaz.
+soz: memory = bellek, hafıza
+[dene]
+sec|{the ___ building in the city}|{tallest}|{taller};{most tall};{most tallest}|Kısa sıfat + {-est}
+sec|{the youngest ___ the three}|{of}|{in};{from};{at}|Grup için {of}
+[test]
+esle|Sıfatı “en” biçimiyle eşleştir.|{good}={the best};{bad}={the worst};{heavy}={the heaviest};{useful}={the most useful}||Üç ayrı kural
+sirala|“Bu, dünyanın en ağır bavulu!”|{It's the heaviest suitcase in the world.}|{most}|Yer için {in}
+dinle|{This is the least expensive ticket.}|Bu, en az pahalı bilet.|Bu, en pahalı bilet.;Bu, son bilet.;Bu bilet daha pahalı.|{The least} en az
+
+@ 2
+tablo: Aynı düşünce, dört yol|Cümle;Türkçe|{A is older than B.};A Bʼden büyük|{B is younger than A.};B Aʼdan küçük|{B isn't as old as A.};B, A kadar büyük değil|{They're the same age.};Aynı yaştalar
+anlat: {The same ... as} “aynı”: {Your phone is the same as mine.} Telefonun benimkiyle aynı. Karşıtı {different from}: {It's different from mine.}
+anlat: Farkı ölçmek için: {much bigger} çok daha büyük, {a bit bigger} biraz daha büyük, {twice as big} iki katı büyük.
+yanlis: {My bag is as heavy than yours.}|{My bag is as heavy as yours.}|{as ... as} çift gezer.
+yanlis: {very cheaper}|{much cheaper}|“Çok daha” için {much}
+soz: the same as = ile aynı
+soz: different from = -den farklı
+soz: much cheaper = çok daha ucuz
+soz: a bit longer = biraz daha uzun
+soz: twice as big as = -in iki katı büyük
+soz: yours = seninki
+soz: mine = benimki
+orn: This shop is much cheaper than that one. = Bu dükkân ötekinden çok daha ucuz.
+orn: Your coat is the same as mine! = Paltonun aynısı bende var!
+orn: The new sofa is twice as big as the old one. = Yeni kanepe eskisinin iki katı.
+orn: English food is different from Turkish food. = İngiliz yemeği Türk yemeğinden farklıdır.
+soz: sofa = kanepe|foto/1f6cb
+kon: Zoe: Mum, my feet are as big as yours now! = Anne, ayaklarım artık seninkiler kadar büyük!
+kon: Mum: Really? = Gerçekten mi?
+kon: Zoe: Yes. So I can wear your new red shoes. = Evet. Yani yeni kırmızı ayakkabılarını giyebilirim.
+kon: Mum: No, you can't. = Hayır, giyemezsin.
+kon: Zoe: Why not? = Neden?
+kon: Mum: Your feet are the same as mine, but your money isn't! = Ayakların benimkiyle aynı ama paran değil!
+[dene]
+sec|{This bag is as good ___ that one.}|{as}|{than};{like};{so}|{as ... as}
+sec|“Çok daha ucuz” hangisidir?|{much cheaper}|{very cheaper};{more cheaper};{most cheap}|{much} + {-er}
+[test]
+sirala|“Paltonun aynısı bende var!”|{Your coat is the same as mine.}|{than}|{the same as}
+esle|Cümleyi anlamıyla eşleştir.|{much bigger}=çok daha büyük;{a bit bigger}=biraz daha büyük;{twice as big}=iki katı büyük;{not as big}=o kadar büyük değil||Farkı ölç!
+sec|{Tom isn't as tall as Ben.} ne demektir?|Ben daha uzun.|Tom daha uzun.;Boyları aynı.;İkisi de kısa.|{not as ... as}: o kadar değil
+
+@ 3
+tablo: İade masasında|Sorun;İngilizcesi|küçük geldi;{It's too small.}|bozuk çıktı;{It's broken.}|rengi yanlış;{It's the wrong colour.}|parçası eksik;{There's a piece missing.}|fikrim değişti;{I've changed my mind.}
+anlat: Kibar istek için {Could I ...?} (alabilir miyim, yapabilir miyim?): {Could I have a refund, please?} Paramı geri alabilir miyim?
+yanlis: {I want my money!}|{Could I have a refund, please?}|Kibar istek daha çabuk sonuç verir.
+yanlis: {It doesn't fits.}|{It doesn't fit.}|{doesn't} ardından yalın fiil
+soz: broken = kırık, bozuk
+soz: missing = eksik; kayıp
+soz: Could I have ...? = ... alabilir miyim?
+soz: fitting room = deneme kabini
+soz: sale = indirim; satış
+soz: cash = nakit para
+soz: card = kart
+soz: try on = üstünde denemek
+orn: Could I try this on, please? = Bunu üstümde deneyebilir miyim lütfen?
+orn: The fitting rooms are on the left. = Deneme kabinleri solda.
+orn: Do you want to pay by card or in cash? = Kartla mı, nakit mi ödemek istersiniz?
+orn: It was half price in the sale. = İndirimde yarı fiyatınaydı.
+soz: half price = yarı fiyatına
+kon: Betty: I'd like to return this umbrella. = Bu şemsiyeyi geri vermek istiyorum.
+kon: Assistant: Is it broken? = Bozuk mu?
+kon: Betty: No. But it hasn't rained since I bought it! = Hayır. Ama aldığımdan beri hiç yağmur yağmadı!
+kon: Assistant: Madam, that's good news! = Hanımefendi, bu iyi haber!
+kon: Betty: Not for my garden. = Bahçem için değil.
+kon: Assistant: Keep it one more week. It always rains at the weekend! = Bir hafta daha tutun. Hafta sonu hep yağar!
+soz: keep = tutmak, saklamak
+[dene]
+sec|Kibar istek hangisidir?|{Could I have a refund, please?}|{Give me my money!};{I want refund!};{Money, now!}|{Could I ...?}
+sec|Betty şemsiyeyi neden geri veriyor?|Yağmur yağmadı.|Kırıldı.;Küçük geldi.;Rengi yanlış.|{it hasn't rained since I bought it}
+[test]
+sirala|“Bunu üstümde deneyebilir miyim lütfen?”|{Could I try this on, please?}|{want}|{This} araya girer: {try this on}
+esle|Sorunu eşleştir.|{It's too small.}=küçük geldi;{It's broken.}=bozuk;{There's a piece missing.}=parçası eksik;{It's the wrong colour.}=rengi yanlış||İade masası
+dinle|{Do you want to pay by card?}|Kartla mı ödemek istersiniz?|Kartınızı kaybettiniz mi?;Kart ister misiniz?;Nakit var mı?|{By card} kartla
+
+@ 4
+tablo: Hangisini seçsem?|Soru;Yanıt|{Which one is better?};{The blue one.}|{What's the difference?};{This one is lighter.}|{Is it worth it?};{Yes, it's good quality.}|{Have you got a cheaper one?};{Yes, here you are.}
+anlat: {One} yinelemekten kurtarır: {the green one} yeşil olan, {the small ones} küçük olanlar. Türkçedeki “olan” gibi çalışır.
+yanlis: {I like the red.}|{I like the red one.}|Ad düşünce yerine {one} gelir.
+yanlis: {Which is the more cheap?}|{Which one is cheaper?}|Kısa sıfat: {-er}
+soz: difference = fark
+soz: It's worth it. = Değer.
+soz: lighter = daha hafif
+soz: tyre = lastik
+soz: helmet = kask
+soz: seat = sele; koltuk
+soz: bell = zil|foto/1f514
+soz: deal = anlaşma, alışveriş
+orn: Which one do you like better? = Hangisini daha çok seversin?
+orn: The small ones are cheaper than the big ones. = Küçük olanlar büyüklerden ucuz.
+orn: It's expensive, but it's worth it. = Pahalı ama değer.
+orn: What's the difference between these two? = Bu ikisinin farkı ne?
+kon: Tina: Which cake is better, the lemon one or the chocolate one? = Hangi pasta daha iyi, limonlu mu çikolatalı mı?
+kon: Customer: I don't know. Can I try both? = Bilmiyorum. İkisini de deneyebilir miyim?
+kon: Tina: Of course. ... Well? = Elbette. ... Eee?
+kon: Customer: The lemon one is lighter, but the chocolate one is richer. = Limonlu daha hafif ama çikolatalı daha yoğun.
+kon: Tina: So which one would you like? = Peki hangisini istersiniz?
+kon: Customer: I need to try them again. = Yeniden denemem gerek.
+soz: both = ikisi de
+[dene]
+sec|{I'll take the green ___.}|{one}|{it};{ones is};{thing one}|{one}: olan
+sec|“Değer” (ödediğine) hangisidir?|{It's worth it.}|{It's word it.};{It's a price.};{It's very cost.}|{worth} değer
+[test]
+sirala|“Hangisini daha çok seversin?”|{Which one do you like better?}|{more better}|{like better}
+dinle|{What's the difference between them?}|Aralarındaki fark ne?|Hangisi daha pahalı?;Onlar nerede?;İkisi de aynı mı?|{Difference} fark
+esle|Eşyayı işiyle eşleştir.|{helmet}=başı korur;{brakes}=durdurur;{bell}=ses çıkarır;{lights}=yolu aydınlatır||Bisikletin önemli parçaları
+
+@ 5
+tablo: Yorum dili|İyi;Kötü|{Great value!};{A waste of money.}|{Fast delivery.};{It arrived late.}|{Easy to use.};{Hard to use.}|{I love it!};{I'm disappointed.}
+anlat: {Easy / hard / nice} + {to} + fiil: {easy to use} kullanımı kolay, {hard to clean} temizlemesi zor, {nice to wear} giymesi hoş.
+yanlis: {It's easy for use.}|{It's easy to use.}|{easy to} + fiil
+oku: ★★★★ My new raincoat is the best thing in my wardrobe. = ★★★★ Yeni yağmurluğum dolabımdaki en iyi şey.
+oku: It's lighter than my old one and much easier to clean. = Eskisinden daha hafif ve temizlemesi çok daha kolay.
+oku: Delivery was fast: only two days. = Teslimat hızlıydı: yalnız iki gün.
+oku: Why four stars and not five? The pockets aren't as big as in the photo. = Neden beş değil de dört yıldız? Cepleri fotoğraftaki kadar büyük değil.
+oku: I can't put my sandwich, my book AND my hamster in them. = Sandviçimi, kitabımı VE hamsterımı içine koyamıyorum.
+oku: Answer from the shop: We're sorry! We'll tell our designer about the hamster. = Dükkânın yanıtı: Üzgünüz! Hamster konusunu tasarımcımıza ileteceğiz.
+soz: raincoat = yağmurluk
+soz: wardrobe = giysi dolabı
+soz: delivery = teslimat
+soz: easy to use = kullanımı kolay
+soz: a waste of money = para israfı
+soz: designer = tasarımcı
+orn: This bottle is easy to clean. = Bu şişenin temizlemesi kolay.
+orn: It was a waste of money. = Para israfıydı.
+[dene]
+sec|Yağmurluğun eksiği ne?|cepleri küçük|geç geldi;ağır;temizlemesi zor|{The pockets aren't as big as in the photo.}
+sec|{It's hard ___ open.}|{to}|{for};{at};{of}|{hard to} + fiil
+[test]
+sec|Hangisi övgüdür?|{Great value!}|{A waste of money.};{It arrived broken.};{Hard to use.}|{value} değer
+sirala|“Eskisinden daha hafif.”|{It's lighter than my old one.}|{as}|{-er than}
+dinle|{Delivery was fast.}|Teslimat hızlıydı.|Teslimat gecikti.;Teslimat ücretsizdi.;Teslimat yarın.|{Delivery} teslimat
+
+@ 6
+tablo: Britanya parası|Söz;Değer|{a penny};1 peni|{five pence (5p)};5 peni|{a pound};100 peni|{a fiver} (günlük dil);5 sterlin|{a tenner} (günlük dil);10 sterlin|{a quid} (günlük dil);1 sterlin
+anlat: Fiyat okurken {£2.50} “two pounds fifty” ya da kısaca “two fifty” denir. {Quid} çoğul eki almaz: {five quid}.
+yanlis: {It costs two pound fifty pences.}|{It costs two pounds fifty.}|Sondaki {pence} çoğu kez söylenmez.
+soz: penny – pence = peni – peniler
+soz: pound = sterlin; 454 gram
+soz: note = kâğıt para; not
+soz: cost = -e mal olmak, fiyatı olmak
+soz: secondhand bookshop = sahaf
+soz: afford = parası yetmek
+orn: How much does it cost? = Fiyatı ne?
+orn: I can't afford that watch. = O saate param yetmez.
+orn: Have you got change for a tenner? = On sterlin bozuğunuz var mı?
+orn: That's a real bargain! = Bu gerçek bir kelepir!
+kon: Can: How much is this old camera? = Bu eski fotoğraf makinesi ne kadar?
+kon: Seller: Twenty quid. = Yirmi sterlin.
+kon: Can: Would you take ten? = Ona verir misiniz?
+kon: Seller: Fifteen, and I'll give you this hat. = On beş, şu şapkayı da veririm.
+kon: Can: Fifteen without the hat? = Şapkasız on beş?
+kon: Seller: No. Fifteen WITH the hat. Nobody wants the hat! = Hayır. Şapkayla on beş. Şapkayı kimse istemiyor!
+kultur: Britanyaʼda çocuklar için eski bir uyarı vardır: {Look after the pennies and the pounds will look after themselves.} “Penileri gözet, sterlinler kendini gözetir.” Türkçedeki “Damlaya damlaya göl olur” ile aynı öğüt!
+[dene]
+sec|{a tenner} kaç sterlindir?|on|bir;beş;yirmi|{ten} on
+sec|Satıcı neden şapkayı da vermek istiyor?|Kimse almıyor.|Çok değerli.;Can beğendi.;Hava soğuk.|{Nobody wants the hat!}
+[test]
+esle|Sözü değeriyle eşleştir.|{a quid}=1 sterlin;{a fiver}=5 sterlin;{a tenner}=10 sterlin;{a penny}=1 peni||Günlük dilde para
+sirala|“O pahalı saate param yetmez.”|{I can't afford that expensive watch.}|{cost}|{afford} parası yetmek
+dinle|{That's two pounds fifty.}|İki sterlin elli.|İki yüz elli sterlin.;Yirmi iki sterlin.;İki sterlin on beş.|£2.50
+
+@ 7|Konuşma|Okul kermesi
+anlat: Okulda kermes var. Emma ile Tom bir tezgâh açtı. Önce dinle, sonra evdeki üç eşyayı İngilizce “sat”.
+kon: Emma: Come and buy! The best things at the lowest prices! = Gelin, alın! En iyi şeyler, en düşük fiyatlarla!
+kon: Mrs Brown: How much is this puzzle? = Bu yapboz ne kadar?
+kon: Tom: One pound. It's the hardest puzzle in the world. = Bir sterlin. Dünyanın en zor yapbozu.
+kon: Mrs Brown: Why is it so hard? = Neden bu kadar zor?
+kon: Tom: There are twenty pieces missing. = Yirmi parçası eksik.
+kon: Mrs Brown: And this clock? = Ya bu saat?
+kon: Emma: It's right twice a day! = Günde iki kez doğru gösterir!
+kon: Mrs Brown: You two are the most honest sellers here. I'll take both! = Siz ikiniz buradaki en dürüst satıcılarsınız. İkisini de alıyorum!
+soz: puzzle = yapboz, bulmaca|foto/1f9e9
+soz: twice a day = günde iki kez
+soz: lowest = en düşük
+soz: price = fiyat
+soz: seller = satıcı
+soz: school fair = okul kermesi
+tablo: Satıcının sözleri|Amaç;Kalıp|çağır;{Come and buy!}|öv;{It's the best ... in ...}|karşılaştır;{It's cheaper than ...}|yumuşat;{It's a bit old, but ...}|kapat;{It's yours for two pounds!}
+yanlis: {It's right two times in a day.}|{It's right twice a day.}|“Günde iki kez”: {twice a day}
+orn: It's a bit old, but it works perfectly. = Biraz eski ama kusursuz çalışıyor.
+orn: It's yours for two pounds! = İki sterline senin olsun!
+anlat: Konuşma görevi: Üç eşyanı sat: birinde {the ...-est}, birinde {as ... as}, birinde {than} kullan. Alıcı en az bir kez pazarlık etsin.
+[dene]
+sec|Yapboz neden zor?|Parçaları eksik.|Çok büyük.;Resmi yok.;Siyah beyaz.|{There are twenty pieces missing.}
+sec|“Günde iki kez doğru” olan saat nasıldır?|durmuş|yeni;hızlı;dijital|Durmuş saat bile günde iki kez doğruyu gösterir!
+dinle|{It's yours for two pounds!}|İki sterline senin olsun!|İki sterlinin var mı?;Bu benim, iki sterlin.;İki sterlin buldum!|{Yours} seninki
+sirala|“Biraz eski ama kusursuz çalışıyor.”|{It's a bit old but it works perfectly.}|{work}|Üçüncü kişi: {works}
+yaz|“Ucuz” sözcüğünü İngilizce yaz.|{cheap}||Karşıtı: {expensive}
+[test]
+sec|Mrs Brown satıcılarda neyi beğeniyor?|dürüstlüklerini|giysilerini;tezgâhı;saati|{the most honest sellers}
+sirala|“Bu, dünyanın en zor yapbozu.”|{It's the hardest puzzle in the world.}|{harder}|{the hardest}
+dinle|{I'll take both.}|İkisini de alıyorum.|Hiçbirini istemem.;Birini alayım.;Sonra gelirim.|{Both} ikisi de
+sec|{price} ne demektir?|fiyat|ödül;parça;yer|{prize} ise ödüldür!
+yaz|“En iyi” sözcüğünü İngilizce yaz (tek sözcük).|{best}||{good – better – ...}
+esle|Satıcının sözünü eşleştir.|{Come and buy!}=Gelin, alın!;{It's a bargain!}=Kelepir!;{It's yours!}=Senin olsun!;{Last one!}=Sonuncusu!||Tezgâhta dört söz
+sec|{three times a week} ne demektir?|haftada üç kez|üç haftada bir;üç hafta;her üç günde|{twice, three times ...}
+sec|Hangisi doğrudur?|{the lowest price}|{the most low price};{the lower price of all};{the low price est}|Kısa sıfat + {-est}
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özeti oku. Sonra odandaki iki eşyayı dört ayrı cümleyle karşılaştır.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Daha;{cheaper than, more useful than}|En;{the cheapest, the most useful}|Kadar;{as big as}|Aynı;{the same as}|Olan;{the blue one}|İade;{Could I have a refund?}
+anlat: Türkçe “en iyi arkadaşlarımdan biri” → {one of my best friends}. {One of} ardından ad çoğul gelir! “En ünlü pazarlardan biri”: {one of the most famous markets}.
+orn: She's one of my best friends. = O en iyi arkadaşlarımdan biri.
+orn: The cheapest thing isn't always the best buy. = En ucuz şey her zaman en iyi alışveriş değildir.
+orn: The more I read, the more I want to read. = Okudukça daha çok okumak istiyorum.
+yanlis: {one of my best friend}|{one of my best friends}|{one of} + çoğul
+soz: one of = -den biri
+soz: always = her zaman
+kultur: Britanyaʼda birçok sokakta {charity shop} vardır: İnsanlar kullanmadıkları eşyaları bağışlar, dükkân bunları ucuza satar, kazanılan para hastalara, hayvanlara ya da yoksullara gider. Hem kelepir hem iyilik!
+oku: The most expensive cheap lamp = En pahalı ucuz lamba
+oku: Mr Cole found a lamp in a charity shop. It was only two pounds, the cheapest thing in the window. = Bay Cole bir yardım dükkânında lamba buldu. Yalnız iki sterlindi, vitrindeki en ucuz şey.
+oku: At home it looked lovely, but the table looked older than before. = Evde çok hoş görünüyordu ama masa eskisinden daha eski görünmeye başladı.
+oku: So he bought a new table. Then the chairs looked worse than the table. = Bu yüzden yeni bir masa aldı. Sonra sandalyeler masadan daha kötü göründü.
+oku: He bought four chairs, a carpet and a bigger window. = Dört sandalye, bir halı ve daha büyük bir pencere aldı.
+oku: "This is the most beautiful room in the street," said his daughter. = “Bu, sokağın en güzel odası” dedi kızı.
+oku: "Yes," said Mr Cole, "and that's the most expensive two-pound lamp in the world." = “Evet” dedi Bay Cole, “o da dünyanın en pahalı iki sterlinlik lambası.”
+soz: charity shop = yardım dükkânı
+soz: lamp = lamba
+soz: before = önce, önceden
+anlat: Yazma görevi: Aldığın küçük bir şeyin nasıl büyüdüğünü anlatan altı cümlelik bir öykü yaz. Üç {-er than}, iki {the ...-est} kullan.
+[dene]
+sec|Lamba neden “pahalı” oldu?|Ardından başka şeyler aldırdı.|Kırıldı.;Antikaydı.;Fiyatı arttı.|{a table, four chairs, a carpet ...}
+sec|{one of my best ___}|{friends}|{friend};{friend's};{friendly}|{one of} + çoğul
+sirala|“O en iyi arkadaşlarımdan biri.”|{She's one of my best friends.}|{friend}|{one of} + çoğul
+yaz|“Fiyat” sözcüğünü İngilizce yaz.|{price}||{prize} ile karıştırma!
+dinle|{Which one is cheaper?}|Hangisi daha ucuz?|Hangisi en ucuz?;Biri daha ucuz mu?;Ucuz olan nerede?|{Cheaper} daha ucuz
+[test]
+sec|{charity shop} nasıl bir dükkândır?|gelirini yardıma veren|en pahalı;yalnız gıda satan;gece açık|Kültür kutusunda anlatıldı.
+sirala|“En ucuz şey her zaman en iyi değildir.”|{The cheapest thing isn't always the best.}|{better}|{the cheapest – the best}
+dinle|{The chairs looked worse than the table.}|Sandalyeler masadan daha kötü görünüyordu.|Masa sandalyelerden kötüydü.;Sandalyeler masayla aynıydı.;Sandalyeler en kötüsüydü.|{Worse} daha kötü
+sec|{My room isn't ___ as yours.}|{as big}|{bigger};{the biggest};{so bigger}|{not as ... as}
+yaz|“Pahalı” sözcüğünü İngilizce yaz.|{expensive}||Dokuz harf: {ex-pen-sive}
+sec|Bay Cole en son ne aldı?|daha büyük bir pencere|bir lamba;bir masa;dört sandalye|{and a bigger window}
+esle|Soruyu yanıtla eşleştir.|{How much is it?}={Five pounds.};{Which one?}={The red one.};{What size?}={Small, please.};{Card or cash?}={Card, please.}||Kasada
+sec|{twice as fast} ne demektir?|iki kat hızlı|yarı hızda;iki kez;en hızlı|{twice} iki kez, iki kat
+
+@@
+sec|{This is ___ film I've seen this year.}|{the best}|{the better};{best};{the most good}|{good – better – the best}
+dinle|{It's as light as a feather.}|Tüy kadar hafif.|Tüyden daha hafif.;Işık gibi parlak.;Hava kadar soğuk.|{as ... as}
+sirala|“Bu ayakkabılar seninkilerden daha ucuz.”|{These shoes are cheaper than yours.}|{as}|{-er than}
+sec|{Could I ___ this on?}|{try}|{trying};{tried};{to try}|{Could I} + yalın fiil
+yaz|“Fiş” (alışveriş) sözcüğünü İngilizce yaz.|{receipt}||{p} okunmaz.
