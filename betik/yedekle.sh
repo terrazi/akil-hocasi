@@ -6,4 +6,5 @@ mkdir -p dersler; cp -r $S/dersler/. dersler/
 mkdir -p ders_ses/ses; cp $S/ders_ses/*.{py,json,txt} ders_ses/; cp -u $S/ders_ses/ses/*.mp3 ders_ses/ses/
 mkdir -p ders_ses/harf; cp $S/ders_ses/harf/* ders_ses/harf/
 mkdir -p ders_ses/harf_yapay; cp $S/ders_ses/harf_yapay/* ders_ses/harf_yapay/
+mkdir -p harf_yaz; cp $S/harf_yaz/*.{py,html,json} $S/harf_yaz/kaynak.png harf_yaz/
 git add -A; git commit -qm "$1"; git push -q origin dil-programi 2>&1 | tail -2; echo "yerel $(git rev-parse HEAD)"; git ls-remote --heads origin dil-programi

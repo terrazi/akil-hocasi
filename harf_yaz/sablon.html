@@ -1,0 +1,74 @@
+<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Gürcü harflerinin yazılışı</title>
+<style>
+:root{--z:#f6f3ec;--k:#fffdf8;--m:#22313f;--s:#6b7480;--v:#c0392b;--c:#1f6f8b;--l:#b9cfdb}
+*{box-sizing:border-box}body{margin:0;background:var(--z);color:var(--m);font:17px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:760px;margin:auto;padding:16px}h1{font-size:22px;margin:0 0 10px}
+#harfler{display:grid;grid-template-columns:repeat(auto-fill,minmax(46px,1fr));gap:6px;margin-bottom:12px}
+#harfler button{height:52px;padding:4px;background:var(--k);border:1px solid #ddd5c5;border-radius:9px}#harfler button[aria-pressed=true]{background:#dcebf1;border-color:var(--c);border-width:2px}
+#harfler svg{width:100%;height:100%;display:block}
+#defter{background:var(--k);border:1px solid #ddd5c5;border-radius:12px;position:relative}
+#sahne{display:block;width:100%;height:min(58vh,470px);touch-action:none}
+#bilgi{display:flex;flex-wrap:wrap;gap:4px 18px;margin:10px 2px;color:var(--s)}#bilgi b{color:var(--m)}
+.satir{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}.satir button{flex:1 1 130px;min-height:50px;font:inherit;font-weight:600;border-radius:10px;border:1px solid var(--c);background:var(--k);color:var(--c);cursor:pointer}
+.satir button.ana{background:var(--c);color:#fff}.satir button[aria-pressed=true]{background:#dcebf1}
+button:focus-visible{outline:3px solid #e0a030;outline-offset:2px}
+#soz{min-height:28px;font-weight:600;margin:8px 2px}#soz.iyi{color:#2e7d4f}#soz.uyari{color:var(--v)}
+@media(max-width:600px){main{padding:10px}h1{font-size:19px;margin-bottom:6px}#harfler{display:flex;overflow-x:auto;padding-bottom:6px}#harfler button{flex:0 0 50px}#sahne{height:min(52vh,420px)}}
+</style></head><body><main>
+<h1>Gürcü harflerinin yazılışı</h1><div id="harfler" role="group" aria-label="Harf seç"></div>
+<div id="defter"><svg id="sahne" viewBox="-30 -185 260 305" role="img" aria-label="Harf çizim alanı"></svg></div>
+<div id="soz" aria-live="polite"></div>
+<div class="satir"><button id="izle" class="ana">▶ İzle</button><button id="yavas" aria-pressed="false">Yavaş</button><button id="ses">🔊 Sesi dinle</button></div>
+<div class="satir"><button id="yaz">Sen yaz (izli)</button><button id="ezber">Ezberden yaz</button></div>
+<div id="bilgi"></div></main>
+<script>
+const H=__HARF__,S=__SES__,L=Object.keys(H),$=q=>document.querySelector(q),NS='http://www.w3.org/2000/svg';
+const AD=Object.fromEntries('ანი ბანი განი დონი ენი ვინი ზენი თანი ინი კანი ლასი მანი ნარი ონი პარი ჟანი რაე სანი ტარი უნი ფარი ქანი ღანი ყარი შინი ჩინი ცანი ძილი წილი ჭარი ხანი ჯანი ჰაე'.split(' ').map((a,i)=>[L[i],a]));
+const UST='ბზმნპრსშჩძწხჰ',ALT='გდევკლჟტუფღყც',IKI='ქჭჯ';
+const yer=h=>IKI.includes(h)?'üst + orta + alt':UST.includes(h)?'üst + orta':ALT.includes(h)?'orta + alt':'yalnız orta';
+let h=L[0],kip='izle',yavas=false,raf=0,kacis=0,calan=null,D=null;
+const el=(t,o,p)=>{const e=document.createElementNS(NS,t);for(const k in o)e.setAttribute(k,o[k]);p&&p.append(e);return e};
+const yol=v=>'M'+v.map(p=>p.join(' ')).join('L');
+function cal(){try{calan&&calan.pause();calan=new Audio('data:audio/mpeg;base64,'+S[h]);const p=calan.play();p&&p.catch(()=>{});return new Promise(r=>{calan.onended=r;setTimeout(r,1500)})}catch(e){return Promise.resolve()}}
+function soz(t,c=''){$('#soz').textContent=t;$('#soz').className=c}
+function kur(silik=true){
+  cancelAnimationFrame(raf);const s=$('#sahne');s.textContent='';const q=H[h],G=Math.max(230,q.w+90),x0=(G-q.w)/2;s.setAttribute('viewBox',`0 -182 ${G} 300`);
+  const i=yer(h),bant=(a,b)=>el('rect',{x:0,y:a,width:G,height:b-a,fill:'#eaf3f7'},s);
+  if(i.includes('üst'))bant(-161,-68);bant(-68,0);if(i.includes('alt'))bant(0,100);
+  [-161,-68,0,100].forEach((y,n)=>el('line',{x1:0,x2:G,y1:y,y2:y,stroke:n==2?'#c0392b':'#8fb3c4','stroke-width':n==2?1.4:1,'stroke-dasharray':n==1?'5 4':'none'},s));
+  const g=el('g',{transform:`translate(${x0} 0)`},s),df=el('defs',{},g);el('path',{d:q.d,'clip-rule':'evenodd'},el('clipPath',{id:'kes'},df));
+  if(silik)el('path',{d:q.d,fill:'#d5d2ca','fill-rule':'evenodd'},g);
+  const cz=el('g',{'clip-path':silik?'url(#kes)':'none',fill:'none',stroke:'#22313f','stroke-width':silik?26:11,'stroke-linecap':'round','stroke-linejoin':'round'},g),ust=el('g',{},g);
+  D={g,cz,ust,silik,q};return D}
+function isaret(n){ // başlangıç noktası, numara, yön oku
+  D.ust.textContent='';const v=D.q.v[n],k=Math.min(v.length-1,9),a=v[0],o=v[Math.min(4,v.length-1)],b=v[k],dx=b[0]-o[0],dy=b[1]-o[1],u=Math.hypot(dx,dy)||1,ac=Math.atan2(dy,dx)*180/Math.PI;
+  el('path',{d:yol(v.slice(0,k+1)),fill:'none',stroke:'#c0392b','stroke-width':3},D.ust);
+  el('path',{d:'M-7 -6L6 0L-7 6Z',fill:'#c0392b',transform:`translate(${b[0]} ${b[1]}) rotate(${ac})`},D.ust);
+  el('circle',{cx:a[0],cy:a[1],r:9,fill:'#c0392b'},D.ust);const t=el('text',{x:a[0],y:a[1]+4.5,'text-anchor':'middle','font-size':13,'font-weight':700,fill:'#fff'},D.ust);t.textContent=n+1}
+const bekle=ms=>new Promise(r=>setTimeout(r,ms));
+async function izle(){
+  const no=++kacis;kip='izle';kur();dugme();soz('Kalemi izle.');isaret(0);await Promise.all([cal(),bekle(900)]);
+  for(let n=0;n<D.q.v.length;n++){if(no!=kacis)return;isaret(n);if(n){soz('Kalemi kaldır, '+(n+1)+'. çizgi.');await bekle(700)}if(no!=kacis)return;D.ust.textContent='';
+    const p=el('path',{d:yol(D.q.v[n])},D.cz),u=p.getTotalLength(),kal=el('circle',{r:7,fill:'#c0392b',stroke:'#fff','stroke-width':2},D.ust);p.style.strokeDasharray=u+' '+(u+60);
+    await new Promise(r=>{let t0=0;const hiz=yavas?.06:.15;(function f(t){if(no!=kacis)return r();t0=t0||t;const m=Math.min(u,(t-t0)*hiz);p.style.strokeDashoffset=u-m;const c=p.getPointAtLength(m);kal.setAttribute('cx',c.x);kal.setAttribute('cy',c.y);m<u?raf=requestAnimationFrame(f):r()})(performance.now())})}
+  if(no!=kacis)return;D.ust.textContent='';soz('Bitti. Şimdi sen dene.','iyi');cal()}
+function yazmaya(k){kacis++;kip=k;kur(k=='yaz');dugme();D.n=0;D.i=0;D.basili=false;D.hata=0;if(k=='yaz'){isaret(0);soz('1 numaralı noktadan başla, oku izle.')}else soz('Harfi ezberden yaz. Doğru yerden ve doğru yöne başla.');cal()}
+function nokta(e){const m=D.g.getScreenCTM().inverse(),p=new DOMPoint(e.clientX,e.clientY).matrixTransform(m);return[p.x,p.y]}
+const uz=(a,b)=>Math.hypot(a[0]-b[0],a[1]-b[1]);
+function ciz(){const v=D.q.v[D.n];if(!D.yol)D.yol=el('path',{},D.cz);D.yol.setAttribute('d',yol(v.slice(0,D.i+1)))}
+$('#sahne').addEventListener('pointerdown',e=>{if(kip=='izle')return;e.preventDefault();const v=D.q.v[D.n],p=nokta(e),t=kip=='yaz'?26:34;
+  if(uz(p,v[D.i])<=t){D.basili=true;$('#sahne').setPointerCapture(e.pointerId);if(kip=='yaz')D.ust.textContent='';soz(D.i?'Devam et.':'Güzel, sürdür.')}
+  else{D.hata++;const son=uz(p,v[v.length-1])<=t&&!D.i;soz(son?'Bu, çizginin sonu. Öbür uçtan başla.':D.i?'Kaldığın yerden devam et.':'Başlangıç noktası burası değil.','uyari');if(D.hata>1){D.i?gosterKal():isaret(D.n)}}});
+function gosterKal(){D.ust.textContent='';const a=D.q.v[D.n][D.i];el('circle',{cx:a[0],cy:a[1],r:9,fill:'#c0392b'},D.ust)}
+$('#sahne').addEventListener('pointermove',e=>{if(!D||!D.basili)return;const v=D.q.v[D.n],t=kip=='yaz'?19:28;
+  for(const z of(e.getCoalescedEvents?.()||[e]).concat(e)){const p=nokta(z);let en=-1,eu=1e9;for(let j=D.i;j<=Math.min(v.length-1,D.i+7);j++){const u=uz(p,v[j]);if(u<=eu){eu=u;en=j}}
+    if(eu<=t){if(en>D.i){D.i=en;ciz()}}else if(eu>t*2){D.basili=false;D.hata++;soz('Çizgiden çıktın. Kırmızı noktadan devam et.','uyari');gosterKal();return}
+    if(D.i>=v.length-2){D.i=v.length-1;ciz();D.basili=false;D.yol=null;D.n++;D.i=0;
+      if(D.n<D.q.v.length){soz((D.n+1)+'. çizgiye geç.');if(kip=='yaz')isaret(D.n)}
+      else{D.ust.textContent='';kip='bitti';soz(D.hata?'Oldu! Bir kez daha dene, daha da güzel olur.':'Çok güzel, tam doğru yazdın!','iyi');el('path',{d:D.q.d,fill:'#2e7d4f','fill-rule':'evenodd',opacity:.9},D.g);cal()}return}}});
+const birak=()=>{if(D&&D.basili){D.basili=false;soz('Kırmızı noktadan devam et.');gosterKal()}};$('#sahne').addEventListener('pointerup',birak);$('#sahne').addEventListener('pointercancel',birak);
+function dugme(){$('#yaz').setAttribute('aria-pressed',kip=='yaz');$('#ezber').setAttribute('aria-pressed',kip=='ezber')}
+function sec(x,oto){h=x;document.querySelector(`[data-h="${x}"]`).scrollIntoView({block:"nearest",inline:"center"});document.querySelectorAll('#harfler button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.h==h));$('#bilgi').innerHTML=`<span>Kapladığı satır: <b>${yer(h)}</b></span><span>Çizgi sayısı: <b>${H[h].v.length}</b></span><span>Harfin adı: <b lang="ka">${AD[h]}</b></span>`;if(oto)izle();else{kacis++;kur();isaret(0);soz('Bir harf seç ya da İzleʼye bas.')}}
+for(const x of L){const b=document.createElement('button');b.dataset.h=x;b.setAttribute('aria-label',x);const s=el('svg',{viewBox:`-6 -165 ${H[x].w+12} 270`},b);el('path',{d:H[x].d,'fill-rule':'evenodd',fill:'#22313f'},s);b.onclick=()=>sec(x,true);$('#harfler').append(b)}
+$('#izle').onclick=izle;$('#ses').onclick=cal;$('#yavas').onclick=e=>{yavas=!yavas;e.target.setAttribute('aria-pressed',yavas)};$('#yaz').onclick=()=>yazmaya('yaz');$('#ezber').onclick=()=>yazmaya('ezber');sec(h,false);
+</script></body></html>
