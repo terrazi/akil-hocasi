@@ -1,0 +1,186 @@
+# ünite|C1|1|{ზმნის არქიტექტურა}|Fiilin iç mimarisi
+
+@ 1|Dil Bilgisi|Fiilin yedi odası
+anlat: B2ʼnin sonunda fiilin haritasını çıkarmıştın. Şimdi duvarları söküp içine bakıyoruz: Gürcüce fiil sırası değişmeyen odalardan oluşur.
+anlat: 1) {ზმნისწინი} (yön eki) · 2) {პირის ნიშანი} (kişi) · 3) {ქცევის ხმოვანი} (kimin için ünlüsü) · 4) {ფუძე} (kök) · 5) {თემის ნიშანი} (gövde eki) · 6) {მწკრივის ნიშანი} (zaman eki) · 7) sonda kişi ya da çoğul.
+soz: დავუხატავ = ona çizeceğim
+anlat: Sök: {და} (bitirme) + {ვ} (ben) + {უ} (onun için) + {ხატ} (çiz) + {ავ} (gövde eki).
+soz: გამიკეთებს = bana yapacak
+anlat: Sök: {გა} (bitirme) + {მ} (bana) + {ი} (benim için) + {კეთ} (yap) + {ებ} (gövde eki) + {ს} (o).
+soz: დავწერდით = yazardık
+anlat: Sök: {და} + {ვ} + {წერ} + {დ} (zaman) + {ი} + {თ} (çoğul).
+anlat: Her fiil bütün odaları kullanmaz, ama oda sırasını hiçbiri bozmaz. Bir parçayı tanıyınca komşularını da tahmin edersin.
+anlat: Son oda da konuşur: {ავ, ებ, ობ, ი} geniş zamanda durur, 2. dizide düşer: {ხატავს} (çiziyor) → {დახატა} (çizdi).
+[dene]
+sec|{დავუხატავ} içinde “onun için” bilgisini hangi parça taşır?|{უ}|{და};{ვ};{ავ}|{ქცევის ხმოვანი}
+sec|Kök hangisidir? {გამიკეთებს}|{კეთ}|{გამ};{ებს};{მიკ}|Yapmak.
+dinle|{ბებია ჩაის გამიკეთებს.}|Ninem bana çay yapacak.|Nineme çay yapacağım.;Ninem kendine çay yapıyor.;Ninem sana çay yapacak.|{მ}: bana.
+[test]
+sec|Odaların doğru sırası hangisidir?|{ზმნისწინი – პირი – ხმოვანი – ფუძე}|{ფუძე – ზმნისწინი – პირი – ხმოვანი};{პირი – ფუძე – ზმნისწინი – ხმოვანი};{ხმოვანი – პირი – ფუძე – ზმნისწინი}|Sıra değişmez.
+sec|{დავწერდით} sonundaki {თ} ne anlatır?|çoğulu|geçmişi;olumsuzluğu;“onun için”i|Biz.
+sirala|“Ona bir ev çizeceğim.”|{მე მას სახლს დავუხატავ.}|{დამიხატავ}|{ვ-უ}: ben, onun için.
+sec|{ხატავს} → {დახატა} geçişinde hangi parça düşmüştür?|{ავ}|{ხატ};{და};{ა}|2. dizide gövde eki düşer.
+esle|Eşleştir.|{და}=yön eki;{ვ}=kişi;{ხატ}=kök;{ავ}=gövde eki||{და-ვ-უ-ხატ-ავ}
+
+@ 2|Dil Bilgisi|Çözümleme notu nasıl yazılır?
+anlat: Dilbilimci sezgiyle değil karşılaştırmayla çalışır. Yöntemin adı “en küçük fark”: Tek parçası değişen iki biçimi yan yana koy, anlamdaki farkı o parçaya yaz.
+orn: მიხატავს – გიხატავს = bana çiziyor – sana çiziyor (değişen: {მ} – {გ})
+orn: ვხატავ – ვხატავდი = çiziyorum – çiziyordum (değişen: {დი})
+orn: ხატავს – დახატავს = çiziyor – çizecek (değişen: {და})
+anlat: Görünmeyen parça da vardır. “Ben sana yazıyorum” {ვ} (ben) + {გ} (sana) istemeli, ama tek oda var: {გ} kazanır, {ვ} dışarıda kalır: {გწერ}.
+soz: გწერ = sana yazıyorum
+anlat: Bu yüzden {გწერ} biçiminde “ben” görünmez ama vardır. Çözümlemede boş odayı da yaz: “{გ} + {წერ}; 1. kişi özne ses olarak görünmüyor.”
+anlat: Çözümleme notunun kalıbı: biçim → parçalar → her parçanın görevi → kanıt (hangi karşılaştırmadan?) → açık soru.
+anlat: Uyarı: Bir parçanın tek görevi olmayabilir. {ი} bir fiilde “kendisi için”, başka birinde “bana / sana” ile birlikte, bir başkasında gelecek zaman kurar. “{ი} her zaman şudur” diyen çözümleme eksiktir.
+[dene]
+sec|{ხატავს – დახატავს} çiftinde anlam farkını ne taşır?|{და}|{ს};{ხატ};{ავ}|Şimdiki – gelecek.
+sec|{გწერ} biçiminde “ben” neden görünmez?|Tek odayı {გ} aldığı için|Özne olmadığı için;Fiil çoğul olduğu için;Geçmiş zaman olduğu için|Oda yarışı.
+dinle|{ყოველ კვირა წერილს გწერ.}|Sana her pazar mektup yazıyorum.|Bana her pazar mektup yazıyorsun.;Ona her hafta yazacağım.;Pazar günü mektup geldi.|{გწერ}
+[test]
+sec|“En küçük fark” yöntemi neyi karşılaştırır?|tek parçası değişen iki biçimi|en kısa iki sözcüğü;iki ayrı dili;iki eş anlamlıyı|Fark = görev.
+sec|Hangi çift {მ} ile {გ} farkını gösterir?|{მიკეთებს – გიკეთებს}|{ვაკეთებ – აკეთებს};{კეთება – გაკეთება};{მიკეთებს – მიკეთებდა}|Bana – sana.
+sirala|“Sana yarın bir harita çizeceğim.”|{ხვალ რუკას დაგიხატავ.}|{დამიხატავს}|{გ-ი}: sana, senin için.
+sec|“{ი} her zaman ‘kendisi için’ demektir” savı neden zayıftır?|Aynı ünlü başka yapılarda başka iş görür.|{ი} bir ünsüzdür.;{ი} hiç kullanılmaz.;Bu ünlü yalnız adlarda vardır.|Tek kanıt yetmez.
+sec|Çözümleme notunun son bölümü nedir?|açık soru|uyak;övgü;sözlük|Dürüst dilbilimci bilmediğini de yazar.
+
+@ 3|Sözcük|Dilbilimin alet çantası
+resim: foto/1f50d
+soz: ენათმეცნიერება = dilbilim
+soz: ფუძე = kök, gövde
+soz: ზმნისწინი = yön eki (fiilin önü)
+soz: ქცევა = “kimin için” çatısı; davranış
+soz: მწკრივი = zaman–kip dizisi
+soz: ბრუნვა = ad durumu; dönme
+soz: გვარი = çatı; soyadı; tür
+soz: კილო = kip; ağız, ton
+soz: ხმოვანი = ünlü
+soz: თანხმოვანი = ünsüz
+soz: ბოლოსართი = son ek
+soz: წინსართი = ön ek
+anlat: Terimler günlük yaşamdan ödünç alınmıştır: {ბრუნვა} “dönme”: ad, ek aldıkça döner. {გვარი} hem soyadı hem çatı: fiilin de soyu var! {ქცევა} hem davranış hem “kime yarıyor?” sorusu.
+anlat: {თანხმოვანი} = {თან} (birlikte) + {ხმოვანი} (sesli): ünlüyle birlikte ses veren. Türkçe “ünsüz” yokluğu söyler, Gürcüce terim arkadaşlığı!
+orn: ამ ზმნას სამი თანხმოვანი აქვს. = Bu fiilin üç ünsüzü var.
+[dene]
+sec|{ზმნისწინი} sözcüğü sözcüğüne nedir?|fiilin önü|fiilin sonu;adın önü;sözün kökü|{ზმნა} + {წინ}
+sec|{გვარი} hangi iki anlamı taşır?|soyadı ve çatı|kök ve ek;ses ve harf;ad ve sıfat|Fiilin soyu.
+dinle|{ამ სიტყვის ფუძე ძველია.}|Bu sözcüğün kökü eskidir.|Bu sözcük artık eskidi.;Bu eski bir sözlüktür.;Bu sözcüğün sonu değişti.|{ფუძე}
+[test]
+sec|{თანხმოვანი} terimi neyi düşündürür?|ünlüyle birlikte ses vermeyi|hiç ses vermemeyi;yüksek sesi;sözün sonunu|{თან}: birlikte.
+sec|Hangisi ön ektir?|{წინსართი}|{ბოლოსართი};{ფუძე};{ბრუნვა}|{წინ}: ön.
+sirala|“Dilbilim sözcüklerin tarihini araştırır.”|{ენათმეცნიერება სიტყვების ისტორიას იკვლევს.}|{ისტორიამ}|1. dizi: nesne {-ს}.
+sec|Bir adın {სახლი, სახლს, სახლით} diye değişmesi nedir?|{ბრუნვა}|{მწკრივი};{ქცევა};{გვარი}|Ad “döner”.
+esle|Eşleştir.|{ხმოვანი}=ünlü;{მწკრივი}=zaman–kip dizisi;{ბოლოსართი}=son ek;{ენათმეცნიერება}=dilbilim||Alet çantası.
+
+@ 4|Konuşma|Seminer: Bir fiili sökmek
+resim: kesif/ok-sinif
+soz: მოხსენება = sunum, bildiri
+soz: დაკვირვება = gözlem
+soz: დასკვნა = sonuç
+soz: მტკიცებულება = kanıt
+soz: ჰიპოთეზა = varsayım
+kon: პროფესორი: გუგა, თქვენი მოხსენება გველოდება. რომელი ზმნა აირჩიეთ? = Guga, sunumunuz bizi bekliyor. Hangi fiili seçtiniz?
+kon: გუგა: „მიყვარს“. მოკლეა, მაგრამ უცნაური. = “Seviyorum”. Kısa ama tuhaf.
+kon: პროფესორი: რატომ უცნაური? = Neden tuhaf?
+kon: გუგა: „მ“ აქ „მე“ არის, მაგრამ სხვა ზმნებში „მ“ ნიშნავს „მე კი არა, ჩემთვის“. = “m” burada “ben”; ama öteki fiillerde “m”, “ben değil, bana” demek.
+kon: სალომე: შეიძლება, არაფერი შეცვლილა. შეიძლება, ქართულად სიყვარული ადამიანთან მოდის. = Belki hiçbir şey değişmemiştir. Belki Gürcücede sevgi insana gelir.
+kon: გუგა: ანუ „მე ვაკეთებ“ სიყვარულს კი არა, ის „მე მემართება“? = Yani sevgiyi “ben yapmıyorum” da o “benim başıma mı geliyor”?
+kon: პროფესორი: ლამაზი ჰიპოთეზაა. მტკიცებულება? = Güzel bir varsayım. Kanıt?
+kon: სალომე: „მშია“, „მცივა“, „მახსოვს“. ყველა ადამიანთან მოდის. = “Karnım aç”, “üşüyorum”, “hatırlıyorum”. Hepsi insana gelir.
+kon: გუგა: მაგრამ „მაქვს“? ქონა ხომ გრძნობა არ არის. = Peki “bende var”? Sahip olmak duygu değil ki.
+kon: პროფესორი: აი, ახლა დაიწყო სემინარი. = İşte seminer şimdi başladı.
+anlat: Bilimsel konuşmanın dört adımı: gözlem → varsayım → kanıt → karşı örnek. Karşı örnek düşman değildir; Gugaʼnın {„მაქვს“} örneği varsayımı yıkmaz, daraltır.
+anlat: Şimdi sen konuş: Üç dakikalık bir “fiil sökme” sunumu hazırla. Bir fiil seç, odalarını göster, bir varsayım kur, kendi karşı örneğini de kendin söyle.
+[dene]
+sec|Guga hangi fiili seçmiş?|{მიყვარს}|{მშია};{მაქვს};{ვაკეთებ}|Sevmek.
+sec|Salomeʼnin kanıtları ne tür fiillerdir?|insanın başına gelen durumlar|hareket fiilleri;konuşma fiilleri;yapım fiilleri|{მშია, მცივა, მახსოვს}
+dinle|{ლამაზი ჰიპოთეზაა. მტკიცებულება?}|Güzel bir varsayım. Kanıt?|Kanıtın çok güzel.;Güzel bir sonuç çıktı.;Varsayım yanlış mı?|Bilimin sorusu.
+[test]
+sec|{„მაქვს“} örneği varsayıma ne yapar? (çıkarım)|“Yalnız duygular” açıklamasını daraltır.|Varsayımı kesin kanıtlar.;Konuyu kapatır.;Fiili siler.|Sahip olmak duygu değil.
+sec|Profesör neden “seminer şimdi başladı” diyor? (çıkarım)|Asıl düşünme karşı örnekle başladığı için|Saat yeni dolduğu için;Yeni öğrenci geldiği için;Guga sunumu bitirdiği için|Karşı örnek kapıdır.
+sirala|“Gürcücede sevgi insana gelir.”|{ქართულად სიყვარული ადამიანთან მოდის.}|{ადამიანმა}|{-თან}: yanına.
+sec|Hangisi gözlemdir, varsayım değil?|{„მიყვარს“ იწყება „მ“-თი.}|{სიყვარული ადამიანთან მოდის.};{ეს ზმნა უძველესია.};{ყველა გრძნობა ასეთია.}|Görülen şey.
+esle|Eşleştir.|{მოხსენება}=sunum;{დაკვირვება}=gözlem;{დასკვნა}=sonuç;{მტკიცებულება}=kanıt||Seminer dili.
+
+@ 5|Okuma|{ზმნის ნაწილების კრება}
+resim: foto/1f9e9
+soz: კრება = toplantı
+soz: დაგვიხატავ = bize (bizim için) çizeceksin
+soz: გვიხატავ = bize çiziyorsun
+soz: დაიხატავ = kendine çizeceksin
+soz: დაგვხატავ = bizi çizeceksin
+soz: უჩემოდ = bensiz
+soz: ამოიოხრა = iç çekti
+anlat: Bu metin bu ders için yazıldı. Tek bir fiil, gece parçalarına ayrılır. Her çıkan parçayla anlamın nasıl değiştiğini izle; değişimlerin hepsi gerçek dil bilgisidir.
+oku: ღამით, როცა რვეული დაიხურა, სიტყვა „დაგვიხატავ“ დაიშალა. = Gece, defter kapanınca “dagvihatav” sözcüğü dağıldı.
+oku: მისმა ნაწილებმა მაგიდის გარშემო კრება გამართეს. კითხვა ერთი იყო: ვინ არის ყველაზე მნიშვნელოვანი? = Parçaları masanın çevresinde toplantı yaptı. Soru tekti: En önemli kim?
+oku: პირველი „და“ წამოდგა: „მე დასასრული ვარ. უჩემოდ საქმე არასოდეს დამთავრდება.“ = Önce “da” ayağa kalktı: “Ben sonum. Bensiz iş hiçbir zaman bitmez.”
+oku: ის კარისკენ წავიდა და მაგიდასთან „გვიხატავ“ დარჩა: ახლა ხატავ ჩვენთვის, მაგრამ ბოლო არ ჩანს. = Kapıya doğru gitti ve masada “gvihatav” kaldı: Şimdi bizim için çiziyorsun ama sonu görünmüyor.
+oku: „კარგი,“ თქვა „გვ“-მ, „მაგრამ უჩემოდ არავინ იცის, ვისთვის ხატავ.“ = “Peki,” dedi “gv”, “ama bensiz kimse kimin için çizdiğini bilmez.”
+oku: „და“ დაბრუნდა, „გვ“ გავიდა და სიტყვა „დაიხატავ“ გახდა: მხატვარი უკვე მხოლოდ თავისთვის ხატავდა. = “Da” döndü, “gv” çıktı ve sözcük “daihatav” oldu: Ressam artık yalnız kendisi için çiziyordu.
+oku: ყველაზე პატარა, „ი“, ჩუმად იჯდა. „მე მხოლოდ ერთი ხმოვანი ვარ,“ თქვა მან და გარეთ გავიდა. = En küçükleri, “i”, sessizce oturuyordu. “Ben yalnızca bir ünlüyüm,” dedi ve dışarı çıktı.
+oku: უცებ სიტყვა შეიცვალა: „დაგვხატავ“. ახლა მხატვარი ჩვენთვის კი არა, ჩვენ გვხატავდა! = Birden sözcük değişti: “dagvhatav”. Şimdi ressam bizim için değil, bizi çiziyordu!
+oku: ყველა შეშინდა და პატარა ხმოვანს გაეკიდა. = Hepsi korktu ve küçük ünlünün peşine düştü.
+oku: „ავ“-მა ამოიოხრა: „მე რომ წავიდე, ჩემს ადგილს „ე“ დაიკავებს და პასუხი თხოვნად იქცევა: დაგვიხატე!“ = “Av” iç çekti: “Ben gidersem yerimi ‘e’ alır ve yanıt ricaya dönüşür: Bize çiz!”
+oku: მხოლოდ „ხატ“ არაფერს ამბობდა. „შენ რატომ ხარ ჩუმად?“ ჰკითხეს. = Yalnız “hat” bir şey demiyordu. “Sen neden susuyorsun?” diye sordular.
+oku: „იმიტომ, რომ მარტო მე მხოლოდ სურათი ვარ,“ უპასუხა მან. „თქვენთან ერთად კი საქმე ვხდები.“ = “Çünkü tek başıma yalnızca bir resimim,” diye yanıtladı. “Sizinle birlikte ise bir iş oluyorum.”
+oku: დიდხანს დუმდნენ. მერე ყველა თავის სკამზე დაბრუნდა, იმავე რიგით, როგორც ყოველთვის. = Uzun süre sustular. Sonra herkes, her zamanki sırayla, kendi sandalyesine döndü.
+oku: დილით მოსწავლემ რვეული გახსნა. სიტყვა თავის ადგილზე იდგა. = Sabah öğrenci defteri açtı. Sözcük yerinde duruyordu.
+oku: მან ხმამაღლა წაიკითხა და გაიღიმა, თითქოს ვიღაცამ ხუმრობა უთხრა. = Yüksek sesle okudu ve biri ona şaka yapmış gibi gülümsedi.
+soz: დაიშალა = dağıldı, parçalandı
+soz: გამართეს = düzenlediler
+soz: დუმდნენ = susuyorlardı
+anlat: Metin iki düzeyde okunur. Birinci okuma: eğlenceli bir dil bilgisi dersi. İkinci okuma: her topluluk için bir benzetme; önem, tek başına değil yerinde durmakla gelir.
+anlat: Şimdi sen yaz: On beş–yirmi cümlelik bir çözümleme notu. {გადამიწერს} ya da {მოგიტანთ} fiilini seç; odalarını ayır, her parçaya bir kanıt çifti göster, bir açık soruyla bitir.
+[dene]
+sec|{და} çıkınca sözcük ne anlatır?|Bize çiziyorsun, sonu belli değil.|Bizi çizeceksin.;Kendine çizeceksin.;Bize çiz!|{გვიხატავ}
+sec|Hangi parça “önemsizim” deyip çıkıyor?|{ი}|{და};{ხატ};{გვ}|Küçük ünlü.
+dinle|{უჩემოდ საქმე არასოდეს დამთავრდება.}|Bensiz iş hiçbir zaman bitmez.|İşim hiç bitmedi.;Bensiz de iş biter.;İşi bana bırakma.|{უჩემოდ}
+[test]
+sec|{ი} çıkınca neden herkes korkuyor? (çıkarım)|En küçük parça bile cümledeki rolleri tersine çevirebildiği için|Defter kapandığı için;Kök kaybolduğu için;Öğrenci uyandığı için|{დაგვხატავ}
+sec|{„მარტო მე მხოლოდ სურათი ვარ“} sözü kök hakkında ne söyler? (çıkarım)|Kök anlam verir, ama eylem olmak için eklere gerek duyar.|Kök en önemsiz parçadır.;Kök yalnız adlarda bulunur.;Kök hep başta durur.|{ხატ}
+sec|“İkinci okuma”yı (topluluk benzetmesi) en iyi destekleyen kanıt hangisidir?|{თქვენთან ერთად კი საქმე ვხდები}|{დილით მოსწავლემ რვეული გახსნა};{„და“ წამოდგა};{ღამით, როცა რვეული დაიხურა}|Kanıt hangisi?
+sirala|“Herkes kendi sandalyesine döndü.”|{ყველა თავის სკამზე დაბრუნდა.}|{ყველამ}|Geçişsiz: özne eksiz.
+sec|Sonda öğrencinin gülümsemesi ne sezdirir? (çıkarım)|Sözcüğün içindeki düzeni sezmiştir.|Şakayı bir arkadaşı yapmıştır.;Ödevini unutmuştur.;Toplantıya katılmıştır.|Yüksek sesle okuma.
+
+@ 6|Edebiyat|Dilini inceleyen dil: Bir geleneğin öyküsü
+resim: foto/1f4dc
+soz: ღვაწლი = büyük emek, hizmet
+soz: საფუძვლები = temeller
+soz: შეადგინა = hazırladı, derledi
+soz: წესი = kural
+soz: გრამატიკოსი = dil bilgisi uzmanı
+oku: ათას შვიდას ორმოცდაცამეტ წელს კათოლიკოსმა ანტონ პირველმა ქართული ენის ვრცელი გრამატიკა შეადგინა. = 1753 yılında Katolikos I. Anton, Gürcücenin geniş bir dil bilgisini hazırladı.
+oku: მოგვიანებით მან უფრო მოკლე ვარიანტიც დაწერა. = Daha sonra daha kısa bir biçimini de yazdı.
+oku: მისი წიგნი სკოლებში ისწავლებოდა და სამწერლო ენაზე დიდი გავლენა ჰქონდა. = Kitabı okullarda okutuldu ve yazı dili üzerinde büyük etkisi oldu.
+oku: ანტონს მაღალი სტილი უყვარდა, ახალ თაობას კი ხალხის ენა. = Anton yüksek üslubu severdi, yeni kuşak ise halkın dilini.
+oku: მეოცე საუკუნეში აკაკი შანიძემ „ქართული გრამატიკის საფუძვლები“ გამოსცა. = 20. yüzyılda Akaki Şanidze “Gürcü Dil Bilgisinin Temelleri”ni yayımladı.
+oku: მან ზმნის რთული სისტემა მწკრივებად დაალაგა. დღეს ჩვენც მისი ტერმინებით ვლაპარაკობთ. = Fiilin karmaşık dizgesini zaman dizilerine yerleştirdi. Bugün biz de onun terimleriyle konuşuyoruz.
+soz: ვრცელი = geniş, kapsamlı
+soz: დაალაგა = düzene koydu, yerleştirdi
+kultur: Dil bilgisi iki ayrı soru sorabilir. Kural koyan ({ნორმატიული}): “Nasıl söylenmeli?” Betimleyen ({აღწერითი}): “Nasıl söyleniyor?” Antonʼun çağı birinciye, modern dilbilim ikinciye daha yakındır. Okul her ikisine de gerek duyar.
+soz: ნორმატიული = kural koyan
+soz: აღწერითი = betimleyen
+anlat: Bu, 19. yüzyılın “eski – yeni üslup” tartışmasını hatırlatır: Çavçavadzeʼnin kuşağı, Anton okulunun ağır üslubuna karşı konuşulan dili savundu. Dil bilgisi yalnız ek değildir; kimin dilinin “doğru” sayılacağıdır.
+anlat: Şimdi sen yaz: On beş cümlelik bir yazı: “Okulda hangi dil bilgisi öğretilmeli: kural koyan mı, betimleyen mi?” İki yanı da savun, sonra bir ölçü öner.
+[dene]
+sec|I. Anton geniş dil bilgisini hangi yıl hazırladı?|1753|1905;1629;1877|18. yüzyıl.
+sec|“Gürcü Dil Bilgisinin Temelleri” kimin yapıtıdır?|{აკაკი შანიძე}|{ანტონ პირველი};{აკაკი წერეთელი};{ივანე მაჩაბელი}|20. yüzyıl.
+dinle|{ანტონს მაღალი სტილი უყვარდა.}|Anton yüksek üslubu severdi.|Anton yüksek sesle okurdu.;Anton halk dilini severdi.;Anton üslup dersi aldı.|{მაღალი სტილი}
+[test]
+sec|{„ხალხი ასე ამბობს“} diyen dil bilgisi hangisidir?|{აღწერითი}|{ნორმატიული};{პოეტური};{უცხოური}|Betimleyen.
+sec|“Kimin dili doğru sayılacak?” sorusu neyi gösterir? (çıkarım)|Dil kuralı aynı zamanda toplumsal bir seçimdir.|Dil bilgisi gereksizdir.;Kurallar doğadan gelir.;Herkes yanlış konuşur.|Üslup kavgası.
+sirala|“Şanidze fiilleri düzene koydu.”|{შანიძემ ზმნები დაალაგა.}|{ზმნებს}|2. dizi: nesne eksiz.
+sec|Okul neden iki tür dil bilgisine de gerek duyar?|Ortak yazı dili kural, dili anlamak betimleme ister.|İki kitap daha ucuzdur.;Öğretmenler kararsızdır.;Biri yabancılar içindir.|Denge.
+esle|Eşleştir.|{ვრცელი}=geniş;{წესი}=kural;{აღწერითი}=betimleyen;{ნორმატიული}=kural koyan||Geleneğin sözcükleri.
+
+@@ünite testi
+sec|{გამიკეთებს} içinde “bana” hangi parçadadır?|{მ}|{გა};{ებ};{ს}|Kişi odası.
+sec|{გვიხატავ} ile {დაგვიხატავ} arasındaki fark nedir?|çiziyorsun – çizeceksin|bize – size;çiz – çizme;tekil – çoğul|{და}
+dinle|{დაგვიხატე!}|Bize çiz!|Bizi çizdi!;Bize çiziyor!;Kendine çiz!|Rica.
+sirala|“Annem bana bir masal anlatacak.”|{დედა ზღაპარს მომიყვება.}|{მოუყვება}|{მ}: bana.
+sec|“Bizi çizeceksin” hangisidir?|{დაგვხატავ}|{დაგვიხატავ};{დაიხატავ};{გვიხატავ}|Ünlü yok: biz nesneyiz.
+sec|{გწერ} biçiminde hangi kişi sesle görünmez?|ben|sen;o;siz|Oda yarışı.
+sec|Varsayımı sınayan en iyi araç hangisidir?|karşı örnek|yüksek ses;uzun cümle;güzel başlık|Seminer.
+dinle|{მოხსენება დასკვნით მთავრდება.}|Sunum sonuçla biter.|Sunum yarın bitecek.;Sonuç sunulmadı.;Sunum kanıtla başlar.|{დასკვნა}
+esle|Eşleştir.|{კრება}=toplantı;{ფუძე}=kök;{ხმოვანი}=ünlü;{წესი}=kural||Ünitenin sözcükleri.
+yaz|“Dilbilimdeki kök” sözcüğünü Gürcüce yaz.|{ფუძე}||{ფ უ ძ ე}
