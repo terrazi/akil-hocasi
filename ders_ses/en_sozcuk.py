@@ -9,6 +9,13 @@ else:
 w=I+'sherpa-onnx-whisper-base.en/base.en-'; R=s.OfflineRecognizer.from_whisper(encoder=w+'encoder.int8.onnx',decoder=w+'decoder.int8.onnx',tokens=w+'tokens.txt',num_threads=1)
 def duy(x,sr):
     st=R.create_stream(); st.accept_waveform(sr,np.concatenate([np.zeros(sr//4),x/max(1e-6,abs(x).max())*.7,np.zeros(sr//2)]).astype('float32')); R.decode_stream(st); return st.result.text.strip()
+N=s.OfflineRecognizer.from_nemo_ctc(model=I+'sherpa-onnx-nemo-ctc-en-conformer-small/model.int8.onnx',tokens=I+'sherpa-onnx-nemo-ctc-en-conformer-small/tokens.txt',num_threads=1)
+def duy2(x,sr):
+    st=N.create_stream(); st.accept_waveform(sr,np.concatenate([np.zeros(sr//4),x/max(1e-6,abs(x).max())*.7,np.zeros(sr//4)]).astype('float32')); N.decode_stream(st); return st.result.text.strip()
+def enpuan(t,x,sr):   # iki tanımadan iyisi; hızlı olan önce
+    h=duy2(x,sr); p=puan(t,h)
+    if p==0: return p,h
+    g=duy(x,sr); return min((p,h),(puan(t,g),g))
 def piper(ad):
     d=I+ad+'/'; o=glob.glob(d+'*.onnx')[0]; return s.OfflineTts(s.OfflineTtsConfig(model=s.OfflineTtsModelConfig(vits=s.OfflineTtsVitsModelConfig(model=o,tokens=d+'tokens.txt',data_dir=d+'espeak-ng-data',noise_scale=.4,noise_scale_w=.5),num_threads=1)))
 M=[piper('vits-piper-en_GB-cori-high'),None]
@@ -35,14 +42,14 @@ W=[t for t in W if t not in HEP][PC::2]; HZ=(.85,.8,.92,.75,.88,.82,.95,.78)
 for n,t in enumerate(W):
     if time.time()-t0>dk*60: break
     en=(9,None,0,'')
-    for k in range(14):
-        m=0 if k<8 else 1
+    for k in range(8):
+        m=0 if k<5 else 1
         if m and M[1] is None: M[1]=piper('vits-piper-en_US-lessac-high')
         a=M[m].generate((t if k%2==0 else t.capitalize())+('.' if k%3!=2 else '!'),speed=HZ[k%8]); x=np.array(a.samples)
         if len(x)<800: continue
-        h=duy(x,a.sample_rate); p=puan(t,h)+(.05 if m else 0)
+        p,h=enpuan(t,x,a.sample_rate); p+=.05 if m else 0
         if p<=.05:   # iki kez: ham kayıt ve son dosya
-            h2=duy(isle(x,a.sample_rate,'/tmp/es_%d.mp3'%PC),16000); p=max(p,puan(t,h2)+(.05 if m else 0)); h=h2 if p>.05 else h
+            p2,h2=enpuan(t,isle(x,a.sample_rate,'/tmp/es_%d.mp3'%PC),16000); p=max(p,p2+(.05 if m else 0)); h=h2 if p>.05 else h
         if p<en[0]: en=(p,x,a.sample_rate,h,m)
         if p<=.05: break
     if en[1] is None: continue
