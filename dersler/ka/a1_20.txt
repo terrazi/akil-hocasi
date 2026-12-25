@@ -1,0 +1,169 @@
+# ünite|A1|20|{უკვე ქართულად ვლაპარაკობ!}|Hatırla: Artık Gürcüce konuşuyorum!
+
+@ 1|Konuşma|Yeni bir arkadaş
+resim: foto/1f44b
+soz: ვლაპარაკობ = konuşuyorum
+soz: ქართულად = Gürcüce (dilinde)
+soz: თურქულად = Türkçe (dilinde)
+soz: ცოტა = biraz
+soz: უკვე = artık
+kon: ნინო: გამარჯობა! მე ნინო ვარ. შენ რა გქვია? = Merhaba! Ben Nino. Senin adın ne?
+kon: ელიფი: გაგიმარჯოს! მე ელიფი მქვია. თურქეთიდან ვარ. = Merhaba! Benim adım Elif. Türkiyeʼdenim.
+kon: ნინო: კარგად ლაპარაკობ ქართულად! = Gürcüceyi iyi konuşuyorsun!
+kon: ელიფი: მადლობა! ცოტა ვლაპარაკობ. = Teşekkürler! Biraz konuşuyorum.
+kon: ნინო: რამდენი წლის ხარ? = Kaç yaşındasın?
+kon: ელიფი: ათი წლის ვარ. ერთი ძმა მყავს. = On yaşındayım. Bir erkek kardeşim var.
+kon: ნინო: და რა გიყვარს? = Peki neyi seversin?
+kon: ელიფი: ხაჭაპური! ეს სიტყვა პირველად ვისწავლე! = Haçapuri! İlk bu sözcüğü öğrendim!
+soz: სიტყვა = sözcük
+soz: ვისწავლე = öğrendim
+[dene]
+sec|Elif nereden geliyor?|{თურქეთი}|{საქართველო};{გერმანია};{ინგლისი}|{თურქეთიდან ვარ.}
+sec|“Biraz konuşuyorum.” hangisidir?|{ცოტა ვლაპარაკობ.}|{ბევრი მიყვარს.};{არ ლაპარაკობს.};{უკვე წავედი.}|{ცოტა} biraz demektir.
+dinle|{რამდენი წლის ხარ?}|Kaç yaşındasın?|Adın ne?;Nerelisin?;Kaç kardeşin var?|{რამდენი} kaç demektir.
+[test]
+sec|{შენ რა გქვია?} sorusuna uygun yanıt hangisidir?|{მე ელიფი მქვია.}|{ათი წლის ვარ.};{თურქეთიდან ვარ.};{კარგად ვარ.}|Ad soruluyor.
+sec|Elif ilk hangi sözcüğü öğrenmiş?|{ხაჭაპური}|{გამარჯობა};{დედა};{მადლობა}|{ეს სიტყვა პირველად ვისწავლე!}
+sirala|“Ben Gürcüce konuşuyorum.”|{მე ქართულად ვლაპარაკობ.}|{თურქულად}|Dil adında {-ად} vardır.
+dinle|{ერთი ძმა მყავს.}|Bir erkek kardeşim var.|Bir kız kardeşim var.;Bir kedim var.;Bir kitabım var.|Kişilerde {მყავს} kullanılır.
+sec|{უკვე} ne demektir?|artık|biraz;hiç;yarın|{უკვე} artık, çoktan demektir.
+
+@ 2|Dil Bilgisi|Üç zaman yan yana
+anlat: Dört temel fiili üç zamanda gör:
+orn: წავედი – მივდივარ – წავალ = gittim – gidiyorum – gideceğim
+orn: ვიყიდე – ვყიდულობ – ვიყიდი = satın aldım – satın alıyorum – satın alacağım
+orn: ვჭამე – ვჭამ – შევჭამ = yedim – yiyorum – yiyeceğim
+orn: ვიყავი – ვარ – ვიქნები = idim – ...im – olacağım
+anlat: Nesneyi unutma: Şimdi ve gelecekte {-ს} alır, geçmişte almaz. {ვაშლს ვჭამ}, {ვაშლს შევჭამ}, ama {ვაშლი ვჭამე}.
+anlat: Yapan kişi: {ნინო ჭამს} ama {ნინომ ჭამა}. Ek yalnız geçmişte!
+soz: შევჭამ = yiyeceğim
+soz: დრო = zaman
+[dene]
+sec|{წავალ} hangi zamandır?|gelecek|geçmiş;şimdiki;hiçbiri|{წავალ} gideceğim demektir.
+sec|“Dün evdeydim.” hangisidir?|{გუშინ სახლში ვიყავი.}|{გუშინ სახლში ვარ.};{ხვალ სახლში ვიყავი.};{გუშინ სახლში ვიქნები.}|{ვიყავი} idim demektir.
+sec|Boşluğa ne gelir? {ხვალ ხინკალ___ შევჭამ.}|{-ს}|{-ი};{-მა};{-ში}|Gelecekte nesne {-ს} alır.
+[test]
+sec|Boşluğa ne gelir? {გუშინ ___ თევზი ჭამა.}|{კატამ}|{კატა};{კატას};{კატაში}|Geçmişte yapan {-მ} alır.
+sirala|“Yarın film göreceğim.”|{ხვალ ფილმს ვნახავ.}|{ვნახე}|{ვნახავ} göreceğim demektir.
+dinle|{ახლა სკოლაში მივდივარ.}|Şimdi okula gidiyorum.|Dün okula gittim.;Yarın okula gideceğim.;Şimdi okuldayım.|{მივდივარ} gidiyorum demektir.
+esle|Eşleştir.|{ვიყავი}=idim;{ვიქნები}=olacağım;{წავედი}=gittim;{წავალ}=gideceğim||Geçmiş ve gelecek.
+sec|{ვაშლს ვჭამ.} ne zaman söylenir?|şimdi yerken|dün yediğinde;yarın yiyeceğinde;istemediğinde|{ვჭამ} yiyorum demektir.
+
+@ 3|Dil Bilgisi|Eklerin haritası
+anlat: A1 boyunca topladığın ekler:
+soz: -ში = içinde, içine
+soz: -ზე = üstünde, üstüne
+soz: -თან = yanında, yanına
+soz: -დან = -den
+soz: -მდე = -e kadar
+soz: -ით = ile
+soz: -ც = de, da
+orn: სკოლაში, მაგიდაზე, ბებიასთან = okulda, masada, ninenin yanında
+orn: სახლიდან პარკამდე = evden parka kadar
+orn: ავტობუსით, მეც = otobüsle, ben de
+anlat: Ünlüyle biten adlarda {-თან} önüne {ს} alır: {ბებიასთან}. Sonu {ი} olan adlarda {ი} düşer: {ბანკი} → {ბანკში, ბანკთან}. {-დან} ile ise {ი} kalır: {ბანკიდან}.
+anlat: “Bu ekler Türkçedekine ne kadar benziyor!” dediysen haklısın. İki dil akraba değildir ama ikisi de anlamı sözcüğün sonuna ekler.
+[dene]
+sec|“Masada” hangisidir?|{მაგიდაზე}|{მაგიდიდან};{მაგიდამდე};{მაგიდით}|{-ზე} üstünde demektir.
+sec|{ბათუმიდან} ne demektir?|Batumʼdan|Batumʼda;Batumʼa kadar;Batum ile|{-დან} -den demektir.
+dinle|{მეც!}|Ben de!|Ben değil!;Benim!;Bana!|{-ც} de, da demektir.
+[test]
+sec|“Trenle” hangisidir?|{მატარებლით}|{მატარებელში};{მატარებელზე};{მატარებლამდე}|{-ით} ile demektir.
+sec|Boşluğa ne gelir? {ხვალ ექიმ___ წავალ.} (doktora)|{-თან}|{-ში};{-ზე};{-ით}|Bir kişinin yanına gidilir.
+sirala|“Evden okula kadar yürüyorum.”|{სახლიდან სკოლამდე ფეხით მივდივარ.}|{სკოლიდან}|{ფეხით} “ayakla”, yani yürüyerek.
+esle|Eşleştir.|{-ში}=içinde;{-ზე}=üstünde;{-დან}=-den;{-მდე}=-e kadar||Ekler.
+sec|Hangisi yanlış yazılmıştır?|{ბანკიში}|{ბანკში};{ბანკთან};{ბანკიდან}|{-ში} gelince {ი} düşer.
+
+@ 4|Yazma|Mektup arkadaşıma
+resim: foto/2709
+soz: წერილი = mektup|foto/2709
+soz: ძვირფასო ნინო! = Sevgili Nino!
+soz: გკოცნი = öpüyorum seni
+soz: მომწერე! = Bana yaz!
+oku: ძვირფასო ნინო! = Sevgili Nino!
+oku: როგორ ხარ? მე კარგად ვარ. = Nasılsın? Ben iyiyim.
+oku: ჩვენს ქალაქში უკვე თბილა. = Şehrimizde hava artık ılık.
+oku: გუშინ ძმასთან ერთად პარკში ვიყავი. = Dün erkek kardeşimle birlikte parktaydım.
+oku: ზაფხულში საქართველოში მოვალ! = Yazın Gürcistanʼa geleceğim!
+oku: მინდა ზღვა ვნახო და ხინკალი ვჭამო. = Denizi görmek ve hinkali yemek istiyorum.
+oku: მალე მომწერე! გკოცნი, ელიფი = Çabuk yaz! Öperim, Elif
+soz: ერთად = birlikte
+soz: თბილა = hava ılık
+anlat: Mektubun sırası: 1) {ძვირფასო ...!} 2) hal hatır 3) haberler 4) plan 5) {გკოცნი} ve adın.
+anlat: Şimdi sen yaz: Ninoʼya altı cümlelik bir mektup yaz. Geçmiş, şimdiki ve gelecek zamanı birer kez kullan.
+[dene]
+sec|Gürcüce mektup nasıl başlar?|{ძვირფასო ნინო!}|{გკოცნი, ნინო!};{ნახვამდის, ნინო!};{იცოცხლე, ნინო!}|{ძვირფასო} sevgili demektir.
+sec|Elif Gürcistanʼa ne zaman gelecek?|{ზაფხულში}|{ზამთარში};{ხვალ};{შემოდგომაზე}|{ზაფხულში საქართველოში მოვალ!}
+dinle|{მალე მომწერე!}|Çabuk yaz!|Çabuk gel!;Dün yazdım!;Mektup nerede?|{მომწერე} bana yaz demektir.
+[test]
+sec|Elif dün neredeydi?|parkta|denizde;okulda;Gürcistanʼda|{პარკში ვიყავი.}
+sec|Elif ne yemek istiyor?|{ხინკალი}|{ხაჭაპური};{თევზი};{სუპი}|{ხინკალი ვჭამო}
+sirala|“Yazın denizi görmek istiyorum.”|{ზაფხულში მინდა ზღვა ვნახო.}|{ვნახე}|{მინდა} + {ვნახო}
+sec|{გკოცნი} mektubun neresine yazılır?|sonuna|başına;ortasına;zarfa|“Öpüyorum seni.”
+dinle|{ძმასთან ერთად}|erkek kardeşimle birlikte|kız kardeşimle birlikte;kardeşimin evinde;tek başıma|{ერთად} birlikte demektir.
+
+@ 5|Çeviri|Sözcüğü mü, anlamı mı?
+resim: foto/1f4ac
+anlat: Çevirmen sözcükleri tek tek değiştirmez, anlamı taşır. Bir örnek: {გიტარაზე ვუკრავ} sözcüğü sözcüğüne “gitarın üstünde çalıyorum”, ama iyi çeviri “gitar çalıyorum” olur.
+soz: თარგმანი = çeviri
+soz: მთარგმნელი = çevirmen
+orn: იცოცხლე! = Çok yaşa! (sözcük sözcük: “yaşa”)
+orn: რა გქვია? = Adın ne? (sözcük sözcük: “sana ne deniyor?”)
+orn: მომწონს. = Beğeniyorum. (sözcük sözcük: “bana hoş geliyor”)
+anlat: Üç adım: 1) Bütün cümleyi oku. 2) “Bunu Türkçede nasıl söyleriz?” diye sor. 3) Yaz ve yüksek sesle oku: Doğal mı?
+anlat: Söz sırası: Gürcücede de Türkçede de fiil çoğu zaman sondadır: {ნინო წიგნს კითხულობს}, Nino kitap okuyor. Bu sana yardımcı olur!
+anlat: Deneme: {ჩემს ძაღლს შავი თვალები აქვს.} → “Köpeğimin siyah gözleri var.”
+[dene]
+sec|{გიტარაზე ვუკრავ.} için en iyi çeviri hangisidir?|Gitar çalıyorum.|Gitarın üstünde çalıyorum.;Gitarda vuruyorum.;Gitarın üstündeyim.|Doğal Türkçe böyledir.
+sec|İyi çevirmen önce ne yapar?|bütün cümleyi okur|ilk sözcüğü yazar;harfleri sayar;cümleyi kısaltır|Önce anlam!
+sec|{როგორ ხარ?} için en doğal çeviri hangisidir?|Nasılsın?|Nasıl varsın?;Sen nasıl kimsin?;Var mısın?|{ხარ} -sin demektir.
+[test]
+sec|“Karnım ağrıyor.” nasıl çevrilir?|{მუცელი მტკივა.}|{ჩემი მუცელი ვარ.};{მუცელი მიყვარს.};{მუცელს ვჭამ.}|“Benim” demeye gerek yok, {მ-} yeter.
+sec|{დედას ყვავილები უყვარს.} için doğru çeviri hangisidir?|Annem çiçekleri sever.|Çiçekler annemi sever.;Annem çiçek aldı.;Annemin çiçekleri var.|Seven kişi {-ს} alır.
+sirala|“Nino kitap okuyor.”|{ნინო წიგნს კითხულობს.}|{ნინომ}|Şimdiki zamanda yapan ek almaz.
+sec|{ბებიამ ტორტი მაჩუქა.} için doğru çeviri hangisidir?|Ninem bana pasta armağan etti.|Nineme pasta armağan ettim.;Ninem pasta yaptı.;Ninem pastayı sevdi.|{მაჩუქა} bana armağan etti demektir.
+sec|{მთარგმნელი} kimdir?|çevirmen|öğretmen;şarkıcı;doktor|{თარგმანი} çeviri demektir.
+
+@ 6|Okuma|Gürcüce günlüğüm
+resim: foto/1f4d6
+soz: ენა = dil
+soz: ჯერ კიდევ = hâlâ, henüz
+soz: შეცდომა = yanlış, hata
+oku: დღეს ოცი მაისია. = Bugün yirmi mayıs.
+oku: ქართული ლამაზი ენაა. = Gürcüce güzel bir dil.
+oku: თავიდან მხოლოდ „გამარჯობა“ ვიცოდი. = İlk başta yalnız “merhaba”yı biliyordum.
+oku: ახლა ზღაპარს ვკითხულობ და წერილს ვწერ. = Şimdi masal okuyorum ve mektup yazıyorum.
+oku: ჯერ კიდევ მაქვს შეცდომები. = Hâlâ yanlışlarım var.
+oku: გუშინ მაღაზიაში ვთქვი: „ერთი კატა, თუ შეიძლება!“ = Dün dükkânda “Bir kedi lütfen!” dedim.
+oku: მე კანფეტი მინდოდა! ყველამ გაიცინა, მეც! = Ben şeker istiyordum! Herkes güldü, ben de!
+soz: მხოლოდ = yalnız, yalnızca
+soz: თავიდან = ilk başta
+soz: პირველად = ilk olarak
+soz: ვიცოდი = biliyordum
+soz: ვთქვი = dedim
+soz: გაიცინა = güldü
+kultur: Gürcü alfabesinin 33 harfi var ve hepsini öğrendin. Gürcü yazı kültürü ({მხედრული, ასომთავრული, ნუსხური} adlı üç alfabe) UNESCOʼnun Somut Olmayan Kültürel Miras listesindedir.
+anlat: Tebrikler! A1ʼin bütün ünitelerini bitirdin. Şimdi sıra bitirme sınavında: {წარმატებები!} Başarılar!
+soz: წარმატებები! = Başarılar!
+[dene]
+sec|Dükkânda aslında ne istiyordu?|şeker|kedi;kitap;ekmek|{კანფეტი მინდოდა!}
+sec|Yanlış yapınca ne oldu?|Herkes güldü, o da.|Ağladı.;Dükkândan çıktı.;Kedi aldı.|{ყველამ გაიცინა, მეც!}
+dinle|{ქართული ლამაზი ენაა.}|Gürcüce güzel bir dil.|Gürcüce zor bir dil.;Türkçe güzel bir dil.;Gürcistan güzel bir ülke.|{ენა} dil demektir.
+[test]
+sec|İlk başta hangi sözcüğü biliyordu?|{გამარჯობა}|{კანფეტი};{ზღაპარი};{წერილი}|{მხოლოდ „გამარჯობა“ ვიცოდი.}
+sec|Bu günlüğün öğüdü ne olabilir?|Yanlış yapmak öğrenmenin parçasıdır.|Dükkâna gitme.;Kediler şeker sever.;Yalnız masal oku.|Yanlış yapınca gülüp devam etti.
+sirala|“Şimdi mektup yazıyorum.”|{ახლა წერილს ვწერ.}|{წერილი}|Şimdiki zamanda nesne {-ს} alır.
+dinle|{წარმატებები!}|Başarılar!|Geçmiş olsun!;Çok yaşa!;İyi geceler!|Sınavdan önce söylenir.
+sec|Gürcücenin kaç yazı biçimi vardır?|üç|bir;iki;otuz üç|{მხედრული, ასომთავრული, ნუსხური}
+
+@@ünite testi
+sec|{ქართულად} ne demektir?|Gürcüce (dilinde)|Gürcistanʼda;Gürcü;Gürcistanʼdan|Dil adında {-ად} vardır.
+sec|Boşluğa ne gelir? {ხვალ ბაზარში ___.}|{წავალ}|{წავედი};{ვიყავი};{მოვიდა}|{ხვალ} yarın demektir.
+sec|Boşluğa ne gelir? {___ პური იყიდა.}|{დედამ}|{დედა};{დედას};{დედაში}|Geçmişte yapan {-მ} alır.
+dinle|{ცოტა ვლაპარაკობ ქართულად.}|Biraz Gürcüce konuşuyorum.|Gürcüce konuşmuyorum.;Biraz Türkçe konuşuyorum.;Çok iyi Gürcüce konuşuyor.|{ცოტა} biraz demektir.
+sirala|“Doktorun yanına gidiyorum.”|{მე ექიმთან მივდივარ.}|{ექიმში}|{-თან} yanına demektir.
+sec|{სახლიდან სკოლამდე} ne demektir?|evden okula kadar|okuldan eve kadar;evde ve okulda;evin yanındaki okul|{-დან} -den, {-მდე} -e kadar.
+sec|{მომწონს} için en doğal çeviri hangisidir?|Beğeniyorum.|Bana hoş geliyor o.;O beni.;Bende var.|Çeviride anlam taşınır.
+dinle|{ძვირფასო ნინო!}|Sevgili Nino!|Hoşça kal Nino!;Çok yaşa Nino!;Nino nerede?|Mektubun başında söylenir.
+esle|Eşleştir.|{წერილი}=mektup;{ენა}=dil;{სიტყვა}=sözcük;{შეცდომა}=yanlış||Öğrenme sözcükleri.
+yaz|“Dil” sözcüğünü Gürcüce yaz.|{ენა}||{ე ნ ა}
