@@ -7,6 +7,12 @@ def temiz(d,t):
     if d=='ka': t=re.sub(r'(?<=[ა-ჰ])-(?=[ა-ჰ])','',t) if re.search(r'[ა-ჰ]-[ა-ჰ]',t) and ' ' not in t.strip() and t.count('-')>=1 and len(t)<14 and not re.fullmatch(r'([ა-ჰ]+)-\1',t) else t
     return re.sub(r'\s+',' ',t).strip()
 def topla(d,k):
+    if k in('kesif','kesif1'):   # Keşfet: nesne adları, yer adları, yer metinleri
+        import importlib.util as iu; m=iu.spec_from_file_location('kveri','/home/claude/dil/kesfet/veri.py'); q=iu.module_from_spec(m); m.loader.exec_module(q); K=[x for x in q.veri(d) if k=='kesif' or x['id'] in('ev-mutfak','se-park','do-ciftlik')]; A=[n[0] for x in K for n in x['n']]+[x['ad'] for x in K]; C=[c[0] for x in K for c in x['c']]; W=[w.strip("'’") for a in C for w in re.sub(r'[.,!?:;]',' ',a).split()]
+        return [(t,None,'sozcuk') for t in dict.fromkeys(A)]+[(t,None,'oku') for t in dict.fromkeys(C)]+[(w,None,'sozcuk') for w in dict.fromkeys(W) if len(w)>1 and w not in A],[]
+    if k in('oku','oku1'):   # Oku ve dinle bölümünün fıkraları (okuma/fikra_<dil>.txt)
+        import sys; sys.path[:0]=['/home/claude/dil/okuma']; import fikra; C=[temiz(d,a) for t in fikra.oku(d)[:12 if k=='oku1' else None] for a,_ in t['c']]; W=[w.strip("'’") for a in C for w in re.sub(r'[.,!?:;“”„"()…–]',' ',a).split()]
+        return [(t,None,'oku') for t in dict.fromkeys(C)]+[(w,None,'sozcuk') for w in dict.fromkeys(W) if len(w)>1 and w not in C],[]
     if k=='soz':   # sözlükte olup derslerde tek başına okunmayanlar (sozluk/ses_liste.py)
         import json; return [(temiz(d,t),None,'sozcuk') for t in json.load(open(f'/home/claude/dil/ders_ses/soz_{d}.json'))],[]
     O=[];seen=set();at=[]

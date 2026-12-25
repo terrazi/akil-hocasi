@@ -41,7 +41,7 @@ function Uygulama(kok) {
     if (!yol.length) { diller(); return; }
     const dil = yol[0]; if (!DILLER[dil]) { git([], true); return; }
     let D; try { D = await hazirla(dil); } catch (e) { if (n === no) hata(e); return; } if (n !== no) return;
-    const s = { undefined: dilSayfa, dersler: yol.length > 4 ? dersAc : yol.length === 4 ? unite : dersler, sinav: yol.length > 3 ? sinavAc : sinavlar, alfabe: alfabe, oyun: yol.length > 2 ? oyunAc : oyunlar, diyalog: yol.length > 2 ? diyalogAc : diyaloglar, sozluk: yol.length > 2 ? sozlukAc : sozlukler, ses: dil === 'en' ? sesler_ : null }[yol[1]];
+    const s = { undefined: dilSayfa, dersler: yol.length > 4 ? dersAc : yol.length === 4 ? unite : dersler, sinav: yol.length > 3 ? sinavAc : sinavlar, alfabe: alfabe, oyun: yol.length > 2 ? oyunAc : oyunlar, diyalog: yol.length > 2 ? diyalogAc : diyaloglar, oku: yol.length > 2 ? okuAc : okumalar, kesfet: yol.length > 2 ? kesifAc : kesifler, sozluk: yol.length > 2 ? sozlukAc : sozlukler, ses: dil === 'en' ? sesler_ : null }[yol[1]];
     try { await (s || dilSayfa)(D, dil, n); } catch (e) { if (n === no) hata(e); }
     if (n === no) window.scrollTo(0, 0);
   }
@@ -104,7 +104,7 @@ function Uygulama(kok) {
     P('dersler', '1f4da', 'Dersler', 'A1–C2 arası konular', function () { git([dil, 'dersler', s ? s.k : 'a1']); });
     if (dil === 'ka') P('alfabe', '270f', 'Alfabe', '33 harfi dinle, izle, yaz', function () { git([dil, 'alfabe']); });
     P('oyun', '1f9e9', 'Oyunlar', 'Oynayarak pekiştir', function () { git([dil, 'oyun']); });
-    P('diyalog', '1f4ac', 'Diyaloglar', '200 yerde karşılıklı konuşma', function () { git([dil, 'diyalog']); }); P('oku', '1f4d6', 'Oku ve dinle', 'Kısa öykü ve fıkralar'); P('kesfet', '1f9ed', 'Keşfet', 'Yerleri gez, sözcükleri öğren');
+    P('diyalog', '1f4ac', 'Diyaloglar', '200 yerde karşılıklı konuşma', function () { git([dil, 'diyalog']); }); P('oku', '1f4d6', 'Oku ve dinle', 'Fıkra, öykü ve edebiyat metinleri', function () { git([dil, 'oku']); }); P('kesfet', '1f9ed', 'Keşfet', '199 yer; resme dokun, adını duy', function () { git([dil, 'kesfet']); });
     P('sozluk', '1f4d8', 'Sözlük', 'İki yönde ara, dinle, biriktir', function () { git([dil, 'sozluk']); }); P('sinav', '1f4dd', 'Sınavlar', 'Ara sınavlar ve bitirme sınavları', function () { git([dil, 'sinav', s ? s.k : 'a1']); });
     P('yarisma', '1f3c6', 'Yarışma', dil === 'ka' ? 'Gürcistan’ı tanıyor musun?' : 'İngiltere’yi tanıyor musun?');
   }
@@ -179,6 +179,42 @@ function Uygulama(kok) {
     const id = yol[2], r = await Promise.all([Kaynak.veri('diy_' + dil + '_' + id), Kaynak.veri('diyalog_' + dil), sesler(dil, 'a1')]); if (n !== no) return; const B = r[1], f = suzgec[dil] || {}, L = B.filter(function (x) { return (!f.sev || x[1] === f.sev) && (!f.yer || x[0].slice(0, 2) === f.yer); }), i = L.findIndex(function (x) { return x[0] === id; }), s = i >= 0 && L[i + 1];
     simgeli(dugme(h('div', { class: 'tek tam' }, kok), 'yuv', 'geri', function () { git([dil, 'diyalog']); }), 'geri', 'Diyaloglar');
     acik = Diyalog(h('div', {}, kok), r[0], V, { dinlendi: function () { const P = Depo.al('diy_' + dil) || {}; P[id] = 1; Depo.yaz('diy_' + dil, P); }, sonraki: s ? function () { git([dil, 'diyalog', s[0]]); } : null });
+  }
+
+  /* ---- oku ve dinle ---- */
+  const KAT = { f: 'Fıkralar', o: 'Öyküler', e: 'Edebiyat', k: 'Kültür' }, okuSuz = {};
+  const okuSec = function (B, f) { return B.filter(function (x) { return (!f.kat || x[1] === f.kat) && (!f.dz || x[2] === f.dz); }); };
+  async function okumalar(D, dil, n) {
+    const B = await Kaynak.veri('oku_' + dil); if (n !== no) return; const k = cerceve('Oku ve dinle', true, dil), P = Depo.al('oku_' + dil) || {}, f = okuSuz[dil] = okuSuz[dil] || { kat: '', dz: '' }, a = h('div', { class: 'suz' }, k);
+    const cip = function (ad, L, al, koy) { const g = h('div', { class: 'cip', role: 'group', 'aria-label': ad }, a), E = L.map(function (x) { const b = dugme(g, '', ad + '-' + x[0], function () { koy(x[0]); ciz_(); }); b.textContent = x[1]; b.dataset.s = x[0]; return b; }); return function () { E.forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.s === al())); }); }; };
+    const c1 = cip('tür', [['', 'Hepsi']].concat(Object.keys(KAT).filter(function (x) { return B.some(function (y) { return y[1] === x; }); }).map(function (x) { return [x, KAT[x]]; })), function () { return f.kat; }, function (v) { f.kat = v; }), c2 = cip('düzey', [['', 'Bütün düzeyler']].concat(DZ.map(function (d) { return [d, d.toUpperCase()]; })), function () { return f.dz; }, function (v) { f.dz = v; });
+    const s_ = h('p', { class: 'ack' }, k), g = h('div', { class: 'sahneler' }, k);
+    function ciz_() { c1(); c2(); const L = okuSec(B, f); s_.textContent = L.length + ' metin' + (say(P) ? ', ' + L.filter(function (x) { return P[x[0]]; }).length + ' tanesini okudun' : ''); g.textContent = '';
+      L.forEach(function (x) { const p = P[x[0]], b = dugme(g, 'sahnek' + (p ? ' ok' : ''), 'oku-' + x[0], function () { git([dil, 'oku', x[0]]); }); h('img', { src: Kaynak.resim(x[5]), alt: '', loading: 'lazy', draggable: 'false', class: 'sig' }, b); const s = h('span', {}, b); metin(h('b', {}, s), x[3], dil); if (x[4]) h('span', {}, s, x[4]); h('small', {}, s, x[2].toUpperCase() + ' · ' + KAT[x[1]].replace(/lar$|ler$/, '') + ' · ' + x[6] + ' cümle' + (p ? ' · okudun' + (p[1] ? ' ' + p[0] + '/' + p[1] : '') : '')); }); }
+    ciz_();
+  }
+  async function okuAc(D, dil, n) {
+    const id = yol[2], B = await Kaynak.veri('oku_' + dil), x = B.find(function (z) { return z[0] === id; }), y = id.split('_'), r = await Promise.all([Kaynak.veri(y[0] === 'f' ? 'fikra_' + dil : dil + '_' + y[1] + '_' + y[2]), sesler(dil, y[0] === 'f' ? 'oku' : x[2])]); if (n !== no) return; let T;
+    if (y[0] === 'f') { const t = r[0][id.slice(2)]; T = { ad: x[3], tr: x[4], dz: x[2], r: x[5], c: t.c, q: t.q.map(function (q) { return { s: q[0], d: q[1], y: q.slice(2) }; }) }; }
+    else { const d = r[0].dersler.find(function (z) { return String(z.no) === y[3]; }), kl = d.izle.find(function (s) { return s.t === 'kultur'; }); T = { ad: x[3], tr: x[4], dz: x[2], r: x[5], c: d.izle.filter(function (s) { return s.t === 'oku'; }).map(function (s) { return [s.s, s.a]; }), q: d.dene.filter(function (q) { return q.t === 'sec'; }).slice(0, 3).map(function (q) { return { s: q.s, d: q.d, y: q.y.slice(0, 3) }; }), bilgi: kl ? kl.m || kl.s || '' : '' }; }
+    const L = okuSec(B, okuSuz[dil] || {}), i = L.findIndex(function (z) { return z[0] === id; }), s = i >= 0 && L[i + 1];
+    simgeli(dugme(h('div', { class: 'tek' }, kok), 'yuv', 'geri', function () { git([dil, 'oku']); }), 'geri', 'Metinler');
+    acik = Okuma(h('div', {}, kok), T, V, { bitti: function (a, b) { const P = Depo.al('oku_' + dil) || {}; if (!P[id] || a >= P[id][0]) P[id] = [a, b]; Depo.yaz('oku_' + dil, P); }, sonraki: s ? function () { git([dil, 'oku', s[0]]); } : null,
+      yildiz: yildizlar(dil) });
+  }
+  const BMB = {};   /* biçim → sözlük maddesi */
+  function yildizlar(dil) { const A = 'sozcuklerim_' + dil; return { al: async function (w) { let BM = BMB[dil]; if (!BM) { const S4 = await Kaynak.veri('sozluk4_' + dil); BM = BMB[dil] = {}; S4.M.forEach(function (m) { m[5].forEach(function (b) { BM[b[0]] = BM[b[0]] || m[0]; }); }); S4.M.forEach(function (m) { BM[m[0]] = m[0]; }); } const m = BM[w] || BM[w.toLowerCase()]; return m ? { madde: m, var: !!(Depo.al(A) || {})[m] } : null; }, koy: function (m, v) { const o = Depo.al(A) || {}; if (v) o[m] = Date.now(); else delete o[m]; Depo.yaz(A, o); } }; }
+
+  /* ---- keşfet ---- */
+  const kesSuz = {}, kesSec = function (B, d) { return B.filter(function (x) { return !kesSuz[d] || x[3] === kesSuz[d]; }); };
+  async function kesifler(D, dil, n) {
+    const B = await Kaynak.veri('kesif_' + dil); if (n !== no) return; const k = cerceve('Keşfet', true, dil), P = Depo.al('kesif_' + dil) || {}, a = h('div', { class: 'suz' }, k), y = h('select', { 'aria-label': 'Konu', 'data-is': 'konu' }, a); h('option', { value: '' }, y, 'Bütün konular'); B.map(function (x) { return x[3]; }).filter(function (x, i, L) { return L.indexOf(x) === i; }).forEach(function (x) { h('option', { value: x }, y, x); }); y.value = kesSuz[dil] || ''; y.onchange = function () { kesSuz[dil] = y.value; ciz_(); };
+    const s_ = h('p', { class: 'ack' }, k), g = h('div', { class: 'yerler6' }, k); function ciz_() { const L = kesSec(B, dil); s_.textContent = L.length + ' yer' + (say(P) ? ', ' + L.filter(function (x) { return x[0] in P; }).length + ' tanesini gezdin' : ''); g.textContent = ''; L.forEach(function (x) { const b = dugme(g, 'yer6', 'kes-' + x[0], function () { git([dil, 'kesfet', x[0]]); }); h('img', { src: kucuk(x[0]), alt: '', loading: 'lazy', draggable: 'false' }, b); h('b', { lang: dil }, b, x[1]); h('span', {}, b, x[2]); if (x[0] in P) h('small', {}, b, P[x[0]] ? 'Bul bakalım: ' + P[x[0]] + ' puan' : 'gezdin'); }); }
+    ciz_();
+  }
+  async function kesifAc(D, dil, n) {
+    const id = yol[2], r = await Promise.all([Kaynak.veri('ksf_' + dil + '_' + id), Kaynak.veri('kesif_' + dil), sesler(dil, 'kesif')]); if (n !== no) return; const L = kesSec(r[1], dil), i = L.findIndex(function (x) { return x[0] === id; }), s = i >= 0 && L[i + 1], A = 'kesif_' + dil, P = Depo.al(A) || {}; if (!(id in P)) { P[id] = 0; Depo.yaz(A, P); }
+    simgeli(dugme(h('div', { class: 'tek genis' }, kok), 'yuv', 'geri', function () { git([dil, 'kesfet']); }), 'geri', 'Yerler'); acik = Kesif(h('div', {}, kok), r[0], V, { bitti: function (p) { const Q = Depo.al(A) || {}; if (p > (Q[id] || 0)) { Q[id] = p; Depo.yaz(A, Q); } }, sonraki: s ? function () { git([dil, 'kesfet', s[0]]); } : null, yildiz: yildizlar(dil) });
   }
 
   /* ---- sözlükler: her yön ayrı sözlük, ayrı açılır ---- */
