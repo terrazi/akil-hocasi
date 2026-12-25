@@ -1,0 +1,281 @@
+@ 1
+tablo: The passive machine|Time;Example|now;{The news is read at six.}|right now;{The news is being read.}|past;{The news was read.}|up to now;{The news has been read.}|future;{The news will be read.}
+tablo: Who did it?|Say it or not?;Example|bilinmiyor;{My bike has been stolen.}|belli;{The thief was arrested.}|önemli ({by});{It was painted by a child.}
+anlat: Haberde edilgenin bir de kaçamak yüzü vardır: {Mistakes were made.} (Hatalar yapıldı.) Peki kim yaptı? İyi okur bu tümceyi görünce sorar: {By whom?}
+yanlis: {The road is repairing.}|{The road is being repaired.}|Şu anda edilgen: {is being} + üçüncü biçim
+yanlis: {The cake was ate.}|{The cake was eaten.}|Üçüncü biçim: {eaten}
+soz: repair = onarmak
+soz: steal – stole – stolen = çalmak
+soz: arrest = tutuklamak
+soz: deliver = teslim etmek
+soz: whisper = fısıldamak; fısıltı
+soz: mistake = hata
+soz: by whom = kim tarafından
+orn: The bridge is being repaired. = Köprü onarılıyor.
+orn: Nobody was hurt. = Kimse yaralanmadı.
+orn: The letter will be delivered tomorrow. = Mektup yarın teslim edilecek.
+orn: This wall was painted by a six-year-old. = Bu duvarı altı yaşında biri boyadı.
+kon: Mum: The vase has been broken. = Vazo kırılmış.
+kon: Tim: Yes. It was broken this morning. = Evet. Bu sabah kırıldı.
+kon: Mum: By whom? = Kim tarafından?
+kon: Tim: That hasn't been decided yet. = Buna henüz karar verilmedi.
+kon: Mum: Tim, why are you talking like the news? = Tim, neden haberler gibi konuşuyorsun?
+kon: Tim: Because in the news nobody ever does anything. Things are just done. = Çünkü haberlerde kimse bir şey yapmaz. İşler yalnızca “yapılır”.
+kon: Mum: Well, here is some news. The kitchen will be cleaned. By you! = Al sana bir haber. Mutfak temizlenecek. Senin tarafından!
+[dene]
+sec|“Köprü şu anda onarılıyor.” hangisidir?|{The bridge is being repaired.}|{The bridge is repairing.};{The bridge has repaired.};{The bridge repairs now.}|{is being}
+sec|Tim neden edilgen konuşuyor?|Suçunu söylememek için|haber sunucusu olduğu için;annesi istediği için;başka biçim bilmediği için|{By whom?}
+[test]
+esle|Tümceyi zamanıyla eşleştir.|{It is read every day.}=her gün;{It is being read.}=şu anda;{It was read.}=geçmişte;{It will be read.}=gelecekte||Edilgenin zamanları
+sirala|“Mektup yarın teslim edilecek.”|{The letter will be delivered tomorrow.}|{deliver}|{will be} + üçüncü biçim
+sec|{Mistakes were made.} tümcesi neyi gizler?|kimin yaptığını|ne zaman olduğunu;hata olduğunu;kaç hata olduğunu|kaçamak edilgen
+
+@ 2
+tablo: Headline and full sentence|Headline;In the story|{CAT WINS PRIZE};{A cat has won a prize.}|{MAYOR TO OPEN PARK};{The mayor is going to open a park.}|{LOST DOG FOUND};{A lost dog has been found.}
+tablo: Short words for headlines|Headline word;Normal word|{BID};{attempt}|{ROW};{argument}|{PROBE};{investigation}|{AXE};{cut}
+anlat: Başlıkta {to} gelecek demektir: {QUEEN TO VISIT SCHOOL} = okulu ziyaret edecek. Üçüncü biçim tek başınaysa edilgendir: {TWO CATS RESCUED} = kurtarıldı.
+yanlis: {CATS RESCUED} = Kediler kurtardı.|{CATS RESCUED} = Kediler kurtarıldı.|Başlıkta {have been} düşer
+soz: headline = manşet, başlık
+soz: rescue = kurtarmak
+soz: row = kavga (okunuşu “rav”); sıra (okunuşu “rov”)
+soz: bid = girişim; fiyat teklifi
+soz: prize = ödül
+soz: shout = bağırmak
+soz: story = haber; öykü
+soz: enormous = kocaman
+orn: Two cats were rescued from a roof. = İki kedi bir çatıdan kurtarıldı.
+orn: The headline was bigger than the story. = Manşet haberden büyüktü.
+orn: They had a row about the window. = Pencere yüzünden kavga ettiler.
+orn: She won first prize for her pumpkin. = Kabağıyla birincilik ödülünü kazandı.
+kon: Chief: I need a headline. What happened today? = Bana bir manşet gerek. Bugün ne oldu?
+kon: Reporter: A man grew an enormous pumpkin. = Bir adam kocaman bir kabak yetiştirdi.
+kon: Chief: PUMPKIN SHOCK! = KABAK ŞOKU!
+kon: Reporter: It wasn't a shock. He's very happy. = Şok değildi. Adam çok mutlu.
+kon: Chief: VILLAGE IN FEAR OF GIANT VEGETABLE! = KÖY DEV SEBZEDEN KORKUYOR!
+kon: Reporter: Nobody is afraid. They're making soup. = Kimse korkmuyor. Çorba yapıyorlar.
+kon: Chief: MONSTER EATEN BY VILLAGERS! = CANAVARI KÖYLÜLER YEDİ!
+kon: Reporter: ... The soup was nice, by the way. = ... Bu arada çorba güzeldi.
+[dene]
+sec|{LOST BOY FOUND} ne demektir?|Kayıp çocuk bulundu.|Kayıp çocuk bir şey buldu.;Çocuk kaybolacak.;Çocuk bulunacak.|edilgen
+sec|{MAYOR TO OPEN PARK} hangi zamanı anlatır?|gelecek|geçmiş;şimdi;her zaman|{to} = gelecek
+[test]
+esle|Başlık sözcüğünü eşleştir.|{ROW}=kavga;{BID}=girişim;{PROBE}=soruşturma;{AXE}=kesinti||Kısa sözcükler
+sirala|“İki kedi çatıdan kurtarıldı.”|{Two cats were rescued from the roof.}|{was}|çoğul: {were}
+sec|Şefin manşetlerinin sorunu nedir?|Olayı korkunç gösteriyor.|Çok uzunlar.;Yazım yanlışı var.;Kabaktan söz etmiyorlar.|{clickbait}
+
+@ 3
+tablo: Fact or opinion?|Sentence;Which?|{The film is 90 minutes long.};olgu|{The film is too long.};görüş|{Most people liked it.};kanıt ister|{Everybody loves it!};abartı
+tablo: How sure is the writer?|Words;Sure?|{confirmed};doğrulandı|{reportedly};bildirildiğine göre|{allegedly};ileri sürüldüğüne göre|{some say};kim onlar?
+anlat: Dört soruyla haber sına: {Who says so? How do they know? What is missing? Who else reports it?} En önemlisi üçüncüsüdür: Haberde olmayan şey çoğu kez olandan daha çok konuşur.
+yanlis: {I read an interesting news.}|{I read an interesting piece of news.}|{news} sayılmaz
+yanlis: {The news are good.}|{The news is good.}|{news} tekil çekilir
+soz: fact = olgu, gerçek
+soz: opinion = görüş, fikir
+soz: confirm = doğrulamak
+soz: reportedly = bildirildiğine göre
+soz: spread = yayılmak, yaymak
+soz: truth = gerçek, doğruluk
+soz: piece of news = haber (bir tane)
+orn: That's an opinion, not a fact. = Bu bir görüş, olgu değil.
+orn: The rumour spread in one afternoon. = Söylenti bir öğleden sonrada yayıldı.
+orn: Has anyone confirmed the story? = Haberi doğrulayan oldu mu?
+orn: I have two pieces of news for you. = Sana iki haberim var.
+kon: Jill: Have you heard? The school is going to be closed! = Duydun mu? Okul kapatılacakmış!
+kon: Sam: Who says so? = Kim söylüyor?
+kon: Jill: Everybody! = Herkes!
+kon: Sam: Who told you? = Sana kim söyledi?
+kon: Jill: Poppy. She heard it from her brother. = Poppy. O da ağabeyinden duymuş.
+kon: Sam: And he? = Ya o?
+kon: Jill: He read it on the school door. = Okulun kapısında okumuş.
+kon: Sam: I've read that too. It says “Closed on Sunday”. = Onu ben de okudum. “Pazar günü kapalıdır” yazıyor.
+[dene]
+sec|Hangisi görüştür?|{The soup is wonderful.}|{The soup is hot.};{The soup has carrots in it.};{The soup costs two pounds.}|ölçülemez
+sec|Söylenti gerçekte nereden çıktı?|kapıdaki yazıdan|gazeteden;müdürden;televizyondan|{Closed on Sunday}
+[test]
+esle|Sözcüğü anlamıyla eşleştir.|{fact}=olgu;{opinion}=görüş;{rumour}=söylenti;{truth}=gerçek||Haber okuru
+sirala|“Sana iki haberim var.”|{I have two pieces of news for you.}|{piece}|çoğul: {pieces}
+sec|{reportedly} yazarın ne kadar emin olduğunu gösterir?|Tam emin değil, aktarıyor.|Kesin biliyor.;Yalan söylüyor.;Kendisi gördü.|bildirildiğine göre
+
+@ 4
+tablo: The top of the story|Question;Answer|{Who?};{a frog}|{What?};{stopped a lesson}|{Where?};{in Room 4}|{When?};{on Tuesday morning}|{Why?};{It liked the warm piano.}
+tablo: Open and closed questions|Closed;Open|{Were you afraid?};{How did you feel?}|{Is it green?};{What does it look like?}
+anlat: İyi muhabir açık soru sorar: Kapalı soruya yanıt “evet”tir, açık soruya yanıt bir öyküdür. Haber de ters piramit gibi yazılır: En önemlisi en üstte!
+yanlis: {Can you tell me what did you see?}|{Can you tell me what you saw?}|Dolaylı soruda düz sıra
+soz: interview = röportaj; görüşme
+soz: reporter = muhabir
+soz: quote = alıntı; alıntılamak
+soz: paragraph = paragraf
+soz: on the record = yazılabilir, resmî olarak
+soz: comment = yorum
+soz: weigh = ağırlığı olmak; tartmak
+orn: Can you tell me what happened? = Bana ne olduğunu anlatır mısınız?
+orn: No comment! = Yorum yok!
+orn: The best quote goes at the end. = En iyi alıntı sona konur.
+orn: How much does it weigh? = Ağırlığı ne kadar?
+kon: Nia: Can you tell me what happened, Mr Hart? = Bana ne olduğunu anlatır mısınız Bay Hart?
+kon: Mr Hart: I opened the piano, and it sang. = Piyanoyu açtım, şarkı söyledi.
+kon: Nia: The piano? = Piyano mu?
+kon: Mr Hart: The frog. It was in tune, too. = Kurbağa. Üstelik sesi de doğruydu.
+kon: Nia: How did you feel? = Ne hissettiniz?
+kon: Mr Hart: A little jealous. = Biraz kıskandım.
+kon: Nia: Can I quote you? = Sözünüzü yazabilir miyim?
+kon: Mr Hart: Only if you quote the frog first. = Ancak önce kurbağanınkini yazarsan.
+soz: in tune = akortlu, sesi doğru
+soz: jealous = kıskanç
+[dene]
+sec|Hangisi açık sorudur?|{How did you feel?}|{Were you happy?};{Is it a frog?};{Did it sing?}|“evet” yetmez
+sec|{Can you tell me where ___?}|{the frog is}|{is the frog};{does the frog};{the frog does}|düz sıra
+[test]
+esle|Soruyu yanıtıyla eşleştir.|{Who?}={a frog};{Where?}={in Room 4};{When?}={on Tuesday};{How?}={with one long jump}||Haber soruları
+sirala|“Bana ne olduğunu anlatır mısınız?”|{Can you tell me what happened?}|{did}|özne sorusu
+sec|Haberin en önemli bilgisi nereye yazılır?|en üste|en alta;ortaya;başka sayfaya|ters piramit
+
+@ 5
+tablo: True or false story?|A true story;A hoax|kaynağı bellidir;{“experts say”}|başkaları da yazar;{“only we know!”}|tarihi vardır;{1 April?}
+anlat: Uydurma haberin ömrü uzundur. Aşağıda, eski bir şakanın bir köyde neye dönüştüğünü okuyacaksın (ders için yazıldı):
+oku: Every April the people of Little Pasta plant spaghetti. = Küçükmakarna halkı her nisanda spagetti eker.
+oku: Their grandfather Bert saw a film about spaghetti trees in 1957, and nobody told him that it was a joke. = Dedeleri Bert 1957ʼde spagetti ağaçlarıyla ilgili bir film gördü ve bunun şaka olduğunu ona kimse söylemedi.
+oku: He put one long piece in a tin of tomato sauce and waited all his life. = Uzun bir taneyi domates soslu bir tenekeye dikti ve ömrü boyunca bekledi.
+oku: When he was ninety, his granddaughter could not bear it. = Doksanına geldiğinde torunu buna dayanamadı.
+oku: That night she tied two hundred pieces of spaghetti to the apple tree. = O gece elma ağacına iki yüz spagetti bağladı.
+oku: In the morning Bert looked at the tree for a long time. Then he looked at the string in her hand. = Sabah Bert uzun süre ağaca baktı. Sonra torununun elindeki ipe baktı.
+oku: “I've known since 1958,” he said. “But I wanted to see who would believe in it with me.” = “1958ʼden beri biliyorum,” dedi. “Ama benimle birlikte kim inanacak, görmek istedim.”
+soz: plant = dikmek, ekmek; bitki
+soz: tin = teneke kutu, konserve
+soz: string = ip, sicim
+soz: tie = bağlamak; kravat
+soz: bear – bore – borne = dayanmak
+soz: granddaughter = kız torun
+soz: April Fool = 1 Nisan şakası (kurbanı)
+yanlis: {I know since 1958.}|{I have known since 1958.}|{since} + {have known}
+orn: I can't bear this noise! = Bu gürültüye dayanamıyorum!
+orn: She tied a string to the box. = Kutuya bir ip bağladı.
+orn: Do you believe in ghosts? = Hayaletlere inanır mısın?
+[dene]
+sec|Bert gerçeği ne zamandan beri biliyordu?|{since 1958}|{since 1957};{since that morning};{He never knew.}|{I've known since 1958.}
+sec|Bert neden sustu?|Kimin ona eşlik edeceğini merak etti.|Utanıyordu.;Unutmuştu.;Torununa kızdı.|{believe in it with me}
+[test]
+sirala|“Bu gürültüye dayanamıyorum.”|{I cannot bear this noise.}|{bears}|{cannot} + yalın
+sec|Torunun yaptığı şey için en doğru sözcük hangisi?|{kindness}|{theft};{revenge};{anger}|sevgi dolu bir şaka
+dinle|{Nobody told him that it was a joke.}|Bunun şaka olduğunu ona kimse söylemedi.|Kimseye şaka yapmadı.;Şakayı kimse beğenmedi.;Herkes ona şaka yaptı.|{nobody told him}
+
+@ 6
+tablo: How news travelled|Way;Speed|{on foot};{days}|{on horseback};{hours}|{by telegraph};{minutes}|{online};{seconds}
+tablo: Two spellings, two meanings|Word;Meaning|{broadcast};yayımlamak (radyo, TV)|{publish};yayımlamak (kâğıt)|{post};paylaşmak (internet)
+anlat: {broadcast} aslında bir çiftçi sözcüğüdür: tohumu elle geniş ({broad}) alana saçmak ({cast}). Radyo da sözcükleri böyle saçar!
+yanlis: {The news was broadcasted.}|{The news was broadcast.}|Üç biçimi de aynı: {broadcast}
+soz: broadcast = yayımlamak; yayın
+soz: publish = yayımlamak (basılı)
+soz: announcer = spiker, sunucu
+soz: seed = tohum
+soz: telegraph = telgraf
+soz: instead = onun yerine
+soz: listener = dinleyici
+orn: The match will be broadcast live. = Maç canlı yayımlanacak.
+orn: Her first book was published in May. = İlk kitabı mayısta yayımlandı.
+orn: There was no bread, so we ate rice instead. = Ekmek yoktu, onun yerine pilav yedik.
+orn: Good news travels slowly, bad news flies. = İyi haber yürür, kötü haber uçar.
+kultur: 18 Nisan 1930 akşamı BBC dinleyicileri haberleri beklerken spiker yalnızca “Bu akşam haber yok” anlamına gelen kısacık bir duyuru yaptı. Bültenin kalan süresini piyano müziği doldurdu! Dünyada elbette bir şeyler oluyordu; ama o akşam hiçbiri habere değer bulunmamıştı.
+kon: Announcer: Good evening. There is no news. = İyi akşamlar. Haber yok.
+kon: Granny: What did he say? = Ne dedi?
+kon: Granddad: There's no news. = Haber yokmuş.
+kon: Granny: How wonderful! Tell the neighbours! = Ne harika! Komşulara söyle!
+kon: Granddad: Tell them what? = Ne söyleyeyim?
+kon: Granny: The news! = Haberi!
+kon: Granddad: But that's the news: there isn't any. = Ama haber zaten bu: Haber yok.
+kon: Granny: It's the best news I've heard all year. = Bütün yıl duyduğum en iyi haber.
+[dene]
+sec|{broadcast} aslında ne demekti?|tohum saçmak|radyo açmak;yüksek sesle okumak;mektup göndermek|{broad} + {cast}
+sec|1930ʼdaki o akşam haberin yerine ne çalındı?|piyano müziği|bir masal;hava durumu;sessizlik|{There is no news.}
+[test]
+esle|Fiili aracıyla eşleştir.|{broadcast}={radio};{publish}={book};{post}={internet};{whisper}={ear}||Haber yolları
+sirala|“Maç canlı yayımlanacak.”|{The match will be broadcast live.}|{broadcasted}|üç biçim aynı
+sec|“Onun yerine pilav yedik.” hangisidir?|{We ate rice instead.}|{We ate instead of rice.};{We instead rice ate.};{We ate rice place.}|{instead} sonda
+
+@ 7|Konuşma|One minute of news
+anlat: Bugün spiker sensin! Önce örnek bülteni dinle ve oku. En çok hangi haber hoşuna gitti? (ders için yazıldı)
+oku: Good evening. It's seven o'clock, and here is the news from Maple Street. = İyi akşamlar. Saat yedi, Akçaağaç Sokağıʼndan haberler.
+oku: A blue umbrella has been found on the number nine bus. It is said to be lonely. = Dokuz numaralı otobüste mavi bir şemsiye bulundu. Yalnız olduğu söyleniyor.
+oku: The bakery ran out of bread at half past eight. According to the baker, “somebody” had bought sixty rolls. = Fırında ekmek sekiz buçukta bitti. Fırıncıya göre “biri” altmış küçük ekmek almış.
+oku: In other news, the pigeons in the square have never looked happier. = Öte yandan meydandaki güvercinler hiç bu kadar mutlu görünmemişti.
+oku: The lift at number twelve is being repaired. It has been “being repaired” since March. = On iki numaradaki asansör onarılıyor. Marttan beri “onarılıyor”.
+oku: And finally, the weather: rain in the morning, excuses in the afternoon. = Son olarak hava durumu: sabah yağmur, öğleden sonra bahaneler.
+oku: That's all from us. Be kind to each other. Good night. = Bizden bu kadar. Birbirinize iyi davranın. İyi geceler.
+soz: umbrella = şemsiye|foto/2602
+soz: lonely = yalnız
+soz: run out of = tükenmek, bitirmek
+soz: bakery = fırın (dükkân)
+soz: roll = küçük ekmek; yuvarlanmak
+soz: excuse = bahane, özür
+soz: pigeon = güvercin
+soz: according to = -e göre
+tablo: The newsreader's phrases|Job;Phrase|açılış;{Good evening. Here is the news.}|kaynak;{According to the baker, ...}|geçiş;{In other news, ...}|son haber;{And finally, ...}|kapanış;{That's all from us.}
+anlat: Söyleyiş: Spiker her haberin son sözcüğünde sesini indirir ve kısacık susar. O susuş yeni haberin kapısıdır. {the number nine bus} derken önemli sözcüğe vur: {NINE}.
+yanlis: {According to me, the film is good.}|{In my opinion, the film is good.}|{according to} başkası içindir
+yanlis: {The bread ran out of.}|{The bread ran out.}|{We ran out of bread} / {The bread ran out}
+orn: We've run out of milk. = Sütümüz bitti.
+orn: According to the map, we are in the lake. = Haritaya göre gölün içindeyiz.
+anlat: Konuşma görevi: Evinden ya da sokağından bir dakikalık bülten sun: üç küçük haber + hava durumu. En az iki edilgen, bir {According to ...}, bir {And finally} olsun. Masaya otur, kâğıtlarını düzelt, öyle başla!
+[dene]
+sec|Altmış ekmeği kim almış olabilir? (çıkarım)|güvercinleri besleyen biri|fırıncı;asansörcü;şemsiyenin sahibi|{never looked happier}
+sec|{According to ___, rain is coming.}|{the radio}|{me};{my opinion};{I}|başka kaynak
+dinle|{The lift is being repaired.}|Asansör onarılıyor.|Asansör onarıldı.;Asansörü onaracağım.;Asansör yeni.|{is being}
+sirala|“Sütümüz bitti.”|{We have run out of milk.}|{ran}|{have run out of}
+yaz|“Şemsiye” sözcüğünü İngilizce yaz.|{umbrella}||{um-brel-la}
+[test]
+sec|{And finally} ne zaman söylenir?|son haberden önce|ilk haberde;haber bitince;yanlış yapınca|son
+esle|İşi kalıbıyla eşleştir.|açılış={Here is the news.};geçiş={In other news};kaynak={According to the baker};kapanış={That's all from us.}||Spiker
+dinle|{That's all from us. Good night.}|Bizden bu kadar. İyi geceler.|Hepimiz buradayız. İyi akşamlar.;Bize her şeyi anlatın.;Bu gece haber yok.|kapanış
+sirala|“Haritaya göre gölün içindeyiz.”|{According to the map, we are in the lake.}|{me}|{according to}
+yaz|“Bahane” sözcüğünü İngilizce yaz.|{excuse}||{ex-cuse}
+sec|{It has been “being repaired” since March.} neden komiktir?|Onarım hiç bitmiyor.|Asansör yeni.;Mart çok kısa.;Asansör yok.|iki aylık “şu anda”
+sec|“Bence film güzel.” hangisidir?|{In my opinion, the film is good.}|{According to me, the film is good.};{By me the film is good.};{Film is good to me opinion.}|kendi görüşün
+sec|{They have never looked happier.} ne demektir?|Şimdi en mutlu hâlleri.|Hiç mutlu değiller.;Eskiden daha mutluydular.;Mutlu görünmüyorlar.|{never} + {-er}
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özeti oku. Sonra bugün evde olan küçük bir şeyi önce manşet, sonra tam tümce olarak yaz.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Şu anda edilgen;{is being repaired}|Bugüne dek;{has been found}|Gelecek;{will be delivered}|Başlık;{CAT FOUND}|Kaynak;{according to}|Tükenmek;{run out of}|Bir haber;{a piece of news}
+anlat: Çeviri tuzağı: Türkçe haber dili “-mış”, “-diği bildirildi”, “-diği öğrenildi” der. İngilizcesi {reportedly} ya da {It is reported that ...}. “Bulunduğu bildirildi” = {It has reportedly been found.}
+yanlis: “Haberler iyi.” = {The news are good.}|“Haberler iyi.” = {The news is good.}|{news} tekil
+orn: A treasure has reportedly been found under the school. = Okulun altında bir hazine bulunduğu bildirildi.
+orn: No news is good news. = Haber gelmemesi iyi haberdir.
+orn: He was asked three questions and answered none. = Ona üç soru soruldu, hiçbirini yanıtlamadı.
+kultur: Eski manşetlerin en ünlü yanlışlarından biri {DEWEY DEFEATS TRUMAN} (Dewey Trumanʼı yendi) oldu: 1948ʼde Amerikaʼda bir gazete erken baskıda seçimin sonucunu tahminle yazdı. Kazanan Trumanʼdı! Gazeteyi elinde gülerek tuttuğu fotoğraf bugün hâlâ ünlüdür. Dersi de açık: Önce doğrula, sonra bas!
+oku: The good news girl = İyi haberci kız
+oku: Posy sold newspapers at the station. The headlines were always sad, and so were the faces. = Posy istasyonda gazete satardı. Manşetler hep üzücüydü, yüzler de öyle.
+oku: One morning she wrote her own page and put it inside every paper. = Bir sabah kendi sayfasını yazdı ve her gazetenin içine koydu.
+oku: THE BAKER'S SON SAYS HIS FIRST WORD. THE OLD BRIDGE IS STILL STANDING. SOMEBODY SMILED AT PLATFORM TWO. = FIRINCININ OĞLU İLK SÖZCÜĞÜNÜ SÖYLEDİ. ESKİ KÖPRÜ HÂLÂ AYAKTA. İKİNCİ PERONDA BİRİ GÜLÜMSEDİ.
+oku: People read it twice. They looked up to see who had smiled. = İnsanlar onu iki kez okudu. Kimin gülümsediğini görmek için başlarını kaldırdılar.
+oku: The next day a man in a grey coat was waiting for her. “Is this news?” he asked. = Ertesi gün gri paltolu bir adam onu bekliyordu. “Bu haber mi?” diye sordu.
+oku: “It happened,” said Posy, “and nobody knew.” = “Oldu,” dedi Posy, “ve kimse bilmiyordu.”
+oku: The man was the owner of the newspaper. He thought for three stations. = Adam gazetenin sahibiydi. Üç istasyon boyunca düşündü.
+oku: Now there is a small box on page one, every day. It is the first thing people read, and the last thing they forget. = Şimdi birinci sayfada her gün küçük bir kutu var. İnsanların ilk okuduğu, en son unuttuğu şey o.
+soz: platform = peron
+soz: owner = sahip
+soz: station = istasyon
+soz: smile at = -e gülümsemek
+soz: look up = başını kaldırmak; (sözlükte) bakmak
+soz: treasure = hazine
+anlat: Yazma görevi: Posyʼnin kutusu için bugünün üç iyi haberini yaz. Manşet biçiminde olsun; her biri gerçekten olmuş olsun!
+[dene]
+sec|Posyʼye göre haber nedir?|olmuş ama bilinmeyen şey|üzücü olan şey;ünlülerin yaptığı şey;uydurulan şey|{It happened, and nobody knew.}
+sec|“Hazine bulunduğu bildirildi.” hangisidir?|{A treasure has reportedly been found.}|{A treasure reported to find.};{A treasure is finding.};{They reportedly a treasure.}|{reportedly}
+sirala|“Eski köprü hâlâ ayakta.”|{The old bridge is still standing.}|{yet}|{still} hâlâ
+yaz|“Hazine” sözcüğünü İngilizce yaz.|{treasure}||{trea-sure}
+dinle|{No news is good news.}|Haber gelmemesi iyi haberdir.|İyi haber yok.;Yeni haberler güzel.;Haberler iyi değil.|atasözü
+[test]
+sec|İnsanlar neden başlarını kaldırdı?|Kimin gülümsediğini görmek için|Tren geldiği için;Yağmur başladığı için;Posy bağırdığı için|{to see who had smiled}
+sirala|“Ona üç soru soruldu.” (erkek)|{He was asked three difficult questions.}|{asks}|edilgen
+dinle|{The bridge has been repaired.}|Köprü onarıldı.|Köprü onarılıyor.;Köprü onarılacak.;Köprüyü onardık.|{has been}
+sec|Boşluğa ne gelir? {The cake ___ by midnight.} (gelecek)|{will be eaten}|{will eat};{is eating};{will been eaten}|{will be} + üçüncü biçim
+yaz|“Muhabir” sözcüğünü İngilizce yaz.|{reporter}||{re-por-ter}
+sec|1948ʼdeki ünlü manşetin dersi nedir?|Önce doğrula, sonra bas.|Manşet kısa olmalı.;Fotoğraf koyma.;Seçim yazma.|tahmin haber değildir
+esle|İki yarıyı birleştir.|{We've run out}={of milk.};{According}={to the baker};{It is being}={repaired.};{a piece}={of news}||Ünitenin kalıpları
+sec|{look up} öyküde ne demektir?|başını kaldırmak|sözlüğe bakmak;aramak;yukarı çıkmak|iki anlamlı
+
+@@
+sec|{My bike ___ stolen!}|{has been}|{has};{is being been};{have}|edilgen
+dinle|{Has anyone confirmed the story?}|Haberi doğrulayan oldu mu?|Haberi kim yazdı?;Haber uzun mu?;Bu haberi unuttun mu?|{confirm}
+sirala|“Bu bir görüş, olgu değil.”|{This is an opinion, not a fact.}|{news}|{an opinion}
+sec|{DOG RESCUED} ne demektir?|Köpek kurtarıldı.|Köpek kurtardı.;Köpek kurtaracak.;Köpeği arıyorlar.|başlıkta edilgen
+yaz|“Manşet” sözcüğünü İngilizce yaz.|{headline}||{head} + {line}

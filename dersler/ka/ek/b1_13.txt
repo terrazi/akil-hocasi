@@ -1,0 +1,279 @@
+@ 1
+tablo: Gerçek mi, düş mü?|Olabilir ({თუ});Düş ({რომ})|{თუ დრო მექნება, მოვალ.};{დრო რომ მქონდეს, მოვიდოდი.}|{თუ იწვიმებს, დავრჩები.};{რომ წვიმდეს, დავრჩებოდი.}
+tablo: “Yazardım” altı kişide|Kişi;Biçim|ben;{დავწერდი}|sen;{დაწერდი}|o;{დაწერდა}|biz;{დავწერდით}|siz;{დაწერდით}|onlar;{დაწერდნენ}
+anlat: İki yarım birbirine bağlıdır: Bir yanda {მქონდეს, ვიყო}, öte yanda {-დი}. Birini gerçeğe ({მაქვს, მოვალ}) çevirirsen köprü çöker!
+yanlis: {ფრთები რომ მაქვს, გავფრინდებოდი.}|{ფრთები რომ მქონდეს, გავფრინდებოდი.}|{რომ} + istek biçimi
+yanlis: {დრო რომ მქონდეს, მოვალ.}|{დრო რომ მქონდეს, მოვიდოდი.}|Düşün sonucu: {-დი}
+soz: მოვიდოდი = gelirdim
+soz: გიყიდიდი = sana alırdım
+soz: შემოვივლიდი = çevresini dolaşırdım
+soz: დაალაგებდა = toplardı, düzenlerdi
+soz: მილიონი = milyon
+soz: უჩინარი = görünmez
+soz: მსოფლიო = dünya
+orn: მილიონი რომ მქონდეს, მსოფლიოს შემოვივლიდი. = Bir milyonum olsa dünyayı dolaşırdım.
+orn: კატას რომ ლაპარაკი შეეძლოს, რას იტყოდა? = Kedi konuşabilse ne derdi?
+orn: დღეს რომ კვირა იყოს, დიდხანს დავიძინებდი. = Bugün pazar olsa uzun uyurdum.
+orn: უჩინარი რომ ვიყო, კინოში უფასოდ შევიდოდი. = Görünmez olsam sinemaya bedava girerdim.
+kon: ზურა: დედა, მილიონი რომ მქონდეს, სახლს გიყიდიდი. = Anne, bir milyonum olsa sana ev alırdım.
+kon: დედა: გმადლობ, შვილო! და იმ სახლში რას გააკეთებდი? = Sağ ol yavrum! Peki o evde ne yapardın?
+kon: ზურა: დიდ ოთახს დავიკავებდი. = Büyük odayı ben alırdım.
+kon: დედა: და ვინ დაალაგებდა? = Kim toplardı?
+kon: ზურა: რობოტი. = Robot.
+kon: დედა: რობოტი არ გვაქვს. ოთახი კი გვაქვს, ახლავე! = Robotumuz yok. Odamız ise var, hemen şimdi!
+kon: ზურა: ... ნეტავ უჩინარი ვიყო! = ... Keşke görünmez olsam!
+[dene]
+sec|Boşluğa ne gelir? {მილიონი რომ მქონდეს, სახლს ___.}|{ვიყიდდი}|{ვიყიდი};{ვიყიდე};{ვყიდულობ}|Düşün sonucu
+sec|Hangisi gerçekleşebilir bir koşuldur?|{თუ იწვიმებს, დავრჩები.}|{რომ წვიმდეს, დავრჩებოდი.};{ფრთები რომ მქონდეს ...};{უჩინარი რომ ვიყო ...}|{თუ}
+[test]
+esle|Kişiyi biçimiyle eşleştir.|ben={დავწერდი};o={დაწერდა};biz={დავწერდით};onlar={დაწერდნენ}||yazardım ...
+sirala|“Bugün pazar olsa uzun uyurdum.”|{დღეს რომ კვირა იყოს, დიდხანს დავიძინებდი.}|{თუ}|Düş: {რომ ... იყოს}
+sec|{შენს ადგილას რომ ვიყო} ne demektir?|yerinde olsam|yerine geçtim;yerin neresi;yerinde kal|öğüt kalıbı
+
+@ 2
+tablo: Gerçek → dilek|Şimdi böyle;Keşke|{ზამთარია.};{ნეტავ ზაფხული იყოს!}|{დრო არ მაქვს.};{ნეტავ დრო მქონდეს!}|{წვიმს.};{ნეტავ არ წვიმდეს!}|{არ ვიცი.};{ნეტავ ვიცოდე!}
+tablo: Geçmişe keşke|Olan;Keşke|{არ ვიცოდი.};{ნეტავ მცოდნოდა!}|{არ წავედი.};{ნეტავ წავსულიყავი!}|{არ მოვუსმინე.};{ნეტავ მომესმინა!}
+anlat: Geçmişe dönük dileğin biçimi ayrıdır: {ნეტავ ვიცოდე} (keşke bilsem) – {ნეტავ მცოდნოდა} (keşke bilseydim). Şimdilik üçünü kalıp olarak ezberle; kuralını B2ʼde göreceksin.
+yanlis: {ნეტავ ძაღლი მქონდეს!}|{ნეტავ ძაღლი მყავდეს!}|Canlı: {მყავდეს}
+yanlis: {ნეტავ ზაფხული არის!}|{ნეტავ ზაფხული იყოს!}|{ნეტავ} + istek biçimi
+soz: სურვილი = dilek, istek
+soz: ასრულდა = gerçekleşti
+soz: მეთევზე = balıkçı
+soz: ნავი = kayık, tekne
+soz: გამიშვი = beni bırak
+soz: ვთევზაობ = balık tutuyorum
+soz: ნეტავ მცოდნოდა! = keşke bilseydim!
+soz: ნეტავ წავსულიყავი! = keşke gitseydim!
+orn: ჩემი სურვილი ასრულდა! = Dileğim gerçekleşti!
+orn: ნეტავ ხვალ არ წვიმდეს! = Keşke yarın yağmur yağmasa!
+orn: კარგი კონცერტი იყო. ნეტავ წავსულიყავი! = Güzel bir konsermiş. Keşke gitseydim!
+orn: ნეტავ რას ფიქრობს ჩემი კატა? = Acaba kedim ne düşünüyor?
+kon: თევზი: გამიშვი და სამ სურვილს შეგისრულებ. = Beni bırak, üç dileğini yerine getireyim.
+kon: მეთევზე: ნეტავ დიდი ნავი მქონდეს! = Keşke büyük bir teknem olsa!
+kon: თევზი: ასრულდა. მეორე? = Oldu. İkincisi?
+kon: მეთევზე: ნეტავ ზღვაში ბევრი თევზი იყოს! = Keşke denizde çok balık olsa!
+kon: თევზი: ასრულდა. მესამე? = Oldu. Üçüncüsü?
+kon: მეთევზე: ნეტავ ვინმე მელაპარაკებოდეს, როცა ვთევზაობ. = Keşke balık tutarken biri benimle konuşsa.
+kon: თევზი: ეს უკვე ასრულდა. რაზე ვილაპარაკოთ? = O çoktan oldu. Ne hakkında konuşalım?
+[dene]
+sec|{ნეტავ მცოდნოდა!} hangi zamana bakar?|geçmişe|şimdiye;geleceğe;her zamana|keşke bilseydim
+sec|Balıkçının üçüncü dileği neden çoktan olmuştu?|Balık onunla konuşuyordu.|Arkadaşı gelmişti.;Radyosu vardı.;Teknede köpek vardı.|{რაზე ვილაპარაკოთ?}
+[test]
+esle|Durumu dileğiyle eşleştir.|{ზამთარია.}={ნეტავ ზაფხული იყოს!};{წვიმს.}={ნეტავ არ წვიმდეს!};{არ ვიცი.}={ნეტავ ვიცოდე!};{არ წავედი.}={ნეტავ წავსულიყავი!}||Keşkeler
+sirala|“Dileğim sonunda gerçekleşti!”|{ჩემი სურვილი ბოლოს ასრულდა!}|{სურვილს}|{ასრულდა} geçişsiz
+sec|{ნეტავ სად არის ჩემი გასაღები?} tümcesinde {ნეტავ} ne demektir?|acaba|keşke;hayır;elbette|Soruda merak
+
+@ 3
+tablo: Duygu ve fiili|Ad;Söyleyiş|{სიხარული};{მიხარია}|{შიში};{მეშინია}|{მონატრება};{მენატრება}|{იმედი};{იმედი მაქვს}|{სევდა};{მოწყენილი ვარ}
+tablo: Doğanın aynasında|Doğa;Duygu|{ქარიშხალი};{ბრაზი}|{ვარსკვლავი};{იმედი}|{ნისლი};{დარდი}|{გაზაფხული};{სიხარული}
+anlat: Gürcücede duygu çoğu kez “bana olur”: {მიხარია} (bana sevinç olur), {მენატრება} (bana özlenir). Duyguyu sen yapmazsın, o sana gelir!
+yanlis: {მიხარია, შენ მოხვედი.}|{მიხარია, რომ მოხვედი.}|{მიხარია, რომ} + tümce
+yanlis: {მე ბებიას მენატრება.}|{მე ბებია მენატრება.}|Özlenen kişi yalın kalır.
+soz: სიხარული = sevinç
+soz: შიში = korku
+soz: ბრაზი = öfke
+soz: მონატრება = özlem
+soz: მენატრება = onu özlüyorum
+soz: მენატრები = seni özlüyorum
+soz: მიხარია = seviniyorum
+soz: მოწყენილი = üzgün, canı sıkkın
+orn: ძალიან მენატრები! = Seni çok özlüyorum!
+orn: მიხარია, რომ მოხვედი. = Geldiğine sevindim.
+orn: შიშს დიდი თვალები აქვს. = Korkunun gözleri büyüktür.
+orn: იმედი მაქვს, მალე გნახავ. = Umarım yakında seni görürüm.
+kon: ბებია: რატომ ხარ მოწყენილი? = Neden canın sıkkın?
+kon: ანა: ზაფხული მენატრება. = Yazı özlüyorum.
+kon: ბებია: ზაფხულში რა გენატრებოდა? = Yazın neyi özlüyordun?
+kon: ანა: თოვლი. = Karı.
+kon: ბებია: აბა, რა გიხარია ახლა? = Peki şimdi neye seviniyorsun?
+kon: ანა: ... რომ შენ მეკითხები. = ... Bana sorduğuna.
+[dene]
+sec|“Seni çok özlüyorum!” hangisidir?|{ძალიან მენატრები!}|{ძალიან მიხარია!};{ძალიან მეშინია!};{ძალიან მიყვარხარ!}|{მონატრება}
+sec|{შიშს დიდი თვალები აქვს} ne anlatır?|Korku her şeyi büyütür.|Korkak insanın gözü büyüktür.;Karanlıkta görülmez.;Korku kördür.|atasözü
+[test]
+esle|Duyguyu fiiliyle eşleştir.|{სიხარული}={მიხარია};{შიში}={მეშინია};{მონატრება}={მენატრება};{სიყვარული}={მიყვარს}||Duygu bana gelir.
+sirala|“Geldiğine çok sevindim.”|{ძალიან მიხარია, რომ მოხვედი.}|{თუ}|{მიხარია, რომ}
+sec|{ბრაზი} hangi doğa olayına benzetildi?|{ქარიშხალი}|{ნისლი};{გაზაფხული};{ვარსკვლავი}|öfke – fırtına
+
+@ 4
+tablo: Sahnedekine yardım|Söz;Türkçe|{ნუ ღელავ!};Heyecanlanma!|{ღრმად ისუნთქე.};Derin nefes al.|{გაბედე!};Cesur ol!|{ყოჩაღ!};Aferin!, Bravo!
+anlat: Alkış için iki söz: {ტაში დაუკრა} (alkışladı) ve {ტაში!} (Alkış!). Şiir bitince Gürcüler {ყოჩაღ!} ya da {ვაშა!} (yaşa!) diye bağırır.
+yanlis: {არ ღელავ!} (buyruk)|{ნუ ღელავ!}|Yasak buyruk: {ნუ}
+soz: ყოჩაღ! = aferin, bravo
+soz: გაბედე! = cesur ol, göze al
+soz: ღრმად = derince, derin derin
+soz: ისუნთქე = nefes al
+soz: მიუძღვენი = ona adadın
+soz: მივუძღვენი = ona adadım
+soz: ტაში = alkış
+soz: საწოლი = yatak
+orn: ნელა და ღრმად ისუნთქე. = Yavaş ve derin nefes al.
+orn: ეს ლექსი მეგობარს მივუძღვენი. = Bu şiiri arkadaşıma adadım.
+orn: გაბედე, ყველა შენ გისმენს! = Cesur ol, herkes seni dinliyor!
+orn: დარბაზმა ტაში დაუკრა. = Salon alkışladı.
+kon: წამყვანი: შემდეგი პოეტი შვიდი წლისაა. ნინი, მობრძანდი! = Sıradaki şair yedi yaşında. Nini, buyur!
+kon: ნინი: ჩემი ლექსი ძალიან მოკლეა. = Şiirim çok kısa.
+kon: წამყვანი: გისმენთ. = Dinliyoruz.
+kon: ნინი: „კატა რომ ვიყო, მთელი დღე დავიძინებდი. = “Kedi olsam bütün gün uyurdum.
+kon: ნინი: და დედა იტყოდა: რა ჭკვიანია!“ = Annem de, ne kadar akıllı, derdi!”
+kon: დედა: ნინი! = Nini!
+kon: წამყვანი: ყოჩაღ! ვის მიუძღვენი ეს ლექსი? = Aferin! Bu şiiri kime adadın?
+kon: ნინი: ჩემს საწოლს. = Yatağıma.
+[dene]
+sec|{ყოჩაღ!} ne zaman söylenir?|birini kutlarken|özür dilerken;uyarırken;ayrılırken|aferin
+sec|Nini şiirini kime adadı?|yatağına|annesine;kedisine;sunucuya|{ჩემს საწოლს}
+[test]
+esle|Durumu sözle eşleştir.|heyecanlı={ნუ ღელავ!};nefesi kesilmiş={ღრმად ისუნთქე.};çekiniyor={გაბედე!};başardı={ყოჩაღ!}||Sahnedekine yardım
+sirala|“Bu şiiri nineme adadım.”|{ეს ლექსი ბებიას მივუძღვენი.}|{ბებია}|Kime? {-ს}
+dinle|{დარბაზმა ტაში დაუკრა.}|Salon alkışladı.|Salon boşaldı.;Salonda müzik çaldı.;Salon sustu.|{ტაში}
+
+@ 5
+tablo: Kim ne çizdi?|Kişi;Resim|{ნიკა};{ლურჯი ცხენი, წითელი ჩიტი}|{ლილე};{მწვანე ხიდი}|{უცნობი ბიჭი};{ფეხბურთელი}
+anlat: Mavi atın yolculuğu burada bitmedi. Kapıyı çalan kızla neler oldu? (ders için yazıldı)
+oku: გოგოს ლილე ერქვა. ის მეზობელ ქუჩაზე ცხოვრობდა. = Kızın adı Lileʼydi. Yandaki sokakta oturuyordu.
+oku: „ცხენი მარტოა. მეგობარი რომ ჰყავდეს, უფრო შორს გაფრინდებოდა“, თქვა მან. = “At yalnız. Bir arkadaşı olsa daha uzağa uçardı,” dedi.
+oku: ნიკამ წითელი ჩიტი დახატა, ლილემ – მწვანე ხიდი. = Nika kırmızı bir kuş çizdi, Lile ise yeşil bir köprü.
+oku: საღამოს სამივე ნახატი ქარს გაატანეს. = Akşam üç resmi de rüzgârla yolladılar.
+oku: ერთი კვირა არავინ მოსულა. = Bir hafta kimse gelmedi.
+oku: მერვე დღეს კიბეზე ხმაური გაისმა. კართან ხუთი ბავშვი იდგა, ხელში ნახატებით. = Sekizinci gün merdivende bir gürültü duyuldu. Kapıda ellerinde resimlerle beş çocuk duruyordu.
+oku: ერთ ნახატზე ფეხბურთელი იყო: „თუ გარეთ ვერ გამოდიხარ, თამაშს ჩვენ მოგიტანთ“. = Resimlerden birinde bir futbolcu vardı: “Dışarı çıkamıyorsan oyunu sana biz getiririz.”
+oku: იმ საღამოს ფანჯარა ღია დარჩა. = O akşam pencere açık kaldı.
+soz: ერქვა = adı ... idi
+soz: გაატანეს = (onunla) yolladılar
+soz: სამივე = üçü de
+soz: გაისმა = duyuldu
+soz: ფეხბურთელი = futbolcu
+soz: მოგიტანთ = sana getiririz
+soz: ღია დარჩა = açık kaldı
+yanlis: {ნიკას ჩიტი დახატა.}|{ნიკამ ჩიტი დახატა.}|Bitmiş geçişli iş: {-მ}
+orn: ჩემს პირველ ძაღლს ბურია ერქვა. = İlk köpeğimin adı Buriaʼydı.
+orn: უცებ ნაცნობი ხმა გაისმა. = Birden tanıdık bir ses duyuldu.
+orn: წიგნი დედას გავატანე. = Kitabı annemle yolladım.
+[dene]
+sec|Lile neden yeni resimler çizmek istedi?|At yalnız kalmasın diye|Kâğıt çoktu diye;Yarışma vardı diye;Nika istedi diye|{ცხენი მარტოა}
+sec|Beş çocuk Nikaʼya ne getirdi?|oyunu|bir at;bir ilaç;bir kitap|{თამაშს ჩვენ მოგიტანთ}
+[test]
+sirala|“Birden tanıdık bir ses duyuldu.”|{უცებ ნაცნობი ხმა გაისმა.}|{ხმამ}|{გაისმა} geçişsiz
+sec|Pencerenin açık kalması neyi gösterir?|Nika artık umutla bekliyor.|Hava sıcaktı.;Pencere bozuldu.;Unuttular.|çıkarım
+dinle|{ერთი კვირა არავინ მოსულა.}|Bir hafta kimse gelmedi.|Bir hafta sonra herkes geldi.;Bir kişi geldi.;Haftada bir gelirler.|{არავინ მოსულა}
+
+@ 6
+tablo: Barataşviliʼnin yolu|Yıl;Olay|1817;{დაიბადა თბილისში}|1842;{„მერანი“}|1845;{გარდაიცვალა განჯაში}|1893;{დაბრუნდა თბილისში}
+tablo: İki atın şiiri|Şair;Şiir;At|{ბარათაშვილი};{„მერანი“};özgürlük|{გალაკტიონი};{„ლურჯა ცხენები“};gizem
+anlat: Bir imge kuşaktan kuşağa geçer. Barataşviliʼnin atı yol açar; yetmiş yıl sonra başka bir şair onun ardından mavi atlar koşturur.
+yanlis: {ხიდს ბარათაშვილი ხიდი ჰქვია.}|{ხიდს ბარათაშვილის ხიდი ჰქვია.}|Kimin köprüsü? {-ის}
+soz: ლურჯა = boz mavi, kır (at)
+soz: სიზმარი = düş (uykuda)
+soz: ნაპირი = kıyı
+soz: აერთებს = birleştiriyor
+soz: სიმბოლო = simge
+soz: გამოქვეყნდა = yayımlandı
+soz: მარადისობა = sonsuzluk
+orn: ხიდი ორ ნაპირს აერთებს. = Köprü iki kıyıyı birleştirir.
+orn: ღამით უცნაური სიზმარი ვნახე. = Gece tuhaf bir düş gördüm.
+orn: ლექსი ათას ცხრაას თხუთმეტ წელს გამოქვეყნდა. = Şiir 1915 yılında yayımlandı.
+orn: ცხენი თავისუფლების სიმბოლოა. = At özgürlüğün simgesidir.
+kultur: Gürcü şiirinin başka ünlü atları da vardır: Galaktion Tabidze 1915ʼte “{ლურჯა ცხენები}”ni (Mavi Atlar) yayımladı. Bu atlar sis ve sessizlik içinde, nereye gittiği bilinmeden koşar. Ne anlattıkları bugün bile tartışılır. Galaktionʼa çoğu kez “şairlerin kralı” denir.
+kon: ელიფი: ამ ხიდს რატომ ჰქვია ბარათაშვილის ხიდი? = Bu köprünün adı neden Barataşvili Köprüsü?
+kon: გიდი: იმიტომ, რომ ორ ნაპირს აერთებს. = Çünkü iki kıyıyı birleştiriyor.
+kon: ელიფი: ყველა ხიდი აერთებს ორ ნაპირს! = Bütün köprüler iki kıyıyı birleştirir!
+kon: გიდი: პოეტიც ასეა. ერთ ნაპირზე ის დგას, მეორეზე – შენ. = Şair de öyle. Bir kıyıda o durur, ötekinde sen.
+kon: ელიფი: და მერანი? = Ya Merani?
+kon: გიდი: მერანს ხიდი არ სჭირდება. = Meraniʼnin köprüye ihtiyacı yok.
+[dene]
+sec|“Mavi Atlar” kimin şiiridir?|{გალაკტიონ ტაბიძე}|{ნიკოლოზ ბარათაშვილი};{ვაჟა-ფშაველა};{ილია ჭავჭავაძე}|1915
+sec|Uykuda görülen düş hangisidir?|{სიზმარი}|{ოცნება};{სურვილი};{იმედი}|{სიზმარი ვნახე}
+[test]
+esle|Yılı olayla eşleştir.|1817=doğdu;1842={„მერანი“};1845=öldü;1915={„ლურჯა ცხენები“}||Atların şiiri
+sirala|“Köprü iki kıyıyı birleştiriyor.”|{ხიდი ორ ნაპირს აერთებს.}|{ნაპირი}|Süren iş: nesne {-ს}
+sec|Rehbere göre şair neye benzer?|köprüye|ata;rüzgâra;kıyıya|İki kıyı: o ve sen
+
+@ 7|Yazma|“Ben ... olsam” şiiri
+anlat: Tek kalıpla bir şiir kuracağız: {მე რომ ... ვიყო, ...დი}. Önce örneği oku. Hangi dize en çok sana benziyor? (ders için yazıldı)
+oku: მე რომ ქარი ვიყო, შენს ფანჯარასთან ნელა ჩავივლიდი. = Ben rüzgâr olsam pencerenin önünden yavaşça geçerdim.
+oku: მე რომ წვიმა ვიყო, მხოლოდ ღამით მოვიდოდი. = Ben yağmur olsam yalnız geceleri gelirdim.
+oku: მე რომ გზა ვიყო, ყოველთვის სახლისკენ წაგიყვანდი. = Ben yol olsam seni hep eve doğru götürürdüm.
+oku: მე რომ საათი ვიყო, კვირა დილით გავჩერდებოდი. = Ben saat olsam pazar sabahı dururdum.
+oku: მე რომ სიტყვა ვიყო, შენი სახელი ვიქნებოდი. = Ben sözcük olsam senin adın olurdum.
+oku: მაგრამ მე მხოლოდ მე ვარ. = Ama ben yalnızca benim.
+oku: და აქ ვარ. = Ve buradayım.
+soz: ჩავივლიდი = önünden geçerdim
+soz: წაგიყვანდი = seni götürürdüm
+soz: გავჩერდებოდი = dururdum
+soz: ვიქნებოდი = olurdum
+soz: სახლისკენ = eve doğru
+soz: სტრიქონი = dize, satır
+soz: ბოლო = son
+soz: მოულოდნელი = beklenmedik
+tablo: Şiirin iskeleti|Dize;Ne olsam?;Örnek|1–2;doğa;{ქარი, წვიმა}|3–4;yol, nesne;{გზა, საათი}|5;soyut;{სიტყვა}|6–7;kendim;{მაგრამ მე ...}
+anlat: Şiirin gücü dönüşte: Beş dize boyunca düş kurulur, altıncıda {მაგრამ} gelir ve yere inilir. Düşten sonra gelen en yalın söz en güçlüsüdür: {და აქ ვარ}.
+yanlis: {მე რომ ქარი ვარ, ჩავივლიდი.}|{მე რომ ქარი ვიყო, ჩავივლიდი.}|{რომ ვიყო}
+yanlis: {მე რომ გზა ვიყო, წაგიყვან.}|{მე რომ გზა ვიყო, წაგიყვანდი.}|Sonuç: {-დი}
+orn: მე რომ წიგნი ვიყო, სქელი ვიქნებოდი. = Ben kitap olsam kalın olurdum.
+orn: ბოლო სტრიქონი მოულოდნელი უნდა იყოს. = Son dize beklenmedik olmalı.
+anlat: Yazma görevi: Yedi dizelik kendi şiirini yaz. İki doğa, iki nesne, bir soyut ad seç. Altıncı dize {მაგრამ} ile başlasın. Sonra yüksek sesle, her virgülde durarak oku.
+[dene]
+sec|Saat olsa ne yapardı?|pazar sabahı dururdu|hızlı giderdi;çalardı;geri giderdi|{გავჩერდებოდი}
+sec|Boşluğa ne gelir? {მე რომ ჩიტი ___, გავფრინდებოდი.}|{ვიყო}|{ვარ};{ვიქნები};{ვიყავი}|{რომ ვიყო}
+dinle|{მაგრამ მე მხოლოდ მე ვარ.}|Ama ben yalnızca benim.|Ama ben yalnız değilim.;Yalnız ben geldim.;Ama bu benim değil.|{მხოლოდ} yalnızca
+sirala|“Ben kitap olsam kalın olurdum.”|{მე რომ წიგნი ვიყო, სქელი ვიქნებოდი.}|{თუ}|Düş: {რომ ... ვიყო}
+yaz|“Dize” sözcüğünü Gürcüce yaz.|{სტრიქონი}||{სტრი-ქო-ნი}
+[test]
+sec|Şiirde dönüş hangi sözcükle başlar?|{მაგრამ}|{რომ};{და};{მხოლოდ}|ama
+esle|Varlığı işiyle eşleştir.|{ქარი}={ჩავივლიდი};{გზა}={სახლისკენ წაგიყვანდი};{საათი}={გავჩერდებოდი};{სიტყვა}={შენი სახელი ვიქნებოდი}||“Olsam” şiiri
+dinle|{ყოველთვის სახლისკენ წაგიყვანდი.}|Seni hep eve doğru götürürdüm.|Eve hep geç gelirdim.;Seni evden alırım.;Evi hep özlerdim.|{წაგიყვანდი}
+sirala|“Yalnız geceleri gelirdim.”|{მე მხოლოდ ღამით მოვიდოდი.}|{მოვალ}|{-დი}: gelirdim
+yaz|“Yol” sözcüğünü Gürcüce yaz.|{გზა}||{გ-ზა}
+sec|{შენი სახელი ვიქნებოდი} neden dokunaklıdır?|En sevdiği sözcük onun adıdır.|Adını unutmuştur.;Ad değiştirmek ister.;Sözlük yazıyordur.|imge
+sec|{მოულოდნელი} ne demektir?|beklenmedik|uzun;sıkıcı;son|{ბოლო სტრიქონი}
+sec|Son dize kaç sözcüktür ve neden etkilidir?|üç sözcük, çünkü yalın|on sözcük, çünkü ayrıntılı;bir sözcük, çünkü bağırıyor;yedi sözcük, çünkü uyaklı|{და აქ ვარ}
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özeti oku. Sonra bir dilek, bir düş ve bir özlem söyle.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Olsa;{... რომ მქონდეს, ...დი}|Keşke;{ნეტავ იყოს! ნეტავ მყავდეს!}|Keşke ... -seydi;{ნეტავ წავსულიყავი!}|Özlemek;{მენატრები}|Sevinmek;{მიხარია, რომ ...}|Adamak;{მივუძღვენი}
+anlat: Çeviri tuzağı: “Düş” iki sözcüktür. Uykuda {სიზმარი} görülür ({სიზმარი ვნახე}), uyanıkken {ოცნება} kurulur ({ვოცნებობ}). “Tatlı rüyalar” ise {ტკბილი სიზმრები}dir.
+yanlis: {გუშინ ღამით ოცნება ვნახე.}|{გუშინ ღამით სიზმარი ვნახე.}|Uykuda: {სიზმარი}
+soz: ვოცნებობ = düş kuruyorum, hayal ediyorum
+orn: ზღვაზე ვოცნებობ. = Denizi hayal ediyorum.
+orn: ტკბილი სიზმრები! = Tatlı rüyalar!
+orn: სურვილი ჩუმად უნდა თქვა. = Dilek sessizce söylenmeli.
+kultur: Gürcücede birine canı gönülden seslenirken {გენაცვალე} denir. Tam çevrilmez: “sana kurban olayım, senin yerine geçeyim” gibi bir sevgi sözüdür; anneler, nineler, hatta pazardaki satıcılar söyler. Türkçedeki “kurban olduğum”un sıcak komşusu!
+soz: გენაცვალე = canım, kurban olayım (sevgi sözü)
+oku: ვარსკვლავების მაღაზია = Yıldız dükkânı
+oku: ბაბუა ირაკლის პატარა მაღაზია ჰქონდა. კარზე ეწერა: „იყიდება ვარსკვლავები“. = İrakli Dedeʼnin küçük bir dükkânı vardı. Kapıda “Satılık yıldızlar” yazıyordu.
+oku: ხალხი იცინოდა. შიგნით მხოლოდ ცარიელი ქილები იდგა. = İnsanlar gülerdi. İçeride yalnızca boş kavanozlar dururdu.
+oku: ერთ საღამოს პატარა ბიჭი შევიდა: „ერთი ვარსკვლავი რა ღირს?“ = Bir akşam küçük bir oğlan girdi: “Bir yıldız kaça?”
+oku: „ერთი ოცნება“, უპასუხა ბაბუამ და ქილა მისცა. „ღამით სახურავზე გახსენი.“ = “Bir düş,” diye yanıtladı dede ve ona bir kavanoz verdi. “Gece çatıda aç.”
+oku: ბიჭი სახურავზე ავიდა, ქილა გახსნა და ცას ახედა. = Oğlan çatıya çıktı, kavanozu açtı ve göğe baktı.
+oku: პირველად ნახა, რამდენი ვარსკვლავი იყო ქალაქის თავზე. = Kentin üstünde ne çok yıldız olduğunu ilk kez gördü.
+oku: დილით ქილა უკან მიიტანა: „ძალიან პატარაა“. = Sabah kavanozu geri götürdü: “Çok küçük.”
+oku: ბაბუამ გაიღიმა: „ყველა ასე ამბობს“. = Dede gülümsedi: “Herkes öyle söyler.”
+soz: შიგნით = içeride
+soz: გახსენი = aç
+soz: ახედა = yukarı baktı
+soz: თავზე = tepesinde, üstünde
+soz: უკან = geri; arkada
+soz: მიიტანა = götürdü
+anlat: Yazma görevi: Ertesi gün dükkâna kim geldi, neyin parasını neyle ödedi? Sekiz tümceyle yaz. İki {რომ ... იყოს}, bir {ნეტავ} kullan.
+[dene]
+sec|Dede gerçekte ne satıyordu?|göğe bakma alışkanlığını|kavanoz;yıldız tozu;masal kitabı|çıkarım
+sec|“Denizi hayal ediyorum.” hangisidir?|{ზღვაზე ვოცნებობ.}|{ზღვა მესიზმრა.};{ზღვას ვხედავ.};{ზღვა მეშინია.}|Uyanıkken: {ვოცნებობ}
+sirala|“Oğlan gece göğe baktı.”|{ბიჭმა ღამით ცას ახედა.}|{ცა}|Neye? {-ს}
+yaz|“Dilek” sözcüğünü Gürcüce yaz.|{სურვილი}||{სურ-ვი-ლი}
+dinle|{ტკბილი სიზმრები!}|Tatlı rüyalar!|Tatlı yedin mi?;Güzel düşler kurdum.;İyi günler!|{სიზმარი}
+[test]
+sec|Oğlan kavanozu neden geri getirdi?|Yıldızlar ona sığmazdı.|Kavanoz kırıktı.;Parası yoktu.;Yıldız kaçmıştı.|{ძალიან პატარაა}
+sirala|“Acaba annem beni özlüyor mu?”|{ნეტავ დედას თუ ვენატრები?}|{მენატრება}|Beni özlüyor: {ვენატრები}
+dinle|{ნეტავ მცოდნოდა!}|Keşke bilseydim!|Keşke bilsem!;Acaba biliyor mu?;Bilmiyordum.|geçmişe keşke
+sec|Boşluğa ne gelir? {ნეტავ და ___!}|{მყავდეს}|{მქონდეს};{იყოს};{მყავს}|Canlı
+yaz|“Alkış” sözcüğünü Gürcüce yaz.|{ტაში}||{ტა-ში}
+sec|{გენაცვალე} nasıl bir sözdür?|sevgi sözü|kızgınlık;resmî selam;uyarı|çevrilmesi güç
+esle|İki yarıyı birleştir.|{მიხარია,}={რომ მოხვედი};{დრო რომ მქონდეს,}={მოვიდოდი};{ნეტავ არ}={წვიმდეს!};{სიზმარი}={ვნახე}||Ünitenin kalıpları
+sec|{პირველად ნახა} ne demektir?|ilk kez gördü|önce baktı;birinciyi gördü;yeniden gördü|{პირველად}
+
+@@
+sec|{ნეტავ წავსულიყავი!} ne demektir?|Keşke gitseydim!|Keşke gitsem!;Acaba gitti mi?;Gitmek yasak!|geçmiş
+dinle|{ძალიან მენატრები.}|Seni çok özlüyorum.|Seni çok seviyorum.;Senden korkuyorum.;Seni bekliyorum.|{მენატრები}
+sirala|“Vaktim olsa gelirdim.”|{დრო რომ მქონდეს, მოვიდოდი.}|{თუ}|Düş: {რომ}
+sec|{უჩინარი} ne demektir?|görünmez|korkak;hızlı;sessiz|{უჩინარი რომ ვიყო}
+yaz|“Sevinç” sözcüğünü Gürcüce yaz.|{სიხარული}||{სი-ხა-რუ-ლი}

@@ -1,0 +1,289 @@
+@ 1
+tablo: “Ben”den “o”ya|Ben;O|{მახსოვს};{ახსოვს}|{მინდოდა};{უნდოდა}|{ვიცოდი};{იცოდა}|{მყავდა};{ჰყავდა}|{მომწონდა};{მოსწონდა}
+tablo: Üç anlatıcı|Kim?;Örnek|ben;{ტყეში გავიქეცი.}|o;{ნუკრი ტყეში გაიქცა.}|sen;{შენ ტყეში გარბიხარ.}
+anlat: Üçüncü ve ender bir yol: “sen” anlatıcısı. {წარმოიდგინე: შენ პატარა ჩიტი ხარ ...} (Hayal et: Sen küçük bir kuşsun...) Okuru doğrudan kahramanın yerine oturtur.
+anlat: Her anlatıcıya inanma! “Ben” diyen kişi yanılabilir, abartabilir, hatta yalan söyleyebilir. Edebiyatta buna güvenilmez anlatıcı denir. Aşağıdaki konuşmada birini yakala.
+yanlis: {ის ვნახე წყარო.}|{მან ნახა წყარო.}|Bitmiş geçişli iş: {მან}
+yanlis: {მას ბავშვობა კარგად მახსოვს.}|{მას ბავშვობა კარგად ახსოვს.}|Onun belleği: {ახსოვს}
+soz: მახსოვს = anımsıyorum
+soz: ახსოვს = anımsıyor
+soz: წარმოიდგინე = hayal et
+soz: ლარნაკი = vazo
+soz: ჩამოვარდა = (yukarıdan) düştü
+soz: გააქნია = salladı
+soz: დაიყეფა = havladı
+soz: აინტერესებს = onu ilgilendiriyor
+orn: მახსოვს, როგორ თოვდა იმ დღეს. = O gün nasıl kar yağdığını anımsıyorum.
+orn: წარმოიდგინე, რომ ჩიტი ხარ. = Kuş olduğunu hayal et.
+orn: მას ყველაფერი კარგად ახსოვს. = O her şeyi iyi anımsıyor.
+orn: ჩემი აზრი არავის აინტერესებს? = Benim düşüncem kimseyi ilgilendirmiyor mu?
+kon: დედა: ვინ გატეხა ლარნაკი? = Vazoyu kim kırdı?
+kon: კატა: მე მხოლოდ გავიარე. ლარნაკი თვითონ ჩამოვარდა. = Ben yalnızca geçtim. Vazo kendi düştü.
+kon: ძაღლი: მე ვნახე! კატამ კუდი გააქნია! = Ben gördüm! Kedi kuyruğunu salladı!
+kon: კატა: ძაღლმა დაიყეფა და შემეშინდა. = Köpek havladı, ben de korktum.
+kon: ძაღლი: იმიტომ დავიყეფე, რომ ლარნაკი ვარდებოდა! = Vazo düşüyor diye havladım!
+kon: დედა: ვის დავუჯერო? = Kime inanayım?
+kon: ლარნაკი: ჩემი აზრი არავის აინტერესებს? = Benim düşüncem kimseyi ilgilendirmiyor mu?
+[dene]
+sec|“Ben” anlatıcısının sınırı nedir?|yalnız kendi gördüğünü bilir|herkesin aklını okur;hiç konuşmaz;hep doğruyu söyler|{მე}
+sec|{უნდოდა} sözcüğünün “ben” biçimi nedir?|{მინდოდა}|{გინდოდა};{უნდა};{ვინდოდა}|istiyordum
+[test]
+esle|“Ben”i “o” ile eşleştir.|{მახსოვს}={ახსოვს};{ვიცოდი}={იცოდა};{მყავდა}={ჰყავდა};{მინდოდა}={უნდოდა}||Anlatıcı değişince
+sirala|“Annesi her şeyi anımsıyor.”|{დედამისს ყველაფერი ახსოვს.}|{მახსოვს}|Anımsayan {-ს} alır
+sec|Kedinin anlattığı neden kuşkulu?|Suçu vazoya atıyor.|Hiç konuşmuyor.;Vazoyu görmemiş.;Köpeği övüyor.|güvenilmez anlatıcı
+
+@ 2
+tablo: Uçmanın yönleri|Nereye?;Fiil|oraya;{მიფრინდა}|buraya;{მოფრინდა}|içeri;{შეფრინდა}|dışarı;{გაფრინდა}|yukarı;{აფრინდა}|karşıya;{გადაფრინდა}
+tablo: Sıçramanın yönleri|Nereye?;Fiil|üstüne;{ახტა}|içine, aşağı;{ჩახტა}|üstünden;{გადაახტა}|yerinde;{შეხტა}
+anlat: İki soru sor: Nereye? (ön ek) Kim yaptı ve nasıl? (ek) {ჩიტი აფრინდა} derken kuş ek almaz; {კატამ აირბინა} derken kedi {-მ} alır. Uçmak, sıçramak, kaçmak ek istemez.
+yanlis: {ჩიტმა აფრინდა.}|{ჩიტი აფრინდა.}|{აფრინდა} ek istemez
+yanlis: {კატა კიბე აირბინა.}|{კატამ კიბე აირბინა.}|{აირბინა} ister: {-მ}
+soz: აფრინდა = havalandı
+soz: მოფრინდა = uçup geldi
+soz: ახტა = üstüne sıçradı
+soz: ჩახტა = içine atladı
+soz: გადაახტა = üstünden atladı
+soz: შეხტა = yerinden sıçradı
+soz: ღობე = çit
+soz: თაგვი = fare
+orn: ბაყაყი წყალში ჩახტა. = Kurbağa suya atladı.
+orn: ცხენი ღობეს გადაახტა. = At çitin üstünden atladı.
+orn: ჩიტი ფანჯარასთან მოფრინდა. = Kuş pencerenin yanına uçup geldi.
+orn: ხმაურზე ყველა შეხტა. = Gürültüyle herkes yerinden sıçradı.
+kon: კომენტატორი: კატამ ოთახში შეირბინა! = Kedi odaya koşarak girdi!
+kon: კომენტატორი: თაგვმა მაგიდის ქვეშ გაირბინა! = Fare masanın altından koşup geçti!
+kon: ბებია: ნეტავ რა ხმაურია? = Acaba bu ne gürültü?
+kon: კომენტატორი: კატა სკამზე ახტა, სკამიდან – თაროზე, თაროდან ... = Kedi sandalyeye sıçradı, sandalyeden rafa, raftan ...
+kon: ბებია: ჩემს ტორტზე! = Pastamın üstüne!
+kon: კომენტატორი: თაგვი იგებს: ერთით ნული! = Fare kazanıyor: bir sıfır!
+soz: კომენტატორი = spor spikeri
+soz: იგებს = kazanıyor
+[dene]
+sec|“Kurbağa suya atladı.” hangisidir?|{ბაყაყი წყალში ჩახტა.}|{ბაყაყი წყალზე ახტა.};{ბაყაყი წყალს გადაახტა.};{ბაყაყი წყალში შეხტა.}|içine: {ჩა-}
+sec|Kedi sonunda nereye kondu?|{ტორტზე}|{სკამზე};{თაროზე};{ფანჯარაზე}|Ninenin pastası!
+[test]
+esle|Yönü fiille eşleştir.|yukarı={აფრინდა};dışarı={გაფრინდა};karşıya={გადაფრინდა};buraya={მოფრინდა}||Ön ekler
+sirala|“At çitin üstünden atladı.”|{ცხენი ღობეს გადაახტა.}|{ცხენმა}|Sıçrayan ek almaz
+sec|Boşluğa ne gelir? {___ ქუჩა გადაირბინა.}|{ძაღლმა}|{ძაღლი};{ძაღლს};{ძაღლის}|{გადაირბინა}: {-მა}
+
+@ 3
+tablo: Kim nerede yaşar?|Hayvan;Ev|{ჩიტი};{ბუდე}|{დათვი};{ბუნაგი}|{კურდღელი};{სორო}|{ფუტკარი};{სკა}
+tablo: Merhametin beş adımı|Fiil;Türkçe|{შეეცოდა};ona acıdı|{გადაარჩინა};kurtardı|{შეუხვია};(yarasını) sardı|{მოუარა};ona baktı|{გაუშვა};salıverdi
+anlat: Merhamet acımakla başlar ama orada durmaz: {გადაარჩინა, შეუხვია, მოუარა}. Son adım en güçtür: {გაუშვა} (salıverdi). Sevdiğini özgür bırakmak!
+yanlis: {ბიჭი ჩიტი შეეცოდა.}|{ბიჭს ჩიტი შეეცოდა.}|Acıyan kişi {-ს} alır.
+yanlis: {ბიჭმა ჩიტს გაუშვა.}|{ბიჭმა ჩიტი გაუშვა.}|Salıverilen yalın kalır.
+soz: ბუნაგი = in
+soz: სორო = yuva deliği, oyuk
+soz: სკა = kovan
+soz: ფრთა = kanat
+soz: ჭრილობა = yara
+soz: შეუხვია = sardı
+soz: გადაარჩინა = kurtardı
+soz: გაუშვა = salıverdi, bıraktı
+orn: ექიმმა ძაღლი გადაარჩინა. = Doktor köpeği kurtardı.
+orn: გოგომ ჩიტს ფრთა შეუხვია. = Kız kuşun kanadını sardı.
+orn: დათვს ბუნაგში სძინავს. = Ayı ininde uyuyor.
+orn: როცა ჩიტი გამოჯანმრთელდა, ბიჭმა ის გაუშვა. = Kuş iyileşince oğlan onu salıverdi.
+soz: გამოჯანმრთელდა = iyileşti
+kon: ვეტერინარი: რა სჭირს ამ ზღარბს? = Bu kirpinin nesi var?
+kon: გოგო: დაბნეულია. ბუჩქს ელაპარაკება. = Şaşkın. Bir çalıyla konuşuyor.
+kon: ვეტერინარი: ეს ბუჩქი არ არის. ეს ჯაგრისია. = O çalı değil. O bir fırça.
+kon: გოგო: მაშინ სათვალე სჭირდება! = O zaman gözlüğe ihtiyacı var!
+kon: ვეტერინარი: არა, მეგობარი სჭირდება. ჯაგრისს ცოტა დაუტოვეთ. = Hayır, arkadaşa ihtiyacı var. Fırçayı biraz onda bırakın.
+soz: ვეტერინარი = veteriner
+soz: ზღარბი = kirpi
+soz: ბუჩქი = çalı
+soz: ჯაგრისი = fırça
+[dene]
+sec|{სკა} kimin evidir?|{ფუტკარი}|{დათვი};{ჩიტი};{კურდღელი}|kovan
+sec|Boşluğa ne gelir? {გოგოს ძაღლი ___.}|{შეეცოდა}|{შეუხვია};{გაუშვა};{გადაარჩინა}|Acıyan {-ს}
+[test]
+esle|Hayvanı eviyle eşleştir.|{ჩიტი}={ბუდე};{დათვი}={ბუნაგი};{კურდღელი}={სორო};{ფუტკარი}={სკა}||Evler
+sirala|“Kız kuşun kanadını sardı.”|{გოგომ ჩიტს ფრთა შეუხვია.}|{ჩიტი}|Kimin? {-ს}
+sec|Veterinere göre kirpiye ne gerekiyordu?|bir arkadaş|gözlük;ilaç;yuva|{მეგობარი სჭირდება}
+
+@ 4
+tablo: Oyuncunun araçları|Araç;Türkçe|{ხმა};ses|{ჟესტი};el kol hareketi|{პაუზა};duraklama|{მზერა};bakış|{ნიღაბი};maske
+anlat: Geçen görevde karga köpekle konuşacaktı. İşte bir çözüm! Karganın hilesine bak: Köpeği kovalamıyor, ona sayı saydırıyor.
+yanlis: {რამდენი ფეხები გაქვთ?}|{რამდენი ფეხი გაქვთ?}|{რამდენი} + tekil
+soz: დარწმუნებული = emin
+soz: დათვალეთ = sayın
+soz: კუდი = kuyruk
+soz: მოიცა = dur, bekle
+soz: პაუზა = duraklama
+soz: მზერა = bakış
+soz: ნიღაბი = maske
+orn: დარწმუნებული ხარ? = Emin misin?
+orn: მოიცა, ერთი კითხვა მაქვს. = Dur, bir sorum var.
+orn: მისი მზერა ყველაფერს ამბობდა. = Bakışı her şeyi söylüyordu.
+orn: პაუზა ზოგჯერ სიტყვაზე ძლიერია. = Duraklama bazen sözden güçlüdür.
+kon: ყვავი: ბატონო ძაღლო, რამდენი ფეხი გაქვთ? = Sayın Köpek, kaç bacağınız var?
+kon: ძაღლი: ოთხი. რატომ მეკითხები? = Dört. Neden soruyorsun?
+kon: ყვავი: ზემოდან ხუთი ჩანს. = Yukarıdan beş görünüyor.
+kon: ძაღლი: ეს კუდია! = O kuyruk!
+kon: ყვავი: დარწმუნებული ხართ? დათვალეთ, გთხოვთ. = Emin misiniz? Sayın lütfen.
+kon: ძაღლი: ერთი, ორი, სამი ... მოიცა, ის ნუკრი სად წავიდა? = Bir, iki, üç ... Dur, o yavru nereye gitti?
+kon: ყვავი: რომელი ნუკრი? თქვენ ფეხებს ითვლიდით. = Hangi yavru? Siz bacaklarınızı sayıyordunuz.
+[dene]
+sec|Karga köpeği nasıl oyaladı?|ona saydırarak|kovalayarak;yemek vererek;şarkı söyleyerek|{დათვალეთ, გთხოვთ}
+sec|{მოიცა!} ne demektir?|Dur, bekle!|Koş!;Say!;Gel!|konuşma dili
+[test]
+esle|Aracı anlamıyla eşleştir.|{ხმა}=ses;{მზერა}=bakış;{პაუზა}=duraklama;{ნიღაბი}=maske||Sahnede
+sirala|“Sayın Köpek, emin misiniz?”|{ბატონო ძაღლო, დარწმუნებული ხართ?}|{ძაღლი}|Seslenme: {-ო}
+dinle|{ზემოდან ხუთი ჩანს.}|Yukarıdan beş görünüyor.|Yukarıda beş kuş var.;Beşi yukarı çıktı.;Saat beşi gösteriyor.|{ჩანს}
+
+@ 5
+tablo: İki yürüyüş|Avcı;Korucu|{ხმაური};{სიჩუმე}|{მისდევს} (kovalar);{ელოდება} (bekler)|{იღებს} (alır);{ტოვებს} (bırakır)
+anlat: Aynı pınara başka bir gün bir korucu geldi. Bu kez “ben” diyen o. (ders için yazıldı)
+oku: მე ტყის მცველი ვარ. ოცი წელია, ამ ბილიკებზე დავდივარ. = Ben orman korucusuyum. Yirmi yıldır bu patikalarda yürüyorum.
+oku: ერთ დილას წყაროსთან პატარა კვალი ვნახე. მხოლოდ ერთი. = Bir sabah pınarın yanında küçük bir iz gördüm. Tek başına.
+oku: გავჩერდი. ჩემი ნაბიჯი ხმამაღალია, შიში კი – უფრო ხმამაღალი. = Durdum. Adımım gürültülüdür, korku ise daha gürültülü.
+oku: ფოთლებიდან ორი დიდი თვალი მიყურებდა. = Yaprakların arasından iki büyük göz bana bakıyordu.
+oku: არ მივუახლოვდი. დავჯექი და დიდხანს ჩუმად ვიყავი. = Yaklaşmadım. Oturdum ve uzun süre sessiz kaldım.
+oku: საღამოს მეორე კვალიც გამოჩნდა, უფრო დიდი. დედა დაბრუნდა. = Akşam ikinci bir iz de belirdi, daha büyük. Anne dönmüştü.
+oku: იმ დღეს რვეულში ჩავწერე: „დღეს არაფერი გავაკეთე. კარგად გავაკეთე“. = O gün deftere şunu yazdım: “Bugün hiçbir şey yapmadım. İyi yaptım.”
+soz: მცველი = korucu, koruyucu
+soz: ნაბიჯი = adım
+soz: ხმამაღალი = yüksek sesli
+soz: მივუახლოვდი = yaklaştım
+soz: გამოჩნდა = belirdi, göründü
+soz: ჩავწერე = kaydettim, yazdım
+soz: მისდევს = kovalıyor
+soz: ტოვებს = bırakıyor
+yanlis: {მე ნახა კვალი.}|{მე ვნახე კვალი.}|“Ben” işareti: {ვ-}
+orn: ნელა მივუახლოვდი და ჩუმად დავჯექი. = Yavaşça yaklaştım ve sessizce oturdum.
+orn: თოვლში ახალი კვალი გამოჩნდა. = Karda yeni bir iz belirdi.
+orn: ხმამაღალი სიტყვა ტყეს აშინებს. = Yüksek sesli söz ormanı korkutur.
+soz: აშინებს = korkutuyor
+[dene]
+sec|{დღეს არაფერი გავაკეთე. კარგად გავაკეთე.} ne demek ister?|Karışmamak bazen en iyi yardımdır.|Korucu tembeldir.;Defter boştur.;Ormanda iş yoktur.|çıkarım
+sec|İkinci iz kimindi?|annenin|avcının;köpeğin;korucunun|{უფრო დიდი}
+[test]
+sirala|“Karda yeni bir iz belirdi.”|{თოვლში ახალი კვალი გამოჩნდა.}|{კვალმა}|{გამოჩნდა} geçişsiz
+sec|Korucu yavruyu görünce ne yaptı?|oturup sustu|kucağına aldı;fotoğraf çekti;seslendi|{დიდხანს ჩუმად ვიყავი}
+dinle|{ჩემი ნაბიჯი ხმამაღალია.}|Adımım gürültülüdür.|Adımımı duymuyorum.;Yavaş yürürüm.;Sesim çıkmıyor.|{ხმამაღალი}
+
+@ 6
+tablo: Vaja-Pşavelaʼnın yolu|Yıl;Olay|1861;{დაიბადა ჩარგალში}|1883;{„შვლის ნუკრის ნაამბობი“}|1889;{„ხმელი წიფელი“}|1915;{გარდაიცვალა}
+anlat: {„ხმელი წიფელი“} (Kuru Kayın) öyküsünde de anlatıcı insan değildir: Yaşlı, kurumuş bir kayın ağacı ormanda gördüklerini düşünür. Vajaʼda ağaç dekor değil, tanıktır.
+yanlis: {ხეც და მთაც და წყაროც}|{ხეც, მთაც და წყაროც}|{-ც} üçünde de; {და} yalnız sonuncudan önce
+soz: ვაჟკაცი = yiğit
+soz: ფსევდონიმი = takma ad
+soz: ნაკრძალი = doğa koruma alanı
+soz: წიფელი = kayın (ağacı)
+soz: ხმელი = kuru, kurumuş
+soz: მოწმე = tanık
+soz: ნადირობა = av, avlanma
+orn: ნაკრძალში ნადირობა აკრძალულია. = Doğa koruma alanında avlanmak yasaktır.
+orn: ხმელი ფოთლები ქარს მიჰქონდა. = Kuru yaprakları rüzgâr götürüyordu.
+orn: ძველი ხე ამ სოფლის მოწმეა. = Yaşlı ağaç bu köyün tanığıdır.
+orn: მწერალმა ფსევდონიმი აირჩია. = Yazar bir takma ad seçti.
+soz: მიჰქონდა = götürüyordu
+kultur: Karaca yavrusunun sorusuna yıllar sonra küçük bir yanıt geldi: 1912ʼde Gürcistanʼın doğusunda Lagodehi ormanları koruma altına alındı. Bu, bütün Kafkasyaʼnın ilk doğa koruma alanıydı! Bugün orada karacalar, geyikler ve dağ keçileri yaşıyor.
+kon: ელიფი: „ვაჟა-ფშაველა“ რას ნიშნავს? = “Vaja-Pşavela” ne demek?
+kon: გიდი: „ფშაველი ვაჟკაცი“. ფშავი მთის მხარეა. = “Pşavlı yiğit.” Pşavi bir dağ yöresidir.
+kon: ელიფი: მაშინ ჩემი ფსევდონიმი რა იქნებოდა? = O zaman benim takma adım ne olurdu?
+kon: გიდი: სად დაიბადე? = Nerede doğdun?
+kon: ელიფი: რიზეში. = Rizeʼde.
+kon: გიდი: „ელიფ-რიზელა“! უკვე ერთი მოთხრობა გმართებს. = “Elif-Rizela”! Artık bize bir öykü borçlusun.
+soz: გმართებს = borçlusun
+[dene]
+sec|{„ხმელი წიფელი“} öyküsünde kim anlatır?|kurumuş bir ağaç|bir avcı;bir çoban;bir çocuk|kayın
+sec|Lagodehi neyin ilkiydi?|Kafkasyaʼda doğa koruma alanlarının|müzelerin;gazetelerin;okulların|1912
+[test]
+esle|Yılı olayla eşleştir.|1861=yazar doğdu;1883=karaca öyküsü;1889={„ხმელი წიფელი“};1912={ნაკრძალი}||Zaman çizgisi
+sirala|“Burada avlanmak kesinlikle yasaktır.”|{აქ ნადირობა მკაცრად აკრძალულია.}|{ნადირობს}|İş adı: {ნადირობა}
+sec|{ფსევდონიმი} nedir?|takma ad|soyadı;başlık;imza|{ვაჟა-ფშაველა}
+
+@ 7|Yazma|Bir şemsiyenin günlüğü
+anlat: Bir eşya günlük tutsa ne yazardı? Şemsiyenin bir haftasını oku. En mutlu günü hangisi? (ders için yazıldı)
+oku: ქოლგის დღიური = Şemsiyenin günlüğü
+oku: ორშაბათი. მზეა. კუთხეში ვდგავარ და მოწყენილი ვარ. = Pazartesi. Güneş var. Köşede duruyorum, canım sıkılıyor.
+oku: სამშაბათი. ისევ მზე. კარადა ამბობს, რომ ზარმაცი ვარ. = Salı. Yine güneş. Dolap tembel olduğumu söylüyor.
+oku: ოთხშაბათი. ღრუბლები! გული სწრაფად მიცემს. = Çarşamba. Bulutlar! Kalbim hızlı hızlı çarpıyor.
+oku: ხუთშაბათი. წვიმა! გავიშალე. მთელი ცა ჩემზე ლაპარაკობდა. = Perşembe. Yağmur! Açıldım. Bütün gökyüzü üstümde konuşuyordu.
+oku: პარასკევი. ქარმა გადამაბრუნა. სირცხვილი! ყველა იცინოდა. = Cuma. Rüzgâr beni ters çevirdi. Utanç! Herkes gülüyordu.
+oku: შაბათი. ავტობუსში დამივიწყეს. = Cumartesi. Beni otobüste unuttular.
+oku: კვირა. ახალი კუთხე, ახალი კარადა. ერთი ბებია ამბობს, რომ ხვალ იწვიმებს. = Pazar. Yeni köşe, yeni dolap. Bir nine yarın yağmur yağacağını söylüyor.
+soz: დღიური = günlük
+soz: კარადა = dolap
+soz: ზარმაცი = tembel
+soz: მიცემს = (kalbim) çarpıyor
+soz: გავიშალე = açıldım
+soz: გადამაბრუნა = beni ters çevirdi
+soz: დამივიწყეს = beni unuttular
+soz: სირცხვილი = utanç, ayıp
+tablo: Günlüğün yapısı|Gün;Ne olur?|1–2;bekleyiş|3;ilk işaret|4;büyük an|5–6;düşüş|7;yeni başlangıç
+anlat: Günlük dili kısadır: {მზეა. ისევ მზე. ღრუბლები!} Tek sözcüklük tümceler hız katar. Eşya da insan gibi üzülür, sevinir, utanır; ama yalnız kendi gördüğünü bilir.
+yanlis: {ოთხშაბათში იწვიმა.}|{ოთხშაბათს იწვიმა.}|Gün adı {-ს} alır.
+yanlis: {ქარს გადამაბრუნა.}|{ქარმა გადამაბრუნა.}|Yapan rüzgâr: {-მა}
+orn: ყოველ საღამოს დღიურს ვწერ. = Her akşam günlük yazıyorum.
+orn: გული სწრაფად მიცემს. = Kalbim hızlı çarpıyor.
+anlat: Yazma görevi: Bir ayakkabının, çantanın ya da asansörün yedi günlük günlüğünü yaz. Dördüncü gün büyük an olsun; pazar günü umutla bitsin.
+[dene]
+sec|Şemsiyenin en mutlu günü hangisiydi?|{ხუთშაბათი}|{პარასკევი};{შაბათი};{ორშაბათი}|{წვიმა! გავიშალე.}
+sec|Boşluğa ne gelir? {ავტობუსში ქოლგა ___.} (unuttular)|{დაივიწყეს}|{დაივიწყა};{დამივიწყეს};{დავივიწყე}|onlar, onu
+dinle|{კარადა ამბობს, რომ ზარმაცი ვარ.}|Dolap tembel olduğumu söylüyor.|Dolap çok tembel.;Dolapta uyuyorum.;Dolaba tembel dedim.|{ზარმაცი}
+sirala|“Çarşamba bütün gün yağmur yağdı.”|{ოთხშაბათს მთელი დღე იწვიმა.}|{ოთხშაბათში}|Gün: {-ს}
+yaz|“Günlük” (defter) sözcüğünü Gürcüce yaz.|{დღიური}||{დღი-უ-რი}
+[test]
+sec|Pazar günü neden umutluydu?|Yarın yağmur bekleniyordu.|Eve dönmüştü.;Dolap özür diledi.;Güneş vardı.|{ხვალ იწვიმებს}
+esle|Günü duyguyla eşleştir.|{ორშაბათი}=can sıkıntısı;{ოთხშაბათი}=heyecan;{ხუთშაბათი}=mutluluk;{პარასკევი}=utanç||Şemsiyenin haftası
+dinle|{ქარმა გადამაბრუნა.}|Rüzgâr beni ters çevirdi.|Rüzgâr dindi.;Rüzgâra karşı yürüdüm.;Rüzgâr kapıyı açtı.|{გადამაბრუნა}
+sirala|“Dolap tembel olduğumu söylüyor.”|{კარადა ამბობს, რომ ზარმაცი ვარ.}|{არის}|Ben: {ვარ}
+yaz|“Tembel” sözcüğünü Gürcüce yaz.|{ზარმაცი}||{ზარ-მა-ცი}
+sec|Günlükte tek sözcüklük tümceler ne sağlar?|hız ve heyecan|uzunluk;resmîlik;uyak|{ღრუბლები!}
+sec|{გავიშალე} şemsiye için ne demektir?|açıldım|kapandım;kırıldım;ıslandım|{წვიმა! გავიშალე.}
+sec|Şemsiye neyi bilemezdi?|otobüsten sonra eski sahibinin ne yaptığını|havayı;dolabın sözünü;kendi utancını|“Ben” anlatıcısının sınırı
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özeti oku. Sonra bu sabahı önce “ben”, sonra evdeki bir eşyanın ağzından anlat.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Anımsamak;{მახსოვს}|Hayal et;{წარმოიდგინე, რომ ...}|Uçmak, sıçramak;{აფრინდა, ჩახტა}|Acımak;{ბიჭს შეეცოდა}|Emin;{დარწმუნებული ვარ}|Hem ... hem;{ხეც, მთაც და წყაროც}|Gün;{ოთხშაბათს}
+anlat: Çeviri tuzağı: “Kuş geldi” yetmez; Gürcüce nasıl geldiğini sorar: uçarak ({მოფრინდა}), koşarak ({მოირბინა}), yürüyerek ({მოვიდა}). Türkçede bir zarfla söylediğini Gürcücede fiilin kendisi söyler.
+yanlis: {ჩიტი ფრენით მოვიდა.}|{ჩიტი მოფრინდა.}|“Uçarak geldi” tek sözcük
+orn: ახალი ამბავი სწრაფად მოფრინდა. = Haber çabucak uçup geldi.
+orn: დარწმუნებული ვარ, რომ ხეებიც ლაპარაკობენ. = Ağaçların da konuştuğundan eminim.
+orn: ვისაც ბევრი ახსოვს, ის ცოტას ამბობს. = Çok şey anımsayan az söyler.
+kultur: Gürcüce konuşurken eşyaya ve doğaya “siz” ya da “bey” diye seslenmek hem çocuk masallarının hem büyük şiirin oyunudur: {ბატონო ძაღლო!, მთაო!, ქარო!} Sondaki {-ო} seslenme ekidir; onu alan her şey, bir anda dinleyen birine dönüşür.
+soz: მთაო! = ey dağ!
+oku: ხის წერილი = Ağacın mektubu
+oku: სკოლის ეზოში ძველი ცაცხვი იდგა. „ძალიან ძველია, უნდა მოვჭრათ“, თქვა დირექტორმა. = Okulun avlusunda yaşlı bir ıhlamur dururdu. “Çok yaşlı, kesmeliyiz,” dedi müdür.
+oku: მეორე დილით ხეზე ქაღალდი ეკიდა: „მე ას ოცი წლის ვარ. თქვენი ბებიები ჩემს ჩრდილში თამაშობდნენ“. = Ertesi sabah ağaçta bir kâğıt asılıydı: “Ben yüz yirmi yaşındayım. Nineleriniz benim gölgemde oynardı.”
+oku: „ხე წერს!“ ყვიროდნენ ბავშვები. = “Ağaç yazıyor!” diye bağırıyordu çocuklar.
+oku: სამშაბათს ახალი წერილი გამოჩნდა: „ჩემს ტოტებზე თერთმეტი ბუდეა“. = Salı günü yeni bir mektup belirdi: “Dallarımda on bir yuva var.”
+oku: ხუთშაბათს დირექტორი ადრე მოვიდა, რომ ავტორი დაეჭირა. = Perşembe günü müdür, yazanı yakalamak için erken geldi.
+oku: ხესთან მოხუცი დარაჯი იდგა. ხელში კალამი ეჭირა. = Ağacın yanında yaşlı bekçi duruyordu. Elinde kalem vardı.
+oku: „ტოტები აქვს, მაგრამ წერა არ იცის“, თქვა მან. „მე ვეხმარები.“ = “Dalları var ama yazmayı bilmiyor,” dedi. “Ben yardım ediyorum.”
+oku: ცაცხვი დღესაც იქ დგას. დირექტორს მის ქვეშ სკამი აქვს. = Ihlamur bugün de orada duruyor. Müdürün onun altında bir sandalyesi var.
+soz: ცაცხვი = ıhlamur
+soz: მოვჭრათ = keselim
+soz: ეკიდა = asılıydı
+soz: ჩრდილი = gölge
+soz: ტოტი = dal
+soz: ავტორი = yazar (metnin)
+soz: დაეჭირა = yakalasın (diye)
+soz: ვეხმარები = ona yardım ediyorum
+anlat: Yazma görevi: Ağacın çarşamba günkü mektubunu yaz (beş tümce), sonra müdürün ağaca yanıtını ({ძვირფასო ცაცხვო!} diye başlayan dört tümce).
+soz: ცაცხვო! = ey ıhlamur!
+[dene]
+sec|Mektupları gerçekte kim yazıyordu?|bekçi|ağaç;müdür;çocuklar|{მე ვეხმარები}
+sec|“Kuş uçarak geldi.” için en iyi söyleyiş hangisi?|{ჩიტი მოფრინდა.}|{ჩიტი მოვიდა.};{ჩიტმა მოირბინა.};{ჩიტი ახტა.}|{მო-} + uçmak
+sirala|“Dallarımda on bir yuva var.”|{ჩემს ტოტებზე თერთმეტი ბუდეა.}|{ბუდეები}|Sayıdan sonra tekil
+yaz|“Dal” sözcüğünü Gürcüce yaz.|{ტოტი}||{ტო-ტი}
+dinle|{მახსოვს, როგორ თოვდა.}|Nasıl kar yağdığını anımsıyorum.|Ne zaman kar yağdı?;Kar yağdığını unuttum.;Kar yağacak sanıyorum.|{მახსოვს}
+[test]
+sec|Müdürün fikrini ne değiştirdi?|Ağacın bir “öyküsü” olduğunu görmesi|Yasa çıkması;Ağacın çiçek açması;Bekçinin gitmesi|çıkarım
+sirala|“Kuş ansızın havalandı.”|{ჩიტი უცებ აფრინდა.}|{ჩიტმა}|{აფრინდა} ek istemez
+dinle|{წარმოიდგინე, რომ ხე ხარ.}|Ağaç olduğunu hayal et.|Ağaca bakıyorsun.;Ağacı ben diktim.;Ağaç gibi durma.|{წარმოიდგინე}
+sec|Boşluğa ne gelir? {ბებიას ძველი სიმღერა ___.}|{ახსოვს}|{მახსოვს};{იცის};{იხსენებს}|Anımsayan {-ს}: {ახსოვს}
+yaz|“Gölge” sözcüğünü Gürcüce yaz.|{ჩრდილი}||{ჩრდი-ლი}
+sec|{ქარო!} ne demektir?|Ey rüzgâr!|Rüzgâr esti.;Rüzgârlı.;Rüzgâra karşı.|seslenme: {-ო}
+esle|İki yarıyı birleştir.|{ბაყაყი წყალში}={ჩახტა};{ბიჭს ჩიტი}={შეეცოდა};{ოთხშაბათს}={იწვიმა};{წარმოიდგინე, რომ}={ჩიტი ხარ}||Ünitenin kalıpları
+sec|{დარწმუნებული ვარ} ne demektir?|Eminim.|Kuşkuluyum.;Yorgunum.;Haklısın.|{დარწმუნებული}
+
+@@
+sec|{გადაფრინდა} hangi yönü gösterir?|karşıya, üstünden|içeri;aşağı;buraya|{გადა-}
+dinle|{ექიმმა ძაღლი გადაარჩინა.}|Doktor köpeği kurtardı.|Köpek doktoru ısırdı.;Doktorun köpeği var.;Doktor köpeği salıverdi.|{გადაარჩინა}
+sirala|“Kurbağa büyük göle atladı.”|{ბაყაყი დიდ ტბაში ჩახტა.}|{ბაყაყმა}|{ჩახტა} ek istemez
+sec|Güvenilmez anlatıcı kimdir?|sözüne tam inanamadığımız “ben”|hiç konuşmayan kişi;üçüncü kişi;yazarın kendisi|{მე მხოლოდ გავიარე}
+yaz|“Kanat” sözcüğünü Gürcüce yaz.|{ფრთა}||{ფრ-თა}

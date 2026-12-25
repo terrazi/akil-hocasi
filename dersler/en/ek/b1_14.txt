@@ -1,0 +1,281 @@
+@ 1
+tablo: Look, look like, look as if|Pattern;Example|{look} + sıfat;{He looks tired.}|{look like} + ad;{He looks like a teacher.}|{look as if} + tümce;{He looks as if he hasn't slept.}
+tablo: The same with other senses|Verb;Example|{sound};{That sounds strange.}|{smell};{It smells like rain.}|{taste};{This tastes of honey.}|{feel};{Your hands feel cold.}
+anlat: Çıkarım iki adımdır: önce gözlem ({looks, smells, sounds}), sonra sonuç ({must be}). {You smell of chalk. You must be a teacher.} Gözlemsiz sonuç yalnızca söylentidir!
+yanlis: {He looks like tired.}|{He looks tired.}|Sıfat önünde {like} yok
+yanlis: {It smells well.}|{It smells good.}|Duyu fiili + sıfat
+soz: seem = gibi görünmek
+soz: sound = gibi gelmek (kulağa); ses
+soz: taste = tadı olmak; tat
+soz: smell of = ... kokmak
+soz: pianist = piyanist
+soz: tap = hafifçe vurmak; musluk
+soz: nervous = gergin
+soz: chalk = tebeşir
+orn: She looks like her grandmother. = Ninesine benziyor.
+orn: You look as if you've seen a ghost! = Hayalet görmüş gibisin!
+orn: This soup tastes of the sea. = Bu çorba deniz tadında.
+orn: Your idea sounds good to me. = Fikrin bana iyi geliyor.
+kon: Ada: Look at that man. He must be a pianist. = Şu adama bak. Piyanist olmalı.
+kon: Ned: Why? = Neden?
+kon: Ada: He's got long fingers, and he's tapping on the table. = Uzun parmakları var ve masaya vurup duruyor.
+kon: Ned: He looks nervous to me. He might be late. = Bana gergin görünüyor. Geç kalmış olabilir.
+kon: Ada: Excuse me, sir. Are you a pianist? = Affedersiniz efendim. Piyanist misiniz?
+kon: Man: No, I'm a dentist. I'm tapping because your suitcase is on my foot. = Hayır, diş hekimiyim. Bavulunuz ayağımın üstünde olduğu için vuruyorum.
+[dene]
+sec|{You ___ tired.}|{look}|{look like};{look as};{are looking like}|{look} + sıfat
+sec|Adam neden masaya vuruyordu?|Ayağı bavulun altındaydı.|Piyano çalışıyordu.;Müzik dinliyordu.;Üşüyordu.|{your suitcase is on my foot}
+[test]
+esle|Yarımları birleştir.|{He looks}={tired.};{He looks like}={a teacher.};{He looks as if}={he hasn't slept.};{It smells of}={fresh bread.}||Duyular
+sirala|“Ninesine benziyor.” (kız)|{She looks like her grandmother.}|{as}|ad önünde {look like}
+sec|{That sounds strange.} ne demektir?|Kulağa tuhaf geliyor.|Sesi çok yüksek.;Garip bir şarkı.;Tuhaf kokuyor.|{sound}
+
+@ 2
+tablo: Time links|Link;Türkçe|{while};-iken|{as soon as};-er -mez|{meanwhile};bu sırada|{suddenly};birden|{eventually};sonunda, en nihayetinde
+tablo: What does "this" point to?|Text;It points to|{A man came in. He was wet.};{He} = adam|{He was wet. This surprised me.};{This} = ıslak olması|{Two men came in. The former was tall.};{The former} = birincisi
+anlat: {eventually} “eninde sonunda, epey sonra” demektir; “belki” değildir! {finally} de “sonunda”dır ama çoğu kez sıradaki son adımı gösterir: {First ..., then ..., finally ...}
+yanlis: {As soon as I will arrive, I'll call you.}|{As soon as I arrive, I'll call you.}|Zaman bağlacında {will} olmaz
+yanlis: {Although it was late, but he went out.}|{Although it was late, he went out.}|{although} ile {but} birlikte olmaz
+soz: while = -iken, sırasında
+soz: as soon as = -er -mez
+soz: meanwhile = bu sırada
+soz: eventually = sonunda
+soz: suddenly = birden
+soz: sergeant = komiser yardımcısı, çavuş
+soz: turn round = arkasını dönmek
+orn: As soon as the bell rang, everyone ran out. = Zil çalar çalmaz herkes dışarı koştu.
+orn: While I was sleeping, the cat ate my homework. = Ben uyurken kedi ödevimi yedi.
+orn: Eventually the rain stopped. = Sonunda yağmur dindi.
+orn: Dad was cooking. Meanwhile, the soup was escaping. = Babam yemek yapıyordu. Bu sırada çorba kaçıyordu.
+kon: Sergeant: Write this down: “The duck left the pond at nine.” = Yaz: “Ördek gölcükten dokuzda ayrıldı.”
+kon: Constable: “... at nine.” Full stop? = “... dokuzda.” Nokta mı?
+kon: Sergeant: “Meanwhile, the bread was alone on the table.” = “Bu sırada ekmek masada yalnızdı.”
+kon: Constable: Oh no. = Eyvah.
+kon: Sergeant: “As soon as the baker turned round, it disappeared.” = “Fırıncı arkasını döner dönmez yok oldu.”
+kon: Constable: And eventually? = Peki sonunda?
+kon: Sergeant: “Eventually the duck came back. It was walking very, very slowly.” = “Sonunda ördek döndü. Çok, çok yavaş yürüyordu.”
+kon: Constable: Case closed! = Dosya kapandı!
+soz: constable = polis memuru
+soz: pond = gölcük
+[dene]
+sec|{As soon as she ___, we'll eat.}|{arrives}|{will arrive};{arrive};{is arriving will}|{will} yok
+sec|Ördek neden çok yavaş yürüyordu? (çıkarım)|Karnı ekmekle doluydu.|Yaralıydı.;Uykusu vardı.;Yolu bilmiyordu.|kanıt: yürüyüşü
+[test]
+esle|Bağlacı anlamıyla eşleştir.|{while}=-iken;{as soon as}=-er -mez;{meanwhile}=bu sırada;{eventually}=sonunda||Zaman bağları
+sirala|“Sonunda şiddetli yağmur dindi.”|{Eventually the heavy rain stopped.}|{while}|{eventually}
+sec|{He was late. This made her angry.} tümcesinde {This} neyi gösterir?|geç kalmasını|adamı;kadını;saati|bütün olay
+
+@ 3
+tablo: The detective's phrasal verbs|Verb;Meaning|{look for};aramak|{find out};öğrenmek, ortaya çıkarmak|{work out};(düşünerek) çözmek|{look into};araştırmak|{give away};ele vermek
+tablo: Finding words|Word;What do you find?|{find};kayıp eşya|{find out};gerçek, bilgi|{discover};yeni bir şey
+anlat: {find} ile {find out} farkı: {I found my keys} (anahtarımı buldum) ama {I found out the truth} (gerçeği öğrendim). Elinle tutabiliyorsan {find}, aklınla tutuyorsan {find out}!
+yanlis: {I found that he had lied out.}|{I found out that he had lied.}|{find out that} + tümce
+yanlis: {The police are looking the thief.}|{The police are looking for the thief.}|aramak: {look for}
+soz: find out = öğrenmek, ortaya çıkarmak
+soz: work out = çözmek, hesaplamak
+soz: look into = araştırmak
+soz: give away = ele vermek; armağan etmek
+soz: fingerprint = parmak izi
+soz: alibi = suç anında başka yerde olma kanıtı
+soz: case = dava, olay; kutu, kılıf
+orn: How did you find out? = Nasıl öğrendin?
+orn: I can't work out this puzzle. = Bu bulmacayı çözemiyorum.
+orn: Her smile gave her away. = Gülümsemesi onu ele verdi.
+orn: The inspector is looking into the case. = Müfettiş olayı araştırıyor.
+kon: Dot: There's a fingerprint on the honey jar. = Bal kavanozunda parmak izi var.
+kon: Pip: It could be anybody's. = Herkesin olabilir.
+kon: Dot: It's a very small fingerprint. = Çok küçük bir parmak izi.
+kon: Pip: Babies are small. = Bebekler küçüktür.
+kon: Dot: The baby has an alibi. She was asleep. = Bebeğin tanığı var. Uyuyordu.
+kon: Pip: ... Is there honey on my nose? = ... Burnumda bal mı var?
+kon: Dot: Yes. It gave you away. = Evet. Seni ele verdi.
+[dene]
+sec|“Gerçeği öğrendim.” hangisidir?|{I found out the truth.}|{I found the truth up.};{I looked for the truth.};{I gave the truth away.}|{find out}
+sec|Pipʼi ne ele verdi?|burnundaki bal|ayak izi;sesi;bebek|{It gave you away.}
+[test]
+esle|Fiili anlamıyla eşleştir.|{look for}=aramak;{look into}=araştırmak;{work out}=çözmek;{give away}=ele vermek||Dedektif fiilleri
+sirala|“Polis hırsızı arıyor.”|{The police are looking for the thief.}|{into}|{police} çoğul
+sec|{alibi} neyi kanıtlar?|suç anında başka yerde olduğunu|suçlu olduğunu;yaşını;adını|{She was asleep.}
+
+@ 4
+tablo: The method|Step;Question|1;{What do we know?}|2;{What is strange?}|3;{Who can't it be?}|4;{What's left?}
+anlat: “Tuhaf olan nerede?” sorusu dedektifin pusulasıdır. Aşağıda buzdolabı şarkı söylüyor. Eva önce “olamaz” demiyor, “ne zaman?” diye soruyor.
+yanlis: {Instead he took the cheese, he left the phone.}|{Instead of taking the cheese, he left the phone.}|{instead of} + {-ing}
+soz: hum = vızıldamak, mırıldanmak
+soz: inside = içeride, içinde
+soz: stand back = geri çekilmek
+soz: butter = tereyağı
+soz: instead of = yerine
+soz: phone = telefon
+soz: ring = çalmak (telefon, zil); yüzük
+orn: Stand back! It might be hot. = Geri çekil! Sıcak olabilir.
+orn: Instead of sleeping, he read all night. = Uyumak yerine bütün gece okudu.
+orn: She hummed while she was painting. = Resim yaparken mırıldanıyordu.
+orn: What's inside the box? = Kutunun içinde ne var?
+kon: Leo: Eva, the fridge is singing. = Eva, buzdolabı şarkı söylüyor.
+kon: Eva: Fridges don't sing, Leo. They hum. = Buzdolapları şarkı söylemez Leo. Vızıldar.
+kon: Leo: This one knows the words. = Bu sözlerini de biliyor.
+kon: Eva: Interesting. When does it sing? = İlginç. Ne zaman söylüyor?
+kon: Leo: Every time I call Dad. = Babamı her aradığımda.
+kon: Eva: Then his phone must be inside. Stand back! ... Here it is, in the butter! = O zaman telefonu içeride olmalı. Geri çekil! ... İşte, tereyağının içinde!
+kon: Leo: Why would Dad put his phone in the fridge? = Babam telefonunu neden buzdolabına koysun?
+kon: Eva: He wanted some cheese at midnight. He left the phone instead of taking the cheese. = Gece yarısı peynir istemiş. Peyniri alacağına telefonu bırakmış.
+kon: Dad: Good morning! Has anyone seen my phone? And why does my pocket smell of cheese? = Günaydın! Telefonumu gören var mı? Bir de cebim neden peynir kokuyor?
+[dene]
+sec|Evaʼya çözümü veren ipucu neydi?|{Every time I call Dad.}|{Fridges hum.};{It's in the butter.};{Good morning!}|Telefon çalıyordu!
+sec|{Instead of ___, he read all night.}|{sleeping}|{sleep};{to sleep};{slept}|{of} + {-ing}
+[test]
+esle|İpucunu sonuçla eşleştir.|{The fridge sings.}={The phone is inside.};{His pocket smells.}={He took the cheese.};{The lights are on.}={Somebody is at home.};{The road is wet.}={It has rained.}||Çıkarım
+sirala|“Kutunun içinde ne var?”|{What is inside the box?}|{into}|{inside} içinde
+dinle|{Stand back! It might be hot.}|Geri çekil! Sıcak olabilir.|Geri gel! Soğuyor.;Ayağa kalk! Yanıyor.;Arkada dur, bekle.|{stand back}
+
+@ 5
+tablo: Same story, other side|Holmes sees;The assistant thinks|{dirty knees};{“I was proud of my answer.”}|{a clever trick};{“It was a good job.”}|{a thief};{“You were a kind man.”}
+anlat: Suçlunun ağzından dinlemek öyküyü değiştirir mi? Yardımcının Bay Wilsonʼa mektubu (ders için yazıldı):
+oku: “Dear Mr Wilson, I am writing from a small room with a small window. = “Sayın Bay Wilson, size küçük pencereli küçük bir odadan yazıyorum.
+oku: You were a kind employer, and I am sorry about the League. We had to keep you busy, and your hair was perfect. = İyi bir işverendiniz ve Birlik için özür dilerim. Sizi oyalamamız gerekiyordu, saçınız da kusursuzdu.
+oku: The encyclopaedia was my idea. I thought you might enjoy it. = Ansiklopedi benim fikrimdi. Hoşunuza gidebileceğini düşünmüştüm.
+oku: We dug for weeks. A clever man washes his hands, but he forgets his trousers. = Haftalarca kazdık. Akıllı adam ellerini yıkar ama pantolonunu unutur.
+oku: When Mr Holmes asked me the way, I was proud of my answer. He wasn't listening. = Bay Holmes bana yolu sorunca yanıtımla gurur duydum. Dinlemiyordu bile.
+oku: Now I copy books for the prison library. I have reached the letter B. = Şimdi hapishane kitaplığı için kitap yazıyorum. B harfine geldim.
+oku: It is a surprisingly good letter. Yours, John Clay.” = Şaşırtıcı derecede güzel bir harf. Saygılarımla, John Clay.”
+soz: employer = işveren
+soz: keep busy = oyalamak, meşgul etmek
+soz: trousers = pantolon|foto/1f456
+soz: proud of = ... ile gurur duyan
+soz: surprisingly = şaşırtıcı biçimde
+soz: reach = ulaşmak, varmak
+soz: Yours = Saygılarımla (mektup sonunda)
+yanlis: {I'm proud with my answer.}|{I'm proud of my answer.}|{proud of}
+orn: I'm very proud of you. = Seninle çok gurur duyuyorum.
+orn: We reached the village before dark. = Köye karanlık basmadan vardık.
+orn: The test was surprisingly easy. = Sınav şaşırtıcı derecede kolaydı.
+[dene]
+sec|{he forgets his trousers} neyi anımsatır?|Holmesʼun dizlere bakmasını|pantolonun çalınmasını;soğuğu;yargıcı|{dirty and worn}
+sec|Clayʼin şimdiki işi neden ironik?|Wilsonʼa yaptırdığını kendisi yapıyor.|Hiç yazı bilmiyor.;Kitapları çalıyor.;Çok para kazanıyor.|kitap yazarak çoğaltmak
+[test]
+sirala|“Seninle çok gurur duyuyorum.”|{I am very proud of you.}|{with}|{proud of}
+sec|Mektuptan nasıl biri olduğunu anlıyoruz?|nükteli ve biraz pişman|kaba ve öfkeli;korkak ve sessiz;yaşlı ve hasta|ton
+dinle|{We reached the village before dark.}|Köye karanlık basmadan vardık.|Köyü karanlıkta bulamadık.;Köyde ışık yoktu.;Karanlıkta köyden çıktık.|{reach}
+
+@ 6
+tablo: The man who never lived|Question;Answer|{Address?};{221B Baker Street}|{Friend?};{Dr Watson}|{First story?};{1887}|{Later life?};{keeping bees in Sussex}
+anlat: {fictional} “kurgusal”, {fictitious} “uydurma”, {imaginary} “düşsel” demektir. Holmes {a fictional character}dır; ama Londraʼda ona ait bir müze gerçektir!
+yanlis: {He is retired since 1903.}|{He has been retired since 1903.}|{since} + {has been}
+soz: secretary = sekreter
+soz: retire = emekli olmak
+soz: bee = arı|foto/1f41d
+soz: keep bees = arıcılık yapmak
+soz: fictional = kurgusal
+soz: address = adres; (mektubu) ... adına yazmak
+soz: post = posta
+orn: My grandfather keeps bees. = Dedem arıcılık yapıyor.
+orn: She retired last year and learned to paint. = Geçen yıl emekli oldu ve resim yapmayı öğrendi.
+orn: The letter was addressed to a fictional person. = Mektup kurgusal bir kişiye yazılmıştı.
+orn: Is there any post for me? = Bana posta var mı?
+kultur: Öyküler yazılırken Baker Street 221 numara yoktu! Sokak sonradan uzatılıp 1930ʼlarda o numaraya bir banka taşınınca Holmesʼa dünyanın her yerinden mektup yağdı. Banka yıllarca yalnız bu mektupları yanıtlasın diye bir sekreter çalıştırdı. Bugün mektuplar, 1990ʼda aynı sokakta açılan Sherlock Holmes Müzesiʼne gidiyor.
+kon: Postman: Forty letters for Mr Holmes. = Bay Holmesʼa kırk mektup.
+kon: Secretary: Put them on the desk, please. = Masaya koyun lütfen.
+kon: Postman: Is he in? = Kendisi içeride mi?
+kon: Secretary: Mr Holmes has retired. He keeps bees in Sussex. = Bay Holmes emekli oldu. Sussexʼte arıcılık yapıyor.
+kon: Postman: But he isn't a real person! = Ama o gerçek biri değil ki!
+kon: Secretary: That's what he wants you to think. = Öyle düşünmenizi istiyor.
+kon: Postman: ... Could he help me find my cat? = ... Kedimi bulmama yardım eder mi?
+kon: Secretary: Write him a letter. = Ona bir mektup yazın.
+[dene]
+sec|Banka neden sekreter tuttu?|Holmesʼa gelen mektuplar için|para saymak için;polise yardım için;müze açmak için|Baker Street 221
+sec|{He has ___ since May.}|{been retired}|{retire};{be retired};{retiring}|{since}
+[test]
+esle|Bilgiyi eşleştir.|{221B}={Baker Street};{Watson}={the storyteller};{1887}={the first story};{Sussex}={bees}||Holmes
+sirala|“Dedem arıcılık yapıyor.”|{My grandfather keeps bees.}|{keep}|tekil: {keeps}
+sec|{fictional} ne demektir?|kurgusal|gerçek;ünlü;ölmüş|roman kişisi
+
+@ 7|Yazma|A mystery in eight sentences
+anlat: Küçük bir gizem öyküsü yazacağız. Önce örneği oku ve son tümceden önce dur: Hırsız kim? (ders için yazıldı)
+oku: Lady Moss's necklace had disappeared from the garden house. = Leydi Mossʼun kolyesi bahçe evinden kaybolmuştu.
+oku: The snow around the house was perfect. There were no footprints at all. = Evin çevresindeki kar kusursuzdu. Hiç ayak izi yoktu.
+oku: “Nobody came and nobody left,” said the gardener. “It must have been a ghost.” = “Kimse gelmedi, kimse çıkmadı,” dedi bahçıvan. “Hayalet olmalı.”
+oku: Inspector Reed looked at the snow, the open window and the tall tree above it. = Müfettiş Reed kara, açık pencereye ve onun üstündeki yüksek ağaca baktı.
+oku: “Ghosts don't like shiny things,” she said. “But somebody else does.” = “Hayaletler parlak şeyleri sevmez,” dedi. “Ama başka biri sever.”
+oku: She climbed the tree. In a nest, among bottle tops and a silver spoon, lay the necklace. = Ağaca tırmandı. Bir yuvada, şişe kapaklarıyla gümüş bir kaşığın arasında kolye duruyordu.
+oku: “Case closed,” she said. “The thief is sitting on your hat.” = “Dosya kapandı,” dedi. “Hırsız sizin şapkanızın üstünde oturuyor.”
+oku: The magpie looked very innocent. = Saksağan pek masum görünüyordu.
+soz: necklace = kolye
+soz: magpie = saksağan
+soz: shiny = parlak
+soz: gardener = bahçıvan
+soz: inspector = müfettiş
+soz: among = arasında (çok şeyin)
+soz: lie – lay – lain = yatmak, durmak
+soz: silver = gümüş
+tablo: The mystery machine|Step;In our story|1 kayıp;{The necklace had disappeared.}|2 olanaksızlık;{There were no footprints.}|3 yanlış fikir;{It must have been a ghost.}|4 bakış;{the tree above the window}|5 ipucu;{shiny things}|6 çözüm;{the magpie}
+anlat: Dürüst oyun kuralı: Okur çözümü bulabilmeli! Ağacı, açık pencereyi ve “parlak” sözünü çözümden önce gösterdik. Son anda ortaya çıkan ikiz kardeş hiledir.
+yanlis: {The necklace lied in the nest.}|{The necklace lay in the nest.}|{lie – lay – lain}: durmak
+yanlis: {between all the bottles}|{among all the bottles}|iki şey {between}, çok şey {among}
+orn: The keys were lying among the papers. = Anahtarlar kâğıtların arasında duruyordu.
+orn: Magpies are said to like shiny things. = Saksağanların parlak şeyleri sevdiği söylenir.
+anlat: Yazma görevi: Altı adıma uyarak kendi gizemini sekiz tümcede yaz. Kimse zarar görmesin: kayıp bir pasta, sessizleşen bir saat, yürüyen bir şapka ... Bir {might}, bir {must have} kullan.
+[dene]
+sec|Müfettişe yolu ne gösterdi?|açık pencere ve ağaç|ayak izi;bahçıvanın sözü;kaşık|kar kusursuzdu
+sec|{___ the trees} (pek çok ağacın arasında)|{among}|{between};{inside};{instead}|çok şey
+dinle|{There were no footprints at all.}|Hiç ayak izi yoktu.|Her yerde ayak izi vardı.;Bir ayak izi buldular.;Ayak izleri büyüktü.|{no ... at all}
+sirala|“Kolye yuvada duruyordu.”|{The necklace lay in the nest.}|{lied}|{lie – lay}
+yaz|“Kolye” sözcüğünü İngilizce yaz.|{necklace}||{neck} + {lace}
+[test]
+sec|“Dürüst oyun” kuralı nedir?|İpuçları çözümden önce gösterilir.|Hırsız hep insandır.;Çözüm hiç söylenmez.;Öykü mutlu biter.|okur da çözebilmeli
+esle|Adımı tümcesiyle eşleştir.|kayıp={The necklace had disappeared.};olanaksızlık={There were no footprints.};yanlış fikir={It must have been a ghost.};çözüm={the magpie}||Gizem makinesi
+dinle|{The magpie looked very innocent.}|Saksağan pek masum görünüyordu.|Saksağan çok kızgındı.;Saksağan pencereye baktı.;Saksağan suçunu söyledi.|{look} + sıfat
+sirala|“Yüksek ağaca tırmandı.” (kadın)|{She climbed the tall tree.}|{climb}|düz geçmiş
+yaz|“Parlak” (ışıldayan) sözcüğünü İngilizce yaz.|{shiny}||{shi-ny}
+sec|{lie} fiilinin “durmak, yatmak” anlamında geçmişi nedir?|{lay}|{lied};{laid};{lain}|{lie – lay – lain}
+sec|{lie} fiilinin “yalan söylemek” anlamında geçmişi nedir?|{lied}|{lay};{laid};{lain}|yalan: {lie – lied – lied}
+sec|Bahçıvanın yanlışı neydi?|Kanıta bakmadan sonuca vardı.|Kolyeyi çaldı.;Ağacı kesti.;Karı temizledi.|{It must have been a ghost.}
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özeti oku. Sonra karşındaki kişiye bak ve bir gözlem, bir çıkarım yaz (kibar olsun!).
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Görünmek;{looks tired, looks like a teacher}|-er -mez;{as soon as}|Bu sırada;{meanwhile}|Öğrenmek;{find out}|Ele vermek;{give away}|Yerine;{instead of -ing}|Arasında;{between, among}
+anlat: Çeviri tuzağı: “Gibi görünüyor” üç yola ayrılır. “Yorgun görünüyor” {looks tired}, “öğretmene benziyor” {looks like a teacher}, “ağlamış gibi görünüyor” {looks as if she has cried}. Türkçede sıfat mı, ad mı, tümce mi olduğuna bak.
+yanlis: “Üzgün görünüyorsun.” = {You look like sad.}|“Üzgün görünüyorsun.” = {You look sad.}|sıfat
+orn: The house looked as if it were listening. = Ev dinliyormuş gibi görünüyordu.
+orn: She found out the truth and kept it to herself. = Gerçeği öğrendi ve kendine sakladı.
+orn: As soon as the lights went out, somebody laughed. = Işıklar söner sönmez biri güldü.
+kultur: Gizem romanlarının İngilizcede şakacı bir adı vardır: {whodunit}, yani {Who done it?} (Kim yaptı onu?). Dil bilgisi yanlıştır, doğrusu {Who did it?} olurdu; ama sözcük bu yanlışıyla sözlüğe girdi. Okuru yanıltan sahte ipucuna da {red herring}, “kırmızı ringa balığı” denir!
+soz: whodunit = “kim yaptı?” romanı
+soz: red herring = yanıltıcı ipucu
+oku: The lost key = Kayıp anahtar
+oku: Mrs Vane came to the police station every Monday. “I've lost my key,” she said. = Bayan Vane her pazartesi karakola gelirdi. “Anahtarımı kaybettim,” derdi.
+oku: Young Constable Ash wrote it down: first a door key, then a piano key, then the key of a clock. = Genç memur Ash bunları yazardı: önce kapı anahtarı, sonra piyano anahtarı, sonra bir saatin anahtarı.
+oku: In June he noticed something. The keys were always found the next day, under the same flowerpot. = Haziranda bir şey fark etti. Anahtarlar hep ertesi gün, aynı saksının altında bulunuyordu.
+oku: “She must be hiding them herself,” he told the sergeant. = “Onları kendisi saklıyor olmalı,” dedi amirine.
+oku: “She might be,” said the sergeant. “What do you do on Mondays, Ash?” = “Olabilir,” dedi amiri. “Pazartesileri ne yapıyorsun Ash?”
+oku: “I walk her home, we look for the key, and she makes soup.” He stopped. = “Onu evine götürüyorum, anahtarı arıyoruz, o da çorba yapıyor.” Durdu.
+oku: “Case closed?” asked the sergeant. = “Dosya kapandı mı?” diye sordu amiri.
+oku: “No,” said Ash, and he put on his hat. “I think I'll need a few more Mondays.” = “Hayır,” dedi Ash ve şapkasını taktı. “Sanırım birkaç pazartesiye daha ihtiyacım var.”
+soz: police station = karakol
+soz: notice = fark etmek; duyuru
+soz: flowerpot = saksı
+soz: a few = birkaç
+soz: herself = kendisi (kadın)
+anlat: Yazma görevi: Ashʼin o günkü raporunu yaz: resmî, kısa, ama okur gerçeği anlasın (altı tümce). {However} ve {In conclusion} geçsin.
+[dene]
+sec|Bayan Vane gerçekte ne arıyordu?|arkadaşlık|para;yeni kilit;şapka|çıkarım
+sec|“Öğretmene benziyor.” hangisidir?|{He looks like a teacher.}|{He looks a teacher.};{He looks as teacher.};{He looks teacher.}|ad önünde {like}
+sirala|“Bugün çok üzgün görünüyorsun.”|{You look very sad today.}|{like}|sıfat
+yaz|“Fark etmek” fiilini İngilizce yaz.|{notice}||{no-tice}
+dinle|{How did you find out?}|Nasıl öğrendin?|Nerede buldun?;Dışarı nasıl çıktın?;Neden arıyorsun?|{find out}
+[test]
+sec|{red herring} romanda ne işe yarar?|okuru yanıltmaya|suçluyu bulmaya;öyküyü bitirmeye;yemek pişirmeye|sahte ipucu
+sirala|“Zil çalar çalmaz dışarı koştuk.”|{As soon as the bell rang, we ran out.}|{while}|-er -mez
+dinle|{She must be hiding them herself.}|Onları kendisi saklıyor olmalı.|Onları saklamamalı.;Onlar ondan saklanıyor.;Kendini saklıyor.|{must be -ing}
+sec|Boşluğa ne gelir? {Instead of ___ the bus, we walked.}|{taking}|{take};{to take};{took}|{instead of} + {-ing}
+yaz|“Sekreter” sözcüğünü İngilizce yaz.|{secretary}||{sec-re-ta-ry}
+sec|Ash dosyayı neden kapatmadı?|Pazartesileri sürsün istedi.|Anahtar bulunamadı.;Amiri istemedi.;Kanıt yoktu.|{a few more Mondays}
+esle|İki yarıyı birleştir.|{He looks as if}={he hasn't slept.};{Her smile}={gave her away.};{As soon as I arrive,}={I'll call you.};{It smells}={good.}||Ünitenin kalıpları
+sec|{eventually} ne demektir?|sonunda|belki;her zaman;hemen|yalancı ikizlere dikkat
+
+@@
+sec|{This cake tastes ___ lemon.}|{of}|{as};{to};{by}|{taste of}
+dinle|{Eventually the rain stopped.}|Sonunda yağmur dindi.|Belki yağmur diner.;Yağmur birden başladı.;Yağmur hiç dinmedi.|{eventually}
+sirala|“Müfettiş olayı araştırıyor.”|{The inspector is looking into the case.}|{for}|{look into}
+sec|{She has ___ alibi.}|{an}|{a};{the some};{-}|ünlü ses
+yaz|“İpucu” sözcüğünü İngilizce yaz.|{clue}||{c-l-u-e}

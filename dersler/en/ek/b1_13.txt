@@ -1,0 +1,281 @@
+@ 1
+tablo: Wish or hope?|Sentence;Türkçe|{I hope it stops.};Umarım durur. (olabilir)|{I wish it would stop.};Keşke dursa. (yakınma)|{I wish I could stop it.};Keşke durdurabilsem. (olanaksız)
+tablo: Reality and wish|Reality;Wish|{I can't swim.};{I wish I could swim.}|{It's Monday.};{I wish it were Friday.}|{He talks a lot.};{I wish he'd talk less.}|{I opened it.};{I wish I hadn't opened it.}
+anlat: Bir kardeş kalıp daha: {It's time we went home.} (Artık eve gitme vaktimiz geldi.) {went} geçmiş gibi durur ama anlam “şimdi”dir. Biçim geriye, anlam ileriye bakar.
+yanlis: {I wish I can fly.}|{I wish I could fly.}|{I wish} + geçmiş biçim
+yanlis: {I wish you have a nice day.}|{I hope you have a nice day.}|Olabilecek iyi dilek: {hope}
+soz: It's time = vakti geldi
+soz: hope = ummak; umut
+soz: genie = lamba cini (masalda)
+soz: lamp = lamba
+soz: rule = kural
+soz: grammar = dil bilgisi
+soz: journey = yolculuk
+orn: It's time we went home. = Artık eve gitme vaktimiz geldi.
+orn: I hope you have a good journey. = Umarım yolculuğun iyi geçer.
+orn: I wish this rain would stop. = Keşke bu yağmur dursa.
+orn: If only dogs could read! = Ah, köpekler bir okuyabilse!
+kon: Genie: I am the genie of the lamp. You have three wishes. = Ben lambanın ciniyim. Üç dilek hakkın var.
+kon: Jo: Great! I wish I can fly! = Harika! Keşke “uçabilirim”!
+kon: Genie: Wrong grammar. One wish lost. = Dil bilgisi yanlış. Bir dilek gitti.
+kon: Jo: What?! I wish I knew the rules! = Ne?! Keşke kuralları bilsem!
+kon: Genie: Perfect grammar. Here they are: nine hundred pages. = Dil bilgisi kusursuz. Buyur, işte kurallar: dokuz yüz sayfa.
+kon: Jo: Oh no! I wish I had never opened this lamp! = Olamaz! Keşke bu lambayı hiç açmasaydım!
+kon: Genie: Excellent! A past wish! Goodbye. = Harika! Geçmişe dilek! Hoşça kal.
+kon: Jo: ... What was I doing? = ... Ben ne yapıyordum?
+[dene]
+sec|{I ___ you have a nice day!}|{hope}|{wish};{want};{think}|olabilecek iyi dilek
+sec|Jo ilk dileğini neden yitirdi?|{can} yerine {could} demeliydi.|Çok yavaş konuştu.;Lambayı kırdı.;Üç dilek birden söyledi.|{I wish I could}
+[test]
+esle|Gerçeği dileğiyle eşleştir.|{I can't swim.}={I wish I could swim.};{It's Monday.}={I wish it were Friday.};{I opened it.}={I wish I hadn't opened it.};{He never calls.}={I wish he would call.}||Bir adım geri
+sirala|“Artık eve gitme vaktimiz geldi.”|{It's time we went home.}|{go}|{It's time} + geçmiş biçim
+sec|{I wish it would stop.} ne anlatır?|sabırsızlık, yakınma|sevinç;geçmiş;kesin bilgi|{would}
+
+@ 2
+tablo: One small word, three meanings|Sentence;Meaning|{Only I saw the cat.};Kediyi yalnız ben gördüm.|{I only saw the cat.};Kediyi yalnızca gördüm.|{I saw only the cat.};Yalnız kediyi gördüm.
+tablo: Questions with two faces|Question;Two meanings|{How did you find the soup?};Beğendin mi? / Nerede buldun?|{Can you call me a taxi?};Taksi çağırır mısın? / Bana taksi der misin?
+anlat: {only} anlattığı sözcüğün hemen önünde durur. Yerini değiştir, öykü değişir! Türkçede bunu “yalnız ben / yalnız gördüm / yalnız kediyi” diye yine yerle yaparız.
+yanlis: {The dog bit the man.} = Adam köpeği ısırdı.|{The man bit the dog.} = Adam köpeği ısırdı.|Kim önce gelirse o yapar.
+soz: only = yalnız, yalnızca
+soz: call = çağırmak; aramak; demek
+soz: waiter = garson
+soz: guest = konuk; müşteri
+soz: literally = sözcüğü sözcüğüne
+soz: impossible = olanaksız; (kişi) çekilmez
+soz: order = sıra; ısmarlamak
+orn: Only my sister knows the secret. = Sırrı yalnız kız kardeşim biliyor.
+orn: How did you find the film? = Filmi nasıl buldun?
+orn: Don't take everything literally. = Her şeyi sözcüğü sözcüğüne anlama.
+orn: The word order changes the meaning. = Sözcük sırası anlamı değiştirir.
+kon: Waiter: How did you find the soup, sir? = Çorbayı nasıl buldunuz efendim?
+kon: Guest: I moved the spoon, and there it was. = Kaşığı çektim, oradaydı.
+kon: Waiter: I mean, did you like it? = Yani, beğendiniz mi?
+kon: Guest: I couldn't tell. It was hiding. = Anlayamadım. Saklanıyordu.
+kon: Waiter: Would you like another one? A hot one? = Bir tane daha ister misiniz? Sıcak?
+kon: Guest: I'd like a big one. = Büyük isterim.
+kon: Waiter: Sir, you're impossible. = Efendim, siz çekilmezsiniz.
+kon: Guest: No, I'm table four. = Hayır, ben dört numaralı masayım.
+[dene]
+sec|{Only Tom ate the cake.} ne demektir?|Pastayı Tomʼdan başkası yemedi.|Tom pastadan başka şey yemedi.;Tom pastayı yalnızca tattı.;Pasta tek başınaydı.|{Only Tom}
+sec|{How did you find the soup?} garson için ne demekti?|Beğendiniz mi?|Nereye baktınız?;Kaşık nerede?;Soğuk mu?|iki yüzlü soru
+[test]
+esle|Tümceyi anlamıyla eşleştir.|{Only I saw it.}=yalnız ben;{I only saw it.}=yalnızca gördüm;{I saw only it.}=yalnız onu;{Nobody saw it.}=hiç kimse||{only} nerede?
+sirala|“Sırrı yalnız kız kardeşim biliyor.”|{Only my sister knows the secret.}|{know}|{only} öznenin önünde
+sec|{Can you call me a taxi?} sorusuna şakacı yanıt hangisi?|{OK. You're a taxi!}|{Yes, in five minutes.};{Where are you going?};{It's outside.}|{call}: demek
+
+@ 3
+tablo: Verbs that change size|Now;Past;Has ...|{grow};{grew};{grown}|{shrink};{shrank};{shrunk}|{fall};{fell};{fallen}|{draw};{drew};{drawn}|{throw};{threw};{thrown}
+tablo: More and more|Pattern;Example|kısa sıfat;{smaller and smaller}|uzun sıfat;{more and more curious}|adlar;{more and more rabbits}
+anlat: “Gittikçe küçülmek” {get smaller and smaller}: sıfatı iki kez söyle, araya {and} koy. Alice bu yanlışı ünlü yapmıştır: Şaşkınlıktan {Curiouser and curiouser!} diye bağırır. Doğrusu {more and more curious} olurdu!
+yanlis: {My jumper is shrinked.}|{My jumper has shrunk.}|{shrink – shrank – shrunk}
+yanlis: {more and more small}|{smaller and smaller}|Kısa sıfat: {-er and -er}
+soz: get smaller = küçülmek
+soz: jumper = kazak
+soz: fit = uymak, olmak (giysi)
+soz: stretch = esnetmek, uzamak
+soz: fold = katlamak
+soz: ladder = merdiven (taşınır)
+soz: careful = dikkatli
+soz: degree = derece
+orn: The hole got deeper and deeper. = Delik gittikçe derinleşti.
+orn: These shoes don't fit me any more. = Bu ayakkabılar artık bana olmuyor.
+orn: She folded the map until it was as small as a stamp. = Haritayı pul kadar küçülene dek katladı.
+orn: The cat stretched on the sofa. = Kedi kanepede gerindi.
+kon: Sue: What happened to my jumper? = Kazağıma ne oldu?
+kon: Bill: I washed it. It's a little smaller. = Yıkadım. Biraz küçüldü.
+kon: Sue: A little? It fits the cat! = Biraz mı? Kediye oluyor!
+kon: Bill: She looks lovely in blue. = Mavi ona çok yakışmış.
+kon: Sue: You washed it at ninety degrees! = Doksan derecede yıkamışsın!
+kon: Bill: The label said “Wash with care”. I was very careful. = Etikette “Özenle yıkayın” yazıyordu. Çok özenliydim.
+[dene]
+sec|{My jumper has ___.}|{shrunk}|{shrink};{shrank};{shrinked}|üçüncü biçim
+sec|“Gittikçe soğudu.” hangisidir?|{It got colder and colder.}|{It got more and more cold.};{It was cold and cold.};{It got cold than cold.}|{-er and -er}
+[test]
+esle|Fiili üçüncü biçimiyle eşleştir.|{grow}={grown};{fall}={fallen};{draw}={drawn};{throw}={thrown}||Düzensiz fiiller
+sirala|“Delik gittikçe derinleşti.”|{The hole got deeper and deeper.}|{deep}|{get} + {-er and -er}
+sec|Kazak sonunda kime oldu?|{the cat}|{Sue};{Bill};{the baby}|Doksan derece!
+
+@ 4
+tablo: The more, the more|English;Türkçe|{The more you read, the more you know.};Ne kadar okursan o kadar bilirsin.|{The older, the wiser.};Yaşlandıkça bilgeleşir.|{The sooner, the better.};Ne kadar erken, o kadar iyi.|{The more, the merrier!};Ne kadar kalabalık, o kadar neşeli!
+anlat: Bilmecelerin en sevdiği kalıp budur: {The more ..., the more ...}. İki yarıda da {the} ve karşılaştırma vardır; ortada yalnız bir virgül.
+yanlis: {More you read, more you know.}|{The more you read, the more you know.}|İki yarıda da {the}
+soz: leave behind = arkada bırakmak
+soz: footsteps = adımlar, ayak izleri
+soz: key = anahtar; tuş
+soz: merry = neşeli
+soz: the sooner, the better = ne kadar erken, o kadar iyi
+soz: turn = sıra; dönmek
+soz: riddle = bilmece
+orn: The more you practise, the easier it gets. = Ne kadar çalışırsan o kadar kolaylaşır.
+orn: Come to the picnic! The more, the merrier! = Pikniğe gel! Ne kadar kalabalık, o kadar neşeli!
+orn: Whose turn is it? = Sıra kimde?
+orn: This piano has eighty-eight keys. = Bu piyanonun seksen sekiz tuşu var.
+kon: Grandpa: The more you take, the more you leave behind. What are they? = Ne kadar çok atarsan arkanda o kadar çok bırakırsın. Nedir onlar?
+kon: Zoe: Photos? = Fotoğraf mı?
+kon: Grandpa: No. Footsteps! = Hayır. Adımlar!
+kon: Finn: My turn. I have keys but no doors. What am I? = Sıra bende. Anahtarlarım (tuşlarım) var, kapım yok. Ben neyim?
+kon: Grandpa: Old? = Yaşlı mı?
+kon: Finn: No! A piano! = Hayır! Piyano!
+kon: Grandpa: Well, I have keys too, and I can never find the door. = Eh, benim de anahtarlarım var ama kapıyı hiç bulamıyorum.
+[dene]
+sec|{The sooner, ___.}|{the better}|{better};{the good};{the best}|iki yarıda {the} + karşılaştırma
+sec|{key} hangi iki anlama gelir?|anahtar ve tuş|kapı ve anahtar;müzik ve ses;adım ve iz|bilmecenin sırrı
+[test]
+esle|Bilmeceyi yanıtıyla eşleştir.|{It has keys but no doors.}={a piano};{It has hands but can't clap.}={a clock};{It has a neck but no head.}={a bottle};{It has teeth but can't bite.}={a comb}||Bilmeceler
+sirala|“Ne kadar okursan o kadar bilirsin.”|{The more you read, the more you know.}|{much}|{the more ..., the more ...}
+dinle|{The more, the merrier!}|Ne kadar kalabalık, o kadar neşeli!|Daha fazla yer yok!;Herkes evine gitsin!;Neşeli bir şarkı söyle!|çağrı sözü
+
+@ 5
+tablo: The town of Backwards|Normal town;Backwards|{say hello};{say goodbye}|{soup first};{pudding first}|{walk forwards};{walk backwards}
+tablo: What a ...! How ...!|With a noun;With an adjective|{What a surprise!};{How surprising!}|{What a boring day!};{How boring!}
+anlat: Saçma bir ülke kurmanın yolu: Tek bir kuralı ters çevir ve her şeyi ona uydur. İşte kendi küçük Harikalar Diyarımız (ders için yazıldı):
+oku: In the town of Backwards people say goodbye when they arrive. = Tersköy kentinde insanlar gelince “hoşça kal” der.
+oku: They eat pudding first, because soup might make them full. = Önce tatlı yerler, çünkü çorba onları doyurabilir.
+oku: One day a girl called Enid walked in forwards. The whole street gasped. = Bir gün Enid adlı bir kız kente düz yürüyerek girdi. Bütün sokağın soluğu kesildi.
+oku: “You can see where you're going!” cried the Mayor. “How boring! No surprises!” = “Gittiğin yeri görüyorsun!” diye bağırdı başkan. “Ne sıkıcı! Hiç sürpriz yok!”
+oku: “And you can see where you've been,” said Enid. “How clever!” = “Siz de geldiğiniz yeri görüyorsunuz,” dedi Enid. “Ne akıllıca!”
+oku: She walked beside him, one forwards, one backwards. Together they could see everything. = Yanında yürüdü; biri düz, biri geri geri. Birlikte her şeyi görebiliyorlardı.
+oku: They still walk like that on Sundays. It is called a conversation. = Pazarları hâlâ öyle yürürler. Buna sohbet denir.
+soz: backwards = geriye doğru, tersine
+soz: forwards = ileriye doğru
+soz: gasp = soluğu kesilmek
+soz: mayor = belediye başkanı
+soz: surprise = sürpriz, şaşkınlık
+soz: full = dolu; tok
+soz: conversation = sohbet, konuşma
+yanlis: {How a boring day!}|{What a boring day!}|{What a} + ad; {How} + sıfat
+orn: What a beautiful garden! = Ne güzel bir bahçe!
+orn: Can you say the alphabet backwards? = Alfabeyi tersten söyleyebilir misin?
+orn: No more cake, thank you. I'm full. = Başka pasta istemem, teşekkürler. Doydum.
+[dene]
+sec|{It is called a conversation.} sözü ne anlatır?|İki bakış birleşince her şey görülür.|Yürürken konuşulmaz.;Pazar günü sıkıcıdır.;Başkan çok konuşur.|imge
+sec|{___ a surprise!}|{What}|{How};{So};{Which}|{What a} + ad
+[test]
+sirala|“Ne güzel bir bahçe!”|{What a beautiful garden!}|{How}|ad varsa {What a}
+sec|Tersköyʼde neden önce tatlı yenir?|Çorba doyurabilir.|Tatlı ucuzdur.;Çorba soğuktur.;Başkan öyle istedi.|{might make them full}
+dinle|{Together they could see everything.}|Birlikte her şeyi görebiliyorlardı.|Birbirlerini göremiyorlardı.;Her şeyi birlikte aldılar.;Hiçbir şey görmediler.|{together}
+
+@ 6
+tablo: Suitcase words|Two words;One word|{breakfast + lunch};{brunch}|{smoke + fog};{smog}|{motor + hotel};{motel}|{chuckle + snort};{chortle}
+anlat: Carroll bu sözcüklere {portmanteau} (iki gözlü bavul) adını taktı: iki anlam, tek bavul. Türkçede de var: “gecekondu” (gece + kondu), “kaptıkaçtı”.
+yanlis: {The book has translated into many languages.}|{The book has been translated into many languages.}|Edilgen: {has been} + üçüncü biçim
+soz: translate = çevirmek
+soz: translator = çevirmen
+soz: suitcase = bavul
+soz: smog = dumanlı sis
+soz: joke = şaka
+soz: laugh = gülüş; gülmek
+soz: allowed = izinli, serbest
+orn: The book has been translated into many languages. = Kitap pek çok dile çevrildi.
+orn: Let's have brunch on Sunday. = Pazar günü geç kahvaltı yapalım.
+orn: Good translators are invisible. = İyi çevirmenler görünmezdir.
+orn: You can't translate a joke word by word. = Şakayı sözcük sözcük çeviremezsin.
+kultur: “Alice” dünyanın en çok çevrilen romanlarından biridir: 2015ʼte yapılan bir araştırma 174 dil ve lehçe saydı! Çevirmenlerin işi zor: {tail – tale} gibi şakalar başka dilde çalışmaz. Bu yüzden her çevirmen kendi dilinde yeni bir şaka bulmak zorunda kalır. Türkçe çevirilerde de öyle!
+kon: Editor: How do you translate “tail” and “tale”? = “Tail” ile “tale”i nasıl çeviriyorsunuz?
+kon: Translator: I don't. I find another joke. = Çevirmiyorum. Başka bir şaka buluyorum.
+kon: Editor: Is that allowed? = Buna izin var mı?
+kon: Translator: The laugh must be in the same place. Not the word. = Gülüş aynı yerde olmalı. Sözcük değil.
+kon: Editor: And if you can't find a joke? = Ya şaka bulamazsanız?
+kon: Translator: Then I drink tea and wait. = O zaman çay içip beklerim.
+[dene]
+sec|{smog} hangi iki sözcükten oluşur?|{smoke + fog}|{small + dog};{snow + fog};{smile + frog}|dumanlı sis
+sec|Çevirmene göre neyin yeri aynı kalmalı?|gülüşün|sözcüğün;harfin;resmin|{the laugh}
+[test]
+esle|Parçaları sözcükle eşleştir.|{breakfast + lunch}={brunch};{motor + hotel}={motel};{smoke + fog}={smog};{chuckle + snort}={chortle}||Bavul sözcükler
+sirala|“Kitap pek çok dile çevrildi.”|{The book has been translated into many languages.}|{language}|Çoğul: {languages}
+sec|“Alice” 2015ʼteki sayıma göre kaç dile çevrilmişti?|174|17;40;1.865|dil ve lehçe
+
+@ 7|Dinleme|The trial of the missing sock
+anlat: Bir duruşma: Sol çorap kayıp! Önce metne bakmadan dinle: Çorap nerede ve orada ne yapıyor?
+kon: Judge: Silence! Who stole the left sock? = Sessizlik! Sol çorabı kim çaldı?
+kon: Right Sock: I've been alone since Tuesday, Your Honour. = Salıdan beri yalnızım Sayın Yargıç.
+kon: Judge: Washing Machine, did you eat the sock? = Çamaşır Makinesi, çorabı sen mi yedin?
+kon: Machine: Only a little. = Yalnız birazını.
+kon: Judge: A little?! Is a sock a biscuit? = Biraz mı?! Çorap bisküvi mi?
+kon: Machine: It went round and round, and I got hungry. = Dönüp duruyordu, acıktım.
+kon: Judge: Where is it now? = Şimdi nerede?
+kon: Machine: Behind me, with eleven others. They've started a choir. = Arkamda, on bir taneyle birlikte. Bir koro kurdular.
+kon: Judge: Are they good? = İyiler mi?
+kon: Machine: They're a bit flat, Your Honour. = Biraz yassılar (sesleri düşük) Sayın Yargıç.
+kon: Right Sock: I wish I could sing with them! = Keşke ben de onlarla söyleyebilsem!
+kon: Judge: Then here is my decision. Every sock must find a friend of a different colour. = Öyleyse kararım şu: Her çorap başka renkte bir arkadaş bulmalı.
+kon: Right Sock: But that's madness! = Ama bu çılgınlık!
+kon: Judge: No. It's Monday. Next case! = Hayır. Bugün pazartesi. Sıradaki dava!
+soz: trial = duruşma
+soz: sock = çorap|foto/1f9e6
+soz: washing machine = çamaşır makinesi
+soz: choir = koro
+soz: flat = yassı, düz; (ses) düşük
+soz: decision = karar
+soz: Your Honour = Sayın Yargıç
+soz: madness = çılgınlık
+tablo: The flat joke|Meaning;Example|yassı;{a flat stone}|sesi düşük;{The singer was flat.}|(İngiltereʼde) daire;{a flat in London}|inmiş (lastik);{a flat tyre}
+anlat: Dinleme ipucu: Sözcük oyunu gelince konuşan çoğu kez küçücük duraklar. {They're a bit ... flat.} O duraklamayı duy ve sözcüğün ikinci anlamını ara!
+yanlis: {I'm alone since Tuesday.}|{I've been alone since Tuesday.}|{since} + {have been}
+yanlis: {Every socks must find a friend.}|{Every sock must find a friend.}|{every} + tekil
+orn: We live in a small flat near the park. = Parkın yakınında küçük bir dairede oturuyoruz.
+orn: It was a difficult decision. = Zor bir karardı.
+[dene]
+sec|Kayıp çorap nerede ve ne yapıyor?|makinenin arkasında, koroda|yargıcın cebinde, uyuyor;bahçede, geziyor;dolapta, saklanıyor|{They've started a choir.}
+sec|Yargıcın kararı ne getiriyor?|farklı renkte çiftleri|yeni makine;çorapsız günler;para cezası|{a friend of a different colour}
+dinle|{I've been alone since Tuesday.}|Salıdan beri yalnızım.|Salı günü yalnız kalacağım.;Salıya kadar yalnızdım.;Yalnız salı günleri gelirim.|{since}
+sirala|“Parkın yakınında bir dairede oturuyoruz.”|{We live in a flat near the park.}|{house}|{flat} daire
+yaz|“Koro” sözcüğünü İngilizce yaz.|{choir}||{c-h-o-i-r}
+[test]
+sec|{They're a bit flat.} neden şakadır?|Çoraplar hem yassı hem sesleri düşük.|Çoraplar ıslak.;Koro çok kalabalık.;Makine bozuk.|{flat} iki anlam
+esle|Kişiyi sözüyle eşleştir.|{Judge}={Who stole the left sock?};{Machine}={I got hungry.};{Right Sock}={I've been alone.};{the choir}={eleven others}||Duruşma
+dinle|{Every sock must find a friend.}|Her çorap bir arkadaş bulmalı.|Çorapların arkadaşı yok.;Arkadaşım çorap arıyor.;Bir çorap daha al.|{every} + tekil
+sirala|“Çok zor bir karardı.”|{It was a very difficult decision.}|{decide}|Ad: {decision}
+yaz|“Çorap” (tek) sözcüğünü İngilizce yaz.|{sock}||{s-o-c-k}
+sec|{Your Honour} kime söylenir?|yargıca|garsona;doktora;müdüre|mahkemede
+sec|{a flat tyre} nedir?|inmiş lastik|yassı taş;küçük daire;kötü şarkı|araba
+sec|{No. It's Monday.} yanıtı neden saçma ve komik?|Soruyla ilgisi yok ama çok ciddi.|Gün yanlış.;Yargıç uyuyor.;Çorap pazartesi doğdu.|saçma mantık
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özeti oku. Sonra bir “keşke”, bir “umarım” ve bir “ne kadar ... o kadar ...” yaz.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Keşke;{I wish I could ...}|Umarım;{I hope ...}|Vakti geldi;{It's time we went}|Yalnız;{only}|Gittikçe;{smaller and smaller}|Ne kadar ... o kadar;{The more ..., the more ...}|Ne ...!;{What a day! How boring!}
+anlat: Çeviri tuzağı: Şaka çevirirken üç yol vardır: 1) Aynı şaka iki dilde çalışır (nadiren!). 2) Yerine yeni bir şaka bulursun. 3) Dipnot yazarsın, ama dipnotla gülen olmaz.
+yanlis: “Umarım iyisindir.” = {I wish you are well.}|“Umarım iyisindir.” = {I hope you are well.}|{hope}
+orn: The less I know, the better I sleep. = Ne kadar az bilirsem o kadar iyi uyurum.
+orn: What a strange dream! = Ne tuhaf bir düş!
+orn: It's time you met my family. = Ailemle tanışma vaktin geldi.
+kultur: Aliceʼin ikinci kitabı {Through the Looking-Glass} (Aynanın İçinden) 1871ʼde çıktı. Orada Alice odasındaki aynadan geçip her şeyin ters olduğu bir dünyaya girer; bir şiiri okuyabilmek için bile kitabı aynaya tutması gerekir. Aşağıdaki öyküde de bir ayna var!
+oku: The slow mirror = Yavaş ayna
+oku: Mr Pim bought an old mirror. It was slow. = Bay Pim eski bir ayna aldı. Ayna yavaştı.
+oku: When he smiled at eight o'clock, the mirror smiled at five past eight. = Saat sekizde gülümseyince ayna sekizi beş geçe gülümsüyordu.
+oku: In the evening he liked to look at his morning face. “You looked worried,” he told it. “It was only rain.” = Akşamları sabahki yüzüne bakmayı severdi. “Kaygılı görünüyordun,” derdi ona. “Yalnızca yağmurdu.”
+oku: One night he put on his best coat and shouted, “I wish I were brave!” = Bir gece en iyi paltosunu giydi ve “Keşke cesur olsam!” diye bağırdı.
+oku: Then he went to bed. = Sonra yatağa gitti.
+oku: Five minutes later the man in the mirror lifted his chin, opened the door behind him and walked out. = Beş dakika sonra aynadaki adam çenesini kaldırdı, arkasındaki kapıyı açtı ve çıkıp gitti.
+oku: In the morning the mirror was empty, and there were footprints in the snow. = Sabah ayna boştu, karda da ayak izleri vardı.
+oku: They were exactly his size. Mr Pim put his feet in them and followed. = Tam onun ölçüsündeydiler. Bay Pim ayaklarını izlere koydu ve peşinden gitti.
+soz: mirror = ayna
+soz: lift = kaldırmak; asansör
+soz: brave = cesur
+soz: empty = boş
+soz: follow = izlemek, peşinden gitmek
+soz: size = ölçü, beden
+soz: worried = kaygılı
+anlat: Yazma görevi: Bay Pim izlerin sonunda nereye vardı? Sekiz tümceyle yaz. İçinde bir {The more ..., the more ...} ve bir {What a ...!} olsun.
+[dene]
+sec|Aynadaki adam kimdi? (çıkarım)|Bay Pimʼin cesur hâli|bir hırsız;kardeşi;satıcı|{I wish I were brave!}
+sec|“Ne kadar erken, o kadar iyi.” hangisidir?|{The sooner, the better.}|{Sooner is better soon.};{As soon as better.};{So soon, so good.}|{the ..., the ...}
+sirala|“Ne tuhaf bir düş!”|{What a strange dream!}|{How}|ad var: {What a}
+yaz|“Ayna” sözcüğünü İngilizce yaz.|{mirror}||{mir-ror}
+dinle|{The mirror was empty.}|Ayna boştu.|Ayna kırıktı.;Aynada bir adam vardı.;Aynayı sattı.|{empty}
+[test]
+sec|{I wish I were brave!} sözünden ne anlarız?|Kendini cesur bulmuyor.|Çok cesurdur.;Cesur biriyle tanıştı.;Eskiden cesurdu.|gerçeğin tersi
+sirala|“Umarım yolculuğun iyi geçer.”|{I hope you have a good journey.}|{wish}|olabilecek dilek
+dinle|{It's time we went home.}|Artık eve gitme vaktimiz geldi.|Eve gittiğimiz zaman geldi.;Eve gitmek için erken.;Evde saat yok.|{It's time}
+sec|Boşluğa ne gelir? {The more you give, ___ you get.}|{the more}|{more};{much};{the much}|iki yarıda {the}
+yaz|“Yolculuk” sözcüğünü İngilizce yaz.|{journey}||{jour-ney}
+sec|{Through the Looking-Glass}: {looking-glass} nedir?|ayna|gözlük;pencere;dürbün|eski sözcük
+esle|İki yarıyı birleştir.|{I wish}={I could fly.};{I hope}={it stops soon.};{The sooner,}={the better.};{What a}={beautiful garden!}||Ünitenin kalıpları
+sec|“Hava gittikçe karardı.” hangisidir?|{It got darker and darker.}|{It got more dark and dark.};{It was dark than dark.};{It darks and darks.}|{-er and -er}
+
+@@
+sec|{If only I ___ the answer!}|{knew}|{know};{will know};{have known}|{If only} + geçmiş
+dinle|{What a surprise!}|Ne sürpriz!|Hangi sürpriz?;Sürpriz yok.;Sürprizi bozma.|{What a}
+sirala|“Bu ayakkabılar bana olmuyor.”|{These shoes do not fit me.}|{fits}|{shoes} çoğul
+sec|{Only she knows.} ne demektir?|Yalnız o biliyor.|Yalnızca biliyor, yapmıyor.;Onu yalnız biliyoruz.;Hiç bilmiyor.|{only} öznenin önünde
+yaz|“Bavul” sözcüğünü İngilizce yaz.|{suitcase}||{suit} + {case}

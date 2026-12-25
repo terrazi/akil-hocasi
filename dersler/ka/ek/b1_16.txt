@@ -1,0 +1,279 @@
+@ 1
+tablo: Karşın demenin dört yolu|Kalıp;Örnek|{მაგრამ};{წვიმს, მაგრამ მივდივარ.}|{თუმცა};{მივდივარ, თუმცა წვიმს.}|{-ის მიუხედავად};{წვიმის მიუხედავად მივდივარ.}|{თუნდაც};{თუნდაც წვიმდეს, წავალ.}
+tablo: Neden mi, engel mi?|Neden ({გამო});Engel ({მიუხედავად})|{წვიმის გამო დავრჩით.};{წვიმის მიუხედავად წავედით.}|{სიცივის გამო დაიხურა.};{სიცივის მიუხედავად გაიხსნა.}
+anlat: {თუნდაც} “-se bile” demektir ve düş kurar: {თუნდაც თოვდეს} (kar yağsa bile). Ardından istek biçimi gelir. {მიუხედავად} ise gerçekten olan engeli anlatır.
+yanlis: {მიუხედავად წვიმა წავედით.}|{წვიმის მიუხედავად წავედით.}|Ad {-ის} alır
+yanlis: {მიუხედავად იმისა, რომ წვიმდა, მაგრამ წავედით.}|{მიუხედავად იმისა, რომ წვიმდა, მაინც წავედით.}|{მაგრამ} değil {მაინც}
+soz: თუნდაც = -se bile
+soz: სიცივე = soğuk (ad)
+soz: დაღლილობა = yorgunluk
+soz: ბოლომდე = sonuna kadar
+soz: გადავდოთ = erteleyelim
+soz: საზღვარი = sınır
+soz: პიკნიკი = piknik
+soz: უპუროდ = ekmeksiz
+orn: თუნდაც თოვდეს, მაინც მოვალ. = Kar yağsa bile yine de gelirim.
+orn: სიცივის მიუხედავად ბავშვები გარეთ თამაშობდნენ. = Soğuğa karşın çocuklar dışarıda oynuyordu.
+orn: დაღლილობის მიუხედავად ბოლომდე მივედით. = Yorgunluğa karşın sonuna kadar gittik.
+orn: პატარაა, თუმცა ძალიან ძლიერი. = Küçük ama çok güçlü.
+kon: ზურა: წვიმს. პიკნიკი გადავდოთ? = Yağmur yağıyor. Pikniği erteleyelim mi?
+kon: ანა: არა! წვიმის მიუხედავად წავიდეთ. = Hayır! Yağmura karşın gidelim.
+kon: ზურა: ქარიც არის. = Rüzgâr da var.
+kon: ანა: ქარის მიუხედავად! = Rüzgâra karşın!
+kon: ზურა: პურიც დაგვავიწყდა. = Ekmeği de unuttuk.
+kon: ანა: პურის მიუხედავად ... მოიცა, უპუროდ?! = Ekmeğe karşın ... Dur, ekmeksiz mi?!
+kon: ზურა: უპუროდ. = Ekmeksiz.
+kon: ანა: მაშინ გადავდოთ. ყველაფერს საზღვარი აქვს! = O zaman erteleyelim. Her şeyin bir sınırı var!
+[dene]
+sec|“Kar yağsa bile gelirim.” hangisidir?|{თუნდაც თოვდეს, მოვალ.}|{თოვლის გამო მოვალ.};{თუ თოვს, არ მოვალ.};{თოვდა, მაგრამ მოვედი.}|{თუნდაც} + istek
+sec|Anaʼyı ne vazgeçirdi?|ekmeğin olmaması|yağmur;rüzgâr;soğuk|{უპუროდ?!}
+[test]
+esle|İki yarıyı birleştir.|{წვიმის გამო}={სახლში დავრჩით};{წვიმის მიუხედავად}={წავედით};{თუნდაც წვიმდეს,}={წავალ};{წვიმდა, მაგრამ}={არ დავსველდით}||Neden ve engel
+sirala|“Soğuğa karşın dışarıda oynadılar.”|{სიცივის მიუხედავად გარეთ ითამაშეს.}|{გამო}|engel: {მიუხედავად}
+sec|{წვიმის გამო} neyi gösterir?|nedeni|engeli;zamanı;yeri|{გამო} yüzünden
+
+@ 2
+tablo: Ülke, insan, dil|Ülke;İnsan;Dil|{თურქეთი};{თურქი};{თურქული}|{საფრანგეთი};{ფრანგი};{ფრანგული}|{იაპონია};{იაპონელი};{იაპონური}|{ინგლისი};{ინგლისელი};{ინგლისური}
+anlat: Dil adları çoğu kez {-ული} ya da {-ური} ile biter: {ქართული, თურქული, იაპონური}. “-ce konuşmak” için {-ად}: {ქართულად ლაპარაკობს}. “-ce öğrenmek” için {-ს}: {ქართულს სწავლობს}.
+yanlis: {მე ქართული ვარ.} (kişi)|{მე ქართველი ვარ.}|Kişi {ქართველი}, dil {ქართული}
+yanlis: {ის იაპონური ლაპარაკობს.}|{ის იაპონურად ლაპარაკობს.}|“-ce konuşmak”: {-ად}
+soz: საფრანგეთი = Fransa
+soz: ფრანგი = Fransız
+soz: იაპონელი = Japon
+soz: საბერძნეთი = Yunanistan
+soz: გერმანია = Almanya
+soz: მოხელე = memur
+soz: ქართულად = Gürcüce (olarak)
+orn: მე თურქი ვარ და ქართულს ვსწავლობ. = Ben Türküm ve Gürcüce öğreniyorum.
+orn: ის სამ ენაზე ლაპარაკობს. = O üç dil konuşuyor.
+orn: ქართულად როგორ იქნება? = Gürcücesi nasıl olur?
+orn: ჩემი მეზობელი იაპონელია. = Komşum Japon.
+kon: მოხელე: საიდან ბრძანდებით? = Nerelisiniz?
+kon: სტუმარი: თურქეთიდან. = Türkiyeʼden geliyorum.
+kon: მოხელე: ქართულად ლაპარაკობთ? = Gürcüce konuşuyor musunuz?
+kon: სტუმარი: ცოტას. ორი ათასი სიტყვა და ერთი სიმღერა ვიცი. = Biraz. İki bin sözcük ve bir şarkı biliyorum.
+kon: მოხელე: სიმღერა იმღერეთ, გთხოვთ. = Lütfen şarkıyı söyleyin.
+kon: სტუმარი: აქ? ყველას წინაშე? = Burada mı? Herkesin önünde mi?
+kon: მოხელე: დიახ. ბეჭედს მერე დავარტყამ! = Evet. Mührü sonra basacağım!
+soz: წინაშე = önünde, karşısında
+[dene]
+sec|“Fransızca” hangisidir?|{ფრანგული}|{ფრანგი};{საფრანგეთი};{ფრანგულად}|dil adı
+sec|Boşluğa ne gelir? {ჩემი და ___ ლაპარაკობს.} (Japonca)|{იაპონურად}|{იაპონელი};{იაპონია};{იაპონური}|{-ად}
+[test]
+esle|Ülkeyi insanıyla eşleştir.|{თურქეთი}={თურქი};{საფრანგეთი}={ფრანგი};{იაპონია}={იაპონელი};{საქართველო}={ქართველი}||Ülke ve insan
+sirala|“Gürcücesi nasıl olur?”|{ეს სიტყვა ქართულად როგორ იქნება?}|{ქართული}|{-ად}
+sec|{ქართულს ვსწავლობ} ne demektir?|Gürcüce öğreniyorum.|Gürcüce öğretiyorum.;Gürcüce konuşuyorum.;Gürcü okuluna gidiyorum.|öğrenmek + {-ს}
+
+@ 3
+tablo: Haritada nerede?|Yön;Komşu|{ჩრდილოეთით};{რუსეთი}|{სამხრეთით};{თურქეთი, სომხეთი}|{აღმოსავლეთით};{აზერბაიჯანი}|{დასავლეთით};{შავი ზღვა}
+tablo: Su ve toprak|Sözcük;Türkçe|{ტბა};göl|{კუნძული};ada|{ჭაობი};bataklık|{ველი};düzlük, kır|{ქედი};sıradağ
+anlat: {ჩრდილოეთში} (kuzeyde, ülkenin içinde) – {ჩრდილოეთით} (kuzeyinde, dışında ya da sınırında). {-ში} içini, {-ით} yönünü gösterir.
+yanlis: {თურქეთი საქართველოს სამხრეთში არის.}|{თურქეთი საქართველოს სამხრეთით არის.}|Komşu ülke: {-ით}
+soz: ტბა = göl
+soz: კუნძული = ada
+soz: ჭაობი = bataklık
+soz: ქედი = sıradağ, sırt
+soz: მდებარეობს = bulunuyor, yer alıyor
+soz: ტემპერატურა = sıcaklık
+soz: ნალექი = yağış
+soz: ზომიერი = ılıman, ölçülü
+orn: სამხრეთით თურქეთი მდებარეობს. = Güneyinde Türkiye bulunur.
+orn: ტბის შუაში პატარა კუნძულია. = Gölün ortasında küçük bir ada var.
+orn: ამ მხარეში ნალექი ბევრია. = Bu bölgede yağış çoktur.
+orn: ზღვასთან ჰავა უფრო ზომიერია. = Denizin yanında iklim daha ılımandır.
+soz: შუაში = ortasında
+kon: მასწავლებელი: ვინ მაჩვენებს რუკაზე შავ ზღვას? = Kim bana haritada Karadenizʼi gösterir?
+kon: გია: მე! აი, აქ არის. = Ben! İşte burada.
+kon: მასწავლებელი: კარგია. და რატომ ჰქვია შავი? = Güzel. Peki neden “kara” deniyor?
+kon: გია: იმიტომ, რომ ღამით იქ არაფერი ჩანს! = Çünkü geceleri orada hiçbir şey görünmez!
+kon: მასწავლებელი: და წითელი ზღვა? = Ya Kızıldeniz?
+kon: გია: ... ალბათ იქ მზეს ბევრი ღამე არ სძინავს. = ... Belki orada güneş geceleri pek uyumuyordur.
+[dene]
+sec|Gürcistanʼın batısında ne vardır?|{შავი ზღვა}|{რუსეთი};{აზერბაიჯანი};{თურქეთი}|{დასავლეთით}
+sec|Ülkenin içindeki kuzey bölge için hangisi doğru?|{ჩრდილოეთში}|{ჩრდილოეთით};{ჩრდილოეთს};{ჩრდილოეთმა}|içinde: {-ში}
+[test]
+esle|Yönü komşuyla eşleştir.|{ჩრდილოეთით}={რუსეთი};{სამხრეთით}={თურქეთი};{აღმოსავლეთით}={აზერბაიჯანი};{დასავლეთით}={შავი ზღვა}||Harita
+sirala|“Gölün ortasında küçük bir ada var.”|{ტბის შუაში პატარა კუნძულია.}|{ტბა}|Gölün: {ტბის}
+sec|{ნალექი} nedir?|yağış|sıcaklık;rüzgâr;bataklık|yağmur ve kar
+
+@ 4
+tablo: Tanıtım kalıpları|İş;Kalıp|yer;{მდებარეობს ...}|ün;{ცნობილია ...-ით}|öneri;{აუცილებლად ნახეთ ...}|uyarı;{გაითვალისწინეთ, რომ ...}
+anlat: Dürüst tanıtım daha inandırıcıdır. “Otel yok, ama ninenin üç yatağı var” sözü, on tane “muhteşem”den daha çok konuk getirir.
+yanlis: {სოფელი ცნობილია ყველი.}|{სოფელი ცნობილია ყველით.}|Neyiyle ünlü? {-ით}
+soz: წყნარი = sakin, sessiz
+soz: სასტუმრო = otel
+soz: ცნობილია = ünlüdür, tanınır
+soz: აუცილებლად = mutlaka
+soz: გაითვალისწინეთ = göz önünde tutun
+soz: ვრჩები = kalıyorum
+soz: სანახავი = görülecek (şey)
+orn: ეს სოფელი ყველით არის ცნობილი. = Bu köy peyniriyle ünlüdür.
+orn: აუცილებლად ნახეთ ძველი ხიდი! = Eski köprüyü mutlaka görün!
+orn: გაითვალისწინეთ, რომ ღამით ცივა. = Gecelerin soğuk olduğunu göz önünde tutun.
+orn: წყნარ ადგილას მინდა წასვლა. = Sakin bir yere gitmek istiyorum.
+kon: ტურისტი: სად არის ყველაზე წყნარი ადგილი? = En sakin yer nerede?
+kon: თანამშრომელი: ჩემს სოფელში. იქ ხუთი ადამიანი ცხოვრობს. = Köyümde. Orada beş kişi yaşıyor.
+kon: ტურისტი: და რა არის იქ სანახავი? = Peki orada görülecek ne var?
+kon: თანამშრომელი: ერთი ხიდი, ერთი ჩანჩქერი და ბებია ფატი. = Bir köprü, bir şelale ve Pati Nine.
+kon: ტურისტი: ბებია სანახავია?! = Nine görülecek yer mi?!
+kon: თანამშრომელი: თავისი ზღაპრებით არის ცნობილი. = Masallarıyla ünlüdür.
+kon: ტურისტი: და სასტუმრო? = Ya otel?
+kon: თანამშრომელი: არ არის. თუმცა ბებია ფატის სამი საწოლი აქვს. = Yok. Yine de Pati Ninenin üç yatağı var.
+kon: ტურისტი: ორი კვირით ვრჩები! = İki haftalığına kalıyorum!
+[dene]
+sec|Boşluğa ne gelir? {ეს მხარე ___ არის ცნობილი.} (baliyle)|{თაფლით}|{თაფლი};{თაფლს};{თაფლის}|{-ით}
+sec|Köyde otel yerine ne var?|ninenin üç yatağı|bir çadır;bir şato;bir gemi|{სამი საწოლი}
+[test]
+esle|Kalıbı işiyle eşleştir.|{მდებარეობს}=yer;{ცნობილია}=ün;{აუცილებლად ნახეთ}=öneri;{გაითვალისწინეთ}=uyarı||Tanıtım
+sirala|“Eski köprüyü mutlaka görün!”|{აუცილებლად ნახეთ ძველი ხიდი!}|{ხიდს}|Buyrukta nesne yalın
+dinle|{ორი კვირით ვრჩები!}|İki haftalığına kalıyorum!|İki hafta sonra gelirim!;İki haftadır buradayım!;İki hafta bekledim!|{-ით} süre
+
+@ 5
+tablo: Duvardaki sözcükler|Dil;Türkçe|{სპარსული};Farsça|{თურქული};Türkçe|{სომხური};Ermenice|{ჩინური};Çince
+anlat: Eteriʼnin belleği doldu, sözcükler taştı. Nereye gittiler? (ders için yazıldı)
+oku: ეთერმა ყველა სიტყვა ქარვასლის კედელზე დაწერა. = Eteri bütün sözcükleri kervansarayın duvarına yazdı.
+oku: სპარსული, თურქული, სომხური, ჩინური – ყველა ერთმანეთის გვერდით. = Farsça, Türkçe, Ermenice, Çince: hepsi yan yana.
+oku: ერთ ზამთარს ორი ვაჭარი ჩხუბობდა. ერთმანეთის ენა არ ესმოდათ. = Bir kış iki tüccar kavga ediyordu. Birbirlerinin dilini anlamıyorlardı.
+oku: ეთერმა ერთს ერთი სიტყვა აჩვენა, მეორეს – მეორე. = Eteri birine bir sözcüğü, ötekine öbürünü gösterdi.
+oku: ორივე სიტყვა ერთსა და იმავეს ნიშნავდა: „პური“. = İki sözcük de aynı şeyi anlatıyordu: “ekmek”.
+oku: ვაჭრებმა გაიცინეს და პური გაიყვეს. = Tüccarlar güldü ve ekmeği bölüştü.
+oku: მას შემდეგ კარზე ახალი წარწერა იყო: „აქ ყველა ენას პურის სუნი აქვს“. = O günden sonra kapıda yeni bir yazı vardı: “Burada her dil ekmek kokar.”
+soz: ერთმანეთი = birbiri
+soz: ჩხუბობდა = kavga ediyordu
+soz: ერთი და იგივე = aynı (şey)
+soz: გაიყვეს = bölüştüler
+soz: წარწერა = yazı, yazıt
+soz: მას შემდეგ = o günden sonra
+soz: სპარსული = Farsça
+yanlis: {ვაჭრები პური გაიყვეს.}|{ვაჭრებმა პური გაიყვეს.}|Bitmiş geçişli iş: {-მა}
+orn: ჩვენ ერთმანეთს კარგად ვიცნობთ. = Birbirimizi iyi tanırız.
+orn: ერთსა და იმავე ქუჩაზე ვცხოვრობთ. = Aynı sokakta oturuyoruz.
+orn: უკანასკნელი ნაჭერი გავიყვეთ! = Son dilimi bölüştük!
+soz: გავიყვეთ = bölüştük
+[dene]
+sec|Tüccarlar neyi anlayınca güldü?|İkisi de aynı şeyi söylüyordu.|Biri şaka yapmıştı.;Ekmek yoktu.;Duvar yıkılmıştı.|{„პური“}
+sec|{აქ ყველა ენას პურის სუნი აქვს} ne anlatır?|Farklı diller aynı gereksinimi söyler.|Kervansaray fırındır.;Dil öğrenmek zordur.;Duvarda ekmek resmi var.|imge
+[test]
+sirala|“Birbirimizi iyi tanırız.”|{ჩვენ ერთმანეთს კარგად ვიცნობთ.}|{ერთმანეთი}|Süren iş: {-ს}
+sec|Hangisi “aynı” demektir?|{ერთი და იგივე}|{ერთი და მეორე};{ერთმანეთი};{მას შემდეგ}|aynı şey
+dinle|{ვაჭრებმა პური გაიყვეს.}|Tüccarlar ekmeği bölüştü.|Tüccarlar ekmek sattı.;Tüccarlar ekmek aradı.;Tüccarlar ekmeği unuttu.|{გაიყვეს}
+
+@ 6
+tablo: Yol arkadaşı sözcükler|Gürcüce;Türkçe|{ბაზარი};pazar|{ჯიბე};cep|{ჩაი};çay|{ფანჯარა};pencere|{აბრეშუმი};ibrişim
+anlat: Tabloda çoğu sözcük ne Türkçeden Gürcüceye ne de tersine geçti: İkisi de Farsça ya da Arapça gibi üçüncü bir dilden aldı. Kardeş değiller, aynı kervanın yolcuları!
+yanlis: {აქლემი დაახლოებით ორასი კილოს ატარებს.}|{აქლემი დაახლოებით ორას კილოს ატარებს.}|Süren işte sayı da bükülür: {ორას}
+soz: აქლემი = deve
+soz: ატარებს = taşıyor
+soz: წონა = ağırlık (kg)
+soz: ტვირთი = yük
+soz: მსუბუქი = hafif
+soz: ძვირფასი = değerli
+soz: ტროპიკული = tropikal
+orn: ეს ჩანთა ძალიან მსუბუქია. = Bu çanta çok hafif.
+orn: აქლემი მძიმე ტვირთს ატარებს. = Deve ağır yük taşır.
+orn: ყველაზე ძვირფასი საჩუქარი წიგნი იყო. = En değerli armağan bir kitaptı.
+orn: სიტყვა საზღვარს ადვილად გადადის. = Sözcük sınırı kolayca geçer.
+kultur: Gürcistanʼın Karadeniz kıyısındaki Kolheti ormanları ve sulak alanları 2021ʼde UNESCO Dünya Mirası Listesiʼne girdi; ülkenin ilk doğal mirası oldu. Buzul çağlarını atlatmış bu çok yağışlı, ılıman ormanda bin yüz kadar bitki türü yaşıyor. Rize ve Artvinʼin yeşili de aynı kuşağın devamı!
+kon: ელენე: აქლემი რამდენს ატარებს? = Deve ne kadar taşır?
+kon: გიდი: დაახლოებით ორას კილოს. = Yaklaşık iki yüz kilo.
+kon: ელენე: და რამდენ სიტყვას? = Peki kaç sözcük?
+kon: გიდი: სიტყვას წონა არ აქვს. რამდენიც უნდა! = Sözcüğün ağırlığı yoktur. İstediği kadar!
+kon: ელენე: მაშინ ყველაზე ძვირფასი ტვირთი ყველაზე მსუბუქი ყოფილა. = O zaman en değerli yük en hafif olanmış.
+kon: გიდი: შენ უკვე ნამდვილი ვაჭარი ხარ. = Sen artık gerçek bir tüccarsın.
+soz: ნამდვილი = gerçek
+[dene]
+sec|{ჯიბე} Türkçede nedir?|cep|çay;pazar;pencere|yol arkadaşı sözcük
+sec|Kolheti ormanları hangi listeye girdi?|UNESCO Dünya Mirası|en yüksek dağlar;kervan yolları;eski kentler|2021
+[test]
+esle|Sözcüğü kardeşiyle eşleştir.|{ბაზარი}=pazar;{ფანჯარა}=pencere;{აბრეშუმი}=ibrişim;{ჩაი}=çay||Aynı kervan
+sirala|“Deve ağır yük taşır.”|{აქლემი მძიმე ტვირთს ატარებს.}|{ტვირთი}|Süren iş: nesne {-ს}
+sec|Eleneʼye göre en değerli yük nedir?|sözcük|ipek;altın;baharat|{ყველაზე მსუბუქი}
+
+@ 7|Konuşma|Bir dakikada sokağım
+anlat: Turist rehberi sensin! Ama anıtları değil, kendi sokağını gezdireceksin. Önce örnek turu dinle ve oku. Hangi durak seni gülümsetti?
+oku: კეთილი იყოს თქვენი მობრძანება ჩვენს ქუჩაზე! = Sokağımıza hoş geldiniz!
+oku: ის ბაზარსა და სკოლას შორის მდებარეობს. = Pazar ile okul arasında bulunur.
+oku: მარცხნივ ხედავთ საცხობს. დილის ექვს საათზე მთელი ქუჩა ერთი თბილი პურია. = Solda fırını görüyorsunuz. Sabah altıda bütün sokak tek bir sıcak ekmektir.
+oku: მარჯვნივ ყველაზე ძველი სახლია. მისი კარი არასდროს იკეტება, თუმცა არავინ იცის, რატომ. = Sağda en eski ev var. Kapısı hiç kilitlenmez ama nedenini kimse bilmez.
+oku: ფრთხილად, აქ კატას სძინავს! ის ჩვენი ქუჩის დირექტორია. = Dikkat, burada kedi uyuyor! O, sokağımızın müdürüdür.
+oku: ბოლოს, ამ სკამს მიაქციეთ ყურადღება. აქ ბაბუამ ბებიას ხელი სთხოვა. = Son olarak bu banka dikkat edin. Burada dedem nineme evlenme önerdi.
+oku: ტური დამთავრდა. გმადლობთ, რომ ნელა დადიოდით! = Tur bitti. Yavaş yürüdüğünüz için teşekkürler!
+soz: კეთილი იყოს თქვენი მობრძანება! = hoş geldiniz (resmî)
+soz: მარცხნივ = solda, sola
+soz: მარჯვნივ = sağda, sağa
+soz: საცხობი = fırın (dükkân)
+soz: ყურადღება მიაქციეთ = dikkat edin
+soz: ხელი სთხოვა = evlenme önerdi
+soz: ტური = tur
+soz: შორის = arasında
+tablo: Rehberin kalıpları|İş;Kalıp|karşılama;{კეთილი იყოს თქვენი მობრძანება!}|yer;{მდებარეობს ...-სა და ...-ს შორის}|gösterme;{მარცხნივ ხედავთ ...-ს}|dikkat;{ყურადღება მიაქციეთ ...-ს}|kapanış;{ტური დამთავრდა}
+anlat: Her durakta tek bir ayrıntı seç: bir koku, bir gizem, bir şaka, bir anı. Dört durak yeter! Dinleyen anıtı unutur, ama “sokağın müdürü kedi”yi unutmaz.
+yanlis: {ბაზარი და სკოლა შორის}|{ბაზარსა და სკოლას შორის}|{შორის} ister: {-სა და -ს}
+yanlis: {ამ სკამი მიაქციეთ ყურადღება.}|{ამ სკამს მიაქციეთ ყურადღება.}|Neye? {-ს}
+orn: ხიდსა და წყაროს შორის პატარა ბაღია. = Köprü ile pınar arasında küçük bir bahçe var.
+orn: მარჯვნივ მოუხვიეთ! = Sağa dönün!
+soz: მოუხვიეთ = dönün (köşeden)
+anlat: Konuşma görevi: Sokağını dört durakla bir dakikada gezdir. Bir {შორის}, bir {თუმცა}, bir şaka ve bir anı olsun. Yürürmüş gibi ayakta söyle.
+[dene]
+sec|Sokağın “müdürü” kimdir?|kedi|fırıncı;dede;rehber|{ჩვენი ქუჩის დირექტორია}
+sec|“Pazar ile okul arasında” hangisidir?|{ბაზარსა და სკოლას შორის}|{ბაზარი და სკოლა შორის};{ბაზრის და სკოლის შორის};{ბაზარში და სკოლაში შორის}|{-სა და -ს შორის}
+dinle|{მარჯვნივ ყველაზე ძველი სახლია.}|Sağda en eski ev var.|Solda yeni bir ev var.;Ev sağa bakıyor.;En eski evi sattılar.|{მარჯვნივ}
+sirala|“Bu banka dikkat edin!”|{ამ სკამს მიაქციეთ ყურადღება!}|{სკამი}|Neye? {-ს}
+yaz|“Fırın” (dükkân) sözcüğünü Gürcüce yaz.|{საცხობი}||{სა-ცხო-ბი}
+[test]
+sec|Bankın önemi nedir?|Orada bir evlilik başladı.|En yeni banktır.;Kırıktır.;Kedi yapmıştır.|{ხელი სთხოვა}
+esle|İşi kalıbıyla eşleştir.|karşılama={კეთილი იყოს თქვენი მობრძანება!};yön={მარცხნივ ხედავთ};uyarı={ფრთხილად!};kapanış={ტური დამთავრდა}||Rehber
+dinle|{მარცხნივ ხედავთ საცხობს.}|Solda fırını görüyorsunuz.|Sağda fırın kapalı.;Fırına sola dönün.;Fırıncı size bakıyor.|{მარცხნივ}
+sirala|“Kapısı hiç kilitlenmez.”|{მისი კარი არასდროს იკეტება.}|{კარს}|{იკეტება} edilgen
+yaz|“Arasında” sözcüğünü Gürcüce yaz.|{შორის}||{შო-რის}
+sec|{მთელი ქუჩა ერთი თბილი პურია} ne demek ister?|Sokak ekmek kokar.|Sokak dardır.;Herkes ekmek satar.;Sokak sıcaktır.|eğretileme
+sec|Yavaş yürüyen konuklara neden teşekkür edildi?|Ayrıntıları gördükleri için|Yorgun oldukları için;Yol bozuk olduğu için;Yağmur yağdığı için|{ნელა დადიოდით}
+sec|{მარჯვნივ მოუხვიეთ!} ne ister?|sağa dönmenizi|sola dönmenizi;durmanızı;geri dönmenizi|{მოუხვიეთ}
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özeti oku. Sonra yaşadığın yeri üç tümceyle tanıt: yeri, ünü, bir eksiği.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|-e karşın;{წვიმის მიუხედავად}|-se bile;{თუნდაც წვიმდეს}|Yüzünden;{წვიმის გამო}|Gürcüce konuşmak;{ქართულად ლაპარაკი}|Güneyinde;{სამხრეთით}|-iyle ünlü;{ყველით ცნობილი}|Arasında;{ბაზარსა და სკოლას შორის}
+anlat: Çeviri tuzağı: Türkçede “Gürcü” hem kişi hem sıfattır; Gürcücede iki ayrı sözcük gerekir: {ქართველი მწერალი} (Gürcü yazar: insan), {ქართული წიგნი} (Gürcüce kitap, Gürcü kitabı: şey).
+yanlis: {ქართული ბიჭი}|{ქართველი ბიჭი}|İnsan: {ქართველი}
+orn: ქართველი მასპინძელი, ქართული სუფრა. = Gürcü ev sahibi, Gürcü sofrası.
+orn: სოფელი პატარაა, თუმცა ამბები – ბევრი. = Köy küçük ama öyküsü çok.
+orn: თუნდაც შორს იყოს, სახლი სახლია. = Uzakta olsa bile ev evdir.
+kultur: Gürcüler ülkelerine {საქართველო} der: “Kartvellerin yeri”. Dışarıdakiler ise bambaşka adlar kullanır: Türkçede “Gürcistan”, İranʼda “Gorcestan”, Avrupa dillerinde “Georgia” ve benzerleri. Bir ülkenin iki adı vardır: evdeki adı ve komşuların taktığı ad!
+oku: რუკა, რომელიც იცინოდა = Gülen harita
+oku: მოხუცი გეოგრაფი მთელი ცხოვრება რუკებს ხატავდა. „რუკა ზუსტი უნდა იყოს!“ ამბობდა. = Yaşlı coğrafyacı ömrü boyunca harita çizerdi. “Harita kesin olmalı!” derdi.
+oku: ერთ დღეს შვილიშვილმა რუკაზე პატარა წრე დახატა. = Bir gün torunu haritaya küçük bir daire çizdi.
+oku: „რა არის აქ?“ იკითხა გაბრაზებულმა ბაბუამ. = “Burada ne var?” diye sordu kızgın dede.
+oku: „აქ გუშინ ბევრი ვიცინეთ“, უპასუხა ბავშვმა. = “Burada dün çok güldük,” diye yanıtladı çocuk.
+oku: ბაბუამ სათვალე მოიხსნა და დიდხანს უყურებდა რუკას. = Dede gözlüğünü çıkardı ve uzun süre haritaya baktı.
+oku: მერე კალამი აიღო და მთაში კიდევ ერთი წრე დახატა: „აქ ბებიაშენი გავიცანი“. = Sonra kalemi alıp dağa bir daire daha çizdi: “Burada nineni tanıdım.”
+oku: დღეს ამ რუკაზე გზას ძნელად იპოვი, თუმცა არ დაიკარგები. = Bugün bu haritada yolu zor bulursun ama kaybolmazsın.
+soz: გეოგრაფი = coğrafyacı
+soz: რუკა = harita
+soz: წრე = daire
+soz: გაბრაზებული = kızgın
+soz: გავიცანი = tanıdım, tanıştım
+soz: ძნელად = güçlükle
+soz: დაიკარგები = kaybolursun
+anlat: Yazma görevi: Kendi yaşam haritanı çiz (kâğıda!) ve dört daireyi Gürcüce açıkla: {აქ პირველად ...}, {აქ ... გავიცანი}, {აქ ...-ის მიუხედავად ...}.
+[dene]
+sec|Harita neden artık “kesin” değil ama daha iyi?|Anıları gösteriyor.|Daha büyük.;Daha renkli.;Daha pahalı.|{არ დაიკარგები}
+sec|“Gürcü yazar” hangisidir?|{ქართველი მწერალი}|{ქართული მწერალი};{ქართულად მწერალი};{საქართველო მწერალი}|insan: {ქართველი}
+sirala|“Burada nineni tanıdım.”|{მე აქ ბებიაშენი გავიცანი.}|{ბებიაჩემი}|Senin ninen: {ბებიაშენი}
+yaz|“Harita” sözcüğünü Gürcüce yaz.|{რუკა}||{რუ-კა}
+dinle|{თუნდაც შორს იყოს, სახლი სახლია.}|Uzakta olsa bile ev evdir.|Evim çok uzakta.;Eve uzaktan geldim.;Uzak evler güzeldir.|{თუნდაც}
+[test]
+sec|{საქართველო} tam tamına ne demektir?|Kartvellerin yeri|dağlar ülkesi;eski kent;güneşin doğduğu yer|{სა-...-ო}
+sirala|“Yağmura karşın pikniğe gittik.”|{წვიმის მიუხედავად პიკნიკზე წავედით.}|{გამო}|engel
+dinle|{ჩვენ ერთმანეთს კარგად ვიცნობთ.}|Birbirimizi iyi tanırız.|Birbirimize benzeriz.;Kimseyi tanımıyoruz.;Bizi iyi tanırlar.|{ერთმანეთს}
+sec|Boşluğa ne gelir? {ბათუმი ზღვით ___ ცნობილი.}|{არის}|{აქვს};{იყავი};{ჰყავს}|ünlüdür
+yaz|“Ada” sözcüğünü Gürcüce yaz.|{კუნძული}||{კუნ-ძუ-ლი}
+sec|{ქართული სუფრა} neden {ქართველი} değil?|Sofra insan değildir.|Sofra çoğuldur.;Sofra eskidir.;Yanlış yazılmıştır.|şey: {ქართული}
+esle|İki yarıyı birleştir.|{თუნდაც}={თოვდეს};{სოფელი ყველით}={არის ცნობილი};{ქართულად}={ლაპარაკობს};{ხიდსა და წყაროს}={შორის}||Ünitenin kalıpları
+sec|Dede neden gözlüğünü çıkardı? (çıkarım)|Başka türlü görmeye başladı.|Gözlüğü kırıldı.;Uyuyacaktı.;Haritayı sattı.|imge
+
+@@
+sec|{დაღლილობის მიუხედავად} ne demektir?|yorgunluğa karşın|yorgunluk yüzünden;yorulana kadar;yorgun değilse|engel
+dinle|{საიდან ბრძანდებით?}|Nerelisiniz?|Nereye gidiyorsunuz?;Ne zaman geldiniz?;Kiminle geldiniz?|kibar soru
+sirala|“Kız kardeşim iki dil konuşuyor.”|{ჩემი და ორ ენაზე ლაპარაკობს.}|{ენები}|Sayıdan sonra tekil
+sec|{სამხრეთით} neyi gösterir?|güneyinde|kuzeyinde;doğusunda;batısında|yön: {-ით}
+yaz|“Göl” sözcüğünü Gürcüce yaz.|{ტბა}||{ტ-ბა}

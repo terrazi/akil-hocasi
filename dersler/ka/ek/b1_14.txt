@@ -1,0 +1,289 @@
+@ 1
+tablo: Beş küçük söz daha|Söz;Türkçe|{აბა};hadi bakalım, peki|{თურმე};meğer|{ვითომ};sözde, güya|{მართლა?};gerçekten mi?|{მაინც};yine de
+tablo: Hangi duygu?|Cümle;Duygu|{შენ ხომ პირობა მომეცი!};sitem|{განა ეს ძნელია?};karşı çıkma|{თურმე ის მწერალი ყოფილა!};şaşırma|{აბა, სცადე!};yüreklendirme
+anlat: Bu sözlerin sözlük anlamı küçük, sahne payı büyüktür. Aynı tümceyi önce yalın, sonra {ხომ} ile söyle: {შენ მოდიხარ.} – {შენ ხომ მოდიხარ?} Birincisi bilgi verir, ikincisi elini uzatır.
+yanlis: {თითქოს ის ექიმი არის.} (değil)|{თითქოს ის ექიმი იყოს.}|Gerçek dışı benzetme: istek biçimi
+yanlis: {თურმე ის მწერალი იყოს!}|{თურმე ის მწერალი ყოფილა!}|“Meğer ... -miş”: {ყოფილა}
+soz: აბა = hadi bakalım; peki
+soz: თურმე = meğer
+soz: ვითომ = sözde, güya
+soz: პირობა = söz; koşul
+soz: სცადე = dene
+soz: ნაძვი = ladin
+soz: ჰგავს = benziyor
+soz: მგელი = kurt|foto/1f43a
+orn: შენ ხომ პირობა მომეცი! = Hani söz vermiştin!
+orn: აბა, სცადე! = Hadi, dene!
+orn: თურმე ის ჩემი მეზობელი ყოფილა! = Meğer komşummuş!
+orn: ვითომ არაფერი მომხდარა. = Güya hiçbir şey olmamış.
+kon: ლევანი: ბაბუა, შენ ხომ მგლის არ გეშინია? = Dede, sen kurttan korkmazsın, değil mi?
+kon: ბაბუა: განა მგელს ჩემი არ ეშინია? = Kurt benden korkmaz mı ki?
+kon: ლევანი: აბა, გუშინ ხეზე რატომ ახვედი? = Peki dün ağaca neden çıktın?
+kon: ბაბუა: ვაშლი მინდოდა. = Elma istedim.
+kon: ლევანი: ეს ხომ ნაძვი იყო! = Ama o ladindi ya!
+kon: ბაბუა: თურმე ვაშლის ხე ნაძვს ჰგავს! = Meğer elma ağacı ladine benziyormuş!
+[dene]
+sec|{თურმე} ne anlatır?|sonradan öğrenilen şeyi|kesin bilgiyi;buyruğu;soruyu|meğer
+sec|Dede ağaca gerçekte neden çıkmıştı?|kurttan korktuğu için|elma için;manzara için;ladin kesmek için|{ეს ხომ ნაძვი იყო!}
+[test]
+esle|Sözü anlamıyla eşleştir.|{აბა}=hadi bakalım;{თურმე}=meğer;{ვითომ}=güya;{მაინც}=yine de||Küçük sözler
+sirala|“Hani bana söz vermiştin!”|{შენ ხომ პირობა მომეცი!}|{განა}|{ხომ}: hani, ya
+sec|Boşluğa ne gelir? {ისე იცინის, თითქოს ბავშვი ___.}|{იყოს}|{არის};{იქნება};{არა}|istek biçimi
+
+@ 2
+tablo: Dört kardeş dil|Dil;“Ben”|{ქართული};{მე}|{მეგრული};{მა}|{ლაზური};{მა}|{სვანური};{მი}
+tablo: Yazıda ve sokakta|Yazı dili;Konuşma|{კარგი};{კაი}|{არ არის};{არაა}|{აქ არის};{აქაა}|{როგორ ხარ?};{რავა ხარ?}
+anlat: Dil mi, ağız mı? Kaba bir ölçü: Birbirini hazırlıksız anlayanlar aynı dilin ağızlarını, anlamayanlar ayrı dilleri konuşur. Kahetili ile Gurialı anlaşır; ama Tiflisli, Svancayı öğrenmeden anlayamaz.
+yanlis: {სვანური ქართულის კილოა.}|{სვანური ცალკე ენაა.}|Kardeş ama ayrı dil
+yanlis: {გაზეთში კაი სტატია დაიბეჭდა.} (yazı dilinde)|{გაზეთში კარგი სტატია დაიბეჭდა.}|{კაი} yalnız konuşmada
+soz: ცალკე = ayrı
+soz: მონათესავე = akraba
+soz: აქცენტი = aksan
+soz: მესმის = anlıyorum; duyuyorum
+soz: ჩვენებური = bizden, bizim oralı
+soz: მეგრული = Megrelce
+soz: სვანური = Svanca
+soz: ლაზური = Lazca
+orn: შენი აქცენტი ძალიან მომწონს. = Aksanını çok beğeniyorum.
+orn: ქართული და ლაზური მონათესავე ენებია. = Gürcüce ile Lazca akraba dillerdir.
+orn: უკაცრავად, ეს სიტყვა არ მესმის. = Affedersiniz, bu sözcüğü anlamıyorum.
+orn: აგერ ჩემი სახლი! = İşte evim!
+kon: მოხუცი: რავა ხარ, ბიჭო? = Nasılsın oğlum?
+kon: ლევანი: უკაცრავად, რა ვარ? = Affedersiniz, neyim?
+kon: მოხუცი: რავა, არ გესმის? = Nasıl, anlamıyor musun?
+kon: ლევანი: აა, როგორ ვარ! კარგად, გმადლობთ. = Haa, nasılım! İyiyim, teşekkürler.
+kon: მოხუცი: თქვი: კაი! = “Eyi” de!
+kon: ლევანი: კაი! = Eyi!
+kon: მოხუცი: აი, ახლა ჩვენებური ხარ! = İşte şimdi bizden birisin!
+[dene]
+sec|{რავა ხარ?} yazı dilinde nasıl söylenir?|{როგორ ხარ?}|{რა ხარ?};{სად ხარ?};{ვინ ხარ?}|batı ağızları
+sec|Hangisi Gürcücenin ağzı değil, ayrı bir dildir?|Svanca|Kaheti konuşması;İmereti konuşması;Guria konuşması|{სვანური}
+[test]
+esle|Yazı dilini konuşmayla eşleştir.|{კარგი}={კაი};{არ არის}={არაა};{აქ არის}={აქაა};{ჰო}={ხო}||İki dil düzeyi
+sirala|“Ben bu sözcüğü anlamıyorum.”|{მე ეს სიტყვა არ მესმის.}|{სიტყვას}|{მესმის}: anlaşılan yalın
+sec|{მონათესავე ენები} ne demektir?|akraba diller|yabancı diller;eski diller;yazı dilleri|{ნათესავი} akraba
+
+@ 3
+tablo: Anne ve yavru|Hayvan;Yavrusu|{ცხვარი};{ბატკანი}|{თხა};{თიკანი}|{ძაღლი};{ლეკვი}|{ძროხა};{ხბო}|{ცხენი};{კვიცი}
+tablo: Dağda yol|Sözcük;Türkçe|{ბილიკი};patika|{ჩანჩქერი};şelale|{ქედი};sırt, sıradağ|{კარავი};çadır|{ჯოხი};değnek
+anlat: “Daha yüksek” {უფრო მაღალი}, “çok daha yüksek” {ბევრად უფრო მაღალი}, “en yüksek” {ყველაზე მაღალი}. {ძალიან} yalnız yalın sıfatın önüne gelir.
+yanlis: {ძალიან უფრო მაღალი}|{ბევრად უფრო მაღალი}|“çok daha”: {ბევრად უფრო}
+yanlis: {ძაღლის ბავშვი}|{ლეკვი}|Yavruların kendi adı vardır.
+soz: ბილიკი = patika
+soz: ჩანჩქერი = şelale
+soz: ბატკანი = kuzu
+soz: ლეკვი = köpek yavrusu
+soz: კვიცი = tay
+soz: კარავი = çadır
+soz: ჯოხი = değnek
+soz: ხურჯინი = heybe
+orn: ბილიკი ჩანჩქერთან მიდის. = Patika şelaleye gidiyor.
+orn: ბატკანი დედას ეძებს. = Kuzu annesini arıyor.
+orn: კარავი მდინარესთან გავშალეთ. = Çadırı ırmağın kıyısına kurduk.
+orn: ეს მწვერვალი ბევრად უფრო მაღალია. = Bu doruk çok daha yüksek.
+soz: გავშალეთ = kurduk, açtık
+kon: ტურისტი: ეს ბილიკი სად მიდის? = Bu patika nereye gidiyor?
+kon: მწყემსი: არსად. ის აქ რჩება. ჩვენ მივდივართ. = Hiçbir yere. O burada kalır. Biz gideriz.
+kon: ტურისტი: ... და სად მივდივართ? = ... Peki nereye gidiyoruz?
+kon: მწყემსი: ჩანჩქერთან. აი, ხმა უკვე ისმის. = Şelaleye. İşte, sesi duyuluyor bile.
+kon: ტურისტი: მე მხოლოდ ლეკვის ყეფა მესმის. = Ben yalnız bir köpek yavrusunun havlamasını duyuyorum.
+kon: მწყემსი: ისიც ჩანჩქერს ელაპარაკება. = O da şelaleyle konuşuyor.
+soz: ისმის = duyuluyor
+[dene]
+sec|{კვიცი} hangi hayvanın yavrusudur?|{ცხენი}|{ძაღლი};{ცხვარი};{თხა}|tay
+sec|“Çok daha büyük” hangisidir?|{ბევრად უფრო დიდი}|{ძალიან უფრო დიდი};{ყველაზე დიდი};{უფრო ძალიან დიდი}|{ბევრად უფრო}
+[test]
+esle|Anneyi yavrusuyla eşleştir.|{ცხვარი}={ბატკანი};{ძაღლი}={ლეკვი};{ძროხა}={ხბო};{თხა}={თიკანი}||Yavrular
+sirala|“Çadırı ırmağın kıyısına kurduk.”|{კარავი მდინარესთან გავშალეთ.}|{კარავს}|Bitmiş iş: nesne yalın
+sec|{ჩანჩქერი} nedir?|şelale|patika;çadır;heybe|{ჩანჩქერთან}
+
+@ 4
+tablo: Ev sahibinin sözleri|Söz;Türkçe|{შემობრძანდით!};Buyurun girin!|{გაგვახარეთ!};Bizi sevindirdiniz!|{თავი ისე იგრძენით, როგორც სახლში.};Kendinizi evinizde sayın.|{კიდევ გვესტუმრეთ!};Yine bekleriz!
+anlat: {ვერ} ile {არ} farkı kibarlıkta çok önemli: {ვერ დავრჩებით} (kalamayız: istesek de olmuyor) – {არ დავრჩებით} (kalmayacağız: istemiyoruz). Konuğun hep {ვერ} demesi beklenir!
+yanlis: {ფეხი მტკივა, არ ავალ.} (gücüm yok)|{ფეხი მტკივა, ვერ ავალ.}|Yapamıyorsan {ვერ}
+soz: გაგვახარეთ = bizi sevindirdiniz
+soz: გვესტუმრეთ = bize konuk olun
+soz: დასაწყისი = başlangıç
+soz: ვერასდროს = hiçbir zaman (yapamamak)
+soz: დავრჩებით = kalacağız
+soz: ბედნიერები = mutlular
+soz: მასპინძელი = ev sahibi
+orn: ბოდიში, დღეს ვერ დავრჩებით. = Özür dileriz, bugün kalamayız.
+orn: ეს მხოლოდ დასაწყისია! = Bu yalnızca başlangıç!
+orn: კიდევ გვესტუმრეთ, კარი ღიაა! = Yine buyurun, kapımız açık!
+orn: ასე ვერასდროს მივალთ! = Böyle hiçbir zaman varamayız!
+kon: ტურისტი: დიდი მადლობა! ახლა უნდა წავიდეთ. = Çok teşekkürler! Artık gitmeliyiz.
+kon: მასპინძელი: როგორ? ხინკალი ჯერ არ მოდუღებულა! = Nasıl olur? Hinkali daha haşlanmadı!
+kon: ტურისტი: უკვე ყველი, პური და ლობიო ვჭამეთ. = Peynir, ekmek ve fasulye yedik bile.
+kon: მასპინძელი: ეს ხომ მხოლოდ დასაწყისი იყო! = O yalnızca başlangıçtı ya!
+kon: ტურისტი: მაგრამ მწვერვალი ... = Ama doruk ...
+kon: მასპინძელი: მწვერვალი ფანჯრიდანაც კარგად ჩანს. დაბრძანდით! = Doruk pencereden de güzel görünüyor. Oturun!
+kon: ტურისტი: ასე მწვერვალზე ვერასდროს ავალთ! = Böyle doruğa hiç çıkamayız!
+kon: მასპინძელი: სამაგიეროდ, ბედნიერები იქნებით. = Buna karşılık mutlu olursunuz.
+soz: სამაგიეროდ = buna karşılık
+[dene]
+sec|{ვერ დავრჩებით} ne anlatır?|istesek de kalamayız|kalmak istemiyoruz;kalacağız;kalmak yasak|{ვერ} güç yetmez
+sec|Ev sahibine göre peynir, ekmek ve fasulye neydi?|başlangıç|son;armağan;kahvaltı|{დასაწყისი}
+[test]
+esle|Sözü yeriyle eşleştir.|{შემობრძანდით!}=kapıda;{მიირთვით!}=sofrada;{გაგვახარეთ!}=karşılarken;{კიდევ გვესტუმრეთ!}=uğurlarken||Konuk ağırlamak
+sirala|“Özür dileriz, bugün kalamayız.”|{ბოდიში, დღეს ვერ დავრჩებით.}|{არ}|İstesek de olmuyor: {ვერ}
+dinle|{ეს მხოლოდ დასაწყისია!}|Bu yalnızca başlangıç!|Bu artık son!;Başlayalım mı?;Yalnız başladık.|{დასაწყისი}
+
+@ 5
+tablo: Dağ ve kent|Dağda;Kentte|{სიჩუმე};{ხმაური}|{ვარსკვლავები};{ეკრანები}|{ბილიკი};{ქუჩა}|{ზარი};{ტელეფონი}
+anlat: Yaz bitti, Levan kente döndü. Ama yanında dağdan bir şey getirmişti. (ders için yazıldı)
+oku: სექტემბერში ლევანი ქალაქში დაბრუნდა. = Eylülde Levan kente döndü.
+oku: აქ ყველაფერი ლაპარაკობდა: მანქანები, ეკრანები, კედლებიც კი. = Burada her şey konuşuyordu: arabalar, ekranlar, duvarlar bile.
+oku: ერთ საღამოს შუქი ჩაქრა. ქალაქი უცებ გაჩუმდა. = Bir akşam elektrik kesildi. Kent birden sustu.
+oku: მეზობლები კიბეზე გამოვიდნენ, თითქოს რაღაც დაკარგეს. = Komşular bir şey yitirmiş gibi merdivene çıktı.
+oku: ლევანმა უჯრიდან ბაბუის ზარი ამოიღო და ნელა დარეკა. = Levan çekmeceden dedesinin çanını çıkardı ve yavaşça çaldı.
+oku: „ეს რა ხმაა?“ ჰკითხა პატარა გოგომ. = “Bu ne sesi?” diye sordu küçük bir kız.
+oku: „მთის ხმაა“, უპასუხა ლევანმა. „ვინც უსმენს, გზას პოულობს.“ = “Dağın sesi,” dedi Levan. “Dinleyen yolunu bulur.”
+oku: შუქი მალე მოვიდა, მაგრამ იმ საღამოს ტელევიზორი არავის ჩაურთავს. = Elektrik çabuk geldi ama o akşam kimse televizyonu açmadı.
+soz: შუქი ჩაქრა = elektrik kesildi, ışık söndü
+soz: გაჩუმდა = sustu
+soz: უჯრა = çekmece
+soz: ამოიღო = (içinden) çıkardı
+soz: ეკრანი = ekran
+soz: პოულობს = buluyor
+soz: კედლებიც კი = duvarlar bile
+yanlis: {ლევანი ზარი დარეკა.}|{ლევანმა ზარი დარეკა.}|Bitmiş geçişli iş: {-მა}
+orn: ვინც ეძებს, ის პოულობს. = Arayan bulur.
+orn: მუსიკა დამთავრდა და დარბაზი გაჩუმდა. = Müzik bitti ve salon sustu.
+orn: ბავშვებიც კი ჩუმად იყვნენ. = Çocuklar bile sessizdi.
+[dene]
+sec|Elektrik gelince kimse neden televizyonu açmadı? (çıkarım)|Birlikte olmak hoşlarına gitti.|Televizyon bozuldu.;Uykuları geldi.;Elektrik pahalıydı.|sessizliğin değeri
+sec|{კედლებიც კი} ne demektir?|duvarlar bile|duvar ve kapı;yalnız duvarlar;duvarsız|{-ც კი}
+[test]
+sirala|“Arayan bulur.”|{ვინც ეძებს, ის პოულობს.}|{ვის}|{ვინც ... ის}
+sec|Levan dağdan kente ne getirmişti?|çanı ve dinlemeyi|koyunu;yamçıyı;haritayı|{ბაბუის ზარი}
+dinle|{ქალაქი უცებ გაჩუმდა.}|Kent birden sustu.|Kent hep gürültülü.;Kentte biri bağırdı.;Kentten gittiler.|{გაჩუმდა}
+
+@ 6
+tablo: Kazbegiʼnin yolu|Zaman;Ne yaptı?|çocukken;{მდიდარ სახლში ცხოვრობდა}|gençken;{უცხო ქალაქებში სწავლობდა}|yedi yıl;{მწყემსად მუშაობდა}|sonra;{მოთხრობები დაწერა}
+anlat: {მწყემსად} (çoban olarak) içindeki {-ად} meslek ve görev bildirir: {მასწავლებლად მუშაობს} (öğretmen olarak çalışıyor), {მეგობრად მიმიღო} (beni dost olarak kabul etti).
+yanlis: {ყაზბეგი მწყემსი მუშაობდა.}|{ყაზბეგი მწყემსად მუშაობდა.}|“olarak”: {-ად}
+soz: ლეგენდა = efsane
+soz: გმირი = kahraman
+soz: მიჯაჭვული = zincirli
+soz: დასაჯეს = cezalandırdılar
+soz: ცეცხლი = ateş|foto/1f525
+soz: დამნაშავე = suçlu
+soz: ტაძარი = tapınak, kilise
+soz: მწყემსად = çoban olarak
+orn: დედა ექიმად მუშაობს. = Annem doktor olarak çalışıyor.
+orn: ლეგენდის გმირი მთაზე იყო მიჯაჭვული. = Efsanenin kahramanı dağa zincirliydi.
+orn: ცეცხლი თბილიც არის და საშიშიც. = Ateş hem sıcaktır hem tehlikeli.
+orn: მოთხრობის მთავარი გმირი მთაა. = Öykünün baş kahramanı dağdır.
+kultur: Stepantsmindaʼnın tepesinde, Kazbekʼin (yaklaşık 5.050 m) önünde 14. yüzyıldan kalma Gergeti Kilisesi durur. Efsaneye göre insanlara ateşi getiren kahraman {ამირანი} bu dağa zincirlenmiştir. Yunanlıların Prometheusʼunun Kafkas kardeşi! Kazbegi bu dağın gölgesinde büyüdü.
+kon: ელიფი: მართლა ამ მთაზეა ამირანი მიჯაჭვული? = Amirani gerçekten bu dağa mı zincirli?
+kon: გიდი: ასე ამბობს ლეგენდა. = Efsane öyle diyor.
+kon: ელიფი: რატომ დასაჯეს? = Neden cezalandırmışlar?
+kon: გიდი: ხალხს ცეცხლი მოუტანა. = İnsanlara ateşi getirdi.
+kon: ელიფი: მაშინ ჩვენც დამნაშავეები ვართ: ჩაი ცხელია! = O zaman biz de suçluyuz: Çayımız sıcak!
+kon: გიდი: სწორედ ამიტომ ვამბობთ: გმადლობთ, ამირან! = İşte bu yüzden “Teşekkürler Amirani!” deriz.
+[dene]
+sec|Amirani insanlara ne getirmişti?|{ცეცხლი}|{წყალი};{ზარი};{წიგნი}|ateş
+sec|“Annem doktor olarak çalışıyor.” hangisidir?|{დედა ექიმად მუშაობს.}|{დედა ექიმი მუშაობს.};{დედა ექიმს მუშაობს.};{დედა ექიმთან მუშაობს.}|{-ად}
+[test]
+esle|Kişiyi ipucuyla eşleştir.|{ამირანი}=dağa zincirli;{ყაზბეგი}=çoban yazar;{ხევისბერი}=vadinin yaşlısı;{მწყემსი}=sürünün başında||Dağın insanları
+sirala|“Babam öğretmen olarak çalışıyor.”|{მამა მასწავლებლად მუშაობს.}|{მასწავლებელს}|{-ად}
+sec|Gergeti Kilisesi hangi yüzyıldandır?|14.|5.;18.;20.|Kazbekʼin önünde
+
+@ 7|Dinleme|Telsiz: Margalita yolu biliyor
+anlat: Sisli bir akşam, dağ kurtarma telsizi çalıyor. Önce metne bakmadan dinle: Turistleri kim kurtaracak?
+kon: მაშველი: გისმენთ, მთის სამაშველო! = Dinliyorum, dağ kurtarma!
+kon: ტურისტი: გზა დაგვეკარგა. ნისლია და არაფერი ჩანს. = Yolumuzu kaybettik. Sis var, hiçbir şey görünmüyor.
+kon: მაშველი: რამდენი ხართ? = Kaç kişisiniz?
+kon: ტურისტი: ორნი. და ერთი თხა. = İki kişi. Bir de keçi.
+kon: მაშველი: თხა თქვენია? = Keçi sizin mi?
+kon: ტურისტი: არა, მოგვყვება. თითქოს რაღაცის თქმა უნდა. = Hayır, peşimizden geliyor. Sanki bir şey söylemek istiyor.
+kon: მაშველი: ყელზე ზარი აქვს? = Boynunda çan var mı?
+kon: ტურისტი: აქვს, წითელი ლენტით. = Var, kırmızı kurdeleli.
+kon: მაშველი: ეს ხომ მარგალიტაა, ვანოს თხა! = Bu Margalita ya, Vanoʼnun keçisi!
+kon: ტურისტი: და რა ვქნათ? = Peki ne yapalım?
+kon: მაშველი: ნუ გეშინიათ და თხას გაჰყევით. = Korkmayın ve keçinin peşinden gidin.
+kon: ტურისტი: თხას?! = Keçinin mi?!
+kon: მაშველი: ის ყოველ საღამოს ხუთ საათზე სახლში ბრუნდება. წელს უკვე ცხრა ტურისტი მოიყვანა. = Her akşam saat beşte eve döner. Bu yıl dokuz turist getirdi bile.
+kon: ტურისტი: გმადლობთ! მარგალიტა, წინ წადი! = Teşekkürler! Margalita, öne geç!
+soz: მაშველი = kurtarıcı
+soz: სამაშველო = kurtarma (ekibi)
+soz: თხა = keçi|foto/1f410
+soz: მოგვყვება = peşimizden geliyor
+soz: ყელი = boyun, boğaz
+soz: ლენტი = kurdele
+soz: გაჰყევით = peşinden gidin
+soz: მოიყვანა = getirdi (canlıyı)
+tablo: Yardım isterken dört bilgi|Soru;Örnek|kaç kişi?;{ორნი ვართ}|ne oldu?;{გზა დაგვეკარგა}|ne görüyorsun?;{ნისლია, არაფერი ჩანს}|yaralı var mı?;{ყველა კარგად არის}
+anlat: Gürcistanʼda da Türkiyeʼde de acil çağrı numarası 112ʼdir. Telsizde ya da telefonda önce sakin ol, kısa söyle, soruyu bekle. Görevli kapatmadan sen kapatma!
+yanlis: {ჩვენ ორი ვართ.}|{ჩვენ ორნი ვართ.}|İnsan sayarken: {ორნი, სამნი}
+yanlis: {თხამ ტურისტები მოიტანა.}|{თხამ ტურისტები მოიყვანა.}|Canlı {მოიყვანა}, eşya {მოიტანა}
+orn: სახლში ოთხნი ვართ. = Evde dört kişiyiz.
+orn: მეგობარი მოვიყვანე და ტორტი მოვიტანე. = Arkadaşımı getirdim, pasta da getirdim.
+[dene]
+sec|Turistler ne yapacak?|keçinin peşinden gidecek|çadır kuracak;bekleyecek;bağıracak|{თხას გაჰყევით}
+sec|Margalita saat beşte ne yapar?|eve döner|süt verir;uyur;şelaleye gider|{სახლში ბრუნდება}
+dinle|{ნისლია და არაფერი ჩანს.}|Sis var, hiçbir şey görünmüyor.|Kar yağıyor, yol kapalı.;Sis dağıldı, dağ görünüyor.;Gece oldu, korkuyorum.|{ნისლი}
+sirala|“Evde dört kişiyiz.”|{ჩვენ სახლში ოთხნი ვართ.}|{ოთხი}|İnsan: {ოთხნი}
+yaz|“Keçi” sözcüğünü Gürcüce yaz.|{თხა}||{თ-ხა}
+[test]
+sec|Görevli keçiyi nasıl tanıdı?|çanından ve kurdelesinden|sesinden;renginden;adından|{წითელი ლენტით}
+esle|Soruyu yanıtla eşleştir.|{რამდენი ხართ?}={ორნი};{რა მოხდა?}={გზა დაგვეკარგა};{რა ჩანს?}={არაფერი, ნისლია};{ვისია თხა?}={ვანოსი}||Telsiz
+dinle|{წელს უკვე ცხრა ტურისტი მოიყვანა.}|Bu yıl dokuz turist getirdi bile.|Dokuz yıl önce turist geldi.;Dokuz turist kayboldu.;Dokuzuncu turist benim.|{მოიყვანა}
+sirala|“Bugün arkadaşımı getirdim.”|{დღეს მეგობარი მოვიყვანე.}|{მოვიტანე}|Canlı: {მოვიყვანე}
+yaz|“Boyun, boğaz” sözcüğünü Gürcüce yaz.|{ყელი}||{ყე-ლი}
+sec|{თითქოს რაღაცის თქმა უნდა} ne demektir?|sanki bir şey söylemek istiyor|bir şey söyledi;hiçbir şey istemiyor;söyleyecek sözü yok|{თითქოს}
+sec|Acil numara iki ülkede de kaçtır?|112|155;110;911|ortak numara
+sec|Telsizde hangisi yanlıştır?|hemen kapatmak|sakin olmak;kısa konuşmak;soruyu beklemek|Görevli kapatana dek bekle.
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özeti oku. Sonra bir tümceyi önce yalın, sonra {ხომ}, sonra {თურმე} ile söyle.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Onay, sitem;{ხომ}|Meğer;{თურმე ... ყოფილა}|Sanki;{თითქოს ... იყოს}|Bile;{-ც კი}|Olarak;{მწყემსად}|İstesek de;{ვერ დავრჩებით}|Kaç kişi;{ორნი, სამნი}
+anlat: Çeviri tuzağı: Türkçedeki “ya”, “hani”, “ki” sözcükleri sözlükte aranıp bulunmaz. Önce duyguyu bul: Sitem mi, hatırlatma mı, şaşkınlık mı? Sonra {ხომ}, {განა} ya da {თურმე} arasından seç.
+yanlis: {ჩვენ სამი მოვედით.}|{ჩვენ სამნი მოვედით.}|İnsan: {სამნი}
+orn: შენ ხომ იცი, რომ მიყვარხარ! = Seni sevdiğimi biliyorsun ya!
+orn: თურმე სიჩუმეც ენა ყოფილა. = Meğer sessizlik de bir dilmiş.
+orn: მთა ყველას ერთნაირად ესალმება. = Dağ herkesi aynı biçimde selamlar.
+soz: ერთნაირად = aynı biçimde
+soz: ესალმება = selamlıyor
+kultur: Gürcüceye akraba üç küçük dil de vardır: Megrelce, Lazca ve Svanca. UNESCO bunları tehlikedeki diller arasında sayar, çünkü çocuklar evde giderek daha az konuşuyor. Lazca Türkiyeʼnin Karadeniz kıyısında da yaşar. Bir dil, onu yeni öğrenenlerle yaşar!
+oku: უკანასკნელი სიტყვა = Son sözcük
+oku: ბებია მართა მაღალ მთაში ცხოვრობდა. ერთ ძველ სიტყვას მხოლოდ ის ამბობდა. = Marta Nine yüksek dağda yaşardı. Eski bir sözcüğü yalnızca o söylerdi.
+oku: ეს სიტყვა ნიშნავდა: „თოვლის სუნი, სანამ თოვლი მოვა“. = Bu sözcük “kar gelmeden önceki kar kokusu” demekti.
+oku: ერთ დღეს სტუდენტი ავიდა დიქტოფონით: „ბებო, გვითხარით ეს სიტყვა!“ = Bir gün bir öğrenci ses kayıt aygıtıyla çıkageldi: “Nineciğim, bize o sözcüğü söyleyin!”
+oku: „ახლა ზაფხულია“, გაიცინა ბებიამ. „ეს სიტყვა ზამთარში ცხოვრობს.“ = “Şimdi yaz,” diye güldü nine. “O sözcük kışın yaşar.”
+oku: სტუდენტი დარჩა. ეხმარებოდა, იცინოდა, პურის ცხობა ისწავლა. = Öğrenci kaldı. Yardım etti, güldü, ekmek pişirmeyi öğrendi.
+oku: ნოემბრის ერთ დილას ორივე კართან იდგა. ჰაერი შეიცვალა. = Bir kasım sabahı ikisi de kapıda duruyordu. Hava değişti.
+oku: „აი!“ დაიძახა სტუდენტმა და ის სიტყვა თვითონ თქვა. = “İşte!” diye bağırdı öğrenci ve o sözcüğü kendisi söyledi.
+oku: დიქტოფონი ჩანთაში იდო. აღარავის ახსოვდა. = Kayıt aygıtı çantada duruyordu. Artık kimsenin aklında değildi.
+soz: უკანასკნელი = sonuncu
+soz: ნიშნავდა = demekti, anlamına gelirdi
+soz: დიქტოფონი = ses kayıt aygıtı
+soz: დარჩა = kaldı
+soz: შეიცვალა = değişti
+soz: დაიძახა = seslendi, bağırdı
+soz: აღარავის = artık kimsenin
+soz: ნოემბერი = kasım
+anlat: Yazma görevi: Bir ailede ya da köyde yalnız bir kişinin söylediği bir sözcük uydur: anlamı ne, kim, ne zaman söyler, ona kim öğretti? Sekiz tümce. {თითქოს} ve {თურმე} kullan.
+[dene]
+sec|Sözcük “sonuncu” olmaktan nasıl kurtuldu?|Öğrenci onu yaşayarak öğrendi.|Aygıta kaydedildi.;Sözlüğe yazıldı.;Nine kitap yazdı.|{თვითონ თქვა}
+sec|“Meğer sessizlik de bir dilmiş.” hangisidir?|{თურმე სიჩუმეც ენა ყოფილა.}|{თითქოს სიჩუმე ენა იყოს.};{სიჩუმე ხომ ენაა!};{განა სიჩუმე ენაა?}|{თურმე ... ყოფილა}
+sirala|“Hava birden değişti.”|{ჰაერი უცებ შეიცვალა.}|{ჰაერს}|{შეიცვალა} geçişsiz
+yaz|“Şelale” sözcüğünü Gürcüce yaz.|{ჩანჩქერი}||{ჩან-ჩქე-რი}
+dinle|{ეს სიტყვა ზამთარში ცხოვრობს.}|Bu sözcük kışın yaşar.|Kışın burada kimse yaşamaz.;Bu sözcüğü kışın öğrendim.;Kış bu yıl uzun.|{ზამთარში}
+[test]
+sec|Nine sözcüğü neden yazın söylemedi?|Sözcük ancak yaşanınca anlamlıydı.|Unutmuştu.;Öğrenciye kızmıştı.;Sesi kısılmıştı.|{ზამთარში ცხოვრობს}
+sirala|“Biz bugün üç kişi geldik.”|{ჩვენ დღეს სამნი მოვედით.}|{სამი}|İnsan: {სამნი}
+dinle|{შენ ხომ იცი!}|Biliyorsun ya!|Biliyor musun ki?;Kimse bilmiyor!;Sen ne biliyorsun?|{ხომ} hatırlatma
+sec|Boşluğa ne gelir? {ის ___ მუშაობს.} (şoför olarak)|{მძღოლად}|{მძღოლი};{მძღოლს};{მძღოლმა}|{-ად}
+yaz|“Meğer” sözcüğünü Gürcüce yaz.|{თურმე}||{თურ-მე}
+sec|UNESCOʼya göre Lazca, Megrelce ve Svancanın durumu nedir?|tehlikede|yok olmuş;yeni doğmuş;en yaygın|çocuklar az konuşuyor
+esle|İki yarıyı birleştir.|{თურმე ის მწერალი}={ყოფილა};{შენ ხომ პირობა}={მომეცი};{დღეს ვერ}={დავრჩებით};{ჩვენ სახლში ოთხნი}={ვართ}||Ünitenin kalıpları
+sec|{უკანასკნელი} ne demektir?|sonuncu|ilk;eski;yeni|{უკანასკნელი სიტყვა}
+
+@@
+sec|{ვითომ სძინავს} ne demektir?|Güya uyuyor.|Artık uyuyor.;Keşke uyusa.;Uyuyor mu?|{ვითომ} sözde
+dinle|{აბა, სცადე!}|Hadi, dene!|Sakın deneme!;Denedin mi?;Hep denerim.|{აბა}
+sirala|“Dağda dört kişiydik.”|{ჩვენ მთაში ოთხნი ვიყავით.}|{ოთხი}|İnsan: {ოთხნი}
+sec|{ბატკანი} hangi hayvanın yavrusudur?|{ცხვარი}|{თხა};{ცხენი};{ძაღლი}|kuzu
+yaz|“Patika” sözcüğünü Gürcüce yaz.|{ბილიკი}||{ბი-ლი-კი}
