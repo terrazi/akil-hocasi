@@ -29,6 +29,28 @@
 .dd .havuz.cok{gap:6px}.dd .havuz.cok .tas{width:48px;height:50px;font-size:26px}
 .dd .dort button{flex:1 1 calc(50% - 8px)}
 </style></head><body><main id="oyun"></main><script>
+/* Kayıt deposu: profiller ve her profilin ayrı ilerlemesi. localStorage kapalıysa bellekte sürer.
+   Depo.al('ders_ka') / Depo.yaz('ders_ka', {...}) seçili profilin kaydıdır; Depo.genel(...) cihazın tamamınındır. */
+const Depo = (function () {
+  const ON = 'dilprog_', bellek = {};
+  function oku(k) { if (k in bellek) return bellek[k]; let v; try { v = JSON.parse(localStorage.getItem(ON + k)); } catch (e) { } if (v == null) v = undefined; return bellek[k] = v; }
+  function koy(k, v) { bellek[k] = v; try { if (v === undefined) localStorage.removeItem(ON + k); else localStorage.setItem(ON + k, JSON.stringify(v)); return true; } catch (e) { return false; } }
+  let P = oku('profiller') || { secili: null, liste: [] };
+  const sakla = function () { koy('profiller', P); }, bul = function (id) { return P.liste.find(function (p) { return p.id === id; }); };
+  const ad = function (id, k) { return 'p' + id + '_' + k; };
+  function anahtarlar(id) { const o = {}; Object.keys(bellek).forEach(function (k) { o[k] = 1; }); try { for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k.indexOf(ON) === 0) o[k.slice(ON.length)] = 1; } } catch (e) { } return Object.keys(o).filter(function (k) { return k.indexOf('p' + id + '_') === 0; }); }
+  return {
+    al: function (k) { return P.secili == null ? oku('misafir_' + k) : oku(ad(P.secili, k)); },
+    yaz: function (k, v) { return koy(P.secili == null ? 'misafir_' + k : ad(P.secili, k), v); },
+    genel: function (k, v) { return arguments.length > 1 ? koy('g_' + k, v) : oku('g_' + k); },
+    profiller: function () { return P.liste.slice(); },
+    profil: function () { return bul(P.secili) || null; },
+    ekle: function (p) { const id = P.liste.reduce(function (m, x) { return Math.max(m, x.id); }, 0) + 1; P.liste.push(Object.assign({}, p, { id: id })); P.secili = id; sakla(); return id; },
+    degistir: function (id, p) { Object.assign(bul(id), p, { id: id }); sakla(); },
+    sec: function (id) { P.secili = bul(id) ? id : null; sakla(); },
+    sil: function (id) { anahtarlar(id).forEach(function (k) { koy(k, undefined); }); P.liste = P.liste.filter(function (p) { return p.id !== id; }); if (P.secili === id) P.secili = null; sakla(); }
+  };
+})();
 /* Ortak ses çalar. Önce Web Audio (önizleme pencereleri ve iPhone'daki art arda çalma kısıtı buna takılmaz), olmazsa ses öğesi. */
 const Ses = (function () {
   let ac = null, kaynak = null, oge = null; const onbellek = {};
@@ -42,12 +64,16 @@ const Ses = (function () {
     return ac;
   }
   ['pointerdown', 'touchend', 'keydown'].forEach(function (o) { document.addEventListener(o, baglam, { capture: true, passive: true }); });
+  /* ses metni base64 ya da dosya yolu (ses/….mp3) olabilir */
+  const yolMu = function (s) { return /^(ses|https?:|file:|\.)[^ ]*\.mp3$/.test(s.slice(-300)) && s.length < 300; }; let dosyadan = location.protocol !== 'file:'; const ANAHTAR = [];
+  async function veri(s) {
+    if (yolMu(s)) { if (!dosyadan) throw 0; const y = await fetch(s); if (!y.ok) throw 0; return await y.arrayBuffer(); }
+    const m = atob(s), d = new Uint8Array(m.length); for (let i = 0; i < m.length; i++) d[i] = m.charCodeAt(i); return d.buffer;
+  }
   function coz(anahtar, b64) {
     if (onbellek[anahtar]) return onbellek[anahtar];
-    return onbellek[anahtar] = new Promise(function (tamam, hata) {
-      const s = atob(b64), d = new Uint8Array(s.length); for (let i = 0; i < s.length; i++) d[i] = s.charCodeAt(i);
-      const p = baglam().decodeAudioData(d.buffer, tamam, hata); if (p && p.then) p.then(tamam, hata);
-    });
+    ANAHTAR.push(anahtar); if (ANAHTAR.length > 120) delete onbellek[ANAHTAR.shift()];   /* bellek dolmasın */
+    return onbellek[anahtar] = veri(b64).then(function (d) { return new Promise(function (tamam, hata) { const p = baglam().decodeAudioData(d, tamam, hata); if (p && p.then) p.then(tamam, hata); }); });
   }
   function dur() {
     if (kaynak) { const k = kaynak; kaynak = null; try { k.stop(); } catch (e) { } }
@@ -68,8 +94,8 @@ const Ses = (function () {
       });
     } catch (e) { delete onbellek[anahtar]; }
     try {
-      const o = oge = new Audio('data:audio/mpeg;base64,' + b64); o.playbackRate = hiz || 1; await o.play();
-      return await new Promise(function (r) { o.onended = o.onpause = function () { r(true); }; });
+      const o = oge = new Audio(yolMu(b64) ? b64 : 'data:audio/mpeg;base64,' + b64); o.playbackRate = hiz || 1; await o.play();
+      return await new Promise(function (r) { o.onended = o.onpause = o.onerror = function () { r(true); }; });
     } catch (e) { return false; }
   }
   return { cal: cal, dur: function () { sira++; dur(); }, baglam: baglam };
@@ -89,6 +115,7 @@ const SIMGE = {
   hepsi: '<path d="M4 5.500 11.500 12 4 18.500zM12.500 5.500 20 12l-7.500 6.500z" fill="currentColor"/>',
   durdur: '<path d="M8.500 5v14M15.500 5v14" stroke-width="3.500"/>',
   kalem: '<path d="M4 20l1-4.500L16.500 4a2.100 2.100 0 0 1 3 0l.500.500a2.100 2.100 0 0 1 0 3L8.500 19z"/><path d="M14.500 6l3.500 3.500"/>',
+  tamam: '<path d="M4.500 12.500 10 18 19.500 7" stroke-width="3"/>',
   sure: '<circle cx="12" cy="13.500" r="7.500"/><path d="M12 9.500v4l2.600 1.700M9.500 2.500h5"/>'
 };
 function simge(ad) { if (ad === 'ses') return '<img class="simge" src="' + SES_SIMGESI + '" alt="" draggable="false" style="width:1.6em;height:1.6em;vertical-align:-.45em;flex:none">'; return '<svg class="simge" viewBox="0 0 24 24" width="1.25em" height="1.25em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="vertical-align:-.25em;flex:none">' + SIMGE[ad] + '</svg>'; }
@@ -107,7 +134,7 @@ function DuyDiz(kok, V) {
     { ad: 'Usta', acik: '5 ve daha çok harf, 2,5 kat harf, süreli', en: 5, cok: 99, kat: 2.5, sure: 6 }
   ];
   let der = 0, liste = [], sira = 0, sonuc = [], T = null, cer = 0, kayit = {}, ipucuAcik = true; const ANA = 'duydiz_' + V.dil;
-  try { kayit = JSON.parse(localStorage.getItem(ANA)) || {}; } catch (e) { }
+  kayit = Depo.al(ANA) || {};
   ipucuAcik = kayit.ipucu !== 0;
   kok.classList.add('sy', 'dd');
   function h(ad, o, ust, yazi) { const e = document.createElement(ad); for (const k in o || {}) e.setAttribute(k, o[k]); if (yazi != null) e.textContent = yazi; if (ust) ust.append(e); return e; }
@@ -176,7 +203,7 @@ function DuyDiz(kok, V) {
   /* ipucu = sözcüğün resmi ve Türkçesi; kullanıcı kapatıp açabilir, seçim sonraki sözcüklerde de geçerli */
   function ipucuYaz() { const b = T.dug.querySelector('[data-is=ipucu]'); simgeli(b, 'ampul', ipucuAcik ? 'İpucunu kapat' : 'İpucunu aç'); b.setAttribute('aria-pressed', ipucuAcik); }
   function ipucu() {
-    ipucuAcik = !ipucuAcik; kayit.ipucu = ipucuAcik ? 1 : 0; try { localStorage.setItem(ANA, JSON.stringify(kayit)); } catch (e) { }
+    ipucuAcik = !ipucuAcik; kayit.ipucu = ipucuAcik ? 1 : 0; Depo.yaz(ANA, kayit);
     if (ipucuAcik) resim(); else if (T.gor) { T.gor.remove(); T.gor = null; } ipucuYaz();
   }
   function kazandi() {
@@ -185,7 +212,7 @@ function DuyDiz(kok, V) {
   }
   function ileri() { sira++; if (sira < liste.length) tur(); else son(); }
   function son() {
-    birak(); kok.textContent = ''; const top = sonuc.reduce(function (t, s) { return t + s.y; }, 0), en = liste.length * 3; if (liste.length === 5 && top > (kayit[der] || 0)) { kayit[der] = top; try { localStorage.setItem(ANA, JSON.stringify(kayit)); } catch (e) { } }
+    birak(); kok.textContent = ''; const top = sonuc.reduce(function (t, s) { return t + s.y; }, 0), en = liste.length * 3; if (liste.length === 5 && top > (kayit[der] || 0)) { kayit[der] = top; Depo.yaz(ANA, kayit); }
     const gecti = top >= en * .8, var_ = der < DER.length - 1; h('h1', {}, kok, gecti ? 'Harika!' : top >= en * .5 ? 'Çok iyi!' : 'Güzel başlangıç!'); h('p', {}, kok, (der + 1) + '. derece (' + DER[der].ad + '): ' + top + ' / ' + en + ' yıldız.' + (gecti && var_ ? ' Sıradaki dereceye hazırsın.' : !gecti ? ' 12 yıldız toplayınca sıradaki dereceyi dene.' : ''));
     const u = h('ul', {}, kok); sonuc.forEach(function (s) { const l = h('li', {}, u); if (s.x.r) h('img', { src: s.x.r, alt: '' }, l); const m = h('span', {}, l); h('b', { lang: V.dil }, m, s.x.s); m.append(' '); h('small', {}, m, s.x.t + (s.y ? '' : ' · geçildi')); const z = h('span', { class: 'yildiz' }, l); z.innerHTML = yildiz(s.y); z.style.flex = 'none'; });
     const a = h('div', { class: 'satir' }, kok), dg = function (ad, is, f, ana) { h('button', { 'data-is': is, class: ana ? 'ana' : '' }, a, ad).onclick = f; };

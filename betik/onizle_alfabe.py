@@ -35,7 +35,7 @@ OY={w:dict(s=w,t=t,r=a) for q in OR.values() for w,t,a in q}
 HS={h:b(open(D+f'ders_ses/harf/{h}_ses.mp3','rb').read()) for h in H}; RE={a:resim(a) for a in RE}; SES={k:b(open(p,'rb').read()) for k,p in SES.items()}
 F=''.join('@font-face{font-family:"Noto Sans Georgian";font-weight:%d;src:url(data:font/woff2;base64,%s) format("woff2");unicode-range:U+10A0-10FF}'%(w,b(open(D+f'program/font/noto-sans-georgian-georgian-{w}-normal.woff2','rb').read())) for w in(400,700))
 css=F+'body{margin:0;background:#f6f3ec}'+''.join(R('program/src/'+x) for x in('sozcukyaz.css','duydiz.css','harfyaz.css','ders.css','alfabe.css'))
-js=''.join(R('program/src/'+x) for x in('ses.js','simge_ses.js','simge.js','harfyaz.js','sozcukyaz.js','duydiz.js','ders.js','alfabe.js'))
+js=''.join(R('program/src/'+x) for x in('depo.js','ses.js','simge_ses.js','simge.js','harfyaz.js','sozcukyaz.js','duydiz.js','ders.js','alfabe.js'))
 s='<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Gürcü alfabesi</title><style>'+css+'</style></head><body><main id="b"></main><script>\n'+js+f'''
 {{const M={J(SES)},HS={J(HS)},OS={J(OS)},RE={J(RE)},tem=t=>t.replace(/…/g,'...').replace(/\\s+/g,' ').trim();
 const V={{dil:'ka',ses:(t,k)=>M[tem(t)+(k?'|'+k:'')]||(k?null:OS[tem(t)]),harfSes:h=>HS[h],harf:{J(H)},ornek:{J(OR)},resim:r=>RE[r],sozSes:s=>OS[s],sozluk:{J(SOZ)}}};

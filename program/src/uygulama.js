@@ -1,0 +1,172 @@
+/* Uygulama kabuğu: profil → dil → dilin ana sayfası → bölümler. İki dil birbirinden tamamen ayrıdır; biri ötekinin ekranında geçmez.
+   Uygulama(kok, { hazirMi: bölüm => bool }) */
+function Uygulama(kok) {
+  const DILLER = { ka: { ad: 'Gürcüce', oz: 'ქართული', harf: 'ა ბ გ', selam: 'გამარჯობა!' }, en: { ad: 'İngilizce', oz: 'English', harf: 'A B C', selam: 'Hello!' } };
+  const DUZEY = { a1: 'Başlangıç', a2: 'Temel', b1: 'Orta', b2: 'Orta üstü', c1: 'İleri', c2: 'Ustalık' }, DZ = Object.keys(DUZEY);
+  const YUZ = ['1f466', '1f467', '1f468', '1f469', '1f474', '1f475', '1f981', '1f431', '1f436', '1f98a', '1f989', '1f418', '1f43c', '1f427', '1f42c', '1f422', '1f98b', '1f33b', '1f680', '26bd', '1f3b8', '1f3a8', '1f6b2', '1f388'];
+  let yol = [], acik = null, V = null, no = 0;
+
+  /* ---- küçük yardımcılar ---- */
+  function h(ad, o, ust, yazi) { const e = document.createElement(ad); for (const k in o || {}) if (o[k] != null) e.setAttribute(k, o[k]); if (yazi != null) e.textContent = yazi; if (ust) ust.append(e); return e; }
+  const foto = function (r) { return Kaynak.resim(r.indexOf('/') < 0 ? 'foto/' + r : r); }, img = function (ust, r, c) { return h('img', { src: foto(r), alt: '', class: c, draggable: 'false', loading: 'lazy' }, ust); };
+  function metin(ust, t, dil) { t.split(/(\{[^}]*\})/).forEach(function (p) { if (p[0] === '{') h('span', { lang: dil }, ust, p.slice(1, -1)); else if (p) ust.append(p); }); return ust; }
+  const dugme = function (ust, c, is, f) { const b = h('button', { class: c, 'data-is': is }, ust); b.onclick = f; return b; };
+  const say = function (o) { return Object.keys(o).length; };
+
+  /* ---- ilerleme ---- */
+  const puanlar = function (dil) { return Depo.al('ders_' + dil) || {}; };                       /* 'a1_01_3': 5 → ders · 'a1_01': 9 → ünite testi · 'a1_ara1', 'a1_bitirme' */
+  function kaydet(dil, id, p) { const o = puanlar(dil); if (p > (o[id] || 0)) { o[id] = p; Depo.yaz('ders_' + dil, o); } }
+  const dizin = function (dil) { return Kaynak.veri('dizin_' + dil); };
+  const birimler = function (D, k) { const L = []; D[k].u.forEach(function (u, i) { L.push(u); const a = D[k].ara[(i + 1) / 5 - 1]; if ((i + 1) % 5 === 0 && a) L.push(a); }); if (D[k].bitirme) L.push(D[k].bitirme); return L; };   /* ünite ve sınavlar, sırasıyla */
+  function oran(D, dil, k) { const P = puanlar(dil); let t = 0, g = 0; birimler(D, k).forEach(function (u) { (u.d || []).forEach(function (d) { t++; if (P[k + '_' + u.n + '_' + d.no]) g++; }); t++; if (P[k + '_' + u.n]) g++; }); return [g, t]; }
+  /* sırası gelen ders ya da sınav: son çalışılan yerden sonraki ilk geçilmemiş adım */
+  function siradaki(D, dil, sonra) {
+    const P = puanlar(dil), L = []; DZ.forEach(function (k) { if (D[k]) birimler(D, k).forEach(function (u) { (u.d || []).forEach(function (d) { L.push({ k: k, u: u, d: d, id: k + '_' + u.n + '_' + d.no }); }); L.push({ k: k, u: u, d: null, id: k + '_' + u.n }); }); });
+    const s = sonra || Depo.al('son_' + dil); let i = s ? L.findIndex(function (x) { return x.id === s; }) : 0; if (i < 0) i = 0; if (sonra) return L[i + 1] || null;
+    for (let j = 0; j < L.length; j++) { const x = L[(i + j) % L.length]; if (!P[x.id]) return x; } return null;
+  }
+  const gecme = function (n) { return n >= 40 ? 32 : n >= 25 ? 20 : n >= 10 ? 8 : 4; };
+
+  /* ---- gezinme ---- */
+  function git(y, sessiz) { yol = y.slice(); if (!sessiz) try { history.pushState({ y: yol }, ''); } catch (e) { } ciz(); }
+  function geri() { if (acik && acik.geri && acik.geri()) return; git(ust(yol)); }
+  function ust(y) { if (y[1] === 'dersler' && y.length > 4) return y.slice(0, 4); if (y[1] === 'dersler' && y.length === 4) return y.slice(0, 3); if (y[1] === 'dersler' || y[1] === 'sinav') return y.length > 3 ? y.slice(0, 3) : y.slice(0, 1); return y.slice(0, -1); }
+  window.addEventListener('popstate', function (e) { if (e.state && e.state.y) git(e.state.y, true); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && yol.length && !kok.querySelector('.drs')) geri(); });
+  function temizle() { no++; if (acik && acik.kapat) acik.kapat(); acik = null; Ses.dur(); kok.textContent = ''; kok.className = 'uyg'; const p = Depo.profil(); document.documentElement.style.zoom = p && p.buyuk ? 1.15 : ''; }
+  async function ciz() {
+    temizle(); const n = no, p = Depo.profil(); if (!p && yol[0] !== 'yeni') { profiller(); return; }
+    if (yol[0] === 'yeni' || yol[0] === 'profil') { profilForm(yol[0] === 'profil' ? p : null); return; }
+    if (yol[0] === 'profiller') { profiller(); return; }
+    if (!yol.length) { diller(); return; }
+    const dil = yol[0]; if (!DILLER[dil]) { git([], true); return; }
+    let D; try { D = await hazirla(dil); } catch (e) { if (n === no) hata(e); return; } if (n !== no) return;
+    const s = { undefined: dilSayfa, dersler: yol.length > 4 ? dersAc : yol.length === 4 ? unite : dersler, sinav: yol.length > 3 ? sinavAc : sinavlar, alfabe: alfabe, oyun: yol.length > 2 ? oyunAc : oyunlar }[yol[1]];
+    try { await (s || dilSayfa)(D, dil, n); } catch (e) { if (n === no) hata(e); }
+    if (n === no) window.scrollTo(0, 0);
+  }
+  function hata(e) { temizle(); if (Kaynak.gom.yalniz) { const k = cerceve('Denemede yok', true); h('p', { class: 'ack' }, k, 'Bu deneme sayfasına yalnız ilk iki ünite kondu. Programın kendisinde hepsi var.'); return; } const k = cerceve('Bir sorun oldu', true); h('p', { class: 'ack' }, k, 'Bu bölümün dosyası bulunamadı ya da okunamadı. Programın bütün klasörünün birlikte durduğundan emin ol.'); h('p', { class: 'ack' }, k, 'Ayrıntı: ' + (e && e.message || e)); }
+
+  /* ---- dilin verisi ---- */
+  const seviye = {};
+  async function hazirla(dil) { const r = await Promise.all([dizin(dil), Kaynak.veri('sozluk_' + dil), Kaynak.veri('soz_' + dil)]); if (!V || V.dil !== dil) V = kur(dil, r[1], r[2]); return r[0]; }
+  function kur(dil, sozluk, S) {   /* S: { ses:{sözcük:karma}, harf:{ა:{w,v}}, harfSes:{ა:karma}, ornek:{…}, oyun:[[sözcük,Türkçe,resim]] } */
+    const tem = function (t) { return t.replace(/…/g, '...').replace(/\s+/g, ' ').trim(); };
+    return { dil: dil, sozluk: sozluk, harf: S.harf, ornek: S.ornek, resim: Kaynak.resim, harfSes: function (c) { return Kaynak.ses((S.harfSes || {})[c]); }, sozSes: function (s) { return Kaynak.ses(S.ses[s]); },
+      ses: function (t, kim) { const a = tem(t), M = seviye[dil] || {}; return Kaynak.ses(kim ? M[a + '|' + kim] : M[a] || S.ses[a]); }, oyun: S.oyun.map(function (x) { return { s: x[0], t: x[1], r: Kaynak.resim(x[2]) }; }) };
+  }
+  async function sesler(dil, k) { seviye[dil] = await Kaynak.veri('ses_' + dil + '_' + k).catch(function () { return {}; }); }
+
+  /* ---- ortak çerçeve ---- */
+  function cerceve(baslik, geriVar, dil, alt) {
+    const u = h('header', { class: 'ub' }, kok), i = h('div', {}, u); if (geriVar) { const b = simgeli(dugme(i, 'yuv', 'geri', geri), 'geri'); b.setAttribute('aria-label', 'Geri'); }
+    const t = h('h1', {}, i); if (baslik) metin(t, baslik, dil); if (alt) h('small', {}, t, alt); const p = Depo.profil();
+    if (p) { const b = dugme(i, 'ben', 'profil', function () { git(['profiller']); }); b.setAttribute('aria-label', p.ad + ' — profili değiştir'); img(b, p.resim); h('span', {}, b, p.ad); }
+    return h('main', { class: 'ic' }, kok);
+  }
+  const cubuk = function (ust, a, b) { const c = h('div', { class: 'cubuk', role: 'img', 'aria-label': b + ' adımın ' + a + ' tanesi bitti' }, ust); h('i', {}, c).style.transform = 'scaleX(' + (b ? a / b : 0) + ')'; return c; };
+
+  /* ---- profiller ---- */
+  function profiller() {
+    const k = h('main', { class: 'ic kars' }, kok), L = Depo.profiller(); h('h1', {}, k, L.length ? 'Kim çalışıyor?' : 'Hoş geldin!'); if (!L.length) h('p', { class: 'ack' }, k, 'Önce adını yazıp bir resim seç. Herkesin ilerlemesi ayrı tutulur.');
+    const g = h('div', { class: 'kisiler' }, k); L.forEach(function (p) { const b = dugme(g, 'kisi', 'sec', function () { Depo.sec(p.id); git([]); }); img(b, p.resim); h('b', {}, b, p.ad); });
+    const y = dugme(g, 'kisi yeni', 'yeni', function () { git(['yeni']); }); h('i', { 'aria-hidden': 'true' }, y, '+'); h('b', {}, y, L.length ? 'Yeni kişi' : 'Başla');
+    if (Depo.profil()) { const s = h('p', { class: 'orta' }, k); dugme(s, 'duz', 'duzenle', function () { git(['profil']); }).textContent = Depo.profil().ad + ' için ayarlar'; }
+  }
+  function profilForm(p) {
+    const k = cerceve(p ? p.ad + ' için ayarlar' : 'Yeni kişi', p || Depo.profiller().length > 0); let r = p ? p.resim : YUZ[Math.floor(Math.random() * 6)], b = p ? !!p.buyuk : false;
+    const f = h('form', { class: 'form' }, k); h('label', { for: 'pad' }, f, 'Adı'); const a = h('input', { id: 'pad', maxlength: 18, autocomplete: 'off', placeholder: 'Örneğin Ayşe', value: p ? p.ad : null }, f);
+    h('p', { class: 'etk', id: 'petk' }, f, 'Resmi'); const g = h('div', { class: 'yuzler', role: 'group', 'aria-labelledby': 'petk' }, f); const B = YUZ.map(function (x) { const d = dugme(g, '', 'yuz', function () { r = x; isaretle(); }); d.type = 'button'; d.dataset.r = x; d.setAttribute('aria-label', 'Resim ' + (YUZ.indexOf(x) + 1)); img(d, x); return d; });
+    const isaretle = function () { B.forEach(function (d) { d.setAttribute('aria-pressed', String(d.dataset.r === r)); }); }; isaretle();
+    const yb = h('label', { class: 'anahtar' }, f), yi = h('input', { type: 'checkbox' }, yb); yi.checked = b; h('span', {}, yb, 'Büyük yazı'); yi.onchange = function () { b = yi.checked; };
+    const s = h('div', { class: 'sira' }, f), d = h('button', { class: 'ana', 'data-is': 'kaydet', type: 'submit' }, s, p ? 'Kaydet' : 'Başla');
+    f.onsubmit = function (e) { e.preventDefault(); const ad = a.value.trim(); if (!ad) { a.focus(); a.setAttribute('aria-invalid', 'true'); return; } const o = { ad: ad, resim: r, buyuk: b }; if (p) Depo.degistir(p.id, o); else Depo.ekle(o); git([]); };
+    if (p) { const x = dugme(s, 'tehlike', 'sil', function () { if (x.dataset.emin) { Depo.sil(p.id); git([]); return; } x.dataset.emin = 1; x.textContent = 'Bütün ilerlemesi silinir. Emin misin?'; }); x.type = 'button'; x.textContent = 'Bu kişiyi sil'; } else setTimeout(function () { a.focus(); }, 60);
+  }
+
+  /* ---- dil seçimi ---- */
+  async function diller() {
+    const n = no, p = Depo.profil(), k = cerceve('', false); kok.querySelector('.ub h1').textContent = 'Merhaba ' + p.ad; h('p', { class: 'ack' }, k, 'Hangi dili çalışacaksın?'); const g = h('div', { class: 'diller' }, k);
+    for (const d of Object.keys(DILLER)) {
+      const x = DILLER[d], b = dugme(g, 'dil ' + d, 'dil-' + d, function () { git([d]); }); h('span', { class: 'harfler', lang: d, 'aria-hidden': 'true' }, b, x.harf); h('b', {}, b, x.ad); h('span', { class: 'oz', lang: d }, b, x.oz); const a = h('small', {}, b, ' ');
+      dizin(d).then(function (D) { if (n !== no) return; const P = puanlar(d); if (!say(P)) { a.textContent = 'Yeni başlıyorsun'; return; } const s = siradaki(D, d); a.textContent = s ? s.k.toUpperCase() + ' · ' + (s.u.d ? s.u.n.replace(/^0/, '') + '. ünite' : s.u.tr) : 'Bütün dersler bitti!'; }).catch(function () { });
+    }
+  }
+
+  /* ---- dilin ana sayfası ---- */
+  function dilSayfa(D, dil) {
+    const k = cerceve(DILLER[dil].ad, true, dil), s = siradaki(D, dil), yeni = !say(puanlar(dil));
+    if (s) { const b = dugme(k, 'devam', 'devam', function () { ac(dil, s); }); if (s.u.r) img(b, s.u.r); const t = h('span', {}, b); { const m = h('small', {}, t); h('span', {}, m, yeni ? 'Buradan başla' : 'Kaldığın yer'); h('span', {}, m, s.k.toUpperCase() + (s.u.d ? ' · Ünite ' + s.u.n.replace(/^0/, '') : '')); } metin(h('b', {}, t), s.d ? s.d.ad : s.u.d ? 'Ünite testi: ' + s.u.tr : s.u.tr, dil); simgeli(h('i', { class: 'ok' }, b), 'oynat'); }
+    const g = h('div', { class: 'bolumler' }, k), P = function (is, r, ad, ack, f) { const b = dugme(g, 'bolum', is, f || null); img(b, r); h('b', {}, b, ad); h('small', {}, b, ack); if (!f) { b.disabled = true; h('em', {}, b, 'Hazırlanıyor'); } };
+    P('dersler', '1f4da', 'Dersler', 'A1–C2 arası konular', function () { git([dil, 'dersler', s ? s.k : 'a1']); });
+    if (dil === 'ka') P('alfabe', '270f', 'Alfabe', '33 harfi dinle, izle, yaz', function () { git([dil, 'alfabe']); });
+    P('oyun', '1f9e9', 'Oyunlar', 'Oynayarak pekiştir', function () { git([dil, 'oyun']); });
+    P('diyalog', '1f4ac', 'Diyaloglar', '200 yerde karşılıklı konuşma'); P('oku', '1f4d6', 'Oku ve dinle', 'Kısa öykü ve fıkralar'); P('kesfet', '1f9ed', 'Keşfet', 'Yerleri gez, sözcükleri öğren');
+    P('sozluk', '1f4d8', 'Sözlük', dil === 'ka' ? 'Gürcüce ↔ Türkçe' : 'İngilizce ↔ Türkçe'); P('sinav', '1f4dd', 'Sınavlar', 'Ara sınavlar ve bitirme sınavları', function () { git([dil, 'sinav', s ? s.k : 'a1']); });
+    P('yarisma', '1f3c6', 'Yarışma', dil === 'ka' ? 'Gürcistan’ı tanıyor musun?' : 'İngiltere’yi tanıyor musun?');
+  }
+  function ac(dil, s) { git(s.d ? [dil, 'dersler', s.k, s.u.n, String(s.d.no)] : s.u.d ? [dil, 'dersler', s.k, s.u.n, 'test'] : [dil, 'sinav', s.k, s.u.n]); }
+
+  /* ---- düzey sekmeleri ---- */
+  function sekmeler(k, D, dil, bolum, goster) {
+    const t = h('nav', { class: 'sekme', 'aria-label': 'Düzey' }, k); DZ.forEach(function (d) { const o = oran(D, dil, d), b = dugme(t, '', 'dz-' + d, function () { yol = [dil, bolum, d]; try { history.replaceState({ y: yol }, ''); } catch (e) { } ciz(); }); if (d === yol[2]) b.setAttribute('aria-current', 'true'); h('b', {}, b, d.toUpperCase()); h('small', {}, b, goster ? goster(d) : '%' + Math.floor(100 * o[0] / o[1])); });
+    const s = t.querySelector('[aria-current]'); if (s) t.scrollLeft = s.offsetLeft - t.clientWidth / 2 + s.offsetWidth / 2;
+  }
+  function dersler(D, dil) {
+    const dz = yol[2] = D[yol[2]] ? yol[2] : 'a1', k = cerceve('Dersler', true, dil), P = puanlar(dil); sekmeler(k, D, dil, 'dersler'); h('h2', { class: 'dzad' }, k, dz.toUpperCase() + ' · ' + DUZEY[dz]);
+    const g = h('div', { class: 'uniteler' }, k), sr = siradaki(D, dil);
+    birimler(D, dz).forEach(function (u) {
+      const id = dz + '_' + u.n, simdi = sr && sr.k === dz && sr.u === u;
+      if (!u.d) { const b = dugme(g, 'sinavk' + (P[id] ? ' ok' : ''), 'sinav-' + u.n, function () { git([dil, 'sinav', dz, u.n]); }); img(b, u.n === 'bitirme' ? '1f3c6' : '1f4dd'); const s = h('span', {}, b); h('b', {}, s, u.tr); h('small', {}, s, u.s + ' soru, geçmek için ' + gecme(u.s) + ' doğru' + (P[id] ? ' · En iyi sonucun ' + P[id] : '')); return; }
+      const b = dugme(g, 'unite' + (simdi ? ' simdi' : ''), 'unite-' + u.n, function () { git([dil, 'dersler', dz, u.n]); }); if (u.r) img(b, u.r); else h('i', { class: 'no' }, b, u.n.replace(/^0/, '')); const s = h('span', {}, b); h('small', {}, s, 'Ünite ' + u.n.replace(/^0/, '')); h('b', { lang: dil }, s, u.ad); h('span', { class: 'tr' }, s, u.tr);
+      const n = h('span', { class: 'nokta', role: 'img', 'aria-label': u.d.filter(function (d) { return P[id + '_' + d.no]; }).length + ' / ' + u.d.length + ' ders bitti' + (P[id] ? ', test geçildi' : '') }, s); u.d.forEach(function (d) { h('i', { class: P[id + '_' + d.no] ? 'd' : null }, n); }); h('i', { class: 't' + (P[id] ? ' d' : '') }, n);
+    });
+  }
+  function unite(D, dil) {
+    const dz = yol[2], u = D[dz].u.find(function (x) { return x.n === yol[3]; }), P = puanlar(dil), id = dz + '_' + u.n, k = cerceve(dz.toUpperCase() + ' · Ünite ' + u.n.replace(/^0/, ''), true, dil), b = h('div', { class: 'ubas' }, k); if (u.r) img(b, u.r); const t = h('div', {}, b); h('h2', { lang: dil }, t, u.ad); h('p', { class: 'ack' }, t, u.tr);
+    const g = h('div', { class: 'liste' }, k), sr = u.d.find(function (d) { return !P[id + '_' + d.no]; });
+    u.d.forEach(function (d) { const p = P[id + '_' + d.no], c = dugme(g, (p ? 'ok' : '') + (d === sr ? ' simdi' : ''), 'ders-' + d.no, function () { git([dil, 'dersler', dz, u.n, String(d.no)]); }); if (p) simgeli(h('i', {}, c), 'tamam'); else h('i', {}, c, d.no); const s = h('span', {}, c); h('small', {}, s, d.alan); metin(h('b', {}, s), d.ad, dil); if (p) h('em', {}, c, p + ' / ' + d.s); });
+    const p = P[id], c = dugme(g, 'test' + (p ? ' ok' : '') + (!sr && !p ? ' simdi' : ''), 'test', function () { git([dil, 'dersler', dz, u.n, 'test']); }); if (p) simgeli(h('i', {}, c), 'tamam'); else simgeli(h('i', {}, c), 'kalem'); const s = h('span', {}, c); h('small', {}, s, u.s + ' soru, geçmek için ' + gecme(u.s) + ' doğru'); h('b', {}, s, 'Ünite testi'); if (p) h('em', {}, c, p + ' / ' + u.s);
+  }
+
+  /* ---- ders, ünite testi, sınav ---- */
+  async function dersAc(D, dil, n) {
+    const dz = yol[2], un = yol[3], u = D[dz].u.find(function (x) { return x.n === un; }), U = (await Promise.all([Kaynak.veri(dil + '_' + dz + '_' + un), sesler(dil, dz)]))[0]; if (n !== no) return;
+    const test = yol[4] === 'test', d = test ? { ad: 'Ünite testi', izle: [], dene: [], test: U.sinav, harfler: U.dersler.length ? U.dersler[U.dersler.length - 1].harfler : '' } : U.dersler.find(function (x) { return String(x.no) === yol[4]; }), id = dz + '_' + un + (test ? '' : '_' + d.no); calis(D, dil, d, id, 'Ünite ' + un.replace(/^0/, '') + ' · ' + (test ? u.tr : d.alan), test ? 'Ünite testi' : null, [dil, 'dersler', dz, un]);
+  }
+  async function sinavAc(D, dil, n) {
+    const dz = yol[2], a = yol[3], U = (await Promise.all([Kaynak.veri(dil + '_' + dz + '_' + a), sesler(dil, dz)]))[0], u = birimler(D, dz).find(function (x) { return x.n === a; }); if (n !== no) return;
+    calis(D, dil, { ad: u.tr, izle: [], dene: [], test: U.sinav, harfler: '' }, dz + '_' + a, dz.toUpperCase() + ' · ' + DUZEY[dz], a === 'bitirme' ? 'Bitirme sınavı' : 'Ara sınav', [dil, 'sinav', dz]);
+  }
+  function calis(D, dil, d, id, ustu, testAdi, donus) {
+    Depo.yaz('son_' + dil, id); const s = siradaki(D, dil, id), y = h('div', {}, kok);
+    const x = Ders(y, d, V, { ust: ustu, testAdi: testAdi, gecme: gecme(d.test.length), gectiYazi: testAdi ? 'Tebrikler, geçtin!' : null, cik: function () { git(donus); }, bitti: function () { git(donus); }, sonuc: function (g, p) { if (g) { kaydet(dil, id, p); if (s) Depo.yaz('son_' + dil, s.id); } },
+      sonraki: s ? { yazi: s.d ? 'Sonraki ders' : s.u.d ? 'Ünite testi' : s.u.n === 'bitirme' ? 'Bitirme sınavı' : 'Ara sınav', git: function () { ac(dil, s); } } : null }); acik = { kapat: x.kapat, ders: x };
+  }
+  function sinavlar(D, dil) {
+    const dz = yol[2] = D[yol[2]] ? yol[2] : 'a1', k = cerceve('Sınavlar', true, dil), P = puanlar(dil), L = function (d) { return D[d].ara.concat(D[d].bitirme || []); };
+    sekmeler(k, D, dil, 'sinav', function (d) { return L(d).filter(function (u) { return P[d + '_' + u.n]; }).length + ' / ' + L(d).length; }); h('h2', { class: 'dzad' }, k, dz.toUpperCase() + ' · ' + DUZEY[dz]); h('p', { class: 'ack' }, k, 'Her ara sınav beş üniteyi, bitirme sınavı bütün düzeyi kapsar. İstediğin zaman yeniden girebilirsin.');
+    const g = h('div', { class: 'liste' }, k); L(dz).forEach(function (u) { const p = P[dz + '_' + u.n], c = dugme(g, p ? 'ok' : '', 'sinav-' + u.n, function () { git([dil, 'sinav', dz, u.n]); }); img(c, u.n === 'bitirme' ? '1f3c6' : '1f4dd'); const s = h('span', {}, c); h('b', {}, s, u.tr); h('small', {}, s, u.s + ' soru, geçmek için ' + gecme(u.s) + ' doğru'); if (p) h('em', {}, c, p + ' / ' + u.s); });
+  }
+
+  /* ---- alfabe ve oyunlar ---- */
+  async function alfabe(D, dil, n) {
+    const B = D.a1.u.filter(function (u) { return u.d.some(function (d) { return d.h; }); }), R = (await Promise.all([Promise.all(B.map(function (u) { return Kaynak.veri(dil + '_a1_' + u.n).catch(function (e) { if (!Kaynak.gom.yalniz) throw e; return { dersler: [] }; }); })), sesler(dil, 'a1')]))[0]; if (n !== no) return;
+    const L = []; R.forEach(function (U, i) { U.dersler.forEach(function (d) { if (d.izle.some(function (s) { return s.t === 'harf'; })) L.push({ unite: +B[i].n, ders: d, id: 'a1_' + B[i].n + '_' + d.no }); }); });
+    const P = puanlar(dil), u = simgeli(dugme(h('div', { class: 'tek' }, kok), 'yuv', 'geri', function () { git([dil]); }), 'geri', DILLER[dil].ad), y = h('div', {}, kok);
+    const x = AlfabeBolumu(y, { dersler: L, V: V, oyunSozcuk: V.oyun, oyunsuz: true, kayit: { al: function (i) { return P[L[i].id]; }, koy: function (i, p) { kaydet(dil, L[i].id, p); } } }); acik = x;
+    new MutationObserver(function () { u.parentNode.hidden = !!x.acik; }).observe(y, { childList: true, subtree: false });
+  }
+  const OYUN = [
+    { is: 'duydiz', r: '1f3a7', ad: 'Duy ve Diz', ack: 'Duyduğun sözcüğün harflerini kutulara sürükle.', dil: 'ka en', f: function (y) { return DuyDiz(y, { dil: V.dil, sozcuk: V.oyun, harfSes: V.harfSes, sozSes: V.sozSes }); } },
+    { is: 'sozcukyaz', r: '270f', ad: 'Sözcük Yaz', ack: 'Harflerin üzerinden geçerek sözcüğü süre bitmeden yaz.', dil: 'ka', f: function (y) { return SozcukYaz(y, { dil: V.dil, harf: V.harf, sozcuk: V.oyun, harfSes: V.harfSes, sozSes: V.sozSes }); } }
+  ];
+  function oyunlar(D, dil) {
+    const k = cerceve('Oyunlar', true, dil), g = h('div', { class: 'oyunlar' }, k); OYUN.filter(function (o) { return o.dil.indexOf(dil) >= 0; }).forEach(function (o) { const b = dugme(g, 'oyunk', 'oyun-' + o.is, function () { git([dil, 'oyun', o.is]); }); img(b, o.r); const s = h('span', {}, b); h('b', {}, s, o.ad); h('small', {}, s, o.ack); });
+  }
+  function oyunAc(D, dil) { const o = OYUN.find(function (x) { return x.is === yol[2]; }); simgeli(dugme(h('div', { class: 'tek' }, kok), 'yuv', 'geri', geri), 'geri', 'Oyunlar'); acik = o.f(h('div', {}, kok)) || null; }
+
+  try { if (history.state && history.state.y) yol = history.state.y; else history.replaceState({ y: [] }, ''); } catch (e) { }
+  ciz();
+  return { git: git, geri: geri, siradaki: siradaki, puanlar: puanlar, get yol() { return yol; }, get acik() { return acik; }, get V() { return V; } };
+}

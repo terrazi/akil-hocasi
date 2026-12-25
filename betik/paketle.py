@@ -1,0 +1,88 @@
+# Programı bir araya getirir.
+#   python3 paketle.py klasor            → program/cikti/ (index.html + veri/ + resim/ + ses/), internetsiz, doğrudan dosyadan açılır
+#   python3 paketle.py onizle [ünite]    → program/onizleme/Program deneme.html (tek dosya; iki dilin A1 ilk üniteleri gömülü)
+import json,base64,io,hashlib,os,re,glob,sys,shutil
+from PIL import Image
+D='/home/claude/dil/'; C=D+'program/cikti/'; b64=lambda x:base64.b64encode(x).decode(); J=lambda x:json.dumps(x,ensure_ascii=False,separators=(',',':')); R=lambda f:open(D+f,encoding='utf8').read(); Y=lambda f:json.loads(R(f))
+KIP=sys.argv[1]; DZ=['a1','a2','b1','b2','c1','c2']; SES_ONCE={}
+def dosya(h): return next((p for p in(D+'ders_ses/ses/'+h+'.mp3',D+'diyalog/ses/'+h+'.mp3') if os.path.exists(p)),None)
+def gorsel(a): return next((p for p in(D+'gorsel/kaynak/art/'+a+'.webp',D+'gorsel/android/app/src/main/assets/'+a+'.webp') if os.path.exists(p)),None)
+def kucult(a,n,q=82): i=Image.open(gorsel(a)).convert('RGBA'); i.thumbnail((n,n)); f=io.BytesIO(); i.save(f,'WEBP',quality=q); return f.getvalue()
+def resimler(U):
+    L=[]
+    for d in U['dersler']:
+        L+=[s['g'] for s in d['izle'] if s['t']=='resim' and s.get('g')]
+    for d in U['dersler']:
+        L+=[s['g'] for s in d['izle'] if s.get('g')]+[q['s'] for q in d['dene']+d['test'] if q['t']=='resim']
+    return L+[q['s'] for q in U.get('sinav',[]) if q['t']=='resim']
+def dizin(l):
+    O={}
+    for k in DZ:
+        u=[];ara=[];bit=None;kul=set()
+        for f in sorted(glob.glob(D+f'program/veri/ders/{l}_{k}_*.json')):
+            U=json.load(open(f)); n=os.path.basename(f)[:-5].split('_')[2]
+            if n[0]=='a' or n=='bitirme':
+                x=dict(n=n,ad=U['ad'],tr=re.sub(r', \d+ soru, geçme \d+','',re.sub(r'^[A-C][12] ','',U['tr'])),s=len(U['sinav'])); x['tr']=x['tr'][0].upper()+x['tr'][1:]
+                if n=='bitirme': bit=x
+                else: ara.append(x)
+                continue
+            x=dict(n=n,ad=U['ad'],tr=U['tr'],s=len(U['sinav']),d=[dict(no=d['no'],alan=d['alan'],ad=d['ad'],s=len(d['test']),**({'h':1} if l=='ka' and any(s['t']=='harf' for s in d['izle']) else {})) for d in U['dersler']])
+            r=next((a for a in resimler(U) if a not in kul and a!='foto/1f44b'),None)
+            if r: x['r']=r; kul.add(r)
+            u.append(x)
+        O[k]=dict(u=u,ara=ara,**({'bitirme':bit} if bit else {}))
+    return O
+HARF=Y('harf_yaz/harfler.json')
+def soz(l):
+    oy=Y(f'program/veri/duydiz_{l}.json'); S={}
+    if l=='ka': S={w:hashlib.md5(('ka'+w+'.None').encode()).hexdigest() for w in oy}
+    else:
+        M={}; [M.update({a:b for a,b in Y(f'ders_ses/harita_en_{k}.json').items() if a not in M}) for k in('a1','a2')]; S={w:M[w] for w in oy}
+    o=dict(ses={w:h for w,h in S.items() if dosya(h)},oyun=[[w,t,a] for w,(t,a) in oy.items() if dosya(S[w])])
+    if l=='ka': o.update(harf=HARF,ornek=Y('program/veri/ornek_ka.json'),harfSes={h:'harf%02d'%i for i,h in enumerate(HARF)})
+    return o
+def harita(l,k): return {t:h for t,h in Y(f'ders_ses/harita_{l}_{k}.json').items() if dosya(h)}
+MOD_CSS=['uygulama','sozcukyaz','duydiz','harfyaz','ders','alfabe']; MOD_JS=['depo','kaynak','ses','simge_ses','simge','harfyaz','sozcukyaz','duydiz','ders','alfabe','uygulama']
+def sayfa(ek='',font=None):
+    F=''.join('@font-face{font-family:"Noto Sans Georgian";font-weight:%d;font-display:swap;src:url(data:font/woff2;base64,%s) format("woff2");unicode-range:U+10A0-10FF}'%(w,b64(open(D+f'program/font/noto-sans-georgian-georgian-{w}-normal.woff2','rb').read())) for w in(400,700))
+    return '<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#f6f3ec"><title>Gürcüce ve İngilizce</title><style>'+F+''.join(R(f'program/src/{x}.css') for x in MOD_CSS)+'</style></head><body><div id="uyg"></div><script>\n'+'\n'.join(R(f'program/src/{x}.js') for x in MOD_JS)+'\n'+ek+'\nwindow.UYG=Uygulama(document.getElementById("uyg"));\n</script></body></html>'
+YUZ=re.findall(r"'([0-9a-f-]+)'",re.search(r'const YUZ = \[(.*?)\]',R('program/src/uygulama.js'))[1]); BOL=re.findall(r"'((?:1f|26|27)[0-9a-f]{2,3})'",R('program/src/uygulama.js'))
+if KIP=='klasor':
+    shutil.rmtree(C+'veri',ignore_errors=True); os.makedirs(C+'veri'); RE=set('foto/'+x for x in YUZ+BOL); SES=set()
+    V=lambda ad,o: open(C+f'veri/{ad}.js','w',encoding='utf8').write(f'VERI({J(ad)},{J(o)})')
+    for l in('ka','en'):
+        V('dizin_'+l,dizin(l)); V('sozluk_'+l,Y(f'program/veri/sozluk_{l}.json')); s=soz(l); V('soz_'+l,s); SES|=set(s['ses'].values()); RE|={x[2] for x in s['oyun']}|({x[2] for q in s.get('ornek',{}).values() for x in q})
+        for k in DZ: h=harita(l,k); V(f'ses_{l}_{k}',h); SES|=set(h.values())
+        for f in glob.glob(D+f'program/veri/ders/{l}_*.json'): U=json.load(open(f)); V(os.path.basename(f)[:-5],U); RE|=set(resimler(U))
+    yok=[a for a in RE if not gorsel(a)]; print('görseli olmayan',yok)
+    for a in RE:
+        p=C+f'resim/{a}.webp'
+        if gorsel(a) and not os.path.exists(p): os.makedirs(os.path.dirname(p),exist_ok=True); open(p,'wb').write(kucult(a,360))
+    for h in SES:
+        p=C+f'ses/{h[:2]}/{h}.mp3'
+        if not os.path.exists(p): os.makedirs(os.path.dirname(p),exist_ok=True); os.link(dosya(h),p)
+    os.makedirs(C+'ses/ha',exist_ok=True)
+    for i,h in enumerate(HARF): shutil.copy(D+f'ders_ses/harf/{h}_ses.mp3',C+'ses/ha/harf%02d.mp3'%i)
+    open(C+'index.html','w',encoding='utf8').write(sayfa()); print('klasör: görsel',len(RE),'ses',len(SES))
+else:
+    N=int(sys.argv[2]) if len(sys.argv)>2 else 2; ek=[]; RE=set('foto/'+x for x in YUZ+BOL); SES={}
+    V=lambda ad,o: ek.append(f'VERI({J(ad)},{J(o)});')
+    for l in('ka','en'):
+        X=dizin(l); V('dizin_'+l,X); SZ=Y(f'program/veri/sozluk_{l}.json'); s=soz(l); M=harita(l,'a1'); top=''; ds=sorted(glob.glob(D+f'program/veri/ders/{l}_a1_0*.json'))[:N]
+        RE|={u['r'] for k in('a1','a2') for u in X[k]['u'] if u.get('r')}
+        for k in DZ:
+            for u in X[k]['u']:
+                if k not in('a1','a2'): u.pop('r',None)
+        for f in ds: U=json.load(open(f)); V(os.path.basename(f)[:-5],U); RE|=set(resimler(U)); top+=J(U)
+        rx=r"[ა-ჰ]+(?:-[ა-ჰ]+)*" if l=='ka' else r"[A-Za-z]+(?:['ʼ’-][A-Za-z]+)*"; W=set(re.findall(rx,top)); W|={w.lower() for w in W}
+        V('sozluk_'+l,{w:v for w,v in SZ.items() if w in W})
+        K={t:h for t,h in M.items() if J(t.split('|')[0])[1:-1].replace('...','…') in top or J(t.split('|')[0])[1:-1] in top}; V('ses_'+l+'_a1',K); [SES.setdefault(h,h) for h in K.values()]
+        s['oyun']=s['oyun'][:70]; s['ses']={x[0]:s['ses'][x[0]] for x in s['oyun']}
+        if l=='ka':
+            for q in s['ornek'].values():
+                for w,t,a in q: RE.add(a); s['ses'][w]=hashlib.md5(('ka'+w+'.None').encode()).hexdigest()
+            for i,h in enumerate(HARF): SES['harf%02d'%i]=D+f'ders_ses/harf/{h}_ses.mp3'
+        RE|={x[2] for x in s['oyun']}; [SES.setdefault(h,h) for h in s['ses'].values()]; V('soz_'+l,s)
+    G={a:'data:image/webp;base64,'+b64(kucult(a,170,72)) for a in sorted(RE) if gorsel(a)}; S={h:b64(open(p if '/' in p else dosya(p),'rb').read()) for h,p in SES.items() if '/' in p or dosya(p)}
+    t=sayfa(f'Kaynak.gom.yalniz=true;Object.assign(Kaynak.gom.resim,{J(G)});Object.assign(Kaynak.gom.ses,{J(S)});\n'+'\n'.join(ek))
+    open(D+'program/onizleme/Program deneme.html','w',encoding='utf8').write(t); print(round(len(t)/1e6,1),'MB görsel',len(G),'ses',len(S))

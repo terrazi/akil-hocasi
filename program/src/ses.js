@@ -11,12 +11,16 @@ const Ses = (function () {
     return ac;
   }
   ['pointerdown', 'touchend', 'keydown'].forEach(function (o) { document.addEventListener(o, baglam, { capture: true, passive: true }); });
+  /* ses metni base64 ya da dosya yolu (ses/….mp3) olabilir */
+  const yolMu = function (s) { return /^(ses|https?:|file:|\.)[^ ]*\.mp3$/.test(s.slice(-300)) && s.length < 300; }; let dosyadan = location.protocol !== 'file:'; const ANAHTAR = [];
+  async function veri(s) {
+    if (yolMu(s)) { if (!dosyadan) throw 0; const y = await fetch(s); if (!y.ok) throw 0; return await y.arrayBuffer(); }
+    const m = atob(s), d = new Uint8Array(m.length); for (let i = 0; i < m.length; i++) d[i] = m.charCodeAt(i); return d.buffer;
+  }
   function coz(anahtar, b64) {
     if (onbellek[anahtar]) return onbellek[anahtar];
-    return onbellek[anahtar] = new Promise(function (tamam, hata) {
-      const s = atob(b64), d = new Uint8Array(s.length); for (let i = 0; i < s.length; i++) d[i] = s.charCodeAt(i);
-      const p = baglam().decodeAudioData(d.buffer, tamam, hata); if (p && p.then) p.then(tamam, hata);
-    });
+    ANAHTAR.push(anahtar); if (ANAHTAR.length > 120) delete onbellek[ANAHTAR.shift()];   /* bellek dolmasın */
+    return onbellek[anahtar] = veri(b64).then(function (d) { return new Promise(function (tamam, hata) { const p = baglam().decodeAudioData(d, tamam, hata); if (p && p.then) p.then(tamam, hata); }); });
   }
   function dur() {
     if (kaynak) { const k = kaynak; kaynak = null; try { k.stop(); } catch (e) { } }
@@ -37,8 +41,8 @@ const Ses = (function () {
       });
     } catch (e) { delete onbellek[anahtar]; }
     try {
-      const o = oge = new Audio('data:audio/mpeg;base64,' + b64); o.playbackRate = hiz || 1; await o.play();
-      return await new Promise(function (r) { o.onended = o.onpause = function () { r(true); }; });
+      const o = oge = new Audio(yolMu(b64) ? b64 : 'data:audio/mpeg;base64,' + b64); o.playbackRate = hiz || 1; await o.play();
+      return await new Promise(function (r) { o.onended = o.onpause = o.onerror = function () { r(true); }; });
     } catch (e) { return false; }
   }
   return { cal: cal, dur: function () { sira++; dur(); }, baglam: baglam };

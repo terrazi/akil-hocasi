@@ -11,6 +11,7 @@ const SIMGE = {
   hepsi: '<path d="M4 5.500 11.500 12 4 18.500zM12.500 5.500 20 12l-7.500 6.500z" fill="currentColor"/>',
   durdur: '<path d="M8.500 5v14M15.500 5v14" stroke-width="3.500"/>',
   kalem: '<path d="M4 20l1-4.500L16.500 4a2.100 2.100 0 0 1 3 0l.500.500a2.100 2.100 0 0 1 0 3L8.500 19z"/><path d="M14.500 6l3.500 3.500"/>',
+  tamam: '<path d="M4.500 12.500 10 18 19.500 7" stroke-width="3"/>',
   sure: '<circle cx="12" cy="13.500" r="7.500"/><path d="M12 9.500v4l2.600 1.700M9.500 2.500h5"/>'
 };
 function simge(ad) { if (ad === 'ses') return '<img class="simge" src="' + SES_SIMGESI + '" alt="" draggable="false" style="width:1.6em;height:1.6em;vertical-align:-.45em;flex:none">'; return '<svg class="simge" viewBox="0 0 24 24" width="1.25em" height="1.25em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="vertical-align:-.25em;flex:none">' + SIMGE[ad] + '</svg>'; }
