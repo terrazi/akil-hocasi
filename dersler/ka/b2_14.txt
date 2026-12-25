@@ -1,0 +1,194 @@
+# ünite|B2|14|{უსამართლობის წინააღმდეგ}|Haksızlığa karşı
+
+@ 1|Dil Bilgisi|Kanıt zinciri
+anlat: Güçlü savunma bağırmaz, halka halka ilerler. Halkaların sözcükleri:
+soz: უპირველეს ყოვლისა = her şeyden önce
+soz: რადგან = çünkü, -diği için
+soz: ამიტომ = bu yüzden
+soz: მაშასადამე = demek ki, o hâlde
+soz: გარდა ამისა = bundan başka
+soz: მაგალითად = örneğin
+soz: საბოლოოდ = sonuç olarak
+orn: კარი დაკეტილი იყო. მაშასადამე, ვერავინ შევიდოდა. = Kapı kilitliydi. Demek ki kimse giremezdi.
+anlat: {რადგან} nedeni, {ამიტომ} sonucu getirir. Yerleri karışırsa zincir kopar:
+orn: ავად იყო, ამიტომ არ მოვიდა. = Hastaydı, bu yüzden gelmedi.
+orn: არ მოვიდა, რადგან ავად იყო. = Gelmedi, çünkü hastaydı.
+anlat: Tuzak: “Ardından geldi” demek “yüzünden oldu” demek değildir. Horoz öttü, güneş doğdu. Güneşi horoz doğurmaz!
+soz: დაკეტილი = kilitli
+[dene]
+sec|{მაშასადამე} ne getirir?|çıkarılan sonucu|nedeni;örneği;özrü|Demek ki.
+sec|Boşluğa ne gelir? {წვიმდა, ___ სახლში დავრჩით.}|{ამიტომ}|{რადგან};{მაგალითად};{თუმცა}|Sonuç.
+dinle|{არ მოვიდა, რადგან ავად იყო.}|Gelmedi, çünkü hastaydı.|Geldi ama hastaydı.;Hasta olunca geldi.;Hastaydı, yine de geldi.|{რადგან}
+[test]
+sec|“Horoz öttü, sonra güneş doğdu; demek ki güneşi horoz doğurdu.” Bu çıkarımın yanlışı ne?|Art arda gelmeyi neden sanıyor.|Horoz ötmez.;Güneş batıyor.;Cümle uzun.|Sıra ≠ neden.
+sec|Savunmaya hangisiyle başlanır?|{უპირველეს ყოვლისა}|{საბოლოოდ};{გარდა ამისა};{ამიტომ}|Her şeyden önce.
+sirala|“Hastaydı, bu yüzden gelmedi.”|{ავად იყო, ამიტომ არ მოვიდა.}|{რადგან}|Neden + {ამიტომ} + sonuç
+sec|{გარდა ამისა} ne yapar?|yeni kanıt ekler|kanıtı siler;soruyu yanıtlar;konuyu bitirir|Bundan başka.
+esle|Eşleştir.|{რადგან}=çünkü;{ამიტომ}=bu yüzden;{საბოლოოდ}=sonuç olarak;{მაგალითად}=örneğin||Zincirin halkaları.
+
+@ 2|Dil Bilgisi|Resmî yazının edilgeni
+anlat: Resmî dil yapanı gizler: “Karar verdik” yerine “karar verildi”. Gürcücede iki yol:
+soz: გადაწყდა = karar verildi
+soz: მიღებულ იქნა = kabul edildi (çok resmî)
+soz: განხილულ იქნა = görüşüldü, ele alındı (çok resmî)
+orn: საჩივარი განხილულ იქნა ორ მაისს. = Şikâyet iki mayısta ele alındı.
+soz: საჩივარი = şikâyet
+anlat: Dilekçe 2: B1ʼde bir istek yazmıştın. Şimdi bir karara itiraz:
+soz: გასაჩივრება = itiraz (karara)
+soz: არ ვეთანხმები = katılmıyorum
+soz: გთხოვთ, განიხილოთ = incelemenizi rica ederim
+soz: თან ვურთავ = ekte sunuyorum
+soz: მიზეზი = neden
+anlat: İtiraz dilekçesinin iskeleti: 1) kime 2) hangi karar, ne zaman 3) neden katılmıyorum (kanıt zinciri) 4) ne istiyorum 5) ekler 6) tarih, imza.
+anlat: Dikkat: Edilgen, sorumluyu görünmez kılabilir. “Bir hata yapıldı.” Kim yaptı? İyi okur bu soruyu hep sorar!
+[dene]
+sec|{გადაწყდა} ne demektir?|karar verildi|karar verdim;karar verin;kararsız kaldı|Yapan yok.
+sec|Belge eklerken hangisi yazılır?|{თან ვურთავ}|{არ ვეთანხმები};{ხომ გითხარი};{კაი, აიღეთ}|Ekte sunuyorum.
+dinle|{ამ გადაწყვეტილებას არ ვეთანხმები.}|Bu karara katılmıyorum.|Bu kararı ben verdim.;Kararımı değiştirdim.;Karar çok geç kaldı.|{არ ვეთანხმები}
+[test]
+sec|“Bir hata yapıldı” cümlesi neyi gizler?|hatayı kimin yaptığını|hatanın varlığını;zamanı;dili|Edilgenin perdesi.
+sec|İtiraz dilekçesinde kanıttan sonra ne gelir?|istek|selam;şaka;başlık|Ne istiyorum?
+sirala|“Şikâyetimi incelemenizi rica ederim.”|{გთხოვთ, განიხილოთ ჩემი საჩივარი.}|{ვთხოვე}|{გთხოვთ} + istek biçimi.
+sec|{განხილულ იქნა} hangi basamaktandır?|çok resmî|sokak;şiir;çocuk dili|Kurum dili.
+esle|Eşleştir.|{საჩივარი}=şikâyet;{მიზეზი}=neden;{გასაჩივრება}=itiraz;{გადაწყდა}=karar verildi||Dilekçe masası.
+
+@ 3|Sözcük|Toplum ve adalet
+resim: foto/2696
+soz: სამართლიანობა = adalet
+soz: უსამართლობა = haksızlık
+soz: კანონი = yasa
+soz: სასამართლო = mahkeme
+soz: მოსამართლე = yargıç
+soz: უფლება = hak
+soz: მოვალეობა = görev, ödev
+soz: გადასახადი = vergi
+soz: ჩინოვნიკი = memur (Çarlık döneminde)
+soz: გლეხი = köylü
+soz: თანასწორობა = eşitlik
+soz: დამცველი = savunucu; avukat
+anlat: Kök ailesi {მართალი} (doğru, haklı): {სამართალი} (hukuk), {სამართლიანობა} (adalet), {მოსამართლე} (yargıç), {უსამართლობა} (haksızlık). Gürcücede yargıç sözcüğü sözcüğüne “doğrunun insanı”!
+soz: სამართალი = hukuk
+anlat: {უ-} yine karşımızda: {სამართლიანი} (adil) → {უსამართლო} (haksız).
+orn: კანონი ყველასთვის ერთია. = Yasa herkes için birdir.
+[dene]
+sec|{მოსამართლე} hangi kökten gelir?|{მართალი}|{მოსვლა};{მართვა};{ლექსი}|Doğru.
+sec|{უფლება} ile {მოვალეობა} arasındaki fark nedir?|hak – ödev|yasa – suç;vergi – ceza;yargıç – avukat|Madalyonun iki yüzü.
+dinle|{კანონი ყველასთვის ერთია.}|Yasa herkes için birdir.|Yasa herkesi korkutur.;Herkesin bir yasası var.;Yasa değişti.|{კანონი}
+[test]
+sec|Mahkemede kararı kim verir?|{მოსამართლე}|{დამცველი};{გლეხი};{მეპურე}|Yargıç.
+sec|{უსამართლო} ne demektir?|haksız|adil;hukukçu;suçsuz|{უ-}
+sirala|“Herkesin hakkı var.”|{ყველას აქვს უფლება.}|{ყველა}|Sahip olan {-ს}: {ყველას}.
+sec|{თანასწორობა} neyi savunur?|eşitliği|hızı;gücü;sessizliği|{თანასწორი} eşit.
+esle|Eşleştir.|{კანონი}=yasa;{გადასახადი}=vergi;{სასამართლო}=mahkeme;{დამცველი}=savunucu||Adaletin sözlüğü.
+
+@ 4|Konuşma|Sınıf mahkemesi
+resim: kesif/ok-sinif
+soz: ბრალდებული = sanık
+soz: მოწმე = tanık
+soz: დააბრალეს = suçladılar
+soz: ფაქტი = olgu
+soz: ვარაუდი = tahmin, varsayım
+kon: მოსამართლე: ბრალდებულო, ფანჯარა შენ გატეხე? = Sanık, camı sen mi kırdın?
+kon: სანდრო: არა! = Hayır!
+kon: ბრალმდებელი: მას ხელში ბურთი ეჭირა. მაშასადამე, მან გატეხა! = Elinde top vardı. Demek ki o kırdı!
+kon: დამცველი: ერთი წუთით. უპირველეს ყოვლისა, ბურთი მშრალი იყო, მიწა კი სველი. = Bir dakika. Her şeyden önce, top kuruydu, yer ise ıslak.
+kon: მოსამართლე: მერე რა? = Ne olmuş?
+kon: დამცველი: თუ ბურთი გარეთ გავარდებოდა, სველი იქნებოდა. გარდა ამისა, მინა შიგნით კი არა, გარეთ ეყარა. = Top dışarı fırlasaydı ıslak olurdu. Bundan başka, camlar içeride değil dışarıdaydı.
+kon: ბრალმდებელი: ანუ ... შიგნიდან გატყდა? = Yani... içeriden mi kırılmış?
+kon: დამცველი: დიახ. ქარმა კარი მიაჯახუნა. ჩემი მოწმე ქარია. = Evet. Rüzgâr kapıyı çarptı. Tanığım rüzgâr.
+kon: მოსამართლე: სანდრო თავისუფალია. ქარს კი წერილს მივწერთ. = Sandro özgür. Rüzgâra ise mektup yazarız.
+soz: ბრალმდებელი = savcı
+soz: მინა = cam
+soz: გატყდა = kırıldı
+anlat: Savcının hatası: “elinde top vardı” bir olgu ({ფაქტი}), “o kırdı” bir varsayım ({ვარაუდი}). Savunucu yeni olgular getirir: kuru top, dışarıdaki cam.
+anlat: Şimdi sen konuş: Bir masal kişisini savun (kurt, üvey anne, karga). Üç olgu, bir {მაშასადამე}, bir istek.
+[dene]
+sec|Camı aslında ne kırdı?|{ქარი}|{ბურთი};{სანდრო};{მოწმე}|Rüzgâr kapıyı çarptı.
+sec|Top neden önemli kanıttı?|Kuruydu.|Kırmızıydı.;Patlaktı.;Pahalıydı.|Yer ıslaktı.
+dinle|{ეს ფაქტია თუ ვარაუდი?}|Bu bir olgu mu, varsayım mı?|Bu doğru mu, güzel mi?;Bu kimin topu?;Olay ne zaman oldu?|{ფაქტი, ვარაუდი}
+[test]
+sec|{„მას ხელში ბურთი ეჭირა, მაშასადამე, მან გატეხა“} zinciri neden kopuk? (çıkarım)|Topu tutmak, camı kırdığını kanıtlamaz.|Top yoktu.;Cam sağlamdı.;Sandro uyuyordu.|Olgu ≠ sonuç.
+sec|Camların dışarıda olması neyi gösterir? (çıkarım)|Darbenin içeriden geldiğini|Yağmur yağdığını;Topun büyük olduğunu;Camın kalın olduğunu|Yön.
+sirala|“Camı kim kırdı?”|{ფანჯარა ვინ გატეხა?}|{ვის}|2. dizi: {ვინ} yapan.
+sec|{მოწმე} kimdir?|tanık|savcı;sanık;yargıç|Gören ya da duyan.
+esle|Eşleştir.|{ფაქტი}=olgu;{ვარაუდი}=varsayım;{მოწმე}=tanık;{ბრალდებული}=sanık||Sınıf mahkemesi.
+
+@ 5|Okuma|Kâğıttan daha ağır
+resim: foto/1f404
+soz: ძროხა = inek
+soz: ბეჭედი = mühür; yüzük
+soz: წაიყვანეს = götürdüler
+soz: ჩანაწერი = kayıt
+soz: შეცდომა = hata
+soz: გვარი = soyadı
+anlat: Bu öykü bu ders için yazıldı. 19. yüzyıl Gürcü köyünün öykülerinden esinlenir; kişiler düşseldir.
+oku: შემოდგომაზე სოფელში ჩინოვნიკი ჩამოვიდა დიდი წიგნით. = Sonbaharda köye büyük bir defterle bir memur geldi.
+oku: „გოგიას გადასახადი არ გადაუხდია“, წაიკითხა მან. „ძროხა წაიყვანეთ.“ = “Gogia vergisini ödememiş,” diye okudu. “İneği götürün.”
+oku: „გადავიხადე!“ თქვა გოგიამ. მაგრამ წიგნში სხვა რამ ეწერა. = “Ödedim!” dedi Gogia. Ama defterde başka şey yazılıydı.
+oku: წიგნი ლაპარაკობს, გოგია კი მხოლოდ ყვირის. ვის დაუჯერებენ? = Defter konuşur, Gogia ise yalnız bağırır. Kime inanırlar?
+oku: ძროხა წაიყვანეს. ეზოში მხოლოდ ზარის ხმა დარჩა. = İneği götürdüler. Avluda yalnız çan sesi kaldı.
+oku: გოგიას ათი წლის ქალიშვილს, მარინეს, სკოლაში წერა ესწავლა. = Gogiaʼnın on yaşındaki kızı Marine okulda yazmayı öğrenmişti.
+oku: მან ქაღალდი აიღო და ნელა დაწერა: „ბატონო მოსამართლევ! ჩვენს სოფელში ორი გოგიაა.“ = Kâğıt aldı ve yavaşça yazdı: “Sayın Yargıç! Köyümüzde iki Gogia var.”
+oku: „ერთის გვარი ლომიძეა, მეორის – ლომაძე. ერთმა ასომ ჩვენი ძროხა წაიყვანა.“ = “Birinin soyadı Lomidze, ötekinin Lomadze. Tek bir harf ineğimizi götürdü.”
+oku: პასუხი ზამთარში მოვიდა: „შეცდომა გასწორებულ იქნა.“ = Yanıt kışın geldi: “Hata düzeltilmiştir.”
+oku: ვინ შეცდა, არ ეწერა. = Kimin yanıldığı yazmıyordu.
+oku: ძროხა დაბრუნდა, გამხდარი და ჩუმი. = İnek geri döndü, zayıflamış ve suskun.
+oku: იმ საღამოს გოგია მარინეს გვერდით დაჯდა და უთხრა: „მასწავლე ეგ ერთი ასო.“ = O akşam Gogia Marineʼnin yanına oturdu ve dedi: “Bana o tek harfi öğret.”
+soz: ესწავლა = öğrenmişti
+soz: გასწორებულ იქნა = düzeltildi (çok resmî)
+soz: გამხდარი = zayıflamış
+anlat: Edilgene bak: {„შეცდომა გასწორებულ იქნა“}. Hemen ardından anlatıcı perdeyi kaldırır: {ვინ შეცდა, არ ეწერა.}
+anlat: Özgür dolaylı ses: {ვის დაუჯერებენ?} Kimin sorusu? Gogiaʼnın, köyün, belki de senin.
+anlat: Şimdi sen yaz: İtiraz dilekçesi 2. Yanlışlıkla ceza yazılmış bir komşun için yaz. Altı parçalı iskelet, üç halkalı kanıt zinciri, en az bir ek.
+[dene]
+sec|Memur neyi götürttü?|{ძროხა}|{წიგნი};{ცხენი};{კალათა}|İnek.
+sec|Karışıklığın nedeni neydi?|iki benzer soyadı|kötü hava;çalınan defter;yanlış köy|{ლომიძე / ლომაძე}
+dinle|{შეცდომა გასწორებულ იქნა.}|Hata düzeltilmiştir.|Hata yapmayın.;Hatayı ben yaptım.;Hata büyüktü.|Resmî edilgen.
+[test]
+sec|{„ვინ შეცდა, არ ეწერა“} cümlesindeki eleştiri nedir? (çıkarım)|Kurum hatasını üstlenmiyor.|Mektup okunmuyor.;Mürekkep bitmiş.;Yargıç Gürcüce bilmiyor.|Edilgenin perdesi.
+sec|Gogia neden harfi öğrenmek istiyor? (çıkarım)|Yazının gücünü ve onsuz savunmasız kaldığını gördü.|Canı sıkılıyor.;Memur olmak istiyor.;İneğe ad yazacak.|Kâğıt ineği götürdü, kâğıt getirdi.
+sirala|“Köyümüzde iki Gogia var.”|{ჩვენს სოფელში ორი გოგიაა.}|{სოფელი}|Sayıdan sonra tekil.
+sec|Marineʼnin mektubu neden etkili oldu?|Bağırmak yerine kanıt gösterdi.|Çok uzundu.;Uyaklıydı.;Memuru övdü.|Tek harf.
+sec|Başlıktaki “Kâğıttan daha ağır” neyi düşündürür? (çıkarım)|Bir satır yazı bir ailenin yaşamını değiştirebilir.|Defter çok büyüktür.;İnek ağırdır.;Kâğıt ıslaktır.|Yazının ağırlığı.
+
+@ 6|Edebiyat|{ეგნატე ნინოშვილი}
+resim: kesif/do-gol
+soz: ღარიბი = yoksul
+soz: ტბა = göl
+soz: გმირი = kahraman
+soz: მხატვრული ფილმი = konulu film
+soz: ყოველდღიური = günlük, sıradan
+oku: ეგნატე ნინოშვილი გურიაში, ღარიბი გლეხის ოჯახში დაიბადა. = Egnate Ninoşvili Guriaʼda, yoksul bir köylü ailesinde doğdu.
+oku: ის მასწავლებელიც იყო, ტელეგრაფისტიც და მუშაც. = Öğretmenlik de yaptı, telgrafçılık da, işçilik de.
+oku: მისი გმირები თავადები კი არა, უბრალო ადამიანები არიან. = Kahramanları prensler değil, sıradan insanlardır.
+oku: „გოგია უიშვილი“ და „პალიასტომის ტბა“ სოფლის მძიმე ცხოვრებას აღწერს. = “Gogia Uişvili” ve “Paliastomi Gölü”, köyün zor yaşamını betimler.
+oku: ის მხოლოდ ოცდათხუთმეტი წლის იყო, როცა გარდაიცვალა. = Öldüğünde yalnızca otuz beş yaşındaydı.
+oku: მისი მოთხრობიდან „ქრისტინე“ ერთ-ერთი პირველი ქართული ფილმი დაიბადა. = “Kristine” öyküsünden ilk Gürcü filmlerinden biri doğdu.
+soz: აღწერს = betimliyor
+soz: უბრალო = sıradan, yalın
+kultur: 1890ʼlarda Avrupaʼnın her yerinde yazarlar bakışlarını saraydan sokağa çevirdi: Fransaʼda Zola, Rusyaʼda Çehov, Gürcistanʼda Ninoşvili. Yaptıkları işe toplumcu ya da gerçekçi öykü denir.
+anlat: Üç gerçekçiyi karşılaştır: Ilia dışarıdan ironiyle bakar (“İnsan mı bu?!”), Kazbegi dağın onurunu anlatır, Ninoşvili köyün içinden yazar: açlığı bilir, çünkü yaşamıştır.
+anlat: Eleştirel soru: Yalnız acıyı anlatan öykü, okuru harekete mi geçirir, yorar mı? Ninoşviliʼnin çözümü: acının yanına hep bir küçük ayrıntı koymak: göldeki ışık, bir çocuğun eli.
+anlat: Şimdi sen tartış: Bir yazar anlattığı yaşamı yaşamış olmalı mı? İki kanıt, bir karşı kanıt, {საბოლოოდ} ile sonuç.
+[dene]
+sec|Ninoşvili hangi bölgede doğdu?|{გურიაში}|{კახეთში};{სვანეთში};{თბილისში}|Batı Gürcistan.
+sec|Kahramanları kimlerdir?|{უბრალო ადამიანები}|{მეფეები};{რაინდები};{მსახიობები}|Sıradan insanlar.
+dinle|{ის ღარიბი გლეხის ოჯახში დაიბადა.}|Yoksul bir köylü ailesinde doğdu.|Zengin bir ailede büyüdü.;Köylüler onu tanımazdı.;Ailesi kente taşındı.|{ღარიბი გლეხი}
+[test]
+sec|Ninoşviliʼyi Iliaʼdan ayıran bakış nedir?|Köyü içeriden anlatması|Destan yazması;Yalnız gülmece yazması;Hiç köy anlatmaması|Yaşamış olmak.
+sec|Acının yanına küçük bir güzel ayrıntı koymak ne sağlar? (çıkarım)|Okurun hem dayanmasını hem yitirileni görmesini|Öykünün kısalmasını;Uyak kurulmasını;Kahramanın kazanmasını|Göldeki ışık.
+sirala|“Köyün zor yaşamını betimler.”|{ის სოფლის მძიმე ცხოვრებას აღწერს.}|{ცხოვრებამ}|1. dizi: nesne {-ს}.
+sec|1890ʼların yazarları bakışlarını nereye çevirdi?|saraydan sokağa|sokaktan saraya;yerden göğe;şiirden müziğe|Gerçekçilik.
+esle|Eşleştir.|{ტბა}=göl;{უბრალო}=sıradan;{აღწერს}=betimliyor;{ყოველდღიური}=günlük||Ninoşviliʼnin dünyası.
+
+@@ünite testi
+sec|Boşluğa ne gelir? {სახლში დავრჩით, ___ წვიმდა.}|{რადგან}|{ამიტომ};{მაშასადამე};{საბოლოოდ}|Neden.
+sec|{„გადაწყდა“} cümlesinde kim eksik?|karar veren|karar;zaman;fiil|Edilgen.
+dinle|{უპირველეს ყოვლისა, გმადლობთ.}|Her şeyden önce, teşekkür ederim.|En sonunda teşekkür ettiler.;Önce siz buyurun.;Hiç teşekkür etmediler.|{უპირველეს ყოვლისა}
+sirala|“Yasa herkes için birdir.”|{კანონი ყველასთვის ერთია.}|{ყველამ}|{-სთვის}: için.
+sec|{საჩივარი} nedir?|şikâyet|övgü;vergi;fatura|Dilekçe türü.
+sec|Hangisi olgudur?|“Top kuruydu.”|“O kırmıştır.”;“Bence suçlu.”;“Kesin kaçmıştır.”|{ფაქტი}
+sec|“Paliastomi Gölü”nü kim yazdı?|{ეგნატე ნინოშვილმა}|{ვაჟა-ფშაველამ};{იოსებ გრიშაშვილმა};{აკაკი წერეთელმა}|Guriaʼdan.
+dinle|{ერთმა ასომ ძროხა წაიყვანა.}|Tek bir harf ineği götürdü.|İnek bir harf yedi.;Birisi ineği sattı.;Harfi inek yazdı.|{ასო} harf.
+esle|Eşleştir.|{ბეჭედი}=mühür;{შეცდომა}=hata;{გვარი}=soyadı;{მინა}=cam||Ünitenin sözcükleri.
+yaz|“Adalet” sözcüğünü Gürcüce yaz.|{სამართლიანობა}||{ს ა მ ა რ თ ლ ი ა ნ ო ბ ა}
