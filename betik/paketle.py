@@ -173,7 +173,7 @@ else:
         for f in ds: U=json.load(open(f)); V(os.path.basename(f)[:-5],U); RE|=set(resimler(U)); top+=J(U)
         rx=r"[ა-ჰ]+(?:-[ა-ჰ]+)*" if l=='ka' else r"[A-Za-z]+(?:['ʼ’-][A-Za-z]+)*"; W=set(re.findall(rx,top)); W|={w.lower() for w in W}
         V('sozluk_'+l,{w:v for w,v in SZ.items() if w in W})
-        K={t:h for t,h in M.items() if J(t.split('|')[0])[1:-1].replace('...','…') in top or J(t.split('|')[0])[1:-1] in top}; V('ses_'+l+'_a1',K); [SES.setdefault(h,h) for h in K.values()]
+        top+=re.sub(r'(?<=[ა-ჰ])-(?=[ა-ჰ])','',top) if l=='ka' else ''; K={t:h for t,h in M.items() if J(t.split('|')[0])[1:-1].replace('...','…') in top or J(t.split('|')[0])[1:-1] in top}; V('ses_'+l+'_a1',K); [SES.setdefault(h,h) for h in K.values()]
         s['oyun']=s['oyun'][:70]; s['ses']={x[0]:s['ses'][x[0]] for x in s['oyun']}
         if l=='ka':
             for q in s['ornek'].values():
