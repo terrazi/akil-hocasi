@@ -1,0 +1,172 @@
+# ünite|A2|19|{A Christmas Carol}|Bir Noel Şarkısı
+
+@ 1|Sözcük|İyi ve kötü huylar
+resim: foto/1f56f
+soz: mean = cimri, kötü yürekli
+soz: greedy = açgözlü
+soz: generous = cömert
+soz: poor = yoksul; zavallı
+soz: rich = zengin
+soz: ghost = hayalet
+soz: chain = zincir
+soz: clerk = kâtip, büro çalışanı
+soz: carol = Noel ilahisi, Noel şarkısı
+soz: change = değişmek
+orn: He was rich, but he was very mean. = Zengindi ama çok cimriydi.
+orn: A generous person likes to give. = Cömert insan vermeyi sever.
+anlat: {Mean} sözcüğünün iki yüzü var: sıfat olarak “cimri, kötü yürekli”, fiil olarak “demek istemek”: {What does it mean?}
+[dene]
+sec|{mean} sözcüğünün karşıtı hangisidir?|{generous}|{greedy};{poor};{clever}|Cimri ve cömert.
+dinle|{ghost}|hayalet|zincir;konuk;kâtip|{Guest} konuk, {ghost} hayalet!
+sec|{What does it mean?} cümlesinde {mean} nedir?|“demek” fiili|cimri;ortalama;kötü|Fiil olarak.
+[test]
+sec|Hiçbir şeyi paylaşmayan biri nasıldır?|{greedy}|{generous};{calm};{hopeful}|Açgözlü.
+sec|{rich} sözcüğünün karşıtı hangisidir?|{poor}|{mean};{old};{sad}|Zengin ve yoksul.
+sirala|“Zengindi ama cimriydi.”|{He was rich but mean.}|{poor}|Karşıtlık: {but}.
+sec|{clerk} nerede çalışır?|{in an office}|{on a farm};{on a ship};{in a zoo}|Büro çalışanı.
+esle|Eşleştir.|{ghost}=hayalet;{chain}=zincir;{change}=değişmek;{poor}=yoksul||Romanın sözcükleri.
+
+@ 2|Dil Bilgisi|{He said (that) …}
+anlat: Birinin sözünü aktarırken cümle geçmişe bir adım kayar:
+orn: "I'm cold." → He said he was cold. = “Üşüyorum.” → Üşüdüğünü söyledi.
+orn: "I like tea." → She said she liked tea. = “Çay severim.” → Çay sevdiğini söyledi.
+orn: "I can't come." → He said he couldn't come. = “Gelemem.” → Gelemeyeceğini söyledi.
+orn: "I'll help." → She said she would help. = “Yardım edeceğim.” → Yardım edeceğini söyledi.
+anlat: Değişim tablosu: {am / is → was}, {are → were}, {like → liked}, {can → could}, {will → would}. Kişi de değişir: {I → he / she}. {That} sözcüğü atılabilir.
+anlat: {say} ile {tell}: {He said he was tired.} Ama kime söylediğin varsa: {He told me he was tired.} {He said me} yanlıştır!
+kon: Ben: Grandpa said he wasn't asleep. = Dedem uyumadığını söyledi.
+kon: Mia: Then why were his eyes closed? = O zaman gözleri neden kapalıydı?
+kon: Ben: He said he was watching the inside. = İçini izlediğini söyledi.
+[dene]
+sec|{"I'm tired."} nasıl aktarılır?|{She said she was tired.}|{She said she is tire.};{She said I was tired.};{She said me she was tired.}|{am → was, I → she}
+sec|Boşluğa ne gelir? {He ___ me he was ill.}|{told}|{said};{spoke};{talked}|{Tell} + kişi.
+dinle|{She said she could swim.}|Yüzebildiğini söyledi.|Yüzmek istediğini söyledi.;Yüzemediğini söyledi.;Yüzdüğünü gördü.|{can → could}
+[test]
+sec|{"I will phone you."} nasıl aktarılır?|{He said he would phone me.}|{He said he will phoned me.};{He told he phones you.};{He said I would phone.}|{will → would}
+sec|Dede gözleri kapalıyken ne yaptığını söylüyor?|içini izlediğini|uyuduğunu;düşündüğünü;şarkı söylediğini|{watching the inside}
+sirala|“Aç olduğunu söyledi.”|{He said that he was hungry.}|{is}|{is → was}
+sec|Hangisi yanlıştır?|{She said me she was busy.}|{She said she was busy.};{She told me she was busy.};{She said that she was busy.}|{Say} ardından kişi gelmez.
+sec|{"We live here."} nasıl aktarılır?|{They said they lived there.}|{They said we live here.};{They told they live here.};{They said they living there.}|{live → lived, here → there}
+
+@ 3|Konuşma|Telefon notu
+resim: foto/1f4de
+soz: message = ileti, mesaj
+soz: take a message = not almak
+soz: leave a message = not bırakmak
+soz: turkey = hindi|foto/1f983
+soz: probably = büyük olasılıkla
+kon: Aunt Jo: Hello, Lucy. Is your mum there? = Merhaba Lucy. Annen orada mı?
+kon: Lucy: She's out. Can I take a message? = Dışarıda. Not alayım mı?
+kon: Aunt Jo: Yes. I'll bring the turkey, and I can't find my glasses. = Evet. Hindiyi ben getireceğim ve gözlüğümü bulamıyorum.
+kon: Lucy: OK. Bye! = Tamam. Hoşça kal!
+kon: Mum: Did anyone phone? = Arayan oldu mu?
+kon: Lucy: Aunt Jo. She said she would bring her glasses, and she couldn't find the turkey. = Jo teyze. Gözlüğünü getireceğini ve hindiyi bulamadığını söyledi.
+kon: Mum: She's lost a turkey? = Hindiyi mi kaybetmiş?
+kon: Lucy: It's probably on her head. = Büyük olasılıkla kafasındadır.
+[dene]
+sec|Jo teyze neyi bulamıyor?|{her glasses}|{the turkey};{her hat};{the phone}|{I can't find my glasses.}
+sec|{Can I take a message?} ne zaman söylenir?|aranan kişi yokken|mektup yazarken;otobüste;yemekte|Telefonda.
+dinle|{She couldn't find the turkey.}|Hindiyi bulamadı.|Hindiyi getirdi.;Hindiyi pişirdi.;Hindiyi istemedi.|{can't → couldn't}
+[test]
+sec|Lucy neyi karıştırdı?|gözlük ile hindiyi|teyze ile anneyi;saat ile günü;ev ile okulu|İkisini yer değiştirdi.
+sec|Jo teyzenin sözünün doğru aktarımı hangisidir?|{She said she would bring the turkey.}|{She said she would bring her glasses.};{She said she couldn't find the turkey.};{She said she was a turkey.}|{I'll bring the turkey.}
+sirala|“Not alabilir miyim?”|{Can I take a message?}|{make}|{Take a message}
+sec|{It's probably on her head.} Kafasında gerçekte ne olabilir?|gözlüğü|hindisi;telefonu;notu|Gözlük sık sık kafada unutulur!
+resim|foto/1f983|{turkey}|{owl};{goat};{lark}|Hindi {turkey} demektir.
+
+@ 4|Okuma|{Scrooge and the three ghosts}
+resim: foto/1f514
+soz: Christmas Eve = Noel arifesi
+soz: past = geçmiş
+soz: present = şimdiki zaman; armağan
+soz: future = gelecek
+soz: grave = mezar
+soz: wake up – woke up = uyanmak – uyandı
+soz: pay = maaş; ödemek
+oku: Scrooge was rich, old and very mean. It was Christmas Eve, and his poor clerk, Bob, was cold in the office. "Christmas? Humbug!" said Scrooge. = Scrooge zengin, yaşlı ve çok cimriydi. Noel arifesiydi ve yoksul kâtibi Bob büroda üşüyordu. “Noel mi? Saçmalık!” dedi Scrooge.
+oku: That night he saw the ghost of his old partner, Marley. Marley was wearing long chains. He said that three more ghosts would come. = O gece eski ortağı Marleyʼnin hayaletini gördü. Marleyʼnin üzerinde uzun zincirler vardı. Üç hayaletin daha geleceğini söyledi.
+oku: The first ghost showed him the past. Scrooge saw himself as a lonely little boy. = İlk hayalet ona geçmişi gösterdi. Scrooge kendisini yalnız, küçük bir çocuk olarak gördü.
+oku: The second ghost showed him the present. Bob's family had a very small dinner, but they were happy together. Bob's little son, Tiny Tim, was ill. = İkinci hayalet ona şimdiyi gösterdi. Bobʼun ailesinin yemeği çok azdı ama birlikte mutluydular. Bobʼun küçük oğlu Minik Tim hastaydı.
+oku: The third ghost showed him the future. He saw a grave with his name on it. Nobody was sad. = Üçüncü hayalet ona geleceği gösterdi. Üzerinde kendi adı olan bir mezar gördü. Kimse üzgün değildi.
+oku: Scrooge woke up. It was Christmas morning, and he wasn't too late! He sent Bob's family the biggest turkey in the shop. = Scrooge uyandı. Noel sabahıydı ve geç kalmamıştı! Bobʼun ailesine dükkândaki en büyük hindiyi gönderdi.
+oku: He gave Bob more pay, and he helped Tiny Tim. After that, everybody said that Scrooge was a good man. = Bobʼun maaşını artırdı ve Minik Timʼe yardım etti. Ondan sonra herkes Scroogeʼun iyi bir adam olduğunu söyledi.
+soz: humbug = saçmalık, palavra (eski sözcük)
+soz: partner = ortak
+anlat: {Present} sözcüğü hem “şimdi” hem “armağan” demektir. İngilizler bununla şaka yapar: Bugün bir armağandır!
+[dene]
+sec|Scrooge başta nasıl biriydi?|{rich and mean}|{poor and kind};{young and happy};{rich and generous}|{rich, old and very mean}
+sec|Scroogeʼa kaç hayalet göründü (Marley ile birlikte)?|4|3;2;5|Marley ve üç hayalet.
+dinle|{He wasn't too late.}|Geç kalmamıştı.|Çok geç kalmıştı.;Geç uyandı.;Hiç gelmedi.|{Too late} çok geç.
+[test]
+sec|İkinci hayalet neyi gösterdi?|{the present}|{the past};{the future};{the turkey}|Şimdiki zamanı.
+sec|Scrooge gelecekte neye üzüldü?|Ölümüne kimsenin üzülmemesine.|Parasının azalmasına.;Hindinin küçüklüğüne.;Kar yağmasına.|{Nobody was sad.}
+sirala|“Üç hayaletin geleceğini söyledi.”|{He said three ghosts would come.}|{will}|{will → would}
+sec|Scrooge Bobʼun ailesine ne gönderdi?|{a turkey}|{a chain};{a candle};{a book}|{the biggest turkey in the shop}
+sec|Öykünün ana düşüncesi hangisidir?|İnsan değişebilir.|Hayaletler tehlikelidir.;Para mutluluktur.;Hindi pahalıdır.|{he wasn't too late}
+
+@ 5|Yazma|Scroogeʼa öğüt mektubu
+resim: foto/1f4dd
+soz: advice = öğüt
+soz: should = -meli
+soz: at first = başta
+soz: at least = en azından
+oku: Dear Mr Scrooge, I read about you last week. = Sayın Bay Scrooge, geçen hafta sizin hakkınızda okudum.
+oku: At first I thought you were terrible. You said that Christmas was humbug! = Başta korkunç biri olduğunuzu düşündüm. Noelʼin saçmalık olduğunu söylediniz!
+oku: But then I felt sorry for you, because you were a lonely child. = Ama sonra size üzüldüm, çünkü yalnız bir çocuktunuz.
+oku: Here is my advice. You should smile at least once a day. You should buy some coal for Bob's office. = İşte öğüdüm: Günde en az bir kez gülümsemelisiniz. Bobʼun bürosu için kömür almalısınız.
+oku: And please close your windows at night. Four ghosts are too many. Yours sincerely, Nora = Ve lütfen geceleri pencerelerinizi kapatın. Dört hayalet fazla. Saygılarımla, Nora
+soz: coal = kömür
+soz: feel sorry for = -e üzülmek, acımak
+soz: Yours sincerely = Saygılarımla
+anlat: Dikkat: {advice} sayılamaz! {an advice} denmez, {some advice} ya da {a piece of advice} denir.
+anlat: Mektubun iskeleti: 1) {At first I thought …} 2) {But then …} 3) {You should …} iki öğüt 4) gülümseten bir kapanış.
+anlat: Şimdi sen yaz: Sevdiğin ya da kızdığın bir öykü kahramanına beş cümlelik bir öğüt mektubu yaz.
+[dene]
+sec|Nora neden Scroogeʼa üzüldü?|Yalnız bir çocuktu.|Parası yoktu.;Kedisi kaçmıştı.;Bürosu yanmıştı.|{you were a lonely child}
+sec|Hangisi doğrudur?|{some advice}|{an advice};{two advices};{many advice}|Sayılamaz.
+dinle|{You should smile.}|Gülümsemelisin.|Gülümsedin.;Gülümseme!;Gülümseyebilirsin mi?|{Should} -meli.
+[test]
+sec|Nora pencereler için ne öneriyor?|kapatmasını|açmasını;silmesini;boyamasını|{close your windows at night}
+sirala|“Bobʼa kömür almalısın.”|{You should buy coal for Bob.}|{to}|{Should} ardından {to} gelmez.
+sec|{at least} ne demektir?|en azından|en sonunda;en çok;başta|{at least once a day}
+sec|Resmî mektup nasıl biter?|{Yours sincerely}|{See you!};{Bye-bye!};{Good morning}|Saygılarımla.
+sec|Düşüncenin değiştiğini hangi kalıp gösterir?|{At first … But then …}|{Because … so …};{Either … or …};{As … as …}|Başta… ama sonra…
+
+@ 6|Edebiyat|{Charles Dickens}
+resim: foto/1f4d6
+soz: novel = roman
+soz: factory = fabrika
+soz: prison = hapishane
+soz: debt = borç
+soz: copy = kopya, nüsha
+soz: be sold out = tükenmek
+oku: Charles Dickens was born in Portsmouth in 1812. = Charles Dickens 1812ʼde Portsmouthʼta doğdu.
+oku: When he was twelve, his father went to prison because of his debts. = On iki yaşındayken babası borçları yüzünden hapse girdi.
+oku: Charles had to leave school and work in a factory. He never forgot it. = Charles okuldan ayrılıp bir fabrikada çalışmak zorunda kaldı. Bunu hiç unutmadı.
+oku: Later he became a famous writer. His novels often tell us about poor children. = Sonra ünlü bir yazar oldu. Romanları bize çoğu zaman yoksul çocukları anlatır.
+oku: A Christmas Carol came out on 19th December 1843. All 6,000 copies were sold out by Christmas Eve! = “Bir Noel Şarkısı” 19 Aralık 1843ʼte çıktı. 6.000 nüshanın tümü Noel arifesine kadar tükendi!
+soz: come out = çıkmak, yayımlanmak
+kultur: Bugün İngilizcede cimri birine {a scrooge} denir: Roman kahramanının adı sözcük oldu! Dickens öykülerini kalabalık salonlarda yüksek sesle okurdu. Edward Lear ile aynı yıl, 1812ʼde doğmuştu.
+anlat: Edebiyat ipucu: Yazarlar yaşadıklarını dönüştürür. Fabrikada çalışan çocuk Charles ile Minik Tim arasındaki bağı görüyor musun?
+[dene]
+sec|Dickens kaç yaşında fabrikada çalıştı?|{twelve}|{twenty};{eight};{sixteen}|{When he was twelve}
+sec|{She's a scrooge.} ne demektir?|O cimri biri.|O bir hayalet.;O bir yazar.;O çok cömert.|Kahramanın adı sözcük oldu.
+dinle|{The book was sold out.}|Kitap tükendi.|Kitap satılık.;Kitap pahalı.;Kitap kayboldu.|{Sold out} tükenmiş.
+[test]
+sec|Babası neden hapse girdi?|borçları yüzünden|kitap çaldığı için;kavga ettiği için;okula gitmediği için|{because of his debts}
+sec|{A Christmas Carol} hangi yıl çıktı?|1843|1812;1943;1613|{19th December 1843}
+sirala|“Bir fabrikada çalışmak zorundaydı.”|{He had to work in a factory.}|{must}|{Must} geçmişte {had to}.
+sec|Romanları çoğu zaman kimi anlatır?|{poor children}|{rich kings};{sea animals};{robots}|{about poor children}
+sec|{novel} nedir?|roman|şiir;gazete;oyun|Uzun düzyazı öykü.
+
+@@ünite testi
+sec|{"I can drive."} nasıl aktarılır?|{She said she could drive.}|{She said she can drove.};{She told she could drive.};{She said I could drive.}|{can → could}
+sec|Boşluğa ne gelir? {Dad ___ us it was late.}|{told}|{said};{say};{talked}|{Tell} + kişi.
+dinle|{He said he was sorry.}|Üzgün olduğunu söyledi.|Üzgün olacağını söyledi.;Beni üzdü.;Özür dilemedi.|{I'm sorry → he was sorry}
+sirala|“Yardım edeceğini söyledi.”|{She said she would help.}|{will}|{will → would}
+sec|{generous} ne demektir?|cömert|cimri;zengin;genel|Vermeyi sever.
+sec|Scrooge sonunda ne yaptı?|{He changed.}|{He ran away.};{He lost his money.};{He bought a chain.}|İyi bir adam oldu.
+dinle|{Can I leave a message?}|Not bırakabilir miyim?|Not alabilir miyim?;Mektubu sildin mi?;Telefonu bırakayım mı?|{Leave} bırakmak.
+sec|{present} hangi iki anlama gelir?|şimdi ve armağan|geçmiş ve gelecek;hindi ve zincir;öğüt ve borç|Bugün bir armağandır!
+esle|Eşleştir.|{novel}=roman;{factory}=fabrika;{debt}=borç;{advice}=öğüt||Ünitenin sözcükleri.
+yaz|“Hayalet” sözcüğünü İngilizce yaz.|{ghost}||{g h o s t}
