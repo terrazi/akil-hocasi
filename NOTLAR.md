@@ -125,3 +125,4 @@ B2 PLANI yazıldı (ka/en plan_B2.md, 20'şer ünite). DERS B2 1-2. üniteler ya
 - 25.12: C1 18–19. üniteler iki dilde tamam (ka ეკრანი და გვერდი/Gürcü film uyarlamaları, ორ ენას შორის/çeviri atölyesi 2; en Ways of reading, Between two languages). Dil başına C1 19/20 ünite, 114 ders, 1.102 soru + 75 ara sınav sorusu. Sırada C1 20 + bitirme sınavı.
 - 25.12: C1 TAMAM (iki dil): 20 ünite, 120 ders, 1.275 soru (1.160 + 75 ara sınav + 40 bitirme). A1–C1 toplam dil başına 100 ünite, 6.375 soru. Sırada C2 planı (ka/plan_C2.md, en/plan_C2.md).
 - 25.12: C2 planı iki dilde hazır (ka/plan_C2.md, en/plan_C2.md; 20'şer ünite). Sırada C2 1–2.
+- 25.12: C2 1–2. üniteler iki dilde tamam (ka თორმეტი კარი/Amirandarejaniani, ქების მუსიკა/Çahruhadze–Şavteli; en A story that will not start/Sterne, The small print/hukuk ve yalın dil). Dil başına C2 2/20 ünite, 12 ders, 116 soru. Denetim betikleri c2 dosyalarını tarıyor. Sırada C2 3–4.
