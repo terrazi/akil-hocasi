@@ -1,0 +1,180 @@
+# ünite|B1|15|{ნუკრის თვალით}|Yavru ceylan
+
+@ 1|Dil Bilgisi|Kim anlatıyor?: “Ben” ya da “o”
+soz: მთხრობელი = anlatıcı
+soz: პირველი პირი = birinci kişi (ben)
+soz: მესამე პირი = üçüncü kişi (o)
+anlat: Aynı olay iki ağızdan anlatılabilir. Anlatıcı değişince yalnız fiil değil, bütün kişi işaretleri değişir:
+soz: მე დავიბადე → ის დაიბადა = ben doğdum → o doğdu
+soz: გავიქეცი → გაიქცა = kaçtım → kaçtı
+soz: ვნახე → ნახა = gördüm → gördü
+soz: ჩემი დედა → მისი დედა = annem → onun annesi
+soz: მეშინია → ეშინია = korkuyorum → korkuyor
+orn: მე ტყეში დავიბადე. დედა მიყვარს. = Ben ormanda doğdum. Annemi seviyorum.
+orn: ის ტყეში დაიბადა. მას დედა უყვარს. = O ormanda doğdu. Annesini seviyor.
+anlat: Dikkat: Geçmişte “o” işi yapıyorsa ad {-მა} alır: {მე ვნახე წყარო → ნუკრმა ნახა წყარო}. “Ben” ise hiç değişmez!
+anlat: Birinci kişi yakındır ama yalnız kendi gördüğünü bilir. Üçüncü kişi uzaktır ama herkesin aklından geçeni bilebilir.
+[dene]
+sec|{გავიქეცი} üçüncü kişide nasıl olur?|{გაიქცა}|{გაიქეცი};{გავიქცევი};{გავიქეცით}|Kaçtım → kaçtı.
+sec|{ჩემი დედა ავად არის.} başkasının ağzından nasıl olur?|{მისი დედა ავად არის.}|{შენი დედა ავად არის.};{ჩემი დედა ავად იყო.};{დედა მე ვარ.}|{ჩემი → მისი}
+dinle|{მე ტყეში დავიბადე.}|Ben ormanda doğdum.|O ormanda doğdu.;Ormanda yaşıyorum.;Ormanı seviyorum.|{დავიბადე} doğdum.
+[test]
+sec|Hangi cümle birinci kişiyle anlatılmıştır?|{მე წყარო ვნახე.}|{მან წყარო ნახა.};{ნუკრმა წყარო ნახა.};{მათ წყარო ნახეს.}|{მე} ben.
+sec|Boşluğa ne gelir? {მე მეშინია, მას ___.}|{ეშინია}|{მეშინია};{გეშინია};{გვეშინია}|Korkuyor.
+sirala|“O, annesini seviyor.”|{მას დედა უყვარს.}|{მიყვარს}|{უყვარს} o seviyor.
+sec|Birinci kişi anlatıcı neyi bilemez?|başkasının aklından geçeni|kendi korkusunu;kendi gördüğünü;kendi adını|Yalnız kendi gözü vardır.
+esle|Eşleştir.|{ვნახე}=gördüm;{ნახა}=gördü;{დავიბადე}=doğdum;{დაიბადა}=doğdu||Ben ve o.
+
+@ 2|Dil Bilgisi|Koşmanın yönleri
+anlat: Gürcücede ön ek hareketin yönünü çizer. Tek kök, yedi yön! “Koştu” kökü {ირბინა}:
+soz: მიირბინა = (oraya) koşup vardı
+soz: მოირბინა = (buraya) koşup geldi
+soz: შეირბინა = koşup içeri girdi
+soz: გაირბინა = koşup dışarı çıktı, geçti
+soz: აირბინა = koşup yukarı çıktı
+soz: ჩაირბინა = koşup aşağı indi
+soz: გადაირბინა = koşup karşıya geçti
+anlat: Bu ön ekleri {წავიდა, მოვიდა, შევიდა, გავიდა, ავიდა, ჩავიდა, გადავიდა} fiillerinden zaten tanıyorsun!
+orn: ბავშვმა კიბე აირბინა. = Çocuk merdiveni koşarak çıktı.
+orn: კატამ ქუჩა გადაირბინა. = Kedi sokağı koşarak geçti.
+anlat: Betimleme sırrı: “Kedi hızlı gitti” deme. Yönü fiilin içine koy, resim kendiliğinden canlanır.
+anlat: Küçük bir ayrım: {ირბინა} ile yapan {-მა} alır ({კატამ}), {გაიქცა} ile almaz ({კატა გაიქცა}).
+[dene]
+sec|“Koşup içeri girdi” hangisidir?|{შეირბინა}|{გაირბინა};{აირბინა};{გადაირბინა}|{შე-} içeri.
+sec|{ჩა-} ön eki hangi yönü gösterir?|aşağı|yukarı;karşı;içeri|{ჩავიდა} indi.
+dinle|{კატამ ქუჩა გადაირბინა.}|Kedi sokağı koşarak geçti.|Kedi sokakta uyudu.;Kedi eve girdi.;Kedi ağaca çıktı.|{გადა-} karşıya.
+[test]
+sec|Çocuk merdiveni koşarak çıktı. Hangi fiil?|{აირბინა}|{ჩაირბინა};{შეირბინა};{მოირბინა}|{ა-} yukarı.
+sec|Boşluğa ne gelir? {კატა___ ეზოში შეირბინა.}|{მ}|{ს};{ის};{თან}|{ირბინა} ile yapan ek alır.
+sirala|“Köpek buraya koştu.”|{ძაღლმა აქ მოირბინა.}|{ძაღლი}|{მო-} buraya.
+sec|Hangisi doğrudur?|{კატა გაიქცა.}|{კატამ გაიქცა.};{კატას გაიქცა.};{კატის გაიქცა.}|{გაიქცა} ile yapan yalın.
+esle|Ön eki yönüyle eşleştir.|{შე-}=içeri;{გა-}=dışarı;{ა-}=yukarı;{ჩა-}=aşağı||Yön pusulası.
+
+@ 3|Sözcük|Ormanın canlıları ve merhamet
+resim: kesif/do-orman
+soz: შველი = karaca
+soz: ნუკრი = karaca yavrusu
+soz: რქა = boynuz
+soz: კვალი = iz
+soz: ბუდე = yuva
+soz: ფოთოლი = yaprak
+soz: სიბრალული = acıma, merhamet
+soz: შეეცოდა = ona acıdı
+soz: დაჭრილი = yaralı
+soz: მოუარა = ona baktı, bakımını yaptı
+soz: ობოლი = öksüz, yetim
+anlat: {შეეცოდა} fiilinde acıyan kişi {-ს} alır, acınan yalın kalır: {ბიჭს ჩიტი შეეცოდა} (Oğlan kuşa acıdı).
+orn: ბიჭს დაჭრილი ჩიტი შეეცოდა. = Oğlan yaralı kuşa acıdı.
+orn: გოგომ ჩიტს მოუარა. = Kız kuşa baktı.
+[dene]
+sec|{ნუკრი} hangi hayvanın yavrusudur?|{შველი}|{დათვი};{კატა};{ჩიტი}|Karaca.
+sec|Kar üstünde hayvanın bıraktığı nedir?|{კვალი}|{რქა};{ბუდე};{ფოთოლი}|İz.
+dinle|{გოგომ დაჭრილ ჩიტს მოუარა.}|Kız yaralı kuşa baktı.|Kız kuşu kovdu.;Kuş kıza geldi.;Kız kuşu çizdi.|{მოუარა} baktı.
+[test]
+sec|{სიბრალული} ne demektir?|merhamet|korku;öfke;merak|Acıma duygusu.
+sec|Boşluğa ne gelir? {ბიჭ___ ჩიტი შეეცოდა.}|{ს}|{მა};{ი};{ის}|Acıyan kişi {-ს} alır.
+sirala|“Oğlan yaralı kuşa acıdı.”|{ბიჭს დაჭრილი ჩიტი შეეცოდა.}|{ბიჭმა}|Acınan yalın kalır.
+sec|{ობოლი} kimdir?|anası babası olmayan|yaralı olan;yavrusu olan;ormanda yaşayan|Öksüz, yetim.
+esle|Eşleştir.|{რქა}=boynuz;{ბუდე}=yuva;{ფოთოლი}=yaprak;{კვალი}=iz||Orman.
+
+@ 4|Konuşma|Canlandırma: Yavru annesini arıyor
+resim: foto/1f333
+soz: მაღლიდან = yukarıdan
+soz: გეძებს = seni arıyor
+soz: წამო = hadi gidelim
+soz: გაჩვენებ = sana göstereceğim
+soz: ყეფს = havlıyor
+kon: კურდღელი: ვინ ხარ? აქ არასოდეს მინახავხარ. = Sen kimsin? Seni burada hiç görmedim.
+kon: ნუკრი: ნუკრი ვარ. დედა დავკარგე. = Karaca yavrusuyum. Annemi kaybettim.
+kon: ყვავი: მე მაღლიდან ყველაფერს ვხედავ! = Ben yukarıdan her şeyi görürüm!
+kon: ნუკრი: დედაჩემიც დაინახე? = Annemi de gördün mü?
+kon: ყვავი: დავინახე. მდინარესთან დგას და გეძებს. = Gördüm. Irmağın kıyısında duruyor, seni arıyor.
+kon: კურდღელი: წამო, გზას მე გაჩვენებ. = Hadi, yolu ben göstereyim.
+kon: ნუკრი: მაგრამ იქ ძაღლი ყეფს. მეშინია! = Ama orada bir köpek havlıyor. Korkuyorum!
+kon: ყვავი: ძაღლს მე დაველაპარაკები. = Köpekle ben konuşurum.
+kon: კურდღელი: ის ლაპარაკობს, ჩვენ კი გავიქცევით! = O konuşur, biz de kaçarız!
+anlat: Canlandırma için sesini değiştir: tavşan hızlı ve kısa, karga kalın ve gururlu, yavru ince ve titrek.
+anlat: Şimdi sen konuş: Köpeğin rolüne gir. Karga onunla ne konuştu? Altı cümlelik bir konuşma kur.
+[dene]
+sec|Anne neredeydi?|{მდინარესთან}|{ბუდეში};{სახლში};{მთაზე}|Irmağın kıyısında.
+sec|Yolu kim gösterecek?|{კურდღელი}|{ყვავი};{ძაღლი};{დედა}|{გზას მე გაჩვენებ}
+dinle|{დედა მდინარესთან გეძებს.}|Annen seni ırmağın kıyısında arıyor.|Annen ırmağa düştü.;Annen seni unuttu.;Annen ırmağı geçti.|{გეძებს} seni arıyor.
+[test]
+sec|Karga neden köpekle konuşmayı önerdi? (çıkarım)|Onu oyalamak için.|Köpek dostu olduğu için.;Acıktığı için.;Yolu bilmediği için.|{ჩვენ კი გავიქცევით!}
+sec|{აქ არასოდეს მინახავხარ} ne demektir?|seni burada hiç görmedim|seni her gün görürüm;beni burada gördün;burada kimse yok|{მინახავხარ} seni gördüm (deneyim).
+sirala|“Yolu ben göstereyim.”|{გზას მე გაჩვენებ.}|{გაჩვენა}|{გაჩვენებ} sana göstereceğim.
+sec|Karganın sesi canlandırmada nasıl olmalı?|kalın ve gururlu|ince ve titrek;hiç duyulmayan;ağlamaklı|Her şeyi gördüğünü söylüyor.
+sec|{წამო!} ne zaman söylenir?|birlikte gitmeye çağırırken|uyurken;yemek yerken;özür dilerken|Hadi gidelim!
+
+@ 5|Okuma|Yavrunun ağzından
+resim: kesif/do-orman
+soz: მასწავლიდა = bana öğretirdi
+soz: საშიში = tehlikeli, korkutucu
+soz: უცებ = birden
+soz: აფრინდნენ = havalandılar
+soz: დამიძახა = bana seslendi
+soz: ვირბინე = koştum
+soz: გვაშინებ = bizi korkutuyorsun
+anlat: Bu metin, Vaja-Pşavelaʼnın öyküsünden esinlenerek bu ders için kısaca yazıldı.
+oku: მე პატარა ნუკრი ვარ. ტყეში დავიბადე. = Ben küçük bir karaca yavrusuyum. Ormanda doğdum.
+oku: დედა მასწავლიდა: „ნელა იარე და კარგად მოუსმინე!“ = Annem bana öğretirdi: “Yavaş yürü ve iyi dinle!”
+oku: მე ფოთლებში ვიმალებოდი და ყველაფერს ვხედავდი. = Yaprakların arasında saklanır, her şeyi görürdüm.
+oku: ტყე ლამაზია, მაგრამ საშიშიც. = Orman güzeldir ama tehlikelidir de.
+oku: ერთ დღეს წყაროზე მივედით. დედა წინ მიდიოდა. = Bir gün pınara gittik. Annem önden gidiyordu.
+oku: უცებ დიდი ხმაური გავიგონე. ჩიტები აფრინდნენ. = Birden büyük bir gürültü duydum. Kuşlar havalandı.
+oku: „გაიქეცი!“ დამიძახა დედამ. = “Kaç!” diye seslendi annem.
+oku: მე გავიქეცი და დიდხანს ვირბინე. = Kaçtım ve uzun süre koştum.
+oku: როცა დავბრუნდი, დედა იქ აღარ იყო. = Döndüğümde annem artık orada değildi.
+oku: ადამიანო, შენც ხომ გყავს დედა? რატომ გვაშინებ? = Ey insan, senin de bir annen var ya? Bizi neden korkutuyorsun?
+anlat: Yazar “avcı kötüdür” demiyor. Yalnızca bir yavrunun sorusunu duyuruyor. Yanıt okura kalıyor.
+anlat: Şimdi sen yaz: Aynı olayı avcının köpeğinin ağzından altı cümleyle anlat. “Ben” diye başla.
+[dene]
+sec|Öyküyü kim anlatıyor?|{ნუკრი}|{მონადირე};{დედა};{ჩიტი}|{მე პატარა ნუკრი ვარ.}
+sec|Annenin öğüdü neydi?|Yavaş yürü, iyi dinle.|Hızlı koş, bağır.;Köye git.;Hiç uyuma.|{ნელა იარე და კარგად მოუსმინე!}
+dinle|{უცებ ჩიტები აფრინდნენ.}|Birden kuşlar havalandı.|Kuşlar yavaşça kondu.;Kuşlar şarkı söyledi.;Kuşlar yuvadaydı.|{აფრინდნენ}
+[test]
+sec|Metinde gürültünün nedeni açıkça söylenmez. Ne düşünürüz? (çıkarım)|Bir avcı vardı.|Yağmur yağdı.;Bir düğün vardı.;Kuşlar kavga etti.|Son sorudaki {ადამიანო} ipucudur.
+sec|Yavru neden nedeni söylemiyor?|O da bilmiyor, birinci kişi anlatıyor.|Yalan söylüyor.;Unuttu.;Önemsiz buluyor.|Yalnız gördüğünü bilir.
+sirala|“Döndüğümde annem orada değildi.”|{როცა დავბრუნდი, დედა იქ არ იყო.}|{დაბრუნდა}|{დავბრუნდი} döndüm.
+sec|Son iki cümle kime sesleniyor?|insana, yani okura|anneye;kuşlara;ormana|{ადამიანო}: seslenme.
+sec|{ტყე ლამაზია, მაგრამ საშიშიც.} cümlesindeki {-ც} ne katar?|“de” anlamı|olumsuzluk;çoğul;soru|{საშიშიც} tehlikeli de.
+
+@ 6|Edebiyat|{ვაჟა-ფშაველა}: Her şey konuşur
+resim: foto/1f33f
+soz: ნამდვილი = gerçek
+soz: ნაამბობი = anlatılan, öykü
+soz: ჰყვება = anlatıyor
+soz: თვალით = gözüyle
+oku: ვაჟა-ფშაველა პოეტი, მწერალი და მასწავლებელი იყო. = Vaja-Pşavela şair, yazar ve öğretmendi.
+oku: მისი ნამდვილი სახელი ლუკა რაზიკაშვილია. = Gerçek adı Luka Razikaşviliʼdir.
+oku: „შვლის ნუკრის ნაამბობი“ მან ახალგაზრდობაში დაწერა. = “Karaca Yavrusunun Öyküsü”nü gençliğinde yazdı.
+oku: ამბავს ნუკრი თვითონ ჰყვება. = Öyküyü yavrunun kendisi anlatır.
+oku: მკითხველი ტყეს ნუკრის თვალით ხედავს. = Okur ormanı yavrunun gözüyle görür.
+oku: ვაჟას მოთხრობებში ხეც, მთაც და წყაროც ლაპარაკობს. = Vajaʼnın öykülerinde ağaç da dağ da pınar da konuşur.
+soz: ახალგაზრდობა = gençlik
+kultur: Öykü 1883 tarihlidir, yazar o sırada yirmili yaşlarının başındaydı. Bir hayvana “ben” dedirtmek küçük bir hile gibi görünür ama büyük bir iş yapar: Okur avcının değil, avın yanında durur. Edebiyatın merhameti burada başlar.
+anlat: Karşılaştır: Fabldaki tilki aslında insandır, bize ders verir. Vajaʼnın yavrusu ise gerçekten hayvandır: korkar, koklar, saklanır. Birine kişileştirme, ötekine bakış açısı diyebiliriz.
+anlat: Gürcücede küçük bir mucize: {ხეც, მთაც, წყაროც}: {-ც … -ც … -ც} = “hem … hem … hem …”.
+anlat: Şimdi sen yaz: Evindeki bir eşyayı (saat, kapı, eski ayakkabı) “ben” diye konuştur. Beş cümle.
+[dene]
+sec|Vaja-Pşavelaʼnın gerçek adı nedir?|Luka Razikaşvili|İakob Gogebaşvili;Aleksandre Kazbegi;Nikoloz Barataşvili|Takma ad kullandı.
+sec|Okur ormanı kimin gözüyle görür?|yavrunun|avcının;yazarın annesinin;kartalın|{ნუკრის თვალით}
+dinle|{ხეც, მთაც და წყაროც ლაპარაკობს.}|Ağaç da dağ da pınar da konuşur.|Ağaç dağda, pınarın yanında.;Ne ağaç konuşur ne dağ.;Dağdaki ağaç kurudu.|{-ც … -ც}
+[test]
+sec|Fabldaki tilki ile Vajaʼnın yavrusu arasındaki fark nedir?|Tilki insanı temsil eder, yavru gerçekten hayvandır.|Tilki küçüktür, yavru büyüktür.;İkisi aynıdır.;Yavru ders verir, tilki korkar.|Kişileştirme ve bakış açısı.
+sec|Bir hayvana “ben” dedirtmek okurda ne uyandırır? (çıkarım)|onun yerine koyma duygusu|uyku;öfke;av isteği|Merhamet burada başlar.
+sirala|“Öyküyü yavrunun kendisi anlatıyor.”|{ამბავს ნუკრი თვითონ ჰყვება.}|{ნუკრმა}|Şimdiki zamanda yapan yalın.
+sec|{ნამდვილი სახელი} ne demektir?|gerçek ad|takma ad;soyadı;eski ad|{ნამდვილი} gerçek.
+esle|Eşleştir.|{ნაამბობი}=öykü;{თვალით}=gözüyle;{ახალგაზრდობა}=gençlik;{ნამდვილი}=gerçek||Yazarın dünyası.
+
+@@ünite testi
+sec|{ვნახე} üçüncü kişide nasıl olur?|{ნახა}|{ნახე};{ვნახავ};{ვნახეთ}|Gördüm → gördü.
+sec|“Koşup aşağı indi” hangisidir?|{ჩაირბინა}|{აირბინა};{შეირბინა};{მოირბინა}|{ჩა-}
+dinle|{ნუკრი გაიქცა.}|Karaca yavrusu kaçtı.|Karaca yavrusu uyudu.;Karaca yavrusu geldi.;Karaca yavrusu doğdu.|{გაიქცა} kaçtı.
+sirala|“Kız yaralı kuşa baktı.”|{გოგომ დაჭრილ ჩიტს მოუარა.}|{შეეცოდა}|{მოუარა} bakımını yaptı.
+sec|{ბიჭს ჩიტი შეეცოდა.} Kim kime acıdı?|oğlan kuşa|kuş oğlana;kuş kuşa;belli değil|Acıyan {-ს} alır.
+sec|{მთხრობელი} kimdir?|anlatıcı|avcı;okur;çoban|Öyküyü anlatan.
+sec|Birinci kişi anlatım hangi sözle tanınır?|{მე}|{ის};{ისინი};{თქვენ}|Ben.
+dinle|{ტყეში კვალი დავინახე.}|Ormanda bir iz gördüm.|Ormanda bir yuva yaptım.;Ormanda kayboldum.;Ormandan çıktım.|{კვალი} iz.
+esle|Eşleştir.|{შველი}=karaca;{საშიში}=tehlikeli;{უცებ}=birden;{ობოლი}=öksüz||Ünitenin sözcükleri.
+yaz|“Orman” sözcüğünü Gürcüce yaz.|{ტყე}||{ტ ყ ე}
