@@ -1,0 +1,282 @@
+@ 1
+tablo: Belli, herhangi, hiç|Belli;Herhangi;Hiç|{ვიღაც};{ვინმე};{არავინ}|{რაღაც};{რამე};{არაფერი}|{სადღაც};{სადმე};{არსად}|{ოდესღაც};{ოდესმე};{არასოდეს}
+tablo: Kaçı birden?|Gürcüce;Türkçe|{ყველა};hepsi|{თითოეული};her biri, tek tek|{ზოგი};kimi|{არც ერთი};hiçbiri|{ორივე};ikisi de
+anlat: {ყველა სტუმარი} kalabalığı bir bütün gibi görür, {თითოეული სტუმარი} her birinin yüzüne tek tek bakar. Teşekkür ederken ikincisi daha sıcaktır!
+yanlis: {ვინმე კარზე აკაკუნებს!}|{ვიღაც კარზე აკაკუნებს!}|Sesi duyuyorum, belli biri: {ვიღაც}
+yanlis: {არც ერთი სტუმრები არ მოსულა.}|{არც ერთი სტუმარი არ მოსულა.}|{არც ერთი} + tekil
+soz: თითოეული = her biri
+soz: არც ერთი = hiçbiri
+soz: როგორმე = bir şekilde
+soz: დავტოვე = bıraktım
+soz: ჩავწერე = yazıp not ettim
+soz: მოქალაქე = yurttaş
+soz: შიგ = içinde
+soz: ზედ = üstünde
+orn: თითოეულ სტუმარს მადლობა ვუთხარი. = Konukların her birine teşekkür ettim.
+orn: ოდესმე ყოფილხარ ზღვაზე? = Hiç denize gittin mi?
+orn: როგორმე მოვალ, მელოდე! = Bir şekilde gelirim, beni bekle!
+orn: არც ერთი ფანჯარა ღია არ იყო. = Hiçbir pencere açık değildi.
+kon: მოქალაქე: რაღაც დავკარგე. = Bir şey yitirdim.
+kon: მოხელე: რა დაკარგეთ? = Ne yitirdiniz?
+kon: მოქალაქე: არ მახსოვს. სადღაც დავტოვე. = Anımsamıyorum. Bir yerde bıraktım.
+kon: მოხელე: ვინმემ დაინახა? = Biri gördü mü?
+kon: მოქალაქე: ალბათ ვიღაცამ. = Herhâlde biri görmüştür.
+kon: მოხელე: აი, ერთი რვეული. ზედ აწერია: „ყველაფერი აქ ჩავწერე, რომ არ დამავიწყდეს“. = İşte bir defter. Üstünde yazıyor: “Unutmayayım diye her şeyi buraya yazdım.”
+kon: მოქალაქე: ეს არის! შიგ რა წერია? = İşte bu! İçinde ne yazıyor?
+kon: მოხელე: პირველ გვერდზე: „რვეული არ დამრჩეს სადმე!“ = İlk sayfada: “Defteri bir yerde unutmayayım!”
+[dene]
+sec|Kapı çalınıyor, sesi duyuyorsun: “___ geldi.”|{ვიღაც}|{ვინმე};{არავინ};{თითოეული}|belli ama tanımıyorum
+sec|Defterin ilk sayfası neden komiktir?|Uyarı işe yaramamış.|Sayfa boş.;Yazı okunmuyor.;Defter başkasının.|kendi tuzağı
+[test]
+esle|Olumsuzunu bul.|{ვიღაც}={არავინ};{რაღაც}={არაფერი};{სადღაც}={არსად};{ოდესღაც}={არასოდეს}||Hiç
+sirala|“Hiçbir konuk gelmemiş.”|{არც ერთი სტუმარი არ მოსულა.}|{სტუმრები}|tekil
+sec|{თითოეულ სტუმარს} neden daha sıcaktır?|Her birine tek tek seslenir.|Daha kısadır.;Kalabalığı gösterir.;Resmî değildir.|tek tek
+
+@ 2
+tablo: Yalan mı, şaka mı, ironi mi?|Söz;Söyleyen ne ister?|{ტყუილი} (yalan);inanmanı|{ხუმრობა} (şaka);gülmeni|{ირონია};tersini anlamanı|{სარკაზმი};canının yanmasını
+tablo: Yalnız o değil, bu da|Kalıp;Örnek|{... კი არა, ...};{სახლი კი არა, სასახლეა.}|{არა ..., არამედ ...};{არა ფული, არამედ დრო.}|{არა მარტო ..., არამედ ...};{არა მარტო მღერის, არამედ ცეკვავს კიდეც.}
+anlat: {არა მარტო ..., არამედ ... კიდეც} “yalnız ... değil, üstelik ...” demektir ve övgüyü katlar. İronide ise tuzağa dönüşür: {არა მარტო დააგვიანა, არამედ ხელცარიელიც მოვიდა!} (Yalnız geç kalmadı, eli boş da geldi!)
+yanlis: {არა მარტო მღერის, მაგრამ ცეკვავს.}|{არა მარტო მღერის, არამედ ცეკვავს კიდეც.}|Eş kalıp: {არამედ}
+soz: სარკაზმი = iğneleme
+soz: არა მარტო = yalnız ... değil
+soz: ხელცარიელი = eli boş
+soz: მტკიცე = sağlam, kararlı
+soz: ხასიათი = huy, kişilik
+soz: რეცეპტი = tarif; reçete
+soz: კმაყოფილი = hoşnut
+soz: ანგარიში = hesap
+orn: ის არა მარტო წერს, არამედ ხატავს კიდეც. = O yalnız yazmıyor, resim de yapıyor.
+orn: ბებია თქვენით კმაყოფილია. = Nine sizden hoşnut.
+orn: მას მტკიცე ხასიათი აქვს. = Sağlam bir kişiliği var.
+orn: ანგარიში მომიტანეთ, გთხოვთ. = Hesabı getirin lütfen.
+kon: სტუმარი: სუპი ბრწყინვალეა! ცივი, როგორც მთის წყარო. = Çorba harika! Dağ pınarı gibi soğuk.
+kon: მზარეული: დიდი მადლობა! = Çok teşekkürler!
+kon: სტუმარი: პურსაც მტკიცე ხასიათი აქვს. ქვასავით. = Ekmeğin de sağlam bir kişiliği var. Taş gibi.
+kon: მზარეული: ბებიაჩემის რეცეპტია! = Ninemin tarifi!
+kon: სტუმარი: ხორცს კი ნელ-ნელა გავეცანი. = Etle ise yavaş yavaş tanıştım.
+kon: მზარეული: რა კარგია, როცა სტუმარი კმაყოფილია! = Konuğun hoşnut olması ne güzel!
+kon: სტუმარი: ... ანგარიში მომიტანეთ. და ჩაქუჩი. = ... Hesabı getirin. Bir de çekiç.
+[dene]
+sec|İroni yapan ne bekler?|tersini anlamanı|sözüne inanmanı;susmanı;yemin etmeni|yalandan farkı
+sec|Konuk çekici neden istedi?|Ekmek çok sertti.|Masa kırıktı.;Aşçıya kızdı.;Hesap yüksekti.|{ქვასავით}
+[test]
+esle|Sözü niyetiyle eşleştir.|{ტყუილი}=inandırmak;{ხუმრობა}=güldürmek;{ირონია}=tersini sezdirmek;{სარკაზმი}=can yakmak||Niyet
+sirala|“O yalnız yazmıyor, resim de yapıyor.”|{ის არა მარტო წერს, არამედ ხატავს კიდეც.}|{მაგრამ}|{არამედ}
+sec|{ხელცარიელი მოვიდა} ne demektir?|Eli boş geldi.|Eli kırık geldi.;Geç geldi.;Eliyle selam verdi.|{ხელი + ცარიელი}
+
+@ 3
+tablo: Aynı davranış, iki ad|Seven der ki;Sevmeyen der ki|{თავდაჯერებული};{ამპარტავანი}|{მომჭირნე};{ძუნწი}|{მტკიცე};{ჯიუტი}|{გულღია};{უტაქტო}
+tablo: Huyun bedendeki yeri|Sözcük;İçinde ne var?|{გულღია};açık yürek|{ხელმოჭერილი};sıkılmış el|{ენამოსწრებული};yetişen dil|{ცივსისხლიანი};soğuk kan
+anlat: Sıfat seçimi bir oylamadır: Aynı kişiye {მომჭირნე} (tutumlu) diyen onu savunur, {ძუნწი} (cimri) diyen yargılar. Haber okurken sıfatların altını çiz; yazarın yüzü orada görünür.
+yanlis: {ყველაზე უფრო ზარმაცი}|{ყველაზე ზარმაცი}|“En”: yalnız {ყველაზე}
+soz: თავდაჯერებული = kendine güvenen
+soz: მომჭირნე = tutumlu
+soz: გულღია = açık yürekli
+soz: უტაქტო = patavatsız
+soz: ხელმოჭერილი = eli sıkı
+soz: ენამოსწრებული = hazırcevap
+soz: ცივსისხლიანი = soğukkanlı
+soz: ნაკლი = kusur, eksik
+orn: ბაბუა მომჭირნე იყო, ძუნწი – არასოდეს. = Dedem tutumluydu, cimri asla.
+orn: ენამოსწრებული ბავშვია: სამი წლისაა და უკვე კამათობს. = Hazırcevap bir çocuk: üç yaşında ve şimdiden tartışıyor.
+orn: ყველას აქვს ნაკლი. = Herkesin kusuru vardır.
+orn: ექიმი ცივსისხლიანი უნდა იყოს. = Hekim soğukkanlı olmalıdır.
+kon: დირექტორი: დაგვისახელეთ თქვენი ერთი ნაკლი. = Bize bir kusurunuzu söyleyin.
+kon: კანდიდატი: ძალიან თავმდაბალი ვარ. = Çok alçakgönüllüyüm.
+kon: დირექტორი: ეს ნაკლია? = Bu kusur mu?
+kon: კანდიდატი: არა, ეს ჩემი ღირსებაა. ქალაქში ყველაზე თავმდაბალი ვარ! = Hayır, bu benim erdemim. Kentin en alçakgönüllüsü benim!
+kon: დირექტორი: ზარმაცი ხომ არ ხართ? = Tembel değilsiniz ya?
+kon: კანდიდატი: არა! ენერგიას ვზოგავ. = Hayır! Enerji tasarrufu yapıyorum.
+kon: დირექტორი: და ჯიუტი? = Ya inatçı?
+kon: კანდიდატი: არასოდეს! და ამაში ვერავინ დამარწმუნებს! = Asla! Buna da beni kimse inandıramaz!
+soz: კანდიდატი = aday
+soz: დამარწმუნებს = beni inandırır
+[dene]
+sec|Seven biri {ჯიუტი} yerine ne der?|{მტკიცე}|{ძუნწი};{უტაქტო};{ზარმაცი}|kararlı
+sec|Aday kendini nerede ele verdi?|“En alçakgönüllü benim” derken|adını söylerken;gülerken;kapıyı kapatırken|çelişki
+[test]
+esle|Övgüyü yergisiyle eşleştir.|{თავდაჯერებული}={ამპარტავანი};{მომჭირნე}={ძუნწი};{მტკიცე}={ჯიუტი};{გულღია}={უტაქტო}||İki ad
+sirala|“Hekim soğukkanlı olmalıdır.”|{ექიმი ცივსისხლიანი უნდა იყოს.}|{არის}|{უნდა} + istek
+sec|{ხელმოჭერილი} sözcüğünün karşıtı hangisidir?|{ხელგაშლილი}|{ცივსისხლიანი};{უსაქმური};{მტკიცე}|eli açık
+
+@ 4
+tablo: Sorumluluktan kaçmanın sözlüğü|Söz;Asıl anlamı|{ვინმემ უნდა ...};ben değil|{როგორმე მოგვარდება.};uğraşmayalım|{კრება ჩავატაროთ!};vakit kazanalım|{ეს ჩემი საქმე არ არის.};başkası düşünsün
+anlat: Dil bilgisi de suç ortağı olabilir: {ნათურა გადაიწვა} (ampul yandı) der ve susarız. Kim değiştirecek? Edilgen ve öznesiz tümceler, işi kimsesiz bırakır.
+yanlis: {ვინმე უნდა შეცვალოს.}|{ვინმემ უნდა შეცვალოს.}|Yapan {-მ} alır
+soz: ნათურა = ampul|foto/1f4a1
+soz: გადაიწვა = yandı (ampul, sigorta)
+soz: მოგვარდება = hallolur
+soz: სიბნელე = karanlık
+soz: კომისია = komisyon, kurul
+soz: გადაწყვიტა = karar verdi
+soz: შევცვალე = değiştirdim
+soz: დამრჩა = bana kaldı
+orn: ყველაფერი როგორმე მოგვარდება. = Her şey bir şekilde hallolur.
+orn: სიბნელეში კიბე არ ჩანს. = Karanlıkta merdiven görünmüyor.
+orn: კრებამ ვერაფერი გადაწყვიტა. = Toplantı hiçbir karar alamadı.
+orn: ეს ჩემი საქმე კი არა, ჩვენი საქმეა. = Bu benim işim değil, bizim işimiz.
+kon: გურამი: კიბეზე ნათურა გადაიწვა. = Merdivende ampul yandı.
+kon: ლამარა: როგორმე მოგვარდება. = Bir şekilde hallolur.
+kon: გურამი: უკვე ერთი თვეა, სიბნელეა! = Bir aydır karanlık!
+kon: ლამარა: კრება ჩავატაროთ. = Toplantı yapalım.
+kon: ბექა: კრება უკვე იყო. კომისია შევქმენით. = Toplantı yapıldı. Bir kurul kurduk.
+kon: გურამი: და რა გადაწყვიტა კომისიამ? = Kurul ne karar verdi?
+kon: ბექა: რომ ნათურა გადაიწვა. = Ampulün yandığına.
+kon: ლილე: ბოდიში ... მე შევცვალე. ათი თეთრიც დამრჩა. = Özür dilerim ... Ben değiştirdim. On tetri de arttı.
+[dene]
+sec|{როგორმე მოგვარდება} sözünün gizli anlamı nedir?|Ben uğraşmayacağım.|Hemen yapıyorum.;Plan hazır.;Teşekkür ederim.|kaçış
+sec|Sahnede yergi en çok nerede keskinleşir?|kurulun kararında|ampulün renginde;merdivenin boyunda;Lileʼnin yaşında|bilineni karara bağlamak
+[test]
+sirala|“Birinin ampulü değiştirmesi gerek.”|{ვინმემ ნათურა უნდა შეცვალოს.}|{ვინმე}|yapan: {ვინმემ}
+sec|Lileʼnin yaptığı neyi gösterir?|Küçük iş söz istemez.|Kurul haklıydı.;Ampul pahalıydı.;Toplantı gerekliydi.|eylem
+esle|Sözü gizli anlamıyla eşleştir.|{ვინმემ უნდა ...}=ben değil;{კრება ჩავატაროთ}=vakit kazanalım;{როგორმე მოგვარდება}=uğraşmayalım;{მე შევცვალე}=yaptım bile||Kaçış sözlüğü
+
+@ 5
+tablo: Eşyaya can verme|Araç;Örnek|eşya konuşur;{მე სია ვარ.}|eşya duyar;{ავკანკალდი.}|eşya düşünür;{ნუთუ გადახაზავს?}
+anlat: Tavan çöktü, liste kurtuldu. Peki liste ne düşünüyor? (ders için yazıldı)
+oku: მე სია ვარ. კედელზე ვკიდივარ და ყველას მოვწონვარ. = Ben listeyim. Duvarda asılıyım ve herkes beni beğeniyor.
+oku: ჩემი პატრონი ყოველ დილით მოდის, მკითხულობს და ოხრავს. = Sahibim her sabah gelir, beni okur ve iç çeker.
+oku: ერთხელ კალამი აიღო. ავკანკალდი: ნუთუ რამეს გადახაზავს? = Bir gün kalem aldı. Titredim: Yoksa bir şeyin üstünü mü çizecek?
+oku: არა. მძიმე დაამატა. = Hayır. Bir virgül ekledi.
+oku: ახლა ჭერი აღარ გვაქვს. წვიმაში ჩემი ასოები ნელ-ნელა ქრება. = Artık tavanımız yok. Yağmurda harflerim yavaş yavaş siliniyor.
+oku: ჯერ სპორტი გაქრა, მერე წიგნი, მერე სახურავი. = Önce spor silindi, sonra kitap, sonra çatı.
+oku: დღეს დილით მხოლოდ ერთი სიტყვა დამრჩა: „დავიწყო“. = Bu sabah bende tek bir sözcük kaldı: “Başlayayım.”
+oku: პატრონმა დიდხანს მიყურა. მერე სახელოები აიკეცა. = Sahibim bana uzun uzun baktı. Sonra kollarını sıvadı.
+soz: პატრონი = sahip
+soz: ოხრავს = iç çekiyor
+soz: ავკანკალდი = titremeye başladım
+soz: ნუთუ = yoksa, sahi mi
+soz: მძიმე = ağır; virgül
+soz: ქრება = siliniyor, yok oluyor
+soz: სახელო = kol (giyside)
+yanlis: {სია პატრონს მოსწონს ყველა.}|{სია ყველას მოსწონს.}|Beğenen {-ს}, beğenilen yalın
+orn: ნუთუ უკვე ათი საათია? = Yoksa saat on mu olmuş?
+orn: სანთელი ნელ-ნელა ქრება. = Mum yavaş yavaş sönüyor.
+orn: სახელოები აიკეცე და დავიწყოთ! = Kollarını sıva da başlayalım!
+[dene]
+sec|Yağmur listeye ne iyilik yaptı?|Yalnız gerekli sözcüğü bıraktı.|Onu temizledi.;Onu uzattı.;Onu duvara yapıştırdı.|{დავიწყო}
+sec|{მძიმე დაამატა} neden güldürür?|Büyük iş beklenirken virgül geldi.|Virgül ağırdı.;Kalem yazmadı.;Liste bitti.|beklentiyi boşa çıkarma
+[test]
+sirala|“Kollarını sıva da başlayalım!”|{სახელოები აიკეცე და დავიწყოთ!}|{დაიწყეს}|çağrı
+sec|{ნუთუ} hangi duyguyu taşır?|şaşkınlık ve kuşku|kesinlik;öfke;alay|yoksa ...?
+dinle|{მხოლოდ ერთი სიტყვა დამრჩა.}|Bende tek bir sözcük kaldı.|Tek sözcükle yanıtladı.;Bir sözcüğü unuttum.;Bana bir söz verdi.|{დამრჩა}
+
+@ 6
+tablo: Gülmenin dört yüzü|Tür;Kime güler?|{იუმორი};hepimize, severek|{ირონია};söze, göz kırparak|{სატირა};topluma, düzeltmek için|{სარკაზმი};kişiye, acıtarak
+anlat: Yerginin sınavı şudur: Güçlüye mi güler, güçsüze mi? İyi yergi yukarıya bakar. Ilia, kendi sınıfına, soylulara güldü; bu yüzden gülüşü acıydı.
+yanlis: {ავტორი ჩემზე წერენ.}|{ავტორი ჩემზე წერს.}|Tek yazar: {წერს}
+soz: იუმორი = mizah
+soz: სატირა = yergi, hiciv
+soz: ნიღაბი = maske
+soz: გაიღვიძა = uyandı
+soz: ჰოდა = öyleyse, işte
+soz: სუფრასთან = sofrada
+soz: ჩემზე = benim hakkımda
+orn: ნიღაბს ზოგჯერ სიმართლის თქმა შეუძლია. = Maske kimi zaman gerçeği söyleyebilir.
+orn: ჰოდა, რას ველოდებით? = Öyleyse ne bekliyoruz?
+orn: ეს წიგნი ჩემზეა დაწერილი! = Bu kitap benim hakkımda yazılmış!
+orn: კარგი იუმორი არავის სტკენს. = İyi mizah kimseyi incitmez.
+kultur: Gürcistanʼda yerginin bir de maskeli atası var: {ბერიკაობა}. Erkekler hayvan derisinden maskeler takar, köyü ev ev dolaşır, yazılı metin olmadan oynar. Oyunlarda kötü beylere ve haksızlığa bol bol takılınır. Bugün Kahetiʼnin birkaç köyünde yaşıyor. Araştırmacılar onu Türkiyeʼnin ortaoyunuyla karşılaştırır!
+kon: თავადი: ეს კაცი ჩემზე წერს! = Bu adam benim hakkımda yazıyor!
+kon: დარია: რატომ ფიქრობ? = Neden öyle düşünüyorsun?
+kon: თავადი: მისი გმირიც სულ სუფრასთან ზის! = Onun kahramanı da hep sofrada oturuyor!
+kon: დარია: ყველა ზის სუფრასთან. = Herkes sofrada oturur.
+kon: თავადი: მასაც სძინავს სადილის შემდეგ! = O da öğle yemeğinden sonra uyuyor!
+kon: დარია: ყველას სძინავს. = Herkes uyur.
+kon: თავადი: ჰოდა, ყველა უნდა გაბრაზდეს! = Öyleyse herkes kızmalı!
+kon: დარია: ან ყველამ უნდა გაიღვიძოს. = Ya da herkes uyanmalı.
+[dene]
+sec|{სატირა} neden güler?|düzeltmek için|uyutmak için;övmek için;susturmak için|toplum
+sec|Dariaʼnın son sözü ne anlatır?|Aynaya kızma, değiş.|Uyku güzeldir.;Yazar suçludur.;Sofra küçüktür.|{გაიღვიძოს}
+[test]
+esle|Türü tutumuyla eşleştir.|{იუმორი}=severek;{ირონია}=göz kırparak;{სატირა}=düzeltmek için;{სარკაზმი}=acıtarak||Gülmenin yüzleri
+sirala|“Bu kitap benim hakkımda yazılmış!”|{ეს წიგნი ჩემზეა დაწერილი!}|{ჩემი}|hakkımda: {ჩემზე}
+sec|{ბერიკაობა} nedir?|maskeli halk oyunu|düğün yemeği;dağ yolu;ninni|kültür notu
+
+@ 7|Konuşma|Telefonuma övgü
+anlat: İronik bir övgü konuşması yapacağız: Ciddi yüz, törensi sözler, küçücük konu. Önce örneği dinle ve oku. Gerçek şikâyet hangi tümcede ortaya çıkıyor? (ders için yazıldı)
+oku: ქალბატონებო და ბატონებო! დღეს მინდა, ჩემი ტელეფონი შევაქო. = Bayanlar baylar! Bugün telefonumu övmek istiyorum.
+oku: რა თავაზიანია: ჭამისასაც კი მელაპარაკება! = Ne kadar kibar: Yemek yerken bile benimle konuşuyor!
+oku: რა მზრუნველია: ღამის სამ საათზე მატყობინებს, რომ ვიღაცამ ნამცხვარი გამოაცხო. = Ne kadar ilgili: Gece üçte bana, birinin pasta yaptığını haber veriyor.
+oku: მისი წყალობით მთელი ქვეყნის ამბავი ვიცი. ოღონდ მეზობლის სახელი დამავიწყდა. = Onun sayesinde bütün dünyadan haberim var. Yalnız komşumun adını unuttum.
+oku: ის არასოდეს იღლება. იღლება მხოლოდ ჩემი კისერი. = O hiç yorulmaz. Yalnız boynum yorulur.
+oku: გუშინ დაჯდა და საშინელი საღამო მქონდა: შვილმა მკითხა, როგორ ვიყავი. = Dün şarjı bitti ve korkunç bir akşam geçirdim: Çocuğum bana nasıl olduğumu sordu.
+oku: საბედნიეროდ, ერთ საათში ისევ ჩაირთო. გმადლობთ ყურადღებისთვის. = Neyse ki bir saat sonra yine açıldı. İlginiz için teşekkür ederim.
+soz: შევაქო = öveyim
+soz: თავაზიანი = kibar, nazik
+soz: მზრუნველი = ilgili, özenli
+soz: მატყობინებს = bana haber veriyor
+soz: წყალობით = sayesinde
+soz: იღლება = yoruluyor
+soz: დაჯდა = oturdu; (pil) bitti
+soz: კისერი = boyun
+tablo: İronik övgünün makinesi|Adım;Örnek|törensi açılış;{ქალბატონებო და ბატონებო!}|övgü + kanıt;{რა მზრუნველია: ...}|kaçak gerçek;{მეზობლის სახელი დამავიწყდა}|ters duygu;{საშინელი საღამო: შვილმა მკითხა ...}|mutlu (!) son;{საბედნიეროდ, ...}
+anlat: Püf nokta: Şikâyeti hiçbir zaman şikâyet gibi söyleme. {საშინელი საღამო} derken yüzün ciddi kalsın; dinleyen gülünce de anlamamış gibi bak!
+yanlis: {მისი წყალობა ვიცი.}|{მისი წყალობით ვიცი.}|“Sayesinde”: {-ით}
+yanlis: {რა მზრუნველი!} (yazıda, tam tümce)|{რა მზრუნველია!}|“Ne ... -dir!”: {-ა}
+orn: შენი წყალობით ყველაფერი მოვასწარით. = Senin sayende her şeye yetiştik.
+orn: ტელეფონი დაჯდა. = Telefonun şarjı bitti.
+soz: მოვასწარით = yetiştirdik
+anlat: Konuşma görevi: Birini ironiyle öv: geciken otobüs, sabah alarmı, yan dairenin matkabı, bitmeyen toplantı. Bir dakika, en az üç {რა ... -ა!} ve bir {საბედნიეროდ}. Hiç gülme!
+[dene]
+sec|“Korkunç akşam” gerçekte nasıldı?|güzeldi: çocuğuyla konuştu|telefonu çalındı;hastalandı;elektrik kesildi|ters duygu
+sec|“Senin sayende” hangisidir?|{შენი წყალობით}|{შენი გამო};{შენ მიუხედავად};{შენს წინააღმდეგ}|{წყალობით}
+dinle|{ტელეფონი დაჯდა.}|Telefonun şarjı bitti.|Telefon çaldı.;Telefon düştü.;Telefonun yanına oturdu.|{დაჯდა}
+sirala|“O hiçbir zaman yorulmaz.”|{ის არასოდეს იღლება.}|{ყოველთვის}|{არასოდეს}
+yaz|“Boyun” sözcüğünü Gürcüce yaz.|{კისერი}||{კი-სე-რი}
+[test]
+sec|Hangi tümce “kaçak gerçek”tir?|{მეზობლის სახელი დამავიწყდა}|{გმადლობთ ყურადღებისთვის};{ქალბატონებო და ბატონებო};{დღეს მინდა ...}|asıl şikâyet
+esle|Adımı örneğiyle eşleştir.|açılış={ქალბატონებო და ბატონებო!};övgü={რა თავაზიანია!};ters duygu={საშინელი საღამო};son={საბედნიეროდ}||Makine
+dinle|{შენი წყალობით ყველაფერი მოვასწარით.}|Senin sayende her şeye yetiştik.|Sana karşın yetişemedik.;Senin yüzünden geç kaldık.;Her şeyi sen yaptın.|{წყალობით}
+sirala|“Bugün telefonumu övmek istiyorum.”|{დღეს მინდა, ჩემი ტელეფონი შევაქო.}|{ვაქებ}|{მინდა} + istek
+yaz|“Kibar” sözcüğünü Gürcüce yaz.|{თავაზიანი}||{თა-ვა-ზი-ა-ნი}
+sec|Konuşmanın gerçek konusu nedir?|yakındakini unutmak|pil ömrü;boyun ağrısı;pasta tarifi|çıkarım
+sec|{მზრუნველი} kime denir?|özen gösteren kişiye|yorulan kişiye;susan kişiye;geciken kişiye|ilgili
+sec|İronik övgüde yüz nasıl olmalı?|ciddi|kahkahalı;kızgın;uykulu|anlatımın sırrı
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özeti oku. Sonra kendin için bir övgü, bir de ironik övgü tümcesi yaz.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Her biri;{თითოეული}|Hiçbiri;{არც ერთი}|Yalnız değil, de;{არა მარტო ..., არამედ ...}|Bir şekilde;{როგორმე}|Yoksa ...?;{ნუთუ ...?}|Sayesinde;{წყალობით}|Hakkımda;{ჩემზე}
+anlat: Çeviri tuzağı: Türkçede “Giorgi onun kitabını aldı” belirsizdir. Gürcüce ayırır: {გიორგიმ თავისი წიგნი აიღო} (kendi kitabını), {გიორგიმ მისი წიგნი აიღო} (başkasının kitabını). Yanlış sözcük, kişiyi hırsız yapar!
+yanlis: Nino kendi kapısını açtı: {ნინომ მისი კარი გააღო.}|Nino kendi kapısını açtı: {ნინომ თავისი კარი გააღო.}|Öznenin kendisininki: {თავისი}
+orn: ყველას თავისი სახლი უყვარს. = Herkes kendi evini sever.
+orn: ნინომ დაინახა დათო და მისი ძაღლი. = Nino, Datoʼyu ve onun köpeğini gördü.
+orn: სარკე ლაპარაკობს, თუ ყურს დაუგდებ. = Kulak verirsen ayna konuşur.
+oku: თავაზიანი სარკე = Kibar ayna
+oku: მეფეს თავაზიანი სარკე ჰქონდა. „როგორ გამოვიყურები?“ ჰკითხავდა მეფე. „შესანიშნავად!“ = Kralın kibar bir aynası vardı. “Nasıl görünüyorum?” diye sorardı kral. “Harika!”
+oku: ერთ დილას მეფეს ცხვირზე მელანი ეცხო. სარკემ არაფერი თქვა. = Bir sabah kralın burnuna mürekkep bulaşmıştı. Ayna bir şey demedi.
+oku: კარისკაცებმაც არაფერი თქვეს. ყველა ერთმანეთს უყურებდა. = Saraylılar da bir şey demedi. Herkes birbirine bakıyordu.
+oku: მეორე დღეს ყველა კარისკაცს ცხვირზე მელანი ეცხო. მოდა იყო. = Ertesi gün bütün saraylıların burnunda mürekkep vardı. Modaydı.
+oku: ბაზარში პატარა გოგომ გაიცინა: „ბიძია, ცხვირი გაიწმინდე!“ = Pazarda küçük bir kız güldü: “Amca, burnunu sil!”
+oku: სიჩუმე ჩამოვარდა. მეფემ ცხვირსახოცი ამოიღო. = Bir sessizlik çöktü. Kral mendilini çıkardı.
+oku: იმ საღამოს მან სარკე ჩამოხსნა და მის ადგილას ფანჯარა გააკეთებინა. = O akşam aynayı indirdi ve yerine bir pencere yaptırdı.
+soz: გამოვიყურები = görünüyorum
+soz: მელანი = mürekkep
+soz: ეცხო = bulaşmıştı, sürülüydü
+soz: კარისკაცი = saraylı
+soz: მოდა = moda
+soz: ცხვირსახოცი = mendil
+soz: ჩამოხსნა = indirdi, söktü
+anlat: Yazma görevi: Pencereden ilk bakan kral ne gördü? Kim ona ne dedi? Sekiz tümce; bir {ვიღაც}, bir {თითოეული} ve bir ironik övgü olsun.
+[dene]
+sec|Kral aynanın yerine neden pencere koydurdu?|Gerçeği dışarıdakiler söylüyordu.|Oda karanlıktı.;Ayna kırılmıştı.;Pencere modaydı.|imge
+sec|“Nino kendi kitabını aldı.” hangisidir?|{ნინომ თავისი წიგნი აიღო.}|{ნინომ მისი წიგნი აიღო.};{ნინო თავის წიგნი აიღო.};{ნინოს თავისი წიგნი აიღო.}|{თავისი}
+sirala|“Herkes kendi evini sever.”|{ყველას თავისი სახლი უყვარს.}|{მისი}|kendisininki
+yaz|“Mürekkep” sözcüğünü Gürcüce yaz.|{მელანი}||{მე-ლა-ნი}
+dinle|{როგორ გამოვიყურები?}|Nasıl görünüyorum?|Nereye bakıyorum?;Nasıl bakıyorsun?;Kime benziyor?|{გამოვიყურები}
+[test]
+sec|Saraylılar neden burunlarını boyadı?|Gerçeği söylemekten korktular.|Yağmur yağmıştı.;Kral emretmişti.;Mürekkep dökülmüştü.|yergi
+sirala|“Bir sabah sessizlik çöktü.”|{ერთ დილას სიჩუმე ჩამოვარდა.}|{ხმაური}|{სიჩუმე}
+dinle|{არც ერთი ფანჯარა ღია არ იყო.}|Hiçbir pencere açık değildi.|Bir pencere açıktı.;Bütün pencereler açıktı.;Pencereyi kimse kapatmadı.|{არც ერთი}
+sec|Boşluğa ne gelir? {___ მე დავივიწყე?!} (yoksa)|{ნუთუ}|{ჰოდა};{თითოეული};{წყალობით}|şaşkınlık
+yaz|“Maske” sözcüğünü Gürcüce yaz.|{ნიღაბი}||{ნი-ღა-ბი}
+sec|Gerçeği söyleyen neden bir çocuktu?|Yitirecek makamı yoktu.|Kralı tanımıyordu ve korktu.;Ayna ondaydı.;Ona para verdiler.|çıkarım
+esle|İki yarıyı birleştir.|{არა მარტო}={არამედ};{შენი}={წყალობით};{არც ერთი}={სტუმარი};{როგორმე}={მოგვარდება}||Ünitenin kalıpları
+sec|{გულღია} birine kızan ona ne der?|{უტაქტო}|{ძუნწი};{ზარმაცი};{ჯიუტი}|iki ad
+
+@@
+sec|{ოდესმე ყოფილხარ მთაში?} ne sorar?|Hiç dağda bulundun mu?|Dağa ne zaman gideceksin?;Dağda kim var?;Dağdan ne zaman döndün?|{ოდესმე}
+dinle|{ანგარიში მომიტანეთ, გთხოვთ.}|Hesabı getirin lütfen.|Hesabı ben öderim.;Tarifi yazın lütfen.;Tabakları alın lütfen.|{ანგარიში}
+sirala|“Her şey bir şekilde hallolur.”|{ყველაფერი როგორმე მოგვარდება.}|{არაფერი}|{როგორმე}
+sec|Hangisi övgü değil yergidir?|{ძუნწი}|{მომჭირნე};{მტკიცე};{გულღია}|cimri
+yaz|“Ampul” sözcüğünü Gürcüce yaz.|{ნათურა}||{ნა-თუ-რა}

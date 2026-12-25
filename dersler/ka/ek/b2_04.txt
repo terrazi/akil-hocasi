@@ -1,0 +1,290 @@
+@ 1
+tablo: Yan tümceden eylem adına|Yan tümce;Sıkı biçim|{სანამ წავიდოდა};{წასვლამდე}|{როცა დაბრუნდა};{დაბრუნებისას}|{რადგან დააგვიანა};{დაგვიანების გამო}|{რომ ენახა};{სანახავად}
+tablo: Eylem adı nasıl kurulur?|Fiil;Eylem adı|{წერს};{წერა}|{აშენებს};{აშენება}|{მიდის};{წასვლა}|{სვამს};{დალევა}|{ამბობს};{თქმა}
+anlat: Eylem adının gizli bir huyu var: Yapanı saklar! {საბუთის განხილვა} (belgenin incelenmesi) der ve kimin inceleyeceğini söylemez. Resmî dil bu yüzden onu çok sever. Aşağıda bir nine bu örtüyü kaldırıyor.
+yanlis: {წერილი დაწერის შემდეგ}|{წერილის დაწერის შემდეგ}|Nesne de {-ის} alır
+yanlis: {წასვლა წინ დამირეკე!}|{წასვლის წინ დამირეკე!}|{წინ} ister: {-ის}
+soz: დაგვიანება = gecikme
+soz: სანახავად = görmeye
+soz: შევსება = doldurma
+soz: განხილვა = inceleme, görüşme
+soz: საჭიროა = gereklidir
+soz: შვილო = evladım (seslenme)
+soz: ახლავე = hemen şimdi
+soz: სიამოვნებით = memnuniyetle
+orn: დაგვიანების გამო ბოდიშს გიხდით. = Gecikme için özür dilerim.
+orn: ბებიის სანახავად სოფელში მივდივარ. = Ninemi görmeye köye gidiyorum.
+orn: ჭამამდე ხელების დაბანა საჭიროა. = Yemekten önce el yıkamak gerekir.
+orn: წასვლის წინ კარი დაკეტე! = Gitmeden önce kapıyı kilitle!
+kon: მოხელე: საჭიროა ფორმის შევსება და ხელის მოწერა. = Formun doldurulması ve imzalanması gerekir.
+kon: ბებია: ადამიანურად მითხარი, შვილო. = Bana insan gibi söyle, evladım.
+kon: მოხელე: შეავსეთ და ხელი მოაწერეთ. = Doldurun ve imzalayın.
+kon: ბებია: მერე? = Sonra?
+kon: მოხელე: მერე ხდება საბუთის განხილვა. = Sonra belgenin incelenmesi gerçekleşir.
+kon: ბებია: ვინ განიხილავს? = Kim inceliyor?
+kon: მოხელე: ... მე. = ... Ben.
+kon: ბებია: მაშინ ახლავე განიხილე! აქ ვარ და ნამცხვარიც მაქვს. = O zaman hemen incele! Buradayım, pastam da var.
+kon: მოხელე: ნამცხვრის მიღება ... სიამოვნებით! = Pastanın kabulü ... memnuniyetle!
+soz: ადამიანურად = insan gibi, insanca
+[dene]
+sec|{დაბრუნებისას} neyin kısasıdır?|{როცა დაბრუნდა}|{სანამ დაბრუნდა};{რადგან დაბრუნდა};{რომ დაბრუნდეს}|-ken
+sec|Nine memurun dilinde neyi ortaya çıkardı?|saklanan yapanı|yanlış tarihi;eksik imzayı;pastanın tadını|{ვინ განიხილავს?}
+[test]
+esle|Yan tümceyi sıkı biçimiyle eşleştir.|{სანამ წავიდოდა}={წასვლამდე};{როცა დაბრუნდა}={დაბრუნებისას};{რადგან დააგვიანა}={დაგვიანების გამო};{რომ ენახა}={სანახავად}||Sıkıştırma
+sirala|“Gitmeden önce kapıyı kilitle!”|{წასვლის წინ კარი დაკეტე!}|{შემდეგ}|önce: {წინ}
+sec|{სვამს} fiilinin eylem adı hangisidir?|{დალევა}|{ჭამა};{წასვლა};{სმენა}|kökü değişir
+
+@ 2
+tablo: Zaman köprüleri|Köprü;Türkçe|{იმავე საღამოს};aynı akşam|{მეორე დილით};ertesi sabah|{ამასობაში};bu arada|{მანამდე};ondan önce|{დღემდე};bugüne dek
+tablo: Gözlem mi, yorum mu?|Gözlem;Yorum|{იატაკს უყურებს};{მოწყენილია}|{ხელები ჯიბეში უწყვია};{ნერვიულობს}|{სწრაფად მიდის};{ეჩქარება}
+anlat: Gezi yazısında zaman köprüsü, haritadaki yol gibidir: okuru sahneden sahneye taşır. {ამასობაში} (bu arada) iki sahneyi aynı ana koyar: {ის ჩაის სვამდა. ამასობაში გაწვიმდა.} (Çay içiyordu. Bu arada yağmur başladı.)
+yanlis: {იგივე საღამოს}|{იმავე საღამოს}|{იგივე} çekilince {იმავე} olur
+soz: ამასობაში = bu arada
+soz: მანამდე = ondan önce, o zamana dek
+soz: დასკვნა = çıkarım, sonuç
+soz: იატაკი = yer döşemesi
+soz: მოწყენილი = üzgün, canı sıkkın
+soz: უჭირავს = elinde tutuyor
+soz: ნერვიულობს = sinirli, kaygılı
+soz: გაწვიმდა = yağmur başladı
+orn: იმავე საღამოს წერილი დავწერე. = Aynı akşam bir mektup yazdım.
+orn: ამასობაში გაწვიმდა. = Bu arada yağmur başladı.
+orn: მანამდე ზღვა არასოდეს მენახა. = O zamana dek denizi hiç görmemiştim.
+orn: მეორე დილით მთა აღარ ჩანდა. = Ertesi sabah dağ artık görünmüyordu.
+kon: ნინო: ის კაცი მოწყენილია. = Şu adam üzgün.
+kon: ზურა: ეს დასკვნაა. რას ხედავ? = Bu bir çıkarım. Ne görüyorsun?
+kon: ნინო: სკამზე ზის და იატაკს უყურებს. = Sandalyede oturuyor ve yere bakıyor.
+kon: ზურა: კარგია. კიდევ? = Güzel. Başka?
+kon: ნინო: ხელში ერთი ფეხსაცმელი უჭირავს. = Elinde tek bir ayakkabı tutuyor.
+kon: ზურა: მაშ, მოწყენილია? = Demek üzgün mü?
+kon: ნინო: არა! მეორე ფეხსაცმელს ეძებს! = Hayır! Öteki ayakkabıyı arıyor!
+kon: ზურა: ხედავ? თვალი ზოგჯერ დასკვნაზე ჭკვიანია. = Gördün mü? Göz kimi zaman çıkarımdan akıllıdır.
+[dene]
+sec|Hangisi gözlemdir?|{ხელები ჯიბეში უწყვია}|{ნერვიულობს};{მოწყენილია};{ეჩქარება}|görülen
+sec|{მანამდე ზღვა არასოდეს მენახა} neyi anlatır?|O güne dek görmemişti.|Hep denizdeydi.;Denizi sevmiyor.;Denizi yarın görecek.|{მანამდე}
+[test]
+esle|Köprüyü anlamıyla eşleştir.|{იმავე საღამოს}=aynı akşam;{მეორე დილით}=ertesi sabah;{ამასობაში}=bu arada;{დღემდე}=bugüne dek||Zaman köprüleri
+sirala|“Aynı akşam bir mektup yazdım.”|{იმავე საღამოს წერილი დავწერე.}|{იგივე}|çekimli: {იმავე}
+sec|Adam gerçekte ne yapıyordu?|ayakkabısını arıyordu|ağlıyordu;uyuyordu;dua ediyordu|yorum yanıltır
+
+@ 3
+tablo: Irmağın bedeni|Gürcüce;Türkçe|{სათავე};kaynak, baş|{კალაპოტი};yatak|{ნაპირი};kıyı|{ჩქერი};ivinti, çağıltılı yer|{შესართავი};kavuşma yeri
+tablo: Yolda olanların adları|Gürcüce;Türkçe|{მგზავრი};yolcu|{მოგზაური};gezgin|{გამვლელი};gelip geçen|{ემიგრანტი};göçmen|{მომლოცველი};hacı, ziyaretçi
+anlat: Irmak sözcükleri yaşama da akar: {სათავე} (baş, kaynak) bir düşüncenin başlangıcı da olur, {კალაპოტი} işlerin düzeni: {ცხოვრება თავის კალაპოტს დაუბრუნდა} (Yaşam yatağına, eski düzenine döndü).
+yanlis: {მდინარის სათავე ზღვაშია.}|{მდინარის სათავე მთაშია.}|{სათავე} kaynaktır, ağız değil
+soz: სათავე = kaynak, baş
+soz: კალაპოტი = (ırmak) yatağı; düzen
+soz: ჩქერი = ivinti
+soz: შესართავი = ırmağın kavuştuğu yer
+soz: გამვლელი = yoldan geçen
+soz: მესაზღვრე = sınır görevlisi
+soz: აკრძალული = yasak
+soz: ჩაისუნთქეთ = içinize çekin (soluk)
+orn: მდინარის სათავე მყინვართანაა. = Irmağın kaynağı buzulun yanında.
+orn: ცხოვრება თავის კალაპოტს დაუბრუნდა. = Yaşam eski düzenine döndü.
+orn: გამვლელმა გზა მასწავლა. = Yoldan geçen biri bana yolu gösterdi.
+orn: აქ შესვლა აკრძალულია. = Buraya girmek yasak.
+soz: მყინვარი = buzul
+kon: მესაზღვრე: რა მიგაქვთ? = Ne götürüyorsunuz?
+kon: მგზავრი: ტანსაცმელი, წიგნები და ერთი ქილა მიწა. = Giysi, kitaplar ve bir kavanoz toprak.
+kon: მესაზღვრე: მიწა? რისთვის? = Toprak mı? Niçin?
+kon: მგზავრი: ბაბუაჩემის ეზოდანაა. = Dedemin avlusundan.
+kon: მესაზღვრე: მიწის გატანა აკრძალულია. = Toprak çıkarmak yasak.
+kon: მგზავრი: მესმის. და სუნის? = Anlıyorum. Ya kokusunu?
+kon: მესაზღვრე: ... სუნი სიაში არ წერია. = ... Koku listede yazmıyor.
+kon: მგზავრი: მაშინ ერთხელ ღრმად ჩავისუნთქავ. = O zaman bir kez derin derin içime çekerim.
+kon: მესაზღვრე: ჩაისუნთქეთ. ნუ იჩქარებთ. = Çekin. Acele etmeyin.
+soz: ღრმად = derin derin
+[dene]
+sec|{სათავე} ırmağın neresidir?|kaynağı|ağzı;kıyısı;yatağı|baş
+sec|Sınır görevlisi neyi “buldu”?|Yasada olmayan bir incelik|kaçak eşya;eksik belge;yanlış ad|{სიაში არ წერია}
+[test]
+esle|Irmağın yerini eşleştir.|{სათავე}=kaynak;{კალაპოტი}=yatak;{ნაპირი}=kıyı;{შესართავი}=kavuşma yeri||Irmağın bedeni
+sirala|“Yaşam eski düzenine döndü.”|{ცხოვრება თავის კალაპოტს დაუბრუნდა.}|{სათავეს}|mecaz
+sec|{აკრძალულია} yazısı ne söyler?|Yasak|Açık;Tehlikeli;Ücretsiz|yasaklanmış
+
+@ 4
+tablo: Tıpkısı, tam orada|Yalın;Vurgulu|{ისეთი} (öyle);{ისეთივე} (tıpkı öyle)|{იქ} (orada);{იქვე} (tam orada)|{დღეს} (bugün);{დღესვე} (hemen bugün)|{ის} (o);{იგივე} (aynı)
+tablo: Dönüşün dört sorusu|Gürcüce;Türkçe|{რა შეიცვალა?};Ne değişti?|{რა დარჩა ისეთივე?};Ne aynı kaldı?|{ვინ დამხვდა?};Beni kim karşıladı?|{ვინ დამაკლდა?};Kimin eksikliğini duydum?
+anlat: Küçücük {-ვე} eki parmakla gösterir: “tam o, tam orada, hemen şimdi”. Dönüş öyküleri bu ekle dolar, çünkü dönen kişi önce aynı kalanı arar.
+yanlis: {ეს იგივე კაცს ვნახე.}|{იგივე კაცი ვნახე.}|{იგივე} tek başına yeter
+soz: ისეთივე = tıpkı öyle
+soz: იქვე = tam orada
+soz: შეცვლილხარ = değişmişsin
+soz: ჭრიალებს = gıcırdıyor
+soz: მომენატრა = özledim
+soz: გამხდარხარ = zayıflamışsın
+soz: გავიზრდები = büyüyeceğim
+soz: დამხვდა = beni karşıladı
+orn: გასაღები იქვეა, სადაც დატოვე. = Anahtar tam bıraktığın yerde.
+orn: დღესვე დავიწყოთ! = Hemen bugün başlayalım!
+orn: სადგურზე ძმა დამხვდა. = İstasyonda beni kardeşim karşıladı.
+orn: ზღვის სუნი მომენატრა. = Denizin kokusunu özledim.
+kon: დედა: თინა! როგორ გამხდარხარ! = Tina! Nasıl da zayıflamışsın!
+kon: თინა: შენ კი, დედა, სულ არ შეცვლილხარ. = Sen ise anne, hiç değişmemişsin.
+kon: დედა: სახლიც იგივეა. კარი ისევ ჭრიალებს. = Ev de aynı. Kapı yine gıcırdıyor.
+kon: თინა: არ შეაკეთო! ეს ხმა მომენატრა. = Onarma! Bu sesi özledim.
+kon: დედა: შენი ოთახი ისეთივე დავტოვე. = Odanı tıpkı eskisi gibi bıraktım.
+kon: თინა: რვეულიც აქაა! „როცა გავიზრდები, შორს წავალ.“ = Defterim de burada! “Büyüyünce uzaklara gideceğim.”
+kon: დედა: მეორე გვერდიც წაიკითხე. = İkinci sayfayı da oku.
+kon: თინა: „... და საღამოს დავბრუნდები.“ = “... ve akşama dönerim.”
+[dene]
+sec|“Hemen bugün” hangisidir?|{დღესვე}|{დღეს};{დღემდე};{იქვე}|{-ვე}
+sec|Tina kapının onarılmasını neden istemiyor?|O sesi özlemiş.|Pahalı olur.;Usta yok.;Kapı yeni.|{მომენატრა}
+[test]
+esle|Yalını vurguluyla eşleştir.|{იქ}={იქვე};{დღეს}={დღესვე};{ისეთი}={ისეთივე};{ის}={იგივე}||{-ვე}
+sirala|“İstasyonda beni kardeşim karşıladı.”|{სადგურზე ძმა დამხვდა.}|{შევხვდი}|{დამხვდა}
+sec|Defterin ikinci sayfası neden dokunaklıdır?|Küçük Tina hep dönmeyi düşünmüş.|Yazısı kötü.;Sayfa yırtık.;Annesi yazmış.|{დავბრუნდები}
+
+@ 5
+tablo: Bir soru, iki defter|Gezgin yazdı;Çoban yazdı|{მთა ამაყია და ცივი} (çizildi);{ყველას სხვა ხასიათი აქვს}|düşünceler;koyunların adları
+anlat: Gezgin çobanı yazdı. Peki çoban gezgini nasıl anlatırdı? (ders için yazıldı)
+oku: ქალაქიდან კაცი მოვიდა და მკითხა, რა უფრო მიყვარს: მთა თუ მდინარე. = Kentten bir adam geldi ve neyi daha çok sevdiğimi sordu: dağı mı, ırmağı mı.
+oku: ასე არასოდეს მიფიქრია. დედა უფრო გიყვარს თუ რძე? = Hiç böyle düşünmemiştim. Anneni mi daha çok seversin, sütü mü?
+oku: ის რვეულში რაღაცას წერდა და მერე ხაზავდა. = Defterine bir şeyler yazıyor, sonra üstünü çiziyordu.
+oku: საღამოს ცეცხლთან მკითხა: „აქ მარტო არ გწყინდება?“ = Akşam ateşin başında sordu: “Burada yalnız canın sıkılmıyor mu?”
+oku: „მარტო? ას ორმოცი ცხვარი მყავს“, ვუთხარი, „და ყველას სხვა ხასიათი აქვს“. = “Yalnız mı? Yüz kırk koyunum var,” dedim, “hepsinin huyu da ayrı.”
+oku: ეს ჩაწერა და აღარ გადახაზა. = Bunu yazdı ve artık çizmedi.
+oku: დილით წავიდა. კალამი ჩემს ქუდში დაეტოვებინა. = Sabah gitti. Kalemini şapkamda bırakmıştı.
+oku: ახლა მეც ვწერ. ჯერ მხოლოდ ცხვრების სახელებს. = Şimdi ben de yazıyorum. Şimdilik yalnız koyunların adlarını.
+soz: ხაზავდა = çiziyordu (çizgi)
+soz: გწყინდება = canın sıkılıyor
+soz: ცხვარი = koyun|foto/1f411
+soz: ჩაწერა = yazdı, not etti; kayıt
+soz: დაეტოვებინა = bırakmıştı
+soz: მწყემსი = çoban
+soz: რძე = süt|foto/1f95b
+yanlis: {ას ორმოცი ცხვრები მყავს.}|{ას ორმოცი ცხვარი მყავს.}|Sayıdan sonra tekil
+yanlis: {მან კალამი დაეტოვებინა.}|{მას კალამი დაეტოვებინა.}|“Bırakmıştı”: yapan {-ს}: {მას}
+orn: წიგნთან ერთად არასოდეს მწყინდება. = Kitapla hiç canım sıkılmaz.
+orn: გასაღები კარში დაეტოვებინა. = Anahtarı kapıda bırakmıştı.
+orn: ჩაწერე, თორემ დაგავიწყდება! = Yaz, yoksa unutursun!
+soz: თორემ = yoksa
+[dene]
+sec|Çoban için “dağ mı, ırmak mı” sorusu neden anlamsız?|İkisi ayrılmaz bir bütündür.|Dağı hiç görmemiştir.;Irmağı sevmez.;Soruyu duymaz.|{დედა თუ რძე?}
+sec|Bırakılan kalem neyi başlattı?|çobanın yazmasını|kavgayı;yolculuğu;sürünün kaçışını|{ახლა მეც ვწერ}
+[test]
+sirala|“Yaz, yoksa unutursun!”|{ჩაწერე, თორემ დაგავიწყდება!}|{რადგან}|{თორემ}
+sec|{ყველას სხვა ხასიათი აქვს} sözünü gezgin neden çizmedi?|Gerçek bir gözlemdi.|Kalemi bitmişti.;Anlamamıştı.;Çok uzundu.|yorum değil, bilgi
+dinle|{კალამი ჩემს ქუდში დაეტოვებინა.}|Kalemini şapkamda bırakmıştı.|Şapkamı kalemle çizmişti.;Kalemi bana sattı.;Şapkasını bende unuttu.|{დაეტოვებინა}
+
+@ 6
+tablo: Gezi yazısının üç katmanı|Katman;Soru|yol;Dışarıda ne var?|karşılaşma;Kim konuşuyor?|düşünce;Ben nasıl değiştim?
+tablo: Aynı yol, iki yüzyıl|Eskiden;Bugün|{ეტლი};{მიკროავტობუსი}|{რვეული};{ტელეფონი}|{დღეები};{საათები}
+anlat: Yol kısaldıkça yazı da kısalır mı? Aşağıdaki sahne bugünün Daryal Geçidiʼnde geçiyor. Şoförün sorusu gezgininkinden derin!
+yanlis: {ტელეფონში ცხრაასი სურათები მაქვს.}|{ტელეფონში ცხრაასი სურათი მაქვს.}|Sayıdan sonra tekil
+soz: ხეობა = vadi, boğaz
+soz: მძღოლი = sürücü
+soz: გადავიღო = çekeyim (fotoğraf)
+soz: ჩაიდეთ = (cebinize) koyun
+soz: დაგელოდებით = sizi beklerim
+soz: აზრი = düşünce, görüş
+soz: უღელტეხილი = dağ geçidi
+orn: ხეობაში მდინარე ხმაურობს. = Vadide ırmak gürlüyor.
+orn: უღელტეხილზე ზაფხულშიც თოვლია. = Geçitte yazın bile kar var.
+orn: ერთი სურათი უნდა გადავიღო. = Bir fotoğraf çekmeliyim.
+orn: აქ დაგელოდებით, ნუ იჩქარებთ. = Sizi burada beklerim, acele etmeyin.
+kultur: Terek ırmağının granit dağların arasında açtığı Daryal Boğazı yaklaşık on üç kilometredir; kayaları kimi yerde bin sekiz yüz metreye yükselir! Tiflisʼi kuzeye bağlayan, yaklaşık iki yüz on kilometrelik eski yol buradan geçer. En yüksek noktası, iki bin üç yüz seksen metre dolayındaki Haç Geçidi, Gürcüce {ჯვრის უღელტეხილი}.
+kon: მძღოლი: აი, დარიალის ხეობა! = İşte Daryal Boğazı!
+kon: ტურისტი: სურათი უნდა გადავიღო! = Fotoğraf çekmeliyim!
+kon: მძღოლი: ცხრა წუთი გაქვთ. = Dokuz dakikanız var.
+kon: ტურისტი: და ილიას რამდენი დრო ჰქონდა? = Peki Iliaʼnın ne kadar vakti vardı?
+kon: მძღოლი: ის ეტლით მოდიოდა. დღეები ჰქონდა. = O at arabasıyla geliyordu. Günleri vardı.
+kon: ტურისტი: მე კი ტელეფონში ცხრაასი სურათი მაქვს და არც ერთი აზრი. = Benimse telefonumda dokuz yüz fotoğraf var, tek bir düşünce yok.
+kon: მძღოლი: მაშინ ტელეფონი ჯიბეში ჩაიდეთ. დაგელოდებით. = O zaman telefonu cebinize koyun. Sizi beklerim.
+[dene]
+sec|Şoför gerçekte ne verdi?|zaman|para;harita;fotoğraf|{დაგელოდებით}
+sec|{უღელტეხილი} nedir?|dağ geçidi|ırmak ağzı;köprü;buzul|yolun en yükseği
+[test]
+esle|Katmanı sorusuyla eşleştir.|yol=Dışarıda ne var?;karşılaşma=Kim konuşuyor?;düşünce=Nasıl değiştim?;zaman={როდის?}||Gezi yazısı
+sirala|“Vadide ırmak gürlüyor.”|{ხეობაში მდინარე ხმაურობს.}|{დუმს}|{ხმაურობს}
+sec|Daryal Boğazı hangi ırmağın eseridir?|Terek|Kura;Rioni;Aragvi|{თერგი}
+
+@ 7|Yazma|Pencereye yolculuk
+anlat: Gezi yazısı için bilete gerek yok! Bir pencere, on dakika, bir defter yeter. Örneği oku: Yazan nereden nereye gitti? (ders için yazıldı)
+oku: დღეს შორს ვიმოგზაურე: სამზარეულოდან ფანჯრამდე. = Bugün uzaklara yolculuk ettim: mutfaktan pencereye.
+oku: რვა საათზე ქუჩა ცარიელია. მხოლოდ ცოცხის ხმა ისმის. = Saat sekizde sokak boş. Yalnız süpürge sesi duyuluyor.
+oku: მეზობელი აივანზე გამოდის, ცას უყურებს და ისევ შედის. დაბრუნებისას ქოლგა უჭირავს. = Komşu balkona çıkıyor, göğe bakıp yine giriyor. Döndüğünde elinde şemsiye var.
+oku: გაწვიმდა. ბიჭი გარბის, გოგო კი არა: პირი გააღო და წვიმას სვამს. = Yağmur başladı. Oğlan kaçıyor, kız ise kaçmıyor: Ağzını açmış, yağmur içiyor.
+oku: გუშინ ეს ქუჩა მოსაწყენი მეგონა. ამ სტრიქონს ვხაზავ. = Dün bu sokağı sıkıcı sanıyordum. O satırın üstünü çiziyorum.
+oku: ათი წუთი გავიდა. ჩაი გაცივდა, მე კი შორიდან დავბრუნდი. = On dakika geçti. Çay soğudu, ben ise uzaklardan döndüm.
+soz: ვიმოგზაურე = yolculuk ettim
+soz: შორს = uzağa, uzakta
+soz: აივანი = balkon
+soz: გაცივდა = soğudu
+soz: პირი = ağız; yüz
+soz: ცა = gök
+soz: მოსაწყენი = sıkıcı
+soz: ქოლგა = şemsiye|foto/2602
+tablo: On dakikanın haritası|Dakika;Ne yaz?|1;ses: {რა ისმის?}|2–4;hareket: {ვინ მიდის, ვინ დგას?}|5–6;tek bir kişi, üç ayrıntı|7–8;değişen bir şey: {გაწვიმდა}|9;düzelttiğin düşünce|10;dönüş: {ჩაი გაცივდა}
+anlat: Kural: İlk sekiz dakika yorum yok, yalnız gözlem! “Güzel, üzgün, sıkıcı” sözcüklerini cebine koy. Bir tek dokuzuncu dakikada, düzelttiğin düşünce için çıkarabilirsin.
+yanlis: {სამზარეულოდან ფანჯარამდე}|{სამზარეულოდან ფანჯრამდე}|Ünlü düşer: {ფანჯრამდე}
+yanlis: {ხელში ქოლგას უჭირავს.}|{ხელში ქოლგა უჭირავს.}|{უჭირავს}: tutulan yalın
+orn: სახლიდან სკოლამდე ათი წუთია. = Evden okula on dakika.
+orn: პირი გააღე! = Ağzını aç!
+anlat: Yazma görevi: On dakikalığına bir pencerenin önüne otur (telefon başka odada!). Haritayı izle ve on tümce yaz. En az bir canlı şimdiki zaman, bir {-ისას}, bir üstü çizilmiş satır olsun.
+[dene]
+sec|Kız yağmurda ne yapıyordu?|yağmur içiyordu|kaçıyordu;ağlıyordu;şemsiye açıyordu|{წვიმას სვამს}
+sec|Hangi dakikada yorum serbest?|dokuzuncu|birinci;üçüncü;beşinci|düzeltilen düşünce
+dinle|{ჩაი გაცივდა.}|Çay soğudu.|Çay kaynadı.;Çay bitti.;Çay döküldü.|{გაცივდა}
+sirala|“Evden okula on dakika yürüyorum.”|{სახლიდან სკოლამდე ათ წუთს მივდივარ.}|{წუთები}|{-დან ... -მდე}
+yaz|“Gök” sözcüğünü Gürcüce yaz.|{ცა}||{ც-ა}
+[test]
+sec|{შორიდან დავბრუნდი} neden doğru bir sözdür?|Bakışı değişmiştir.|Uçakla gelmiştir.;Komşuya gitmiştir.;Çay almıştır.|iç yolculuk
+esle|Dakikayı göreviyle eşleştir.|1={რა ისმის?};2–4={ვინ მიდის?};7–8={გაწვიმდა};10={ჩაი გაცივდა}||Harita
+dinle|{მხოლოდ ცოცხის ხმა ისმის.}|Yalnız süpürge sesi duyuluyor.|Süpürge kırılmış.;Sesi kimse duymuyor.;Süpürgeyi duvara dayamış.|{ისმის}
+sirala|“Bugün uzaklara yolculuk ettim.”|{დღეს შორს ვიმოგზაურე.}|{ახლოს}|{შორს}
+yaz|“Balkon” sözcüğünü Gürcüce yaz.|{აივანი}||{ა-ი-ვა-ნი}
+sec|Hangisi ilk sekiz dakikaya yakışmaz?|{ლამაზი ქუჩაა}|{ბიჭი გარბის};{ქოლგა უჭირავს};{კარი გაიღო}|yorum
+sec|Üstü çizilen satır metne ne katar?|dürüstlük|süs;uzunluk;gizem|yazar değişiyor
+sec|{სამზარეულოდან ფანჯრამდე} hangi kalıptır?|nereden nereye|ne için;kiminle;ne zaman|{-დან ... -მდე}
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özeti oku. Sonra özlediğin bir yeri bir eylem adı, bir {-ვე} ve bir {თორემ} ile anlat.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Gecikme yüzünden;{დაგვიანების გამო}|Görmeye;{სანახავად}|Bu arada;{ამასობაში}|Aynı akşam;{იმავე საღამოს}|Tam orada;{იქვე}|Yoksa;{თორემ}|Bırakmıştı;{დაეტოვებინა}
+anlat: Çeviri tuzağı: Özlemek Gürcücede ters döner: Özlenen özne olur! “Seni özledim” {მომენატრე} (sen bana özletildin), “Beni özledin mi?” {მოგენატრე?} Yanlış kişiyi seçersen “Beni özledin” yerine “Seni özledim” dersin; bazen o da güzel bir yanlıştır.
+yanlis: “Seni özledim.” = {მოგენატრე.}|“Seni özledim.” = {მომენატრე.}|bana: {მომ-}
+orn: ძალიან მომენატრეთ! = Sizi çok özledim!
+orn: ბავშვობის ქუჩა მენატრება. = Çocukluğumun sokağını özlüyorum.
+orn: დაბრუნება ზოგჯერ უფრო ძნელია, ვიდრე წასვლა. = Dönmek kimi zaman gitmekten zordur.
+soz: მენატრება = özlüyorum
+soz: მომენატრე = seni özledim
+oku: ბილეთი უკან = Dönüş bileti
+oku: სალაროსთან მოხუცი იდგა. „ერთი ბილეთი“, თქვა მან. „სად?“ ჰკითხა ქალმა. = Gişede yaşlı bir adam duruyordu. “Bir bilet,” dedi. “Nereye?” diye sordu kadın.
+oku: „სადაც ბავშვობაში ვცხოვრობდი.“ ქალმა რუკა გაშალა. „სოფლის სახელი?“ = “Çocukken yaşadığım yere.” Kadın haritayı açtı. “Köyün adı?”
+oku: „სახელი აღარ აქვს. ტბის ქვეშაა.“ = “Adı kalmadı. Gölün altında.”
+oku: ქალი დიდხანს დუმდა. მერე ბილეთზე დაწერა: „ტბის ნაპირი“. = Kadın uzun süre sustu. Sonra biletin üstüne yazdı: “Göl kıyısı.”
+oku: საღამოს მოხუცი წყალთან იჯდა. ქარი არ უბერავდა. = Akşam yaşlı adam suyun başında oturuyordu. Rüzgâr esmiyordu.
+oku: სიღრმეში სამრეკლოს ჩრდილი ჩანდა. ან იქნებ ღრუბელი იყო. = Derinde bir çan kulesinin gölgesi görünüyordu. Belki de buluttu.
+oku: მან ქუდი მოიხადა, როგორც ბავშვობაში, სახლში შესვლისას. = Şapkasını çıkardı, çocukluğundaki gibi, eve girerken.
+oku: მერე ბილეთს დახედა. მეორე მხარეს ქალს მიეწერა: „დაბრუნება უფასოა“. = Sonra bilete baktı. Öbür yüzüne kadın şunu eklemişti: “Dönüş ücretsizdir.”
+soz: სალარო = gişe, kasa
+soz: ბილეთი = bilet|foto/1f3ab
+soz: სიღრმე = derinlik
+soz: სამრეკლო = çan kulesi
+soz: ჩრდილი = gölge
+soz: იქნებ = belki de
+soz: უფასო = ücretsiz
+anlat: Kimi köyler baraj göllerinin altında kaldı; Türkiyeʼde de Gürcistanʼda da. Yazma görevi: Artık var olmayan bir yere (yıkılan ev, kapanan dükkân) bilet al. Orada ne duyarsın? Sekiz tümce.
+[dene]
+sec|“Dönüş ücretsizdir” sözü ne demek ister?|Anıya dönmek için para gerekmez.|Bilet yanlış basılmış.;Otobüs bozuk.;Kadın parayı aldı.|imge
+sec|“Beni özledin mi?” hangisidir?|{მოგენატრე?}|{მომენატრე?};{გენატრება?};{მენატრები?}|sana: {მოგ-}
+sirala|“Çocukluğumun sokağını özlüyorum.”|{მე ბავშვობის ქუჩა მენატრება.}|{ქუჩას}|özlenen yalın
+yaz|“Bilet” sözcüğünü Gürcüce yaz.|{ბილეთი}||{ბი-ლე-თი}
+dinle|{იქნებ ღრუბელი იყო.}|Belki de buluttu.|Kesinlikle buluttu.;Bulut yoktu.;Bulut büyüdü.|{იქნებ}
+[test]
+sec|Adam şapkasını neden çıkardı?|Evine girer gibi saygı gösterdi.|Hava sıcaktı.;Şapkası ıslanmıştı.;Rüzgâr kaptı.|{სახლში შესვლისას}
+sirala|“Dönmek gitmekten zordur.”|{დაბრუნება უფრო ძნელია, ვიდრე წასვლა.}|{წავიდა}|eylem adları
+dinle|{ძალიან მომენატრეთ!}|Sizi çok özledim!|Beni çok özlediniz!;Bizi unuttunuz!;Çok geç kaldınız!|{მომენატრეთ}
+sec|Boşluğa ne gelir? {იჩქარე, ___ დაგვაგვიანდება!}|{თორემ}|{ამასობაში};{იქნებ};{სანახავად}|yoksa
+yaz|“Çoban” sözcüğünü Gürcüce yaz.|{მწყემსი}||{მწყემ-სი}
+sec|{დაეტოვებინა} hangi zamandır?|-mıştı|-acak;-malı;-yor|3. dizi, geçmişin geçmişi
+esle|İki yarıyı birleştir.|{დაგვიანების}={გამო};{წასვლის}={წინ};{იმავე}={საღამოს};{ბებიის}={სანახავად}||Ünitenin kalıpları
+sec|Eylem adının gizli huyu neydi?|yapanı saklar|zamanı uzatır;soruya çevirir;şaka yapar|{ვინ განიხილავს?}
+
+@@
+sec|{ამასობაში} ne demektir?|bu arada|ertesi gün;yoksa;tam orada|eşzamanlı
+dinle|{გასაღები იქვეა, სადაც დატოვე.}|Anahtar tam bıraktığın yerde.|Anahtarı nerede bıraktın?;Anahtar kayboldu.;Anahtarı bana bırak.|{იქვე}
+sirala|“Gecikme için özür dilerim.”|{დაგვიანების გამო ბოდიშს გიხდით.}|{წინ}|{-ის გამო}
+sec|Hangisi yorumdur?|{ნერვიულობს}|{იატაკს უყურებს};{ქოლგა უჭირავს};{სწრაფად მიდის}|çıkarım
+yaz|“Gölge” sözcüğünü Gürcüce yaz.|{ჩრდილი}||{ჩრდი-ლი}

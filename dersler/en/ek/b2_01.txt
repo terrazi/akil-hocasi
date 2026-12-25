@@ -1,0 +1,285 @@
+@ 1
+tablo: Five kinds of light|Verb;How?|{glow};yumuşak, sürekli, sıcak|{flash};bir an, çok güçlü|{twinkle};göz kırpar gibi, yıldız|{glitter};binlerce küçük parıltı|{glare};göz alan, rahatsız eden
+tablo: Hearing in four steps|Verb;Did you want to?|{hear};kendiliğinden|{listen (to)};isteyerek|{overhear};istemeden, başkasının sözünü|{eavesdrop (on)};gizlice, bilerek
+anlat: Üç ölçüyü ışığa da uygula: süre ({flash} – {glow}), güç ({twinkle} – {glare}), duygu ({glow} sıcak, {glare} düşmanca). {glare} hem ışık hem bakıştır: {She glared at me.} (Bana ters ters baktı.)
+yanlis: {I listened a noise outside.}|{I heard a noise outside.}|Kendiliğinden: {hear}
+yanlis: {He was glancing at her for ten minutes.}|{He was staring at her for ten minutes.}|{glance} bir an sürer
+soz: glare (at) = ters ters bakmak
+soz: glow = yumuşak yumuşak parlamak
+soz: twinkle = göz kırpar gibi parlamak
+soz: overhear = kulak misafiri olmak
+soz: eavesdrop = gizlice dinlemek
+soz: pretend = -mış gibi yapmak
+soz: menu = menü
+soz: Don't look now. = Hemen bakma ama ...
+orn: The fire was still glowing in the dark. = Ateş karanlıkta hâlâ yumuşak yumuşak parlıyordu.
+orn: I overheard them talking about you. = Senden söz ettiklerini istemeden duydum.
+orn: She glared at the man who had pushed in. = Sıranın önüne geçen adama ters ters baktı.
+orn: City lights twinkled across the water. = Kentin ışıkları suyun öte yanında göz kırpıyordu.
+kon: Ines: Don't look now. = Hemen bakma ama ...
+kon: Hugh: I'm not looking. I'm glancing. = Bakmıyorum. Göz atıyorum.
+kon: Ines: You've been glancing for two minutes. That's staring. = İki dakikadır göz atıyorsun. Ona gözünü dikmek denir.
+kon: Hugh: I'm gazing at the cakes behind her. = Arkasındaki pastalara dalmışım.
+kon: Ines: She thinks you're gazing at her. = Kadın ona daldığını sanıyor.
+kon: Hugh: Now she's glaring at me. = Şimdi bana ters ters bakıyor.
+kon: Ines: Peer at the menu. Pretend you've lost your glasses. = Gözünü kısıp menüye bak. Gözlüğünü yitirmiş gibi yap.
+kon: Hugh: I have lost my glasses. Is that a cake or a hat? = Gerçekten yitirdim. Şu pasta mı, şapka mı?
+[dene]
+sec|{I ___ them talking on the bus.} (istemeden)|{overheard}|{listened};{eavesdropped};{glared}|kulak misafiri
+sec|Kadın neden ters ters baktı?|Kendisine bakıldığını sandı.|Pastası çalındı.;Hugh bağırdı.;Işık söndü.|{glare}
+[test]
+esle|Işığı özelliğiyle eşleştir.|{flash}=bir an, güçlü;{glow}=yumuşak ve sürekli;{twinkle}=göz kırpar gibi;{glare}=göz alan||Beş ışık
+sirala|“Senden söz ettiklerini istemeden duydum.”|{I overheard them talking about you.}|{listened}|{overhear} + kişi + {-ing}
+sec|Hangisi gizli ve bilerek yapılır?|{eavesdrop}|{hear};{overhear};{listen}|kapı dinlemek
+
+@ 2
+tablo: One message, three coats|Coat;Sentence|günlük;{Sorry, can't make it.}|nötr;{I'm afraid I can't come.}|resmî;{I regret to inform you that I am unable to attend.}
+tablo: Signals of register|Informal;Formal|{kids};{children}|{What's up?};{How may I help you?}|{Thanks a lot!};{I am most grateful.}|{but};{however}|{lots of};{a great deal of}
+anlat: {I'm afraid} korku değil, kibar üzüntüdür: “Ne yazık ki”. {I regret to inform you} ise mektupta kötü haberin zilidir: Bu sözle başlayan mektubun ardından güzel şey gelmez!
+yanlis: {I regret informing you that we are closed.}|{I regret to inform you that we are closed.}|Kötü haberde {to}
+yanlis: {Dear Sir, what's up?}|{Dear Sir, I am writing to ask about ...}|Basamaklar karışmaz
+soz: I'm afraid ... = ne yazık ki ...
+soz: regret to inform = üzülerek bildirmek
+soz: unable = -emeyen, yapamaz durumda
+soz: attend = katılmak
+soz: hereby = işbu belgeyle, bununla (resmî)
+soz: in writing = yazılı olarak
+soz: What's up? = Ne var ne yok?
+soz: lawyer = avukat
+orn: I'm afraid the manager is busy. = Ne yazık ki müdür meşgul.
+orn: She was unable to attend the meeting. = Toplantıya katılamadı.
+orn: Could I have that in writing? = Bunu yazılı alabilir miyim?
+orn: I am writing to thank you for your help. = Yardımınız için teşekkür etmek üzere yazıyorum.
+kon: Zara: Dad, can I have a biscuit? = Baba, bisküvi alabilir miyim?
+kon: Dad: I would be grateful if you could put your request in writing. = Talebinizi yazılı olarak iletirseniz minnettar olurum.
+kon: Zara: Dad! = Baba!
+kon: Dad: Sorry. Hard day at work. What's up? = Özür dilerim. İşte zor bir gündü. Ne var ne yok?
+kon: Zara: I hereby request one biscuit. = İşbu sözle bir adet bisküvi talep ediyorum.
+kon: Dad: Your request has been received. A decision will be made after dinner. = Talebiniz alınmıştır. Karar yemekten sonra verilecektir.
+kon: Zara: I regret to inform you that it has already been eaten. = Üzülerek bildiririm ki bisküvi yenmiş bulunmaktadır.
+kon: Dad: ... You'll make a wonderful lawyer. = ... Senden harika bir avukat olur.
+[dene]
+sec|{I'm afraid we're closed.} ne demektir?|Ne yazık ki kapalıyız.|Kapanmaktan korkuyoruz.;Kapatmak üzereyiz.;Hiç kapanmayız.|kibar üzüntü
+sec|Zara resmî dili neden kullandı?|Babasının oyununa katılmak için|Kızgın olduğu için;Avukat olduğu için;Okulda öğrendiği için|basamak şakası
+[test]
+esle|Günlük sözü resmî olanla eşleştir.|{lots of}={a great deal of};{but}={however};{come}={attend};{can't}={be unable to}||Basamaklar
+sirala|“Bunu yazılı alabilir miyim?”|{Could I have that in writing?}|{written}|{in writing}
+sec|Hangisi en resmîdir?|{I regret to inform you ...}|{Sorry, but ...};{I'm afraid ...};{No way!}|mektup dili
+
+@ 3
+tablo: Walk, but how?|Verb;Inside it|{stride};uzun, güvenli adımlarla|{creep};yavaş ve sessizce|{dash};bir anda koşarak|{plod};ağır, yorgun, isteksiz|{shuffle};ayağını sürüyerek
+tablo: What follows the reporting verb?|Verb;Pattern|{admit, deny};{+ -ing}|{claim, offer};{+ to}|{insist};{on + -ing}|{point out};{that + clause}
+anlat: Fiilin ardından geleni de öğren: {He denied taking it.} (Aldığını yadsıdı.) {He claimed to be a doctor.} (Hekim olduğunu ileri sürdü.) {She insisted on paying.} (Ödemekte ısrar etti.) Kalıbı bilmeyen, doğru fiili bile yanlış söyler.
+yanlis: {He denied to take the key.}|{He denied taking the key.}|{deny} + {-ing}
+yanlis: {She insisted to pay.}|{She insisted on paying.}|{insist on} + {-ing}
+soz: stride = uzun adımlarla yürümek
+soz: creep – crept – crept = sessizce süzülmek
+soz: dash = fırlamak, koşturmak
+soz: plod = ağır ağır, yorgun yürümek
+soz: deny = yadsımak, inkâr etmek
+soz: director = yönetmen; müdür
+soz: part = rol; parça
+orn: He strode into the office and sat down. = Uzun adımlarla büroya girip oturdu.
+orn: We crept past the sleeping dog. = Uyuyan köpeğin yanından sessizce süzüldük.
+orn: She denied breaking the vase. = Vazoyu kırdığını yadsıdı.
+orn: I must dash, my train's at six! = Uçmam gerek, trenim altıda!
+kon: Director: Walk to the door, please. = Kapıya yürü lütfen.
+kon: Actor: How? = Nasıl?
+kon: Director: Just walk! = Yürü işte!
+kon: Actor: Do I stride? Do I creep? Am I guilty? = Uzun adımlarla mı? Sessizce mi? Suçlu muyum?
+kon: Director: You're late for work. = İşe geç kaldın.
+kon: Actor: Then I dash! = O zaman fırlarım!
+kon: Director: But you hate your job. = Ama işinden nefret ediyorsun.
+kon: Actor: Ah. I plod. = Ha. Ayaklarım geri geri gider.
+kon: Director: And your shoes are new. = Ayakkabıların da yeni.
+kon: Actor: I limp. What a wonderful part! = Topallarım. Ne harika bir rol!
+[dene]
+sec|{She insisted on ___ for everybody.}|{paying}|{pay};{to pay};{paid}|{on} + {-ing}
+sec|Yorgun ve isteksiz biri nasıl yürür?|{plods}|{strides};{dashes};{creeps}|ağır ağır
+[test]
+esle|Fiili içindeki zarfla eşleştir.|{stride}={with long steps};{creep}={very quietly};{dash}={very fast};{shuffle}={without lifting your feet}||Güçlü fiiller
+sirala|“Vazoyu kırdığını yadsıdı.” (kadın)|{She denied breaking the vase.}|{break}|{deny} + {-ing}
+sec|{He claimed ___ a doctor.}|{to be}|{being};{be};{that being}|{claim to}
+
+@ 4
+tablo: When you forget the word|Need;Phrase|aile;{It's a kind of tool.}|malzeme;{It's made of metal.}|iş;{It's used for opening things.}|benzeyiş;{It's a bit like a fork.}|yardım;{What's it called again?}
+anlat: Sözcüğü unutmak suç değil, susmak kayıptır! Bu beş kalıpla ana dilinde bile yaşarsın. Uzmanlar buna dolanma ({paraphrase}) der: köprü yoksa ırmağın çevresinden dolaş.
+yanlis: {It's made from metal and used for open bottles.}|{It's made of metal and used for opening bottles.}|{used for} + {-ing}
+soz: be made of = -den yapılmış olmak
+soz: be used for = için kullanılmak
+soz: tool = alet
+soz: metal = metal
+soz: screwdriver = tornavida
+soz: spanner = somun anahtarı
+soz: tap = musluk
+soz: What's it called again? = Adı neydi, neydi?
+orn: This bag is made of old newspapers. = Bu çanta eski gazetelerden yapılmış.
+orn: What's this button used for? = Bu düğme ne işe yarıyor?
+orn: It's a bit like a spoon, but flat. = Biraz kaşık gibi ama düz.
+orn: It's a sort of soup with nuts in it. = İçinde ceviz olan bir tür çorba.
+kon: Customer: I need a thing for ... a thing. = Bana bir şey için ... bir şey gerek.
+kon: Assistant: Could you be more precise? = Biraz daha açık olabilir misiniz?
+kon: Customer: It's long, it's made of metal, and you turn it. = Uzun, metalden, bir de çeviriyorsun.
+kon: Assistant: A screwdriver? = Tornavida mı?
+kon: Customer: No. Water comes out when it's broken. = Hayır. Bozulunca su akıyor.
+kon: Assistant: A tap? = Musluk?
+kon: Customer: No, the thing that opens the thing that holds the tap! = Hayır, musluğu tutan şeyi açan şey!
+kon: Assistant: A spanner! = Somun anahtarı!
+kon: Customer: That's it! What's it called again? = İşte o! Adı neydi, neydi?
+kon: Assistant: ... I'll write it on your hand. = ... Elinize yazayım.
+[dene]
+sec|{This key is used ___ the garage.}|{for opening}|{to opening};{for open};{of opening}|{used for} + {-ing}
+sec|Köprü yoksa ne yaparsın? (benzetmeye göre)|çevresinden dolaşırım|susarım;geri dönerim;yüzerim|{paraphrase}
+[test]
+esle|Gereksinimi kalıbıyla eşleştir.|malzeme={It's made of ...};iş={It's used for ...};benzeyiş={It's a bit like ...};aile={It's a kind of ...}||Tanım
+sirala|“Bu düğme ne işe yarıyor?”|{What is this button used for?}|{use}|{used for}
+sec|{a flat round thing you cook with} nedir?|{a pan}|{a fork};{a tap};{an oven glove}|tava
+
+@ 5
+tablo: Who is in the dictionary?|In;Out|{famous writers};{the six helpers}|{42,773 words};{kitchen words}
+anlat: Altı yardımcıdan biri konuşsaydı? Bu sesi biz düşledik; ders için yazıldı:
+oku: My name doesn't matter. I was one of the six who copied. = Adım önemli değil. Kopyalayan altı kişiden biriydim.
+oku: By the third winter there were slips of paper in our pockets, in our soup and in our dreams. = Üçüncü kış geldiğinde ceplerimizde, çorbamızda ve düşlerimizde kâğıt fişler vardı.
+oku: One evening I copied a sentence about bread, and I could smell it. We were not well paid. = Bir akşam ekmek üzerine bir tümce yazdım, kokusunu duyabiliyordum. İyi para almıyorduk.
+oku: Then I began to keep a slip of my own. I wrote on it a word my mother used for the last light of the day. = Sonra kendime ait bir fiş tutmaya başladım. Üstüne, annemin günün son ışığı için kullandığı bir sözcüğü yazdım.
+oku: When the great book came out, I looked for it. It wasn't there. = Büyük kitap çıkınca onu aradım. Yoktu.
+oku: Dictionaries are full of the words of famous men. The others live in kitchens. = Sözlükler ünlü adamların sözcükleriyle doludur. Ötekiler mutfaklarda yaşar.
+oku: I still have that slip. If you ever need a word for the last light of the day, come and see me. = O fiş hâlâ bende. Bir gün, günün son ışığı için bir sözcük gerekirse gel, beni gör.
+soz: matter = önemli olmak; konu
+soz: copy = kopyalamak, temize çekmek
+soz: slip (of paper) = kâğıt parçası, fiş
+soz: of my own = kendime ait
+soz: well paid = iyi ücretli
+soz: ever = hiç, bir gün
+soz: smell = kokusunu almak
+yanlis: {I want a room of mine own.}|{I want a room of my own.}|{of my own}
+yanlis: {It doesn't matters.}|{It doesn't matter.}|{doesn't} + yalın
+orn: It doesn't matter who wins. = Kimin kazandığı önemli değil.
+orn: She has a garden of her own. = Kendine ait bir bahçesi var.
+orn: If you're ever in Izmir, call me. = Bir gün İzmirʼe gelirsen beni ara.
+[dene]
+sec|{We were not well paid.} tümcesi ekmek kokusuna ne ekler?|Açlığı sezdirir.|Zenginliği gösterir.;Yemeği över.;İşi kolaylaştırır.|örtük anlatım
+sec|{The others live in kitchens.} hangi sözcükler?|yazıya geçmemiş ev sözcükleri|yemek adları;yabancı sözcükler;yanlış yazılanlar|{kitchen words}
+[test]
+sirala|“Kimin kazandığı önemli değil.”|{It does not matter who wins.}|{important}|{matter}
+sec|Yardımcının fişi neden değerli?|Annesinin sözünü yaşatıyor.|Para ediyor.;Kitapta var.;Ünlü biri yazdı.|çıkarım
+dinle|{She has a garden of her own.}|Kendine ait bir bahçesi var.|Bahçesini sattı.;Bahçede yalnız.;Onun bahçesi kapalı.|{of her own}
+
+@ 6
+tablo: How many jobs can RUN do?|Example;Türkçe|{run a race};yarış koşmak|{run a shop};dükkân işletmek|{The tap is running.};Musluk akıyor.|{My nose is running.};Burnum akıyor.|{run for mayor};başkanlığa aday olmak|{Time is running out.};Süre doluyor.
+anlat: Küçük ve sık kullanılan sözcükler en zor olanlardır: {run, set, get, take, put}. Anlamı tek başına değil, arkadaşıyla gelir. Defterine “{run} = koşmak” değil, {run a shop, run late} diye yaz!
+yanlis: {My father runs in a restaurant.} (işletiyor)|{My father runs a restaurant.}|İşletmek: {run} + nesne
+soz: run a shop = dükkân işletmek
+soz: run for = -e aday olmak
+soz: run out = tükenmek
+soz: run late = gecikmek
+soz: meaning = anlam
+soz: count = saymak
+soz: noun – verb = ad – fiil
+orn: She runs a small hotel by the sea. = Deniz kıyısında küçük bir otel işletiyor.
+orn: Sorry, I'm running late. = Özür dilerim, gecikiyorum.
+orn: Who left the tap running? = Musluğu kim açık bıraktı?
+orn: Hurry up, time is running out! = Acele et, süre doluyor!
+kultur: Büyük Oxford sözlüğünde en çok anlamı olan sözcük hangisi dersin? Üç harfli {run}! Sözlükçü Peter Gilliver yalnız fiil olarak 645 ayrı anlam saydı; bu iş dokuz ay sürdü. 1928ʼdeki ilk baskıda birinci {set}ʼti. Makineler çağında dünya “koşmaya” başlayınca {run} öne geçti!
+kon: Nora: What are you working on? = Ne üzerinde çalışıyorsun?
+kon: Felix: “Run”. = {“Run”}.
+kon: Nora: Still? You started in spring! = Hâlâ mı? İlkbaharda başlamıştın!
+kon: Felix: Noses run, rivers run, people run shops, and time runs out. = Burunlar akar, ırmaklar akar, insanlar dükkân işletir, süre dolar.
+kon: Nora: And you? = Ya sen?
+kon: Felix: I'm running late. = Ben gecikiyorum.
+kon: Nora: Is that one of the six hundred and forty-five? = Bu da altı yüz kırk beşin içinde mi?
+kon: Felix: ... Let me check. Come back in a week. = ... Bir bakayım. Bir hafta sonra gel.
+[dene]
+sec|{She runs a bakery.} ne demektir?|Fırın işletiyor.|Fırına koşuyor.;Fırından kaçıyor.;Fırında yarışıyor.|{run} + işyeri
+sec|1928ʼde en çok anlamı olan sözcük hangisiydi?|{set}|{run};{get};{nice}|sonra {run} geçti
+[test]
+esle|Kullanımı anlamıyla eşleştir.|{run a shop}=işletmek;{run out}=tükenmek;{run late}=gecikmek;{run for mayor}=aday olmak||{RUN}
+sirala|“Musluğu kim açık bıraktı?”|{Who left the tap running?}|{run}|{leave ... -ing}
+sec|Sözcüğü nasıl not etmeli?|arkadaşlarıyla birlikte|yalnız tek anlamıyla;yalnız harf sırasıyla;resmini çizerek|{run a shop, run late}
+
+@ 7|Konuşma|Sell me a word
+anlat: Bir dakikada bir sözcük satacaksın! Önce satıcıyı dinle ve oku. Üç satış nedeninden hangisi seni kandırdı? (ders için yazıldı)
+oku: Ladies and gentlemen, I'd like to sell you a word. It's second-hand, but in perfect condition. = Bayanlar baylar, size bir sözcük satmak istiyorum. İkinci el ama kusursuz durumda.
+oku: The word is “apricity”. It means the warmth of the sun in winter. = Sözcük {“apricity”}. Kışın güneşin verdiği sıcaklık demek.
+oku: You know the feeling. It's January, your hands are cold, and suddenly your face is warm. = O duyguyu bilirsiniz. Ocak ayıdır, elleriniz soğuktur ve birden yüzünüz ısınır.
+oku: For that moment English once had a word. It appeared in a dictionary in 1623, and then almost nobody used it. = İngilizcenin o an için bir zamanlar bir sözcüğü vardı. 1623ʼte bir sözlükte göründü, sonra onu neredeyse kimse kullanmadı.
+oku: Why should you buy it? First, it's beautiful. Second, it's useful from November to March. = Neden almalısınız? Birincisi, güzel. İkincisi, kasımdan marta kadar işe yarar.
+oku: Third, if you have a word for something, you notice it more often. = Üçüncüsü, bir şeyin adı varsa onu daha sık fark edersiniz.
+oku: The price? Use it once this week. Thank you. = Fiyatı mı? Bu hafta bir kez kullanın. Teşekkür ederim.
+soz: second-hand = ikinci el
+soz: condition = durum; koşul
+soz: warmth = sıcaklık
+soz: once = bir kez; bir zamanlar
+soz: useful = yararlı
+soz: notice = fark etmek
+soz: appear = görünmek, ortaya çıkmak
+soz: price = fiyat
+tablo: The salesman's plan|Step;Phrase|çengel;{I'd like to sell you a word.}|tanım;{It means ...}|duygu;{You know the feeling.}|geçmişi;{It appeared in ...}|üç neden;{First, second, third}|çağrı;{Use it once this week.}
+anlat: Üçlü kural: İnsan belleği üçü sever. İki neden az, dört neden liste gibi gelir. Üçüncüyü en güçlü olana ayır ve öncesinde kısacık dur.
+yanlis: {It is useful since November to March.}|{It is useful from November to March.}|{from ... to ...}
+yanlis: {I'd like sell you a word.}|{I'd like to sell you a word.}|{would like to}
+orn: The bike is second-hand, but it's in good condition. = Bisiklet ikinci el ama iyi durumda.
+orn: Did you notice the new sign? = Yeni levhayı fark ettin mi?
+anlat: Konuşma görevi: Bir sözcük seç (Türkçeden de olabilir: “yakamoz”, “gurbet”, “imece”) ve İngilizce bir dakikada sat. Altı adımı kullan. Fiyatını da sen koy!
+[dene]
+sec|{apricity} ne demekti?|kışın güneş sıcaklığı|kayısı reçeli;ikinci el eşya;nisan yağmuru|{warmth of the sun in winter}
+sec|Üçüncü neden neden en güçlüsü?|Adı olan şeyi daha çok görürüz.|En ucuzudur.;En kısasıdır.;Sözcük çok yenidir.|{you notice it more often}
+dinle|{Use it once this week.}|Bu hafta bir kez kullanın.|Bu hafta kullanmayın.;Haftada bir yıkayın.;Bir hafta bekleyin.|{once}
+sirala|“Yeni levhayı fark ettin mi?”|{Did you notice the new sign?}|{noticed}|{did} + yalın
+yaz|“Yararlı” sözcüğünü İngilizce yaz.|{useful}||{use} + {ful}
+[test]
+sec|{in perfect condition} ne demektir?|kusursuz durumda|kusurlu;pahalı;çok eski|ikinci el eşya
+esle|Adımı kalıbıyla eşleştir.|çengel={I'd like to sell you a word.};duygu={You know the feeling.};geçmiş={It appeared in 1623.};çağrı={Use it once this week.}||Satış
+dinle|{It's second-hand, but in good condition.}|İkinci el ama iyi durumda.|İki eli de iyi durumda.;Yeni ama bozuk.;İkincisi daha iyi.|{second-hand}
+sirala|“Kasımdan marta kadar işe yarar.”|{It is useful from November to March.}|{since}|{from ... to}
+yaz|“Fiyat” sözcüğünü İngilizce yaz.|{price}||{p-r-i-c-e}
+sec|{once} burada hangi anlamdadır: {English once had a word}?|bir zamanlar|bir kez;hemen;-ince|geçmişte
+sec|Neden dört değil üç neden?|Akılda en iyi üçü kalır.|Kural zorunludur.;Süre bitmiştir.;Dört yanlıştır.|üçlü kural
+sec|{You know the feeling.} ne işe yarar?|Dinleyeni duyguya ortak eder.|Konuyu bitirir.;Fiyatı söyler.;Özür diler.|ortaklık
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özeti oku. Sonra bugünkü havayı üç tonda yaz: arkadaşına, gazeteye, bir şiire.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Ters bakmak;{glare at}|Kulak misafiri;{overhear}|Ne yazık ki;{I'm afraid ...}|Yadsımak;{deny -ing}|-den yapılmış;{made of}|Kendime ait;{of my own}|İşletmek;{run a shop}
+anlat: Çeviri tuzağı: “Bakmak” dört arkadaşla gezer. Resme bakmak {look at}, çocuğa bakmak {look after}, sözcüğe (sözlükte) bakmak {look up}, anahtara bakmak (aramak) {look for}. Edatı değiştir, çocuğu sözlükte ararsın!
+yanlis: “Bebeğe kim bakıyor?” = {Who looks at the baby?}|“Bebeğe kim bakıyor?” = {Who looks after the baby?}|bakım: {look after}
+orn: My neighbour looks after our cat. = Komşum kedimize bakıyor.
+orn: Look it up in the dictionary. = Sözlükte bak.
+orn: There was a thin, silver rain. = İnce, gümüş gibi bir yağmur vardı.
+oku: The third box = Üçüncü kutu
+oku: The clerk at the weather office had a form with two boxes: GOOD and BAD. = Hava dairesindeki memurun iki kutulu bir formu vardı: İYİ ve KÖTÜ.
+oku: On Monday there was a thin, silver rain that made the whole town whisper. He looked at the two boxes for a long time. = Pazartesi günü bütün kenti fısıldatan ince, gümüş gibi bir yağmur vardı. İki kutuya uzun uzun baktı.
+oku: Then he drew a third box and wrote “silver”. His boss called him in. = Sonra üçüncü bir kutu çizip “gümüş” yazdı. Müdürü onu çağırdı.
+oku: “There is no such weather,” said the boss. “Open the window, sir,” said the clerk. = “Böyle bir hava yok,” dedi müdür. “Pencereyi açın efendim,” dedi memur.
+oku: By summer the form had forty boxes. People read the weather aloud at breakfast. = Yaza doğru formda kırk kutu vardı. İnsanlar kahvaltıda havayı yüksek sesle okuyordu.
+oku: Then a new boss arrived and brought back the old form. GOOD. BAD. = Sonra yeni bir müdür geldi ve eski formu geri getirdi. İYİ. KÖTÜ.
+oku: That evening, all over the town, people opened their windows and wrote the missing word on the glass. = O akşam kentin her yerinde insanlar pencerelerini açtı ve eksik sözcüğü cama yazdı.
+soz: clerk = memur
+soz: form = form, belge
+soz: such = böyle
+soz: aloud = yüksek sesle
+soz: missing = eksik, kayıp
+soz: all over = her yerinde
+soz: silver = gümüş; gümüş rengi
+anlat: Yazma görevi: Sen o akşam camına hangi sözcüğü yazardın? O havayı adını söylemeden beş tümceyle anlat.
+[dene]
+sec|Öykünün düşüncesi nedir?|Sözcük azalınca dünya küçülür.|Hava hep kötüdür.;Formlar kısa olmalıdır.;Memurlar çok çalışır.|ton
+sec|“Sözcüğe sözlükte bak.” hangisidir?|{Look it up.}|{Look after it.};{Look at it.};{Look for it.}|{look up}
+sirala|“Komşum kedimize bakıyor.”|{My neighbour looks after our cat.}|{at}|{look after}
+yaz|“Eksik, kayıp” sözcüğünü İngilizce yaz.|{missing}||{miss} + {ing}
+dinle|{There is no such weather.}|Böyle bir hava yok.|Hava çok güzel.;Bugün hava yağmurlu.;Havaya güvenilmez.|{such}
+[test]
+sec|İnsanlar camlara neden yazdı?|Yitirdikleri tonları geri istediler.|Camlar kirliydi.;Yeni müdür istedi.;Kâğıt bitmişti.|sessiz karşı çıkış
+sirala|“Toplantıya katılamadı.” (kadın)|{She was unable to attend the meeting.}|{can't}|{be unable to}
+dinle|{Who left the tap running?}|Musluğu kim açık bıraktı?|Musluğu kim onardı?;Kim koşarak geldi?;Musluk nerede?|{running}
+sec|Boşluğa ne gelir? {He admitted ___ the letter.}|{reading}|{to read};{read};{of read}|{admit} + {-ing}
+yaz|“Memur” sözcüğünü İngilizce yaz.|{clerk}||{c-l-e-r-k}
+sec|{She strode in.} nasıl girdi?|kendinden emin, uzun adımlarla|sürünerek;topallayarak;sessizce|{stride – strode}
+esle|İki yarıyı birleştir.|{look after}={the baby};{look up}={a word};{look for}={my keys};{look at}={the picture}||{LOOK}
+sec|{made that town whisper} hangi sanattır?|kişileştirme|abartısız bilgi;soru;benzetme ({like})|kent fısıldar
+
+@@
+sec|{I'm afraid I can't help you.} nasıl bir tondur?|kibar üzüntü|korku;öfke;sevinç|ne yazık ki
+dinle|{She denied breaking the vase.}|Vazoyu kırdığını yadsıdı.|Vazoyu kırmak istedi.;Vazoyu kırdığını itiraf etti.;Vazoyu onardı.|{deny}
+sirala|“Kendime ait bir oda istiyorum.”|{I want a room of my own.}|{mine}|{of my own}
+sec|{What's it used ___?}|{for}|{of};{to};{with}|ne işe yarar
+yaz|“Ters ters bakmak” fiilini İngilizce yaz.|{glare}||{g-l-a-r-e}

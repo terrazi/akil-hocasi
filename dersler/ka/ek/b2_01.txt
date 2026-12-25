@@ -1,0 +1,290 @@
+@ 1
+tablo: Yürümenin tonları|Gürcüce;Türkçe|{მიდის};gidiyor (nötr)|{მიაბიჯებს};adım adım, kararlı yürüyor|{სეირნობს};geziniyor|{მიიპარება};sezdirmeden sokuluyor|{დაეხეტება};başıboş dolaşıyor
+tablo: Kendiliğinden mi, isteyerek mi?|Kendiliğinden;İsteyerek|{ხედავს};{უყურებს}|{ესმის};{უსმენს}|{ახსოვს};{იხსენებს}|{თვალი მოჰკრა};{დააკვირდა}
+anlat: Aynı üç soruyu yürümeye de sor: İstemli mi, ne kadar sürüyor, hangi tutumla? {სეირნობს} derken acele yoktur, {მიიპარება} derken gizli bir niyet vardır. Fiil seçmek, kişiye yüz çizmektir.
+yanlis: {ყოველ საღამოს ტელევიზორს ვხედავ.}|{ყოველ საღამოს ტელევიზორს ვუყურებ.}|İsteyerek, süreyle: {ვუყურებ}
+yanlis: {მე მუსიკას მესმის.}|{მე მუსიკა მესმის.}|{მესმის}: duyulan şey yalın
+soz: მიაბიჯებს = adım adım yürüyor
+soz: მიიპარება = sezdirmeden sokuluyor
+soz: დაეხეტება = başıboş dolaşıyor
+soz: დააკვირდა = dikkatle gözlemledi
+soz: მოწმე = tanık
+soz: ვიტრინა = vitrin
+soz: თვალი მოაშორა = gözünü ayırdı
+soz: ეჭირა = elinde tutuyordu
+orn: კატა ჩიტისკენ მიიპარება. = Kedi sezdirmeden kuşa sokuluyor.
+orn: ჯარისკაცები ქუჩაში მიაბიჯებენ. = Askerler sokakta adım adım yürüyor.
+orn: კარგად დააკვირდი და მერე დაწერე. = İyi gözlemle, sonra yaz.
+orn: თვალი ვერ მოვაშორე ამ სურათს. = Bu resimden gözümü alamadım.
+kon: დეტექტივი: დაინახეთ ქურდი? = Hırsızı gördünüz mü?
+kon: მოწმე: თვალი მოვკარი. = Gözüme çarptı.
+kon: დეტექტივი: კარგად დააკვირდით? = İyice gözlemlediniz mi?
+kon: მოწმე: არა, ნამცხვარს ვუყურებდი. = Hayır, pastaya bakıyordum.
+kon: დეტექტივი: ნამცხვარს?! = Pastaya mı?!
+kon: მოწმე: ვიტრინაში იდო. დიდი, შოკოლადის. = Vitrinde duruyordu. Büyük, çikolatalı.
+kon: დეტექტივი: და ქურდი? = Ya hırsız?
+kon: მოწმე: ხელში ის ნამცხვარი ეჭირა. = Elinde o pasta vardı.
+kon: დეტექტივი: მაშ, თვალი არ მოგიშორებიათ! = Demek gözünüzü hiç ayırmamışsınız!
+kon: მოწმე: ნამცხვრისთვის – არა. = Pastadan, hayır.
+[dene]
+sec|Gizlice yaklaşan kişi için hangisi uygundur?|{მიიპარება}|{მიაბიჯებს};{სეირნობს};{ყვირის}|sezdirmeden
+sec|Tanık neye {დააკვირდა}?|pastaya|hırsıza;vitrine;dedektife|gözünü ayırmadı
+[test]
+esle|Kendiliğinden olanı isteyerek yapılanla eşleştir.|{ხედავს}={უყურებს};{ესმის}={უსმენს};{ახსოვს}={იხსენებს};{თვალი მოჰკრა}={დააკვირდა}||İstem
+sirala|“Kedi sezdirmeden kuşa sokuluyor.”|{კატა ჩიტისკენ მიიპარება.}|{სეირნობს}|{მიიპარება}
+sec|{დაეხეტება} fiili hangi tutumu taşır?|amaçsızlık|kararlılık;gizlilik;tören havası|başıboş
+
+@ 2
+tablo: Bir rica, üç giysi|Kime?;Nasıl?|kardeşe;{მომეცი, რა!}|tanımadığına;{მომეცით, გთხოვთ.}|dilekçede;{გთხოვთ, გადმომცეთ ...}
+tablo: Sokaktan yazıya|Sokakta;Yazıda|{კაი};{კარგი}|{მაგარია!};{შესანიშნავია!}|{რავი};{არ ვიცი}|{მინდა};{მსურს}
+anlat: Üslup yalnız sözcükte değil, uzunluktadır da. Gürcücede (Türkçede olduğu gibi) söz uzadıkça uzaklık ve saygı artar: {მომეცი} – {მომეცით, თუ შეიძლება} – {ხომ ვერ მომცემდით?} (Acaba verebilir miydiniz?)
+yanlis: Dilekçede: {ძაან მინდა სწავლა.}|Dilekçede: {მეტად მსურს სწავლა.}|Resmî basamak: {მეტად, მსურს}
+soz: მსურს = dilerim, istiyorum (resmî)
+soz: შესანიშნავი = harika, olağanüstü
+soz: მაგარი = sert; (sokakta) harika
+soz: რავი = ne bileyim (sokakta)
+soz: შეფასება = değerlendirme
+soz: მოსაწყენი = sıkıcı
+soz: მივხვდი = anladım, kavradım
+soz: ძმაო = kardeşim (seslenme)
+orn: ხომ ვერ მომცემდით კალამს? = Acaba bana kalem verebilir miydiniz?
+orn: მსურს, გავიგო თქვენი აზრი. = Görüşünüzü öğrenmek dilerim.
+orn: რავი, ალბათ ხვალ. = Ne bileyim, herhâlde yarın.
+orn: შესანიშნავი იდეაა! = Harika bir düşünce!
+kon: გიო: ძმაო, ხვალ გაკვეთილი მაგრად მოსაწყენი იქნება! = Kardeşim, yarınki ders feci sıkıcı olacak!
+kon: მასწავლებელი: პატივცემულო გიორგი, გმადლობთ შეფასებისთვის. = Sayın Giorgi, değerlendirmeniz için teşekkürler.
+kon: გიო: ვაი! ბოდიში, ქალბატონო ლია! ეს მეგობრისთვის იყო! = Eyvah! Özür dilerim Lia Hanım! Bu arkadaşım içindi!
+kon: მასწავლებელი: მივხვდი. „ძმაო“ იშვიათად მეძახიან. = Anladım. Bana seyrek “kardeşim” derler.
+kon: გიო: გაკვეთილი, რა თქმა უნდა, მეტად საინტერესო იქნება! = Ders elbette son derece ilginç olacak!
+kon: მასწავლებელი: „მეტად“? კარგი სიტყვაა. = {„მეტად“} mı? Güzel sözcük.
+kon: გიო: დიდი მადლობა! = Çok teşekkürler!
+kon: მასწავლებელი: ხვალ დაფასთან გვიამბობ მასზე, ძმაო. = Yarın tahtada bize onu anlatırsın, kardeşim.
+[dene]
+sec|Dilekçeye hangisi yakışır?|{მსურს}|{რავი};{კაი};{ძაან}|resmî
+sec|Öğretmenin son sözü neden güldürür?|Sokak sözünü bilerek kullanıyor.|Giorgiʼyi tanımıyor.;Dersi iptal ediyor.;Kızıp bağırıyor.|basamağı bozdu
+[test]
+esle|Sokak sözünü yazı diline çevir.|{კაი}={კარგი};{მაგარია}={შესანიშნავია};{რავი}={არ ვიცი};{ძაან}={ძალიან}||Üslup
+sirala|“Görüşünüzü öğrenmek dilerim.”|{მსურს, გავიგო თქვენი აზრი.}|{მინდოდა}|{მსურს} + istek
+sec|En kibar rica hangisidir?|{ხომ ვერ მომცემდით?}|{მომეცი!};{მომეცი, რა!};{მომეცით!}|uzadıkça saygı artar
+
+@ 3
+tablo: “Dedi” yerine|Fiil;Tonu|{დაამატა};ekledi|{იხუმრა};şaka yaptı|{დაიჩივლა};yakındı|{აღიარა};itiraf etti|{დაიფიცა};yemin etti|{შესთავაზა};önerdi
+tablo: Ses şiddeti merdiveni|Basamak;Fiil|1;{დუმს}|2;{ჩურჩულებს}|3;{ლაპარაკობს}|4;{იძახის}|5;{ყვირის}
+anlat: Ama dikkat: Her satıra süslü fiil koyarsan okur yorulur. Usta yazarlar çoğu kez yalın {თქვა} ile yetinir; özel fiili, ton gerçekten değiştiğinde kullanır.
+yanlis: {მე ბავშვობას მახსოვს.}|{მე ბავშვობა მახსოვს.}|{მახსოვს}: anımsanan yalın
+yanlis: {ბაბუა ყველაფერი ახსოვს.}|{ბაბუას ყველაფერი ახსოვს.}|Anımsayan {-ს} alır
+soz: დაამატა = ekledi
+soz: იხუმრა = şaka yaptı
+soz: დაიჩივლა = yakındı, sızlandı
+soz: აღიარა = itiraf etti; tanıdı
+soz: დაიფიცა = yemin etti
+soz: იძახის = sesleniyor
+soz: რედაქტორი = editör
+soz: ცხრაჯერ = dokuz kez
+orn: „მე გავტეხე“, აღიარა ბიჭმა. = “Ben kırdım,” diye itiraf etti oğlan.
+orn: „ძალიან ცივა“, დაიჩივლა ბებიამ. = “Çok soğuk,” diye yakındı nine.
+orn: „და ერთი ჩაი“, დაამატა მან. = “Bir de çay,” diye ekledi.
+orn: ვინ იძახის ქუჩიდან? = Sokaktan kim sesleniyor?
+kon: რედაქტორი: ერთ გვერდზე „თქვა“ ცხრაჯერ წერია! = Tek sayfada {„თქვა“} dokuz kez yazılı!
+kon: ავტორი: შევცვლი. „გამარჯობა“, დაიფიცა მან. = Değiştiririm. “Merhaba,” diye yemin etti.
+kon: რედაქტორი: ვინ იფიცებს ასე?! = Kim böyle yemin eder?!
+kon: ავტორი: „გამარჯობა“, დაიჩივლა მან? = “Merhaba,” diye yakındı?
+kon: რედაქტორი: არა! = Hayır!
+kon: ავტორი: „გამარჯობა“, იყვირა მან? = “Merhaba,” diye bağırdı?
+kon: რედაქტორი: ისინი ბიბლიოთეკაში არიან! = Onlar kitaplıkta!
+kon: ავტორი: „გამარჯობა“, დაიჩურჩულა მან. = “Merhaba,” diye fısıldadı.
+kon: რედაქტორი: აი, ახლა მესმის. = İşte şimdi duyuyorum.
+[dene]
+sec|“‘Ben kırdım,’ diye ___.” boşluğuna ne gelir?|{აღიარა}|{შესთავაზა};{იხუმრა};{დაამატა}|itiraf
+sec|Yazar sonunda doğru fiili neye bakarak buldu?|sahnenin yerine|sözcüğün uzunluğuna;alfabeye;okurun yaşına|kitaplık
+[test]
+esle|Fiili tonuyla eşleştir.|{დაიჩივლა}=yakındı;{დაიფიცა}=yemin etti;{აღიარა}=itiraf etti;{შესთავაზა}=önerdi||“Dedi” yerine
+sirala|“Çok soğuk, diye yakındı nine.”|{ძალიან ცივა, დაიჩივლა ბებიამ.}|{ბებია}|yapan {-მ}
+sec|En alçak ses hangisidir?|{ჩურჩულებს}|{იძახის};{ლაპარაკობს};{ყვირის}|fısıltı
+
+@ 4
+tablo: Anımsamanın kalıpları|Kalıp;Türkçe|{თუ არ ვცდები};yanılmıyorsam|{ბუნდოვნად მახსოვს};bulanık anımsıyorum|{თვალწინ მიდგას};gözümün önünde|{ყურში ჩამესმის};kulağımda çınlıyor
+tablo: Beş duyu, beş tümce|Duyu;Örnek|koku;{ხახვის სუნი იდგა}|ses;{ზარი რეკავდა}|dokunuş;{ხელი თბილი ჰქონდა}|tat;{წყალი ტკბილი იყო}|görüntü;{კარი ლურჯი იყო}
+anlat: Bellek fotoğraf değil, her anlatışta yeniden çizilen bir resimdir. Bu yüzden {თუ არ ვცდები} demek zayıflık değil, dürüstlüktür.
+yanlis: {მე იმ დღეს მახსოვს.}|{მე ის დღე მახსოვს.}|Anımsanan gün yalın: {ის დღე}
+soz: თუ არ ვცდები = yanılmıyorsam
+soz: ბუნდოვნად = bulanık biçimde
+soz: თვალწინ = gözünün önünde
+soz: ჩამესმის = kulağıma geliyor
+soz: ბიძაშვილი = kuzen (amca, dayı çocuğu)
+soz: დაბადებული = doğmuş
+soz: ყვითელი = sarı
+soz: გეხურა = başındaydı (senin, şapka)
+orn: ბავშვობის სახლი თვალწინ მიდგას. = Çocukluğumun evi gözümün önünde.
+orn: ბებიას ხმა დღემდე ყურში ჩამესმის. = Ninemin sesi bugün bile kulağımda.
+orn: ბუნდოვნად მახსოვს, რომ თოვდა. = Kar yağdığını bulanık anımsıyorum.
+orn: თუ არ ვცდები, სამშაბათი იყო. = Yanılmıyorsam salıydı.
+kon: ქეთი: გახსოვს ის ზაფხული ზღვაზე? = Denizdeki o yazı anımsıyor musun?
+kon: ლაშა: თუ არ ვცდები, ტბა იყო. = Yanılmıyorsam göldü.
+kon: ქეთი: ზღვა! ტალღები თვალწინ მიდგას. = Deniz! Dalgalar gözümün önünde.
+kon: ლაშა: და შენ ყვითელი ქუდი გეხურა. = Senin başında da sarı bir şapka vardı.
+kon: ქეთი: ქუდი შენ გეხურა! = Şapka senin başındaydı!
+kon: ლაშა: მე? მე მაშინ დაბადებული არ ვიყავი! = Ben mi? Ben o zaman doğmamıştım!
+kon: ქეთი: მაშ, ვინ იდგა ჩემ გვერდით? = Peki yanımda duran kimdi?
+kon: ლაშა: ბიძაშვილი. მე სურათიდან მახსოვს. = Kuzenimiz. Ben fotoğraftan anımsıyorum.
+[dene]
+sec|Lashaʼnın “anısı” nereden geliyor?|bir fotoğraftan|kendi yaşadığından;düşünden;kitaptan|{სურათიდან მახსოვს}
+sec|“Yanılmıyorsam” hangisidir?|{თუ არ ვცდები}|{თვალწინ მიდგას};{არა უშავს};{ყურში ჩამესმის}|dürüst kuşku
+[test]
+esle|Duyuyu örneğiyle eşleştir.|koku={სუნი იდგა};ses={ზარი რეკავდა};dokunuş={ხელი თბილი ჰქონდა};görüntü={კარი ლურჯი იყო}||Duyular
+sirala|“Ninemin sesi kulağımda çınlıyor.”|{ბებიას ხმა ყურში ჩამესმის.}|{თვალწინ}|ses: {ყურში}
+sec|{ბუნდოვნად მახსოვს} neyi anlatır?|anının net olmadığını|anının çok yeni olduğunu;anının yalan olduğunu;anının yazıldığını|bulanık
+
+@ 5
+tablo: İki el, aynı gömlek|Kim?;Ne yapar?|{ძიძა};{კეცავს, შლის, ისევ კეცავს}|{დედა};{კეცავს და უკან დებს}
+anlat: Öykünün öbür ucunda kim vardı? Bahçe kapısındaki karaltı da konuşsun (ders için yazıldı):
+oku: ეტლი რომ წავიდა, ეზოში კიდევ დიდხანს ვიდექი. = Fayton gidince avluda uzun süre daha durdum.
+oku: ხელი არ დავუქნიე. რომ დამექნია, ჩამოხტებოდა. = El sallamadım. Sallasaydım atlayıp inerdi.
+oku: სახლში მისი კოვზი მაგიდაზე იდო. გავრეცხე და თავის ადგილას დავდე. = Evde kaşığı masanın üstünde duruyordu. Yıkadım, yerine koydum.
+oku: მეორე დღესაც გავრეცხე. სუფთა იყო. = Ertesi gün de yıkadım. Temizdi.
+oku: რამდენიმე წლის შემდეგ დიდი სახლიდან პატარა შეკვრა მომიტანეს. = Birkaç yıl sonra büyük evden bana küçük bir bohça getirdiler.
+oku: შიგნით ის პერანგი იყო: გარეცხილი და დაკეცილი. ნახევარი ჩემებურად იყო დაკეცილი, ნახევარი – სხვანაირად. = İçinde o gömlek vardı: yıkanmış, katlanmış. Yarısı benim gibi katlanmıştı, yarısı başka türlü.
+oku: ცხვირთან მივიტანე. კვამლის სუნი აღარ ჰქონდა. ვარდის სუნი ჰქონდა. = Burnuma götürdüm. Artık duman kokmuyordu. Gül kokuyordu.
+oku: მაშინ პირველად ვიფიქრე იმ ქალზე, როგორც დაზე. = O zaman o kadını ilk kez bir kız kardeş gibi düşündüm.
+soz: ეზო = avlu
+soz: შეკვრა = bohça, paket
+soz: ჩემებურად = benim gibi, bana göre
+soz: ჩამოხტებოდა = atlayıp inerdi
+soz: გავრეცხე = yıkadım
+soz: რამდენიმე = birkaç
+soz: კოვზი = kaşık
+yanlis: {რომ დავუქნიე, ჩამოხტებოდა.}|{რომ დამექნია, ჩამოხტებოდა.}|Gerçekleşmemiş koşul: {დამექნია}
+yanlis: {რამდენიმე წლების შემდეგ}|{რამდენიმე წლის შემდეგ}|{რამდენიმე} ardından tekil
+orn: ყოველი დედა სახლს თავისებურად ალაგებს. = Her anne evi kendince toplar.
+orn: რამდენიმე სტუმარი უკვე წავიდა. = Birkaç konuk gitti bile.
+orn: ეს შეკვრა ვისთვის არის? = Bu paket kimin için?
+soz: თავისებურად = kendince
+[dene]
+sec|Sütanne neden el sallamadı?|Çocuk geri inmesin diye|Kızgın olduğu için;Görmediği için;Üşüdüğü için|{ჩამოხტებოდა}
+sec|Temiz kaşığı yeniden yıkamak neyi gösterir?|özlemi|titizliği;unutkanlığı;yoksulluğu|duyguyu eylem taşır
+[test]
+sirala|“Birkaç konuk gitti bile.”|{რამდენიმე სტუმარი უკვე წავიდა.}|{სტუმრები}|{რამდენიმე} + tekil
+sec|Gömleğin gül kokması ne anlatır?|İki anne orada buluşmuştur.|Gömlek yenidir.;Gömlek satın alınmıştır.;Çocuk büyümemiştir.|ortak emek
+dinle|{ხელი არ დავუქნიე.}|El sallamadım.|Elini tutmadım.;Elim ağrımadı.;Elini sallamadı.|{ხელის დაქნევა}
+
+@ 6
+tablo: Yaşamı yazmanın üç yolu|Tür;Ne zaman yazılır?|{ავტობიოგრაფია};yıllar sonra, baştan sona|{მოგონება};yıllar sonra, bir köşesi|{დღიური};aynı akşam
+tablo: Hangi “ben” konuşuyor?|Tümce;Kim?|{საშინელი დღე იყო!};yaşayan ben|{დღეს ვიცი, რომ ...};anlatan ben|{მაშინ მეგონა, ...};ikisi birden
+anlat: {მაშინ მეგონა} (o zaman sanıyordum) kalıbı iki “ben”i tek tümcede buluşturur: {მაშინ} yaşayanın, {მეგონა} anlatanın sözüdür. Anı yazarken bu anahtarı en az bir kez çevir.
+yanlis: {მაშინ მე ვგონებ, რომ ...}|{მაშინ მეგონა, რომ ...}|“Sanıyordum”: {მეგონა}
+soz: მოგონება = anı
+soz: გაწყდა = koptu
+soz: თოკი = ip
+soz: გრიხა = büktü (ip)
+soz: მერე რა? = ne olmuş?
+soz: დღემდე = bugüne dek
+soz: დიდი = büyük
+orn: მაშინ მეგონა, რომ მთა ცას ეხება. = O zaman dağın göğe değdiğini sanırdım.
+orn: დღიურს ყოველ საღამოს ვწერ. = Her akşam günlük yazıyorum.
+orn: ამ მოგონებას დღემდე ვინახავ. = Bu anıyı bugüne dek saklıyorum.
+orn: თოკი შუაში გაწყდა. = İp ortasından koptu.
+soz: ვინახავ = saklıyorum
+soz: ეხება = dokunuyor, değiyor
+kon: პატარა მე: დღეს საშინელი დღე იყო! თოკი გაწყდა! = Bugün korkunç bir gündü! İp koptu!
+kon: დიდი მე: დღეს ვიცი, რომ კარგი დღე იყო. = Bugün biliyorum ki güzel bir gündü.
+kon: პატარა მე: კარგი?! ვეღარ ვითამაშე! = Güzel mi?! Artık oynayamadım!
+kon: დიდი მე: და მამამ მთელი საღამო ახალი თოკი გრიხა. = Babam da bütün akşam yeni bir ip büktü.
+kon: პატარა მე: მერე რა? = Ne olmuş yani?
+kon: დიდი მე: მის გვერდით იჯექი. ცეცხლი ენთო. = Yanında oturuyordun. Ateş yanıyordu.
+kon: პატარა მე: თოკი კი? ლამაზი იყო? = Ya ip? Güzel miydi?
+kon: დიდი მე: თოკი აღარ მახსოვს. მისი ხელები მახსოვს. = İpi artık anımsamıyorum. Ellerini anımsıyorum.
+[dene]
+sec|{დღეს ვიცი, რომ ...} kimin sesidir?|anlatan “ben”in|yaşayan “ben”in;babanın;okurun|yıllar sonra
+sec|“Büyük ben” o günden neyi saklamış?|babasının ellerini|ipin rengini;oyunun adını;ateşin yerini|{მისი ხელები}
+[test]
+esle|Türü zamanıyla eşleştir.|{დღიური}=aynı akşam;{ავტობიოგრაფია}=yıllar sonra, bütün yaşam;{მოგონება}=yıllar sonra, bir an;{წერილი}=birine, bugünden||Yaşamı yazmak
+sirala|“O zaman dağın göğe değdiğini sanırdım.”|{მაშინ მეგონა, რომ მთა ცას ეხება.}|{ვიცი}|{მეგონა}
+sec|{მერე რა?} hangi tutumu taşır?|umursamazlık|saygı;korku;sevgi|ne olmuş?
+
+@ 7|Yazma|Bir sözcüğün portresi
+anlat: Ressamlar yüz çizer, biz sözcük çizeceğiz! Önce örnek portreyi oku. {შინ} ile {სახლში} ikisi de “evde” demektir; peki fark ne? (ders için yazıldı)
+oku: „სახლში“ ყველას შეუძლია შევიდეს: ფოსტალიონს, ექიმს, სტუმარს. = “Eve” herkes girebilir: postacı, hekim, konuk.
+oku: „შინ“ მხოლოდ ის ბრუნდება, ვისაც ელოდებიან. = “Yuvaya” yalnız beklenen kişi döner.
+oku: სახლს კედლები აქვს, კარი და მისამართი. „შინ“ სიტყვას მისამართი არ აქვს. = Evin duvarları, kapısı, adresi vardır. {„შინ“} sözcüğünün adresi yoktur.
+oku: ის ძალიან მოკლეა: ერთი მარცვალი, ერთი ამოსუნთქვა. = Çok kısadır: tek hece, tek soluk.
+oku: მისი მეგობრები არიან პური, სინათლე და დაბრუნება. = Arkadaşları ekmek, ışık ve dönüştür.
+oku: მტერი ერთი ჰყავს: „უცხო“. = Tek düşmanı vardır: “yabancı”.
+oku: ბებია ამბობდა: „სახლი იყიდება, შინ – არა“. = Ninem derdi ki: “Ev satın alınır, yuva alınmaz.”
+soz: შინ = evinde, yuvasında
+soz: მისამართი = adres
+soz: მარცვალი = hece; tane
+soz: ამოსუნთქვა = soluk verme
+soz: მტერი = düşman
+soz: პორტრეტი = portre
+soz: ფოსტალიონი = postacı
+soz: იყიდება = satılıyor, satılık
+tablo: Portrenin altı çizgisi|Çizgi;Soru|1 ikizi;Hangi sözcüğe benziyor, farkı ne?|2 sesi;Uzun mu, sert mi, yumuşak mı?|3 arkadaşları;Hangi sözcüklerle gezer?|4 düşmanı;Karşıtı ne?|5 yeri;Mutfakta mı, törende mi?|6 anısı;Kim söylerdi?
+anlat: “Arkadaşlar” dediğimiz şey eşdizimdir: {შინ ბრუნდება} (yuvasına döner) olur, ama {შინ ყიდის} olmaz. Bir sözcüğü tanımanın en iyi yolu, kimlerle gezdiğine bakmaktır.
+yanlis: {ახალი შინ ვიყიდეთ.}|{ახალი სახლი ვიყიდეთ.}|Yapı satın alınır: {სახლი}
+yanlis: {ეს სიტყვა ორი მარცვლები აქვს.}|{ამ სიტყვას ორი მარცვალი აქვს.}|Sahip {-ს}, sayıdan sonra tekil
+orn: გვიანია, შინ დავბრუნდეთ. = Geç oldu, evimize dönelim.
+orn: ეს სახლი იყიდება. = Bu ev satılık.
+anlat: Yazma görevi: {გზა – ქუჩა}, {თქვა – ბრძანა} ya da {ხმა – ხმაური} çiftinden birinin portresini çiz. Altı çizginin en az dördünü kullan. Sekiz tümce.
+[dene]
+sec|Portreye göre {შინ} kimin döndüğü yerdir?|beklenen kişinin|postacının;alıcının;herkesin|{ვისაც ელოდებიან}
+sec|Hangisi doğrudur?|{შინ დავბრუნდეთ!}|{შინ ვიყიდეთ!};{შინი დიდია!};{შინს კარი აქვს!}|dönüş fiiliyle
+dinle|{ეს სახლი იყიდება.}|Bu ev satılık.|Bu evi aldık.;Bu ev yıkıldı.;Bu evi satamazsın.|{იყიდება}
+sirala|“Tek düşmanı var: yabancı.”|{მტერი ერთი ჰყავს: უცხო.}|{აქვს}|kişi gibi: {ჰყავს}
+yaz|“Adres” sözcüğünü Gürcüce yaz.|{მისამართი}||{მი-სა-მარ-თი}
+[test]
+sec|Eşdizim nedir?|sözcüğün sık gezdiği sözcükler|sözcüğün hecesi;sözcüğün kökeni;sözcüğün çoğulu|arkadaşları
+esle|Portre çizgisini örneğiyle eşleştir.|ikizi={სახლში};sesi=tek hece;düşmanı={უცხო};arkadaşı={დაბრუნება}||{შინ}
+dinle|{გვიანია, შინ დავბრუნდეთ.}|Geç oldu, evimize dönelim.|Evde geç kaldık.;Yeni eve geç taşındık.;Dönüş çok uzun sürdü.|{შინ}
+sirala|“Bu sözcüğün iki hecesi var.”|{ამ სიტყვას ორი მარცვალი აქვს.}|{მარცვლები}|sayıdan sonra tekil
+yaz|“Düşman” sözcüğünü Gürcüce yaz.|{მტერი}||{მტე-რი}
+sec|{სახლი იყიდება, შინ – არა} ne anlatır?|Yuva parayla kurulmaz.|Ev pahalıdır.;Yuva satılıktır.;Ninenin evi yoktur.|özdeyiş
+sec|{მარცვალი} sözcüğünün iki anlamı nedir?|hece ve tane|ses ve söz;ev ve yuva;kapı ve duvar|sesin tanesi
+sec|{ფოსტალიონი} ne iş yapar?|mektup getirir|resim çizer;ev satar;hasta bakar|postacı
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özeti oku. Sonra “yağmur” için üç tonda üç tümce yaz: biri arkadaşına, biri gazeteye, biri şiire.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Gizlice gitmek;{მიიპარება}|Resmî istek;{მსურს}|İtiraf;{აღიარა}|Yanılmıyorsam;{თუ არ ვცდები}|Gözümün önünde;{თვალწინ მიდგას}|O zaman sanırdım;{მაშინ მეგონა}|Yuvada;{შინ}
+anlat: Çeviri tuzağı: “Gördü” iki kapıdan geçer. Gözüyle seçtiyse {დაინახა}, buluşup görüştüyse ya da izlediyse {ნახა}: “Karşıda bir gemi gördü” {გემი დაინახა}, “Dün hekimi gördü” {გუშინ ექიმი ნახა}, “Film gördü” {ფილმი ნახა}.
+yanlis: {გუშინ კარგი ფილმი დავინახე.}|{გუშინ კარგი ფილმი ვნახე.}|İzlemek: {ვნახე}
+orn: შორს სინათლე დავინახე. = Uzakta bir ışık gördüm.
+orn: კვირას ბებია უნდა ვნახო. = Pazar günü ninemi görmeliyim.
+orn: რა თეთრი თოვლია! = Ne beyaz kar!
+kultur: Gürcücenin büyük açıklamalı sözlüğü 1950 ile 1964 arasında, dilbilimci Arnold Çikobavaʼnın yönetiminde sekiz cilt olarak çıktı. İçinde yüz on iki bini aşkın sözcük var! Çalışma için daha 1941ʼde iki yüz altmış bin fiş hazırlanmıştı: her fişte bir sözcük ve onun geçtiği bir tümce.
+oku: თეთრის ძიება = Beyazın peşinde
+oku: მხატვარს თოვლის დახატვა უნდოდა. „თეთრი მომეცით“, უთხრა გამყიდველს. = Ressam karı çizmek istiyordu. “Beyaz verin,” dedi satıcıya.
+oku: „რომელი თეთრი?“ მაღაზიაში რძის თეთრი იყო, ძვლის თეთრი და ქაღალდის თეთრი. თოვლის თეთრი არ იყო. = “Hangi beyaz?” Dükkânda süt beyazı, kemik beyazı, kâğıt beyazı vardı. Kar beyazı yoktu.
+oku: მხატვარი შინ დაბრუნდა და ფანჯრიდან გაიხედა. ბინდდებოდა. = Ressam evine döndü ve pencereden baktı. Akşam karanlığı çöküyordu.
+oku: თოვლი ლურჯი იყო. ხის ქვეშ – იისფერი, ფანართან – ოქროსფერი. = Kar maviydi. Ağacın altında mor, fenerin yanında altın rengi.
+oku: მან თეთრი საღებავი უჯრაში ჩადო. დახატა ის, რასაც ხედავდა, და არა ის, რაც იცოდა. = Beyaz boyayı çekmeceye koydu. Bildiğini değil, gördüğünü çizdi.
+oku: გამოფენაზე ხალხი ჩერდებოდა და ამბობდა: „რა თეთრი თოვლია!“ = Sergide insanlar duruyor ve “Ne beyaz kar!” diyordu.
+soz: ძიება = arayış
+soz: ძვალი = kemik
+soz: ბინდდებოდა = karanlık çöküyordu
+soz: იისფერი = mor
+soz: ფანარი = fener
+soz: ოქროსფერი = altın rengi
+soz: საღებავი = boya
+soz: გამოფენა = sergi
+anlat: Yazma görevi: Bir rengi adını hiç söylemeden anlat: “{ლიმონის კანი, სექტემბრის ფოთოლი ...}” Okur rengi bilsin. Beş satır.
+[dene]
+sec|Öykünün düşüncesi nedir?|Görmek, bilmekten ayrıdır.|Beyaz boya pahalıdır.;Sergiler sıkıcıdır.;Kar tehlikelidir.|{ხედავდა ... იცოდა}
+sec|“Dün güzel bir film gördüm.” hangisidir?|{გუშინ კარგი ფილმი ვნახე.}|{გუშინ კარგი ფილმი დავინახე.};{გუშინ კარგ ფილმს ვხედავ.};{გუშინ კარგი ფილმი მოვკარი.}|{ნახვა}
+sirala|“Uzakta bir ışık gördüm.”|{მე შორს სინათლე დავინახე.}|{ვნახე}|gözüyle seçmek
+yaz|“Boya” sözcüğünü Gürcüce yaz.|{საღებავი}||{სა-ღე-ბა-ვი}
+dinle|{ბინდდებოდა.}|Akşam karanlığı çöküyordu.|Gün doğuyordu.;Kar yağıyordu.;Fener sönmüştü.|{ბინდი}
+[test]
+sec|İnsanlar neden “ne beyaz kar” dedi?|Resimdeki renkler gerçeği duyurdu.|Resim bembeyazdı.;Resme bakmadan geçtiler.;Ressam öyle yazmıştı.|gölge ve ışık
+sirala|“Pazar günü ninemi görmeliyim.”|{კვირას ბებია უნდა ვნახო.}|{დავინახო}|görüşmek: {ვნახო}
+dinle|{თუ არ ვცდები, სამშაბათი იყო.}|Yanılmıyorsam salıydı.|Salı günü yanıldım.;Salı olursa gelirim.;Salı değildi, eminim.|{თუ არ ვცდები}
+sec|Boşluğa ne gelir? {მაშინ ___, რომ ყველაფერი ვიცოდი.} (sanıyordum)|{მეგონა}|{მახსოვს};{მესმის};{მსურს}|sanmak
+yaz|“Sergi” sözcüğünü Gürcüce yaz.|{გამოფენა}||{გა-მო-ფე-ნა}
+sec|Büyük Gürcüce sözlük kaç cilttir?|8|2;20;115|1950–1964
+esle|İki yarıyı birleştir.|{თვალწინ}={მიდგას};{ყურში}={ჩამესმის};{შინ}={ბრუნდება};{თვალი}={მოჰკრა}||Ünitenin kalıpları
+sec|Hangisi en resmîdir?|{გთხოვთ, გადმომცეთ}|{მომეცი, რა};{მომეცი};{მომეცით}|üslup
+
+@@
+sec|{აღიარა} ne demektir?|itiraf etti|yakındı;ekledi;önerdi|“ben yaptım” derken
+dinle|{კატა ჩიტისკენ მიიპარება.}|Kedi sezdirmeden kuşa sokuluyor.|Kedi kuşla oynuyor.;Kuş kediden kaçtı.;Kedi kuşa bağırıyor.|{მიიპარება}
+sirala|“Bugüne dek bu anıyı saklıyorum.”|{ამ მოგონებას დღემდე ვინახავ.}|{დავკარგე}|{დღემდე}
+sec|Hangisi istemli bir eylemdir?|{უსმენს}|{ესმის};{ახსოვს};{ხედავს}|dinlemek
+yaz|“Tanık” sözcüğünü Gürcüce yaz.|{მოწმე}||{მოწ-მე}

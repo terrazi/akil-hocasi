@@ -1,0 +1,292 @@
+@ 1
+tablo: -meliydi: ben ve o|Eylem;Ben;O|söylemek;{უნდა მეთქვა};{უნდა ეთქვა}|görmek;{უნდა მენახა};{უნდა ენახა}|yazmak;{უნდა დამეწერა};{უნდა დაეწერა}|gitmek;{უნდა წავსულიყავი};{უნდა წასულიყო}
+tablo: Aynı kalıp, üç duygu|Kişi;Duygu|{უნდა მეთქვა};pişmanlık|{უნდა გეთქვა};sitem|{უნდა ეთქვა};yargı
+anlat: {უნდა} yerine {შემეძლო} koyarsan “-ebilirdim” olur: {შემეძლო მეთქვა} (söyleyebilirdim). Pişmanlığın iki derecesi: {უნდა მეთქვა} (borçtu), {შემეძლო მეთქვა} (elimdeydi).
+yanlis: {გუშინ უნდა ვთქვა.}|{გუშინ უნდა მეთქვა.}|Geçmişe dönük: {მეთქვა}
+yanlis: {ლუკა უნდა დაერეკა.}|{ლუკას უნდა დაერეკა.}|3. dizi: yapan {-ს}
+soz: შემეძლო = -ebilirdim
+soz: წამოგეღო = getirmeliydin (yanına alıp)
+soz: გვქონოდა = (bizde) olsaydı
+soz: საერთოდ = hiç; genel olarak
+soz: აგვენთო = yaksaydık
+soz: გამოვსულიყავით = yola çıksaydık, çıkmalıydık
+soz: ფანარი = fener|foto/1f526
+soz: ბატარეა = pil
+orn: ადრე უნდა დამეძინა. = Erken uyumalıydım.
+orn: შენ ჩემთვის უნდა გეკითხა! = Bana sormalıydın!
+orn: მას შეეძლო მოსულიყო, მაგრამ არ მოვიდა. = Gelebilirdi ama gelmedi.
+orn: დრო რომ მქონოდა, მოგწერდი. = Vaktim olsaydı sana yazardım.
+kon: გია: წყალი შენ უნდა წამოგეღო! = Suyu sen getirmeliydin!
+kon: დათო: მე? რუკა შენ უნდა წამოგეღო! = Ben mi? Haritayı sen getirmeliydin!
+kon: გია: ფანარი რომ გვქონოდა, გზას დავინახავდით. = Fenerimiz olsaydı yolu görürdük.
+kon: დათო: ფანარი მაქვს. ბატარეა არ მაქვს. = Fenerim var. Pilim yok.
+kon: გია: ადრე უნდა გამოვსულიყავით. = Erken yola çıkmalıydık.
+kon: დათო: საერთოდ არ უნდა გამოვსულიყავით! = Hiç çıkmamalıydık!
+kon: გია: შეხედე, რამდენი ვარსკვლავია ... = Bak, ne çok yıldız var ...
+kon: დათო: ფანარი რომ აგვენთო, ვერ დავინახავდით. = Feneri yaksaydık onları göremezdik.
+[dene]
+sec|“Bana sormalıydın.” hangi duyguyu taşır?|sitem|pişmanlık;sevinç;merak|{უნდა გეკითხა}
+sec|{___ უნდა ენახა ეს ფილმი.}|{დედას}|{დედა};{დედამ};{დედის}|3. dizi: {-ს}
+[test]
+esle|Eylemi geçmiş biçimiyle eşleştir.|{უნდა თქვას}={უნდა ეთქვა};{უნდა ნახოს}={უნდა ენახა};{უნდა დაწეროს}={უნდა დაეწერა};{უნდა წავიდეს}={უნდა წასულიყო}||-meliydi
+sirala|“Vaktim olsaydı sana yazardım.”|{დრო რომ მქონოდა, მოგწერდი.}|{მაქვს}|gerçekleşmemiş koşul
+sec|Dato sonunda karanlığın hangi iyiliğini fark etti?|Yıldızlar göründü.|Pil bulundu.;Yol kısaldı.;Su aktı.|{ვერ დავინახავდით}
+
+@ 2
+tablo: Düşünceyi yazmanın dört uzaklığı|Yol;Örnek|bildirme;{ეკა ნანობდა.}|aktarma;{ფიქრობდა, რომ უნდა ეთქვა.}|serbest dolaylı;{ეკა გაჩერდა. ნუთუ დააგვიანა?}|iç konuşma;{„დავაგვიანე!“}
+anlat: Yeni basamak: serbest dolaylı anlatım. Tırnak yok, “düşündü” yok; tümce üçüncü kişide kalır ama soru kahramanındır: {ეკა კართან იდგა. დაეკაკუნებინა? და რომ არ გაუღონ?} (Eka kapıda duruyordu. Çalsa mıydı? Ya açmazlarsa?) Anlatıcı ile kahraman aynı solukta konuşur.
+yanlis: {ეკა ფიქრობდა, რომ „უნდა მეთქვა“.}|{ეკა ფიქრობდა, რომ უნდა ეთქვა.}|Aktarmada kişi değişir: {ეთქვა}
+soz: გონება = akıl
+soz: უხეშად = kabaca
+soz: დაიხურე = (şapkanı) tak
+soz: ქურთუკი = mont, kaban
+soz: დავუდებ = (ona) bırakırım, koyarım
+soz: გააღვიძებ = uyandırırsın
+soz: გვიანი = geç
+orn: ეკა კართან იდგა. ნუთუ შინ არავინ იყო? = Eka kapıda duruyordu. Yoksa evde kimse yok muydu?
+orn: უკვე გვიანი იყო. რა უნდა ექნა? = Artık geçti. Ne yapmalıydı?
+orn: გონებით მესმის, გულით – ვერა. = Aklımla anlıyorum, yüreğimle anlayamıyorum.
+orn: უხეშად ნუ მელაპარაკები! = Benimle kaba konuşma!
+soz: ექნა = yapsaydı, yapmalıydı (უნდა ile)
+kon: გონება: ღამის ორი საათია. დაიძინე. = Gece saat iki. Uyu.
+kon: გული: ვერ ვიძინებ. უხეშად ველაპარაკე. = Uyuyamıyorum. Onunla kaba konuştum.
+kon: გონება: ხვალ ბოდიშს მოუხდი. = Yarın özür dilersin.
+kon: გული: ხვალ უკვე გვიანი იქნება. = Yarın geç olacak.
+kon: გონება: ახლა სძინავს. ნუ გააღვიძებ! = Şimdi uyuyor. Uyandırma!
+kon: გული: წერილს დავწერ და კართან დავუდებ. = Mektup yazar, kapısına bırakırım.
+kon: გონება: გარეთ თოვს! = Dışarıda kar yağıyor!
+kon: გული: ქურთუკი სად არის? = Mont nerede?
+kon: გონება: ... სკამზე. ქუდიც დაიხურე. = ... Sandalyede. Şapkanı da tak.
+[dene]
+sec|Tırnaksız, ama soru kahramanın: Bu hangi anlatımdır?|serbest dolaylı|bildirme;aktarma;liste|{ნუთუ დააგვიანა?}
+sec|“Akıl” sonunda ne yaptı?|“Yürek”e yardım etti.|Uyudu.;Kapıyı kilitledi.;Kızdı.|{ქუდიც დაიხურე}
+[test]
+esle|Yolu örneğiyle eşleştir.|bildirme={ეკა ნანობდა.};aktarma={ფიქრობდა, რომ უნდა ეთქვა.};iç konuşma={„უნდა მეთქვა!“};serbest dolaylı={რა უნდა ექნა?}||Uzaklık
+sirala|“Benimle kaba konuşma!”|{უხეშად ნუ მელაპარაკები!}|{არ}|yasak: {ნუ}
+sec|En yakın uzaklık hangisidir?|iç konuşma|bildirme;aktarma;özet|kahramanın kendi sesi
+
+@ 3
+tablo: Yürekle kurulan deyimler|Deyim;Türkçe|{გულზე მომეშვა};içim rahatladı|{გული დამწყდა};içimde kaldı, üzüldüm|{გული გამიტყდა};hevesim kırıldı|{გულში ჩაიკრა};bağrına bastı|{გულით გისურვებ};yürekten dilerim
+tablo: Onurun iki yüzü|Onur;Kibir|{თავს პატივს სცემს};{სხვას დასცქერის}|{მადლობას ამბობს};{მადლობას ელოდება}|{შეცდომას აღიარებს};{სხვას აბრალებს}
+anlat: {გული} deyimlerinde özne çoğu kez yürektir, kişi ise {მ-, გ-, ს-} ile gösterilir: {გული დამწყდა} (benim), {გული დაგწყდა} (senin), {გული დასწყდა} (onun). Duygu bana “olur”, ben yapmam.
+yanlis: {მე გულზე მოეშვა.}|{მე გულზე მომეშვა.}|Benim yüreğim: {მომ-}
+soz: გისურვებ = sana dilerim
+soz: ხელოსანი = zanaatkâr, usta
+soz: მათხოვარი = dilenci
+soz: გაჩუქებ = sana armağan ediyorum
+soz: აბრალებს = suçu (birine) atıyor
+soz: დანარჩენი = kalan, gerisi
+soz: ნამუშევარი = iş, yapıt
+soz: წყენინება = gücendirme
+orn: რომ დამირეკე, გულზე მომეშვა. = Sen arayınca içim rahatladı.
+orn: გული დამწყდა, რომ ვერ მოხვედი. = Gelemedin diye üzüldüm.
+orn: ბებიამ შვილიშვილი გულში ჩაიკრა. = Nine torununu bağrına bastı.
+orn: ის ყველაფერს სხვას აბრალებს. = Her şeyin suçunu başkasına atıyor.
+kon: მუშტარი: აი, ფული. ნამუშევარი შესანიშნავია! = İşte para. İş harika!
+kon: ოსტატი: ეს ბევრია. სკამი ოცი ლარი ღირს. = Bu fazla. Sandalye yirmi lari.
+kon: მუშტარი: აიღეთ, გჩუქნით! = Alın, armağanım olsun!
+kon: ოსტატი: მე მათხოვარი კი არა, ხელოსანი ვარ. = Ben dilenci değil, zanaatkârım.
+kon: მუშტარი: თქვენი წყენინება არ მინდოდა. = Sizi gücendirmek istemedim.
+kon: ოსტატი: მაშინ ოცი ლარი მომეცით და ხელი ჩამომართვით. = O zaman yirmi lari verin ve elimi sıkın.
+kon: მუშტარი: და დანარჩენი? = Ya gerisi?
+kon: ოსტატი: დანარჩენით შვილს წიგნი უყიდეთ. სკამი უკვე აქვს. = Gerisiyle çocuğunuza kitap alın. Sandalyesi artık var.
+soz: მუშტარი = müşteri
+soz: ჩამომართვით = (elimi) sıkın
+[dene]
+sec|“İçim rahatladı.” hangisidir?|{გულზე მომეშვა.}|{გული დამწყდა.};{გული გამიტყდა.};{გულში ჩავიკარი.}|{მომეშვა}
+sec|Usta fazla parayı neden geri çevirdi?|Emeğinin karşılığını bildiği için|Parayı sevmediği için;Sandalye bozuk olduğu için;Müşteriye kızdığı için|{ღირსება}
+[test]
+esle|Deyimi anlamıyla eşleştir.|{გული დამწყდა}=üzüldüm;{გულზე მომეშვა}=rahatladım;{გული გამიტყდა}=hevesim kırıldı;{გულში ჩაიკრა}=bağrına bastı||Yürek
+sirala|“Gelemedin diye üzüldüm.”|{გული დამწყდა, რომ ვერ მოხვედი.}|{მომეშვა}|{დამწყდა}
+sec|Hangisi onur değil kibirdir?|{სხვას დასცქერის}|{შეცდომას აღიარებს};{მადლობას ამბობს};{თავს პატივს სცემს}|tepeden bakmak
+
+@ 4
+tablo: Teşekküre sert yanıtlar|Söz;Altındaki sevgi|{რისი მადლობა!};Lafı mı olur!|{კარგი, გეყოფა!};Yeter, utandırma!|{ფეხსაცმელი გაიწმინდე!};Buyur, içeri gir!|{რას უყურებ? ჭამე!};Aç kalma!
+anlat: Bazı insanlar sevgiyi buyruk kipinde söyler: {ჭამე! ჩაიცვი! დამირეკე!} Dil bilgisi buyurur, ton kucaklar. Çevirirken sözcüğü değil, altındaki sevgiyi ara.
+yanlis: {გმადლობთ თქვენი დახმარება.}|{გმადლობთ დახმარებისთვის.}|“... için teşekkür”: {-ისთვის}
+soz: გეყოფა = yeter (sana)
+soz: ჩაიცვი = giyin, giy
+soz: დახმარება = yardım
+soz: ქილა = kavanoz
+soz: მურაბა = reçel
+soz: მოგიტანე = sana getirdim
+soz: ცივდება = soğuyor
+soz: შემოდი = içeri gir
+orn: გმადლობთ დახმარებისთვის. = Yardımınız için teşekkür ederim.
+orn: თბილად ჩაიცვი, გარეთ ცივა! = Sıkı giyin, dışarısı soğuk!
+orn: კმარა, გეყოფა ლაპარაკი! = Yeter, bu kadar konuşma!
+orn: მურაბა თვითონ მოვხარშე. = Reçeli kendim kaynattım.
+soz: კმარა = yeter
+kon: ეკა: ქალბატონო მართა, მადლობის სათქმელად მოვედი. = Marta Hanım, teşekkür etmeye geldim.
+kon: მართა: რისი მადლობა? კარი დახურე, ცივა! = Ne teşekkürü? Kapıyı kapat, soğuk!
+kon: ეკა: წიგნებისთვის ... ვიცი, რომ თქვენ იყავით. = Kitaplar için ... Sizin olduğunu biliyorum.
+kon: მართა: არაფერი იცი. ფეხსაცმელი გაიწმინდე? = Hiçbir şey bilmiyorsun. Ayakkabını sildin mi?
+kon: ეკა: გავიწმინდე. მურაბა მოგიტანეთ. = Sildim. Size reçel getirdim.
+kon: მართა: ტკბილი არ მიყვარს. ... რისია? = Tatlı sevmem. ... Neyli?
+kon: ეკა: ვარდის. = Gül.
+kon: მართა: რატომ დგახარ? დაჯექი! ჩაი ცივდება. = Ne dikiliyorsun? Otur! Çay soğuyor.
+[dene]
+sec|Marta sevgisini nerede ele verdi?|“Otur, çay soğuyor” derken|kapıyı kapatırken;tatlı sevmem derken;susarken|buyruktaki kucak
+sec|“Yardımınız için” hangisidir?|{დახმარებისთვის}|{დახმარება};{დახმარების გამო კი};{დახმარებამ}|{-ისთვის}
+[test]
+esle|Sert sözü altındaki sevgiyle eşleştir.|{ჭამე!}=aç kalma;{ჩაიცვი!}=üşüme;{დამირეკე!}=merak ederim;{რისი მადლობა!}=lafı olmaz||Buyrukla sevgi
+sirala|“Sıkı giyin, dışarısı soğuk!”|{თბილად ჩაიცვი, გარეთ ცივა!}|{ცხელა}|{ცივა}
+sec|{ტკბილი არ მიყვარს. ... რისია?} neden güldürür?|Hemen merak ediyor.|Çok öfkeli.;Reçeli tanımıyor.;Ekaʼyı kovuyor.|duraklama
+
+@ 5
+tablo: Aynadaki iki kış|Birinci kış;İkinci kış|{მართა შეშას მიიტანს};{მართას შეშას უტოვებენ}|{ნაკვალევი ჩანს};{ნაკვალევი წაშლილია}|{მართა ბრაზობს};{მართა თვალს უკრავს}
+anlat: Bir yıl geçti; bu kez hasta olan Marta (ders için yazıldı):
+oku: თებერვალში მართა ავად გახდა. ექიმი არ დაიძახა: „თვითონ გამივლის!“ = Şubatta Marta hastalandı. Hekim çağırmadı: “Kendiliğinden geçer!”
+oku: დილით კართან შეშა იდო: დაჩეხილი და მშრალი. = Sabah kapının önünde odun duruyordu: yarılmış ve kuru.
+oku: „ვინ მოიტანა?“ იყვირა მართამ. ქუჩა დუმდა. = “Kim getirdi?” diye bağırdı Marta. Sokak susuyordu.
+oku: თოვლში ნაკვალევი არ ჩანდა: ვიღაცას ცოცხით წაეშალა. = Karda ayak izi görünmüyordu: Biri süpürgeyle silmişti.
+oku: მართა ცოცხის კვალს გაჰყვა. კვალი მეზობლის კართან თავდებოდა. = Marta süpürgenin izini sürdü. İz komşunun kapısında bitiyordu.
+oku: ფანჯრიდან პატარა ბიჭი იყურებოდა, ხელში ცოცხით. = Pencereden, elinde süpürgeyle küçük bir oğlan bakıyordu.
+oku: „კიბე კარგად დაგიგვია“, უთხრა მართამ მკაცრად, „მაგრამ კუთხეები დაგავიწყდა“. = “Merdiveni iyi süpürmüşsün,” dedi Marta sertçe, “ama köşeleri unutmuşsun.”
+oku: და თვალი ჩაუკრა. = Ve ona göz kırptı.
+soz: ცოცხი = süpürge|foto/1f9f9
+soz: კვალი = iz
+soz: გაჰყვა = peşinden gitti
+soz: კუთხე = köşe
+soz: დაგიგვია = süpürmüşsün
+soz: თვალი ჩაუკრა = göz kırptı
+soz: გამივლის = geçer (hastalığım)
+yanlis: {ვიღაცა ცოცხით წაეშალა.}|{ვიღაცას ცოცხით წაეშალა.}|Meğer ... silmişti: yapan {-ს}
+orn: ეს ტკივილი მალე გამივლის. = Bu ağrım yakında geçer.
+orn: ძაღლი კვალს გაჰყვა. = Köpek izi sürdü.
+orn: ბაბუამ თვალი ჩამიკრა. = Dedem bana göz kırptı.
+[dene]
+sec|Çocuk izleri neden sildi?|Marta gibi gizli kalmak istedi.|Karı temizliyordu.;Oyun oynuyordu.;Suçluydu.|öğrenilmiş incelik
+sec|Süpürge neyi ele verdi?|silinen izin kendisini|odunun fiyatını;hekimin adresini;saatin kaçını|iz bırakan iz silici
+[test]
+sirala|“Köpek izi sürdü.”|{ძაღლი კვალს გაჰყვა.}|{წაშალა}|{გაჰყვა}: {-ს} ister
+sec|Martaʼnın “köşeleri unutmuşsun” sözü neyi söyler?|“Anladım, teşekkür ederim.”|“Evine git.”;“Süpürge benim.”;“Daha çok odun getir.”|sert söz, yumuşak yürek
+dinle|{ბაბუამ თვალი ჩამიკრა.}|Dedem bana göz kırptı.|Dedem gözünü yumdu.;Dedemin gözü ağrıyor.;Dedem bana baktı.|{თვალის ჩაკვრა}
+
+@ 6
+tablo: Aynı yazar, iki ayna|Yapıt;Ne gösterir?|{კაცია-ადამიანი?!};boş yaşam, acı gülüş|{ოტარაანთ ქვრივი};dolu yaşam, sessiz acı|{მგზავრის წერილები};yol ve uyanış
+anlat: Köprü eğretilemesini uzatırsak yeni bir şey görürüz: Köprü bir günde çökmez, kullanılmadığı için çöker. Aşağıda iki kıyı kendi ağzından konuşuyor (ders için yazıldı).
+yanlis: {თავადი და გლეხი შორის}|{თავადსა და გლეხს შორის}|{შორის}: {-სა და -ს}
+soz: ჩატყდა = çöktü, kırıldı
+soz: გელოდით = sizi bekliyorduk
+soz: ფიცარი = kalas, tahta
+soz: ლურსმანი = çivi
+soz: მარცხენა = sol
+soz: მარჯვენა = sağ
+soz: საზოგადოება = toplum; dernek
+orn: ხიდი შუაში ჩატყდა. = Köprü ortasından çöktü.
+orn: ერთი ლურსმანიც საქმეა. = Tek bir çivi de iştir.
+orn: მარცხენა ნაპირზე ჩვენი სოფელია. = Sol kıyıda bizim köy var.
+orn: გვეგონა, რომ დაგვივიწყეთ. = Bizi unuttunuz sandık.
+kultur: Ilia çökmüş köprüyü yalnız yazmadı, onarmaya da çalıştı. Mayıs 1879ʼda arkadaşlarıyla “Gürcüler Arasında Okuryazarlığı Yayma Derneği”ni kurdu. Dernek ülkenin dört yanında okul, kitapçı ve kitaplık açtı, öğretmen yetiştirdi. Onun için köprünün kalası kitaptı!
+kon: მარცხენა: ხიდი რატომ ჩატყდა? = Köprü neden çöktü?
+kon: მარჯვენა: იმიტომ, რომ არავინ დადიოდა. = Çünkü kimse geçmiyordu.
+kon: მარცხენა: ჩვენ თქვენ გელოდით! = Biz sizi bekliyorduk!
+kon: მარჯვენა: ჩვენც გელოდით! რატომ არ დაგვიძახეთ? = Biz de sizi bekliyorduk! Neden seslenmediniz?
+kon: მარცხენა: მდინარე ხმაურობდა. გვეგონა, რომ ჩხუბობდით. = Irmak gürlüyordu. Kavga ediyorsunuz sandık.
+kon: მარჯვენა: ჩვენ კი გვეგონა, რომ დაგვცინოდით. = Biz de bizimle alay ediyorsunuz sandık.
+kon: მარცხენა: ... ფიცარი გვაქვს. = ... Bizde kalas var.
+kon: მარჯვენა: ჩვენ – ლურსმნები. = Bizde de çivi.
+soz: დაგვცინოდით = bizimle alay ediyordunuz
+[dene]
+sec|İki kıyıyı gerçekte ne ayırdı?|yanlış varsayımlar|uzaklık;yağmur;para|{გვეგონა}
+sec|Son iki söz ne anlatır?|Onarım birlikte olur.|Kavga başlıyor.;Köprü satılıyor.;Irmak kurudu.|{ფიცარი, ლურსმნები}
+[test]
+esle|Yapıtı temasıyla eşleştir.|{კაცია-ადამიანი?!}=boş yaşam;{ოტარაანთ ქვრივი}=sessiz acı;{მგზავრის წერილები}=yurda dönüş;{ჩემი თავგადასავალი}=çocukluk||Yapıtlar
+sirala|“Bizi unuttunuz sandık.”|{გვეგონა, რომ დაგვივიწყეთ.}|{ვიცოდით}|{გვეგონა}
+sec|1879ʼda kurulan dernek ne yaptı?|okul ve kitaplık açtı|köprü yaptı;tiyatro yıktı;yol kapattı|okuryazarlık
+
+@ 7|Dinleme|“Söylenmemiş Sözler” programı
+anlat: Lia Radyoʼda dinleyiciler yıllardır söyleyemedikleri tümceyi söylüyor. Önce metne bakmadan dinle: Hangi iki kişi birbirini buluyor?
+kon: ლია: „უთქმელი სიტყვები“ გისმენთ! პირველი ზარი. = “Söylenmemiş Sözler” sizi dinliyor! İlk arayan.
+kon: ნოდარი: გამარჯობა. ორმოცი წლის წინ მასწავლებლისთვის ერთი რამ უნდა მეთქვა. = Merhaba. Kırk yıl önce öğretmenime bir şey söylemeliydim.
+kon: ლია: რა? = Neyi?
+kon: ნოდარი: რომ ფანჯარა მე გავტეხე. = Pencereyi benim kırdığımı.
+kon: ლია: და ვინ დაისაჯა? = Peki kim ceza aldı?
+kon: ნოდარი: არავინ. მასწავლებელმა თქვა: „ქარი იყო“. ქარი კი არ იყო. = Hiç kimse. Öğretmen “Rüzgârdı,” dedi. Oysa rüzgâr yoktu.
+kon: ლია: შემდეგი ზარი! = Sıradaki!
+kon: თამარი: ჩემს დას უნდა ვუთხრა, რომ მისი ლურჯი კაბა ჩემთანაა. ოცი წელია, ეძებს! = Kız kardeşime mavi elbisesinin bende olduğunu söylemeliyim. Yirmi yıldır arıyor!
+kon: ლია: ახლა გისმენთ? = Şimdi sizi dinliyor mu?
+kon: თამარი: იმედია, არა! = Umarım dinlemiyordur!
+kon: ლია: და ბოლო ზარი. გისმენთ. = Ve son arayan. Dinliyorum.
+kon: მასწავლებელი: გამარჯობა. პენსიონერი ვარ. ნოდარ, ვიცოდი, რომ შენ იყავი. = Merhaba. Ben emekliyim. Nodar, sen olduğunu biliyordum.
+kon: ნოდარი: ბატონო ... იცოდით?! = Hocam ... biliyor muydunuz?!
+kon: მასწავლებელი: ორმოცი წელი ველოდე ამ ზარს. ახლა ნამდვილად იყო ქარი: ყველაფერი გაასუფთავა. = Kırk yıl bu telefonu bekledim. İşte şimdi gerçekten rüzgâr esti: Her şeyi temizledi.
+soz: უთქმელი = söylenmemiş
+soz: დაისაჯა = cezalandırıldı
+soz: შემდეგი = sonraki, sıradaki
+soz: იმედია = umarım
+soz: პენსიონერი = emekli
+soz: ველოდე = bekledim
+soz: გაასუფთავა = temizledi
+soz: ორმოცი = kırk
+tablo: Kim, neyi söylememiş?|Kişi;Söylenmeyen|{ნოდარი};pencereyi ben kırdım|{თამარი};mavi elbise bende|{მასწავლებელი};sen olduğunu biliyordum
+anlat: Dinleme ipucu: Karşıtlık bağlacı {კი} (ise, oysa) duyunca kulağını dik! {ქარი კი არ იყო} bütün öykünün anahtarıdır: Öğretmen bilerek “rüzgâr” demişti.
+yanlis: {ორმოცი წლები წინ}|{ორმოცი წლის წინ}|{-ის წინ}, sayıdan sonra tekil
+yanlis: {ველოდე ეს ზარი.}|{ველოდე ამ ზარს.}|Beklenen şey {-ს}
+orn: იმედია, ხვალ კარგი ამინდი იქნება. = Umarım yarın hava güzel olur.
+orn: შემდეგი ავტობუსი ათ წუთში მოვა. = Sonraki otobüs on dakikada gelir.
+[dene]
+sec|Öğretmen neden “rüzgârdı” demişti?|Çocuğu korumak için|Gerçekten rüzgâr vardı;Pencereyi kendisi kırdığı için;Görmediği için|{ვიცოდი}
+sec|Tamar hangi kişiyi arayan sıkıntıda bırakıyor?|kız kardeşini|öğretmenini;annesini;Nodarʼı|mavi elbise
+dinle|{შემდეგი ავტობუსი ათ წუთში მოვა.}|Sonraki otobüs on dakikada gelir.|Otobüs on dakika önce gitti.;On otobüs geçti.;Son otobüs saat onda.|{შემდეგი}
+sirala|“Umarım yarın gelir.”|{იმედია, ის ხვალ მოვა.}|{გუშინ}|umut
+yaz|“Kırk” sayısını Gürcüce yaz.|{ორმოცი}||{ორ + ოცი}: iki yirmi
+[test]
+sec|Son sözdeki “rüzgâr” neyin eğretilemesidir?|gerçeğin söylenmesinin|kışın gelişinin;telefonun;cezanın|{ყველაფერი გაასუფთავა}
+esle|Kişiyi sırrıyla eşleştir.|{ნოდარი}={ფანჯარა მე გავტეხე};{თამარი}={კაბა ჩემთანაა};{მასწავლებელი}={ვიცოდი, რომ შენ იყავი};{ლია}={შემდეგი ზარი!}||Söylenmemiş sözler
+dinle|{ერთი რამ უნდა მეთქვა.}|Bir şey söylemeliydim.|Bir şey söyleyeceğim.;Bir şey söylediler.;Hiçbir şey söylemem.|{უნდა მეთქვა}
+sirala|“Kırk yıl bu telefonu bekledim.”|{ორმოცი წელი ველოდე ამ ზარს.}|{წლები}|sayıdan sonra tekil
+yaz|“Emekli” sözcüğünü Gürcüce yaz.|{პენსიონერი}||{პენ-სი-ო-ნე-რი}
+sec|{ქარი კი არ იყო} tümcesinde {კი} ne yapar?|karşıtlık kurar|soru sorar;evet der;zaman bildirir|oysa
+sec|{უთქმელი} sözcüğünün yapısı nedir?|{უ-} + söylemek|{მ-} + ses;{სა-} + söz;{და-} + rüzgâr|-memiş
+sec|Pencere kırılınca kim ceza aldı?|hiç kimse|Nodar;Tamar;bütün sınıf|{არავინ}
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özeti oku. Sonra söyleyemediğin bir teşekkürü iki tümceyle yaz.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Söylemeliydim;{უნდა მეთქვა}|Söyleyebilirdim;{შემეძლო მეთქვა}|Ne yapmalıydı?;{რა უნდა ექნა?}|İçim rahatladı;{გულზე მომეშვა}|... için teşekkür;{დახმარებისთვის}|Umarım;{იმედია}|... yıl önce;{ორმოცი წლის წინ}
+anlat: Çeviri tuzağı: “Gelmiş olmalı” ile “gelmeliydi” ayrı şeylerdir. Tahminse {ეტყობა, მოვიდა} (anlaşılan geldi), sitemse {უნდა მოსულიყო} (gelmeliydi, gelmedi). Yanlışını yaparsan evdeki kişiyi yok sayarsın!
+yanlis: Işık yanıyor, evde olmalı: {შინ უნდა ყოფილიყო.}|Işık yanıyor, evde olmalı: {ეტყობა, შინ არის.}|tahmin: {ეტყობა}
+orn: ეტყობა, წვიმა იყო: ქუჩა სველია. = Anlaşılan yağmur yağmış: Sokak ıslak.
+orn: გუშინ უნდა მოსულიყავი! = Dün gelmeliydin!
+orn: მადლობა არასოდეს აგვიანებს. = Teşekkür hiçbir zaman geç kalmaz.
+soz: ეტყობა = anlaşılan, belli ki
+soz: აგვიანებს = geç kalıyor
+oku: დაგვიანებული მადლობის მაღაზია = Gecikmiş teşekkürler dükkânı
+oku: ერთ ქუჩაზე პატარა მაღაზია იყო. იქ დაგვიანებულ მადლობას ყიდდნენ. = Bir sokakta küçük bir dükkân vardı. Orada gecikmiş teşekkürler satılırdı.
+oku: „ექიმისთვის უნდა მეთქვა“, ამბობდა ერთი. „მეზობლისთვის“, ამბობდა მეორე. = “Hekime söylemeliydim,” derdi biri. “Komşuma,” derdi öteki.
+oku: გამყიდველი ლამაზ ქაღალდზე წერდა და კონვერტში დებდა. = Satıcı güzel bir kâğıda yazar, zarfa koyardı.
+oku: ფასი ერთი იყო: წერილი თვითონ უნდა მიეტანათ. ამას რომ გაიგებდნენ, ბევრი კართან ჩერდებოდა. = Fiyat tekti: Mektubu kendileri götürmeliydi. Bunu duyunca çoğu kapıda duraklardı.
+oku: ერთ საღამოს მოხუცი შემოვიდა. „მადლობა მინდა“. – „ვისთვის?“ = Bir akşam yaşlı bir adam girdi. “Bir teşekkür istiyorum.” “Kimin için?”
+oku: „თქვენთვის. ოცი წლის წინ ცარიელი კონვერტი მაჩუქეთ. დღემდე ვავსებ.“ = “Sizin için. Yirmi yıl önce bana boş bir zarf armağan ettiniz. Bugün bile dolduruyorum.”
+oku: გამყიდველმა კალამი დადო. იმ საღამოს მაღაზია ადრე დაიკეტა. = Satıcı kalemini bıraktı. O akşam dükkân erken kapandı.
+soz: დაგვიანებული = gecikmiş
+soz: ყიდდნენ = satarlardı
+soz: კონვერტი = zarf|foto/2709
+soz: ჩერდებოდა = duruyordu, duraklardı
+soz: ვავსებ = dolduruyorum
+soz: დაიკეტა = kapandı, kilitlendi
+soz: ფასი = fiyat
+anlat: Yazma görevi: Satıcı o akşam erken çıkıp nereye gitti? Kime, ne söyledi? Serbest dolaylı anlatımla (en az iki soru tümcesi) sekiz tümce yaz.
+[dene]
+sec|Teşekkürün fiyatı neydi?|Kendin götürmek|yirmi lari;bir zarf;bir kalem|{თვითონ უნდა მიეტანათ}
+sec|“Anlaşılan evde.” hangisidir?|{ეტყობა, შინ არის.}|{შინ უნდა ყოფილიყო.};{შინ უნდა იყოს მოსული!};{შინ რომ იყოს!}|tahmin
+sirala|“Dün gelmeliydin!”|{გუშინ უნდა მოსულიყავი!}|{მოხვალ}|sitem
+yaz|“Zarf” sözcüğünü Gürcüce yaz.|{კონვერტი}||{კონ-ვერ-ტი}
+dinle|{მადლობა არასოდეს აგვიანებს.}|Teşekkür hiçbir zaman geç kalmaz.|Teşekkür etmeye geç kaldın.;Hiç teşekkür etmedi.;Teşekkür için erken.|{აგვიანებს}
+[test]
+sec|Satıcı dükkânı neden erken kapadı? (çıkarım)|Kendi teşekkürü vardı.|Zarf bitti.;Hastalandı.;Müşteri kalmadı.|sessiz son
+sirala|“Mektubu kendin götürmelisin.”|{წერილი თვითონ უნდა მიიტანო.}|{მიიტან}|{უნდა} + istek
+dinle|{ეტყობა, წვიმა იყო.}|Anlaşılan yağmur yağmış.|Yağmur yağmalıydı.;Yağmur yağacak mı?;Keşke yağmur yağsa.|{ეტყობა}
+sec|Boşluğa ne gelir? {ფული რომ ___, ვიყიდდი.} (param olsaydı)|{მქონოდა}|{მაქვს};{მექნება};{მქონდა ხოლმე}|gerçekleşmemiş koşul
+yaz|“Köşe” sözcüğünü Gürcüce yaz.|{კუთხე}||{კუ-თხე}
+sec|Hangisi sitemdir?|{უნდა მოსულიყავი!}|{ეტყობა, მოხვედი.};{იმედია, მოხვალ.};{მოდი, თუ გინდა.}|gelmeliydin
+esle|İki yarıyı birleştir.|{გულზე}={მომეშვა};{თვალი}={ჩაუკრა};{კვალს}={გაჰყვა};{მადლობა}={დახმარებისთვის}||Ünitenin kalıpları
+sec|{გული დაგწყდა?} kime sorulur?|üzülen arkadaşına|susayan konuğa;geciken otobüse;satıcıya|senin yüreğin
+
+@@
+sec|{შემეძლო მეთქვა} ne demektir?|Söyleyebilirdim.|Söylemeliyim.;Söyledim.;Söyleyemem.|{შემეძლო}
+dinle|{გმადლობთ დახმარებისთვის.}|Yardımınız için teşekkür ederim.|Yardım istiyorum.;Yardım etmek isterim.;Teşekkür gerekmez.|{-ისთვის}
+sirala|“Sen arayınca içim rahatladı.”|{რომ დამირეკე, გულზე მომეშვა.}|{დამწყდა}|{მომეშვა}
+sec|{რა უნდა ექნა?} hangi anlatımın sesidir?|serbest dolaylı|dilekçe;buyruk;selamlaşma|kahramanın sorusu
+yaz|“Çivi” sözcüğünü Gürcüce yaz.|{ლურსმანი}||{ლურს-მა-ნი}
