@@ -1,0 +1,285 @@
+@ 1
+tablo: Now or then?|Time;Sentence|gerçek, gelecek;{If I know, I'll tell you.}|düş, şimdi;{If I knew, I'd tell you.}|düş, geçmiş;{If I had known, I'd have told you.}
+tablo: Two I wish patterns|About;Sentence|şimdi;{I wish I had a boat.}|geçmiş;{I wish I had taken an umbrella.}
+anlat: {I wish} “keşke” demektir ve {if} yarısıyla aynı biçimi ister: Bir adım geriye git! {I don't have → I wish I had}. {I didn't take → I wish I had taken}.
+yanlis: {If I would have known, ...}|{If I had known, ...}|{if} yanında {would} olmaz
+yanlis: {I wish I would have a dog.}|{I wish I had a dog.}|{I wish} + geçmiş biçim
+soz: I wish = keşke
+soz: otherwise = yoksa, aksi hâlde
+soz: by chance = rastlantıyla
+soz: in time = zamanında, yetişecek biçimde
+soz: miss = kaçırmak; özlemek
+soz: luck = şans
+soz: report = rapor
+orn: I wish I had taken an umbrella. = Keşke şemsiye alsaydım.
+orn: If she hadn't smiled, I would have gone home. = Gülümsemeseydi eve giderdim.
+orn: Run, otherwise we'll miss the bus! = Koş, yoksa otobüsü kaçıracağız!
+orn: We met by chance and stayed friends for life. = Rastlantıyla tanıştık, ömür boyu dost kaldık.
+kon: Meg: Sorry I'm late. If the cat hadn't eaten my shoe, I would have caught the bus. = Geciktiğim için özür dilerim. Kedi ayakkabımı yemeseydi otobüse yetişirdim.
+kon: Boss: And if you had caught the bus? = Ya otobüse yetişseydiniz?
+kon: Meg: I wouldn't have met the man with the goat. = Keçili adamla karşılaşmazdım.
+kon: Boss: What man? = Hangi adam?
+kon: Meg: If I hadn't helped him, the goat would have eaten his hat. = Ona yardım etmeseydim keçi şapkasını yerdi.
+kon: Boss: And where is your report? = Peki raporunuz nerede?
+kon: Meg: That's what the goat had instead. = Keçi onun yerine onu yedi.
+kon: Boss: I wish I had stayed in bed. = Keşke yataktan çıkmasaydım.
+soz: instead = onun yerine
+[dene]
+sec|Boşluğa ne gelir? {I wish I ___ more time.} (şimdi)|{had}|{have};{would have};{will have}|{I wish} + geçmiş
+sec|Raporu kim yedi?|{the goat}|{the cat};{the man};{Meg}|keçi
+[test]
+esle|Durumu keşkesiyle eşleştir.|{I don't have a dog.}={I wish I had a dog.};{I didn't listen.}={I wish I had listened.};{I can't fly.}={I wish I could fly.};{I said yes.}={I wish I had said no.}||Bir adım geriye
+sirala|“Keşke seni dinleseydim.” (geçmiş)|{I wish I had listened to you.}|{have}|{I wish I had} + üçüncü biçim
+sec|{Hurry, ___ we'll be late.}|{otherwise}|{because};{so that};{although}|yoksa
+
+@ 2
+tablo: Looking back|Phrase;Meaning|{should have done};yapmalıydı (yapmadı)|{could have done};yapabilirdi (yapmadı)|{might have done};belki yapmıştır|{must have done};yapmış olmalı|{can't have done};yapmış olamaz
+tablo: Joining ideas|Word;Followed by|{because};cümle|{because of};ad|{although};cümle|{despite};ad ya da {-ing}
+anlat: Dedektifin üç aleti: {must have} (neredeyse eminim), {might have} (olabilir), {can't have} (olanaksız). Hepsi geçmişe bakar ve hepsinden sonra üçüncü biçim gelir.
+yanlis: {He must has left.}|{He must have left.}|Yardımcıdan sonra hep {have}
+yanlis: {Despite it was raining, we went out.}|{Although it was raining, we went out.}|Cümle gelince {although}
+soz: must have = -miş olmalı
+soz: might have = belki -miştir
+soz: although = -diği hâlde
+soz: despite = -e karşın
+soz: napkin = peçete
+soz: chin = çene
+soz: crumb = kırıntı
+orn: Someone must have been here: the chair is warm. = Biri buradaymış: Sandalye sıcak.
+orn: You could have told me! = Bana söyleyebilirdin!
+orn: Although he was tired, he finished the story. = Yorgun olduğu hâlde öyküyü bitirdi.
+orn: Despite the rain, the picnic was a success. = Yağmura karşın piknik başarılıydı.
+kon: Rosa: Where's my sandwich? = Sandviçim nerede?
+kon: Dev: You might have eaten it. = Belki yemişsindir.
+kon: Rosa: I would have remembered! = Yeseydim anımsardım!
+kon: Dev: Then a bird must have taken it. = O zaman bir kuş almış olmalı.
+kon: Rosa: A bird with a napkin? = Peçeteli bir kuş mu?
+kon: Dev: It must have been a very polite bird. = Çok kibar bir kuşmuş demek ki.
+kon: Rosa: Dev, there's cheese on your chin. = Dev, çenende peynir var.
+kon: Dev: I should have used the napkin. = Peçeteyi kullanmalıydım.
+[dene]
+sec|{Someone must have been here.} ne demektir?|Biri burada bulunmuş olmalı.|Biri burada olmalıydı.;Biri buraya gelmeli.;Burada kimse yok.|{must have} + üçüncü biçim
+sec|Boşluğa ne gelir? {___ the rain, we went out.}|{Despite}|{Although};{Because};{So that}|Ad gelince {despite}
+[test]
+esle|Kalıbı anlamıyla eşleştir.|{should have}=yapmalıydı;{could have}=yapabilirdi;{must have}=yapmış olmalı;{can't have}=yapmış olamaz||Geçmişe bakış
+sirala|“Bana söyleyebilirdin!”|{You could have told me!}|{had}|{could have} + üçüncü biçim
+sec|Kanıt neydi?|{cheese on Dev's chin}|{a feather};{a wet shoe};{an open window}|Peynir!
+
+@ 3
+tablo: Four families|Verb;Thing;Person|{invent};{invention};{inventor}|{discover};{discovery};{discoverer}|{explore};{exploration};{explorer}|{create};{creation};{creator}
+tablo: The scientist's path|Step;Word|1;{question}|2;{hypothesis}|3;{experiment}|4;{result}|5;{conclusion}
+anlat: {hypothesis} bilinçli bir tahmindir: “Bence şöyle olacak, çünkü ...” Deney onu yanlış çıkarırsa bilim insanı üzülmez; artık bir yolun kapalı olduğunu bilir!
+yanlis: {We made an experiment.}|{We did an experiment.}|{do an experiment}, ama {make a mistake}
+yanlis: {Newton invented gravity.}|{Newton explained gravity.}|Yerçekimi zaten vardı!
+soz: hypothesis = varsayım, hipotez
+soz: result = sonuç
+soz: conclusion = sonuç, vargı
+soz: mould = küf; kalıp
+soz: medicine = ilaç; tıp
+soz: gravity = yerçekimi
+soz: failure = başarısızlık
+soz: tidy = düzenli, derli toplu
+orn: What was the result of the experiment? = Deneyin sonucu neydi?
+orn: Every failure is a small piece of information. = Her başarısızlık küçük bir bilgi parçasıdır.
+orn: We did the experiment three times. = Deneyi üç kez yaptık.
+orn: The mould on the bread was green. = Ekmeğin üstündeki küf yeşildi.
+kultur: 1928ʼde Alexander Fleming, Londraʼdaki laboratuvarına tatilden döndüğünde yıkanmamış kaplardan birinde küf gördü. Küfün çevresinde bakteriler yok olmuştu! Kabı atmak yerine “neden?” diye sordu ve penisilin bulundu. Dağınıklık yetmez; önemli olan, yanlışa merakla bakmaktır.
+kon: Teacher: What's your hypothesis, Pip? = Varsayımın ne Pip?
+kon: Pip: The ice cream will disappear in ten minutes. = Dondurma on dakikada yok olacak.
+kon: Teacher: Because of the heat? = Isı yüzünden mi?
+kon: Pip: Because of my sister. = Kardeşim yüzünden.
+kon: Teacher: And the result? = Peki sonuç?
+kon: Pip: Two minutes. She's a very fast scientist. = İki dakika. Çok hızlı bir bilim insanı.
+soz: heat = ısı
+[dene]
+sec|{do} mı {make} mi? {___ an experiment}|{do}|{make};{take};{have}|{do an experiment}
+sec|Fleming küflü kabı görünce ne yaptı?|merak edip inceledi|hemen attı;sakladı;okula götürdü|“Neden?” diye sordu.
+[test]
+esle|Fiili kişiyle eşleştir.|{invent}={inventor};{explore}={explorer};{create}={creator};{discover}={discoverer}||Söz aileleri
+sirala|“Deneyi üç kez yaptık.”|{We did the experiment three times.}|{made}|{do an experiment}
+sec|{hypothesis} nedir?|sınanacak tahmin|kesin sonuç;alet;ödev|Deneyle sınanır.
+
+@ 4
+tablo: The speaker's toolbox|Job;Phrase|start;{To begin with, ...}|support;{I'm in favour of ...}|oppose;{I'm against ...}|add;{What's more, ...}|finish;{To sum up, ...}
+anlat: Münazarada kişiye değil düşünceye karşı çıkılır. Bir de altın alıştırma: İnanmadığın tarafı bir dakika savun. Karşındakini en iyi böyle anlarsın.
+yanlis: {I'm not agree with you.}|{I don't agree with you.}|{agree} bir fiildir
+yanlis: {In the other hand, ...}|{On the other hand, ...}|{on} the other hand
+soz: in favour of = -den yana
+soz: against = -e karşı
+soz: to begin with = öncelikle, başlangıçta
+soz: what's more = üstelik
+soz: to sum up = özetle
+soz: finally = sonunda; son olarak
+soz: hobby = uğraş, hobi
+soz: certificate = sertifika, belge
+orn: Are you for or against this idea? = Bu fikirden yana mısın, karşı mı?
+orn: To begin with, robots don't get tired. = Öncelikle robotlar yorulmaz.
+orn: What's more, they never ask for tea. = Üstelik hiç çay istemezler.
+orn: To sum up, we need both. = Özetle ikisine de ihtiyacımız var.
+kon: Teacher: Should robots do our homework? = Ödevlerimizi robotlar yapmalı mı?
+kon: Ada: I'm against it. If robots do it, robots will learn, not us. = Karşıyım. Robotlar yaparsa biz değil, robotlar öğrenir.
+kon: Omar: I'm in favour. What's more, my robot would finally have a hobby. = Ben yanayım. Üstelik robotumun sonunda bir uğraşı olurdu.
+kon: Ada: And who would do the test? = Peki sınava kim girerdi?
+kon: Omar: The robot. = Robot.
+kon: Ada: And who would get the certificate? = Belgeyi kim alırdı?
+kon: Omar: ... The robot. I see the problem. = ... Robot. Sorunu görüyorum.
+kon: Teacher: To sum up: Omar's robot is going to university. = Özetle: Omarʼın robotu üniversiteye gidiyor.
+[dene]
+sec|{What's more} ne işe yarar?|yeni bir neden ekler|konuyu bitirir;karşı çıkar;özür diler|üstelik
+sec|Hangisi doğru?|{I don't agree.}|{I'm not agree.};{I not agree.};{I don't agreed.}|{agree} fiil
+[test]
+esle|Kalıbı işiyle eşleştir.|{To begin with}=başlamak;{What's more}=eklemek;{On the other hand}=öteki yanı göstermek;{To sum up}=bitirmek||Konuşmacının çantası
+sirala|“Bu fikre karşıyım.”|{I am against this idea.}|{for}|{against} karşı
+dinle|{I'm in favour of the idea.}|Bu fikirden yanayım.|Bu fikre karşıyım.;Fikrin en sevdiğim.;Bir fikrim yok.|{in favour of}
+
+@ 5
+tablo: Eyes and ears|Who?;What they notice|{Victor};{yellow eyes}|{the family};{a terrible face}|{the blind father};{a sad voice}
+anlat: Görmeyen baba yaratığı nasıl “gördü”? Bir de onu dinleyelim (ders için yazıldı):
+oku: I am old and I cannot see, so I listen. One afternoon somebody knocked, very softly. = Yaşlıyım ve göremiyorum, bu yüzden dinlerim. Bir öğleden sonra biri kapıyı çok hafifçe çaldı.
+oku: “I am a traveller,” said a deep voice. “I am cold.” I asked him to sit near the fire. = “Yolcuyum,” dedi kalın bir ses. “Üşüyorum.” Ateşin yanına oturmasını istedim.
+oku: He spoke slowly, like a person who has learned words from a distance. = Sözcükleri uzaktan öğrenmiş biri gibi yavaş konuşuyordu.
+oku: I asked him what he was looking for. “A friend,” he said. His chair was shaking. = Ona ne aradığını sordum. “Bir dost,” dedi. Sandalyesi titriyordu.
+oku: Then my children came in. There was a terrible noise, the door was open, and I felt the snow. = Sonra çocuklarım içeri girdi. Korkunç bir gürültü koptu, kapı açıktı, karı yüzümde duydum.
+oku: They told me that it was a monster. They asked me why I hadn't been afraid. = Onun bir canavar olduğunu söylediler. Neden korkmadığımı sordular.
+oku: I told them the truth. I had only heard a guest. = Onlara doğruyu söyledim. Ben yalnızca bir konuk duymuştum.
+soz: softly = hafifçe, yumuşakça
+soz: distance = uzaklık
+soz: shake – shook – shaken = titremek, sallamak
+soz: monster = canavar
+soz: truth = gerçek, doğru
+soz: traveller = yolcu, gezgin
+soz: deep = derin; (ses) kalın
+yanlis: {They asked me why hadn't I been afraid.}|{They asked me why I hadn't been afraid.}|Aktarılan soruda düz sıra
+orn: His hands were shaking, but his voice was calm. = Elleri titriyordu ama sesi sakindi.
+orn: Tell me the truth. = Bana doğruyu söyle.
+[dene]
+sec|Baba neden korkmamıştı?|Yalnız sesini duymuştu.|Çok cesurdu.;Onu tanıyordu.;Uyuyordu.|{I had only heard a guest.}
+sec|{like a person who has learned words from a distance} neyi anımsatır?|Yaratık aileyi gizlice dinleyerek öğrenmişti.|Yaratık kitap okumamıştı.;Yaratık yalan söylüyordu.;Yaratık şarkı söylüyordu.|kulübenin yanı
+[test]
+sirala|“Onlara doğruyu söyledim.”|{I told them the truth.}|{said}|{tell} + kişi
+sec|{monster} ile {guest} arasındaki farkı ne yarattı?|bakış açısı|hava;yemek;dil|göz ve kulak
+dinle|{His hands were shaking.}|Elleri titriyordu.|El sıkışıyorlardı.;Elleri soğuktu.;Ellerini yıkıyordu.|{shake}
+
+@ 6
+tablo: Boxes inside boxes|Box;Who speaks?|dış kutu;{the captain}|orta kutu;{Victor}|iç kutu;{the creature}
+tablo: From a volcano to a novel|Year;What happened|1815;{A volcano erupted.}|1816;{There was no summer.}|1818;{Frankenstein came out.}
+anlat: Neden kutu içinde kutu? Her anlatıcı kendini haklı çıkarır. Okur üçünü de dinler ve yargıç olur: Kime inanıyorsun?
+yanlis: {Frankenstein is the monster's name.}|{Frankenstein is the scientist's name.}|Yaratığın adı yoktur.
+soz: volcano = yanardağ|foto/1f30b
+soz: erupt = (yanardağ) püskürmek
+soz: ash = kül
+soz: harvest = hasat, ürün
+soz: scary = ürkütücü
+soz: come out = (kitap) çıkmak, yayımlanmak
+soz: whole = bütün
+orn: The volcano erupted, and the sky went dark. = Yanardağ püskürdü ve gök karardı.
+orn: Ash from the mountain travelled round the world. = Dağın külü dünyayı dolaştı.
+orn: The harvest was bad, and bread was expensive. = Hasat kötüydü, ekmek pahalıydı.
+orn: When does her new book come out? = Yeni kitabı ne zaman çıkıyor?
+kultur: O yaz neden hiç güneş açmadı? 1815ʼte Endonezyaʼdaki Tambora Yanardağı, tarihin kayıtlı en büyük püskürmelerinden birini yaşadı. Küller güneş ışığını kesti; 1816 “yazsız yıl” diye anıldı. Yani bir yanardağ olmasaydı belki {Frankenstein} da olmayacaktı!
+kon: Nell: It's been raining for six days. = Altı gündür yağmur yağıyor.
+kon: Rory: Let's write ghost stories. = Hayalet öyküsü yazalım.
+kon: Nell: Mine is about a router that whispers at night. = Benimki geceleri fısıldayan bir modem hakkında.
+kon: Rory: What does it whisper? = Ne fısıldıyor?
+kon: Nell: "Go outside." = “Dışarı çık.”
+kon: Rory: That's the scariest thing I've ever heard! = Bu, duyduğum en ürkütücü şey!
+soz: router = modem, yönlendirici
+[dene]
+sec|1816 neden “yazsız yıl”dı?|Bir yanardağ püskürmüştü.|Savaş vardı.;Göl taşmıştı.;Takvim değişmişti.|Tambora, 1815
+sec|En içteki kutuda kim konuşur?|{the creature}|{the captain};{Victor};{Mary Shelley}|Kutu içinde kutu
+[test]
+esle|Yılı olayla eşleştir.|1815={a volcano erupted};1816={a summer without sun};1818={the novel came out};1928={penicillin was discovered}||Zaman çizgisi
+sirala|“Yanardağ püskürdü ve gök karardı.”|{The volcano erupted and the sky went dark.}|{darkness}|{go dark} kararmak
+sec|{Her new book ___ next week.}|{comes out}|{comes in};{comes off};{comes up}|yayımlanmak
+
+@ 7|Konuşma|An invention that went wrong
+anlat: İki dakikalık bir sunum hazırlayacağız: ters giden bir buluş! Örneği dinle ve oku. Kaç bağlaç duyuyorsun: {however, as a result, although}?
+oku: Good evening, everyone. My invention was a toaster that says good morning. = Herkese iyi akşamlar. Buluşum “günaydın” diyen bir ekmek kızartma makinesiydi.
+oku: To begin with, it worked. It said “Good morning!” and my mother was delighted. = Başlangıçta çalıştı. “Günaydın!” dedi, annem çok sevindi.
+oku: However, I should have tested it on a Sunday. = Ancak onu bir pazar günü denemeliydim.
+oku: On Sundays nobody wants to hear “Good morning” at six o'clock. = Pazarları kimse saat altıda “Günaydın” duymak istemez.
+oku: As a result, my brother threw a slipper at it. After that it only said “Ouch!” = Bunun sonucunda kardeşim ona terlik fırlattı. Ondan sonra yalnızca “Ah!” dedi.
+oku: If I had added an off button, we would all have slept longer. = Bir kapatma düğmesi ekleseydim hepimiz daha uzun uyurduk.
+oku: What did I learn? Test everything, and listen to sleepy people. = Ne öğrendim? Her şeyi sına ve uykulu insanları dinle.
+oku: My next invention is a silent alarm clock. It doesn't work, but everybody loves it. = Sıradaki buluşum sessiz bir çalar saat. Çalışmıyor ama herkes bayılıyor.
+soz: toaster = ekmek kızartma makinesi
+soz: slipper = terlik
+soz: add = eklemek
+soz: off button = kapatma düğmesi
+soz: sleepy = uykulu
+soz: delighted = çok sevinmiş
+soz: test = sınamak, denemek
+soz: ouch = ah! (acı)
+tablo: Problem – cause – lesson|Part;Phrase|idea;{My invention was ...}|good start;{To begin with, it ...}|problem;{However, ...}|result;{As a result, ...}|regret;{I should have ...}|lesson;{What did I learn?}
+anlat: Kendi yanlışını gülerek anlatmak dinleyeni kazandırır. Sır şurada: Yanlışı küçültme, suçu başkasına atma ({my brother} değil, {I should have ...}).
+yanlis: {My mother was very delighted.}|{My mother was absolutely delighted.}|{delighted} zaten çok güçlü
+yanlis: {If I would add a button, ...}|{If I had added a button, ...}|Geçmiş düş: {had} + üçüncü biçim
+orn: I added too much salt. = Çok fazla tuz ekledim.
+orn: The sleepy cat didn't notice the mouse. = Uykulu kedi fareyi fark etmedi.
+anlat: Konuşma görevi: Ters giden bir buluşunu (gerçek ya da uydurma) iki dakikada anlat. Altı bölümü sırala. Bir {I wish I had ...} ekle ve komik bir “sıradaki buluş” ile bitir.
+[dene]
+sec|Buluşun eksiği neydi?|kapatma düğmesi|ekmek;ses;kablo|{an off button}
+sec|{As a result} neyi gösterir?|sonucu|nedeni;örneği;karşıtlığı|bunun sonucunda
+dinle|{If I had added a button, we would have slept.}|Bir düğme ekleseydim uyurduk.|Düğme eklersem uyuruz.;Düğmeye basıp uyuduk.;Uyurken düğmeyi unuttum.|geçmiş düş
+sirala|“Çok fazla tuz ekledim.”|{I added too much salt.}|{many}|Sayılamaz: {too much}
+yaz|“Terlik” (tek) sözcüğünü İngilizce yaz.|{slipper}||{slip-per}
+[test]
+sec|Kardeşi neden terlik fırlattı?|Pazar sabahı uyandırıldığı için|Ekmek yandığı için;Şaka yaptığı için;Makineyi istediği için|{On Sundays ... at six o'clock}
+esle|Bölümü kalıbıyla eşleştir.|sorun={However, ...};sonuç={As a result, ...};pişmanlık={I should have ...};ders={What did I learn?}||Sunum
+dinle|{I should have tested it.}|Onu denemeliydim.|Onu denedim.;Onu deneyeceğim.;Sınavı geçtim.|{should have} + üçüncü biçim
+sirala|“Annem çok sevindi.”|{My mother was absolutely delighted.}|{very}|Güçlü sıfat: {absolutely}
+yaz|“Uykulu” sözcüğünü İngilizce yaz.|{sleepy}||{sleep} + y
+sec|{It doesn't work, but everybody loves it.} neden komik?|Çalmayan saat uyutmaya yarar.|Saat çok pahalıdır.;Saat çok güzeldir.;Saat çalınmıştır.|{a silent alarm clock}
+sec|Yanlışını anlatırken en iyi yol hangisi?|{I should have ...}|{It was his fault.};{Nobody told me.};{It wasn't a mistake.}|Sorumluluk almak
+sec|{sheep} gibi {salt} da özel: Hangisi doğru?|{too much salt}|{too many salt};{too much salts};{a too salt}|Sayılamaz ad
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özeti oku. Sonra geçen haftadan bir “keşke” ve bir “iyi ki” yaz.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Geçmiş düş;{If I had known, ...}|Keşke;{I wish I had ...}|-miş olmalı;{must have done}|-diği hâlde;{although, despite}|Yana, karşı;{in favour of, against}|Üstelik, özetle;{what's more, to sum up}|Çıkmak (kitap);{come out}
+anlat: Çeviri tuzağı: Türkçe “bilseydim” iki zamana uyar; “-miş olmalı” ile “-meliydi” de yakın görünür. {He must have eaten} (yemiş olmalı: tahmin) – {He should have eaten} (yemeliydi: ama yemedi).
+yanlis: “Yemiş olmalı.” = {He should have eaten.}|“Yemiş olmalı.” = {He must have eaten.}|Tahmin: {must have}
+orn: I'm glad I listened to you. = İyi ki seni dinlemişim.
+orn: If nobody had made mistakes, we wouldn't have museums. = Kimse yanlış yapmasaydı müzelerimiz olmazdı.
+orn: She must have forgotten the time. = Zamanı unutmuş olmalı.
+soz: I'm glad = memnunum; iyi ki
+kultur: Mary Shelley tek romanla durmadı: {The Last Man} (1826) adlı kitabında 21. yüzyılın sonunda bir salgından sağ kalan son insanı anlattı. Geleceği düşlemek onda bir alışkanlıktı. Bugün bilimkurgu yazarları onu sık sık “büyük anneleri” sayar.
+oku: The last button = Son düğme
+oku: Dr Quill built a robot to do everything that she hated: washing-up, shopping and saying sorry. = Dr. Quill nefret ettiği her şeyi yapsın diye bir robot yaptı: bulaşık, alışveriş ve özür dilemek.
+oku: It was excellent at sorry. It said sorry to the neighbours, to the bank and to her sister. = Özürde çok başarılıydı. Komşulardan, bankadan ve kız kardeşinden özür diledi.
+oku: After a year everybody had forgiven Dr Quill, but nobody came to dinner. = Bir yıl sonra herkes Dr. Quillʼi bağışlamıştı ama kimse yemeğe gelmiyordu.
+oku: “Why?” she asked. “You do it perfectly.” = “Neden?” diye sordu. “Kusursuz yapıyorsun.”
+oku: “I say the words,” said the robot, “but they always look behind me, to see if you are there.” = “Sözleri söylüyorum,” dedi robot, “ama siz orada mısınız diye hep arkama bakıyorlar.”
+oku: That night she put on her coat and walked to her sister's house in the rain. = O gece paltosunu giydi, yağmurda kız kardeşinin evine yürüdü.
+oku: She had prepared a long speech. When the door opened, she only said, “I should have come myself.” = Uzun bir konuşma hazırlamıştı. Kapı açılınca yalnızca “Kendim gelmeliydim,” dedi.
+oku: At home the robot washed two cups, smiled at the clock and, for the first time, had the evening off. = Evde robot iki fincan yıkadı, saate gülümsedi ve ilk kez akşam izni yaptı.
+soz: washing-up = bulaşık yıkama
+soz: excellent = çok başarılı, harika
+soz: forgive – forgave – forgiven = bağışlamak
+soz: behind = arkasında
+soz: prepare = hazırlamak
+soz: have the evening off = akşam izinli olmak
+soz: myself = kendim
+anlat: Söz oyunu: {off} iki işte birden: {off button} (kapatma düğmesi) ve {evening off} (izin akşamı). Başlıktaki “son düğme” robotu kapatmak yerine ona izin verdi!
+anlat: Yazma görevi: Kız kardeşi ne yanıt verdi? Sekiz tümceyle yaz. Bir {I wish}, bir {although}, bir {must have} olsun.
+[dene]
+sec|İnsanlar neden yemeğe gelmiyordu?|Özrü kendisi dilememişti.|Yemekleri kötüydü.;Robottan korkuyorlardı.;Evi uzaktaydı.|{to see if you are there}
+sec|“Yemeliydi, ama yemedi.” hangisidir?|{He should have eaten.}|{He must have eaten.};{He might have eaten.};{He can't have eaten.}|{should have}
+sirala|“Kendim gelmeliydim.”|{I should have come myself.}|{came}|{should have} + üçüncü biçim
+yaz|“Eklemek” fiilini İngilizce yaz.|{add}||{a-d-d}
+dinle|{I'm glad I listened to you.}|İyi ki seni dinlemişim.|Keşke dinleseydim.;Beni dinlediğin için sağ ol.;Seni dinlemek istemiyorum.|{I'm glad}
+[test]
+sec|{She had the evening off.} ne demektir?|Akşam izinliydi.|Akşam ışığı kapattı.;Akşam dışarı çıktı.;Akşam hastaydı.|{off} izinli
+sirala|“Yorgun olduğu hâlde güldü.” (kadın)|{Although she was tired, she laughed.}|{despite}|Cümle gelince {although}
+dinle|{She must have forgotten the time.}|Zamanı unutmuş olmalı.|Zamanı unutmamalı.;Saati evde unuttu.;Saat bozulmuş olmalı.|{must have} + üçüncü biçim
+sec|Boşluğa ne gelir? {If he ___ asked, I would have helped.}|{had}|{has};{would};{did}|geçmiş düş
+yaz|“Yanardağ” sözcüğünü İngilizce yaz.|{volcano}||{vol-ca-no}
+sec|{despite} sonrasında ne gelir?|ad|tam cümle;{that};{if}|{despite the rain}
+esle|İki yarıyı birleştir.|{I wish}={I had taken an umbrella.};{Despite the rain,}={we had a picnic.};{The chair is warm:}={someone must have been here.};{What did I learn?}={Test everything.}||Ünitenin kalıpları
+sec|“Son düğme” neyi değiştirdi?|robota izin verdi|robotu bozdu;kapıyı açtı;müziği başlattı|{the evening off}
+
+@@
+sec|Boşluğa ne gelir? {I wish I ___ taller.} (şimdi)|{were}|{am};{will be};{have been}|{I wish} + geçmiş
+dinle|{Someone must have taken my keys.}|Biri anahtarlarımı almış olmalı.|Biri anahtarımı almalı.;Anahtarlarımı kimse almadı.;Anahtarları sen al.|{must have}
+sirala|“Yağmura karşın dışarı çıktık.”|{Despite the rain we went out.}|{although}|Ad: {despite}
+sec|{do an experiment}: {experiment} ne demektir?|deney|sonuç;ilaç;küf|{do}
+yaz|“Sonuç” (deneyin) sözcüğünü İngilizce yaz.|{result}||{re-sult}

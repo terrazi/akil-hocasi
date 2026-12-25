@@ -1,0 +1,288 @@
+@ 1
+tablo: Üç basamak|Arkadaşa;“Siz”;Çok kibar|{მოდი};{მოდით};{მობრძანდით}|{დაჯექი};{დაჯექით};{დაბრძანდით}|{ჭამე};{ჭამეთ};{მიირთვით}|{მითხარი};{მითხარით};{მიბრძანეთ}
+tablo: Ben ve siz|Kime?;Söz|size saygı;{თქვენ ექიმი ბრძანდებით?}|bana alçakgönüllülük;{მე ექიმი გახლავართ.}
+anlat: Altın kural: Yüksek sözler başkası içindir, kendin için değil. {ბრძანდები-} yalnız “siz”e söylenir. Kendinden söz ederken {ვარ} ya da alçakgönüllü {გახლავართ} de.
+yanlis: {მე ნინო ვბრძანდები.}|{მე ნინო გახლავართ.}|Kendine {ბრძანდები-} denmez.
+yanlis: {როგორ ბრძანდები, ბატონო?}|{როგორ ბრძანდებით, ბატონო?}|Kibar biçim hep {-თ} ile
+soz: გახლავართ = ... -im (alçakgönüllü “ben”)
+soz: მიბრძანეთ = buyurun, söyleyin
+soz: თავაზიანი = kibar
+soz: უფროსი = (yaşça) büyük; amir
+soz: უმცროსი = (yaşça) küçük
+soz: თქვენობით = “siz” diye (konuşmak)
+soz: შენობით = “sen” diye (konuşmak)
+soz: აღმოჩნდა = ... çıktı (ortaya çıktı)
+orn: მე თქვენი ახალი მეზობელი გახლავართ. = Ben yeni komşunuzum.
+orn: უფროსებს თქვენობით ველაპარაკებით. = Büyüklerle “siz” diye konuşuruz.
+orn: თავაზიანი სიტყვა არაფერი ღირს. = Kibar söz para istemez.
+orn: შენობით ვილაპარაკოთ! = “Sen” diye konuşalım!
+kon: ნიკო: მობრძანდით, ჯერ თქვენ! = Buyurun, önce siz!
+kon: ზურაბი: არა, გთხოვთ, ჯერ თქვენ! = Hayır, rica ederim, önce siz!
+kon: ნიკო: თქვენ უფროსი ბრძანდებით. = Siz benden büyüksünüz.
+kon: ზურაბი: თქვენ კი სტუმარი ბრძანდებით. = Siz ise konuksunuz.
+kon: ბავშვი: უკაცრავად, შეიძლება გავიარო? = Affedersiniz, geçebilir miyim?
+kon: ნიკო: რა თქმა უნდა, მობრძანდით! = Elbette, buyurun!
+kon: ზურაბი: ხედავთ? ყველაზე თავაზიანი ის აღმოჩნდა. = Gördünüz mü? En kibarı o çıktı.
+[dene]
+sec|“Ben yeni komşunuzum.” için en uygun söz?|{მე თქვენი ახალი მეზობელი გახლავართ.}|{მე თქვენი ახალი მეზობელი ვბრძანდები.};{თქვენ ახალი მეზობელი გახლავართ.};{მე მეზობელი მობრძანდით.}|Alçakgönüllü “ben”
+sec|{თქვენობით} konuşmak ne demektir?|“siz” diye konuşmak|bağırarak konuşmak;hızlı konuşmak;“sen” diye konuşmak|{თქვენ} siz
+[test]
+esle|Gündelik sözü kibar kardeşiyle eşleştir.|{მოდი}={მობრძანდით};{დაჯექი}={დაბრძანდით};{ჭამე}={მიირთვით};{მითხარი}={მიბრძანეთ}||Kibarlık basamakları
+sirala|“Affedersiniz, buradan geçebilir miyim?”|{უკაცრავად, შეიძლება აქედან გავიარო?}|{გავდივარ}|{შეიძლება} + istek biçimi
+sec|{უმცროსი} kimdir?|yaşça küçük olan|yaşça büyük olan;müdür;konuk|{უფროსი} karşıtı
+
+@ 2
+tablo: Dört adımlı şikâyet|Adım;Örnek|olgu;{ქუჩის ლამპა არ ანთია.}|süre;{უკვე ათი დღეა.}|sonuç;{სიბნელეში კიბე არ ჩანს.}|rica;{გთხოვთ, შეცვალოთ.}
+tablo: Özür ve yanıt|Söz;Türkçe|{ბოდიშს გიხდით};Özür dilerim (resmî)|{არა უშავს};Zararı yok|{რა თქმა უნდა};Elbette|{ახლავე};Hemen
+anlat: {გთხოვთ} sözünden sonraki istek biçimi nesneyi yalın bırakır: {გთხოვთ, ლამპა შეცვალოთ.} Süren işte ise nesne {-ს} alırdı: {ლამპას ცვლიან} (lambayı değiştiriyorlar).
+yanlis: {გთხოვთ, დამეხმარებით.}|{გთხოვთ, დამეხმაროთ.}|Rica: istek biçimi
+yanlis: {თქვენ არასდროს მუშაობთ!}|{ლიფტი უკვე ერთი კვირაა, არ მუშაობს.}|Suçlama değil, bilgi
+soz: ლამპა = lamba
+soz: ანთია = yanıyor (ışık)
+soz: სიბნელე = karanlık
+soz: შეცვალოთ = değiştiresiniz
+soz: ბოდიშს გიხდით = özür dilerim (resmî)
+soz: არა უშავს = zararı yok
+soz: დროულად = zamanında
+soz: ბაყაყი = kurbağa|foto/1f438
+orn: ბოდიშს გიხდით დაგვიანებისთვის. = Geciktiğim için özür dilerim.
+orn: გთხოვთ, დროულად მიპასუხოთ. = Lütfen zamanında yanıt verin.
+orn: არა უშავს, ყველას ემართება. = Zararı yok, herkesin başına gelir.
+orn: სიბნელეში კიბე არ ჩანს. = Karanlıkta merdiven görünmüyor.
+soz: ემართება = başına geliyor
+kon: სტუმარი: უკაცრავად, ჩემს ოთახში ბაყაყი ზის. = Affedersiniz, odamda bir kurbağa oturuyor.
+kon: ადმინისტრატორი: ბოდიშს გიხდით! დიდი ხანია? = Özür dilerim! Uzun zamandır mı?
+kon: სტუმარი: გუშინ საღამოდან. მთელი ღამე მღეროდა. = Dün akşamdan beri. Bütün gece şarkı söyledi.
+kon: ადმინისტრატორი: სხვა ოთახი გნებავთ? = Başka bir oda arzu eder misiniz?
+kon: სტუმარი: არა. გთხოვთ, ბაყაყს უთხრათ, უფრო ჩუმად იმღეროს. = Hayır. Lütfen kurbağaya daha alçak sesle söylemesini söyleyin.
+kon: ადმინისტრატორი: დავწერ საჩივარში. = Şikâyete yazayım.
+kon: სტუმარი: და კიდევ დაწერეთ: ხმა კარგი აქვს. = Bir de şunu yazın: Sesi güzel.
+soz: ადმინისტრატორი = resepsiyon görevlisi, yönetici
+[dene]
+sec|Konuk gerçekte ne istiyor?|kurbağanın daha alçak sesle söylemesini|başka oda;parasını geri;kurbağayı almak|{უფრო ჩუმად იმღეროს}
+sec|{არა უშავს} ne zaman söylenir?|özre karşılık|selam verirken;teşekkür ederken;şikâyet ederken|zararı yok
+[test]
+esle|Adımı tümcesiyle eşleştir.|olgu={ლამპა არ ანთია};süre={უკვე ათი დღეა};sonuç={კიბე არ ჩანს};rica={გთხოვთ, შეცვალოთ}||Dört adım
+sirala|“Lütfen lambayı zamanında değiştirin.”|{გთხოვთ, ლამპა დროულად შეცვალოთ.}|{ლამპას}|İstek biçiminde nesne yalın
+dinle|{ბოდიშს გიხდით დაგვიანებისთვის.}|Geciktiğim için özür dilerim.|Geç kaldınız, bekleyin.;Beklediğiniz için teşekkürler.;Gecikmeyin lütfen.|{დაგვიანება} gecikme
+
+@ 3
+tablo: Form doldurmak|Alan;Türkçe|{სახელი};ad|{გვარი};soyadı|{დაბადების თარიღი};doğum tarihi|{მისამართი};adres|{ხელმოწერა};imza
+tablo: Soyadı sonları|Son;Yöre;Örnek|{-შვილი};doğu;{გოგებაშვილი}|{-ძე};batı;{ჭავჭავაძე}|{-იანი};Svaneti;{დადეშქელიანი}|{-ავა};Samegrelo;{ოკუჯავა}
+anlat: {შვილი} “çocuk”, {ძე} ise eski dilde “oğul” demektir. Yani soyadı “falanın çocuğu” diye başlar. Türkçedeki “-oğlu” gibi! Ama dikkat: Soyadı bir ipucudur, kesin kimlik değil. Kvareliʼli Ilia doğuluydu, soyadı {-ძე} ile biter.
+yanlis: {საბუთი ხელმოწერა აკლია.}|{საბუთს ხელმოწერა აკლია.}|Neyde eksik? {-ს}
+soz: გვარი = soyadı
+soz: მისამართი = adres
+soz: ფორმა = form
+soz: შეავსეთ = doldurun
+soz: ვადა = süre (geçerlilik)
+soz: ვადა გავიდა = süresi doldu
+soz: გარკვევით = açıkça, okunaklı
+soz: ნომერი = numara
+orn: გთხოვთ, ფორმა გარკვევით შეავსოთ. = Lütfen formu okunaklı doldurun.
+orn: პასპორტს ვადა გაუვიდა. = Pasaportun süresi doldu.
+orn: თქვენი გვარი როგორ იწერება? = Soyadınız nasıl yazılıyor?
+orn: ტელეფონის ნომერი აკლია. = Telefon numarası eksik.
+soz: გაუვიდა = (onunki) geçti, doldu
+kultur: Gürcü soyadları küçük bir harita gibidir. {-შვილი} daha çok doğuda (Kartli, Kaheti), {-ძე} batıda (İmereti, Guria) yaygındır. Svanetiʼde {-იანი}, Samegreloʼda {-ია, -უა, -ავა} duyulur. Yine de aileler yer değiştirir; harita her zaman tutmaz!
+[dene]
+sec|{-ძე} eki eskiden ne demekti?|oğul|kız;köy;dağ|{-შვილი} çocuk
+sec|{გარკვევით დაწერეთ} ne ister?|okunaklı yazmanızı|hızlı yazmanızı;kısa yazmanızı;yazmamanızı|açıkça
+[test]
+esle|Form alanını örneğiyle eşleştir.|{სახელი}={ელენე};{გვარი}={გოგებაშვილი};{ნომერი}=555 12 34;{მისამართი}={რუსთაველის ქუჩა, ხუთი}||Form
+sirala|“Soyadınız nasıl yazılıyor?”|{თქვენი გვარი როგორ იწერება?}|{წერს}|Edilgen: {იწერება}
+sec|“Pasaportun süresi doldu.” hangisidir?|{პასპორტს ვადა გაუვიდა.}|{პასპორტი დაიკარგა.};{პასპორტს ხელმოწერა აკლია.};{პასპორტი ძალაშია.}|{ვადა}
+
+@ 4
+tablo: Dairede dört soru|Soru;Yanıt|ne?;{ცნობა მჭირდება.}|niçin?;{სკოლისთვის.}|ne zaman?;{როდის იქნება მზად?}|nereye?;{სად მივიდე?}
+tablo: Postanede|Eşya;Türkçe|{კონვერტი};zarf|{მარკა};pul|{ამანათი};koli|{ღია ბარათი};kartpostal
+anlat: {თუ} burada “mi yoksa” demektir: {ჩვეულებრივი თუ დაზღვეული?} (normal mi, sigortalı mı?). Seçenek sorarken Türkçedeki iki “mi” yerine Gürcücede ortada tek {თუ} yeter.
+yanlis: {წერილს მინდა გავგზავნო.}|{წერილი მინდა გავგზავნო.}|İstek biçiminde nesne yalın
+soz: ფოსტა = postane, posta
+soz: მარკა = pul
+soz: კონვერტი = zarf
+soz: ამანათი = koli
+soz: ჩვეულებრივი = sıradan, normal
+soz: დაზღვეული = sigortalı
+soz: განსხვავება = fark
+soz: ოდესმე = bir gün, herhangi bir zaman
+orn: კონვერტზე მისამართი დაწერეთ. = Zarfın üzerine adresi yazın.
+orn: რა განსხვავებაა ამ ორ სიტყვას შორის? = Bu iki sözcük arasındaki fark nedir?
+orn: ეს ამანათი ძალიან მძიმეა. = Bu koli çok ağır.
+orn: ოდესმე სტამბოლში ჩამოვალ. = Bir gün İstanbulʼa geleceğim.
+kon: ანა: გამარჯობა! ეს წერილი სტამბოლში მინდა გავგზავნო. = Merhaba! Bu mektubu İstanbulʼa göndermek istiyorum.
+kon: თანამშრომელი: ჩვეულებრივი თუ დაზღვეული? = Normal mi, sigortalı mı?
+kon: ანა: რა განსხვავებაა? = Fark nedir?
+kon: თანამშრომელი: ჩვეულებრივი ოდესმე მივა. დაზღვეული აუცილებლად მივა. = Normal olan bir gün varır. Sigortalı olan mutlaka varır.
+kon: ანა: და როდის? = Peki ne zaman?
+kon: თანამშრომელი: ესეც ოდესმე. = O da bir gün.
+kon: ანა: მაშინ ლამაზი მარკა მაჩვენეთ, რომ წერილმა გზაში არ მოიწყინოს. = O zaman bana güzel bir pul gösterin de mektup yolda sıkılmasın.
+kon: თანამშრომელი: აი, ზღვა, მთა და კატა. = İşte deniz, dağ ve kedi.
+kon: ანა: კატა, რა თქმა უნდა. = Kedi, elbette.
+soz: აუცილებლად = mutlaka
+soz: მოიწყინოს = sıkılsın, canı sıkılsın
+[dene]
+sec|Normal ile sigortalı mektup arasındaki fark neydi?|Sigortalı olan mutlaka varır.|Sigortalı daha hızlıdır.;Normal daha pahalıdır.;Fark yoktu.|{აუცილებლად მივა}
+sec|Ana neden güzel pul istedi?|Mektup sıkılmasın diye|Koleksiyon için;Ucuz olduğu için;Görevli önerdiği için|{არ მოიწყინოს}
+[test]
+esle|Eşyayı işiyle eşleştir.|{მარკა}=zarfa yapıştırılır;{კონვერტი}=içine mektup konur;{ამანათი}=içinde eşya vardır;{ღია ბარათი}=bir yüzü resimlidir||Postane
+sirala|“Bu mektubu göndermek istiyorum.”|{მინდა ეს წერილი გავგზავნო.}|{წერილს}|İstek: nesne yalın
+dinle|{როდის იქნება მზად?}|Ne zaman hazır olur?|Neden hazır değil?;Kim hazırladı?;Şimdi hazır mı?|{მზად} hazır
+
+@ 5
+tablo: Seslenme ve kapanış|Tür;Başlangıç;Bitiş|resmî;{პატივცემულო ...!};{პატივისცემით}|yakın;{ძვირფასო ...!};{სიყვარულით}|gündelik;{გამარჯობა!};{მალე გნახავ!}
+anlat: Bank geldi, ama öykü bitmedi. Birkaç gün sonra Sabaʼnın posta kutusunda bir zarf vardı. (ders için yazıldı)
+oku: „ძვირფასო საბა! = “Sevgili Saba!
+oku: შენი წერილი მივიღე და დიდხანს ვფიქრობდი. = Mektubunu aldım ve uzun süre düşündüm.
+oku: ჩვენთან ყოველდღე ბევრი საჩივარი მოდის. შენს წერილში კი ერთი ბაბუა ცხოვრობდა. = Bize her gün çok şikâyet gelir. Senin mektubunda ise bir dede yaşıyordu.
+oku: ხელოსანმა სკამი განზრახ უფრო განიერი გააკეთა. = Usta bankı bilerek daha geniş yaptı.
+oku: ერთი ადგილი ბაბუასთვის არის, მეორე – შენთვის. მესამე ადგილი ჩემია. = Bir yer deden için, ikincisi senin için. Üçüncü yer benim.
+oku: ზღაპრები მეც მიყვარს, მაგრამ დიდი ხანია, არავინ მიყვება. = Masalları ben de severim ama çoktandır kimse bana anlatmıyor.
+oku: პარასკევს ექვს საათზე მოვალ. გთხოვთ, გრძელი ზღაპარი აირჩიოთ. = Cuma altıda gelirim. Lütfen uzun bir masal seçin.
+oku: პატივისცემით, შენი მერი“. = Saygılarımla, başkanın.”
+soz: ძვირფასო = sevgili, değerli (seslenme)
+soz: დიდხანს = uzun süre
+soz: განზრახ = bilerek
+soz: განიერი = geniş
+soz: ადგილი = yer
+soz: დიდი ხანია = çoktandır
+soz: სიყვარულით = sevgiyle
+yanlis: {პატივცემული ბატონო მერო!}|{პატივცემულო ბატონო მერო!}|Seslenirken sıfat da {-ო} alır.
+orn: სიყვარულით, შენი ბებია. = Sevgiyle, ninen.
+orn: წერილს დიდხანს ველოდი. = Mektubu uzun süre bekledim.
+orn: ეს ადგილი განზრახ დავტოვე ცარიელი. = Bu yeri bilerek boş bıraktım.
+soz: დავტოვე = bıraktım
+[dene]
+sec|Bank neden geniş yapıldı?|Üç kişi otursun diye|Tahta çoktu;Usta yanıldı;Dede kiloluydu|{მესამე ადგილი ჩემია}
+sec|{შენს წერილში ერთი ბაბუა ცხოვრობდა} ne demek ister?|Mektup canlı bir insanı gösteriyordu.|Dede postanede yaşıyordu.;Mektup çok uzundu.;Dede yazmıştı.|Ayrıntının gücü
+[test]
+sirala|“Mektubu uzun süre bekledim.”|{მე წერილს დიდხანს ველოდი.}|{წერილი}|{ველოდი}: beklenen {-ს}
+esle|Mektubu kapanışıyla eşleştir.|belediyeye={პატივისცემით};nineye={სიყვარულით};arkadaşa={მალე გნახავ!};öğretmene={გმადლობთ, თქვენი მოსწავლე}||Kapanışlar
+dinle|{პარასკევს ექვს საათზე მოვალ.}|Cuma altıda gelirim.|Cuma günü altı kişiyiz.;Altı gün sonra gelirim.;Perşembe altıda gelin.|{პარასკევი} cuma
+
+@ 6
+tablo: Tabelalar|Yazı;Türkçesi|{შესასვლელი};Giriş|{გასასვლელი};Çıkış|{ფრთხილად!};Dikkat!|{თავისუფალია};Boş|{დაკავებულია};Dolu|{ნუ შეეხებით!};Dokunmayınız!
+anlat: Önceki dersin çeviri görevine bir çözüm: {მუზეუმი შაბათს ღიაა. შესვლა უფასოა. გთხოვთ, სურათებს ნუ შეეხებით.} Seninki farklıysa üç şeye bak: gün doğru mu, “ücretsiz” var mı, yasak kibar mı?
+yanlis: “Boş” (oda, yer) = {ცარიელია}|“Boş” (oda, yer) = {თავისუფალია}|{ცარიელი}: içi boş; {თავისუფალი}: sahibi yok
+soz: შესასვლელი = giriş (kapı)
+soz: გასასვლელი = çıkış (kapı)
+soz: ფრთხილად = dikkat, dikkatle
+soz: დაკავებულია = dolu, meşgul
+soz: სველი = ıslak
+soz: ნუ შეეხებით = dokunmayınız
+orn: ეს ადგილი თავისუფალია? = Bu yer boş mu?
+orn: ფრთხილად, იატაკი სველია! = Dikkat, yer ıslak!
+orn: გასასვლელი მარცხნივ არის. = Çıkış solda.
+orn: ჭიქა ცარიელია, სკამი კი თავისუფალია. = Bardak boş, sandalye ise serbest.
+kultur: Dünyanın en ender pullarından biri Tiflisʼte doğdu. 1857 yazında kentin kendi postası için basılan bu küçük kabartma puldan bugün yalnızca birkaç örnek biliniyor. O çağda bir mektup pulla yola çıkardı; şimdi o pul, mektuplardan kat kat değerli!
+kon: ელიფი: ამ კარზე რა წერია? = Bu kapıda ne yazıyor?
+kon: საბა: „გასასვლელი“. = “Çıkış”.
+kon: ელიფი: მაგრამ ჩვენ შემოვედით აქედან! = Ama biz buradan girdik!
+kon: საბა: ჩვენთვის შესასვლელი იყო. მათთვის გასასვლელია. = Bizim için girişti. Onlar için çıkış.
+kon: ელიფი: და შუაში ვინ დგას? = Peki ortada duran kim?
+kon: საბა: ფილოსოფოსი. ის ვერ წყვეტს. = Filozof. Karar veremiyor.
+soz: წყვეტს = karar veriyor; kesiyor
+soz: ფილოსოფოსი = filozof
+[dene]
+sec|Kapıda {დაკავებულია} yazıyorsa ne yaparsın?|beklersin|girersin;dokunmazsın;ödersin|dolu
+sec|Tiflis pulu hangi yılda basıldı?|1857|1819;1877;1918|Kentin kendi postası
+[test]
+esle|Tabelayı anlamıyla eşleştir.|{შესასვლელი}=giriş;{გასასვლელი}=çıkış;{ფრთხილად!}=dikkat;{თავისუფალია}=boş||Tabela okumak
+sirala|“Dikkat, yer ıslak!”|{ფრთხილად, აქ იატაკი სველია!}|{სველად}|{იატაკი} döşeme
+sec|“Bardak boş.” hangisidir?|{ჭიქა ცარიელია.}|{ჭიქა თავისუფალია.};{ჭიქა დაკავებულია.};{ჭიქა ღიაა.}|İçi boş: {ცარიელი}
+
+@ 7|Dinleme|Kayıp eşya bürosu
+anlat: Bir şemsiye kayboldu. Önce metne bakmadan dinle: Şemsiyenin özel işareti ne? Büroda başka kim var?
+kon: ნინო: გამარჯობა! ქოლგა დავკარგე. = Merhaba! Şemsiyemi kaybettim.
+kon: თანამშრომელი: დაბრძანდით. სად და როდის? = Buyurun, oturun. Nerede ve ne zaman?
+kon: ნინო: გუშინ, ავტობუსში. = Dün, otobüste.
+kon: თანამშრომელი: რა ფერის ბრძანდება? = Kendileri ne renk acaba?
+kon: ნინო: ვინ? = Kim?
+kon: თანამშრომელი: ქოლგა. = Şemsiye.
+kon: ნინო: წითელი. ხის სახელურით. = Kırmızı. Ahşap saplı.
+kon: თანამშრომელი: აქ სამი წითელი ქოლგა ბრძანდება. თქვენსას რა ნიშანი აქვს? = Burada üç kırmızı şemsiye bulunuyor. Sizinkinin işareti nedir?
+kon: ნინო: ერთი ნახვრეტი. იქიდან ვარსკვლავებს ვუყურებ. = Bir deliği var. Oradan yıldızlara bakıyorum.
+kon: თანამშრომელი: აი, ისიც! გთხოვთ, ხელი მოაწეროთ. = İşte o! Lütfen imzalayın.
+kon: ნინო: დიდი მადლობა! და ეს კატა ვისია? = Çok teşekkürler! Peki bu kedi kimin?
+kon: თანამშრომელი: უცნობია. სამი წელია, პატრონს ელოდება. = Bilinmiyor. Üç yıldır sahibini bekliyor.
+kon: ნინო: საწყალი! = Zavallı!
+kon: თანამშრომელი: არა უშავს. ახლა აქ მუშაობს. = Zararı yok. Artık burada çalışıyor.
+soz: დავკარგე = kaybettim
+soz: ნიშანი = işaret; not
+soz: ვარსკვლავი = yıldız
+soz: ელოდება = bekliyor
+soz: საწყალი = zavallı
+soz: თქვენსას = sizinkine, sizinkinde
+soz: ბიურო = büro
+tablo: Eşyayı betimlemek|Soru;Yanıt|{რა ფერისაა?};{წითელი}|{რისგან არის?};{ხისგან}|{რა ზომისაა?};{პატარა}|{რა ნიშანი აქვს?};{ერთი ნახვრეტი}
+anlat: Görevlinin şakası kibarlıkta: {ბრძანდება} yalnız saygı duyulan insanlara söylenir. O ise şemsiyeye “kendileri” diyor! Bir sözün komik olması için yanlış yerde, ciddi yüzle söylenmesi yeter.
+yanlis: {ქოლგას დავკარგე.}|{ქოლგა დავკარგე.}|Bitmiş iş: nesne yalın
+yanlis: {ჩემი ქოლგა აქ ბრძანდება.} (ciddi)|{ჩემი ქოლგა აქ არის.}|{ბრძანდება} eşyaya değil, insana
+orn: გასაღები დავკარგე და კარი დაკეტილია. = Anahtarı kaybettim, kapı da kilitli.
+orn: ძაღლი სადგურზე პატრონს ელოდება. = Köpek istasyonda sahibini bekliyor.
+[dene]
+sec|Şemsiyenin işareti neydi?|bir delik|ahşap sap;bir yıldız;bir ad|{ერთი ნახვრეტი}
+sec|Kedi neden büroda?|Sahibini beklerken işe başlamış.|Ninoʼnun kedisi.;Şemsiye arıyor.;Yanlışlıkla girmiş.|{ახლა აქ მუშაობს}
+dinle|{იქიდან ვარსკვლავებს ვუყურებ.}|Oradan yıldızlara bakıyorum.|Orada yıldız yok.;Yıldızlar bana bakıyor.;Yıldızları sayıyorum.|{ვუყურებ} bakıyorum
+sirala|“Anahtarı kaybettim.”|{მე სახლის გასაღები დავკარგე.}|{გასაღებს}|Nesne yalın
+yaz|“Yıldız” sözcüğünü Gürcüce yaz.|{ვარსკვლავი}||{ვარს-კვლა-ვი}
+[test]
+sec|Görevlinin sözünde komik olan nedir?|Şemsiyeye saygılı söz kullanması|Yüksek sesle konuşması;Rengi unutması;Kapıyı kapatması|{ბრძანდება}
+esle|Soruyu yanıtıyla eşleştir.|{რა ფერისაა?}={წითელი};{სად დაკარგეთ?}={ავტობუსში};{როდის?}={გუშინ};{ვისია კატა?}={უცნობია}||Kayıp eşya
+dinle|{ძაღლი პატრონს ელოდება.}|Köpek sahibini bekliyor.|Köpeğin sahibi yok.;Köpek kayboldu.;Sahibi köpeği arıyor.|{ელოდება}
+sirala|“Dün otobüste şemsiyemi kaybettim.”|{გუშინ ავტობუსში ქოლგა დავკარგე.}|{ქოლგას}|Bitmiş iş: nesne yalın
+yaz|“Zavallı” sözcüğünü Gürcüce yaz.|{საწყალი}||{საწ-ყა-ლი}
+sec|{რისგან არის?} neyi sorar?|neyden yapıldığını|nerede olduğunu;kimin olduğunu;kaç para olduğunu|{-გან}
+sec|Kedi kaç yıldır bekliyor?|üç|iki;on;bir|{სამი წელია}
+sec|Şemsiyesini alınca Nino ne yaptı?|imza attı|para ödedi;kediyi aldı;ağladı|{ხელი მოაწეროთ}
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özeti oku. Sonra aynı isteği üç basamakta söyle: arkadaşına, komşuna, müdüre.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Kibar davet;{მობრძანდით, დაბრძანდით}|Alçakgönüllü ben;{... გახლავართ}|Rica;{გთხოვთ, შეაკეთოთ}|Özür;{ბოდიშს გიხდით}|Eksik;{ხელმოწერა აკლია}|Mektup sonu;{პატივისცემით}|Boş yer;{თავისუფალია}
+anlat: Çeviri tuzağı: “Buyurun” tek sözcüktür ama Gürcücesi duruma göre değişir. Kapıda {მობრძანდით}, sandalyede {დაბრძანდით}, sofrada {მიირთვით}, bir şey uzatırken {ინებეთ}, konuşmaya çağırırken {მიბრძანეთ}.
+yanlis: {ინებეთ!} (kapıda)|{მობრძანდით!}|Gelene {მობრძანდით}, verirken {ინებეთ}
+orn: მობრძანდით, კარი ღიაა! = Buyurun, kapı açık!
+orn: საჩივარი დავწერე, მაგრამ ღიმილით. = Şikâyet yazdım ama gülümseyerek.
+orn: პატივს გცემთ. = Size saygı duyuyorum.
+soz: ღიმილი = gülümseme
+kultur: {პატივისცემა} (saygı) iki sözden kurulur: {პატივი} (onur) ve {ცემა} (vurmak, atmak). Yani tam tamına “onur atmak”! Türkçede “saygı duymak, saygı göstermek” deriz. Her dil saygıya başka bir eylem seçmiştir.
+soz: პატივი = onur, saygı
+oku: ცნობა ბედნიერების შესახებ = Mutluluk belgesi
+oku: მოხუცი ქალი დაწესებულებაში შევიდა: „ცნობა მჭირდება, რომ ბედნიერი ვარ“. = Yaşlı bir kadın daireye girdi: “Mutlu olduğuma dair bir belgeye ihtiyacım var.”
+oku: თანამშრომელმა სათვალე მოიხსნა: „ვისთვის გნებავთ?“ = Görevli gözlüğünü çıkardı: “Kimin için istiyorsunuz?”
+oku: „ჩემი შვილისთვის. შორს ცხოვრობს და ყოველდღე ღელავს.“ = “Çocuğum için. Uzakta yaşıyor ve her gün kaygılanıyor.”
+oku: „ასეთი ფორმა არ გვაქვს“, თქვა თანამშრომელმა. მერე სუფთა ფურცელი აიღო. = “Böyle bir formumuz yok,” dedi görevli. Sonra temiz bir kâğıt aldı.
+oku: „სახელი? გვარი? მიზეზი?“ – „ბაღში ვარდი გაიშალა“, უპასუხა ქალმა. = “Ad? Soyadı? Neden?” – “Bahçede bir gül açtı,” diye yanıtladı kadın.
+oku: თანამშრომელმა ყველაფერი ჩაწერა, ხელი მოაწერა და ბეჭედი დაარტყა. = Görevli her şeyi yazdı, imzaladı ve mührü bastı.
+oku: საღამოს თავის ეზოში ჩაიხედა. იქაც ვარდი იყო გაშლილი. დიდი ხანია, ალბათ. = Akşam kendi avlusuna baktı. Orada da bir gül açmıştı. Belki de çoktandır.
+soz: ბედნიერება = mutluluk
+soz: შესახებ = hakkında
+soz: დაწესებულება = kurum, daire
+soz: მოიხსნა = çıkardı (gözlük, şapka)
+soz: ვარდი = gül|foto/1f339
+soz: გაიშალა = açtı (çiçek)
+soz: დაარტყა = vurdu, bastı
+soz: ღელავს = kaygılanıyor, heyecanlanıyor
+anlat: Yazma görevi: Kadının çocuğu belgeyi alınca ne yanıt yazdı? {ძვირფასო დედა!} diye başla, {სიყვარულით} ile bitir (sekiz tümce). Bir resmî kalıbı şaka olarak kullan.
+[dene]
+sec|Görevli neden kendi avlusuna baktı?|Kadının sözü onu da uyandırdı.|Bir ses duydu.;Gül satacaktı.;Yağmur yağıyordu.|Gülü ilk kez gördü.
+sec|Birine kalem uzatırken ne dersin?|{ინებეთ}|{მობრძანდით};{დაბრძანდით};{მიირთვით}|buyurun, alın
+sirala|“Bahçede bir gül açtı.”|{ბაღში ერთი ვარდი გაიშალა.}|{ვარდმა}|{გაიშალა} geçişsiz
+yaz|“Mutluluk” sözcüğünü Gürcüce yaz.|{ბედნიერება}||{ბედ-ნი-ე-რე-ბა}
+dinle|{ასეთი ფორმა არ გვაქვს.}|Böyle bir formumuz yok.|Bu formu doldurun.;Form hazır değil.;Formu imzalayın.|{ასეთი} böyle
+[test]
+sec|{პატივისცემა} sözcüğünün içinde ne var?|onur ve “atmak”|el ve “yazmak”;ana ve “dil”;ekmek ve tuz|{პატივი + ცემა}
+sirala|“Size nasıl yardımcı olabilirim?”|{რით შემიძლია თქვენ დაგეხმაროთ?}|{დაგეხმარებით}|{შემიძლია} + istek biçimi
+dinle|{ბოდიშს გიხდით.}|Özür dilerim.|Rica ederim.;Teşekkür ederim.;Zararı yok.|Resmî özür
+sec|Boşluğa ne gelir? {გთხოვთ, ფორმა ___.}|{შეავსოთ}|{შეავსებთ};{ავსებთ};{შევსება}|Rica: istek biçimi
+yaz|“Adres” sözcüğünü Gürcüce yaz.|{მისამართი}||{მი-სა-მარ-თი}
+sec|Resmî bir mektup nasıl biter?|{პატივისცემით}|{სიყვარულით};{მალე გნახავ!};{ძვირფასო}|Saygılarımla
+esle|Durumu “buyurun” ile eşleştir.|kapıda={მობრძანდით};sandalyede={დაბრძანდით};sofrada={მიირთვით};bir şey uzatırken={ინებეთ}||Dört “buyurun”
+sec|{ცნობა ბედნიერების შესახებ} neden komik ve güzel?|Mutluluk resmî belgeyle kanıtlanmaz.|Belge çok pahalıdır.;Mühür yanlıştır.;Kadın şaka yapıyordur.|Resmî dil + duygu
+
+@@
+sec|{მე ექიმი გახლავართ} nasıl bir sözdür?|alçakgönüllü|kaba;soru;şaka|{გახლავართ}
+dinle|{ეს ადგილი თავისუფალია?}|Bu yer boş mu?|Bu yer sizin mi?;Burası uzak mı?;Bu yer dolu.|{თავისუფალი}
+sirala|“Lütfen formu imzalayın.”|{გთხოვთ, ფორმას ხელი მოაწეროთ.}|{მოაწერთ}|Rica: istek biçimi
+sec|{გვარი} ne demektir?|soyadı|ad;adres;imza|{-ძე, -შვილი}
+yaz|“Pul” sözcüğünü Gürcüce yaz.|{მარკა}||{მარ-კა}

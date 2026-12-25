@@ -1,0 +1,278 @@
+@ 1
+tablo: Haber ne kadar kesin?|Kalıp;Kesinlik|{დადასტურებულია};doğrulandı|{ცნობილია, რომ};biliniyor|{სავარაუდოდ};büyük olasılıkla|{ამბობენ, რომ};diyorlar ki|{უცნობია};bilinmiyor
+tablo: Kime göre?|Kaynak;Kalıp|müdür;{დირექტორის თქმით}|tanık;{მოწმის თქმით}|gazete;{გაზეთის ცნობით}|komşu;{მეზობლის თქმით}
+anlat: Yukarıdan aşağı indikçe haber zayıflar. İyi haberci merdivenin hangi basamağında durduğunu okura söyler. {ამბობენ, რომ} (diyorlar ki) en kaygan basamaktır: Kim diyor?
+yanlis: {დირექტორი თქმით}|{დირექტორის თქმით}|Kimin sözü? {-ის}
+yanlis: {გაზეთში ცნობით}|{გაზეთის ცნობით}|“-e göre”: {-ის ცნობით}
+soz: დადასტურებულია = doğrulandı
+soz: ამბობენ = diyorlar
+soz: ოფიციალურად = resmî olarak
+soz: ჭორი = dedikodu, söylenti
+soz: სანდო = güvenilir
+soz: მოწმე = tanık
+soz: გავრცელდა = yayıldı
+soz: აკვარიუმი = akvaryum
+orn: ჯერ არაფერია დადასტურებული. = Henüz hiçbir şey doğrulanmadı.
+orn: ქალაქში ჭორი გავრცელდა. = Kentte bir söylenti yayıldı.
+orn: მოწმის თქმით, კატა თვითონ წავიდა. = Tanığa göre kedi kendi gitti.
+orn: ეს წყარო სანდოა? = Bu kaynak güvenilir mi?
+kon: ნანა: ამბობენ, რომ მერს თევზი აჩუქეს. = Belediye başkanına balık armağan ettiklerini söylüyorlar.
+kon: ვანო: მე გავიგე, რომ ორი თევზი აჩუქეს. = Ben iki balık armağan ettiklerini duydum.
+kon: მაკა: მეზობლის თქმით, აკვარიუმი ჰქონდა! = Komşuya göre akvaryumu varmış!
+kon: ვანო: სავარაუდოდ, ზღვაც აქვს. = Büyük olasılıkla denizi de var.
+kon: ნანა: ბატონო მერო, ეს მართალია? = Sayın başkan, bu doğru mu?
+kon: მერი: ოფიციალურად გპასუხობთ: თევზი შევჭამე. = Resmî olarak yanıtlıyorum: Balığı yedim.
+[dene]
+sec|En kesin olan hangisidir?|{დადასტურებულია}|{ამბობენ, რომ};{სავარაუდოდ};{უცნობია}|doğrulandı
+sec|Balık söylentisinin aslı neydi?|Başkan bir balık yemişti.|Akvaryum almıştı.;Denizi vardı.;İki balığı kaçmıştı.|{თევზი შევჭამე}
+[test]
+esle|Kalıbı anlamıyla eşleştir.|{ცნობილია}=biliniyor;{უცნობია}=bilinmiyor;{ამბობენ}=diyorlar;{სავარაუდოდ}=büyük olasılıkla||Kesinlik merdiveni
+sirala|“Tanığa göre kedi kendi gitti.”|{მოწმის თქმით, კატა თვითონ წავიდა.}|{მოწმე}|{-ის თქმით}
+sec|{ჭორი} ne demektir?|söylenti|kaynak;tanık;başlık|{ჭორი გავრცელდა}
+
+@ 2
+tablo: Aynı konu, iki tümce|Olgu;Görüş|{წიგნს ასი გვერდი აქვს.};{წიგნი ძალიან გრძელია.}|{გუშინ წვიმდა.};{გუშინ ცუდი ამინდი იყო.}|{მატჩი ნულით ერთი დამთავრდა.};{მატჩი მოსაწყენი იყო.}
+tablo: Görüşün ipuçları|İpucu;Örnek|övgü, yergi;{საუკეთესო, საშინელი}|abartı;{ყოველთვის, არასდროს}|gereklilik;{უნდა}|kendini gösterme;{ჩემი აზრით}
+anlat: Bir tümcenin olgu olması doğru olduğu anlamına gelmez; denetlenebilir olduğu anlamına gelir. {წიგნს ასი გვერდი აქვს} yanlış çıkabilir ama sayabilirsin!
+yanlis: {ჩემი აზრი, ეს ფილმი მოსაწყენია.}|{ჩემი აზრით, ეს ფილმი მოსაწყენია.}|“Bence”: {ჩემი აზრით}
+yanlis: {მგონია ის მართალი.}|{მგონია, რომ ის მართალია.}|{მგონია, რომ} + tam cümle
+soz: მტკიცებულება = kanıt
+soz: შევამოწმოთ = denetleyelim, sınayalım
+soz: საუკეთესო = en iyi
+soz: საშინელი = korkunç
+soz: ეჭვი = kuşku
+soz: ეჭვი მეპარება = kuşkuluyum
+soz: მაცივარი = buzdolabı
+soz: ჭკვიანი = akıllı
+orn: შევამოწმოთ, მართალია თუ არა. = Doğru mu değil mi, denetleyelim.
+orn: ეჭვი მეპარება, რომ სპილო დაფრინავს. = Filin uçtuğundan kuşkuluyum.
+orn: ეს აზრია და არა ფაქტი. = Bu bir görüş, olgu değil.
+orn: მტკიცებულება სად არის? = Kanıt nerede?
+soz: დაფრინავს = uçuyor
+kon: ლუკა: ჩემი ძაღლი მსოფლიოში ყველაზე ჭკვიანია. ეს ფაქტია! = Köpeğim dünyanın en akıllısı. Bu bir olgu!
+kon: ელენე: ეს აზრია. მტკიცებულება გაქვს? = Bu bir görüş. Kanıtın var mı?
+kon: ლუკა: თავის სახელს იცნობს. = Adını tanıyor.
+kon: ელენე: ამას ბევრი ძაღლი აკეთებს. = Bunu çok köpek yapıyor.
+kon: ლუკა: კარს თვითონ აღებს. = Kapıyı kendi açıyor.
+kon: ელენე: ეს უკვე საინტერესოა. = Bu artık ilginç.
+kon: ლუკა: მაცივარსაც. = Buzdolabını da.
+kon: ელენე: და ვინ უფრო ჭკვიანია: ის თუ შენ? = Peki kim daha akıllı: o mu, sen mi?
+kon: ლუკა: ... ეს უკვე აზრია. = ... Bu artık bir görüş.
+[dene]
+sec|Hangisi olgudur?|{წიგნს ასი გვერდი აქვს.}|{წიგნი საუკეთესოა.};{წიგნი უნდა წაიკითხო!};{წიგნი მოსაწყენია.}|Sayabilirsin.
+sec|{ეჭვი მეპარება} ne demektir?|Kuşkuluyum.|Eminim.;Biliyorum.;Korkuyorum.|{ეჭვი} kuşku
+[test]
+esle|Tümceyi türüyle eşleştir.|{გუშინ წვიმდა.}=olgu;{საშინელი ამინდი იყო.}=görüş;{წვიმს?}=soru;{ქოლგა აიღე!}=buyruk||Tümce türleri
+sirala|“Doğru mu değil mi, denetleyelim.”|{შევამოწმოთ, მართალია თუ არა.}|{რომ}|{თუ არა} -ip -mediği
+sec|Görüşün ipucu hangisidir?|{საუკეთესო}|{ასი გვერდი};{რვა საათზე};{ათას რვაას წელს}|Değer sözcüğü
+
+@ 3
+tablo: Ne sıklıkta çıkar?|Süre;Sıfat|gün;{ყოველდღიური}|hafta;{ყოველკვირეული}|ay;{ყოველთვიური}|yıl;{ყოველწლიური}
+tablo: Gazetenin sayfaları|Bölüm;Türkçe|{სპორტი};spor|{კულტურა};kültür|{ამინდი};hava durumu|{განცხადებები};ilanlar|{კროსვორდი};bulmaca
+anlat: {ყოველ-} (her) + zaman + {-ური}: {ყოველ + თვე + ური → ყოველთვიური}. Tek kalıpla dört sözcük kazandın!
+yanlis: {ახალი ამბავები}|{ახალი ამბები}|{ამბავი → ამბები}: {ავ} düşer
+yanlis: {გაზეთს წერს, რომ ...}|{გაზეთი წერს, რომ ...}|Yazan özne yalın
+soz: ყოველკვირეული = haftalık
+soz: ყოველთვიური = aylık
+soz: კროსვორდი = bulmaca
+soz: ფურცლავს = sayfalarını çeviriyor
+soz: ბეჭდავს = basıyor
+soz: დაიბეჭდა = basıldı
+soz: მაკლია = bende eksik
+soz: ისევ = yine
+orn: ბაბუა გაზეთს ბოლო გვერდიდან ფურცლავს. = Dedem gazetenin sayfalarını sondan başlayarak çevirir.
+orn: კროსვორდში ერთი სიტყვა მაკლია. = Bulmacada bir sözcüğüm eksik.
+orn: ეს ყოველთვიური ჟურნალია. = Bu aylık bir dergi.
+orn: ამინდის გვერდზე ისევ წვიმაა. = Hava sayfasında yine yağmur var.
+soz: ჟურნალი = dergi
+[dene]
+sec|Ayda bir çıkan dergi nasıldır?|{ყოველთვიური}|{ყოველდღიური};{ყოველწლიური};{ყოველკვირეული}|{თვე} ay
+sec|{ამბავი} sözcüğünün çoğulu nedir?|{ამბები}|{ამბავები};{ამბავი};{ამბავნი}|{ავ} düşer.
+[test]
+esle|Bölümü içeriğiyle eşleştir.|{ამინდი}=yarın yağmur var mı;{სპორტი}=maç sonucu;{კროსვორდი}=eksik sözcük;{განცხადებები}=satılık bisiklet||Gazete sayfaları
+sirala|“Bulmacada bir sözcüğüm eksik.”|{კროსვორდში ერთი სიტყვა მაკლია.}|{სიტყვას}|Eksik olan yalın
+sec|Haftada bir çıkan gazete hangisidir?|{ყოველკვირეული}|{ყოველთვიური};{ყოველდღიური};{ყოველწლიური}|{კვირა} hafta
+
+@ 4
+tablo: Sunucunun kalıpları|Söz;Türkçe|{პირდაპირ ეთერში ვართ};Canlı yayındayız|{გვისმენთ?};Bizi duyuyor musunuz?|{სტუდიას ვუბრუნდებით};Stüdyoya dönüyoruz|{სხვა ამბები};Öteki haberler
+anlat: {პირდაპირ} (doğruca) + {ეთერი} (yayın): canlı yayın. Söz “doğruca” sana gelir; araya kurgu, düzeltme girmez. Bu yüzden canlı yayında yanlışlar da canlıdır!
+yanlis: {ცხვრები ხედი მოეწონა.}|{ცხვრებს ხედი მოეწონათ.}|Beğenen {-ს} alır; çoksa {-თ}
+yanlis: {ხიდზე ორასი ცხვრებია.}|{ხიდზე ორასი ცხვარია.}|Sayıdan sonra tekil
+soz: პირდაპირი ეთერი = canlı yayın
+soz: მოძრაობს = hareket ediyor
+soz: მიზეზი = neden, sebep
+soz: მწყემსი = çoban
+soz: ხედი = manzara
+soz: ითვლის = sayıyor
+soz: ჩაეძინა = uyuyakaldı
+soz: მოეწონათ = beğendiler
+orn: რა მიზეზით დაიხურა გზა? = Yol ne nedenle kapandı?
+orn: ბავშვს ავტობუსში ჩაეძინა. = Çocuk otobüste uyuyakaldı.
+orn: აქედან ულამაზესი ხედია. = Buradan çok güzel bir manzara var.
+orn: მწყემსი ცხვრებს ორჯერ ითვლის. = Çoban koyunları iki kez sayar.
+kon: სტუდია: პირდაპირ ეთერში ვართ. ლევან, გვისმენ? = Canlı yayındayız. Levan, bizi duyuyor musun?
+kon: ლევანი: გისმენთ! ხიდთან ვდგავარ. უკვე ორი საათია, მანქანები არ მოძრაობენ. = Duyuyorum! Köprünün yanındayım. İki saattir arabalar ilerlemiyor.
+kon: სტუდია: რა მიზეზით? = Ne nedenle?
+kon: ლევანი: ხიდზე ორასი ცხვარია. = Köprüde iki yüz koyun var.
+kon: სტუდია: და მწყემსი რას ამბობს? = Peki çoban ne diyor?
+kon: ლევანი: მისი თქმით, ცხვრებს ხედი მოეწონათ. = Dediğine göre koyunlar manzarayı beğenmiş.
+kon: სტუდია: პოლიცია? = Ya polis?
+kon: ლევანი: პოლიცია ცხვრებს ითვლის. ერთ პოლიციელს უკვე ჩაეძინა. = Polis koyunları sayıyor. Bir polis uyuyakaldı bile.
+kon: სტუდია: გმადლობთ, ლევან. სხვა ამბები ხვალ, თუ გავიღვიძეთ. = Teşekkürler Levan. Öteki haberler yarın, uyanırsak.
+soz: პოლიციელი = polis (kişi)
+[dene]
+sec|Polis neden uyuyakaldı?|Koyun sayıyordu.|Gece çalışmıştı.;Yemek yemişti.;Yol açılmıştı.|Koyun saymak uyutur!
+sec|{პირდაპირ ეთერში ვართ} ne demektir?|Canlı yayındayız.|Yayın bitti.;Stüdyoya dönüyoruz.;Sizi duyamıyoruz.|{ეთერი} yayın
+[test]
+esle|Soruyu yanıtıyla eşleştir.|{სად?}={ხიდზე};{ვინ?}={ორასი ცხვარი};{რა მიზეზით?}={ხედი მოეწონათ};{რამდენი ხანია?}={ორი საათი}||Haberin soruları
+sirala|“Çocuk otobüste uyuyakaldı.”|{ბავშვს ავტობუსში ჩაეძინა.}|{ბავშვმა}|Uykusu gelen {-ს}
+dinle|{რა მიზეზით დაიხურა გზა?}|Yol ne nedenle kapandı?|Yol ne zaman açılacak?;Yolu kim kapattı?;Bu yol nereye gider?|{მიზეზი} neden
+
+@ 5
+tablo: Tek harf, başka dünya|Sözcük;Komşusu|{ქარი} rüzgâr;{კარი} kapı|{ძმა} erkek kardeş;{ხმა} ses|{სახლი} ev;{სახელი} ad|{ბატონი} bay;{ბატი} kaz
+anlat: Gazetede bir harf düşerse ne olur? Giviʼnin başına geldi. (ders için yazıldı)
+oku: ერთ დილას გივიმ თავის გაზეთში საშინელი შეცდომა დაინახა. = Bir sabah Givi kendi gazetesinde korkunç bir yanlış gördü.
+oku: „ბატონი მინისტრის“ ნაცვლად ეწერა: „ხვალ ქალაქში ბატი მინისტრი ჩამოვა“. = “Bay Bakan” yerine şöyle yazıyordu: “Yarın kente Kaz Bakan gelecek”.
+oku: ორი ასო აკლდა. რედაქციაში მთელი დღე ტელეფონი რეკავდა. = İki harf eksikti. Yazı işlerinde bütün gün telefon çaldı.
+oku: ბავშვები სადგურზე სიმინდით მივიდნენ. = Çocuklar istasyona mısırla gittiler.
+oku: მინისტრი მატარებლიდან ჩამოვიდა, სიმინდი დაინახა და გაიღიმა. = Bakan trenden indi, mısırı gördü ve gülümsedi.
+oku: „ასე თბილად არსად დამხვედრიან“, თქვა მან. = “Hiçbir yerde böyle sıcak karşılanmadım,” dedi.
+oku: მეორე დღეს შესწორება დაიბეჭდა: „მინისტრი ბატი არ არის. სიმინდი კი მოეწონა“. = Ertesi gün düzeltme basıldı: “Bakan kaz değildir. Ama mısırı beğendi”.
+soz: ბატი = kaz
+soz: მინისტრი = bakan
+soz: ნაცვლად = yerine
+soz: აკლდა = eksikti
+soz: სადგური = istasyon
+soz: სიმინდი = mısır|foto/1f33d
+soz: შესწორება = düzeltme
+yanlis: {მინისტრს გაიღიმა.}|{მინისტრმა გაიღიმა.}|Bitmiş iş: {-მა}
+orn: ერთი ასო ყველაფერს ცვლის. = Bir harf her şeyi değiştirir.
+orn: სტუმრებს სადგურზე დავხვდით. = Konukları istasyonda karşıladık.
+orn: შაქრის ნაცვლად მარილი ჩაყარა. = Şeker yerine tuz attı.
+soz: ცვლის = değiştiriyor
+[dene]
+sec|{ბატონი} sözcüğünden hangi harfler düşmüştü?|{ო} ve {ნ}|{ბ} ve {ა};{ტ} ve {ი};yalnız {ნ}|{ბატ-ონ-ი → ბატი}
+sec|Bakan yanlışa nasıl karşılık verdi?|gülümsedi|kızdı;geri döndü;gazeteyi kapattı|{გაიღიმა}
+[test]
+sirala|“Bir harf her şeyi değiştirir.”|{ერთი ასო ყველაფერს ცვლის.}|{ასოს}|Değiştiren yalın, değişen {-ს}
+sec|{ქარი} ile {კარი} arasındaki fark nedir?|rüzgâr – kapı|kapı – pencere;ses – kardeş;ev – ad|Tek harf
+dinle|{შაქრის ნაცვლად მარილი ჩაყარა.}|Şeker yerine tuz attı.|Şekerle tuz karıştırdı.;Tuz ve şeker aldı.;Tuz yerine şeker attı.|{ნაცვლად} yerine
+
+@ 6
+tablo: Basının takvimi|Yıl;Olay|1819;{„საქართველოს გაზეთი“}|1877;{„ივერია“}|1925;{რადიო}|1956;{ტელევიზია}
+anlat: {სვამს} fiili iki iş yapar: {წყალს სვამს} (su içiyor) ve {კითხვას სვამს} (soru soruyor). İyi gazeteci ikisini de bol yapar!
+yanlis: {ჟურნალისტი კითხვა სვამს.}|{ჟურნალისტი კითხვას სვამს.}|Süren iş: nesne {-ს}
+soz: პრესა = basın
+soz: თავისუფალი = özgür; boş
+soz: წარსული = geçmiş
+soz: მომავალი = gelecek
+soz: ინახავს = saklıyor, koruyor
+soz: ასწლოვანი = yüz yıllık
+soz: დაიკარგა = kayboldu
+soz: იპოვეს = buldular
+orn: პირველი ქართული გაზეთი ათას რვაას ცხრამეტ წელს გამოვიდა. = İlk Gürcüce gazete 1819 yılında çıktı.
+orn: თავისუფალი პრესა კითხვებს სვამს. = Özgür basın soru sorar.
+orn: გაზეთი წარსულს მომავლისთვის ინახავს. = Gazete geçmişi gelecek için saklar.
+orn: ძველი გაზეთები ბიბლიოთეკაში ინახება. = Eski gazeteler kitaplıkta saklanıyor.
+kultur: İlk Gürcüce gazete “{საქართველოს გაზეთი}” 1819 yılının martında Tiflisʼte çıktı; yani “İveria”dan yarım yüzyılı aşkın süre önce. Bu gazetenin sayıları bugün Gürcistan Ulusal Kütüphanesiʼnin sayısal arşivinde, herkesin ekranında okunabiliyor. İki yüz yıllık kâğıt, bir dokunuş uzakta!
+kon: ელენე: ასწლოვანი გაზეთი შეიძლება ვნახო? = Yüz yıllık bir gazete görebilir miyim?
+kon: ბიბლიოთეკარი: შეიძლება. ოღონდ ჯერ ხელები დაიბანეთ. = Olur. Ama önce ellerinizi yıkayın.
+kon: ელენე: აი, განცხადება: „დაიკარგა შავი ძაღლი“. = İşte bir ilan: “Siyah köpek kayboldu”.
+kon: ბიბლიოთეკარი: ახლა მეორე გვერდი ნახეთ. = Şimdi ikinci sayfaya bakın.
+kon: ელენე: „იპოვეს შავი ძაღლი. ძალიან ბევრს ჭამს!“ = “Siyah köpek bulundu. Çok fazla yiyor!”
+kon: ბიბლიოთეკარი: ხედავთ? ას წელში არაფერი შეცვლილა. = Görüyor musunuz? Yüz yılda hiçbir şey değişmemiş.
+[dene]
+sec|İlk Gürcüce gazete hangi yıl çıktı?|1819|1877;1925;1712|{„საქართველოს გაზეთი“}
+sec|{კითხვას სვამს} ne demektir?|soru soruyor|su içiyor;yanıt veriyor;okuyor|{სვამს} iki anlamlı
+[test]
+esle|Yılı olayla eşleştir.|1819={პირველი გაზეთი};1877={„ივერია“};1925={რადიო};1956={ტელევიზია}||Basının takvimi
+sirala|“Gazeteci ilginç bir soru soruyor.”|{ჟურნალისტი საინტერესო კითხვას სვამს.}|{კითხვა}|Süren iş: nesne {-ს}
+sec|{წარსული} sözcüğünün karşıtı hangisidir?|{მომავალი}|{ასწლოვანი};{ძველი};{გუშინ}|geçmiş – gelecek
+
+@ 7|Konuşma|Bir dakikalık haber bülteni
+anlat: Yalnız iyi haberlerin verildiği bir bülten hazırlayacağız. Önce örneği dinle ve oku. Kaç haber var? Hangisi seni gülümsetti?
+oku: საღამო მშვიდობისა! ეთერშია „კარგი ამბები“. = İyi akşamlar! “İyi Haberler” yayında.
+oku: პირველი: მერვე სართულის ლიფტი ისევ მუშაობს. მეზობლები ტაშს უკრავენ. = İlk haber: Sekizinci katın asansörü yeniden çalışıyor. Komşular alkışlıyor.
+oku: მეორე: პარკში ბაბუამ და შვილიშვილმა ჭადრაკი ითამაშეს. შვილიშვილმა მოიგო. = İkinci haber: Parkta dede ile torunu satranç oynadı. Torun kazandı.
+oku: ბაბუის თქმით, მზე პირდაპირ თვალებში უყურებდა. = Dedenin dediğine göre güneş doğruca gözünün içine bakıyormuş.
+oku: მესამე: დაკარგული ქოლგა პატრონს დაუბრუნდა. ქოლგა თავს კარგად გრძნობს. = Üçüncü haber: Kayıp şemsiye sahibine döndü. Şemsiye kendini iyi hissediyor.
+oku: ამინდი: ხვალ, სავარაუდოდ, მზიანი დღე იქნება. = Hava durumu: Yarın büyük olasılıkla güneşli bir gün olacak.
+oku: თუ თქვენც გაქვთ კარგი ამბავი, დაგვირეკეთ. თუ არ გაქვთ, შექმენით! = Sizin de iyi bir haberiniz varsa bizi arayın. Yoksa yaratın!
+oku: ყურადღებისთვის გმადლობთ! = İlginiz için teşekkürler!
+soz: ტაშს უკრავენ = alkışlıyorlar
+soz: ჭადრაკი = satranç
+soz: მოიგო = kazandı
+soz: პატრონი = sahip
+soz: დაუბრუნდა = ona döndü
+soz: თავს კარგად გრძნობს = kendini iyi hissediyor
+soz: ყურადღება = dikkat, ilgi
+soz: შექმენით = yaratın
+tablo: Bültenin iskeleti|Bölüm;Kalıp|selam;{საღამო მშვიდობისა!}|haberler;{პირველი: ... მეორე: ...}|kaynak;{... თქმით}|hava;{ხვალ, სავარაუდოდ, ...}|kapanış;{ყურადღებისთვის გმადლობთ!}
+anlat: Sunuş ipucu: Her haberin arasında iki saniye dur. Sayıları ve adları yavaş söyle. Şakayı en ciddi sesinle oku: {ქოლგა თავს კარგად გრძნობს}. Gülmek dinleyenin işi!
+yanlis: {ყურადღება გმადლობთ!}|{ყურადღებისთვის გმადლობთ!}|“-diğiniz için”: {-ისთვის}
+yanlis: {შვილიშვილი მოიგო.}|{შვილიშვილმა მოიგო.}|Kazanan: {-მა}
+orn: დღეს თავს კარგად ვგრძნობ. = Bugün kendimi iyi hissediyorum.
+orn: ჩვენმა გუნდმა მოიგო! = Takımımız kazandı!
+anlat: Konuşma görevi: Üç küçük iyi haberle kendi bültenini hazırla. Bir {-ის თქმით}, bir {სავარაუდოდ} kullan. Bir dakikayı aşma; önce yaz, sonra yazıya bakmadan söyle.
+[dene]
+sec|Dede kaybetmesini neye bağladı?|güneşe|torununa;taşlara;yaşına|{მზე პირდაპირ თვალებში}
+sec|{ყურადღებისთვის გმადლობთ!} ne zaman söylenir?|kapanışta|selamda;soru sorarken;hava durumunda|İlginiz için
+dinle|{შვილიშვილმა მოიგო.}|Torun kazandı.|Torun oynadı.;Torun kaybetti.;Torununu buldu.|{მოიგო} kazandı
+sirala|“Bugün kendimi iyi hissediyorum.”|{დღეს თავს კარგად ვგრძნობ.}|{კარგი}|Nasıl? {კარგად}
+yaz|“Satranç” sözcüğünü Gürcüce yaz.|{ჭადრაკი}||{ჭად-რა-კი}
+[test]
+sec|Bültenin son çağrısı nedir?|İyi haber yoksa yaratın.|Gazeteyi alın.;Yarın gelin.;Asansörü kullanmayın.|{შექმენით!}
+esle|Bölümü kalıbıyla eşleştir.|selam={საღამო მშვიდობისა!};kaynak={ბაბუის თქმით};hava={ხვალ მზიანი დღე იქნება};kapanış={გმადლობთ!}||Bülten
+dinle|{მეზობლები ტაშს უკრავენ.}|Komşular alkışlıyor.|Komşular şarkı söylüyor.;Komşular kapıyı çalıyor.;Komşular uyuyor.|{ტაში} alkış
+sirala|“Kayıp şemsiye sahibine döndü.”|{დაკარგული ქოლგა პატრონს დაუბრუნდა.}|{პატრონი}|Kime? {-ს}
+yaz|“Dikkat, ilgi” sözcüğünü Gürcüce yaz.|{ყურადღება}||{ყურ-ადღ-ება}
+sec|Boşluğa ne gelir? {ჩვენმა ___ მოიგო!}|{გუნდმა}|{გუნდი};{გუნდს};{გუნდის}|Kazanan: {-მა}
+sec|Sunucu şakayı nasıl okumalı?|ciddi bir sesle|kahkahayla;çok hızlı;fısıldayarak|Gülmek dinleyenin işi
+sec|{თავს კარგად გრძნობს} ne demektir?|kendini iyi hissediyor|iyi düşünüyor;başı ağrıyor;güzel konuşuyor|{თავი} kendi
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özeti oku. Sonra bugünkü bir olayı önce olgu, sonra görüş olarak yaz.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|-e göre;{მოწმის თქმით}|Diyorlar ki;{ამბობენ, რომ ...}|Bence;{ჩემი აზრით}|Kuşku;{ეჭვი მეპარება}|Yerine;{შაქრის ნაცვლად}|Aylık;{ყოველთვიური}|Teşekkür;{ყურადღებისთვის გმადლობთ}
+anlat: Çeviri tuzağı: Türkçedeki “-miş” Gürcücede çoğu kez kaynakla söylenir: “Kedi tahtta uyuyormuş” = {დარაჯის თქმით, კატას ტახტზე ეძინა}. Türkçede ek, Gürcücede bir söz: İkisi de “ben görmedim” der.
+yanlis: {კატა ტახტზე ეძინა.}|{კატას ტახტზე ეძინა.}|Uyuyan {-ს} alır.
+orn: სანდო წყარო ნახევარი ამბავია. = Güvenilir kaynak haberin yarısıdır.
+orn: ჩემი აზრით, დღეს კარგი დღე იყო. = Bence bugün iyi bir gündü.
+orn: გაზეთის ნაცვლად ფანჯარაში იყურებოდა. = Gazete yerine pencereden bakıyordu.
+kultur: {გაზეთი} sözcüğü uzun bir yol yürümüştür. En yaygın açıklamaya göre Venedikʼte 16. yüzyılda haber kâğıtları “gazeta” adlı küçük bir paraya satılırdı; ad paradan kâğıda geçti, sonra pek çok dile yayıldı. Türkçedeki “gazete” ile Gürcücedeki {გაზეთი} aynı küçük paradan gelir!
+oku: ცარიელი გვერდი = Boş sayfa
+oku: ერთ დღეს გივის გაზეთში ერთი გვერდი ცარიელი დარჩა. = Bir gün Giviʼnin gazetesinde bir sayfa boş kaldı.
+oku: არც სტატია იყო, არც განცხადება. დროც აღარ იყო. = Ne yazı vardı ne ilan. Zaman da kalmamıştı.
+oku: მან ზემოდან მხოლოდ ერთი სიტყვა დაბეჭდა: „შენ“. = Üste yalnızca bir sözcük bastı: “Sen”.
+oku: მეორე დღეს მკითხველებმა ორასი გვერდი დააბრუნეს. = Ertesi gün okurlar iki yüz sayfayı geri getirdi.
+oku: ერთზე სიმღერა ეწერა, მეორეზე ბოდიში, მესამეზე ბავშვის ხელი იყო დახატული. = Birinde şarkı yazılıydı, ötekinde özür; üçüncüsüne bir çocuğun eli çizilmişti.
+oku: ერთი კი ისევ ცარიელი იყო. კუთხეში პატარა ასოებით ეწერა: „ჯერ ვფიქრობ“. = Biri ise yine boştu. Köşesinde küçük harflerle “Henüz düşünüyorum” yazıyordu.
+oku: გივიმ ჩარჩოში სწორედ ის გვერდი ჩასვა. = Givi çerçeveye tam da o sayfayı koydu.
+soz: დარჩა = kaldı
+soz: დააბრუნეს = geri getirdiler
+soz: კუთხე = köşe
+soz: ჩარჩო = çerçeve
+soz: ჩასვა = içine koydu, yerleştirdi
+soz: იყურებოდა = bakıyordu
+anlat: Yazma görevi: O boş sayfa sana gelseydi ne yazardın? Önce dört tümceyle kendi sayfanı, sonra dört tümceyle Giviʼnin bir hafta sonraki haberini yaz.
+[dene]
+sec|Givi neden boş sayfayı seçti? (çıkarım)|Düşünmeye değer verdi.|En temiz oydu.;Çerçeve küçüktü.;Ötekiler kayboldu.|{ჯერ ვფიქრობ}
+sec|“Şeker yerine tuz” hangisidir?|{შაქრის ნაცვლად მარილი}|{შაქარი ნაცვლად მარილი};{მარილის ნაცვლად შაქარი};{შაქრის გამო მარილი}|{-ის ნაცვლად}
+sirala|“Bir sayfa boş kaldı.”|{ერთი გვერდი ცარიელი დარჩა.}|{გვერდმა}|{დარჩა} geçişsiz
+yaz|“Çerçeve” sözcüğünü Gürcüce yaz.|{ჩარჩო}||{ჩარ-ჩო}
+dinle|{ჯერ ვფიქრობ.}|Henüz düşünüyorum.|Önce düşün!;Hiç düşünmedim.;Artık biliyorum.|{ჯერ} henüz; önce
+[test]
+sec|“Bekçinin dediğine göre” hangisidir?|{დარაჯის თქმით}|{დარაჯი თქმით};{დარაჯს თქმა};{დარაჯმა თქვა რომ}|{-ის თქმით}
+sirala|“Okurlar iki yüz sayfayı geri getirdi.”|{მკითხველებმა ორასი გვერდი დააბრუნეს.}|{გვერდები}|Sayıdan sonra tekil
+dinle|{ეჭვი მეპარება.}|Kuşkuluyum.|Eminim.;Unuttum.;Sevindim.|{ეჭვი}
+sec|{გაზეთი} sözcüğü nereden gelir?|bir para adından|bir kent adından;bir yazardan;bir ağaçtan|Venedik
+yaz|“Yanlışı düzeltme” anlamındaki sözcüğü Gürcüce yaz.|{შესწორება}||{შე-სწო-რე-ბა}
+sec|Hangisi görüştür?|{დღეს კარგი დღე იყო.}|{დღეს ორშაბათია.};{გაზეთი ორი ლარი ღირს.};{მატარებელი რვაზე მოვიდა.}|{კარგი} değer sözcüğü
+esle|İki yarıyı birleştir.|{ეჭვი}={მეპარება};{ჩემი}={აზრით};{ყურადღებისთვის}={გმადლობთ};{პირდაპირ}={ეთერში}||Ünitenin kalıpları
+sec|{გვერდი ცარიელია} ne demektir?|Sayfa boş.|Sayfa kayıp.;Sayfa yırtık.;Sayfa dolu.|{ცარიელი} boş
+
+@@
+sec|{მოწმის თქმით} ne demektir?|tanığa göre|tanık gelmedi;tanığın evinde;tanıkla birlikte|{-ის თქმით}
+dinle|{ქალაქში ჭორი გავრცელდა.}|Kentte bir söylenti yayıldı.|Kentte bir yangın çıktı.;Kente bir haber geldi.;Söylenti doğru çıktı.|{ჭორი}
+sirala|“Çoban şimdi koyunları sayıyor.”|{მწყემსი ახლა ცხვრებს ითვლის.}|{ცხვრები}|Süren iş: nesne {-ს}
+sec|“Haftalık” hangisidir?|{ყოველკვირეული}|{ყოველთვიური};{ყოველდღიური};{ყოველწლიური}|{კვირა}
+yaz|“Söylenti, dedikodu” sözcüğünü Gürcüce yaz.|{ჭორი}||{ჭო-რი}

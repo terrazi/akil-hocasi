@@ -1,0 +1,284 @@
+@ 1
+tablo: Yapıldı mı, yapılacak mı?|Yapılmış;Yapılacak|{დაწერილი};{დასაწერი}|{წაკითხული};{წასაკითხი}|{გაკეთებული};{გასაკეთებელი}|{გადახდილი};{გადასახდელი}|{გაგზავნილი};{გასაგზავნი}
+tablo: Günlük yaşamda|Söz;Türkçe|{სათქმელი};söylenecek söz|{სანახავი};görülecek yer|{სასმელი};içecek|{საჩუქარი};armağan
+anlat: Bir işin iki yüzü: {დაწერილი} bitmiş, arkanda; {დასაწერი} önünde, seni bekliyor. Türkçede “yazılmış – yazılacak” farkı. Masandaki kâğıtları ikiye ayır!
+yanlis: {დღეს ბევრი საქმე მაქვს გაკეთებული.} (yapacağım)|{დღეს ბევრი საქმე მაქვს გასაკეთებელი.}|{-ული} yapılmış, {სა-...-ელი} yapılacak
+yanlis: {სათქმელი ბევრი მაქვს სიტყვები.}|{სათქმელი ბევრი მაქვს.}|{სათქმელი} zaten “söylenecek söz”dür.
+soz: სათქმელი = söylenecek söz
+soz: სანახავი = görülecek (yer)
+soz: გადასახდელი = ödenecek
+soz: გასაგზავნი = gönderilecek
+soz: სია = liste
+soz: თეფში = tabak
+soz: სუფთა = temiz
+soz: დევს = duruyor (yatay)
+orn: სათქმელი ბევრი მაქვს, დრო კი ცოტა. = Söyleyecek çok şeyim var, zaman ise az.
+orn: თბილისში ბევრი სანახავი ადგილია. = Tiflisʼte görülecek çok yer var.
+orn: გასაგზავნი წერილები მაგიდაზე დევს. = Gönderilecek mektuplar masada duruyor.
+orn: ეს ფული ხვალ არის გადასახდელი. = Bu para yarın ödenecek.
+kon: ლამარა: რა გაქვს დღეს გასაკეთებელი? = Bugün yapılacak neyin var?
+kon: ბესო: ჭურჭელი გასარეცხია, პური საყიდელია, წერილი დასაწერია. = Bulaşık yıkanacak, ekmek alınacak, mektup yazılacak.
+kon: ლამარა: და რა გააკეთე? = Peki ne yaptın?
+kon: ბესო: სია დავწერე. = Liste yazdım.
+kon: ლამარა: და მერე? = Ya sonra?
+kon: ბესო: მერე დავიღალე. = Sonra yoruldum.
+kon: ლამარა: ბესო, სუფთა თეფში აღარ გვაქვს! = Beso, temiz tabağımız kalmadı!
+kon: ბესო: ვიცი. ესეც სიაშია. = Biliyorum. O da listede.
+[dene]
+sec|{წასაკითხი წიგნი} nasıl bir kitaptır?|okunacak|okunmuş;okunmaz;eski|{წა-სა-კითხ-ი}
+sec|Beso bugün gerçekte ne yaptı?|liste yazdı|bulaşık yıkadı;ekmek aldı;mektup yazdı|{სია დავწერე}
+[test]
+esle|Yapılmışı yapılacakla eşleştir.|{დაწერილი}={დასაწერი};{წაკითხული}={წასაკითხი};{გაგზავნილი}={გასაგზავნი};{გადახდილი}={გადასახდელი}||Araya {სა} girer.
+sirala|“Söyleyecek çok şeyim var.”|{სათქმელი ძალიან ბევრი მაქვს.}|{ნათქვამი}|Söylenecek: {სათქმელი}
+sec|“Bulaşık yıkanacak.” hangisidir?|{ჭურჭელი გასარეცხია.}|{ჭურჭელი გარეცხილია.};{ჭურჭელი გავრეცხე.};{ჭურჭელს ვრეცხავ.}|{გასარეცხი}
+
+@ 2
+tablo: Niçin gidiyoruz?|Ne yapmak?;-mek için|{ბანაობა};{საბანაოდ}|{თამაში};{სათამაშოდ}|{სეირნობა};{სასეირნოდ}|{დასვენება};{დასასვენებლად}|{სწავლა};{სასწავლებლად}|{მოსმენა};{მოსასმენად}
+anlat: Sıfat {-ი} ile bitiyorsa {-ად} ({სანახავი → სანახავად}), {-ო} ile bitiyorsa yalnız {-დ} gelir: {სათამაშო → სათამაშოდ}. {სათამაშო} tek başına “oyuncak”tır: oynanacak şey!
+yanlis: {პური საყიდლად წავიდა.}|{პურის საყიდლად წავიდა.}|Nesne {-ის} alır.
+yanlis: {წავედი სასწავლებელად.}|{წავედი სასწავლებლად.}|{-ელ-} içindeki {ე} düşer.
+soz: საბანაოდ = yüzmeye, yıkanmaya
+soz: სათამაშოდ = oynamaya
+soz: სასეირნოდ = gezmeye
+soz: დასასვენებლად = dinlenmeye
+soz: სასწავლებლად = öğrenim görmeye
+soz: მოსასმენად = dinlemeye
+soz: სათამაშო = oyuncak
+orn: ბავშვები ეზოში სათამაშოდ გავიდნენ. = Çocuklar avluya oynamaya çıktı.
+orn: ზაფხულში ზღვაზე დასასვენებლად მივდივართ. = Yazın denize dinlenmeye gidiyoruz.
+orn: ჩემი და თბილისში სასწავლებლად წავიდა. = Kız kardeşim Tiflisʼe okumaya gitti.
+orn: ბაბუა ყოველ დილით პარკში სასეირნოდ დადის. = Dedem her sabah parka gezmeye gider.
+kon: მაკა: სად მიდიხარ ამ ხელთ? = Bu saatte nereye gidiyorsun?
+kon: ვანო: მთვარის სანახავად. = Ayı görmeye.
+kon: მაკა: მთვარე ფანჯრიდანაც ჩანს. = Ay pencereden de görünüyor.
+kon: ვანო: ფანჯარა გასარეცხია. = Pencere yıkanacak.
+kon: მაკა: მაშინ წყლის მოსატანად წადი! = O zaman su getirmeye git!
+kon: ვანო: ... მთვარე უკვე ჩავიდა. = ... Ay batmış bile.
+soz: ჩანს = görünüyor
+[dene]
+sec|“Yüzmeye gidiyoruz.” için hangi sözcük gerekir?|{საბანაოდ}|{სასეირნოდ};{სასწავლებლად};{მოსასმენად}|{ბანაობა}
+sec|Boşluğa ne gelir? {ბებია ___ საყიდლად წავიდა.}|{ყველის}|{ყველი};{ყველს};{ყველმა}|Nesne {-ის}
+[test]
+esle|Yeri amaçla eşleştir.|{ზღვაზე}={საბანაოდ};{პარკში}={სასეირნოდ};{უნივერსიტეტში}={სასწავლებლად};{კონცერტზე}={მუსიკის მოსასმენად}||Niçin?
+sirala|“Çocuklar avluya oynamaya çıktı.”|{ბავშვები ეზოში სათამაშოდ გავიდნენ.}|{სასეირნოდ}|{თამაში → სათამაშოდ}
+sec|{სათამაშო} tek başına ne demektir?|oyuncak|oyuncu;oyun oynuyor;oyun parkı|oynanacak şey
+
+@ 3
+tablo: Ölçüler|Ölçü;Örnek|{ჭიქა};{ორი ჭიქა რძე}|{კოვზი};{სამი კოვზი თაფლი}|{მუჭა};{ერთი მუჭა ნიგოზი}|{მწიკვი};{ერთი მწიკვი მარილი}|{კბილი};{ერთი კბილი ნიორი}
+tablo: Mutfak buyrukları|Söyle;Yap|{გათქვიფე};çırp|{მოზილე};yoğur|{მოაყარე};üstüne serp|{დაასხი};(sıvı) dök|{გააცივე};soğut
+anlat: {კბილი} ağızdaki diştir; sarımsağın dişi de aynı sözcüktür: {ერთი კბილი ნიორი}. Türkçeyle birebir! Soğan ve sarımsağın bütünü de {თავი} (baş): {ერთი თავი ხახვი}.
+yanlis: {ორი ჭიქები რძე}|{ორი ჭიქა რძე}|Sayıdan sonra tekil
+yanlis: {მარილი დაასხი.}|{მარილი მოაყარე.}|Sıvı dökülür, toz serpilir.
+soz: კბილი = diş; (sarımsakta) diş
+soz: მუჭა = avuç
+soz: მწიკვი = tutam
+soz: საკმარისია = yeter
+soz: მჟავე = ekşi
+soz: მლაშე = tuzlu
+soz: ცხარე = acı (biber gibi)
+soz: თაფლი = bal|foto/1f36f
+orn: ერთი კბილი ნიორი საკმარისია. = Bir diş sarımsak yeter.
+orn: კვერცხი კარგად გათქვიფე. = Yumurtayı iyice çırp.
+orn: ცომი ათი წუთი მოზილე. = Hamuru on dakika yoğur.
+orn: ზემოდან ცოტა ყველი მოაყარე. = Üstüne biraz peynir serp.
+soz: გათქვიფე = çırp
+soz: მოზილე = yoğur
+[dene]
+sec|Süt için hangisi kullanılır?|{დაასხი}|{მოაყარე};{მოზილე};{დაჭერი}|Sıvı dökülür.
+sec|“Bir diş sarımsak” hangisidir?|{ერთი კბილი ნიორი}|{ერთი თავი ნიორი};{ერთი მუჭა ნიორი};{ერთი ნიორის კბილი}|{კბილი} diş
+[test]
+esle|Tadı yiyecekle eşleştir.|{მჟავე}=limon;{მლაშე}=zeytin;{ცხარე}=biber;{ტკბილი}=bal||Dört tat
+sirala|“Üstüne biraz peynir serp.”|{ზემოდან ცოტა ყველი მოაყარე.}|{დაასხი}|Toz ve rende serpilir.
+sec|En az olan hangisidir?|{მწიკვი}|{მუჭა};{ჭიქა};{კოვზი}|tutam
+
+@ 4
+tablo: Yemek kurtarma|Sorun;Ne yapmalı?|{ძალიან მლაშეა};{წყალი დაამატე}|{გაცივდა};{გააცხელე}|{უგემურია};{ცოტა მარილი მოაყარე}|{დაიწვა};{თავიდან დაიწყე}
+anlat: Yemek için “gerektiği kadar” demenin bir yolu daha: {გემოვნებით} (damak tadına göre). Tarif kitaplarında {მარილი – გემოვნებით} yazar. {გემო} tat, {გემოვნება} zevk demektir.
+yanlis: {ეს კოვზით}|{ამ კოვზით}|{ეს} bükülünce {ამ} olur
+soz: ჩამჩა = kepçe
+soz: ჩაყარე = içine attın (toz)
+soz: დაიწვა = yandı
+soz: გაცივდა = soğudu
+soz: გააცხელე = ısıt
+soz: უგემური = tatsız
+soz: უბანი = mahalle
+soz: რა ვქნათ? = ne yapalım?
+soz: გემოვნება = zevk, damak tadı
+orn: სუპი გაცივდა, გააცხელე! = Çorba soğudu, ısıt!
+orn: ძალიან ცხარეა, წყალი მომეცი! = Çok acı, su ver!
+orn: ხაჭაპური დაიწვა. რა ვქნათ? = Haçapuri yandı. Ne yapalım?
+orn: მარილი გემოვნებით დაამატე. = Tuzu damak tadına göre ekle.
+kon: დათო: სუპი მოვამზადე! გასინჯე. = Çorba yaptım! Tadına bak.
+kon: ანა: ... საინტერესოა. რამდენი მარილი ჩაყარე? = ... İlginç. Ne kadar tuz attın?
+kon: დათო: ორი კოვზი, როგორც რეცეპტში წერია. = İki kaşık, tarifte yazdığı gibi.
+kon: ანა: რომელი კოვზით? = Hangi kaşıkla?
+kon: დათო: აი, ამით. = İşte, bununla.
+kon: ანა: დათო, ეს ჩამჩაა! = Dato, bu kepçe!
+kon: დათო: მაშ, რა ვქნათ? = Peki ne yapalım?
+kon: ანა: ოცი ლიტრი წყალი დაამატე და მთელი უბანი დაპატიჟე. = Yirmi litre su ekle ve bütün mahalleyi davet et.
+[dene]
+sec|Çorba neden çok tuzluydu?|Kepçeyle ölçmüştü.|Tuz bozuktu.;Su azdı.;Tarif yanlıştı.|{ეს ჩამჩაა!}
+sec|{გააცხელე} ne demektir?|ısıt|soğut;yak;tadına bak|{ცხელი} sıcak
+[test]
+esle|Sorunu çözümle eşleştir.|{გაცივდა}={გააცხელე};{ძალიან მლაშეა}={წყალი დაამატე};{უგემურია}={მარილი მოაყარე};{დაიწვა}={თავიდან დაიწყე}||Yemek kurtarma
+sirala|“Çorba soğudu, ısıt!”|{სუპი გაცივდა, გააცხელე!}|{ცივი}|{გაცივდა} soğudu
+dinle|{ძალიან ცხარეა, წყალი მომეცი!}|Çok acı, su ver!|Çok sıcak, bekle!;Çok tuzlu, su ekle!;Suyu ısıt!|{ცხარე} acı
+
+@ 5
+tablo: Beş duyuyla mutfak|Duyu;Gürcüce|göz;{ოქროსფერი ხაჭაპური}|kulak;{ხახვი შიშინებს}|burun;{პურის სუნი}|el;{რბილი ცომი}|dil;{ტკბილი თაფლი}
+anlat: Salomeʼnin öyküsü bitmedi. Bir yıl sonra defterde yeni bir sayfa daha var. (ders için yazıldı)
+oku: ერთი წლის შემდეგ სალომემ რვეულში ცარიელი გვერდი იპოვა. = Bir yıl sonra Salome defterde boş bir sayfa buldu.
+oku: თავში ბებიის ხელით ეწერა: „სალომეს კერძი“. = Başında ninesinin el yazısıyla şöyle yazıyordu: “Salomeʼnin yemeği”.
+oku: სალომე სამზარეულოში შევიდა და სამი დღე იქიდან არ გამოსულა. = Salome mutfağa girdi ve üç gün oradan çıkmadı.
+oku: პირველ დღეს ყველაფერი დაიწვა. მეორე დღეს კატამაც არ ჭამა. = İlk gün her şey yandı. İkinci gün kedi bile yemedi.
+oku: მესამე დღეს ნიგოზი, ყურძენი და თაფლი ერთად გამოაცხო. = Üçüncü gün ceviz, üzüm ve balı bir arada pişirdi.
+oku: მეზობელმა კარი დაუკაკუნებლად გააღო: „ეს რა სუნია?“ = Komşu kapıyı çalmadan açtı: “Bu ne koku?”
+oku: სალომემ კალამი აიღო და დაწერა: „ზუსტი ზომა არ არსებობს. სტუმარი სავალდებულოა“. = Salome kalemi alıp yazdı: “Kesin ölçü yoktur. Konuk zorunludur.”
+soz: სუნი = koku
+soz: შიშინებს = cızırdıyor
+soz: რბილი = yumuşak
+soz: დაუკაკუნებლად = (kapıyı) çalmadan
+soz: ზუსტი = kesin, tam
+soz: ყურძენი = üzüm|foto/1f347
+soz: ერთად = birlikte, bir arada
+yanlis: {კატა არ ჭამა.}|{კატამ არ ჭამა.}|Bitmiş geçişli iş: {-მ}
+orn: ტაფაზე ხახვი შიშინებს. = Tavada soğan cızırdıyor.
+orn: სახლში პურის სუნი ტრიალებს. = Evde ekmek kokusu dolaşıyor.
+orn: ცომი რბილი უნდა იყოს, როგორც ღრუბელი. = Hamur bulut gibi yumuşak olmalı.
+soz: ტრიალებს = dönüyor, dolaşıyor
+[dene]
+sec|İkinci gün ne oldu?|Kedi bile yemedi.|Her şey yandı.;Komşu geldi.;Ninesi aradı.|{კატამაც არ ჭამა}
+sec|Komşu neden kapıyı çalmadan girdi? (çıkarım)|Koku çok güzeldi.|Yangın vardı.;Kapı bozuktu.;Kediyi arıyordu.|{ეს რა სუნია?}
+[test]
+sirala|“Evde ekmek kokusu dolaşıyor.”|{სახლში პურის სუნი ტრიალებს.}|{პური}|Ekmeğin kokusu: {პურის სუნი}
+sec|Salomeʼnin kuralı nedir?|Konuk zorunludur.|Ölçü zorunludur.;Tuz yasaktır.;Tek başına yenir.|{სტუმარი სავალდებულოა}
+dinle|{ტაფაზე ხახვი შიშინებს.}|Tavada soğan cızırdıyor.|Tavaya soğan ekle.;Soğan tavada yandı.;Tencerede su kaynıyor.|{შიშინებს}
+
+@ 6
+tablo: Yazı türleri|Tür;Türkçe|{რეცეპტი};tarif|{ლექსი};şiir|{პიესა};tiyatro oyunu|{ღია წერილი};açık mektup
+tablo: Barbareʼnin yaşamı|Yıl;Olay|1833;{დაიბადა}|1874;{სამზარეულოს წიგნი}|1893;{ღია წერილი ქალთა უფლებებზე}
+anlat: Yemek kitabı da bir tarih belgesidir: O çağda ne yenirdi, sofraya kaç kişi otururdu, hangi baharat uzaktan gelirdi? Tarihçi tarifi de okur.
+yanlis: {ყველის ფასი გაძვირდა.}|{ყველი გაძვირდა.}|Mal pahalanır; fiyat artar: {ფასი გაიზარდა}
+soz: ღია წერილი = açık mektup
+soz: ფასი = fiyat
+soz: გაძვირდა = pahalandı
+soz: გაიზარდა = arttı, büyüdü
+soz: ვითვლით = sayıyoruz, hesaplıyoruz
+soz: ეკონომისტი = iktisatçı
+soz: საიდუმლო = sır, giz
+soz: ინსტიტუტი = enstitü
+orn: ყველი ისევ გაძვირდა. = Peynir yine pahalandı.
+orn: ფასი ორჯერ გაიზარდა. = Fiyat iki kat arttı.
+orn: ბებიის რეცეპტი საიდუმლოა. = Ninemin tarifi sır.
+orn: ღია წერილი ყველამ წაიკითხა. = Açık mektubu herkes okudu.
+kultur: Tiflisʼte bir üniversite enstitüsü “Haçapuri Endeksi” hazırlıyor! Bir İmereti haçapurisi için gereken un, peynir, maya, süt, yumurta ve tereyağının, bir de gaz ve elektriğin parası toplanıyor. Haçapuri pahalandıysa yaşam da pahalanmış demektir. Ekonomi, mutfaktan başlar!
+kon: ნინო: ხაჭაპურის ინდექსი? ეს რა არის? = Haçapuri endeksi mi? O da ne?
+kon: ეკონომისტი: თვეში ერთხელ ვითვლით, რა ჯდება ერთი ხაჭაპური. = Ayda bir, bir haçapurinin kaça mal olduğunu hesaplıyoruz.
+kon: ნინო: რისთვის? = Ne için?
+kon: ეკონომისტი: თუ ყველი გაძვირდა, ცხოვრებაც გაძვირდა. = Peynir pahalandıysa yaşam da pahalanmıştır.
+kon: ნინო: და მერე იმ ხაჭაპურს რას უშვრებით? = Peki sonra o haçapuriyi ne yapıyorsunuz?
+kon: ეკონომისტი: ეს საიდუმლოა. მაგრამ ინსტიტუტში არავის შია. = O bir sır. Ama enstitüde kimse aç değil.
+soz: რას უშვრებით? = onu ne yapıyorsunuz?
+soz: ინდექსი = endeks
+[dene]
+sec|Haçapuri Endeksi neyi izler?|fiyatların artışını|en iyi tarifi;yemek yiyenleri;hava durumunu|{ფასი}
+sec|Barbare Corcadzeʼnin açık mektubu ne hakkındaydı?|kadın hakları|peynir;tiyatro;yolculuk|1893
+[test]
+esle|Türü tanımıyla eşleştir.|{რეცეპტი}=yemek anlatır;{პიესა}=sahnede oynanır;{ლექსი}=dizelerden oluşur;{ღია წერილი}=herkese yazılır||Yazı türleri
+sirala|“Peynir yine çok pahalandı.”|{ყველი ისევ ძალიან გაძვირდა.}|{ყველის}|Mal pahalanır.
+sec|“Fiyat arttı.” hangisidir?|{ფასი გაიზარდა.}|{ფასი გაძვირდა.};{ფასი დაიწვა.};{ფასი გაცივდა.}|artmak: {გაიზარდა}
+
+@ 7|Yazma|Arkadaşlık tarifi
+anlat: Tarif biçimini alıp başka bir şey anlatmak çok eğlencelidir. Önce örneği oku. Hangi sözcükler gerçekten mutfaktan geliyor?
+oku: მეგობრობის რეცეპტი = Arkadaşlık tarifi
+oku: საჭიროა: ორი ადამიანი, ერთი სკამი და ბევრი დრო. = Gerekenler: iki insan, bir bank ve çok zaman.
+oku: ჯერ სიჩუმე გააცხელე, სანამ სიტყვები არ გამოჩნდება. = Önce sessizliği, sözcükler belirene kadar ısıt.
+oku: შემდეგ სამი კითხვა და ერთი ხუმრობა დაამატე. = Sonra üç soru ve bir şaka ekle.
+oku: კარგად აურიე, მაგრამ ნუ იჩქარებ. = İyice karıştır ama acele etme.
+oku: თუ ძალიან ცხარე გამოვიდა, ერთი „ბოდიში“ საკმარისია. = Çok acı olduysa bir “özür dilerim” yeter.
+oku: ზემოდან ერთი მწიკვი საიდუმლო მოაყარე. = Üstüne bir tutam sır serp.
+oku: მზად არის, როცა ორივე ერთად იცინის. = İkisi birlikte gülünce hazırdır.
+oku: შენახვა: ყოველდღე, ღია კარით. = Saklama: her gün, açık kapıyla.
+soz: მეგობრობა = arkadaşlık
+soz: გამოჩნდება = belirecek, görünecek
+soz: სანამ = -ene kadar; iken
+soz: ხუმრობა = şaka
+soz: ბოდიში = özür
+soz: ორივე = ikisi de
+soz: შენახვა = saklama
+soz: ნუ იჩქარებ = acele etme
+tablo: Tarifin iskeleti|Bölüm;Kalıp|malzeme;{საჭიროა: ...}|başlangıç;{ჯერ ...}|orta;{შემდეგ ... დაამატე}|uyarı;{თუ ძალიან ...}|bitiş;{მზად არის, როცა ...}|saklama;{შენახვა: ...}
+anlat: {სანამ ... არ} kalıbına dikkat: Türkçede “belirene kadar” olumludur, Gürcücede fiilin önüne {არ} gelir: {სანამ არ გამოჩნდება}. Anlam olumsuz değildir!
+yanlis: {არ იჩქარებ!} (yasak)|{ნუ იჩქარებ!}|Yasak buyruk: {ნუ}
+yanlis: {დაელოდე, სანამ მოვა.}|{დაელოდე, სანამ არ მოვა.}|“Gelene kadar”: {სანამ არ}
+orn: დაელოდე, სანამ წყალი არ ადუღდება. = Su kaynayana kadar bekle.
+orn: ორივე მართალია. = İkisi de haklı.
+soz: ადუღდება = kaynayacak
+anlat: Yazma görevi: Bir duygunun ya da şeyin tarifini yaz: {სიხარულის რეცეპტი} (sevincin), {კარგი დღის რეცეპტი} (iyi bir günün). Altı bölümü kullan; en az iki ölçü ({მწიკვი, კოვზი, მუჭა}) olsun.
+soz: სიხარული = sevinç
+[dene]
+sec|“Çok acı olduysa” ne eklenir?|bir özür|bir tutam tuz;üç soru;bal|{ერთი „ბოდიში“}
+sec|Boşluğa ne gelir? {დაელოდე, სანამ დედა ___ მოვა.}|{არ}|{ნუ};{ვერ};{კი}|“Gelene kadar”
+dinle|{ნუ იჩქარებ!}|Acele etme!|Acele et!;Acele ediyorsun.;Hemen gel!|{ნუ} yasak
+sirala|“Bence ikisi de haklı.”|{ჩემი აზრით, ორივე მართალია.}|{მართლები}|{ორივე} + tekil
+yaz|“Şaka” sözcüğünü Gürcüce yaz.|{ხუმრობა}||{ხუმ-რო-ბა}
+[test]
+sec|Tarifte sessizlik ne yapılıyor?|ısıtılıyor|doğranıyor;yoğruluyor;soğutuluyor|{სიჩუმე გააცხელე}
+esle|Bölümü kalıbıyla eşleştir.|malzeme={საჭიროა};başlangıç={ჯერ};bitiş={მზად არის};saklama={შენახვა}||Tarifin iskeleti
+dinle|{კარგად აურიე!}|İyice karıştır!|İyice yoğur!;Güzel kokuyor!;Hemen ekle!|{აურიე}
+sirala|“Üstüne bir tutam sır serp.”|{ზემოდან ერთი მწიკვი საიდუმლო მოაყარე.}|{დაასხი}|Tutam serpilir.
+yaz|“Arkadaşlık” sözcüğünü Gürcüce yaz.|{მეგობრობა}||{მე-გობ-რო-ბა}
+sec|{სანამ წყალი არ ადუღდება} ne demektir?|su kaynayana kadar|su kaynamadı;su kaynarsa;suyu kaynatma|{სანამ არ}
+sec|Bu yazı hangi iki türü birleştiriyor?|tarif ve şiir|haber ve masal;mektup ve sözlük;oyun ve ilan|Biçim tarif, konu duygu
+sec|{ორივე} ne demektir?|ikisi de|üçü de;hiçbiri;ikinci|{ორი} iki
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özeti oku. Sonra yarın yapacağın beş işi {გასაკეთებელი} listesi olarak yaz.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Yapılacak;{დასაწერი, წასაკითხი}|-mek için;{საყიდლად, სანახავად}|Ölçü;{ერთი მწიკვი მარილი}|Kurtarma;{გააცხელე, დაამატე}|-ene kadar;{სანამ არ ...}|Yasak;{ნუ იჩქარებ}|Pahalanmak;{ყველი გაძვირდა}
+anlat: Çeviri tuzağı: “Ekmek almaya gittim” iki yolla denir: {პურის საყიდლად წავედი} (kısa) ve {წავედი, რომ პური მეყიდა} (açık). Geçmişte {რომ} ile gelen biçim de değişir: {მეყიდა}. Kısa yol daha güvenli!
+yanlis: {წავედი პური ყიდვა.}|{პურის საყიდლად წავედი.}|Amaç: {-ის} + {სა-...-ად}
+orn: სათქმელი მაქვს, მოსასმენი კი უფრო მეტი. = Söyleyeceklerim var, dinleyeceklerim ise daha çok.
+orn: სანამ სია დავწერე, მზე ჩავიდა. = Ben listeyi yazana kadar güneş battı.
+orn: სუფრაზე ერთი თეფში ყოველთვის ზედმეტია. = Sofrada bir tabak hep fazladandır.
+soz: ზედმეტი = fazla, fazladan
+kultur: Gürcücede sofranın eski adlarından biri {პურ-მარილი}dir: ekmek-tuz! Birinin ekmeğini, tuzunu yemek dostluk bağı kurar. Türkçedeki “tuz ekmek hakkı” sözünün kardeşi. Aşağıdaki öykü de bir kaşık tuzla başlıyor.
+soz: პურ-მარილი = sofra, konukseverlik (ekmek-tuz)
+oku: ერთი კოვზი მარილი = Bir kaşık tuz
+oku: ქალბატონი თამარი ყოველ საღამოს მეზობელთან მარილის სათხოვნელად მიდიოდა. = Tamar Hanım her akşam komşusuna tuz istemeye giderdi.
+oku: „ერთი კოვზი საკმარისია“, ამბობდა და ერთი საათი რჩებოდა. = “Bir kaşık yeter,” der ve bir saat kalırdı.
+oku: ერთ დღეს მეზობელმა, გიორგიმ, დიდი პაკეტი მარილი იყიდა და თამარს მიუტანა. = Bir gün komşusu Giorgi büyük bir paket tuz alıp Tamarʼa götürdü.
+oku: სამზარეულოში, თაროზე, ოცდაათი პატარა ქილა იდგა. ყველაში მარილი იყო. = Mutfakta, rafta otuz küçük kavanoz duruyordu. Hepsinde tuz vardı.
+oku: გიორგიმ არაფერი თქვა. პაკეტი ზურგს უკან დამალა. = Giorgi hiçbir şey demedi. Paketi arkasına sakladı.
+oku: „ქალბატონო თამარ, შაქარი ხომ არ გაქვთ? ერთი კოვზი.“ = “Tamar Hanım, şekeriniz var mı acaba? Bir kaşık.”
+oku: თამარმა ჩაიდანი დადგა: „შემოდი, შვილო. ერთი კოვზი ერთი საათია“. = Tamar çaydanlığı koydu: “Gir yavrum. Bir kaşık, bir saat eder.”
+soz: სათხოვნელად = istemeye, rica etmeye
+soz: პაკეტი = paket
+soz: თარო = raf
+soz: ქილა = kavanoz
+soz: ზურგს უკან = arkasına, sırtının ardına
+soz: დამალა = sakladı
+soz: ხომ არ გაქვთ? = acaba var mı sizde?
+soz: ჩაიდანი = çaydanlık
+anlat: Yazma görevi: Ertesi akşam Giorgi şekeri nereye koydu? Sekiz tümceyle yaz. Bir {-ად} amacı, bir {სანამ არ} ve bir ölçü kullan.
+[dene]
+sec|Tamar Hanım neden her akşam tuz istiyordu?|Yalnızdı, konuşmak istiyordu.|Çok tuzlu yerdi.;Tuzu hiç yoktu.;Tuz satıyordu.|Otuz kavanoz tuz!
+sec|Giorgi neden şeker istedi?|Tamarʼı utandırmamak için|Şekeri bittiği için;Kek yapacağı için;Kedisi istediği için|Paketi sakladı.
+sirala|“Paketi arkasına sakladı.”|{პაკეტი ზურგს უკან დამალა.}|{პაკეტს}|Bitmiş iş: nesne yalın
+yaz|“Sır” sözcüğünü Gürcüce yaz.|{საიდუმლო}||{სა-ი-დუმ-ლო}
+dinle|{შაქარი ხომ არ გაქვთ?}|Şekeriniz var mı acaba?|Şeker ister misiniz?;Şeker almadınız mı?;Şekersiz mi içiyorsunuz?|{ხომ არ გაქვთ?}
+[test]
+sec|{პურ-მარილი} neyi anlatır?|sofra ve konukseverliği|kahvaltıyı;pahalı yemeği;açlığı|ekmek-tuz
+sirala|“Ekmek almaya gittim.”|{მე პურის საყიდლად წავედი.}|{პური}|Ekmeğin: {პურის}
+dinle|{სუფრაზე ერთი თეფში ზედმეტია.}|Sofrada bir tabak fazladan.|Sofrada bir tabak eksik.;Tabağı masaya koy.;Tabak kırıldı.|{ზედმეტი} fazla
+sec|“Güneş batana kadar bekle.” için hangisi doğrudur?|{დაელოდე, სანამ მზე არ ჩავა.}|{დაელოდე, სანამ მზე ნუ ჩავა.};{დაელოდე, როცა მზე ჩავიდა.};{დაელოდე, თუ მზე ამოვა.}|{სანამ არ}
+yaz|“Liste” sözcüğünü Gürcüce yaz.|{სია}||{სი-ა}
+sec|{„ერთი კოვზი ერთი საათია“} sözünün anlamı nedir?|Kaşık bahane, sohbet asıldır.|Saat bire geliyor.;Kaşık pahalıdır.;Yemek bir saat sürer.|Mecaz
+esle|İki yarıyı birleştir.|{წერილი}={დასაწერია};{ბებიის}={სანახავად};{ნუ}={იჩქარებ};{ყველი}={გაძვირდა}||Ünitenin kalıpları
+sec|{წასაკითხი} hangisinin karşıtı sayılabilir?|{წაკითხული}|{დასაწერი};{საყიდელი};{მოსატანი}|okunacak – okunmuş
+
+@@
+sec|{გადასახდელი ფული} nasıl paradır?|ödenecek|ödenmiş;bulunmuş;yabancı|{გადახდა}
+dinle|{პურის სუნი ტრიალებს.}|Ekmek kokusu dolaşıyor.|Ekmek yandı.;Ekmek almaya gidiyor.;Ekmek soğudu.|{სუნი} koku
+sirala|“Su kaynayana kadar bekle.”|{დაელოდე, სანამ წყალი არ ადუღდება.}|{ნუ}|{სანამ არ}
+sec|“Bir tutam tuz” hangisidir?|{ერთი მწიკვი მარილი}|{ერთი მუჭა მარილი};{ერთი კბილი მარილი};{ერთი ჩამჩა მარილი}|tutam
+yaz|“Fiyat” sözcüğünü Gürcüce yaz.|{ფასი}||{ფა-სი}

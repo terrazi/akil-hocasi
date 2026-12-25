@@ -1,0 +1,286 @@
+@ 1
+tablo: The certainty ladder|How sure?;Sentence|kesin evet;{It is Tom.}|neredeyse kesin;{It must be Tom.}|olabilir;{It may be Tom.}|zayıf olasılık;{It might be Tom.}|olamaz;{It can't be Tom.}
+tablo: One word or two?|Maybe;May be|{Maybe she's ill.};{She may be ill.}|{Maybe it's late.};{It may be late.}
+anlat: Kanıtın varsa ama gözünle görmediysen {must be} (olmalı) de: {The lights are on. They must be at home.} Olanaksızsa {can't be} (olamaz). Dikkat: Tahminde {mustn't} kullanılmaz!
+yanlis: {It mustn't be Tom. He's in Rome.}|{It can't be Tom. He's in Rome.}|“Olamaz”: {can't be}
+yanlis: {She might to be at home.}|{She might be at home.}|{might} + yalın fiil
+soz: must be = ... olmalı (tahmin)
+soz: can't be = ... olamaz (tahmin)
+soz: perhaps = belki
+soz: certainly = kesinlikle
+soz: clue = ipucu
+soz: asleep = uykuda
+soz: noise = ses, gürültü
+soz: fridge = buzdolabı
+orn: The lights are on. They must be at home. = Işıklar yanıyor. Evde olmalılar.
+orn: That can't be right! = Bu doğru olamaz!
+orn: Perhaps we should wait a little. = Belki biraz beklemeliyiz.
+orn: Your keys must be in the other coat. = Anahtarların öteki palto cebinde olmalı.
+kon: Nan: What's that noise in the kitchen? = Mutfaktaki o ses ne?
+kon: Kit: It might be the wind. = Rüzgâr olabilir.
+kon: Nan: The wind doesn't open the fridge. = Rüzgâr buzdolabını açmaz.
+kon: Kit: It could be Dad. = Babam olabilir.
+kon: Nan: It can't be Dad. He's asleep. Listen to him! = Babam olamaz. Uyuyor. Dinle bak!
+kon: Kit: Then it must be the cat. = O zaman kedi olmalı.
+kon: Nan: The cat is on my bed. = Kedi benim yatağımda.
+kon: Grandma: I'm only looking for my glasses! = Yalnızca gözlüğümü arıyorum!
+kon: Nan: In the chocolate cake? = Çikolatalı pastanın içinde mi?
+[dene]
+sec|{He's in Rome. It ___ be him.}|{can't}|{mustn't};{must};{may}|Olamaz
+sec|{They must be at home.} ne anlatır?|Evde olduklarına neredeyse eminim.|Evde kalmak zorundalar.;Evde değiller.;Eve gitmeliler.|Kanıta dayanan tahmin
+[test]
+esle|Tümceyi kesinliğiyle eşleştir.|{It is Tom.}=kesin;{It must be Tom.}=neredeyse kesin;{It might be Tom.}=zayıf olasılık;{It can't be Tom.}=olamaz||Merdiven
+sirala|“Bu doğru olamaz!”|{That can't be right!}|{mustn't}|Tahminde {can't be}
+sec|Mutfaktaki kimdi?|{Grandma}|{Dad};{the cat};{the wind}|Pastanın içinde gözlük arıyordu!
+
+@ 2
+tablo: Saying no politely|Phrase;Türkçe|{I'd love to, but ...};Çok isterdim ama ...|{I'm afraid I can't.};Korkarım yapamam.|{That's very kind, but ...};Çok naziksiniz ama ...|{Maybe another time.};Belki başka zaman.
+tablo: What they say, what they may mean|They say;They may mean|{Not bad!};Çok iyi!|{Quite good.};Fena değil.|{I'll bear it in mind.};Büyük olasılıkla unutacağım.|{With respect, ...};Katılmıyorum.
+anlat: İkinci tablo İngilizlerin kendileriyle dalga geçtiği bir listedir; herkes böyle konuşmaz. Ama sözcüğe değil tona da kulak vermek iyi bir alışkanlıktır.
+yanlis: {Could you borrow me a pen?}|{Could you lend me a pen?}|Veren {lend}, alan {borrow}
+yanlis: {Would you mind to wait?}|{Would you mind waiting?}|{mind} + {-ing}
+soz: I'm afraid = korkarım, ne yazık ki
+soz: borrow = ödünç almak
+soz: lend = ödünç vermek
+soz: bear in mind = akılda tutmak
+soz: politely = kibarca
+soz: quietly = sessizce
+soz: trumpet = trompet|foto/1f3ba
+soz: offer = önermek; öneri
+orn: Can I borrow your umbrella? = Şemsiyeni ödünç alabilir miyim?
+orn: I'd love to come, but I have to work. = Gelmeyi çok isterdim ama çalışmam gerek.
+orn: I'm afraid we have no tables left. = Korkarım hiç masamız kalmadı.
+orn: She offered me her seat. = Bana yerini önerdi.
+kon: Mr Dale: I was wondering if you could play the trumpet a little more quietly. = Acaba trompeti biraz daha sessiz çalabilir misiniz diye soracaktım.
+kon: Miss Finn: Of course. Would you mind telling me why? = Elbette. Nedenini söylemenizin sakıncası var mı?
+kon: Mr Dale: It's three o'clock in the morning. = Sabahın üçü.
+kon: Miss Finn: Oh! I thought you liked music. = Ya! Müzik sevdiğinizi sanıyordum.
+kon: Mr Dale: I do. In the afternoon. = Severim. Öğleden sonra.
+kon: Miss Finn: Would four o'clock be better? = Saat dört daha mı iyi olur?
+kon: Mr Dale: In the afternoon? = Öğleden sonra dört mü?
+kon: Miss Finn: In an hour. = Bir saat sonra.
+[dene]
+sec|Kalemi sana veren kişi ne yapar?|{lend}|{borrow};{steal};{return}|ödünç vermek
+sec|Bay Dale neden kapıya geldi?|Gece yarısı trompet sesi vardı.|Konser bileti istiyordu.;Trompet almak istiyordu.;Saati soruyordu.|{three o'clock in the morning}
+[test]
+esle|Sözü anlamıyla eşleştir.|{I'm afraid I can't.}=yapamam;{I'd love to, but ...}=isterdim ama;{Maybe another time.}=başka zaman;{Would you mind ...?}=sakıncası var mı||Kibar dil
+sirala|“Şemsiyeni ödünç alabilir miyim?”|{Can I borrow your umbrella?}|{lend}|Alan: {borrow}
+sec|Boşluğa ne gelir? {Would you mind ___ the door?}|{closing}|{to close};{close};{closed}|{mind} + {-ing}
+
+@ 3
+tablo: Opposite characters|One;The other|{proud};{modest}|{polite};{rude}|{generous};{mean}|{patient};{impatient}|{honest};{dishonest}
+tablo: The three lives of "mean"|Sentence;Türkçe|{What does it mean?};Ne demek?|{Don't be so mean!};Bu kadar kaba olma!|{He's mean with money.};Parada cimridir.
+anlat: İnsan betimlerken İngilizler sert sıfatı çoğu kez yumuşatır: {He's lazy} yerine {He isn't very hard-working}. Olumsuz + iyi sıfat, kötü sıfattan daha kibardır.
+yanlis: {She behaves good.}|{She behaves well.}|Fiili niteleyen: {well}
+yanlis: {He's very sensible. He cries at every film.}|{He's very sensitive. He cries at every film.}|duyarlı: {sensitive}
+soz: modest = alçakgönüllü
+soz: generous = cömert
+soz: mean = cimri; kaba; anlamına gelmek
+soz: patient = sabırlı
+soz: selfish = bencil
+soz: reliable = güvenilir
+soz: well-mannered = görgülü
+soz: hard-working = çalışkan
+orn: A generous person shares the last biscuit. = Cömert insan son bisküviyi paylaşır.
+orn: She is so modest that nobody knew about the prize. = Öyle alçakgönüllü ki ödülden kimsenin haberi yoktu.
+orn: Reliable friends arrive when it rains. = Güvenilir dostlar yağmur yağınca gelir.
+orn: The children behaved well, but the parents didn't. = Çocuklar iyi davrandı ama anne babalar davranmadı.
+kon: Mum: How would you describe your new teacher? = Yeni öğretmenini nasıl anlatırsın?
+kon: Ivy: Patient. Very patient. = Sabırlı. Çok sabırlı.
+kon: Mum: That's lovely! How do you know? = Ne güzel! Nereden biliyorsun?
+kon: Ivy: She hasn't shouted yet, and I've been in her class for a week. = Henüz bağırmadı ve bir haftadır onun sınıfındayım.
+kon: Mum: Ivy! What have you done? = Ivy! Ne yaptın?
+kon: Ivy: I'm just testing her. = Yalnızca sınıyorum.
+soz: describe = betimlemek, anlatmak
+[dene]
+sec|{generous} sözcüğünün karşıtı hangisi?|{mean}|{modest};{patient};{polite}|cömert – cimri
+sec|{The children behaved ___.}|{well}|{good};{goodly};{nice}|Fiili niteler.
+[test]
+esle|Karşıtları eşleştir.|{proud}={modest};{rude}={polite};{patient}={impatient};{honest}={dishonest}||Karakter
+sirala|“Çocuklar çok iyi davrandı.”|{The children behaved very well.}|{good}|{behave well}
+sec|{He isn't very hard-working.} aslında ne diyor?|Tembel.|Çok çalışkan.;Yorgun.;Hasta.|Yumuşatma
+
+@ 4
+tablo: A good apology|Step;Phrase|say it;{I'm sorry I was angry.}|explain;{I thought you were rude.}|admit;{I was wrong.}|repair;{Can we start again?}
+anlat: Kötü özür {if} ile başlar: {I'm sorry if you were upset} (üzüldüysen özür dilerim) suçu karşıya atar. İyi özür {I} ile başlar: {I'm sorry I shouted.}
+yanlis: {I'm sorry for I was late.}|{I'm sorry I was late.}|Ya {sorry I ...} ya {sorry for being ...}
+yanlis: {You were both wrong, me and you.}|{We were both wrong.}|{we} + {both}
+soz: both = ikisi de
+soz: wave = el sallamak; dalga
+soz: eyebrow = kaş
+soz: shout = bağırmak
+soz: start again = yeniden başlamak
+soz: admit = kabul etmek, itiraf etmek
+soz: upset = üzgün, kırgın
+orn: I'm sorry I shouted at you. = Sana bağırdığım için özür dilerim.
+orn: He admitted that he was wrong. = Yanıldığını kabul etti.
+orn: We both laughed. = İkimiz de güldük.
+orn: She waved from the window until the bus had gone. = Otobüs gidene kadar pencereden el salladı.
+kon: Amy: Hi. Can I sit on this side? = Selam. Bu yana oturabilir miyim?
+kon: Luke: Sure. That's my good side. = Tabii. O benim iyi yanım.
+kon: Amy: I said hello to you last week. Three times. On the other side. = Geçen hafta sana merhaba dedim. Üç kez. Öteki yanından.
+kon: Luke: So that was you? I thought it was the wind. = O sen miydin? Ben rüzgâr sandım.
+kon: Amy: I'm sorry I was angry. I thought you were rude. = Kızdığım için özür dilerim. Kaba olduğunu sandım.
+kon: Luke: And I thought you were shy. You only waved with your eyebrows. = Ben de seni utangaç sandım. Yalnız kaşlarınla selam verdin.
+kon: Amy: So we were both wrong. = Demek ikimiz de yanıldık.
+kon: Luke: Let's start again. Hello, I'm Luke. = Yeniden başlayalım. Merhaba, ben Luke.
+kon: Amy: HELLO! = MERHABA!
+kon: Luke: You don't need to shout. This side works! = Bağırmana gerek yok. Bu yan çalışıyor!
+[dene]
+sec|Hangisi iyi bir özürdür?|{I'm sorry I shouted.}|{I'm sorry if you cried.};{Sorry, but you started it.};{Sorry, whatever.}|Kendi davranışını söyler.
+sec|Luke, Amy için ne düşünmüştü?|{shy}|{rude};{proud};{deaf}|utangaç
+[test]
+esle|Adımı sözüyle eşleştir.|özür={I'm sorry I was angry.};açıklama={I thought you were rude.};kabul={I was wrong.};onarım={Can we start again?}||İyi özür
+sirala|“İkimiz de yanıldık.”|{We were both wrong.}|{two}|{both} ikisi de
+dinle|{You don't need to shout.}|Bağırmana gerek yok.|Bağırman gerekiyor.;Neden bağırıyorsun?;Kimse bağırmadı.|{don't need to}
+
+@ 5
+tablo: First impression, second look|Person;Seems;Is|{Darcy};{proud};{kind in secret}|{Wickham};{charming};{a liar}|{Elizabeth};{sure};{ready to learn}
+anlat: Tablodaki {Wickham} özetimizde adı geçmeyen kişidir: Darcy hakkındaki söylentileri yayan, tatlı dilli genç subay. Elizabeth sevdiğine hemen inanır, sevmediğine hiç inanmaz. Önyargı tam da budur.
+anlat: O balo gecesi bir de müzisyenin gözünden (ders için yazıldı):
+oku: I play the violin at balls, so I see everything and nobody sees me. = Balolarda keman çalarım, bu yüzden her şeyi görürüm, beni kimse görmez.
+oku: Last night a tall man stood by the wall like a clock. He looked as if he had toothache. = Dün gece uzun boylu bir adam duvarın yanında saat gibi durdu. Dişi ağrıyormuş gibi bakıyordu.
+oku: A girl with clever eyes sat near me. She heard him say something unkind, and she laughed. = Zeki gözlü bir kız yakınımda oturdu. Adamın kırıcı bir söz söylediğini duydu ve güldü.
+oku: But I saw her hand. It was holding her fan very tightly. = Ama elini gördüm. Yelpazesini sımsıkı tutuyordu.
+oku: Later he looked at her eleven times. I counted. = Sonra adam ona on bir kez baktı. Saydım.
+oku: I have played for forty years, and I know a slow dance when I see one. = Kırk yıldır çalıyorum ve yavaş bir dansı görünce tanırım.
+oku: If those two ever speak honestly, I will play something fast. = Bu ikisi bir gün dürüstçe konuşursa hızlı bir şey çalacağım.
+soz: violin = keman|foto/1f3bb
+soz: toothache = diş ağrısı
+soz: as if = sanki, -miş gibi
+soz: unkind = kırıcı
+soz: fan = yelpaze; hayran
+soz: tightly = sımsıkı
+soz: honestly = dürüstçe
+yanlis: {I heard him to say it.}|{I heard him say it.}|{hear / see} + kişi + yalın fiil
+orn: She smiled as if nothing had happened. = Hiçbir şey olmamış gibi gülümsedi.
+orn: I saw him leave the room. = Odadan çıktığını gördüm.
+[dene]
+sec|Kızın güldüğü hâlde kırıldığını ne gösterir?|yelpazeyi sımsıkı tutması|gülmesi;yanında oturması;gözleri|{holding her fan very tightly}
+sec|{a slow dance} burada neyi anlatır? (mecaz)|yavaş başlayan bir aşkı|yorgun müzisyeni;kötü müziği;uzun geceyi|{I know a slow dance when I see one}
+[test]
+sirala|“Odadan çıktığını gördüm.” (o adamın)|{I saw him leave the room.}|{to}|{see} + kişi + yalın fiil
+sec|{Wickham} nasıl biridir?|çekici ama yalancı|kaba ama dürüst;utangaç ve yoksul;yaşlı ve bilge|{charming}, {a liar}
+dinle|{He looked as if he had toothache.}|Dişi ağrıyormuş gibi bakıyordu.|Dişi çok ağrıyordu.;Dişçiye bakıyordu.;Dişini gösterdi.|{as if} sanki
+
+@ 6
+tablo: Four novels|Year;Title|1811;{Sense and Sensibility}|1813;{Pride and Prejudice}|1814;{Mansfield Park}|1815;{Emma}
+anlat: Austen büyük savaşları, kralları anlatmaz. Kendisi işini küçük bir fildişi parçasına ince fırçayla resim yapmaya benzetmişti: Alan küçük, ayrıntı sonsuz.
+yanlis: {Austen has written six novels in her life.}|{Austen wrote six novels in her life.}|Yaşamı bitti: düz geçmiş
+soz: writing desk = yazı kutusu, yazı masası
+soz: ink = mürekkep
+soz: observe = gözlemlemek
+soz: detail = ayrıntı
+soz: patience = sabır
+soz: battery = pil
+soz: laptop = dizüstü bilgisayar|foto/1f4bb
+orn: She observed people quietly and wrote about them. = İnsanları sessizce gözlemler, onları yazardı.
+orn: The detail makes the picture. = Resmi resim yapan ayrıntıdır.
+orn: Writing needs ink, time and patience. = Yazmak mürekkep, zaman ve sabır ister.
+orn: He carried the little desk everywhere. = Küçük yazı kutusunu her yere taşıdı.
+kultur: On dokuz yaşındayken babası Janeʼe taşınabilir bir yazı kutusu armağan etti (1794). Açılınca eğimli bir yazı yüzeyi oluyor, içine kâğıt ve mürekkep sığıyordu. Bir yolculukta az kalsın yitiriyordu! Bugün bu kutu Londraʼda, British Libraryʼde korunuyor. O çağın dizüstüsü!
+kon: Guide: This is Jane Austen's writing desk. = Bu Jane Austenʼin yazı kutusu.
+kon: Boy: It's tiny! Where did she put her laptop? = Minicik! Dizüstünü nereye koyuyordu?
+kon: Guide: This was her laptop. = Dizüstüsü buydu.
+kon: Boy: And the battery? = Ya pili?
+kon: Guide: A pen, some ink and a lot of patience. = Bir kalem, biraz mürekkep ve bol bol sabır.
+kon: Boy: Could it play music? = Müzik çalabiliyor muydu?
+kon: Guide: No, but it has made people laugh for two hundred years. = Hayır ama iki yüz yıldır insanları güldürüyor.
+[dene]
+sec|Yazı kutusunu Janeʼe kim vermişti?|babası|kız kardeşi;yayıncısı;kraliçe|1794
+sec|Hangisi doğru?|{Austen wrote six novels.}|{Austen has written six novels.};{Austen writes six novels.};{Austen had wrote six novels.}|Bitmiş yaşam: düz geçmiş
+[test]
+esle|Romanı yılıyla eşleştir.|{Sense and Sensibility}=1811;{Pride and Prejudice}=1813;{Mansfield Park}=1814;{Emma}=1815||Dört roman
+sirala|“İnsanları sessizce gözlemlerdi.”|{She observed people very quietly.}|{quiet}|Nasıl? {quietly}
+sec|Rehbere göre kutunun “pili” neydi?|kalem, mürekkep, sabır|kömür;güneş;mum|{a lot of patience}
+
+@ 7|Yazma|The advice column
+anlat: Gazetelerde okurların sorduğu, bir yazarın yanıtladığı köşeye {advice column} (öğüt köşesi) denir. Önce mektubu ve yanıtı oku. Aunt Olive hangi sözlerle yumuşatıyor?
+oku: Dear Aunt Olive, my best friend has a new hat. It looks like a wet pigeon. = Sevgili Olive Teyze, en iyi arkadaşımın yeni bir şapkası var. Islak bir güvercine benziyor.
+oku: She asked me if I liked it. What should I say? Worried in Whitby = Bana beğenip beğenmediğimi sordu. Ne demeliyim? Whitbyʼden Kaygılı
+oku: Dear Worried, first look for something that is true and kind. = Sevgili Kaygılı, önce hem doğru hem güzel bir şey ara.
+oku: You could say, “I've never seen a hat like that!” It's honest, and it isn't rude. = “Böyle bir şapka hiç görmedim!” diyebilirsin. Dürüst, üstelik kaba değil.
+oku: However, if she asks you again, she may really want to know. = Ancak yeniden sorarsa gerçekten bilmek istiyor olabilir.
+oku: Then tell her gently, and only once: “I think the blue one suits you better.” = O zaman nazikçe ve yalnız bir kez söyle: “Bence mavi olan sana daha çok yakışıyor.”
+oku: You might lose a hat, but you won't lose a friend. = Bir şapka yitirebilirsin ama arkadaşını yitirmezsin.
+oku: P.S. The pigeon might like its hat back. = Not: Güvercin şapkasını geri isteyebilir.
+soz: pigeon = güvercin
+soz: suit = yakışmak; takım elbise
+soz: gently = nazikçe
+soz: however = ancak, bununla birlikte
+soz: advice = öğüt (sayılamaz)
+soz: P.S. = not (mektup sonunda)
+soz: column = köşe yazısı; sütun
+soz: lose – lost – lost = yitirmek
+tablo: The answer's skeleton|Step;Phrase|greet;{Dear Worried,}|first idea;{You could say ...}|second case;{However, if ...}|strong advice;{Then tell her ...}|warm ending;{You might ..., but you won't ...}
+anlat: Öğüt gücünü ayarla: {You might ...} (belki) → {You could ...} (olabilir) → {You should ...} (bence yap) → {You must ...} (şart!). Aunt Olive {must} hiç kullanmaz; karar okurundur.
+yanlis: {Can you give me an advice?}|{Can you give me some advice?}|{advice} sayılamaz
+yanlis: {You should to tell her.}|{You should tell her.}|{should} + yalın fiil
+orn: Can I give you a piece of advice? = Sana bir öğüt verebilir miyim?
+orn: That colour suits you. = O renk sana yakışıyor.
+anlat: Yazma görevi: Bir okur mektubu uydur (komik bir dert, imza: {Tired in Turkey} gibi) ve yanıtını yaz. İki {could}, bir {However}, bir {might ... but won't} kullan.
+[dene]
+sec|Olive Teyzeʼye göre ilk ne aranmalı?|doğru ve güzel bir şey|yeni bir şapka;kaçış yolu;başka arkadaş|{true and kind}
+sec|{some ___}|{advice}|{advices};{advise};{an advice}|Sayılamaz ad
+dinle|{That colour suits you.}|O renk sana yakışıyor.|O rengi sevmiyorum.;Rengi sen seç.;Takımın renkli.|{suit} yakışmak
+sirala|“Sana bir öğüt verebilir miyim?”|{Can I give you a piece of advice?}|{an}|{a piece of advice}
+yaz|“Güvercin” sözcüğünü İngilizce yaz.|{pigeon}||{pi-geon}
+[test]
+sec|En güçlü öğüt hangisi?|{You must go.}|{You might go.};{You could go.};{You should go.}|{must} şart
+esle|Adımı sözüyle eşleştir.|selam={Dear Worried,};ilk öneri={You could say ...};ikinci durum={However, if ...};bitiş={You won't lose a friend.}||Öğüt mektubu
+dinle|{However, she may really want to know.}|Ancak gerçekten bilmek istiyor olabilir.|O artık her şeyi biliyor.;Bilmek istemiyor.;Ona nasıl söyledin?|{however}
+sirala|“Ona nazikçe söylemelisin.” (kadına)|{You should tell her gently.}|{to}|{should} + yalın fiil
+yaz|“Öğüt” sözcüğünü İngilizce yaz.|{advice}||{ad-vice}
+sec|{I've never seen a hat like that!} neden akıllıca?|Dürüst ama kırıcı değil.|Yalan ama tatlı.;Kaba ama doğru.;Soru soruyor.|{honest}, {not rude}
+sec|{P.S.} nerede yazılır?|imzadan sonra|en başta;zarfın üstünde;ortada|not
+sec|Mektubun imzası {Worried in Whitby} ne işe yarar?|Yazan adını gizler.|Adresini verir.;Yaşını söyler.;Şapkayı anlatır.|Takma ad
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özeti oku. Sonra çevrendeki bir sese üç tahmin yap: {might}, {must}, {can't}.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Neredeyse kesin;{must be}|Olamaz;{can't be}|Kibar ret;{I'd love to, but ...}|Ödünç almak, vermek;{borrow, lend}|İkisi de;{we both}|Sanki;{as if}|Öğüt;{a piece of advice}
+anlat: Çeviri tuzağı: “Yorgun olmalısın” iki anlamlıdır. Tahmin: {You must be tired.} Öğüt olamaz! “Dinlenmelisin” ise öğüttür: {You should rest.} Türkçe -meli, İngilizcede ikiye ayrılır.
+yanlis: “Yorgun olmalısın.” = {You should be tired.}|“Yorgun olmalısın.” = {You must be tired.}|Tahmin: {must be}
+orn: You must be tired after that journey. = O yolculuktan sonra yorgun olmalısın.
+orn: Don't judge a soup by its colour. = Çorbayı rengine göre yargılama.
+orn: Good manners cost nothing. = Görgü para istemez.
+soz: cost = mal olmak; ücret
+kultur: “Gurur ve Önyargı”nın ilk adı {First Impressions}, yani “İlk İzlenimler”di. Austen ilk biçimini yirmi yaşlarındayken yazdı. Babası bir yayıncıya önerdi ama yayıncı metni okumadan geri çevirdi! Kitap ancak yıllar sonra, yeni adıyla çıktı. İlk izlenimine güvenen bir yayıncı daha!
+oku: The man on bench seven = Yedi numaralı banktaki adam
+oku: Every morning a man in a grey coat sat on bench seven and talked to himself. = Her sabah gri paltolu bir adam yedi numaralı bankta oturur, kendi kendine konuşurdu.
+oku: “He can't be well,” said the baker. “He might be a spy,” said the postman. = “İyi olamaz,” dedi fırıncı. “Casus olabilir,” dedi postacı.
+oku: I was nine, so I sat down next to him and listened. = Ben dokuz yaşındaydım, o yüzden yanına oturup dinledim.
+oku: “Left foot, right foot, turn,” he was saying. “One, two, three, turn.” = “Sol ayak, sağ ayak, dön,” diyordu. “Bir, iki, üç, dön.”
+oku: He wasn't talking to himself. He was learning to dance. = Kendi kendine konuşmuyordu. Dans etmeyi öğreniyordu.
+oku: “My daughter's wedding is on Saturday,” he said. “I don't want her to be ashamed of my feet.” = “Kızımın düğünü cumartesi,” dedi. “Ayaklarımdan utansın istemiyorum.”
+oku: “Would you mind standing up?” I asked. “It's easier with two.” = “Ayağa kalkmanızın sakıncası var mı?” diye sordum. “İki kişiyle daha kolay.”
+oku: By Friday half the street was dancing round bench seven. The baker was terrible. The postman was worse. = Cumaya kadar sokağın yarısı yedi numaralı bankın çevresinde dans ediyordu. Fırıncı berbattı. Postacı daha kötüydü.
+soz: bench = bank
+soz: talk to yourself = kendi kendine konuşmak
+soz: spy = casus
+soz: wedding = düğün
+soz: turn = dönmek; dönüş
+soz: worse = daha kötü
+soz: terrible = berbat, korkunç
+anlat: Yazma görevi: Cumartesiyi yaz: Düğünde ne oldu? Sekiz tümce. İçinde bir {must be}, bir {as if}, bir kibar soru olsun.
+[dene]
+sec|Adam gerçekte ne yapıyordu?|dansa çalışıyordu|casusluk yapıyordu;şarkı söylüyordu;telefonla konuşuyordu|{He was learning to dance.}
+sec|“Yorgun olmalısın.” (tahmin)|{You must be tired.}|{You should be tired.};{You can be tired.};{You must tired.}|{must be}
+sirala|“Görgü para istemez.”|{Good manners cost nothing.}|{costs}|{manners} çoğul
+yaz|“Düğün” sözcüğünü İngilizce yaz.|{wedding}||{wed-ding}
+dinle|{He was talking to himself.}|Kendi kendine konuşuyordu.|Kendini anlatıyordu.;Onunla konuşuyordum.;Kimseyle konuşmazdı.|{to himself}
+[test]
+sec|{First Impressions} hangi kitabın ilk adıydı?|{Pride and Prejudice}|{Emma};{Jane Eyre};{Sense and Sensibility}|İlk izlenimler
+sirala|“Onun Tom olması olanaksız.” (Tom olamaz)|{It can't be Tom.}|{mustn't}|Olamaz: {can't be}
+dinle|{Could you lend me your pen?}|Kalemini ödünç verir misin?|Kalemini ödünç alayım mı?;Kalemini kaybettin mi?;Kalem kimin?|{lend} vermek
+sec|Öyküde yalnız çocuk neyi yaptı?|sormak yerine oturup dinledi|polisi çağırdı;alay etti;adamı kovdu|Yargılamadan önce dinlemek
+yaz|“Cömert” sözcüğünü İngilizce yaz.|{generous}||{ge-ne-rous}
+sec|Boşluğa ne gelir? {She walked away ___ she hadn't seen us.}|{as if}|{even};{because of};{so that}|sanki
+esle|İki yarıyı birleştir.|{I'd love to come,}={but I have to work.};{The lights are on.}={They must be at home.};{Would you mind}={waiting a minute?};{She smiled}={as if nothing had happened.}||Ünitenin kalıpları
+sec|{I heard him ___ hello.}|{say}|{to say};{says};{said}|{hear} + kişi + yalın
+
+@@
+sec|{She's in Paris. That ___ be her!}|{can't}|{mustn't};{must};{shouldn't}|olamaz
+dinle|{I'm afraid I can't.}|Korkarım yapamam.|Korkuyorum, yapma!;Korkmuyorum, yaparım.;Yapabilir miyim?|kibar ret
+sirala|“Bana biraz öğüt ver lütfen.”|{Please give me some advice.}|{an}|Sayılamaz
+sec|{modest} ne demektir?|alçakgönüllü|modern;cimri;kibirli|{proud} karşıtı
+yaz|“Ödünç almak” fiilini İngilizce yaz.|{borrow}||{bor-row}

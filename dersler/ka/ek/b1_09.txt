@@ -1,0 +1,285 @@
+@ 1
+tablo: Yapmak → yaptırmak|Yapıyor;Yaptırıyor|{კითხულობს};{აკითხებს}|{ცეკვავს};{აცეკვებს}|{მღერის};{ამღერებს}|{ტირის};{ატირებს}|{იცინის};{აცინებს}|{სძინავს};{აძინებს}
+tablo: Bitmiş iş|Kim yaptırdı?;Ne yaptırdı?|{მასწავლებელმა};{წააკითხა}|{მუსიკამ};{აცეკვა}|{კლოუნმა};{გააცინა}|{ბებიამ};{დააძინა}
+anlat: Cümlede üç kişi ya da şey vardır: yaptıran (bitmiş işte {-მა}), kendisine yaptırılan ({-ს}), yapılan iş. {მასწავლებელმა ბავშვს ლექსი წააკითხა} = Öğretmen çocuğa şiiri okuttu.
+yanlis: {მასწავლებელმა ბავშვი ლექსი წააკითხა.}|{მასწავლებელმა ბავშვს ლექსი წააკითხა.}|Okutulan kişi {-ს} alır.
+yanlis: {ბავშვს დაიძინა.} (uyuttu)|{ბავშვი დააძინა.}|{ი} kendisi uyudu, {ა} başkasını uyuttu
+soz: წააკითხა = okuttu
+soz: აცეკვა = dans ettirdi
+soz: ატირა = ağlattı
+soz: მაცინებს = beni güldürüyor
+soz: კლოუნი = palyaço
+soz: ხმაურობს = gürültü yapıyor
+soz: თვითონ = kendisi
+orn: ეს წიგნი ყოველთვის მაცინებს. = Bu kitap beni hep güldürüyor.
+orn: სევდიანმა ფილმმა ყველა ატირა. = Hüzünlü film herkesi ağlattı.
+orn: ბაბუა ყოველ საღამოს გაზეთს მაკითხებს. = Dedem her akşam bana gazete okutuyor.
+orn: კარგი მუსიკა ქვასაც აცეკვებს. = İyi müzik taşı bile dans ettirir.
+kon: დედა: ბავშვი დააძინე? = Çocuğu uyuttun mu?
+kon: მამა: დავაძინე. ოღონდ ჯერ მაცეკვა, მერე მამღერა. = Uyuttum. Ama önce beni dans ettirdi, sonra şarkı söyletti.
+kon: დედა: ზღაპარი წაუკითხე? = Ona masal okudun mu?
+kon: მამა: ხუთი. ბოლოს თვითონ წამიკითხა. = Beş tane. Sonunda kendisi bana okudu.
+kon: დედა: და ვინ დაიძინა? = Peki kim uyudu?
+kon: მამა: მე. = Ben.
+kon: დედა: მაშინ ვინ ხმაურობს სამზარეულოში? = O zaman mutfakta gürültü yapan kim?
+[dene]
+sec|{აცინებს} ne demektir?|güldürüyor|gülüyor;ağlatıyor;uyutuyor|{იცინის → აცინებს}
+sec|Sonunda kim uyumuştu?|baba|çocuk;anne;kimse|{მე}
+[test]
+esle|Yapanı yaptıranla eşleştir.|{ცეკვავს}={აცეკვებს};{ტირის}={ატირებს};{მღერის}={ამღერებს};{კითხულობს}={აკითხებს}||Başa {ა} gelir.
+sirala|“Öğretmen çocuğa şiiri okuttu.”|{მასწავლებელმა ბავშვს ლექსი წააკითხა.}|{წაიკითხა}|Okutulan: {ბავშვს}
+sec|“Kendisi uyudu” hangisidir?|{დაიძინა}|{დააძინა};{აძინებს};{მაძინებს}|{ი} kendine döner
+
+@ 2
+tablo: Serbest mi, yasak mı?|Kalıp;Anlam|{შეიძლება};olur|{არ შეიძლება};olmaz (günlük)|{აკრძალულია};yasak (tabela)|{საჭიროა};gerekli|{სავალდებულოა};zorunlu
+tablo: Tabelalarda|Yazı;Türkçe|{შესვლა აკრძალულია};Giriş yasak|{გადაღება აკრძალულია};Çekim yapmak yasak|{ბილეთი სავალდებულოა};Bilet zorunlu
+anlat: {ნება} birinin verdiği izindir (anne, öğretmen), {ნებართვა} kâğıt üstündeki resmî izin, {უფლება} ise zaten sende olan haktır. Üçü Türkçede de ayrıdır: izin – ruhsat – hak.
+yanlis: {შეიძლება შემოვალ?}|{შეიძლება შემოვიდე?}|{შეიძლება} + istek biçimi
+yanlis: {უფლება ვარ, ვიცოდე.}|{უფლება მაქვს, ვიცოდე.}|“Hakkım var”: {მაქვს}
+soz: წესი = kural
+soz: ნებართვა = resmî izin
+soz: ჯარიმა = para cezası
+soz: გამონაკლისი = istisna
+soz: შესვლა = giriş, girme
+soz: თითქმის = neredeyse
+soz: ხვრინვა = horlama
+soz: ბიბლიოთეკარი = kitaplık görevlisi
+orn: ყოველ წესს გამონაკლისი აქვს. = Her kuralın istisnası vardır.
+orn: ნებართვის გარეშე შესვლა აკრძალულია. = İzinsiz girmek yasaktır.
+orn: ჯარიმა ათი ლარია. = Para cezası on laridir.
+orn: შეიძლება ფანჯარა გავაღო? = Pencereyi açabilir miyim?
+kon: ბიჭი: აქ ჭამა შეიძლება? = Burada yemek yenir mi?
+kon: ბიბლიოთეკარი: არ შეიძლება. = Olmaz.
+kon: ბიჭი: ლაპარაკი? = Konuşmak?
+kon: ბიბლიოთეკარი: მხოლოდ ჩუმად. = Yalnız sessizce.
+kon: ბიჭი: ძილი? = Uyumak?
+kon: ბიბლიოთეკარი: შეიძლება. მაგრამ ხვრინვა აკრძალულია. = Olur. Ama horlamak yasaktır.
+kon: ბიჭი: მაშინ რა არის სავალდებულო? = O zaman zorunlu olan ne?
+kon: ბიბლიოთეკარი: კითხვა! = Okumak!
+kon: ბიჭი: კითხვა? კარგი, კიდევ ერთი კითხვა მაქვს ... = Soru mu? Peki, bir sorum daha var ...
+anlat: Şaka, {კითხვა} sözcüğünün iki anlamından doğar: “okuma” ve “soru”. Görevli birincisini söyledi, çocuk ikincisini duydu!
+[dene]
+sec|{კითხვა} hangi iki anlama gelir?|okuma ve soru|okuma ve yazma;soru ve yanıt;izin ve yasak|Şakanın kaynağı
+sec|Boşluğa ne gelir? {შეიძლება ფანჯარა ___?}|{გავაღო}|{ვაღებ};{გავაღებ};{გაღება}|İstek biçimi
+[test]
+esle|Kalıbı anlamıyla eşleştir.|{შეიძლება}=olur;{აკრძალულია}=yasak;{სავალდებულოა}=zorunlu;{საჭიროა}=gerekli||İzin ve yasak
+sirala|“Her kuralın istisnası vardır.”|{ყოველ წესს გამონაკლისი აქვს.}|{წესი}|Kuralın: {წესს}
+sec|Zaten sende olan hak hangisidir?|{უფლება}|{ნებართვა};{ჯარიმა};{წესი}|{უფლება მაქვს}
+
+@ 3
+tablo: {სწავლ} ailesi|Sözcük;Türkçe|{სწავლა};öğrenme|{სწავლება};öğretme|{მოსწავლე};öğrenci (okul)|{სტუდენტი};öğrenci (üniversite)|{მასწავლებელი};öğretmen
+tablo: Ders programı|Ders;Türkçe|{მათემატიკა};matematik|{ისტორია};tarih|{ხატვა};resim|{მუსიკა};müzik|{ბუნება};doğa bilgisi
+anlat: {საგანი} okuldaki ders konusudur (tarih, resim), {გაკვეთილი} ise o günkü ders saati: {დღეს ხუთი გაკვეთილი მაქვს} = Bugün beş dersim var.
+yanlis: {ის უნივერსიტეტის მოსწავლეა.}|{ის უნივერსიტეტის სტუდენტია.}|Üniversitede {სტუდენტი}
+yanlis: {შეცდომა გავაკეთე.}|{შეცდომა დავუშვი.}|Gürcücede yanlış “yapılmaz”, “salınır”: {დავუშვი}
+soz: მოსწავლე = öğrenci (okulda)
+soz: შესვენება = teneffüs, ara
+soz: ზარი = zil, çan
+soz: თანაკლასელი = sınıf arkadaşı
+soz: მერხი = okul sırası
+soz: ცარცი = tebeşir
+soz: ათიანი = on (not)
+soz: შეცდომა დავუშვი = yanlış yaptım
+orn: ზარი დაირეკა და ყველა ეზოში გაიქცა. = Zil çaldı ve herkes avluya koştu.
+orn: ათიანი მივიღე! = On aldım!
+orn: შესვენება ყველას საყვარელი საგანია. = Teneffüs herkesin en sevdiği derstir.
+orn: ჩემი თანაკლასელი მერხზე ხატავს. = Sınıf arkadaşım sıranın üstüne resim çiziyor.
+soz: მივიღე = aldım (kabul ettim)
+[dene]
+sec|“Yanlış yaptım.” nasıl denir?|{შეცდომა დავუშვი.}|{შეცდომა დავწერე.};{შეცდომა ვნახე.};{შეცდომა მაქვს.}|{დავუშვი}
+sec|{შესვენება} ne zamandır?|dersler arasında|ders sırasında;sınavda;tatilde|teneffüs
+[test]
+esle|Sözcüğü anlamıyla eşleştir.|{ზარი}=zil;{ცარცი}=tebeşir;{მერხი}=sıra;{დაფა}=tahta||Sınıfta
+sirala|“Bugün beş dersim var.”|{დღეს ხუთი გაკვეთილი მაქვს.}|{გაკვეთილები}|Sayıdan sonra tekil
+sec|Üniversite öğrencisine ne denir?|{სტუდენტი}|{მოსწავლე};{მასწავლებელი};{თანაკლასელი}|Okulda {მოსწავლე}
+
+@ 4
+tablo: Tartışma kutusu|İş;Kalıp|görüş;{მე ვფიქრობ, რომ ...}|katılma;{გეთანხმები.}|yarı katılma;{ნაწილობრივ გეთანხმები.}|karşı çıkma;{პირიქით, ...}|örnek;{მაგალითად, ...}
+anlat: Yalnız “katılıyorum / katılmıyorum” iki renk gibidir. {ნაწილობრივ} (kısmen) araya bütün gri tonları ekler. Akıllı tartışmanın çoğu orada geçer!
+yanlis: {მე ვფიქრობ საჭიროა.}|{მე ვფიქრობ, რომ საჭიროა.}|{ვფიქრობ, რომ} + görüş
+soz: მე ვფიქრობ, რომ = bence (düşünüyorum ki)
+soz: ნაწილობრივ = kısmen
+soz: პირიქით = tersine
+soz: მაგალითი = örnek
+soz: გამეორება = yineleme
+soz: ფურცელი = kâğıt, yaprak
+soz: ცარიელი = boş
+soz: სწორედ ამიტომ = tam da bu yüzden
+orn: მართალი ხარ, მაგრამ მეორე მხარეც არსებობს. = Haklısın ama öteki yan da var.
+orn: პირიქით, ეს ძალიან ადვილია! = Tersine, bu çok kolay!
+orn: მაგალითი მოიყვანე, თუ შეიძლება. = Örnek ver, mümkünse.
+orn: ნაწილობრივ გეთანხმები: იდეა კარგია, დრო კი ცოტა. = Kısmen katılıyorum: Fikir iyi, zaman ise az.
+kon: მასწავლებელი: საჭიროა საშინაო დავალება? = Ev ödevi gerekli mi?
+kon: ლანა: მე ვფიქრობ, რომ საჭიროა. გამეორება გვეხმარება. = Bence gerekli. Yineleme bize yardım ediyor.
+kon: დათო: ნაწილობრივ გეთანხმები. მაგრამ ათი გვერდი ბევრია. = Kısmen katılıyorum. Ama on sayfa çok.
+kon: მასწავლებელი: მაგალითი მოიყვანე. = Örnek ver.
+kon: დათო: გუშინ ისე დავიღალე, რომ დავალება ჩემმა ძაღლმა დაწერა. = Dün öyle yoruldum ki ödevi köpeğim yazdı.
+kon: მასწავლებელი: და რა ნიშანი დავუწერო? = Peki ona kaç not vereyim?
+kon: დათო: ათიანი! მან შეცდომა არ დაუშვა. = On! O hiç yanlış yapmadı.
+kon: მასწავლებელი: ფურცელი ცარიელია. = Kâğıt boş.
+kon: დათო: სწორედ ამიტომ! = Tam da bu yüzden!
+[dene]
+sec|{ნაწილობრივ გეთანხმები} ne demektir?|Kısmen katılıyorum.|Hiç katılmıyorum.;Tümüyle katılıyorum.;Anlamadım.|{ნაწილი} parça
+sec|Köpek neden hiç yanlış yapmamıştı?|Kâğıt boştu.|Çok akıllıydı.;Lana yardım etti.;Kopya çekti.|{ფურცელი ცარიელია}
+[test]
+esle|Kalıbı işiyle eşleştir.|{მე ვფიქრობ, რომ}=görüş;{მაგალითად}=örnek;{პირიქით}=karşı çıkma;{ნაწილობრივ}=yarı katılma||Tartışma dili
+sirala|“Bence ödev gerekli.”|{მე ვფიქრობ, რომ დავალება საჭიროა.}|{დავალებას}|{ვფიქრობ, რომ}
+dinle|{პირიქით, ეს ძალიან ადვილია!}|Tersine, bu çok kolay!|Bence bu çok zor!;Evet, çok kolaydı.;Bu kolay mı?|{პირიქით} tersine
+
+@ 5
+tablo: Nato Ninenin yolu|Ne zaman?;Ne yazdı?|{საღამოს};{თითო ასო}|{გაზაფხულზე};{პატარა წერილი}|{ზაფხულში};{თავისი სახელი}
+anlat: Yaz geldi. Nato Nine artık okuyor. Bakalım sonra nereye gitti? (ders için yazıldı)
+oku: ზაფხულში მაია და ბებია ბიბლიოთეკაში მივიდნენ. = Yazın Maia ile ninesi kitaplığa gittiler.
+oku: „გთხოვთ, ხელი მოაწეროთ“, უთხრა ბიბლიოთეკარმა მაიას. = “Lütfen imzalayın,” dedi görevli Maiaʼya.
+oku: „მე არა“, უპასუხა მაიამ. „წიგნი ბებიას უნდა.“ = “Ben değil,” diye yanıtladı Maia. “Kitabı ninem istiyor.”
+oku: ბებია ნატომ კალამი აიღო. ხელი ცოტა უკანკალებდა. = Nato Nine kalemi aldı. Eli biraz titriyordu.
+oku: ჯერ ერთი ასო დაწერა, მერე მეორე, მესამე და მეოთხე. = Önce bir harf yazdı, sonra ikincisini, üçüncüsünü ve dördüncüsünü.
+oku: „სამოცი წელი აქ მხოლოდ ხაზს ვავლებდი“, თქვა მან ჩუმად. = “Altmış yıl buraya yalnızca bir çizgi çektim,” dedi usulca.
+oku: „რომელი წიგნი გნებავთ?“ ჰკითხა ბიბლიოთეკარმა. = “Hangi kitabı istersiniz?” diye sordu görevli.
+oku: „ყველაზე სქელი“, გაიცინა ბებიამ. „ძალიან დავაგვიანე!“ = “En kalınını,” diye güldü ninesi. “Çok geç kaldım!”
+soz: ხელი მოაწეროთ = imzalayın (rica)
+soz: უკანკალებდა = (eli) titriyordu
+soz: ხაზი = çizgi
+soz: სქელი = kalın
+soz: დავაგვიანე = geç kaldım
+soz: მეოთხე = dördüncü
+soz: ჩუმად = sessizce, usulca
+yanlis: {ბებიას კალამი აიღო.}|{ბებიამ კალამი აიღო.}|Bitmiş geçişli iş: {-მ}
+orn: სწავლა არასდროს არის გვიანი. = Öğrenmek için hiçbir zaman geç değildir.
+orn: ხელი მიკანკალებს, როცა ვღელავ. = Heyecanlanınca elim titriyor.
+orn: ყველაზე სქელი წიგნი აირჩია. = En kalın kitabı seçti.
+soz: ვღელავ = heyecanlanıyorum
+[dene]
+sec|Nato Nine eskiden imza yerine ne yapardı?|çizgi çekerdi|adını yazardı;çiçek çizerdi;Maiaʼyı çağırırdı|{ხაზს ვავლებდი}
+sec|Neden en kalın kitabı istedi?|Kaybettiği yılları yakalamak için|Kalın kitaplar ucuz diye;Rafı doldurmak için;Maia istediği için|{ძალიან დავაგვიანე!}
+[test]
+sirala|“Heyecanlanınca elim titriyor.”|{ხელი მიკანკალებს, როცა ვღელავ.}|{უკანკალებდა}|Benim elim: {მიკანკალებს}
+sec|Adı kaç harfle yazılıyor?|dört|üç;beş;altı|{ნატო}
+dinle|{წიგნი ბებიას უნდა.}|Kitabı ninem istiyor.|Ninem kitap okuyor.;Kitap ninemin.;Nineme kitap verdim.|İsteyen: {-ს}
+
+@ 6
+tablo: Gogebaşviliʼnin yaşamı|Yıl;Olay|1840;{დაიბადა}|1868;{„ბუნების კარი“}|1876;{„დედა ენა“}|1912;{გარდაიცვალა}
+anlat: Kitabın adı neden {დედა ენა}? Çünkü çocuk ilk dilini annesinden duyar. Türkçedeki “ana dil” de aynı düşünceyle kurulur.
+yanlis: {იმ წელში გამოვიდა.}|{იმ წელს გამოვიდა.}|“O yıl”: {წელს}
+soz: ძეგლი = anıt
+soz: მშობლიური = ana (dil, yurt), doğup büyüdüğü
+soz: დღესასწაული = bayram, şenlik
+soz: გამოცემა = baskı, yayın
+soz: გარდაიცვალა = öldü, yaşamını yitirdi
+soz: ჩუქნიან = armağan ediyorlar
+soz: უხდება = ona yakışıyor
+orn: ძეგლი მდინარის პირას დგას. = Anıt ırmak kıyısında duruyor.
+orn: მშობლიური ენა დედის ხმასავით თბილია. = Ana dil, annenin sesi gibi sıcaktır.
+orn: ეს წიგნის პირველი გამოცემაა. = Bu, kitabın ilk baskısı.
+orn: წითელი ფერი ბებიას უხდება. = Kırmızı renk nineme yakışıyor.
+kultur: Gürcistanʼda 14 Nisan “Ana Dil Günü”dür. 1978ʼin 14 Nisanʼında Tiflisʼte öğrenciler, öğretmenler, binlerce insan sokağa çıktı ve Gürcücenin anayasadaki devlet dili yerinin korunmasını istedi. İstedikleri oldu. Bugün o günü Tiflisʼteki {დედა ენა} anıtı anımsatır.
+kon: ელიფი: ეს ვისი ძეგლია? = Bu kimin anıtı?
+kon: გიდი: არავისი. ეს დედა ენის ძეგლია. = Kimsenin değil. Bu, ana dilin anıtı.
+kon: ელიფი: ენას ძეგლი აქვს?! = Dilin anıtı mı var?!
+kon: გიდი: ძეგლიც აქვს და დღესასწაულიც: თოთხმეტი აპრილი. = Anıtı da var, bayramı da: on dört nisan.
+kon: ელიფი: და იმ დღეს რას ჩუქნიან? = Peki o gün ne armağan ediyorlar?
+kon: გიდი: ლექსს. უფასოა და ყველას უხდება. = Şiir. Hem ücretsiz hem herkese yakışıyor.
+soz: უფასო = ücretsiz
+[dene]
+sec|Ana Dil Günü hangi gündür?|14 Nisan|26 Mayıs;1 Ocak;8 Mart|1978ʼden
+sec|Rehbere göre dile ne armağan edilir?|şiir|çiçek;kitap;para|{უფასოა და ყველას უხდება}
+[test]
+esle|Yılı olayla eşleştir.|1840=doğdu;1868={„ბუნების კარი“};1876={„დედა ენა“};1912=öldü||Gogebaşvili
+sirala|“Bu, kitabın ilk baskısı.”|{ეს წიგნის პირველი გამოცემაა.}|{წიგნს}|Kitabın: {-ის}
+sec|{მშობლიური ენა} ne demektir?|ana dil|yabancı dil;eski dil;yazı dili|{მშობელი} ana baba
+
+@ 7|Dinleme|Radyo: Tek öğrencili okul
+anlat: Radyocu Lia bu kez bir dağ köyünde. Önce metne bakmadan dinle: Bu okulda kaç öğrenci var? Teneffüste kim kime ne öğretiyor?
+kon: ლია: ჩვენი მიკროფონი დღეს მთის სკოლაშია. ვინ სწავლობს აქ? = Mikrofonumuz bugün dağ okulunda. Burada kim okuyor?
+kon: მასწავლებელი: ერთი მოსწავლე. სანდრო. = Bir öğrenci. Sandro.
+kon: ლია: მხოლოდ ერთი? = Yalnızca bir mi?
+kon: მასწავლებელი: დიახ. კლასში ის ყოველთვის პირველია. = Evet. Sınıfta hep birincidir.
+kon: ლია: სანდრო, ძნელია მარტო სწავლა? = Sandro, tek başına okumak zor mu?
+kon: სანდრო: ძნელია. დაფასთან ყოველდღე მე მიძახიან. = Zor. Tahtaya her gün beni çağırıyorlar.
+kon: ლია: და შესვენებაზე რას აკეთებ? = Peki teneffüste ne yapıyorsun?
+kon: სანდრო: მასწავლებელს ფეხბურთს ვასწავლი. = Öğretmene futbol öğretiyorum.
+kon: ლია: კარგად თამაშობს? = İyi oynuyor mu?
+kon: სანდრო: ცუდად. მაგრამ მე მოთმინება მაქვს. = Kötü. Ama benim sabrım var.
+kon: მასწავლებელი: ზამთარში თოვლი გზას კეტავს. მაშინ მე მივდივარ სანდროსთან სახლში. = Kışın kar yolu kapatıyor. O zaman ben Sandroʼnun evine gidiyorum.
+kon: ლია: თოვლში? ერთი ბავშვისთვის? = Karda mı? Bir çocuk için?
+kon: მასწავლებელი: თუ სკოლაში ერთი ბავშვია, ის მთელი სკოლაა. = Okulda bir çocuk varsa o, bütün okuldur.
+kon: ლია: გმადლობთ. ახლა კი ზარი მოვისმინოთ. სანდრო რეკავს! = Teşekkürler. Şimdi de zili dinleyelim. Sandro çalıyor!
+soz: მიკროფონი = mikrofon
+soz: მიძახიან = beni çağırıyorlar
+soz: კეტავს = kapatıyor
+soz: მთელი = bütün
+soz: მოვისმინოთ = dinleyelim
+soz: რეკავს = (zili) çalıyor
+soz: მარტო = tek başına
+soz: ცუდად = kötü (biçimde)
+tablo: Kim kime ne öğretiyor?|Öğreten;Öğrenen;Ne?|{მასწავლებელი};{სანდრო};{წერა}|{სანდრო};{მასწავლებელი};{ფეხბურთი}
+anlat: Dinleme ipucu: {ვინ} (kim) ile {ვის} (kime) farkını yakala. {ვინ ასწავლის?} (Kim öğretiyor?) – {ვის ასწავლის?} (Kime öğretiyor?). Tek harf, ters yön!
+yanlis: {მასწავლებელი ფეხბურთს ვასწავლი.}|{მასწავლებელს ფეხბურთს ვასწავლი.}|Kime? {-ს}
+orn: ვის ასწავლის სანდრო? = Sandro kime öğretiyor?
+orn: ვინ ასწავლის სანდროს? = Sandroʼya kim öğretiyor?
+[dene]
+sec|Sandro neden hep birincidir?|Tek öğrenci olduğu için|Çok çalıştığı için;Öğretmenin oğlu olduğu için;Hızlı koştuğu için|{ერთი მოსწავლე}
+sec|{ვის ასწავლის?} ne sorar?|kime öğretiyor|kim öğretiyor;ne öğretiyor;nerede öğretiyor|{ვის} kime
+dinle|{ზამთარში თოვლი გზას კეტავს.}|Kışın kar yolu kapatıyor.|Kışın yola kar yağmıyor.;Kar yolda eriyor.;Yol kışın açılıyor.|{კეტავს} kapatıyor
+sirala|“Sandro öğretmene futbol öğretiyor.”|{სანდრო მასწავლებელს ფეხბურთს ასწავლის.}|{სანდროს}|Öğreten yalın, öğrenen {-ს}
+yaz|“Zil” sözcüğünü Gürcüce yaz.|{ზარი}||{ზა-რი}
+[test]
+sec|{ის მთელი სკოლაა} sözü ne anlatır?|Tek çocuk bile okul kadar değerlidir.|Okul çok büyüktür.;Çocuk çok kiloludur.;Okul kapanacaktır.|{მთელი} bütün
+esle|Soruyu yanıtıyla eşleştir.|{ვინ რეკავს?}={სანდრო};{ვის ასწავლის სანდრო?}={მასწავლებელს};{სად არის სკოლა?}={მთაში};{როდის იკეტება გზა?}={ზამთარში}||Radyo söyleşisi
+dinle|{მე მოთმინება მაქვს.}|Benim sabrım var.|Benim zamanım yok.;Sabırlı ol!;Ben yoruldum.|{მოთმინება} sabır
+sirala|“Şimdi zili dinleyelim.”|{ახლა ზარი მოვისმინოთ.}|{ზარს}|İstek biçiminde nesne yalın
+yaz|“Öğrenci” (okulda) sözcüğünü Gürcüce yaz.|{მოსწავლე}||{მო-სწავ-ლე}
+sec|Öğretmen kışın ne yapıyor?|Sandroʼnun evine gidiyor|okulu kapatıyor;kente dönüyor;radyoda ders veriyor|{მივდივარ სანდროსთან}
+sec|{დაფასთან მიძახიან} ne demektir?|Beni tahtaya çağırıyorlar.|Tahtayı siliyorum.;Tahtaya yazıyorlar.;Tahta uzakta.|{მიძახიან}
+sec|Sandro öğretmeni nasıl bir öğrenci olarak anlatıyor?|kötü oynuyor|çok yetenekli;çok sert;hep geç kalıyor|{ცუდად}
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özeti oku. Sonra sana bir şey öğreten kişiyi üç tümceyle anlat.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Yaptırmak;{ვაწერინებ, ვაცინებ}|İzin;{შეიძლება შემოვიდე?}|Yasak;{აკრძალულია}|Hak;{უფლება მაქვს}|Yanlış yapmak;{შეცდომა დავუშვი}|Kısmen katılmak;{ნაწილობრივ გეთანხმები}|Kim, kime?;{ვინ? ვის?}
+anlat: Çeviri tuzağı: “Beni güldürdün” Gürcücede tek sözcüktür: {გამაცინე}. Kim? (sen) – kimi? (beni) – ne? (güldürmek): Üçü de içinde! Parçalamaya çalışma, bütün olarak öğren.
+yanlis: {შენ მე გაცინება გააკეთე.}|{შენ გამაცინე.}|Yaptırma fiilin içindedir.
+soz: გამაცინე = beni güldürdün
+orn: ბოლოს მაინც გამაცინე! = Sonunda yine de beni güldürdün!
+orn: შეცდომა დავუშვი, მაგრამ რაღაც ვისწავლე. = Yanlış yaptım ama bir şey öğrendim.
+orn: კარგი მასწავლებელი პასუხს კი არა, კითხვას გაძლევს. = İyi öğretmen sana yanıt değil, soru verir.
+kultur: {დედა} (anne) Gürcücede “ana, asıl” anlamıyla pek çok sözcük kurar: {დედაქალაქი} (başkent, ana kent), {დედამიწა} (yeryüzü, ana toprak), {დედააზრი} (ana düşünce), {დედანი} (özgün metin). Türkçedeki “ana kapı, ana yol, ana fikir” ile aynı mantık!
+soz: დედააზრი = ana düşünce
+oku: წითელი კალამი = Kırmızı kalem
+oku: მასწავლებელი მედეა შეცდომებს ყოველთვის წითელი კალმით ასწორებდა. = Medea Öğretmen yanlışları hep kırmızı kalemle düzeltirdi.
+oku: ერთ დღეს კალამი გაუთავდა. ყუთში მხოლოდ მწვანე იყო. = Bir gün kalemi bitti. Kutuda yalnızca yeşil vardı.
+oku: „მწვანე შეცდომისთვის არ ვარგა“, იფიქრა მან და სწორ სიტყვებს გაუსვა ხაზი. = “Yeşil, yanlış için uygun değil,” diye düşündü ve doğru sözcüklerin altını çizdi.
+oku: მეორე დილით კლასში უცნაური სიჩუმე იყო. = Ertesi sabah sınıfta tuhaf bir sessizlik vardı.
+oku: დათომ, რომელიც არასდროს ლაპარაკობდა, ხელი ასწია: „ეს ოცდაორი სიტყვა მართლა მე დავწერე?“ = Hiç konuşmayan Dato elini kaldırdı: “Bu yirmi iki sözcüğü gerçekten ben mi yazdım?”
+oku: იმ კვირაში ბავშვებმა ყველაზე გრძელი თხზულებები დაწერეს. = O hafta çocuklar en uzun kompozisyonlarını yazdı.
+oku: შეცდომებიც ბევრი იყო. მაგრამ ახლა ყველამ იცოდა, საიდან დაეწყო. = Yanlışlar da çoktu. Ama artık herkes nereden başlayacağını biliyordu.
+oku: წითელი კალამი მედეამ აღარ იყიდა. = Medea bir daha kırmızı kalem almadı.
+soz: ასწორებდა = düzeltirdi
+soz: გაუთავდა = (onunki) bitti
+soz: არ ვარგა = uygun değil, işe yaramaz
+soz: ხაზი გაუსვა = altını çizdi
+soz: ასწია = kaldırdı
+soz: თხზულება = kompozisyon
+anlat: Yazma görevi: Bu öyküyü Datoʼnun ağzından yaz (sekiz tümce). En az bir yaptırma fiili ({დამაწერინა} = bana yazdırdı) ve {პირიქით} kullan.
+soz: დამაწერინა = bana yazdırdı
+[dene]
+sec|Medea neden yeşil kalemle doğruları işaretledi?|Kırmızısı bitmişti.|Yeşili çok severdi.;Müdür istedi.;Dato rica etti.|{კალამი გაუთავდა}
+sec|Öykünün ana düşüncesi nedir?|Doğruyu görmek de öğretir.|Yeşil kalem ucuzdur.;Yanlış ayıptır.;Sessizlik iyidir.|{დედააზრი}
+sirala|“Dato elini kaldırdı.”|{დათომ ხელი ასწია.}|{დათოს}|Bitmiş geçişli iş: {-მ}
+yaz|“Yanlış, hata” sözcüğünü Gürcüce yaz.|{შეცდომა}||{შეც-დო-მა}
+dinle|{ბოლოს მაინც გამაცინე!}|Sonunda yine de beni güldürdün!|Sonunda ben de güldüm!;Yine geç geldin!;Beni ağlattın!|{გამაცინე}
+[test]
+sec|“Beni güldürdün.” hangisidir?|{გამაცინე.}|{გაიცინა.};{ვიცინი.};{გააცინა.}|{-მ-} beni
+sirala|“Yanlış yaptım ama bir şey öğrendim.”|{შეცდომა დავუშვი, მაგრამ რაღაც ვისწავლე.}|{შეცდომას}|Bitmiş iş: nesne yalın
+dinle|{შეიძლება გკითხოთ?}|Size bir şey sorabilir miyim?|Size kim sordu?;Sorunuz var mı?;Sormak yasak mı?|{შეიძლება} + istek
+sec|Boşluğa ne gelir? {ბებიამ ბავშვს სუპი ___.}|{აჭამა}|{ჭამა};{შეჭამა};{ჭამს}|Yedirdi
+yaz|“Kural” sözcüğünü Gürcüce yaz.|{წესი}||{წე-სი}
+sec|{დედაქალაქი} tam tamına ne demektir?|ana kent|anne evi;eski kent;küçük kent|başkent
+esle|İki yarıyı birleştir.|{შეცდომა}={დავუშვი};{უფლება}={მაქვს, ვიცოდე};{შესვლა}={აკრძალულია};{ნაწილობრივ}={გეთანხმები}||Ünitenin kalıpları
+sec|“İyi öğretmen yanıt değil, soru verir.” tümcesinde “değil” nasıl söylendi?|{კი არა}|{არ არის};{ვერ};{ნუ}|{პასუხს კი არა, კითხვას}
+
+@@
+sec|{აძინებს} ne demektir?|uyutuyor|uyuyor;uyanıyor;yoruyor|{სძინავს → აძინებს}
+dinle|{შეცდომა დავუშვი.}|Yanlış yaptım.|Yanlışı gördüm.;Doğru yazdım.;Yanlış yapma!|{დავუშვი}
+sirala|“Müzik herkesi dans ettirdi.”|{მუსიკამ ყველა აცეკვა.}|{იცეკვა}|{ა-}: yaptırma
+sec|Ana Dil Günü neyi anımsatır?|1978ʼde dilin savunulmasını|kitabın basılmasını;yılbaşını;bir savaşı|14 Nisan
+yaz|“Teneffüs” sözcüğünü Gürcüce yaz.|{შესვენება}||{შე-სვე-ნე-ბა}

@@ -1,0 +1,289 @@
+@ 1
+tablo: Time and place move too|Said;Reported|{today};{that day}|{tomorrow};{the next day}|{yesterday};{the day before}|{here};{there}|{now};{then}|{this};{that}
+tablo: Three kinds of report|Said;Report|{“Sit down!”};{She told me to sit down.}|{“Are you cold?”};{She asked if I was cold.}|{“Why?”};{She asked me why.}
+anlat: {wonder} (merak etmek) kibar ve yumuşak bir aktarmadır: {I wonder where he is.} Soru işareti bile yoktur ama soru sormuş olursun!
+yanlis: {She asked me where did I live.}|{She asked me where I lived.}|{did} düşer, sıra düzelir
+yanlis: {He said me to wait.}|{He told me to wait.}|{tell} + kişi
+soz: wonder = merak etmek
+soz: whether = -ip -mediği
+soz: the next day = ertesi gün
+soz: the day before = bir gün önce
+soz: reply = yanıt vermek; yanıt
+soz: snore = horlamak
+soz: still = hâlâ
+orn: I wonder what the cat is thinking. = Kedi ne düşünüyor, merak ediyorum.
+orn: He asked whether the shop was open. = Dükkânın açık olup olmadığını sordu.
+orn: She said that she would come the next day. = Ertesi gün geleceğini söyledi.
+orn: The teacher told us not to run. = Öğretmen bize koşmamamızı söyledi.
+kon: Grandad: What did the doctor say? = Doktor ne dedi?
+kon: Gran: She asked me if I slept well. = İyi uyuyup uyumadığımı sordu.
+kon: Grandad: And what did you tell her? = Sen ne dedin?
+kon: Gran: I told her that you snored. = Horladığını söyledim.
+kon: Grandad: And what did she say to that? = Peki buna ne dedi?
+kon: Gran: She asked whether I had tried another room. = Başka bir odayı deneyip denemediğimi sordu.
+kon: Grandad: And? = Ee?
+kon: Gran: I told her that I had, and that I could still hear you. = Denediğimi ama seni hâlâ duyduğumu söyledim.
+[dene]
+sec|{“I'll come tomorrow.” → She said she would come ___.}|{the next day}|{tomorrow};{today};{the day before}|Zaman da kayar.
+sec|{I wonder where he is.} ne yapar?|yumuşakça sorar|emir verir;yanıt verir;özür diler|merak ediyorum
+[test]
+esle|Zamanı aktarılmış biçimiyle eşleştir.|{today}={that day};{tomorrow}={the next day};{yesterday}={the day before};{here}={there}||Kayan sözcükler
+sirala|“Bana nerede çalıştığımı sordu.” (kadın)|{She asked me where I worked.}|{did}|Düz sıra
+sec|{“Don't run!”} nasıl aktarılır?|{She told us not to run.}|{She told us to not running.};{She said us don't run.};{She asked us did we run.}|{not to} + yalın fiil
+
+@ 2
+tablo: Weak word, strong word|Weak;Strong|{walk slowly};{creep}|{run fast};{rush}|{look long};{stare}|{very cold};{freezing}|{very old};{ancient}
+tablo: Order of adjectives|1 opinion;2 size;3 age;4 colour|{lovely};{little};{old};{grey}|{strange};{huge};{new};{black}
+anlat: Tuhaf ama doğru: İngilizler bu sırayı okulda öğrenmez, kulaklarında taşır. {a grey old little house} duyunca “neden” bilmeden yüzlerini buruştururlar!
+yanlis: {a grey old little house}|{a little old grey house}|boyut – yaş – renk
+yanlis: {very freezing}|{absolutely freezing}|Güçlü sıfat {very} istemez.
+soz: creep – crept – crept = sessizce süzülmek
+soz: rush = koşturmak, aceleyle gitmek
+soz: stare = gözünü dikip bakmak
+soz: freezing = buz gibi
+soz: ancient = çok eski, kadim
+soz: shadow = gölge
+soz: step = basamak; adım
+soz: editor = editör
+orn: The cat crept across the ancient carpet. = Kedi çok eski halının üstünden süzüldü.
+orn: He stared at the letter for a long time. = Uzun süre mektuba gözünü dikti.
+orn: A huge black shadow moved along the wall. = Duvar boyunca kocaman kara bir gölge ilerledi.
+orn: It was freezing, so we rushed inside. = Buz gibiydi, içeri koşturduk.
+kon: Editor: “The house was scary.” Why? = “Ev korkunçtu.” Neden?
+kon: Writer: Because it was ... very scary. = Çünkü... çok korkunçtu.
+kon: Editor: Don't tell me. Show me! = Bana söyleme. Göster!
+kon: Writer: “I counted the steps going up. Going down, there was one more.” = “Çıkarken basamakları saydım. İnerken bir tane fazlaydı.”
+kon: Editor: ... Go on. = ... Sürdürün.
+kon: Writer: “Something behind the wall said sorry.” = “Duvarın arkasında bir şey ‘pardon’ dedi.”
+kon: Editor: That's enough! I live alone! = Yeter! Ben yalnız yaşıyorum!
+[dene]
+sec|Hangi sıra doğru?|{a lovely old grey house}|{a grey lovely old house};{an old lovely grey house};{a grey old lovely house}|görüş – yaş – renk
+sec|{freezing} hangi sözün güçlü hâlidir?|{very cold}|{very hot};{very old};{very fast}|buz gibi
+[test]
+esle|Zayıfı güçlüyle eşleştir.|{walk slowly}={creep};{look long}={stare};{very old}={ancient};{run fast}={rush}||Güçlü sözcükler
+sirala|“Uzun süre mektuba baktı.” (gözünü dikti, erkek)|{He stared at the letter for a long time.}|{to}|{stare at}
+sec|Hangisi “gösterir”?|{There was one more step going down.}|{The house was scary.};{I was very afraid.};{It was a bad place.}|Ayrıntı
+
+@ 3
+tablo: Weather and mood|Weather;Mood|{storm};{anger}|{mist};{mystery}|{sunshine};{hope}|{rain};{sadness}|{snow};{silence}
+tablo: People like weather|Phrase;Türkçe|{a sunny smile};güneş gibi bir gülüş|{a cold voice};soğuk bir ses|{a stormy meeting};fırtınalı bir toplantı|{a warm welcome};sıcak bir karşılama
+anlat: {alone} ile {lonely} karışmasın: {alone} “tek başına” (olgu), {lonely} “yalnızlık çeken” (duygu). {Jane is often alone, but she isn't always lonely.}
+yanlis: {I am boring in this house.}|{I am bored in this house.}|{boring} sıkıcı, {bored} sıkılmış
+yanlis: {He lives lonely.}|{He lives alone.}|Nasıl yaşıyor? {alone}
+soz: mystery = gizem
+soz: anger = öfke
+soz: alone = tek başına
+soz: draughty = cereyanlı, esintili
+soz: chimney = baca
+soz: cellar = bodrum, kiler
+soz: welcome = karşılama; hoş geldin
+soz: warm-hearted = sıcak yürekli
+orn: She gave us a warm welcome. = Bizi sıcak karşıladı.
+orn: The old house was draughty but full of books. = Eski ev cereyanlıydı ama kitap doluydu.
+orn: Smoke rose from the chimney like a question mark. = Bacadan duman, soru işareti gibi yükseliyordu.
+orn: He is alone, but he isn't lonely: he's got a cello. = Tek başına ama yalnız değil: Viyolonseli var.
+kon: Agent: The house is a little ... atmospheric. = Ev biraz... havalı.
+kon: Buyer: You mean draughty. = Cereyanlı demek istiyorsunuz.
+kon: Agent: The garden is natural. = Bahçe doğal.
+kon: Buyer: You mean nobody has cut the grass since 1990. = 1990ʼdan beri çim biçilmemiş demek istiyorsunuz.
+kon: Agent: And the neighbours are quiet. = Komşular da sessiz.
+kon: Buyer: Finally something good! Who are they? = Sonunda iyi bir şey! Kim onlar?
+kon: Agent: It's a cemetery. = Mezarlık.
+soz: grass = çim
+soz: cemetery = mezarlık
+[dene]
+sec|Emlakçının {atmospheric} sözü ne demekmiş?|{draughty}|{sunny};{modern};{cheap}|cereyanlı
+sec|{She's got forty cousins, but she feels ___.}|{lonely}|{alone};{boring};{draughty}|duygu: {lonely}
+[test]
+esle|Havayı duyguyla eşleştir.|{storm}={anger};{mist}={mystery};{sunshine}={hope};{rain}={sadness}||Havanın duygusu
+sirala|“Bizi sıcak karşıladılar.”|{They gave us a warm welcome.}|{hot}|{a warm welcome}
+sec|Hangisi doğru?|{I'm bored.}|{I'm boring.} (sıkıldım);{I'm bore.};{I'm boredom.}|sıkılmış: {bored}
+
+@ 4
+tablo: Interview questions|They ask;You could say|{Why do you want this job?};{Because I enjoy ...}|{What are you good at?};{I'm good at ...}|{Have you got any experience?};{I've worked as ...}|{Any questions?};{I'd like to know whether ...}
+anlat: İş görüşmesinde son soru {Any questions?} (sorunuz var mı?) gerçek bir sorudur. “Hayır” demek ilgisizlik gibi durur. Bir soru hazır götür!
+yanlis: {I am good in maths.}|{I am good at maths.}|{good at}
+yanlis: {I have experience since two years.}|{I have two years' experience.}|Süre: {two years'}
+soz: experience = deneyim
+soz: apply for = -e başvurmak
+soz: be good at = -de iyi olmak
+soz: footsteps = ayak sesleri
+soz: knock = (kapıyı) çalmak
+soz: train set = oyuncak tren takımı
+soz: secret = sır; gizli
+soz: touch = dokunmak
+orn: She applied for a job at the library. = Kitaplıktaki bir işe başvurdu.
+orn: Are you good at keeping secrets? = Sır tutmakta iyi misin?
+orn: I heard footsteps on the stairs. = Merdivende ayak sesleri duydum.
+orn: Please don't touch the paintings. = Lütfen resimlere dokunmayın.
+kon: Lily: How was your first day? = İlk günün nasıldı?
+kon: Kate: The house was freezing, and the stairs creaked. = Ev buz gibiydi, merdivenler gıcırdıyordu.
+kon: Lily: And the attic? = Ya tavan arası?
+kon: Kate: I heard footsteps, so I went up and knocked. = Ayak sesleri duydum, yukarı çıkıp kapıyı çaldım.
+kon: Lily: Kate! They told you not to! = Kate! Sana yapmamanı söylemişlerdi!
+kon: Kate: They told me not to open it. Nobody told me not to knock. = Açmamamı söylediler. Kimse çalmamamı söylemedi.
+kon: Lily: And? = Ee?
+kon: Kate: A voice asked me if I had brought the biscuits. = Bir ses bisküvileri getirip getirmediğimi sordu.
+kon: Lily: Who was it?! = Kimdi?!
+kon: Kate: The grandfather. It's his secret train set. = Dede. Orada gizli tren takımı varmış.
+[dene]
+sec|Tavan arasında ne vardı?|dedenin tren takımı|hayalet;bebek;eski kitaplar|{his secret train set}
+sec|{She's good ___ music.}|{at}|{in};{on};{to}|{good at}
+[test]
+esle|Soruyu yanıtla eşleştir.|{What are you good at?}={I'm good at listening.};{Any experience?}={I've worked in a shop.};{Any questions?}={When could I start?};{Why this job?}={I love books.}||İş görüşmesi
+sirala|“Bana dokunmamamı söylediler.” (ona)|{They told me not to touch it.}|{said}|{told me not to}
+dinle|{I heard footsteps on the stairs.}|Merdivende ayak sesleri duydum.|Merdivenden düştüm.;Ayaklarım merdivende üşüdü.;Merdiveni adımladım.|{footsteps}
+
+@ 5
+tablo: What the house notices|Sense;Detail|ses;{a laugh, a creaking door}|ışık;{a candle}|soru;{“Where can I read?”}
+anlat: Thornfield konuşabilseydi ne anlatırdı? Bir nesneye insan sesi vermeye {personification} (kişileştirme) denir. (ders için yazıldı)
+oku: I am a house. I have forty rooms, and I know what happens in all of them. = Ben bir evim. Kırk odam var ve hepsinde ne olduğunu bilirim.
+oku: People say that walls have ears. It is true. We also have very good memories. = İnsanlar duvarların kulağı vardır, der. Doğru. Belleğimiz de çok iyidir.
+oku: Last October a small woman in a grey dress came. She didn't ask how many rooms I had. She asked where she could read. = Geçen ekimde gri elbiseli ufak tefek bir kadın geldi. Kaç odam olduğunu sormadı. Nerede kitap okuyabileceğini sordu.
+oku: I gave her my best window. = Ona en iyi penceremi verdim.
+oku: At night I tried to keep my third floor quiet, but I am old, and my doors do what they like. = Geceleri üçüncü katımı sessiz tutmaya çalıştım ama yaşlıyım, kapılarım istediğini yapar.
+oku: She heard the laugh. She didn't run. She lit a candle and asked who was there. = Gülüşü duydu. Kaçmadı. Bir mum yakıp orada kim olduğunu sordu.
+oku: Many people have lived in me. She was the first who was afraid neither of the dark nor of the master. = Bende çok insan yaşadı. Ne karanlıktan ne efendiden korkan ilk kişi oydu.
+soz: light – lit – lit = yakmak
+soz: memory = bellek; anı
+soz: neither ... nor = ne ... ne
+soz: happen = olmak, gerçekleşmek
+soz: floor = kat; yer
+soz: personification = kişileştirme
+yanlis: {She asked where could she read.}|{She asked where she could read.}|Aktarılan soruda düz sıra
+orn: Neither the cat nor the dog was hungry. = Ne kedi ne köpek açtı.
+orn: He lit a candle and opened the book. = Bir mum yakıp kitabı açtı.
+orn: What happened to the third floor? = Üçüncü kata ne oldu?
+[dene]
+sec|Ev kadını neden sevdi? (çıkarım)|Okumak istedi ve cesurdu.|Çok zengindi.;Bütün odaları saydı.;Kapıları onardı.|{She asked where she could read.}
+sec|{neither of the dark nor of the master} ne demektir?|ne karanlıktan ne efendiden|hem karanlıktan hem efendiden;yalnız karanlıktan;efendi yüzünden|{neither ... nor}
+[test]
+sirala|“Ne kedi ne köpek açtı.”|{Neither the cat nor the dog was hungry.}|{or}|{neither ... nor}
+sec|{My doors do what they like.} hangi söz sanatıdır?|kişileştirme|uyak;abartı;soru|kapılar insan gibi
+dinle|{She asked where she could read.}|Nerede kitap okuyabileceğini sordu.|Neyi okuduğunu sordu.;Okuma bilip bilmediğini sordu.;Kitabı nereye koyduğunu sordu.|aktarılan soru
+
+@ 6
+tablo: Three sisters|Name;Pen name;Novel (1847)|{Charlotte};{Currer Bell};{Jane Eyre}|{Emily};{Ellis Bell};{Wuthering Heights}|{Anne};{Acton Bell};{Agnes Grey}
+anlat: {wuthering} sözlükte zor bulunan bir Yorkshire sözcüğüdür: Rüzgârın tepede uğuldamasını anlatır. Türkçeye “Uğultulu Tepeler” diye çevrilmesi, sesi de taşıdığı için çok sevilir.
+yanlis: {a thirteen-years-old girl}|{a thirteen-year-old girl}|Sıfat olunca {-s} düşer
+soz: miniature = minyatür, minicik
+soz: playing card = oyun kâğıdı
+soz: spell = harf harf yazmak; büyü
+soz: spelling mistake = yazım yanlışı
+soz: stitch = dikmek; dikiş
+soz: magnifying glass = büyüteç
+soz: poem = şiir
+orn: How do you spell "rhyme"? = “Rhyme” nasıl yazılır?
+orn: The book is smaller than a playing card. = Kitap bir oyun kâğıdından küçük.
+orn: A thirteen-year-old girl wrote these poems. = Bu şiirleri on üç yaşında bir kız yazdı.
+orn: She stitched the pages together. = Sayfaları birbirine dikti.
+kultur: Charlotte on üç yaşındayken (1829) on şiirlik minicik bir kitap yazıp dikti: oyun kâğıdından küçük! Başlığında bir yazım yanlışı var: {A Book of Ryhmes} (doğrusu {Rhymes}). Kitap 2022ʼde 1,25 milyon dolara satın alındı ve Haworthʼtaki aile evine, yani müzeye armağan edildi. Yanlışıyla birlikte!
+kon: Visitor: She spelled “rhymes” wrong! = “Rhymes” sözcüğünü yanlış yazmış!
+kon: Guide: Yes. She was thirteen. = Evet. On üç yaşındaydı.
+kon: Visitor: And it was sold for more than a million dollars? = Ve bir milyon dolardan fazlaya mı satıldı?
+kon: Guide: Yes. With the mistake. = Evet. Yanlışıyla birlikte.
+kon: Visitor: I must show this to my teacher. = Bunu öğretmenime göstermeliyim.
+kon: Guide: Everybody says that. = Herkes öyle diyor.
+soz: million = milyon
+[dene]
+sec|Kitabın başlığında ne vardı?|bir yazım yanlışı|bir resim;takma ad;bir gizli harita|{Ryhmes}
+sec|{Ellis Bell} kimdi?|{Emily}|{Charlotte};{Anne};{Branwell}|Baş harf E
+[test]
+esle|Takma adı gerçek adla eşleştir.|{Currer}={Charlotte};{Ellis}={Emily};{Acton}={Anne};{Bell}={Brontë}||Baş harfler aynı
+sirala|“Sayfaları birbirine dikti.” (kadın)|{She stitched the pages together.}|{altogether}|{together} birbirine
+sec|Hangisi doğru?|{a ten-year-old boy}|{a ten-years-old boy};{a ten year olds boy};{a boy ten-year-old}|Sıfatta {-s} yok
+
+@ 7|Dinleme|Hollow Hall: house for sale
+anlat: Bir emlakçı, bir alıcı, tuhaf bir ev. Önce metne bakmadan dinle: Alıcıyı sonunda ne korkutuyor? Sonra oku.
+kon: Agent: Welcome to Hollow Hall! It's quiet, isolated and very cheap. = Hollow Hallʼa hoş geldiniz! Sessiz, ıssız ve çok ucuz.
+kon: Buyer: Why is it so cheap? = Neden bu kadar ucuz?
+kon: Agent: The last owner asked us not to tell anybody. = Son sahibi kimseye söylemememizi rica etti.
+kon: Buyer: Not to tell anybody what? = Neyi söylememenizi?
+kon: Agent: That's exactly what I can't tell you. This is the dining room. = Size tam da onu söyleyemem. Burası yemek odası.
+kon: Buyer: Why is the table laid for nine? = Sofra neden dokuz kişilik kurulu?
+kon: Agent: It lays itself. It saves a lot of time. = Kendi kendine kuruluyor. Çok zaman kazandırıyor.
+kon: Buyer: And that cold wind? = Ya şu soğuk rüzgâr?
+kon: Agent: That's Edmund. He used to live here. In 1740. = O Edmund. Eskiden burada otururdu. 1740ʼta.
+kon: Buyer: My wife wants to know whether the ghosts pay rent. = Eşim hayaletlerin kira ödeyip ödemediğini bilmek istiyor.
+kon: Agent: No, but they keep the neighbours away. = Hayır ama komşuları uzak tutuyorlar.
+kon: Buyer: And how fast is the internet? = Peki internet ne kadar hızlı?
+kon: Agent: I'm afraid there isn't any. The walls are too thick. = Korkarım hiç yok. Duvarlar çok kalın.
+kon: Buyer: No internet?! Now THAT is scary. Goodbye! = İnternet yok mu?! İşte BU korkunç. Hoşça kalın!
+soz: agent = emlakçı; temsilci
+soz: buyer = alıcı
+soz: owner = sahip
+soz: cheap = ucuz
+soz: lay the table = sofra kurmak
+soz: ghost = hayalet
+soz: rent = kira; kiralamak
+soz: exactly = tam olarak
+tablo: Hidden meanings|Agent says;Buyer understands|{quiet};{isolated}|{cheap};{There's a problem.}|{It saves time.};{ghosts!}
+anlat: Dinleme ipucu: Son sözdeki vurguyu yakala: {Now THAT is scary.} Vurgu {THAT} üstünde olunca “ötekiler değil, asıl bu” demek olur. Şakanın bütün gücü tek vurguda!
+yanlis: {Can you lie the table?}|{Can you lay the table?}|Sofra kurmak: {lay – laid – laid}
+yanlis: {She wants to know do they pay rent.}|{She wants to know whether they pay rent.}|“-ip -mediği”: {whether}
+orn: Can you lay the table for four? = Sofrayı dört kişilik kurar mısın?
+orn: The rent is cheap, but the stairs are long. = Kira ucuz ama merdivenler uzun.
+[dene]
+sec|Alıcıyı ne korkuttu?|internetin olmaması|{Edmund};dokuz tabak;soğuk rüzgâr|{Now THAT is scary.}
+sec|Ev neden ucuzdu?|İçinde hayaletler vardı.|Küçüktü.;Kente yakındı.;Yeniydi.|Son sahibi söylememelerini istedi.
+dinle|{The last owner asked us not to tell anybody.}|Son sahibi kimseye söylemememizi rica etti.|Son sahibi herkese anlattı.;Sahibi bize bir şey sormadı.;Kimse evin sahibini bilmiyor.|{ask ... not to}
+sirala|“Sofrayı dört kişilik kurar mısın?”|{Can you lay the table for four?}|{lie}|{lay the table}
+yaz|“Hayalet” sözcüğünü İngilizce yaz.|{ghost}||{h} okunmaz
+[test]
+sec|{That's exactly what I can't tell you.} neyi gösterir?|Bir sır olduğunu|Bilmediğini;Unuttuğunu;Şaka yaptığını|tam da onu
+esle|Kişiyi ya da nesneyi bilgisiyle eşleştir.|{Edmund}={lived here in 1740};{the table}={lays itself};{the walls}={are too thick};{the last owner}={kept a secret}||Hollow Hall
+dinle|{The rent is very cheap.}|Kira çok ucuz.|Kira çok geç kaldı.;Kirayı ödedim.;Kiralık ev yok.|{rent} kira
+sirala|“Kira ödeyip ödemediklerini bilmek istiyor.” (kadın)|{She wants to know whether they pay rent.}|{do}|{whether} + düz sıra
+yaz|“Ucuz” sözcüğünü İngilizce yaz.|{cheap}||{ch-ea-p}
+sec|{Now THAT is scary.} sözünde vurgu ne anlatır?|Asıl korkunç olan bu.|Hiçbir şey korkunç değil.;Her şey korkunç.;Bu komik.|Vurgu {THAT}
+sec|{lay} fiilinin geçmişi nedir?|{laid}|{lied};{lain};{layed}|{lay – laid – laid}
+sec|Hayaletlerin evdeki yararı neymiş?|komşuları uzak tutmak|kira ödemek;yemek pişirmek;bahçeyi sulamak|{they keep the neighbours away}
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özeti oku. Sonra bugün sana sorulan üç soruyu aktararak yaz.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Soru aktarmak;{She asked where I lived.}|-ip -mediği;{if, whether}|Buyruk aktarmak;{told me not to ...}|Sıfat sırası;{a little old grey house}|Tek başına, yalnız;{alone, lonely}|-de iyi;{good at}|Ne ... ne;{neither ... nor}
+anlat: Çeviri tuzağı: “Kapıyı çaldı” İngilizcede iki ayrı şey olabilir: {He knocked on the door} (tıklattı) ve {He stole the door} (hırsızlık!). Türkçe “çalmak” dört işe bakar: kapı ({knock}), müzik ({play}), zil ({ring}), hırsızlık ({steal}).
+yanlis: “Kapıyı çaldı.” = {He stole the door.}|“Kapıyı çaldı.” = {He knocked on the door.}|Bağlam!
+orn: Somebody is knocking on the door. = Biri kapıyı çalıyor.
+orn: Show me the storm, don't tell me about it. = Bana fırtınayı göster, anlatma.
+orn: The lighthouse was alone, but never lonely. = Deniz feneri tek başınaydı ama hiç yalnızlık çekmedi.
+soz: lighthouse = deniz feneri
+soz: ring – rang – rung = (zil) çalmak
+kultur: Brontë kardeşlerin yaşadığı Haworthʼta tepelere çıkan bir patika var. Yolun sonunda {Top Withens} adlı yıkık bir çiftlik evi durur; Emilyʼye “Uğultulu Tepeler”i esinleyen yer olabileceği söylenir. Duvarındaki levha ise dürüsttür: Yapının romandaki eve benzemediğini yazar. Ama rüzgâr aynı rüzgârdır!
+oku: The visitor = Konuk
+oku: Every evening the old lighthouse keeper put two cups on the table. He lived alone. = Yaşlı fener bekçisi her akşam masaya iki fincan koyardı. Tek başına yaşardı.
+oku: The boy who brought the bread asked him who the second cup was for. = Ekmeği getiren çocuk ikinci fincanın kimin için olduğunu sordu.
+oku: “For the visitor,” said the old man. “Nobody has come yet.” = “Konuk için,” dedi yaşlı adam. “Henüz kimse gelmedi.”
+oku: “How long have you been waiting?” “Thirty-one years. One must be polite.” = “Ne zamandır bekliyorsunuz?” “Otuz bir yıldır. İnsan kibar olmalı.”
+oku: One night the mist was so thick that the boat couldn't go back. The boy knocked on the door. = Bir gece sis öyle yoğundu ki tekne geri dönemedi. Çocuk kapıyı çaldı.
+oku: The keeper looked at the wet boy, and then at the table. = Bekçi önce sırılsıklam çocuğa, sonra masaya baktı.
+oku: “You're late,” he said, and his voice wasn't quite steady. “But the tea is still warm.” = “Geç kaldın,” dedi, sesi biraz titriyordu. “Ama çay hâlâ sıcak.”
+soz: keeper = bekçi, bakıcı
+soz: yet = henüz
+soz: thick = kalın; (sis) yoğun
+soz: steady = sarsılmaz, titremeyen
+soz: wet = ıslak
+anlat: {One must be polite}: {one} burada “bir” değil, “insan, kişi” demektir. Biraz eski, biraz resmî, tam bir fener bekçisi sözü!
+anlat: Yazma görevi: O gece neler konuştular? Sekiz tümceyle yaz; en az üç soruyu aktararak ver: {The boy asked him if ...}
+[dene]
+sec|Bekçinin sesi neden titriyordu?|Yıllarca beklediği konuk gelmişti.|Üşümüştü.;Korkmuştu.;Kızmıştı.|{his voice wasn't quite steady}
+sec|“Biri kapıyı çalıyor.” hangisidir?|{Somebody is knocking on the door.}|{Somebody is stealing the door.};{Somebody is playing the door.};{Somebody is ringing the door.}|{knock on}
+sirala|“Henüz kimse gelmedi.”|{Nobody has come yet.}|{came}|{has} + üçüncü biçim
+yaz|“Bekçi” (fener bekçisi) sözcüğünü İngilizce yaz.|{keeper}||{keep} + er
+dinle|{He asked who the second cup was for.}|İkinci fincanın kimin için olduğunu sordu.|İki fincan çay istedi.;Fincanı kimin kırdığını sordu.;İkinci fincanı kime verdi?|aktarılan soru
+[test]
+sec|{One must be polite.} sözünde {one} ne demektir?|insan, kişi|bir;yalnız;birinci|genel özne
+sirala|“Sis öyle yoğundu ki tekne dönemedi.”|{The mist was so thick that the boat couldn't return.}|{such}|{so} + sıfat + {that}
+dinle|{She lives alone, but she isn't lonely.}|Tek başına yaşıyor ama yalnızlık çekmiyor.|Yalnız yaşamak istemiyor.;Yalnız ve üzgün.;Kimseyle konuşmuyor.|{alone} – {lonely}
+sec|Boşluğa ne gelir? {He asked me ___ I was hungry.}|{if}|{that};{did};{what}|-ip -mediği
+yaz|“Henüz” sözcüğünü İngilizce yaz.|{yet}||{y-e-t}
+sec|“Zil çaldı.” hangisidir?|{The bell rang.}|{The bell knocked.};{The bell played.};{The bell stole.}|{ring – rang – rung}
+esle|İki yarıyı birleştir.|{She asked me}={where I lived.};{They told us}={not to open it.};{He's good}={at keeping secrets.};{Neither the cat}={nor the dog was hungry.}||Ünitenin kalıpları
+sec|Bekçi otuz bir yıl boyunca neyi hiç bırakmadı?|umudu|çayı;tekneyi;işini|İki fincan
+
+@@
+sec|{“Where is it?” → He asked where ___.}|{it was}|{was it};{is it};{it is being}|Düz sıra
+dinle|{The teacher told us not to run.}|Öğretmen bize koşmamamızı söyledi.|Öğretmen bizimle koştu.;Öğretmene koştuk.;Öğretmen koşmamızı istedi.|{told us not to}
+sirala|“Küçük eski gri bir evde yaşıyorlar.”|{They live in a little old grey house.}|{large}|boyut – yaş – renk
+sec|{He lives ___.} (tek başına)|{alone}|{lonely};{loneliness};{only}|olgu: {alone}
+yaz|“Komşu” sözcüğünü İngilizce yaz.|{neighbour}||İngiliz yazımı: {-our}

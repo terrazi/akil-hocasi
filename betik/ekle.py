@@ -8,3 +8,4 @@ def ekle(ka,en,once,yeni):
     p='betik/ses_sira.txt'; L=open(p,encoding='utf8').read().split('\n'); i=L.index(f'enkis - {once}')
     y=[f'{a} {n}' for n in yeni for a in ('ka -','ensoz heart','encum heart','enkis -')]; assert not any(k in L for k in y)
     L[i+1:i+1]=y; open(p,'w',encoding='utf8').write('\n'.join(L))
+    import subprocess; subprocess.run([sys.executable,'betik/ton_eksik.py'])   # yeni kişilerin sesi atanmış mı?
