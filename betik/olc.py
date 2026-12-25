@@ -1,7 +1,7 @@
-import sherpa_onnx as s, numpy as np, re, time, itertools
+import sherpa_onnx as s, numpy as np, re, time, itertools, os; NT=int(os.environ.get('OLC_T','2'))
 D='/home/claude/dil/indir/'; p=D+'vits-piper-ka_GE-natia-medium/'; a=D+'sherpa-onnx-omnilingual-asr-1600-languages-300M-ctc-int8-2025-11-12/'
-R=s.OfflineRecognizer.from_omnilingual_asr_ctc(model=a+'model.int8.onnx',tokens=a+'tokens.txt',num_threads=2)
-def tts(ns,nw): return s.OfflineTts(s.OfflineTtsConfig(model=s.OfflineTtsModelConfig(vits=s.OfflineTtsVitsModelConfig(model=p+'ka_GE-natia-medium.onnx',tokens=p+'tokens.txt',data_dir=p+'espeak-ng-data',noise_scale=ns,noise_scale_w=nw),num_threads=2)))
+R=s.OfflineRecognizer.from_omnilingual_asr_ctc(model=a+'model.int8.onnx',tokens=a+'tokens.txt',num_threads=NT)
+def tts(ns,nw): return s.OfflineTts(s.OfflineTtsConfig(model=s.OfflineTtsModelConfig(vits=s.OfflineTtsVitsModelConfig(model=p+'ka_GE-natia-medium.onnx',tokens=p+'tokens.txt',data_dir=p+'espeak-ng-data',noise_scale=ns,noise_scale_w=nw),num_threads=NT)))
 def duy(x,sr):
     x=np.concatenate([np.zeros(sr//3),x/abs(x).max()*.7,np.zeros(sr//3)]).astype('float32'); st=R.create_stream(); st.accept_waveform(sr,x); R.decode_stream(st); return st.result.text
 tem=lambda t:re.sub(r'[^ა-ჰ]','',t)
