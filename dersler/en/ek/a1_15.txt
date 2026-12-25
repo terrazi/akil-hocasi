@@ -1,0 +1,233 @@
+@ 1
+tablo: {ago} ile {last}|Söz;Türkçe|{an hour ago};bir saat önce|{three days ago};üç gün önce|{a long time ago};uzun zaman önce|{last month};geçen ay|{last summer};geçen yaz|{yesterday evening};dün akşam
+anlat: Gündüzün bölümleri için {yesterday} kullanılır: {yesterday morning, yesterday afternoon, yesterday evening}. Gece için ise {last night} denir.
+yanlis: {in last week}|{last week}|{Last} sözcüğünden önce hiçbir şey gelmez.
+yanlis: {ago two days}|{two days ago}|{Ago} süreden sonra gelir.
+yanlis: {yesterday night}|{last night}|“Dün gece” kalıbı {last night}dır.
+soz: ago = önce
+soz: last month = geçen ay
+soz: a long time ago = uzun zaman önce
+soz: yesterday evening = dün akşam
+soz: the day before yesterday = önceki gün
+soz: past = geçmiş
+orn: My birthday was two weeks ago. = Doğum günüm iki hafta önceydi.
+orn: It was very hot last summer. = Geçen yaz çok sıcaktı.
+orn: A long time ago, there was a castle here. = Uzun zaman önce burada bir kale vardı.
+orn: Yesterday evening I was very tired. = Dün akşam çok yorgundum.
+soz: castle = kale
+[dene]
+sec|Bugün cuma. {Three days ago} hangi gündü?|{Tuesday}|{Monday};{Wednesday};{Thursday}|Üç gün geriye say.
+sec|“Dün gece” hangisidir?|{last night}|{yesterday night};{the last night ago};{in last night}|Gece için {last}
+[test]
+sec|Hangisi doğrudur?|{five minutes ago}|{ago five minutes};{before five minutes};{last five minutes ago}|{Ago} sona gelir.
+dinle|{a long time ago}|uzun zaman önce|kısa süre önce;uzun bir yol;geçen sefer|{A long time} uzun zaman demektir.
+sirala|“Geçen yaz çok sıcaktı.”|{It was very hot last summer.}|{is}|Geçmiş: {was}
+
+@ 2
+tablo: Dün kim nasıldı?|Kişi;Olumlu;Olumsuz|{I, he, she, it};{was};{wasn't}|{you, we, they};{were};{weren't}
+tablo: Var, vardı|Şimdi;Geçmişte|{There is a park.};{There was a park.}|{There are two shops.};{There were two shops.}|{There isn't a bank.};{There wasn't a bank.}
+yanlis: {We was at school.}|{We were at school.}|{We} ile {were}
+yanlis: {Yesterday I am ill.}|{Yesterday I was ill.}|{Yesterday} geçmiş ister.
+soz: there was = vardı (tek)
+soz: there were = vardı (çok)
+soz: excited = heyecanlı
+soz: surprised = şaşırmış
+soz: hungry = aç
+soz: late = geç
+soz: everywhere = her yerde
+orn: There were a lot of people at the park. = Parkta çok insan vardı.
+orn: There wasn't any milk in the fridge. = Buzdolabında hiç süt yoktu.
+orn: The children were very excited. = Çocuklar çok heyecanlıydı.
+orn: We were late for school, but the bus was late, too! = Okula geç kaldık ama otobüs de geç kalmıştı!
+kon: Emma: You weren't at school yesterday, Tom. = Dün okulda değildin Tom.
+kon: Tom: I was at home. My dog was ill. = Evdeydim. Köpeğim hastaydı.
+kon: Emma: Oh no! Is he OK now? = Olamaz! Şimdi iyi mi?
+kon: Tom: Yes. He was hungry, not ill! = Evet. Hasta değil, açmış!
+[dene]
+sec|Tomʼun köpeğinin nesi vardı?|açtı|hastaydı;yorgundu;korkmuştu|{He was hungry, not ill!}
+sec|Boşluğa ne gelir? {There ___ two dogs in the garden yesterday.}|{were}|{was};{are};{is}|İki köpek: çoğul ve geçmiş
+[test]
+sec|Boşluğa ne gelir? {Lucy and I ___ in the kitchen.}|{were}|{was};{am};{is}|{Lucy and I} = {we}
+sirala|“Çocuklar çok heyecanlıydı.”|{The children were very excited.}|{was}|{Children} çoğuldur.
+dinle|{There wasn't any milk.}|Hiç süt yoktu.|Çok süt vardı.;Süt çok soğuktu.;Hiç süt yok mu?|{Wasn't} olumsuz ve geçmiştir.
+
+@ 3
+tablo: Geçmişi sormak|Soru;Yanıt|{Where were you?};{At the dentist's.}|{Who was with you?};{My mum.}|{When was the party?};{Last Saturday.}|{What was it like?};{It was fun!}|{Were there many people?};{Yes, there were.}
+anlat: {How was it?} ile {What was it like?} aynı şeyi sorar: “Nasıldı?” İkisinin yanıtı da bir sıfattır: {It was great, boring, fun.}
+yanlis: {Did you be at school?}|{Were you at school?}|{Be} fiilinde {did} kullanılmaz.
+yanlis: {Where you were?}|{Where were you?}|Soruda {were} öne geçer.
+soz: party = parti, eğlence
+soz: fun = eğlenceli
+soz: funny = komik
+soz: What was it like? = Nasıldı?
+soz: terrible = berbat
+soz: weekend = hafta sonu
+orn: How was your weekend? It was fun! = Hafta sonun nasıldı? Eğlenceliydi!
+orn: Who was at the party? = Partide kimler vardı?
+orn: Was the food good? No, it was terrible! = Yemek iyi miydi? Hayır, berbattı!
+orn: Were there any games? Yes, there were. = Oyun var mıydı? Evet, vardı.
+anlat: {Fun} ile {funny} ayrıdır: {The party was fun} eğlenceliydi, {The film was funny} komikti, güldürdü.
+[dene]
+sec|Film seni çok güldürdü. Ne dersin?|{It was funny.}|{It was boring.};{It was terrible.};{It was late.}|{Funny} komik demektir.
+sirala|“Partide kimler vardı?”|{Who was at the party?}|{did}|{Who} ile {was}
+[test]
+sec|{What was it like?} sorusuna uygun yanıt hangisidir?|{It was great!}|{Yes, it was.};{I like it.};{At school.}|“Nasıldı?”
+sec|Boşluğa ne gelir? {When ___ your birthday?} (geçen ay)|{was}|{were};{did};{is}|{Your birthday} tekildir.
+dinle|{How was your weekend?}|Hafta sonun nasıldı?|Hafta sonu ne yapacaksın?;Hafta sonu neredeydin?;Hafta sonu geldi mi?|{Weekend} hafta sonu demektir.
+
+@ 4
+tablo: {-ed} yazım kuralları|Kural;Fiil;Geçmiş|çoğu fiil;{play};{played}|{e} ile biten: yalnız {d};{dance};{danced}|ünsüz + {y};{carry};{carried}|ünlü + {y};{enjoy};{enjoyed}|kısa ünlü + tek ünsüz;{stop};{stopped}
+yanlis: {I playd tennis.}|{I played tennis.}|{-ed} tam yazılır.
+yanlis: {She studyed hard.}|{She studied hard.}|Ünsüzden sonraki {y}, {ied} olur.
+yanlis: {Yesterday I watch TV.}|{Yesterday I watched TV.}|Geçmişte {-ed} gerekir.
+soz: enjoy = tadını çıkarmak, eğlenmek
+soz: phone = telefon etmek; telefon
+soz: clean = temizlemek; temiz
+soz: talk = konuşmak
+soz: walk = yürümek
+soz: hard = çok, sıkı; zor
+orn: We enjoyed the concert. = Konserden çok hoşlandık.
+orn: I cleaned my room last weekend. = Geçen hafta sonu odamı temizledim.
+orn: Mum phoned Grandma last night. = Annem dün gece büyükannemi aradı.
+orn: The bus stopped in front of the school. = Otobüs okulun önünde durdu.
+soz: concert = konser
+kon: Mum: Sam, you cleaned your room! Wonderful! = Sam, odanı temizlemişsin! Harika!
+kon: Sam: Yes, I worked very hard. = Evet, çok çalıştım.
+kon: Mum: And where are all your toys? = Peki bütün oyuncakların nerede?
+kon: Sam: Don't open the wardrobe! = Dolabı açma!
+[dene]
+sec|Oyuncaklar büyük olasılıkla nerede?|dolapta|bahçede;yatağın altında;okulda|{Don't open the wardrobe!}
+yaz|{Carry} fiilinin geçmişini yaz.|{carried}||{y} düşer, {ied} gelir.
+[test]
+sec|{Enjoy} fiilinin geçmişi hangisidir?|{enjoyed}|{enjoied};{enjoyd};{enjoyied}|Ünlüden sonraki {y} kalır.
+sec|{Plan} fiilinin geçmişi hangisidir?|{planned}|{planed};{plannd};{planied}|Son harf ikizlenir.
+sirala|“Dün gece büyükannemi aradım.”|{I phoned my grandma last night.}|{phone}|{Phone} → {phoned}
+
+@ 5
+tablo: {-ed} üç sesle|“t”;“d”;“id”|{washed};{cleaned};{wanted}|{walked};{phoned};{needed}|{stopped};{carried};{waited}|{laughed};{enjoyed};{painted}
+tablo: Sor, yanıtla, olumsuzla|Biçim;Örnek|olumlu;{I finished my homework.}|olumsuz;{I didn't finish my homework.}|soru;{Did you finish your homework?}|kısa yanıt;{Yes, I did. / No, I didn't.}
+yanlis: {I didn't finished.}|{I didn't finish.}|{Didn't} sonrası fiil yalındır.
+yanlis: {Did you watched it?}|{Did you watch it?}|Geçmişi {did} gösterir, {-ed} gerekmez.
+soz: paint = boyamak
+soz: wash = yıkamak
+soz: remember = hatırlamak
+soz: arrive = varmak
+soz: because = çünkü
+orn: We didn't walk because it was raining. = Yağmur yağdığı için yürümedik.
+orn: Did you remember your keys? = Anahtarlarını almayı hatırladın mı?
+orn: The train didn't arrive at six. = Tren altıda varmadı.
+orn: What did you paint? A blue horse. = Ne boyadın? Mavi bir at.
+kon: Dad: Did you finish your homework, Jack? = Ödevini bitirdin mi Jack?
+kon: Jack: Yes, I did! = Evet!
+kon: Dad: Did you check it? = Kontrol ettin mi?
+kon: Jack: No, I didn't. Sam checked it. = Hayır. Sam kontrol etti.
+kon: Dad: And did Sam finish his homework? = Peki Sam kendi ödevini bitirdi mi?
+kon: Jack: No. I'm checking that now! = Hayır. Onu da ben şimdi kontrol ediyorum!
+soz: check = kontrol etmek
+[dene]
+sec|{Wanted} sözcüğünün sonu nasıl okunur?|“id”|“t”;“d”;okunmaz|{t} harfinden sonra “id”
+sec|Jackʼin ödevini kim kontrol etti?|{Sam}|{Dad};{Jack};{Lucy}|{Sam checked it.}
+[test]
+sec|{Washed} sözcüğünün sonu nasıl okunur?|“t”|“d”;“id”;“ed”|{sh} sesinden sonra “t”
+sirala|“Ödevimi bitirmedim.”|{I didn't finish my homework.}|{finished}|{Didn't} + yalın fiil
+sec|{Did they play tennis?} Oynamadılarsa yanıt ne?|{No, they didn't.}|{No, they weren't.};{No, they don't.};{No, they not played.}|{Did} ile sorulan {did} ile yanıtlanır.
+
+@ 6
+anlat: İkinci metin: Elif günlüğüne yazıyor. {-ed} alan fiilleri bul ve hangi sesle okunduklarını söyle.
+oku: Dear Diary, = Sevgili günlük,
+oku: Yesterday was a strange day. = Dün tuhaf bir gündü.
+oku: In the morning I walked to school, but nobody was there. = Sabah okula yürüdüm ama orada kimse yoktu.
+oku: I waited for ten minutes. It was very quiet. = On dakika bekledim. Çok sessizdi.
+oku: Then I looked at my phone and I laughed. It was Saturday! = Sonra telefonuma baktım ve güldüm. Günlerden cumartesiydi!
+oku: I phoned Yuki. She was still in bed. = Yukiʼyi aradım. Hâlâ yataktaydı.
+oku: We cooked pancakes and watched a funny film. = Krep pişirdik ve komik bir film izledik.
+oku: So it was a good day, after all. = Yani sonuçta güzel bir gündü.
+soz: diary = günlük
+soz: strange = tuhaf
+soz: nobody = hiç kimse
+soz: after all = sonuçta
+tablo: Elifʼin günü|Ne zaman?;Ne oldu?|{in the morning};{I walked to school.}|{at school};{nobody was there}|{then};{I phoned Yuki.}|{after that};{we cooked pancakes}
+[dene]
+sec|Okulda neden kimse yoktu?|cumartesi olduğu için|çok erken olduğu için;kar yağdığı için;okul taşındığı için|{It was Saturday!}
+sec|Elif aradığında Yuki neredeydi?|yatakta|okulda;sinemada;mutfakta|{She was still in bed.}
+[test]
+sec|Elif okulda ne kadar bekledi?|on dakika|bir saat;iki dakika;bütün gün|{I waited for ten minutes.}
+sirala|“Dün tuhaf bir gündü.”|{Yesterday was a strange day.}|{is}|Geçmiş: {was}
+sec|{Cooked} sözcüğünün sonu nasıl okunur?|“t”|“d”;“id”;okunmaz|{k} sesinden sonra “t”
+
+@ 7|Yazma|Günlük tutuyorum
+anlat: Bu derste kendi günlüğüne bir sayfa yazacaksın. Jackʼin sayfasını örnek al.
+oku: Sunday, 5th May = 5 Mayıs, pazar
+oku: Today was a great day! = Bugün harika bir gündü!
+oku: In the morning we visited Uncle Ben. = Sabah Ben dayıyı ziyaret ettik.
+oku: His robot opened the door and danced for us. = Robotu kapıyı açtı ve bizim için dans etti.
+oku: Then it started to rain, so we played cards. = Sonra yağmur başladı, biz de kâğıt oynadık.
+oku: Sam wanted to win, but Lucy won every game! = Sam kazanmak istedi ama her oyunu Lucy kazandı!
+oku: Now I'm tired. Good night! = Şimdi yorgunum. İyi geceler!
+soz: play cards = kâğıt oynamak
+soz: win = kazanmak
+soz: won = kazandı
+tablo: Günlüğün iskeleti|Bölüm;Söz|gün;{Sunday, 5th May}|nasıldı?;{Today was a ... day.}|sabah;{In the morning I ...}|sonra;{Then ... After that ...}|duygu;{I was happy because ...}|veda;{Good night!}
+yanlis: {In the morning I visit my uncle.} (dün için)|{In the morning I visited my uncle.}|Olup biteni geçmişle anlat.
+anlat: {Because} (çünkü) ve {so} (bu yüzden) ile cümlelerini birleştir: {I was happy because I finished my book. It was cold, so I stayed at home.}
+soz: stay = kalmak
+anlat: Yazma görevi: Bugün ya da dün için altı satır yaz. En az üç {-ed} fiili ve bir {because} kullan.
+[dene]
+sec|Kapıyı kim açtı?|robot|Ben dayı;Lucy;Sam|{His robot opened the door}
+sec|Oyunları kim kazandı?|{Lucy}|{Sam};{Jack};{Uncle Ben}|{Lucy won every game!}
+sirala|“Sonra yağmur başladı.”|{Then it started to rain.}|{starts}|{Start} → {started}
+yaz|“Dün” sözcüğünü İngilizce yaz.|{yesterday}||{yes-ter-day}
+dinle|{We visited Uncle Ben.}|Ben dayıyı ziyaret ettik.|Ben dayı bizi ziyaret etti.;Ben dayıyı aradık.;Ben dayıyı bekledik.|{Visit} ziyaret etmek demektir.
+[test]
+sec|Boşluğa ne gelir? {I stayed at home ___ it was cold.}|{because}|{so};{but};{then}|Neden bildirir.
+sec|Boşluğa ne gelir? {It was late, ___ we walked home quickly.}|{so}|{because};{ago};{last}|Sonuç bildirir.
+dinle|{Today was a great day!}|Bugün harika bir gündü!|Dün harika bir gündü!;Bugün uzun bir gündü!;Bugün kötü bir gündü!|{Great} harika demektir.
+sirala|“Mutluydum, çünkü kazandım.”|{I was happy because I won.}|{so}|{Won}, {win} fiilinin geçmişidir.
+yaz|“Oynadı” (geçmiş) sözcüğünü İngilizce yaz.|{played}||{play} + {ed}
+sec|{Win} fiilinin geçmişi hangisidir?|{won}|{winned};{wonned};{win}|Kural dışıdır, ezberle.
+sec|Günlüğün son sözü hangisidir?|{Good night!}|{Good morning!};{Nice to meet you!};{Here you are!}|Gece yazılır.
+esle|Fiili geçmişiyle eşleştir.|{visit}={visited};{dance}={danced};{study}={studied};{stop}={stopped}||Dört yazım kuralı.
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Ünitenin özetini oku. Sonra dün akşam yaptıklarını bir dakika boyunca durmadan anlat.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|İdim;{I was, we were}|Vardı;{There was, there were}|Yaptım;{I played, I danced}|Yapmadım;{I didn't play}|Yaptın mı?;{Did you play?}|Önce;{two days ago}
+anlat: Türkçede “Dün hastaydım” derken ek “hasta” sözcüğüne gelir. İngilizcede ise {be} değişir: {I was ill}. Çevirmeden önce sor: İş mi ({-ed}), durum mu ({was, were})?
+orn: Where did you stay last summer? = Geçen yaz nerede kaldınız?
+orn: She was angry because we didn't wait for her. = Onu beklemediğimiz için kızgındı.
+orn: The film started an hour ago. = Film bir saat önce başladı.
+kultur: 1666ʼda Londraʼda bir fırında çıkan yangın dört gün sürdü ve kentin büyük bölümünü yok etti. Olaya {the Great Fire of London} denir. Bugün yangının başladığı yerin yakınında {The Monument} adlı yüksek bir sütun durur.
+soz: fire = yangın, ateş|foto/1f525
+oku: It was a Sunday in September 1666. = 1666 yılının bir eylül pazarıydı.
+oku: There was a small fire in a baker's shop. = Bir fırın dükkânında küçük bir yangın vardı.
+oku: The summer was very dry, and the houses were wooden. = Yaz çok kurak geçmişti ve evler ahşaptı.
+oku: The fire didn't stop for four days. = Yangın dört gün durmadı.
+oku: After the fire, people started to build houses of stone and brick. = Yangından sonra insanlar taş ve tuğladan ev yapmaya başladı.
+soz: wooden = ahşap
+soz: build = yapmak, inşa etmek
+soz: stone = taş
+soz: brick = tuğla
+yanlis: {I wasn't play football.}|{I didn't play football.}|İş bildiren fiilde {didn't} kullanılır.
+anlat: Konuşma görevi: “Doğru mu, yalan mı?” Dün için üç cümle söyle, biri uydurma olsun. Arkadaşın {Did you really ...?} diye sorarak bulsun.
+soz: really = gerçekten
+[dene]
+sec|“Film bir saat önce başladı.” hangisidir?|{The film started an hour ago.}|{The film start ago an hour.};{The film was start an hour ago.};{The film did started one hour ago.}|{started} + süre + {ago}
+sec|1666 yangını nerede çıktı?|bir fırında|bir okulda;köprüde;kalede|{in a baker's shop}
+sirala|“Dün futbol oynamadım.”|{I didn't play football yesterday.}|{played}|{Didn't} + yalın fiil
+yaz|“Yorgun” sözcüğünü İngilizce yaz.|{tired}||{ti-red}
+dinle|{The houses were wooden.}|Evler ahşaptı.|Evler taştandı.;Evler küçüktü.;Evler yandı.|{Wooden} ahşap demektir.
+[test]
+sec|“Dün hastaydım.” hangisidir?|{I was ill yesterday.}|{I did ill yesterday.};{I am ill yesterday.};{I illed yesterday.}|Durum: {was}
+sirala|“Geçen yaz nerede kaldınız?”|{Where did you stay last summer?}|{stayed}|{Did} + yalın fiil
+dinle|{There was a small fire.}|Küçük bir yangın vardı.|Büyük bir yangın vardı.;Küçük bir ev vardı.;Hiç yangın yoktu.|{There was} vardı demektir.
+sec|Yangından sonra evler neyle yapıldı?|taş ve tuğla|ahşap;cam;kâğıt|{houses of stone and brick}
+yaz|“Neredeydin?” sorusunun ikinci sözcüğünü yaz: {Where ... you?}|{were}||{You} ile {were}
+sec|Boşluğa ne gelir? {They ___ tired, so they ___ to walk.}|{were – didn't want}|{was – didn't wanted};{did – weren't want};{were – not wanted}|Durum {were}, iş {didn't}
+sec|{Funny} ne demektir?|komik|eğlence;sıkıcı;tuhaf olmayan|{Fun} eğlenceli, {funny} komik
+esle|Şimdikini geçmişiyle eşleştir.|{is}={was};{are}={were};{do}={did};{win}={won}||Dördü de kural dışıdır.
+
+@@
+sec|Boşluğa ne gelir? {There ___ a lot of snow last winter.}|{was}|{were};{is};{did}|Kar sayılmaz: tekil
+dinle|{Did you enjoy the party?}|Partiden hoşlandın mı?|Partiye gidecek misin?;Parti ne zamandı?;Partide kim vardı?|{Enjoy} hoşlanmak demektir.
+sirala|“İki gün önce Londraʼdaydık.”|{We were in London two days ago.}|{was}|{We} ile {were}
+sec|{Painted} sözcüğünün sonu nasıl okunur?|“id”|“t”;“d”;okunmaz|{t} harfinden sonra “id”
+yaz|{Study} fiilinin geçmişini yaz.|{studied}||{y} düşer, {ied} gelir.

@@ -1,0 +1,238 @@
+@ 1
+tablo: Yolculuktan önce|Türkçe;İngilizce|yer ayırtmak;{book a room}|bavul hazırlamak;{pack a suitcase}|bilet almak;{buy a ticket}|haritaya bakmak;{look at the map}|taksi çağırmak;{call a taxi}
+anlat: {Book} hem “kitap” hem “yer ayırtmak” demektir. Hangisi olduğunu cümledeki yerinden anlarsın: {I booked a hotel} otel ayırttım.
+yanlis: {We went with train.}|{We went by train.}|Taşıtta {by} kullanılır.
+yanlis: {I made a travel.}|{I went on a trip.}|“Gezi yapmak” kalıbı {go on a trip}dir.
+soz: book = yer ayırtmak; kitap
+soz: airport = havaalanı
+soz: hotel = otel
+soz: tent = çadır
+soz: sun cream = güneş kremi
+soz: backpack = sırt çantası|foto/1f392
+soz: abroad = yurt dışında, yurt dışına
+soz: holiday = tatil
+orn: We booked a room in a small hotel. = Küçük bir otelde oda ayırttık.
+orn: Don't forget your passport! = Pasaportunu unutma!
+orn: Is your backpack heavy? = Sırt çantan ağır mı?
+orn: They go abroad every summer. = Her yaz yurt dışına giderler.
+soz: forget = unutmak
+[dene]
+sec|{We booked a room.} ne demektir?|Oda ayırttık.|Odada kitap okuduk.;Odayı temizledik.;Oda aradık.|{Book} burada ayırtmak demektir.
+resim|foto/1f392|{backpack}|{tent};{passport};{ticket}|{Back} sırt, {pack} çanta
+[test]
+sec|Hangisi doğrudur?|{They went on a trip.}|{They made a trip travel.};{They went a travel.};{They did a journey trip.}|{Go on a trip}
+dinle|{Don't forget your passport!}|Pasaportunu unutma!|Pasaportun nerede?;Pasaportumu unuttum!;Pasaport al!|{Forget} unutmak demektir.
+esle|Eşleştir.|{book}={a room};{pack}={a suitcase};{buy}={a ticket};{take}={a photo}||Fiil ile adı birlikte öğren.
+
+@ 2
+tablo: On düzensiz fiil|Yalın;Geçmiş;Türkçe|{go};{went};gitti|{see};{saw};gördü|{eat};{ate};yedi|{have};{had};vardı|{come};{came};geldi|{buy};{bought};aldı|{sleep};{slept};uyudu|{swim};{swam};yüzdü|{lose};{lost};kaybetti|{find};{found};buldu
+anlat: Düzensizleri ses kümeleriyle ezberle: {swim – swam, sing – sang, drink – drank} kümesinde {i} hep {a} olur. {Sleep – slept, keep – kept} kümesinde ise ünlü kısalır.
+yanlis: {We goed to the beach.}|{We went to the beach.}|{Go} düzensizdir.
+yanlis: {I buyed a map.}|{I bought a map.}|{Buy} düzensizdir.
+yanlis: {She was go home.}|{She went home.}|{Was} ile yalın fiil yan yana gelmez.
+soz: sleep – slept = uyumak – uyudu
+soz: swim – swam = yüzmek – yüzdü
+soz: lose – lost = kaybetmek – kaybetti
+soz: find – found = bulmak – buldu
+soz: sing – sang = şarkı söylemek – söyledi
+soz: meet – met = tanışmak, buluşmak – buluştu
+orn: We slept in a tent by the lake. = Göl kıyısında çadırda uyuduk.
+orn: I lost my hat, but Tom found it. = Şapkamı kaybettim ama Tom buldu.
+orn: Kate swam with a dolphin! = Kate bir yunusla yüzdü!
+orn: I met a nice girl from Spain. = İspanyaʼdan hoş bir kızla tanıştım.
+soz: lake = göl
+[dene]
+sec|{Sing} fiilinin geçmişi hangisidir?|{sang}|{singed};{song};{sung}|{i} → {a}: {sang}
+yaz|{Go} fiilinin geçmişini yaz.|{went}||Kural dışıdır.
+[test]
+esle|Fiili geçmişiyle eşleştir.|{find}={found};{lose}={lost};{sleep}={slept};{swim}={swam}||Dördü de düzensizdir.
+sirala|“Şapkamı kaybettim ama Tom buldu.”|{I lost my hat, but Tom found it.}|{finds}|{lose – lost}, {find – found}
+dinle|{We slept in a tent.}|Çadırda uyuduk.|Çadırda uyuyoruz.;Çadır aldık.;Otelde uyuduk.|{Slept}, {sleep} fiilinin geçmişidir.
+
+@ 3
+tablo: Aynı fiil, üç cümle|Olumlu;Olumsuz;Soru|{I went.};{I didn't go.};{Did you go?}|{I saw it.};{I didn't see it.};{Did you see it?}|{I had fun.};{I didn't have fun.};{Did you have fun?}|{I took a photo.};{I didn't take a photo.};{Did you take a photo?}
+yanlis: {Did you went there?}|{Did you go there?}|{Did} varsa fiil yalındır.
+yanlis: {I didn't saw it.}|{I didn't see it.}|{Didn't} varsa fiil yalındır.
+yanlis: {Where you went?}|{Where did you go?}|Soruya {did} gerekir.
+soz: have fun = eğlenmek
+soz: souvenir = hatıra eşyası
+soz: who with? = kiminle?
+soz: anywhere = hiçbir yere, herhangi bir yere
+soz: tell – told = anlatmak – anlattı
+soz: know – knew = bilmek – bildi
+orn: Did you have fun? Yes, we did! = Eğlendiniz mi? Evet!
+orn: Who did you go with? My cousins. = Kiminle gittin? Kuzenlerimle.
+orn: I didn't buy any souvenirs. = Hiç hatıra eşyası almadım.
+orn: How did you get there? By boat! = Oraya nasıl gittiniz? Tekneyle!
+kon: Emma: Did you have a good holiday, Tom? = İyi bir tatil geçirdin mi Tom?
+kon: Tom: Yes! We went to Scotland. = Evet! İskoçyaʼya gittik.
+kon: Emma: Did you see the Loch Ness Monster? = Loch Ness Canavarıʼnı gördün mü?
+kon: Tom: No, but I saw a very big fish. = Hayır ama çok büyük bir balık gördüm.
+kon: Emma: How big was it? = Ne kadar büyüktü?
+kon: Tom: I ate it with chips! = Patatesle yedim!
+soz: monster = canavar
+soz: Scotland = İskoçya
+kultur: Söylenceye göre İskoçyaʼdaki Loch Ness gölünde uzun boyunlu bir canavar yaşar. Ona {Nessie} denir. Varlığı hiç kanıtlanmadı ama her yıl binlerce kişi onu görmek umuduyla göle gider.
+[dene]
+sec|Tom büyük balığı ne yaptı?|yedi|fotoğrafını çekti;göle attı;eve götürdü|{I ate it with chips!}
+sec|Boşluğa ne gelir? {Did you ___ a good holiday?}|{have}|{had};{has};{having}|{Did} + yalın fiil
+[test]
+sec|“Tomʼu görmedim.” hangisidir?|{I didn't see Tom.}|{I didn't saw Tom.};{I not saw Tom.};{I don't saw Tom.}|{Didn't} + yalın fiil
+sirala|“Oraya nasıl gittiniz?”|{How did you get there?}|{went}|{Did} + yalın fiil
+sec|{What did you buy?} sorusuna yanıt hangisidir?|{I bought a map.}|{I buy a map.};{I did bought a map.};{Yes, I did.}|{Buy – bought}
+
+@ 4
+tablo: Garda gereken cümleler|Ne istiyorsun?;Söz|bilet;{A return to York, please.}|saat;{What time does it leave?}|peron;{Which platform is it?}|süre;{How long does it take?}|aktarma;{Do I have to change?}
+tablo: İki tür bilet|İngilizce;Türkçe|{a single (ticket)};tek yön|{a return (ticket)};gidiş dönüş
+yanlis: {The train leaves in ten o'clock.}|{The train leaves at ten o'clock.}|Saatte {at} kullanılır.
+yanlis: {a ticket for go to York}|{a ticket to York}|“Yorkʼa bilet”: {to York}
+soz: single ticket = tek yön bilet
+soz: change = aktarma yapmak, değiştirmek
+soz: delayed = gecikmeli
+soz: passenger = yolcu
+soz: miss the train = treni kaçırmak
+soz: on time = tam zamanında
+soz: carriage = vagon
+orn: The train to Leeds is delayed. = Leeds treni gecikmeli.
+orn: Is this seat free? Yes, it is. = Bu koltuk boş mu? Evet.
+orn: Run! We don't want to miss the train! = Koş! Treni kaçırmak istemiyoruz!
+orn: The next train is on time. = Sonraki tren zamanında.
+kon: Oliver: Excuse me, is this the train to Leeds? = Affedersiniz, bu Leeds treni mi?
+kon: Woman: No, this is the train to York. = Hayır, bu York treni.
+kon: Oliver: Oh no! Which platform is my train? = Eyvah! Benim trenim hangi peronda?
+kon: Woman: Platform two. But don't run. It's delayed. = İkinci peron. Ama koşma. Gecikmeli.
+kon: Oliver: How long? = Ne kadar?
+kon: Woman: Twenty minutes. You've got time for a cup of tea! = Yirmi dakika. Bir çay içecek vaktin var!
+[dene]
+sec|Oliver neden koşmasın?|treni geciktiği için|yer kaygan olduğu için;treni kalktığı için;peron yakın olduğu için|{It's delayed.}
+sec|Yalnız gideceksin, dönmeyeceksin. Ne istersin?|{a single ticket}|{a return ticket};{a free seat};{a platform ticket}|{Single} tek yön demektir.
+[test]
+dinle|{The train is delayed.}|Tren gecikmeli.|Tren zamanında.;Tren dolu.;Tren kalkıyor.|{Delayed} gecikmeli demektir.
+sirala|“Hangi peron lütfen?”|{Which platform is it, please?}|{who}|{Which} hangi demektir.
+sec|{We missed the train.} ne demektir?|Treni kaçırdık.|Treni özledik.;Trene bindik.;Treni bekledik.|{Miss the train} treni kaçırmak
+
+@ 5
+tablo: Kartpostalın yedi parçası|Parça;Örnek|selam;{Dear Grandpa,}|nerede?;{I'm in Cornwall.}|hava;{The weather is great!}|dün;{Yesterday we went to ...}|bugün;{Today we're going to ...}|kapanış;{See you soon!}|veda;{Love, Lucy}
+anlat: Zarfta sıra şöyledir: ad, ev numarası ve sokak, kent, posta kodu ({postcode}), ülke. Türkiyeʼden yollayacaksan en alta büyük harflerle {UK} yaz.
+yanlis: {The weather is very lovely sunny day.}|{The weather is lovely.}|Hava için tek sıfat yeter.
+yanlis: {I'm writing you from the Cornwall.}|{I'm in Cornwall.}|Kent ve bölge adında {the} yoktur.
+soz: envelope = zarf|foto/2709
+soz: address = adres
+soz: postcode = posta kodu
+soz: post = postalamak; posta
+soz: write – wrote = yazmak – yazdı
+soz: send – sent = göndermek – gönderdi
+orn: I wrote five postcards yesterday. = Dün beş kartpostal yazdım.
+orn: I sent one to my teacher. = Birini öğretmenime gönderdim.
+orn: Did you put a stamp on it? = Üstüne pul yapıştırdın mı?
+orn: Wish you were here! = Keşke sen de burada olsan!
+anlat: {Wish you were here!} kartpostalların en ünlü cümlesidir. Şimdilik kalıp olarak öğren.
+oku: Dear Yuki, = Sevgili Yuki,
+oku: We're in Scotland. It's cold and rainy, but it's beautiful. = İskoçyaʼdayız. Hava soğuk ve yağmurlu ama burası çok güzel.
+oku: Yesterday we climbed a hill and saw a red deer. = Dün bir tepeye tırmandık ve kızıl bir geyik gördük.
+oku: My dog didn't like the rain. He slept in the car! = Köpeğim yağmuru sevmedi. Arabada uyudu!
+oku: Wish you were here! Tom = Keşke sen de burada olsan! Tom
+soz: hill = tepe
+soz: deer = geyik
+[dene]
+sec|Tomʼun köpeği ne yaptı?|arabada uyudu|geyiği kovaladı;tepeye tırmandı;yağmurda koştu|{He slept in the car!}
+sec|Kartpostalın son satırına ne yazılır?|adın|adresin;tarih;hava durumu|{Love, Lucy}
+[test]
+sec|{Send} fiilinin geçmişi hangisidir?|{sent}|{sended};{sand};{senden}|{d} → {t}
+sirala|“Dün beş kartpostal yazdım.”|{I wrote five postcards yesterday.}|{write}|{Write – wrote}
+dinle|{Wish you were here!}|Keşke sen de burada olsan!|Neredeydin?;Seni burada gördüm!;Buraya ne zaman geldin?|Kartpostalların ünlü sözü.
+
+@ 6
+anlat: İkinci metin: kayıp hamster. Geçmiş zaman fiillerini bul: Kaçı düzensiz?
+oku: Last week Tom took his hamster, Nut, to school. = Geçen hafta Tom hamsterı Fındıkʼı okula götürdü.
+oku: At lunchtime his cage was empty! = Öğle vakti kafesi boştu!
+oku: We looked everywhere. We didn't find him. = Her yere baktık. Onu bulamadık.
+oku: Then Mrs Brown opened her bag and screamed. = Sonra Mrs Brown çantasını açtı ve çığlık attı.
+oku: Nut was in her lunch box. He ate her cheese sandwich! = Fındık onun yemek kutusundaydı. Peynirli sandviçini yemiş!
+oku: Mrs Brown laughed. "Well, now I know who had a good lunch today!" she said. = Mrs Brown güldü. “Eh, bugün kimin iyi bir öğle yemeği yediğini artık biliyorum!” dedi.
+soz: scream = çığlık atmak
+soz: lunch box = yemek kutusu, beslenme çantası
+soz: cage = kafes
+soz: nut = fındık, kuruyemiş
+soz: everywhere = her yere, her yerde
+tablo: Öykünün fiilleri|Düzenli;Düzensiz|{looked};{took}|{opened};{was}|{screamed};{ate}|{laughed};{said}
+[dene]
+sec|Hamster nerede bulundu?|yemek kutusunda|kafeste;dolapta;bahçede|{Nut was in her lunch box.}
+sec|Mrs Brown sonunda ne yaptı?|güldü|kızdı;ağladı;eve gitti|{Mrs Brown laughed.}
+[test]
+sec|Hamster ne yedi?|peynirli sandviç|pasta;elma;fındık|{her cheese sandwich}
+sirala|“Onu hiçbir yerde bulamadık.”|{We didn't find him anywhere.}|{found}|{Didn't} + yalın fiil
+sec|{Screamed} düzenli mi, düzensiz mi?|düzenli, {-ed} alıyor|düzensiz, değişiyor;ikisi de değil;geçmiş değil|{scream} + {ed}
+
+@ 7|Dinleme|Kayıp eşya bürosu
+anlat: Emma trende çantasını unuttu. Dinle ve formu doldur: Ne kayboldu? Ne renk? İçinde ne vardı?
+kon: Man: Lost property office. Can I help you? = Kayıp eşya bürosu. Yardımcı olabilir miyim?
+kon: Emma: Yes, please. I left my bag on the train this morning. = Evet, lütfen. Bu sabah çantamı trende unuttum.
+kon: Man: What colour is it? = Ne renk?
+kon: Emma: It's green, and it's got a small yellow star on it. = Yeşil, üstünde de küçük sarı bir yıldız var.
+kon: Man: What was in the bag? = Çantada ne vardı?
+kon: Emma: A book, my keys and an old banana. = Bir kitap, anahtarlarım ve eski bir muz.
+kon: Man: An old banana? Then I know your bag. Everybody knows your bag! = Eski bir muz mu? O zaman çantanı biliyorum. Çantanı herkes biliyor!
+soz: leave – left = bırakmak, unutmak – bıraktı
+soz: lost property office = kayıp eşya bürosu
+soz: star = yıldız
+soz: key = anahtar|foto/1f511
+tablo: Kayıp eşya formu|Soru;Yanıt|{What did you lose?};{a bag}|{Where did you lose it?};{on the train}|{When?};{this morning}|{What colour is it?};{green}|{What was in it?};{a book, keys, a banana}
+yanlis: {I forgot my bag on the train.}|{I left my bag on the train.}|Eşyayı bir yerde unutunca {left} denir.
+anlat: Konuşma görevi: Biri görevli, biri eşyasını kaybeden olsun. Kaybolan şey gülünç bir şey olsun: bir penguen, bir trompet, bir pasta!
+[dene]
+sec|Çantanın üstünde ne var?|sarı bir yıldız|yeşil bir yaprak;bir muz resmi;adı|{a small yellow star}
+sec|Emma çantasını ne zaman kaybetti?|bu sabah|dün akşam;geçen hafta;iki gün önce|{this morning}
+dinle|{What was in the bag?}|Çantada ne vardı?|Çanta neredeydi?;Çanta kimindi?;Çanta ne renkti?|{In the bag} çantada demektir.
+sirala|“Çantamı trende unuttum.”|{I left my bag on the train.}|{leave}|{Leave – left}
+yaz|“Anahtar” sözcüğünü İngilizce yaz.|{key}||Üç harflidir.
+[test]
+sec|Görevli çantayı neden hemen bildi?|muz koktuğu için|kendi çantası olduğu için;yeşil olduğu için;yeni geldiği için|{Everybody knows your bag!}
+sec|Çantada hangisi yoktu?|telefon|kitap;anahtar;muz|{A book, my keys and an old banana.}
+dinle|{Where did you lose it?}|Onu nerede kaybettin?|Onu ne zaman kaybettin?;Onu nerede buldun?;Onu kim kaybetti?|{Lose} kaybetmek demektir.
+sirala|“Bu sabah ne kaybettin?”|{What did you lose this morning?}|{lost}|{Did} + yalın fiil
+yaz|{Leave} fiilinin geçmişini yaz.|{left}||“Sol” sözcüğüyle aynı yazılır.
+sec|Boşluğa ne gelir? {I ___ my umbrella at school yesterday.}|{left}|{leave};{leaved};{lefted}|{Leave – left}
+sec|{Lost property} ne demektir?|kayıp eşya|satılık ev;boş oda;ucuz bilet|{Lost} kayıp demektir.
+esle|Soruyu yanıtıyla eşleştir.|{Where?}={on the train};{When?}={this morning};{What colour?}={green};{Who?}={Emma}||Formun soruları.
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Ünitenin özetini oku. Sonra en sevdiğin geziyi beş cümleyle anlat.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Düzensiz fiil;{went, saw, ate, bought}|Olumsuz;{I didn't go.}|Soru;{Where did you go?}|Garda;{A return to York, please.}|Kartpostal;{Wish you were here!}|Kaybettim;{I left my bag on the train.}
+anlat: Türkçede “gittin mi?” sorusunda geçmiş eki fiilde kalır. İngilizcede geçmiş {did} sözcüğüne geçer ve fiil “soyunur”: {Did you go?} Bir cümlede geçmiş yalnız bir kez gösterilir.
+orn: I didn't sleep well last night. = Dün gece iyi uyuyamadım.
+orn: What did you do at the weekend? = Hafta sonu ne yaptın?
+orn: We got lost, but we found a very nice café. = Kaybolduk ama çok hoş bir kafe bulduk.
+soz: get lost = kaybolmak
+kultur: İngiltereʼnin güneyindeki {Stonehenge} yaklaşık beş bin yıl önce yapılmaya başlandı. Tonlarca ağırlıktaki taşların bir bölümü çok uzaklardan getirildi. İnsanların bunu neden yaptığı bugün hâlâ tam olarak bilinmiyor.
+oku: Last spring our class went to Stonehenge. = Geçen ilkbahar sınıfımız Stonehengeʼe gitti.
+oku: The stones were huge, and it was very windy. = Taşlar kocamandı ve hava çok rüzgârlıydı.
+oku: "Who built it?" asked Sam. "Nobody knows for sure," said the guide. = “Bunu kim yaptı?” diye sordu Sam. “Kimse kesin olarak bilmiyor” dedi rehber.
+oku: "I know," said Lucy. "Somebody with very strong arms!" = “Ben biliyorum” dedi Lucy. “Kolları çok güçlü biri!”
+soz: build – built = yapmak – yaptı
+soz: for sure = kesin olarak
+soz: somebody = biri
+yanlis: {Did you saw Stonehenge?}|{Did you see Stonehenge?}|Geçmiş yalnız {did} ile gösterilir.
+anlat: Yazma görevi: Bir gezini yaz: {Last ... I went to ... . I saw ... . I ate ... . It was ... .}
+[dene]
+sec|“Hafta sonu ne yaptın?” hangisidir?|{What did you do at the weekend?}|{What you did at the weekend?};{What did you did at the weekend?};{What do you at the weekend did?}|{Did} + kişi + yalın fiil
+sirala|“Dün gece iyi uyuyamadım.”|{I didn't sleep well last night.}|{slept}|{Didn't} + yalın fiil
+sec|Lucyʼye göre taşları kim dikti?|kolları güçlü biri|rehber;krallar;kimse|{Somebody with very strong arms!}
+yaz|{See} fiilinin geçmişini yaz.|{saw}||{s a w}
+dinle|{Nobody knows for sure.}|Kimse kesin olarak bilmiyor.|Herkes çok iyi biliyor.;Kimse gelmedi.;Biri biliyor.|{Nobody} hiç kimse demektir.
+[test]
+sec|“Yeni bir harita aldım.” (geçmiş) hangisidir?|{I bought a new map.}|{I buyed a new map.};{I did bought a new map.};{I was buy a new map.}|{Buy – bought}
+sirala|“Kaybolduk ama bir kafe bulduk.”|{We got lost, but we found a café.}|{find}|{Find – found}
+dinle|{The stones were huge.}|Taşlar kocamandı.|Taşlar küçüktü.;Taşlar çok eskiydi.;Taşlar uzaktaydı.|{Huge} kocaman demektir.
+sec|{Stonehenge} hangi ülkededir?|İngiltere|İskoçya;Galler;İrlanda|Kültür kutusunda anlatıldı.
+yaz|{Eat} fiilinin geçmişini yaz.|{ate}||Üç harflidir.
+sec|Boşluğa ne gelir? {We ___ to the zoo, but we ___ see the lions.}|{went – didn't}|{go – didn't};{went – don't};{did go – not}|Olumlu {went}, olumsuz {didn't}
+sec|{How did you get there?} neyi sorar?|oraya nasıl gittiğini|orada ne aldığını;ne zaman gittiğini;kiminle gittiğini|{Get there} oraya varmak
+esle|Fiili geçmişiyle eşleştir.|{give}={gave};{take}={took};{make}={made};{write}={wrote}||Yüksek sesle üç kez yinele.
+
+@@
+sec|Boşluğa ne gelir? {She ___ a letter to her grandma last week.}|{wrote}|{writes};{writed};{write}|{Write – wrote}
+dinle|{Did you have fun at the beach?}|Kumsalda eğlendiniz mi?|Kumsala gittiniz mi?;Kumsal nasıldı?;Kumsal uzak mı?|{Have fun} eğlenmek demektir.
+sirala|“Treni kaçırmadık.”|{We didn't miss the train.}|{missed}|{Didn't} + yalın fiil
+sec|{A single to London, please.} diyen ne istiyor?|tek yön bilet|gidiş dönüş bileti;tek kişilik oda;bir harita|{Single} tek yön demektir.
+yaz|{Come} fiilinin geçmişini yaz.|{came}||{o} → {a}

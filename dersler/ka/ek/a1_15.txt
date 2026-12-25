@@ -1,0 +1,238 @@
+@ 1
+tablo: Zaman çizgisi|Ne zaman?;Türkçe|{გუშინწინ};önceki gün|{გუშინ};dün|{დღეს};bugün|{ხვალ};yarın|{ზეგ};öbür gün
+tablo: “... önce” demek|Gürcüce;Türkçe|{ორი დღის წინ};iki gün önce|{ერთი კვირის წინ};bir hafta önce|{სამი თვის წინ};üç ay önce|{დიდი ხნის წინ};uzun zaman önce
+anlat: {წინ} sözcüğünü “önünde” anlamıyla biliyorsun: {სახლის წინ}, evin önünde. Zamanla kullanılınca “önce” olur: {ორი დღის წინ}, iki gün önce. Tıpkı Türkçedeki “ön” ve “önce” gibi!
+yanlis: {გუშინში სახლში ვიყავი.}|{გუშინ სახლში ვიყავი.}|{გუშინ} sözcüğü ek almaz.
+yanlis: {ორი დღე წინ}|{ორი დღის წინ}|{წინ} sözcüğünden önce {-ის} gerekir.
+soz: ორი დღის წინ = iki gün önce
+soz: გასულ თვეს = geçen ay
+soz: მაშინ = o zaman
+soz: თარიღი = tarih (gün)
+soz: კალენდარი = takvim
+soz: წარსული = geçmiş
+orn: ერთი კვირის წინ თოვდა. = Bir hafta önce kar yağıyordu.
+orn: გუშინწინ კვირა იყო. = Önceki gün pazardı.
+orn: დიდი ხნის წინ აქ ხიდი იყო. = Uzun zaman önce burada bir köprü vardı.
+orn: გუშინ საღამოს გვიან მოვიდა. = Dün akşam geç geldi.
+soz: თოვდა = kar yağıyordu
+[dene]
+sec|Bugün çarşamba. {გუშინწინ} hangi gündü?|{ორშაბათი}|{სამშაბათი};{ხუთშაბათი};{კვირა}|İki gün geriye say.
+sec|“Üç gün önce” hangisidir?|{სამი დღის წინ}|{სამ დღეში};{სამი დღე};{წინ სამი დღე}|{დღე} → {დღის წინ}
+[test]
+sec|{ხვალ} sözcüğünün karşıtı hangisidir?|{გუშინ}|{ზეგ};{დღეს};{მაშინ}|yarın – dün
+dinle|{ერთი კვირის წინ}|bir hafta önce|bir hafta sonra;geçen pazar;bir ay önce|{წინ} önce demektir.
+sirala|“Dün akşam geç geldi.”|{გუშინ საღამოს გვიან მოვიდა.}|{ადრე}|{გვიან} geç demektir.
+
+@ 2
+tablo: İki zaman yan yana|Kişi;Bugün;Dün|{მე};{ვარ};{ვიყავი}|{შენ};{ხარ};{იყავი}|{ის};{არის};{იყო}|{ჩვენ};{ვართ};{ვიყავით}|{თქვენ};{ხართ};{იყავით}|{ისინი};{არიან};{იყვნენ}
+tablo: Öteki tanıdık fiiller dünde|Bugün;Dün;Türkçe|{მაქვს};{მქონდა};bende vardı|{მინდა};{მინდოდა};istiyordum|{მიყვარს};{მიყვარდა};seviyordum|{მცივა};{მციოდა};üşüyordum
+yanlis: {გუშინ სახლში ვარ.}|{გუშინ სახლში ვიყავი.}|{გუშინ} geçmiş zaman ister.
+yanlis: {ისინი იყო პარკში.}|{ისინი პარკში იყვნენ.}|Birden çok kişi: {იყვნენ}
+soz: მქონდა = bende vardı
+soz: მინდოდა = istiyordum
+soz: ბედნიერი = mutlu
+soz: მოწყენილი = üzgün, canı sıkkın
+soz: დაკავებული = meşgul
+soz: მარტო = yalnız, tek başına
+soz: ცარიელი = boş
+orn: გუშინ გამოცდა მქონდა. = Dün sınavım vardı.
+orn: ბავშვები ბედნიერები იყვნენ. = Çocuklar mutluydu.
+orn: სახლში მარტო იყავი? = Evde yalnız mıydın?
+orn: მაცივარი ცარიელი იყო. = Buzdolabı boştu.
+orn: ნაყინი მინდოდა, მაგრამ მაღაზია დაკეტილი იყო. = Dondurma istiyordum ama dükkân kapalıydı.
+kon: ელენე: სად იყავი გუშინ? = Dün neredeydin?
+kon: გიორგი: სახლში. ძალიან დაკავებული ვიყავი. = Evde. Çok meşguldüm.
+kon: ელენე: გაკვეთილი გქონდა? = Dersin mi vardı?
+kon: გიორგი: არა, ახალი თამაში მქონდა! = Hayır, yeni bir oyunum vardı!
+soz: გქონდა = sende vardı
+[dene]
+sec|Giorgi dün neden meşguldü?|yeni oyunu olduğu için|dersi olduğu için;hasta olduğu için;misafir geldiği için|{ახალი თამაში მქონდა!}
+sec|{მინდა} fiilinin geçmişi hangisidir?|{მინდოდა}|{მქონდა};{მიყვარდა};{მციოდა}|istiyorum – istiyordum
+[test]
+sec|Boşluğa ne gelir? {ჩვენ კინოში ___.}|{ვიყავით}|{ვიყავი};{იყო};{იყვნენ}|“Biz” için {ვ-...-თ}
+esle|Kişiyi fiille eşleştir.|{მე}={ვიყავი};{შენ}={იყავი};{ის}={იყო};{ისინი}={იყვნენ}||Geçmişte olmak.
+dinle|{გუშინ გამოცდა მქონდა.}|Dün sınavım vardı.|Yarın sınavım var.;Dün sınav kolaydı.;Bugün sınavım yok.|{მქონდა} vardı demektir.
+
+@ 3
+tablo: Yön heceleri|Hece;Yön;Örnek;Türkçe|{წა-};öteye;{წავედი};gittim|{მო-};buraya;{მოვედი};geldim|{შე-};içeri;{შევედი};girdim|{გა-};dışarı;{გავედი};çıktım|{ა-};yukarı;{ავედი};yukarı çıktım|{ჩა-};aşağı;{ჩავედი};indim
+anlat: Bütün bu fiillerin içinde aynı {ვედი} vardır. Yalnız ilk heceyi değiştirerek altı ayrı fiil elde edersin. Bu, Gürcücenin en kullanışlı sırrıdır!
+yanlis: {ნინომ წავიდა.}|{ნინო წავიდა.}|Gitmek, gelmek fiillerinde kişiye ek gelmez.
+yanlis: {გუშინ ბაზარში მივდივარ.}|{გუშინ ბაზარში წავედი.}|{გუშინ} geçmiş zaman ister.
+soz: შევედი = girdim
+soz: გავედი = dışarı çıktım
+soz: ავედი = yukarı çıktım
+soz: ჩავედი = indim, vardım
+soz: დავბრუნდი = döndüm
+soz: შემოვიდა = içeri girdi (buraya)
+orn: სახლში ექვს საათზე დავბრუნდი. = Eve saat altıda döndüm.
+orn: მეხუთე სართულზე ფეხით ავედი! = Beşinci kata yürüyerek çıktım!
+orn: ბათუმში საღამოს ჩავედით. = Batumʼa akşam vardık.
+orn: კატა ოთახში შემოვიდა. = Kedi odaya girdi.
+soz: ჩავედით = vardık, indik
+[dene]
+sec|{შე-} hecesi hangi yönü gösterir?|içeri|dışarı;yukarı;aşağı|{შევედი} girdim demektir.
+sec|“Dışarı çıktım.” hangisidir?|{გავედი}|{შევედი};{ჩავედი};{მოვედი}|{გა-} dışarı yönüdür.
+[test]
+esle|Fiili anlamıyla eşleştir.|{შევედი}=girdim;{გავედი}=dışarı çıktım;{ავედი}=yukarı çıktım;{ჩავედი}=indim||Yalnız ilk hece değişir.
+sirala|“Eve çok geç döndüm.”|{სახლში ძალიან გვიან დავბრუნდი.}|{წავიდა}|{დავბრუნდი} döndüm demektir.
+dinle|{კატა ოთახში შემოვიდა.}|Kedi odaya girdi.|Kedi odadan çıktı.;Kedi odada uyudu.;Kedi masaya çıktı.|{შემო-} içeri ve buraya yönüdür.
+
+@ 4
+tablo: Aynı cümle, iki zaman|Şimdi;Dün|{ნინო ვაშლს ჭამს};{ნინომ ვაშლი ჭამა}|{ბიჭი წერილს წერს};{ბიჭმა წერილი დაწერა}|{კატა რძეს სვამს};{კატამ რძე დალია}|{დედა ფილმს უყურებს};{დედამ ფილმი ნახა}
+tablo: Kim yaptı?|Sonu;Yalın;Geçmişte|ünlü;{დედა};{დედამ}|ünlü;{ლუკა};{ლუკამ}|{-ი};{ბიჭი};{ბიჭმა}|{-ი};{მასწავლებელი};{მასწავლებელმა}|o;{ის};{მან}
+anlat: İki sütuna bak: şimdi {-ს} nesnedeydi, dün kayboldu. Buna karşılık yapan kişi {-მ} ya da {-მა} aldı. Yani ek “yer değiştirdi”.
+yanlis: {ნინო ფილმი ნახა.}|{ნინომ ფილმი ნახა.}|Geçmişte yapan kişi {-მ} alır.
+yanlis: {წყალს დავლიე.}|{წყალი დავლიე.}|Geçmişte nesne {-ს} almaz.
+soz: დალია = içti
+soz: დაწერა = yazdı
+soz: მოიტანა = getirdi
+soz: იპოვა = buldu
+soz: დაკარგა = kaybetti
+soz: გატეხა = kırdı
+soz: მან = o (geçmişte yapan)
+orn: ვინ გატეხა ფანჯარა? = Camı kim kırdı?
+orn: მამამ ტორტი მოიტანა. = Babam pasta getirdi.
+orn: ლუკამ ბურთი დაკარგა, გიამ კი იპოვა. = Luka topu kaybetti, Gia ise buldu.
+orn: კატამ მთელი რძე დალია. = Kedi bütün sütü içti.
+kon: დედა: ვინ შეჭამა ტორტი? = Pastayı kim yedi?
+kon: გიორგი: მე არა! = Ben değil!
+kon: ნინო: არც მე! = Ben de değil!
+kon: დედა: მაშინ ვინ? = O zaman kim?
+kon: გიორგი: ალბათ კატამ. = Herhalde kedi.
+kon: დედა: და კატამ თეფშიც გარეცხა? = Tabağı da mı kedi yıkadı?
+soz: არც მე = ben de değil
+soz: ალბათ = herhalde
+soz: გარეცხა = yıkadı
+[dene]
+sec|Anne neden kediye inanmıyor?|tabak yıkanmış olduğu için|kedi uyuduğu için;kedi pasta sevmediği için;pasta büyük olduğu için|{კატამ თეფშიც გარეცხა?}
+sec|Boşluğa ne gelir? {ლუკა___ წიგნი წაიკითხა.}|{მ}|{ს};{მა};{ი}|Ünlüyle biten: {-მ}
+[test]
+sec|Boşluğa ne gelir? {ექიმ___ წამალი მოიტანა.}|{მა}|{ი};{ს};{ის}|{ი} ile biten: {-მა}
+sec|Hangisi doğrudur?|{ელენემ ფილმი ნახა.}|{ელენე ფილმი ნახა.};{ელენემ ფილმს ნახა.};{ელენე ფილმს ნახა.}|Kişi {-მ} alır, nesne almaz.
+sirala|“Babam büyük bir pasta getirdi.”|{მამამ დიდი ტორტი მოიტანა.}|{მამა}|Geçmişte yapan: {მამამ}
+
+@ 5
+tablo: Yaptım, yaptın, yaptı|Ben;Sen;O|{გავაკეთე};{გააკეთე};{გააკეთა}|{დავწერე};{დაწერე};{დაწერა}|{ვითამაშე};{ითამაშე};{ითამაშა}|{ვიყიდე};{იყიდე};{იყიდა}|{დავხატე};{დახატე};{დახატა}
+anlat: “Sen” sütununa iyi bak: {დაწერე!} “Yaz!” demekti, {დაწერე?} ise “Yazdın mı?” demektir. İki biçim aynıdır, farkı sesin tonu gösterir.
+anlat: {არ} ile {ვერ} geçmişte de ayrılır: {არ ვნახე} görmedim, {ვერ ვნახე} göremedim, çünkü bir engel vardı.
+yanlis: {ლუკა, რა გააკეთა გუშინ?}|{ლუკა, რა გააკეთე გუშინ?}|“Sen”e soruyorsan son harf {-ე} olur.
+soz: გავრეცხე = yıkadım
+soz: მოვამზადე = hazırladım
+soz: ვიცეკვე = dans ettim
+soz: დავეხმარე = yardım ettim
+soz: დავისვენე = dinlendim
+soz: დავხატე = resmini yaptım
+orn: დილით თეფშები გავრეცხე. = Sabah tabakları yıkadım.
+orn: დედას დავეხმარე და სადილი მოვამზადე. = Anneme yardım ettim ve öğle yemeğini hazırladım.
+orn: გუშინ მთელი დღე დავისვენე. = Dün bütün gün dinlendim.
+orn: ბილეთი ვერ ვიყიდე. = Bilet alamadım.
+kon: ნინო: ელენე, გუშინ რა გააკეთე? = Elene, dün ne yaptın?
+kon: ელენე: ვიცეკვე, დავხატე და წიგნი წავიკითხე. = Dans ettim, resim yaptım ve kitap okudum.
+kon: ნინო: და კატამ რა გააკეთა? = Peki kedi ne yaptı?
+kon: ელენე: კატამ დაიძინა. მთელი დღე! = Kedi uyudu. Bütün gün!
+[dene]
+sec|{ვერ ვნახე.} ne demektir?|Göremedim.|Görmek istemedim.;Gördüm.;Göreceğim.|{ვერ} engel olduğunu anlatır.
+sec|Kedi dün ne yaptı?|uyudu|dans etti;kitap yırttı;süt içti|{კატამ დაიძინა.}
+[test]
+sec|Arkadaşına “Bunu sen mi çizdin?” derken hangisi gerekir?|{დახატე?}|{დავხატე?};{დახატა?};{ვხატავ?}|“Sen”: {ვ} yok, son harf {-ე}
+esle|Soruyu yanıtıyla eşleştir.|{იყიდე?}={ვიყიდე};{დაწერე?}={დავწერე};{ითამაშე?}={ვითამაშე};{ნახე?}={ვნახე}||Yanıtta {ვ} geri gelir.
+dinle|{დედას დავეხმარე.}|Anneme yardım ettim.|Annem bana yardım etti.;Annemi aradım.;Anneme çiçek aldım.|{დავეხმარე} yardım ettim demektir.
+
+@ 6
+anlat: İkinci metin: Elene köydeki gününü anlatıyor. Okurken fiillerin altını çiz, on tane bulmaya çalış.
+oku: გუშინ სოფელში ვიყავი, ბებიასთან. = Dün köyde, ninemin yanındaydım.
+oku: დილით ბაზარში წავედით და ხილი ვიყიდეთ. = Sabah pazara gittik ve meyve aldık.
+oku: მერე ბებიამ ხაჭაპური გამოაცხო. = Sonra ninem haçapuri pişirdi.
+oku: მე და დათომ ყველაფერი შევჭამეთ! = Dato ile ben her şeyi yedik!
+oku: უცებ ბუხართან პატარა კატა ვნახე. = Birden şöminenin yanında küçük bir kedi gördüm.
+oku: ბებიამ თქვა: „ეს კატა გუშინ მოვიდა და აღარ წავიდა.“ = Ninem “Bu kedi dün geldi ve bir daha gitmedi” dedi.
+oku: საღამოს სახლში დავბრუნდი. კატაც ჩემთან ერთად! = Akşam eve döndüm. Kedi de benimle birlikte!
+soz: გამოაცხო = pişirdi (fırında)
+soz: ვიყიდეთ = satın aldık
+soz: შევჭამეთ = yiyip bitirdik
+soz: ბუხარი = şömine, ocak
+soz: თქვა = dedi
+tablo: Eleneʼnin günü|Ne zaman?;Ne oldu?|{დილით};{ხილი ვიყიდეთ}|{მერე};{ხაჭაპური შევჭამეთ}|{უცებ};{კატა ვნახე}|{საღამოს};{სახლში დავბრუნდი}
+yanlis: {ბებია ხაჭაპური გამოაცხო.}|{ბებიამ ხაჭაპური გამოაცხო.}|Geçmişte yapan kişi: {ბებიამ}
+[dene]
+sec|Elene kediyi nerede gördü?|şöminenin yanında|pazarda;ağaçta;yolda|{ბუხართან}
+sec|Haçapuriyi kim pişirdi?|nine|Elene;Dato;anne|{ბებიამ ხაჭაპური გამოაცხო.}
+[test]
+sec|Akşam Eleneʼyle eve kim geldi?|kedi|nine;Dato;hiç kimse|{კატაც ჩემთან ერთად!}
+sirala|“Sabah erken pazara gittik.”|{დილით ადრე ბაზარში წავედით.}|{მოვედი}|“Biz gittik”: {წავედით}
+sec|{თქვა} ne demektir?|dedi|gitti;yedi;gördü|{ბებიამ თქვა} Nine dedi
+
+@ 7|Yazma|Günlük tutuyorum
+anlat: Lukaʼnın günlüğünden bir sayfa. Oku, sonra kendi günlüğüne altı satır yaz.
+oku: კვირა, საღამო. = Pazar, akşam.
+oku: დღეს კარგი დღე იყო. = Bugün iyi bir gündü.
+oku: დილით გვიან ავდექი. = Sabah geç kalktım.
+oku: მერე მე და გიამ ველოსიპედით ვისეირნეთ. = Sonra Gia ile bisikletle gezdik.
+oku: შუადღისას წვიმა დაიწყო და სახლში დავბრუნდით. = Öğleyin yağmur başladı ve eve döndük.
+oku: ზურამ ჩემი დოლი იპოვა. ახლა ის უკრავს! = Zura davulumu buldu. Şimdi o çalıyor!
+oku: ძილი ნებისა! = İyi geceler!
+soz: დღიური = günlük
+soz: ავდექი = kalktım
+soz: ვისეირნეთ = gezdik
+soz: შუადღისას = öğleyin
+soz: დავბრუნდით = döndük
+tablo: Günlüğün iskeleti|Bölüm;Söz|gün;{კვირა, საღამო.}|nasıl geçti?;{დღეს კარგი დღე იყო.}|sabah;{დილით ... ავდექი.}|sonra;{მერე ... წავედი / ვნახე.}|beklenmedik;{უცებ ...}|son;{ძილი ნებისა!}
+yanlis: {დილით გვიან ვდგები.} (dün için)|{დილით გვიან ავდექი.}|Günlükte geçmiş zaman kullanılır.
+anlat: Yazma görevi: Bugününü yaz. En az bir “gittim”, bir “gördüm” ve bir “yedim” olsun. Bir hafta sürdürürsen fiiller elinden kendiliğinden çıkar.
+[dene]
+sec|Luka ile Gia neden eve döndü?|yağmur başladığı için|acıktıkları için;hava karardığı için;yoruldukları için|{წვიმა დაიწყო}
+sec|Davulu şimdi kim çalıyor?|Zura|Luka;Gia;anne|{ზურამ ჩემი დოლი იპოვა.}
+sirala|“Bugün çok iyi bir gündü.”|{დღეს ძალიან კარგი დღე იყო.}|{არის}|{იყო} idi demektir.
+yaz|“Dün” sözcüğünü Gürcüce yaz.|{გუშინ}||{გუ-შინ}
+dinle|{დილით გვიან ავდექი.}|Sabah geç kalktım.|Sabah erken kalktım.;Gece geç yattım.;Sabah geç geldim.|{ავდექი} kalktım demektir.
+[test]
+sec|Luka sabah nasıl kalktı?|geç|erken;hasta;üzgün|{გვიან ავდექი}
+sec|Günlükte hangi zaman ağır basar?|geçmiş|gelecek;şimdiki;emir|Olanlar anlatılır.
+dinle|{წვიმა დაიწყო.}|Yağmur başladı.|Yağmur bitti.;Yağmur yağacak.;Yağmuru severim.|{დაიწყო} başladı demektir.
+sirala|“Sonra bisikletle çok gezdik.”|{მერე ველოსიპედით ბევრი ვისეირნეთ.}|{ხვალ}|{ვისეირნეთ} gezdik demektir.
+yaz|“Neredeydin?” sorusundaki “-dın” kısmını, yani “idin” sözcüğünü yaz.|{იყავი}||{ვიყავი} idim, {იყავი} idin
+sec|“Kalktım.” hangisidir?|{ავდექი}|{დავწექი};{დავჯექი};{წავედი}|{დავწექი} yattım, {დავჯექი} oturdum demektir.
+sec|Günlüğün son satırı hangisidir?|{ძილი ნებისა!}|{დილა მშვიდობისა!};{გისმენთ!};{ინებეთ!}|“İyi geceler!”
+esle|Eşleştir.|{ავდექი}=kalktım;{წავედი}=gittim;{ვნახე}=gördüm;{დავბრუნდი}=döndüm||Bir günün dört fiili.
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Ünitenin özetini oku. Bu, A1ʼin en zor konusuydu. Hepsini bir günde bilmen gerekmez, sık sık geri dön.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|İdim;{ვიყავი, იყავი, იყო}|Vardı;{მქონდა}|Gittim, geldim;{წავედი, მოვედი}|Yaptım;{ვნახე, ვჭამე, გავაკეთე}|Kim yaptı?;{ნინომ, ბიჭმა}|Önce;{ორი დღის წინ}
+anlat: Türkçede “Nino filmi gördü” derken kişi ek almaz, nesne alır. Gürcüce geçmişte tersidir: {ნინომ ფილმი ნახა}. Çevirirken eki nesneden alıp kişiye tak!
+orn: გუშინ ბიჭმა ფანჯარა გატეხა. = Dün çocuk camı kırdı.
+orn: შარშან ზღვაზე ვიყავით. = Geçen yıl denizdeydik.
+orn: მასწავლებელმა ჩვენი დავალება ნახა. = Öğretmen ödevimizi gördü.
+kultur: Söylenceye göre Kral Vahtang Gorgasali avdayken şahini sıcak bir pınara düşer. Kral suya ve ormana hayran kalır, beşinci yüzyılda buraya bir kent kurar. Böylece Tiflis doğar. Bugün kralın heykeli eski kentin tepesinden nehre bakar.
+soz: მეფე = kral
+soz: ქალაქი = şehir
+oku: დიდი ხნის წინ ერთი მეფე ტყეში წავიდა. = Uzun zaman önce bir kral ormana gitti.
+oku: იქ მან თბილი წყალი იპოვა. = Orada ılık bir su buldu.
+oku: მეფემ თქვა: „რა კარგი ადგილია!“ = Kral “Ne güzel bir yer!” dedi.
+oku: მერე იქ ქალაქი ააშენა. = Sonra oraya bir kent kurdu.
+oku: ეს ქალაქი თბილისია. = Bu kent Tiflisʼtir.
+soz: ააშენა = kurdu, inşa etti
+soz: ადგილი = yer
+yanlis: {მეფე თქვა.}|{მეფემ თქვა.}|“Dedi” fiilinde de kişi {-მ} alır.
+anlat: Konuşma görevi: Bugün öğrendiğin söylenceyi beş cümleyle yeniden anlat. Bakmadan söyleyebiliyorsan geçmiş zamanı öğrenmişsin demektir!
+[dene]
+sec|“Dün çocuk camı kırdı.” cümlesinde “çocuk” nasıl söylenir?|{ბიჭმა}|{ბიჭი};{ბიჭს};{ბიჭის}|Geçmişte yapan: {-მა}
+sec|Söylencede kral ormanda ne buldu?|ılık su|altın;kale;yol|{თბილი წყალი იპოვა}
+sirala|“Geçen yıl denizdeydik.”|{შარშან ჩვენ ზღვაზე ვიყავით.}|{ვართ}|{შარშან} geçen yıl demektir.
+yaz|“Kral” sözcüğünü Gürcüce yaz.|{მეფე}||{მე-ფე}
+dinle|{ეს ქალაქი თბილისია.}|Bu kent Tiflisʼtir.|Bu kent eskidir.;Tiflis büyük bir kenttir.;Burası Batumʼdur.|{ქალაქი} şehir demektir.
+[test]
+sec|“Köpek ödevi yedi.” hangisidir?|{ძაღლმა დავალება შეჭამა.}|{ძაღლი დავალებას შეჭამა.};{ძაღლს დავალება შეჭამა.};{ძაღლი დავალება ჭამს.}|Kişi {-მა}, nesne eksiz.
+sec|Boşluğa ne gelir? {ნინო გუშინ ბებიასთან ___.}|{წავიდა}|{წავედი};{წახვედი};{წავედით}|“O gitti”: {წავიდა}
+dinle|{შარშან ზღვაზე ვიყავით.}|Geçen yıl denizdeydik.|Gelecek yıl denize gideceğiz.;Geçen yıl dağdaydık.;Bu yıl denizdeyiz.|{შარშან} geçen yıl demektir.
+sirala|“Nino güzel bir kitap okudu.”|{ნინომ კარგი წიგნი წაიკითხა.}|{ნინო}|Geçmişte yapan: {ნინომ}
+yaz|“Gördüm” sözcüğünü Gürcüce yaz.|{ვნახე}||{ვნა-ხე}
+sec|Tiflisʼin adı hangi olaya bağlanır?|sıcak pınarın bulunmasına|bir savaşa;büyük bir köprüye;bir düğüne|{თბილი} ılık demektir.
+sec|{მქონდა} hangi fiilin geçmişidir?|{მაქვს}|{მინდა};{მიყვარს};{მცივა}|var – vardı
+esle|Şimdikini geçmişiyle eşleştir.|{ვარ}={ვიყავი};{მაქვს}={მქონდა};{მივდივარ}={წავედი};{ვჭამ}={ვჭამე}||Günde bir kez yinele.
+
+@@
+sec|Boşluğa ne gelir? {ვინ ___ ეს ტორტი?} (getirdi)|{მოიტანა}|{მოვიდა};{იპოვა};{წავიდა}|{მოიტანა} getirdi demektir.
+dinle|{ორი დღის წინ სოფელში ვიყავი.}|İki gün önce köydeydim.|İki gün sonra köye gideceğim.;Dün köyden geldim.;İki gündür köydeyim.|{წინ} önce demektir.
+sirala|“Kedi bütün sütü içti.”|{კატამ მთელი რძე დალია.}|{კატა}|Geçmişte yapan: {კატამ}
+sec|“İçeri girdim.” hangisidir?|{შევედი}|{გავედი};{ავედი};{ჩავედი}|{შე-} içeri yönüdür.
+yaz|“Yedim” sözcüğünü Gürcüce yaz.|{ვჭამე}||{ვჭა-მე}

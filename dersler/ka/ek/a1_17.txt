@@ -1,0 +1,240 @@
+@ 1
+tablo: Tek ve çok|Tek;Çok|{თვალი};{თვალები}|{ყური};{ყურები}|{ხელი};{ხელები}|{ფეხი};{ფეხები}|{თითი};{თითები}|{კბილი};{კბილები}
+anlat: Çoğul hep aynı kalıptır: sondaki {ი} düşer, {-ები} gelir. Sayı varsa çoğul eki kullanılmaz: {ორი თვალი}, iki göz.
+yanlis: {ორი თვალები მაქვს.}|{ორი თვალი მაქვს.}|Sayıdan sonra isim tekil kalır.
+yanlis: {ხუთი თითები}|{ხუთი თითი}|Sayı zaten çokluğu gösterir.
+soz: თმა = saç
+soz: თითი = parmak
+soz: მუხლი = diz
+soz: მხარი = omuz
+soz: კისერი = boyun
+soz: გული = kalp|foto/2764
+soz: სახე = yüz (insan yüzü)
+soz: ენა = dil
+orn: ელენეს გრძელი შავი თმა აქვს. = Eleneʼnin uzun siyah saçı var.
+orn: ერთ ხელზე ხუთი თითია. = Bir elde beş parmak vardır.
+orn: ბებიას კეთილი სახე აქვს. = Ninenin iyi yürekli bir yüzü var.
+orn: გული მარცხნივ არის. = Kalp soldadır.
+soz: კეთილი = iyi yürekli
+anlat: {ენა} hem ağızdaki dil hem konuşulan dildir: {ქართული ენა}, Gürcü dili. Türkçede de öyle!
+[dene]
+sec|“Gözler” hangisidir?|{თვალები}|{თვალი};{თვალიები};{თვალები ორი}|{ი} düşer, {-ები} gelir.
+resim|foto/2764|{გული}|{სახე};{მუხლი};{თითი}|{გული} kalp demektir.
+[test]
+sec|Hangisi doğrudur?|{ორი ხელი მაქვს.}|{ორი ხელები მაქვს.};{ორი ხელს მაქვს.};{ორი ხელი მყავს.}|Sayıdan sonra tekil, el canlı sayılmaz.
+esle|Eşleştir.|{თმა}=saç;{მუხლი}=diz;{მხარი}=omuz;{კისერი}=boyun||Bedenini göstererek söyle.
+dinle|{ელენეს გრძელი თმა აქვს.}|Eleneʼnin uzun saçı var.|Eleneʼnin kısa saçı var.;Eleneʼnin boyu uzun.;Eleneʼnin başı ağrıyor.|{თმა} saç demektir.
+
+@ 2
+tablo: Kimin ağrıyor?|Kişi;Şimdi;Dün|{მე};{მტკივა};{მტკიოდა}|{შენ};{გტკივა};{გტკიოდა}|{მას};{სტკივა};{სტკიოდა}|{ჩვენ};{გვტკივა};{გვტკიოდა}
+anlat: Ağrıyan şey çok olsa da fiil değişmez: {თვალი მტკივა}, gözüm ağrıyor; {თვალები მტკივა}, gözlerim ağrıyor.
+yanlis: {ლუკა მუცელი სტკივა.}|{ლუკას მუცელი სტკივა.}|Ağrısı olan kişi {-ს} alır.
+yanlis: {ჩემი თავი ტკივა.}|{თავი მტკივა.}|“Benim” anlamını {მ-} verir.
+soz: ტკივილი = ağrı
+soz: მტკიოდა = ağrıyordu (bende)
+soz: ცოტა = biraz
+soz: ჯერ კიდევ = hâlâ
+soz: ორი დღეა = iki gündür
+soz: ძლიერად = şiddetle, güçlüce
+orn: მუხლი ჯერ კიდევ მტკივა. = Dizim hâlâ ağrıyor.
+orn: ორი დღეა, ყელი მტკივა. = İki gündür boğazım ağrıyor.
+orn: გუშინ თავი მტკიოდა, დღეს აღარ. = Dün başım ağrıyordu, bugün ağrımıyor.
+orn: ბაბუას ზურგი ცოტა სტკივა. = Dedenin sırtı biraz ağrıyor.
+kon: გია: რა გჭირს, ლუკა? = Neyin var Luka?
+kon: ლუკა: ხელები მტკივა. = Ellerim ağrıyor.
+kon: გია: რატომ? = Neden?
+kon: ლუკა: სამი საათი დოლზე ვუკრავდი. = Üç saat davul çalıyordum.
+kon: გია: მე კი თავი მტკივა. შენ სამი საათი დოლზე უკრავდი! = Benim de başım ağrıyor. Sen üç saat davul çaldın!
+soz: ვუკრავდი = çalıyordum
+[dene]
+sec|Giaʼnın başı neden ağrıyor?|davul sesinden|hasta olduğu için;düştüğü için;uyumadığı için|{შენ სამი საათი დოლზე უკრავდი!}
+sec|“Hâlâ ağrıyor.” hangisidir?|{ჯერ კიდევ მტკივა.}|{აღარ მტკივა.};{მტკიოდა.};{ცოტა მტკივა.}|{ჯერ კიდევ} hâlâ demektir.
+[test]
+sec|Boşluğa ne gelir? {___ ზურგი სტკივა.}|{ბაბუას}|{ბაბუა};{ბაბუამ};{ბაბუაში}|Ağrısı olan kişi {-ს} alır.
+sirala|“İki gündür boğazım çok ağrıyor.”|{ორი დღეა, ყელი ძალიან მტკივა.}|{მტკიოდა}|{ორი დღეა} iki gündür demektir.
+dinle|{გუშინ თავი მტკიოდა.}|Dün başım ağrıyordu.|Bugün başım ağrıyor.;Dün dişim ağrıyordu.;Dün hastaydın.|{მტკიოდა} geçmiş zamandır.
+
+@ 3
+tablo: Nasılsın? Beş basamak|Söz;Türkçe|{შესანიშნავად!};harika!|{კარგად.};iyiyim|{არა მიშავს.};fena değilim|{ცუდად.};kötüyüm|{ძალიან ცუდად.};çok kötüyüm
+tablo: Dün, bugün|Dün;Bugün|{ავად ვიყავი};{უკეთ ვარ}|{სიცხე მქონდა};{სიცხე არ მაქვს}|{დაღლილი ვიყავი};{კარგად ვარ}
+yanlis: {ცუდი ვარ.}|{ცუდად ვარ.}|{ცუდი ვარ} “kötü biriyim” demektir!
+yanlis: {სიცხე ვარ.}|{სიცხე მაქვს.}|Ateş “bende var”dır.
+soz: არა მიშავს = fena değilim
+soz: ჯანმრთელი = sağlıklı
+soz: გრიპი = grip
+soz: ხველა = öksürük
+soz: ალერგია = alerji
+soz: თავბრუ მეხვევა = başım dönüyor
+soz: სიცივე = soğuk (hava), üşüme
+orn: როგორ ხარ? – არა მიშავს. = Nasılsın? – Fena değilim.
+orn: გუშინ სიცხე მქონდა, ახლა უკეთ ვარ. = Dün ateşim vardı, şimdi daha iyiyim.
+orn: ბებია ოთხმოცი წლისაა და ჯანმრთელია. = Nine seksen yaşında ve sağlıklı.
+orn: კატებზე ალერგია მაქვს. = Kedilere alerjim var.
+[dene]
+sec|{არა მიშავს.} ne demektir?|Fena değilim.|Çok kötüyüm.;Hasta değilim, yorgunum.;Bilmiyorum.|İyi ile kötünün ortası.
+sec|“Kötüyüm (hastayım).” hangisidir?|{ცუდად ვარ.}|{ცუდი ვარ.};{ცუდია.};{ცუდს ვარ.}|{-ად} “nasıl?” sorusunu yanıtlar.
+[test]
+sec|Dün ateşin vardı. Nasıl söylersin?|{სიცხე მქონდა.}|{სიცხე მაქვს.};{სიცხე ვიყავი.};{სიცხე იქნება.}|{მაქვს} → {მქონდა}
+dinle|{გრიპი მაქვს.}|Gribim.|Alerjim var.;Öksürüyorum.;Ateşim yok.|{გრიპი} grip demektir.
+sirala|“Dün hastaydım, bugün daha iyiyim.”|{გუშინ ავად ვიყავი, დღეს უკეთ ვარ.}|{ვიქნები}|{უკეთ} daha iyi demektir.
+
+@ 4
+tablo: Doktor sorar, hasta yanıtlar|{ექიმი};{პაციენტი}|{რა გტკივა?};{ყელი მტკივა.}|{როდის დაიწყო?};{გუშინ საღამოს.}|{სიცხე გაქვს?};{დიახ, ოცდათვრამეტი.}|{ალერგია გაქვს?};{არა, არ მაქვს.}
+tablo: Doktorun öğütleri|Gürcüce;Türkçe|{ბევრი წყალი დალიე!};Çok su iç!|{კარგად დაიძინე!};İyi uyu!|{თბილად ჩაიცვი!};Sıkı giyin!|{ორ დღეში მოდი!};İki gün sonra gel!
+anlat: “Günde üç kez” derken {დღეში სამჯერ} denir. {დღეში} burada “bir gün içinde” anlamı taşır.
+yanlis: {დღეს სამჯერ} (her gün için)|{დღეში სამჯერ}|{დღეს სამჯერ} “bugün üç kez” demektir.
+soz: ექთანი = hemşire
+soz: რეცეპტი = reçete
+soz: დღეში სამჯერ = günde üç kez
+soz: ჭამის შემდეგ = yemekten sonra
+soz: ჩაიცვი = giyin
+soz: ტემპერატურა = ateş, sıcaklık|foto/1f321
+orn: ეს რეცეპტია. აფთიაქში წადით. = Bu reçete. Eczaneye gidin.
+orn: ექთანი ძალიან კეთილია. = Hemşire çok iyi yürekli.
+orn: წამალი ჭამის შემდეგ მიიღეთ. = İlacı yemekten sonra alın.
+orn: ხვალ სკოლაში ნუ წახვალ! = Yarın okula gitme!
+soz: მიიღეთ = alın, için (ilaç)
+kon: ექიმი: ელენე, რა გაწუხებს? = Elene, neyin var?
+kon: ელენე: ვახველებ და ცხვირი მაქვს წითელი. = Öksürüyorum, burnum da kırmızı.
+kon: ექიმი: როდის იწყება? = Ne zaman başlıyor?
+kon: ელენე: როცა ბებიას კატასთან ვთამაშობ. = Ninemin kedisiyle oynayınca.
+kon: ექიმი: ალერგიაა! კატასთან ნუ დაიძინებ. = Alerji bu! Kediyle uyuma.
+kon: ელენე: ის ამბობს, რომ მასაც ჩემზე აქვს ალერგია! = O da bana alerjisi olduğunu söylüyor!
+soz: რა გაწუხებს? = şikâyetin ne?
+soz: ვახველებ = öksürüyorum
+[dene]
+sec|Elene ne zaman öksürüyor?|kediyle oynayınca|koşunca;gece;soğukta|{როცა ბებიას კატასთან ვთამაშობ.}
+sec|“Günde iki kez” hangisidir?|{დღეში ორჯერ}|{დღეს ორჯერ};{ორ დღეში};{ორი დღის წინ}|{დღეში} bir gün içinde
+[test]
+sec|Doktor {ბევრი წყალი დალიე!} dedi. Ne yapmalısın?|çok su içmeliyim|çok uyumalıyım;az yemeliyim;yıkanmalıyım|{დალიე} iç demektir.
+dinle|{ჭამის შემდეგ}|yemekten sonra|yemekten önce;yemekle birlikte;öğle yemeği|{შემდეგ} sonra demektir.
+sirala|“Yarın okula gitme!”|{ხვალ სკოლაში ნუ წახვალ!}|{წადი}|Yasakta {ნუ} kullanılır.
+
+@ 5
+tablo: Acil durumda dört bilgi|Soru;Örnek|{რა მოხდა?};{კაცი დაეცა.}|{სად ხართ?};{რუსთაველის ქუჩა, ოცი.}|{ვის სჭირდება დახმარება?};{ჩემს მეზობელს.}|{რა გქვიათ?};{დათო.}
+anlat: Türkiyeʼde de Gürcistanʼda da numara 112ʼdir. Telefonda en önemli bilgi adrestir. Hat kesilse bile yerini bilsinler diye önce onu söyle.
+yanlis: {დამეხმარე!} (yabancıya)|{დამეხმარეთ!}|Tanımadığın kişilere {-თ} ile seslen.
+yanlis: {ექიმს მჭირდება.}|{ექიმი მჭირდება.}|Gereken şey {-ს} almaz.
+soz: რა მოხდა? = ne oldu?
+soz: დაეცა = düştü
+soz: ხანძარი = yangın|foto/1f525
+soz: პოლიცია = polis
+soz: დარეკეთ! = telefon edin!
+soz: ჩქარა! = çabuk!
+soz: ჭრილობა = yara
+soz: ნუ ღელავთ! = endişelenmeyin!
+orn: ჩქარა, დარეკეთ სასწრაფოში! = Çabuk, ambulansı arayın!
+orn: დამეხმარეთ, ხანძარია! = Yardım edin, yangın var!
+orn: პატარა ჭრილობაა, ნუ ღელავ. = Küçük bir yara, merak etme.
+orn: უახლოესი აფთიაქი სად არის? = En yakın eczane nerede?
+soz: უახლოესი = en yakın
+kon: დათო: გამარჯობა! სასწრაფო მჭირდება! ჩემი მეზობელი დაეცა. = Merhaba! Ambulansa ihtiyacım var! Komşum düştü.
+kon: ქალი: სად ხართ? = Neredesiniz?
+kon: დათო: ჭავჭავაძის ქუჩა, ოცი. = Çavçavadze Caddesi, yirmi.
+kon: ქალი: ის ლაპარაკობს? = Konuşuyor mu?
+kon: დათო: დიახ, მაგრამ ფეხი ძალიან სტკივა. = Evet ama ayağı çok ağrıyor.
+kon: ქალი: ნუ ღელავთ, მანქანა უკვე მოდის. = Endişelenmeyin, araç yola çıktı bile.
+[dene]
+sec|112ʼyi arayınca en önemli bilgi hangisidir?|nerede olduğun|kaç yaşında olduğun;ne yediğin;hava durumu|Adresi bilmeden kimse gelemez.
+sec|Komşunun neresi ağrıyor?|ayağı|başı;eli;sırtı|{ფეხი ძალიან სტკივა}
+[test]
+resim|foto/1f525|{ხანძარი}|{პოლიცია};{ჭრილობა};{სასწრაფო}|{ხანძარი} yangın demektir.
+dinle|{უახლოესი აფთიაქი სად არის?}|En yakın eczane nerede?|Eczane açık mı?;En yakın hastane nerede?;Eczane uzak mı?|{უახლოესი} en yakın demektir.
+sirala|“Hemen bir ambulansa ihtiyacım var!”|{ახლავე სასწრაფო მანქანა მჭირდება!}|{მინდა}|{მჭირდება} ihtiyacım var demektir.
+
+@ 6
+anlat: İkinci metin: Ninenin çayı. Evde iyi gelen şeyleri işaretle.
+oku: ნინოს სურდო აქვს. ის საწოლშია და მოწყენილია. = Nino nezle. Yatakta ve canı sıkkın.
+oku: ბებია მოდის და ჩაის აკეთებს: ლიმონი, თაფლი და ცოტა ჯანჯაფილი. = Nine geliyor ve çay yapıyor: limon, bal ve biraz zencefil.
+oku: „დალიე, კარგია!“ – ამბობს ის. = “İç, iyi gelir!” diyor.
+oku: „უჰ, ცხელია! მაგრამ გემრიელია“, – ამბობს ნინო. = “Of, sıcak! Ama lezzetli” diyor Nino.
+oku: მერე ბებია ძველ ზღაპარს ყვება. = Sonra nine eski bir masal anlatıyor.
+oku: საღამოს ნინო უკვე კარგად არის. = Akşam Nino artık iyi.
+oku: „ბებია, ხვალაც ავად ვიქნები!“ – ამბობს ის. „ზღაპარი ძალიან კარგი იყო!“ = “Nine, yarın da hasta olacağım!” diyor. “Masal çok güzeldi!”
+soz: ლიმონი = limon|foto/1f34b
+soz: ჯანჯაფილი = zencefil
+soz: ზღაპარი = masal
+soz: ყვება = anlatıyor
+soz: ხვალაც = yarın da
+tablo: Çabuk iyileşmek için|Ne?;Gürcüce|su;{ბევრი წყალი}|uyku;{კარგი ძილი}|meyve;{ხილი და ბოსტნეული}|temiz hava;{სუფთა ჰაერი}
+soz: ძილი = uyku
+soz: სუფთა = temiz
+soz: ჰაერი = hava (solunan)
+[dene]
+sec|Ninenin çayında ne yok?|süt|limon;bal;zencefil|{ლიმონი, თაფლი და ცოტა ჯანჯაფილი}
+sec|Nino neden yarın da “hasta” olmak istiyor?|masal dinlemek için|okula gitmemek için;çayı sevmediği için;uyumak için|{ზღაპარი ძალიან კარგი იყო!}
+[test]
+sec|{ჰაერი} ile {ამინდი} farkı nedir?|{ჰაერი} solunan hava, {ამინდი} hava durumu|ikisi aynıdır;{ჰაერი} rüzgâr, {ამინდი} yağmur;{ჰაერი} sıcak, {ამინდი} soğuk|{სუფთა ჰაერი} temiz hava demektir.
+sirala|“Nine eski bir masal anlatıyor.”|{ბებია ძველ ზღაპარს ყვება.}|{უსმენს}|{ყვება} anlatıyor demektir.
+sec|Akşam Nino nasıl?|iyi|daha kötü;yorgun;üzgün|{უკვე კარგად არის}
+
+@ 7|Yazma|Öğretmene not
+anlat: Luka gerçekten hasta. Annesi öğretmene bir not yazıyor. Oku, sonra kendi notunu yaz.
+oku: გამარჯობა, ქალბატონო მარიამ! = Merhaba Meryem Hanım!
+oku: ლუკა დღეს სკოლაში ვერ მოვა. = Luka bugün okula gelemeyecek.
+oku: ის ავად არის: სიცხე აქვს და ყელი სტკივა. = Hasta: ateşi var ve boğazı ağrıyor.
+oku: ექიმმა თქვა, რომ სამი დღე უნდა დაისვენოს. = Doktor üç gün dinlenmesi gerektiğini söyledi.
+oku: რა დავალება აქვს? = Ödevi ne?
+oku: დიდი მადლობა! ლუკას დედა = Çok teşekkürler! Lukaʼnın annesi
+soz: ქალბატონო = hanımefendi, ... Hanım
+soz: ბატონო = beyefendi, ... Bey
+soz: რომ = -diğini, ki
+soz: უნდა დაისვენოს = dinlenmeli
+tablo: Notun iskeleti|Bölüm;Söz|selam;{გამარჯობა, ქალბატონო ...!}|kim gelemiyor?;{... დღეს ვერ მოვა.}|neden?;{ავად არის. ... სტკივა.}|ne kadar?;{სამი დღე უნდა დაისვენოს.}|teşekkür;{დიდი მადლობა!}
+yanlis: {ლუკა დღეს არ მოვა, ავად არის.}|{ლუკა დღეს ვერ მოვა, ავად არის.}|{არ მოვა} “gelmeyecek”, {ვერ მოვა} “gelemeyecek” demektir. Hastaysa {ვერ}!
+yanlis: {ქალბატონი მარიამ!}|{ქალბატონო მარიამ!}|Seslenirken {-ო} gelir.
+anlat: Yazma görevi: İşine ya da okuluna gidemediğin bir gün için beş satırlık bir not yaz.
+[dene]
+sec|Luka kaç gün dinlenecek?|üç|iki;beş;bir|{სამი დღე უნდა დაისვენოს}
+sec|Notta öğretmenden ne isteniyor?|ödevi söylemesi|eve gelmesi;ilaç göndermesi;telefon etmesi|{რა დავალება აქვს?}
+sirala|“Luka bugün okula gelemeyecek.”|{ლუკა დღეს სკოლაში ვერ მოვა.}|{მოვიდა}|{ვერ მოვა} gelemeyecek demektir.
+yaz|“Doktor” sözcüğünü Gürcüce yaz.|{ექიმი}||{ე-ქი-მი}
+dinle|{ის ავად არის და სიცხე აქვს.}|O hasta ve ateşi var.|O yorgun ve uykusu var.;O iyi ve ateşi yok.;O hasta ve evde yok.|{სიცხე} ateş demektir.
+[test]
+sec|Hasta olduğun için gidemiyorsun. Hangisi doğru?|{ვერ წავალ.}|{არ მინდა.};{წავალ.};{ნუ წახვალ.}|{ვერ} engel olduğunu gösterir.
+sec|{ქალბატონო} kime denir?|bir hanıma|bir beye;bir çocuğa;bir arkadaşa|Beye {ბატონო} denir.
+dinle|{სამი დღე უნდა დაისვენოს.}|Üç gün dinlenmeli.|Üç gün çalışmalı.;Üç gündür dinleniyor.;Üç gün sonra gelecek.|{უნდა} gereklilik bildirir.
+sirala|“Doktor bugün gelemeyecek.”|{ექიმი დღეს ვერ მოვა.}|{ექიმმა}|Gelecek zamanda kişi ek almaz.
+yaz|“İlaç” sözcüğünü Gürcüce yaz.|{წამალი}||{წა-მა-ლი}
+sec|Boşluğa ne gelir? {ლუკა___ ყელი სტკივა.}|{ს}|{მ};{მა};{თი}|Ağrısı olan kişi {-ს} alır.
+sec|Notun sonunda ne yazılır?|{დიდი მადლობა!}|{რა მოხდა?};{ჩქარა!};{იცოცხლე!}|Teşekkürle biter.
+esle|Eşleştir.|{ვერ მოვა}=gelemeyecek;{არ მოვა}=gelmeyecek;{უნდა მოვიდეს}=gelmeli;{მოვიდა}=geldi||Dört ayrı anlam.
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Ünitenin özetini oku. Sonra bedenindeki on yeri göstererek Gürcüce say.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Beden;{თავი, ხელი, ფეხი}|Ağrı;{თავი მტკივა}|Hastalık;{სურდო მაქვს, ავად ვარ}|Öğüt;{უნდა დაისვენო}|Gereksinim;{ექიმი მჭირდება}|Acil;{დამეხმარეთ!}
+anlat: Türkçede “başım ağrıyor” derken kişi “baş” sözcüğündedir. Gürcücede kişi fiildedir: {თავი მტკივა}. Çevirirken “benim” eki sözcükten fiile taşınır.
+orn: ბევრი წყალი უნდა დალიო. = Çok su içmelisin.
+orn: კბილი მტკივა, კბილის ექიმთან უნდა წავიდე. = Dişim ağrıyor, dişçiye gitmeliyim.
+orn: ყველას სჭირდება კარგი ძილი. = Herkesin iyi bir uykuya ihtiyacı var.
+soz: დალიო = içesin
+soz: კბილის ექიმი = dişçi
+kultur: Borcomi, Gürcistanʼın dağlar arasında kurulu bir kaplıca kentidir. Yerden çıkan maden suyu on dokuzuncu yüzyıldan beri şişelenir ve birçok ülkeye satılır. Kentin parkında bu su doğrudan kaynağından içilebilir.
+kon: ბებია: ლუკა, რატომ არ ჭამ? = Luka, neden yemiyorsun?
+kon: ლუკა: მუცელი მტკივა, ბებია. = Karnım ağrıyor nine.
+kon: ბებია: ვაიმე! მაშინ ტორტს მე და შენი დედა შევჭამთ. = Eyvah! O zaman pastayı ben ve annen yeriz.
+kon: ლუკა: ტორტს? უკვე უკეთ ვარ! = Pastayı mı? Artık daha iyiyim!
+yanlis: {ჩემი კბილი მე მტკივა.}|{კბილი მტკივა.}|“Benim” demek gerekmez.
+anlat: Konuşma görevi: Biri doktor, biri hasta olsun. Hasta gülünç bir şikâyet söylesin: {ყველაფერი მტკივა!} Doktor en az üç soru sorup bir öğüt versin.
+[dene]
+sec|“Çok su içmelisin.” hangisidir?|{ბევრი წყალი უნდა დალიო.}|{ბევრი წყალი დალიე გუშინ.};{ბევრ წყალს სვამს.};{წყალი არ მინდა.}|{უნდა} + {დალიო}
+sec|Luka neden birden iyileşti?|pasta olduğunu duyunca|ilaç içince;uyuyunca;doktor gelince|{ტორტს? უკვე უკეთ ვარ!}
+sirala|“Dişçiye gitmeliyim.”|{მე კბილის ექიმთან უნდა წავიდე.}|{წავედი}|{უნდა წავიდე} gitmeliyim demektir.
+yaz|“Baş” sözcüğünü Gürcüce yaz.|{თავი}||{თა-ვი}
+dinle|{ყველას სჭირდება კარგი ძილი.}|Herkesin iyi bir uykuya ihtiyacı var.|Herkes iyi uyudu.;Kimsenin uykusu yok.;Uyku çok uzundu.|{სჭირდება} ihtiyacı var demektir.
+[test]
+sec|“Ninoʼnun kulağı ağrıyor.” hangisidir?|{ნინოს ყური სტკივა.}|{ნინო ყური მტკივა.};{ნინოს ყურს სტკივა.};{ნინო ყურს ტკივა.}|Kişi {-ს}, fiil {სტკივა}
+sirala|“Hâlâ öksürüyorum.”|{მე ჯერ კიდევ ვახველებ.}|{აღარ}|{ჯერ კიდევ} hâlâ demektir.
+dinle|{დამეხმარეთ, ექიმი მჭირდება!}|Yardım edin, doktora ihtiyacım var!|Yardım edin, eczane arıyorum!;Doktor yardım ediyor!;Doktor nerede?|{მჭირდება} ihtiyacım var demektir.
+sec|Borcomi neyiyle ünlüdür?|maden suyuyla|kumsalıyla;kuleleriyle;kaleleriyle|Kültür kutusunda anlatıldı.
+yaz|“Diş” sözcüğünü Gürcüce yaz.|{კბილი}||{კ ბ ი ლ ი}
+sec|Hapşırana ne denir?|{იცოცხლე!}|{დამეხმარეთ!};{ჩქარა!};{ყოჩაღ!}|“Çok yaşa!”
+sec|{ყველაფერი მტკივა!} ne demektir?|Her yerim ağrıyor!|Hiçbir yerim ağrımıyor!;Herkes hasta!;Her şey bitti!|{ყველაფერი} her şey demektir.
+esle|Yeri kişiyle eşleştir.|{ექიმი}={საავადმყოფო};{მასწავლებელი}={სკოლა};{მოლარე}={სალარო};{მგზავრი}={მატარებელი}||Kim nerede bulunur?
+
+@@
+sec|Boşluğa ne gelir? {დედას თავი ___.}|{სტკივა}|{მტკივა};{გტკივა};{აქვს}|“O” için {სტკივა}
+dinle|{სურდო მაქვს და ვახველებ.}|Nezleyim ve öksürüyorum.|Ateşim var ve üşüyorum.;Başım ve karnım ağrıyor.;Nezle değilim, yorgunum.|{ვახველებ} öksürüyorum demektir.
+sirala|“Bugün evde dinlenmelisin.”|{დღეს სახლში უნდა დაისვენო.}|{მინდა}|{უნდა} gereklilik bildirir.
+sec|{დღეში სამჯერ} ne demektir?|günde üç kez|üç gün sonra;üç günde bir;bugün saat üçte|{-ჯერ} kez demektir.
+yaz|“El” sözcüğünü Gürcüce yaz.|{ხელი}||{ხე-ლი}
