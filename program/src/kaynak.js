@@ -13,6 +13,7 @@ const Kaynak = (function () {
   return {
     veri: veri, var_: function (ad) { return ad in hazir; }, gom: G,
     resim: function (ad) { return G.resim[ad] || 'resim/' + ad + '.webp'; },
+    resimVar: function (ad) { return !G.yalniz || ad in G.resim; },
     ses: function (h) { return h ? G.ses[h] || (G.yalniz ? null : 'ses/' + h.slice(0, 2) + '/' + h + '.mp3') : null; }
   };
 })();
