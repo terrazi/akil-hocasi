@@ -1,0 +1,196 @@
+# ünite|C2|15|{The case for the other side}|Öteki tarafın savı
+
+@ 1|Dil Bilgisi|Mantığın dili: öncül, çıkarım, sonuç
+anlat: Bir savın iskeleti: öncüller ({premises}) ve onlardan çıkan sonuç ({conclusion}). Bağlaçlar iskeletin eklemleridir.
+soz: premise = öncül
+soz: conclusion = sonuç, vargı
+soz: entail = zorunlu olarak gerektirmek
+soz: valid = geçerli (mantıkça)
+soz: sound = sağlam (geçerli ve öncülleri doğru)
+orn: It is raining; it follows that the ground is wet. = Yağmur yağıyor; demek ki yer ıslak.
+orn: The ground is wet. It does not follow that it has rained. = Yer ıslak. Yağmur yağdığı sonucu çıkmaz. (Biri çiçek sulamış olabilir.)
+anlat: {imply} sezdirir ya da gerektirir, {entail} zorunlu kılar, {suggest} yalnız işaret eder. Kanıtın gücüne göre fiilini seç!
+anlat: Geçerli ama sağlam olmayan sav: {All birds can fly. Penguins are birds. So penguins can fly.} (Bütün kuşlar uçar. Penguen kuştur. Demek penguen uçar.) Mantık kusursuz, birinci öncül yanlış.
+orn: The logic is perfect and the penguin stays on the ground. = Mantık kusursuz, penguen yerde.
+anlat: {beg the question} günlük dilde “soruyu akla getirmek” diye kullanılır; asıl anlamı kanıtlanacak şeyi kanıt gibi kullanmaktır: {He is honest because he says so.}
+soz: beg the question = kanıtlanacak şeyi kanıt saymak
+[dene]
+sec|“Öncül” hangisidir?|{premise}|{promise};{conclusion};{province}|Sonuçtan önce gelir.
+sec|Hangisi kanıtlanacak şeyi kanıt sayar?|{He is honest because he says so.}|{He is late because the bus broke down.};{It is wet because it rained.};{She is tired because she ran.}|{beg the question}
+dinle|{It does not follow that it has rained.}|Yağmur yağdığı sonucu çıkmaz.|Yağmur bizi izliyor.;Yağmurdan sonra çıktık.;Yağmur yağmayacak.|{it follows that}
+[test]
+sec|Penguen savı nedir?|{valid but not sound}|{sound but not valid};{neither valid nor an argument};{a proverb}|Mantığı geçerli, öncülü yanlış.
+sec|En güçlü bağı hangi fiil kurar?|{entail}|{suggest};{hint};{mention}|Zorunlu kılar.
+sirala|“Yer ıslaksa yağmur yağmış olabilir.”|{If the ground is wet it may have rained.}|{must}|{may have} + 3. biçim
+sec|Fiil seçimi neden dürüstlük işidir? (çıkarım)|{a strong verb claims more proof than we may have}|{long verbs are rude};{verbs are always true};{readers skip them}|Güçlü fiil, elimizdekinden çok kanıt iddia eder.
+esle|Eşleştir.|{valid}=geçerli;{sound}=sağlam;{conclusion}=sonuç;{entail}=gerektirmek||Mantık.
+
+@ 2|Dil Bilgisi|Samandan adam, çelikten adam
+anlat: Tartışmada iki heykel yapılır. {straw man}: Karşı savı zayıflatıp öylesini yıkmak. {steel man}: Karşı savı en güçlü biçimiyle kurup onunla konuşmak.
+soz: straw man = korkuluk savı, samandan adam
+soz: steel man = karşı savın en güçlü biçimi
+soz: refute = çürütmek
+soz: charitable = iyi niyetli, cömert
+orn: "You want shorter homework." "So you want children to learn nothing!" = “Daha kısa ödev istiyorsunuz.” “Demek çocuklar hiçbir şey öğrenmesin istiyorsunuz!” (samandan adam)
+orn: "If I understand you, long homework tires children and teaches little. Have I put it fairly?" = “Sizi doğru anladıysam, uzun ödev çocukları yoruyor ve az şey öğretiyor. Adil özetledim mi?” (çelikten adam)
+anlat: Kalıplar: {The strongest form of this view is …} (Bu görüşün en güçlü biçimi …), {A reasonable person might say …} (Aklı başında biri şöyle diyebilir …), {Have I put it fairly?}
+anlat: Neden zahmet edelim? 1) Karşıdaki dinlenildiğini duyar. 2) Kendi savının zayıf yerini öğrenirsin. 3) Kimi zaman fikrin değişir; en pahalı ve en değerli kazanç budur.
+orn: Win against the best of them, or do not say that you have won. = En iyilerine karşı kazan ya da kazandım deme.
+[dene]
+sec|Karşı savı en güçlü biçimiyle kurmaya ne denir?|{steel man}|{straw man};{scapegoat};{footnote}|Çelikten adam.
+sec|{Have I put it fairly?} neyi sorar?|adil özetleyip özetlemediğimi|adil paylaşıp paylaşmadığımı;fuara gidip gitmediğimi;haklı olup olmadığımı|{put it}: dile getirmek
+dinle|{A reasonable person might say so.}|Aklı başında biri böyle diyebilir.|Akıllı insanlar susar.;Bunu kimse söylemez.;Nedenini söyle.|Kalıp.
+[test]
+sec|{So you want children to learn nothing!} neden hiledir?|{it replaces the view with a sillier one}|{it is a question};{it uses a statistic};{it agrees too quickly}|Görüşü saçmasıyla değiştirir.
+sec|Çelikten adam yapmanın en “pahalı” kazancı nedir? (çıkarım)|{discovering that you were wrong}|{a louder voice};{a longer speech};{a new enemy}|Yanıldığını görmek.
+sirala|“Bu görüşün en güçlü biçimi şudur.”|{The strongest form of this view is this.}|{strong}|Üstünlük: {the strongest}
+sec|Zayıf biçimini yıkmak neden zafer değildir? (çıkarım)|{the real argument is still standing}|{the judge is absent};{straw is cheap};{victory needs a prize}|Asıl sav hâlâ ayaktadır.
+esle|Eşleştir.|{refute}=çürütmek;{charitable}=iyi niyetli;{reasonable}=makul;{fairly}=adilce||İki heykel.
+
+@ 3|Sözcük|Özgürlük, kanıt, yanılgı
+resim: foto/265f
+soz: liberty = özgürlük
+soz: dissent = karşı görüş, muhalefet; karşı çıkmak
+soz: opponent = karşı taraf, rakip
+soz: objection = itiraz
+soz: rebuttal = karşılık, çürütme
+soz: concession = ödün, kabul
+soz: motion = önerge; hareket
+soz: bias = yanlılık
+soz: infallible = yanılmaz
+soz: certainty = kesinlik
+soz: mankind = insanlık (eski; bugün: humankind)
+soz: silence = susturmak; sessizlik
+anlat: {freedom} ile {liberty}: Birincisi yaşanan (Germen kökenli), ikincisi tanınan özgürlüktür (Latince kökenli): {freedom of movement; civil liberties}. Sıklıkla birbirinin yerine geçer.
+anlat: {dissent} = {dis-} (ayrı) + {sentire} (duyumsamak): “ayrı duyumsamak”. Karşı çıkmak önce başka türlü duymaktır.
+anlat: {infallible}: {fall} ile ilgisi yok; {fallacy} ile akraba (yanıltmak). “Yanılamaz” olduğunu düşünen, düzeltilemez de olur.
+orn: Nobody is infallible, and that includes the person who says so. = Kimse yanılmaz değildir, bunu söyleyen de dahil.
+[dene]
+sec|“İtiraz” hangisidir?|{objection}|{object lesson};{motion};{certainty}|Karşı çıkış.
+sec|{motion} münazarada nedir?|önerge|devinim;duygu;oy pusulası|Tartışılan cümle.
+dinle|{Nobody is infallible.}|Kimse yanılmaz değildir.|Kimse düşmedi.;Kimse suçlu değil.;Herkes haklıdır.|Bu cümle de!
+[test]
+sec|{dissent} kök olarak ne demektir?|ayrı duyumsamak|yüksek sesle konuşmak;aşağı inmek;geri dönmek|{dis- + sentire}
+sec|Yanılmaz olduğunu düşünen neden düzeltilemez? (çıkarım)|{he will not hear the correction as one}|{he is always silent};{he has no opinions};{he lives far away}|Düzeltmeyi düzeltme diye duymaz.
+sirala|“Rakibinin itirazını dikkatle dinledi.”|{She listened carefully to her opponent's objection.}|{heard}|{listen to}
+sec|{concession} iyi bir savda neden zayıflık değildir?|{it shows that the speaker can weigh evidence}|{it ends the debate};{it hides the claim};{it flatters the judge}|Kanıtı tartabildiğini gösterir.
+esle|Eşleştir.|{liberty}=özgürlük;{opponent}=rakip;{bias}=yanlılık;{motion}=önerge||Münazara.
+
+@ 4|Konuşma|Münazara: Yer değiştirin!
+resim: kesif/ok-sahne
+soz: debate = münazara
+soz: timekeeper = süre tutan
+soz: screen = ekran
+anlat: Önerge: {This house would close the zoo.} (Bu salon hayvanat bahçesini kapatır.) Hoca, yarıda düdük çalıp tarafları değiştiriyor.
+kon: Coach: Tariq, you're for closing. One minute. = Tariq, sen kapatmadan yanasın. Bir dakika.
+kon: Tariq: A tiger walks forty kilometres in a night. Ours walks forty metres, again and again. = Bir kaplan gecede kırk kilometre yürür. Bizimki kırk metre yürüyor, tekrar tekrar.
+kon: Coach: Megan, against. = Megan, karşısın.
+kon: Megan: Two species in our zoo no longer exist anywhere else. Close it, and you close them. = Bizim bahçedeki iki türün başka hiçbir yerde örneği kalmadı. Orayı kapat, onları da kapatmış olursun.
+kon: Coach: Good. Now change chairs. = Güzel. Şimdi yer değiştirin.
+kon: Tariq: What? = Ne?
+kon: Coach: You're Megan. Begin with her best sentence. = Sen Meganʼsın. Onun en iyi cümlesiyle başla.
+kon: Tariq: ... "Close it, and you close them." And I'd add: the tiger was born here. It has never seen forty kilometres. = ... “Orayı kapat, onları da kapatmış olursun.” Bir de şunu eklerdim: Kaplan burada doğdu. Kırk kilometreyi hiç görmedi.
+kon: Megan: That's better than mine! = Bu benimkinden iyi!
+kon: Coach: Megan? You're Tariq. = Megan? Sen Tariqʼsin.
+kon: Megan: "Again and again." And: if we only keep them because we lost the forest, then the zoo is not the answer. It's the receipt. = “Tekrar tekrar.” Bir de: Onları yalnız ormanı yitirdiğimiz için tutuyorsak, hayvanat bahçesi yanıt değildir. Fişidir.
+kon: Coach: Nobody has won. Excellent. Now we can start thinking. = Kimse kazanmadı. Harika. Şimdi düşünmeye başlayabiliriz.
+soz: species = tür
+soz: receipt = fiş, alındı belgesi
+anlat: Yer değiştirince ikisi de karşı savı güçlendirdi. Bunu yapabildiler, çünkü en iyi cümleyi gerçekten dinlemişlerdi.
+anlat: Not: Sayılar ve hayvanat bahçesi bu ders için uyduruldu. Gerçek bir tartışmada her sayının kaynağını sorarsın.
+anlat: Şimdi sen konuş: Bir arkadaşınla konu seç (okul üniforması, evde hayvan). İkişer dakika konuşun, sonra yer değiştirin. Kural: Karşı tarafın en iyi cümlesiyle başla.
+[dene]
+sec|Önerge neydi?|{to close the zoo}|{to buy a tiger};{to change the chairs};{to plant a forest}|{This house would …}
+sec|Hocanın kuralı nedir?|{begin with the other side's best sentence}|{speak louder each time};{never use numbers};{let the judge speak first}|En iyi cümleyle başla.
+dinle|{Now change chairs.}|Şimdi yer değiştirin.|Sandalyeleri kaldırın.;Şimdi oturun.;Fikrinizi değiştirmeyin.|Dönüm noktası.
+[test]
+sec|{It's the receipt} benzetmesi ne anlatır? (çıkarım)|{the zoo records a loss we have already paid for}|{the ticket is expensive};{the tiger was bought};{the shop is closed}|Yitirdiğimizin belgesi.
+sec|Tariqʼin eklediği cümle Meganʼın savını nasıl güçlendirir?|{it answers his own first argument}|{it changes the motion};{it repeats her words only};{it attacks the coach}|Kendi savına yanıt verir.
+sirala|“Kimse kazanmadı ama herkes bir şey öğrendi.”|{Nobody won but everyone learned something.}|{anything}|Olumlu: {something}
+sec|“Şimdi düşünmeye başlayabiliriz” ne demektir? (çıkarım)|{thinking begins when both cases are at full strength}|{the debate was useless};{the coach was asleep};{the tiger must decide}|İki sav da en güçlü hâlindeyken.
+esle|Eşleştir.|{debate}=münazara;{species}=tür;{receipt}=fiş;{coach}=çalıştırıcı||Münazara.
+
+@ 5|Okuma|{The Case Against My Mother}
+resim: kesif/se-kitapci
+soz: librarian = kütüphaneci
+soz: council = belediye meclisi
+soz: budget = bütçe
+soz: draft = taslak
+soz: clinic = sağlık ocağı, klinik
+anlat: Bu öykü bu ders için yazıldı; kişiler ve kent düşseldir. İki metin iç içe: Anyaʼnın münazara konuşması ve mutfakta geçen akşam. Annesinin yanıtlarını dinle.
+oku: The motion was that the town library should be closed, and I drew the wrong side. = Önerge, kent kütüphanesinin kapatılmasıydı; kurada bana yanlış taraf çıktı.
+oku: "Which is the wrong side?" said my mother, who had been the librarian for twenty-two years. = “Yanlış taraf hangisi?” dedi yirmi iki yıldır kütüphaneci olan annem.
+oku: "For," I said. "I have to argue for closing it." She went on peeling a potato. "Read me what you've got." = “Kapatmak,” dedim. “Kapatılmasını savunmak zorundayım.” Patates soymayı sürdürdü. “Yazdığını oku bana.”
+oku: First draft. Nobody reads any more. Everything is on the internet. = İlk taslak. Artık kimse okumuyor. Her şey internette var.
+oku: "That's not an argument," she said. "That's a man on a bus. Do it properly." = “Bu bir sav değil,” dedi. “Otobüste konuşan bir adam bu. Doğru dürüst yap.”
+oku: Second draft. The library costs the town as much as two nurses. = İkinci taslak. Kütüphane kente iki hemşire kadar pahalıya geliyor.
+oku: The peeling stopped. "Three," said my mother. "It costs as much as three. If you're going to use it, use the real one." = Soyma sesi kesildi. “Üç,” dedi annem. “Üç hemşire kadar. Kullanacaksan gerçeğini kullan.”
+oku: Third draft. There is one clinic, and it closes at noon. My neighbour drove forty minutes with a child who could not breathe. = Üçüncü taslak. Tek bir sağlık ocağı var ve öğlen kapanıyor. Komşum, soluk alamayan bir çocukla kırk dakika araba sürdü.
+oku: She sat down. The potato was still in her hand. "Yes," she said. "That's the one that keeps me awake." = Oturdu. Patates hâlâ elindeydi. “Evet,” dedi. “Beni uyutmayan da bu.”
+oku: I had never known that anything about it kept her awake. = Bununla ilgili bir şeyin onu uyutmadığını hiç bilmiyordum.
+oku: On the night, I gave my speech, and it was so quiet that I could hear the clock over the door. = O akşam konuşmamı yaptım; öyle sessizdi ki kapının üstündeki saati duyabiliyordum.
+oku: I won. People I had known all my life shook my hand and did not look at my mother. = Kazandım. Kendimi bildim bileli tanıdığım insanlar elimi sıktı ve anneme bakmadılar.
+oku: In March the council met in earnest, and she stood up. She had one sheet of paper. = Martta belediye meclisi gerçekten toplandı; annem ayağa kalktı. Tek bir yaprak kâğıdı vardı.
+oku: "I am going to begin," said my mother, "with the best case for closing me." = “Söze,” dedi annem, “beni kapatmanın en iyi gerekçesiyle başlayacağım.”
+oku: And she read them mine, every word, with the three nurses in it, and nobody moved. = Ve onlara benimkini okudu, her sözcüğünü, üç hemşiresiyle birlikte; kimse kımıldamadı.
+oku: Then she turned the paper over. "Now," she said. "There are eleven rooms in that building, and I have only ever needed six." = Sonra kâğıdı çevirdi. “Şimdi,” dedi. “O binada on bir oda var, benim ise hep yalnız altısına gereksinimim oldu.”
+soz: peel = (kabuk) soymak
+soz: nurse = hemşire
+soz: in earnest = ciddi olarak, gerçekten
+soz: sheet = yaprak (kâğıt)
+anlat: Üç taslak, üç basamak: korkuluk (“kimse okumuyor”), sayı (iki → üç hemşire), insan (soluk alamayan çocuk). Annesi her basamakta kendi aleyhindeki savı güçlendirir.
+anlat: Son dönüş: En güçlü karşı savı bilen kişi, ikisinden birini seçmek yerine üçüncü yolu bulur: Boş beş oda sağlık ocağına. Bu, savı “yenmek” değil, büyütmektir.
+orn: She had been preparing that second page for years. = O ikinci sayfayı yıllardır hazırlıyordu.
+anlat: Şimdi sen yaz: Yirmi–yirmi beş cümle: İnandığın bir şeyin karşı savını en güçlü biçimiyle yaz (yarısı). Sonra “kâğıdı çevir”: Karşı savı çürütmeden, onu da içine alan bir öneri getir.
+[dene]
+sec|Anyaʼnın savunmak zorunda olduğu görüş neydi?|{that the library should be closed}|{that nurses should read};{that the clinic is too big};{that buses are late}|{For}
+sec|Kütüphane gerçekte kaç hemşire kadar maliyetliydi?|{three}|{two};{eleven};{six}|Annesi düzeltir.
+dinle|{If you're going to use it, use the real one.}|Kullanacaksan gerçeğini kullan.|Gerçeği kullanma.;Onu kullanırsan kırılır.;Gerçek olan benim.|Sayı üzerine.
+[test]
+sec|{That's a man on a bus} ne demektir? (çıkarım)|{it is an opinion repeated without thought}|{it is a famous speech};{it is about transport};{it is a true story}|Düşünmeden yinelenen görüş.
+sec|Annenin karşı savı yıllardır taşıdığını hangi kanıt gösterir?|{That's the one that keeps me awake.}|{Read me what you've got.};{She went on peeling a potato.};{In March the council met.}|Kanıt hangisi?
+sec|Sayıyı neden kendi aleyhine düzeltir? (çıkarım)|{a case won against false numbers is worth nothing}|{she cannot count};{she wants to lose her job};{she dislikes nurses}|Yanlış sayıya karşı kazanmak değersizdir.
+sec|{the best case for closing me} sözünü iki türlü okuyabiliriz. Nasıl?|{as a clever tactic and as a painful honesty}|{as a recipe and as a map};{as a joke and as a price};{as a dream and as a law}|İki okuma: taktik ve acı dürüstlük.
+sirala|“Annem kâğıdı çevirdi ve yeniden başladı.”|{My mother turned the paper over and began again.}|{begun}|Geçmiş: {began}
+
+@ 6|Edebiyat|{John Stuart Mill}: “Özgürlük Üzerine”
+resim: foto/1f4ac
+soz: philosopher = filozof
+soz: opinion = görüş
+soz: truth = gerçek, hakikat
+soz: harm = zarar
+oku: John Stuart Mill published "On Liberty" in 1859 and dedicated it to his wife, Harriet, who had worked on it with him and had just died. = John Stuart Mill “Özgürlük Üzerine”yi 1859ʼda yayımladı ve onu birlikte çalıştığı, yeni yitirdiği eşi Harrietʼa adadı.
+oku: Its second chapter asks why we should ever listen to people who are wrong. = İkinci bölümü, yanılan insanları neden dinleyelim ki, diye sorar.
+oku: Mill gives three answers. They may turn out to be right. = Millʼin üç yanıtı var. Haklı çıkabilirler.
+oku: They may be wrong but hold a missing piece of the truth. = Yanlış olabilirler ama gerçeğin eksik bir parçasını taşıyabilirler.
+oku: And even if they are wholly wrong, an opinion that is never questioned goes to sleep in us. = Bütünüyle yanlış olsalar bile, hiç sorgulanmayan görüş içimizde uykuya dalar.
+oku: "He who knows only his own side of the case, knows little of that." = “Davanın yalnız kendi tarafını bilen, onu da az bilir.”
+soz: question = sorgulamak
+soz: dedicate = adamak
+anlat: Son cümlenin dilbilgisi: {he who …} (… olan kişi) eski ve törensel bir kalıptır; bugün {anyone who …} deriz. {little of that}: “onu bile az”. Kısa, dengeli, sonu keskin.
+anlat: Millʼin çizdiği sınır: Kişinin özgürlüğü, başkasına zarar verdiği yerde durur ({the harm principle}: zarar ilkesi). Neyin “zarar” sayılacağı bugün de tartışılır: Söz incitir mi, tehlikeye mi atar? Bu soruda aklı başında insanlar ayrı düşünür.
+kultur: Millʼin kendi kör noktaları da vardı: Doğu Hindistan Şirketiʼnde çalıştı ve özgürlük ilkesini sömürgelere uygulamadı. Kendi ilkesiyle okursak: Onun da öteki tarafını dinlemek gerekir. Büyük bir düşünceye saygı, onu kendi sahibine karşı da kullanabilmektir.
+anlat: Harriet Taylor Millʼin payı üzerine tartışma sürer. Mill, kitabın ortak ürün olduğunu yazdı; kapakta tek ad var. (10. ünitedeki soru: Bir metni kim yapar?)
+anlat: Şimdi sen yaz: Yirmi cümlelik felsefi deneme: “Yanlış olduğundan emin olduğum bir görüşü neden dinlemeliyim?” Millʼin üç yanıtından birini tut, birine itiraz et, sonunda kendi sınırını çiz.
+[dene]
+sec|“Özgürlük Üzerine” hangi yıl yayımlandı?|1859|1726;1920;1946|Eşinin ölümünden sonra.
+sec|Kitap kime adandı?|{Harriet, his wife}|{the East India Company};{Henry James};{his father}|Birlikte çalışmışlardı.
+dinle|{He who knows only his own side of the case, knows little of that.}|Davanın yalnız kendi tarafını bilen, onu da az bilir.|Kendini bilen herkesi bilir.;Dava az bilinen biriyle ilgili.;Kendi tarafını bilen kazanır.|Mill.
+[test]
+sec|Bütünüyle yanlış bir görüşü dinlemenin yararı nedir?|{it keeps our own belief awake}|{it proves we are kind};{it fills the time};{it makes it true}|Kendi inancımızı uyanık tutar.
+sec|Millʼin ilkesini Millʼe uygulamak ne gösterir? (çıkarım)|{an idea can be larger than its author}|{his book is worthless};{ideas belong to companies};{authors are infallible}|Düşünce, sahibinden büyük olabilir.
+sirala|“Hiç sorgulanmayan görüş uykuya dalar.”|{An opinion that is never questioned falls asleep.}|{sleeping}|{fall asleep}
+sec|{the harm principle} neden tartışmayı bitirmez? (çıkarım)|{people disagree about what counts as harm}|{it has no author};{it is written in Latin};{harm never happens}|Neyin zarar sayılacağında ayrılık var.
+esle|Eşleştir.|{philosopher}=filozof;{truth}=hakikat;{harm}=zarar;{dedicate}=adamak||Mill dersi.
+
+@@ünite testi
+sec|{it follows that} ne bildirir?|bir sonuç|bir istek;bir örnek;bir zaman|Demek ki.
+sec|{Cats have four legs. Tables have four legs. So tables are cats.} savı nasıldır?|{not valid}|{valid and sound};{sound only};{a concession}|Geçersiz çıkarım.
+dinle|{Have I put it fairly?}|Adil özetledim mi?|Doğru yere mi koydum?;Fuarda mıyız?;Payımı aldım mı?|Çelikten adam.
+sirala|“Öncüller doğruysa sonuç da doğrudur.”|{If the premises are true the conclusion is true.}|{premise}|Çoğul özne: {are}
+sec|“İnsanlar yanılabilir” cümlesine en uygun ad nedir?|{fallible}|{infallible};{valid};{certain}|{in-}: olumsuz
+sec|Tartışmada ödün vermek neyi kazandırır?|{trust}|{time only};{applause always};{silence}|Güven.
+sec|Öyküde annenin önerisi nasıl bir yoldu?|{a third way that kept both needs}|{a complete surrender};{an attack on the clinic};{a change of subject}|Üçüncü yol.
+dinle|{I drew the wrong side.}|Kurada bana yanlış taraf çıktı.|Yanlış yere resim çizdim.;Yanlış yandan geldim.;Karşı taraf haksız.|{draw}: kura çekmek
+esle|Eşleştir.|{nurse}=hemşire;{budget}=bütçe;{peel}=soymak;{sheet}=yaprak||Ünitenin sözcükleri.
+yaz|“İtiraz” sözcüğünü İngilizce yaz.|{objection}||{o b j e c t i o n}

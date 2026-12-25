@@ -1,0 +1,195 @@
+# ünite|C2|15|{მილიონი წინადადება}|Milyon cümle
+
+@ 1|Dil Bilgisi|Sözcüğün komşuları: sıklık ve eşdizim
+anlat: Bir sözcüğü tanımak için ona değil, yanında duranlara bak. Külliyat ({კორპუსი}) gerçek metinlerin büyük toplamıdır; içinde sözcükleri komşularıyla birlikte ararız.
+soz: კორპუსი = külliyat, derlem; bina bloğu
+soz: სიხშირე = sıklık
+soz: შესიტყვება = sözcük öbeği, eşdizim
+soz: კონტექსტი = bağlam
+orn: გადაწყვეტილებას იღებენ, ყურადღებას აქცევენ, შთაბეჭდილებას ახდენენ. = Karar alınır, dikkat “çevrilir”, izlenim “yapılır”.
+anlat: Türkçe–Gürcüce tuzakları tam buradadır: “dikkat etmek” {ყურადღების მიქცევა} (dikkati çevirmek), “soru sormak” {კითხვის დასმა} (soruyu oturtmak), “söz vermek” {სიტყვის მიცემა} (aynı!). Sözcük doğru olsa da komşu yanlışsa cümle yabancıdır.
+orn: კითხვას სვამენ და არა აკეთებენ. = Soru “oturtulur”, “yapılmaz”.
+anlat: Gürcücede ararken zorluk: Tek fiilin yüzlerce biçimi vardır ({წერს, დაწერა, დაუწერია, მომწერე}). Bilgisayar bunların aynı fiil olduğunu bilmeli; buna temel biçime indirme denir.
+soz: ლემა = temel biçim, madde başı biçimi
+orn: ერთ ზმნას ასი სახე აქვს და ერთი ბინა ლექსიკონში. = Bir fiilin yüz yüzü, sözlükte tek evi vardır.
+[dene]
+sec|“Soru sormak” hangisidir?|{კითხვის დასმა}|{კითხვის გაკეთება};{კითხვის აღება};{კითხვის მიქცევა}|Soruyu “oturtmak”.
+sec|{სიხშირე} ne demektir?|sıklık|bağlam;uzunluk;derinlik|Kaç kez geçiyor?
+dinle|{ერთ ზმნას ასი სახე აქვს.}|Bir fiilin yüz yüzü vardır.|Yüz fiil bir anlamdadır.;Fiilin yüzü yoktur.;Bir yüzde yüz çizgi var.|Ama tek evi.
+[test]
+sec|Doğal eşdizim hangisidir?|{ყურადღებას აქცევს}|{ყურადღებას აკეთებს};{ყურადღებას სვამს};{ყურადღებას წერს}|Dikkat etmek.
+sec|Gürcüce için temel biçime indirme neden özellikle gereklidir? (çıkarım)|{ზმნის ფორმები ძალიან ბევრია და განსხვავებული}|{ასოები ლამაზია};{სიტყვები მოკლეა};{ზმნები არ იხმარება}|Fiil biçimleri çok ve birbirinden farklı.
+sirala|“Müdür yeni bir karar aldı.”|{დირექტორმა ახალი გადაწყვეტილება მიიღო.}|{გადაწყვეტილებას}|2. dizi: nesne yalın.
+sec|Sözcükler doğruyken cümle neden “yabancı” duyulabilir?|{მეზობელი სიტყვა უჩვეულოა}|{მძიმე აკლია};{ხმა მაღალია};{წინადადება ძველია}|Komşu alışılmadık.
+esle|Eşleştir.|{კორპუსი}=külliyat;{სიხშირე}=sıklık;{კონტექსტი}=bağlam;{შესიტყვება}=eşdizim||Külliyat.
+
+@ 2|Dil Bilgisi|Sözlük maddesi nasıl yazılır?
+anlat: İyi bir madde altı parçalıdır: 1) madde başı, 2) tür, 3) tanım, 4) örnek, 5) kullanım alanı, 6) akrabalar. En zoru tanımdır.
+soz: განმარტება = tanım, açıklama (sözlükte)
+soz: მაგალითი = örnek
+soz: წრე = çember
+soz: მოძველებული = eskimiş
+soz: საუბრული = konuşma diline ait
+anlat: Tanımın üç günahı: 1) Çember: {სევდა: მწუხარება. მწუხარება: სევდა.} (hüzün: keder; keder: hüzün). 2) Fazla geniş: “Sandalye: ev eşyası.” 3) Fazla süslü: Tanım, sözcükten zor olmamalı.
+orn: სკამი: საჯდომი ერთი ადამიანისთვის, ზურგით. = Sandalye: tek kişilik, arkalıklı oturak.
+anlat: Kalıp: üst sınıf (oturak) + ayırıcı özellikler (tek kişilik, arkalıklı). Tabureyi dışarıda bırakıyor mu? Evet: arkalık. Kanepeyi? Evet: tek kişi.
+orn: განმარტება სახლია: კედლები სხვას გარეთ ტოვებს. = Tanım bir evdir: Duvarları ötekini dışarıda bırakır.
+anlat: Örnek cümle süs değildir; sözcüğü yaşarken gösterir. En iyisi uydurulmuş değil, birinin gerçekten söylediği cümledir.
+[dene]
+sec|“Hüzün: keder. Keder: hüzün.” hangi günahtır?|{წრე}|{ძალიან ვიწრო};{ძალიან გრძელი};{მოძველებული}|Çember.
+sec|Tanımın kalıbı nedir?|üst sınıf + ayırıcı özellik|örnek + uyak;eski ad + yeni ad;soru + yanıt|Oturak + arkalıklı.
+dinle|{საჯდომი ერთი ადამიანისთვის, ზურგით}|tek kişilik, arkalıklı oturak|iki kişilik kanepe;arkada duran adam;sırtını dönmüş insan|Sandalye.
+[test]
+sec|{„სკამი: ავეჯი“} neden yetersizdir?|{მაგიდას გარეთ ვერ ტოვებს}|{ძალიან გრძელია};{წრეა};{სიტყვა უცხოა}|Masayı dışarıda bırakmıyor.
+sec|Örnek cümle neden gerçek olmalı? (çıkarım)|{გამოგონილი მხოლოდ ავტორის ჩვევას აჩვენებს}|{ნამდვილი ყოველთვის მოკლეა};{კანონი ითხოვს};{მკითხველი ამოწმებს მისამართს}|Uydurma örnek yalnız yazarın alışkanlığını gösterir.
+sirala|“Sözlükçü tanımı üç kez değiştirdi.”|{ლექსიკოგრაფმა განმარტება სამჯერ შეცვალა.}|{განმარტებას}|2. dizi: nesne yalın.
+sec|Tanım neden sözcükten zor olmamalı?|{მკითხველი მასთან დახმარებისთვის მოდის}|{ქაღალდი ძვირია};{სიტყვები ბრაზდებიან};{ლექსიკონი თხელია}|Okur yardım için gelir.
+esle|Eşleştir.|{განმარტება}=tanım;{მაგალითი}=örnek;{წრე}=çember;{მოძველებული}=eskimiş||Madde.
+
+@ 3|Sözcük|Veri, örnek, kayıt
+resim: foto/1f4c7
+soz: მონაცემი = veri
+soz: ბარათი = kart, fiş
+soz: ჩანაწერი = kayıt
+soz: წყარო = kaynak; pınar
+soz: ტომი = cilt; kabile
+soz: შემდგენელი = derleyen, hazırlayan
+soz: ლექსიკოგრაფი = sözlükçü
+soz: კილო = ağız, lehçe; kilo
+soz: იშვიათი = seyrek
+soz: გავრცელებული = yaygın
+soz: კომლი = hane (köyde)
+soz: კვამლი = duman
+anlat: {წყარო} hem pınar hem bilgi kaynağıdır; Türkçedeki “kaynak” gibi. İki dil aynı suya eğilmiş.
+anlat: {კომლი} köyde hanedir: Bir köyün büyüklüğü {კომლი} ile sayılır. {კვამლი} (duman) ile bağlantılı görülür: Bacası tüten her ev bir hanedir. Türkçede de “kaç baca tütüyor?” deriz.
+anlat: {კილო} iki sözcüktür: ağız (yerel söyleyiş) ve ağırlık birimi. Pazarda bir kilo, köyde bir “kilo”!
+orn: სოფელში ოცი კომლი ცხოვრობს. = Köyde yirmi hane yaşıyor.
+[dene]
+sec|{კომლი} nedir?|hane|köprü;kabile;dilim|Köyde sayım birimi.
+sec|{წყარო} hangi iki anlamdadır?|pınar ve kaynak|cilt ve kabile;ağız ve ağırlık;kart ve mektup|İki dilde ortak.
+dinle|{სოფელში ოცი კომლი ცხოვრობს.}|Köyde yirmi hane yaşıyor.|Köyde yirmi kişi doğdu.;Köye yirmi kilometre var.;Yirmi köy boşaldı.|{კომლი}
+[test]
+sec|“Seyrek”in karşıtı hangisidir?|{გავრცელებული}|{იშვიათი};{მოძველებული};{ვიწრო}|Yaygın.
+sec|Duman ile hane arasındaki bağ ne düşündürür? (çıkarım)|{სახლი იქ არის, სადაც ვიღაც ცეცხლს ანთებს}|{სოფელი იწვის};{კვამლი ძვირია};{სახლს კარი არ აქვს}|Ev, birinin ateş yaktığı yerdir.
+sirala|“Her kaydın bir kaynağı vardır.”|{ყოველ ჩანაწერს თავისი წყარო აქვს.}|{ჩანაწერმა}|Sahip olan {-ს}
+sec|{ტომი} hangi iki anlamdadır?|cilt ve kabile|veri ve fiş;duman ve hane;örnek ve çember|Eşsesli.
+esle|Eşleştir.|{მონაცემი}=veri;{ბარათი}=fiş;{იშვიათი}=seyrek;{კვამლი}=duman||Sözlükçünün masası.
+
+@ 4|Konuşma|Sözlük kurulu: Bu sözcük girsin mi?
+resim: foto/1f4d8
+soz: სხდომა = oturum
+soz: მტკიცებულება = delil, kanıt
+soz: ხმის მიცემა = oy vermek
+anlat: Sözlük kurulu toplantısı. Konu: internette doğmuş yeni bir fiil, {დაგუგლა} (Google ile aramak). Üç görüş çarpışıyor. (Konuşma bu ders için yazıldı.)
+kon: თავმჯდომარე: „დაგუგლა.“ შევიდეს თუ არა? = “Googleʼladı.” Girsin mi, girmesin mi?
+kon: ნოდარი: არასოდეს. ეს სიტყვა კი არა, ფირმაა. = Asla. Bu sözcük değil, bir şirket.
+kon: ეკა: კორპუსში ათასობით მაგალითია. = Külliyatta binlerce örnek var.
+kon: ნოდარი: შეცდომაც ათასობითაა. = Yanlış da binlerce.
+kon: ეკა: მაგრამ ნახე, როგორ იუღლება: ვგუგლავ, დავგუგლე, დამიგუგლავს. სრულიად ქართულად! = Ama bak nasıl çekimleniyor: arıyorum, aradım, aramışım. Tümüyle Gürcüce!
+kon: ნოდარი: ... სამივე სერიაში? = ... Üç dizide de mi?
+kon: ეკა: სამივეში. თურმეობითიც აქვს. = Üçünde de. Sonuç kipi bile var.
+kon: თავმჯდომარე: ესე იგი, ფუძე უცხოა, სული ჩვენი. = Demek kökü yabancı, ruhu bizim.
+kon: ნოდარი: ათი წლის შემდეგ თუ იცოცხლებს, მერე მომიტანეთ. = On yıl sonra yaşıyorsa getirin.
+kon: ეკა: თქვენ ეს ზუსტად ათი წლის წინ თქვით. = Bunu tam on yıl önce söylemiştiniz.
+kon: თავმჯდომარე: ხმას ვაძლევთ. = Oylayalım.
+soz: ფირმა = şirket
+soz: ფუძე = kök, gövde (sözcük)
+soz: სრულიად = tümüyle
+anlat: Üç ölçüt yarışıyor: köken (Nodar), kullanım (Eka), zaman (on yıl). Ekaʼnın en güçlü kanıtı sayı değil, çekimdir: Dil bir sözcüğü kendi kalıbına dökmüşse onu evlat edinmiştir.
+anlat: Türkçede de aynı tartışma sürer: “selfie” mi “özçekim” mi? Sözlük kapıcı mı, tanık mı?
+anlat: Şimdi sen konuş: Türkçede yeni bir sözcük seç. İki dakika “girsin” de, iki dakika “girmesin”. Her ikisinde de kanıt kullan: örnek sayısı, çekim, eski karşılığı.
+[dene]
+sec|Ekaʼnın en güçlü kanıtı nedir?|{სიტყვა ქართულად იუღლება}|{ფირმა მდიდარია};{ნოდარი დაიღალა};{სიტყვა მოკლეა}|Gürcüce çekimleniyor.
+sec|Nodar hangi ölçüte dayanıyor?|{წარმოშობას}|{სიხშირეს};{რითმას};{ფასს}|Köken.
+dinle|{ფუძე უცხოა, სული ჩვენი.}|Kökü yabancı, ruhu bizim.|Ruhu yabancı.;Kökünü bulamadık.;Yabancı bizi tanımaz.|Başkan.
+[test]
+sec|Çekimlenme neden “evlat edinme” sayılır? (çıkarım)|{ენა სიტყვას თავის წესებს უმორჩილებს}|{სიტყვა ქვეყანას ტოვებს};{ფირმა ფულს იხდის};{ხალხი კენჭს იყრის}|Dil sözcüğü kendi kurallarına bağlar.
+sec|{„ეს ზუსტად ათი წლის წინ თქვით“} neyi gösterir? (çıkarım)|{პირობა უკვე შესრულდა}|{ნოდარი ცდება თარიღში};{სხდომა ათ წელს გრძელდება};{სიტყვა გაქრა}|Koşul çoktan gerçekleşti.
+sirala|“Kurul yeni fiili kabul etti.”|{კომისიამ ახალი ზმნა მიიღო.}|{ზმნას}|2. dizi: nesne yalın.
+sec|“Kapıcı mı, tanık mı?” sorusu ne üzerinedir?|{ლექსიკონი აწესებს თუ აღწერს}|{ვინ დგას კართან};{რა ღირს ტომი};{ვინ დაიბადა ადრე}|Kural mı koyar, betimler mi?
+esle|Eşleştir.|{ფუძე}=kök;{სხდომა}=oturum;{ფირმა}=şirket;{სრულიად}=tümüyle||Kurul.
+
+@ 5|Okuma|{ბარათი}
+resim: kesif/do-yayla
+soz: ექსპედიცია = derleme gezisi, sefer
+soz: ბუხარი = şömine, ocak
+soz: ზურგჩანთა = sırt çantası
+soz: მაღლა = yukarıda
+anlat: Bu öykü bu ders için yazıldı; kişiler ve köy düşseldir. İki yazı iç içe: genç bir sözlükçünün doldurduğu fiş ve dağdaki akşam. Fişteki örnek cümlenin nasıl bulunduğunu izle.
+oku: ბარათი. სიტყვა: კომლი. მნიშვნელობა: ერთად მცხოვრები ოჯახი, სოფლის საზომი. = Fiş. Sözcük: hane. Anlam: birlikte yaşayan aile, köyün ölçüsü.
+oku: მაგალითი: = Örnek:
+oku: ეს ადგილი ცარიელი იყო, და ამიტომ გაგზავნეს მათე მთაში, ზურგჩანთითა და ათასი ბარათით. = Burası boştu; bu yüzden Mateʼyi dağa yolladılar, bir sırt çantası ve bin fişle.
+oku: ქვემოთ, ხეობაში, ყველამ ერთი და იგივე უთხრა: „ჩვენს სოფელში ოცი კომლია.“ „ჩვენსაში ორმოცი.“ = Aşağıda, vadide herkes aynı şeyi söyledi: “Bizim köyde yirmi hane var.” “Bizimkinde kırk.”
+oku: კარგი მაგალითები იყო. სწორი და მკვდარი. = İyi örneklerdi. Doğru ve ölü.
+oku: მაღლა კიდევ ერთი სოფელი ეწერა რუკაზე. გზა სადღაც შუაში მთავრდებოდა. = Yukarıda haritada bir köy daha yazılıydı. Yol ortada bir yerde bitiyordu.
+oku: საღამოს თერთმეტი სახლი დაინახა, და ერთი კვამლი. = Akşam on bir ev gördü, bir de tek duman.
+oku: მოხუცმა ქალმა კარი ისე გააღო, თითქოს გუშინაც იქ ყოფილიყო. „ფეხი გაიწმინდე,“ უთხრა. = Yaşlı kadın kapıyı, dün de oradaymış gibi açtı. “Ayağını sil,” dedi.
+oku: სუპი უკვე იდგა. ორი კოვზი. = Çorba çoktan ocaktaydı. İki kaşık.
+oku: მათემ ბარათი ამოიღო და ჰკითხა, როგორც ყველას: „თქვენს სოფელში რამდენი კომლია?“ = Mate fişi çıkardı ve herkese sorduğu gibi sordu: “Köyünüzde kaç hane var?”
+oku: ქალმა ფანჯარაში გაიხედა, თითქოს ითვლიდა. = Kadın pencereden dışarı baktı, sayıyormuş gibi.
+oku: „ერთი,“ თქვა მან. „მე. ამიტომ ვანთებ ყოველ საღამოს. რუკაზე რომ დავრჩეთ.“ = “Bir,” dedi. “Ben. Onun için her akşam yakıyorum. Haritada kalalım diye.”
+oku: მათე დიდხანს ვერ წერდა. კალამი ხელში ეჭირა. = Mate uzun süre yazamadı. Kalem elindeydi.
+oku: ლექსიკონი თხუთმეტი წლის შემდეგ გამოვიდა. იმ გვერდზე ორი სტრიქონი დგას, პატარა ასოებით, უსახელოდ. = Sözlük on beş yıl sonra çıktı. O sayfada iki satır durur, küçük harflerle, adsız.
+oku: კომლი: ერთად მცხოვრები ოჯახი. „ჩვენს სოფელში ერთი კომლია.“ = Hane: birlikte yaşayan aile. “Bizim köyde bir hane var.”
+oku: მკითხველი ფიქრობს, რომ ეს შეცდომაა. მათე ყოველ ახალ გამოცემაში ამოწმებს, რომ არავინ გაასწოროს. = Okur bunun bir yanlış olduğunu sanır. Mate her yeni basımda kimse düzeltmesin diye denetler.
+soz: ხეობა = vadi
+soz: გამოცემა = basım
+soz: ვანთებ = yakıyorum
+soz: სადღაც = bir yerlerde
+anlat: “Doğru ve ölü” örnekler: Yirmi, kırk. Bilgi verirler, kimse yoktur içlerinde. Üçüncü örnek tanımla çelişir: Tek kişi “birlikte yaşayan aile” olabilir mi? Sözcük tam orada açılır.
+anlat: Kadın {დავრჩეთ} der: “kalalım”, çoğul. Kimlerle? On bir evle.
+orn: ერთი ადამიანიც შეიძლება სოფელი იყოს. = Tek bir insan da köy olabilir.
+anlat: Şimdi sen yaz: Yirmi–yirmi beş cümlelik bir “sözlük maddesi”: Ailenden ya da köyünden bir sözcük. Tür, tanım, iki “doğru ama ölü” örnek, sonra kimin, ne zaman söylediğini anlattığın yaşayan bir örnek.
+[dene]
+sec|Mate dağa neden gönderildi?|{ცოცხალი მაგალითის საპოვნელად}|{სახლის ასაშენებლად};{რუკის დასახატად};{ბუხრის შესაკეთებლად}|Örnek bölümü boştu.
+sec|Köyde kaç ev, kaç duman vardı?|{თერთმეტი სახლი, ერთი კვამლი}|{ოცი სახლი, ოცი კვამლი};{ერთი სახლი, ორი კვამლი};{ორმოცი სახლი, არც ერთი კვამლი}|11 ve 1.
+dinle|{ამიტომ ვანთებ ყოველ საღამოს.}|Onun için her akşam yakıyorum.|Akşamları çok üşüyorum.;Her akşam seni anıyorum.;Ateş her akşam söner.|Haritada kalmak için.
+[test]
+sec|Kadının pencereden bakışı ne anlatır? (çıkarım)|{ის ყველა წასულს მაინც ითვლის}|{ამინდი აინტერესებს};{მათე არ მოსწონს};{თვალი სტკივა}|Gidenleri yine de sayıyor.
+sec|Kadının konuğu beklediğini hangi kanıt gösterir?|{ორი კოვზი}|{თერთმეტი სახლი};{რუკა};{ათასი ბარათი}|Kanıt hangisi?
+sec|Mate yeni basımları neden denetliyor? (çıkarım)|{„შეცდომა“ ადამიანის ერთადერთი კვალია}|{ხელფასს უმატებენ};{თარიღები ავიწყდება};{ქაღალდი ცუდია}|“Yanlış”, bir insanın tek izidir.
+sec|{„ჩვენს სოფელში ერთი კომლია“} cümlesini iki türlü okuyabiliriz. Nasıl?|{როგორც გრამატიკული მაგალითი ან როგორც ერთი სიცოცხლის აღწერა}|{როგორც რეცეპტი ან კანონი};{როგორც სიმღერა ან მუქარა};{როგორც ფასი ან მისამართი}|İki okuma: dilbilgisi örneği ya da bir yaşamın betimi.
+sirala|“Sözlükçü kadının sözünü değiştirmedi.”|{ლექსიკოგრაფმა ქალის სიტყვა არ შეცვალა.}|{სიტყვას}|2. dizi: nesne yalın.
+
+@ 6|Edebiyat|Açıklamalı Gürcü sözlüğü ve külliyatlar
+resim: foto/1f4d5
+soz: რედაქტორი = yayın yönetmeni, editör
+soz: გამოცემა = basım, yayım
+soz: ეროვნული = ulusal
+soz: ხელმისაწვდომი = erişilebilir
+oku: „ქართული ენის განმარტებითი ლექსიკონი“ რვა ტომად გამოვიდა, ათას ცხრაას ორმოცდაათიდან სამოცდაოთხ წლამდე. = “Gürcü Dilinin Açıklamalı Sözlüğü” sekiz cilt olarak çıktı, 1950ʼden 1964ʼe dek.
+oku: მთავარი რედაქტორი არნოლდ ჩიქობავა იყო. = Baş editörü Arnold Çikobavaʼydı.
+oku: ლექსიკონში ას თორმეტ ათასზე მეტი სიტყვაა. = Sözlükte yüz on iki binden çok sözcük var.
+oku: მანამდე წლების განმავლობაში ასობით ათასი ბარათი დაგროვდა, ხელით დაწერილი. = Ondan önce yıllar boyunca yüz binlerce fiş birikti, elle yazılmış.
+oku: დღეს ქართულ ენას ელექტრონული ეროვნული კორპუსიც აქვს. = Bugün Gürcücenin elektronik bir ulusal külliyatı da var.
+oku: მასში ძველი ხელნაწერებიც არის და ახალი ტექსტებიც. = İçinde eski elyazmaları da var, yeni metinler de.
+soz: დაგროვდა = birikti
+soz: განმავლობაში = süresince, boyunca
+kultur: Zincir uzundur: 18. yüzyıl başında Sulhan-Saba Orbeliani tek başına bir sözlük yazdı (B1 ve C1ʼde tanıştın). 20. yüzyılda onlarca bilgin sekiz cilt hazırladı. Bugün bilgisayar milyonlarca cümleyi saniyede tarıyor. Üç çağ, tek soru: Bu sözcük nasıl yaşıyor?
+anlat: 3. ünitede özne tartışmasında tanıdığımız Çikobavaʼyı burada başka yüzüyle görüyoruz: kuramcı ile sabırlı fiş toplayıcı aynı kişi.
+anlat: Her sözlük çağının izini taşır: seçilen örnekler, “eskimiş” damgası, dışarıda bırakılan sözcükler. Sözlüğü de bir metin gibi, kim, ne zaman, kime diye sorarak oku.
+anlat: Külliyatın verdiği ve veremediği: Sıklığı verir, komşuyu verir; ama 5. dersteki kadının neden “kalalım” dediğini vermez.
+orn: კორპუსი ითვლის, ლექსიკონი ხსნის, მკითხველი ისმენს. = Külliyat sayar, sözlük açıklar, okur dinler.
+anlat: Şimdi sen yaz: Yirmi cümle: “Sözlük bir ulusun belleği midir, rafı mı?” Türkçeden (Dîvânu Lugâtiʼt-Türk, bugünün sözlükleri) ve Gürcüceden birer örnekle tartış.
+[dene]
+sec|Açıklamalı sözlük kaç cilttir?|{რვა}|{ორი};{ხუთი};{ოცი}|1950–1964
+sec|Baş editörü kimdi?|{არნოლდ ჩიქობავა}|{აკაკი შანიძე};{სულხან-საბა ორბელიანი};{ვახტანგ მეექვსე}|3. ünitedeki dilbilimci.
+dinle|{კორპუსი ითვლის, ლექსიკონი ხსნის.}|Külliyat sayar, sözlük açıklar.|Sözlük kapalı duruyor.;Külliyatı kim saydı?;Sözlük sayfaları eksik.|Üç iş.
+[test]
+sec|“Sözlüğü de bir metin gibi oku” ne demektir? (çıkarım)|{შერჩევაც ავტორობაა}|{ყველა სიტყვა ხმამაღლა წაიკითხე};{ბოლოდან დაიწყე};{მაგალითებს ნუ უყურებ}|Seçmek de bir yazarlıktır.
+sec|Bilgisayarın veremediği nedir?|{მთქმელის მიზეზი}|{სიხშირე};{მეზობელი სიტყვა};{წყაროს თარიღი}|Söyleyenin nedeni.
+sirala|“Bilginler yıllarca fiş topladı.”|{მეცნიერები წლების განმავლობაში ბარათებს აგროვებდნენ.}|{მეცნიერებმა}|Sürekli geçmiş: yapan yalın.
+sec|Çikobavaʼnın iki yüzü ne düşündürür? (çıkarım)|{თეორიას მოთმინებით შეგროვილი ფაქტები სჭირდება}|{თეორია ზედმეტია};{ლექსიკონი ადვილია};{ორი კაცია}|Kuram, sabırla toplanmış olgular ister.
+esle|Eşleştir.|{ეროვნული}=ulusal;{გამოცემა}=basım;{რედაქტორი}=editör;{დაგროვდა}=birikti||Sözlük dersi.
+
+@@ünite testi
+sec|“Dikkat etmek” hangi fiille kurulur?|{მიქცევა}|{დასმა};{მოწერა};{აღება}|{ყურადღების მიქცევა}
+sec|{ლემა} nedir?|bütün biçimlerin bağlandığı temel biçim|son hece;yabancı kök;örnek cümle|Tek ev.
+dinle|{განმარტება სახლია.}|Tanım bir evdir.|Ev boş kaldı.;Evi tanımadım.;Tanımı evde yazdım.|Duvarları vardır.
+sirala|“Bu sözcük bugün seyrek duyulur.”|{ეს სიტყვა დღეს იშვიათად ისმის.}|{იშვიათი}|Belirteç: {იშვიათად}
+sec|Sözlükte {„მოძველებული“} damgası ne bildirir?|{სიტყვა დღეს თითქმის არ იხმარება}|{სიტყვა აკრძალულია};{სიტყვა უცხოა};{სიტყვა ახალია}|Artık neredeyse kullanılmıyor.
+sec|Kurulda “zaman” ölçütünü kim savundu?|{ნოდარი}|{ეკა};{მათე};{ჩიქობავა}|On yıl sonra getirin.
+sec|Öyküde {„სწორი და მკვდარი“} neye denir?|{უსახო მაგალითებს}|{სახლებს};{სუპს};{ბილიკს}|Yüzü olmayan örneklere.
+dinle|{რუკაზე რომ დავრჩეთ.}|Haritada kalalım diye.|Haritayı bulalım.;Haritada yokuz.;Haritayı bana verin.|Dumanın nedeni.
+esle|Eşleştir.|{კომლი}=hane;{ხეობა}=vadi;{წყარო}=kaynak;{ტომი}=cilt||Ünitenin sözcükleri.
+yaz|“Örnek” sözcüğünü Gürcüce yaz.|{მაგალითი}||{მ ა გ ა ლ ი თ ი}
