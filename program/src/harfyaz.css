@@ -1,0 +1,22 @@
+.hy{--z:#f6f3ec;--k:#fffdf8;--m:#22313f;--s:#5f6975;--v:#c0392b;--c:#2256c4;color:var(--m);font:17px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}.hy *{box-sizing:border-box}.hy [hidden]{display:none!important}
+.hy #harfler{display:grid;grid-template-columns:repeat(auto-fill,minmax(46px,1fr));gap:6px;margin-bottom:12px}
+.hy #harfler button{height:52px;padding:4px;background:var(--k);border:1px solid #ddd5c5;border-radius:9px}.hy #harfler button[aria-pressed=true]{background:#dfe9fd;border-color:var(--c);border-width:2px}
+.hy #harfler svg{width:100%;height:100%;display:block}
+.hy #defter{background:var(--k);border:1px solid #ddd5c5;border-radius:12px;position:relative}
+.hy #sahne{display:block;width:100%;height:min(58vh,470px);touch-action:none}
+.hy #ornek{display:none}
+.hy #defter.ornek{display:flex;height:min(62vh,500px);gap:8px;padding:8px}.hy #defter.ornek #sahne{flex:0 0 27%;width:27%;height:100%}
+.hy #defter.ornek #ornek{display:flex;flex:1;min-width:0;flex-direction:column;gap:5px}
+.hy #ornek button{flex:1 1 0;min-height:0;display:flex;align-items:center;gap:10px;padding:4px 8px;text-align:left;font:inherit;color:var(--m);background:#fff;border:1px solid #e6dfd0;border-radius:10px;cursor:pointer;transition:flex-grow .35s,background .2s}
+.hy #ornek .re{height:100%;width:38%;flex:none;display:flex;align-items:center;justify-content:center}.hy #ornek img{max-width:100%;max-height:100%;object-fit:contain;border-radius:6px}
+.hy #ornek .ya{flex:1;min-width:0}.hy #ornek b{display:block;font-size:calc(21px*var(--o,1));line-height:1.3;white-space:nowrap}.hy #ornek b i{font-style:normal;color:var(--v)}.hy #ornek small{display:block;font-size:15px;color:var(--s)}
+.hy #ornek button.simdi{flex-grow:2.6;background:#eaf1fe;border:2px solid var(--c)}.hy #ornek .simdi b{font-size:calc(26px*var(--o,1))}
+.hy [lang=ka]{font-family:"Noto Sans Georgian","Segoe UI","Sylfaen",Roboto,"Helvetica Neue",Arial,sans-serif}
+@media(prefers-reduced-motion:reduce){.hy #ornek button{transition:none}}
+.hy #bilgi{display:flex;flex-wrap:wrap;gap:4px 18px;margin:10px 2px;color:var(--s)}.hy #bilgi b{color:var(--m)}
+.hy .satir{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}.hy .satir button{flex:1 1 130px;min-height:50px;font:inherit;font-weight:600;border-radius:10px;border:1px solid var(--c);background:var(--k);color:var(--c);cursor:pointer}
+.hy .satir button.ana{background:linear-gradient(90deg,#1f41b0,#2f73ea);border-color:transparent;color:#fff}.hy .satir button[aria-pressed=true]{background:#dfe9fd}
+.hy button:focus-visible{outline:3px solid #e0a030;outline-offset:2px}
+.hy #soz{min-height:28px;font-weight:600;margin:8px 2px}.hy #soz.iyi{color:#2e7d4f}.hy #soz.uyari{color:var(--v)}
+@media(max-width:600px){.hy #harfler{display:flex;overflow-x:auto;padding-bottom:6px}.hy #harfler button{flex:0 0 50px}.hy #sahne{height:min(52vh,420px)}}
+.hy #sesuyari{margin:8px 2px;color:var(--v)}

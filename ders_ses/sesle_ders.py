@@ -26,6 +26,7 @@ H={};J=[];gor=set()
 for t,kim,tur in O:
     u,ton=anahtar(t,kim); h=hashlib.md5((d+u+str(ton)).encode()).hexdigest(); H[t+('|'+kim if kim else '')]=h
     if h in gor: continue
+    if d=='en' and ton is None and ' ' not in t.strip() and len(t)>1: gor.add(h); continue   # tek sözcükler en_sozcuk.py ile (Kokoro başa 'a/the' ekliyor)
     gor.add(h)
     if not os.path.exists(K+h+'.mp3') and not os.path.exists(DK+h+'.mp3'): J.append((u,ton,h))
 J=J[PC::2] if len(sys.argv)>4 else J

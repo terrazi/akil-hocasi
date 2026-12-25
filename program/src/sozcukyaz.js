@@ -24,7 +24,7 @@ function SozcukYaz(kok, V) {
     h('h1', {}, kok, 'Sözcük Yaz'); h('p', {}, kok, 'Silik harflerin üzerinden parmağınla geç. Kırmızı noktadan başla, akan okların yönüne git. Süre ilk dokunuşunla başlar.');
     const d = h('div', { class: 'duzey' }, kok);
     Object.keys(DUZEY).forEach(function (k) { const b = h('button', { 'data-d': k }, d); h('b', {}, b, DUZEY[k].ad); h('span', {}, b, DUZEY[k].acik); b.onclick = function () { dz = k; basla(); }; });
-    const s = h('button', { 'aria-pressed': sureli, 'data-is': 'sure' }, h('div', { class: 'satir' }, kok), ''); const yaz = function () { s.textContent = sureli ? '⏱ Süre: açık' : '⏱ Süre: kapalı'; s.setAttribute('aria-pressed', sureli); }; yaz();
+    const s = h('button', { 'aria-pressed': sureli, 'data-is': 'sure' }, h('div', { class: 'satir' }, kok), ''); const yaz = function () { simgeli(s, 'sure', sureli ? 'Süre: açık' : 'Süre: kapalı'); s.setAttribute('aria-pressed', sureli); }; yaz();
     s.onclick = function () { sureli = !sureli; yaz(); };
   }
   function basla(sozler) {
@@ -42,11 +42,11 @@ function SozcukYaz(kok, V) {
     T.def = h('div', { class: 'defter' }, kok); const s = T.svg = g('svg', { class: 'tahta', role: 'img', 'aria-label': 'Yazı alanı' }, T.def);
     T.ileti = h('div', { class: 'ileti', 'aria-live': 'polite' }, kok, 'Kırmızı noktadan başla, okları izle.');
     const a = T.dug = h('div', { class: 'satir dort' }, kok);
-    const dg = function (ad, is, f) { const b = h('button', { 'data-is': is }, a, ad); b.onclick = f; return b; };
-    dg('🔊 Dinle', 'dinle', function () { sozOku(); }); dg('👁 Göster', 'goster', goster); dg('⏭ Geç', 'gec', function () { if (!T.bitti) { sonuc.push({ x: T.x, y: 0 }); ileri(); } }); dg('✕ Bitir', 'cik', giris);
+    const dg = function (sm, ad, is, f) { const b = simgeli(h('button', { 'data-is': is }, a), sm, ad); b.onclick = f; return b; };
+    dg('ses', 'Dinle', 'dinle', function () { sozOku(); }); dg('goz', 'Göster', 'goster', goster); dg('gec', 'Geç', 'gec', function () { if (!T.bitti) { sonuc.push({ x: T.x, y: 0 }); ileri(); } }); dg('kapat', 'Bitir', 'cik', giris);
     /* harfleri yan yana diz */
     let X = 0; T.P = L.map(function (c) { const q = V.harf[c], p = { q: q, x: X, v: q.v.map(function (v) { return v.map(function (n) { return [n[0] + X, n[1]]; }); }) }; X += q.w + 4; return p; }); T.gen = X - 4;
-    [-161, -68, 0, 100].forEach(function (yy, n) { g('line', { x1: -900, x2: X + 900, y1: yy, y2: yy, stroke: n === 2 ? '#c0392b' : '#8fb3c4', 'stroke-width': n === 2 ? 1.4 : 1, 'stroke-dasharray': n === 1 ? '5 4' : 'none' }, s); });
+    [-161, -68, 0, 100].forEach(function (yy, n) { g('line', { x1: -900, x2: X + 900, y1: yy, y2: yy, stroke: n === 2 ? '#c0392b' : '#93b0ea', 'stroke-width': n === 2 ? 1.4 : 1, 'stroke-dasharray': n === 1 ? '5 4' : 'none' }, s); });
     T.kil = g('g', { fill: 'none', 'stroke-linejoin': 'round', stroke: dz === 'zor' ? '#a8a59b' : '#d5d2ca', 'stroke-width': dz === 'zor' ? 2.5 : KAL, 'stroke-dasharray': dz === 'zor' ? '7 6' : 'none' }, s);
     T.P.forEach(function (p) { p.kil = g('g', {}, T.kil); p.v.forEach(function (v) { g('path', { d: yol(v) }, p.kil); }); });
     T.mur = g('g', { fill: 'none', 'stroke-linejoin': 'round', stroke: '#22313f', 'stroke-width': KAL }, s); T.ok = g('g', {}, s); T.uc = g('g', {}, s);
@@ -118,9 +118,9 @@ function SozcukYaz(kok, V) {
   function goster() {
     if (T.bitti || T.goster) return; const k = T; T.goster = 1; T.basili = false; T.uc.textContent = ''; const p = T.P[T.li], c = T.L[T.li]; ilet('Kalemi izle.'); Ses.cal('h:' + c, V.harfSes(c));
     let n = 0; const kal = g('circle', { r: 8, fill: '#c0392b', stroke: '#fff', 'stroke-width': 2 }, T.uc);
-    (function ciz() { const v = p.v[n], e = g('path', { stroke: '#1f6f8b', fill: 'none', 'stroke-width': KAL, 'stroke-linejoin': 'round' }, T.ok); let t0 = 0;
+    (function ciz() { const v = p.v[n], e = g('path', { stroke: '#2256c4', fill: 'none', 'stroke-width': KAL, 'stroke-linejoin': 'round' }, T.ok); let t0 = 0;
       requestAnimationFrame(function f(t) { if (T !== k) return; t0 = t0 || t; const j = Math.min(v.length - 1, Math.floor((t - t0) / 26)); e.setAttribute('d', yol(v.slice(0, j + 1))); kal.setAttribute('cx', v[j][0]); kal.setAttribute('cy', v[j][1]);
-        if (j < v.length - 1) requestAnimationFrame(f); else if (++n < p.v.length) setTimeout(ciz, 450); else setTimeout(function () { if (T !== k) return; T.ok.querySelectorAll('path[stroke="#1f6f8b"]').forEach(function (x) { x.remove(); }); T.goster = 0; T.bos = performance.now(); nokta(); ilet('Şimdi sen yaz.'); }, 500); }); })();
+        if (j < v.length - 1) requestAnimationFrame(f); else if (++n < p.v.length) setTimeout(ciz, 450); else setTimeout(function () { if (T !== k) return; T.ok.querySelectorAll('path[stroke="#2256c4"]').forEach(function (x) { x.remove(); }); T.goster = 0; T.bos = performance.now(); nokta(); ilet('Şimdi sen yaz.'); }, 500); }); })();
   }
   function ileri() { sira++; if (sira < liste.length) tur(); else son(); }
   function son() {

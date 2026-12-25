@@ -1,0 +1,51 @@
+# İngilizce TEK SÖZCÜK sesleri: Kokoro tek sözcükte başa/sona "a, the, here" gibi ses ekliyor (kullanıcı 25.12 15:43). Bunlar Piper ile üretilir, İngilizce tanımayla denetlenir; yalnız sözcüğün kendisi duyulan kayıt seçilir.
+# python3 en_sozcuk.py <liste.json|a1..c2> <dakika> <0|1>
+import sys,os,re,glob,json,hashlib,subprocess,time,numpy as np,soundfile as sf,sherpa_onnx as s
+Y='/home/claude/dil/ders_ses/'; I='/home/claude/dil/indir/'; ne,dk,PC=sys.argv[1],float(sys.argv[2]),int(sys.argv[3]); t0=time.time()
+if ne.endswith('.json'): W=list(json.load(open(ne)))
+else:
+    sys.path.insert(0,Y); from topla import topla
+    W=sorted({t for t,k,_ in topla('en',ne)[0] if k is None and re.fullmatch(r"[A-Za-z]+(['’-][A-Za-z]+)?",t) and len(t)>1})
+w=I+'sherpa-onnx-whisper-base.en/base.en-'; R=s.OfflineRecognizer.from_whisper(encoder=w+'encoder.int8.onnx',decoder=w+'decoder.int8.onnx',tokens=w+'tokens.txt',num_threads=1)
+def duy(x,sr):
+    st=R.create_stream(); st.accept_waveform(sr,np.concatenate([np.zeros(sr//4),x/max(1e-6,abs(x).max())*.7,np.zeros(sr//2)]).astype('float32')); R.decode_stream(st); return st.result.text.strip()
+def piper(ad):
+    d=I+ad+'/'; o=glob.glob(d+'*.onnx')[0]; return s.OfflineTts(s.OfflineTtsConfig(model=s.OfflineTtsModelConfig(vits=s.OfflineTtsVitsModelConfig(model=o,tokens=d+'tokens.txt',data_dir=d+'espeak-ng-data',noise_scale=.4,noise_scale_w=.5),num_threads=1)))
+M=[piper('vits-piper-en_GB-cori-high'),None]
+nrm=lambda t:re.sub("[^a-z0-9 ]",'',t.lower().replace("’","").replace("'",'')).strip()
+ESI=dict(eight='ate 8',two='to too 2',four='for 4',one='won 1',red='read',blue='blew',nose='knows',key='quay',bee='be b',eye='i aye',five='5',six='6',seven='7',ten='10',nine='9',three='3',theatre='theater',colour='color',jeans='genes',horse='hoarse',whale='wail',bear='bare',plane='plain',sea='see c',see='sea c',hi='high',our='hour',hour='our',know='no',no='know',wear='where',where='wear',son='sun',sun='son',right='write',write='right',meet='meat',meat='meet',their='there',there='their',buy='by bye',by='buy bye',new='knew',hear='here',here='hear',week='weak',tea='t',you='u',are='r',why='y',grey='gray',favourite='favorite',centre='center',cheque='check',tyre='tire',mum='mom',pyjamas='pajamas',eleven='11',twelve='12',twenty='20',hundred='100',tail='tale',flour='flower',flower='flour',break_='brake')
+def uz(a,b):
+    d=list(range(len(b)+1))
+    for i,c in enumerate(a,1):
+        o,d[0]=d[0],i
+        for j,e in enumerate(b,1): o,d[j]=d[j],min(d[j]+1,d[j-1]+1,o+(c!=e))
+    return d[-1]
+def puan(t,h):
+    a=nrm(t).replace(' ',''); b=nrm(h)
+    if b.replace(' ','')==a or b in ESI.get(t.lower(),'').split(): return 0
+    return uz(a,b.replace(' ',''))/len(a)+.5*(len(b.split())-1 if b else 1)     # fazladan sözcük ağır cezalı
+def kirp(x,sr):   # baştaki ve sondaki boşluğu at
+    k=sr//100; e=np.array([np.sqrt(np.mean(x[i:i+k]**2)) for i in range(0,len(x)-k,k)]); v=np.where(e>.02*e.max())[0]; a=max(0,v[0]*k-int(.03*sr)); b=min(len(x),(v[-1]+1)*k+int(.06*sr)); return x[a:b]
+def isle(x,sr,hedef):   # son dosyaya giden işleme; dönen ses, dosyadan yeniden okunmuş hâlidir
+    x=kirp(x,sr); f='/tmp/es_%d.wav'%PC; sf.write(f,x/abs(x).max()*.85,sr); subprocess.run(['ffmpeg','-v','error','-y','-i',f,'-af','highpass=f=70,adelay=40,apad=pad_dur=0.1,loudnorm=I=-18:TP=-2:LRA=7','-ar','24000','-ac','1','-b:a','48k',hedef],check=True)
+    return np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',hedef,'-ar','16000','-ac','1','-f','f32le','-'],capture_output=True).stdout,'float32')
+RF=Y+f'rapor_en_sozcuk_{PC}.json'; RAP=json.load(open(RF)) if os.path.exists(RF) else {}
+HEP={}; [HEP.update(json.load(open(f))) for f in glob.glob(Y+'rapor_en_sozcuk_*.json')]
+W=[t for t in W if t not in HEP][PC::2]; HZ=(.85,.8,.92,.75,.88,.82,.95,.78)
+for n,t in enumerate(W):
+    if time.time()-t0>dk*60: break
+    en=(9,None,0,'')
+    for k in range(14):
+        m=0 if k<8 else 1
+        if m and M[1] is None: M[1]=piper('vits-piper-en_US-lessac-high')
+        a=M[m].generate((t if k%2==0 else t.capitalize())+('.' if k%3!=2 else '!'),speed=HZ[k%8]); x=np.array(a.samples)
+        if len(x)<800: continue
+        h=duy(x,a.sample_rate); p=puan(t,h)+(.05 if m else 0)
+        if p<=.05:   # iki kez: ham kayıt ve son dosya
+            h2=duy(isle(x,a.sample_rate,'/tmp/es_%d.mp3'%PC),16000); p=max(p,puan(t,h2)+(.05 if m else 0)); h=h2 if p>.05 else h
+        if p<en[0]: en=(p,x,a.sample_rate,h,m)
+        if p<=.05: break
+    if en[1] is None: continue
+    u=t if t[-1] in '.!?' else t+'.'; hs=hashlib.md5(('en'+u+'None').encode()).hexdigest(); isle(en[1],en[2],Y+'ses/'+hs+'.mp3')
+    RAP[t]=[round(en[0],2),en[3],en[4]]; json.dump(RAP,open(RF,'w'),ensure_ascii=False)
+print(ne,'yapılan',len(RAP),'kalan',max(0,len(W)-n-1) if W else 0,'temiz',sum(v[0]<=.05 for v in RAP.values()),'sorunlu',{t:v[1] for t,v in RAP.items() if v[0]>.05})

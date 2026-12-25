@@ -11,5 +11,5 @@ def resim(a):
 for q in O.values():
     for w,t,a in q: RE.setdefault(a,None) or RE.__setitem__(a,RE[a] or resim(a)); OS[w]=OS.get(w) or b(open(ses(w),'rb').read())
 s=open('sablon.html',encoding='utf8').read()
-for k,v in dict(SESJS=open('../program/src/ses.js',encoding='utf8').read(),HARF=J(H),SES=J(S),ORNEK=J(O),RESIM=J(RE),ORNEKSES=J(OS)).items(): assert s.count('__'+k+'__')==1,k; s=s.replace('__'+k+'__',v)
+for k,v in dict(CSS=open('../program/src/harfyaz.css',encoding='utf8').read(),HYJS=open('../program/src/harfyaz.js',encoding='utf8').read(),SESJS=open('../program/src/ses.js',encoding='utf8').read()+open('../program/src/simge_ses.js',encoding='utf8').read()+open('../program/src/simge.js',encoding='utf8').read(),HARF=J(H),SES=J(S),ORNEK=J(O),RESIM=J(RE),ORNEKSES=J(OS)).items(): assert s.count('__'+k+'__')==1,k; s=s.replace('__'+k+'__',v)
 open('Harf yazılışı deneme.html','w',encoding='utf8').write(s); print('dosya',round(len(s)/1e6,1),'MB','resim',len(RE),'sözcük sesi',len(OS))
