@@ -83,3 +83,4 @@ DERS A2 8-9. üniteler yazıldı (25.12 03:33): dil başına A2 9/20 ünite, 522
 DERS A2 10-11. üniteler + A2 Ara sınav 2 yazıldı (25.12 03:39): dil başına A2 11/20 ünite, 638 ders + 50 sınav sorusu; HATA 0. Gürcüce უნდა + geçişli fiilde yapan kişi -მ/-მა alır. Sırada A2 12-13.
 DERS A2 12-13. üniteler yazıldı (25.12 03:45): dil başına A2 13/20 ünite, 754 ders sorusu; HATA 0. Şiirler özgün; en'de Wordsworth'ten yalnız ilk dize (1807). Sırada A2 14-15 + Ara sınav 3 (11-15).
 DERS A2 14-15. üniteler + A2 Ara sınav 3 yazıldı (25.12 03:51): dil başına A2 15/20 ünite, 870 ders + 75 sınav sorusu; HATA 0. Tamada içecek anmadan anlatıldı. Sırada A2 16-17.
+DERS A2 16-17. üniteler yazıldı (25.12 03:58): dil başına A2 17/20 ünite, 986 ders + 75 sınav sorusu; HATA 0. Tarihî bilgiler web'den doğrulandı. Sırada A2 18-19.

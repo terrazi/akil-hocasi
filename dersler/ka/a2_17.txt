@@ -1,0 +1,182 @@
+# ünite|A2|17|{სცენაზე}|Sanat ve sahne
+
+@ 1|Sözcük|Sinema ve tiyatro
+resim: kesif/sa-tiyatro
+soz: თეატრი = tiyatro|foto/1f3ad
+soz: კინო = sinema|foto/1f3ac
+soz: ფილმი = film
+soz: სპექტაკლი = oyun (tiyatroda)
+soz: სცენა = sahne
+soz: მსახიობი = oyuncu
+soz: რეჟისორი = yönetmen
+soz: მაყურებელი = seyirci
+soz: როლი = rol
+soz: ფარდა = perde
+soz: ტაში = alkış
+orn: მაყურებელმა ტაში დაუკრა. = Seyirci alkışladı.
+orn: მსახიობი სცენაზე დგას. = Oyuncu sahnede duruyor.
+anlat: {მაყურებელი} ile {უყურებს} (bakıyor, izliyor) akrabadır: seyirci, izleyendir!
+[dene]
+resim|foto/1f3ad|{თეატრი}|{მუზეუმი};{ბანკი};{სკოლა}|Tiyatro {თეატრი} demektir.
+dinle|{მსახიობი}|oyuncu|seyirci;yönetmen;perde|{მსახიობი} oyuncu demektir.
+sec|Filmi kim yönetir?|{რეჟისორი}|{მაყურებელი};{მძღოლი};{გიდი}|Yönetmen.
+[test]
+sec|{სპექტაკლი} nerede oynanır?|{თეატრში}|{აფთიაქში};{ბაზარში};{მატარებელში}|Tiyatro oyunu.
+sec|Oyun bitince seyirci ne yapar?|{ტაში დაუკრა}|{როლი დაწერა};{ფარდა იყიდა};{სცენა გააკეთა}|Alkışladı.
+sirala|“Oyuncu sahnede duruyor.”|{მსახიობი სცენაზე დგას.}|{სცენა}|{-ზე} üstünde demektir.
+sec|{ფარდა} ne demektir?|perde|alkış;sahne;bilet|Oyun başlarken açılır.
+esle|Eşleştir.|{მაყურებელი}=seyirci;{როლი}=rol;{ტაში}=alkış;{სცენა}=sahne||Tiyatro sözcükleri.
+
+@ 2|Dil Bilgisi|{ვფიქრობ, რომ} Bence…
+soz: ვფიქრობ, რომ ... = … diye düşünüyorum
+soz: ჩემი აზრით = bence, benim düşünceme göre
+soz: მგონი = sanırım
+soz: მომეწონა = hoşuma gitti
+soz: გეთანხმები = sana katılıyorum
+soz: არ გეთანხმები = sana katılmıyorum
+orn: ვფიქრობ, რომ ეს ფილმი საინტერესოა. = Bence bu film ilginç.
+orn: ჩემი აზრით, წიგნი უკეთესია. = Bence kitap daha iyi.
+orn: მგონი, წვიმს. = Sanırım yağmur yağıyor.
+anlat: {რომ} Türkçedeki “ki”ye benzer: düşünüyorum ki… Önüne her zaman virgül konur.
+anlat: “Ben de” demenin iki yolu vardır. Olumlu cümleye {მეც!}, olumsuz cümleye {არც მე!}
+kon: ანა: მე ეს სიმღერა მომწონს. = Ben bu şarkıyı beğeniyorum.
+kon: გია: მეც! = Ben de!
+kon: ანა: მე ხმაური არ მიყვარს. = Ben gürültüyü sevmem.
+kon: გია: არც მე! = Ben de!
+soz: ხმაური = gürültü
+[dene]
+sec|Boşluğa ne gelir? {ვფიქრობ, ___ ის მართალია.}|{რომ}|{თუ};{ან};{ვიდრე}|{ვფიქრობ, რომ} düşünüyorum ki.
+sec|{მე არ მომწონს.} cümlesine “Ben de” nasıl denir?|{არც მე!}|{მეც!};{მე კი!};{არა შენ!}|Olumsuza {არც მე}.
+dinle|{არ გეთანხმები.}|Sana katılmıyorum.|Seni anlamıyorum.;Sana katılıyorum.;Seni tanımıyorum.|{არ} olumsuz yapar.
+[test]
+sec|{ჩემი აზრით} ne demektir?|bence|sence;onun evi;benim adım|{აზრი} düşünce demektir.
+sec|Hangisi en az emin olduğunu gösterir?|{მგონი, ხვალ მოვა.}|{ხვალ მოვა.};{აუცილებლად მოვა.};{ის უკვე მოვიდა.}|{მგონი} sanırım.
+sirala|“Bence film ilginç.”|{ვფიქრობ, რომ ფილმი საინტერესოა.}|{თუ}|Önce {ვფიქრობ, რომ}.
+sec|{მე მიყვარს თეატრი.} cümlesine “Ben de” nasıl denir?|{მეც!}|{არც მე!};{არავინ!};{არასოდეს!}|Olumluya {მეც}.
+sec|{გეთანხმები} ne zaman söylenir?|aynı düşünceyi paylaşınca|vedalaşırken;özür dilerken;yemek isterken|Sana katılıyorum.
+
+@ 3|Konuşma|Film nasıldı?
+resim: kesif/sa-sinema
+soz: როგორ მოგეწონა? = Nasıl buldun? Hoşuna gitti mi?
+soz: ბრწყინვალე = harika, parlak
+soz: მოსაწყენი = sıkıcı
+soz: პოპკორნი = patlamış mısır
+soz: გეძინა = uyuyordun
+soz: მაძინებს = beni uyutuyor
+kon: სალომე: როგორ მოგეწონა ფილმი? = Filmi nasıl buldun?
+kon: ნიკა: ჩემი აზრით, ძალიან მოსაწყენი იყო. = Bence çok sıkıcıydı.
+kon: სალომე: არ გეთანხმები! ვფიქრობ, რომ მსახიობები ბრწყინვალე იყვნენ. = Katılmıyorum! Bence oyuncular harikaydı.
+kon: ნიკა: რომელი მსახიობები? = Hangi oyuncular?
+kon: სალომე: ნიკა! შენ ხომ გეძინა! = Nika! Sen uyuyordun ya!
+kon: ნიკა: სწორედ ამიტომ! კარგი ფილმი არ მაძინებს. = Tam da bu yüzden! İyi film beni uyutmaz.
+kon: სალომე: და პოპკორნი? = Ya patlamış mısır?
+kon: ნიკა: პოპკორნი ბრწყინვალე იყო. = Patlamış mısır harikaydı.
+soz: სწორედ ამიტომ = tam da bu yüzden
+[dene]
+sec|Nika film sırasında ne yapıyordu?|uyuyordu|ağlıyordu;gülüyordu;telefonla konuşuyordu|{შენ ხომ გეძინა!}
+sec|Nikaʼya göre ne harikaydı?|{პოპკორნი}|{ფილმი};{მსახიობები};{მუსიკა}|{პოპკორნი ბრწყინვალე იყო.}
+dinle|{როგორ მოგეწონა?}|Nasıl buldun?|Nereye gittin?;Nasıl gideriz?;Kim beğendi?|Görüş sorar.
+[test]
+sec|{მოსაწყენი} sözcüğünün karşıtı hangisidir?|{საინტერესო}|{გრძელი};{ძველი};{ცუდი}|Sıkıcı ve ilginç.
+sec|Salomeʼnin görüşü nedir?|Oyuncular çok iyiydi.|Film çok uzundu.;Salon soğuktu.;Müzik kötüydü.|{მსახიობები ბრწყინვალე იყვნენ}
+sirala|“Bence film çok sıkıcıydı.”|{ჩემი აზრით, ფილმი ძალიან მოსაწყენი იყო.}|{მოსაწყენია}|Geçmiş: {იყო}.
+sec|{მსახიობები ... იყვნენ} Neden {იყო} değil?|Kişiler çoğul olduğu için.|Film eski olduğu için.;Soru olduğu için.;Kadın oldukları için.|Canlı çoğulla fiil de çoğul.
+sec|Sinemada en çok hangisi yenir?|{პოპკორნი}|{ხინკალი};{ნაყინი};{სუპი}|Patlamış mısır.
+
+@ 4|Okuma|Film tanıtımı: Son Otobüs
+resim: foto/1f3ac
+soz: კომედია = komedi
+soz: მთავარი გმირი = başkahraman
+soz: სიზმარი = düş, rüya
+soz: ითხოვს = istiyor, rica ediyor
+soz: განსაკუთრებით = özellikle
+soz: დასასრული = son, bitiş
+soz: ქულა = puan
+oku: „ბოლო ავტობუსი“ ახალი კომედიაა. = “Son Otobüs” yeni bir komedi.
+oku: მთავარი გმირი, გია, ავტობუსის მძღოლია. = Başkahraman Gia bir otobüs sürücüsü.
+oku: ერთ ღამეს მის ავტობუსში თხა ამოდის და ბილეთს ითხოვს. = Bir gece otobüsüne bir keçi biniyor ve bilet istiyor.
+oku: გია ფიქრობს, რომ სიზმარს ხედავს. = Gia düş gördüğünü sanıyor.
+oku: მაგრამ თხა ყოველ ღამეს მოდის, და ისინი მეგობრები ხდებიან. = Ama keçi her gece geliyor ve arkadaş oluyorlar.
+oku: მსახიობები კარგად თამაშობენ, განსაკუთრებით თხა. = Oyuncular iyi oynuyor, özellikle keçi.
+oku: ჩემი აზრით, დასასრული ცოტა გრძელია, მაგრამ ბევრს იცინებთ. = Bence sonu biraz uzun, ama çok güleceksiniz.
+oku: ათიდან რვა ქულა! = On üzerinden sekiz puan!
+soz: ხდებიან = oluyorlar
+anlat: Film tanıtımının iskeleti: 1) adı ve türü 2) kahraman ve konu 3) görüşün: iyi yanı, zayıf yanı 4) puan. Dikkat: Sonunu söyleme!
+anlat: Şimdi sen yaz: Sevdiğin bir filmi altı cümleyle tanıt. {ჩემი აზრით} ve {ვფიქრობ, რომ} kullan.
+[dene]
+sec|Gia kimdir?|{მძღოლი}|{ექიმი};{რეჟისორი};{მზარეული}|{ავტობუსის მძღოლია}
+sec|Otobüse kim bindi?|{თხა}|{ძაღლი};{მეფე};{კატა}|{თხა ამოდის და ბილეთს ითხოვს}
+dinle|{ათიდან რვა ქულა}|on üzerinden sekiz puan|sekizden on puan;on sekiz puan;seksen puan|{ათიდან} on üzerinden.
+[test]
+sec|Yazara göre filmin zayıf yanı ne?|sonunun uzunluğu|oyuncular;müzik;keçi|{დასასრული ცოტა გრძელია}
+sec|Gia ilk gece ne sandı?|düş gördüğünü|geç kaldığını;hasta olduğunu;yolu şaşırdığını|{სიზმარს ხედავს}
+sirala|“Gia düş gördüğünü sanıyor.”|{გია ფიქრობს, რომ სიზმარს ხედავს.}|{თუ}|{ფიქრობს, რომ} + cümle.
+sec|Film tanıtımında ne yapılmaz?|sonu söylenmez|konu anlatılmaz;görüş yazılmaz;tür belirtilmez|Sürprizi bozma!
+sec|{განსაკუთრებით თხა} neden komik?|En iyi oyuncu keçi.|Keçi kızgın.;Keçi bilet satıyor.;Keçi yok.|{განსაკუთრებით} özellikle.
+
+@ 5|Dinleme|Gişede
+resim: foto/1f3ab
+soz: სალარო = gişe, kasa
+soz: რიგი = sıra
+soz: ადგილი = yer
+soz: იწყება = başlıyor
+soz: თავდება = bitiyor
+kon: ქალი: გამარჯობა! ორი ბილეთი მინდა, თუ შეიძლება. = Merhaba! İki bilet istiyorum lütfen.
+kon: მოლარე: რომელ რიგში? = Hangi sırada?
+kon: ქალი: პირველ რიგში. ბაბუა ცუდად ხედავს. = İlk sırada. Dede iyi görmüyor.
+kon: მოლარე: ოცდაათი ლარი. სპექტაკლი შვიდ საათზე იწყება. = Otuz lari. Oyun saat yedide başlıyor.
+kon: ქალი: როდის თავდება? = Ne zaman bitiyor?
+kon: მოლარე: ათ საათზე. = Saat onda.
+kon: ბაბუა: სამი საათი?! მაშინ ბალიშიც მინდა! = Üç saat mi?! O zaman yastık da istiyorum!
+soz: მოლარე = gişe görevlisi
+soz: ბალიში = yastık
+[dene]
+sec|Kaç bilet aldılar?|{ორი}|{სამი};{ათი};{ერთი}|{ორი ბილეთი}
+sec|Oyun ne zaman başlıyor?|{შვიდ საათზე}|{ათ საათზე};{სამ საათზე};{ოცდაათ საათზე}|{შვიდ საათზე იწყება}
+dinle|{როდის თავდება?}|Ne zaman bitiyor?|Ne zaman başlıyor?;Nerede bitiyor?;Kim bitiriyor?|{თავდება} bitiyor demektir.
+[test]
+sec|Neden ilk sırayı istediler?|Dede iyi görmüyor.|İlk sıra ucuz.;Başka yer yok.;Dede uzun boylu.|{ბაბუა ცუდად ხედავს.}
+sec|{იწყება} sözcüğünün karşıtı hangisidir?|{თავდება}|{ხედავს};{მოდის};{თამაშობს}|Başlıyor ve bitiyor.
+sirala|“Oyun yedide başlıyor.”|{სპექტაკლი შვიდ საათზე იწყება.}|{შვიდი}|{-ზე} önünde sayı {ი} yitirir.
+sec|Dede neden yastık istiyor?|Oyun üç saat sürüyor.|Hasta.;Perde kapalı.;Bilet pahalı.|{სამი საათი?!}
+resim|foto/1f3ab|{ბილეთი}|{ბალიში};{ფარდა};{წიგნი}|Bilet {ბილეთი} demektir.
+
+@ 6|Kültür|{რუსთაველის თეატრი}
+resim: foto/1f3ad
+soz: გამზირი = cadde, bulvar
+soz: შენობა = yapı, bina
+soz: გაიხსნა = açıldı
+soz: დადგა = sahneledi; koydu
+soz: მსოფლიო = dünya
+oku: რუსთაველის თეატრი თბილისში, რუსთაველის გამზირზეა. = Rustaveli Tiyatrosu Tiflisʼte, Rustaveli Caddesiʼndedir.
+oku: მისი ლამაზი შენობა ათას ცხრაას ერთ წელს გაიხსნა. = Güzel yapısı 1901 yılında açıldı.
+oku: ათას ცხრაას ოცდაერთი წლიდან თეატრი შოთა რუსთაველის სახელს ატარებს. = 1921ʼden beri tiyatro Şota Rustaveliʼnin adını taşır.
+oku: რეჟისორმა რობერტ სტურუამ აქ „რიჩარდ მესამე“ დადგა. = Yönetmen Robert Sturua burada “Üçüncü Richard”ı sahneledi.
+oku: ეს სპექტაკლი მთელმა მსოფლიომ გაიცნო. = Bu oyunu bütün dünya tanıdı.
+soz: ატარებს = taşıyor
+soz: გაიცნო = tanıdı
+kultur: Robert Sturuaʼnın iki ünlü sahnelemesi Brechtʼin “Kafkas Tebeşir Dairesi” (1975) ve Shakespeareʼin “III. Richard” (1979) oyunlarıdır. Londraʼda ve Edinburghʼda Gürcüce oynanan Shakespeare büyük ilgi gördü.
+anlat: Tiyatro görgüsü: Zamanında gel, telefonunu kapat, konuşma, oyunun sonunda alkışla.
+orn: სპექტაკლის დროს ტელეფონი გამორთეთ! = Oyun sırasında telefonu kapatın!
+[dene]
+sec|Tiyatro hangi kenttedir?|{თბილისში}|{ბათუმში};{ქუთაისში};{თელავში}|{თბილისში, რუსთაველის გამზირზეა}
+sec|Tiyatro kimin adını taşır?|{შოთა რუსთაველის}|{აკაკი წერეთლის};{თამარ მეფის};{რობერტ სტურუას}|Şair Rustaveliʼnin.
+dinle|{ტელეფონი გამორთეთ!}|Telefonu kapatın!|Telefonu verin!;Telefon çalıyor!;Telefonu alın!|{გამორთეთ} kapatın.
+[test]
+sec|Yapı hangi yıl açıldı?|1901|1801;1921;1979|{ათას ცხრაას ერთ წელს}
+sec|{რეჟისორმა ... დადგა} Neden {-მა}?|Geçmişte işi yapan kişi olduğu için.|Çoğul olduğu için.;Soru olduğu için.;Yer bildirdiği için.|Geçişli geçmiş: yapan {-მა} alır.
+sirala|“Tiyatro Rustaveli Caddesiʼndedir.”|{თეატრი რუსთაველის გამზირზეა.}|{გამზირი}|{-ზეა} “-dedir” demektir.
+sec|Robert Sturua kimdir?|yönetmen|şair;kral;ressam|{რეჟისორი}
+sec|Tiyatroda hangisi doğru davranıştır?|Oyunun sonunda alkışlamak.|Telefonla konuşmak.;Geç gelmek.;Sahneye çıkmak.|Tiyatro görgüsü.
+
+@@ünite testi
+sec|Boşluğa ne gelir? {ვფიქრობ, ___ თეატრი საინტერესოა.}|{რომ}|{როცა};{თუ};{სანამ}|Düşünüyorum ki.
+sec|{მე ეს არ მიყვარს.} sözüne “Ben de” nasıl denir?|{არც მე!}|{მეც!};{შენც!};{ისიც!}|Olumsuz cümleye {არც მე}.
+dinle|{ჩემი აზრით, კარგი იყო.}|Bence iyiydi.|Sence iyi miydi?;Benimki iyi.;Bence kötüydü.|{ჩემი აზრით} bence.
+sirala|“Seyirci çok alkışladı.”|{მაყურებელმა დიდი ტაში დაუკრა.}|{მაყურებელი}|Geçmişte yapan {-მა} alır.
+sec|{მოსაწყენი ფილმი} nasıldır?|sıkıcı|komik;kısa;yeni|Uykun gelir!
+resim|foto/1f3ac|{კინო}|{თეატრი};{მუზეუმი};{ბაზარი}|Sinema {კინო} demektir.
+sec|{სპექტაკლი რვა საათზე თავდება.} Saat sekizde ne olur?|Oyun biter.|Oyun başlar.;Gişe açılır.;Dede gelir.|{თავდება} bitiyor.
+dinle|{გეთანხმები.}|Sana katılıyorum.|Seni bekliyorum.;Sana soruyorum.;Sana katılmıyorum.|Aynı düşüncedeyim.
+esle|Eşleştir.|{რეჟისორი}=yönetmen;{შენობა}=yapı;{ადგილი}=yer;{ქულა}=puan||Ünitenin sözcükleri.
+yaz|“Sahne” sözcüğünü Gürcüce yaz.|{სცენა}||{ს ც ე ნ ა}

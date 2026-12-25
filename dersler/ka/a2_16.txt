@@ -1,0 +1,166 @@
+# ünite|A2|16|{ისტორიის გმირები}|Tarihten kişiler
+
+@ 1|Sözcük|Yıllar ve yüzyıllar
+resim: foto/1f4c5
+soz: წელი = yıl
+soz: საუკუნე = yüzyıl
+soz: ისტორია = tarih|foto/1f4dc
+soz: მეფე = kral, hükümdar|foto/1f451
+soz: დედოფალი = kraliçe
+soz: დაიბადა = doğdu
+soz: გარდაიცვალა = öldü, vefat etti
+soz: ცნობილი = ünlü
+orn: საუკუნე ასი წელია. = Yüzyıl yüz yıldır.
+orn: ახლა ოცდამეერთე საუკუნეა. = Şimdi yirmi birinci yüzyıldayız.
+orn: მეთორმეტე საუკუნეში = on ikinci yüzyılda
+anlat: Yılı söylerken sayı sıra ile okunur, en sona {წელს} gelir. 1950 yılında: {ათას ცხრაას ორმოცდაათ წელს}. Parçala: {ათას} bin, {ცხრაას} dokuz yüz, {ორმოცდაათ} elli.
+anlat: {წელს} tek başına “bu yıl” demektir. Önüne sayı gelirse “… yılında” olur.
+[dene]
+sec|{საუკუნე} kaç yıldır?|{ასი}|{ათი};{ათასი};{ოცი}|{საუკუნე ასი წელია.}
+dinle|{ათას ცხრაას ორმოცდაათ წელს}|1950 yılında|1915 yılında;1850 yılında;1940 yılında|{ორმოცდაათ} elli demektir.
+resim|foto/1f451|{მეფე}|{ექიმი};{მძღოლი};{მზარეული}|Kral {მეფე} demektir.
+[test]
+sec|{დაიბადა} sözcüğünün karşıtı hangisidir?|{გარდაიცვალა}|{გაიღვიძა};{წავიდა};{დაიწყო}|Doğdu ve vefat etti.
+sec|Şimdi hangi yüzyıldayız?|{ოცდამეერთე}|{მეოცე};{მეთორმეტე};{მეათე}|Yirmi birinci yüzyıl.
+sirala|“On ikinci yüzyılda doğdu.”|{ის მეთორმეტე საუკუნეში დაიბადა.}|{საუკუნე}|{-ში} “-de” demektir.
+sec|{ცნობილი} ne demektir?|ünlü|eski;güçlü;zengin|{ცნობილი მწერალი} ünlü yazar.
+esle|Eşleştir.|{ისტორია}=tarih;{დედოფალი}=kraliçe;{წელი}=yıl;{საუკუნე}=yüzyıl||Zaman sözcükleri.
+
+@ 2|Dil Bilgisi|{იყო} idi, {გახდა} oldu
+anlat: {იყო} bir durumu anlatır: “idi”. {გახდა} bir değişimi anlatır: “oldu, haline geldi”.
+orn: ბაბუა ექიმი იყო. = Dedem doktordu.
+orn: ლუკა ექიმი გახდა. = Luka doktor oldu.
+soz: გავხდი = oldum
+soz: გახდი = oldun
+soz: გახდა = oldu
+soz: გავხდები = olacağım
+soz: მინდა გავხდე = olmak istiyorum
+orn: მინდა მომღერალი გავხდე. = Şarkıcı olmak istiyorum.
+anlat: Dikkat: {გახდა} ile yapan kişi ek almaz! {ნინო მასწავლებელი გახდა.} {ნინომ} denmez.
+anlat: Yaşam öyküsünde sürüp giden işler {-ობდა} ile anlatılır: {ცხოვრობდა} yaşıyordu, {სწავლობდა} okuyordu, {მუშაობდა} çalışıyordu.
+[dene]
+sec|“Ana doktor oldu.” hangisidir?|{ანა ექიმი გახდა.}|{ანა ექიმი იყო.};{ანამ ექიმი გახდა.};{ანა ექიმს გახდა.}|{გახდა} ile yapan ek almaz.
+sec|Boşluğa ne gelir? {მინდა მფრინავი ___.} (olmak)|{გავხდე}|{გახდა};{ვიყავი};{გახდი}|{მინდა გავხდე} olmak istiyorum.
+dinle|{ბებია მასწავლებელი იყო.}|Ninem öğretmendi.|Ninem öğretmen olacak.;Ninem öğretmen oldu.;Ninem öğretmeni gördü.|{იყო} idi demektir.
+[test]
+sec|{გახდა} neyi anlatır?|değişimi|yeri;zamanı;sahipliği|Önce değildi, sonra oldu.
+sec|Boşluğa ne gelir? {ის ბათუმში ___.} (yaşıyordu)|{ცხოვრობდა}|{ცხოვრობს};{იცხოვრებს};{ვცხოვრობ}|Süren geçmiş {-ობდა}.
+sirala|“Şarkıcı olmak istiyorum.”|{მინდა მომღერალი გავხდე.}|{გახდა}|{გავხდე} istek biçimidir.
+sec|{მალე ექიმი გავხდები.} Konuşan kişi şimdi doktor mu?|Hayır, olacak.|Evet, doktor.;Eskiden doktordu.;Doktora gidiyor.|{გავხდები} olacağım.
+esle|Eşleştir.|{გავხდი}=oldum;{გახდა}=oldu;{მუშაობდა}=çalışıyordu;{სწავლობდა}=okuyordu||Geçmiş biçimler.
+
+@ 3|Konuşma|Müzede
+resim: kesif/sa-muze
+soz: მუზეუმი = müze
+soz: გიდი = rehber
+soz: ცოლი = eş, karı
+soz: მეფობდა = hüküm sürüyordu
+soz: დაახლოებით = yaklaşık
+kon: გიდი: ეს თამარ მეფეა. = Bu, Hükümdar Tamar.
+kon: ბიჭი: მაგრამ ის ქალია! რატომ მეფე? = Ama o bir kadın! Niye kral?
+kon: გიდი: დედოფალი მეფის ცოლია. თამარი კი თვითონ მეფობდა. = Kraliçe, kralın eşidir. Tamar ise kendisi hüküm sürüyordu.
+kon: ბიჭი: რამდენი წლის არის? = Kaç yaşında?
+kon: გიდი: დაახლოებით რვაას სამოცი წლის. = Yaklaşık sekiz yüz altmış.
+kon: ბიჭი: ვაიმე! ძალიან ახალგაზრდაა სურათზე! = Vay canına! Resimde çok genç!
+kon: გიდი: აქ ყველა ახალგაზრდაა. მხოლოდ მე ვბერდები. = Burada herkes genç. Yalnız ben yaşlanıyorum.
+soz: ვბერდები = yaşlanıyorum
+[dene]
+sec|Çocuk neye şaşırdı?|Bir kadına kral denmesine.|Müzenin kapalı olmasına.;Resmin küçüklüğüne.;Rehberin yaşına.|{მაგრამ ის ქალია!}
+sec|Müzede kim yaşlanıyor?|{გიდი}|{ბიჭი};{თამარი};{დედოფალი}|{მხოლოდ მე ვბერდები.}
+dinle|{თვითონ მეფობდა}|kendisi hüküm sürüyordu|kendisi kralı gördü;kralın eşiydi;krala yazdı|{თვითონ} kendisi demektir.
+[test]
+sec|Rehbere göre {დედოფალი} kimdir?|kralın eşi|kralın kızı;kralın annesi;kralın öğretmeni|{მეფის ცოლი}
+sec|{დაახლოებით} ne demektir?|yaklaşık|tam olarak;yalnız;hemen|Yaşı kesin değil.
+sirala|“Tamar Gürcistanʼda kendisi hüküm sürüyordu.”|{თამარი თვითონ მეფობდა საქართველოში.}|{მეფე}|{საქართველოში} Gürcistanʼda.
+sec|{მეფობდა} hangi sözcükten gelir?|{მეფე}|{მე};{მამა};{მეზობელი}|Hükümdar → hüküm sürüyordu.
+resim|kesif/sa-muze|{მუზეუმი}|{აფთიაქი};{სკოლა};{ბაზარი}|Müze {მუზეუმი} demektir.
+
+@ 4|Okuma|{თამარ მეფე}
+resim: foto/1f451
+soz: ვაჟი = oğul
+soz: მმართველი = yönetici
+soz: ძლიერი = güçlü
+soz: ტაძარი = tapınak, büyük kilise
+soz: აშენდა = inşa edildi
+soz: დაიწერა = yazıldı
+oku: თამარის მამა მეფე გიორგი მესამე იყო. მას ვაჟი არ ჰყავდა. = Tamarʼın babası Kral Üçüncü Giorgiʼydi. Oğlu yoktu.
+oku: ათას ას ოთხმოცდაოთხ წელს თამარი ქვეყნის მმართველი გახდა. = 1184 yılında Tamar ülkenin yöneticisi oldu.
+oku: ის საქართველოს პირველი ქალი მეფე იყო. ზოგს ეს არ მოეწონა. = Gürcistanʼın ilk kadın hükümdarıydı. Bu, kimilerinin hoşuna gitmedi.
+oku: მაგრამ თამარი ძლიერი და ჭკვიანი იყო. = Ama Tamar güçlü ve akıllıydı.
+oku: მის დროს ლამაზი წიგნები დაიწერა და დიდი ტაძრები აშენდა. = Onun zamanında güzel kitaplar yazıldı ve büyük tapınaklar yapıldı.
+oku: თამარს ორი შვილი ჰყავდა: გიორგი და რუსუდანი. ორივე მეფე გახდა. = Tamarʼın iki çocuğu vardı: Giorgi ve Rusudan. İkisi de hükümdar oldu.
+soz: ორივე = ikisi de
+kultur: Tamar 1184ʼten 1213ʼe kadar hüküm sürdü. Ortaçağ kaynakları ona “kraliçe” değil, {მეფე} der. Bu döneme Gürcistanʼın “Altın Çağı” denir. Vardziaʼdaki kaya manastırında Tamarʼın o dönemden kalma bir duvar resmi vardır.
+[dene]
+sec|Tamarʼın babası kimdi?|{გიორგი მესამე}|{შოთა რუსთაველი};{აკაკი};{ლუკა}|{თამარის მამა მეფე გიორგი მესამე იყო.}
+sec|Tamarʼın kaç çocuğu vardı?|{ორი}|{ერთი};{სამი};{ხუთი}|{ორი შვილი ჰყავდა}
+dinle|{პირველი ქალი მეფე}|ilk kadın hükümdar|son kral;birinci kralın eşi;genç kraliçe|{პირველი} ilk, {ქალი} kadın.
+[test]
+sec|{ათას ას ოთხმოცდაოთხი} kaçtır?|1184|1148;1284;1804|{ოთხმოცდაოთხი} 84.
+sec|{ზოგს ეს არ მოეწონა.} ne demektir?|Bu, kimilerinin hoşuna gitmedi.|Herkes çok sevindi.;Bunu kimse bilmiyordu.;Bu, hiç olmadı.|{მოეწონა} hoşuna gitti.
+sirala|“Tamar güçlü ve akıllıydı.”|{თამარი ძლიერი და ჭკვიანი იყო.}|{გახდა}|Durum: {იყო}.
+sec|Tamarʼın çocukları sonra ne oldu?|hükümdar|şair;doktor;rehber|{ორივე მეფე გახდა.}
+sec|Onun zamanına ne ad verilir?|Altın Çağ|Buz Çağı;Taş Devri;Sessiz Yüzyıl|Kültür notuna bak.
+
+@ 5|Yazma|Yaşam öyküsü yaz
+soz: ბიოგრაფია = yaşam öyküsü
+soz: უნივერსიტეტი = üniversite
+soz: პენსიაზეა = emeklidir
+soz: ამოწმებს = denetliyor
+oku: ბებიაჩემი, ნანა, ათას ცხრაას ორმოცდაათ წელს თელავში დაიბადა. = Ninem Nana, 1950 yılında Telaviʼde doğdu.
+oku: სკოლაში მას მათემატიკა ძალიან უყვარდა. = Okulda matematiği çok seviyordu.
+oku: მერე თბილისში სწავლობდა და მასწავლებელი გახდა. = Sonra Tiflisʼte okudu ve öğretmen oldu.
+oku: ის ორმოცი წელი მუშაობდა სკოლაში. = Okulda kırk yıl çalıştı.
+oku: ახლა პენსიაზეა, მაგრამ მეზობლის ბავშვებს ისევ ამოწმებს. = Şimdi emekli, ama komşunun çocuklarını hâlâ denetliyor.
+oku: როცა მას ხედავენ, ბავშვები გარბიან! = Onu görünce çocuklar kaçıyor!
+soz: გარბიან = kaçıyorlar
+anlat: Yaşam öyküsünün iskeleti: 1) {დაიბადა} ne zaman, nerede 2) {უყვარდა} neyi severdi 3) {სწავლობდა} nerede okudu 4) {გახდა} ne oldu 5) {ახლა} şimdi.
+anlat: Şimdi sen yaz: Ailenden bir büyüğe sorular sor ve onun yaşam öyküsünü beş cümleyle yaz.
+[dene]
+sec|Nana nerede doğdu?|{თელავში}|{თბილისში};{ბათუმში};{ქუთაისში}|{თელავში დაიბადა}
+sec|Nana kaç yıl çalıştı?|{ორმოცი}|{ოთხი};{თოთხმეტი};{ოცი}|{ორმოცი წელი}
+dinle|{მასწავლებელი გახდა.}|Öğretmen oldu.|Öğretmeni sevdi.;Öğretmendi.;Öğretmen olmak ister.|{გახდა} oldu demektir.
+[test]
+sec|Çocuklar neden kaçıyor?|Nana ödevlerini denetliyor.|Nana hızlı koşuyor.;Yağmur yağıyor.;Köpekten korkuyorlar.|{ისევ ამოწმებს}
+sec|Yaşam öyküsü genellikle hangi bilgiyle başlar?|doğum yeri ve zamanı|en sevilen renk;bugünkü hava;adres|{დაიბადა}
+sirala|“Matematiği çok seviyordu.”|{მას მათემატიკა ძალიან უყვარდა.}|{უყვარს}|Seven kişi {-ს} alır: {მას}.
+sec|{პენსიაზეა} kim için söylenir?|emekli biri|öğrenci;yeni doğan;turist|Artık çalışmıyor.
+sec|{უყვარს} sözcüğünün geçmişi hangisidir?|{უყვარდა}|{უყვარხარ};{მიყვარს};{უყვართ}|Seviyor → seviyordu.
+
+@ 6|Edebiyat|{ქართლის ცხოვრება}
+resim: foto/1f4dc
+soz: ცხოვრება = yaşam
+soz: ავტორი = yazar
+soz: მემატიანე = tarih yazıcısı, vakanüvis
+soz: ომი = savaş
+soz: გაიგო = duydu, öğrendi
+oku: „ქართლის ცხოვრება“ ძველი ისტორიული წიგნია. = “Kartlis Tshovreba” eski bir tarih kitabıdır.
+oku: ამ წიგნს ბევრი ავტორი ჰყავს. ისინი სხვადასხვა საუკუნეში ცხოვრობდნენ. = Bu kitabın birçok yazarı vardır. Onlar farklı yüzyıllarda yaşamıştır.
+oku: მემატიანე წერდა იმას, რაც ნახა ან გაიგო. = Tarih yazıcısı gördüğünü ya da duyduğunu yazardı.
+oku: მეფეები, ქალაქები, ომები – ყველაფერი ამ წიგნშია. = Krallar, kentler, savaşlar: Hepsi bu kitaptadır.
+oku: თამარ მეფის ამბავიც აქ წერია. = Kraliçe Tamarʼın öyküsü de burada yazılıdır.
+kultur: Adı sözcüğü sözcüğüne “Kartliʼnin yaşamı” demektir. Kartli, Tiflisʼi çevreleyen tarihsel bölgedir. Metinler ortaçağ boyunca eklene eklene büyümüş, 18. yüzyılın başında Altıncı Vahtangʼın topladığı bilginler tarafından yeniden düzenlenmiştir.
+anlat: Tarihçi gibi düşün: “Gördüm” ile “duydum” aynı şey değildir. Eski bir metin okurken sor: Yazan kişi orada mıydı?
+anlat: Şimdi sen yaz: Bugünün tarih yazıcısı ol! Sınıfında bugün olanları üç cümleyle, yüzyıllar sonra okunacakmış gibi yaz. {ამ დღეს ...} diye başla.
+[dene]
+sec|{ცხოვრება} ne demektir?|yaşam|savaş;kitap;kent|{ვცხოვრობ} yaşıyorum ile akraba.
+sec|Bu kitabın kaç yazarı var?|{ბევრი}|{ერთი};{ორი};{არავინ}|{ბევრი ავტორი ჰყავს}
+dinle|{ძველი ისტორიული წიგნი}|eski bir tarih kitabı|yeni bir masal kitabı;eski bir okul;tarih öğretmeni|{ისტორიული} tarihsel demektir.
+[test]
+sec|{მემატიანე} ne yapar?|olayları yazar|resim çizer;ülkeyi yönetir;şarkı söyler|Tarih yazıcısı.
+sec|{ქართლის ცხოვრება} sözcüğü sözcüğüne nedir?|Kartliʼnin yaşamı|Kartliʼnin kapısı;Gürcünün evi;Kralın kızı|{-ის} “-nin” demektir.
+sirala|“Tamarʼın öyküsü burada yazılı.”|{თამარის ამბავი აქ წერია.}|{წერს}|{წერია} yazılı, {წერს} yazıyor.
+sec|Bir tarihçi hangi soruyu sormalı?|Yazan kişi orada mıydı?|Kitap kaç gram?;Kapağı ne renk?;Yazarın boyu kaç?|Gördüm ile duydum farklıdır.
+esle|Eşleştir.|{ავტორი}=yazar;{ომი}=savaş;{ცხოვრება}=yaşam;{ისტორიული}=tarihsel||Tarih kitabı.
+
+@@ünite testi
+sec|“Öğretmen oldu.” hangisidir?|{მასწავლებელი გახდა.}|{მასწავლებელი იყო.};{მასწავლებელი არის.};{მასწავლებელს ხედავს.}|Değişim: {გახდა}.
+sec|{მეოცე საუკუნე} hangisidir?|20. yüzyıl|12. yüzyıl;2. yüzyıl;21. yüzyıl|{მეოცე} yirminci.
+dinle|{სად დაიბადა?}|Nerede doğdu?|Nerede yaşıyor?;Ne zaman öldü?;Nereye gitti?|{დაიბადა} doğdu demektir.
+sirala|“Dedem köyde yaşıyordu.”|{ბაბუა სოფელში ცხოვრობდა.}|{ცხოვრობს}|Süren geçmiş.
+sec|Tamarʼa kaynaklarda ne denir?|{მეფე}|{ცოლი};{გიდი};{ვაჟი}|Kendisi hüküm sürüyordu.
+sec|{ვაჟი} ne demektir?|oğul|kız;eş;kral|Kız çocuk {ქალიშვილი}.
+dinle|{მინდა ექიმი გავხდე.}|Doktor olmak istiyorum.|Doktora gitmek istiyorum.;Doktordum.;Doktoru istiyorum.|{გავხდე} olayım.
+sec|{ათას ცხრაას წელს} hangi yıldır?|1900|1090;9000;1009|{ცხრაას} dokuz yüz.
+esle|Eşleştir.|{ძლიერი}=güçlü;{ცნობილი}=ünlü;{მუზეუმი}=müze;{ბიოგრაფია}=yaşam öyküsü||Ünitenin sözcükleri.
+yaz|“Yüzyıl” sözcüğünü Gürcüce yaz.|{საუკუნე}||{ს ა უ კ უ ნ ე}
