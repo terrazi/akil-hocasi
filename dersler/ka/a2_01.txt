@@ -1,0 +1,182 @@
+# ünite|A2|01|{ჩემი ცხოვრება}|Hayatım
+
+@ 1|Konuşma|Ne iş yapıyorsun?
+resim: kesif/is-ofis
+soz: ცხოვრება = hayat, yaşam
+soz: პროფესია = meslek
+soz: ვმუშაობ = çalışıyorum
+soz: ინჟინერი = mühendis
+soz: მძღოლი = şoför
+soz: მზარეული = aşçı|kesif/is-asci
+soz: გამყიდველი = satıcı
+soz: ექთანი = hemşire
+soz: მშენებელი = inşaat işçisi, inşaatçı|kesif/is-insaat
+soz: პენსიონერი = emekli
+anlat: Meslek söylerken {ვარ} yeterlidir: {მზარეული ვარ}. İş yeri için {-ში} kullanılır: {ბანკში ვმუშაობ}.
+kon: ეკა: სად მუშაობთ, ბატონო გია? = Nerede çalışıyorsunuz Gia Bey?
+kon: გია: რესტორანში ვმუშაობ. მზარეული ვარ. = Restoranda çalışıyorum. Aşçıyım.
+kon: ეკა: რა კარგია! სახლშიც თქვენ ამზადებთ საჭმელს? = Ne güzel! Evde de yemeği siz mi hazırlıyorsunuz?
+kon: გია: არა! სახლში ჩემი ცოლი ამზადებს. = Hayır! Evde eşim hazırlıyor.
+kon: ეკა: მართლა? და თქვენი ცოლი რა პროფესიისაა? = Sahi mi? Eşinizin mesleği ne?
+kon: გია: ისიც მზარეულია. უფრო კარგი! = O da aşçı. Benden iyi!
+soz: ბატონო = bey (seslenirken)
+soz: საჭმელი = yemek
+soz: ამზადებს = hazırlıyor
+soz: მართლა? = sahi mi?
+[dene]
+sec|Gia nerede çalışıyor?|{რესტორანში}|{ბანკში};{სკოლაში};{საავადმყოფოში}|{რესტორანში ვმუშაობ.}
+resim|kesif/is-insaat|{მშენებელი}|{მძღოლი};{ექთანი};{გამყიდველი}|İnşaatta çalışan kişi {მშენებელი}.
+dinle|{ინჟინერი ვარ.}|Mühendisim.|Şoförüm.;Hemşireyim.;Emekliyim.|{ინჟინერი} mühendis demektir.
+[test]
+sec|{პროფესია} ne demektir?|meslek|yaşam;iş yeri;yemek|{პროფესია} meslek demektir.
+sec|Dükkânda kim çalışır?|{გამყიდველი}|{ექთანი};{მშენებელი};{მძღოლი}|Satıcı dükkânda çalışır.
+sirala|“Ben hastanede çalışıyorum.”|{მე საავადმყოფოში ვმუშაობ.}|{მუშაობს}|{ვ-} beni gösterir.
+sec|Giaʼnın şakası ne anlatıyor?|Eşi ondan iyi aşçı.|Evde yemek yok.;Restoran kapalı.;Eşi yemek sevmiyor.|{უფრო კარგი!}
+dinle|{მართლა?}|Sahi mi?|Ne zaman?;Nerede?;Neden?|Şaşırınca söylenir.
+
+@ 2|Dil Bilgisi|Altı kişi: ben, sen, o, biz, siz, onlar
+anlat: A1ʼde fiilleri tek tek gördün. Şimdi bütün kişiler tek tabloda. Düzen hep aynıdır:
+soz: მე ვმუშაობ = ben çalışıyorum
+soz: შენ მუშაობ = sen çalışıyorsun
+soz: ის მუშაობს = o çalışıyor
+soz: ჩვენ ვმუშაობთ = biz çalışıyoruz
+soz: თქვენ მუშაობთ = siz çalışıyorsunuz
+soz: ისინი მუშაობენ = onlar çalışıyorlar
+anlat: Üç işaret yeter: baştaki {ვ-} (ben, biz), sondaki {-თ} (biz, siz), “onlar” için {-ენ}.
+orn: ისინი თბილისში ცხოვრობენ. = Onlar Tiflisʼte yaşıyorlar.
+orn: ბავშვები წერილს წერენ. = Çocuklar mektup yazıyorlar.
+orn: სტუდენტები ბევრს კითხულობენ. = Öğrenciler çok okuyor.
+anlat: “O”dan “onlar”a geçmek kolaydır: {-ს} gider, çoğu fiilde {-ენ} gelir: {წერს → წერენ, ცხოვრობს → ცხოვრობენ}.
+[dene]
+sec|“Biz çalışıyoruz.” hangisidir?|{ჩვენ ვმუშაობთ.}|{ჩვენ მუშაობენ.};{ჩვენ მუშაობთ.};{ჩვენ ვმუშაობ.}|“Biz” hem {ვ-} hem {-თ} alır.
+sec|{ცხოვრობს} fiilinin “onlar” biçimi hangisidir?|{ცხოვრობენ}|{ცხოვრობთ};{ვცხოვრობთ};{ცხოვრობსენ}|{-ს} gider, {-ენ} gelir.
+dinle|{სად ცხოვრობთ?}|Nerede yaşıyorsunuz?|Nerede yaşıyorlar?;Nerede yaşıyoruz?;Nerede yaşıyorsun?|{-თ} var, {ვ-} yok: siz.
+[test]
+sec|Boşluğa ne gelir? {ჩემი მშობლები ბანკში ___.}|{მუშაობენ}|{მუშაობს};{ვმუშაობთ};{მუშაობთ}|Anne baba “onlar”dır.
+sec|Boşluğa ne gelir? {თქვენ სად ___?}|{მუშაობთ}|{მუშაობენ};{ვმუშაობ};{მუშაობს}|“Siz” yalnız {-თ} alır.
+sirala|“Çocuklar mektup yazıyorlar.”|{ბავშვები წერილს წერენ.}|{წერს}|“Onlar” için {-ენ}.
+sec|{ვწერთ} kimi gösterir?|bizi|beni;sizi;onları|{ვ-} ve {-თ} birlikte “biz” eder.
+esle|Eşleştir.|{ვცხოვრობ}=yaşıyorum;{ცხოვრობს}=yaşıyor;{ვცხოვრობთ}=yaşıyoruz;{ცხოვრობენ}=yaşıyorlar||Dört kişi.
+
+@ 3|Dil Bilgisi|Ne sıklıkta?
+soz: ყოველთვის = her zaman
+soz: ხშირად = sık sık
+soz: ჩვეულებრივ = genellikle
+soz: ზოგჯერ = bazen
+soz: იშვიათად = seyrek, nadiren
+soz: არასოდეს = asla, hiçbir zaman
+soz: კვირაში ერთხელ = haftada bir kez
+soz: ხოლმე = (alışkanlık bildiren sözcük)
+orn: ყოველთვის ადრე ვდგები. = Her zaman erken kalkarım.
+orn: არასოდეს ვსვამ ყავას. = Asla kahve içmem.
+orn: ზოგჯერ კინოში მივდივარ ხოლმე. = Bazen sinemaya giderim.
+anlat: Gürcücede şimdiki ve geniş zaman aynıdır: {ვწერ} hem “yazıyorum” hem “yazarım” demektir. {ხოლმე} eklenince “hep yaptığım bir şey” anlamı kesinleşir.
+anlat: {ხოლმე} fiilden hemen sonra gelir ve hiç değişmez.
+[dene]
+sec|{ხშირად} sözcüğünün karşıtı hangisidir?|{იშვიათად}|{ყოველთვის};{ჩვეულებრივ};{მართლა}|Sık sık ve seyrek.
+dinle|{არასოდეს}|asla|bazen;her zaman;sık sık|{არასოდეს} hiçbir zaman demektir.
+sec|{მივდივარ ხოლმე} neyi anlatır?|alışkanlığı|şu anı;dünü;yarını|{ხოლმე} alışkanlık bildirir.
+[test]
+sec|En sık olandan en seyreğe doğru sıra hangisidir?|{ყოველთვის – ხშირად – ზოგჯერ}|{ზოგჯერ – ყოველთვის – ხშირად};{იშვიათად – ხშირად – ყოველთვის};{ხშირად – ყოველთვის – არასოდეს}|Her zaman, sık sık, bazen.
+sirala|“Her zaman erken kalkarım.”|{ყოველთვის ადრე ვდგები.}|{არასოდეს}|{ადრე} erken demektir.
+sec|{კვირაში ერთხელ} ne demektir?|haftada bir kez|yılda bir kez;her pazar;bir hafta önce|{ერთხელ} bir kez demektir.
+sec|“Asla kahve içmem.” hangisidir?|{არასოდეს ვსვამ ყავას.}|{ხშირად ვსვამ ყავას.};{ყოველთვის ყავა ვარ.};{ზოგჯერ ყავა მინდა.}|{არასოდეს} asla demektir.
+dinle|{ზოგჯერ გვიან მოდის ხოლმე.}|Bazen geç gelir.|Her zaman geç gelir.;Bazen geç gelirim.;Asla geç gelmez.|{მოდის} o gelir demektir.
+
+@ 4|Dinleme|Taksici Zaza ile söyleşi
+resim: kesif/ul-taksi
+soz: ჟურნალისტი = gazeteci
+soz: მგზავრი = yolcu
+soz: რთული = zor
+soz: მარტივი = kolay, basit
+soz: ამბავი = haber, öykü
+kon: ჟურნალისტი: ბატონო ზაზა, რამდენი წელია, რაც მუშაობთ? = Zaza Bey, kaç yıldır çalışıyorsunuz?
+kon: ზაზა: ოცი წელია ტაქსის მძღოლი ვარ. = Yirmi yıldır taksi şoförüyüm.
+kon: ჟურნალისტი: ეს რთული სამუშაოა? = Bu zor bir iş mi?
+kon: ზაზა: ზოგჯერ. ღამით ხშირად ვმუშაობ. = Bazen. Geceleri sık sık çalışırım.
+kon: ჟურნალისტი: და რა მოგწონთ? = Peki neyini beğeniyorsunuz?
+kon: ზაზა: მგზავრები საინტერესო ამბებს ჰყვებიან. = Yolcular ilginç öyküler anlatıyor.
+kon: ჟურნალისტი: ყველაზე სასაცილო ამბავი? = En komik öykü?
+kon: ზაზა: ერთმა კაცმა თქვა: „ამ მანქანას გაჰყევით!“ ეს მისი ცოლის მანქანა იყო. ცოლს ტელეფონი დარჩა სახლში! = Bir adam “Şu arabayı izleyin!” dedi. Eşinin arabasıymış. Eşi telefonunu evde unutmuş!
+soz: სამუშაო = iş
+soz: ჰყვებიან = anlatıyorlar
+soz: დარჩა = kaldı
+[dene]
+sec|Zaza kaç yıldır çalışıyor?|{ოცი}|{ორი};{თორმეტი};{ათი}|{ოცი წელია}
+sec|Zaza işinin neyini seviyor?|yolcuların öykülerini|geceleri;arabasını;parasını|{საინტერესო ამბებს ჰყვებიან.}
+dinle|{რთული სამუშაო}|zor iş|kolay iş;yeni iş;gece işi|{რთული} zor demektir.
+[test]
+sec|{რთული} sözcüğünün karşıtı hangisidir?|{მარტივი}|{საინტერესო};{ძველი};{სასაცილო}|Zor ve kolay.
+sec|Adam neden o arabayı izletti?|Eşine telefonunu vermek için.|Hırsız kovaladığı için.;Yarış yaptığı için.;Yolu bilmediği için.|{ტელეფონი დარჩა სახლში!}
+sirala|“Bu zor bir iştir.”|{ეს რთული სამუშაო არის.}|{მარტივი}|{სამუშაო} iş demektir.
+dinle|{ღამით ხშირად ვმუშაობ.}|Geceleri sık sık çalışırım.|Geceleri hiç çalışmam.;Gündüzleri çalışırım.;Bazen gece çalışır.|{ღამით} geceleyin demektir.
+sec|{ოცი წელია} ne demektir?|yirmi yıldır|yirmi yaşında;yirmi yıl sonra;yirminci yıl|{წელია} yıldır demektir.
+
+@ 5|Okuma|Dağda bir öğretmen
+resim: kesif/ok-sinif
+soz: მოსწავლე = öğrenci
+soz: მარტო = yalnız, tek başına
+soz: ხმამაღლა = yüksek sesle
+soz: იღვიძებს = uyanıyor
+oku: მარიამი მასწავლებელია. ის მთის სოფელში ცხოვრობს და მუშაობს. = Mariam öğretmen. Bir dağ köyünde yaşıyor ve çalışıyor.
+oku: სოფელში მხოლოდ ოცი კაცი ცხოვრობს. = Köyde yalnız yirmi kişi yaşıyor.
+oku: მარიამი ყოველთვის ექვს საათზე იღვიძებს. = Mariam her zaman saat altıda uyanıyor.
+oku: სკოლაში ფეხით მიდის. ზამთარში ხშირად თოვს. = Okula yürüyerek gidiyor. Kışın sık sık kar yağıyor.
+oku: სკოლაში მხოლოდ ერთი მოსწავლეა: პატარა გიორგი. = Okulda yalnız bir öğrenci var: küçük Giorgi.
+oku: გიორგი ამბობს: „მე ყოველთვის პირველი ვარ კლასში!“ = Giorgi “Sınıfta her zaman birinciyim!” diyor.
+oku: მარიამი იცინის: „დიახ, და ზოგჯერ უკანასკნელიც!“ = Mariam gülüyor: “Evet, bazen de sonuncu!”
+soz: უკანასკნელი = sonuncu
+soz: კაცი = adam; kişi (sayarken)
+kultur: Gürcistanʼın dağ köylerinde öğrencisi çok az olan okullar vardır. Kışın kar yolları kapattığında bazı köylere ulaşmak zorlaşır.
+anlat: Şimdi sen yaz: Bir gününü anlat. {ყოველთვის, ზოგჯერ, არასოდეს} sözcüklerini kullanarak beş cümle kur.
+[dene]
+sec|Mariamʼın mesleği ne?|{მასწავლებელი}|{ექიმი};{მძღოლი};{მზარეული}|{მარიამი მასწავლებელია.}
+sec|Okulda kaç öğrenci var?|{ერთი}|{ოცი};{ექვსი};{ათი}|{მხოლოდ ერთი მოსწავლეა}
+sec|Giorgi neden hem birinci hem sonuncu?|Sınıfta tek öğrenci o.|Çok çalışkan ama tembel.;Öğretmen karıştırıyor.;İki okula gidiyor.|Tek kişilik sınıf!
+[test]
+sec|Mariam okula nasıl gidiyor?|yürüyerek|otobüsle;taksiyle;atla|{ფეხით მიდის.}
+sec|Köyde kaç kişi yaşıyor?|20|1;6;200|{ოცი კაცი}
+sirala|“Kışın sık sık kar yağar.”|{ზამთარში ხშირად თოვს.}|{იშვიათად}|{ხშირად} sık sık demektir.
+dinle|{ყოველთვის პირველი ვარ.}|Her zaman birinciyim.|Bazen birinciyim.;Asla birinci değilim.;Her zaman sonuncuyum.|{ყოველთვის} her zaman demektir.
+sec|{მხოლოდ} ne demektir?|yalnız, yalnızca|birlikte;belki;hâlâ|{მხოლოდ ერთი} yalnızca bir.
+
+@ 6|Kültür|Soyadının öyküsü
+soz: გვარი = soyadı
+soz: შვილი = çocuk, evlat
+soz: ნიშნავს = ... demek, anlamına geliyor
+soz: დასავლეთი = batı
+soz: აღმოსავლეთი = doğu
+anlat: A1ʼde {-შვილი} ve {-ძე} eklerini görmüştün. İkisi de “-in çocuğu, oğlu” demektir. {-შვილი} daha çok doğuda, {-ძე} daha çok batıda yaygındır.
+orn: ბერიძე, მაისურაძე = -ძე ile biten soyadları
+orn: გიორგაშვილი, კაპანაძე = biri doğu, biri batı türünde
+orn: გელოვანი = -ანი: çoğu kez Svaneti soyadı
+orn: შენგელია, ჭანტურია = -ია: çoğu kez Samegrelo soyadı
+kultur: Gürcüler tanışınca çoğu zaman soyadından kişinin ailesinin nereden geldiğini tahmin eder. Mesleklerden doğan soyadları da vardır: {მჭედლიშვილი}, “demircinin çocuğu” ({მჭედელი} demirci).
+kon: ლუკა: შენი გვარი რას ნიშნავს? = Senin soyadın ne anlama geliyor?
+kon: ნინო: მჭედლიშვილი. ჩემი დიდი ბაბუა მჭედელი იყო. = Mçedlişvili. Büyük dedem demirciymiş.
+kon: ლუკა: და მამა? = Ya baban?
+kon: ნინო: მამა პროგრამისტია. ის კომპიუტერებს აკეთებს! = Babam programcı. O da bilgisayarları onarıyor!
+soz: მჭედელი = demirci
+soz: პროგრამისტი = programcı
+[dene]
+sec|{-ძე} ve {-შვილი} ne anlatır?|-in çocuğu|-in evi;-in işi;-in köyü|İkisi de “oğlu, çocuğu” demektir.
+sec|{მჭედელი} kimdir?|demirci|öğretmen;çoban;programcı|{მჭედლიშვილი} demircinin çocuğu.
+sec|{-ია} ile biten soyadları çoğu kez hangi bölgedendir?|Samegrelo|Kaheti;Tuşeti;Svaneti|Örnek: {შენგელია}.
+[test]
+sec|{გვარი} ne demektir?|soyadı|ad;meslek;bölge|{გვარი} soyadı demektir.
+sec|Hangi soyadı “-in çocuğu” anlamını taşımaz?|{გელოვანი}|{ბერიძე};{გიორგაშვილი};{მაისურაძე}|{-ანი} başka bir ektir.
+sec|Ninoʼnun babasının mesleği ne?|{პროგრამისტი}|{მჭედელი};{მძღოლი};{ექიმი}|{მამა პროგრამისტია.}
+sirala|“Bu sözcük ne anlama geliyor?”|{ეს სიტყვა რას ნიშნავს?}|{ვინ}|Yeni sözcük öğrenirken çok işine yarar!
+dinle|{დასავლეთი}|batı|doğu;kuzey;güney|{დასავლეთი} batı, {აღმოსავლეთი} doğu.
+
+@@ünite testi
+sec|Boşluğa ne gelir? {ჩემი ძმები სოფელში ___.}|{ცხოვრობენ}|{ცხოვრობს};{ვცხოვრობთ};{ცხოვრობთ}|Erkek kardeşler “onlar”dır.
+sec|{ვწერთ} ne demektir?|yazıyoruz|yazıyorum;yazıyorlar;yazıyorsunuz|{ვ-} ve {-თ} birlikte.
+dinle|{სად მუშაობთ?}|Nerede çalışıyorsunuz?|Nerede çalışıyorlar?;Nerede yaşıyorsunuz?;Ne zaman çalışıyorsun?|{მუშაობთ} siz çalışıyorsunuz.
+resim|kesif/is-asci|{მზარეული}|{ინჟინერი};{მშენებელი};{მძღოლი}|Aşçı {მზარეული} demektir.
+sec|{ჩვეულებრივ} ne demektir?|genellikle|asla;seyrek;birden|{ჩვეულებრივ} genellikle demektir.
+sirala|“Bazen geç kalkarım.”|{ზოგჯერ გვიან ვდგები.}|{ადრე}|{გვიან} geç demektir.
+sec|{ხოლმე} nerede durur?|fiilden hemen sonra|cümlenin başında;adın önünde;yalnız soruda|{მივდივარ ხოლმე}
+dinle|{ეს რას ნიშნავს?}|Bu ne anlama geliyor?|Bu ne kadar?;Bunu kim yazdı?;Bu nerede?|{ნიშნავს} anlamına geliyor.
+esle|Eşleştir.|{ექთანი}=hemşire;{გამყიდველი}=satıcı;{პენსიონერი}=emekli;{მძღოლი}=şoför||Meslekler.
+yaz|“Meslek” sözcüğünü Gürcüce yaz.|{პროფესია}||{პ რ ო ფ ე ს ი ა}
