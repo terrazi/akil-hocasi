@@ -86,3 +86,4 @@ DERS A2 14-15. üniteler + A2 Ara sınav 3 yazıldı (25.12 03:51): dil başına
 DERS A2 16-17. üniteler yazıldı (25.12 03:58): dil başına A2 17/20 ünite, 986 ders + 75 sınav sorusu; HATA 0. Tarihî bilgiler web'den doğrulandı. Sırada A2 18-19.
 DERS A2 18-19. üniteler yazıldı (25.12 04:05): dil başına A2 19/20 ünite, 1.102 ders + 75 sınav sorusu; HATA 0. Alıntılar: Suliko'dan 1 dize (1895), Kaplan Postlu'dan 1 dize, Lear limeriği (1846); öteki şiirler özgün. Sırada A2 20 + A2 bitirme sınavı.
 DERS A2 TAMAM (25.12 04:10): dil başına 20 ünite, 120 ders, 1.160 ders sorusu + 3 ara sınav (75) + bitirme (40) = 1.275; HATA 0. Sırada B1 planları (ka/plan_B1.md, en/plan_B1.md), bölüm müfredatı alanlarıyla.
+B1 PLANLARI yazıldı (25.12 04:13): dersler/ka/plan_B1.md, en/plan_B1.md; 20'şer ünite; örnek: Ardahan GDE müfredatı ve İDE bölümleri. Eserler ünite yazılırken ayrıca doğrulanacak. Sırada B1 1-2.
