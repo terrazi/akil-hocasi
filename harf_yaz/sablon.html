@@ -20,25 +20,28 @@ button:focus-visible{outline:3px solid #e0a030;outline-offset:2px}
 <div id="soz" aria-live="polite"></div>
 <div class="satir"><button id="izle" class="ana">▶ İzle</button><button id="yavas" aria-pressed="false">Yavaş</button><button id="ses">🔊 Sesi dinle</button><button id="tekrar" aria-pressed="false">🔁 Sesi tekrarla: kapalı</button></div>
 <div class="satir"><button id="yaz">Sen yaz (izli)</button><button id="ezber">Ezberden yaz</button></div>
-<div id="bilgi"></div></main>
+<div id="sesuyari" hidden style="margin:8px 2px;color:#c0392b">Ses çalınamadı. Dosyayı indirip tarayıcıda açın.</div><div id="bilgi"></div></main>
 <script>
+__SESJS__
 const H=__HARF__,S=__SES__,L=Object.keys(H),$=q=>document.querySelector(q),NS='http://www.w3.org/2000/svg';
 const AD=Object.fromEntries('ანი ბანი განი დონი ენი ვინი ზენი თანი ინი კანი ლასი მანი ნარი ონი პარი ჟანი რაე სანი ტარი უნი ფარი ქანი ღანი ყარი შინი ჩინი ცანი ძილი წილი ჭარი ხანი ჯანი ჰაე'.split(' ').map((a,i)=>[L[i],a]));
 const UST='ბზმნპრსშჩძწხჰ',ALT='გდევკლჟტუფღყც',IKI='ქჭჯ';
 const yer=h=>IKI.includes(h)?'üst + orta + alt':UST.includes(h)?'üst + orta':ALT.includes(h)?'orta + alt':'yalnız orta';
-let h=L[0],kip='izle',yavas=false,raf=0,kacis=0,calan=null,D=null;
+let h=L[0],kip='izle',yavas=false,raf=0,kacis=0,D=null;
 const el=(t,o,p)=>{const e=document.createElementNS(NS,t);for(const k in o)e.setAttribute(k,o[k]);p&&p.append(e);return e};
 const yol=v=>'M'+v.map(p=>p.join(' ')).join('L');
-function cal(){try{calan&&calan.pause();calan=new Audio('data:audio/mpeg;base64,'+S[h]);const p=calan.play();p&&p.catch(()=>{});return new Promise(r=>{calan.onended=r;setTimeout(r,1500)})}catch(e){return Promise.resolve()}}
+async function cal(){const x=h,ok=await Ses.cal(x,S[x]);if(!ok&&x==h)$('#sesuyari').hidden=false;else if(ok)$('#sesuyari').hidden=true}
+// harf: eşit kalınlıkta, uçları düz kesik (Arial tarzı)
+const KAL=13;function harf(q,renk,p){const g=el('g',{fill:'none',stroke:renk,'stroke-width':KAL,'stroke-linejoin':'round'},p);q.v.forEach(v=>el('path',{d:yol(v)},g))}
 function soz(t,c=''){$('#soz').textContent=t;$('#soz').className=c}
 function kur(silik=true){
   cancelAnimationFrame(raf);const s=$('#sahne');s.textContent='';const q=H[h],G=Math.max(230,q.w+90),x0=(G-q.w)/2;s.setAttribute('viewBox',`0 -182 ${G} 300`);
   const i=yer(h),bant=(a,b)=>el('rect',{x:0,y:a,width:G,height:b-a,fill:'#eaf3f7'},s);
   if(i.includes('üst'))bant(-161,-68);bant(-68,0);if(i.includes('alt'))bant(0,100);
   [-161,-68,0,100].forEach((y,n)=>el('line',{x1:0,x2:G,y1:y,y2:y,stroke:n==2?'#c0392b':'#8fb3c4','stroke-width':n==2?1.4:1,'stroke-dasharray':n==1?'5 4':'none'},s));
-  const g=el('g',{transform:`translate(${x0} 0)`},s),df=el('defs',{},g);el('path',{d:q.d,'clip-rule':'evenodd'},el('clipPath',{id:'kes'},df));
-  if(silik)el('path',{d:q.d,fill:'#d5d2ca','fill-rule':'evenodd'},g);
-  const cz=el('g',{'clip-path':silik?'url(#kes)':'none',fill:'none',stroke:'#22313f','stroke-width':silik?26:11,'stroke-linecap':'round','stroke-linejoin':'round'},g),ust=el('g',{},g);
+  const g=el('g',{transform:`translate(${x0} 0)`},s);
+  if(silik)harf(q,'#d5d2ca',g);
+  const cz=el('g',{fill:'none',stroke:'#22313f','stroke-width':KAL,'stroke-linejoin':'round'},g),ust=el('g',{},g);
   D={g,cz,ust,silik,q};return D}
 function isaret(n){ // başlangıç noktası, numara, yön oku
   D.ust.textContent='';const v=D.q.v[n],k=Math.min(v.length-1,9),a=v[0],o=v[Math.min(4,v.length-1)],b=v[k],dx=b[0]-o[0],dy=b[1]-o[1],u=Math.hypot(dx,dy)||1,ac=Math.atan2(dy,dx)*180/Math.PI;
@@ -71,10 +74,10 @@ $('#sahne').addEventListener('pointermove',e=>{if(!D||!D.basili)return;const v=D
     if(eu<=t){if(en>D.i){D.i=en;ciz()}}else if(eu>t*2){D.basili=false;D.hata++;soz('Çizgiden çıktın. Kırmızı noktadan devam et.','uyari');gosterKal();return}
     if(D.i>=v.length-2){D.i=v.length-1;ciz();D.basili=false;D.yol=null;D.n++;D.i=0;
       if(D.n<D.q.v.length){soz((D.n+1)+'. çizgiye geç.');if(kip=='yaz')isaret(D.n)}
-      else{D.ust.textContent='';kip='bitti';D.surer=false;soz(D.hata?'Oldu! Bir kez daha dene, daha da güzel olur.':'Çok güzel, tam doğru yazdın!','iyi');el('path',{d:D.q.d,fill:'#2e7d4f','fill-rule':'evenodd',opacity:.9},D.g);sonSes()}return}}});
+      else{D.ust.textContent='';kip='bitti';D.surer=false;soz(D.hata?'Oldu! Bir kez daha dene, daha da güzel olur.':'Çok güzel, tam doğru yazdın!','iyi');harf(D.q,'#2e7d4f',D.g);sonSes()}return}}});
 const birak=()=>{if(D&&D.basili){D.basili=false;soz('Kırmızı noktadan devam et.');gosterKal()}};$('#sahne').addEventListener('pointerup',birak);$('#sahne').addEventListener('pointercancel',birak);
 function dugme(){$('#yaz').setAttribute('aria-pressed',kip=='yaz');$('#ezber').setAttribute('aria-pressed',kip=='ezber')}
 function sec(x,oto){dur();h=x;document.querySelector(`[data-h="${x}"]`).scrollIntoView({block:"nearest",inline:"center"});document.querySelectorAll('#harfler button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.h==h));$('#bilgi').innerHTML=`<span>Kapladığı satır: <b>${yer(h)}</b></span><span>Çizgi sayısı: <b>${H[h].v.length}</b></span><span>Harfin adı: <b lang="ka">${AD[h]}</b></span>`;if(oto)izle();else{kacis++;kur();isaret(0);soz('Bir harf seç ya da İzleʼye bas.')}}
-for(const x of L){const b=document.createElement('button');b.dataset.h=x;b.setAttribute('aria-label',x);const s=el('svg',{viewBox:`-6 -165 ${H[x].w+12} 270`},b);el('path',{d:H[x].d,'fill-rule':'evenodd',fill:'#22313f'},s);b.onclick=()=>sec(x,true);$('#harfler').append(b)}
-$('#izle').onclick=izle;$('#ses').onclick=()=>{if(tekrar&&kip!='bitti')basla();else cal()};$('#tekrar').onclick=e=>{tekrar=!tekrar;e.target.setAttribute('aria-pressed',tekrar);e.target.textContent='🔁 Sesi tekrarla: '+(tekrar?'açık':'kapalı');if(!tekrar)dur();else if(kip!='bitti'&&D&&D.surer)basla()};document.addEventListener('visibilitychange',()=>{if(document.hidden){dur();calan&&calan.pause()}});$('#yavas').onclick=e=>{yavas=!yavas;e.target.setAttribute('aria-pressed',yavas)};$('#yaz').onclick=()=>yazmaya('yaz');$('#ezber').onclick=()=>yazmaya('ezber');sec(h,false);
+for(const x of L){const b=document.createElement('button');b.dataset.h=x;b.setAttribute('aria-label',x);const s=el('svg',{viewBox:`-6 -165 ${H[x].w+12} 270`},b);harf(H[x],'#22313f',s);b.onclick=()=>sec(x,true);$('#harfler').append(b)}
+$('#izle').onclick=izle;$('#ses').onclick=()=>{if(tekrar&&kip!='bitti')basla();else cal()};$('#tekrar').onclick=e=>{tekrar=!tekrar;e.target.setAttribute('aria-pressed',tekrar);e.target.textContent='🔁 Sesi tekrarla: '+(tekrar?'açık':'kapalı');if(!tekrar)dur();else if(kip!='bitti'&&D&&D.surer)basla()};document.addEventListener('visibilitychange',()=>{if(document.hidden){dur();Ses.dur()}});$('#yavas').onclick=e=>{yavas=!yavas;e.target.setAttribute('aria-pressed',yavas)};$('#yaz').onclick=()=>yazmaya('yaz');$('#ezber').onclick=()=>yazmaya('ezber');sec(h,false);
 </script></body></html>

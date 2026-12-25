@@ -56,6 +56,32 @@ def rota(P,a,b):
     while r[-1]!=a: r.append(B[r[-1]])
     return r[::-1]
 I=cv2.imread('kaynak.png',cv2.IMREAD_UNCHANGED); a=I[...,3:]/255. if I.shape[2]==4 else 1; gri=(I[...,:3]*a+255*(1-a)).max(2).astype('float32')
+# Arial tarzı düz biçim (kullanıcı 25.12 15:01): harf, orta çizgisinin eşit kalınlıkta çizilmiş hâlidir; kıvrımlar yumuşatılır, gövdeler dik çekilir
+def yumusat(t,s=7):
+    if len(t)<6: return t
+    s=min(s,len(t)/5); n=min(len(t)-1,int(4*s)); u=np.vstack([2*t[0]-t[n:0:-1],t,2*t[-1]-t[-2:-n-2:-1]]); g=np.c_[gaussian_filter1d(u[:,0],s),gaussian_filter1d(u[:,1],s)]; return g[n:n+len(t)]
+def esit(y,ad):
+    y=y[np.r_[True,np.hypot(*np.diff(y,axis=0).T)>1e-6]]; d=np.r_[0,np.cumsum(np.hypot(*np.diff(y,axis=0).T))]; t=np.linspace(0,d[-1],max(2,int(d[-1]/ad))); return np.c_[np.interp(t,d,y[:,0]),np.interp(t,d,y[:,1])]
+def dikle(V):
+    R=[];Y=[t for v in V for t in v]
+    for y in Y:
+        k=5; e=np.array([y[min(len(y)-1,i+k)]-y[max(0,i-k)] for i in range(len(y))]); dik=np.abs(e[:,0])<=.13*np.abs(e[:,1]); i=0
+        while i<len(dik):
+            if not dik[i]: i+=1; continue
+            j=i
+            while j+1<len(dik) and dik[j+1]: j+=1
+            if abs(y[j,1]-y[i,1])>=24: R.append([y,i,j,np.median(y[i:j+1,0])])
+            i=j+1
+    for r in R:
+        yak=[(q[3],q[2]-q[1]) for q in R if abs(q[3]-r[3])<6]; r.append(sum(a*b for a,b in yak)/sum(b for _,b in yak))
+    for y,i,j,_,m in R:
+        if i<16 and abs(y[0,0]-m)<6: i=0
+        if len(y)-1-j<16 and abs(y[-1,0]-m)<6: j=len(y)-1
+        ek=18; si,sj=m-y[i,0],m-y[j,0]; y[i:j+1,0]=m
+        for u in range(1,ek+1):
+            w=(1+np.cos(np.pi*u/(ek+1)))/2
+            if i-u>=0: y[i-u,0]+=si*w
+            if j+u<len(y): y[j+u,0]+=sj*w
 hucre=[]
 for n,h in enumerate(L):
     ox,oy,m=G[h]; sk=skeletonize(m>0); P={(int(x),int(y)) for y,x in zip(*np.where(sk))}; A=np.array(list(P)); b=BAZ[0 if n<11 else 1 if n<22 else 2]; V=[]; kap=np.zeros_like(m)
@@ -70,16 +96,13 @@ for n,h in enumerate(L):
             k=min(8,len(cur)-1,len(r)-1); u=np.array(cur[-1])-np.array(cur[-1-k]); v=np.array(r[k])-np.array(r[0]); c=(u@v)/(np.linalg.norm(u)*np.linalg.norm(v)+1e-9)
             if c<-.3: T.append(cur);cur=list(r)
             else: cur+=r[1:]
-        T.append(cur); yol=[]
-        for t in T:
-            t=np.array(t,float); g=np.c_[gaussian_filter1d(t[:,0],3,mode='nearest'),gaussian_filter1d(t[:,1],3,mode='nearest')]; g[0]=t[0];g[-1]=t[-1]; yol+=g.tolist()
-        y=np.array(yol); d=np.r_[0,np.cumsum(np.hypot(*np.diff(y,axis=0).T))]; N=max(2,int(d[-1]/4)); t=np.linspace(0,d[-1],N); y=np.c_[np.interp(t,d,y[:,0]),np.interp(t,d,y[:,1])]; V.append(y)
-        cv2.polylines(kap,[np.round(y).astype('int32')],False,1,26)
+        T.append(cur); V.append([esit(yumusat(np.array(t,float),4),1) for t in T])
+    if h not in 'აგდთილოპრტცჰ': dikle(V)
+    V=[esit(np.vstack([yumusat(t,8) for t in v]),4) for v in V]
+    for v in V: cv2.polylines(kap,[np.round(v).astype('int32')],False,1,26)
     eks=((m>0)&(kap==0)).sum()
     if eks>12: print(h,'kaplanmayan nokta',eks)
-    c=gri[oy:oy+m.shape[0],ox:ox+m.shape[1]].copy(); c[cv2.dilate(m,np.ones((3,3)))==0]=255; c=cv2.GaussianBlur(cv2.resize(255-c,None,fx=6,fy=6,interpolation=cv2.INTER_CUBIC),(0,0),3); K,_=cv2.findContours((c>127).astype('uint8'),cv2.RETR_CCOMP,cv2.CHAIN_APPROX_NONE)
-    d=''.join('M'+' '.join(f'{x/6-.42:.1f},{y/6+oy-b-.42:.1f}' for x,y in cv2.approxPolyDP(k,.9,True)[:,0])+'Z' for k in K if cv2.contourArea(k)>200)
-    out[h]=dict(w=int(m.shape[1]),d=d,v=[[[round(float(x),1),round(float(y+oy-b),1)] for x,y in v] for v in V])
+    out[h]=dict(w=int(m.shape[1]),v=[[[round(float(x),1),round(float(y+oy-b),1)] for x,y in v] for v in V])
     v0=np.full((290*2,175*2,3),255,'uint8'); mm=cv2.resize(m,None,fx=2,fy=2,interpolation=cv2.INTER_NEAREST); q=v0[10:10+mm.shape[0],10:10+mm.shape[1]]; q[mm>0]=(215,215,215)
     for si,v in enumerate(V):
         for i in range(len(v)-1): f=i/len(v); cv2.line(v0,tuple((v[i]*2+10).astype(int)),tuple((v[i+1]*2+10).astype(int)),tuple(int(z) for z in cv2.cvtColor(np.uint8([[[int(120*(1-f)),255,230]]]),cv2.COLOR_HSV2BGR)[0,0]),4)
