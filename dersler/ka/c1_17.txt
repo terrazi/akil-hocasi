@@ -13,13 +13,13 @@ orn: მოდი, დედიკო, ჩაგეხუტო! = Gel anneciği
 anlat: Küçültmenin tehlikesi: Yetişkine söylenince küçümseme olabilir. {კაცუნა} (adamcık) hem sevimli çizgi kişi hem “adamcağız”dır. Ses ve bağlam karar verir.
 [dene]
 sec|“Kuşçuk” hangisidir?|{ჩიტუნა}|{ჩიტები};{ჩიტივით};{ჩიტს}|{-უნა}
-sec|Bir anne çocuğuna {დედიკო} derse ne yapmış olur?|kendi adını sevgi sözü olarak vermiş|annesini çağırmış;kızmış;yanılmış|“Anneciğim” gibi.
+sec|Bir anne çocuğuna {დედიკო} derse ne yapmış olur?|kendi adını sevgi sözü olarak vermiş|yandaki odadan kendi annesini çağırmış;yaramazlık yapan çocuğuna kızmış;söyleyeceği sözcüğü şaşırmış|“Anneciğim” gibi.
 dinle|{დათუნია თაფლს ეძებს.}|Ayıcık bal arıyor.|Ayı balı yedi.;Ayıcık uyuyor.;Bal ayıyı buldu.|{დათუნია}
 [test]
 sec|Hangisi küçültme değildir?|{ბიჭები}|{ბიჭუნა};{დათუნია};{ჩიტუნა}|{-ები}: çoğul
-sec|Küçültme eki yetişkine söylenince neden riskli olabilir? (çıkarım)|Sevgi yerine küçümseme duyulabilir.|Yanlış çekilir.;Çoğul olur.;Anlaşılmaz.|{კაცუნა}
+sec|Küçültme eki yetişkine söylenince neden riskli olabilir? (çıkarım)|Sevgi yerine küçümseme duyulabilir.|Fiil gibi yanlış çekilebilir.;Tek kişiyken çoğul anlam verir.;Sözcük hiç anlaşılmaz olur.|{კაცუნა}
 sirala|“Kuşçuk pencerenin yanında tatlı tatlı ötüyor.”|{ჩიტუნა ფანჯარასთან ტკბილად მღერის.}|{ჩიტუნამ}|1. dizi: yapan eksiz.
-sec|“Küçültmek uzaklığı da küçültür” ne demektir?|Ek, sevilen şeyi yakınlaştırır.|Yol kısalır.;Sözcük kısalır.;Ses alçalır.|Kalbe yakınlık.
+sec|“Küçültmek uzaklığı da küçültür” ne demektir?|Ek, sevilen şeyi yakınlaştırır.|Gidilecek yolu gerçekten kısaltır.;Uzun sözcüğü bir hece kısaltır.;Konuşanın sesini alçaltır.|Kalbe yakınlık.
 esle|Eşleştir.|{დედიკო}=anneciğim;{მამიკო}=babacığım;{ბიჭუნა}=oğlancık;{დათუნია}=ayıcık||Sevgi ekleri.
 
 @ 2|Dil Bilgisi|Sadelik bir üsluptur
@@ -42,10 +42,10 @@ sec|“Öğüt” hangisidir?|{დარიგება}|{განმეორ�
 sec|{წკაპ-წკუპ} neyin sesidir?|damlanın|saatin;kapının;davulun|Yansıma söz.
 dinle|{წვეთი წკაპ-წკუპ ეცემა.}|Damla şıp şıp düşüyor.|Saat tik tak çalışıyor.;Damla durdu.;Yağmur bitti.|Ses taklidi.
 [test]
-sec|“Kolay” ile “sade” arasındaki fark nedir? (çıkarım)|Sadelik seçilmiş, emek verilmiş bir üsluptur.|İkisi aynıdır.;Kolay daha uzundur.;Sade daha süslüdür.|Kural sayısı beş!
-sec|“İki yarım armut bir bütünden büyük göründü” neden iyi bir çocuk cümlesidir?|Öğüdü görüntüye dönüştürür.|Matematik öğretir.;Çok uzundur.;Armudu tanımlar.|Göster, öğütleme.
+sec|“Kolay” ile “sade” arasındaki fark nedir? (çıkarım)|Sadelik seçilmiş, emek verilmiş bir üsluptur.|İki sözcük de tam olarak aynı şeyi anlatır.;Kolay metin sade metinden hep daha uzundur.;Sade metin daha süslü sözcüklerle yazılır.|Kural sayısı beş!
+sec|“İki yarım armut bir bütünden büyük göründü” neden iyi bir çocuk cümlesidir?|Öğüdü görüntüye dönüştürür.|Çocuğa toplama yapmayı öğretir.;Ezberlenemeyecek kadar uzundur.;Armudun ne olduğunu tanımlar.|Göster, öğütleme.
 sirala|“İyi öğüt masalda saklanır.”|{კარგი დარიგება ზღაპარში იმალება.}|{იმალებიან}|Tekil özne, tekil fiil.
-sec|Üçleme neden işe yarar?|Beklenti kurar ve üçüncüde şaşırtır.|Sayfa doldurur.;Üç uğursuzdur.;Kısa sürer.|İki kez olmaz, üçüncüde olur.
+sec|Üçleme neden işe yarar?|Beklenti kurar ve üçüncüde şaşırtır.|Boş kalan sayfayı kolayca doldurur.;Üç sayısı uğursuz sayıldığı için korkutur.;Masalı kısaltıp çabuk bitirir.|İki kez olmaz, üçüncüde olur.
 esle|Eşleştir.|{უბრალოება}=yalınlık;{განმეორება}=yineleme;{ჩურჩული}=fısıltı;{კაკუნი}=tık tık vurma||Sadelik kutusu.
 
 @ 3|Sözcük|Oyun, düş, ders
@@ -69,12 +69,12 @@ anlat: {ზღაპარი} yalnız çocuk için değildir; 6. ünitenin çer
 [dene]
 sec|“Saklambaç” hangisidir?|{დამალობანა}|{სათვალავი};{ნანა};{გამოცანა}|{-ობანა}
 sec|{სათამაშო} sözcüğü sözcüğüne nedir?|oynanacak şey|oynayan kişi;oynanmış;oynanan yer|{სა-…-ო}
-dinle|{მოდი, დამალობანა ვითამაშოთ!}|Haydi saklambaç oynayalım!|Saklambaç bitti!;Topu sakladım!;Gel, uyuyalım!|İstek kipi.
+dinle|{მოდი, დამალობანა ვითამაშოთ!}|Haydi saklambaç oynayalım!|Saklambaç oyunu bitti, eve gidelim!;Topu ağacın arkasına sakladım!;Gel, artık yatıp uyuyalım!|İstek kipi.
 [test]
 sec|{-ობანა} eki neyi kurar?|oyun adı|kişi adı;yer adı;renk adı|{დაჭერობანა}
-sec|{ენის გასატეხი} neden bu adı alır? (çıkarım)|Söylerken dili zorlar.|Dili yasaklar.;Sessiz okunur.;Kırık yazılır.|“Dil kıracak olan”.
+sec|{ენის გასატეხი} neden bu adı alır? (çıkarım)|Söylerken dili zorlar.|Konuşmayı yasaklar.;Hep sessiz okunur.;Eğik harfle yazılır.|“Dil kıracak olan”.
 sirala|“Ressam kitaba bir arı çizdi.”|{მხატვარმა წიგნში ფუტკარი დახატა.}|{ფუტკარს}|2. dizi: nesne eksiz.
-sec|“Masal yalnız çocuk için değildir” savını hangi bilgi destekler?|Yetişkinlere yazılmış çerçeve masal kitapları|Masalların kısa olması;Çocukların uyuması;Resimlerin rengi|Ünite 6.
+sec|“Masal yalnız çocuk için değildir” savını hangi bilgi destekler?|Yetişkinlere yazılmış çerçeve masal kitapları|Masalların romanlardan daha kısa olması;Çocukların masal dinlerken hemen uyuması;Masal kitabındaki resimlerin parlak renkleri|Ünite 6.
 esle|Eşleştir.|{ნანა}=ninni;{გამოცანა}=bilmece;{ბურთი}=top;{ზღაპარი}=masal||Çocuk odası.
 
 @ 4|Konuşma|Yayınevinde: Bu kitap korkutucu mu?
@@ -105,10 +105,10 @@ sec|Editör neyi çıkarmak istiyor?|{მგელი}|{კურდღელი
 sec|Nini kitapta neyin şart olduğunu söylüyor?|{ფარანი}|{მგელი};{მწერალი};{ტყე}|Fener.
 dinle|{ვის აჯობა კურდღელმა?}|Tavşan kimi yendi?|Tavşan kimi gördü?;Tavşanı kim yendi?;Tavşan nereye gitti?|{ვის}, {-მა}
 [test]
-sec|Niniʼnin sorusu neyi savunur? (çıkarım)|Yenginin anlamlı olması için gerçek bir tehlike gerektiğini|Kurtların iyi olduğunu;Tavşanın hızlı olduğunu;Kitabın uzun olduğunu|Tehlike ve yengi.
-sec|Fener neyin simgesidir? (çıkarım)|korkunun içindeki umudun|kurdun gözünün;yayınevinin;gece uykusunun|Son sayfa.
+sec|Niniʼnin sorusu neyi savunur? (çıkarım)|Yenginin anlamlı olması için gerçek bir tehlike gerektiğini|Kurtların masallarda anlatıldığı kadar kötü olmadığını;Tavşanın kurttan her zaman daha hızlı koştuğunu;Yazılan kitabın çocuklar için fazla uzun olduğunu|Tehlike ve yengi.
+sec|Fener neyin simgesidir? (çıkarım)|korkunun içindeki umudun|kurdun parlayan gözünün;kitabı basan yayınevinin;çocuğun gece uykusunun|Son sayfa.
 sirala|“Tavşan kurdu akılla yendi.”|{კურდღელმა მგელს ჭკუით აჯობა.}|{მგელი}|{აჯობა}: yenilen {-ს}
-sec|Kitabın asıl okuruna sormak neden önemlidir?|Başkası adına konuşurken yanılabiliriz.|Çocuklar hep haklıdır.;Editör tembeldir.;Zaman kazanılır.|Kimin adına “biz”?
+sec|Kitabın asıl okuruna sormak neden önemlidir?|Başkası adına konuşurken yanılabiliriz.|Çocuklar her konuda her zaman haklıdır.;Editör kitabı okumayacak kadar tembeldir.;Böylece baskıdan önce zaman kazanılır.|Kimin adına “biz”?
 esle|Eşleştir.|{მგელი}=kurt;{კურდღელი}=tavşan;{ფარანი}=fener;{გამომცემლობა}=yayınevi||Yayınevi.
 
 @ 5|Okuma|{დათუნია, რომელსაც არ ეძინებოდა}
@@ -143,14 +143,14 @@ anlat: “Kulağına söyledi.” Ne söyledi? Öykü susar. 12. ünitenin eksil
 anlat: Şimdi sen yaz: On beş–yirmi kısa cümlelik çocuk öyküsü: küçük bir kahraman, büyük bir “neden?”. Üçleme, bir yansıma söz ve iki küçültme eki kullan. Öğüt yazma!
 [dene]
 sec|Annesi karın ne olduğunu neden bilmiyor?|{ამ დროს სძინავს}|{ბრმაა};{ქალაქში ცხოვრობს};{დაავიწყდა}|Kış uykusu.
-sec|Ayıcığın arkasındaki “biri” kimdi?|{საკუთარი კვალი}|{მგელი};{დედა};{ქარი}|Kendi izi!
+sec|Ayıcığın arkasındaki “biri” kimdi?|{საკუთარი კვალი}|{ტყის დიდი მგელი};{დათუნიას დედა};{ზამთრის ქარი}|Kendi izi!
 dinle|{თოვლი ხელში არ რჩება.}|Kar elde kalmıyor.|Kar elimi üşüttü.;Elimde kar var.;Kar hiç erimez.|{რჩება}
 [test]
-sec|{„ბებიამ იცოდა?“} sorusu öyküye ne katar? (çıkarım)|Bilgisizliğin kuşaklardır sürdüğünü gösterir.|Ninenin öldüğünü anlatır.;Ayıcığın sıkıldığını söyler.;Kışın kısa olduğunu gösterir.|Kimse uyanık kalmamış.
-sec|Bilginin aktarılarak kaldığını hangi kanıt gösterir?|{დათვებმა იციან, რა არის თოვლი}|{ბნელოდა};{ფიფქი გადნა};{ბუნაგში თბილოდა}|Kanıt hangisi? Artık bütün ayılar biliyor.
-sec|“Peki nerede kalıyor?” sorusunun en iyi yanıtı nedir? (çıkarım)|anımsayanda ve anlatanda|patide;yaprakların altında;ırmakta|Kulağa fısıldanan.
+sec|{„ბებიამ იცოდა?“} sorusu öyküye ne katar? (çıkarım)|Bilgisizliğin kuşaklardır sürdüğünü gösterir.|Ninenin geçen kış öldüğünü açıkça anlatır.;Ayıcığın artık oyundan sıkıldığını söyler.;O yıl kışın çok kısa geçtiğini gösterir.|Kimse uyanık kalmamış.
+sec|Bilginin aktarılarak kaldığını hangi kanıt gösterir?|{დათვებმა იციან, რა არის თოვლი}|{ტყეში უკვე ბნელოდა და ციოდა};{ფიფქი ხელზე მალე გადნა};{ბუნაგში ძალიან თბილოდა}|Kanıt hangisi? Artık bütün ayılar biliyor.
+sec|“Peki nerede kalıyor?” sorusunun en iyi yanıtı nedir? (çıkarım)|anımsayanda ve anlatanda|ayıcığın küçük patisinde;kuru yaprakların altında;donmuş ırmağın dibinde|Kulağa fısıldanan.
 sirala|“Ayıcık karı annesine götürdü.”|{დათუნიამ თოვლი დედას წაუღო.}|{თოვლს}|2. dizi; {-ს}: anneye
-sec|Öykü bir öğüt cümlesiyle bitseydi ne yitirirdi? (çıkarım)|Okurun kendisinin bulacağı anlamı|kar tanesini;üçlemeyi;ormanı|Beşinci kural.
+sec|Öykü bir öğüt cümlesiyle bitseydi ne yitirirdi? (çıkarım)|Okurun kendisinin bulacağı anlamı|Ayıcığın patisine düşen kar tanesini;Masaldaki üç kez yineleme düzenini;Olayların geçtiği karlı ormanı|Beşinci kural.
 
 @ 6|Edebiyat|{„ჯეჯილი“} ve Gürcü çocuk şiiri
 resim: foto/1f338
@@ -174,21 +174,21 @@ anlat: Şimdi sen yaz: On beş cümle: Çocukken sevdiğin bir kitabı yetişkin
 [dene]
 sec|{„ჯეჯილი“} ne zaman çıkmaya başladı?|1890|1709;1629;1956|{„ნობათი“}: 1883
 sec|Dergide hangisi vardı?|{გამოცანა}|{რეკლამა};{ამინდის რუკა};{ფილმი}|Bilmece.
-dinle|{ვინც ბავშვს წიგნს აძლევს, ის ენას მომავალს აძლევს.}|Çocuğa kitap veren, dile gelecek verir.|Çocuk kitabı geri verdi.;Gelecek kitaplarda yazmaz.;Dili çocuktan öğreniriz.|{ვინც ..., ის ...}
+dinle|{ვინც ბავშვს წიგნს აძლევს, ის ენას მომავალს აძლევს.}|Çocuğa kitap veren, dile gelecek verir.|Çocuk okuduğu kitabı kitaplığa geri verdi.;Gelecekte ne olacağı kitaplarda yazmaz.;Bir dili en iyi küçük çocuktan öğreniriz.|{ვინც ..., ის ...}
 [test]
-sec|Çocuk dergisi neden dil için de önemliydi?|Ana diline okulda ayrılan yer daralıyordu.|Dergi pahalıydı.;Yetişkinler okumuyordu.;Dergi resimsizdi.|Sorumluluk.
-sec|“Hem öğretir hem kanat takar” ne demektir? (çıkarım)|İyi çocuk şiiri bilgiyle birlikte düş gücünü de besler.|Şiir kuşları anlatır.;Şiir uçakta yazılır.;Öğüt en önemlisidir.|İki soruya yanıt.
+sec|Çocuk dergisi neden dil için de önemliydi?|Ana diline okulda ayrılan yer daralıyordu.|Dergi çocukların alamayacağı kadar pahalıydı.;Yetişkinler o yıllarda hiç kitap okumuyordu.;Derginin içinde tek bir resim yoktu.|Sorumluluk.
+sec|“Hem öğretir hem kanat takar” ne demektir? (çıkarım)|İyi çocuk şiiri bilgiyle birlikte düş gücünü de besler.|Şiirde yalnız kuşlar ve onların kanatları anlatılır.;Şairler en iyi şiirlerini uçakta giderken yazar.;Çocuk şiirinde önemli olan tek şey öğüttür.|İki soruya yanıt.
 sirala|“Şair çocuklara bir kırlangıç armağan etti.”|{პოეტმა ბავშვებს მერცხალი აჩუქა.}|{მერცხალს}|2. dizi: nesne eksiz, kişi {-ს}
-sec|Ninni neden “hepsinin öğretmeni”dir?|Ölçü ve ses ilk ondan duyulur.|En uzun şiirdir.;Bir yazarı vardır.;Okulda okunur.|Beşiğin ritmi.
+sec|Ninni neden “hepsinin öğretmeni”dir?|Ölçü ve ses ilk ondan duyulur.|Bütün şiirlerden daha uzundur.;Hepsinin tek ve ünlü bir yazarı vardır.;Okulda ilk derste ninni okunur.|Beşiğin ritmi.
 esle|Eşleştir.|{მერცხალი}=kırlangıç;{ნორჩი}=körpe;{მომავალი}=gelecek;{პედაგოგი}=eğitimci||Çocuk edebiyatı.
 
 @@ünite testi
 sec|“Ayıcık” hangisidir?|{დათუნია}|{დათვები};{დათვს};{დათვივით}|{-უნია}
 sec|Çocuk kitabında öğüt nerede olmalı?|olayın içinde|ilk cümlede;kapakta;her sayfanın sonunda|Göster.
-dinle|{დათუნიას არ ეძინებოდა.}|Ayıcığın uykusu gelmiyordu.|Ayıcık derin uyudu.;Ayı uyandı.;Ayıcık yorgundu.|Kişi {-ს}
+dinle|{დათუნიას არ ეძინებოდა.}|Ayıcığın uykusu gelmiyordu.|Ayıcık derin derin uyuyordu.;Ayı sabah erkenden uyandı.;Ayıcık o gün çok yorgundu.|Kişi {-ს}
 sirala|“Üçüncüsünde kapıyı kendisi açtı.”|{მესამედ კარი თვითონ გააღო.}|{კარს}|2. dizi: nesne eksiz.
 sec|{სათამაშო} ne demektir?|oyuncak|oyuncu;oyunlu;oynadı|“Oynanacak şey”.
-sec|Çocuk edebiyatında “fener” neyi anlatıyordu?|korkunun içindeki umudu|gece bekçisini;kitabın fiyatını;resim boyasını|Son sayfa.
+sec|Çocuk edebiyatında “fener” neyi anlatıyordu?|korkunun içindeki umudu|gece gezen yaşlı bekçiyi;kitabın yüksek fiyatını;resimlerdeki sarı boyayı|Son sayfa.
 sec|{წკაპ-წკუპ, ტიკ-ტაკ} nedir?|yansıma sözler|küçültme ekleri;oyun adları;yazar adları|Ses taklidi.
 dinle|{უბრალოება ადვილი არ არის.}|Yalınlık kolay değildir.|Kolay olan yalındır.;Yalın yazma.;Zorluk yoktur.|Sadelik emek ister.
 esle|Eşleştir.|{ფიფქი}=kar tanesi;{ბუნაგი}=in;{თათი}=pati;{მხატვარი}=ressam||Ünitenin sözcükleri.

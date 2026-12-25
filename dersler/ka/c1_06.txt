@@ -14,14 +14,14 @@ soz: მოვალო = geleceğim (demiş)
 anlat: Masalda ve dedikoduda {-ო} çok işe yarar: “Ben demiyorum, öyle diyorlar.” Sorumluluğu sahibine bırakır.
 [dene]
 sec|Arkadaşına, ninene söylemesi için bir söz veriyorsun. Hangi ek?|{-თქო}|{-მეთქი};{-ო};{-ვე}|Sözümü sen taşı.
-sec|{თქვა, არ ვიციო.} cümlesinde bilmeyen kimdir?|sözü söyleyen kişi|dinleyen;anlatıcı;hiç kimse|{ო}: onun sözü.
+sec|{თქვა, არ ვიციო.} cümlesinde bilmeyen kimdir?|sözü söyleyen kişi|onu dinleyen kişi;olayı anlatan kişi;hiç kimse, belli değil|{ო}: onun sözü.
 dinle|{ვუთხარი, დაღლილი ვარ-მეთქი.}|Yorgunum, dedim ona.|Bana yorgun olduğunu söyledi.;Ona yorgun olduğumu söyle.;Yorgun musun, dedi.|{მეთქი}
 [test]
 sec|“Ona beklediğimi söyle.” hangisidir?|{უთხარი, გელოდები-თქო.}|{ვუთხარი, გელოდები-მეთქი.};{თქვა, გელოდებიო.};{უთხარი, მელოდებიო.}|Taşınan söz.
 sec|Gürcücede aktarılan fiilin kişisi genelde nasıldır?|olduğu gibi kalır|hep üçüncü kişiye çevrilir;silinir;çoğul olur|Etiket yeter.
 sirala|“Çocuk karnının aç olduğunu söyledi.”|{ბავშვმა თქვა, მშიაო.}|{ბავშვი}|{-ო}: onun sözü.
-sec|Dedikoducu neden {-ო} ekini sever?|Sözün sorumluluğunu başkasına bırakır.|Kısa olduğu için;Uyak yaptığı için;Kibar olduğu için|“Öyle diyorlar.”
-sec|{ბებიამ თქვა, ცივაო.} için en iyi çeviri hangisidir?|Ninem havanın soğuk olduğunu söyledi.|Nineme soğuk, dedim.;Ninem üşüttü.;Nineme soğuk olduğunu söyle.|Aktarma.
+sec|Dedikoducu neden {-ო} ekini sever?|Sözün sorumluluğunu başkasına bırakır.|Öbür eklerden daha kısa olduğu için;Cümle sonunda güzel uyak yaptığı için;Söze kibar bir hava kattığı için|“Öyle diyorlar.”
+sec|{ბებიამ თქვა, ცივაო.} için en iyi çeviri hangisidir?|Ninem havanın soğuk olduğunu söyledi.|Nineme havanın soğuk olduğunu söyledim.;Ninem dün soğukta üşüttü.;Nineme havanın soğuk olduğunu söyle.|Aktarma.
 
 @ 2|Dil Bilgisi|Çerçeve öykü nasıl kurulur?
 anlat: Çerçeve öyküde biri, içinde başkasının anlattığı bir öykü anlatır. Kutu içinde kutu.
@@ -36,12 +36,12 @@ orn: აქ მოხუცი გაჩუმდა და ცეცხლს �
 anlat: En iyi çerçeve sızdırır: İçerideki bir ayrıntı dışarıda da belirir. O an okur ürperir: “Bu bizim öykümüz mü?”
 soz: იგავი = kıssa, öğretici kısa öykü
 [dene]
-sec|Dış kat neyi anlatır?|kimin kime, nerede anlattığını|iç öykünün sonunu;yazarın yaşını;sözcük sayısını|Çerçeve.
-sec|{„აქ მოხუცი გაჩუმდა“} hangi iştedir?|bizi iç öyküden dışarı çıkaran kapı|iç öykünün başlığı;bir özür;bir emir|Çıkış kapısı.
-dinle|{ერთხელ ერთი ამბავი მომიყვნენ.}|Bir kez bana bir öykü anlattılar.|Bir gün bir öykü yazdım.;Öyküyü bana ver.;Öyküler hep aynıdır.|Giriş kapısı.
+sec|Dış kat neyi anlatır?|kimin kime, nerede anlattığını|iç öykünün nasıl bittiğini;yazarın kaç yaşında olduğunu;öyküde kaç sözcük olduğunu|Çerçeve.
+sec|{„აქ მოხუცი გაჩუმდა“} hangi iştedir?|bizi iç öyküden dışarı çıkaran kapı|iç öykünün başına konan başlık;anlatanın dilediği özür;dinleyene verilen kesin emir|Çıkış kapısı.
+dinle|{ერთხელ ერთი ამბავი მომიყვნენ.}|Bir kez bana bir öykü anlattılar.|Bir gün oturup bir öykü yazdım.;Bildiğin bir öyküyü bana anlat.;Anlatılan öyküler hep aynıdır.|Giriş kapısı.
 [test]
-sec|Tehlikeli gerçek neden çerçeveyle söylenir? (çıkarım)|“Bu bir öykü” demek anlatanı korur.|Daha kısa sürer.;Kimse anlamaz.;Uyaklı olur.|Dolaylı söz.
-sec|“Sızdıran çerçeve” ne demektir?|İç öykünün ayrıntısının dışarıda da görünmesi|Yazım yanlışı;Eksik sayfa;Kötü kapak|Ürperme anı.
+sec|Tehlikeli gerçek neden çerçeveyle söylenir? (çıkarım)|“Bu bir öykü” demek anlatanı korur.|Çerçeve öyküyü daha kısa yapar.;Böylece kimse hiçbir şey anlamaz.;Çerçeve öyküyü uyaklı hâle getirir.|Dolaylı söz.
+sec|“Sızdıran çerçeve” ne demektir?|İç öykünün ayrıntısının dışarıda da görünmesi|Dış öyküde bir yazım yanlışının kalması;Kitabın ortasından bir sayfanın eksik olması;Kapağın su geçirecek kadar kötü olması|Ürperme anı.
 sirala|“Dinleyici öykünün kahramanı oldu.”|{მსმენელი ამბის გმირი გახდა.}|{მსმენელმა}|Geçişsiz: özne eksiz.
 sec|Uyuyamayan çocuğa öykü anlatmak hangi nedendir?|zaman kazanmak|gerçeği gizlemek;yasa koymak;ticaret|Bekleyiş.
 esle|Eşleştir.|{ჩარჩო}=çerçeve;{მთხრობელი}=anlatıcı;{მსმენელი}=dinleyici;{იგავი}=kıssa||Kutu içinde kutu.
@@ -69,9 +69,9 @@ sec|“Sabır” hangisidir?|{მოთმინება}|{ამაოებ�
 dinle|{ქარავანი უდაბნოში გაჩერდა.}|Kervan çölde durdu.|Kervan saraya vardı.;Çölde kervan kayboldu mu?;Kervan yarın gelecek.|{გაჩერდა}
 [test]
 sec|{მიჯნური} hangi adla akrabadır?|Mecnun|Merlin;Mercan;Mihrican|Sevdalı.
-sec|{ამაოება} diyen bilge ne anlatır?|dünya görkeminin geçici olduğunu|sarayın pahalı olduğunu;yolun uzun olduğunu;hazinenin yerini|Boşluk.
+sec|{ამაოება} diyen bilge ne anlatır?|dünya görkeminin geçici olduğunu|sarayın çok pahalıya yapıldığını;önündeki yolun çok uzun olduğunu;hazinenin gizli yerini|Boşluk.
 sirala|“Tüccar kervanla geldi.”|{ვაჭარი ქარავნით მოვიდა.}|{ვაჭარმა}|{-ით}: ile
-sec|“Öyküler kervanla gezer” sözü neyi açıklar? (çıkarım)|Aynı öykünün birçok dilde bulunmasını|Kervanların yavaşlığını;Tüccarların yazar olduğunu;Çölün büyüklüğünü|Uyarlamalar.
+sec|“Öyküler kervanla gezer” sözü neyi açıklar? (çıkarım)|Aynı öykünün birçok dilde bulunmasını|Kervanların çok yavaş yol aldığını;Bütün tüccarların aslında yazar olduğunu;Çöllerin çok büyük olduğunu|Uyarlamalar.
 esle|Eşleştir.|{სასახლე}=saray;{განძი}=hazine;{ბრძენი}=bilge;{განშორება}=ayrılık||Kervanın yükü.
 
 @ 4|Konuşma|Kulaktan kulağa
@@ -94,14 +94,14 @@ anlat: Yanlışın yolunu izle: {შვიდზე} (yedide) → {შვიდ�
 anlat: Doğru aktarmanın üç kuralı: Sözü ekle taşı, sayıyı yinelet, bilmediğini ekleme.
 anlat: Şimdi sen konuş: Dört kişiyle kulaktan kulağa oynayın. Gürcüce kısa bir ileti üç kez aktarılsın; son hâliyle ilkini karşılaştırıp yanlışın doğduğu ağzı bulun.
 [dene]
-sec|Levan gerçekte ne demişti?|{შვიდზე მოვალ და პურს მოვიტან}|{შვიდნი მოვალთ};{ძალიან მშია};{სუფრა გაშალეთ}|Yedide, ekmekle.
+sec|Levan gerçekte ne demişti?|{შვიდზე მოვალ და პურს მოვიტან}|{შვიდნი მოვალთ და გვშია};{ძალიან მშია, პური დამახვედრე};{სუფრა შვიდი კაცისთვის გაშალეთ}|Yedide, ekmekle.
 sec|Yanlış ilk kimin ağzında doğuyor?|{ნინოს}|{ლევანის};{ბებიის};{მეზობლის}|Yedide → yedi kişi.
 dinle|{ბებიას გადაეცი.}|Nineme ilet.|Nineni getir.;Ninem gelecek.;Nineyi unuttum.|{გადაეცი}
 [test]
-sec|Her taşıyıcı neden bir şey ekliyor? (çıkarım)|Eksik bulduğu yeri kendince tamamlıyor.|Levanʼı sevmediği için;Telefon bozuk olduğu için;Oyun oynadıkları için|İyi niyetli bozma.
-sec|Ninenin son sözündeki nükte nedir?|Yanlış haberden doğan sofraya gerçek kişilerin oturması|Yalan söylemenin iyi olması;Sofranın boş olması;Ekmeğin bayat olması|Yalan kurdu, gerçek yesin.
+sec|Her taşıyıcı neden bir şey ekliyor? (çıkarım)|Eksik bulduğu yeri kendince tamamlıyor.|Levanʼı hiç sevmediği için bilerek yapıyor.;Telefonu bozuk, sesi iyi duyamıyor.;Aralarında bir oyun oynuyorlar.|İyi niyetli bozma.
+sec|Ninenin son sözündeki nükte nedir?|Yanlış haberden doğan sofraya gerçek kişilerin oturması|Ara sıra yalan söylemenin çok iyi bir şey olması;Kurulan sofranın sonuna kadar boş kalması;Masaya konan ekmeğin bayat çıkması|Yalan kurdu, gerçek yesin.
 sirala|“Komşuları sofraya çağıracağım.”|{მეზობლებს სუფრაზე დავუძახებ.}|{მეზობლებმა}|{ვუძახებ} ile {-ს}
-sec|{ყველას შიაო} cümlesindeki {-ო} Gioʼya ne sağlar?|“Ben değil, öyle dediler” payı|Soru sorma hakkı;Çoğul anlam;Geçmiş zaman|Sorumluluk etiketi.
+sec|{ყველას შიაო} cümlesindeki {-ო} Gioʼya ne sağlar?|“Ben değil, öyle dediler” payı|“Size bir şey sorabilir miyim” hakkı;“Çok kişiydik” anlamını katma yolu;“Bu dün oldu” zamanı|Sorumluluk etiketi.
 esle|Eşleştir.|{სტუმარი}=konuk;{მშიერი}=aç;{ზუსტად}=tam olarak;{დაამატა}=ekledi||Aktarmanın sözleri.
 
 @ 5|Okuma|{დაუმთავრებელი ამბავი}
@@ -139,10 +139,10 @@ sec|Yazar ne istiyor?|{ამბავს}|{პურს};{ოქროს};{ს
 sec|Oğlan kaçıncı yıldızda uyuyor?|{მეშვიდე}|{მესამე};{მეათე};{პირველი}|Yedinci.
 dinle|{დრო არა მაქვსო.}|Vaktim yok, demiş.|Saatim yok.;Vakti var, dedim.;Ne zaman, diye sordu.|{-ო}: zenginin sözü.
 [test]
-sec|{„ეს ხომ ჩვენ ვართ!“} anı hangi tekniktir?|çerçevenin sızması|kehanet;özet;dipnot|İç öykü dışarı çıkar.
-sec|Yaşlı adam uyuyan çocuğa bakıp neden “işte sonu da” diyor? (çıkarım)|Öykünün amacı baştan beri çocuğu uyutmaktı.|Öyküyü unutmuştur.;Kervan yola çıkmıştır.;Yazar gelmiştir.|Son = uyku.
-sec|Zengin ile yoksulun yanıtları neyi karşılaştırır? (çıkarım)|Öykü için ne zamanın ne gücün, yalnız merakın gerektiğini|Zenginlerin iyi, yoksulların kötü olduğunu;Kapıların rengini;Yazarın yorgunluğunu|Veren çocuktur.
-sec|Öykünün bize de aktarıldığını en iyi hangi kanıt gösterir?|{ვინც გკითხავს, უთხარი, მე ჩამეძინა-თქო}|{ქარავანი უდაბნოში გაჩერდა};{ვარსკვლავებს შეხედა};{საბანი დააფარა}|Kanıt hangisi?
+sec|{„ეს ხომ ჩვენ ვართ!“} anı hangi tekniktir?|çerçevenin sızması|geleceği bildirme;öyküyü özetleme;dipnot düşme|İç öykü dışarı çıkar.
+sec|Yaşlı adam uyuyan çocuğa bakıp neden “işte sonu da” diyor? (çıkarım)|Öykünün amacı baştan beri çocuğu uyutmaktı.|Öykünün sonunu kendisi de unutmuştur.;Kervan artık yola çıkmak zorundadır.;Öykünün yazarı o anda çadıra gelmiştir.|Son = uyku.
+sec|Zengin ile yoksulun yanıtları neyi karşılaştırır? (çıkarım)|Öykü için ne zamanın ne gücün, yalnız merakın gerektiğini|Zenginlerin hep iyi, yoksulların hep kötü olduğunu;Çalınan kapıların renginin birbirinden farklı olduğunu;Öyküyü yazan kişinin artık çok yorulduğunu|Veren çocuktur.
+sec|Öykünün bize de aktarıldığını en iyi hangi kanıt gösterir?|{ვინც გკითხავს, უთხარი, მე ჩამეძინა-თქო}|{ქარავანი ღამით უდაბნოში გაჩერდა};{ბიჭი ვარსკვლავებს დიდხანს უყურებდა};{მოხუცმა ბავშვს საბანი დააფარა}|Kanıt hangisi?
 sirala|“Küçük çocuk kapıyı yazara açtı.”|{პატარა ბავშვმა მწერალს კარი გაუღო.}|{ბავშვს}|Yapan {-მა}, alan {-ს}.
 
 @ 6|Edebiyat|{„ვისრამიანი“} ve {„ბალავარიანი“}
@@ -169,20 +169,20 @@ sec|“Visramiani”nin Gürcücesi hangi biçimdedir?|{პროზა}|{ლე
 sec|“Balavariani”nin kökünde kimin yaşamı vardır?|Budaʼnın|Rustaveliʼnin;Şuşanikʼin;İskenderʼin|Hindistanʼdan.
 dinle|{ამბავი მთელ ევროპას მოედო.}|Öykü bütün Avrupaʼya yayıldı.|Öykü Avrupaʼda unutuldu.;Avrupa öyküyü yasakladı.;Öykü Avrupaʼdan geldi.|{მოედო}
 [test]
-sec|Kıssada ak ve kara fareler neyi simgeler?|gündüz ile geceyi, geçen zamanı|dost ile düşmanı;yaz ile kışı;zengin ile yoksulu|Dalı kemiren zaman.
-sec|Bal neden kıssanın en rahatsız edici ayrıntısıdır? (çıkarım)|Tehlike ortasında küçük tadın her şeyi unutturduğunu gösterir.|Bal zehirlidir.;Arılar gelir.;Adam bal sevmez.|Dalgınlık.
+sec|Kıssada ak ve kara fareler neyi simgeler?|gündüz ile geceyi, geçen zamanı|yakın dost ile eski düşmanı;sıcak yaz ile soğuk kışı;zengin ile yoksulu|Dalı kemiren zaman.
+sec|Bal neden kıssanın en rahatsız edici ayrıntısıdır? (çıkarım)|Tehlike ortasında küçük tadın her şeyi unutturduğunu gösterir.|Ağaçtaki bal aslında çok güçlü bir zehirdir.;Balın kokusuna binlerce arı gelir ve adamı sokar.;Adam çocukluğundan beri bal yemeyi sevmez.|Dalgınlık.
 sirala|“Öykü şiirden düzyazıya dönüştü.”|{ამბავი ლექსიდან პროზად გადაიქცა.}|{პროზამ}|{-ად}: -e dönüşmek
-sec|Öyküler arasındaki yolu en iyi ne kanıtlar?|rastlantı olamayacak kadar özel ortak ayrıntı|iki öyküde de prens olması;ikisinin de uzun olması;ikisinin de eski olması|İki renk fare.
+sec|Öyküler arasındaki yolu en iyi ne kanıtlar?|rastlantı olamayacak kadar özel ortak ayrıntı|iki öyküde de genç bir prensin bulunması;ikisinin de çok uzun anlatılması;ikisinin de çok eski olması|İki renk fare.
 esle|Eşleştir.|{თაფლი}=bal;{ორმო}=çukur;{სპარსული}=Farsça;{ბერძნული}=Yunanca||Öykünün yolu.
 
 @@ünite testi
 sec|“Geleceğim, dedim.” hangisidir?|{მოვალ-მეთქი}|{მოვალ-თქო};{მოვალო};{მოვიდა}|Söyleyen benim.
 sec|{უთხარი, დაღლილი ვარ-თქო.} cümlesinde yorgun olan kimdir?|konuşan (ben)|dinleyen;haberi alan;hiç kimse|Benim sözüm taşınır.
-dinle|{ბებიამ თქვა, პალტო ჩაიცვიო.}|Ninem palto giymemi söyledi.|Ninem palto giydi.;Nineme palto giydir.;Ninemin paltosu yok.|{-ო}
+dinle|{ბებიამ თქვა, პალტო ჩაიცვიო.}|Ninem palto giymemi söyledi.|Ninem dışarı çıkarken palto giydi.;Nineme paltosunu ben giydirdim.;Ninemin hiç paltosu yokmuş.|{-ო}
 sirala|“Yaşlı adam sustu ve ateşe baktı.”|{მოხუცი გაჩუმდა და ცეცხლს შეხედა.}|{ცეცხლი}|{შეხედა} ile {-ს}
-sec|{ჩარჩო} öyküde nedir?|öyküyü saran dış anlatı|son cümle;baş kişi;kapak|Çerçeve.
+sec|{ჩარჩო} öyküde nedir?|öyküyü saran dış anlatı|öykünün son cümlesi;öykünün baş kişisi;kitabın ön kapağı|Çerçeve.
 sec|Kulaktan kulağa giden ileti neden bozulur?|Taşıyanlar boşlukları doldurur.|Sözcükler eskir.;Telefon icat edilmemiştir.;Kimse dinlemez.|Ekleme yapma!
 sec|“Balavariani” Avrupaʼya hangi dil üzerinden yayıldı?|Yunanca|Türkçe;Ermenice;Rusça|{ბერძნული}
-dinle|{ბიჭს მეშვიდე ვარსკვლავთან ჩაეძინა.}|Oğlan yedinci yıldızda uyuyakaldı.|Oğlan yedi yıldız çizdi.;Yedi oğlan uyudu.;Oğlan yıldızları göremedi.|{ჩაეძინა}
+dinle|{ბიჭს მეშვიდე ვარსკვლავთან ჩაეძინა.}|Oğlan yedinci yıldızda uyuyakaldı.|Oğlan kâğıda yedi yıldız çizdi.;Yedi oğlan yıldızların altında uyudu.;Oğlan bulutlu gökte yıldız göremedi.|{ჩაეძინა}
 esle|Eşleştir.|{ვაჭარი}=tüccar;{უდაბნო}=çöl;{საბანი}=yorgan;{მოთმინება}=sabır||Ünitenin sözcükleri.
 yaz|“Kervan” sözcüğünü Gürcüce yaz.|{ქარავანი}||{ქ ა რ ა ვ ა ნ ი}

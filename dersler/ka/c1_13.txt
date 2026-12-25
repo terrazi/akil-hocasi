@@ -17,7 +17,7 @@ orn: გაუმარჯოს წარმოსახვას! = Yaşasın 
 anlat: Dikkat: {ძირს} sonrası yalın, {გაუმარჯოს} sonrası {-ს}. Bildiri yazarken bile ekler uyumaz!
 [dene]
 sec|“Pencereleri açalım!” hangisidir?|{გავხსნათ ფანჯრები!}|{გახსენი ფანჯრები!};{ფანჯრები გაიხსნა!};{ფანჯრები ღიაა!}|“Biz” buyruğu.
-sec|{დაე} ne katar?|“varsın, bırak” anlamı|soru;geçmiş zaman;yer|Dilek ve izin.
+sec|{დაე} ne katar?|“varsın, bırak” anlamı|“neden, niçin” sorusu;geçmiş zaman anlamı;“orada” yer bilgisi|Dilek ve izin.
 dinle|{ნუ გეშინიათ სიახლის!}|Yenilikten korkmayın!|Yenilikten korkuyorlar!;Yenilik yok!;Korkunç bir yenilik!|{ნუ}
 [test]
 sec|{გაუმარჯოს} ile hangisi doğrudur?|{გაუმარჯოს პოეზიას!}|{გაუმარჯოს პოეზია!};{გაუმარჯოს პოეზიის!};{გაუმარჯოს პოეზიით!}|{-ს}
@@ -41,14 +41,14 @@ anlat: Beklenmedik yan yana geliş: uzak iki ad çarpışır, kıvılcım çıka
 orn: ქუჩა საათივით ხველებს. = Sokak bir saat gibi öksürüyor.
 anlat: Kural bozmanın iki türü: Bilmeyen bozar (yanlış), bilen bozar (üslup). Aradaki farkı yineleme ve amaç gösterir: Bozulma bir işe yarıyor mu?
 [dene]
-sec|{ცისფერი ხმა} neye örnektir?|duyuların karışması|uyak;tanım;ettirgen|Mavi ses.
+sec|{ცისფერი ხმა} neye örnektir?|duyuların karışması|dize sonu uyağı;sözlük tanımı;ettirgen çatı|Mavi ses.
 sec|Simgecilikte mavi neyi taşır?|uzaklık ve düş|yalnız boya;öfke;açlık|Kendinden fazlası.
-dinle|{ქუჩა საათივით ხველებს.}|Sokak bir saat gibi öksürüyor.|Saat sokakta kaldı.;Sokakta biri öksürdü.;Saat kaç, sokak nerede?|Uzak iki ad.
+dinle|{ქუჩა საათივით ხველებს.}|Sokak bir saat gibi öksürüyor.|Eski saat sokakta kaldı.;Sokaktan geçen biri öksürdü.;Saat kaç, sokak nerede kaldı?|Uzak iki ad.
 [test]
 sec|Bilinçli kural bozma yanlıştan nasıl ayrılır? (çıkarım)|bir amaca hizmet etmesiyle|daha uzun olmasıyla;büyük harfle yazılmasıyla;ilk satırda olmasıyla|Yineleme ve amaç.
 sec|“Öncü sanat” hangisidir?|{ავანგარდი}|{მიმდინარეობა};{სინესთეზია};{მოწყენილობა}|Önde giden.
 sirala|“Mavi ses geceyi uyandırdı.”|{ცისფერმა ხმამ ღამე გააღვიძა.}|{ღამეს}|2. dizi: sıfat {-მა} ile uyar, nesne eksiz.
-sec|Yeni teknoloji yazıyı neden etkiledi? (çıkarım)|Hız ve kalabalık, eski kalıplara sığmayan duygular doğurdu.|Kalemler yasaklandı.;Kitaplar bitti.;Şairler mühendis oldu.|Yeni çağ, yeni biçim.
+sec|Yeni teknoloji yazıyı neden etkiledi? (çıkarım)|Hız ve kalabalık, eski kalıplara sığmayan duygular doğurdu.|Kalem ve kâğıt kullanmak bütün ülkede yasaklandı.;Basılacak kitap kalmadığı için şairler sustu.;Bütün şairler işini bırakıp mühendis oldu.|Yeni çağ, yeni biçim.
 esle|Eşleştir.|{სიმბოლიზმი}=simgecilik;{მიმდინარეობა}=akım;{მოდერნიზმი}=modernizm;{ავანგარდი}=öncü sanat||Akımlar.
 
 @ 3|Sözcük|Yeni, eski, kopuş
@@ -75,7 +75,7 @@ sec|{გამონაკლისი} ne demektir?|istisna|gelenek;keşif;mira
 dinle|{სიახლე ტრადიციის შვილია.}|Yenilik geleneğin çocuğudur.|Gelenek yeniliği sevmez.;Yeni çocuk geldi.;Gelenek yenilendi.|Kopuş değil soy.
 [test]
 sec|{მოძველებული} bir yapıta söylenirse ne sezdirir?|artık işe yaramadığını|saygı duyulduğunu;çok pahalı olduğunu;yeni olduğunu|Tavır sözcüğü.
-sec|“Mavi boynuz” adı neyi birleştirir? (çıkarım)|köklü gelenekle yeni düş dilini|deniz ile dağı;müzik ile savaşı;iki şairin adını|{ყანწი} + mavi
+sec|“Mavi boynuz” adı neyi birleştirir? (çıkarım)|köklü gelenekle yeni düş dilini|uzak deniz ile yüksek dağı;neşeli müzik ile savaşı;topluluktaki iki şairin adını|{ყანწი} + mavi
 sirala|“En güzel buluş bir kopuştu.”|{ულამაზესი აღმოჩენა ერთი წყვეტა იყო.}|{წყვეტას}|{იყო} + yalın
 sec|{ლამაზი} sıfatının en üstünlüğü hangisidir?|{ულამაზესი}|{მოლამაზო};{ლამაზად};{სილამაზე}|{უ-…-ესი}
 esle|Eşleştir.|{ტრადიცია}=gelenek;{ამბოხი}=başkaldırı;{წყვეტა}=kopuş;{უმადური}=nankör||Yeni ile eski.
@@ -106,12 +106,12 @@ anlat: Şimdi sen konuş: “Okulda klasikler okutulmamalı” diyen bir bildiri
 [dene]
 sec|Temoʼya göre nerede yaşanmaz?|{მუზეუმში}|{კაფეში};{სოფელში};{სკოლაში}|Müze.
 sec|Akaki Beyʼe göre bildiri ne yapar?|{ყვირის}|{ტყუის};{სძინავს};{მღერის}|Bağırır.
-dinle|{მე კარის ხმაური მიყვარს.}|Ben kapının gürültüsünü seviyorum.|Kapıda gürültü yapma.;Kapıyı sessiz kapatırım.;Gürültüyü sevmem.|Temo.
+dinle|{მე კარის ხმაური მიყვარს.}|Ben kapının gürültüsünü seviyorum.|Kapıda gürültü yapmayın, lütfen.;Ben kapıyı hep sessiz kapatırım.;Ben gürültüyü hiç sevmem.|Temo.
 [test]
-sec|Kapı benzetmesi neyi anlatır? (çıkarım)|Yenilik başta gürültülüdür, sonra olağanlaşır.|Kapılar yağlanmalıdır.;Bildiri kapıda okunur.;Eski kapı daha iyidir.|Ses, sonra kullanım.
+sec|Kapı benzetmesi neyi anlatır? (çıkarım)|Yenilik başta gürültülüdür, sonra olağanlaşır.|Gıcırdayan kapılar sık sık yağlanmalıdır.;Bildiriler her zaman kapı önünde okunur.;Eski kapı yenisinden daha sağlamdır.|Ses, sonra kullanım.
 sec|“Sözcükler ortak!” diyen Temo neyi kabul etmiş olur? (çıkarım)|geleneğin içinden yazdığını|şiiri çaldığını;Rustaveliʼyi okumadığını;susması gerektiğini|{სწორედ ეს არის ტრადიცია.}
 sirala|“Bildiri yalan söylemez, bağırır.”|{მანიფესტი არ ტყუის, ის ყვირის.}|{მანიფესტმა}|1. dizi: yapan eksiz.
-sec|Bir metnin türünü tanımak neden önemlidir?|Ona doğru soruyu sormayı sağlar.|Metni kısaltır.;Yazarı gizler.;Tartışmayı yasaklar.|Rapor mu, çağrı mı?
+sec|Bir metnin türünü tanımak neden önemlidir?|Ona doğru soruyu sormayı sağlar.|Uzun bir metni kısaltır.;Yazarın adını gizli tutar.;Üzerinde tartışmayı yasaklar.|Rapor mu, çağrı mı?
 esle|Eşleştir.|{განზრახ}=bilerek;{გადაჭარბება}=abartma;{ხმაური}=gürültü;{ჟანრი}=tür||Tartışma sözcükleri.
 
 @ 5|Okuma|{მანიფესტი და პური}
@@ -150,11 +150,11 @@ sec|Ladoʼya göre Rustaveli neden “eski” değildir?|{ადრე მოვ
 sec|Ekmek neye sarılıydı?|{მანიფესტში}|{გაზეთში};{ქსოვილში};{ფოთოლში}|Bildiriye.
 dinle|{მეორე გვერდი სად არისო?}|İkinci sayfa nerede, diye.|İkinci ekmek nerede?;Yan taraf neresi?;Sayfa iki kez yazılmış.|{-ო}: aktarılan soru.
 [test]
-sec|Öğretmenin kâğıdı cebine koyması neyi gösterir? (çıkarım)|Kızsa da metnin onu etkilediğini|Çöp bulamadığını;Ekmeği beğenmediğini;Kâğıdı satacağını|Söz ile hareket çelişiyor.
-sec|İstisnaların bildiriden uzun olması ne anlatır? (çıkarım)|Gençlerin geçmişi aslında çok sevdiğini|Yazılarının kötü olduğunu;Kâğıdın bittiğini;Kavga ettiklerini|Sevgi listesi.
-sec|Bildirinin gerçekten okunduğunu hangi kanıt gösterir?|{მეორე გვერდი სად არისო?}|{ქაღალდი ჰქონდათ};{სიჩუმე ჩამოვარდა};{არავინ წაგვიკითხა}|Kanıt hangisi? Devamını soruyorlar.
+sec|Öğretmenin kâğıdı cebine koyması neyi gösterir? (çıkarım)|Kızsa da metnin onu etkilediğini|Yakında atacak bir çöp kutusu bulamadığını;Fırından aldığı ekmeği beğenmediğini;Kâğıdı başkasına satmayı düşündüğünü|Söz ile hareket çelişiyor.
+sec|İstisnaların bildiriden uzun olması ne anlatır? (çıkarım)|Gençlerin geçmişi aslında çok sevdiğini|Gençlerin yazılarının çok kötü olduğunu;Bildiriyi basacak kâğıdın yetmediğini;Aralarında büyük bir kavga çıktığını|Sevgi listesi.
+sec|Bildirinin gerçekten okunduğunu hangi kanıt gösterir?|{მეორე გვერდი სად არისო?}|{ხელში ქაღალდი ჰქონდათ};{უცებ სიჩუმე ჩამოვარდა};{არავინ წაგვიკითხა, თქვა მან}|Kanıt hangisi? Devamını soruyorlar.
 sirala|“Küçük kız yırtık parçayı sakladı.”|{პატარა გოგომ ნაგლეჯი შეინახა.}|{ნაგლეჯს}|2. dizi: nesne eksiz.
-sec|İkinci sayfanın “Teşekkürler” ile başlaması neyi değiştirir? (çıkarım)|Kopuş diliyle başlayan hareket, bağ kurmayı öğrenir.|Bildiri iptal edilir.;Ekmek bedava olur.;Lado şiiri bırakır.|“Kahrolsun”dan “teşekkürler”e.
+sec|İkinci sayfanın “Teşekkürler” ile başlaması neyi değiştirir? (çıkarım)|Kopuş diliyle başlayan hareket, bağ kurmayı öğrenir.|Bildiri iptal edilir, gençler bir daha hiç yazmaz.;Fırıncı o günden sonra ekmeği herkese parasız verir.;Lado şiir yazmayı bırakıp fırında çalışmaya başlar.|“Kahrolsun”dan “teşekkürler”e.
 
 @ 6|Edebiyat|{ცისფერყანწელები}
 resim: kesif/se-kafe
@@ -180,10 +180,10 @@ sec|Topluluk hangi kentte doğdu?|{ქუთაისში}|{ბათუმშ
 sec|Derginin adı neydi?|{„ცისფერი ყანწები“}|{„ჯეჯილი“};{„წითელი ვარდი“};{„ძველი ხმა“}|Mavi Boynuzlar.
 dinle|{ჟურნალი მანიფესტით იხსნებოდა.}|Dergi bir bildiriyle açılıyordu.|Dergi kapatıldı.;Bildiri dergiden çıkarıldı.;Derginin bildirisi yoktu.|{-ით}: ile
 [test]
-sec|“Mavi çiçek”in yerine boynuz koymak neyi gösterir? (çıkarım)|Avrupaʼdan alınanı yerli bir nesneyle dönüştürmeyi|Çiçekleri sevmemeyi;Avrupaʼyı reddetmeyi;Renk körlüğünü|Hem … hem …
-sec|Topluluk şiirin nasıl olmasını istiyordu?|hem Gürcü hem Avrupalı|yalnız eski;yalnız halk şiiri;uyaksız ve kısa|{ერთდროულად}
+sec|“Mavi çiçek”in yerine boynuz koymak neyi gösterir? (çıkarım)|Avrupaʼdan alınanı yerli bir nesneyle dönüştürmeyi|Şairlerin çiçekleri hiçbir zaman sevmediğini;Avrupaʼdan gelen her şeyi bütünüyle reddetmeyi;Şairin renkleri iyi ayırt edemediğini|Hem … hem …
+sec|Topluluk şiirin nasıl olmasını istiyordu?|hem Gürcü hem Avrupalı|yalnız eski ve dinsel;yalnız halk şiiri gibi;uyaksız ve çok kısa|{ერთდროულად}
 sirala|“Genç şairler kafede toplanıyordu.”|{ახალგაზრდა პოეტები კაფეში იკრიბებოდნენ.}|{პოეტებმა}|Sürekli geçmiş: yapan eksiz.
-sec|Bir bildiriye “Kimin adına biz?” diye sormak ne işe yarar?|Çağrının kimi dışarıda bıraktığını gösterir.|Yazarın adını öğretir.;Metni kısaltır.;Uyağı bulur.|Listede kim eksik?
+sec|Bir bildiriye “Kimin adına biz?” diye sormak ne işe yarar?|Çağrının kimi dışarıda bıraktığını gösterir.|Bildiriyi yazan kişinin adını öğretir.;Uzun metni iki satıra indirir.;Cümlelere uygun uyağı buldurur.|Listede kim eksik?
 esle|Eşleştir.|{დაჯგუფება}=topluluk;{რედაქტორი}=editör;{ხმაურიანი}=gürültülü;{ევროპული}=Avrupaʼya özgü||Edebiyat topluluğu.
 
 @@ünite testi
@@ -192,7 +192,7 @@ sec|{ნუ გეშინიათ!} ne demektir?|Korkmayın!|Korkuyorlar!;Kor
 dinle|{დავწეროთ მეორე გვერდი!}|İkinci sayfayı yazalım!|İkinci sayfa yazıldı!;Sayfayı iki kez okuyun!;Yan sayfayı silin!|“Biz” buyruğu.
 sirala|“Haydi yeni bir pencere açalım!”|{მოდი, ახალი ფანჯარა გავხსნათ!}|{ფანჯარას}|{მოდი}: haydi.
 sec|“Duyuların karışması”na örnek hangisidir?|{მჟავე შუქი}|{თბილი პური};{მაღალი სახლი};{წითელი ვარდი}|Ekşi ışık.
-sec|{უძველესი} ile {მოძველებული} farkı nedir?|saygılı “çok eski” – küçümseyen “eskimiş”|yeni – eski;tekil – çoğul;fark yoktur|Tavır.
+sec|{უძველესი} ile {მოძველებული} farkı nedir?|saygılı “çok eski” – küçümseyen “eskimiş”|yepyeni – çok eski;tek kişi – çok kişi;hiçbir fark yoktur|Tavır.
 sec|“Mavi Boynuzlar” hangi akımla anılır?|simgecilik|gerçekçilik;klasik kaside;masal|{სიმბოლიზმი}
 dinle|{ის უბრალოდ ადრე მოვიდა.}|O yalnızca erken geldi.|O sıradan biri değildi.;Erken gelmesi yasaktı.;O hiç gelmedi.|Rustaveli için.
 esle|Eşleştir.|{სიახლე}=yenilik;{მეპურე}=ekmekçi;{ჭაბუკი}=delikanlı;{ყანწი}=boynuz||Ünitenin sözcükleri.

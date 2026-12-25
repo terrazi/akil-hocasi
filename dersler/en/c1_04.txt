@@ -16,15 +16,15 @@ orn: Nobody is to leave the room. = Kimse odadan çıkmayacak. (emir)
 soz: be bound to = kesinlikle -ecek
 orn: The storm is bound to end. = Fırtına elbette dinecek.
 [dene]
-sec|{You needn't have cooked.} hangi durumda söylenir?|Yemek yapılmış ama gerek yokmuş.|Yemek yapılmamış.;Yemek yapmak yasak.;Yemek yanmış.|İş yapıldı.
+sec|{You needn't have cooked.} hangi durumda söylenir?|Yemek yapılmış ama gerek yokmuş.|Yemek hiç yapılmamış, herkes aç.;Evde yemek yapmak yasakmış.;Yapılan yemek ocakta yanmış.|İş yapıldı.
 sec|“Kalmanı yeğlerim” hangisidir?|{I would rather you stayed.}|{I would rather you staying.};{I would rather to stay you.};{I rather would stayed.}|Başkası için geçmiş biçim.
-dinle|{He was never to see her again.}|Onu bir daha hiç görmeyecekti.|Onu hiç görmemişti.;Onu görmesi yasaktı.;Onu yeniden gördü.|Yazgı bildiren {be to}
+dinle|{He was never to see her again.}|Onu bir daha hiç görmeyecekti.|Onu daha önce hiç görmemişti.;Onu görmesi yasayla yasaklanmıştı.;Yıllar sonra onu yeniden gördü.|Yazgı bildiren {be to}
 [test]
 sec|{You had better leave now.} cümlesinde saklı olan nedir?|“yoksa kötü olur” uyarısı|“iyi ki gittin” sevinci;“daha önce gittin” bilgisi;“gidebilirsen git” ricası|Uyarı.
 sec|{I didn't need to pay.} büyük olasılıkla ne anlatır?|Ödemedim.|Boşuna ödedim.;Ödeyemedim, param yoktu.;Ödeyeceğim.|{needn't have paid} ile karşılaştır.
 sirala|“Kimse bu kapıyı açmayacak.”|{Nobody is to open this door.}|{opens}|Emir: {be to}
 sec|Boşluğa ne gelir? {She has trained for years. She is ___ to win.}|{bound}|{better};{rather};{need}|Kesin beklenti.
-sec|{I'd rather you didn't sing.} cümlesinde {didn't} neden geçmiştir?|Zamanı değil, dileğin uzaklığını gösterir.|Dün şarkı söylendiği için;Yazım yanlışı olduğu için;Özne çoğul olduğu için|Uzaklık kipi.
+sec|{I'd rather you didn't sing.} cümlesinde {didn't} neden geçmiştir?|Zamanı değil, dileğin uzaklığını gösterir.|Şarkı dün akşam söylenip bittiği için;Bu cümlede bir yazım yanlışı olduğu için;Cümlenin öznesi çoğul olduğu için|Uzaklık kipi.
 
 @ 2|Dil Bilgisi|Sahnede güç dili
 anlat: Sahnede tahtın kimde olduğunu taç değil, dil gösterir. Dört işaret:
@@ -41,13 +41,13 @@ soz: curse = ilenmek, beddua etmek; lanet
 anlat: Tek cümlede iki güç: Öğretenin dili ve o dili öğretene karşı kullanan. Dil verilir, ama nasıl kullanılacağı buyrulamaz.
 [dene]
 sec|Sahnede gücü gösteren en küçük sözcük hangisidir?|{my}|{and};{on};{oh}|İyelik.
-sec|Bir kişi birden {you} yerine {thou} derse ne olabilir?|İlişkinin uzaklığı değişmiştir.|Yazar yorulmuştur.;Çoğul olmuştur.;Oyun bitmiştir.|Yakınlık ya da küçümseme.
+sec|Bir kişi birden {you} yerine {thou} derse ne olabilir?|İlişkinin uzaklığı değişmiştir.|Oyunu yazan kişi yorulmuştur.;Karşıdaki kişi sayısı artmıştır.;Oyunun son sahnesi bitmiştir.|Yakınlık ya da küçümseme.
 dinle|{You taught me language.}|Bana dil öğrettiniz.|Dilimi tuttunuz.;Dilinizi öğrettim.;Bana dilinizi verin.|Calibanʼın sözü.
 [test]
-sec|Calibanʼın yanıtı neden güçlüdür? (çıkarım)|Kendisine verilen aracı verene karşı çevirir.|Çok uzundur.;Şarkı biçimindedir.;Yabancı dildedir.|Dil buyrulamaz.
-sec|Hangi replik güçsüz konumdaki kişinindir?|{If it please you, sir, might I speak?}|{Come here.};{Be quiet, all of you.};{My ship leaves at noon.}|İzin isteyen.
+sec|Calibanʼın yanıtı neden güçlüdür? (çıkarım)|Kendisine verilen aracı verene karşı çevirir.|Oyundaki bütün sözlerden daha uzundur.;Sözünü şarkı biçiminde söyler.;Kimsenin bilmediği yabancı bir dilde konuşur.|Dil buyrulamaz.
+sec|Hangi replik güçsüz konumdaki kişinindir?|{If it please you, sir, might I speak?}|{Come here and hold this rope.};{Be quiet, all of you, at once.};{My ship leaves at noon today.}|İzin isteyen.
 sirala|“Kimse bana buyuramaz.”|{Nobody can give me commands.}|{commanding}|{give commands}
-sec|Efendinin hizmetçisini adıyla çağırmaya başlaması ne sezdirir? (çıkarım)|Onu bir kişi olarak görmeye başladığını|Adını yeni öğrendiğini;Kızdığını;Oyunun komedi olduğunu|Ad vermek, ad takmak.
+sec|Efendinin hizmetçisini adıyla çağırmaya başlaması ne sezdirir? (çıkarım)|Onu bir kişi olarak görmeye başladığını|Adını o gün ilk kez öğrendiğini;Ona her zamankinden çok kızdığını;Oyunun aslında bir komedi olduğunu|Ad vermek, ad takmak.
 esle|Eşleştir.|{obey}=söz dinlemek;{command}=buyruk;{curse}=ilenmek;{thou}=sen (eski)||Güç dili.
 
 @ 3|Sözcük|Büyü, sürgün, bağış
@@ -69,14 +69,14 @@ anlat: Bağışlama ölçeği: {excuse} (küçük kusur) → {pardon} (resmî ba
 soz: pardon = bağışlamak (resmî)
 orn: He forgave his brother, but they were never fully reconciled. = Kardeşini bağışladı ama hiçbir zaman tam barışmadılar.
 [dene]
-sec|{usurp} ne demektir?|yetkiyi zorla ele geçirmek|bağışlamak;yolculuk etmek;şarkı söylemek|Taht çalmak.
+sec|{usurp} ne demektir?|yetkiyi zorla ele geçirmek|suçluyu tümüyle bağışlamak;gemiyle yolculuk etmek;yüksek sesle şarkı söylemek|Taht çalmak.
 sec|Hangisi iki kişinin çabasını ister?|{reconcile}|{forgive};{excuse};{pardon}|Barışmak.
 dinle|{The duke was banished.}|Dük sürgün edildi.|Dük evlendi.;Dük geri döndü.;Dükü alkışladılar.|{banish}
 [test]
-sec|{spell} sözcüğünün iki anlamını ne birleştirir?|doğru sırayla söylenen sözün gücü|deniz ve ada;ad ve soyad;soru ve yanıt|Büyü ve harf.
+sec|{spell} sözcüğünün iki anlamını ne birleştirir?|doğru sırayla söylenen sözün gücü|uzak bir deniz ile küçük bir ada;kişinin adı ile soyadı;sorulan soru ile yanıtı|Büyü ve harf.
 sec|{mercy} sözcüğüne karşıt tutum hangisidir?|{revenge}|{shipwreck};{spirit};{island}|Merhamet – öç.
 sirala|“Kazazedeler kıyıda bir ateş yaktı.”|{The castaways lit a fire on the beach.}|{light}|Geçmiş: {lit}
-sec|{He forgave her, but they were not reconciled.} ne demektir?|Bağışladı ama ilişki eskisi gibi olmadı.|Bağışlamadı, barıştı.;Hiç kavga etmediler.;Yeniden evlendiler.|İki ayrı iş.
+sec|{He forgave her, but they were not reconciled.} ne demektir?|Bağışladı ama ilişki eskisi gibi olmadı.|Onu bağışlamadı ama yine de barıştı.;Aralarında hiçbir kavga geçmemişti.;Bir yıl sonra yeniden evlendiler.|İki ayrı iş.
 esle|Eşleştir.|{enchant}=büyülemek;{banish}=sürmek;{castaway}=kazazede;{mercy}=merhamet||Adanın sözcükleri.
 
 @ 4|Konuşma|Ada kimin?
@@ -106,10 +106,10 @@ sec|Priyaʼya göre ada kimin?|{Caliban's}|{Prospero's};{Ariel's};{the audience'
 sec|Ariel ne yapıyor?|gün sayıyor|adayı satıyor;dil öğretiyor;gemi yapıyor|Özgürlüğünü bekliyor.
 dinle|{He ought to have known better.}|Daha iyi bilmesi gerekirdi.|Onu daha iyi tanımalıyım.;Daha iyisini biliyordu.;İyileşmesi gerek.|Suçlama.
 [test]
-sec|Prosperoʼnun kendi kaybı neden durumu “ağırlaştırır”? (çıkarım)|Çektiği haksızlığı bildiği hâlde başkasına yapmıştır.|Daha çok adası olur.;Kitapları kaybolmuştur.;Kızı üzülmüştür.|{Which makes it worse.}
-sec|Yönetmenin son önerisi neye dayanır?|Belirsizliği oyuncu değil, seyirci yaşamalıdır.|Oyuncular metni bilmez.;Seyirci uyumalıdır.;Ada haritada yoktur.|{Let the audience do the doubting.}
+sec|Prosperoʼnun kendi kaybı neden durumu “ağırlaştırır”? (çıkarım)|Çektiği haksızlığı bildiği hâlde başkasına yapmıştır.|Kaybettiği dukalık yerine artık daha çok adası vardır.;Çok sevdiği kitapları denizde kaybolup gitmiştir.;Kızı onun bu durumuna çok üzülmüştür.|{Which makes it worse.}
+sec|Yönetmenin son önerisi neye dayanır?|Belirsizliği oyuncu değil, seyirci yaşamalıdır.|Oyuncular metni hiç bilmeden sahneye çıkmalıdır.;Seyirci son sahnede uyuyakalmalıdır.;Oyundaki ada hiçbir haritada bulunmaz.|{Let the audience do the doubting.}
 sirala|“Metin aynı ama sorular yeni.”|{The text is the same, but the questions are new.}|{news}|Okuma tarihi.
-sec|20. yüzyılda okumayı ne değiştirdi?|sömürge deneyimi yaşamış okurların bakışı|yeni bir son sayfanın bulunması;Prosperoʼnun adının değişmesi;oyunun kısaltılması|Yeni sorular.
+sec|20. yüzyılda okumayı ne değiştirdi?|sömürge deneyimi yaşamış okurların bakışı|oyuna yeni bir son sayfanın bulunması;Prosperoʼnun adının sonradan değiştirilmesi;oyunun sahnede yarı yarıya kısaltılması|Yeni sorular.
 esle|Eşleştir.|{rightful}=hak sahibi;{justify}=haklı göstermek;{rehearse}=prova yapmak;{claim}=hak iddiası||Prova sözleri.
 
 @ 5|Okuma|{The Last Task}
@@ -149,11 +149,11 @@ sec|Ariel kaç yıl hizmet etmiş?|{twelve}|{two};{six};{twenty}|On iki.
 sec|Efendisi neyi kapattı?|{his book}|{the door};{his eyes only};{the harbour}|Kitabını.
 dinle|{I needn't have practised.}|Boşuna çalışmışım.|Hiç çalışmadım.;Çalışmam gerekiyordu.;Çalışmak yasaktı.|{needn't have}
 [test]
-sec|{"Would I?"} sorusu neyi ele verir? (çıkarım)|Kendi duygusundan artık emin olmadığını|Arielʼi duymadığını;Kitabı bitirdiğini;Yaşlı adamı tanımadığını|Kapı aralanır.
-sec|Kitabın sayfa bitmeden kapanması neden önemlidir? (çıkarım)|Büyünün (gücün) yerini insana dönüş alır.|Sayfa yırtılmıştır.;Hava kararmıştır.;Kitap sıkıcıdır.|Öçten vazgeçiş.
-sec|Arielʼin özgürlükte de bir kayıp duyduğunu en iyi hangi kanıt gösterir?|{a little, and a little, and looking back}|{At six the wind was fair.};{I had kept some ready.};{like a boy playing with a lamp}|Kanıt hangisi?
+sec|{"Would I?"} sorusu neyi ele verir? (çıkarım)|Kendi duygusundan artık emin olmadığını|Arielʼin söylediğini iyi duyamadığını;Büyü kitabını sonuna dek okuduğunu;Karşısındaki yaşlı adamı tanımadığını|Kapı aralanır.
+sec|Kitabın sayfa bitmeden kapanması neden önemlidir? (çıkarım)|Büyünün (gücün) yerini insana dönüş alır.|Kitabın son sayfaları eskiyip yırtılmıştır.;Hava karardığı için artık okunamamaktadır.;Kitap okunamayacak kadar sıkıcı bir yere gelmiştir.|Öçten vazgeçiş.
+sec|Arielʼin özgürlükte de bir kayıp duyduğunu en iyi hangi kanıt gösterir?|{a little, and a little, and looking back}|{At six the wind was fair, and we set the sails.};{I had kept some ready for the last morning.};{like a small boy playing with a lamp}|Kanıt hangisi?
 sirala|“İnsan olsaydım üzülürdüm.”|{I would be sorry if I were human.}|{am}|Gerçekdışı koşul: {were}
-sec|{freedom, too, has weather} eğretilemesi ne söyler? (çıkarım)|Özgür olmak duyguların değişmesini bitirmez.|Özgürlük yazın gelir.;Yağmurda gidilmez.;Hava raporu gerekir.|Özlemin havası.
+sec|{freedom, too, has weather} eğretilemesi ne söyler? (çıkarım)|Özgür olmak duyguların değişmesini bitirmez.|Özgürlüğe insan ancak yaz aylarında kavuşur.;Yağmur yağarken adadan ayrılmak olanaksızdır.;Yola çıkmadan önce hava raporu gerekir.|Özlemin havası.
 
 @ 6|Edebiyat|{The Tempest}: Asayı kırmak
 resim: kesif/sa-tiyatro
@@ -179,10 +179,10 @@ sec|Oyuna esin veren gerçek kaza nerede oldu?|{Bermuda}|{Iceland};{Vienna};{Sco
 sec|Folioʼda bu oyun nerededir?|{first}|{last};{in the middle};{not included}|En başta.
 dinle|{He breaks his staff.}|Asasını kırar.|Çalışanlarını kovar.;Gemisini batırır.;Kitabını okur.|{staff}: asa.
 [test]
-sec|“Prospero = Shakespeare” okumasına hangi olgu karşı çıkar?|Shakespeareʼin sonra da ortak oyunlar yazması|Oyunun adada geçmesi;Folioʼnun kalın olması;Kralın oyunu izlemesi|{collaborate}
+sec|“Prospero = Shakespeare” okumasına hangi olgu karşı çıkar?|Shakespeareʼin sonra da ortak oyunlar yazması|Oyunun baştan sona bir adada geçmesi;Folioʼnun taşınmayacak kadar kalın olması;Oyunu kralın da saraydan izlemiş olması|{collaborate}
 sec|{O brave new world} sözü zamanla nasıl değişti?|Sevinçten alaya kaydı.|Alaydan duaya döndü.;Unutuldu.;Deniz terimi oldu.|Bir roman adı.
 sirala|“Seyirciden onu özgür bırakmasını ister.”|{He asks the audience to set him free.}|{freedom}|{ask … to do}
-sec|“Tam zamanında” sözü bu oyunu tragedyadan nasıl ayırır? (çıkarım)|Kahraman geri dönülmez noktadan önce vazgeçer.|Oyun daha kısadır.;Kahraman hiç güç kullanmaz.;Hiç kimse kötülük yapmamıştır.|Bağışlama.
+sec|“Tam zamanında” sözü bu oyunu tragedyadan nasıl ayırır? (çıkarım)|Kahraman geri dönülmez noktadan önce vazgeçer.|Oyun bütün tragedyalardan çok daha kısa sürer.;Kahraman oyun boyunca hiç güç kullanmaz.;Oyundaki kişilerin hiçbiri kötülük yapmamıştır.|Bağışlama.
 esle|Eşleştir.|{tempest}=fırtına;{farewell}=veda;{applause}=alkış;{epilogue}=son söz||Perdenin kapanışı.
 
 @@ünite testi

@@ -18,12 +18,12 @@ anlat: Ölçek: {უეჭველია} (kanıt tam) → {როგორც 
 [dene]
 sec|{განხილულია} ne demektir?|ele alınmıştır|ele alacağım;ele almadı;ele al|Yapan geri çekilir.
 sec|En kesin olan hangisidir?|{უეჭველია}|{სავარაუდოდ};{შეიძლება ითქვას};{როგორც ჩანს}|Kuşkusuz.
-dinle|{სტატიაში განხილულია სამი ლექსი.}|Makalede üç şiir ele alınmıştır.|Üç makale yazılmıştır.;Şiirde üç kişi var.;Makale üç kez okundu.|{განხილულია}
+dinle|{სტატიაში განხილულია სამი ლექსი.}|Makalede üç şiir ele alınmıştır.|Dergide üç ayrı makale yazılmıştır.;Şiirde üç kişinin adı geçiyor.;Bu makale üç kez okunmuştur.|{განხილულია}
 [test]
-sec|{შედარება} hangi eylemin adıdır?|karşılaştırma|yazma;okuma;sayma|Masdar.
+sec|{შედარება} hangi eylemin adıdır?|karşılaştırma|yazma işi;okuma işi;sayma işi|Masdar.
 sec|Elinde yalnız küçük bir iz varsa hangisini seçersin?|{როგორც ჩანს}|{უეჭველია};{ყველამ იცის};{ძირს}|Kanıt kadar söz.
 sirala|“Çalışmada iki sürüm karşılaştırılmıştır.”|{ნაშრომში ორი ვარიანტია შედარებული.}|{შედარება}|Sonuç biçimi; sayıdan sonra tekil.
-sec|Akademik dil neden “ben”den kaçınır? (çıkarım)|Dikkati yazardan kanıta çevirmek için|Yazar utandığı için;Fiiller kısalsın diye;Okur kızmasın diye|Olgu önde.
+sec|Akademik dil neden “ben”den kaçınır? (çıkarım)|Dikkati yazardan kanıta çevirmek için|Yazar kendinden söz etmekten utandığı için;Cümledeki fiiller biraz kısalsın diye;Okur yazara hiç kızmasın diye|Olgu önde.
 esle|Eşleştir.|{ანალიზი}=çözümleme;{შედარება}=karşılaştırma;{განხილვა}=ele alma;{სავარაუდოდ}=büyük olasılıkla||Akademik kutu.
 
 @ 2|Dil Bilgisi|Üç pencere: biçim, tarih, okur
@@ -40,9 +40,9 @@ orn: ამ ნაშრომში ლექსს მკითხველი
 [dene]
 sec|“Metin nasıl yapılmış?” hangi pencerenin sorusudur?|biçimci|tarihsel;okur odaklı;hiçbiri|Yapı.
 sec|Tarihsel eleştiri en çok neye bakar?|{კონტექსტი}|{რითმა};{ჩემი განწყობა};{ფონტი}|Bağlam.
-dinle|{ლექსს მკითხველის თვალით ვუყურებ.}|Şiire okurun gözüyle bakıyorum.|Okur şiire bakmıyor.;Şiirin gözleri var.;Okura şiir okuyorum.|{თვალით}
+dinle|{ლექსს მკითხველის თვალით ვუყურებ.}|Şiire okurun gözüyle bakıyorum.|Okur şiire hiç bakmıyor.;Bu şiirin gerçekten gözleri var.;Okura yüksek sesle şiir okuyorum.|{თვალით}
 [test]
-sec|Biçimci eleştirinin kör noktası nedir?|çağı ve koşulları unutması|uyağı görmemesi;yinelemeyi saymaması;metne bakmaması|Pencere dışı.
+sec|Biçimci eleştirinin kör noktası nedir?|çağı ve koşulları unutması|dizelerdeki uyağı görmemesi;yinelenen sözcükleri saymaması;metnin kendisine hiç bakmaması|Pencere dışı.
 sec|İyi eleştirmen hangi pencerede durduğunu neden söyler? (çıkarım)|Okur, savın sınırını bilsin diye|Yazı uzasın diye;Kural öyle dediği için;Öteki pencereleri kapatmak için|Dürüstlük.
 sirala|“Bağlam şiirin anlamını değiştirir.”|{კონტექსტი ლექსის მნიშვნელობას ცვლის.}|{მნიშვნელობა}|1. dizi: nesne {-ს}
 sec|“Burada duraksıyorum, çünkü yanıt yok” hangi eleştiridir?|okur odaklı|tarihsel;biçimci;hiçbiri|Bende ne yapıyor?
@@ -73,7 +73,7 @@ dinle|{ციტატას წყარო სჭირდება.}|Alıntı
 sec|Hangisi aşırmadır?|kaynağı yazılmamış alıntı|dipnotlu alıntı;kısa ve tırnaklı alıntı;kendi yorumun|{პლაგიატი}
 sec|{ჰიპოთეზა} ile {დასკვნა} arasındaki sıra nedir?|önce varsayım, sonra sonuç|önce sonuç, sonra varsayım;ikisi aynıdır;ikisi de dipnottadır|Yolun başı ve sonu.
 sirala|“Araştırmacı kaynağı dipnotta gösterdi.”|{მკვლევარმა წყარო სქოლიოში მიუთითა.}|{წყაროს}|2. dizi: nesne eksiz.
-sec|Bellek ipucu ile köken bilgisini ayırmak neden önemlidir?|Hoş bir benzerlik kanıt sayılmasın diye|Sözcük kısalsın diye;Kökler gizlidir diye;Bellek zayıftır diye|Dürüst dilci.
+sec|Bellek ipucu ile köken bilgisini ayırmak neden önemlidir?|Hoş bir benzerlik kanıt sayılmasın diye|Ezberlenecek uzun sözcükler kısalsın diye;Sözcüklerin kökleri herkesten gizlidir diye;İnsan belleği yaşla zayıflar diye|Dürüst dilci.
 esle|Eşleştir.|{სტატია}=makale;{სქოლიო}=dipnot;{ბიბლიოგრაფია}=kaynakça;{მეთოდი}=yöntem||Kuram terimleri.
 
 @ 4|Konuşma|Seminer sunumu
@@ -101,12 +101,12 @@ anlat: Şimdi sen konuş: İki dakikalık sunum: Sevdiğin bir şarkıda ya da �
 [dene]
 sec|Ana kaç şiir çözümledi?|{თორმეტი}|{ორი};{ასი};{ოცი}|On iki.
 sec|Ana neyi değiştirecek?|{სათაურს}|{ლექსს};{პროფესორს};{კუთხეს}|Başlık.
-dinle|{განმეორება მეხსიერებას ემსახურება.}|Yineleme belleğe hizmet eder.|Bellek yinelenmez.;Yineleme sıkıcıdır.;Belleğini yinele.|Anaʼnın savı.
+dinle|{განმეორება მეხსიერებას ემსახურება.}|Yineleme belleğe hizmet eder.|Bellek kendini hiç yinelemez.;Yineleme okuru her zaman sıkar.;Ezberini her gün yinele.|Anaʼnın savı.
 [test]
-sec|Başlığın daralması savı neden güçlendirir? (çıkarım)|Kanıtın taşıyabileceği kadar ileri sürülür.|Kısa başlık güzeldir.;Hoca öyle ister.;Şiirler azalır.|On iki şiir, tek yöre.
-sec|Ana karşı açıklamaya nasıl yanıt verir?|onu savının içine alarak|duymazdan gelerek;kızarak;konuyu değiştirerek|{ესეც მეხსიერებაა!}
+sec|Başlığın daralması savı neden güçlendirir? (çıkarım)|Kanıtın taşıyabileceği kadar ileri sürülür.|Kısa başlıklar kapakta daha güzel görünür.;Hoca bütün başlıkların kısa olmasını ister.;Böylece okunacak şiir sayısı azalır.|On iki şiir, tek yöre.
+sec|Ana karşı açıklamaya nasıl yanıt verir?|onu savının içine alarak|itirazı duymazdan gelerek;soranlara açıkça kızarak;hemen konuyu değiştirerek|{ესეც მეხსიერებაა!}
 sirala|“Dar sav geniş savdan daha sağlamdır.”|{ვიწრო არგუმენტი ფართოზე მყარია.}|{ფართოს}|{-ზე}: karşılaştırma
-sec|{„ჩაიწერეთ, სანამ დაგავიწყდებათ“} sözü neden gülümsetir? (çıkarım)|Konu zaten unutma ve bellektir.|Hoca okuma bilmez.;Kalem yoktur.;Sunum bitmemiştir.|İnce ironi.
+sec|{„ჩაიწერეთ, სანამ დაგავიწყდებათ“} sözü neden gülümsetir? (çıkarım)|Konu zaten unutma ve bellektir.|Hoca aslında okuma yazma bilmez.;Sınıfta hiç kimsede kalem yoktur.;Ana sunumunu daha bitirmemiştir.|İnce ironi.
 esle|Eşleştir.|{მოხსენება}=sunum;{სათაური}=başlık;{შენიშვნა}=not;{განმეორება}=yineleme||Seminer.
 
 @ 5|Okuma|{ერთი ლექსი, სამი ფანჯარა}
@@ -144,11 +144,11 @@ sec|Şiiri kim yazmıştı?|{ღამის დარაჯმა}|{პრო�
 sec|Nikaʼya göre şiirin biçimi nedir?|{წრე}|{კიბე};{ხე};{ხიდი}|Halka.
 dinle|{მე არ ვიცოდი, რომ მელოდა.}|Beni beklediğini bilmiyordum.|Onu beklediğimi biliyordu.;Beklemeyi bilmiyordum.;Bekleyen yoktu.|{მელოდა}
 [test]
-sec|Otar Beyʼin şiiri “sanki ilk kez” okuması ne gösterir? (çıkarım)|Yazarın da kendi metninin okuru olabileceğini|Şiiri unuttuğunu;Okuma bilmediğini;Şiirin başkasının olduğunu|Niyet ≠ anlam.
-sec|Lukaʼnın okumasının sonunda haklı çıktığını hangi kanıt destekler?|{„მე არ ვიცოდი, რომ მელოდა.“}|{„სად იპოვეთ?“};{ცარცი აიღო};{დერეფანში, იატაკზე}|Kanıt hangisi? Işık unutkanlık değildi.
-sec|Profesör yazar adının yerini neden boş bırakıyor? (çıkarım)|Anlamı tek bir kişiye kapatmamak için|Adı bilmediği için;Bekçiye kızdığı için;Tebeşir bittiği için|Dört düşünce yan yana.
+sec|Otar Beyʼin şiiri “sanki ilk kez” okuması ne gösterir? (çıkarım)|Yazarın da kendi metninin okuru olabileceğini|Yıllar önce yazdığı şiiri bütünüyle unuttuğunu;Yaşlandığı için artık okuma bilmediğini;Şiirin aslında başka birine ait olduğunu|Niyet ≠ anlam.
+sec|Lukaʼnın okumasının sonunda haklı çıktığını hangi kanıt destekler?|{„მე არ ვიცოდი, რომ მელოდა.“}|{„სად იპოვეთ ეს ფურცელი?“};{პროფესორმა ცარცი აიღო};{დერეფანში, იატაკზე ეგდო}|Kanıt hangisi? Işık unutkanlık değildi.
+sec|Profesör yazar adının yerini neden boş bırakıyor? (çıkarım)|Anlamı tek bir kişiye kapatmamak için|Yazarın adını kendisi de bilmediği için;Okulun bekçisine çok kızdığı için;Elindeki tebeşir o anda bittiği için|Dört düşünce yan yana.
 sirala|“Bekçi şiiri bir kez daha okudu.”|{დარაჯმა ლექსი კიდევ ერთხელ წაიკითხა.}|{ლექსს}|2. dizi: nesne eksiz.
-sec|Öykü “her yorum doğrudur” der mi? (çıkarım)|Hayır, yorumlar metne ve yaşantıya dayanır.|Evet, kanıt gereksizdir.;Hayır, yalnız yazar haklıdır.;Evet, çünkü şiir kısadır.|Ölçülü sonuç.
+sec|Öykü “her yorum doğrudur” der mi? (çıkarım)|Hayır, yorumlar metne ve yaşantıya dayanır.|Evet, bir yorum için hiçbir kanıt gerekmez.;Hayır, şiiri yalnız yazarı doğru yorumlar.;Evet, çünkü okunan şiir çok kısadır.|Ölçülü sonuç.
 
 @ 6|Edebiyat|Bir şiire üç bakış: eleştiri okulları
 resim: foto/1f50d
@@ -169,23 +169,23 @@ anlat: Geriye bak: Bu programda üç pencereyi zaten kullandın. Biçim: şairi 
 anlat: Eleştirinin ahlakı: 1) Önce doğru aktar. 2) Güçlü yanını söyle. 3) Kanıtla itiraz et. 4) Yazarı değil metni eleştir.
 anlat: Şimdi sen yaz: Kaynakçalı kısa inceleme: on beş cümle. Bu programda okuduğun bir metni seç, iki pencereden bak ve sonunda hangisinin daha çok şey gösterdiğini gerekçesiyle yaz.
 [dene]
-sec|Biçimcilere göre teknik ne yapar?|{ნაცნობს უცნობად აქცევს}|{ტექსტს მალავს};{მკითხველს აძინებს};{ავტორს აქებს}|Alışkanlığı kırma.
-sec|İyi eleştirmen neye benzetiliyor?|okumanın dostuna|yargıca;satıcıya;bekçiye|{კითხვის მეგობარი}
+sec|Biçimcilere göre teknik ne yapar?|{ნაცნობს უცნობად აქცევს}|{ტექსტს მკითხველს უმალავს};{მკითხველს მალე აძინებს};{ავტორს ხმამაღლა აქებს}|Alışkanlığı kırma.
+sec|İyi eleştirmen neye benzetiliyor?|okumanın dostuna|mahkemenin yargıcına;dükkânın satıcısına;kapının bekçisine|{კითხვის მეგობარი}
 dinle|{ტექსტი ჰაერში არ კიდია.}|Metin havada asılı durmaz.|Metin duvara asılıdır.;Havada metin okunmaz.;Metin kaybolmaz.|Tarihsel eleştiri.
 [test]
 sec|“Kapı kolunu ilk kez gören gibi anlat” alıştırması hangi düşünceden doğar?|alışkanlığı kırma|kaynakça yazma;tarih verme;dipnot koyma|Biçimciler.
-sec|“Yazarı değil metni eleştir” neden önemlidir? (çıkarım)|Tartışmayı kişiye saldırıdan korur.|Yazar hep haklıdır.;Metin yanıt verir.;Eleştiri yasaktır.|Eleştirinin ahlakı.
+sec|“Yazarı değil metni eleştir” neden önemlidir? (çıkarım)|Tartışmayı kişiye saldırıdan korur.|Yazar yazdığı her konuda hep haklıdır.;Metin kendisine sorulana yanıt verir.;Bir yazarı eleştirmek yasaktır.|Eleştirinin ahlakı.
 sirala|“İyi eleştirmen metnin dostudur.”|{კარგი კრიტიკოსი ტექსტის მეგობარია.}|{ტექსტს}|{-ის}: -in
-sec|Eleştiriden önce doğru aktarmak ne sağlar?|Gerçekten söylenen şeye itiraz etmeyi|Yazıyı uzatmayı;Yazarı övmeyi;Kaynakçayı atlamayı|İlk adım.
+sec|Eleştiriden önce doğru aktarmak ne sağlar?|Gerçekten söylenen şeye itiraz etmeyi|Yazılan yazıyı olabildiğince uzatmayı;Yazarı baştan sona yalnız övmeyi;Sondaki kaynakçayı yazmadan geçmeyi|İlk adım.
 esle|Eşleştir.|{ხერხი}=teknik;{მსაჯული}=yargıç;{განზრახვა}=niyet;{ნაცნობი}=tanıdık||Eleştiri sözcükleri.
 
 @@ünite testi
-sec|“Denebilir ki” hangisidir?|{შეიძლება ითქვას, რომ}|{უეჭველია, რომ};{ძირს};{ნუ ამბობ}|Ölçülü sav.
+sec|“Denebilir ki” hangisidir?|{შეიძლება ითქვას, რომ}|{უეჭველია და ცხადია, რომ};{ძირს ძველი წესები!};{ნუ ამბობ ამას, რომ}|Ölçülü sav.
 sec|Alıntının üç koşulu arasında hangisi yoktur?|uyaklı olmak|kısa olmak;tırnak içinde olmak;kaynaklı olmak|Aşırmadan korunma.
 dinle|{მკვლევარი კვალს მიჰყვება.}|Araştırmacı izi sürüyor.|Araştırmacı iz bırakmaz.;Araştırmacı yolu kapattı.;İz kayboldu.|{კვალი}
 sirala|“Makale yeni bir yöntem gösteriyor.”|{სტატია ახალ მეთოდს გვიჩვენებს.}|{მეთოდი}|1. dizi: nesne {-ს}
 sec|“Metin ne zaman ve kim için yazıldı?” hangi pencerenin sorusudur?|tarihsel|biçimci;okur odaklı;hiçbiri|Bağlam.
-sec|Karşı açıklamaya en iyi yanıt nedir?|kanıtla sınamak ya da savın içine almak|susmak;alay etmek;konuyu değiştirmek|Ana gibi.
+sec|Karşı açıklamaya en iyi yanıt nedir?|kanıtla sınamak ya da savın içine almak|hiçbir şey söylemeden susup beklemek;itiraz edenle inceden alay etmek;hemen başka bir konuya geçmek|Ana gibi.
 sec|{დასკვნა} ne demektir?|sonuç|başlık;dipnot;yöntem|Yolun sonu.
 dinle|{ციტატა მოკლე უნდა იყოს.}|Alıntı kısa olmalı.|Alıntı uzun olmalı.;Alıntı yoktu.;Kısa bir soru sor.|{უნდა იყოს}
 esle|Eşleştir.|{ანთია}=yanıyor;{დარაჯი}=bekçi;{მკვლევარი}=araştırmacı;{ციტატა}=alıntı||Ünitenin sözcükleri.

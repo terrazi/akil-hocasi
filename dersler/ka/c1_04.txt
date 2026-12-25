@@ -18,7 +18,7 @@ anlat: Okuma yöntemi: önce fiili bul → sonra bağlacı → sonra ekleri çö
 [dene]
 sec|{რამეთუ} bugün nasıl söylenir?|{რადგან}|{როგორც};{ახლა};{ეს}|Çünkü.
 sec|{ციხესა მას შინა} bugünkü dille nedir?|{იმ ციხეში}|{ციხიდან};{ციხის გარეთ};{ციხე შინ}|O kalede.
-dinle|{ახლა დანამდვილებით გეტყვით.}|Şimdi size kesin olarak söyleyeceğim.|Şimdi gelecek misiniz?;Artık söylemeyeceğim.;Az önce söylediniz.|Bugünkü biçim.
+dinle|{ახლა დანამდვილებით გეტყვით.}|Şimdi size kesin olarak söyleyeceğim.|Şimdi bize kesin gelecek misiniz?;Artık size hiçbir şey söylemeyeceğim.;Siz bunu az önce kesin söylediniz.|Bugünkü biçim.
 [test]
 sec|{ვითარცა} sözcüğünün bugünkü eşi hangisidir?|{როგორც}|{რადგან};{თუმცა};{სანამ}|Gibi.
 sec|Eski {ასული ვარდანისი} bugün nasıl dizilir?|{ვარდანის ასული}|{ასულის ვარდანი};{ვარდანი ასულს};{ასულმა ვარდანმა}|Tamlayan öne geçti.
@@ -38,12 +38,12 @@ anlat: Üçüncüsü yüzünden metin eleştirisinin ünlü bir ilkesi vardır: 
 orn: გადამწერმა რთული სიტყვა მარტივით შეცვალა. = Kopyacı zor sözcüğü kolayıyla değiştirdi.
 anlat: En çok nüshanın söylediği hep doğru değildir: On kopya aynı yanlış kopyadan çıkmış olabilir. Nüshalar sayılmaz, tartılır.
 [dene]
-sec|Göz atlaması ne zaman olur?|iki satır aynı sözcükle bitince|mürekkep azalınca;yazar değişince;kitap kapanınca|Göz yanlış satıra döner.
-sec|“Güç okuma yeğdir” neden?|Kopyacı zoru kolaylaştırır, kolayı zorlaştırmaz.|Zor metin daha güzeldir.;Eski insanlar zor konuşurdu.;Okur zoru sever.|İyi niyetli düzeltme.
+sec|Göz atlaması ne zaman olur?|iki satır aynı sözcükle bitince|kopyacının mürekkebi azalınca;kitabı yazan kişi değişince;kitap birden kapanınca|Göz yanlış satıra döner.
+sec|“Güç okuma yeğdir” neden?|Kopyacı zoru kolaylaştırır, kolayı zorlaştırmaz.|Zor yazılmış metin her zaman daha güzeldir.;Eski çağda insanlar hep zor konuşurdu.;Okurlar zor metinleri daha çok sever.|İyi niyetli düzeltme.
 dinle|{დედანი დაკარგულია.}|Özgün metin kayıptır.|Özgün metin bulundu.;Kopya çok yeni.;Kitap kapalı.|{დედანი}
 [test]
-sec|On nüsha “ev”, bir eski nüsha az bilinen bir sözcük diyor. Ne yaparsın?|Nüshaların birbirinden mi çoğaldığını araştırırım.|Hemen çoğunluğu seçerim.;İkisini de silerim.;Yeni sözcük uydururum.|Sayma, tart.
-sec|{ვარიანტი} metin eleştirisinde nedir?|nüshalar arasındaki farklı okuma|kapak resmi;önsöz;dipnot sayısı|Fark.
+sec|On nüsha “ev”, bir eski nüsha az bilinen bir sözcük diyor. Ne yaparsın?|Nüshaların birbirinden mi çoğaldığını araştırırım.|Hiç araştırmadan hemen çoğunluğun yazdığını seçerim.;İki sözcüğü de siler, yerini boş bırakırım.;Oraya uygun yeni bir sözcük uydururum.|Sayma, tart.
+sec|{ვარიანტი} metin eleştirisinde nedir?|nüshalar arasındaki farklı okuma|kitabın kapağındaki resim;yazarın yazdığı önsöz;sayfadaki dipnot sayısı|Fark.
 sirala|“Kopyacı bir satırı atladı.”|{გადამწერმა ერთი სტრიქონი გამოტოვა.}|{სტრიქონს}|2. dizi: nesne eksiz.
 sec|İçinden okurken benzer sesi yazmak hangi izdir?|kulak yanlışı|göz atlaması;iyi niyet;dipnot|Ses.
 esle|Eşleştir.|{ნუსხა}=yazma kopya;{გადამწერი}=kopyacı;{დანაკლისი}=eksik yer;{დედანი}=özgün metin||Yazmanın yaşamı.
@@ -73,7 +73,7 @@ dinle|{წიგნმა ჩვენამდე მოაღწია.}|Kitap
 sec|{დაათარიღა} ne demektir?|tarihledi|tarif etti;dağıttı;tamir etti|{თარიღი}: tarih.
 sec|Parşömen hangisidir?|{ეტრატი}|{მელანი};{ქაღალდი};{სტამბა}|İşlenmiş deri.
 sirala|“El yazması müzede korunuyor.”|{ხელნაწერი მუზეუმშია შენახული.}|{მუზეუმი}|{-ში}
-sec|Kenar notları tarihçi için neden değerlidir? (çıkarım)|Ana metnin söylemediği günlük yaşamı ele verir.|Daha güzel yazılmıştır.;Hep doğrudur.;Kısadır.|Kopyacının sesi.
+sec|Kenar notları tarihçi için neden değerlidir? (çıkarım)|Ana metnin söylemediği günlük yaşamı ele verir.|Kenarlara ana metinden daha güzel yazılmıştır.;Kenarda yazılan her bilgi kesinlikle doğrudur.;Kısa oldukları için çabuk okunurlar.|Kopyacının sesi.
 esle|Eşleştir.|{მელანი}=mürekkep;{კალამი}=kalem;{უცნობი}=bilinmeyen;{გამოქვეყნება}=yayımlama||Yazı odası.
 
 @ 4|Konuşma|“Ve” ile başlayan kitap
@@ -97,13 +97,13 @@ anlat: Son yanıtta {კითხვა} iki anlamlıdır: hem “soru” hem �
 anlat: Şimdi sen konuş: Beklenmedik bir sözcükle başlayan bir kitap ya da masal seç (ya da uydur). Üç açıklama getir, her birinin hangi kanıta gerek duyduğunu söyle.
 [dene]
 sec|Yapıt hangi sözcükle başlıyor?|{და}|{აწ};{ხოლო};{რამეთუ}|Ve.
-sec|Ana ikinci olarak neyi öneriyor?|metnin bir mektup olduğunu|yazarın acelesini;matbaa yanlışını;şiir olduğunu|{წერილია}
-dinle|{წიგნი თითქოს შუიდან იწყება.}|Kitap sanki ortasından başlıyor.|Kitabın ortası yırtık.;Kitap ortada yok.;Kitabı ortadan okudum.|{თითქოს}
+sec|Ana ikinci olarak neyi öneriyor?|metnin bir mektup olduğunu|yazarın çok acele ettiğini;matbaanın yanlış bastığını;metnin bir şiir olduğunu|{წერილია}
+dinle|{წიგნი თითქოს შუიდან იწყება.}|Kitap sanki ortasından başlıyor.|Kitabın orta sayfaları yırtılmış.;Kitap artık ortalıkta görünmüyor.;Kitabı ortasından okumaya başladım.|{თითქოს}
 [test]
-sec|Bütün nüshaların aynı başlaması neden kesin kanıt değildir? (çıkarım)|Hepsi eksik tek bir nüshadan çoğalmış olabilir.|Nüshalar çok eskidir.;Kopyacılar tembeldir.;Yazar tek kişidir.|Ortak ata nüsha.
+sec|Bütün nüshaların aynı başlaması neden kesin kanıt değildir? (çıkarım)|Hepsi eksik tek bir nüshadan çoğalmış olabilir.|Nüshaların hepsi okunmayacak kadar eskidir.;Kopyacılar genellikle tembel ve dikkatsizdir.;Yazarın tek bir kişi olduğu bilinmektedir.|Ortak ata nüsha.
 sec|Metindeki “siz” hangi açıklamayı destekler?|mektup|eksik yaprak;acele;matbaa|Sesleniş.
 sirala|“Belki ilk yaprak kayboldu.”|{შეიძლება, პირველი ფურცელი დაიკარგა.}|{ფურცელს}|Kendiliğinden: özne eksiz.
-sec|Öğretmenin son sözü ({ეს კითხვაა}) neyi savunur? (çıkarım)|Kanıtlanamayan yorumun da okumaya katkısı olabilir.|Sorular yasaktır.;Tornike yanılmıştır.;Bilim gereksizdir.|İki anlamlı {კითხვა}.
+sec|Öğretmenin son sözü ({ეს კითხვაა}) neyi savunur? (çıkarım)|Kanıtlanamayan yorumun da okumaya katkısı olabilir.|Derste öğretmene soru sormak yasaktır.;Tornikeʼnin söylediklerinin hepsi yanlıştır.;Bilimin edebiyatta hiçbir yeri yoktur.|İki anlamlı {კითხვა}.
 esle|Eşleştir.|{მოულოდნელი}=beklenmedik;{დასაწყისი}=başlangıç;{სავარაუდოდ}=büyük olasılıkla;{ვერსია}=açıklama||Tartışmanın sözcükleri.
 
 @ 5|Okuma|{გამოტოვებული სტრიქონი}
@@ -140,11 +140,11 @@ sec|Eksik satır hangi nüshadadır?|{ლამაზ ნუსხაში}|{�
 sec|Küçük nüshanın kopyacısı neden kötü yazıyor?|{ბნელა}|{ეჩქარება};{ხელი სტკივა};{მელანი არ აქვს}|Karanlık.
 dinle|{არაფერი გამომიტოვებია.}|Hiçbir şey atlamadım.|Her şeyi unuttum.;Bir satır attım.;Bir şey söylemedim.|3. dizi.
 [test]
-sec|Tamar ilk nüshada neyi “yanlış” sezdi? (çıkarım)|Annenin sözünün yanıtsız ve bekleyişsiz kalmasını|Harflerin kırmızı olmasını;Satırların düz olmasını;Kitabın ağırlığını|Duygusal boşluk.
-sec|{ერთი სანთელი ჩაქრა} cümlesinin iki anlamı nedir? (çıkarım)|Kopyacının mumu ve metindeki mum|Güneş ve ay;Tamar ve annesi;Mürekkep ve kalem|Satırla birlikte mum da yitti.
-sec|“Güzellik güvenilirlik değildir” düşüncesini en iyi hangi kanıt destekler?|{ცუდად ვწერ ... არაფერი გამომიტოვებია}|{წითელი ასოები};{თამარმა ლუპა აიღო};{საღამოს სახლში მივიდა}|Kanıt hangisi?
+sec|Tamar ilk nüshada neyi “yanlış” sezdi? (çıkarım)|Annenin sözünün yanıtsız ve bekleyişsiz kalmasını|Baştaki harflerin kırmızı mürekkeple yazılmasını;Satırların cetvelle çizilmiş gibi düz olmasını;Kitabın taşınmayacak kadar ağır olmasını|Duygusal boşluk.
+sec|{ერთი სანთელი ჩაქრა} cümlesinin iki anlamı nedir? (çıkarım)|Kopyacının mumu ve metindeki mum|Gökteki güneş ve gecenin ayı;Tamar ve telefondaki annesi;Biten mürekkep ve kırık kalem|Satırla birlikte mum da yitti.
+sec|“Güzellik güvenilirlik değildir” düşüncesini en iyi hangi kanıt destekler?|{ცუდად ვწერ ... არაფერი გამომიტოვებია}|{დიდი წითელი ასოები გვერდის თავში};{თამარმა ლუპა აიღო და დაიხარა};{საღამოს თამარი სახლში მივიდა}|Kanıt hangisi?
 sirala|“Tamar büyüteci aldı ve satırı okudu.”|{თამარმა ლუპა აიღო და სტრიქონი წაიკითხა.}|{ლუპას}|2. dizi.
-sec|Tamar neden sonunda annesini arıyor? (çıkarım)|Metindeki bekleyiş kendi yaşamına dokunmuştur.|Nüshayı annesi yazmıştır.;Büyüteci unutmuştur.;İşten çıkarılmıştır.|{სინათლე ჩართული დატოვე}
+sec|Tamar neden sonunda annesini arıyor? (çıkarım)|Metindeki bekleyiş kendi yaşamına dokunmuştur.|İncelediği nüshayı aslında annesi yazmıştır.;Çok sevdiği büyüteci annesinde unutmuştur.;O gün işinden çıkarıldığını söyleyecektir.|{სინათლე ჩართული დატოვე}
 
 @ 6|Edebiyat|{იაკობ ცურტაველი}: Tanığın sesi
 resim: foto/1f4d6
@@ -168,20 +168,20 @@ anlat: Şimdi sen yaz: Metnin ilk cümlesini bugünkü Gürcüceye aktar, sonra 
 [dene]
 sec|Yazar olayla nasıl ilişkilidir?|{თვითმხილველია}|{გადამწერია};{მტერია};{მეფეა}|Görgü tanığı.
 sec|En eski nüsha hangi yüzyıldandır?|{მეათე}|{მეხუთე};{მეთორმეტე};{მეცხრამეტე}|Parhal.
-dinle|{დედოფალმა რწმენა არ დათმო.}|Kraliçe inancından vazgeçmedi.|Kraliçe tahttan indi.;Kraliçe kaleyi verdi.;Kraliçe yanıt vermedi.|{არ დათმო}
+dinle|{დედოფალმა რწმენა არ დათმო.}|Kraliçe inancından vazgeçmedi.|Kraliçe sonunda tahttan indi.;Kraliçe kaleyi düşmana verdi.;Kraliçe soruya yanıt vermedi.|{არ დათმო}
 [test]
 sec|Yazar ile en eski nüsha arasındaki beş yüzyıl neyi zorunlu kılar? (çıkarım)|metin eleştirisini|yeni bir çeviri yasağını;metni atmayı;yazarı değiştirmeyi|Kopyanın kopyası.
 sec|Tanık anlatıcının sınırı nedir?|Tarafsız değildir.|Hiçbir şey görmemiştir.;Yazmayı bilmez.;Çok geç yaşamıştır.|Kraliçeyi sever.
 sirala|“Kraliçe kalede kitap okuyordu.”|{დედოფალი ციხეში წიგნს კითხულობდა.}|{დედოფალმა}|Sürekli geçmiş: yapan eksiz.
-sec|Yapıtı türünün kalıbından ayıran nedir?|yaşayan konuşmalar ve somut ayrıntı|uyaklı dizeler;haritalar;uzun önsöz|Kişiler tartışır, susar.
+sec|Yapıtı türünün kalıbından ayıran nedir?|yaşayan konuşmalar ve somut ayrıntı|baştan sona uyaklı dizeler;kenarına çizilmiş haritalar;sayfalarca süren uzun önsöz|Kişiler tartışır, susar.
 esle|Eşleştir.|{მოწმე}=tanık;{ჟანრი}=tür;{მტკიცე}=kararlı;{ავტორი}=yazar||Tanığın sözcükleri.
 
 @@ünite testi
 sec|{აწ} bugün nasıl söylenir?|{ახლა}|{გუშინ};{რადგან};{აქ}|Şimdi.
-sec|“Nüshalar sayılmaz, tartılır” ne demektir?|Çoğunluk değil, nüshanın kaynağı önemlidir.|Ağır kitap değerlidir.;Nüshalar az olmalıdır.;Sayı bilmek gerekir.|Metin eleştirisi.
-dinle|{აშიაზე მინაწერია.}|Sayfa kenarında bir not var.|Sayfa yırtılmış.;Not defteri kayıp.;Kenarda kimse yok.|{მინაწერი}
+sec|“Nüshalar sayılmaz, tartılır” ne demektir?|Çoğunluk değil, nüshanın kaynağı önemlidir.|Ağır olan kitap her zaman daha değerlidir.;Bir metnin nüshası az olursa iyidir.;İyi araştırmacının sayı bilmesi gerekir.|Metin eleştirisi.
+dinle|{აშიაზე მინაწერია.}|Sayfa kenarında bir not var.|Sayfanın kenarı yırtılmış.;Not defterim yine kayıp.;Kenarda bekleyen kimse yok.|{მინაწერი}
 sirala|“Yazar her şeyi kendi gözüyle gördü.”|{ავტორმა ყველაფერი თავისი თვალით ნახა.}|{ავტორს}|2. dizi: yapan {-მა}
-sec|Kopyacının zor sözcüğü kolayıyla değiştirmesi hangi izdir?|iyi niyetli düzeltme|göz atlaması;kulak yanlışı;kenar notu|Güç okuma yeğdir.
+sec|Kopyacının zor sözcüğü kolayıyla değiştirmesi hangi izdir?|iyi niyetli düzeltme|göz atlaması yanlışı;kulak yanlışı;okurun kenar notu|Güç okuma yeğdir.
 sec|{ასული} hangi üsluptandır?|eski, yüksek|sokak dili;çocuk dili;bilim terimi|{ქალიშვილი}
 sec|“Şuşanikʼin Çilesi”nin yazarı kimdir?|{იაკობ ცურტაველი}|{გიორგი მერჩულე};{შოთა რუსთაველი};{ანტონ პირველი}|5. yüzyıl.
 dinle|{სანთელი არ ჩააქრო.}|Mumu söndürme.|Mum yok.;Mumu yakma.;Mum söndü.|Rica.

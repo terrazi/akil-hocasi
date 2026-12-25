@@ -17,10 +17,10 @@ sec|“Gelemiyor” hangisidir?|{ვერ მოდის}|{არ მოდი
 sec|{მიყვარხარ} fiilinde kaç kişi saklıdır?|iki|bir;üç;hiç|Seven ve sevilen.
 dinle|{ის ვერ მოვიდა.}|O gelemedi.|O gelmek istemedi.;O gelsin.;O geldi mi?|{ვერ}
 [test]
-sec|{ის დაბრუნდა} cümlesini Türkçeye çevirirken ne kolaydır?|“o”nun cinsiyetini belirtmek gerekmez|zamanı atmak;fiili silmek;ek kullanmamak|Ortak belirsizlik.
+sec|{ის დაბრუნდა} cümlesini Türkçeye çevirirken ne kolaydır?|“o”nun cinsiyetini belirtmek gerekmez|fiilin zamanını bütünüyle atmak;cümlenin fiilini silmek gerekir;Türkçede hiç ek kullanmamak|Ortak belirsizlik.
 sec|“Beni seviyorsun” hangisidir?|{გიყვარვარ}|{მიყვარხარ};{უყვარს};{გიყვართ}|Yön!
 sirala|“Dün seni arayamadım.”|{გუშინ ვერ დაგირეკე.}|{არ}|{ვერ}: -emedim
-sec|{არ} ile {ვერ} karıştırılırsa ne olur? (çıkarım)|İsteksizlik ile engel birbirine karışır.|Zaman değişir.;Soru oluşur.;Çoğul olur.|“Gelmedi / gelemedi”.
+sec|{არ} ile {ვერ} karıştırılırsa ne olur? (çıkarım)|İsteksizlik ile engel birbirine karışır.|Cümlenin zamanı geçmişten geleceğe döner.;Düz cümle kendiliğinden soru olur.;Yapan kişi tekilken çoğul olur.|“Gelmedi / gelemedi”.
 esle|Eşleştir.|{არ მოდის}=gelmiyor;{ვერ მოდის}=gelemiyor;{ნუ მოხვალ}=gelme;{მოდის?}=geliyor mu?||Üç kapı.
 
 @ 2|Dil Bilgisi|Kayıp ve telafi
@@ -38,14 +38,14 @@ anlat: Ters yönde zor olan: “Kolay gelsin”, “geçmiş olsun”, “elleri
 soz: მალე გამოჯანმრთელდი = çabuk iyileş (geçmiş olsun yerine)
 anlat: Dört seçenek: 1) karşılığını bul, 2) sözcüğü bırak ve metinde sezdir, 3) açıkla (dipnot), 4) kaybı başka bir cümlede ödet. Hiçbiri her zaman doğru değildir.
 [dene]
-sec|{კომპენსაცია} çeviride ne demektir?|yiteni başka yerde karşılamak|her şeyi atmak;sözcük saymak;kaynağı gizlemek|Telafi.
+sec|{კომპენსაცია} çeviride ne demektir?|yiteni başka yerde karşılamak|çevrilemeyen her yeri atmak;metindeki sözcükleri saymak;kaynağı okurdan gizlemek|Telafi.
 sec|{გენაცვალე} için Türkçede en yakın karşılık hangisidir?|kurban olayım|geçmiş olsun;kolay gelsin;hoşça kal|Yerine geçme sözü.
 dinle|{ეს სიტყვა უთარგმნელია.}|Bu sözcük çevrilemez.|Bu sözü çevirdim.;Bu sözcük çok eski.;Çeviri bitti.|{უ-…-ელი}
 [test]
-sec|“Çevrilemeyen sözcük vardır, çevrilemeyen anlam yoktur” neyi savunur? (çıkarım)|Tek sözcük olmasa da anlam başka yolla taşınabilir.|Sözlükler gereksizdir.;Her sözcüğün tek karşılığı vardır.;Çeviri olanaksızdır.|Dört seçenek.
-sec|Dipnot ne zaman sakıncalı olabilir?|okuru öykünün akışından koparınca|kısa olunca;kaynak gösterince;sayfanın altında olunca|Üçüncü seçenek.
+sec|“Çevrilemeyen sözcük vardır, çevrilemeyen anlam yoktur” neyi savunur? (çıkarım)|Tek sözcük olmasa da anlam başka yolla taşınabilir.|İyi bir çevirmenin sözlüğe hiç gereksinimi yoktur.;Her sözcüğün öbür dilde tek bir karşılığı vardır.;Bir metni başka dile çevirmek olanaksızdır.|Dört seçenek.
+sec|Dipnot ne zaman sakıncalı olabilir?|okuru öykünün akışından koparınca|üç dört sözcük kadar kısa olunca;bilginin kaynağını gösterince;sayfanın en altında kalınca|Üçüncü seçenek.
 sirala|“Çevirmen kaybı başka bir cümlede ödedi.”|{მთარგმნელმა დანაკარგი სხვა წინადადებაში აანაზღაურა.}|{დანაკარგს}|2. dizi: nesne eksiz.
-sec|Sözcüğü sözcüğüne çeviri neden bazen yanıltır?|Sözlük anlamını verir, işini vermez.|Çok uzundur.;Hep doğrudur.;Kolaydır.|Söz ne yapıyor?
+sec|Sözcüğü sözcüğüne çeviri neden bazen yanıltır?|Sözlük anlamını verir, işini vermez.|Çevrilen metin her zaman iki kat uzar.;Böyle çeviri her zaman bütünüyle doğrudur.;Yapması herkes için çok kolaydır.|Söz ne yapıyor?
 esle|Eşleştir.|{დანაკარგი}=kayıp;{უთარგმნელი}=çevrilemeyen;{თარგმანი}=çeviri;{მთარგმნელი}=çevirmen||Çeviri kutusu.
 
 @ 3|Sözcük|Çeviri kuramının sözcükleri
@@ -68,10 +68,10 @@ anlat: İki temel yol: Metni okura getirmek (yerlileştirme) ya da okuru metne g
 [dene]
 sec|“Özgün metin” hangisidir?|{დედანი}|{ვარიანტი};{თარჯიმანი};{ზღვარი}|{დედა}: anne
 sec|Sözlü çeviri yapan kişiye ne denir?|{თარჯიმანი}|{მთარგმნელი};{მწერალი};{მაყურებელი}|Tercüman.
-dinle|{თარგმანი ორ ნაპირს შორის ხიდია.}|Çeviri iki kıyı arasında köprüdür.|Köprü iki kıyıyı yıktı.;Çeviri kıyıda kaldı.;İki köprü var.|{ხიდი}
+dinle|{თარგმანი ორ ნაპირს შორის ხიდია.}|Çeviri iki kıyı arasında köprüdür.|Sel iki kıyıdaki köprüyü yıktı.;Çeviri kâğıdı kıyıda unutulmuş.;Irmağın üzerinde iki köprü var.|{ხიდი}
 [test]
 sec|Yemek adını olduğu gibi bırakmak hangi yoldur?|okuru metne götürmek|metni okura getirmek;özetlemek;atlamak|Yabancılığı koruma.
-sec|{რეგისტრი} yanlış seçilirse ne olur? (çıkarım)|Kişi olduğundan resmî ya da kaba görünür.|Sözcük sayısı azalır.;Metin kısalır.;Zaman değişir.|Dil düzeyi.
+sec|{რეგისტრი} yanlış seçilirse ne olur? (çıkarım)|Kişi olduğundan resmî ya da kaba görünür.|Cümledeki sözcük sayısı yarıya iner.;Çevrilen metin olduğundan kısalır.;Fiilin zamanı kendiliğinden değişir.|Dil düzeyi.
 sirala|“Her dilin kendi sınırı vardır.”|{ყველა ენას თავისი ზღვარი აქვს.}|{ენა}|Sahip olan {-ს}
 sec|{დედანი} sözcüğündeki resim nedir?|anne|köprü;su;kapı|Ana metin.
 esle|Eşleştir.|{უცხო}=yabancı;{ხიდი}=köprü;{ტონი}=ton;{ზღვარი}=sınır||Köprü sözcükleri.
@@ -106,10 +106,10 @@ sec|Lelaʼya göre en zor olan nedir?|{ხუმრობა}|{სახელ�
 sec|{„სულ“} için sonunda ne seçti?|üç nokta|bir dipnot;iki sözcük;bir şaka|Sessizlik.
 dinle|{თუ ახსნი, კვდება.}|Açıklarsan ölür.|Açıklama uzun sürer.;Ölürse açıkla.;Anlarsan gül.|Şaka için.
 [test]
-sec|{„სიტყვას ვღალატობ, სიცილს კი არა“} neyi savunur? (çıkarım)|Etkiyi korumak için sözcüğün değişebileceğini|Çevirinin hep yanlış olduğunu;Gülmenin gereksiz olduğunu;Sözcüklerin kutsal olduğunu|İşi çevir.
-sec|Çevirmen yazarın yanlışını neden düzeltmez?|Görevi metni taşımaktır, onarmak değil.|Yanlışı görmez.;Yazar kızar.;Vakti yoktur.|Not düşebilir.
+sec|{„სიტყვას ვღალატობ, სიცილს კი არა“} neyi savunur? (çıkarım)|Etkiyi korumak için sözcüğün değişebileceğini|Yapılan her çevirinin baştan sona yanlış olduğunu;Bir metinde okuru güldürmenin gereksiz olduğunu;Yazarın sözcüklerine hiç dokunulamayacağını|İşi çevir.
+sec|Çevirmen yazarın yanlışını neden düzeltmez?|Görevi metni taşımaktır, onarmak değil.|Yanlışı görecek kadar dikkatli değildir.;Düzeltirse yazarın çok kızacağını bilir.;Teslim için hiç vakti kalmamıştır.|Not düşebilir.
 sirala|“Çevirmen bir hafta tek sözcük aradı.”|{მთარგმნელი ერთი კვირა ერთ სიტყვას ეძებდა.}|{მთარგმნელმა}|Sürekli geçmiş: yapan eksiz.
-sec|Üç noktayı bir sözcüğün yerine koymak neden cesur bir seçimdir? (çıkarım)|Sözcüğün iç çekiş değerini sessizlikle verir.|Yazım yanlışıdır.;Yer kazandırır.;Sözlükte öyle yazar.|İşin çevirisi.
+sec|Üç noktayı bir sözcüğün yerine koymak neden cesur bir seçimdir? (çıkarım)|Sözcüğün iç çekiş değerini sessizlikle verir.|Üç nokta aslında bir yazım yanlışıdır.;Sayfada yer kazandırıp kitabı kısaltır.;Sözlükte o sözcüğün karşılığı öyle yazar.|İşin çevirisi.
 esle|Eşleştir.|{ხუმრობა}=şaka;{ღალატი}=ihanet;{დილემა}=ikilem;{შეცდომა}=yanlış||Söyleşi.
 
 @ 5|Okuma|{თარჯიმანი ბაზარში}
@@ -149,11 +149,11 @@ sec|Şota patatese ne demişti?|{ქვა}|{ოქრო};{ბურთი};{�
 sec|Elif hangi cümleyi hiç değiştirmedi?|{ჩემი ცოლიც ასე აკეთებდა}|{მისი კარტოფილი ქვაა};{კბილები თუ არ აქვს};{წვნიანი მოხარშოს}|Sözcüğü sözcüğüne.
 dinle|{ორჯერ ცოტა დავარბილე.}|İki kez biraz yumuşattım.|İki kez yalan duydum.;Biraz yumuşak pişti.;İki kez bağırdım.|{დავარბილე}
 [test]
-sec|{„აკეთებდა“} biçimi Hasanʼa ne duyurdu? (çıkarım)|Şotaʼnın karısının artık yanında olmadığını|Çorbanın kötü olduğunu;Şotaʼnın aşçı olduğunu;Fiyatın yüksek olduğunu|Sürekli geçmiş.
-sec|Hasanʼın anladığını hangi kanıt gösterir?|{ორი ზედმეტი კარტოფილი დადო}|{ჰასანს გაეღიმა};{შოთამ დაიყვირა};{ბაზარი პატარაა}|Kanıt hangisi? Sözsüz yanıt.
-sec|{„ეს თვითონ თქვა“} sözü ne demektir? (çıkarım)|Hareketin çeviriye gereksinimi yoktur.|Elif duymamıştır.;Hasan bağırmıştır.;Şota yalan söylemiştir.|Teraziye konan patates konuşur.
+sec|{„აკეთებდა“} biçimi Hasanʼa ne duyurdu? (çıkarım)|Şotaʼnın karısının artık yanında olmadığını|Pişen çorbanın tadının çok kötü olduğunu;Şotaʼnın eskiden aşçılık yaptığını;Patatesin fiyatının çok yüksek olduğunu|Sürekli geçmiş.
+sec|Hasanʼın anladığını hangi kanıt gösterir?|{ორი ზედმეტი კარტოფილი დადო}|{ჰასანს უცებ გაეღიმა};{შოთამ ხმამაღლა დაიყვირა};{ეს ბაზარი ძალიან პატარაა}|Kanıt hangisi? Sözsüz yanıt.
+sec|{„ეს თვითონ თქვა“} sözü ne demektir? (çıkarım)|Hareketin çeviriye gereksinimi yoktur.|Elif söylenenleri hiç duymamıştır.;Hasan sözünü herkese bağırmıştır.;Şota onlara yalan söylemiştir.|Teraziye konan patates konuşur.
 sirala|“Nine Elifʼe zor bir soru sordu.”|{ბებიამ ელიფს ძნელი კითხვა დაუსვა.}|{კითხვას}|2. dizi: nesne eksiz.
-sec|Aynı yumuşatma hastanede neden yanlış olur?|Orada eksik bilgi zarar verebilir.|Hastanede konuşulmaz.;Hekimler Gürcüce bilir.;Pazar daha önemlidir.|Yer, kuralı belirler.
+sec|Aynı yumuşatma hastanede neden yanlış olur?|Orada eksik bilgi zarar verebilir.|Hastanede konuşmak herkese yasaktır.;Hekimlerin hepsi Gürcüceyi iyi bilir.;Pazar yeri hastaneden daha önemlidir.|Yer, kuralı belirler.
 
 @ 6|Çeviri|Atölye 2: Bir parça, üç çeviri
 resim: foto/270f
@@ -174,14 +174,14 @@ soz: ჭიქა = bardak
 kultur: Aynı metnin birkaç çevirisi olması israf değildir: Her çeviri bir okumadır. Büyük yapıtlar her kuşakta yeniden çevrilir; özgün metin yaşlanmaz ama çevirinin dili yaşlanır.
 anlat: Şimdi sen yaz: Kendi D çevirini yap. Altına üç not düş: bir kayıp, bir telafi, bir kuşku.
 [dene]
-sec|A çevirisinin temel yanlışı nedir?|{-ში} ekini bağlama göre çevirmemek|çok kısa olmak;süslü olmak;uyaklı olmak|“bardağa”.
-sec|B çevirisi neyi ekledi?|metinde olmayan “umut”u|karı;balkonu;çayı|Yazar susmuştu.
+sec|A çevirisinin temel yanlışı nedir?|{-ში} ekini bağlama göre çevirmemek|dizeyi gereğinden çok kısaltmak;gereksiz süslü sözcük kullanmak;dize sonlarını uyaklı yapmak|“bardağa”.
+sec|B çevirisi neyi ekledi?|metinde olmayan “umut”u|şiirdeki yağan “kar”ı;evin önündeki “balkon”u;masadaki sıcak “çay”ı|Yazar susmuştu.
 dinle|{ბებია აივანზე იჯდა.}|Nine balkonda oturuyordu.|Nine balkondan düştü.;Balkonda kimse yoktu.;Nineye balkon yaptılar.|{აივანი}
 [test]
-sec|{„მოვა“} için “gelir” neden iyi bir seçimdir? (çıkarım)|Hem gelecek zamanı hem inancı taşır.|Daha uzundur.;Geçmişi bildirir.;Sözlükte tek karşılıktır.|İki renk.
-sec|İki anlamlı bir cümleyi çevirirken ilk hedef ne olmalıdır?|iki anlamlılığı koruyabilmek|birini silmek;dipnotla değiştirmek;cümleyi atlamak|{ორაზროვნება}
+sec|{„მოვა“} için “gelir” neden iyi bir seçimdir? (çıkarım)|Hem gelecek zamanı hem inancı taşır.|Öbür karşılıktan çok daha uzundur.;Olayın geçmişte bittiğini bildirir.;Sözlükteki tek karşılık odur.|İki renk.
+sec|İki anlamlı bir cümleyi çevirirken ilk hedef ne olmalıdır?|iki anlamlılığı koruyabilmek|anlamlardan birini hemen silmek;cümleyi uzun bir dipnotla değiştirmek;zor cümleyi atlayıp geçmek|{ორაზროვნება}
 sirala|“Dışarıda kar yağıyordu, kimse gelmedi.”|{გარეთ თოვდა, არავინ მოვიდა.}|{არავინმა}|{არავინ}: geçişsiz fiille eksiz.
-sec|Çeviriler neden yeniden yapılır?|Çevirinin dili zamanla yaşlanır.|Özgün metin değişir.;Eskiler kaybolur.;Sözlükler yasaklanır.|Her çeviri bir okuma.
+sec|Çeviriler neden yeniden yapılır?|Çevirinin dili zamanla yaşlanır.|Yazarın özgün metni her yıl değişir.;Eski çevirilerin hepsi zamanla kaybolur.;Eski sözlüklerin kullanımı yasaklanır.|Her çeviri bir okuma.
 esle|Eşleştir.|{აივანი}=balkon;{ჭიქა}=bardak;{თოვდა}=kar yağıyordu;{დაასხა}=koydu||Atölye.
 
 @@ünite testi
@@ -191,7 +191,7 @@ dinle|{ის ვერ დაბრუნდა.}|O dönemedi.|O dönmek isteme
 sirala|“Çevirmen aynı şakayı aramıyor.”|{მთარგმნელი იმავე ხუმრობას არ ეძებს.}|{ხუმრობა}|1. dizi: nesne {-ს}
 sec|Yazılı ve sözlü çevirmen nasıl ayrılır?|{მთარგმნელი} – {თარჯიმანი}|{დედანი} – {ვარიანტი};{ხიდი} – {ზღვარი};{ტონი} – {რეგისტრი}|Kâğıt ve ses.
 sec|Okuru metne götürmenin örneği hangisidir?|yemek adını olduğu gibi bırakmak|bütün adları Türkçeleştirmek;metni kısaltmak;şakayı silmek|Yabancılığı koruma.
-sec|Tercüman nerede hiçbir şeyi yumuşatmamalıdır?|hastanede ve mahkemede|pazarda;oyunda;masalda|Eksik bilgi zarar verir.
-dinle|{თარგმანიც კითხვაა.}|Çeviri de bir okumadır.|Çeviriyi oku.;Soru çevrilmedi.;Çeviri bitti mi?|{კითხვა}: okuma
+sec|Tercüman nerede hiçbir şeyi yumuşatmamalıdır?|hastanede ve mahkemede|pazarda ve bakkalda;oyunda ve parkta;masalda ve şakada|Eksik bilgi zarar verir.
+dinle|{თარგმანიც კითხვაა.}|Çeviri de bir okumadır.|Bu çeviriyi hemen oku.;Bu soru daha çevrilmedi.;Çevirinin okuması bitti mi?|{კითხვა}: okuma
 esle|Eşleştir.|{სასწორი}=terazi;{საზღვარი}=sınır;{მაგარი}=sıkı;{ჯიუტი}=inatçı||Ünitenin sözcükleri.
 yaz|“Köprü” sözcüğünü Gürcüce yaz.|{ხიდი}||{ხ ი დ ი}

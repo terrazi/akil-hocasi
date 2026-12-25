@@ -17,10 +17,10 @@ sec|Senaryoya hangisi yazılabilir?|{ნინო ჩაის არ სვა�
 sec|Kamera odanın içindeyse hangi fiil gelir?|{შემოდის}|{შედის};{ჩადის};{გადის}|Bize doğru.
 dinle|{კადრი იცვლება.}|Kare değişiyor.|Kare siliniyor.;Oda değişti.;Kapı kapanıyor.|{კადრი}
 [test]
-sec|{„ნინო დარდობს“} neden senaryo cümlesi değildir?|Duyguyu görüntüye çevirmeden söyler.|Fiili yoktur.;Çok kısadır.;Zamanı geçmiştir.|Görünen yazılır.
-sec|{შედის} ile {შემოდის} farkı kameraya ne söyler?|dışarıda mı içeride mi durduğunu|ışığın rengini;saatin kaç olduğunu;kişinin adını|Yön ön eki.
+sec|{„ნინო დარდობს“} neden senaryo cümlesi değildir?|Duyguyu görüntüye çevirmeden söyler.|Cümlede hiçbir fiil bulunmaz.;Bir senaryo için çok kısa kalır.;Fiili geçmiş zamanla kurulmuştur.|Görünen yazılır.
+sec|{შედის} ile {შემოდის} farkı kameraya ne söyler?|dışarıda mı içeride mi durduğunu|ışığın hangi renkte olacağını;sahnede saatin kaç olduğunu;giren kişinin adını|Yön ön eki.
 sirala|“Kız pencereyi açar ve aşağı bakar.”|{გოგო ფანჯარას აღებს და ქვემოთ იყურება.}|{გოგომ}|1. dizi: yapan eksiz.
-sec|Senaryo neden şimdiki zamanla yazılır? (çıkarım)|Okuyan, sahneyi olurken görsün diye|Geçmiş zaman zordur diye;Oyuncular öyle konuşur diye;Kısa olsun diye|Gözün önünde.
+sec|Senaryo neden şimdiki zamanla yazılır? (çıkarım)|Okuyan, sahneyi olurken görsün diye|Türkçede geçmiş zaman kurmak zor olduğu için;Oyuncular günlük yaşamda da öyle konuştuğu için;Yazılan sayfa sayısı az olsun diye|Gözün önünde.
 esle|Eşleştir.|{შემოდის}=bize doğru giriyor;{გადის}=çıkıyor;{ასხამს}=döküyor;{იხდის}=çıkarıyor||Sahne fiilleri.
 
 @ 2|Dil Bilgisi|Uyarlama: sadakat mi, yeniden doğuş mu?
@@ -39,10 +39,10 @@ sec|“Sinemaya uyarlama” hangisidir?|{ეკრანიზაცია}|{ს
 sec|Kitabın ruhunu alıp olayları değiştiren uyarlama nasıldır?|özgür|bağlı;yanlış;kısa|İkinci yol.
 dinle|{ფილმში ერთი გამოხედვაა.}|Filmde tek bir bakıştır.|Filmi bir kez izledim.;Filmde kimse yok.;Film bakılmaya değer.|{გამოხედვა}
 [test]
-sec|“Kitap daha iyiydi” neden sık söylenir? (çıkarım)|Okurken görüntüyü kendimiz kurmuşuzdur.|Kitap daha ucuzdur.;Filmler hep kötüdür.;Kitap resimlidir.|Kafamızdaki film.
-sec|İyi uyarlama sorusu hangisidir?|Neyi korumak için neyi değiştirdi?|Kaç dakika sürüyor?;Oyuncu güzel mi?;Bütün sözler aynı mı?|Amaç ve değişim.
+sec|“Kitap daha iyiydi” neden sık söylenir? (çıkarım)|Okurken görüntüyü kendimiz kurmuşuzdur.|Kitap sinema biletinden daha ucuza gelir.;Kitaptan yapılan filmlerin hepsi kötüdür.;Kitaplarda her zaman resim bulunur.|Kafamızdaki film.
+sec|İyi uyarlama sorusu hangisidir?|Neyi korumak için neyi değiştirdi?|Film tam olarak kaç dakika sürüyor?;Başroldeki oyuncu yeterince güzel mi?;Kitaptaki bütün sözler aynen var mı?|Amaç ve değişim.
 sirala|“Yönetmen kitabın sonunu değiştirdi.”|{რეჟისორმა წიგნის დასასრული შეცვალა.}|{დასასრულს}|2. dizi: nesne eksiz.
-sec|Bir iç monolog filme nasıl “çevrilebilir”?|bir nesneye ya da harekete dönüştürülerek|hiç çevrilemez;yalnız yazıyla;hızlandırılarak|Görünür kılma.
+sec|Bir iç monolog filme nasıl “çevrilebilir”?|bir nesneye ya da harekete dönüştürülerek|hiçbir biçimde çevrilemez, atılması gerekir;yalnızca ekrana uzun bir yazı konarak;görüntü iki kat hızlandırılarak|Görünür kılma.
 esle|Eşleştir.|{სცენარი}=senaryo;{დამატება}=ekleme;{გამოტოვება}=çıkarma;{ერთგულება}=bağlılık||Uyarlama kutusu.
 
 @ 3|Sözcük|Sinema, kurgu, bakış
@@ -68,10 +68,10 @@ sec|“Kurgu” hangisidir?|{მონტაჟი}|{კადრი};{როლ
 sec|{მაყურებელი} hangi eylemden gelir?|{ყურება}|{კითხვა};{სმენა};{წერა}|Bakan, seyreden.
 dinle|{ეს უხმო ფილმია.}|Bu, sessiz film.|Bu film çok gürültülü.;Filmi kimse sevmedi.;Bu film kısa.|{უხმო}
 [test]
-sec|Aynı yüz, yanına konan kareye göre neden değişik görünür? (çıkarım)|Seyirci iki kareyi birleştirip anlam kurar.|Oyuncu değişmiştir.;Işık azalmıştır.;Ses kesilmiştir.|Kurgunun sırrı.
-sec|Uzak plan ne yapar?|Kişiyi dünyanın içine yerleştirir.|Yalnız gözleri gösterir.;Sesi yükseltir.;Filmi bitirir.|{შორი ხედი}
+sec|Aynı yüz, yanına konan kareye göre neden değişik görünür? (çıkarım)|Seyirci iki kareyi birleştirip anlam kurar.|İkinci karede oyuncunun kendisi değişmiştir.;Karedeki ışık birdenbire azaltılmıştır.;O anda filmin sesi kesilmiştir.|Kurgunun sırrı.
+sec|Uzak plan ne yapar?|Kişiyi dünyanın içine yerleştirir.|Kişinin yalnız gözlerini gösterir.;Konuşanların sesini yükseltir.;Filmi o karede birden bitirir.|{შორი ხედი}
 sirala|“Seyirci karanlıkta perdeye bakıyor.”|{მაყურებელი სიბნელეში ეკრანს უყურებს.}|{ეკრანი}|{უყურებს}: bakılan {-ს}
-sec|{მკითხველი, მსმენელი, მაყურებელი} ortak yanı nedir?|{მ-…-ელი} ile yapanı bildirmeleri|çoğul olmaları;yer adı olmaları;yalnız sinemada geçmeleri|Yapan ortacı.
+sec|{მკითხველი, მსმენელი, მაყურებელი} ortak yanı nedir?|{მ-…-ელი} ile yapanı bildirmeleri|birden çok kişiyi bildirmeleri;kalabalık yer adı olmaları;yalnız sinemada kullanılmaları|Yapan ortacı.
 esle|Eşleştir.|{რეჟისორი}=yönetmen;{კადრი}=kare;{ეკრანი}=perde;{როლი}=rol||Sinema.
 
 @ 4|Konuşma|Film çıkışı: o sahne neden değişti?
@@ -101,12 +101,12 @@ anlat: Şimdi sen konuş: Uyarlamasını izlediğin bir kitap seç. Bir şey at�
 [dene]
 sec|Filmde mektuba ne oluyor?|açılmıyor|yırtılıyor;okunuyor;kayboluyor|Elinde tutuyor.
 sec|Giga kitabı okumuş mu?|hayır|evet;yarısını;iki kez|Yalnız yüzden anladı.
-dinle|{წიგნი წაკითხული მაქვს.}|Kitabı okudum (okumuşluğum var).|Kitabı okuyacağım.;Kitabı okumadım.;Kitap bende yok.|Bitmiş iş.
+dinle|{წიგნი წაკითხული მაქვს.}|Kitabı okudum (okumuşluğum var).|Kitabı yarın akşam okuyacağım.;Kitabı daha hiç okumadım.;O kitap bende hiç olmadı.|Bitmiş iş.
 [test]
-sec|Gigaʼnın kitabı okumamış olması neyi kanıtlar? (çıkarım)|Sahnenin bilgiyi sözsüz aktarabildiğini|Kitabın kötü olduğunu;Gigaʼnın yalan söylediğini;Filmin uzun olduğunu|Bağımsız tanık.
-sec|{„ის წიგნში გელოდება“} sözü neyi savunur? (çıkarım)|Film kitabı yok etmez, ikisi yan yana yaşar.|Kitap kaybolmuştur.;Film yasaklanmalıdır.;Mektup postadadır.|İki yapıt.
+sec|Gigaʼnın kitabı okumamış olması neyi kanıtlar? (çıkarım)|Sahnenin bilgiyi sözsüz aktarabildiğini|Uyarlanan kitabın aslında kötü olduğunu;Gigaʼnın arkadaşlarına yalan söylediğini;Filmin gereğinden çok uzun olduğunu|Bağımsız tanık.
+sec|{„ის წიგნში გელოდება“} sözü neyi savunur? (çıkarım)|Film kitabı yok etmez, ikisi yan yana yaşar.|Kitap yıllar önce kaybolmuş, bir daha bulunamamıştır.;Kitabı bozduğu için bu film yasaklanmalıdır.;Beklenen mektup hâlâ postada yoldadır.|İki yapıt.
 sirala|“Mektup elindeydi ama açmadı.”|{წერილი ხელში ეჭირა, მაგრამ არ გახსნა.}|{წერილს}|{ეჭირა}: tutulan yalın.
-sec|Sandroʼnun özlemi neden yine de haklıdır?|Cümlenin müziği görüntüyle yerine konamaz.|Film sessizdir.;Kitap daha kısadır.;Mektup boştur.|Kayıp ve kazanç.
+sec|Sandroʼnun özlemi neden yine de haklıdır?|Cümlenin müziği görüntüyle yerine konamaz.|Çünkü bu film baştan sona sessizdir.;Çünkü kitap filmden daha kısa sürer.;Çünkü zarftaki mektup boş çıkmıştır.|Kayıp ve kazanç.
 esle|Eşleştir.|{დასასრული}=bitiş;{ზუსტად}=tam olarak;{ეჭირა}=tutuyordu;{ეტყობოდა}=belli oluyordu||Film çıkışı.
 
 @ 5|Okuma|{უხმო საღამო}
@@ -144,11 +144,11 @@ sec|Perde neden yapılmıştı?|{ზეწრისგან}|{ქაღალ�
 sec|Postacı Vaso kimi seslendiriyor?|{კაცს}|{ქალს};{ზღვას};{ბავშვს}|Perdedeki adam.
 dinle|{ხმა გამორთე.}|Sesi kapat.|Sesi aç.;Sesini duyuramadı.;Ses güzel.|Köyün ricası.
 [test]
-sec|Balıkçı, terzi ve postacının sözleri neyi gösterir? (çıkarım)|Herkesin boşluğu kendi yaşamıyla doldurduğunu|Filmi önceden bildiklerini;Birbirlerine kızdıklarını;Sesin düzeldiğini|Okur penceresi.
+sec|Balıkçı, terzi ve postacının sözleri neyi gösterir? (çıkarım)|Herkesin boşluğu kendi yaşamıyla doldurduğunu|Hepsinin bu filmi daha önce birkaç kez izlediğini;Salonda birbirlerine kızıp kavga ettiklerini;Filmin bozulan sesinin sonunda düzeldiğini|Okur penceresi.
 sec|Köyün birlikte seslendirmeyi filmden çok sevdiğini hangi kanıt gösterir?|{„ხმა გამორთე“}|{აპარატი შეკეთებულია};{წყალი ცივია};{ზეწარი კიდია}|Kanıt hangisi? Onarılan sesi istemiyorlar.
-sec|Sopio Nineʼnin sözünden önce kimse neden şaka yapmıyor? (çıkarım)|Kadının bakışı herkesi kendi anısına götürüyor.|Film kötü;Herkes uyuyor;Makinist kızdı|{პირდაპირ ჩვენ გვიყურებს}
+sec|Sopio Nineʼnin sözünden önce kimse neden şaka yapmıyor? (çıkarım)|Kadının bakışı herkesi kendi anısına götürüyor.|Film o kadar kötü ki kimsenin konuşası gelmiyor.;Herkes karanlık salonda çoktan uyuyakalmış.;Makinist gürültü yapanlara çok kızmış.|{პირდაპირ ჩვენ გვიყურებს}
 sirala|“Köy adama yeni bir ses seçiyor.”|{სოფელი კაცს ახალ ხმას ურჩევს.}|{სოფელმა}|1. dizi; {-ს}: adama
-sec|Çocukların geri çekilmesi neyi anlatır?|Görüntüye gerçekmiş gibi inandıklarını|Denizin taştığını;Sıkıldıklarını;Üşüdüklerini|Islanmamak için!
+sec|Çocukların geri çekilmesi neyi anlatır?|Görüntüye gerçekmiş gibi inandıklarını|Denizin gerçekten salona taştığını;Filmden sıkılıp çıkmak istediklerini;Salon soğuk olduğu için üşüdüklerini|Islanmamak için!
 
 @ 6|Edebiyat|Sayfadan perdeye Gürcü filmleri
 resim: kesif/do-dag
@@ -170,18 +170,18 @@ anlat: Şimdi sen yaz: On beş cümle: Okuduğun bir metni filme alsaydın üç 
 [dene]
 sec|{„ვედრება“} kimin şiirlerinden doğdu?|{ვაჟა-ფშაველა}|{აკაკი წერეთელი};{ნიკო ლორთქიფანიძე};{თეიმურაზ პირველი}|1967
 sec|“Yalvarış” nasıl bir filmdir?|{შავ-თეთრი}|{უხმო};{ნახატი};{ძალიან მოკლე}|Siyah-beyaz.
-dinle|{გმირები თითქოს მთას ელაპარაკებიან.}|Kahramanlar sanki dağla konuşuyor.|Dağda kimse konuşmuyor.;Kahramanlar dağa çıkıyor.;Dağ yankı yapmıyor.|{თითქოს}
+dinle|{გმირები თითქოს მთას ელაპარაკებიან.}|Kahramanlar sanki dağla konuşuyor.|Dağda artık hiç kimse konuşmuyor.;Kahramanlar sabah erkenden dağa çıkıyor.;Bağırınca dağ yankı yapmıyor.|{თითქოს}
 [test]
-sec|“Her biri başka bir şeye sadıktır” ne demektir? (çıkarım)|Sadakat olaya, ruha ya da tona olabilir.|Filmler birbirinin aynıdır.;Hiçbiri kitabı bilmez.;Yönetmenler dosttur.|Tek ölçü yok.
+sec|“Her biri başka bir şeye sadıktır” ne demektir? (çıkarım)|Sadakat olaya, ruha ya da tona olabilir.|Aynı kitaptan yapılan filmler birbirinin aynıdır.;Yönetmenlerin hiçbiri kitabı okumamıştır.;Bütün yönetmenler birbirinin yakın dostudur.|Tek ölçü yok.
 sec|“İki dil: söz ve ışık” hangi düşünceyi özetler?|Uyarlama bir çeviridir.|Film iki dilde çekilir.;Işık pahalıdır.;Yazar yönetmendir.|Atar, ekler, çevirir.
 sirala|“Yönetmen ünlü öyküyü seçti.”|{რეჟისორმა ცნობილი მოთხრობა აირჩია.}|{მოთხრობას}|2. dizi: nesne eksiz.
-sec|Şiiri filme alırken konuşmayı azaltmak neden bir çözüm olabilir? (çıkarım)|Şiirin gücü ses ve görüntü arasında paylaşılır.|Oyuncular konuşmaz.;Şiir uzundur.;Seyirci uyur.|Dağ ve dize.
+sec|Şiiri filme alırken konuşmayı azaltmak neden bir çözüm olabilir? (çıkarım)|Şiirin gücü ses ve görüntü arasında paylaşılır.|Oyuncular o gün konuşmak istemediği için iyi olur.;Şiirler filme sığmayacak kadar uzun olduğu için.;Seyirci uzun konuşmada hemen uyuyakaldığı için.|Dağ ve dize.
 esle|Eşleştir.|{ტრილოგია}=üçleme;{პოემა}=uzun anlatı şiiri;{აირჩია}=seçti;{გადაიღო}=çekti||Perdede edebiyat.
 
 @@ünite testi
 sec|Senaryoya uygun olan hangisidir?|{კაცი დგება და შუქს რთავს.}|{კაცმა ბევრი იფიქრა.};{კაცი ძალიან ჭკვიანია.};{კაცს ბავშვობა ენატრება.}|Görünen eylem.
-sec|{მონტაჟი} ne yapar?|kareleri birleştirip anlam kurar|sesi yazar;bilet satar;ışığı kapatır|Kurgu.
-dinle|{წიგნის დასასრული შეცვალეს.}|Kitabın sonunu değiştirdiler.|Kitabı bitirdiler.;Kitap sonunda bulundu.;Son sayfayı okudular.|{დასასრული}
+sec|{მონტაჟი} ne yapar?|kareleri birleştirip anlam kurar|konuşulan sesleri yazar;kapıda bilet satar;salonun ışığını kapatır|Kurgu.
+dinle|{წიგნის დასასრული შეცვალეს.}|Kitabın sonunu değiştirdiler.|Kitabı sonuna kadar bitirdiler.;Kayıp kitap en sonunda bulundu.;Kitabın son sayfasını okudular.|{დასასრული}
 sirala|“Yönetmen eski bir öyküyü çekti.”|{რეჟისორმა ერთი ძველი მოთხრობა გადაიღო.}|{მოთხრობას}|2. dizi: nesne eksiz.
 sec|{ახლო ხედი} nedir?|yakın plan|uzak plan;ses kaydı;son sahne|Yüz.
 sec|Uyarlamanın üç işlemi hangileridir?|atmak, eklemek, çevirmek|okumak, yazmak, silmek;satmak, almak, vermek;başlamak, durmak, bitirmek|Üç işlem.

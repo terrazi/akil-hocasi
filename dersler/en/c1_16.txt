@@ -12,14 +12,14 @@ anlat: Kesit, tam cümlelerin arasında parlar. Hepsi kesit olursa telgrafa dön
 anlat: Uzunluk da konuşur: Uzun, uzun, kısa. Kısa cümle çekiçtir.
 orn: We had planned the journey for a year, with maps and lists and a small red notebook. It rained. = Yolculuğu bir yıl boyunca haritalarla, listelerle ve küçük kırmızı bir defterle planlamıştık. Yağmur yağdı.
 [dene]
-sec|Paragrafta “pencere” neyi yapar?|sonraki düşünceyi gösterir|konuyu ilk kez açar;kanıtı siler;adı yazar|Son cümle.
+sec|Paragrafta “pencere” neyi yapar?|sonraki düşünceyi gösterir|konuyu ilk kez açar;verilen kanıtı siler;yazarın adını yazar|Son cümle.
 sec|{Not one word.} ne tür bir cümledir?|{fragment}|{question};{list of names};{footnote}|Vurgu kesiti.
 dinle|{She opened the shutters.}|Kepenkleri açtı.|Kepenkleri boyadı.;Kapıyı kapattı.;Pencere kırıldı.|{shutters}
 [test]
-sec|{It rained.} cümlesi uzun cümleden sonra neden etkilidir? (çıkarım)|Bütün planı iki sözcükle devirir.|Havayı ayrıntılı anlatır.;Dilbilgisi yanlışıdır.;Listeyi sürdürür.|Kısa cümle çekiçtir.
-sec|Bütün metin kesit olursa ne olur?|Vurgu kaybolur, telgrafa döner.|Daha çok parlar.;Uzar.;Resmî olur.|Karşıtlık gerekir.
+sec|{It rained.} cümlesi uzun cümleden sonra neden etkilidir? (çıkarım)|Bütün planı iki sözcükle devirir.|O günkü havayı uzun uzun anlatır.;Dilbilgisi yönünden yanlış bir cümledir.;Yapılacaklar listesini sürdürür.|Kısa cümle çekiçtir.
+sec|Bütün metin kesit olursa ne olur?|Vurgu kaybolur, telgrafa döner.|Metin eskisinden daha çok parlar.;Metin okunamayacak kadar uzar.;Metin çok resmî bir hava alır.|Karşıtlık gerekir.
 sirala|“Konu cümlesi kapıyı açar.”|{The topic sentence opens the door.}|{open}|3. kişi {-s}
-sec|{It was a small room. Smaller than that.} kesiti ne yapar?|düşüncenin kendini düzeltmesini gösterir|odayı büyütür;soru sorar;özür diler|Canlı düşünme.
+sec|{It was a small room. Smaller than that.} kesiti ne yapar?|düşüncenin kendini düzeltmesini gösterir|küçük odayı gerçekte büyütür;okura dolaylı bir soru sorar;yapılan yanlış için özür diler|Canlı düşünme.
 esle|Eşleştir.|{fragment}=kesit;{shutters}=kepenk;{paragraph}=paragraf;{bells}=çanlar||Paragraf odası.
 
 @ 2|Dil Bilgisi|Simge ve örüntü
@@ -35,11 +35,11 @@ anlat: Tehlike: Her nesneyi simge sanmak. Bazen şemsiye yalnızca şemsiyedir. 
 anlat: Simge denklem değildir: “pencere = özgürlük” deyip kapatma. “Pencere burada özgürlüğü çağırıyor, ama camı da var: Görürsün, dokunamazsın” dersen simge yaşar.
 [dene]
 sec|Yinelenen nesneye ne denir?|{motif}|{fragment};{comma};{errand}|Örüntü.
-sec|“Yalnızca şemsiye” uyarısı neyi önler?|her şeyi simge sanmayı|yağmuru;yinelemeyi;okumayı|Üç “evet”.
+sec|“Yalnızca şemsiye” uyarısı neyi önler?|her şeyi simge sanmayı|yağmurda ıslanmayı;sözcükleri yinelemeyi;kitabı baştan okumayı|Üç “evet”.
 dinle|{At the end she leans out.}|Sonunda dışarı sarkar.|Sonunda içeri girer.;Sonra pencereyi kapatır.;En sonunda ağlar.|{lean out}
 [test]
-sec|Örüntüde anlamı en çok ne taşır?|geçişler arasında değişen şey|nesnenin rengi;ilk geçiş;sayfa numarası|Üçüncü adım.
-sec|“Pencere = özgürlük” demek neden yetersizdir? (çıkarım)|Simgeyi dondurup çelişkisini siler.|Pencere yoktur.;Özgürlük kısadır.;Denklem uzundur.|Cam da var.
+sec|Örüntüde anlamı en çok ne taşır?|geçişler arasında değişen şey|nesnenin üzerindeki renk;nesnenin yalnız ilk geçişi;geçtiği sayfanın numarası|Üçüncü adım.
+sec|“Pencere = özgürlük” demek neden yetersizdir? (çıkarım)|Simgeyi dondurup çelişkisini siler.|Metinde pencere diye bir şey hiç yoktur.;Özgürlük çok kısa süren bir duygudur.;Kurulan denklem çok uzun olmuştur.|Cam da var.
 sirala|“Anahtar burada güveni simgeliyor.”|{Here the key stands for trust.}|{stand}|{stand for}
 sec|Hangi soru üç ölçütten biri değildir?|Pahalı mı?|Yineleniyor mu?;Değişiyor mu?;Önemli anda mı geliyor?|Fiyat simge yapmaz.
 esle|Eşleştir.|{pattern}=örüntü;{symbol}=simge;{echo}=yankı;{key}=anahtar||Örüntü kutusu.
@@ -66,10 +66,10 @@ sec|{in my view} ne demektir?|bana göre|manzaramda;gözümün önünde;pencered
 sec|{We overlooked a mistake} ne demektir?|Bir yanlışı gözden kaçırdık.|Yanlışa tepeden baktık.;Yanlış yapmadık.;Yanlışı düzelttik.|{overlook}: görmemek
 dinle|{The room overlooks the river.}|Oda ırmağa bakıyor.|Oda ırmaktan uzak.;Irmak odayı bastı.;Odadan ırmak görünmüyor.|{overlook}: tepeden görmek
 [test]
-sec|{overlook} neden ilginç bir sözcüktür?|İki karşıt anlam taşır.|Hiç kullanılmaz.;Yalnız addır.;Çoğulu yoktur.|Görmek ve kaçırmak.
-sec|{a room with a view} öbeğinin ikinci anlamı nedir? (çıkarım)|kendine ait düşünceye yer olan yaşam|pahalı otel;karanlık oda;gezi rehberi|Görüş.
+sec|{overlook} neden ilginç bir sözcüktür?|İki karşıt anlam taşır.|Bugün artık kullanılmaz.;Yalnız ad olarak kullanılır.;Hiçbir zaman çoğulu yapılmaz.|Görmek ve kaçırmak.
+sec|{a room with a view} öbeğinin ikinci anlamı nedir? (çıkarım)|kendine ait düşünceye yer olan yaşam|deniz kıyısında çok pahalı bir otel;perdeleri kapalı, karanlık bir oda;turistler için basılan gezi rehberi|Görüş.
 sirala|“Odamız iç avluya bakıyor.”|{Our room looks onto the courtyard.}|{look}|{look onto}
-sec|{impulse} ile {propriety} neden çatışır? (çıkarım)|Biri içten ani gelir, öteki dışarıdan ölçer.|İkisi de yavaştır.;İkisi de nesnedir.;Biri yemektir.|İtki ve görgü.
+sec|{impulse} ile {propriety} neden çatışır? (çıkarım)|Biri içten ani gelir, öteki dışarıdan ölçer.|İkisi de çok yavaş ortaya çıkan duygulardır.;İkisi de evde kullanılan birer nesnedir.;Biri İtalyan yemeği, öteki içecektir.|İtki ve görgü.
 esle|Eşleştir.|{luggage}=bagaj;{guidebook}=gezi rehberi;{courtyard}=iç avlu;{muddle}=karışıklık||Yolculuk çantası.
 
 @ 4|Konuşma|Aynı kentte, ayrı kentler
@@ -97,13 +97,13 @@ anlat: Kalıp: {Without your list we'd have missed the train.} (Listen olmasa tr
 anlat: Şimdi sen konuş: Bir yolculuğunu iki kez anlat: önce “liste”yle, sonra “ip”le. Hangi anlatım daha uzun sürdü, hangisi daha çok soru doğurdu?
 [dene]
 sec|Rhona iki saat ne yaptı?|{got lost}|{took photographs};{slept};{waited in a queue}|Kayboldu.
-sec|Rhona neden fotoğraf çekmedi?|{She was holding the string.}|{She had no camera.};{It was dark.};{She was bored.}|Elleri doluydu.
+sec|Rhona neden fotoğraf çekmedi?|{She was holding the string.}|{She had left her camera at home.};{It was already far too dark.};{She was tired and bored.}|Elleri doluydu.
 dinle|{You were looking at the list.}|Listeye bakıyordun.|Listeyi kaybettin.;Listeyi sen yazdın.;Liste sana bakıyordu.|Görmek ve bakmak.
 [test]
-sec|{I was holding the string} yanıtı neyi anlatır? (çıkarım)|Bir şeyi yaşayan, onu kaydetmeye vakit bulamaz.|İp çok ağırdı.;Fotoğraf yasaktı.;Adam kızdı.|Yaşamak ve kaydetmek.
-sec|Aledʼin son sözü neyi gösterir?|Karşı yanın değerini kabul ettiğini|Listeyi yırttığını;Geziden nefret ettiğini;Kiliseyi bulduğunu|{Without the string …}
+sec|{I was holding the string} yanıtı neyi anlatır? (çıkarım)|Bir şeyi yaşayan, onu kaydetmeye vakit bulamaz.|Elindeki ip bırakılamayacak kadar ağır bir ipti.;Orada fotoğraf çekmek kesinlikle yasaklanmıştı.;Uçurtmanın sahibi olan adam ona kızdı.|Yaşamak ve kaydetmek.
+sec|Aledʼin son sözü neyi gösterir?|Karşı yanın değerini kabul ettiğini|Hazırladığı gezi listesini sonunda yırttığını;Yaptıkları geziden hiç hoşlanmadığını;Aradığı eski kiliseyi bulduğunu|{Without the string …}
 sirala|“Listen olmasa treni kaçırırdık.”|{Without your list we would have missed the train.}|{miss}|{would have} + 3. biçim
-sec|Bu konuşma neden tartışmaya dönüşmez?|İki taraf birbirinin katkısını adlandırır.|Kimse konuşmaz.;Konu değişir.;Aled gider.|Bağ kurma.
+sec|Bu konuşma neden tartışmaya dönüşmez?|İki taraf birbirinin katkısını adlandırır.|İkisi de yol boyunca hiç konuşmaz.;Konu bir anda bambaşka bir yere kayar.;Aled kızıp yanından ayrılır.|Bağ kurma.
 esle|Eşleştir.|{queue}=kuyruk;{string}=ip;{timetable}=program;{worth}=değer||Gezi dönüşü.
 
 @ 5|Okuma|{The Seat by the Window}
@@ -145,11 +145,11 @@ sec|Yaşlı adam ne öneriyor?|{his seat}|{his coat};{a glove};{a guidebook}|Pen
 sec|Denize kaç dakika vardı?|{four}|{ten};{forty};{two}|Dört.
 dinle|{She took them off.}|Onları çıkardı.|Onları giydi.;Onları aldı.;Onları yere vurdu.|Eldivenler.
 [test]
-sec|{They had never held anything} sözü eldivenlerden çok neyi anlatır? (çıkarım)|Ivyʼnin yaşama hiç dokunmamış olduğunu|Eldivenlerin yeni alındığını;Havanın sıcak olduğunu;Halanın titizliğini|Nesne, kişi olur.
-sec|Yaşlı adamın bir şey yitirmediğini hangi kanıt gösterir?|{He seemed to have an excellent view.}|{There was a tunnel.};{He was peeling an orange.};{in a brown coat}|Kanıt hangisi? Onun manzarası Ivyʼnin yüzü.
-sec|{the first thing … that nobody had taught her} neyi vurgular? (çıkarım)|Kendi tepkisinin ilk kez kuralın önüne geçtiğini|Ivyʼnin eğitimsiz olduğunu;Sözcüğü yanlış söylediğini;Halanın uyuduğunu|{Oh.}
+sec|{They had never held anything} sözü eldivenlerden çok neyi anlatır? (çıkarım)|Ivyʼnin yaşama hiç dokunmamış olduğunu|Eldivenlerin daha o sabah dükkândan alındığını;Trendeki havanın eldivensiz de sıcak olduğunu;Halanın temizlik konusunda çok titiz olduğunu|Nesne, kişi olur.
+sec|Yaşlı adamın bir şey yitirmediğini hangi kanıt gösterir?|{He seemed to have an excellent view.}|{There was a long tunnel ahead.};{He was slowly peeling an orange.};{an old man in a brown coat}|Kanıt hangisi? Onun manzarası Ivyʼnin yüzü.
+sec|{the first thing … that nobody had taught her} neyi vurgular? (çıkarım)|Kendi tepkisinin ilk kez kuralın önüne geçtiğini|Ivyʼnin hiç okula gitmemiş, eğitimsiz biri olduğunu;Söylediği o sözcüğü yanlış söylediğini;Yanındaki halanın o sırada uyuduğunu|{Oh.}
 sirala|“Tek söz etmeden yer değiştirdiler.”|{They changed places without a word.}|{changing}|Geçmiş zaman.
-sec|{Not blue.} kesiti önceki {Not seats. Not fruit.} dizisiyle nasıl konuşur? (çıkarım)|Yasak kalıbını, kendi gözüyle görmeye çevirir.|Aynı yasağı yineler.;Rengi yasaklar.;Yanlışı düzeltmez.|Örüntü değişir.
+sec|{Not blue.} kesiti önceki {Not seats. Not fruit.} dizisiyle nasıl konuşur? (çıkarım)|Yasak kalıbını, kendi gözüyle görmeye çevirir.|Halanın söylediği yasağı aynen bir kez daha yineler.;Mavi rengin görülmesini kesin olarak yasaklar.;Önceki cümlede yapılan yazım yanlışını düzeltir.|Örüntü değişir.
 
 @ 6|Edebiyat|{E. M. Forster}: Pencereler ve bağlar
 resim: kesif/ev-balkon
@@ -173,21 +173,21 @@ anlat: Şimdi sen yaz: On beş cümlelik örüntü incelemesi: “Pencere Yanı�
 [dene]
 sec|Roman hangi kentte açılır?|{Florence}|{Manchester};{Brooklyn};{Dublin}|Floransa.
 sec|Sofradaki yaşlı adam ne önerir?|{to exchange rooms}|{to buy the house};{to leave the town};{to sing}|Oda değişimi.
-dinle|{Their rooms have no view.}|Odalarının manzarası yok.|Odaları boş.;Manzara çok güzel.;Odaları yok.|Romanın ilk yakınması.
+dinle|{Their rooms have no view.}|Odalarının manzarası yok.|Odaları bütünüyle boş duruyor.;Odalarının manzarası çok güzel.;Otelde onlara ayrılmış oda yok.|Romanın ilk yakınması.
 [test]
-sec|Öneri neden hem kibar hem kabadır? (çıkarım)|Niyeti iyidir ama yabancıyla ölçü kuralını bozar.|Oda kirlidir.;Adam bağırır.;Hanımlar İtalyandır.|İtki ve görgü.
-sec|“Only connect” sözünün gücü nereden gelir?|neyin neye bağlanacağının açık bırakılmasından|uzunluğundan;uyağından;Latince olmasından|Boşluk.
+sec|Öneri neden hem kibar hem kabadır? (çıkarım)|Niyeti iyidir ama yabancıyla ölçü kuralını bozar.|Önerdiği oda hiç temizlenmemiş, kirli bir odadır.;Adam sofrada herkese yüksek sesle bağırır.;Hanımlar İtalyan olduğu için söyleneni anlamaz.|İtki ve görgü.
+sec|“Only connect” sözünün gücü nereden gelir?|neyin neye bağlanacağının açık bırakılmasından|sözün sayfalarca sürecek kadar uzun olmasından;sözün sonundaki güçlü uyaktan;sözün aslında Latince olmasından|Boşluk.
 sirala|“Onlarla oda değiştirmeyi önerdi.”|{He offered to exchange rooms with them.}|{offering}|{offer to}: … meyi önermek
-sec|Etkilenmek ile aşırmak arasındaki fark nasıl anlatıldı?|Kaynak söylenir, sözler kopyalanmaz, yeni bir yere varılır.|Etkilenmek yasaktır.;Aşırmak kısadır.;Fark yoktur.|Dürüst selam.
+sec|Etkilenmek ile aşırmak arasındaki fark nasıl anlatıldı?|Kaynak söylenir, sözler kopyalanmaz, yeni bir yere varılır.|Başka bir yazardan etkilenmek kesinlikle yasaktır.;Aşırılan metin her zaman daha kısa olur.;İkisi arasında gerçekte hiçbir fark yoktur.|Dürüst selam.
 esle|Eşleştir.|{epigraph}=kitap başı sözü;{convention}=toplumsal kural;{complain}=yakınmak;{exchange}=değiş tokuş etmek||Forster dersi.
 
 @@ünite testi
 sec|Hangisi kesit cümledir?|{Not one word.}|{He said nothing.};{She was silent.};{They did not speak.}|Fiilsiz.
-sec|Yinelenen bir nesne ne zaman simgeye yaklaşır?|önemli anlarda değişerek döndüğünde|bir kez geçtiğinde;pahalı olduğunda;ilk sayfada olduğunda|Üç “evet”.
+sec|Yinelenen bir nesne ne zaman simgeye yaklaşır?|önemli anlarda değişerek döndüğünde|metinde yalnız bir kez geçtiğinde;çok pahalı bir şey olduğunda;kitabın ilk sayfasında olduğunda|Üç “evet”.
 dinle|{We overlooked a mistake.}|Bir yanlışı gözden kaçırdık.|Yanlışa baktık ve güldük.;Yanlış yapmadık.;Yanlış tepedeydi.|{overlook}
 sirala|“Yaşlı adam ona yerini önerdi.”|{The old man offered her his seat.}|{offers}|Geçmiş; iki nesne.
 sec|{Without the string we'd have nothing to talk about} hangi yapıdır?|“if”siz koşul|dolaylı soru;edilgen;emir|{Without …, would …}
-sec|Paragrafın “kapısı” nedir?|{topic sentence}|{footnote};{epigraph};{hyphen}|Konu cümlesi.
+sec|Paragrafın “kapısı” nedir?|{topic sentence}|{long footnote};{short epigraph};{hyphen}|Konu cümlesi.
 sec|Forsterʼın romanı hangi yıl çıktı?|{1908}|{1855};{1922};{1862}|Manzaralı Bir Oda.
 dinle|{In my view, the rule is wrong.}|Bana göre kural yanlış.|Kuralı göremiyorum.;Manzara yanlış.;Kural pencerede yazıyor.|{view}: görüş
 esle|Eşleştir.|{glove}=eldiven;{tunnel}=tünel;{hook}=askı;{seat}=oturma yeri||Ünitenin sözcükleri.

@@ -15,10 +15,10 @@ soz: უთქმელი სიტყვა = söylenmemiş söz
 [dene]
 sec|“Yazılacak” hangisidir?|{დასაწერი}|{დაწერილი};{დაუწერელი};{მწერალი}|{სა-}: yapılacak.
 sec|{აუშენებელი} ne demektir?|yapılmamış|yapan;yapılmış;yapılacak|{უ-…-ელი}
-dinle|{ეს უთქმელი სიტყვაა.}|Bu, söylenmemiş bir sözdür.|Bu sözü söyle.;Bu söz söylendi.;Bu söz anlaşılmadı.|{უთქმელი}
+dinle|{ეს უთქმელი სიტყვაა.}|Bu, söylenmemiş bir sözdür.|Bu sözü sen de söyle.;Bu söz çoktan söylendi.;Bu sözü kimse anlamadı.|{უთქმელი}
 [test]
 sec|“İnşa eden” hangisidir?|{მშენებელი}|{აშენებული};{ასაშენებელი};{შენობა}|{მ-…-ელი}
-sec|“Yapılmamış kule duruyordu” cümlesi neden etkilidir? (çıkarım)|Olmayan şeyi görünür kılar.|Yazım yanlışı içerir.;Kuleyi yıkar.;Zamanı belirtir.|Olumsuz ortacın gücü.
+sec|“Yapılmamış kule duruyordu” cümlesi neden etkilidir? (çıkarım)|Olmayan şeyi görünür kılar.|İçinde bir yazım yanlışı vardır.;Ayakta duran kuleyi yıkar.;Olayın zamanını kesin belirtir.|Olumsuz ortacın gücü.
 sirala|“Masada yazılmamış bir mektup duruyor.”|{მაგიდაზე დაუწერელი წერილი დევს.}|{წერილს}|Var olan şey yalın.
 sec|{სა-…-ელი} kalıbı neyi bildirir?|yapılacak olanı|yapanı;yapılmamışı;yer adını|Bekleyen iş.
 esle|Eşleştir.|{მშენებელი}=yapan;{აშენებული}=yapılmış;{ასაშენებელი}=yapılacak;{აუშენებელი}=yapılmamış||Dört ortaç.
@@ -43,9 +43,9 @@ sec|Tarih romanında kişilerin iç dünyası hangi katmandır?|kurmaca|belgeli;
 dinle|{ეს ამბავი გამოგონილია.}|Bu olay kurmacadır.|Bu olay belgelidir.;Bu haber dün geldi.;Bu olay unutuldu.|{გამოგონილი}
 [test]
 sec|Eski sözcükler için “baharat, yemek değil” ne demektir?|az ve yerinde kullanılmalı|hiç kullanılmamalı;her cümlede olmalı;yalnız mutfakta geçmeli|Çağ tadı.
-sec|Tarihçi ile romancının sorusu nasıl ayrılır?|ne oldu – nasıl bir duyguydu|kim – kaç;nerede – neden;fark yoktur|Aynı taş, iki yüz.
+sec|Tarihçi ile romancının sorusu nasıl ayrılır?|ne oldu – nasıl bir duyguydu|kim yaptı – kaç kişiydi;nerede oldu – neden oldu;hiçbir fark yoktur|Aynı taş, iki yüz.
 sirala|“Yazıtı bir tarihçi okudu.”|{წარწერა ერთმა ისტორიკოსმა წაიკითხა.}|{წარწერას}|2. dizi: nesne eksiz, yapan {-მა}
-sec|Okur üç katmanı neden ayırmalıdır? (çıkarım)|Kurmacayı tarih bilgisi sanmamak için|Romanı bırakmak için;Yazarı cezalandırmak için;Daha hızlı okumak için|Aldanmadan keyif.
+sec|Okur üç katmanı neden ayırmalıdır? (çıkarım)|Kurmacayı tarih bilgisi sanmamak için|Romanı yarıda bırakıp başka kitaba geçmek için;Yanlış yazan yazarı cezalandırmak için;Kalın romanı daha hızlı okumak için|Aldanmadan keyif.
 esle|Eşleştir.|{წყარო}=kaynak;{ლეგენდა}=söylence;{წარწერა}=yazıt;{ეპოქა}=çağ||Tarih ve roman.
 
 @ 3|Sözcük|Mimar, usta, taş
@@ -71,10 +71,10 @@ sec|“Temel” hangisidir?|{საძირკველი}|{თაღი};{ს
 sec|{მარჯვენა} usta için neyin yerine geçer?|sanatının|evinin;atının;yaşının|El, bütün insan.
 dinle|{საძირკველი არ ჩანს.}|Temel görünmüyor.|Temel çatladı.;Sütun yıkıldı.;Kemer yüksek.|{ჩანს}: görünür
 [test]
-sec|{ხუროთმოძღვარი} parça parça ne demektir?|ustaların öğretmeni|taş kıran;evin sahibi;sağ el|{ხურო} + {მოძღვარი}
+sec|{ხუროთმოძღვარი} parça parça ne demektir?|ustaların öğretmeni|büyük taşları kıran;evin asıl sahibi;kralın sağ eli|{ხურო} + {მოძღვარი}
 sec|{ძირს} ile {საძირკველი} hangi kökte buluşur?|{ძირი}|{ძველი};{ძილი};{ძმა}|Dip, kök.
 sirala|“Usta taşa bir kemer oydu.”|{ოსტატმა ქვაზე თაღი ამოკვეთა.}|{თაღს}|2. dizi: nesne eksiz.
-sec|“Temel görünmez ama taşır” kim için söylenebilir? (çıkarım)|adı anılmayan emekçiler için|kralın heykeli için;gürültülü kişiler için;kuşlar için|Görünmeyen emek.
+sec|“Temel görünmez ama taşır” kim için söylenebilir? (çıkarım)|adı anılmayan emekçiler için|kralın büyük heykeli için;çok gürültü yapan kişiler için;çatıdaki kuşlar için|Görünmeyen emek.
 esle|Eşleştir.|{თაღი}=kemer;{სვეტი}=sütun;{ჩაქუჩი}=çekiç;{ჩუქურთმა}=taş oyması||Yapı yeri.
 
 @ 4|Konuşma|Romancı ile tarihçi
@@ -104,10 +104,10 @@ sec|Nino tarihleri nerede belirtiyor?|{ბოლოსიტყვაობა�
 sec|Kaynak konuşunca Nino ne yapıyor?|{დუმს}|{ყვირის};{ტირის};{ხატავს}|Susar.
 dinle|{წყარო დუმს.}|Kaynak susuyor.|Kaynak konuşuyor.;Su kesildi.;Kaynak yanlış.|{დუმს}
 [test]
-sec|Ninoʼnun ölçüsü nedir?|Kaynağın sustuğu yerde kurmak, konuştuğu yerde uymak|her şeyi uydurmak;hiç uydurmamak;tarihçiye sormamak|Özgürlük ve dürüstlük.
-sec|Davitʼin “... ben de” demesi neyi değiştirir? (çıkarım)|Romanın tarihe düşman olmadığını kendi yaşamıyla kabul eder.|Tartışmayı kazanır.;Romanı reddeder.;Yaşını söyler.|{„მეც.“}
+sec|Ninoʼnun ölçüsü nedir?|Kaynağın sustuğu yerde kurmak, konuştuğu yerde uymak|Kaynakların hepsini bir yana bırakıp her şeyi uydurmak;Hiçbir şeyi uydurmayıp yalnız belgeleri yazmak;Yazarken tarihçilere hiçbir şey sormamak|Özgürlük ve dürüstlük.
+sec|Davitʼin “... ben de” demesi neyi değiştirir? (çıkarım)|Romanın tarihe düşman olmadığını kendi yaşamıyla kabul eder.|Tartışmayı kesin biçimde o kazanır ve Ninoʼyu susturur.;Ninoʼnun yazdığı romanı bütünüyle reddettiğini gösterir.;Herkese kaç yaşında olduğunu açıkça söyler.|{„მეც.“}
 sirala|“Yazar kaynağı dikkatle denetledi.”|{მწერალმა წყარო ყურადღებით გადაამოწმა.}|{წყაროს}|2. dizi: nesne eksiz.
-sec|“Okur inanır!” itirazı hangi tehlikeyi anlatır?|kurmacanın gerçek sanılmasını|romanın satılmamasını;kralın kızmasını;müzenin kapanmasını|Üç katman.
+sec|“Okur inanır!” itirazı hangi tehlikeyi anlatır?|kurmacanın gerçek sanılmasını|romanın dükkânlarda hiç satılmamasını;kitabı okuyan kralın kızmasını;tarih müzesinin kapanmasını|Üç katman.
 esle|Eşleştir.|{თარიღი}=tarih, gün;{დღიური}=günlük;{ბოლოსიტყვაობა}=sonsöz;{სახელმძღვანელო}=ders kitabı||Açık oturum.
 
 @ 5|Okuma|{უჩინარი ყვავილი}
@@ -146,13 +146,13 @@ anlat: Şimdi sen yaz: On beş–yirmi cümle: Kimsenin görmeyeceği bir işi �
 [dene]
 sec|Usta çiçeği kimin için oyduğunu söylüyor?|{კედლისთვის}|{მეფისთვის};{დათასთვის};{ხალხისთვის}|Duvar için.
 sec|Çiçeğin yanında ne vardı?|{ხელისგულის კვალი}|{მეფის სახელი};{ოქროს გასაღები};{ძველი წიგნი}|Avuç izi.
-dinle|{ოსტატის სახელი არსად ეწერა.}|Ustanın adı hiçbir yerde yazılı değildi.|Usta adını her yere yazdı.;Ustanın adı girişteydi.;Usta yazı bilmiyordu.|{არსად}
+dinle|{ოსტატის სახელი არსად ეწერა.}|Ustanın adı hiçbir yerde yazılı değildi.|Usta adını her taşa tek tek yazdı.;Ustanın adı tapınağın girişindeydi.;Usta okuma yazma bilmiyordu.|{არსად}
 [test]
-sec|Dataʼnın çekicini çıkarması neyi sezdirir? (çıkarım)|İkinci çiçeği onun oyduğunu|Çiçeği kırdığını;İzi sildiğini;Tapınağı yıktığını|{ცოტა მრუდე}
+sec|Dataʼnın çekicini çıkarması neyi sezdirir? (çıkarım)|İkinci çiçeği onun oyduğunu|Eski çiçeği yanlışlıkla kırdığını;Duvardaki izi gizlice sildiğini;Tapınağı yıkmaya geldiğini|{ცოტა მრუდე}
 sec|Geleneğin sürdüğünü en iyi hangi kanıt gösterir?|{მესამე, სულ სხვა ხელით}|{ტაძარი დასრულდა};{მეფის სახელი ეწერა};{ფარანი აანთო}|Kanıt hangisi? Üçüncü el.
-sec|Uzman “amaç” sütununu neden boş bırakıyor? (çıkarım)|Amacın rapora sığmayacağını sezdiği için|Kalemi bittiği için;İşi bilmediği için;Kral yasakladığı için|Yazılmamış yanıt.
+sec|Uzman “amaç” sütununu neden boş bırakıyor? (çıkarım)|Amacın rapora sığmayacağını sezdiği için|Elindeki kalemin mürekkebi bittiği için;Bu işi nasıl yapacağını bilmediği için;Kral o bilginin yazılmasını yasakladığı için|Yazılmamış yanıt.
 sirala|“Usta minicik bir çiçek oydu.”|{ოსტატმა ერთი პაწაწინა ყვავილი ამოკვეთა.}|{ყვავილს}|2. dizi: nesne eksiz.
-sec|Dataʼnın eli ize “tam oturunca” ne anlaşılır? (çıkarım)|Artık kendisi de usta olmuştur.|İz onundur, baştan beri.;Eli küçülmüştür.;Taş yumuşaktır.|On üç yaşındaki el büyüdü.
+sec|Dataʼnın eli ize “tam oturunca” ne anlaşılır? (çıkarım)|Artık kendisi de usta olmuştur.|İz baştan beri aslında onun kendi izidir.;Çalışmaktan eli yıllar içinde küçülmüştür.;Taş yağmurla iyice yumuşamıştır.|On üç yaşındaki el büyüdü.
 
 @ 6|Edebiyat|{კონსტანტინე გამსახურდია} ve tarih romanı
 resim: foto/1f3db
@@ -175,12 +175,12 @@ anlat: Şimdi sen yaz: Kaynakla karşılaştırma: on beş cümle. Gerçek bir y
 [dene]
 sec|Roman hangi yüzyılı anlatır?|{მეთერთმეტე}|{მეხუთე};{მეთვრამეტე};{მეოცე}|11. yüzyıl.
 sec|Tapınağın duvarında ne görünür?|{ამოკვეთილი ხელი}|{დახატული ცხენი};{ოქროს გემი};{მეფის დღიური}|Taş el.
-dinle|{დანარჩენი მწერლის წარმოსახვაა.}|Gerisi yazarın düş gücüdür.|Yazar geride kaldı.;Hepsi belgelidir.;Yazar düş görmez.|{დანარჩენი}
+dinle|{დანარჩენი მწერლის წარმოსახვაა.}|Gerisi yazarın düş gücüdür.|Yazar yolda geride kaldı.;Anlatılanların hepsi belgelidir.;Bu yazar hiç düş görmez.|{დანარჩენი}
 [test]
 sec|Ustanın elinin kesildiği anlatısı hangi katmandadır?|söylence|belgeli;yazıt;sonsöz|Halk anlatısı.
-sec|Gerçek mimar üzerine ne bilinir?|neredeyse yalnız adı|bütün yaşamı;günlükleri;aşkları|Yazıt.
+sec|Gerçek mimar üzerine ne bilinir?|neredeyse yalnız adı|doğumundan ölümüne bütün yaşamı;tuttuğu bütün günlükler;yaşadığı büyük aşklar|Yazıt.
 sirala|“Mimar tapınağa adını yazdı.”|{ხუროთმოძღვარმა ტაძარს თავისი სახელი დააწერა.}|{სახელს}|2. dizi; {-ს}: tapınağa
-sec|“Geçmişi anlatmak bugünü konuşmanın yoludur” ne demektir? (çıkarım)|Tarih romanı, açıkça söylenemeyeni dolaylı söyleyebilir.|Tarih önemsizdir.;Bugün konuşulmaz.;Roman yalnız geçmiş içindir.|Usta ve kral.
+sec|“Geçmişi anlatmak bugünü konuşmanın yoludur” ne demektir? (çıkarım)|Tarih romanı, açıkça söylenemeyeni dolaylı söyleyebilir.|Tarihte olanların bugün için hiçbir önemi yoktur.;İnsanlar bugün hakkında hiçbir zaman konuşmaz.;Roman yazarları yalnız geçmişle ilgilenir.|Usta ve kral.
 esle|Eşleştir.|{ტაძარი}=tapınak;{ბარელიეფი}=kabartma;{დანარჩენი}=geri kalan;{დაპირისპირება}=çatışma||Roman dersi.
 
 @@ünite testi
@@ -190,7 +190,7 @@ dinle|{აშენებული კედელი მაღალია.}|Ya
 sirala|“Tarihçi eski yazıtı okudu.”|{ისტორიკოსმა ძველი წარწერა წაიკითხა.}|{წარწერას}|2. dizi: nesne eksiz.
 sec|“Söylence der ki” hangisidir?|{ლეგენდა ამბობს}|{წყაროს მიხედვით};{ავტორმა გამოიგონა};{ანგარიშში წერია}|Kanıt dili.
 sec|{შეგირდი} kimdir?|çırak|kral;tarihçi;okur|Usta – çırak.
-sec|Tarih romanında ustalık nerede görünür?|Kaynağın sustuğu yeri çağa uygun doldurmada|bütün tarihleri değiştirmede;eski sözcükleri yığmada;yazıtı silmede|Olası katman.
+sec|Tarih romanında ustalık nerede görünür?|Kaynağın sustuğu yeri çağa uygun doldurmada|bilinen bütün tarihleri değiştirmede;eski sözcükleri üst üste yığmada;duvardaki yazıtı silmede|Olası katman.
 dinle|{წინა კედელს მეფისთვის ვკვეთ.}|Ön duvarı kral için oyuyorum.|Kral duvarı oydu.;Önümde kral duruyor.;Duvarı kral için yıktım.|{-ისთვის}
 esle|Eşleştir.|{მიზანი}=amaç;{უჩინარი}=görünmez;{ანგარიში}=rapor;{ხარაჩო}=yapı iskelesi||Ünitenin sözcükleri.
 yaz|“Usta” sözcüğünü Gürcüce yaz.|{ოსტატი}||{ო ს ტ ა ტ ი}
