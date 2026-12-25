@@ -1,0 +1,177 @@
+# ünite|B2|20|{სიტყვის ოსტატი}|Söz ustalığı
+
+@ 1|Dil Bilgisi|Çok kişili fiilin haritası
+anlat: Gürcüce fiil küçük bir cümledir: Kimin yaptığını da kime yapıldığını da içinde taşır. Haritayı tek fiille çıkaralım: yazmak.
+orn: ის მე წერილს მწერს. = O bana mektup yazıyor. ({მ}: bana)
+orn: ის შენ წერილს გწერს. = O sana mektup yazıyor. ({გ}: sana)
+orn: ის მას წერილს სწერს. = O ona mektup yazıyor. ({ს}: ona)
+anlat: Yön eki de konuşur: {მო-} bana ve sana doğru, {მი-} ona doğru: {მომწერა} (bana yazdı), {მოგწერა} (sana yazdı), {მისწერა} (ona yazdı).
+anlat: Üç dizide yapanın eki:
+orn: ნინო წერილს წერს. = Nino mektup yazıyor. (1. dizi: yapan yalın)
+orn: ნინომ წერილი დაწერა. = Nino mektubu yazdı. (2. dizi: yapan {-მ})
+orn: ნინოს წერილი დაუწერია. = Nino mektubu yazmış. (3. dizi: yapan {-ს})
+orn: ნინოს წერილი უნდა დაეწერა. = Nino mektubu yazmalıydı. (3. dizi)
+anlat: Altın soru: Önce “Hangi dizi?” diye sor. Ek kendiliğinden gelir.
+soz: მწერს = bana yazıyor
+soz: გწერს = sana yazıyor
+soz: სწერს = ona yazıyor
+[dene]
+sec|“Sana yazıyor” hangisidir?|{გწერს}|{მწერს};{სწერს};{წერენ}|{გ}: sana.
+sec|Boşluğa ne gelir? {___ წერილი დაუწერია.}|{ნინოს}|{ნინომ};{ნინო};{ნინოდ}|3. dizi: {-ს}
+dinle|{მან მე წერილი მომწერა.}|O bana mektup yazdı.|Ben ona mektup yazdım.;O sana mektup yazdı.;O bana mektup yazacak.|{მომწერა}
+[test]
+sec|Boşluğa ne gelir? {ნინომ ___ დაწერა.}|{წერილი}|{წერილს};{წერილმა};{წერილით}|2. dizi: nesne eksiz.
+sec|“Yazmalıydı” hangisidir?|{უნდა დაეწერა}|{უნდა დაწეროს};{დაუწერია};{დაწერდა}|Gerçekleşmemiş gereklilik.
+sirala|“Dedem bana uzun bir mektup yazdı.”|{ბაბუამ გრძელი წერილი მომწერა.}|{მისწერა}|Bana: {მო-მ-}
+sec|{მისწერა} ile {მომწერა} arasındaki fark nedir?|ona – bana|sana – bana;yazdı – yazacak;fark yoktur|Yön ve kişi.
+esle|Eşleştir.|{წერს}=yazıyor;{დაწერა}=yazdı;{დაუწერია}=yazmış;{უნდა დაეწერა}=yazmalıydı||Tek fiil, dört kapı.
+
+@ 2|Dil Bilgisi|Üslup düzeltme masası
+anlat: B2ʼnin bütün araçları bu masada. Zayıf cümleyi alıp beş soruyla onar:
+anlat: 1) Yineleme var mı? → zamir, eş anlamlı, {სწორედ ეს}.
+anlat: 2) Basamaklar karışmış mı? Dilekçede {ძაან} olmaz: {მეტად} ya da {ძალიან}.
+anlat: 3) Fiil zayıf mı? {ქარი იყო} (yel vardı) yerine {ქარი ზუზუნებდა} (yel uğulduyordu).
+anlat: 4) Bağ kopuk mu? → {თუმცა, რადგან, კერძოდ}.
+anlat: 5) Duyguyu söylüyor mu, gösteriyor mu? “Üzgündü” yerine: Dokunmadığı çay soğudu.
+orn: ქარი ზუზუნებდა და ფანჯარა ჭრიალებდა. = Yel uğulduyor, pencere gıcırdıyordu.
+orn: ჩაი გაცივდა. ის ისევ კარს უყურებდა. = Çay soğudu. O hâlâ kapıya bakıyordu.
+anlat: Uyarı: Her cümleyi süsleme. Düz cümle, parlak cümlenin dinlendiği yerdir.
+[dene]
+sec|Dilekçede {ძაან} yerine ne yazarsın?|{მეტად}|{რა};{უი};{აბა}|Üst basamak.
+sec|“Yel vardı” cümlesi nasıl canlanır?|{ქარი ზუზუნებდა.}|{ქარი იყო და იყო.};{ქარი არის.};{ქარს ჰქვია ქარი.}|Ses fiili.
+dinle|{ის ისევ კარს უყურებდა.}|O hâlâ kapıya bakıyordu.|Kapı yine açıktı.;O kapıyı kapattı.;Kapıya hiç bakmadı.|Bekleyişi gösterir.
+[test]
+sec|{ჩაი გაცივდა. ის ისევ კარს უყურებდა.} hangi duyguyu gösterir? (çıkarım)|bekleyiş|öfke;açlık;sevinç|Duygu söylenmez, gösterilir.
+sec|{შინ დავრჩით, ___ წვიმდა.} bağını hangisi kurar?|{რადგან}|{თუმცა};{კერძოდ};{ერთი სიტყვით}|Neden.
+sirala|“Pencere gıcırdıyor ve yel uğulduyordu.”|{ფანჯარა ჭრიალებდა და ქარი ზუზუნებდა.}|{ფანჯარამ}|Sürekli geçmiş: özne eksiz.
+sec|Neden her cümle süslenmez?|Düz cümle parlak olanı görünür kılar.|Süs yasaktır.;Okur süs sevmez.;Mürekkep biter.|Denge.
+esle|Eşleştir.|{თუმცა}=gerçi, ama;{რადგან}=çünkü;{კერძოდ}=özellikle;{ერთი სიტყვით}=kısacası||Bağ kutusu.
+
+@ 3|Sözcük|B2 sözcük ağı
+resim: foto/1f4da
+anlat: Sözcükleri liste olarak değil, ağ olarak sakla. Dört düğüm:
+anlat: YÜREK: {გულახდილი} (açık sözlü), {გულგრილი} (umursamaz), {გულჩვილი} (yufka yürekli), {გულისყური} (dikkat).
+anlat: ADALET: {კანონი} (yasa), {საჩივარი} (şikâyet), {სინდისი} (vicdan), {თავისუფლება} (özgürlük).
+anlat: SAHNE VE KİTAP: {ფარდა} (perde), {მაყურებელი} (seyirci), {ხელნაწერი} (el yazması), {თარგმანი} (çeviri).
+anlat: DOĞA VE EV: {ზღურბლი} (eşik), {კერა} (ocak), {ფესვი} (kök), {ლაჟვარდი} (gök derinliği).
+anlat: Kök oyunu: {თავი} (baş) sözcüğünden: {თავმდაბალი} (alçakgönüllü), {თავდადება} (özveri), {თავისუფლება} (özgürlük). Baş eğen, baş koyan, başına buyruk!
+soz: თავმდაბალი = alçakgönüllü
+soz: თავდადება = özveri
+soz: სინდისი = vicdan
+soz: გულჩვილი = yufka yürekli
+orn: სინდისი უხმოდ ლაპარაკობს. = Vicdan sessizce konuşur.
+[dene]
+sec|{თავი} ailesinden “özveri” hangisidir?|{თავდადება}|{თავმდაბალი};{თავისუფლება};{თარგმანი}|Baş koymak.
+sec|Hangisi “adalet” düğümüne aittir?|{საჩივარი}|{ფესვი};{ფარდა};{კერა}|Şikâyet.
+dinle|{სინდისი უხმოდ ლაპარაკობს.}|Vicdan sessizce konuşur.|Vicdan hiç susmaz.;Sessizce konuşun.;Vicdanım rahat.|{უხმოდ}
+[test]
+sec|{ფარდა, მაყურებელი, რემარკა} nereye aittir?|sahneye|mutfağa;mahkemeye;dağa|Tiyatro.
+sec|{გულგრილი} sözcüğüne en uzak olan hangisidir?|{გულჩვილი}|{გულცივი};{უგულო};{ცივი}|Umursamaz – yufka yürekli.
+sirala|“Ağacın kökü toprağın altındadır.”|{ხის ფესვი მიწის ქვეშაა.}|{ხეს}|İyelik: {-ის}
+sec|{ამპარტავანი} sözcüğünün karşıtı hangisidir?|{თავმდაბალი}|{კრიტიკოსი};{მხედარი};{მგზავრი}|Kibirli – alçakgönüllü.
+esle|Eşleştir.|{ზღურბლი}=eşik;{კერა}=ocak;{კანონი}=yasa;{ხელნაწერი}=el yazması||Ağın düğümleri.
+
+@ 4|Konuşma|Konuşma sanatı: Üç dakikalık söz
+resim: kesif/ok-sahne
+anlat: İyi konuşmanın iskeleti: 1) Kapı (bir resim ya da soru). 2) Yol (en çok üç düşünce). 3) Eşik (akılda kalacak son cümle).
+soz: ძვირფასო მეგობრებო = sevgili dostlar
+soz: გამომსვლელი = konuşmacı
+soz: შენიშვნა = uyarı, not
+kon: მასწავლებელი: ლევან, დაიწყე. სამი წუთი გაქვს. = Levan, başla. Üç dakikan var.
+kon: ლევანი: ძვირფასო მეგობრებო! დღეს მინდა ვილაპარაკო ბევრ მნიშვნელოვან საკითხზე. = Sevgili dostlar! Bugün birçok önemli konu üzerine konuşmak istiyorum.
+kon: მარიამი: ოთხი წამი გავიდა და უკვე მეძინება. = Dört saniye geçti ve şimdiden uykum geldi.
+kon: მასწავლებელი: მკაცრი შენიშვნაა, მაგრამ სასარგებლო. ლევან, რა გაწუხებს სინამდვილეში? = Sert bir uyarı ama yararlı. Levan, seni gerçekte ne rahatsız ediyor?
+kon: ლევანი: ჩვენს ეზოში ხე უნდა მოჭრან. = Bahçemizdeki ağacı kesecekler.
+kon: მასწავლებელი: აი, კარი. თავიდან დაიწყე. = İşte kapı. Baştan başla.
+kon: ლევანი: ჩვენს ეზოში ერთი ხე დგას. ბაბუაჩემმა დარგო. ხვალ მოჭრიან. = Bahçemizde bir ağaç duruyor. Dedem dikti. Yarın kesecekler.
+kon: მარიამი: ... განაგრძე. = ... Devam et.
+kon: ლევანი: ნუთუ ერთი სკამი უფრო ღირს, ვიდრე ერთი ჩრდილი? = Yoksa bir bank, bir gölgeden daha mı değerli?
+kon: მასწავლებელი: ახლა არავის ეძინება. = Şimdi kimsenin uykusu yok.
+soz: ჩრდილი = gölge
+soz: სინამდვილეში = gerçekte
+anlat: Ne değişti? “Birçok önemli konu” gitti, bir ağaç geldi. Kısa cümleler, somut adlar, sonunda {ნუთუ} ile inanamayan bir soru.
+anlat: Şimdi sen konuş: Üç dakikalık bir konuşma hazırla. Kapın bir nesne, yolun üç düşünce, eşiğin tek cümle olsun. Kendini kaydet ve bir kez dinle.
+[dene]
+sec|Levanʼı gerçekte ne rahatsız ediyor?|ağacın kesilmesi|uykusuzluk;okulun uzaklığı;sınav|{ხე უნდა მოჭრან}
+sec|Ağacı kim dikmiş?|{ბაბუამ}|{მასწავლებელმა};{მარიამმა};{მეზობელმა}|Dedesi.
+dinle|{ახლა არავის ეძინება.}|Şimdi kimsenin uykusu yok.|Şimdi herkes uyuyor.;Kimse uyumak istemedi mi?;Artık uyuyalım.|{ეძინება}: uykusu geliyor.
+[test]
+sec|Mariamʼın {განაგრძე} demesi neyi gösterir? (çıkarım)|Konuşma onu yakalamıştır.|Uykusu gelmiştir.;Levanʼı susturmaktadır.;Sıra ondadır.|Önce uyuyordu, şimdi dinliyor.
+sec|{ერთი სკამი} ile {ერთი ჩრდილი} neyi karşılaştırır? (çıkarım)|eşya olarak yarar ile canlı değeri|yaz ile kışı;okul ile evi;eski ile yeni sırayı|Ağaç ne için var?
+sirala|“Bu ağacı dedem dikti.”|{ეს ხე ბაბუაჩემმა დარგო.}|{ბაბუაჩემს}|Yapan: {-მა}
+sec|İyi bir konuşmada en çok kaç ana düşünce olsun?|üç|on;yedi;hiç|Kapı, yol, eşik.
+esle|Eşleştir.|{ჩრდილი}=gölge;{წამი}=saniye;{შენიშვნა}=uyarı;{სინამდვილეში}=gerçekte||Kürsünün sözcükleri.
+
+@ 5|Okuma|{სიტყვების ჩემოდანი}
+resim: foto/1f9f3
+soz: ჩემოდანი = bavul
+soz: შევაგროვე = topladım
+soz: მსუბუქი = hafif
+soz: სამძიმარი = başsağlığı
+soz: ოღონდ = yalnız, ancak
+soz: ძლივს = güçlükle
+anlat: Bu deneme bu ders için yazıldı. Dil öğrenen birinin bavulu.
+oku: როცა სწავლა დავიწყე, ჩემოდანში მხოლოდ ათი სიტყვა მედო. = Öğrenmeye başladığımda bavulumda yalnız on sözcük vardı.
+oku: ერთ-ერთი იყო „გამარჯობა“. ის კარს აღებდა, მაგრამ შიგნით ვერ შევდიოდი. = Biri “merhaba”ydı. Kapıyı açıyordu ama ben içeri giremiyordum.
+oku: მერე სიტყვები ქალაქში შევაგროვე: ბაზარში „ატამი“, ავტობუსში „უკაცრავად“, ეზოში „ჩუმად“. = Sonra sözcükleri kentte topladım: pazarda “şeftali”, otobüste “affedersiniz”, avluda “sessizce”.
+oku: ზოგი სიტყვა მსუბუქი იყო, ზოგი კი ქვასავით მძიმე. = Kimi sözcük hafifti, kimi ise taş gibi ağır.
+oku: „გენაცვალე“ არცერთ გრამატიკაში არ ჩაეტია. = “Genatsvale” hiçbir dil bilgisi kitabına sığmadı.
+oku: ერთხელ მეზობლისთვის უნდა მეთქვა „სამძიმარი“, მაგრამ სიტყვა ვერ ვიპოვე. = Bir keresinde komşuya “başsağlığı” dilemeliydim ama sözcüğü bulamadım.
+oku: გვერდით დავუჯექი და გავჩუმდი. = Yanına oturdum ve sustum.
+oku: მან ხელი ხელზე დამადო და მითხრა: „რა კარგად ლაპარაკობ ქართულად.“ = Elini elimin üstüne koydu ve “Gürcüceyi ne güzel konuşuyorsun,” dedi.
+oku: მას შემდეგ ვიცი: დუმილიც სიტყვაა, ოღონდ ლექსიკონში არ წერია. = O günden beri bilirim: Susmak da bir sözcüktür, yalnız sözlükte yazmaz.
+oku: დღეს ჩემოდანი სავსეა და ძლივს იხურება. = Bugün bavul dolu ve güçlükle kapanıyor.
+oku: მაგრამ ზემოდან ისევ „გამარჯობა“ დევს. = Ama en üstte yine “merhaba” duruyor.
+oku: ახლაც ის აღებს კარს. ოღონდ ახლა მეც შევდივარ. = Kapıyı şimdi de o açıyor. Yalnız artık ben de içeri giriyorum.
+anlat: Bavul uzatılmış bir eğretilemedir: Sözcükler ağırlık, yer ve sıra kazanır. Son iki satır, ikinci satırın değişmiş yankısıdır.
+anlat: Şimdi sen yaz: Kendi dil bavulunu anlatan on iki cümlelik bir deneme. İçine bir gülünç, bir hüzünlü sözcük koy; ilk ve son cümlen birbirine baksın.
+[dene]
+sec|Başta bavulda kaç sözcük vardı?|{ათი}|{ორი};{ასი};{ოცი}|On.
+sec|“Affedersiniz” sözcüğü nerede toplandı?|otobüste|pazarda;avluda;okulda|{ავტობუსში}
+dinle|{ჩემოდანი სავსეა.}|Bavul dolu.|Bavul boş.;Bavul kayıp.;Bavul hafif.|{სავსე}
+[test]
+sec|Komşu neden {„რა კარგად ლაპარაკობ“} dedi? (çıkarım)|Doğru anda susmak onu gerçekten anlatmıştı.|Anlatıcı uzun bir söz söylemişti.;Komşu şaka yapıyordu.;Komşu sağırdı.|Susmak da dil.
+sec|“Merhaba” kapıyı açıyor, ama anlatıcı başta neden giremiyordu? (çıkarım)|Selamlaşmanın ötesine geçecek sözcüğü yoktu.|Kapı kilitliydi.;Bavulu ağırdı.;Kimse evde değildi.|On sözcük.
+sirala|“Yanına oturdum ve sustum.”|{გვერდით დავუჯექი და გავჩუმდი.}|{ჩემოდანი}|Kişi fiilin içinde.
+sec|{ქვასავით მძიმე} nedir?|benzetme|sahne notu;uyak;ünsüz yinelemesi|{-ვით}: gibi.
+sec|{უნდა მეთქვა} ne anlatır?|söylemeliydim ama söyleyemedim|söylüyorum;söyleyeceğim;söylenmiş|Gerçekleşmemiş gereklilik.
+
+@ 6|Çeviri|Edebî düzyazı atölyesi
+resim: foto/270f
+anlat: Bu kısa parça bu ders için yazıldı. Önce Türkçesini oku, zihninde çevir, sonra Gürcücesiyle karşılaştır.
+anlat: “Köye akşam yavaşça çöktü. Bir pencerede ışık yandı. Kapı gıcırdadı ve eşikte bir çocuk durdu. ‘Dede, deniz nereye gidiyor?’ Yaşlı adam güldü: ‘Eve.’”
+oku: სოფელში საღამო ნელა ჩამოწვა. = Köye akşam yavaşça çöktü.
+oku: ერთ ფანჯარაში შუქი აინთო. = Bir pencerede ışık yandı.
+oku: კარმა გაიჭრიალა და ზღურბლზე ბავშვი გაჩერდა. = Kapı gıcırdadı ve eşikte bir çocuk durdu.
+oku: „ბაბუ, ზღვა სად მიდის?“ = “Dede, deniz nereye gidiyor?”
+oku: მოხუცმა გაიცინა: „სახლში.“ = Yaşlı adam güldü: “Eve.”
+soz: ჩამოწვა = çöktü (akşam)
+soz: შუქი = ışık
+soz: აინთო = yandı
+anlat: Karar 1: “Çöktü”. {დაეცა} (düştü) dersen akşam merdivenden yuvarlanır! Gürcücede akşam “uzanır”: {ჩამოწვა}.
+anlat: Karar 2: “Eşik”. {კართან} (kapının yanında) da olurdu ama {ზღურბლი} çocuğu iki dünya arasında bırakır.
+anlat: Karar 3: Son sözcük. Tek sözcüklük “Eve.” tek sözcük kalmalı: {სახლში.} Açıklarsan şiir ölür.
+anlat: Dört geçişle çalış: anlam → ses → üslup → bir gün bekle ve yüksek sesle oku.
+anlat: Şimdi sen çevir: “Sabah kimse konuşmadı. Çay soğudu, ekmek sofrada kaldı. Kapının arkasında dedemin şapkası asılıydı.” Üç kararını birer cümleyle savun.
+[dene]
+sec|Akşam Gürcücede nasıl “çöker”?|{ჩამოწვა}|{დაეცა};{დაჯდა};{გაიქცა}|Uzanır.
+sec|{კარმა გაიჭრიალა} ne demektir?|Kapı gıcırdadı.|Kapı açıldı.;Kapı kırıldı.;Kapı çalındı.|Ses fiili.
+dinle|{ერთ ფანჯარაში შუქი აინთო.}|Bir pencerede ışık yandı.|Bir pencere kırıldı.;Işık söndü.;Pencereyi biri açtı.|{აინთო}
+[test]
+sec|{ზღურბლი} sözcüğü {კართან} sözcüğüne göre ne kazandırır? (çıkarım)|çocuğun içerisi ile dışarısı arasında kalışını|daha kısa bir cümle;daha yeni bir sözcük;gülünç bir hava|Eşik = arada.
+sec|Son sözcük neden açıklanmaz?|Boşluğu okur doldursun diye|Çevirmen yorulduğu için;Sözlükte olmadığı için;Yazım zor olduğu için|“Eve.”
+sirala|“Eşikte bir çocuk durdu.”|{ზღურბლზე ბავშვი გაჩერდა.}|{ბავშვმა}|Geçişsiz: özne eksiz.
+sec|Dört geçişin sonuncusu nedir?|bekleyip yüksek sesle okumak|sözcükleri saymak;dipnot yazmak;uyak eklemek|Kulak son yargıçtır.
+esle|Eşleştir.|{შუქი}=ışık;{საღამო}=akşam;{აინთო}=yandı;{ზღვა}=deniz||Atölyenin sözcükleri.
+
+@@ünite testi
+sec|Boşluğa ne gelir? {___ უნდა დაეწერა.}|{ლევანს}|{ლევანმა};{ლევანი};{ლევანად}|3. dizi: {-ს}
+sec|“Bana yazdı” hangisidir?|{მომწერა}|{მისწერა};{მოგწერა};{მივწერე}|{მო-მ-}
+dinle|{ქარი ზუზუნებდა.}|Yel uğulduyordu.|Yel durdu.;Yağmur yağıyordu.;Kapı gıcırdıyordu.|Ses fiili.
+sirala|“Nino kitabı bir günde okudu.”|{ნინომ წიგნი ერთ დღეში წაიკითხა.}|{წიგნს}|2. dizi: nesne eksiz.
+sec|{თავმდაბალი} kişi nasıldır?|alçakgönüllü|kısa boylu;üzgün;tembel|Karşıtı {ამპარტავანი}.
+sec|Konuşmanın kapısı en iyi neyle açılır?|somut bir resimle|“birçok önemli konu” sözüyle;özür dilemeyle;uzun bir listeyle|Levanʼın ağacı.
+dinle|{დუმილიც სიტყვაა.}|Susmak da bir sözcüktür.|Sözcük yok.;Susun lütfen!;Sözünü tut.|Bavul denemesi.
+sec|Edebî çeviride ilk geçiş hangisidir?|anlam|süs;hız;kapak|Anlam → ses → üslup → bekleme.
+esle|Eşleştir.|{ჩემოდანი}=bavul;{მსუბუქი}=hafif;{ძლივს}=güçlükle;{ჩრდილი}=gölge||Ünitenin sözcükleri.
+yaz|“Vicdan” sözcüğünü Gürcüce yaz.|{სინდისი}||{ს ი ნ დ ი ს ი}
