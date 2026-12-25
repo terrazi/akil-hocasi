@@ -7,7 +7,7 @@ html{-webkit-text-size-adjust:100%}body{margin:0;background:var(--kag);color:var
 .ub{position:sticky;top:0;z-index:4;background:rgba(246,243,236,.96);border-bottom:1px solid var(--cizgi);padding-top:env(safe-area-inset-top)}
 .ub>div{max-width:1120px;margin:auto;padding:8px 14px;display:flex;align-items:center;gap:10px;min-height:62px}.ub h1{flex:1;min-width:0;font-size:22px;line-height:1.25;overflow-wrap:anywhere}
 .yuv{min-height:46px;min-width:46px;border-radius:10px;border:1px solid var(--mavi);background:var(--kart);color:var(--mavi)!important;font-weight:600!important;padding:0 11px;flex:none}
-.tek{max-width:760px;margin:auto;padding:12px 12px 0}.tek .yuv{padding:0 14px}
+.tek{max-width:760px;margin:auto;padding:12px 12px 0}.tek .yuv{padding:0 14px}.tek.genis{max-width:900px}
 .ben{display:flex;align-items:center;gap:8px;border:0;background:none;padding:4px;border-radius:10px;font-weight:600!important;flex:none;max-width:45%}.ben img{width:44px;height:44px;object-fit:contain}.ben span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .ic{display:block;max-width:1120px;margin:auto;padding:16px 14px calc(36px + env(safe-area-inset-bottom))}
 .cubuk{height:8px;border-radius:4px;background:#e4dfd3;overflow:hidden}.cubuk i{display:block;height:100%;background:var(--gec);transform-origin:left}

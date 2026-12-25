@@ -159,12 +159,13 @@ function Uygulama(kok) {
   }
   const OYUN = [
     { is: 'duydiz', r: '1f3a7', ad: 'Duy ve Diz', ack: 'Duyduğun sözcüğün harflerini kutulara sürükle.', dil: 'ka en', f: function (y) { return DuyDiz(y, { dil: V.dil, sozcuk: V.oyun, harfSes: V.harfSes, sozSes: V.sozSes }); } },
+    { is: 'cumlediz', r: '1f9e9', ad: 'Cümle Diz', ack: 'Karışık sözcükleri doğru sırayla yan yana diz, puan topla.', dil: 'ka en', veri: 'cumle', f: function (y, C, k) { return CumleDiz(y, { dil: V.dil, cumleler: C, ses: Kaynak.ses, simdiki: k }); } },
     { is: 'sozcukyaz', r: '270f', ad: 'Sözcük Yaz', ack: 'Harflerin üzerinden geçerek sözcüğü süre bitmeden yaz.', dil: 'ka', f: function (y) { return SozcukYaz(y, { dil: V.dil, harf: V.harf, sozcuk: V.oyun, harfSes: V.harfSes, sozSes: V.sozSes }); } }
   ];
   function oyunlar(D, dil) {
     const k = cerceve('Oyunlar', true, dil), g = h('div', { class: 'oyunlar' }, k); OYUN.filter(function (o) { return o.dil.indexOf(dil) >= 0; }).forEach(function (o) { const b = dugme(g, 'oyunk', 'oyun-' + o.is, function () { git([dil, 'oyun', o.is]); }); img(b, o.r); const s = h('span', {}, b); h('b', {}, s, o.ad); h('small', {}, s, o.ack); });
   }
-  function oyunAc(D, dil) { const o = OYUN.find(function (x) { return x.is === yol[2]; }); simgeli(dugme(h('div', { class: 'tek' }, kok), 'yuv', 'geri', geri), 'geri', 'Oyunlar'); acik = o.f(h('div', {}, kok)) || null; }
+  async function oyunAc(D, dil, n) { const o = OYUN.find(function (x) { return x.is === yol[2]; }), ek = o.veri ? await Kaynak.veri(o.veri + '_' + dil) : null; if (n !== no) return; simgeli(dugme(h('div', { class: 'tek genis' }, kok), 'yuv', 'geri', function () { git([dil, 'oyun']); }), 'geri', 'Oyunlar'); acik = o.f(h('div', {}, kok), ek, (siradaki(D, dil) || { k: 'c2' }).k) || null; }
 
   try { if (history.state && history.state.y) yol = history.state.y; else history.replaceState({ y: [] }, ''); } catch (e) { }
   ciz();
