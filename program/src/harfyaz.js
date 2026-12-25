@@ -15,7 +15,7 @@ const yer=h=>IKI.includes(h)?'üst + orta + alt':UST.includes(h)?'üst + orta':A
 let h=L[0],kip='izle',yavas=false,raf=0,kacis=0,D=null;
 const el=(t,o,p)=>{const e=document.createElementNS(NS,t);for(const k in o)e.setAttribute(k,o[k]);p&&p.append(e);return e};
 const yol=v=>'M'+v.map(p=>p.join(' ')).join('L');
-async function cal(){const x=h,ok=await Ses.cal('h:'+x,V.harfSes(x));if(!ok&&x==h)$('#sesuyari').hidden=false;else if(ok)$('#sesuyari').hidden=true}
+async function cal(){const x=h,ok=await Ses.cal('h:'+x,V.harfSes(x));const u=$('#sesuyari');if(!u)return;if(!ok&&x==h)u.hidden=false;else if(ok)u.hidden=true}
 // harf: eşit kalınlıkta, uçları düz kesik (Arial tarzı)
 const KAL=13;function harf(q,renk,p){const g=el('g',{fill:'none',stroke:renk,'stroke-width':KAL,'stroke-linejoin':'round'},p);q.v.forEach(v=>el('path',{d:yol(v)},g))}
 function soz(t,c=''){$('#soz').textContent=t;$('#soz').className=c}
