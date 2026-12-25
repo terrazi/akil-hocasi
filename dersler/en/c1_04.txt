@@ -1,0 +1,198 @@
+# ünite|C1|4|{The storm and the island}|Fırtına ve ada
+
+@ 1|Dil Bilgisi|Kiplerin ince ayarı
+anlat: Temel kipleri biliyorsun. C1, ikizleri ayırt eder.
+orn: You needn't have waited. = Beklemene gerek yokmuş. (bekledin)
+orn: I didn't need to wait. = Beklemem gerekmedi. (büyük olasılıkla beklemedim)
+soz: needn't have done = yapılmış ama gereksizmiş
+anlat: {had better}: öğüt değil, uyarı. Arkasında “yoksa …” saklıdır:
+orn: You had better apologise before dinner. = Yemekten önce özür dilesen iyi olur. (yoksa …)
+anlat: {would rather} iki yolla kurulur. Kendin için yalın fiil, başkası için geçmiş biçim:
+orn: I would rather stay. = Kalmayı yeğlerim.
+orn: I would rather you stayed. = Kalmanı yeğlerim. (zaman geçmiş değil!)
+anlat: {be to}: yazgı, plan ya da emir. Haber ve öykü dilinin ağır kipi:
+orn: He was never to see the island again. = Adayı bir daha hiç görmeyecekti.
+orn: Nobody is to leave the room. = Kimse odadan çıkmayacak. (emir)
+soz: be bound to = kesinlikle -ecek
+orn: The storm is bound to end. = Fırtına elbette dinecek.
+[dene]
+sec|{You needn't have cooked.} hangi durumda söylenir?|Yemek yapılmış ama gerek yokmuş.|Yemek yapılmamış.;Yemek yapmak yasak.;Yemek yanmış.|İş yapıldı.
+sec|“Kalmanı yeğlerim” hangisidir?|{I would rather you stayed.}|{I would rather you staying.};{I would rather to stay you.};{I rather would stayed.}|Başkası için geçmiş biçim.
+dinle|{He was never to see her again.}|Onu bir daha hiç görmeyecekti.|Onu hiç görmemişti.;Onu görmesi yasaktı.;Onu yeniden gördü.|Yazgı bildiren {be to}
+[test]
+sec|{You had better leave now.} cümlesinde saklı olan nedir?|“yoksa kötü olur” uyarısı|“iyi ki gittin” sevinci;“daha önce gittin” bilgisi;“gidebilirsen git” ricası|Uyarı.
+sec|{I didn't need to pay.} büyük olasılıkla ne anlatır?|Ödemedim.|Boşuna ödedim.;Ödeyemedim, param yoktu.;Ödeyeceğim.|{needn't have paid} ile karşılaştır.
+sirala|“Kimse bu kapıyı açmayacak.”|{Nobody is to open this door.}|{opens}|Emir: {be to}
+sec|Boşluğa ne gelir? {She has trained for years. She is ___ to win.}|{bound}|{better};{rather};{need}|Kesin beklenti.
+sec|{I'd rather you didn't sing.} cümlesinde {didn't} neden geçmiştir?|Zamanı değil, dileğin uzaklığını gösterir.|Dün şarkı söylendiği için;Yazım yanlışı olduğu için;Özne çoğul olduğu için|Uzaklık kipi.
+
+@ 2|Dil Bilgisi|Sahnede güç dili
+anlat: Sahnede tahtın kimde olduğunu taç değil, dil gösterir. Dört işaret:
+anlat: 1) Kim buyurur? Yalın emir: {Come. Speak. Go.}
+anlat: 2) Kim ad takar? Karşısındakini adıyla değil, işiyle ya da hakaretle çağıran.
+anlat: 3) Kim {my} der? {my island, my book, my spirit}: iyelik, iktidarın en küçük sözcüğüdür.
+anlat: 4) {thou} mu, {you} mu? Shakespeare çağında {thou} yakına ya da aşağıya, {you} saygıyla ya da uzaktan söylenirdi. Sahne ortasında birden değişirse ilişki de değişmiştir.
+soz: thou = sen (eski)
+soz: thee = seni, sana (eski)
+soz: command = buyruk; buyurmak
+soz: obey = söz dinlemek, itaat etmek
+anlat: Ünlü bir yanıt: Adada kendisine dil öğretilen Caliban, efendisinin kızına şöyle der: {You taught me language, and my profit on't is, I know how to curse.} (Bana dil öğrettiniz; kazancım da şu: ilenmeyi biliyorum.)
+soz: curse = ilenmek, beddua etmek; lanet
+anlat: Tek cümlede iki güç: Öğretenin dili ve o dili öğretene karşı kullanan. Dil verilir, ama nasıl kullanılacağı buyrulamaz.
+[dene]
+sec|Sahnede gücü gösteren en küçük sözcük hangisidir?|{my}|{and};{on};{oh}|İyelik.
+sec|Bir kişi birden {you} yerine {thou} derse ne olabilir?|İlişkinin uzaklığı değişmiştir.|Yazar yorulmuştur.;Çoğul olmuştur.;Oyun bitmiştir.|Yakınlık ya da küçümseme.
+dinle|{You taught me language.}|Bana dil öğrettiniz.|Dilimi tuttunuz.;Dilinizi öğrettim.;Bana dilinizi verin.|Calibanʼın sözü.
+[test]
+sec|Calibanʼın yanıtı neden güçlüdür? (çıkarım)|Kendisine verilen aracı verene karşı çevirir.|Çok uzundur.;Şarkı biçimindedir.;Yabancı dildedir.|Dil buyrulamaz.
+sec|Hangi replik güçsüz konumdaki kişinindir?|{If it please you, sir, might I speak?}|{Come here.};{Be quiet, all of you.};{My ship leaves at noon.}|İzin isteyen.
+sirala|“Kimse bana buyuramaz.”|{Nobody can give me commands.}|{commanding}|{give commands}
+sec|Efendinin hizmetçisini adıyla çağırmaya başlaması ne sezdirir? (çıkarım)|Onu bir kişi olarak görmeye başladığını|Adını yeni öğrendiğini;Kızdığını;Oyunun komedi olduğunu|Ad vermek, ad takmak.
+esle|Eşleştir.|{obey}=söz dinlemek;{command}=buyruk;{curse}=ilenmek;{thou}=sen (eski)||Güç dili.
+
+@ 3|Sözcük|Büyü, sürgün, bağış
+resim: foto/1f3dd
+soz: spell = büyü; hecelemek
+soz: spirit = ruh, peri
+soz: enchant = büyülemek
+soz: duke = dük
+soz: usurp = zorla ele geçirmek (taht, yetki)
+soz: banish = sürmek, kovmak
+soz: castaway = kazazede, ıssız yere düşen
+soz: shipwreck = gemi kazası
+soz: revenge = öç
+soz: mercy = merhamet
+soz: reconcile = barıştırmak, uzlaştırmak
+soz: abjure = yeminle vazgeçmek
+anlat: {spell} iki dünyayı birleştirir: büyü yapmak ve harf harf söylemek. İkisi de doğru sırayla söylenen sözün gücüne inanır.
+anlat: Bağışlama ölçeği: {excuse} (küçük kusur) → {pardon} (resmî bağış) → {forgive} (yürekten) → {reconcile} (ilişkiyi yeniden kurmak). Bağışlamak tek kişiyle olur, barışmak iki kişi ister.
+soz: pardon = bağışlamak (resmî)
+orn: He forgave his brother, but they were never fully reconciled. = Kardeşini bağışladı ama hiçbir zaman tam barışmadılar.
+[dene]
+sec|{usurp} ne demektir?|yetkiyi zorla ele geçirmek|bağışlamak;yolculuk etmek;şarkı söylemek|Taht çalmak.
+sec|Hangisi iki kişinin çabasını ister?|{reconcile}|{forgive};{excuse};{pardon}|Barışmak.
+dinle|{The duke was banished.}|Dük sürgün edildi.|Dük evlendi.;Dük geri döndü.;Dükü alkışladılar.|{banish}
+[test]
+sec|{spell} sözcüğünün iki anlamını ne birleştirir?|doğru sırayla söylenen sözün gücü|deniz ve ada;ad ve soyad;soru ve yanıt|Büyü ve harf.
+sec|{mercy} sözcüğüne karşıt tutum hangisidir?|{revenge}|{shipwreck};{spirit};{island}|Merhamet – öç.
+sirala|“Kazazedeler kıyıda bir ateş yaktı.”|{The castaways lit a fire on the beach.}|{light}|Geçmiş: {lit}
+sec|{He forgave her, but they were not reconciled.} ne demektir?|Bağışladı ama ilişki eskisi gibi olmadı.|Bağışlamadı, barıştı.;Hiç kavga etmediler.;Yeniden evlendiler.|İki ayrı iş.
+esle|Eşleştir.|{enchant}=büyülemek;{banish}=sürmek;{castaway}=kazazede;{mercy}=merhamet||Adanın sözcükleri.
+
+@ 4|Konuşma|Ada kimin?
+resim: kesif/ok-sahne
+soz: rightful = hak sahibi, gerçek
+soz: claim = hak iddiası; iddia etmek
+soz: sympathise with = -i anlayışla karşılamak
+soz: justify = haklı göstermek
+anlat: Oyunun kişileri: Prospero (adaya düşen eski dük, büyücü), Miranda (kızı), Ariel (özgürlüğünü bekleyen peri), Caliban (adada doğan, köleleştirilen kişi).
+kon: Director: Before we rehearse, one question. Whose island is it? = Provadan önce bir soru. Ada kimin?
+kon: Priya: Caliban's. He was born there. He says so himself: "This island's mine." = Calibanʼın. Orada doğdu. Kendisi de söylüyor: “Bu ada benim.”
+kon: Owen: Prospero gave it order, books, a language. = Prospero oraya düzen, kitap, dil getirdi.
+kon: Priya: Did anyone ask for them? = İsteyen oldu mu?
+kon: Owen: And Prospero himself was robbed of a dukedom. He knows what it is to lose a place. = Prosperoʼnun kendisinden de dükalığı çalınmıştı. Bir yeri yitirmek nedir, bilir.
+kon: Priya: Which makes it worse. He ought to have known better. = Bu durumu ağırlaştırır. Daha iyi bilmesi gerekirdi.
+kon: Director: Ariel, you have been quiet. = Ariel, sen suskunsun.
+kon: Sunniva: Ariel never claims the island. Ariel only counts the days. = Ariel adada hak iddia etmez. Yalnız gün sayar.
+kon: Owen: Perhaps the island belongs to nobody. = Belki ada kimsenin değildir.
+kon: Director: Then play it as if each of you were sure. Let the audience do the doubting. = O zaman her biriniz eminmiş gibi oynayın. Kuşkuyu seyirciye bırakın.
+soz: ought to have known better = daha iyi bilmesi gerekirdi
+soz: rob somebody of = birinden … çalmak
+soz: rehearse = prova yapmak
+anlat: Yüzyıllar içinde okuma değişti: Önce Prospero bilge bir yazar gibi görüldü; 20. yüzyılda sömürge deneyimi yaşamış okurlar metni Calibanʼın yerinden okudu. Metin aynı, sorular yeni.
+anlat: Şimdi sen konuş: Üç dakikalık karakter savunması: Prospero, Caliban ya da Arielʼi seç. En güçlü suçlamayı önce kendin söyle, sonra yanıtla.
+[dene]
+sec|Priyaʼya göre ada kimin?|{Caliban's}|{Prospero's};{Ariel's};{the audience's}|Orada doğdu.
+sec|Ariel ne yapıyor?|gün sayıyor|adayı satıyor;dil öğretiyor;gemi yapıyor|Özgürlüğünü bekliyor.
+dinle|{He ought to have known better.}|Daha iyi bilmesi gerekirdi.|Onu daha iyi tanımalıyım.;Daha iyisini biliyordu.;İyileşmesi gerek.|Suçlama.
+[test]
+sec|Prosperoʼnun kendi kaybı neden durumu “ağırlaştırır”? (çıkarım)|Çektiği haksızlığı bildiği hâlde başkasına yapmıştır.|Daha çok adası olur.;Kitapları kaybolmuştur.;Kızı üzülmüştür.|{Which makes it worse.}
+sec|Yönetmenin son önerisi neye dayanır?|Belirsizliği oyuncu değil, seyirci yaşamalıdır.|Oyuncular metni bilmez.;Seyirci uyumalıdır.;Ada haritada yoktur.|{Let the audience do the doubting.}
+sirala|“Metin aynı ama sorular yeni.”|{The text is the same, but the questions are new.}|{news}|Okuma tarihi.
+sec|20. yüzyılda okumayı ne değiştirdi?|sömürge deneyimi yaşamış okurların bakışı|yeni bir son sayfanın bulunması;Prosperoʼnun adının değişmesi;oyunun kısaltılması|Yeni sorular.
+esle|Eşleştir.|{rightful}=hak sahibi;{justify}=haklı göstermek;{rehearse}=prova yapmak;{claim}=hak iddiası||Prova sözleri.
+
+@ 5|Okuma|{The Last Task}
+resim: foto/1f30a
+soz: sail = yelken; yelkenle gitmek
+soz: dew = çiy
+soz: thread = iplik
+soz: bend = eğilmek; eğmek
+soz: hesitate = duraksamak
+soz: tide = gelgit
+anlat: Bu metin bu ders için yazıldı. Shakespeareʼin oyununun son saatini, özgürlüğünü bekleyen peri Arielʼin gözünden düşler; oyundaki sözler alıntılanmamıştır.
+oku: He had promised me my freedom at six o'clock, and I have never been good at waiting. = Bana özgürlüğümü saat altıda söz vermişti ve ben beklemekte hiç iyi olmadım.
+oku: Twelve years I had been his wind, his fire, his errand. = On iki yıl onun yeli, ateşi, ayak işi olmuştum.
+oku: That afternoon I had put his enemies to sleep and woken them again, like a boy playing with a lamp. = O öğleden sonra düşmanlarını lambayla oynayan bir çocuk gibi uyutup uyandırmıştım.
+oku: Now they stood in his circle, the men who had stolen his city, and they could not move. = Şimdi onun çemberinde duruyorlardı, kentini çalan adamlar; kıpırdayamıyorlardı.
+oku: "How are they?" he asked, not looking up from his book. = “Nasıllar?” diye sordu, başını kitabından kaldırmadan.
+oku: "The old one is crying," I said. "The tears run down his beard like rain from a roof of reeds. If you saw him, you would be sorry." = “Yaşlı olan ağlıyor,” dedim. “Gözyaşları sakalından saz damdan akan yağmur gibi iniyor. Görseniz üzülürdünüz.”
+oku: "Would I?" = “Üzülür müydüm?”
+oku: "I would, sir, if I were human." = “Ben üzülürdüm efendim, insan olsaydım.”
+oku: I had not meant it as a lesson. I had only been trying it on, as one tries on a hat. = Bunu ders olsun diye söylememiştim. Yalnızca deniyordum, insanın şapka denemesi gibi.
+oku: He closed the book. In twelve years I had never heard that sound before the end of a page. = Kitabı kapattı. On iki yılda bu sesi, sayfa bitmeden hiç duymamıştım.
+oku: "Then I had better," he said, "since I am." = “O hâlde üzülsem iyi olur,” dedi, “madem insanım.”
+oku: He went to them and spoke, and no thunder came, though I had kept some ready. = Yanlarına gidip konuştu; ben hazırda biraz tuttuğum hâlde gök gürlemedi.
+oku: At six the wind was fair. "Go," he said, and then, as if the word had cost him more than the island, "I shall miss you." = Altıda yel elverişliydi. “Git,” dedi; sonra, sanki sözcük ona adadan pahalıya gelmiş gibi, “Seni özleyeceğim.”
+oku: I had planned to leave like lightning. I needn't have practised. = Şimşek gibi gitmeyi tasarlamıştım. Boşuna çalışmışım.
+oku: I went as the tide goes, a little, and a little, and looking back. = Gelgit gibi gittim, azar azar, ardıma bakarak.
+oku: Nobody had told me that freedom, too, has weather. = Özgürlüğün de havası olduğunu bana kimse söylememişti.
+soz: errand = ayak işi, küçük görev
+soz: reed = saz, kamış
+soz: thunder = gök gürültüsü
+soz: lightning = şimşek
+anlat: Dönüm noktası tek bir koşul cümlesidir: {I would, if I were human.} İnsan olmayan, insana insanlığını hatırlatır. Büyücünün en büyük işi büyü değil, kitabı kapatmaktır.
+anlat: Kipleri izle: {you would be sorry} → {Would I?} → {I had better} → {I shall miss you} → {I needn't have practised}. Öykü, kiplerin öyküsü olarak da okunabilir: olasılıktan karara, karardan duyguya.
+anlat: Şimdi sen yaz: On beş–yirmi cümle: Bildiğin bir öykünün son saatini, geride duran bir kişinin gözünden anlat. Bir koşul cümlesi her şeyi değiştirsin.
+[dene]
+sec|Ariel kaç yıl hizmet etmiş?|{twelve}|{two};{six};{twenty}|On iki.
+sec|Efendisi neyi kapattı?|{his book}|{the door};{his eyes only};{the harbour}|Kitabını.
+dinle|{I needn't have practised.}|Boşuna çalışmışım.|Hiç çalışmadım.;Çalışmam gerekiyordu.;Çalışmak yasaktı.|{needn't have}
+[test]
+sec|{"Would I?"} sorusu neyi ele verir? (çıkarım)|Kendi duygusundan artık emin olmadığını|Arielʼi duymadığını;Kitabı bitirdiğini;Yaşlı adamı tanımadığını|Kapı aralanır.
+sec|Kitabın sayfa bitmeden kapanması neden önemlidir? (çıkarım)|Büyünün (gücün) yerini insana dönüş alır.|Sayfa yırtılmıştır.;Hava kararmıştır.;Kitap sıkıcıdır.|Öçten vazgeçiş.
+sec|Arielʼin özgürlükte de bir kayıp duyduğunu en iyi hangi kanıt gösterir?|{a little, and a little, and looking back}|{At six the wind was fair.};{I had kept some ready.};{like a boy playing with a lamp}|Kanıt hangisi?
+sirala|“İnsan olsaydım üzülürdüm.”|{I would be sorry if I were human.}|{am}|Gerçekdışı koşul: {were}
+sec|{freedom, too, has weather} eğretilemesi ne söyler? (çıkarım)|Özgür olmak duyguların değişmesini bitirmez.|Özgürlük yazın gelir.;Yağmurda gidilmez.;Hava raporu gerekir.|Özlemin havası.
+
+@ 6|Edebiyat|{The Tempest}: Asayı kırmak
+resim: kesif/sa-tiyatro
+soz: tempest = fırtına (yüksek üslup)
+soz: staff = asa, değnek; çalışanlar
+soz: farewell = veda
+soz: epilogue = son söz
+soz: applause = alkış
+oku: The Tempest was performed at court on the first of November 1611. = “Fırtına” 1 Kasım 1611ʼde sarayda oynandı.
+oku: Two years earlier a real ship, the Sea Venture, had been wrecked on Bermuda, and its people had survived. = İki yıl önce gerçek bir gemi, Sea Venture, Bermudaʼda karaya vurmuş, içindekiler kurtulmuştu.
+oku: Their story reached London, and with it the idea of a storm that ends in a beginning. = Öyküleri Londraʼya ulaştı; onunla birlikte, sonu başlangıç olan bir fırtına düşüncesi de.
+oku: When the great Folio was printed in 1623, this late play was placed first. = Büyük Folio 1623ʼte basılınca bu geç dönem oyunu en başa kondu.
+oku: At the end the magician breaks his staff, gives up his books and asks the audience to set him free. = Sonunda büyücü asasını kırar, kitaplarından vazgeçer ve seyirciden kendisini özgür bırakmasını ister.
+oku: "We are such stuff as dreams are made on," he has told us. = “Düşlerin yapıldığı kumaştanız biz,” demiştir bize.
+kultur: Birçok okur Prosperoʼda sahneye veda eden Shakespeareʼi görür. Güzel bir okumadır ama dikkat: Yazar bundan sonra başkalarıyla birlikte yine oyun yazdı. Yapıttan yaşama atlayan yorumlar kanıt ister. Epilogda kesin olan şudur: Oyuncu özgürlüğünü seyircinin alkışına bağlar.
+soz: collaborate = birlikte çalışmak
+anlat: Üç oyunun dizisi: Hamlet öç almalı mı diye düşünür; Macbeth gücün bedelini öder; Prospero gücü elindeyken bırakır. Tragedya “çok geç”in, bu oyun “tam zamanında”nın öyküsüdür.
+soz: brave new world = görkemli yeni dünya (bugün çoğu kez alaylı)
+anlat: Mirandaʼnın {O brave new world} sözü sevinçle söylenir; babası “Sana yeni” diye yanıtlar. 20. yüzyılda bir romanın adı olunca söz alaya döndü. Deyim de okuma gibi çağ değiştirir.
+anlat: Şimdi sen yaz: On beş cümle: “Güçlü biri gücünü neden bırakır?” Prosperoʼyu ve tarihten ya da yaşamından bir örneği karşılaştır; “yazar = kahraman” tuzağına düşme.
+[dene]
+sec|Oyuna esin veren gerçek kaza nerede oldu?|{Bermuda}|{Iceland};{Vienna};{Scotland}|Sea Venture.
+sec|Folioʼda bu oyun nerededir?|{first}|{last};{in the middle};{not included}|En başta.
+dinle|{He breaks his staff.}|Asasını kırar.|Çalışanlarını kovar.;Gemisini batırır.;Kitabını okur.|{staff}: asa.
+[test]
+sec|“Prospero = Shakespeare” okumasına hangi olgu karşı çıkar?|Shakespeareʼin sonra da ortak oyunlar yazması|Oyunun adada geçmesi;Folioʼnun kalın olması;Kralın oyunu izlemesi|{collaborate}
+sec|{O brave new world} sözü zamanla nasıl değişti?|Sevinçten alaya kaydı.|Alaydan duaya döndü.;Unutuldu.;Deniz terimi oldu.|Bir roman adı.
+sirala|“Seyirciden onu özgür bırakmasını ister.”|{He asks the audience to set him free.}|{freedom}|{ask … to do}
+sec|“Tam zamanında” sözü bu oyunu tragedyadan nasıl ayırır? (çıkarım)|Kahraman geri dönülmez noktadan önce vazgeçer.|Oyun daha kısadır.;Kahraman hiç güç kullanmaz.;Hiç kimse kötülük yapmamıştır.|Bağışlama.
+esle|Eşleştir.|{tempest}=fırtına;{farewell}=veda;{applause}=alkış;{epilogue}=son söz||Perdenin kapanışı.
+
+@@ünite testi
+sec|İş yapılmış ama gereksizmiş. Hangisi?|{You needn't have done it.}|{You didn't need do it.};{You mustn't do it.};{You needn't to do it.}|Boşuna.
+sec|Boşluğa ne gelir? {I'd rather you ___ tell him.}|{didn't}|{don't to};{not};{won't}|Dileğin uzaklığı.
+dinle|{Nobody is to touch the book.}|Kitaba kimse dokunmayacak.|Kitaba kimse dokunmadı.;Kitap kimsenin değil.;Kitaba dokunan var mı?|Emir.
+sirala|“Eve gitsek iyi olur.”|{We had better go home.}|{to go}|{had better} + yalın
+sec|{This island's mine.} diyen kimdir?|{Caliban}|{Miranda};{Prospero};{the king}|Hak iddiası.
+sec|{thou} ile {you} geçişi neyi gösterir?|ilişkinin değişmesini|zamanın değişmesini;yerin değişmesini;uyağı|Yakınlık, uzaklık.
+sec|{abjure} hangi eylemdir?|yeminle vazgeçmek|yüksek sesle okumak;gizlice girmek;yavaşça ağlamak|Büyüden vazgeçiş.
+dinle|{The storm is bound to end.}|Fırtına elbette dinecek.|Fırtına bağlandı.;Fırtına yeni başladı.;Fırtına sona ermeyebilir.|{bound to}
+esle|Eşleştir.|{dew}=çiy;{thunder}=gök gürültüsü;{lightning}=şimşek;{thread}=iplik||Havanın sözcükleri.
+yaz|“Merhamet” sözcüğünü İngilizce yaz.|{mercy}||{m e r c y}

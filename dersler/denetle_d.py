@@ -69,7 +69,7 @@ for d in ('ka','en'):
                     if re.search('[A-Za-z]',x): hata(y,'Latin',x)
                 if re.search('[ა-ჰ]',dis) and bol!='izle': hata(y,'süslüsüz Gürcüce',l[:60])
             elif re.search('[ა-ჰ]',l): hata(y,'İngilizce dersinde Gürcüce')
-            if re.search('domuz|şarap|ღორ|ღვინ|pork|wine',l,re.I): hata(y,'yasak sözcük')
+            if re.search('domuz|şarap|ღორ|ღვინ|pork|wine',l.replace('ჯოღორი','').replace('ძოღორი',''),re.I): hata(y,'yasak sözcük')
             for x in hed:
                 for w in re.sub(r'[.,!?:…“”"„–]|\.\.\.','',x.replace('___','')).split():
                     if len(w)>1 and w.lower() not in L and w.lower().replace("'",'ʼ') not in L: eks.setdefault(w,y)
