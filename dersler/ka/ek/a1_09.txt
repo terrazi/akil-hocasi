@@ -1,0 +1,217 @@
+@ 1
+tablo: Günün öğünleri|Öğün;Ne zaman?;Örnek|{საუზმე};sabah;{კვერცხი, ყველი, ჩაი}|{სადილი};öğleden sonra;{სუპი, ქათამი, ბრინჯი}|{ვახშამი};akşam;{სალათი, თევზი}
+tablo: Sofrada|Eşya;Türkçe|{თეფში};tabak|{ჩანგალი};çatal|{კოვზი};kaşık|{დანა};bıçak|{ჭიქა};bardak|{ხელსახოცი};peçete
+soz: საუზმე = kahvaltı
+soz: სადილი = öğle yemeği (ana öğün)
+soz: ვახშამი = akşam yemeği
+soz: ჩანგალი = çatal
+soz: ხელსახოცი = peçete
+soz: კარაქი = tereyağı
+soz: შაქარი = şeker
+soz: მაკარონი = makarna
+anlat: {მშია} ve {მწყურია} tek başına tam cümledir. Kişi yine baştaki harfte gizlidir: {მშია} ben açım, {გშია} sen açsın, {შია} o aç.
+yanlis: {მე ვარ მშია.}|{მშია.}|{მშია} zaten “karnım aç” demektir, {ვარ} gerekmez.
+orn: გშია? = Karnın aç mı?
+orn: არა, არ მშია, მწყურია. = Hayır, aç değilim, susadım.
+orn: საუზმეზე კვერცხს და ყველს ვჭამ. = Kahvaltıda yumurta ve peynir yerim.
+orn: ჩაის შაქრით სვამ? = Çayı şekerle mi içersin?
+soz: შაქრით = şekerle, şekerli
+[dene]
+sec|“Karnın aç mı?” hangisidir?|{გშია?}|{მშია?};{შია?};{გწყურია?}|{გ-} seni gösterir.
+dinle|{ჩანგალი}|çatal|kaşık;bıçak;tabak|{ჩანგალი} çatal demektir.
+[test]
+sec|{ვახშამი} ne zaman yenir?|akşam|sabah;öğlen;gece yarısı|{საუზმე, სადილი, ვახშამი}
+sec|Çorba içmek için ne gerekir?|{კოვზი}|{ჩანგალი};{დანა};{ხელსახოცი}|{კოვზი} kaşık demektir.
+sirala|“Kahvaltıda yumurta yerim.”|{საუზმეზე მე კვერცხს ვჭამ.}|{კვერცხი}|Yenen şey {-ს} alır.
+
+@ 2
+tablo: Sevmek ve beğenmek|Kişi;seviyor;beğeniyor|{მე};{მიყვარს};{მომწონს}|{შენ};{გიყვარს};{მოგწონს}|{მას};{უყვარს};{მოსწონს}|{ჩვენ};{გვიყვარს};{მოგვწონს}|{თქვენ};{გიყვართ};{მოგწონთ}|{მათ};{უყვართ};{მოსწონთ}
+anlat: Seven kişi {-ს} alır, sevilen şey yalın kalır: {ნინოს ნაყინი უყვარს.} Bu düzeni {მინდა} fiilinden tanıyorsun. Gürcücede duygu ve istek fiillerinin çoğu böyle çalışır.
+yanlis: {ლუკა ნაყინი უყვარს.}|{ლუკას ნაყინი უყვარს.}|Seven kişiye {-ს} gelir.
+yanlis: {ნაყინს მიყვარს.}|{ნაყინი მიყვარს.}|Sevilen şeye ek gelmez.
+soz: ყველაზე მეტად = en çok
+soz: საერთოდ = hiç, genel olarak
+soz: საყვარელი = en sevilen
+soz: რატომ = neden
+soz: იმიტომ რომ = çünkü
+orn: ყველაზე მეტად რა გიყვარს? = En çok neyi seversin?
+orn: ყველაზე მეტად ხაჭაპური მიყვარს. = En çok haçapuriyi severim.
+orn: ჩემი საყვარელი ხილი ატამია. = En sevdiğim meyve şeftali.
+orn: ყავა საერთოდ არ მიყვარს. = Kahveyi hiç sevmem.
+kon: ელენე: ყველი გიყვარს? = Peynir sever misin?
+kon: გიორგი: ძალიან! შენ? = Çok! Sen?
+kon: ელენე: მე უფრო თაფლი მიყვარს. = Ben balı daha çok severim.
+kon: გიორგი: ყველი და თაფლი ერთად? = Peynirle bal birlikte?
+kon: ელენე: მმმ, გემრიელია! = Mmm, lezzetli olur!
+soz: უფრო = daha (çok)
+[dene]
+sec|“Biz severiz.” hangisidir?|{გვიყვარს}|{გიყვართ};{უყვართ};{მიყვარს}|{გვ-} bizi gösterir.
+sirala|“En çok dondurma severim.”|{ყველაზე მეტად ნაყინი მიყვარს.}|{ნაყინს}|Sevilen şey yalındır.
+[test]
+sec|Elene neyi daha çok seviyor?|balı|peyniri;ekmeği;sütü|{უფრო თაფლი მიყვარს.}
+dinle|{ყავა საერთოდ არ მიყვარს.}|Kahveyi hiç sevmem.|Kahveyi çok severim.;Kahve ister misin?;Kahve kalmadı.|{საერთოდ არ} hiç demektir.
+sec|Boşluğa ne gelir? {დედას ყვავილები ___.}|{უყვარს}|{მიყვარს};{გიყვარს};{უყვართ}|Anne tek kişidir, “o”dur.
+
+@ 3
+tablo: {-ს} eki kime gelir?|Fiil;Kim?;Neyi?|{ჭამს} yiyor;{კატა};{თევზს}|{სვამს} içiyor;{ბავშვი};{რძეს}|{კითხულობს} okuyor;{ნინო};{წიგნს}|{უნდა} istiyor;{კატას};{თევზი}|{უყვარს} seviyor;{ნინოს};{წიგნი}|{აქვს} var;{ნინოს};{წიგნი}
+anlat: Fiilleri iki takıma ayır. İş takımında ({ვჭამ, ვწერ, ვხატავ}) ek nesneye gelir. Duygu ve sahiplik takımında ({მინდა, მიყვარს, მაქვს}) ek kişiye gelir.
+anlat: Sıfat da addan önce geldiğinde hafifçe değişir: {ცივი წყალი} → {ცივ წყალს ვსვამ}. Sıfatın sonundaki {ი} düşer ama {-ს} yalnız ada gelir.
+yanlis: {კატას თევზს უნდა.}|{კატას თევზი უნდა.}|Ek yalnız bir yere gelir.
+yanlis: {ცივი წყალს ვსვამ.}|{ცივ წყალს ვსვამ.}|Adı {-ს} alan sıfat {-ი} sesini düşürür.
+orn: მე ცხელ ჩაის ვსვამ. = Ben sıcak çay içiyorum.
+orn: ბაბუა გაზეთს კითხულობს. = Dede gazete okuyor.
+orn: ბაბუას გაზეთი უნდა. = Dede gazete istiyor.
+orn: ბავშვი დიდ ვაშლს ჭამს. = Çocuk büyük bir elma yiyor.
+soz: გაზეთი = gazete|foto/1f4f0
+[dene]
+sec|Boşluğa ne gelir? {დედა ___ სვამს.} (çay)|{ჩაის}|{ჩაი};{ჩაიზე};{ჩაიში}|{ჩაი} sözcüğünde {ი} düşmez: {ჩაის}
+sec|{მიყვარს} fiili hangi takımdandır?|duygu ve sahiplik|iş ve hareket;soru sözcükleri;sayılar|Ek kişiye gelir.
+[test]
+sec|“Dede gazete istiyor.” hangisidir?|{ბაბუას გაზეთი უნდა.}|{ბაბუა გაზეთს უნდა.};{ბაბუა გაზეთი უნდა.};{ბაბუას გაზეთს კითხულობს.}|İsteyen {-ს} alır.
+sirala|“Ben soğuk su içiyorum.”|{მე ცივ წყალს ვსვამ.}|{ცივი}|Sıfatın {ი} sesi düşer.
+sec|Hangi cümle yanlıştır?|{ნინო წიგნი კითხულობს.}|{ნინო წიგნს კითხულობს.};{ნინოს წიგნი აქვს.};{ნინოს წიგნი უნდა.}|Okunan şey {-ს} almalıdır.
+
+@ 4
+tablo: Lokantada kim ne der?|Garson;Müşteri|{რას მიირთმევთ?};{ერთი სუპი, თუ შეიძლება.}|{რას დალევთ?};{წყალი, ცივი.}|{კიდევ რამე?};{არა, სულ ეს არის.}|{გემრიელად მიირთვით!};{გმადლობთ!}|{ბარათით თუ ნაღდით?};{ბარათით.}
+anlat: {მიირთვით} sözcüğü “yiyin”in çok kibar biçimidir. Kendin için kullanılmaz: “Ben yiyorum” derken her zaman {ვჭამ} denir.
+yanlis: {მე მივირთმევ ხაჭაპურს.}|{მე ხაჭაპურს ვჭამ.}|Kibar biçim başkaları içindir, kendin için {ვჭამ} de.
+soz: შეკვეთა = sipariş
+soz: მაგიდა = masa
+soz: თავისუფალი = boş, serbest
+soz: ხორცის გარეშე = etsiz
+soz: რას გვირჩევთ? = Ne önerirsiniz?
+orn: ეს მაგიდა თავისუფალია? = Bu masa boş mu?
+orn: ხორცის გარეშე რა გაქვთ? = Etsiz neyiniz var?
+orn: რას გვირჩევთ? = Bize ne önerirsiniz?
+orn: სუპი ცივია, თუ შეიძლება, გამითბეთ. = Çorba soğuk, lütfen ısıtın.
+soz: გამითბეთ = ısıtın (benim için)
+kon: დედა: უკაცრავად, ეს მაგიდა თავისუფალია? = Affedersiniz, bu masa boş mu?
+kon: მიმტანი: დიახ, დაბრძანდით! აი, მენიუ. = Evet, buyurun oturun! İşte menü.
+kon: დედა: რას გვირჩევთ? = Ne önerirsiniz?
+kon: მიმტანი: ჩვენი ლობიანი ძალიან გემრიელია. = Lobianimiz çok lezzetlidir.
+kon: ნინო: ლობიანში ხორცი არის? = Lobianide et var mı?
+kon: მიმტანი: არა, მხოლოდ ლობიო. = Hayır, yalnız fasulye.
+kon: ნინო: მაშინ ორი ლობიანი და ერთი სალათი! = O zaman iki lobiani ve bir salata!
+soz: დაბრძანდით = buyurun, oturun
+soz: ლობიანი = fasulyeli börek
+soz: ლობიო = fasulye
+soz: მხოლოდ = yalnız
+[dene]
+sec|Et yemiyorsun. Garsona ne sorarsın?|{ხორცის გარეშე რა გაქვთ?}|{ეს მაგიდა თავისუფალია?};{სულ რამდენია?};{რომელი საათია?}|{ხორცის გარეშე} etsiz demektir.
+sec|{ლობიანი} neyle yapılır?|fasulyeyle|etle;peynirle;balıkla|{ლობიო} fasulye demektir.
+[test]
+dinle|{ეს მაგიდა თავისუფალია?}|Bu masa boş mu?|Masa nerede?;Bu masa temiz mi?;Masada ne var?|{თავისუფალი} boş, serbest demektir.
+sec|Nino ne sipariş etti?|iki lobiani ve bir salata|bir lobiani ve iki salata;iki hinkali;yalnız su|{ორი ლობიანი და ერთი სალათი!}
+sirala|“Lütfen bir bardak su.”|{ერთი ჭიქა წყალი, თუ შეიძლება.}|{ჭიქები}|Sayıdan sonra tekil.
+
+@ 5
+tablo: Tatlar ve örnekler|Tat;Türkçe;Örnek|{ტკბილი};tatlı;{თაფლი, ნაყინი}|{მჟავე};ekşi;{ლიმონი}|{მლაშე};tuzlu;{ყველი}|{ცხარე};acı;{წიწაკა}|{მწარე};acı (kahve gibi);{ყავა}
+anlat: Türkçede “acı” tek sözcüktür. Gürcücede ikiye ayrılır: biber acısı {ცხარე}, kahve ya da ilaç acısı {მწარე}.
+tablo: {უ-} “-siz” yapar|Ad;{უ-} ile;Türkçe|{გემო} tat;{უგემური};tatsız|{შაქარი} şeker;{უშაქრო};şekersiz|{მარილი} tuz;{უმარილო};tuzsuz
+yanlis: {ყავა ცხარეა.}|{ყავა მწარეა.}|Biber yakar: {ცხარე}. Kahvenin acısı {მწარე}.
+soz: მწარე = acı (kahve, ilaç)
+soz: წიწაკა = biber (acı)|foto/1f336
+soz: გემო = tat
+soz: უშაქრო = şekersiz
+soz: თბილი = ılık
+soz: ზედმეტად = fazla, gereğinden çok
+orn: ჩაი უშაქროა. = Çay şekersiz.
+orn: სალათი ზედმეტად მლაშეა. = Salata fazla tuzlu.
+orn: წიწაკა ძალიან ცხარეა! = Biber çok acı!
+orn: რა გემო აქვს? = Tadı nasıl?
+orn: ცოტა მჟავეა, მაგრამ გემრიელი. = Biraz ekşi ama lezzetli.
+[dene]
+sec|{უმარილო სუპი} nasıldır?|tuzsuz|çok tuzlu;acı;tatlı|{უ-} “-siz” anlamı verir.
+dinle|{ზედმეტად მლაშეა.}|Fazla tuzlu.|Biraz tuzlu.;Tuzsuz.;Fazla tatlı.|{ზედმეტად} fazla demektir.
+[test]
+sec|İlacın tadı acı. Hangisi?|{მწარე}|{ცხარე};{მჟავე};{მლაშე}|Biber dışındaki acılık {მწარე} ile anlatılır.
+sirala|“Çay çok sıcak.”|{ჩაი ძალიან ცხელია.}|{ცივია}|{ცხელი} sıcak demektir.
+yaz|“Tat” sözcüğünü Gürcüce yaz.|{გემო}||{გე-მო}
+
+@ 6
+anlat: İkinci parça bir tarif: Nine haçapuri yapıyor. Tarifi okurken sıra sözcüklerine dikkat et.
+oku: ბებია ხაჭაპურს აკეთებს. = Nine haçapuri yapıyor.
+oku: ჯერ ცომს აკეთებს: ფქვილი, წყალი და ცოტა მარილი. = Önce hamur yapıyor: un, su ve biraz tuz.
+oku: მერე ცომში ბევრ ყველს დებს. = Sonra hamurun içine çok peynir koyuyor.
+oku: ხაჭაპური ღუმელში ოცი წუთი ცხვება. = Haçapuri fırında yirmi dakika pişiyor.
+oku: სამზარეულოში კარგი სუნია. = Mutfakta güzel bir koku var.
+oku: ყველას შია! = Herkesin karnı aç!
+oku: ბოლოს ბებია ზემოდან კარაქს უსვამს. = En sonda nine üstüne tereyağı sürüyor.
+oku: „მოდით, მაგიდასთან!“ = “Haydi, sofraya gelin!”
+soz: ცომი = hamur
+soz: ფქვილი = un
+soz: ღუმელი = fırın, soba
+soz: ცხვება = pişiyor (fırında)
+soz: სუნი = koku
+soz: უსვამს = sürüyor
+kultur: Haçapurinin her bölgede ayrı bir biçimi vardır. {იმერული} yuvarlaktır, peyniri içindedir. {მეგრული} üstüne de peynir alır. {აჭარული} ise kayık biçimindedir, ortasına yumurta ve tereyağı konur.
+[dene]
+sec|Hamurda ne var?|un, su ve tuz|un ve şeker;süt ve yumurta;peynir ve bal|{ფქვილი, წყალი და ცოტა მარილი}
+sec|Kayık biçimindeki haçapuri hangisidir?|{აჭარული}|{იმერული};{მეგრული};{ლობიანი}|Ortasında yumurta vardır.
+[test]
+sec|Haçapuri kaç dakika pişiyor?|yirmi|on;otuz;on iki|{ოცი წუთი ცხვება.}
+sec|Hangi sıra doğrudur?|hamur – peynir – fırın – tereyağı|peynir – hamur – tereyağı – fırın;fırın – hamur – peynir – tereyağı;tereyağı – fırın – hamur – peynir|{ჯერ, მერე, ბოლოს}
+dinle|{სამზარეულოში კარგი სუნია.}|Mutfakta güzel bir koku var.|Mutfak çok güzel.;Mutfakta çok peynir var.;Mutfak sıcak.|{სუნი} koku demektir.
+
+@ 7|Yazma|Benim menüm
+anlat: Bu derste bir menü okuyacak, sonra kendi küçük lokantanın menüsünü yazacaksın.
+tablo: Menü: {კაფე „ლიმონი“}|Yemek;Fiyat|{სუპი};{შვიდი ლარი}|{ხაჭაპური};{თორმეტი ლარი}|{სალათი};{რვა ლარი}|{ხინკალი (ერთი ცალი)};{ორი ლარი}|{ნაყინი};{ხუთი ლარი}|{ჩაი};{სამი ლარი}
+oku: კაფე „ლიმონი“ სკოლასთანაა. = “Limon” kafesi okulun yanında.
+oku: იქ ყოველთვის ბევრი ხალხია. = Orada her zaman çok insan olur.
+oku: მე და ლუკა შაბათს იქ მივდივართ. = Lukaʼyla ben cumartesi günü oraya gidiyoruz.
+oku: ლუკას ხუთი ხინკალი უნდა, მე ხაჭაპური. = Luka beş hinkali istiyor, ben haçapuri.
+oku: ორივეს ნაყინი გვიყვარს! = İkimiz de dondurma severiz!
+soz: კაფე = kafe
+soz: ხალხი = insanlar, halk
+anlat: Hesabı birlikte yap: 5 hinkali (5 × 2 = 10), haçapuri 12, iki dondurma (2 × 5 = 10). {სულ ოცდათორმეტი ლარი.}
+yanlis: {ხუთი ხინკლები}|{ხუთი ხინკალი}|Sayıdan sonra tekil.
+anlat: Yazma görevi: Kafene bir ad bul, altı yiyecek ve içecek yaz, yanına fiyat koy. Altına bir cümle ekle: {ჩვენი ... ძალიან გემრიელია!}
+[dene]
+sec|Haçapuri kaç lari?|12|7;8;5|{თორმეტი ლარი}
+sec|Toplam hesap kaç lari?|32|22;27;35|10 + 12 + 10
+sirala|“Dondurma severiz.”|{ჩვენ ნაყინი გვიყვარს.}|{მიყვარს}|“Biz” için {გვ-}
+yaz|“Çorba” sözcüğünü Gürcüce yaz.|{სუპი}||{სუ-პი}
+dinle|{იქ ყოველთვის ბევრი ხალხია.}|Orada her zaman çok insan var.|Orada hiç kimse yok.;Burada çok yemek var.;Orası her zaman kapalı.|{ხალხი} insanlar demektir.
+[test]
+sec|Bir çay ve bir dondurma kaç lari?|{რვა ლარი}|{შვიდი ლარი};{ათი ლარი};{ხუთი ლარი}|3 + 5 = 8
+sec|Kafe nerede?|okulun yanında|parkta;meydanda;evin yanında|{სკოლასთანაა.}
+sirala|“Çorbamız çok lezzetlidir!”|{ჩვენი სუპი ძალიან გემრიელია!}|{ჩემი}|{ჩვენი} bizim demektir.
+dinle|{ერთი სალათი და ორი ჩაი.}|Bir salata ve iki çay.|İki salata ve bir çay.;Bir çorba ve iki çay.;Bir salata ve iki dondurma.|Sayıları dikkatle dinle.
+yaz|“Çay” sözcüğünü Gürcüce yaz.|{ჩაი}||İlk harf nefesli {ჩ}
+sec|10 larin var. Hangisini alamazsın?|{ხაჭაპური}|{სუპი};{სალათი};{ნაყინი}|Haçapuri 12 lari.
+sec|{ორივეს გვიყვარს.} ne demektir?|İkimiz de severiz.|İki tane severiz.;İkisi de sever.;İkinci kez severiz.|{ორივე} ikisi de demektir.
+esle|Eşleştir.|{საუზმე}=kahvaltı;{ვახშამი}=akşam yemeği;{თეფში}=tabak;{ჭიქა}=bardak||Sofra sözcükleri.
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Ünitenin özetini oku. Sonra dün yediğin bir öğünü düşünüp yiyecekleri Gürcüce say.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Sevmek;{მიყვარს, გიყვარს, უყვარს}|Beğenmek;{მომწონს, მოგწონს}|{-ს} nesnede;{სუპს ვჭამ}|{-ს} kişide;{ნინოს უნდა}|Lokanta;{რას მიირთმევთ? ანგარიში!}|Tat;{ტკბილი, მჟავე, მლაშე, ცხარე}
+anlat: Türkçe “Nino elma seviyor” ile “Nino elma yiyor” aynı düzende kurulur. Gürcücede ise iki ayrı düzen vardır: {ნინოს ვაშლი უყვარს} ama {ნინო ვაშლს ჭამს}. Çevirmeden önce fiilin takımını belirle.
+orn: ბავშვებს ტკბილი უყვართ. = Çocuklar tatlı sever.
+orn: ბავშვები ტკბილს ჭამენ. = Çocuklar tatlı yiyor.
+orn: ეს სუპი მოგწონს? = Bu çorbayı beğendin mi?
+orn: კი, მაგრამ ცოტა ცხარეა. = Evet ama biraz acı.
+kultur: Gürcücede sofraya oturan herkese {გემრიელად მიირთვით!} denir. Kısa ve içten biçimi {გემრიელად!} sözüdür. Yanıt olarak {გმადლობთ} ya da {თქვენც!} “size de!” dersin.
+soz: თქვენც = siz de, size de
+anlat: Konuşma görevi: Bir arkadaşınla lokantayı canlandırın. Garson menüyü anlatsın, müşteri etsiz bir yemek istesin, sonunda hesabı ödesin.
+[dene]
+sec|“Çocuklar tatlı yiyor.” hangisidir?|{ბავშვები ტკბილს ჭამენ.}|{ბავშვებს ტკბილი ჭამენ.};{ბავშვებს ტკბილს ჭამენ.};{ბავშვები ტკბილი ჭამენ.}|İş takımı: ek nesneye gelir.
+sirala|“Bu çorbayı beğendin mi?”|{შენ ეს სუპი მოგწონს?}|{მომწონს}|“Sen” için {გ}
+sec|Biri sana {გემრიელად!} dedi. Ne yanıt verirsin?|{გმადლობთ, თქვენც!}|{უკაცრავად!};{ანგარიში!};{მწყურია!}|“Teşekkürler, size de!”
+yaz|“Tatlı” sözcüğünü Gürcüce yaz.|{ტკბილი}||{ტ კ ბ} yan yana gelir.
+dinle|{ცოტა ცხარეა.}|Biraz acı.|Biraz tatlı.;Çok acı.;Biraz soğuk.|{ცხარე} biber acısıdır.
+[test]
+sec|“Kedi süt seviyor.” hangisidir?|{კატას რძე უყვარს.}|{კატა რძეს უყვარს.};{კატა რძე უყვარს.};{კატას რძეს სვამს.}|Duygu takımı: ek kişiye.
+sec|“Kedi süt içiyor.” hangisidir?|{კატა რძეს სვამს.}|{კატას რძე სვამს.};{კატას რძეს სვამს.};{კატა რძე სვამს.}|İş takımı: ek nesneye.
+sirala|“Etsiz neyiniz var?”|{ხორცის გარეშე რა გაქვთ?}|{გაქვს}|Kibar “siz”: {გაქვთ}
+dinle|{ბავშვებს ტკბილი უყვართ.}|Çocuklar tatlı sever.|Çocuklar tatlı yiyor.;Çocuk tatlı sever.;Çocuklar çok tatlı.|{უყვართ} “onlar seviyor” demektir.
+yaz|“Kahvaltı” sözcüğünü Gürcüce yaz.|{საუზმე}||{სა-უ-ზმე}
+sec|{უშაქრო ყავა} nasıldır?|şekersiz|çok şekerli;sütlü;soğuk|{შაქარი} şeker demektir.
+sec|Lokantada yer var mı diye nasıl sorarsın?|{ეს მაგიდა თავისუფალია?}|{ეს მაგიდა გემრიელია?};{მაგიდა რა ღირს?};{ვისი მაგიდაა?}|{თავისუფალი} boş demektir.
+esle|Eşleştir.|{მშია}=karnım aç;{მწყურია}=susadım;{მიყვარს}=seviyorum;{მომწონს}=hoşuma gidiyor||Dördü de {მ-} ile “ben”i gösterir.
+
+@@
+sec|Boşluğa ne gelir? {ბებია ___ აკეთებს.} (haçapuri)|{ხაჭაპურს}|{ხაჭაპური};{ხაჭაპურში};{ხაჭაპურები}|Yapılan şey {-ს} alır.
+dinle|{ხორცის გარეშე}|etsiz|etli;et ve balık;tuzsuz|{გარეშე} -siz, olmadan demektir.
+sec|Kahvenin acılığı hangi sözcükle anlatılır?|{მწარე}|{ცხარე};{მჟავე};{მლაშე}|{ცხარე} biber içindir.
+sirala|“En çok meyve severim.”|{ყველაზე მეტად ხილი მიყვარს.}|{ხილს}|Sevilen şey yalındır.
+yaz|“Tabak” sözcüğünü Gürcüce yaz.|{თეფში}||{თე-ფში}

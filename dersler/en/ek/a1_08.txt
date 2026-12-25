@@ -1,0 +1,223 @@
+@ 1
+tablo: {play, do, go}|{play};{do};{go}|{play football};{do judo};{go swimming}|{play chess};{do yoga};{go running}|{play the piano};{do a puzzle};{go fishing}
+anlat: Topla, takımla ya da kuralla oynanan oyunlarda {play}, {-ing} ile biten sporlarda {go}, ötekilerin çoğunda {do} kullanılır.
+yanlis: {I do football.}|{I play football.}|Futbol bir oyundur, {play} alır.
+yanlis: {I play swimming.}|{I go swimming.}|{-ing} ile biten sporlarda {go} kullanılır.
+soz: puzzle = yapboz, bulmaca
+soz: board game = kutu oyunu
+soz: skate = paten kaymak
+soz: collect = toplamak, biriktirmek
+soz: stamp = pul
+soz: free time = boş zaman
+soz: paint = boyamak, resim yapmak
+orn: What do you do in your free time? = Boş zamanında ne yaparsın?
+orn: I collect old coins. = Eski para biriktiririm.
+orn: We play board games on rainy days. = Yağmurlu günlerde kutu oyunu oynarız.
+orn: They go swimming every Saturday. = Her cumartesi yüzmeye giderler.
+soz: coin = madenî para|foto/1fa99
+kon: Emma: What's your hobby, Yuki? = Hobin ne Yuki?
+kon: Yuki: I draw, and I play the violin. And you? = Resim çizer, keman çalarım. Ya sen?
+kon: Emma: I collect stamps. I have two hundred! = Pul biriktiririm. İki yüz tane pulum var!
+kon: Yuki: Wow! Can I see them? = Vay! Görebilir miyim?
+[dene]
+sec|Boşluğa ne gelir? {We ___ swimming on Sunday.}|{go}|{play};{do};{have}|{-ing} ile biten spor.
+sirala|“Boş zamanında ne yaparsın?”|{What do you do in your free time?}|{are}|İlk {do} yardımcı, ikinci {do} asıl fiildir.
+[test]
+sec|Emma ne biriktiriyor?|pul|para;taş;resim|{I collect stamps.}
+sec|Hangisi doğrudur?|{I play chess.}|{I do chess.};{I go chess.};{I play the chess.}|Oyunlarda {play}, {the} yok.
+dinle|{board game}|kutu oyunu|yapboz;boş zaman;tahta|{Board} tahta, {game} oyun demektir.
+
+@ 2
+tablo: {-s} nasıl eklenir?|Kural;Yalın;{he, she, it}|çoğu fiil;{play};{plays}|{-o, -s, -sh, -ch, -x};{watch};{watches}|ünsüz + {y};{study};{studies}|ünlü + {y};{enjoy};{enjoys}|kural dışı;{have};{has}
+anlat: Türkçede “ben oynarım, o oynar”: “o” eksizdir. İngilizcede tam tersi! “Ben” eksiz, “o” ek alır. Bu yüzden Türkçe konuşanlar {-s} harfini sık unutur.
+yanlis: {My brother play tennis.}|{My brother plays tennis.}|{My brother} = {he}, {-s} gerekir.
+yanlis: {She haves a cat.}|{She has a cat.}|{Have} kural dışıdır.
+yanlis: {My parents lives here.}|{My parents live here.}|{My parents} = {they}, {-s} gelmez.
+soz: enjoy = zevk almak, hoşlanmak
+soz: teach = öğretmek
+soz: fly = uçmak
+soz: carry = taşımak
+soz: finish = bitirmek
+orn: My aunt teaches English. = Teyzem İngilizce öğretir.
+orn: The bus stops here. = Otobüs burada durur.
+orn: This bird flies very high. = Bu kuş çok yüksekten uçar.
+orn: School finishes at half past three. = Okul üç buçukta biter.
+orn: Dad carries my heavy bag. = Babam ağır çantamı taşır.
+soz: heavy = ağır
+[dene]
+sec|{fly} fiili {it} ile nasıl olur?|{flies}|{flys};{flyes};{fly}|Ünsüz + {y}: {-ies}
+sec|Boşluğa ne gelir? {My parents ___ in Izmir.}|{live}|{lives};{is live};{living}|{My parents} = {they}
+[test]
+sirala|“Okul üçte biter.”|{School finishes at three.}|{finish}|{School} = {it}
+sec|Hangisi doğrudur?|{Emma and Tom play chess.}|{Emma and Tom plays chess.};{Emma play chess.};{Tom playes chess.}|İki kişi = {they}
+dinle|{My aunt teaches English.}|Teyzem İngilizce öğretir.|Teyzem İngilizce öğrenir.;Teyzem İngiltereʼde.;Amcam İngilizce öğretir.|{Teach} öğretmek demektir.
+
+@ 3
+tablo: {he, she, it} ile üç biçim|Tür;Örnek;{s} nerede?|Olumlu;{She plays.};fiilde|Olumsuz;{She doesn't play.};{doesn't} içinde|Soru;{Does she play?};{does} içinde|Kısa yanıt;{Yes, she does.};{does} içinde
+anlat: {s} harfini tek bir top gibi düşün. Olumlu cümlede top fiildedir. {Does} gelince topu o alır, fiil eli boş kalır.
+yanlis: {Does he plays tennis?}|{Does he play tennis?}|{Does} varken fiil yalındır.
+yanlis: {She don't like fish.}|{She doesn't like fish.}|{She} ile {doesn't} gerekir.
+yanlis: {Yes, she likes.}|{Yes, she does.}|Kısa yanıt {does} ile verilir.
+soz: What does he do? = Ne iş yapar?
+soz: vegetarian = et yemeyen, vejetaryen
+soz: wear glasses = gözlük takmak
+soz: pet = evcil hayvan
+orn: What does your father do? He's an engineer. = Baban ne iş yapar? Mühendis.
+orn: Where does she live? = O nerede oturuyor?
+orn: My sister doesn't eat meat. She's vegetarian. = Ablam et yemez. Vejetaryen.
+orn: Does your dog sleep in your room? = Köpeğin senin odanda mı uyur?
+kon: Lucy: Does your robot talk, Uncle Ben? = Robotun konuşur mu Ben Dayı?
+kon: Ben: Yes, it does, but it only says three words. = Evet ama yalnız üç sözcük söyler.
+kon: Lucy: What does it say? = Ne diyor?
+kon: Ben: "Good morning, pasta!" = “Günaydın, makarna!”
+soz: talk = konuşmak
+soz: only = yalnız
+[dene]
+sec|{What does your mother do?} neyi sorar?|annenin mesleğini|annenin nerede olduğunu;annenin yaşını;annenin adını|{What does she do?} Ne iş yapar?
+sirala|“Baban ne iş yapar?”|{What does your father do?}|{is}|{Does} + kişi + {do}
+[test]
+sec|Hangi soru doğrudur?|{Where does Tom live?}|{Where does Tom lives?};{Where Tom lives?};{Where do Tom live?}|{Does} + yalın fiil
+sec|Robot kaç sözcük söylüyor?|üç|bir;iki;on|{it only says three words}
+dinle|{She doesn't eat meat.}|O et yemez.|O et yer.;O et yer mi?;Et yemem.|{Doesn't} olumsuz yapar.
+
+@ 4
+tablo: Üç ses|“s”;“z”;“iz”|{likes};{plays};{watches}|{cooks};{runs};{dances}|{sleeps};{lives};{finishes}|{eats};{goes};{washes}
+anlat: Bu düzen çoğul ekindekiyle aynıdır: {books} – {cooks}, {bags} – {begs}, {boxes} – {watches}. Birini öğrendiysen öbürünü de biliyorsun.
+anlat: {Do} “du”, {does} ise “daz” gibi okunur. {Goes} yazılışıyla {does} sözcüğüne benzer ama “gouz” diye okunur.
+soz: wash = yıkamak
+soz: listen = dinlemek
+soz: speak = konuşmak
+soz: buy = satın almak
+orn: He gets up, washes his face and eats breakfast. = Kalkar, yüzünü yıkar ve kahvaltı eder.
+orn: She speaks three languages. = Üç dil konuşur.
+orn: My cat sits, eats, sleeps and dreams. = Kedim oturur, yer, uyur ve rüya görür.
+orn: Mum buys bread and pays the baker. = Annem ekmek alır ve fırıncıya parasını öder.
+soz: language = dil
+anlat: Son cümledeki dört fiili sesli oku ve sondaki seslerini ayır: {sits} “s”, {eats} “s”, {sleeps} “s”, {dreams} “z”.
+[dene]
+sec|{washes} kaç hecedir?|iki|bir;üç;dört|{Wash} bir, ek bir hece.
+sec|Hangisinin sonu {plays} gibi “z” okunur?|{lives}|{eats};{cooks};{watches}|{v} titreşimli bir sestir.
+[test]
+sec|Hangi üçlünün hepsi “iz” ile okunur?|{washes, dances, finishes}|{eats, cooks, sleeps};{plays, runs, lives};{washes, plays, eats}|Islıklı seslerden sonra ayrı hece.
+dinle|{She speaks three languages.}|Üç dil konuşur.|Üç dil öğretir.;Üç dil konuşurum.;Üçüncü dili öğreniyor.|{Language} dil demektir.
+sirala|“Kedim bütün gün yer ve uyur.”|{My cat eats and sleeps all day.}|{sleep}|İki fiil de {-s} alır.
+
+@ 5
+tablo: Beğeniyi anlatmak|Söz;Ne kadar?;Örnek|{love};çok sevmek;{She loves reading.}|{like};sevmek;{He likes cooking.}|{don't mind};fark etmez;{I don't mind walking.}|{don't like};sevmemek;{He doesn't like running.}|{hate};hiç sevmemek;{They hate waiting.}
+anlat: {-ing} eklerken yazım değişebilir: {dance → dancing} ({e} düşer), {swim → swimming, run → running} (son harf iki olur).
+yanlis: {I like swim.}|{I like swimming.}|{Like} sözcüğünden sonra gelen fiil {-ing} alır.
+yanlis: {She is like dancing.}|{She likes dancing.}|{Like} fiildir, {is} gerekmez.
+soz: wait = beklemek
+soz: travel = gezmek, yolculuk etmek
+soz: shopping = alışveriş
+soz: next door = yan ev, bitişik
+soz: well = iyi (nasıl?)
+orn: Do you like cooking? Yes, I love it! = Yemek yapmayı sever misin? Evet, bayılırım!
+orn: My father doesn't like shopping. = Babam alışverişi sevmez.
+orn: Tom is good at running. = Tom koşmada iyidir.
+orn: She plays the violin very well. = Çok iyi keman çalar.
+anlat: {Good} ile {well} karışır. {Good} adı ya da kişiyi, {well} işin nasıl yapıldığını anlatır: {She is a good player. She plays well.}
+kon: Teacher: And you, Emma? Tell us about Tom. = Ya sen Emma? Bize Tomʼu anlat.
+kon: Emma: Tom likes sport. He plays football, and he goes running. = Tom sporu sever. Futbol oynar ve koşuya gider.
+kon: Teacher: What doesn't he like? = Neyi sevmez?
+kon: Emma: He hates tidying his room! = Odasını toplamaktan nefret eder!
+[dene]
+sec|{run} + {-ing} nasıl yazılır?|{running}|{runing};{runeing};{runnning}|Son harf iki olur.
+sec|Tom neyi hiç sevmiyor?|odasını toplamayı|koşmayı;futbolu;okulu|{He hates tidying his room!}
+[test]
+sec|Boşluğa ne gelir? {She plays tennis very ___.}|{well}|{good};{nice};{many}|İşin nasıl yapıldığını anlatır.
+sirala|“Dans etmeyi sever misin?”|{Do you like dancing?}|{dance}|{Like} + {-ing}
+dinle|{They hate waiting.}|Beklemekten nefret ederler.|Beklemeyi severler.;Bekliyorlar.;Beni beklerler.|{Wait} beklemek demektir.
+
+@ 6
+anlat: İkinci parçada Lucy ağabeylerini karşılaştırıyor. Jack ile Sam ikiz ama çok farklılar.
+oku: Jack and Sam are twins, but they are very different. = Jack ile Sam ikiz ama çok farklılar.
+oku: Jack loves sport. He runs, swims and plays football. = Jack sporu çok sever. Koşar, yüzer ve futbol oynar.
+oku: Sam doesn't like sport. He reads and paints. = Sam sporu sevmez. Kitap okur ve resim yapar.
+oku: Jack eats a lot, but Sam eats very slowly. = Jack çok yer ama Sam çok yavaş yer.
+oku: Jack talks all day. Sam listens. = Jack bütün gün konuşur. Sam dinler.
+oku: But they both like one thing: my birthday cake! = Ama ikisi de bir şeyi sever: benim doğum günü pastamı!
+soz: different = farklı
+soz: slowly = yavaşça
+soz: both = ikisi de
+[dene]
+sec|Sam boş zamanında ne yapıyor?|kitap okuyor, resim yapıyor|futbol oynuyor;yüzüyor;konuşuyor|{He reads and paints.}
+sec|İkisi de neyi seviyor?|Lucyʼnin pastasını|sporu;okumayı;konuşmayı|{my birthday cake!}
+[test]
+sec|Kim bütün gün konuşuyor?|{Jack}|{Sam};{Lucy};{Anna}|{Jack talks all day.}
+sec|{Different} sözcüğünün karşıtı hangisidir?|{the same}|{both};{slowly};{well}|Farklı ve aynı.
+sirala|“Sam sporu sevmez.”|{Sam doesn't like sport.}|{likes}|{Doesn't} + yalın fiil
+
+@ 7|Yazma|Bir arkadaşımı anlatıyorum
+anlat: Bu derste bir arkadaşını “o” biçimiyle anlatacaksın. Önce ona sor, sonra yanıtlarını çevir: {I like} → {She likes}.
+tablo: “Ben”den “o”ya|Arkadaşın der;Sen yazarsın|{I live in Izmir.};{He lives in Izmir.}|{I have two sisters.};{He has two sisters.}|{I don't eat fish.};{He doesn't eat fish.}|{I'm good at chess.};{He's good at chess.}|{I go to bed late.};{He goes to bed late.}
+oku: My friend's name is Ali. He's twelve. = Arkadaşımın adı Ali. On iki yaşında.
+oku: He lives in Izmir, and he has two sisters. = İzmirʼde oturur ve iki kız kardeşi vardır.
+oku: He likes chess, and he plays very well. = Satrancı sever ve çok iyi oynar.
+oku: He doesn't like getting up early. = Erken kalkmayı sevmez.
+oku: At the weekend he goes to the beach with his dog. = Hafta sonu köpeğiyle kumsala gider.
+oku: Ali is kind and funny. He's a very good friend! = Ali nazik ve komiktir. Çok iyi bir arkadaştır!
+soz: beach = kumsal, plaj|foto/1f3d6
+soz: kind = nazik
+soz: about = hakkında
+yanlis: {Ali like chess and he play well.}|{Ali likes chess, and he plays well.}|Her iki fiil de {-s} alır.
+anlat: Denetim listesi: Bütün fiilleri bul ve altını çiz. Her birinin sonunda {-s} var mı? {Doesn't} varsa fiil yalın mı? {His} ile {her} doğru mu?
+anlat: Yazma görevi: Bir arkadaşın ya da ailenden biri için altı cümle yaz: ad, yaş, yer, sevdiği şey, sevmediği şey, nasıl biri.
+[dene]
+sec|{I have a dog.} cümlesini “o”ya çevir.|{She has a dog.}|{She have a dog.};{She haves a dog.};{She is a dog.}|{Have} → {has}
+sirala|“O satrancı sever.” (erkek)|{He likes chess.}|{like}|{He} ile {-s}
+sec|Ali neyi sevmiyor?|erken kalkmayı|satrancı;kumsalı;köpekleri|{He doesn't like getting up early.}
+yaz|“Arkadaş” sözcüğünü İngilizce yaz.|{friend}||{fri-end}
+dinle|{He goes to the beach with his dog.}|Köpeğiyle kumsala gider.|Köpeğiyle parka gider.;Kumsalda köpeği var.;Kumsala gitmez.|{Beach} kumsal demektir.
+[test]
+sec|{I don't watch TV.} cümlesini {she} ile söyle.|{She doesn't watch TV.}|{She don't watch TV.};{She doesn't watches TV.};{She isn't watch TV.}|{Don't} → {doesn't}
+sec|Aliʼnin kaç kız kardeşi var?|iki|bir;üç;hiç|{he has two sisters}
+sirala|“Erken yatmaz.” (kız)|{She doesn't go to bed early.}|{goes}|{Doesn't} + yalın fiil
+dinle|{She's good at chess.}|Satrançta iyidir.|Satrancı sevmez.;Satranç oynar mı?;İyi bir arkadaştır.|{Good at} bir işte iyi demektir.
+yaz|“Yaşamak, oturmak” sözcüğünü İngilizce yaz.|{live}||{I live in ...}
+sec|Hangi cümlede yanlış var?|{Her brother play the guitar.}|{Her brother plays the guitar.};{Her brothers play the guitar.};{Her brother doesn't play the guitar.}|Tek kardeş = {he} → {plays}
+sec|Kendi köpeği. Boşluğa ne gelir? {Emma likes ___ dog.}|{her}|{his};{she};{its}|Emma kızdır.
+esle|“Ben” biçimini “o” biçimiyle eşleştir.|{I go}={he goes};{I have}={he has};{I study}={he studies};{I watch}={he watches}||Yazım kurallarına dikkat.
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Ünitenin özetini oku. Her satırı ailenden biri için söyle.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|O sever;{he likes, she goes, it has}|O sevmez;{he doesn't like}|O sever mi?;{Does he like ...? Yes, he does.}|-meyi sevmek;{She likes swimming.}|Hobi;{play, do, go}|İyi yapmak;{He plays well.}
+anlat: Türkçede “sever” tek biçimdir. İngilizceye çevirmeden önce kendine sor: Kim? {He, she, it} ise {-s}, ötekilerse eksiz.
+orn: My grandfather gets up very early. = Dedem çok erken kalkar.
+orn: He doesn't use a computer. = Bilgisayar kullanmaz.
+orn: Does your sister study at university? = Ablan üniversitede mi okuyor?
+orn: Our cat hates water. = Kedimiz sudan nefret eder.
+soz: use = kullanmak
+soz: university = üniversite
+kultur: İngiltereʼde birçok okulda dersten sonra kulüpler vardır: satranç, tiyatro, koro, futbol... Bunlara {after-school clubs} denir. Yeni bir öğrenci için arkadaş edinmenin en kolay yollarından biridir.
+kon: Man: Which club do you want to join? = Hangi kulübe katılmak istiyorsun?
+kon: Sam: Does the art club meet on Monday? = Resim kulübü pazartesi mi toplanıyor?
+kon: Man: Yes, it does. It meets at four o'clock. = Evet. Saat dörtte toplanıyor.
+kon: Sam: And does it finish late? = Peki geç mi bitiyor?
+kon: Man: No, it doesn't. It finishes at five. = Hayır. Beşte bitiyor.
+soz: art = sanat, resim
+soz: meet = buluşmak, toplanmak
+yanlis: {The art club meet on Monday.}|{The art club meets on Monday.}|{Club} = {it}
+anlat: Konuşma görevi: Ünlü bir masal ya da kitap kahramanını adını söylemeden anlat: {She lives in ... . She likes ... .} Arkadaşın {Does she ...?} diye sorup bulsun.
+[dene]
+sec|“Dedem bilgisayar kullanmaz.” hangisidir?|{My grandfather doesn't use a computer.}|{My grandfather don't use a computer.};{My grandfather doesn't uses a computer.};{My grandfather not use a computer.}|{Doesn't} + yalın fiil
+sirala|“Kulüp saat kaçta toplanıyor?”|{What time does the club meet?}|{meets}|{Does} varken fiil yalındır.
+sec|Resim kulübü ne kadar sürüyor?|bir saat|iki saat;yarım saat;üç saat|Dörtte başlıyor, beşte bitiyor.
+yaz|“Kullanmak” sözcüğünü İngilizce yaz.|{use}||Üç harflidir.
+dinle|{Does it finish late?}|Geç mi bitiyor?|Geç mi başlıyor?;Erken bitiyor.;Neden geç kaldın?|{Finish} bitmek demektir.
+[test]
+sec|{Does your sister study here?} sorusuna “Evet” yanıtı hangisidir?|{Yes, she does.}|{Yes, she studies it.};{Yes, she is.};{Yes, I do.}|{Your sister} = {she}
+sirala|“Kedimiz sudan nefret eder.”|{Our cat hates water.}|{hate}|{Our cat} = {it}
+dinle|{My grandfather gets up very early.}|Dedem çok erken kalkar.|Dedem çok geç kalkar.;Dedem erken yatar.;Çok erken kalkarım.|{Early} erken demektir.
+sec|Boşluğa ne gelir? {What time ___ the film start?}|{does}|{do};{is};{has}|{The film} = {it}
+yaz|“Farklı” sözcüğünü İngilizce yaz.|{different}||İki {f} vardır.
+sec|Hangisi doğrudur?|{He does judo.}|{He plays judo.};{He goes judo.};{He do judo.}|Dövüş sporlarında {do} kullanılır, {he} ile {does}.
+sec|{She sings well.} ne demektir?|İyi şarkı söyler.|İyi bir şarkı seçer.;Şarkıyı sever.;Şarkı söylemek ister.|{Well} iyi, güzel (biçimde) demektir.
+esle|Eşleştir.|{hobby}=hobi;{art}=resim, sanat;{club}=kulüp;{sport}=spor||Boş zaman sözcükleri.
+
+@@
+sec|{carry} fiili {he} ile nasıl olur?|{carries}|{carrys};{carryes};{carry}|Ünsüz + {y}: {-ies}
+dinle|{Does Yuki play the violin?}|Yuki keman çalar mı?|Yuki kemanı sever.;Yuki gitar çalar mı?;Yukiʼnin kemanı nerede?|{Does} soru kurar.
+sirala|“Babam alışverişi sevmez.”|{My father doesn't like shopping.}|{likes}|{Doesn't} + yalın fiil
+sec|Boşluğa ne gelir? {My brothers ___ fishing.}|{go}|{goes};{play};{does}|Çoğul özne ve {-ing}: {go}
+yaz|“Çok sevmek” anlamındaki dört harfli fiili yaz.|{love}||{I love it!}

@@ -1,0 +1,211 @@
+@ 1
+tablo: Meyve ve sebzeyi renkle öğren|Renk;Meyve;Sebze|{წითელი};{მარწყვი, ვაშლი};{პომიდორი}|{მწვანე};{მსხალი};{კიტრი, კომბოსტო}|{ყვითელი};{ლიმონი, ბანანი};{სიმინდი}|{ნარინჯისფერი};{ატამი, მანდარინი};{სტაფილო}
+soz: ბალი = kiraz
+soz: ლეღვი = incir
+soz: ბროწეული = nar
+soz: კომბოსტო = lahana
+soz: ნიორი = sarımsak|foto/1f9c4
+soz: მწვანილი = yeşillik (maydanoz, dereotu)
+soz: ცალი = tane
+soz: ახალი = taze, yeni
+anlat: Meyveyi tane tane sayarken {ცალი} sözcüğü kullanılır: {სამი ცალი ლიმონი} “üç tane limon”. Kiloyla alırken {კილო} dersin.
+yanlis: {სამი ვაშლები}|{სამი ვაშლი}|Sayıdan sonra çoğul eki gelmez.
+orn: ეს ატამი ძალიან ტკბილია. = Bu şeftali çok tatlı.
+orn: ბაზარში ახალი მწვანილია. = Pazarda taze yeşillik var.
+orn: ხუთი ცალი ლიმონი მინდა. = Beş tane limon istiyorum.
+orn: ბებია ბადრიჯანს და ნიორს ყიდულობს. = Nine patlıcan ve sarımsak alıyor.
+[dene]
+sec|{ხუთი ცალი} ne demektir?|beş tane|beş kilo;beş lari;beş kez|{ცალი} tane demektir.
+resim|foto/1f9c4|{ნიორი}|{ხახვი};{ლეღვი};{კიტრი}|Sarımsak {ნიორი} demektir.
+[test]
+dinle|{ბროწეული}|nar|incir;kiraz;lahana|{ბროწეული} nar demektir.
+sec|Hangisi sebzedir?|{კომბოსტო}|{ლეღვი};{ბალი};{ატამი}|{კომბოსტო} lahana demektir.
+sirala|“Üç tane limon istiyorum.”|{სამი ცალი ლიმონი მინდა.}|{ლიმონები}|Sayı + {ცალი} + tekil ad
+
+@ 2
+tablo: Yüzden sonrası|Sayı;Gürcüce|100;{ასი}|120;{ას ოცი}|150;{ას ორმოცდაათი}|200;{ორასი}|500;{ხუთასი}|1000;{ათასი}
+anlat: {ასი} sözcüğünden sonra başka sayı gelirse {ი} düşer: {ას ოცი}. Yüzlükler bitişik yazılır: {ორასი, სამასი, ხუთასი}.
+anlat: Zor sayıyı üç adımda çöz. 87: İçinde dört yirmi var (80) → {ოთხმოც}, bağla → {და}, kalan 7 → {შვიდი}. Sonuç: {ოთხმოცდაშვიდი}.
+yanlis: {ოთხმოცი შვიდი}|{ოთხმოცდაშვიდი}|Araya {და} girer ve bütünü bitişik yazılır.
+soz: ორასი = iki yüz
+soz: ხუთასი = beş yüz
+soz: ათასი = bin
+soz: პლუს = artı
+soz: უდრის = eşittir
+orn: ოც პლუს ათი უდრის ოცდაათს. = Yirmi artı on, otuza eşittir.
+orn: ჩანთა ას ოცი ლარი ღირს. = Çanta yüz yirmi lari.
+orn: ოთხმოცდაშვიდი გვერდი წავიკითხე. = Seksen yedi sayfa okudum.
+soz: გვერდი = sayfa
+orn: სკოლაში ხუთასი მოსწავლეა. = Okulda beş yüz öğrenci var.
+[dene]
+sec|87 hangisidir?|{ოთხმოცდაშვიდი}|{სამოცდაშვიდი};{ოთხმოცდაჩვიდმეტი};{სამოცდაჩვიდმეტი}|80 + 7
+dinle|{ას ოცი}|120|100;102;220|{ასი} + {ოცი}
+[test]
+sec|{ოთხმოცდაჩვიდმეტი} kaçtır?|97|87;77;917|80 + 17
+sec|{ორასი} kaçtır?|200|120;20;2000|{ორი} + {ასი}
+dinle|{სამოცდაცამეტი}|73|63;83;313|60 + 13
+
+@ 3
+tablo: {მინდა} — bütün kişiler|Kişi;İstiyor;İstemiyor|{მე};{მინდა};{არ მინდა}|{შენ};{გინდა};{არ გინდა}|{მას};{უნდა};{არ უნდა}|{ჩვენ};{გვინდა};{არ გვინდა}|{თქვენ};{გინდათ};{არ გინდათ}|{მათ};{უნდათ};{არ უნდათ}
+anlat: Türkçe “canım elma istiyor” cümlesindeki gibi, Gürcücede de isteyen kişi özne değildir. Sözcüğü sözcüğüne “bana elma gerek” gibi düşün. Bu yüzden isteyen kişi {-ს} alır, istenen şey yalın kalır.
+yanlis: {ნინო ვაშლი უნდა.}|{ნინოს ვაშლი უნდა.}|İsteyen kişi {-ს} alır.
+yanlis: {მე ვაშლს მინდა.}|{მე ვაშლი მინდა.}|İstenen şeye ek gelmez.
+soz: კიდევ = daha, başka
+soz: არაფერი = hiçbir şey
+soz: რამე = bir şey
+soz: მეტი = daha çok, fazla
+orn: კიდევ გინდა ჩაი? = Daha çay ister misin?
+orn: რამე გინდათ? = Bir şey ister misiniz?
+orn: არა, მეტი არაფერი მინდა. = Hayır, başka bir şey istemiyorum.
+orn: ბავშვებს ნაყინი უნდათ. = Çocuklar dondurma istiyor.
+kon: დედა: საღამოს რა გინდათ, ბავშვებო? = Akşama ne istiyorsunuz çocuklar?
+kon: ელენე: მე სუპი მინდა. = Ben çorba istiyorum.
+kon: ბიჭი: მე არა! მე ტორტი მინდა! = Ben istemem! Ben pasta istiyorum!
+kon: დედა: ჯერ სუპი, მერე ტორტი. = Önce çorba, sonra pasta.
+[dene]
+sec|Boşluğa ne gelir? {თქვენ ყავა ___?}|{გინდათ}|{გინდა};{უნდათ};{მინდა}|“Siz” için {გ-} ve {-თ}
+sirala|“Çocuklar dondurma istiyor.”|{ბავშვებს ნაყინი უნდათ.}|{ბავშვები}|İsteyen {-ს} alır.
+[test]
+sec|Anne tatlı için ne dedi?|önce çorba, sonra pasta|pasta yok;önce pasta;yalnız çorba|{ჯერ სუპი, მერე ტორტი.}
+sec|Hangi cümle doğrudur?|{ლუკას ატამი უნდა.}|{ლუკა ატამი უნდა.};{ლუკა ატამს უნდა.};{ლუკას ატამს უნდა.}|İsteyen {-ს} alır, istenen yalındır.
+dinle|{მეტი არაფერი მინდა.}|Başka bir şey istemiyorum.|Daha çok istiyorum.;Bir şey istiyor musun?;Hiç param yok.|{არაფერი} hiçbir şey demektir.
+
+@ 4
+tablo: Fiyat sorma|Soru;Türkçe|{რა ღირს?};Kaça?|{რა ღირს ერთი კილო?};Kilosu kaça?|{რა ღირს ეს?};Bu kaça?|{სულ რამდენია?};Toplam ne kadar?|{ფასდაკლება არის?};İndirim var mı?
+anlat: {სულ} “toplam, hepsi” demektir. Birkaç şey alınca satıcı fiyatları toplar ve {სულ ... ლარი} der.
+yanlis: {რა ღირს ხუთი ლარი ვაშლი?}|{რა ღირს ვაშლი?}|Fiyat sorarken yalnız eşyanın adı söylenir.
+soz: ფასი = fiyat
+soz: სულ = toplam, hepsi
+soz: ხურდა = para üstü, bozuk para
+soz: ფასდაკლება = indirim
+soz: ნახევარი კილო = yarım kilo
+orn: ნახევარი კილო ყველი რვა ლარი ღირს. = Yarım kilo peynir sekiz lari.
+orn: სულ ოცდაორი ლარი. = Toplam yirmi iki lari.
+orn: აი, თქვენი ხურდა. = İşte paranızın üstü.
+orn: დღეს ფასდაკლებაა! = Bugün indirim var!
+anlat: Küçük hesap: Cebinde 20 lari var. 7 larilik karpuz ve 9 larilik peynir aldın. {სულ თექვსმეტი ლარი}, para üstün {ოთხი ლარი}.
+[dene]
+sec|{აი, თქვენი ხურდა.} diyen satıcı ne veriyor?|para üstü|fiş;torba;elma|{ხურდა} para üstü demektir.
+sec|Karpuz 8, üzüm 6 lari. {სულ რამდენია?}|{თოთხმეტი ლარი}|{თორმეტი ლარი};{თექვსმეტი ლარი};{რვა ლარი}|8 + 6 = 14
+[test]
+dinle|{ნახევარი კილო ყველი მინდა.}|Yarım kilo peynir istiyorum.|Bir kilo peynir istiyorum.;Peynir kaç para?;Peynir istemiyorum.|{ნახევარი} yarım demektir.
+sirala|“Toplam yirmi lari.”|{სულ ოცი ლარი არის.}|{კილო}|{სულ} toplam demektir.
+sec|20 lari verdin, borcun 13 lari. {ხურდა} ne kadar?|{შვიდი ლარი}|{რვა ლარი};{ექვსი ლარი};{ათი ლარი}|20 - 13 = 7
+
+@ 5
+tablo: Kibar istekler|Arkadaşa;Satıcıya, büyüğe;Türkçe|{მომეცი};{მომეცით};ver, verin|{მაჩვენე};{მაჩვენეთ};göster, gösterin|{აიღე};{აიღეთ};al, alın|{გასინჯე};{გასინჯეთ};tadına bak, bakın
+anlat: Yine aynı kural: sondaki {-თ} kibarlık katar. Satıcıya, garsona, tanımadığın herkese {-თ} ile seslen.
+yanlis: {ერთი კილო მომეცი!} (satıcıya)|{ერთი კილო მომეცით, თუ შეიძლება.}|Kibar biçim {-თ} ve {თუ შეიძლება} ile kurulur.
+soz: მაჩვენეთ = gösterin
+soz: პარკი = poşet; park
+soz: ბარათი = kart
+soz: ნაღდი = nakit
+orn: მაჩვენეთ ის წითელი ჩანთა, თუ შეიძლება. = Şu kırmızı çantayı gösterin lütfen.
+orn: ბარათით თუ ნაღდით? = Kartla mı, nakit mi?
+orn: პარკი გინდათ? = Poşet ister misiniz?
+orn: არა, მადლობა, ჩანთა მაქვს. = Hayır, teşekkürler, çantam var.
+kon: მამა: უკაცრავად, ეს ქუდი რა ღირს? = Affedersiniz, bu şapka kaça?
+kon: გამყიდველი: ოცდახუთი ლარი. = Yirmi beş lari.
+kon: მამა: ცოტა ძვირია. იაფი არ გაქვთ? = Biraz pahalı. Ucuzu yok mu?
+kon: გამყიდველი: აი, ეს მწვანე თხუთმეტი ლარია. = Şu yeşil olan on beş lari.
+kon: მამა: კარგი, მომეცით. აი, ოცი ლარი. = Tamam, verin. Buyurun, yirmi lari.
+kon: გამყიდველი: და თქვენი ხურდა, ხუთი ლარი. გმადლობთ! = Bu da paranızın üstü, beş lari. Teşekkür ederiz!
+soz: გმადლობთ = teşekkür ederim, ederiz (kibar)
+[dene]
+sec|Baba hangi şapkayı aldı?|yeşil|kırmızı;siyah;hiçbirini|{ეს მწვანე თხუთმეტი ლარია.}
+sirala|“Şu çantayı gösterin lütfen.”|{მაჩვენეთ ის ჩანთა, თუ შეიძლება.}|{მომეცით}|{მაჩვენეთ} gösterin demektir.
+[test]
+sec|Babanın para üstü neden 5 lari?|20 - 15 = 5|25 - 20 = 5;15 - 10 = 5;şapka 5 lari|20 lari verdi, şapka 15 lari.
+dinle|{ბარათით თუ ნაღდით?}|Kartla mı, nakit mi?|Poşet ister misiniz?;Pahalı mı, ucuz mu?;Bir kilo mu, iki kilo mu?|{ბარათი} kart demektir.
+sec|Arkadaşına “göster” derken hangisini kullanırsın?|{მაჩვენე}|{მაჩვენეთ};{მომეცით};{აიღეთ}|Arkadaşa {-თ} gerekmez.
+
+@ 6
+anlat: İkinci parça: Elene ile annesi pazarda. Fiyatları not al ve sonunda toplamı kendin hesapla.
+oku: ელენე და დედა ბაზარში არიან. = Elene ve annesi pazarda.
+oku: დედას ორი კილო კარტოფილი უნდა. კილო ორი ლარი ღირს. = Anne iki kilo patates istiyor. Kilosu iki lari.
+oku: მერე მწვანილს და ნიორს ყიდულობენ, სამი ლარი. = Sonra yeşillik ve sarımsak alıyorlar, üç lari.
+oku: ელენეს მარწყვი უნდა. ერთი კილო რვა ლარია. = Elene çilek istiyor. Bir kilosu sekiz lari.
+oku: „ძვირია, მაგრამ ძალიან ტკბილია“, ამბობს დედა. = “Pahalı ama çok tatlı” diyor anne.
+oku: სულ რამდენია? = Toplam ne kadar?
+oku: დედა ოც ლარს აძლევს და ხურდას იღებს. = Anne yirmi lari veriyor ve para üstünü alıyor.
+soz: ყიდულობენ = satın alıyorlar
+soz: იღებს = alıyor
+[dene]
+sec|İki kilo patates kaç lari?|4|2;3;8|2 × 2 = 4
+sec|Çilek için anne ne diyor?|pahalı ama tatlı|ucuz ve taze;çok ekşi;çok küçük|{ძვირია, მაგრამ ძალიან ტკბილია.}
+[test]
+sec|Toplam kaç lari eder?|15|13;20;12|4 + 3 + 8 = 15
+sec|Anne kaç lari para üstü alıyor?|5|3;8;15|20 - 15 = 5
+dinle|{ელენეს მარწყვი უნდა.}|Elene çilek istiyor.|Elene çileği seviyor.;Elene şeftali istiyor.;Çilek istiyorum.|{მარწყვი} çilek demektir.
+
+@ 7|Dinleme|Dükkânda: numara, beden, renk
+anlat: Bu kez giysi alıyoruz. Dinlerken üç şeyi yakala: ne istiyor, hangi beden, hangi renk?
+soz: მაღაზია = dükkân
+soz: ზომა = beden, ölçü
+soz: მაისური = tişört|foto/1f455
+soz: ფეხსაცმელი = ayakkabı|foto/1f45e
+soz: მოზრდილი = büyükçe
+soz: მოვიზომო = deneyeyim (giysi)
+kon: გამყიდველი: გამარჯობა! რა გნებავთ? = Merhaba! Ne arzu edersiniz?
+kon: ელენე: მაისური მინდა, ლურჯი. = Bir tişört istiyorum, mavi.
+kon: გამყიდველი: რა ზომა გინდათ? = Hangi bedeni istiyorsunuz?
+kon: ელენე: პატარა. = Küçük.
+kon: გამყიდველი: ლურჯი აღარ გვაქვს. თეთრი ან ყვითელი გინდათ? = Mavi kalmadı. Beyaz ya da sarı ister misiniz?
+kon: ელენე: ყვითელი, თუ შეიძლება. შეიძლება მოვიზომო? = Sarı lütfen. Deneyebilir miyim?
+kon: გამყიდველი: რა თქმა უნდა! სარკე იქ არის. = Elbette! Ayna orada.
+kon: ელენე: მომწონს! რა ღირს? = Beğendim! Kaç para?
+kon: გამყიდველი: ოცდათვრამეტი ლარი. = Otuz sekiz lari.
+soz: აღარ = artık ... değil
+soz: ან = ya da
+soz: რა თქმა უნდა = elbette
+tablo: Eleneʼnin alışverişi|Ne?;Yanıt|Ne istiyor?;{მაისური}|İlk istediği renk;{ლურჯი}|Aldığı renk;{ყვითელი}|Beden;{პატარა}|Fiyat;{ოცდათვრამეტი ლარი}
+anlat: {არ} ile {აღარ} farklıdır: {არ გვაქვს} “bizde yok”, {აღარ გვაქვს} “artık yok, bitti”.
+yanlis: {მე მომწონს ამ მაისურს.}|{ეს მაისური მომწონს.}|Beğenilen şey yalın kalır.
+[dene]
+sec|Elene neden mavi tişört almadı?|mavi kalmadığı için|pahalı olduğu için;büyük olduğu için;beğenmediği için|{ლურჯი აღარ გვაქვს.}
+sec|Bir giysiyi denemek istiyorsun. Ne dersin?|{შეიძლება მოვიზომო?}|{რა ღირს?};{პარკი გინდათ?};{სულ რამდენია?}|“Deneyebilir miyim?”
+dinle|{რა ზომა გინდათ?}|Hangi bedeni istiyorsunuz?|Hangi rengi istiyorsunuz?;Kaç tane istiyorsunuz?;Kaç para?|{ზომა} beden demektir.
+sirala|“Bu tişörtü beğendim.”|{ეს მაისური მომწონს.}|{მაისურს}|Beğenilen şey yalındır.
+yaz|“Dükkân” sözcüğünü Gürcüce yaz.|{მაღაზია}||{მა-ღა-ზი-ა}
+[test]
+sec|Elene ne kadar ödedi?|38|28;48;30|20 + 18 = 38
+dinle|{აღარ გვაქვს.}|Artık yok, bitti.|Bizde var.;İstemiyoruz.;Gösterin.|{აღარ} artık değil demektir.
+sec|{თეთრი ან ყვითელი} ne demektir?|beyaz ya da sarı|beyaz ve sarı;beyaz değil sarı;beyazımsı sarı|{ან} ya da demektir.
+resim|foto/1f45e|{ფეხსაცმელი}|{მაისური};{ქუდი};{ჩანთა}|Ayakkabı {ფეხსაცმელი} demektir.
+sirala|“Küçük beden istiyorum.”|{მე პატარა ზომა მინდა.}|{უნდა}|{ზომა} beden demektir.
+yaz|“Ya da” sözcüğünü Gürcüce yaz.|{ან}||İki harflidir.
+sec|{რა თქმა უნდა!} ne demektir?|Elbette!|Ne istiyorsun?;Ne dedin?;Bilmiyorum.|Kalıp sözdür, “istemek”le ilgisi yoktur.
+esle|Eşleştir.|{ზომა}=beden;{ფასი}=fiyat;{ფერი}=renk;{ხურდა}=para üstü||Alışveriş sözcükleri.
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Ünitenin özetini oku. Sonra bir alışveriş sahnesini baştan sona tek başına canlandır.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|İstemek;{მინდა, გინდა, ნინოს უნდა}|Fiyat;{რა ღირს? სულ რამდენია?}|Miktar;{ორი კილო, სამი ცალი}|Rica;{მომეცით, თუ შეიძლება}|Karşıt;{ძვირი, იაფი}|Büyük sayılar;{ასი, ორასი, ათასი}
+anlat: Çeviride “Ninem ekmek istiyor” cümlesini iki adımda kur: isteyen + {-ს} → {ბებიას}, istenen yalın → {პური}, fiil → {უნდა}. Sonuç: {ბებიას პური უნდა.}
+orn: მეზობელს ერთი კილო ატამი უნდა. = Komşu bir kilo şeftali istiyor.
+orn: ეს ფეხსაცმელი ძვირია, მაგრამ მომწონს. = Bu ayakkabı pahalı ama beğendim.
+orn: რამდენი კილო გნებავთ? = Kaç kilo arzu edersiniz?
+orn: ორი კილო და ნახევარი. = İki buçuk kilo.
+kultur: Tiflisʼin eski ve büyük pazarlarından birinin adı {დეზერტირების ბაზარი}, yani “asker kaçaklarının pazarı”dır. Anlatılana göre 1920ʼlerde askerden kaçanlar burada silah ve eşyalarını satarmış. Bugün aynı yerde peynir, meyve ve baharat satılır.
+anlat: Yazma görevi: Bir doğum günü için alışveriş listesi yap. En az altı şey yaz, yanına miktarını ve fiyatını ekle, sonunda toplamı hesapla: {სულ ... ლარი.}
+[dene]
+sirala|“Komşu bir kilo üzüm istiyor.”|{მეზობელს ერთი კილო ყურძენი უნდა.}|{მეზობელი}|İsteyen {-ს} alır.
+sec|“Pahalı ama güzel.” hangisidir?|{ძვირია, მაგრამ ლამაზია.}|{იაფია და ლამაზია.};{ძვირია და არ მინდა.};{ლამაზია, მაგრამ იაფია.}|{მაგრამ} ama demektir.
+sec|{ორი კილო და ნახევარი} ne kadardır?|2,5 kilo|1,5 kilo;2 kilo;yarım kilo|{ნახევარი} yarım demektir.
+yaz|“Fiyat” sözcüğünü Gürcüce yaz.|{ფასი}||{ფა-სი}
+dinle|{სულ რამდენია?}|Toplam ne kadar?|Kilosu ne kadar?;Kaç tane var?;Hepsi bu mu?|{სულ} toplam demektir.
+[test]
+sec|“Ninem ekmek istiyor.” hangisidir?|{ბებიას პური უნდა.}|{ბებია პური უნდა.};{ბებია პურს უნდა.};{ბებიას პურს უნდა.}|İsteyen {-ს} alır.
+dinle|{ხუთასი}|500|50;5000;105|{ხუთი} + {ასი}
+sirala|“Bir kilo domates verin lütfen.”|{ერთი კილო პომიდორი მომეცით, თუ შეიძლება.}|{მომეცი}|Satıcıya {-თ} ile seslenilir.
+sec|{გმადლობთ} sözü neye yakındır?|{მადლობა}|{უკაცრავად};{გამარჯობა};{ნახვამდის}|İkisi de teşekkürdür, {გმადლობთ} daha kibardır.
+yaz|“Pazar (çarşı)” sözcüğünü Gürcüce yaz.|{ბაზარი}||Türkçedeki “pazar”a çok benzer.
+sec|{ორმოცდათხუთმეტი} kaçtır?|55|45;415;65|40 + 15
+dinle|{ცოტა ძვირია.}|Biraz pahalı.|Çok ucuz.;Biraz küçük.;Çok pahalı.|{ცოტა} biraz demektir.
+esle|Eşleştir.|{ცალი}=tane;{კილო}=kilo;{ნახევარი}=yarım;{სულ}=toplam||Miktar sözcükleri.
+
+@@
+sec|Boşluğa ne gelir? {მათ ყავა ___.}|{უნდათ}|{უნდა};{გინდათ};{გვინდა}|“Onlar” için {უნდათ}
+dinle|{ოთხმოცდაოთხი}|84|48;64;44|80 + 4
+sec|“Bugün indirim var!” hangisidir?|{დღეს ფასდაკლებაა!}|{დღეს ძვირია!};{დღეს ბაზარია!};{დღეს დაკეტილია!}|{ფასდაკლება} indirim demektir.
+sirala|“Bu ayakkabı kaç para?”|{ეს ფეხსაცმელი რა ღირს?}|{რამდენი}|Fiyat {რა ღირს} ile sorulur.
+yaz|“Ucuz” sözcüğünü Gürcüce yaz.|{იაფი}||{ი-ა-ფი}

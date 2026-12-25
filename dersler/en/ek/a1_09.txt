@@ -1,0 +1,241 @@
+@ 1
+tablo: Türlerine göre yiyecekler|{Fruit};{Vegetables};{Drinks}|{apple};{potato};{water}|{orange};{carrot};{milk}|{banana};{onion};{tea}|{grapes};{tomato};{juice}
+anlat: Türkçede “karnım aç, uykum var, üşüyorum” derken hep başka kalıplar kullanırız. İngilizcede hepsi {I'm} ile söylenir: {I'm hungry, I'm tired, I'm cold}.
+yanlis: {I have hungry.}|{I'm hungry.}|{Hungry} sıfattır, {be} fiili ister.
+yanlis: {I eat soup and I drink rice.}|{I drink water and I eat rice.}|{Eat} yemek, {drink} içmek içindir. Çorba ise {eat} ya da {have} ile söylenir.
+soz: fruit = meyve
+soz: vegetable = sebze|foto/1f966
+soz: butter = tereyağı
+soz: sugar = şeker
+soz: salt = tuz|foto/1f9c2
+soz: meat = et
+soz: fish = balık|foto/1f41f
+soz: ice cream = dondurma
+soz: salad = salata|foto/1f957
+orn: I have cheese and tomatoes for breakfast. = Kahvaltıda peynir ve domates yerim.
+orn: Do you put sugar in your tea? = Çayına şeker koyar mısın?
+orn: Fruit is good for you. = Meyve sana iyi gelir.
+orn: We have fish on Fridays. = Cuma günleri balık yeriz.
+soz: put = koymak
+kon: Sam: Mum, I'm hungry! = Anne, karnım aç!
+kon: Mum: Dinner is at seven. Have an apple. = Akşam yemeği yedide. Bir elma ye.
+kon: Sam: I don't want an apple. I want cake. = Elma istemiyorum. Pasta istiyorum.
+kon: Mum: Then you aren't very hungry! = O zaman pek aç değilsin!
+[dene]
+sec|“Üşüyorum.” nasıl söylenir?|{I'm cold.}|{I have cold.};{I cold.};{It's a cold.}|Duygu ve durumlarda {I'm}.
+resim|foto/1f957|{salad}|{salt};{soup};{sugar}|Salata {salad} demektir.
+[test]
+sec|Hangisi sebzedir?|{onion}|{grapes};{banana};{orange}|{Onion} soğan demektir.
+dinle|{butter}|tereyağı|şeker;tuz;et|{Bread and butter} ekmek ve tereyağı.
+sirala|“Kahvaltıda ne yersin?”|{What do you have for breakfast?}|{are}|Öğünlerde {have} kullanılır.
+
+@ 2
+tablo: Sayılan ve sayılmayan|Sayılır;Sayılmaz|{an egg, two eggs};{milk}|{a banana, six bananas};{bread}|{a carrot, ten carrots};{cheese}|{a sandwich, two sandwiches};{money}
+tablo: Nasıl ölçeriz?|Ölçü;Neyle?|{a bottle of};{water, milk}|{a bowl of};{soup, rice}|{a bar of};{chocolate}|{a kilo of};{potatoes, meat}|{a packet of};{biscuits, tea}
+anlat: Türkçede “bir su, iki çay” diyebiliriz. İngilizcede de lokantada {two teas, please} denir. Ama genel olarak {two cups of tea} daha doğrudur.
+yanlis: {a bread}|{some bread}|{Bread} sayılmaz.
+yanlis: {moneys}|{money}|{Money} İngilizcede sayılmaz. {Coins} ise sayılır.
+soz: bottle = şişe
+soz: bowl = kâse|foto/1f963
+soz: packet = paket
+soz: chocolate = çikolata|foto/1f36b
+soz: biscuit = bisküvi
+soz: money = para
+soz: how much = ne kadar
+soz: how many = kaç tane
+anlat: Sayılanları {how many}, sayılmayanları {how much} ile sorarsın: {How many eggs? How much milk?}
+orn: How much sugar do you want? = Ne kadar şeker istersin?
+orn: Can you buy a kilo of tomatoes? = Bir kilo domates alabilir misin?
+orn: There are two bottles of milk in the fridge. = Buzdolabında iki şişe süt var.
+orn: How much money do you have? = Ne kadar paran var?
+[dene]
+sec|Boşluğa ne gelir? {How ___ milk is there?}|{much}|{many};{a};{any}|Süt sayılmaz.
+sec|Boşluğa ne gelir? {a ___ of soup}|{bowl}|{slice};{bar};{kilo of}|Çorba kâsede içilir.
+[test]
+sec|Boşluğa ne gelir? {How ___ eggs do we need?}|{many}|{much};{some};{a}|Yumurta sayılır.
+dinle|{a bar of chocolate}|bir çikolata (kalıp)|bir paket bisküvi;bir kâse çorba;bir şişe süt|{A bar of} kalıp biçimindeki şeyler için.
+sirala|“Ne kadar paran var?”|{How much money do you have?}|{many}|Para sayılmaz.
+
+@ 3
+tablo: {some} ve {any}|Cümle;Sayılır;Sayılmaz|Olumlu;{There are some apples.};{There is some milk.}|Olumsuz;{There aren't any apples.};{There isn't any milk.}|Soru;{Are there any apples?};{Is there any milk?}|İkram;{Would you like some apples?};{Would you like some milk?}
+anlat: Neden ikramda {some}? Çünkü “evet” yanıtını bekliyorsun. {Any} ise “var mı, yok mu, bilmiyorum” demektir.
+yanlis: {I have any cheese.}|{I have some cheese.}|Olumlu cümlede {some}.
+yanlis: {There are some milk.}|{There is some milk.}|Süt sayılmaz, {is} ister.
+yanlis: {I don't have no money.}|{I don't have any money.}|{Don't} ile {no} aynı cümlede olmaz.
+soz: Let's ... = Hadi ...-alım
+soz: need = gereksinim duymak
+soz: shopping list = alışveriş listesi
+soz: flour = un
+soz: enough = yeterli
+orn: We need some flour and three eggs. = Biraz un ve üç yumurta gerekiyor.
+orn: I don't have any sugar. = Hiç şekerim yok.
+orn: Is there enough milk? = Yeterince süt var mı?
+orn: Let's make a shopping list. = Hadi alışveriş listesi yapalım.
+kon: Emma: Let's make pancakes! What do we need? = Hadi krep yapalım! Ne gerekiyor?
+kon: Tom: We need some flour, some milk and two eggs. = Biraz un, biraz süt ve iki yumurta.
+kon: Emma: There isn't any milk. = Hiç süt yok.
+kon: Tom: Is there any water? = Su var mı?
+kon: Emma: Pancakes with water? No, thank you! = Sulu krep mi? Hayır, teşekkürler!
+soz: pancake = krep
+[dene]
+sec|Tom ile Emmaʼnın nesi eksik?|süt|un;yumurta;su|{There isn't any milk.}
+sirala|“Biraz un gerekiyor.”|{We need some flour.}|{any}|Olumlu cümlede {some}.
+[test]
+sec|Hangisi doğrudur?|{There is some butter.}|{There are some butter.};{There is any butter.};{There is a butters.}|Tereyağı sayılmaz.
+dinle|{Let's make pancakes!}|Hadi krep yapalım!|Krep sever misin?;Krep yaptım.;Krep yok.|{Let's} hadi ...alım demektir.
+sec|Boşluğa ne gelir? {I don't have ___ money.}|{any}|{some};{no};{a}|Olumsuzda {any}.
+
+@ 4
+tablo: İsteme biçimleri|Nasıl?;Söz|çok kibar;{I'd like a coffee, please.}|kibar;{Can I have a coffee, please?}|arkadaşa;{A coffee, please.}|kaba;{I want coffee!}
+tablo: Lokantada|Garson;Müşteri|{Are you ready to order?};{Yes. I'd like the soup, please.}|{Would you like a drink?};{Yes, some water, please.}|{Is everything OK?};{Yes, it's delicious!}|{Anything else?};{Just the bill, please.}
+anlat: {Would you like ...?} “ister misiniz?”, {Do you like ...?} “sever misiniz?” demektir. Bir harf farkıyla anlam değişir!
+yanlis: {Do you like some tea?} (ikram ederken)|{Would you like some tea?}|İkramda {would} gerekir.
+yanlis: {I like a coffee, please.}|{I'd like a coffee, please.}|{I like} “severim” demektir.
+soz: order = sipariş vermek, sipariş
+soz: bill = hesap
+soz: ready = hazır
+soz: customer = müşteri
+soz: just = yalnız
+soz: chips = patates kızartması
+orn: Can we have the bill, please? = Hesabı alabilir miyiz lütfen?
+orn: Would you like chips or salad? = Patates mi istersiniz, salata mı?
+orn: I'd like a table for four, please. = Dört kişilik bir masa istiyorum lütfen.
+orn: Sorry, we don't have any chicken today. = Üzgünüm, bugün tavuğumuz yok.
+kon: Waiter: Are you ready to order? = Sipariş vermeye hazır mısınız?
+kon: Jack: Yes. I'd like fish and chips, please. = Evet. Balık ve patates istiyorum lütfen.
+kon: Yuki: And I'd like the vegetable soup. = Ben de sebze çorbası istiyorum.
+kon: Waiter: Would you like some bread with your soup? = Çorbanın yanında ekmek ister misiniz?
+kon: Yuki: Yes, please. How much is the soup? = Evet lütfen. Çorba ne kadar?
+kon: Waiter: It's four pounds fifty. = Dört pound elli.
+soz: pound = pound (İngiliz lirası)
+[dene]
+sec|Garson {Would you like some bread?} dedi, istiyorsun. Ne dersin?|{Yes, please.}|{Yes, I like.};{Yes, I do like.};{Here you are.}|İkrama {Yes, please} denir.
+sec|Yemek bitti, ödeyeceksin. Ne dersin?|{Can we have the bill, please?}|{Are you ready to order?};{Would you like a drink?};{Is everything OK?}|{Bill} hesap demektir.
+[test]
+sec|{Do you like coffee?} neyi sorar?|kahve sevip sevmediğini|şimdi kahve isteyip istemediğini;kahvenin fiyatını;kahvenin tadını|İkram için {Would you like} denir.
+sirala|“Dört kişilik bir masa lütfen.”|{A table for four, please.}|{the}|{For four} dört kişilik demektir.
+dinle|{It's four pounds fifty.}|£4.50|£4.15;£14.50;£5.40|{Fifty} ellidir.
+
+@ 5
+tablo: Yiyecekleri anlatan sıfatlar|Sıfat;Türkçe;Örnek|{sweet};tatlı;{cake, honey}|{sour};ekşi;{lemon}|{salty};tuzlu;{chips}|{bitter};acı (kahve gibi);{dark chocolate}|{spicy};acı, baharatlı;{hot peppers}
+anlat: {Very} ile {too} aynı değildir. {Very sweet} “çok tatlı”, bu iyi olabilir. {Too sweet} “fazla tatlı”, yani yiyemiyorum.
+yanlis: {The soup is very hot, I can't eat it.}|{The soup is too hot, I can't eat it.}|Sorun varsa {too} denir.
+yanlis: {This cake tastes well.}|{This cake tastes good.}|{Taste, smell, look} fiillerinden sonra {good} gelir, {well} gelmez.
+soz: bitter = acı (kahve, bitter çikolata)
+soz: taste = tat; tadı olmak
+soz: smell = koku; kokmak
+soz: look = görünmek
+soz: raw = çiğ
+soz: healthy = sağlıklı
+orn: This cake tastes wonderful! = Bu pastanın tadı harika!
+orn: Your soup smells good. = Çorban güzel kokuyor.
+orn: The bread is still warm. = Ekmek hâlâ sıcak.
+orn: Chips aren't very healthy, but they're delicious. = Patates kızartması pek sağlıklı değil ama çok lezzetli.
+soz: wonderful = harika
+kon: Grandma: How is the soup, Lucy? = Çorba nasıl Lucy?
+kon: Lucy: It's a bit salty, Grandma. = Biraz tuzlu nine.
+kon: Grandma: Salty? Let me taste it ... Oh! It's too salty! = Tuzlu mu? Bir tadayım... Aa! Fazla tuzlu!
+kon: Lucy: Where is the sugar? = Şeker nerede?
+kon: Grandma: In the soup? No, Lucy! = Çorbaya mı? Olmaz Lucy!
+soz: a bit = biraz
+[dene]
+sec|Kahve içilemeyecek kadar şekerli. Ne dersin?|{It's too sweet.}|{It's very fresh.};{It's a bit cold.};{It tastes good.}|{Too} fazla demektir.
+sirala|“Bu pastanın tadı güzel.”|{This cake tastes good.}|{well}|{Taste} fiilinden sonra {good}.
+[test]
+sec|Hangisi doğrudur?|{The soup smells good.}|{The soup smells well.};{The soup is smell good.};{The soup smell good.}|{Smells} + {good}
+dinle|{It's a bit salty.}|Biraz tuzlu.|Fazla tuzlu.;Biraz tatlı.;Hiç tuz yok.|{A bit} biraz demektir.
+esle|Yiyeceği tadıyla eşleştir.|{honey}={sweet};{lemon}={sour};{chips}={salty};{coffee}={bitter}||Tatları örneklerle öğren.
+
+@ 6
+anlat: İkinci metin bir tarif. Tariflerde emir biçimi kullanılır: {Mix, Put, Cook}.
+oku: Jack's Fruit Salad = Jackʼin Meyve Salatası
+oku: You need two apples, a banana, some grapes and an orange. = İki elma, bir muz, biraz üzüm ve bir portakal gerekir.
+oku: First, wash the fruit. = Önce meyveleri yıka.
+oku: Then cut the apples and the banana into small pieces. = Sonra elmaları ve muzu küçük parçalara kes.
+oku: Put everything in a big bowl. = Hepsini büyük bir kâseye koy.
+oku: Add some orange juice and a spoon of honey. = Biraz portakal suyu ve bir kaşık bal ekle.
+oku: Mix it well. Don't eat it all before dinner! = İyice karıştır. Akşam yemeğinden önce hepsini yeme!
+soz: cut = kesmek
+soz: add = eklemek
+soz: mix = karıştırmak
+soz: everything = her şey, hepsi
+soz: spoon = kaşık|foto/1f944
+[dene]
+sec|Tarifte önce ne yapılır?|meyveler yıkanır|meyveler kesilir;bal eklenir;karıştırılır|{First, wash the fruit.}
+sec|Salataya tatlı olarak ne ekleniyor?|bal|şeker;çikolata;reçel|{a spoon of honey}
+[test]
+sec|Kaç muz gerekiyor?|bir|iki;üç;hiç|{a banana}
+sirala|“Hepsini büyük bir kâseye koy.”|{Put everything in a big bowl.}|{puts}|Emir cümlesi yalın fiille başlar.
+sec|{Add} ne demektir?|eklemek|kesmek;yıkamak;karıştırmak|{Add some orange juice.}
+
+@ 7|Yazma|Menü ve tarif
+anlat: Bu derste bir kafe menüsü okuyacak, sonra kendi menünü ya da kısa bir tarif yazacaksın.
+tablo: {The Blue Cup Café}|{Food};{Price}|{Vegetable soup};{£4.50}|{Cheese sandwich};{£3.80}|{Fish and chips};{£9.00}|{Chocolate cake};{£3.20}|{Tea or coffee};{£2.00}|{Orange juice};{£2.50}
+oku: The Blue Cup is a small café near the park. = Blue Cup, parkın yakınında küçük bir kafedir.
+oku: It opens at eight and closes at five. = Sekizde açılır, beşte kapanır.
+oku: The soup is different every day. = Çorba her gün farklıdır.
+oku: Children like the chocolate cake very much. = Çocuklar çikolatalı pastayı çok sever.
+oku: The orange juice is always fresh. = Portakal suyu her zaman tazedir.
+soz: price = fiyat
+soz: café = kafe
+soz: different = farklı
+anlat: Fiyat okuma: {£4.50} “four pounds fifty” diye okunur. {£3.00} “three pounds”, {£1} “one pound”dur.
+yanlis: {four pound fifty}|{four pounds fifty}|Birden çok pound için {-s} gelir.
+kultur: {Fish and chips} İngiltereʼnin en tanınmış yemeklerindendir. Kızarmış balık, kalın kesilmiş patatesle yenir. Üstüne çoğunlukla tuz ve sirke konur.
+anlat: Yazma görevi: Kafene bir ad bul, altı şeylik bir menü yaz. Altına dört cümle ekle: nerede, ne zaman açık, en iyi yemeğin ne, tadı nasıl?
+[dene]
+sec|Bir sandviç ve bir çay kaç pound?|{£5.80}|{£5.00};{£6.30};{£3.80}|3.80 + 2.00
+sec|{£9.00} nasıl okunur?|{nine pounds}|{nine pound};{ninety pounds};{nine hundred}|Birden çok: {pounds}
+sirala|“Kafe sekizde açılır.”|{The café opens at eight.}|{open}|{The café} = {it} → {opens}
+yaz|“Fiyat” sözcüğünü İngilizce yaz.|{price}||{pri-ce}
+dinle|{The soup is different every day.}|Çorba her gün farklıdır.|Çorba her gün aynıdır.;Çorba bugün yok.;Her gün çorba içerim.|{Different} farklı demektir.
+[test]
+sec|10 poundun var. Balık ve patates aldın. Ne kadar kaldı?|{£1.00}|{£2.00};{£9.00};{£0.50}|10 - 9 = 1
+sec|Kafe saat altıda açık mı?|hayır, beşte kapanıyor|evet, sekize kadar;evet, bütün gün;hayır, dörtte kapanıyor|{closes at five}
+sirala|“Portakal suyu her zaman tazedir.”|{The orange juice is always fresh.}|{are}|{Always} burada {is} sözcüğünden sonra gelir.
+dinle|{three pounds eighty}|£3.80|£3.18;£8.30;£30.80|{Eighty} seksendir.
+yaz|“Taze” sözcüğünü İngilizce yaz.|{fresh}||{sh} ile biter.
+sec|Vejetaryen bir arkadaşına ne önerirsin?|{the vegetable soup}|{the fish and chips};{the chicken};{the meat}|Sebze çorbasında et yoktur.
+sec|{Fish and chips} yanında çoğunlukla ne konur?|tuz ve sirke|bal ve süt;şeker;tereyağı ve reçel|Kültür kutusunu yeniden oku.
+esle|Eşleştir.|{price}=fiyat;{menu}=menü;{bill}=hesap;{order}=sipariş||Lokanta sözcükleri.
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Ünitenin özetini oku. Sonra buzdolabını açıp gördüklerini İngilizce söyle.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Sayılmaz;{some water, a glass of water}|Var, yok;{There is some ... There isn't any ...}|Ne kadar?;{How much? How many?}|İstemek;{I'd like ... Can I have ...?}|İkram;{Would you like some ...?}|Tat;{It's too salty. It tastes good.}
+anlat: Çeviride “hiç” sözcüğüne dikkat: “Hiç süt var mı?” ve “Hiç süt yok.” ikisinde de {any} gelir. “Biraz” ise olumlu cümlede {some} olur.
+orn: Is there any fruit in the kitchen? = Mutfakta hiç meyve var mı?
+orn: Would you like a cup of tea? = Bir fincan çay ister misin?
+orn: How many sandwiches do we need? = Kaç sandviç gerekiyor?
+orn: My tea is too hot, but it smells wonderful. = Çayım fazla sıcak ama harika kokuyor.
+kultur: İngilizler sütlü siyah çayı çok sever. Öğleden sonra çayla birlikte küçük sandviç, {scone} denen çörek ve pasta yeme geleneğine {afternoon tea} denir.
+soz: scone = çörek (İngiliz usulü)
+kon: Elif: Would you like some Turkish tea, Mrs Hill? = Türk çayı ister misiniz Bayan Hill?
+kon: Mum: Yes, please! Is there any milk? = Evet lütfen! Süt var mı?
+kon: Elif: Milk? In Turkish tea? Oh no! = Süt mü? Türk çayına mı? Yok artık!
+kon: Mum: Sorry! Just sugar, then. = Pardon! O zaman yalnız şeker.
+kon: Elif: Here you are. Be careful, it's very hot. = Buyurun. Dikkat edin, çok sıcak.
+soz: careful = dikkatli
+yanlis: {How much is there eggs?}|{How many eggs are there?}|Yumurta sayılır: {how many} ve {are}.
+anlat: Konuşma görevi: Bir arkadaşına evde ikramda bulun. En az üç kez {Would you like ...?} de, o da bir kez kibarca geri çevirsin.
+[dene]
+sec|“Bir fincan çay ister misin?” hangisidir?|{Would you like a cup of tea?}|{Do you like a cup of tea?};{Are you like a cup tea?};{You want tea cup?}|İkramda {would}.
+sirala|“Kaç sandviç gerekiyor?”|{How many sandwiches do we need?}|{much}|Sandviç sayılır.
+sec|Bayan Hill çaya ne koymak istedi?|süt|limon;bal;tuz|{Is there any milk?}
+yaz|“Şeker” sözcüğünü İngilizce yaz.|{sugar}||{s} harfi burada “ş” gibi duyulur.
+dinle|{Be careful, it's very hot.}|Dikkat et, çok sıcak.|Merak etme, soğuk.;Çok acı, içme.;Acele et, geç kaldık.|{Careful} dikkatli demektir.
+[test]
+sec|Hangi cümle doğrudur?|{There aren't any grapes.}|{There isn't any grapes.};{There aren't some grapes.};{There aren't no grapes.}|Çoğul ve olumsuz.
+sirala|“Mutfakta meyve var mı?”|{Is there any fruit in the kitchen?}|{are}|{Fruit} çoğunlukla sayılmaz.
+dinle|{Would you like some more?}|Biraz daha ister misin?|Bunu sever misin?;Ne kadar istersin?;Hepsi bu mu?|{Some more} biraz daha demektir.
+sec|{No, thank you.} ne zaman söylenir?|ikramı geri çevirirken|ikramı kabul ederken;sipariş verirken;hesap isterken|Kabul ederken {Yes, please} denir.
+yaz|“Ekmek” sözcüğünü İngilizce yaz.|{bread}||{ea} “e” gibi duyulur.
+sec|{Afternoon tea} nedir?|öğleden sonra çay ve atıştırma geleneği|sabah kahvaltısı;akşam yemeği;bir çay markası|Kültür kutusunda anlatıldı.
+sec|Boşluğa ne gelir? {How much ___ the bananas?} (fiyat)|{are}|{is};{do};{many}|{Bananas} çoğuldur.
+esle|Ölçüyü yiyecekle eşleştir.|{a bottle of}={milk};{a bowl of}={soup};{a bar of}={chocolate};{a packet of}={biscuits}||Hangi kapta satılır?
+
+@@
+sec|Boşluğa ne gelir? {How ___ sugar do you want?}|{much}|{many};{any};{some}|Şeker sayılmaz.
+dinle|{I'd like the chicken, please.}|Tavuk istiyorum lütfen.|Tavuğu severim.;Tavuk var mı?;Tavuk istemiyorum.|{I'd like} kibar istektir.
+sirala|“Hesabı alabilir miyiz lütfen?”|{Can we have the bill, please?}|{like}|{Bill} hesap demektir.
+sec|{It's too cold.} ne demektir?|Fazla soğuk.|Biraz soğuk.;Çok güzel soğuk.;Soğuk değil.|{Too} fazla demektir.
+yaz|“Tuz” sözcüğünü İngilizce yaz.|{salt}||{salty} tuzlu demektir.

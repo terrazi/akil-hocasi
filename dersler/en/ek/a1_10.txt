@@ -1,0 +1,234 @@
+@ 1
+tablo: Nerede ne yaparız?|Yer;Ne yaparız?|{library};{We borrow books.}|{post office};{We send letters.}|{bakery};{We buy bread.}|{chemist's};{We buy medicine.}|{cinema};{We watch films.}|{station};{We catch trains.}
+anlat: {Chemist's, baker's, butcher's} sözcüklerinin sonundaki {'s} “dükkânı” anlamı verir: {the baker's (shop)}.
+yanlis: {I buy books at the library.}|{I buy books at the bookshop.}|{Library} kütüphanedir, orada kitap ödünç alınır.
+yanlis: {I go to bank.}|{I go to the bank.}|Şehirdeki yerlerin çoğunda {the} kullanılır. {School, work, bed, home} dışında kalır.
+soz: town hall = belediye binası
+soz: theatre = tiyatro
+soz: hotel = otel
+soz: airport = havaalanı
+soz: market = pazar yeri
+soz: medicine = ilaç|foto/1f48a
+soz: send = göndermek
+soz: catch a train = trene yetişmek, binmek
+orn: The market is in the town centre. = Pazar yeri kent merkezinde.
+orn: I want to send this letter. Where is the post office? = Bu mektubu göndermek istiyorum. Postane nerede?
+orn: There's a new hotel next to the theatre. = Tiyatronun yanında yeni bir otel var.
+orn: The library is open until eight. = Kütüphane sekize kadar açık.
+soz: until = -e kadar
+soz: centre = merkez
+[dene]
+sec|{We buy bread there.} Neresi?|{the bakery}|{the library};{the station};{the post office}|{Baker} fırıncı demektir.
+sirala|“Kütüphane altıya kadar açık.”|{The library is open until six.}|{at}|{Until} -e kadar demektir.
+[test]
+sec|Kitap ödünç almak için nereye gidersin?|{the library}|{the bookshop};{the bakery};{the bank}|{Borrow} ödünç almak demektir.
+dinle|{I want to send this letter.}|Bu mektubu göndermek istiyorum.|Bu mektup kimin?;Mektubu okumak istiyorum.;Postane nerede?|{Send} göndermek demektir.
+sec|Boşluğa ne gelir? {I go to ___ cinema on Saturdays.}|{the}|{a};{an};{by}|Şehirdeki yerlerde {the}.
+
+@ 2
+tablo: {by} mı {on} mu?|Ne ile?;İçindeyken|{by bus};{on the bus}|{by train};{on the train}|{by plane};{on the plane}|{by car};{in the car}|{by taxi};{in a taxi}|{on foot};—
+anlat: İçinde ayakta durabildiğin taşıtlarda {on}, oturmak zorunda olduklarında {in} kullanılır: {on the bus, in the car}.
+yanlis: {I go with bus.}|{I go by bus.}|Türkçedeki “ile” burada {with} değil {by} olur.
+yanlis: {by the bus}|{by bus}|{By} sözcüğünden sonra {the} gelmez.
+yanlis: {by foot}|{on foot}|Yürüyerek için kalıp {on foot}.
+soz: take the bus = otobüse binmek
+soz: get on = binmek
+soz: get off = inmek
+soz: ticket = bilet|foto/1f3ab
+soz: fast = hızlı
+soz: slow = yavaş
+soz: traffic = trafik
+orn: Get on the bus here and get off at the museum. = Otobüse burada bin, müzede in.
+orn: The train is fast, but it's expensive. = Tren hızlı ama pahalı.
+orn: How long does it take? It takes ten minutes. = Ne kadar sürer? On dakika sürer.
+orn: There's a lot of traffic today. = Bugün trafik çok yoğun.
+soz: take = almak; sürmek (zaman)
+soz: how long = ne kadar (süre)
+kon: Yuki: How do you get to school, Tom? = Okula nasıl gidersin Tom?
+kon: Tom: I take the bus. It takes twenty minutes. = Otobüse binerim. Yirmi dakika sürer.
+kon: Yuki: Why don't you go by bike? = Neden bisikletle gitmiyorsun?
+kon: Tom: Because my dog follows me! = Çünkü köpeğim peşimden geliyor!
+soz: follow = izlemek, peşinden gitmek
+[dene]
+sec|Tom okula ne kadar sürede gidiyor?|yirmi dakikada|on dakikada;bir saatte;beş dakikada|{It takes twenty minutes.}
+sec|Otobüsten inmek nasıl söylenir?|{get off}|{get on};{get up};{get to}|{On} bin, {off} in.
+[test]
+sec|Hangisi doğrudur?|{We go to London by train.}|{We go to London with train.};{We go to London by the train.};{We go to London on train by.}|{By} + yalın taşıt
+sirala|“Ne kadar sürer?”|{How long does it take?}|{do}|{It} ile {does}.
+dinle|{Get off at the next stop.}|Sonraki durakta in.|Sonraki durakta bin.;Durak nerede?;Burada in.|{Get off} inmek demektir.
+
+@ 3
+tablo: Yol tarifi|İngilizce;Türkçe|{Go straight on.};Düz git.|{Turn left / right.};Sola, sağa dön.|{Take the second left.};Soldan ikinci sokağa gir.|{Go past the bank.};Bankayı geç.|{Go over the bridge.};Köprüden geç.|{It's on your right.};Sağında.
+anlat: Emir cümlesinde kişi söylenmez, çünkü zaten “sen”e söylüyorsun. Kibar olmak için {please} ya da {Can you ...?} eklenir.
+yanlis: {You go straight on and you turning left.}|{Go straight on and turn left.}|Tarif verirken yalın fiil yeter.
+yanlis: {Turn the left.}|{Turn left.}|{Left} önüne {the} gelmez.
+yanlis: {Don't to run!}|{Don't run!}|{Don't} sözcüğünden sonra {to} gelmez.
+soz: past = geçerek, önünden
+soz: over = üstünden
+soz: traffic lights = trafik ışıkları|foto/1f6a6
+soz: end = son
+soz: zebra crossing = yaya geçidi
+soz: careful = dikkatli
+orn: Go past the school and take the first right. = Okulu geç ve sağdan ilk sokağa gir.
+orn: At the traffic lights, turn right. = Trafik ışıklarında sağa dön.
+orn: The bank is at the end of the street. = Banka sokağın sonunda.
+orn: Be careful! Look left and right. = Dikkatli ol! Sola ve sağa bak.
+kultur: Birleşik Krallıkʼta taşıtlar yolun solundan gider. Bu yüzden karşıya geçerken önce sağa bakılır. Londraʼda birçok yaya geçidinde yere {LOOK RIGHT} yazılmıştır.
+[dene]
+sec|{Take the second left.} ne demektir?|Soldan ikinci sokağa gir.|İki kez sola dön.;Solda iki dakika bekle.;İkinci otobüse bin.|{Second} ikinci demektir.
+sirala|“Trafik ışıklarında sola dön.”|{Turn left at the traffic lights.}|{the left}|{Turn left} + {at} + yer
+[test]
+sec|İngiltereʼde karşıya geçerken neden önce sağa bakılır?|taşıtlar soldan gittiği için|ışıklar sağda olduğu için;yollar dar olduğu için;yağmur yağdığı için|Taşıtlar sana önce sağdan gelir.
+dinle|{Go past the bank.}|Bankayı geç.|Bankaya gir.;Bankada dur.;Banka sağında.|{Past} geçerek demektir.
+sec|Boşluğa ne gelir? {The hotel is at the ___ of the street.}|{end}|{past};{over};{lights}|{At the end of} sonunda demektir.
+
+@ 4
+tablo: Yer anlatan sözler|Söz;Türkçe;Örnek|{between ... and ...};arasında;{between the bank and the park}|{opposite};karşısında;{opposite the school}|{next to};yanında;{next to the hotel}|{near};yakınında;{near the river}|{on the corner of};köşesinde;{on the corner of King Street}|{at the end of};sonunda;{at the end of the road}
+anlat: {Near} ile {next to} aynı değildir: {next to} bitişik, {near} ise yakın demektir, arada başka binalar olabilir.
+yanlis: {opposite of the bank}|{opposite the bank}|{Opposite} sözcüğünden sonra {of} gelmez.
+yanlis: {Is near here a bank?}|{Is there a bank near here?}|Soru {Is there ...?} ile başlar.
+soz: road = yol
+soz: square = meydan
+soz: building = bina
+soz: far from = -den uzak
+soz: a few = birkaç
+orn: The town hall is in the main square. = Belediye binası ana meydanda.
+orn: Our house isn't far from the river. = Evimiz ırmaktan uzak değil.
+orn: There are a few shops on this road. = Bu yolda birkaç dükkân var.
+orn: What's that tall building opposite the park? = Parkın karşısındaki o yüksek bina ne?
+kon: Man: Excuse me, is there a chemist's near here? = Affedersiniz, buraya yakın bir eczane var mı?
+kon: Emma: Yes, there is one on King Street. = Evet, King Streetʼte bir tane var.
+kon: Man: Is it next to the supermarket? = Süpermarketin yanında mı?
+kon: Emma: No, it's opposite the supermarket, between the bank and the bakery. = Hayır, süpermarketin karşısında, bankayla fırının arasında.
+[dene]
+sec|Eczane tam olarak nerede?|bankayla fırının arasında|süpermarketin yanında;meydanda;ırmağın kıyısında|{between the bank and the bakery}
+sec|İki ev bitişik. Hangisi?|{next to}|{near};{opposite};{far from}|{Near} yakın ama bitişik olmayabilir.
+[test]
+sec|Hangisi doğrudur?|{The café is opposite the station.}|{The café is opposite of the station.};{The café opposite is the station of.};{The café is opposite to of the station.}|{Opposite} + yer
+sirala|“Evimiz ırmaktan uzak değil.”|{Our house isn't far from the river.}|{near}|{Far from} -den uzak demektir.
+dinle|{It's in the main square.}|Ana meydanda.|Ana caddede.;Köşede.;Meydandan uzakta.|{Square} meydan demektir.
+
+@ 5
+tablo: Yol sorma ve yanıt|Soru;Yanıt|{How do I get to the station?};{Go straight on.}|{Is it far?};{No, it's five minutes away.}|{Can I walk there?};{Yes, of course.}|{Which bus goes to the museum?};{Number 12.}|{Where do I get off?};{At the third stop.}
+anlat: Tarif bitince anladığını yineleyerek denetle: {So, straight on, then left?} “Yani düz, sonra sola?” Böylece yanlış anladıysan karşındaki düzeltir.
+yanlis: {Where is the station?} (tek başına)|{Excuse me, where is the station, please?}|Yabancıya soruya {Excuse me} ile başla.
+yanlis: {Thanks! – Please.}|{Thanks! – You're welcome.}|Türkçede “rica ederim” yerine {please} denmez.
+soz: lost = kaybolmuş
+soz: map = harita|foto/1f5fa
+soz: which = hangi
+soz: stop = durak
+soz: tourist = turist
+soz: third = üçüncü
+orn: Excuse me, I'm lost. Can you help me? = Affedersiniz, kayboldum. Bana yardım eder misiniz?
+orn: Can you show me on the map? = Haritada gösterebilir misiniz?
+orn: Which bus goes to the airport? = Havaalanına hangi otobüs gider?
+orn: I'm sorry, I'm not from here. = Üzgünüm, buralı değilim.
+soz: show = göstermek
+kon: Tourist: Excuse me. Can you help me? I'm lost. = Affedersiniz. Yardım eder misiniz? Kayboldum.
+kon: Yuki: Of course. Where do you want to go? = Tabii. Nereye gitmek istiyorsunuz?
+kon: Tourist: To Tower Bridge. Is it far? = Tower Bridgeʼe. Uzak mı?
+kon: Yuki: It's thirty minutes on foot. Take bus number 15. = Yürüyerek otuz dakika. 15 numaralı otobüse binin.
+kon: Tourist: Where do I get off? = Nerede ineceğim?
+kon: Yuki: At the Tower of London. You can see the bridge from there. = Londra Kulesiʼnde. Köprüyü oradan görürsünüz.
+[dene]
+sec|Sana yol soruldu ama bilmiyorsun. Ne dersin?|{I'm sorry, I'm not from here.}|{You're welcome.};{I'm lost.};{Go straight on.}|“Üzgünüm, buralı değilim.”
+sirala|“Havaalanına hangi otobüs gider?”|{Which bus goes to the airport?}|{go}|{Which bus} = {it} → {goes}
+[test]
+sec|Turist kaç numaralı otobüse binecek?|15|30;5;50|{Take bus number 15.}
+dinle|{Can you show me on the map?}|Haritada gösterebilir misiniz?|Haritanız var mı?;Harita nerede?;Haritaya bakın.|{Show} göstermek demektir.
+sec|Tarifi doğru anladığını nasıl denetlersin?|{So, straight on, then left?}|{Are you lost?};{What's your name?};{Is it Monday?}|Duyduğunu yinelersin.
+
+@ 6
+anlat: İkinci metin bir kartpostal. Elif Londraʼdan ninesine yazıyor.
+oku: Dear Grandma, = Sevgili nineciğim,
+oku: I'm in the centre of London with my friends. = Arkadaşlarımla Londraʼnın merkezindeyim.
+oku: We are on a red bus, upstairs! = Kırmızı bir otobüsteyiz, üst katta!
+oku: I can see Big Ben and the river. = Big Benʼi ve ırmağı görüyorum.
+oku: The streets are busy, and everybody walks very fast. = Sokaklar kalabalık ve herkes çok hızlı yürüyor.
+oku: It's cold, but the sun is out. = Hava soğuk ama güneş var.
+oku: Tomorrow we go to a museum. It's free! = Yarın bir müzeye gidiyoruz. Ücretsiz!
+oku: See you soon. Love, Elif = Yakında görüşürüz. Sevgiler, Elif
+soz: dear = sevgili
+soz: busy = kalabalık; meşgul
+soz: everybody = herkes
+soz: postcard = kartpostal
+anlat: Yazma görevi: Sen de gezdiğin bir yerden kartpostal yaz: {Dear ..., I'm in ... . I can see ... . It's ... . Love, ...}
+[dene]
+sec|Elif nerede oturuyor?|otobüsün üst katında|müzede;ırmak kıyısında;otelde|{on a red bus, upstairs}
+sec|Hava nasıl?|soğuk ama güneşli|sıcak;yağmurlu;karlı|{It's cold, but the sun is out.}
+[test]
+sec|{Busy streets} ne demektir?|kalabalık sokaklar|meşgul insanlar;boş sokaklar;dar sokaklar|{Busy} yer için “kalabalık” demektir.
+sec|Yarın nereye gidecekler?|müzeye|köprüye;tiyatroya;okula|{Tomorrow we go to a museum.}
+sirala|“Irmağı görebiliyorum.”|{I can see the river.}|{sees}|{Can} + yalın fiil
+
+@ 7|Dinleme|Haritada yürü
+anlat: Kâğıda bir harita çiz: ortada {the square}, dört yanında birer sokak. Dinle, yürü ve yerleri işaretle.
+kon: Mum: You are at the station. Go straight on to the square. = İstasyondasın. Meydana kadar düz git.
+kon: Jack: OK, I'm in the square. = Tamam, meydandayım.
+kon: Mum: Turn right into Bridge Street. = Sağa, Bridge Streetʼe dön.
+kon: Jack: Is there a bakery on the corner? = Köşede bir fırın var mı?
+kon: Mum: Yes. Go past the bakery and take the first left. = Evet. Fırını geç ve soldan ilk sokağa gir.
+kon: Jack: I can see a school and a park. = Bir okul ve bir park görüyorum.
+kon: Mum: The library is between the school and the park. = Kütüphane okulla parkın arasında.
+kon: Jack: I'm here! But it's closed. = Geldim! Ama kapalı.
+kon: Mum: Of course. It's Sunday! = Tabii ki. Bugün pazar!
+soz: into = içine doğru, -e
+tablo: Yolu denetle|Adım;Ne yaptın?|1;{station → square}|2;{turn right: Bridge Street}|3;{go past the bakery}|4;{first left}|5;{between the school and the park}
+yanlis: {Turn right to Bridge Street.}|{Turn right into Bridge Street.}|Bir sokağa girerken {into} kullanılır.
+anlat: Konuşma görevi: Kendi mahallenin haritasını çiz ve bir arkadaşına evden okula yolu İngilizce anlat. O da haritada parmağıyla izlesin.
+[dene]
+sec|Yolculuk nerede başlıyor?|istasyonda|meydanda;okulda;fırında|{You are at the station.}
+sec|Fırın nerede?|köşede|meydanda;parkın yanında;istasyonda|{a bakery on the corner}
+dinle|{Take the first left.}|Soldan ilk sokağa gir.|Soldan üçüncü sokağa gir.;Önce sola bak.;Sola dönme.|{First} ilk demektir.
+sirala|“Fırını geç ve sola dön.”|{Go past the bakery and turn left.}|{goes}|Emir biçimi yalındır.
+yaz|“Köprü” sözcüğünü İngilizce yaz.|{bridge}||{dge} “c” gibi duyulur.
+[test]
+sec|Jack nereye gitmek istiyordu?|kütüphaneye|fırına;okula;parka|{The library is between the school and the park.}
+sec|Kütüphane neden kapalı?|bugün pazar|çok geç oldu;tamir var;yanlış adres|{It's Sunday!}
+dinle|{Turn right into Green Street.}|Sağa, Green Streetʼe dön.|Sola, Green Streetʼe dön.;Green Streetʼi geç.;Green Street sağda bitiyor.|{Right} sağ demektir.
+sirala|“Bir okul ve bir park görüyorum.”|{I can see a school and a park.}|{saw}|{Can see} görebiliyorum demektir.
+sec|Boşluğa ne gelir? {The café is ___ the school and the park.}|{between}|{into};{past};{over}|İki yer ve {and}.
+yaz|“Sağ” sözcüğünü İngilizce yaz.|{right}||{gh} okunmaz.
+sec|{Go straight on to the square.} cümlesinde {to} ne anlatır?|nereye kadar|nereden;neyle;ne zaman|{To the square} meydana demektir.
+esle|Eşleştir.|{first}=birinci;{second}=ikinci;{third}=üçüncü;{last}=sonuncu||Sıra bildiren sözcükler.
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: A1ʼin yarısını bitirdin! Özeti oku, sonra Ara sınav 2ʼye hazırlan.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Neyle?;{by bus, on foot}|Tarif;{Go straight on. Turn left.}|Yapma!;{Don't run!}|Yer;{between, opposite, near, next to}|Yol sorma;{How do I get to ...?}|Süre;{It takes ten minutes.}
+anlat: Türkçede “okulun karşısında” derken yer sözcüğü sondadır. İngilizcede başa gelir: {opposite the school}. Çevirirken önce yer sözcüğünü, sonra yerin adını yaz.
+orn: Our school is between the river and the hospital. = Okulumuz ırmakla hastanenin arasında.
+orn: Don't take a taxi. It's very near. = Taksiye binme. Çok yakın.
+orn: How long does it take by train? = Trenle ne kadar sürer?
+orn: Meet me in front of the cinema at six. = Altıda sinemanın önünde buluşalım.
+soz: meet = buluşmak
+kultur: Londraʼnın ünlü iki katlı otobüslerine {double-decker} denir. Metro ise 1863ʼte açıldı ve dünyanın ilk yeraltı demiryoludur.
+soz: double-decker = iki katlı otobüs
+kon: Tom: Let's meet at the cinema. How do you get there? = Sinemada buluşalım. Oraya nasıl gidiyorsun?
+kon: Elif: I walk. It takes ten minutes. = Yürüyorum. On dakika sürüyor.
+kon: Tom: Is it near your house? = Evine yakın mı?
+kon: Elif: Yes, it's opposite the post office. = Evet, postanenin karşısında.
+kon: Tom: Great! See you at half past five. Don't be late! = Harika! Beş buçukta görüşürüz. Geç kalma!
+yanlis: {It takes me ten minutes for go there.}|{It takes me ten minutes to get there.}|Süreden sonra {to} + fiil gelir.
+anlat: Konuşma görevi: Şehrinden bir yer seç, adını söyleme. Üç ipucu ver: neyin yanında, neyin karşısında, orada ne yapılır. Arkadaşın bulsun.
+[dene]
+sec|“Postanenin karşısında” hangisidir?|{opposite the post office}|{the post office opposite};{opposite of the post office};{behind the post office}|Yer sözcüğü başa gelir.
+sirala|“Trenle ne kadar sürer?”|{How long does it take by train?}|{do}|{How long} ne kadar (süre).
+sec|Elif sinemaya nasıl gidiyor?|yürüyerek|otobüsle;taksiyle;bisikletle|{I walk.}
+yaz|“Sol” sözcüğünü İngilizce yaz.|{left}||{l e f t}
+dinle|{Don't be late!}|Geç kalma!|Geç oldu!;Erken gel!;Geç mi kaldın?|{Late} geç demektir.
+[test]
+sec|“Altıda sinemanın önünde buluşalım.” hangisidir?|{Let's meet in front of the cinema at six.}|{Let's meet in front the cinema on six.};{Let's meeting in front of the cinema.};{Let's meet at six in the cinema front.}|{In front of} ve {at six}.
+sirala|“Taksiye binme, çok yakın.”|{Don't take a taxi, it's very near.}|{doesn't}|Olumsuz emir {Don't} ile kurulur.
+dinle|{It takes fifteen minutes on foot.}|Yürüyerek on beş dakika sürer.|Yürüyerek elli dakika sürer.;Otobüsle on beş dakika sürer.;On beş dakika bekle.|{Fifteen} 15, {fifty} 50.
+sec|{Double-decker} nedir?|iki katlı otobüs|yeraltı treni;köprü;bisiklet yolu|{Double} çift demektir.
+yaz|“Durak” anlamına da gelen “dur” sözcüğünü yaz.|{stop}||{bus stop}
+sec|Boşluğa ne gelir? {She is ___ the bus now.}|{on}|{by};{in to};{with}|Otobüsün içindeyken {on}.
+sec|{How do I get to the hotel?} neyi sorar?|otele nasıl gidileceğini|otelin fiyatını;otelin adını;otelin kaç odası olduğunu|{Get to} varmak, gitmek demektir.
+esle|Zıddıyla eşleştir.|{get on}={get off};{near}={far};{fast}={slow};{left}={right}||Yolda gereken karşıtlar.
+
+@@
+sec|Boşluğa ne gelir? {I always go to school ___ foot.}|{on}|{by};{with};{in}|{On foot} kalıptır.
+dinle|{Go over the bridge and turn right.}|Köprüden geç ve sağa dön.|Köprünün altından geç ve sola dön.;Köprüde dur.;Köprüyü geçme.|{Over} üstünden demektir.
+sirala|“Buraya yakın bir otel var mı?”|{Is there a hotel near here?}|{are}|Soru {Is there} ile başlar.
+sec|{Get off at the third stop.} ne demektir?|Üçüncü durakta in.|Üç durak bekle.;Üçüncü otobüse bin.;Durakta üç kişi var.|{Get off} inmek demektir.
+yaz|“Harita” sözcüğünü İngilizce yaz.|{map}||Üç harflidir.

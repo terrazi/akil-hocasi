@@ -1,0 +1,230 @@
+@ 1
+tablo: {have} ve {go} ile kurulan kalıplar|{have ...};{go ...}|{have breakfast};{go to school}|{have lunch};{go to work}|{have dinner};{go to bed}|{have a shower};{go home}
+anlat: Bu kalıplarda araya {a} ya da {the} girmez: {have breakfast, go to school, go to bed}. Bir istisna vardır: {have a shower}.
+yanlis: {I go to home.}|{I go home.}|{Home} sözcüğünden önce {to} gelmez.
+yanlis: {I have a breakfast.}|{I have breakfast.}|Öğün adlarının önüne {a} gelmez.
+soz: wake up = uyanmak
+soz: have a shower = duş almak
+soz: get dressed = giyinmek
+soz: go home = eve gitmek
+soz: tidy my room = odamı toplamak
+soz: meet my friends = arkadaşlarımla buluşmak
+orn: I wake up at seven, but I get up at half past seven. = Yedide uyanırım ama yedi buçukta kalkarım.
+orn: First I have a shower, then I get dressed. = Önce duş alırım, sonra giyinirim.
+orn: After school I meet my friends. = Okuldan sonra arkadaşlarımla buluşurum.
+orn: I tidy my room on Saturday. = Cumartesi günü odamı toplarım.
+soz: first = önce
+soz: then = sonra
+soz: after = -den sonra
+[dene]
+sec|{Wake up} ile {get up} arasındaki fark nedir?|uyanmak ve yataktan kalkmak|yatmak ve uyumak;yıkanmak ve giyinmek;gitmek ve gelmek|Önce uyanırsın, sonra kalkarsın.
+sirala|“Önce duş alırım.”|{First I have a shower.}|{then}|{First} önce demektir.
+[test]
+sec|Hangisi doğrudur?|{I go home at four.}|{I go to home at four.};{I go the home at four.};{I go at home four.}|{Home} önünde {to} olmaz.
+dinle|{get dressed}|giyinmek|duş almak;uyanmak;eve gitmek|{Dress} giysi, giydirmek demektir.
+sec|Hangi sıra mantıklıdır?|{wake up – get dressed – go to school}|{go to school – wake up – get dressed};{get dressed – wake up – go to school};{go to school – get dressed – wake up}|Önce uyanır, sonra giyinirsin.
+
+@ 2
+tablo: Geniş zaman: ben, sen, biz, onlar|Olumlu;Olumsuz|{I play.};{I don't play.}|{You play.};{You don't play.}|{We play.};{We don't play.}|{They play.};{They don't play.}
+anlat: Türkçede olumsuzluk fiilin içindedir: “oyna-ma-m”. İngilizcede ayrı bir yardımcı gelir: {do not}, kısaca {don't}. Asıl fiil hiç değişmez.
+yanlis: {I am play football.}|{I play football.}|Geniş zamanda {am} kullanılmaz.
+yanlis: {I not like milk.}|{I don't like milk.}|{Not} tek başına yetmez, {don't} gerekir.
+yanlis: {I'm not like milk.}|{I don't like milk.}|{I'm not} yalnız {be} fiili içindir: {I'm not tired.}
+soz: drink = içmek
+soz: eat = yemek
+soz: read = okumak
+soz: listen to music = müzik dinlemek
+soz: work = çalışmak
+soz: speak = konuşmak (dil)
+soz: want = istemek
+orn: We speak Turkish at home. = Evde Türkçe konuşuruz.
+orn: I listen to music in the car. = Arabada müzik dinlerim.
+orn: They don't eat meat. = Et yemezler.
+orn: I don't want an apple. = Elma istemiyorum.
+orn: You work a lot! = Çok çalışıyorsun!
+soz: meat = et
+[dene]
+sec|Hangi cümlede {be} fiili gerekir?|{I ___ tired.}|{I ___ tennis.};{They ___ milk.};{We ___ in Ankara.}|{Tired} fiil değil, sıfattır.
+sec|“Et yemeyiz.” hangisidir?|{We don't eat meat.}|{We aren't eat meat.};{We not eat meat.};{We no eat meat.}|{Don't} + yalın fiil
+[test]
+sirala|“Evde Türkçe konuşuruz.”|{We speak Turkish at home.}|{are}|Yalın fiil yeter.
+dinle|{I don't want an apple.}|Elma istemiyorum.|Bir elma istiyorum.;Elma sevmem.;Elmam yok.|{Want} istemek demektir.
+sec|Boşluğa ne gelir? {I ___ listen to music at night.} (dinlemem)|{don't}|{am not};{not};{no}|Fiilden önce {don't}.
+
+@ 3
+tablo: Saati söylemek|Saat;Uzun yol;Kısa yol|4.00;{four o'clock};{four}|4.10;{ten past four};{four ten}|4.15;{quarter past four};{four fifteen}|4.30;{half past four};{four thirty}|4.40;{twenty to five};{four forty}|4.45;{quarter to five};{four forty-five}
+anlat: İlk yarım saatte {past} ve geçen saatin adı, ikinci yarım saatte {to} ve gelecek saatin adı söylenir. Türkçedeki “geçiyor” ve “var” ile aynı mantıktır.
+yanlis: {It's half to four.}|{It's half past three.}|Buçukta her zaman {past} kullanılır.
+yanlis: {It's four thirty o'clock.}|{It's four thirty.}|{O'clock} yalnız tam saatlerde söylenir.
+soz: midday = öğle (12.00)
+soz: midnight = gece yarısı
+soz: early = erken
+soz: late = geç
+soz: a.m. = öğleden önce
+soz: p.m. = öğleden sonra
+soz: open = açılmak, açık
+soz: close = kapanmak
+orn: It's twenty to eight. We're late! = Sekize yirmi var. Geç kaldık!
+orn: The shop opens at nine and closes at six. = Dükkân dokuzda açılır, altıda kapanır.
+orn: What time do you get up? = Saat kaçta kalkarsın?
+orn: The film is at 7 p.m. = Film akşam yedide.
+kon: Emma: What time is it, Tom? = Saat kaç Tom?
+kon: Tom: It's ten to nine. = Dokuza on var.
+kon: Emma: Oh no! Our lesson is at nine! = Olamaz! Dersimiz dokuzda!
+kon: Tom: Don't worry. The school is five minutes away. = Merak etme. Okul beş dakika uzakta.
+soz: don't worry = merak etme
+[dene]
+dinle|{It's twenty to eight.}|7.40|8.20;8.40;7.20|Sekize yirmi var.
+sec|4.10 nasıl söylenir?|{ten past four}|{ten to four};{four past ten};{half past four}|{Past} geçiyor demektir.
+[test]
+sec|Şu an {It's ten to nine.} Ders dokuzda. Kaç dakika var?|on|dokuz;elli;yirmi|Dokuza on dakika var.
+sirala|“Saat kaçta kalkarsın?”|{What time do you get up?}|{are}|Soruda {do} kullanılır.
+sec|{Midnight} saat kaçtır?|00.00|12.00;06.00;18.00|{Midday} öğle, {midnight} gece yarısı.
+
+@ 4
+tablo: {in, on, at}|{in};{on};{at}|{in the morning};{on Monday};{at seven o'clock}|{in the afternoon};{on Friday evening};{at night}|{in the evening};{on my birthday};{at the weekend}|{in May};{on 14 May};{at lunchtime}
+anlat: Kısa yol: Büyük zaman dilimi için {in}, gün için {on}, saat gibi nokta zaman için {at}. Yalnız {at night} ve {at the weekend} ezberlenir.
+yanlis: {in Monday}|{on Monday}|Gün adlarıyla {on} kullanılır.
+yanlis: {in the night I sleep}|{I sleep at night.}|Gece için kalıp {at night}.
+yanlis: {on monday}|{on Monday}|Gün adları büyük harfle başlar.
+soz: today = bugün
+soz: tomorrow = yarın
+soz: every day = her gün
+soz: week = hafta
+soz: afternoon = öğleden sonra
+soz: lesson = ders
+orn: We have a maths lesson on Tuesday morning. = Salı sabahı matematik dersimiz var.
+orn: What day is it today? It's Thursday. = Bugün günlerden ne? Perşembe.
+orn: I don't go to school at the weekend. = Hafta sonu okula gitmem.
+orn: My birthday is in May. = Doğum günüm mayısta.
+kon: Yuki: Are you free on Saturday? = Cumartesi günü boş musun?
+kon: Elif: In the morning I have a swimming lesson. = Sabah yüzme dersim var.
+kon: Yuki: And in the afternoon? = Ya öğleden sonra?
+kon: Elif: Yes, I'm free at three o'clock. = Evet, saat üçte boşum.
+kon: Yuki: Great! See you on Saturday! = Harika! Cumartesi görüşürüz!
+soz: free = boş, serbest
+[dene]
+sec|Boşluğa ne gelir? {My birthday is ___ May.}|{in}|{on};{at};{the}|Ay adlarıyla {in}.
+sec|Elif cumartesi ne zaman boş?|öğleden sonra üçte|sabah;akşam;bütün gün|{I'm free at three o'clock.}
+[test]
+sec|Hangisi doğrudur?|{on Friday evening}|{in Friday evening};{at Friday evening};{the Friday evening}|Gün adı varsa {on}.
+sirala|“Bugün günlerden ne?”|{What day is it today?}|{time}|{What day} hangi gün demektir.
+dinle|{I have a lesson on Tuesday morning.}|Salı sabahı dersim var.|Perşembe sabahı dersim var.;Salı akşamı dersim var.;Her sabah dersim var.|{Tuesday} salı, {Thursday} perşembedir.
+
+@ 5
+tablo: Soru sormak|Soru sözcüğü;Soru;Yanıt|—;{Do you like tea?};{Yes, I do.}|{What};{What do you eat?};{Toast.}|{Where};{Where do you live?};{In London.}|{When};{When do you study?};{In the evening.}|{How};{How do you go to school?};{By bus.}
+anlat: Sıra hep aynıdır: soru sözcüğü + {do} + kişi + yalın fiil. {Do} Türkçeye çevrilmez, yalnız soru işareti gibi çalışır.
+tablo: Ne kadar sık?|Sözcük;Türkçe;Yaklaşık|{always};her zaman;% 100|{usually};genellikle;% 80|{often};sık sık;% 60|{sometimes};bazen;% 40|{never};hiçbir zaman;% 0
+yanlis: {Where you live?}|{Where do you live?}|Soruda {do} unutulmaz.
+yanlis: {I don't never watch TV.}|{I never watch TV.}|{Never} zaten olumsuzdur.
+yanlis: {I am always late get up.}|{I always get up late.}|Sıklık sözcüğü fiilden önce, {be} fiilinden sonra gelir: {I'm always late.}
+soz: often = sık sık
+soz: when = ne zaman
+soz: why = neden
+soz: because = çünkü
+orn: How often do you brush your teeth? = Dişlerini ne sıklıkta fırçalarsın?
+orn: Twice a day. = Günde iki kez.
+orn: I'm never late for school. = Okula hiç geç kalmam.
+orn: We often eat fish on Friday. = Cuma günleri sık sık balık yeriz.
+soz: once = bir kez
+soz: twice = iki kez
+[dene]
+sec|{Where do you live?} sorusunun yanıtı hangisidir?|{In London.}|{At eight o'clock.};{Yes, I do.};{By bus.}|Yer soruldu.
+sirala|“Okula nasıl gidersin?”|{How do you go to school?}|{are}|{How} + {do} + kişi + fiil
+[test]
+sec|{Twice a day} ne demektir?|günde iki kez|iki günde bir;ikinci gün;her gün|{Once} bir kez, {twice} iki kez.
+sec|Hangisi doğrudur?|{I'm always late.}|{I always am late.};{Always I'm late do.};{I do always late.}|{Be} fiilinden sonra gelir.
+dinle|{When do you study?}|Ne zaman ders çalışırsın?|Nerede ders çalışırsın?;Neden ders çalışırsın?;Ders çalışır mısın?|{When} ne zaman demektir.
+
+@ 6
+anlat: İkinci metin bir anket. Yuki sınıfına “Sabahları ne yaparsınız?” diye sordu.
+oku: My class has twenty-five students. = Sınıfımda yirmi beş öğrenci var.
+oku: Twenty students always have breakfast. = Yirmi öğrenci her zaman kahvaltı eder.
+oku: Three students sometimes have breakfast, and two students never have breakfast. = Üç öğrenci bazen kahvaltı eder, iki öğrenci hiç etmez.
+oku: Fourteen students walk to school, and nine go by bus. = On dört öğrenci okula yürür, dokuzu otobüsle gider.
+oku: Two students go by bike. = İki öğrenci bisikletle gider.
+oku: And the teacher? She runs to school every morning! = Peki öğretmen? O her sabah okula koşar!
+soz: by bike = bisikletle
+soz: survey = anket
+anlat: Yazma görevi: Beş kişiye {Do you ...?} ile bir soru sor ve sonucu yaz: {Three students ... . Two students ... .}
+[dene]
+sec|Kaç öğrenci hiç kahvaltı etmiyor?|iki|üç;yirmi;dokuz|{two students never have breakfast}
+sec|En çok öğrenci okula nasıl gidiyor?|yürüyerek|otobüsle;bisikletle;arabayla|{Fourteen students walk to school.}
+[test]
+sec|Öğretmen okula nasıl geliyor?|koşarak|arabayla;yürüyerek;bisikletle|{She runs to school every morning!}
+sec|Otobüsle kaç öğrenci geliyor?|dokuz|on dört;iki;yirmi|{nine go by bus}
+sirala|“İki öğrenci bisikletle gider.”|{Two students go by bike.}|{goes}|Çoğulda {go}.
+
+@ 7|Yazma|Haftalık programım
+anlat: Bu derste bir haftalık program okuyacak, sonra kendi programını yazacaksın.
+tablo: Elifʼin haftası|Gün;Ne yapar?|{Monday};{I have a piano lesson.}|{Tuesday};{I go to the library.}|{Wednesday};{I play tennis with Yuki.}|{Thursday};{I do my homework.}|{Friday};{I watch a film with my family.}|{Saturday};{I have a swimming lesson.}|{Sunday};{I call my grandparents.}
+oku: I'm usually very busy, but I like my week. = Genellikle çok meşgulüm ama haftamı severim.
+oku: On Monday I have a piano lesson at five o'clock. = Pazartesi günü saat beşte piyano dersim var.
+oku: On Wednesday I play tennis with Yuki. She always wins! = Çarşamba günü Yukiʼyle tenis oynarım. Hep o kazanır!
+oku: On Friday evening we watch a film and eat popcorn. = Cuma akşamı film izler, patlamış mısır yeriz.
+oku: On Sunday I call my grandparents in Trabzon. = Pazar günü Trabzonʼdaki ninemi ve dedemi ararım.
+soz: busy = meşgul
+soz: win = kazanmak
+soz: call = aramak (telefonla)
+soz: film = film
+anlat: Yazarken gün cümlenin başına da sonuna da gelebilir: {On Monday I swim.} ya da {I swim on Monday.} İkisi de doğrudur.
+yanlis: {Monday I have piano lesson.}|{On Monday I have a piano lesson.}|{On} ve {a} unutulmamalı.
+anlat: Yazma görevi: Yedi gün için birer cümle yaz. En az üç cümlede saat, iki cümlede sıklık sözcüğü kullan. Sonra en sevdiğin günü ekle: {My favourite day is ... because ...}
+[dene]
+sec|Elif salı günü nereye gidiyor?|kütüphaneye|yüzmeye;sinemaya;Trabzonʼa|{I go to the library.}
+sirala|“Pazar günü ninemi ararım.”|{On Sunday I call my grandmother.}|{in}|Günlerden önce {on}.
+sec|Tenis maçını hep kim kazanıyor?|Yuki|Elif;Tom;öğretmen|{She always wins!}
+yaz|“Hafta” sözcüğünü İngilizce yaz.|{week}||İki {e} vardır.
+dinle|{I'm very busy on Thursday.}|Perşembe günü çok meşgulüm.|Salı günü çok meşgulüm.;Perşembe günü boşum.;Perşembe günü çok yorgunum.|{Busy} meşgul demektir.
+[test]
+sec|Elif piyano dersine ne zaman gidiyor?|pazartesi beşte|cuma akşamı;çarşamba sabahı;pazar beşte|{On Monday ... at five o'clock}
+sec|Hangi cümle doğrudur?|{My favourite day is Friday because I watch a film.}|{My favourite day Friday because film.};{Favourite my day is Friday.};{My favourite day are Friday.}|{Because} çünkü demektir.
+sirala|“Cuma günü film izleriz.”|{We watch a film on Friday.}|{at}|Gün sona da gelebilir.
+dinle|{On Saturday I have a swimming lesson.}|Cumartesi günü yüzme dersim var.|Pazar günü yüzme dersim var.;Cumartesi günü tenis oynarım.;Cumartesi günü boşum.|{Saturday} cumartesidir.
+yaz|“Çünkü” sözcüğünü İngilizce yaz.|{because}||{be} + {cause}
+sec|Boşluğa ne gelir? {___ do you like Sunday? Because I sleep late.}|{Why}|{When};{Where};{What}|Yanıt {because} ile başlıyor.
+sec|{I call my grandparents.} ne demektir?|Ninemi ve dedemi ararım.|Ninem ve dedem gelir.;Nineme ve dedeme giderim.;Ninem ve dedem beni arar.|{Call} telefonla aramak demektir.
+esle|Eşleştir.|{why}=neden;{when}=ne zaman;{where}=nerede;{how}=nasıl||Dört soru sözcüğü.
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Ünitenin özetini oku. Her satırı kendi gününden bir cümleyle söyle.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Geniş zaman;{I play, I don't play}|Soru;{Do you play? Yes, I do.}|Saat;{half past six, quarter to seven}|Zaman ilgeçleri;{on Monday, at six, in the morning}|Sıklık;{always, usually, often, never}
+anlat: Türkçede “giderim” derken kişi ekin içindedir, bu yüzden “ben” demesen de olur. İngilizcede {I} her zaman söylenir: {I go.} Çeviriden sonra her cümlede kişi var mı diye bak.
+orn: We usually have dinner at seven. = Akşam yemeğini genellikle yedide yeriz.
+orn: I read a book before bed. = Yatmadan önce kitap okurum.
+orn: Do they live near the school? = Okula yakın mı oturuyorlar?
+orn: My parents never drink coffee at night. = Annem babam geceleri hiç kahve içmez.
+soz: before = -den önce
+kultur: İngiliz okullarında dersler çoğunlukla dokuza doğru başlar ve üç ile dört arasında biter. Birçok okulda üniforma giyilir. Öğle yemeği ya okulda yenir ya da evden getirilir, eve gidilmez.
+soz: uniform = üniforma
+kon: Grandpa: What do you do after school, Lucy? = Okuldan sonra ne yaparsın Lucy?
+kon: Lucy: I have a snack, and then I play with my brothers. = Atıştırırım, sonra ağabeylerimle oynarım.
+kon: Grandpa: Do you do your homework? = Ödevini yapar mısın?
+kon: Lucy: Sometimes ... = Bazen...
+kon: Grandpa: Sometimes? = Bazen mi?
+kon: Lucy: OK, OK! Always! = Tamam, tamam! Her zaman!
+soz: snack = atıştırmalık
+yanlis: {Go to school at eight.} (kendinden söz ederken)|{I go to school at eight.}|Kişi söylenmezse emir cümlesi olur: “Okula git!”
+anlat: Konuşma görevi: Bir arkadaşınla sırayla beş soru sorun: {What time ...?, Where ...?, How often ...?} Yanıtları not al.
+[dene]
+sirala|“Geceleri hiç kahve içmem.”|{I never drink coffee at night.}|{don't}|{Never} tek başına olumsuzdur.
+sec|“Okula yakın mı oturuyorlar?” hangisidir?|{Do they live near the school?}|{Are they live near the school?};{They do live near the school?};{Live they near the school?}|{Do} + kişi + fiil
+sec|{Go to school!} ne demektir?|Okula git!|Okula giderim.;Okula gidelim.;Okuldayım.|Kişi yoksa emirdir.
+yaz|“Yatmadan önce” derken kullanılan “önce” sözcüğünü yaz.|{before}||{before bed}
+dinle|{We have dinner at half past seven.}|Akşam yemeğini yedi buçukta yeriz.|Akşam yemeğini altı buçukta yeriz.;Öğle yemeğini yedide yeriz.;Yedide kalkarız.|{Half past seven} 7.30ʼdur.
+[test]
+sec|{Do your parents work?} sorusuna “Evet” yanıtı hangisidir?|{Yes, they do.}|{Yes, they are.};{Yes, we do.};{Yes, I do.}|{Your parents} = {they}
+sirala|“Kahvaltıdan önce duş alırım.”|{I have a shower before breakfast.}|{after}|{Before} önce demektir.
+dinle|{How often do you play tennis?}|Ne sıklıkta tenis oynarsın?|Tenisi sever misin?;Tenis dersin ne zaman?;Nerede tenis oynarsın?|{How often} ne sıklıkta demektir.
+sec|Boşluğa ne gelir? {I get up late ___ the weekend.}|{at}|{in};{on};{to}|{At the weekend} kalıptır.
+yaz|“Sabah” sözcüğünü İngilizce yaz.|{morning}||{Good morning!}
+sec|Lucy okuldan sonra önce ne yapıyor?|bir şeyler atıştırıyor|ödev yapıyor;uyuyor;yüzüyor|{I have a snack, and then ...}
+sec|Hangi cümlede yanlış var?|{I am go to bed at ten.}|{I go to bed at ten.};{I'm in bed at ten.};{I don't go to bed at ten.}|{Am} ve {go} yan yana gelmez.
+esle|Zıddıyla eşleştir.|{always}={never};{early}={late};{before}={after};{open}={close}||Zaman sözcüklerini çift çift öğren.
+
+@@
+dinle|{It's ten past six.}|6.10|5.50;10.06;6.50|{Past} geçiyor demektir.
+sec|“Hafta sonu okula gitmem.” hangisidir?|{I don't go to school at the weekend.}|{I'm not go to school at the weekend.};{I don't go to school in the weekend.};{I not go to school on weekend.}|{Don't} ve {at the weekend}.
+sirala|“Nerede oturuyorsun?”|{Where do you live?}|{are}|Soru sözcüğü + {do} + kişi + fiil
+sec|{Twice a week} hangisidir?|haftada iki kez|iki haftada bir;ikinci hafta;her hafta sonu|{Twice} iki kez demektir.
+yaz|“Bugün” sözcüğünü İngilizce yaz.|{today}||{to} + {day}
