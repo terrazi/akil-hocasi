@@ -1,0 +1,194 @@
+# ünite|C2|4|{საზომი და სუნთქვა}|Ölçü ve soluk
+
+@ 1|Dil Bilgisi|Dizeyi ölçmek: hece ve durak
+anlat: Gürcü şiiri heceyi sayar, ama yalnız toplamı değil, öbekleri sayar. Aynı on altı hece, iki ayrı yürüyüş:
+soz: მაღალი შაირი = yüksek şairi (4+4+4+4)
+soz: დაბალი შაირი = alçak şairi (5+3+5+3)
+soz: ბესიკური = Besiki ölçüsü (5+4+5)
+soz: ცეზურა = durak
+anlat: Aşağıdaki üç dize bu ders için kuruldu. Parmağınla say:
+orn: ქარი მღერის, ხე უსმენს და ღამე მიდის ნელა-ნელა. = Rüzgâr söyler, ağaç dinler ve gece ağır ağır gider. (4+4+4+4)
+orn: ქარი დაბრუნდა მთებიდან, ხემ გაიღვიძა დილამდე. = Rüzgâr dağlardan döndü, ağaç sabahtan önce uyandı. (5+3+5+3)
+orn: თოვლი მოვიდა, ქალაქს სძინავს, ღამე ანთია. = Kar geldi, kent uyuyor, gece yanıyor. (5+4+5)
+anlat: Duy: Yüksek şairi at gibi koşar (hep dört). Alçak şairi topallar gibi salınır (beş–üç). Besiki ölçüsü ortada bir kez soluk keser (beş–dört–beş).
+anlat: Rustaveli iki şairiyi dönüşümlü kullanır: Hız yüksekte, düşünce alçakta. Ölçü, duygunun nabzıdır.
+soz: ნაბიჯი = adım
+[dene]
+sec|{მაღალი შაირი} hangi öbeklerden oluşur?|4+4+4+4|5+3+5+3;5+4+5;8+6|Eşit adımlar.
+sec|5+4+5 ölçüsü kimin adını taşır?|{ბესიკი}|{რუსთაველი};{ვაჟა};{ილია}|{ბესიკური}
+dinle|{თოვლი მოვიდა, ქალაქს სძინავს, ღამე ანთია.}|Kar geldi, kent uyuyor, gece yanıyor.|Kar durdu, kent uyandı.;Gece kar yanar mı?;Kente gece gelindi.|On dört hece.
+[test]
+sec|{„ქარი მღერის“} kaç hecedir?|{ოთხი}|{სამი};{ხუთი};{ექვსი}|{ქა-რი-მღე-რის}
+sec|Beş–üç dizisi neden “salınır”? (çıkarım)|{გრძელი და მოკლე ნაბიჯი ენაცვლება ერთმანეთს}|{ყველა ნაბიჯი თანაბარია};{რითმა არ აქვს};{სიტყვები უცხოა}|Uzun ve kısa adım nöbetleşir.
+sirala|“Her ölçünün kendi nabzı vardır.”|{ყველა საზომს თავისი მაჯისცემა აქვს.}|{საზომი}|Sahip olan {-ს}
+sec|Rustaveli hızlı sahnede hangisini yeğleyebilir?|{მაღალ შაირს}|{თავისუფალ ლექსს};{პროზას};{ბესიკურს}|Koşan ölçü.
+esle|Eşleştir.|{ცეზურა}=durak;{ნაბიჯი}=adım;{საზომი}=ölçü;{მაჯისცემა}=nabız||Ölçü bilgisi.
+
+@ 2|Dil Bilgisi|Sesin anlamı ve ölçüyü kırmak
+anlat: Ses taklit etmez, çağrıştırır. {შ, ჩ, ს} fısıldar; {რ, გ, ღ} yuvarlanır; {ლ, მ, ნ} süzülür. Aynı düşünce iki ses giysisiyle:
+orn: ჩუმად ჩადის შუქი შუშაში. = Işık sessizce camın içine iniyor. (fısıltı)
+orn: ღრუბლებს გრგვინვა მოაგორებს. = Gök gürültüsü bulutları yuvarlayıp getiriyor. (yuvarlanma)
+soz: ალიტერაცია = ses yinelemesi
+soz: გრგვინვა = gök gürlemesi
+soz: შუშა = cam
+anlat: Ölçüyü kırmak: Beklenen hece gelmezse kulak tökezler; şair tam oraya en önemli sözcüğü koyar. (1. ünitede Ladoʼnun yavaşlattığı kalıp sözü anımsa.)
+anlat: Serbest koşuk ({ვერლიბრი}) ölçüsüzlük değil, her dizede yeni ölçü kurmaktır. Gürcü şiirine 1910ʼlarda girdi. Tehlikesi: ölçüyü atan şair, onun yaptığı işi başka bir şeyle yapmak zorundadır: imge, yineleme, dize sonu.
+soz: ვერლიბრი = serbest koşuk
+orn: თავისუფალი ლექსი თავისუფალი არ არის. ის ყოველ ჯერზე ახალ კანონს წერს. = Serbest şiir serbest değildir. Her seferinde yeni bir yasa yazar.
+[dene]
+sec|{შ, ჩ, ს} sesleri hangi duyguya yakındır?|{ჩურჩულს}|{ყვირილს};{ჭექას};{სიცილს}|Fısıltı.
+sec|“Serbest koşuk” hangisidir?|{ვერლიბრი}|{შაირი};{ცეზურა};{ოდა}|Her dizede yeni yasa.
+dinle|{ის ყოველ ჯერზე ახალ კანონს წერს.}|Her seferinde yeni bir yasa yazar.|Yasalar her zaman aynıdır.;Yeni yasayı kimse okumadı.;Her sefer yasa çiğner.|Serbest şiir.
+[test]
+sec|Şair beklenen ölçüyü kırdığı yere ne koyar?|{ყველაზე მნიშვნელოვან სიტყვას}|{თავის სახელს};{შემთხვევით სიტყვას};{სქოლიოს}|En önemli sözcüğü.
+sec|Ölçüyü atan şair neden daha az değil daha çok çalışır? (çıkarım)|{დაკარგულ წესრიგს სხვა საშუალებით ქმნის}|{ლექსი უფრო გრძელია};{რითმას ვერ პოულობს};{მკითხველი არ ჰყავს}|Yiten düzeni başka araçla kurar.
+sirala|“Işık camın içine sessizce iniyor.”|{შუქი შუშაში ჩუმად ჩადის.}|{შუქმა}|1. dizi: yapan yalın.
+sec|“Ses taklit etmez, çağrıştırır” uyarısı neyi önler?|{ყოველ ბგერას მუდმივი აზრის მიწერას}|{ლექსის წაკითხვას};{რითმის ძებნას};{სიჩუმეს}|Her sese değişmez anlam yüklemeyi.
+esle|Eşleştir.|{ალიტერაცია}=ses yinelemesi;{შუშა}=cam;{გრგვინვა}=gök gürlemesi;{ვერლიბრი}=serbest koşuk||Ses kutusu.
+
+@ 3|Sözcük|Ses, renk, gece
+resim: foto/1f3b5
+soz: ბგერა = ses (dil, müzik)
+soz: ჩრდილი = gölge
+soz: შუქი = ışık
+soz: ბინდი = alacakaranlık
+soz: განთიადი = şafak
+soz: ლურჯი = koyu mavi
+soz: ცისფერი = açık mavi
+soz: იასამნისფერი = leylak rengi
+soz: მკრთალი = solgun
+soz: ჟღერს = tınlıyor
+soz: მღელვარება = coşku, çalkantı
+soz: სევდა = hüzün
+anlat: Gürcüce maviyi ikiye böler: {ლურჯი} (derin, gece mavisi) ve {ცისფერი} (gök rengi). Türkçedeki “lacivert – mavi” gibi. Şair için bu iki ayrı duygudur: biri ağırlık, öteki uçuş.
+anlat: Gecenin merdiveni: {ბინდი} (alacakaranlık) → {ღამე} (gece) → {შუაღამე} (gece yarısı) → {განთიადი} (şafak). Simgeci şiir en çok iki uçta yaşar: ne gece ne gündüz.
+anlat: {სევდა} Türkçedeki “sevda” ile aynı yolcudan gelir (Arapça “kara” kökü): Türkçede aşka, Gürcücede hüzne yerleşmiş. Aynı bavul, iki ev.
+orn: სევდა ჩუმად ჟღერს. = Hüzün sessizce tınlar.
+[dene]
+sec|Gece mavisi hangisidir?|{ლურჯი}|{ცისფერი};{იასამნისფერი};{მკრთალი}|Koyu.
+sec|{სევდა} Gürcücede ne demektir?|hüzün|sevgi;öfke;uyku|Türkçedeki akrabasından ayrıldı.
+dinle|{სევდა ჩუმად ჟღერს.}|Hüzün sessizce tınlar.|Hüzün geçti.;Sevda şarkı ister.;Sessizlik üzücüdür.|{ჟღერს}
+[test]
+sec|{ბინდი} ile {განთიადი} ortak yanı nedir?|{ღამისა და დღის საზღვარზე დგანან}|{ორივე შუადღეა};{ორივე ფერია};{ორივე ქარია}|Eşikteki saatler.
+sec|{სევდა} ile “sevda” neden “aynı bavul, iki ev”dir? (çıkarım)|{ერთი სიტყვა ორ ენაში სხვადასხვა აზრით დასახლდა}|{ორივე ქართულია};{ორივე ახალია};{არც ერთი არ იხმარება}|Bir sözcük, iki dile ayrı anlamla yerleşti.
+sirala|“Şafakta leylak rengi bir ışık yandı.”|{განთიადზე იასამნისფერი შუქი აინთო.}|{შუქმა}|Geçişsiz: yalın.
+sec|Simgeci şiir eşik saatlerini neden sever? (çıkarım)|{საგნები მაშინ ზუსტ სახეს კარგავენ}|{მაშინ ყველას სძინავს};{მაშინ თოვს};{მაშინ წიგნი იაფია}|Nesneler kesin biçimini yitirir.
+esle|Eşleştir.|{ბინდი}=alacakaranlık;{განთიადი}=şafak;{მკრთალი}=solgun;{მღელვარება}=coşku||Gecenin sözcükleri.
+
+@ 4|Konuşma|Şiir çözümleme semineri
+resim: kesif/ok-muzik
+soz: დაუკარით = vurun, çalın
+soz: ყური დაუგდე = kulak ver
+soz: ზედმეტი = fazla
+anlat: Öğretmen, bu ders için kurulmuş 5+4+5ʼlik dizeyi bozuyor; öğrenciler neyin değiştiğini duymaya çalışıyor.
+kon: მასწავლებელი: პირველი ვარიანტი: „თოვლი მოვიდა, ქალაქს სძინავს, ღამე ანთია.“ = Birinci sürüm: “Kar geldi, kent uyuyor, gece yanıyor.”
+kon: მასწავლებელი: მეორე: „თოვლი მოვიდა, მთელ ქალაქს სძინავს, ღამე ანთია.“ = İkinci: “Kar geldi, bütün kent uyuyor, gece yanıyor.”
+kon: გიორგი: აზრი იგივეა. ერთი სიტყვა დაემატა. = Anlam aynı. Bir sözcük eklendi.
+kon: სალომე: მე სუნთქვა აღარ მეყო. = Benim soluğum yetmedi.
+kon: მასწავლებელი: სად? = Nerede?
+kon: სალომე: შუაში. იქ ადრე პატარა ხიდი იყო. ახლა ხიდი გრძელია. = Ortada. Orada önceden küçük bir köprü vardı. Şimdi köprü uzun.
+kon: გიორგი: დავთვალოთ. ხუთი, ხუთი, ხუთი. აჰა, აღარ კოჭლობს! = Sayalım. Beş, beş, beş. Aha, artık topallamıyor!
+kon: მასწავლებელი: და ეს კარგია თუ ცუდი? = Peki bu iyi mi kötü mü?
+kon: გიორგი: თოვლისთვის ... ცუდი. თოვლმა უნდა იკოჭლოს. ის ჩუმად მოდის. = Kar için ... kötü. Kar topallamalı. Sessizce gelir.
+kon: სალომე: პირველი ვარიანტი ჩემთვის უფრო ცივია. = Birinci sürüm bana daha soğuk geliyor.
+kon: მასწავლებელი: აი, ახლა აზრი აღარ არის იგივე. = İşte, şimdi anlam artık aynı değil.
+soz: კოჭლობს = topallıyor
+soz: მეყო = bana yetti
+anlat: Yöntem: Bir dizeyi anlamak için onu boz. Tek sözcük ekle, çıkar, yer değiştir; kulağının nerede itiraz ettiğini söyle.
+anlat: Giorgi saymayla, Salome solukla aynı yere varır. Çözümlemede iki yol da kanıttır: biri ölçülebilir, öteki yaşanır.
+anlat: Şimdi sen konuş: Sevdiğin bir dizeyi (ya da türkü sözünü) iki kez oku: aslı ve bir sözcüğü değiştirilmiş biçimi. Neyin değiştiğini önce solukla, sonra sayıyla anlat.
+[dene]
+sec|İkinci sürümün ölçüsü nedir?|5+5+5|5+4+5;4+4+4;5+3+5|{„ხუთი, ხუთი, ხუთი“}
+sec|Salome değişikliği nasıl duydu?|{სუნთქვით}|{რუკით};{ლექსიკონით};{ფერით}|Soluğu yetmedi.
+dinle|{თოვლმა უნდა იკოჭლოს.}|Kar topallamalı.|Kar yağmamalı.;Karda düşmemeliyiz.;Kar hızlı yağmalı.|Giorgi.
+[test]
+sec|Dizeyi bozmak neden iyi bir çözümleme yoludur? (çıkarım)|{ცვლილება აჩვენებს, რას აკეთებდა თითოეული სიტყვა}|{ლექსი უკეთესი ხდება};{ავტორს სცემს პასუხს};{დრო სწრაფად გადის}|Her sözcüğün işini gösterir.
+sec|“Anlam artık aynı değil” sonucu ne üzerinedir?|{საზომი აზრის ნაწილია}|{საზომი ზედმეტია};{აზრი არ არსებობს};{სიტყვა ცუდია}|Ölçü anlamın parçasıdır.
+sirala|“Öğrenci eski dizeyi yavaşça okudu.”|{სტუდენტმა ძველი სტრიქონი ნელა წაიკითხა.}|{სტრიქონს}|2. dizi: nesne yalın.
+sec|Sayı ile soluk nasıl çalışıyor?|{ორივე ერთსა და იმავე ადგილს პოულობს}|{ერთი მეორეს გამორიცხავს};{ორივე ცდება};{მხოლოდ რიცხვია სწორი}|İkisi aynı yeri bulur.
+esle|Eşleştir.|{სუნთქვა}=soluk;{კოჭლობს}=topallıyor;{ვარიანტი}=sürüm;{სტრიქონი}=dize||Seminer.
+
+@ 5|Okuma|{საათოსტატი და პოეტი}
+resim: foto/1f570
+soz: საათოსტატი = saat ustası
+soz: კბილანა = dişli
+soz: გაცვეთილი = aşınmış
+soz: აჰყვნენ = uydular, eşlik ettiler
+soz: საფეხური = basamak
+soz: თხოვნა = rica
+anlat: Bu öykü bu ders için yazıldı; kişiler düşseldir. İki ritmi izle: saatinki ve belleğinki. Sayıları yüksek sesle oku.
+oku: საათოსტატ იოსებთან პოეტი მივიდა და კედლის საათი მიიტანა. = Saat ustası İosebʼe bir şair gitti ve bir duvar saati götürdü.
+oku: „კოჭლობს,“ თქვა მან. „ხან ხუთჯერ აკაკუნებს, ხან ოთხჯერ.“ = “Topallıyor,” dedi. “Kimi beş kez tıklıyor, kimi dört kez.”
+oku: იოსებმა ყური მიადო: ხუთი, ოთხი, ხუთი. სიჩუმე. = İoseb kulağını dayadı: beş, dört, beş. Sessizlik.
+oku: „სამი დღე მჭირდება,“ უთხრა. = “Bana üç gün gerek,” dedi.
+oku: პირველ ღამეს საათი გახსნა. ერთი კბილანა გაცვეთილი იყო. = İlk gece saati açtı. Bir dişli aşınmıştı.
+oku: მეორე ღამეს ვეღარ დაიძინა: ხუთი, ოთხი, ხუთი. თითები თავისით აჰყვნენ. = İkinci gece uyuyamadı: beş, dört, beş. Parmakları kendiliğinden uydu.
+oku: ორი წელი იყო, რაც მის სახლში სიჩუმე იდგა. = Evinde iki yıldır sessizlik vardı.
+oku: უცებ გაახსენდა: ელისო კიბეზე ასე ამოდიოდა. ხუთი საფეხური, ოთხი, ხუთი. = Birden aklına geldi: Eliso merdiveni böyle çıkardı. Beş basamak, dört, beş.
+oku: მესამე დღეს პოეტი დაბრუნდა. „გაასწორეთ?“ = Üçüncü gün şair döndü. “Düzelttiniz mi?”
+oku: „საათი ჯანმრთელია,“ თქვა იოსებმა. „კოჭლობა მისი ხმაა.“ = “Saat sağlam,” dedi İoseb. “Topallık onun sesi.”
+oku: პოეტმა გაიღიმა: „მე თოთხმეტმარცვლიან ლექსს ვწერ და ვერ ვამთავრებ.“ = Şair gülümsedi: “On dört heceli bir şiir yazıyorum ve bitiremiyorum.”
+oku: „მაშ, რატომ გინდოდათ გასწორება?“ „მეშინოდა, რომ ლექსს საათი წერდა და არა მე.“ = “O hâlde neden düzelttirmek istediniz?” “Şiiri ben değil, saat yazıyor diye korkuyordum.”
+oku: იოსებმა საათი გაუწოდა, მერე ხელი ისევ დაიბრუნა. = İoseb saati uzattı, sonra elini yine geri çekti.
+oku: „ერთი თხოვნა მაქვს. როცა დაამთავრებთ, ხმამაღლა წამიკითხეთ. კიბეზე.“ = “Bir ricam var. Bitirdiğinizde bana yüksek sesle okuyun. Merdivende.”
+oku: გაზაფხულზე ქუჩაში ხალხი ჩერდებოდა: ვიღაც ცარიელ კიბეზე ლექსს კითხულობდა, საფეხურ-საფეხურ. = İlkbaharda sokakta insanlar duruyordu: Biri boş merdivende şiir okuyordu, basamak basamak.
+oku: ხუთი. ოთხი. ხუთი. ზედა სართულზე კარი ღია იყო. = Beş. Dört. Beş. Üst katta kapı açıktı.
+soz: ამოდიოდა = (yukarı, bize doğru) çıkardı
+soz: ჯანმრთელი = sağlıklı, sağlam
+soz: სართული = kat
+anlat: Aynı dizi (5–4–5) dört kez geçer: bozukluk, uykusuzluk, ayak sesi, şiir. Her geçişte anlamı büyür; sonunda okur da merdiveni duyar.
+orn: კოჭლობა მისი ხმაა. = Topallık onun sesidir.
+anlat: Elisoʼnun neden gelmediği söylenmez. “Evinde iki yıldır sessizlik vardı” ve “açık kapı” yeter. (C1, 12. ünite: Eksiltmek saklamak değildir.)
+anlat: Şimdi sen yaz: Yirmi–yirmi beş cümle: Bir ritmin (adım, damla, dikiş makinesi, tren) bir anıyı geri getirdiği öykü. Ritmi sayıyla ver ve en az üç kez, her seferinde başka bir şeyin sesi olarak yinele.
+[dene]
+sec|Saat hangi sırayla tıklıyor?|{ხუთი, ოთხი, ხუთი}|{ოთხი, ოთხი, ოთხი};{ხუთი, სამი, ხუთი};{ერთი, ორი, სამი}|Besiki ölçüsü!
+sec|İoseb neyi düzeltmiyor?|{კოჭლობას}|{კარს};{კიბეს};{ლექსს}|Çünkü ses odur.
+dinle|{ხმამაღლა წამიკითხეთ.}|Bana yüksek sesle okuyun.|Yüksek sesle konuşmayın.;Bana sessizce yazın.;Sesimi duyuyor musunuz?|Rica.
+[test]
+sec|İoseb şiirin neden merdivende okunmasını istiyor? (çıkarım)|{ელისოს ნაბიჯების კვლავ გაგონება უნდა}|{ოთახში ბნელა};{პოეტს სკამი არ აქვს};{კიბე ახალია}|Elisoʼnun adımlarını yeniden duymak.
+sec|Bekleyişin sürdüğünü hangi kanıt gösterir?|{ზედა სართულზე კარი ღია იყო}|{კბილანა გაცვეთილი იყო};{სამი დღე მჭირდება};{საათი გაუწოდა}|Kanıt hangisi?
+sec|Şairin korkusu neydi? (çıkarım)|{ლექსი მისი საკუთარი არ იქნებოდა}|{საათი გატყდებოდა};{იოსები გაბრაზდებოდა};{თოვლი მოვიდოდა}|Şiir kendisinin olmazdı.
+sec|Öyküyü “ölçü dersi” ve “özlem öyküsü” diye okumak neden çelişmez?|{ორივეს ერთი რიტმი ატარებს}|{ორივე მოკლეა};{ერთი მათგანი მცდარია};{პოეტი ორია}|İki okuma: aynı ritim.
+sirala|“Usta kulağını saate dayadı.”|{ოსტატმა ყური საათს მიადო.}|{ყურს}|2. dizi; {-ს}: saate
+
+@ 6|Edebiyat|{გალაკტიონი}: Müziği değiştiren şair
+resim: foto/1f33a
+soz: კრებული = kitap, derleme
+soz: რეფორმა = reform, yenileştirme
+soz: ვერსიფიკაცია = nazım tekniği
+soz: განახლება = yenilenme
+oku: გალაკტიონ ტაბიძის პირველი კრებული ათას ცხრაას თოთხმეტ წელს გამოვიდა, მეორე ათას ცხრაას ცხრამეტში. = Galaktion Tabidzeʼnin ilk kitabı 1914ʼte, ikincisi 1919ʼda çıktı.
+oku: ამ ორ წიგნს შორის ქართული ლექსის ხმა შეიცვალა. = Bu iki kitap arasında Gürcü şiirinin sesi değişti.
+oku: ის ძველ საზომებს არ აგდებდა. ის მათ შიგნიდან ანახლებდა. = Eski ölçüleri atmıyordu. Onları içeriden yeniliyordu.
+oku: ერთ ლექსში ერთი სიტყვა რამდენჯერმე ბრუნდება, როგორც მელოდია. = Bir şiirde tek bir sözcük birkaç kez geri döner, bir ezgi gibi.
+oku: „არტისტულ ყვავილებში“ თავისუფალი ლექსიც გვხვდება. = “Sanatlı Çiçekler”de serbest şiire de rastlanır.
+oku: მოგვიანებით ის ხალხური ლექსის ერთრითმიან ფორმასაც დაუბრუნდა. = Daha sonra halk şiirinin tek uyaklı biçimine de döndü.
+soz: მელოდია = ezgi
+soz: ერთრითმიანი = tek uyaklı
+kultur: Gürcü ölçüsü üzerine tartışma yeni değildir: Bilinen ilk inceleme 18. yüzyıla uzanır ve “Gürcü dizesi yalnız heceyi mi sayar, vurguyu da mı?” sorusu bugün de sürüyor. Bir halk bin yıl şiir söyler; nasıl söylediğini anlaması ayrı bir bin yıl alabilir!
+anlat: B2ʼde Galaktionʼun imgelerini (mavi, rüzgâr, ay) konuştuk. Şimdi asıl yeniliğini görüyorsun: Anlatamadığını ölçü değişikliğiyle duyurur. Yineleme onda süs değil, soluktur.
+anlat: Zincir: Rustaveli (iki şairi) → Besiki (5+4+5) → Galaktion (içeriden yenileme) → serbest koşuk. Her halka öncekini atmaz, içine alır.
+anlat: Bu derste Galaktionʼdan dize alıntılamıyoruz: 1919 şiirleri eskidir ama metni kaynağından birebir denetlemeden yazmak ona haksızlık olur. Şiirlerini bir kütüphaneden ya da güvenilir bir siteden bul, bu derste öğrendiğin gözle oku.
+anlat: Şimdi sen yaz: Sekiz dizelik ölçülü bir şiir (4+4+4+4 ya da 5+4+5; istersen Türkçe hece ölçüsüyle başla, sonra Gürcüce iki dize dene). Bir yerde ölçüyü bilerek kır; altına neden orada kırdığını iki cümleyle yaz.
+[dene]
+sec|İkinci kitap ne zaman çıktı?|1919|1914;1893;1939|“Sanatlı Çiçekler”.
+sec|Galaktion eski ölçülere ne yaptı?|{შიგნიდან განაახლა}|{აკრძალა};{დაივიწყა};{უცხოთი შეცვალა}|İçeriden yeniledi.
+dinle|{ერთი სიტყვა მელოდიასავით ბრუნდება.}|Tek bir sözcük bir ezgi gibi geri döner.|Ezgi hiç bitmez.;Sözcük bir kez geçer.;Ezgiyi unuttum.|Yineleme.
+[test]
+sec|“Her halka öncekini içine alır” ne demektir? (çıkarım)|{სიახლე ტრადიციის ცოდნას ეყრდნობა}|{ძველი უნდა წავშალოთ};{ყველა პოეტი ერთნაირია};{ახალი საზომი არ არსებობს}|Yenilik, geleneği bilmeye dayanır.
+sec|Ders neden Galaktionʼdan alıntı yapmıyor?|{ტექსტი წყაროსთან შემოწმებული არ არის}|{ლექსი ცუდია};{პოეტი უცნობია};{ლექსი ძალიან მოკლეა}|Metin kaynağıyla denetlenmedi.
+sirala|“Şair eski ölçüyü yeniledi.”|{პოეტმა ძველი საზომი განაახლა.}|{საზომს}|2. dizi: nesne yalın.
+sec|“Hece mi, vurgu mu?” tartışması neyi gösterir? (çıkarım)|{ხელოვნება თეორიაზე ადრე არსებობს}|{ლექსი აღარ იწერება};{მეცნიერება უსარგებლოა};{ყველა მარცვალი ერთნაირია}|Sanat kuramdan önce gelir.
+esle|Eşleştir.|{კრებული}=şiir kitabı;{მელოდია}=ezgi;{განახლება}=yenilenme;{რეფორმა}=yenileştirme||Galaktion.
+
+@@ünite testi
+sec|{დაბალი შაირი} hangi öbeklerden oluşur?|5+3+5+3|4+4+4+4;5+4+5;7+7|Salınan ölçü.
+sec|{ცეზურა} nedir?|{პაუზა სტრიქონში}|{ლექსის სათაური};{ბოლო რითმა};{პოეტის სახელი}|Durak.
+dinle|{ქარი დაბრუნდა მთებიდან.}|Rüzgâr dağlardan döndü.|Rüzgâr dağa çıktı.;Dağda rüzgâr yok.;Rüzgâr dağları yıktı.|5+3
+sirala|“Gece kar sessizce geldi.”|{ღამით თოვლი ჩუმად მოვიდა.}|{თოვლმა}|Geçişsiz: yalın.
+sec|{„ქალაქს სძინავს“} kaç hecedir?|{ოთხი}|{ორი};{სამი};{ხუთი}|{ქა-ლაქს-სძი-ნავს}
+sec|Öyküdeki 5–4–5 en son neyin sesidir?|{ლექსისა და ნაბიჯების}|{წვიმის};{მატარებლის};{ზარის}|Şiir ve adımlar.
+sec|Alacakaranlık hangisidir?|{ბინდი}|{შუქი};{ბგერა};{სევდა}|Eşik saati.
+dinle|{საზომი აზრის ნაწილია.}|Ölçü anlamın parçasıdır.|Ölçü anlamı bozar.;Anlam ölçülemez.;Ölçü yarım kaldı.|Seminerin sonucu.
+esle|Eşleştir.|{საფეხური}=basamak;{თხოვნა}=rica;{სართული}=kat;{კბილანა}=dişli||Ünitenin sözcükleri.
+yaz|“Işık” sözcüğünü Gürcüce yaz.|{შუქი}||{შ უ ქ ი}
