@@ -1,0 +1,200 @@
+# ünite|C2|11|{კანონის ენა}|Yasanın dili
+
+@ 1|Dil Bilgisi|Koşul, istisna, yükümlülük
+anlat: Yasa cümlesi üç parçadan kurulur: koşul (ne olursa), buyruk (ne yapılır), istisna (ne zaman geçerli değildir). Gürcücesi kalıplarla yürür:
+soz: ვალდებულია = yükümlüdür
+soz: უფლება აქვს = hakkı vardır
+soz: გარდა იმ შემთხვევისა, როცა = … durumu dışında
+soz: თანახმად = uyarınca, gereğince
+soz: მუხლი = madde (yasa); diz
+orn: დამქირავებელი ვალდებულია, ქირა ყოველი თვის ხუთში გადაიხადოს. = Kiracı, kirayı her ayın beşinde ödemekle yükümlüdür.
+orn: მეპატრონეს უფლება აქვს, ბინა ნახოს, გარდა იმ შემთხვევისა, როცა დამქირავებელი ავად არის. = Mal sahibinin, kiracının hasta olduğu durum dışında, evi görme hakkı vardır.
+orn: მესამე მუხლის თანახმად, კარი ღია უნდა დარჩეს. = Üçüncü madde uyarınca kapı açık kalmalıdır.
+anlat: {ვალდებულია}, {უფლება აქვს}, {უნდა} sonrasında fiil istek kipindedir: {გადაიხადოს, ნახოს, დარჩეს}. 5. ünitedeki karar dilini anımsa: Buyruk da henüz olmamış bir iştir.
+anlat: {მუხლი} aynı zamanda “diz”dir. Yasa, maddeleriyle ayakta durur; dizi çözülürse çöker!
+[dene]
+sec|“Yükümlüdür” hangisidir?|{ვალდებულია}|{უფლება აქვს};{თანახმაა};{შეუძლია}|Borç, ödev.
+sec|{მუხლი} hem maddedir hem …|diz|el;göz;kapı|İki anlam.
+dinle|{მესამე მუხლის თანახმად}|üçüncü madde uyarınca|üçüncü madde dışında;üç dizi üstünde;maddeye karşın|{თანახმად}
+[test]
+sec|Boşluğa ne gelir? {ის ვალდებულია, ქირა ___.}|{გადაიხადოს}|{გადაიხადა};{იხდის};{გადაუხდია}|İstek kipi.
+sec|İstisna neden buyruktan sonra yazılır? (çıkarım)|{ჯერ წესი უნდა იყოს ცნობილი}|{ის უფრო მოკლეა};{ის არავის აინტერესებს};{ის კითხვაა}|Önce kural bilinmelidir.
+sirala|“Mal sahibinin evi görme hakkı vardır.”|{მეპატრონეს ბინის ნახვის უფლება აქვს.}|{მეპატრონემ}|Sahip olan {-ს}
+sec|{გარდა იმ შემთხვევისა, როცა} kalıbı ne getirir?|{გამონაკლისს}|{ჯარიმას};{მიზეზს};{თარიღს}|İstisna.
+esle|Eşleştir.|{უფლება}=hak;{მუხლი}=madde;{ვალდებულია}=yükümlüdür;{თანახმად}=uyarınca||Yasa kalıpları.
+
+@ 2|Dil Bilgisi|Yalın hukuk dili
+anlat: Hukuk Gürcücesi uzun adlaştırmaları ve edilgeni sever. Yurttaş ise tek şey ister: Ben ne yapacağım?
+orn: ქირის გადახდის ვადის დარღვევის შემთხვევაში მხარეს ეკისრება ჯარიმა. = Kira ödeme süresinin ihlali durumunda tarafa ceza yüklenir. (dört ad üst üste)
+orn: თუ ქირას დროზე არ გადაიხდით, ჯარიმას გადაიხდით. = Kirayı zamanında ödemezseniz ceza ödersiniz. (yalın)
+soz: დარღვევა = ihlal
+soz: ვადა = süre, son tarih
+soz: ჯარიმა = para cezası
+soz: ეკისრება = (ona) yüklenir
+anlat: Yalınlaştırmanın dört adımı: 1) Adı fiile çevir ({დარღვევა → არ გადაიხდით}). 2) “Taraf”ı “siz” yap. 3) Cümleyi böl. 4) İstisnayı ayrı satıra yaz.
+anlat: Ama dikkat: Kimi terim yalınlaştırılamaz, çünkü tek sözcükte yüzyıllık bir anlam taşır ({მემკვიდრეობა}: miras). Onu bırak, yanına açıklama koy.
+orn: მარტივი კანონიც შეიძლება იყოს ზუსტი. = Yalın yasa da kesin olabilir.
+soz: მემკვიდრეობა = miras
+soz: მარტივი = basit, yalın
+[dene]
+sec|“Para cezası” hangisidir?|{ჯარიმა}|{ვადა};{ქირა};{მხარე}|Gecikirsen ödersin.
+sec|Yalınlaştırmanın ilk adımı nedir?|{სახელი ზმნად ვაქციოთ}|{სიტყვები დავამატოთ};{თარიღი წავშალოთ};{სათაური გავზარდოთ}|Adı fiile çevirmek.
+dinle|{თუ დროზე არ გადაიხდით, ჯარიმას გადაიხდით.}|Zamanında ödemezseniz ceza ödersiniz.|Zamanınız kalmadı.;Ceza ödemeyeceksiniz.;Ödeme için erken.|Yalın.
+[test]
+sec|“Taraf” yerine “siz” yazmak ne değiştirir? (çıkarım)|{მკითხველი პასუხისმგებლობას თავის თავზე ხედავს}|{კანონი უქმდება};{ჯარიმა მცირდება};{ტექსტი უფრო ძველი ხდება}|Okur sorumluluğu üstünde görür.
+sec|{მემკვიდრეობა} gibi terim neden bırakılır?|{მას ზუსტი იურიდიული აზრი აქვს}|{ის ლამაზად ჟღერს};{ის ყველაზე მოკლეა};{ის უცხო სიტყვაა}|Kesin hukuki anlamı var.
+sirala|“Yeni yasa daha yalın bir dille yazıldı.”|{ახალი კანონი უფრო მარტივი ენით დაიწერა.}|{კანონმა}|Edilgen: özne yalın.
+sec|Karmaşık dil kimin işine yarayabilir? (çıkarım)|{იმის, ვისაც განმმარტებელი ჰყავს}|{იმის, ვინც მარტოა};{ბავშვების};{არავის}|Yorumlatacak birini tutabilenin.
+esle|Eşleştir.|{ვადა}=süre;{დარღვევა}=ihlal;{მარტივი}=yalın;{მემკვიდრეობა}=miras||Yalın dil.
+
+@ 3|Sözcük|Sözleşme, hak, ceza
+resim: foto/1f4dc
+soz: ხელშეკრულება = sözleşme
+soz: ხელმოწერა = imza
+soz: მხარე = taraf; bölge
+soz: მოსარჩელე = davacı
+soz: მოპასუხე = davalı
+soz: ვალი = borç
+soz: მემკვიდრე = mirasçı
+soz: გირაო = rehin, depozito
+soz: ბეჭედი = mühür; yüzük
+soz: კანონმდებელი = yasa koyucu
+soz: ძალაშია = yürürlüktedir
+soz: გაუქმება = iptal, yürürlükten kaldırma
+anlat: {ხელშეკრულება} = {ხელი} (el) + {შეკვრა} (bağlamak): “ellerin bağlanması”. Türkçedeki “el sıkışmak” ile aynı eski jest!
+anlat: {ხელმოწერა} = el + yazma. Gürcü hukuk dili ellerle doludur: el bağlanır, el yazar, el çekilir ({ხელი აიღო}: vazgeçti).
+anlat: {მოსარჩელე} ({ჩივილი}: yakınma) “yakınan”, {მოპასუხე} ({პასუხი}: yanıt) “yanıtlayan”dır. Mahkeme, bir yakınmayla bir yanıtın karşılaşmasıdır.
+orn: ხელშეკრულება ძალაშია, სანამ ორივე ხელი ახსოვს. = Sözleşme, iki el de anımsadıkça yürürlüktedir.
+[dene]
+sec|Davada yanıt veren kimdir?|{მოპასუხე}|{მოსარჩელე};{კანონმდებელი};{მემკვიდრე}|{პასუხი}
+sec|“Yürürlüktedir” hangisidir?|{ძალაშია}|{გაუქმდა};{დაიკარგა};{ეწერა}|{ძალა}: güç
+dinle|{ბეჭედი და ხელმოწერა}|mühür ve imza|borç ve miras;yüzük ve el;dava ve yanıt|Belge.
+[test]
+sec|{ხელშეკრულება} hangi eski jesti saklar?|{ხელების შეკვრას}|{თავის დაკვრას};{კარის გაღებას};{ფეხის დადგმას}|Ellerin bağlanması.
+sec|{ხელი აიღო} deyimi neden hem gündelik hem hukuki kullanılabilir? (çıkarım)|{ორივეგან უფლებაზე უარია}|{ორივეგან კალამია};{ორივე ბრძანებაა};{ორივე სიმღერაა}|İkisinde de bir haktan vazgeçiştir.
+sirala|“İki taraf da sözleşmeyi imzaladı.”|{ორივე მხარემ ხელშეკრულებას ხელი მოაწერა.}|{ხელშეკრულება}|{ხელი მოაწერა} + {-ს}
+sec|“İptal” hangisidir?|{გაუქმება}|{გირაო};{ვალი};{ვადა}|Yürürlükten kaldırma.
+esle|Eşleştir.|{მოსარჩელე}=davacı;{ვალი}=borç;{გირაო}=depozito;{მემკვიდრე}=mirasçı||Hukuk sözcükleri.
+
+@ 4|Konuşma|Sözleşme görüşmesi
+resim: kesif/is-ofis
+soz: ბინა = daire
+soz: ონკანი = musluk
+soz: გაფუჭება = bozulma
+anlat: Mari daire kiralıyor. Mal sahibi Vahtang hazır bir sözleşme getirmiş. Mari her maddeyi yalınlaştırarak soruyor.
+kon: მარი: მეოთხე მუხლი: „ნებისმიერი დაზიანება ეკისრება დამქირავებელს.“ ეს რას ნიშნავს? = Dördüncü madde: “Her türlü hasar kiracıya yüklenir.” Bu ne demek?
+kon: ვახტანგი: თუ რამე გატეხავთ, თქვენ გააკეთებთ. = Bir şey kırarsanız siz yaptırırsınız.
+kon: მარი: თანახმა ვარ. მაგრამ ტექსტში „გატეხავთ“ არ წერია. წერია „ნებისმიერი“. = Kabul. Ama metinde “kırarsanız” yazmıyor. “Her türlü” yazıyor.
+kon: ვახტანგი: რა განსხვავებაა? = Ne farkı var?
+kon: მარი: ონკანი ოცი წლისაა. ხვალ თავისით რომ გაფუჭდეს? = Musluk yirmi yaşında. Yarın kendiliğinden bozulursa?
+kon: ვახტანგი: ეგ, რა თქმა უნდა, ჩემია. = O tabii benim.
+kon: მარი: მაშინ ჩავწეროთ: „გარდა ბუნებრივი ცვეთისა.“ = O zaman yazalım: “Doğal aşınma dışında.”
+kon: ვახტანგი: მე პატიოსანი კაცი ვარ, ქალბატონო. სიტყვა არ გეყოფათ? = Ben dürüst adamım hanımefendi. Sözüm yetmez mi?
+kon: მარი: მეყოფა. ქაღალდი თქვენთვის კი არა, იმ დღისთვისაა, როცა ორივეს დაგვავიწყდება. = Yeter. Kâğıt sizin için değil, ikimizin de unutacağı gün için.
+kon: ვახტანგი: ... ჩაწერეთ. და კატა? = ... Yazın. Ya kedi?
+kon: მარი: რომელი კატა? = Hangi kedi?
+kon: ვახტანგი: ბინას კატა მოჰყვება. ეს არსად წერია. = Daireyle birlikte kedi de geliyor. Bu hiçbir yerde yazmıyor.
+soz: დაზიანება = hasar
+soz: ცვეთა = aşınma
+soz: ნებისმიერი = herhangi bir, her türlü
+anlat: Mariʼnin yöntemi: “Bu ne demek?” diye sorar, sözlü açıklamayı alır, metinle farkını gösterir, tek bir istisna cümlesi önerir. Kavga etmez, yazdırır.
+anlat: En iyi cümlesi güvensizlik kokusunu siler: Kâğıt kötü niyete karşı değil, unutkanlığa karşıdır.
+anlat: Şimdi sen konuş: Bir ortak alan (mutfak, bahçe, park yeri) için üç maddelik sözlü anlaşma yap. Her maddeye bir istisna koy.
+[dene]
+sec|Mari hangi sözcüğe takılıyor?|{ნებისმიერი}|{დამქირავებელი};{მეოთხე};{კატა}|Her türlü.
+sec|Önerdiği istisna nedir?|{ბუნებრივი ცვეთა}|{კატის საკვები};{ზაფხულის თვე};{ახალი ონკანი}|Doğal aşınma.
+dinle|{მე პატიოსანი კაცი ვარ.}|Ben dürüst adamım.|Ben yoksul adamım.;Adam dürüst değil.;Dürüst bir adam arıyorum.|Vahtang.
+[test]
+sec|“İkimizin de unutacağı gün” sözü neden ustacadır? (çıkarım)|{არავის ადანაშაულებს}|{დროს წელავს};{ფასს ამცირებს};{კანონს აუქმებს}|Kimseyi suçlamaz.
+sec|Sözlü açıklama ile metin arasındaki fark hangi soruyu doğurur?|{სასამართლოში რომელი დარჩება}|{ვინ უფრო მაღალია};{რა ღირს ქაღალდი};{ვინ მოიტანა კალამი}|Mahkemede hangisi kalır?
+sirala|“Mari sözleşmeye bir madde ekledi.”|{მარიმ ხელშეკრულებას ერთი მუხლი დაუმატა.}|{მარი}|{-ს}: sözleşmeye
+sec|Kedinin yazılı olmaması ne sezdirir? (çıkarım)|{ყველაზე მნიშვნელოვანს ხშირად ვერ ვწერთ}|{კატა არ არსებობს};{ვახტანგი ატყუებს};{კატას ხელმოწერა აქვს}|En önemlisi çoğu kez yazılmaz.
+esle|Eşleştir.|{ონკანი}=musluk;{ბინა}=daire;{ცვეთა}=aşınma;{დაზიანება}=hasar||Kira.
+
+@ 5|Okuma|{კატის ხელშეკრულება}
+resim: kesif/hv-kedi
+soz: დანართი = ek
+soz: ორშაბათი = pazartesi
+soz: ხუთშაბათი = perşembe
+soz: კვირა = pazar; hafta
+soz: შემდგომში = bundan sonra (belgede)
+anlat: Bu öykü bu ders için yazıldı; kişiler düşseldir. İki metin iç içe: iki komşunun kedi sözleşmesi ve yaşamın kendisi. Maddelerin dili yıllar geçtikçe değişir; onu izle.
+oku: მუხლი პირველი. კატა, შემდგომში „კატა“, ეკუთვნის ორივე მხარეს თანაბრად. = Madde bir. Kedi, bundan sonra “Kedi”, iki tarafa eşit olarak aittir.
+oku: მუხლი მეორე. ორშაბათიდან ხუთშაბათამდე კატა ცხოვრობს ქალბატონ თინასთან, დანარჩენ დღეებში ბატონ შოთასთან. = Madde iki. Kedi pazartesiden perşembeye kadar Bayan Tinaʼda, öteki günlerde Bay Şotaʼda yaşar.
+oku: ხელი მოაწერეს ათას ცხრაას ოთხმოცდახუთ წელს, კიბეზე, ჩხუბის შემდეგ. = 1985ʼte, merdivende, bir kavganın ardından imzaladılar.
+oku: კატამ ხელშეკრულება არ წაიკითხა. სამშაბათს შოთასთან ეძინა. = Kedi sözleşmeyi okumadı. Salı günü Şotaʼda uyuyordu.
+oku: დანართი პირველი. დარღვევის შემთხვევაში მხარე ვალდებულია, კატა დაუყოვნებლივ დააბრუნოს. = Ek bir. İhlal durumunda taraf, Kediyi derhâl geri vermekle yükümlüdür.
+oku: აბრუნებდნენ. ყოველ სამშაბათს შოთა კარზე აკაკუნებდა, კატით ხელში, და უკან ბრუნდებოდა. = Geri veriyorlardı. Her salı Şota, kucağında kediyle kapıyı çalıyor ve dönüyordu.
+oku: დანართი მეორე. დაბრუნება შეიძლება მოხდეს ჩაისთან ერთად. = Ek iki. Geri verme, çay eşliğinde yapılabilir.
+oku: დანართი მესამე. თუ წვიმს, მხარეს უფლება აქვს, დარჩეს წვიმის ბოლომდე. = Ek üç. Yağmur yağıyorsa tarafın, yağmur dinene dek kalma hakkı vardır.
+oku: იმ შემოდგომაზე ბევრი წვიმდა. = O sonbahar çok yağmur yağdı.
+oku: დანართი მეოთხე, ფანქრით. წვიმად ითვლება ღრუბელიც. = Ek dört, kurşun kalemle. Bulut da yağmur sayılır.
+oku: მერე დანართები აღარ არის. თერთმეტი წელი ცარიელი ფურცელია. = Sonra ek yok. On bir yıl boş sayfadır.
+oku: კატა მოხუცდა და ერთ კვირა დღეს აღარ გაიღვიძა. = Kedi yaşlandı ve bir pazar günü uyanmadı.
+oku: სამშაბათს შოთა კართან იდგა ცარიელი ხელებით და არ იცოდა, დაეკაკუნებინა თუ არა. = Salı günü Şota kapının önünde boş ellerle duruyor, çalsın mı çalmasın mı bilmiyordu.
+oku: კარი შიგნიდან გაიღო. თინას ხელში ძველი ქაღალდი და კალამი ეჭირა. = Kapı içeriden açıldı. Tinaʼnın elinde eski kâğıt ve bir kalem vardı.
+oku: მუხლი პირველი, ახალი რედაქცია. ხელშეკრულება ძალაშია კატის გარეშეც. = Madde bir, yeni biçimi. Sözleşme Kedi olmadan da yürürlüktedir.
+oku: მხარეები თანახმა არიან. ღრუბელია. = Taraflar kabul eder. Hava bulutlu.
+soz: ეკუთვნის = aittir
+soz: თანაბრად = eşit olarak
+soz: დაუყოვნებლივ = derhâl
+soz: ფანქარი = kurşun kalem
+soz: რედაქცია = (metnin) biçimi, düzenlemesi; yazı işleri
+anlat: Sözleşme dili duyguyu gizler, sonra taşır: “çay eşliğinde”, “yağmur dinene dek”, “bulut da yağmur sayılır”. Her ek, bir “kal” sözüdür ama kimse “kal” demez.
+anlat: Kurşun kalem ayrıntısı: Ek dört resmî değildir, silinebilir. En cesur madde en ürkek kalemle yazılmıştır.
+orn: თერთმეტი წელი დანართი აღარ დასჭირდათ. = On bir yıl boyunca eke gereksinimleri olmadı.
+anlat: Şimdi sen yaz: Yirmi–yirmi beş cümle: Bir sözleşme ya da ev kuralları listesi yaz. Maddeler ilerledikçe iki kişinin ilişkisi değişsin. Duyguyu hiçbir yerde adıyla söyleme; yalnız istisnalarla göster.
+[dene]
+sec|Kedi salı günü nerede uyuyordu?|{შოთასთან}|{თინასთან};{ქუჩაში};{კიბეზე}|Sözleşmeye aykırı!
+sec|Dördüncü ekte ne yağmur sayıldı?|{ღრუბელი}|{თოვლი};{ქარი};{ღამე}|Bulut.
+dinle|{ხელშეკრულება ძალაშია კატის გარეშეც.}|Sözleşme kedi olmadan da yürürlüktedir.|Kedisiz sözleşme olmaz.;Kedi sözleşmeyi yırttı.;Sözleşme bitti.|Yeni madde.
+[test]
+sec|On bir yıllık boş sayfalar ne anlatır? (çıkarım)|{ერთად ყოფნას საბაბი აღარ სჭირდებოდა}|{ფანქარი დაიკარგა};{ისინი აღარ ლაპარაკობდნენ};{კატა გაიქცა}|Birlikte olmak için bahane gerekmiyordu.
+sec|Tinaʼnın da beklediğini hangi kanıt gösterir?|{კარი შიგნიდან გაიღო}|{კატა მოხუცდა};{ბევრი წვიმდა};{კიბეზე მოაწერეს}|Kanıt hangisi? Çalınmadan açılıyor.
+sec|Son {„ღრუბელია“} sözcüğü ne demektir? (çıkarım)|{დარჩი}|{წადი};{ფანჯარა დახურე};{გვიან არის}|Ek dörde göre: Kal.
+sec|Metni iki türlü okuyabiliriz. Hangileri?|{იურიდიული დოკუმენტის პაროდია ან სიყვარულის ისტორია}|{ამინდის ცნობა ან რეცეპტი};{ზღაპარი ან კანონი ტყეზე};{მუქარა ან სარეკლამო ტექსტი}|İki okuma.
+sirala|“Kedi sözleşmeyi okumadı.”|{კატამ ხელშეკრულება არ წაიკითხა.}|{კატა}|2. dizi: {-მ}
+
+@ 6|Edebiyat|{ვახტანგ მეექვსე}: Yasaları toplamak
+resim: kesif/ok-kutuphane
+soz: კრებული = derleme
+soz: სამართლის წიგნი = yasa kitabı
+soz: სტამბა = basımevi
+soz: მეცნიერი = bilgin
+oku: ვახტანგ მეექვსე ჯერ ქართლის გამგებელი იყო, მერე მეფე, და ყოველთვის წიგნის კაცი. = VI. Vahtang önce Kartliʼnin yöneticisiydi, sonra kralı, ve her zaman bir kitap adamı.
+oku: მეთვრამეტე საუკუნის დასაწყისში მან კომისია შეკრიბა და დაავალა, კანონები ერთ წიგნად შეეკრიბათ. = 18. yüzyılın başında bir kurul topladı ve yasaları tek kitapta bir araya getirmesini istedi.
+oku: კრებულში ერთმანეთის გვერდით დადგა მოსეს, ბერძნული, სომხური და ძველი ქართული სამართალი. = Derlemede Musaʼnın, Yunanların, Ermenilerin ve eski Gürcülerin hukuku yan yana durdu.
+oku: ბოლო ნაწილი თვითონ ვახტანგის კანონებია. = Son bölüm Vahtangʼın kendi yasalarıdır.
+oku: იმავე წლებში თბილისში მან პირველი ქართული სტამბა დაარსა. = Aynı yıllarda Tiflisʼte ilk Gürcü basımevini kurdu.
+oku: წიგნი მოსამართლეს ეუბნებოდა: ნახე, სხვები როგორ ფიქრობდნენ, და მერე გადაწყვიტე. = Kitap yargıca şöyle diyordu: Başkaları nasıl düşünmüş, bak, sonra karar ver.
+soz: დაარსა = kurdu
+soz: დაავალა = görevlendirdi
+soz: საუკუნე = yüzyıl
+kultur: C1ʼde Vahtangʼı başka yüzleriyle tanımıştın: tarih, basım, çeviri. Hukukçu yüzü en az bilinenidir. Derlemesi yüzyıldan uzun süre elyazmalarıyla çoğaltıldı ve Gürcistanʼın dışında da çevrildi.
+anlat: Bugünün gözüyle: Bu yasalar kendi çağının eşitsizliğini de taşır; ceza ve tazminat kişinin toplumsal katına göre değişirdi, toprak köleliği yasaldı. Bir metni tarihte saygıyla okumak, onu bugün için doğru saymak değildir.
+anlat: Dil açısından: Eski yasalar kısa ve somuttur (“biri birinin öküzünü alırsa …”). Soyut ad yığını sonraki yüzyılların armağanıdır! Yalın dil isteği aslında eskiye de bir dönüştür.
+orn: ძველი კანონი ამბავს ჰყვებოდა, ახალი ცნებას განსაზღვრავს. = Eski yasa olay anlatırdı, yenisi kavram tanımlar.
+anlat: Karşılaştır: Aynı kültür coğrafyasında Osmanlı kanunnameleri de “şöyle ola, şu kadar alına” diye kısa buyruklarla yazılırdı.
+anlat: Şimdi sen yaz: Yirmi cümle: “Bir toplumu yasalarından tanıyabilir miyiz?” Neyi görürüz, neyi göremeyiz (kedi gibi)? Bir eski, bir yeni kural örneği ver.
+[dene]
+sec|Derlemenin son bölümü kimin yasalarıdır?|{ვახტანგის}|{მოსეს};{ბერძნების};{სომხების}|Kendi yasaları.
+sec|Vahtang Tiflisʼte neyi kurdu?|{სტამბას}|{თეატრს};{უნივერსიტეტს};{ბანკს}|Basımevi.
+dinle|{ძველი კანონი ამბავს ჰყვებოდა.}|Eski yasa olay anlatırdı.|Eski olay yasaktı.;Yasa eskidi.;Yasayı kimse anlatmazdı.|Somut dil.
+[test]
+sec|Komşu halkların yasalarını yan yana koymak neyi gösterir? (çıkarım)|{შედარებას ცოდნად თვლიდა}|{საკუთარი არ ჰქონდა};{ყველა ერთნაირი იყო};{წიგნი სქელი უნდოდა}|Karşılaştırmayı bilgi sayıyordu.
+sec|“Saygıyla okumak, bugün için doğru saymak değildir” hangi tutumdur?|{ისტორიული და კრიტიკული ერთდროულად}|{უარყოფა წაკითხვის გარეშე};{ბრმა ქება};{გულგრილობა}|Hem tarihsel hem eleştirel.
+sirala|“Kral ilk basımevini kurdu.”|{მეფემ პირველი სტამბა დაარსა.}|{მეფე}|2. dizi.
+sec|Kısa ve somut eski yasa neyi iyi yapar, neyi yapamaz? (çıkarım)|{გასაგებია, მაგრამ ახალ შემთხვევას ვერ ითვალისწინებს}|{ბუნდოვანია, მაგრამ სრული};{გრძელია, მაგრამ ცარიელი};{ლამაზია, მაგრამ უცხო}|Anlaşılır ama yeni durumu öngöremez.
+esle|Eşleştir.|{სტამბა}=basımevi;{კრებული}=derleme;{საუკუნე}=yüzyıl;{მეცნიერი}=bilgin||Vahtang dersi.
+
+@@ünite testi
+sec|“Hakkı vardır” hangisidir?|{უფლება აქვს}|{ვალდებულია};{ეკისრება};{აკრძალულია}|Hak.
+sec|Hangi cümle yalın dildedir?|{თუ დააგვიანებთ, დაგვირეკეთ.}|{დაგვიანების შემთხვევაში მხარეს ეკისრება შეტყობინების ვალდებულება.};{შეტყობინების ვადის დარღვევა დაუშვებელია.};{მხარის მიერ განხორციელდეს შეტყობინება.}|Siz + fiil.
+dinle|{გარდა ბუნებრივი ცვეთისა}|doğal aşınma dışında|doğal hasar için;doğada yürürken;aşınma nedeniyle|İstisna.
+sirala|“Taraf, kediyi geri vermekle yükümlüdür.”|{მხარე ვალდებულია კატა დააბრუნოს.}|{დააბრუნა}|İstek kipi.
+sec|{ბეჭედი} hangi iki nesnedir?|mühür ve yüzük|kalem ve kâğıt;kapı ve anahtar;el ve göz|İki anlam.
+sec|Öyküde ekler gerçekte neyi düzenler?|{ადამიანების სიახლოვეს}|{კატის საკვებს};{კიბის დასუფთავებას};{ფასებს}|İnsanların yakınlığını.
+sec|{მოსარჩელე} kimdir?|davacı|yargıç;tanık;kiracı|Yakınan.
+dinle|{წვიმად ითვლება ღრუბელიც.}|Bulut da yağmur sayılır.|Bulutlu günde yağmur yok.;Yağmuru saydılar.;Yağmur buluttan gelir.|Ek dört.
+esle|Eşleştir.|{დანართი}=ek;{ფანქარი}=kurşun kalem;{ხელმოწერა}=imza;{ჯარიმა}=para cezası||Ünitenin sözcükleri.
+yaz|“Hak” sözcüğünü Gürcüce yaz.|{უფლება}||{უ ფ ლ ე ბ ა}
