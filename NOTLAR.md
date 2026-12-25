@@ -80,3 +80,4 @@ DERS A2 2-3. üniteler yazıldı (25.12 03:15): dil başına A2 3/20 ünite, 174
 DERS A2 4-5. üniteler + A2 Ara sınav 1 yazıldı (25.12 03:21): dil başına A2 5/20 ünite, 290 ders + 25 sınav sorusu; HATA 0. ka a2_04 'კუ და მორიელი' Saba'ya atfedildi (web'de doğrudan metin bulunamadı, metin okunurken doğrulanacak). Sırada A2 6-7.
 DERS A2 6-7. üniteler yazıldı (25.12 03:27): dil başına A2 7/20 ünite, 406 ders sorusu; HATA 0. Seslendirirken 'მი-ვდივარ' gibi soz satırlarında çizgi okunmayacak. Sırada A2 8-9.
 DERS A2 8-9. üniteler yazıldı (25.12 03:33): dil başına A2 9/20 ünite, 522 ders sorusu; HATA 0. Sırada A2 10-11 + Ara sınav 2 (6-10).
+DERS A2 10-11. üniteler + A2 Ara sınav 2 yazıldı (25.12 03:39): dil başına A2 11/20 ünite, 638 ders + 50 sınav sorusu; HATA 0. Gürcüce უნდა + geçişli fiilde yapan kişi -მ/-მა alır. Sırada A2 12-13.

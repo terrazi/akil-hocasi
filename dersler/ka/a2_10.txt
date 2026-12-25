@@ -1,0 +1,166 @@
+# ünite|A2|10|{ჯანსაღი ცხოვრება}|Sağlıklı yaşam
+
+@ 1|Sözcük|Hareket ve alışkanlık
+resim: foto/1f3c3
+soz: ჯანსაღი = sağlıklı
+soz: ვარჯიში = egzersiz
+soz: ვვარჯიშობ = egzersiz yapıyorum
+soz: დავრბივარ = koşuyorum
+soz: ველოსიპედი = bisiklet|foto/1f6b2
+soz: ცურვა = yüzme|foto/1f3ca
+soz: ბოსტნეული = sebze|foto/1f955
+soz: ძილი = uyku|foto/1f634
+soz: სუფთა ჰაერი = temiz hava
+soz: ჩვევა = alışkanlık
+soz: ხელს ვიბან = ellerimi yıkıyorum
+orn: ყოველ დილით ვვარჯიშობ. = Her sabah egzersiz yapıyorum.
+orn: სუფთა ჰაერზე სეირნობა მიყვარს. = Temiz havada gezinmeyi severim.
+soz: სეირნობა = gezinti
+[dene]
+resim|foto/1f6b2|{ველოსიპედი}|{მატარებელი};{ბურთი};{ცურვა}|Bisiklet {ველოსიპედი} demektir.
+dinle|{ძილი}|uyku|yüzme;hava;sebze|{ძილი} uyku demektir.
+sec|{ჯანსაღი} hangi sözcükle akrabadır?|{ჯანმრთელობა}|{ჯიბე};{ჯილდო};{ჯიუტი}|Sağlıklı ve sağlık.
+[test]
+sec|{ბოსტნეული} hangisidir?|{სტაფილო}|{ყველი};{ტორტი};{პური}|Havuç bir sebzedir.
+sirala|“Her sabah egzersiz yapıyorum.”|{ყოველ დილით ვვარჯიშობ.}|{საღამოს}|{ყოველ} her demektir.
+sec|{სუფთა ჰაერი} nerede bulunur?|{ტყეში}|{ღუმელში};{კარადაში};{ლიფტში}|Ormanda temiz hava vardır.
+dinle|{ხელს ვიბან.}|Ellerimi yıkıyorum.|Elim ağrıyor.;Ellerim temiz.;Elimi kaldırıyorum.|{ვიბან} yıkıyorum demektir.
+esle|Eşleştir.|{ვარჯიში}=egzersiz;{ცურვა}=yüzme;{სეირნობა}=gezinti;{ჩვევა}=alışkanlık||Sağlıklı yaşam.
+
+@ 2|Dil Bilgisi|İstek biçimi: altı kişi
+anlat: {მინდა ვითამაშო} derken kullandığın biçimin bütün kişileri:
+soz: გავაკეთო = yapayım
+soz: გააკეთო = yapasın
+soz: გააკეთოს = yapsın
+soz: გავაკეთოთ = yapalım
+soz: გააკეთოთ = yapasınız
+soz: გააკეთონ = yapsınlar
+anlat: “O” için sonda {-ს}, “onlar” için {-ნ}: {დალიოს} içsin, {დალიონ} içsinler; {ჭამოს} yesin, {ჭამონ} yesinler.
+orn: წავიდეს = gitsin
+orn: წავიდნენ = gitsinler
+orn: დაიძინოს = uyusun
+orn: მინდა, რომ ლუკამ წიგნი წაიკითხოს. = Lukaʼnın kitap okumasını istiyorum.
+anlat: {მინდა, რომ ...} “-mesini istiyorum” demektir. {რომ} araya girer.
+[dene]
+sec|“Yapsın” hangisidir?|{გააკეთოს}|{გააკეთო};{გააკეთონ};{გააკეთა}|“O” için {-ს}.
+sec|{ჭამონ} kimi gösterir?|onları|beni;seni;bizi|{-ნ} “onlar” içindir.
+dinle|{მინდა, რომ დაიძინოს.}|Uyumasını istiyorum.|Uyumak istiyorum.;Uyudu.;Uyumasını istemiyorum.|{-ს} onu gösterir.
+[test]
+sec|Boşluğa ne gelir? {მინდა, რომ ბავშვებმა წყალი ___.}|{დალიონ}|{დალიოს};{დალიეს};{დავლიოთ}|Çocuklar “onlar”dır.
+sec|Boşluğa ne gelir? {მოდი, ერთად ___!} (yapalım)|{გავაკეთოთ}|{გააკეთოთ};{გავაკეთო};{გააკეთონ}|{გავ-} ve {-თ} birlikte “biz” eder.
+sirala|“Gelmeni istiyorum.”|{მინდა, რომ მოხვიდე.}|{მოხვედი}|{რომ} araya girer.
+sec|{გააკეთა} ile {გააკეთოს} farkı ne?|yaptı / yapsın|yapsın / yaptı;yaptı / yapacak;fark yok|Biri geçmiş, biri istek.
+esle|Eşleştir.|{დავლიო}=içeyim;{დალიო}=içesin;{დალიოს}=içsin;{დალიონ}=içsinler||İçmek.
+
+@ 3|Dil Bilgisi|{უნდა} ve {შეიძლება}
+anlat: {უნდა} + istek biçimi = “-meli”: {უნდა დავიძინო} uyumalıyım.
+anlat: Önemli: Yapan kişi, tıpkı geçmişteki gibi {-მ/-მა} alır: {ლუკამ უნდა ჭამოს} Luka yemeli. {ბავშვმა უნდა დაიძინოს} Çocuk uyumalı.
+anlat: Gitmek ve gelmek yine ek almaz: {ლუკა უნდა წავიდეს}.
+orn: არ უნდა დაიგვიანო! = Geç kalmamalısın!
+anlat: {შეიძლება} iki işe yarar. İzin: {შეიძლება შემოვიდე?} Girebilir miyim? Olasılık: {შეიძლება იწვიმოს} Yağmur yağabilir.
+anlat: Tabelalarda iş adıyla gelir: {აქ სირბილი არ შეიძლება} “Burada koşmak yasaktır.”
+soz: დაიგვიანო = geç kalasın
+soz: შემოვიდე = içeri gireyim
+[dene]
+sec|“Uyumalıyım.” hangisidir?|{უნდა დავიძინო.}|{მინდა დავიძინო.};{უნდა დაიძინოს.};{დავიძინე.}|{უნდა} burada zorunluluktur.
+sec|Boşluğa ne gelir? {___ უნდა დალიოს წყალი.} (Nino)|{ნინომ}|{ნინო};{ნინოს};{ნინოში}|{უნდა} ile yapan kişi {-მ} alır.
+dinle|{შეიძლება შემოვიდე?}|Girebilir miyim?|Çıkabilir miyim?;Girmeli miyim?;Kim girdi?|{შეიძლება} burada izin ister.
+[test]
+sec|{აქ ჭამა არ შეიძლება.} tabelası ne der?|Burada yemek yemek yasaktır.|Burada yemek satılır.;Yemek hazır.;Burada yemek yemelisin.|{არ შეიძლება} yasaktır, olmaz.
+sec|Boşluğa ne gelir? {ბაბუა სახლში უნდა ___.}|{წავიდეს}|{წავიდა};{წავა};{წავიდნენ}|“O” gitmeli.
+sirala|“Geç kalmamalısın.”|{შენ არ უნდა დაიგვიანო.}|{მინდა}|{არ უნდა} -memeli demektir.
+sec|{შეიძლება იწვიმოს.} ne bildirir?|olasılık|izin;emir;geçmiş|Yağmur yağabilir.
+sec|Hangisi doğrudur?|{ბავშვმა უნდა ჭამოს.}|{ბავშვი უნდა ჭამოს.};{ბავშვს უნდა ჭამოს.};{ბავშვმა უნდა ჭამა.}|{ბავშვი} + {-მა} ve istek biçimi.
+
+@ 4|Dinleme|İlk antrenman
+resim: kesif/ok-spor
+soz: მწვრთნელი = antrenör
+soz: დაისვენე! = Dinlen!
+soz: ხტუნვა = zıplama
+soz: სუნთქვა = nefes alma
+soz: დაიღალე? = Yoruldun mu?
+kon: მწვრთნელი: მოგესალმებით! ჯერ ნელა უნდა ვირბინოთ. = Hoş geldiniz! Önce yavaş koşmalıyız.
+kon: ლუკა: შეიძლება დავისვენო? = Dinlenebilir miyim?
+kon: მწვრთნელი: უკვე? ჯერ არ დაგვიწყია! = Şimdiden mi? Daha başlamadık!
+kon: ლუკა: მაგრამ მე ფეხით მოვედი! = Ama ben yürüyerek geldim!
+kon: მწვრთნელი: შორს ცხოვრობ? = Uzakta mı oturuyorsun?
+kon: ლუკა: დიახ, ქუჩის მეორე მხარეს! = Evet, sokağın öteki tarafında!
+soz: მოგესალმებით = sizi selamlıyorum, hoş geldiniz
+soz: ვირბინოთ = koşalım
+[dene]
+sec|Luka ne istiyor?|dinlenmek|koşmak;su içmek;eve telefon etmek|{შეიძლება დავისვენო?}
+sec|Antrenman başlamış mıydı?|Hayır.|Evet, bitmişti.;Evet, bir saattir sürüyordu.;Belli değil.|{ჯერ არ დაგვიწყია!}
+dinle|{ჯერ ნელა!}|Önce yavaş!|Önce hızlı!;Sonra yavaş!;Yavaş değil!|{ნელა} yavaş demektir.
+[test]
+sec|Luka nerede oturuyor?|sokağın karşısında|başka şehirde;dağda;ormanın yanında|{ქუჩის მეორე მხარეს!}
+sec|{მწვრთნელი} kimdir?|antrenör|hakem;öğrenci;doktor|{მწვრთნელი} antrenör demektir.
+sirala|“Yavaş koşmalıyız.”|{ჩვენ ნელა უნდა ვირბინოთ.}|{ვირბინო}|“Biz” için sonda {-თ} vardır.
+sec|{ნელა} sözcüğünün karşıtı hangisidir?|{სწრაფად}|{ჩუმად};{ადრე};{იშვიათად}|Yavaş ve hızlı.
+dinle|{დაიღალე?}|Yoruldun mu?|Dinlendin mi?;Acıktın mı?;Geldin mi?|{დაღლილი} yorgun demekti.
+
+@ 5|Okuma|Dergiye mektup
+resim: foto/1f4f0
+soz: ჟურნალი = dergi
+soz: მკითხველი = okur
+soz: პასუხი = yanıt
+soz: მაღვიძარა = çalar saat|foto/23f0
+soz: ვიღვიძებ = uyanıyorum
+oku: პატივცემულო ჟურნალო! პრობლემა მაქვს: დილით ვერ ვიღვიძებ. = Sayın dergi! Bir sorunum var: Sabahları uyanamıyorum.
+oku: მაღვიძარა რეკავს, მაგრამ მე ისევ მძინავს. = Çalar saat çalıyor ama ben uyumayı sürdürüyorum.
+oku: სკოლაში ყოველდღე ვიგვიანებ. რა უნდა გავაკეთო? გიორგი = Okula her gün geç kalıyorum. Ne yapmalıyım? Giorgi
+oku: პასუხი: ძვირფასო გიორგი! მაღვიძარა შორს უნდა დადო, კარადაზე. = Yanıt: Sevgili Giorgi! Çalar saati uzağa, dolabın üstüne koymalısın.
+oku: მაშინ უნდა ადგე და გამორთო. = O zaman kalkıp kapatman gerekir.
+oku: ერთი კვირის შემდეგ: გმადლობთ! ახლა კარადაზე მძინავს. გიორგი = Bir hafta sonra: Teşekkürler! Artık dolabın üstünde uyuyorum. Giorgi
+soz: რეკავს = çalıyor
+soz: ვიგვიანებ = geç kalıyorum
+soz: დადო = koyasın
+soz: ადგე = kalkasın
+soz: შემდეგ = sonra
+anlat: Öğüt verme kalıpları: {უნდა ...} “-melisin”, {სჯობს ...} “... daha iyi olur”, {სცადე ...!} “... dene!”
+anlat: Şimdi sen yaz: Bir arkadaşın telefonunu elinden bırakamıyor. Ona iki öğüt yaz.
+[dene]
+sec|Giorgiʼnin sorunu ne?|Sabah uyanamıyor.|Gece korkuyor.;Çalar saati yok.;Okulu sevmiyor.|{დილით ვერ ვიღვიძებ.}
+sec|Dergi ne öneriyor?|saati uzağa koymayı|erken yatmayı;okulu değiştirmeyi;iki saat almayı|{მაღვიძარა შორს უნდა დადო}
+resim|foto/23f0|{მაღვიძარა}|{ტელეფონი};{კარადა};{ელემენტი}|Çalar saat {მაღვიძარა} demektir.
+[test]
+sec|Öğüt neden işe yaramadı?|Giorgi dolabın üstünde uyumaya başladı.|Saat bozuldu.;Dolap kırıldı.;Mektup kayboldu.|{ახლა კარადაზე მძინავს.}
+sec|{მკითხველი} kimdir?|okur|yazar;satıcı;şoför|{კითხულობს} okuyor sözcüğünden.
+sirala|“Ne yapmalıyım?”|{ახლა რა უნდა გავაკეთო?}|{გააკეთა}|{უნდა} + istek biçimi. Cümlede {ახლა} “şimdi” de var.
+sec|{ერთი კვირის შემდეგ} ne demektir?|bir hafta sonra|bir hafta önce;pazar günü;her hafta|{შემდეგ} sonra demektir.
+dinle|{სკოლაში ვიგვიანებ.}|Okula geç kalıyorum.|Okulda uyuyorum.;Okula erken gidiyorum.;Okulu seviyorum.|{ვიგვიანებ} geç kalıyorum demektir.
+
+@ 6|Kültür|Borcomiʼnin suyu
+soz: მინერალური წყალი = maden suyu
+soz: წყარო = kaynak, pınar
+soz: გემო = tat
+soz: მლაშე = tuzlu (tat)
+soz: ბოთლი = şişe
+oku: ბორჯომი პატარა ქალაქია მთებში. იქ ცნობილი წყაროა. = Borcomi dağların arasında küçük bir şehirdir. Orada ünlü bir kaynak var.
+oku: პარკში წყალი თბილია და ცოტა მლაშე. = Parkta su ılık ve biraz tuzludur.
+oku: ტურისტები ბოთლებით მოდიან და წყაროსთან დგანან. = Turistler şişelerle gelir ve kaynağın başında dururlar.
+oku: „გემრიელია?“ ჰკითხა დედამ ლუკას. = “Lezzetli mi?” diye sordu annesi Lukaʼya.
+oku: ლუკამ ერთი ჭიქა დალია: „მმმ ... საინტერესოა!“ = Luka bir bardak içti: “Mmm ... ilginç!”
+kultur: Borcomi suyu volkanik kökenlidir ve Gürcistanʼın en tanınmış maden suyudur. Şişelenmesi 19. yüzyılda başladı. Parktaki kaynağa geleneksel olarak {ეკატერინეს წყარო}, “Ekaterineʼnin Pınarı” denir. Kaynaktan içilen su gazsızdır, gazı şişelenirken eklenir.
+anlat: Lukaʼnın {საინტერესოა} yanıtı kibar bir kaçıştır: Beğenmediğini söylemeden söylüyor!
+[dene]
+sec|Parktaki su nasıldır?|ılık ve biraz tuzlu|buz gibi ve tatlı;sıcak ve şekerli;acı|{თბილია და ცოტა მლაშე.}
+sec|Luka suyu gerçekten beğendi mi?|Pek beğenmedi.|Çok beğendi.;Hiç içmedi.;İkinci bardağı istedi.|{საინტერესოა} kibar bir kaçış.
+dinle|{წყარო}|kaynak, pınar|şişe;deniz;tat|{წყარო} kaynak demektir.
+[test]
+sec|Kaynaktan çıkan suyun şişedekinden farkı ne?|gazsız olması|renkli olması;tatlı olması;pahalı olması|Kültür notuna bak.
+sec|{ბოთლი} ne demektir?|şişe|bardak;kaynak;park|{ბოთლი} şişe demektir.
+sirala|“Bir bardak su içti.”|{მან ერთი ჭიქა წყალი დალია.}|{ის}|Geçmişte {ის} → {მან}.
+sec|Borcomi nasıl bir yer?|dağların arasında küçük şehir|deniz kıyısında büyük şehir;çölde köy;ada|{პატარა ქალაქია მთებში.}
+sec|{მლაშე} hangi tattır?|tuzlu|tatlı;ekşi;acı|{მარილი} tuz, {მლაშე} tuzlu tat.
+
+@@ünite testi
+sec|Boşluğa ne gelir? {შენ მეტი უნდა ___.} (uyuyasın)|{დაიძინო}|{დაიძინოს};{დაიძინე};{დავიძინო}|“Sen” biçimi {-ო} ile biter.
+sec|Boşluğa ne gelir? {___ უნდა გააკეთოს დავალება.}|{ლუკამ}|{ლუკა};{ლუკას};{ლუკაზე}|{უნდა} ile yapan kişi {-მ} alır.
+dinle|{შეიძლება დავჯდე?}|Oturabilir miyim?|Kalkabilir miyim?;Oturmalı mıyım?;Kim oturdu?|{შეიძლება} izin ister.
+sirala|“Luka eve gitmeli.”|{ლუკა სახლში უნდა წავიდეს.}|{ლუკამ}|Gitmek fiilinde ek gelmez.
+sec|{აქ ცურვა არ შეიძლება.} ne demektir?|Burada yüzmek yasaktır.|Burada yüzebilirsin.;Burada yüzmelisin.;Burada yüzüyorlar.|{არ შეიძლება} olmaz demektir.
+sec|“Gelmelerini istiyorum.” hangisidir?|{მინდა, რომ მოვიდნენ.}|{მინდა მოვიდე.};{მინდა, რომ მოხვიდე.};{უნდა მოვიდეს.}|{-ნენ} onları gösterir.
+dinle|{ყოველდღე დავრბივარ.}|Her gün koşuyorum.|Her gün yüzüyorum.;Bugün koştum.;Hiç koşmam.|{დავრბივარ} koşuyorum demektir.
+resim|foto/1f3ca|{ცურვა}|{სირბილი};{ძილი};{ჭიდაობა}|Yüzme {ცურვა} demektir.
+esle|Eşleştir.|{ჟურნალი}=dergi;{პასუხი}=yanıt;{წყარო}=kaynak;{ბოსტნეული}=sebze||Ünitenin sözcükleri.
+yaz|“Uyku” sözcüğünü Gürcüce yaz.|{ძილი}||{ძ ი ლ ი}
