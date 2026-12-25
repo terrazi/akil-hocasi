@@ -1,0 +1,204 @@
+# ünite|C2|5|{ლექსის გადატანა}|Şiiri taşımak
+
+@ 1|Dil Bilgisi|Karar dili: ölçü mü, anlam mı?
+anlat: Şiir çeviren kişi her dizede bir şeyi seçer, bir şeyi bırakır. Gürcücede bu tartının kendi kalıpları var:
+soz: ვამჯობინებ = yeğlerim
+soz: ჯობს = daha iyidir
+soz: ხარჯზე = pahasına
+soz: შევინარჩუნო = koruyayım
+soz: დავთმო = vazgeçeyim, ödün vereyim
+orn: ვამჯობინებ აზრი შევინარჩუნო და რითმა დავთმო. = Anlamı korumayı, uyaktan vazgeçmeyi yeğlerim.
+orn: საზომი აზრის ხარჯზე არ უნდა გადარჩეს. = Ölçü, anlam pahasına kurtulmamalı.
+orn: თუ ორივე ვერ გადარჩება, ჯობს მუსიკა დარჩეს. = İkisi birden kurtulamıyorsa, müziğin kalması daha iyidir.
+anlat: {ვამჯობინებ}, {ჯობს}, {უნდა} sözlerinden sonra fiil istek kipine girer: {შევინარჩუნო, დარჩეს, გადარჩეს}. Karar, henüz gerçekleşmemiş bir iştir.
+anlat: {თუ} ile {თუნდაც} arasındaki farka dikkat: {თუ დავთმობ} (vazgeçersem: olasılık), {თუნდაც დავთმო} (vazgeçsem bile: göze alma).
+orn: თუნდაც რითმა დავთმო, სურათს არ დავთმობ. = Uyaktan vazgeçsem bile imgeden vazgeçmem.
+soz: თუნდაც = … bile, isterse
+[dene]
+sec|“Yeğlerim” hangisidir?|{ვამჯობინებ}|{დავთმობ};{გადარჩება};{ვკარგავ}|Tercih fiili.
+sec|{აზრის ხარჯზე} ne demektir?|anlam pahasına|anlam uğruna;anlama göre;anlamla birlikte|{ხარჯი}: harcama
+dinle|{სურათს არ დავთმობ.}|İmgeden vazgeçmem.|Resmi çizmem.;İmgeyi bulamam.;Resmi satarım.|Kararlılık.
+[test]
+sec|Boşluğa ne gelir? {ჯობს მუსიკა ___.}|{დარჩეს}|{დარჩა};{რჩება};{დარჩენილა}|İstek kipi.
+sec|Hangisi “göze alma” bildirir?|{თუნდაც დავთმო}|{თუ დავთმობ};{როცა დავთმე};{რადგან დავთმე}|Vazgeçsem bile.
+sirala|“Çevirmen anlamı korumayı yeğledi.”|{მთარგმნელმა აზრის შენარჩუნება ამჯობინა.}|{აზრმა}|{შენარჩუნება}: korumak
+sec|Karar kalıplarından sonra neden istek kipi gelir? (çıkarım)|{მოქმედება ჯერ მხოლოდ არჩევანია}|{მოქმედება უკვე დასრულდა};{მოქმედი უცნობია};{წინადადება კითხვაა}|Eylem henüz yalnız bir seçimdir.
+esle|Eşleştir.|{ვამჯობინებ}=yeğlerim;{ხარჯზე}=pahasına;{თუნდაც}=… bile;{ჯობს}=daha iyidir||Karar dili.
+
+@ 2|Dil Bilgisi|Uyak ve ses telafisi
+anlat: C1ʼde telafiyi düzyazıda gördün. Şiirde kayıp çoğu kez sestedir; ödeme de seste yapılır, ama başka bir yerde.
+soz: სრული რითმა = tam uyak
+soz: არასრული რითმა = yarım uyak
+soz: ასონანსი = ünlü yinelemesi
+soz: ზმნური რითმა = fiil uyağı
+anlat: Türkçede ek uyağı kolaydır: “gelir–verir–görür”. Gürcücede de fiil sonları birbirine benzer. Bu yüzden iki dilde de usta şair, farklı türden sözcükleri uyaklar: ad ile fiil, sıfat ile ad.
+orn: ადვილი რითმა ყურს აძინებს, მოულოდნელი აღვიძებს. = Kolay uyak kulağı uyutur, beklenmedik uyak uyandırır.
+anlat: Dört ödeme yolu: 1) Uyak gittiyse dize içinde ses yinelemesi. 2) Ölçü tutmuyorsa durakları koru. 3) Ses oyunu yitince imgeyi keskinleştir. 4) Sözcük oyunu öldüyse yanına, dizenin başka yerine yenisini kur.
+anlat: Uyarı: Telafi, süslemek değildir. Metinde olmayan bir düşünceyi değil, metinde olan bir etkiyi geri verirsin.
+orn: დაკარგული რითმა სტრიქონის შიგნით დაბრუნდა. = Yitirilen uyak dizenin içine geri döndü.
+soz: მოულოდნელი = beklenmedik
+soz: ეფექტი = etki
+[dene]
+sec|Ünlülerin yinelenmesine ne denir?|{ასონანსი}|{ცეზურა};{სრული რითმა};{ვერლიბრი}|Ses telafisi.
+sec|Kolay uyak kulağa ne yapar?|{აძინებს}|{აღვიძებს};{ატკენს};{ასწავლის}|Uyutur.
+dinle|{დაკარგული რითმა სტრიქონის შიგნით დაბრუნდა.}|Yitirilen uyak dizenin içine geri döndü.|Dizede uyak yoktu.;Uyak şiirin sonunu bozdu.;Yitik dizeyi buldum.|Telafi.
+[test]
+sec|Telafi neyi geri verir?|{ტექსტის ეფექტს}|{მთარგმნელის აზრს};{ახალ ამბავს};{სქოლიოს}|Metindeki etkiyi.
+sec|Ad ile fiili uyaklamak neden daha canlıdır? (çıkarım)|{მსგავსი ბგერა განსხვავებულ ფორმებს აერთებს}|{სახელი უფრო მოკლეა};{ზმნას რითმა არ აქვს};{მკითხველი ვერ ამჩნევს}|Benzer ses, farklı türleri birleştirir.
+sirala|“Beklenmedik uyak okuru uyandırdı.”|{მოულოდნელმა რითმამ მკითხველი გააღვიძა.}|{მკითხველს}|2. dizi: nesne yalın.
+sec|Hangisi telafi değil, eklemedir?|{თარგმანში ახალი აზრის ჩამატება}|{რითმის ნაცვლად ალიტერაცია};{ცეზურის შენარჩუნება};{სიტყვათა თამაშის სხვაგან გადატანა}|Metinde olmayan düşünce.
+esle|Eşleştir.|{სრული რითმა}=tam uyak;{არასრული რითმა}=yarım uyak;{ეფექტი}=etki;{მოულოდნელი}=beklenmedik||Ses telafisi.
+
+@ 3|Sözcük|Çeviri eleştirisinin sözcükleri
+resim: foto/2696
+soz: კრიტიკა = eleştiri
+soz: შეფასება = değerlendirme
+soz: სიზუსტე = kesinlik, doğruluk
+soz: ერთგულება = bağlılık, sadakat
+soz: ბუნებრივი = doğal
+soz: ხელოვნური = yapay
+soz: დამაჯერებელი = inandırıcı
+soz: მძიმე = ağır
+soz: ჟღერადობა = tını
+soz: ნიუანსი = ince ayrım
+soz: გამართლებული = haklı, yerinde
+soz: შემსრულებელი = icracı, yorumcu
+anlat: {ერთგულება} = {ერთ-} (bir) + {გულ} (yürek): “tek yürekli olma”. Çevirmen iki dile birden sadık kalabilir mi? Sözcüğün kendisi “tek” diyor; tartışma da bundan çıkıyor.
+anlat: {ხელოვნური} (yapay) ile {ხელოვნება} (sanat) aynı köktendir: {ხელი} (el). Elle yapılan, sanat da olur yapay da. Eleştirmenin işi ikisini ayırmaktır.
+anlat: İyi eleştiri “kötü” demez, yer gösterir: {მეორე სტრიქონი მძიმეა, რადგან ორი ზმნა ერთად დგას} (İkinci dize ağır, çünkü iki fiil yan yana duruyor).
+orn: შეფასება საბუთს ითხოვს და არა ხმამაღალ სიტყვას. = Değerlendirme kanıt ister, yüksek ses değil.
+[dene]
+sec|“Yapay” hangisidir?|{ხელოვნური}|{ბუნებრივი};{დამაჯერებელი};{ზუსტი}|{ხელი}: el
+sec|{ერთგულება} içinde hangi iki sözcük gizlidir?|bir ve yürek|iki ve dil;el ve söz;yol ve ev|{ერთი + გული}
+dinle|{შეფასება საბუთს ითხოვს.}|Değerlendirme kanıt ister.|Kanıt değer kaybetti.;Değerlendirmeyi yazdım.;Belge istemiyorum.|Eleştirinin kuralı.
+[test]
+sec|Hangi eleştiri en yararlıdır?|{მესამე სტრიქონში ტონი იცვლება}|{ცუდი თარგმანია};{არ მომწონს};{მშვენიერია}|Yer gösteriyor.
+sec|{ხელოვნური} ile {ხელოვნება} akrabalığı neyi düşündürür? (çıkarım)|{ხელოვნებასა და სიყალბეს ერთი ნაბიჯი აშორებს}|{ხელოვნება ყოველთვის ყალბია};{ხელი საჭირო არ არის};{ორივე უცხო სიტყვაა}|Sanatla yapaylık arasında bir adım vardır.
+sirala|“Eleştirmen ince ayrımı fark etti.”|{კრიტიკოსმა ნიუანსი შენიშნა.}|{კრიტიკოსი}|{შენიშნა}: fark etti
+sec|{შემსრულებელი} sözcüğü çevirmen için de kullanılırsa çeviri neye benzetilir?|{მუსიკის შესრულებას}|{ნივთის ყიდვას};{ამინდის პროგნოზს};{გზის შეკეთებას}|Bir bestenin yorumuna.
+esle|Eşleştir.|{შეფასება}=değerlendirme;{ნიუანსი}=ince ayrım;{ბუნებრივი}=doğal;{მძიმე}=ağır||Eleştiri sözlüğü.
+
+@ 4|Konuşma|İki çeviri yarışıyor
+resim: foto/1f40e
+soz: ჟიური = jüri
+soz: ცხენი = at
+soz: გადავწონეთ = tarttık
+anlat: Dize Barataşviliʼnin “Merani”sindendir (1842): {მირბის, მიმაფრენს უგზო-უკვლოდ ჩემი მერანი}. İki çeviri jüri önünde:
+anlat: Birinci çeviri: “Koşuyor Meraniʼm; yol iz tanımadan uçuruyor beni.” İkinci çeviri: “Koşar, uçurur, yolsuz izsiz, beni Meranʼım.”
+kon: ჟიური: ანა, რატომ ეს თარგმანი? = Ana, neden bu çeviri?
+kon: ანა: პირველი ვარიანტი გასაგებია. თურქი მკითხველი მაშინვე ხედავს ცხენს. = Birinci sürüm anlaşılır. Türk okur atı hemen görür.
+kon: ჟიური: ლევან? = Levan?
+kon: ლევანი: ხედავს, მაგრამ ვერ გრძნობს. დედანში ხუთი, ოთხი, ხუთია. ეს ცხენის ნაბიჯია. = Görüyor ama duyumsamıyor. Özgün metinde beş, dört, beş var. Bu, atın adımıdır.
+kon: ანა: შენს ვარიანტში „მე“ ძალიან გვიან ჩანს. = Senin sürümünde “ben” çok geç görünüyor.
+kon: ლევანი: დედანშიც ასეა. ჯერ სირბილია, მერე მხედარი. = Özgün metinde de öyle. Önce koşu var, sonra binici.
+kon: ჟიური: ანა, რას დათმობდით? = Ana, neden vazgeçerdiniz?
+kon: ანა: საზომს. ლევანი რას დათმობდა? = Ölçüden. Levan neden vazgeçerdi?
+kon: ლევანი: სიმარტივეს. = Yalınlıktan.
+kon: ჟიური: ჩვენ გადავწონეთ. ბავშვების წიგნისთვის პირველი, სცენისთვის მეორე. = Tarttık. Çocuk kitabı için birincisi, sahne için ikincisi.
+kon: ანა: ესე იგი, არავინ მოიგო? = Yani kimse kazanmadı mı?
+kon: ჟიური: ლექსმა მოიგო. ორჯერ. = Şiir kazandı. İki kez.
+soz: მხედარი = binici, atlı
+soz: სიმარტივე = yalınlık
+soz: მოიგო = kazandı
+anlat: Jürinin sorusu altın değerindedir: “Neyi korudun?” değil, “Neden vazgeçtin?” Vazgeçtiğini bilen çevirmen bilinçli çalışmıştır.
+anlat: Kararın ölçütü amaçtır: Kimin için, nerede okunacak? Aynı dize iki yerde iki doğru çeviri ister.
+anlat: Şimdi sen konuş: İki çeviriden birini iki dakika savun; sonra rakibinin en güçlü kanıtını onun ağzından bir dakikada söyle.
+[dene]
+sec|Levan özgün metinde hangi sayıları duyuyor?|{ხუთი, ოთხი, ხუთი}|{ოთხი, ოთხი, ოთხი};{ხუთი, სამი, ხუთი};{შვიდი, შვიდი}|4. ünitedeki ölçü.
+sec|Jüri sahne için hangisini seçti?|{მეორე}|{პირველი};{ორივე};{არც ერთი}|Ses önemli.
+dinle|{ლექსმა მოიგო. ორჯერ.}|Şiir kazandı. İki kez.|Şiir iki kez yazıldı.;Şair kazanamadı.;Şiiri iki kez okuyun.|Jüri.
+[test]
+sec|“Neden vazgeçtin?” sorusu neyi ölçer? (çıkarım)|{არჩევანის გაცნობიერებულობას}|{თარგმანის სიგრძეს};{ენის ფასს};{მთარგმნელის ასაკს}|Seçimin bilinçli olmasını.
+sec|Levanʼın “önce koşu, sonra binici” kanıtı neye dayanır?|{სიტყვათა რიგს დედანში}|{საკუთარ გემოვნებას};{ლექსიკონის ფასს};{მსმენელის ასაკს}|Özgün söz sırası.
+sirala|“Jüri iki çeviriyi de tarttı.”|{ჟიურიმ ორივე თარგმანი აწონა.}|{თარგმანს}|2. dizi: nesne yalın.
+sec|Aynı dizeye iki doğru çeviri nasıl olabilir? (çıkarım)|{მიზანი და მკითხველი განსხვავებულია}|{ერთი მათგანი ყალბია};{დედანი ორია};{ჟიური დაიღალა}|Amaç ve okur farklı.
+esle|Eşleştir.|{მხედარი}=binici;{ცხენი}=at;{სიმარტივე}=yalınlık;{მოიგო}=kazandı||Yarışma.
+
+@ 5|Okuma|{ზედმეტი სიტყვა}
+resim: foto/1f4dc
+soz: ზედმეტი = fazla
+soz: უბის წიგნაკი = cep defteri
+soz: კონვერტი = zarf
+soz: ხელნაწერი = el yazısı
+soz: გაღმა = öte yakada
+anlat: Bu öykü ve içindeki dörtlük bu ders için yazıldı; kişiler düşseldir. İki zamanı ve iki çeviriyi izle: torununki ve dedeninki.
+anlat: Dörtlük (5+3 heceli): {მთის გაღმა შენი სახლია, / მთის აქეთ კიდევ ჩემია, / შუაში თოვლი გვიდევს და / გული კი გზაში ყოფილა.}
+oku: ბაბუას უბის წიგნაკში ნატომ ოთხი სტრიქონი იპოვა. = Nato, dedesinin cep defterinde dört dize buldu.
+oku: „მთის გაღმა შენი სახლია, მთის აქეთ კიდევ ჩემია.“ = “Dağın ötesinde senin evin var, berisinde de benimki.”
+oku: „შუაში თოვლი გვიდევს და გული კი გზაში ყოფილა.“ = “Aramızda kar var, yürekse meğer yoldaymış.”
+oku: ქვემოთ ეწერა: „ჰასანს, ართვინში.“ = Altında şöyle yazıyordu: “Hasanʼa, Artvinʼe.”
+oku: ნატომ თურქული უნივერსიტეტში ისწავლა. ლექსი ერთ საღამოში თარგმნა. = Nato Türkçeyi üniversitede öğrenmişti. Şiiri bir akşamda çevirdi.
+oku: ყოველი სიტყვა თავის ადგილზე იდგა. ის კმაყოფილი იყო და წერილი გაგზავნა. = Her sözcük yerli yerindeydi. Memnundu ve mektubu yolladı.
+oku: ერთი თვის შემდეგ სქელი კონვერტი მოვიდა. ჰასანი ოთხმოცდარვა წლის იყო. = Bir ay sonra kalın bir zarf geldi. Hasan seksen sekiz yaşındaydı.
+oku: „შვილო, მშვენიერი თარგმანია,“ წერდა ის. „მაგრამ ერთი სიტყვა გაკლია.“ = “Evladım, güzel bir çeviri,” diye yazıyordu. “Ama bir sözcüğün eksik.”
+oku: ნატომ დედანი ხელახლა დათვალა. არაფერი აკლდა. = Nato özgün metni yeniden saydı. Hiçbir şey eksik değildi.
+oku: კონვერტში მეორე ფურცელიც იდო, ყვითელი, ბაბუას ხელნაწერით. = Zarfta ikinci bir kâğıt daha vardı, sararmış, dedesinin el yazısıyla.
+oku: ეს იგივე ლექსი იყო, თურქულად. ბაბუას თვითონ უთარგმნია, სამოცი წლის წინ. = Bu aynı şiirdi, Türkçe. Meğer dedesi kendisi çevirmiş, altmış yıl önce.
+oku: მესამე სტრიქონში ერთი სიტყვა ზედმეტი იყო: „ველოდები“. = Üçüncü dizede bir sözcük fazlaydı: “Beklerim.”
+oku: ქართულში ეს სიტყვა არ ეწერა. = Gürcücesinde bu sözcük yazılı değildi.
+oku: ნატომ დიდხანს უყურა ორ ფურცელს. ბაბუას თურქული ცუდი იყო: ორი შეცდომა ერთ სტრიქონში. = Nato iki kâğıda uzun uzun baktı. Dedesinin Türkçesi kötüydü: bir dizede iki yanlış.
+oku: შემდეგ თავისი თარგმანი აიღო, კალამი მოძებნა და სიტყვა ჩაამატა. = Sonra kendi çevirisini aldı, bir kalem buldu ve sözcüğü ekledi.
+oku: შეცდომებიც ჩაამატა. ორივე. = Yanlışları da ekledi. İkisini de.
+soz: გაკლია = sende eksik
+soz: უთარგმნია = (meğer) çevirmiş
+soz: ველოდები = bekliyorum, beklerim
+soz: ჩაამატა = araya ekledi
+soz: თვითონ = kendisi
+anlat: Dedenin çevirisi (Türkçesi düzeltilmiş hâliyle): “Dağın ardında evin var, / bu yanda benim ocağım, / arada kar var, beklerim, / yürek yollara çıkmıştır.” Say: 5+3, dört kez!
+anlat: Dede, ana dilinde söyleyemediğini yabancı dilde söylemiştir. “Beklerim” özgün metinde yoktur, ama özgün metnin sakladığı şeydir. Çeviri burada aslından daha açık yüreklidir.
+orn: უცხო ენა ზოგჯერ უფრო გულახდილია. = Yabancı dil kimi zaman daha açık yüreklidir.
+anlat: {უთარგმნია} (3. dizi) dikkat: Nato görmedi, şimdi öğreniyor. Fiilin kendisi bir keşiftir.
+anlat: Şimdi sen yaz: Sevdiğin dört dizeyi (halk şiiri olabilir) Türkçeye ya da Gürcüceye çevir. Altına yirmi–yirmi beş cümlelik not yaz: Ölçü için ne yaptın? Hangi üç şeyden vazgeçtin? Eklediğin bir şey var mı, onu nasıl savunursun?
+soz: გულახდილი = açık yürekli
+[dene]
+sec|Nato şiiri nerede buldu?|{ბაბუას უბის წიგნაკში}|{უნივერსიტეტში};{ართვინში};{კონვერტში}|Cep defteri.
+sec|Dedenin çevirisindeki fazla sözcük hangisiydi?|{ველოდები}|{თოვლი};{გული};{სახლი}|Beklerim.
+dinle|{ერთი სიტყვა გაკლია.}|Bir sözcüğün eksik.|Bir sözcük söyle.;Sözünü tutmadın.;Bir sözcük fazla.|Hasanʼın mektubu.
+[test]
+sec|Dede neden “beklerim”i yalnız Türkçede yazdı? (çıkarım)|{მეგობრის ენაზე გულახდილობა გაუადვილდა}|{ქართული დაავიწყდა};{რითმა ითხოვდა};{ჰასანმა უკარნახა}|Dostunun dilinde açık olmak kolaylaştı.
+sec|Natoʼnun çevirisinin tam, ama eksik olduğunu hangi kanıt gösterir?|{დედანს არაფერი აკლდა, მაგრამ ჰასანს ერთი სიტყვა აკლდა}|{კონვერტი სქელი იყო};{ნატომ უნივერსიტეტში ისწავლა};{ფურცელი ყვითელი იყო}|Kanıt hangisi?
+sec|Nato yanlışları neden düzeltmedi? (çıkarım)|{შეცდომებშიც ბაბუას ხმა იყო}|{თურქული არ იცოდა};{კალამი გატყდა};{ჰასანმა აუკრძალა}|Yanlışlarda da dedesinin sesi vardı.
+sec|“Beklerim”i iki türlü okuyabiliriz. Hangileri?|{მთარგმნელის დამატება ან დედნის დაფარული აზრი}|{ამინდის ცნობა ან მისამართი};{რითმის წესი ან სათაური};{ხუმრობა ან ბრძანება}|İki okuma: ekleme ya da saklı anlam.
+sirala|“Dedem bu şiiri kendisi çevirmiş.”|{ბაბუას ეს ლექსი თვითონ უთარგმნია.}|{ბაბუამ}|3. dizi: yapan {-ს}
+
+@ 6|Çeviri|Atölye 1: “Merani”nin iki dizesi
+resim: foto/1f58b
+soz: ყორანი = kuzgun
+soz: თვალბედითი = kem gözlü, uğursuz
+soz: მომჩხავის = arkamdan gaklıyor
+soz: უგზო-უკვლოდ = yolsuz izsiz
+soz: მერანი = kanatlı, soylu at
+oku: მირბის, მიმაფრენს უგზო-უკვლოდ ჩემი მერანი, = Koşuyor, uçuruyor beni yolsuz izsiz Meraniʼm,
+oku: უკან მომჩხავის თვალბედითი შავი ყორანი. = Arkamdan gaklıyor kem gözlü kara kuzgun.
+anlat: Bu iki dize Nikoloz Barataşviliʼnindir (1817–1845). Yukarıdaki karşılıklar yalnız anlamı verir. Şimdi beş adımda şiiri taşıyalım.
+anlat: 1) Say. {მირბის, მიმაფრენს} (5) / {უგზო-უკვლოდ} (4) / {ჩემი მერანი} (5). İkinci dize de öyle.
+anlat: 2) Dinle. Dizeler {მერანი – ყორანი} uyağıyla biter: at ile kuzgun, umut ile uğursuzluk aynı sese bağlanır.
+anlat: 3) Karar ver. Türkçede “Meran – kuzgun” uyaklanmaz. Ölçüyü koruyup uyağı bırakıyoruz.
+anlat: 4) Öde. Uyağın yerine ikinci dizede “k” sesini yığıyoruz, kuzgunun sesi gibi: “Koşar, uçurur, / yolsuz izsiz, / beni Meranʼım. // Ardımdan gaklar / kem gözüyle / kapkara kuzgun.” (5+4+5, iki kez)
+anlat: 5) Hesap ver. Kayıp: uyak. Telafi: k sesi ve ölçü. Kuşku: “Meran” Türk okur için addır, özgün metinde ise at türüdür. Dipnot mu, “kanatlı atım” mı?
+orn: დანაკარგი ჩაიწერე, თორემ დაგავიწყდება, რომ დაკარგე. = Kaybı not et, yoksa yitirdiğini unutursun.
+anlat: İkinci örnek, Rustaveliʼden (A2ʼde tanıştın): {რასაცა გასცემ, შენია, რას არა, დაკარგულია}. Sekiz artı sekiz hece. Türkçesi, aynı ölçüyle: “Verdiğin hep senin olur, vermediğin yitip gider.” Say!
+kultur: “Merani” birçok dile, kimi dillere defalarca çevrildi. Şiir çevirisi yapan pek çok şair, bir şiirin son çevirisinin olmadığını söyler: Her kuşak kendi atını eyerler.
+anlat: Şimdi sen yaz: İki dizeyi kendi ölçünle yeniden çevir (7+7 ya da 5+4+5). Beş adımı tek tek yaz. Uyağı kurtarmayı dene; kurtardıysan ne ödediğini de söyle.
+[dene]
+sec|Özgün dizede at hangi sözcükle uyaklanır?|{ყორანი}|{უკვლოდ};{შავი};{უკან}|{მერანი – ყორანი}
+sec|Çeviride uyağın yerini ne aldı?|“k” sesinin yinelenmesi|bir dipnot;yeni bir öykü;üçüncü dize|Ses telafisi.
+dinle|{შავი ყორანი}|kara kuzgun|kara at;kör yol;ak güvercin|İkinci dizeden.
+[test]
+sec|{მერანი – ყორანი} uyağı anlamca ne yapar? (çıkarım)|{იმედსა და საფრთხეს ერთ ბგერაში აკავშირებს}|{ორ ცხენს ადარებს};{ლექსს ამოკლებს};{სახელს მალავს}|Umutla tehlikeyi tek seste bağlar.
+sec|“Kaybı not et” öğüdü neden önemlidir?|{თარგმანი დედანს არ უნდა დაგავიწყებდეს}|{ქაღალდი იაფია};{რითმა აკრძალულია};{მკითხველი ითხოვს ფულს}|Çeviri aslını unutturmamalı.
+sirala|“Kara kuzgun atı izliyordu.”|{შავი ყორანი ცხენს მისდევდა.}|{ყორანმა}|{მისდევდა}: peşindeydi; yapan yalın
+sec|“Son çeviri yoktur” düşüncesi neye dayanır? (çıkarım)|{ენა და მკითხველი თაობიდან თაობამდე იცვლება}|{დედანი იკარგება};{ლექსი უსასრულოდ გრძელია};{ლექსიკონი არ არსებობს}|Dil ve okur kuşaktan kuşağa değişir.
+esle|Eşleştir.|{ყორანი}=kuzgun;{მერანი}=soylu at;{უკან}=arkada;{შავი}=kara||Atölye.
+
+@@ünite testi
+sec|{თუნდაც რითმა დავთმო} ne demektir?|uyaktan vazgeçsem bile|uyağı bulursam;uyak kalsın diye;uyağı sevdiğim için|Göze alma.
+sec|{შევინარჩუნო} hangi kiptedir?|{კავშირებითი}|{ბრძანებითი};{წარსული};{კითხვითი}|İstek kipi: koruyayım.
+dinle|{საზომი აზრის ხარჯზე არ უნდა გადარჩეს.}|Ölçü, anlam pahasına kurtulmamalı.|Anlam ölçüye bağlı değildir.;Ölçü anlamı kurtarır.;Ölçü çok pahalıdır.|Karar dili.
+sirala|“Nato sözcüğü çeviriye ekledi.”|{ნატომ სიტყვა თარგმანში ჩაამატა.}|{ნატო}|{ჩაამატა}: araya ekledi
+sec|{დამაჯერებელი} ne demektir?|inandırıcı|yapay;ağır;eksik|Eleştiri sözcüğü.
+sec|{უთარგმნია} biçimi okura ne duyurur?|{ნატო ამას ახლა იგებს}|{ნატომ თვითონ ნახა};{ეს ხვალ მოხდება};{ეს ბრძანებაა}|3. dizi: sonradan öğrenme.
+sec|Jürinin kararını ne belirledi?|{მიზანი}|{ავტორის ასაკი};{სტრიქონის ფასი};{ამინდი}|Kim için, nerede?
+dinle|{უცხო ენა ზოგჯერ უფრო გულახდილია.}|Yabancı dil kimi zaman daha açık yüreklidir.|Yabancılar daha çok konuşur.;Yabancı dil zordur.;Dilini bilmeyen susar.|Dedenin sırrı.
+esle|Eşleştir.|{კონვერტი}=zarf;{ხელნაწერი}=el yazısı;{ზედმეტი}=fazla;{თვითონ}=kendisi||Ünitenin sözcükleri.
+yaz|“Eleştiri” sözcüğünü Gürcüce yaz.|{კრიტიკა}||{კ რ ი ტ ი კ ა}
