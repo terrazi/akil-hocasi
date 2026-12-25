@@ -1,0 +1,165 @@
+# ünite|A2|12|{Our planet}|Gezegenimiz
+
+@ 1|Sözcük|Doğa
+resim: kesif/do-orman
+soz: forest = orman|foto/1f332
+soz: waterfall = şelale|kesif/do-selale
+soz: valley = vadi
+soz: cliff = uçurum, falez
+soz: path = patika
+soz: wildlife = yaban hayatı
+soz: deer = geyik (tekil ve çoğul aynı)
+soz: fox – foxes = tilki – tilkiler|foto/1f98a
+soz: squirrel = sincap|foto/1f43f
+soz: eagle = kartal
+soz: litter = çöp (yere atılan)
+soz: recycle = geri dönüştürmek|foto/267b
+orn: There's a path through the valley. = Vadinin içinden geçen bir patika var.
+orn: Please don't drop litter. = Lütfen yere çöp atmayın.
+anlat: {Deer} de {sheep} ve {fish} gibidir: {one deer, ten deer}.
+[dene]
+resim|kesif/do-selale|{waterfall}|{valley};{cliff};{path}|Şelale {waterfall} demektir.
+dinle|{squirrel}|sincap|geyik;kartal;tilki|{Squirrel} sincap demektir.
+sec|“On geyik” hangisidir?|{ten deer}|{ten deers};{ten deeres};{ten of deer}|{Deer} çoğul eki almaz.
+[test]
+resim|foto/267b|{recycle}|{drop};{climb};{cut}|Geri dönüştürmek.
+sec|{Litter} nedir?|yere atılan çöp|küçük;mektup;merdiven|{Don't drop litter.}
+sirala|“Ormanın içinden bir patika var.”|{There is a path through the forest.}|{are}|{Through} içinden demektir.
+sec|İki dağ arasındaki alçak yer hangisidir?|{valley}|{cliff};{waterfall};{hill}|Vadi.
+esle|Eşleştir.|{eagle}=kartal;{path}=patika;{wildlife}=yaban hayatı;{cliff}=uçurum||Doğa.
+
+@ 2|Dil Bilgisi|{who, which, that}
+anlat: Bir kişiyi ya da şeyi uzunca tanıtmak için ilgi cümlesi kullanılır. Kişi için {who}, şey ve hayvan için {which}, ikisi için de {that}.
+orn: The woman who lives next door is a pilot. = Yan evde oturan kadın pilottur.
+orn: A compass is a thing which shows north. = Pusula, kuzeyi gösteren bir araçtır.
+orn: I like films that make me laugh. = Beni güldüren filmleri severim.
+anlat: Türkçede tanıtan bölüm öne geçer: “yan evde oturan kadın”. İngilizcede ad önce gelir: “the woman ← who lives next door”.
+anlat: Dikkat: {who} zaten özne olduğu için yeniden {she / he} konmaz: {the woman who she lives} yanlıştır.
+soz: compass = pusula|foto/1f9ed
+soz: show = göstermek
+[dene]
+sec|Boşluğa ne gelir? {The boy ___ sits next to me is funny.}|{who}|{which};{where};{he}|Kişi için {who}.
+sec|Boşluğa ne gelir? {This is the bus ___ goes to the beach.}|{which}|{who};{where};{it}|Şey için {which}.
+sec|{That} ne zaman kullanılabilir?|hem kişi hem şey için|yalnız kişi için;yalnız hayvan için;yalnız yer için|{films that make me laugh}
+[test]
+sec|Hangisi doğrudur?|{The man who sold me the car is my uncle.}|{The man which sold me the car is my uncle.};{The man who he sold me the car is my uncle.};{The man sold me the car who is my uncle.}|Kişi için {who}, {he} yinelenmez.
+sirala|“Süt içen bir kedim var.”|{I have a cat that drinks milk.}|{who}|Hayvan için {that} ya da {which}.
+sec|{the girl who won the race} ne demektir?|yarışı kazanan kız|kızın kazandığı yarış;yarışan kızlar;yarışı seven kız|{Who} kızı tanıtıyor.
+sec|{A baker is a person ___ makes bread.}|{who}|{which};{where};{whose}|Kişi için {who}.
+resim|foto/1f9ed|{a compass}|{a clock};{a map};{a key}|{A thing which shows north.}
+
+@ 3|Dil Bilgisi|{where} ve düşen sözcükler
+anlat: Yer için {where}: {This is the house where I was born.} Doğduğum ev.
+anlat: {Who, which, that} cümlenin nesnesiyse atılabilir: {the book (that) I read}, okuduğum kitap. Özne ise atılamaz: {the man who lives here}.
+anlat: Kolay test: Hemen ardından kişi geliyorsa ({I, you, she ...}) atabilirsin.
+orn: The film we saw was great. = Gördüğümüz film harikaydı.
+orn: The beach where we swam was empty. = Yüzdüğümüz kumsal boştu.
+kon: Quiz host: It's a place where you can borrow books. = Kitap ödünç alabileceğin bir yer.
+kon: Ravi: My brother's room! = Erkek kardeşimin odası!
+kon: Quiz host: No, a library. It's an animal that sleeps all winter. = Hayır, kütüphane. Bütün kış uyuyan bir hayvan.
+kon: Ravi: My brother! = Erkek kardeşim!
+kon: Quiz host: A hedgehog, Ravi. = Kirpi, Ravi.
+soz: quiz = bilgi yarışması
+[dene]
+sec|Boşluğa ne gelir? {That's the park ___ we play football.}|{where}|{which};{who};{that it}|Yer için {where}.
+sec|Hangisinde {that} atılabilir?|{the cake that you made}|{the dog that barks};{the man that lives here};{the bus that stops here}|Ardından kişi geliyor: {you}.
+dinle|{the film we saw}|gördüğümüz film|görmediğimiz film;film gören biz;görülecek film|{That} atılmış.
+[test]
+sec|{A place where you can see old things.} Neresi?|{a museum}|{a bakery};{a station};{a gym}|Eski eşyaları görebileceğin yer.
+sirala|“Doğduğum şehir küçük.”|{The town where I was born is small.}|{which}|Yer için {where}.
+sec|Hangisi yanlıştır?|{The woman lives here is a doctor.}|{The woman who lives here is a doctor.};{The book I read was long.};{The house where I live is old.}|Özne olan {who} atılamaz.
+sec|Raviʼye göre bütün kış kim uyur?|{his brother}|{the hedgehog};{the host};{the library}|{My brother!}
+sec|{An animal that can fly and makes honey.} Ne?|{a bee}|{an owl};{a cow};{a fox}|Uçar ve bal yapar.
+
+@ 4|Dinleme|Doğa yürüyüşü
+resim: kesif/do-dag
+soz: ranger = park görevlisi
+soz: rule = kural
+soz: feed = beslemek
+soz: camp = kamp yapmak|foto/1f3d5
+soz: protect = korumak
+soz: footprint = ayak izi|foto/1f463
+kon: Ranger: Welcome to the national park. Please stay on the path. = Ulusal parka hoş geldiniz. Lütfen patikadan ayrılmayın.
+kon: Nell: What's that footprint? = Şu ayak izi ne?
+kon: Ranger: That's a deer. It's an animal which visits us at night. = Geyik. Geceleri bizi ziyaret eden bir hayvan.
+kon: Nell: And that big one? Is it a bear? = Ya şu büyük olan? Ayı mı?
+kon: Ranger: There aren't any bears here. = Burada hiç ayı yok.
+kon: Nell: So who made it? = O zaman bunu kim yaptı?
+kon: Ranger: Er ... that's my foot. = Şey ... o benim ayağım.
+kon: Nell: Where are your boots? = Botlarınız nerede?
+kon: Ranger: A fox took them! = Bir tilki aldı!
+[dene]
+sec|Büyük ayak izi kimin?|{the ranger's}|{a bear's};{a deer's};{Nell's}|{that's my foot}
+sec|Ziyaretçiler nerede yürümeli?|{on the path}|{in the river};{on the grass};{under the trees}|{Please stay on the path.}
+dinle|{Please don't feed the deer.}|Lütfen geyikleri beslemeyin.|Lütfen geyikleri kovalamayın.;Lütfen geyiklere bakın.;Geyikler aç.|{Feed} beslemek demektir.
+[test]
+sec|Botlara ne oldu?|Tilki aldı.|Çamura battı.;Evde kaldı.;Küçük geldi.|{A fox took them!}
+sec|{protect} ne demektir?|korumak|göstermek;kaçmak;yakmak|{We protect wildlife.}
+sirala|“Lütfen patikadan ayrılmayın.”|{Please stay on the path.}|{leave}|{Stay on} üzerinde kalmak demektir.
+resim|foto/1f463|{footprints}|{boots};{leaves};{paths}|Ayak izleri.
+dinle|{an animal which visits us at night}|geceleri bizi ziyaret eden bir hayvan|geceleri ziyaret ettiğimiz hayvan;gece uyuyan hayvan;bizi gece gören kişi|{Which} hayvanı tanıtıyor.
+
+@ 5|Okuma|{The river clean-up} — Nehir temizliği
+resim: kesif/do-nehir
+soz: clean-up = temizlik etkinliği
+soz: plastic bag = plastik torba
+soz: tyre = lastik
+soz: bank = nehir kıyısı; banka
+soz: surprised = şaşırmış
+oku: On Saturday, thirty people who live near the river met at the bridge. They had gloves, bags and a small boat. = Cumartesi günü nehrin yakınında yaşayan otuz kişi köprüde buluştu. Eldivenleri, torbaları ve küçük bir tekneleri vardı.
+oku: They found plastic bottles, two tyres, a chair and a phone that was still ringing. = Plastik şişeler, iki lastik, bir sandalye ve hâlâ çalan bir telefon buldular.
+oku: Mr Patel, who is eighty, found his own hat. "The wind took it in 1998!" he said. = Seksen yaşındaki Bay Patel kendi şapkasını buldu. “Rüzgâr 1998ʼde almıştı!” dedi.
+oku: At four o'clock there were sixty bags of litter on the bank. Everybody was tired and dirty and happy. = Saat dörtte kıyıda altmış torba çöp vardı. Herkes yorgun, kirli ve mutluydu.
+oku: The next morning a duck with six babies was swimming under the bridge. = Ertesi sabah bir ördek altı yavrusuyla köprünün altında yüzüyordu.
+soz: own = kendi
+soz: everybody = herkes
+anlat: {Bank} iki anlamlıdır: para yatırılan banka ve nehir kıyısı. Anlamı cümle belirler.
+anlat: Şimdi sen yaz: Mahallende bir temizlik günü düzenle. Afiş için beş cümle yaz: ne, nerede, ne zaman, ne getirmeli, neden?
+[dene]
+sec|Kaç kişi geldi?|{thirty}|{sixty};{eighty};{six}|{thirty people who live near the river}
+sec|Bay Patel ne buldu?|{his own hat}|{a chair};{a duck};{a tyre}|{found his own hat}
+dinle|{a phone that was still ringing}|hâlâ çalan bir telefon|bozuk bir telefon;kayıp bir telefon;yeni bir telefon|{Still} hâlâ demektir.
+[test]
+sec|Bu metinde {bank} ne demektir?|nehir kıyısı|para yatırılan yer;köprü;tekne|{bags of litter on the bank}
+sec|Son cümle neden önemli?|Temizliğin işe yaradığını gösteriyor.|Ördeklerin çöp attığını gösteriyor.;Köprünün yıkıldığını anlatıyor.;Yeni bir sorun başlatıyor.|Ördek yavrularıyla geri gelmiş.
+sirala|“Nehrin yakınında yaşayan insanlar buluştu.”|{People who live near the river met.}|{which}|Kişi için {who}.
+sec|Kaç torba çöp toplandı?|60|30;6;80|{sixty bags of litter}
+sec|{own} sözcüğü {his own hat} içinde ne anlatır?|kendisine ait olduğunu|başkasının olduğunu;yeni olduğunu;küçük olduğunu|Kendi şapkası.
+
+@ 6|Kültür|Göller Bölgesi
+resim: kesif/do-gol
+soz: the Lake District = Göller Bölgesi
+soz: lake = göl|kesif/do-gol
+soz: mountain = dağ|foto/1f3d4
+soz: stone wall = taş duvar
+soz: writer = yazar
+orn: Windermere is the longest lake in England. = Windermere, İngiltereʼnin en uzun gölüdür.
+orn: Scafell Pike is the highest mountain in England. = Scafell Pike, İngiltereʼnin en yüksek dağıdır.
+kultur: Göller Bölgesi İngiltereʼnin en büyük ulusal parkıdır ve 2017ʼde UNESCO Dünya Mirası oldu. Tavşan Peterʼin yazarı Beatrix Potter ile şair William Wordsworth burada yaşadı. İlginç bir bilgi: Bölgede adı resmen {lake} olan tek göl vardır: {Bassenthwaite Lake}. Ötekiler {mere} ve {water} diye adlandırılır.
+kon: Hugo: How far is the lake? = Göl ne kadar uzakta?
+kon: Farmer: About a mile, over that hill. = Bir buçuk kilometre kadar, şu tepenin ardında.
+kon: Hugo: You said that an hour ago! = Bir saat önce de öyle dediniz!
+kon: Farmer: Yes. I don't change my mind. = Evet. Ben fikrimi değiştirmem.
+soz: change my mind = fikrimi değiştirmek
+[dene]
+sec|İngiltereʼnin en uzun gölü hangisidir?|{Windermere}|{Loch Ness};{Bassenthwaite};{Bushy}|{Windermere is the longest lake in England.}
+sec|Beatrix Potter hangi kahramanı yarattı?|Tavşan Peter|Şirin Ayı;Kırmızı Tilki;Kaptan Papağan|Kültür notuna bak.
+dinle|{the highest mountain}|en yüksek dağ|en uzun nehir;en derin göl;yüksek bir ağaç|{High – highest}
+[test]
+sec|Göller Bölgesi hangi yıl Dünya Mirası oldu?|2017|1810;1951;1998|Kültür notuna bak.
+sec|Çiftçinin yanıtı neden komik?|Hâlâ aynı uzaklığı söylüyor.|Göl kurumuş.;Hugo koşuyor.;Tepeyi satıyor.|{I don't change my mind.}
+sirala|“Burada yaşayan şair ünlüydü.”|{The poet who lived here was famous.}|{which}|Kişi için {who}.
+sec|{Lake District} adında {lake} ne demektir?|göl|dağ;orman;bölge|{District} ise bölge demektir.
+resim|foto/1f3d4|{mountain}|{lake};{valley};{beach}|Dağ {mountain} demektir.
+
+@@ünite testi
+sec|Boşluğa ne gelir? {A pilot is a person ___ flies planes.}|{who}|{which};{where};{what}|Kişi için {who}.
+sec|Boşluğa ne gelir? {This is the shop ___ I bought my bike.}|{where}|{who};{which it};{what}|Yer için {where}.
+dinle|{Please recycle this bottle.}|Lütfen bu şişeyi geri dönüştürün.|Lütfen bu şişeyi atın.;Lütfen şişeyi doldurun.;Bu şişe bisikletin.|{Recycle} geri dönüştürmek.
+sirala|“Seni güldüren kitapları seviyorum.”|{I like books that make you laugh.}|{who}|Şey için {that}.
+sec|Hangisinde {which} atılabilir?|{the hat which I lost}|{the train which goes north};{the dog which bit him};{the shop which opens at six}|Ardından kişi geliyor: {I}.
+sec|{footprint} nedir?|ayak izi|ayakkabı;parmak;baskı|{Foot} ayak, {print} iz.
+dinle|{The valley is beautiful.}|Vadi güzel.|Şelale güzel.;Uçurum tehlikeli.;Köy güzel.|{Valley} vadi demektir.
+sec|{The boys who play here} kimdir?|burada oynayan oğlanlar|burada oyun satanlar;oynanan yer;eskiden oynayanlar|{Who} oğlanları tanıtıyor.
+esle|Eşleştir.|{rule}=kural;{protect}=korumak;{litter}=çöp;{squirrel}=sincap||Ünitenin sözcükleri.
+yaz|“Orman” sözcüğünü İngilizce yaz.|{forest}||{f o r e s t}

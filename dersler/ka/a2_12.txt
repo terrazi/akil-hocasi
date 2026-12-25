@@ -1,0 +1,176 @@
+# ünite|A2|12|{ბუნება}|Doğa
+
+@ 1|Sözcük|Doğada
+resim: kesif/do-orman
+soz: ბუნება = doğa
+soz: ტყე = orman|foto/1f332
+soz: ჩანჩქერი = şelale|kesif/do-selale
+soz: ტბა = göl|kesif/do-gol
+soz: ბილიკი = patika
+soz: კლდე = kaya
+soz: ირემი = geyik
+soz: მგელი = kurt|foto/1f43a
+soz: არწივი = kartal
+soz: გარეული = yabani
+soz: შინაური = evcil
+soz: დაცული = korunan
+orn: ტყეში ირმები და მგლები ცხოვრობენ. = Ormanda geyikler ve kurtlar yaşar.
+orn: ბილიკი ჩანჩქერთან მიდის. = Patika şelaleye gidiyor.
+anlat: {ირემი → ირმები, მგელი → მგლები}: Bazı sözcüklerde son hecedeki ünlü çoğulda düşer. {მეზობელი → მეზობლები} sözcüğünü hatırla!
+[dene]
+resim|kesif/do-selale|{ჩანჩქერი}|{ტბა};{ბილიკი};{კლდე}|Şelale {ჩანჩქერი} demektir.
+dinle|{ბილიკი}|patika|orman;kartal;kaya|{ბილიკი} patika demektir.
+sec|{გარეული} sözcüğünün karşıtı hangisidir?|{შინაური}|{დაცული};{დიდი};{ძველი}|Yabani ve evcil.
+[test]
+resim|foto/1f43a|{მგელი}|{ირემი};{არწივი};{ცხენი}|Kurt {მგელი} demektir.
+sec|{მგელი} sözcüğünün çoğulu hangisidir?|{მგლები}|{მგელები};{მგელიები};{მგლიები}|Son hecedeki {ე} düşer.
+sec|Hangisi uçar?|{არწივი}|{ირემი};{მგელი};{კლდე}|Kartal uçar.
+sirala|“Ormanda büyük bir göl var.”|{ტყეში დიდი ტბა არის.}|{ტყე}|{ტბა} göl demektir.
+esle|Eşleştir.|{ბუნება}=doğa;{კლდე}=kaya;{ირემი}=geyik;{ტბა}=göl||Doğa.
+
+@ 2|Dil Bilgisi|{რომელიც}: “-en, -an”
+anlat: Bir adı uzunca tanıtmak için {რომელიც} kullanılır. Addan sonra gelir ve öncesine virgül konur.
+orn: კაცი, რომელიც აქ ცხოვრობს, მხატვარია. = Burada yaşayan adam ressamdır.
+orn: ეს არის ტყე, რომელიც ძალიან ძველია. = Bu, çok eski olan ormandır.
+anlat: Türkçede tanıtan bölüm öne geçer (“burada yaşayan adam”). Gürcücede ise ad önce söylenir, açıklaması arkadan gelir: “adam, ki burada yaşıyor”.
+anlat: Yer için {სადაც}, kişi genelse {ვინც}, şey genelse {რაც} kullanılır:
+orn: სოფელი, სადაც ბებია ცხოვრობს, მთაშია. = Ninemin yaşadığı köy dağdadır.
+orn: ვინც ადრე მოვა, ტორტს მიიღებს. = Erken gelen pastayı alacak.
+soz: რომელიც = -en, -an (ki o)
+soz: სადაც = -dığı yer
+soz: ვინც = kim ...-se, -en kişi
+soz: რაც = ne ...-se, -en şey
+[dene]
+sec|Boşluğa ne gelir? {გოგო, ___ მღერის, ჩემი დაა.}|{რომელიც}|{სადაც};{რატომ};{როდის}|Şarkı söyleyen kız.
+sec|Boşluğa ne gelir? {სახლი, ___ ვცხოვრობთ, ძველია.}|{სადაც}|{ვინც};{როცა};{რატომ}|Yaşadığımız ev: yer.
+sec|{რომელიც} nerede durur?|tanıttığı addan sonra|cümlenin en sonunda;fiilden sonra;adın önünde|Öncesine virgül konur.
+[test]
+sec|{კატა, რომელიც ხეზე ზის, შავია.} ne demektir?|Ağaçta oturan kedi siyahtır.|Siyah kedi ağaca çıktı.;Kedi siyah ağaçta oturuyor.;Ağaç siyahtır.|Kediyi {რომელიც} tanıtıyor.
+sirala|“Bu, Tiflisʼte yaşayan arkadaşım.”|{ეს ჩემი მეგობარია, რომელიც თბილისში ცხოვრობს.}|{სადაც}|Kişiyi tanıtmak için {რომელიც}.
+sec|Boşluğa ne gelir? {___ ბევრს კითხულობს, ბევრი იცის.}|{ვინც}|{სადაც};{რომ};{თუმცა}|Çok okuyan çok bilir.
+sec|{ყველაფერი, რაც მინდოდა} ne demektir?|istediğim her şey|hiçbir şey istemedim;her şeyi istiyorum;istediğim yer|{რაც} şey için kullanılır.
+dinle|{ადგილი, სადაც ვმუშაობ}|çalıştığım yer|çalıştığım gün;çalışan kişi;aradığım yer|{სადაც} yer bildirir.
+
+@ 3|Dil Bilgisi|{რომელიც} de ek alır
+anlat: {რომელიც} cümledeki görevine göre değişir. En sonda hep {-ც} kalır:
+orn: გოგო, რომელსაც გრძელი თმა აქვს = uzun saçı olan kız
+orn: კაცი, რომელმაც კატა იპოვა = kediyi bulan adam
+orn: სახლი, რომელშიც ვცხოვრობ = içinde yaşadığım ev
+orn: მეგობარი, რომელთანაც ვთამაშობ = birlikte oynadığım arkadaş
+anlat: Kural: {რომელი} sözcüğünü her zamanki gibi çek, sonuna {-ც} ekle. {-ს, -მა, -თან} varsa araya bir {ა} girer: {რომელს-ა-ც}.
+soz: რომელსაც = ki ona, ki onun
+soz: რომელმაც = ki o (geçmişte işi yapan)
+soz: რომელშიც = ki içinde
+soz: რომელთანაც = ki yanında, ki onunla
+[dene]
+sec|Boşluğa ne gelir? {ბიჭი, ___ ძაღლი ჰყავს}|{რომელსაც}|{რომელიც};{რომელმაც};{რომელშიც}|Sahip olan {-ს} alır.
+sec|Boşluğa ne gelir? {ქალი, ___ ტორტი გააკეთა}|{რომელმაც}|{რომელიც};{რომელსაც};{რომელთანაც}|Geçmişte işi yapan {-მა} alır.
+sec|{ოთახი, რომელშიც მძინავს} ne demektir?|içinde uyuduğum oda|temizlediğim oda;uyuyan kişi;yanındaki oda|{-ში} içinde demektir.
+[test]
+sec|Boşluğa ne gelir? {ეს არის ბავშვი, ___ ფანჯარა გატეხა.}|{რომელმაც}|{რომელიც};{რომელშიც};{სადაც}|Kıran, yani geçmişte işi yapan.
+sec|{კაცი, რომელსაც დიდი ქუდი ახურავს} kimdir?|büyük şapkalı adam|şapka satan adam;şapkasını arayan adam;şapkasız adam|{ახურავს} fiilinde kişi {-ს} alır.
+sec|Boşluğa ne gelir? {მასწავლებელი, ___ ვლაპარაკობ}|{რომელთანაც}|{რომელმაც};{რომელიც};{რომელშიც}|Birlikte konuşulan kişi {-თან} alır.
+sirala|“Yeşil gözleri olan kedi benimdir.”|{კატა, რომელსაც მწვანე თვალები აქვს, ჩემია.}|{რომელიც}|Sahip olan {-ს} alır.
+sec|Bütün biçimlerin sonunda hangi harf vardır?|{ც}|{ს};{ი};{მ}|{რომელიც, რომელსაც, რომელმაც ...}
+
+@ 4|Sözcük|Hava olayları
+resim: foto/1f308
+soz: ქარიშხალი = fırtına
+soz: ელვა = şimşek|foto/1f329
+soz: ქუხს = gök gürlüyor
+soz: სეტყვა = dolu (yağış)
+soz: ნისლი = sis|foto/1f32b
+soz: ცისარტყელა = gökkuşağı|foto/1f308
+soz: ამინდის პროგნოზი = hava tahmini
+soz: ხანძარი = yangın|foto/1f525
+kon: მამა: პროგნოზის მიხედვით, დღეს მზიანი დღეა. = Tahmine göre bugün güneşli bir gün.
+kon: დედა: ქოლგა წავიღოთ? = Şemsiye alalım mı?
+kon: მამა: რა საჭიროა? მზე ანათებს! = Ne gerek var? Güneş parlıyor!
+kon: ლუკა: მამა, ქუხს ... = Baba, gök gürlüyor ...
+kon: მამა: ეს ჩემი მუცელია! = O benim karnım!
+kon: დედა: და ელვაც შენი მუცელია? = Şimşek de mi karnın?
+soz: მიხედვით = göre
+soz: ანათებს = parlıyor, ışık veriyor
+soz: წავიღოთ = yanımıza alalım
+[dene]
+resim|foto/1f308|{ცისარტყელა}|{ელვა};{ნისლი};{სეტყვა}|Gökkuşağı {ცისარტყელა} demektir.
+dinle|{ქუხს.}|Gök gürlüyor.|Şimşek çakıyor.;Kar yağıyor.;Rüzgâr esiyor.|{ქუხს} gök gürlüyor demektir.
+sec|Hava tahmini ne diyordu?|güneşli|yağmurlu;karlı;sisli|{დღეს მზიანი დღეა}
+[test]
+sec|Baba gök gürültüsünü neye benzetti?|kendi karnına|davula;trene;arabaya|{ეს ჩემი მუცელია!}
+resim|foto/1f329|{ელვა}|{ხანძარი};{ცისარტყელა};{ნისლი}|Şimşek {ელვა} demektir.
+sec|Fırtınada ormanda ne yapmak gerekir?|{ხის ქვეშ არ უნდა დადგე.}|{ხის ქვეშ უნდა დადგე.};{ტბაში უნდა იცურო.};{კლდეზე უნდა ახვიდე.}|Şimşek varken ağaç altında durulmaz.
+sirala|“Yağmurdan sonra gökkuşağı görünüyor.”|{წვიმის შემდეგ ცისარტყელა ჩანს.}|{ნისლი}|{შემდეგ} sonra demektir.
+esle|Eşleştir.|{ქარიშხალი}=fırtına;{ნისლი}=sis;{სეტყვა}=dolu;{ხანძარი}=yangın||Hava ve doğa olayları.
+
+@ 5|Okuma|Ulusal park broşürü
+resim: kesif/do-dag
+soz: ეროვნული პარკი = ulusal park
+soz: წესი = kural
+soz: ნაგავი = çöp|foto/1f5d1
+soz: ცეცხლი = ateş|foto/1f525
+soz: ველური = vahşi
+soz: უსაფრთხო = güvenli
+oku: კეთილი იყოს თქვენი მობრძანება ეროვნულ პარკში! = Ulusal parka hoş geldiniz!
+oku: აქ არის ტყე, რომელიც ასობით წლისაა, და ბილიკები, რომლებიც მთაში ადის. = Burada yüzlerce yıllık bir orman ve dağa çıkan patikalar var.
+oku: წესები: იარეთ მხოლოდ ბილიკზე. = Kurallar: 1. Yalnız patikada yürüyün.
+oku: ნუ დატოვებთ ნაგავს! = 2. Çöp bırakmayın!
+oku: ცეცხლის დანთება მხოლოდ სპეციალურ ადგილას შეიძლება. = 3. Yalnız özel yerlerde ateş yakılabilir.
+oku: თუ დათვს ნახავთ, ნუ გაიქცევით. ნელა და მშვიდად წადით უკან. = 4. Ayı görürseniz koşmayın. Yavaşça ve sakince geri gidin.
+oku: ნუ აჭმევთ ცხოველებს! ირემს თქვენი სენდვიჩი არ სჭირდება. = 5. Hayvanları beslemeyin! Geyiğin sizin sandviçinize gereksinimi yok.
+soz: ასობით = yüzlerce
+soz: რომლებიც = -en, -an (çoğul)
+soz: დანთება = yakma (ateş)
+soz: სჭირდება = gereksinimi var
+kultur: Borcomi-Haragauli Ulusal Parkı 1995ʼte kuruldu, 2001ʼde ziyarete açıldı. Avrupaʼnın büyük ulusal parklarından biridir. İçinde geyikler, boz ayılar, kurtlar ve vaşaklar yaşar. Birkaç gün süren işaretli yürüyüş yolları vardır.
+anlat: Şimdi sen yaz: Okul bahçen için beş kurallı bir broşür hazırla. {ნუ} ve {უნდა} kullan.
+[dene]
+sec|Nerede yürümek gerekiyor?|{ბილიკზე}|{კლდეზე};{ტბაში};{ხეზე}|{იარეთ მხოლოდ ბილიკზე.}
+sec|Ayı görünce ne yapılmalı?|yavaşça geri gidilmeli|koşulmalı;yemek verilmeli;fotoğraf çekilmeli|{ნუ გაიქცევით.}
+dinle|{ნუ დატოვებთ ნაგავს!}|Çöp bırakmayın!|Çöpü getirin!;Çöpü yakın!;Çöp nerede?|{ნუ} yasak bildirir.
+[test]
+sec|Hayvanlar neden beslenmemeli?|Sizin yemeğinize gereksinimleri yok.|Aç değiller çünkü uyuyorlar.;Yemek pahalı.;Hayvan yok.|{არ სჭირდება}
+sec|{რომლებიც} neyin çoğuludur?|{რომელიც}|{რომ};{როცა};{რამდენი}|Birden çok ad tanıtılıyor: {ბილიკები, რომლებიც ...}
+sirala|“Yalnız patikada yürüyün!”|{იარეთ მხოლოდ ბილიკზე!}|{ტყეში}|{მხოლოდ} yalnız demektir.
+sec|Ateş nerede yakılabilir?|özel yerlerde|her yerde;ağaç altında;hiçbir yerde|{სპეციალურ ადგილას}
+sec|Borcomi-Haragauli Ulusal Parkı ne zaman ziyarete açıldı?|2001|1935;2015;1895|Kültür notuna bak.
+
+@ 6|Edebiyat|Doğayı konuşturan yazar: Vaja-Pşavela
+soz: ვაჟა-ფშაველა = Vaja-Pşavela
+soz: შველი = karaca
+soz: ნუკრი = karaca yavrusu
+soz: ნაამბობი = anlatılan öykü
+soz: მთიელი = dağlı
+oku: ვაჟა-ფშაველა მთაში დაიბადა, სოფელ ჩარგალში. = Vaja-Pşavela dağda, Çargali köyünde doğdu.
+oku: მის წიგნებში მთა, ხე და ცხოველი ლაპარაკობენ. = Kitaplarında dağ, ağaç ve hayvan konuşur.
+oku: „შვლის ნუკრის ნაამბობი“ პატარა შვლის ამბავია. = “Karaca Yavrusunun Öyküsü” küçük bir karacanın hikâyesidir.
+oku: ნუკრი თვითონ ჰყვება, როგორ ცხოვრობს ტყეში დედასთან ერთად. = Yavru, ormanda annesiyle nasıl yaşadığını kendisi anlatır.
+oku: ის ყველაფერს ხედავს: ყვავილს, წყალს, არწივს და ადამიანს, რომლისაც ეშინია. = Her şeyi görür: çiçeği, suyu, kartalı ve korktuğu insanı.
+soz: ადამიანი = insan
+soz: ეშინია = korkuyor
+kultur: Vaja-Pşavela (1861–1915) asıl adı Luka Razikaşvili olan şair ve yazardır. “Pşavili oğul” anlamına gelen takma adını, doğduğu Pşavi bölgesinden aldı.
+anlat: Kişileştirme: Cansız bir varlığa ya da hayvana insan özelliği vermek. “Dağ düşünüyordu” dersen dağı kişileştirmiş olursun.
+anlat: Bakış açısı: Aynı orman avcının gözüyle başka, karacanın gözüyle başka anlatılır. Yazar kimin gözüyle anlatacağını seçer.
+anlat: Şimdi sen yaz: Bir ağaç ol! “Ben” diyerek beş cümleyle bir gününü anlat: {მე ხე ვარ ...}
+[dene]
+sec|“Karaca Yavrusunun Öyküsü”nü kim anlatır?|karaca yavrusu|avcı;yazarın annesi;kartal|{ნუკრი თვითონ ჰყვება}
+sec|Kişileştirme hangisidir?|Dağ düşünüyordu.|Dağ yüksekti.;Dağa çıktık.;Dağda kar vardı.|Dağa insan özelliği veriliyor.
+dinle|{ადამიანი}|insan|hayvan;orman;yazar|{ადამიანი} insan demektir.
+[test]
+sec|Vaja-Pşavela nerede doğdu?|{ჩარგალში}|{თბილისში};{ბათუმში};{სხვიტორში}|{სოფელ ჩარგალში}
+sec|Karaca yavrusu kimden korkuyor?|{ადამიანის}|{ყვავილის};{წყლის};{დედის}|{ადამიანს, რომლისაც ეშინია}
+sec|Hangi cümle ağacın gözüyle yazılmıştır?|{ჩემს ტოტზე ჩიტი ზის.}|{ხეზე ჩიტი ზის.};{ხე დიდია.};{ტყეში ბევრი ხეა.}|{ჩემს ტოტზე} “dalımda” demektir: Ağaç konuşuyor.
+sirala|“Kitaplarında hayvanlar konuşur.”|{მის წიგნებში ცხოველები ლაპარაკობენ.}|{ცხოველს}|{მის} onun demektir.
+sec|{ნაამბობი} ne demektir?|anlatılan öykü|dağ;şarkı;orman|{ამბავი} öykü sözcüğüyle akrabadır.
+
+@@ünite testi
+sec|Boşluğa ne gelir? {წიგნი, ___ მაგიდაზეა, ჩემია.}|{რომელიც}|{ვინც};{სადაც};{რომელმაც}|Masadaki kitap.
+sec|Boşluğa ne gelir? {ქალაქი, ___ დავიბადე, პატარაა.}|{სადაც}|{ვინც};{რაც};{რომელმაც}|Doğduğum şehir: yer.
+sec|Boşluğa ne gelir? {ბიჭი, ___ წითელი ბურთი აქვს}|{რომელსაც}|{რომელიც};{რომელმაც};{სადაც}|Sahip olan {-ს} alır.
+dinle|{ტყეში მგლები ცხოვრობენ.}|Ormanda kurtlar yaşar.|Ormanda geyik yaşar.;Dağda kurtlar vardı.;Kurtlar ormana gitti.|{მგელი} → {მგლები}
+sirala|“Çok okuyan çok bilir.”|{ვინც ბევრს კითხულობს, ბევრი იცის.}|{სადაც}|{ვინც} -en kişi demektir.
+resim|foto/1f32b|{ნისლი}|{ელვა};{სეტყვა};{ცეცხლი}|Sis {ნისლი} demektir.
+sec|Parkta çöpü ne yapmalı?|{თან უნდა წაიღო.}|{ტბაში უნდა გადააგდო.};{ხის ქვეშ უნდა დატოვო.};{ირემს უნდა აჭამო.}|Yanında götürmelisin.
+dinle|{ჩანჩქერი, რომელიც ტყეშია}|ormandaki şelale|şelaledeki orman;ormanın gölü;dağdaki patika|{რომელიც} şelaleyi tanıtıyor.
+esle|Eşleştir.|{წესი}=kural;{ნაგავი}=çöp;{ცეცხლი}=ateş;{ადამიანი}=insan||Ünitenin sözcükleri.
+yaz|“Orman” sözcüğünü Gürcüce yaz.|{ტყე}||{ტ ყ ე}
