@@ -1,0 +1,198 @@
+# ünite|C2|19|{კვლევის მაგიდა}|Araştırma masası
+
+@ 1|Dil Bilgisi|Boşluk ve soru
+anlat: Araştırma yazısı bir boşlukla başlar: Biliyoruz ki …, ama bilmiyoruz ki … . Bu iki cümlenin arasındaki “ama” bütün yazıyı taşır.
+soz: კვლევა = araştırma
+soz: ხარვეზი = boşluk, eksiklik
+soz: შესწავლილია = incelenmiştir
+soz: უცნობია = bilinmiyor
+orn: ეს საკითხი კარგადაა შესწავლილი. = Bu konu iyi incelenmiştir.
+orn: თუმცა უცნობია, როგორ იცვლება ის დროთა განმავლობაში. = Ancak zaman içinde nasıl değiştiği bilinmiyor.
+orn: წინამდებარე ნაშრომი ამ ხარვეზის შევსებას ისახავს მიზნად. = Bu çalışma bu boşluğu doldurmayı amaçlıyor.
+anlat: {წინამდებარე}: “önde duran”, yani “elinizdeki”. Akademik Gürcücede yazar “ben” yerine çalışmayı konuşturur.
+anlat: Boşluk türleri: hiç bakılmamış (en zayıfı: belki bakmaya değmediği içindir), çelişkili bulgular (güçlü), yanlış yerde aranmış (en güçlü).
+anlat: İyi soru üç sınavdan geçer: Yanıtlanabilir mi? Yanıtı “hayır” da olabilir mi? Yanıt kimin işine yarar?
+soz: წინამდებარე = elinizdeki, işbu
+soz: ნაშრომი = çalışma, eser
+[dene]
+sec|“Boşluk” hangisidir?|{ხარვეზი}|{დასკვნა};{ნაშრომი};{მიზანი}|Bilgideki eksik yer.
+sec|{თუმცა} burada ne işe yarar?|bilinenle bilinmeyeni karşı karşıya koyar|sonucu özetler;teşekkür bildirir;örnek ekler|Ancak.
+dinle|{ეს საკითხი კარგადაა შესწავლილი.}|Bu konu iyi incelenmiştir.|Bu konuyu kimse bilmiyor.;Bu soruyu iyi yanıtladın.;Konu değişti.|Bilinen.
+[test]
+sec|“Kimse bakmadı” neden tek başına zayıf bir gerekçedir? (çıkarım)|{იქნებ საკითხი საინტერესო არ არის}|{ყველამ უკვე ნახა};{ის ძალიან გრძელია};{რეცენზენტი ბრაზობს}|Belki konu ilgi çekici değildir.
+sec|Yanıtı yalnız “evet” olabilen soru neden araştırma sorusu değildir? (çıkarım)|{ის ვერაფერს ამოწმებს}|{ის ზრდილობიანია};{ის მოკლეა};{ის ძველია}|Hiçbir şeyi sınamaz.
+sirala|“Çalışma bu boşluğu dolduruyor.”|{ნაშრომი ამ ხარვეზს ავსებს.}|{ნაშრომმა}|1. dizi: nesne {-ს}
+sec|“Zaman içinde” hangisidir?|{დროთა განმავლობაში}|{დროებით};{უდროოდ};{დროულად}|Kalıp.
+esle|Eşleştir.|{კვლევა}=araştırma;{უცნობია}=bilinmiyor;{წინამდებარე}=elinizdeki;{ნაშრომი}=çalışma||Giriş dili.
+
+@ 2|Dil Bilgisi|Yöntem, bulgu ve hakeme yanıt
+anlat: Yöntemde Gürcüce edilgen ya da “biz” kullanır; bulguda sayı konuşur; tartışmada ölçülü fiiller.
+soz: მეთოდი = yöntem
+soz: შედეგი = sonuç, bulgu
+soz: ჩატარდა = yapıldı, yürütüldü
+soz: მიუთითებს = işaret ediyor
+orn: გამოკითხვა ჩატარდა ორ სოფელში. = Anket iki köyde yapıldı.
+orn: შედეგები მიუთითებს, რომ ... = Sonuçlar gösteriyor ki …
+anlat: Güç merdiveni: {ამტკიცებს} (kanıtlıyor) > {აჩვენებს} (gösteriyor) > {მიუთითებს} (işaret ediyor) > {შესაძლოა} (olabilir). Verinin taşıyabileceğinden bir basamak yukarı çıkma.
+anlat: Hakeme yanıtın dili: teşekkür, yapılan değişiklik, sayfa numarası. Karşı çıkıyorsan gerekçe.
+orn: გმადლობთ შენიშვნისთვის. ტექსტი შესწორებულია, იხილეთ მეოთხე გვერდი. = Uyarınız için teşekkürler. Metin düzeltildi, dördüncü sayfaya bakınız.
+orn: ამ საკითხში რეცენზენტს ვერ დავეთანხმებით შემდეგი მიზეზით: ... = Bu konuda hakeme şu nedenle katılamıyoruz: …
+soz: რეცენზენტი = hakem (dergi)
+soz: იხილეთ = bakınız
+[dene]
+sec|En güçlü savı hangi fiil bildirir?|{ამტკიცებს}|{მიუთითებს};{შესაძლოა};{აჩვენებს}|Kanıtlıyor.
+sec|{იხილეთ} nerede kullanılır?|okuru bir sayfaya yönlendirirken|veda ederken;sayı sayarken;özür dilerken|Bakınız.
+dinle|{გამოკითხვა ჩატარდა ორ სოფელში.}|Anket iki köyde yapıldı.|İki köy anketi reddetti.;Anketi iki kişi hazırladı.;İkinci köye gidilmedi.|Yöntem.
+[test]
+sec|Yirmi kişilik ankete hangi fiil yakışır?|{მიუთითებს}|{საბოლოოდ ამტკიცებს};{ყველას აიძულებს};{უარყოფს ყოველგვარ ეჭვს}|Küçük veri, ölçülü fiil.
+sec|Hakeme sayfa numarası vermek neden kibarlıktır? (çıkarım)|{ის რეცენზენტის დროს ზოგავს}|{ის ტექსტს აგრძელებს};{ის შეცდომას მალავს};{ის ქებას ითხოვს}|Onun zamanını korur.
+sirala|“Hakemin uyarısını dikkate aldık.”|{რეცენზენტის შენიშვნა გავითვალისწინეთ.}|{შენიშვნას}|2. dizi: nesne yalın.
+sec|Hakeme karşı çıkarken ne zorunludur?|{მიზეზი}|{ბოდიში};{ხუმრობა};{სიჩუმე}|Gerekçe.
+esle|Eşleştir.|{მეთოდი}=yöntem;{შედეგი}=bulgu;{ჩატარდა}=yapıldı;{შესაძლოა}=olabilir||Makale.
+
+@ 3|Sözcük|Araştırma terimleri
+resim: foto/1f50e
+soz: ანოტაცია = özet (makale başında)
+soz: საკვანძო სიტყვა = anahtar sözcük
+soz: ჰიპოთეზა = varsayım, hipotez
+soz: შერჩევა = örneklem; seçim
+soz: მონაცემები = veriler
+soz: გაზომვა = ölçme
+soz: დაკვირვება = gözlem
+soz: შეზღუდვა = sınırlılık, kısıt
+soz: ციტირება = alıntılama, atıf
+soz: პლაგიატი = intihal
+soz: დისერტაცია = doktora tezi
+soz: დაცვა = savunma; koruma
+anlat: {საკვანძო} ({კვანძი}: düğüm): “düğüme ilişkin”. Türkçe anahtarla açar, Gürcüce düğümü gösterir: Metnin iplikleri orada birleşir.
+anlat: {დაცვა} hem korumak hem savunmaktır. Tez “korunur”: Yazar onu soruların yağmurundan geçirir.
+anlat: {დაკვირვება} ({აკვირდება}: dikkatle bakıyor): Gözlem, bakmak değil, uzun bakmaktır.
+orn: შეზღუდვის აღიარება სისუსტე არ არის. = Sınırlılığı kabul etmek zayıflık değildir.
+[dene]
+sec|“Gözlem” hangisidir?|{დაკვირვება}|{გაზომვა};{ციტირება};{დაცვა}|Uzun bakmak.
+sec|{საკვანძო} hangi sözcükten gelir?|düğüm|anahtar;kapı;baş|{კვანძი}
+dinle|{შეზღუდვის აღიარება სისუსტე არ არის.}|Sınırlılığı kabul etmek zayıflık değildir.|Zayıf çalışma sınırlandırıldı.;Sınırı aşmak yasak.;Zayıflığını itiraf etti.|Dürüstlük.
+[test]
+sec|Kaynak göstermeden alıntılamak nedir?|{პლაგიატი}|{ანოტაცია};{შერჩევა};{ჰიპოთეზა}|İntihal.
+sec|Hangisi örneklemle ilgilidir?|{ვინ გამოვკითხეთ და რატომ ისინი}|{როდის დაიბეჭდა წიგნი};{რა ფერისაა ყდა};{ვინ დაიცვა თეზისი}|Kime sorduk, neden onlara?
+sirala|“Veriler varsayımı doğrulamadı.”|{მონაცემებმა ჰიპოთეზა არ დაადასტურა.}|{ჰიპოთეზას}|2. dizi: nesne yalın.
+sec|Sınırlılığı yazmak okura ne kazandırır? (çıkarım)|{იცის, სადამდე შეიძლება შედეგის ნდობა}|{ნაკლებს კითხულობს};{ავტორს ეცოდება};{კვლევას აღარ სჭირდება მეთოდი}|Sonuca nereye dek güvenebileceğini bilir.
+esle|Eşleştir.|{მონაცემები}=veriler;{გაზომვა}=ölçme;{ჰიპოთეზა}=varsayım;{ანოტაცია}=özet||Araştırma.
+
+@ 4|Konuşma|Tez savunması
+resim: foto/1f393
+soz: კომისია = kurul
+soz: დისერტანტი = tez savunan
+soz: შემთხვევითი = rastgele, tesadüfi
+anlat: Lali tezini savunuyor: “Köy çeşmelerinin adları”. Kurul üyesi Prof. Maisuradze zor sorular soruyor. (Kişiler düşseldir.)
+kon: პროფესორი: თქვენ ოთხმოცი წყარო აღწერეთ. რატომ არა ასი? = Seksen çeşme betimlediniz. Neden yüz değil?
+kon: ლალი: ოცი უკვე დამშრალი იყო. დანართში მათი სიაა. = Yirmisi çoktan kurumuştu. Listeleri ektedir.
+kon: პროფესორი: მაშინ თქვენი დასკვნა მხოლოდ ცოცხალ წყაროებს ეხება. = O zaman sonucunuz yalnız yaşayan çeşmeleri kapsıyor.
+kon: ლალი: დიახ, და ეს შეზღუდვა მესამე თავში მიწერია. = Evet, bu sınırlılığı üçüncü bölümde yazdım.
+kon: პროფესორი: იქნებ სახელები შემთხვევითია? = Belki adlar rastgeledir?
+kon: ლალი: ეს ჰიპოთეზა შევამოწმე. ორმოცდაათი წყარო ქალის სახელს ატარებს. შემთხვევით ამდენი არ გამოვიდოდა. = Bu varsayımı sınadım. Elli çeşme kadın adı taşıyor. Rastgele bu kadar çıkmazdı.
+kon: პროფესორი: რატომ ქალის? = Neden kadın adı?
+kon: ლალი: არ ვიცი. = Bilmiyorum.
+kon: პროფესორი: როგორ თუ არ იცით? = Nasıl bilmezsiniz?
+kon: ლალი: მაქვს სამი ვარაუდი და არც ერთი საბუთი. ვარაუდებს თუ გნებავთ, გეტყვით. = Üç tahminim var, tek bir kanıtım yok. İsterseniz tahminleri söylerim.
+kon: პროფესორი: არა, გმადლობთ. ეს პასუხი საკმარისია. = Hayır, teşekkür ederim. Bu yanıt yeterli.
+soz: დანართი = ek (belge)
+soz: ვარაუდი = tahmin
+soz: საბუთი = kanıt, belge
+soz: დამშრალი = kurumuş
+anlat: Laliʼnin dört hamlesi: eksiği listeyle göster, sınırı önceden yazmış ol, karşı varsayımı sına, bilmediğini bil. {„არ ვიცი“}, tahmin ile kanıtı ayırabilen kişinin ağzında güçtür.
+anlat: Özet beş cümledir: konu, boşluk, yöntem, bulgu, anlam. Her birine bir cümle; altıncı cümle süstür.
+anlat: Şimdi sen konuş: Yaptığın (ya da düşlediğin) küçük bir araştırmayı iki dakikada anlat. Biri üç zor soru sorsun; birine {„არ ვიცი, მაგრამ ...“} ile yanıt ver.
+[dene]
+sec|Lali kaç çeşme betimledi?|{ოთხმოცი}|{ასი};{ოცი};{ორმოცდაათი}|Yirmisi kurumuştu.
+sec|Kurumuş çeşmelerin listesi nerede?|{დანართში}|{ანოტაციაში};{სათაურში};{ყდაზე}|Ekte.
+dinle|{მაქვს სამი ვარაუდი და არც ერთი საბუთი.}|Üç tahminim var, tek bir kanıtım yok.|Üç kanıtım var.;Tahmin etmek yasak.;Kanıtı üçüncü bölümde.|Dürüst yanıt.
+[test]
+sec|Profesör neden {„ეს პასუხი საკმარისია“} diyor? (çıkarım)|{ლალი ცოდნასა და ვარაუდს ერთმანეთისგან ასხვავებს}|{დრო ამოიწურა};{თემა არ მოსწონს};{ლალიმ ყველაფერი იცის}|Bilgi ile tahmini ayırıyor.
+sec|“Adlar rastgeledir” savına yanıt nasıl verildi?|{რიცხვით}|{ხუმრობით};{ბოდიშით};{სურათით}|Elli çeşme.
+sirala|“Kurul tezi oy birliğiyle kabul etti.”|{კომისიამ დისერტაცია ერთხმად მიიღო.}|{დისერტაციას}|2. dizi: nesne yalın.
+sec|Özetin üçüncü cümlesi ne olmalı?|{მეთოდი}|{მადლობა};{ავტორის ბიოგრაფია};{ციტატა}|Konu, boşluk, yöntem …
+esle|Eşleştir.|{დანართი}=ek;{ვარაუდი}=tahmin;{საბუთი}=kanıt;{კომისია}=kurul||Savunma.
+
+@ 5|Okuma|{უარყოფითი შედეგი}
+resim: foto/1f3d4
+soz: ექო = yankı
+soz: ხევი = dere yatağı, boğaz
+soz: უარყოფითი = olumsuz
+soz: ჩანაწერი = kayıt
+soz: საშუალოდ = ortalama olarak
+anlat: Bu öykü bu ders için yazıldı; köy, kişiler ve sayılar düşseldir. Bir araştırma raporunun dili ile bir insanın sesi iç içe. Rapor nerede susuyor, insan nerede başlıyor?
+oku: ჰიპოთეზა: სოფელ ზედახევის ექო ერთ სიტყვას უმატებს. = Varsayım: Zedahevi köyünün yankısı bir sözcük ekliyor.
+oku: ასე ამბობენ იქ. დაიძახებ და კლდე გიპასუხებს, მერე კი კიდევ რაღაცას იტყვის, ჩუმად, მხოლოდ შენთვის. = Orada böyle derler. Seslenirsin, kaya yanıt verir, sonra bir şey daha söyler, sessizce, yalnız sana.
+oku: მეთოდი: ოთხი მიკროფონი, სამი ზაფხული, ოთხას თორმეტი ჩანაწერი. = Yöntem: dört mikrofon, üç yaz, dört yüz on iki kayıt.
+oku: პირველ ზაფხულს მოხუცმა ვანომ მკითხა, რას ველოდებოდი მანქანისგან. „სიმართლეს,“ ვუთხარი. ორივეს გაგვეცინა. = İlk yaz yaşlı Vano makineden ne beklediğimi sordu. “Gerçeği,” dedim. İkimiz de güldük.
+oku: შედეგი: დამატებითი სიტყვა არც ერთ ჩანაწერში არ აღმოჩნდა. = Bulgu: Hiçbir kayıtta ek bir sözcüğe rastlanmadı.
+oku: ხელმძღვანელმა მომწერა: „უარყოფითი შედეგიც შედეგია. დაწერეთ და დაბრუნდით.“ = Danışmanım yazdı: “Olumsuz sonuç da sonuçtur. Yazın ve dönün.”
+oku: დავწერე. მაგრამ ჩანაწერებს კიდევ ერთხელ მოვუსმინე, ამჯერად ექოს შემდეგ. = Yazdım. Ama kayıtları bir kez daha dinledim, bu kez yankıdan sonrasını.
+oku: იქ სიჩუმე იყო. და სიჩუმეში ადამიანები სუნთქავდნენ. = Orada sessizlik vardı. Ve sessizliğin içinde insanlar soluk alıyordu.
+oku: გავზომე: საშუალოდ ორმოცი წამი. = Ölçtüm: ortalama kırk saniye.
+oku: ორმოცი წამი იდგა ყოველი მათგანი და უსმენდა. ბავშვებიც. ფოსტალიონიც. = Her biri kırk saniye duruyor, dinliyordu. Çocuklar da. Postacı da.
+oku: მეზობელ სოფელში, სადაც ექო უკეთესია და ლეგენდა კი არ აქვთ, ხალხი სამ წამში მიდის. = Yankının daha iyi olduğu, ama söylencesi olmayan komşu köyde insanlar üç saniyede gidiyor.
+oku: ეს ნაშრომში არ შევიტანე. არ ვიცოდი, რომელ თავში ჩამეწერა. = Bunu çalışmaya koymadım. Hangi bölüme yazacağımı bilmiyordum.
+oku: ბოლო საღამოს ხევთან მარტო მივედი, მიკროფონის გარეშე, და ჩემი სახელი დავიძახე. = Son akşam dereye tek başıma gittim, mikrofonsuz, ve kendi adımı seslendim.
+oku: კლდემ დამიბრუნა. დაველოდე. = Kaya geri verdi. Bekledim.
+oku: შეზღუდვა: ერთი დაკვირვება, ჩანაწერი არ არსებობს. = Sınırlılık: tek gözlem, kayıt yok.
+oku: ვანო ჭიშკართან იდგა. არაფერი უკითხავს, მხოლოდ დრო მითხრა: „ერთი საათი.“ = Vano bahçe kapısında duruyordu. Bir şey sormadı, yalnız süreyi söyledi: “Bir saat.”
+soz: ლეგენდა = söylence
+soz: ხელმძღვანელი = danışman, yönetici
+soz: ჭიშკარი = bahçe kapısı
+anlat: Söylence yanlıştır, ama iş görür: İnsanları dinletir. Raporun “olumsuz” bulgusu, asıl bulgunun kapısıdır.
+anlat: Biçim oyunu: {ჰიპოთეზა, მეთოდი, შედეგი, შეზღუდვა} başlıkları rapordan alınmış; sonuncusunda dil raporun, içerik bir insanın sırrıdır.
+orn: კითხვა მცდარი იყო, მოსმენა კი სწორი. = Soru yanlıştı, dinlemek ise doğru.
+anlat: Şimdi sen yaz: Yirmi–yirmi beş cümle: Rapor biçiminde bir öykü. Başlıklar: varsayım, yöntem, bulgu, sınırlılık. Bulgu olumsuz olsun; asıl buluş raporun dışında kalsın.
+[dene]
+sec|Söylenceye göre yankı ne yapar?|{ერთ სიტყვას უმატებს}|{ხმას მალავს};{სახელს იპარავს};{სიმღერას იწყებს}|Bir sözcük ekler.
+sec|İnsanlar yankıdan sonra ortalama ne kadar bekliyordu?|{ორმოც წამს}|{სამ წამს};{ერთ საათს};{ოთხ წუთს}|Zedaheviʼde.
+dinle|{უარყოფითი შედეგიც შედეგია.}|Olumsuz sonuç da sonuçtur.|Sonuç olumlu çıktı.;Hiçbir sonuç yok.;Sonucu reddettiler.|Danışman.
+[test]
+sec|Komşu köyle karşılaştırma neyi gösterir? (çıkarım)|{მოსმენას ლეგენდა ასწავლის და არა კლდე}|{იქ ამინდი ცუდია};{იქ ხალხი ყრუა};{მიკროფონი გაფუჭდა}|Dinlemeyi kaya değil, söylence öğretir.
+sec|Araştırmacının da köylüler gibi olduğunu hangi kanıt gösterir?|{„მხოლოდ დრო მითხრა: ერთი საათი“}|{„ოთხი მიკროფონი, სამი ზაფხული“};{„დაწერეთ და დაბრუნდით“};{„ორივეს გაგვეცინა“}|Kanıt hangisi?
+sec|Bulguyu neden hiçbir bölüme koyamadı? (çıkarım)|{ის კითხვის პასუხი არ იყო, რომელიც დასვა}|{ქაღალდი აღარ ჰქონდა};{ვანომ აუკრძალა};{რიცხვი დაკარგა}|Sorduğu sorunun yanıtı değildi.
+sec|{„შეზღუდვა: ერთი დაკვირვება“} iki türlü okunabilir. Nasıl?|{როგორც მეცნიერული სიფრთხილე ან როგორც პირადი საიდუმლო}|{როგორც ფასი ან რეცეპტი};{როგორც ბრძანება ან რუკა};{როგორც ხუმრობა ან მუქარა}|İki okuma: bilimsel özen ya da kişisel sır.
+sirala|“Araştırmacı sessizliği de ölçtü.”|{მკვლევარმა სიჩუმეც გაზომა.}|{სიჩუმეს}|2. dizi: nesne yalın.
+
+@ 6|Yazma|Araştırma yazısı atölyesi: özet ve giriş
+resim: foto/1f4dd
+soz: შესავალი = giriş
+soz: ხუთწინადადებიანი = beş cümlelik
+soz: შეკუმშვა = sıkıştırma, yoğunlaştırma
+anlat: Beş cümlelik özet örneği (bu ders için yazıldı; araştırma düşseldir). Her cümlenin görevini söyleyerek oku.
+oku: ორენოვანი ბავშვები ხშირად სხვა ენაზე ითვლიან, ვიდრე ლაპარაკობენ. = İki dilli çocuklar çoğu kez konuştuklarından başka bir dilde sayarlar.
+oku: უცნობია, როდის ირჩევენ ისინი სათვლელ ენას. = Sayma dilini ne zaman seçtikleri bilinmiyor.
+oku: ოცდაათ ბავშვს ერთი წლის განმავლობაში ვაკვირდებოდით. = Otuz çocuğu bir yıl boyunca gözlemledik.
+oku: უმრავლესობა იმ ენაზე ითვლიდა, რომელზეც პირველად ისწავლა თვლა. = Çoğunluk, saymayı ilk öğrendiği dilde sayıyordu.
+oku: შედეგი მიუთითებს, რომ ჩვევა ენის ცოდნაზე ძლიერია. = Sonuç, alışkanlığın dil bilgisinden güçlü olduğuna işaret ediyor.
+soz: უმრავლესობა = çoğunluk
+soz: ჩვევა = alışkanlık
+anlat: Sırası: konu – boşluk – yöntem – bulgu – anlam. {მიუთითებს} fiiline dikkat: Otuz çocukla {ამტკიცებს} denemez.
+kultur: Kimi dergiler Gürcüce makaleye İngilizce özet de ister. İki özet birbirinin sözcüğü sözcüğüne çevirisi olmak zorunda değildir: Gürcüce edilgen sever, İngilizce etken özneyi (“we”, biz) kolayca kabul eder.
+anlat: Girişte huni: geniş konu → dar konu → boşluk → bu çalışmanın sorusu. İlk cümle “İnsanlık tarihi boyunca …” ise sil; huni zaten yeterince geniş.
+orn: პირველი წინადადება ხშირად მეორიდან იწყება. = İlk cümle çoğu kez ikinciden başlar.
+anlat: Şimdi sen yaz: 1) Beş cümlelik özet. 2) Yirmi cümlelik giriş. Sonra ilk cümleyi sil ve yazıyı yeniden oku: Eksildi mi, güçlendi mi?
+[dene]
+sec|Özetin ikinci cümlesi ne bildiriyor?|{ხარვეზს}|{მეთოდს};{შედეგს};{მადლობას}|{უცნობია}
+sec|Kaç çocuk gözlemlendi?|{ოცდაათი}|{სამი};{ასი};{თორმეტი}|Bir yıl boyunca.
+dinle|{ჩვევა ენის ცოდნაზე ძლიერია.}|Alışkanlık dil bilgisinden güçlüdür.|Dil bilmek alışkanlık ister.;Güçlü bir dil biliyor.;Alışkanlık dili bozar.|Bulgunun anlamı.
+[test]
+sec|Neden {ამტკიცებს} değil {მიუთითებს}? (çıkarım)|{შერჩევა მცირეა}|{სიტყვა უფრო ლამაზია};{ბავშვები ტყუიან};{წელი მოკლეა ყოველთვის}|Örneklem küçük.
+sec|Huninin en dar yerinde ne vardır?|{კვლევის კითხვა}|{კაცობრიობის ისტორია};{სათაური};{ავტორის ასაკი}|Araştırma sorusu.
+sirala|“Alışkanlığı bir yıl gözlemledik.”|{ჩვევას ერთი წელი ვაკვირდებოდით.}|{ჩვევამ}|Nesne {-ს}
+sec|“İlk cümleyi sil” öğüdünün gerekçesi nedir? (çıkarım)|{ავტორი ხშირად ჯერ მხოლოდ თბება}|{პირველი წინადადება აკრძალულია};{მკითხველი მას ვერ ხედავს};{მელანი ძვირია}|Yazar çoğu kez daha ısınmaktadır.
+esle|Eşleştir.|{შესავალი}=giriş;{უმრავლესობა}=çoğunluk;{ჩვევა}=alışkanlık;{შეკუმშვა}=yoğunlaştırma||Atölye.
+
+@@ünite testi
+sec|{წინამდებარე ნაშრომი} nedir?|elinizdeki çalışma|önceki çalışma;yitik eser;ders kitabı|Akademik kalıp.
+sec|Hangisi en ölçülü ifadedir?|{შესაძლოა}|{უეჭველად};{ამტკიცებს};{ყოველთვის}|Olabilir.
+dinle|{უცნობია, როგორ იცვლება ის დროთა განმავლობაში.}|Zaman içinde nasıl değiştiği bilinmiyor.|Zamanla değişmediği kanıtlandı.;Ne zaman değiştiğini biliyoruz.;Hiç değişmez.|Boşluk.
+sirala|“Metni düzelttik ve gerekçeyi ekledik.”|{ტექსტი შევასწორეთ და მიზეზი დავამატეთ.}|{ტექსტს}|2. dizi: nesne yalın.
+sec|{პლაგიატი} nasıl önlenir?|{წყაროს მითითებით}|{სიჩუმით};{უფრო დიდი ასოებით};{მოკლე სათაურით}|Kaynak göstererek.
+sec|Laliʼnin çeşmelerinden kaçı kadın adı taşıyordu?|{ორმოცდაათი}|{ოთხმოცი};{ოცი};{სამი}|Rastgele değil.
+sec|Öyküde söylencenin gerçek etkisi neydi?|{ხალხს მოსმენას აჩვევდა}|{ექოს აძლიერებდა};{კლდეს ცვლიდა};{ტურისტებს აშინებდა}|İnsanları dinlemeye alıştırıyordu.
+dinle|{ეს შეზღუდვა მესამე თავში მიწერია.}|Bu sınırlılığı üçüncü bölümde yazdım.|Üçüncü bölüm sınırsızdır.;Sınırı üç kez aştım.;Bunu yazmayı unuttum.|Savunma.
+esle|Eşleştir.|{დაკვირვება}=gözlem;{ხარვეზი}=boşluk;{დაცვა}=savunma;{შეზღუდვა}=sınırlılık||Ünitenin sözcükleri.
+yaz|“Yöntem” sözcüğünü Gürcüce yaz.|{მეთოდი}||{მ ე თ ო დ ი}
