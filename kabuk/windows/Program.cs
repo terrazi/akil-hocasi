@@ -14,10 +14,10 @@ static class Program {
     }
 }
 sealed class Pencere : Form {
-    /* *.localhost ağda aranmaz (uydurma alan adı aranır, bulunamayınca sayfa hiç istenmez: gerçek Windowsʼta görüldü) */ static string Kok = "https://dil.localhost/"; readonly WebView2 web = new WebView2(); readonly string yer = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "program"), veri = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "DilProgrami"); readonly bool deneme; Pak pak; bool kapaniyor; CoreWebView2Environment ortam; readonly JavaScriptSerializer js = new JavaScriptSerializer { MaxJsonLength = int.MaxValue };
+    /* DİKKAT: mono, .NET Frameworkʼte olmayan yeni işlevleri de derler (TrimStart(char), Split(string)…); gerçek Windowsʼta deneme/windows.py hepsini çözüp denetler */ const string Kok = "https://dil.localhost/"; readonly WebView2 web = new WebView2(); readonly string yer = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "program"), veri = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "DilProgrami"); readonly bool deneme; Pak pak; bool kapaniyor; CoreWebView2Environment ortam; readonly JavaScriptSerializer js = new JavaScriptSerializer { MaxJsonLength = int.MaxValue };
     string KayitYolu { get { return Path.Combine(veri, "kayit.json"); } }
     public Pencere(bool deneme) {
-        this.deneme = deneme; if (deneme) Kok = Environment.GetEnvironmentVariable("DIL_KOK") ?? Kok; Text = Program.Baslik; BackColor = Color.FromArgb(0xf6, 0xf3, 0xec); Rectangle e = Screen.PrimaryScreen.WorkingArea; float o; using (Graphics c = CreateGraphics()) o = c.DpiX / 96f; Size = new Size(Math.Min((int)(1240 * o), e.Width), Math.Min((int)(860 * o), e.Height)); MinimumSize = new Size((int)(380 * o), (int)(520 * o)); StartPosition = FormStartPosition.CenterScreen;
+        this.deneme = deneme; Text = Program.Baslik; BackColor = Color.FromArgb(0xf6, 0xf3, 0xec); Rectangle e = Screen.PrimaryScreen.WorkingArea; float o; using (Graphics c = CreateGraphics()) o = c.DpiX / 96f; Size = new Size(Math.Min((int)(1240 * o), e.Width), Math.Min((int)(860 * o), e.Height)); MinimumSize = new Size((int)(380 * o), (int)(520 * o)); StartPosition = FormStartPosition.CenterScreen;
         try { Icon = Icon.ExtractAssociatedIcon(Application.ExecutablePath); } catch { }
         web.Dock = DockStyle.Fill; web.DefaultBackgroundColor = BackColor; Controls.Add(web); Load += async delegate { await Kur(); }; FormClosing += Kapan;
     }
@@ -43,7 +43,7 @@ sealed class Pencere : Form {
     void Karsila(CoreWebView2WebResourceRequestedEventArgs e) {
         string u = e.Request.Uri; if (u.StartsWith("data:") || u.StartsWith("blob:")) return; byte[] b = null; string t = "application/octet-stream";
         if (u.StartsWith(Kok)) try {
-            string y = Uri.UnescapeDataString(new Uri(u).AbsolutePath.TrimStart('/')); b = pak.Al(y); if (b != null) t = "audio/webm"; else {
+            string y = Uri.UnescapeDataString(new Uri(u).AbsolutePath.TrimStart(new char[] { '/' })); b = pak.Al(y); if (b != null) t = "audio/webm"; else {
                 string p = Path.GetFullPath(Path.Combine(yer, y.Replace('/', Path.DirectorySeparatorChar))); if (p.StartsWith(yer + Path.DirectorySeparatorChar) && File.Exists(p)) { b = File.ReadAllBytes(p); if (!Tur.TryGetValue(Path.GetExtension(p), out t)) t = "application/octet-stream"; } }
         } catch { b = null; }
         Yaz(u.Substring(0, Math.Min(90, u.Length)) + " " + (b == null ? -1 : b.Length));

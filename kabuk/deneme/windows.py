@@ -11,22 +11,11 @@ if not wv():   # deneme bilgisayarında bileşen yoksa Microsoft'un kendi kurucu
     urllib.request.urlretrieve('https://go.microsoft.com/fwlink/p/?LinkId=2124703','wv2.exe'); subprocess.run(['wv2.exe','/silent','/install'],timeout=600); print('kuruldu',wv())
 t=time.time(); r=subprocess.run([K,'/S'],timeout=600).returncode; print('kurulum',r,round(time.time()-t,1),'sn'); E=U+r'\DilProgrami.exe'; D=sum(len(f) for _,_,f in os.walk(U)); kisayol=[x for x in os.listdir(os.path.join(os.environ['USERPROFILE'],'Desktop')) if x.endswith('.lnk')]
 H+=yaz('Windows kurulum',dict(asama='kurulum',tamam=[f'kod {r}',f'dosya {D}',f'kısayol {kisayol}',f'WebView2 {wv()}'],hata=[] if r==0 and os.path.isfile(E) and D>50 and kisayol else ['kurulum eksik']))
-O=dict(os.environ)
-def wr():   # istek karşılama yolları: hem mono (paketteki derleyici) hem Windows'un kendi derleyicisi
-    k=os.path.abspath('kabuk/deneme/wr.cs'); csc=r'C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe'; d=os.path.abspath('wrd'); os.makedirs(d,exist_ok=True)
-    for x in('Microsoft.Web.WebView2.Core.dll','Microsoft.Web.WebView2.WinForms.dll'): shutil.copy(U+'\\'+x,d)
-    shutil.copytree(U+r'\kitaplik',d+r'\kitaplik',dirs_exist_ok=True); r=subprocess.run([csc,'/nologo','/target:winexe','/out:'+d+r'\wr_csc.exe','/r:'+d+r'\Microsoft.Web.WebView2.Core.dll','/r:'+d+r'\Microsoft.Web.WebView2.WinForms.dll',k],capture_output=True); print('csc',r.returncode,r.stdout.decode('utf8','replace')[-800:])
-    if os.path.exists('cikti/wr_mono.exe'): shutil.copy('cikti/wr_mono.exe',d)
-    for ad in('wr_csc','wr_mono'):
-        T=''
-        for m in((1,2,3,4,5,6,7) if ad=='wr_csc' else (1,4,5)):
-            if not os.path.exists(d+f'\\{ad}.exe'): continue
-            g=d+f'\\{ad}{m}.txt'; p=subprocess.Popen([d+f'\\{ad}.exe',str(m),g])
-            try: p.wait(30)
-            except subprocess.TimeoutExpired: p.kill()
-            T+=f'[{m}] '+(open(g,encoding='utf8',errors='replace').read().replace('\r\n',' | ')[:420] if os.path.exists(g) else 'günlük yok')+'\n'
-        print(T); print(f'::notice title=WebView2 yolları {ad}::'+T.replace('%','%25').replace('\n','%0A'),flush=True)
-wr()
+def islev():   # programın çağırdığı her .NET işlevi bu Windows'ta var mı (mono, .NET Framework'te olmayanı da derliyor: TrimStart(char) sayfayı açtırmamıştı)
+    ps="$m=[Reflection.Assembly]::LoadFrom('"+E+"').ManifestModule;$n=0;for($i=1;$i -lt 5000;$i++){try{$x=$m.ResolveMember(0x0A000000+$i);$n++}catch{$h=$_.Exception;while($h.InnerException){$h=$h.InnerException};if($h -is [ArgumentOutOfRangeException]){break};'EKSIK '+$h.GetType().Name+' '+$h.Message}};'SAYI '+$n"
+    r=subprocess.run(['powershell','-NoProfile','-Command',ps],capture_output=True,timeout=120); T=(r.stdout+r.stderr).decode('utf8','replace').split('\n'); T=[x.strip() for x in T if x.strip()]; print(T); n=[x for x in T if x.startswith('SAYI')]; h=[x[:200] for x in T if not x.startswith('SAYI')]
+    return yaz('Windows işlevler',dict(asama='işlevler',tamam=n,hata=h if n and int(n[0][5:])>50 else h+['denetim çalışmadı']))
+H+=islev()
 def ekran(ad):
     try: from PIL import ImageGrab; ImageGrab.grab().save(f'{G}/{ad}.png'); gunluk(f'{G}/{ad}.png',ad,1000)
     except Exception as e: print('görüntü',e)
@@ -34,16 +23,7 @@ def pencereler(): return subprocess.run('tasklist /v /fi "imagename eq DilProgra
 def oku(n=2500):
     try: return open(V+r'\gunluk.txt',encoding='utf8',errors='replace').read()[:n]
     except OSError as e: return 'günlük yok '+str(e)
-YON='https://dil.localhost/'
-for ym in('https://dil.localhost/','http://dil.localhost/','https://0.0.0.1/'):   # hangi iç adres gerçek Windows'ta çalışıyor
-    if os.path.exists(V+r'\gunluk.txt'): os.remove(V+r'\gunluk.txt')
-    p=subprocess.Popen([E,'--deneme'],env=dict(O,DIL_KOK=ym)); time.sleep(12)
-    try: s=Sayfa(9222,30); r=s.calistir('return JSON.stringify([location.href,document.title,document.readyState,typeof window.UYG,document.documentElement.outerHTML.length])')
-    except Exception as e: r=str(e)
-    print('YÖNTEM',ym,r); print(oku(),flush=True); subprocess.run(['taskkill','/im','DilProgrami.exe'],capture_output=True); time.sleep(3); subprocess.run(['taskkill','/f','/im','DilProgrami.exe'],capture_output=True); time.sleep(1)
-    print(f"::notice title=Windows yöntem {ym}::"+(str(r)+' || '+oku(1500)).replace('%','%25').replace('\r','').replace('\n','%0A'),flush=True)
-    if '"object"' in r: YON=ym; break
-O['DIL_KOK']=YON; shutil.rmtree(V,ignore_errors=True)
+shutil.rmtree(V,ignore_errors=True)
 for a in(1,2,3):
     if a==3:
         for _ in range(30):
@@ -51,10 +31,10 @@ for a in(1,2,3):
             if not os.path.exists(V+r'\tarayici'): break
             time.sleep(1)
         print('tarayıcı deposu silindi',not os.path.exists(V+r'\tarayici'))
-    p=subprocess.Popen([E,'--deneme'],env=O)
+    p=subprocess.Popen([E,'--deneme'])
     try: s=Sayfa(9222,90)
     except Exception as e: ekran('windows-hata'); print(f'::error title=Windows aşama {a}::{e} çıkış {p.poll()} {pencereler()[:600]}'.replace('\r','').replace('\n','%0A')); sys.exit(1)
-    H+=yaz('Windows',s.calistir(betik(a,'windows',Y))); s.goruntu(f'{G}/windows-{a}.png'); ekran(f'windows-pencere-{a}')
+    h=yaz('Windows',s.calistir(betik(a,'windows',Y))); H+=h; print(oku()) if h else None; s.goruntu(f'{G}/windows-{a}.png'); ekran(f'windows-pencere-{a}')
     subprocess.run(['taskkill','/im','DilProgrami.exe'],capture_output=True)   # pencereyi kapat düğmesi gibi
     try: k=p.wait(25)
     except subprocess.TimeoutExpired: k='kapanmadı'; H+=1; print('::error title=Windows::pencere kapanmadı'); p.kill()

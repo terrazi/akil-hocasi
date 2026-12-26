@@ -20,7 +20,6 @@ jobs:
           mkdir -p ic cikti; unzip -q deneme/icerik.zip -d ic; mkdir -p kabuk/windows/kitaplik; cp -r ic/kitaplik/. kabuk/windows/kitaplik/
           DENEME=1 bash kabuk/android/derle.sh ic/program cikti/dil-deneme.apk 1
           bash kabuk/windows/derle.sh ic/program cikti/Kurulum.exe
-          mcs -out:cikti/wr_mono.exe -target:winexe -r:System.Windows.Forms -r:System.Drawing -r:kabuk/windows/kitaplik/Microsoft.Web.WebView2.Core.dll -r:kabuk/windows/kitaplik/Microsoft.Web.WebView2.WinForms.dll kabuk/deneme/wr.cs
           rm -rf kabuk/android/imza; ls -l cikti
       - uses: actions/upload-artifact@v4
         with: { name: dil-paket, path: cikti/, retention-days: 7 }

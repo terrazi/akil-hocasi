@@ -222,7 +222,8 @@ elif KIP=='klasor':
     yok=[a for a in RE if not gorsel(a)]; print('görseli olmayan',yok)
     for a in RE:
         p=C+f'resim/{a}.webp'
-        if gorsel(a) and not os.path.exists(p): os.makedirs(os.path.dirname(p),exist_ok=True); open(p,'wb').write(kucult(a,900 if a[:6]=='kesif/' else 360)); a[:6]=='kesif/' and (os.makedirs(C+'resim/kucuk',exist_ok=True),open(C+f'resim/kucuk/{a[6:]}.webp','wb').write(kucult(a,240)))
+        if gorsel(a) and (not os.path.exists(p) or os.path.getmtime(p)<max([os.path.getmtime(q) for q in glob.glob(D+f'gorsel/kaynak/art/{a}.webp')]+[0])):   # kaynağı yenilenen resim de yeniden yazılır
+            os.makedirs(os.path.dirname(p),exist_ok=True); open(p,'wb').write(kucult(a,900 if a[:6]=='kesif/' else 360)); a[:6]=='kesif/' and (os.makedirs(C+'resim/kucuk',exist_ok=True),open(C+f'resim/kucuk/{a[6:]}.webp','wb').write(kucult(a,240)))
     for h in SES:
         p=C+f'ses/{h[:2]}/{h}.mp3'
         if not os.path.exists(p): os.makedirs(os.path.dirname(p),exist_ok=True); os.link(dosya(h),p)

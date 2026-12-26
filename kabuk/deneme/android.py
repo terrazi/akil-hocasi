@@ -26,6 +26,13 @@ if api=='29':   # eski tarayıcı: ekranlar gözle de bakılsın
 s.calistir('window.__iz=7;UYG.git(["en","kesfet","ev-mutfak"])'); adb('shell','settings','put','system','accelerometer_rotation','0'); adb('shell','settings','put','system','user_rotation','1'); time.sleep(4)
 r=s.calistir('return JSON.stringify({iz:window.__iz,en:innerWidth,boy:innerHeight,tasma:document.documentElement.scrollWidth-innerWidth})'); cek(f'android{api}-yan'); print('yan',r)
 # geri tuşu: bir ekran geri gider, uygulama açık kalır
-adb('shell','settings','put','system','user_rotation','0'); time.sleep(3); o=s.calistir('return location.hash+"|"+document.title+"|"+document.querySelectorAll(".sahne6").length'); adb('shell','input','keyevent','4'); time.sleep(2); g=s.calistir('return location.hash+"|"+document.title+"|"+document.querySelectorAll(".sahne6").length')
+p1=adb('shell','pidof',P); adb('shell','settings','put','system','user_rotation','0'); time.sleep(3); p2=adb('shell','pidof',P)
+try: s.calistir('return "1"')
+except Exception as e:   # bağlantı koptu: program mı kapandı, yalnız hata ayıklama bağlantısı mı?
+    print('bağlantı koptu',e,'süreç',p1,'→',p2,'\n',adb('logcat','-d','-b','crash')[-3000:],'\n',adb('logcat','-d','-t','250')[-9000:])
+    if p1!=p2 or P in adb('logcat','-d','-b','crash'): H+=yaz('Android '+api+' ek',dict(asama='yan-geri',tamam=[],hata=[f'yan çevirince program kapandı {p1} → {p2} '+adb('logcat','-d','-b','crash')[-1500:]]))
+    else: print(f'::notice title=Android {api}::hata ayıklama bağlantısı koptu, program açık ({p2}); yeniden bağlanıldı')
+    s=ac()
+o=s.calistir('return location.hash+"|"+document.title+"|"+document.querySelectorAll(".sahne6").length'); adb('shell','input','keyevent','4'); time.sleep(2); g=s.calistir('return location.hash+"|"+document.title+"|"+document.querySelectorAll(".sahne6").length')
 import json; j=json.loads(r); c=adb('logcat','-d','-b','crash'); H+=yaz('Android '+api+' ek',dict(asama='yan-geri',tamam=[f'yan {r}',f'geri {o} → {g}'],hata=([] if j.get('iz')==7 and j['en']>j['boy'] and j['tasma']<=1 else ['yan çevirme '+r])+([] if o!=g and adb('shell','pidof',P) else ['geri tuşu'])+([c[-900:]] if P in c else [])))
 sys.exit(1 if H else 0)
