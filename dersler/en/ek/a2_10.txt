@@ -93,11 +93,11 @@ soz: terrible = berbat, korkunç
 soz: blanket = battaniye
 [dene]
 sec|“Yerinde olsam ...” hangisidir?|{If I were you, ...}|{If you are me, ...};{When I am you, ...};{I should you ...}|Kalıbı ezberle
-sec|Ravi neden “nezle oldum” diyor?|İşlerden kaçmak istiyor.|Gerçekten hasta.;Çorba soğudu.;Kedi hastalandı.|Priya hep bir şey istiyor!
+sec|Ravi neden “nezle oldum” diyor?|İşlerden kaçmak istiyor.|Gerçekten çok hasta olmuş.;Çorba soğudu.;Kedi hastalandı.|Priya hep bir şey istiyor!
 [test]
 sirala|“Bol su içmelisin.”|{You should drink lots of water.}|{to}|{should} + yalın fiil
 esle|Sorunu öğütle eşleştir.|{I'm tired.}={You should rest.};{I'm hungry.}={Why don't you eat?};{I'm bored.}={You could read a book.};{I'm cold.}={You should wear a jumper.}||Dört sorun, dört öğüt
-dinle|{If I were you, I'd stay in bed.}|Yerinde olsam yataktan çıkmazdım.|Yatakta kaldım.;Sen yatakta mısın?;Yatağını toplamalısın.|{If I were you} yerinde olsam
+dinle|{If I were you, I'd stay in bed.}|Yerinde olsam yataktan çıkmazdım.|Yerinde kaldım, yataktan çıktım.;Sen yatakta mısın?;Yatağını toplamalısın.|{If I were you} yerinde olsam
 
 @ 4
 tablo: Bedenle komutlar|İngilizce;Türkçe|{Stand up straight.};Dik dur.|{Bend your knees.};Dizlerini bük.|{Raise your arms.};Kollarını kaldır.|{Breathe in, breathe out.};Nefes al, nefes ver.|{Hold it for ten seconds.};On saniye öyle kal.
@@ -215,7 +215,7 @@ orn: You don't have to be perfect. = Kusursuz olmak zorunda değilsin.
 orn: Wash your hands before you eat. = Yemekten önce ellerini yıka.
 anlat: Konuşma görevi: Biriniz hemşire, biriniz çocuk olsun. Çocuk üç soru sorsun ({Do I have to ...? / Should I ...?}), hemşire yanıtlasın.
 [dene]
-sec|Ruby her gün elma yemek zorunda mı?|Hayır, ama meyve ya da sebze yemeli.|Evet, bir tane.;Evet, iki tane.;Hayır, meyve gerekmez.|{No, you don't have to. But ...}
+sec|Ruby her gün elma yemek zorunda mı?|Hayır, ama meyve ya da sebze yemeli.|Evet, bir tane.;Evet, iki tane.;Hayır, meyve ve sebze gerekmez.|{No, you don't have to. But ...}
 sec|Max neden pastayı meyve sayıyor?|Üstünde portakal var.|İçinde elma var.;Tadı ekşi.;Rengi yeşil.|{There's an orange on it!}
 dinle|{Wash your hands before you eat.}|Yemekten önce ellerini yıka.|Yemekten sonra bulaşıkları yıka.;Ellerini yıkadın mı?;Yemeği elle yeme.|{Before} önce
 sirala|“Kaç saat uyumalıyım?”|{How many hours should I sleep?}|{must to}|Soruda {should I}

@@ -186,8 +186,8 @@ soz: იყიდება = satılıktır
 soz: წყნარი = sessiz, sakin
 soz: ცხვარი = koyun|foto/1f411
 [dene]
-sec|{ბინა} ne demektir?|daire|bina;oda;bahçe|Yalancı dost!
-sec|Evin “küçük harfli” sırrı ne?|Komşulardan biri ayı.|Ev çok eski.;Yolu yok.;Çok pahalı.|{ერთი დათვია}
+sec|{ცხვარი} ne demektir?|koyun|burun;at;çoban|{ცხვირი} burun demektir.
+sec|Evin “küçük harfli” sırrı ne?|Komşulardan biri ayı.|Ev çok eski.;Eve giden bir yol yok.;Çok pahalı.|{ერთი დათვია}
 [test]
 esle|İlan sözünü eşleştir.|{იყიდება}=satılık;{იქირავება}=kiralık;{ვეძებთ}=aranıyor;{უფასო}=ücretsiz||İlan çevirmeninin dört sözü
 sirala|“Bu çeviride bir yanlış var.”|{ამ თარგმანში ერთი შეცდომაა.}|{თარგმანი}|“-de”: {-ში}
@@ -263,7 +263,7 @@ sec|Luka üçüncü gün ne istedi?|izin|dondurma;para;yeni iş|{შვებუ
 sec|“Satılık ev” hangisidir?|{იყიდება სახლი}|{იქირავება სახლი};{ვეძებთ სახლს};{სახლი ვიყიდე}|{იყიდება} satılıktır
 sirala|“Dayım doktor olarak çalışıyor.”|{ბიძაჩემი ექიმად მუშაობს.}|{ექიმი}|“Olarak”: {-ად}
 yaz|“Meslek” sözcüğünü Gürcüce yaz.|{პროფესია}||{პრო-ფე-სი-ა}
-dinle|{ვეძებთ მზარეულს.}|Aşçı arıyoruz.|Aşçı geldi.;Aşçı mısınız?;Aşçıyı bulduk.|{ვეძებთ} arıyoruz
+dinle|{ყველა პროფესია საჭიროა.}|Her meslek gereklidir.|Herkesin bir mesleği var.;Bana bir meslek gerek.;Bu meslek çok zor.|{საჭიროა} gereklidir
 [test]
 sec|{მჭედლიშვილი} ne anlama gelir?|demircinin oğlu|değirmencinin oğlu;balıkçının oğlu;kralın oğlu|{მჭედელი} demirci
 sirala|“İş bulmak kolay değildir.”|{სამუშაოს პოვნა ადვილი არ არის.}|{ვიპოვე}|{პოვნა} bulma
@@ -278,5 +278,5 @@ sec|Resmî mektuba nasıl başlanır?|{პატივცემულო ...}|{�
 sec|Boşluğa ne gelir? {დედა ექთნ___ მუშაობს.}|{ად}|{ი};{ს};{ში}|“Hemşire olarak”
 dinle|{იყიდება ბინა ცენტრში.}|Merkezde satılık daire.|Merkezde kiralık daire.;Merkezde satılık bina.;Merkezde dükkân aranıyor.|{ბინა} daire demektir.
 sirala|“Pazartesiden başlayabilirim.”|{ორშაბათიდან შემიძლია დაწყება.}|{ვიწყებ}|{შემიძლია} yapabilirim
-sec|{სა-…-ო} kalıbı ne anlatır?|bir şey için olan yer ya da şey|işi yapan kişi;olmayan şey;küçük olan şey|{სასტუმრო} konuk için
+sec|{სა-…-ო} kalıbı ne anlatır?|bir şey için olan yer ya da şey|işi yapan kişi;olmayan şey;bir şeyin daha küçük olanı|{სასტუმრო} konuk için
 yaz|“Yazar” sözcüğünü Gürcüce yaz.|{მწერალი}||{მწე-რა-ლი}

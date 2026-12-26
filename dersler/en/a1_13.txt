@@ -90,7 +90,7 @@ sirala|“Çok arkadaşım var.”|{I have a lot of friends.}|{much}|{A lot of} 
 [test]
 sec|Hangisi {how much} ile sorulur?|{water}|{eggs};{books};{chairs}|Su sayılmaz.
 sec|Hangisi doğrudur?|{How many coins have you got?}|{How much coins have you got?};{How many money have you got?};{How coins many have you got?}|{Coin} sayılır, {money} sayılmaz.
-dinle|{How much milk do you want?}|Ne kadar süt istiyorsun?|Süt ne kadar?;Süt ister misin?;Kaç bardak var?|{Want} istemek demektir.
+dinle|{How much milk do you want?}|Ne kadar süt istiyorsun?|Süt ne kadar?;Süt ister misin?;Masada kaç bardak süt var?|{Want} istemek demektir.
 sirala|“Kaç yumurta istiyorsun?”|{How many eggs do you want?}|{much}|Yumurta sayılır.
 sec|Boşluğa ne gelir? {There aren't ___ shops here.}|{many}|{much};{a lot};{a}|Dükkân sayılır.
 
@@ -158,7 +158,7 @@ sec|Boşluğa ne gelir? {How much ___ these socks?}|{are}|{is};{does};{do}|{Sock
 sec|Boşluğa ne gelir? {How ___ chairs do we need?}|{many}|{much};{any};{lot of}|Sandalye sayılır.
 sirala|“Bunu deneyebilir miyim?”|{Can I try this on?}|{do}|{This} araya girer.
 dinle|{I'm just looking, thanks.}|Yalnız bakıyorum, teşekkürler.|Alıyorum, teşekkürler.;Bir mont arıyorum.;Yardım ister misiniz?|Dükkânda çok kullanılır.
-sec|{a lot of} hangisiyle kullanılır?|sayılan ve sayılmayanların ikisiyle|yalnız sayılanlarla;yalnız sayılmayanlarla;yalnız sorularda|{A lot of books, a lot of water}
+sec|{a lot of} hangisiyle kullanılır?|sayılan ve sayılmayanların ikisiyle|yalnız sayılanlarla;yalnız sayılamayan sözcüklerle;yalnız sorularda|{A lot of books, a lot of water}
 sec|400 nasıl söylenir?|{four hundred}|{four hundreds};{fourteen hundred};{hundred four}|{Hundred} {-s} almaz.
 esle|Eşleştir.|{sell}=satmak;{present}=armağan;{customer}=müşteri;{cheap}=ucuz||Alışveriş sözcükleri.
 yaz|“Para” sözcüğünü İngilizce yaz.|{money}||{m o n e y}

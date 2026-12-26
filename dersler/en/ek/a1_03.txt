@@ -37,7 +37,7 @@ orn: My grandmother is seventy-five. = Ninem yetmiş beş yaşında.
 orn: There are three hundred students in my school. = Okulumda üç yüz öğrenci var.
 orn: It's page forty-two. = Kırk ikinci sayfa.
 [dene]
-dinle|{fifteen}|15|50;5;55|Vurgu sonda: {-teen}
+dinle|{sixteen}|16|60;6;66|Vurgu sonda: {-teen}
 sec|{Twenty plus twelve} kaç eder?|{thirty-two}|{twenty-two};{forty-two};{thirty}|20 + 12 = 32
 [test]
 dinle|{sixty}|60|16;6;70|Vurgu başta, {-ty} ile bitiyor.
@@ -94,7 +94,7 @@ yanlis: {sank you}|{thank you}|“S” değil, dil dişlerin arasında {th}.
 dinle|{mouth}|ağız|fare;anne;ay|{Mouth} ağız, {mouse} faredir.
 sec|Hangisinde {th} sesi titreşimlidir, yani sesli çıkar?|{this}|{three};{thing};{thank}|Elini boğazına koy: {this} derken titreşim duyarsın.
 [test]
-dinle|{three}|üç|ağaç;özgür;şey|{Three} üç, {tree} ağaçtır.
+dinle|{Thursday}|perşembe|salı;otuz;cumartesi|Baştaki {th}: dil dişlerin arasında.
 sec|“Fare” hangisidir?|{mouse}|{mouth};{moon};{mother}|{Mouse} faredir, {mouth} ağız demektir.
 sirala|“Sanırım üç.”|{I think it's three.}|{tree}|{Think} ve {three}: ikisi de {th} ile başlar.
 
@@ -172,7 +172,7 @@ sirala|“Soyadım Kaya.”|{My surname is Kaya.}|{name}|{Surname} soyadı demek
 yaz|“Yaş” sözcüğünü İngilizce yaz.|{age}||Üç harflidir.
 dinle|{What's your surname?}|Soyadın ne?|Adın ne?;Yaşın kaç?;Adresin ne?|{Surname} soyadıdır.
 [test]
-sec|{BLOCK CAPITALS} yazan formu nasıl doldurursun?|bütün harfleri büyük yazarak|küçük harflerle;kırmızı kalemle;yalnız rakamla|Okunaklı olsun diye istenir.
+sec|{BLOCK CAPITALS} yazan formu nasıl doldurursun?|bütün harfleri büyük yazarak|küçük ve eğik harflerle yazarak;kırmızı kalemle;yalnız rakamla|Okunaklı olsun diye istenir.
 dinle|{Here is your card!}|İşte kartın!|Kartın nerede?;Bu senin kartın mı?;Kartım yok.|{Here is} işte demektir.
 sec|{03/04/2020} İngiltereʼde hangi gündür?|3 Nisan|4 Mart;3 Mart;4 Nisan|Önce gün, sonra ay yazılır.
 sirala|“Yüzme kulübüne katılmak istiyorum.”|{I want to join the swimming club.}|{am}|{I want to} istiyorum demektir.

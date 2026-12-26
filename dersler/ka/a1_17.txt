@@ -94,7 +94,7 @@ kon: ექიმი: მესმის! დღეს დაისვენე.
 soz: დაიწყო = başladı
 soz: მესმის = anlıyorum
 [dene]
-sec|Doktor ilk olarak ne soruyor?|neresinin ağrıdığını|adını;yaşını;okulunu|{რა გტკივა?}
+sec|Doktor ilk olarak ne soruyor?|neresinin ağrıdığını|adını;yaşını;hangi okula gittiğini|{რა გტკივა?}
 dinle|{პირი გააღე!}|Ağzını aç!|Ağzını kapat!;Kapıyı aç!;Gözünü aç!|{პირი} ağız demektir.
 sec|Boğazı ne renk?|{წითელი}|{თეთრი};{ყვითელი};{ლურჯი}|{ყელი წითელია.}
 [test]
@@ -124,13 +124,13 @@ anlat: Önemli: Çocuklar ilacı yalnız bir büyükle birlikte alır. Kendini k
 [dene]
 resim|foto/1f48a|{წამალი}|{აფთიაქი};{კანფეტი};{ბილეთი}|İlaç {წამალი} demektir.
 sec|Gürcistanʼda acil yardım numarası kaçtır?|112|911;999;155|Türkiyeʼdeki ile aynıdır.
-dinle|{დამეხმარეთ!}|Bana yardım edin!|Dinlenin!;Açın!;İyileşin!|Acil durumda söylenir.
+dinle|{დამეხმარეთ!}|Bana yardım edin!|Biraz dinlenin!;Açın!;İyileşin!|Acil durumda söylenir.
 [test]
 resim|foto/1f3e5|{საავადმყოფო}|{აფთიაქი};{სკოლა};{სადგური}|Hastane {საავადმყოფო} demektir.
 sec|Eczane nerede?|bankanın yanında|okulun yanında;parkta;garda|{ბანკის გვერდით}
 sirala|“Eczane nerede?”|{სად არის აფთიაქი?}|{როდის}|{სად} nerede demektir.
 sec|{ღიაა} sözcüğünün karşıtı hangisidir?|{დაკეტილია}|{სავსეა};{მძიმეა};{ახალია}|Açık ve kapalı.
-dinle|{ექიმი მჭირდება.}|Doktora ihtiyacım var.|Doktorum ben.;Doktor geldi.;Doktor nerede?|{მჭირდება} ihtiyacım var demektir.
+dinle|{ექიმი მჭირდება.}|Doktora ihtiyacım var.|Doktorum ben.;Doktor bugün gelmedi.;Doktor nerede?|{მჭირდება} ihtiyacım var demektir.
 
 @ 6|Okuma|Lukaʼnın “hastalığı”
 resim: foto/1f6cf
@@ -154,7 +154,7 @@ sec|Hangi testten kaçmak istiyor?|matematik|Gürcüce;müzik;tarih|{მათ�
 sec|Bugün hangi gün?|{შაბათი}|{ორშაბათი};{პარასკევი};{ოთხშაბათი}|{დღეს შაბათია!}
 [test]
 sec|Lukaʼnın ateşi var mı?|Hayır.|Evet, çok yüksek.;Evet, biraz.;Metin söylemiyor.|{სიცხე გაქვს? – არა}
-sec|Luka neden birden iyileşti?|Okul olmadığını öğrendi.|İlaç içti.;Doktor geldi.;Çok uyudu.|Cumartesi okul yok!
+sec|Luka neden birden iyileşti?|Okul olmadığını öğrendi.|İlacın hepsini içti.;Doktor geldi.;Çok uyudu.|Cumartesi okul yok!
 sec|Tiflisʼin adı hangi sözcükten gelir?|{თბილი}|{დიდი};{ძველი};{ლამაზი}|Sıcak su kaynaklarından dolayı.
 sirala|“Kulağım da çok ağrıyor.”|{ყურიც ძალიან მტკივა.}|{ყურს}|{-ც} “de, da” demektir.
 dinle|{უკვე კარგად ვარ!}|Artık iyiyim!|Hâlâ hastayım!;Daha iyi misin?;Kötüyüm!|{უკვე} artık demektir.

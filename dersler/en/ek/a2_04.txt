@@ -26,7 +26,7 @@ kon: Leo: Your birthday cake. = Doğum günü pastanın.
 soz: vase = vazo
 soz: soft = yumuşak
 [dene]
-sec|Vazo neden kırılmadı?|pastanın üstüne düştüğü için|plastik olduğu için;Leo yakaladığı için;halıya düştüğü için|{it fell on something soft}
+sec|Vazo neden kırılmadı?|pastanın üstüne düştüğü için|plastik olduğu için;Leo onu havada yakaladığı için;halıya düştüğü için|{it fell on something soft}
 sec|“Otobüsü kaçırdım.” hangisidir?|{I missed the bus.}|{I lost the bus.};{I dropped the bus.};{I left the bus.}|{Miss} kaçırmak
 [test]
 sirala|“Bu nasıl oldu?”|{How did it happen?}|{happened}|{Did} + yalın fiil
@@ -92,7 +92,7 @@ kon: Tina: Only two hours! = Yalnızca iki saat!
 soz: ceiling = tavan
 soz: boil = kaynamak
 [dene]
-sec|Çorba neden tavanda?|Tina iki saat telefonda konuştuğu için|tencere küçük olduğu için;Omar döktüğü için;kedi atladığı için|{Only two hours!}
+sec|Çorba neden tavanda?|Tina iki saat telefonda konuştuğu için|tencere küçük olduğu için;Omar tabağı yukarı doğru döktüğü için;kedi atladığı için|{Only two hours!}
 sec|Boşluğa ne gelir? {___ we were eating, the dog took the chicken.}|{While}|{During};{Until};{Because}|Uzun işin önünde {while}
 [test]
 sec|Boşluğa ne gelir? {I ___ home when I ___ a fox.}|{was walking – saw}|{walked – was seeing};{was walking – was seeing};{walk – saw}|Uzun – kısa
@@ -158,8 +158,8 @@ orn: The story was in all the newspapers. = Olay bütün gazetelerdeydi.
 orn: A good headline is short and surprising. = İyi bir başlık kısa ve şaşırtıcıdır.
 soz: surprising = şaşırtıcı
 [dene]
-sec|Pasta neden düştü?|köpek fırıncıların bacakları arasına koştuğu için|köprü kırıldığı için;ördekler saldırdığı için;çok ağır olduğu için|{a dog ran between their legs}
-sec|Düğünde sonunda ne oldu?|komşular on beş pasta getirdi|düğün iptal edildi;pasta kurtarıldı;herkes evine gitti|{Every family brought a cake}
+sec|Pasta neden düştü?|köpek fırıncıların bacakları arasına koştuğu için|köprü kırıldığı için;nehirdeki ördekler hep birlikte arabaya saldırdığı için;çok ağır olduğu için|{a dog ran between their legs}
+sec|Düğünde sonunda ne oldu?|komşular on beş pasta getirdi|düğün iptal edildi;pasta nehirden kurtarıldı;herkes evine gitti|{Every family brought a cake}
 [test]
 sec|Gelin ördekler için ne dedi?|ilk konuklarımızdı|pastamı yediler, kızgınım;onları kovun;çok gürültücüler|{our first guests}
 sirala|“Bir köpek köprüde koşuyordu.”|{A dog was running across the bridge.}|{ran}|Sürüyordu: {was running}
@@ -190,7 +190,7 @@ kultur: Bu fabl İngilizceye bir deyim bırakmıştır: {to cry wolf}, “boş y
 sec|Köylüler üçüncü gün neden gelmedi?|çocuğa inanmadıkları için|onu duymadıkları için;kurttan korktukları için;uyudukları için|{We didn't believe you}
 sec|{To cry wolf} ne demektir?|boş yere yardım istemek|kurt gibi ulumak;kurttan korkmak;ormanda ağlamak|Kültür kutusunda anlatıldı.
 [test]
-sec|Fablın öğüdü hangisidir?|Yalancıya doğru söylediğinde de inanılmaz.|Kurtlar tehlikelidir.;Koyunlara iyi bak.;Köylüler kötüdür.|Güven bir kez yitince zor kazanılır.
+sec|Fablın öğüdü hangisidir?|Yalancıya doğru söylediğinde de inanılmaz.|Kurtlar her zaman koyunlardan tehlikelidir.;Koyunlara iyi bak.;Köylüler kötüdür.|Güven bir kez yitince zor kazanılır.
 sirala|“Her zaman doğruyu söyle.”|{Always tell the truth.}|{say}|{Tell the truth}
 esle|Fiili geçmişiyle eşleştir.|{tell}={told};{teach}={taught};{hear}={heard};{think}={thought}||Dört düzensiz fiil.
 
@@ -217,8 +217,8 @@ tablo: Olayın sırası|Sıra;Olay|1;{She was sitting in the café.}|2;{She hear
 yanlis: {I was hearing a loud noise.}|{I heard a loud noise.}|{Hear} çoğunlukla {-ing} almaz.
 anlat: Konuşma görevi: Biri polis, biri tanık olsun. Tanık uydurma bir olay anlatsın, polis en az beş soru sorsun: {Where were you? What was he wearing? What happened then?}
 [dene]
-sec|Çantadan ne döküldü?|plastik örümcekler|para;şeker;maskeler|{Hundreds of plastic spiders!}
-sec|Polis neden tarihi sordu?|Cadılar Bayramı şakası olduğunu anladığı için|raporu yazmak için;banka kapalı olduğu için;unuttuğu için|{The thirty-first of October}
+sec|Çantadan ne döküldü?|plastik örümcekler|para;şeker;boyalı maskeler|{Hundreds of plastic spiders!}
+sec|Polis neden tarihi sordu?|Cadılar Bayramı şakası olduğunu anladığı için|raporu yazmak için;o gün bütün bankalar kapalı olduğu için;unuttuğu için|{The thirty-first of October}
 dinle|{What happened then?}|Sonra ne oldu?|Ne zaman oldu?;O zaman neredeydin?;Neden oldu?|{Then} sonra demektir.
 sirala|“Ne taşıyordu?”|{What was he carrying?}|{did}|{Was} + kişi + {-ing}
 yaz|“Banka” sözcüğünü İngilizce yaz.|{bank}||{b a n k}
@@ -229,7 +229,7 @@ dinle|{The bag opened while he was running.}|Koşarken çanta açıldı.|Çantay
 sirala|“Büyük bir gürültü duydum.”|{I heard a loud noise.}|{hearing}|{Hear – heard}
 yaz|“Örümcek” sözcüğünü İngilizce yaz.|{spider}||{spi-der}
 sec|Boşluğa ne gelir? {What ___ she wearing?}|{was}|{did};{were};{does}|{She} ile {was}
-sec|{Witness} kimdir?|olayı gören kişi|hırsız;polis;bankacı|Tanık demektir.
+sec|{Witness} kimdir?|olayı gören kişi|hırsız;polis;bankada çalışan|Tanık demektir.
 esle|Soruyu yanıtla eşleştir.|{Where were you?}={In the café.};{What did you hear?}={A loud noise.};{What was he wearing?}={A black mask.};{When was it?}={At noon.}||Polisin soruları.
 
 @ 8|Çeviri|Ünite atölyesi
@@ -252,7 +252,7 @@ soz: swimmer = yüzücü
 yanlis: {When I was calling you, what did you do?}|{What were you doing when I called you?}|Aramak kısa iş, yapılan uzun iştir.
 anlat: Yazma görevi: “Okulda garip bir gün” başlıklı bir haber yaz: altı cümle, beş soru, bir {while}, bir tanık sözü.
 [dene]
-sec|Mia neden suya atladı?|birinin boğulduğunu sandığı için|yüzmek istediği için;şapkası düştüğü için;hava sıcak olduğu için|{I wanted to help.}
+sec|Mia neden suya atladı?|birinin boğulduğunu sandığı için|yüzmek istediği için;şapkası düştüğü için;hava dayanılmaz sıcak olduğu için|{I wanted to help.}
 sirala|“Seni aradığımda ne yapıyordun?”|{What were you doing when I called you?}|{did}|Uzun iş: {were doing}
 sec|“Gözlüğümü arıyordum.” hangisidir?|{I was looking for my glasses.}|{I looked my glasses.};{I was look for my glasses.};{I was looking my glasses at.}|{Was} + {-ing} + {for}
 yaz|“Gazete” sözcüğünü İngilizce yaz.|{newspaper}||{news} + {paper}

@@ -98,12 +98,12 @@ kon: ეკა: ძალიან! = Çok!
 soz: სტომატოლოგი = diş hekimi
 soz: მდივანი = sekreter
 [dene]
-sec|Eka neden hep “uymaz” diyor?|Diş hekiminden korkuyor.|Çok çalışıyor.;Annesi hasta.;Parası yok.|{სტომატოლოგის გეშინიათ? ძალიან!}
+sec|Eka neden hep “uymaz” diyor?|Diş hekiminden korkuyor.|Bu hafta çok çalışıyor.;Annesi hasta.;Parası yok.|{სტომატოლოგის გეშინიათ? ძალიან!}
 sec|Bir çağrıyı sevinerek kabul ederken ne dersin?|{სიამოვნებით!}|{სამწუხაროდ!};{უკაცრავად!};{არ მაწყობს!}|{სიამოვნებით} memnuniyetle
 [test]
 sirala|“Cumartesi akşamı sana uyar mı?”|{შაბათი საღამო შენ გაწყობს?}|{მაწყობს}|Sana: {გ-აწყობს}
 esle|Sözü görevle eşleştir.|{სიამოვნებით!}=kabul;{სამწუხაროდ ...}=ret;{იქნებ წავიდეთ?}=öneri;{მაპატიე!}=özür||Randevunun dört sözü
-dinle|{შესასვლელთან შევხვდეთ.}|Girişin yanında buluşalım.|Çıkışta bekleyin.;Girişte görüştük.;İçeride buluşalım.|{შესასვლელი} giriş demektir.
+dinle|{შესასვლელთან შევხვდეთ.}|Girişin yanında buluşalım.|Çıkış kapısının yanında bekleyin.;Girişte görüştük.;İçeride buluşalım.|{შესასვლელი} giriş demektir.
 
 @ 4
 tablo: Planı sıralamak|Zaman;Örnek|{პირველ დღეს};{მუზეუმში წავალთ}|{მეორე დღეს};{მთაზე ავალთ}|{დილით ადრე};{ავტობუსი გადის}|{შუადღისას};{ვისადილებთ}|{ბოლო დღეს};{საჩუქრებს ვიყიდით}
@@ -132,7 +132,7 @@ sec|Anne neden mutlu?|Telefon çekmiyor.|Yol geniş.;Hava sıcak.;Peynir ucuz.|{
 sec|Omaloʼda ne görecekler?|eski kuleleri|yunusları;bir müzeyi;botanik bahçesini|{ძველ კოშკებს ვნახავთ}
 [test]
 sirala|“Son gün armağan alacağız.”|{ბოლო დღეს საჩუქრებს ვიყიდით.}|{ვიყიდეთ}|Gelecek: {ვიყიდით}
-sec|Yıldızları görmek için ne gerekli?|bulutsuz bir gece|yağmur;telefon;araba|{თუ ღრუბელი არ იქნება}
+sec|Yıldızları görmek için ne gerekli?|bulutsuz bir gece|yağmur;telefon;hızlı bir araba|{თუ ღრუბელი არ იქნება}
 sec|{ვიწრო გზა} ne demektir?|dar yol|uzun yol;eski yol;geniş yol|{ვიწრო} dar demektir.
 
 @ 5
@@ -158,7 +158,7 @@ orn: პასუხს ველოდები! = Yanıtını bekliyorum!
 soz: რას იტყვი? = ne dersin?
 soz: პასუხი = yanıt
 [dene]
-sec|Luka nasıl yardım edecek?|yemeklerin tadına bakarak|hamur açarak;alışveriş yaparak;bulaşık yıkayarak|{ყველაფერს გავსინჯავ!}
+sec|Luka nasıl yardım edecek?|yemeklerin tadına bakarak|hamur açarak;alışveriş yaparak;akşamki bulaşıkları yıkayarak|{ყველაფერს გავსინჯავ!}
 sec|Öğretmenine yazdığın resmî mektubu nasıl bitirirsin?|{პატივისცემით}|{კოცნით};{რას იტყვი?};{მაპატიე}|{პატივისცემით} saygılarımla
 [test]
 sirala|“Vaktin olursa bana yaz.”|{თუ დრო გექნება, მომწერე.}|{მაქვს}|“Senin olursa”: {გექნება}
@@ -231,9 +231,9 @@ sirala|“Ninemi her hafta arayacağım.”|{ბებიას ყოველ 
 yaz|“Liste” sözcüğünü Gürcüce yaz.|{სია}||{სი-ა}
 dinle|{პირობას ვდებ!}|Söz veriyorum!|Plan yapıyorum!;Söz verdin!;Yardım ediyorum!|{პირობა} söz, koşul
 [test]
-sec|Zuraʼnın planı neden komik?|Zaten kendiliğinden olacak.|Çok zor.;Çok pahalı.;Geçen yıl oldu.|{თავისით მოხდება}
+sec|Zuraʼnın planı neden komik?|Zaten kendiliğinden olacak.|Bir yılda bitmeyecek kadar zor.;Çok pahalı.;Geçen yıl oldu.|{თავისით მოხდება}
 sirala|“Odamı kendim toplayacağım.”|{ჩემს ოთახს თვითონ დავალაგებ.}|{დავალაგე}|Gelecek: {დავალაგებ}
-dinle|{ხვალიდან აღარ დავიგვიანებ!}|Yarından sonra artık geç kalmayacağım!|Yarın geç kalacağım!;Dün geç kalmadım!;Yarın erken gelme!|{აღარ}: artık değil
+dinle|{ხვალიდან აღარ დავიგვიანებ!}|Yarından sonra artık geç kalmayacağım!|Yarın sabah yine çok geç kalacağım!;Dün geç kalmadım!;Yarın erken gelme!|{აღარ}: artık değil
 sec|{შარშან} ne demektir?|geçen yıl|gelecek yıl;bu yıl;her yıl|Karşıtı: {გაისად} gelecek yıl
 yaz|“Plan” sözcüğünü Gürcüce yaz.|{გეგმა}||{გეგ-მა}
 esle|Eşleştir.|{არ}=-me;{აღარ}=artık -me;{ჯერ არ}=henüz -me;{არასოდეს}=hiçbir zaman||Dört “hayır”

@@ -91,7 +91,7 @@ soz: მტვერსასრუტი = elektrik süpürgesi
 orn: მაგალითად, ჩემს კატას მუსიკა უყვარს. = Örneğin kedim müziği sever.
 orn: გისმენთ დიდი ყურადღებით. = Sizi büyük bir dikkatle dinliyoruz.
 [dene]
-sec|Buri neyden korkuyor?|elektrik süpürgesinden|kurttan;koyundan;sudan|{ერთი რამის ეშინია: მტვერსასრუტის}
+sec|Buri neyden korkuyor?|elektrik süpürgesinden|kurttan;komşunun koyunlarından;sudan|{ერთი რამის ეშინია: მტვერსასრუტის}
 sec|Sunumun sonunda ne denir?|{მადლობა ყურადღებისთვის!}|{გამარჯობა!};{პირველ რიგში};{მაგალითად}|Dikkatiniz için teşekkürler
 [test]
 esle|Kalıbı görevine göre eşleştir.|{პირველ რიგში}=başlatır;{გარდა ამისა}=ekler;{მაგალითად}=örnek verir;{დასასრულ}=bitirir||Sunumun yol levhaları
@@ -158,7 +158,7 @@ sec|“Duş aldım.” hangisidir?|{შხაპი მივიღე.}|{შხ
 [test]
 sirala|“Bu sözcüğün iki anlamı var.”|{ამ სიტყვას ორი მნიშვნელობა აქვს.}|{სიტყვა}|“Var”: sahibi {-ს} alır.
 esle|Deyimi anlamıyla eşleştir.|{გული გამისკდა}=ödüm koptu;{თვალი დაადო}=gözüne kestirdi;{შხაპი მივიღე}=duş aldım;{მცივა}=üşüyorum||Anlamı çevir!
-sec|{ეს რას ნიშნავს?} ne zaman sorulur?|bir sözcüğün anlamını bilmeyince|saati öğrenmek için;yol sorarken;hesap isterken|{ნიშნავს} anlamına geliyor
+sec|{ეს რას ნიშნავს?} ne zaman sorulur?|bir sözcüğün anlamını bilmeyince|saati öğrenmek için;yabancı bir şehirde yol sorarken;hesap isterken|{ნიშნავს} anlamına geliyor
 
 @ 6
 tablo: Defterimin kapakları|A1ʼin başında;A2ʼnin sonunda|{გამარჯობა!};{როგორ მოგეწონა?}|{მე ვარ ...};{ბავშვობაში ვიყავი ...}|{მინდა წყალი};{შეიძლება წყალი მომიტანოთ?}|{კარგია};{ჩემი აზრით, ბრწყინვალეა}
@@ -186,12 +186,12 @@ oku: ახალი ენა ახალი ფანჯარაა, და 
 soz: ასო = harf
 soz: გავაღე = açtım
 [dene]
-sec|Elif ilk sayfaya bakınca neden gülüyor?|Çok kısa ve hatalı olduğu için|Resim olduğu için;Fıkra yazdığı için;Boş olduğu için|{„მე ელიფი. მე კარგი.“}
+sec|Elif ilk sayfaya bakınca neden gülüyor?|Çok kısa ve hatalı olduğu için|Resim olduğu için;Sonuna bir fıkra yazdığı için;Boş olduğu için|{„მე ელიფი. მე კარგი.“}
 sec|Boşluğa ne gelir? {ის ___ მღერის, ვიდრე მე.}|{უკეთ}|{უკეთესი};{კარგი};{საუკეთესო}|Fiili anlatan: {უკეთ}
 [test]
 sirala|“Hatalar merdivenin basamaklarıdır.”|{შეცდომები კიბის საფეხურებია.}|{კიბე}|“Merdivenin”: {კიბის}
 esle|Yalın sözü gelişmiş biçimiyle eşleştir.|{მინდა წყალი}={შეიძლება წყალი?};{კარგია}={ბრწყინვალეა};{არა}={სამწუხაროდ, არა};{კი}={რა თქმა უნდა}||Defterin başı ve sonu
-dinle|{თანდათან ყველაფერი გასაგები ხდება.}|Yavaş yavaş her şey anlaşılır oluyor.|Hiçbir şey anlamıyorum.;Her şey hızla bitti.;Her gün anlatıyorum.|{თანდათან} yavaş yavaş
+dinle|{თანდათან ყველაფერი გასაგები ხდება.}|Yavaş yavaş her şey anlaşılır oluyor.|Hiçbir şey anlamıyorum.;Her şey hızla bitti.;Her gün yeni bir şey anlatıyorum.|{თანდათან} yavaş yavaş
 
 @ 7|Konuşma|Veda çayı
 anlat: Kurs bitti! Elif, Elene, Luka ve öğretmenleri veda çayında. Herkes bir anı anlatıyor. Kimin anısı en komik?
@@ -243,7 +243,7 @@ orn: თუ ყოველდღე ათ წუთს ივარჯიშ�
 soz: უზარმაზარი = dev, kocaman
 soz: თავისუფლად = rahatça, özgürce
 soz: ივარჯიშებ = alıştırma yapacaksın
-kultur: Gürcücede üç yazı vardır: Eski kiliselerin duvarlarındaki {ასომთავრული}, kitaplardaki {ნუსხური} ve bugün okuduğun {მხედრული}. Üçü birlikte 2016ʼda UNESCOʼnun Somut Olmayan Kültürel Miras listesine girdi. Sen artık bu mirasın bir okurusun!
+kultur: Gürcüce klavyede büyük harf tuşu ne işe yarar? Cümleler büyük harfle başlamaz, adlar da. Ama tabelalar ve başlıklar bazen boylu poslu {მთავრული} harfleriyle, baştan sona büyük yazılır. Bu harfler Haziran 2018ʼde Unicodeʼa, yani bütün bilgisayar ve telefonların ortak harf listesine girdi. Bin beş yüz yıllık bir gelenek, yepyeni bir tuş! Sen artık bu mirasın bir okurusun.
 soz: მხედრული = Mhedruli (bugünkü Gürcü yazısı)
 oku: ლექსიკონი და ბავშვი = Sözlük ile çocuk
 oku: ძველ თაროზე ლექსიკონი ცხოვრობდა. ის ყველა სიტყვას იცნობდა. = Eski bir rafta bir sözlük yaşardı. Bütün sözcükleri tanırdı.
@@ -279,7 +279,7 @@ sec|Bundan sonra ne geliyor?|B1 düzeyi|A1 düzeyi;A2 düzeyi;C2 düzeyi|Sırada
 
 @@
 sec|Boşluğa ne gelir? {ბავშვობაში ხშირად ტბაზე ___.}|{დავდიოდი}|{წავალ};{მივდივარ};{წავიდე}|Hep yapılan iş
-dinle|{დღეს მინდა ჩემს ძაღლზე გიამბოთ.}|Bugün size köpeğimi anlatmak istiyorum.|Bugün köpeğimi gezdireceğim.;Köpeğim size gelmek istiyor.;Köpeğiniz çok güzel.|{-ზე გიამბოთ}
+dinle|{დღეს მინდა ჩემს ძაღლზე გიამბოთ.}|Bugün size köpeğimi anlatmak istiyorum.|Bugün köpeğimi gezdireceğim.;Bugün köpeğim sizinle gezmek istiyor.;Köpeğiniz çok güzel.|{-ზე გიამბოთ}
 sirala|“Çocuk sözlüğü çantasına koydu.”|{ბავშვმა ლექსიკონი ჩანთაში ჩადო.}|{ბავშვი}|Bitmiş işi yapan: {-მა}
 sec|{უკეთ} ile {უკეთესი} farkı ne?|biri fiili, öteki adı anlatır|ikisi aynı;biri geçmiş, öteki gelecek;biri çoğul|{უკეთ ვლაპარაკობ – უკეთესი წიგნი}
 yaz|“Harf” sözcüğünü Gürcüce yaz.|{ასო}||{ა-სო}

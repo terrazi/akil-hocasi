@@ -73,7 +73,7 @@ sec|Boşluğa ne gelir? {How much ___ they cost?}|{do}|{does};{are};{is}|{They} 
 [test]
 sec|{Buy two and get one free!} İki alıp kaç tane eve götürürsün?|üç|iki;bir;dört|{One free}: bir tane bedava
 dinle|{They're fifty pence each.}|Tanesi elli peni.|Hepsi elli peni.;Tanesi on beş peni.;Elli tane var.|{Each} tanesi demektir.
-sirala|“Şu ayakkabılar ne kadar?”|{How much are those shoes?}|{is}|{Those} + {are}
+sirala|“Bu elmaların tanesi otuz peni.”|{These apples are thirty pence each.}|{is}|{These} + {are}
 
 @ 4
 tablo: Çok, az, hiç|Miktar;Sayılır;Sayılmaz|çok;{a lot of coins};{a lot of money}|birkaç, biraz;{a few coins};{a little money}|çok değil;{not many coins};{not much money}|hiç;{no coins};{no money}
@@ -155,7 +155,7 @@ soz: second = ikinci
 tablo: Samʼin hesabı|Adım;İşlem|bir haftada;£3|beş haftada;£3 × 5 = £15|yarı fiyat;£15 ÷ 2 = £7.50|iki dinozor;£7.50 × 2 = £15
 [dene]
 sec|Sam kaç hafta para biriktirdi?|beş|üç;on beş;yedi|{After five weeks}
-sec|Sam kalan parayla ne aldı?|ikinci bir dinozor|dondurma;bir top;hiçbir şey|{He buys a second dinosaur.}
+sec|Sam kalan parayla ne aldı?|ikinci bir dinozor|dondurma;büyük mavi bir top;hiçbir şey|{He buys a second dinosaur.}
 [test]
 sec|Alışverişten sonra Samʼin kaç parası kaldı?|hiç|{£7.50};{£3.00};{£15}|İki dinozor £15 tuttu.
 sirala|“Bütün parasını biriktiriyor.”|{He saves all his money.}|{save}|{He} ile {saves}

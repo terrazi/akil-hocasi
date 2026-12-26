@@ -181,7 +181,7 @@ soz: stomach = mide, karın
 kultur: Televizyonda maç arası verilince milyonlarca Britanyalı aynı anda su ısıtıcısını çalıştırır. Elektrik şebekesi çalışanları bu ani artışa hazırlanmak için televizyon programını izler! Buna {TV pickup} denir.
 [dene]
 sec|“Buyur, kendin al!” hangisidir?|{Help yourself!}|{Help me!};{I'm full!};{Get out!}|{Help yourself to a biscuit.}
-sec|{TV pickup} nedir?|elektrik kullanımının ani artışı|bir televizyon dizisi;bir çay markası;bir kamyonet|Herkes aynı anda çay suyu koyar!
+sec|{TV pickup} nedir?|elektrik kullanımının ani artışı|çok izlenen bir televizyon dizisi;bir çay markası;bir kamyonet|Herkes aynı anda çay suyu koyar!
 [test]
 sirala|“Çay suyu koyayım mı?”|{Shall I put the kettle on?}|{in}|{put the kettle on}
 sec|İkram ederken hangisi doğrudur?|{Would you like a biscuit?}|{Do you like a biscuit?};{Are you like a biscuit?};{Will you liking a biscuit?}|İkram: {would you like}
@@ -215,7 +215,7 @@ dinle|{I'll bring another one.}|Bir başkasını getireyim.|Bir tane daha yedim.
 sirala|“Affedersiniz, bu çorba soğuk.”|{Excuse me, this soup is cold.}|{are}|{Soup} tekildir.
 yaz|“Tuz” sözcüğünü İngilizce yaz.|{salt}||Beyaz, kristal, dört harf
 [test]
-sec|Omar neden keki durdurmak istiyor?|İçine şeker yerine tuz koymuş olabilir.|Kek yanıyor.;Müşteri gitti.;Kek çok büyük.|Beyaz kavanozu kekte de kullanmış!
+sec|Omar neden keki durdurmak istiyor?|İçine şeker yerine tuz koymuş olabilir.|Kek yanıyor.;Müşteri gitti.;Kek, dükkânın kapısından çıkmayacak kadar büyük.|Beyaz kavanozu kekte de kullanmış!
 sec|Şeker hangi kavanozda?|mavi|beyaz;kırmızı;yeşil|{Sugar is in the blue one.}
 sirala|“Balık fazla tuzlu.”|{The fish is too salty.}|{much}|{too} + sıfat
 dinle|{The salads need two minutes.}|Salatalara iki dakika gerek.|İki salata hazır.;Salatayı iki kişi yedi.;İki dakika önce geldi.|{Need} gerekmek

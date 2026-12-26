@@ -135,7 +135,7 @@ sec|Sana yol soruldu ama bilmiyorsun. Ne dersin?|{I'm sorry, I'm not from here.}
 sirala|“Havaalanına hangi otobüs gider?”|{Which bus goes to the airport?}|{go}|{Which bus} = {it} → {goes}
 [test]
 sec|Turist kaç numaralı otobüse binecek?|15|30;5;50|{Take bus number 15.}
-dinle|{Can you show me on the map?}|Haritada gösterebilir misiniz?|Haritanız var mı?;Harita nerede?;Haritaya bakın.|{Show} göstermek demektir.
+dinle|{Can you show me on the map?}|Haritada gösterebilir misiniz?|Haritanız var mı?;Harita nerede?;Lütfen duvardaki haritaya bakın.|{Show} göstermek demektir.
 sec|Tarifi doğru anladığını nasıl denetlersin?|{So, straight on, then left?}|{Are you lost?};{What's your name?};{Is it Monday?}|Duyduğunu yinelersin.
 
 @ 6
@@ -155,7 +155,7 @@ soz: postcard = kartpostal
 anlat: Yazma görevi: Sen de gezdiğin bir yerden kartpostal yaz: {Dear ..., I'm in ... . I can see ... . It's ... . Love, ...}
 [dene]
 sec|Elif nerede oturuyor?|otobüsün üst katında|müzede;ırmak kıyısında;otelde|{on a red bus, upstairs}
-sec|Hava nasıl?|soğuk ama güneşli|sıcak;yağmurlu;karlı|{It's cold, but the sun is out.}
+sec|Hava nasıl?|soğuk ama güneşli|sıcak;ılık ve yağmurlu;karlı|{It's cold, but the sun is out.}
 [test]
 sec|{Busy streets} ne demektir?|kalabalık sokaklar|meşgul insanlar;boş sokaklar;dar sokaklar|{Busy} yer için “kalabalık” demektir.
 sec|Yarın nereye gidecekler?|müzeye|köprüye;tiyatroya;okula|{Tomorrow we go to a museum.}

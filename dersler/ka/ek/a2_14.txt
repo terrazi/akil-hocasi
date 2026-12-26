@@ -102,7 +102,7 @@ sec|Luka ne zamandır kazanmaya çalışıyor?|üç aydır|üç gündür;bir saa
 [test]
 sirala|“Göndermeden önce bir kez daha oku!”|{სანამ გაგზავნი, ერთხელ კიდევ წაიკითხე!}|{როგორც}|{სანამ} -meden önce
 esle|Bağlacı anlamıyla eşleştir.|{სანამ}=-meden önce;{როცა}=-diğinde;{როგორც კი}=-er -mez;{მას შემდეგ, რაც}=-dikten sonra||Zaman çizgisi
-dinle|{სანამ წვიმს, აქ დავრჩეთ.}|Yağmur yağdığı sürece burada kalalım.|Yağmur yağmadan gidelim.;Yağmur dinince çıkarız.;Yağmurda yürüyelim.|{სანამ} burada “-diği sürece”
+dinle|{სანამ წვიმს, აქ დავრჩეთ.}|Yağmur yağdığı sürece burada kalalım.|Yağmur yağmadan gidelim.;Yağmur dinince buradan çıkarız.;Yağmurda yürüyelim.|{სანამ} burada “-diği sürece”
 
 @ 4
 tablo: Teknik sorunlar|Sorun;Çözüm|{არ ირთვება};{შეაერთე}|{ეკრანი გაიყინა};{გადატვირთე}|{პაროლი დამავიწყდა};{შეცვალე}|{ინტერნეტი ნელია};{დაელოდე}|{ხმა არ აქვს};{ხმა აუწიე}
@@ -192,7 +192,7 @@ soz: ესე იგი = demek ki, yani
 soz: შევამჩნიეთ = fark ettik
 kultur: Klavyede Gürcüce yazmak için birçok kişi Latin harfli tuşların Gürcü karşılıklarını kullanır: {ა} için A, {ბ} için B. Harfi olmayan sesler için Shift tuşuna basılır: T {ტ}, Shift+T {თ}; S {ს}, Shift+S {შ}; C {ც}, Shift+C {ჩ}.
 [dene]
-sec|Haberin en büyük kuşkulu yanı ne?|yazanın adı yok ve tarihi eski|çok uzun;resmi yok;Gürcüce yazılmış|{სახელი ... არა}, {ორი წლის წინ}
+sec|Haberin en büyük kuşkulu yanı ne?|yazanın adı yok ve tarihi eski|çok uzun;resmi yok;yalnızca Gürcüce yazılmış olması|{სახელი ... არა}, {ორი წლის წინ}
 sec|Paylaşmadan önce ne yapmalısın?|{გადაამოწმე!}|{გააზიარე!};{წაშალე!};{აუწიე!}|Dur, sor, sonra paylaş.
 [test]
 esle|Karşıtını bul.|{სიმართლე}={ტყუილი};{სანდო}={ყალბი};{ჩართე}={გამორთე};{შეინახე}={წაშალე}||Haberin ve ekranın karşıtları
@@ -221,13 +221,13 @@ soz: გამოგიგზავნით = size göndereceğim
 anlat: {დავკარგე} “ben kaybettim” (suç bende), {დამეკარგა} “benim ... kayboldu” (elimde değildi) demektir. Türkçedeki “kaybettim” ile “kayboldu” gibi, incelikli bir ayrım!
 anlat: Yazma görevi: “Toplantıya geç kalacağım” haberini iki kez yaz: önce arkadaşına, sonra müdürüne.
 [dene]
-sec|Telefon neredeymiş?|öğretmenin masasında|evde;Anaʼda;otobüste|{ტელეფონი ჩემს მაგიდაზეა}
+sec|Telefon neredeymiş?|öğretmenin masasında|evde, yastığın altında;Anaʼda;otobüste|{ტელეფონი ჩემს მაგიდაზეა}
 sec|Öğretmene hangisi uygundur?|{ბოდიშს გიხდით.}|{მაპატიე!};{არა უშავს!};{მოდი!}|Saygılı biçim
 sirala|“Dosyayı size yarın göndereceğim.”|{ფაილს ხვალ გამოგიგზავნით.}|{გამოგიგზავნეთ}|Gelecek: {-ით}
 yaz|“Parola” sözcüğünü Gürcüce yaz.|{პაროლი}||{პა-რო-ლი}
 dinle|{ტელეფონი დამეკარგა.}|Telefonum kayboldu.|Telefonum bozuldu.;Telefonumu buldum.;Telefonumu sattım.|{დამეკარგა} kayboldu (benim)
 [test]
-sec|{დამეკარგა} ile {დავკარგე} farkı ne?|Birincide elimde olmadan kayboldu.|Birincisi yarın olacak.;Fark yoktur.;İkincisi sorudur.|“Kayboldu” – “kaybettim”
+sec|{დამეკარგა} ile {დავკარგე} farkı ne?|Birincide elimde olmadan kayboldu.|Birincisi yarın olacak.;Fark yoktur.;İkincisi soru sormak için kullanılır.|“Kayboldu” – “kaybettim”
 esle|Arkadaşa ve öğretmene söyleneni eşleştir.|{მაპატიე}={მაპატიეთ};{მომწერე}={მომწერეთ};{შენ}={თქვენ};{გმადლობ}={გმადლობთ}||Saygı bir harfle gelir: {-თ}
 dinle|{ჩემი ელფოსტა მიიღეთ?}|E-postamı aldınız mı?|E-postanız var mı?;E-postayı kim yazdı?;E-postam nerede?|{მიიღეთ?} aldınız mı?
 sirala|“Bana e-postayla yaz!”|{მალე ელფოსტით მომწერე!}|{მისწერე}|Bana: {მომწერე}

@@ -75,7 +75,7 @@ kon: Lucy: Look! It's going to rain! = Bak! Yağmur yağacak!
 anlat: Lucy soruyu yanıtlamak istemiyor! {It's going to rain}: Gökyüzüne bakıp gördüğü işaretten sonuç çıkarıyor.
 [dene]
 sec|Pastayı kim yapacak?|{Mum}|{Lucy};{Kate};{Grandpa}|{Mum's going to make it.}
-sirala|“Ne giyeceksin?”|{What are you going to wear?}|{do}|{are} + kişi + {going to}
+sirala|“O bir şapka takacak.”|{She is going to wear a hat.}|{go}|{is} + {going to} + yalın fiil
 [test]
 sec|Boşluğa ne gelir? {They ___ going to order a pizza.}|{are}|{is};{do};{will}|{They} ile {are}
 sec|Hangisi doğrudur?|{He isn't going to come.}|{He doesn't going to come.};{He isn't going to comes.};{He not going come.}|{isn't} + {going to} + yalın fiil
@@ -167,7 +167,7 @@ soz: sheet = çarşaf
 sec|Tomʼun kostümü neyden?|çarşaftan|kâğıttan;balkabağından;battaniyeden|{one old sheet!}
 resim|foto/1f383|{pumpkin}|{candle};{balloon};{pancake}|{Pumpkin} balkabağı demektir.
 [test]
-sec|{Pancake Day} yarışında ne yapılır?|koşarken krep havaya atılır|krep yenir;yumurta aranır;ateş yakılır|Kültür kutusunda anlatıldı.
+sec|{Pancake Day} yarışında ne yapılır?|koşarken krep havaya atılır|krep yenir;bahçede boyalı yumurta aranır;ateş yakılır|Kültür kutusunda anlatıldı.
 sirala|“Çocuklar komik kostümler giyer.”|{Children wear funny costumes.}|{wears}|{Children} çoğuldur.
 sec|Boşluğa ne gelir? {We visit our grandparents ___ New Year's Day.}|{on}|{in};{at the};{by}|Tek gün: {on}
 

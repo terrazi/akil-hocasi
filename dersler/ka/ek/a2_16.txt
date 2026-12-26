@@ -58,7 +58,7 @@ soz: თევზაობს = balık tutuyor
 soz: მოლარე = kasiyer
 [dene]
 sec|Boşluğa ne gelir? {ლუკა ექიმი ___.} (oldu)|{გახდა}|{გახდი};{გახდნენ};{გავხდი}|O: {გახდა}
-sec|Sandro neden emekli olmak istiyor?|Dedesinin yaşamını beğeniyor.|Çalışmak istiyor.;Balıkları seviyor.;Yorgun.|{ბაბუა ... თევზაობს}
+sec|Sandro neden emekli olmak istiyor?|Dedesinin yaşamını beğeniyor.|Çalışmak istiyor.;Balıkları seviyor.;İşinde her gün çok yoruluyor.|{ბაბუა ... თევზაობს}
 [test]
 sirala|“Onlar arkadaş oldular.”|{ისინი კარგი მეგობრები გახდნენ.}|{გახდა}|Çoğul: {გახდნენ}
 esle|Kişiyi biçimle eşleştir.|{მე}={გავხდი};{შენ}={გახდი};{ის}={გახდა};{ისინი}={გახდნენ}||Oldum, oldun, oldu, oldular
@@ -182,8 +182,8 @@ kon: მემატიანე: ვწერ: „ბევრი იყვნ�
 soz: ჯარისკაცი = asker
 soz: მტერი = düşman
 [dene]
-sec|Tarih yazıcısı sayıyı neden yazmıyor?|Kimse görmemiş, herkes duymuş.|Saymayı bilmiyor.;Mürekkebi bitmiş.;Asker izin vermiyor.|{ძმამ მითხრა ... მეზობელმა უთხრა}
-sec|{მოდისო} neyi anlatır?|başkasından aktarmayı|soruyu;yasağı;geleceği|Türkçedeki “-miş” gibi
+sec|Tarih yazıcısı sayıyı neden yazmıyor?|Kimse görmemiş, herkes duymuş.|Saymayı bilmiyor.;Mürekkebi bitmiş.;Kralın askerleri izin vermiyor.|{ძმამ მითხრა ... მეზობელმა უთხრა}
+sec|{მოდისო} neyi anlatır?|başkasından aktarmayı|soruyu;yasağı;gelecekteki bir planı|Türkçedeki “-miş” gibi
 [test]
 sirala|“Bunu kendi gözümle gördüm!”|{ეს ჩემი თვალით ვნახე!}|{თვალში}|“Gözümle”: {-ით}
 esle|Sözü güvenilirliğiyle eşleştir.|{ვნახე}=kendi gözüyle;{მითხრეს}=duymuş;{წავიკითხე}=okumuş;{ლეგენდის მიხედვით}=söylence||Kaynağı sor!
@@ -216,7 +216,7 @@ anlat: Konuşma görevi: Biriniz geçmişten (ya da gelecekten!) gelsin. Beş e�
 [dene]
 sec|Saba telefonla ne yapıyor?|kedi videoları izliyor|annesiyle konuşuyor;mektup yazıyor;müzik dinliyor|{კატების ვიდეოებს ვუყურებ}
 sec|{ცეცხლის გარეშე} ne demektir?|ateş olmadan|ateşle;ateşin yanında;ateşten sonra|{გარეშე} -siz
-dinle|{ძველად წყალი ჭიდან მოჰქონდათ.}|Eskiden suyu kuyudan getirirlerdi.|Kuyuda artık su yok.;Su musluktan gelir.;Kuyu çok derindi.|{ჭა} kuyu
+dinle|{ძველად წყალი ჭიდან მოჰქონდათ.}|Eskiden suyu kuyudan getirirlerdi.|Kuyuda artık su yok.;Su musluktan gelir.;Köyün eski kuyusu çok derindi.|{ჭა} kuyu
 sirala|“Eskiden atlarla dolaşırlardı.”|{ძველად ცხენებით დადიოდნენ.}|{დადიან}|Eskiden: {-ოდნენ}
 yaz|“Telefon” sözcüğünü Gürcüce yaz.|{ტელეფონი}||{ტე-ლე-ფო-ნი}
 [test]
@@ -225,7 +225,7 @@ esle|Eskiyi yeniyle eşleştir.|{სანთელი}={ნათურა};{�
 dinle|{ეს რა შუქია?}|Bu ne ışığı?|Bu ne sesi?;Işığı kim yaktı?;Işık nerede?|{შუქი} ışık
 sirala|“En önemli buluş hangisi?”|{რომელი გამოგონებაა ყველაზე მნიშვნელოვანი?}|{ვინ}|{გამოგონება} buluş
 yaz|“Işık” sözcüğünü Gürcüce yaz.|{შუქი}||{შუ-ქი}
-sec|Elene sonunda neye şaşıyor?|telefonun kediler için kullanılmasına|ampulün parlaklığına;arabanın hızına;evin büyüklüğüne|{კატებისთვის?!}
+sec|Elene sonunda neye şaşıyor?|telefonun kediler için kullanılmasına|ampulün parlaklığına;sokaktaki arabaların çok hızlı gitmesine;evin büyüklüğüne|{კატებისთვის?!}
 sec|Boşluğa ne gelir? {შაქრ___ გარეშე ჩაი}|{ის}|{ით};{ში};{ად}|{-ის გარეშე}: -siz
 sec|“Eskiden” hangisidir?|{ძველად}|{მალე};{ზეგ};{ახლა}|{ძველი} eski
 
@@ -254,11 +254,11 @@ soz: დაგვიანება = gecikme
 yanlis: {გურამი ქვა იპოვა.}|{გურამმა ქვა იპოვა.}|Kısa geçmişte yapan {-მა} alır.
 anlat: Yazma görevi: Toprağın altından bir eşya çıkar (taş, kutu, anahtar ...). Kimindi, ne zaman saklandı, üstünde ne yazıyor? Altı cümle yaz.
 [dene]
-sec|Taşın üstünde ne yazıyordu?|Buraya ağaç dikileceği|Altının yeri;Kralın adı;Bir şiir|{აქ ხეს დავრგავ}
+sec|Taşın üstünde ne yazıyordu?|Buraya ağaç dikileceği|Altının yeri;Eski kralın uzun adı;Bir şiir|{აქ ხეს დავრგავ}
 sec|“Beş yüz yıl önce yazıldı.” hangisidir?|{ხუთასი წლის წინ დაიწერა.}|{ხუთასი წლის შემდეგ დაიწერა.};{ხუთას წელს დაწერა.};{ხუთასი წელი დაიწერება.}|{წლის წინ} önce
 sirala|“Büyük insanlar da bir zamanlar çocuktu.”|{დიდი ადამიანებიც ოდესღაც ბავშვები იყვნენ.}|{არიან}|Geçmiş: {იყვნენ}
 yaz|“Kral” sözcüğünü Gürcüce yaz.|{მეფე}||{მე-ფე}
-dinle|{ამბობენ, რომ ეს ხე სამასი წლისაა.}|Bu ağacın üç yüz yaşında olduğunu söylerler.|Bu ağaç üç yaşında.;Üç yüz ağaç diktiler.;Bu ağaç üç yıl önce kurudu.|{სამასი} üç yüz
+dinle|{ამბობენ, რომ ეს ხე სამასი წლისაა.}|Bu ağacın üç yüz yaşında olduğunu söylerler.|Bu ağaç üç yaşında.;Üç yüz ağaç diktiler.;Bu ağacın üç yıl önce kuruduğunu söylerler.|{სამასი} üç yüz
 [test]
 sec|Guram sonunda ne yaptı?|elma ağacı dikti|altın buldu;taşı sattı;müzeye gitti|{ვაშლის ხე დარგო}
 sirala|“Bu ev yüz yıl önce yapıldı.”|{ეს სახლი ასი წლის წინ აშენდა.}|{ააშენა}|Yapan yok: {აშენდა}

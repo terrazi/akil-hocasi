@@ -90,7 +90,7 @@ soz: pocket = cep
 orn: For example, my cat loves jazz. = Örneğin kedim caza bayılır.
 orn: Are there any questions? = Sorusu olan var mı?
 [dene]
-sec|Biscuit neyden korkuyor?|elektrik süpürgesinden|tilkiden;pastadan;sudan|{the vacuum cleaner}
+sec|Biscuit neyden korkuyor?|elektrik süpürgesinden|bahçeye gelen tilkiden;pastadan;sudan|{the vacuum cleaner}
 sec|Sunumun sonunda ne denir?|{Thank you for listening!}|{Hello!};{First of all};{For example}|Dinlediğiniz için teşekkürler
 [test]
 esle|Kalıbı görevine göre eşleştir.|{First of all}=başlatır;{Another thing}=ekler;{For example}=örnek verir;{Finally}=bitirir||Sunumun yol levhaları
@@ -153,7 +153,7 @@ sec|{Hold your horses!} kime söylenir?|acele edene|ata binene;uyuyana;kaybolana
 [test]
 esle|Deyimi anlamıyla eşleştir.|{a piece of cake}=çok kolay;{I'm all ears}=dinliyorum;{hold your horses}=dur bakalım;{an arm and a leg}=ateş pahası||Anlamı çevir!
 sirala|“Bu sözcüğün iki anlamı var.”|{This word has two meanings.}|{have}|Tekil: {has}
-sec|{What does it mean?} ne zaman sorulur?|bir sözcüğün anlamını bilmeyince|saati öğrenmek için;yol sorarken;hesap isterken|{mean} anlamına gelmek
+sec|{What does it mean?} ne zaman sorulur?|bir sözcüğün anlamını bilmeyince|saati öğrenmek için;yabancı bir şehirde yol sorarken;hesap isterken|{mean} anlamına gelmek
 
 @ 6
 tablo: The covers of my diary|Start of A1;End of A2|{Hello.};{How did you like it?}|{I am ...};{When I was little, I ...}|{I want water.};{Could I have some water, please?}|{It is good.};{In my opinion, it's brilliant.}
@@ -184,7 +184,7 @@ sec|Boşluğa ne gelir? {She sings ___ than me.}|{better}|{gooder};{more good};{
 [test]
 sirala|“Geçen yıldan daha iyi konuşuyorum.”|{I speak better than last year.}|{good}|{better than}
 esle|Yalın sözü gelişmiş biçimiyle eşleştir.|{I want water.}={Could I have some water?};{It is good.}={It's brilliant.};{No.}={I'm afraid not.};{Yes.}={Of course!}||Defterin başı ve sonu
-dinle|{Mistakes are the steps of a ladder.}|Hatalar merdivenin basamaklarıdır.|Merdivenden düştüm.;Hata yapma!;Basamaklar çok yüksek.|{step} basamak, adım
+dinle|{Mistakes are the steps of a ladder.}|Hatalar merdivenin basamaklarıdır.|Merdivenin basamağından düştüm.;Hata yapma!;Basamaklar çok yüksek.|{step} basamak, adım
 
 @ 7|Konuşma|The goodbye tea
 anlat: Kurs bitti! Selin, Ella, Leo ve öğretmenleri veda çayında. Herkes bir anı anlatıyor. Kiminki en komik?
@@ -256,7 +256,7 @@ sec|212. sayfada ne var?|biraz kum|bir resim;su;bir balık|{a little sand}
 sec|Öykü bize ne anlatıyor?|Sözcük, yaşanınca tamamlanır.|Sözlük gereksizdir.;Deniz tehlikelidir.;Kitap denize götürülmez.|Sözlük denizi görünce öğrendi.
 sirala|“Hiç peynirli dondurma yedin mi?”|{Have you ever eaten cheese ice cream?}|{ate}|{Have you ever} + üçüncü hâl
 yaz|“Sözlük” sözcüğünü İngilizce yaz.|{dictionary}||{dic-tion-a-ry}
-dinle|{I was walking home when I saw a giant frog.}|Eve yürürken dev bir kurbağa gördüm.|Kurbağa eve geldi.;Evde bir kurbağam var.;Eve koşarak gittim.|{was walking} – {saw}
+dinle|{I was walking home when I saw a giant frog.}|Eve yürürken dev bir kurbağa gördüm.|Dev bir kurbağa dün bizim eve geldi.;Evde bir kurbağam var.;Eve koşarak gittim.|{was walking} – {saw}
 [test]
 sec|Boşluğa ne gelir? {I was sleeping when the phone ___.}|{rang}|{rings};{was ring};{has rung}|{ring – rang}
 sirala|“Çocuk sözlüğü çantaya koydu.”|{The child put the dictionary in a bag.}|{puts}|{put} geçmişte de aynı

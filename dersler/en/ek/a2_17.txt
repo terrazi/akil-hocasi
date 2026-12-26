@@ -23,7 +23,7 @@ kon: Sofia: Only when it's windy. = Yalnız rüzgâr esince.
 kon: Leo: Then I want a very windy play! = O zaman çok rüzgârlı bir oyun istiyorum!
 [dene]
 sec|“Kraliçeyi oynuyor.” hangisidir?|{She plays the queen.}|{She makes the queen.};{She does the queen.};{She is playing with the queen.}|Rol: {play}
-sec|Leo neden rüzgâr istiyor?|Hareket edebilmek için|Uçmak için;Konuşmak için;Kaçmak için|{Only when it's windy.}
+sec|Leo neden rüzgâr istiyor?|Hareket edebilmek için|Uçmak için;Konuşmak için;Tarladan kaçmak için|{Only when it's windy.}
 [test]
 esle|Kişiyi işiyle eşleştir.|{actor}={plays a role};{director}={directs};{musician}={plays music};{audience}={claps}||Sahnenin dört kişisi
 sirala|“Kostümümü ninem yaptı.”|{My grandmother made my costume.}|{did}|Dikmek, üretmek: {make}
@@ -91,7 +91,7 @@ sec|“Canım sıkıldı.” hangisidir?|{I was bored.}|{I was boring.};{It was 
 [test]
 esle|Türü tanımla eşleştir.|{comedy}=güldürür;{horror film}=korkutur;{detective story}=suçluyu aratır;{cartoon}=çizilerek yapılır||Film türleri
 sirala|“Kitap filmden çok daha iyiydi.”|{The book was much better than the film.}|{more}|{much better than}
-dinle|{The end was confusing.}|Sonu kafa karıştırıcıydı.|Sonu çok komikti.;Sonunu görmedim.;Sonunda uyudum.|{confusing} kafa karıştıran
+dinle|{The end was confusing.}|Sonu kafa karıştırıcıydı.|Filmin sonu çok komikti.;Sonunu görmedim.;Sonunda uyudum.|{confusing} kafa karıştıran
 
 @ 4
 tablo: Review phrases|Part;Phrase|type;{It is a comedy.}|story;{The film is about ...}|people;{The main character is ...}|opinion;{The best part was ...}|advice;{I recommend it to ...}
@@ -117,7 +117,7 @@ orn: I recommend this book to all cat lovers. = Bu kitabı bütün kedi severler
 soz: tortoise = kaplumbağa (kara)|foto/1f422
 [dene]
 sec|Yazar neyi eleştiriyor?|salonu|müziği;kuklaları;öyküyü|{small and very hot}
-sec|Neden şemsiye gerekir?|Son sahnede yağmur yağıyor.|Çatı yok.;Kuklalar şemsiyeli.;Dışarıda kar var.|{it really rains!}
+sec|Neden şemsiye gerekir?|Son sahnede yağmur yağıyor.|Çatı yok.;Kuklaların hepsi şemsiyeli.;Dışarıda kar var.|{it really rains!}
 [test]
 sirala|“Film iki arkadaş hakkında.”|{The film is about two friends.}|{on}|Konusu: {about}
 sec|Bulut neyden korkuyor?|yağmurdan|güneşten;kuşlardan;köyden|{afraid of rain}
@@ -150,8 +150,8 @@ kon: Mr Cole: And can we hear them? = Peki onları duyabilir miyiz?
 kon: Clerk: If the person next to you doesn't snore, yes! = Yanınızdaki horlamazsa evet!
 soz: snore = horlamak
 [dene]
-sec|Balkondaki sorun ne?|Oyuncular küçük görünüyor.|Sahne görünmüyor.;Yer yok.;Çok soğuk.|{The actors are very small.}
-sec|{sold out} ne demektir?|biletleri tükenmiş|indirimde;ertelenmiş;bedava|{sell – sold}
+sec|Balkondaki sorun ne?|Oyuncular küçük görünüyor.|Sahne perdeden görünmüyor.;Yer yok.;Çok soğuk.|{The actors are very small.}
+sec|{sold out} ne demektir?|biletleri tükenmiş|indirimde;ileri tarihe ertelenmiş;bedava|{sell – sold}
 [test]
 sirala|“Bu akşam için bilet kaldı mı?”|{Are there any tickets left for tonight?}|{some}|Soruda {any}
 esle|Soruyu yanıtla eşleştir.|{Which row?}={Row C.};{How much is it?}={Twelve pounds.};{When does it start?}={At eight.};{How many tickets?}={Two, please.}||Gişede dört soru
@@ -185,7 +185,7 @@ soz: spelling mistake = yazım hatası
 kultur: William Shakespeare 1564ʼte Stratford-upon-Avonʼda doğdu, 1616ʼda orada öldü. Otuzdan çok oyun, 154 sone yazdı. Günümüze kalan altı imzasında adını her zaman aynı biçimde yazmamıştır: O zamanlar yazım kuralları bugünkü gibi sabit değildi.
 [dene]
 sec|{I'm in a pickle!} diyen kişi ne durumda?|başı dertte|acıkmış;turşu yapıyor;çok mutlu|Zor durumda
-sec|Shakespeare nerede doğdu?|Stratford-upon-Avon|Londra;Edinburgh;Oxford|1564
+sec|Shakespeare nerede doğdu?|Stratford-upon-Avon|Londra;Edinburgh yakınları;Oxford|1564
 [test]
 esle|Deyimi anlamıyla eşleştir.|{break the ice}=buzları eritmek;{in a pickle}=zor durumda;{heart of gold}=altın gibi yürek;{wild-goose chase}=boş yere koşturma||Sahneden dile
 sirala|“Shakespeare otuzdan çok oyun yazdı.”|{Shakespeare wrote more than thirty plays.}|{written}|Geçmiş: {wrote}
@@ -261,7 +261,7 @@ sirala|“Oyundan sonra herkes alkışladı.”|{Everybody clapped after the pla
 yaz|“Bilet” sözcüğünü İngilizce yaz.|{ticket}||{t-i-c-k-e-t}
 dinle|{Break a leg!}|Başarılar! (sahnede)|Bacağın kırıldı mı?;Dikkat et!;Çabuk koş!|Oyunculara böyle şans dilenir.
 [test]
-sec|Suflör rolü nereden biliyordu?|Yıllarca metni izlemişti.|Dün ezberledi.;Kendi yazdı.;Bilmiyordu.|{After thirty years he knew every role}
+sec|Suflör rolü nereden biliyordu?|Yıllarca metni izlemişti.|Metni dün gece ezberledi.;Kendi yazdı.;Bilmiyordu.|{After thirty years he knew every role}
 sirala|“Bence kitap daha iyi.”|{In my opinion, the book is better.}|{best}|{in my opinion} bence
 dinle|{What did you think of the play?}|Oyunu nasıl buldun?|Oyun ne zaman?;Oyun nerede?;Oyunu kim yazdı?|{think of} hakkında düşünmek
 sec|Boşluğa ne gelir? {The film was boring, so I was ___.}|{bored}|{boring};{bore};{bores}|Duygu: {-ed}
