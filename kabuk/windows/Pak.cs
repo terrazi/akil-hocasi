@@ -10,7 +10,7 @@ public sealed class Pak {
     static int Hane(char c) { return c >= '0' && c <= '9' ? c - '0' : c >= 'a' && c <= 'f' ? c - 'a' + 10 : -1; }
     // yol: "ses/ab/<32 hane>.mp3" ya da "ses/emma/ab/<32 hane>.mp3"; pakette yoksa null
     public byte[] Al(string yol) {
-        string[] p = yol.Split('/'); if (p.Length < 3 || p[0] != "ses") return null; string a = p.Length == 4 ? p[1] : ""; int s = Array.IndexOf(Ad, a); string k = p[p.Length - 1]; if (s < 0 || k.Length != 36 || !k.EndsWith(".mp3")) return null;
+        string[] p = yol.Split(new char[] { '/' }); if (p.Length < 3 || p[0] != "ses") return null; string a = p.Length == 4 ? p[1] : ""; int s = Array.IndexOf(Ad, a); string k = p[p.Length - 1]; if (s < 0 || k.Length != 36 || !k.EndsWith(".mp3")) return null;
         byte[] h = new byte[17]; for (int i = 0; i < 16; i++) { int x = Hane(k[2 * i]), y = Hane(k[2 * i + 1]); if (x < 0 || y < 0) return null; h[i] = (byte)(x << 4 | y); } h[16] = (byte)s;
         int lo = 0, hi = n - 1; while (lo <= hi) {
             int m = (lo + hi) >> 1, o = 12 + m * 24, c = 0; for (int i = 0; i < 17 && c == 0; i++) c = d[o + i] - h[i]; if (c < 0) lo = m + 1; else if (c > 0) hi = m - 1; else {
