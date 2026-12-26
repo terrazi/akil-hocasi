@@ -51,6 +51,8 @@ def soyle(t,k):   # k. deneme: (ses, hız) ya da None
 CUM=os.environ.get('TUR')=='cumle'; DEN,ESIK=(3,.08) if CUM else (8,.05)
 nrm=lambda t:re.sub("[^a-z0-9 ]",'',t.lower().replace("’","").replace("'",'')).strip()
 ESI=dict(eight='ate 8',two='to too 2',four='for 4',one='won 1',red='read',blue='blew',nose='knows',key='quay',bee='be b',eye='i aye',five='5',six='6',seven='7',ten='10',nine='9',three='3',theatre='theater',colour='color',jeans='genes',horse='hoarse',whale='wail',bear='bare',plane='plain',sea='see c',see='sea c',hi='high',our='hour',hour='our',know='no',no='know',wear='where',where='wear',son='sun',sun='son',right='write',write='right',meet='meat',meat='meet',their='there',there='their',buy='by bye',by='buy bye',new='knew',hear='here',here='hear',week='weak',tea='t',you='u',are='r',why='y',grey='gray',favourite='favorite',centre='center',cheque='check',tyre='tire',mum='mom',pyjamas='pajamas',eleven='11',twelve='12',twenty='20',hundred='100',tail='tale',flour='flower',flower='flour',break_='brake')
+HARFAD=dict(ess='s es',s='es ess',i='i eye aye',y='why',h='aitch h',p='pea pee',r='are ar',t='tea tee',o='oh owe',w='doubleu',l='ell el',x='ex',g='gee',j='jay',v='vee',n='en in',u='you',q='queue cue',m='em',d='dee',ree='re',pree='pre')   # tek harfin adı
+ESI.update(HARFAD)
 def uz(a,b):
     d=list(range(len(b)+1))
     for i,c in enumerate(a,1):

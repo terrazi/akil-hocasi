@@ -24,6 +24,8 @@ def topla(d,k):
     if k in('oku','oku1'):   # Oku ve dinle bölümünün fıkraları (okuma/fikra_<dil>.txt)
         import sys; sys.path[:0]=['/home/claude/dil/okuma']; import fikra; C=[temiz(d,a) for t in fikra.oku(d)[:12 if k=='oku1' else None] for a,_ in t['c']]; W=[w.strip("'’") for a in C for w in re.sub(r'[.,!?:;“”„"()…–]',' ',a).split()]
         return [(t,None,'oku') for t in dict.fromkeys(C)]+[(w,None,'sozcuk') for w in dict.fromkeys(W) if len(w)>1 and w not in C],[]
+    if k=='hdek':   # yalnız anlatımda geçen ek ve parçalar (anlatim.py, hdek_ka.txt)
+        import json; return [(t,None,'sozcuk') for t in json.load(open(f'/home/claude/dil/ders_ses/hdek_{d}.json'))],[]
     if k=='soz':   # sözlükte olup derslerde tek başına okunmayanlar (sozluk/ses_liste.py)
         import json; return [(temiz(d,t),None,'sozcuk') for t in json.load(open(f'/home/claude/dil/ders_ses/soz_{d}.json'))],[]
     O=[];seen=set();at=[]

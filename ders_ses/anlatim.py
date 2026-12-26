@@ -16,6 +16,7 @@ def coz(t,l,M):
     if not a: return [],[]
     if a in M and not(l=='ka' and len(a)==1): return [M[a]],[]
     if l=='ka' and len(a)==1 and a in ALF: return ['h:'+a],[]
+    if l=='ka': t=re.sub(r'(?<=[ა-ჰ])-[\s.…]+-(?=[ა-ჰ])',', ',t)      # უ- -ესი: iki ayrı parça okunur
     P=[p for p in re.split(r'\s*(?:[,;/|→←↔=+&•·>]|\s[-–—]\s|(?<=[.!?])\s)\s*',re.sub(r'\([^)]*\)',lambda m:', '+m[0][1:-1]+', ',t)) if sade(p,l)]
     if len(P)>1:
         I=[];Y=[]
@@ -47,11 +48,23 @@ def harita(l):   # sade metin → karma (dosyası olan bütün hedef dil sesleri
     for f in sorted(glob.glob(D+f'ders_ses/harita_{l}_*.json')):
         for t,h in json.load(open(f,encoding='utf8')).items():
             if '|' not in t and var(h): M.setdefault(sade(t,l),h)
+    if os.path.exists(D+f'ders_ses/hdek_{l}.txt'):   # ekrandaki=okunacak
+        for x in open(D+f'ders_ses/hdek_{l}.txt',encoding='utf8'):
+            if '=' in x and x[0]!='#':
+                a,b=x.rstrip('\n').split('=',1); h=hashlib.md5((l+(b if b[-1] in '.!?' else b+'.')+'None').encode()).hexdigest()
+                if b!='-' and var(h) and sade(a,l): M[sade(a,l)]=h
     M.pop('',None); return M
+def bekleyen(l):   # ses sırasında zaten üretilecek olanlar (topla)
+    from topla import topla; import subprocess; B={}
+    K=[x.split() for x in open(D+'betik/ses_sira.txt') if x.strip() and x[0]!='#']; K={x[2] for x in K if (x[0]=='ka')==(l=='ka') and not x[2].endswith('.json') and x[2]!='hdek'}|{'soz'}
+    for k in sorted(K):
+        for t,kim,_ in topla(l,k)[0]:
+            if kim is None: B.setdefault(sade(t,l),'?')
+    return B
 if __name__=='__main__':
     T={}
     for l in('ka','en'):
-        M=harita(l); Y={}; n=0
+        M=harita(l); V=len(M); M={**bekleyen(l),**M}; print(l,'sırada bekleyen',len(M)-V); Y={}; n=0
         for f in sorted(glob.glob(D+f'program/veri/ders/{l}_*.json')): n+=isle(json.load(open(f)),l,M,(T,Y))[0]
         L=sorted(Y,key=lambda z:(-Y[z],z)); open(D+f'ders_ses/hd_ek_{l}.txt','w',encoding='utf8').write('\n'.join(L)+'\n'); print(l,'satır',n,'ses anahtarı',len(M),'hedef dilde eksik',len(L),L[:90])
     json.dump(T,open(D+'ders_ses/tr_liste.json','w',encoding='utf8'),ensure_ascii=False,indent=0); print('Türkçe parça',len(T),'harf',sum(map(len,T.values())))
