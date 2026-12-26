@@ -1,0 +1,286 @@
+@ 1
+tablo: Soyutluğun basamakları|Söz;Türkçe|{ვარ};varım|{ყოფნა};olmak|{არსებობა};var olma|{ყოფიერება};varlık (felsefe)
+tablo: Tanımın iki adımı|Adım;Örnek|önce değilleme;{ფიქრი არ არის ის, რაც მაქვს.}|sonra tanım;{ფიქრი ის არის, რასაც ვაკეთებ.}
+anlat: Felsefenin en zor sorularını yatağa giren çocuklar sorar. Işık sönmeden önce:
+kon: გოგო: მამა, სანამ დავიბადებოდი, სად ვიყავი? = Baba, ben doğmadan önce neredeydim?
+kon: მამა: არსად. = Hiçbir yerde.
+kon: გოგო: არსად სად არის? = Hiçbir yer nerede?
+kon: მამა: არ არის. ამიტომაც ჰქვია არსად. = Yok. Adı da bu yüzden hiçbir yer.
+kon: გოგო: და მელოდით? = Peki beni bekliyor muydunuz?
+kon: მამა: კი. ცხრა თვე. და მანამდეც. = Evet. Dokuz ay. Ondan önce de.
+kon: გოგო: მაშინ სადღაც ვყოფილვარ. = O zaman bir yerdeymişim.
+kon: მამა: ... დაიძინე, ფილოსოფოსო. = ... Uyu bakalım, filozof.
+anlat: Kız iki küçük sözcükle bir varlık savı kurar: {არსად} (hiçbir yerde) ve {სადღაც} (bir yerde). Beklenen şey bir biçimde vardır. {ვყოფილვარ} (meğer varmışım) ise tam yerindedir: Sonucu şimdi çıkarmıştır.
+yanlis: {მე 1990 წელს დაიბადა.}|{მე 1990 წელს დავიბადე.}|ben: {და-ვ-იბადე}
+yanlis: {სადღაც არ მივდივარ.} (hiçbir yere)|{არსად მივდივარ.}|hiçbir yere: {არსად}
+soz: არსად = hiçbir yerde, hiçbir yere
+soz: სადღაც = bir yerde, bir yere
+soz: დავიბადე = doğdum
+soz: მანამდე = ondan önce; o zamana dek
+soz: ამიტომ = bu yüzden
+soz: მელოდით = beni bekliyordunuz
+soz: დაიძინე = uyu
+orn: სად დაიბადე? = Nerede doğdun?
+orn: დღეს არსად მივდივარ. = Bugün hiçbir yere gitmiyorum.
+orn: გასაღები სადღაც დავკარგე. = Anahtarı bir yerde yitirdim.
+[dene]
+sec|Kız var olduğunu neyden çıkarır?|beklenmiş olmaktan|bir fotoğraftan;adından;doğum gününden|{მელოდით}
+sec|“Bir yerde” hangisidir?|{სადღაც}|{არსად};{ყველგან};{სადაც}|belirsiz
+[test]
+sirala|“Anahtarı bir yerde yitirdim.”|{გასაღები სადღაც დავკარგე.}|{არსად}|bir yerde
+esle|Sözü eşleştir.|{არსად}=hiçbir yerde;{სადღაც}=bir yerde;{ყველგან}=her yerde;{აქ}=burada||Yer sözleri
+dinle|{დღეს არსად მივდივარ.}|Bugün hiçbir yere gitmiyorum.|Bugün bir yere gidelim mi?;Bugün nereye gidiyorsun?;Dün hiçbir yere gitmedim.|{არსად}
+
+@ 2
+tablo: Dört soru, dört iş|Soru;İşi|{გიყვარს ფიქრი?};kapalı|{როდის ხვდები?};açık|{რას გულისხმობ?};kesinleştiren|{რატომ გგონია?};varsayımı açan
+tablo: Kapalıdan açığa|Kapalı;Açık|{კარგი დღე იყო?};{რა მოხდა დღეს?}|{მოწყენილი ხარ?};{რაზე ფიქრობ?}|{მოგწონს?};{რას ხედავ?}
+anlat: Bir gün boyunca yalnız soru sorulabilen bir sınıf düşün (bu ders için yazıldı):
+oku: მასწავლებელმა თქვა: „დღეს პასუხები აკრძალულია. მხოლოდ კითხვები.“ = Öğretmen dedi ki: “Bugün yanıtlar yasak. Yalnız sorular.”
+oku: „რატომ?“ იკითხა გიორგიმ. „კარგი დასაწყისია,“ თქვა მასწავლებელმა. = “Neden?” diye sordu Giorgi. “İyi bir başlangıç,” dedi öğretmen.
+oku: „ყველა პასუხს აქვს კითხვა?“ იკითხა ნინომ. „და ყველა კითხვას პასუხი?“ დაამატა ლევანმა. = “Her yanıtın bir sorusu var mı?” diye sordu Nino. “Ya her sorunun yanıtı?” diye ekledi Levan.
+oku: ბოლო მერხიდან ხმა არ ისმოდა. „შენ რატომ დუმხარ, თეა?“ = Son sıradan ses gelmiyordu. “Sen neden susuyorsun, Tea?”
+oku: „ეს როგორი კითხვაა?“ ჰკითხა თეამ. = “Bu nasıl bir soru?” diye sordu Tea.
+oku: მასწავლებელმა ცარცი დადო და იმ დღეს პირველად დაფიქრდა. = Öğretmen tebeşiri bıraktı ve o gün ilk kez düşünceye daldı.
+anlat: Teaʼnın sorusu kesinleştirme türündendir ve öğretmenin sorusunun içindeki kabulü açar: Susmak bir eksiklik midir? “Neden susuyorsun?” kimi zaman soru değil, sitemdir. Tea bunu tek cümleyle gösterir.
+yanlis: {ყველა პასუხები}|{ყველა პასუხი}|{ყველა} + tekil
+yanlis: {თეა ჰკითხა.}|{თეამ ჰკითხა.}|soran {-მ}
+soz: დასაწყისი = başlangıç
+soz: მერხი = okul sırası
+soz: ცარცი = tebeşir
+soz: დაფიქრდა = düşünceye daldı
+soz: პირველად = ilk kez
+soz: დუმხარ = susuyorsun
+soz: მოწყენილი = canı sıkkın, üzgün
+orn: აქ პირველად ვარ. = Burada ilk kez bulunuyorum.
+orn: კარგად დაფიქრდი. = İyi düşün.
+orn: რატომ ხარ მოწყენილი? = Neden canın sıkkın?
+[dene]
+sec|Teaʼnın sorusu hangi türdendir?|kesinleştiren|kapalı;kaba;yanıtsız|{როგორი კითხვაა?}
+sec|Hangisi açık sorudur?|{რა მოხდა დღეს?}|{კარგი დღე იყო?};{მოგწონს?};{დაიღალე?}|evet/hayır değil
+[test]
+sirala|“Burada ilk kez bulunuyorum.”|{აქ პირველად ვარ.}|{პირველი}|ilk kez: {-ად}
+esle|Soruyu işiyle eşleştir.|{გიყვარს?}=kapalı;{როდის ხვდები?}=açık;{რას გულისხმობ?}=kesinleştiren;{რატომ გგონია?}=varsayımı açan||Soru sanatı
+sec|{ყველა ___ აქვს სახელი.}|{ადამიანს}|{ადამიანებს};{ადამიანი};{ადამიანმა}|{ყველა} + tekil, {-ს}
+
+@ 3
+tablo: Düşünmenin üç sözü|Söz;Nerede?|{ფიქრი};akşam pencerede|{აზროვნება};derste|{აზრი};ağızdan çıkınca
+tablo: Doğrunun iki katı|Söz;Nerede aranır?|{სიმართლე};mahkemede, evde|{ჭეშმარიტება};felsefede
+anlat: “Alışkanlık düşünceyi uyutur.” Pazar sabahı denize giden bir çift, yanlış bir sokakta:
+kon: ცოლი: ჩვენ ზღვაზე მივდიოდით. = Biz denize gidiyorduk.
+kon: ქმარი: ვიცი. = Biliyorum.
+kon: ცოლი: ეს შენი სამსახურია. = Burası senin iş yerin.
+kon: ქმარი: ხელებმა მოატრიალეს. მე არ ვფიქრობდი. = Eller çevirmiş. Ben düşünmüyordum.
+kon: ცოლი: დღეს კვირაა. = Bugün pazar.
+kon: ქმარი: ჩემი მაგიდა მარტოა. = Masam yalnızdır.
+kon: ცოლი: უთხარი, ხვალ მოვალ-თქო, და მოაბრუნე. = Ona yarın gelirim de ve arabayı çevir.
+anlat: {ხელებმა მოატრიალეს}: Özne kişi değil, elleridir. Alışkanlığın dilbilgisi budur: “ben” cümleden çekilir. Kadının şakası ({-თქო} ile) kocasını yeniden özne yapar.
+yanlis: {ოცი წლები}|{ოცი წელი}|sayıdan sonra tekil
+yanlis: {ხელები მოატრიალეს.} (eller çevirdi)|{ხელებმა მოატრიალეს.}|çeviren {-მა}
+soz: სამსახური = iş, iş yeri
+soz: მოატრიალეს = çevirdiler
+soz: მოაბრუნე = geri çevir
+soz: ქმარი = koca
+soz: ცოლი = karı, eş
+soz: მარტო = yalnız, tek başına
+soz: მივდიოდით = gidiyorduk
+orn: სამსახურში ავტობუსით დავდივარ. = İşe otobüsle gidip geliyorum.
+orn: მარტო ცხოვრობ? = Yalnız mı yaşıyorsun?
+orn: გზა დაიკეტა, მანქანა მოაბრუნე. = Yol kapandı, arabayı çevir.
+[dene]
+sec|Araba neden iş yerine geldi?|Eller alışkanlıkla sürdü.|Deniz yolu kapalıydı.;Adam çalışacaktı.;Kadın istedi.|{ხელებმა}
+sec|Mahkemede aranan doğru hangisidir?|{სიმართლე}|{ჭეშმარიტება};{ჩვევა};{გონება}|olup biten
+[test]
+sirala|“Yalnız mı yaşıyorsun?”|{შენ მარტო ცხოვრობ?}|{ერთად}|{მარტო}
+esle|Sözü yeriyle eşleştir.|{ფიქრი}=pencere;{აზროვნება}=derslik;{აზრი}=söz;{ჩვევა}=eller||Düşünme
+dinle|{მანქანა მოაბრუნე.}|Arabayı çevir.|Arabayı sattım.;Arabayı durdur.;Araba bozuldu.|{მოაბრუნე}
+
+@ 4
+tablo: Yöneticinin üç hamlesi|Hamle;Sorusu|ayrıntı iste;{რომელ ნახევარს?}|sonucu sor;{საიდან გეცოდინებოდა?}|kavramları ayır;{ერთი და იგივეა?}
+tablo: Üç yakın kavram|Söz;Fark|{დავიწყება};ben yaparım|{დაკარგვა};başıma gelir|{პატიება};başkasına veririm
+anlat: Kahvenin köşesinde bir soru kutusu duruyor. Bir sonraki ay kutu açılıyor (bu ders için yazıldı):
+oku: ყავახანაში ყუთი დგას. შიგ კითხვებს ყრიან, უსახელოდ. = Kahvede bir kutu duruyor. İçine soru atıyorlar, adsız.
+oku: პირველი ფურცელი: „შეიძლება გყავდეს მეგობარი, რომელსაც არასოდეს დაელაპარაკები?“ = Birinci kâğıt: “Hiç konuşmayacağın bir arkadaşın olabilir mi?”
+oku: მეორე: „რატომ აქვს კვირა საღამოს სხვა ფერი?“ = İkincisi: “Pazar akşamının rengi neden başkadır?”
+oku: მესამე: „ვინ ვარ, როცა არავინ მიყურებს?“ = Üçüncüsü: “Bana kimse bakmıyorken kimim?”
+oku: ბოლო ფურცელზე სიტყვა არ ეწერა, მხოლოდ კითხვის ნიშანი. = Son kâğıtta sözcük yazmıyordu, yalnız bir soru işareti.
+oku: იმ საღამოს ყველაზე დიდხანს მასზე ილაპარაკეს. = O akşam en uzun onun üzerine konuştular.
+anlat: İlk üç soru varsayım taşır: arkadaşlığın konuşma, akşamların renk, kimliğin bakış istediğini. Dördüncü hiçbir şey varsaymaz; bu yüzden herkes kendi sorusunu içine koyar. Boş soru en geniş kapıdır.
+yanlis: {მეგობარი გაქვს?}|{მეგობარი გყავს?}|canlı: {გყავს}
+yanlis: {ყველაზე დიდხანი ილაპარაკეს.}|{ყველაზე დიდხანს ილაპარაკეს.}|uzun süre: {დიდხანს}
+soz: ყრიან = atıyorlar, döküyorlar
+soz: უსახელოდ = adsızca, ad yazmadan
+soz: დიდხანს = uzun süre
+soz: მიყურებს = bana bakıyor
+soz: ყველაზე = en
+soz: კითხვის ნიშანი = soru işareti
+soz: დაელაპარაკები = (onunla) konuşacaksın
+orn: რატომ მიყურებ ასე? = Bana neden öyle bakıyorsun?
+orn: დიდხანს ველოდეთ. = Uzun süre bekledik.
+orn: ეს ყველაზე კარგი კითხვაა. = Bu en iyi soru.
+[dene]
+sec|En uzun hangi kâğıt konuşuldu?|yalnız soru işareti olan|arkadaşlık sorusu;pazar akşamı sorusu;kimlik sorusu|boş soru
+sec|{და გყავს თუ ძმა?} sorusunda neden {გყავს}?|Canlı için kullanılır.|Çoğuldur.;Geçmiş zamandır.;Saygı bildirir.|{გყავს}
+[test]
+sirala|“Uzun süre bekledik.”|{ჩვენ დიდხანს ველოდეთ.}|{დიდი}|{დიდხანს}
+esle|Kavramı farkıyla eşleştir.|{დავიწყება}=ben yaparım;{დაკარგვა}=başıma gelir;{პატიება}=başkasına veririm;{შიში}=içimde büyür||Kahvede
+dinle|{რატომ მიყურებ ასე?}|Bana neden öyle bakıyorsun?|Neden beni bekliyorsun?;Nereye bakıyorsun?;Seni neden göremiyorum?|{მიყურებ}
+
+@ 5
+tablo: Üç arkadaş, üç anı|Arkadaş;Anımsadığı|birinci;{სიფხიზლე}|ikinci;{სიყვარული}|üçüncü;{კასეტას ვაბრუნებდი}
+tablo: Kim neyi saklar?|Saklayan;Sakladığı|{მაგნიტოფონი};ses|{მსმენელი};anlam|{სიჩუმე};soru
+anlat: Aynı akşam nine ile torunu bilgisayarın başında. Eksik üç saniye ekranda düz bir çizgi (konuşma bu ders için yazıldı):
+kon: შვილიშვილი: შენ რას იტყოდი იმ სამ წამში? = Sen o üç saniyede ne derdin?
+kon: ბებია: არ ვიცი. სამი წამი ცოტაა. = Bilmiyorum. Üç saniye az.
+kon: შვილიშვილი: ჩაწერა ჩავრთო? = Kaydı açayım mı?
+kon: ბებია: არა. ამჯერად მხოლოდ მოუსმინე. = Hayır. Bu kez yalnız dinle.
+kon: შვილიშვილი: კარგი. გისმენ. = Peki. Dinliyorum.
+kon: შვილიშვილი: ... ბებო, შენ დუმხარ. = ... Nine, susuyorsun.
+kon: ბებია: ჰოდა, ეს იყო. = İşte, buydu.
+anlat: Nine eski yanlışı yinelemez: Kayıt kapalıdır ve birisi gerçekten dinler. Üç saniyelik sessizlik bu kez eksik değil, yanıttır. Torunun “susuyorsun” demesi, dinlediğinin kanıtıdır.
+yanlis: {სამი წამები}|{სამი წამი}|sayıdan sonra tekil
+yanlis: {შუქი გააღე.}|{შუქი ჩართე.}|aygıt, ışık: {ჩართვა}
+soz: წამი = saniye
+soz: ჩავრთო = (aygıtı) açayım
+soz: გამორთე = (aygıtı) kapat
+soz: ჩაწერა = kayıt; kaydetme
+soz: იტყოდი = derdin, söylerdin
+soz: გისმენ = seni dinliyorum
+soz: ბებო = nineciğim
+orn: ერთი წამი, მოვდივარ! = Bir saniye, geliyorum!
+orn: ტელევიზორი გამორთე, გთხოვ. = Televizyonu kapat lütfen.
+orn: შენ რას იტყოდი? = Sen ne derdin?
+[dene]
+sec|Nine kaydın açılmasını neden istemez?|Bu kez gerçekten dinlensin ister.|Pil bitmiştir.;Sesini sevmez.;Bilgisayar bozuktur.|eski yanlış
+sec|{შუქი ___, ბნელა.}|{ჩართე}|{გააღე};{გამორთე};{ჩაიცვი}|aygıt, ışık
+[test]
+sirala|“Televizyonu kapat lütfen.”|{ტელევიზორი გამორთე, გთხოვ.}|{დახურე}|aygıt: {გამორთვა}
+esle|Karşıtları ve eşleri bul.|{ჩართვა}={გამორთვა};{ხმა}={სიჩუმე};{კითხვა}={პასუხი};{წამი}={საუკუნე}||Karşıtlar
+sec|Üçüncü arkadaş dersten neyi anımsıyordu?|kaseti çevirdiğini|filozofun tanımını;yağmuru;hiçbir şeyi|{ვაბრუნებდი}
+
+@ 6
+tablo: Uznadzeʼnin deneyi|Adım;Ne olur?|1;bir ele büyük, ötekine küçük top (on–on beş kez)|2;iki eşit top|3;eşit toplar eşit duyulmaz
+tablo: Hazır oluşun sözleri|Söz;Türkçe|{განწყობა};hazır oluş, ayarlanmış olma|{ჩვევა};alışkanlık|{მოლოდინი};beklenti
+kultur: Mamardaşviliʼden önce de Tiflisʼte “uyanıklık” laboratuvarda sınanıyordu. Dimitri Uznadze (1886–1950), Tiflis Üniversitesiʼnin kurucularından bir ruhbilimciydi; 1918ʼde orada ülkenin ilk ruhbilim laboratuvarını açtı. En ünlü deneyi evde bile yapılabilir: Gözleri kapalı bir kişinin bir eline büyük, öteki eline küçük bir top verilir; bu on–on beş kez yinelenir. Ardından, haber vermeden iki eşit top konur. Pek çok kişi bunların eşit olmadığına ant içer! El, beklediği farka göre ayarlanmıştır. Uznadze bu duruma {განწყობა} adını verdi; dünya yanılsamayı “Uznadze etkisi” diye tanır.
+anlat: Laboratuvarda bir öğleden sonra (konuşma ve kişiler düşseldir, bu ders için yazıldı):
+kon: მკვლევარი: თვალები დახუჭეთ. რომელი ბურთია დიდი? = Gözlerinizi kapatın. Hangi top büyük?
+kon: სტუდენტი: მარცხენა. = Soldaki.
+kon: მკვლევარი: და ახლა? = Ya şimdi?
+kon: სტუდენტი: ახლა მარჯვენა. = Şimdi sağdaki.
+kon: მკვლევარი: თვალები გაახილეთ. = Gözlerinizi açın.
+kon: სტუდენტი: ... ერთნაირია! ხელმა მომატყუა. = ... Aynı! Elim beni aldattı.
+kon: მკვლევარი: ხელმა კი არა. წინა ბურთებმა. = Eliniz değil. Önceki toplar.
+anlat: Araştırmacının düzeltmesi önemlidir: Yanılgı organda değil, geçmiştedir. Düşüncede de böyle değil mi? On beş kez doğru çıkan bir beklenti, on altıncı kez bize eşit olanı farklı gösterir. Uyanıklık, gözü açmaktır.
+yanlis: {თვალები დაკეტე.}|{თვალები დახუჭე.}|göz: {დახუჭვა}
+yanlis: {ხელი მომატყუა.} (elim aldattı)|{ხელმა მომატყუა.}|aldatan {-მა}
+soz: დახუჭე = (gözünü) kapat
+soz: გაახილე = (gözünü) aç
+soz: მარცხენა = sol
+soz: მარჯვენა = sağ
+soz: ერთნაირი = aynı, eş
+soz: მომატყუა = beni aldattı
+soz: მკვლევარი = araştırmacı
+soz: განწყობა = hazır oluş; ruh hâli
+orn: თვალები დახუჭე და მოუსმინე. = Gözlerini kapat ve dinle.
+orn: ეს ორი ჭიქა ერთნაირია. = Bu iki bardak aynı.
+orn: დღეს კარგი განწყობა მაქვს. = Bugün keyfim yerinde.
+[dene]
+sec|İki eşit top neden eşit duyulmaz?|El önceki farkı bekler.|Toplar sıcaktır.;Biri gerçekten büyüktür.;Göz yanılır.|{განწყობა}
+sec|“Gözlerini kapat.”|{თვალები დახუჭე.}|{თვალები დახურე ქუდით.};{თვალები გამორთე.};{თვალები დაკეტე.}|göz: {დახუჭვა}
+[test]
+sirala|“Bu iki bardak aynı.”|{ეს ორი ჭიქა ერთნაირია.}|{ჭიქები}|sayıdan sonra tekil
+esle|Sözcüğü eşleştir.|{მარცხენა}=sol;{მარჯვენა}=sağ;{ერთნაირი}=aynı;{სხვადასხვა}=ayrı ayrı||Laboratuvar
+sec|Araştırmacıya göre yanıltan nedir?|önceki toplar|el;göz;ışık|geçmiş
+
+@ 7|Yazma|Bir kapıdan deneme
+anlat: Deneme büyük konu istemez, dürüst bir soru ister. Aşağıdaki altı cümlede bir düşüncenin nasıl yürüdüğünü izle (bu ders için yazıldı):
+oku: რატომ ვაკაკუნებ, როცა ვიცი, რომ კარი ღიაა? = Kapının açık olduğunu bildiğim hâlde neden vuruyorum?
+oku: არა იმიტომ, რომ ნებართვა მჭირდება. დედაჩემი უარს არასოდეს მეტყვის. = İzne gereksinimim olduğu için değil. Annem bana hiç hayır demez.
+oku: კაკუნი ამბობს: ეს ოთახი შენია, თუნდაც მე აქ გავიზარდე. = Vuruş şunu der: Bu oda senin, ben burada büyümüş olsam bile.
+oku: შეიძლება, ვცდები. შეიძლება, უბრალოდ ჩვევაა. = Yanılıyor olabilirim. Belki yalnızca alışkanlıktır.
+oku: მაგრამ როცა ჩემს კარზე ჩემი შვილი აკაკუნებს, მე ზურგში ვსწორდები. = Ama benim kapımı çocuğum çalınca sırtım doğruluyor.
+oku: მაშ, ვინ იზრდება, როცა აკაკუნებენ? = O hâlde kapı çalınınca kim büyür?
+soz: ნებართვა = izin
+soz: მჭირდება = bana gerek
+soz: იმიტომ, რომ = çünkü, … olduğu için
+soz: გავიზარდე = büyüdüm
+soz: ვცდები = yanılıyorum
+soz: ზურგი = sırt
+soz: კაკუნი = (kapı) vuruşu
+soz: იზრდება = büyüyor
+tablo: Denemenin altı adımı|Adım;Söz|soru;{რატომ?}|değilleme;{არა იმიტომ, რომ}|sav;{კაკუნი ამბობს}|kuşku;{შეიძლება, ვცდები}|karşı görüntü;{მაგრამ}|yeni soru;{ვინ?}
+tablo: Kuşku sözleri|Söz;Türkçe|{შეიძლება};olabilir|{იქნებ};belki|{მგონი};sanırım|{დარწმუნებული არ ვარ};emin değilim
+anlat: Denemenin kalbi dördüncü adımdır: Yazar kendine karşı çıkar. O cümle olmadan sav bir duyuruya dönerdi. Son soru ise ilk sorunun yanıtı değil, daha derinidir: “Neden?”den “Kim?”e geçer.
+yanlis: {მე ნებართვა სჭირდება.}|{მე ნებართვა მჭირდება.}|bana: {მ-}
+yanlis: {იმიტომ, რაც}|{იმიტომ, რომ}|çünkü: {რომ}
+orn: დახმარება მჭირდება. = Yardıma gereksinimim var.
+orn: მე სოფელში გავიზარდე. = Ben köyde büyüdüm.
+orn: შეიძლება, ვცდები, მაგრამ ასე მგონია. = Yanılıyor olabilirim ama öyle sanıyorum.
+anlat: Yazma görevi: Her gün düşünmeden yaptığın küçük bir şeyi seç (ayakkabı bağlamak, çayı karıştırmak, “nasılsın” demek). Altı adımı izleyerek on–on iki Gürcüce cümlelik bir deneme yaz. En az iki kuşku sözü kullan; son cümlen soru olsun ama ilk sorudan başka bir şey sorsun.
+[dene]
+sec|Yazar kendine hangi cümlede karşı çıkar?|{შეიძლება, ვცდები.}|{რატომ ვაკაკუნებ?};{კაკუნი ამბობს: ...};{ეს ოთახი შენია.}|kuşku
+sec|{მე წყალი ___.} (bana gerek)|{მჭირდება}|{სჭირდება};{გჭირდება};{საჭირო}|bana: {მ-}
+yaz|“İzin” sözcüğünü Gürcüce yaz.|{ნებართვა}||{ნება}: istenç
+sirala|“Ben köyde büyüdüm.”|{მე სოფელში გავიზარდე.}|{გაიზარდა}|ben: {ვ-}
+dinle|{დახმარება მჭირდება.}|Yardıma gereksinimim var.|Yardım ettim.;Yardım gerekmez.;Kime yardım edeyim?|{მჭირდება}
+[test]
+esle|Adımı sözüyle eşleştir.|soru={რატომ?};değilleme={არა იმიტომ, რომ};kuşku={შეიძლება, ვცდები};karşı görüntü={მაგრამ}||Deneme
+sec|Son soru ilkinden nasıl ayrılır?|Nedeni değil, kişiyi sorar.|Daha kısadır, aynıdır.;Yanıtı verir.;Konuyu bırakır.|{ვინ?}
+sirala|“Kapıyı vuruyorum, çünkü oda senin.”|{ვაკაკუნებ იმიტომ, რომ ოთახი შენია.}|{რაც}|{იმიტომ, რომ}
+yaz|“Sırt” sözcüğünü Gürcüce yaz.|{ზურგი}||{ზურგ-ი}
+sec|En kesin söz hangisidir?|{დარწმუნებული ვარ}|{იქნებ};{შეიძლება};{მგონი}|eminim
+dinle|{შეიძლება, ვცდები.}|Yanılıyor olabilirim.|Yanılmıyorum.;Yanlış geldiniz.;Hiç denemedim.|{ვცდები}
+sec|Kapıyı vurmak burada neyi tanır?|odanın başkasına ait olduğunu|kapının kapalı olduğunu;annenin uyuduğunu;evin eskidiğini|{შენია}
+sec|{ბავშვი სწრაფად ___.} (büyüyor)|{იზრდება}|{გავიზარდე};{გაზარდა};{ზრდა}|şimdiki
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özetteki her söze bir soru sor: açık, kapalı, kesinleştiren ya da varsayımı açan.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Hiçbir yere gitmiyorum;{არსად მივდივარ}|İlk kez buradayım;{აქ პირველად ვარ}|Yalnız mı yaşıyorsun?;{მარტო ცხოვრობ?}|Uzun süre;{დიდხანს}|Kapat (aygıtı);{გამორთე}|Gözlerini kapat;{თვალები დახუჭე}|Yanılıyor olabilirim;{შეიძლება, ვცდები}
+anlat: Çeviri tuzağı: Kahvede konuşulan “unutmak” Gürcücede gerçekten üç ayrı fiildir. Aklından çıkarsa {დამავიწყდა}: istemeden, bana olur. Bilerek unutursan {დავივიწყე}: ben yaparım. Şemsiyeyi otobüste unutursan {დამრჩა}: orada kaldı. Karşıtı da ters yapılıdır: {გამახსენდა}, aklıma geldi.
+yanlis: “Şemsiyemi otobüste unuttum.” = {ქოლგა ავტობუსში დავივიწყე.}|“Şemsiyemi otobüste unuttum.” = {ქოლგა ავტობუსში დამრჩა.}|eşya bir yerde kalır
+orn: მისი სახელი დამავიწყდა. = Adını unuttum.
+orn: ეს დღე არასოდეს დაივიწყო. = Bu günü hiç unutma.
+orn: ქოლგა ავტობუსში დამრჩა. = Şemsiyemi otobüste unuttum.
+soz: დამავიწყდა = (aklımdan) çıktı, unuttum
+soz: დავივიწყე = (bilerek) unuttum
+soz: დაივიწყო = unutasın; (yasakla) unutma
+soz: გამახსენდა = aklıma geldi, anımsadım
+oku: ფილოსოფოსის ჩაი = Filozofun çayı
+oku: ფილოსოფოსთან სტუმრები დილიდან მოდიოდნენ. ნათია კარს აღებდა, ჩაის ასხამდა და გადიოდა. = Filozofa sabahtan konuklar gelirdi. Natia kapıyı açar, çay koyar ve çıkardı.
+oku: ოცი წელი ისმენდა კარს მიღმა, რა არის დრო, რა არის სიკეთე, რა არის ყურადღება. = Yirmi yıl, kapının ardından zaman nedir, iyilik nedir, dikkat nedir, dinledi.
+oku: ერთ დღეს ფილოსოფოსმა ჰკითხა: „ნათია, შენ რას ფიქრობ?“ = Bir gün filozof sordu: “Natia, sen ne düşünüyorsun?”
+oku: „ვფიქრობ, რომ ოცი წელია, ჩაი ცივდება,“ თქვა მან. = “Yirmi yıldır çayın soğuduğunu düşünüyorum,” dedi.
+oku: ფილოსოფოსმა ფინჯანს დახედა. მართლაც ცივი იყო. = Filozof fincana baktı. Gerçekten soğuktu.
+oku: ჩანაწერები გვერდზე გადადო, ადგა და მეორე ფინჯანი მოიტანა. = Notlarını yana koydu, kalktı ve ikinci bir fincan getirdi.
+oku: იმ დღეს პირველად ნათია დაჯდა და ის ასხამდა. = O gün ilk kez Natia oturdu, çayı o koydu.
+soz: ასხამდა = (çay, su) koyardı, dökerdi
+soz: მიღმა = ardında, ötesinde
+soz: ფინჯანი = fincan
+soz: ისმენდა = dinlerdi
+soz: ყურადღება = dikkat
+soz: გადადო = yana koydu; erteledi
+soz: აღებდა = açardı
+soz: ადგა = ayağa kalktı
+anlat: Filozof “dikkat nedir?” diye yirmi yıl sormuş, dikkat edilmesi gereken fincanı görmemiştir. Natiaʼnın yanıtı alay değil, en somut tanımdır. Son cümlede iki {ის} (o) karışır: Kimin oturduğu, kimin doldurduğu değişmiştir; dilbilgisi de yer değiştirir.
+anlat: Yazma görevi: Yıllarca bir şeyi konuşan, ama onu önündeki küçük bir şeyde fark etmeyen biri üzerine on–on iki Gürcüce cümle yaz. Uyarıyı en az beklenen kişi versin. “Unutmak”ın en az iki Gürcüce karşılığını kullan.
+[dene]
+sec|Natia yirmi yıldır neyi düşünüyordu?|çayın soğuduğunu|zamanı;konukları;kitapları|{ჩაი ცივდება}
+sec|“Şemsiyemi otobüste unuttum.”|{ქოლგა ავტობუსში დამრჩა.}|{ქოლგა ავტობუსში გამახსენდა.};{ქოლგას ავტობუსი დავივიწყე.};{ქოლგამ ავტობუსში დამავიწყა.}|orada kaldı
+sirala|“Adını unuttum.”|{მე მისი სახელი დამავიწყდა.}|{სახელს}|unutulan yalın
+yaz|“Fincan” sözcüğünü Gürcüce yaz.|{ფინჯანი}||Türkçesiyle akraba
+dinle|{მისი სახელი გამახსენდა.}|Adı aklıma geldi.|Adını unuttum.;Adını sordum.;Adı güzelmiş.|{გამახსენდა}
+[test]
+esle|“Unutmak” ve karşıtını eşleştir.|istemeden={დამავიწყდა};bilerek={დავივიწყე};bir yerde={დამრჩა};aklıma geldi={გამახსენდა}||Unutmak
+sec|O gün ilk kez ne oldu?|Natia oturdu, filozof çay koydu.|Konuk gelmedi.;Çay bitti.;Filozof kitap yazdı.|yer değişti
+sirala|“Bu günü hiç unutma.”|{ეს დღე არასოდეს დაივიწყო.}|{დღეს}|yasakta nesne yalın
+dinle|{მართლაც ცივი იყო.}|Gerçekten soğuktu.|Artık sıcaktı.;Hiç soğuk değildi.;Neden soğudu?|{მართლაც}
+sec|Natiaʼnın yanıtı hangi soruya somut bir yanıttır?|{რა არის ყურადღება?}|{რა არის დრო?};{ვინ მოვიდა?};{სად არის ჩაი?}|dikkat
+yaz|“Dikkat” sözcüğünü Gürcüce yaz.|{ყურადღება}||{ყური}: kulak
+sec|{გასაღები სახლში ___.} (evde unuttum)|{დამრჩა}|{დავივიწყე};{გამახსენდა};{დარჩება მე}|kaldı
+sec|Öykünün düşüncesi hangisidir?|Dikkat, önce yanındakine bakar.|Çay felsefeden iyidir.;Konuklar gelmemelidir.;Filozoflar susmalıdır.|fincan
+
+@@
+sec|{დღეს ___ მივდივარ.} (hiçbir yere)|{არსად}|{სადღაც};{ყველგან};{სადმე}|hiçbir yere
+esle|Sözcüğü anlamıyla eşleştir.|{ცარცი}=tebeşir;{წამი}=saniye;{ზურგი}=sırt;{ფინჯანი}=fincan||Yeni sözler
+sirala|“Bir saniye, geliyorum!”|{ერთი წამი, უკვე მოვდივარ!}|{წამები}|sayıdan sonra tekil
+dinle|{რატომ ხარ მოწყენილი?}|Neden canın sıkkın?|Neden bekliyorsun?;Neden gülüyorsun?;Nereden geliyorsun?|{მოწყენილი}
+sec|İki eşit topun eşit duyulmadığı deneyi kim yaptı?|{დიმიტრი უზნაძე}|{მერაბ მამარდაშვილი};{ივანე ჯავახიშვილი};{აკაკი შანიძე}|{განწყობა}

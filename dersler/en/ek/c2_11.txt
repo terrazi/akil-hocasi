@@ -1,0 +1,291 @@
+@ 1
+tablo: Kind or hiding?|Söz;Koruduğu|{She passed away.};dinleyen|{He was let go.};konuşan|{a pre-owned car};satıcı
+tablo: The four veils|Perde;Örnek|yapansız edilgen;{Mistakes were made.}|soyut ad;{reductions}|olumlu ad;{restructuring}|uzun sözcük;{utilise}
+anlat: Örtmece pazarda da yaşar. Kullanılmış bir araba, güler yüzlü bir satıcı:
+kon: Buyer: Is it second-hand? = İkinci el mi?
+kon: Seller: Pre-owned. = Önceden sahiplenilmiş.
+kon: Buyer: By how many people? = Kaç kişi tarafından?
+kon: Seller: It has enjoyed several homes. = Birkaç yuvanın tadını çıkarmış.
+kon: Buyer: And this noise? = Ya bu ses?
+kon: Seller: Character. = Kişilik.
+kon: Buyer: There's a hole in the floor. = Tabanında bir delik var.
+kon: Seller: Natural ventilation. = Doğal havalandırma.
+kon: Buyer: Then I'd like to offer you a pre-spent cheque. = O zaman size önceden harcanmış bir çek önereyim.
+anlat: Alıcının {By how many people?} sorusu dersteki sınamadır: Yapanı geri çağırır. Son cümlede ise satıcının dilini öğrenip ona çevirir; {pre-} eki iki yana da keser.
+yanlis: {How many people by?}|{By how many people?}|soru başında {by}
+yanlis: {It has a several owners.}|{It has had several owners.}|{several} + çoğul, {a} yok
+soz: second-hand = ikinci el
+soz: several = birkaç
+soz: noise = ses, gürültü
+soz: hole = delik
+soz: ventilation = havalandırma
+soz: cheque = çek
+soz: offer = önermek, sunmak
+orn: I bought this coat second-hand. = Bu paltoyu ikinci el aldım.
+orn: There's a hole in my sock. = Çorabımda bir delik var.
+orn: What's that noise? = Bu ses ne?
+[dene]
+sec|Satıcının “kişilik” dediği nedir?|arabadaki gürültü|arabanın rengi;önceki sahibi;fiyatı|{Character}
+sec|{Mistakes were made.} cümlesinde ne eksiktir?|yanlışı yapan|yanlışın sayısı;fiil;zaman|yapansız edilgen
+[test]
+sirala|“Çorabımda bir delik var.”|{There is a hole in my sock.}|{on}|{There is}
+esle|Örtmeceyi gerçeğiyle eşleştir.|{pre-owned}={second-hand};{let go}={sacked};{character}={noise};{ventilation}={a hole}||Güler yüzlü satıcı
+dinle|{I bought this coat second-hand.}|Bu paltoyu ikinci el aldım.|Bu palto elde dikildi.;Bu paltoyu ikinci kez giydim.;Bu paltonun ikincisi yok.|{second-hand}
+
+@ 2
+tablo: Trick and antidote|Araç;Panzehir|{The people want it.};{How many people?}|{Bridge or poverty!};{Is there a third choice?}|{They hate us.};{Who are "they"?}|{Everyone knows it.};{How do we know?}
+tablo: From slogan to claim|Slogan;Dürüst sav|{Real residents say yes.};{Some residents say yes.}|{Everyone agrees.};{Many people agree.}
+anlat: Propaganda dersi buzdolabının kapağında da verilebilir. İki kardeş ve bir kampanya (bu ders için yazıldı):
+oku: On Monday a poster appeared on the fridge: The people want chocolate biscuits. = Pazartesi buzdolabında bir afiş belirdi: Halk çikolatalı bisküvi istiyor.
+oku: On Tuesday there was a second: Biscuits or chaos. You choose. = Salı ikincisi vardı: Ya bisküvi ya kargaşa. Seçim sizin.
+oku: On Wednesday our father put up a third: How many people? = Çarşamba babamız üçüncüsünü astı: Kaç kişi?
+oku: On Thursday, in much smaller letters: Two. = Perşembe, çok daha küçük harflerle: İki.
+oku: On Friday there were biscuits. Plain ones. = Cuma bisküvi vardı. Sade.
+oku: Under them somebody had written: Negotiations continue. = Altına biri yazmıştı: Görüşmeler sürüyor.
+anlat: Baba yasaklamaz, tartışmaz; tek panzehir sorusunu sorar. Çocukların küçülen harfleri, savın küçülmesidir. Dürüst sayı küçük olabilir, ama kampanya onunla da sürer: “İki” kişi de isteyebilir.
+yanlis: {How much people?}|{How many people?}|sayılan: {many}
+yanlis: {Everyone know it.}|{Everyone knows it.}|{everyone} tekil
+soz: poster = afiş
+soz: appear = belirmek, ortaya çıkmak
+soz: fridge = buzdolabı
+soz: biscuit = bisküvi
+soz: put up = asmak
+soz: plain = sade, yalın
+soz: negotiation = görüşme, pazarlık
+soz: choose = seçmek
+orn: They put up a poster in the hall. = Salona bir afiş astılar.
+orn: Plain or chocolate? = Sade mi, çikolatalı mı?
+orn: Everyone makes mistakes. = Herkes yanlış yapar.
+[dene]
+sec|{Biscuits or chaos} hangi araçtır?|sahte ikilem|yineleme;günah keçisi;yüklü sıfat|üçüncü seçenek?
+sec|{Everyone ___ tired today.}|{is}|{are};{were};{be}|tekil
+[test]
+sirala|“Salona bir afiş astılar.”|{They put up a poster in the hall.}|{out}|{put up}
+esle|Aracı panzehiriyle eşleştir.|{the people}={How many?};{A or B}={Is there a third?};{they}={Who?};{everyone knows}={How do we know?}||Beş araç
+sec|Perşembe afişinde ne küçülür?|harfler ve sav|bisküviler;buzdolabı;babanın sabrı|{Two}
+
+@ 3
+tablo: Three ways to say "it's true"|Fiil;Nasıl?|{admit};itiraf ederek|{concede};tartışmada, istemeyerek|{acknowledge};varlığını tanıyarak
+tablo: Blunt or gentle|Dobra;Nazik|{It's wrong.};{I'm not sure that's right.}|{You're late.};{We started at nine.}
+anlat: Edilgen çatı en çok kırık camların yanında bulunur. Öğretmen ile Theo:
+kon: Teacher: Did you break the window? = Camı sen mi kırdın?
+kon: Theo: The window got broken. = Cam kırıldı.
+kon: Teacher: By whom? = Kim tarafından?
+kon: Theo: By a ball. = Bir top tarafından.
+kon: Teacher: And who was near the ball? = Peki topun yakınında kim vardı?
+kon: Theo: My foot. = Ayağım.
+kon: Teacher: Theo. = Theo.
+kon: Theo: ... I broke it. I'm sorry. = ... Ben kırdım. Özür dilerim.
+kon: Teacher: Thank you. That was the shortest sentence, and the hardest. = Teşekkür ederim. En kısa cümle buydu, en zoru da.
+anlat: Theo özneyi üç adımda geri getirir: cam, top, ayak, ben. Öğretmen hiç yargılamaz; yalnız {by whom?} diye sorar. Basın toplantısındaki sözcünün yolu da aynıdır: {We should have told people.}
+yanlis: {Did you broke it?}|{Did you break it?}|{did} + yalın fiil
+yanlis: {The window got break.}|{The window got broken.}|{get} + 3. biçim
+soz: get broken = kırılmak
+soz: near = yakınında
+soz: admit = itiraf etmek, kabul etmek
+soz: acknowledge = (varlığını) tanımak, kabul etmek
+soz: shortest = en kısa
+soz: hardest = en zor
+soz: glasses = gözlük|foto/1f453
+orn: He admitted that he was wrong. = Yanıldığını kabul etti.
+orn: My glasses got broken. = Gözlüğüm kırıldı.
+orn: This is the hardest question. = En zor soru bu.
+[dene]
+sec|Theoʼnun cümlelerinde özne hangi sırayla gelir?|cam, top, ayak, ben|ben, ayak, top, cam;top, cam, ben, ayak;yalnız ben|özne geri döner
+sec|{Did they ___ the truth?}|{admit}|{admitted};{admits};{admitting}|{did} + yalın
+[test]
+sirala|“Yanıldığını kabul etti.”|{He admitted that he was wrong.}|{denied}|itiraf
+esle|Fiili eşleştir.|{admit}=itiraf etmek;{concede}=istemeyerek kabul;{acknowledge}=varlığını tanımak;{deny}=yadsımak||Evet demenin yolları
+dinle|{My glasses got broken.}|Gözlüğüm kırıldı.|Gözlüğümü kaybettim.;Bardaklar kırıldı.;Gözlük aldım.|{glasses}
+
+@ 4
+tablo: Fog and fact|Sis;Olgu|{a change in character};{brown}|{a precautionary approach};{Don't drink it.}|{The situation was identified.};{We found out on Monday.}
+tablo: Imran's tools|Soru;Türü|{Is it brown?};somut sıfat|{Can children drink it?};en savunmasız kişi|{Is that a no?};evet–hayır|{Since when?};tarih
+anlat: Toplantıdan sonraki akşam. Sözcü artık kameraların önünde değil (bu ders için yazıldı):
+oku: That evening the spokesperson went home and turned on her own tap. = O akşam sözcü eve gitti ve kendi musluğunu açtı.
+oku: The water had character. = Suyun kişiliği vardı.
+oku: She wrote a notice, rang the printer, and did not ask anyone. = Bir duyuru yazdı, matbaayı aradı ve kimseye sormadı.
+oku: Your water is brown. Do not drink it. We knew on Monday. We are bringing clean water to every street by eight. = Suyunuz kahverengi. İçmeyin. Pazartesi biliyorduk. En geç sekizde her sokağa temiz su getiriyoruz.
+oku: In the morning Imran came to her door with two bottles. = Sabah Imran iki şişeyle kapısına geldi.
+oku: "You've put me out of work," he said. = “Beni işsiz bıraktınız,” dedi.
+anlat: İkinci cümlede {character} geri döner, ama bu kez örtmece değil, acı bir şakadır: Sözcük söyleyenin kendi musluğundan akar. Duyurudaki dört kısa cümle, gazetecinin dört sorusuna sırayla yanıttır.
+yanlis: {She opened the tap.}|{She turned on the tap.}|musluk, ışık: {turn on}
+yanlis: {We are bringing water until eight.} (en geç sekizde)|{We are bringing water by eight.}|en geç: {by}
+soz: turn on = (musluk, ışık, aygıt) açmak
+soz: bottle = şişe
+soz: clean = temiz; temizlemek
+soz: printer = matbaacı; yazıcı
+soz: out of work = işsiz
+soz: find out = öğrenmek, ortaya çıkarmak
+soz: bring = getirmek
+orn: Turn on the light, please. = Işığı aç lütfen.
+orn: How did you find out? = Nasıl öğrendin?
+orn: He's been out of work since May. = Mayıstan beri işsiz.
+[dene]
+sec|Sözcü duyuruyu neden kendi yazdı?|Suyu kendi evinde de gördü.|Patronu istedi.;Imran yazdırdı.;Matbaacı önerdi.|{her own tap}
+sec|“Beni işsiz bıraktınız” sözü nedir?|bir övgü|bir yakınma;bir tehdit;bir veda|artık soru gerekmiyor
+[test]
+sirala|“Mayıstan beri işsiz.”|{He has been out of work since May.}|{for}|başlangıç: {since}
+esle|Sisi olguyla eşleştir.|{discoloration}={brown};{precautionary}={don't drink};{identified}={found out};{reductions}={cuts}||Aç ve gör
+sec|{___ off the radio, I'm sleeping.}|{Turn}|{Close};{Shut the};{Open}|{turn off}
+
+@ 5
+tablo: Isla's dictionary|Duyuruda;Yolda|{multi-use surface};{a car park}|{supported to relocate};{ducks on the road}|{optimal access};{you can't see it}
+tablo: What changed in the last notice|Cümle;Değişen|{The council wanted ...};özne geldi|{We did not say this clearly.};sorumluluk geldi|{You can stop us.};güç el değiştirdi
+anlat: Pazartesi toplantısı. Salon dolu, ellerde tebeşir izi (konuşma bu ders için yazıldı):
+kon: Chair: The appropriate format for comments is ... = Görüşler için uygun biçim ...
+kon: Isla: Chalk. = Tebeşir.
+kon: Chair: ... Chalk. Go on. = ... Tebeşir. Buyur.
+kon: Isla: Where will the ducks go? = Ördekler nereye gidecek?
+kon: Chair: They would be supported to ... They'd have to walk. = Onlara destek ... Yürümek zorunda kalırlar.
+kon: Isla: And the cars? = Ya arabalar?
+kon: Chair: The cars have wheels. = Arabaların tekerleği var.
+kon: Isla: Then they can go somewhere else. = O zaman onlar başka yere gidebilir.
+kon: Chair: ... Could we have that in the minutes, please? = ... Bunu tutanağa geçirebilir miyiz lütfen?
+anlat: Başkan cümlenin ortasında kendi dilini bırakır: {They would be supported to ... They'd have to walk.} Üç nokta, bir kurumun insana döndüğü andır. Islaʼnın savı ise tek bir somut sözcüğe dayanır: {wheels}.
+yanlis: {They have to walking.}|{They have to walk.}|{have to} + yalın fiil
+yanlis: {in other somewhere}|{somewhere else}|başka bir yer
+soz: wheel = tekerlek
+soz: somewhere else = başka bir yer
+soz: go on = buyur, sürdür; sürmek
+soz: have to = zorunda olmak
+soz: minutes = (toplantı) tutanağı; dakikalar
+soz: comment = görüş, yorum
+soz: appropriate = uygun
+orn: Let's go somewhere else. = Başka bir yere gidelim.
+orn: You don't have to come. = Gelmek zorunda değilsin.
+orn: The front wheel is flat. = Ön tekerlek inik.
+[dene]
+sec|Başkan dilini hangi noktada değiştirir?|{They'd have to walk.}|{The appropriate format ...};{Chalk.};{Could we have that ...?}|üç noktadan sonra
+sec|{minutes} toplantıda ne demektir?|tutanak|dakikalar;saniyeler;görüşler|yazılı kayıt
+[test]
+sirala|“Gelmek zorunda değilsin.”|{You do not have to come.}|{must}|zorunluluk yok
+esle|Duyuru dilini Islaʼnın diline çevir.|{multi-use surface}={car park};{relocate}={walk away};{optimal access}={from the road only};{comments}={what we think}||Sözlük
+dinle|{Let's go somewhere else.}|Başka bir yere gidelim.|Bir yere gitmeyelim.;Başkası gitsin.;Nereye gidiyoruz?|{somewhere else}
+
+@ 6
+tablo: The memo's advice|Öğüt;Nasıl?|kısa paragraf;ana noktalar başta|ek;sayılar ve ayrıntı arkada|gerçek sözcük;dolgu sözü yok
+tablo: Cut it down|Uzun;Kısa|{at this point in time};{now}|{in the event that};{if}|{due to the fact that};{because}
+kultur: Şişkin cümleden yakınan yalnız Orwell değildi. 9 Ağustos 1940ʼta, savaşın en ağır günlerinde Başbakan Winston Churchill, Savaş Kabinesine tek sayfalık bir not yolladı. Başlığı tek sözcüktü: {Brevity} (kısalık). Okumak zorunda oldukları kâğıtların neredeyse tümünün gereğinden uzun olduğunu söylüyor, ana noktaların kısa ve diri paragraflarla yazılmasını, ayrıntılı çözümlemenin eke konmasını istiyordu. Açık yazmanın açık düşünmeye de yardım edeceğini ekliyordu. Not kalıcı bir iz bırakmamış olmalı: On bir yıl sonra yeniden başbakan olunca aynı çağrıyı bir daha göndermek zorunda kaldı! Belge bugün Britanya Ulusal Arşivlerinde duruyor.
+anlat: Böyle bir not bir büroya ulaşırsa ne olur? (Konuşma ve kişiler düşseldir, bu ders için yazıldı.)
+kon: Clerk: The memo says we must be brief. = Not, kısa yazmamız gerektiğini söylüyor.
+kon: Head: Excellent. Write a report on it. = Harika. Bunun üzerine bir rapor yaz.
+kon: Clerk: How long? = Ne uzunlukta?
+kon: Head: Thorough. = Ayrıntılı.
+kon: Clerk: Forty pages? = Kırk sayfa mı?
+kon: Head: With an appendix on brevity. = Kısalık üzerine bir ekle birlikte.
+kon: Clerk: Could I just write "Yes"? = Yalnızca “Evet” yazsam?
+kon: Head: ... In how many copies? = ... Kaç nüsha?
+anlat: Kurumun gücü alışkanlıktadır: Kısalık çağrısını bile kırk sayfaya çevirir. Kâtibin tek sözcüklük önerisi nota gerçekten uyan tek yanıttır; şef ise onu da çoğaltarak uzatır.
+yanlis: {a forty-pages report}|{a forty-page report}|sıfatta tekil
+yanlis: {due to the fact because}|{because}|tek bağlaç yeter
+soz: memo = iç yazı, kısa not
+soz: brief = kısa, özlü
+soz: brevity = kısalık
+soz: appendix = (kitapta) ek; apandis
+soz: thorough = ayrıntılı, titiz
+soz: report = rapor
+soz: in the event that = … durumunda (resmî)
+orn: Please be brief. = Lütfen kısa kesin.
+orn: It's a ten-minute walk. = On dakikalık yürüyüş.
+orn: She wrote a thorough report. = Ayrıntılı bir rapor yazdı.
+[dene]
+sec|1940 notunun başlığı neydi?|{Brevity}|{Victory};{Silence};{Reports and Papers}|kısalık
+sec|{in the event that it rains} kısaca nasıl denir?|{if it rains}|{when it rained};{because of rain};{so that it rains}|{if}
+[test]
+sirala|“On dakikalık yürüyüş.”|{It is a ten-minute walk.}|{minutes}|sıfatta tekil
+esle|Uzunu kısasıyla eşleştir.|{at this point in time}={now};{in the event that}={if};{due to the fact that}={because};{utilise}={use}||Kes
+sec|Nota en iyi uyan yanıt hangisidir?|{"Yes"}|{Forty pages};{An appendix on brevity};{In how many copies?}|kısa
+
+@ 7|Yazma|Three attempts at a notice
+anlat: Bir okulun velilere yazısı. Eskisi ve üç deneme. Her denemede ne ekleniyor? (Bu ders için yazıldı.)
+oku: The old notice. Parents are advised that there will be a reduction in the provision of lunchtime services. = Eski duyuru. Velilere öğle arası hizmetlerinin sağlanmasında bir azalma olacağı bildirilir.
+oku: The first attempt. There will be no hot lunches. = İlk deneme. Sıcak öğle yemeği olmayacak.
+oku: The second attempt. The cook is ill, so there will be no hot lunches this week. = İkinci deneme. Aşçımız hasta, bu yüzden bu hafta sıcak yemek olmayacak.
+oku: The third attempt. Mrs Dunn is ill. Please send sandwiches until Friday. If that's difficult, tell us; we have bread. = Üçüncü deneme. Bayan Dunn hasta. Lütfen cumaya kadar sandviç gönderin. Güçlük olursa bize söyleyin; ekmeğimiz var.
+oku: On Wednesday there was a pot of soup at the school gate, for Mrs Dunn. = Çarşamba günü okul kapısında bir tencere çorba vardı, Bayan Dunn için.
+soz: attempt = deneme, girişim
+soz: lunch = öğle yemeği
+soz: sandwich = sandviç
+soz: reduction = azalma, azaltma
+soz: provision = sağlama
+soz: pot = tencere; saksı
+soz: send = göndermek
+soz: parent = anne ya da baba, veli
+tablo: What each attempt adds|Eklenen;Türü|{no hot lunches};olgu|{The cook is ill.};neden|{Mrs Dunn};kişi|{we have bread};çözüm
+tablo: Verbs hiding inside nouns|Ad;Fiil|{reduction};{reduce}|{provision};{provide}|{cancellation};{cancel}|{arrival};{arrive}
+anlat: İlk deneme yalındır ama soğuktur: Yalınlık tek başına yetmez. Üçüncüde aşçının adı gelir ve aynı anda bir yanıt doğar: çorba. Eski duyuruyu okuyan hiçbir veli çorba pişirmezdi, çünkü orada hasta olan kimse yoktur.
+yanlis: {There will not hot lunches.}|{There will be no hot lunches.}|{There will be no}
+yanlis: {Please send sandwiches by Friday.} (cumaya kadar her gün)|{Please send sandwiches until Friday.}|süren iş: {until}
+orn: There will be no trains on Sunday. = Pazar günü tren olmayacak.
+orn: It was a good first attempt. = İyi bir ilk denemeydi.
+orn: If that's difficult, tell us. = Güçlük olursa bize söyleyin.
+anlat: Yazma görevi: Sana gelen soğuk bir duyuruyu (kişisel bilgileri silerek) üç denemede yaz: önce olgu, sonra neden, sonra kişi ve çözüm. Üçüncü deneme en çok altı cümle olsun. Altına tek cümleyle ekle: Bu duyuruyu okuyan biri ne yapabilir?
+[dene]
+sec|İkinci denemede eklenen nedir?|neden|fiyat;tarih;teşekkür|{The cook is ill}
+sec|{provision} içinde hangi fiil saklıdır?|{provide}|{prove};{prevent};{province}|sağlamak
+yaz|“Öğle yemeği” sözcüğünü İngilizce yaz.|{lunch}||beş harf
+sirala|“Pazar günü tren olmayacak.”|{There will be no trains on Sunday.}|{not}|{There will be no}
+dinle|{If that's difficult, tell us.}|Güçlük olursa bize söyleyin.|Zor sorulara yanıt verin.;Bize zorluk çıkarmayın.;Ne kadar zordu, anlatın.|{difficult}
+[test]
+esle|Denemeyi eklediğiyle eşleştir.|birinci=olgu;ikinci=neden;üçüncü=kişi ve çözüm;eski duyuru=sis||Duyuru
+sec|Çorbayı hangi deneme doğurdu?|adı veren deneme|eski duyuru;ilk deneme;hiçbiri|{Mrs Dunn}
+sirala|“İyi bir ilk denemeydi.”|{It was a good first attempt.}|{attempts}|{a} + tekil
+yaz|“Deneme, girişim” sözcüğünü İngilizce yaz.|{attempt}||{at-tempt}
+sec|{arrival} hangi fiilden gelir?|{arrive}|{arise};{array};{rival}|varmak
+dinle|{Please send sandwiches until Friday.}|Lütfen cumaya kadar sandviç gönderin.|Cuma günü sandviç yok.;Sandviçler cuma geldi.;Cuma sandviç getirebilir misiniz?|{until}
+sec|{The shop is closed ___ Monday.} (pazartesiye kadar)|{until}|{by};{since};{at the}|süren durum
+sec|Yalın ama soğuk olan hangisidir?|{There will be no hot lunches.}|{we have bread};{for Mrs Dunn};{If that's difficult, tell us.}|yalnız olgu
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özetteki sözlerle örtmecesiz, ama nazik dört cümle kur.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|İkinci el;{second-hand}|Kaç kişi?;{How many people?}|Işığı aç;{Turn on the light}|Başka bir yer;{somewhere else}|Zorunda değilsin;{You don't have to}|On dakikalık yürüyüş;{a ten-minute walk}|Sıcak yemek olmayacak;{There will be no hot lunches}
+anlat: Çeviri tuzağı: Bu ünitenin fiili “saklamak”tır ve İngilizcede dörde ayrılır. Gözden gizlemek {hide}. Atmayıp elde tutmak {keep}. Yiyeceği, eşyayı uygun yerde depolamak {store}. Bilgisayarda ya da sonraya ayırmak {save}. Mektupları {keep} edersen sevgi, {hide} edersen sır vardır.
+yanlis: “Bütün mektuplarını sakladım.” (atmadım) = {I hid all your letters.}|“Bütün mektuplarını sakladım.” = {I kept all your letters.}|atmamak: {keep}
+orn: She hid the presents under the bed. = Armağanları yatağın altına sakladı.
+orn: I've kept all your letters. = Bütün mektuplarını sakladım.
+orn: Save the file before you close it. = Kapatmadan önce dosyayı kaydet.
+soz: hide = saklamak, gizlemek (hid, hidden)
+soz: keep = saklamak, elde tutmak (kept)
+soz: store = depolamak; dükkân
+soz: present = armağan; şimdiki zaman
+oku: The Suggestion Box = Öneri kutusu
+oku: The office had a box for suggestions. Nobody had ever seen it opened. = İşyerinde bir öneri kutusu vardı. Kimse açıldığını görmemişti.
+oku: Once a month a notice thanked staff for their valuable input. = Ayda bir, bir duyuru çalışanlara değerli katkıları için teşekkür ederdi.
+oku: On her last day, Mrs Lane, who cleaned at night, took a screwdriver to it. = Son gününde, geceleri temizlik yapan Bayan Lane kutuyu tornavidayla açtı.
+oku: There were two hundred papers, and they all said the same thing, in two hundred hands. = İki yüz kâğıt vardı ve hepsi aynı şeyi söylüyordu, iki yüz ayrı el yazısıyla.
+oku: "Is anybody reading these?" = “Bunları okuyan var mı?”
+oku: She pinned them up, every one, along the corridor, and wrote beneath the last: "Yes. Lane, nights." = Hepsini koridor boyunca tek tek astı ve sonuncunun altına yazdı: “Evet. Lane, gece vardiyası.”
+oku: In the morning the whole office stood in the corridor, reading. = Sabah bütün işyeri koridorda durmuş, okuyordu.
+soz: suggestion = öneri
+soz: staff = çalışanlar, personel
+soz: valuable = değerli
+soz: input = katkı; girdi
+soz: screwdriver = tornavida
+soz: pin up = (iğneyle) asmak
+soz: corridor = koridor
+soz: beneath = altında
+anlat: {valuable input} örtmecedir: Hiç okunmayan kâğıtlara edilen teşekkür. Bayan Laneʼin yanıtı ise altı harflik bir imzayla gelir: ad ve vardiya. Kurum “değer verir”, kişi okur. {hands} burada hem “el yazısı” hem “eller”dir.
+anlat: Yazma görevi: Yıllarca kimsenin bakmadığı bir kutu, defter ya da panoyu açan biri üzerine on–on iki İngilizce cümle yaz. Kurumun tek bir örtmecesi, kişinin tek bir yalın cümlesi olsun. “Saklamak”ın en az iki İngilizce karşılığını kullan.
+[dene]
+sec|İki yüz kâğıtta ne yazıyordu?|“Bunları okuyan var mı?”|“Zam istiyoruz.”;“Teşekkürler.”;“Kutuyu açın.”|{Is anybody reading these?}
+sec|“Bütün mektuplarını sakladım.” (atmadım)|{I kept all your letters.}|{I stored up your letters away.};{I hid all your letters.};{I saved your letters file.}|{keep}
+sirala|“Armağanları yatağın altına sakladı.”|{She hid the presents under the bed.}|{kept}|gizlemek: {hide}
+yaz|“Öneri” sözcüğünü İngilizce yaz.|{suggestion}||{suggest-ion}
+dinle|{Save the file before you close it.}|Kapatmadan önce dosyayı kaydet.|Dosyayı kapatıp sil.;Dosyayı kim kapattı?;Dosyayı bana gönder.|{save}
+[test]
+esle|“Saklamak”ı eşleştir.|sır={hide};mektup={keep};yiyecek={store};dosya={save}||Dört saklayış
+sec|{valuable input} neden örtmecedir?|Katkılar hiç okunmamıştır.|Çok uzundur.;Yanlış yazılmıştır.;Para istenmiştir.|kutu kapalı
+sirala|“Bunları okuyan var mı?”|{Is anybody reading these?}|{are}|{anybody} tekil
+dinle|{Nobody had ever seen it opened.}|Kimse açıldığını görmemişti.|Kutu hep açıktı.;Onu kimse sevmezdi.;Herkes görmüştü.|{nobody ... ever}
+sec|Bayan Laneʼin yanıtı ne içerir?|bir evet, bir ad, bir vardiya|bir özür;bir yakınma listesi;bir yasak|{Yes. Lane, nights.}
+yaz|“Koridor” sözcüğünü İngilizce yaz.|{corridor}||iki {r}, sonra bir {r}
+sec|{Nobody ___ read them.}|{had}|{have};{are};{hasn't}|{nobody} + olumlu fiil
+sec|Sabah koridordaki sahne neyi değiştirir?|Herkes herkesi okur.|Kutu yeniden kapanır.;Bayan Lane kovulur.;Duyuru yinelenir.|{reading}
+
+@@
+sec|{The vase got ___.}|{broken}|{break};{broke};{breaking}|{get} + 3. biçim
+esle|Sözcüğü anlamıyla eşleştir.|{wheel}=tekerlek;{bottle}=şişe;{hole}=delik;{staff}=çalışanlar||Yeni sözler
+sirala|“Nasıl öğrendin?”|{How did you find out?}|{found}|{did} + yalın fiil
+dinle|{You don't have to come.}|Gelmek zorunda değilsin.|Gelmemelisin.;Gelmek ister misin?;Mutlaka gel.|{don't have to}
+sec|{Brevity} başlıklı not hangi yıl yazıldı?|1940|1846;1984;1922|Savaş Kabinesi

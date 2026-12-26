@@ -1,0 +1,288 @@
+@ 1
+tablo: Hasta kentin sözlüğü|Kentte;Hastalıkta|{ქუჩები};{სიცხე}|{ხიდები};{ხველა}|{მერი};{თერმომეტრი}|{ხალხი};{პაციენტი}
+tablo: Alanı koru|Başlangıç;İçinde kal|{ავადობა};{ექიმი, წამალი}|{გემი};{ტალღა, ღუზა}|{ბაღი};{თესლი, წვიმა}
+anlat: Dersteki hasta kente bir hekim çağrılıyor. Alegori konuşmaya dönüşünce de alanını korumalı:
+kon: ექიმი: ქალაქს რა სჭირს? = Kentin nesi var?
+kon: მერი: არაფერი. ცოტა დაიღალა. = Hiçbir şeyi. Biraz yoruldu.
+kon: ექიმი: ხიდები ახველებენ. = Köprüler öksürüyor.
+kon: მერი: ეს ძველი ხმაა. მივეჩვიეთ. = O eski bir ses. Alıştık.
+kon: ექიმი: თერმომეტრი სად არის? = Termometre nerede?
+kon: მერი: დავმალე, რომ ხალხს არ შეშინებოდა. = Sakladım, halk korkmasın diye.
+kon: ექიმი: მაშინ წამალი თქვენ უნდა დალიოთ. = O zaman ilacı sizin içmeniz gerek.
+kon: მერი: მე რა მჭირს? = Benim neyim var?
+kon: ექიმი: სიჩუმე. = Suskunluk.
+anlat: Bütün sözler hastalık alanındadır, yalnız sonuncusu kapıyı aralar: Suskunluk hem bir belirti hem bir yönetim biçimi olabilir. {მივეჩვიეთ} (alıştık) ise kentin asıl hastalığını adını koymadan söyler.
+yanlis: {მე რა სჭირს?}|{მე რა მჭირს?}|ben: {მ-}
+yanlis: {წამალს დალიე.}|{წამალი დალიე.}|buyrukta nesne yalın
+soz: რა სჭირს? = nesi var?
+soz: წამალი = ilaç
+soz: სიცხე = ateş; sıcak
+soz: ხველა = öksürük
+soz: მივეჩვიეთ = alıştık
+soz: მერი = belediye başkanı
+soz: პაციენტი = hasta (hekimin)
+orn: რა გჭირს, რატომ ხარ ასე ჩუმად? = Neyin var, neden böyle sessizsin?
+orn: ბავშვს სიცხე აქვს. = Çocuğun ateşi var.
+orn: ხმაურს უკვე მივეჩვიე. = Gürültüye alıştım artık.
+[dene]
+sec|Hekimin koyduğu tanı nedir?|{სიჩუმე}|{სიცხე};{ხველა};{დაღლა}|suskunluk
+sec|{შენ რა ___?}|{გჭირს}|{მჭირს};{სჭირს};{ჭირია}|sen: {გ-}
+[test]
+sirala|“Çocuğun ateşi var.”|{ბავშვს სიცხე აქვს.}|{ბავშვი}|kimde? {-ს}
+esle|Başlangıcı alanıyla eşleştir.|{ავადობა}={წამალი};{გემი}={ღუზა};{ბაღი}={თესლი};{ქალაქი}={ქუჩა}||Alanı koru
+dinle|{ხმაურს უკვე მივეჩვიე.}|Gürültüye alıştım artık.|Gürültüye dayanamıyorum.;Gürültü yapma artık.;Gürültü kesildi bile.|{მივეჩვიე}
+
+@ 2
+tablo: Kökü konuşan adlar|Ad;Kökü|{მოჩქარე};{ჩქარი} (hızlı)|{ნათელა};{ნათელი} (ışıklı)|{ლამაზქალაქი};{ლამაზი} (güzel)|{უსახელო};{სახელი} (ad)
+tablo: Üç ad yolu|Yol;Örnek|doğrudan;{სიმართლე}|ters;kötü birine {კეთილი}|sezdiren;{ნათელა}
+anlat: Ad kimi zaman yeri değil, insanını anlatır. Eğri bir sokağın adı “Düz” olursa ne olur? (Bu ders için yazıldı.)
+oku: ჩვენს ქუჩას „სწორი“ ჰქვია. სინამდვილეში ის ისე მოხრილია, რომ ბოლო სახლი პირველს ხედავს. = Bizim sokağın adı “Düz”. Gerçekte öyle kıvrık ki son ev birincisini görür.
+oku: ფოსტალიონი ახალი იყო და პირველ დღეს სამჯერ დაიკარგა. = Postacı yeniydi ve ilk gün üç kez kayboldu.
+oku: „სახელი შეცვალეთ,“ გვითხრა მან. = “Adını değiştirin,” dedi bize.
+oku: ბებიამ გაიცინა: „სახელი ქუჩას კი არა, ხალხს ეხება.“ = Ninem güldü: “Ad sokakla değil, insanlarla ilgili.”
+oku: მეორე დღეს ფოსტალიონმა ზედმეტი ხუთი ლარი დაგვიბრუნა. მას შემდეგ მასაც „სწორი“ ჰქვია. = Ertesi gün postacı bize fazladan beş lariyi geri getirdi. O günden beri onun adı da “Düz”.
+anlat: {სწორი} hem “düz” hem “doğru, dürüst”tür. Sokağın adı bir yalan gibi durur, sonra ikinci anlamıyla doğru çıkar. Türkçedeki “dürüst” ve “düz insan” sözleri de aynı yoldan yürür.
+yanlis: {ჩვენი ქუჩა „სწორი“ ჰქვია.}|{ჩვენს ქუჩას „სწორი“ ჰქვია.}|adı olan {-ს}
+yanlis: {ფოსტალიონი ფული დააბრუნა.}|{ფოსტალიონმა ფული დააბრუნა.}|getiren {-მა}
+soz: სწორი = düz; doğru
+soz: მოხრილი = kıvrık, eğik
+soz: ფოსტალიონი = postacı
+soz: დაიკარგა = kayboldu
+soz: სინამდვილეში = gerçekte, aslında
+soz: შეცვალეთ = değiştirin
+soz: ეხება = ilgilendiriyor; dokunuyor
+orn: ეს თქვენ არ გეხებათ. = Bu sizi ilgilendirmez.
+orn: გუშინ ქალაქში დავიკარგეთ. = Dün kentte kaybolduk.
+orn: სინამდვილეში ის ძალიან კეთილია. = Aslında o çok iyi yürekli.
+[dene]
+sec|Postacıya neden “Düz” derler?|Dürüst davrandığı için|Uzun boylu olduğu için;Hiç kaybolmadığı için;Hızlı yürüdüğü için|{სწორი}: doğru
+sec|Hangi ad “aceleci” demektir?|{მოჩქარე}|{ნათელა};{უჩინო};{უსახელო}|{ჩქარი}
+[test]
+sirala|“Dün kentte kaybolduk.”|{გუშინ ქალაქში დავიკარგეთ.}|{დაიკარგნენ}|biz: {-თ}
+esle|Adı köküyle eşleştir.|{მოჩქარე}={ჩქარი};{ნათელა}={ნათელი};{უსახელო}={სახელი};{ლამაზქალაქი}={ლამაზი}||Konuşan adlar
+sec|{ამ ___ „მწვანე“ ჰქვია.}|{ქუჩას}|{ქუჩა};{ქუჩამ};{ქუჩით}|adı olan {-ს}
+
+@ 3
+tablo: Terzinin kutusu|Araç;Türkçe|{ნემსი};iğne|{ძაფი};iplik|{ღილი};düğme|{მაკრატელი};makas
+tablo: Bir harf, başka dünya|Söz;Türkçe|{სახელი};ad|{სახელო};giysi kolu|{სახლი};ev|{ხელი};el
+anlat: Kopan bir düğme, mavi iplik yok. Küçük bir terzi dükkânında:
+kon: ბიჭი: დეიდა, ღილი მომწყდა. = Teyze, düğmem koptu.
+kon: მკერავი: ღილი თან გაქვს? = Düğme yanında mı?
+kon: ბიჭი: არა. სკოლაში დამრჩა. = Hayır. Okulda kaldı.
+kon: მკერავი: ლურჯი არ მაქვს. წითელი გინდა? = Mavim yok. Kırmızı ister misin?
+kon: ბიჭი: ყველა დაინახავს, რომ სხვაა. = Herkes başka olduğunu görür.
+kon: მკერავი: ჰოდა, გკითხავენ, და შენ ამბავი გექნება. = İşte, sorarlar, senin de bir öykün olur.
+kon: ბიჭი: ... წითელი ძაფითაც შეიძლება? = ... Kırmızı iplikle de olur mu?
+anlat: Terzi kusuru gizlemez, öyküye çevirir. “Üçüncü kent”in yamaları da böyledir: Başka renkteki parça, orada birinin bulunduğunu söyler.
+yanlis: {ღილს მომწყდა.}|{ღილი მომწყდა.}|kopan yalın
+yanlis: {წითელი ძაფი შეკერე.} (iplikle dik)|{წითელი ძაფით შეკერე.}|araç: {-ით}
+soz: მაკრატელი = makas|foto/2702
+soz: მომწყდა = (benden) koptu
+soz: დეიდა = teyze
+soz: თან = yanında, birlikte
+soz: გექნება = senin olacak
+soz: შეკერე = dik
+soz: დამრჩა = (orada) kaldı, unuttum
+orn: პალტოს ღილი მომწყდა. = Paltomun düğmesi koptu.
+orn: ხვალ დრო გექნება? = Yarın vaktin olacak mı?
+orn: ტელეფონი თან გაქვს? = Telefonun yanında mı?
+[dene]
+sec|Terziye göre kırmızı düğme ne kazandırır?|bir öykü|yeni bir gömlek;para;bir arkadaş|{ამბავი გექნება}
+sec|{___ ჭრიან.} (makasla)|{მაკრატლით}|{მაკრატელი};{მაკრატელს};{მაკრატელმა}|araç: {-ით}
+[test]
+sirala|“Telefonun yanında mı?”|{ტელეფონი თან გაქვს?}|{ტელეფონს}|sahip olunan yalın
+esle|Sözcüğü eşleştir.|{სახელი}=ad;{სახელო}=kol;{სახლი}=ev;{ხელი}=el||Bir harf fark
+dinle|{ხვალ დრო გექნება?}|Yarın vaktin olacak mı?|Saat kaç, biliyor musun?;Yarın geç kalma!;Dün vaktin var mıydı?|{გექნება}
+
+@ 4
+tablo: Çözümleme sırası|Sıra;Yapılacak|1;nesneleri say|2;aralarındaki ilişkiyi kur|3;ancak sonra bugüne bak
+tablo: Ölçülü yorumun sözleri|Söz;Türkçe|{შეიძლება იყოს};olabilir|{თითქოს};sanki|{ტექსტში წერია};metinde yazıyor|{მე ასე მესმის};ben böyle anlıyorum
+anlat: Seminerdeki cam kent sürüyor. Perde yasak, ama her yasanın bir boşluğu vardır (bu ders için yazıldı):
+oku: მინის ქალაქში ერთ ბავშვს ფარდა არ უყიდეს. = Cam kentte bir çocuğa perde almadılar.
+oku: მან საღებავი აიღო და ფანჯარაზე ხე დახატა. = O da boya aldı ve pencereye bir ağaç çizdi.
+oku: „ეს ფარდაა?“ ჰკითხა დარაჯმა. „არა, ხეა,“ უპასუხა ბავშვმა. = “Bu perde mi?” diye sordu bekçi. “Hayır, ağaç,” diye yanıtladı çocuk.
+oku: კანონში ხეებზე არაფერი ეწერა. = Yasada ağaçlarla ilgili hiçbir şey yazmıyordu.
+oku: გაზაფხულზე მთელი ქალაქი ტყეს ჰგავდა, და მზე მაინც შემოდიოდა. = İlkbaharda bütün kent ormana benziyordu ve güneş yine de içeri giriyordu.
+anlat: Üç adımla bak: Nesneler (cam, boya, ağaç, yasa). İlişki (yasa perdeyi biliyor, ağacı bilmiyor). Bugün: Yasağın öngörmediği şey nedir? Ağaç hem örter hem ışığı geçirir; perdeden daha iyi bir çözümdür.
+yanlis: {ქალაქი ტყე ჰგავდა.}|{ქალაქი ტყეს ჰგავდა.}|benzenen {-ს}
+yanlis: {დარაჯი ჰკითხა.}|{დარაჯმა ჰკითხა.}|soran {-მა}
+soz: საღებავი = boya
+soz: დარაჯი = bekçi
+soz: უყიდეს = ona aldılar
+soz: შემოდიოდა = içeri giriyordu
+soz: მთელი = bütün, tüm
+soz: შეიძლება = olabilir; olur
+soz: უხდება = yakışıyor
+orn: კედელს ყვითელი საღებავი უხდება. = Duvara sarı boya yakışıyor.
+orn: მთელი დღე წვიმდა. = Bütün gün yağmur yağdı.
+orn: აქ დაჯდომა შეიძლება? = Buraya oturulabilir mi?
+[dene]
+sec|Çocuk yasağı nasıl aşar?|Perde yerine ağaç çizer.|Perde çalar.;Camı kırar.;Bekçiyi kovar.|{„არა, ხეა“}
+sec|En ölçülü yorum hangisidir?|{ხე შეიძლება იყოს იმედი.}|{ხე ნიშნავს მხოლოდ იმედს.};{ხე იმედია და მორჩა.};{ხე არაფერია.}|{შეიძლება იყოს}
+[test]
+sirala|“Bütün gün yağmur yağdı.”|{მთელი დღე წვიმდა.}|{ყოველ}|{მთელი}
+esle|Adımı işiyle eşleştir.|birinci=nesneleri say;ikinci=ilişkiyi kur;üçüncü=bugüne bak;yanlış adım=hemen çöz||Çözümleme
+sec|{ეს პალტო ძალიან ___.} (sana yakışıyor)|{გიხდება}|{უხდება};{მიხდება};{ხდება}|sana: {გ-}
+
+@ 5
+tablo: Üç kent, üç cep|Kent;Cep|{პირველი};yasak|{მეორე};cep içinde cep|{მესამე};cep yerine yama
+tablo: Eller nerede?|Kent;Eller|{პირველი};açık, gösterilen|{მეორე};kendi cebinde|{მესამე};başkasının kolunda
+anlat: Kol dikildi, ama kız kalkmıyor. Bir soru daha var (konuşma bu ders için yazıldı):
+kon: გოგო: მეოთხე ქალაქი არ იყო? = Dördüncü kent yok muydu?
+kon: ბაბუა: იყო. იქ მკერავი არ სჭირდებოდათ. = Vardı. Orada terzi gerekmiyordu.
+kon: გოგო: რატომ? = Neden?
+kon: ბაბუა: ყველა თვითონ კერავდა. ცუდად, მაგრამ თვითონ. = Herkes kendisi dikiyordu. Kötü, ama kendisi.
+kon: გოგო: და შენ რა გააკეთე? = Peki sen ne yaptın?
+kon: ბაბუა: მაკრატელი გავყიდე და სკოლა გავხსენი. = Makası sattım ve okul açtım.
+kon: გოგო: მეც მასწავლე. = Bana da öğret.
+kon: ბაბუა: ძაფი აიღე. ჯერ კვანძი. = İpliği al. Önce düğüm.
+anlat: Dördüncü kent, dedenin hiç övmediği tek yerdir ve yine de orada kalmıştır. {კვანძი} (düğüm) olmadan dikiş durmaz: Her öğreti küçük ve görünmez bir düğümle başlar.
+yanlis: {მე სკოლას გავხსენი.}|{მე სკოლა გავხსენი.}|geçmişte nesne yalın
+yanlis: {ქართულს მასწავლე.}|{ქართული მასწავლე.}|buyrukta nesne yalın
+soz: კერავდა = dikiyordu
+soz: კვანძი = düğüm
+soz: გავყიდე = sattım
+soz: გავხსენი = açtım; çözdüm
+soz: მასწავლე = bana öğret
+soz: სჭირდებოდათ = onlara gerekiyordu
+soz: ჯერ = önce; henüz
+orn: ქართული მასწავლე! = Bana Gürcüce öğret!
+orn: ძველი მანქანა გავყიდეთ. = Eski arabayı sattık.
+orn: კვანძი ვერ გავხსენი. = Düğümü çözemedim.
+[dene]
+sec|Dede dördüncü kentte ne açtı?|bir okul|bir dükkân;bir han;bir mahkeme|{სკოლა}
+sec|{კვანძი} neden önce gelir?|Onsuz dikiş durmaz.|Güzel görünür.;Kolaydır.;Dede unutmuştur.|düğüm
+[test]
+sirala|“Eski arabayı sattık.”|{ძველი მანქანა გავყიდეთ.}|{მანქანას}|geçmişte nesne yalın
+esle|Kenti elleriyle eşleştir.|{პირველი}=açık;{მეორე}=cepte;{მესამე}=başkasının kolunda;{მეოთხე}=iğnede||Dört kent
+dinle|{კვანძი ვერ გავხსენი.}|Düğümü çözemedim.|Kapıyı açamadım.;Düğümü sen çöz.;Düğüm kendiliğinden açıldı.|{ვერ}
+
+@ 6
+tablo: Bir giysinin söylencesi|Kim, ne?;Ne olur?|{ელიოზი};giysiyi yurduna getirir|{სიდონია};onunla gömülür|ağaç;mezarın üstünde büyür|{სვეტი};ilk kiliseyi taşır
+tablo: Adın içini aç|Söz;Türkçe|{სვეტი};direk, sütun|{ცხოველი};eskiden “diri”, bugün “hayvan”|{სვეტიცხოველი};yaşayan direk
+kultur: “İlk giysi” sözünün Gürcü kültüründe çok eski bir yankısı vardır. Söylenceye göre Mtshetalı Elioz, İsaʼnın giysisini Kudüsʼten yurduna getirdi. Kız kardeşi Sidonia onu eline alınca öldü; giysi ellerinden alınamadı ve onunla gömüldü. Mezarın üstünde ulu bir ağaç büyüdü. Yüzyıllar sonra ülkenin ilk kilisesi yapılırken bu ağaçtan direkler kesildi; birinin mucizeyle havada durduğu anlatılır. Mtshetaʼdaki ünlü katedralin adı buradan gelir: {სვეტიცხოველი}, “yaşayan direk”. Bugünkü yapı 11. yüzyıldandır. Tarihçi bunu belge değil inanç anlatısı sayar; ama bir giysinin bir kente nasıl anlam verebileceğini gösterir.
+anlat: Bir müzede eski bir elbisenin önünde (konuşma ve kişiler düşseldir, bu ders için yazıldı):
+kon: სტუმარი: ეს კაბა ვისი იყო? = Bu elbise kimindi?
+kon: მცველი: არავინ იცის. = Kimse bilmiyor.
+kon: სტუმარი: სახელო დაკემსილია. = Kolu yamalı.
+kon: მცველი: ორჯერ. ნახეთ, ორი სხვადასხვა ხელი. = İki kez. Bakın, iki ayrı el.
+kon: სტუმარი: საიდან იცით? = Nereden biliyorsunuz?
+kon: მცველი: ერთი ჩქარობდა. მეორეს უყვარდა. = Biri acele etmiş. Öteki sevmiş.
+anlat: Bekçi dikişi okur: Sahibin adı yitmiştir, ama iki kişinin eli kumaşta durur. {სამოსელი} sözcüğünün ağırlığı da buradan gelir: Giysi, onu giyenden uzun yaşayabilir.
+yanlis: {ორი სხვადასხვა ხელები}|{ორი სხვადასხვა ხელი}|sayıdan sonra tekil
+yanlis: {მეორე უყვარდა.} (öteki sevmiş)|{მეორეს უყვარდა.}|seven {-ს}
+soz: კაბა = elbise
+soz: მცველი = koruyucu, bekçi
+soz: დაკემსილი = yamalı
+soz: სხვადასხვა = ayrı ayrı, çeşitli
+soz: სვეტი = direk, sütun
+soz: ცხოველი = hayvan
+soz: ორჯერ = iki kez
+orn: ეს კაბა ძალიან გიხდება. = Bu elbise sana çok yakışıyor.
+orn: ჩვენ სხვადასხვა ქვეყნიდან ვართ. = Biz ayrı ayrı ülkelerdeniz.
+orn: ბაბუას ცხოველები უყვარს. = Dedem hayvanları sever.
+[dene]
+sec|{სვეტიცხოველი} ne demektir?|yaşayan direk|beyaz kilise;ilk giysi;büyük kapı|{სვეტი} + {ცხოველი}
+sec|Bekçi iki eli nereden ayırır?|dikişten|renkten;kokudan;etiketten|yama
+[test]
+sirala|“Dedem hayvanları sever.”|{ბაბუას ცხოველები უყვარს.}|{ბაბუა}|seven {-ს}
+esle|Söylenceyi eşleştir.|{ელიოზი}=getiren;{სიდონია}=gömülen;ağaç=büyüyen;{სვეტი}=taşıyan||Giysinin yolu
+sec|{ეს ___ ვისია?} (elbise)|{კაბა}|{კაბას};{კაბამ};{კაბით}|yalın
+
+@ 7|Konuşma|Yalnız yukarı çıkan merdiven
+anlat: Radyoda alegori saati. Tek cümle, üç dinleyici: “Evde merdiven yalnız yukarı çıkıyordu.” Kim ne görüyor? (Konuşma bu ders için yazıldı.)
+kon: წამყვანი: სახლში კიბე მხოლოდ ზემოთ ადიოდა. რა არის კიბე? = Evde merdiven yalnız yukarı çıkıyordu. Merdiven nedir?
+kon: ინჟინერი: შეცდომა პროექტში. = Projede bir yanlış.
+kon: წამყვანი: ეს პასუხი არ არის. = Bu bir yanıt değil.
+kon: ინჟინერი: არის. ხალხი ავიდა და ვერ ჩამოვიდა. ვიღაცამ ასე დახაზა. = Yanıt. İnsanlar çıktı ve inemedi. Biri böyle çizmiş.
+kon: ბებია: კიბე ასაკია. = Merdiven yaştır.
+kon: წამყვანი: და ზემოთ რა არის? = Peki yukarıda ne var?
+kon: ბებია: კარგი ხედი. და მუხლები მტკივა. = Güzel bir manzara. Dizlerim de ağrıyor.
+kon: ბავშვი: მე მოაჯირით ჩამოვსრიალდები! = Ben tırabzandan kayarım!
+kon: წამყვანი: ... პროექტში მოაჯირი იყო? = ... Projede tırabzan var mıydı?
+kon: ინჟინერი: მოაჯირი არავის აუკრძალავს. = Tırabzanı kimse yasaklamamış.
+soz: ზემოთ = yukarıda, yukarı
+soz: პროექტი = proje
+soz: ინჟინერი = mühendis
+soz: დახაზა = (çizgiyle) çizdi
+soz: ასაკი = yaş
+soz: მოაჯირი = tırabzan, korkuluk
+soz: მტკივა = ağrıyor (bende)
+soz: ჩამოვსრიალდები = kayarak ineceğim
+tablo: Üç yorum, üç soru|Kim?;Sorduğu|mühendis;kim çizdi?|nine;ne kazandım?|çocuk;başka nasıl inilir?
+tablo: Yorumdan önce|Soru;Baktığı yer|{რა წერია?};metin|{რა აკლია?};boşluk|{ვინ გადაწყვიტა?};güç
+anlat: Mühendisin yanıtı kuru görünür, ama alegorinin siyasal katını o açar: Merdiveni biri çizmiştir. Nine onu kişisel, çocuk ise neşeli okur. Üçü de metne dayanır; tırabzan ise metnin susmadığı değil, unuttuğu yerdir.
+yanlis: {მუხლები მტკივიან.}|{მუხლები მტკივა.}|cansız çoğul + tekil fiil
+yanlis: {ზემოთზე ავიდა.}|{ზემოთ ავიდა.}|{ზემოთ} ek almaz
+orn: ზემოთ ვინ ცხოვრობს? = Yukarıda kim oturuyor?
+orn: დღეს თავი მტკივა. = Bugün başım ağrıyor.
+orn: სახლის გეგმა თვითონ დახაზა. = Evin planını kendisi çizdi.
+anlat: Konuşma görevi: Tek cümlelik bir alegori uydur ({ქალაქში ყველა საათი ...} gibi). Üç ayrı kişinin sesiyle üçer cümlelik yorum yap: biri teknik, biri yaşlı, biri çocuk. Her yorumda metinden bir sözcük yinele. Sonunda kendi yorumunu {მე ასე მესმის} ile söyle.
+[dene]
+sec|Nineye göre merdiven nedir?|{ასაკი}|{პროექტი};{მოაჯირი};{შეცდომა}|yaş
+sec|Çocuk inmek için ne kullanır?|tırabzanı|asansörü;ipi;pencereyi|{მოაჯირით}
+yaz|“Yaş” sözcüğünü Gürcüce yaz.|{ასაკი}||{ასაკ-ი}
+sirala|“Yukarıda kim oturuyor?”|{ზემოთ ვინ ცხოვრობს?}|{ვის}|özne: {ვინ}
+dinle|{დღეს თავი მტკივა.}|Bugün başım ağrıyor.|Bugün başkan gelecek.;Başım artık ağrımıyor.;Dizim ağrıyor.|{თავი}
+[test]
+esle|Kişiyi yorumuyla eşleştir.|{ინჟინერი}=yanlış çizim;{ბებია}=yaş;{ბავშვი}=kaymak;{წამყვანი}=soru||Merdiven
+sec|Mühendisin yorumu hangi soruyu açar?|Kararı kim verdi?|Kaç basamak var?;Ev ne renk?;Saat kaç?|güç
+sirala|“Evin planını kendisi çizdi.”|{სახლის გეგმა თვითონ დახაზა.}|{გეგმას}|geçmişte nesne yalın
+yaz|“Yukarı” sözcüğünü Gürcüce yaz.|{ზემოთ}||{ზემო-თ}
+sec|{ფეხები ___.} (ağrıyor)|{მტკივა}|{მტკივიან};{სტკივათ};{ტკივილი}|tekil fiil
+dinle|{ხალხი ავიდა და ვერ ჩამოვიდა.}|İnsanlar çıktı ve inemedi.|İnsanlar indi ve çıkmadı.;Halk toplandı ve gitti.;Kimse yukarı çıkmadı.|{ვერ}
+sec|“Tırabzanı kimse yasaklamamış” sözü neyi sezdirir?|Boşlukta bir özgürlük olduğunu|Projenin yandığını;Mühendisin kızdığını;Tırabzanın kırıldığını|umut
+sec|{მე ასე მესმის} hangi tutumu gösterir?|kendi yorumunu dayatmamak|kesin hüküm vermek;metni yadsımak;alay etmek|ölçülü
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özetten üç söz seç ve onları tek bir eğretilemenin içinde kullan (hastalık, gemi ya da bahçe).
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Neyin var?;{რა გჭირს?}|Alıştım;{მივეჩვიე}|Kaybolduk;{დავიკარგეთ}|Yanında mı?;{თან გაქვს?}|Bana da öğret;{მეც მასწავლე}|Sana yakışıyor;{გიხდება}|Başım ağrıyor;{თავი მტკივა}
+anlat: Çeviri tuzağı: Terzinin en çok duyduğu fiil “giymek”tir ve Gürcücede vücudun yerine göre değişir. Elbiseyi, ayakkabıyı {ჩაცმა} (içine girerek). Şapkayı {დახურვა} (üstüne kapatarak). Gözlüğü, saati {გაკეთება}. Atkıyı {მოხვევა} (dolayarak).
+yanlis: “Şapkanı giy.” = {ქუდი ჩაიცვი.}|“Şapkanı giy.” = {ქუდი დაიხურე.}|şapka: {დახურვა}
+orn: თბილად ჩაიცვი, ცივა. = Kalın giyin, hava soğuk.
+orn: ქუდი დაიხურე, მზეა. = Şapkanı giy, güneş var.
+orn: შარფი მოიხვია და გავიდა. = Atkısını sardı ve çıktı.
+soz: ჩაიცვი = giyin, giy
+soz: დაიხურე = (şapka) giy
+soz: გაიკეთე = (gözlük, saat) tak
+soz: მოიხვია = (atkı) sardı, doladı
+oku: ხუთი წუთი = Beş dakika
+oku: ჩვენი ქალაქის საათი ხუთი წუთით ჩამორჩებოდა, და ეს ყველამ იცოდა. = Kentimizin saati beş dakika geri kalırdı ve bunu herkes bilirdi.
+oku: სტუმრები იცინოდნენ. ჩვენ კი მატარებელზე არასოდეს ვაგვიანებდით: ხუთ წუთს თვითონ ვუმატებდით. = Konuklar gülerdi. Bizse trene hiç geç kalmazdık: Beş dakikayı kendimiz eklerdik.
+oku: ახალმა მერმა საათი გაასწორა. = Yeni belediye başkanı saati düzeltti.
+oku: მეორე დილით მთელი ქალაქი სადგურში ხუთი წუთით ადრე მივიდა. = Ertesi sabah bütün kent istasyona beş dakika erken vardı.
+oku: საქმე არავის ჰქონდა. ხალხმა ერთმანეთს შეხედა და ლაპარაკი დაიწყო. = Kimsenin işi yoktu. İnsanlar birbirine baktı ve konuşmaya başladı.
+oku: ერთი თვის შემდეგ სადგურში ჩაი გაჩნდა, მერე სკამები, მერე სიმღერა. = Bir ay sonra istasyonda çay belirdi, sonra sandalyeler, sonra şarkı.
+oku: მერმა ეს გაიგო და ბრძანა: „საათი კიდევ ხუთი წუთით წინ დააყენეთ.“ = Başkan bunu duydu ve buyurdu: “Saati beş dakika daha ileri alın.”
+soz: ჩამორჩებოდა = geri kalıyordu
+soz: ვუმატებდით = ekliyorduk
+soz: მატარებელი = tren
+soz: ადრე = erken; eskiden
+soz: გაჩნდა = belirdi, ortaya çıktı
+soz: ბრძანა = buyurdu
+soz: სადგური = istasyon
+soz: დააყენეთ = ayarlayın, koyun
+anlat: Yanlış saat kenti birleştiren gizli bir bilgidir; düzeltme onu bozacak sanılır, tersine boş beş dakika doğar. Alegoriyi sen çöz: Saat nedir? Yönetim mi, alışkanlık mı, ortak bir sır mı? Metindeki kanıtını göster ve “olabilir” de.
+anlat: Yazma görevi: Herkesin bildiği küçük bir kusuru olan bir kent, okul ya da köprü üzerine on–on iki Gürcüce cümlelik bir alegori yaz. Biri kusuru düzeltsin, beklenmedik bir şey doğsun. Hiçbir simgeyi açıklama. “Giymek”in en az iki Gürcüce karşılığı bir yerde geçsin.
+[dene]
+sec|Halk neden erken geldi?|Beş dakikayı eklemeyi sürdürdü.|Tren erken kalktı.;Başkan çağırdı.;Saat bozuldu.|alışkanlık
+sec|“Şapkanı giy.”|{ქუდი დაიხურე.}|{ქუდი ჩაიცვი.};{ქუდი მოიხვიე.};{ქუდი შეკერე.}|üstüne kapat
+sirala|“Kalın giyin, hava soğuk.”|{თბილად ჩაიცვი, ცივა.}|{დაიხურე}|giysi: {ჩაცმა}
+yaz|“Tren” sözcüğünü Gürcüce yaz.|{მატარებელი}||{მ-ატარებ-ელი}
+dinle|{სათვალე გაიკეთე და წაიკითხე.}|Gözlüğünü tak ve oku.|Gözlüğünü çıkar ve dinle.;Gözlüğün nerede?;Gözlüksüz okuyamıyorum.|{გაიკეთე}
+[test]
+esle|“Giymek”i eşleştir.|elbise={ჩაცმა};şapka={დახურვა};saat={გაკეთება};atkı={მოხვევა}||Dört giyiş
+sec|İstasyonda ilk ne belirdi?|çay|şarkı;sandalyeler;bir saat|{ჩაი გაჩნდა}
+sirala|“Trene hiç geç kalmazdık.”|{მატარებელზე არასოდეს ვაგვიანებდით.}|{ოდესმე}|olumsuz: {არასოდეს}
+dinle|{საათი ხუთი წუთით ჩამორჩება.}|Saat beş dakika geri.|Saat beş dakika ileri.;Saat beşte gel.;Beş dakika bekle.|{ჩამორჩება}
+sec|Başkanın son buyruğu neyi gösterir?|Boş zamanın değerini anladığını|Saatten anlamadığını;Halka kızdığını;Trenleri durdurduğunu|{კიდევ ხუთი წუთით}
+yaz|“İstasyon” sözcüğünü Gürcüce yaz.|{სადგური}||{სა-დგ-ური}
+sec|{შარფი ___!} (sar)|{მოიხვიე}|{დაიხურე};{ჩაიცვი};{გაიხადე}|dolayarak
+sec|Bu alegori için en ölçülü cümle|“Saat ortak bir sır olabilir.”|“Saat başkandır.”;“Saatin anlamı yoktur.”;“Saat kesinlikle zamandır.”|“olabilir”
+
+@@
+sec|{შენ რა ___?} (neyin var?)|{გჭირს}|{მჭირს};{გყავს};{სჭირს}|sen
+esle|Sözcüğü anlamıyla eşleştir.|{წამალი}=ilaç;{კვანძი}=düğüm;{სვეტი}=direk;{მოაჯირი}=tırabzan||Yeni sözler
+sirala|“Aslında o çok iyi yürekli.”|{სინამდვილეში ის ძალიან კეთილია.}|{კეთილმა}|özne yalın
+dinle|{ქართული მასწავლე!}|Bana Gürcüce öğret!|Gürcüce biliyor musun?;Gürcüce öğreniyorum.;Gürcüce kolaydır.|{მასწავლე}
+sec|Söylencede “yaşayan direk” hangi kentin katedraline ad verir?|{მცხეთა}|{ბათუმი};{ქუთაისი};{თელავი}|{სვეტიცხოველი}

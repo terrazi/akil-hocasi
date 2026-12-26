@@ -1,0 +1,292 @@
+@ 1
+tablo: Empty subjects|Cümle;Boş özne|{No one came.};kimse|{Nothing moved.};hiçbir şey|{Not a sound was heard.};tek ses bile
+tablo: An empty platform, a late friend|Cümle;Durum|{No one came.};peron boş|{She didn't come.};beklenen biri var
+anlat: Sessizlik kimi zaman bir sesin kesilmesiyle duyulur. Gece, bir çadır, iki kamp arkadaşı:
+kon: Ada: Did you hear that? = Duydun mu?
+kon: Finn: What? = Neyi?
+kon: Ada: Nothing. The crickets have stopped. = Hiçbir şeyi. Cırcır böcekleri sustu.
+kon: Finn: So what did you hear? = Peki ne duydun?
+kon: Ada: I heard them not singing. = Ötmediklerini duydum.
+kon: Finn: ... Something's out there. = ... Dışarıda bir şey var.
+kon: Ada: It's a hedgehog. = Bir kirpi.
+kon: Finn: It's wearing your sock. = Çorabını giymiş.
+anlat: {I heard them not singing}: Olmayan bir şeyi duymak dilbilgisi bakımından kusursuzdur! Duyu fiili + kişi + {-ing}, araya da {not}. Ürperten sessizlik, sonunda çoraplı bir kirpiyle dağılır.
+yanlis: {Nobody didn't come.}|{Nobody came.}|tek olumsuz
+yanlis: {The crickets have stopped to sing.} (ötmeyi kestiler)|{The crickets have stopped singing.}|bırakmak: {stop} + {-ing}
+soz: cricket = cırcır böceği; kriket (oyun)
+soz: hedgehog = kirpi|foto/1f994
+soz: out there = dışarıda, orada
+soz: sock = çorap|foto/1f9e6
+soz: not a sound = tek ses bile yok
+soz: move = kımıldamak; taşınmak
+soz: tent = çadır
+orn: Not a sound was heard in the house. = Evde tek ses duyulmadı.
+orn: I heard someone singing. = Birinin şarkı söylediğini duydum.
+orn: Nothing moved in the garden. = Bahçede hiçbir şey kımıldamadı.
+[dene]
+sec|Ada neyi duyar?|böceklerin susmasını|bir çığlığı;kirpinin sesini;rüzgârı|{not singing}
+sec|{It has stopped ___.} (yağmur dindi)|{raining}|{to rain};{rain};{rained}|{stop} + {-ing}
+[test]
+sirala|“Birinin şarkı söylediğini duydum.”|{I heard someone singing.}|{to}|{hear} + kişi + {-ing}
+esle|Boş özneyi eşleştir.|{no one}=kimse;{nothing}=hiçbir şey;{nowhere}=hiçbir yer;{never}=hiçbir zaman||Olmayanı söylemek
+dinle|{Nothing moved in the garden.}|Bahçede hiçbir şey kımıldamadı.|Bahçeye kimse girmedi.;Bahçede bir şey var.;Bahçe çok sessizdi.|{nothing}
+
+@ 2
+tablo: Say less|Fazla;Yeter|{It was a terrible, tragic day.};{It was the third of July.}|{He was heartbroken.};{He washed both cups.}|{They were doomed.};{They bought return tickets.}
+tablo: What the reader knows|Ayrıntı;Okurun bildiği|{return tickets};dönmeyecekler|{the hay was in};yaz bitiyor|{new boots};savaş başladı
+anlat: Bir fotoğrafçının defteri. Yılı yazılmamış, ama okur cuma günü onu bulur (bu ders için yazıldı):
+oku: The photographer's book for that week is still in the family. = Fotoğrafçının o haftaki defteri hâlâ ailede.
+oku: Monday: a wedding. Tuesday: a baby, twice, because it cried. = Pazartesi: bir düğün. Salı: bir bebek, iki kez, çünkü ağlamış.
+oku: Wednesday: the cricket team, eleven men and a dog. = Çarşamba: kriket takımı, on bir adam ve bir köpek.
+oku: Thursday: nothing. It was too hot. = Perşembe: hiçbir şey. Hava fazla sıcakmış.
+oku: Friday: the cricket team again, one at a time, in new boots. = Cuma: yine kriket takımı, teker teker, yeni postallarla.
+oku: The dog came too. He is in all eleven pictures. = Köpek de gelmiş. On bir fotoğrafın hepsinde var.
+anlat: “Savaş” sözcüğü yoktur. {one at a time} ve {new boots} yeter: Takım artık tek tek insanlardır, her aile kendi fotoğrafını ister. Köpeğin on bir fotoğrafta oluşu, defterin tek süsü ve tek ağıtıdır.
+yanlis: {one at time}|{one at a time}|kalıpta {a} var
+yanlis: {It was too much hot.}|{It was too hot.}|{too} + sıfat
+soz: one at a time = teker teker
+soz: boots = bot, postal|foto/1f97e
+soz: team = takım
+soz: return ticket = gidiş dönüş bileti
+soz: heartbroken = yüreği kırık
+soz: wedding = düğün
+soz: too hot = fazla sıcak
+orn: Come in one at a time, please. = Lütfen teker teker girin.
+orn: A return ticket to Oxford, please. = Oxfordʼa gidiş dönüş bir bilet lütfen.
+orn: It's too hot to sleep. = Uyunamayacak kadar sıcak.
+[dene]
+sec|Cuma günkü fotoğraflar neden tek tek çekilmiştir?|Adamlar askere gitmektedir.|Takım dağılmıştır, küsmüşlerdir.;Köpek kaçmıştır.;Makine bozulmuştur.|{new boots}
+sec|{They bought return tickets.} neden acıdır?|Okur dönmeyeceklerini bilir.|Biletler pahalıdır.;Tren kaçmıştır.;Bilet yanlıştır.|tarihsel ironi
+[test]
+sirala|“Lütfen teker teker girin.”|{Please come in one at a time.}|{once}|{one at a time}
+esle|Fazlayı yeterliyle eşleştir.|{heartbroken}={washed both cups};{doomed}={bought return tickets};{tragic day}={the third of July};{very hot}={the dog slept}||Az söyle
+sec|{It's ___ to walk.}|{too far}|{too much far};{too many far};{far too much of}|{too} + sıfat
+
+@ 3
+tablo: Four ways to stop|Fiil;Kim?|{pause};konuşmacı|{halt};asker, tren|{stall};motor|{linger};gitmek istemeyen konuk
+tablo: Summer sounds|Fiil;Çıkaran|{hum};arı|{hiss};buhar|{rustle};yaprak|{chirp};kuş
+anlat: Kırın ortasında duran bir tren daha. Bu kez nedeni belli:
+kon: Passenger: Why have we stopped? = Neden durduk?
+kon: Guard: There's a cow. = Bir inek var.
+kon: Passenger: On the line? = Hatta mı?
+kon: Guard: Beside it. The driver knows her. = Hattın yanında. Makinist onu tanıyor.
+kon: Passenger: And how long will we be? = Peki ne kadar sürecek?
+kon: Guard: Till she's finished looking. = İnek bakmayı bitirene dek.
+kon: Passenger: She isn't in any hurry. = Hiç acelesi yok.
+kon: Guard: No. It's catching. = Yok. Bulaşıcıdır.
+anlat: {How long will we be?} kalıbı “Ne kadar süreceğiz?” demektir; öyküdeki yolcuya da telefonda bu soruluyordu. {It's catching} ise genellikle hastalık içindir; burada acelesizlik bulaşır.
+yanlis: {Why we have stopped?}|{Why have we stopped?}|soruda devrik sıra
+yanlis: {I'm in hurry.}|{I'm in a hurry.}|kalıpta {a} var
+soz: cow = inek|foto/1f404
+soz: be in a hurry = acelesi olmak
+soz: catching = bulaşıcı
+soz: beside = yanında
+soz: till = … dek
+soz: chirp = cıvıldamak
+soz: how long = ne kadar (süre)
+orn: Sorry, I'm in a hurry. = Kusura bakma, acelem var.
+orn: Yawning is catching. = Esnemek bulaşıcıdır.
+orn: Come and sit beside me. = Gel, yanıma otur.
+[dene]
+sec|Tren ne zaman kalkacak?|İnek bakmayı bitirince|Sinyal yanınca;Yolcu inince;Saat beşte|{Till she's finished looking}
+sec|Motor durunca hangi fiil kullanılır?|{stall}|{linger};{chirp};{pause for breath}|istop etmek
+[test]
+sirala|“Kusura bakma, acelem var.”|{Sorry, I am in a hurry.}|{the}|{in a hurry}
+esle|Sesi çıkaranla eşleştir.|{hum}=arı;{hiss}=buhar;{rustle}=yaprak;{chirp}=kuş||Yazın sesleri
+dinle|{Come and sit beside me.}|Gel, yanıma otur.|Karşıma otur.;Yanımdan kalk.;Yanında kim oturuyor?|{beside}
+
+@ 4
+tablo: Bethan's minute|Parça;İşi|{A lift, in Cardiff.};yer|{There were two of us.};sayı|{a cake in a box};nesne|{the lemon};koku
+tablo: Counting people|Kalıp;Türkçe|{There were two of us.};iki kişiydik|{There are five of them.};beş kişiler|{Neither of us spoke.};ikimiz de konuşmadık
+anlat: Bir hafta sonra programa bir mektup geldi (bu ders için yazıldı):
+oku: Dear programme, I was the man with the cake. = Sayın program, pastalı adam bendim.
+oku: It was for my sister, who was not at home. I had pressed the wrong button. = Pasta kız kardeşim içindi; evde yokmuş. Yanlış düğmeye basmıştım.
+oku: I noticed that she did not press anything either. = Onun da hiçbir şeye basmadığını fark ettim.
+oku: I have used the stairs ever since, in case it does not stop there again. = O günden beri merdiveni kullanıyorum, bir daha orada durmaz diye.
+oku: If she is listening: it was lemon and honey. = Dinliyorsa: limonlu ballıydı.
+oku: The programme read it out, and added nothing. = Program mektubu yayında okudu ve hiçbir şey eklemedi.
+anlat: Adam da kuralı tutar: Neden önemli olduğunu söylemez. {ever since} ve {in case} iki küçük sözcük öbeği bütün duyguyu taşır. Kaçınmak da bir anı saklama biçimidir.
+yanlis: {She didn't press anything too.}|{She didn't press anything either.}|olumsuzda “de”: {either}
+yanlis: {We were two in the lift.}|{There were two of us in the lift.}|kişi sayısı
+soz: button = düğme
+soz: ever since = o günden beri
+soz: either = (olumsuzda) de, da
+soz: read out = yüksek sesle okumak
+soz: honey = bal|foto/1f36f
+soz: in case = … diye, olur da
+soz: programme = program
+orn: I don't like it either. = Ben de sevmem.
+orn: There were six of us at dinner. = Yemekte altı kişiydik.
+orn: Could you read it out, please? = Yüksek sesle okur musun lütfen?
+[dene]
+sec|Adam neden merdiveni kullanıyor?|O anın yinelenmemesinden çekinir.|Asansör bozuktur.;Spor yapar.;Kız kardeşi istemiştir.|{in case it does not stop}
+sec|{I can't swim, and my brother can't ___.}|{either}|{too};{also};{neither}|olumsuzda
+[test]
+sirala|“Yemekte altı kişiydik.”|{There were six of us at dinner.}|{we}|{There were ... of us}
+esle|Parçayı işiyle eşleştir.|{in Cardiff}=yer;{two of us}=sayı;{a cake}=nesne;{lemon}=koku||Bir dakika
+sec|{We met in 1990 and have been friends ___.}|{ever since}|{ever after that when};{since ever};{for since}|o günden beri
+
+@ 5
+tablo: Two records of one stop|Yolcu;Defter|{I know it was four minutes.};{4 min.}|{The driver had got down.};{Reason for stop: none given.}|{the seventh name};{Driver's name: Lamb.}
+tablo: What was there, what is there|Eskiden;Şimdi|{platform};söğüt|{wall};yeşermiş levha|{eleven people};on bir ad
+anlat: Bir yıl sonra, haziranın aynı haftası. Yolcu bu kez istasyonda bekliyor (konuşma bu ders için yazıldı):
+kon: Passenger: Are you Mr Lamb? = Siz Bay Lamb misiniz?
+kon: Driver: Who's asking? = Kim soruyor?
+kon: Passenger: Somebody who was on the train. = O trende olan biri.
+kon: Driver: Then you've made your complaint. = Öyleyse yakınmanızı yapmışsınızdır.
+kon: Passenger: It wasn't a complaint. I've brought some polish. For the plate. = Yakınma değildi. Biraz cila getirdim. Levha için.
+kon: Driver: ... It'll be green again by Christmas. = ... Noele kalmaz, yine yeşerir.
+kon: Passenger: Then we'll need two tins. = O zaman iki kutu gerekecek.
+anlat: Yolcu soru sormaz, soyadının sırrını bildiğini de söylemez; elindeki kutuyu gösterir. {we'll need} içindeki {we}, on dokuz yıllık tek kişilik duruşu iki kişilik yapar.
+yanlis: {I'd like to make complaint.}|{I'd like to make a complaint.}|sayılır: {a}
+yanlis: {It will be green again until Christmas.} (o tarihe varmadan)|{It will be green again by Christmas.}|en geç: {by}
+soz: complaint = yakınma, şikâyet
+soz: polish = cila; parlatmak
+soz: tin = teneke kutu
+soz: Christmas = Noel
+soz: Who's asking? = Kim soruyor?
+soz: need = gereksinmek, gerekmek
+soz: brought = getirdi (bring)
+orn: I'd like to make a complaint. = Bir şikâyette bulunmak istiyorum.
+orn: I've brought you some flowers. = Sana çiçek getirdim.
+orn: We'll need two tins of paint. = İki kutu boya gerekecek.
+[dene]
+sec|Yolcu ne getirmiştir?|levhayı parlatmak için cila|çiçek;fotoğraf;bir şikâyet mektubu|{polish}
+sec|{I'll be back ___ six.} (en geç altıda)|{by}|{until};{since};{till after}|en geç
+[test]
+sirala|“Sana çiçek getirdim.”|{I have brought you some flowers.}|{took}|{bring} – {brought}
+esle|Yolcunun sözünü defterle eşleştir.|{four minutes}={4 min.};{the driver got down}={none given};{the seventh name}={Lamb};{no danger}={Signal: green}||İki kayıt
+sec|{we'll need two tins} sözündeki {we} neyi değiştirir?|Tek kişilik anmayı ortak yapar.|Treni durdurur.;Levhayı değiştirir.;Şikâyeti kabul eder.|birlikte
+
+@ 6
+tablo: What the hall heard|Bölüm;Duyulan|birinci;dışarıdaki rüzgâr|ikinci;damdaki yağmur|üçüncü;konuşan, kalkıp giden insanlar
+tablo: Words for a concert|Söz;Türkçe|{audience};dinleyiciler|{movement};bölüm|{lid};kapak|{score};nota kâğıdı
+kultur: “Hiçbir şey olmayan” metnin müzikte de bir kardeşi var. 29 Ağustos 1952 akşamı, New York eyaletinde, Woodstock yakınında ormanın içindeki ahşap bir salonda piyanist David Tudor piyanonun başına oturdu, kapağı kapattı ve tek nota çalmadı. Dört dakika otuz üç saniye sonra ayağa kalktı. John Cageʼin yapıtının adı da bu süredir. Salon sessiz miydi? Bestecinin anlattığına göre birinci bölümde rüzgâr, ikincide damı döven damlalar, üçüncüde konuşan ve çıkıp giden insanlar duyuluyordu. Kimi kızdı, kimi güldü. Sav, bu ünitenin de savıdır: Mutlak sessizlik yoktur; yalnız dinlemediğimiz sesler vardır.
+anlat: Aynı akşam eve dönen bir çift (konuşma ve kişiler düşseldir, bu ders için yazıldı):
+kon: Husband: He didn't play a single note. = Tek nota çalmadı.
+kon: Wife: I know. I heard all of it. = Biliyorum. Hepsini duydum.
+kon: Husband: All of what? = Neyin hepsini?
+kon: Wife: Your watch. The rain. A man behind us, deciding to leave. = Saatini. Yağmuru. Arkamızda, gitmeye karar veren bir adamı.
+kon: Husband: I paid for a piano. = Ben piyano için para verdim.
+kon: Wife: You got a roof. = Bir çatı aldın.
+kon: Husband: ... Listen. = ... Dinle.
+kon: Wife: What? = Neyi?
+kon: Husband: It's still going on. = Hâlâ sürüyor.
+anlat: Kocanın {It's still going on} cümlesi yapıtı kabul edişidir. {deciding to leave} ise bir sesin değil, bir düşüncenin duyulmasıdır: Dikkat yükselince niyet bile gürültü yapar.
+yanlis: {I paid a piano.}|{I paid for a piano.}|… için ödemek: {for}
+yanlis: {He didn't play any single note.}|{He didn't play a single note.}|tek bir: {a single}
+soz: go on = sürmek, devam etmek
+soz: pay for = … için ödemek
+soz: roof = çatı, dam
+soz: lid = kapak
+soz: decide = karar vermek
+soz: behind = arkasında
+soz: note = nota; not
+orn: Who paid for dinner? = Yemeği kim ödedi?
+orn: The meeting is still going on. = Toplantı hâlâ sürüyor.
+orn: She sat behind us. = Arkamızda oturuyordu.
+[dene]
+sec|Piyanist o akşam ne yaptı?|Hiç çalmadan oturdu.|Kısa bir şarkı çaldı.;Piyanoyu onardı.;Hiç gelmedi.|1952
+sec|{Who paid ___ the tickets?}|{for}|{to};{of};{at}|… için ödemek
+[test]
+sirala|“Toplantı hâlâ sürüyor.”|{The meeting is still going on.}|{goes}|{go on}
+esle|Bölümü duyulanla eşleştir.|birinci=rüzgâr;ikinci=yağmur;üçüncü=insanlar;piyanist=hiçbir nota||Dört dakika otuz üç saniye
+sec|Yapıtın savı hangisidir?|Mutlak sessizlik yoktur.|Müzik gereksizdir.;Piyano pahalıdır.;Yağmur müziği bozar.|dinlemek
+
+@ 7|Konuşma|The quiet carriage
+anlat: İngiliz trenlerinde sessiz vagon olur: telefon ve yüksek ses yoktur. Bir adam alçak sesle telefon konuşmasını bitiriyor (bu ders için yazıldı):
+kon: Woman: Excuse me. This is the quiet carriage. = Affedersiniz. Burası sessiz vagon.
+kon: Man: I was whispering. = Fısıldıyordum.
+kon: Woman: I heard every word. How is your aunt? = Her sözcüğü duydum. Teyzeniz nasıl?
+kon: Man: Better, thank you. She's out of hospital on Friday. = Daha iyi, teşekkürler. Cuma hastaneden çıkıyor.
+kon: Boy: She should eat more soup. = Daha çok çorba içmeli.
+kon: Man: Does everybody know? = Herkes biliyor mu?
+kon: Boy: Only this half. The other half wants to. = Yalnız bu yarı. Öteki yarı da bilmek istiyor.
+kon: Woman: Shh. = Şşt.
+kon: Man: Sorry. I'll go and stand by the door. = Özür dilerim. Gidip kapının yanında durayım.
+kon: Woman: Then how will we hear about Friday? = O zaman cumayı nasıl öğreneceğiz?
+soz: carriage = vagon
+soz: whisper = fısıldamak
+soz: every word = her sözcük
+soz: aunt = teyze, hala
+soz: hospital = hastane
+soz: stand by = yanında durmak
+soz: hear about = … haberini almak
+soz: speak up = daha yüksek sesle konuşmak
+tablo: Asking for quiet|Söz;Tonu|{Would you mind speaking more quietly?};çok kibar|{This is the quiet carriage.};dolaylı|{Shh.};en kısa
+tablo: From loud to low|Fiil;Türkçe|{shout};bağırmak|{speak};konuşmak|{murmur};mırıldanmak|{whisper};fısıldamak
+anlat: Kadının ilk cümlesi bir uyarı gibidir, ikincisi ise bir kapı: Kural bozulmuş, ama hikâye başlamıştır. Sessizlik burada bir yasak değil, birlikte dinleme biçimine dönüşür. Kibar uyarı çoğu kez “sen” demeden yeri tanımlar.
+yanlis: {Would you mind to speak quietly?}|{Would you mind speaking quietly?}|{mind} + {-ing}
+yanlis: {She's out from hospital.}|{She's out of hospital.}|çıkmış: {out of}
+orn: Would you mind closing the window? = Pencereyi kapatır mısınız?
+orn: Speak up, I can't hear you. = Yüksek sesle konuş, seni duyamıyorum.
+orn: I'll go and see. = Gidip bakayım.
+anlat: Konuşma görevi: Bir kuralın uygulanacağı bir yer seç (kütüphane, asansör, bekleme salonu). İki dakikalık bir konuşma oyna: Birisi uyarsın, öteki özür dilesin, sonunda kuralı koyan kişi kuralı esnetsin. En az bir {Would you mind ...?} ve bir dolaylı uyarı kullan.
+[dene]
+sec|Kadın sonunda ne ister?|haberi duymayı sürdürmek|adamın inmesini;sessizliği;çorba tarifini|{hear about Friday}
+sec|En kibar rica hangisidir?|{Would you mind speaking more quietly?}|{Shh.};{Be quiet!};{This is the quiet carriage!}|{Would you mind}
+yaz|“Fısıldamak” sözcüğünü İngilizce yaz.|{whisper}||{whisp-er}
+sirala|“Pencereyi kapatır mısınız?”|{Would you mind closing the window?}|{close}|{mind} + {-ing}
+dinle|{Speak up, I can't hear you.}|Yüksek sesle konuş, seni duyamıyorum.|Sus, bir şey duydum.;Fısılda, herkes duyuyor.;Kulağın ağrıyor mu?|{speak up}
+[test]
+esle|Fiili eşleştir.|{shout}=bağırmak;{speak}=konuşmak;{murmur}=mırıldanmak;{whisper}=fısıldamak||Yüksekten alçağa
+sec|{She'll be ___ hospital tomorrow.} (çıkacak)|{out of}|{out from};{off of the};{away}|{out of}
+sirala|“Her sözcüğü duydum.”|{I heard every word.}|{words}|{every} + tekil
+yaz|“Hastane” sözcüğünü İngilizce yaz.|{hospital}||{hospit-al}
+sec|“Burası sessiz vagon” neden dolaylı bir uyarıdır?|Kişiyi değil, yeri anlatır.|Bağırarak söylenir.;Soru biçimindedir.;Yanlış bilgidir.|“sen” yok
+dinle|{I'll go and see.}|Gidip bakayım.|Gelip görsün.;Gittim ve gördüm.;Bakmadan gitme.|{go and}
+sec|{Would you mind ___ here?}|{waiting}|{to wait};{wait};{waited}|{mind} + {-ing}
+sec|Çocuğun “öteki yarı da istiyor” sözü neyi gösterir?|Herkesin dinlediğini|Herkesin kızdığını;Vagonun boş olduğunu;Trenin durduğunu|merak
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özetteki sözlerin her birinden sonra iki saniye sus. Hangi söz sessizliği sever?
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Tek ses duyulmadı;{Not a sound was heard}|Teker teker;{one at a time}|Acelem var;{I'm in a hurry}|Ben de sevmem;{I don't like it either}|O günden beri;{ever since}|Hâlâ sürüyor;{It's still going on}|Kapatır mısınız?;{Would you mind closing it?}
+anlat: Çeviri tuzağı: Duran trenin ünitesinde “durmak” da durup bakmayı ister. Hareketi biten tren {stop}. Kapıda ayakta duran adam {stand}. Sakin durmak, olduğun gibi kalmak {stay}. Kımıldamadan durmak {keep still}: ünitenin sessiz sözcüğü {still} burada da çıkar.
+yanlis: “Kapıda bir adam duruyor.” = {A man is stopping at the door.}|“Kapıda bir adam duruyor.” = {A man is standing at the door.}|ayakta: {stand}
+orn: The express doesn't stop here. = Hızlı tren burada durmuyor.
+orn: Somebody is standing at the door. = Kapıda biri duruyor.
+orn: Keep still, there's a bee on your hat. = Kımıldama, şapkanda bir arı var.
+soz: stop = durmak; durak
+soz: stand = ayakta durmak
+soz: stay = kalmak, … durmak
+soz: keep still = kımıldamadan durmak
+oku: The Bench = Bank
+oku: They closed the line in 1966, and took away the rails, the lamps and the clock. = 1966ʼda hattı kapattılar; rayları, lambaları ve saati söküp götürdüler.
+oku: They forgot the bench. = Bankı unuttular.
+oku: Every evening at ten past six my grandfather sat on it, facing the field. = Dedem her akşam altıyı on geçe üstüne otururdu, tarlaya dönük.
+oku: "What are you waiting for?" I asked him, when I was seven. = “Neyi bekliyorsun?” diye sordum, yedi yaşımdayken.
+oku: "Nothing," he said. "I'm giving it somewhere to stop." = “Hiçbir şeyi,” dedi. “Ona duracak bir yer veriyorum.”
+oku: I am sixty now, and I sit there some evenings, at ten past six. = Şimdi altmış yaşındayım ve kimi akşamlar altıyı on geçe orada oturuyorum.
+oku: It has never been late. = Hiç gecikmedi.
+soz: bench = bank, sıra
+soz: rail = ray; tırabzan
+soz: take away = alıp götürmek
+soz: ten past six = altıyı on geçe
+soz: somewhere to stop = duracak bir yer
+soz: grandfather = büyükbaba, dede
+soz: wait for = beklemek
+soz: late = geç, gecikmiş
+anlat: {it} neyin yerini tutar? Tren, hiçlik, akşam ya da dedenin kendisi olabilir; İngilizce tek harfli bir gölge bırakır, Türkçe “ona” demek zorundadır. Son cümle bir istasyon anonsunun dilini alır ve onu bir sevgi sözüne çevirir.
+anlat: Yazma görevi: Artık çalışmayan bir şeyin (durak, telefon kulübesi, saat, sinema) yanında her gün aynı saatte duran biri üzerine on–on iki İngilizce cümle yaz. Nedenini bir çocuk sorsun; yanıt “hiç” ile başlasın. “Durmak”ın en az iki İngilizce karşılığını kullan.
+[dene]
+sec|Dede neden bankta oturur?|“Ona” duracak bir yer vermek için|Dinlenmek için;Trene binmek için;Satmak için|{somewhere to stop}
+sec|“Kapıda biri duruyor.”|{Somebody is standing at the door.}|{Somebody is stopping the door.};{Somebody keeps still the door.};{Somebody stays door.}|ayakta
+sirala|“Hızlı tren burada durmuyor.”|{The express does not stop here.}|{stand}|{stop}
+yaz|“Durmak” (tren) fiilini İngilizce yaz.|{stop}||dört harf
+dinle|{What are you waiting for?}|Neyi bekliyorsun?|Kimi arıyorsun?;Neden geç kaldın?;Nereye gidiyorsun?|{waiting for}
+[test]
+esle|“Durmak”ı eşleştir.|tren={stop};kapıda ayakta={stand};sakin={stay};kımıldamadan={keep still}||Dört duruş
+sec|Hattı kapatanlar neyi unuttu?|bankı|saati;lambaları;rayları|{the bench}
+sirala|“Kımıldama, şapkanda bir arı var.”|{Keep still, there is a bee on your hat.}|{stop}|{keep still}
+dinle|{It has never been late.}|Hiç gecikmedi.|Hep geç kalır.;Artık çok geç.;Bir kez gecikti.|{never}
+sec|Son cümle neden bir istasyon anonsuna benzer?|Gecikmeden söz eder.|Saati bildirir.;Yolcuları çağırır.;Bilet ister.|{late}
+yaz|“Bank” sözcüğünü İngilizce yaz.|{bench}||{ben-ch}
+sec|{at ten past six} saat kaçtır?|6.10|5.50;10.06;6.50|altıyı on geçe
+sec|{Please ___ calm.}|{stay}|{stand};{stop};{linger}|sakin kalmak
+
+@@
+sec|{It has stopped ___.} (kar dindi)|{snowing}|{to snow};{snow};{snowed}|{stop} + {-ing}
+esle|Sözcüğü anlamıyla eşleştir.|{hedgehog}=kirpi;{honey}=bal;{lid}=kapak;{carriage}=vagon||Yeni sözler
+sirala|“Yemeği kim ödedi?”|{Who paid for dinner?}|{did}|özne sorusu
+dinle|{There were two of us.}|İki kişiydik.|İkiye böldük.;İkimiz de gitmedik.;İki tane vardı.|{two of us}
+sec|Piyanistin dört dakika otuz üç saniye hiç çalmadığı yapıt kimindir?|John Cage|Edward Thomas;Robert Frost;William Blake|1952

@@ -1,0 +1,282 @@
+@ 1
+tablo: Yasa cümlesinin üç parçası|Parça;Kalıp|koşul;{თუ}|buyruk;{ვალდებულია}|istisna;{გარდა იმ შემთხვევისა, როცა}
+tablo: Hak, görev, yasak|Söz;Türkçe|{უფლება აქვს};hakkı var|{ვალდებულია};yükümlüdür|{აკრძალულია};yasaktır
+anlat: Yasa dilini en iyi, oyun kuran çocuklar bilir. Luka ağaç evinin yasasını yazıyor:
+kon: ლუკა: პირველი მუხლი: უფროსების შემოსვლა აკრძალულია. = Madde bir: Büyüklerin girmesi yasaktır.
+kon: დედა: გარდა იმ შემთხვევისა, როცა? = Hangi durum dışında?
+kon: ლუკა: გარდა იმ შემთხვევისა, როცა ნამცხვარი მოაქვთ. = Kek getirdikleri durum dışında.
+kon: დედა: მეორე მუხლი? = Madde iki?
+kon: ლუკა: ყველა ვალდებულია, ფეხსაცმელი გაიხადოს. = Herkes ayakkabısını çıkarmakla yükümlüdür.
+kon: დედა: ძაღლიც? = Köpek de mi?
+kon: ლუკა: ძაღლს უფლება აქვს, ყველაფერი გააკეთოს. ის კანონს ვერ კითხულობს. = Köpeğin her şeyi yapma hakkı vardır. O, yasayı okuyamaz.
+anlat: Annenin tek sorusu yasayı tamamlar: “Hangi durum dışında?” İyi bir yasa koyucu da kuralı yazar yazmaz bunu sorar. Lukaʼnın köpek maddesi ise gerçek bir hukuk ilkesine değer: Bilmesi beklenemeyenden görev istenmez.
+yanlis: {ვალდებულია, გადაიხდის.}|{ვალდებულია, გადაიხადოს.}|yükümlülük + istek kipi
+yanlis: {ძაღლი უფლება აქვს.}|{ძაღლს უფლება აქვს.}|kimin? {-ს}
+soz: აკრძალულია = yasaktır
+soz: შემოსვლა = (içeri) giriş
+soz: უფროსი = büyük, yaşça büyük; amir
+soz: მოაქვთ = getiriyorlar
+soz: გაიხადოს = çıkarsın (giysi, ayakkabı)
+soz: გააკეთოს = yapsın
+soz: კითხულობს = okuyor
+orn: აქ მანქანის გაჩერება აკრძალულია. = Burada araba durdurmak yasaktır.
+orn: შემოსვლა თავისუფალია. = Giriş serbest.
+orn: უფლება გაქვთ, კითხვა დასვათ. = Soru sorma hakkınız var.
+[dene]
+sec|Büyükler ağaç eve ne zaman girebilir?|kek getirdiklerinde|yağmur yağınca;pazar günleri;ayakkabıyla|istisna
+sec|{ყველა ვალდებულია, ქუდი ___.}|{გაიხადოს}|{გაიხდის};{გაიხადა};{გახდა}|istek kipi
+[test]
+sirala|“Soru sorma hakkınız var.”|{უფლება გაქვთ, კითხვა დასვათ.}|{დასვამთ}|hak + istek kipi
+esle|Sözü eşleştir.|{უფლება}=hak;{ვალდებულება}=görev;{აკრძალვა}=yasak;{გამონაკლისი}=istisna||Yasa cümlesi
+dinle|{შემოსვლა თავისუფალია.}|Giriş serbest.|Giriş yasak.;Çıkış burada.;İçeri kim girdi?|{თავისუფალი}
+
+@ 2
+tablo: Yalınlaştırmanın dört adımı|Adım;Sonuç|adı fiile çevir;{არ გადაიხდით}|“taraf”ı “siz” yap;{თქვენ}|cümleyi böl;iki kısa cümle|istisnayı ayır;yeni satır
+tablo: Sisli ve açık|Belgede;Evde|{წერილობითი ფორმით};{წერილით}|{დაუყოვნებლივ};{ახლავე}|{დროებით შეჩერებულია};{გაფუჭდა}
+anlat: Yalın dil kimi zaman kurşun kalemle gelir. Dokuz katlı bir yapının asansöründe (bu ders için yazıldı):
+oku: ლიფტში ქაღალდი ეკიდა: „ლიფტის მუშაობა ტექნიკური მიზეზების გამო დროებით შეჩერებულია.“ = Asansörde bir kâğıt asılıydı: “Asansörün çalışması teknik nedenlerle geçici olarak durdurulmuştur.”
+oku: ქვემოთ ვიღაცამ ფანქრით მიაწერა: „ანუ გაფუჭდა.“ = Altına biri kurşun kalemle yazmıştı: “Yani bozuldu.”
+oku: მეორემ დაამატა: „როდემდე?“ = İkincisi eklemişti: “Ne zamana dek?”
+oku: კომენდანტმა უპასუხა: „არ ვიცი. მე თვითონ მეცხრე სართულზე ვცხოვრობ.“ = Yönetici yanıtlamıştı: “Bilmiyorum. Ben de dokuzuncu katta oturuyorum.”
+oku: იმ საღამოს ვიღაცამ ყოველ სართულზე თითო სკამი დადგა. = O akşam biri her kata birer sandalye koydu.
+anlat: Dört el, dört dil düzeyi: resmî, yalın, soru, itiraf. En yararlısı ise yazısızdır: sandalyeler. {ანუ} (yani) küçük bir çevirmendir; belge dilini insan diline o taşır.
+yanlis: {მეცხრე სართულში ვცხოვრობ.}|{მეცხრე სართულზე ვცხოვრობ.}|kat: {-ზე}
+yanlis: {ვიღაც დაამატა.}|{ვიღაცამ დაამატა.}|ekleyen {-მ}
+soz: ლიფტი = asansör
+soz: დროებით = geçici olarak
+soz: შეჩერებულია = durdurulmuştur
+soz: ქვემოთ = altta, aşağıda
+soz: კომენდანტი = (yapıda) yönetici, görevli
+soz: როდემდე = ne zamana dek
+soz: ანუ = yani
+soz: მიზეზების გამო = nedenlerle
+orn: ლიფტი არ მუშაობს. = Asansör çalışmıyor.
+orn: მაღაზია დროებით დახურულია. = Dükkân geçici olarak kapalı.
+orn: როდემდე ხართ აქ? = Ne zamana dek buradasınız?
+[dene]
+sec|“Yani bozuldu” sözünde çeviriyi hangi sözcük başlatır?|{ანუ}|{ქვემოთ};{როდემდე};{თითო}|yani
+sec|Yönetici neden sevimli gelir?|Aynı dertte olduğunu söyler.|Asansörü onarır.;Kâğıdı yırtar.;Ceza yazar.|{მეცხრე სართული}
+[test]
+sirala|“Dükkân geçici olarak kapalı.”|{მაღაზია დროებით დახურულია.}|{მაღაზიას}|özne yalın
+esle|Belge dilini ev diline çevir.|{დაუყოვნებლივ}={ახლავე};{წერილობითი ფორმით}={წერილით};{შეჩერებულია}={არ მუშაობს};{მხარე}={თქვენ}||Yalınlaştır
+sec|{___ მუშაობთ?} (ne zamana dek)|{როდემდე}|{როდის};{საიდან};{რამდენი}|{-მდე}
+
+@ 3
+tablo: Bir söz, iki dünya|Söz;Yasada;Evde|{მუხლი};madde;diz|{ბეჭედი};mühür;yüzük|{მხარე};taraf;bölge
+tablo: Elin hukuku|Söz;Türkçe|{ხელშეკრულება};sözleşme|{ხელმოწერა};imza|{ხელი აიღო};vazgeçti
+anlat: İki anlamlı sözcük noterde ne yapar? Nikâh kâğıtları için gelen genç bir adam:
+kon: ნოტარიუსი: ბეჭედი სად არის? = “Beçedi” nerede?
+kon: საქმრო: აი, აქ! დღეს ვიყიდე. = İşte burada! Bugün aldım.
+kon: ნოტარიუსი: ეს თითის ბეჭედია. მე ქაღალდის მინდა. = Bu parmağın yüzüğü. Ben kâğıdın mührünü istiyorum.
+kon: საქმრო: საცოლემ მითხრა, ბეჭდის გარეშე არ დაბრუნდეო. = Nişanlım bana yüzüksüz dönme dedi.
+kon: ნოტარიუსი: მეც იგივეს გეუბნებით. = Ben de size aynısını söylüyorum.
+kon: საქმრო: მაშ, ორი ბეჭედი ყოფილა საჭირო! = Demek iki tane gerekiyormuş!
+kon: ნოტარიუსი: და ორი ხელმოწერა. ისიც მოვიდეს. = Ve iki imza. O da gelsin.
+anlat: Mühür ile yüzük tarihte de aynı nesneydi: Eskiden kişi, parmağındaki yüzüğü balmumuna basarak imza atardı. Sözcük bunu unutmamış. Noterin son cümlesi ise hukukun özüdür: Tek kişiyle sözleşme olmaz.
+yanlis: {ბეჭედი გარეშე}|{ბეჭდის გარეშე}|{-ის გარეშე}
+yanlis: {ორი ხელმოწერები}|{ორი ხელმოწერა}|sayıdan sonra tekil
+soz: ნოტარიუსი = noter
+soz: საქმრო = nişanlı (erkek)
+soz: საცოლე = nişanlı (kız)
+soz: საჭირო = gerekli
+soz: გარეშე = -siz, … olmadan
+soz: იგივე = aynı
+soz: მითხრა = bana söyledi
+orn: ჩაის შაქრის გარეშე ვსვამ. = Çayı şekersiz içerim.
+orn: რა არის საჭირო? = Ne gerekiyor?
+orn: მეც იგივე მინდა. = Ben de aynısını istiyorum.
+[dene]
+sec|{ბეჭედი} noterde ne demektir?|mühür|yüzük;imza;diz|kâğıdın
+sec|“Şekersiz” hangisidir?|{შაქრის გარეშე}|{შაქრით};{შაქარი გარეშე};{შაქარში}|{-ის გარეშე}
+[test]
+sirala|“Çayı şekersiz içerim.”|{ჩაის შაქრის გარეშე ვსვამ.}|{შაქარი}|{-ის გარეშე}
+esle|İki anlamı eşleştir.|{მუხლი}=madde ve diz;{ბეჭედი}=mühür ve yüzük;{მხარე}=taraf ve bölge;{კვირა}=pazar ve hafta||Bir söz, iki dünya
+dinle|{მეც იგივე მინდა.}|Ben de aynısını istiyorum.|Bana başkasını ver.;Ben de geliyorum.;Artık istemiyorum.|{იგივე}
+
+@ 4
+tablo: Mariʼnin dört adımı|Adım;Sözü|sor;{ეს რას ნიშნავს?}|farkı göster;{ტექსტში ეს არ წერია}|öner;{ჩავწეროთ}|yumuşat;{ქაღალდი იმ დღისთვისაა}
+tablo: Kim öder?|Olay;Ödeyen|{გატეხა};kıran|{გაცვდა};mal sahibi|{კატამ დახია};mektuba bak!
+anlat: Sözleşmede yazmayan kedi gerçekten çıktı. Bir hafta sonra Mari mal sahibine yazıyor (bu ders için yazıldı):
+oku: ბატონო ვახტანგ, კატა მართლა ბინაში დამხვდა. = Sayın Vahtang, kedi gerçekten dairede karşıma çıktı.
+oku: სავარძელში იჯდა და ხელშეკრულებას ისე უყურებდა, თითქოს თვითონ დაწერა. = Koltukta oturuyor ve sözleşmeye sanki kendisi yazmış gibi bakıyordu.
+oku: მეექვსე დღეს ფარდა დახია. კითხვა მაქვს: ეს ბუნებრივი ცვეთაა? = Altıncı gün perdeyi yırttı. Bir sorum var: Bu doğal aşınma mıdır?
+oku: პასუხი იმავე დღეს მოვიდა: „კატისთვის კი. ფარდა ჩემზე იყოს.“ = Yanıt aynı gün geldi: “Kedi için evet. Perde benden olsun.”
+oku: „და კიდევ: შაბათობით თევზი უყვარს. ეს ყველა მუხლზე მაღლა დგას.“ = “Bir de: Cumartesileri balık sever. Bu, bütün maddelerin üstündedir.”
+anlat: İkisi de hukuk dilini sürdürür, ama artık oyun olarak: “doğal aşınma” terimi kediye uygulanınca sözleşme dostluğa döner. Vahtang en önemli maddeyi yine sözlü bırakmıştı, şimdi yazıya geçirir.
+yanlis: {კატა ფარდა დახია.}|{კატამ ფარდა დახია.}|yırtan {-მ}
+yanlis: {შაბათში თევზი უყვარს.} (her cumartesi)|{შაბათობით თევზი უყვარს.}|her …: {-ობით}
+soz: სავარძელი = koltuk
+soz: დახია = yırttı
+soz: შაბათობით = cumartesileri
+soz: მართლა = gerçekten, sahiden
+soz: დამხვდა = karşıma çıktı
+soz: ჩემზე იყოს = benden olsun
+soz: მაღლა = yüksekte, üstünde
+orn: კვირაობით გვიან ვდგები. = Pazarları geç kalkarım.
+orn: ჩაი ჩემზე იყოს. = Çaylar benden olsun.
+orn: ბაბუას სავარძელში ჩაეძინა. = Dedem koltukta uyuyakaldı.
+[dene]
+sec|Vahtang yırtılan perde için ne der?|Ben öderim.|Siz ödeyin.;Kedi ödesin.;Perde gerekmez.|{ჩემზე იყოს}
+sec|“Pazarları” hangisidir?|{კვირაობით}|{კვირაში};{კვირას იქით};{კვირიდან}|{-ობით}
+[test]
+sirala|“Pazarları geç kalkarım.”|{კვირაობით გვიან ვდგები.}|{ადრე}|her pazar: {-ობით}
+esle|Mariʼnin adımını sözüyle eşleştir.|sor={ეს რას ნიშნავს?};farkı göster={ეს არ წერია};öner={ჩავწეროთ};yumuşat={იმ დღისთვისაა}||Görüşme
+sec|{კატამ ფარდა ___.}|{დახია}|{დაიხა};{დახევს};{დახეული}|geçmiş, yırttı
+
+@ 5
+tablo: Eklerin gizli sözü|Yazan;Altındaki|{ჩაისთან ერთად};kal|{წვიმის ბოლომდე};biraz daha kal|{ღრუბელიც};hep kal
+tablo: Kalem ne söyler?|Kalem;Madde|mürekkep;kavgadan sonra yazılan|kurşun kalem;silinebilir, ürkek|boş sayfa;yaşanan on bir yıl
+anlat: Yeni madde yazıldı, ama Şota eksik bir şey buluyor. Bir hafta sonra, mutfakta (konuşma bu ders için yazıldı):
+kon: შოთა: ერთი მუხლი დაგვაკლდა. = Bir maddemiz eksik kaldı.
+kon: თინა: რაზე? = Ne üzerine?
+kon: შოთა: ვინ ადუღებს ჩაის. = Çayı kimin demleyeceği.
+kon: თინა: ორშაბათიდან ხუთშაბათამდე მე. = Pazartesiden perşembeye kadar ben.
+kon: შოთა: და დანარჩენ დღეებში? = Ya öteki günler?
+kon: თინა: ერთად. ჩაწერე. = Birlikte. Yaz.
+kon: შოთა: ფანქრით? = Kurşun kalemle mi?
+kon: თინა: კალმით, შოთა. კალმით. = Mürekkeple, Şota. Mürekkeple.
+anlat: İkinci madde (“pazartesiden perşembeye”) geri döner, ama bu kez günler paylaşılmaz, birleşir. Tinaʼnın yinelediği {კალმით}, öykünün hiç söylemediği “kal” sözünün en açık biçimidir.
+yanlis: {კალამით დაწერე.}|{კალმით დაწერე.}|{კალამ-ი} → {კალმ-ით}
+yanlis: {ორშაბათიდან ხუთშაბათში}|{ორშაბათიდან ხუთშაბათამდე}|-den … -e kadar
+soz: ადუღებს = kaynatıyor, demliyor
+soz: დანარჩენი = geri kalan
+soz: დაგვაკლდა = bize eksik kaldı
+soz: კალამი = kalem (mürekkepli)
+soz: დილიდან საღამომდე = sabahtan akşama kadar
+soz: ჩაწერე = yaz, kaydet
+soz: ერთად = birlikte
+orn: დილიდან საღამომდე ვმუშაობ. = Sabahtan akşama kadar çalışıyorum.
+orn: დანარჩენი ხვალ გავაკეთოთ. = Gerisini yarın yapalım.
+orn: ჩაის ვინ ადუღებს? = Çayı kim demliyor?
+[dene]
+sec|Tina neden kurşun kalemi istemez?|Bu maddenin silinmesini istemez.|Kalem kırıktır.;Kâğıt incedir.;Şota sevmez.|{კალმით}
+sec|{დილიდან საღამო___}|{მდე}|{ში};{ზე};{თან}|-e kadar
+[test]
+sirala|“Gerisini yarın yapalım.”|{დანარჩენი ხვალ გავაკეთოთ.}|{დანარჩენს}|istekte nesne yalın
+esle|Eki altındakiyle eşleştir.|{ჩაისთან ერთად}=kal;{წვიმის ბოლომდე}=biraz daha kal;{ღრუბელიც}=hep kal;{კალმით}=silinmesin||Gizli söz
+dinle|{ჩაის ვინ ადუღებს?}|Çayı kim demliyor?|Çay soğudu mu?;Çayı kim içti?;Çay ister misin?|{ადუღებს}
+
+@ 6
+tablo: Bir belgenin günleri|Tarih;Olay|26 Mayıs 1918;bağımsızlık ilan edilir|21 Şubat 1921;ilk anayasa kabul edilir|Mart 1921;metin Batumʼda basılır
+tablo: Anayasanın sözleri|Söz;Türkçe|{კანონის წინაშე};yasa önünde|{თანასწორობა};eşitlik|{სიკვდილით დასჯა};ölüm cezası (kaldırılır)
+kultur: Gürcü hukuk tarihinin en çarpıcı sayfalarından biri, bir savaşın ortasında oylandı. Ülkenin ilk anayasası 21 Şubat 1921ʼde Kurucu Mecliste kabul edildi; aynı saatlerde Tiflis çevresinde çarpışmalar sürüyordu ve kent dört gün sonra düştü. On yedi bölüm, yüz kırk dokuz maddelik metin ölüm cezasını kaldırıyor, kadınlarla erkeklere eşit oy hakkı tanıyordu. Mart ayında Batumʼda bir basımevinde basıldı, ama uygulanacak zamanı olmadı. Yetmiş yıl sonra ülke yeniden bağımsız olunca hukukçular ona geri döndü. Dersteki kedi sözleşmesi gibi: Bir metin, anımsandıkça yürürlükte kalabilir.
+anlat: Bir kıyı kentinde küçük bir basımevi (konuşma ve kişiler düşseldir, bu ders için yazıldı):
+kon: შეგირდი: ოსტატო, რატომ ვჩქარობთ? = Usta, neden acele ediyoruz?
+kon: ოსტატი: ქაღალდი ცოტაა. დრო კიდევ უფრო ცოტა. = Kâğıt az. Vakit daha da az.
+kon: შეგირდი: ამას ვინ წაიკითხავს? = Bunu kim okuyacak?
+kon: ოსტატი: არ ვიცი. ასო სწორად დადგი. = Bilmiyorum. Harfi doğru diz.
+kon: შეგირდი: და თუ ვერავინ წაიკითხა? = Ya kimse okuyamazsa?
+kon: ოსტატი: მაშინ მით უფრო სწორად დადგი. = O zaman daha da doğru diz.
+anlat: Ustanın mantığı tersinden işler: Okuru belirsiz olan metnin tek savunması doğruluğudur. {მით უფრო} (hele, daha da) kalıbı umutsuz bir öncülden özenli bir sonuç çıkarır.
+yanlis: {კანონი წინაშე}|{კანონის წინაშე}|{-ის წინაშე}
+yanlis: {ასოს სწორად დადგი.}|{ასო სწორად დადგი.}|buyrukta nesne yalın
+soz: კონსტიტუცია = anayasa
+soz: ოსტატი = usta
+soz: თანასწორი = eşit
+soz: წინაშე = önünde, huzurunda
+soz: მით უფრო = hele, daha da
+soz: დასჯა = cezalandırma
+soz: ვჩქარობთ = acele ediyoruz
+orn: კანონის წინაშე ყველა თანასწორია. = Yasa önünde herkes eşittir.
+orn: დრო ცოტაა, ვიჩქაროთ. = Vakit az, acele edelim.
+orn: ოსტატმა კარი შეაკეთა. = Usta kapıyı onardı.
+[dene]
+sec|İlk anayasa hangi kentte basıldı?|{ბათუმი}|{თბილისი};{ქუთაისი};{გორი}|Mart 1921
+sec|Ustaya göre okur belirsizse ne yapmalı?|daha da özenli olmalı|işi bırakmalı;hızlanmalı;yazıyı kısaltmalı|{მით უფრო}
+[test]
+sirala|“Yasa önünde herkes eşittir.”|{კანონის წინაშე ყველა თანასწორია.}|{კანონი}|{-ის წინაშე}
+esle|Tarihi olayla eşleştir.|1918=bağımsızlık;21 Şubat 1921=kabul;Mart 1921=basım;yetmiş yıl sonra=geri dönüş||Bir belgenin yolu
+sec|1921 anayasası hangi cezayı kaldırdı?|ölüm cezasını|para cezasını;hapis cezasını;sürgünü|{სიკვდილით დასჯა}
+
+@ 7|Dinleme|Avlunun üç kuralı
+anlat: Bir apartmanın avlusunda toplantı. Yönetici üç kural okuyor; her kuralın bir gediği var. Metne bakmadan dinle, gedikleri bul (bu ders için yazıldı):
+oku: კომენდანტი: წესი პირველი: ეზოში ბურთის თამაში ათი საათის შემდეგ აკრძალულია. = Yönetici: Kural bir: Avluda saat ondan sonra top oynamak yasaktır.
+oku: ბავშვები: დილის ათის თუ საღამოს? = Çocuklar: Sabah onu mu, akşam onu mu?
+oku: კომენდანტი: საღამოს. წესი მეორე: ძაღლები მხოლოდ თასმით უნდა დადიოდნენ. = Yönetici: Akşam. Kural iki: Köpekler yalnız tasmayla dolaşmalıdır.
+oku: მოხუცი: ჩემი ძაღლი თვრამეტი წლისაა. თასმით ის მასეირნებს მე. = Yaşlı adam: Köpeğim on sekiz yaşında. Tasmayla o beni gezdiriyor.
+oku: კომენდანტი: წესი მესამე: ქუჩის მხარეს სარეცხის გაფენა დაუშვებელია. = Yönetici: Kural üç: Sokak tarafına çamaşır asmak uygun değildir.
+oku: ხმა მეოთხე სართულიდან: კომენდანტო, თქვენი პერანგი უკვე მშრალია! = Dördüncü kattan bir ses: Yönetici bey, gömleğiniz kurudu bile!
+soz: თასმა = tasma, kayış
+soz: მასეირნებს = beni gezdiriyor
+soz: სარეცხი = çamaşır
+soz: გაფენა = (çamaşır) asma, serme
+soz: დაუშვებელია = uygun değildir, kabul edilemez
+soz: მშრალი = kuru
+soz: წესი = kural
+soz: დილის ათზე = sabah onda
+tablo: Kural ve gediği|Kural;Gedik|saat ondan sonra;sabah mı, akşam mı?|tasma;kim kimi gezdiriyor?|çamaşır;kuralı koyanın gömleği
+tablo: Yasağın üç tonu|Söz;Türkçe|{აკრძალულია};yasaktır|{დაუშვებელია};uygun değildir|{არ შეიძლება};olmaz
+anlat: Çocuklar belirsizliği, yaşlı adam istisnayı, üçüncü ses eşitliği arar. Üçü de iyi bir hukukçunun sorusudur: Açık mı? Herkese uyuyor mu? Koyan da uyuyor mu? Gülünç olan kural değil, unutulan kişidir.
+yanlis: {ათი საათი შემდეგ}|{ათი საათის შემდეგ}|{-ის შემდეგ}
+yanlis: {დილის ათი საათში}|{დილის ათ საათზე}|saat: {-ზე}
+orn: აქ გაჩერება არ შეიძლება. = Burada durmak olmaz.
+orn: სარეცხი აივანზე გავფინე. = Çamaşırı balkona astım.
+orn: პერანგი ჯერ მშრალი არ არის. = Gömlek daha kuru değil.
+anlat: Dinleme görevi: İkinci dinleyişte her kuralın yasak sözünü yaz ({აკრძალულია, უნდა, დაუშვებელია}). Sonra üç kuralı yalın Gürcüceyle, gediği kapatarak yeniden yaz ve yöneticinin yerine yumuşak bir sesle kaydet.
+[dene]
+sec|Çocukların sorusu neyi ortaya çıkarır?|kuralın belirsizliğini|saatin bozukluğunu;topun yitirildiğini;yöneticinin yaşını|sabah mı, akşam mı?
+sec|Gömlek kimindi?|yöneticinin|yaşlı adamın;çocukların;komşunun|{თქვენი პერანგი}
+yaz|“Çamaşır” sözcüğünü Gürcüce yaz.|{სარეცხი}||{სა-რეცხ-ი}
+sirala|“Burada durmak olmaz.”|{აქ გაჩერება არ შეიძლება.}|{ნუ}|{არ შეიძლება}
+dinle|{სარეცხი აივანზე გავფინე.}|Çamaşırı balkona astım.|Çamaşırı balkonda yıkadım.;Balkonu temizledim.;Çamaşır daha ıslak.|{გავფინე}
+[test]
+esle|Sesi aradığıyla eşleştir.|çocuklar=açıklık;yaşlı adam=istisna;dördüncü kat=eşitlik;yönetici=düzen||Avlu
+sec|{დილის ათი ___ შემდეგ}|{საათის}|{საათი};{საათზე};{საათს}|{-ის შემდეგ}
+sirala|“Köpek beni gezdiriyor.”|{ძაღლი მე მასეირნებს.}|{ვასეირნებ}|beni: {მ-}
+yaz|“Kural” sözcüğünü Gürcüce yaz.|{წესი}||{წეს-ი}
+sec|En yumuşak yasak hangisidir?|{არ შეიძლება}|{აკრძალულია};{დაუშვებელია};{ისჯება}|olmaz
+dinle|{პერანგი უკვე მშრალია.}|Gömlek kurudu bile.|Gömlek kirli.;Gömleği yıkadım.;Gömlek daha ıslak.|{მშრალი}
+sec|{ის მე ___.} (beni gezdiriyor)|{მასეირნებს}|{სეირნობს};{ვსეირნობ};{გასეირნებს}|beni
+sec|Dördüncü kattaki ses hangi ilkeyi savunur?|Kural, koyana da uygulanır.|Kural gereksizdir.;Çamaşır yıkanmamalıdır.;Kural gizli kalmalıdır.|eşitlik
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özetteki her sözle bir ev kuralı yaz; sonra yanına bir istisna ekle.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Giriş serbest;{შემოსვლა თავისუფალია}|Yani bozuldu;{ანუ გაფუჭდა}|Şekersiz;{შაქრის გარეშე}|Çaylar benden;{ჩაი ჩემზე იყოს}|Sabahtan akşama;{დილიდან საღამომდე}|Yasa önünde;{კანონის წინაშე}|Olmaz;{არ შეიძლება}
+anlat: Çeviri tuzağı: “Vermek” Türkçede tek fiildir; Gürcüce verilenin geri gelip gelmeyeceğini sorar. Genel olarak {მიცემა}. Armağan ise {ჩუქება}. Geri alınacaksa, ödünç {თხოვება}. Alınanı geri veriyorsan {დაბრუნება}. Hukukta bu dört sözcük dört ayrı davadır!
+yanlis: “Kalemini ver, hemen geri veririm.” = {კალამი მაჩუქე, ახლავე დაგიბრუნებ.}|“Kalemini ver, hemen geri veririm.” = {კალამი მათხოვე, ახლავე დაგიბრუნებ.}|ödünç: {თხოვება}
+orn: წიგნი ერთი კვირით მათხოვე. = Kitabı bana bir haftalığına ver.
+orn: დედამ დაბადების დღეზე საათი მაჩუქა. = Annem doğum günümde bana saat verdi.
+orn: ფულს ორშაბათს დაგიბრუნებ. = Parayı pazartesi geri vereceğim.
+soz: მათხოვე = (ödünç) ver
+soz: მაჩუქა = bana armağan etti
+soz: მიცემა = verme
+soz: დაბადების დღე = doğum günü
+oku: დაუწერელი მუხლი = Yazılmamış madde
+oku: ორმა ძმამ მამის სახლი გაყო. ნოტარიუსმა ყველაფერი ჩაწერა: ოთახები, ხეები, კოვზებიც. = İki kardeş baba evini böldü. Noter her şeyi yazdı: odaları, ağaçları, kaşıkları bile.
+oku: ჭა ზუსტად შუაში აღმოჩნდა. „ამას როგორ ჩავწერო?“ იკითხა ნოტარიუსმა. = Kuyu tam ortada çıktı. “Bunu nasıl yazayım?” diye sordu noter.
+oku: „წყალი უფროსის, ვედრო უმცროსის,“ თქვა გაბრაზებულმა უფროსმა. = “Su büyüğün, kova küçüğün,” dedi öfkeli büyük kardeş.
+oku: ასეც ჩაწერეს. იმ ზაფხულს ორივეს სწყუროდა. = Öyle de yazdılar. O yaz ikisi de susuz kaldı.
+oku: შემოდგომაზე უმცროსმა ვედრო ჭასთან დადგა და სახლში შევიდა. = Sonbaharda küçük kardeş kovayı kuyunun başına koydu ve eve girdi.
+oku: დილით ვედრო სავსე იყო. გვერდით ორი ჭიქა იდგა. = Sabah kova doluydu. Yanında iki bardak duruyordu.
+soz: ჭა = kuyu
+soz: ვედრო = kova
+soz: გაყო = böldü, paylaştırdı
+soz: უმცროსი = küçük, yaşça küçük
+soz: სწყუროდა = (ona) susuzluk geliyordu, susamıştı
+soz: სავსე = dolu
+soz: გაბრაზებული = öfkeli
+soz: ჭიქა = bardak
+anlat: Yazılı madde tam ve gülünçtür: Hak vardır, su yoktur. Yazılmamış madde ise iki bardaktır. Hiç kimse “haksızdım” demez, sözleşme de değişmez; yalnız uygulanışı değişir. Sence noter bunu nasıl yazardı?
+anlat: Yazma görevi: Bir şeyi fazla kesin paylaşan iki kişi üzerine on–on iki Gürcüce cümle yaz (ağaç, yol, televizyon). Kâğıttaki madde ikisine de zarar versin; çözüm sözle değil bir nesneyle gelsin. “Vermek”in en az iki Gürcüce karşılığını kullan.
+[dene]
+sec|O yaz neden ikisi de susuz kaldı?|Birinde su, ötekinde kova vardı.|Kuyu kurumuştu.;Yağmur yağmıştı.;Kova delikti.|madde
+sec|“Kitabı bana bir haftalığına ver.”|{წიგნი ერთი კვირით მათხოვე.}|{წიგნი ერთი კვირით მაჩუქე.};{წიგნს ერთი კვირა მაძლევს.};{წიგნი ერთ კვირას დაბრუნდა.}|geri gelecek: ödünç
+sirala|“Annem bana saat armağan etti.”|{დედამ საათი მაჩუქა.}|{მათხოვა}|armağan: {ჩუქება}
+yaz|“Kova” sözcüğünü Gürcüce yaz.|{ვედრო}||{ვედრ-ო}
+dinle|{დილით ვედრო სავსე იყო.}|Sabah kova doluydu.|Sabah kova yoktu.;Kovayı sabah doldurdum.;Kova sabaha dek boştu.|{სავსე}
+[test]
+esle|“Vermek”i eşleştir.|genel={მიცემა};armağan={ჩუქება};ödünç={თხოვება};geri={დაბრუნება}||Dört veriş
+sec|Barışmayı ne gösterir?|iki bardak|yeni bir sözleşme;noterin mektubu;kırık kova|{ორი ჭიქა}
+sirala|“Parayı pazartesi geri vereceğim.”|{ფულს ორშაბათს დაგიბრუნებ.}|{ფული}|gelecekte nesne {-ს}
+dinle|{ორივეს სწყუროდა.}|İkisi de susamıştı.|İkisi de açtı.;İkisi de su içti.;Hiçbiri susamadı.|{სწყუროდა}
+sec|İlk adımı kim atar?|küçük kardeş|büyük kardeş;noter;baba|{უმცროსმა ვედრო დადგა}
+yaz|“Kuyu” sözcüğünü Gürcüce yaz.|{ჭა}||iki harf
+sec|{დედამ წიგნი ___.} (armağan etti)|{მაჩუქა}|{მათხოვა};{დამიბრუნა};{მომპარა}|geri gelmez
+sec|Yazılı maddenin kusuru nedir?|Kesindir ama yaşama uymaz.|Kısadır.;İmzasızdır.;Yanlış yazılmıştır.|kuyu
+
+@@
+sec|{ყველა ვალდებულია, ბილეთი ___.}|{აჩვენოს}|{აჩვენებს};{აჩვენა};{ჩვენება}|istek kipi
+esle|Sözcüğü anlamıyla eşleştir.|{ლიფტი}=asansör;{სავარძელი}=koltuk;{თასმა}=tasma;{ჭა}=kuyu||Yeni sözler
+sirala|“Sabahtan akşama kadar çalışıyorum.”|{დილიდან საღამომდე ვმუშაობ.}|{საღამოს}|-e kadar: {-მდე}
+dinle|{როდემდე ხართ აქ?}|Ne zamana dek buradasınız?|Ne zaman geldiniz?;Neredesiniz?;Burada kaç kişisiniz?|{როდემდე}
+sec|Gürcistanʼın ilk anayasası hangi yıl kabul edildi?|1921|1918;1995;1709|21 Şubat

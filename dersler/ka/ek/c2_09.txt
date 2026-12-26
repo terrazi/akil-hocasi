@@ -1,0 +1,286 @@
+@ 1
+tablo: Üç ek, üç sahip|Ek;Kimin sözü?|{-ო};başkasının|{-მეთქი};benim|{-თქო};senin ileteceğin
+tablo: Tanıklığın basamakları|Söz;Kaynak|{დავინახე};gözüm|{თურმე წასულა};bıraktığı iz|{წავიდაო};söyleyen biri|{ამბობენ};herkes
+anlat: Üç eki tek sofrada duymak için bir haberci yeter. Anne mutfakta, baba avluda, oğlan arada:
+kon: დედა: უთხარი მამას, ვახშამი მზადაა-თქო. = Babana akşam yemeği hazır de.
+kon: ბიჭი: მამა, ვახშამი მზადააო. = Baba, akşam yemeği hazırmış.
+kon: მამა: უთხარი, მოვდივარ-თქო. = Geliyorum de.
+kon: ბიჭი: დედა, მოვდივარო. = Anne, geliyormuş.
+kon: დედა: უთხარი, ცივდება-თქო! = Soğuyor de!
+kon: ბიჭი: მამა, ცივდებაო! = Baba, soğuyormuş!
+kon: მამა: რა ცივდება? = Ne soğuyor?
+kon: ბიჭი: სუპი. და მგონი, დედაც. = Çorba. Galiba annem de.
+anlat: Oğlan kendi görüşünü yalnız son cümlede söyler ve orada ek yoktur; {მგონი} (galiba) vardır. Ekler sözün kapısındaki ad levhasıdır: Kimin evinden çıktığını bildirir.
+yanlis: {უთხარი, მოვდივარო.} (benim adıma söyle)|{უთხარი, მოვდივარ-თქო.}|iletilecek söz: {-თქო}
+yanlis: {დედამ თქვა, ცივდება-მეთქი.}|{დედამ თქვა, ცივდებაო.}|başkasının sözü: {-ო}
+soz: ვახშამი = akşam yemeği
+soz: მზადაა = hazır
+soz: ცივდება = soğuyor
+soz: უთხარი = ona söyle
+soz: მგონი = galiba, sanırım
+soz: მოვდივარ = geliyorum
+soz: გადაეცი = ilet, ulaştır
+orn: ვუთხარი, ხვალ მოვალ-მეთქი. = Ona yarın geleceğimi söyledim.
+orn: ექიმმა თქვა, დაისვენოსო. = Hekim dinlensin dedi.
+orn: უთხარი, დიდი მადლობა-თქო. = Ona çok teşekkür ettiğimi söyle.
+[dene]
+sec|{უთხარი, მოვალ___.} (benim adıma ilet)|{-თქო}|{-მეთქი};{-ო};{-ღა}|iletilecek söz
+sec|Oğlanın kendi görüşü hangi sözcükle başlar?|{მგონი}|{უთხარი};{მამა};{მზადაა}|galiba
+[test]
+sirala|“Ona yarın geleceğimi söyledim.”|{ვუთხარი, ხვალ მოვალ-მეთქი.}|{მოვა-თქო}|kendi sözüm: {-მეთქი}
+esle|Eki sahibiyle eşleştir.|{-ო}=başkası;{-მეთქი}=ben;{-თქო}=sen ilet;{მგონი}=benim sanım||Sözün sahibi
+dinle|{ვახშამი უკვე მზადაა.}|Akşam yemeği hazır bile.|Akşam yemeği soğudu.;Akşam yemeği yok.;Akşam yemeğini kim pişirdi?|{მზადაა}
+
+@ 2
+tablo: Kim neyi fark eder?|Tanık;Gördüğü|{მკერავი};{ღილები}|{მეჩექმე};{ფეხსაცმელი}|{მებაღე};{ხელები}|{მუსიკოსი};{ხმა}
+tablo: Üç sesli şarkının sesleri|Ses;İşi|{მთქმელი};öyküyü başlatır|{მოძახილი};ona karşılık verir|{ბანი};altta durur, taşır
+anlat: Ortada boş bir sandalye, çevresinde üç komşu. Yeni kiracıyı daha kimse görmemiş (bu ders için yazıldı):
+oku: მესამე სართულზე ახალი მეზობელი გადმოვიდა. არავის უნახავს, მაგრამ ყველამ იცოდა, ვინ იყო. = Üçüncü kata yeni bir komşu taşındı. Kimse görmemişti, ama kim olduğunu herkes biliyordu.
+oku: მასწავლებელმა თქვა: „წიგნების ყუთები შეიტანეს. მეცნიერია.“ = Öğretmen dedi ki: “İçeri kitap kolileri taşıdılar. Bilim insanı.”
+oku: მუსიკოსმა თქვა: „ღამით სიჩუმეა. კარგი მსმენელია.“ = Müzisyen dedi ki: “Gece sessizlik var. İyi bir dinleyici.”
+oku: მზარეულმა თქვა: „სამზარეულოდან სუნი არ გამოდის. საწყალი, მარტოა.“ = Aşçı dedi ki: “Mutfağından koku gelmiyor. Zavallı, yalnız.”
+oku: კვირას კარი გაიღო. პატარა გოგომ იკითხა: „ვის უნდა წიგნები? ბაბუას თვალები აღარ უჭრის.“ = Pazar günü kapı açıldı. Küçük bir kız sordu: “Kitap isteyen var mı? Dedemin gözleri artık görmüyor.”
+oku: იმ დღიდან მეზობლები რიგრიგობით ადიან და უკითხავენ. = O günden beri komşular sırayla çıkıp ona kitap okuyor.
+anlat: Üç tahminin üçü de biraz doğrudur: kitaplar, sessizlik, yalnızlık. Ama her biri konuşanın mesleğinden bakar. Gerçek, üç sesin altındaki “ban”dır: görmeyen bir okur.
+yanlis: {მუსიკოსი თქვა.}|{მუსიკოსმა თქვა.}|söyleyen {-მა}
+yanlis: {თვალები აღარ უჭრიან.}|{თვალები აღარ უჭრის.}|cansız çoğul + tekil fiil
+soz: მუსიკოსი = müzisyen
+soz: მზარეული = aşçı
+soz: სუნი = koku
+soz: საწყალი = zavallı
+soz: გადმოვიდა = (buraya) taşındı
+soz: მსმენელი = dinleyici
+soz: რიგრიგობით = sırayla
+soz: უკითხავენ = ona okuyorlar
+orn: რა კარგი სუნია! = Ne güzel kokuyor!
+orn: ახალი მეზობელი გუშინ გადმოვიდა. = Yeni komşu dün taşındı.
+orn: ბავშვები რიგრიგობით თამაშობენ. = Çocuklar sırayla oynuyor.
+[dene]
+sec|Yeni komşu kitaplarını neden veriyor?|Artık göremediği için|Taşınacağı için;Hepsini okuduğu için;Para gerektiği için|{თვალები აღარ უჭრის}
+sec|Üç sesli şarkıda altta duran ses hangisidir?|{ბანი}|{მთქმელი};{მოძახილი};{მსმენელი}|taşıyan ses
+[test]
+sirala|“Çocuklar sırayla oynuyor.”|{ბავშვები რიგრიგობით თამაშობენ.}|{ერთად}|{რიგრიგობით}
+esle|Tanığı gördüğüyle eşleştir.|{მკერავი}={ღილები};{მეჩექმე}={ფეხსაცმელი};{მუსიკოსი}={ხმა};{მზარეული}={სუნი}||Herkes mesleğinden bakar
+sec|{რა კარგი ___!} (güzel kokuyor)|{სუნია}|{სურათია};{სიჩუმეა};{ხმაა}|koku
+
+@ 3
+tablo: Yasa, adalet, vicdan|Söz;Yeri|{კანონი};kâğıtta|{სამართალი};mahkemede, yürekte|{სინდისი};yalnız içeride
+tablo: {უ-…-ო}: -sız|Kök;Sıfat|{დანაშაული};{უდანაშაულო}|{სინდისი};{უსინდისო}|{სამართალი};{უსამართლო}
+anlat: Vicdan en çok, kimse bakmazken iş görür. Küçük bir manav, bir kasa, on lari:
+kon: გამყიდველი: რამე დაგრჩათ? = Bir şey mi unuttunuz?
+kon: მყიდველი: არა. თქვენ დაგრჩათ. ათი ლარი. = Hayır. Siz unuttunuz. On lari.
+kon: გამყიდველი: როგორ? = Nasıl?
+kon: მყიდველი: ხურდა ორი უნდა ყოფილიყო, თორმეტი მომეცით. = Para üstü iki olmalıydı, on iki verdiniz.
+kon: გამყიდველი: არავინ დაინახავდა. = Kimse görmezdi.
+kon: მყიდველი: მე დავინახე. = Ben gördüm.
+kon: გამყიდველი: ... მსხალი აიღეთ, საჩუქრად. = ... Bir armut alın, armağan olarak.
+kon: მყიდველი: და ის რამდენი ღირს? = Peki o ne kadar?
+anlat: {მე დავინახე}: 1. dersin en üst basamağı burada vicdanın tanımı olur. Tek tanık kişinin kendisidir ve ifadesini değiştirmez.
+yanlis: {თორმეტი ლარები}|{თორმეტი ლარი}|sayıdan sonra tekil
+yanlis: {ხურდას დაგრჩათ.}|{ხურდა დაგრჩათ.}|kalan yalın
+soz: ხურდა = para üstü, bozuk para
+soz: მსხალი = armut
+soz: უსინდისო = vicdansız
+soz: უსამართლო = adaletsiz, haksız
+soz: გამყიდველი = satıcı
+soz: მყიდველი = alıcı, müşteri
+soz: დაგრჩათ = (burada) unuttunuz, sizde kaldı
+soz: საჩუქრად = armağan olarak
+orn: ხურდა დაგრჩათ! = Para üstünü unuttunuz!
+orn: ეს წესი უსამართლოა. = Bu kural haksız.
+orn: ერთი კილო მსხალი მინდა. = Bir kilo armut istiyorum.
+[dene]
+sec|Müşterinin tanığı kimdir?|kendisi|satıcı;komşusu;yargıç|{მე დავინახე}
+sec|“Haksız, adaletsiz” hangisidir?|{უსამართლო}|{უდანაშაულო};{უსახელო};{სამართლიანი}|{უ-…-ო}
+[test]
+sirala|“Bir kilo armut istiyorum.”|{ერთი კილო მსხალი მინდა.}|{მსხალს}|istenen yalın
+esle|Sözcüğü eşleştir.|{ხურდა}=para üstü;{მსხალი}=armut;{გამყიდველი}=satıcı;{მყიდველი}=müşteri||Manavda
+dinle|{ეს წესი უსამართლოა.}|Bu kural haksız.|Bu kural eski.;Bu kuralı bilmiyorum.;Kural kuraldır.|{უსამართლო}
+
+@ 4
+tablo: Görülen ve çıkarılan|Görülen;Çıkarılan|{ფანარი};{კაცი}|{დაჩეხილი შეშა};{სიკეთე}|{ჩრდილი};{მგელი}
+tablo: Yargıcın üç sorusu|Soru;Aradığı|{რა დაინახეთ?};görgü|{საიდან იცით?};kaynak|{ვინ გითხრათ?};söylenti
+anlat: Duruşma bitti, ama karda izler duruyor. Ertesi sabah (bu ders için yazıldı):
+oku: დილით თოვლზე სამი კვალი იყო: კაცის, ბატკნის და მგლის. = Sabah karda üç iz vardı: adamın, kuzunun ve kurdun.
+oku: მონადირემ თქვა: „მგელი ბატკანს მისდევდა.“ = Avcı dedi ki: “Kurt kuzunun peşindeymiş.”
+oku: მწყემსმა თქვა: „კაცმა ბატკანი გადაარჩინა.“ = Çoban dedi ki: “Adam kuzuyu kurtarmış.”
+oku: ბიჭი კვალს დიდხანს უყურებდა. „აქ მგელი დამჯდარა,“ თქვა მან. = Oğlan izlere uzun uzun baktı. “Burada kurt oturmuş,” dedi.
+oku: „მერე რა?“ ჰკითხეს. „მერე ის, რომ არ გაქცეულა. უყურებდა.“ = “Ne olmuş yani?” diye sordular. “Şu olmuş: Koşmamış. Seyretmiş.”
+oku: მოსამართლემ ჩაწერა: „მეოთხე მოწმე: მგელი. არ დაუკითხავთ.“ = Yargıç yazdı: “Dördüncü tanık: kurt. Sorgulanmadı.”
+anlat: Avcı av görür, çoban kurtarış. Çocuk yine yalnız izi okur: Oturan bir hayvanın izi koşanınkinden başkadır. {დამჯდარა} ve {არ გაქცეულა} 3. dizidir: görmemiş, ama izden çıkarmış.
+yanlis: {კაცი ბატკანი გადაარჩინა.}|{კაცმა ბატკანი გადაარჩინა.}|kurtaran {-მა}
+yanlis: {მგელი ბატკანი მისდევდა.}|{მგელი ბატკანს მისდევდა.}|kovalanan {-ს}
+soz: მონადირე = avcı
+soz: მისდევდა = kovalıyordu, peşindeydi
+soz: გადაარჩინა = kurtardı
+soz: ჩრდილი = gölge
+soz: სიკეთე = iyilik
+soz: მერე რა? = ne olmuş yani?
+soz: გაქცეულა = (meğer) kaçmış, koşmuş
+orn: ექიმმა ბავშვი გადაარჩინა. = Hekim çocuğu kurtardı.
+orn: ძაღლი კატას მისდევს. = Köpek kediyi kovalıyor.
+orn: ხის ჩრდილში დავსხედით. = Ağacın gölgesine oturduk.
+[dene]
+sec|Oğlan karda neyi okur?|kurdun oturduğunu|kuzunun öldüğünü;adamın düştüğünü;avcının geldiğini|{დამჯდარა}
+sec|{საიდან იცით?} neyi arar?|bilginin kaynağını|adresi;saati;suçluyu|nereden?
+[test]
+sirala|“Köpek kediyi kovalıyor.”|{ძაღლი კატას მისდევს.}|{კატა}|kovalanan {-ს}
+esle|Görüleni çıkarılanla eşleştir.|{ფანარი}={კაცი};{შეშა}={სიკეთე};{ჩრდილი}={მგელი};{კვალი}={გზა}||Görgü ve çıkarım
+sec|{ექიმმა ბავშვი ___.}|{გადაარჩინა}|{გადარჩა};{გადაარჩენს};{გადარჩენა}|geçmiş, kurtardı
+
+@ 5
+tablo: Üç tanık, üç adam|Tanık;Anlattığı adam|{მეფუნდუკე};{მაღალი, ქურდი}|{მრეცხავი};{დაბალი, მოწყალე}|{მღვდელი};{უხმო}
+tablo: Herkesin sakladığı|Kişi;Sakladığı|{მეფუნდუკე};cebindeki para|{მრეცხავი};sormadığı soru|{მღვდელი};kendi suskunluğu|{მწერალი};korkusu
+anlat: Kâtip dördüncü ifadeyi arşive getiriyor. Karşısında genç bir görevli var (konuşma bu ders için yazıldı):
+kon: არქივარიუსი: ეს საქმე დახურულია. დიდი ხანია. = Bu dosya kapalı. Çoktandır.
+kon: მწერალი: ვიცი. მე დავხურე. ლამაზი ხელით. = Biliyorum. Ben kapattım. Güzel bir yazıyla.
+kon: არქივარიუსი: მაშ, რა გნებავთ? = O hâlde ne istiyorsunuz?
+kon: მწერალი: ერთი ფურცელი დაამატეთ. = Bir sayfa ekleyin.
+kon: არქივარიუსი: ეს ვის დაეხმარება? = Bu kime yardım edecek?
+kon: მწერალი: იმას, ვინც ხვალ სხვის სიტყვებს ჩაწერს. = Yarın başkasının sözlerini yazacak olana.
+kon: არქივარიუსი: ... აქ ხელი მოაწერეთ. პალტო კი ჩამოკიდეთ, აქ თბილა. = ... Burayı imzalayın. Paltonuzu da asın, burası sıcak.
+anlat: Genç görevlinin son sözündeki palto rastlantı değildir: Üç ifadede de geçen, ama kimsenin yazdırmadığı ayrıntı budur. Bu kez biri üşüyen adamı düşünür; adam başka, palto aynı.
+yanlis: {ხელს მოაწერეთ.}|{ხელი მოაწერეთ.}|buyrukta nesne yalın
+yanlis: {ეს ვინ დაეხმარება?} (kime)|{ეს ვის დაეხმარება?}|yardım edilen {-ს}
+soz: არქივარიუსი = arşiv görevlisi
+soz: დახურულია = kapalıdır
+soz: ხელი მოაწერეთ = imzalayın
+soz: დაეხმარება = (ona) yardım edecek
+soz: თბილა = (hava, yer) sıcak
+soz: რა გნებავთ? = ne arzu edersiniz?
+soz: ჩაწერს = yazacak, kaydedecek
+orn: გთხოვთ, აქ ხელი მოაწერეთ. = Lütfen burayı imzalayın.
+orn: მაღაზია უკვე დახურულია. = Dükkân kapandı bile.
+orn: მეგობარი დამეხმარება. = Arkadaşım bana yardım edecek.
+[dene]
+sec|Görevlinin iyiliği hangi eşyayla görünür?|{პალტო}|{კალამი};{ფული};{ფანარი}|{აქ თბილა}
+sec|{ის მე ___.} (yardım edecek)|{დამეხმარება}|{დაეხმარება};{დაგეხმარება};{დახმარება}|bana: {-მ-}
+[test]
+sirala|“Lütfen burayı imzalayın.”|{გთხოვთ, აქ ხელი მოაწერეთ.}|{ხელს}|buyrukta nesne yalın
+esle|Kişiyi sakladığıyla eşleştir.|{მეფუნდუკე}=para;{მრეცხავი}=soru;{მღვდელი}=suskunluk;{მწერალი}=korku||Gizlenenler
+sec|Kâtip sayfayı kimin için ekletir?|yarının kâtipleri için|hancı için;yargıç için;para için|{ვინც ხვალ ჩაწერს}
+
+@ 6
+tablo: Aynı adam, üç kâğıt|Kaynak;Dediği|{პოლიციის ქაღალდი};aranan suçlu|{ხალხური ლექსი};yoksulun dostu|{რომანი};ikisinin arasında bir insan
+tablo: Arsenaʼnın yılları|Zaman;Olay|1797 dolayları;Marabdaʼda doğar|sağken;şiiri dilden dile gezer|1842;Mtsheta yakınında öldürülür
+kultur: Data Tutaşhia düşseldir; ondan çok önce gerçek bir kanun kaçağı türkülere girmişti. Arsena Odzelaşvili, Marabda köyünden bir köylüydü; 19. yüzyılın ilk yarısında toprak köleliğine ve memurlara karşı dağa çıktı. Halk, zenginden alıp yoksula verdiğini anlatırdı. Daha sağken adına bir halk destanı doğdu: {„არსენას ლექსი“}. 1842ʼde Mtsheta yakınında öldürüldü; bugün kentte bir anıtı vardır. Kimi kaynak onu “Gürcü Robin Hood” diye anar. Peki şiirdeki Arsena ile belgelerdeki Arsena ne kadar aynı kişi? Bu ünitenin sorusu, iki yüz yıldır soruluyor.
+anlat: Bir şarkıcı eski bir türküyü tamamlamak için köye gelmiş (konuşma ve kişiler düşseldir, bu ders için yazıldı):
+kon: მომღერალი: სიმღერაში ის ორი მეტრია. = Şarkıda iki metre boyunda.
+kon: მოხუცი: ბაბუაჩემი ამბობდა, დაბალი იყოო. = Dedem kısa boyluydu derdi.
+kon: მომღერალი: ცხენი მაინც თეთრი ჰყავდა? = Atı olsun beyaz mıydı?
+kon: მოხუცი: ჭუჭყიანი. ტყეში ყველა ცხენი ერთი ფერისაა. = Kirliydi. Ormanda bütün atlar aynı renktir.
+kon: მომღერალი: მაშ, რა ვიმღერო? = O zaman ne söyleyeyim?
+kon: მოხუცი: ბაბუაჩემს ძროხა დაუბრუნა. = Dedeme ineğini geri verdi.
+kon: მომღერალი: ეს არ ერითმება. = Bu uyaklı değil.
+kon: მოხუცი: სამაგიეროდ, მართალია. = Buna karşılık doğru.
+anlat: Türkü boyu uzatır, atı aklaştırır; ineği ise unutur. Yaşlı adamın tanıklığı da {-ო} ile gelir: Kendisi görmemiştir. En güvenilir görünen ayrıntı en küçük olandır.
+yanlis: {ცხენი აქვს თეთრი.}|{ცხენი ჰყავს თეთრი.}|canlı: {ჰყავს}
+yanlis: {ორი მეტრები}|{ორი მეტრი}|sayıdan sonra tekil
+soz: მომღერალი = şarkıcı
+soz: ტყე = orman|foto/1f332
+soz: დაუბრუნა = (ona) geri verdi
+soz: მართალია = doğrudur; haklıdır
+soz: ხალხური = halka ait, halk …
+soz: ძროხა = inek|foto/1f404
+soz: ერითმება = uyaklanıyor
+orn: წიგნი უკვე დავუბრუნე. = Kitabı ona geri verdim bile.
+orn: ტყეში ჩიტები მღერიან. = Ormanda kuşlar ötüyor.
+orn: შენ მართალი ხარ. = Sen haklısın.
+[dene]
+sec|Arsenaʼnın halk şiiri ne zaman doğdu?|o daha sağken|ölümünden yüz yıl sonra;romanla birlikte;bugün|destan
+sec|Yaşlı adamın türküye önerdiği ayrıntı nedir?|geri verilen inek|beyaz at;uzun boy;altın kese|{ძროხა დაუბრუნა}
+[test]
+sirala|“Kitabı ona geri verdim bile.”|{წიგნი უკვე დავუბრუნე.}|{წიგნს}|geçmişte nesne yalın
+esle|Kaynağı dediğiyle eşleştir.|{პოლიციის ქაღალდი}=suçlu;{ხალხური ლექსი}=yoksulun dostu;{რომანი}=arada bir insan;{ბაბუა}=kısa boylu||Tek adam
+sec|{შენ მართალი ___.}|{ხარ}|{ვარ};{არის};{არიან}|sen
+
+@ 7|Yazma|Dört tutanak
+anlat: Parkta mavi bir bisiklet bulunmuş. Dört kişi aynı şeyi yazıyor. Kim gördüğünü, kim sandığını yazmış? (Bu ders için yazıldı.)
+oku: პოლიცია: ხუთშაბათს, რვა საათზე, პარკში იპოვეს ლურჯი ველოსიპედი. პატრონი უცნობია. = Polis: Perşembe günü saat sekizde parkta mavi bir bisiklet bulundu. Sahibi bilinmiyor.
+oku: მეზობელი: რა თქმა უნდა, მოპარულია. დღეს ახალგაზრდებს სინდისი აღარ აქვთ. = Komşu: Elbette çalıntıdır. Bugünün gençlerinde vicdan kalmadı.
+oku: მებაღე: ხეზე იყო მიყუდებული, ფრთხილად. ქურდი ასე არ მიაყუდებს. = Bahçıvan: Ağaca yaslanmıştı, özenle. Hırsız böyle yaslamaz.
+oku: ბავშვი: ჩემია. დედას სიურპრიზი უნდოდა და ცუდად დამალა. = Çocuk: Benim. Annem sürpriz yapmak istemiş, kötü saklamış.
+soz: ველოსიპედი = bisiklet|foto/1f6b2
+soz: უცნობი = bilinmeyen, tanınmayan
+soz: მოპარული = çalıntı
+soz: მიყუდებული = yaslanmış
+soz: ფრთხილად = özenle; dikkat!
+soz: სიურპრიზი = sürpriz
+soz: დამალა = sakladı
+soz: მებაღე = bahçıvan
+tablo: Dört ifadenin dili|Yazan;Dili|polis;sayı, edilgen anlatım|komşu;yargı ve genelleme|bahçıvan;görgü, sonra çıkarım|çocuk;tek cümlelik gerçek
+tablo: Görgüden yargıya|Söz;Türü|{მიყუდებული};görgü|{ფრთხილად};gözlem|{ქურდი ასე არ იზამს};çıkarım|{მოპარულია};yargı
+anlat: Komşunun ifadesinde bisiklet yoktur, yalnız gençler vardır. Bahçıvan ise tek belirteçle ({ფრთხილად}) hırsız kuşkusunu dağıtır. İyi tutanak, okurun kendi yargısını kurmasına yetecek kadar görgü verir.
+yanlis: {ველოსიპედს იპოვეს.}|{ველოსიპედი იპოვეს.}|geçmişte nesne yalın
+yanlis: {დედა ველოსიპედი დამალა.}|{დედამ ველოსიპედი დამალა.}|saklayan {-მ}
+orn: ფრთხილად, კიბე სველია! = Dikkat, merdiven ıslak!
+orn: გასაღები სად დამალე? = Anahtarı nereye sakladın?
+orn: ყოველდღე ველოსიპედით დავდივარ. = Her gün bisikletle gidip geliyorum.
+anlat: Yazma görevi: Bulunan bir eşya için (eldiven, defter, tek küpe) dört kısa Gürcüce tutanak yaz: bir görevli, önyargılı biri, dikkatli biri ve sahibi. Her tutanak en çok üç cümle olsun. Önyargılı kişinin eklerine ({-ო}, {ამბობენ}), dikkatli kişinin sıfatlarına özen göster.
+[dene]
+sec|Hangi tutanak yalnız yargı içerir?|komşununki|polisinki;bahçıvanınki;çocuğunki|gençler üzerine
+sec|Bahçıvan neden hırsızlıktan kuşku duyar?|Bisiklet özenle yaslanmıştır.|Bisiklet eskidir.;Rengi mavidir.;Polis öyle demiştir.|{ფრთხილად}
+yaz|“Bisiklet” sözcüğünü Gürcüce yaz.|{ველოსიპედი}||{ველო-სიპედი}
+sirala|“Anahtarı nereye sakladın?”|{გასაღები სად დამალე?}|{გასაღებს}|geçmişte nesne yalın
+dinle|{ფრთხილად, კიბე სველია!}|Dikkat, merdiven ıslak!|Merdiveni yıkadım!;Merdivenden çabuk in!;Merdiven kuru.|{ფრთხილად}
+[test]
+esle|Yazanı diliyle eşleştir.|polis=sayı;komşu=yargı;bahçıvan=görgü;çocuk=gerçek||Dört tutanak
+sec|{პარკში ველოსიპედი ___.} (buldular)|{იპოვეს}|{იპოვა};{პოულობენ};{მოძებნა}|onlar, geçmiş
+sirala|“Her gün bisikletle gidip geliyorum.”|{ყოველდღე ველოსიპედით დავდივარ.}|{ველოსიპედი}|araç: {-ით}
+yaz|“Bahçıvan” sözcüğünü Gürcüce yaz.|{მებაღე}||{ბაღი}: bahçe
+sec|“Sahibi bilinmiyor” hangi yazanın dilidir?|polisin|annenin;komşunun;çocuğun|{უცნობია}
+dinle|{დედამ სიურპრიზი დამალა.}|Annem sürprizi sakladı.|Anneme sürpriz yaptık.;Annem sürprizi buldu.;Annemi şaşırttım.|{დამალა}
+sec|İyi bir tutanak okura ne verir?|kendi yargısını kuracak görgü|yazarın öfkesini;uzun bir övgü;yalnız sonuç|gözlem
+sec|{მოპარული} ne demektir?|çalıntı|kayıp;yeni;boyalı|{ქურდი}
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özetteki her sözün yanına kaynağını koy: Gördün mü, duydun mu, çıkardın mı?
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Hazır de;{უთხარი, მზადაა-თქო}|Geliyormuş;{მოვდივარო}|Ne olmuş yani?;{მერე რა?}|Para üstü;{ხურდა}|Burayı imzalayın;{აქ ხელი მოაწერეთ}|Sen haklısın;{შენ მართალი ხარ}|Dikkat!;{ფრთხილად!}
+anlat: Çeviri tuzağı: “Tutmak” Gürcücede neyi, nasıl tuttuğunu sorar. Kaçanı ya da topu yakalamak {დაჭერა}. Bir şeyi elinde tutuyor olmak {უჭირავს}. Ev, oda, araba tutmak (kiralamak) {ქირაობა}. Sözünü tutmak ise yerine getirmektir: {შესრულება}.
+yanlis: “Verdiği sözü tuttu.” = {პირობა დაიჭირა.}|“Verdiği sözü tuttu.” = {პირობა შეასრულა.}|yerine getirmek
+orn: ბურთი ორივე ხელით დაიჭირე! = Topu iki elinle tut!
+orn: ხელში ქოლგა უჭირავს. = Elinde şemsiye tutuyor.
+orn: ზღვასთან ოთახი ვიქირავეთ. = Deniz kıyısında bir oda tuttuk.
+soz: დაიჭირა = yakaladı, tuttu
+soz: უჭირავს = elinde tutuyor
+soz: ვიქირავეთ = kiraladık, tuttuk
+soz: შეასრულა = yerine getirdi
+oku: ცარიელი სკამი = Boş sandalye
+oku: სოფლის ძველ ფოტოზე ოცი კაცი დგას, შუაში კი ცარიელი სკამია. = Köyün eski fotoğrafında yirmi kişi duruyor, ortada da boş bir sandalye var.
+oku: „ხუროსია,“ ამბობს ერთი. „გააკეთა და იმ დღესვე წავიდა.“ = “Marangozun,” diyor biri. “Yaptı ve aynı gün gitti.”
+oku: „მასწავლებლისაა. დაიგვიანა,“ ამბობს მეორე. = “Öğretmenin. Geç kaldı,” diyor ikincisi.
+oku: „სტუმრისაა,“ ამბობს მესამე. „მისთვის ყოველთვის ტოვებდნენ ადგილს.“ = “Konuğun,” diyor üçüncüsü. “Ona hep yer bırakırlardı.”
+oku: ფოტოგრაფის ქალიშვილი დიდხანს დუმდა. ბოლოს სკამზე თითი დაადო. = Fotoğrafçının kızı uzun süre sustu. Sonunda parmağını sandalyenin üstüne koydu.
+oku: „აქ ქუდი დევს. მამაჩემისაა. ის სურათში არ ჩანს, რადგან სურათს იღებდა.“ = “Burada bir şapka duruyor. Babamın. O fotoğrafta görünmüyor, çünkü fotoğrafı çekiyordu.”
+soz: ცარიელი = boş
+soz: ხურო = marangoz
+soz: ფოტოგრაფი = fotoğrafçı
+soz: ადგილი = yer
+soz: ქალიშვილი = kız evlat
+soz: დევს = (yatık) duruyor
+soz: იღებდა = (fotoğraf) çekiyordu
+soz: დაადო = (üstüne) koydu
+anlat: Herkes sandalyeye kendi eksiğini oturtur: emek, gecikme, konukseverlik. Yanıt ise baştan beri fotoğraftadır, kimsenin bakmadığı köşede. Anlatan kişi görünmez; onu şapkası ele verir. Yazar da romanında böyle bir sandalyeye oturur.
+anlat: Yazma görevi: Eski bir fotoğraf, bir boşluk, üç tahmin ve küçük bir kanıt üzerine on–on iki Gürcüce cümle yaz. Tahminleri {-ო} ya da {ალბათ} ile kur; kanıtı yalnız göster. “Tutmak”ın en az iki Gürcüce karşılığını kullan.
+[dene]
+sec|Sandalyede ne duruyor?|bir şapka|bir kitap;bir çiçek;bir mektup|{ქუდი დევს}
+sec|“Deniz kıyısında bir oda tuttuk.”|{ზღვასთან ოთახი ვიქირავეთ.}|{ზღვასთან ოთახი დავიჭირეთ.};{ზღვასთან ოთახს შევასრულეთ.};{ზღვასთან ოთახი უჭირავს.}|kiralamak
+sirala|“Elinde şemsiye tutuyor.”|{ხელში ქოლგა უჭირავს.}|{დაიჭირა}|sürüyor: {უჭირავს}
+yaz|“Boş” sözcüğünü Gürcüce yaz.|{ცარიელი}||{ცარი-ელი}
+dinle|{ბურთი ორივე ხელით დაიჭირე!}|Topu iki elinle tut!|Topu iki kez at!;Topa ayağınla vur!;Topu kim tuttu?|{დაიჭირე}
+[test]
+esle|“Tutmak”ı eşleştir.|topu={დაჭერა};elinde={უჭირავს};oda={ქირაობა};sözünü={შესრულება}||Dört tutuş
+sec|Fotoğrafçı neden görünmüyor?|Fotoğrafı o çekiyordu.|Geç kalmıştı.;Köyden değildi.;Hastaydı.|{იღებდა}
+sirala|“Ona hep yer bırakırlardı.”|{მისთვის ყოველთვის ტოვებდნენ ადგილს.}|{ადგილი}|sürekli: nesne {-ს}
+dinle|{სკამი ცარიელია.}|Sandalye boş.|Sandalye kırık.;Sandalye yeni.;Sandalyeye otur.|{ცარიელი}
+sec|Üç tahmin aslında neyi anlatır?|tahmin edenleri|fotoğrafçıyı;sandalyeyi;mevsimi|2. ders
+yaz|“Marangoz” sözcüğünü Gürcüce yaz.|{ხურო}||dört harf
+sec|{პირობა ___.} (sözünü tuttu)|{შეასრულა}|{დაიჭირა};{იქირავა};{უჭირავს}|yerine getirdi
+sec|Anlatıcı ile fotoğrafçı hangi yönden benzer?|İkisi de resimde görünmez.|İkisi de geç kalır.;İkisi de marangozdur.;İkisi de susar ve unutur.|görünmeyen el
+
+@@
+sec|{უთხარი, მოვდივარ___.} (benim adıma)|{-თქო}|{-მეთქი};{-ო};{-ც}|ilet
+esle|Sözcüğü anlamıyla eşleştir.|{ვახშამი}=akşam yemeği;{სუნი}=koku;{ჩრდილი}=gölge;{ტყე}=orman||Yeni sözler
+sirala|“Arkadaşım bana yardım edecek.”|{ჩემი მეგობარი დამეხმარება.}|{დაეხმარება}|bana: {-მ-}
+dinle|{მერე რა?}|Ne olmuş yani?|Sonra ne oldu?;Neden olmasın?;Kim geldi?|omuz silkme
+sec|Daha yaşarken adına halk destanı söylenen kanun kaçağı kimdi?|{არსენა}|{გრაფი სეგედი};{ილია};{ვახტანგი}|Marabda
