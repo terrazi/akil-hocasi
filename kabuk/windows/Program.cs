@@ -28,7 +28,8 @@ sealed class Pencere : Form {
         } catch (WebView2RuntimeNotFoundException) { Hata("Bu bilgisayarda programın penceresini açan Microsoft Edge WebView2 bileşeni yok. Windows 11ʼde hazır gelir; Windows 10ʼda Microsoft Edgeʼi güncellemek ya da Microsoftʼun sitesinden “WebView2 Runtime” kurmak yeterlidir. Kurduktan sonra program internetsiz çalışır."); return; }
         catch (Exception x) { Hata("Program açılamadı. Klasördeki dosyalar eksik olabilir; programı yeniden kurmayı dene.\n\n" + x.Message); return; }
         CoreWebView2 c = web.CoreWebView2; CoreWebView2Settings s = c.Settings; s.AreDefaultContextMenusEnabled = false; s.AreDevToolsEnabled = deneme; s.IsStatusBarEnabled = false; s.AreBrowserAcceleratorKeysEnabled = false; s.IsPasswordAutosaveEnabled = false; s.IsGeneralAutofillEnabled = false; s.IsSwipeNavigationEnabled = false;
-        c.AddWebResourceRequestedFilter("*", CoreWebView2WebResourceContext.All); c.WebResourceRequested += Istek; c.WebMessageReceived += Ileti; c.NewWindowRequested += delegate (object g, CoreWebView2NewWindowRequestedEventArgs e) { e.Handled = true; };
+        Yaz("surum " + ortam.BrowserVersionString); string ym = deneme ? Environment.GetEnvironmentVariable("DIL_YONTEM") ?? "0" : "0";
+        try { if (ym == "1") c.AddWebResourceRequestedFilter(Kok + "*", CoreWebView2WebResourceContext.All, CoreWebView2WebResourceRequestSourceKinds.All); else c.AddWebResourceRequestedFilter("*", CoreWebView2WebResourceContext.All); } catch (Exception x) { Yaz("suzgec " + x); } c.WebResourceRequested += Istek; c.WebMessageReceived += Ileti; c.NewWindowRequested += delegate (object g, CoreWebView2NewWindowRequestedEventArgs e) { e.Handled = true; };
         c.NavigationStarting += delegate (object g, CoreWebView2NavigationStartingEventArgs e) { if (!e.Uri.StartsWith(Kok)) e.Cancel = true; };
         c.ProcessFailed += delegate (object g, CoreWebView2ProcessFailedEventArgs e) { if (e.ProcessFailedKind != CoreWebView2ProcessFailedKind.BrowserProcessExited) try { c.Reload(); } catch { } };   // kayıtlar depoda durur
         await c.AddScriptToExecuteOnDocumentCreatedAsync("window.DIL_KAYIT=" + js.Serialize(KayitOku()) + ";"); c.Navigate(Kok + "index.html");
@@ -37,12 +38,16 @@ sealed class Pencere : Form {
 
     /* ---- dosyalar: ağdan hiçbir şey istenmez ---- */
     static readonly Dictionary<string, string> Tur = new Dictionary<string, string> { { ".html", "text/html; charset=utf-8" }, { ".js", "text/javascript; charset=utf-8" }, { ".webp", "image/webp" }, { ".mp3", "audio/mpeg" }, { ".png", "image/png" } };
-    void Istek(object g, CoreWebView2WebResourceRequestedEventArgs e) {
+    /* yalnız --deneme: gerçek bilgisayar sınamasında iz bırakır */
+    void Yaz(string m) { if (deneme) try { File.AppendAllText(Path.Combine(veri, "gunluk.txt"), m + "\r\n"); } catch { } }
+    void Istek(object g, CoreWebView2WebResourceRequestedEventArgs e) { try { Karsila(e); } catch (Exception x) { Yaz("istek " + x); } }
+    void Karsila(CoreWebView2WebResourceRequestedEventArgs e) {
         string u = e.Request.Uri; if (u.StartsWith("data:") || u.StartsWith("blob:")) return; byte[] b = null; string t = "application/octet-stream";
         if (u.StartsWith(Kok)) try {
             string y = Uri.UnescapeDataString(new Uri(u).AbsolutePath.TrimStart('/')); b = pak.Al(y); if (b != null) t = "audio/webm"; else {
                 string p = Path.GetFullPath(Path.Combine(yer, y.Replace('/', Path.DirectorySeparatorChar))); if (p.StartsWith(yer + Path.DirectorySeparatorChar) && File.Exists(p)) { b = File.ReadAllBytes(p); if (!Tur.TryGetValue(Path.GetExtension(p), out t)) t = "application/octet-stream"; } }
         } catch { b = null; }
+        Yaz(u.Substring(0, Math.Min(90, u.Length)) + " " + (b == null ? -1 : b.Length));
         e.Response = b == null ? ortam.CreateWebResourceResponse(null, 404, "Yok", "") : ortam.CreateWebResourceResponse(new MemoryStream(b), 200, "OK", "Content-Type: " + t + "\r\nContent-Length: " + b.Length + "\r\nCache-Control: no-store");
     }
 

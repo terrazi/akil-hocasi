@@ -6,9 +6,6 @@ on:
     paths: ['.github/workflows/dil-programi.yml', 'deneme/**', 'kabuk/deneme/**']
 permissions:
   contents: read
-concurrency:
-  group: dil-programi-deneme
-  cancel-in-progress: true
 jobs:
   paket:
     runs-on: ubuntu-24.04
@@ -28,6 +25,7 @@ jobs:
         with: { name: dil-paket, path: cikti/, retention-days: 7 }
   android:
     needs: paket
+    concurrency: { group: 'dil-android-${{ matrix.api }}', cancel-in-progress: true }
     runs-on: ubuntu-latest
     timeout-minutes: 45
     strategy:
@@ -57,6 +55,7 @@ jobs:
           retention-days: 7
   windows:
     needs: paket
+    concurrency: { group: dil-windows, cancel-in-progress: true }
     runs-on: windows-latest
     timeout-minutes: 30
     steps:
@@ -73,7 +72,8 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: dil-windows, path: goruntu/, retention-days: 7 }
-  iphone:
+  iphone:   # Mac sırası uzun sürebiliyor: süren iş kesilmez
+    concurrency: { group: dil-iphone, cancel-in-progress: false }
     runs-on: macos-15
     timeout-minutes: 50
     steps:

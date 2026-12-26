@@ -7,6 +7,7 @@ const sure = (p, ms, y) => Promise.race([p.catch(e => 'hata ' + e), B(ms).then((
 const T = async s => { const e = await bekle(() => Q('[data-is="' + s + '"]')); if (!e) { bak('düğme ' + s, false); return false; } e.click(); await B(120); return true; };
 const tasma = () => document.documentElement.scrollWidth - innerWidth;
 try {
+  if (!await bekle(() => window.UYG, 40000)) R.hata.push('sayfa kurulmadı: ' + document.readyState + ' ' + document.title + ' ' + document.documentElement.outerHTML.length);   /* sayfa daha yükleniyor olabilir */
   R.tarayici = navigator.userAgent; R.ekran = [innerWidth, innerHeight, devicePixelRatio]; R.kabuk = Kabuk.ad; bak('kabuk', Kabuk.ad === BEKLENEN, Kabuk.ad); bak('ses paketi', window.DIL_SES !== false);
   if (ASAMA === 1) {
     bak('ilk açılışta kişi yok', Depo.profiller().length === 0); await T('yeni'); const a = await bekle(() => Q('#pad')); a.value = 'Deneme'; a.dispatchEvent(new Event('input', { bubbles: true })); await T('kaydet'); bak('dil ekranı', await bekle(() => Q('.dil')));
