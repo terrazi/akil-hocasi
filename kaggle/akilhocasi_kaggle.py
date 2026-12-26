@@ -1251,6 +1251,24 @@ def rapor_yaz(yol: Path, bilgi: dict, secilen: list[dict]) -> None:
 
 
 # ---------------------------------------------------------------------------- komut satırı
+def iptal_kaydi(arg) -> dict | None:
+    """kaggle/iptal.json'da bu çalıştırmanın ayarlarıyla eşleşen, süresi dolmamış kayıt. Kaggle'da kuyrukta bekleyen
+    eski bir defter sürümünü iptal edecek API yok (26 Aralık: aynı defterin iki sürümü kuyruğa girdi; ikisi birlikte
+    başlarsa kalan kotayı paylaşıp ikisi de yarıda kalırdı): eşleşen sürüm başlar başlamaz çıkar."""
+    try:
+        kayitlar = json.loads((KOK / "kaggle" / "iptal.json").read_text("utf-8"))
+    except (OSError, ValueError):
+        return None
+    bugun = time.strftime("%Y-%m-%d", time.gmtime())
+    for k in kayitlar if isinstance(kayitlar, list) else []:
+        if k.get("komut") != arg.komut or str(k.get("son", "9999")) < bugun:
+            continue
+        if all(str(getattr(arg, a.replace("-", "_"), None)) == str(d) for a, d in k.items()
+               if a not in ("komut", "son", "not")):
+            return k
+    return None
+
+
 def main() -> None:
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     alt = p.add_subparsers(dest="komut", required=True)
@@ -1316,6 +1334,9 @@ def main() -> None:
     arg = p.parse_args()
     GECICI.mkdir(parents=True, exist_ok=True)
     CALISMA.mkdir(parents=True, exist_ok=True)
+    if arg.komut != "ogren" and (k := iptal_kaydi(arg)) is not None:
+        bildir(f"Bu defter sürümü iptal listesinde, çalışmadan çıkılıyor: {k.get('not', k)}")
+        return
     {"veri": veri, "egit": egit, "ogren": ogren, "sinav": sinav}[arg.komut](arg)
 
 

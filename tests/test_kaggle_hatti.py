@@ -318,3 +318,16 @@ def test_paylasilan_derleme_acilmis_klasorden_alinir(hat_modulu, tmp_path, monke
     monkeypatch.setattr(hat_modulu, "llama_calisiyor", lambda k: True)
     k = hat_modulu.llama_hazirla(gpu=True)
     assert (k / "llama-server").is_file() and (k / "libllama.so").is_file()
+
+
+def test_iptal_listesindeki_defter_surumu_calismaz(hat_modulu, tmp_path, monkeypatch):
+    from types import SimpleNamespace as N
+    (tmp_path / "kaggle").mkdir()
+    (tmp_path / "kaggle" / "iptal.json").write_text(json.dumps([
+        {"komut": "egit", "sure_saat": 7.8, "isinma": "akilhocasi-4b-20261226", "son": "2099-01-01", "not": "eski"},
+        {"komut": "egit", "sure_saat": 5.0, "son": "2000-01-01"}]), "utf-8")
+    monkeypatch.setattr(hat_modulu, "KOK", tmp_path)
+    assert hat_modulu.iptal_kaydi(N(komut="egit", sure_saat=7.8, isinma="akilhocasi-4b-20261226"))["not"] == "eski"
+    assert hat_modulu.iptal_kaydi(N(komut="egit", sure_saat=7.6, isinma="akilhocasi-4b-20261226")) is None
+    assert hat_modulu.iptal_kaydi(N(komut="egit", sure_saat=5.0, isinma="")) is None          # süresi dolmuş
+    assert hat_modulu.iptal_kaydi(N(komut="veri", sure_saat=7.8, isinma="akilhocasi-4b-20261226")) is None
