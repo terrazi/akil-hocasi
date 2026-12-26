@@ -543,7 +543,11 @@ def egit(arg) -> None:
     birlestir(turlar, veri_k)
     bildir(f"{len(turlar)} veri turu birleştirildi")
     hf_kimlik, katalog_kimlik, bellek = OGRENCILER[arg.ogrenci]
-    ornekler = ornekleri_oku([veri_k / "ornekler.jsonl"])
+    atilan: dict = {}
+    ornekler = ornekleri_oku([veri_k / "ornekler.jsonl"], atilan)
+    if atilan:
+        bildir("Gerekçesiz (uygulama bölümü boş) doğrudan hüküm örnekleri atıldı: "
+               + ", ".join(f"{a.split(':')[1]} {n}" for a, n in sorted(atilan.items())))
     secilen = dengele(ornekler)
     bildir(f"{len(ornekler)} geçerli örnek, dengelenmiş {len(secilen)}: "
            + ", ".join(f"{g} {sum(1 for o in secilen if o['gorev'] == g)}" for g in sorted({o['gorev'] for o in secilen})))

@@ -181,3 +181,23 @@ def test_dogrulanmis_taslak_ve_sik_sema():
     s = sik_sema({"type": "object", "properties": {"a": {"type": "array", "maxItems": 8}, "b": {"type": "array",
                                                                                               "maxItems": 2}}})
     assert s["properties"]["a"]["maxItems"] == 4 and s["properties"]["b"]["maxItems"] == 2
+
+
+def test_gerekcesiz_dogrudan_hukum_ornegi_egitime_girmez(tmp_path):
+    """Muhakeme ilkesi gerekçeli uygulama bölümüyle ölçülür: bölümü boş doğrudan hüküm örneği atılır; hüküm yok
+    cevabı, kısa cevabı olmayan ve sentez dışı görevler etkilenmez."""
+    def satir(i, gorev, cevap):
+        return {"gorev": gorev, "bolum": "egitim", "messages": [{"role": "user", "content": f"q{i}"}],
+                "cevap": json.dumps(cevap, ensure_ascii=False)}
+    gerekceli = {"kisa_cevap": [{"metin": "İzin 20 gündür."}], "dogrudan_cevap": True, "guven": "kesin",
+                 "uygulama": [{"metin": "Şart: bir yıl hizmet — Bu durumda: karşılanıyor."}]}
+    gerekcesiz = {**gerekceli, "uygulama": []}
+    yok = {"kisa_cevap": [], "dogrudan_cevap": False, "guven": "hukum_yok", "uygulama": []}
+    dosya = tmp_path / "o.jsonl"
+    dosya.write_text("\n".join(json.dumps(x, ensure_ascii=False) for x in [
+        satir(1, "sentez", gerekceli), satir(2, "sentez", gerekcesiz), satir(3, "duzeltme", gerekcesiz),
+        satir(4, "sentez", yok), satir(5, "cozumleme", {"personel_turu": "4/A", "alt_sorular": []})]), "utf-8")
+    sayac: dict = {}
+    kalan = ornekleri_oku([dosya], sayac)
+    assert [o["messages"][0]["content"] for o in kalan] == ["q1", "q4", "q5"]
+    assert sayac == {"gerekcesiz:sentez": 1, "gerekcesiz:duzeltme": 1}

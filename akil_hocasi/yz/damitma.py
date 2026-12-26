@@ -462,7 +462,11 @@ class Damitici:
             if durust_yok and not atilan:
                 gecerli[i] = v
             elif (not dayanak_yok and not celiskili and v.get("dogrudan_cevap") is not False
-                  and temiz_v.get("kisa_cevap") and toplam and atilan <= 0.4 * toplam):
+                  and temiz_v.get("kisa_cevap") and toplam and atilan <= 0.4 * toplam
+                  and (_dolu(temiz_v.get("uygulama")) or not _dolu(v.get("uygulama")))):
+                # Ayıklama gerekçeli uygulama bölümünü bütünüyle silmemeli: kaynağa birebir dayanmayan uygulama
+                # cümleleri sınamada en çok çıkanlardır; bölümü boş örneklerle eğitilen model gerekçeyi atlıyordu
+                # (19 ve 26 Aralık modellerinde muhakeme ilkesi 0.91 → 0.83/0.85, kapı geçilemedi).
                 gecerli[i] = temiz_v
         son_duzeltme = max((i for i in gecerli if kayit[i].gorev == "duzeltme"), default=None)
         for i, k in enumerate(kayit):
@@ -660,8 +664,25 @@ GOREV_PAYLARI = {"sentez": 0.32, "cozumleme": 0.16, "elestiri": 0.10, "duzeltme"
                  "yazi_duzeltme": 0.03, "soru": 0.08, "ders": 0.06, "diger": 0.0, "ogretmen": 0.0}
 
 
-def ornekleri_oku(dosyalar: list[Path]) -> list[dict]:
-    """Örnek dosyalarını okur; yinelenenleri (aynı istem) ve eğitim dışı görevleri ayıklar."""
+def _dolu(ogeler) -> bool:
+    return isinstance(ogeler, list) and any(
+        str(o.get("metin", "") if isinstance(o, dict) else o).strip() for o in ogeler)
+
+
+def gerekcesiz(o: dict) -> bool:
+    """Doğrudan hüküm veren sentez/düzeltme örneğinde gerekçeli uygulama bölümü boş mu? Muhakeme ilkesi
+    (olgu → kural → şartlar → sonuç) bu bölümle ölçülür; boş örnekler modele gerekçeyi atlamayı öğretir."""
+    if o.get("gorev") not in ("sentez", "duzeltme"):
+        return False
+    v = _json_gecerli(o.get("cevap", ""))
+    if not v or v.get("dogrudan_cevap") is False or v.get("guven") == "hukum_yok" or not _dolu(v.get("kisa_cevap")):
+        return False
+    return not _dolu(v.get("uygulama"))
+
+
+def ornekleri_oku(dosyalar: list[Path], sayac: dict | None = None) -> list[dict]:
+    """Örnek dosyalarını okur; yinelenenleri (aynı istem), eğitim dışı görevleri ve gerekçesiz (uygulama bölümü
+    boş) doğrudan hüküm örneklerini ayıklar. sayac verilirse atılanlar nedenine göre sayılır."""
     gorulen, cikti = set(), []
     for d in dosyalar:
         if not Path(d).is_file():
@@ -677,6 +698,10 @@ def ornekleri_oku(dosyalar: list[Path]) -> list[dict]:
             if anahtar in gorulen:
                 continue
             gorulen.add(anahtar)
+            if gerekcesiz(o):
+                if sayac is not None:
+                    sayac[f"gerekcesiz:{o['gorev']}"] = sayac.get(f"gerekcesiz:{o['gorev']}", 0) + 1
+                continue
             cikti.append(o)
     return cikti
 
