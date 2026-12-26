@@ -45,5 +45,6 @@ async def m():
             H=[K[i*(N//60)] for i in range(60)]; V=['','bella/','michael/','emma/']; H=['ses/'+V[k[16]]+k[:16].hex()[:2]+'/'+k[:16].hex()+'.mp3' for k in H]
             t=await g.evaluate("async H=>{const a=new OfflineAudioContext(1,1,48000);let s=0,k=0;for(const y of H){try{const d=await a.decodeAudioData(await (await fetch(y)).arrayBuffer());s+=d.duration;k++}catch(e){}}return [k,Math.round(s)]}",H)
             cal=await g.evaluate("async H=>[await Ses.cal('x1',H[0]),await Ses.cal('x2',H[1],.7),await Ses.cal('x3','ses/ha/harf00.mp3')]",H); print(ad,'| geri',L,x,'| çözülen',t,'çalan',cal,'| dış istek',dis,'yok',yok[:3],'hata',er,'|',S)
+            assert await g.locator('.sesyok').count()==0; await g.evaluate("window.DIL_SES=false;UYG.git([])"); await g.wait_for_selector('.sesyok'); await g.screenshot(path='/tmp/kar/sesyok.png'); await g.evaluate("delete window.DIL_SES")
             await g.evaluate("UYG.git(['ka','alfabe'])"); await g.wait_for_timeout(400); n=await g.evaluate("__k.length"); await g.evaluate("Depo.yaz('x',1);dilArkaPlan()"); assert await g.evaluate("__k.length")==n+1
 asyncio.run(m())

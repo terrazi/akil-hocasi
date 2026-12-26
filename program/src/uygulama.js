@@ -92,7 +92,7 @@ function Uygulama(kok) {
 
   /* ---- dil seçimi ---- */
   async function diller() {
-    const n = no, p = Depo.profil(), k = cerceve('', false); kok.querySelector('.ub h1').textContent = 'Merhaba ' + p.ad; h('p', { class: 'ack' }, k, 'Hangi dili çalışacaksın?'); const g = h('div', { class: 'diller' }, k);
+    const n = no, p = Depo.profil(), k = cerceve('', false); kok.querySelector('.ub h1').textContent = 'Merhaba ' + p.ad; h('p', { class: 'ack' }, k, 'Hangi dili çalışacaksın?'); if (window.DIL_SES === false) h('p', { class: 'sesyok' }, k, 'Ses paketi henüz kopyalanmadı. ses.pak ve ses.dzn dosyalarını Dosyalar uygulamasında “Dil Programı” klasörüne koyup buraya dön.'); const g = h('div', { class: 'diller' }, k);
     for (const d of Object.keys(DILLER)) {
       const x = DILLER[d], b = dugme(g, 'dil ' + d, 'dil-' + d, function () { git([d]); }); h('span', { class: 'harfler', lang: d, 'aria-hidden': 'true' }, b, x.harf); h('b', {}, b, x.ad); h('span', { class: 'oz', lang: d }, b, x.oz); const a = h('small', {}, b, ' ');
       dizin(d).then(function (D) { if (n !== no) return; const P = puanlar(d); if (!say(P)) { a.textContent = 'Yeni başlıyorsun'; return; } const s = siradaki(D, d); a.textContent = s ? s.k.toUpperCase() + ' · ' + (s.u.d ? s.u.n.replace(/^0/, '') + '. ünite' : s.u.tr) : 'Bütün dersler bitti!'; }).catch(function () { });

@@ -70,24 +70,34 @@ if d=='en':
         a=EN.generate(u,sid=int(ton) if ton else 7,speed=.85 if len(u.split())==1 else .92); bitir(u,ton,h,np.array(a.samples),a.sample_rate)
 else:
     KISA=[q for q in J if len(q[0].split())<=3]; UZUN=[q for q in J if len(q[0].split())>3]
-    def tekli(u,ton,h,al,bas):
-        tek=len(u.split())<=3
-        for n in range(bas,6):
-            M,hz=AD[n%4]; q=np.array(M.generate(u,speed=hz if tek else hz+.05).samples); e,m=olc.cer(u,olc2.sozcuk(q) if tek else olc.duy(q,22050)); al.append((e,n,q))
-            if e==0: break
-        e,_,x=min(al,key=lambda q:q[:2]); bitir(u,ton,h,x,22050,[e,olc.cer(u,'')[1]])
+    def toplu(L):   # [(metin, ses)] parçaları giriş cümlesinin ardında tek tanımada denetlenir → her birinin harf hatası
+        z=[olc2.G*.7]
+        for _,x in L: z+=[np.zeros(6000),x/abs(x).max()*.7]
+        return bol([olc.tem(u) for u,_ in L],olc2.kuyruk(olc.duy(np.concatenate(z),22050)))
+    def uret(u,n,tek): M,hz=AD[n%4]; return np.array(M.generate(u,speed=hz if tek else hz+.05).samples)
+    def tekli(u,ton,h):
+        tek=len(u.split())<=3; m=max(1,len(olc.tem(u))); al=[]
+        if tek:   # altı aday üçerli gruplarla: giriş cümlesi her aday için yeniden tanınmaz
+            for g in((0,1,2),(3,4,5)):
+                X=[uret(u,n,True) for n in g]; al+=list(zip(toplu([(u,x) for x in X]),g,X))
+                if min(a[0] for a in al)==0: break
+                q=min(al,key=lambda q:q[:2])   # gruplu tanıma biraz daha sert: en iyi aday bir de tek başına dinlenir
+                if q[0]<=max(1,.2*m) and olc.cer(u,olc2.sozcuk(q[2]))[0]==0: al.append((0,)+q[1:]); break
+        else:   # cümle: hatasız çıkınca, ya da en iyi sonuç (en çok 1 harf ya da %3) üç kez aynı gelince durulur; bu fark tanımanın kendi yanılmasıdır
+            for n in range(6):
+                x=uret(u,n,False); al.append((olc.cer(u,olc.duy(x,22050))[0],n,x)); e=min(a[0] for a in al)
+                if e==0 or (e<=max(1,.03*m) and sum(a[0]==e for a in al)>2): break
+        e,_,x=min(al,key=lambda q:q[:2]); bitir(u,ton,h,x,22050,[int(e),m])
     for i in range(0,len(KISA),4):   # dörtlü ön eleme: hepsi tek tanımada; hatasız çıkan kabul, ötekiler tek tek
         if gec(): break
         g=KISA[i:i+4]; X=[np.array(AD[0][0].generate(u,speed=AD[0][1]).samples) for u,_,_ in g]
-        z=[olc2.G*.7]
-        for x in X: z+=[np.zeros(6000),x/abs(x).max()*.7]
-        E=bol([olc.tem(u) for u,_,_ in g],olc2.kuyruk(olc.duy(np.concatenate(z),22050)))
+        E=toplu([(q[0],x) for q,x in zip(g,X)])
         for (u,ton,h),x,e in zip(g,X,E):
             if e==0: bitir(u,ton,h,x,22050,[0,len(olc.tem(u))])
-            else: tekli(u,ton,h,[],0)
+            else: tekli(u,ton,h)
     for u,ton,h in UZUN:
         if gec(): break
-        tekli(u,ton,h,[],0)
+        tekli(u,ton,h)
 for f in F: f.result()
 json.dump(RAP,open(RF,'w'),ensure_ascii=False)
 v=list(RAP.values())

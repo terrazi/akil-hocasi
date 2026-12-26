@@ -18,6 +18,12 @@ final class Pak {
         d = [UInt8](x)
         n = Int(d[8]) << 24 | Int(d[9]) << 16 | Int(d[10]) << 8 | Int(d[11])
         f = h
+        // kopyalama yarım kaldıysa paket yok sayılır: son kaydın bitişi dosya boyuna eşit olmalı
+        guard n > 0, d.count >= 12 + n * 24 else { return nil }
+        let o = 12 + (n - 1) * 24
+        let u = UInt64(d[o + 17]) << 16 | UInt64(d[o + 18]) << 8 | UInt64(d[o + 19])
+        let y = UInt64(d[o + 20]) << 24 | UInt64(d[o + 21]) << 16 | UInt64(d[o + 22]) << 8 | UInt64(d[o + 23])
+        guard let b = try? h.seekToEnd(), b == y + u else { return nil }
     }
 
     /// yol: "ses/ab/(32 hane).mp3" ya da "ses/emma/ab/(32 hane).mp3"; pakette yoksa nil
@@ -50,8 +56,11 @@ final class Pak {
 
 /// dil://program/... isteklerini uygulamanın içindeki dosyalardan karşılar.
 final class Dosyalar: NSObject, WKURLSchemeHandler {
-    private let kok = Bundle.main.bundleURL.appendingPathComponent("program", isDirectory: true).standardizedFileURL
-    private lazy var pak = Pak(kok)
+    private static let kok = Bundle.main.bundleURL.appendingPathComponent("program", isDirectory: true).standardizedFileURL
+    /// Ses paketi: önce Dosyalar uygulamasından konan (Belgeler), yoksa uygulamanın içindeki. Böylece haftalık yenilemede ses paketi yeniden taşınmaz.
+    static let belgeler = FileManager.default.urls(for: .documentDirectory, in: .userDomainMask)[0]
+    let pak: Pak?
+    override init() { pak = Pak(Dosyalar.belgeler) ?? Pak(Dosyalar.kok); super.init() }
     private static let tur = ["html": "text/html; charset=utf-8", "js": "text/javascript; charset=utf-8", "webp": "image/webp", "mp3": "audio/mpeg"]
 
     func webView(_ w: WKWebView, start i: WKURLSchemeTask) {
@@ -60,8 +69,8 @@ final class Dosyalar: NSObject, WKURLSchemeHandler {
         var t = "audio/webm"
         var b = pak?.al(y)
         if b == nil {
-            let p = kok.appendingPathComponent(y).standardizedFileURL
-            if p.path.hasPrefix(kok.path + "/") { b = try? Data(contentsOf: p); t = Dosyalar.tur[p.pathExtension] ?? "application/octet-stream" }
+            let p = Dosyalar.kok.appendingPathComponent(y).standardizedFileURL
+            if p.path.hasPrefix(Dosyalar.kok.path + "/") { b = try? Data(contentsOf: p); t = Dosyalar.tur[p.pathExtension] ?? "application/octet-stream" }
         }
         var kod = b == nil ? 404 : 200
         var v = b ?? Data()
@@ -114,12 +123,13 @@ final class Ekran: UIViewController, WKScriptMessageHandler, WKNavigationDelegat
         view.backgroundColor = zemin
         try? AVAudioSession.sharedInstance().setCategory(.playback)   // sessiz anahtarı açıkken de duyulsun
         let a = WKWebViewConfiguration()
-        a.setURLSchemeHandler(Dosyalar(), forURLScheme: "dil")
+        let dosyalar = Dosyalar(), sesli = dosyalar.pak != nil
+        a.setURLSchemeHandler(dosyalar, forURLScheme: "dil")
         a.allowsInlineMediaPlayback = true
         a.mediaTypesRequiringUserActionForPlayback = []
         a.userContentController.add(self, name: "dil")
         let j = (try? JSONEncoder().encode([Kayit.oku()])).flatMap { String(data: $0, encoding: .utf8) } ?? "[\"\"]"
-        a.userContentController.addUserScript(WKUserScript(source: "window.DIL_KAYIT=\(j)[0];", injectionTime: .atDocumentStart, forMainFrameOnly: true))
+        a.userContentController.addUserScript(WKUserScript(source: "window.DIL_KAYIT=\(j)[0];window.DIL_SES=\(sesli);", injectionTime: .atDocumentStart, forMainFrameOnly: true))
         web = WKWebView(frame: view.bounds, configuration: a)
         web.autoresizingMask = [.flexibleWidth, .flexibleHeight]
         web.isOpaque = false
@@ -130,9 +140,14 @@ final class Ekran: UIViewController, WKScriptMessageHandler, WKNavigationDelegat
         web.navigationDelegate = self
         view.addSubview(web)
         ac()
+        if !sesli {   // klasör Dosyalar'da görünsün diye bir not bırakılır; paket konup programa dönülünce ekran yeniden kurulur
+            try? Data("ses.pak ve ses.dzn dosyalarını bu klasöre koyup programa dönün.\n".utf8).write(to: Dosyalar.belgeler.appendingPathComponent("Ses paketini buraya koyun.txt"))
+            NotificationCenter.default.addObserver(self, selector: #selector(sesGeldiMi), name: UIApplication.didBecomeActiveNotification, object: nil)
+        }
         NotificationCenter.default.addObserver(forName: UIApplication.willResignActiveNotification, object: nil, queue: .main) { [weak self] _ in self?.web.evaluateJavaScript("window.dilArkaPlan&&dilArkaPlan()", completionHandler: nil) }
     }
 
+    @objc private func sesGeldiMi() { if Pak(Dosyalar.belgeler) != nil { NotificationCenter.default.removeObserver(self); view.window?.rootViewController = Ekran() } }
     private func ac() { web.load(URLRequest(url: URL(string: "dil://program/index.html")!)) }
     func webViewWebContentProcessDidTerminate(_ w: WKWebView) { ac() }   // bellek darlığında sayfa kapanırsa yeniden açılır; kayıtlar durur
     func webView(_ w: WKWebView, decidePolicyFor a: WKNavigationAction, decisionHandler: @escaping (WKNavigationActionPolicy) -> Void) { decisionHandler(a.request.url?.scheme == "dil" ? .allow : .cancel) }

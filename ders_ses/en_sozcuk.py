@@ -1,6 +1,6 @@
 # İngilizce TEK SÖZCÜK sesleri: Kokoro tek sözcükte başa/sona "a, the, here" gibi ses ekliyor (kullanıcı 25.12 15:43). Bunlar Kokoro 1.0 ile kısa bir kalıbın içinde söyletilip kesilir, iki İngilizce tanımayla denetlenir; yalnız sözcüğün kendisi duyulan kayıt seçilir.
 # python3 en_sozcuk.py <liste.json|a1..c2> <dakika> <0|1>
-import sys,os,re,glob,json,hashlib,subprocess,time,numpy as np,soundfile as sf,sherpa_onnx as s
+import sys,os,re,glob,json,hashlib,shutil,subprocess,time,numpy as np,soundfile as sf,sherpa_onnx as s
 Y='/home/claude/dil/ders_ses/'; I='/home/claude/dil/indir/'; ne,dk,PC=sys.argv[1],float(sys.argv[2]),int(sys.argv[3]); t0=time.time()
 if ne.endswith('.json'): W=list(json.load(open(ne)))
 elif os.environ.get('TUR')=='cumle':   # anlatıcının 4+ sözcüklük metinleri, bütün olarak
@@ -17,7 +17,7 @@ def duy2(x,sr):
     st=N.create_stream(); st.accept_waveform(sr,np.concatenate([np.zeros(sr//4),x/max(1e-6,abs(x).max())*.7,np.zeros(sr//4)]).astype('float32')); N.decode_stream(st); return st.result.text.strip()
 def enpuan(t,x,sr):   # iki tanımadan iyisi; hızlı olan önce
     h=duy2(x,sr); p=puan(t,h)
-    if p==0: return p,h
+    if p==0 or (CUM and p<=.08): return p,h   # cümlede eşiğin altındaysa ikinci tanımaya gerek yok
     g=duy(x,sr); return min((p,h),(puan(t,g),g))
 KM=I+'kokoro-multi-lang-v1_0/'; AD=os.environ.get('SES','heart'); KSID=int(os.environ.get('SID') or dict(heart=3,bella=2,michael=16,emma=21)[AD])   # 3 af_heart (Amerikan kadın), 2 af_bella, 16 am_michael, 21 bf_emma (İngiliz)
 KT=s.OfflineTts(s.OfflineTtsConfig(model=s.OfflineTtsModelConfig(kokoro=s.OfflineTtsKokoroModelConfig(model=KM+'model.onnx',voices=KM+'voices.bin',tokens=KM+'tokens.txt',data_dir=KM+'espeak-ng-data',lexicon=KM+('lexicon-gb-en.txt' if KSID>=20 else 'lexicon-us-en.txt')),num_threads=1)))
@@ -63,8 +63,9 @@ def puan(t,h):
     return uz(a,b.replace(' ',''))/max(1,len(a))+.5*(abs(len(b.split())-len(nrm(t).split())) if b else 1)     # fazladan sözcük ağır cezalı
 def kirp(x,sr):   # baştaki ve sondaki boşluğu at
     k=sr//100; e=np.array([np.sqrt(np.mean(x[i:i+k]**2)) for i in range(0,len(x)-k,k)]); v=np.where(e>.02*e.max())[0]; a=max(0,v[0]*k-int(.03*sr)); b=min(len(x),(v[-1]+1)*k+int(.06*sr)); return x[a:b]
-def isle(x,sr,hedef):   # son dosyaya giden işleme; dönen ses, dosyadan yeniden okunmuş hâlidir
+def isle(x,sr,hedef,geri=True):   # son dosyaya giden işleme; dönen ses, dosyadan yeniden okunmuş hâlidir
     x=kirp(x,sr); f='/tmp/es_%d.wav'%PC; sf.write(f,x/abs(x).max()*.85,sr); subprocess.run(['ffmpeg','-v','error','-y','-i',f,'-af','highpass=f=70,adelay=40,apad=pad_dur=0.1,loudnorm=I=-18:TP=-2:LRA=7','-ar','24000','-ac','1','-b:a','48k',hedef],check=True)
+    if not geri: return
     return np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',hedef,'-ar','16000','-ac','1','-f','f32le','-'],capture_output=True).stdout,'float32')
 TR='cumle' if os.environ.get('TUR')=='cumle' else 'sozcuk'; EK='' if AD=='heart' else AD+'_'; CK=os.environ.get('CIK') or Y+('ses/' if AD=='heart' else f'ses_{AD}/'); os.makedirs(CK,exist_ok=True)   # başka sesler ders_ses/ses_<ad>/ içinde, dosya adı aynı
 RF=(os.environ.get('CIK') or Y)+f'rapor_en_{TR}_{EK}{PC}.json'; RAP=json.load(open(RF)) if os.path.exists(RF) else {}
@@ -72,16 +73,16 @@ HEP={}; [HEP.update(json.load(open(f))) for f in glob.glob((os.environ.get('CIK'
 W=[t for t in W if t not in HEP][PC::2]; HZ=(.85,.8,.92,.75,.88,.82,.95,.78)
 for n,t in enumerate(W):
     if time.time()-t0>dk*60: break
-    en=(9,None,0,'')
+    en=(9,None,0,''); hazir=False
     for k in range(DEN):
         r=soyle(t,k)
         if r is None: continue
         x,sr=r; p,h=enpuan(t,x,sr)
         if p<=.05 and not CUM:   # iki kez: ham kayıt ve son dosya
-            p2,h2=enpuan(t,isle(x,sr,'/tmp/es_%d.mp3'%PC),16000); p=max(p,p2); h=h2 if p>.05 else h
+            p2,h2=enpuan(t,isle(x,sr,'/tmp/es_%d.mp3'%PC),16000); p=max(p,p2); h=h2 if p>.05 else h; hazir=p<=ESIK   # denetlenen dosyanın kendisi kullanılır
         if p<en[0]: en=(p,x,sr,h,k)
         if p<=ESIK: break
     if en[1] is None: continue
-    u=t if t[-1] in '.!?' else t.rstrip(',:;')+'.'; hs=hashlib.md5(('en'+u+'None').encode()).hexdigest(); isle(en[1],en[2],CK+(t if os.environ.get('CIK') else hs)+'.mp3')
+    u=t if t[-1] in '.!?' else t.rstrip(',:;')+'.'; hs=hashlib.md5(('en'+u+'None').encode()).hexdigest(); hd=CK+(t if os.environ.get('CIK') else hs)+'.mp3'; shutil.move('/tmp/es_%d.mp3'%PC,hd+'.tmp') if hazir else isle(en[1],en[2],'/tmp/es_%d.mp3'%PC,False) or shutil.move('/tmp/es_%d.mp3'%PC,hd+'.tmp'); os.replace(hd+'.tmp',hd)
     RAP[t]=[round(en[0],2),en[3],en[4]]; json.dump(RAP,open(RF,'w'),ensure_ascii=False)
 print(ne,'yapılan',len(RAP),'kalan',max(0,len(W)-n-1) if W else 0,'temiz',sum(v[0]<=.05 for v in RAP.values()),'sorunlu',{t:v[1] for t,v in RAP.items() if v[0]>.05})
