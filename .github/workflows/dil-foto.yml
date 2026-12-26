@@ -23,7 +23,9 @@ jobs:
           mkdir g; cd g; git init -q -b "$DAL"; git config user.name foto; git config user.email foto@users.noreply.github.com
           git remote add origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}"
           if git fetch -q --depth 1 origin "$DAL" 2>/dev/null; then git reset -q --hard FETCH_HEAD; fi
-          gonder() { git add -A; git commit -qm "$1" || return 0; git push -q origin "HEAD:refs/heads/$DAL"; }
+          gonder() {   # başka iş de aynı dala yazabilir: gönderim çakışırsa dalın son hâli alınır, eksik dosyalar yerine konur
+            git add -A; git commit -qm "$1" || return 0
+            for d in 1 2 3 4 5 6; do git push -q origin "HEAD:refs/heads/$DAL" && return 0; sleep $((d*3)); git fetch -q --depth 1 origin "$DAL"; git reset -q FETCH_HEAD; git ls-files --deleted -z | xargs -0 -r git checkout -q --; git add -A; git commit -qm "$1" || return 0; done; return 1; }
           if [ "$IS" = al ]; then python3 ../depo/gorsel_uzak/foto.py al; gonder "secilenler"; exit 0; fi
           if [ "$IS" = oi ]; then python3 ../depo/gorsel_uzak/foto_oi.py; gonder "oi aday"; exit 0; fi   # kullanıcı yönergesi 26.12 23:19
           if [ "$IS" = px ]; then for ((b=BAS; b<SON; b+=48)); do python3 ../depo/gorsel_uzak/foto_px.py $b $((b+48)); gonder "px $b"; done; exit 0; fi

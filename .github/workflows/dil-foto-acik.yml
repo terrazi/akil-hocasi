@@ -1,0 +1,29 @@
+name: Dil programı görsel arama (anahtarsız depolar)
+# Kullanıcı yönergesi 26.12 23:19 ve 23:31: görsel arama betiği depoda çalışır, serbest kullanımlı fotoğraflar geçici dil-foto-gecici dalına konur. gorev_acik.txt değişince çalışır: "oi", "hf" ya da "hf oi"
+on:
+  push:
+    branches: [dil-programi]
+    paths: ['gorsel_uzak/gorev_acik.txt']
+permissions:
+  contents: write
+concurrency: { group: dil-foto-acik, cancel-in-progress: false }
+jobs:
+  ara:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false, sparse-checkout-cone-mode: false, sparse-checkout: "/gorsel_uzak/", filter: 'blob:none', path: depo }
+      - name: Ara
+        env: { GH_TOKEN: '${{ github.token }}', DAL: dil-foto-gecici }
+        run: |
+          set -eo pipefail
+          python3 -m pip install -q --break-system-packages pillow pyarrow
+          read -r IS < depo/gorsel_uzak/gorev_acik.txt
+          mkdir g; cd g; git init -q -b "$DAL"; git config user.name foto; git config user.email foto@users.noreply.github.com
+          git remote add origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}"
+          if git fetch -q --depth 1 origin "$DAL" 2>/dev/null; then git reset -q --hard FETCH_HEAD; fi
+          gonder() {   # başka iş de aynı dala yazabilir: gönderim çakışırsa dalın son hâli alınır, eksik dosyalar yerine konur
+            git add -A; git commit -qm "$1" || return 0
+            for d in 1 2 3 4 5 6; do git push -q origin "HEAD:refs/heads/$DAL" && return 0; sleep $((d*3)); git fetch -q --depth 1 origin "$DAL"; git reset -q FETCH_HEAD; git ls-files --deleted -z | xargs -0 -r git checkout -q --; git add -A; git commit -qm "$1" || return 0; done; return 1; }
+          for i in $IS; do python3 ../depo/gorsel_uzak/foto_$i.py || echo "$i bitmedi"; gonder "$i aday"; done
