@@ -1,0 +1,293 @@
+@ 1
+tablo: How strong is the link?|Fiil;Gücü|{suggest};işaret eder|{imply};sezdirir ya da gerektirir|{entail};zorunlu kılar
+tablo: Does it follow?|Sav;Çıkar mı?|{It's raining, so the ground is wet.};evet|{The ground is wet, so it has rained.};hayır
+anlat: Mantık mutfakta sınanıyor: boş bir kutu, bir baba, bir kız (konuşma bu ders için yazıldı):
+kon: Father: The tin is empty. It follows that somebody ate the biscuits. = Kutu boş. Demek ki biri bisküvileri yemiş.
+kon: Ruby: Or that nobody filled it. = Ya da kimse doldurmamış.
+kon: Father: There are crumbs on your jumper. = Kazağında kırıntı var.
+kon: Ruby: That suggests biscuits. It doesn't entail them. = Bu bisküviye işaret eder. Zorunlu kılmaz.
+kon: Father: What else could it be? = Başka ne olabilir?
+kon: Ruby: Toast. = Kızarmış ekmek.
+kon: Father: With chocolate on it? = Üstünde çikolatayla mı?
+kon: Ruby: ... I'd like to see my lawyer. = ... Avukatımla görüşmek istiyorum.
+kon: Father: She's at work until six. = Altıya kadar işte.
+anlat: Rubyʼnin ayrımı kusursuzdur: Kırıntı kanıttır, ispat değil. Babanın yolu ise sonucu değil, seçenekleri azaltmaktır: Her yeni olgu ({chocolate}) bir kapıyı daha kapatır. Avukat da büyük olasılıkla annesi!
+yanlis: {It follows from that somebody ate them.}|{It follows that somebody ate them.}|kalıp: {it follows that}
+yanlis: {There is crumbs on your jumper.}|{There are crumbs on your jumper.}|çoğul: {are}
+soz: crumb = kırıntı
+soz: jumper = kazak
+soz: fill = doldurmak
+soz: empty = boş; boşaltmak
+soz: it follows that = demek ki, bundan şu çıkar
+soz: else = başka (what else, who else)
+soz: lawyer = avukat
+orn: What else do you need? = Başka neye gereksinimin var?
+orn: The bottle is empty. = Şişe boş.
+orn: Who else is coming? = Başka kim geliyor?
+[dene]
+sec|{That suggests biscuits.} neyi söyler?|Kanıt vardır ama kesin değildir.|Bisküvi önerilir.;Kesinlikle bisküvidir.;Bisküvi yoktur.|{suggest}
+sec|{There ___ crumbs on the floor.}|{are}|{is};{was};{be}|çoğul
+[test]
+sirala|“Başka kim geliyor?”|{Who else is coming?}|{other}|{else}
+esle|Fiili gücüyle eşleştir.|{suggest}=işaret eder;{entail}=zorunlu kılar;{refute}=çürütür;{assume}=varsayar||Mantık
+dinle|{The bottle is empty.}|Şişe boş.|Şişe dolu.;Şişeyi aç.;Şişe kırık.|{empty}
+
+@ 2
+tablo: Straw or steel?|Cümle;Adam|{So you want children to learn nothing!};samandan|{Have I put it fairly?};çelikten
+tablo: Fair openings|Kalıp;Türkçe|{The strongest form of this view is ...};bu görüşün en güçlü biçimi …|{A reasonable person might say ...};aklı başında biri şöyle diyebilir|{If I understand you, ...};sizi doğru anladıysam …
+anlat: Bir avukat, mesleğinin ilk dersini tarlada almış (bu ders için yazıldı):
+oku: My grandfather made two scarecrows every year, a weak one and a strong one. = Dedem her yıl iki korkuluk yapardı, biri zayıf, biri güçlü.
+oku: The weak one stood by the road, where visitors could admire it. = Zayıfı yol kıyısında dururdu; konuklar onu orada beğenebilirdi.
+oku: The strong one stood in the middle of the beans, and nobody ever saw it. = Güçlüsü fasulyelerin ortasında dururdu ve onu kimse görmezdi.
+oku: "Why not put the good one by the road?" I asked. = “Neden iyisini yol kıyısına koymuyorsun?” diye sordum.
+oku: "Because the crows," he said, "are not by the road." = “Çünkü kargalar,” dedi, “yol kıyısında değil.”
+oku: I became a lawyer, and I think about those beans every day. = Avukat oldum ve o fasulyeleri her gün düşünürüm.
+anlat: Yol kıyısındaki korkuluk alkış içindir, tarladaki iş için. Samandan adamı yıkmak da böyledir: Seyirci sevinir, kargalar gelmeye devam eder. Kendi savını gerçek itirazın geldiği yerde güçlendir.
+yanlis: {Why not to put it there?}|{Why not put it there?}|{why not} + yalın fiil
+yanlis: {I became lawyer.}|{I became a lawyer.}|meslekten önce {a}
+soz: scarecrow = korkuluk
+soz: bean = fasulye
+soz: crow = karga
+soz: weak = zayıf
+soz: admire = beğenmek, hayran kalmak
+soz: by the road = yol kıyısında
+soz: visitor = konuk, ziyaretçi
+orn: Why not ask her yourself? = Neden ona kendin sormuyorsun?
+orn: There's a crow on the roof. = Çatıda bir karga var.
+orn: We stopped at a house by the road. = Yol kıyısında bir evde durduk.
+[dene]
+sec|Güçlü korkuluk neden görünmez bir yerdedir?|Kargalar oradadır.|Çirkindir.;Çalınmasın diye.;Yeni yapılmıştır.|{the beans}
+sec|{She became ___ after the war.}|{a nurse}|{nurse};{the nurse of};{nurses}|meslek + {a}
+[test]
+sirala|“Neden ona kendin sormuyorsun?”|{Why not ask her yourself?}|{to}|{why not} + yalın
+esle|Korkuluğu anlamıyla eşleştir.|yol kıyısındaki=alkış;tarladaki=gerçek itiraz;kargalar=karşı savlar;konuklar=seyirciler||Dedenin dersi
+sec|Hangisi çelikten adam cümlesidir?|{The strongest form of this view is ...}|{So you hate children!};{Everybody knows that's silly.};{You always say that.}|adil özet
+
+@ 3
+tablo: Freedom, piece by piece|İngilizce;Türkçe|{freedom of movement};dolaşım özgürlüğü|{freedom of speech};söz özgürlüğü|{civil liberties};yurttaşlık özgürlükleri
+tablo: The moves of a debate|İngilizce;Türkçe|{motion};önerge|{objection};itiraz|{concession};ödün|{rebuttal};karşılık
+anlat: Aile meclisi toplandı. Gündemde tek önerge var, o da çamurlu (konuşma bu ders için yazıldı):
+kon: Chair: The motion is that the dog may sleep on the bed. = Önerge: Köpek yatakta uyuyabilir.
+kon: Mum: I object. = İtiraz ediyorum.
+kon: Chair: On what grounds? = Hangi gerekçeyle?
+kon: Mum: Mud. = Çamur.
+kon: Sam: I'd like to make a concession. We'll wash his feet. = Bir ödün vermek istiyorum. Ayaklarını yıkarız.
+kon: Mum: All four? = Dördünü de mi?
+kon: Sam: Every night. = Her gece.
+kon: Chair: Does anyone dissent? = Karşı çıkan var mı?
+kon: Mum: The dog hasn't voted. = Köpek oy vermedi.
+kon: Sam: He has. He's already on the bed. = Verdi. Çoktan yatakta.
+anlat: {grounds} hem “gerekçe” hem “toprak, zemin”dir: {On what grounds?} sorusuna {Mud} yanıtı iki anlamda da doğrudur! Köpeğin oyu ise sözle değil, eylemle verilir: Kimi önergeler oylanmadan uygulanır.
+yanlis: {I object this.}|{I object to this.}|itiraz: {to}
+yanlis: {The dog may to sleep here.}|{The dog may sleep here.}|{may} + yalın fiil
+soz: object to = … -e itiraz etmek
+soz: grounds = gerekçe; arazi
+soz: mud = çamur
+soz: vote = oy vermek; oy
+soz: may = … -ebilir (izin, olasılık)
+soz: chair = başkan; sandalye|foto/1fa91
+soz: feet = ayaklar (foot)
+orn: I object to that word. = O sözcüğe itiraz ediyorum.
+orn: You may leave early today. = Bugün erken çıkabilirsiniz.
+orn: Who did you vote for? = Kime oy verdin?
+[dene]
+sec|{On what grounds?} ne sorar?|gerekçeyi|yeri;zamanı;fiyatı|{grounds}
+sec|{I object ___ the noise.}|{to}|{for};{at};{of}|itiraz etmek
+[test]
+sirala|“Bugün erken çıkabilirsiniz.”|{You may leave early today.}|{to}|{may} + yalın
+esle|Hamleyi örneğiyle eşleştir.|{motion}=Köpek yatakta uyusun;{objection}=Çamur;{concession}=Ayaklarını yıkarız;{vote}=Çoktan yatakta||Aile meclisi
+dinle|{Who did you vote for?}|Kime oy verdin?|Oylar sayıldı mı?;Kim oy vermedi?;Oy vermek zorunda mıyım?|{vote for}
+
+@ 4
+tablo: Who said it, on which side?|Cümle;Kim, nerede?|{Close it, and you close them.};Megan, kendi yanında|{It has never seen forty kilometres.};Tariq, karşı yanda|{It's the receipt.};Megan, karşı yanda
+tablo: Bridges in an argument|Kalıp;Türkçe|{I take your point.};Bu konuda haklısın.|{That said, ...};Bununla birlikte …|{Let me put your case.};Senin savını ben söyleyeyim.
+anlat: Münazarada bir kişi hiç konuşmadı: süre tutan. Onun defteri (bu ders için yazıldı):
+oku: I was the timekeeper, so I was not allowed to have an opinion. = Süreyi ben tutuyordum, o yüzden görüşüm olmasına izin yoktu.
+oku: I wrote down the seconds. Tariq, sixty. Megan, fifty-eight. = Saniyeleri yazdım. Tariq altmış. Megan elli sekiz.
+oku: After they changed chairs I wrote: nobody breathed, about four. = Yer değiştirdikten sonra yazdım: Kimse soluk almadı, yaklaşık dört.
+oku: On the bus I sat between them. "So what do you really think?" I said. = Otobüste aralarına oturdum. “Peki gerçekte ne düşünüyorsunuz?” dedim.
+oku: They both looked out of the window, which in our club is called progress. = İkisi de pencereden dışarı baktı; bizim kulüpte buna ilerleme denir.
+oku: I looked at my watch. For the first time that day, I had not been counting. = Saatime baktım. O gün ilk kez saymıyordum.
+anlat: {nobody breathed, about four}: Ölçülmesi istenmeyen tek şeyi de ölçmüştür: şaşkınlığı. İki savunucunun suskunluğu yenilgi değil, düşünmedir. Son cümlede tarafsız kişi de saatini bırakıp düşünmeye başlar.
+yanlis: {I sat among them.} (iki kişi)|{I sat between them.}|iki kişi: {between}
+yanlis: {I wasn't allowed having an opinion.}|{I wasn't allowed to have an opinion.}|{allowed to}
+soz: second = saniye; ikinci
+soz: breathe = soluk almak
+soz: between = arasında (iki şey)
+soz: both = ikisi de
+soz: progress = ilerleme
+soz: club = kulüp
+soz: opinion = görüş, kanı
+orn: She sat between her two sons. = İki oğlunun arasına oturdu.
+orn: Both of them are right. = İkisi de haklı.
+orn: Breathe slowly. = Yavaş soluk al.
+[dene]
+sec|{which in our club is called progress} nasıl bir sestir?|ince alaylı|kızgın;üzgün;resmî|ironi
+sec|{The shop is ___ the bank and the school.}|{between}|{among};{both};{from}|iki şey
+[test]
+sirala|“İkisi de haklı.”|{Both of them are right.}|{is}|{both} çoğul
+esle|Köprüyü anlamıyla eşleştir.|{I take your point}=haklısın;{That said}=bununla birlikte;{Let me put your case}=savını söyleyeyim;{Have I put it fairly?}=adil özetledim mi?||Adil tartışma
+dinle|{Breathe slowly.}|Yavaş soluk al.|Yavaş yürü.;Yavaş konuş.;Soluk alma.|{breathe}
+
+@ 5
+tablo: Three drafts, three answers|Taslak;Annenin yanıtı|{Nobody reads any more.};{That's a man on a bus.}|{as much as two nurses};{Three.}|{a child who could not breathe};{That's the one that keeps me awake.}
+tablo: The arithmetic of the third way|Odalar;Sayı|binadaki;on bir|kütüphaneye gereken;altı|boş kalan;beş
+anlat: İki yıl sonra aynı bina. Artık iki kapısı yok, bir ara kapısı var (bu ders için yazıldı):
+oku: There is a door now between the library and the clinic, and it is never locked. = Şimdi kütüphaneyle sağlık ocağı arasında bir kapı var ve hiç kilitlenmiyor.
+oku: People who come about a cough go home with a novel. = Öksürük için gelenler eve bir romanla dönüyor.
+oku: People who come for a novel are asked to sit down and have their blood pressure taken. = Roman için gelenlerden oturup tansiyonlarını ölçtürmeleri isteniyor.
+oku: On the wall there are two pages in one frame: one side of a sheet, and a photograph of the other. = Duvarda tek çerçevede iki sayfa var: bir yaprağın bir yüzü ve öteki yüzünün fotoğrafı.
+oku: Visitors ask my mother which side is hers. = Ziyaretçiler anneme hangi yüzün onun olduğunu soruyor.
+oku: "I've never been sure," she says. = “Hiç emin olamadım,” diyor.
+anlat: Çerçeve savların eşitliğini korur: Karşı sav atılmamış, fotoğrafı çekilip yan yana asılmıştır. {have their blood pressure taken}: Birine yaptırmak kalıbı ({have} + nesne + 3. biçim). Annenin son sözü yenilgi değil, Millʼin istediği alçakgönüllülüktür.
+yanlis: {I had my hair cutting.}|{I had my hair cut.}|yaptırmak: {have} + nesne + 3. biçim
+yanlis: {Which side is her?}|{Which side is hers?}|adsız: {hers}
+soz: cough = öksürük; öksürmek
+soz: blood pressure = tansiyon
+soz: lock = kilitlemek; kilit
+soz: frame = çerçeve
+soz: novel = roman
+soz: be sure = emin olmak
+soz: side = yan, taraf, yüz
+orn: I had my hair cut yesterday. = Dün saçımı kestirdim.
+orn: Did you lock the door? = Kapıyı kilitledin mi?
+orn: I'm not sure. = Emin değilim.
+[dene]
+sec|Çerçevedeki ikinci sayfa neyin fotoğrafıdır?|aynı yaprağın öteki yüzünün|annenin;sağlık ocağının;meclisin|{the other}
+sec|{I had my photo ___.} (çektirdim)|{taken}|{take};{took};{taking}|{have} + nesne + 3. biçim
+[test]
+sirala|“Dün saçımı kestirdim.”|{I had my hair cut yesterday.}|{cutting}|yaptırmak
+esle|Taslağı türüyle eşleştir.|{Nobody reads}=korkuluk;{three nurses}=sayı;{a child}=insan;{eleven rooms}=üçüncü yol||Savı büyütmek
+sec|“Hiç emin olamadım” sözü neden bir bilgeliktir?|İki yanı da sahiplenir.|Kütüphaneyi unutmuştur.;Fotoğrafı beğenmez.;Soruyu anlamaz.|{never been sure}
+
+@ 6
+tablo: The petition in facts|Ne?;Bilgi|gün;7 Haziran 1866|imza;yaklaşık bin beş yüz|getirenler;{Emily Davies, Elizabeth Garrett}|meclise sunan;{John Stuart Mill}
+tablo: Words for asking|İngilizce;Türkçe|{petition};toplu dilekçe|{signature};imza|{roll};tomar|{vote};oy
+kultur: Karşı tarafı dinlemek kimi zaman onu bir elma tezgâhının altından çıkarmakla başlar. 7 Haziran 1866ʼda iki genç kadın, Emily Davies ile Elizabeth Garrett, Londraʼda parlamentonun büyük taş salonuna girdi. Ellerinde koca bir tomar vardı: kadınlara oy hakkı isteyen yaklaşık bin beş yüz kadının imzası. Tomar o kadar göze batıyordu ki, sonradan anlatıldığına göre, yaşlı bir elma satıcısından onu tezgâhının altına saklamasını rica ettiler. Mill geldi, tomar çıktı, o da meclise sundu. İstek o yıl kabul edilmedi. Ama elmaların altından çıkan soru bir daha geri dönmedi: Kadınlar erkeklerle eşit oy hakkını 1928ʼde aldı.
+anlat: Tezgâhın önünde bir çocuk (konuşma ve kişiler düşseldir, bu ders için yazıldı):
+kon: Girl: What's under your stall? = Tezgâhınızın altında ne var?
+kon: Apple-seller: Apples. = Elma.
+kon: Girl: It's made of paper. = Kâğıttan yapılmış.
+kon: Apple-seller: Names, then. Two ladies asked me to mind them. = İsim öyleyse. İki hanım göz kulak olmamı istedi.
+kon: Girl: Whose names? = Kimin adları?
+kon: Apple-seller: Everybody's but mine. = Benimki dışında herkesin.
+kon: Girl: Why isn't yours there? = Sizinki neden yok?
+kon: Apple-seller: Nobody asked. ... Have you got a pencil? = Kimse sormadı. ... Kalemin var mı?
+anlat: {but} burada “ama” değil, “dışında”dır. Satıcı tarihin altına elma koyar, sonra kendi adını da eklemek ister: Öteki tarafın da bir öteki tarafı vardır. {mind} de çift işlidir: göz kulak olmak ve aldırmak.
+yanlis: {It's made by paper.}|{It's made of paper.}|neyden: {of}
+yanlis: {Who's names are these?}|{Whose names are these?}|kimin: {whose}
+soz: stall = tezgâh
+soz: petition = toplu dilekçe
+soz: signature = imza
+soz: roll = tomar, rulo; yuvarlanmak
+soz: mind = göz kulak olmak; aldırmak
+soz: whose = kimin
+soz: pencil = kurşun kalem
+orn: Whose coat is this? = Bu kimin paltosu?
+orn: The box is made of wood. = Kutu tahtadan.
+orn: Could you mind my bag for a minute? = Çantama bir dakika göz kulak olur musunuz?
+[dene]
+sec|Anlatılana göre tomar nereye saklandı?|bir elma tezgâhının altına|bir kiliseye;Millʼin şapkasına;bir trene|1866
+sec|{Everybody ___ me knew.} (benim dışımda)|{but}|{and};{so};{by}|dışında
+[test]
+sirala|“Bu kimin paltosu?”|{Whose coat is this?}|{who}|{whose} + ad
+esle|Sözcüğü eşleştir.|{petition}=toplu dilekçe;{signature}=imza;{stall}=tezgâh;{roll}=tomar||7 Haziran 1866
+dinle|{The box is made of wood.}|Kutu tahtadan.|Kutu ormanda.;Kutuyu kim yaptı?;Kutunun içi boş.|{made of}
+
+@ 7|Konuşma|Change chairs
+anlat: İki kardeş, babalarının eski arabasını ne yapacaklarını tartışıyor. Ninenin tek bir kuralı var (konuşma bu ders için yazıldı):
+kon: Hugo: Sell it. It hasn't started since March. = Satalım. Marttan beri çalışmadı.
+kon: Hazel: You can't sell it. We learned to drive in it. = Satamazsın. Araba kullanmayı onda öğrendik.
+kon: Gran: Change chairs. = Yer değiştirin.
+kon: Hugo: Gran, this isn't a game. = Nine, bu oyun değil.
+kon: Gran: Then it matters more. Change. = Öyleyse daha da önemli. Değiştirin.
+kon: Hazel: ... All right. I'm Hugo. It costs forty pounds a month to keep a memory in the garage. = ... Peki. Ben Hugoʼyum. Bir anıyı garajda tutmak ayda kırk sterline mal oluyor.
+kon: Hugo: And I'm Hazel. If we sell it, the last place that smells of Dad is gone. = Ben de Hazelʼim. Satarsak babamın kokusunu taşıyan son yer de gider.
+kon: Hazel: ... I didn't say that. = ... Ben öyle demedim.
+kon: Hugo: No. I did. = Hayır. Ben dedim.
+kon: Gran: Now. Who would like to sell the car, and keep the seat? = Şimdi. Kim arabayı satıp koltuğu saklamak ister?
+soz: start = başlamak; (motor) çalışmak
+soz: garage = garaj
+soz: memory = anı; bellek
+soz: smell of = … kokmak
+soz: matter = önemli olmak; konu
+soz: pound = sterlin; (ağırlık) pound
+soz: seat = koltuk, oturacak yer
+soz: cost = mal olmak, tutmak
+tablo: What the swap uncovers|Kişi;Karşı sandalyede bulduğu|{Hazel};paranın gerçek yükü|{Hugo};kendi özlemi
+tablo: Opening a third way|Kalıp;Türkçe|{What if we ...?};Ya … yapsak?|{Could we ... and still ...?};Hem … yapıp hem … olabilir mi?|{What matters most to you?};Senin için en önemlisi ne?
+anlat: Hugo karşı tarafı savunurken kendi yüreğini söyler; {No. I did.} ünitenin en kısa itirafıdır. Nine ortayı bulmaz (yarım araba olmaz!), neyin korunması gerektiğini bulur: motor değil, koltuk.
+yanlis: {It smells like of Dad.}|{It smells of Dad.}|… kokmak: {of}
+yanlis: {It doesn't matters.}|{It doesn't matter.}|{doesn't} + yalın
+orn: What if we walk? = Ya yürüsek?
+orn: The kitchen smells of bread. = Mutfak ekmek kokuyor.
+orn: It doesn't matter. = Önemli değil.
+anlat: Konuşma görevi: Bir arkadaşınla gerçek ama küçük bir anlaşmazlık seç (pencere açık mı, tatil nerede). İkişer cümleyle savunun, yer değiştirin, karşı tarafın en iyi cümlesiyle başlayın. Üçüncü turda {What if we ...?} ile bir üçüncü yol kurun.
+[dene]
+sec|Hugo gerçekte neyi yitirmekten korkar?|babasının kokusunu|parasını;garajı;ninesini|{smells of Dad}
+sec|Ninenin önerisi hangi türdendir?|üçüncü yol|korkuluk;ödünsüz ret;soru sayma|{keep the seat}
+yaz|“Anı, bellek” sözcüğünü İngilizce yaz.|{memory}||{memor-y}
+sirala|“Mutfak ekmek kokuyor.”|{The kitchen smells of bread.}|{like}|{smell of}
+dinle|{It doesn't matter.}|Önemli değil.|Bu çok önemli.;Neden önemli?;Sorun ne?|{matter}
+[test]
+esle|Sözü sahibiyle eşleştir.|{Change chairs}=Gran;{I did}=Hugo;{forty pounds a month}=Hazel;{Close it, and you close them}=Megan||Kim söyledi?
+sec|{___ if we stay at home?}|{What}|{Why};{How};{Who}|ya … yapsak
+sirala|“Senin için en önemlisi ne?”|{What matters most to you?}|{matter}|{what} + {-s}
+yaz|“Koltuk, oturacak yer” sözcüğünü İngilizce yaz.|{seat}||dört harf
+sec|{The car won't ___.} (çalışmıyor)|{start}|{work it};{begin on};{matter}|motor
+dinle|{What if we walk?}|Ya yürüsek?|Neden yürüdük?;Ne zaman yürürüz?;Yürüyemeyiz.|{what if}
+sec|Yer değiştirmek neden “oyun değildir”?|Gizli kalan gerçeği söyletir.|Sandalyeler kırılır.;Süre tutulur.;Ödül vardır.|{Then it matters more.}
+sec|{It ___ ten pounds.}|{costs}|{pays};{matters};{sells for a}|fiyat
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özetteki her sözü bir savın içine koy, sonra aynı sözle karşı savı kur.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Başka ne?;{What else?}|Neden sormuyorsun?;{Why not ask?}|İtiraz ediyorum;{I object to that}|İkisi de haklı;{Both of them are right}|Saçımı kestirdim;{I had my hair cut}|Kimin?;{Whose is it?}|Ya yürüsek?;{What if we walk?}
+anlat: Çeviri tuzağı: Münazaranın fiili “savunmak” İngilizcede dörde ayrılır. Saldırıya karşı korumak {defend}. Bir görüşü ileri sürmek {argue that}. Haksızlığa uğrayanın yanında durmak {stand up for}. Kanıtsız öne sürmek {claim}. Kaleyi {defend}, görüşü {argue}!
+yanlis: “Haklı olduğunu savundu.” = {He defended that he was right.}|“Haklı olduğunu savundu.” = {He argued that he was right.}|görüş: {argue that}
+orn: She argued that the door should stay open. = Kapının açık kalması gerektiğini savundu.
+orn: Our team defended well. = Takımımız iyi savundu.
+orn: Thank you for standing up for me. = Beni savunduğun için teşekkürler.
+soz: defend = savunmak, korumak
+soz: argue = (görüş) savunmak; tartışmak
+soz: stand up for = (birini, hakkı) savunmak
+soz: claim = öne sürmek, iddia etmek; istem
+oku: The Sign = Tabela
+oku: For years I drove past the sign on my way out of town. It said "Welcome". = Yıllarca kentten çıkarken tabelanın önünden geçtim. “Hoş geldiniz” yazıyordu.
+oku: I thought it a silly thing to say to people who were leaving, and I wrote to the council. = Giden insanlara söylenecek aptalca bir söz olduğunu düşündüm ve belediyeye yazdım.
+oku: They replied, politely, that the sign was correct. = Kibarca, tabelanın doğru olduğunu yanıtladılar.
+oku: I sent a photograph. They sent a photograph. = Fotoğraf yolladım. Onlar da fotoğraf yolladı.
+oku: One winter my car broke down, and I came home on foot, the other way, in the snow. = Bir kış arabam bozuldu; eve yürüyerek döndüm, öteki yönden, karda.
+oku: On the back, where I had never looked, it said "Goodbye". Somebody had put it up the wrong way round. = Hiç bakmadığım arka yüzünde “Güle güle” yazıyordu. Biri onu ters takmıştı.
+oku: So we had both been right. I turned round, and went to buy two screws. = Demek ikimiz de haklıydık. Geri döndüm ve iki vida almaya gittim.
+soz: sign = tabela; işaret; imzalamak
+soz: silly = aptalca, saçma
+soz: politely = kibarca
+soz: break down = (araç) bozulmak
+soz: on foot = yürüyerek
+soz: the wrong way round = ters, ters yönde
+soz: turn round = geri dönmek, arkasını dönmek
+soz: screw = vida
+anlat: İki taraf da elindeki gerçeğin fotoğrafını yollar; ikisi de doğrudur ve hiçbiri yetmez. Öteki yüzü görmek için arabanın bozulması, yani yavaşlamak gerekir. Çözüm de bir zafer değil, iki vidadır.
+anlat: Yazma görevi: İki kişinin aynı nesnenin iki yüzünü tartıştığı bir öykü yaz (harita, şemsiye, bayram kutlaması); on–on iki İngilizce cümle. Kimse yalan söylemesin. Öteki yüz rastlantıyla görülsün, çözüm küçük ve elle tutulur olsun. “Savunmak”ın en az iki İngilizce karşılığını kullan.
+[dene]
+sec|Tabeladaki sorun neydi?|Ters takılmıştı.|Yanlış yazılmıştı.;Eskimişti.;Çalınmıştı.|{the wrong way round}
+sec|“Haklı olduğunu savundu.”|{She argued that she was right.}|{She defended that she was right.};{She stood up for that she was right.};{She protected she was right.}|{argue that}
+sirala|“Beni savunduğun için teşekkürler.”|{Thank you for standing up for me.}|{stand}|{for} + {-ing}
+yaz|“Vida” sözcüğünü İngilizce yaz.|{screw}||beş harf
+dinle|{My car broke down.}|Arabam bozuldu.|Arabamı sattım.;Arabam nerede?;Arabam yavaş.|{break down}
+[test]
+esle|“Savunmak”ı eşleştir.|kaleyi={defend};görüşü={argue that};arkadaşını={stand up for};kanıtsız={claim}||Dört savunma
+sec|Anlatıcı gerçeği nasıl görür?|Öteki yönden yürüyünce|Belediyeye gidince;Fotoğrafa bakınca;Yaz gelince|{on foot}
+sirala|“Demek ikimiz de haklıydık.”|{So we had both been right.}|{either}|{both}
+dinle|{I went home on foot.}|Eve yürüyerek gittim.|Eve arabayla gittim.;Ayağım ağrıdı.;Evde ayakta durdum.|{on foot}
+sec|{two screws} neden iyi bir sondur?|Çözüm küçük ve somuttur.|Tabela satılır.;Belediye yenilir.;Araba onarılır.|zafer değil, onarım
+yaz|“Tabela, işaret” sözcüğünü İngilizce yaz.|{sign}||dört harf, {g} okunmaz
+sec|{Your jumper is on the wrong way ___.} (ters)|{round}|{ground};{down to};{back of}|ters giymek
+sec|İki yanın yolladığı fotoğraflar neden işe yaramaz?|Her biri tek yüzü gösterir.|Bulanıktır.;Renksizdir.;Geç gelir.|öteki taraf
+
+@@
+sec|{I had my car ___.} (onarttırdım)|{repaired}|{repair};{repairing};{to repair}|{have} + nesne + 3. biçim
+esle|Sözcüğü anlamıyla eşleştir.|{crow}=karga;{mud}=çamur;{frame}=çerçeve;{pencil}=kurşun kalem||Yeni sözler
+sirala|“Yol kıyısında bir evde durduk.”|{We stopped at a house by the road.}|{between}|{by the road}
+dinle|{Whose coat is this?}|Bu kimin paltosu?|Paltom nerede?;Bu palto kaça?;Paltoyu kim aldı?|{whose}
+sec|1866ʼda kadınların toplu dilekçesini meclise kim sundu?|John Stuart Mill|Elizabeth Garrett;bir elma satıcısı;Harriet Taylor|7 Haziran

@@ -1,0 +1,296 @@
+@ 1
+tablo: Fiil gelene dek|Yol;Örnek|bekle;sus ve belleği kolla|yansız başla;{რაც შეეხება ამ წინადადებას ...}|böl;{ის ორჯერ გადაიდო.}
+tablo: Fiilin yeri özgür|Yeri;Cümle|sonda;{კომისიამ წინადადება უარყო.}|başta;{უარყო კომისიამ წინადადება.}
+anlat: Evde de eşzamanlı çeviri yapılır: Gözlüğünü bulamayan nineye torunu film yazılarını okuyor (konuşma bu ders için yazıldı):
+kon: ბებია: რა წერია? = Ne yazıyor?
+kon: შვილიშვილი: „მე შენ, ამდენი წლის შემდეგ ...“ = “Ben seni, bunca yıldan sonra ...”
+kon: ბებია: რა? უყვარს? = Ne? Seviyor mu?
+kon: შვილიშვილი: არ ვიცი. წარწერა გაქრა. = Bilmiyorum. Yazı kayboldu.
+kon: ბებია: რას ნიშნავს, გაქრა? = Ne demek, kayboldu?
+kon: შვილიშვილი: რეკლამაა. = Reklam girdi.
+kon: ბებია: ოცი წუთი ერთ ზმნას უნდა ველოდო? = Tek bir fiili yirmi dakika mı bekleyeceğim?
+kon: შვილიშვილი: „... ვერ გიცანი.“ = “... tanıyamadım.”
+kon: ბებია: ვიცოდი! = Biliyordum!
+anlat: Nine öngördü ({უყვარს?}) ve yanıldı: Öngörü tehlikelidir. {მე შენ ...} hem “seni seviyorum” hem “seni tanıyamadım” olabilir; bütün ağırlığı fiil taşır. Kabindeki çevirmen de her cümlede bu reklam arasını yaşar.
+yanlis: {რა შეეხება ფასს, ...}|{რაც შეეხება ფასს, ...}|kalıp: {რაც}
+yanlis: {კომისია უარყო წინადადება.}|{კომისიამ უარყო წინადადება.}|yapan: {-მ}
+soz: წარწერა = yazı, altyazı
+soz: გაქრა = kayboldu, yok oldu
+soz: რეკლამა = reklam
+soz: ზმნა = fiil
+soz: ამდენი = bunca, bu kadar çok
+soz: ნიშნავს = anlamına geliyor
+soz: ფასი = fiyat
+orn: რას ნიშნავს ეს სიტყვა? = Bu sözcük ne demek?
+orn: რაც შეეხება ფასს, შევთანხმდებით. = Fiyata gelince, anlaşırız.
+orn: ძლივს გიცანი! = Seni güç tanıdım!
+[dene]
+sec|Nine neden yanılır?|Fiili beklemeden öngörür.|Filmi görmüştür.;Torunu yalan söyler.;Kulağı duymaz.|{უყვარს?}
+sec|{რაც შეეხება ...} çevirmene ne kazandırır?|zaman|sayı;ad;sessizlik|yansız başlangıç
+[test]
+sirala|“Bu sözcük ne demek?”|{რას ნიშნავს ეს სიტყვა?}|{რაც}|{ნიშნავს}
+esle|Yolu örneğiyle eşleştir.|beklemek=susmak;öngörmek={უყვარს?};yansız başlamak={რაც შეეხება};bölmek=iki kısa cümle||Fiili beklerken
+dinle|{ძლივს გიცანი!}|Seni güç tanıdım!|Seni hemen tanıdım!;Seni kim tanır?;Beni tanıdın mı?|{ძლივს}
+
+@ 2
+tablo: Not sayfasının düzeni|Yeri;Ne yazılır?|sol kenar;{მაგრამ, რადგან, ამიტომ}|orta;{ვინ, რა, რას}|daire içi;sayılar
+tablo: Okların dili|İşaret;Gürcüce|yukarı ok;{გაიზარდა}|aşağı ok;{შემცირდა}|düz çizgi;{იგივე}
+anlat: Bir çevirmenin eşi anlatıyor: On dakika sonra okunmaz olan notlar evde neye yol açar? (Bu ders için yazıldı.)
+oku: ჩემი ქმრის ჯიბეში ქაღალდი ვიპოვე. = Kocamın cebinde bir kâğıt buldum.
+oku: ზედ ეწერა: ისარი ზევით, „მაგრამ“, გული, ისარი ქვევით, სამასი. = Üstünde şunlar vardı: yukarı ok, “ama”, bir kalp, aşağı ok, üç yüz.
+oku: მთელი დღე ვფიქრობდი. ვინ არის? და რატომ სამასი? = Bütün gün düşündüm. Kim o? Ve neden üç yüz?
+oku: საღამოს ქაღალდი წინ დავუდე. დიდხანს უყურა. = Akşam kâğıdı önüne koydum. Uzun uzun baktı.
+oku: „აღარ მახსოვს,“ თქვა ბოლოს. „შენიშვნა ათ წუთს ცოცხლობს.“ = “Artık anımsamıyorum,” dedi sonunda. “Not on dakika yaşar.”
+oku: მერე გაახსენდა: ექიმების კონფერენცია. გული იყო გული. = Sonra aklına geldi: hekimler konferansı. Kalp, kalpti.
+anlat: Aynı işaretler iki öykü anlatır: biri kıskançlığın, öteki tıbbın. Son cümledeki {გული იყო გული} yinelemesi simgeyi düz anlamına indirir. Demek not, bağlamı bilen tek kişiye yazılmış bir mektuptur.
+yanlis: {მე გავახსენდა.}|{მე გამახსენდა.}|benim aklıma: {გა-მ-}
+yanlis: {სამასი კაცები}|{სამასი კაცი}|sayıdan sonra tekil
+soz: ჯიბე = cep
+soz: ქვევით = aşağı
+soz: გული = kalp, yürek
+soz: გაახსენდა = aklına geldi
+soz: გაიზარდა = arttı, büyüdü
+soz: შემცირდა = azaldı
+soz: ცოცხლობს = yaşıyor
+soz: კონფერენცია = konferans
+orn: ახლა გამახსენდა! = Şimdi aklıma geldi!
+orn: ფასები გაიზარდა. = Fiyatlar arttı.
+orn: ჯიბეში რა გაქვს? = Cebinde ne var?
+[dene]
+sec|Kâğıttaki kalp neyin simgesiydi?|kalbin kendisinin|bir aşkın;bir oyun kâğıdının;bir sayının|hekimler konferansı
+sec|Yukarı ok hangi sözcüktür?|{გაიზარდა}|{შემცირდა};{იგივე};{გაქრა}|artmak
+[test]
+sirala|“Bugün cebinde ne var?”|{დღეს ჯიბეში რა გაქვს?}|{ჯიბე}|{-ში}
+esle|İşareti sözcüğe çevir.|yukarı ok={გაიზარდა};aşağı ok={შემცირდა};düz çizgi={იგივე};soldaki sözcük={მაგრამ}||Not dili
+dinle|{ახლა გამახსენდა!}|Şimdi aklıma geldi!|Şimdi unuttum!;Şimdi bana anlat!;Şimdi geldim!|{გამახსენდა}
+
+@ 3
+tablo: Tanıdık yüz, başka huy|Sözcük;Sanılan;Gerçek|{სიმპათიური};sempatik;hoş, yakışıklı|{აუდიტორია};oditoryum;derslik, dinleyici|{მაღაზია};büyük mağaza;her dükkân
+tablo: Bir toplantının akışı|Sıra;Gürcüce|gündem;{დღის წესრიგი}|konuşma;{გამოსვლა}|ara;{შესვენება}|oylama;{კენჭისყრა}
+anlat: {გამოსვლა} hem “konuşma” hem “çıkış”. Salonda yabancı bir konuk ve çevirmeni (konuşma bu ders için yazıldı):
+kon: თარჯიმანი: ბატონი მინისტრი ახლა გამოდის. = Sayın bakan şimdi çıkıyor.
+kon: სტუმარი: უკვე? ახლახან შემოვიდა! = Hemen mi? Daha yeni girdi!
+kon: თარჯიმანი: სიტყვით გამოდის. = Konuşma yapmaya çıkıyor.
+kon: სტუმარი: აა. და როდის მთავრდება? = Haa. Peki ne zaman bitiyor?
+kon: თარჯიმანი: როცა დარბაზიდან გავა. = Salondan çıkınca.
+kon: სტუმარი: ესე იგი, ჯერ გამოდის და მერე გადის. = Demek önce çıkıyor, sonra çıkıyor.
+kon: თარჯიმანი: და შუაში ჩვენ ვმუშაობთ. = Arada da biz çalışıyoruz.
+anlat: Türkçe çeviride iki “çıkıyor” yan yana kalır; Gürcücede ön ek yönü söyler: {გამო-} (buraya, öne doğru), {გა-} (dışarı, uzağa). {სიტყვით გამოსვლა}, “sözle çıkmak”, konuşma yapmaktır.
+yanlis: {მინისტრი სიტყვა გამოდის.}|{მინისტრი სიტყვით გამოდის.}|“sözle”: {-ით}
+yanlis: {კონფერენცია ათზე იწყებს.}|{კონფერენცია ათზე იწყება.}|kendisi başlıyor: {-ება}
+soz: გამოდის = (öne, buraya) çıkıyor
+soz: გადის = (dışarı) çıkıyor
+soz: ახლახან = daha yeni, az önce
+soz: შესვენება = ara, mola
+soz: კენჭისყრა = oylama
+soz: მაღაზია = dükkân, mağaza
+soz: სიმპათიური = hoş, yakışıklı
+orn: შესვენება ათი წუთია. = Ara on dakika.
+orn: ახლახან მოვედი. = Daha yeni geldim.
+orn: როდის იწყება კონფერენცია? = Konferans ne zaman başlıyor?
+[dene]
+sec|{სიტყვით გამოდის} ne demektir?|konuşma yapıyor|salondan gidiyor;söz veriyor;susuyor|{გამოსვლა}
+sec|{სიმპათიური კაცი} kimdir?|hoş görünümlü bir adam|anlayışlı bir hekim;üzgün bir adam;komik bir adam|yalancı dost
+[test]
+sirala|“Konferans bugün ne zaman başlıyor?”|{დღეს როდის იწყება კონფერენცია?}|{იწყებს}|{-ება}
+esle|Toplantı sözcüğünü eşleştir.|{შესვენება}=ara;{კენჭისყრა}=oylama;{გამოსვლა}=konuşma;{დღის წესრიგი}=gündem||Toplantı
+dinle|{ახლახან მოვედი.}|Daha yeni geldim.|Şimdi gidiyorum.;Çoktan geldim.;Yarın gelirim.|{ახლახან}
+
+@ 4
+tablo: Kabinde iki kulak|Kişi;İşi|{ნანა};dinler ve konuşur|{ვატო};sayı, terim, su
+tablo: Nanaʼnın üç kararı|Karar;Gürcüce|donu öne al;{შარშან დიდი ყინვა იყო}|fiili ver;{მოსავალი გაორმაგდა}|dileği taşı;{თქვენც იგივეს გისურვებთ}
+anlat: Arada çiftçi, ninesinden kalma Gürcücesiyle kabinin kapısını çalar (konuşma bu ders için yazıldı):
+kon: ფერმერი: ჩემი ხმა რომელი იყავით? = Benim sesim hanginizdi?
+kon: ნანა: მე. = Bendim.
+kon: ფერმერი: ქალის ხმა მქონია! მოგეწონათ, რასაც ვამბობდი? = Kadın sesim varmış! Söylediklerim hoşunuza gitti mi?
+kon: ნანა: თხილის ნაწილი ძალიან. = Fındık bölümü çok.
+kon: ფერმერი: აი, ერთი ტომარა. ხმა დაასვენეთ. = Buyurun, bir çuval. Sesinizi dinlendirin.
+kon: ვატო: ბატონო, ეს სამას ორმოცი ტონიდანაა? = Beyefendi, bu üç yüz kırk tondan mı?
+kon: ფერმერი: უკვე აღარ. სამას ოცდაცხრამეტი დარჩა. = Artık değil. Üç yüz otuz dokuz kaldı.
+kon: ვატო: ჩავწერე. = Yazdım.
+anlat: {ქალის ხმა მქონია!}: Çiftçi başkasının ağzından konuştuğunu yeni fark eder; sonuç kipi ({-ია}) bu şaşkınlığı taşır. Vato ise arada bile sayıyı kaçırmaz.
+yanlis: {შენ მოგწონხარ ეს?}|{შენ მოგწონს ეს?}|hoşa giden: {-ს}
+yanlis: {სამასი ორმოცი}|{სამას ორმოცი}|bileşik sayıda {-ი} düşer
+soz: ტომარა = çuval
+soz: ნაწილი = bölüm, parça
+soz: მოსწონს = hoşuna gidiyor
+soz: დაისვენა = dinlendi
+soz: ტონა = ton
+soz: მქონია = (meğer) bende varmış
+soz: ფერმერი = çiftçi
+orn: თქვენი ხმა მომწონს. = Sesinizi beğeniyorum.
+orn: ცოტა დაისვენეთ. = Biraz dinlenin.
+orn: ერთი ტომარა თხილი მინდა. = Bir çuval fındık istiyorum.
+[dene]
+sec|Çiftçi neye şaşırır?|sesinin bir kadının ağzından çıkmasına|fındığın bitmesine;kabinin küçüklüğüne;sayının yanlışlığına|{მქონია}
+sec|“340” nasıl söylenir?|{სამას ორმოცი}|{სამასი ორმოცი};{სამი ორმოცი};{ორმოც სამასი}|{-ი} düşer
+[test]
+sirala|“Sesinizi çok beğeniyorum.”|{თქვენი ხმა ძალიან მომწონს.}|{ხმას}|{მომწონს}
+esle|Sayıyı eşleştir.|{ასი}=100;{სამასი}=300;{ორმოცი}=40;{ოცდაცხრამეტი}=39||Sayılar kaçmasın
+dinle|{ცოტა დაისვენეთ.}|Biraz dinlenin.|Biraz bekleyin.;Biraz yiyin.;Biraz çalışın.|{დაისვენეთ}
+
+@ 5
+tablo: Söylenen ve çevrilen|Söylenen;Çevrilen|{ტყუის.};{ამბობს, რომ არ იცოდა.}|{ეს სიტყვა მახსოვს.};{ახსოვს. შენგან.}
+tablo: Bir harfin ağırlığı|Biçim;Kime?|{ტყუის};onun hakkında|{ტყუი};yüzüne karşı
+anlat: Çevirmen odadan çıkar. İki kardeş, çevirmensiz ne konuşur? (Bu ders için yazıldı.)
+oku: აივანზე გავედი და კარი მივხურე. ფანჯრიდან მაინც ვხედავდი. = Balkona çıktım ve kapıyı örttüm. Pencereden yine de görüyordum.
+oku: უფროსმა თითები აჩვენა: ერთი, ორი, სამი. უმცროსმა თავი გააქნია და ხუთი აჩვენა. = Büyüğü parmaklarını gösterdi: bir, iki, üç. Küçüğü başını salladı ve beş gösterdi.
+oku: ვერ მივხვდი. შვილები? წლები? = Anlayamadım. Çocuklar mı? Yıllar mı?
+oku: მერე ორივემ ხელი ასწია, თითქოს ხიდან რაღაცას კრეფდნენ. = Sonra ikisi de elini kaldırdı, ağaçtan bir şey topluyorlarmış gibi.
+oku: ვაშლები იყო. მეზობლის ბაღში, სამოცი წლის წინ. = Elmalardı. Komşunun bahçesinde, altmış yıl önce.
+oku: დღემდე კამათობდნენ, რამდენი მოიპარეს. = Kaç tane çaldıklarını bugün de tartışıyorlardı.
+anlat: Üç parmak, beş parmak: Kardeşler çocukluk kavgasını sürdürür, bu kez neşeyle. Çevirmen ilk kez bilmeyen kişidir ve tahminleri ({შვილები? წლები?}) hep kederlidir; gerçek ise bir avuç elma.
+yanlis: {სამოცი წელი წინ}|{სამოცი წლის წინ}|önce: {-ის წინ}
+yanlis: {ბიჭი ვაშლი მოიპარა.}|{ბიჭმა ვაშლი მოიპარა.}|yapan: {-მა}
+soz: აივანი = balkon
+soz: თითი = parmak
+soz: კრეფს = topluyor (meyve, çiçek)
+soz: ვაშლი = elma|foto/1f34e
+soz: მოიპარა = çaldı
+soz: მიხვდა = kavradı, anladı
+soz: მიხურა = örttü, kapadı
+soz: ასწია = kaldırdı
+orn: ვერ მივხვდი, რა გინდა. = Ne istediğini anlayamadım.
+orn: ორი წლის წინ აქ ვცხოვრობდი. = İki yıl önce burada yaşıyordum.
+orn: ბავშვები ვაშლს კრეფენ. = Çocuklar elma topluyor.
+[dene]
+sec|Kardeşler parmaklarıyla neyi sayıyordu?|çaldıkları elmaları|çocuklarını;yıllarını;evlerini|{ვაშლები იყო}
+sec|“İki yıl önce”|{ორი წლის წინ}|{ორი წელი წინ};{ორ წელში};{წინა ორი}|{-ის წინ}
+[test]
+sirala|“Çocuklar bahçede elma topluyor.”|{ბავშვები ბაღში ვაშლს კრეფენ.}|{ვაშლებმა}|şimdiki zamanda nesne: {-ს}
+esle|Hareketi anlamıyla eşleştir.|{ასწია}=kaldırdı;{აჩვენა}=gösterdi;{მიხურა}=örttü;{მიხვდა}=kavradı||Çevirmensiz
+dinle|{ვერ მივხვდი, რა გინდა.}|Ne istediğini anlayamadım.|Ne istersen al.;Bunu istemiyorum.;Ne istediğini biliyorum.|{მივხვდი}
+
+@ 6
+tablo: Bir pazaryerinin sayıları|Ne?;Kaç?|Strabonʼa göre halk;yetmiş|Pliniusʼun aktardığı en yüksek sayı;üç yüz|Romalıların çevirmeni;yüz otuz
+tablo: {ენა} sözcüğünün iki yüzü|Cümle;Türkçe|{ქართული ენა ვიცი.};Gürcüce biliyorum.|{ენა მტკივა.};Dilim ağrıyor.
+kultur: Kabin yoktu, ama kalabalık vardı. Eskiçağda Kolhis kıyısında, bugünkü Sohumi dolaylarında, Yunanların kurduğu Dioskurias adlı bir liman kenti vardı. Dağlardan inen halklar alışverişe buraya gelirdi. Coğrafyacı Strabon pazarında yetmiş halk sayar; Romalı Plinius ise üç yüz diyenleri aktarır. Belki biraz abartı! Ama Pliniusʼun eklediği ayrıntı çok somut: Romalılar burada işlerini yüz otuz çevirmenle görürmüş. Gözünde canlandır: tezgâhlar, tuz, kumaş ve her iki pazarlıkçının arasında dikilen biri. Mesleğin bilinen en eski kalabalık resimlerinden biri, Karadeniz kıyısında çizilmiş.
+anlat: O pazarda bir sabah (konuşma ve kişiler düşseldir, bu ders için yazıldı):
+kon: ვაჭარი: თარჯიმანო! ეს კაცი რას ამბობს? = Çevirmen! Bu adam ne diyor?
+kon: თარჯიმანი: მისი ენა არ ვიცი. მეზობელს ვკითხავ. = Onun dilini bilmiyorum. Komşuma sorarım.
+kon: მეორე თარჯიმანი: მე მისი სიძის ენა ვიცი. = Ben onun damadının dilini bilirim.
+kon: ვაჭარი: სულ რამდენი ხართ? = Topu topu kaç kişisiniz?
+kon: თარჯიმანი: ას ოცდაათი. = Yüz otuz.
+kon: ვაჭარი: და მარილი რა ღირს? = Peki tuz kaça?
+kon: თარჯიმანი: ეს ყველამ ვიცით. = Onu hepimiz biliriz.
+kon: ვაჭარი: მერე? = Eee?
+kon: თარჯიმანი: ყველა ენაზე ძვირია. = Her dilde pahalı.
+anlat: Zincirleme çeviri (birinden ötekine, ondan üçüncüye) bugün de vardır; adı aktarma çevirisidir. {სულ რამდენი ხართ?} kalıbındaki {სულ} “toplam, topu topu” demektir.
+yanlis: {ას და ოცდაათი}|{ას ოცდაათი}|yüzden sonra {და} yok
+yanlis: {ეს ყველამ იცით.} (biz)|{ეს ყველამ ვიცით.}|biz: {ვ-…-თ}
+soz: ვაჭარი = tüccar, satıcı
+soz: მარილი = tuz|foto/1f9c2
+soz: ღირს = (fiyatı) … ediyor, değer
+soz: ძვირი = pahalı
+soz: იაფი = ucuz
+soz: სიძე = damat, enişte
+soz: ნავსადგური = liman
+orn: ეს რა ღირს? = Bu kaça?
+orn: ძალიან ძვირია. იაფი არ გაქვთ? = Çok pahalı. Ucuzu yok mu?
+orn: მარილი მომაწოდეთ, თუ შეიძლება. = Tuzu uzatır mısınız lütfen?
+[dene]
+sec|Pliniusʼa göre Romalılar Dioskuriasʼta kaç çevirmenle çalışırdı?|130|13;70;300|{ას ოცდაათი}
+sec|“Her dilde pahalı” sözü neyi söyler?|Fiyat çeviri gerektirmez.|Tuz satılmıyor.;Çevirmenler pahalıdır.;Dil öğrenmek zordur.|{ყველამ ვიცით}
+[test]
+sirala|“Bugün bu tuz kaça?”|{დღეს ეს მარილი რა ღირს?}|{ძვირი}|{ღირს}
+esle|Sayıyı kaynağıyla eşleştir.|70=Strabon;300=abartılı söylenti;130=çevirmenler;1945=Nürnberg||Çevirinin tarihi
+dinle|{ძალიან ძვირია.}|Çok pahalı.|Çok ucuz.;Çok uzak.;Çok güzel.|{ძვირი}
+
+@ 7|Konuşma|Veli görüşmesinde küçük çevirmen
+anlat: Emreʼnin annesi Gürcüce bilmiyor; öğretmenle arasında çevirmen Emreʼnin kendisi (konuşma bu ders için yazıldı):
+kon: მასწავლებელი: უთხარი დედას, რომ გაკვეთილზე ბევრს ლაპარაკობ. = Annene söyle, derste çok konuşuyorsun.
+anlat: Emre (Türkçe, annesine): “Derste çok etkinmişim.”
+kon: მასწავლებელი: რა უთხარი? = Ne dedin ona?
+kon: ემრე: რომ აქტიური ვარ. = Etkin olduğumu.
+kon: მასწავლებელი: თარჯიმანმა ყველაფერი ზუსტად უნდა თარგმნოს. = Çevirmen her şeyi aynen çevirmelidir.
+kon: ემრე: თარჯიმანს ხომ არ სჯიან? = Çevirmeni cezalandırmazlar, değil mi?
+kon: მასწავლებელი: თარჯიმანს არა. ბიჭს ვნახოთ. = Çevirmeni hayır. Oğlana bakarız.
+anlat: Emre bu kez aynen çevirir. Annesi (Türkçe): “Tuhaf. Evde hiç konuşmuyor.”
+kon: ემრე: დედა ამბობს ... სახლში სულ ვდუმვარო. = Annem diyor ki ... evde hep susuyormuşum.
+kon: მასწავლებელი: ეს შენ თქვი თუ დედამ? = Bunu sen mi söyledin, annen mi?
+kon: ემრე: დედამ. ზუსტად ვთარგმნე. = Annem. Aynen çevirdim.
+kon: მასწავლებელი: ... მაშინ გაკვეთილზე ილაპარაკე. ოღონდ ქართულად. = ... Öyleyse derste konuş. Yalnız Gürcüce.
+soz: გაკვეთილი = ders
+soz: აქტიური = etkin
+soz: სჯის = cezalandırıyor
+soz: ვდუმვარ = susuyorum
+soz: ოღონდ = yalnız, ama
+soz: ზუსტად = tam, aynen
+soz: მშობელი = anne ya da baba, veli
+soz: თარგმნის = çeviriyor
+tablo: Bu söz kimin?|Söz;Sahibi|{ბევრს ლაპარაკობ};öğretmen|{აქტიური ვარ};Emreʼnin kaçamağı|{სახლში სულ ვდუმვარო};anne
+tablo: Çevirmenin nazik soruları|Gürcüce;Türkçe|{გაიმეორეთ, გეთაყვა.};yineleyin lütfen|{ცოტა ნელა, თუ შეიძლება.};biraz yavaş lütfen|{რას გულისხმობთ?};ne demek istiyorsunuz?
+anlat: Emre önce yumuşatır, sonra aynen çevirir; ikinci çeviri ona yarar, çünkü annesinin sözünde öğretmenin bilmediği bir şey vardır. Küçük {-ო} ({ვდუმვარო}) hem sözün sahibini gösterir hem Emreʼyi korur.
+yanlis: {თარჯიმანმა ახლა თარგმნის.}|{თარჯიმანი ახლა თარგმნის.}|şimdiki zamanda yapan yalın
+yanlis: {ეს დედა თქვა.}|{ეს დედამ თქვა.}|geçmişte yapan: {-მ}
+orn: ცოტა ნელა ილაპარაკეთ. = Biraz yavaş konuşun.
+orn: გაკვეთილი ცხრაზე იწყება. = Ders dokuzda başlıyor.
+orn: რას გულისხმობთ? = Ne demek istiyorsunuz?
+anlat: Konuşma görevi: Üç kişilik bir sahne oynayın: hekim, hasta, aradaki torun (ya da satıcı, alıcı, çocuk). Aradaki kişi bir kez yumuşatsın, yakalansın, sonra aynen çevirsin. Aynen çeviri beklenmedik bir kapı açsın. En az iki nazik çevirmen sorusu kullanın.
+[dene]
+sec|Emreʼnin ilk çevirisi neydi?|yumuşatılmış|aynen;eksiksiz;Gürcüce|{აქტიური ვარ}
+sec|Öğretmen sonunda neden yumuşar?|Çocuğun evde sustuğunu öğrenir.|Anne kızar.;Ders biter.;Emre ağlar.|{სახლში სულ ვდუმვარო}
+yaz|“Ders” sözcüğünü Gürcüce yaz.|{გაკვეთილი}||{გაკვეთ-ილი}
+sirala|“Biraz yavaş konuşun.”|{ცოტა ნელა ილაპარაკეთ.}|{ჩქარა}|{ნელა}
+dinle|{რას გულისხმობთ?}|Ne demek istiyorsunuz?|Ne istiyorsunuz?;Ne yapıyorsunuz?;Neye gülüyorsunuz?|{გულისხმობს}
+[test]
+esle|Sözü sahibiyle eşleştir.|{ბევრს ლაპარაკობ}=öğretmen;{აქტიური ვარ}=Emre;{სულ ვდუმვარო}=anne;{სამას ორმოცი}=çiftçi||Kim söyledi?
+sec|Çevirmen anlamadığında ne der?|{გაიმეორეთ, გეთაყვა.}|{აქტიური ვარ.};{ბიჭს ვნახოთ.};{უკვე აღარ.}|yineleme rica etmek
+sirala|“Ders dokuzda başlıyor.”|{გაკვეთილი ცხრაზე იწყება.}|{იწყებს}|{-ება}
+yaz|“Aynen, tam” sözcüğünü Gürcüce yaz.|{ზუსტად}||{ზუსტ-ად}
+sec|{ვდუმვარო} sonundaki {-ო} ne gösterir?|Söz başkasınındır.|Soru sorulmaktadır.;Olumsuzdur.;Çoğuldur.|aktarma
+dinle|{გაკვეთილი ცხრაზე იწყება.}|Ders dokuzda başlıyor.|Ders dokuzda bitti.;Dokuzuncu ders zor.;Bugün ders yok.|{იწყება}
+sec|{ოღონდ ქართულად} ne demektir?|yalnız Gürcüce|hiç Gürcüce yok;Gürcüce de;Gürcüce mi?|koşul
+sec|“Oğlana bakarız” sözü ne tür bir yanıttır?|kapıyı açık bırakan|kesin bir ceza;bir özür;bir övgü|{ვნახოთ}
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özetteki sözleri bir arkadaşın Türkçe söylesin, sen iki saniye geriden Gürcüceye çevir.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Ne demek?;{რას ნიშნავს?}|Aklıma geldi;{გამახსენდა}|Daha yeni geldim;{ახლახან მოვედი}|Biraz dinlenin;{ცოტა დაისვენეთ}|İki yıl önce;{ორი წლის წინ}|Bu kaça?;{ეს რა ღირს?}|Biraz yavaş;{ცოტა ნელა}
+anlat: Çeviri tuzağı: Çevirmenin bütün işi “duymak”tır, ama Türkçe “duymak” Gürcücede dörde ayrılır. Sesi duymak {ესმის}. Haberi duymak {გაიგო}. İçinde, bedeninde duymak {იგრძნო}. Kulağına çalınmak {ყური მოჰკრა}.
+yanlis: “Haberi duydun mu?” = {ახალი ამბავი იგრძენი?}|“Haberi duydun mu?” = {ახალი ამბავი გაიგე?}|haber: {გაგება}
+orn: ხმა არ მესმის. = Ses duymuyorum.
+orn: ახალი ამბავი გაიგე? = Haberi duydun mu?
+orn: დიდი სიხარული ვიგრძენი. = Büyük bir sevinç duydum.
+soz: ესმის = (sesi) duyuyor, işitiyor
+soz: გაიგო = (haberi) duydu, öğrendi; anladı
+soz: იგრძნო = duyumsadı, hissetti
+soz: ყური მოჰკრა = kulağına çalındı
+oku: ორი წამი = İki saniye
+oku: დედა შორს მუშაობდა, და ტელეფონში ხმა ორი წამით იგვიანებდა. = Annem uzakta çalışıyordu ve telefonda ses iki saniye gecikirdi.
+oku: „როგორ ხარ?“ ვეკითხებოდი. ერთი. ორი. „კარგად,“ ამბობდა. = “Nasılsın?” diye sorardım. Bir. İki. “İyiyim,” derdi.
+oku: ბავშვობაში მეგონა, რომ დედა ფიქრობდა. = Çocukken annemin düşündüğünü sanırdım.
+oku: როცა დაბრუნდა, სამზარეულოში ვკითხე: „როგორ ხარ?“ „კარგად,“ მიპასუხა მაშინვე. = Dönünce mutfakta sordum: “Nasılsın?” “İyiyim,” diye yanıtladı hemen.
+oku: არ დავუჯერე. = Ona inanmadım.
+oku: დავითვალე: ერთი, ორი. და მერე თქვა: „დაღლილი ვარ, შვილო.“ = Saydım: bir, iki. Ve sonra dedi ki: “Yorgunum, yavrum.”
+soz: შორს = uzakta
+soz: იგვიანებს = gecikiyor
+soz: ბავშვობა = çocukluk
+soz: მაშინვე = hemen, o anda
+soz: დაუჯერა = (ona) inandı
+soz: დაითვალა = saydı
+soz: დაღლილი = yorgun
+soz: სამზარეულო = mutfak
+anlat: Hattın kusuru çocuğa bir dinleme ölçüsü öğretmiştir: Gerçek yanıt iki saniye geriden gelir. Eşzamanlı çevirmenin gecikmesi de böyledir; hız doğruluğun düşmanı değil, ama yanıtın hemen gelmesi her zaman iyi haber sayılmaz.
+anlat: Yazma görevi: Aradaki bir gecikme (mektup, yankı, çeviri, eski telefon) iki kişiye bir şey öğretsin. On–on iki cümle yaz. Gecikme ortadan kalkınca ne yitiyor? “Duymak”ın en az iki Gürcüce karşılığını kullan.
+[dene]
+sec|Çocuk annesine neden inanmaz?|Yanıt fazla çabuk gelmiştir.|Annesi gülmüştür.;Telefon bozuktur.;Mutfak karanlıktır.|{მაშინვე}
+sec|“Haberi duydun mu?”|{ახალი ამბავი გაიგე?}|{ახალი ამბავი იგრძენი?};{ახალ ამბავს ყური გაქვს?};{ახალი ამბავი დაითვალე?}|haber
+sirala|“Büyük bir sevinç duydum.”|{დიდი სიხარული ვიგრძენი.}|{გავიგე}|içinde duymak
+yaz|“Yorgun” sözcüğünü Gürcüce yaz.|{დაღლილი}||{დაღლ-ილი}
+dinle|{ხმა არ მესმის.}|Ses duymuyorum.|Sesim yok.;Sesini aç.;Sesi beğenmedim.|{მესმის}
+[test]
+esle|“Duymak”ı eşleştir.|sesi={ესმის};haberi={გაიგო};sevinci={იგრძნო};çalınan sözü={ყური მოჰკრა}||Dört duyuş
+sec|Çocuk küçükken iki saniyeyi ne sanıyordu?|annesinin düşünmesi|hattın kopması;annesinin gülmesi;bir oyun|{დედა ფიქრობდა}
+sirala|“Annem uzakta çalışıyordu.”|{დედა შორს მუშაობდა.}|{დედამ}|süren geçmişte özne yalın
+dinle|{დაღლილი ვარ, შვილო.}|Yorgunum, yavrum.|İyiyim, yavrum.;Uyu, yavrum.;Yorgun musun, yavrum?|{დაღლილი}
+sec|{მაშინვე} ne demektir?|hemen|sonra;hiç;dün|o anda
+yaz|“Uzakta” sözcüğünü Gürcüce yaz.|{შორს}||dört harf
+sec|“Saydım: bir, iki” cümlesinde çocuk ne yapar?|Annesine gerçek yanıt için zaman verir.|Oyun oynar.;Parasını sayar.;Uykuya dalar.|{დავითვალე}
+sec|Kardeşlerin konuştuğu odadan sözler çevirmenin kulağına çalınırsa ne deriz?|{ყური მოჰკრა}|{იგრძნო};{იპოვა};{დაითვალა}|istemeden duymak
+
+@@
+sec|{ორი ___ წინ} (iki yıl önce)|{წლის}|{წელი};{წელს};{წელში}|{-ის წინ}
+esle|Sözcüğü anlamıyla eşleştir.|{ვაშლი}=elma;{მარილი}=tuz;{ჯიბე}=cep;{აივანი}=balkon||Yeni sözler
+sirala|“Tuzu uzatır mısınız lütfen?”|{მარილი მომაწოდეთ, თუ შეიძლება.}|{ღირს}|nazik rica
+dinle|{რას ნიშნავს ეს სიტყვა?}|Bu sözcük ne demek?|Bu sözcüğü kim söyledi?;Bu sözcük nasıl yazılır?;Bu sözcüğü unuttum.|{ნიშნავს}
+sec|Yüz otuz çevirmenin çalıştığı eski liman kentinin adı nedir?|Dioskurias|Tiflis;Kutaisi;Roma|Kolhis kıyısı

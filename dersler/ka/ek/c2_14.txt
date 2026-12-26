@@ -1,0 +1,292 @@
+@ 1
+tablo: Hatibin üç kapısı|Kapı;Sorusu|akıl;{რა მტკიცებულება მაქვს?}|yürek;{რას გრძნობენ?}|güven;{მე ვინ ვარ?}
+tablo: Nutkun araçları|Araç;Örnek|seslenme;{მეგობრებო!}|karşıtlık;{ჩვენ ვაშენებდით, როცა ანგრევდნენ.}|soru;{განა ამას ველოდით?}
+anlat: Sınıf başkanlığı seçimi. Luka nutkunu ilk kez Ekaʼya okuyor (konuşma bu ders için yazıldı):
+kon: ლუკა: მეგობრებო! ჩვენ ვითმენდით! ჩვენ ვდუმდით! = Dostlar! Biz sabrediyorduk! Biz susuyorduk!
+kon: ეკა: რას ვითმენდით? = Neye sabrediyorduk?
+kon: ლუკა: ... ცივ წვნიანს. = ... Soğuk çorbaya.
+kon: ეკა: მაგრამ შენ სახლში სადილობ. = Ama sen öğle yemeğini evde yiyorsun.
+kon: ლუკა: „ჩვენ“ ფართო სიტყვაა. = “Biz” geniş bir sözcüktür.
+kon: ეკა: იმდენად ფართო, რომ შიგნით არ ხარ. = Öyle geniş ki içinde sen yoksun.
+kon: ლუკა: ... ხვალ სასადილოში მოვალ. ცივ წვნიანსაც შევჭამ. = ... Yarın yemekhaneye geleceğim. Soğuk çorbayı da içeceğim.
+kon: ეკა: აი, ახლა თქვი „ჩვენ“. = İşte, şimdi “biz” de.
+anlat: Eka hatibe üçüncü kapıyı, yani güveni anımsatır: {მე ვინ ვარ?} “Biz” demenin bedeli, o çorbayı içmektir. Yineleme ({ჩვენ ... ჩვენ ...}) ancak bundan sonra süs olmaktan çıkar.
+yanlis: {მეგობრები! მომისმინეთ!}|{მეგობრებო! მომისმინეთ!}|çoğula seslenme: {-ო}
+yanlis: {ჩვენ ვითმენდი.}|{ჩვენ ვითმენდით.}|biz: {-თ}
+soz: ითმენს = sabrediyor, katlanıyor
+soz: წვნიანი = çorba, sulu yemek|foto/1f372
+soz: სასადილო = yemekhane
+soz: ფართო = geniş
+soz: შიგნით = içeride, içeri
+soz: იმდენად = o kadar, öylesine
+soz: არჩევნები = seçim
+orn: ცოტა მოითმინეთ! = Biraz sabredin!
+orn: ეს ქუჩა ძალიან ფართოა. = Bu cadde çok geniş.
+orn: შიგნით შემოდით, ცივა. = İçeri girin, hava soğuk.
+[dene]
+sec|Luka neden “biz” diyemez?|Soğuk çorbayı içmemiştir.|Sesi kısılmıştır.;Seçim bitmiştir.;Eka istememiştir.|{შენ სახლში სადილობ}
+sec|Çoğula seslenme eki hangisidir?|{-ო}|{-მა};{-ზე};{-ად}|{მეგობრებო}
+[test]
+sirala|“Bu cadde çok geniş.”|{ეს ქუჩა ძალიან ფართოა.}|{შიგნით}|{ფართო}
+esle|Aracı örneğiyle eşleştir.|seslenme={მეზობლებო!};soru={განა ეს კარგია?};yineleme={ჩვენ ვმღეროდით, ჩვენ ვცეკვავდით.};kanıt={აი, რიცხვები.}||Hitabet
+dinle|{ცოტა მოითმინეთ!}|Biraz sabredin!|Biraz yiyin!;Biraz konuşun!;Biraz çekilin!|{მოითმინეთ}
+
+@ 2
+tablo: Böbürlenenin sözlüğü|Der ki;Gerçekte|{უკან მივიწევდი წინ.};kaçtı|{ხალხი მელოდა.};kimse yoktu|{გადავიფიქრე.};korktu
+tablo: Üç vuruş|Araç;Örnek|zaman oyunu;{ხვალ ვიტყვი, რომ გუშინ ვიცოდი.}|kısa vuruş;{ბევრს ლაპარაკობენ ჩემზე. მეც.}|ters mantık;{უკან წავიწიე წინ.}
+anlat: Köy kahvesinde bir böbürlenme kışı. Her ay öykü biraz daha büyüyor (bu ders için yazıldı):
+oku: გიგო მთელი ზამთარი ყვებოდა, როგორ შეხვდა დათვს. = Gigo bütün kış ayıyla nasıl karşılaştığını anlattı.
+oku: ნოემბერში დათვი გაიქცა. დეკემბერში გიგომ დათვი დაიჭირა. = Kasımda ayı kaçtı. Aralıkta Gigo ayıyı yakaladı.
+oku: იანვარში დათვმა პატიება სთხოვა. = Ocakta ayı özür diledi.
+oku: თებერვალში კარზე დააკაკუნეს. მეტყევე იყო, ხელში ქუდით. = Şubatta kapı çalındı. Elinde bir şapkayla ormancıydı.
+oku: „ეს ქუდი დათვის ბუნაგთან ვიპოვე,“ თქვა მან. „ძალიან ჩქარა დაუტოვებიათ.“ = “Bu şapkayı ayının ininin yanında buldum,” dedi. “Çok aceleyle bırakmışlar.”
+oku: ყველამ გიგოს შეხედა. გიგომ ქუდი დაიხურა. = Herkes Gigoʼya baktı. Gigo şapkayı giydi.
+oku: „ხომ გითხარით, გულჩვილია-მეთქი,“ თქვა. „დამიბრუნა.“ = “Size yumuşak yürekli demedim mi?” dedi. “Geri yolladı.”
+anlat: Kanıt gelince kurnaz susmaz, kanıtı öyküye katar. Yalanı ayakta tutan, dinleyenin de o kışı uzatmak istemesidir. {ხომ გითხარით} (“demedim mi?”) karşıdakini tanık yazar.
+yanlis: {დათვი პატიება სთხოვა.}|{დათვმა პატიება სთხოვა.}|yapan: {-მა}
+yanlis: {იანვარზე} (ocak ayında)|{იანვარში}|ay adlarında: {-ში}
+soz: დათვი = ayı
+soz: მეტყევე = ormancı
+soz: ბუნაგი = in, yuva
+soz: გულჩვილი = yumuşak yürekli
+soz: პატიება = af, bağışlama
+soz: ყვება = (öykü) anlatıyor
+soz: ხომ = değil mi (vurgu sözcüğü)
+orn: ხომ გითხარი? = Sana demedim mi?
+orn: პატიებას გთხოვთ. = Sizden özür dilerim.
+orn: ბაბუა ზღაპრებს ყვებოდა. = Dedem masal anlatırdı.
+[dene]
+sec|Ormancının getirdiği şapka neyin kanıtıdır?|Gigoʼnun kaçtığının|ayının öldüğünün;kışın bittiğinin;hırsızlığın|{ჩქარა დაუტოვებიათ}
+sec|“Sana demedim mi?”|{ხომ გითხარი?}|{რა მითხარი?};{ვინ გითხრა?};{არ მითხრა?}|{ხომ}
+[test]
+sirala|“Dedem masal anlatırdı.”|{ბაბუა ზღაპრებს ყვებოდა.}|{ბაბუამ}|{ყვება}
+esle|Ayı olayla eşleştir.|{ნოემბერი}=ayı kaçar;{დეკემბერი}=yakalanır;{იანვარი}=özür diler;{თებერვალი}=şapka gelir||Büyüyen yalan
+dinle|{პატიებას გთხოვთ.}|Sizden özür dilerim.|Size teşekkür ederim.;Sizi beklerim.;Sizden su isterim.|{პატიება}
+
+@ 3
+tablo: Tiyatroda kim nerede?|Kişi;Yeri|{მსახიობი};sahnede|{მაყურებელი};salonda|{სუფლიორი};yuvada|{მკერავი};kuliste
+tablo: Sözcüğün içindeki sözcük|Sözcük;İçinde|{ძალაუფლება};{ძალა, უფლება}|{მედროვე};{დრო}|{მაყურებელი};{ყურება}
+anlat: Kulis. Kral rolündeki oyuncu tacını arıyor (konuşma bu ders için yazıldı):
+kon: მსახიობი: ჩემი გვირგვინი სად არის? = Tacım nerede?
+kon: მკერავი: ვაფართოებ. = Genişletiyorum.
+kon: მსახიობი: რატომ? თავი იგივე მაქვს. = Neden? Başım aynı.
+kon: მკერავი: მესამე სეზონზე ყველა მეფე ამას ამბობს. = Üçüncü mevsimde bütün krallar böyle der.
+kon: მსახიობი: და მერე? = Ya sonra?
+kon: მკერავი: მერე სეზონი მთავრდება და ისევ ვაპატარავებ. = Sonra mevsim biter, ben yine küçültürüm.
+kon: მსახიობი: ყველას? = Hepsininkini mi?
+kon: მკერავი: ერთს არ დასჭირდა. მას ქუდიც არ ეხურა. = Birininkine gerekmedi. O şapka da takmazdı.
+anlat: Terzi iktidarı mezurayla ölçer. {ვაფართოებ} (genişletiyorum) ve {ვაპატარავებ} (küçültüyorum) aynı kalıptandır: {ვა-…-ებ}, “… hâle getiriyorum”.
+yanlis: {თავი იგივე ვარ.}|{თავი იგივე მაქვს.}|bende var: {მაქვს}
+yanlis: {სცენაში დგას.}|{სცენაზე დგას.}|sahnede: {-ზე}
+soz: მსახიობი = oyuncu
+soz: სცენა = sahne
+soz: ვაფართოებ = genişletiyorum
+soz: ვაპატარავებ = küçültüyorum
+soz: სეზონი = mevsim (tiyatro, spor)
+soz: მთავრდება = bitiyor
+soz: იგივე = aynı
+orn: სპექტაკლი რვაზე მთავრდება. = Gösteri sekizde bitiyor.
+orn: ეს იგივე ადგილია. = Burası aynı yer.
+orn: მსახიობი სცენაზე დგას. = Oyuncu sahnede duruyor.
+[dene]
+sec|Terzi neden tacı genişletir?|Oyuncunun başı “büyümüştür”.|Taç kırılmıştır.;Yeni oyun başlar.;Taç ağırdır.|üçüncü mevsim
+sec|“küçültüyorum” hangisidir?|{ვაპატარავებ}|{ვაფართოებ};{ვამთავრებ};{ვაშენებ}|{პატარა}
+[test]
+sirala|“Oyuncu sahnede duruyor.”|{მსახიობი სცენაზე დგას.}|{სცენაში}|{-ზე}
+esle|Kişiyi yerine gönder.|{მსახიობი}=sahne;{მაყურებელი}=salon;{სუფლიორი}=yuva;{მკერავი}=kulis||Tiyatro
+dinle|{სპექტაკლი რვაზე მთავრდება.}|Gösteri sekizde bitiyor.|Gösteri sekizde başlıyor.;Gösteri bitmedi.;Sekiz gösteri var.|{მთავრდება}
+
+@ 4
+tablo: Gazetecinin üç adımı|Adım;Söz|gördüğünü söyle;{ის სველია.}|insanı an;{ხალხი როგორ გადავიდეს?}|soruyu devret;{მეც იგივე კითხვა მაქვს.}
+tablo: Bakanın üç kaçışı|Söz;Nasıl kaçar?|{შესანიშნავი კითხვაა.};övüp geçer|{შემდეგი!};atlar|{სიხარულის ცრემლებია.};anlamı çevirir
+anlat: Ertesi sabah, köprünün olması gereken yer. Bakan ve bir köylü (konuşma bu ders için yazıldı):
+kon: გლეხი: ბატონო, ფეხსაცმელი გაიხადეთ. = Beyefendi, ayakkabınızı çıkarın.
+kon: მინისტრი: რატომ? = Neden?
+kon: გლეხი: ხიდი აქ იყო. = Köprü buradaydı.
+kon: მინისტრი: ღრმაა? = Derin mi?
+kon: გლეხი: წელამდე. ბავშვები მხრებით გადაგვყავს. = Bele kadar. Çocukları omzumuzda geçiriyoruz.
+kon: მინისტრი: ყოველდღე? = Her gün mü?
+kon: გლეხი: მზიან დღეებში ორჯერ. = Güneşli günlerde iki kez.
+kon: მინისტრი: ჩვენთან ყოველთვის მზე ... = Bizde her zaman güneş ...
+kon: გლეხი: მოგეხმაროთ? = Yardım edeyim mi?
+kon: მინისტრი: არა. ბავშვი მომეცით. = Hayır. Çocuğu bana verin.
+anlat: Bakan kendi sloganının ortasında susar: Üç nokta, ünitenin en dürüst noktalamasıdır. Son cümlede ne övgü ne kaçış vardır, yalnız bir istek kipi. İktidar burada omza inen bir ağırlıktır.
+yanlis: {ბავშვები გადაგვაქვს.}|{ბავშვები გადაგვყავს.}|canlı: {-ყავს}
+yanlis: {მომეცი ბავშვი, ბატონო!}|{მომეცით ბავშვი, ბატონო!}|resmî “siz”: {-თ}
+soz: გლეხი = köylü
+soz: ღრმა = derin
+soz: წელი = bel; yıl
+soz: მხარი = omuz
+soz: მზიანი = güneşli
+soz: გადაგვყავს = (canlıyı) karşıya geçiriyoruz
+soz: მოგეხმაროთ? = yardım edeyim mi?
+orn: მდინარე აქ ღრმაა. = Irmak burada derin.
+orn: მხარი მტკივა. = Omzum ağrıyor.
+orn: დღეს მზიანი დღეა. = Bugün güneşli bir gün.
+[dene]
+sec|Bakan neden cümlesini bitirmez?|Gerçek, sözünü yalanlar.|Sesi kısılır.;Köylü bağırır.;Yağmur başlar.|{ხიდი აქ იყო}
+sec|“Çocukları geçiriyoruz.” (canlı)|{ბავშვები გადაგვყავს.}|{ბავშვები გადაგვაქვს.};{ბავშვები გადადის.};{ბავშვები გადავდევით.}|{-ყავს}
+[test]
+sirala|“Irmak burada çok derin.”|{მდინარე აქ ძალიან ღრმაა.}|{ფართო}|{ღრმა}
+esle|Kaçışı adıyla eşleştir.|{შემდეგი!}=atlamak;{შესანიშნავი კითხვაა}=övmek;{სიხარულის ცრემლებია}=anlamı çevirmek;{ჩავიწერ}=dinlemek||Bakan
+dinle|{მოგეხმაროთ?}|Yardım edeyim mi?|Bana yardım et!;Kim yardım etti?;Yardım istemem.|{მოგეხმაროთ}
+
+@ 5
+tablo: Ayakların anlattığı|Ne zaman?;Ayaklar|ilk aylarda;{კანკალებდნენ}|tacı eve götürünce;{აღარ კანკალებდნენ}|duraklamada;{აკანკალდნენ}
+tablo: Üç söz, üç sahip|Söz;Kimin?|{დაიჩოქეთ!};tiranın|{პაუზა.};suflörün|{მადლობა.};Badriʼnin
+anlat: Suflör emekli olur. Badri onu bir armağanla görmeye gelir (bu ders için yazıldı):
+oku: პენსიაზე რომ გავედი, ბადრიმ საჩუქარი მომიტანა: ქაღალდის გვირგვინი. = Emekliye ayrıldığımda Badri bana bir armağan getirdi: kâğıttan bir taç.
+oku: შიგნით რაღაც ეწერა. სათვალე დამჭირდა. = İçinde bir şey yazılıydı. Gözlüğüm gerekti.
+oku: ბადრის ყველა რეპლიკა იყო, რომელიც წლების განმავლობაში დაავიწყდა. სულ თოთხმეტი. = Badriʼnin yıllar boyunca unuttuğu bütün repliklerdi. Topu topu on dört.
+oku: ყველა მახსოვდა, რადგან ყველა მე ვუკარნახე. = Hepsini anımsıyordum, çünkü hepsini ben fısıldamıştım.
+oku: მეთხუთმეტე ხაზი ცარიელი იყო. „აქ პაუზაა,“ მითხრა ბადრიმ. = On beşinci satır boştu. “Burada duraklama var,” dedi Badri.
+oku: ოცი წამი ორივენი ვდუმდით. = Yirmi saniye ikimiz de sustuk.
+oku: მერე გვირგვინი თავზე დამადო, და ხელები აუკანკალდა. = Sonra tacı başıma koydu ve elleri titredi.
+anlat: Titreyen bu kez ayaklar değil, ellerdir: Badri artık rol yapmıyordur. Kâğıt taç gerçek tacın tersidir; güç vermez, unutulan sözleri taşır. Boş satır, öykünün en dolu yeridir.
+yanlis: {მე დავივიწყდა.}|{მე დამავიწყდა.}|bana oldu: {და-მ-}
+yanlis: {სათვალეს დავჭირდი.}|{სათვალე დამჭირდა.}|bana gerekti
+soz: პენსია = emeklilik; emekli aylığı
+soz: საჩუქარი = armağan
+soz: სათვალე = gözlük
+soz: რაღაც = bir şey
+soz: ხაზი = çizgi, satır
+soz: თოთხმეტი = on dört
+soz: წამი = saniye
+orn: სათვალე სად არის? = Gözlük nerede?
+orn: მამა პენსიაზეა. = Babam emekli.
+orn: რაღაც დამავიწყდა. = Bir şey unuttum.
+[dene]
+sec|Tacın içinde ne yazılıdır?|Badriʼnin unuttuğu replikler|bir şarkı;oyuncuların adları;bir adres|{რეპლიკა}
+sec|Boş satır neyi anar?|yirmi saniyelik duraklamayı|kayıp bir mektubu;yeni bir oyunu;yarım kalan armağanı|{პაუზა}
+[test]
+sirala|“Yine bir şey unuttum.”|{ისევ რაღაც დამავიწყდა.}|{მახსოვს}|bana oldu
+esle|Sözü sahibiyle eşleştir.|{დაიჩოქეთ!}=tiran;{პაუზა}=suflör;{გენიალური მიგნება}=eleştirmen;{მადლობა}=Badri||Kim söyledi?
+dinle|{მამა პენსიაზეა.}|Babam emekli.|Babam işte.;Babam hasta.;Babam yolda.|{პენსია}
+
+@ 6
+tablo: Bir gösterinin yolculuğu|Yer;Yıl|Edinburgh;1979|Londra;1980
+tablo: Yaratıcı üçlü|İşi;Kişi|yönetmen;{რობერტ სტურუა}|başoyuncu;{რამაზ ჩხიკვაძე}|besteci;{გია ყანჩელი}
+kultur: Sturuaʼnın taşlaması Gürcüce bilmeyenlerin de soluğunu kesti. Ağustos 1979ʼda Rustaveli Tiyatrosu Edinburgh Festivaliʼne Shakespeareʼin “III. Richard”ını götürdü. Oyunun dili baştan sona Gürcüceydi! Ramaz Çhikvadze tiranı aynı anda gülünç ve ürkütücü oynuyor, Gia Kançeliʼnin müziği adımları sayıyordu. Bir İngiliz eleştirmen ona “Kafkasyaʼnın Laurence Olivierʼsi” dedi. Ertesi yıl aynı oyun Londraʼda, eski bir lokomotif deposundan dönüştürülmüş yuvarlak bir salonda, Roundhouseʼta oynandı. Demek iktidar komedisinin çevirmeni her zaman sözcükler değil: bir yürüyüş, bir duraklama, bir taç da olabilir.
+anlat: Gösteriden sonra fuayede bir seyirci ile topluluğun çevirmeni (konuşma ve kişiler düşseldir, bu ders için yazıldı):
+kon: მაყურებელი: ერთი სიტყვაც არ გამიგია. = Tek bir sözcük bile anlamadım.
+kon: თარჯიმანი: გნებავთ, გითარგმნოთ? = Çevirmemi ister misiniz?
+kon: მაყურებელი: არა, გმადლობთ. მეშინია, რომ ნაკლები დარჩება. = Hayır, teşekkürler. Korkarım daha azı kalır.
+kon: თარჯიმანი: და რა დაინახეთ? = Peki ne gördünüz?
+kon: მაყურებელი: კაცს სკამი უნდოდა, და სკამმა ის შეჭამა. = Adam bir koltuk istiyordu, koltuk da onu yedi.
+kon: თარჯიმანი: ... ეს მეხუთე მოქმედებაა. = ... Bu, beşinci perde.
+kon: მაყურებელი: და ის ერთი სიტყვა, ბოლოს? როცა ყველამ ერთად ამოისუნთქა? = Ya sondaki o tek sözcük? Hani herkes birlikte soluğunu bırakmıştı?
+kon: თარჯიმანი: ეს სიტყვა არ იყო. ეს დარბაზი იყო. = O sözcük değildi. O, salondu.
+anlat: {კაცს სკამი უნდოდა, და სკამმა ის შეჭამა}: Bütün bir tragedyanın özeti, özne ile nesnenin yer değiştirmesidir. Çevirmen en iyi çevirisini hiçbir şey çevirmeden yapar.
+yanlis: {მე არ გავიგია.}|{მე არ გამიგია.}|sonuç kipi, ben: {მ-…-ია}
+yanlis: {დათვი მეშინია.}|{დათვის მეშინია.}|korkulan: {-ის}
+soz: გნებავთ = ister misiniz, arzu edersiniz (kibar)
+soz: ნაკლები = daha az
+soz: ერთად = birlikte
+soz: ფესტივალი = festival
+soz: კრიტიკოსი = eleştirmen
+soz: გაიგო = anladı; duydu
+soz: მეშინია = korkuyorum
+orn: რა გნებავთ? = Ne arzu edersiniz?
+orn: ერთად წავიდეთ! = Birlikte gidelim!
+orn: ძაღლის მეშინია. = Köpekten korkuyorum.
+[dene]
+sec|“III. Richard” Edinburghʼda hangi dilde oynandı?|Gürcüce|İngilizce;Fransızca;İskoçça|1979
+sec|Seyirciye göre sonunda ne olur?|Koltuk adamı yer.|Adam koltuğu satar.;Adam kaçar.;Koltuk kırılır.|{სკამმა ის შეჭამა}
+[test]
+sirala|“Köpekten çok korkuyorum.”|{ძაღლის ძალიან მეშინია.}|{ძაღლი}|korkulan: {-ის}
+esle|Kişiyi işiyle eşleştir.|{სტურუა}=yönetmen;{ჩხიკვაძე}=oyuncu;{ყანჩელი}=besteci;{კაკაბაძე}=oyun yazarı||Tiyatro
+dinle|{რა გნებავთ?}|Ne arzu edersiniz?|Ne oldu?;Neredesiniz?;Ne dediniz?|{გნებავთ}
+
+@ 7|Dinleme|Perdenin arkasındaki sesler
+anlat: Radyoda bir oyun: Üç kişi tiyatrodaki işini adını vermeden anlatıyor. Dinle ve bul: Kim kimdir? (Bu ders için yazıldı.)
+oku: წამყვანი: სამი ხმა, სამი საქმე. გამოიცანით, ვინ ლაპარაკობს. = Sunucu: Üç ses, üç iş. Bilin bakalım, kim konuşuyor.
+oku: პირველი ხმა: მე მეფეს ყოველ საღამოს ვაბნელებ. ერთი ღილაკით. = Birinci ses: Ben kralı her akşam karartırım. Tek bir düğmeyle.
+oku: მეორე ხმა: მე ვიცი, რომ დედოფალს მარჯვენა ფეხი უფრო დიდი აქვს. = İkinci ses: Ben kraliçenin sağ ayağının daha büyük olduğunu bilirim.
+oku: მესამე ხმა: მე ყველაზე მნიშვნელოვანი ვარ. თუ არ მოვედი, არაფერი მოხდება. = Üçüncü ses: En önemlisi benim. Ben gelmezsem hiçbir şey olmaz.
+oku: მსმენელი: პირველი გამნათებელია, მეორე მეჩექმე. მესამე, ალბათ, მთავარი მსახიობია. = Dinleyici: Birincisi ışıkçı, ikincisi çizmeci. Üçüncüsü, herhâlde, başoyuncu.
+oku: მესამე ხმა: არა, გენაცვალე. მე ბილეთს ვყიდულობ. = Üçüncü ses: Hayır canım. Ben bilet alıyorum.
+soz: გამოიცანით = bilin, tahmin edin
+soz: ღილაკი = düğme (aygıtta)
+soz: დედოფალი = kraliçe
+soz: მარჯვენა = sağ
+soz: გამნათებელი = ışıkçı
+soz: მეჩექმე = çizmeci
+soz: ბილეთი = bilet
+soz: გენაცვალე = canım, kurban olayım (içten)
+tablo: Ses ve ipucu|Ses;İpucu;Kim?|birinci;{ვაბნელებ};ışıkçı|ikinci;{ფეხი};çizmeci|üçüncü;{თუ არ მოვედი};seyirci
+tablo: Yön sözcükleri|Gürcüce;Türkçe|{მარჯვენა};sağ|{მარცხენა};sol|{შუა};orta
+anlat: Üçüncü ses “en önemlisi benim” deyince kulağımız hemen bir kral arar; oysa konuşan, gişedeki seyircidir. Bilmecenin dersi ünitenin dersidir: Güç, sahnede duranda değil, bilet alandadır. {გენაცვალე} yanlışı incitmeden düzeltir.
+yanlis: {თუ არ მოვედი, რამე მოხდება.} (hiçbir şey olmaz)|{თუ არ მოვედი, არაფერი მოხდება.}|hiçbir şey: {არაფერი}
+yanlis: {დედოფალს ფეხი დიდი არის.}|{დედოფალს ფეხი დიდი აქვს.}|onda var: {აქვს}
+orn: გამოიცანი, ვინ არის! = Bil bakalım, kim!
+orn: მარჯვნივ მოუხვიეთ. = Sağa dönün.
+orn: ორი ბილეთი მინდა ხვალისთვის. = Yarın için iki bilet istiyorum.
+anlat: Dinleme görevi: İkinci dinleyişte her sesin tek ipucu sözcüğünü Gürcüce yaz. Sonra kendi bilmeceni kur: bir işyerinde üç ses (hastane, okul, fırın). Üçüncü ses kendini en önemli sansın ve haklı çıksın.
+[dene]
+sec|Üçüncü ses kimdir?|bilet alan seyirci|kral;yönetmen;kraliçe|{ბილეთს ვყიდულობ}
+sec|Işıkçının ipucu hangisidir?|{ვაბნელებ}|{ფეხი};{ბილეთი};{დედოფალი}|karartmak
+yaz|“Bilet” sözcüğünü Gürcüce yaz.|{ბილეთი}||{ბილ-ეთი}
+sirala|“Yarın için iki bilet istiyorum.”|{ორი ბილეთი მინდა ხვალისთვის.}|{ბილეთები}|sayıdan sonra tekil
+dinle|{მარჯვნივ მოუხვიეთ.}|Sağa dönün.|Sola dönün.;Doğru gidin.;Burada durun.|{მარჯვენა}
+[test]
+esle|Sesi işiyle eşleştir.|birinci=ışıkçı;ikinci=çizmeci;üçüncü=seyirci;soran=sunucu||Radyo bilmecesi
+sec|{მარცხენა} hangi yöndür?|sol|sağ;yukarı;orta|sağın karşısı
+sirala|“Bil bakalım, kapıda kim var!”|{გამოიცანი, ვინ არის კართან!}|{რა}|{გამოცნობა}
+yaz|“Kraliçe” sözcüğünü Gürcüce yaz.|{დედოფალი}||{დედო-ფალი}
+sec|Üçüncü sesin “ben gelmezsem” savı neden doğrudur?|Seyircisiz oyun olmaz.|Işığı o yakar.;Metni o yazar.;Kapıyı o açar.|{მაყურებელი}
+dinle|{დედოფალს დიდი ფეხი აქვს.}|Kraliçenin ayağı büyük.|Kraliçe yürüyor.;Kraliçenin tacı büyük.;Kraliçe uzun boylu.|{ფეხი}
+sec|{___ არ ვიცი.} (hiçbir şey)|{არაფერი}|{რაღაც};{ყველაფერი};{რამე}|olumsuz
+sec|{გენაცვალე} nasıl bir sözdür?|içten, sevecen|resmî;kızgın;alaycı|canım
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özetteki sözleri önce kürsüden, sonra suflör yuvasından söyle. Hangisi fısıltıda daha güçlü?
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Biraz sabredin;{ცოტა მოითმინეთ}|Demedim mi?;{ხომ გითხარი?}|Aynı yer;{იგივე ადგილი}|Yardım edeyim mi?;{მოგეხმაროთ?}|Bir şey unuttum;{რაღაც დამავიწყდა}|Ne arzu edersiniz?;{რა გნებავთ?}|Sağa dönün;{მარჯვნივ მოუხვიეთ}
+anlat: Çeviri tuzağı: Kral girince ayağa “kalkılır”, tren “kalkar”, yasak “kalkar”: Gürcücede üç ayrı iş! Ayağa ya da yataktan {ადგომა}. Tren, otobüs {გასვლა}. Uçak, kuş {აფრენა}. Yasa, yasak {გაუქმება}.
+yanlis: “Tren altıda kalkıyor.” = {მატარებელი ექვსზე დგება.}|“Tren altıda kalkıyor.” = {მატარებელი ექვსზე გადის.}|tren: {გასვლა}
+orn: დილით ადრე ვდგები. = Sabah erken kalkarım.
+orn: მატარებელი ექვსზე გადის. = Tren altıda kalkıyor.
+orn: თვითმფრინავი აფრინდა. = Uçak kalktı.
+soz: ადგომა = (ayağa, yataktan) kalkmak
+soz: გასვლა = çıkmak; (tren) kalkmak
+soz: აფრენა = havalanmak, (uçak) kalkmak
+soz: გაუქმება = (yasa, yasak) kaldırmak, iptal
+oku: ტახტი = Taht
+oku: ჩვენი თეატრის ტახტი ხის იყო, ოქროსფრად შეღებილი. ერთი ფეხი მოკლე ჰქონდა. = Tiyatromuzun tahtı ağaçtandı, altın rengine boyanmıştı. Bir ayağı kısaydı.
+oku: ყველა მეფემ იცოდა: თუ მარცხნივ დაიხრები, დაეცემი. = Bütün krallar bilirdi: Sola eğilirsen düşersin.
+oku: ამიტომ ჩვენს სცენაზე მეფეები ყოველთვის სწორად ისხდნენ. კრიტიკოსები ამას სიდიადეს ეძახდნენ. = Bu yüzden bizim sahnede krallar hep dimdik otururdu. Eleştirmenler buna ululuk derdi.
+oku: ერთ ზაფხულს ახალმა დურგალმა ფეხი გაასწორა. = Bir yaz yeni marangoz ayağı düzeltti.
+oku: შემოდგომაზე მეფე დაჯდა, მოეშვა და ტახტს მიეყრდნო, როგორც დივანს. = Güzün kral oturdu, gevşedi ve tahta bir divana yaslanır gibi yaslandı.
+oku: დარბაზმა გაიცინა. = Salon güldü.
+oku: მეორე დღეს რეჟისორმა დურგალს დაუძახა. „მოაჭერი,“ უთხრა ჩუმად. „ოდნავ.“ = Ertesi gün yönetmen marangozu çağırdı. “Kes,” dedi alçak sesle. “Azıcık.”
+soz: ტახტი = taht
+soz: დურგალი = marangoz
+soz: სიდიადე = ululuk, görkem
+soz: მოეშვა = gevşedi
+soz: ოდნავ = azıcık
+soz: ჩუმად = sessizce, alçak sesle
+soz: დივანი = divan, kanepe|foto/1f6cb
+soz: ეძახის = … diyor, çağırıyor
+anlat: Ululuk bir erdem değil, kısa bir tahta ayaktır. Yanlışı bilen herkes susar: krallar, marangoz, yönetmen; bilmeyen yalnız eleştirmendir. Son sözün ({ოდნავ}) küçüklüğü, iktidarın ne kadar ince bir hileyle ayakta durduğunu söyler.
+anlat: Yazma görevi: Herkesin büyüklük sandığı bir davranışın ardında küçük, gülünç bir neden bulunsun (dar ayakkabı, kısa mikrofon kablosu, uykusuzluk). On–on iki cümlede nedeni bilen tek kişinin ağzından anlat. “Kalkmak”ın en az iki Gürcüce karşılığını kullan.
+[dene]
+sec|Krallar neden dimdik otururdu?|Tahtın bir ayağı kısaydı.|Taç ağırdı.;Yönetmen buyurmuştu.;Sırtları ağrıyordu.|{ერთი ფეხი მოკლე ჰქონდა}
+sec|“Uçak kalktı.”|{თვითმფრინავი აფრინდა.}|{თვითმფრინავი ადგა.};{თვითმფრინავი გაუქმდა.};{თვითმფრინავი დაჯდა.}|uçak: {აფრენა}
+sirala|“Tren altıda kalkıyor.”|{მატარებელი ექვსზე გადის.}|{დგება}|{გასვლა}
+yaz|“Taht” sözcüğünü Gürcüce yaz.|{ტახტი}||{ტახ-ტი}
+dinle|{დილით ადრე ვდგები.}|Sabah erken kalkarım.|Sabah geç kalkarım.;Sabah erken yatarım.;Sabah uyuyorum.|{ადგომა}
+[test]
+esle|“Kalkmak”ı eşleştir.|yataktan={ადგომა};tren={გასვლა};uçak={აფრენა};yasak={გაუქმება}||Dört kalkış
+sec|Salon neden güldü?|Kral tahta gevşekçe yaslandı.|Taht kırıldı.;Taç düştü.;Işık söndü.|{მოეშვა}
+sirala|“Yönetmen marangozu çağırdı.”|{რეჟისორმა დურგალს დაუძახა.}|{რეჟისორი}|yapan: {-მა}
+dinle|{ჩუმად! სპექტაკლი იწყება.}|Sessiz! Gösteri başlıyor.|Yüksek sesle! Gösteri bitti.;Gösteri iptal edildi.;Gösteri ne zaman?|{ჩუმად}
+sec|{ოდნავ} ne demektir?|azıcık|hemen;çok;yarın|az miktar
+yaz|“Marangoz” sözcüğünü Gürcüce yaz.|{დურგალი}||{დურ-გალი}
+sec|Yasak kaldırılınca hangi sözcük kullanılır?|{გაუქმება}|{აფრენა};{ადგომა};{გასვლა}|iptal
+sec|Yönetmen neden “alçak sesle” konuşur?|Ululuğun sırrı duyulmasın diye|Oyun sürdüğü için;Sesi kısıldığı için;Marangoz uyuduğu için|{ჩუმად}
+
+@@
+sec|{___! მომისმინეთ!} (Komşular!)|{მეზობლებო}|{მეზობლები};{მეზობლებმა};{მეზობლებს}|çoğula seslenme
+esle|Sözcüğü anlamıyla eşleştir.|{დათვი}=ayı;{საჩუქარი}=armağan;{ღრმა}=derin;{სათვალე}=gözlük||Yeni sözler
+sirala|“Sabah erken kalkarım.”|{დილით ადრე ვდგები.}|{გადის}|{ადგომა}
+dinle|{ერთი სიტყვაც არ გამიგია.}|Tek bir sözcük bile anlamadım.|Bir sözcük söyledim.;Her sözcüğü anladım.;Sözcüğü yazmadım.|{არ გამიგია}
+sec|Rustaveli Tiyatrosu “III. Richard”ı 1979ʼda nereye götürdü?|Edinburgh Festivaliʼne|Cannesʼa;Romaʼya;Viyanaʼya|Gürcüce oynandı

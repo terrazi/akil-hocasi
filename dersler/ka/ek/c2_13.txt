@@ -1,0 +1,296 @@
+@ 1
+tablo: Cümlenin eksik parçası|Cümle;Sor|{განცხადება განხილულია.};{ვინ?}|{საკითხი შესწავლის პროცესშია.};{როდის?}|{მიღებული იქნება ზომები.};{რა ზომები?}
+tablo: Kimsesizden sahibine|Kimsesiz;Sahipli|{კარი დაკეტილია.};{დარაჯმა კარი დაკეტა.}|{წერილი გაგზავნილია.};{ნინომ წერილი გაგზავნა.}
+anlat: Kurum dili evde de işe yarar, özellikle bulaşık sırası gelince (konuşma bu ders için yazıldı):
+kon: მამა: ჭურჭელი გარეცხილია? = Bulaşık yıkandı mı?
+kon: გოგო: საკითხი შესწავლის პროცესშია. = Konu inceleme sürecindedir.
+kon: მამა: ვინ სწავლობს? = Kim inceliyor?
+kon: გოგო: კომისია. მე და კატა. = Kurul. Ben ve kedi.
+kon: მამა: დასკვნა როდის იქნება? = Sonuç ne zaman çıkacak?
+kon: გოგო: კატამ უკვე დაასკვნა: თეფში სუფთაა. = Kedi sonuca vardı bile: Tabak temiz.
+kon: მამა: ეს კატის თეფში იყო. = O, kedinin tabağıydı.
+kon: გოგო: ... მიღებული იქნება ზომები. = ... Önlem alınacaktır.
+anlat: Baba dersteki iki soruyu sorar: {ვინ?} ve {როდის?} Kızın kurduğu “kurul” bu iki soruya dayanamaz. {გარეცხილია} sonucu söyler, {გავრეცხე} ise elini ıslatan kişiyi.
+yanlis: {დარაჯმა კარი დაკეტილია.}|{დარაჯმა კარი დაკეტა.}|yapan {-მა} + geçmiş zaman
+yanlis: {წერილი ნინო გაგზავნა.}|{წერილი ნინომ გაგზავნა.}|yapan: {-მ}
+soz: ჭურჭელი = bulaşık, kap kacak
+soz: გარეცხილი = yıkanmış
+soz: კომისია = kurul, komisyon
+soz: დასკვნა = sonuç, vargı
+soz: თეფში = tabak
+soz: სუფთა = temiz
+soz: დაკეტილი = kilitli, kapalı
+orn: კარი დაკეტილია. = Kapı kilitli.
+orn: ჭურჭელი მე გავრეცხე. = Bulaşığı ben yıkadım.
+orn: ეს თეფში სუფთა არ არის. = Bu tabak temiz değil.
+[dene]
+sec|Kızın “kurulu” kimlerden oluşur?|kendisi ve kediden|babası ve kediden;üç memurdan;komşulardan|{მე და კატა}
+sec|Hangi cümlede yapan bellidir?|{ნინომ წერილი გაგზავნა.}|{წერილი გაგზავნილია.};{კარი დაკეტილია.};{საკითხი განხილულია.}|{ვინ?}
+[test]
+sirala|“Bulaşığı ben yıkadım.”|{ჭურჭელი მე გავრეცხე.}|{გარეცხილია}|yapan: ben
+esle|Kimsesizi sahibine bağla.|{დაკეტილია}={დაკეტა};{გაგზავნილია}={გაგზავნა};{გარეცხილია}={გარეცხა};{დაწერილია}={დაწერა}||Edilgenden etkene
+dinle|{კარი დაკეტილია.}|Kapı kilitli.|Kapıyı kim çaldı?;Kapı açık.;Kapıyı kilitle.|{დაკეტილი}
+
+@ 2
+tablo: Beş araç|Araç;Ne yapar?|abartı;gerçeği bir adım ileri iter|nesne;kişinin yerine geçer|yan yana koyma;felaketi sıradanlaştırır|yineleme;her odada aynı yanıt|ciddi yüz;gülmeyi okura bırakır
+tablo: Hangi araç?|Cümle;Araç|{მისი ქუდი მუშაობდა.};nesne|{ჭერი ჩამოინგრა და თათბირი გადაიდო.};yan yana koyma
+anlat: Aynı araçlarla kısa bir taşlama. Anlatan bir kez bile gülmez (bu ders için yazıldı):
+oku: ჩვენს დაწესებულებაში ყველაზე ძველი თანამშრომელი კაქტუსია. = Bizim kurumda en eski çalışan kaktüstür.
+oku: ის არასოდეს აგვიანებს და არასოდეს კამათობს. = Hiç geç kalmaz, hiç tartışmaz.
+oku: შარშან უფროსმა ის საუკეთესო თანამშრომლად დაასახელა. = Geçen yıl müdür onu en iyi çalışan ilan etti.
+oku: კაქტუსმა არაფერი თქვა. ოქმში ჩაწერეს: „თავმდაბალია.“ = Kaktüs hiçbir şey demedi. Tutanağa yazdılar: “Alçakgönüllüdür.”
+oku: გაზაფხულზე დამლაგებელმა შეამჩნია, რომ კაქტუსი პლასტმასისაა. = İlkbaharda temizlikçi, kaktüsün plastik olduğunu fark etti.
+oku: თათბირი სამ საათს გაგრძელდა. ბოლოს კაქტუსი უფროსის მოადგილედ დანიშნეს. = Toplantı üç saat sürdü. Sonunda kaktüsü müdür yardımcılığına atadılar.
+oku: დამლაგებელი კი მაინც რწყავს. „ვინ იცის,“ ამბობს. = Temizlikçi ise yine de onu suluyor. “Kim bilir,” diyor.
+anlat: Son cümle düzeni değil, insanı gösterir: Kurum plastiği yükseltir, temizlikçi ona su verir. {ვინ იცის} hem “belli olmaz” hem gerçek bir soru: Burada gerçeği bilen kim?
+yanlis: {საუკეთესო თანამშრომელი დაასახელა} (… olarak seçti)|{საუკეთესო თანამშრომლად დაასახელა}|… olarak: {-ად}
+yanlis: {კაქტუსი პლასტმასაა.} (plastikten)|{კაქტუსი პლასტმასისაა.}|… -den yapılmış: {-ისა}
+soz: კაქტუსი = kaktüs|foto/1f335
+soz: დამლაგებელი = temizlikçi
+soz: პლასტმასა = plastik
+soz: თავმდაბალი = alçakgönüllü
+soz: მოადგილე = yardımcı, vekil
+soz: დანიშნეს = atadılar
+soz: რწყავს = suluyor
+soz: ვინ იცის = kim bilir, belli olmaz
+orn: დედა ყვავილებს დილით რწყავს. = Annem çiçekleri sabah sular.
+orn: ეს სკამი ხისაა. = Bu sandalye ağaçtan.
+orn: ის ძალიან თავმდაბალი კაცია. = O çok alçakgönüllü bir adam.
+[dene]
+sec|Kaktüs neden “alçakgönüllü” sayılır?|Övülünce susmuştur.|Küçüktür.;Az su içer.;Ödülü geri vermiştir.|{არაფერი თქვა}
+sec|“ağaçtan” nasıl denir?|{ხისა}|{ხეზე};{ხედ};{ხეს}|{-ისა}
+[test]
+sirala|“Bu sandalye ağaçtan.”|{ეს სკამი ხისაა.}|{ხეა}|neyden: {-ისა}
+esle|Aracı örneğiyle eşleştir.|nesne=çalışan şapka;yineleme=her odada aynı yanıt;abartı=dördüncü memur;ciddi yüz=gülmeyen anlatıcı||Taşlama
+sec|Plastik kaktüsü sulayan kişi okura ne düşündürür?|Özenin düzenden bağımsız olduğunu|Suyun bol olduğunu;Müdürün iyi olduğunu;Bitkinin büyüyeceğini|son cümle
+
+@ 3
+tablo: {სა-…-ე} ile kaplar|İçine konan;Kabı|{ქაღალდი};{საქაღალდე}|{მარილი};{სამარილე}|{შაქარი};{საშაქრე}
+tablo: “İzin” demenin üç yolu|Ne?;Sözcük|izin belgesi;{ნებართვა}|tatil izni;{შვებულება}|hak;{უფლება}
+anlat: Kuyruk da bir kurumdur, kuralları vardır. İlk soru her zaman aynıdır (konuşma bu ders için yazıldı):
+kon: ქალი: ბოლო ვინ არის? = Sonuncu kim?
+kon: კაცი: მე. = Ben.
+kon: ქალი: ეს რის რიგია? = Bu ne kuyruğu?
+kon: კაცი: არ ვიცი. რიგი დავინახე და დავდექი. = Bilmiyorum. Kuyruğu gördüm, girdim.
+kon: ქალი: და წინ ვინ დგას? = Peki önde kim duruyor?
+kon: კაცი: ერთი მოხუცი. სამი საათია, კედელს უყურებს. = Yaşlı bir adam. Üç saattir duvara bakıyor.
+kon: ქალი: ბატონო, რას ელოდებით? = Beyefendi, neyi bekliyorsunuz?
+kon: მოხუცი: საღებავის გაშრობას. მე მღებავი ვარ. = Boyanın kurumasını. Ben boyacıyım.
+anlat: {ბოლო ვინ არის?} Gürcistanʼda kuyruğa girerken gerçekten sorulur: Sonuncuyu bilirsen yerin bellidir, ayakta durman bile gerekmez. {სამი საათია} + şimdiki zaman: “üç saattir …”.
+yanlis: {ავტობუსი ველოდები.}|{ავტობუსს ველოდები.}|beklenen: {-ს}
+yanlis: {ბოლო რა არის?} (kişi)|{ბოლო ვინ არის?}|kişi: {ვინ}
+soz: ბოლო = son, sonuncu
+soz: კედელი = duvar
+soz: გაშრობა = kurumak
+soz: მღებავი = boyacı
+soz: სამარილე = tuzluk
+soz: საშაქრე = şekerlik
+soz: წინ = önde, önünde
+orn: თქვენ ბოლო ხართ? = Sonuncu siz misiniz?
+orn: საღებავი ჯერ არ გამშრალა. = Boya daha kurumadı.
+orn: ორი საათია, გელოდები. = İki saattir seni bekliyorum.
+[dene]
+sec|Kuyruktaki adam neden bekliyor?|Bilmiyor.|Boya alacak.;İzin alacak.;Tren bekliyor.|{არ ვიცი}
+sec|Şeker hangi kapta durur?|{საშაქრეში}|{სამარილეში};{საქაღალდეში};{შვებულებაში}|{შაქარი}
+[test]
+sirala|“İki saattir seni bekliyorum.”|{ორი საათია, გელოდები.}|{საათს}|süre + {-ა}
+esle|İçindekini kabına koy.|{ქაღალდი}={საქაღალდე};{მარილი}={სამარილე};{შაქარი}={საშაქრე};{წერილი}={კონვერტი}||Kaplar
+dinle|{ბოლო ვინ არის?}|Sonuncu kim?|Sonunda ne oldu?;Kim geldi?;Sonu nerede?|{ბოლო}
+
+@ 4
+tablo: Liaʼnın üç sorusu|Soru;İşi|{ვინ ეძებს?};sorumluyu arar|{თქვენ რა გქვიათ?};kişiyi çağırır|{ვის დაურეკავდით?};masanın öteki yanına geçirir
+tablo: Formdan insana|Formda;İnsanda|{მომართვა დარეგისტრირებულია.};{ახლავე დავურეკავ.}|{შესაბამისი სამსახური.};{მანანა, საწყობში.}
+anlat: Davit gerçekten arar. Telefonun öteki ucunda depo var (konuşma bu ders için yazıldı):
+kon: დავითი: მანანა, ერთი ამანათი დაიკარგა. = Manana, bir paket kaybolmuş.
+kon: მანანა: რა ზომისაა? = Ne büyüklükte?
+kon: დავითი: ფეხსაცმლის ყუთისოდენა. = Ayakkabı kutusu kadar.
+kon: მანანა: ლურჯი ძაფით? = Mavi ipli mi?
+kon: დავითი: ქალბატონო ლია, ლურჯი ძაფით? ... კი! = Lia Hanım, mavi ipli mi? ... Evet!
+kon: მანანა: ორი თვეა, ჩემს მაგიდაზე დევს. ზედ მხოლოდ „ბებიას“ ეწერა. = İki aydır masamda duruyor. Üstünde yalnız “Nineme” yazıyordu.
+kon: დავითი: და რატომ არ თქვი? = Peki neden söylemedin?
+kon: მანანა: არავის უკითხავს. = Kimse sormadı.
+anlat: Paket hiç kaybolmamıştır; yalnız soru kaybolmuştur. {არავის უკითხავს}: Sonuç kipinde yapan {-ს} alır; “kimse” de {არავის} olur. İlk üniteden beri aradığımız “kim?” burada olumsuzdur.
+yanlis: {არავინ უკითხავს.}|{არავის უკითხავს.}|sonuç kipinde yapan: {-ს}
+yanlis: {ამანათი მაგიდაზე ზის.}|{ამანათი მაგიდაზე დევს.}|nesne için: {დევს}
+soz: ზომა = ölçü, beden, büyüklük
+soz: ყუთი = kutu|foto/1f4e6
+soz: დევს = (bir yerde) duruyor
+soz: დაიკარგა = kayboldu
+soz: ძაფი = iplik
+soz: ეწერა = yazılıydı
+soz: მაგიდა = masa
+orn: ჩემი გასაღები დაიკარგა. = Anahtarım kayboldu.
+orn: ეს რა ზომაა? = Bu hangi beden?
+orn: წიგნი მაგიდაზე დევს. = Kitap masanın üstünde duruyor.
+[dene]
+sec|Paket iki aydır nerededir?|Mananaʼnın masasında|yolda;Liaʼnın evinde;çöpte|{ჩემს მაგიდაზე}
+sec|Manana neden haber vermemiştir?|Kimse sormamıştır.|Paketi sevmiştir.;Telefonu yoktur.;İzindedir.|{არავის უკითხავს}
+[test]
+sirala|“Kitap masanın üstünde duruyor.”|{წიგნი მაგიდაზე დევს.}|{ზის}|nesne
+esle|Soruyu işiyle eşleştir.|{ვინ?}=sorumlu;{რა გქვიათ?}=ad;{როდის?}=zaman;{სად?}=yer||Sis dağıtan sorular
+dinle|{ჩემი გასაღები დაიკარგა.}|Anahtarım kayboldu.|Anahtarımı buldum.;Anahtarı kim aldı?;Kapıyı kilitledim.|{დაიკარგა}
+
+@ 5
+tablo: İki dil karşı karşıya|Kurum;Bekçi|{განცხადება განხილულია};{ჩამქრალია}|{გთხოვთ, დააზუსტოთ};{სხვა არ არის}|{სინათლის დანიშნულება};{ადამიანები}
+tablo: Dosya büyürken|Zaman;Kalınlık|birinci yıl;parmak|ikinci yıl;tuğla|üçüncü yıl;bir basamak
+anlat: Işık yandıktan sonra apartmanda ne oldu? (Bu ders için yazıldı.)
+oku: მეორე დღეს სადარბაზოში მეზობლებმა ერთმანეთი დაინახეს. = Ertesi gün girişte komşular birbirini gördü.
+oku: „თქვენ გაჭაღარავებულხართ,“ უთხრა მეოთხე სართულმა მეორეს. = “Saçınız ağarmış,” dedi dördüncü kat ikinciye.
+oku: „სამი წელი ხმით გცნობდით,“ უპასუხა მეორემ. = “Üç yıldır sizi sesinizden tanıyordum,” diye yanıtladı ikinci.
+oku: ერთი კვირის შემდეგ წერილი მოვიდა: „გთხოვთ, დააბრუნოთ ლურჯი საქაღალდე.“ = Bir hafta sonra bir yazı geldi: “Lütfen mavi dosyayı geri veriniz.”
+oku: ვანომ დაწერა: „საქაღალდე დაკავებულია. ზედ ბავშვები სხედან და კითხულობენ.“ = Vano yazdı: “Dosya meşgul. Üstünde çocuklar oturuyor ve kitap okuyor.”
+oku: პასუხი ერთ დღეში მოვიდა, პირველად სახელით: „რას კითხულობენ? თამარი.“ = Yanıt bir günde geldi, ilk kez bir adla: “Ne okuyorlar? Tamar.”
+anlat: “Dördüncü kat” dedi ki: Yıllarca karanlıkta yaşayanlar birbirini kat numarasıyla tanır. Dosyanın dili de en sonunda değişir: belirtiniz, veriniz … ve bir ad. Işık önce merdivene, sonra yazışmaya ulaşır.
+yanlis: {ზედ ბავშვები ზის.}|{ზედ ბავშვები სხედან.}|çoğul: {სხედან}
+yanlis: {მეზობლები ერთმანეთი დაინახეს.}|{მეზობლებმა ერთმანეთი დაინახეს.}|gören: {-მა}
+soz: სართული = kat
+soz: ერთმანეთი = birbiri
+soz: გაჭაღარავდა = saçı ağardı
+soz: სხედან = oturuyorlar
+soz: დაკავებული = meşgul, dolu
+soz: ხმა = ses; oy
+soz: პირველად = ilk kez
+orn: რომელ სართულზე ცხოვრობთ? = Kaçıncı katta oturuyorsunuz?
+orn: ეს ადგილი დაკავებულია? = Bu yer dolu mu?
+orn: ხმით გიცანი. = Seni sesinden tanıdım.
+[dene]
+sec|Komşular üç yıl birbirini nasıl tanımıştır?|sesinden|yüzünden;adından;kapısından|{ხმით}
+sec|Son yanıtta yeni olan nedir?|bir ad ve gerçek bir soru|bir mühür;bir yasak;yeni bir form|{თამარი}
+[test]
+sirala|“Bu yer dolu mu?”|{ეს ადგილი დაკავებულია?}|{დაკეტილი}|{დაკავებული}
+esle|Kurum sözünü insan sözüyle eşleştir.|{დააზუსტოთ}={რომელი?};{დაუყოვნებლივ}={ახლავე};{დანიშნულება}={რისთვის?};{მომართვა}={წერილი}||İki dil
+dinle|{ბავშვები სხედან და კითხულობენ.}|Çocuklar oturuyor ve okuyor.|Çocuklar yazıyor.;Çocuklar ayakta dinliyor.;Çocuk uyuyor.|{სხედან}
+
+@ 6
+tablo: Binanın sayıları|Ne?;Kaç?|çatıdaki yaprak;on bir|cam blok;yedi|ortadaki salon;bir
+tablo: Halkın taktığı adlar|Gürcüce;Türkçe|{სოკოები};mantarlar|{იუსტიციის სახლი};Adalet Evi
+kultur: “Mavi Dağlar”daki binanın çatlağını kimse onarmaz. Bugünün Tiflisʼinde ise o filme verilmiş bir yanıt gibi duran bir yapı var. 21 Eylül 2012ʼde açılan Kamu Hizmet Salonu, halkın dilinde Adalet Evi: Pasaport, nikâh kaydı, tapu, hepsi ırmak kıyısındaki bu tek çatının altında verilir. Çatı da çatı ama! İtalyan mimarlar Massimiliano ile Doriana Fuksas, binanın üstüne on bir dev beyaz yaprak açtılar. Mimarlar “yaprak” dedi, Tiflisliler “mantar”. Duvarlar cam, ortada tek bir büyük salon. Kapalı kapılar ardında dolaşan evraka karşı saydam bir bina: Mimarlık da taşlama yazabilir.
+anlat: O binanın önünde bir turist ile bir Tiflisli (konuşma ve kişiler düşseldir, bu ders için yazıldı):
+kon: ტურისტი: უკაცრავად, ეს თეატრია? = Affedersiniz, burası tiyatro mu?
+kon: თბილისელი: არა, აქ პასპორტს იღებენ. = Hayır, burada pasaport alınır.
+kon: ტურისტი: ამ სოკოების ქვეშ? = Bu mantarların altında mı?
+kon: თბილისელი: დიახ. ბებიაჩემი ამბობს, წვიმის შემდეგ ამოვიდაო. = Evet. Ninem, yağmurdan sonra çıktı, der.
+kon: ტურისტი: და რიგი? = Ya kuyruk?
+kon: თბილისელი: ბებიას რიგი ენატრება. ქმარი იქ გაიცნო. = Ninem kuyruğu özlüyor. Kocasıyla orada tanışmış.
+kon: ტურისტი: დღეს რომ ყოფილიყო? = Ya bugün olsaydı?
+kon: თბილისელი: ათ წუთში მხოლოდ პასპორტს აიღებდა. = On dakikada yalnız pasaportunu alırdı.
+anlat: Tiflislinin son sözü taşlamanın iki yanı da kestiğini gösterir: Hız iyidir, ama kuyrukta geçen dört saatte iki insan tanışmıştır. {ამოვიდაო} sonundaki {-ო} sözü nineye verir.
+yanlis: {სოკოებს ქვეშ}|{სოკოების ქვეშ}|altında: {-ის ქვეშ}
+yanlis: {აქ პასპორტი იღებენ.}|{აქ პასპორტს იღებენ.}|şimdiki zamanda nesne: {-ს}
+soz: სოკო = mantar|foto/1f344
+soz: პასპორტი = pasaport
+soz: ენატრება = özlüyor
+soz: გაიცნო = tanıştı
+soz: ქვეშ = altında
+soz: უკაცრავად = affedersiniz
+soz: წვიმის შემდეგ = yağmurdan sonra
+orn: ზღვა მენატრება. = Denizi özlüyorum.
+orn: ჩვენ რიგში გავიცანით ერთმანეთი. = Biz kuyrukta tanıştık.
+orn: კატა მაგიდის ქვეშ ზის. = Kedi masanın altında oturuyor.
+[dene]
+sec|Tiflisliler çatıyı neye benzetir?|mantara|gemiye;bulmacaya;taca|{სოკო}
+sec|Nine neden kuyruğu özlüyor?|Kocasıyla orada tanışmış.|Orada çalışmış.;Pasaportunu yitirmiş.;Yağmuru seviyor.|{გაიცნო}
+[test]
+sirala|“Kedi masanın altında oturuyor.”|{კატა მაგიდის ქვეშ ზის.}|{მაგიდას}|{-ის ქვეშ}
+esle|Sayıyı eşleştir.|yaprak=on bir;blok=yedi;salon=bir;açılış=2012||Adalet Evi
+dinle|{ზღვა მენატრება.}|Denizi özlüyorum.|Denize gidiyorum.;Deniz çok uzak.;Denizi görmedim.|{მენატრება}
+
+@ 7|Konuşma|Yaşadığına dair belge
+anlat: Bir gişe daha. Bu kez Nani Hanımʼın istediği belge biraz tuhaf (konuşma ve kurum düşseldir, bu ders için yazıldı):
+kon: ნანი: დილა მშვიდობისა. ცნობა მინდა, რომ ცოცხალი ვარ. = Günaydın. Yaşadığıma dair belge istiyorum.
+kon: მოხელე: პირადად მოხვედით? = Şahsen mi geldiniz?
+kon: ნანი: როგორც ხედავთ. = Gördüğünüz gibi.
+kon: მოხელე: ჩემი თვალი საბუთი არ არის. = Benim gözüm belge değildir.
+kon: ნანი: მაშ, რა არის საბუთი? = Peki belge nedir?
+kon: მოხელე: შარშანდელი ცნობა, რომ შარშანაც ცოცხალი იყავით. = Geçen yıl da yaşadığınıza dair geçen yılki belge.
+kon: ნანი: შვილო, დილიდან რამე გიჭამია? = Yavrum, sabahtan beri bir şey yedin mi?
+kon: მოხელე: ... არა. = ... Hayır.
+kon: ნანი: აი, ხაჭაპური. ჯერ თბილია. = Al, haçapuri. Daha sıcak.
+kon: მოხელე: ... მკვდრები ხაჭაპურს არ აცხობენ. = ... Ölüler haçapuri pişirmez.
+kon: ნანი: ეგ დაწერე. = Onu yaz.
+kon: მოხელე: „საფუძველი: თბილი ხაჭაპური.“ ბეჭედი! = “Dayanak: sıcak haçapuri.” Mühür!
+soz: ცოცხალი = canlı, sağ
+soz: ცნობა = belge; haber
+soz: პირადად = şahsen
+soz: საბუთი = belge, delil
+soz: საფუძველი = dayanak, temel
+soz: შარშანდელი = geçen yılki
+soz: მკვდარი = ölü
+soz: აცხობს = (fırında) pişiriyor
+tablo: Görevlinin dili nasıl ısınır?|An;Söz|başta;{პირადად მოხვედით?}|ortada;{... არა.}|sonda;{მკვდრები ხაჭაპურს არ აცხობენ.}
+tablo: Gişede işine yarayan kalıplar|Kalıp;Türkçe|{ცნობა მინდა, რომ ...};… dair belge istiyorum|{რა საბუთი მჭირდება?};hangi belge gerekiyor?|{სად მოვაწერო ხელი?};nereyi imzalayayım?
+anlat: Nani Hanım kuralla savaşmaz, görevliye acıktığını anımsatır. Belgenin dayanağı artık bir mantık cümlesidir: Haçapuri sıcaksa pişiren yaşıyordur. Taşlamanın en yumuşak biçimi budur: Düzen, kendi sorusuna mutfaktan yanıt alır.
+yanlis: {დილიდან რამე ჭამე?}|{დილიდან რამე გიჭამია?}|bu âna dek: sonuç kipi
+yanlis: {რა საბუთი მე მინდა საჭირო?}|{რა საბუთი მჭირდება?}|bana gerek: {მჭირდება}
+orn: პირადად უნდა მოხვიდეთ. = Şahsen gelmeniz gerekiyor.
+orn: სად მოვაწერო ხელი? = Nereyi imzalayayım?
+orn: ბებია პურს აცხობს. = Ninem ekmek pişiriyor.
+anlat: Konuşma görevi: Apaçık bir şeyi kanıtlaman istensin (saçının uzadığını, kedinin senin olduğunu, bugünün salı olduğunu). İki dakikalık bir gişe konuşması oyna. Görevli başta üç edilgen cümle kursun; sen kuralı değil, onu değiştir. Son söz mühür olsun.
+[dene]
+sec|Belgenin dayanağı ne olur?|sıcak haçapuri|geçen yılki belge;bir fotoğraf;bir tanık|{საფუძველი}
+sec|“Şahsen” hangisidir?|{პირადად}|{პირველად};{პირდაპირ};{ნაპირად}|kişinin kendisi
+yaz|“Canlı, sağ” sözcüğünü Gürcüce yaz.|{ცოცხალი}||{ცოცხ-ალი}
+sirala|“Nereyi imzalayayım?”|{სად მოვაწერო ხელი?}|{ვინ}|{ხელის მოწერა}
+dinle|{ბებია პურს აცხობს.}|Ninem ekmek pişiriyor.|Ninem ekmek alıyor.;Ninem ekmek yiyor.;Nine uyuyor.|{აცხობს}
+[test]
+esle|Sözü tonuyla eşleştir.|{პირადად მოხვედით?}=kurum;{შვილო}=yakınlık;{ეგ დაწერე}=buyruk;{ბეჭედი!}=sevinç||Gişe
+sec|Nani Hanımʼın dönüm noktası hangi sorudur?|{დილიდან რამე გიჭამია?}|{მაშ, რა არის საბუთი?};{როგორც ხედავთ.};{დილა მშვიდობისა.}|insana dönmek
+sirala|“Şahsen gelmeniz gerekiyor.”|{პირადად უნდა მოხვიდეთ.}|{მოხვედით}|{უნდა} + istek kipi
+yaz|“Belge, delil” sözcüğünü Gürcüce yaz.|{საბუთი}||{საბ-უთი}
+sec|{შარშანდელი} ne demektir?|geçen yılki|bugünkü;gelecek yılki;eski püskü|{შარშან}
+dinle|{რა საბუთი მჭირდება?}|Hangi belge gerekiyor bana?|Belgem nerede?;Belgeyi kim verdi?;Belge hazır mı?|{მჭირდება}
+sec|Görevlinin istediği kanıt neden gülünçtür?|Karşısında duran kişiyi saymaz.|Çok pahalıdır.;Yazısı okunmaz.;Kısa sürelidir.|{ჩემი თვალი საბუთი არ არის}
+sec|{მკვდარი} sözcüğünün karşıtı hangisidir?|{ცოცხალი}|{თბილი};{სუფთა};{ძველი}|ölü – canlı
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özetteki sözleri iki kez söyle: önce gişe camının arkasından, sonra mutfak masasında.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Kapı kilitli;{კარი დაკეტილია}|Kim bilir;{ვინ იცის}|Sonuncu kim?;{ბოლო ვინ არის?}|Kimse sormadı;{არავის უკითხავს}|Bu yer dolu mu?;{ეს ადგილი დაკავებულია?}|Denizi özlüyorum;{ზღვა მენატრება}|Şahsen;{პირადად}
+anlat: Çeviri tuzağı: Kurum kapısında en çok yapılan iş “beklemek”tir. Gelecek olanı beklemek {ელოდება}. “Bir dakika bekle!” {მოიცადე}. Bekçinin beklemesi, nöbet {დარაჯობს}. Ummak, birinden bir şey beklemek {მოელის}. Vano üç yıl hem {დარაჯობდა} hem {ელოდებოდა}!
+yanlis: “Bir dakika bekle!” = {ერთი წუთი იდარაჯე!}|“Bir dakika bekle!” = {ერთი წუთი მოიცადე!}|dur biraz: {მოიცადე}
+orn: ერთი წუთი მოიცადე! = Bir dakika bekle!
+orn: ძაღლი სახლს დარაჯობს. = Köpek evi bekliyor.
+orn: ამას შენგან არ მოველოდი. = Bunu senden beklemezdim.
+soz: ელოდება = (gelecek olanı) bekliyor
+soz: მოიცადე = bekle, dur biraz
+soz: დარაჯობს = bekçilik ediyor, bekliyor
+soz: მოელის = umuyor, bekliyor
+oku: ფანქარი ძაფზე = İpli kalem
+oku: სარკმელთან ფანქარი ძაფით იყო მიბმული, რომ არავის წაეღო. = Gişede kalem iple bağlıydı, kimse götürmesin diye.
+oku: ძაფი მოკლე იყო. ყველა ხელმოწერა ზევით ადიოდა, თითქოს გაფრენა უნდოდა. = İp kısaydı. Her imza yukarı doğru çıkardı, uçmak istermiş gibi.
+oku: ოცი წლის შემდეგ ახალმა თანამშრომელმა ძაფი გაჭრა. = Yirmi yıl sonra yeni bir çalışan ipi kesti.
+oku: ფანქარი არავის წაუღია. მაგრამ ხალხი ჩერდებოდა: ხელმა აღარ იცოდა, სად მოეწერა. = Kalemi kimse götürmedi. Ama insanlar duraklıyordu: El artık nereye imza atacağını bilmiyordu.
+oku: მესამე დღეს ერთმა ბიჭმა ქაღალდზე ჩიტი დახატა. მერე სხვამაც. = Üçüncü gün bir oğlan kâğıda bir kuş çizdi. Sonra bir başkası da.
+oku: არქივში დღემდე ინახება ოცი წელი, სადაც ხელმოწერები ზევით მიდის, და ერთი კვირა, სადაც ჩიტებია. = Arşivde bugün de saklanır: imzaların yukarı gittiği yirmi yıl ve kuşların olduğu tek hafta.
+oku: მერე ძაფი ისევ გამოაბეს. უფრო გრძელი. = Sonra ipi yeniden bağladılar. Daha uzununu.
+soz: ფანქარი = kurşun kalem
+soz: მიბმული = bağlı
+soz: მოკლე = kısa
+soz: გრძელი = uzun
+soz: ჩიტი = kuş|foto/1f426
+soz: გაჭრა = kesti
+soz: ზევით = yukarı
+soz: ინახება = saklanıyor
+anlat: Yaptıran, bağlayan, uzatan kim? Öyküde kurumun hiçbir işinin sahibi yoktur; yalnız “yeni bir çalışan” ve “bir oğlan” vardır. Son iki sözcük ({უფრო გრძელი}) kurumun da öğrendiğini söyler mi, yoksa yalnız ipin uzadığını mı?
+anlat: Yazma görevi: Bir dairede küçücük bir kısıtlama düşün (zincirli makas, tek sandalye, yarım pencere). On–on iki cümlede kısıtlamanın insanlara ne yaptırdığını, bir gün kalkınca ne olduğunu ve nasıl geri geldiğini anlat. “Beklemek”in en az iki Gürcüce karşılığını kullan.
+[dene]
+sec|İmzalar neden yukarı çıkıyordu?|İp kısaydı.|Masa eğriydi.;Kâğıt küçüktü.;Kural öyleydi.|{ძაფი მოკლე იყო}
+sec|“Köpek evi bekliyor.”|{ძაღლი სახლს დარაჯობს.}|{ძაღლი სახლს მოელის.};{ძაღლი სახლს იცდის.};{ძაღლი სახლს ელოდება.}|nöbet
+sirala|“Bunu senden beklemezdim.”|{ამას შენგან არ მოველოდი.}|{მოიცადე}|ummak
+yaz|“Kuş” sözcüğünü Gürcüce yaz.|{ჩიტი}||{ჩი-ტი}
+dinle|{ერთი წუთი მოიცადე!}|Bir dakika bekle!|Bir dakikada gel!;Bir dakikan var mı?;Bir dakika geç kaldın.|{მოიცადე}
+[test]
+esle|“Beklemek”i eşleştir.|otobüsü={ელოდება};dur biraz={მოიცადე};evi, nöbette={დარაჯობს};umarak={მოელის}||Dört bekleyiş
+sec|İp kesilince ilk günlerde ne oldu?|Eller nereye yazacağını bilemedi.|Kalem çalındı.;İmza yasaklandı.;Gişe kapandı.|{ხელმა აღარ იცოდა}
+sirala|“Oğlan bir kuş çizdi.”|{ბიჭმა ერთი ჩიტი დახატა.}|{ბიჭი}|yapan: {-მა}
+dinle|{ძაფი მოკლე იყო.}|İp kısaydı.|İp uzundu.;İp koptu.;İpi bağladı.|{მოკლე}
+sec|{გრძელი} sözcüğünün karşıtı hangisidir?|{მოკლე}|{მსუბუქი};{ცოცხალი};{დაკეტილი}|uzun – kısa
+yaz|“Kısa” sözcüğünü Gürcüce yaz.|{მოკლე}||{მოკ-ლე}
+sec|Yeni ip öncekinden nasıl farklıdır?|Daha uzundur.|Daha kısadır.;Daha kalındır.;Mavidir.|{უფრო გრძელი}
+sec|“Seni bekliyorum.” (gelmeni)|{გელოდები.}|{გდარაჯობ.};{მოიცადე.};{გხედავ.}|gelecek olan
+
+@@
+sec|{ამ კითხვაზე ___ უპასუხია.} (kimse yanıtlamamış)|{არავის}|{არავინ};{არავინმა};{არაფერი}|sonuç kipinde yapan
+esle|Sözcüğü anlamıyla eşleştir.|{თეფში}=tabak;{კედელი}=duvar;{სართული}=kat;{სოკო}=mantar||Yeni sözler
+sirala|“Anahtarım yine kayboldu.”|{ჩემი გასაღები ისევ დაიკარგა.}|{ვიპოვე}|{დაიკარგა}
+dinle|{ორი საათია, გელოდები.}|İki saattir seni bekliyorum.|Saat ikide gel.;İki saat sonra gelirim.;İki saat uyudum.|{გელოდები}
+sec|Tiflisʼteki Kamu Hizmet Salonuʼnun çatısı nasıldır?|on bir dev beyaz yaprak|kırmızı kiremit;altın bir kubbe;düz bir teras|“mantarlar”

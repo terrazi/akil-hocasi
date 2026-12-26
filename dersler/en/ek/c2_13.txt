@@ -1,0 +1,288 @@
+@ 1
+tablo: Said and meant|Söylenen;Kastedilen|{That's not a bad idea.};iyi fikir|{I'm sure you had your reasons.};hiç emin değilim|{We usually leave our shoes at the door.};ayakkabını çıkar
+tablo: The "not" ladder|Söz;Tartısı|{not bad};iyi|{not bad at all};çok iyi|{not unhappy};hoşnut sayılır
+anlat: Aynı eve yeni taşınmış iki kişi ve bir kupa. Kural hiç söylenmez (konuşma bu ders için yazıldı):
+kon: Maya: I see you've met my mug. = Kupamla tanışmışsın bakıyorum.
+kon: Theo: Oh, is it yours? = Aa, senin mi?
+kon: Maya: It has my name on it. = Üstünde adım yazıyor.
+kon: Theo: I thought it was a brand. = Marka sanmıştım.
+kon: Maya: It isn't the cleanest it has ever been. = En temiz olduğu gün bugün değil.
+kon: Theo: Shall I wash it? = Yıkayayım mı?
+kon: Maya: Only if you're passing the sink. = Lavabonun yanından geçecek olursan.
+kon: Theo: ... I'm passing it now. = ... Şimdi geçiyorum.
+anlat: Maya tek bir buyruk kullanmaz: tanıtma ({met}), litotes ({isn't the cleanest}), koşul ({Only if}). Theo üçüncüsünde anlar ve o da kuralı söylemeden uyar: {I'm passing it now}. İki kişinin de yüzü korunmuştur.
+yanlis: {We usually are late.}|{We are usually late.}|{are}, belirteçten önce
+yanlis: {It has my name on.}|{It has my name on it.}|{on it} birlikte
+soz: mug = kupa (bardak)
+soz: brand = marka
+soz: sink = lavabo, evye
+soz: pass = yanından geçmek
+soz: flatmate = ev arkadaşı
+soz: wash = yıkamak
+soz: only if = yalnız … ise
+orn: It has my name on it. = Üstünde adım yazıyor.
+orn: There's a mug in the sink. = Lavaboda bir kupa var.
+orn: We are usually late on Mondays. = Pazartesileri genellikle geç kalırız.
+[dene]
+sec|{Only if you're passing the sink.} ne demektir?|Hemen yıka lütfen.|Sakın yıkama.;Lavabo bozuk.;Kupa senin olsun.|dolaylı rica
+sec|{not bad at all} nasıl bir övgüdür?|güçlü|soğuk;alaycı;olumsuz|litotes
+[test]
+sirala|“Üstünde adım yazıyor.”|{It has my name on it.}|{in}|{on it}
+esle|Sözü kastedilenle eşleştir.|{not a bad idea}=iyi fikir;{you had your reasons}=emin değilim;{We usually ...}=böyle yap;{How interesting}=sıkıldım||İma
+dinle|{There's a mug in the sink.}|Lavaboda bir kupa var.|Lavabo tıkanmış.;Kupayı kırdım.;Mutfakta kimse yok.|{sink}
+
+@ 2
+tablo: Who is hiding here?|Özne;Arkasındaki|{everyone};anlatıcı|{it was understood};dedikoducular|{one};konuşanın kendisi
+tablo: Rule beside fact|Kural;Olgu|{Mrs Vale was unwell.};{She was seen dancing.}|{Nothing had happened.};{It was discussed for a month.}
+anlat: İronik anlatıcı bir sokağı övüyor. Olguları say, övgüyü tart (bu ders için yazıldı):
+oku: There is no gossip in Mill Lane. Everyone will tell you so, at length. = Mill Laneʼde dedikodu yoktur. Bunu size herkes uzun uzun anlatır.
+oku: When the Harts painted their door yellow, nobody said a word. = Hartlar kapılarını sarıya boyadığında kimse tek söz etmedi.
+oku: Eleven people walked past it that afternoon, four of them twice. = O öğleden sonra on bir kişi önünden geçti, dördü iki kez.
+oku: It was agreed that yellow was a brave colour. = Sarının cesur bir renk olduğunda birleşildi.
+oku: By spring there was a green door at number six, and a red one at nine. = İlkbahara doğru altı numarada yeşil, dokuzda kırmızı bir kapı vardı.
+oku: The Harts have painted theirs white again. One does not like to be ordinary. = Hartlar kendilerininkini yeniden beyaza boyadı. İnsan sıradan olmak istemez.
+anlat: {four of them twice}: Yargı yoktur, yalnız sayı vardır; gülmeyi okur yapar. Son cümlede kural tersine döner: Dışarıda kalmamak için boyanan kapılar, öncüyü yeniden dışarı iter. {One} burada Hartların kendi sesidir.
+yanlis: {They painted the door to yellow.}|{They painted the door yellow.}|renkten önce {to} yok
+yanlis: {Eleven people walked pass it.}|{Eleven people walked past it.}|önünden: {past}
+soz: gossip = dedikodu
+soz: at length = uzun uzun
+soz: past = yanından, önünden; geçmiş
+soz: brave = cesur
+soz: ordinary = sıradan
+soz: lane = dar sokak; şerit
+soz: paint = boyamak; boya
+orn: We painted the kitchen green. = Mutfağı yeşile boyadık.
+orn: He walked past me without a word. = Tek söz etmeden önümden geçti.
+orn: It was an ordinary Tuesday. = Sıradan bir salıydı.
+[dene]
+sec|{four of them twice} neyi sezdirir?|merakı|yorgunluğu;kızgınlığı;yolun kısalığını|sayı konuşur
+sec|Hartlar kapıyı neden yine beyaza boyar?|Herkes renkliye geçmiştir.|Boya soyulmuştur.;Komşular zorlamıştır.;Ev satılacaktır.|{ordinary}
+[test]
+sirala|“Mutfağı yeşile boyadık.”|{We painted the kitchen green.}|{to}|{paint} + ad + renk
+esle|Özneyi gizlediğiyle eşleştir.|{one}=ben;{everyone}=anlatıcı;{it was agreed}=topluluk;{they say}=dedikodu||Kim konuşuyor?
+sec|{She walked ___ the shop.} (önünden)|{past}|{pass};{passed};{paste}|edat
+
+@ 3
+tablo: How open is the door?|Sözcük;Kapı|{newcomer};henüz aralık|{outsider};hâlâ aralık|{stranger};bilinmiyor|{outcast};kapandı
+tablo: Words that lost their heads|Kısa;Uzun|{drawing room};{withdrawing room}|{goodbye};{God be with you}|{fridge};{refrigerator}
+anlat: Taşınma günü. “Yeni komşu” unvanı sanıldığı kadar kolay kazanılmıyor (konuşma bu ders için yazıldı):
+kon: Woman: You must be the neighbour. = Siz komşu olmalısınız.
+kon: Joan: I'm the new neighbour, dear. = Ben yeni komşuyum canım.
+kon: Woman: When did you move in? = Ne zaman taşındınız?
+kon: Joan: Thirty years ago, in May. = Otuz yıl önce, mayısta.
+kon: Woman: Then what are we? = Öyleyse biz neyiz?
+kon: Joan: You're the people with the van. = Siz kamyonetli insanlarsınız.
+kon: Woman: And when do I become the new neighbour? = Peki ben ne zaman yeni komşu olurum?
+kon: Joan: When I die. Do come in, there's tea. = Ben ölünce. Buyurun içeri, çay var.
+kon: Woman: I'm in no hurry. = Hiç acelem yok.
+anlat: Joan dışarıda bırakan kuralı hem uygular hem alaya alır; sonra kapıyı açar. {I'm in no hurry} çift anlamlıdır: “çaya vaktim var” ve “lütfen uzun yaşayın”. Yeni gelen, dili ilk günden öğrenmiştir.
+yanlis: {When did you moved in?}|{When did you move in?}|{did} + yalın fiil
+yanlis: {I moved in before thirty years.}|{I moved in thirty years ago.}|şimdiden geriye: {ago}
+soz: van = kamyonet
+soz: move in = (eve) taşınmak, yerleşmek
+soz: neighbour = komşu
+soz: ago = … önce
+soz: dear = canım; sevgili, sayın
+soz: Do come in. = Buyurun içeri.
+soz: outcast = toplum dışına itilmiş kişi
+orn: We moved in two weeks ago. = İki hafta önce taşındık.
+orn: Do sit down, the kettle's on. = Oturun lütfen, su kaynıyor.
+orn: My neighbour drives a blue van. = Komşum mavi bir kamyonet kullanıyor.
+[dene]
+sec|Joan neden otuz yıldır “yeni”dir?|Topluluk onu öyle adlandırmayı sürdürür.|Yeni taşınmıştır.;Adını değiştirmiştir.;Evi yenidir.|{outsider}
+sec|{Do come in} içindeki {do} ne katar?|içtenlik, ısrar|soru;olumsuzluk;geçmiş|buyurun
+[test]
+sirala|“İki hafta önce taşındık.”|{We moved in two weeks ago.}|{before}|{ago} sonda
+esle|Kısayı uzunuyla eşleştir.|{fridge}={refrigerator};{goodbye}={God be with you};{drawing room}={withdrawing room};{van}={caravan}||Kısalan sözcükler
+dinle|{I'm in no hurry.}|Hiç acelem yok.|Çok acelem var.;Acele et!;Geç kaldım.|{no hurry}
+
+@ 4
+tablo: The four parts of a no|Parça;Kalıp|teşekkür;{Thank you for inviting ...}|üzüntü;{I'm sorry that ...}|zararsız neden;{owing to ...}|açık kapı;{on another occasion}
+tablo: How each version is heard|Cümle;Duyulan|{She cannot come.};Kime kızgın?|{She is sorry that she cannot come.};Neden?|{owing to a long-standing engagement};Tamam, anladık.
+anlat: Mektup gitti. Üç gün sonra yanıtı gelir (bu ders için yazıldı):
+oku: The reply came within three days. = Yanıt üç gün içinde geldi.
+oku: "Dear Ambassador, we quite understand, and we hope that the tree was splendid. Our own son was once a cloud." = “Sayın Büyükelçi, çok iyi anlıyoruz ve ağacın görkemli olduğunu umuyoruz. Bizim oğlan da bir zamanlar buluttu.”
+oku: Mr Finch read it twice and looked at Leyla. = Bay Finch onu iki kez okudu ve Leylaʼya baktı.
+oku: "I said nothing," said Leyla. "I may have used the school programme as an envelope." = “Ben bir şey demedim,” dedi Leyla. “Okul programını zarf niyetine kullanmış olabilirim.”
+oku: "Nobody's fingers," he said slowly. "A whole hand." = “Kimsenin parmağı değil,” dedi ağır ağır. “Bütün bir el.”
+oku: Then he put the letter in the drawer where he kept the good ones. = Sonra mektubu, iyilerini sakladığı çekmeceye koydu.
+anlat: Mr Finch kapıya sıkışan parmaklardan söz etmişti; şimdi aralıktan bir el uzanmıştır. {may have used} Leylaʼnın kendi diplomatik dilidir: itiraf eder ama kapıyı aralık bırakır. Çekmece, yazılmayan ödüldür.
+yanlis: {Thank you for invite me.}|{Thank you for inviting me.}|{for} + {-ing}
+yanlis: {owing of the weather}|{owing to the weather}|nedeniyle: {to}
+soz: reply = yanıt; yanıtlamak
+soz: within = içinde (süre)
+soz: splendid = görkemli, harika
+soz: once = bir zamanlar; bir kez
+soz: cloud = bulut
+soz: drawer = çekmece
+soz: occasion = vesile, fırsat
+orn: Thank you for inviting us. = Bizi davet ettiğiniz için teşekkürler.
+orn: The knives are in the top drawer. = Bıçaklar üst çekmecede.
+orn: The train is late, owing to the snow. = Tren kar nedeniyle gecikti.
+[dene]
+sec|Elçiliğin sırrı nasıl duyulur?|Program zarf yapılmıştır.|Mr Finch söylemiştir.;Gazete yazmıştır.;Oğlan aramıştır.|{the school programme}
+sec|{Thank you for ___ us.}|{helping}|{help};{to help};{helped}|{for} + {-ing}
+[test]
+sirala|“Bıçaklar üst çekmecede.”|{The knives are in the top drawer.}|{on}|{in}
+esle|Parçayı kalıbıyla eşleştir.|teşekkür={Thank you for ...};üzüntü={I'm sorry that ...};neden={owing to ...};açık kapı={on another occasion}||Diplomatik ret
+sec|{I'll finish it ___ an hour.} (en çok bir saatte)|{within}|{without};{since};{ago}|süre içinde
+
+@ 5
+tablo: Hints and readings|İpucu;Inesʼin okuyuşu|{looking at the cushion};ilgi|{a hymn book};armağan|{a coat};unutulmuş eşya
+tablo: The same phrase, turned round|Uyarı;Davet|{You'll be nice and warm there.};{It gets quite cold there.}|{How lovely that you've come.};{You'll want this.}
+anlat: Beşinci salı. Ines artık dolambaçlı dili duymaya başlıyor (bu ders için yazıldı):
+oku: On the fifth Tuesday there were two cushions on the third chair. = Beşinci salı üçüncü sandalyede iki minder vardı.
+oku: One had a D on it. The other was new, and rather badly sewn. = Birinin üstünde bir D vardı. Öteki yeniydi ve epey kötü dikilmişti.
+oku: "Who made it?" asked Ines. Eleven people turned a page. = “Bunu kim yaptı?” diye sordu Ines. On bir kişi bir sayfa çevirdi.
+oku: "The I is crooked," said the boy. "Mrs Pryce can't sew." = “I harfi eğri,” dedi oğlan. “Bayan Pryce dikiş bilmez.”
+oku: "How lovely," said Ines, looking at the window. = “Ne hoş,” dedi Ines, pencereye bakarak.
+oku: She had begun to learn the language. = Dili öğrenmeye başlamıştı.
+anlat: On bir sayfa bu kez uyarı değil, utangaç bir sevinçle çevrilir. Ines yanıtını Bayan Pryceʼa değil, pencereye verir: topluluğun kendi dilbilgisi. Son cümledeki {the language} artık İngilizce değildir.
+yanlis: {It was bad sewn.}|{It was badly sewn.}|fiilden önce belirteç: {badly}
+yanlis: {Who did make it?}|{Who made it?}|özne sorusunda {did} yok
+soz: sew = dikiş dikmek (sewed, sewn)
+soz: crooked = eğri, çarpık
+soz: badly = kötü biçimde
+soz: page = sayfa
+soz: rather = epey, oldukça
+soz: cushion = minder
+soz: turn a page = sayfa çevirmek
+orn: Who made this cake? = Bu pastayı kim yaptı?
+orn: The picture is crooked. = Tablo eğri duruyor.
+orn: Can you sew on a button? = Düğme dikebilir misin?
+[dene]
+sec|Yeni minderi kim dikmiştir?|Bayan Pryce|Ines;papaz;oğlan|{Mrs Pryce can't sew.}
+sec|{She had begun to learn the language.} Hangi dili?|topluluğun dolaylı dilini|İngilizceyi ilk kez;nota okumayı;dikiş dilini|{the language}
+[test]
+sirala|“Bu pastayı kim yaptı?”|{Who made this cake?}|{did}|özne sorusu
+esle|İpucunu amacıyla eşleştir.|{coat}=yeri korumak;{hymn book}=uyarmak;{new cushion}=kabul etmek;{window}=yüzüne söylememek||Üçüncü sandalye
+dinle|{The picture is crooked.}|Tablo eğri duruyor.|Tablo çok güzel.;Resmi kim çizdi?;Tablo düştü.|{crooked}
+
+@ 6
+tablo: The list that never was|Ne?;Bilgi|sayı ilk kez söylenir;1888|liste gazetede;1892|herkesin andığı sayı;dört yüz|listedeki ad;daha az
+tablo: At the ball|İngilizce;Türkçe|{guest list};konuk listesi|{ballroom};balo salonu|{invitation};davetiye
+kultur: Whartonʼın anlattığı dünyanın bir de sayısı vardı: dört yüz. 1888ʼde Ward McAllister, yani balo düzenlemekte usta bir New York beyi, kentte “aşağı yukarı dört yüz kişinin” gerçekten sayıldığını ağzından kaçırdı. Söylenti hemen süslendi: Bayan Astorʼun balo salonu ancak o kadar konuk alıyormuş! Gazeteler yıllarca sordu: Kim bunlar? McAllister sonunda dayanamadı ve 16 Şubat 1892ʼde New York Times adları bastı. Okurlar oturup saydı; dört yüz etmiyordu. Yazılmamış kural yazılınca büyüsü bozulmuştu. Basın onunla eğlendi, bir zamanlar eşiğini beklediği salonlar da soğudu.
+anlat: O sabah kahvaltı masasında iki kız kardeş (konuşma ve kişiler düşseldir, bu ders için yazıldı):
+kon: Clara: Are we in it? = Biz var mıyız içinde?
+kon: Nell: We'd be between the Halls and the Hunts. = Hallʼlarla Huntʼların arasında olurduk.
+kon: Clara: Thank goodness. = Çok şükür.
+kon: Nell: I said we would be. If we were there. = Olurduk dedim. Orada olsaydık.
+kon: Clara: Perhaps it isn't alphabetical. = Belki alfabe sırasına göre değildir.
+kon: Nell: I've read it from both ends. = İki ucundan da okudum.
+kon: Clara: ... How many are there altogether? = ... Toplam kaç kişi var?
+kon: Nell: I've counted twice. There aren't four hundred. = İki kez saydım. Dört yüz yok.
+kon: Clara: Then there's still room for us! = O hâlde bize hâlâ yer var!
+anlat: {would be} ile {are} arasındaki uçurum bütün sahnedir: Kız kardeşler listenin içinde değil, koşul kipindedir. Claraʼnın son sözü safça görünür, ama listenin gülünçlüğünü tek cümlede söyler.
+yanlis: {There isn't four hundred people.}|{There aren't four hundred people.}|çoğul: {aren't}
+yanlis: {Our name begins by H.}|{Our name begins with H.}|… ile başlamak: {with}
+soz: altogether = toplam, hepsi birden
+soz: alphabetical = alfabe sırasına göre
+soz: Thank goodness! = Çok şükür!
+soz: count = saymak
+soz: ballroom = balo salonu
+soz: room = yer; oda
+soz: guest = konuk
+orn: Is there room for one more? = Bir kişilik daha yer var mı?
+orn: How many of you are there altogether? = Toplam kaç kişisiniz?
+orn: Thank goodness you're here! = Çok şükür geldin!
+[dene]
+sec|1892ʼde basılan listede kaç ad vardı?|dört yüzden az|tam dört yüz;dört bin;yalnız iki|sayınca
+sec|{Is there ___ for me?} (yer var mı)|{room}|{a room place};{rooms};{the space of}|sayılmaz: {room}
+[test]
+sirala|“Bir kişilik daha yer var mı?”|{Is there room for one more?}|{place}|{room for}
+esle|Balo sözcüğünü eşleştir.|{guest}=konuk;{invitation}=davetiye;{ballroom}=balo salonu;{list}=liste||Dört yüz
+sec|Kız kardeşler listede midir?|Hayır, yalnız varsayımda.|Evet, iki kez.;Evet, en başta.;Belli değildir, okumamışlardır.|{we would be}
+
+@ 7|Dinleme|Rules without a sign
+anlat: Radyo programı: Üç dinleyici, hiçbir yerde yazmayan bir kuralı söylüyor; yeri söylemiyor. Dinle ve bul: Neresi? (Bu ders için yazıldı.)
+oku: Host: Tonight, rules that nobody wrote. Don't tell us the place. = Sunucu: Bu akşam kimsenin yazmadığı kurallar. Bize yerini söylemeyin.
+oku: Caller one: Never take the last one. Offer it round until it goes cold. = Birinci arayan: Sonuncuyu asla alma. Soğuyana dek herkese sun.
+oku: Caller two: Look at the numbers, not at the faces. If somebody treads on your foot, say sorry. = İkinci arayan: Yüzlere değil, sayılara bak. Biri ayağına basarsa özür dile.
+oku: Caller three: Whoever cooked doesn't wash up. Whoever washed up chooses the music. = Üçüncü arayan: Yemeği yapan bulaşık yıkamaz. Bulaşığı yıkayan müziği seçer.
+oku: Host: Number three sounds like a happy family. = Sunucu: Üç numara mutlu bir aileye benziyor.
+oku: Caller three: It's a lighthouse. There are two of us. = Üçüncü arayan: Burası bir deniz feneri. İki kişiyiz.
+soz: caller = (telefonla) arayan
+soz: offer round = (herkese) sunmak, dolaştırmak
+soz: go cold = soğumak
+soz: tread on = üstüne basmak
+soz: whoever = her kim, kim … ise
+soz: wash up = bulaşık yıkamak
+soz: lighthouse = deniz feneri
+soz: face = yüz
+tablo: Clue and place|İpucu;Yer|{the last one};sofra|{the numbers};asansör|{There are two of us.};deniz feneri
+tablo: The "-ever" family|Sözcük;Türkçe|{whoever};her kim|{whatever};her ne|{wherever};her nerede|{whenever};her ne zaman
+anlat: İkinci kural en İngiliz olanıdır: Ayağına basılan özür diler! Üçüncüsü iki kişilik bir anayasadır: işi ve ödülü paylaştırır. Kurallar kalabalıkta mesafeyi, ıssızlıkta yakınlığı korur.
+yanlis: {Who ever cooked doesn't wash up.}|{Whoever cooked doesn't wash up.}|bitişik: {whoever}
+yanlis: {It sounds a happy family.}|{It sounds like a happy family.}|addan önce {like}
+orn: Whoever comes first makes the tea. = İlk gelen çayı yapar.
+orn: Call me whenever you like. = Beni istediğin zaman ara.
+orn: You're treading on my foot. = Ayağıma basıyorsun.
+anlat: Dinleme görevi: İkinci dinleyişte her kuraldan yalnız fiilleri yaz. Sonra kendi evinden, işinden ya da otobüsünden üç yazılmamış kural kaydet; yerini söyleme. Dinleyen kaç ipucunda buluyor? En az bir {whoever} kullan.
+[dene]
+sec|İkinci arayan nereyi anlatır?|asansörü|sofrayı;deniz fenerini;okulu|{the numbers}
+sec|{___ finds it can keep it.}|{Whoever}|{Whatever};{Whenever};{Who ever's}|bulan kişi
+yaz|“Deniz feneri” sözcüğünü İngilizce yaz.|{lighthouse}||{light} + {house}
+sirala|“Beni istediğin zaman ara.”|{Call me whenever you like.}|{whoever}|{whenever}
+dinle|{You're treading on my foot.}|Ayağıma basıyorsun.|Ayağım ağrıyor.;Ayakkabım nerede?;Yavaş yürü.|{tread on}
+[test]
+esle|İpucunu yerle eşleştir.|{the last one}=sofra;{the numbers}=asansör;{two of us}=deniz feneri;{Shh!}=kütüphane||Neresi?
+sec|{That sounds ___ a good plan.}|{like}|{as};{to};{of}|addan önce
+sirala|“İlk gelen çayı yapar.”|{Whoever comes first makes the tea.}|{who}|{whoever}
+yaz|“Yüz” (insanın) sözcüğünü İngilizce yaz.|{face}||dört harf
+sec|Üçüncü kural neyi paylaştırır?|işi ve ödülü|parayı;odaları;sessizliği|{chooses the music}
+dinle|{The soup is going cold.}|Çorba soğuyor.|Çorba çok soğuk.;Hava soğuyor.;Çorba hazır.|{go cold}
+sec|{Take ___ you want.} (ne istersen)|{whatever}|{whoever};{whenever};{wherever}|her ne
+sec|Sunucu neden yanılır?|İki kişiyi kalabalık bir aile sanır.|Müziği duymaz.;Feneri görür.;Yemeği beğenmez.|{There are two of us.}
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özetteki her sözün arkasına bir ima koy: Bunu kime, neyi söylememek için söylersin?
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Üstünde adım var;{It has my name on it}|Yeşile boyadık;{We painted it green}|İki hafta önce;{two weeks ago}|Davetiniz için;{thank you for inviting us}|Bunu kim yaptı?;{Who made it?}|Yer var mı?;{Is there room?}|İstediğin zaman;{whenever you like}
+anlat: Çeviri tuzağı: Inesʼin bütün derdi “oturmak”tı; İngilizcede dört ayrı iş. Oturur durumda olmak {sit}, ayaktayken oturmak {sit down}. Bir evde, semtte oturmak {live}. Giysinin üstüne oturması {fit}.
+yanlis: “Üçüncü katta oturuyoruz.” = {We sit on the third floor.}|“Üçüncü katta oturuyoruz.” = {We live on the third floor.}|ikamet: {live}
+orn: We live on the third floor. = Üçüncü katta oturuyoruz.
+orn: Please sit down. = Lütfen oturun.
+orn: This jacket fits you perfectly. = Bu ceket üstüne tam oturuyor.
+soz: sit = oturmak (oturur durumda)
+soz: sit down = oturmak (ayaktan)
+soz: live = yaşamak, (evde) oturmak
+soz: jacket = ceket
+oku: The Good Cups = İyi fincanlar
+oku: In our house there were the cups, and there were the good cups. = Bizim evde fincanlar vardı, bir de iyi fincanlar.
+oku: The good cups were for guests. Nobody had ever told us so. = İyi fincanlar konuklar içindi. Bunu bize söyleyen olmamıştı.
+oku: When I was nineteen I came home for a weekend, and my mother put a good cup in front of me. = On dokuz yaşımda bir hafta sonu eve geldim; annem önüme iyi bir fincan koydu.
+oku: I drank my tea. I could not say why I wanted to cry. = Çayımı içtim. Neden ağlamak istediğimi söyleyemezdim.
+oku: That night I washed up, and put it back in the wrong cupboard, with the others. = O gece bulaşığı yıkadım ve onu yanlış dolaba, ötekilerin yanına koydum.
+oku: In the morning my tea was in the brown one with the chip. = Sabah çayım, kenarı kırık kahverengi olandaydı.
+oku: "There you are," said my mother. = “İşte buradasın,” dedi annem.
+soz: cupboard = (mutfak) dolabı
+soz: weekend = hafta sonu
+soz: chip = kenar kırığı; patates kızartması
+soz: cry = ağlamak; bağırmak
+soz: brown = kahverengi
+soz: in front of = önünde, önüne
+soz: There you are. = İşte buradasın; buyurun.
+soz: nineteen = on dokuz
+anlat: {There you are} hem “buyur, çayın” hem “işte, seni buldum” demektir. İyi fincan bir onur gibi görünür, ama “artık konuksun” der; kırık fincan ise eve geri alır. Kural tek bir kez bile açıklanmaz, dolap değiştirilerek konuşulur.
+anlat: Yazma görevi: Evinizde yalnız konuk için kullanılan bir şey düşün (terlik, havlu, salon). On–on iki İngilizce cümlede birinin aileden konuğa ya da konuktan aileye geçişini, kimse açıklama yapmadan anlat. “Oturmak”ın en az iki İngilizce karşılığını kullan.
+[dene]
+sec|Anlatıcı neden ağlamak ister?|Konuk yerine konmuştur.|Çay sıcaktır.;Fincan kırılmıştır.;Annesi kızmıştır.|{for guests}
+sec|“Üçüncü katta oturuyoruz.”|{We live on the third floor.}|{We sit on the third floor.};{We sit down third floor.};{We fit the third floor.}|{live}
+sirala|“Bu ceket üstüne tam oturuyor.”|{This jacket fits you perfectly.}|{sits}|giysi: {fit}
+yaz|“Dolap” (mutfakta) sözcüğünü İngilizce yaz.|{cupboard}||{cup} + {board}
+dinle|{Please sit down.}|Lütfen oturun.|Lütfen kalkın.;Lütfen bekleyin.;Lütfen girin.|{sit down}
+[test]
+esle|“Oturmak”ı eşleştir.|ayaktan={sit down};evde, semtte={live};giysi={fit};oturur durumda={sit}||Dört oturuş
+sec|Anne fincanın yerini değiştirdiğini nasıl söyler?|Çayı kırık fincana koyarak|Bağırarak;Mektup yazarak;Dolabı kilitleyerek|{the brown one}
+sirala|“Üçüncü katta oturuyoruz.”|{We live on the third floor.}|{sit}|{on the ... floor}
+dinle|{There you are!}|İşte buradasın!|Orada mısın?;Oraya git!;Neredeydin?|{There you are}
+sec|{the brown one with the ___} (kenarı kırık)|{chip}|{chirp};{cheap};{ship}|kırık
+yaz|“Hafta sonu” sözcüğünü İngilizce yaz.|{weekend}||{week} + {end}
+sec|Fincanı “yanlış dolaba” koyan kişi ne istemiştir?|Yeniden aileden sayılmak|Fincanı kırmak;Annesini kızdırmak;Dolabı düzenlemek|{with the others}
+sec|{My shoes don't ___.} (ayağıma olmuyor)|{fit}|{sit};{live};{sit down}|giysi, ayakkabı
+
+@@
+sec|{Thank you for ___ us.}|{inviting}|{invite};{to invite};{invited}|{for} + {-ing}
+esle|Sözcüğü anlamıyla eşleştir.|{mug}=kupa;{drawer}=çekmece;{neighbour}=komşu;{gossip}=dedikodu||Yeni sözler
+sirala|“Toplam kaç kişisiniz?”|{How many of you are there altogether?}|{much}|{altogether} sonda
+dinle|{Whoever comes first makes the tea.}|İlk gelen çayı yapar.|Çay kim için?;Önce çay içelim.;Kim gelirse gitsin.|{whoever}
+sec|New Yorkʼun “dört yüz”lük listesini gazeteye kim verdi?|Ward McAllister|Edith Wharton;Bayan Astor;Henry James|1892

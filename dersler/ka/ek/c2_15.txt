@@ -1,0 +1,291 @@
+@ 1
+tablo: Komşusuyla birlikte öğren|Türkçe;Gürcüce|karar almak;{გადაწყვეტილების მიღება}|soru sormak;{კითხვის დასმა}|dikkat etmek;{ყურადღების მიქცევა}|söz vermek;{სიტყვის მიცემა}
+tablo: Bir fiil, dört yüz|Biçim;Anlam|{წერს};yazıyor|{დაწერა};yazdı|{დაუწერია};yazmış|{მომწერე};bana yaz
+anlat: Gürcüce öğrenen Deniz, komşusu yanlış bir sözcükle dostu Ninoʼya geliyor (konuşma bu ders için yazıldı):
+kon: დენიზი: მინდა კითხვა გავაკეთო. = Bir soru yapmak istiyorum.
+kon: ნინო: გააკეთე, და მერე მოხარშე. = Yap, sonra da haşla.
+kon: დენიზი: რა არის სასაცილო? = Gülünç olan ne?
+kon: ნინო: კითხვას სვამენ. = Soru “oturtulur”.
+kon: დენიზი: სად? = Nereye?
+kon: ნინო: აი, ჩემ წინ. = İşte, önüme.
+kon: დენიზი: და პასუხს? = Peki yanıtı?
+kon: ნინო: პასუხს იძლევიან, როგორც თქვენთან. = Yanıt verilir, sizdeki gibi.
+kon: დენიზი: მაშ, ნახევარი უკვე ვიცი! = Demek yarısını zaten biliyorum!
+anlat: {ვსვამ} iki işe koşar: {კითხვას ვსვამ} (soru soruyorum), {ყავას ვსვამ} (kahve içiyorum). Biçim aynıdır; anlamı yalnız komşu sözcük söyler. Külliyat da tam bunu gösterir.
+yanlis: {კითხვას ვაკეთებ.}|{კითხვას ვსვამ.}|soru + {დასმა}
+yanlis: {ყურადღებას ვაკეთებ.}|{ყურადღებას ვაქცევ.}|dikkat + {მიქცევა}
+soz: ვსვამ = (soru) soruyorum; içiyorum
+soz: ყურადღება = dikkat
+soz: გადაწყვეტილება = karar
+soz: სასაცილო = gülünç
+soz: ნახევარი = yarı, yarım
+soz: მოხარშა = haşladı, pişirdi
+soz: პასუხი = yanıt
+orn: ერთი კითხვა მაქვს. = Bir sorum var.
+orn: ყურადღება მიაქციეთ! = Dikkat edin!
+orn: საღამოს ყავას არ ვსვამ. = Akşamları kahve içmem.
+[dene]
+sec|{ყავას ვსვამ.} ne demektir?|Kahve içiyorum.|Kahve soruyorum.;Kahve yapıyorum.;Kahve satıyorum.|komşu: {ყავა}
+sec|“Dikkat edin!”|{ყურადღება მიაქციეთ!}|{ყურადღება გააკეთეთ!};{ყურადღება დასვით!};{ყურადღება დალიეთ!}|{მიქცევა}
+[test]
+sirala|“Akşamları kahve içmem.”|{საღამოს ყავას არ ვსვამ.}|{ყავა}|nesne: {-ს}
+esle|Adı fiil komşusuna bağla.|{კითხვა}={დასმა};{ყურადღება}={მიქცევა};{გადაწყვეტილება}={მიღება};{სიტყვა}={მიცემა}||Eşdizim
+dinle|{ერთი კითხვა მაქვს.}|Bir sorum var.|Bir yanıtım var.;Bir soru sordu.;Tek soru kaldı.|{კითხვა}
+
+@ 2
+tablo: İyi bir maddenin parçaları|Parça;Örnek|madde başı;{სკამი}|tanım;{საჯდომი ერთი ადამიანისთვის, ზურგით}|örnek;{სკამზე დაჯექი.}|akraba;{სავარძელი}
+tablo: Tanımın üç günahı|Günah;Nasıl?|çember;{სევდა: მწუხარება. მწუხარება: სევდა.}|fazla geniş;{სკამი: ავეჯი.}|fazla süslü;tanım sözcükten zor
+anlat: Bir ilkokul sınıfı kendi sözlüğünü yazıyor. Altı parçaya bakmadan, ama çok iyi tanımlarla (bu ders için yazıldı):
+oku: ჩვენი კლასი ლექსიკონს წერს. ყველას თითო სიტყვა ერგო. = Sınıfımız sözlük yazıyor. Herkese birer sözcük düştü.
+oku: თეკლემ დაწერა: „დედა: ადამიანი, რომელმაც იცის, სად არის ჩემი წინდა.“ = Tekle yazdı: “Anne: çorabımın nerede olduğunu bilen insan.”
+oku: გიორგიმ დაწერა: „ორშაბათი: კვირის დასასრული.“ = Giorgi yazdı: “Pazartesi: pazarın sonu.”
+oku: ანას სიტყვა „არაფერი“ ერგო. მან ცარიელი ფურცელი ჩააბარა. = Anaʼya “hiçbir şey” sözcüğü düştü. Boş bir kâğıt teslim etti.
+oku: მასწავლებელმა ათიანი დაუწერა. = Öğretmen ona on verdi.
+oku: მეორე დღეს სამმა ბავშვმა ცარიელი ფურცელი ჩააბარა. მათი სიტყვები იყო „მატარებელი“, „თოვლი“ და „სკამი“. = Ertesi gün üç çocuk boş kâğıt teslim etti. Sözcükleri “tren”, “kar” ve “sandalye”ydi.
+oku: „თოვლსაც“ ათიანი დაუწერა. დანარჩენებს უთხრა: „დაფიქრდით.“ = “Kar”a da on verdi. Ötekilere “Düşünün,” dedi.
+anlat: Giorgiʼnin tanımı bir sözcük oyunudur: {კვირა} hem “pazar günü” hem “hafta” demektir. Pazartesi pazarın sonu mu, haftanın sonu mu? İyi tanımın ölçüsü, yalnız o sözcüğe uymasıdır: Beyaz kâğıt karı anlatır, treni anlatmaz.
+yanlis: {ადამიანი, რომელიც იცის}|{ადამიანი, რომელმაც იცის}|{იცის} öznesi: {-მაც}
+yanlis: {მან ფურცელს ჩააბარა.}|{მან ფურცელი ჩააბარა.}|geçmişte nesne yalın
+soz: წინდა = çorap|foto/1f9e6
+soz: ერგო = (payına) düştü
+soz: ჩააბარა = teslim etti
+soz: დასასრული = son, bitiş
+soz: თოვლი = kar|foto/2744
+soz: დანარჩენი = kalan, öteki
+soz: ავეჯი = mobilya
+soz: დაფიქრდა = düşünceye daldı, düşündü
+orn: გარეთ თოვლი დევს. = Dışarıda kar var.
+orn: ჩემი წინდა სად არის? = Çorabım nerede?
+orn: ჯერ დაფიქრდი, მერე მიპასუხე. = Önce düşün, sonra bana yanıt ver.
+[dene]
+sec|Boş kâğıt hangi sözcüğe uyar?|{თოვლი}|{მატარებელი};{სკამი};{წინდა}|beyaz
+sec|{სკამი: ავეჯი.} tanımının kusuru nedir?|fazla geniş|çember;fazla süslü;yanlış tür|her mobilya sandalye değil
+[test]
+sirala|“Önce düşün, sonra yanıt ver.”|{ჯერ დაფიქრდი, მერე მიპასუხე.}|{არასოდეს}|{ჯერ ... მერე}
+esle|Günahı düzeltmesiyle eşleştir.|çember=başka sözcük kullan;geniş=ayırıcı özellik ekle;süslü=yalınlaştır;ölü örnek=gerçek cümle bul||Sözlükçülük
+dinle|{ჩემი წინდა სად არის?}|Çorabım nerede?|Şapkam nerede?;Çorabımı giydim.;Bu kimin çorabı?|{წინდა}
+
+@ 3
+tablo: İki anlamlı sözcükler|Sözcük;Bir;İki|{წყარო};pınar;kaynak|{კილო};ağız;kilo|{ტომი};cilt;kabile|{კორპუსი};külliyat;apartman bloğu
+tablo: Ne kadar sık?|Gürcüce;Türkçe|{იშვიათად};seyrek|{ხანდახან};arada bir|{ხშირად};sık sık|{ყოველთვის};her zaman
+anlat: Takside bir sözlükçü. {კორპუსი} sözcüğü iki kişiyi iki ayrı yere götürüyor (konuşma bu ders için yazıldı):
+kon: მძღოლი: სად მივდივართ? = Nereye gidiyoruz?
+kon: ლექსიკოგრაფი: კორპუსში მაქვს საქმე. = Külliyatta işim var.
+kon: მძღოლი: რომელ კორპუსში? მეცხრეში? = Hangi blokta? Dokuzuncuda mı?
+kon: ლექსიკოგრაფი: შიგ მილიონობით სიტყვაა. = İçinde milyonlarca sözcük var.
+kon: მძღოლი: ჩვენს კორპუსშიც. განსაკუთრებით მესამე სართულზე. = Bizim blokta da. Hele üçüncü katta.
+kon: ლექსიკოგრაფი: და რას ამბობენ? = Peki ne diyorlar?
+kon: მძღოლი: ყველაფერს, ერთდროულად. = Her şeyi, aynı anda.
+kon: ლექსიკოგრაფი: ... თქვენი მისამართი მითხარით. = ... Bana adresinizi söyleyin.
+anlat: Yanlış anlama verimlidir: Üçüncü kat gerçekten bir külliyattır, hem de canlısı! Fişe yazılan her örnek bir zamanlar böyle bir merdivende söylenmiştir. {ხშირი} sıfattır (sık), {ხშირად} belirteçtir (sık sık).
+yanlis: {ის აქ ხშირი მოდის.}|{ის აქ ხშირად მოდის.}|nasıl, ne sıklıkta: {-ად}
+yanlis: {მესამე სართულში}|{მესამე სართულზე}|katta: {-ზე}
+soz: მძღოლი = sürücü
+soz: მისამართი = adres
+soz: ხშირად = sık sık
+soz: ხანდახან = arada bir
+soz: განსაკუთრებით = özellikle, hele
+soz: ერთდროულად = aynı anda
+soz: მილიონობით = milyonlarca
+orn: ხანდახან ფეხით მივდივარ. = Arada bir yürüyerek giderim.
+orn: თქვენი მისამართი მითხარით. = Bana adresinizi söyleyin.
+orn: აქ იშვიათად თოვს. = Buraya seyrek kar yağar.
+[dene]
+sec|Sürücü {კორპუსი} deyince ne anlar?|apartman bloğu|külliyat;kütüphane;kabile|iki anlam
+sec|En seyreği hangisidir?|{იშვიათად}|{ხშირად};{ხანდახან};{ყოველთვის}|sıklık
+[test]
+sirala|“Arada bir yürüyerek giderim.”|{ხანდახან ფეხით მივდივარ.}|{ხშირი}|{ხანდახან}
+esle|Sözcüğün ikinci anlamını bul.|{წყარო}=bilgi kaynağı;{კილო}=ağırlık birimi;{ტომი}=kabile;{კორპუსი}=apartman||İki yüz
+dinle|{აქ იშვიათად თოვს.}|Buraya seyrek kar yağar.|Burada hep kar vardır.;Bugün kar yağdı.;Burada hiç yağmur yok.|{იშვიათად}
+
+@ 4
+tablo: Kim neye bakar?|Kişi;Ölçüt|{ნოდარი};köken ve zaman|{ეკა};kullanım ve çekim|{თავმჯდომარე};oy
+tablo: Yabancı kök, Gürcüce çekim|Zaman;Biçim|şimdi;{ვგუგლავ}|geçmiş;{დავგუგლე}|sonuç;{დამიგუგლავს}
+anlat: Oylar sayıldı. Ama Ekaʼnın elinde bir fiş daha var (konuşma bu ders için yazıldı):
+kon: თავმჯდომარე: სამი „კი“, სამი „არა“. = Üç “evet”, üç “hayır”.
+kon: ნოდარი: მაშ, სიტყვა კართან დარჩა. = Öyleyse sözcük kapıda kaldı.
+kon: ეკა: ბატონო ნოდარ, გუშინ ტელეფონით რა მკითხეთ? = Nodar Bey, dün telefonda bana ne sordunuz?
+kon: ნოდარი: ... არ მახსოვს. = ... Anımsamıyorum.
+kon: ეკა: ჩაწერილი მაქვს: „ეკა, ერთი დამიგუგლე, აფთიაქი სად არის.“ = Yazmıştım: “Eka, şunu bana bir googleʼla, eczane neredeymiş.”
+kon: თავმჯდომარე: მაგალითია! თარიღითაც! = Örnek bu! Tarihi de var!
+kon: ნოდარი: ... თავი მტკიოდა. = ... Başım ağrıyordu.
+kon: ეკა: ენა სწორედ მაშინ ლაპარაკობს. = Dil tam da o zaman konuşur.
+anlat: Kuralı savunan kişi başı ağrıyınca kuralını unutur; dilin gerçek hâli böyle anlarda kayda geçer. {დამიგუგლე} içindeki {-მ-} “bana” demektir: Yeni fiil yalnız çekimlenmiyor, ricada da bulunuyor!
+yanlis: {თავი ვტკიოდი.}|{თავი მტკიოდა.}|bana ağrıyor: {მ-}
+yanlis: {მე არ ვახსოვს.}|{მე არ მახსოვს.}|bana anımsanıyor: {მ-}
+soz: აფთიაქი = eczane
+soz: თარიღი = tarih (gün)
+soz: მახსოვს = anımsıyorum
+soz: მტკივა = ağrıyor (benim)
+soz: სწორედ = tam, tam da
+soz: ტელეფონი = telefon
+soz: კართან = kapıda, kapının yanında
+orn: აფთიაქი სად არის? = Eczane nerede?
+orn: თავი მტკივა. = Başım ağrıyor.
+orn: თქვენი სახელი არ მახსოვს. = Adınızı anımsamıyorum.
+[dene]
+sec|Nodarʼı kendi savına karşı tanık yapan nedir?|dünkü telefon konuşması|sözlüğün kapağı;başkanın oyu;bir mektup|{დამიგუგლე}
+sec|{დამიგუგლე} içindeki {-მ-} ne der?|bana|sana;ona;bize|kime?
+[test]
+sirala|“Adınızı anımsamıyorum.”|{თქვენი სახელი არ მახსოვს.}|{ვახსოვარ}|{მახსოვს}
+esle|Kişiyi ölçütüyle eşleştir.|{ნოდარი}=köken;{ეკა}=kullanım;{თავმჯდომარე}=oy;{ბარათი}=kanıt||Kurul
+dinle|{აფთიაქი სად არის?}|Eczane nerede?|Hastane açık mı?;Eczaneye gittin mi?;Fırın nerede?|{აფთიაქი}
+
+@ 5
+tablo: Örnekleri tart|Cümle;Durumu|{ჩვენს სოფელში ოცი კომლია.};doğru, ama ölü|{ჩვენსაში ორმოცი.};yalnız sayı|{ერთი. მე.};yaşıyor
+tablo: O akşam görülenler|Ne?;Kaç?|ev;on bir|duman;bir|kaşık;iki
+anlat: Sözlük çıktıktan yıllar sonra bir öğrenci o sayfaya takılır (bu ders için yazıldı):
+oku: ერთმა სტუდენტმა ლექსიკონში წაიკითხა: „ჩვენს სოფელში ერთი კომლია.“ = Bir öğrenci sözlükte okudu: “Bizim köyde bir hane var.”
+oku: ბეჭდვის შეცდომა ეგონა და ზაფხულში წავიდა, რომ შეემოწმებინა. = Baskı yanlışı sandı ve denetlemek için yazın yola çıktı.
+oku: გზა შუაში მართლა მთავრდებოდა. იქიდან ფეხით ავიდა. = Yol gerçekten ortada bitiyordu. Oradan yürüyerek çıktı.
+oku: ქალი აღარ იყო. კარი ღია იყო, და მაგიდაზე ასანთი იდო. = Kadın artık yoktu. Kapı açıktı ve masada kibrit duruyordu.
+oku: საღამოს სტუდენტმა ბუხარი დაანთო. = Akşam öğrenci ocağı yaktı.
+oku: ქვემოთ, ხეობაში, ვიღაცამ თქვა: „შეხედე, კომლი დაბრუნდა.“ = Aşağıda, vadide biri dedi ki: “Bak, hane geri döndü.”
+anlat: {კომლი} burada ev halkı değil, dumandır: Sözcük, 3. derste gördüğümüz akrabasına ({კვამლი}) geri döner. Bir örnek cümle okurunu yola çıkarmışsa sözlük işini yapmıştır.
+yanlis: {მე შეცდომა მეგონე.}|{მე შეცდომა მეგონა.}|onu sandım: {მეგონა}
+yanlis: {სტუდენტი ბუხარი დაანთო.}|{სტუდენტმა ბუხარი დაანთო.}|yapan: {-მა}
+soz: ასანთი = kibrit
+soz: ეგონა = sandı
+soz: დაანთო = (ateş) yaktı
+soz: დაბრუნდა = geri döndü
+soz: იქიდან = oradan
+soz: ქვემოთ = aşağıda
+soz: ბეჭდვა = baskı
+orn: ქვემოთ დაგელოდები. = Seni aşağıda bekleyeceğim.
+orn: მამა მეგონე! = Seni babam sandım!
+orn: როდის დაბრუნდი? = Ne zaman döndün?
+[dene]
+sec|Öğrenci neden köye gider?|Cümleyi yanlış sanır.|Kadını tanır.;Kibrit satar.;Yolu onaracaktır.|{შეცდომა ეგონა}
+sec|Vadidekiler hanenin döndüğünü nereden anlar?|dumandan|sesten;ışıktan;mektuptan|{ბუხარი}
+[test]
+sirala|“Seni aşağıda bekleyeceğim.”|{შენ ქვემოთ დაგელოდები.}|{ზემოთ}|{ქვემოთ}
+esle|Sözü karşıtıyla eşleştir.|{ქვემოთ}={ზემოთ};{ღია}={დაკეტილი};{იქიდან}={აქედან};{დაბრუნდა}={წავიდა}||Karşıtlar
+dinle|{როდის დაბრუნდი?}|Ne zaman döndün?|Ne zaman gidiyorsun?;Nereden geldin?;Neden döndün?|{დაბრუნდა}
+
+@ 6
+tablo: Sözcük saymanın üç çağı|Araç;Nasıl?|{ბარათი};elle, tek tek|{სიმფონია};basılı dizin|{კორპუსი};bilgisayarla, saniyede
+tablo: {სიმფონია} nerede ne demek?|Alan;Anlam|müzik;orkestra yapıtı|sözlükçülük;bir metnin sözcük dizini
+kultur: Bilgisayardan önce de külliyat vardı; yalnız elle kurulurdu. 1956ʼda Tiflis Üniversitesi, Akaki Şanidzeʼnin yayın yönetmenliğinde 471 sayfalık bir “senfoni” bastı: “Kaplan Postlu Şövalye”nin senfonisi. İçinde tek nota yok! Gürcücede {სიმფონია}, bir metnin sözcüklerini geçtikleri yerlerle birlikte sıralayan dizine de denir. Rustaveli “güneş” sözcüğünü nerede, hangi komşuyla kullanmış? Artık destanı baştan okumadan bulabilirdin. Adı da ne kadar yerinde: Bütün bir ezgi çalgı çalgı ayrılmış, her sözcük kendi sesiyle dinleniyor.
+anlat: Kütüphanede bir öğrenci bu kitabı istiyor (konuşma ve kişiler düşseldir, bu ders için yazıldı):
+kon: სტუდენტი: სიმფონია მინდა. = Senfoniyi istiyorum.
+kon: ბიბლიოთეკარი: ნოტები მეორე სართულზეა. = Notalar ikinci katta.
+kon: სტუდენტი: არა, „ვეფხისტყაოსნის“. = Hayır, “Kaplan Postlu Şövalye”ninkini.
+kon: ბიბლიოთეკარი: აა, სიტყვების! რომელი სიტყვა გაინტერესებთ? = Haa, sözcüklerinkini! Hangi sözcük ilginizi çekiyor?
+kon: სტუდენტი: „მეგობარი“. = “Dost”.
+kon: ბიბლიოთეკარი: დაბრძანდით. ეს სწრაფი არ იქნება. = Buyurun, oturun. Bu çabuk olmaz.
+kon: სტუდენტი: ბევრია? = Çok mu?
+kon: ბიბლიოთეკარი: არ ვიცი. ყველა შუაში ჩერდება და პოემას კითხულობს. = Bilmiyorum. Herkes ortada durup destanı okuyor.
+anlat: Dizin yolu kısaltmak için yapılmıştır, ama okuru yine destana götürür. {სიმფონია} yanlış anlaşılınca notalara, doğru anlaşılınca şiire çıkar: İki kat arasında tek sözcük.
+yanlis: {რომელი სიტყვა გაინტერესებ?}|{რომელი სიტყვა გაინტერესებთ?}|sizi: {გ-…-თ}
+yanlis: {სტუდენტი პოემა კითხულობს.}|{სტუდენტი პოემას კითხულობს.}|şimdiki zamanda nesne: {-ს}
+soz: ნოტი = nota
+soz: პოემა = destan, uzun şiir
+soz: აინტერესებს = ilgisini çekiyor
+soz: ბიბლიოთეკა = kütüphane|foto/1f4da
+soz: მეგობარი = dost, arkadaş
+soz: სწრაფი = hızlı, çabuk
+soz: ჩერდება = duruyor
+orn: მუსიკა მაინტერესებს. = Müziğe ilgi duyuyorum.
+orn: ბიბლიოთეკა ათ საათზე იხსნება. = Kütüphane saat onda açılıyor.
+orn: ავტობუსი აქ არ ჩერდება. = Otobüs burada durmuyor.
+[dene]
+sec|1956 tarihli “senfoni” nedir?|bir destanın sözcük dizini|bir orkestra yapıtı;bir film;bir ders kitabı|{სიმფონია}
+sec|Okurlar neden geç kalkar?|Destanı okumaya dalarlar.|Kitap ağırdır.;Notalar zordur.;Kapı kilitlidir.|{შუაში ჩერდება}
+[test]
+sirala|“Otobüs burada durmuyor.”|{ავტობუსი აქ არ ჩერდება.}|{დგას}|{ჩერდება}
+esle|Aracı çağıyla eşleştir.|{ბარათი}=elle;{სიმფონია}=basılı;{კორპუსი}=bilgisayarla;{მეხსიერება}=akılda||Sözcük saymak
+dinle|{მუსიკა მაინტერესებს.}|Müziğe ilgi duyuyorum.|Müzik yapıyorum.;Müzik sona erdi.;Müziği kapat.|{მაინტერესებს}
+
+@ 7|Yazma|Yastığın üç maddesi
+anlat: Genç bir sözlükçü tek bir maddeyi üç kez yazıyor. Editörün kalemi her seferinde tek bir soru soruyor (bu ders için yazıldı):
+oku: პირველი ცდა. ბალიში: საგანი, რომელზეც თავს დებენ. = İlk deneme. Yastık: üstüne baş konan nesne.
+oku: რედაქტორმა მიაწერა: „ქვაც?“ = Editör yanına yazdı: “Taş da mı?”
+oku: მეორე ცდა. ბალიში: რბილი საგანი, რომელზეც ძილის დროს თავს დებენ. = İkinci deneme. Yastık: uyurken üstüne baş konan yumuşak nesne.
+oku: რედაქტორმა მიაწერა: „კარგია. მაგალითი?“ = Editör yanına yazdı: “Güzel. Örnek?”
+oku: მესამე ცდა. „ბებიის ბალიშს დღემდე ბებიის სუნი აქვს.“ = Üçüncü deneme. “Ninemin yastığı bugün de ninem kokuyor.”
+oku: ამჯერად რედაქტორს არაფერი მიუწერია. ფურცელზე პატარა სველი ლაქა იყო, მრგვალი. = Bu kez editör hiçbir şey yazmamıştı. Kâğıtta küçük, ıslak bir leke vardı, yuvarlak.
+soz: ბალიში = yastık
+soz: საგანი = nesne, eşya
+soz: რბილი = yumuşak
+soz: ძილი = uyku
+soz: სუნი = koku
+soz: ლაქა = leke
+soz: მრგვალი = yuvarlak
+soz: მიაწერა = yanına yazdı
+tablo: Editörün soruları|Deneme;Soru;Ne eksik?|birinci;{ქვაც?};ayırıcı özellik|ikinci;{მაგალითი?};yaşayan cümle|üçüncü;yok;hiçbir şey
+tablo: Dokunup anla|Gürcüce;Türkçe|{რბილი};yumuşak|{მაგარი};sert|{სველი};ıslak|{მრგვალი};yuvarlak
+anlat: {ქვაც?} tek sözcüklük bir sınavdır: Tanımın içine yanlışlıkla ne girdi? {რბილი} ile {ძილის დროს} taşı dışarıda bırakır. Üçüncü denemede tanım değil, tanık vardır; editörün yanıtı da mürekkeple değil, gözyaşıyla yazılmıştır.
+yanlis: {ბალიშს რბილი აქვს.}|{ბალიში რბილია.}|özellik: {-ა}
+yanlis: {ბებია ბალიში} (ninenin yastığı)|{ბებიის ბალიში}|kimin: {-ის}
+orn: ყავის სუნი მიყვარს. = Kahve kokusunu severim.
+orn: მაგარი ბალიში არ მინდა. = Sert yastık istemiyorum.
+orn: ეს მაგიდა მრგვალია. = Bu masa yuvarlak.
+anlat: Yazma görevi: Evindeki sıradan bir eşyayı seç (kaşık, terlik, kapı kolu). Üç denemeyi de yaz: geniş tanım, dar tanım, yaşayan örnek. Aralara editörün tek sözcüklük sorularını koy. Üçüncü örnekte eşyanın sahibi belli olsun, ama adı geçmesin.
+[dene]
+sec|{ქვაც?} sorusu neyi gösterir?|tanımın fazla geniş olduğunu|yazım yanlışını;örneğin eskidiğini;sözcüğün yabancı olduğunu|taş da uyar
+sec|“Bu masa yuvarlak.”|{ეს მაგიდა მრგვალია.}|{ეს მაგიდა რბილია.};{ეს მაგიდა სველია.};{ეს მაგიდა მაგარია.}|{მრგვალი}
+yaz|“Yastık” sözcüğünü Gürcüce yaz.|{ბალიში}||{ბალ-იში}
+sirala|“Kahve kokusunu severim.”|{ყავის სუნი მიყვარს.}|{ყავას}|neyin: {-ის}
+dinle|{მაგარი ბალიში არ მინდა.}|Sert yastık istemiyorum.|Yumuşak yastık istiyorum.;Yastık nerede?;Bu yastık ıslak.|{მაგარი}
+[test]
+esle|Sözcüğü karşıtıyla eşleştir.|{რბილი}={მაგარი};{სველი}={მშრალი};{ძილი}={სიფხიზლე};{ბოლო}={პირველი}||Karşıtlar
+sec|Üçüncü denemenin gücü nereden gelir?|Kişisel ve somut bir tanıklıktan|Uzunluğundan;Zor sözcüklerden;Sayılardan|{ბებიის სუნი}
+sirala|“Editör yanına bir soru yazdı.”|{რედაქტორმა ერთი კითხვა მიაწერა.}|{რედაქტორი}|yapan: {-მა}
+yaz|“Koku” sözcüğünü Gürcüce yaz.|{სუნი}||dört harf
+sec|{ძილის დროს} ne demektir?|uyku sırasında|uykudan önce;uykusuz;uyanınca|{დროს}
+dinle|{ეს ბებიის ბალიშია.}|Bu, ninemin yastığı.|Ninem uyuyor.;Bu, ninemin evi.;Yastık yeni.|{ბებიის}
+sec|{ლაქა} nedir?|leke|yastık;kalem;kâğıt|ıslak iz
+sec|Tanımda ilk sözcük genellikle neyi verir?|üst sınıfı|örneği;tarihi;yazarın adını|{საგანი}
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özetteki her söz için bir komşu bul: hangi sözcükle birlikte duyarsın?
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Bir sorum var;{ერთი კითხვა მაქვს}|Dikkat edin;{ყურადღება მიაქციეთ}|Arada bir;{ხანდახან}|Eczane nerede?;{აფთიაქი სად არის?}|Anımsamıyorum;{არ მახსოვს}|Ne zaman döndün?;{როდის დაბრუნდი?}|Müziğe ilgi duyuyorum;{მუსიკა მაინტერესებს}
+anlat: Çeviri tuzağı: Sözlükçünün işi “bulmak”tır; Gürcüce dört ayrı buluş sayar. Yitirdiğini bulmak {იპოვა}. Bilinmeyeni keşfetmek {აღმოაჩინა}. İzini sürüp çözüme varmak {მიაგნო}. “İlginç buluyorum” ise bulmak değil, görünmektir: {საინტერესოდ მეჩვენება}.
+yanlis: “Kitabı ilginç buluyorum.” = {წიგნს საინტერესოს ვპოულობ.}|“Kitabı ilginç buluyorum.” = {წიგნი საინტერესოდ მეჩვენება.}|görüş: {მეჩვენება}
+orn: გასაღები ვიპოვე! = Anahtarı buldum!
+orn: ვინ აღმოაჩინა ეს კუნძული? = Bu adayı kim keşfetti?
+orn: გამოსავალს მივაგენით. = Çıkış yolunu bulduk.
+soz: იპოვა = (yitiği) buldu
+soz: აღმოაჩინა = keşfetti, buldu
+soz: მიაგნო = (izi, çözümü) buldu
+soz: მეჩვენება = bana … geliyor, … buluyorum
+oku: ეტიკეტები = Etiketler
+oku: ბაბუას სიტყვები ეკარგებოდა, და სახლში ყველაფერს ეტიკეტი დავაწებეთ. = Dedemin sözcükleri yitiyordu; biz de evdeki her şeye etiket yapıştırdık.
+oku: „მაგიდა.“ „ჭიქა.“ „ფანჯარა.“ ბაბუა კითხულობდა და თავს აქნევდა. = “Masa.” “Bardak.” “Pencere.” Dedem okur ve başını sallardı.
+oku: ერთ დილას ეტიკეტებს სხვა ადგილი ეკავა. = Bir sabah etiketler başka yerlerdeydi.
+oku: ფანჯარაზე „ზღვა“ ეწერა. სკამზე „ჩემი ძმა“. რადიოზე „ჩუმად“. = Pencerede “deniz” yazıyordu. Sandalyede “kardeşim”. Radyoda “sus”.
+oku: „ბაბუა, ეს შეცდომაა,“ უთხრა ჩემმა დამ. = “Dede, bu yanlış,” dedi kız kardeşim.
+oku: ბაბუამ მშვიდად შეხედა და მხარზე ეტიკეტი მიაწება: „ჩემი“. = Dedem ona sakince baktı ve omzuna bir etiket yapıştırdı: “Benim.”
+oku: მას შემდეგ სახლში შეცდომა აღარ გვიპოვია. = O günden beri evde yanlış bulmadık.
+soz: ეტიკეტი = etiket
+soz: დააწება = yapıştırdı
+soz: მშვიდად = sakince
+soz: თავს აქნევს = başını sallıyor
+soz: ეკავა = (yer) tutuyordu
+soz: ფანჯარა = pencere
+soz: კუნძული = ada|foto/1f3dd
+soz: გამოსავალი = çıkış yolu, çözüm
+anlat: Torunların etiketleri nesneleri, dedeninkiler anıları adlandırır: Pencereden bir zamanlar deniz görünürmüş, o sandalyede kardeşi otururmuş. Hangisi daha iyi bir sözlük? Son cümledeki {აღარ გვიპოვია}, yanlışın yittiğini değil, onu aramaktan vazgeçtiklerini söyler.
+anlat: Yazma görevi: Evindeki beş eşyaya anılarla etiket yaz (tek sözcük ya da iki). Sonra on–on iki cümlede bu etiketleri bulan bir yabancının ne düşündüğünü anlat. “Bulmak”ın en az iki Gürcüce karşılığını kullan.
+[dene]
+sec|Dede pencereye ne yazdı?|{ზღვა}|{მაგიდა};{ჩუმად};{ჩემი ძმა}|bir anı
+sec|“Anahtarı buldum!”|{გასაღები ვიპოვე!}|{გასაღები აღმოვაჩინე!};{გასაღები მეჩვენება!};{გასაღები დავწებე!}|yitiği bulmak
+sirala|“Çıkış yolunu çabuk bulduk.”|{გამოსავალს მალე მივაგენით.}|{გამოსავალი}|{მიგნება} + {-ს}
+yaz|“Pencere” sözcüğünü Gürcüce yaz.|{ფანჯარა}||{ფან-ჯარა}
+dinle|{ბაბუა, ეს შეცდომაა.}|Dede, bu yanlış.|Dede, bu doğru.;Dede, bu benim.;Dede, bak!|{შეცდომა}
+[test]
+esle|“Bulmak”ı eşleştir.|anahtarı={იპოვა};adayı={აღმოაჩინა};çözümü={მიაგნო};ilginç={მეჩვენება}||Dört buluş
+sec|Kız kardeşin omzundaki etikette ne yazar?|{ჩემი}|{შეცდომა};{ზღვა};{მაგიდა}|benim
+sirala|“Bu adayı kim keşfetti?”|{ვინ აღმოაჩინა ეს კუნძული?}|{იპოვა}|keşif
+dinle|{წიგნი საინტერესოდ მეჩვენება.}|Kitabı ilginç buluyorum.|Kitabı buldum.;Kitap sıkıcı.;Kitabı arıyorum.|{მეჩვენება}
+sec|“Artık yanlış bulmadık” cümlesi en iyi nasıl okunur?|Dedenin düzenini benimsediler.|Dede iyileşti.;Etiketler söküldü.;Ev satıldı.|{შეცდომა აღარ}
+yaz|“Ada” sözcüğünü Gürcüce yaz.|{კუნძული}||{კუნ-ძული}
+sec|Radyodaki {ჩუმად} etiketi ne ister?|sessizlik|müzik;ışık;su|sus
+sec|{მშვიდად} ne demektir?|sakince|hızla;kızgınca;yüksek sesle|nasıl?
+
+@@
+sec|{კითხვას ___.} (soruyorum)|{ვსვამ}|{ვაკეთებ};{ვიღებ};{ვაძლევ}|{დასმა}
+esle|Sözcüğü anlamıyla eşleştir.|{წინდა}=çorap;{თოვლი}=kar;{ასანთი}=kibrit;{ბალიში}=yastık||Yeni sözler
+sirala|“Bana adresinizi söyleyin.”|{თქვენი მისამართი მითხარით.}|{აფთიაქი}|{მისამართი}
+dinle|{თავი მტკივა.}|Başım ağrıyor.|Başım büyük.;Başını salladı.;Baş ağrısı geçti.|{მტკივა}
+sec|1956ʼda basılan “senfoni” hangi yapıtın sözcük dizinidir?|“Kaplan Postlu Şövalye”nin|“Suliko”nun;“Mavi Dağlar”ın;“Kvarkvare”nin|Rustaveli
