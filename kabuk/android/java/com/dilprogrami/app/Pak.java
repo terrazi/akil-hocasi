@@ -15,6 +15,8 @@ final class Pak {
     private static final String[] AD = {"", "bella", "michael", "emma", "tr"};
     private final byte[] d;
     private final int n;
+    private final AssetFileDescriptor dosya;   // SAKLANMALI: bırakılırsa bellek temizliği dosyayı kapatır, bütün sesler susar
+    private final FileInputStream akis;
     private final FileChannel kanal;
     private final long bas;
 
@@ -24,9 +26,10 @@ final class Pak {
             throw new IOException("ses.dzn");
         }
         n = (d[8] & 255) << 24 | (d[9] & 255) << 16 | (d[10] & 255) << 8 | d[11] & 255;
-        AssetFileDescriptor f = a.openFd("program/ses.pak");   // sıkıştırılmadan paketlenir
-        bas = f.getStartOffset();
-        kanal = new FileInputStream(f.getFileDescriptor()).getChannel();
+        dosya = a.openFd("program/ses.pak");   // sıkıştırılmadan paketlenir
+        bas = dosya.getStartOffset();
+        akis = new FileInputStream(dosya.getFileDescriptor());
+        kanal = akis.getChannel();
     }
 
     static byte[] oku(InputStream g) throws IOException {

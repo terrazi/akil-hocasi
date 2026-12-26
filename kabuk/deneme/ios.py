@@ -1,6 +1,6 @@
 # macOS'ta deneme: iPhone ve iPad benzetimcisi. python3 ios.py <program klasörü> <görüntü klasörü>
 import subprocess,sys,os,time,json,shutil,re
-from cdp import betik,yaz
+from cdp import betik,yaz,gunluk
 Y=os.path.dirname(os.path.abspath(__file__)); K=os.path.dirname(Y)+'/ios/'; PR,G=[os.path.abspath(x) for x in sys.argv[1:3]]; os.makedirs(G,exist_ok=True); H=0; P='com.dilprogrami.app'
 def c(*a,sn=600,**k): r=subprocess.run(a,capture_output=True,text=True,timeout=sn,**k); (r.returncode and print('!',a[:4],r.returncode,(r.stdout+r.stderr)[-1500:])); return r.stdout.strip()
 A='/tmp/dilsim/Dil.app'; shutil.rmtree('/tmp/dilsim',ignore_errors=True); os.makedirs(A)
@@ -20,7 +20,7 @@ for sr,ad,ud in S:
         j,o='/tmp/dilbetik.js','/tmp/dilsonuc.json'; open(j,'w').write(betik(a,'iphone',Y)); os.path.exists(o) and os.remove(o)
         c('xcrun','simctl','launch',ud,P,env=dict(os.environ,SIMCTL_CHILD_DIL_BETIK=j,SIMCTL_CHILD_DIL_SONUC=o)); t=time.time()
         while not os.path.exists(o) and time.time()-t<260: time.sleep(1)
-        c('xcrun','simctl','io',ud,'screenshot',f'{G}/{kisa}-{a}.png'); m=open(o,encoding='utf8').read() if os.path.exists(o) else 'yanıt yok'
+        c('xcrun','simctl','io',ud,'screenshot',f'{G}/{kisa}-{a}.png'); gunluk(f'{G}/{kisa}-{a}.png',f'{kisa}-{a}',420); m=open(o,encoding='utf8').read() if os.path.exists(o) else 'yanıt yok'
         try: r=json.loads(m)
         except ValueError: r=dict(asama=a,tamam=[],hata=[m[:1500]])
         H+=yaz(b,r)

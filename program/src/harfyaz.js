@@ -70,7 +70,7 @@ $('#sahne').addEventListener('pointerdown',e=>{if(kip!='yaz'&&kip!='ezber')retur
   else{D.hata++;const son=uz(p,v[v.length-1])<=t&&!D.i;soz(son?'Bu, çizginin sonu. Öbür uçtan başla.':D.i?'Kaldığın yerden devam et.':'Başlangıç noktası burası değil.','uyari');if(D.hata>1){D.i?gosterKal():isaret(D.n)}}});
 function gosterKal(){D.ust.textContent='';const a=D.q.v[D.n][D.i];el('circle',{cx:a[0],cy:a[1],r:9,fill:'#c0392b'},D.ust)}
 $('#sahne').addEventListener('pointermove',e=>{if(!D||!D.basili)return;const v=D.q.v[D.n],t=kip=='yaz'?19:28;
-  for(const z of(e.getCoalescedEvents?.()||[e]).concat(e)){const p=nokta(z);let en=-1,eu=1e9;for(let j=D.i;j<=Math.min(v.length-1,D.i+7);j++){const u=uz(p,v[j]);if(u<=eu){eu=u;en=j}}
+  for(const z of((e.getCoalescedEvents&&e.getCoalescedEvents())||[e]).concat(e)){const p=nokta(z);let en=-1,eu=1e9;for(let j=D.i;j<=Math.min(v.length-1,D.i+7);j++){const u=uz(p,v[j]);if(u<=eu){eu=u;en=j}}
     if(eu<=t){if(en>D.i){D.i=en;ciz()}}else if(eu>t*2){D.basili=false;D.hata++;soz('Çizgiden çıktın. Kırmızı noktadan devam et.','uyari');gosterKal();return}
     if(D.i>=v.length-2){D.i=v.length-1;ciz();D.basili=false;D.yol=null;D.n++;D.i=0;
       if(D.n<D.q.v.length){soz((D.n+1)+'. çizgiye geç.');if(kip=='yaz')isaret(D.n)}

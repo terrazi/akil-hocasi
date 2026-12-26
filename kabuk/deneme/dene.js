@@ -15,11 +15,11 @@ try {
     /* Gürcü yazısı: harflerin gerçekten çizildiği (kutu değil) */
     const c = document.createElement('canvas').getContext('2d'), F = getComputedStyle(document.body).fontFamily; c.font = '40px ' + F; const en = 'აბგდევზთ'.split('').map(x => Math.round(c.measureText(x).width)); bak('Gürcü harfleri', new Set(en).size > 3, en);
     /* sesler: paketten okunur, çözülür */
-    const O = new (window.OfflineAudioContext || window.webkitOfflineAudioContext)(1, 1, 48000); let k = 0, s = 0, ilk = ''; for (const y of SESLER) { try { const d = await sure(O.decodeAudioData(await (await fetch(y)).arrayBuffer()), 5000); if (d && d.duration > .05) { k++; s += d.duration; } else ilk = ilk || y + ' ' + d; } catch (e) { ilk = ilk || y + ' ' + e; } } bak('ses çözme', k === SESLER.length, [k, SESLER.length, Math.round(s), ilk]);
+    const O = new (window.OfflineAudioContext || window.webkitOfflineAudioContext)(1, 1, 48000); let k = 0, s = 0, ilk = ''; for (const y of SESLER) { try { const yn = await fetch(y), ab = await yn.arrayBuffer(); if (!yn.ok || !ab.byteLength) { ilk = ilk || y + ' yanıt ' + yn.status + ' boy ' + ab.byteLength; continue; } const d = await sure(O.decodeAudioData(ab), 5000); if (d && d.duration > .05) { k++; s += d.duration; } else ilk = ilk || y + ' ' + d; } catch (e) { ilk = ilk || y + ' ' + e; } } bak('ses çözme', k === SESLER.length, [k, SESLER.length, Math.round(s), ilk]);
     const C = []; for (const y of SESLER.slice(0, 4)) { const t = Date.now(); C.push([await sure(Ses.cal('x' + y, y), 9000), Date.now() - t]); } R.calma = C; C.push(['yavaş', await sure(Ses.cal('y', SESLER[0], .7), 9000)]); bak('ses çalma', C.slice(0, 4).every(x => x[0] === true), C);
     /* ders sayfasını baştan dinle */
     UYG.git(['en', 'dersler', 'a1', '01', '1']); await bekle(() => Q('.sesli_')); if (await T('hepsi')) { await bekle(() => Q('.sg.sesli'), 4000); bak('anlatım okunuyor', !!Q('.okunan')); const bitti = await bekle(() => !Q('[data-is=hepsi]').dataset.on, 40000); bak('anlatım bitti', !!bitti); }
-    let dis = 'engelli'; try { await sure(fetch('https://example.com/', { mode: 'no-cors' }).then(() => { dis = 'AÇIK'; }), 5000); } catch (e) { } bak('dışarıya istek', dis === 'engelli', dis);
+    const dis = await sure(new Promise(r => { const i = new Image(); i.onload = () => r('AÇIK'); i.onerror = () => r('engelli'); i.src = 'https://github.githubassets.com/favicons/favicon.png?' + Date.now(); }), 6000, 'engelli'); bak('dışarıya istek', dis === 'engelli', dis);
     Depo.yaz('ders_ka', { a1_01_1: 7 }); if (window.dilArkaPlan) dilArkaPlan(); await B(4000); UYG.git(['ka']); await B(600);
   } else {
     if (ASAMA === 3) bak('kopyadan kuruldu', Kabuk.kuruldu === true, Kabuk.kuruldu);

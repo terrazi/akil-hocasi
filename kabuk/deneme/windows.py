@@ -1,6 +1,6 @@
 # Gerçek Windows'ta deneme: python windows.py <Kurulum.exe> <görüntü klasörü>
 import subprocess,sys,os,time,shutil,json,winreg,urllib.request
-from cdp import Sayfa,betik,yaz
+from cdp import Sayfa,betik,yaz,gunluk
 sys.stdout.reconfigure(encoding='utf8'); Y=os.path.dirname(os.path.abspath(__file__)); K,G=sys.argv[1:3]; os.makedirs(G,exist_ok=True); H=0; L=os.environ['LOCALAPPDATA']; U=L+r'\Programs\DilProgrami'; V=L+r'\DilProgrami'
 def wv():
     for k,y in((winreg.HKEY_LOCAL_MACHINE,r'SOFTWARE\WOW6432Node\Microsoft\EdgeUpdate\Clients\{F3017226-FE2A-4295-8BDF-00C3A9A7E4C5}'),(winreg.HKEY_CURRENT_USER,r'Software\Microsoft\EdgeUpdate\Clients\{F3017226-FE2A-4295-8BDF-00C3A9A7E4C5}')):
@@ -11,9 +11,9 @@ if not wv():   # deneme bilgisayarında bileşen yoksa Microsoft'un kendi kurucu
     urllib.request.urlretrieve('https://go.microsoft.com/fwlink/p/?LinkId=2124703','wv2.exe'); subprocess.run(['wv2.exe','/silent','/install'],timeout=600); print('kuruldu',wv())
 t=time.time(); r=subprocess.run([K,'/S'],timeout=600).returncode; print('kurulum',r,round(time.time()-t,1),'sn'); E=U+r'\DilProgrami.exe'; D=sum(len(f) for _,_,f in os.walk(U)); kisayol=[x for x in os.listdir(os.path.join(os.environ['USERPROFILE'],'Desktop')) if x.endswith('.lnk')]
 H+=yaz('Windows kurulum',dict(asama='kurulum',tamam=[f'kod {r}',f'dosya {D}',f'kısayol {kisayol}',f'WebView2 {wv()}'],hata=[] if r==0 and os.path.isfile(E) and D>50 and kisayol else ['kurulum eksik']))
-O=dict(os.environ,WEBVIEW2_ADDITIONAL_BROWSER_ARGUMENTS='--remote-debugging-port=9222 --remote-allow-origins=*')
+O=dict(os.environ)
 def ekran(ad):
-    try: from PIL import ImageGrab; ImageGrab.grab().save(f'{G}/{ad}.png')
+    try: from PIL import ImageGrab; ImageGrab.grab().save(f'{G}/{ad}.png'); gunluk(f'{G}/{ad}.png',ad,1000)
     except Exception as e: print('görüntü',e)
 def pencereler(): return subprocess.run('tasklist /v /fi "imagename eq DilProgrami.exe" /fo list',shell=True,capture_output=True).stdout.decode('utf8','replace')
 for a in(1,2,3):

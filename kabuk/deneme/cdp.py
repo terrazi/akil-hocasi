@@ -26,3 +26,15 @@ def yaz(sistem,r):   # sonuç: günlükte ve denetim notlarında
     r=json.loads(r) if isinstance(r,str) else r; k=lambda t:t.replace('%','%25').replace('\r',' ').replace('\n','%0A')
     m=f"{sistem} aşama {r.get('asama')}: {len(r['tamam'])} tamam, {len(r['hata'])} hata"; print(m); print(json.dumps(r,ensure_ascii=False,indent=1))
     print(f"::{'error' if r['hata'] else 'notice'} title={m}::"+k(json.dumps(r,ensure_ascii=False))[:3900],flush=True); return len(r['hata'])
+def gunluk(yol,ad,en=640):   # görüntü iş günlüğüne küçük JPEG olarak yazılır (dosya sunucusu her yerden açılmıyor): betik/deneme_resim.py toplar
+    import subprocess,os; k=yol+'.jpg'
+    try:
+        try:
+            from PIL import Image; i=Image.open(yol).convert('RGB'); i.thumbnail((en,1400)); i.save(k,quality=62)
+        except ImportError: subprocess.run(['sips','-s','format','jpeg','-s','formatOptions','55','--resampleWidth',str(en),yol,'--out',k],capture_output=True)
+        dok(k,ad+'.jpg')
+    except Exception as e: print('görüntü yazılamadı',ad,e)
+def dok(yol,ad):
+    b=base64.b64encode(open(yol,'rb').read()).decode()
+    for i in range(0,len(b),6000): print(f'@@DOSYA {ad} {i//6000} {b[i:i+6000]}')
+    print('@@SON',ad,flush=True)

@@ -161,13 +161,38 @@ def tekrar(l):
 def oek_ses(o): return {h for h in re.findall(r'"([0-9a-f]{32})"',J(o))}
 def oek_res(o): return {w[2] for g in o['kat'] for w in g[2] if w[2]}|{b[4] for b in o['ben'] if b[4]}
 def sozluk4(l): sys.path[:0]=[D+'sozluk']; import yap; return yap.yap(l)
+def ESKI_CSS(s):   # güncellenmemiş Android'ler (2019 tarayıcısı): min/clamp/inset bilmeyen tarayıcıya sade karşılık; yenisi alttaki satırı kullanır
+    def sade(v):
+        for _ in range(4):
+            y=re.sub(r'(?<![\w-])clamp\(((?:[^(),]|\([^()]*(?:\([^()]*\)[^()]*)*\))+),(?:[^(),]|\([^()]*(?:\([^()]*\)[^()]*)*\))+,(?:[^(),]|\([^()]*(?:\([^()]*\)[^()]*)*\))+\)',lambda m:m[1],v)
+            def f(m): a,b=m[1].strip(),m[2].strip(); k=a if a=='100%' and 'px' not in b[:6] else b if re.fullmatch(r'[\d.]+px',b) else a; return k if re.fullmatch(r'[\w.%-]+|\w+\(.*\)',k) else 'calc('+k+')'
+            y=re.sub(r'(?<![\w-])min\(((?:[^(),]|\([^()]*(?:\([^()]*\)[^()]*)*\))+),((?:[^(),]|\([^()]*(?:\([^()]*\)[^()]*)*\))+)\)',f,y)
+            if y==v: return v
+            v=y
+        return v
+    def kural(m):
+        O=[]; E=[]
+        for d in re.split(r';(?![^(]*\))',m[2]):
+            ad,_,v=d.partition(':'); y=sade(v)
+            if ad.strip()=='inset': O+=[k+':'+v for k in('top','right','bottom','left')]
+            elif y!=v: (E if ad.strip()[:2]=='--' else O).append(ad+':'+y)
+            O.append(d)
+        return m[1]+'{'+';'.join(O)+'}'+('@supports not (width:min(1px,2px)){'+m[1]+'{'+';'.join(E)+'}}' if E else '')
+    return re.sub(r'([^{}]+)\{([^{}]*)\}',lambda m:m[0] if m[1].strip()[:10]=='@font-face' else kural(m),s)+'@supports not (aspect-ratio:1){.yuzler img{height:auto}}'
+def RESIMLE(U,X4):   # dersteki resimsiz sözcük satırına, sözlükte aynı anlamla resmi olan sözcüğün fotoğrafı (yer görüntülerinin küçüğü)
+    if not hasattr(RESIMLE,'P') or RESIMLE.X is not X4: RESIMLE.X=X4; RESIMLE.P={x[0]:(x[1],x[3]) for x in X4['M'] if x[3]}; RESIMLE.n=getattr(RESIMLE,'n',0)
+    ay=lambda t:{re.sub(r'\s*\(.*?\)','',y).strip().lower() for y in re.split('[,;/]',t)}-{''}
+    for d in U.get('dersler',[]):
+        for s in d['izle']:
+            if s['t']=='soz' and not s.get('g') and s['s'] in RESIMLE.P and ay(s['a'])&ay(RESIMLE.P[s['s']][0].split(';')[0]): g=RESIMLE.P[s['s']][1]; s['g']='kucuk/'+g[6:] if g[:6]=='kesif/' else g; RESIMLE.n+=1
+    return U
 def SIMGELER():   # yalnız arayüz kodunda adı geçen simgeler pakete girer (içeriğe, sözcüklere simge konmaz: kullanıcı 26.12 13:50)
     J=''.join(open(f,encoding='utf8').read() for f in glob.glob(D+'program/src/*.js') if not f.endswith('simge_ses.js')); return {'simge/'+a for a in (os.path.basename(f)[:-5] for f in glob.glob(D+'gorsel/kaynak/art/simge/*.webp')) if re.search(r"['\"/]"+re.escape(a)+r"['\"]",J)}
 MOD_CSS=['uygulama','sozcukyaz','duydiz','cumlediz','oyun','diyalog','okuma','kesif','yarisma','sozluk','harfyaz','ders','alfabe']; MOD_JS=['kabuk','depo','kaynak','sure','ses','simge_ses','simge','harfyaz','sozcukyaz','duydiz','cumlediz','oyun','balon','kelimeavi','bulmaca','eslestir','oyun2','oyun3','oyun4','tekrar','panel','diyalog','okuma','kesif','yarisma','sozluk','ders','alfabe','uygulama']
 def sayfa(ek='',font=None):
     F=''.join('@font-face{font-family:"Noto Sans Georgian";font-weight:%d;font-display:swap;src:url(data:font/woff2;base64,%s) format("woff2");unicode-range:U+10A0-10FF}'%(w,b64(open(D+f'program/font/noto-sans-georgian-georgian-{w}-normal.woff2','rb').read())) for w in(400,700))
-    return '<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#f6f3ec"><title>Gürcüce ve İngilizce</title><style>'+F+''.join(R(f'program/src/{x}.css') for x in MOD_CSS)+'</style></head><body><div id="uyg"></div><script>\n'+'\n'.join(R(f'program/src/{x}.js') for x in MOD_JS)+'\n'+ek+'\nwindow.UYG=Uygulama(document.getElementById("uyg"));\n</script></body></html>'
-YUZ=re.findall(r"'([0-9a-f-]+)'",re.search(r'const YUZ = \[(.*?)\]',R('program/src/uygulama.js'))[1]); BOL=re.findall(r"'((?:1f|26|27)[0-9a-f]{2,3})'",R('program/src/uygulama.js'))
+    return '<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#f6f3ec"><title>Gürcüce ve İngilizce</title><style>'+F+ESKI_CSS(''.join(R(f'program/src/{x}.css') for x in MOD_CSS))+'</style></head><body><div id="uyg"></div><script>\n'+'\n'.join(R(f'program/src/{x}.js') for x in MOD_JS)+'\n'+ek+'\nwindow.UYG=Uygulama(document.getElementById("uyg"));\n</script></body></html>'
+YUZ=re.findall(r"'([0-9a-z-]+)'",re.search(r'const YUZ = \[(.*?)\]',R('program/src/uygulama.js'))[1]); BOL=re.findall(r"'((?:1f|26|27)[0-9a-f]{2,3})'",R('program/src/uygulama.js'))
 if KIP=='sayfa': open(C+'index.html','w',encoding='utf8').write(sayfa())   # yalnız kod değiştiyse
 elif KIP=='klasor':
     shutil.rmtree(C+'veri',ignore_errors=True); os.makedirs(C+'veri'); RE=set('foto/'+x for x in YUZ+BOL+['balon-mavi','balon-sari','saat-kadran'])|SIMGELER(); SES=set()
@@ -176,7 +201,7 @@ elif KIP=='klasor':
         V('dizin_'+l,dizin(l)); V('sozluk_'+l,Y(f'program/veri/sozluk_{l}.json')); s=soz(l); V('soz_'+l,s); SES|=set(s['ses'].values()); B=diyaloglar(l); V('diyalog_'+l,[[x['id'],x['sev'],x['ad'],x['tr'],len(x['k'])] for x in B]); [V(f'diy_{l}_{x["id"]}',x) for x in B]; RE|={x['r'] for x in B}; SES|={h for x in B for h in [y[3] for y in x['c']]+list(x['s'].values())}; print(l,'diyalog',len(B)); q=cumleler(l); V('cumle_'+l,q); print(l,'cümle',{k:len(v) for k,v in q.items()}); X4=sozluk4(l); V('sozluk4_'+l,X4); RE|={x[3] for x in X4['M'] if x[3]}; SES|={x[4] for x in X4['M'] if x[4]}|{c[2] for x in X4['M'] for c in x[6]}; RE|={x[2] for x in s['oyun']}|({x[2] for q in s.get('ornek',{}).values() for x in q})
         for k in DZ: h=harita(l,k); V(f'ses_{l}_{k}',h); SES|=set(h.values())
         AN=anlatim(l)
-        for f in glob.glob(D+f'program/veri/ders/{l}_*.json'): U=AN(json.load(open(f))); V(os.path.basename(f)[:-5],U); RE|=set(resimler(U))
+        for f in glob.glob(D+f'program/veri/ders/{l}_*.json'): U=RESIMLE(AN(json.load(open(f))),X4); V(os.path.basename(f)[:-5],U); RE|=set(resimler(U))
     for l in('ka','en'):
         O_,F_=okumalar(l); V('oku_'+l,O_); V('fikra_'+l,F_); RE|={x[5] for x in O_}; print(l,'okuma',len(O_)); h=harita(l,'oku') if os.path.exists(D+f'ders_ses/harita_{l}_oku.json') else {}; V(f'ses_{l}_oku',h); SES|=set(h.values())
     for l in('ka','en'):
