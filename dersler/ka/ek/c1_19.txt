@@ -56,12 +56,12 @@ orn: რას ნიშნავს ეს სიტყვა? = Bu sözcük ne
 orn: იმედი მაქვს, კარგად ხართ. = Umarım iyisinizdir.
 orn: გემრიელად მიირთვით! = Afiyet olsun!
 [dene]
-sec|Çevirmen üçüncü seferde ne yaptı?|Sözcüğü bir harekete çevirdi.|Sözcüğü sildi.;Dipnot yazdı.;Yazara sordu.|{ჩაი}
+sec|Çevirmen üçüncü seferde ne yaptı?|Sözcüğü bir harekete çevirdi.|Sözcüğü sildi.;Sayfanın altına dipnot yazdı.;Yazara sordu.|{ჩაი}
 sec|“Umarım iyisinizdir.”|{იმედი მაქვს, კარგად ხართ.}|{იმედი ვარ, კარგად ხართ.};{იმედი აქვს, კარგი ხართ.};{იმედს კარგად ხართ.}|{მაქვს}
 [test]
 esle|Dileği karşılığıyla eşleştir.|Afiyet olsun={გემრიელად მიირთვით};İyi yolculuklar={გზა მშვიდობისა};Başarılar={წარმატებები};Geçmiş olsun={მალე გამოჯანმრთელდი}||Dilekler
 sirala|“Bu sözcük Gürcücede ne demek?”|{რას ნიშნავს ეს სიტყვა ქართულად?}|{ნიშნავენ}|{რას ნიშნავს}
-sec|Yabancı sözcük neden son sayfada olduğu gibi kalabilir?|Okur onu kitap boyunca öğrenmiştir.|Okur o sayfayı atlar.;Yazar öyle istemiştir.;Sözcük kısadır.|duvar → kapı
+sec|Yabancı sözcük neden son sayfada olduğu gibi kalabilir?|Okur onu kitap boyunca öğrenmiştir.|Okur son sayfayı hep okumadan atlar.;Yazar öyle istemiştir.;Sözcük kısadır.|duvar → kapı
 
 @ 3
 tablo: Masada ve ayakta|Yazılı çevirmen;Sözlü çevirmen|{მთარგმნელი};{თარჯიმანი}|{ლექსიკონი};{მეხსიერება}|silebilir;geri alamaz
@@ -187,7 +187,7 @@ orn: ეს წერილი წამიკითხე. = Bu mektubu bana ok
 orn: ამას თურქულად როგორ იტყვი? = Bunu Türkçe nasıl dersin?
 [dene]
 sec|“Gogotur ile Apşina”yı 1921ʼde kim çevirdi?|Osip Mandelştam|Marina Tsvetayeva;George Hewitt;Akaki Tsereteli|Rusça
-sec|{მთა მესმის} neyi anlatır?|Şair sözcükleri değil sesi yakalıyor.|Dağda ses var.;Şair Gürcüce biliyor.;Dağ uzakta.|ses de anlamdır
+sec|{მთა მესმის} neyi anlatır?|Şair sözcükleri değil sesi yakalıyor.|Dağda ses var.;Şair çok iyi Gürcüce biliyor.;Dağ uzakta.|ses de anlamdır
 [test]
 sirala|“Bu mektubu bana yavaşça oku.”|{ეს წერილი ნელა წამიკითხე.}|{წერილს}|{წამიკითხე}
 esle|Soruyu aradığıyla eşleştir.|Ne eksildi?=kayıp;Ne eklendi?=fazlalık;Yazar nerede sustu?=sessizlik;Okur nerede güldü?=şaka||Denetim
@@ -228,7 +228,7 @@ sec|Resmî mesajda hangisi olmaz?|{ბიჭო}|{სამწუხაროდ
 dinle|{ხვალ სამსახურში ვერ მოვალ.}|Yarın işe gelemeyeceğim.|Yarın işe erken geleceğim.;Yarın iş yok.;Dün işe gitmedim.|{ვერ მოვალ}
 sirala|“Ne yazık ki bilet kalmadı.”|{სამწუხაროდ, ბილეთები აღარ არის.}|{ვერ}|{აღარ არის}
 yaz|“Müdür” sözcüğünü Gürcüce yaz.|{დირექტორი}||{დირექტორ-ი}
-sec|Dördüncü mesaj neden güldürür?|Müdüre haçapuri açıklaması yapar.|Nine telefonda uyur.;Arkadaş işe gider.;Haçapuri yanar.|karışan dil düzeyi
+sec|Dördüncü mesaj neden güldürür?|Müdüre haçapuri açıklaması yapar.|Nine telefonda uyur.;Arkadaş toplantıya geç kalır.;Haçapuri yanar.|karışan dil düzeyi
 sec|{___ დირექტორო, უკაცრავად.}|{ბატონო}|{ბატონი};{ბატონს};{ბატონმა}|seslenme
 dinle|{მგონი, შეტყობინებები ამერია.}|Galiba mesajları karıştırdım.|Galiba mesaj gelmedi.;Mesajları sildim.;Mesajı kim yazdı?|{ამერია}
 
@@ -267,15 +267,15 @@ sec|{დაურეკე ზღვას} evde ne demekti?|Sus ve dinle.|Telef
 sec|“Affedersiniz, geç kaldım.”|{უკაცრავად, დავიგვიანე.}|{უკაცრავად, გვიან დავრჩი.};{უკაცრავად, დამრჩა.};{უკაცრავად, მომიწია.}|{დაგვიანება}
 sirala|“İki gün köyde kaldım.”|{ორი დღე სოფელში დავრჩი.}|{დავიგვიანე}|{დარჩენა}
 yaz|“Bulut” sözcüğünü Gürcüce yaz.|{ღრუბელი}||{ღრუბ-ელი}
-dinle|{ფეხით წასვლა მომიწია.}|Yürüyerek gitmek zorunda kaldım.|Yürümeyi severim.;Ayağım ağrıyor.;Yürüyerek geldin mi?|{მომიწია}
+dinle|{ფეხით წასვლა მომიწია.}|Yürüyerek gitmek zorunda kaldım.|Yürümeyi severim.;Bugün ayağım çok ağrıyor.;Yürüyerek geldin mi?|{მომიწია}
 [test]
 esle|“Kalmak”ı eşleştir.|bir yerde kalmak={დავრჩი};geç kalmak={დავიგვიანე};zorunda kalmak={მომიწია};elinde kalmak={დამრჩა}||Dört kalmak
 sec|“Yalnız iki dilde konuştuk” cümlesi neyi anlatır?|Ninenin yokluğunu|Yeni bir dil öğrendiklerini;Kavga ettiklerini;Sözlüğü yitirdiklerini|üçüncü dil sustu
 sirala|“Babam pencereyi açtı ve sustu.”|{მამამ ფანჯარა გააღო და გაჩუმდა.}|{მამა}|yapan {-მ}
-dinle|{ბაბუას ქუდი მთაზე ზის.}|Dedenin şapkası dağın üstünde oturuyor.|Dede dağa çıkıyor.;Dedem şapkasını arıyor.;Dağda dedem oturuyor.|ev dilinde: bulut
+dinle|{ბაბუას ქუდი მთაზე ზის.}|Dedenin şapkası dağın üstünde oturuyor.|Dede dağa çıkıyor.;Dedem dağda yitirdiği şapkasını arıyor.;Dağda dedem oturuyor.|ev dilinde: bulut
 sec|Ev sözlüğünün ilk sözcüğü hangisiydi?|{ბაბუას ქუდი}|{ჩიტის წყალი};{დაურეკე ზღვას};{გენაცვალე}|babanın sözü
 yaz|“Ay” (otuz gün) sözcüğünü Gürcüce yaz.|{თვე}||iki harf {თ, ვ} ve {ე}
-sec|Son cümlede dil nasıl yaşar?|Çocuk aynı hareketi yapar.|Sözlük basılır.;Nine geri gelir.;Baba şarkı söyler.|{ურეკავს ზღვას}
+sec|Son cümlede dil nasıl yaşar?|Çocuk aynı hareketi yapar.|Sözlük basılır.;Nine geri gelir.;Baba ona şarkı söyler.|{ურეკავს ზღვას}
 sec|{ავტობუსი არ მოვიდა და ტაქსით წასვლა ___.}|{მომიწია}|{დავრჩი};{დავიგვიანე};{დამრჩა}|zorunda kaldım
 
 @@

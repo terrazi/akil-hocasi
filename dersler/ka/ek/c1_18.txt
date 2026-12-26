@@ -22,7 +22,7 @@ orn: კარი ღიაა, შემოდი! = Kapı açık, gir!
 orn: ის ყოველთვის საათს უყურებს. = O hep saate bakıyor.
 orn: ჩემოდანი უკვე მზად არის. = Bavul hazır bile.
 [dene]
-sec|Yönetmen neden “Paltonu çıkarma” der?|Kişinin her an gidebileceği görünsün diye|Oyuncu üşümesin diye;Palto güzel olduğu için;Oda soğuk olduğu için|görünen iş
+sec|Yönetmen neden “Paltonu çıkarma” der?|Kişinin her an gidebileceği görünsün diye|Oyuncu üşümesin diye;Palto güzel olduğu için;Oda film boyunca çok soğuk olduğu için|görünen iş
 sec|{ჩამოდის} fiilinde kamera nerededir?|aşağıda, onu bekliyor|yukarıda, arkasından bakıyor;evin içinde;trende|bize doğru iniyor
 [test]
 esle|Duyguyu görüntüsüyle eşleştir.|{ეშინია}={კარს კეტავს};{ელოდება}={საათს უყურებს};{გაბრაზებულია}={ჩემოდანს ალაგებს};{ცივა}={პალტოს არ იხდის}||Göster
@@ -52,7 +52,7 @@ orn: ეს ფილმი რომანის მიხედვით ა�
 orn: შენი იდეა უკეთესია. = Senin düşüncen daha iyi.
 orn: ხელები სიცივისგან უკანკალებს. = Elleri soğuktan titriyor.
 [dene]
-sec|Seyirci yirmi yılı nereden anlar?|Resimdeki çocuk ile arkadaki genç adamdan|Kadının sözlerinden;Trenin numarasından;Bir alt yazıdan|boşluğu hesaplar
+sec|Seyirci yirmi yılı nereden anlar?|Resimdeki çocuk ile arkadaki genç adamdan|Kadının sözlerinden;Gardaki trenin üstünde yazan eski numaradan;Bir alt yazıdan|boşluğu hesaplar
 sec|“Daha iyi” hangisidir?|{უკეთესი}|{უფრო კარგიანი};{კარგესი};{უკარგესი}|düzensiz
 [test]
 sirala|“Senin düşüncen daha iyi.” (vurgulu: çok daha)|{შენი იდეა ბევრად უკეთესია.}|{უფრო}|{უკეთესი}
@@ -153,7 +153,7 @@ orn: ჩემ გვერდით დაჯექი. = Yanıma otur.
 orn: ჩიტი ზღვისკენ მიფრინავს. = Kuş denize doğru uçuyor.
 [dene]
 sec|{აქ ვარ} hangi söze yanıttır?|{მოდი}|{წყალი ცივია};{ხმა გამორთე};{წადით სახლში}|Sopio Nine
-sec|Film kaybolunca köy ne yapar?|El gölgeleriyle kendi filmini kurar.|Evine döner.;Makinisti kovar.;Yeni film ister.|{ჩრდილი}
+sec|Film kaybolunca köy ne yapar?|El gölgeleriyle kendi filmini kurar.|Evine döner.;Makinisti kovar.;Yönetmenden yeni bir film ister.|{ჩრდილი}
 [test]
 sirala|“Kapı kendi kendine açıldı.” (birden)|{უცებ კარი თავისით გაიღო.}|{თვითონს}|{თავისით}
 esle|Kişiyi sözüyle eşleştir.|{მეთევზე}={წყალი ცივია};{მკერავი}={კაბა ჩემი დისაა};{ფოსტალიონი}={წერილი გაქვთ};{ბებია}={მოდი}||Kendi mesleğinden
@@ -226,7 +226,7 @@ orn: დღეს ძალიან დაღლილი ვარ. = Bugün �
 orn: დანარჩენი ხვალ მოგიყვები. = Gerisini yarın anlatacağım.
 anlat: Konuşma görevi: {არაფერი} (hiçbir şey) sözcüğünü beş niyetle sesli kaydet: gerçek, kırgın, gizleyen, şakacı, korkmuş. Karışık sırada birine dinlet; kaçını bildi? Sonra iki kişilik, yalnız {კი} ve {არა}dan oluşan on satırlık bir sahne oyna.
 [dene]
-sec|Yönetmen sonunda neden birinci {კარგი}ʼyi seçer?|Duygu gözlerde görünsün, ses sade kalsın diye|Öbürleri kötü olduğu için;Oyuncu yorulduğu için;Kayıt bozulduğu için|{თვალებში}
+sec|Yönetmen sonunda neden birinci {კარგი}ʼyi seçer?|Duygu gözlerde görünsün, ses sade kalsın diye|Öbürleri kötü olduğu için;Oyuncu bütün gün aynı sözü yinelemekten yorulduğu için;Kayıt bozulduğu için|{თვალებში}
 sec|{კარგი?} hangi niyeti taşır?|şaşma, soru|öfke;veda;onay|yükselen ton
 yaz|“Yorgun” sözcüğünü Gürcüce yaz.|{დაღლილი}||{დაღლ-ილი}
 sirala|“Bugün çok yorgunum.”|{დღეს ძალიან დაღლილი ვარ.}|{მაქვს}|{ვარ}
@@ -273,17 +273,17 @@ soz: ცხოვრება = yaşam
 anlat: Kurgunun gücü: Kırk filmin arka planından bir ön plan çıkar. {თმა უთეთრდება} cümlesi kırk yılı üç saniyeye sığdırır; hiçbir yönetmen bunu planlamadı.
 anlat: Yazma görevi: Hiç konuşmayan birinin bir gününü on kareyle yaz. Her kare tek Gürcüce cümle, şimdiki zaman, yalnız görünen iş. Son karede tek bir söz söylesin.
 [dene]
-sec|Torun ne yaptı?|Dedesinin karelerini birleştirip bir film kurdu.|Dedesine rol buldu.;Yeni bir film çekti.;Filmleri sattı.|{შეაწება}
+sec|Torun ne yaptı?|Dedesinin karelerini birleştirip bir film kurdu.|Dedesine rol buldu.;Dedesi için baştan sona yeni bir film çekti.;Filmleri sattı.|{შეაწება}
 sec|“Annem hasta nineme bakıyor.”|{დედა ავადმყოფ ბებიას უვლის.}|{დედა ავადმყოფ ბებიას უყურებს.};{დედა ბებიას ეძებს.};{დედამ ბებიას შეხედა.}|bakım
 sirala|“Bak, ne güzel bir gökyüzü!”|{შეხედე, რა ლამაზი ცაა!}|{უვლის}|{შეხედე}
 yaz|“Saniye” sözcüğünü Gürcüce yaz.|{წამი}||{წამ-ი}
 dinle|{ეს სიტყვა ლექსიკონში ნახე.}|Bu sözcüğe sözlükte bak.|Bu sözcük sözlükte yok.;Bu sözlük benim.;Bu sözcüğü söyle.|{ლექსიკონი}
 [test]
 esle|“Bakmak”ı eşleştir.|seyretmek={უყურებს};göz atmak={შეხედა};bakım={უვლის};sözlüğe bakmak={ნახე}||Dört bakış
-sec|Zurabʼın son sözü neyi fark ettirir?|Küçük rollerin toplamı bir yaşam olmuştur.|Tren kaçmıştır.;Elma pahalıdır.;Filmler kötüdür.|{მთელი ცხოვრება}
+sec|Zurabʼın son sözü neyi fark ettirir?|Küçük rollerin toplamı bir yaşam olmuştur.|Tren kaçmıştır.;Elma pahalıdır.;Oynadığı bütün filmler çok kötüdür.|{მთელი ცხოვრება}
 sirala|“Tren bekliyor ve şemsiye tutuyor.”|{მატარებელს უცდის და ქოლგა უჭირავს.}|{მატარებელი}|{უცდის} + {-ს}
 sec|{თმა უთეთრდება} filmde neyi anlatır?|yılların geçişini|karın yağışını;ışığın yanışını;şapkanın rengini|kurgu
-dinle|{მთელი ცხოვრება სადღაც მივდიოდი.}|Bütün ömrümce bir yere gidiyordum.|Bütün gün evde oturdum.;Her yıl geziye çıkarım.;Yaşam çok kısa.|{სადღაც}
+dinle|{მთელი ცხოვრება სადღაც მივდიოდი.}|Bütün ömrümce bir yere gidiyordum.|Bütün gün evde oturdum.;Her yıl uzak bir yere geziye çıkarım.;Yaşam çok kısa.|{სადღაც}
 yaz|“Yaşam” sözcüğünü Gürcüce yaz.|{ცხოვრება}||{ცხოვრ-ება}
 sec|Zurab eve gelince neden gururludur?|Küçük işini de önemser.|Çok para kazandığı için;Başrol oynadığı için;Şemsiye aldığı için|{ამაყად}
 sec|{ბებია ბავშვს ___.} (büyütüyor)|{უვლის}|{შეხედა};{ნახე};{უცდის}|bakım

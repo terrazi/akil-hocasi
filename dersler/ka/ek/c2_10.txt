@@ -117,7 +117,7 @@ orn: კედელს ყვითელი საღებავი უხდ
 orn: მთელი დღე წვიმდა. = Bütün gün yağmur yağdı.
 orn: აქ დაჯდომა შეიძლება? = Buraya oturulabilir mi?
 [dene]
-sec|Çocuk yasağı nasıl aşar?|Perde yerine ağaç çizer.|Perde çalar.;Camı kırar.;Bekçiyi kovar.|{„არა, ხეა“}
+sec|Çocuk yasağı nasıl aşar?|Perde yerine ağaç çizer.|Perde çalar.;Camı kırar.;Bekçiyi oradan kovar.|{„არა, ხეა“}
 sec|En ölçülü yorum hangisidir?|{ხე შეიძლება იყოს იმედი.}|{ხე ნიშნავს მხოლოდ იმედს.};{ხე იმედია და მორჩა.};{ხე არაფერია.}|{შეიძლება იყოს}
 [test]
 sirala|“Bütün gün yağmur yağdı.”|{მთელი დღე წვიმდა.}|{ყოველ}|{მთელი}
@@ -265,7 +265,7 @@ soz: დააყენეთ = ayarlayın, koyun
 anlat: Yanlış saat kenti birleştiren gizli bir bilgidir; düzeltme onu bozacak sanılır, tersine boş beş dakika doğar. Alegoriyi sen çöz: Saat nedir? Yönetim mi, alışkanlık mı, ortak bir sır mı? Metindeki kanıtını göster ve “olabilir” de.
 anlat: Yazma görevi: Herkesin bildiği küçük bir kusuru olan bir kent, okul ya da köprü üzerine on–on iki Gürcüce cümlelik bir alegori yaz. Biri kusuru düzeltsin, beklenmedik bir şey doğsun. Hiçbir simgeyi açıklama. “Giymek”in en az iki Gürcüce karşılığı bir yerde geçsin.
 [dene]
-sec|Halk neden erken geldi?|Beş dakikayı eklemeyi sürdürdü.|Tren erken kalktı.;Başkan çağırdı.;Saat bozuldu.|alışkanlık
+sec|Halk neden erken geldi?|Beş dakikayı eklemeyi sürdürdü.|Tren o sabah erken kalktı.;Başkan çağırdı.;Saat bozuldu.|alışkanlık
 sec|“Şapkanı giy.”|{ქუდი დაიხურე.}|{ქუდი ჩაიცვი.};{ქუდი მოიხვიე.};{ქუდი შეკერე.}|üstüne kapat
 sirala|“Kalın giyin, hava soğuk.”|{თბილად ჩაიცვი, ცივა.}|{დაიხურე}|giysi: {ჩაცმა}
 yaz|“Tren” sözcüğünü Gürcüce yaz.|{მატარებელი}||{მ-ატარებ-ელი}
@@ -275,7 +275,7 @@ esle|“Giymek”i eşleştir.|elbise={ჩაცმა};şapka={დახურ�
 sec|İstasyonda ilk ne belirdi?|çay|şarkı;sandalyeler;bir saat|{ჩაი გაჩნდა}
 sirala|“Trene hiç geç kalmazdık.”|{მატარებელზე არასოდეს ვაგვიანებდით.}|{ოდესმე}|olumsuz: {არასოდეს}
 dinle|{საათი ხუთი წუთით ჩამორჩება.}|Saat beş dakika geri.|Saat beş dakika ileri.;Saat beşte gel.;Beş dakika bekle.|{ჩამორჩება}
-sec|Başkanın son buyruğu neyi gösterir?|Boş zamanın değerini anladığını|Saatten anlamadığını;Halka kızdığını;Trenleri durdurduğunu|{კიდევ ხუთი წუთით}
+sec|Başkanın son buyruğu neyi gösterir?|Boş zamanın değerini anladığını|Saatten anlamadığını;Halka kızdığını;Bütün trenleri durdurduğunu|{კიდევ ხუთი წუთით}
 yaz|“İstasyon” sözcüğünü Gürcüce yaz.|{სადგური}||{სა-დგ-ური}
 sec|{შარფი ___!} (sar)|{მოიხვიე}|{დაიხურე};{ჩაიცვი};{გაიხადე}|dolayarak
 sec|Bu alegori için en ölçülü cümle|“Saat ortak bir sır olabilir.”|“Saat başkandır.”;“Saatin anlamı yoktur.”;“Saat kesinlikle zamandır.”|“olabilir”

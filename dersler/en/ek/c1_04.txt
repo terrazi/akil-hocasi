@@ -58,7 +58,7 @@ orn: What's wrong with this chair? = Bu sandalyenin nesi var?
 orn: I like the green ones best. = En çok yeşil olanları beğeniyorum.
 orn: Are you quite sure? = Tam emin misin?
 [dene]
-sec|Hizmetçi gücü nasıl ele geçirdi?|Kibar sorularla kuşku uyandırarak|Bağırarak;Çizmeleri saklayarak;Tacı takarak|{Are you quite sure, sir?}
+sec|Hizmetçi gücü nasıl ele geçirdi?|Kibar sorularla kuşku uyandırarak|Bağırarak;Beyin çizmelerini saklayarak;Tacı takarak|{Are you quite sure, sir?}
 sec|{thy book} ne demektir?|senin kitabın|bu kitap;kitabı sana;onun kitabı|eski iyelik
 [test]
 sirala|“Bu sandalyenin nesi var?”|{What is wrong with this chair?}|{has}|{wrong with}
@@ -92,7 +92,7 @@ orn: The rain turned into snow. = Yağmur kara döndü.
 orn: I shouted so much that I'm hoarse. = O kadar bağırdım ki sesim kısıldı.
 orn: We had a spell of cold weather. = Kısa bir soğuk dönemi yaşadık.
 [dene]
-sec|Çırağın büyüsü neden tutmadı?|Yanlış yazılmış, aynı okunan sözcük|Prens uzaktaydı.;Kitap kapalıydı.;At yorgundu.|{hoarse – horse}
+sec|Çırağın büyüsü neden tutmadı?|Yanlış yazılmış, aynı okunan sözcük|Prens uzaktaydı.;Büyü kitabı sıkıca kapalıydı.;At yorgundu.|{hoarse – horse}
 sec|İki kişinin gerektiği bağışlama hangisidir?|{reconcile}|{excuse};{forgive};{pardon}|ilişki
 [test]
 sirala|“Yağmur kara döndü.”|{The rain turned into snow.}|{to}|{turn into}
@@ -128,7 +128,7 @@ orn: This is the best cake I have ever eaten. = Bu yediğim en iyi pasta.
 orn: Leave it to me. = Sen onu bana bırak.
 [dene]
 sec|Lina sözsüz bir anı nasıl dolduruyor?|küçük bir hareketle|yeni bir konuşmayla;şarkıyla;sahneden inerek|{Pick up a stone}
-sec|{What you forget is ...} ne işe yarar?|Gözden kaçanı öne çıkarır.|Özür diler.;Konuyu kapatır.;Teşekkür eder.|karşı hamle
+sec|{What you forget is ...} ne işe yarar?|Gözden kaçanı öne çıkarır.|Özür diler.;Konuyu kapatır.;Dinleyene teşekkür eder.|karşı hamle
 [test]
 sirala|“Tek söz etmeden gitti.”|{He left without saying a word.}|{to say}|{without} + {-ing}
 esle|Savı kişisiyle eşleştir.|{I was born here.}=Caliban;{I brought order.}=Prospero;{I only want to leave.}=Ariel;{I grew up here.}=Miranda||Ada
@@ -159,7 +159,7 @@ orn: Do you happen to know her name? = Acaba adını biliyor musunuz?
 orn: There isn't a single cloud in the sky. = Gökyüzünde tek bulut yok.
 orn: I can't reach the top shelf. = Üst rafa yetişemiyorum.
 [dene]
-sec|Yaşlı adam pencereyi neden açık bıraktırdı?|Gelenin Ariel olabileceğini sezdi.|Sıcaktan bunalmıştı.;Pencere bozuktu.;Kızına kızmıştı.|{It may be somebody.}
+sec|Yaşlı adam pencereyi neden açık bıraktırdı?|Gelenin Ariel olabileceğini sezdi.|Sıcaktan bunalmıştı.;Pencere bozuktu.;Kızına kızıp onu dinlemek istemedi.|{It may be somebody.}
 sec|Kâğıdı aynı yere koyması ne demektir?|Oyunu sürdürmeye çağrı|Düzeni sevdiği;Yorulduğu;Kâğıdı unuttuğu|{where I could reach it}
 [test]
 sirala|“Üst rafa yetişemiyorum.”|{I cannot reach the top shelf.}|{arrive}|{reach}
@@ -194,7 +194,7 @@ orn: She is the one I told you about. = Sana sözünü ettiğim kişi o.
 orn: How much does it weigh? = Ağırlığı ne kadar?
 [dene]
 sec|Olimpiyat çanında kimin sözü yazılıydı?|Calibanʼın|Prosperoʼnun;Hamletʼin;Kral Jamesʼin|{Be not afeard}
-sec|Kız “o gece dinlemek zorunda kaldılar” derken neyi fark eder?|Hor görülenin sesinin öne çıktığını|Çanın bozuk olduğunu;Kralın sustuğunu;Törenin iptal edildiğini|{The one nobody listens to}
+sec|Kız “o gece dinlemek zorunda kaldılar” derken neyi fark eder?|Hor görülenin sesinin öne çıktığını|Çanın bozuk olduğunu;Kralın sustuğunu;Törenin yağmur yüzünden iptal edildiğini|{The one nobody listens to}
 [test]
 sirala|“Sana sözünü ettiğim kişi o.”|{She is the one I told you about.}|{which}|ilgeç sonda
 esle|Yılı olayla eşleştir.|1609=gemi kazası;1611=sarayda oyun;1623=Folio;2012=çan||Fırtınanın yolculuğu
@@ -227,7 +227,7 @@ orn: Don't mention it! = Bir şey değil! (Sözünü bile etme)
 orn: He mended my old bicycle. = Eski bisikletimi onardı.
 anlat: Yazma görevi: Bitmekte olan bir şeyin (okul yılı, komşuluk, bir iş, bir yaz) epilogunu on–on iki İngilizce cümleyle yaz. Beş hamleyi kullan; “özlem”, “üzgün”, “unutma” anlamına gelen sözcükler yasak.
 [dene]
-sec|Hademenin son ricası neden dokunaklıdır?|Büyük bir veda yerine küçük bir iş ister.|Para ister.;Herkesi azarlar.;Anahtarı geri ister.|{your cups}
+sec|Hademenin son ricası neden dokunaklıdır?|Büyük bir veda yerine küçük bir iş ister.|Para ister.;Herkesi azarlar.;Verdiği eski anahtarı onlardan geri ister.|{your cups}
 sec|“Bir şey değil!” yerine ne denir?|{Don't mention it!}|{Don't complain!};{Don't say me!};{Nothing it is!}|teşekküre yanıt
 yaz|“Onarmak” fiilini İngilizce yaz.|{mend}||{m-e-n-d}
 sirala|“Madem buradasın, otur.”|{Since you are here, sit down.}|{for}|{since}
@@ -240,7 +240,7 @@ yaz|“Alkışlamak” fiilini İngilizce yaz.|{clap}||{c-l-a-p}
 dinle|{She never complains.}|O hiç yakınmaz.|O hep yakınır.;O hiç açıklamaz.;Ondan yakınma.|{complain}
 sec|{What I ___, I painted.} (onaramadığımı)|{couldn't mend}|{can't mended};{couldn't mended};{not could mend}|{couldn't} + yalın
 sec|{___ the shop is closed, let's go home.}|{Since}|{Because of};{During};{Despite}|madem
-sec|{Clapping is for actors.} cümlesi neyi sezdirir?|Kendisini sahne arkasında gören biri olduğunu|Oyuncuları sevmediğini;Gürültüden korktuğunu;Oyunu kötü bulduğunu|alçakgönüllülük
+sec|{Clapping is for actors.} cümlesi neyi sezdirir?|Kendisini sahne arkasında gören biri olduğunu|Oyuncuları sevmediğini;Gürültüden korktuğunu;O akşamki oyunu baştan sona kötü bulduğunu|alçakgönüllülük
 
 @ 8|Çeviri|Ünite atölyesi
 anlat: Özetteki her kalıp bir ilişkiyi ayarlar. Kime {I'd rather you didn't} dersin, kime {You'd better}? İki kişi düşün ve sesli dene.
@@ -272,7 +272,7 @@ soz: neither of them = ikisi de (olumsuz)
 anlat: {had better} burada uyarı değil, barış önerisidir: “Yoksa ikimiz de aç kalacağız.” Kip aynı, sesin sıcaklığı başka.
 anlat: Yazma görevi: Bir çizginin iki yanında kalan iki kişi (komşu balkonlar, okul sırası, sınır) için on–on iki cümlelik İngilizce bir öykü yaz. Çizgiyi kişiler değil, doğa silsin.
 [dene]
-sec|Son cümle neyi sezdirir?|İkisi de çizgi gittiği için gizlice sevinir.|Denizi biri gerçekten itmiştir.;Kavga yeniden başlayacaktır.;Ada batmaktadır.|{Neither of them ever asked}
+sec|Son cümle neyi sezdirir?|İkisi de çizgi gittiği için gizlice sevinir.|Denizi biri gerçekten itmiştir.;Aralarındaki kavga sabaha yeniden başlayacaktır.;Ada batmaktadır.|{Neither of them ever asked}
 sec|Birine yol sormadan önce ne dersin?|{Excuse me}|{Sorry for it};{Pardon you};{Forgive}|önceden
 sirala|“Affedersiniz, bu yer boş mu?”|{Excuse me, is this seat free?}|{empty}|{free}
 yaz|“Kum” sözcüğünü İngilizce yaz.|{sand}||{s-a-n-d}

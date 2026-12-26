@@ -24,7 +24,7 @@ orn: This film is worth seeing. = Bu film izlemeye değer.
 orn: The weather was awful. = Hava berbattı.
 orn: Send me a postcard! = Bana kartpostal gönder!
 [dene]
-sec|Benʼin kartı neden uyutur?|Hepsi aynı uzunlukta ve genel cümledir.|Çok kısadır.;Yağmuru anlatır.;Halası yoktur.|{nice}
+sec|Benʼin kartı neden uyutur?|Hepsi aynı uzunlukta ve genel cümledir.|Çok kısadır.;Kart yalnızca yağan yağmuru anlatır.;Halası yoktur.|{nice}
 sec|“Bu film izlemeye değer.”|{This film is worth seeing.}|{This film is worth to see.};{This film worths seeing.};{This film is worth of see.}|{worth} + {-ing}
 [test]
 esle|Kesiti işiyle eşleştir.|{Light. Bells. A river.}=hız;{Not one word.}=vurgu;{Smaller than that.}=düzeltme;{It rained.}=çekiç||Kısa cümle
@@ -56,12 +56,12 @@ orn: Fill the glass with water. = Bardağı suyla doldur.
 orn: They sat side by side. = Yan yana oturdular.
 orn: We planted a tree yesterday. = Dün bir ağaç diktik.
 [dene]
-sec|Yirminci kışta küçük çizmeler neden yok?|Çocuk büyüyüp uzağa gitmiş.|Çizmeler çalınmış.;Kar yağmamış.;Kapı değişmiş.|palmiyeli kartpostal
+sec|Yirminci kışta küçük çizmeler neden yok?|Çocuk büyüyüp uzağa gitmiş.|Çizmeler çalınmış.;O kış hiç kar yağmamış.;Kapı değişmiş.|palmiyeli kartpostal
 sec|Son satırdaki ayak izleri kimin olabilir?|bir torunun|hırsızın;kedinin;postacının|{very small}
 [test]
 sirala|“Bardağı suyla doldur.”|{Fill the glass with water.}|{by}|{fill with}
 esle|Kışı durumla eşleştir.|{first winter}=yalnız biri;{second winter}=iki kişi;{fifth winter}=bir çocuk;{fortieth winter}=kardelenler||Çizmeler
-sec|Bir nesneyi simge saymak için ne gerekir?|Yinelenmesi ve değişmesi|Pahalı olması;Kırmızı olması;Başlıkta geçmesi|üç “evet”
+sec|Bir nesneyi simge saymak için ne gerekir?|Yinelenmesi ve değişmesi|Pahalı olması;Kırmızı olması;Öykünün başlığında geçmesi|üç “evet”
 
 @ 3
 tablo: Words that disagree with themselves|Word;One side;Other side|{overlook};tepeden görmek;gözden kaçırmak|{dust};tozunu almak;üstüne serpmek|{left};kalan;ayrılıp giden
@@ -124,7 +124,7 @@ orn: You look lost. Can I help? = Kaybolmuş gibisiniz. Yardım edeyim mi?
 orn: Without you, I would have given up. = Sen olmasan vazgeçerdim.
 [dene]
 sec|Usta için o sandalyeyi özel yapan nedir?|yabancı bir düğüm|pahalı ahşap;eski olması;müşterinin adı|{a knot that isn't mine}
-sec|{Not a word.} burada ne demektir?|Tek sözcük bile bilmiyordu.|Bir şey söyleme.;Sözcük yanlıştı.;Konuşmak istemedi.|kesit cümle
+sec|{Not a word.} burada ne demektir?|Tek sözcük bile bilmiyordu.|Bir şey söyleme.;Sözcük yanlıştı.;O gün konuşmak istemedi.|kesit cümle
 [test]
 sirala|“Sen olmasan vazgeçerdim.”|{Without you, I would have given up.}|{give}|{would have} + 3. biçim
 sec|{I ___ with you completely.}|{agree}|{am agree};{agreeing};{am agreed to}|fiil
@@ -154,7 +154,7 @@ orn: You need permission to park here. = Buraya park etmek için izin gerekir.
 orn: He failed to answer the letter. = Mektubu yanıtlamadı.
 orn: The kitchen smells of coffee. = Mutfak kahve kokuyor.
 [dene]
-sec|Hala neden uyuyor gibi yaptı?|İzin veremeyeceği şeye engel olmamak için|Yorgun olduğu için;Denizi sevmediği için;Portakal istediği için|{fail to notice}
+sec|Hala neden uyuyor gibi yaptı?|İzin veremeyeceği şeye engel olmamak için|Yorgun olduğu için;Denizi ve yolculuğu sevmediği için;Portakal istediği için|{fail to notice}
 sec|{I heard her ___ my name.}|{say}|{to say};{says};{said to}|{hear} + yalın
 [test]
 sirala|“Mutfak kahve kokuyor.”|{The kitchen smells of coffee.}|{from}|{smell of}
@@ -188,12 +188,12 @@ orn: Put your phone down and look at me. = Telefonunu bırak ve bana bak.
 orn: The bread is in the oven. = Ekmek fırında.
 orn: I'll send you the photos tonight. = Fotoğrafları bu akşam gönderirim.
 [dene]
-sec|{The Machine Stops} öyküsünde insanlar nerede yaşar?|yer altında tek kişilik odalarda|gemilerde;ormanda;Floransaʼda|1909
+sec|{The Machine Stops} öyküsünde insanlar nerede yaşar?|yer altında tek kişilik odalarda|göçmen taşıyan gemilerde;ormanda;Floransaʼda|1909
 sec|Ninenin “gönderdiği” şey nedir?|yemek|ileti;fotoğraf;mektup|{in the oven}
 [test]
 sirala|“Telefonunu bırak ve bana bak.”|{Put your phone down and look at me.}|{off}|{put down}
 esle|Yılı yapıtla eşleştir.|{1908}={A Room with a View};{1909}={The Machine Stops};{1910}={Howards End};{1855}={Leaves of Grass}||Yıllar
-sec|{connection} ile bağ arasındaki farkı hangisi anlatır?|Yan yana oturup iletiyle konuşmak|Mektup yazmak;Sofra kurmak;Fotoğraf çekmek|{I'm sitting next to you!}
+sec|{connection} ile bağ arasındaki farkı hangisi anlatır?|Yan yana oturup iletiyle konuşmak|Mektup yazmak;Sofra kurmak;Birlikte bir fotoğraf çekmek|{I'm sitting next to you!}
 
 @ 7|Yazma|One place, twice
 anlat: Aynı yeri iki kez yaz: önce kartpostal, sonra mektup. Kartpostal kesitlerle nefes alır; mektup bir nesneyi üç kez döndürür. Örnek (bu ders için yazıldı):
@@ -228,7 +228,7 @@ sirala|“Gel, yanıma otur.”|{Come and sit beside me.}|{besides}|{beside}
 dinle|{We arrived in London at midnight.}|Gece yarısı Londraʼya vardık.|Gece yarısı Londraʼdan ayrıldık.;Londraʼya hiç varmadık.;Öğlen Londraʼdaydık.|{arrive in}
 [test]
 esle|Günü davranışla eşleştir.|{Monday}=yanından geçti;{Wednesday}=kapıyı çaldı;{this morning}=yanına oturdu;{tomorrow}=(bilinmiyor)||Üç geçiş
-sec|{besides} ne demektir?|ayrıca, -den başka|yanında;arkasında;içinde|{beside}: yanında
+sec|{besides} ne demektir?|ayrıca, -den başka|yanında;arkasında, uzağında;içinde|{beside}: yanında
 sirala|“Köpek kimseyi içeri almadı.”|{The dog let nobody in.}|{anybody}|{let in}
 yaz|“Fotoğraf” sözcüğünün uzun biçimini İngilizce yaz.|{photograph}||{photo-graph}
 dinle|{Somebody is knocking at the door.}|Biri kapıyı çalıyor.|Biri kapıyı kilitliyor.;Biri kapıdan çıkıyor.;Biri kapıyı boyuyor.|{knock}
@@ -278,8 +278,8 @@ dinle|{I'm in a hurry.}|Acelem var.|Açım.;Üzgünüm.;Hastayım.|{in a hurry}
 esle|“Yer”i eşleştir.|koltuk={seat};boşluk={room};mekân={place};içerideki zemin={floor}||Dört yer
 sec|{He had eleven, all left.} cümlesinde {left} ne demektir?|sol|kalan;ayrılmış;unutulmuş|eldiven
 sirala|“Eldiven yerde duruyor.”|{The glove is on the floor.}|{ground}|içeride: {floor}
-dinle|{This is a lovely place.}|Burası çok güzel bir yer.|Bu yer boş.;Burası çok uzak.;Bu yeri severler.|{place}
-sec|{By April nobody was in a hurry.} neyi anlatır?|Yolcular müziği dinlemeye başladı.|Trenler durdu.;Büro kapandı.;Kadın gitti.|{platform two}
+dinle|{This is a lovely place.}|Burası çok güzel bir yer.|Bu yer boş.;Burası buradan çok uzak.;Bu yeri severler.|{place}
+sec|{By April nobody was in a hurry.} neyi anlatır?|Yolcular müziği dinlemeye başladı.|Trenler durdu.;Kapanan büro yeniden açıldı.;Kadın gitti.|{platform two}
 yaz|“Peron” sözcüğünü İngilizce yaz.|{platform}||{plat-form}
 sec|Kaybolan eldiven bulundu mu?|Hayır, ama başka bir şey bulundu.|Evet, rafta duruyordu.;Evet, trombonun içindeydi.;Hayır, satılmıştı.|bağ
 sec|“Senin yerinde olsam”|{If I were you}|{In your place of};{On your seat};{If I am your room}|kalıp
@@ -288,5 +288,5 @@ sec|“Senin yerinde olsam”|{If I were you}|{In your place of};{On your seat};
 sec|{This museum is worth ___.}|{visiting}|{to visit};{visit};{visited}|{worth} + {-ing}
 esle|Sözcüğü anlamıyla eşleştir.|{field}=tarla;{shelf}=raf;{oven}=fırın;{waiter}=garson||Yeni sözler
 sirala|“Umarım sen de iyisindir.”|{I hope you are well, too.}|{wish}|{hope}
-dinle|{You look lost. Can I help?}|Kaybolmuş gibisiniz. Yardım edeyim mi?|Kaybettiniz. Üzgünüm.;Yolu biliyor musunuz?;Bir şey mi arıyordum?|{look lost}
+dinle|{You look lost. Can I help?}|Kaybolmuş gibisiniz. Yardım edeyim mi?|Kaybettiniz. Üzgünüm.;Yolu biliyor musunuz?;Bir şey mi arıyordum acaba, bilmem.|{look lost}
 sec|Forsterʼın insanları yer altındaki odalarda anlattığı öykü hangisidir?|{The Machine Stops}|{Howards End};{A Room with a View};{Goblin Market}|1909

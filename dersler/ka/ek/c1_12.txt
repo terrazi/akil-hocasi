@@ -25,7 +25,7 @@ orn: შესვლა უფასოა. = Giriş ücretsiz.
 orn: მშვიდობით ჩამოხვედი? = Sağ salim vardın mı?
 orn: ერთი პური გვყოფნის. = Bir ekmek bize yetiyor.
 [dene]
-sec|Memura göre “seni özlüyorum” neden silinebilir?|Mektubun kendisi zaten onu söyler.|Yanlış yazılmıştır.;Anne okuyamaz.;Çok uzundur.|{უფასოა}
+sec|Memura göre “seni özlüyorum” neden silinebilir?|Mektubun kendisi zaten onu söyler.|Yanlış yazılmıştır.;Annesi bu iki sözcüğü okuyamaz.;Çok uzundur.|{უფასოა}
 sec|Telgraf en sonunda kaç sözcük olur?|bir|iki;üç;yedi|{ჩამოვედი}
 [test]
 sirala|“Bir ekmek bize yetiyor.”|{ერთი პური გვყოფნის.}|{მყოფნის}|{გვ-}: bize
@@ -124,7 +124,7 @@ orn: ორი ყავა შევუკვეთე. = İki kahve söyledim.
 orn: ფული გამითავდა. = Param bitti.
 orn: ცოტა მოიცადე. = Biraz bekle.
 [dene]
-sec|{„ორი ჩაი, გთხოვთ.“} neden bir öyküdür?|Bir gün önce yalnız bir çaydı.|Çay pahalıdır.;Kafe yenidir.;Dato susamıştır.|önce olan yazılmaz
+sec|{„ორი ჩაი, გთხოვთ.“} neden bir öyküdür?|Bir gün önce yalnız bir çaydı.|Çay pahalıdır.;Kafe yenidir.;Dato o gün çok susamıştır.|önce olan yazılmaz
 sec|“Param bitti.”|{ფული გამითავდა.}|{ფული გაუთავდა.};{ფულმა გამითავდა.};{ფული ვათავებ.}|{-მ-}
 [test]
 sirala|“Dün iki kahve söyledim.”|{გუშინ ორი ყავა შევუკვეთე.}|{ყავები}|sayıdan sonra tekil
@@ -191,7 +191,7 @@ orn: წვიმაში დავსველდი. = Yağmurda ıslandım.
 orn: მან ხელი გამომიწოდა. = Bana elini uzattı.
 [dene]
 sec|Kobahidzeʼnin kısa filmlerinin ortak özelliği nedir?|Konuşma yoktur.|Renklidir.;Çok uzundur.;Hepsi kent belgeselidir.|sessiz hareket
-sec|Sahnede özür neyle söylenir?|şemsiye kapalıyken ıslanmakla|yüksek sesle;mektupla;çiçekle|{შენც დასველდი}
+sec|Sahnede özür neyle söylenir?|şemsiye kapalıyken ıslanmakla|yüksek sesle;kendi elleriyle yazdığı mektupla;çiçekle|{შენც დასველდი}
 [test]
 sirala|“Şemsiyeyi al, yağmur yağıyor.”|{ქოლგა წაიღე, წვიმს.}|{წაიყვანე}|cansız: {წაიღე}
 sec|“Özür dilerim.”|{ბოდიშს ვიხდი.}|{ბოდიშს ვაკეთებ.};{ბოდიში მაქვს.};{ბოდიშს ვამბობს.}|{იხდის}
@@ -227,7 +227,7 @@ orn: წიგნი მეგობრისგან ვისესხე. = 
 orn: მოკლედ, აღარ მოვდივარ. = Kısacası artık gelmiyorum.
 anlat: Şimdi sen konuş: Evinden bir eşya seç. Dört adım, otuz saniye. Duyguyu adlandırma; süre artarsa uzatma, sus. Dinleyenlere sor: Ne söylemediğimi duydunuz?
 [dene]
-sec|Mzia Hanım bardağı neden sormuyor?|Komşunun ziyaretleri bitmesin diye|Bardak ucuz olduğu için;Komşudan korktuğu için;Unuttuğu için|{ჩაი ცივდება}
+sec|Mzia Hanım bardağı neden sormuyor?|Komşunun ziyaretleri bitmesin diye|Bardak ucuz olduğu için;Komşusundan biraz korktuğu için;Unuttuğu için|{ჩაი ცივდება}
 sec|“Neyin var?” (hasta görünen birine)|{რა გჭირს?}|{რა გჭირდება?};{რა გაქვს ხელში?};{რა გქვია?}|{მჭირს}
 dinle|{მოკლედ, აღარ მოვდივარ.}|Kısacası artık gelmiyorum.|Kısa boyluyum, gelmem.;Yakında geliyorum.;Artık bilmiyorum.|{მოკლედ}
 sirala|“Kitabı arkadaşımdan ödünç aldım.”|{წიგნი მეგობრისგან ვისესხე.}|{მეგობარს}|{-ისგან}
@@ -276,7 +276,7 @@ soz: იხურება = kapanıyor
 anlat: İyiliği yapan hiç görünmez; yalnız kapısı görünür. Öyküde “iyi, yalnız, yardım” sözcükleri yoktur. Sandalye, yastık, gazete, çay: Dört nesne yeter.
 anlat: Yazma görevi: Görünmeyen birinin iyiliğini nesnelerle anlat. En çok on iki kısa Gürcüce cümle; yarısı fiilsiz olsun. İyilik eden kişinin adı, yüzü, sesi yasak.
 [dene]
-sec|Sandalyeyi kim koymuş olabilir?|kapısı aralık duran komşu|yaşlı adam;postacı;kapıcı|{მადლობა}
+sec|Sandalyeyi kim koymuş olabilir?|kapısı aralık duran komşu|yaşlı adam;postacı;sabah gelen kapıcı|{მადლობა}
 sec|“Kardeşim kısa boylu.”|{ჩემი ძმა დაბალია.}|{ჩემი ძმა მოკლეა.};{ჩემი ძმა ხანმოკლეა.};{ჩემი ძმა ცოტაა.}|insan
 sirala|“Kısa süreli bir yağmurdu.”|{ხანმოკლე წვიმა იყო.}|{დაბალი}|süre
 yaz|“Asansör” sözcüğünü Gürcüce yaz.|{ლიფტი}||{ლიფტ-ი}
@@ -284,7 +284,7 @@ dinle|{კარი ჩუმად იხურება.}|Kapı sessizce kapan
 [test]
 esle|“Kısa”yı eşleştir.|yol={მოკლე};insan={დაბალი};yağmur={ხანმოკლე};sözle={მოკლედ}||Dört kısa
 esle|Karşıtları eşleştir.|{მოკლე}={გრძელი};{დაბალი}={მაღალი};{ხანმოკლე}={ხანგრძლივი};{სავსე}={ცარიელი}||Uzun – kısa
-sec|Yaşlı adam neden kapıya teşekkür eder?|İyilik edenin görünmek istemediğini anlar.|Kapıyla konuşmayı sever.;Gözleri görmez.;Kapı çok güzeldir.|saygı
+sec|Yaşlı adam neden kapıya teşekkür eder?|İyilik edenin görünmek istemediğini anlar.|Yalnızlıktan kapılarla konuşmayı sever.;Gözleri görmez.;Kapı çok güzeldir.|saygı
 sirala|“Yaşlı adam üçüncü katta dinleniyor.”|{მოხუცი მესამე სართულზე ისვენებს.}|{სართულში}|katta: {-ზე}
 dinle|{ლიფტი არ არის.}|Asansör yok.|Asansör bozuk.;Asansör geldi.;Asansöre binme.|{არ არის}
 yaz|“Basamak” sözcüğünü Gürcüce yaz.|{საფეხური}||{სა-ფეხ-ური}

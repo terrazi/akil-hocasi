@@ -27,7 +27,7 @@ orn: The dog barks at the postman. = Köpek postacıya havlar.
 orn: Put on your coat, it's cold. = Paltonu giy, hava soğuk.
 [dene]
 sec|{Having barked all night, I gave the dog a bone.} cümlesine göre kim havladı?|ben|köpek;komşu;kimse|sahipsiz ortaç
-sec|Yönetmen mektubun uçmasını neden sevdi?|Boş eller daha çok şey anlatıyordu.|Mektup çirkindi.;Çekim bitiyordu.;Oyuncu yorulmuştu.|{the man just stands there}
+sec|Yönetmen mektubun uçmasını neden sevdi?|Boş eller daha çok şey anlatıyordu.|Mektup çirkindi.;Çekim bitiyordu.;Oyuncu yazmaktan çok yorulmuştu.|{the man just stands there}
 [test]
 esle|Geniş planı yakın planla eşleştir.|{she stood there,}={her hands trembling};{he read on,}={the lamp nearly out};{they waited,}={their umbrellas open};{he slept,}={his mouth open}||Kamera
 sirala|“Yemek bitince bulaşıkları yıkadık.”|{Dinner over, we washed the dishes.}|{was}|{being} düşer
@@ -62,8 +62,8 @@ orn: Don't worry, it was a false alarm. = Merak etme, yanlış alarmdı.
 orn: The roof leaks when it rains. = Yağmur yağınca çatı akıyor.
 orn: Are you ready? = Hazır mısın?
 [dene]
-sec|{"Always ready"} tabelası neden ironiktir?|Hazır olanlar kendi yangınında yoktu.|Harfleri yanmıştı.;Çok eskiydi.;Yanlış yazılmıştı.|zaman ve durum
-sec|Hangisi ironidir?|Kilit satan dükkânın anahtarı evde unutması|Pazar günü yağmur yağması;Trenin kalabalık olması;Kahvenin soğuması|niyetin tersi
+sec|{"Always ready"} tabelası neden ironiktir?|Hazır olanlar kendi yangınında yoktu.|Harfleri yanmıştı.;Çok eskiydi.;Harflerinden biri yanlış yazılmıştı.|zaman ve durum
+sec|Hangisi ironidir?|Kilit satan dükkânın anahtarı evde unutması|Pazar günü yağmur yağması;Sabah treninin her zamanki gibi kalabalık olması;Kahvenin soğuması|niyetin tersi
 [test]
 sirala|“Yağmur yağınca çatı akıyor.”|{The roof leaks when it rains.}|{rain}|{leak}
 sec|{The old mill burnt ___ last year.}|{down}|{off};{away of};{in}|kül olmak
@@ -96,7 +96,7 @@ orn: My blue jeans have faded. = Mavi kotum soldu.
 orn: The gate is rusting. = Bahçe kapısı paslanıyor.
 orn: We built a castle on the beach. = Kumsalda bir kale yaptık.
 [dene]
-sec|Ivy bayrağı neden bıraktı?|Yenilgiyi merakla izlemeyi seçti.|Bayrak ıslaktı.;Babası istemedi.;Yenisi vardı.|{I want to see}
+sec|Ivy bayrağı neden bıraktı?|Yenilgiyi merakla izlemeyi seçti.|Bayrak ıslaktı.;Babası istemedi.;Evde yeni bir bayrağı vardı.|{I want to see}
 sec|Eski bir kumaş rengini nasıl yitirir?|{It fades.}|{It rusts.};{It collapses.};{It barks.}|solmak
 [test]
 esle|Fiili nesnesiyle eşleştir.|{rust}=demir kapı;{fade}=mavi kot;{crumble}=kum kale;{collapse}=köprü||Yok oluş
@@ -162,7 +162,7 @@ orn: As for me, I'm staying here. = Bana gelince, ben burada kalıyorum.
 orn: I brush my teeth twice a day. = Günde iki kez dişlerimi fırçalarım.
 [dene]
 sec|{"The stone is clean."} sözü yalan mıdır?|Kurula göre yalan, adama göre doğrudur.|Tümüyle doğrudur, yosun gitmiştir.;Adam taşa bakmamıştır.;Taş yoktur.|iki anlam
-sec|Torun beş sözcük okursa ne yapacak?|üç sözcüğü yeniden yosunla örtecek|taşı yıkayacak;kurula yazacak;fotoğraf çekecek|{take some moss}
+sec|Torun beş sözcük okursa ne yapacak?|üç sözcüğü yeniden yosunla örtecek|taşı suyla iyice yıkayacak;kurula yazacak;fotoğraf çekecek|{take some moss}
 [test]
 sirala|“Çorba yenemeyecek kadar sıcak.”|{The soup is too hot to eat.}|{very}|{too ... to}
 sec|{My doctor ___ me to walk more.}|{advises}|{advices};{advice};{advising}|fiil
@@ -196,7 +196,7 @@ orn: I love tea, whereas my sister hates it. = Ben çayı severim, oysa ablam ne
 orn: Turn left at the bridge. = Köprüden sola dönün.
 orn: The museum is closed on Mondays. = Müze pazartesileri kapalıdır.
 [dene]
-sec|Shelley, heykeli Londraʼda görmüş olabilir miydi?|Hayır, şiir basıldığında henüz gelmemişti.|Evet, her gün görüyordu.;Evet, heykeli o getirdi.;Hayır, heykel hiç bulunmadı.|1818
+sec|Shelley, heykeli Londraʼda görmüş olabilir miydi?|Hayır, şiir basıldığında henüz gelmemişti.|Evet, her gün görüyordu.;Evet, heykeli Mısırʼdan kendisi getirdi.;Hayır, heykel hiç bulunmadı.|1818
 sec|{Shelley shows, ___ Smith explains.}|{whereas}|{because of};{despite};{unless}|oysa
 [test]
 sirala|“Müze pazartesileri kapalıdır.”|{The museum is closed on Mondays.}|{in}|{on Mondays}
@@ -234,16 +234,16 @@ orn: The bus stops in front of the school. = Otobüs okulun önünde durur.
 orn: I walk past your house every day. = Her gün evinin önünden geçiyorum.
 anlat: Şimdi sen konuş: Kentindeki boş bir kaide için iki aday bul (bir ünlü, bir adsız). İki dakikada savun: {Both ..., whereas ..., What matters more is ...} Karşı görüşe bir kez {I grant that} ile hak ver.
 [dene]
-sec|{With whose water?} sorusu neyi başarır?|Generali kadına borçlu gösterir.|Suyun fiyatını sorar.;Konuyu kapatır.;Generali över.|soru ile savunma
+sec|{With whose water?} sorusu neyi başarır?|Generali kadına borçlu gösterir.|Bir şişe suyun fiyatını sorar.;Konuyu kapatır.;Generali över.|soru ile savunma
 sec|“Bir kişilik daha yer var mı?”|{Is there room for one more?}|{Is there a room for one more?};{Is there place one more?};{Is it room for more one?}|sayılmaz {room}
 dinle|{I walk past your house every day.}|Her gün evinin önünden geçiyorum.|Her gün evine yürüyorum.;Geçen gün evine geldim.;Evini her gün arıyorum.|{walk past}
 sirala|“Otobüs okulun önünde durur.”|{The bus stops in front of the school.}|{before}|{in front of}
 yaz|“Heykel” sözcüğünü İngilizce yaz.|{statue}||{stat-ue}
 [test]
 esle|Hamleyi kalıbıyla eşleştir.|yan yana koy={Both of them};ayır={whereas};tart={What matters more is};hak ver={I grant that}||Karşılaştırma
-sec|Bayan Brightʼın ikiz cümlesi neyi savunur?|Adsızlığın düşündürücü gücünü|Generalin ününü;Sorunun kabalığını;Heykelin ucuzluğunu|{They stop at a question.}
+sec|Bayan Brightʼın ikiz cümlesi neyi savunur?|Adsızlığın düşündürücü gücünü|Generalin ününü;Sorunun kabalığını;Eski heykelin ucuzluğunu|{They stop at a question.}
 sirala|“Oylama yapmamızı öneriyorum.”|{I propose that we vote.}|{to}|yalın fiil
-dinle|{Is there room for one more?}|Bir kişilik daha yer var mı?|Bir oda daha var mı?;Biri daha geldi mi?;Odada kimse var mı?|{room}
+dinle|{Is there room for one more?}|Bir kişilik daha yer var mı?|Bir oda daha var mı?;Biri daha geldi mi?;Şu odada kimse var mı?|{room}
 yaz|“Bilinmeyen” sözcüğünü İngilizce yaz.|{unknown}||{un-known}
 sec|{Both brothers ___ tall.}|{are}|{is};{be};{has}|{both}: çoğul
 sec|Başkanın son cümlesi hangi yapıyı kullanır?|bağımsız ortaç|eklenti soru;üçleme;benzetme|{The meeting being long}
@@ -281,14 +281,14 @@ soz: lie = (yatık) durmak, yatmak
 anlat: Ozymandias bu kez kardan. Shelleyʼnin üç bin yılı burada bir öğleden sonraya sığar. Son satırdaki {we had to think} yarışmanın gerçek sonucudur.
 anlat: Yazma görevi: Birinciliği alan ama unutulan, ikinci olup akılda kalan bir şeyi on–on iki İngilizce cümlede anlat. En az iki bağımsız ortaç ({his arm raised} gibi) kullan; dersi açıklama.
 [dene]
-sec|Ninenin sorusu neden her yıl düşündürürdü?|Akılda kalan, ikinci olan köpekti.|Yarışma unutulmuştu.;Hakemler yanılmıştı.;Fırıncı taşınmıştı.|{we had to think}
+sec|Ninenin sorusu neden her yıl düşündürürdü?|Akılda kalan, ikinci olan köpekti.|Yarışma unutulmuştu.;Hakemler o yıl çok yanılmıştı.;Fırıncı taşınmıştı.|{we had to think}
 sec|“Dün onları yendik.”|{We beat them yesterday.}|{We won them yesterday.};{We earned them yesterday.};{We gained them yesterday.}|rakip
 sirala|“Kupayı takımımız kazandı.”|{Our team won the cup.}|{beat}|{win}
 yaz|“Ödül” sözcüğünü İngilizce yaz.|{prize}||{p-r-i-z-e}
 dinle|{He got into university.}|Üniversiteyi kazandı.|Üniversiteye arabayla gitti.;Üniversiteden atıldı.;Üniversitede çalışıyor.|{get into}
 [test]
 esle|“Kazanmak”ı eşleştir.|{win}=ödül;{beat}=rakip;{earn}=para;{gain}=deneyim||Dört kazanç
-sec|Güneş çıkınca imparatora ne oldu?|Önce eğildi, sonra bir tepeye döndü.|Daha da büyüdü.;Biri onu yıktı.;Gölgeye taşındı.|{By three he was a hill.}
+sec|Güneş çıkınca imparatora ne oldu?|Önce eğildi, sonra bir tepeye döndü.|Eskisinden daha da büyüdü.;Biri onu yıktı.;Gölgeye taşındı.|{By three he was a hill.}
 sirala|“Onu uyandırmamak için sessizce yürüdük.”|{We walked quietly so as not to wake it.}|{for}|{so as not to}
 dinle|{She earns more than her boss.}|Patronundan çok kazanıyor.|Patronunu daha çok seviyor.;Patronundan önce geliyor.;Patronuna para veriyor.|{earn}
 sec|{You will ___ experience in this job.}|{gain}|{win};{beat};{pass}|deneyim

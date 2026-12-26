@@ -92,7 +92,7 @@ orn: მე შენ გენდობი. = Sana güveniyorum.
 orn: ეს სახლი იყიდება. = Bu ev satılık.
 orn: მშვიდად ილაპარაკე. = Sakin konuş.
 [dene]
-sec|Kadın aynada ne görür?|“sakin yüz” maskesini kendi yüzünde|satıcıyı;başka bir müşteriyi;fiyatı|{ესეც მშვიდია}
+sec|Kadın aynada ne görür?|“sakin yüz” maskesini kendi yüzünde|satıcıyı;arkasında bekleyen başka bir müşteriyi;fiyatı|{ესეც მშვიდია}
 sec|“Vicdansız” hangisidir?|{უსინდისო}|{სინდისიერი};{უნიღბო};{უნდობელი ხმა}|{უ-…-ო}
 [test]
 esle|Sözcüğü anlamıyla eşleştir.|{სანდო}=güvenilir;{საეჭვო}=kuşkulu;{ეჭვიანი}=kıskanç;{მიამიტი}=saf||Güven ve kuşku
@@ -125,7 +125,7 @@ orn: გავცივდი, ხმა არ მაქვს. = Üşüttüm, 
 orn: ძაღლი არასოდეს მყოლია. = Hiç köpeğim olmadı.
 orn: სახელი და გვარი აქ დაწერეთ. = Adınızı ve soyadınızı buraya yazın.
 [dene]
-sec|Ninenin sorusu neden kusursuzdur?|Doğru yanıtı, kedinin olmadığını bilmektir.|Çok uzundur.;Banka sorusudur.;Yanıtı herkes bilir.|tuzak soru
+sec|Ninenin sorusu neden kusursuzdur?|Doğru yanıtı, kedinin olmadığını bilmektir.|Çok uzundur.;Bankanın müşteriye sorduğu resmî sorudur.;Yanıtı herkes bilir.|tuzak soru
 sec|“Hiç köpeğim olmadı.”|{ძაღლი არასოდეს მყოლია.}|{ძაღლი არასოდეს მქონია.};{ძაღლს არასოდეს ვიყავი.};{ძაღლი არასოდეს მინდოდა.}|canlı: {ყოლა}
 [test]
 esle|Sözü işaretiyle eşleştir.|{სასწრაფოა}=acele;{არავის უთხრათ}=gizlilik;{კოდი მითხარით}=kod;{თვითონ დავრეკავ}=güvenli yanıt||Telefon
@@ -160,7 +160,7 @@ sec|İkinci yılda değişen nedir?|etiketteki dürüstlük|şişelerin rengi;su
 sec|“Köprüye kadar”|{ხიდამდე}|{ხიდში};{ხიდიდან};{ხიდთან}|{-ამდე}
 [test]
 sirala|“Okula kadar yürüyorum.”|{სკოლამდე ფეხით მივდივარ.}|{სკოლიდან}|{-მდე}
-sec|Ninenin “her şeyi hatırladım” sözü nedir?|satıcıya küçük bir armağan|hekim raporu;yakınma;alay|sıcak şaka
+sec|Ninenin “her şeyi hatırladım” sözü nedir?|satıcıya küçük bir armağan|hekim raporu;satıcıdan bir yakınma;alay|sıcak şaka
 esle|Sözü gerçeğiyle eşleştir.|{არავის დაუჩივლია}=satıcı kaçmıştı;{ექიმებს ცუდი არ უთქვამთ}=hekimler görmemişti;{სახელი არ დამვიწყებია}=kimse unutmaz;{წყალი. სუფთა.}=gerçekten su||Etiket denetimi
 
 @ 6
@@ -227,14 +227,14 @@ orn: გირჩევთ, ადრე მოხვიდეთ. = Erken gelme
 orn: კიბე ჭრიალებს. = Merdiven gıcırdıyor.
 anlat: Şimdi sen konuş: Eski bir eşyanı bir dakikada sat. Dört cümleyi kullan; {საუკეთესო, მხოლოდ დღეს, ყველამ იცის} yasak. Dinleyenler iki soru sorsun; “Bu yanıt değil” deme hakları var.
 [dene]
-sec|Lado sandalyenin kusurunu neye çevirdi?|yalnız yaşayana bir yoldaşlığa|indirime;müziğe;şakaya|{ვინც მარტო ცხოვრობს}
+sec|Lado sandalyenin kusurunu neye çevirdi?|yalnız yaşayana bir yoldaşlığa|yüzde yirmilik bir indirime;müziğe;şakaya|{ვინც მარტო ცხოვრობს}
 sec|“Meyve satın alıyorum.”|{ხილს ვყიდულობ.}|{ხილს ვყიდი.};{ხილი იყიდება.};{ხილს ვიყიდი გუშინ.}|{ვყიდულობ}
-dinle|{გირჩევთ, ადრე მოხვიდეთ.}|Erken gelmenizi öneririm.|Geç gelmişsiniz.;Erken gelmeyin.;Erkenden çıktım.|{გირჩევთ}
+dinle|{გირჩევთ, ადრე მოხვიდეთ.}|Erken gelmenizi öneririm.|Geç gelmişsiniz.;Erken gelmeyin.;Bugün işten erken çıktım.|{გირჩევთ}
 sirala|“Merdiven gece gıcırdıyor.”|{კიბე ღამით ჭრიალებს.}|{ხვრინავს}|{ჭრიალებს}
 yaz|“Kusur, eksik” sözcüğünü Gürcüce yaz.|{ნაკლი}||{აკლია}: eksik
 [test]
 esle|Adımı kalıbıyla eşleştir.|nesne={ეს სკამი არის};kusur={ნაკლი ის არის};karşılık={სამაგიეროდ};uygun kişi={იყიდის ის, ვინც}||Dürüst satış
-sec|Elza Hanım kitabını almamanızı neden önerir?|“Hayır” demeyi bildiğinizi göstermiş olursunuz.|Kitap kötüdür.;Son bir tane kalmıştır.;Fiyatı yüksektir.|kitabın adı
+sec|Elza Hanım kitabını almamanızı neden önerir?|“Hayır” demeyi bildiğinizi göstermiş olursunuz.|Kitap kötüdür.;Raflarda yalnız bir tane kaldığını öğrenirsiniz.;Fiyatı yüksektir.|kitabın adı
 sirala|“Pazarda meyve satın alıyorum.”|{ბაზარში ხილს ვყიდულობ.}|{ვყიდი}|satın almak
 yaz|“Yağmurluk” sözcüğünü Gürcüce yaz.|{საწვიმარი}||{წვიმა}: yağmur
 dinle|{სამაგიეროდ, ჯიბე ღრმაა.}|Buna karşılık cebi derin.|Üstelik cebi yırtık.;Ne yazık ki cebi yok.;Bu yüzden cebi boş.|{სამაგიეროდ}
@@ -282,7 +282,7 @@ esle|“İnanmak”ı eşleştir.|söze inanmak={მჯერა};değere inanma
 sec|{სახელო} ile {სახელი} farkı nedir?|giysi kolu – ad|el – ayak;ad – soyadı;kazak – kol|bir harf
 sirala|“Hiç bu kadar sıcak kazağım olmadı.”|{ასეთი თბილი სვიტერი არასოდეს მქონია.}|{მყოლია}|eşya: {მქონია}
 dinle|{ტყუილს ვერ ამბობდა.}|Yalan söyleyemezdi.|Yalana inanmazdı.;Hiç konuşmazdı.;Yalanı severdi.|{ტყუილი}
-sec|Kısa cevap “beğenmedim” yerine Gio ne yaptı?|Gerçeğin işe yarayan yanını söyledi.|Konuyu değiştirdi.;Kazağı sakladı.;Annesine sordu.|{სამაგიეროდ} mantığı
+sec|Kısa cevap “beğenmedim” yerine Gio ne yaptı?|Gerçeğin işe yarayan yanını söyledi.|Konuyu değiştirdi.;Kazağı sakladı.;Ne diyeceğini gizlice annesine sordu.|{სამაგიეროდ} mantığı
 yaz|“İlkbahar” sözcüğünü Gürcüce yaz.|{გაზაფხული}||{ზაფხული}: yaz
 sec|{სიკეთ___ მწამს.}|{ის}|{ე};{ეს};{ით}|{-ის მწამს}
 sec|Doğrucu Satıcı ile Gio arasındaki fark nedir?|niyet|yaş;dil;hava|biri kandırır, biri korur

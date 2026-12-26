@@ -124,7 +124,7 @@ orn: აფთიაქი სად არის? = Eczane nerede?
 orn: თავი მტკივა. = Başım ağrıyor.
 orn: თქვენი სახელი არ მახსოვს. = Adınızı anımsamıyorum.
 [dene]
-sec|Nodarʼı kendi savına karşı tanık yapan nedir?|dünkü telefon konuşması|sözlüğün kapağı;başkanın oyu;bir mektup|{დამიგუგლე}
+sec|Nodarʼı kendi savına karşı tanık yapan nedir?|dünkü telefon konuşması|sözlüğün eski kapağı;başkanın oyu;bir mektup|{დამიგუგლე}
 sec|{დამიგუგლე} içindeki {-მ-} ne der?|bana|sana;ona;bize|kime?
 [test]
 sirala|“Adınızı anımsamıyorum.”|{თქვენი სახელი არ მახსოვს.}|{ვახსოვარ}|{მახსოვს}
@@ -190,7 +190,7 @@ orn: ბიბლიოთეკა ათ საათზე იხსნებ
 orn: ავტობუსი აქ არ ჩერდება. = Otobüs burada durmuyor.
 [dene]
 sec|1956 tarihli “senfoni” nedir?|bir destanın sözcük dizini|bir orkestra yapıtı;bir film;bir ders kitabı|{სიმფონია}
-sec|Okurlar neden geç kalkar?|Destanı okumaya dalarlar.|Kitap ağırdır.;Notalar zordur.;Kapı kilitlidir.|{შუაში ჩერდება}
+sec|Okurlar neden geç kalkar?|Destanı okumaya dalarlar.|Kitap ağırdır.;Nota okumak çok zordur.;Kapı kilitlidir.|{შუაში ჩერდება}
 [test]
 sirala|“Otobüs burada durmuyor.”|{ავტობუსი აქ არ ჩერდება.}|{დგას}|{ჩერდება}
 esle|Aracı çağıyla eşleştir.|{ბარათი}=elle;{სიმფონია}=basılı;{კორპუსი}=bilgisayarla;{მეხსიერება}=akılda||Sözcük saymak
@@ -229,7 +229,7 @@ sirala|“Kahve kokusunu severim.”|{ყავის სუნი მიყვ�
 dinle|{მაგარი ბალიში არ მინდა.}|Sert yastık istemiyorum.|Yumuşak yastık istiyorum.;Yastık nerede?;Bu yastık ıslak.|{მაგარი}
 [test]
 esle|Sözcüğü karşıtıyla eşleştir.|{რბილი}={მაგარი};{სველი}={მშრალი};{ძილი}={სიფხიზლე};{ბოლო}={პირველი}||Karşıtlar
-sec|Üçüncü denemenin gücü nereden gelir?|Kişisel ve somut bir tanıklıktan|Uzunluğundan;Zor sözcüklerden;Sayılardan|{ბებიის სუნი}
+sec|Üçüncü denemenin gücü nereden gelir?|Kişisel ve somut bir tanıklıktan|Uzunluğundan;Seçilen zor sözcüklerden;Sayılardan|{ბებიის სუნი}
 sirala|“Editör yanına bir soru yazdı.”|{რედაქტორმა ერთი კითხვა მიაწერა.}|{რედაქტორი}|yapan: {-მა}
 yaz|“Koku” sözcüğünü Gürcüce yaz.|{სუნი}||dört harf
 sec|{ძილის დროს} ne demektir?|uyku sırasında|uykudan önce;uykusuz;uyanınca|{დროს}
@@ -277,8 +277,8 @@ dinle|{ბაბუა, ეს შეცდომაა.}|Dede, bu yanlış.|Ded
 esle|“Bulmak”ı eşleştir.|anahtarı={იპოვა};adayı={აღმოაჩინა};çözümü={მიაგნო};ilginç={მეჩვენება}||Dört buluş
 sec|Kız kardeşin omzundaki etikette ne yazar?|{ჩემი}|{შეცდომა};{ზღვა};{მაგიდა}|benim
 sirala|“Bu adayı kim keşfetti?”|{ვინ აღმოაჩინა ეს კუნძული?}|{იპოვა}|keşif
-dinle|{წიგნი საინტერესოდ მეჩვენება.}|Kitabı ilginç buluyorum.|Kitabı buldum.;Kitap sıkıcı.;Kitabı arıyorum.|{მეჩვენება}
-sec|“Artık yanlış bulmadık” cümlesi en iyi nasıl okunur?|Dedenin düzenini benimsediler.|Dede iyileşti.;Etiketler söküldü.;Ev satıldı.|{შეცდომა აღარ}
+dinle|{წიგნი საინტერესოდ მეჩვენება.}|Kitabı ilginç buluyorum.|Kitabı buldum.;Kitap sıkıcı.;Kitabı her yerde arıyorum.|{მეჩვენება}
+sec|“Artık yanlış bulmadık” cümlesi en iyi nasıl okunur?|Dedenin düzenini benimsediler.|Dede iyileşti.;Etiketlerin hepsi söküldü.;Ev satıldı.|{შეცდომა აღარ}
 yaz|“Ada” sözcüğünü Gürcüce yaz.|{კუნძული}||{კუნ-ძული}
 sec|Radyodaki {ჩუმად} etiketi ne ister?|sessizlik|müzik;ışık;su|sus
 sec|{მშვიდად} ne demektir?|sakince|hızla;kızgınca;yüksek sesle|nasıl?
@@ -288,4 +288,4 @@ sec|{კითხვას ___.} (soruyorum)|{ვსვამ}|{ვაკეთ�
 esle|Sözcüğü anlamıyla eşleştir.|{წინდა}=çorap;{თოვლი}=kar;{ასანთი}=kibrit;{ბალიში}=yastık||Yeni sözler
 sirala|“Bana adresinizi söyleyin.”|{თქვენი მისამართი მითხარით.}|{აფთიაქი}|{მისამართი}
 dinle|{თავი მტკივა.}|Başım ağrıyor.|Başım büyük.;Başını salladı.;Baş ağrısı geçti.|{მტკივა}
-sec|1956ʼda basılan “senfoni” hangi yapıtın sözcük dizinidir?|“Kaplan Postlu Şövalye”nin|“Suliko”nun;“Mavi Dağlar”ın;“Kvarkvare”nin|Rustaveli
+sec|1956ʼda basılan “senfoni” hangi yapıtın sözcük dizinidir?|“Kaplan Postlu Şövalye”nin|“Suliko”nun;“Mavi Dağlar” romanının;“Kvarkvare”nin|Rustaveli

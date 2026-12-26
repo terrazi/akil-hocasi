@@ -60,7 +60,7 @@ sec|Parçada “kılıcın” yerini ne alır?|{ჩანთა}|{პომი�
 [test]
 esle|Adı değişmez sıfatıyla eşleştir.|{გმირი}={უშიშარი};{დევი}={ცხრათავიანი};{ცხენი}={ქარივით სწრაფი};{ზღვა}={უძირო}||Destan sıfatları
 sirala|“Yolda ekmek al lütfen.”|{გზად პური იყიდე, თუ შეიძლება.}|{პურს}|{გზად}
-sec|{ფასი შეირყა} neden komiktir?|Yer sarsılması için söylenen söz fiyata söylenir.|Fiyat yanlış okunur.;Satıcı düşer.;Nine şaka anlatır.|büyük giysi, küçük iş
+sec|{ფასი შეირყა} neden komiktir?|Yer sarsılması için söylenen söz fiyata söylenir.|Etiketteki rakam yanlış okunur, kimse fark etmez.;Satıcı düşer.;Nine şaka anlatır.|büyük giysi, küçük iş
 
 @ 3
 tablo: Zafer ile merhaba|Sözcük;Türkçe|{გამარჯვება};zafer|{გამარჯობა};merhaba|{გაგიმარჯოს};sana da zafer olsun (yanıt)|{გაიმარჯვა};zafer kazandı
@@ -121,8 +121,8 @@ orn: დილაობით ვსეირნობ ხოლმე. = Sabahl
 orn: ჩანთა მსუბუქია, მე წავიღებ. = Çanta hafif, ben taşırım.
 orn: წინა გაჩერებაზე ჩავიდა. = Bir önceki durakta indi.
 [dene]
-sec|{ხოლმე} ne bildirir?|yinelenen, alışılmış iş|gelecek;engel;buyruk|olur öyle
-sec|Lado çocuğa neden kendi yerini verir?|Çocuğun anlatacak gerçek bir kapısı vardır.|Lado yorulmuştur.;Çocuk Ladoʼyu düzeltir.;Festival bitmiştir.|tanık
+sec|{ხოლმე} ne bildirir?|yinelenen, alışılmış iş|gelecek;bir işe engel olmayı;buyruk|olur öyle
+sec|Lado çocuğa neden kendi yerini verir?|Çocuğun anlatacak gerçek bir kapısı vardır.|Lado yorulmuştur.;Çocuk Ladoʼnun her cümlesini düzeltir.;Festival bitmiştir.|tanık
 [test]
 sirala|“Sabahları hep yürürüm.”|{დილაობით ვსეირნობ ხოლმე.}|{ერთხელ}|{ხოლმე}
 esle|Söyleyişi etkisiyle eşleştir.|{სწრაფად}=soluk kesen yol;{ნელა}=veda;{ჩუმად}=sır;{ხმამაღლა}=çağrı||Vitesler
@@ -152,7 +152,7 @@ orn: სახურავიდან წყალი წვეთავს. = 
 orn: მამამ სკამი შეაკეთა. = Babam sandalyeyi onardı.
 orn: ცოცხი კართან დგას. = Süpürge kapının yanında duruyor.
 [dene]
-sec|{ხმალი შვილმა წაიღო} sözü neyi sezdirir?|Evi annenin silahsız koruduğunu|Kılıcın kırıldığını;Oğlun döndüğünü;Annenin korktuğunu|görünmeyen yiğitlik
+sec|{ხმალი შვილმა წაიღო} sözü neyi sezdirir?|Evi annenin silahsız koruduğunu|Kılıcın kırıldığını;Oğlun savaştan sağ döndüğünü;Annenin korktuğunu|görünmeyen yiğitlik
 sec|{სანამ გმირ___ ეძინა}|{ს}|{ი};{მა};{ით}|uyuyan
 [test]
 sirala|“Babam eski sandalyeyi onardı.”|{მამამ ძველი სკამი შეაკეთა.}|{სკამს}|yapan {-მ}
@@ -223,7 +223,7 @@ orn: მეოთხე სართულზე ვცხოვრობთ. = 
 orn: გუშინ მეგობარმა დამირეკა. = Dün bir arkadaşım beni aradı.
 anlat: Konuşma görevi: Bugününü üçüncü kişiyle, üç dakikada, Gürcüce anlat ve kaydet. Kalıp sözle başla, iki sınavı abart, üçüncüde sesini yavaşlat ve tek bir yalın gerçek söyle. Dinlerken nerede susmuş olduğuna bak.
 [dene]
-sec|Üçüncü sınav neden farklıdır?|Abartı kalkar, yalın gerçek gelir.|Daha uzundur.;Kahraman yenilir.;Banka kapanır.|{იცრუა}
+sec|Üçüncü sınav neden farklıdır?|Abartı kalkar, yalın gerçek gelir.|Daha uzundur.;Kahraman ilk kez yenilir.;Banka kapanır.|{იცრუა}
 sec|“Asansör bozuk.”|{ლიფტი გაფუჭებულია.}|{ლიფტს გაფუჭდა.};{ლიფტი აფუჭებს.};{ლიფტმა გაფუჭდა.}|durum
 yaz|“Kat” (yapıda) sözcüğünü Gürcüce yaz.|{სართული}||{სართ-ული}
 sirala|“Dördüncü katta oturuyoruz.”|{მეოთხე სართულზე ვცხოვრობთ.}|{სართული}|{-ზე}
@@ -233,8 +233,8 @@ esle|Günlüğü destanla eşleştir.|{ავდექი}={ადგა};{რ�
 sec|{მეგობარ___ დამირეკა.}|{მა}|{ი};{ს};{ის}|telefon eden
 sirala|“Dün annem beni aradı.”|{გუშინ დედამ დამირეკა.}|{დედა}|{დედამ}
 yaz|“Asansör” sözcüğünü Gürcüce yaz.|{ლიფტი}||{ლიფტ-ი}
-sec|Anlatıcı neden “ben” yerine “o” der?|Kendine uzaktan bakmak ve destan tonu kurmak için|Adını unuttuğu için;Başkasını anlattığı için;Tina istemediği için|üçüncü kişi
-dinle|{სამჯერ სხვა სარკმელთან გაგზავნეს.}|Üç kez başka gişeye gönderdiler.|Üç gişe birden açıktı.;Gişede üç kişi vardı.;Üçüncü gişe kapalıydı.|{სარკმელი}
+sec|Anlatıcı neden “ben” yerine “o” der?|Kendine uzaktan bakmak ve destan tonu kurmak için|Adını unuttuğu için;Komşusu olan başka birini anlattığı için;Tina istemediği için|üçüncü kişi
+dinle|{სამჯერ სხვა სარკმელთან გაგზავნეს.}|Üç kez başka gişeye gönderdiler.|Üç gişe birden açıktı.;Gişede üç kişi vardı.;Üçüncü gişe öğleye kadar kapalıydı.|{სარკმელი}
 sec|Dört duraktan hangisi “kırılma”dır?|{სიჩუმე}|{წასვლა};{განსაცდელი};{დაბრუნება}|sessizlik
 sec|{იცრუა} ne demektir?|yalan söyledi|doğru söyledi;sustu;güldü|{ტყუილი}
 
@@ -269,7 +269,7 @@ soz: მოიპარეს = çaldılar
 anlat: Üçleme yine iş başında: elma, eldiven, bir çocuğun eli. Boş el önce eksiktir, sonra kap olur, en sonda ele dönüşür. Kılıç müzeye, el meydana kalır.
 anlat: Yazma görevi: Bir heykelden bir parça eksilsin. Kent halkının boşluğu üç adımda nasıl doldurduğunu on iki Gürcüce cümlede anlat; son kararı bir yetkili versin ve gerekçesi tek cümle olsun.
 [dene]
-sec|Belediye başkanı neden kılıcı yerine takmaz?|Boş el insanlar için daha değerli olmuştur.|Kılıç kırıktır.;Para bulunamamıştır.;Heykel satılmıştır.|{ხელი სჭირდება}
+sec|Belediye başkanı neden kılıcı yerine takmaz?|Boş el insanlar için daha değerli olmuştur.|Kılıç kırıktır.;Yeni kılıç için gereken para bulunamamıştır.;Heykel satılmıştır.|{ხელი სჭირდება}
 sec|“Takımımız maçı kazandı.”|{ჩვენმა გუნდმა თამაში მოიგო.}|{ჩვენმა გუნდმა თამაში იშოვა.};{ჩვენმა გუნდმა თამაში დაიმსახურა.};{ჩვენი გუნდი თამაშს შოულობს.}|oyun
 sirala|“Halkın güvenini kazandı.”|{მან ხალხის ნდობა დაიმსახურა.}|{მოიგო}|hak etmek
 yaz|“Meydan” sözcüğünü Gürcüce yaz.|{მოედანი}||{მოედან-ი}

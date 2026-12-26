@@ -24,7 +24,7 @@ orn: We've run out of sugar. = Şekerimiz bitti.
 orn: Please forgive me. = Lütfen beni affet.
 orn: Take a deep breath. = Derin bir soluk al.
 [dene]
-sec|{not unkind} ne kadar kibardır?|tam kibar değil, kaba da değil|çok kibar;çok kaba;hiçbiri değil, soğuk|yarım adım
+sec|{not unkind} ne kadar kibardır?|tam kibar değil, kaba da değil|çok kibar;çok kaba, neredeyse kırıcı;hiçbiri değil, soğuk|yarım adım
 sec|“Şekerimiz bitti.”|{We've run out of sugar.}|{We've run out from sugar.};{Sugar ran us out.};{We're finished sugar.}|{run out of}
 [test]
 esle|Sözü uzaklığıyla eşleştir.|{kind}=sıcak;{not unkind}=ölçülü;{unkind}=soğuk;{cruel}=acımasız||Ölçü
@@ -54,7 +54,7 @@ orn: Are you implying that I'm wrong? = Yanıldığımı mı ima ediyorsun?
 orn: Who was the first to arrive? = İlk kim geldi?
 orn: Tie your shoes. = Ayakkabılarını bağla.
 [dene]
-sec|Anne babanın “oyunu” aslında nedir?|Unutulan bir yıldönümünün suskunluğu|Bir kart oyunu;Çorba yarışması;Saklambaç|{Nine years}
+sec|Anne babanın “oyunu” aslında nedir?|Unutulan bir yıldönümünün suskunluğu|Bir kart oyunu;Komşularla yapılan bir çorba yarışması;Saklambaç|{Nine years}
 sec|Sözüyle sezdiren kişi ne yapar?|{He implies.}|{He infers.};{He invents.};{He insists on it.}|konuşan
 [test]
 sirala|“İlk kim geldi?”|{Who was the first to arrive?}|{arrived}|{the first to}
@@ -92,7 +92,7 @@ sec|{subtle} sözcüğünde okunmayan harf|b|t;s;l|satl
 [test]
 esle|Sözcüğü anlamıyla eşleştir.|{reticent}=az konuşan;{tactful}=ince, düşünceli;{evasive}=kaçamak;{candid}=açık sözlü||Suskunluklar
 sirala|“Bana bir atkı ördü.”|{She knitted a scarf for me.}|{to}|{knit for}
-dinle|{To be honest, I don't like it.}|Dürüst olmak gerekirse, hoşuma gitmedi.|Dürüst insanları severim.;Onu gerçekten beğendim.;Bana yalan söyleme.|{to be honest}
+dinle|{To be honest, I don't like it.}|Dürüst olmak gerekirse, hoşuma gitmedi.|Dürüst insanları severim.;Onu gerçekten çok beğendim, sağ ol.;Bana yalan söyleme.|{to be honest}
 
 @ 4
 tablo: Three clues between the lines|Clue;Example|fazla söz;{perfectly}|alışılmadık biçim;{I shall}|eksik bilgi;{no plans for Sunday}
@@ -119,7 +119,7 @@ orn: I'd rather walk. = Yürümeyi yeğlerim.
 orn: Tea or coffee? It's up to you. = Çay mı, kahve mi? Sana kalmış.
 orn: She told me not to wait. = Bana beklememi söyledi.
 [dene]
-sec|Üç kişilik sofra neyi gösterir?|Annenin iletisinin anlaşılacağını umduğunu|Başka konuk beklediğini;Yanlış saydığını;Yemeğin çok olduğunu|{three places}
+sec|Üç kişilik sofra neyi gösterir?|Annenin iletisinin anlaşılacağını umduğunu|O akşam eve başka bir konuk beklediğini;Yanlış saydığını;Yemeğin çok olduğunu|{three places}
 sec|{I'd rather ___ at home.}|{stay}|{to stay};{staying};{stayed at}|yalın
 [test]
 sirala|“Bana beklememi söyledi.”|{She told me not to wait.}|{don't}|{not to}
@@ -150,7 +150,7 @@ orn: I was told to wait here. = Bana burada beklemem söylendi.
 orn: The cups are in the cupboard. = Fincanlar dolapta.
 orn: Who lives in the next house? = Yandaki evde kim oturuyor?
 [dene]
-sec|Annenin yanıtı neydi?|Mutfaktan gelen şarkı ve aynı ev|Bir mektup;Bir telefon;Yeni bir limon|{somebody was singing}
+sec|Annenin yanıtı neydi?|Mutfaktan gelen şarkı ve aynı ev|Masaya bırakılan kısa bir mektup;Bir telefon;Yeni bir limon|{somebody was singing}
 sec|{I was ___ that the shop was shut.}|{told}|{said};{spoken};{talked}|edilgen
 [test]
 sirala|“Bana burada beklemem söylendi.”|{I was told to wait here.}|{said}|{was told to}
@@ -183,7 +183,7 @@ orn: My wrist hurts. = Bileğim ağrıyor.
 orn: At two o'clock precisely, the bell rang. = Tam saat ikide zil çaldı.
 [dene]
 sec|James romanlarını neden yazdırmaya başladı?|Bileği ağrıyordu.|Yazı bilmiyordu.;Gözleri görmüyordu.;Yayıncısı istedi.|1897
-sec|Daktilocunun okuduğu cümle neden iyidir?|Kadının varlığını tek başına söyler.|Çok uzundur.;Yanlıştır.;Mutluluğu anlatır.|{she was}
+sec|Daktilocunun okuduğu cümle neden iyidir?|Kadının varlığını tek başına söyler.|Çok uzundur.;Yanlıştır.;Kadının mutluluğunu anlatır.|{she was}
 [test]
 sirala|“Mektubu oğluna yazdırdı.”|{He dictated the letter to his son.}|{for}|{dictate to}
 esle|Yazarı penceresiyle eşleştir.|{Austen}=dışarıda, gülümseyen;{James}=tek zihnin içinde;{Woolf}=zihinden zihne;{Bosanquet}=daktilonun başında||Pencereler
@@ -219,7 +219,7 @@ orn: The baby kept us awake. = Bebek bizi uyutmadı.
 anlat: Konuşma görevi: Bir isteğini (bulaşık, ödünç kitap, açık pencere) dört basamakta İngilizce söyle ve kaydet: ima, soru, rica, uyarı. Sesin her basamakta nasıl değişiyor? Sonra hangi basamağın hangi kişiyle uygun olduğunu bir cümleyle açıkla.
 [dene]
 sec|Merdivenin en alt basamağı nedir?|{a hint}|{a request};{a warning};{a question}|ima
-sec|{I know all the words now.} neyi sezdirir?|Müziği bütün gece dinlemek zorunda kaldığını|Şarkıyı çok sevdiğini;Ders çalıştığını;Şarkıcı olduğunu|ima
+sec|{I know all the words now.} neyi sezdirir?|Müziği bütün gece dinlemek zorunda kaldığını|Şarkıyı çok sevdiğini;Bütün gece mutfakta ders çalıştığını;Şarkıcı olduğunu|ima
 yaz|“İma, ipucu” sözcüğünü İngilizce yaz.|{hint}||{h-int}
 sirala|“Radyonun sesini kısar mısın?”|{Could you turn the radio down?}|{off}|{turn down}
 dinle|{The baby kept us awake.}|Bebek bizi uyutmadı.|Bebek uyuyakaldı.;Bebeği uyandırdık.;Bebek hâlâ uyuyor.|{keep awake}
@@ -228,9 +228,9 @@ esle|Basamağı örneğiyle eşleştir.|{a hint}={All of it. Until two.};{a ques
 sec|{I was wondering if you ___ free on Monday.}|{were}|{are you};{be};{being}|düz sıra
 sirala|“Bana yardım edebilir misin acaba?”|{I was wondering if you could help me.}|{can}|{I was wondering if}
 yaz|“Uyarı” sözcüğünü İngilizce yaz.|{warning}||{warn-ing}
-sec|{turn down} hangi iki anlama gelir?|sesini kısmak ve geri çevirmek|açmak ve kapatmak;düşmek ve kalkmak;dönmek ve durmak|bağlam
+sec|{turn down} hangi iki anlama gelir?|sesini kısmak ve geri çevirmek|açmak ve kapatmak;düşmek ve kalkmak;geri dönmek ve yolda durmak|bağlam
 dinle|{I don't suppose you have a pen.}|Kalemin yoktur herhâlde.|Kalemin nerede?;Kalemini sevmiyorum.;Bir kalem almalısın.|{I don't suppose}
-sec|Rhona suçlamadan nasıl kaçınır?|Son sözünü şakaya çevirir.|Kapıyı çarpar.;Mektup yazar.;Susup gider.|{a new song}
+sec|Rhona suçlamadan nasıl kaçınır?|Son sözünü şakaya çevirir.|Kapıyı hızla çarpar.;Mektup yazar.;Susup gider.|{a new song}
 sec|{This can't go on.}|Bu böyle süremez.|Bu açılmıyor.;Bu gitmez, küçük.;Buraya gelme.|uyarı
 
 @ 8|Çeviri|Ünite atölyesi
@@ -271,7 +271,7 @@ yaz|“Perde” sözcüğünü İngilizce yaz.|{curtain}||{cur-tain}
 dinle|{One vote can make a difference.}|Tek bir oy fark yaratabilir.|Bir oy farkla kazandık.;Oylar birbirinden farklı.;Oy vermek fark etmez.|{make a difference}
 [test]
 esle|“Fark etmek”i eşleştir.|gözle yakalamak={notice};sonucu değiştirmek={make a difference};ayırt etmek={tell the difference};“fark etmez”={I don't mind}||Dört fark
-sec|Bayan Lund perdeleri neden çekmedi?|Bay Beckʼin gelmesini istedi.|Hastaydı.;Unuttu.;Perdeler bozuktu.|{I've been watching you}
+sec|Bayan Lund perdeleri neden çekmedi?|Bay Beckʼin gelmesini istedi.|Hastaydı.;Unuttu.;Perdeler o gün bozuktu.|{I've been watching you}
 sirala|“Kapıyı hemen açtı.”|{She opened the door at once.}|{once a}|{at once}
 dinle|{Draw the curtains, please.}|Perdeleri çek lütfen.|Perdeyi çiz lütfen.;Pencereyi aç lütfen.;Perdeleri yıka lütfen.|{draw}
 sec|{He put it on, took it off, put it on.} neyi gösterir?|kararsızlığı|havanın soğukluğunu;paltonun küçüklüğünü;acelesini|eylem = duygu
@@ -283,5 +283,5 @@ sec|Öyküde kim kime “ileti” gönderdi?|İkisi de birbirine|Yalnız Bay Bec
 sec|{She ___ me not to worry.}|{told}|{said};{spoke};{talked}|{tell} + kişi
 esle|Sözcüğü anlamıyla eşleştir.|{jumper}=kazak;{hammer}=çekiç;{cupboard}=dolap;{wrist}=bilek||Yeni sözler
 sirala|“Çay mı, kahve mi, sana kalmış.”|{Tea or coffee, it's up to you.}|{for}|{up to}
-dinle|{Stay a little longer, for my sake.}|Biraz daha kal, benim hatırım için.|Biraz uzakta dur lütfen.;Benimle birlikte gel.;Hatırladığın kadar kal.|{for my sake}
-sec|Jamesʼin çalışırken duymak istediği ses hangisiydi?|daktilonun tıkırtısı|saatin çanı;denizin sesi;bir piyano|{Remington}
+dinle|{Stay a little longer, for my sake.}|Biraz daha kal, benim hatırım için.|Biraz uzakta dur lütfen.;Benimle birlikte eve kadar gel.;Hatırladığın kadar kal.|{for my sake}
+sec|Jamesʼin çalışırken duymak istediği ses hangisiydi?|daktilonun tıkırtısı|saatin çanı;denizin sesi;eski bir piyano|{Remington}

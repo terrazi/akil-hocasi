@@ -122,7 +122,7 @@ orn: ძაღლი კატას მისდევს. = Köpek kediyi kova
 orn: ხის ჩრდილში დავსხედით. = Ağacın gölgesine oturduk.
 [dene]
 sec|Oğlan karda neyi okur?|kurdun oturduğunu|kuzunun öldüğünü;adamın düştüğünü;avcının geldiğini|{დამჯდარა}
-sec|{საიდან იცით?} neyi arar?|bilginin kaynağını|adresi;saati;suçluyu|nereden?
+sec|{საიდან იცით?} neyi arar?|bilginin kaynağını|konuşanın adresini;saati;suçluyu|nereden?
 [test]
 sirala|“Köpek kediyi kovalıyor.”|{ძაღლი კატას მისდევს.}|{კატა}|kovalanan {-ს}
 esle|Görüleni çıkarılanla eşleştir.|{ფანარი}={კაცი};{შეშა}={სიკეთე};{ჩრდილი}={მგელი};{კვალი}={გზა}||Görgü ve çıkarım
@@ -158,7 +158,7 @@ sec|{ის მე ___.} (yardım edecek)|{დამეხმარება}|{�
 [test]
 sirala|“Lütfen burayı imzalayın.”|{გთხოვთ, აქ ხელი მოაწერეთ.}|{ხელს}|buyrukta nesne yalın
 esle|Kişiyi sakladığıyla eşleştir.|{მეფუნდუკე}=para;{მრეცხავი}=soru;{მღვდელი}=suskunluk;{მწერალი}=korku||Gizlenenler
-sec|Kâtip sayfayı kimin için ekletir?|yarının kâtipleri için|hancı için;yargıç için;para için|{ვინც ხვალ ჩაწერს}
+sec|Kâtip sayfayı kimin için ekletir?|yarının kâtipleri için|handa kalan yolcu için;yargıç için;para için|{ვინც ხვალ ჩაწერს}
 
 @ 6
 tablo: Aynı adam, üç kâğıt|Kaynak;Dediği|{პოლიციის ქაღალდი};aranan suçlu|{ხალხური ლექსი};yoksulun dostu|{რომანი};ikisinin arasında bir insan
@@ -219,7 +219,7 @@ orn: ყოველდღე ველოსიპედით დავდი�
 anlat: Yazma görevi: Bulunan bir eşya için (eldiven, defter, tek küpe) dört kısa Gürcüce tutanak yaz: bir görevli, önyargılı biri, dikkatli biri ve sahibi. Her tutanak en çok üç cümle olsun. Önyargılı kişinin eklerine ({-ო}, {ამბობენ}), dikkatli kişinin sıfatlarına özen göster.
 [dene]
 sec|Hangi tutanak yalnız yargı içerir?|komşununki|polisinki;bahçıvanınki;çocuğunki|gençler üzerine
-sec|Bahçıvan neden hırsızlıktan kuşku duyar?|Bisiklet özenle yaslanmıştır.|Bisiklet eskidir.;Rengi mavidir.;Polis öyle demiştir.|{ფრთხილად}
+sec|Bahçıvan neden hırsızlıktan kuşku duyar?|Bisiklet özenle yaslanmıştır.|Bisiklet çalınmayacak kadar eskidir.;Rengi mavidir.;Polis öyle demiştir.|{ფრთხილად}
 yaz|“Bisiklet” sözcüğünü Gürcüce yaz.|{ველოსიპედი}||{ველო-სიპედი}
 sirala|“Anahtarı nereye sakladın?”|{გასაღები სად დამალე?}|{გასაღებს}|geçmişte nesne yalın
 dinle|{ფრთხილად, კიბე სველია!}|Dikkat, merdiven ıslak!|Merdiveni yıkadım!;Merdivenden çabuk in!;Merdiven kuru.|{ფრთხილად}
@@ -230,7 +230,7 @@ sirala|“Her gün bisikletle gidip geliyorum.”|{ყოველდღე ვ�
 yaz|“Bahçıvan” sözcüğünü Gürcüce yaz.|{მებაღე}||{ბაღი}: bahçe
 sec|“Sahibi bilinmiyor” hangi yazanın dilidir?|polisin|annenin;komşunun;çocuğun|{უცნობია}
 dinle|{დედამ სიურპრიზი დამალა.}|Annem sürprizi sakladı.|Anneme sürpriz yaptık.;Annem sürprizi buldu.;Annemi şaşırttım.|{დამალა}
-sec|İyi bir tutanak okura ne verir?|kendi yargısını kuracak görgü|yazarın öfkesini;uzun bir övgü;yalnız sonuç|gözlem
+sec|İyi bir tutanak okura ne verir?|kendi yargısını kuracak görgü|yazarın öfkesini;yazan için uzun bir övgü;yalnız sonuç|gözlem
 sec|{მოპარული} ne demektir?|çalıntı|kayıp;yeni;boyalı|{ქურდი}
 
 @ 8|Çeviri|Ünite atölyesi

@@ -55,7 +55,7 @@ orn: ორჯერ დავრეკე. = İki kez aradım.
 orn: მაღაზია კუთხეშია. = Dükkân köşede.
 orn: ერთი კოვზი აკლია. = Bir kaşık eksik.
 [dene]
-sec|Nino harfi neden siler?|Yazanın yanlışını korur.|Duvarı temizler.;Öğretmene kızar.;Okuma bilmez.|{ყოველთვის ასე წერდა}
+sec|Nino harfi neden siler?|Yazanın yanlışını korur.|Duvarı temizler.;Öğretmene kızar.;Daha okuma yazma bilmez.|{ყოველთვის ასე წერდა}
 sec|“İki kez” nasıl denir?|{ორჯერ}|{ორი ჯერ};{მეორე};{ორივე}|{-ჯერ}
 [test]
 sirala|“Burada bir kaşık eksik.”|{აქ ერთი კოვზი აკლია.}|{კოვზს}|eksik olan yalın
@@ -88,12 +88,12 @@ orn: კარი დახურე, თუ შეიძლება. = Kapıy�
 orn: სასიამოვნოა თქვენი გაცნობა. = Tanıştığımıza memnun oldum.
 orn: საღამოს გრილა. = Akşamları serin olur.
 [dene]
-sec|Eka ilk cümlesinde aslında ne ister?|pencerenin kapanmasını|akşamı övmeyi;dışarı çıkmayı;su içmeyi|{ქვეტექსტი}
+sec|Eka ilk cümlesinde aslında ne ister?|pencerenin kapanmasını|akşamı övmeyi;hemen dışarı çıkmayı;su içmeyi|{ქვეტექსტი}
 sec|{მეგობრობა} ne demektir?|arkadaşlık|arkadaş;arkadaşça;arkadaşlar|{-ობა}
 [test]
 sirala|“Kapıyı kapat lütfen.”|{კარი დახურე, თუ შეიძლება.}|{გააღე}|{დახურვა}
 esle|Kişiyi kavramıyla eşleştir.|{ოსტატი}={ოსტატობა};{მეგობარი}={მეგობრობა};{მასპინძელი}={მასპინძლობა};{ბავშვი}={ბავშვობა}||{-ობა}
-dinle|{სასიამოვნოა თქვენი გაცნობა.}|Tanıştığımıza memnun oldum.|Sizi tanımıyorum.;Hoşça kalın.;Neredensiniz?|{გაცნობა}
+dinle|{სასიამოვნოა თქვენი გაცნობა.}|Tanıştığımıza memnun oldum.|Sizi daha önce hiç tanımıyordum.;Hoşça kalın.;Neredensiniz?|{გაცნობა}
 
 @ 4
 tablo: Dört yanıt, dört ölçüt|Kim?;Ölçüt|{ჯანერი};yabancı sayılmamak|{სელმა};düşte yanıt vermek|{დავითი};kötü şakayı anlamak|{მელექი};bulaşığı yıkamak
@@ -121,7 +121,7 @@ orn: სად დავდო პალტო? = Paltoyu nereye koyayım?
 orn: მე თვითონ გავაკეთებ. = Ben kendim yaparım.
 orn: წიგნები თაროზეა. = Kitaplar rafta.
 [dene]
-sec|Melekʼin evden biri olduğunu ne kanıtlar?|şekerin yerini bilmesi|soru sorması;geç kalması;bardak kırması|{უკვე ავიღე}
+sec|Melekʼin evden biri olduğunu ne kanıtlar?|şekerin yerini bilmesi|soru sorması;geç kalması;bir bardak kırması|{უკვე ავიღე}
 sec|“Paltoyu nereye koyayım?”|{სად დავდო პალტო?}|{სად დადე პალტო?};{სად არის პალტო?};{სად დადო პალტო?}|ben + istek
 [test]
 sirala|“Ben kendim yaparım.”|{მე თვითონ გავაკეთებ.}|{შენ}|{თვითონ}
@@ -185,8 +185,8 @@ orn: ყოველ წელს ზღვაზე მივდივართ
 orn: ბაღში ბარდა დავთესეთ. = Bahçeye bezelye ektik.
 orn: სამშობლო მენატრება. = Yurdumu özlüyorum.
 [dene]
-sec|Arthur Leist nereye gömüldü?|Didube Panteonuʼna|Breslauʼya;Berlinʼe;Batumiʼye|Tiflis
-sec|Arnold gitmemek için neyi gerekçe gösterir?|çevrilemeyen bir dörtlüğü|kötü havayı;parasızlığı;yitik pasaportu|{სტროფი}
+sec|Arthur Leist nereye gömüldü?|Didube Panteonuʼna|Breslau yakınına;Berlinʼe;Batumiʼye|Tiflis
+sec|Arnold gitmemek için neyi gerekçe gösterir?|çevrilemeyen bir dörtlüğü|kötü havayı;parasızlığı;yolda yitirdiği pasaportu|{სტროფი}
 [test]
 sirala|“Her yıl denize gidiyoruz.”|{ყოველ წელს ზღვაზე მივდივართ.}|{ყოველი}|{-ს}
 esle|Yılı olayla eşleştir.|1887=seçki;1889=Rustaveli;1892=Tiflis;1927=Didube||Arthur Leist
@@ -224,7 +224,7 @@ sec|Konuğu ele veren nedir?|fazla teşekkür|unutulan anahtar;ekmek sorusu;yük
 sec|Anahtarını unutan kimdir?|ev sahibi|konuk;postacı;sunucu|{გასაღები დამრჩა}
 yaz|“Teşekkür” sözcüğünü Gürcüce yaz.|{მადლობა}||{მადლ-ობა}
 sirala|“Telefonum evde kaldı.”|{ტელეფონი სახლში დამრჩა.}|{დავრჩი}|{დამრჩა}
-dinle|{ნახვამდის, ხვალამდე!}|Görüşmek üzere, yarına kadar!|Hoş geldiniz!;Yarın gelmeyin!;Dün görüştük.|{ნახვამდის}
+dinle|{ნახვამდის, ხვალამდე!}|Görüşmek üzere, yarına kadar!|Hoş geldiniz!;Lütfen yarın buraya gelmeyin!;Dün görüştük.|{ნახვამდის}
 [test]
 esle|Sesi kişiyle eşleştir.|birinci=konuk;ikinci=evden biri;üçüncü=ev sahibi;dördüncü=avlunun dili||Dört çıkış
 sec|“Yardımınız için teşekkürler!”|{მადლობა დახმარებისთვის!}|{მადლობა დახმარება!};{მადლობა დახმარებას!};{დახმარება მადლობას!}|{-ისთვის}
@@ -232,7 +232,7 @@ sirala|“Kapıyı kilitlemeyin lütfen.”|{კარი არ ჩაკეტ
 yaz|“İnsan” sözcüğünü Gürcüce yaz.|{ადამიანი}||{ადამი-ანი}
 sec|En kesin ayrılık sözü hangisidir?|{მშვიდობით}|{დროებით};{ნახვამდის};{ხვალამდე}|elveda
 dinle|{მადლობა ყველაფრისთვის!}|Her şey için teşekkürler!|Her şey hazır!;Hepsi bu kadar!;Hiçbir şey istemem!|{ყველაფერი}
-sec|Dinleyici dördüncü ses için neden duraklar?|Sözün ardındaki vedayı sezer.|Sesi duymaz.;Yanıtı bilmez.;Sunucuya kızar.|{მოვედი}
+sec|Dinleyici dördüncü ses için neden duraklar?|Sözün ardındaki vedayı sezer.|Sesi duymaz.;Sorunun yanıtını hiç bilmez.;Sunucuya kızar.|{მოვედი}
 sec|{დროებით} ne demektir?|şimdilik|sonsuza dek;hemen;bazen|{დრო}
 
 @ 8|Çeviri|Ünite atölyesi
@@ -265,20 +265,20 @@ soz: ახსოვს = anımsıyor
 anlat: Tembellikten kalan bir etiket, bir insan için anımsanmanın kanıtı olur. Yanlış yirmi yılda kurala, sonra bir armağana dönüşür. Son cümlede ev sahibi kim, konuk kim? İki ad alt alta durduğuna göre soru kapanmıştır.
 anlat: Yazma görevi: Bu programdaki son öykünü yaz. Bir kapı, bir ad ve bir yanlış anlama olsun; on–on iki cümle. Konuk ile ev sahibi öykünün ortasında yer değiştirsin. “Karıştırmak”ın en az iki Gürcüce karşılığını kullan ve son cümleyi yüksek sesle oku.
 [dene]
-sec|Adamın adı kapıda neden kalmıştı?|Ev halkı değiştirmeye üşenmişti.|Onu bekliyorlardı.;Kural öyleydi.;Kapı eskiydi.|{დრო არ გვქონდა}
+sec|Adamın adı kapıda neden kalmıştı?|Ev halkı değiştirmeye üşenmişti.|Onu bir gün geri bekliyorlardı.;Kural öyleydi.;Kapı eskiydi.|{დრო არ გვქონდა}
 sec|“Tarihleri karıştırdım.”|{თარიღები ამერია.}|{თარიღებს მოვურიე.};{თარიღებში ჩავერიე.};{თარიღები გადავფურცლე.}|birbirine
 sirala|“Bir akşam zil çaldı.”|{ერთ საღამოს ზარმა დარეკა.}|{ზარი}|çalan: {-მა}
 yaz|“Çiçek” sözcüğünü Gürcüce yaz.|{ყვავილი}||{ყვავ-ილი}
 dinle|{ნუ ერევი, გეთაყვა.}|Karışma lütfen.|Çorbayı karıştır lütfen.;Konuş lütfen.;Bana yardım et lütfen.|{ჩარევა}
 [test]
 esle|“Karıştırmak”ı eşleştir.|tarihleri={არევა};çorbayı={მორევა};dergiyi={გადაფურცვლა};işe={ჩარევა}||Dört karıştırma
-sec|Aile sonunda ne yapar?|Kendi adını onunkinin altına yazar.|Eski adı siler.;Evden taşınır.;Zili söker.|{ჩვენი მივაწერეთ}
+sec|Aile sonunda ne yapar?|Kendi adını onunkinin altına yazar.|Eski adı siler, kendininkini yazar.;Evden taşınır.;Zili söker.|{ჩვენი მივაწერეთ}
 sirala|“Kapıda bir adam duruyordu.”|{კართან ერთი კაცი იდგა.}|{კაცმა}|süren geçmişte özne yalın
 dinle|{წვნიანს მოურიე.}|Çorbayı karıştır.|Çorbayı iç.;Çorbayı ısıt.;Çorba bitti.|{მორევა}
-sec|Adam neden çiçekle gelir?|Kendi adını görmeyi umar, konuk gibi gelir.|Çiçek satar.;Yanlış kapıya gelmiştir.;Düğüne gider.|{უცნობი კაცი}
+sec|Adam neden çiçekle gelir?|Kendi adını görmeyi umar, konuk gibi gelir.|Çiçek satar.;Elindeki adres eskidir, yanlış kapıya gelmiştir.;Düğüne gider.|{უცნობი კაცი}
 yaz|“Ad” sözcüğünü Gürcüce yaz.|{სახელი}||{სახ-ელი}
 sec|{სხვაგან} ne demektir?|başka yerde|başkasının;başka zaman;hiçbir yerde|yer
-sec|Öykünün son görüntüsü ünitenin hangi düşüncesini taşır?|Konuk ile ev sahibi aynı kapıda buluşur.|Kural bozulmamalıdır.;Ad önemsizdir.;Yirmi yıl kısadır.|iki ad alt alta
+sec|Öykünün son görüntüsü ünitenin hangi düşüncesini taşır?|Konuk ile ev sahibi aynı kapıda buluşur.|Kural bozulmamalıdır.;Kapıdaki adın hiçbir önemi yoktur.;Yirmi yıl kısadır.|iki ad alt alta
 
 @@
 sec|{სად ___ ჭიქა?} (koyayım)|{დავდო}|{დადო};{დავდე};{დადე}|ben + istek kipi

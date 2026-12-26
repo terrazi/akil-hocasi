@@ -24,7 +24,7 @@ orn: ცოტა მოითმინეთ! = Biraz sabredin!
 orn: ეს ქუჩა ძალიან ფართოა. = Bu cadde çok geniş.
 orn: შიგნით შემოდით, ცივა. = İçeri girin, hava soğuk.
 [dene]
-sec|Luka neden “biz” diyemez?|Soğuk çorbayı içmemiştir.|Sesi kısılmıştır.;Seçim bitmiştir.;Eka istememiştir.|{შენ სახლში სადილობ}
+sec|Luka neden “biz” diyemez?|Soğuk çorbayı içmemiştir.|Sesi kısılmıştır.;Seçim çoktan bitmiştir.;Eka istememiştir.|{შენ სახლში სადილობ}
 sec|Çoğula seslenme eki hangisidir?|{-ო}|{-მა};{-ზე};{-ად}|{მეგობრებო}
 [test]
 sirala|“Bu cadde çok geniş.”|{ეს ქუჩა ძალიან ფართოა.}|{შიგნით}|{ფართო}
@@ -89,7 +89,7 @@ orn: სპექტაკლი რვაზე მთავრდება. = 
 orn: ეს იგივე ადგილია. = Burası aynı yer.
 orn: მსახიობი სცენაზე დგას. = Oyuncu sahnede duruyor.
 [dene]
-sec|Terzi neden tacı genişletir?|Oyuncunun başı “büyümüştür”.|Taç kırılmıştır.;Yeni oyun başlar.;Taç ağırdır.|üçüncü mevsim
+sec|Terzi neden tacı genişletir?|Oyuncunun başı “büyümüştür”.|Taç kırılmıştır.;Akşama yeni bir oyun başlar.;Taç ağırdır.|üçüncü mevsim
 sec|“küçültüyorum” hangisidir?|{ვაპატარავებ}|{ვაფართოებ};{ვამთავრებ};{ვაშენებ}|{პატარა}
 [test]
 sirala|“Oyuncu sahnede duruyor.”|{მსახიობი სცენაზე დგას.}|{სცენაში}|{-ზე}
@@ -124,7 +124,7 @@ orn: მდინარე აქ ღრმაა. = Irmak burada derin.
 orn: მხარი მტკივა. = Omzum ağrıyor.
 orn: დღეს მზიანი დღეა. = Bugün güneşli bir gün.
 [dene]
-sec|Bakan neden cümlesini bitirmez?|Gerçek, sözünü yalanlar.|Sesi kısılır.;Köylü bağırır.;Yağmur başlar.|{ხიდი აქ იყო}
+sec|Bakan neden cümlesini bitirmez?|Gerçek, sözünü yalanlar.|Sesi kısılır.;Köylü bağırır.;Birden yağmur başlar.|{ხიდი აქ იყო}
 sec|“Çocukları geçiriyoruz.” (canlı)|{ბავშვები გადაგვყავს.}|{ბავშვები გადაგვაქვს.};{ბავშვები გადადის.};{ბავშვები გადავდევით.}|{-ყავს}
 [test]
 sirala|“Irmak burada çok derin.”|{მდინარე აქ ძალიან ღრმაა.}|{ფართო}|{ღრმა}
@@ -156,7 +156,7 @@ orn: სათვალე სად არის? = Gözlük nerede?
 orn: მამა პენსიაზეა. = Babam emekli.
 orn: რაღაც დამავიწყდა. = Bir şey unuttum.
 [dene]
-sec|Tacın içinde ne yazılıdır?|Badriʼnin unuttuğu replikler|bir şarkı;oyuncuların adları;bir adres|{რეპლიკა}
+sec|Tacın içinde ne yazılıdır?|Badriʼnin unuttuğu replikler|bir şarkı;oyuncuların gerçek adları;bir adres|{რეპლიკა}
 sec|Boş satır neyi anar?|yirmi saniyelik duraklamayı|kayıp bir mektubu;yeni bir oyunu;yarım kalan armağanı|{პაუზა}
 [test]
 sirala|“Yine bir şey unuttum.”|{ისევ რაღაც დამავიწყდა.}|{მახსოვს}|bana oldu
@@ -223,7 +223,7 @@ orn: მარჯვნივ მოუხვიეთ. = Sağa dönün.
 orn: ორი ბილეთი მინდა ხვალისთვის. = Yarın için iki bilet istiyorum.
 anlat: Dinleme görevi: İkinci dinleyişte her sesin tek ipucu sözcüğünü Gürcüce yaz. Sonra kendi bilmeceni kur: bir işyerinde üç ses (hastane, okul, fırın). Üçüncü ses kendini en önemli sansın ve haklı çıksın.
 [dene]
-sec|Üçüncü ses kimdir?|bilet alan seyirci|kral;yönetmen;kraliçe|{ბილეთს ვყიდულობ}
+sec|Üçüncü ses kimdir?|bilet alan seyirci|kral;oyunun yönetmeni;kraliçe|{ბილეთს ვყიდულობ}
 sec|Işıkçının ipucu hangisidir?|{ვაბნელებ}|{ფეხი};{ბილეთი};{დედოფალი}|karartmak
 yaz|“Bilet” sözcüğünü Gürcüce yaz.|{ბილეთი}||{ბილ-ეთი}
 sirala|“Yarın için iki bilet istiyorum.”|{ორი ბილეთი მინდა ხვალისთვის.}|{ბილეთები}|sayıdan sonra tekil
@@ -233,7 +233,7 @@ esle|Sesi işiyle eşleştir.|birinci=ışıkçı;ikinci=çizmeci;üçüncü=sey
 sec|{მარცხენა} hangi yöndür?|sol|sağ;yukarı;orta|sağın karşısı
 sirala|“Bil bakalım, kapıda kim var!”|{გამოიცანი, ვინ არის კართან!}|{რა}|{გამოცნობა}
 yaz|“Kraliçe” sözcüğünü Gürcüce yaz.|{დედოფალი}||{დედო-ფალი}
-sec|Üçüncü sesin “ben gelmezsem” savı neden doğrudur?|Seyircisiz oyun olmaz.|Işığı o yakar.;Metni o yazar.;Kapıyı o açar.|{მაყურებელი}
+sec|Üçüncü sesin “ben gelmezsem” savı neden doğrudur?|Seyircisiz oyun olmaz.|Bütün ışıkları o yakar.;Metni o yazar.;Kapıyı o açar.|{მაყურებელი}
 dinle|{დედოფალს დიდი ფეხი აქვს.}|Kraliçenin ayağı büyük.|Kraliçe yürüyor.;Kraliçenin tacı büyük.;Kraliçe uzun boylu.|{ფეხი}
 sec|{___ არ ვიცი.} (hiçbir şey)|{არაფერი}|{რაღაც};{ყველაფერი};{რამე}|olumsuz
 sec|{გენაცვალე} nasıl bir sözdür?|içten, sevecen|resmî;kızgın;alaycı|canım
@@ -276,17 +276,17 @@ yaz|“Taht” sözcüğünü Gürcüce yaz.|{ტახტი}||{ტახ-ტ�
 dinle|{დილით ადრე ვდგები.}|Sabah erken kalkarım.|Sabah geç kalkarım.;Sabah erken yatarım.;Sabah uyuyorum.|{ადგომა}
 [test]
 esle|“Kalkmak”ı eşleştir.|yataktan={ადგომა};tren={გასვლა};uçak={აფრენა};yasak={გაუქმება}||Dört kalkış
-sec|Salon neden güldü?|Kral tahta gevşekçe yaslandı.|Taht kırıldı.;Taç düştü.;Işık söndü.|{მოეშვა}
+sec|Salon neden güldü?|Kral tahta gevşekçe yaslandı.|Taht kırıldı.;Kralın tacı yere yuvarlandı.;Işık söndü.|{მოეშვა}
 sirala|“Yönetmen marangozu çağırdı.”|{რეჟისორმა დურგალს დაუძახა.}|{რეჟისორი}|yapan: {-მა}
 dinle|{ჩუმად! სპექტაკლი იწყება.}|Sessiz! Gösteri başlıyor.|Yüksek sesle! Gösteri bitti.;Gösteri iptal edildi.;Gösteri ne zaman?|{ჩუმად}
 sec|{ოდნავ} ne demektir?|azıcık|hemen;çok;yarın|az miktar
 yaz|“Marangoz” sözcüğünü Gürcüce yaz.|{დურგალი}||{დურ-გალი}
 sec|Yasak kaldırılınca hangi sözcük kullanılır?|{გაუქმება}|{აფრენა};{ადგომა};{გასვლა}|iptal
-sec|Yönetmen neden “alçak sesle” konuşur?|Ululuğun sırrı duyulmasın diye|Oyun sürdüğü için;Sesi kısıldığı için;Marangoz uyuduğu için|{ჩუმად}
+sec|Yönetmen neden “alçak sesle” konuşur?|Ululuğun sırrı duyulmasın diye|Oyun sürdüğü için;Sesi kısıldığı için;Arkada marangoz uyuduğu için|{ჩუმად}
 
 @@
 sec|{___! მომისმინეთ!} (Komşular!)|{მეზობლებო}|{მეზობლები};{მეზობლებმა};{მეზობლებს}|çoğula seslenme
 esle|Sözcüğü anlamıyla eşleştir.|{დათვი}=ayı;{საჩუქარი}=armağan;{ღრმა}=derin;{სათვალე}=gözlük||Yeni sözler
 sirala|“Sabah erken kalkarım.”|{დილით ადრე ვდგები.}|{გადის}|{ადგომა}
-dinle|{ერთი სიტყვაც არ გამიგია.}|Tek bir sözcük bile anlamadım.|Bir sözcük söyledim.;Her sözcüğü anladım.;Sözcüğü yazmadım.|{არ გამიგია}
-sec|Rustaveli Tiyatrosu “III. Richard”ı 1979ʼda nereye götürdü?|Edinburgh Festivaliʼne|Cannesʼa;Romaʼya;Viyanaʼya|Gürcüce oynandı
+dinle|{ერთი სიტყვაც არ გამიგია.}|Tek bir sözcük bile anlamadım.|Yalnız tek bir sözcük söyledim.;Her sözcüğü anladım.;Sözcüğü yazmadım.|{არ გამიგია}
+sec|Rustaveli Tiyatrosu “III. Richard”ı 1979ʼda nereye götürdü?|Edinburgh Festivaliʼne|Cannesʼa;Romaʼya;Viyana Operasıʼna|Gürcüce oynandı

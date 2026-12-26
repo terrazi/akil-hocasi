@@ -29,7 +29,7 @@ sec|“Varır varmaz” hangisidir?|{როგორც კი მივალ}|
 [test]
 sirala|“Ne zamandır burada çalışıyorsun?”|{რამდენი ხანია, აქ მუშაობ?}|{მუშაობდი}|sürüyor: şimdiki
 esle|Bağlacı eşleştir.|{სანამ}=…-ene dek;{რაც}=…-dığından beri;{როგორც კი}=…-er …-mez;{მას შემდეგ, რაც}=…-dikten sonra||Zaman bağları
-dinle|{ფანჯრიდან ზღვის ხედია.}|Pencereden deniz manzarası var.|Pencere denize düştü.;Denizde pencere yok.;Pencereyi denize aç.|{ხედი}
+dinle|{ფანჯრიდან ზღვის ხედია.}|Pencereden deniz manzarası var.|Pencere denize düştü.;Denizde pencere yok.;Pencereyi deniz tarafına aç.|{ხედი}
 
 @ 2
 tablo: Aynı yolculuk, üç fiil|Konuşan;Fiili|{გმირი};{მოვიპოვე}|{მწყემსი};{წაიღეს}|{გემი};{გადავიტანე}
@@ -183,7 +183,7 @@ orn: საით მიდიხარ ასე ადრე? = Böyle erken n
 orn: უკანა გზაზე პური იყიდე. = Dönüşte ekmek al.
 orn: მანქანის ძრავა გაფუჭდა. = Arabanın motoru bozuldu.
 [dene]
-sec|1984 yolculuğu neyi gösterdi?|Böyle bir geminin o yolu aşabileceğini|Söylencenin yaşandığını;Postun nerede olduğunu;Kahramanların adını|{ცდა}
+sec|1984 yolculuğu neyi gösterdi?|Böyle bir geminin o yolu aşabileceğini|Söylencenin yaşandığını;Altın Postʼun bugün nerede olduğunu;Kahramanların adını|{ცდა}
 sec|Kürekçinin “yirmi motoru” nedir?|yirmi kürekçi|yirmi balık;yirmi yelken;yirmi gün|{ყველა მღერის}
 [test]
 sirala|“Dönüşte ekmek al.”|{უკანა გზაზე პური იყიდე.}|{პურს}|buyrukta nesne yalın
@@ -215,14 +215,14 @@ orn: ბარგი სად დავტოვო? = Bagajı nereye bırakay�
 orn: დღეს ჩვეულებრივი დღეა. = Bugün olağan bir gün.
 anlat: Dinleme görevi: İkinci dinleyişte her sesin yalnız fiillerini yaz ve say; kaptanda kaç fiil var? Sonra dördüncü bir ses ekle (martı, bavul, halat): iki Gürcüce cümle, bir {სანამ} ya da {რაც}. Kaydet ve dördünü sırayla dinle.
 [dene]
-sec|İkinci ses neden el sallamadı?|Titrediğini göstermek istemedi.|Geç kaldı.;Elleri doluydu.;Kızgındı.|{ჯიბეში}
+sec|İkinci ses neden el sallamadı?|Titrediğini göstermek istemedi.|Geç kaldı.;İki eli de paketlerle doluydu.;Kızgındı.|{ჯიბეში}
 sec|Kaptanın dilinde eksik olan nedir?|fiil ve duygu|sayı;gün adı;saat|yalnız kayıt
 yaz|“Cep” sözcüğünü Gürcüce yaz.|{ჯიბე}||Türkçesiyle akraba
 sirala|“Pencereden bana el salladı.”|{ფანჯრიდან ხელი დამიქნია.}|{ხელს}|geçmişte nesne yalın
 dinle|{ბარგი სად დავტოვო?}|Bagajı nereye bırakayım?|Bagajım nerede?;Bagajı kim bıraktı?;Bagajı buraya koy.|{დავტოვო}
 [test]
 esle|Sesi diliyle eşleştir.|giden=uzun, bağlaçlı;kalan=kısa, saklayan;kaptan=sayı ve kayıt;{მეც}=ortak bekleyiş||Kıyı
-sec|Son sözcük {მეც} ne duyurur?|İkisi aynı saatte birbirini düşünür.|Kaptan da özler.;İkinci ses de yola çıkar.;Saat bozulmuştur.|“ben de”
+sec|Son sözcük {მეც} ne duyurur?|İkisi aynı saatte birbirini düşünür.|Yaşlı kaptan da denizi özler.;İkinci ses de yola çıkar.;Saat bozulmuştur.|“ben de”
 sirala|“Bugün olağan bir gün.”|{დღეს ჩვეულებრივი დღეა.}|{დღეს არის}|{-ა}
 yaz|“Bagaj” sözcüğünü Gürcüce yaz.|{ბარგი}||{ბარგ-ი}
 sec|{___ ორშაბათს ვმუშაობ.} (her)|{ყოველ}|{ყოველი};{ყველა};{ყველას}|{ყოველ} + {-ს}
@@ -261,20 +261,20 @@ soz: შიგ = içinde
 anlat: Taşı aşındıran, yola çıkmak için basılan ayaktır; suyu taşıyıp götüren ise kuşlar. Adam hiçbir yere gitmez ve “çıktım” der. Yanılıyor mu? {მაინც} burada bir ömrün özeti olabilir: Evinden değil, kendinden dışarı çıkmıştır.
 anlat: Yazma görevi: Hep gitmek isteyip kalan ya da hep kalmak isteyip giden biri üzerine on–on iki Gürcüce cümle yaz. Yılların izini bir nesnede göster (taş, kapı kolu, ayakkabı). “Çıkmak”ın en az iki Gürcüce karşılığını kullan.
 [dene]
-sec|Eşik taşını ne aşındırdı?|Adamın her yıl bastığı ayak|Kuşlar;Bir deprem;Komşunun damı|{ფეხს დგამდა}
+sec|Eşik taşını ne aşındırdı?|Adamın her yıl bastığı ayak|Kuşlar;Yüz yıl önceki bir deprem;Komşunun damı|{ფეხს დგამდა}
 sec|“Beşinci kata çıktık.”|{მეხუთე სართულზე ავედით.}|{მეხუთე სართულზე გამოვედით წიგნად.};{მეხუთე სართული ამოვიდა.};{მეხუთე სართულს გავედი.}|yukarı: {ა-}
 sirala|“Yeni kitabı çıktı.”|{მისი ახალი წიგნი გამოვიდა.}|{წიგნმა}|çıkan yalın
 yaz|“Serçe” sözcüğünü Gürcüce yaz.|{ბელურა}||{ბელ-ურა}
 dinle|{ბავშვები ეზოში გავიდნენ.}|Çocuklar avluya çıktı.|Çocuklar avluda uyudu.;Çocuklar eve girdi.;Çocuklar yukarı çıktı.|{გავიდნენ}
 [test]
 esle|“Çıkmak”ı eşleştir.|dışarı={გასვლა};yukarı={ასვლა};güneş={ამოსვლა};kitap={გამოსვლა}||Dört çıkış
-sec|Adam neden yola çıkamaz?|Hep yardım etmesi gereken biri vardır.|Parası yoktur.;Yolu bilmez.;Şapkasını yitirir.|{ეხმარებოდა}
+sec|Adam neden yola çıkamaz?|Hep yardım etmesi gereken biri vardır.|Parası yoktur.;Dağdan inen yolu hiç bilmez.;Şapkasını yitirir.|{ეხმარებოდა}
 sirala|“Güneş çıktı, gidelim.”|{მზე ამოვიდა, წავიდეთ.}|{გავიდა}|{ამო-}
 dinle|{წელს უთუოდ წავალ.}|Bu yıl mutlaka gideceğim.|Geçen yıl gittim.;Bu yıl hiç gitmem.;Belki giderim.|{უთუოდ}
-sec|“Yine de yola çıktım” sözünü en iyi hangisi açıklar?|Emeği taşta, suyu kuşlarla yola çıkmıştır.|Gizlice gitmiştir.;Yalan söylemektedir.;Ev taşınmıştır.|mecaz
+sec|“Yine de yola çıktım” sözünü en iyi hangisi açıklar?|Emeği taşta, suyu kuşlarla yola çıkmıştır.|Gece kimseye söylemeden gizlice gitmiştir.;Yalan söylemektedir.;Ev taşınmıştır.|mecaz
 yaz|“Eşik” sözcüğünü Gürcüce yaz.|{ზღურბლი}||{ზღ-ურბლი}
 sec|{ყვავილი მიწიდან ___.} (çıktı)|{ამოვიდა}|{ავიდა};{გავიდა};{შევიდა}|aşağıdan
-sec|{ხან წვიმდა, ხან მზე იყო.} ne demektir?|Kâh yağmur yağıyor, kâh güneş açıyordu.|Hem yağmur hem kar vardı.;Yağmur hiç dinmedi.;Güneş yağmurdan güzeldi.|{ხან … ხან}
+sec|{ხან წვიმდა, ხან მზე იყო.} ne demektir?|Kâh yağmur yağıyor, kâh güneş açıyordu.|Yağmurla kar bütün gün birlikte yağdı.;Yağmur hiç dinmedi.;Güneş yağmurdan güzeldi.|{ხან … ხან}
 
 @@
 sec|{როგორც კი მივალ, ___.}|{დაგირეკავ}|{დაგირეკე};{დამირეკე};{ვრეკავდი}|gelecek

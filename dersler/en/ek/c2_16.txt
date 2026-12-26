@@ -26,7 +26,7 @@ orn: My sister got married to a baker. = Kız kardeşim bir fırıncıyla evlend
 orn: As for the soup, it was cold. = Çorbaya gelince, soğuktu.
 orn: The woman whose car you bought is here. = Arabasını aldığın kadın burada.
 [dene]
-sec|Ben neden {is he alive?} diye sorar?|Fiil gelmediği için kötüsünü düşünür.|Adamı sevmez.;Papağanı merak eder.;Halıyı beğenmez.|boşluk
+sec|Ben neden {is he alive?} diye sorar?|Fiil gelmediği için kötüsünü düşünür.|Adamı sevmez.;Papağanı merak eder.;Anlatılan halıyı hiç beğenmez, sıkılır.|boşluk
 sec|{She got married ___ a pilot.}|{to}|{with};{by};{for}|evlenmek
 [test]
 sirala|“Çorbaya gelince, soğuktu.”|{As for the soup, it was cold.}|{about}|{as for}
@@ -57,7 +57,7 @@ orn: Underline the verbs, please. = Fiillerin altını çizin lütfen.
 orn: Your coat is the same as mine. = Palton benimkiyle aynı.
 orn: We need milk and sugar. = Süt ve şeker gerekiyor.
 [dene]
-sec|Koca neden çikolata alır?|“Ama”nın arkasını deneyimiyle tamamlar.|Listede yazılıdır.;Dükkânda başka şey yoktur.;Karısı söyler.|{in his experience}
+sec|Koca neden çikolata alır?|“Ama”nın arkasını deneyimiyle tamamlar.|Listede yazılıdır.;Dükkânda çikolatadan başka şey yoktur.;Karısı söyler.|{in his experience}
 sec|{Her hat is the same ___ mine.}|{as}|{like};{than};{with}|{the same as}
 [test]
 sirala|“Süt ve şeker gerekiyor.”|{We need milk and sugar.}|{are}|{need}
@@ -155,7 +155,7 @@ orn: Put your coat on, it's cold. = Paltonu giy, hava soğuk.
 orn: Drinking tea at five is a habit. = Beşte çay içmek bir alışkanlıktır.
 orn: Some weeks later she wrote again. = Birkaç hafta sonra yine yazdı.
 [dene]
-sec|Kayıttaki kadın kimdir?|oğlanın taşıdığı kız kardeş|kabin arkadaşı;çevirmenin kızı;bir yargıç|{He carried me.}
+sec|Kayıttaki kadın kimdir?|oğlanın taşıdığı kız kardeş|aynı kabindeki arkadaşı;çevirmenin kızı;bir yargıç|{He carried me.}
 sec|{Those are nice glasses. ___!} (tak onları)|{Put them on}|{Put on them};{Take them on};{Put them in on}|zamir araya
 [test]
 sirala|“Paltonu giy lütfen.”|{Put your coat on, please.}|{take}|{put on}
@@ -278,7 +278,7 @@ dinle|{The telephone rang.}|Telefon çaldı.|Telefon bozuldu.;Telefonu kapat.;Te
 esle|“Duymak”ı eşleştir.|sesi={hear};adını={hear of};istemeden={overhear};sevinci={feel}||Dört duyuş
 sec|Dede sonunda ne yapar?|Sözü nineye kendisi söyler.|Telefonu kapatır ve gider.;Çorbayı döker.;Torunu çağırır.|{say it himself}
 sirala|“Çorban soğuyor.”|{Your soup is getting cold.}|{gets}|{get cold}
-dinle|{I overheard them on the stairs.}|Merdivende onlara kulak misafiri oldum.|Merdivende düştüm.;Onları merdivende gördüm.;Merdivende bağırdılar.|{overhear}
+dinle|{I overheard them on the stairs.}|Merdivende onlara kulak misafiri oldum.|Merdivende düştüm.;Onları dün akşam merdivende gördüm.;Merdivende bağırdılar.|{overhear}
 sec|Öyküde “iyi aracı” kimdir?|Gereksizleşen kişi|Söz ekleyen kişi;Sözleri saklayan kişi;Susmayan kişi|{I went home}
 yaz|“Yaz” (mevsim) sözcüğünü İngilizce yaz.|{summer}||iki {m}
 sec|{I heard her ___ the song.} (baştan sona)|{sing}|{to sing};{sang};{sung}|{hear} + kişi + yalın
@@ -289,4 +289,4 @@ sec|{It was ___ good soup!}|{such}|{so};{very much};{how}|sıfat + ad
 esle|Sözcüğü anlamıyla eşleştir.|{parrot}=papağan;{carpet}=halı;{sugar}=şeker;{bee}=arı||Yeni sözler
 sirala|“Paltonu giy, hava soğuk.”|{Put your coat on, it's cold.}|{off}|{put on}
 dinle|{Slow down, there's a school here.}|Yavaşla, burada okul var.|Hızlan, okula geç kaldık.;Okul kapalı.;Burada dur.|{slow down}
-sec|Nürnbergʼde kırmızı ışık yanınca ne olurdu?|Salon bekler, konuşma dururdu.|Çeviri hızlanırdı.;Dil değişirdi.;Salon boşalırdı.|1945
+sec|Nürnbergʼde kırmızı ışık yanınca ne olurdu?|Salon bekler, konuşma dururdu.|Çevirmenler daha hızlı konuşurdu.;Dil değişirdi.;Salon boşalırdı.|1945

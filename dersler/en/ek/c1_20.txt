@@ -53,7 +53,7 @@ orn: Have you done your homework? = Ödevini yaptın mı?
 orn: Everybody makes mistakes. = Herkes yanlış yapar.
 orn: They have a huge garden. = Kocaman bir bahçeleri var.
 [dene]
-sec|Üçüncü taslakta iyilik nereden anlaşılır?|Kendi kapısını en sona bırakmasından|“Kind” sözcüğünden;Cümlenin uzunluğundan;Karın renginden|göster
+sec|Üçüncü taslakta iyilik nereden anlaşılır?|Kendi kapısını en sona bırakmasından|“Kind” sözcüğünden;Son cümlenin öbürlerinden uzunluğundan;Karın renginden|göster
 sec|{I've lived here ___ two years.}|{for}|{since};{from};{during that}|süre
 [test]
 esle|Uzununu kısasıyla eşleştir.|{very, very big}={huge};{in the event that}={if};{at this point in time}={now};{in spite of the fact that}={though}||Kes
@@ -121,7 +121,7 @@ orn: Could you repeat that, please? = Yineler misiniz lütfen?
 orn: She did it on purpose. = Bunu bilerek yaptı.
 orn: Put the rubbish outside. = Çöpü dışarı koy.
 [dene]
-sec|Eldivenin işe yaradığı nereden anlaşılır?|Dinleyenler gitmeyip ona bakmışlar.|Görevli onu atmış.;Kit geri dönmüş.;Konuşma uzun sürmüş.|{looking}
+sec|Eldivenin işe yaradığı nereden anlaşılır?|Dinleyenler gitmeyip ona bakmışlar.|Görevli onu akşam çöpe atmış.;Kit geri dönmüş.;Konuşma uzun sürmüş.|{looking}
 sec|Soruyu anlamadıysan ne dersin?|{Could you repeat that, please?}|{Let me finish with this.};{That's the point.};{I don't know yet.}|nazik
 [test]
 sirala|“Bunu bilerek yaptı.”|{She did it on purpose.}|{for}|{on purpose}
@@ -192,7 +192,7 @@ sec|Yalnız sezgin varsa hangisini yazarsın?|{I suspect}|{clearly};{it is certa
 [test]
 sirala|“Yanıtı kimse bilmiyor.”|{Nobody knows the answer.}|{doesn't}|tek olumsuz
 esle|Bölümü sorusuyla eşleştir.|{opening}={What stopped me?};{thesis}={What do I claim?};{objection}={Who would disagree?};{closing}={What has changed?}||İskele
-dinle|{I promise to write every week.}|Her hafta yazmaya söz veriyorum.|Her hafta yazıyorum.;Bu hafta yazamam.;Sözümü yazdım.|{promise}
+dinle|{I promise to write every week.}|Her hafta yazmaya söz veriyorum.|Her hafta yazıyorum.;Bu hafta sana mektup yazamam.;Sözümü yazdım.|{promise}
 
 @ 7|Konuşma|One minute, no notes
 anlat: Yazı kulübünün son akşamı. Kural: Herkese bir dakika, not yok, özür yok (bu ders için yazıldı):
@@ -223,7 +223,7 @@ orn: I noticed something strange. = Tuhaf bir şey fark ettim.
 anlat: Konuşma görevi: C1ʼin son görevi. Saatini kur, not alma: bir dakika, dokunabildiğin bir şeyle başla, özür dileme, altmışıncı saniyede dur. Üç kez kaydet; yalnız üçüncüsünü sakla. Altı ay sonra dinle.
 [dene]
 sec|Hangisi güçlü bir açılıştır?|{I noticed something.}|{Sorry, my English is bad.};{I'm not an expert, but ...};{This may be boring, but ...}|özürsüz
-sec|Noor aksanını neden tutar?|Kendisiyle getirdiği en güzel şey olduğu için|Değiştiremediği için;Öğretmen istediği için;Kimse duymadığı için|kendi sesi
+sec|Noor aksanını neden tutar?|Kendisiyle getirdiği en güzel şey olduğu için|Çalışsa bile onu değiştiremediği için;Öğretmen istediği için;Kimse duymadığı için|kendi sesi
 yaz|“Uzman” sözcüğünü İngilizce yaz.|{expert}||{ex-pert}
 sirala|“Kalmaya karar verdik.”|{We have decided to stay.}|{staying}|{decide to}
 dinle|{I noticed something strange.}|Tuhaf bir şey fark ettim.|Tuhaf bir ses duydum.;Bir yabancı gördüm.;Bir şey unuttum.|{notice}
@@ -234,7 +234,7 @@ sirala|“Titriyorum ama nedenini biliyorum.”|{I shake, but I know why.}|{beca
 dinle|{Most people like stories.}|Çoğu insan öykü sever.|Bazı insanlar öykü yazar.;Öyküler çok uzundur.;Herkes bu öyküyü bilir.|{most}
 yaz|“Aksan” sözcüğünü İngilizce yaz.|{accent}||iki {c}
 sec|Altmışıncı saniyede ne yapılır?|Durulur.|Özür dilenir.;Baştan başlanır.;Not okunur.|{stop}
-sec|{I've lent most of them to my brother.} ne sezdirir?|Rhonaʼnın artık kendi sesi vardır.|Kardeşi hastadır.;Kitapları satmıştır.;Seslerden bıkmıştır.|ödünç
+sec|{I've lent most of them to my brother.} ne sezdirir?|Rhonaʼnın artık kendi sesi vardır.|Kardeşi hastadır.;Bütün kitaplarını satmıştır.;Seslerden bıkmıştır.|ödünç
 sec|Eğitmenin son sorusu neyi haber verir?|yeni bir başlangıcı|kulübün kapandığını;sınavı;yolculuğu|{start again}
 
 @ 8|Çeviri|Ünite atölyesi
@@ -276,12 +276,12 @@ yaz|“Denizci” sözcüğünü İngilizce yaz.|{sailor}||{sail-or}
 dinle|{Did you do it by yourself?}|Bunu tek başına mı yaptın?|Bunu kendine mi aldın?;Bunu kim yaptı?;Kendini tanıttın mı?|{by yourself}
 [test]
 esle|“Kendi”yi eşleştir.|sahiplik={my own};kendini={myself};tek başına={by myself};kendine ait={of my own}||Dört kendi
-sec|Kızın altı peni vermesi neyi anlatır?|Bay Haleʼe kendi mektubunu armağan eder.|Borcunu öder.;Kart satın alır.;Şaka yapar.|müşteri olur
+sec|Kızın altı peni vermesi neyi anlatır?|Bay Haleʼe kendi mektubunu armağan eder.|Borcunu öder.;Dükkândan yeni bir kart satın alır.;Şaka yapar.|müşteri olur
 sirala|“Kendini tanıttı.”|{He introduced himself.}|{him}|{himself}
 dinle|{I live on my own.}|Tek başıma yaşıyorum.|Kendi evim var.;Evi ben yaptım.;Burada yaşamıyorum.|{on my own}
-sec|{He could be in love by ten o'clock and furious by noon.} ne anlatır?|başkalarının duygularıyla yazdığını|âşık olduğunu;çabuk kızdığını;geç kalktığını|kılıktan kılığa
+sec|{He could be in love by ten o'clock and furious by noon.} ne anlatır?|başkalarının duygularıyla yazdığını|her gün başka birine âşık olduğunu;çabuk kızdığını;geç kalktığını|kılıktan kılığa
 yaz|“Öğle” (saat on iki) sözcüğünü İngilizce yaz.|{noon}||tersten de aynı okunur
-sec|Mektubun iki satırı nedir?|yağmur yağdığı ve hâlâ burada olduğu|özür ve teşekkür;ad ve adres;soru ve yanıt|gerçek ve varlık
+sec|Mektubun iki satırı nedir?|yağmur yağdığı ve hâlâ burada olduğu|uzun bir özür ve kısa bir teşekkür;ad ve adres;soru ve yanıt|gerçek ve varlık
 sec|{She needs a voice of ___ own.}|{her}|{hers};{she};{herself}|{her own}
 
 @@

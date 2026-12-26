@@ -128,7 +128,7 @@ orn: ძაღლი მაგიდის ქვეშ წევს. = Köpek m
 orn: სუპი ძალიან მარილიანია. = Çorba çok tuzlu.
 orn: წვიმის წვეთი ცხვირზე დამეცა. = Burnuma bir yağmur damlası düştü.
 [dene]
-sec|Sıcak, tuzlu damla nedir?|annenin gözyaşı|çorba;yağmur;çay|kedi yanılır
+sec|Sıcak, tuzlu damla nedir?|annenin gözyaşı|çorba;akşam yağmuru;çay|kedi yanılır
 sec|Masada kaç kişi vardır?|dört|sekiz;iki;üç|sekiz ayak
 [test]
 sirala|“Köpek masanın altında yatıyor.”|{ძაღლი მაგიდის ქვეშ წევს.}|{თავზე}|{ქვეშ}
@@ -164,7 +164,7 @@ orn: ქვემოთ ჩამოდი! = Aşağı in!
 orn: მუხლი მტკივა. = Dizim ağrıyor.
 [dene]
 sec|{„მე“} sözcüğünü kim yazdı?|anne|baba;Tatia;Maro|iki ayrı el
-sec|Babanın eli neden titriyor?|Yazmak ona ağaç kesmekten zor gelir.|Hava soğuktur.;Çok yaşlıdır.;Kızgındır.|ilk tebeşir
+sec|Babanın eli neden titriyor?|Yazmak ona ağaç kesmekten zor gelir.|Hava soğuktur.;Gün boyu ağaç kesip çok yorulmuştur.;Kızgındır.|ilk tebeşir
 [test]
 sirala|“Bu sandalye odaya sığmıyor.”|{ეს სკამი ოთახში არ ეტევა.}|{ვერ}|{ეტევა}
 esle|Yeri karşıtıyla eşleştir.|{ზემოთ}={ქვემოთ};{შიგნით}={გარეთ};{წინ}={უკან};{ახლოს}={შორს}||Karşıtlar
@@ -196,7 +196,7 @@ orn: ყველა თანასწორია. = Herkes eşittir.
 orn: კალამი მაგიდაზე დევს. = Kalem masada duruyor.
 [dene]
 sec|{ხმა} sözcüğünün iki anlamı nedir?|ses ve oy|ses ve gazete;oy ve kalem;kadın ve hak|{ხმას ვაძლევ}
-sec|Satıcı neden “iki tane alın” der?|Biri de mutfaktaki kadın içindir.|Gazete çok incedir.;İkincisi bedavadır.;Bey okuyamaz.|{ერთი სამზარეულოს}
+sec|Satıcı neden “iki tane alın” der?|Biri de mutfaktaki kadın içindir.|Tek gazete soğuktan korumaya yetmez.;İkincisi bedavadır.;Bey okuyamaz.|{ერთი სამზარეულოს}
 [test]
 sirala|“Kalem masada duruyor.”|{კალამი მაგიდაზე დევს.}|{წევს}|cansız: {დევს}
 esle|Yayını türüyle eşleştir.|{ჯეჯილი}=çocuk dergisi;{ხმა ქართველი ქალისა}=gazete;{განდეგილი}=takma ad;{წერა-კითხვა}=okuma yazma||Ağ
@@ -231,7 +231,7 @@ orn: ფული დაითვალე. = Parayı say.
 anlat: Dinleme görevi: Metni bir kez daha dinle ve durdurarak üç cümleyi yaz. Sonra ailenden birinden okumayı nasıl öğrendiğini dinle; en çok beş Gürcüce cümleyle özetle.
 [dene]
 sec|{„სკოლა მასთან დადიოდა“} ne demek ister?|Dersi duvarın ötesinden dinliyordu.|Öğretmen onun evinde yaşıyordu.;Okul taşınmıştı.;Okulun sahibiydi.|{კედლის იქით}
-sec|Çorap neden çok uzun oldu?|Her yeni sözcük bir sıraydı.|Yün ucuzdu.;Ayağı büyüktü.;Saymayı bilmiyordu.|{რიგი}
+sec|Çorap neden çok uzun oldu?|Her yeni sözcük bir sıraydı.|Yün ucuzdu.;Ayağı büyüktü.;Ören kişi saymayı bilmiyordu.|{რიგი}
 dinle|{რიგში ვდგავარ.}|Sırada bekliyorum.|Sırayı bozuyorum.;Sırtım ağrıyor.;Sınıfta oturuyorum.|{რიგში}
 sirala|“Bir çorabımı kaybettim.”|{ერთი წინდა დავკარგე.}|{ვიპოვე}|{წინდა}
 yaz|“Coğrafya” sözcüğünü Gürcüce yaz.|{გეოგრაფია}||{გეო-გრაფია}
@@ -242,7 +242,7 @@ dinle|{წინდა ძალიან გრძელი გამოვი�
 sirala|“Çorap bugüne dek bizde.”|{წინდა დღემდე გვაქვს.}|{აღარ}|{დღემდე}
 esle|Fiili anlamıyla eşleştir.|{ქსოვდა}=örerdi;{იმეორებდა}=yinelerdi;{ისმენდა}=dinlerdi;{ინახავდა}=saklardı||-rdi
 yaz|“Çorap” sözcüğünü Gürcüce yaz.|{წინდა}||{წინ-და}
-sec|Ninenin “sıraları say” sözü bugün ne anlama gelir?|Sabırla, adım adım öğren.|Çorabı ör.;Sırada bekle.;Parayı hesapla.|ders sürer
+sec|Ninenin “sıraları say” sözü bugün ne anlama gelir?|Sabırla, adım adım öğren.|Çorabı ör.;Sırada bekle.;Kazandığın parayı hesapla.|ders sürer
 sec|“Bir şey unuttuğumda”|{როცა რამე მავიწყდება}|{როცა რამე ვავიწყდება};{როცა რამეს მავიწყდება};{როცა რამე ვიწყდება}|unutan: {მ-}
 
 @ 8|Çeviri|Ünite atölyesi
@@ -276,14 +276,14 @@ soz: წელიწადში = yılda
 anlat: Son cümle iki işi birden yapar: olayı açıklar ve Elisoʼyu gereksiz kılar. İyi öğretmenin ödülü budur: artık ona gerek kalmaması.
 anlat: Yazma görevi: Başkaları adına konuşan, yazan ya da çeviren birini on–on iki Gürcüce cümlede anlat. En az iki ettirgen fiil kullan; teşekkür en sona ve tek sözcükle gelsin.
 [dene]
-sec|Mektuplarda neden “Eliso” yazmazdı?|Başkaları adına yazıyordu.|Adını yazamıyordu.;Adı yasaktı.;Kâğıt yetmiyordu.|köyün kalemi
+sec|Mektuplarda neden “Eliso” yazmazdı?|Başkaları adına yazıyordu.|Kendi adını yazmayı bilmiyordu.;Adı yasaktı.;Kâğıt yetmiyordu.|köyün kalemi
 sec|“Komşudan yardım istedim.”|{მეზობელს დახმარება ვთხოვე.}|{მეზობელს დახმარება მინდოდა.};{მეზობელი დახმარებას მინდა.};{მეზობელს დახმარება მოვუმატე.}|rica
 sirala|“Postacı bir zarf getirdi.”|{ფოსტალიონმა კონვერტი მოიტანა.}|{ფოსტალიონი}|{-მა}
 yaz|“Zarf” sözcüğünü Gürcüce yaz.|{კონვერტი}||{კონ-ვერტი}
 dinle|{რა კარგად წერ!}|Ne güzel yazıyorsun!|Ne yazıyorsun?;Neden yazmıyorsun?;Güzel bir yazı arıyorum.|{რა კარგად}
 [test]
 esle|“İstemek”i eşleştir.|canı istemek={მინდა};rica etmek={ვთხოვ};hak olarak istemek={მოვითხოვ};dilemek={ვნატრობ}||Dört istek
-sec|Son cümle neyi açıklar?|Köylülerin artık kendilerinin yazdığını|Elisoʼnun öldüğünü;Postanın geciktiğini;Kentin büyüdüğünü|{წერა ესწავლა}
+sec|Son cümle neyi açıklar?|Köylülerin artık kendilerinin yazdığını|Elisoʼnun öldüğünü;Postanın bütün kış köye çok geç geldiğini;Kentin büyüdüğünü|{წერა ესწავლა}
 sirala|“Açıklama istedi bizden o.”|{მან ჩვენგან ახსნა მოითხოვა.}|{ის}|{მან}
 dinle|{ხანდახან ცოტას უმატებდა.}|Bazen biraz eklerdi.|Bazen biraz susardı.;Bazen biraz yerdi.;Bazen az öderdi.|{უმატებდა}
 sec|Anneler neden kızarır?|Övgü aslında Elisoʼnundur.|Hava sıcaktır.;Çocuklarına kızarlar.;Mektuplar kayıptır.|utanma

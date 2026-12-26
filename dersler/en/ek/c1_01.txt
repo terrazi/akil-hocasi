@@ -61,7 +61,7 @@ orn: The river splits in two here. = Irmak burada ikiye ayrılıyor.
 orn: My luggage has been delivered to the wrong hotel. = Bavulum yanlış otele teslim edilmiş.
 [dene]
 sec|Masalda postacı kimin yerine geçer?|yazımın|kısa ünlülerin;ünsüzlerin;kralın|eski adresler
-sec|En üstteki iki ünlü neden bölündü?|Çıkacak yerleri kalmadı.|Kavga ettiler.;Çok ağırdılar.;Ev yıkıldı.|{nowhere to go}
+sec|En üstteki iki ünlü neden bölündü?|Çıkacak yerleri kalmadı.|Aralarında kavga ettiler.;Çok ağırdılar.;Ev yıkıldı.|{nowhere to go}
 [test]
 esle|Uzun ünlüyü kısa kardeşiyle eşleştir.|{five}={fifth};{wise}={wisdom};{keep}={kept};{nature}={natural}||Bir ailede iki çağ
 sirala|“Beşinci katta oturuyoruz.”|{We live on the fifth floor.}|{five}|{fifth}
@@ -131,7 +131,7 @@ orn: Granted, it's cheap. Even so, I don't need it. = Kabul, ucuz. Yine de gerek
 orn: Neither the bus nor the train was on time. = Ne otobüs ne de tren zamanındaydı.
 orn: Could you hand out the plates, please? = Tabakları dağıtır mısın lütfen?
 [dene]
-sec|Yaşlı adamın asıl isteği nedir?|okumanın daha çabuk öğretilmesi|yazımın değişmesi;kapıların kilitlenmesi;tartışmanın bitmesi|{hand out keys faster}
+sec|Yaşlı adamın asıl isteği nedir?|okumanın daha çabuk öğretilmesi|sözcüklerin yazımının değişmesi;kapıların kilitlenmesi;tartışmanın bitmesi|{hand out keys faster}
 sec|{muscle} sözcüğünün okunmayan harfi nerede konuşur?|{muscular}|{music};{mussel};{must}|akraba
 [test]
 sirala|“Ne otobüs ne de tren zamanındaydı.”|{Neither the bus nor the train was on time.}|{or}|{neither ... nor}
@@ -166,7 +166,7 @@ orn: To this day he can't swim. = Bugün bile yüzemez.
 orn: Never open the door to strangers. = Kapıyı yabancılara asla açma.
 [dene]
 sec|Büyük nine Fransızcadan neden söz etmişti?|Yabancıya kibar davranmak için|Fransızca öğrenmek için;Onu kovmak için;Yumurta satmak için|{the kindest thing}
-sec|Son yanıt ({"Supper"}) neden gülümsetir?|Sözcük tartışmasını işe yararlığıyla bitirir.|Yumurtayı kaybetmiştir.;Torunları yanlış duymuştur.;Yabancı sözcük kullanır.|ne dersen de, yenir
+sec|Son yanıt ({"Supper"}) neden gülümsetir?|Sözcük tartışmasını işe yararlığıyla bitirir.|Yumurtayı kaybetmiştir.;Torunları soruyu yanlış duyup gitmiştir.;Yabancı sözcük kullanır.|ne dersen de, yenir
 [test]
 esle|Viking armağanını eşleştir.|{sky}=gökyüzü;{window}=pencere;{husband}=koca;{egg}=yumurta||Kuzeyden
 sirala|“Kapıyı yabancılara asla açma.”|{Never open the door to strangers.}|{foreigners}|{stranger}
@@ -241,7 +241,7 @@ sirala|“Sözcük yalnız yer adlarında yaşıyor.”|{The word survives only 
 yaz|“Ayakta kalmak, yaşamını sürdürmek” fiilini yaz.|{survive}||{sur-vive}
 dinle|{English already had a word of its own.}|İngilizcenin zaten kendi sözcüğü vardı.|İngilizce sözcüğü ödünç aldı.;İngilizcenin tek sözcüğü kaldı.;İngilizce sözcüğü çoktan unuttu.|{of its own}
 sec|{It has ___ to mean "very good".}|{come}|{came};{gone};{become}|{has come to mean}
-sec|Örneğin son cümlesi neden etkilidir?|Bilgiyi okurun yapacağı bir işe bağlar.|Yeni bir tarih verir.;Kaynak gösterir.;Sözcüğü yineler.|{we open a window}
+sec|Örneğin son cümlesi neden etkilidir?|Bilgiyi okurun yapacağı bir işe bağlar.|Yeni bir tarih verir.;Sayfanın altına üç ayrı kaynak gösterir.;Sözcüğü yineler.|{we open a window}
 sec|{The wind was shut out.} ne demektir?|Yel dışarıda bırakıldı.|Yel içeri girdi.;Yel pencereyi kırdı.;Yel kesildi.|{shut out}
 
 @ 8|Çeviri|Ünite atölyesi
@@ -278,12 +278,12 @@ yaz|“Paketlemek, sarmak” fiilini İngilizce yaz.|{wrap}||okunmayan harf baş
 dinle|{I can't afford a new coat.}|Yeni bir paltoya param yetmiyor.|Yeni bir palto istemiyorum.;Yeni paltomu bulamıyorum.;Yeni palto sana yakışmaz.|{afford}
 [test]
 esle|“Değişmek”i eşleştir.|{change}=başkalaşmak;{vary}=yere göre farklı olmak;{swap}=değiş tokuş;{get changed}=üstünü değiştirmek||Dört yol
-sec|Yanlış tabela dükkâna nasıl yaradı?|Düzeltmeye gelenler alışveriş etti.|Kimse dükkânı görmedi.;Kadın tabelayı sattı.;Dede ücret almadı.|{nobody left without buying}
+sec|Yanlış tabela dükkâna nasıl yaradı?|Düzeltmeye gelenler alışveriş etti.|Kimse dükkânı görmedi.;Kadın tabelayı sattı.;Dede yaptığı iş için ücret almadı.|{nobody left without buying}
 sirala|“Senin yerinde olsam beklerdim.”|{I would wait if I were you.}|{am}|{if I were you}
 dinle|{Prices vary from shop to shop.}|Fiyatlar mağazadan mağazaya değişir.|Mağazalar fiyatları düşürdü.;Fiyatlar her gün artıyor.;Mağaza adları değişti.|{vary}
 sec|{He is paid ___ the hour.}|{by}|{for};{with};{from}|saat başına
 yaz|“Çatı” sözcüğünü İngilizce yaz.|{roof}||{r-oo-f}
-sec|{They have never worked so hard.} Kimler?|yazılmayan harfler|çocuklar;müşteriler;boyacılar|{the w's}
+sec|{They have never worked so hard.} Kimler?|yazılmayan harfler|çocuklar;sessiz müşteriler;boyacılar|{the w's}
 sec|{Nobody left ___ buying something.}|{without}|{unless};{except for to};{instead}|{without} + {-ing}
 
 @@

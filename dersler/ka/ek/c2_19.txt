@@ -152,8 +152,8 @@ orn: რას აკეთებ ხვალ? = Yarın ne yapıyorsun?
 orn: ეს შეცდომა გაასწორე. = Bu yanlışı düzelt.
 orn: ექიმს უნდა უსმინო. = Hekimi dinlemelisin.
 [dene]
-sec|Çocuk kırk saniyeyi nereden biliyor?|yanlış anlaşılan rapordan|Vanoʼdan;yankıdan;okuldan|{მეცნიერმა დაწერა}
-sec|Araştırmacı yanlışı neden düzeltmez?|İnsanları dinlemeye götürüyordur.|Çocuktan korkar.;Yanlış olduğunu bilmez.;Vakti yoktur.|{არ გამისწორებია}
+sec|Çocuk kırk saniyeyi nereden biliyor?|yanlış anlaşılan rapordan|Vanoʼdan;yankıdan;okulda yaptıkları deneyden|{მეცნიერმა დაწერა}
+sec|Araştırmacı yanlışı neden düzeltmez?|İnsanları dinlemeye götürüyordur.|Çocuktan korkar.;Raporun yanlış olduğunu bilmez.;Vakti yoktur.|{არ გამისწორებია}
 [test]
 sirala|“Hekimi dinlemelisin.”|{ექიმს უნდა უსმინო.}|{უსმენ}|{უნდა} + istek
 esle|Sayıyı eşleştir.|{ოცდათვრამეტი}=38;{ოცდაცხრამეტი}=39;{ორმოცი}=40;{ოცდაერთი}=21||Yankıyı saymak
@@ -226,13 +226,13 @@ sec|Tarlanın adı neden “Kadınlarınki”dir?|Savaşta onu kadınlar sürmü
 sec|{მოკლედ} ne demektir?|kısacası|örneğin;yalnız;sonunda|{მოკლე}
 yaz|“Tarla, çayır” sözcüğünü Gürcüce yaz.|{მინდორი}||{მინდ-ორი}
 sirala|“Bu yerin adı ne?”|{ამ ადგილს რა ჰქვია?}|{ადგილი}|adı olan: {-ს}
-dinle|{დახმარება გჭირდება?}|Yardıma gereksinimin var mı?|Yardım ettin mi?;Kim yardım etti?;Yardım istemiyorum.|{გჭირდება}
+dinle|{დახმარება გჭირდება?}|Yardıma gereksinimin var mı?|Yardım ettin mi?;Sana dün kim yardım etti?;Yardım istemiyorum.|{გჭირდება}
 [test]
 esle|Cümleyi dinleyeniyle eşleştir.|{სემანტიკა}=kurul;{რატომ ჰქვია}=dede;{ვინ დაარქვა?}=çocuk;{პირადი საუბარი}=kaynakça||Kime anlatıyorsun?
 sec|Dedenin en yararlı sözü hangisidir?|{ქართულად თქვი.}|{რას სწავლობ?};{ახლა ეწერება.};{ომის დროს.}|yalınlaştırma
 sirala|“Bana daha yalın söyle.”|{უფრო მარტივად მითხარი.}|{ნელა}|{მარტივი}
 yaz|“Savaş” sözcüğünü Gürcüce yaz.|{ომი}||üç harf
-sec|{პირადი საუბარი} kaynakçada neyi gösterir?|kişisel görüşmeyi|kitabı;dergiyi;haritayı|sözlü kaynak
+sec|{პირადი საუბარი} kaynakçada neyi gösterir?|kişisel görüşmeyi|basılı kitabı;dergiyi;haritayı|sözlü kaynak
 dinle|{უფრო მარტივად მითხარი.}|Bana daha yalın söyle.|Bana daha yüksek söyle.;Bunu bir daha söyleme.;Bana yavaş söyle.|{მარტივად}
 sec|Örnek verirken hangi söz kullanılır?|{მაგალითად}|{მოკლედ};{მაინც};{თუმცა}|örneğin
 sec|{უნივერსიტეტი გჭირდება?} sorusunda gereksinimi olan kimdir?|sen|ben;o;biz|{გ-}

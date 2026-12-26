@@ -56,12 +56,12 @@ orn: ხვალ ექიმთან მივდივარ. = Yarın hekim
 orn: ამას მნიშვნელობა არ აქვს. = Bunun önemi yok.
 orn: ბავშვმა უკვე დაიძინა. = Çocuk uyudu bile.
 [dene]
-sec|Büyük oğul neden hekime gider?|Sözcüğü sözcüğüne anlamıştır.|Hastadır.;Bahçeyi satacaktır.;Hekim akrabasıdır.|{თქვენს შიგნითაა}
+sec|Büyük oğul neden hekime gider?|Sözcüğü sözcüğüne anlamıştır.|Hastadır.;Bahçeyi ona satacaktır.;Hekim akrabasıdır.|{თქვენს შიგნითაა}
 sec|“Hekime gidiyorum.”|{ექიმთან მივდივარ.}|{ექიმი მივდივარ.};{ექიმზე მივდივარ.};{ექიმში მივდივარ.}|kişinin yanına
 [test]
 sirala|“Bunun önemi yok.”|{ამას მნიშვნელობა არ აქვს.}|{არის}|sahip olmak
 esle|Oğlu çeviri yoluyla eşleştir.|büyük={სიტყვასიტყვითი};ortanca={თავისუფალი};küçük={განმარტებითი};noter={დედანი}||Üç yol
-sec|Öykünün savı hangisidir?|Bir sözcük birden çok doğru çeviriye izin verir.|Yalnız küçük oğul haklıdır.;Vasiyet yanlış yazılmıştır.;Çeviri olanaksızdır.|üç anlam
+sec|Öykünün savı hangisidir?|Bir sözcük birden çok doğru çeviriye izin verir.|Yalnız küçük oğul haklıdır.;Vasiyet baştan sona yanlış yazılmıştır.;Çeviri olanaksızdır.|üç anlam
 
 @ 3
 tablo: Kopyacının masası|Gürcüce;Türkçe|{მელანი};mürekkep|{ეტრატი};parşömen|{ბატის ფრთა};kaz tüyü|{არშია};kenar boşluğu
@@ -122,7 +122,7 @@ orn: რამდენი ხანია, აქ მუშაობთ? = Ne z
 orn: შემდეგი გაჩერება რომელია? = Sonraki durak hangisi?
 orn: ბავშვები გარეთ თამაშობენ. = Çocuklar dışarıda oynuyor.
 [dene]
-sec|Okur sonunda ne yapar?|Dışarı çıkıp okumayı sürdürür.|Kitabı geri verir.;Çevirmene kızar.;Evini satar.|{პარკში}
+sec|Okur sonunda ne yapar?|Dışarı çıkıp okumayı sürdürür.|Kitabı geri verir.;Kitabın çevirmenine kızar.;Evini satar.|{პარკში}
 sec|“Ne zamandır” nasıl sorulur?|{რამდენი ხანია}|{რომელი საათია};{რა დროს};{როდის არის}|süre
 [test]
 sirala|“Sonraki durak hangisi?”|{შემდეგი გაჩერება რომელია?}|{ბოლოს}|{შემდეგი}
@@ -152,7 +152,7 @@ orn: დღეს ძალიან ცხელა. = Bugün hava çok sıcak.
 orn: საღამოს დამირეკე. = Akşam beni ara.
 orn: გასაღები უჯრაშია. = Anahtar çekmecede.
 [dene]
-sec|Yeni onarımcı ne yapmıştır?|Notun altına not eklemiştir.|Notu silmiştir.;Defteri yakmıştır.;Müdüre vermiştir.|{მივაწერე}
+sec|Yeni onarımcı ne yapmıştır?|Notun altına not eklemiştir.|Notu silmiştir.;Defteri yakmıştır.;Defteri müdüre vermiştir.|{მივაწერე}
 sec|“Hava sıcak.”|{ცხელა.}|{ცხელი.};{ცივა.};{თბილი ვარ.}|hava durumu
 [test]
 sirala|“Akşam beni ara lütfen.”|{საღამოს დამირეკე, გეთაყვა.}|{დაურეკა}|beni ara
@@ -278,7 +278,7 @@ esle|“Bırakmak”ı eşleştir.|bavulu burada={დატოვება};elin
 sec|Bilginler neyi tartışır?|kuşun anlamını|mürekkebin fiyatını;ustanın adını;sayfanın yaşını|{რას ნიშნავს}
 sirala|“Usta lekeye kanat çizdi.”|{ოსტატმა ლაქას ფრთები მიახატა.}|{ოსტატი}|yapan: {-მა}
 dinle|{ყავას თავი დავანებე.}|Kahveyi bıraktım.|Kahveyi masaya koydum.;Kahve istiyorum.;Kahve bitti.|{თავი დაანება}
-sec|Çocuğun sözü öyküde ne işe yarar?|Görüneni yalın biçimde söyler.|Ustayı suçlar.;Bilginleri kovar.;Kuşu siler.|{დაეღვარა}
+sec|Çocuğun sözü öyküde ne işe yarar?|Görüneni yalın biçimde söyler.|Ustayı suçlar.;Bilginleri köprüden kovar.;Kuşu siler.|{დაეღვარა}
 yaz|“Özgürlük” sözcüğünü Gürcüce yaz.|{თავისუფლება}||{თავისუფ-ლება}
 sec|“İkisi de doğru” cümlesindeki iki şey nedir?|simge ve kaza|kuş ve kedi;usta ve öğrenci;sayfa ve kitap|{ორივე}
 sec|{შავი} sözcüğünün karşıtı hangisidir?|{თეთრი}|{მსხვილი};{ცხელი};{მძიმე}|siyah – beyaz

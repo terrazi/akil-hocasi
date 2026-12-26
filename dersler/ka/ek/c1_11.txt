@@ -58,8 +58,8 @@ orn: ხელსახოცი მომაწოდე. = Peçeteyi uzat.
 orn: დესერტზე რა გვაქვს? = Tatlı olarak ne var?
 orn: სანთელი ჩააქრე. = Mumu söndür.
 [dene]
-sec|Aşçı neden yüzünü çevirdi?|Kocasının oyunu onu duygulandırdı.|Yemeği yaktı.;Mum söndü.;Misafir geldi.|{ის მისი ცოლი იყო}
-sec|Komikliği en çok ne kurar?|ciddi anlatıcı ve üçüncü patates|uzun cümleler;kötü sözler;gürültü|yüksek söz, küçük nesne
+sec|Aşçı neden yüzünü çevirdi?|Kocasının oyunu onu duygulandırdı.|Dalgınlıktan bütün yemeği yaktı.;Mum söndü.;Misafir geldi.|{ის მისი ცოლი იყო}
+sec|Komikliği en çok ne kurar?|ciddi anlatıcı ve üçüncü patates|uzun cümleler;kötü sözler ve sürekli gürültü;gürültü|yüksek söz, küçük nesne
 [test]
 sirala|“Tatlı olarak ne var bugün?”|{დღეს დესერტზე რა გვაქვს?}|{ვინ}|{დესერტზე}
 esle|Gülüşü yönüyle eşleştir.|{დაცინვა}=yukarıdan aşağı;{ღიმილი}=karşıdakine doğru;{თანაგრძნობა}=yan yana;{ირონია}=ters yönden||Dört gülüş
@@ -126,7 +126,7 @@ orn: ნუ დასცინი! = Alay etme!
 orn: ეს ჩანთა მსუბუქია. = Bu çanta hafif.
 orn: მეზობელი დამეხმარა. = Komşu bana yardım etti.
 [dene]
-sec|Dede sandığa neden taş koydu?|Boş olduğu anlaşılmasın diye|Taş sattığı için;Sandık uçmasın diye;Yol yapmak için|{მსუბუქი}
+sec|Dede sandığa neden taş koydu?|Boş olduğu anlaşılmasın diye|Pazarda gizlice taş sattığı için;Sandık uçmasın diye;Yol yapmak için|{მსუბუქი}
 sec|“Benimle alay ediyor.”|{დამცინის}|{დასცინის};{ეცინება};{მიცინებს}|{მ-}
 [test]
 esle|Fiili anlamıyla eşleştir.|{იცინის}=gülüyor;{იღიმის}=gülümsüyor;{დასცინის}=alay ediyor;{ეცინება}=gülesi geliyor||Gülmek
@@ -192,7 +192,7 @@ orn: სახელი დამავიწყდა. = Adı unuttum.
 orn: დღეს თავისუფალი ვარ. = Bugün boşum.
 orn: კიდევ ერთი, გთხოვთ. = Bir tane daha lütfen.
 [dene]
-sec|Küçük Davit annesiyle nasıl konuştu?|bir kuzenin çevirisiyle|yazıyla;işaretle;hiç konuşmadı|Gürcüceyi unutmuştu
+sec|Küçük Davit annesiyle nasıl konuştu?|bir kuzenin çevirisiyle|yazıyla;el işaretleriyle;hiç konuşmadı|Gürcüceyi unutmuştu
 sec|“Adı unuttum.”|{სახელი დამავიწყდა.}|{სახელი დაავიწყდა.};{სახელი დავავიწყე.};{სახელს დამავიწყდა.}|{მ-}: ben
 [test]
 sirala|“Bugün ben boşum.”|{მე დღეს თავისუფალი ვარ.}|{ხარ}|{თავისუფალი}
@@ -228,13 +228,13 @@ orn: ჩემი გასაღები გაქრა! = Anahtarım yok old
 anlat: Yazma görevi: Evde küçük bir “olay” seç: biten reçel, yitik terlik, açık kalan pencere. Sekiz–on iki Gürcüce cümlelik bir tutanak yaz. Hiç gülme; son cümlede olayın gerçek nedenini, yani duyguyu ver.
 [dene]
 sec|Dede pastayı neden tek başına yedi?|Yaşını kimse saymasın diye|Çok aç olduğu için;Pasta bozulduğu için;Köpekten korktuğu için|{სანთლები}
-sec|{„აგვისტოა“} sözü ne iş görür?|Dedenin yalanını tek sözcükle bozar.|Havayı anlatır.;Tarihi bildirir.;Köpeği savunur.|ciddi anlatıcı
+sec|{„აგვისტოა“} sözü ne iş görür?|Dedenin yalanını tek sözcükle bozar.|Havayı anlatır.;Tarihi bildirir.;Bahçedeki köpeği dedeye karşı savunur.|ciddi anlatıcı
 yaz|“Tanık” sözcüğünü Gürcüce yaz.|{მოწმე}||{მო-წმე}
 sirala|“Köpek kuyruğunu sallıyor.”|{ძაღლი კუდს აქიცინებს.}|{ძაღლმა}|{კუდს}
 dinle|{ჩემი გასაღები გაქრა!}|Anahtarım yok oldu!|Anahtarım kırıldı!;Anahtarımı buldum!;Anahtar senin!|{გაქრა}
 [test]
 esle|Tutanak sözünü ev sözüyle eşleştir.|{განაცხადა}={თქვა};{აღმოაჩინეს}={იპოვეს};{ამტკიცებს}={ამბობს};{დუმს}={ხმას არ იღებს}||İki dil
-sec|Tutanak hangi satırda duyguya döner?|mumların sayılmadığı satırda|ilk satırda;köpeğin satırında;saat satırında|dönüş
+sec|Tutanak hangi satırda duyguya döner?|mumların sayılmadığı satırda|ilk satırda;köpeğin satırında;saatin yazıldığı satırda|dönüş
 sirala|“Tanık uyuduğunu ileri sürüyor.”|{მოწმე ამტკიცებს, რომ ეძინა.}|{თითქოს}|{ამტკიცებს, რომ}
 yaz|“Kuyruk” sözcüğünü Gürcüce yaz.|{კუდი}||{კუდ-ი}
 sec|Resmî bir yazıda “dedi” yerine hangisi gelir?|{განაცხადა}|{ახარხარდა};{წაიბუტბუტა};{დაიყვირა}|tutanak dili
@@ -280,10 +280,10 @@ yaz|“İzleyici” sözcüğünü Gürcüce yaz.|{მაყურებელ�
 dinle|{ვინ ბრძანდებით?}|Kimsiniz efendim?|Ne buyurdunuz?;Nerede oturuyorsunuz?;Kim geliyor?|saygı
 [test]
 esle|“Acı”yı eşleştir.|elin acıması={მეტკინა};birine acımak={შემეცოდა};biberin acısı={ცხარე};ilacın acısı={მწარე}||Dört acı
-sec|Bekçi kapıyı neden kilitlemedi?|İçeride kalabalık var sandı.|Anahtarı yoktu.;Oyuncuydu.;Uyuyakaldı.|{მეგონა}
+sec|Bekçi kapıyı neden kilitlemedi?|İçeride kalabalık var sandı.|Anahtarı yoktu.;Oyuncuydu.;Oyun bitmeden uyuyakaldı.|{მეგონა}
 sirala|“Salon dolu ve geniş.”|{დარბაზი სავსეა და ფართოა.}|{ცარიელი}|{სავსე}
 dinle|{რა თქმა უნდა!}|Elbette!|Ne dedin?;Ne istiyorsun?;Söyleme!|{რა თქმა უნდა}
-sec|Yönetmenin “yalnızca çok geniş” sözü nedir?|boşluğu nazikçe adlandırmak|ölçü bilgisi;şikâyet;yalan ifade|yüksek söz, küçük nesne
+sec|Yönetmenin “yalnızca çok geniş” sözü nedir?|boşluğu nazikçe adlandırmak|salonun ölçü bilgisi;şikâyet;yalan ifade|yüksek söz, küçük nesne
 yaz|“Dolu” sözcüğünü Gürcüce yaz.|{სავსე}||{სავს-ე}
 sec|{თითქოს ასი კაცი ___.}|{მჯდარიყო}|{ზის};{იჯდება};{დაჯექი}|sanki oturuyormuş gibi
 sec|“Elim acıdı.”|{ხელი მეტკინა.}|{ხელი შემეცოდა.};{ხელი მწარეა.};{ხელს მეტკინა.}|{მ-}

@@ -59,7 +59,7 @@ orn: Nobody can predict the weather exactly. = Havayı kimse kesin olarak bileme
 orn: There were ten of us in all. = Toplam on kişiydik.
 orn: She has a talent for languages. = Dillere yeteneği var.
 [dene]
-sec|Defter neden kesin bir sonuç vermez?|Zaten çoğu gün yağmur yağıyordu.|Diz hiç konuşmadı.;Defter kayboldu.;Nine yalan söyledi.|yüzde 78 – yüzde 70
+sec|Defter neden kesin bir sonuç vermez?|Zaten çoğu gün yağmur yağıyordu.|Diz hiç konuşmadı.;Defter kayboldu.;Nine başından beri yalan söyledi.|yüzde 78 – yüzde 70
 sec|Elinde tek bir iz var. Ne dersin?|{This may indicate that ...}|{This proves that ...};{Everybody knows that ...};{This strongly suggests that ...}|ölçü
 [test]
 esle|Sözü kanıtıyla eşleştir.|{proves}=kesin kanıt;{strongly suggests}=pek çok iz;{may indicate}=tek iz;{everybody knows}=kanıt yok||Ses düzeyi
@@ -92,7 +92,7 @@ orn: The bird has a broken wing. = Kuşun bir kanadı kırık.
 orn: That's strange behaviour for a cat. = Bu bir kedi için tuhaf bir davranış.
 orn: He'll probably be late. = Büyük olasılıkla geç kalır.
 [dene]
-sec|Lilyʼnin gözleminde eksik olan nedir?|başka bir açıklamayı denemek|renk bilgisi;sayı;yüksek ses|çivi olabilir
+sec|Lilyʼnin gözleminde eksik olan nedir?|başka bir açıklamayı denemek|kuşlar hakkında renk bilgisi;sayı;yüksek ses|çivi olabilir
 sec|{phenomena} hangisidir?|çoğul|tekil;fiil;sıfat|{phenomenon}
 [test]
 esle|Tekili çoğuluyla eşleştir.|{species}={species};{hypothesis}={hypotheses};{phenomenon}={phenomena};{tooth}={teeth}||Şaşırtan çoğullar
@@ -126,7 +126,7 @@ orn: By June the garden was full of flowers. = Haziranda bahçe çoktan çiçek 
 orn: We're moving next year. = Gelecek yıl taşınıyoruz.
 [dene]
 sec|Büyük ayaklı çocuklar neden daha iyi okur?|Yaşları daha büyüktür.|Ayakları onları hızlandırır.;Daha çok kitapları vardır.;Bu bir rastlantıdır.|ortak neden
-sec|Noorʼun deneyinde ne beklenmedikti?|Solucanlar bütün yataklara yayıldı.|Yağmur yağmadı.;Yataklar kayboldu.;Ziyaretçi gelmedi.|{in all twelve}
+sec|Noorʼun deneyinde ne beklenmedikti?|Solucanlar bütün yataklara yayıldı.|Yağmur yağmadı.;Yataklar ve toprak kayboldu.;Ziyaretçi gelmedi.|{in all twelve}
 [test]
 esle|Soruyu özet cümlesiyle eşleştir.|{Why?}={Our garden floods.};{What did I do?}={I watched six beds.};{What did I find?}={They drained faster.};{What might it mean?}={Worms may help.}||Özet
 sirala|“Gelecek yıl taşınıyoruz.”|{We are moving next year.}|{moved}|{next year}
@@ -158,7 +158,7 @@ orn: A dog is following us. = Bir köpek bizi izliyor.
 orn: He appears to be asleep. = Uyuyor gibi görünüyor.
 [dene]
 sec|“Sabit nokta sizsiniz” ne demektir?|Salyangoz hep ona dönüyor.|Yazman hiç hareket etmiyor.;Masa ağırdır.;Deney bitti.|ev = kişi
-sec|Marul almak neyi gösterir?|Salyangozu evine kabul ettiğini|Diyete başladığını;Salata sevdiğini;Deneyi bıraktığını|nesne konuşur
+sec|Marul almak neyi gösterir?|Salyangozu evine kabul ettiğini|Diyete başladığını;Salata sevdiğini;Yaptığı deneyi bıraktığını|nesne konuşur
 [test]
 sirala|“Bir köpek bizi izliyor.”|{A dog is following us.}|{watch}|{follow}
 sec|{He ___ to be very tired.}|{appears}|{looks like};{is appear};{apologises}|{appear to}
@@ -221,20 +221,20 @@ orn: It was raining, but we went anyway. = Yağmur yağıyordu ama yine de gitti
 orn: I'll record the numbers. = Sayıları kaydedeceğim.
 anlat: Yazma görevi: Bir hafta küçük bir şeyi izle (bir gölge, bir kuş, komşunun ışığı). Dört cümlelik soğuk bir İngilizce özet yaz; sonra tek bir dipnotla gerçek nedenini sezdir. Dipnotta en çok on sözcük kullan.
 [dene]
-sec|{I waited anyway.} neyi ele verir?|gözlemcinin kediyi sevdiğini|yağmurun durduğunu;kedinin geldiğini;saatin bozulduğunu|tek sıcak satır
+sec|{I waited anyway.} neyi ele verir?|gözlemcinin kediyi sevdiğini|yağmurun durduğunu;kedinin geldiğini;elindeki saatin bozulduğunu|tek sıcak satır
 sec|{over fourteen evenings} ne demektir?|on dört akşam boyunca|on dördüncü akşam;on dört akşam önce;akşam on dörtte|süre
 yaz|“Varış, geliş” sözcüğünü İngilizce yaz.|{arrival}||{arrive} → {arrival}
 sirala|“Yağmur yağıyordu ama yine de gittik.”|{It was raining, but we went anyway.}|{because}|{anyway}
 dinle|{I'll record the numbers.}|Sayıları kaydedeceğim.|Sayıları unutacağım.;Numaraları arayacağım.;Sayıları okuyacağım.|{record}
 [test]
 esle|Bölümü cümlesiyle eşleştir.|bulgu={On twelve of them};yorum={This may indicate};sınır={one cat, one window};dipnot={I waited anyway.}||İskelet
-sec|{one observer, who likes the cat} neden dürüsttür?|Yanlı olabileceğini söyler.|Kediyi över.;Sayıyı artırır.;Yağmuru açıklar.|sınırlılık
+sec|{one observer, who likes the cat} neden dürüsttür?|Yanlı olabileceğini söyler.|Kediyi över.;Sayıyı artırır.;Yağan yağmuru açıklar.|sınırlılık
 sirala|“Dükkân bir ile iki arasında kapalı.”|{The shop is closed between one and two.}|{to}|{between … and}
 yaz|“Kaydetmek” fiilini İngilizce yaz.|{record}||{re-cord}
 dinle|{The cat appeared at six.}|Kedi altıda göründü.|Kedi altıda uyudu.;Kedi altı yaşında.;Kedi kayboldu.|{appear}
 sec|Soğuk karşılığı hangisidir: {I watched}|{was observed}|{I saw};{I loved};{he came}|edilgen
 sec|{a sense ___ time}|{of}|{for};{to};{in}|zaman duygusu
-sec|Özet neden dipnottan önce gelir?|Sıcak satırın gücü soğuktan doğar.|Kısa olduğu için;Kural öyle dediği için;Kedi beklediği için|karşıtlık
+sec|Özet neden dipnottan önce gelir?|Sıcak satırın gücü soğuktan doğar.|Kısa olduğu için;Yazım kuralı öyle dediği için;Kedi beklediği için|karşıtlık
 
 @ 8|Çeviri|Ünite atölyesi
 anlat: Özetteki kalıplardan üçüyle küçük bir gözlem tümcesi kur, sonra aynısını fiillerle yaz.
@@ -274,7 +274,7 @@ yaz|“Kurşun kalem” sözcüğünü İngilizce yaz.|{pencil}||{pen-cil}
 dinle|{Look it up in the dictionary.}|Sözlükte ara.|Sözlüğü kaldır.;Sözlüğe bakma.;Sözlük nerede?|{look up}
 [test]
 esle|“Aramak”ı eşleştir.|yitik anahtar={look for};telefon={call};sözlük={look up};bütün ev={search}||Dört arama
-sec|{Grandfather, every year after seventy, going down.} ne anlatır?|Yaşlandıkça boyunun kısaldığını|Merdivenden indiğini;Yaşının azaldığını;Evden ayrıldığını|çizgiler
+sec|{Grandfather, every year after seventy, going down.} ne anlatır?|Yaşlandıkça boyunun kısaldığını|Merdivenden indiğini;Yaşının azaldığını;O yıl evinden ayrıldığını|çizgiler
 sirala|“Duvar resimlerle kaplıydı.”|{The wall was covered in pictures.}|{of}|{covered in}
 dinle|{They searched the whole house.}|Bütün evi aradılar.|Bütün evi sattılar.;Bütün evi boyadılar.;Evin her yerini sevdiler.|{search}
 sec|{The dog, once.} neden gülümsetir?|Köpeğin de boyu ölçülmüştür.|Köpek yazı yazmıştır.;Köpek kapıyı kırmıştır.;Köpek adamı ısırmıştır.|liste sürprizi
@@ -286,5 +286,5 @@ sec|{a one-line answer} ne demektir?|tek satırlık yanıt|bir satır sonra;tek 
 sec|{He appears ___ asleep.}|{to be}|{being};{is};{be}|{appear to}
 esle|Sözcüğü anlamıyla eşleştir.|{wing}=kanat;{nail}=çivi;{lettuce}=marul;{ink}=mürekkep||Yeni sözler
 sirala|“Pencereyi açık bırakabilir misiniz?”|{Could you leave the window open?}|{let}|{leave open}
-dinle|{Nobody can predict the weather.}|Havayı kimse önceden bilemez.|Hava kimseye uymaz.;Kimse dışarı çıkmaz.;Hava çok güzel.|{predict}
+dinle|{Nobody can predict the weather.}|Havayı kimse önceden bilemez.|Hava kimseye uymaz.;Bu havada kimse dışarı çıkmaz.;Hava çok güzel.|{predict}
 sec|Beatrix Potterʼın 1897ʼde okunan yazısı ne üstüneydi?|mantar sporları|tavşanlar;salyangozlar;kelebekler|{Linnean Society}

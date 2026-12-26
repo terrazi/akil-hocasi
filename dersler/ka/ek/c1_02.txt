@@ -28,7 +28,7 @@ orn: მატარებელი დაგვიანებით მოვ�
 orn: ნუ მაჯავრებ! = Bana öykünme! Takılma!
 [dene]
 sec|{რაფერ ხარ?} ölçünlü dilde nasıl söylenir?|{როგორ ხარ?}|{სად ხარ?};{ვინ ხარ?};{საიდან ხარ?}|batı ağızları
-sec|Tako neden yirmi yıl sonra özür diliyor?|Bir kez Zuraʼnın ağzına gülmüştü.|Telefonu açmamıştı.;Mektubu yitirmişti.;Zuraʼyı tanımamıştı.|{ერთხელ გაიცინე}
+sec|Tako neden yirmi yıl sonra özür diliyor?|Bir kez Zuraʼnın ağzına gülmüştü.|Telefonu açmamıştı.;Mektubu yitirmişti.;Onu sokakta görüp hiç tanımamıştı.|{ერთხელ გაიცინე}
 [test]
 esle|Ağızdaki sözü ölçünlüsüyle eşleştir.|{რაფერ}={როგორ};{აქანე}={აქ};{ბოვში}={ბავშვი};{შააშინა}={შეაშინა}||Köyden kente
 sirala|“Tren gecikmeyle geldi.”|{მატარებელი დაგვიანებით მოვიდა.}|{წავიდა}|{დაგვიანებით}
@@ -59,7 +59,7 @@ orn: ბებია ბრინჯს არჩევს. = Nine pirinç ayık
 orn: სახლში „ნუცას“ მეძახიან. = Evde bana “Nutsa” derler.
 orn: კალამი, რომლითაც ვწერ, მამისაა. = Yazdığım kalem babamındır.
 [dene]
-sec|Nine öyküdeki kadını neden tanımadı?|Yazar onu değil, yalnız ağzını yazmıştı.|Adı değişikti.;Öykü çok kısaydı.;Yazar fısıltıyla okumuştu.|{ეს სხვა ქალია}
+sec|Nine öyküdeki kadını neden tanımadı?|Yazar onu değil, yalnız ağzını yazmıştı.|Adı değişikti.;Öykü çok kısaydı.;Yazar öyküyü fısıltıyla ve hızla okumuştu.|{ეს სხვა ქალია}
 sec|Son öyküde ninenin sesi neden daha güçlü?|Az ama yerinde konuşuyor.|Her sözcüğü bozuk yazılmış.;Hiç susmuyor.;Büyük harflerle yazılmış.|{მხოლოდ სამჯერ}
 [test]
 sirala|“Yazar ninesine öyküsünü okudu.”|{მწერალმა ბებიას მოთხრობა წაუკითხა.}|{წაიკითხა}|ona: {წა-უ-}
@@ -127,7 +127,7 @@ orn: გეთანხმები, ოღონდ ერთი კითხ�
 orn: ხვალ მოვალ, უფრო ზუსტად, ხვალ საღამოს. = Yarın geleceğim, daha doğrusu yarın akşam.
 orn: გთხოვთ, კიდევ ერთხელ გაიმეორეთ. = Lütfen bir kez daha yineleyin.
 [dene]
-sec|{„ხელი უკვე აწეული მაქვს“} neden önemli?|Lado bir daha kaldırmadığı elini kaldırmış.|Kolu ağrıyor.;Öğretmen onu görmüyor.;Dersten çıkmak istiyor.|ana metindeki öykü
+sec|{„ხელი უკვე აწეული მაქვს“} neden önemli?|Lado bir daha kaldırmadığı elini kaldırmış.|Kolu ağrıyor.;Öğretmen onu görmüyor.;Yorulduğu için bir an önce dersten çıkmak istiyor.|ana metindeki öykü
 sec|“Yalnız, şu koşulla ki” hangisidir?|{ოღონდ}|{ამიტომ};{მაშინ};{თითქოს}|sınır çizer
 [test]
 sirala|“Sana katılıyorum, yalnız bir sorum var.”|{გეთანხმები, ოღონდ ერთი კითხვა მაქვს.}|{რადგან}|{ოღონდ}
@@ -158,7 +158,7 @@ orn: ამას ქართულად რა ჰქვია? = Buna Gürc�
 orn: ძაღლი ეზოში გაიყვანე. = Köpeği avluya çıkar.
 orn: სასწრაფოდ დამირეკე! = Beni acele ara!
 [dene]
-sec|Mariamʼın defterindeki not neden gülümsetir?|Yitmekte olanın kent dili olduğunu düşünüyor.|Yazısı çok kötü.;Defteri boş bırakmış.;Nataliaʼnın adını unutmuş.|roller değişti
+sec|Mariamʼın defterindeki not neden gülümsetir?|Yitmekte olanın kent dili olduğunu düşünüyor.|Yazısı çok kötü.;Defteri boş bırakmış.;Nataliaʼnın adını unutup yanlış ad yazmış.|roller değişti
 sec|“Buna sizde ne denir?” hangisidir?|{თქვენთან ამას რა ჰქვია?}|{თქვენთან ეს ვინ არის?};{თქვენთან ამას რა უნდა?};{თქვენთან ეს სად არის?}|{ჰქვია}
 [test]
 sirala|“Köpeği avluya çıkar.”|{ძაღლი ეზოში გაიყვანე.}|{გაიტანე}|canlı
@@ -224,8 +224,8 @@ orn: შენიშვნა ბოლოში დაწერე. = Notu sona
 orn: დირექტორი ყველას მიესალმა. = Müdür herkesi selamladı.
 anlat: Yazma görevi: Ailende ya da köyünde duyduğun bir sözcük seç (Türkçe de olabilir). Altı satırlık bir madde yaz, açıklamalar Gürcüce olsun. Sonra maddeyi bir büyüğüne okut: “Bu doğru mu?” diye sor ve yanıtını nota ekle.
 [dene]
-sec|Maddenin en değerli satırı hangisidir?|gerçekten söylenmiş örnek|sözcüğün türü;sayfa numarası;yazarın adı|{მაგალითი}
-sec|{შენიშვნა} ne işe yarar?|kullanım uyarısı ekler|yeri gösterir;kişiyi tanıtır;sözcüğü siler|not
+sec|Maddenin en değerli satırı hangisidir?|gerçekten söylenmiş örnek|sözcüğün türü;maddenin sayfa numarası;yazarın adı|{მაგალითი}
+sec|{შენიშვნა} ne işe yarar?|kullanım uyarısı ekler|yeri gösterir;yazan kişiyi tanıtır;sözcüğü siler|not
 yaz|“Not” (açıklama) sözcüğünü Gürcüce yaz.|{შენიშვნა}||{შენიშვნ-ა}
 sirala|“Bu sözcük yalnız dağda kullanılır.”|{ეს სიტყვა მხოლოდ მთაში იხმარება.}|{ხმარობს}|edilgen
 dinle|{შენიშვნა ბოლოში დაწერე.}|Notu sona yaz.|Notu başa yaz.;Son notu sil.;Notu bana oku.|{ბოლოში}
@@ -274,7 +274,7 @@ yaz|“Vatan” sözcüğünü Gürcüce yaz.|{სამშობლო}||{ს�
 dinle|{სადაური ხართ?}|Nerelisiniz?|Neredesiniz?;Nereye gidiyorsunuz?;Kimsiniz?|{სადაური}
 [test]
 esle|“Memleket”i eşleştir.|yöre={კუთხე};ülke={ქვეყანა};vatan={სამშობლო};nereli={სადაური}||Dört kapı
-sec|Çocuğun yanıtı neden şaşırtır?|“Burası” gökyüzüdür, kimsenin memleketi değildir.|Çocuk Berlinʼlidir.;Çocuk soruyu duymamıştır.;Uçak yere inmiştir.|{აქაური}
+sec|Çocuğun yanıtı neden şaşırtır?|“Burası” gökyüzüdür, kimsenin memleketi değildir.|Çocuk Berlinʼlidir.;Çocuk anlamadığı soruyu hiç duymamıştır.;Uçak yere inmiştir.|{აქაური}
 dinle|{გვერდით ბავშვი მომიჯდა.}|Yanıma bir çocuk oturdu.|Çocuğun yanına oturdum.;Yanımdaki çocuk kalktı.;Çocuğu yanıma çağırdım.|{მომიჯდა}
 sirala|“Vatanımı çok özlüyorum.”|{სამშობლო ძალიან მენატრება.}|{მომწონს}|{მენატრება}
 sec|“Memleket neresi?” diye kibarca nasıl sorarsın?|{სადაური ბრძანდებით?}|{ქვეყანა სად არის?};{სამშობლო რა არის?};{კუთხე გაქვთ?}|nereli

@@ -29,7 +29,7 @@ sec|Dayı neden adının yazılmasını ister?|Bilgi ondan alınmıştır.|Ünl�
 [test]
 sirala|“Genellikle geceleri çalışır.”|{She usually works at night.}|{work}|{usually} + {-s}
 esle|Aracı diliyle eşleştir.|{-r}=Türkçe;{be}=AAE;{usually}=ölçünlü İngilizce;{right now}=şu an||Alışkanlık
-dinle|{Say it again, slowly.}|Bir daha söyle, yavaşça.|Hiç söyleme.;Hızlı söyle.;Kime söyledin?|{again}
+dinle|{Say it again, slowly.}|Bir daha söyle, yavaşça.|Hiç söyleme.;Bir daha söyle, hızlıca.;Kime söyledin?|{again}
 
 @ 2
 tablo: The AAB verse|Dize;İşi|{A};derdi söyle|{A};yinele, biraz değiştir|{B};çevir
@@ -87,7 +87,7 @@ orn: Entry is free on Sundays. = Pazar günleri giriş bedava.
 orn: Practise for ten minutes a day. = Günde on dakika alıştırma yap.
 orn: We clapped for a long time. = Uzun süre alkışladık.
 [dene]
-sec|Bay James “bedava” derken hangi sorudan kaçar?|yerin boş olup olmadığından|saatten;müzikten;addan|{free}
+sec|Bay James “bedava” derken hangi sorudan kaçar?|yerin boş olup olmadığından|saatten;çalan müziğin adından;addan|{free}
 sec|“Bitkin” hangisidir?|{exhausted}|{exhibited};{expected};{extended}|çok, çok yorgun
 [test]
 sirala|“Pazar günleri giriş bedava.”|{Entry is free on Sundays.}|{in}|gün: {on}
@@ -118,7 +118,7 @@ orn: Have you ever seen snow? = Hiç kar gördün mü?
 orn: I'll ring you back in ten minutes. = On dakika sonra seni geri ararım.
 orn: I read every one of your letters. = Mektuplarının her birini okudum.
 [dene]
-sec|Dede kırk altı sözcüğü neden bu kadar kolay verir?|Unutmamış, yalnız sorulmamıştır.|Kitaptan okur.;Uydurur.;Öğretmeni vermiştir.|{You never asked}
+sec|Dede kırk altı sözcüğü neden bu kadar kolay verir?|Unutmamış, yalnız sorulmamıştır.|Cebindeki küçük kitaptan gizlice okur.;Uydurur.;Öğretmeni vermiştir.|{You never asked}
 sec|{Have you ___ been to Van?}|{ever}|{never not};{always yet};{once ever}|soruda “hiç”
 [test]
 sirala|“Hiç kar gördün mü?”|{Have you ever seen snow?}|{never}|soruda {ever}
@@ -185,7 +185,7 @@ orn: You're not allowed to park here. = Buraya park etmenize izin yok.
 orn: The books are on the top shelf. = Kitaplar en üst rafta.
 orn: Stand in the middle of the circle. = Dairenin ortasında dur.
 [dene]
-sec|Dairenin tam ortasında ne yazılıdır?|ruhun derinleştiğini söyleyen dize|sanatçının adı;kitaplığın saatleri;bir harita|“Irmaklar”
+sec|Dairenin tam ortasında ne yazılıdır?|ruhun derinleştiğini söyleyen dize|sanatçının adı;kitaplığın açılış saatleri;bir harita|“Irmaklar”
 sec|{You're not allowed ___ smoke here.}|{to}|{for};{of};{at}|{allowed to}
 [test]
 sirala|“Kitaplar en üst rafta.”|{The books are on the top shelf.}|{shelves}|tek raf
@@ -230,12 +230,12 @@ sirala|“Bunu daha önce hiç yapmadım.”|{I have never done this before.}|{d
 dinle|{I'm stuck on question four.}|Dördüncü soruda takıldım.|Dört soruyu bitirdim.;Dördüncü soru kolaydı.;Soruları dörde böl.|{stuck}
 [test]
 esle|Adımı yapanla eşleştir.|A=Bay Daniel;soru=salondaki ses;B=yanıt;{That's your third line}=sunucu||Üçüncü dize
-sec|Karısının mırıldandığı şarkı neyin şarkısıdır?|birlikte ettikleri dansın|bir ninninin;otobüsün;okulun|{danced to}
+sec|Karısının mırıldandığı şarkı neyin şarkısıdır?|birlikte ettikleri dansın|bir ninninin;otobüste çalan radyonun;okulun|{danced to}
 sirala|“Dördüncü soruda takıldım.”|{I am stuck on question four.}|{in}|{stuck on}
 yaz|“Kızgın” sözcüğünü İngilizce yaz.|{angry}||{angr-y}
 sec|{"It's raining." "So it ___."}|{is}|{does};{rains is};{has}|yankı
 dinle|{The song we danced to.}|Dans ettiğimiz şarkı.|Şarkı söyleyip dans ettik.;Dans edelim mi?;Bu şarkıyla uyuruz.|{danced to}
-sec|Bay Daniel neden Marttan beri takılmıştı?|Yanıtı biliyor ama görmüyordu.|Şarkıyı unutmuştu.;Karısı susmuştu.;Kalemi yoktu.|{So it is}
+sec|Bay Daniel neden Marttan beri takılmıştı?|Yanıtı biliyor ama görmüyordu.|Şarkının sözlerini unutmuştu.;Karısı susmuştu.;Kalemi yoktu.|{So it is}
 sec|{They ___ married since 1980.}|{have been}|{are};{were};{be been}|{since} + {have been}
 
 @ 8|Çeviri|Ünite atölyesi
@@ -289,4 +289,4 @@ sec|{She's as busy ___ a bee.}|{as}|{than};{like as};{so}|{as ... as}
 esle|Sözcüğü anlamıyla eşleştir.|{broom}=süpürge;{shelf}=raf;{corner}=köşe;{parcel}=paket||Yeni sözler
 sirala|“Yolculuktan sonra yorgunsunuzdur.”|{You must be tired after the journey.}|{to}|{must} + yalın
 dinle|{I'll ring you back.}|Seni geri ararım.|Seni aradım mı?;Zili çaldım.;Geri dönme.|{ring back}
-sec|Langston Hughesʼun küllerinin bir bölümü nerededir?|Harlemʼde bir kitaplığın girişinde|Londraʼda bir parkta;Mississippi ırmağında;Parisʼte bir müzede|“Irmaklar”
+sec|Langston Hughesʼun küllerinin bir bölümü nerededir?|Harlemʼde bir kitaplığın girişinde|Londraʼda eski bir parkın girişinde;Mississippi ırmağında;Parisʼte bir müzede|“Irmaklar”

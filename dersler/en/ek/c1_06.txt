@@ -59,8 +59,8 @@ orn: Fold your shirt neatly, please. = Gömleğini düzgünce katla lütfen.
 orn: I left my umbrella behind. = Şemsiyemi geride bıraktım.
 orn: It's twenty past nine. = Saat dokuzu yirmi geçiyor.
 [dene]
-sec|Annenin giysi katlaması neden güçlü bir ayrıntıdır?|Umutsuzlukta düzeni koruyuşunu gösterir.|Giysiler pahalıdır.;Zaman çoktur.;Bavul küçüktür.|ölçülü ses
-sec|{people without a home} neden yeğlenir?|Önce kişiyi, sonra durumu söyler.|Daha kısadır.;Daha eskidir.;Daha resmîdir.|etiket değil
+sec|Annenin giysi katlaması neden güçlü bir ayrıntıdır?|Umutsuzlukta düzeni koruyuşunu gösterir.|Giysiler pahalıdır.;Yola çıkmaya daha çok zaman vardır.;Bavul küçüktür.|ölçülü ses
+sec|{people without a home} neden yeğlenir?|Önce kişiyi, sonra durumu söyler.|Daha kısadır.;Daha eskidir.;Ötekinden çok daha resmîdir.|etiket değil
 [test]
 sirala|“Şemsiyemi geride bıraktım.”|{I left my umbrella behind.}|{forgot}|{leave behind}
 dinle|{It's ten past two.}|Saat ikiyi on geçiyor.|Saat ona iki var.;Saat ikiye on var.;Saat onu iki geçiyor.|{past}
@@ -123,12 +123,12 @@ orn: What a pity you can't come! = Gelememen ne yazık!
 orn: Don't worry, it happens. = Üzülme, olur böyle şeyler.
 orn: The library is on the second floor. = Kütüphane ikinci katta.
 [dene]
-sec|Bay Doyle adamı nasıl utandırmadı?|“Arkadaş” oyununu bozmadan yer gösterdi.|Yüksek sesle okudu.;Ona gözlük aldı.;Konuyu değiştirdi.|{Then bring him.}
+sec|Bay Doyle adamı nasıl utandırmadı?|“Arkadaş” oyununu bozmadan yer gösterdi.|Gazeteyi herkese yüksek sesle okudu.;Ona gözlük aldı.;Konuyu değiştirdi.|{Then bring him.}
 sec|{Mine were always in my pocket.} neyi bildirir?|Ben de aynısını yaptım.|Gözlüğüm kayboldu.;Cebim büyüktü.;Gözlük takmam.|tanıma
 [test]
 sirala|“Gelememen ne yazık!”|{What a pity you can't come!}|{how}|{What a pity}
 sec|{Tell her ___ at the door.}|{to wait}|{wait};{waiting};{that wait}|{tell} + kişi + {to}
-dinle|{I'm only asking for a friend.}|Yalnızca bir arkadaş için soruyorum.|Arkadaşımı arıyorum.;Tek arkadaşım sensin.;Bir arkadaş istiyorum.|gizli anlam
+dinle|{I'm only asking for a friend.}|Yalnızca bir arkadaş için soruyorum.|Eski bir arkadaşımı arıyorum.;Tek arkadaşım sensin.;Bir arkadaş istiyorum.|gizli anlam
 
 @ 5
 tablo: A fair bargain|Gives;Needs|sokak çocukları: harfler;ekmek|o: ekmek;harfler|{free};{fed}|{hungry};{not free}
@@ -155,7 +155,7 @@ orn: The bank is just round the corner. = Banka hemen köşede.
 orn: How much do I owe you? = Size borcum ne kadar?
 orn: Hold out your hand. = Elini uzat.
 [dene]
-sec|Yaşlı adam sözcüğü neden saydı?|Kendi verdiği armağanı tanıdı.|Konuşma sıkıcıydı.;Para istiyordu.;Yanlış arıyordu.|{ship}
+sec|Yaşlı adam sözcüğü neden saydı?|Kendi verdiği armağanı tanıdı.|Konuşma sıkıcıydı.;Para istiyordu.;Konuşmada yanlış arıyordu.|{ship}
 sec|Anlatıcı konuşmacıyı nasıl tanıdı?|elini uzatışından|sesinden;giysisinden;adından|{the way he held out his hand}
 [test]
 sirala|“Size borcum ne kadar?”|{How much do I owe you?}|{many}|{owe}
@@ -228,7 +228,7 @@ orn: It took me an hour to find it. = Onu bulmak bir saatimi aldı.
 orn: I prefer walking to driving. = Yürümeyi araba kullanmaya yeğlerim.
 anlat: Şimdi sen: Büyüklerinden birine adını kimin, neden koyduğunu sor (izin alıp kaydet). Sonra İngilizce altı–sekiz cümleyle özetle; en az bir kez {She was called ... by ...} kullan.
 [dene]
-sec|{Now we can begin.} neden en sondadır?|Kişi ancak adıyla var sayılınca kayıt anlamlıdır.|Kaset yeni takılmıştır.;Arşivci geç kalmıştır.;Mikrofon açılmıştır.|ad
+sec|{Now we can begin.} neden en sondadır?|Kişi ancak adıyla var sayılınca kayıt anlamlıdır.|Kaset yeni takılmıştır.;Arşivci o gün kayda bir saat geç kalmıştır.;Mikrofon açılmıştır.|ad
 sec|“Kırk Bir Numara” neyin yerini almıştı?|kişinin adının|makinenin;evin;kasetin|fabrika
 dinle|{It took you ten seconds.}|On saniyeni aldı.|On saniye geç kaldın.;On saniye bekle.;On kez söyledin.|{it took you}
 sirala|“Adınızı yanlış mı söyledim?”|{Did I get your name wrong?}|{bad}|{get ... wrong}
@@ -240,8 +240,8 @@ dinle|{How would you like to be called?}|Size nasıl hitap edelim?|Bizi neden ar
 sirala|“Onu bulmak bir saatimi aldı.”|{It took me an hour to find it.}|{for}|{It took me}
 yaz|“Fabrika” sözcüğünü İngilizce yaz.|{factory}||{fact-ory}
 sec|{I prefer reading ___ watching television.}|{to}|{than};{from};{over than}|{prefer ... to}
-sec|{Nobody got it wrong.} sözündeki ince alay nedir?|Numara doğru söylenir ama kimseyi anlatmaz.|Fabrika çok iyidir.;Matematik kolaydır.;Herkes adını bilir.|{Number Forty-One}
-sec|Arşivci nasıl güven kazandı?|Adı yineleyerek doğru söyledi.|Hızlı konuştu.;Yeni bir ad verdi.;Kutuyu kapattı.|{Again.}
+sec|{Nobody got it wrong.} sözündeki ince alay nedir?|Numara doğru söylenir ama kimseyi anlatmaz.|Fabrika herkese çok iyi davranmaktadır.;Matematik kolaydır.;Herkes adını bilir.|{Number Forty-One}
+sec|Arşivci nasıl güven kazandı?|Adı yineleyerek doğru söyledi.|Hızlı konuştu.;Kadına yeni bir ad verdi.;Kutuyu kapattı.|{Again.}
 
 @ 8|Çeviri|Ünite atölyesi
 anlat: Özetteki kalıplardan üçüyle kendi okuma öykünü anlat: Önceden nasıldı, kim ısrar etti, sonunda ne oldu?
@@ -274,20 +274,20 @@ soz: along = boyunca
 anlat: Not sıradan bir nottur; onu ağırlaştıran, otuz yıl okunmamış olmasıdır. {Back soon} sözü artık iki anlam taşır. Metin hiçbir duygunun adını vermez.
 anlat: Yazma görevi: Biri uzun yıllar sonra bir yazıyı ilk kez okuyabiliyor. On–on iki İngilizce cümle yaz: Yazı çok sıradan olsun, yük okurun yüreğinde kalsın.
 [dene]
-sec|Adam ilk akşam neden sustu?|İstediği sözcükler evdeki kutudaydı.|Soruyu duymadı.;Sözcük bilmiyordu.;Öğretmeni sevmedi.|{a small tin}
+sec|Adam ilk akşam neden sustu?|İstediği sözcükler evdeki kutudaydı.|Soruyu duymadı.;Sözcük bilmiyordu.;Yeni öğretmeni bir türlü sevmedi.|{a small tin}
 sec|“Oğlum lisede okuyor.”|{My son is at high school.}|{My son reads high school.};{My son is reading at high school.};{My son recites high school.}|okul
 sirala|“Üniversitede ne okudun?”|{What did you study at university?}|{read}|{study}
 yaz|“Dinozor” sözcüğünü İngilizce yaz.|{dinosaur}||{dino-saur}
 dinle|{He recited the whole poem.}|Bütün şiiri ezberden okudu.|Bütün şiiri yazdı.;Şiirin bir bölümünü sildi.;Şiiri kitaptan okudu.|{recite}
 [test]
 esle|“Okumak”ı eşleştir.|kitap={read};bölüm={study};ezberden şiir={recite};okul düzeyi={be at school}||Dört okuma
-sec|{Back soon.} notu öyküde neden dokunaklıdır?|Yazan artık dönmeyecek olabilir.|Yazısı kötüdür.;Dükkân kapalıdır.;Not yenidir.|{His wife had left them}
+sec|{Back soon.} notu öyküde neden dokunaklıdır?|Yazan artık dönmeyecek olabilir.|Yazısı kötüdür.;Dükkân yıllardır kapalıdır.;Not yenidir.|{His wife had left them}
 sirala|“Bana bir öykü oku lütfen.”|{Read me a story, please.}|{study}|{read}
 dinle|{She did not press him.}|Üstelemedi.|Onu itmedi.;Ona basmadı.;Onu dinlemedi.|{press}
 sec|{Three people stayed ___ after class.}|{behind}|{back of};{after};{rest}|kalmak
 yaz|“Fatura” (iş) sözcüğünü İngilizce yaz.|{invoice}||{in-voice}
 sec|{Start ___.} (herhangi bir yerden)|{anywhere}|{nowhere};{everywhere};{somewhere of}|fark etmez
-sec|{That's one.} son sözü neyi sezdirir?|Kutudaki bütün notları okuyacak.|Tek not vardır.;Ders bitmiştir.;Notu beğenmemiştir.|sıradakiler
+sec|{That's one.} son sözü neyi sezdirir?|Kutudaki bütün notları okuyacak.|Tek not vardır.;Ders bitmiştir.;Yazılan notu beğenmemiştir.|sıradakiler
 
 @@
 sec|{My uncle ___ have a moustache.} (artık yok)|{used to}|{would};{kept};{was always}|durum

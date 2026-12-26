@@ -93,7 +93,7 @@ orn: It's your turn to do the washing-up. = Bulaşık sırası sende.
 orn: I accept your offer. = Önerinizi kabul ediyorum.
 [dene]
 sec|Max pazarlığı neden kaybettirdi?|Tek isteğe razı oldu.|Bağırdı.;Annesine kızdı.;Bulaşığı yıkadı.|{You settled too early}
-sec|{An idea struck her.} ne demektir?|Aklına bir düşünce geldi.|Ona biri vurdu.;Grev yaptı.;Saat çaldı.|{strike}
+sec|{An idea struck her.} ne demektir?|Aklına bir düşünce geldi.|Sokakta ona biri vurdu.;Grev yaptı.;Saat çaldı.|{strike}
 [test]
 esle|Fiili gücüyle eşleştir.|{beg}=yalvarmak;{request}=rica etmek;{demand}=diretmek;{order}=buyurmak||Merdiven
 sirala|“Otobüs sürücüleri grevde.”|{The bus drivers are on strike.}|{in}|{on strike}
@@ -159,7 +159,7 @@ orn: She waved from the window. = Pencereden el salladı.
 orn: It's a quarter past four. = Saat dördü çeyrek geçiyor.
 [dene]
 sec|{Is five a mob?} sorusu neyi yıkar?|babanın seçtiği sözcüğü|kadının mektubunu;camı;fabrikanın kapısını|sayı sıfatı söker
-sec|Çizmeler neyi sezdirir?|Babanın fabrikaya gideceğini|Yağmur yağdığını;Çocuğun üşüdüğünü;Misafir geleceğini|nesne konuşur
+sec|Çizmeler neyi sezdirir?|Babanın fabrikaya gideceğini|Yağmur yağdığını;Çocuğun soğukta üşüdüğünü;Misafir geleceğini|nesne konuşur
 [test]
 sirala|“Pencereden el salladı.”|{She waved from the window.}|{waited}|{wave}
 sec|{I asked if ___ help me.}|{she could}|{could she};{she can to};{can she}|düz sıra
@@ -192,7 +192,7 @@ orn: Have you seen her recently? = Onu son zamanlarda gördün mü?
 orn: We're having guests tonight. = Bu akşam konuklarımız var.
 [dene]
 sec|Charlotte Brontë neden perdenin arkasına saklandı?|Beklenmedik konuktan çekindi.|Oyun oynuyordu.;Gaskellʼden korkuyordu.;Üşümüştü.|çekingenlik
-sec|“İyi birinin izindesin” sözü Peterʼe ne sağlar?|Çekingenliğini onurlandırır.|Onu azarlar.;İşten çıkarır.;Güldürür yalnız.|{in good company}
+sec|“İyi birinin izindesin” sözü Peterʼe ne sağlar?|Çekingenliğini onurlandırır.|Onu azarlar.;Onu hemen işten çıkarır.;Güldürür yalnız.|{in good company}
 [test]
 sirala|“Kedi koltuğun arkasında saklanıyor.”|{The cat is hiding behind the sofa.}|{of}|{behind}
 esle|Fiili geçmişiyle eşleştir.|{hide}={hid};{shut}={shut};{lean}={leaned};{forget}={forgot}||Geçmiş
@@ -229,7 +229,7 @@ orn: The dog attacked the postman's bag. = Köpek postacının çantasına sald�
 orn: My brother is a very good cook. = Erkek kardeşim çok iyi bir aşçıdır.
 anlat: Şimdi sen konuş: Bugün duyduğun gürültülü bir haberi ya da dedikoduyu seç. Dört soruyu yüksek sesle sor ve yanıtla. Sonra haberi yirmi saniyede, yansız fiillerle ver: {said, asked for, wrote}.
 [dene]
-sec|{The cook will.} yanıtı neyi savunur?|Doğru kişinin okuması yeter.|Herkes okumalıdır.;Aşçı kızacaktır.;Bezelye ucuzdur.|amaç
+sec|{The cook will.} yanıtı neyi savunur?|Doğru kişinin okuması yeter.|Herkes okumalıdır.;Aşçı kızacaktır.;Bezelye bu yıl çok ucuzdur.|amaç
 sec|“Daha az araba”|{fewer cars}|{less cars};{few cars than};{little cars}|sayılan
 dinle|{There are fewer cars on Sundays.}|Pazarları daha az araba var.|Pazarları hiç araba yok.;Pazar arabaları pahalı.;Pazarları yeni arabalar var.|{fewer}
 sirala|“Daha az bezelye istediler.”|{They asked for fewer peas.}|{less}|{ask for}
@@ -277,7 +277,7 @@ soz: across = karşıya; bir yandan öbür yana
 anlat: Çocuk yalan mı söyledi, çeviri mi yaptı? Fiili değiştirdi: {disgrace} → {wondering}, {looked across} → {asked after him}. On bir adımlık yol, dokuz yıllık küslükten uzun geldi.
 anlat: Yazma görevi: İki küs kişi arasında söz taşıyan birinin öyküsünü on–on iki İngilizce cümlede yaz. En az üç aktarma fiili kullan; birini yolda değiştir. Son cümlede aracı gereksiz kalsın.
 [dene]
-sec|Çocuk işini neden kaybetti?|Kardeşler doğrudan konuşmaya başladı.|Yalanı ortaya çıktı.;Dükkân kapandı.;Çok yavaştı.|{Nobody needed me}
+sec|Çocuk işini neden kaybetti?|Kardeşler doğrudan konuşmaya başladı.|Söylediği yalan ortaya çıktı.;Dükkân kapandı.;Çok yavaştı.|{Nobody needed me}
 sec|“Kardeşimle iyi geçinirim.”|{I get on well with my brother.}|{I agree well with my brother.};{I make a deal with my brother.};{I ask after my brother.}|{get on}
 sirala|“Sana bu konuda katılıyorum.”|{I agree with you about this.}|{to}|{agree with}
 yaz|“Tezgâh” sözcüğünü İngilizce yaz.|{counter}||{count-er}
@@ -287,7 +287,7 @@ esle|“Anlaşmak”ı eşleştir.|aynı düşünce={agree};geçinmek={get on};p
 sec|{By the sixth I had begun to translate.} Çocuk neyi çeviriyordu?|sert fiilleri|yabancı dili;fiyatları;adımları|yumuşatma
 sirala|“Aynı dükkânı paylaşıyorlardı.”|{They shared the same shop.}|{parted}|{share}
 dinle|{Let's make a deal.}|Hadi anlaşalım.|Hadi yemek yapalım.;Hadi gidelim.;Hadi tartışalım.|{deal}
-sec|Son cümledeki tartışma neden iyi haberdir?|Artık doğrudan konuşuyorlar.|Para kazandılar.;Şeker ucuzdu.;Çocuk büyüdü.|{argued}
+sec|Son cümledeki tartışma neden iyi haberdir?|Artık doğrudan konuşuyorlar.|Birlikte para kazandılar.;Şeker ucuzdu.;Çocuk büyüdü.|{argued}
 yaz|“Paylaşmak” fiilini İngilizce yaz.|{share}||{sh-are}
 sec|{They argued ___ the bill.}|{about}|{on to};{for of};{at}|{argue about}
 sec|{He never used to wonder.} ne demektir?|Eskiden hiç merak etmezdi.|Merak etmeye alışık değil.;Merakı hiç kullanmadı.;Hiç şaşırmadı bugün.|{used to}

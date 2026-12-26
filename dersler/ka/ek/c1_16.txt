@@ -57,7 +57,7 @@ orn: მაღაზია იქვეა, სადგურთან. = Dükk
 orn: ისევ იგივე კითხვა! = Yine aynı soru!
 [dene]
 sec|{„მამაჩემი მეზღვაური იყო“} hangi penceredir?|okur|biçim;tarih;yazar|kendi yaşamı
-sec|Biçimci eleştirmen neye bakar?|sözcük sayısına ve sesine|savaşa;babasına;balıklara|{ითვლის}
+sec|Biçimci eleştirmen neye bakar?|sözcük sayısına ve sesine|savaşa;babasına;yazarın balık sevgisine|{ითვლის}
 [test]
 esle|Eleştirmeni penceresiyle eşleştir.|{ითვლის}=biçim;{თარიღს კითხულობს}=tarih;{მამას იხსენებს}=okur;{თევზებს ხედავს}=çocuk||Dört bakış
 sirala|“Balıklar şimdi uyuyor.”|{თევზებს ახლა სძინავთ.}|{თევზები}|{-ს სძინავთ}
@@ -124,7 +124,7 @@ orn: მაგალითი მომიყვანე. = Bana bir örnek ver
 orn: ფილმი ორ საათს გაგრძელდა. = Film iki saat sürdü.
 orn: ამას ხვალ შევამოწმებ. = Bunu yarın denetleyeceğim.
 [dene]
-sec|Levan sunumuna neden duraklayarak başladı?|Konusunu göstererek anlatmak için|Unuttuğu için;Heyecanlandığı için;Su içtiği için|örnek
+sec|Levan sunumuna neden duraklayarak başladı?|Konusunu göstererek anlatmak için|Unuttuğu için;Kalabalıktan heyecanlandığı için;Su içtiği için|örnek
 sec|Hangi başlık en sağlamdır?|{თორმეტი ლექსი ერთი სოფლიდან}|{ხალხური ლექსი};{ქართული ლიტერატურა};{ყველა ლექსი}|dar ama sağlam
 [test]
 sirala|“Film iki saat sürdü.”|{ფილმი ორ საათს გაგრძელდა.}|{ორი}|süre: {-ს}
@@ -154,8 +154,8 @@ orn: გადავიფიქრე, არ მივდივარ. = Vazge
 orn: სინათლე ვინ ჩააქრო? = Işığı kim söndürdü?
 orn: ხელი ასწიე, თუ იცი. = Biliyorsan elini kaldır.
 [dene]
-sec|Otar neden “unuttum” der?|Ninesinin yaptığını sürdürür ve saklar.|Gerçekten unutmuştur.;Torununa kızmıştır.;Işık bozuktur.|sevgi kılık değiştirir
-sec|Son iki cümle neden gelecek zamandadır?|Halkanın süreceğini göstermek için|Yanlışlıkla;Bilimkurgu olduğu için;Torun küçük olduğu için|{დაწერს, ასწევს}
+sec|Otar neden “unuttum” der?|Ninesinin yaptığını sürdürür ve saklar.|Gerçekten unutmuştur.;Yaramazlık yapan torununa kızmıştır.;Işık bozuktur.|sevgi kılık değiştirir
+sec|Son iki cümle neden gelecek zamandadır?|Halkanın süreceğini göstermek için|Yanlışlıkla;Bilimkurgu olduğu için;Torun geçmiş zamanı bilmediği için|{დაწერს, ასწევს}
 [test]
 sirala|“Işığı kim söndürdü?”|{სინათლე ვინ ჩააქრო?}|{ჩაქრა}|{ჩააქრო}
 esle|Kişiyi penceresiyle eşleştir.|{ნიკა}=biçim;{სალომე}=tarih;{ლუკა}=okur;{ოთარი}=yazar||Dört ses
@@ -190,7 +190,7 @@ orn: შენი საყვარელი ფერი რომელია
 orn: ორი კილო ვაშლი, გთხოვთ. = İki kilo elma lütfen.
 [dene]
 sec|Nozadze ilk cildinde neyi inceledi?|renkleri|yıldızları;atları;uyağı|1953
-sec|Yolcunun bavulu neden ağırdır?|Bir şiir üstüne ciltlerce not vardır.|Taş taşır.;Altın kaçırır.;Giysi doludur.|{მხოლოდ ფერებია}
+sec|Yolcunun bavulu neden ağırdır?|Bir şiir üstüne ciltlerce not vardır.|Taş taşır.;İçinde gümrükten kaçırdığı altın vardır.;Giysi doludur.|{მხოლოდ ფერებია}
 [test]
 sirala|“Bavul çok ağır.”|{ჩემოდანი ძალიან მძიმეა.}|{მსუბუქია}|{მძიმე}
 esle|Soruyu okulla eşleştir.|{როგორ არის გაკეთებული?}=biçimci;{როდის და ვისთვის?}=tarihsel;{მკითხველი სად არის?}=okur odaklı;{რა უნდოდა ავტორს?}=niyet||Okullar
@@ -224,7 +224,7 @@ orn: ბებია ზღაპარს მიყვება. = Ninem bana m
 anlat: Dinleme görevi: Kaydı ikinci kez dinle, tabloyu kendi sözlerinle doldur. Sonra bir masal kaydında (ya da ninenin anlattığı bir öyküde) iki dakika boyunca {და} say ve sonucu ölçülü bir savla yaz.
 [dene]
 sec|Bir sayfada ortalama kaç {და} vardı?|on iki|yirmi;iki;on|{საშუალოდ}
-sec|Hocanın savı nedir?|“Ve” anlatıcının soluk alma yeridir.|“Ve” gereksizdir.;Masallar uzundur.;Öğrenciler dikkatsizdir.|{ჩასუნთქვაა}
+sec|Hocanın savı nedir?|“Ve” anlatıcının soluk alma yeridir.|“Ve” gereksizdir.;Masallar uzundur.;Öğrenciler “ve”ye hiç dikkat etmez.|{ჩასუნთქვაა}
 dinle|{შეამჩნიეთ რამე?}|Bir şey fark ettiniz mi?|Bir şey yediniz mi?;Bir şey söylediniz mi?;Bir şey unuttunuz mu?|{შეამჩნიეთ}
 sirala|“Ninem bana masal anlatıyor.”|{ბებია ზღაპარს მიყვება.}|{ლექსი}|{ზღაპარი}
 yaz|“Masal” sözcüğünü Gürcüce yaz.|{ზღაპარი}||{ზღაპ-არი}
@@ -234,7 +234,7 @@ sec|Hoca savını hangi sözle ölçülü kılar?|{შეიძლება ი�
 sirala|“Ortalama sekiz saat uyurum.”|{საშუალოდ რვა საათი მძინავს.}|{საათები}|{საშუალოდ}
 dinle|{კეთილი იყოს თქვენი მობრძანება.}|Hoş geldiniz.|Güle güle.;Kolay gelsin.;İyi ki doğdunuz.|karşılama
 yaz|“Ortalama” sözcüğünü Gürcüce yaz.|{საშუალოდ}||{შუა}: orta
-sec|Öğrencinin sorusu neden iyi bir itirazdır?|Başka bir açıklama önerir.|Hocayı güldürür.;Dersi bitirir.;Sayıyı düzeltir.|karşı açıklama
+sec|Öğrencinin sorusu neden iyi bir itirazdır?|Başka bir açıklama önerir.|Hocayı güldürür.;Dersi bitirir.;Hocanın verdiği sayıyı düzeltir.|karşı açıklama
 sec|{მთხრობელ___ უყვარს.}|{ს}|{ი};{მა};{ის}|seven
 sec|Bu dersin yöntemi nedir?|sayıp yorumlamak|ezberlemek;çevirmek;yarıştırmak|olgu → sav
 

@@ -87,7 +87,7 @@ orn: What's wrong with the car? = Arabanın nesi var?
 orn: She took a photograph of us. = Fotoğrafımızı çekti.
 orn: I've never felt better. = Kendimi hiç bu kadar iyi hissetmemiştim.
 [dene]
-sec|Menüdeki yanlış nedir?|Aşçı, kızartan değil kızartılan olmuş.|Fiyat eksik.;Yemek adı yok.;Sözcükler büyük harfli.|{by}
+sec|Menüdeki yanlış nedir?|Aşçı, kızartan değil kızartılan olmuş.|Yemeğin fiyatı yanlış satıra yazılmış.;Yemek adı yok.;Sözcükler büyük harfli.|{by}
 sec|Zamanın sonsuzluğu hangisidir?|{eternity}|{infinity};{identity};{quantity}|sonsuz zaman
 [test]
 sirala|“Arabanın nesi var?”|{What is wrong with the car?}|{of}|{wrong with}
@@ -118,7 +118,7 @@ orn: Is this seat yours or mine? = Bu yer senin mi, benim mi?
 orn: I fell asleep and missed my stop. = Uyuyakaldım ve durağımı kaçırdım.
 orn: Write it on the back of the envelope. = Zarfın arkasına yaz.
 [dene]
-sec|Biletin arkasında ne yazılıdır?|onun birinci, kadının ikinci dizesi|bir telefon numarası;yargıcın kararı;özgün şiir|{his first and then hers}
+sec|Biletin arkasında ne yazılıdır?|onun birinci, kadının ikinci dizesi|bir telefon numarası;yargıcın açıkladığı son karar;özgün şiir|{his first and then hers}
 sec|{That umbrella isn't ___.} (benimki)|{mine}|{my};{me};{mines}|adsız
 [test]
 sirala|“Zarfın arkasına yaz.”|{Write it on the back of the envelope.}|{in}|{on the back of}
@@ -153,7 +153,7 @@ orn: Is this a good moment to talk? = Konuşmak için uygun mu?
 orn: It's a small flat. Still, I like it. = Küçük bir daire. Yine de seviyorum.
 [dene]
 sec|{Still, I like it.} cümlesinde {still} nedir?|yine de|hâlâ;durgun;kımıldamadan|cümle başında
-sec|“Bir. Onlara sordum.” sözünü okur nasıl anlar?|Artık ikinci fincanı koymuyor.|Fincanlar kırıldı.;Konuk gelecek.;Çay bitti.|{cups}
+sec|“Bir. Onlara sordum.” sözünü okur nasıl anlar?|Artık ikinci fincanı koymuyor.|Fincanların ikisi de kırıldı.;Konuk gelecek.;Çay bitti.|{cups}
 [test]
 sirala|“Ne konuşalım?”|{What shall we talk about?}|{of}|{talk about}
 esle|{still} sözcüğünün işini eşleştir.|{The sea is still.}=durgun;{It is still raining.}=hâlâ;{Still, I like it.}=yine de;{Keep still!}=kımıldama||Tek sözcük
@@ -232,7 +232,7 @@ sirala|“Bisiklet için para biriktiriyorum.”|{I am saving up for a bicycle.}
 yaz|“Atasözü” sözcüğünü İngilizce yaz.|{proverb}||{pro-verb}
 sec|{The water ___ ice.}|{became}|{became to};{becomes to};{has became}|{become} + ad
 dinle|{Every little helps.}|Her azın yararı olur.|Küçükler yardım etti.;Bana biraz yardım et.;Küçük bir ricam var.|{every little}
-sec|Üçüncü ses neden “ninemin gölü yoktu” der?|İmgeyi neden bıraktığını açıklamak için|Göl sevmediği için;Atasözünü unuttuğu için;Vanʼı bilmediği için|kendi yaşamı
+sec|Üçüncü ses neden “ninemin gölü yoktu” der?|İmgeyi neden bıraktığını açıklamak için|Göl sevmediği için;Atasözünü unuttuğu için;Van Gölüʼnün nerede olduğunu bilmediği için|kendi yaşamı
 sec|Bu bilmece sadakat üzerine ne söyler?|Neye sadık kalındığına göre değişir.|Tek bir sadık çeviri vardır.;Atasözleri çevrilemez.;Radyo çeviri için uygun değildir.|bakış açısı
 
 @ 8|Çeviri|Ünite atölyesi
@@ -273,7 +273,7 @@ yaz|“Yelken” sözcüğünü İngilizce yaz.|{sail}||dört harf
 dinle|{My mother had a cold.}|Annem nezleydi.|Annem üşüyordu.;Hava soğuktu.;Annem sert biriydi.|{have a cold}
 [test]
 esle|“Taşımak”ı eşleştir.|çantayı={carry};yeni eve={move};yükü araçla={transport};tarihi={bear}||Dört taşıyış
-sec|Nine yanlışı neden düzeltmedi?|Çocuklar salyangozları çizmişti.|Yanlışı bilmiyordu.;Kitabı yoktu.;Şarkıyı sevmiyordu.|{You had already drawn them}
+sec|Nine yanlışı neden düzeltmedi?|Çocuklar salyangozları çizmişti.|Yanlışı kendisi de bilmiyordu.;Kitabı yoktu.;Şarkıyı sevmiyordu.|{You had already drawn them}
 sirala|“Mektup tarih taşımıyor.”|{The letter bears no date.}|{carries it}|ağırbaşlı: {bear}
 dinle|{I telephoned her at once.}|Hemen ona telefon ettim.|Ona bir kez telefon ettim.;O bana telefon etti.;Telefonu kapattım.|{at once}
 sec|Anlatıcı sonunda hangi sözcüğü söyler?|{snails}|{sails};{ships};{silver}|geri koyar
@@ -286,4 +286,4 @@ sec|{I'd rather ___ than wait.}|{walk}|{to walk};{walking};{walked}|yalın fiil
 esle|Sözcüğü anlamıyla eşleştir.|{kettle}=çaydanlık;{lake}=göl;{snail}=salyangoz;{pocket}=cep||Yeni sözler
 sirala|“Hepsi bu mu?”|{Is that all there is?}|{what}|{all there is}
 dinle|{This coat belongs to my brother.}|Bu palto kardeşimin.|Bu paltoyu kardeşim aldı.;Kardeşim palto istiyor.;Bu palto kardeşime uymuyor.|{belongs to}
-sec|Blakeʼin kitap levhalarından bugün ne biliniyor?|avuç içi kadar tek bir parça|eksiksiz bir takım;yalnız bir çizim;hiçbir şey|bakır
+sec|Blakeʼin kitap levhalarından bugün ne biliniyor?|avuç içi kadar tek bir parça|eksiksiz bir levha takımı;yalnız bir çizim;hiçbir şey|bakır

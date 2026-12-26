@@ -54,7 +54,7 @@ orn: ზარი რეკავს, კარი გააღე. = Zil çalı
 orn: შემოდგომაზე ფოთლები ცვივა. = Sonbaharda yapraklar dökülür.
 orn: წუხელ უცნაური ხმა გავიგონე. = Dün gece tuhaf bir ses duydum.
 [dene]
-sec|Anlatıcı neyi duydu?|gürültüden sonraki sessizliği|gök gürültüsünü;zili;komşusunu|kırılan ses
+sec|Anlatıcı neyi duydu?|gürültüden sonraki sessizliği|gök gürültüsünü;zili;yan dairedeki komşusunu|kırılan ses
 sec|Hangi sözcük fısıldar?|{შრიალი}|{გრგვინვა};{ღრუბელი};{ზარი}|{შ}
 [test]
 sirala|“Dün gece tuhaf bir ses duydum.”|{წუხელ უცნაური ხმა გავიგონე.}|{ხმას}|nesne yalın
@@ -119,7 +119,7 @@ orn: ფული გყოფნის? = Paran yetiyor mu?
 orn: ნელა იარე, ყინულია. = Yavaş yürü, buz var.
 orn: ამინდი სწრაფად იცვლება. = Hava çabuk değişiyor.
 [dene]
-sec|Salomeʼye göre topuk onarılırsa ne olur?|Ritim kaybolur, düzyazı kalır.|Kar durur.;Şiir uzar.;Ayakkabı küçülür.|{პროზა}
+sec|Salomeʼye göre topuk onarılırsa ne olur?|Ritim kaybolur, düzyazı kalır.|Kar durur.;Şiir bir sayfa daha uzar.;Ayakkabı küçülür.|{პროზა}
 sec|{ფული ___?} (Paran yetiyor mu?)|{გყოფნის}|{ყოფნის მე};{ვყოფნი};{ყოფნა}|sana
 [test]
 sirala|“Yavaş yürü, yolda buz var.”|{ნელა იარე, გზაზე ყინულია.}|{სწრაფად}|{ნელა}
@@ -155,7 +155,7 @@ sec|{ავტობუსი ათი წუთ___ გვიან მოვ�
 [test]
 sirala|“Acele etme, zamanımız var.”|{ნუ ჩქარობ, დრო გვაქვს.}|{არა}|yasak: {ნუ}
 esle|Ritmi anlamıyla eşleştir.|{ხუთი, ოთხი, ხუთი}=bir kayıp;{ოთხი, ოთხი, ოთხი, ოთხი}=bir bekleyiş;{სიჩუმე}=boş ev;{ლექსი}=geri dönen ses||İosebʼin kulağı
-sec|Kadın saati neden onartmadan geri alır?|Beklediğine geç kalmak istemez.|Parası yoktur.;Saat bozulmuştur.;İosebʼe kızmıştır.|üç dakika
+sec|Kadın saati neden onartmadan geri alır?|Beklediğine geç kalmak istemez.|Parası yoktur.;Saat onarılamayacak kadar bozulmuştur.;İosebʼe kızmıştır.|üç dakika
 
 @ 6
 tablo: İki kitabın arası|Yıl;Kitap|1914;birinci kitap|1919;{„არტისტული ყვავილები“}
@@ -181,7 +181,7 @@ orn: ხელი მომეცი, აქ სრიალაა. = Elini ver,
 orn: ეს ძნელი კითხვაა. = Bu zor bir soru.
 orn: ზღვა დღეს მშვიდია. = Deniz bugün sakin.
 [dene]
-sec|{კაფია} nedir?|doğaçlama, uyaklı söz düellosu|bir sofra yemeği;bir saat türü;bir halk dansı|Pşavi
+sec|{კაფია} nedir?|doğaçlama, uyaklı söz düellosu|bayramda yenen bir sofra yemeği;bir saat türü;bir halk dansı|Pşavi
 sec|{ძნელი} sözünün atışmadaki uyağı hangisidir?|{ხელი}|{დიდი};{ქუდი};{თავი}|{-ელი}
 [test]
 sirala|“Elini ver, yol zor.”|{ხელი მომეცი, გზა ძნელია.}|{ხელს}|buyrukta nesne yalın
@@ -224,7 +224,7 @@ sirala|“Dün tiyatroda iyi bir oyun izledik.”|{გუშინ თეატ�
 dinle|{ღრმად ისუნთქე.}|Derin soluk al.|Soluğunu tut.;Derin uyudun.;Hızlı yürü.|{ღრმად}
 [test]
 esle|İşareti soluğuyla eşleştir.|{წერტილი}=uzun;{მძიმე}=kısa;{სამი წერტილი}=askıda;{კითხვის ნიშანი}=yükselen||Noktalama
-sec|Yönetmen hangi okuyuşu seçer?|Salonun soluğunu kesen okuyuşu|En hızlı okuyuşu;En kısa okuyuşu;Birinci okuyuşu|{აღარ სუნთქავს}
+sec|Yönetmen hangi okuyuşu seçer?|Salonun soluğunu kesen okuyuşu|En hızlı okuyuşu;En kısa ve en sade okuyuşu;Birinci okuyuşu|{აღარ სუნთქავს}
 sirala|“Burada bir virgül eksik.”|{აქ ერთი მძიმე აკლია.}|{მძიმეს}|eksik olan yalın
 yaz|“Tiyatro oyunu” sözcüğünü Gürcüce yaz.|{პიესა}||{პიეს-ა}
 sec|Gürcücede soluğun yeri neden bu denli önemlidir?|Söz sırası özgürdür.|Sözcükler kısadır.;Harfler eğridir.;Soru eki çoktur.|esnek dizim
@@ -275,7 +275,7 @@ sirala|“Çocuk düştü ama ağlamadı.”|{ბავშვი დაეცა
 dinle|{პური ცოტა მრუდე იყო.}|Ekmek biraz eğriydi.|Ekmek çok azdı.;Ekmek yanmıştı.;Ekmek yumuşaktı.|{მრუდე}
 sec|Niko kıza nasıl öğretti?|Kapıya ritmi vurarak|Bağırarak;Mektup yazarak;Ekmeği düzelterek|{ოთხი}
 yaz|“Eğri” sözcüğünü Gürcüce yaz.|{მრუდე}||{მრუდ-ე}
-sec|Son cümle neyi öne çıkarır?|İlk günün kusuru önemsizdir, ritim öğrenilmiştir.|Ekmek satılmamıştır.;Niko yanılmıştır.;Fırıncı dönmüştür.|{საზომი კი – სწორი}
+sec|Son cümle neyi öne çıkarır?|İlk günün kusuru önemsizdir, ritim öğrenilmiştir.|Ekmeklerin hepsi o sabah satılmamıştır.;Niko yanılmıştır.;Fırıncı dönmüştür.|{საზომი კი – სწორი}
 sec|{ფოთოლი ხიდან ___.}|{ჩამოვარდა}|{ჩავარდა შიგ};{დამივარდა};{ადგა}|yukarıdan
 
 @@

@@ -25,7 +25,7 @@ orn: What else do you need? = Başka neye gereksinimin var?
 orn: The bottle is empty. = Şişe boş.
 orn: Who else is coming? = Başka kim geliyor?
 [dene]
-sec|{That suggests biscuits.} neyi söyler?|Kanıt vardır ama kesin değildir.|Bisküvi önerilir.;Kesinlikle bisküvidir.;Bisküvi yoktur.|{suggest}
+sec|{That suggests biscuits.} neyi söyler?|Kanıt vardır ama kesin değildir.|Bisküvi önerilir.;Kanıt kesindir, bisküvidir.;Bisküvi yoktur.|{suggest}
 sec|{There ___ crumbs on the floor.}|{are}|{is};{was};{be}|çoğul
 [test]
 sirala|“Başka kim geliyor?”|{Who else is coming?}|{other}|{else}
@@ -153,7 +153,7 @@ orn: I had my hair cut yesterday. = Dün saçımı kestirdim.
 orn: Did you lock the door? = Kapıyı kilitledin mi?
 orn: I'm not sure. = Emin değilim.
 [dene]
-sec|Çerçevedeki ikinci sayfa neyin fotoğrafıdır?|aynı yaprağın öteki yüzünün|annenin;sağlık ocağının;meclisin|{the other}
+sec|Çerçevedeki ikinci sayfa neyin fotoğrafıdır?|aynı yaprağın öteki yüzünün|annenin;köydeki sağlık ocağının;meclisin|{the other}
 sec|{I had my photo ___.} (çektirdim)|{taken}|{take};{took};{taking}|{have} + nesne + 3. biçim
 [test]
 sirala|“Dün saçımı kestirdim.”|{I had my hair cut yesterday.}|{cutting}|yaptırmak
@@ -187,7 +187,7 @@ orn: Whose coat is this? = Bu kimin paltosu?
 orn: The box is made of wood. = Kutu tahtadan.
 orn: Could you mind my bag for a minute? = Çantama bir dakika göz kulak olur musunuz?
 [dene]
-sec|Anlatılana göre tomar nereye saklandı?|bir elma tezgâhının altına|bir kiliseye;Millʼin şapkasına;bir trene|1866
+sec|Anlatılana göre tomar nereye saklandı?|bir elma tezgâhının altına|bir kiliseye;Millʼin silindir şapkasına;bir trene|1866
 sec|{Everybody ___ me knew.} (benim dışımda)|{but}|{and};{so};{by}|dışında
 [test]
 sirala|“Bu kimin paltosu?”|{Whose coat is this?}|{who}|{whose} + ad
@@ -224,7 +224,7 @@ orn: The kitchen smells of bread. = Mutfak ekmek kokuyor.
 orn: It doesn't matter. = Önemli değil.
 anlat: Konuşma görevi: Bir arkadaşınla gerçek ama küçük bir anlaşmazlık seç (pencere açık mı, tatil nerede). İkişer cümleyle savunun, yer değiştirin, karşı tarafın en iyi cümlesiyle başlayın. Üçüncü turda {What if we ...?} ile bir üçüncü yol kurun.
 [dene]
-sec|Hugo gerçekte neyi yitirmekten korkar?|babasının kokusunu|parasını;garajı;ninesini|{smells of Dad}
+sec|Hugo gerçekte neyi yitirmekten korkar?|babasının kokusunu|parasını;garajı;ninesinin sevgisini|{smells of Dad}
 sec|Ninenin önerisi hangi türdendir?|üçüncü yol|korkuluk;ödünsüz ret;soru sayma|{keep the seat}
 yaz|“Anı, bellek” sözcüğünü İngilizce yaz.|{memory}||{memor-y}
 sirala|“Mutfak ekmek kokuyor.”|{The kitchen smells of bread.}|{like}|{smell of}
@@ -236,7 +236,7 @@ sirala|“Senin için en önemlisi ne?”|{What matters most to you?}|{matter}|{
 yaz|“Koltuk, oturacak yer” sözcüğünü İngilizce yaz.|{seat}||dört harf
 sec|{The car won't ___.} (çalışmıyor)|{start}|{work it};{begin on};{matter}|motor
 dinle|{What if we walk?}|Ya yürüsek?|Neden yürüdük?;Ne zaman yürürüz?;Yürüyemeyiz.|{what if}
-sec|Yer değiştirmek neden “oyun değildir”?|Gizli kalan gerçeği söyletir.|Sandalyeler kırılır.;Süre tutulur.;Ödül vardır.|{Then it matters more.}
+sec|Yer değiştirmek neden “oyun değildir”?|Gizli kalan gerçeği söyletir.|Sandalyeler kırılır.;Süre tutulur.;Kazanana küçük bir ödül vardır.|{Then it matters more.}
 sec|{It ___ ten pounds.}|{costs}|{pays};{matters};{sells for a}|fiyat
 
 @ 8|Çeviri|Ünite atölyesi
@@ -283,7 +283,7 @@ dinle|{I went home on foot.}|Eve yürüyerek gittim.|Eve arabayla gittim.;Ayağ�
 sec|{two screws} neden iyi bir sondur?|Çözüm küçük ve somuttur.|Tabela satılır.;Belediye yenilir.;Araba onarılır.|zafer değil, onarım
 yaz|“Tabela, işaret” sözcüğünü İngilizce yaz.|{sign}||dört harf, {g} okunmaz
 sec|{Your jumper is on the wrong way ___.} (ters)|{round}|{ground};{down to};{back of}|ters giymek
-sec|İki yanın yolladığı fotoğraflar neden işe yaramaz?|Her biri tek yüzü gösterir.|Bulanıktır.;Renksizdir.;Geç gelir.|öteki taraf
+sec|İki yanın yolladığı fotoğraflar neden işe yaramaz?|Her biri tek yüzü gösterir.|İkisi de okunmayacak kadar bulanıktır.;Renksizdir.;Geç gelir.|öteki taraf
 
 @@
 sec|{I had my car ___.} (onarttırdım)|{repaired}|{repair};{repairing};{to repair}|{have} + nesne + 3. biçim

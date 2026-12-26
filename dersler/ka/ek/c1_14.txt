@@ -93,7 +93,7 @@ orn: ხელში რა გიჭირავს? = Elinde ne tutuyorsun?
 orn: მთავარი კარი სად არის? = Ana kapı nerede?
 orn: ხელოვნება სიყვარულია. = Sanat sevgidir.
 [dene]
-sec|Ustanın yanıtı neyi öğretir?|O anda yaptığın iş en önemlisidir.|Orta taş en ağırıdır.;Temel gereksizdir.;Taşlar aynı değildir.|{ხელში გიჭირავს}
+sec|Ustanın yanıtı neyi öğretir?|O anda yaptığın iş en önemlisidir.|Kemerdeki orta taş en ağır olandır.;Temel gereksizdir.;Taşlar aynı değildir.|{ხელში გიჭირავს}
 sec|{ხელობა} ile {ხელოვნება} arasındaki fark nedir?|zanaat – sanat|el – kol;usta – çırak;alet – taş|aynı kök
 [test]
 esle|Sözcüğü anlamıyla eşleştir.|{ხელობა}=zanaat;{ხელოსანი}=zanaatkâr;{ხელოვნება}=sanat;{ხელსაწყო}=alet||{ხელი}
@@ -160,7 +160,7 @@ orn: ეს რა წესია? = Bu nasıl kural?
 orn: ქვემოთ დახედე! = Aşağı bak!
 orn: ყვავილს ხუთი ფურცელი აქვს. = Çiçeğin beş yaprağı var.
 [dene]
-sec|Dataʼnın gözleri neden ıslandı?|Bir zamanlar aynı soruyu kendisi sormuştu.|Toz kaçtı.;Çırağa kızdı.;Çekici düşürdü.|yıllarca bekledi
+sec|Dataʼnın gözleri neden ıslandı?|Bir zamanlar aynı soruyu kendisi sormuştu.|Toz kaçtı.;Çırağa kızdı.;Elindeki ağır çekici ayağına düşürdü.|yıllarca bekledi
 sec|Altıncı yaprak neyi düşündürür?|Geleneğin değişerek yaşadığını|Çırağın sayamadığını;Taşın kırıldığını;Çiçeğin gerçek olduğunu|yanlış mı, kural mı?
 [test]
 sirala|“Çiçeğin beş yaprağı var.”|{ყვავილს ხუთი ფურცელი აქვს.}|{ფურცლები}|sayıdan sonra tekil
@@ -194,11 +194,11 @@ orn: ჩვენი გეგმა მარტივია. = Planımız basi
 orn: ფილმი როდის დასრულდება? = Film ne zaman bitecek?
 [dene]
 sec|Korogoʼnun kornişi neyi anlatır?|kilisenin yapılışını|kralın avını;bir düğünü;deniz yolculuğunu|işçiler taşta
-sec|İşçi taşı neden bırakmak istemez?|Elinde yaptığı işten başka bir şey yoktur.|Taş altındır.;Yol uzundur.;Usta kızar.|{ხელში რა გვეჭირება?}
+sec|İşçi taşı neden bırakmak istemez?|Elinde yaptığı işten başka bir şey yoktur.|Taş altındır.;Yol uzundur.;Taşı bırakırsa usta ona herkesin önünde kızar.|{ხელში რა გვეჭირება?}
 [test]
 sirala|“İşçiler evi yaptı.”|{მუშებმა სახლი ააშენეს.}|{მუშები}|yapan: {-მა}
 esle|İşi Türkçesiyle eşleştir.|{ქვას ტეხს}=taş kırıyor;{წყალს ეზიდება}=su taşıyor;{კედელს აშენებს}=duvar örüyor;{გეგმა უჭირავს}=planı tutuyor||Korniş
-sec|Bağışçı elinde ne tutar?|yapının planını|çekiç;taç;çiçek|kapı yanındaki taş
+sec|Bağışçı elinde ne tutar?|yapının planını|çekiç;taç;bir demet çiçek|kapı yanındaki taş
 
 @ 7|Yazma|Müze etiketi
 anlat: Müzede bir nesnenin yanında altı satırlık yer var. Az yer, çok dürüstlük ister: Ne biliyoruz, ne çıkarıyoruz, neyi bilmiyoruz? Örnek etiket (bu ders için yazıldı):
@@ -226,7 +226,7 @@ orn: ჩემი ძმა ცაციაა. = Erkek kardeşim solaktır.
 orn: დაახლოებით ხუთი წუთი დარჩა. = Yaklaşık beş dakika kaldı.
 anlat: Yazma görevi: Evinden eski, sıradan bir nesne seç. Sekiz–on Gürcüce cümlelik bir müze etiketi yaz: iki iz, iki çıkarım, bir “bilmiyoruz”. Övgü sıfatı kullanma; değeri iz göstersin.
 [dene]
-sec|Sahibinin solak olduğu nereden anlaşılır?|sapın sol yandan aşınmasından|diş izinden;kaşığın yaşından;onarımdan|iz → çıkarım
+sec|Sahibinin solak olduğu nereden anlaşılır?|sapın sol yandan aşınmasından|kenarda kalan diş izinden;kaşığın yaşından;onarımdan|iz → çıkarım
 sec|{სავარაუდოდ} sözcüğü neden gerekli?|Çocuğa ait olduğu kesin değildir.|Cümle uzun olsun diye.;Kaşık küçük olduğu için.;Etiket boş kalmasın diye.|ölçülü sav
 yaz|“Kaşık” sözcüğünü Gürcüce yaz.|{კოვზი}||{კოვზ-ი}
 sirala|“Masa ahşaptan yapılmış.”|{მაგიდა ხისგან არის გაკეთებული.}|{ხეზე}|{-სგან}
@@ -238,7 +238,7 @@ sirala|“Yaklaşık beş dakika kaldı.”|{დაახლოებით ხ�
 yaz|“Yaklaşık” sözcüğünü Gürcüce yaz.|{დაახლოებით}||{ახლოს}: yakın
 sec|{კოვზი ხის___ არის გაკეთებული.}|{გან}|{ზე};{თან};{ში}|-den
 dinle|{მისი გადაგდება არავის უნდოდა.}|Onu atmayı kimse istemiyordu.|Onu herkes atmak istedi.;Onu kimse bulamadı.;Onu almak yasaktı.|{გადაგდება}
-sec|Etikette “bilmiyoruz” yazmak neden iyidir?|Okur öteki cümlelere daha çok güvenir.|Yer doldurur.;Müzeyi gizler.;Ustayı küçültür.|sınır, güven verir
+sec|Etikette “bilmiyoruz” yazmak neden iyidir?|Okur öteki cümlelere daha çok güvenir.|Yer doldurur.;Müzeyi gizler.;Kaşığı yapan ustayı biraz küçültür.|sınır, güven verir
 sec|“Kenar” sözcüğü hangisidir?|{კიდე}|{კიდევ};{კიდია};{კიბე}|{კიდევ}: daha
 
 @ 8|Çeviri|Ünite atölyesi
@@ -272,14 +272,14 @@ soz: დასრულებულია = tamamlanmış, bitmiş
 anlat: “Kusur” ile “tamamlanmış” aynı ayağın iki adıdır. Usta düzeltmeyi bilir; büyük usta düzeltmemeyi de bilir. Onarımcı anlatılınca değil, oturunca anlar.
 anlat: Yazma görevi: Kusuru sayesinde sevilen bir nesnenin öyküsünü on–on iki Gürcüce cümlede yaz. En az üç ortaç kullan. Neden sevildiğini söyleme; birini o nesneye dokundur.
 [dene]
-sec|Dede ayağı neden düzeltmedi?|Çocuk sallanmayı sevdi.|Aleti kayboldu.;Zamanı yoktu.;Kusuru görmedi.|{გავიცინე}
+sec|Dede ayağı neden düzeltmedi?|Çocuk sallanmayı sevdi.|Aleti kayboldu.;Zamanı yoktu.;Kusuru kendisi hiç görmedi.|{გავიცინე}
 sec|“Saati kurdum.”|{საათი მოვმართე.}|{საათი ავაშენე.};{საათი დავაარსე.};{საათი გავშალე.}|{მომართა}
 sirala|“Dolabı kendim kurdum.”|{კარადა თვითონ ავაწყვე.}|{ავაშენე}|parça: {ააწყო}
 yaz|“Geçen yıl” nasıl yazılır?|{შარშან}||{შარ-შან}
 dinle|{ბაბუამ სკოლა დააარსა.}|Dedem bir okul kurdu.|Dedem okula gitti.;Dedem okulu boyadı.;Dedem okulda çalıştı.|{დააარსა}
 [test]
 esle|“Kurmak”ı eşleştir.|yapı={ააშენა};okul={დააარსა};saat={მომართა};sofra={გაშალა}||Dört kuruş
-sec|Onarımcı neden “tamamlanmış” dedi?|Kusurun bir işe yaradığını anladı.|Sandalye yeniydi.;Yorulmuştu.;Para istemedi.|oturunca
+sec|Onarımcı neden “tamamlanmış” dedi?|Kusurun bir işe yaradığını anladı.|Sandalye yeniydi.;Yorulmuştu.;Çocuktan para almak istemedi.|oturunca
 sirala|“Sofrayı bahçede kurduk.”|{სუფრა ბაღში გავშალეთ.}|{ავაშენეთ}|{გაშალა}
 dinle|{ერთი შეცდომა აქვს.}|Bir kusuru var.|Bir sandalyesi var.;Bir sorusu var.;Bir ayağı var.|{შეცდომა}
 sec|{ოცნება} hangi “kurmak”tır?|hayal kurmak|saat kurmak;okul kurmak;tuzak kurmak|{იოცნება}

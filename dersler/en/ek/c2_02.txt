@@ -23,8 +23,8 @@ orn: She has resigned from her job. = İşinden istifa etti.
 orn: There's a spider on the ceiling. = Tavanda bir örümcek var.
 orn: Hurry up, otherwise we'll be late. = Acele et, yoksa geç kalırız.
 [dene]
-sec|{hereby} neden boşa gider?|Zoe tavanın sahibi değildir.|Sözcük eskidir.;Max duymamıştır.;Örümcek küçüktür.|yetki
-sec|{I name this ship Daisy.} demek neden bir iştir?|Söylendiği an gemi adını alır.|Gemi yola çıkar.;Daisy konuşur.;Gemi satılır.|edimsel söz
+sec|{hereby} neden boşa gider?|Zoe tavanın sahibi değildir.|Sözcük eskidir.;Max söyleneni hiç duymamıştır.;Örümcek küçüktür.|yetki
+sec|{I name this ship Daisy.} demek neden bir iştir?|Söylendiği an gemi adını alır.|Gemi o anda yola çıkar.;Daisy konuşur.;Gemi satılır.|edimsel söz
 [test]
 esle|Hukuk dilini yalınıyla eşleştir.|{shall}={must};{notwithstanding}={even though};{the Lessee}={you};{null and void}={not valid}||Yalınlaştır
 sirala|“Acele et, yoksa geç kalırız.”|{Hurry up, otherwise we'll be late.}|{unless}|{otherwise}
@@ -53,7 +53,7 @@ orn: Is this ticket still valid? = Bu bilet hâlâ geçerli mi?
 orn: The cat is behind the sofa. = Kedi kanepenin arkasında.
 orn: Please refrain from feeding the animals. = Lütfen hayvanları beslemekten kaçının.
 [dene]
-sec|Üçüncü duyuru neden ikinciden iyidir?|Yasaklamak yerine yol gösterir.|Daha kısadır.;Daha resmîdir.;Hiç bilgi vermez.|{behind the pond}
+sec|Üçüncü duyuru neden ikinciden iyidir?|Yasaklamak yerine yol gösterir.|Daha kısadır.;Ötekinden çok daha resmîdir.;Hiç bilgi vermez.|{behind the pond}
 sec|{commence} yerine yalın dilde ne denir?|{start}|{stop};{comment};{common}|başlamak
 [test]
 esle|İkizi yalınıyla eşleştir.|{each and every}={every};{cease and desist}={stop};{true and correct}={true};{will and testament}={will}||Tek yeter
@@ -86,7 +86,7 @@ orn: The rent is due on the first. = Kira ayın birinde ödenir.
 orn: Can I get a refund? = Paramı geri alabilir miyim?
 orn: Who is liable for the damage? = Zarardan kim sorumlu?
 [dene]
-sec|Ev sahibine göre neden makul saat yoktur?|Kiracı trompete yeni başlamıştır.|Trompet çok pahalıdır.;Komşu yoktur.;Sözleşme bitmiştir.|{Tuesday}
+sec|Ev sahibine göre neden makul saat yoktur?|Kiracı trompete yeni başlamıştır.|Odadaki trompet satılmayacak kadar pahalıdır.;Komşu yoktur.;Sözleşme bitmiştir.|{Tuesday}
 sec|“Hakkımdan vazgeçiyorum.”|{I waive my right.}|{I wave my right.};{I weigh my right.};{I lease my right.}|{waive}
 [test]
 esle|Sözcüğü anlamıyla eşleştir.|{deposit}=güvence parası;{rent}=kira;{refund}=para iadesi;{breach}=aykırılık||Sözleşme
@@ -120,7 +120,7 @@ orn: Could you do me a favour? = Bana bir iyilik yapar mısın?
 orn: I need that in writing. = Onu yazılı istiyorum.
 orn: They will reply within a week. = Bir hafta içinde yanıt verecekler.
 [dene]
-sec|Noor neden maddenin çizilmesini ister?|Çiçeği zorunluluktan değil, isteyerek sulamak için|Çiçeği sevmediği için;Sözleşmeyi uzun bulduğu için;Ev sahibine kızdığı için|{favour}
+sec|Noor neden maddenin çizilmesini ister?|Çiçeği zorunluluktan değil, isteyerek sulamak için|Çiçeği sevmediği için;Sözleşmeyi okunmayacak kadar uzun bulduğu için;Ev sahibine kızdığı için|{favour}
 sec|“Bir hafta içinde”|{within a week}|{until a week};{since a week};{by a week}|süre
 [test]
 sirala|“Bana bir iyilik yapar mısın?”|{Could you do me a favour?}|{make}|{do a favour}
@@ -152,12 +152,12 @@ orn: Whoever comes first makes the tea. = İlk gelen çayı yapar.
 orn: The house is jointly owned. = Ev ortak mal.
 orn: We left the following day. = Ertesi gün ayrıldık.
 [dene]
-sec|Çit neden odun olur?|İki bahçe artık bir olmuştur.|Çürümüştür.;Kış gelmiştir.;Ağaç devrilmiştir.|{no further purpose}
+sec|Çit neden odun olur?|İki bahçe artık bir olmuştur.|Çürümüştür.;Kış gelmiştir.;Üstüne bir ağaç devrilmiştir.|{no further purpose}
 sec|{Whoever ___ last, close the door.}|{leaves}|{leave};{leaving};{to leave}|tekil
 [test]
 sirala|“İlk gelen çayı yapar.”|{Whoever comes first makes the tea.}|{come}|{whoever} + tekil
 esle|Maddeyi ardındaki şeyle eşleştir.|{the shade from one}=öğle uykusu;{looking hopeful}=umut;{until one apologises}=özür;{the fence shall be firewood}=evlilik||Maddelerin ardı
-sec|İkinci anlaşmayı kim imzalamış?|iki insan ve bir evcil hayvan|avukat ve yazman;yalnız Bay Oakes;hiç kimse|{a small paw}
+sec|İkinci anlaşmayı kim imzalamış?|iki insan ve bir evcil hayvan|bir avukat ve onun yazmanı;yalnız Bay Oakes;hiç kimse|{a small paw}
 
 @ 6
 tablo: Two good things in conflict|Plainness;Precision|{Everyone can read it.};{Nobody can misread it.}|{short};{complete}
@@ -228,7 +228,7 @@ sec|{We waited ___ midnight.}|{until}|{by};{within};{at the}|süren iş
 sirala|“Kitabı cumaya kadar geri getir.”|{Bring the book back by Friday.}|{until}|{by}
 yaz|“Ceza” sözcüğünü İngilizce yaz.|{penalty}||{pen-alty}
 dinle|{Keep it another week.}|Bir hafta daha tut.|Bir hafta sonra getir.;Başka bir gün gel.;Bu hafta okuma.|{another week}
-sec|Yeni mektup neden daha uzundur?|Seçenekleri ve nedeni de söyler.|Hukuk sözcükleri ekler.;Aynı şeyi yineler.;Kitabı özetler.|yalın ≠ kısa
+sec|Yeni mektup neden daha uzundur?|Seçenekleri ve nedeni de söyler.|Araya yeni hukuk sözcükleri ekler.;Aynı şeyi yineler.;Kitabı özetler.|yalın ≠ kısa
 sec|{outstanding} hangi iki anlama gelir?|ödenmemiş ve olağanüstü|ayakta ve dışarıda;kısa ve uzun;eski ve yeni|bağlam seçer
 sec|{There is nothing ___.}|{to pay}|{paying it};{pays};{for pay it}|{nothing to}
 
@@ -269,7 +269,7 @@ yaz|“Kural” sözcüğünü İngilizce yaz.|{rule}||{ru-le}
 dinle|{The board fell into the water.}|Pano suya düştü.|Pano sudan çıktı.;Panoyu suya koydular.;Su panoya geldi.|{fall into}
 [test]
 esle|“Uymak”ı eşleştir.|kurala={follow};bedene={fit};yakışmak={suit};renkçe={match}||Dört uyum
-sec|Son cümledeki “kaza” nedir?|Bir adamın orada huzur bulması|Bir düşme;Bir bisiklet çarpması;Panonun kırılması|anlam değişimi
+sec|Son cümledeki “kaza” nedir?|Bir adamın orada huzur bulması|Bir düşme;Bir bisikletin adama çarpması;Panonun kırılması|anlam değişimi
 sirala|“Herkes kurallara uymalı.”|{Everyone must follow the rules.}|{to}|{must} + yalın
 dinle|{These shoes don't fit.}|Bu ayakkabılar bana olmuyor.|Bu ayakkabılar bana yakışmıyor.;Bu ayakkabılar eskimiş.;Bu ayakkabılar benim değil.|{fit}
 sec|Yeni pano neyi yasaklar?|hiçbir şeyi|bisikleti;şarkıyı;oturmayı|{Look where you are}

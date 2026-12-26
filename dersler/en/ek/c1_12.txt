@@ -91,12 +91,12 @@ orn: You did that on purpose! = Bunu bilerek yaptın!
 orn: I heard footsteps on the stairs. = Merdivende ayak sesleri duydum.
 orn: Don't be frightened. = Korkma.
 [dene]
-sec|Jackʼin “bilerek” sözü neyi gizler?|kendisinin de korktuğunu|uykusunu;hastalığını;dalı kestiğini|kaçamak
+sec|Jackʼin “bilerek” sözü neyi gizler?|kendisinin de korktuğunu|uykusunu;hastalığını;dalı gizlice kestiğini|kaçamak
 sec|“Karanlıktan korkarım.”|{I'm afraid of the dark.}|{I'm afraid from the dark.};{I'm afraid the dark.};{I'm afraid at the dark.}|{of}
 [test]
 esle|Sesi kaynağıyla eşleştir.|{creak}=basamak;{drip}=musluk;{tap}=dal;{thud}=düşen kitap||Küçük sesler
 sirala|“Bunu bilerek yaptın!”|{You did that on purpose!}|{made}|{on purpose}
-dinle|{I heard footsteps on the stairs.}|Merdivende ayak sesleri duydum.|Merdivenden düştüm.;Yıldızlara baktım.;Basamakları saydım.|{footsteps}
+dinle|{I heard footsteps on the stairs.}|Merdivende ayak sesleri duydum.|Merdivenden düştüm.;Yıldızlara baktım.;Merdivenin basamaklarını saydım.|{footsteps}
 
 @ 4
 tablo: Three steps of analysis|Step;Example|ne hissettim?;{I felt shut in.}|hangi sözcük yaptı?;{"soundless"}|nasıl yaptı?;{It takes the birds away.}
@@ -224,13 +224,13 @@ orn: Everyone is asleep. = Herkes uyuyor.
 anlat: Dinleme görevi: Bu gece on dakika yalnız evini dinle. Beş sesi saatleriyle İngilizce not al: {Nine o'clock. The fridge hums.} Birinin nedenini bilerek boş bırak.
 [dene]
 sec|Bekçiye yanlışlık olduğunu ne sezdirdi?|üçüncü vuruş|asansörün sesi;gülüş;gece yarısı sessizliği|{They always knock twice}
-sec|Bayan Field neden bağırmadı?|Uyuyanları uyandırmak istemedi.|Sesi kısıktı.;Korkmuştu.;Bekçiyi tanımıyordu.|kibarlık
+sec|Bayan Field neden bağırmadı?|Uyuyanları uyandırmak istemedi.|Sesi kısıktı.;Karanlıkta çok korkmuştu.;Bekçiyi tanımıyordu.|kibarlık
 dinle|{Somebody is knocking.}|Biri kapıyı çalıyor.|Biri örgü örüyor.;Biri uyuyor.;Biri merdivende.|{knock}
 sirala|“Onu aramamı bana anımsat.”|{Remind me to call her.}|{remember}|{remind me to}
 yaz|“Uykuda” sözcüğünü İngilizce yaz.|{asleep}||{a-sleep}
 [test]
 esle|Saati sesle eşleştir.|{ten o'clock}=asansör ve gülüş;{eleven}=iki vuruş;{midnight}=hiçbir şey;{one o'clock}=üç vuruş||Bekçinin defteri
-sec|{A very good nothing} neden gülümsetir?|Sessizliği bir şey gibi över.|Yanlış İngilizcedir.;Çok gürültülüdür.;Bir yemek adıdır.|{nothing} ad olur
+sec|{A very good nothing} neden gülümsetir?|Sessizliği bir şey gibi över.|İki sözcük yan yana yanlıştır.;Çok gürültülüdür.;Bir yemek adıdır.|{nothing} ad olur
 dinle|{Everyone is asleep.}|Herkes uyuyor.|Herkes bir yamaçta.;Herkes gitti.;Herkes üşüyor.|{asleep}
 sirala|“Borular hep iki kez vurur.”|{The pipes always knock twice.}|{two}|{twice}
 yaz|“Anımsatmak” fiilini İngilizce yaz.|{remind}||{re-mind}
@@ -291,4 +291,4 @@ sec|{Take a map ___ you get lost.}|{in case}|{so that};{lest not};{because of}|h
 esle|Sözcüğü anlamıyla eşleştir.|{branch}=dal;{ghost}=hayalet;{knock}=vurmak;{shrug}=omuz silkmek||Yeni sözler
 sirala|“Bunu bilerek yapmadım ben.”|{I didn't do it on purpose.}|{make}|{on purpose}
 dinle|{The car won't start.}|Araba bir türlü çalışmıyor.|Araba duruyor.;Arabayı çalıştırma.;Araba yarın gelecek.|{won't}
-sec|Grip bugün nerededir?|Philadelphiaʼda bir kütüphanede|Londraʼda bir kulede;Poeʼnun evinde;Dublinʼde bir müzede|nadir kitaplar
+sec|Grip bugün nerededir?|Philadelphiaʼda bir kütüphanede|Londraʼda bir kulede;Poeʼnun evinde;Dublinʼde bir müzede sergide|nadir kitaplar

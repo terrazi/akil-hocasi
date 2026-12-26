@@ -117,7 +117,7 @@ orn: I dropped my phone in the sink. = Telefonumu lavaboya düşürdüm.
 orn: He's waiting in front of the bank. = Bankanın önünde bekliyor.
 orn: Did you receive my message? = İletimi aldın mı?
 [dene]
-sec|Moira neden sözlük alır?|Defneʼnin öteki dildeki iletisini okumak için|Yeni bir kurs açacağı için;Eskisi yittiği için;Boraʼya yollamak için|{two messages}
+sec|Moira neden sözlük alır?|Defneʼnin öteki dildeki iletisini okumak için|Emekli olduktan sonra yeni bir kurs açacağı için;Eskisi yittiği için;Boraʼya yollamak için|{two messages}
 sec|{She still ___ understand.}|{doesn't}|{don't};{isn't};{hasn't}|geniş zaman
 [test]
 sirala|“İletimi aldın mı?”|{Did you receive my message?}|{received}|{did} + yalın
@@ -148,7 +148,7 @@ orn: Look it up in the dictionary. = Sözlükten bak.
 orn: The lights go off by themselves. = Işıklar kendiliğinden sönüyor.
 orn: Please accept this small gift. = Lütfen bu küçük armağanı kabul edin.
 [dene]
-sec|Görevli armağan yasağını nasıl aşar?|Tohumlara “başka sözlerle anlatım” der.|Zarfı geri yollar.;Kuralı siler.;Müdüre sorar.|{a paraphrase}
+sec|Görevli armağan yasağını nasıl aşar?|Tohumlara “başka sözlerle anlatım” der.|Zarfı geri yollar.;Tohumlarla ilgili kuralı defterden siler.;Müdüre sorar.|{a paraphrase}
 sec|{If you don't know a word, ___.}|{look it up}|{look up it};{look it};{look at up}|zamir araya
 [test]
 sirala|“Işıklar kendiliğinden sönüyor.”|{The lights go off by themselves.}|{alone of}|{by themselves}
@@ -185,7 +185,7 @@ orn: How did you find the exam? = Sınavı nasıl buldun?
 orn: I can't think of her name. = Adı aklıma gelmiyor.
 [dene]
 sec|1913ʼte kaç aday geçti?|hiçbiri|üçü de;biri;ikisi|üç aday
-sec|{I couldn't think of any.} neden iyi bir yanıttır?|Vazgeçmenin yararı olmadığını söyler.|Sınavı uzatır.;Soruyu değiştirir.;Mürekkebi bitirir.|çift anlam
+sec|{I couldn't think of any.} neden iyi bir yanıttır?|Vazgeçmenin yararı olmadığını söyler.|Sınavı uzatır.;Sorulan soruyu gizlice değiştirir.;Mürekkebi bitirir.|çift anlam
 [test]
 sirala|“Sınavı nasıl buldun?”|{How did you find the exam?}|{found}|{did} + yalın
 esle|Sınav sözcüğünü eşleştir.|{pass}=geçmek;{fail}=kalmak;{resit}=yeniden girmek;{give up}=vazgeçmek||1913
@@ -227,7 +227,7 @@ esle|Denemeyi ölçtüğüyle eşleştir.|birinci=sayı;ikinci=cesaret;üçünc�
 sec|{Let's ___ your grandmother.}|{ask}|{to ask};{asking};{asked}|{let's} + yalın
 sirala|“Onun hakkında yanıldın.”|{You were wrong about him.}|{false}|{be wrong about}
 yaz|“Şey” sözcüğünü İngilizce yaz.|{thing}||beş harf
-sec|Kitabın neden son sayfası yoktur?|Son sayfa bir başkasında sürüyordur.|Yazar yorulmuştur.;Kitap yitmiştir.;Kâğıt bitmiştir.|{I gave to the child}
+sec|Kitabın neden son sayfası yoktur?|Son sayfa bir başkasında sürüyordur.|Yazar yorulmuştur.;Kitabın sonu yolda yitmiştir.;Kâğıt bitmiştir.|{I gave to the child}
 dinle|{I was wrong.}|Yanılmışım.|Haklıydım.;Yalnızdım.;Uzundu.|{be wrong}
 sec|{The train ___ York at noon.} (vardı)|{reached}|{arrived};{came};{got}|{reach} + yer, edatsız
 sec|En dürüst böbürlenme hangisidir?|{I know what I don't know.}|{I know everything.};{I know eight thousand words.};{Nobody knows more.}|ölçülülük
@@ -263,20 +263,20 @@ soz: ahead of = … -in önünde
 anlat: Ev sahipliği yanıtı vermek değil, on saniye beklemektir. Bir zamanlar engel sayılan aksan burada ışıkları yakan kişidir. Genç adamın dört sözcüğü ile anlatıcının sekiz bin sözcüğü aynı mutfakta, eşit uzunlukta bir sessizlikte buluşur.
 anlat: Yazma görevi: Bu programdaki son yazın. Bir zamanlar senin için yapılan küçük bir şeyi (kapı açmak, sözcük vermek, beklemek) senin başka biri için yaptığın anı anlat; on–on iki İngilizce cümle. Öğrendiğini söyleme, göster. “Bilmek”in en az iki İngilizce karşılığını kullan ve son cümleyi yüksek sesle oku.
 [dene]
-sec|Anlatıcı neden ona kadar sayar?|Konuğun kendi bulmasına zaman tanımak için|Kızdığı için;Fincanları saymak için;Uyumak için|{He opened the right one.}
+sec|Anlatıcı neden ona kadar sayar?|Konuğun kendi bulmasına zaman tanımak için|Kızdığı için;Dolaptaki fincanları tek tek saymak için;Uyumak için|{He opened the right one.}
 sec|“Yüzme bilir misin?”|{Can you swim?}|{Do you know swim?};{Guess you swim?};{Do you know the swimming?}|beceri
 sirala|“Dinlemeyi bilir.”|{She knows how to listen.}|{can}|{know how to}
 yaz|“Bavul” sözcüğünü İngilizce yaz.|{suitcase}||{suit} + {case}
 dinle|{Guess who's here!}|Bil bakalım kim geldi!|Kim burada oturuyor?;Kimse yok burada!;Konuklar nerede?|{guess}
 [test]
 esle|“Bilmek”i eşleştir.|yanıtı={know};yüzmeyi={can};dinlemenin yolunu={know how to};“bil bakalım”={guess}||Dört bilmek
-sec|Aksan son sahnede ne yapar?|Yol gösterir, ışıkları yakar.|Konuğu ürkütür.;Kapıyı kapatır.;Susar.|{putting on the lights}
+sec|Aksan son sahnede ne yapar?|Yol gösterir, ışıkları yakar.|Gelen konuğu biraz ürkütür.;Kapıyı kapatır.;Susar.|{putting on the lights}
 sirala|“Doğru dolabı açtı.”|{He opened the right cupboard.}|{left}|{right}
 dinle|{Count to ten.}|Ona kadar say.|On tane al.;Saat onda gel.;On kişiyiz.|{count to}
-sec|{the one who did not know} sözü kimi anlatır?|bir zamanların konuğunu|genç adamı;komşuyu;fincanı|{For years I was}
+sec|{the one who did not know} sözü kimi anlatır?|bir zamanların konuğunu|kapıdaki genç adamı;komşuyu;fincanı|{For years I was}
 yaz|“Ev sahibi” sözcüğünü İngilizce yaz.|{host}||dört harf
 sec|{She ___ speak four languages.}|{can}|{knows};{guesses};{knows to}|dil bilmek
-sec|Öykünün son cümlesi neyi müjdeler?|Yeni gelen de bir gün ev sahibi olacaktır.|Fincanlar kırılacaktır.;Bavul yitecektir.;Kapı kapanacaktır.|zincir sürer
+sec|Öykünün son cümlesi neyi müjdeler?|Yeni gelen de bir gün ev sahibi olacaktır.|Fincanlar kırılacaktır.;Koridorda bırakılan bavul bir gün yitecektir.;Kapı kapanacaktır.|zincir sürer
 
 @@
 sec|{I couldn't think ___ a better word.}|{of}|{to};{at};{for}|aklına gelmek

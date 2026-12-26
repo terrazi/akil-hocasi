@@ -59,8 +59,8 @@ orn: I couldn't keep a straight face. = Gülmemek için kendimi tutamadım.
 orn: There's a strange smell in the kitchen. = Mutfakta tuhaf bir koku var.
 orn: I was wondering if you could help me. = Bana yardım edebilir misiniz acaba?
 [dene]
-sec|Yangında neden düz emir en kibarıdır?|Karşındakinin canını her şeyin önüne koyar.|Kısa olduğu için;Komşu yaşlı olduğu için;Gece olduğu için|{the politest word}
-sec|{keep a straight face} ne demektir?|gülmemek için kendini tutmak|düz yürümek;yüzünü yıkamak;yüz yüze konuşmak|ciddi kalmak
+sec|Yangında neden düz emir en kibarıdır?|Karşındakinin canını her şeyin önüne koyar.|Kısa olduğu için;Kapıdaki komşu çok yaşlı olduğu için;Gece olduğu için|{the politest word}
+sec|{keep a straight face} ne demektir?|gülmemek için kendini tutmak|düz yürümek;yüzünü yıkamak;biriyle yüz yüze konuşmak|ciddi kalmak
 [test]
 sirala|“Mutfakta tuhaf bir koku var.”|{There is a strange smell in the kitchen.}|{smoke}|{smell}
 esle|Basamağı cümlesiyle eşleştir.|düz={Lend me your umbrella.};sıcak={You're so kind. Could I borrow it?};mesafeli={Might I possibly borrow it?};örtük={It does look like rain.}||Dört kapı
@@ -94,7 +94,7 @@ orn: That hat really suits you. = O şapka sana gerçekten yakışıyor.
 orn: My jumper shrank in the wash. = Kazağım yıkanınca çekti.
 orn: What do you think of my idea? = Fikrimi nasıl buldun?
 [dene]
-sec|May Hala neden “ince değilim” diyor?|Çerçeveyi gerçekten beğenmiş, kaçamak yapmamış.|Ressamı sevmiyor.;Portreyi görmemiş.;Kilo almış.|{It is a beautiful frame.}
+sec|May Hala neden “ince değilim” diyor?|Çerçeveyi gerçekten beğenmiş, kaçamak yapmamış.|Ressamı sevmiyor.;Portreyi daha önce hiç görmemiş, utanmış.;Kilo almış.|{It is a beautiful frame.}
 sec|“Bu renk sana yakışıyor.”|{That colour suits you.}|{That colour fits to you.};{That colour looks you.};{That colour likes you.}|{suit}
 [test]
 esle|İğneyi gizli anlamıyla eşleştir.|{How brave of you to sing!}=kötü söyledin;{You look so well tonight!}=öteki geceler kötüydün;{Not bad, for a beginner!}=acemisin;{I love how you don't care about fashion.}=giysin kötü||İğne
@@ -128,7 +128,7 @@ orn: What if we met at six? = Altıda buluşsak nasıl olur?
 orn: It wasn't your fault. = Senin suçun değildi.
 orn: Who will water the plants? = Bitkileri kim sulayacak?
 [dene]
-sec|Colinʼin üçüncü adımı neydi?|beyaz duvar ve bitki önerisi|yeşili övmesi;kapıyı boyaması;susması|{What if we ...}
+sec|Colinʼin üçüncü adımı neydi?|beyaz duvar ve bitki önerisi|yeşili övmesi;kapıyı yeşile boyaması;susması|{What if we ...}
 sec|{Not bad.} İngiliz ağzında çoğu kez ne demektir?|epey iyi|berbat;fena, düzelt;bilmiyorum|gizli sözlük
 [test]
 sirala|“Altıda buluşsak nasıl olur?”|{What if we met at six?}|{meeting}|{what if} + geçmiş
@@ -160,7 +160,7 @@ orn: I'll have my usual, please. = Her zamankinden lütfen.
 orn: Tick the right answer. = Doğru yanıtı işaretleyin.
 [dene]
 sec|“Bir hanım icat edildi” sözü neyi açığa vurur?|Hanımı topluluğun uydurduğunu|Bir buluş yapıldığını;Hanımın geldiğini;Tutanağın yanlış olduğunu|{invented}
-sec|Sahnenin sonunda saatin tıkırtısı ne anlatır?|Kendilerinden söz edecek sözleri yoktur.|Saat bozuktur.;Geç kalmışlardır.;Çay hazırdır.|{Nobody speaks.}
+sec|Sahnenin sonunda saatin tıkırtısı ne anlatır?|Kendilerinden söz edecek sözleri yoktur.|Saat bozuktur.;Akşamki tiyatroya geç kalmışlardır.;Çay hazırdır.|{Nobody speaks.}
 [test]
 sirala|“Adresinizi buraya yazın lütfen.”|{Write down your address here, please.}|{up}|{write down}
 esle|Olguyu eklentisiyle eşleştir.|bir bavul=ikinci bavul;yaşlı annenin giysileri=bir hanım;hastane kermesi=bir kaçış;sessizlik=saat tıkırtısı||Söylentinin aritmetiği
@@ -194,8 +194,8 @@ orn: He has no sense of humour. = Onda hiç mizah duygusu yok.
 orn: She stood on one leg. = Tek ayak üstünde durdu.
 orn: We're on holiday until Monday. = Pazartesiye dek tatildeyiz.
 [dene]
-sec|{malapropism} nedir?|benzer sesli sözcüğü yanlış yerde kullanmak|kaba konuşmak;uyaklı konuşmak;susarak alay etmek|{flamingo – flamenco}
-sec|Sheridan ilk gecenin başarısızlığına ne yaptı?|Oyunu geri çekip yeniden yazdı.|Tiyatroyu bıraktı.;Seyirciye kızdı.;Adını değiştirdi.|on gün
+sec|{malapropism} nedir?|benzer sesli sözcüğü yanlış yerde kullanmak|kaba konuşmak;uyaklı konuşmak;hiç konuşmadan karşısındakiyle alay etmek|{flamingo – flamenco}
+sec|Sheridan ilk gecenin başarısızlığına ne yaptı?|Oyunu geri çekip yeniden yazdı.|Tiyatroyu bırakıp köye döndü.;Seyirciye kızdı.;Adını değiştirdi.|on gün
 [test]
 esle|Söyleneni kastedilenle eşleştir.|{flamingo}={flamenco};{cheap}={sheep's};{pineapple}={pinnacle};{humus}={humour}||Mrs Malaprop
 sirala|“Pazartesiye dek tatildeyiz.”|{We are on holiday until Monday.}|{in}|{on holiday}
@@ -228,7 +228,7 @@ orn: Can you repair this chair? = Bu sandalyeyi onarabilir misiniz?
 orn: I'd like to make a complaint. = Bir şikâyette bulunmak istiyorum.
 anlat: Yazma görevi: Bozuk çıkan bir eşya, gürültücü bir horoz ya da geç gelen bir tren için sekiz–on cümlelik İngilizce yakınma mektubu yaz. Beş hamleyi kullan, tek bir ünlem işareti bile koyma.
 [dene]
-sec|{I am sure that this was not your intention.} ne işe yarar?|Karşı tarafa yüzünü kurtaracak kapı açar.|Suçu artırır.;Mektubu bitirir.;Parayı geri ister.|çıkış kapısı
+sec|{I am sure that this was not your intention.} ne işe yarar?|Karşı tarafa yüzünü kurtaracak kapı açar.|Suçu artırır.;Mektubu bitirir.;Ödediği parayı hemen geri ister.|çıkış kapısı
 sec|“Canım yürümek istemiyor.”|{I don't feel like walking.}|{I don't feel like to walk.};{I don't like feel walking.};{I'm not feeling to walk.}|{feel like} + {-ing}
 yaz|“Şikâyet” sözcüğünü İngilizce yaz.|{complaint}||{complain-t}
 sirala|“Bir şikâyette bulunmak istiyorum.”|{I would like to make a complaint.}|{do}|{make a complaint}
@@ -277,10 +277,10 @@ sec|Bayan Hale gerçeği hangi cümleyle açığa vurdu?|{I haven't got a cat.}|
 sec|“Bugün rahatsızım.” (hasta)|{I'm not feeling well today.}|{I'm uncomfortable today.};{I'm disturbed today.};{I'm bothering today.}|sağlık
 sirala|“Seni gücendirmek istemedim.”|{I didn't mean to offend you.}|{disturb}|{mean to}
 yaz|“Kuaför” sözcüğünü İngilizce yaz.|{hairdresser}||{hair-dresser}
-dinle|{Sorry to bother you.}|Rahatsız ettiğim için özür dilerim.|Üzgünüm, bıktım.;Seni özledim.;Kardeşin için üzgünüm.|{bother}
+dinle|{Sorry to bother you.}|Rahatsız ettiğim için özür dilerim.|Üzgünüm, bıktım.;Seni özledim.;Kız kardeşin için üzgünüm.|{bother}
 [test]
 esle|“Rahatsız”ı eşleştir.|işini bölmek={disturb};canını sıkmak={bother};gücendirmek={offend};konforsuz={uncomfortable}||Dört rahatsızlık
-sec|İki kadın birbirini nereden “tanıyordu”?|kuaförün anlattıklarından|eski okuldan;asansörden;gazeteden|{from the hairdresser}
+sec|İki kadın birbirini nereden “tanıyordu”?|kuaförün anlattıklarından|eski okuldan;asansördeki aynadan;gazeteden|{from the hairdresser}
 sirala|“Bir süre sonra asansör hareket etti.”|{After a while the lift began to move.}|{until}|{after a while}
 dinle|{Please do not disturb.}|Lütfen rahatsız etmeyin.|Lütfen dağıtmayın.;Lütfen rahat olun.;Lütfen bekleyin.|{disturb}
 sec|{Does the light ___ you? I can turn it off.}|{bother}|{borrow};{bore of};{offend with}|canını sıkmak

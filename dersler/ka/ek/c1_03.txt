@@ -60,8 +60,8 @@ orn: შენი ძმა ძალიან გგავს. = Kardeşin sana
 orn: საბუთები მაგიდაზეა. = Belgeler masanın üstünde.
 orn: ნუ გეწყინება, ვიხუმრე. = Alınma, şaka yaptım.
 [dene]
-sec|“Üç”ün belgesi nedir?|öteki dillerdeki düzenli akrabaları|doğum tarihi;gümrük mührü;bir pencere|{სამი ნათესავი}
-sec|{„ყველა ცოტათი მგავს და არავინ ზუსტად“} neden iyi bir kanıttır?|Ödünç sözcük değişmez, akraba düzenli değişir.|Hepsi yanlış söylüyor.;Sözcükler hep aynıdır.;Sözcük yenidir.|miras
+sec|“Üç”ün belgesi nedir?|öteki dillerdeki düzenli akrabaları|doğum tarihi;kapıdaki gümrükçünün bastığı mühür;bir pencere|{სამი ნათესავი}
+sec|{„ყველა ცოტათი მგავს და არავინ ზუსტად“} neden iyi bir kanıttır?|Ödünç sözcük değişmez, akraba düzenli değişir.|Hepsi aynı sözcüğü yanlış söylüyor.;Sözcükler hep aynıdır.;Sözcük yenidir.|miras
 [test]
 esle|Sözcüğü eşleştir.|{საბუთი}=belge;{მებაჟე}=gümrükçü;{ბეჭედი}=mühür;{არსაიდან}=hiçbir yerden||Sınır kapısı
 sirala|“Kardeşin sana çok benziyor.”|{შენი ძმა ძალიან გგავს.}|{მგავს}|sana: {გ-}
@@ -160,8 +160,8 @@ orn: ნახევარ საათში მოვალ. = Yarım saatte g
 orn: სიჩქარე შეანელე, თოვლია! = Yavaşla, kar var!
 orn: რა მიზეზით დაიგვიანე? = Hangi nedenle geciktin?
 [dene]
-sec|Şoför neden saymıştı?|Yolcularını sağ salim indirmek için|Oyunu kazanmak için;Uyumamak için;Parasını hesaplamak için|{მგზავრებს ვითვლიდი}
-sec|Son cümle neyi sezdirir?|Şoför de geçen kışki sesleri anımsıyor.|Motor bozulmuştur.;Radyo çalıyordur.;Şoför yolu yitirmiştir.|{ისიც უსმენდა}
+sec|Şoför neden saymıştı?|Yolcularını sağ salim indirmek için|Oyunu kazanmak için;Uyumamak için;Yol parasını eksiksiz hesaplamak için|{მგზავრებს ვითვლიდი}
+sec|Son cümle neyi sezdirir?|Şoför de geçen kışki sesleri anımsıyor.|Motor bozulmuştur.;Radyo çalıyordur.;Şoför karanlıkta yolunu yitirmiştir.|{ისიც უსმენდა}
 [test]
 sirala|“Yarım saatte gelirim.”|{ნახევარ საათში მოვალ.}|{ერთი}|{ნახევარი}
 esle|“İki”yi diliyle eşleştir.|{ორი}=Gürcüce;{ჟირი}=Megrelce;{ჟური}=Lazca;{იორი}=Svanca||İki
@@ -194,7 +194,7 @@ orn: სიტყვების სია შევადგინე. = Sözc�
 orn: ცაზე ერთი ღრუბელიც არ არის. = Gökyüzünde tek bulut yok.
 orn: ბებომ ძველი ზღაპრები შეაგროვა. = Nine eski masalları derledi.
 [dene]
-sec|Gezginin yanlışı neydi?|Neyi sorduğunu açıkça belirtmedi.|Dili çok iyi biliyordu.;Defterini unuttu.;Çocuğa kızdı.|{თითი}
+sec|Gezginin yanlışı neydi?|Neyi sorduğunu açıkça belirtmedi.|Dili gereğinden çok iyi biliyordu.;Defterini unuttu.;Çocuğa kızdı.|{თითი}
 sec|Güldenstädtʼin defterleri ne zaman basıldı?|ölümünden sonra|Gürcistanʼa girmeden önce;1771ʼde;hiç basılmadı|1787–1791
 [test]
 sirala|“Gökyüzünde tek bulut yok.”|{ცაზე ერთი ღრუბელიც არ არის.}|{ზღვაზე}|{ცა}
@@ -232,7 +232,7 @@ orn: მოდი, ერთი თვე ვცადოთ. = Gel, bir ay dene
 orn: მამა ცურვას მასწავლის. = Babam bana yüzmeyi öğretiyor.
 anlat: Şimdi sen konuş: Evde bir kural koyacak dört kişilik bir toplantı canlandır (telefonsuz sofra, sessiz saat, evcil hayvan ...). Her kişiye bir gerekçe ver, sonunda {„ოღონდ ერთი პირობით“} ile anlaşın.
 [dene]
-sec|Nine “anlamadım” derken aslında ne yapıyor?|Çocuğun Megrelce söylemesini bekliyor.|Gerçekten duymuyor.;Çöreği saklıyor.;Çocuğa kızıyor.|{გაკვეთილი დაიწყო}
+sec|Nine “anlamadım” derken aslında ne yapıyor?|Çocuğun Megrelce söylemesini bekliyor.|Yaşlı olduğu için gerçekten duymuyor.;Çöreği saklıyor.;Çocuğa kızıyor.|{გაკვეთილი დაიწყო}
 sec|“Peki, yalnız bir koşulla.” hangisidir?|{კარგი, ოღონდ ერთი პირობით.}|{კარგი, ამიტომ ერთი პირობა.};{კარგი, თითქოს ერთი პირობით.};{კარგი, რადგან პირობით.}|{ოღონდ}
 dinle|{მოდი, ერთი თვე ვცადოთ.}|Gel, bir ay deneyelim.|Gel, bir ay dinlenelim.;Bir ay sonra gel.;Bir aydır deniyoruz.|{ვცადოთ}
 sirala|“Babam bana yüzmeyi öğretiyor.”|{მამა ცურვას მასწავლის.}|{ვსწავლობ}|bana: {მ-ასწავლის}
@@ -282,17 +282,17 @@ yaz|“Neredeyse” sözcüğünü Gürcüce yaz.|{თითქმის}||{თ�
 dinle|{ლუკა და ნია და-ძმაა.}|Luka ile Nia kardeştir.|Luka Niaʼnın dostudur.;Luka ile Nia evlidir.;Luka Niaʼyı tanımaz.|{და-ძმა}
 [test]
 esle|“Kardeş”i eşleştir.|kız={და};erkek={ძმა};yansız={დედმამიშვილი};ikisi birden={და-ძმა}||Kardeşler
-sec|Mektubun sonundaki {„და – შენი და“} neden güzeldir?|Aynı ses hem bağ hem abla olur.|Bir yazım yanlışıdır.;Şiirden alınmıştır.;Çok uzundur.|çift anlam
+sec|Mektubun sonundaki {„და – შენი და“} neden güzeldir?|Aynı ses hem bağ hem abla olur.|Bir yazım yanlışıdır.;Ünlü bir şiirden olduğu gibi alınmıştır.;Çok uzundur.|çift anlam
 sirala|“Eski masalları nine derledi.”|{ძველი ზღაპრები ბებომ შეაგროვა.}|{დაკარგა}|{შეაგროვა}
-dinle|{ოთხი ავიყვანე, ოთხი უნდა ჩამეყვანა.}|Dört kişi aldım, dört kişi indirmem gerekiyordu.|Dört kez bindim, dört kez indim.;Dört kişi bindi, hiçbiri inmedi.;Dört bilet aldım.|{ჩამეყვანა}
+dinle|{ოთხი ავიყვანე, ოთხი უნდა ჩამეყვანა.}|Dört kişi aldım, dört kişi indirmem gerekiyordu.|Dört kez bindim, dört kez indim.;Dört kişi bindi, durakta yalnız ikisi indi.;Dört bilet aldım.|{ჩამეყვანა}
 sec|{მგავს} ne demektir?|bana benziyor|sana benziyor;ona benziyorum;beni tanıyor|bana: {მ-}
 yaz|“Başlık” sözcüğünü Gürcüce yaz.|{სათაური}||{სა-თაურ-ი}
 sec|Boşluğa ne gelir? {ეს სიტყვა ___ არ არის.} (fazla değil)|{ზედმეტი}|{თითქმის};{მეგობრობა};{უფროსი}|gereksiz
-sec|Ödünç sözcüğü akrabadan en iyi ne ayırır?|düzenli ses denkliği olup olmaması|sözcüğün uzunluğu;sözcüğün güzelliği;yazının rengi|{შესატყვისობა}
+sec|Ödünç sözcüğü akrabadan en iyi ne ayırır?|düzenli ses denkliği olup olmaması|sözcüğün uzunluğu;sözcüğün kulağa güzel gelip gelmemesi;yazının rengi|{შესატყვისობა}
 
 @@
 sec|Gürcüce {ა} sesine Megrelcede çoğu kez hangi ses denk gelir?|{ო}|{ი};{უ};{ე}|{კაცი – კოჩი}
 esle|Sözcüğü anlamıyla eşleştir.|{თაფლი}=bal;{საბუთი}=belge;{სათაური}=başlık;{პირობა}=koşul||Yeni sözler
 sirala|“Bir ay deneyelim.” (gel)|{მოდი, ერთი თვე ვცადოთ.}|{წელი}|{ვცადოთ}
-dinle|{ერთი მსგავსება არაფერს ამტკიცებს.}|Tek bir benzerlik hiçbir şeyi kanıtlamaz.|Her benzerlik bir kanıttır.;Hiçbir şey benzemiyor.;Kanıtlar birbirine benziyor.|{ამტკიცებს}
+dinle|{ერთი მსგავსება არაფერს ამტკიცებს.}|Tek bir benzerlik hiçbir şeyi kanıtlamaz.|Her benzerlik tek başına bir kanıttır.;Hiçbir şey benzemiyor.;Kanıtlar birbirine benziyor.|{ამტკიცებს}
 sec|“Belge” hangisidir?|{საბუთი}|{ბეჭედი};{საბაჟო};{სათაური}|gümrük

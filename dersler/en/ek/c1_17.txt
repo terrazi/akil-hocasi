@@ -121,7 +121,7 @@ orn: Set the alarm for six. = Alarmı altıya kur.
 orn: Stir the soup, please. = Çorbayı karıştır lütfen.
 orn: He doesn't live here any more. = Artık burada yaşamıyor.
 [dene]
-sec|Aled neden erken kalktı?|Babasının sessizliğini duymak için|İşe gitmek için;Çay yapmak için;Uyuyamadığı için|{being quiet}
+sec|Aled neden erken kalktı?|Babasının sessizliğini duymak için|İşe gitmek için;Çay yapmak için;Bütün gece uyuyamadığı için|{being quiet}
 sec|{I've lived here ___ 2010.}|{since}|{for};{from};{at}|başlangıç
 [test]
 sirala|“Beşten beri uyanığım.”|{I have been awake since five.}|{for}|{since}
@@ -152,7 +152,7 @@ orn: My feet hurt. = Ayaklarım ağrıyor.
 orn: You owe me five pounds. = Bana beş sterlin borçlusun.
 orn: It's ten to eight already! = Sekize on var bile!
 [dene]
-sec|Kız neden bir an ağrısını unuttu?|Çiçeklerin baş aşağı çevrildiğini görüp güldüğü için|Yeni ayakkabı aldığı için;Tezgâh kapandığı için;Para kazandığı için|{to laugh}
+sec|Kız neden bir an ağrısını unuttu?|Çiçeklerin baş aşağı çevrildiğini görüp güldüğü için|Tezgâhtan kendine yeni bir çift ayakkabı aldığı için;Tezgâh kapandığı için;Para kazandığı için|{to laugh}
 sec|{at ten to eleven}|on bire on kala|onu on bir geçe;on bire on geçe;on ile on bir arası|{to}: kala
 [test]
 sirala|“Bana beş sterlin borçlusun.”|{You owe me five pounds.}|{to}|{owe} + kişi + şey
@@ -186,7 +186,7 @@ orn: This scarf was made by hand. = Bu atkı elle yapıldı.
 orn: Your jumper is on back to front. = Kazağını ters giymişsin.
 orn: The meeting takes place in May. = Toplantı mayısta yapılıyor.
 [dene]
-sec|Woolfʼların baskı makinesi önce nerede duruyordu?|yemek odasındaki masada|bir okulda;bir gemide;bir müzede|Richmond, 1917
+sec|Woolfʼların baskı makinesi önce nerede duruyordu?|yemek odasındaki masada|bir okulda;bir gemide;bir müzenin bodrumunda|Richmond, 1917
 sec|“dog” neden “bog” oldu?|“d” yerine “b” dizildi.|Köpek kaçtı.;Ayna kırıktı.;Sözcük uzundu.|ters harf
 [test]
 sirala|“Bu atkı elle yapıldı.”|{This scarf was made by hand.}|{hands}|{by hand}
@@ -266,7 +266,7 @@ soz: correct = doğru
 anlat: Üç noktalı virgüllü cümle, üç bakış. Sonuncuda müfettişin gözü kadından saate, saatten trene gider ve orada durur: Köy, saati değil kadını kurmuştur. {Clock correct} yalan mı? Hangi saate göre?
 anlat: Yazma görevi: Bir kasabada, herkesin bildiği ama kimsenin söylemediği küçük bir “yanlış”ı on–on iki İngilizce cümlede anlat. En az iki dalga cümle kur; sonda bir yabancı kararını değiştirsin.
 [dene]
-sec|Saat neden beş dakika geri?|Bir yolcu trene yetişebilsin diye|Bozuk olduğu için;Müfettiş geldiği için;Yağmur yağdığı için|otuz yıllık iyilik
+sec|Saat neden beş dakika geri?|Bir yolcu trene yetişebilsin diye|Bozuk olduğu için;Müfettiş haber vermeden geldiği için;Yağmur yağdığı için|otuz yıllık iyilik
 sec|“Yolun karşısına geçmeden önce bak.”|{Look before you cross the road.}|{Look before you pass the road.};{Look before you go by the road.};{Look before you get over the road.}|{cross}
 sirala|“Sınavı sonunda geçtim!”|{I passed the exam at last!}|{crossed}|{pass}
 yaz|“Sepet” sözcüğünü İngilizce yaz.|{basket}||{bask-et}
@@ -279,7 +279,7 @@ dinle|{The clock is five minutes slow.}|Saat beş dakika geri.|Saat beşe beş v
 sec|Müfettiş neden “Saat doğru” yazdı?|Köyün iyiliğini korumak için|Saati onardığı için;Saate bakmadığı için;Merdiveni kaybettiği için|bakışlar
 yaz|“Doğru” (hatasız) sözcüğünü İngilizce yaz.|{correct}||iki {r}
 sec|{The story is ___ in Paris.} (geçiyor)|{set}|{passed};{crossed};{gone}|{be set in}
-sec|{everybody knew it; nobody said so} noktalı virgül ne yapar?|İki karşıt gerçeği yan yana koyar.|Cümleyi bitirir.;Soru sorar.;Sayı bildirir.|açıklamadan
+sec|{everybody knew it; nobody said so} noktalı virgül ne yapar?|İki karşıt gerçeği yan yana koyar.|Cümleyi orada bitirir, susar.;Soru sorar.;Sayı bildirir.|açıklamadan
 
 @@
 sec|{We're out ___ bread.}|{of}|{from};{off};{with}|{out of}

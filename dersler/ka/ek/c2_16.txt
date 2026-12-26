@@ -122,7 +122,7 @@ orn: თქვენი ხმა მომწონს. = Sesinizi beğeniyorum
 orn: ცოტა დაისვენეთ. = Biraz dinlenin.
 orn: ერთი ტომარა თხილი მინდა. = Bir çuval fındık istiyorum.
 [dene]
-sec|Çiftçi neye şaşırır?|sesinin bir kadının ağzından çıkmasına|fındığın bitmesine;kabinin küçüklüğüne;sayının yanlışlığına|{მქონია}
+sec|Çiftçi neye şaşırır?|sesinin bir kadının ağzından çıkmasına|fındığın bitmesine;kabinin küçüklüğüne;kâğıttaki sayının iki kez yanlış çıkmasına|{მქონია}
 sec|“340” nasıl söylenir?|{სამას ორმოცი}|{სამასი ორმოცი};{სამი ორმოცი};{ორმოც სამასი}|{-ი} düşer
 [test]
 sirala|“Sesinizi çok beğeniyorum.”|{თქვენი ხმა ძალიან მომწონს.}|{ხმას}|{მომწონს}
@@ -154,7 +154,7 @@ orn: ვერ მივხვდი, რა გინდა. = Ne istediğini a
 orn: ორი წლის წინ აქ ვცხოვრობდი. = İki yıl önce burada yaşıyordum.
 orn: ბავშვები ვაშლს კრეფენ. = Çocuklar elma topluyor.
 [dene]
-sec|Kardeşler parmaklarıyla neyi sayıyordu?|çaldıkları elmaları|çocuklarını;yıllarını;evlerini|{ვაშლები იყო}
+sec|Kardeşler parmaklarıyla neyi sayıyordu?|çaldıkları elmaları|çocuklarını;geçen yıllarını;evlerini|{ვაშლები იყო}
 sec|“İki yıl önce”|{ორი წლის წინ}|{ორი წელი წინ};{ორ წელში};{წინა ორი}|{-ის წინ}
 [test]
 sirala|“Çocuklar bahçede elma topluyor.”|{ბავშვები ბაღში ვაშლს კრეფენ.}|{ვაშლებმა}|şimdiki zamanda nesne: {-ს}
@@ -229,7 +229,7 @@ orn: რას გულისხმობთ? = Ne demek istiyorsunuz?
 anlat: Konuşma görevi: Üç kişilik bir sahne oynayın: hekim, hasta, aradaki torun (ya da satıcı, alıcı, çocuk). Aradaki kişi bir kez yumuşatsın, yakalansın, sonra aynen çevirsin. Aynen çeviri beklenmedik bir kapı açsın. En az iki nazik çevirmen sorusu kullanın.
 [dene]
 sec|Emreʼnin ilk çevirisi neydi?|yumuşatılmış|aynen;eksiksiz;Gürcüce|{აქტიური ვარ}
-sec|Öğretmen sonunda neden yumuşar?|Çocuğun evde sustuğunu öğrenir.|Anne kızar.;Ders biter.;Emre ağlar.|{სახლში სულ ვდუმვარო}
+sec|Öğretmen sonunda neden yumuşar?|Çocuğun evde sustuğunu öğrenir.|Anne kızar.;Ders bitmek üzeredir, acelesi vardır.;Emre ağlar.|{სახლში სულ ვდუმვარო}
 yaz|“Ders” sözcüğünü Gürcüce yaz.|{გაკვეთილი}||{გაკვეთ-ილი}
 sirala|“Biraz yavaş konuşun.”|{ცოტა ნელა ილაპარაკეთ.}|{ჩქარა}|{ნელა}
 dinle|{რას გულისხმობთ?}|Ne demek istiyorsunuz?|Ne istiyorsunuz?;Ne yapıyorsunuz?;Neye gülüyorsunuz?|{გულისხმობს}
@@ -273,7 +273,7 @@ soz: სამზარეულო = mutfak
 anlat: Hattın kusuru çocuğa bir dinleme ölçüsü öğretmiştir: Gerçek yanıt iki saniye geriden gelir. Eşzamanlı çevirmenin gecikmesi de böyledir; hız doğruluğun düşmanı değil, ama yanıtın hemen gelmesi her zaman iyi haber sayılmaz.
 anlat: Yazma görevi: Aradaki bir gecikme (mektup, yankı, çeviri, eski telefon) iki kişiye bir şey öğretsin. On–on iki cümle yaz. Gecikme ortadan kalkınca ne yitiyor? “Duymak”ın en az iki Gürcüce karşılığını kullan.
 [dene]
-sec|Çocuk annesine neden inanmaz?|Yanıt fazla çabuk gelmiştir.|Annesi gülmüştür.;Telefon bozuktur.;Mutfak karanlıktır.|{მაშინვე}
+sec|Çocuk annesine neden inanmaz?|Yanıt fazla çabuk gelmiştir.|Annesi gülmüştür.;Telefonun sesi hep bozuktur.;Mutfak karanlıktır.|{მაშინვე}
 sec|“Haberi duydun mu?”|{ახალი ამბავი გაიგე?}|{ახალი ამბავი იგრძენი?};{ახალ ამბავს ყური გაქვს?};{ახალი ამბავი დაითვალე?}|haber
 sirala|“Büyük bir sevinç duydum.”|{დიდი სიხარული ვიგრძენი.}|{გავიგე}|içinde duymak
 yaz|“Yorgun” sözcüğünü Gürcüce yaz.|{დაღლილი}||{დაღლ-ილი}
@@ -285,7 +285,7 @@ sirala|“Annem uzakta çalışıyordu.”|{დედა შორს მუშ�
 dinle|{დაღლილი ვარ, შვილო.}|Yorgunum, yavrum.|İyiyim, yavrum.;Uyu, yavrum.;Yorgun musun, yavrum?|{დაღლილი}
 sec|{მაშინვე} ne demektir?|hemen|sonra;hiç;dün|o anda
 yaz|“Uzakta” sözcüğünü Gürcüce yaz.|{შორს}||dört harf
-sec|“Saydım: bir, iki” cümlesinde çocuk ne yapar?|Annesine gerçek yanıt için zaman verir.|Oyun oynar.;Parasını sayar.;Uykuya dalar.|{დავითვალე}
+sec|“Saydım: bir, iki” cümlesinde çocuk ne yapar?|Annesine gerçek yanıt için zaman verir.|Oyun oynar.;Cebinde kalan parayı ağır ağır sayar.;Uykuya dalar.|{დავითვალე}
 sec|Kardeşlerin konuştuğu odadan sözler çevirmenin kulağına çalınırsa ne deriz?|{ყური მოჰკრა}|{იგრძნო};{იპოვა};{დაითვალა}|istemeden duymak
 
 @@

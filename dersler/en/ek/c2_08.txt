@@ -24,7 +24,7 @@ orn: Could you do me a favour? = Bana bir iyilik yapar mısın?
 orn: The tickets are sold out. = Biletler tükendi.
 orn: My brother is a heavy sleeper. = Kardeşimin uykusu ağırdır.
 [dene]
-sec|Garson yanlışı nasıl düzeltir?|Doğrusunu kendi cümlesinde kullanarak|Kural anlatarak;Gülerek;Hiç düzeltmeyerek|{a strong tea}
+sec|Garson yanlışı nasıl düzeltir?|Doğrusunu kendi cümlesinde kullanarak|Dilbilgisi kuralını uzun uzun anlatarak;Gülerek;Hiç düzeltmeyerek|{a strong tea}
 sec|{She ___ a promise.}|{made}|{did};{took};{gave up}|söz: {make}
 [test]
 sirala|“Bana bir iyilik yapar mısın?”|{Could you do me a favour?}|{make}|iyilik: {do}
@@ -92,7 +92,7 @@ sec|{seven ___ ten days}|{out of}|{from};{into};{of out}|kaçta kaç
 [test]
 sirala|“On kişiden dokuzu katılıyor.”|{Nine out of ten people agree.}|{from}|{out of}
 esle|Terimi eşleştir.|{average}=ortalama;{outlier}=aykırı değer;{trend}=eğilim;{gap}=boşluk||Veri
-sec|Yalnız gazetelerden kurulan bir örneklem neyi kaçırır?|evde konuşulan dili|sayıları;başlıkları;tarihleri|yanlı örneklem
+sec|Yalnız gazetelerden kurulan bir örneklem neyi kaçırır?|evde konuşulan dili|sayıları;uzun başlıkları;tarihleri|yanlı örneklem
 
 @ 4
 tablo: Fact, pattern, guess|Basamak;Kalıp|olgu;{It appears four times.}|örüntü;{It usually stands next to ...}|yorum;{This may mean that ...}
@@ -151,7 +151,7 @@ orn: What happened to your hand? = Eline ne oldu?
 orn: She told me everything. = Bana her şeyi anlattı.
 orn: We need a bigger pan. = Daha büyük bir tencere gerek.
 [dene]
-sec|Mart 1961ʼde komşular neden çorba getirdi?|Evde bir üzüntü ya da hastalık vardı.|Çorba yarışması vardı.;Mutfak onarılıyordu.;Çocuk çorbayı severdi.|söylenmez, sezdirilir
+sec|Mart 1961ʼde komşular neden çorba getirdi?|Evde bir üzüntü ya da hastalık vardı.|Mahallede büyük bir çorba yarışması vardı.;Mutfak onarılıyordu.;Çocuk çorbayı severdi.|söylenmez, sezdirilir
 sec|{She ___ me everything.}|{told}|{said};{spoke};{talked}|kişi varsa {tell}
 [test]
 sirala|“Eline ne oldu?”|{What happened to your hand?}|{did}|özne sorusu
@@ -277,14 +277,14 @@ esle|“Kullanmak”ı eşleştir.|telefon={use};araba={drive};ilaç={take};göz
 sec|Hugh fişi nereye koydu?|“sevgi”nin altına|çöpe;“atkı”nın altına;bilgisayara|{under love}
 sirala|“Bu ilacı sabahları kullanıyorum.”|{I take this medicine in the morning.}|{use}|ilaç: {take}
 dinle|{There was a single slip in the last drawer.}|Son çekmecede tek bir fiş vardı.|Son fiş çekmecede yoktu.;Çekmeceler fişle doluydu.;Tek çekmece boştu.|{a single}
-sec|Bilgisayar neden yardımcı olamadı?|Eksik olan ortak bir anıydı.|Bozuktu.;Sözcük bilmiyordu.;Hugh sormadı.|{forty verbs}
+sec|Bilgisayar neden yardımcı olamadı?|Eksik olan ortak bir anıydı.|Bozuktu.;O sözcüğü daha önce hiç bilmiyordu.;Hugh sormadı.|{forty verbs}
 yaz|“Atkı” sözcüğünü İngilizce yaz.|{scarf}||beş harf
 sec|{___ of them was right.} (ikisi de değil)|{Neither}|{Both};{Either one yes};{All}|iki kişi ya da şey
-sec|Hugh boşluğu neden doldurmaz?|Doldurursa örneği bozar.|Kalemi yoktur.;Zamanı azdır.;Fişi beğenmez.|{as it was}
+sec|Hugh boşluğu neden doldurmaz?|Doldurursa örneği bozar.|Kalemi yoktur.;Zamanı azdır.;Yazılan fişi beğenmez.|{as it was}
 
 @@
 sec|{I ___ a mistake.}|{made}|{did};{committed on};{took}|yanlış: {make}
 esle|Sözcüğü anlamıyla eşleştir.|{drawer}=çekmece;{plate}=tabak;{roof}=çatı;{crime}=suç||Yeni sözler
 sirala|“Beni istasyona bırakır mısın?”|{Can you give me a lift to the station?}|{do}|{give} + {a lift}
 dinle|{What does this word mean?}|Bu sözcük ne demek?|Bu sözcüğü kim söyledi?;Bu sözcük nasıl yazılır?;Bu ne biçim söz?|{mean}
-sec|{dord} neydi?|hiç var olmamış bir sözcük|eski bir para;bir gemi türü;bir şair|{ghost word}
+sec|{dord} neydi?|hiç var olmamış bir sözcük|eski bir para;eski bir balıkçı gemisi türü;bir şair|{ghost word}

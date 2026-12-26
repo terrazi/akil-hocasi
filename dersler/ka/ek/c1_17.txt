@@ -55,7 +55,7 @@ orn: ვაშლი შუაზე გაჭრა. = Elmayı ikiye böldü.
 orn: სანთელი აანთე, ბნელა. = Mumu yak, karanlık.
 orn: ონკანი დაკეტე, თუ შეიძლება. = Musluğu kapat lütfen.
 [dene]
-sec|Kedi damlayı ne sanır?|kapı çalan bir konuk|bir balık;bir fare;yağmur|{კაკუნი}
+sec|Kedi damlayı ne sanır?|kapı çalan bir konuk|bir balık;bir fare;dinmeyen bir yağmur|{კაკუნი}
 sec|“Paylaş” öğüdünün öykülü biçimi hangisidir?|{ვაშლი შუაზე გაჭრა.}|{სანთელი აანთო.};{კატამ დაიძინა.};{ონკანი დაკეტა.}|göster
 [test]
 esle|Sesi sahibiyle eşleştir.|{ჰავ-ჰავ}=köpek;{მიაუ}=kedi;{ყიყლიყო}=horoz;{წკაპ-წკუპ}=damla||Yansıma sözler
@@ -122,7 +122,7 @@ orn: ყდაზე ჩემი სახელი წერია. = Kapakta 
 orn: ჩრდილი დიდია, კატა კი პატარა. = Gölge büyük, kedi ise küçük.
 orn: მგონი, წვიმა მოდის. = Galiba yağmur yağıyor.
 [dene]
-sec|Nini kurdu neden arka kapağa ister?|Yalnız kaldığını kitabı kapatan görsün diye|Çocuklar korkmasın diye;Kurdu sevmediği için;Kapakta yer olmadığı için|{მარტო}
+sec|Nini kurdu neden arka kapağa ister?|Yalnız kaldığını kitabı kapatan görsün diye|Küçük çocuklar kitabı açınca korkmasın diye;Kurdu sevmediği için;Kapakta yer olmadığı için|{მარტო}
 sec|{მგონი} ne bildirir?|sanma, tahmin|buyruk;kesinlik;olumsuzluk|galiba
 [test]
 sirala|“Kapakta benim adım yazıyor.”|{ყდაზე ჩემი სახელი წერია.}|{ჩემს}|{წერია}
@@ -223,7 +223,7 @@ orn: თოლია ზღვაზე ცურავს. = Martı denizde yü
 orn: მეორე გვერდზე სურათია. = İkinci sayfada bir resim var.
 anlat: Yazma görevi: Yedi sayfalık kendi kitabını Gürcüce yaz. Bir nesne kaybolsun, üç kez el değiştirsin; beşinci sayfada sessizlik, yedincide şaka olsun. Her sayfanın yanına Türkçe tek satırla resmin ne göstereceğini not et.
 [dene]
-sec|Beşinci sayfa ne işe yarar?|Okuru bir an merakta bırakır.|Öğüt verir.;Öyküyü bitirir.;Yeni kişi tanıtır.|{სიჩუმე}
+sec|Beşinci sayfa ne işe yarar?|Okuru bir an merakta bırakır.|Öğüt verir.;Öyküyü bitirir.;Öyküye yeni bir kişi tanıtır.|{სიჩუმე}
 sec|Martı son sayfada ne ister?|palto|balık;ağaç;yeni şapka|{პალტოც}
 yaz|“Martı” sözcüğünü Gürcüce yaz.|{თოლია}||{თოლ-ია}
 sirala|“Yarın kitabı getir lütfen.”|{ხვალ წიგნი მოიტანე, თუ შეიძლება.}|{წიგნს}|{მოიტანე}
@@ -233,7 +233,7 @@ esle|Sayıyı sırasıyla eşleştir.|{ერთი}={პირველი};{�
 sec|“Rüzgâr şapkayı götürdü.”|{ქარმა ქუდი წაიღო.}|{ქარი ქუდი წაიღო.};{ქარმა ქუდს წაიღო.};{ქარს ქუდი წაიღო.}|yapan {-მა}
 sirala|“İkinci sayfada bir resim var.”|{მეორე გვერდზე სურათია.}|{გვერდი}|{გვერდზე}
 yaz|“Şapka” sözcüğünü Gürcüce yaz.|{ქუდი}||{ქუდ-ი}
-sec|Resim ile yazı arasındaki en iyi iş bölümü hangisidir?|Yazı, resmin gösterdiğini yinelemez.|Yazı resmi açıklar.;Resim yazıyı süsler.;İkisi aynı şeyi söyler.|iki ses
+sec|Resim ile yazı arasındaki en iyi iş bölümü hangisidir?|Yazı, resmin gösterdiğini yinelemez.|Yazı, resimdeki her şeyi açıklar.;Resim yazıyı süsler.;İkisi aynı şeyi söyler.|iki ses
 dinle|{ქუდი ზღვაში ჩავარდა.}|Şapka denize düştü.|Şapka denizden çıktı.;Şapka ağaçta kaldı.;Şapkayı denizde buldum.|{ჩავარდა}
 sec|“Altıncı” hangisidir?|{მეექვსე}|{მეშვიდე};{მეხუთე};{მეექვსი}|{მე-…-ე}
 sec|Rüzgâr kaç kez eser?|üç|bir;yedi;iki|üçleme
@@ -270,24 +270,24 @@ soz: წაიყვანეთ = (canlıyı) götürün
 anlat: Doktor cansız at için {წაიღეთ} değil {წაიყვანეთ} der: canlılar için kullanılan “götürün”. Tek fiil, atı diriltir. Yalanı da yüzüne vurmaz; yaşı deftere yazar: elli beş.
 anlat: Yazma görevi: Çocukluğundan kalan bir nesneyi bir yetişkinin eline ver. On–on iki kısa Gürcüce cümle; duygu sözcüğü kullanma, bir yerde cansız şeye {წაიყვანა} de.
 [dene]
-sec|Doktor ayıcığın sahibini nereden anladı?|Gözlerin rengini hemen söylemesinden|Adını deftere yazmasından;Ayıcığın kokusundan;Kapıdaki yazıdan|{ჩემსავით}
+sec|Doktor ayıcığın sahibini nereden anladı?|Gözlerin rengini hemen söylemesinden|Adını okunaklı biçimde deftere yazmasından;Ayıcığın kokusundan;Kapıdaki yazıdan|{ჩემსავით}
 sec|“İki çocuğum var.”|{ორი შვილი მყავს.}|{ორი ბავშვი მაქვს.};{ორი ბიჭი აქვს.};{ორი შვილი მაქვს.}|evlat + canlı
 sirala|“Çocukluğumda köyde yaşıyordum.”|{ბავშვობაში სოფელში ვცხოვრობდი.}|{ბავშვი}|{ბავშვობაში}
 yaz|“Düğme” sözcüğünü Gürcüce yaz.|{ღილი}||{ღილ-ი}
 dinle|{ბავშვები სად არიან?}|Çocuklar nerede?|Çocuklar kaç kişi?;Çocuklar ne yapıyor?;Çocuk kimin?|{ბავშვები}
 [test]
 esle|“Çocuk”u eşleştir.|yaşça küçük={ბავშვი};birinin evladı={შვილი};oğlan={ბიჭი};çocukluk={ბავშვობა}||Dört sözcük
-sec|{წაიყვანეთ} oyuncak at için neden özeldir?|Ata canlı gibi davranır.|Geçmiş zamandır.;Kaba bir sözdür.;Atı satar.|{ყვანა}: canlı
+sec|{წაიყვანეთ} oyuncak at için neden özeldir?|Ata canlı gibi davranır.|Geçmiş zamandır.;Kullanımı kaba bir sözdür.;Atı satar.|{ყვანა}: canlı
 sirala|“Çocuğum artık çocuk değil.”|{ჩემი შვილი უკვე ბავშვი აღარ არის.}|{შვილს}|{შვილი} – {ბავშვი}
 dinle|{რა ფერის თვალები ჰქონდა?}|Gözleri ne renkti?|Gözleri neredeydi?;Kaç düğmesi vardı?;Gözleri ağrıyor muydu?|{რა ფერის}
 sec|{ის ჩემი ___ია.} (kırk yaşında oğlum)|{შვილ}|{ბავშვ};{ბავშვობა};{ბაბუ}|evlat
 yaz|“Defter” sözcüğünü Gürcüce yaz.|{რვეული}||{რვე-ული}
-sec|Kadın neden kızardı?|Ayıcık torununun değil, kendisinindi.|Hava çok sıcaktı.;Parası yoktu.;Doktoru tanıyordu.|elli beş yaşında ayıcık
-sec|Öyküdeki en ince iyilik hangisidir?|Üç geceliğine bir arkadaş vermesi|Kapıyı açması;Düğme satması;Deftere yazması|{მარტო ეშინია}
+sec|Kadın neden kızardı?|Ayıcık torununun değil, kendisinindi.|Hava çok sıcaktı.;Parası yoktu.;Doktoru uzun yıllardan beri tanıyordu.|elli beş yaşında ayıcık
+sec|Öyküdeki en ince iyilik hangisidir?|Üç geceliğine bir arkadaş vermesi|Kapıyı açması;Dükkânda ucuza düğme satması;Deftere yazması|{მარტო ეშინია}
 
 @@
 sec|{წიგნი სახლში ___.} (unuttum)|{დამრჩა}|{დავრჩი};{დარჩი};{დატოვა}|{დამრჩა}
 esle|Sözcüğü anlamıyla eşleştir.|{თოლია}=martı;{ღილი}=düğme;{ჩრდილი}=gölge;{ონკანი}=musluk||Yeni sözler
 sirala|“Çocuklar avluda saklambaç oynuyor.”|{ბავშვები ეზოში დამალობანას თამაშობენ.}|{ეზო}|{-ს}
 dinle|{მგონი, წვიმა მოდის.}|Galiba yağmur yağıyor.|Yağmur dindi.;Yağmuru severim.;Yarın yağmur yağacak.|{მგონი}
-sec|Tiflisʼteki çocuk demiryolunun amacı neydi?|Çocuklara tren kullanmayı öğretmek|Kitap taşımak;Dağları birleştirmek;Film çekmek|1935
+sec|Tiflisʼteki çocuk demiryolunun amacı neydi?|Çocuklara tren kullanmayı öğretmek|Köylere kitap ve gazete taşımak;Dağları birleştirmek;Film çekmek|1935

@@ -57,7 +57,7 @@ orn: ამ სუპს კარგი გემო აქვს. = Bu çorban
 orn: სინათლე აანთე. = Işığı yak.
 orn: ზარი რეკავს, კარი გააღე. = Zil çalıyor, kapıyı aç.
 [dene]
-sec|{მწვანე ხმა} neden bir yanlış değil, üsluptur?|Bilerek ve bir amaçla kurulmuştur.|Tramvay yeşildir.;Sözlükte yazar.;Çeviri hatasıdır.|amaç ve yineleme
+sec|{მწვანე ხმა} neden bir yanlış değil, üsluptur?|Bilerek ve bir amaçla kurulmuştur.|Çünkü tramvay gerçekten yeşildir.;Sözlükte yazar.;Çeviri hatasıdır.|amaç ve yineleme
 sec|“Bu çorbanın tadı güzel.”|{ამ სუპს კარგი გემო აქვს.}|{ეს სუპი კარგი გემო აქვს.};{ამ სუპმა კარგი გემო აქვს.};{ამ სუპს კარგ გემოს აქვს.}|{-ს … აქვს}
 [test]
 esle|Sözü duyularıyla eşleştir.|{ცისფერი ხმა}=göz ve kulak;{მჟავე შუქი}=dil ve göz;{თბილი სიტყვა}=ten ve kulak;{მძიმე სუნი}=el ve burun||Karışan duyular
@@ -92,7 +92,7 @@ orn: ის ჩემი საუკეთესო მეგობარია
 orn: საათი გაჩერებულია. = Saat durmuş.
 orn: დღეში სამჯერ ვჭამ. = Günde üç kez yemek yerim.
 [dene]
-sec|Durmuş bir saat neden günde iki kez doğrudur?|O saat gerçekten günde iki kez gelir.|Antikacı onu kurar.;Pili iki kez çalışır.;Müşteri öyle görür.|şaka ve mantık
+sec|Durmuş bir saat neden günde iki kez doğrudur?|O saat gerçekten günde iki kez gelir.|Antikacı onu kurar.;Pili iki kez çalışır.;Dükkândaki müşteri öyle görmek ister.|şaka ve mantık
 sec|“En iyi arkadaşım”|{ჩემი საუკეთესო მეგობარი}|{ჩემი უკარგესი მეგობარი};{ჩემი უძველესი მეგობარი};{ჩემი კარგისი მეგობარი}|kural dışı
 [test]
 esle|Sıfatı en üstünüyle eşleştir.|{ძველი}={უძველესი};{ლამაზი}={ულამაზესი};{დიდი}={უდიდესი};{კარგი}={საუკეთესო}||En …
@@ -125,7 +125,7 @@ orn: ჩემი და ექიმი გახდა. = Ablam doktor oldu.
 orn: ფარდა ჩამოხსენი და გარეცხე. = Perdeyi indir ve yıka.
 orn: სურათი კედელზე კიდია. = Resim duvarda asılı.
 [dene]
-sec|Perdeler neden yeniden asıldı?|Bir işe yaradıkları anlaşıldı.|Yasa öyle istedi.;Müdür değişti.;Yeni perde bulundu.|{ციოდა}
+sec|Perdeler neden yeniden asıldı?|Bir işe yaradıkları anlaşıldı.|Yasa öyle istedi.;Müdür değişti.;Dükkânda ucuz perde bulundu.|{ციოდა}
 sec|“Ablam doktor oldu.”|{ჩემი და ექიმი გახდა.}|{ჩემმა დამ ექიმი გახდა.};{ჩემი და ექიმს გახდა.};{ჩემს დას ექიმი გახდა.}|eksiz
 [test]
 sirala|“Resim duvarda asılı.”|{სურათი კედელზე კიდია.}|{დევს}|{კიდია}
@@ -157,7 +157,7 @@ orn: ზოგს ჩაი უყვარს, ზოგს – ყავა. =
 orn: რა ფასად ყიდით? = Kaça satıyorsunuz?
 orn: საცხობი შვიდ საათზე იღება. = Fırın yedide açılır.
 [dene]
-sec|Öğretmene neden teşekkür edildi?|Kızması, okuduğunu gösteriyordu.|Ekmek aldığı için;Şiir yazdığı için;Kâğıdı yırttığı için|{წაგიკითხავთ}
+sec|Öğretmene neden teşekkür edildi?|Kızması, okuduğunu gösteriyordu.|Ekmek aldığı için;Şiir yazdığı için;Beğenmediği kâğıdı yırttığı için|{წაგიკითხავთ}
 sec|“Kimi çay sever.”|{ზოგს ჩაი უყვარს.}|{ზოგი ჩაი უყვარს.};{ზოგს ჩაის უყვარს.};{ზოგმა ჩაი უყვარს.}|seven {-ს}
 [test]
 sirala|“Fırın yedide açılır.”|{საცხობი შვიდ საათზე იღება.}|{იხურება}|{იღება}
@@ -224,19 +224,19 @@ orn: პარკში ბევრი სკამია. = Parkta çok bank v
 anlat: Dinleme görevi: Kayıtları bir daha dinle ve her bildiriden bir buyruk ya da dilek fiilini yaz. Sonra evdeki bir eşya için üç cümlelik bildiri kur ve bir arkadaşına “Kim bu biz?” diye sor.
 [dene]
 sec|Birinci sesin kimliğini hangi söz ele verir?|{ოცდაცამეტნი}|{მაღაზიაში};{გული};{ვიღაცას}|33 harf
-sec|Üçüncü sesin aynaya neden gereksinimi var?|İki göz birbirini ancak orada görür.|Karanlıktan korkar.;Saçını tarar.;Ayna satar.|{ერთმანეთს ვერ ვხედავთ}
+sec|Üçüncü sesin aynaya neden gereksinimi var?|İki göz birbirini ancak orada görür.|Karanlıktan ve sessizlikten çok korkar.;Saçını tarar.;Ayna satar.|{ერთმანეთს ვერ ვხედავთ}
 dinle|{ჩვენ სამნი ვართ.}|Biz üç kişiyiz.|Bizim üç tanemiz var.;Saat üçte geliriz.;Siz üç kişisiniz.|{სამნი}
 sirala|“Birbirimize yardım ederiz.”|{ჩვენ ერთმანეთს ვეხმარებით.}|{ერთმანეთი}|{-ს}
 yaz|“Ayna” sözcüğünü Gürcüce yaz.|{სარკე}||{სარკ-ე}
 [test]
 esle|Sesi kimliğiyle eşleştir.|{ოცდაცამეტნი ვართ}=harfler;{პარკში ვდგავართ}=banklar;{ერთმანეთს ვერ ვხედავთ}=gözler;{ათნი ვართ და ვწერთ}=parmaklar||Kim bu biz?
-sec|İkinci ses kimi över?|vakti olmayıp yine de oturanı|bankı boyayanı;parkı kapatanı;hızlı yürüyeni|{მაინც დაჯდება}
+sec|İkinci ses kimi över?|vakti olmayıp yine de oturanı|her bahar bankı yeniden boyayanı;parkı kapatanı;hızlı yürüyeni|{მაინც დაჯდება}
 sirala|“Parkta çok bank var.”|{პარკში ბევრი სკამია.}|{სკამები}|{ბევრი} + tekil
-dinle|{დაე, ვიღაცამ სარკე მოგვიტანოს!}|Varsın biri bize bir ayna getirsin!|Biri aynamızı kırdı!;Ayna getirmeyin!;Aynada kim var?|{მოგვიტანოს}
+dinle|{დაე, ვიღაცამ სარკე მოგვიტანოს!}|Varsın biri bize bir ayna getirsin!|Aynamızı dün gece biri kırdı!;Ayna getirmeyin!;Aynada kim var?|{მოგვიტანოს}
 yaz|“Park” sözcüğünü Gürcüce yaz.|{პარკი}||{პარკ-ი}
 sec|{ჩვენ ___ ვართ.} (dört kişi)|{ოთხნი}|{ოთხი};{ოთხჯერ};{მეოთხე}|{-ნი}
 sec|Birinci ses nasıl bir yazı ister?|yürek hızlandıran|çok uzun;yalnız alışveriş listesi;rakam dolu|{გული აუჩქარდეს}
-sec|Bildiriyi bilmeceye çeviren nedir?|konuşanın kimliğini saklamak|uyak;yüksek ses;uzun cümle|“biz”
+sec|Bildiriyi bilmeceye çeviren nedir?|konuşanın kimliğini saklamak|uyak;yüksek ses;cümlenin çok uzun olması|“biz”
 
 @ 8|Çeviri|Ünite atölyesi
 anlat: Özetteki kalıplardan en az dördüyle küçük bir “sabah bildirisi” kur.

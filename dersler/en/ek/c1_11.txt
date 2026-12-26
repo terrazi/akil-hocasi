@@ -60,7 +60,7 @@ orn: Breathe in, breathe out. = Soluk al, soluk ver.
 orn: Did you hear the thunder? = Gök gürültüsünü duydun mu?
 orn: The news is good. = Haberler iyi.
 [dene]
-sec|{I wait.} dizesinin işi nedir?|Ritmi bozup bir an yaratmak|Şiiri bitirmek;Uyak kurmak;Otobüsü anlatmak|kısa dize
+sec|{I wait.} dizesinin işi nedir?|Ritmi bozup bir an yaratmak|Şiiri bitirmek;Uyak kurmak;Geç kalan otobüsü anlatmak|kısa dize
 sec|“Haberler iyi.”|{The news is good.}|{The news are good.};{The new is good.};{News have good.}|tekil
 [test]
 esle|Sesi kaynağıyla eşleştir.|{turning}=anahtar;{small thunder}=kalemler;{breathe out}=otobüs;{the song}=süpüren adam||Sokak
@@ -126,7 +126,7 @@ orn: Sweep the floor, please. = Yeri süpür lütfen.
 orn: All of us are tired. = Hepimiz yorgunuz.
 orn: You don't need to wait. = Beklemene gerek yok.
 [dene]
-sec|Provanın ritmini artık kim belirliyor?|sokak temizlikçisi|yönetmen;Kit;Whitman|{when you breathe}
+sec|Provanın ritmini artık kim belirliyor?|sokak temizlikçisi|salondaki yönetmen;Kit;Whitman|{when you breathe}
 sec|{kings and generals} listesinde eksik olan nasıl bulunur?|{Who fed the horses?} diye sorarak|listeyi alfabetik dizerek;kralları sayarak;tarihi ezberleyerek|eleştiri sorusu
 [test]
 sirala|“Sen başlayınca biz başlarız.”|{We will start when you start.}|{if}|{when} + şimdiki
@@ -240,7 +240,7 @@ sirala|“Kapıyı altıda açan adam geldi.”|{The man who opens the gate at s
 dinle|{Don't shout, I can hear you.}|Bağırma, seni duyuyorum.|Bağır, seni duyamıyorum.;Susma, seni dinliyorum.;Koşma, seni bekliyorum.|{shout}
 yaz|“Her kim” sözcüğünü İngilizce yaz.|{whoever}||{who-ever}
 sec|{I'd like to ___ my parents.}|{thank}|{thank to};{thanks};{thanking}|{thank} + kişi
-sec|Müdür neden “bağırın” der?|Unutulanları herkes duysun diye|Kızdığı için;Mikrofon olduğu için;Töreni bitirmek için|liste büyür
+sec|Müdür neden “bağırın” der?|Unutulanları herkes duysun diye|Kızdığı için;Bahçede mikrofon olduğu için;Töreni bitirmek için|liste büyür
 sec|Bir listeye hep sorulan eleştiri sorusu hangisidir?|{Who is missing?}|{How long is it?};{Is it alphabetical?};{Who can sing?}|11. ünite
 
 @ 8|Çeviri|Ünite atölyesi
@@ -284,7 +284,7 @@ esle|“Saymak”ı eşleştir.|sayı={count};saygı={respect};yerine koymak={co
 sec|İki kız kardeşin gülmesi neyi gösterir?|küslüğün bittiğini|otobüsün bozulduğunu;ekmeğin bayat olduğunu;şarkının kötü olduğunu|{at the same moment}
 sirala|“Birbirleriyle hiç konuşmazlardı.”|{They never spoke to each other.}|{themselves}|{each other}
 dinle|{Count to ten.}|Ona kadar say.|On tane al.;Onu say.;Ona güven.|{count}
-sec|{one for the cello} neden gülümsetir?|Çello da yolcu sayılmıştır.|Çello çiçek yer.;Çiçek artmıştır.;Çello bir kadındır.|liste kucaklar
+sec|{one for the cello} neden gülümsetir?|Çello da yolcu sayılmıştır.|Çello çiçek yer.;Dağıtılan çiçekler artmıştır.;Çello bir kadındır.|liste kucaklar
 yaz|“Öksürük” sözcüğünü İngilizce yaz.|{cough}||{-ough} “of” okunur
 sec|{He knew them ___ their coughs.}|{by}|{with};{at};{than}|{know by}: -den tanımak
 sec|Öykünün son cümlesi neden uzundur?|Yolculuk bitsin istemez.|Yazar yorulmuştur.;Noktalama yanlıştır.;Liste kısadır.|biçim anlamı taşır
@@ -294,4 +294,4 @@ sec|{The news ___ very good today.}|{is}|{are};{were};{have}|tekil
 esle|Sözcüğü anlamıyla eşleştir.|{broom}=süpürge;{torch}=el feneri;{apprentice}=çırak;{customer}=müşteri||Yeni sözler
 sirala|“Bana yeni bir form verildi.”|{I was given a new form.}|{gave}|{be given}
 dinle|{All of us are tired.}|Hepimiz yorgunuz.|Hepsi eve gitti.;Hiçbirimiz yorgun değil.;Hepiniz geç kaldınız.|{all of us}
-sec|{An American bard at last!} sözünü kim yazdı?|adını gizleyen Whitman|Dickinson;Emerson;bir okur|kendi kitabı için
+sec|{An American bard at last!} sözünü kim yazdı?|adını gizleyen Whitman|Dickinson;Emerson;adını gizleyen bir okur|kendi kitabı için

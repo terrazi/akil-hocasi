@@ -25,7 +25,7 @@ orn: It is not clear whether the shop is open. = Dükkânın açık olup olmadı
 orn: The belief that cats have nine lives is very old. = Kedilerin dokuz canlı olduğu inancı çok eskidir.
 [dene]
 sec|Emin olmadığın bir haberde hangi ad güvenlidir?|{the claim that}|{the fact that};{the truth that};{the proof that}|mesafe
-sec|Editör sonunda neyi haber sayıyor?|söylentiyi köprü satan birinin yaymasını|köprünün satılmasını;kafenin açılmasını;başkanın gelmesini|{He sells bridges.}
+sec|Editör sonunda neyi haber sayıyor?|söylentiyi köprü satan birinin yaymasını|köprünün satılmasını;yeni kafenin köprünün yanında açılmasını;başkanın gelmesini|{He sells bridges.}
 [test]
 esle|Adı tutumla eşleştir.|{the fact that}=kabul;{the claim that}=mesafe;{the hope that}=dilek;{the rumour that}=söylenti||Tutum
 sirala|“Geçim için ne yapıyorsunuz?”|{What do you do for a living?}|{make}|{for a living}
@@ -58,7 +58,7 @@ orn: Too many people know already. = Şimdiden çok fazla kişi biliyor.
 orn: Whoever finishes first may leave. = İlk bitiren çıkabilir.
 [dene]
 sec|Dedenin {second mouse} sözü neyi savunur?|Acele etmemeyi|Erken kalkmayı;Peynir yememeyi;Birlikte çalışmayı|ilk fare kapana yakalanır
-sec|Son yanıt tartışmayı nasıl bitirir?|Haklılığı işi yapana verir.|Bir atasözü ekler.;Dedeyi haklı bulur.;Çocuğu azarlar.|{holding the spoon}
+sec|Son yanıt tartışmayı nasıl bitirir?|Haklılığı işi yapana verir.|Bir atasözü ekler.;Yaşlı dedeyi haklı bulur.;Çocuğu azarlar.|{holding the spoon}
 [test]
 esle|Atasözünü karşıtıyla eşleştir.|{Many hands make light work.}={Too many cooks spoil the broth.};{Look before you leap.}={He who hesitates is lost.};{Out of sight, out of mind.}={Absence makes the heart grow fonder.};{The early bird catches the worm.}={The second mouse gets the cheese.}||Savaş
 sirala|“İlk bitiren çıkabilir.”|{Whoever finishes first may leave.}|{who}|{whoever}
@@ -125,7 +125,7 @@ orn: It's not worth the money. = Paraya değmez.
 orn: The stranger turned out to be my cousin. = Yabancı kuzenim çıktı.
 orn: Everybody laughed, including the teacher. = Öğretmen dâhil herkes güldü.
 [dene]
-sec|Edmundʼun ikinci hamlesi nedir?|İtirazın asıl nedenini adlandırmak|Konuyu şarkıya çevirmek;Yaraʼyı susturmak;Yeni bir kitap önermek|{your objection isn't to ...}
+sec|Edmundʼun ikinci hamlesi nedir?|İtirazın asıl nedenini adlandırmak|Konuyu şarkıya çevirmek;Yaraʼyı susturmak;Tartışmaya hiç girmeyip Yaraʼyı susturmak|{your objection isn't to ...}
 sec|Roman neden iki kez okununca değişti?|Okur değişmişti.|Kitap yeniden yazılmıştı.;İlk baskı eksikti.;Yanlış kitabı okumuştu.|on yedi ve kırk
 [test]
 sirala|“Yabancı kuzenim çıktı.”|{The stranger turned out to be my cousin.}|{became}|{turn out to be}
@@ -159,8 +159,8 @@ orn: Hurry, the film is about to start! = Çabuk, film başlamak üzere!
 orn: I left my keys on the table. = Anahtarlarımı masada bıraktım.
 orn: It was raining. We went all the same. = Yağmur yağıyordu. Yine de gittik.
 [dene]
-sec|“Adalet” savını ne çürütür?|Yeni şemsiyeyi de trende bırakması|Büronun kapanması;Şemsiyenin kırık çıkması;Yağmurun dinmesi|{I had left it on the train}
-sec|{No man has ever bought his last umbrella.} ne anlatır?|Herkes yine yitirip yine alacaktır.|Şemsiyeler çok pahalıdır.;Kimse şemsiye almaz.;Son şemsiye satılmıştır.|sonsuz döngü
+sec|“Adalet” savını ne çürütür?|Yeni şemsiyeyi de trende bırakması|Büronun o gün erken kapanması;Şemsiyenin kırık çıkması;Yağmurun dinmesi|{I had left it on the train}
+sec|{No man has ever bought his last umbrella.} ne anlatır?|Herkes yine yitirip yine alacaktır.|Şemsiyeler çok pahalıdır.;Kimse şemsiye almaz.;Dükkândaki son şemsiye dün satılmıştır.|sonsuz döngü
 [test]
 sirala|“Çabuk, film başlamak üzere!”|{Hurry, the film is about to start!}|{starting}|{about to}
 sec|{I ___ my bag on the bus.}|{left}|{forgot to};{lost at};{let}|yerle: {leave}
@@ -237,14 +237,14 @@ dinle|{I'm afraid time's up.}|Korkarım süre doldu.|Zaman beni korkutuyor.;Saat
 sirala|“Başka türlü söyleyeyim.”|{Let me put it another way.}|{say}|kalıp
 yaz|“Ödünç vermek” fiilini İngilizce yaz.|{lend}||{l-e-n-d}
 [test]
-sec|“Yitirmeye gücümüz yeter mi?” sorusu neyi değiştirir?|Maliyeti kapanmanın bedeline çevirir.|Konuyu kapatır.;Kitap sayısını sorar.;Başkanı suçlar.|yeniden kurulan soru
+sec|“Yitirmeye gücümüz yeter mi?” sorusu neyi değiştirir?|Maliyeti kapanmanın bedeline çevirir.|Konuyu kapatır.;Rafta kaç kitap kaldığını sorar.;Başkanı suçlar.|yeniden kurulan soru
 esle|Aracı örneğiyle eşleştir.|yeni tanım={What a library lends is ...};somut soru={Have you ever sat ...?};ikiz cümle={Whether ... Whether ...};bir yaşam={I came every day.}||İkna
 dinle|{Take this three times a day.}|Bunu günde üç kez al.|Bunu üç gün al.;Üç gün dinlen.;Günde üç saat oku.|{a day}
 sirala|“Gidecek yerim yok.”|{I have nowhere to go.}|{somewhere}|{nowhere}
 yaz|“Isıtma” sözcüğünü İngilizce yaz.|{heating}||{heat-ing}
 sec|{What I need ___ two hours of sleep.}|{is}|{are};{be};{have}|{What ...} tekil
 sec|Hangisi kibar bir karşı çıkıştır?|{With respect, I can't agree.}|{You are wrong!};{Be quiet, please!};{Nobody asked you.}|{with respect}
-sec|Üye neden sonunda soru sordu?|Sayılar yerine bir insan görmeye başladı.|Süreyi uzatmak istedi.;Kitap arıyordu.;Tutanağı unuttu.|{What were you looking for?}
+sec|Üye neden sonunda soru sordu?|Sayılar yerine bir insan görmeye başladı.|Süreyi uzatmak istedi.;Kitap arıyordu.;Yazdığı tutanağı evde unutmuştu.|{What were you looking for?}
 
 @ 8|Çeviri|Ünite atölyesi
 anlat: Özet bir terazi gibi: Solda düşünce, sağda onu taşıyan kalıp. Hangisi sana en ağır geliyor?

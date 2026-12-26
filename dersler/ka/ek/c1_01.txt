@@ -162,7 +162,7 @@ orn: ჯერ კარზე დააკაკუნე! = Önce kapıyı ça
 orn: ბოლოში დადექი. = En sona geç.
 orn: სახლში შესვლისას ქუდს ვიხდით. = Eve girerken şapkamızı çıkarırız.
 [dene]
-sec|{„დაგვიხატავთ“} iki durumu anlatır. Hangileri?|çok kişi ya da saygı duyulan bir kişi|geçmiş ya da gelecek;istek ya da soru;kadın ya da erkek|{-თ}
+sec|{„დაგვიხატავთ“} iki durumu anlatır. Hangileri?|çok kişi ya da saygı duyulan bir kişi|geçmişte olan ya da gelecekte olacak bir iş;istek ya da soru;kadın ya da erkek|{-თ}
 sec|“Bize çiz!” hangisidir?|{დაგვიხატე!}|{დაგვხატე!};{დაიხატე!};{დამიხატე!}|{გვი-}
 [test]
 esle|Biçimi anlamıyla eşleştir.|{დაგვიხატავ}=bize çizeceksin;{დაგვხატავ}=bizi çizeceksin;{დაიხატავ}=kendine çizeceksin;{დაგვიხატე}=bize çiz||Toplantı
@@ -194,7 +194,7 @@ orn: წიგნი დედას მიუძღვნა. = Kitabı annesin
 orn: სჯობს, ადრე წავიდეთ. = Erken gitsek daha iyi.
 kultur: Bu ünitede söktüğün kişi eklerinin de bir araştırma öyküsü var. Genç dilbilimci Akaki Şanidze 1920ʼnin Ocak ayında Tiflis Üniversitesi yayını olarak koca bir kitap çıkardı; konusu, eski Gürcüce fiilde ikinci ve üçüncü kişiyi gösteren iki küçücük ön ekti. Kitabın başında bir adama yazısı durur: Üniversitenin zamansız yitirdiği ilk çalışanlarının anısına. Şanidze ise yüz yıl yaşadı (1887–1987).
 [dene]
-sec|“Betimleyici dede” ne yapar?|Sözün gerçekte nasıl söylendiğini gösterir.|Yanlışları kırmızıyla çizer.;Yeni kurallar koyar.;Hiç konuşmaz.|{როგორ ხდება}
+sec|“Betimleyici dede” ne yapar?|Sözün gerçekte nasıl söylendiğini gösterir.|Yanlışları kırmızıyla çizer.;Herkes için yeni ve kesin kurallar koyar.;Hiç konuşmaz.|{როგორ ხდება}
 sec|Şanidzeʼnin 1920 tarihli kitabı neyi inceler?|iki küçük kişi ekini|yedi ad durumunu;şiir uyaklarını;yer adlarını|ön ekler
 [test]
 sirala|“Birkaç gün içinde döneceğim.”|{რამდენიმე დღეში დავბრუნდები.}|{დღეებში}|tekil
@@ -234,7 +234,7 @@ orn: ბავშვებს ზღაპარს ვუყვები. = Ço
 anlat: Şimdi sen: Kaydı bir kez daha dinle, yalnız {უ} geçen fiilleri say. Sonra evindeki bir işi iki kez söyle: önce {ა} ile, sonra birisi için {უ} ile.
 [dene]
 sec|{ვუშენებ სახლს} neyi ekler?|evin biri için yapıldığını|evin bittiğini;evin büyük olduğunu;evin eskidiğini|{უ}
-sec|Çocuk neden Nanuliʼyi şaşırttı?|Zor bir konuyu tek cümlede açıkladı.|Yanlış yanıt verdi.;Telefonu kapattı.;Soru sormadı.|{სამი კვირა}
+sec|Çocuk neden Nanuliʼyi şaşırttı?|Zor bir konuyu tek cümlede açıkladı.|Yanlış yanıt verdi.;Telefonu kapattı.;Uzun uzun konuştu, soru sormadı.|{სამი კვირა}
 dinle|{ჩაის გიმზადებ.}|Sana çay hazırlıyorum.|Ona çay hazırlıyorum.;Bana çay hazırlıyorsun.;Çay içiyorsun.|{გი-}
 sirala|“Çocuklara masal anlatıyorum.”|{ბავშვებს ზღაპარს ვუყვები.}|{გიყვები}|ona, onlara: {ვუ-}
 yaz|“Dinleyici” sözcüğünü Gürcüce yaz.|{მსმენელი}||{მ-სმენ-ელი}
@@ -244,7 +244,7 @@ sec|“Nineme sandalye yapıyorum.” hangisidir?|{ბებიას სკა�
 esle|Ortadakini “ona” biçimiyle eşleştir.|{ვაშენებ}={ვუშენებ};{ვაკეთებ}={ვუკეთებ};{ვამზადებ}={ვუმზადებ};{ვათბობ}={ვუთბობ}||{ა} → {უ}
 sec|Nanuli dersini öğrencilere ne kadar sürede anlatıyor?|üç hafta|bir saat;dokuz gün;bir yıl|{სამი კვირა}
 sirala|“Anneciğim, sana çay hazırlıyorum.”|{დედიკო, ჩაის გიმზადებ.}|{ვუმზადებ}|{გი-}
-sec|Son yanıtta sofra neyin adı oluyor?|“bizim için, birlikte” duygusunun|yeni bir ekin;bir yemeğin;yayının adının|{სუფრა}
+sec|Son yanıtta sofra neyin adı oluyor?|“bizim için, birlikte” duygusunun|dile yeni giren kibar bir ekin;bir yemeğin;yayının adının|{სუფრა}
 yaz|“Sofra” sözcüğünü Gürcüce yaz.|{სუფრა}||{სუფ-რა}
 dinle|{პირველში მარტო ვარ.}|Birincide yalnızım.|Birincisi bitti.;Birinci ben geldim.;Yalnız birini seçtim.|{მარტო}
 
@@ -289,7 +289,7 @@ sirala|“Ressam yeni bir dünya yaratıyor.”|{მხატვარი ახ
 sec|“Sen bana yazıyorsun.” hangisidir?|{შენ მე მწერ.}|{შენ მე გწერ.};{შენ მე ვწერ.};{შენ მე მწერს.}|{მ-}
 yaz|“Birkaç” sözcüğünü Gürcüce yaz.|{რამდენიმე}||{რამდენი-მე}
 sec|Boşluğa ne gelir? {ბებიას თბილ წინდებს ___.} (ona örüyorum)|{ვუქსოვ}|{ვქსოვ};{გიქსოვ};{მიქსოვს}|ona: {ვუ-}
-sec|{ყველა წესს გამონაკლისი აქვს.} ne demektir?|Her kuralın ayrıksı bir örneği vardır.|Her kural yanlıştır.;Hiçbir kural değişmez.;Kuralları herkes bilir.|{გამონაკლისი}
+sec|{ყველა წესს გამონაკლისი აქვს.} ne demektir?|Her kuralın ayrıksı bir örneği vardır.|Her kural yanlıştır.;Hiçbir kural değişmez.;Her kuralı en iyi çocuklar bilir.|{გამონაკლისი}
 
 @@
 sec|{დავუხატავთ} sözcüğündeki {უ} neyi söyler?|işin başka biri için yapıldığını|işin bittiğini;yapanın tek olduğunu;işin geçmişte kaldığını|onun için

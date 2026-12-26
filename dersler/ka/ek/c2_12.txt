@@ -150,7 +150,7 @@ orn: ერთი წამი, მოვდივარ! = Bir saniye, geliyoru
 orn: ტელევიზორი გამორთე, გთხოვ. = Televizyonu kapat lütfen.
 orn: შენ რას იტყოდი? = Sen ne derdin?
 [dene]
-sec|Nine kaydın açılmasını neden istemez?|Bu kez gerçekten dinlensin ister.|Pil bitmiştir.;Sesini sevmez.;Bilgisayar bozuktur.|eski yanlış
+sec|Nine kaydın açılmasını neden istemez?|Bu kez gerçekten dinlensin ister.|Pil bitmiştir.;Sesini sevmez.;Eski bilgisayarı çoktan bozulmuştur.|eski yanlış
 sec|{შუქი ___, ბნელა.}|{ჩართე}|{გააღე};{გამორთე};{ჩაიცვი}|aygıt, ışık
 [test]
 sirala|“Televizyonu kapat lütfen.”|{ტელევიზორი გამორთე, გთხოვ.}|{დახურე}|aygıt: {გამორთვა}
@@ -189,7 +189,7 @@ sec|“Gözlerini kapat.”|{თვალები დახუჭე.}|{თვ�
 [test]
 sirala|“Bu iki bardak aynı.”|{ეს ორი ჭიქა ერთნაირია.}|{ჭიქები}|sayıdan sonra tekil
 esle|Sözcüğü eşleştir.|{მარცხენა}=sol;{მარჯვენა}=sağ;{ერთნაირი}=aynı;{სხვადასხვა}=ayrı ayrı||Laboratuvar
-sec|Araştırmacıya göre yanıltan nedir?|önceki toplar|el;göz;ışık|geçmiş
+sec|Araştırmacıya göre yanıltan nedir?|önceki toplar|el;göz;loş ışık|geçmiş
 
 @ 7|Yazma|Bir kapıdan deneme
 anlat: Deneme büyük konu istemez, dürüst bir soru ister. Aşağıdaki altı cümlede bir düşüncenin nasıl yürüdüğünü izle (bu ders için yazıldı):
@@ -270,7 +270,7 @@ yaz|“Fincan” sözcüğünü Gürcüce yaz.|{ფინჯანი}||Türkçe
 dinle|{მისი სახელი გამახსენდა.}|Adı aklıma geldi.|Adını unuttum.;Adını sordum.;Adı güzelmiş.|{გამახსენდა}
 [test]
 esle|“Unutmak” ve karşıtını eşleştir.|istemeden={დამავიწყდა};bilerek={დავივიწყე};bir yerde={დამრჩა};aklıma geldi={გამახსენდა}||Unutmak
-sec|O gün ilk kez ne oldu?|Natia oturdu, filozof çay koydu.|Konuk gelmedi.;Çay bitti.;Filozof kitap yazdı.|yer değişti
+sec|O gün ilk kez ne oldu?|Natia oturdu, filozof çay koydu.|Konuk gelmedi.;Çay bitti.;Filozof sonunda bir kitap yazdı.|yer değişti
 sirala|“Bu günü hiç unutma.”|{ეს დღე არასოდეს დაივიწყო.}|{დღეს}|yasakta nesne yalın
 dinle|{მართლაც ცივი იყო.}|Gerçekten soğuktu.|Artık sıcaktı.;Hiç soğuk değildi.;Neden soğudu?|{მართლაც}
 sec|Natiaʼnın yanıtı hangi soruya somut bir yanıttır?|{რა არის ყურადღება?}|{რა არის დრო?};{ვინ მოვიდა?};{სად არის ჩაი?}|dikkat

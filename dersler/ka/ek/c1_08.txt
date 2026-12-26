@@ -55,7 +55,7 @@ orn: ჩემი აზრით, რუკა ძველია. = Bence hari
 orn: რომელ ლექსიკონს იყენებ? = Hangi sözlüğü kullanıyorsun?
 orn: გაკვეთილის დროს ტელეფონი გამორთე. = Ders sırasında telefonunu kapat.
 [dene]
-sec|Metindeki şaka nereden doğar?|Sıcak bir ev sahnesini soğuk bilim diliyle anlatmaktan|Ninenin kötü yemek yapmasından;Tuzun çok olmasından;Öğrencinin uyumasından|üslup çatışması
+sec|Metindeki şaka nereden doğar?|Sıcak bir ev sahnesini soğuk bilim diliyle anlatmaktan|Ninenin o akşam yaptığı yemeğin çok kötü olmasından;Tuzun çok olmasından;Öğrencinin uyumasından|üslup çatışması
 sec|“Ders sırasında” hangisidir?|{გაკვეთილის დროს}|{გაკვეთილში დროს};{გაკვეთილით დრო};{გაკვეთილამდე}|{-ის დროს}
 [test]
 sirala|“Hangi sözlüğü kullanıyorsun?”|{რომელ ლექსიკონს იყენებ?}|{რატომ}|{იყენებ}
@@ -151,7 +151,7 @@ orn: პასპორტის ასლი გჭირდებათ. = Siz
 orn: ზღვაზე არასოდეს ვყოფილვარ. = Hiç denize gitmedim.
 orn: რა სწრაფად გაიზარდა! = Ne çabuk büyüdü!
 [dene]
-sec|Köprüyü sonunda ne geri getirdi?|bir insanın belleği, harita yoluyla|ırmağın çekilmesi;kralın buyruğu;çocukların oyunu|{სადაც კაცს ახსოვდა}
+sec|Köprüyü sonunda ne geri getirdi?|bir insanın belleği, harita yoluyla|ırmağın çekilmesi;kralın buyruğu;çocukların kıyıda oynadığı oyunlar|{სადაც კაცს ახსოვდა}
 sec|“Hiç denize gitmedim.” hangisidir?|{ზღვაზე არასოდეს ვყოფილვარ.}|{ზღვაზე არასოდეს ვიყავი.};{ზღვაზე არასოდეს ვიქნები.};{ზღვაზე არასოდეს ვარ.}|3. dizi
 [test]
 sirala|“Size pasaport kopyası gerekiyor.”|{პასპორტის ასლი გჭირდებათ.}|{გვჭირდება}|{გ-...-თ}
@@ -184,7 +184,7 @@ orn: ჭიქა ხელიდან გამივარდა. = Bardak el
 orn: ძაღლი კართან წევს. = Köpek kapının yanında yatıyor.
 [dene]
 sec|Gürcü harflerini 1680ʼlerde Amsterdamʼda kim ısmarladı?|Kral Arçil|Vahuşti;I. Anton;I. Teimuraz|Witsenʼe mektup
-sec|Ustanın son sözü neyi övüyor?|rastlantının yaratıcılığını|hızı;eski harfleri;sessizliği|{იქნებ უკეთესი იყოს}
+sec|Ustanın son sözü neyi övüyor?|rastlantının yaratıcılığını|hızı;eski harflerin güzelliğini;sessizliği|{იქნებ უკეთესი იყოს}
 [test]
 sirala|“Belki yarın gelir.” (o)|{იქნებ ხვალ ის მოვიდეს.}|{მოვიდა}|{იქნებ} + dilek kipi
 esle|Kenti yılıyla eşleştir.|Roma=1629;Amsterdam=1687;Tiflis=1709;UNESCO listesi=2013||Basım yolu
@@ -223,11 +223,11 @@ sirala|“Okula yürüyerek giderim.”|{სკოლაში ფეხით �
 dinle|{წაიკითხეთ მგზავრობამდე.}|Yolculuktan önce okuyun.|Yolculukta okuyun.;Yolculuktan sonra yazın.;Yolculuk yerine okuyun.|{-მდე}
 [test]
 esle|Kalıbı anlamıyla eşleştir.|{მგზავრობამდე}=yolculuktan önce;{მგზავრობის დროს}=yolculuk sırasında;{მგზავრობის შემდეგ}=yolculuktan sonra;{მგზავრობის ნაცვლად}=yolculuk yerine||Yol
-sec|Atlasın ilk cümlesi neden etkili?|Beklentiyi tersine çevirir.|Fiyatı söyler.;Yazarı över.;Yolu tarif eder.|{გზას არ გაჩვენებთ}
+sec|Atlasın ilk cümlesi neden etkili?|Beklentiyi tersine çevirir.|Fiyatı söyler.;Yazarı över.;Köye giden yolu tarif eder.|{გზას არ გაჩვენებთ}
 dinle|{ტანსაცმელი გამოიცვალე!}|Üstünü değiştir!|Giysilerini yıka!;Giysi al!;Üstünü ört!|{გამოცვლა}
 sirala|“Çay yerine su içti.”|{ჩაის ნაცვლად წყალი დალია.}|{შემდეგ}|{ნაცვლად}
 yaz|“Dikkat” sözcüğünü Gürcüce yaz.|{ყურადღება}||{ყურ-ადღება}
-sec|{წყარო} hangi iki anlamı taşır?|pınar ve (yazıda) kaynak|kıyı ve köprü;su ve yağmur;kapı ve yol|çift anlam
+sec|{წყარო} hangi iki anlamı taşır?|pınar ve (yazıda) kaynak|kıyı ve köprü;su ve (göğe çıkan) yağmur;kapı ve yol|çift anlam
 sec|“Yaya yürüdüm.” hangisidir?|{ფეხით ვიარე.}|{ფეხზე ვიარე.};{ფეხში ვიარე.};{ფეხი ვიარე.}|{-ით}
 sec|Hangisi arka kapakta en çok iş görür?|{ოთხი წყვილი ფეხსაცმელი}|{ძალიან საინტერესო};{უნიკალური წიგნი};{საუკეთესო ავტორი}|sayı ve eşya
 
@@ -267,7 +267,7 @@ yaz|“Nokta” sözcüğünü Gürcüce yaz.|{წერტილი}||{წე�
 dinle|{აქ ადგილი თავისუფალია?}|Burası boş mu?|Burada kim oturuyor?;Burası uzak mı?;Yerini buldun mu?|{თავისუფალი}
 [test]
 esle|“Yer”i eşleştir.|oturulan yer={ადგილი};döşeme={იატაკი};toprak={მიწა};haritadaki konum={მდებარეობა}||Kat kat
-sec|Bekçinin sözüne göre beyaz leke neyin kanıtıdır?|çok kişinin orada bulunduğunun|haritanın eskidiğinin;kentin küçüldüğünün;trenin geciktiğinin|{ყველა ყოფილა}
+sec|Bekçinin sözüne göre beyaz leke neyin kanıtıdır?|çok kişinin orada bulunduğunun|haritanın eskidiğinin;kentin yıldan yıla küçüldüğünün;trenin geciktiğinin|{ყველა ყოფილა}
 sirala|“Köyün konumu güzel.”|{სოფელს ლამაზი მდებარეობა აქვს.}|{იატაკი}|{-ს ... აქვს}
 dinle|{როგორც ხედავთ, მდინარე ახლოსაა.}|Gördüğünüz gibi ırmak yakın.|Irmağı görüyor musunuz?;Irmağın yakınında oturuyorum.;Irmak görünmüyor.|{როგორც}
 sec|{გაქრა} ne demektir?|yok oldu|göründü;büyüdü;kırmızı oldu|silindi

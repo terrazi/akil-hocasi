@@ -91,7 +91,7 @@ orn: It's pouring. Take a taxi. = Çok yağıyor. Taksiye bin.
 orn: I'm confused. Can you explain it again? = Kafam karıştı. Yeniden açıklar mısın?
 orn: Don't you trust me? = Bana güvenmiyor musun?
 [dene]
-sec|Emre neden deyimi olduğu gibi bırakır?|Sonraki sahnede gerçekten bir kedi düşer.|Deyimi bilmez.;Yer çoktur.;Köpekleri sevmez.|şaka
+sec|Emre neden deyimi olduğu gibi bırakır?|Sonraki sahnede gerçekten bir kedi düşer.|Deyimi bilmez.;Sayfada boş yer gerçekten çoktur.;Köpekleri sevmez.|şaka
 sec|“Canım sıkılıyor.”|{I'm bored.}|{I'm boring.};{My life is tight.};{I'm confused.}|{-ed}
 [test]
 esle|Türkçesini deyimsel karşılığıyla eşleştir.|Kafam karıştı={I'm confused};Canım sıkılıyor={I'm bored};Gözüm tutmadı={I don't trust it};Çok yağıyor={It's pouring}||Deyimsel
@@ -233,7 +233,7 @@ yaz|“Tuz” sözcüğünü İngilizce yaz.|{salt}||{s-alt}
 sec|İyi bir çevirmen notunda hangisi yoktur?|uzun bir kuram|ne dediği;ne demek olduğu;çevirmenin ne yaptığı|üç kısa cümle
 dinle|{Is there enough flour?}|Yeterince un var mı?|Çiçek yetti mi?;Un nerede?;Biraz un al.|{flour} – {flower}
 sec|{Water: until it answers.} hangi beceriyi ister?|hamuru dinlemeyi|saat tutmayı;tartı kullanmayı;yazı yazmayı|duyguyla ölçmek
-sec|{Knead it until your arms want to talk about something else.} ne demektir?|Kolların yorulana dek yoğur.|Yoğururken konuş.;Kollarını yıka.;Hamuru konuştur.|şaka
+sec|{Knead it until your arms want to talk about something else.} ne demektir?|Kolların yorulana dek yoğur.|Yoğururken biriyle konuş.;Kollarını yıka.;Hamuru konuştur.|şaka
 
 @ 8|Çeviri|Ünite atölyesi
 anlat: Özetteki kalıplardan üçünü Türkçe düşün, İngilizce söyle; hangisinde sözcük sırası tersine döndü?
@@ -265,7 +265,7 @@ soz: take turns = sırayla yapmak
 anlat: Kedi İngilizceye sağır değildir, yalnızca henüz çevrilmemiştir. Bayan Dekkerʼin ağzından çıkan sözcük ise kendi sessizliğini bozar: Kimi dil, onu anlayan tek kişi için yeniden konuşulur.
 anlat: Yazma görevi: Bir dili yıllardır konuşmamış birine o dili yeniden konuşturan küçük bir olay yaz. On–on iki İngilizce cümle; söylenen sözcüğün anlamını okura söyleme.
 [dene]
-sec|Kedi neden kimseye aldırmıyordu?|İngilizce anlamıyordu.|Sağırdı.;Hastaydı.;Aç değildi.|{Rotterdam}
+sec|Kedi neden kimseye aldırmıyordu?|İngilizce anlamıyordu.|Kedi iyice sağırdı.;Hastaydı.;Aç değildi.|{Rotterdam}
 sec|“Öğle yemeğinde çorba içtim.”|{I had soup for lunch.}|{I drank soup for lunch.};{I took soup for lunch.};{I poured soup for lunch.}|{have}
 sirala|“Bir çay içelim.” (fincan)|{Let's have a cup of tea.}|{drinking}|{have}
 yaz|“Liman” sözcüğünü İngilizce yaz.|{harbour}||{har-bour}
@@ -277,7 +277,7 @@ sirala|“Kimseye aldırmadı.”|{It took no notice of anybody.}|{nobody}|tek o
 dinle|{They take turns.}|Sırayla yapıyorlar.|Geri dönüyorlar.;Tur atıyorlar.;Sıraya giriyorlar.|{turn}
 sec|{The cat looked at them as one looks at rain.} ne anlatır?|ilgisizliği|korkuyu;sevgiyi;ıslaklığı|benzetme
 yaz|“Gemi” sözcüğünü İngilizce yaz.|{ship}||{sh-ip}
-sec|Sözcüğün anlamı neden söylenmez?|Okur merak etsin, öykü gizini korusun diye|Yazar bilmediği için;Kedi kaçtığı için;Sözcük uzun olduğu için|“çocuklara göre değil”
+sec|Sözcüğün anlamı neden söylenmez?|Okur merak etsin, öykü gizini korusun diye|Yazar bilmediği için;Kedi kaçtığı için;Sözcük kartona sığmayacak kadar uzun olduğu için|“çocuklara göre değil”
 sec|{He drinks ___ and takes ___.} hangi sıra doğrudur?|{water, medicine}|{soup, water};{medicine, soup};{medicine, water}|{drink water, take medicine}
 
 @@

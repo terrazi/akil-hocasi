@@ -121,7 +121,7 @@ orn: ონკანი დაკეტე, წყალი მოდის! = M
 orn: შენი დაბადების დღე არ დამავიწყდა. = Doğum gününü unutmadım.
 orn: კარგი გემოვნება გაქვს. = Zevkin iyi.
 [dene]
-sec|“Musluk” sözcüğü şiirde neden güçlüdür?|Evin sessizliğini tek bir sesle duyurur.|Uyağı tamamlar.;Yabancı bir sözcüktür.;Süslü durur.|kesin ayrıntı
+sec|“Musluk” sözcüğü şiirde neden güçlüdür?|Evin sessizliğini tek bir sesle duyurur.|Dizenin sonundaki uyağı tamamlar.;Yabancı bir sözcüktür.;Süslü durur.|kesin ayrıntı
 sec|“Doğum gününü unutmadım.” hangisidir?|{შენი დაბადების დღე არ დამავიწყდა.}|{შენი დაბადების დღე არ დაივიწყე.};{შენს დაბადების დღეს არ ვიცი.};{შენი დაბადების დღე არ დაავიწყდა.}|bana: {-მ-}
 [test]
 sirala|“Musluğu kapat, su akıyor!”|{ონკანი დაკეტე, წყალი მოდის!}|{გააღე}|{დაკეტე}
@@ -222,7 +222,7 @@ orn: მკერავი ღილს აკერებს. = Terzi düğme d
 orn: რა ხელობა გაქვს? = Mesleğin (zanaatın) ne?
 anlat: Şimdi sen: Gözlerini kapat ve bir dakika bulunduğun yeri dinle. Üç sesi Gürcüce yaz: {მესმის ...}. Sonra birinin “ustası”nı bul: O sesi kim çıkarıyor?
 [dene]
-sec|Üçüncü ses neden sessizdi?|Şair düşünürken kalem durur.|Mikrofon bozuktu.;Şair uyuyordu.;Süre bitmişti.|{კალამი ჩერდება}
+sec|Üçüncü ses neden sessizdi?|Şair düşünürken kalem durur.|Mikrofon bozuktu.;Şair yorgunluktan uyuyordu.;Süre bitmişti.|{კალამი ჩერდება}
 sec|“Terzi” hangisidir?|{მკერავი}|{მჭედელი};{მხატვარი};{მომღერალი}|{კერავს}
 dinle|{მკერავი ღილს აკერებს.}|Terzi düğme dikiyor.|Terzi kumaş kesiyor.;Terzi düğme arıyor.;Demirci çivi yapıyor.|{ღილი}
 sirala|“Bu atölye dedeme aitti.”|{ეს სახელოსნო ბაბუას ეკუთვნოდა.}|{იყო}|{ეკუთვნოდა}
@@ -267,7 +267,7 @@ soz: შიგნიდან = içeriden
 anlat: Düğmeyi kullansa palto kapanırdı, ama “içeride” hiçbir şey kalmazdı. Yalın bir öykü, süslü bir düşünce: Yedek olan bazen asıl olandır.
 anlat: Yazma görevi: Sekiz–on iki cümle: Kullanılmayan ama atılamayan küçük bir nesneyi anlat. En az iki birleşik sıfat ve bir {უ-...-ოდ} biçimi kullan; duyguyu adıyla söyleme.
 [dene]
-sec|Genç neden son düğmeyi kullanmıyor?|Onu evden kalan tek şey olarak saklıyor.|Dikmeyi bilmiyor.;Düğme küçük.;Paltosu yok.|{სათადარიგოა}
+sec|Genç neden son düğmeyi kullanmıyor?|Onu evden kalan tek şey olarak saklıyor.|Annesinden düğme dikmeyi hiç öğrenmedi.;Düğme küçük.;Paltosu yok.|{სათადარიგოა}
 sec|“Avluya güller diktik.” hangisidir?|{ეზოში ვარდები დავრგეთ.}|{ეზოში ვარდები შევკერეთ.};{ეზოში ვარდები დავდგით.};{ეზოში ვარდები მოვქარგეთ.}|toprak
 sirala|“Ninem elbiseyi kendisi dikti.”|{ბებიამ კაბა თვითონ შეკერა.}|{დარგო}|{შეკერა}
 yaz|“Yedek” sözcüğünü Gürcüce yaz.|{სათადარიგო}||{სა-თადარიგ-ო}
@@ -287,4 +287,4 @@ sec|“İçten” hangisidir?|{გულწრფელი}|{გულცივ�
 esle|Sözcüğü anlamıyla eşleştir.|{ონკანი}=musluk;{საკეტი}=kilit;{ღილი}=düğme;{სვიტერი}=kazak||Evin eşyaları
 sirala|“Çocuklar kumda yalınayak koşuyor.”|{ბავშვები ქვიშაზე ფეხშიშველი დარბიან.}|{ხელცარიელი}|{ფეხშიშველი}
 dinle|{უშენოდ ზღვაზე არ წავალ.}|Sensiz denize gitmem.|Seninle denize giderim.;Deniz sensiz güzel.;Denizden sana geldim.|{უშენოდ}
-sec|{ლურჯი სუფრა} üstündeki beyaz desen ne ile korunur?|eritilmiş mumla|iplikle;tuzla;kâğıtla|{ცვილი}
+sec|{ლურჯი სუფრა} üstündeki beyaz desen ne ile korunur?|eritilmiş mumla|ince pamuk iplikle;tuzla;kâğıtla|{ცვილი}

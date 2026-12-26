@@ -27,7 +27,7 @@ orn: ძაღლი დავინახე და შემეშინდა
 orn: შენი წერილი ძალიან გამიხარდა. = Mektubuna çok sevindim.
 [dene]
 sec|“Seni özlüyorum.” hangisidir?|{მენატრები}|{ენატრები};{გენატრება};{ენატრება}|{მ-} ben, {-ი} sen
-sec|Lika en sonda neden {მომენატრა} der?|Özlem o anda bastırdı.|Özlemi bitti.;Kediyi unuttu.;Eve dönmüştü.|başlangıç fiili
+sec|Lika en sonda neden {მომენატრა} der?|Özlem o anda bastırdı.|Özlemi bitti.;Kediyi bile unuttu.;Eve dönmüştü.|başlangıç fiili
 [test]
 esle|Süren duyguyu başlangıcıyla eşleştir.|{მიყვარს}={შემიყვარდა};{მახსოვს}={გამახსენდა};{მეშინია}={შემეშინდა};{მიხარია}={გამიხარდა}||Durum – başlangıç
 sirala|“Mektubuna çok sevindim.”|{შენი წერილი ძალიან გამიხარდა.}|{მიხარიხარ}|{გამიხარდა}
@@ -61,7 +61,7 @@ orn: წყნარად ილაპარაკე, ბავშვს ს�
 orn: მთების იქით ზღვაა. = Dağların ötesinde deniz var.
 orn: ბაბუა დილით თევზაობს. = Dedem sabahları balık tutar.
 [dene]
-sec|{„მაშინ თქვენ ტირით“} sözü hangi eleştiriyi özetler?|Duygu denizde değil, bakandadır.|Deniz tuzludur.;Şair yalan söyler.;Balık ağlamaz.|yanılgı
+sec|{„მაშინ თქვენ ტირით“} sözü hangi eleştiriyi özetler?|Duygu denizde değil, bakandadır.|Deniz tuzludur.;Şair okurlarına hep yalan söyler.;Balık ağlamaz.|yanılgı
 sec|{„სად მიდიხარ, მდინარევ?“} hangi işarettir?|yanıtsız soru|karşıtlık;uzaklık;abartı|ırmak akar
 [test]
 sirala|“Dağların ötesinde deniz var.”|{მთების იქით ზღვაა.}|{აქეთ}|{იქით}
@@ -93,7 +93,7 @@ orn: ბავშვობა სოფელში გავატარე. = 
 orn: თავიდან დაიწყე! = Baştan başla!
 orn: ნისლში გზა აღარ ჩანს. = Siste yol artık görünmüyor.
 [dene]
-sec|Bekçi gece yarısı kente neden “arkadaş” der?|İkisinden başka uyanık yoktur.|Kent ona ekmek verir.;Kent çok küçüktür.;Adını unutmuştur.|{შუაღამისას}
+sec|Bekçi gece yarısı kente neden “arkadaş” der?|İkisinden başka uyanık yoktur.|Kentteki fırın ona ekmek verir.;Kent çok küçüktür.;Adını unutmuştur.|{შუაღამისას}
 sec|“Şafakta” nasıl denir?|{განთიადისას}|{განთიადს};{განთიადში};{განთიადით}|{-ისას}
 [test]
 esle|Kişiyi çağıyla eşleştir.|{ბავშვი}={ბავშვობა};{ახალგაზრდა}={ახალგაზრდობა};{ჭაბუკი}={სიჭაბუკე};{ბერი}={სიბერე}||İki kalıp
@@ -128,7 +128,7 @@ orn: ეს სკამი ვის ეკუთვნის? = Bu sandalye ki
 orn: ხმადაბლა წაიკითხე. = Alçak sesle oku.
 orn: შენი ნახვა მესიამოვნა. = Seni görmek hoşuma gitti.
 [dene]
-sec|Nine {„შენ არ დაბერდი“} dizesine neden sevindi?|Kendisine söylendiğini sandı.|Ayı çok sever.;Şiiri kendi yazdı.;Yemek hazırdı.|{ვის ეუბნები, მე?}
+sec|Nine {„შენ არ დაბერდი“} dizesine neden sevindi?|Kendisine söylendiğini sandı.|Ayı çok sever.;Şiiri kendi yazdı.;Sofrada yemek hazır bekliyordu.|{ვის ეუბნები, მე?}
 sec|“Sana okumak istiyorum.”|{მინდა წაგიკითხო.}|{მინდა წაგიკითხავ.};{მინდა წაიკითხე.};{მინდა წაგიკითხე.}|dilek kipi
 [test]
 sirala|“Bu sandalye kime ait?”|{ეს სკამი ვის ეკუთვნის?}|{ვინ}|{ვის}
@@ -161,12 +161,12 @@ orn: ზოგჯერ აქ ირემი მოდის. = Bazen buraya g
 orn: თოვლივით თეთრია. = Kar gibi beyaz.
 orn: ორივე აქ არის. = İkisi de burada.
 [dene]
-sec|Adam taş için neden bir şey demez?|Yer kavgası artık ona küçük gelir.|Taşı tanımaz.;Çocuktan korkar.;Taş kırılmıştır.|yere oturur
+sec|Adam taş için neden bir şey demez?|Yer kavgası artık ona küçük gelir.|Taşı tanımaz.;Çocuktan korkar.;Taş çocukların oyununda kırılmıştır.|yere oturur
 sec|“Ayna gibi” nasıl denir?|{სარკესავით}|{სარკივით};{სარკევით};{სარკეებრ}|ünlü kalır
 [test]
 esle|Adı “gibi” biçimiyle eşleştir.|{გული}={გულივით};{ღამე}={ღამესავით};{თოვლი}={თოვლივით};{სარკე}={სარკესავით}||{-ივით / -სავით}
 sirala|“Bazen buraya geyik gelir.”|{ზოგჯერ აქ ირემი მოდის.}|{ყოველთვის}|{ზოგჯერ}
-sec|Çocuğun balığı görmesi neyi gösterir?|Doğaya kendisi olarak bakmayı|Balık tutmayı;Dalgalardan korkmayı;Aç olmayı|ayna değil, balık
+sec|Çocuğun balığı görmesi neyi gösterir?|Doğaya kendisi olarak bakmayı|Balık tutmayı;Büyük dalgalardan korkmayı;Aç olmayı|ayna değil, balık
 
 @ 6
 tablo: Bir evde üç rüzgâr|Nereden;Ne geldi|Avrupa;kuyruklu piyano, geniş bahçe|Doğu;ezgili eski şiir biçimleri|yurdun kendisi;dağ, kule, Gürcüce
@@ -229,7 +229,7 @@ orn: დღევანდელი გაზეთი სად არის? =
 orn: სამჯერ დაგირეკე. = Seni üç kez aradım.
 anlat: Şimdi sen konuş: Radyoyu ara. Dört adımı kullan, bir dakikayı geçme. {მენატრება, მიყვარს, დარდი} sözcükleri yasak. Kaydını dinle: Hangi nesne duyguyu taşıdı?
 [dene]
-sec|Birinci dinleyici neyin çevresinden dolanıyor?|artık olmayan kuyunun|arabanın;evin;ağacın|{ჭას}
+sec|Birinci dinleyici neyin çevresinden dolanıyor?|artık olmayan kuyunun|arabanın;evin;yaşlı ceviz ağacının|{ჭას}
 sec|“Yine de” hangisidir?|{მაინც}|{თითქმის};{უცებ};{ზოგჯერ}|ayak bilmez
 dinle|{სამჯერ დაგირეკე.}|Seni üç kez aradım.|Üç kişi seni aradı.;Saat üçte aradım.;Beni üç kez aradın.|{სამჯერ}
 sirala|“Burada koşmak yasak.”|{აქ სირბილი აკრძალულია.}|{შეიძლება}|{აკრძალულია}
@@ -281,12 +281,12 @@ yaz|“Belediye” sözcüğünü Gürcüce yaz.|{მერია}||{მერ�
 dinle|{რატომ ხარ მოწყენილი?}|Neden canın sıkkın?|Neden bekledin?;Neden buradasın?;Neden hoşuna gitti?|{მოწყენილი}
 [test]
 esle|“Sıkılmak”ı eşleştir.|bıkmak={მომბეზრდა};neşesiz olmak={მოწყენილი ვარ};çekinmek={მერიდება};limonun sıkılması={იწურება}||Dört oda
-sec|{„ავად ყოფილა“} sözündeki {ყოფილა} neyi bildirir?|sonradan anlaşılanı|buyruğu;geleceği;koşulu|“-mış”
+sec|{„ავად ყოფილა“} sözündeki {ყოფილა} neyi bildirir?|sonradan anlaşılanı|buyruğu;gelecekteki bir işi;koşulu|“-mış”
 sirala|“Akşam ışık geri geldi.”|{საღამოს სინათლე დაბრუნდა.}|{ჩაქრა}|{დაბრუნდა}
 dinle|{ლამპიონი ჩაქრა.}|Sokak lambası söndü.|Sokak lambası yandı.;Lambayı aldım.;Lamba kırıldı.|{ჩაქრა}
 sec|Belediyenin yanıtı neden hoştur?|Oyuna katılır.|Para ister.;Mektubu düzeltir.;Nineyi azarlar.|{ვარსკვლავებიც გვაქვს}
 yaz|“Hasta” sözcüğünü Gürcüce yaz.|{ავად}||{ავად ყოფილა}
-sec|{მერიდება} hangi cümleye uyar?|Yabancı birine soru sormaktan çekiniyorum.|Aynı filmi on kez izledim.;Limonu sıktım.;Yağmur yağıyor.|çekinmek
+sec|{მერიდება} hangi cümleye uyar?|Yabancı birine soru sormaktan çekiniyorum.|Çok sevdiğim aynı filmi bu yıl on kez izledim.;Limonu sıktım.;Yağmur yağıyor.|çekinmek
 sec|{ბებია მთვარე___ ესალმებოდა.}|{ს}|{მ};{ზე};{თი}|kimi selamlar
 
 @@

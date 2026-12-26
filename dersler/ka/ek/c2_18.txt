@@ -219,7 +219,7 @@ orn: ნუ ღელავ, მალე მოვალ. = Kaygılanma, yakın
 orn: აქედან ზღვა ჩანს. = Buradan deniz görünüyor.
 anlat: Yazma görevi: Uzaktaki birine Gürcüce üç deneme yaz. İlki yalnız avuntu olsun, ikincisi yalnız ayrıntı, üçüncüsü tek bir küçük olay (en çok beş cümle). Üçüncüde duygunun adını hiç yazma. Son olarak karşıdakinin tek satırlık yanıtını da uydur.
 [dene]
-sec|İkinci mektupta ne eksiktir?|yazanın kendisi|yer;ekmek;gerçek|{მე იქ არ ვჩანდი}
+sec|İkinci mektupta ne eksiktir?|yazanın kendisi|yer;ekmek ve tuz;gerçek|{მე იქ არ ვჩანდი}
 sec|{სავსე} sözcüğünün karşıtı hangisidir?|{ცარიელი}|{ჩუმი};{მართალი};{თბილი}|dolu – boş
 yaz|“Dolu” sözcüğünü Gürcüce yaz.|{სავსე}||{სავ-სე}
 sirala|“Bardak suyla dolu.”|{ჭიქა წყლით სავსეა.}|{წყალი}|neyle: {-ით}
@@ -229,7 +229,7 @@ esle|Mektubun başını sonuyla eşleştir.|{ძვირფასო დედ�
 sec|“Kaygılanma!”|{ნუ ღელავ!}|{ნუ იღელვე!};{არ ღელავს!};{იღელვე!}|{ნუ}
 sirala|“Kaygılanma, yakında gelirim.”|{ნუ ღელავ, მალე მოვალ.}|{წავალ}|{მალე}
 yaz|“Boş” sözcüğünü Gürcüce yaz.|{ცარიელი}||{ცარი-ელი}
-sec|Dolu dönen tencere neyi söyler?|Komşuyla dostluk kurulmuştur.|Tencere eskidir.;Komşu gitmiştir.;Yemek kötüdür.|olay duyguyu taşır
+sec|Dolu dönen tencere neyi söyler?|Komşuyla dostluk kurulmuştur.|Tencere eskidir.;Komşu çoktan taşınmıştır.;Yemek kötüdür.|olay duyguyu taşır
 dinle|{აქ ყველაფერი კარგადაა.}|Burada her şey yolunda.|Burada hiçbir şey yok.;Burası çok uzak.;Herkes burada.|{კარგადაა}
 sec|Anne neden “Neyle dolu?” diye sorar?|Artık merak ediyordur.|Kızmıştır.;Mektubu okumamıştır.;Tencereyi geri ister.|{რით?}
 sec|Resmî mektup nasıl biter?|{პატივისცემით}|{გკოცნი};{ხო};{გენაცვალე}|saygılarımla
@@ -271,13 +271,13 @@ yaz|“Anahtar” sözcüğünü Gürcüce yaz.|{გასაღები}||{გ
 dinle|{შემობრუნდი და შემომხედე.}|Dön ve bana bak.|Git ve ona bak.;Dur ve dinle.;Geri dönme.|{შემობრუნდი}
 [test]
 esle|“Dönmek”i eşleştir.|eve={დაბრუნება};bana doğru={შემობრუნება};ekseninde={ბრუნვა};buza={ქცევა}||Dört dönüş
-sec|Evde neden artık kilit yoktur?|Hep birini bekliyorlardır.|Kilit pahalıdır.;Kapı kırıktır.;Köy boştur.|{სულ ვიღაცას ველოდებით}
+sec|Evde neden artık kilit yoktur?|Hep birini bekliyorlardır.|Kilit pahalıdır.;Eski kapı çoktan kırıktır.;Köy boştur.|{სულ ვიღაცას ველოდებით}
 sirala|“Anahtar duvarda asılıydı.”|{გასაღები კედელზე ეკიდა.}|{იდგა}|{ეკიდა}
 dinle|{დედამიწა ბრუნავს.}|Dünya dönüyor.|Dünya yuvarlak.;Toprak ıslak.;Dünya büyük.|{ბრუნავს}
 sec|Anahtar dedenin ailesi için neydi?|evin kendisi|bir süs;bir armağan;bir şaka|{ეს სახლია}
 yaz|“Buz” sözcüğünü Gürcüce yaz.|{ყინული}||{ყინ-ული}
 sec|{ორმოცდაათი} hangi sayıdır?|50|40;60;45|40 + 10
-sec|Öykü neden gülerek biter?|Aynı nesnenin iki öyküsü buluşur.|Anahtar kırılır.;Kadın yalan söyler.;Ev yıkılır.|{გაეცინა}
+sec|Öykü neden gülerek biter?|Aynı nesnenin iki öyküsü buluşur.|Anahtar kırılır.;Kadın herkese yalan söyler.;Ev yıkılır.|{გაეცინა}
 
 @@
 sec|{ჭიქა ___ სავსეა.} (sütle)|{რძით}|{რძე};{რძეს};{რძეზე}|neyle: {-ით}

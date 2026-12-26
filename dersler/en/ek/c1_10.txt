@@ -89,7 +89,7 @@ orn: Could you be more precise? = Daha kesin olabilir misiniz?
 orn: It's rather cold today. = Bugün hava epey soğuk.
 orn: Everyone needs some privacy. = Herkesin biraz mahremiyete gereksinimi vardır.
 [dene]
-sec|{somebody tall, or sitting down} neden gülünçtür?|Neredeyse herkes bu tanıma uyar.|Falcı kısa boyludur.;Kimse oturmaz.;Çok kesindir.|{vague}
+sec|{somebody tall, or sitting down} neden gülünçtür?|Neredeyse herkes bu tanıma uyar.|Falcı kısa boyludur.;Kimse oturmaz.;Söylenen tanım fazla kesindir.|{vague}
 sec|“Ben içeride tek başıma kalmayı seçtim.” Hangi sözcük?|{solitude}|{loneliness};{absence};{mystery}|seçilir
 [test]
 esle|Sözcüğü anlamıyla eşleştir.|{vague}=bulanık;{ambiguous}=iki anlamlı;{elusive}=ele geçmeyen;{precise}=kesin||Açık – kapalı
@@ -154,7 +154,7 @@ orn: Put your toys away. = Oyuncaklarını kaldır.
 orn: She drew the map from memory. = Haritayı bellekten çizdi.
 orn: Are you sure about the time? = Saatten emin misin?
 [dene]
-sec|{Something was here} notu neden değerlidir?|Bilinmeyeni saklamadan gösterir.|Şiiri tamamlar.;Yazarı eleştirir.;Kutuyu adlandırır.|dürüst boşluk
+sec|{Something was here} notu neden değerlidir?|Bilinmeyeni saklamadan gösterir.|Şiiri tamamlar.;Şiirin yazarını eleştirir.;Kutuyu adlandırır.|dürüst boşluk
 sec|Öğrenci kalemini neden kaldırdı?|Bir şey eklemek istemedi.|Kalemi kırıldı.;Zamanı bitti.;Sayı saymayı bilmiyordu.|saygı
 [test]
 sirala|“Haritayı bellekten çizdi.”|{She drew the map from memory.}|{by}|{from memory}
@@ -223,7 +223,7 @@ orn: It's a pleasure to meet you. = Tanıştığımıza sevindim.
 orn: Can you explain it to me? = Onu bana açıklayabilir misin?
 anlat: Yazma görevi: Bir arkadaşının (ya da kendi eski) yazısına sekiz–on cümlelik İngilizce bir kenar notu yaz. Beş hamleyi kullan; en az iki cümlen soru olsun, hiçbir cümlen buyruk gibi durmasın.
 [dene]
-sec|Ruth neden “iki tabak bunu zaten söylemişti” der?|Gereksiz açıklamayı incitmeden göstermek için|Yemek istemek için;Sayfa sayısını düzeltmek için;Öyküyü reddetmek için|göster, söyleme
+sec|Ruth neden “iki tabak bunu zaten söylemişti” der?|Gereksiz açıklamayı incitmeden göstermek için|Yemek istemek için;Sayfa sayısını düzeltmek için;Öyküyü baştan sona reddetmek için|göster, söyleme
 sec|“Onu bana açıkla.”|{Explain it to me.}|{Explain me it.};{Explain to me it.};{Explain it me.}|{to} + kişi
 yaz|“Deniz feneri” sözcüğünü İngilizce yaz.|{lighthouse}||{light-house}
 sirala|“Gönderdiğin için teşekkür ederim.”|{Thank you for sending it.}|{send}|{for} + {-ing}
@@ -270,24 +270,24 @@ soz: thin = ince
 anlat: {mark} hem “not” hem “işaret”tir. Öğretmenin verdiği tire ikisi birdendir: En yüksek not, “sürüyor” anlamına gelen bir işaret.
 anlat: Yazma görevi: Birini, yalnız sildiğin cümlelerle anlat: on iki–on beş parça, aralarında tire. Hiçbir parça tam cümle olmasın; son parça yarıda kalsın.
 [dene]
-sec|Bayan Reed sayfanın boş olmadığını nasıl gördü?|Işığa tutunca silinenler göründü.|Sami ona söyledi.;Arkasını çevirdi.;Kokladı.|{held the page up}
+sec|Bayan Reed sayfanın boş olmadığını nasıl gördü?|Işığa tutunca silinenler göründü.|Sami dersten sonra ona söyledi.;Arkasını çevirdi.;Kokladı.|{held the page up}
 sec|“Bu koltuk boş mu?”|{Is this seat free?}|{Is this seat blank?};{Is this seat empty time?};{Is this seat never mind?}|koltuk: {free}
 sirala|“Boş zamanım yok bugün.”|{I have no free time today.}|{empty}|{free time}
 yaz|“Sıfır” (İngiliz İngilizcesinde not) sözcüğünü yaz.|{nought}||{n-ought}
 dinle|{The train is about to leave.}|Tren kalkmak üzere.|Tren hakkında konuşalım.;Tren kalktı.;Tren gelmeyecek.|{be about to}
 [test]
 esle|“Boş”u eşleştir.|kutu={empty};sayfa={blank};zaman={free};kiralık oda={vacant}||Dört boşluk
-sec|Son tire neden en iyi nottur?|Anlatının bitmediğini, sürdüğünü söyler.|Sıfırdan küçüktür.;Kuralı bozar.;Sözcük sayısını gösterir.|{mark}: not ve işaret
+sec|Son tire neden en iyi nottur?|Anlatının bitmediğini, sürdüğünü söyler.|Sıfırdan küçüktür.;Kuralı bozar.;Kullanılan sözcük sayısını gösterir.|{mark}: not ve işaret
 sirala|“Sıfır yazmak üzereydi öğretmen.”|{The teacher was about to write a nought.}|{for}|{be about to}
 dinle|{The box is empty.}|Kutu boş.|Kutu ağır.;Kutu kapalı.;Kutu kayıp.|{empty}
 sec|{He rubbed it ___.}|{out}|{off of};{down up};{in}|silgiyle silmek
 yaz|“İnce” sözcüğünü İngilizce yaz.|{thin}||{th-in}
 sec|“Boş ver, önemli değil.”|{Never mind.}|{Vacant give.};{Empty it.};{Blank mind.}|kalıp
-sec|Sami neden hep sildi?|Hiçbir cümle dedesine yetmedi.|Yazısı çirkindi.;Süresi vardı.;Silgisi yeniydi.|söylenemeyen
+sec|Sami neden hep sildi?|Hiçbir cümle dedesine yetmedi.|Yazısının çirkin olduğunu düşündü.;Süresi vardı.;Silgisi yeniydi.|söylenemeyen
 
 @@
 sec|Hangi cümlenin noktalaması doğrudur?|{My mother, who is a nurse, sings.}|{My mother who is a nurse, sings.};{My mother, who is a nurse sings.};{My, mother who is a nurse sings.}|tek anne: iki virgül
 esle|Sözcüğü anlamıyla eşleştir.|{kettle}=çaydanlık;{habit}=alışkanlık;{envelope}=zarf;{lighthouse}=deniz feneri||Yeni sözler
 sirala|“Unutmadan onu not al.”|{Write it down before you forget.}|{after}|{write down}
 dinle|{I've changed my mind.}|Fikrimi değiştirdim.|Aklımı kaçırdım.;Odamı değiştirdim.;Aklıma geldi.|{change my mind}
-sec|Dickinson {The way hope builds his house} şiirini neye yazdı?|bir zarfın iç yüzüne|bir duvara;bir tabağa;bir ağaca|ev biçimi
+sec|Dickinson {The way hope builds his house} şiirini neye yazdı?|bir zarfın iç yüzüne|bir evin duvarına;bir tabağa;bir ağaca|ev biçimi

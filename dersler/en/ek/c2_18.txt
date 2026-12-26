@@ -24,7 +24,7 @@ orn: The meeting has been postponed. = Toplantı ertelendi.
 orn: I've just arrived. = Az önce vardım.
 orn: Turn it the other way. = Öteki yöne çevir.
 [dene]
-sec|Shreya sözcüğün gerçekliğini nasıl kanıtlar?|Rupertʼın anlamış olmasıyla|sözlükle;öğretmeniyle;yazılı bir kuralla|{You've just understood it.}
+sec|Shreya sözcüğün gerçekliğini nasıl kanıtlar?|Rupertʼın anlamış olmasıyla|cebindeki büyük sözlükle;öğretmeniyle;yazılı bir kuralla|{You've just understood it.}
 sec|{I've ___ finished.} (az önce)|{just}|{yet};{ago};{ever}|{have just}
 [test]
 sirala|“Toplantı yine ertelendi.”|{The meeting has been postponed again.}|{preponed}|edilgen
@@ -56,7 +56,7 @@ orn: Could you answer the door? = Kapıya bakar mısın?
 orn: Run, and you'll catch up with her. = Koş, ona yetişirsin.
 orn: Someone's knocking. = Biri kapıyı çalıyor.
 [dene]
-sec|Annenin cümlelerinde ilk sırada ne vardır?|önemli olan şey|fiil;özne;selam|{at the front}
+sec|Annenin cümlelerinde ilk sırada ne vardır?|önemli olan şey|fiil;özne;kısa bir selam|{at the front}
 sec|{Every child ___ a name.}|{has}|{have};{are having};{haves}|{every} + tekil
 [test]
 sirala|“Kapıya bakar mısın?”|{Could you answer the door?}|{open to}|{answer the door}
@@ -90,7 +90,7 @@ orn: Speak slowly, so that everyone can follow. = Herkes izleyebilsin diye yava�
 orn: I'll be back in an hour. = Bir saat sonra dönerim.
 orn: There's a cat under the car. = Arabanın altında bir kedi var.
 [dene]
-sec|Eşik neden sokak kapısının yanına konur?|Eski eve yeniden girer gibi geçilsin diye|Kapı kapanmasın diye;Ağır olduğu için;Bahçe küçük olduğu için|{So that we can cross it.}
+sec|Eşik neden sokak kapısının yanına konur?|Eski eve yeniden girer gibi geçilsin diye|Kapı kapanmasın diye;Bahçeye taşınamayacak kadar ağır olduğu için;Bahçe küçük olduğu için|{So that we can cross it.}
 sec|{She is ___ honest woman.}|{an}|{a};{one of};{the an}|{h} okunmaz
 [test]
 sirala|“Bir saat sonra dönerim.”|{I will be back in an hour.}|{a}|{an hour}
@@ -153,7 +153,7 @@ orn: Let me think. = Düşüneyim.
 orn: I've forgotten your name, I'm sorry. = Adınızı unuttum, özür dilerim.
 orn: What happened? = Ne oldu?
 [dene]
-sec|Kardeş neyi gizlemiştir?|ablasının korktuğunu bildiğini|İngilizce öğrendiğini;selden korktuğunu;öyküyü yazdığını|{I let you think}
+sec|Kardeş neyi gizlemiştir?|ablasının korktuğunu bildiğini|gizlice İngilizce öğrendiğini;selden korktuğunu;öyküyü yazdığını|{I let you think}
 sec|{Don't let the cat ___ out.}|{go}|{to go};{going};{goes}|{let} + yalın
 [test]
 sirala|“Adınızı unuttum, özür dilerim.”|{I have forgotten your name, I am sorry.}|{forgot}|3. biçim
@@ -225,7 +225,7 @@ orn: Are you thirsty? = Susadın mı?
 orn: Do it your way. = Kendi bildiğin gibi yap.
 anlat: Konuşma görevi: Geldiğin yerde başka türlü olan bir şey seç (kar, ekmek, sessizlik, komşu). Bir arkadaşın {What is it like?} diye üç kez sorsun; her seferinde sıfat yerine bir ses, bir iş ya da bir an anlat. Son yanıt tek cümle olsun: Dinleyeni acıktırsın, susatsın ya da üşütsün.
 [dene]
-sec|{I'm thirsty.} neyi kanıtlar?|Sözcüğün anlaşıldığını ve yaşadığını|Dersin bittiğini;Suyun kesildiğini;Öğretmenin sıkıldığını|en iyi not
+sec|{I'm thirsty.} neyi kanıtlar?|Sözcüğün anlaşıldığını ve yaşadığını|Dersin bittiğini;O gün musluktan suyun kesildiğini;Öğretmenin sıkıldığını|en iyi not
 sec|{___ is your brother like?}|{What}|{How};{Who};{Which}|nasıl biri
 yaz|“Susamış” sözcüğünü İngilizce yaz.|{thirsty}||{thirst-y}
 sirala|“Yeni okulun nasıl?”|{What is your new school like?}|{how}|{What … like?}
@@ -238,7 +238,7 @@ yaz|“Yumuşak” sözcüğünü İngilizce yaz.|{soft}||dört harf
 sec|Uluslararası ortamda hangi soru daha önemlidir?|{Can you understand it?}|{Do you sound like us?};{Who taught you?};{Where did you lose it?}|anlaşılırlık
 dinle|{Are you thirsty?}|Susadın mı?|Acıktın mı?;Üşüdün mü?;Otuz mu?|{thirsty}
 sec|{This bed is too ___.} (yumuşak)|{soft}|{soften};{softly};{shift}|sıfat
-sec|Öğretmen neden fikrini değiştirir?|Aksanın bir öykü taşıdığını duyar.|Ders bitmiştir.;Amira ağlamıştır.;Kural değişmiştir.|{I can hear the pipes.}
+sec|Öğretmen neden fikrini değiştirir?|Aksanın bir öykü taşıdığını duyar.|Ders bitmiştir.;Amira ders sırasında ağlamıştır.;Kural değişmiştir.|{I can hear the pipes.}
 
 @ 8|Çeviri|Ünite atölyesi
 anlat: Özetteki her sözü iki kez söyle: önce “doğru” olmaya, sonra yalnız anlaşılmaya çalışarak. Fark ne?
@@ -280,7 +280,7 @@ esle|“Korkmak”ı eşleştir.|karanlıktan={be afraid of};birini={frighten};s
 sec|Çocuk Sam adını nerede taşımaz?|evin mutfağında|okulda;sokakta;yoklamada|{except in our kitchen}
 sirala|“Gürültü atları ürküttü.”|{The noise frightened the horses.}|{afraid}|{frighten}
 dinle|{I got it wrong.}|Yanlış yaptım.|Onu yanlış yere koydum.;Haklıydım.;Onu bulamadım.|{get it wrong}
-sec|Otuz kişi neden döner?|Onu ilk kez gerçekten görmek için|Zil çaldığı için;Öğretmen bağırdığı için;Sam gittiği için|{to see who I was}
+sec|Otuz kişi neden döner?|Onu ilk kez gerçekten görmek için|O sırada kapıdaki zil çaldığı için;Öğretmen bağırdığı için;Sam gittiği için|{to see who I was}
 yaz|“Neredeyse, az kaldı” sözcüğünü İngilizce yaz.|{nearly}||{near-ly}
 sec|{Everyone came ___ Tom.} (Tom dışında)|{except}|{accept};{expect};{without of}|hariç
 sec|{Don't ___, it's only a cat.} (kaygılanma)|{worry}|{frighten};{afraid};{worried}|fiil

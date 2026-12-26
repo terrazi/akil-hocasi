@@ -29,7 +29,7 @@ sec|{It has stopped ___.} (yağmur dindi)|{raining}|{to rain};{rain};{rained}|{s
 [test]
 sirala|“Birinin şarkı söylediğini duydum.”|{I heard someone singing.}|{to}|{hear} + kişi + {-ing}
 esle|Boş özneyi eşleştir.|{no one}=kimse;{nothing}=hiçbir şey;{nowhere}=hiçbir yer;{never}=hiçbir zaman||Olmayanı söylemek
-dinle|{Nothing moved in the garden.}|Bahçede hiçbir şey kımıldamadı.|Bahçeye kimse girmedi.;Bahçede bir şey var.;Bahçe çok sessizdi.|{nothing}
+dinle|{Nothing moved in the garden.}|Bahçede hiçbir şey kımıldamadı.|Bahçeye kimse girmedi.;Bahçede kocaman bir şey var.;Bahçe çok sessizdi.|{nothing}
 
 @ 2
 tablo: Say less|Fazla;Yeter|{It was a terrible, tragic day.};{It was the third of July.}|{He was heartbroken.};{He washed both cups.}|{They were doomed.};{They bought return tickets.}
@@ -56,7 +56,7 @@ orn: A return ticket to Oxford, please. = Oxfordʼa gidiş dönüş bir bilet l�
 orn: It's too hot to sleep. = Uyunamayacak kadar sıcak.
 [dene]
 sec|Cuma günkü fotoğraflar neden tek tek çekilmiştir?|Adamlar askere gitmektedir.|Takım dağılmıştır, küsmüşlerdir.;Köpek kaçmıştır.;Makine bozulmuştur.|{new boots}
-sec|{They bought return tickets.} neden acıdır?|Okur dönmeyeceklerini bilir.|Biletler pahalıdır.;Tren kaçmıştır.;Bilet yanlıştır.|tarihsel ironi
+sec|{They bought return tickets.} neden acıdır?|Okur dönmeyeceklerini bilir.|Gidiş dönüş biletleri pahalıdır.;Tren kaçmıştır.;Bilet yanlıştır.|tarihsel ironi
 [test]
 sirala|“Lütfen teker teker girin.”|{Please come in one at a time.}|{once}|{one at a time}
 esle|Fazlayı yeterliyle eşleştir.|{heartbroken}={washed both cups};{doomed}={bought return tickets};{tragic day}={the third of July};{very hot}={the dog slept}||Az söyle
@@ -88,7 +88,7 @@ orn: Sorry, I'm in a hurry. = Kusura bakma, acelem var.
 orn: Yawning is catching. = Esnemek bulaşıcıdır.
 orn: Come and sit beside me. = Gel, yanıma otur.
 [dene]
-sec|Tren ne zaman kalkacak?|İnek bakmayı bitirince|Sinyal yanınca;Yolcu inince;Saat beşte|{Till she's finished looking}
+sec|Tren ne zaman kalkacak?|İnek bakmayı bitirince|Yeşil sinyal yanınca;Yolcu inince;Saat beşte|{Till she's finished looking}
 sec|Motor durunca hangi fiil kullanılır?|{stall}|{linger};{chirp};{pause for breath}|istop etmek
 [test]
 sirala|“Kusura bakma, acelem var.”|{Sorry, I am in a hurry.}|{the}|{in a hurry}
@@ -119,7 +119,7 @@ orn: I don't like it either. = Ben de sevmem.
 orn: There were six of us at dinner. = Yemekte altı kişiydik.
 orn: Could you read it out, please? = Yüksek sesle okur musun lütfen?
 [dene]
-sec|Adam neden merdiveni kullanıyor?|O anın yinelenmemesinden çekinir.|Asansör bozuktur.;Spor yapar.;Kız kardeşi istemiştir.|{in case it does not stop}
+sec|Adam neden merdiveni kullanıyor?|O anın yinelenmemesinden çekinir.|Asansör bozuktur.;Spor yapar.;Kız kardeşi yürümesini istemiştir.|{in case it does not stop}
 sec|{I can't swim, and my brother can't ___.}|{either}|{too};{also};{neither}|olumsuzda
 [test]
 sirala|“Yemekte altı kişiydik.”|{There were six of us at dinner.}|{we}|{There were ... of us}
@@ -151,12 +151,12 @@ orn: I'd like to make a complaint. = Bir şikâyette bulunmak istiyorum.
 orn: I've brought you some flowers. = Sana çiçek getirdim.
 orn: We'll need two tins of paint. = İki kutu boya gerekecek.
 [dene]
-sec|Yolcu ne getirmiştir?|levhayı parlatmak için cila|çiçek;fotoğraf;bir şikâyet mektubu|{polish}
+sec|Yolcu ne getirmiştir?|levhayı parlatmak için cila|çiçek;fotoğraf;elle yazılmış bir şikâyet mektubu|{polish}
 sec|{I'll be back ___ six.} (en geç altıda)|{by}|{until};{since};{till after}|en geç
 [test]
 sirala|“Sana çiçek getirdim.”|{I have brought you some flowers.}|{took}|{bring} – {brought}
 esle|Yolcunun sözünü defterle eşleştir.|{four minutes}={4 min.};{the driver got down}={none given};{the seventh name}={Lamb};{no danger}={Signal: green}||İki kayıt
-sec|{we'll need two tins} sözündeki {we} neyi değiştirir?|Tek kişilik anmayı ortak yapar.|Treni durdurur.;Levhayı değiştirir.;Şikâyeti kabul eder.|birlikte
+sec|{we'll need two tins} sözündeki {we} neyi değiştirir?|Tek kişilik anmayı ortak yapar.|Treni durdurur.;Eski levhayı yenisiyle değiştirir.;Şikâyeti kabul eder.|birlikte
 
 @ 6
 tablo: What the hall heard|Bölüm;Duyulan|birinci;dışarıdaki rüzgâr|ikinci;damdaki yağmur|üçüncü;konuşan, kalkıp giden insanlar
@@ -223,11 +223,11 @@ orn: Speak up, I can't hear you. = Yüksek sesle konuş, seni duyamıyorum.
 orn: I'll go and see. = Gidip bakayım.
 anlat: Konuşma görevi: Bir kuralın uygulanacağı bir yer seç (kütüphane, asansör, bekleme salonu). İki dakikalık bir konuşma oyna: Birisi uyarsın, öteki özür dilesin, sonunda kuralı koyan kişi kuralı esnetsin. En az bir {Would you mind ...?} ve bir dolaylı uyarı kullan.
 [dene]
-sec|Kadın sonunda ne ister?|haberi duymayı sürdürmek|adamın inmesini;sessizliği;çorba tarifini|{hear about Friday}
+sec|Kadın sonunda ne ister?|haberi duymayı sürdürmek|adamın trenden inmesini;sessizliği;çorba tarifini|{hear about Friday}
 sec|En kibar rica hangisidir?|{Would you mind speaking more quietly?}|{Shh.};{Be quiet!};{This is the quiet carriage!}|{Would you mind}
 yaz|“Fısıldamak” sözcüğünü İngilizce yaz.|{whisper}||{whisp-er}
 sirala|“Pencereyi kapatır mısınız?”|{Would you mind closing the window?}|{close}|{mind} + {-ing}
-dinle|{Speak up, I can't hear you.}|Yüksek sesle konuş, seni duyamıyorum.|Sus, bir şey duydum.;Fısılda, herkes duyuyor.;Kulağın ağrıyor mu?|{speak up}
+dinle|{Speak up, I can't hear you.}|Yüksek sesle konuş, seni duyamıyorum.|Sus, bir şey duydum.;Fısılda, bizi herkes duyabiliyor.;Kulağın ağrıyor mu?|{speak up}
 [test]
 esle|Fiili eşleştir.|{shout}=bağırmak;{speak}=konuşmak;{murmur}=mırıldanmak;{whisper}=fısıldamak||Yüksekten alçağa
 sec|{She'll be ___ hospital tomorrow.} (çıkacak)|{out of}|{out from};{off of the};{away}|{out of}
@@ -269,7 +269,7 @@ soz: late = geç, gecikmiş
 anlat: {it} neyin yerini tutar? Tren, hiçlik, akşam ya da dedenin kendisi olabilir; İngilizce tek harfli bir gölge bırakır, Türkçe “ona” demek zorundadır. Son cümle bir istasyon anonsunun dilini alır ve onu bir sevgi sözüne çevirir.
 anlat: Yazma görevi: Artık çalışmayan bir şeyin (durak, telefon kulübesi, saat, sinema) yanında her gün aynı saatte duran biri üzerine on–on iki İngilizce cümle yaz. Nedenini bir çocuk sorsun; yanıt “hiç” ile başlasın. “Durmak”ın en az iki İngilizce karşılığını kullan.
 [dene]
-sec|Dede neden bankta oturur?|“Ona” duracak bir yer vermek için|Dinlenmek için;Trene binmek için;Satmak için|{somewhere to stop}
+sec|Dede neden bankta oturur?|“Ona” duracak bir yer vermek için|Dinlenmek için;Gelecek ilk trene binmek için;Satmak için|{somewhere to stop}
 sec|“Kapıda biri duruyor.”|{Somebody is standing at the door.}|{Somebody is stopping the door.};{Somebody keeps still the door.};{Somebody stays door.}|ayakta
 sirala|“Hızlı tren burada durmuyor.”|{The express does not stop here.}|{stand}|{stop}
 yaz|“Durmak” (tren) fiilini İngilizce yaz.|{stop}||dört harf

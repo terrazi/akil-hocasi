@@ -91,7 +91,7 @@ orn: I'm proud of you. = Seninle gurur duyuyorum.
 orn: Your boots are covered in mud. = Çizmelerin çamur içinde.
 orn: She wore a striped shirt. = Çizgili bir gömlek giymişti.
 [dene]
-sec|Bakıcı eşeği neden sever?|Desensiz olması onu ayırır.|En büyüğü odur.;Az yer.;Zebradan hızlıdır.|{plain}
+sec|Bakıcı eşeği neden sever?|Desensiz olması onu ayırır.|En büyüğü odur.;Az yer.;Koşarken zebradan hızlıdır.|{plain}
 sec|Sıcakta titreyen su için hangisi?|{shimmer}|{glow};{speckle};{stripe}|titrek ışık
 [test]
 esle|Sözcüğü görüntüsüyle eşleştir.|{glow}=kor;{glitter}=güneşli kar;{freckled}=çilli yüz;{speckled}=kuş yumurtası||Parıltı ve benek
@@ -190,7 +190,7 @@ orn: Hold on to your hat! = Şapkanı sıkı tut!
 orn: Our neighbours are very friendly. = Komşularımız çok cana yakın.
 orn: Her hands were trembling. = Elleri titriyordu.
 [dene]
-sec|Vombat Top kimin evindeydi?|Dante Gabriel Rossettiʼnin|Hopkinsʼin;Bridgesʼin;Dickensʼın|1869
+sec|Vombat Top kimin evindeydi?|Dante Gabriel Rossettiʼnin|Gerard Manley Hopkinsʼin;Bridgesʼin;Dickensʼın|1869
 sec|Rossettiʼnin rüzgâr şiirindeki düşünce hangisidir?|Görünmeyeni izinden biliriz.|Rüzgâr yoktur.;Yapraklar yalan söyler.;Herkes rüzgârı görür.|{tremble}
 [test]
 sirala|“Şapkanı sıkı tut!” (şimdi)|{Hold on to your hat now!}|{at}|{hold on to}
@@ -275,10 +275,10 @@ yaz|“Tel” sözcüğünü İngilizce yaz.|{wire}||{w-ire}
 dinle|{That doesn't match.}|Bu uymadı.|Bu bir maç değil.;Kibrit yanmıyor.;Bu çok değil.|{match}
 [test]
 esle|“Giymek”i eşleştir.|üstünde olmak={wear};giyme hareketi={put on};giyinmek={get dressed};çıkarmak={take off}||Dört giysi fiili
-sec|{since the autumn} neyi sezdirir?|O sonbaharda üzücü bir şey olduğunu|Havanın soğuduğunu;Şemsiyenin eski olduğunu;Annenin güldüğünü|söylenmeyen
+sec|{since the autumn} neyi sezdirir?|O sonbaharda üzücü bir şey olduğunu|Havanın soğuduğunu;Şemsiyenin delik ve çok eski olduğunu;Annenin güldüğünü|söylenmeyen
 sirala|“Üstünde kırmızı bir palto var.”|{She is wearing a red coat.}|{putting}|durum: {wear}
 dinle|{Put on your shoes.}|Ayakkabılarını giy.|Ayakkabılarını kaldır.;Ayakkabıların nerede?;Ayakkabını çıkar.|{put on}
-sec|{black as a crow and just as cross} ne tür bir şakadır?|Şemsiyeyi bir karga huyuyla anlatır.|Kargayı korkutur.;Rengi yanlış söyler.;Annesini eleştirir.|benzetme
+sec|{black as a crow and just as cross} ne tür bir şakadır?|Şemsiyeyi bir karga huyuyla anlatır.|Kargayı korkutur.;Şemsiyenin rengini bilerek yanlış söyler.;Annesini eleştirir.|benzetme
 yaz|“Karga” sözcüğünü İngilizce yaz.|{crow}||{c-row}
 sec|Anlatıcı son cümlede neyi bekler?|bulunmayı|onarıcıyı;yağmuru;annesini|{to be found}
 sec|{broken-boned umbrella} şemsiyenin nesi kırık?|telleri|kumaşı;sapı;rengi|kemik = tel

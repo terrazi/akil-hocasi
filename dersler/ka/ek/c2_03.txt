@@ -24,7 +24,7 @@ orn: თურმე ბავშვს მთელი ნამცხვარ
 orn: ბებიას თავი სტკივა. = Ninemin başı ağrıyor.
 orn: მთავარი კითხვა ეს არის. = Asıl soru bu.
 [dene]
-sec|Öğretmenin deneyi nedir?|“ve” ile ikinci bir fiil bağlayıp gizli kişiyi sormak|Pastayı saymak;Ninoʼya sormak;Ekleri silmek|{შეუჭამია და დაუძინია}
+sec|Öğretmenin deneyi nedir?|“ve” ile ikinci bir fiil bağlayıp gizli kişiyi sormak|Pastayı saymak;Sınıftaki Ninoʼya kabahatin kimde olduğunu sormak;Ekleri silmek|{შეუჭამია და დაუძინია}
 sec|{თურმე ბებია___ დაუძინია.}|{ს}|{მ};{ი};{თი}|3. dizi
 [test]
 esle|Diziyi yapanın biçimiyle eşleştir.|1. dizi={ბიჭი};2. dizi={ბიჭმა};3. dizi={ბიჭს};nesne, 2. dizi={ქილა}||Üç giysi
@@ -59,7 +59,7 @@ orn: რა დაგემართა? = Sana ne oldu?
 orn: გასაღები დამეკარგა. = Anahtarımı kaybettim.
 orn: ჩაი გამიცივდა. = Çayım soğudu.
 [dene]
-sec|{დამივარდა} neyi söyler?|İstemedim, ama benim elimden oldu.|Bilerek attım.;Hiç düşmedi.;Başkası düşürdü.|{მი-}
+sec|{დამივარდა} neyi söyler?|İstemedim, ama benim elimden oldu.|Bilerek attım.;Hiç düşmedi.;Onu başka birisi düşürdü.|{მი-}
 sec|“Anahtarımı kaybettim.” (istemeden)|{გასაღები დამეკარგა.}|{გასაღები დაიკარგავს.};{გასაღებს დავეკარგე.};{გასაღებმა დამკარგა.}|{დამ-}
 [test]
 esle|Fiili suçluyla eşleştir.|{გავტეხე}=ben, bilerek;{გამიტყდა}=ben, istemeden;{გატყდა}=kimse;{გამატეხინეს}=yaptıranlar||Kimin suçu?
@@ -93,7 +93,7 @@ orn: ჯარიმა უკვე გადავიხადე. = Cezayı �
 orn: მართვის მოწმობა სად გაქვთ? = Sürücü belgeniz nerede?
 orn: ყინული ადვილად ტყდება. = Buz kolay kırılır.
 [dene]
-sec|Dilbilimci son sözünde neden “geçtim” der?|Suçu arabaya verince ceza da arabaya kalır, oyun biter.|Polis arabayı alır.;Belgesini bulur.;Işık yeşile döner.|özne seçimi
+sec|Dilbilimci son sözünde neden “geçtim” der?|Suçu arabaya verince ceza da arabaya kalır, oyun biter.|Polis arabayı alır.;Belgesini bulur.;Tam o sırada ışık yeşile döner ve arabalar yürür.|özne seçimi
 sec|Hangisi geçişsizdir?|{ზის}|{აშენებს};{კითხულობს};{ტეხს}|nesnesiz
 [test]
 esle|Geçişliyi geçişsiziyle eşleştir.|{ტეხს}={ტყდება};{აშენებს}={შენდება};{აღებს}={იღება};{აქრობს}={ქრება}||İki ses
@@ -131,7 +131,7 @@ sec|{___ სიმართლე თქვა.}|{მოწმემ}|{მოწ
 [test]
 sirala|“Ben kimseyi suçlamıyorum.”|{მე არავის ვადანაშაულებ.}|{არავინ}|suçlanan {-ს}
 esle|Soruyu yanıtıyla eşleştir.|{ვინ გატეხა?}={ბიჭმა};{რა გატეხა?}={ქილა};{ვის გაუტეხია?}={ბიჭს};{რას გატეხს?}={ქილას}||Soru sözcüğü eki ele verir
-dinle|{ფანჯარასთან ვიდექი.}|Pencerenin yanında duruyordum.|Pencereyi açıyordum.;Pencereden düştüm.;Pencerede kim var?|{ვიდექი}
+dinle|{ფანჯარასთან ვიდექი.}|Pencerenin yanında duruyordum.|Pencereyi yavaşça açıyordum.;Pencereden düştüm.;Pencerede kim var?|{ვიდექი}
 
 @ 5
 tablo: Dört ağız|Kişi;Fiil|{გია};{გატყდა}|{ლევანი};{თურმე გაუტეხია}|{ნუცა};{გამიტყდა}|{ბებია};{გაგვიტყდა}
@@ -159,7 +159,7 @@ orn: იატაკი ერთად დავგავოთ. = Yeri birlikt
 orn: გატეხილი სარკე გადააგდე. = Kırık aynayı at.
 [dene]
 sec|Nutsaʼya göre eksik iki harf neyi ekler?|sorumluluğu|zamanı;çoğulu;soruyu|{მი}
-sec|“Kırık” ile “yapıştırılmış” farkı onun için nedir?|Birinde kaza, ötekinde emek vardır.|İkisi aynıdır.;Biri eski, biri yenidir.;Biri camdandır.|başka bir fiil
+sec|“Kırık” ile “yapıştırılmış” farkı onun için nedir?|Birinde kaza, ötekinde emek vardır.|İkisi aynıdır.;Biri çok eski, öteki yenidir.;Biri camdandır.|başka bir fiil
 [test]
 sirala|“Çorbanın tuzu eksik.”|{წვნიანს მარილი აკლია.}|{მარილს}|eksik olan yalın
 esle|Kişiyi fiiliyle eşleştir.|{გია}={გატყდა};{ლევანი}={გაუტეხია};{ნუცა}={გამიტყდა};{ბებია}={გაგვიტყდა}||Dört ahlak
@@ -191,7 +191,7 @@ orn: საქმე ერთად დავამთავრეთ. = İşi 
 orn: ვაშლის ნახევარი შენია. = Elmanın yarısı senin.
 [dene]
 sec|Çhenkeliʼnin sözlüğünü kim tamamladı?|üç kadın çalışma arkadaşı|kendisi, Hamburgʼda;Akaki Şanidze;bir yayınevi müdürü|Zürih
-sec|Sözlükçünün önerdiği örnek neden iyidir?|Hem dilbilgisini hem yaşanan şeyi anlatır.|Çok uzundur.;Uyaklıdır.;Eski dildedir.|{მან დაიწყო}
+sec|Sözlükçünün önerdiği örnek neden iyidir?|Hem dilbilgisini hem yaşanan şeyi anlatır.|Sayfayı dolduracak kadar uzundur.;Uyaklıdır.;Eski dildedir.|{მან დაიწყო}
 [test]
 sirala|“İşi birlikte bitirdik.”|{საქმე ერთად დავამთავრეთ.}|{საქმეს}|nesne yalın
 esle|Soruyu adıyla eşleştir.|{როგორ მუშაობს?}=Şanidze;{საიდან მოდის?}=Çikobava;{რას ნიშნავს?}=sözlükçü;{სად არის ქვემდებარე?}=5. dersteki nine||Dört merak
@@ -222,7 +222,7 @@ orn: თუ ნებას მომცემთ, ფანჯარას გ�
 orn: ბაღში ვაშლის ხე დავრგეთ. = Bahçeye elma ağacı diktik.
 anlat: Yazma görevi: Gerçek ya da düşsel küçük bir kusurun için sekiz–on Gürcüce cümlelik bir özür mektubu yaz. “Üzgünüm”ü en çok bir kez kullan; üstlenen, anlatan, koruyan ve öneren birer fiil seç. Sonra aynı mektubu kaçan fiillerle yaz ve ikisini sesli oku.
 [dene]
-sec|Birinci mektupta ne eksiktir?|sorumluluğu üstlenen kişi|selam;çiçeğin adı;tarih|{დაჭკნა}
+sec|Birinci mektupta ne eksiktir?|sorumluluğu üstlenen kişi|selam;solup giden çiçeğin adı;tarih|{დაჭკნა}
 sec|İkinci mektupta tohum neyi gösterir?|Zararı onarma isteğini|Çiçeğin fiyatını;Komşunun mesleğini;Mevsimi|{შევინახე}
 yaz|“Tohum” sözcüğünü Gürcüce yaz.|{თესლი}||{თესლ-ი}
 sirala|“Çiçeği her sabah sula.”|{ყვავილი ყოველ დილით მორწყე.}|{ყვავილს}|buyrukta nesne yalın
@@ -232,7 +232,7 @@ esle|İşi fiiliyle eşleştir.|üstlenmek={დამიჭკნა};anlatmak={
 sec|Kaçan fiil hangisidir?|{დაიკარგა}|{დამეკარგა};{გამიტყდა};{დამიჭკნა}|kimse yok
 sirala|“İzin verirseniz pencereyi açacağım.”|{თუ ნებას მომცემთ, ფანჯარას გავაღებ.}|{ფანჯარა}|gelecekte nesne {-ს}
 yaz|“Üzgünüm” sözünü Gürcüce yaz.|{ვწუხვარ}||{ვ-წუხ-ვარ}
-sec|“Yenisini almayacağım” cümlesi neden kaba değildir?|Çiçeğin biricik olduğunu kabul eder.|Para yoktur.;Komşu istemez.;Çiçekçi kapalıdır.|{სხვა ყვავილი}
+sec|“Yenisini almayacağım” cümlesi neden kaba değildir?|Çiçeğin biricik olduğunu kabul eder.|Para yoktur.;Komşu istemez.;O gün bütün çiçekçiler kapalıdır.|{სხვა ყვავილი}
 dinle|{სამი დღე მორწყვა დამავიწყდა.}|Üç gün sulamayı unuttum.|Üç günde bir sularım.;Üç gün yağmur yağdı.;Üçüncü gün suladım.|{დამავიწყდა}
 sec|Mektubu davete çeviren sözcük|{ერთად}|{მეტისმეტად};{რადგან};{ახალს}|birlikte
 sec|{წიგნი ___.} (elimde yırtıldı)|{დამეხა}|{დაიხა};{დავხიე};{დახიეს}|istemeden, benim
@@ -282,7 +282,7 @@ dinle|{მოსწავლეები ჭერს უყურებდნ�
 sec|Üç yanıtta sırayla kim suçlanır?|kimse, rüzgâr, birisi|Nata, kuş, müdür;müdür, rüzgâr, kapı;kuş, kimse, Nata|kaçan özne
 yaz|“Tebeşir” sözcüğünü Gürcüce yaz.|{ცარცი}||iki {ც}
 sec|{ბავშვს ___.} (üşüyordu)|{სციოდა}|{ციოდა ის};{სციდა};{იცივა}|üşüyen {-ს}
-sec|Öğretmen neden azarlamak yerine tebeşir uzatır?|Doğru cümleyi öğrencilere buldurmak için|Yazı yazmayı sevdiği için;Müdürden korktuğu için;Ders bittiği için|{ერთი აკლია}
+sec|Öğretmen neden azarlamak yerine tebeşir uzatır?|Doğru cümleyi öğrencilere buldurmak için|Yazı yazmayı sevdiği için;Koridordaki müdürden korktuğu için;Ders bittiği için|{ერთი აკლია}
 
 @@
 sec|{გასაღები ___.} (istemeden kaybettim)|{დამეკარგა}|{დავკარგავს};{დაიკარგები};{დაკარგეს}|{დამ-}

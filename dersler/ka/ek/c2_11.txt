@@ -55,7 +55,7 @@ orn: მაღაზია დროებით დახურულია. = 
 orn: როდემდე ხართ აქ? = Ne zamana dek buradasınız?
 [dene]
 sec|“Yani bozuldu” sözünde çeviriyi hangi sözcük başlatır?|{ანუ}|{ქვემოთ};{როდემდე};{თითო}|yani
-sec|Yönetici neden sevimli gelir?|Aynı dertte olduğunu söyler.|Asansörü onarır.;Kâğıdı yırtar.;Ceza yazar.|{მეცხრე სართული}
+sec|Yönetici neden sevimli gelir?|Aynı dertte olduğunu söyler.|Asansörü kendi eliyle onarır.;Kâğıdı yırtar.;Ceza yazar.|{მეცხრე სართული}
 [test]
 sirala|“Dükkân geçici olarak kapalı.”|{მაღაზია დროებით დახურულია.}|{მაღაზიას}|özne yalın
 esle|Belge dilini ev diline çevir.|{დაუყოვნებლივ}={ახლავე};{წერილობითი ფორმით}={წერილით};{შეჩერებულია}={არ მუშაობს};{მხარე}={თქვენ}||Yalınlaştır
@@ -149,7 +149,7 @@ orn: დილიდან საღამომდე ვმუშაობ. = 
 orn: დანარჩენი ხვალ გავაკეთოთ. = Gerisini yarın yapalım.
 orn: ჩაის ვინ ადუღებს? = Çayı kim demliyor?
 [dene]
-sec|Tina neden kurşun kalemi istemez?|Bu maddenin silinmesini istemez.|Kalem kırıktır.;Kâğıt incedir.;Şota sevmez.|{კალმით}
+sec|Tina neden kurşun kalemi istemez?|Bu maddenin silinmesini istemez.|Kalem kırıktır.;Kâğıt kurşun kalem için incedir.;Şota sevmez.|{კალმით}
 sec|{დილიდან საღამო___}|{მდე}|{ში};{ზე};{თან}|-e kadar
 [test]
 sirala|“Gerisini yarın yapalım.”|{დანარჩენი ხვალ გავაკეთოთ.}|{დანარჩენს}|istekte nesne yalın
@@ -259,7 +259,7 @@ soz: ჭიქა = bardak
 anlat: Yazılı madde tam ve gülünçtür: Hak vardır, su yoktur. Yazılmamış madde ise iki bardaktır. Hiç kimse “haksızdım” demez, sözleşme de değişmez; yalnız uygulanışı değişir. Sence noter bunu nasıl yazardı?
 anlat: Yazma görevi: Bir şeyi fazla kesin paylaşan iki kişi üzerine on–on iki Gürcüce cümle yaz (ağaç, yol, televizyon). Kâğıttaki madde ikisine de zarar versin; çözüm sözle değil bir nesneyle gelsin. “Vermek”in en az iki Gürcüce karşılığını kullan.
 [dene]
-sec|O yaz neden ikisi de susuz kaldı?|Birinde su, ötekinde kova vardı.|Kuyu kurumuştu.;Yağmur yağmıştı.;Kova delikti.|madde
+sec|O yaz neden ikisi de susuz kaldı?|Birinde su, ötekinde kova vardı.|O yaz bütün kuyular kurumuştu.;Yağmur yağmıştı.;Kova delikti.|madde
 sec|“Kitabı bana bir haftalığına ver.”|{წიგნი ერთი კვირით მათხოვე.}|{წიგნი ერთი კვირით მაჩუქე.};{წიგნს ერთი კვირა მაძლევს.};{წიგნი ერთ კვირას დაბრუნდა.}|geri gelecek: ödünç
 sirala|“Annem bana saat armağan etti.”|{დედამ საათი მაჩუქა.}|{მათხოვა}|armağan: {ჩუქება}
 yaz|“Kova” sözcüğünü Gürcüce yaz.|{ვედრო}||{ვედრ-ო}

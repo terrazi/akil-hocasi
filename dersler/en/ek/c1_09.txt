@@ -24,7 +24,7 @@ orn: Don't hang up! = Telefonu kapatma!
 orn: You were supposed to be here at six. = Altıda burada olman gerekiyordu.
 orn: There are three new messages. = Üç yeni ileti var.
 [dene]
-sec|Leo neden Nellʼden makine olmasını ister?|Yüzüne karşı söylemek zor gelir.|Telefonu bozuktur.;Şaka yapmak ister.;Merdiveni satacaktır.|{Could you be the machine}
+sec|Leo neden Nellʼden makine olmasını ister?|Yüzüne karşı söylemek zor gelir.|Telefonu bozuktur.;Şaka yapmak ister.;Merdiveni o gün satacaktır.|{Could you be the machine}
 sec|{Can't complain.} cümlesinden ne düşmüştür?|{I}|{it};{do you};{have}|baştan düşme
 [test]
 esle|Kısasını tamıyla eşleştir.|{Seen Tom?}={Have you seen Tom?};{Coming?}={Are you coming?};{Doesn't matter.}={It doesn't matter.};{Lovely day.}={It's a lovely day.}||Eksilti
@@ -89,7 +89,7 @@ orn: Your face gave you away. = Yüzün seni ele verdi.
 orn: Can you keep a secret? = Sır tutabilir misin?
 orn: Act as if nothing had happened. = Hiçbir şey olmamış gibi davran.
 [dene]
-sec|Zoe sırrı en çok nasıl ele verdi?|Kimsenin sormadığı yeri ve saati yadsıyarak|Yüksek sesle bağırarak;Mektup yazarak;Hiç konuşmayarak|{Not at seven}
+sec|Zoe sırrı en çok nasıl ele verdi?|Kimsenin sormadığı yeri ve saati yadsıyarak|Merdivende yüksek sesle bağırarak;Mektup yazarak;Hiç konuşmayarak|{Not at seven}
 sec|“Yüzün seni ele verdi.”|{Your face gave you away.}|{Your face gave up you.};{Your face let you slip.};{Your face revealed away.}|{give away}
 [test]
 esle|Fiili yoluyla eşleştir.|{reveal}=bile isteye;{let slip}=ağızdan kaçarak;{hint at}=yarım ağızla;{conceal}=saklayarak||Sırrın yolları
@@ -123,7 +123,7 @@ orn: My window faces the sea. = Pencerem denize bakar.
 orn: What exactly happened? = Tam olarak ne oldu?
 orn: We need proof, not stories. = Bize öykü değil, kanıt gerek.
 [dene]
-sec|Bay Pell çatlağı nereden biliyordu?|Vazoyu yıllarca kendisi silmişti.|Onu kırmıştı.;Gazetede okumuştu.;Kartpostalda görmüştü.|{Every Friday}
+sec|Bay Pell çatlağı nereden biliyordu?|Vazoyu yıllarca kendisi silmişti.|Vazoyu bir gün kendisi kırmıştı.;Gazetede okumuştu.;Kartpostalda görmüştü.|{Every Friday}
 sec|Hangisi en kesin sözcüktür?|{proof}|{clue};{hint};{evidence}|kuşku bırakmaz
 [test]
 esle|Sözcüğü ağırlığıyla eşleştir.|{clue}=bir iz;{evidence}=toplanan izler;{proof}=kesin kanıt;{verdict}=hüküm||Merdiven
@@ -227,7 +227,7 @@ orn: I wonder who called. = Acaba kim aradı.
 anlat: Dinleme görevi: Konuşmayı bir kez daha dinle ve her kişinin son cümlesini yaz. Sonra Bay Bell ne demeliydi? Onun için dürüst bir cümle kur.
 [dene]
 sec|Kapıyı kim açık bıraktı?|{Ned}|{Mr Bell};{Mrs Bell};{the dog}|{After I had gone through}
-sec|Nedʼi hangi ayrıntı ele verdi?|kapının gıcırdaması|tavuk;öğle yemeği;yağmur|{it squeaks}
+sec|Nedʼi hangi ayrıntı ele verdi?|kapının gıcırdaması|tavuk;geç kalan öğle yemeği;yağmur|{it squeaks}
 dinle|{Everyone came except Tom.}|Tom dışında herkes geldi.|Herkes Tomʼu bekledi.;Yalnız Tom geldi.;Tom herkesi çağırdı.|{except}
 sirala|“Çamaşırınıza yağmur yağıyordu.”|{It was raining on your washing.}|{dishes}|{washing}
 yaz|“Çamaşır” sözcüğünü İngilizce yaz.|{washing}||{wash-ing}
@@ -239,7 +239,7 @@ esle|Cümleyi ele verdiğiyle eşleştir.|{Ask anyone.}=kimse sormamıştı;{It 
 sirala|“Kapının yanına hiç gitmedim.”|{I never went near the gate.}|{to}|{near} yalnız gelir
 yaz|“Bahçe kapısı” sözcüğünü İngilizce yaz.|{gate}||{g-ate}
 sec|{I ___ my neighbour for his help.}|{thanked}|{thanked to};{thanks to};{thanked at}|{thank} + kişi
-sec|Bay Bellʼin suçu nedir?|başkasının iyiliğini üstlenmek|kapıyı açık bırakmak;köpeği salmak;çamaşırı ıslatmak|bir hafta susmak
+sec|Bay Bellʼin suçu nedir?|başkasının iyiliğini üstlenmek|kapıyı açık bırakmak;köpeği salmak;asılı çamaşırları ıslatmak|bir hafta susmak
 
 @ 8|Çeviri|Ünite atölyesi
 anlat: Özetteki kalıplardan üçüyle yarım kalmış bir telefon konuşması kur; kırıkları sinirlere denk getir.
@@ -282,7 +282,7 @@ esle|“Kaçırmak”ı eşleştir.|otobüsü={miss};ağzından={let slip};göz�
 sec|{It took about an hour} cümlesi neyi gösterir?|Aramanın yanlışlıkla olmadığını|Telefonun yavaş olduğunu;Havanın kötü olduğunu;Margaretʼin geciktiğini|bahane
 sirala|“Kuşları ürkütüp kaçırdın!”|{You scared the birds away!}|{missed}|{scare away}
 dinle|{Sorry, I overlooked it.}|Özür dilerim, gözümden kaçmış.|Özür dilerim, üstüne oturdum.;Üzgünüm, bakamam.;Affedersin, aradım.|{overlook}
-sec|Kızı numarayı neden değiştirdi?|Annesinin rahatsız edildiğini sandı.|Fatura yüksekti.;Taşındılar.;Annesi istedi.|iyi niyetli yanlış
+sec|Kızı numarayı neden değiştirdi?|Annesinin rahatsız edildiğini sandı.|Telefon faturası çok yüksekti.;Taşındılar.;Annesi istedi.|iyi niyetli yanlış
 yaz|“Sessizlik” sözcüğünü İngilizce yaz.|{silence}||{sil-ence}
 sec|{A man asked ___ you while you were out.}|{for}|{to};{at};{with}|{ask for}: birini sormak
 sec|{He said, very happily.} Sözcüğün türü nedir?|zarf|sıfat;ad;bağlaç|{happy → happily}

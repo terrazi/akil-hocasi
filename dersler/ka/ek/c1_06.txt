@@ -57,7 +57,7 @@ orn: ბებია სათვალეს ატარებს. = Ninem gö
 orn: ფანჯარაში ნუ გაიხედავ! = Pencereden bakma!
 [dene]
 sec|Sızıntı hangi nesnedir?|mavi eldiven|pencere;bilet;gözlük|{ხელთათმანი}
-sec|Kadın neden bu durakta iniyor olabilir?|Tek eldivenli adam onu orada bekliyor.|Tren bozulmuştur.;Çantasını unutmuştur.;Yanlış trene binmiştir.|{მიცნოსო}
+sec|Kadın neden bu durakta iniyor olabilir?|Tek eldivenli adam onu orada bekliyor.|Tren bozulmuştur.;Çantasını bir önceki trende unutmuştur.;Yanlış trene binmiştir.|{მიცნოსო}
 [test]
 sirala|“Ninem gözlük takar.”|{ბებია სათვალეს ატარებს.}|{ხედავს}|{ატარებს}
 esle|Kapı sözünü yönüyle eşleştir.|{ერთხელ მომიყვნენ}=içeri girer;{აქ ის გაჩუმდა}=dışarı çıkar;{ლურჯი ხელთათმანი}=sızar;{მატარებელი}=dış kat||Çerçeve
@@ -90,7 +90,7 @@ orn: ეს ქოლგა სხვისია. = Bu şemsiye başkasının.
 orn: სახლს ახალი სახურავი დასჭირდება. = Eve yeni bir çatı gerekecek.
 orn: ბავშვი თამაშებს იგონებს. = Çocuk oyunlar uyduruyor.
 [dene]
-sec|Öykünün bedeli neden bir ömürdür?|Sonunu dinleyicinin kendisi yaşayacaktır.|Tüccar çok uzakta yaşar.;Öykü çok uzundur.;Şehzade okuma bilmez.|{შენი დასასრული}
+sec|Öykünün bedeli neden bir ömürdür?|Sonunu dinleyicinin kendisi yaşayacaktır.|Tüccar gidilemeyecek kadar uzakta yaşar.;Öykü çok uzundur.;Şehzade okuma bilmez.|{შენი დასასრული}
 sec|“Otel” hangisidir?|{სასტუმრო}|{სასახლე};{სამეფო};{სავაჭრო}|{სტუმარი}
 [test]
 esle|Kökü yeriyle eşleştir.|{მეფე}={სამეფო};{სახლი}={სასახლე};{სტუმარი}={სასტუმრო};{ვაჭარი}={სავაჭრო}||{სა-}
@@ -156,7 +156,7 @@ orn: გაკვეთილი ცხრაზე იწყება. = Ders d
 orn: ჯერ დაფიქრდი, მერე მიპასუხე. = Önce düşün, sonra yanıtla.
 [dene]
 sec|Adam otuz yıl sonra neyi anladı?|O gece yaşlı adamın ona baktığını|Öykünün yalan olduğunu;Kervanın yanlış yolda olduğunu;Yıldızların sayısını|{საბანს უსწორებდა}
-sec|Öykünün gerçek sonu nedir?|örtüyü düzeltmek, yani sevgiyi aktarmak|uyuyakalmak;yıldızları saymak;kervanı satmak|{გაუსწორა}
+sec|Öykünün gerçek sonu nedir?|örtüyü düzeltmek, yani sevgiyi aktarmak|uyuyakalmak;yıldızları saymak;yolda kervanı satıp eve erken dönmek|{გაუსწორა}
 [test]
 sirala|“Önce düşün, sonra yanıtla.”|{ჯერ დაფიქრდი, მერე მიპასუხე.}|{დაიძინე}|{ჯერ ..., მერე}
 sec|“Annem şapkamı düzeltti.” hangisidir?|{დედამ ქუდი გამისწორა.}|{დედამ ქუდი გაუსწორა.};{დედას ქუდი გამისწორა.};{დედამ ქუდს გასწორდა.}|benim: {-მ-ი-}
@@ -188,7 +188,7 @@ orn: ქუჩაში ძველი მეგობარი შემხვ
 orn: ჭაში ნუ ჩაიხედავ! = Kuyuya bakma!
 [dene]
 sec|Tavşan aslanı neyle yendi?|kendi görüntüsüyle|gücüyle;arkadaşlarıyla;ağıyla|kuyu, ayna
-sec|{„მეფე მე ვარო“} sözünü (öyküde) kim söylemiştir?|ikinci aslan, tavşanın anlattığına göre|kral;tavşanın kendisi;kuyu|{-ო}
+sec|{„მეფე მე ვარო“} sözünü (öyküde) kim söylemiştir?|ikinci aslan, tavşanın anlattığına göre|kral;bütün ormanı kandıran tavşanın kendisi;kuyu|{-ო}
 [test]
 sirala|“Sokakta eski bir dostuma rastladım.”|{ქუჩაში ძველი მეგობარი შემხვდა.}|{ვიყავი}|{შემხვდა}
 esle|Yapıtı kökeniyle eşleştir.|{ვისრამიანი}=İran aşk öyküsü;{ბალავარიანი}=Budaʼnın yaşamı;{ქილილა და დამანა}=Hint kıssaları;{იავნანა}=Gürcü halk ninnisi||Yolcular
@@ -225,20 +225,20 @@ orn: წეღან ვიღაცამ დარეკა. = Demin biri arad
 orn: მატარებელმა გაგვასწრო. = Treni kaçırdık.
 anlat: Şimdi sen konuş: Bugün başından geçen “hiçbir şey”i iki dakikada anlat. Uzaktan başla, konuşamayan birini {-ო} ile konuştur, bir kez sus, sonra tek cümleyle bitir.
 [dene]
-sec|Usta susmayı neden öğretiyor?|Dinleyicinin gülmesi için zaman gerekir.|Öğrenci yorulmuştur.;Köpek uyuyordur.;Otobüs gürültülüdür.|{აცადე}
+sec|Usta susmayı neden öğretiyor?|Dinleyicinin gülmesi için zaman gerekir.|Öğrenci çok konuşmaktan yorulmuştur.;Köpek uyuyordur.;Otobüs gürültülüdür.|{აცადე}
 sec|“Treni kaçırdık.” hangisidir?|{მატარებელმა გაგვასწრო.}|{მატარებელი გავასწარით.};{მატარებელს გაგვასწრო.};{მატარებელმა გამასწრო.}|bizi: {გვ-}
 dinle|{წეღან ვიღაცამ დარეკა.}|Demin biri aradı.|Yarın biri arayacak.;Demin birini aradım.;Kimse aramadı.|{წეღან}
 sirala|“Acele etme, vaktimiz var.”|{ნუ გეჩქარება, დრო გვაქვს.}|{მაქვს}|{ნუ}
 yaz|“Demin” sözcüğünü Gürcüce yaz.|{წეღან}||{წეღ-ან}
 [test]
 esle|Nefesi örneğiyle eşleştir.|uzaktan başla={როგორი დილა იყო};kapıyı aç={ერთი ძაღლი};konuştur={სად გეჩქარებაო};bitir={და ავტობუსი წავიდა}||Dört nefes
-sec|Köpeğin sözü neden komiktir?|Okumanın onu değiştirmediğini söyler.|Okulu sever.;Otobüse binmek ister.;Yirmi köpek vardır.|{მაინც ძაღლი ვარო}
+sec|Köpeğin sözü neden komiktir?|Okumanın onu değiştirmediğini söyler.|Okulu sever.;O da şoförün yanına binmek ister.;Yirmi köpek vardır.|{მაინც ძაღლი ვარო}
 dinle|{დღეს რა მოხდა?}|Bugün ne oldu?|Bugün kim geldi?;Bugün nereye gittin?;Bugün ne istersin?|{მოხდა}
 sirala|“Dinleyicinin gülmesine izin ver.”|{მსმენელს გაცინება აცადე.}|{ნუ}|{აცადე}
 sec|“Otobüsü kaçırdım.” hangisidir?|{ავტობუსმა გამასწრო.}|{ავტობუსი დავკარგე.};{ავტობუსი გავასწარი.};{ავტობუსს გამასწრო.}|otobüs özne
 yaz|“Durak” sözcüğünü Gürcüce yaz.|{გაჩერება}||{გა-ჩერ-ება}
 sec|{„სკოლაში-მეთქი“} sözünü kim söyledi?|Saba, kendisi|köpek;usta;şoför|{-მეთქი}
-sec|{წეღან არაფერი მომხდარა} cümlesinin gizli anlamı nedir?|Olay değil, anlatış öyküyü yapar.|Bugün önemli değildir.;Saba yalan söyler.;Usta dinlememiştir.|{ახლა ამბავი გაქვს}
+sec|{წეღან არაფერი მომხდარა} cümlesinin gizli anlamı nedir?|Olay değil, anlatış öyküyü yapar.|Bugün yaşananlar hiç önemli değildir.;Saba yalan söyler.;Usta dinlememiştir.|{ახლა ამბავი გაქვს}
 
 @ 8|Çeviri|Ünite atölyesi
 anlat: Özetteki eklerle küçük bir dedikodu zinciri kur: bir haber, üç ağız. Kimin söylediği hep belli olsun.
@@ -274,13 +274,13 @@ yaz|“Tavşan” sözcüğünü Gürcüce yaz.|{კურდღელი}||{კ
 dinle|{ბავშვობა მომიყევი.}|Bana çocukluğunu anlat.|Çocuğu bana getir.;Çocukken anlatırdım.;Çocuklara masal oku.|{მომიყევი}
 [test]
 esle|“Anlatmak”ı eşleştir.|öykü={მოყოლა};kural={ახსნა};görünüş={აღწერა};tek söz={თქმა}||Dört anlatış
-sec|Anlatıcı sonunda neyi öğrendi?|Öyküsünün gözle de anlatılabildiğini|Kötü anlattığını;Salonun boş olduğunu;Adamın uyuduğunu|{ენახა}
+sec|Anlatıcı sonunda neyi öğrendi?|Öyküsünün gözle de anlatılabildiğini|Kötü anlattığını;Salonun boş olduğunu;Adamın bütün gece uyuduğunu|{ენახა}
 sirala|“Adam gözünü hiç ayırmıyordu.”|{კაცი თვალს არასოდეს აშორებდა.}|{ყურს}|kalıp
 dinle|{ახლა შენი ჯერია!}|Şimdi sıra sende!|Henüz erken!;Şimdi seninle geliyorum!;Sen henüz gelmedin!|{ჯერი}
 sec|{მოგეწონათ?} kime sorulur?|size|bana;ona;bize|{გ-...-თ}
 yaz|“Aslan” sözcüğünü Gürcüce yaz.|{ლომი}||{ლომ-ი}
 sec|Boşluğa ne gelir? {მასწავლებელმა გაკვეთილი ___.} (açıkladı)|{ახსნა}|{მოყვა};{აღწერე};{აცადა}|ders
-sec|Çerçeve öyküde “sızıntı” nedir?|İçteki bir ayrıntının dışta belirmesi|Öykünün yarım kalması;Anlatıcının unutması;Kitabın ıslanması|eldiven gibi
+sec|Çerçeve öyküde “sızıntı” nedir?|İçteki bir ayrıntının dışta belirmesi|Öykünün ortasında yarım kalması;Anlatıcının unutması;Kitabın ıslanması|eldiven gibi
 
 @@
 sec|“Yemek hazır, dedi.” hangisidir?|{სადილი მზად არისო.}|{სადილი მზად არის-მეთქი.};{სადილი მზად არის-თქო.};{სადილი მზად ვარო.}|{-ო}

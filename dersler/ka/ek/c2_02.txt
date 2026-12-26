@@ -88,7 +88,7 @@ orn: კედელზე სურათი ჰკიდია. = Duvarda resi
 orn: დილიდან წვიმს. = Sabahtan beri yağmur yağıyor.
 orn: ხვალიდან ადრე ავდგები. = Yarından sonra erken kalkacağım.
 [dene]
-sec|Müdür neden temizlik görevlisine danışacak?|Gördüğünü söyleyen tek kişi odur.|Şapka satar.;En eski çalışandır.;Onu övmüştür.|etiket
+sec|Müdür neden temizlik görevlisine danışacak?|Gördüğünü söyleyen tek kişi odur.|Şapka satar.;Müzedeki en eski çalışandır.;Onu övmüştür.|etiket
 sec|“Sabahtan beri”|{დილიდან}|{დილამდე};{დილისთვის};{დილით}|{-იდან}
 [test]
 sirala|“Duvarda büyük bir resim asılı.”|{კედელზე დიდი სურათი ჰკიდია.}|{სურათს}|asılı olan yalın
@@ -120,7 +120,7 @@ orn: ნათურა გამოვცვალე. = Ampulü değiştirdim.
 orn: ეს ჩემი საუკეთესო მეგობარია. = Bu benim en iyi arkadaşım.
 orn: კვირაში ორჯერ ვცურავ. = Haftada iki kez yüzerim.
 [dene]
-sec|Şalva Beyʼe göre süpürgeyi aynı kılan nedir?|her sabahın altısı|sapı;başı;rengi|alışkanlık
+sec|Şalva Beyʼe göre süpürgeyi aynı kılan nedir?|her sabahın altısı|sapı;ustanın taktığı başı;rengi|alışkanlık
 sec|“İki kez”|{ორჯერ}|{ორი};{ორივე};{მეორე}|{-ჯერ}
 [test]
 sirala|“Haftada üç kez yüzerim.”|{კვირაში სამჯერ ვცურავ.}|{სამი}|{-ჯერ}
@@ -223,7 +223,7 @@ esle|Konuşanı kanıtıyla eşleştir.|{ქალაქის თავი}=yir
 sec|{ხალხი უკვე ___.}|{შეიკრიბა}|{შეიკრიბნენ};{შეკრიბეს};{შევიკრიბე}|{ხალხი} tekil
 sirala|“İnsanlar kendileri binerdi.”|{ხალხი თვითონ ამოდიოდა.}|{ამოდიოდნენ}|{ხალხი} tekil
 yaz|“Saygı” sözcüğünü Gürcüce yaz.|{პატივისცემა}||{პატივის-ცემა}
-sec|Çocuğun övgüsünde kanıt nedir?|kendi yaşadığı bir an|bir belge;bir sayı;bir unvan|{საჭესთან დამსვა}
+sec|Çocuğun övgüsünde kanıt nedir?|kendi yaşadığı bir an|mühürlü bir belge;bir sayı;bir unvan|{საჭესთან დამსვა}
 dinle|{სამი წუთი ცოტა არ არის.}|Üç dakika az değildir.|Üç dakika kaldı.;Üç dakika yetmez.;Az önce üç dakika geçti.|{ცოტა}
 sec|Sürücü kendi işini nasıl anlatır?|“Yalnızca kapıyı açardım.”|“Çok yoruldum.”;“En iyisi bendim.”;“Kimse teşekkür etmedi.”|alçakgönüllülük
 sec|{უნაკლო} nasıl kurulmuştur?|{უ-…-ო}: kusuru olmayan|{და-}: çok kusurlu;{-ელი}: kusur bulan;{-ობა}: kusur|{ნაკლი}: kusur
@@ -259,7 +259,7 @@ soz: ხელმოწერა = imza
 anlat: İkinci kâğıt yaşanmamış bir iyiliğe teşekkür eder ve onu gerçek kılar: Övgü burada bir belge değil, bir tohumdur. Son not ise övgüyü geri çevirir: Yaptığımı kendim için yaptım.
 anlat: Yazma görevi: Bir panoya art arda asılan beş kısa Gürcüce not yaz. İkincisi henüz yapılmamış bir iyiliğe teşekkür etsin, beşincisi bir sırrı açsın. Not aralarına birer cümlelik anlatı koy.
 [dene]
-sec|İkinci not neden ustacadır?|Teşekkür ederek davranışı değiştirir.|Kimseyi övmez.;İmzalıdır.;Asansörü onarır.|övgü çağırır
+sec|İkinci not neden ustacadır?|Teşekkür ederek davranışı değiştirir.|Kimseyi övmez.;İmzalıdır.;Bozuk asansörü bir günde onarır.|övgü çağırır
 sec|“Ağabeyim hekim.”|{ჩემი უფროსი ძმა ექიმია.}|{ჩემი დიდი ძმა ექიმია.};{ჩემი მსხვილი ძმა ექიმია.};{ჩემი დიადი ძმა ექიმია.}|yaşça
 sirala|“Ampulü ben değiştirdim.”|{ნათურა მე გამოვცვალე.}|{ნათურას}|odak fiilin önünde
 yaz|“Ampul” sözcüğünü Gürcüce yaz.|{ნათურა}||{ნათ-ურა}
@@ -268,8 +268,8 @@ dinle|{არავინ გამოტყდა.}|Kimse itiraf etmedi.|Kimse 
 esle|“Büyük”ü eşleştir.|boyca={დიდი};yaşça={უფროსი};ulu={დიადი};iri={მსხვილი}||Dört büyük
 sec|Son nottaki gerekçe nedir?|karanlıktan korkmak|övülmek istemek;asansörü sevmemek;yalnız yaşamak|{მეშინოდა}
 sirala|“İri elmaları ayrı koy.”|{მსხვილი ვაშლები ცალკე დადე.}|{უფროსი}|iri: {მსხვილი}
-dinle|{კიბეზე ყველა ფეხაკრეფით დადის.}|Merdivende herkes parmak ucunda yürüyor.|Merdivende herkes koşuyor.;Merdivenden kimse geçmiyor.;Herkes yaya geliyor.|{ფეხაკრეფით}
-sec|Kâğıtlar apartmanda neyi değiştirdi?|insanların birbirini fark etmesini|asansörün durumunu;kira ücretini;kapının rengini|övgünün işi
+dinle|{კიბეზე ყველა ფეხაკრეფით დადის.}|Merdivende herkes parmak ucunda yürüyor.|Merdivende herkes koşuyor.;Merdivenden kimse geçmiyor.;Bugün herkes evine yaya geliyor.|{ფეხაკრეფით}
+sec|Kâğıtlar apartmanda neyi değiştirdi?|insanların birbirini fark etmesini|asansörün aylık bakım ücretini;kira ücretini;kapının rengini|övgünün işi
 yaz|“İmza” sözcüğünü Gürcüce yaz.|{ხელმოწერა}||{ხელი} + {წერა}
 sec|{მეშინოდა სიბნელ___.}|{ის}|{ს};{მა};{ით}|-den korkmak
 sec|{დიადი} hangi adla kullanılır?|{იდეა}|{ვაშლი};{და};{ნათურა}|yüce

@@ -25,7 +25,7 @@ orn: Should it rain, we'll eat indoors. = Yağmur yağarsa içeride yeriz.
 orn: Were it not for you, I'd be lost. = Sen olmasan yolumu yitirirdim.
 orn: Call me tonight, if possible. = Olanaklıysa bu akşam ara beni.
 [dene]
-sec|“Kravat takmış hâli” ne demek?|Aynı anlamın resmî biçimi|Yanlış biçimi;Eski biçimi;Kısa biçimi|{Should you require}
+sec|“Kravat takmış hâli” ne demek?|Aynı anlamın resmî biçimi|Yanlış biçimi;Eski ve unutulmuş biçimi;Kısa biçimi|{Should you require}
 sec|{___ I known, I would have come.}|{Had}|{If};{Have};{Should}|geçmiş koşul
 [test]
 esle|Gündeliği resmîsiyle eşleştir.|{If you need}={Should you need};{If I told}={Were I to tell};{If she had kept}={Had she kept};{If it weren't for}={Were it not for}||Takım elbise
@@ -58,12 +58,12 @@ orn: What's your new teacher like? = Yeni öğretmenin nasıl biri?
 orn: Keep the change. = Üstü kalsın.
 orn: Don't be so impatient! = Bu kadar sabırsız olma!
 [dene]
-sec|İki kardeş neden “aynı öykü” diyor?|Dede ikisine de ötekini övmüştü.|Dede iki kişiydi.;Biri yalan söylüyordu.;Yazar yanlış yazdı.|{the same story}
+sec|İki kardeş neden “aynı öykü” diyor?|Dede ikisine de ötekini övmüştü.|Dede iki kişiydi.;İkisinden biri yalan söylüyordu.;Yazar yanlış yazdı.|{the same story}
 sec|“Cömert”i hangi cümle gösterir?|{She gave me the bigger half.}|{She was very kind.};{She was generous.};{Everybody liked her.}|göster
 [test]
 sirala|“Yeni öğretmenin nasıl biri?”|{What is your new teacher like?}|{how}|{What ... like?}
 esle|Sıfatı ayrıntısıyla eşleştir.|{lonely}={He set two cups.};{impatient}={He finished our sentences.};{honest}={He gave some change back.};{silent}={He hardly spoke.}||Göster
-dinle|{Accounts differ.}|Anlatılanlar birbirini tutmuyor.|Hesaplar kapandı.;Hesap yanlış çıktı.;Anlatıcı değişti.|{accounts}
+dinle|{Accounts differ.}|Anlatılanlar birbirini tutmuyor.|Hesaplar kapandı.;Hesap ikinci kez yanlış çıktı.;Anlatıcı değişti.|{accounts}
 
 @ 3
 tablo: Five ways to remember|Verb;Türkçe|{remember};aklında olmak|{recollect};emekle anımsamak|{remind};hatırlatmak|{memorise};ezberlemek|{commemorate};törenle anmak
@@ -91,7 +91,7 @@ orn: This town is famous for its bridges. = Bu kasaba köprüleriyle ünlü.
 orn: You left the fridge open! = Buzdolabını açık bıraktın!
 [dene]
 sec|{notorious} kime denir?|kötü ünü olan birine|az tanınan birine;saygın bir bilgine;alçakgönüllü birine|adı çıkmış
-sec|Bay Plum “gelecek kuşakların yanıtı”yla neyi kastediyor?|konuğun yakınmasını|bir mektubu;ödülü;sessizliği|{That sound is notorious!}
+sec|Bay Plum “gelecek kuşakların yanıtı”yla neyi kastediyor?|konuğun yakınmasını|bir mektubu;ödülü;salondaki uzun sessizliği|{That sound is notorious!}
 [test]
 esle|Fiili anlamıyla eşleştir.|{remind}=hatırlatmak;{memorise}=ezberlemek;{commemorate}=törenle anmak;{recollect}=emekle anımsamak||Bellek
 sirala|“Bana süt almayı hatırlat.”|{Remind me to buy milk.}|{remember}|{remind}
@@ -122,7 +122,7 @@ orn: He lives by himself. = Tek başına yaşıyor.
 orn: Did you notice her new glasses? = Yeni gözlüğünü fark ettin mi?
 orn: I like fruit, such as apples and pears. = Meyveyi severim, örneğin elma ve armut.
 [dene]
-sec|Tess üç kısa soruyla ne yaptı?|Öyküyü bölmeden ileri taşıdı.|Sütçüyü susturdu.;Konuyu değiştirdi.;Yanıtları düzeltti.|altı sözcük
+sec|Tess üç kısa soruyla ne yaptı?|Öyküyü bölmeden ileri taşıdı.|Sütçüyü susturdu.;Konuyu değiştirip sustu.;Yanıtları düzeltti.|altı sözcük
 sec|Hangisi bir “merdiven” sorusudur?|{What was your first day like?}|{Was it Monday?};{Did you like it?};{Are you tired?}|açık uçlu
 [test]
 sirala|“Yeni gözlüğünü fark ettin mi?”|{Did you notice her new glasses?}|{noticed}|{Did ... notice}
@@ -155,7 +155,7 @@ orn: If nobody objects, I'll begin. = Kimse itiraz etmezse başlıyorum.
 orn: There's a mistake in the bill. = Hesapta bir yanlış var.
 [dene]
 sec|{"You did."} hangi cümleye yanıttır?|{Nothing has happened to me.}|{Who crossed it out?};{Which is forbidden.};{She is twelve.}|{something happened: you}
-sec|Yeşil kalem neyi sürdürüyor?|Bayan Tollandʼın düzeltmelerini|okul ödevini;bir oyunu;postacının işini|dönen renk
+sec|Yeşil kalem neyi sürdürüyor?|Bayan Tollandʼın düzeltmelerini|okul ödevini;bir oyunu;emekli olan postacının işini|dönen renk
 [test]
 sirala|“Kimse itiraz etmezse başlıyorum.”|{If nobody objects, I will begin.}|{anybody}|{object}
 sec|{She took a key ___ her bag.}|{out of}|{off from};{away of};{out from of}|içinden dışarı
@@ -226,14 +226,14 @@ orn: Your shoelace is undone. = Ayakkabı bağın çözülmüş.
 orn: Please welcome Mr Pavel Novak! = Karşınızda Bay Pavel Novak!
 anlat: Şimdi sen konuş: Tanıdığın birini iki dakikada tanıt. “İyi, çalışkan, kibar” yasak. Tek bir salı günü seç, bir şaşırtan ayrıntı bul, adını en sonda söyle.
 [dene]
-sec|Bağcıksız ayakkabı neyi kanıtlar?|Bay Novakʼın bahaneyle beklediğini|Yoksul olduğunu;Unutkan olduğunu;Koşamadığını|{no laces}
-sec|Ad neden en sonda söylenmeli?|Alkış adın üstüne gelsin diye|Unutulmasın diye;Kısa olduğu için;Yasak olduğu için|tanıtma kuralı
+sec|Bağcıksız ayakkabı neyi kanıtlar?|Bay Novakʼın bahaneyle beklediğini|Yeni bir çift alamayacak kadar yoksul olduğunu;Unutkan olduğunu;Koşamadığını|{no laces}
+sec|Ad neden en sonda söylenmeli?|Alkış adın üstüne gelsin diye|Unutulmasın diye;Ad çok kısa olduğu için;Yasak olduğu için|tanıtma kuralı
 dinle|{Your shoelace is undone.}|Ayakkabı bağın çözülmüş.|Ayakkabın çok güzel.;Ayakkabını çıkar.;Bağcığın kopmuş, at.|{undone}
 sirala|“Senin sayende sınavı geçtim.”|{Thanks to you, I passed the exam.}|{for}|{thanks to}
 yaz|“Dakik” sözcüğünü İngilizce yaz.|{punctual}||{punct-ual}
 [test]
 esle|Boş övgüyü kanıtıyla eşleştir.|{kind}={He waits for Mrs Bell.};{funny}={He sings the names of the stops.};{hard-working}={He never sits down for lunch.};{punctual}=hiç söylenmemeli||Övgüden kanıta
-sec|Koç neden “dakik deme” dedi?|Bay Novakʼın iyiliği otobüsü geciktiriyor.|Sözcük zordur.;Amira yanlış okur.;Otobüs bozuktur.|iki dakika
+sec|Koç neden “dakik deme” dedi?|Bay Novakʼın iyiliği otobüsü geciktiriyor.|Sözcük zordur.;Amira yanlış okur.;Otobüs o sabah garajda bozulup kalmıştır.|iki dakika
 sirala|“On bir yıldır bekliyor.”|{He has been waiting for eleven years.}|{since}|{for}
 dinle|{She runs for the bus, but slowly.}|Otobüse koşar, ama yavaşça.|Otobüs yavaş gider.;Otobüsten yavaşça iner.;Otobüs için yavaş yavaş para biriktirir.|{run for}
 yaz|“Emeklilik” sözcüğünü İngilizce yaz.|{retirement}||{retire-ment}
@@ -276,13 +276,13 @@ yaz|“Kartpostal” sözcüğünü İngilizce yaz.|{postcard}||{post-card}
 dinle|{I can't recall his name.}|Adını bir türlü çıkaramıyorum.|Onu bir daha aramam.;Adını söylemek istemem.;Beni adımla çağırmadı.|{recall}
 [test]
 esle|Fiili anıyla eşleştir.|{remember}=zaten aklında;{remind}=başkası hatırlatır;{recall}=zorlanıp bulursun;{memorise}=sınav için ezberlersin||Dört bellek
-sec|Anlatıcı mavi kayığı nasıl “hatırlayabildi”?|Kartpostallardan okumuştu.|Kayığa binmişti.;Edwin anlatmıştı.;Düşünde görmüştü.|{It had been in June.}
+sec|Anlatıcı mavi kayığı nasıl “hatırlayabildi”?|Kartpostallardan okumuştu.|Kayığa binmişti.;Edwin anlatmıştı.;Bir gece düşünde görmüştü.|{It had been in June.}
 sirala|“Bu şarkı bana seni hatırlatıyor.”|{This song reminds me of you.}|{remembers}|{remind of}
 dinle|{She wrote back in three days.}|Üç günde yanıt yazdı.|Üç gün önce yazdı.;Üç mektup yazdı.;Üç gün geri döndü.|{write back}
 sec|{___ to post the letter!} (unutma)|{Remember}|{Remind};{Recall};{Memorise}|{remember to}
 yaz|“Komşu” sözcüğünü İngilizce yaz.|{neighbour}||{neigh-bour}
 sec|{The film was ___ about dogs.} (çoğunlukla)|{mostly}|{most};{almost of};{the most}|belirteç
-sec|“Bu adreste tanınmıyor” notu öyküde neye dönüşür?|bir arkadaşlığın ilk sözlerine|bir şikâyete;bir şakaya;bir cezaya|yanıt
+sec|“Bu adreste tanınmıyor” notu öyküde neye dönüşür?|bir arkadaşlığın ilk sözlerine|postaneye yazılan bir şikâyete;bir şakaya;bir cezaya|yanıt
 
 @@
 sec|{___ you see her, give her my love.}|{Should}|{Had};{Were};{Would}|gelecek, kibar

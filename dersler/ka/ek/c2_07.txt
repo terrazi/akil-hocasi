@@ -54,7 +54,7 @@ orn: ხვალ დროზე მოდი. = Yarın vaktinde gel.
 orn: ფული გამითავდა. = Param bitti.
 orn: შენი რჩევა ძალიან გამომადგა. = Öğüdün çok işime yaradı.
 [dene]
-sec|Gelaʼnın üçüncü nedeni neden güldürür?|Ötekilerin de uydurma olduğunu ele verir.|Çok uzundur.;Öğretmeni kızdırır.;Yağmurla ilgilidir.|{გუშინდელი მიზეზი}
+sec|Gelaʼnın üçüncü nedeni neden güldürür?|Ötekilerin de uydurma olduğunu ele verir.|Çok uzundur.;Öğretmeni birden çok kızdırır.;Yağmurla ilgilidir.|{გუშინდელი მიზეზი}
 sec|{ფული ___.} (param bitti)|{გამითავდა}|{თავდება მე};{გაათავე};{დამთავრება}|bende: {-მი-}
 [test]
 sirala|“Yarın vaktinde gel.”|{ხვალ დროზე მოდი.}|{გვიან}|{დროზე}
@@ -117,7 +117,7 @@ orn: ნუ გეშინია, აქ ვარ. = Korkma, buradayım.
 orn: ერთი წყვილი წინდა ვიყიდე. = Bir çift çorap aldım.
 orn: მდინარის წყალი ყინულივით ცივია. = Irmağın suyu buz gibi.
 [dene]
-sec|Öğretmen pencereden neden baktı?|gülümsemesini saklamak için|havayı görmek için;birini aradığı için;kızdığı için|{ღიმილი}
+sec|Öğretmen pencereden neden baktı?|gülümsemesini saklamak için|havayı görmek için;yolda birini aradığı için;kızdığı için|{ღიმილი}
 sec|“Birden” hangisidir?|{უცებ}|{მოკლედ};{ერთხელ};{დროზე}|dönüş sözü
 [test]
 sirala|“Korkma, buradayım.”|{ნუ გეშინია, აქ ვარ.}|{არა}|yasak: {ნუ}
@@ -189,7 +189,7 @@ sec|{ნუ ___, ვხუმრობ.}|{გაბრაზდები}|{გ�
 [test]
 sirala|“Kızma, şaka yapıyorum.”|{ნუ გაბრაზდები, ვხუმრობ.}|{არ}|yasak: {ნუ}
 esle|Yılı olayla eşleştir.|1907=ilk sayı;1908=kapanış;1915=yeniden çıkış;1916=çizere özel sayı||Derginin yılları
-sec|Küçültülen burun neden daha çok güldürür?|Küçültme isteğini ele verir.|Daha güzeldir.;Kimse görmez.;Renklidir.|{ვინ დაუპატარავა?}
+sec|Küçültülen burun neden daha çok güldürür?|Küçültme isteğini ele verir.|Daha güzeldir.;O resme hiç kimse bakmaz.;Renklidir.|{ვინ დაუპატარავა?}
 
 @ 7|Konuşma|Kayıp çorabın davası
 anlat: Ciddi ses, küçük konu. Evde kurulan bir oyun mahkemesi; ortasında bir cümle her şeyi değiştiriyor (bu ders için yazıldı):
@@ -234,7 +234,7 @@ sirala|“İki çorap girdi, biri çıktı.”|{ორი წინდა შე
 yaz|“Tanık” sözcüğünü Gürcüce yaz.|{მოწმე}||{მო-წმე}
 sec|{ბებია წინდებს ___.} (örüyor)|{ქსოვს}|{ქსოვდა};{მოქსოვა};{ნაქსოვი}|şimdiki
 dinle|{ახლავე მოვალ!}|Hemen geliyorum!|Sonra gelirim!;Hemen gel!;Az önce geldim!|{ახლავე}
-sec|Avukatın “Susuyor. Ama dönüyor.” sözü hangi düzenektir?|makineyi insan gibi anlatmak|geçmişi anmak;kural okumak;özür dilemek|{დუმს}
+sec|Avukatın “Susuyor. Ama dönüyor.” sözü hangi düzenektir?|makineyi insan gibi anlatmak|geçmişi anmak;kural okumak;suçu kabul edip özür dilemek|{დუმს}
 sec|{დაკარგული} hangi fiilden gelir?|{დაკარგვა}: yitirmek|{დახატვა}: çizmek;{დაწერა}: yazmak;{დარჩენა}: kalmak|yitirilmiş
 
 @ 8|Çeviri|Ünite atölyesi
@@ -281,7 +281,7 @@ dinle|{თქვენ არაფერი გაქვთ.}|Sizde hiçbir şe
 sec|Cetvel neyin simgesi olabilir?|sayıyla ölçülen adaletin|ninenin öfkesinin;kekin tadının;okulun|{სახაზავი}
 yaz|“Torun” sözcüğünü Gürcüce yaz.|{შვილიშვილი}||{შვილი} iki kez
 sec|{წვიმა ___.} (kesildi, dindi)|{შეწყდა}|{გაიჭრა};{მოიჭრა};{დაიჭრა}|süren iş
-sec|Nine ikinci keki neden sonradan çıkarır?|Önce paylaşıp paylaşmayacaklarını görmek ister.|Unutmuştur.;Kek pişmemiştir.;Torunlar toktur.|sınama
+sec|Nine ikinci keki neden sonradan çıkarır?|Önce paylaşıp paylaşmayacaklarını görmek ister.|Unutmuştur.;İkinci kek daha fırında pişmemiştir.;Torunlar toktur.|sınama
 
 @@
 sec|{შე ___!} (seni yaramaz)|{ცელქო}|{ცელქი};{ცელქს};{ცელქია}|seslenme {-ო}

@@ -122,7 +122,7 @@ orn: Turn on the light, please. = Işığı aç lütfen.
 orn: How did you find out? = Nasıl öğrendin?
 orn: He's been out of work since May. = Mayıstan beri işsiz.
 [dene]
-sec|Sözcü duyuruyu neden kendi yazdı?|Suyu kendi evinde de gördü.|Patronu istedi.;Imran yazdırdı.;Matbaacı önerdi.|{her own tap}
+sec|Sözcü duyuruyu neden kendi yazdı?|Suyu kendi evinde de gördü.|Patronu istedi.;Imran ona böyle yazdırdı.;Matbaacı önerdi.|{her own tap}
 sec|“Beni işsiz bıraktınız” sözü nedir?|bir övgü|bir yakınma;bir tehdit;bir veda|artık soru gerekmiyor
 [test]
 sirala|“Mayıstan beri işsiz.”|{He has been out of work since May.}|{for}|başlangıç: {since}
@@ -268,17 +268,17 @@ soz: beneath = altında
 anlat: {valuable input} örtmecedir: Hiç okunmayan kâğıtlara edilen teşekkür. Bayan Laneʼin yanıtı ise altı harflik bir imzayla gelir: ad ve vardiya. Kurum “değer verir”, kişi okur. {hands} burada hem “el yazısı” hem “eller”dir.
 anlat: Yazma görevi: Yıllarca kimsenin bakmadığı bir kutu, defter ya da panoyu açan biri üzerine on–on iki İngilizce cümle yaz. Kurumun tek bir örtmecesi, kişinin tek bir yalın cümlesi olsun. “Saklamak”ın en az iki İngilizce karşılığını kullan.
 [dene]
-sec|İki yüz kâğıtta ne yazıyordu?|“Bunları okuyan var mı?”|“Zam istiyoruz.”;“Teşekkürler.”;“Kutuyu açın.”|{Is anybody reading these?}
+sec|İki yüz kâğıtta ne yazıyordu?|“Bunları okuyan var mı?”|“Hepimiz zam istiyoruz.”;“Teşekkürler.”;“Kutuyu açın.”|{Is anybody reading these?}
 sec|“Bütün mektuplarını sakladım.” (atmadım)|{I kept all your letters.}|{I stored up your letters away.};{I hid all your letters.};{I saved your letters file.}|{keep}
 sirala|“Armağanları yatağın altına sakladı.”|{She hid the presents under the bed.}|{kept}|gizlemek: {hide}
 yaz|“Öneri” sözcüğünü İngilizce yaz.|{suggestion}||{suggest-ion}
-dinle|{Save the file before you close it.}|Kapatmadan önce dosyayı kaydet.|Dosyayı kapatıp sil.;Dosyayı kim kapattı?;Dosyayı bana gönder.|{save}
+dinle|{Save the file before you close it.}|Kapatmadan önce dosyayı kaydet.|Dosyayı kapatıp sil.;Dosyayı kim kapattı?;Dosyayı kapatmadan bana gönder.|{save}
 [test]
 esle|“Saklamak”ı eşleştir.|sır={hide};mektup={keep};yiyecek={store};dosya={save}||Dört saklayış
 sec|{valuable input} neden örtmecedir?|Katkılar hiç okunmamıştır.|Çok uzundur.;Yanlış yazılmıştır.;Para istenmiştir.|kutu kapalı
 sirala|“Bunları okuyan var mı?”|{Is anybody reading these?}|{are}|{anybody} tekil
-dinle|{Nobody had ever seen it opened.}|Kimse açıldığını görmemişti.|Kutu hep açıktı.;Onu kimse sevmezdi.;Herkes görmüştü.|{nobody ... ever}
-sec|Bayan Laneʼin yanıtı ne içerir?|bir evet, bir ad, bir vardiya|bir özür;bir yakınma listesi;bir yasak|{Yes. Lane, nights.}
+dinle|{Nobody had ever seen it opened.}|Kimse açıldığını görmemişti.|Kutu hep açıktı.;Onu kimse sevmezdi.;Onu sokaktaki herkes görmüştü.|{nobody ... ever}
+sec|Bayan Laneʼin yanıtı ne içerir?|bir evet, bir ad, bir vardiya|bir özür;uzun bir yakınma listesi;bir yasak|{Yes. Lane, nights.}
 yaz|“Koridor” sözcüğünü İngilizce yaz.|{corridor}||iki {r}, sonra bir {r}
 sec|{Nobody ___ read them.}|{had}|{have};{are};{hasn't}|{nobody} + olumlu fiil
 sec|Sabah koridordaki sahne neyi değiştirir?|Herkes herkesi okur.|Kutu yeniden kapanır.;Bayan Lane kovulur.;Duyuru yinelenir.|{reading}

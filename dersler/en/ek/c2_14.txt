@@ -25,7 +25,7 @@ orn: I can't open this jar. = Bu kavanozu açamıyorum.
 orn: Stand back, please, the doors are closing. = Geri çekilin lütfen, kapılar kapanıyor.
 orn: Have you tried the soup? = Çorbanın tadına baktın mı?
 [dene]
-sec|Komikliği doğuran nedir?|Yüksek dil ile küçük nesnenin çarpışması|Kavanozun kırılması;Poppyʼnin kızması;Suyun soğukluğu|{it's a jar}
+sec|Komikliği doğuran nedir?|Yüksek dil ile küçük nesnenin çarpışması|Kavanozun kırılması;Poppyʼnin suya düşen kavanoza kızması;Suyun soğukluğu|{it's a jar}
 sec|{Have you ___ this cheese?}|{tried}|{try};{tries};{trying}|3. biçim
 [test]
 sirala|“Bu kavanozu açamıyorum.”|{I can not open this jar.}|{loosen}|{can not}
@@ -61,7 +61,7 @@ sec|{She swims ___ a fish.}|{like}|{as};{than};{so}|benzetme
 [test]
 sirala|“Gözleri kapalı dinliyordu.”|{She was listening with her eyes shut.}|{closing}|{with ... shut}
 esle|Adımı örneğiyle eşleştir.|gerçek özellik=ses;uzak dünya=cezaevi;boyut=küçük;son adım=susmak||Komik benzetme
-sec|Komik öykünün son cümlesi neden bu kadar kısadır?|Vuruş sözcüğü boşlukta kalsın diye|Yer kalmadığı için;Manav küçük olduğu için;Yenge uyuduğu için|zamanlama
+sec|Komik öykünün son cümlesi neden bu kadar kısadır?|Vuruş sözcüğü boşlukta kalsın diye|Yer kalmadığı için;Manavın dükkânı çok küçük olduğu için;Yenge uyuduğu için|zamanlama
 
 @ 3
 tablo: How big is the disaster?|Sözcük;Ölçü|{mishap};bardak devrildi|{fiasco};davet battı|{calamity};gerçekten kötü
@@ -121,7 +121,7 @@ orn: Take it out of the box. = Onu kutudan çıkar.
 orn: My letter came back after a month. = Mektubum bir ay sonra geri geldi.
 orn: We're not getting any younger. = Gençleşmiyoruz artık.
 [dene]
-sec|Zarfın içinde büyük olasılıkla ne vardır?|dokuz yıllık bir sandviç|bir pasaport;bir çek;bir davetiye|{her own sandwich}
+sec|Zarfın içinde büyük olasılıkla ne vardır?|dokuz yıllık bir sandviç|bir pasaport;bir çek;yazılı bir düğün davetiyesi|{her own sandwich}
 sec|{___ your phone.} (çıkar)|{Take out}|{Take off};{Take in};{Take to}|çantadan, cepten
 [test]
 sirala|“Onu kutudan çıkar.”|{Take it out of the box.}|{off}|{take out of}
@@ -152,7 +152,7 @@ orn: Is my phone covered? = Telefonum sigorta kapsamında mı?
 orn: Read it aloud, please. = Yüksek sesle oku lütfen.
 orn: The doctor advised against flying. = Hekim uçağa binmemesini önerdi.
 [dene]
-sec|Memurlar neyi merak eder?|bir sonraki davetin biletini|kazın fiyatını;şapkaların rengini;piskoposun adını|{tickets}
+sec|Memurlar neyi merak eder?|bir sonraki davetin biletini|kazın fiyatını;şapkaların rengini;piskoposun gerçek adını|{tickets}
 sec|{I'd advise against ___ there.}|{going}|{to go};{go};{gone}|{against} + {-ing}
 [test]
 sirala|“Yüksek sesle oku lütfen.”|{Please read it aloud.}|{loud}|{aloud}
@@ -186,7 +186,7 @@ orn: "Tea or coffee?" "Either." = “Çay mı, kahve mi?” “Hangisi olursa.�
 orn: Write it down before you forget. = Unutmadan yaz.
 orn: I'm so pleased to meet you. = Tanıştığımıza çok sevindim.
 [dene]
-sec|Wodehouse akşam yemeğinde ne yaptı?|İki sözcük söyleyip oturdu.|Bir saat konuştu.;Latince şiir okudu.;Salonu terk etti.|{Thank you}
+sec|Wodehouse akşam yemeğinde ne yaptı?|İki sözcük söyleyip oturdu.|Bir saat konuştu.;Ayağa kalkıp Latince şiir okudu.;Salonu terk etti.|{Thank you}
 sec|{"Red or blue?" "___."} (fark etmez)|{Either}|{Neither of};{Both of};{Or}|hangisi olursa
 [test]
 sirala|“Unutmadan yaz.”|{Write it down before you forget.}|{up}|{write it down}
@@ -229,9 +229,9 @@ esle|Türü gördüğüyle eşleştir.|tutanak=saat;destan=kahraman;ileti=kaşla
 sec|{The curtain ___ fire.} (alev aldı)|{caught}|{took};{got the};{put}|{catch fire}
 sirala|“Ateş çayla söndürüldü.”|{The fire was put out with tea.}|{went}|edilgen: {was put out}
 yaz|“Alev” sözcüğünü İngilizce yaz.|{flame}||beş harf
-sec|Tutanakta söndüren kişi neden görünmez?|Edilgen çatı kullanılmıştır.|Adı unutulmuştur.;Kaçmıştır.;Destanda da yoktur.|{was put out}
+sec|Tutanakta söndüren kişi neden görünmez?|Edilgen çatı kullanılmıştır.|Adı unutulmuştur.;Söndürdükten sonra kaçmıştır.;Destanda da yoktur.|{was put out}
 dinle|{The fire has gone out.}|Ateş sönmüş.|Ateş büyümüş.;Ateş nerede?;Ateşi yaktım.|{gone out}
-sec|{Eyebrows later.} ne demek ister?|Kaşlar yanmış, yeniden çıkacak.|Kaşlarını aldıracak.;Sonra kaş çatacak.;Kaşları düzgün.|kısa ileti
+sec|{Eyebrows later.} ne demek ister?|Kaşlar yanmış, yeniden çıkacak.|Yarın berbere gidip kaşlarını aldıracak.;Sonra kaş çatacak.;Kaşları düzgün.|kısa ileti
 sec|{seize} hangi fiilin güçlü hâlidir?|{take}|{sit};{see};{size}|kavramak
 
 @ 8|Çeviri|Ünite atölyesi
@@ -275,7 +275,7 @@ esle|“Gülmek”i eşleştir.|sesle={laugh};yüzle={smile};alayla={laugh at};k
 sec|Aile yıllarca neden gülmüştür?|Dede güldüğü için|Fıkra çok komik olduğu için;Ördek konuştuğu için;Dişçi geldiği için|{because he laughed}
 sirala|“Film boyunca kıkırdadılar.”|{They giggled all through the film.}|{at}|{all through}
 dinle|{We never asked.}|Hiç sormadık.|Hep sorduk.;Bize sorma.;Kimse sormadı mı?|{never}
-sec|Son cümle neden doğrudur?|Kahkahanın kendisi son vuruş olmuştur.|Kardeşi sonu bulmuştur.;Konuklar gitmiştir.;Yağmur dinmiştir.|{the end of the joke}
+sec|Son cümle neden doğrudur?|Kahkahanın kendisi son vuruş olmuştur.|Kardeşi en sonunda doğru sonu bulmuştur.;Konuklar gitmiştir.;Yağmur dinmiştir.|{the end of the joke}
 yaz|“Fıkra, şaka” sözcüğünü İngilizce yaz.|{joke}||dört harf
 sec|{He would ___ every Sunday.} (başlardı)|{begin}|{began};{begun};{beginning}|{would} + yalın
 sec|{We laughed ___ we cried.} (gözümüzden yaş gelene dek)|{until}|{by};{since};{while not}|… -ene dek
