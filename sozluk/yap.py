@@ -130,6 +130,16 @@ def yap(l):
                 if w in ADk: M.pop(w); continue
                 b=w[0].upper()+w[1:]
                 if (BH[b]>BH[w] or M[w]['a'].lower()==w) and b not in M: M[b]=M.pop(w)
+    # resim bağları: sozluk/resim_bag.txt (Türkçe ilk anlam = görsel; dil:sözcük = görsel ya da -)
+    BG={}; ZG={}
+    for s_ in open(D+'sozluk/resim_bag.txt',encoding='utf8'):
+        s_=s_.strip()
+        if s_ and s_[0]!='#':
+            a,g=s_.rsplit('=',1); (ZG if re.match('(ka|en):',a) else BG)[a]=g
+    for w,x in M.items():
+        z=ZG.get(l+':'+w)
+        if z: x['g']=None if z=='-' else z
+        elif not x['g']: x['g']=BG.get(re.split(r'[,;]',x['a'])[0].strip())
     L=sorted(M,key=(lambda w:w) if l=='ka' else (lambda w:(w.lower(),w)))
     O=[[w,M[w]['a'],M[w]['k'] or '',M[w]['g'] or 0,ses(w),[[b,a] for b,a in list(M[w]['b'].items())[:14]],M[w]['c'],int(fiil(l,w,M[w]['a']))] for w in L]
     T={}; MAS=set(kok.values())
