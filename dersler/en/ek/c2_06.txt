@@ -1,0 +1,292 @@
+@ 1
+tablo: Hold, with and without an object|Örnek;Türkçe|{Hold my hand.};Elimi tut.|{The rope held.};Halat dayandı.|{Hold on!};Bekle, dayan!
+tablo: Four ways to fall|Fiil;Türkçe|{fall apart};dağılmak|{fall over};devrilmek|{fall behind};geride kalmak|{fall silent};susmak
+anlat: Büyük dize küçük eve de girer. İki arkadaş kutudan çıkan bir kitaplığı kuruyor:
+kon: Jo: Does it say left panel or right panel? = Sol parça mı diyor, sağ parça mı?
+kon: Dev: It says "centre". = “Orta” diyor.
+kon: Jo: The centre isn't holding. = Orta tutmuyor.
+kon: Dev: Then hold the centre while I find the screw. = O zaman ben vidayı bulurken ortayı sen tut.
+kon: Jo: Things are falling apart. = Her şey dağılıyor.
+kon: Dev: It's a bookshelf, not a civilisation. = Bu bir kitaplık, uygarlık değil.
+kon: Jo: What will we put on it? = Üstüne ne koyacağız?
+kon: Dev: Poetry. It's light. = Şiir. Hafif olur.
+anlat: {hold} burada iki kez geçer: Nesnesiz “dayanmak”, nesneyle “elinde tutmak”. Şaka bu iki anlamın arasına kurulur. {light} de öyle: hem “hafif” hem “ışık”.
+yanlis: {The rope hold.}|{The rope held.}|geçmiş: {held}
+yanlis: {Things are falling out.} (dağılıyor)|{Things are falling apart.}|parça parça: {apart}
+soz: hold on = beklemek; sıkı tutunmak
+soz: fall over = devrilmek
+soz: fall behind = geride kalmak
+soz: fall silent = susmak
+soz: screw = vida
+soz: bookshelf = kitaplık, kitap rafı
+soz: civilisation = uygarlık
+orn: Hold on, I'm coming. = Bekle, geliyorum.
+orn: The plan fell apart in a week. = Plan bir haftada dağıldı.
+orn: I've fallen behind with my work. = İşimde geride kaldım.
+[dene]
+sec|{The rope held.} ne demektir?|Halat dayandı.|Halatı tuttu.;Halat koptu.;Halatı bırak.|nesnesiz {hold}
+sec|“Bardak devrildi.”|{The glass fell over.}|{The glass fell behind.};{The glass fell silent.};{The glass held on.}|{over}
+[test]
+sirala|“Plan bir haftada dağıldı.”|{The plan fell apart in a week.}|{over}|{fall apart}
+esle|Fiili eşleştir.|{fall apart}=dağılmak;{fall over}=devrilmek;{fall behind}=geride kalmak;{fall silent}=susmak||Dört düşüş
+dinle|{Hold on, I'm coming.}|Bekle, geliyorum.|Tut, düşüyorum.;Bırak, gidiyorum.;Gel, bekliyorum.|{hold on}
+
+@ 2
+tablo: Sign or symbol?|Görüntü;Türü|{a red light};tek anlam: dur|{a pair of scales};tek anlam: adalet|{a tower};çok anlam|{a bird};çok anlam
+tablo: One umbrella, four pages|Sayfa;Yanında ne var?|10;yağmur|90;kapalı bir kapı|200;ağlayan biri|son;bir yabancı
+anlat: Simge, bir nesnenin geri dönmesiyle doğar. Var olmayan bir romanın şemsiyesini izle (bu ders için yazıldı):
+oku: On page ten there is a red umbrella, because it is raining. = Onuncu sayfada kırmızı bir şemsiye var, çünkü yağmur yağıyor.
+oku: On page ninety it hangs behind a door, and nobody mentions it. = Doksanıncı sayfada bir kapının arkasında asılı duruyor ve kimse sözünü etmiyor.
+oku: On page two hundred somebody opens it indoors, and stands under it, and cries. = İki yüzüncü sayfada biri onu evin içinde açıyor, altında duruyor ve ağlıyor.
+oku: By then it no longer keeps out the rain. It keeps something in. = O sırada artık yağmuru dışarıda tutmuyor. Bir şeyi içeride tutuyor.
+oku: On the last page it is raining again, and a stranger says, "Is this yours?" = Son sayfada yine yağmur yağıyor ve bir yabancı “Bu sizin mi?” diyor.
+anlat: Şemsiye hiç “… demektir” diye açıklanmaz. Onuncu sayfada eşyadır, iki yüzüncüde sığınak, son sayfada bir davet. Simgeyi çözmek için “ne demek?” yerine “bu kez yanında ne var?” diye sor.
+yanlis: {It doesn't longer rain.}|{It no longer rains.}|artık değil: {no longer}
+yanlis: {Nobody doesn't mention it.}|{Nobody mentions it.}|tek olumsuz
+soz: hang = asılı durmak; asmak
+soz: indoors = evin içinde, kapalı yerde
+soz: no longer = artık … değil
+soz: keep out = dışarıda tutmak
+soz: keep in = içeride tutmak
+soz: mention = sözünü etmek, anmak
+soz: scales = terazi
+soz: by then = o zamana dek, o sırada
+orn: He no longer lives here. = Artık burada yaşamıyor.
+orn: We stayed indoors all day. = Bütün gün evde kaldık.
+orn: This coat keeps out the wind. = Bu palto rüzgârı geçirmiyor.
+[dene]
+sec|İki yüzüncü sayfada şemsiye neyi içeride tutar?|bir duyguyu|yağmuru;bir mektubu;bir kediyi|{keeps something in}
+sec|“Artık burada çalışmıyor.”|{She no longer works here.}|{She doesn't longer work here.};{She works no here longer.};{She longer works not here.}|{no longer}
+[test]
+sirala|“Bütün gün evde kaldık.”|{We stayed indoors all day.}|{outdoors}|{indoors}
+esle|Görüntüyü eşleştir.|{red light}=dur;{scales}=adalet;{tower}=çok anlam;{footprint}=iz||Tek ve çok anlam
+sec|Bir imgeyi simge yapan şey nedir?|geri dönmesi|pahalı olması;renkli olması;başlıkta geçmesi|{recur}
+
+@ 3
+tablo: Words that left the glove|Şahincinin sözü;Bugün|{lure};cezbetmek|{haggard};bitkin yüzlü
+tablo: Four ways to turn|Fiil;Nasıl?|{turn};genel|{spin};kendi çevresinde, hızlı|{revolve};düzenli, bir şeyin çevresinde|{whirl};baş döndürerek
+anlat: {haggard} eskiden yabanda büyümüş, ele zor alışan şahindi; bugün uykusuz bir yüzdür. Bir gösteride bir çocuk şahinciye soruyor:
+kon: Child: Why doesn't she just fly away? = Neden uçup gitmiyor?
+kon: Falconer: She could. Every single time. = Gidebilir. Her seferinde.
+kon: Child: Is she on a string? = İpe mi bağlı?
+kon: Falconer: No. I've got a lure, and she's got a good memory. = Hayır. Bende yem var, onda da iyi bir bellek.
+kon: Child: What if she isn't hungry? = Ya aç değilse?
+kon: Falconer: Then I stand in a field and look foolish. = O zaman bir tarlada durur, aptal gibi görünürüm.
+kon: Child: Does that happen a lot? = Sık sık olur mu?
+kon: Falconer: Tuesdays, mostly. = Çoğunlukla salıları.
+anlat: Kuş her uçuşta gidebilir; dönmesi bu yüzden değerlidir. Şahincinin gücü ipte değil, alışkanlıktadır. {Every single time} kalıbındaki {single}, “her”i iyice vurgular: tek tek her seferinde.
+yanlis: {She looks foolishly.} (görünüyor)|{She looks foolish.}|{look} + sıfat
+yanlis: {The earth turns around of the sun.}|{The earth revolves around the sun.}|{around} + ad
+soz: fly away = uçup gitmek
+soz: every single time = her seferinde, tek tek
+soz: memory = bellek; anı
+soz: field = tarla, kır
+soz: foolish = aptalca, budala
+soz: haggard = bitkin yüzlü
+soz: mostly = çoğunlukla
+soz: spin = kendi çevresinde hızla dönmek
+orn: He looked haggard after the night shift. = Gece vardiyasından sonra bitkin görünüyordu.
+orn: The bird flew away before I could move. = Ben kımıldayamadan kuş uçup gitti.
+orn: I have a bad memory for names. = Adları aklımda tutamam.
+[dene]
+sec|Şahini geri getiren nedir?|yem ve bellek|ip;kafes;korku|{lure, memory}
+sec|{Prices ___.} (fiyatlar uçtu)|{soared}|{hovered};{revolved};{tethered}|{soar}
+[test]
+sirala|“Adları aklımda tutamam.”|{I have a bad memory for names.}|{of}|{memory for}
+esle|Dönmeyi eşleştir.|{turn}=genel;{spin}=kendi çevresinde;{revolve}=yörüngede;{whirl}=baş döndürerek||Dört dönüş
+dinle|{The bird flew away.}|Kuş uçup gitti.|Kuş geri döndü.;Kuş uçamıyor.;Kuşu uçurdu.|{away}
+
+@ 4
+tablo: Ms Reid's four steps|Adım;Sözü|onayla;{We should.}|ölçütü değiştir;{But a pupil who is frightened ...}|duyguya sor;{What does it feel like?}|ayrıntıya in;{It just can't hear any more.}
+tablo: Three soft pushes|Kalıp;İşi|{Shouldn't we ...?};öneri|{I'd like them to ...};istek|{Put a bench under it, then.};uzlaşı
+anlat: Şiir duvara yazıldı, altına da sıra kondu. Bir ay sonra (bu ders için yazıldı):
+oku: The bench was put in on a Monday. By Friday someone had scratched a word on it: HELLO? = Sıra bir pazartesi günü konuldu. Cumaya dek biri üstüne bir sözcük kazımıştı: MERHABA?
+oku: The head was angry. Ms Reid asked for one more week. = Müdür kızdı. Bayan Reid bir hafta daha istedi.
+oku: Under the first word there was now a second, in different handwriting: HELLO. = İlk sözcüğün altında artık ikincisi vardı, başka bir el yazısıyla: MERHABA.
+oku: "It has lost its question mark," said Ms Reid. = “Soru işaretini yitirmiş,” dedi Bayan Reid.
+oku: The bench was not repainted. = Sıra yeniden boyanmadı.
+anlat: Kuş artık duyamıyordu; sıradaki soru ise duyuldu. Bayan Reid yine savunma yapmaz, yalnızca bir noktalama işaretine dikkat çeker. İyi savunma kimi zaman bir hafta beklemektir.
+yanlis: {in a different handwriting}|{in different handwriting}|{handwriting} sayılmaz
+yanlis: {The bench was not repaint.}|{The bench was not repainted.}|edilgen: 3. biçim
+soz: scratch = kazımak, çizmek; tırmalamak
+soz: question mark = soru işareti
+soz: repaint = yeniden boyamak
+soz: put in = yerleştirmek, takmak
+soz: one more = bir … daha
+soz: head = baş; okul müdürü
+soz: frightened = korkmuş
+orn: Give me one more week. = Bana bir hafta daha ver.
+orn: You forgot the question mark. = Soru işaretini unuttun.
+orn: The cat has scratched the door. = Kedi kapıyı tırmalamış.
+[dene]
+sec|İkinci “merhaba”da ne eksiktir?|soru işareti|bir harf;imza;tarih|yanıt
+sec|{She has beautiful ___.}|{handwriting}|{a handwriting};{handwritings};{hand write}|sayılmaz
+[test]
+sirala|“Bana bir hafta daha ver.”|{Give me one more week.}|{weeks}|{one more} + tekil
+esle|Adımı eşleştir.|onayla={We should.};ölçütü değiştir={But a pupil who ...};duyguya sor={What does it feel like?};ayrıntıya in={It can't hear.}||Savunma
+sec|{The wall was ___ last year.}|{repainted}|{repaint};{repainting};{to repaint}|edilgen
+
+@ 5
+tablo: Counting the rings|Halka;Ne olur?|{seven};ıslık ve dönüş|{eight, nine};sessizlik|{How many from here?};soru|{the whistle};yanıt
+tablo: Small talk, large meaning|Söylenen;Altındaki|{the weather here};özledim|{Nobody's.};yalnızım|{Not usually.};belki
+anlat: Bir sonraki pazar. Hat bu kez iyi (konuşma bu ders için yazıldı):
+kon: Daughter: How's the bird? = Kuş nasıl?
+kon: Father: Fat. She's given up flying. = Şişman. Uçmayı bıraktı.
+kon: Daughter: And you? = Ya sen?
+kon: Father: The stairs are getting longer. = Merdivenler uzuyor.
+kon: Daughter: I've been looking at flights. = Uçuşlara bakıyordum.
+kon: Father: Don't come in fog. = Siste gelme.
+kon: Daughter: I'm coming on the fourth. = Ayın dördünde geliyorum.
+kon: Father: ... I'll put my arm out. = ... Kolumu uzatırım.
+anlat: {flights} hem uçuş (uçak, kuş) hem merdiven koludur ({a flight of stairs}). Babanın son cümlesi yirmi dört yıl önceki duruşudur: kolu uzatılmış, bekleyen adam. Bu kez kuş uçakla gelecek.
+yanlis: {She's given up to fly.}|{She's given up flying.}|{give up} + {-ing}
+yanlis: {I'm coming in the fourth.}|{I'm coming on the fourth.}|gün: {on}
+soz: give up = bırakmak, vazgeçmek
+soz: flight = uçuş; merdiven kolu
+soz: stairs = merdiven (yapıdaki)
+soz: put out = uzatmak; söndürmek
+soz: fog = sis
+soz: fat = şişman
+soz: on the fourth = ayın dördünde
+orn: He gave up sugar last year. = Geçen yıl şekeri bıraktı.
+orn: The days are getting longer. = Günler uzuyor.
+orn: Put your hand out. = Elini uzat.
+[dene]
+sec|Babanın “Merdivenler uzuyor” sözü ne demektir?|Yaşlanıyorum.|Kule onarılıyor.;Yeni merdiven aldım.;Kuş yukarıda.|dolaylı söz
+sec|{She gave up ___.}|{smoking}|{to smoke};{smoke};{smoked}|{give up} + {-ing}
+[test]
+sirala|“Günler uzuyor.”|{The days are getting longer.}|{long}|{get} + karşılaştırma
+esle|Sözü altındakiyle eşleştir.|{the weather here}=özlem;{Nobody's.}=yalnızlık;{Not usually.}=umut;{I'll put my arm out.}=bekleyiş||Telefonda
+sec|{The meeting is ___ the ninth.}|{on}|{in};{at};{by the}|gün: {on}
+
+@ 6
+tablo: A tower's diary|Yıl;Olay|1916–17;otuz beş sterline alınır|1928;adını bir kitaba verir|2015 haziran;ziyarete yeniden açılır|2015 aralık;içine su dolar
+tablo: Parts of a tower|Bölüm;Türkçe|{winding stair};döner merdiven|{battlement};mazgal|{wall};duvar|{step};basamak
+kultur: Yeatsʼin merdiveni yalnızca bir imge değildi; satın alınmış bir merdivendi! Birinci Dünya Savaşı sürerken, İrlandaʼnın batısında, Galwayʼde yıkık bir Orta Çağ kulesini otuz beş sterline aldı. “Castle” (kale) sözcüğünü attı, yerine İrlandaca “kule”den gelen bir ad koydu: Thoor Ballylee. Duvarında bugün onun kısa bir şiiri okunur: Eski değirmen tahtalarını ve demircinin emeğini anar, kuleyi karısı George için onardığını söyler ve her şey bir gün yeniden yıkıntı olduğunda bu harflerin kalmasını diler. Kule, şairin 150. doğum yılında, 2015ʼin haziranında yeniden açıldı; aynı yılın aralığında yanındaki ırmak taştı ve içeri su doldu. Gönüllüler o günden beri suyla ve taşla uğraşıyor.
+anlat: Selden sonra kulede (konuşma ve kişiler düşseldir, bu ders için yazıldı):
+kon: Volunteer: The water came up to here. = Su buraya kadar çıktı.
+kon: Visitor: To the third step? = Üçüncü basamağa mı?
+kon: Volunteer: The fifth. We've marked it. = Beşinciye. İşaretledik.
+kon: Visitor: Doesn't it break your heart? = Yüreğiniz parçalanmıyor mu?
+kon: Volunteer: Every time. Then we fetch the buckets. = Her seferinde. Sonra kovaları getiririz.
+kon: Visitor: Why not give up? = Neden vazgeçmiyorsunuz?
+kon: Volunteer: Read the wall. He knew it would happen again. = Duvarı okuyun. Yeniden olacağını biliyordu.
+anlat: Sarmalın bir yorumu da budur: Yıkım döner, onarım da döner. Gönüllünün {Then we fetch the buckets} cümlesi, “Merkez tutmuyor” dizesine kovayla verilmiş bir yanıttır.
+yanlis: {The water came until here.}|{The water came up to here.}|yer: {up to}
+yanlis: {Why not to ask her?}|{Why not ask her?}|{why not} + yalın fiil
+soz: step = basamak; adım
+soz: mark = işaretlemek; işaret
+soz: bucket = kova
+soz: fetch = gidip getirmek
+soz: flood = sel
+soz: volunteer = gönüllü
+soz: up to here = buraya kadar
+orn: Could you fetch me a bucket? = Bana bir kova getirir misin?
+orn: The road is closed because of the flood. = Sel yüzünden yol kapalı.
+orn: Why not ask her? = Neden ona sormuyorsun?
+[dene]
+sec|Yeats “castle” sözcüğünün yerine ne koydu?|İrlandaca kuleden gelen bir ad|kendi adını;karısının adını;bir ırmak adını|{Thoor}
+sec|“Su dizime kadar geldi.”|{The water came up to my knees.}|{The water came until my knees.};{The water came by my knees.};{The water came since my knees.}|yer: {up to}
+[test]
+sirala|“Neden ona sormuyorsun?”|{Why not ask her?}|{to}|{why not} + yalın fiil
+esle|Yılı olayla eşleştir.|1916–17=satın alma;1928=kitap;2015 haziran=yeniden açılış;2015 aralık=sel||Kulenin günlüğü
+sec|{The bridge is closed ___ the flood.}|{because of}|{because};{so that};{in spite}|{because of} + ad
+
+@ 7|Konuşma|Meet me at the tree
+anlat: Kent toplantısı. Yaşlı bir ağacın kesilmesi görüşülüyor. Bayan Bell üç dakikada fikir değiştiriyor (bu ders için yazıldı):
+kon: Chair: The tree is old, and it drops branches. = Ağaç yaşlı ve dal düşürüyor.
+kon: Mrs Bell: So does my husband, in a manner of speaking. = Bir bakıma kocam da öyle.
+kon: Chair: Mrs Bell, a car was damaged. = Bayan Bell, bir araba zarar gördü.
+kon: Mrs Bell: It was. Nobody should pretend it wasn't. = Gördü. Kimse görmemiş gibi yapmamalı.
+kon: Chair: Then you agree that it must go? = Öyleyse gitmesi gerektiğine katılıyorsunuz?
+kon: Mrs Bell: I agree that the car must go. = Arabanın gitmesi gerektiğine katılıyorum.
+kon: Chair: Be serious, please. = Ciddi olalım lütfen.
+kon: Mrs Bell: I am. Every child in this town has said, "Meet me at the tree." = Ciddiyim. Bu kentteki her çocuk “Ağacın orada buluşalım” demiştir.
+kon: Mrs Bell: What will they say instead? "Meet me at the car park"? = Yerine ne diyecekler? “Otoparkta buluşalım” mı?
+kon: Chair: ... We could move the car park. = ... Otoparkı taşıyabiliriz.
+soz: branch = dal
+soz: damage = zarar vermek; zarar
+soz: pretend = … gibi yapmak
+soz: instead = yerine, onun yerine
+soz: car park = otopark
+soz: serious = ciddi
+soz: in a manner of speaking = bir bakıma
+soz: husband = koca, eş
+tablo: Mrs Bell's method|Adım;Sözü|güldür;{So does my husband.}|kabul et;{It was.}|yön değiştir;{the car must go}|göster;{Meet me at the tree.}
+tablo: Short echoes|Söz;Türkçe|{So does he.};o da öyle|{Neither do I.};ben de (olumsuz)|{So I see.};görüyorum
+anlat: Bayan Bell zararı küçümsemez: {It was.} Sonra ağacı değil, ağacın ağızlardaki yerini savunur. Kentin merkezi bir yapı değil, bir cümledir: {Meet me at the tree.} Merkez, orada buluşulduğu sürece tutar.
+yanlis: {So my husband does.} (o da öyle)|{So does my husband.}|{so} + yardımcı fiil + özne
+yanlis: {Let's meet in the tree.} (yanında)|{Let's meet at the tree.}|buluşma yeri: {at}
+orn: I like tea, and so does Ann. = Ben çay severim, Ann de öyle.
+orn: Don't pretend to be asleep. = Uyuyormuş gibi yapma.
+orn: Take the bus instead. = Onun yerine otobüse bin.
+anlat: Konuşma görevi: Yaşadığın yerden kaldırılmak istenen bir şeyi (bank, ağaç, saat, fırın) iki dakikada savun. Dört adımı izle: güldür, kabul et, yön değiştir, göster. Son sözün, orada her gün söylenen gerçek bir cümle olsun.
+[dene]
+sec|Bayan Bell zarar gören araba için ne yapar?|Zararı kabul eder.|Yalanlar.;Konuyu kapatır.;Parasını öder.|{It was.}
+sec|{I live here, and so ___ my sister.}|{does}|{is};{has};{do}|{live} → {does}
+yaz|“Dal” sözcüğünü İngilizce yaz.|{branch}||{br-anch}
+sirala|“Uyuyormuş gibi yapma.”|{Do not pretend to be asleep.}|{sleep}|{pretend to}
+dinle|{Take the bus instead.}|Onun yerine otobüse bin.|Otobüsü bekleme.;Otobüsten in.;Otobüs yerinde.|{instead}
+[test]
+esle|Adımı sözüyle eşleştir.|güldür={So does my husband.};kabul et={It was.};yön değiştir={the car must go};göster={Meet me at the tree.}||Bayan Bell
+sec|“Ben de sevmem.” (o sevmez, ben de)|{Neither do I.}|{So do I.};{Neither am I.};{So I don't.}|olumsuz yankı
+sirala|“Ağacın orada buluşalım.”|{Let us meet at the tree.}|{in}|buluşma yeri: {at}
+yaz|“Yerine” sözcüğünü İngilizce yaz.|{instead}||{in} + {stead}
+dinle|{A car was damaged.}|Bir araba zarar gördü.|Araba satıldı.;Arabaya zarar verme.;Araba onarıldı.|{damaged}
+sec|Ağacın kentteki asıl işi nedir?|buluşma yeri olmak|gölge satmak;arabaları korumak;dal vermek|bir cümle
+sec|{He ___ to be rich, but he isn't.}|{pretends}|{admits};{forgets};{refuses it}|gibi yapmak
+sec|Başkanın son sözü neyi gösterir?|İkna olduğunu|Kızdığını;Toplantıyı kapattığını;Ağacı sevmediğini|{We could move ...}
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özeti okurken her sözün altına bir hareket koy: tut, kalk, uzan, bekle.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Bekle, geliyorum;{Hold on, I'm coming}|Artık burada değil;{no longer here}|Bir hafta daha;{one more week}|Şekeri bıraktı;{He gave up sugar}|Buraya kadar;{up to here}|Neden sormuyorsun?;{Why not ask?}|O da öyle;{So does he}
+anlat: Çeviri tuzağı: “Kaldırmak” Türkçede hem kol hem kurul işidir. Ağır bir şeyi yukarı almak {lift}. El, ses, soru, çocuk için {raise}. Sofrayı kaldırmak {clear}. Dersi, seferi kaldırmak ise {cancel}.
+yanlis: “Sofrayı kaldırdı.” = {He lifted the table.}|“Sofrayı kaldırdı.” = {He cleared the table.}|toplamak: {clear}
+orn: Raise your hand if you know. = Biliyorsan elini kaldır.
+orn: I can't lift this box. = Bu kutuyu kaldıramıyorum.
+orn: The morning train was cancelled. = Sabah treni kaldırıldı.
+soz: lift = (yukarı) kaldırmak
+soz: raise = (el, ses) kaldırmak; büyütmek
+soz: clear = toplamak, temizlemek; açık, net
+soz: cancel = iptal etmek
+oku: The Turning Light = Dönen ışık
+oku: The lighthouse turned once every ten seconds, and for thirty years Ada slept by it. = Deniz feneri on saniyede bir dönerdi ve Ada otuz yıl onunla uyudu.
+oku: When the light was made automatic, they moved her to a house in the town, with thick curtains. = Işık otomatik olunca onu kentte, kalın perdeli bir eve taşıdılar.
+oku: She could not sleep. Nothing came round. = Uyuyamadı. Dönüp gelen bir şey yoktu.
+oku: The boy next door noticed her window, lit at three, lit at four. = Yandaki oğlan onun penceresini fark etti, üçte ışıklı, dörtte ışıklı.
+oku: He had a torch, and he could count. = Bir el feneri vardı ve saymayı biliyordu.
+oku: He swept the beam across her curtains, counted to ten, and did it again. = Işığı perdelerinin üstünden geçirdi, ona dek saydı ve yeniden yaptı.
+oku: On the fourth night her lamp went out before he got to six. = Dördüncü gece, o altıya varmadan kadının lambası söndü.
+oku: He gave it one more turn, just in case. = Ne olur ne olmaz, bir kez daha çevirdi.
+soz: lighthouse = deniz feneri
+soz: thick = kalın
+soz: torch = el feneri
+soz: beam = ışın demeti
+soz: sweep = süpürmek; (ışık) üstünden geçmek
+soz: go out = sönmek; dışarı çıkmak
+soz: come round = dönüp gelmek
+soz: just in case = ne olur ne olmaz
+anlat: Sarmal burada korkutmaz, uyutur: Dönen şey, geri geleceğini bildiren şeydir. Oğlan kimseye bir şey söylemez, yalnızca merkezin yerine geçer. Son cümledeki {just in case}, sevginin en alçak sesli İngilizcesidir.
+anlat: Yazma görevi: Yıllardır düzenli gelen bir ses ya da ışık (tren, ezan, saat, komşunun kapısı) bir gün kesilsin. On–on iki İngilizce cümlede biri onun yerine geçsin ve bunu söylemesin. “Kaldırmak”ın en az iki İngilizce karşılığını kullan.
+[dene]
+sec|Ada neden uyuyamıyordu?|Dönen ışığı arıyordu.|Ev gürültülüydü.;Perdeler inceydi.;Oğlandan korkuyordu.|{Nothing came round}
+sec|“Sofrayı kaldırdı.”|{She cleared the table.}|{She raised the table.};{She lifted up the table.};{She cancelled the table.}|toplamak
+sirala|“Biliyorsan elini kaldır.”|{Raise your hand if you know.}|{clear}|el: {raise}
+yaz|“Deniz feneri” sözcüğünü İngilizce yaz.|{lighthouse}||{light} + {house}
+dinle|{The morning train was cancelled.}|Sabah treni kaldırıldı.|Sabah treni gecikti.;Treni sabah kaçırdım.;Sabah treni doluydu.|{cancelled}
+[test]
+esle|“Kaldırmak”ı eşleştir.|kutuyu={lift};elini={raise};sofrayı={clear};treni={cancel}||Dört iş
+sec|Lambanın sönmesi neyi gösterir?|Ada uyudu.|Elektrik kesildi.;Ada kızdı.;Oğlan gitti.|{went out}
+sirala|“Bu kutuyu kaldıramıyorum.”|{I cannot lift this box.}|{raise}|ağır: {lift}
+dinle|{He gave it one more turn, just in case.}|Ne olur ne olmaz, bir kez daha çevirdi.|Bir daha hiç çevirmedi.;Birden arkasını döndü.;Sırası gelince çevirdi.|{just in case}
+sec|Oğlan öyküde kimin yerini alır?|deniz fenerinin|Adaʼnın;gemilerin;ayın|dönen ışık
+yaz|“El feneri” sözcüğünü (İngiltereʼde) yaz.|{torch}||beş harf
+sec|{The fire has gone ___.} (söndü)|{out}|{off it};{over};{up to}|{go out}
+sec|{once every ten seconds} ne demektir?|on saniyede bir|on kez bir saniyede;yalnız on saniye;on saniye önce|{once every}
+
+@@
+sec|{She has given up ___.}|{flying}|{to fly};{fly};{flew}|{give up} + {-ing}
+esle|Sözcüğü anlamıyla eşleştir.|{bucket}=kova;{branch}=dal;{torch}=el feneri;{screw}=vida||Yeni sözler
+sirala|“Artık burada yaşamıyor.”|{He no longer lives here.}|{not}|{no longer}
+dinle|{The water came up to here.}|Su buraya kadar çıktı.|Su buradan geldi.;Burada su yok.;Suyu buraya getir.|{up to here}
+sec|Yeats kulesini kaç sterline aldı?|35|350;3.500;5|Thoor Ballylee

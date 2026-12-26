@@ -1,0 +1,285 @@
+@ 1
+tablo: Who is speaking?|İz;Ses|{Mind the doors.};duyuru|{And she never did, did she?};dedikodu|{Sale ends Friday.};reklam|{I hereby certify that ...};resmî yazı
+tablo: Two scraps, one new thought|Yan yana;Üçüncü anlam|{Lost: one ring. For sale: one ring.};kuşku|{No ball games. Happy birthday, Leo!};çiğnenen kural
+anlat: Kolaj yapmak için kalem gerekmez, bir radyo düğmesi yeter. Leo ile ninesi istasyon değiştiriyor:
+kon: Radio: ... and tomorrow, light winds from the west ... = ... ve yarın, batıdan hafif rüzgârlar ...
+kon: Nan: Leave it there. = Orada bırak.
+kon: Leo: It's only the weather. Listen. = Yalnızca hava durumu. Dinle.
+kon: Radio: ... and that's when she told him the truth ... = ... ve ona gerçeği işte o zaman söyledi ...
+kon: Nan: Go back, go back! = Geri dön, geri dön!
+kon: Radio: ... stir until the sugar has gone ... = ... şeker kaybolana dek karıştırın ...
+kon: Leo: You've missed it, Nan. = Kaçırdın, nine.
+kon: Nan: I haven't. Light winds, the truth, and no sugar. That's my whole marriage. = Kaçırmadım. Hafif rüzgârlar, gerçek ve şeker yok. Benim bütün evliliğim bu.
+anlat: Üç istasyon birbirinden habersizdir. Ninenin cümlesi onları tek bir ömre bağlar. Kolajı parçalar değil, parçaların arasını dolduran okur yapar.
+yanlis: {She told to him the truth.}|{She told him the truth.}|{tell} + kişi
+yanlis: {Stir until the sugar will go.}|{Stir until the sugar has gone.}|{until} + şimdiki ya da bitmiş
+soz: truth = gerçek, doğru
+soz: stir = karıştırmak
+soz: go back = geri dönmek
+soz: leave it there = orada bırak
+soz: marriage = evlilik
+soz: sale = indirim; satış
+soz: for sale = satılık
+orn: Tell me the truth. = Bana gerçeği söyle.
+orn: Stir the soup slowly. = Çorbayı yavaşça karıştır.
+orn: Where has my tea gone? = Çayım nereye gitti?
+[dene]
+sec|Nine üç yayını neye bağlar?|kendi evliliğine|hava durumuna;bir yemeğe;bir haber programına|{my whole marriage}
+sec|{Sale ends Friday.} hangi sestir?|reklam|dedikodu;resmî yazı;ninni|{sale}
+[test]
+sirala|“Bana gerçeği söyle.”|{Tell me the truth.}|{to}|{tell} + kişi
+esle|İzi sesiyle eşleştir.|{Mind the doors.}=duyuru;{did she?}=dedikodu;{Sale ends Friday.}=reklam;{hereby}=resmî yazı||Ses tanıma
+dinle|{Where has my tea gone?}|Çayım nereye gitti?|Çay ister misin?;Çayımı nereden aldın?;Çay ne zaman hazır?|{gone}
+
+@ 2
+tablo: Three strengths of borrowing|Derece;Örnek|alıntı;{Ill met by moonlight}|gönderme;{He flew too near the sun.}|yankı;yalnız ritim ya da hava
+tablo: Old stories in daily English|Söz;Bugün|{an Achilles heel};zayıf nokta|{a Trojan horse};armağan kılığında tehlike|{to cross the Rubicon};dönüşü olmayan adım
+anlat: Gönderme, tanıyana kapı, tanımayana duvardır. Ya da şakadır. Bir iş yerinden iki ileti (bu ders için yazıldı):
+oku: "This project is our Everest," the manager wrote, "and Tuesday is our Rubicon." = “Bu proje bizim Everestʼimiz,” diye yazdı yönetici, “salı da bizim Rubiconʼumuz.”
+oku: Karen looked up Rubicon. It was a small river in Italy. = Karen Rubiconʼa baktı. İtalyaʼda küçük bir ırmaktı.
+oku: Caesar had crossed it with an army, and after that there was no going back. = Caesar onu bir orduyla geçmişti ve ondan sonra geri dönüş yoktu.
+oku: She wrote back: "Will there be a boat?" = Şöyle yanıt yazdı: “Kayık olacak mı?”
+oku: Nobody laughed until Wednesday. = Çarşambaya dek kimse gülmedi.
+anlat: Karen üç dürüst tutumdan ikincisini seçer: arar. Sonra göndermeyi sözcüğü sözcüğüne alıp yöneticinin büyük sözünü küçültür. Çarşamba günü gülenler de demek ki salı akşamı sözlüğe bakmıştır!
+yanlis: {There is no to go back.}|{There is no going back.}|{there is no} + {-ing}
+yanlis: {I looked the word.} (sözlükte)|{I looked up the word.}|aramak: {look up}
+soz: look up = (sözlükte) bakmak, aramak
+soz: there is no going back = geri dönüş yok
+soz: Achilles heel = zayıf nokta
+soz: Trojan horse = Truva atı, gizli tehlike
+soz: Rubicon = dönüşü olmayan sınır
+soz: army = ordu
+soz: cross = geçmek, karşıya geçmek
+orn: Look it up in a dictionary. = Onu sözlükte ara.
+orn: There is no going back now. = Artık geri dönüş yok.
+orn: Maths is my Achilles heel. = Matematik benim zayıf noktam.
+[dene]
+sec|Karenʼin yanıtı neden güldürür?|Göndermeyi gerçek bir ırmak sayar.|Çok uzundur.;Yöneticiyi över.;Yanlış yazılmıştır.|{a boat}
+sec|“Onu sözlükte ara.”|{Look it up.}|{Look at it.};{Look for up it.};{Look after it.}|{look up}
+[test]
+sirala|“Artık geri dönüş yok.”|{There is no going back now.}|{go}|{no} + {-ing}
+esle|Sözü eşleştir.|{Achilles heel}=zayıf nokta;{Trojan horse}=gizli tehlike;{Rubicon}=dönüşsüz sınır;{Everest}=en zor hedef||Eski öyküler
+sec|Hangisi alıntı değil, göndermedir?|{He flew too near the sun.}|{Ill met by moonlight};{to be or not to be};{Nothing will come of nothing}|ad ve sözcük yok, nesne var
+
+@ 3
+tablo: Which piece of what?|Söz;Türkçe|{a shard of glass};cam kırığı|{a crumb of bread};ekmek kırıntısı|{a scrap of paper};kâğıt parçası|{a fragment of a poem};bir şiirden parça
+tablo: From dry to very wet|Söz;Türkçe|{drought};kuraklık|{a drop};damla|{a shower};sağanak|{a downpour};bardaktan boşanırcasına yağmur
+anlat: Yağmursuz elli üçüncü gün. İki komşu, bir çit:
+kon: Mr Shah: Your lawn's dead. = Çiminiz ölmüş.
+kon: Mrs Cole: It's resting. = Dinleniyor.
+kon: Mr Shah: Mine's green. = Benimki yeşil.
+kon: Mrs Cole: I noticed. So did the council. = Fark ettim. Belediye de.
+kon: Mr Shah: It's paint. = O boya.
+kon: Mrs Cole: You painted your lawn? = Çiminizi mi boyadınız?
+kon: Mr Shah: I couldn't bear the brown. = O kahverengiye dayanamadım.
+kon: Mrs Cole: ... Is there any left? = ... Kaldı mı hiç?
+anlat: Kuraklık herkesi biraz şaire, biraz yalancıya çevirir: Biri “dinleniyor” der, öteki boyar. {bear} burada “ayı” değil, “dayanmak”tır; {left} de “sol” değil “kalmış”.
+yanlis: {I can't bear to the noise.}|{I can't bear the noise.}|{bear} + nesne
+yanlis: {Is there some left?} (kaldı mı hiç)|{Is there any left?}|soruda çoğu kez {any}
+soz: lawn = çim, çimenlik
+soz: council = belediye meclisi, kurul
+soz: bear = dayanmak, katlanmak
+soz: left = kalmış, artan; sol
+soz: drop = damla; düşürmek
+soz: downpour = bardaktan boşanırcasına yağmur
+soz: scrap = (kâğıt, kumaş) parça, artık
+orn: I can't bear this heat. = Bu sıcağa dayanamıyorum.
+orn: Not a drop of rain fell. = Bir damla yağmur düşmedi.
+orn: Is there any cake left? = Hiç kek kaldı mı?
+[dene]
+sec|Bay Shahʼın çimi neden yeşil?|boyadığı için|suladığı için;yağmur yağdığı için;yeni ektiği için|{paint}
+sec|{a ___ of bread}|{crumb}|{shard};{fragment of glass};{downpour}|ekmek kırıntısı
+[test]
+sirala|“Bu sıcağa dayanamıyorum.”|{I cannot bear this heat.}|{to}|{bear} + nesne
+esle|Parçayı bütünüyle eşleştir.|{shard}=cam;{crumb}=ekmek;{scrap}=kâğıt;{fragment}=şiir||Kırıklar
+dinle|{Is there any cake left?}|Hiç kek kaldı mı?|Kek solda mı?;Keki kim yedi?;Kek yapalım mı?|{left}
+
+@ 4
+tablo: Three readers, three sources|Okur;Nereden okur?|{Priya};öteki kitaplardan|{Mina};sokaktan|{Owen};kuşkudan
+tablo: How sure are you?|Kalıp;Türkçe|{It must be ...};kesin … olmalı|{It could be ...};… olabilir|{It can't be ...};… olamaz
+anlat: Duvarın öyküsü sürüyor. Bir yıl sonra (bu ders için yazıldı):
+oku: The lighting shop reopened as a café, and the wall was going to be painted white. = Avizeci kafe olarak yeniden açıldı ve duvar beyaza boyanacaktı.
+oku: Mina, who had a summer job there, was handed the brush. = Yazın orada çalışan Minaʼnın eline fırça verildi.
+oku: She painted round the words. = Sözlerin çevresini boyadı.
+oku: An old man came in every Thursday and sat facing the wall. He always ordered two teas. = Yaşlı bir adam her perşembe gelir, duvara dönük otururdu. Hep iki çay söylerdi.
+oku: "Do you know who wrote it?" Mina asked him at last. = “Kimin yazdığını biliyor musunuz?” diye sordu sonunda Mina.
+oku: "Nobody," he said, and pushed the second cup towards her. = “Kimse,” dedi ve ikinci fincanı ona doğru itti.
+anlat: Yazıdaki {Nobody met me} ile adamın {Nobody} yanıtı aynı sözcüktür. Yazan o mudur? {It must be him} diyebilir miyiz, yoksa yalnız {It could be him} mi? İki çay bir ipucudur; ikinci fincanın itilmesi ise bir son.
+yanlis: {He sat facing to the wall.}|{He sat facing the wall.}|{facing} + nesne
+yanlis: {Do you know who did write it?}|{Do you know who wrote it?}|dolaylı soruda düz sıra
+soz: reopen = yeniden açılmak, açmak
+soz: hand = (eline) vermek; el
+soz: brush = fırça
+soz: facing = (yüzü) dönük
+soz: order = ısmarlamak; sıra, düzen
+soz: at last = sonunda
+soz: push = itmek
+soz: towards = … doğru
+orn: Can you hand me the salt? = Bana tuzu uzatır mısın?
+orn: We ordered two teas. = İki çay söyledik.
+orn: At last, the bus! = Sonunda, otobüs!
+[dene]
+sec|Mina duvarı nasıl boyadı?|sözlerin çevresinden|baştan sona beyaza;yalnız sözleri;hiç boyamadı|{round the words}
+sec|İki çay varsa ve kesin değilsek ne deriz?|{It could be him.}|{It is him for sure.};{It can't be anyone.};{It must not him.}|ölçülü
+[test]
+sirala|“Kimin yazdığını biliyor musun?”|{Do you know who wrote it?}|{did}|dolaylı soru
+esle|Kesinlik derecesini eşleştir.|{must}=olmalı;{could}=olabilir;{can't}=olamaz;{is}=öyledir||Ne kadar eminsin?
+sec|{She sat ___ the window.}|{facing}|{facing to};{faced at};{face}|dönük
+
+@ 5
+tablo: Who is holding whom?|Söz;Tutan|{I will not let you slip};anne, eskiden|{Hold tight, please.};sürücü, şimdi|{holding a child up};fotoğraftaki kadın
+tablo: What she never says|Parça;Sezdirdiği|{eleven cardigans};şaşkınlaşan bir anne|{only till she's settled};suçluluk|{Had.};karar verildi
+anlat: Aynı akşam. Kadın konukevine telefon ediyor (konuşma bu ders için yazıldı):
+kon: Daughter: Is she asleep? = Uyudu mu?
+kon: Nurse: She's at the window. She's counting the drops. = Pencerede. Damlaları sayıyor.
+kon: Daughter: Is she upset? = Üzgün mü?
+kon: Nurse: She's singing. Something about a basket. = Şarkı söylüyor. Sepetle ilgili bir şey.
+kon: Daughter: Does she need anything? = Bir şeye gereksinimi var mı?
+kon: Nurse: She says you forgot your cardigan. = Hırkanızı unuttuğunuzu söylüyor.
+kon: Daughter: ... How many has she got on? = ... Üstünde kaç tane var?
+kon: Nurse: One. The other ten are for you, she says. = Bir. Öteki on tanesi sizinmiş, öyle diyor.
+anlat: On bir hırka otobüste şaşkınlık kanıtıydı; burada anneliğe dönüşür: Üşüyecek olan kızdır. Yağmur yağmıştır da: {She's counting the drops.} Kolajın açık bıraktığı iki soruya telefon yan kapıdan yanıt verir.
+yanlis: {Is she sleep?}|{Is she asleep?}|uykuda: {asleep}
+yanlis: {She say you forgot it.}|{She says you forgot it.}|üçüncü tekil {-s}
+soz: asleep = uykuda
+soz: upset = üzgün, sarsılmış
+soz: have got on = (üstünde) giymiş olmak
+soz: nurse = hemşire
+soz: forget = unutmak
+soz: count = saymak
+soz: window = pencere
+orn: The baby is asleep. = Bebek uyuyor.
+orn: Don't be upset. = Üzülme.
+orn: He had a red hat on. = Başında kırmızı bir şapka vardı.
+[dene]
+sec|On hırka kimin içindi?|kızının|hemşirenin;öteki yaşlıların;kendisinin|{for you}
+sec|“Bebek uyuyor.”|{The baby is asleep.}|{The baby is sleep.};{The baby is slept.};{The baby sleeping.}|{asleep}
+[test]
+sirala|“Şarkı söylüyor, damlaları sayıyor.”|{She is singing and counting the drops.}|{counts}|şimdiki zaman
+esle|Parçayı eşleştir.|{cardigan}=hırka;{drop}=damla;{basket}=sepet;{nurse}=hemşire||Dokuz numara
+sec|Yağmurun yağdığını hangi söz bildirir?|{She's counting the drops.}|{She's at the window.};{Is she upset?};{The other ten are for you.}|{drops}
+
+@ 6
+tablo: The making of a poem|Zaman;Olay|1921 sonbaharı;deniz kıyısında yazılan taslak|1922;şiir yayımlanır|2009;kıyıdaki barınak korumaya alınır|2025;onarılıp yeniden açılır
+tablo: At the seaside|Söz;Türkçe|{promenade};kordon|{shelter};barınak|{sands};kumsal|{tide};gelgit
+kultur: Büyük şiirin bir bölümü, otobüs durağına benzeyen bir yerde yazıldı! 1921 sonbaharında bitkin düşen Eliot dinlenmeye gönderildi ve İngiltereʼnin güneydoğusundaki Margateʼte üç hafta kadar kaldı. Günlerini kordondaki üstü kapalı, sıralı bir barınakta denize bakarak geçiriyordu. Kasım başında bir dostuna yazdığı mektupta şiirin üçüncü bölümünün taslağını çıkardığını söyledi; bunu kıyıda bir barınakta otururken yapmıştı. Şiirde de o kumsalın adı geçer. Büyük olasılıkla burası olan Nayland Rock barınağı 2009ʼda korunan yapılar listesine alındı, uzun bir onarımdan sonra 2025ʼin ocağında yeniden açıldı. Bugün orada herkes bedava oturabilir.
+anlat: Başka bir yıl, benzer bir barınak, iki düşsel kişi (bu ders için yazıldı):
+kon: Woman: Is this seat taken? = Burası dolu mu?
+kon: Man: No. Nor is the rest of the beach. = Hayır. Kumsalın geri kalanı da öyle.
+kon: Woman: Are you on holiday? = Tatilde misiniz?
+kon: Man: I'm resting. It's very tiring. = Dinleniyorum. Çok yorucu.
+kon: Woman: And what are you writing? = Peki ne yazıyorsunuz?
+kon: Man: I don't know yet. It keeps changing its voice. = Henüz bilmiyorum. Durmadan ses değiştiriyor.
+kon: Woman: Put the sea in. It never stops talking. = Denizi koyun. O hiç susmaz.
+anlat: Kadının öğüdü kolajın özüdür: Sürekli konuşan bir fon bul, öteki sesleri onun üstüne bırak. Dokuz numaralı otobüste bu fon motordu ve ninniydi; burada denizdir.
+yanlis: {It keeps to change.}|{It keeps changing.}|{keep} + {-ing}
+yanlis: {I am very tiring today.} (yorgunum)|{I am very tired today.}|yorulan: {tired}
+soz: Is this seat taken? = Burası dolu mu?
+soz: tiring = yorucu
+soz: rest = dinlenmek; geri kalan
+soz: on holiday = tatilde
+soz: tide = gelgit
+soz: promenade = kordon, gezinti yolu
+soz: keep doing = durmadan yapmak
+orn: It was a tiring day. = Yorucu bir gündü.
+orn: My phone keeps ringing. = Telefonum durmadan çalıyor.
+orn: Where is the rest of the cake? = Kekin geri kalanı nerede?
+[dene]
+sec|Eliot şiirin bir bölümünün taslağını nerede çıkardı?|kıyıdaki bir barınakta|otobüste;bir kulede;Parisʼte|Margate
+sec|{This work is very ___.} (yorucu)|{tiring}|{tired};{tire};{tires}|yoran: {-ing}
+[test]
+sirala|“Telefonum durmadan çalıyor.”|{My phone keeps ringing.}|{ring}|{keep} + {-ing}
+esle|Kıyının sözlerini eşleştir.|{promenade}=kordon;{shelter}=barınak;{sands}=kumsal;{tide}=gelgit||Deniz kıyısı
+sec|{Is this seat taken?} sorusuna “boş” demek için|{No, it's free.}|{Yes, it's free.};{No, it's taken.};{Yes, please take.}|{taken} = dolu
+
+@ 7|Dinleme|Lost property
+anlat: Bir otobüs şirketinin kayıp eşya bürosu. Pazartesi günü telefon makinesinde beş ileti var. Kaç kişi konuşuyor, ne oldu? (Bu ders için yazıldı.)
+oku: Message one. Hello. I left my gloves on the number nine. Grey ones. My wife knitted them. = Birinci ileti. Merhaba. Eldivenlerimi dokuz numarada unuttum. Gri. Karım örmüştü.
+oku: Message two. It's me again. Thank you, the left one has been handed in. But it does take two. = İkinci ileti. Yine ben. Teşekkür ederim, sol teki teslim edilmiş. Ama iki tane gerek.
+oku: Message three. Hello, I've found a glove. Right hand. It's beautifully made. = Üçüncü ileti. Merhaba, bir eldiven buldum. Sağ el. Çok güzel örülmüş.
+oku: Message four. This is the lost property office. We are closed on Mondays. Please speak after the tone. = Dördüncü ileti. Burası kayıp eşya bürosu. Pazartesileri kapalıyız. Lütfen sinyal sesinden sonra konuşun.
+oku: Message five. Never mind about the glove. A young lady on the bus was wearing the other one. It suited her. I've given her the left. = Beşinci ileti. Eldiveni boş verin. Otobüste genç bir hanım ötekini takıyordu. Yakışmış. Solu da ona verdim.
+soz: lost property = kayıp eşya
+soz: hand in = teslim etmek
+soz: it takes two = iki tane (iki kişi) gerek
+soz: never mind = boş ver, önemli değil
+soz: suit = yakışmak, uymak
+soz: tone = sinyal sesi; ton
+soz: beautifully = çok güzel, güzelce
+soz: wear = giymek, takmak
+tablo: Voices without names|İz;Kim?|{My wife knitted them.};yaşlı adam|{It's beautifully made.};genç kadın|{Please speak after the tone.};büro
+tablo: Hand and its little words|Fiil;Türkçe|{hand in};teslim etmek|{hand out};dağıtmak|{hand over};devretmek
+anlat: Hiçbir ses ötekini duymaz, ama öykü tamamdır. {It does take two} bir yakınmadır: Bir eldiven işe yaramaz, bir insan da belki. Karısından geniş zamanla değil geçmişle söz eder: {knitted}. Sonunda çift bozulmaz, yalnızca el değiştirir.
+yanlis: {The hat suits to you.}|{The hat suits you.}|{suit} + kişi
+yanlis: {We are closed in Mondays.}|{We are closed on Mondays.}|gün: {on}
+orn: That colour suits you. = O renk sana yakışıyor.
+orn: I handed in my homework. = Ödevimi teslim ettim.
+orn: Never mind, it's only a cup. = Boş ver, yalnızca bir fincan.
+anlat: Dinleme görevi: İkinci dinleyişte her iletideki eldiven sözlerini say ({gloves, one, glove, the other one, the left}). Sonra altıncı iletiyi sen bırak: genç kadın bir hafta sonra arıyor. Üç İngilizce cümle; “teşekkür” sözcüğünü kullanma.
+[dene]
+sec|Adam sonunda sol eldiveni ne yaptı?|genç kadına verdi|geri aldı;büroya bıraktı;sakladı|{I've given her the left}
+sec|Üçüncü iletiyi kim bırakır?|eldiveni bulan kadın|adamın karısı;büro görevlisi;sürücü|{I've found a glove}
+yaz|“Yakışmak” fiilini İngilizce yaz.|{suit}||dört harf
+sirala|“O renk sana yakışıyor.”|{That colour suits you.}|{to}|{suit} + kişi
+dinle|{Never mind, it's only a cup.}|Boş ver, yalnızca bir fincan.|Dikkat et, fincan düşecek.;Bir fincan daha ister misin?;O fincan benim.|{never mind}
+[test]
+esle|İletiyi içeriğiyle eşleştir.|birinci=kayıp çift;ikinci=bulunan sol;üçüncü=bulunan sağ;beşinci=verilen sol||Beş ileti
+sec|{I ___ my homework yesterday.} (teslim ettim)|{handed in}|{handed out};{handed over to};{hand}|{hand in}
+sirala|“Pazartesileri kapalıyız.”|{We are closed on Mondays.}|{in}|gün: {on}
+yaz|“Eldiven” sözcüğünü İngilizce yaz.|{glove}||{gl-ove}
+dinle|{The left one has been handed in.}|Sol teki teslim edilmiş.|Solu elinde tutuyor.;Sol eli ağrıyor.;Soldakini aldılar.|{handed in}
+sec|Eldivenlerin değerini hangi söz verir?|{My wife knitted them.}|{Grey ones.};{Right hand.};{number nine}|biricik
+sec|{it takes two} burada hangi iki anlama gelebilir?|iki eldiven ve iki insan|iki otobüs ve iki gün;iki ileti ve iki büro;iki renk ve iki yol|çift
+sec|Kolajda dördüncü iletinin işi nedir?|öyküyü bilmeden kesen resmî ses olmak|öyküyü özetlemek;suçluyu bulmak;ninni söylemek|{after the tone}
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özetteki yedi sözü yedi ayrı sesle oku: sürücü, nine, reklam, hemşire …
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Bana gerçeği söyle;{Tell me the truth}|Sözlükte ara;{Look it up}|Hiç kaldı mı?;{Is there any left?}|Sonunda!;{At last!}|Burası dolu mu?;{Is this seat taken?}|Durmadan çalıyor;{It keeps ringing}|Sana yakışıyor;{It suits you}
+anlat: Çeviri tuzağı: “İnmek” İngilizcede neyin içinden ya da üstünden indiğine bakar. Otobüs, tren, bisiklet gibi üstüne bindiğin şeyden {get off}. Araba, taksi gibi içine oturduğundan {get out of}. Merdivenden {go down}. Uçak ise yere {land}.
+yanlis: “Taksiden indi.” = {She got off the taxi.}|“Taksiden indi.” = {She got out of the taxi.}|içinden: {out of}
+orn: I'm getting off at the next stop. = Sonraki durakta iniyorum.
+orn: She got out of the car and waved. = Arabadan indi ve el salladı.
+orn: Our plane landed at noon. = Uçağımız öğlen indi.
+soz: get off = (otobüsten, trenden) inmek
+soz: get out of = (arabadan) inmek, içinden çıkmak
+soz: go down = (merdivenden) inmek
+soz: land = (uçak) inmek; kara, toprak
+oku: The Noticeboard = Duyuru panosu
+oku: For sale: piano, hardly played. = Satılık: piyano, neredeyse hiç çalınmamış.
+oku: Wanted: piano teacher for a beginner, aged seventy-one. = Aranıyor: piyano öğretmeni, yetmiş bir yaşında, yeni başlayan biri için.
+oku: For sale: piano. Now played a little, every evening, the same four bars. = Satılık: piyano. Artık biraz çalınıyor, her akşam, aynı dört ölçü.
+oku: To whoever lives below: I am sorry about the four bars. My husband used to play the rest. = Aşağıda kim oturuyorsa: Dört ölçü için özür dilerim. Gerisini kocam çalardı.
+oku: To the lady upstairs: bar five begins on G. = Üst kattaki hanımefendiye: Beşinci ölçü sol notasıyla başlıyor.
+oku: Not for sale: piano. = Satılık değil: piyano.
+soz: noticeboard = duyuru panosu
+soz: beginner = yeni başlayan
+soz: bar = (müzikte) ölçü; çubuk
+soz: wanted = aranıyor
+soz: whoever = her kim, kim olursa
+soz: used to = eskiden …-ardı
+soz: aged = … yaşında
+soz: below = aşağıda
+anlat: Altı duyuru, hiç anlatıcı yok. Satılığa çıkan şeyin piyano değil, yarım kalmış bir akşam olduğunu dördüncü kâğıtta anlarız. Aşağıdaki komşu her gün dinlemiş ve ezbere biliyordur. Avutma sözü yazmaz; bir nota yazar.
+anlat: Yazma görevi: Bir apartman panosunda altı kısa İngilizce kâğıt: en az üç ayrı kişi. Hiçbiri olanı doğrudan söylemesin; bir eşya iki kez geçsin ve ikinci kez anlamı değişsin. “İnmek”in iki İngilizce karşılığını birer kâğıtta kullan.
+[dene]
+sec|Dört ölçüden sonrasını eskiden kim çalardı?|kadının kocası|aşağıdaki komşu;piyano öğretmeni;kadının kendisi|{My husband used to}
+sec|“Sonraki durakta iniyorum.”|{I'm getting off at the next stop.}|{I'm getting out of at the next stop.};{I'm landing the next stop.};{I'm going down the next stop.}|otobüs: {get off}
+sirala|“Uçağımız öğlen indi.”|{Our plane landed at noon.}|{off}|uçak: {land}
+yaz|“Yeni başlayan” sözcüğünü İngilizce yaz.|{beginner}||{begin} → {beginn-er}
+dinle|{My husband used to play the rest.}|Gerisini kocam çalardı.|Kocam şimdi dinleniyor.;Kocam piyano sattı.;Kocam hiç çalmazdı.|{used to}
+[test]
+esle|“İnmek”i eşleştir.|otobüsten={get off};taksiden={get out of};merdivenden={go down};uçak={land}||Dört iniş
+sec|Komşunun avutması nedir?|beşinci ölçünün notası|bir demet çiçek;bir mektup;yeni bir piyano|{bar five begins on G}
+sirala|“Arabadan indi ve el salladı.”|{She got out of the car and waved.}|{off}|araba: {get out of}
+dinle|{For sale: piano, hardly played.}|Satılık: piyano, neredeyse hiç çalınmamış.|Aranıyor: piyano öğretmeni.;Satılık: piyano, çok çalınmış.;Piyano satıldı.|{hardly}
+sec|Son duyuru neden gereksiz ama gereklidir?|Komşuya verilen yanıttır.|Fiyatı bildirir.;Adresi verir.;Yanlışı düzeltir.|{Not for sale}
+yaz|“Aranıyor” sözcüğünü İngilizce yaz.|{wanted}||{want-ed}
+sec|{I ___ live here when I was small.}|{used to}|{use to be};{am used};{using to}|eskiden
+sec|Bu öykünün kolaj sayılmasının nedeni nedir?|Sesler bağlanmadan yan yana gelir.|Uyaklıdır.;Tek kişi anlatır.;Olaylar gerçektir.|panodaki kâğıtlar
+
+@@
+sec|{My phone keeps ___.}|{ringing}|{to ring};{ring};{rang}|{keep} + {-ing}
+esle|Sözcüğü anlamıyla eşleştir.|{truth}=gerçek;{lawn}=çim;{glove}=eldiven;{brush}=fırça||Yeni sözler
+sirala|“Bana tuzu uzatır mısın?”|{Can you hand me the salt?}|{to}|{hand} + kişi
+dinle|{I can't bear this heat.}|Bu sıcağa dayanamıyorum.|Bu sıcağı severim.;Burada ayı yok.;Hava bugün serin.|{bear}
+sec|Eliotʼın “Çorak Ülke”nin bir bölümünü yazdığı kıyı kenti hangisidir?|Margate|Dover;Galway;Birmingham|1921 sonbaharı

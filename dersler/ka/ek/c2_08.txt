@@ -1,0 +1,284 @@
+@ 1
+tablo: Bir cümlede üç zaman|Kat;Örnek|çoktan olmuş;{დაევიწყებინა}|o sırada;{იდგა}|henüz beklenen;{გამოჩნდებოდა}
+tablo: Zamanı bağlayan sözler|Söz;Türkçe|{სანამ};…-ene dek|{მას შემდეგ, რაც};…-dikten sonra|{რაც};…-dığından beri|{როგორც კი};…-er …-mez
+anlat: Söylence cümlesini bir köy durağında da duyarsın. Yolcu “şimdi”yi soruyor, yaşlı adam bütün zamanlarla yanıtlıyor:
+kon: მგზავრი: ავტობუსი უკვე წავიდა? = Otobüs gitti mi?
+kon: მოხუცი: სანამ შენ იკითხავდი, წავიდა. = Sen sorana dek gitti.
+kon: მგზავრი: შემდეგი როდის არის? = Sonraki ne zaman?
+kon: მოხუცი: მას შემდეგ, რაც გზა შეკეთდება. = Yol onarıldıktan sonra.
+kon: მგზავრი: და როდის შეკეთდება? = Peki ne zaman onarılacak?
+kon: მოხუცი: რაც აქ ვზივარ, არავის უთქვამს. = Burada oturduğumdan beri kimse söylemedi.
+kon: მგზავრი: რამდენი ხანია, აქ ზიხართ? = Ne zamandır burada oturuyorsunuz?
+kon: მოხუცი: როგორც კი ხედი დავინახე, მაშინვე დავჯექი. = Manzarayı görür görmez oturdum.
+anlat: Yaşlı adam otobüsü beklemiyor; o zamanın içinde oturuyor. Dört yanıtta dört ayrı bağlaç kullanır. Yolcu sayı ister, o öykü verir.
+yanlis: {როგორც კი მივალ, დაგირეკე.}|{როგორც კი მივალ, დაგირეკავ.}|gelecek + gelecek
+yanlis: {მას შემდეგ, რა წავიდა}|{მას შემდეგ, რაც წავიდა}|bağlaç: {რაც}
+soz: შემდეგი = sonraki
+soz: როგორც კი = …-er …-mez
+soz: შეკეთდება = onarılacak
+soz: რამდენი ხანია = ne zamandır
+soz: ხედი = manzara
+soz: მაშინვე = hemen, o anda
+soz: უთქვამს = söylemiş
+orn: როგორც კი მივალ, დაგირეკავ. = Varır varmaz seni ararım.
+orn: რამდენი ხანია, აქ მუშაობ? = Ne zamandır burada çalışıyorsun?
+orn: ფანჯრიდან ზღვის ხედია. = Pencereden deniz manzarası var.
+[dene]
+sec|Yaşlı adam durağa neden oturmuş?|manzara için|otobüs için;yağmurdan kaçmak için;birini beklediği için|{ხედი}
+sec|“Varır varmaz” hangisidir?|{როგორც კი მივალ}|{სანამ მივალ};{მას შემდეგ, რაც მივედი};{თუ მივალ}|{როგორც კი}
+[test]
+sirala|“Ne zamandır burada çalışıyorsun?”|{რამდენი ხანია, აქ მუშაობ?}|{მუშაობდი}|sürüyor: şimdiki
+esle|Bağlacı eşleştir.|{სანამ}=…-ene dek;{რაც}=…-dığından beri;{როგორც კი}=…-er …-mez;{მას შემდეგ, რაც}=…-dikten sonra||Zaman bağları
+dinle|{ფანჯრიდან ზღვის ხედია.}|Pencereden deniz manzarası var.|Pencere denize düştü.;Denizde pencere yok.;Pencereyi denize aç.|{ხედი}
+
+@ 2
+tablo: Aynı yolculuk, üç fiil|Konuşan;Fiili|{გმირი};{მოვიპოვე}|{მწყემსი};{წაიღეს}|{გემი};{გადავიტანე}
+tablo: Eski masal, yeni ağız|Nesne;Onu tanıyan|cam ayakkabı;ayakkabıcı|tahta at;marangoz|sihirli lamba;onu her gün silen çırak
+anlat: İnsan olmayan bir anlatıcı neyi görür? Liman konuşuyor (bu ders için yazıldı):
+oku: მე ნავსადგური ვარ. გემებს მე არ ვირჩევ. = Ben limanım. Gemileri ben seçmem.
+oku: ერთ დღეს დიდი გემი შემოვიდა. ხალხი გმირებს უყურებდა, მე კი თოკს ვგრძნობდი. = Bir gün büyük bir gemi girdi. Halk kahramanlara bakıyordu, bense halatı duyumsuyordum.
+oku: თოკი კანკალებდა. ესე იგი, ვიღაცას ეშინოდა. = Halat titriyordu. Demek ki biri korkuyordu.
+oku: ღამით ერთი ბიჭი ნაპირზე ჩამოვიდა და წყალს სახლის ამბავი ჰკითხა. = Gece bir oğlan kıyıya indi ve suya evinden haber sordu.
+oku: სიმღერებში ის არ არის. მე კი დღემდე მახსოვს. = Şarkılarda o yok. Bense bugüne dek anımsıyorum.
+anlat: Liman yüzleri değil, halatın gerginliğini bilir. Anlatıcı değişince “önemli” olan da değişir: Halk kahramanlara, liman korkan çocuğa bakar. Yeni söz katmanın yolu budur.
+yanlis: {მე გემები არ ვირჩევ.}|{მე გემებს არ ვირჩევ.}|şimdiki: nesne {-ს}
+yanlis: {ბიჭმა წყალი ჰკითხა.} (suya sordu)|{ბიჭმა წყალს ჰკითხა.}|sorulan {-ს}
+soz: ვირჩევ = seçiyorum
+soz: თოკი = halat, ip
+soz: კანკალებდა = titriyordu
+soz: ვიღაც = biri
+soz: ამბავი = haber; olay, öykü
+soz: დღემდე = bugüne dek
+soz: ვგრძნობდი = duyumsuyordum
+orn: რა ამბავია, რატომ ყვირით? = Ne oluyor, neden bağırıyorsunuz?
+orn: ფერი შენ აირჩიე. = Rengi sen seç.
+orn: სიცივისგან ვკანკალებ. = Soğuktan titriyorum.
+[dene]
+sec|Liman korkuyu nereden anladı?|halatın titremesinden|çocuğun ağlamasından;şarkılardan;yelkenin renginden|{თოკი}
+sec|{ამბავი} hangi iki anlama gelir?|haber ve öykü|liman ve gemi;ip ve yelken;soru ve yanıt|bağlam seçer
+[test]
+sirala|“Rengi sen seç.”|{ფერი შენ აირჩიე.}|{ფერს}|buyrukta nesne yalın
+esle|Konuşanı fiiliyle eşleştir.|{გმირი}={მოვიპოვე};{მწყემსი}={წაიღეს};{გემი}={გადავიტანე};{ნავსადგური}={მახსოვს}||Kim ne der?
+sec|{სიცივისგან ___.} (titriyorum)|{ვკანკალებ}|{კანკალებს};{კანკალი};{კანკალებდა}|ben: {ვ-}
+
+@ 3
+tablo: Geminin parçaları|Parça;İşi|{იალქანი};rüzgârı tutar|{ნიჩაბი};suyu iter|{საჭე};yön verir|{ღუზა};durdurur
+tablo: Yabancıdan dosta|Söz;Nerede?|{უცხო};kapıda|{სტუმარი};sofrada|{მეგობარი};ikinci gelişinde
+anlat: Kıyıda eski bir kayık, bir kayıkçı ve çok soru soran bir çocuk:
+kon: ბავშვი: ბიძია, ეს ნავი ზღვაში გადის? = Amca, bu kayık denize açılıyor mu?
+kon: მენავე: გადის, მაგრამ ყოველთვის ბრუნდება. = Açılıyor, ama hep geri dönüyor.
+kon: ბავშვი: და იალქანი სად არის? = Peki yelkeni nerede?
+kon: მენავე: ბებიამ ფარდად ჩამოკიდა. = Ninem perde diye astı.
+kon: ბავშვი: და ნიჩბები? = Ya kürekler?
+kon: მენავე: ერთი მე ვარ, მეორე ჩემი ძმა. = Biri benim, öteki kardeşim.
+kon: ბავშვი: მაშინ მე რა ვიქნები? = O zaman ben ne olacağım?
+kon: მენავე: ღუზა. დაჯექი და ნუ ინძრევი. = Çapa. Otur ve kımıldama.
+anlat: Kayıkçı gemi sözlüğünü insanlara dağıtır: yelken perde olur, kürek kardeş, çapa çocuk. Söylencelerin “elli kürekli gemi”si de aslında elli kişidir.
+yanlis: {ნავი ზღვას გადის.}|{ნავი ზღვაში გადის.}|nereye: {-ში}
+yanlis: {ორი ნიჩბები}|{ორი ნიჩაბი}|sayıdan sonra tekil
+soz: ნავი = kayık
+soz: მენავე = kayıkçı
+soz: ღუზა = çapa
+soz: ინძრევი = kımıldıyorsun
+soz: ბრუნდება = geri dönüyor
+soz: ბიძია = amca (seslenme)
+soz: ძმა = erkek kardeş
+orn: ნუ ინძრევი, სურათს გიღებ. = Kımıldama, fotoğrafını çekiyorum.
+orn: მამა საღამოს ბრუნდება. = Babam akşam dönüyor.
+orn: ნავი ნაპირთან დგას. = Kayık kıyıda duruyor.
+[dene]
+sec|Yelken şimdi ne iş görüyor?|perde|halı;bayrak;sofra örtüsü|{ფარდად}
+sec|Gemiyi durduran parça hangisidir?|{ღუზა}|{იალქანი};{ნიჩაბი};{საჭე}|çapa
+[test]
+sirala|“Kayık kıyıda duruyor.”|{ნავი ნაპირთან დგას.}|{ნავს}|duran yalın
+esle|Parçayı işiyle eşleştir.|{იალქანი}=rüzgârı tutar;{ნიჩაბი}=suyu iter;{საჭე}=yön verir;{ღუზა}=durdurur||Gemi
+sec|{ნუ ___!} (kımıldama)|{ინძრევი}|{ინძრევა};{გაინძერი};{ძრავა}|yasak: {ნუ}
+
+@ 4
+tablo: Soru büyüyor|Soru;Konusu|{საწმისი ვისია?};mal|{პირობა ვინ შეასრულა?};söz|{მედეას ვინმემ ჰკითხა?};insan
+tablo: Kaynağı göstermek|Söz;Türkçe|{ამბობენ};derler|{ბერძნები ყვებოდნენ};Yunanlar anlatırdı|{მე მგონია};bence, sanıyorum
+anlat: Kulüpten sonra Lela küçük bir oyun oynadı: Söylencenin hiç sormadığı kişiye söz verdi (bu ders için yazıldı):
+oku: ლელამ ბარათი დაწერა, თითქოს მედეა მამას სწერდა. = Lela, Medea babasına yazıyormuş gibi bir kart yazdı.
+oku: „მამა, გემი პატარაა და ყველა ხვრინავს. გმირებიც.“ = “Baba, gemi küçük ve herkes horluyor. Kahramanlar da.”
+oku: „ნუ ეძებთ, ვინ მომიტაცა. კიბეზე მე თვითონ ჩავედი.“ = “Beni kimin kaçırdığını aramayın. Merdivenden kendim indim.”
+oku: „საწმისი მათ უნდოდათ. მე ჰორიზონტი მინდოდა.“ = “Postu onlar istiyordu. Ben ufku istiyordum.”
+oku: „ბაღში ჩემი მცენარეები მორწყეთ.“ = “Bahçedeki bitkilerimi sulayın.”
+oku: გიორგიმ ბარათი წაიკითხა და ბოლოში მიუწერა: „პასუხი არ შემონახულა.“ = Giorgi kartı okudu ve sonuna ekledi: “Yanıt günümüze ulaşmamıştır.”
+anlat: Kart, tartışmadaki {„იქნებ უბრალოდ წასვლა უნდოდა“} sözünü bir sese dönüştürür. Bitkiler rastgele değildir: Eski anlatılarda Medea otları tanıyan bir hekimdir. Giorgiʼnin eki ise tarihçi şakasıdır: En önemli belge hep eksiktir.
+yanlis: {მე ჰორიზონტი უნდოდა.}|{მე ჰორიზონტი მინდოდა.}|isteyen ben: {მ-}
+yanlis: {გიორგიმ ბარათს წაიკითხა.}|{გიორგიმ ბარათი წაიკითხა.}|geçmişte nesne yalın
+soz: ბარათი = kart, kısa mektup
+soz: ხვრინავს = horluyor
+soz: მომიტაცა = beni kaçırdı
+soz: მცენარე = bitki|foto/1fab4
+soz: მგონია = sanıyorum, bence
+soz: შემონახულა = korunmuş, günümüze ulaşmış
+soz: კიბე = merdiven
+orn: ბაბუა ხმამაღლა ხვრინავს. = Dedem yüksek sesle horluyor.
+orn: მგონია, ხვალ გაწვიმდება. = Sanırım yarın yağmur yağacak.
+orn: ეს მცენარე ბევრ მზეს ითხოვს. = Bu bitki çok güneş ister.
+[dene]
+sec|Lelaʼnın Medeaʼsı neyi istiyor?|ufku|altını;tahtı;bir gemiyi|{ჰორიზონტი}
+sec|“Sanırım” hangisidir?|{მგონია}|{ამბობენ};{ვიცი};{მახსოვს}|kendi görüşün
+[test]
+sirala|“Dedem yüksek sesle horluyor.”|{ბაბუა ხმამაღლა ხვრინავს.}|{ბაბუამ}|şimdiki: özne yalın
+esle|Soruyu konusuyla eşleştir.|{საწმისი ვისია?}=mal;{პირობა ვინ შეასრულა?}=söz;{მედეას ჰკითხეს?}=insan;{ვინ მოგვიყვა?}=kaynak||Büyüyen soru
+sec|{მე წასვლა ___.}|{მინდოდა}|{უნდოდა};{გინდოდა};{უნდოდათ}|ben: {მ-}
+
+@ 5
+tablo: Bir koçun dört adı|Kim?;Ne der?|{მწყემსი};{თეთრა}|{მეფე};{ნიშანი}|{გმირი};{საწმისი}|{გიდი};{ექსპონატი}
+tablo: İki zaman|Zaman;Ada ne oldu?|eski çayır;kimse sormadı|bugünkü müze;bir çocuk sordu
+anlat: Ertesi gün müzede. Camekânda yeni bir kâğıt var (konuşma bu ders için yazıldı):
+kon: დირექტორი: ვიტრინაზე ვიღაცამ ქაღალდი მიაკრა. = Camekâna biri kâğıt yapıştırmış.
+kon: გიდი: ვიცი. მე მივაკარი. = Biliyorum. Ben yapıştırdım.
+kon: დირექტორი: „თეთრა“. ეს მეცნიერული სახელია? = “Tetra.” Bu bilimsel ad mı?
+kon: გიდი: არა. საკუთარი. = Hayır. Öz adı.
+kon: დირექტორი: საბუთი გვაქვს? = Kanıtımız var mı?
+kon: გიდი: ერთი მოწმე. შვიდი წლისაა. = Bir tanık. Yedi yaşında.
+kon: დირექტორი: ... პატარა ასოებით დაწერეთ. და „იქნებ“ დაუმატეთ. = ... Küçük harflerle yazın. Bir de “belki” ekleyin.
+anlat: Müdür kâğıdı indirmez; iki koşul koyar: küçük harf ve “belki”. {იქნებ} bilimin söylenceye açtığı kapıdır: Doğru olduğunu ileri sürmez, ama yer verir. {საკუთარი} hem “kendi, öz” hem dilbilgisinde “özel ad”ın özelidir.
+yanlis: {ვიღაც ქაღალდი მიაკრა.}|{ვიღაცამ ქაღალდი მიაკრა.}|yapıştıran {-მ}
+yanlis: {ის შვიდი წელია.} (yedi yaşında)|{ის შვიდი წლისაა.}|yaş: {წლის}
+soz: დირექტორი = müdür
+soz: მიაკრა = yapıştırdı
+soz: მეცნიერული = bilimsel
+soz: საკუთარი = kendi, öz
+soz: იქნებ = belki
+soz: დაუმატეთ = ekleyin
+soz: წლისაა = … yaşında
+orn: რამდენი წლის ხარ? = Kaç yaşındasın?
+orn: იქნებ ხვალ მოვიდეს. = Belki yarın gelir.
+orn: ჩემს დას საკუთარი ოთახი აქვს. = Kız kardeşimin kendi odası var.
+[dene]
+sec|Müdür kâğıda hangi sözcüğün eklenmesini ister?|{იქნებ}|{უთუოდ};{არა};{საბუთი}|belki
+sec|{იქნებ ხვალ ___.} (gelsin)|{მოვიდეს}|{მოვიდა};{მოდის};{მოსვლა}|belki + istek kipi
+[test]
+sirala|“Kız kardeşim on yaşında.”|{ჩემი და ათი წლისაა.}|{წელია}|yaş: {წლის}
+esle|Kişiyi koça verdiği adla eşleştir.|{მწყემსი}={თეთრა};{მეფე}={ნიშანი};{გმირი}={საწმისი};{გიდი}={ექსპონატი}||Dört ad
+dinle|{რამდენი წლის ხარ?}|Kaç yaşındasın?|Kaç yıldır buradasın?;Hangi yıl doğdun?;Yaşın önemli değil.|{წლის}
+
+@ 6
+tablo: Yeni Argoʼnun yolu|Geçilen yer;Varılan deniz|kuzey Yunanistan;Ege|Çanakkale Boğazı;Marmara|İstanbul Boğazı;Karadeniz|Poti limanı;Kolhis kıyısı
+tablo: Söylence, deneme, iz|Söz;Ne yapar?|{მითი};anlatır|{ცდა};sınar|{კვალი};gösterir
+kultur: Bir söylenceyi yeniden anlatmanın bir yolu da onu kürek çekerek sınamaktır. 1984ʼte gezgin yazar Tim Severin, Yunan bir ustaya Tunç Çağı gemileri örnek alınarak on altı buçuk metrelik bir “Argo” yaptırdı. Gönüllü kürekçilerle Egeʼden Çanakkaleʼye, Marmaraʼdan İstanbul Boğazıʼna, oradan Karadenizʼin bütün güney kıyısı boyunca doğuya gitti: yaklaşık 2.400 kilometre. 20 Temmuzʼda Poti limanında binlerce kişi onları karşıladı; Gürcü kürekçiler de yolun son bölümünde aralarına katılmıştı. Ekip sonra Vani kazılarını gezdi. Bu yolculuk söylencenin yaşandığını kanıtlamaz, ama böyle bir geminin o yolu aşabileceğini gösterir.
+anlat: Kıyıya yakın bir sabah: kürekçiler ve yaşlı bir balıkçı (konuşma ve kişiler düşseldir, bu ders için yazıldı):
+kon: მეთევზე: საით მიდიხართ? = Ne yana gidiyorsunuz?
+kon: ნიჩბოსანი: ოქროს საწმისთან. = Altın Postʼa.
+kon: მეთევზე: დააგვიანეთ. სამი ათასი წლით. = Geç kaldınız. Üç bin yıl.
+kon: ნიჩბოსანი: ქარი საპირისპირო იყო. = Rüzgâr karşıdandı.
+kon: მეთევზე: ძრავა არ გაქვთ? = Motorunuz yok mu?
+kon: ნიჩბოსანი: გვაქვს. ოცი. ყველა დაღლილია და ყველა მღერის. = Var. Yirmi tane. Hepsi yorgun, hepsi şarkı söylüyor.
+kon: მეთევზე: მაშინ თევზი წაიღეთ. უკანა გზაზე საწმისი მაჩვენეთ. = O zaman balık alın. Dönüşte postu bana gösterin.
+anlat: Balıkçı üç bin yılı bir randevu gecikmesi gibi söyler. {საპირისპირო ქარი} (karşı rüzgâr) 5. dersteki öyküde de vardı: Orada kürekçiler onu tehdit sanmıştı, burada kürekçi onu özür yapar.
+yanlis: {სამი წელი დააგვიანეთ.} (üç yıl geç)|{სამი წლით დააგვიანეთ.}|ne kadar: {-ით}
+yanlis: {ყველას მღერის.}|{ყველა მღერის.}|söyleyen yalın
+soz: მეთევზე = balıkçı
+soz: საით = ne yana, nereye
+soz: ნიჩბოსანი = kürekçi
+soz: ძრავა = motor
+soz: ცდა = deneme; bekleme
+soz: უკანა გზა = dönüş yolu
+soz: კვალი = iz
+orn: საით მიდიხარ ასე ადრე? = Böyle erken nereye gidiyorsun?
+orn: უკანა გზაზე პური იყიდე. = Dönüşte ekmek al.
+orn: მანქანის ძრავა გაფუჭდა. = Arabanın motoru bozuldu.
+[dene]
+sec|1984 yolculuğu neyi gösterdi?|Böyle bir geminin o yolu aşabileceğini|Söylencenin yaşandığını;Postun nerede olduğunu;Kahramanların adını|{ცდა}
+sec|Kürekçinin “yirmi motoru” nedir?|yirmi kürekçi|yirmi balık;yirmi yelken;yirmi gün|{ყველა მღერის}
+[test]
+sirala|“Dönüşte ekmek al.”|{უკანა გზაზე პური იყიდე.}|{პურს}|buyrukta nesne yalın
+esle|Sözü işiyle eşleştir.|{მითი}=anlatır;{ცდა}=sınar;{კვალი}=gösterir;{ძრავა}=iter||Söylenceyi sınamak
+sec|{ორი საათ___ დააგვიანა.}|{ით}|{ს};{ი};{ში}|ne kadar
+
+@ 7|Dinleme|Kıyının üç sesi
+anlat: Aynı sabah, aynı gemi. Kim gidiyor, kim kalıyor, kim yalnızca kayıt tutuyor? Metne bakmadan dinle ve son sözü bekle (bu ders için yazıldı):
+oku: პირველი ხმა: ხელს ვუქნევდი, სანამ ნაპირი თხელ ხაზად იქცა. = Birinci ses: Kıyı ince bir çizgiye dönene dek el salladım.
+oku: მეორე ხმა: მე ხელი არ დამიქნევია. ხელები ჯიბეში მქონდა, რომ არ ენახა, როგორ კანკალებდა. = İkinci ses: Ben el sallamadım. Nasıl titrediğini görmesin diye ellerim cebimdeydi.
+oku: მესამე ხმა: ორშაბათი, ცხრა საათი. ას ოცი მგზავრი. ბარგი ჩვეულებრივი. ქარი სუსტი. = Üçüncü ses: Pazartesi, saat dokuz. Yüz yirmi yolcu. Bagaj olağan. Rüzgâr hafif.
+oku: პირველი ხმა, ერთი წლის შემდეგ: რაც წამოვედი, ყოველ ორშაბათს ცხრაზე საათს ვუყურებ. = Birinci ses, bir yıl sonra: Yola çıktığımdan beri her pazartesi dokuzda saate bakıyorum.
+oku: მეორე ხმა, ერთი წლის შემდეგ: მეც. = İkinci ses, bir yıl sonra: Ben de.
+soz: ვუქნევდი = (ona el) sallıyordum
+soz: ხაზი = çizgi
+soz: იქცა = dönüştü
+soz: ჯიბე = cep
+soz: ბარგი = bagaj, yük
+soz: ჩვეულებრივი = olağan, sıradan
+soz: სუსტი = zayıf, hafif
+soz: წამოვედი = (oradan) yola çıktım
+tablo: Üç ses, üç dil|Ses;Dili|giden;uzun, bağlaçlı|kalan;kısa, saklayan|kaptan;sayı ve kayıt
+tablo: Sözün altındaki|Söylenen;Altındaki|{ხელები ჯიბეში};titreme|{ბარგი ჩვეულებრივი};görmediği yük|{მეც};aynı saatte iki bekleyiş
+anlat: Kaptanın kaydında “bagaj olağan”dır. Oysa o sabah iki kişi, hiçbir tartının ölçmediği bir yük taşır. Söylencelerin adsızlara ettiği şey, gemi defterinde de sürer: Olay yazılır, bekleyen yazılmaz.
+yanlis: {მე ხელს არ დამიქნევია.}|{მე ხელი არ დამიქნევია.}|3. dizi: nesne yalın
+yanlis: {ყოველი ორშაბათს}|{ყოველ ორშაბათს}|{ყოველ} + {-ს}
+orn: ფანჯრიდან ხელი დამიქნია. = Pencereden bana el salladı.
+orn: ბარგი სად დავტოვო? = Bagajı nereye bırakayım?
+orn: დღეს ჩვეულებრივი დღეა. = Bugün olağan bir gün.
+anlat: Dinleme görevi: İkinci dinleyişte her sesin yalnız fiillerini yaz ve say; kaptanda kaç fiil var? Sonra dördüncü bir ses ekle (martı, bavul, halat): iki Gürcüce cümle, bir {სანამ} ya da {რაც}. Kaydet ve dördünü sırayla dinle.
+[dene]
+sec|İkinci ses neden el sallamadı?|Titrediğini göstermek istemedi.|Geç kaldı.;Elleri doluydu.;Kızgındı.|{ჯიბეში}
+sec|Kaptanın dilinde eksik olan nedir?|fiil ve duygu|sayı;gün adı;saat|yalnız kayıt
+yaz|“Cep” sözcüğünü Gürcüce yaz.|{ჯიბე}||Türkçesiyle akraba
+sirala|“Pencereden bana el salladı.”|{ფანჯრიდან ხელი დამიქნია.}|{ხელს}|geçmişte nesne yalın
+dinle|{ბარგი სად დავტოვო?}|Bagajı nereye bırakayım?|Bagajım nerede?;Bagajı kim bıraktı?;Bagajı buraya koy.|{დავტოვო}
+[test]
+esle|Sesi diliyle eşleştir.|giden=uzun, bağlaçlı;kalan=kısa, saklayan;kaptan=sayı ve kayıt;{მეც}=ortak bekleyiş||Kıyı
+sec|Son sözcük {მეც} ne duyurur?|İkisi aynı saatte birbirini düşünür.|Kaptan da özler.;İkinci ses de yola çıkar.;Saat bozulmuştur.|“ben de”
+sirala|“Bugün olağan bir gün.”|{დღეს ჩვეულებრივი დღეა.}|{დღეს არის}|{-ა}
+yaz|“Bagaj” sözcüğünü Gürcüce yaz.|{ბარგი}||{ბარგ-ი}
+sec|{___ ორშაბათს ვმუშაობ.} (her)|{ყოველ}|{ყოველი};{ყველა};{ყველას}|{ყოველ} + {-ს}
+dinle|{ხელს ვუქნევდი.}|El sallıyordum.|Elimi yıkıyordum.;Elini tuttum.;El sallamadı.|{ვუქნევდი}
+sec|“Kıyı ince bir çizgiye döndü” cümlesi neyi anlatır?|geminin uzaklaşmasını|kıyının çizilmesini;gecenin gelişini;fırtınayı|{თხელი ხაზი}
+sec|{სუსტი ქარი} ne demektir?|hafif rüzgâr|karşı rüzgâr;sıcak rüzgâr;fırtına|{სუსტი}: zayıf
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özetteki yedi sözden üçünü tek bir söylence cümlesinde birleştir: bir “önce”, bir “o sırada”, bir “henüz değil”.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Varır varmaz ararım;{როგორც კი მივალ, დაგირეკავ}|Ne zamandır?;{რამდენი ხანია?}|Belki yarın gelir;{იქნებ ხვალ მოვიდეს}|Kaç yaşındasın?;{რამდენი წლის ხარ?}|Ne yana gidiyorsun?;{საით მიდიხარ?}|Dönüşte;{უკანა გზაზე}|Her pazartesi;{ყოველ ორშაბათს}
+anlat: Çeviri tuzağı: “Çıkmak” Gürcücede nereye çıktığına göre ayrılır. Dışarı çıkmak {გასვლა}. Yukarı çıkmak {ასვლა}. Güneşin, otun aşağıdan çıkması {ამოსვლა}. Kitabın, filmin çıkması {გამოსვლა}. Ünitenin adı {გზაზე გასული კაცი}: evden dışarıya, yola çıkmış adam.
+yanlis: “Güneş çıktı.” = {მზე გავიდა.}|“Güneş çıktı.” = {მზე ამოვიდა.}|aşağıdan yukarı: {ამო-}
+orn: მეხუთე სართულზე ავედით. = Beşinci kata çıktık.
+orn: ბავშვები ეზოში გავიდნენ. = Çocuklar avluya çıktı.
+orn: მისი ახალი წიგნი გამოვიდა. = Yeni kitabı çıktı.
+soz: გავიდა = (dışarı) çıktı
+soz: ავიდა = (yukarı) çıktı
+soz: გამოვიდა = (yayımlanıp, dışarı doğru bize) çıktı
+soz: სართული = kat
+oku: ზღურბლის ქვა = Eşik taşı
+oku: „წელს უთუოდ წავალ,“ ამბობდა ერთი კაცი ყოველ გაზაფხულზე. = “Bu yıl mutlaka gideceğim,” derdi bir adam her ilkbahar.
+oku: ბარგს კრავდა, ქუდს იხურავდა და ზღურბლზე ფეხს დგამდა. = Bagajını bağlar, şapkasını giyer ve ayağını eşiğe basardı.
+oku: მერე ხან წვიმდა, ხან ძროხა ავადდებოდა, ხან მეზობელს სახურავი უფუჭდებოდა. = Sonra kâh yağmur yağar, kâh inek hastalanır, kâh komşunun damı bozulurdu.
+oku: კაცი ბრუნდებოდა და ყველას ეხმარებოდა. = Adam geri döner ve herkese yardım ederdi.
+oku: ორმოცი წლის შემდეგ ზღურბლის ქვა ისე გაცვდა, რომ შიგ წვიმის წყალი იდგა. = Kırk yıl sonra eşik taşı öyle aşındı ki içinde yağmur suyu duruyordu.
+oku: ბელურები სვამდნენ და მიფრინავდნენ, ვინ საით. = Serçeler içiyor ve uçup gidiyordu, her biri bir yana.
+oku: „აი,“ თქვა კაცმა, „მაინც გავედი.“ = “İşte,” dedi adam, “yine de yola çıktım.”
+soz: ზღურბლი = eşik
+soz: უთუოდ = mutlaka
+soz: გაცვდა = aşındı
+soz: ბელურა = serçe
+soz: ეხმარებოდა = (ona) yardım ederdi
+soz: ხან … ხან = kâh … kâh
+soz: მიფრინავდნენ = uçup gidiyorlardı
+soz: შიგ = içinde
+anlat: Taşı aşındıran, yola çıkmak için basılan ayaktır; suyu taşıyıp götüren ise kuşlar. Adam hiçbir yere gitmez ve “çıktım” der. Yanılıyor mu? {მაინც} burada bir ömrün özeti olabilir: Evinden değil, kendinden dışarı çıkmıştır.
+anlat: Yazma görevi: Hep gitmek isteyip kalan ya da hep kalmak isteyip giden biri üzerine on–on iki Gürcüce cümle yaz. Yılların izini bir nesnede göster (taş, kapı kolu, ayakkabı). “Çıkmak”ın en az iki Gürcüce karşılığını kullan.
+[dene]
+sec|Eşik taşını ne aşındırdı?|Adamın her yıl bastığı ayak|Kuşlar;Bir deprem;Komşunun damı|{ფეხს დგამდა}
+sec|“Beşinci kata çıktık.”|{მეხუთე სართულზე ავედით.}|{მეხუთე სართულზე გამოვედით წიგნად.};{მეხუთე სართული ამოვიდა.};{მეხუთე სართულს გავედი.}|yukarı: {ა-}
+sirala|“Yeni kitabı çıktı.”|{მისი ახალი წიგნი გამოვიდა.}|{წიგნმა}|çıkan yalın
+yaz|“Serçe” sözcüğünü Gürcüce yaz.|{ბელურა}||{ბელ-ურა}
+dinle|{ბავშვები ეზოში გავიდნენ.}|Çocuklar avluya çıktı.|Çocuklar avluda uyudu.;Çocuklar eve girdi.;Çocuklar yukarı çıktı.|{გავიდნენ}
+[test]
+esle|“Çıkmak”ı eşleştir.|dışarı={გასვლა};yukarı={ასვლა};güneş={ამოსვლა};kitap={გამოსვლა}||Dört çıkış
+sec|Adam neden yola çıkamaz?|Hep yardım etmesi gereken biri vardır.|Parası yoktur.;Yolu bilmez.;Şapkasını yitirir.|{ეხმარებოდა}
+sirala|“Güneş çıktı, gidelim.”|{მზე ამოვიდა, წავიდეთ.}|{გავიდა}|{ამო-}
+dinle|{წელს უთუოდ წავალ.}|Bu yıl mutlaka gideceğim.|Geçen yıl gittim.;Bu yıl hiç gitmem.;Belki giderim.|{უთუოდ}
+sec|“Yine de yola çıktım” sözünü en iyi hangisi açıklar?|Emeği taşta, suyu kuşlarla yola çıkmıştır.|Gizlice gitmiştir.;Yalan söylemektedir.;Ev taşınmıştır.|mecaz
+yaz|“Eşik” sözcüğünü Gürcüce yaz.|{ზღურბლი}||{ზღ-ურბლი}
+sec|{ყვავილი მიწიდან ___.} (çıktı)|{ამოვიდა}|{ავიდა};{გავიდა};{შევიდა}|aşağıdan
+sec|{ხან წვიმდა, ხან მზე იყო.} ne demektir?|Kâh yağmur yağıyor, kâh güneş açıyordu.|Hem yağmur hem kar vardı.;Yağmur hiç dinmedi.;Güneş yağmurdan güzeldi.|{ხან … ხან}
+
+@@
+sec|{როგორც კი მივალ, ___.}|{დაგირეკავ}|{დაგირეკე};{დამირეკე};{ვრეკავდი}|gelecek
+esle|Sözcüğü anlamıyla eşleştir.|{ღუზა}=çapa;{ბარგი}=bagaj;{თოკი}=halat;{ჯიბე}=cep||Yeni sözler
+sirala|“Belki yarın gelir.”|{იქნებ ის ხვალ მოვიდეს.}|{მოვა}|belki + istek kipi
+dinle|{უკანა გზაზე პური იყიდე.}|Dönüşte ekmek al.|Yolda ekmek yedim.;Ekmeği geri ver.;Ekmek almaya gittim.|{უკანა გზაზე}
+sec|1984ʼte yeni “Argo” Gürcistanʼda hangi limana vardı?|{ფოთი}|{ბათუმი};{თბილისი};{ვანი}|Kolhis kıyısı

@@ -1,0 +1,291 @@
+@ 1
+tablo: Suçlamadan takılmaya|Suçlama;Takılma|{ეშმაკია.};{შე ეშმაკო!}|{ზარმაცია.};{შე ზარმაცო!}|{ცელქია.};{შე ცელქო!}
+tablo: Üç koşul, üç soru|Koşul;Kendine sor|yakınlık;O da bana takılır mı?|ses;Gülümsüyor muyum?|yer;Utanacağı biri duyuyor mu?
+anlat: Kalıp en iyi mutfakta duyulur. Son haçapuri ortadan kaybolmuş:
+kon: ბაბუა: ბოლო ხაჭაპური ვინ შეჭამა? = Son haçapuriyi kim yedi?
+kon: ლუკა: კატამ. = Kedi.
+kon: ბაბუა: კატამ თეფშიც გარეცხა? = Kedi tabağı da mı yıkadı?
+kon: ლუკა: ძალიან წესიერი კატა გვყავს. = Çok terbiyeli bir kedimiz var.
+kon: ბაბუა: შე ეშმაკო! და ჩემთვის არაფერი დატოვა? = Seni gidi şeytan! Bana bir şey bırakmadı mı?
+kon: ლუკა: დატოვა. თაროზე, ქვაბის უკან. = Bıraktı. Rafta, tencerenin arkasında.
+kon: ბაბუა: კარგი კატაა, რა. = İyi kedi işte.
+anlat: Dede yalanı yakalar, ama oyunu bozmaz: Sonuna dek “kedi”den söz eder. {შე ეშმაკო!} burada “seni yakaladım ve seviyorum” demektir. İki anlam aynı anda duyulmazsa kalıp işlemez.
+yanlis: {შე ეშმაკი!}|{შე ეშმაკო!}|seslenme: {-ო}
+yanlis: {კატა ხაჭაპური შეჭამა.}|{კატამ ხაჭაპური შეჭამა.}|yiyen {-მ}
+soz: ხაჭაპური = haçapuri, peynirli pide
+soz: წესიერი = terbiyeli, düzgün
+soz: ცელქი = yaramaz, kıpır kıpır
+soz: ზარმაცი = tembel
+soz: გარეცხა = yıkadı
+soz: დატოვა = bıraktı
+soz: კატა = kedi
+orn: ადექი, შე ზარმაცო! = Kalk, seni tembel!
+orn: ჩვენი კატა ძალიან ცელქია. = Kedimiz çok yaramaz.
+orn: თეფშები უკვე გარეცხე? = Tabakları yıkadın mı bile?
+[dene]
+sec|Dedenin yalanı yakaladığını hangi soru gösterir?|{კატამ თეფშიც გარეცხა?}|{ბოლო ხაჭაპური ვინ შეჭამა?};{კარგი კატაა, რა.};{თაროზე?}|ters mantık
+sec|“Seni tembel!” hangisidir?|{შე ზარმაცო!}|{ზარმაცია.};{შე ზარმაცი!};{ზარმაცს!}|{შე …-ო}
+[test]
+sirala|“Kedimiz çok yaramaz.”|{ჩვენი კატა ძალიან ცელქია.}|{კატამ}|özne yalın
+esle|Nitelikleri eşleştir.|{ზარმაცი}=tembel;{ცელქი}=yaramaz;{წესიერი}=terbiyeli;{ეშმაკი}=kurnaz||Takılma sözleri
+sec|{___ ხაჭაპური შეჭამა.} (kedi)|{კატამ}|{კატა};{კატას};{კატის}|yiyen
+
+@ 2
+tablo: Dört düzenek, dört örnek|Düzenek;Örnek|beklentiyi kırmak;{სიმართლე, სიჩუმე, სხვისი ვაშლი}|ters mantık;{ჭიას ცურვას ვასწავლი}|ciddi ses;{მამლის სასამართლო}|geç gelen söz;{ყველაზე გვიან მე}
+tablo: Vuruş nerede?|Zayıf;Güçlü|{სხვისი ვაშლი უყვარდა და სიჩუმე.};{სიჩუმე უყვარდა და სხვისი ვაშლი.}|{მეგობარი იყო და თევზი არ შეჭამა.};{თევზი არ შეჭამა. მეგობარი იყო.}
+anlat: Üçlü dizi, üçüncüde kırılır. Bir sınıf sahnesi (bu ders için yazıldı):
+oku: „რატომ დაიგვიანე?“ ჰკითხა მასწავლებელმა გელას. = “Neden geç kaldın?” diye sordu öğretmen Gelaʼya.
+oku: „სამი მიზეზი მაქვს,“ თქვა გელამ. „წვიმდა, ავტობუსი გაფუჭდა და გუშინდელი მიზეზი აღარ გამომადგა.“ = “Üç nedenim var,” dedi Gela. “Yağmur yağıyordu, otobüs bozuldu ve dünkü neden artık işime yaramadı.”
+oku: კლასმა გაიცინა. მასწავლებელმა რვეული გახსნა და ჩაწერა: „დაგვიანება: ოცი წუთი. გულწრფელობა: ათი ქულა.“ = Sınıf güldü. Öğretmen defteri açtı ve yazdı: “Gecikme: yirmi dakika. İçtenlik: on puan.”
+oku: მეორე დღეს გელა დროზე მოვიდა. „რა მოხდა?“ გაუკვირდა მასწავლებელს. = Ertesi gün Gela vaktinde geldi. “Ne oldu?” diye şaşırdı öğretmen.
+oku: „მიზეზები გამითავდა,“ თქვა გელამ. = “Nedenlerim bitti,” dedi Gela.
+anlat: İki vuruş var ve ikisi de cümlenin en sonunda. Öğretmenin defteri ise “ciddi ses, küçük konu” düzeneğidir: puan tutar gibi içtenlik ölçer. Kimse kimseyi küçük düşürmez; bu yüzden ikinci gün Gela gelir.
+yanlis: {გელა თქვა.}|{გელამ თქვა.}|söyleyen {-მ}
+yanlis: {სამი მიზეზები მაქვს.}|{სამი მიზეზი მაქვს.}|sayıdan sonra tekil
+soz: მიზეზი = neden
+soz: დაიგვიანე = geç kaldın
+soz: გამომადგა = işime yaradı
+soz: გულწრფელობა = içtenlik
+soz: ქულა = puan
+soz: გამითავდა = (bende) bitti, tükendi
+soz: დროზე = vaktinde
+soz: გუშინდელი = dünkü
+orn: ხვალ დროზე მოდი. = Yarın vaktinde gel.
+orn: ფული გამითავდა. = Param bitti.
+orn: შენი რჩევა ძალიან გამომადგა. = Öğüdün çok işime yaradı.
+[dene]
+sec|Gelaʼnın üçüncü nedeni neden güldürür?|Ötekilerin de uydurma olduğunu ele verir.|Çok uzundur.;Öğretmeni kızdırır.;Yağmurla ilgilidir.|{გუშინდელი მიზეზი}
+sec|{ფული ___.} (param bitti)|{გამითავდა}|{თავდება მე};{გაათავე};{დამთავრება}|bende: {-მი-}
+[test]
+sirala|“Yarın vaktinde gel.”|{ხვალ დროზე მოდი.}|{გვიან}|{დროზე}
+esle|Düzeneği tanımıyla eşleştir.|beklentiyi kırmak=üçüncüde sapma;ters mantık=yanlış öncül;ciddi ses=küçük konu;geç gelen söz=vuruş sonda||Dört düzenek
+dinle|{შენი რჩევა ძალიან გამომადგა.}|Öğüdün çok işime yaradı.|Öğüdünü unuttum.;Bana bir öğüt ver.;Öğüdün işe yaramadı.|{გამომადგა}
+
+@ 3
+tablo: Gülmenin yeri|Söz;Nerede?|{ღიმილი};dudakta|{სიცილი};seste|{კისკისი};çocukta|{ხარხარი};karında
+tablo: Kavgadan barışa|Basamak;Türkçe|{ჩხუბი};kavga|{წყენა};gücenme|{ბოდიში};özür|{შერიგება};barışma
+anlat: Çitin iki yanı. Bir tavuk sınır tanımıyor:
+kon: ელენე: შენი ქათამი ისევ ჩემს ბაღშია. = Tavuğun yine benim bahçemde.
+kon: მაყვალა: სტუმრად მოვიდა. = Konukluğa geldi.
+kon: ელენე: სტუმარი პომიდორს არ თელავს. = Konuk domatesi çiğnemez.
+kon: მაყვალა: აი, კვერცხები. ეს მისი ბოდიშია. = Al, yumurtalar. Bu onun özrü.
+kon: ელენე: ოთხი? მან ხუთი პომიდორი დათელა. = Dört mü? Beş domates çiğnedi.
+kon: მაყვალა: მეხუთეს ხვალ დადებს. = Beşincisini yarın yumurtlar.
+kon: ელენე: მაშინ ხვალაც მოვიდეს. = O zaman yarın da gelsin.
+anlat: Elene son sözüyle hem yakınmayı sürdürür hem kapıyı açar. Makvala da özrü tavuğa söyletir; böylece kimse yenilmez. {შერიგება}, çoğu kez böyle, adı anılmadan olur.
+yanlis: {ქათამი პომიდორი თელავს.}|{ქათამი პომიდორს თელავს.}|şimdiki: nesne {-ს}
+yanlis: {ხვალ სტუმარი მოდი.}|{ხვალ სტუმრად მოდი.}|konuk olarak: {-ად}
+soz: ქათამი = tavuk
+soz: კვერცხი = yumurta|foto/1f95a
+soz: პომიდორი = domates|foto/1f345
+soz: ბოდიში = özür
+soz: წყენა = gücenme, kırgınlık
+soz: თელავს = (ayakla) çiğniyor, eziyor
+soz: სტუმრად = konuk olarak
+orn: ბოდიში, დავაგვიანე. = Özür dilerim, geç kaldım.
+orn: ხვალ ჩვენთან სტუმრად მოდი. = Yarın bize konuk gel.
+orn: დილით ორი კვერცხი შევჭამე. = Sabah iki yumurta yedim.
+[dene]
+sec|Yumurtalar öyküde nedir?|tavuğun özrü|kahvaltı;bir satış;bir ceza|{ბოდიში}
+sec|Çocuğun çınlayan gülüşü hangisidir?|{კისკისი}|{ღიმილი};{ხარხარი};{ჩხუბი}|yansıma
+[test]
+sirala|“Yarın bize konuk gel.”|{ხვალ ჩვენთან სტუმრად მოდი.}|{სტუმარი}|{-ად}
+esle|Basamakları eşleştir.|{ჩხუბი}=kavga;{წყენა}=gücenme;{ბოდიში}=özür;{შერიგება}=barışma||Çitin iki yanı
+sec|{ქათამი ბაღს ___.}|{თელავს}|{დათელა};{ითელება};{თელვა}|şimdiki, nesne {-ს}
+
+@ 4
+tablo: Anlatıcının vitesleri|Söz;İşi|{ერთხელ};başlatır|{მოკლედ};hızlandırır|{უცებ};döndürür|{მას შემდეგ};kapatır
+tablo: Dinleyenin sözleri|Söz;Ne yapar?|{და მერე?};sürdürür|{რას ამბობ!};şaşırır|{ვაი};üzülür
+anlat: Aynı günün öteki yüzü. Bu kez öğretmen anlatıyor (bu ders için yazıldı):
+oku: იმ დღეს მეც ახალი მასწავლებელი ვიყავი და ბავშვებზე მეტად მეშინოდა. = O gün ben de yeni öğretmendim ve çocuklardan daha çok korkuyordum.
+oku: უცებ კარი გაიღო და ფეხშიშველი ბიჭი შემოვიდა, ფეხსაცმლით ხელში. = Birden kapı açıldı ve yalınayak bir oğlan girdi, ayakkabısı elinde.
+oku: ოცდაათი წყვილი თვალი მე მიყურებდა: გაიცინებს თუ არა? = Otuz çift göz bana bakıyordu: Gülecek mi, gülmeyecek mi?
+oku: ფანჯარაში გავიხედე, რომ ჩემი ღიმილი არ დაენახათ. = Gülümsememi görmesinler diye pencereden dışarı baktım.
+oku: მერე მეც გავიხადე ფეხსაცმელი. იატაკი ყინულივით ცივი იყო. = Sonra ben de ayakkabımı çıkardım. Döşeme buz gibi soğuktu.
+oku: იმ წუთიდან აღარ მეშინოდა. = O dakikadan sonra artık korkmuyordum.
+anlat: Datoʼnun anlatısında öğretmen “kimse gülmesin diye” ayakkabısını çıkarır. Öğretmenin anlatısında ise kendi korkusundan da kurtulur. İki anlatı birbirini yalanlamaz; ikincisi birincinin altına bir kat daha açar.
+yanlis: {მე ეშინოდა.}|{მე მეშინოდა.}|korkan ben: {მ-}
+yanlis: {ოცდაათი წყვილი თვალები}|{ოცდაათი წყვილი თვალი}|sayıdan sonra tekil
+soz: მეშინოდა = korkuyordum
+soz: წყვილი = çift
+soz: ყინულივით = buz gibi
+soz: გავიხადე = (üstümden, ayağımdan) çıkardım
+soz: გავიხედე = dışarı baktım
+soz: უცებ = birden
+soz: იმ წუთიდან = o dakikadan sonra
+orn: ნუ გეშინია, აქ ვარ. = Korkma, buradayım.
+orn: ერთი წყვილი წინდა ვიყიდე. = Bir çift çorap aldım.
+orn: მდინარის წყალი ყინულივით ცივია. = Irmağın suyu buz gibi.
+[dene]
+sec|Öğretmen pencereden neden baktı?|gülümsemesini saklamak için|havayı görmek için;birini aradığı için;kızdığı için|{ღიმილი}
+sec|“Birden” hangisidir?|{უცებ}|{მოკლედ};{ერთხელ};{დროზე}|dönüş sözü
+[test]
+sirala|“Korkma, buradayım.”|{ნუ გეშინია, აქ ვარ.}|{არა}|yasak: {ნუ}
+esle|Sözü işiyle eşleştir.|{ერთხელ}=başlatır;{მოკლედ}=hızlandırır;{უცებ}=döndürür;{მას შემდეგ}=kapatır||Vitesler
+dinle|{ერთი წყვილი წინდა ვიყიდე.}|Bir çift çorap aldım.|Çorabımın teki kayıp.;İki çift ayakkabı aldım.;Çorapları yıkadım.|{წყვილი}
+
+@ 5
+tablo: Kavga sözü, dostluk işi|Söz;Altındaki iş|{შე საცოდავო!};her sabah onu dinler|{მამლის მოვლაც არ იცის};öksürüğünü duyar|{ეგ კაცი გაცივდება};onu eve sokar
+tablo: Kim neyi biliyor?|Kişi;Bildiği|{ვარლამი};horozun öldüğünü|{ბებია};horozun kim olduğunu|{ეპიფანე};baştan beri hepsini
+anlat: Ninenin mahkemesi ikinci kez toplanıyor. Epifane “horozunu” geri istiyor (konuşma bu ders için yazıldı):
+kon: ბებია: მამალს გიბრუნებთ. მაგრამ საბუთი მინდა. = Horozu size geri veriyorum. Ama kanıt isterim.
+kon: ეპიფანე: რა საბუთი? = Ne kanıtı?
+kon: ბებია: დაიყივლეთ. = Ötün.
+kon: ეპიფანე: მე?! = Ben mi?!
+kon: ბებია: მამალი პატრონს ხმით ცნობს. კანონია. = Horoz sahibini sesinden tanır. Yasa böyle.
+kon: ეპიფანე: ყიყლიყო ... = Ü-ürü-üü ...
+kon: ვარლამი: ცუდად ყივის. ოთხზე მოვიდეს, ვასწავლი. = Kötü ötüyor. Dörtte gelsin, öğretirim.
+kon: ბებია: სხდომა დასრულებულია. დაჯექით და ლობიო ჭამეთ. = Oturum kapanmıştır. Oturun da fasulyenizi yiyin.
+anlat: Nine artık sırrı biliyor, ötekiler de onun bildiğini. Yine de kimse “horoz öldü” demez. Resmî dil ({საბუთი, კანონი, სხდომა}) burada sır saklama biçimidir: Hepsi aynı oyunu oynayarak birbirine teşekkür eder.
+yanlis: {მამალს პატრონი ცნობს.} (horoz sahibini)|{მამალი პატრონს ცნობს.}|tanıyan yalın
+yanlis: {ბავშვებს ცურვა ვასწავლი.}|{ბავშვებს ცურვას ვასწავლი.}|şimdiki: nesne {-ს}
+soz: ყიყლიყო = ü-ürü-üü (horoz sesi)
+soz: სხდომა = oturum, duruşma
+soz: კანონი = yasa
+soz: ცნობს = tanıyor (kim olduğunu)
+soz: გიბრუნებთ = size geri veriyorum
+soz: ვასწავლი = öğretiyorum, öğretirim
+soz: დასრულებულია = tamamlanmıştır, bitmiştir
+orn: ხმით გიცანი. = Seni sesinden tanıdım.
+orn: ბავშვებს ქართულს ვასწავლი. = Çocuklara Gürcüce öğretiyorum.
+orn: წიგნს ხვალ დაგიბრუნებ. = Kitabı sana yarın geri vereceğim.
+[dene]
+sec|Nine kanıt olarak ne ister?|Epifaneʼnin ötmesini|bir belge;bir tanık;horozun tüyünü|{დაიყივლეთ}
+sec|Varlamʼın “öğretirim” sözü neyi açığa vurur?|Aylardır ötenin kendisi olduğunu|Müzik öğretmeni olduğunu;Horozun yaşadığını;Kızgın olduğunu|{ვასწავლი}
+[test]
+sirala|“Çocuklara Gürcüce öğretiyorum.”|{ბავშვებს ქართულს ვასწავლი.}|{ქართული}|şimdiki: nesne {-ს}
+esle|Mahkeme sözlerini eşleştir.|{კანონი}=yasa;{სხდომა}=oturum;{საბუთი}=kanıt;{განაჩენი}=hüküm||Mutfak mahkemesi
+sec|{ხმით ___.} (seni tanıdım)|{გიცანი}|{ცნობს};{მიცანი};{იცნობა}|geçmiş, seni
+
+@ 6
+tablo: Bir derginin yılları|Yıl;Olay|1907;ilk sayısı çıkar|1908;susar|1915;yeniden çıkar|1916;çizerine özel sayı ayırır
+tablo: Şaka kime dokunur?|Hedef;Çoğu kez sonuç|güçlü;eleştiri|kendimiz;alçakgönüllülük|güçsüz;zorbalık
+kultur: {შე ეშმაკო!} dedin mi şeytan gülümser. 1907ʼde Tiflisʼte çıkan bir mizah dergisi de adını ondan aldı: {„ეშმაკის მათრახი“}, yani “Şeytanın Kırbacı”. Karikatürlerini Oskar Şmerling çiziyordu: Alman kökenli bir ailenin oğlu, Tiflisʼte büyümüş bir sanatçı. Dergi 1908ʼde kapandı, 1915ʼte yeniden çıktı. Ertesi yıl bir sayısını Şmerlingʼe ayırdı ve ondan özyaşamöyküsünü istedi. O da ağırbaşlı bir belge yerine, bugün “Sevgili Şeytan!” diye bilinen alaylı bir mektup yolladı. Bir kentin kendine gülmeyi nasıl öğrendiğini görmek istersen, bu sayılar bugün internette taranmış hâlde duruyor.
+anlat: Bir mizah dergisinin odası (konuşma ve kişiler düşseldir, bu ders için yazıldı):
+kon: რედაქტორი: ცხვირი ძალიან დიდია. გაბრაზდება. = Burun çok büyük. Kızacak.
+kon: მხატვარი: ვინ? სახელი არ წერია. = Kim? Ad yazmıyor ki.
+kon: რედაქტორი: ამ ცხვირს მთელი ქალაქი იცნობს. = Bu burnu bütün kent tanır.
+kon: მხატვარი: მაშინ დავაპატარავო? = O zaman küçülteyim mi?
+kon: რედაქტორი: დააპატარავე. ერთი თითით. = Küçült. Bir parmak.
+kon: მხატვარი: ახლა უკეთესია? = Şimdi daha mı iyi?
+kon: რედაქტორი: უარესია. ახლა ყველა იკითხავს: ვინ დაუპატარავა? = Daha beter. Şimdi herkes soracak: Kim küçülttü?
+kon: მხატვარი: აი, ეს უკვე ხუმრობაა. = İşte bu artık şaka oldu.
+anlat: Karikatür gerçeği büyütür; sansür küçültür. İkisi yan yana gelince küçültülmüş burun, büyük burundan daha çok güldürür. Sınır yine 1. dersteki gibidir: Burun güçlününse eleştiridir, güçsüzünse incitme.
+yanlis: {კარიკატურას დავხატე.}|{კარიკატურა დავხატე.}|geçmişte nesne yalın
+yanlis: {ცხვირს მტკივა.}|{ცხვირი მტკივა.}|ağrıyan yalın
+soz: ცხვირი = burun
+soz: გაბრაზდება = kızacak
+soz: მათრახი = kırbaç
+soz: კარიკატურა = karikatür
+soz: უარესი = daha kötü
+soz: დააპატარავე = küçült
+soz: თითი = parmak
+orn: ნუ გაბრაზდები, ვხუმრობ. = Kızma, şaka yapıyorum.
+orn: ცხვირი მტკივა. = Burnum ağrıyor.
+orn: ეს ფოტო დააპატარავე. = Bu fotoğrafı küçült.
+[dene]
+sec|“Şeytanın Kırbacı” neydi?|bir mizah dergisi|bir masal kitabı;bir tiyatro;bir halk dansı|1907
+sec|{ნუ ___, ვხუმრობ.}|{გაბრაზდები}|{გაბრაზდა};{გაბრაზება};{ბრაზი}|yasak: {ნუ}
+[test]
+sirala|“Kızma, şaka yapıyorum.”|{ნუ გაბრაზდები, ვხუმრობ.}|{არ}|yasak: {ნუ}
+esle|Yılı olayla eşleştir.|1907=ilk sayı;1908=kapanış;1915=yeniden çıkış;1916=çizere özel sayı||Derginin yılları
+sec|Küçültülen burun neden daha çok güldürür?|Küçültme isteğini ele verir.|Daha güzeldir.;Kimse görmez.;Renklidir.|{ვინ დაუპატარავა?}
+
+@ 7|Konuşma|Kayıp çorabın davası
+anlat: Ciddi ses, küçük konu. Evde kurulan bir oyun mahkemesi; ortasında bir cümle her şeyi değiştiriyor (bu ders için yazıldı):
+kon: მოსამართლე: საქმე ნომერი ერთი: დაკარგული წინდა. ბრალდებული ვინ არის? = Bir numaralı dava: kayıp çorap. Sanık kim?
+kon: ადვოკატი: სარეცხი მანქანა, თქვენო პატივცემულობავ. = Çamaşır makinesi, sayın yargıç.
+kon: მოსამართლე: აღიარებს? = Kabul ediyor mu?
+kon: ადვოკატი: დუმს. მაგრამ ტრიალებს. = Susuyor. Ama dönüyor.
+kon: მოწმე: მე ვნახე! ორი წინდა შევიდა, ერთი გამოვიდა. = Ben gördüm! İki çorap girdi, biri çıktı.
+kon: მოსამართლე: რა ფერის? = Ne renk?
+kon: მოწმე: მწვანე. ბაბუას ნაქსოვი. = Yeşil. Dedemin ördüğü.
+kon: მოსამართლე: ბაბუა წინდებს ქსოვს? = Deden çorap mı örüyor?
+kon: მოწმე: ქსოვდა. ეს ბოლო წყვილი იყო. = Örerdi. Bu son çiftti.
+kon: მოსამართლე: ... სასამართლო წყვეტს: ვეძებოთ ყველამ. ახლავე. = ... Mahkemenin kararı: Hepimiz arayalım. Hemen şimdi.
+soz: წინდა = çorap|foto/1f9e6
+soz: დაკარგული = kayıp
+soz: ბრალდებული = sanık
+soz: ადვოკატი = avukat
+soz: მოწმე = tanık
+soz: სარეცხი მანქანა = çamaşır makinesi
+soz: ტრიალებს = dönüyor
+soz: ნაქსოვი = örülmüş, el örgüsü
+soz: ახლავე = hemen şimdi
+tablo: Mahkemenin kişileri|Kişi;Türkçe|{მოსამართლე};yargıç|{ბრალდებული};sanık|{მოწმე};tanık|{ადვოკატი};avukat
+tablo: Bir ek, bir ömür|Söz;Türkçe|{ქსოვს};örüyor|{ქსოვდა};örerdi|{ნაქსოვი};örülmüş
+anlat: Oyun {ქსოვს} ile {ქსოვდა} arasında durur. Tek bir ek, dedenin artık olmadığını söyler. Yargıç “başınız sağ olsun” demez, mahkeme dilini de bırakmaz; ama hükmü bir sarılmadır. Tatlı-acı mizahın bütün tekniği bu üç satırdadır.
+yanlis: {მოწმე წინდა ნახა.}|{მოწმემ წინდა ნახა.}|gören {-მ}
+yanlis: {ორი წინდები შევიდა.}|{ორი წინდა შევიდა.}|sayıdan sonra tekil
+orn: ბებია თბილ წინდებს ქსოვს. = Ninem kalın (sıcak) çoraplar örüyor.
+orn: გასაღებს ვეძებ. = Anahtarı arıyorum.
+orn: ახლავე მოვალ! = Hemen geliyorum!
+anlat: Konuşma görevi: Evdeki küçük bir “suç” için (biten şampuan, açık kalan ışık, yenen son dilim) iki dakikalık bir mahkeme oyna; üç kişinin sesini de sen yap. Bir cümlede tek bir ek ya da sözcükle ciddileş, açıklamadan geç ve hükümle kapat.
+[dene]
+sec|Sahneyi değiştiren söz hangisidir?|{ქსოვდა}|{ტრიალებს};{მწვანე};{აღიარებს?}|örerdi
+sec|Tanık hangisidir?|{მოწმე}|{ბრალდებული};{ადვოკატი};{მოსამართლე}|gören kişi
+yaz|“Çorap” sözcüğünü Gürcüce yaz.|{წინდა}||{წინდ-ა}
+sirala|“Hepimiz hemen arayalım.”|{ყველამ ახლავე ვეძებოთ.}|{ეძებს}|biz: {ვ-…-თ}
+dinle|{გასაღებს ვეძებ.}|Anahtarı arıyorum.|Anahtarı buldum.;Anahtar kapıda.;Anahtarı kaybettin mi?|{ვეძებ}
+[test]
+esle|Kişiyi görevine eşleştir.|{მოსამართლე}=karar verir;{ადვოკატი}=savunur;{მოწმე}=gördüğünü anlatır;{ბრალდებული}=suçlanır||Mahkeme
+sec|Yargıcın hükmü gerçekte nedir?|bir avutma|bir ceza;bir alay;bir para cezası|{ვეძებოთ ყველამ}
+sirala|“İki çorap girdi, biri çıktı.”|{ორი წინდა შევიდა, ერთი გამოვიდა.}|{წინდები}|sayıdan sonra tekil
+yaz|“Tanık” sözcüğünü Gürcüce yaz.|{მოწმე}||{მო-წმე}
+sec|{ბებია წინდებს ___.} (örüyor)|{ქსოვს}|{ქსოვდა};{მოქსოვა};{ნაქსოვი}|şimdiki
+dinle|{ახლავე მოვალ!}|Hemen geliyorum!|Sonra gelirim!;Hemen gel!;Az önce geldim!|{ახლავე}
+sec|Avukatın “Susuyor. Ama dönüyor.” sözü hangi düzenektir?|makineyi insan gibi anlatmak|geçmişi anmak;kural okumak;özür dilemek|{დუმს}
+sec|{დაკარგული} hangi fiilden gelir?|{დაკარგვა}: yitirmek|{დახატვა}: çizmek;{დაწერა}: yazmak;{დარჩენა}: kalmak|yitirilmiş
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özeti okurken her sözü iki kez söyle: önce kızgın, sonra gülümseyerek. Hangileri iki sese de dayanıyor?
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Seni tembel!;{შე ზარმაცო!}|Param bitti;{ფული გამითავდა}|Konuk gel;{სტუმრად მოდი}|Korkma;{ნუ გეშინია}|Buz gibi;{ყინულივით ცივი}|Kızma, şaka yapıyorum;{ნუ გაბრაზდები, ვხუმრობ}|Hemen geliyorum;{ახლავე მოვალ}
+anlat: Çeviri tuzağı: “Kesmek” Gürcücede ön ekle ayrılır. Ekmeği ortadan ikiye {გაჭრა} (öte yana geçerek). Soğanı ince ince {დაჭრა} (çok parçaya). Dalı ağaçtan {მოჭრა} (kopararak). Konuşmayı, yağmuru ise bıçakla değil başka bir fiille keseriz: {შეწყვეტა}.
+yanlis: “Konuşmayı kesti.” = {ლაპარაკი გაჭრა.}|“Konuşmayı kesti.” = {ლაპარაკი შეწყვიტა.}|konuşma: {შეწყვეტა}
+orn: პური შუაზე გავჭერი. = Ekmeği ortadan kestim.
+orn: ხახვი წვრილად დაჭერი. = Soğanı ince ince doğra.
+orn: ხმელი ტოტი მოვჭერი. = Kuru dalı kestim.
+soz: გავჭერი = (ikiye) kestim
+soz: დაჭერი = doğra, dilimle
+soz: მოვჭერი = (yerinden) kestim
+soz: შეწყვეტა = (süren işi) kesme, bırakma
+oku: ბებიას ნამცხვარი = Ninenin keki
+oku: ბებიამ ნამცხვარი გამოაცხო და სამ შვილიშვილს დაუძახა. = Nine kek pişirdi ve üç torununu çağırdı.
+oku: „ვინც გაჭრის, ნაჭერს ბოლოს აიღებს,“ გამოაცხადა მან. = “Kim keserse dilimini en son o alacak,” diye ilan etti.
+oku: დათომ დანა აიღო, სახაზავიც, და ნამცხვარი ზუსტად სამ ნაწილად გაჭრა. = Dato bıçağı aldı, cetveli de, ve keki tam üç parçaya kesti.
+oku: „და მე?“ იკითხა ბებიამ. = “Ya ben?” diye sordu nine.
+oku: სიჩუმე ჩამოვარდა. მერე სამივემ თავისი ნაჭერი ბებიას თეფშზე დადო. = Sessizlik çöktü. Sonra üçü de kendi dilimini ninenin tabağına koydu.
+oku: ბებიამ დაითვალა, სათვალე გაისწორა და თქვა: „ახლა უსამართლობაა. თქვენ არაფერი გაქვთ.“ = Nine saydı, gözlüğünü düzeltti ve dedi ki: “Şimdi haksızlık oldu. Sizde hiçbir şey yok.”
+oku: და მაგიდის ქვემოდან მეორე ნამცხვარი ამოიღო. = Ve masanın altından ikinci bir kek çıkardı.
+soz: ნამცხვარი = kek, hamur tatlısı
+soz: დანა = bıçak
+soz: სახაზავი = cetvel
+soz: ნაჭერი = dilim, parça
+soz: უსამართლობა = haksızlık
+soz: შვილიშვილი = torun
+soz: დაუძახა = (onu) çağırdı, seslendi
+soz: ქვემოდან = alttan
+anlat: Nine burada da yargıçtır: Kuralı koyar, eksiğini sorar, sonra kendi tuzağını çözer. İkinci kek baştan beri oradadır; sınanan, cetvel değil çocuklardır. “Haksızlık oldu” sözü ters övgüdür: Aferin demenin en ninece yolu.
+anlat: Yazma görevi: Bir büyüğün küçük bir oyunla sınadığı iki ya da üç kişi üzerine on–on iki Gürcüce cümle yaz. Kural baştan söylensin; sonuç kuralı boşa çıkarsın. “Aferin” ya da “iyi” sözcüğünü kullanma. “Kesmek”in en az iki Gürcüce karşılığı geçsin.
+[dene]
+sec|Dato kekte neyi unuttu?|ninenin payını|bıçağı;cetveli;tabakları|{„და მე?“}
+sec|“Kuru dalı kestim.”|{ხმელი ტოტი მოვჭერი.}|{ხმელი ტოტი შევწყვიტე.};{ხმელმა ტოტმა მოვჭერი.};{ხმელ ტოტს დავუძახე.}|yerinden: {მო-}
+sirala|“Soğanı ince ince doğra.”|{ხახვი წვრილად დაჭერი.}|{ხახვს}|buyrukta nesne yalın
+yaz|“Bıçak” sözcüğünü Gürcüce yaz.|{დანა}||dört harf
+dinle|{პური შუაზე გავჭერი.}|Ekmeği ortadan kestim.|Ekmeği dilim dilim doğradım.;Ekmek kesilmiş.;Ekmeği ortaya koydum.|{შუაზე}
+[test]
+esle|“Kesmek”i eşleştir.|ekmeği ikiye={გაჭრა};soğanı ince={დაჭრა};dalı ağaçtan={მოჭრა};konuşmayı={შეწყვეტა}||Dört kesiş
+sec|“Şimdi haksızlık oldu” sözü gerçekte nedir?|gizli bir övgü|bir azar;bir ceza;bir şaka fıkrası|ikinci kek
+sirala|“Nine üç torununu çağırdı.”|{ბებიამ სამ შვილიშვილს დაუძახა.}|{შვილიშვილი}|çağrılan {-ს}
+dinle|{თქვენ არაფერი გაქვთ.}|Sizde hiçbir şey yok.|Size her şey gerek.;Bende bir şey yok.;Sizde ne var?|{არაფერი}
+sec|Cetvel neyin simgesi olabilir?|sayıyla ölçülen adaletin|ninenin öfkesinin;kekin tadının;okulun|{სახაზავი}
+yaz|“Torun” sözcüğünü Gürcüce yaz.|{შვილიშვილი}||{შვილი} iki kez
+sec|{წვიმა ___.} (kesildi, dindi)|{შეწყდა}|{გაიჭრა};{მოიჭრა};{დაიჭრა}|süren iş
+sec|Nine ikinci keki neden sonradan çıkarır?|Önce paylaşıp paylaşmayacaklarını görmek ister.|Unutmuştur.;Kek pişmemiştir.;Torunlar toktur.|sınama
+
+@@
+sec|{შე ___!} (seni yaramaz)|{ცელქო}|{ცელქი};{ცელქს};{ცელქია}|seslenme {-ო}
+esle|Sözcüğü anlamıyla eşleştir.|{წინდა}=çorap;{ცხვირი}=burun;{კვერცხი}=yumurta;{დანა}=bıçak||Yeni sözler
+sirala|“Param dün bitti.”|{ფული გუშინ გამითავდა.}|{ფულს}|biten yalın
+dinle|{ხმით გიცანი.}|Seni sesinden tanıdım.|Sesini duyamadım.;Sesin çok güzel.;Beni tanıdın mı?|{გიცანი}
+sec|{„ეშმაკის მათრახი“} hangi yıl çıkmaya başladı?|1907|1819;1960;1921|“Şeytanın Kırbacı”

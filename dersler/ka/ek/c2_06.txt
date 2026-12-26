@@ -1,0 +1,286 @@
+@ 1
+tablo: Dört parçacık, dört duygu|Parçacık;Duygu|{აკი};sitem|{კი};karşıtlık|{თუნდაც};aza razı olma|{-ღა};azalma
+tablo: {კი} sözünün üç işi|İş;Örnek|evet;{კი, მოვალ.}|karşıtlık;{მე კი დავრჩი.}|ödün;{ლამაზი კი არის, მაგრამ ცივი.}
+anlat: Dört parçacığın dördü de her evde her gün konuşur. Dağınık bir oda, bir anne, bir oğul:
+kon: დედა: აკი თქვი, ოთახს დავალაგებო? = Hani odamı toplayacağım demiştin?
+kon: შვილი: დავალაგე კი, მაგრამ მერე ისევ აირია. = Topladım toplamasına, ama sonra yine karıştı.
+kon: დედა: თავისით? = Kendiliğinden mi?
+kon: შვილი: თავისით. იატაკზე სამი წიგნიღა იყო. = Kendiliğinden. Yerde kala kala üç kitap vardı.
+kon: დედა: ახლა კი ცხრაა. = Şimdiyse dokuz var.
+kon: შვილი: გამრავლდნენ. = Çoğaldılar.
+kon: დედა: თუნდაც ერთი დადე თაროზე. = Hiç olmazsa birini rafa koy.
+kon: შვილი: დავდებ. მხოლოდ ჯერ ბოლომდე წავიკითხავ! = Koyacağım. Yalnız önce sonuna dek okuyacağım!
+anlat: Parçacıkları çıkarıp yeniden oku: “Odamı toplayacağım dedin. Topladım, ama karıştı.” Bilgi aynı kalır; anne sitemini, oğul savunmasını yitirir.
+yanlis: {აკი თქვი, მოვალ?}|{აკი თქვი, მოვალო?}|aktarılan söz: {-ო}
+yanlis: {სამი წიგნებიღა დარჩა.}|{სამი წიგნიღა დარჩა.}|sayıdan sonra tekil
+soz: დალაგება = toplama, düzenleme
+soz: აირია = karıştı, dağıldı
+soz: თავისით = kendiliğinden
+soz: გამრავლდა = çoğaldı
+soz: თარო = raf
+soz: დადე = koy
+soz: ბოლომდე = sonuna dek
+orn: ორი დღეღა დარჩა. = Kala kala iki gün kaldı.
+orn: თუნდაც ერთხელ დამირეკე. = Hiç olmazsa bir kez ara beni.
+orn: კარი თავისით გაიღო. = Kapı kendiliğinden açıldı.
+[dene]
+sec|“Kala kala iki gün” hangisidir?|{ორი დღეღა}|{ორი დღეც};{ორი დღე კი};{თუნდაც ორი დღე}|{-ღა}
+sec|{აკი თქვი, დაგირეკავ___?}|{ო}|{ღა};{ც};{კი}|aktarma eki
+[test]
+sirala|“Hiç olmazsa bir kez ara beni.”|{თუნდაც ერთხელ დამირეკე.}|{აკი}|{თუნდაც}
+esle|Parçacığı duygusuyla eşleştir.|{აკი}=sitem;{კი}=karşıtlık;{თუნდაც}=aza razı olma;{-ღა}=azalma||Küçük sözcükler
+dinle|{კარი თავისით გაიღო.}|Kapı kendiliğinden açıldı.|Kapıyı kendim açtım.;Kapı hiç açılmadı.;Kapıyı biri kapattı.|{თავისით}
+
+@ 2
+tablo: Aynı an, iki ses|Kaside;Yalın lirik|{უბრწყინვალესი ვარსკვლავი};{ვარსკვლავი. ისევ.}|{დიდებული სიჩუმე};{ჩუმად არის.}
+tablo: Çıkar ve dinle|Cümle;Kalan|{მაინც მოხვალ.};inat|{ხომ მოხვალ?};umut|{მოხვალ.};yalnız bilgi
+anlat: Yalın lirik her zaman kitapta durmaz; kimi zaman buzdolabının kapağındadır (bu ders için yazıldı):
+oku: მაცივარზე დედა ფურცლებს ტოვებდა. ორშაბათს: „სუპი ქვაბშია.“ = Annem buzdolabının üstüne kâğıtlar bırakırdı. Pazartesi: “Çorba tencerede.”
+oku: სამშაბათს: „სუპი ისევ ქვაბშია.“ = Salı: “Çorba hâlâ tencerede.”
+oku: ოთხშაბათს: „სუპი ხომ გინახავს?“ = Çarşamba: “Çorbayı gördün, değil mi?”
+oku: ხუთშაბათს: „სუპი მაინც შეჭამე.“ = Perşembe: “Çorbayı yine de ye.”
+oku: პარასკევს ფურცელი აღარ იყო. აღარც სუპი. = Cuma günü artık kâğıt yoktu. Çorba da.
+oku: ქვაბი გარეცხილი იდგა, შიგნით კი ჩემი ფურცელი იდო: „გემრიელი იყო. ხვალაც?“ = Tencere yıkanmış duruyordu, içindeyse benim kâğıdım vardı: “Lezzetliydi. Yarın da mı?”
+anlat: Beş günde yalnız dört küçük sözcük değişir: {ისევ} (hâlâ), {ხომ} (değil mi), {მაინც} (yine de), {-ც} (da). Annenin bekleyişi, kuşkusu ve inadı bunların içindedir. Tek bir sıfat bile kullanmaz; “lezzetli”yi çocuk söyler.
+yanlis: {სუპს შეჭამე.}|{სუპი შეჭამე.}|buyrukta nesne yalın
+yanlis: {სუპი ქვაბზეა.} (tencerenin içinde)|{სუპი ქვაბშია.}|içinde: {-ში}
+soz: მაცივარი = buzdolabı
+soz: ქვაბი = tencere
+soz: ისევ = yine, hâlâ
+soz: შეჭამე = ye, yiyip bitir
+soz: გარეცხილი = yıkanmış
+soz: ტოვებდა = bırakırdı
+soz: ვარსკვლავი = yıldız|foto/2b50
+orn: რძე მაცივარშია. = Süt buzdolabında.
+orn: ისევ წვიმს. = Yine yağmur yağıyor.
+orn: ქვაბი უკვე გარეცხილია. = Tencere yıkanmış bile.
+[dene]
+sec|Annenin perşembe kâğıdında inadı hangi sözcük taşır?|{მაინც}|{ისევ};{ხომ};{სუპი}|yine de
+sec|Çocuk yanıtını nereye bırakır?|tencerenin içine|buzdolabının üstüne;kapıya;masaya|{შიგნით}
+[test]
+sirala|“Çorba hâlâ tencerede.”|{სუპი ისევ ქვაბშია.}|{ქვაბზე}|içinde: {-ში}
+esle|Günü kâğıdın sözüyle eşleştir.|{სამშაბათი}={ისევ};{ოთხშაბათი}={ხომ};{ხუთშაბათი}={მაინც};{პარასკევი}={ხვალაც}||Beş günün küçük sözcükleri
+sec|{რძე ___.} (buzdolabında)|{მაცივარშია}|{მაცივარია};{მაცივარს};{მაცივრით}|{-ში}
+
+@ 3
+tablo: Çiçeklerin takvimi|Çiçek;Yaklaşık ayı|{ენძელა};{თებერვალი}|{ია};{მარტი}|{ყაყაჩო};{მაისი}|{გვირილა};{ივნისი}
+tablo: Dağın üç katı|Kat;Türkçe|{მთის ძირი};dağ eteği|{ფერდობი};yamaç|{მწვერვალი};doruk
+anlat: Karlı bir dağ yolu. Eka doruğa bakıyor, kılavuz yere:
+kon: ეკა: კიდევ შორია? = Daha uzak mı?
+kon: მეგზური: მწვერვალი შორია. ენძელა ახლოსაა. = Doruk uzak. Kardelen yakın.
+kon: ეკა: სად? = Nerede?
+kon: მეგზური: შენს ფეხთან. კინაღამ დააბიჯე. = Ayağının dibinde. Az kalsın basıyordun.
+kon: ეკა: ერთი მოვწყვიტო? = Bir tane koparayım mı?
+kon: მეგზური: მოწყვეტ, მაგრამ სახლამდე ვერ მიიტან. = Koparırsın, ama eve kadar götüremezsin.
+kon: ეკა: მაშ, რა ვქნა? = Peki ne yapayım?
+kon: მეგზური: დაიხარე. = Eğil.
+anlat: Kılavuzun son sözü, {მოკრძალება} sözcüğünün bedendeki karşılığıdır. Çiçeği almaz, övmez; onun boyuna iner. Yalın lirik de tam bunu yapar.
+yanlis: {ენძელას მოვწყვიტე.}|{ენძელა მოვწყვიტე.}|geçmişte nesne yalın
+yanlis: {კინაღამ დავეცემი.}|{კინაღამ დავეცი.}|{კინაღამ} + geçmiş
+soz: მეგზური = kılavuz, yol gösteren
+soz: კინაღამ = az kalsın
+soz: მოწყვეტა = koparma
+soz: დაიხარე = eğil
+soz: მთის ძირი = dağ eteği
+soz: მიიტან = götürürsün
+soz: დააბიჯე = bastın, adım attın
+orn: კინაღამ დავაგვიანე. = Az kalsın geç kalıyordum.
+orn: ყვავილს ნუ მოწყვეტ. = Çiçeği koparma.
+orn: დაიხარე, ჭერი დაბალია. = Eğil, tavan alçak.
+[dene]
+sec|Kılavuz Ekaʼya ne yapmasını söyler?|eğilmesini|koparmasını;koşmasını;dönmesini|{დაიხარე}
+sec|{კინაღამ ___.} (geç kalıyordum)|{დავაგვიანე}|{ვაგვიანებ};{დავაგვიანებ};{დაგვიანება}|geçmiş
+[test]
+sirala|“Çiçeği koparma.”|{ყვავილს ნუ მოწყვეტ.}|{ყვავილი}|şimdiki kökle nesne {-ს}
+esle|Yeri karşılığıyla eşleştir.|{მთის ძირი}=etek;{ფერდობი}=yamaç;{მწვერვალი}=doruk;{ჭერი}=tavan||Aşağı ve yukarı
+sec|Karı delip ilk açan çiçek hangisidir?|{ენძელა}|{ყაყაჩო};{გვირილა};{ვარდი}|kardelen
+
+@ 4
+tablo: Aynı cümle, üç yük|Yükün yeri;Duyulan|{ხომ};endişe|{მოხვალ};istek|duraklama;bekleyiş
+tablo: Sesin üç katı|Fiil;Türkçe|{ჩურჩულებს};fısıldıyor|{ლაპარაკობს};konuşuyor|{ყვირის};bağırıyor
+anlat: Provadan sonra dinleti akşamı geldi (bu ders için yazıldı):
+oku: კონცერტის საღამოს მიკროფონი გაფუჭდა. = Dinleti akşamı mikrofon bozuldu.
+oku: დარბაზში ორასი კაცი იყო. ირაკლი გაფითრდა. = Salonda iki yüz kişi vardı. İrakliʼnin yüzü soldu.
+oku: თამარი სცენაზე გავიდა და ჩურჩულით თქვა: „ხომ მოხვალ?“ = Tamar sahneye çıktı ve fısıltıyla dedi: “Geleceksin, değil mi?”
+oku: ბოლო რიგმა ვერ გაიგონა და წინ დაიხარა. მერე სხვებიც დაიხარნენ. = Son sıra duyamadı ve öne eğildi. Sonra ötekiler de eğildi.
+oku: ისეთი სიჩუმე ჩამოვარდა, რომ კედლის საათი ისმოდა. = Öyle bir sessizlik çöktü ki duvar saati duyuluyordu.
+oku: მას შემდეგ იმ დარბაზში მიკროფონი აღარავის უთხოვია. = O günden sonra o salonda kimse mikrofon istemedi.
+anlat: {სიჩუმე ჩამოვარდა}: Gürcücede sessizlik “yukarıdan düşer”; Türkçede “çöker”. İki dil de sessizliğe ağırlık verir. Bozulan aygıt, İrakliʼnin provada anlatamadığı dersi bir dakikada anlatır.
+yanlis: {ორასი კაცები იყო.}|{ორასი კაცი იყო.}|sayıdan sonra tekil
+yanlis: {თამარმა სცენაზე გავიდა.}|{თამარი სცენაზე გავიდა.}|giden yalın
+soz: გაფუჭდა = bozuldu
+soz: გაფითრდა = yüzü soldu
+soz: ჩურჩული = fısıltı
+soz: ყვირის = bağırıyor
+soz: ისმოდა = duyuluyordu
+soz: წინ = öne, önde
+soz: კონცერტი = konser, dinleti
+orn: ჩემი ტელეფონი გაფუჭდა. = Telefonum bozuldu.
+orn: ნუ ყვირი, მესმის. = Bağırma, duyuyorum.
+orn: ოთახში სიჩუმე ჩამოვარდა. = Odaya sessizlik çöktü.
+[dene]
+sec|Mikrofon bozulunca izleyiciler ne yaptı?|öne eğildiler|salondan çıktılar;bağırdılar;alkışladılar|{წინ დაიხარა}
+sec|En alçak ses hangi fiildedir?|{ჩურჩულებს}|{ლაპარაკობს};{ყვირის};{მღერის}|fısıltı
+[test]
+sirala|“Telefonum dün bozuldu.”|{ჩემი ტელეფონი გუშინ გაფუჭდა.}|{ტელეფონმა}|bozulan yalın
+esle|Sözü eşleştir.|{ჩურჩული}=fısıltı;{სიჩუმე}=sessizlik;{ყვირილი}=bağırış;{კონცერტი}=dinleti||Ses
+dinle|{ნუ ყვირი, მესმის.}|Bağırma, duyuyorum.|Bağır, duymuyorum.;Beni duyuyor musun?;Sessizce konuş.|{ნუ}
+
+@ 5
+tablo: İki baskı|Birinci;İkinci|{მოხვალ.};{მოხვალ ხომ?}|{თოვლი დნება.};{თოვლი კი დნება.}|{ია ამოვიდა.};{ია მაინც ამოვიდა.}
+tablo: Yayın masasının fiilleri|Fiil;Türkçe|{წაშალა};sildi|{გაასწორა};düzeltti|{დაამატა};ekledi|{დაბეჭდა};bastı
+anlat: Bir yıl sonra. Ninoʼnun masasında artık genç bir yönetmen oturuyor (konuşma bu ders için yazıldı):
+kon: ახალი რედაქტორი: ეს სიტყვა ზედმეტია. წავშალო? = Bu sözcük fazla. Sileyim mi?
+kon: ნინო: რომელი? = Hangisi?
+kon: ახალი რედაქტორი: „კიდევ“. „კიდევ ერთი ჭიქა დავდგი.“ = “Daha.” “Bir bardak daha koydum.”
+kon: ნინო: ვინ წერს? = Kim yazıyor?
+kon: ახალი რედაქტორი: ერთი მოხუცი, ბოლო სახლიდან. მარტო ცხოვრობს. = Yaşlı biri, son evden. Yalnız yaşıyor.
+kon: ნინო: და მეორე ჭიქა ვისთვის არის? = Peki ikinci bardak kimin için?
+kon: ახალი რედაქტორი: ... არ წავშლი. = ... Silmeyeceğim.
+kon: ნინო: თაფლი თაროზეა. ერთი კოვზი კიდევ არის. = Bal rafta. Bir kaşık daha var.
+anlat: Nino yanıt vermez, üç soru sorar: Hangisi? Kim? Kimin için? Küçük sözcüğü tartmanın yolu budur. Son cümlede {კიდევ} bu kez kendi ağzındadır; bal kavanozu da, ders de henüz bitmemiştir.
+yanlis: {სიტყვას წავშალე.}|{სიტყვა წავშალე.}|geçmişte nesne yalın
+yanlis: {მეორე ჭიქა ვინ არის?} (kimin için)|{მეორე ჭიქა ვისთვის არის?}|için: {-თვის}
+soz: კიდევ = daha, bir daha
+soz: წავშალო = sileyim
+soz: დავდგი = (ayakta) koydum
+soz: კოვზი = kaşık
+soz: გაასწორა = düzeltti
+soz: დაბეჭდა = bastı
+soz: ვისთვის = kimin için
+orn: კიდევ ერთი კითხვა მაქვს. = Bir sorum daha var.
+orn: შეცდომა გაასწორე. = Yanlışı düzelt.
+orn: ვისთვის იყიდე ეს ყვავილი? = Bu çiçeği kimin için aldın?
+[dene]
+sec|Yaşlı kişinin öyküsünü hangi sözcük ele verir?|{კიდევ}|{ჭიქა};{ერთი};{დავდგი}|ikinci bardak
+sec|{___ იყიდე ეს?} (kimin için)|{ვისთვის}|{ვისი};{ვის};{ვინ}|{-თვის}
+[test]
+sirala|“Bir sorum daha var.”|{კიდევ ერთი კითხვა მაქვს.}|{მყავს}|cansız: {მაქვს}
+esle|Fiili eşleştir.|{წაშალა}=sildi;{გაასწორა}=düzeltti;{დაამატა}=ekledi;{დაბეჭდა}=bastı||Yayın masası
+sec|Nino genç yönetmene doğru kararı nasıl verdirir?|Soru sorarak|Azarlayarak;Kendisi yazarak;Kuralı okuyarak|{ვისთვის?}
+
+@ 6
+tablo: Bir soğanın yolu|Durak;Ne olur?|orman, tarla kıyısı;toplanır|bilim insanı;sayar, sınır önerir|gümrük;belgesine bakılır|uzak bir bahçe;şubatta açar
+tablo: Türkçede “soğan”, Gürcücede iki söz|Gürcüce;Nerede?|{ხახვი};mutfakta|{ბოლქვი};bahçede
+kultur: Karı delen o küçük çiçeğin bir de pasaportu var! {ენძელა}ʼnın Karadeniz çevresinde yetişen parlak yeşil yapraklı bir türü (Galanthus woronowii) Gürcistanʼdan dünyaya satılır; soğanların çoğu Hollandaʼya gider. Türün ticareti, soyu korunması gereken canlılar için yapılan uluslararası sözleşmeyle (CITES) denetlenir: Uzmanlar doğadaki çiçekleri sayar, ona göre yıllık bir üst sınır belirlenir. Bu sınır yıllarca on beş milyon yabani soğandı. Toplama işi yoksul köylerde yüzlerce aileye gelir sağlıyor. Uzak bir bahçede şubatta açan kardelen, belki de bir Gürcü mısır tarlasının kıyısından yola çıkmıştır.
+anlat: Gümrükte kısa bir konuşma (kişiler düşseldir, bu ders için yazıldı):
+kon: მებაჟე: ყუთში რა არის? = Kutuda ne var?
+kon: მგზავრი: გაზაფხული. = İlkbahar.
+kon: მებაჟე: უფრო ზუსტად, თუ შეიძლება. = Daha kesin, lütfen.
+kon: მგზავრი: ათასი ბოლქვი. ენძელა. აი, საბუთები. = Bin soğan. Kardelen. İşte belgeler.
+kon: მებაჟე: ხახვს ჰგავს. ცოცხალია? = Yemeklik soğana benziyor. Canlı mı?
+kon: მგზავრი: სძინავს. თებერვალში გაიღვიძებს. = Uyuyor. Şubatta uyanacak.
+kon: მებაჟე: და თუ არ გაიღვიძა? = Ya uyanmazsa?
+kon: მგზავრი: მაინც გაიღვიძებს. = Yine de uyanır.
+anlat: Yolcunun iki yanıtı şiirdir: “ilkbahar” ve “yine de”. Arada kalanlar ise belge. Gümrükçü kesinlik ister, çiçek inat eder; {მაინც} burada da işini yapar.
+yanlis: {ხახვი ჰგავს.}|{ხახვს ჰგავს.}|benzenen {-ს}
+yanlis: {ათასი ბოლქვები}|{ათასი ბოლქვი}|sayıdan sonra tekil
+soz: ბოლქვი = çiçek soğanı
+soz: ხახვი = soğan (yemeklik)
+soz: მებაჟე = gümrükçü
+soz: საბუთი = belge; kanıt
+soz: ჰგავს = benziyor
+soz: გაიღვიძებს = uyanacak
+soz: მგზავრი = yolcu
+orn: დედას ჰგავხარ. = Annene benziyorsun.
+orn: საბუთები მაჩვენეთ, თუ შეიძლება. = Belgeleri gösterin lütfen.
+orn: ბავშვმა უკვე გაიღვიძა. = Çocuk uyandı bile.
+[dene]
+sec|Kardelen soğanlarının satışı neden sınırlıdır?|Doğadaki tür korunsun diye|Soğan acı olduğu için;Çiçek kokmadığı için;Kutular küçük olduğu için|üst sınır
+sec|Bahçeye dikilen soğan hangisidir?|{ბოლქვი}|{ხახვი};{ნიორი};{თესლი}|çiçek soğanı
+[test]
+sirala|“Belgeleri gösterin lütfen.”|{საბუთები მაჩვენეთ, თუ შეიძლება.}|{საბუთებს}|buyrukta nesne yalın
+esle|Durağı işiyle eşleştir.|orman=toplanır;uzman=sayar;gümrük=belgeye bakar;bahçe=açar||Soğanın yolu
+sec|{შენ მამას ___.} (benziyorsun)|{ჰგავხარ}|{ჰგავს};{გავს};{ჰგავარ}|sen: {-ხარ}
+
+@ 7|Yazma|Beşinci sürüm
+anlat: Uzun zamandır konuşmadığı arkadaşına ileti yazan biri. Dördünü siler, beşincisini gönderir. Ne eksilir, ne artar? (Bu ders için yazıldı.)
+oku: პირველი ვარიანტი: დიდი ხანია, არ გვილაპარაკია. ძალიან, ძალიან მენატრები. = Birinci sürüm: Uzun zamandır konuşmadık. Seni çok, çok özlüyorum.
+oku: მეორე ვარიანტი: დიდი ხანია, არ გვილაპარაკია. = İkinci sürüm: Uzun zamandır konuşmadık.
+oku: მესამე ვარიანტი: აკი თქვი, დაგირეკავო? = Üçüncü sürüm: Hani arayacağım demiştin?
+oku: მეოთხე ვარიანტი: შენს ქუჩაზე ვიყავი. შუქი კი ენთო. = Dördüncü sürüm: Senin sokağındaydım. Işıksa yanıyordu.
+oku: მეხუთე ვარიანტი გავაგზავნე: შენი სკამი მაინც აქ დგას. = Beşinci sürümü gönderdim: Sandalyen yine de burada duruyor.
+oku: ათ წუთში კარზე დააკაკუნეს. = On dakika içinde kapı çalındı.
+soz: დიდი ხანია = uzun zamandır
+soz: მენატრები = seni özlüyorum
+soz: შუქი = ışık
+soz: ენთო = yanıyordu
+soz: შეტყობინება = ileti, mesaj
+soz: გავაგზავნე = gönderdim
+soz: ვარიანტი = sürüm, seçenek
+soz: გვილაპარაკია = konuşmuşuz
+tablo: Beş sürümün sesi|Sürüm;Ses|birinci;yığma sıfat|üçüncü;sitem|dördüncü;suçlama|beşinci;açık kapı
+tablo: Söyleme, göster|Söyleyen;Gösteren|{ძალიან მენატრები};{შენი სკამი აქ დგას}|{რატომ არ დამირეკე?};{შუქი კი ენთო}
+anlat: Beşinci sürümde “özlemek” yoktur, “sen” ve “ben” bile neredeyse yoktur. Bir nesne ({სკამი}) ve bir parçacık ({მაინც}) vardır. Arkadaş gerisini kendisi tamamlar ve gelir. Okura bırakılan boşluk, onu yola çıkaran şeydir.
+yanlis: {შენ მენატრება.}|{შენ მენატრები.}|özlenen sen: {-ები}
+yanlis: {კარს დააკაკუნეს.}|{კარზე დააკაკუნეს.}|kapıya: {-ზე}
+orn: დიდი ხანია, აქ ვცხოვრობ. = Uzun zamandır burada yaşıyorum.
+orn: შენი შეტყობინება მივიღე. = İletini aldım.
+orn: შუქი ჩააქრე, თუ შეიძლება. = Işığı söndür lütfen.
+anlat: Yazma görevi: Uzun zamandır görüşmediğin gerçek ya da düşsel birine beş sürüm yaz. Birincisi en uzun, beşincisi en çok beş Gürcüce sözcük olsun; beşincide bir nesne ve bir parçacık bulunsun ({ხომ, კი, მაინც, კიდევ, -ღა}). Altına üç cümleyle yaz: Neyi neden sildin?
+[dene]
+sec|Gönderilen sürümde özlemi ne taşır?|boş duran bir sandalye|“çok” sözcüğü;bir soru;bir tarih|{სკამი}
+sec|Sitemli sürüm hangisidir?|{აკი თქვი, დაგირეკავო?}|{ძალიან მენატრები.};{შენი სკამი აქ დგას.};{დიდი ხანია.}|{აკი}
+yaz|“Işık” sözcüğünü Gürcüce yaz.|{შუქი}||{შუქ-ი}
+sirala|“Uzun zamandır burada yaşıyorum.”|{დიდი ხანია, აქ ვცხოვრობ.}|{ვცხოვრობდი}|Türkçedeki gibi şimdiki zaman
+dinle|{შენი შეტყობინება მივიღე.}|İletini aldım.|İletini sildim.;Bana ileti gönder.;İletini anlamadım.|{მივიღე}
+[test]
+esle|Sürümü sesiyle eşleştir.|birinci=yığma sıfat;üçüncü=sitem;dördüncü=suçlama;beşinci=açık kapı||Beş sürüm
+sec|{შენ ძალიან ___.}|{მენატრები}|{მენატრება};{ვენატრები};{გენატრები}|özlenen sen
+sirala|“Işığı söndür lütfen.”|{შუქი ჩააქრე, თუ შეიძლება.}|{შუქს}|buyrukta nesne yalın
+yaz|“İleti” sözcüğünü Gürcüce yaz.|{შეტყობინება}||{შე-ტყობ-ინება}
+sec|“Söyleme, göster” ne demektir?|Duyguyu bir ayrıntıyla sezdir.|Hiç yazma.;Resim yapıştır.;Duygunun adını yinele.|{სკამი}
+dinle|{ათ წუთში კარზე დააკაკუნეს.}|On dakika içinde kapı çalındı.|On dakika kapıda bekledim.;Kapı on dakika açık kaldı.;Onuncu kapıyı çaldılar.|{დააკაკუნეს}
+sec|Sürümler ilerledikçe hangisi olur?|Sıfat azalır, etki artar.|Cümleler uzar.;Sitem artar ve kalır.;Yeni kişiler gelir.|azaltarak yazmak
+sec|{დიდი ხანია, ის აქ ___.}|{მუშაობს}|{მუშაობდეს};{იმუშავებს};{იმუშავა}|sürüyor: şimdiki
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özetteki her sözü bir kez parçacığıyla, bir kez parçacıksız söyle. Ne eksildi?
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Kala kala iki gün;{ორი დღეღა}|Hani söylemiştin?;{აკი თქვი?}|Hiç olmazsa bir kez;{თუნდაც ერთხელ}|Az kalsın düşüyordum;{კინაღამ დავეცი}|Bir tane daha;{კიდევ ერთი}|Kimin için?;{ვისთვის?}|Uzun zamandır;{დიდი ხანია}
+anlat: Çeviri tuzağı: Türkçenin en küçük ama en çok iş gören sözcüklerinden biri “hiç”tir; Gürcücede dörde bölünür. Zaman için olumsuz cümlede {არასოდეს}. Soruda {ოდესმე}. “Tümüyle, hiç mi hiç” için {საერთოდ}. Nesne için {არაფერი}.
+yanlis: “Hiç kar gördün mü?” = {არასოდეს გინახავს თოვლი?}|“Hiç kar gördün mü?” = {ოდესმე გინახავს თოვლი?}|soruda: {ოდესმე}
+orn: ოდესმე ბათუმში ყოფილხარ? = Hiç Batumʼda bulundun mu?
+orn: ყავას საერთოდ არ ვსვამ. = Hiç kahve içmem.
+orn: ამ დღეს არასოდეს დავივიწყებ. = Bu günü hiç unutmayacağım.
+soz: ოდესმე = (soruda) hiç; bir gün
+soz: არასოდეს = hiçbir zaman, asla
+soz: საერთოდ = hiç mi hiç, tümüyle; genel olarak
+soz: არაფერი = hiçbir şey
+oku: ერთი ასო = Bir harf
+oku: ილიას სიკვდილის შემდეგ სოფელმა მისი საყვარელი სკამი შეღება და ზედ დააწერა: „აქ ილია იჯდა“. = İliaʼnın ölümünden sonra köy onun sevdiği bankı boyadı ve üstüne yazdı: “Burada İlia otururdu.”
+oku: მეორე დღეს მისი ცოლი, მარო, მხატვართან მივიდა. „ერთი ასო აკლია,“ უთხრა მან. = Ertesi gün eşi Maro, yazıyı yapan ressama gitti. “Bir harf eksik,” dedi.
+oku: მხატვარმა წარწერა სამჯერ წაიკითხა. შეცდომა ვერ იპოვა. = Ressam yazıyı üç kez okudu. Yanlış bulamadı.
+oku: მარომ ფუნჯი აიღო და სახელის ბოლოში ერთი პატარა ასო მიუწერა. = Maro fırçayı aldı ve adın sonuna küçük bir harf ekledi.
+oku: „აქ ილიაც იჯდა.“ = “Burada İlia da otururdu.”
+oku: „ორმოცდაათი წელი გვერდით ვეჯექი,“ თქვა მან და დაჯდა. = “Elli yıl yanında oturdum,” dedi ve oturdu.
+soz: შეღება = boyadı
+soz: წარწერა = yazı, yazıt
+soz: ფუნჯი = fırça
+soz: მიუწერა = (sonuna) ekleyip yazdı
+soz: გვერდით = yanında, yan yana
+soz: ვეჯექი = (yanında) otururdum
+soz: ასო = harf
+anlat: Eklenen harf {ც}: Gürcücenin en küçük parçacığı, “de, da”. Bir anıt cümlesini bir evlilik öyküsüne çevirir. Maro yakınmaz, düzeltme ister. Türkçede de fark tek hecededir: “İlia otururdu” ve “İlia da otururdu”.
+anlat: Yazma görevi: Sıradan bir tabela, not ya da levha düşün. Biri ona tek bir harf ya da parçacık eklesin ve anlam bütünüyle değişsin. On–on iki Gürcüce cümle; eklenen sözcüğün anlamını kimse açıklamasın.
+[dene]
+sec|Maro adın sonuna hangi harfi ekledi?|{ც}|{ს};{ო};{მ}|“de, da”
+sec|“Hiç kahve içmem.”|{ყავას საერთოდ არ ვსვამ.}|{ყავას ოდესმე ვსვამ.};{ყავა არაფერი ვსვამ.};{ყავას მაინც ვსვამ.}|{საერთოდ}
+sirala|“Hiç Batumʼda bulundun mu?”|{ოდესმე ბათუმში ყოფილხარ?}|{არასოდეს}|soruda: {ოდესმე}
+yaz|“Fırça” sözcüğünü Gürcüce yaz.|{ფუნჯი}||{ფუნჯ-ი}
+dinle|{მხატვარმა შეცდომა ვერ იპოვა.}|Ressam yanlış bulamadı.|Ressam yanlış yaptı.;Ressam yanlışı düzeltti.;Ressamı bulamadılar.|{ვერ}
+[test]
+esle|“Hiç”i eşleştir.|soruda={ოდესმე};hiçbir zaman={არასოდეს};hiç mi hiç={საერთოდ};hiçbir şey={არაფერი}||Dört “hiç”
+sec|Eklenen harf öyküye neyi getirir?|yanında oturan eşi|yeni bir bankı;ressamın adını;bir tarihi|{ილიაც}
+sirala|“Bu günü hiç unutmayacağım.”|{ამ დღეს არასოდეს დავივიწყებ.}|{ოდესმე}|olumsuz: {არასოდეს}
+dinle|{აქ ილიაც იჯდა.}|Burada İlia da otururdu.|Burada yalnız İlia otururdu.;İlia burada oturmazdı.;Burada kim otururdu?|{-ც}
+sec|Maro neden “bir harf eksik” der?|Kendisi yazıda yoktur.|Ad yanlış yazılmıştır.;Boya akmıştır.;Tarih unutulmuştur.|{გვერდით}
+yaz|“Harf” sözcüğünü Gürcüce yaz.|{ასო}||üç harf
+sec|{დღეს ___ არ მიჭამია.} (hiçbir şey)|{არაფერი}|{ოდესმე};{არასოდეს};{საერთო}|nesne
+sec|{მე ___ ვარ ექიმი.} (ben de)|{-ც}: {მეც}|{-ღა}: {მეღა};{-ო}: {მეო};{-ვე}: {მევე}|“de, da”
+
+@@
+sec|{აკი თქვი, ___?} (geleceğim diye)|{მოვალო}|{მოვალ};{მოხვალ};{მოვიდა}|aktarma {-ო}
+esle|Sözcüğü anlamıyla eşleştir.|{მაცივარი}=buzdolabı;{საბუთი}=belge;{ფუნჯი}=fırça;{შუქი}=ışık||Yeni sözler
+sirala|“Kala kala iki gün kaldı.”|{მხოლოდ ორი დღეღა დარჩა.}|{დღეები}|sayıdan sonra tekil
+dinle|{კინაღამ დავაგვიანე.}|Az kalsın geç kalıyordum.|Hiç geç kalmadım.;Yine geç kaldım.;Geç kalma lütfen.|{კინაღამ}
+sec|Gürcistanʼdan soğanı dünyaya satılan küçük çiçek hangisidir?|{ენძელა}|{ყაყაჩო};{გვირილა};{ვარდი}|kardelen

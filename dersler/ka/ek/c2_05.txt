@@ -1,0 +1,288 @@
+@ 1
+tablo: Kararın üç gücü|Söz;Gücü|{ვამჯობინებ};kendi yeğlemem|{ჯობს};herkese öğüt|{ღირს};emeğe değer
+tablo: Bırakmanın üç fiili|Fiil;Türkçe|{დავთმო};ödün vereyim|{დავტოვო};bırakayım, kalsın|{უარი ვთქვა};geri çevireyim
+anlat: Çevirmenin tartısı her taşınmada da kurulur. Araba küçük, eşya çok. Nato ile Levan karar veriyor:
+kon: ნატო: მანქანა პატარაა. რას ვტოვებთ? = Araba küçük. Neyi bırakıyoruz?
+kon: ლევანი: ვამჯობინებ, მაგიდა დავტოვოთ. = Masayı bırakmamızı yeğlerim.
+kon: ნატო: და სკამები? = Ya sandalyeler?
+kon: ლევანი: სკამები მაგიდის გარეშე რად გვინდა? = Masasız sandalyeyi ne yapacağız?
+kon: ნატო: დასაჯდომად. მაგიდა იატაკიც შეიძლება იყოს. = Oturmaya. Masa, yer de olabilir.
+kon: ლევანი: მაშინ ჯობს, იატაკზე დავსხდეთ და სკამებიც დავტოვოთ. = O zaman yere oturmamız, sandalyeleri de bırakmamız daha iyi.
+kon: ნატო: და ბებიის სარკე? = Ya ninenin aynası?
+kon: ლევანი: სარკეს არ დავთმობ. თუნდაც ხელით წავიღო. = Aynadan vazgeçmem. Elimde götürsem bile.
+anlat: Levan işe yarayanı bırakır, işe yaramayanı kucağına alır. Şiir çevirisinde de böyledir: En “gereksiz” görünen ayrıntı çoğu kez dizenin aynasıdır.
+yanlis: {ვამჯობინებ, წავალ.}|{ვამჯობინებ, წავიდე.}|yeğleme + istek kipi
+yanlis: {ჯობს, დარჩება.}|{ჯობს, დარჩეს.}|öğüt + istek kipi
+soz: სარკე = ayna
+soz: იატაკი = yer, döşeme
+soz: სკამი = sandalye|foto/1fa91
+soz: დავტოვოთ = bırakalım
+soz: დასაჯდომად = oturmak için
+soz: ღირს = değer; (fiyatı) tutar
+soz: უარი = ret, hayır yanıtı
+orn: ჯობს, ფეხით წავიდეთ. = Yürüyerek gitmemiz daha iyi.
+orn: ამ წიგნის წაკითხვა ღირს. = Bu kitap okunmaya değer.
+orn: ვამჯობინებ, სახლში დავრჩე. = Evde kalmayı yeğlerim.
+[dene]
+sec|Levan hangi eşyadan vazgeçmez?|{სარკე}|{მაგიდა};{სკამი};{მანქანა}|elinde bile götürür
+sec|{ჯობს, ფეხით ___.} (gidelim)|{წავიდეთ}|{მივდივართ};{წავალთ};{წავედით}|istek kipi
+[test]
+sirala|“Evde kalmayı yeğlerim.”|{ვამჯობინებ, სახლში დავრჩე.}|{დავრჩები}|istek kipi
+esle|Sözü gücüyle eşleştir.|{ვამჯობინებ}=kendi yeğlemem;{ჯობს}=öğüt;{ღირს}=emeğe değer;{უარი}=ret||Karar sözleri
+sec|“Bu kitap okunmaya değer.”|{ამ წიგნის წაკითხვა ღირს.}|{ამ წიგნს წაკითხვა უნდა.};{ეს წიგნი წაიკითხა.};{ამ წიგნს ვერ ვკითხულობ.}|{ღირს}
+
+@ 2
+tablo: Dört uyak, dört çift|Tür;Örnek|{სრული};{ცივი – სხივი}|{არასრული};{წიგნი – ჩიტი}|{ზმნური};{მივდივარ – მოვდივარ}|{მოულოდნელი};{ღამე – მე}
+tablo: Kayıp ve ödeme|Yiten;Ödeyen|uyak;dize içi ses|ölçü;durak|ses oyunu;keskin imge|sözcük oyunu;yeni bir oyun
+anlat: Uyak yalnız şiirde yaşamaz; tabelada, ninnide, satıcının ağzında da yaşar. Batumʼda bir dondurmacı (öykü bu ders için yazıldı):
+oku: ბათუმში, პატარა ქუჩაზე, ნაყინის დუქანს აბრა ჰქონდა: „ნაყინი ცივი, გემო კი სხივი“. = Batumʼda, küçük bir sokakta, dondurmacının bir tabelası vardı: “Dondurma soğuk, tadıysa bir ışın.”
+oku: პატრონმა თურქი სტუმრებისთვის თარგმანი შეუკვეთა. = Sahibi, Türk konuklar için bir çeviri ısmarladı.
+oku: პირველი თარგმანი ზუსტი იყო. არავის გაუღიმია. = İlk çeviri kesindi. Kimse gülümsemedi.
+oku: მეორე თარგმანში სხივი აღარ იყო. სამაგიეროდ, იქ თოვლი და გაზაფხული ერთმანეთს ერითმებოდა. = İkinci çeviride ışın artık yoktu. Onun yerine kar ile bahar birbirine uyaklanıyordu.
+oku: „სხივი სად წავიდა?“ იკითხა პატრონმა. = “Işın nereye gitti?” diye sordu sahibi.
+oku: „რიგში დგას,“ უპასუხა მთარგმნელმა და ფანჯარაზე მიუთითა. = “Kuyrukta duruyor,” diye yanıtladı çevirmen ve pencereyi gösterdi.
+anlat: İkinci çeviri şöyleydi: “Dondurması kar, tadı bahar.” Işın gitti; uyak, serinlik ve gülümseme kaldı. Çevirmen kaybı gizlemez, neyle ödediğini gösterir: dolu bir kuyrukla!
+yanlis: {ნაყინს ცივია.}|{ნაყინი ცივია.}|özne yalın
+yanlis: {პატრონი იკითხა.}|{პატრონმა იკითხა.}|soran {-მა}
+soz: ნაყინი = dondurma
+soz: აბრა = tabela
+soz: გემო = tat
+soz: სხივი = ışın
+soz: პატრონი = sahip
+soz: სამაგიეროდ = onun yerine, buna karşılık
+soz: რიგი = sıra, kuyruk
+soz: მიუთითა = işaret etti, gösterdi
+orn: ამ ნაყინს კარგი გემო აქვს. = Bu dondurmanın tadı güzel.
+orn: რიგში ვდგავართ. = Kuyrukta duruyoruz.
+orn: აბრა შორიდან ჩანს. = Tabela uzaktan görünüyor.
+[dene]
+sec|İkinci çeviri ışını neyle ödedi?|yeni bir uyakla|dipnotla;daha uzun cümleyle;resimle|kar – bahar
+sec|{ცივი} sözüne tam uyak hangisidir?|{სხივი}|{თოვლი};{აბრა};{გემო}|{-ივი}
+[test]
+sirala|“Tabela uzaktan görünüyor.”|{აბრა შორიდან ჩანს.}|{აბრას}|görünen yalın
+esle|Yiteni ödeyenle eşleştir.|uyak=dize içi ses;ölçü=durak;ses oyunu=keskin imge;sözcük oyunu=yeni oyun||Telafi
+dinle|{რიგში ვდგავართ.}|Kuyrukta duruyoruz.|Kuyruk çok uzun.;Sıra bize geldi.;Kuyruktan çıktık.|{რიგში}
+
+@ 3
+tablo: İyi eleştirinin üç basamağı|Basamak;Cümle|gör;{მეორე სტრიქონი გრძელია.}|açıkla;{იქ ორი ზმნაა.}|öner;{ერთი ამოიღე.}
+tablo: Karşıt nitelikler|Övgü;Eleştiri|{ბუნებრივი};{ხელოვნური}|{მსუბუქი};{მძიმე}|{ზუსტი};{ბუნდოვანი}
+anlat: Eleştiri dili mutfakta öğrenilir. İki kız kardeş, bir tencere çorba:
+kon: თეა: სუპი ცუდია. = Çorba kötü.
+kon: ნინო: ეს შეფასება არ არის, ეს განაჩენია. = Bu değerlendirme değil, hüküm.
+kon: თეა: კარგი. სუპი მძიმეა. = Peki. Çorba ağır.
+kon: ნინო: სად? = Neresinde?
+kon: თეა: ბოლოში. ნიორი ყველაფერს ფარავს. = Sonunda. Sarımsak her şeyi örtüyor.
+kon: ნინო: და რას მირჩევ? = Peki bana ne öğütlersin?
+kon: თეა: ნიორი ბოლოს კი არა, თავიდან ჩაყარე. = Sarımsağı sonda değil, baştan at.
+kon: ნინო: აი, ახლა კრიტიკოსი ხარ. კიდევ გინდა? = İşte şimdi eleştirmensin. Daha ister misin?
+kon: თეა: ორი თეფში. = İki tabak.
+anlat: Tea “kötü”den “ağır”a, oradan “sarımsak sonda”ya iner: hükümden niteliğe, nitelikten yere, yerden öneriye. Şiir çevirisi için de aynı dört adım geçerlidir. Ve gerçek eleştirmen ikinci tabağı ister!
+yanlis: {ნიორს ყველაფერს ფარავს.}|{ნიორი ყველაფერს ფარავს.}|örten yalın
+yanlis: {რა მირჩევ?}|{რას მირჩევ?}|öğütlenen {-ს}
+soz: სუპი = çorba
+soz: ნიორი = sarımsak
+soz: ფარავს = örtüyor
+soz: მირჩევ = bana öğütlersin
+soz: ბუნდოვანი = bulanık, belirsiz
+soz: მსუბუქი = hafif
+soz: ამოიღე = (içinden) çıkar
+soz: თეფში = tabak
+orn: ექიმმა დასვენება მირჩია. = Hekim bana dinlenmeyi öğütledi.
+orn: თოვლი ქალაქს ფარავს. = Kar kenti örtüyor.
+orn: ეს ახსნა ბუნდოვანია. = Bu açıklama bulanık.
+[dene]
+sec|Hangisi değerlendirme değil, hükümdür?|{სუპი ცუდია.}|{ნიორი ბევრია.};{ბოლოში მძიმეა.};{თავიდან ჩაყარე.}|yer göstermez
+sec|{ზუსტი} sözünün karşıtı hangisidir?|{ბუნდოვანი}|{მსუბუქი};{ბუნებრივი};{გემრიელი}|bulanık
+[test]
+sirala|“Kar bütün kenti örtüyor.”|{თოვლი მთელ ქალაქს ფარავს.}|{თოვლს}|örten yalın
+esle|Karşıtları eşleştir.|{ბუნებრივი}={ხელოვნური};{მსუბუქი}={მძიმე};{ზუსტი}={ბუნდოვანი};{კარგი}={ცუდი}||Nitelikler
+sec|{ექიმმა დასვენება ___.}|{მირჩია}|{მირჩევ};{ვურჩევ};{რჩევა}|geçmiş, bana
+
+@ 4
+tablo: Sürümü amaç seçer|Yer;Seçilen|{ბავშვების წიგნი};anlaşılır olan|{სცენა};ritimli olan|{გაკვეთილი};notlu olan
+tablo: Savunmanın bağları|Söz;İşi|{პირველ რიგში};ilk olarak|{მეორე მხრივ};öte yandan|{გააჩნია};duruma bağlı
+anlat: Yarışma bitti, ama tartı evde de çalışıyor (bu ders için yazıldı):
+oku: კონკურსის შემდეგ ჟიურის წევრმა ორივე ვარიანტი სახლში წაიღო. = Yarışmadan sonra jüri üyesi iki sürümü de eve götürdü.
+oku: ექვსი წლის შვილს პირველი წაუკითხა. ბავშვმა ცხენი დახატა: ოთხი ფეხი, დიდი თვალი. = Altı yaşındaki çocuğuna birincisini okudu. Çocuk bir at çizdi: dört ayak, büyük bir göz.
+oku: მერე მეორე წაუკითხა. ბავშვმა ხატვა შეწყვიტა, ადგა და ოთახში სირბილი დაიწყო. = Sonra ikincisini okudu. Çocuk çizmeyi bıraktı, kalktı ve odada koşmaya başladı.
+oku: დედამ ფურცელზე ორი შენიშვნა ჩაწერა: „პირველი ჩანს. მეორე მირბის.“ = Annesi kâğıda iki not düştü: “Birincisi görünüyor. İkincisi koşuyor.”
+oku: „და რომელი სჯობს?“ ჰკითხა მეორე დღეს ანამ. = “Peki hangisi daha iyi?” diye sordu ertesi gün Ana.
+oku: „გააჩნია, ბავშვი დაღლილია თუ არა.“ = “Çocuğun yorgun olup olmadığına bağlı.”
+anlat: Annenin iki notu iki ölçüttür: {ჩანს} (imge) ve {მირბის} (ritim). “Hangisi iyi?” sorusunun olgun yanıtı {გააჩნია}, yani “duruma bağlı”dır; ama ardından mutlaka durumun ne olduğu söylenmelidir.
+yanlis: {ბავშვი ცხენი დახატა.}|{ბავშვმა ცხენი დახატა.}|çizen {-მა}
+yanlis: {ხატვას შეწყვიტა.}|{ხატვა შეწყვიტა.}|geçmişte nesne yalın
+soz: კონკურსი = yarışma
+soz: წევრი = üye
+soz: დახატა = çizdi, resmini yaptı
+soz: შეწყვიტა = kesti, bıraktı
+soz: შენიშვნა = not, gözlem
+soz: გააჩნია = duruma göre, … bağlı
+soz: დაღლილი = yorgun
+orn: ხვალ მოხვალ? გააჩნია, რომელ საათზე. = Yarın gelir misin? Saat kaçta olduğuna bağlı.
+orn: ბავშვმა დიდი სახლი დახატა. = Çocuk büyük bir ev çizdi.
+orn: დღეს ძალიან დაღლილი ვარ. = Bugün çok yorgunum.
+[dene]
+sec|İkinci sürümü duyan çocuk ne yaptı?|koşmaya başladı|uyudu;at çizdi;kâğıdı yırttı|ritim
+sec|“Duruma bağlı” hangisidir?|{გააჩნია}|{პირველ რიგში};{შეწყვიტა};{შენიშვნა}|koşul
+[test]
+sirala|“Çocuk büyük bir at çizdi.”|{ბავშვმა დიდი ცხენი დახატა.}|{ბავშვი}|çizen {-მა}
+esle|Yeri seçilen sürümle eşleştir.|{ბავშვების წიგნი}=anlaşılır;{სცენა}=ritimli;{გაკვეთილი}=notlu;{კონკურსი}=tartılmış||Amaç
+dinle|{დღეს ძალიან დაღლილი ვარ.}|Bugün çok yorgunum.|Dün çok yorulduk.;Bugün hiç yorulmadım.;Yorgun musun?|{დაღლილი}
+
+@ 5
+tablo: Üç kâğıdın durumu|Kâğıt;Durumu|{დედანი};suskun|{ნატოს თარგმანი};doğru, ama bir şey eksik|{ბაბუას თარგმანი};yanlışlı, ama bir şey fazla
+tablo: Meğer … fiilleri|Fiil;Türkçe|{უთარგმნია};meğer çevirmiş|{დაუწერია};meğer yazmış|{შეუნახავს};meğer saklamış
+anlat: Mektup yola çıkınca yanıt da yola çıkar. İlkbaharda Artvinʼden ikinci zarf (bu ders için yazıldı):
+oku: გაზაფხულზე ნატოს ისევ წერილი მოუვიდა ართვინიდან, ამჯერად თხელი. = İlkbaharda Natoʼya Artvinʼden yine bir mektup geldi, bu kez ince.
+oku: შიგნით ფოტო იდო: ორი ბიჭი ხიდზე, ერთი ქუდით. = İçinde bir fotoğraf vardı: köprüde iki oğlan, biri şapkalı.
+oku: უკან ეწერა: „რომელი ვარ მე, აღარ მახსოვს. ბაბუაშენიც არ იყო დარწმუნებული.“ = Arkasında şöyle yazıyordu: “Hangisi benim, artık anımsamıyorum. Deden de emin değildi.”
+oku: ნატომ ფოტო ფანჯარასთან მიიტანა. ერთს ბაბუას ღიმილი ჰქონდა, მეორეს კი ბაბუას ყურები. = Nato fotoğrafı pencereye götürdü. Birinin gülüşü dedesininkiydi, ötekinin de kulakları.
+oku: პასუხი ერთი სტრიქონით დაწერა: „ორივე თქვენ ხართ.“ = Yanıtını tek satırla yazdı: “İkisi de sizsiniz.”
+anlat: {თქვენ ხართ} hem tek kişiye saygıyla “siz” hem iki kişiye “siz” demektir. Gürcüce burada yanıtı iki kapılı bırakır; Türkçe “siz” de aynı kapıyı açar. Çeviride hiçbir şey yitmeyen ender anlardan biri!
+yanlis: {ნატო პასუხი დაწერა.}|{ნატომ პასუხი დაწერა.}|yazan {-მა/-მ}
+yanlis: {მე დარწმუნებული არის.}|{მე დარწმუნებული ვარ.}|ben: {ვარ}
+soz: თხელი = ince
+soz: ფოტო = fotoğraf|foto/1f4f7
+soz: დარწმუნებული = emin
+soz: ამჯერად = bu kez
+soz: შიგნით = içeride, içinde
+soz: უკან = arkada, geriye
+soz: ყური = kulak
+orn: დარწმუნებული ხარ, რომ დღეს არის? = Bugün olduğundan emin misin?
+orn: ამჯერად მე ვიხდი. = Bu kez ben ödüyorum.
+orn: ეს ქაღალდი ძალიან თხელია. = Bu kâğıt çok ince.
+[dene]
+sec|Hasan fotoğrafta neyi anımsamıyor?|hangisinin kendisi olduğunu|köprünün yerini;yılı;Natoʼnun adını|{აღარ მახსოვს}
+sec|“Meğer saklamış” hangisidir?|{შეუნახავს}|{ინახავს};{შეინახავს};{შევინახე}|3. dizi
+[test]
+sirala|“Bu kez ben ödüyorum.”|{ამჯერად მე ვიხდი.}|{იხდის}|ben: {ვ-}
+sec|{თქვენ ხართ} kaç kişiye söylenebilir?|bir kişiye (saygıyla) ya da birkaç kişiye|yalnız bir kişiye;yalnız iki kişiye;hiç kimseye|iki kapı
+esle|Sözcüğü eşleştir.|{თხელი}=ince;{ამჯერად}=bu kez;{ყური}=kulak;{უკან}=arkada||İkinci mektup
+
+@ 6
+tablo: Beş adımın fiilleri|Fiil;Soru|{დათვალე};kaç hece?|{მოუსმინე};hangi ses?|{გადაწყვიტე};ne kalacak?|{აანაზღაურე};ne ödenecek?
+tablo: Üç at|Gürcüce;Kim biner?|{ცხენი};yolcu (gündelik)|{მერანი};şair (yazınsal)|{რაში};masal kahramanı
+kultur: Çeviri kimi zaman bir perdenin arkasından duyulur. İlia Çavçavadze gençliğinde, “Kral Lear”in Gürcüce basılı çevirisinden yıllar önce, Tiflis lisesinin salonunda oyundan “canlı tablolar” sahneledi. Lear kendisiydi; oyuncular tek söz etmeden durup kımıldıyordu. Gürcüce metni ise yan odada, perdenin arkasında oturan bir kadın yüksek sesle okuyordu. Tiyatro araştırmacılarına göre bunun nedeni, o yıllarda halka açık Gürcüce oyunun sakıncalı görülmesiydi: Sahnede konuşan yoktu, ama herkes duyuyordu.
+anlat: Böyle bir prova nasıl geçerdi? (Konuşma ve kişiler düşseldir, bu ders için yazıldı.)
+kon: მკითხველი: აქ ვერავინ მხედავს. = Burada beni kimse göremiyor.
+kon: მსახიობი: მე კი ხმა არ მაქვს. = Benimse sesim yok.
+kon: მკითხველი: როდის დავიწყო? = Ne zaman başlayayım?
+kon: მსახიობი: როცა ხელს ავწევ. = Elimi kaldırdığımda.
+kon: მკითხველი: ფარდის უკან ხელი არ ჩანს. = Perdenin arkasından el görünmüyor.
+kon: მსახიობი: მაშინ იატაკს მოუსმინე. ერთი ნაბიჯი, და იწყებ. = O zaman döşemeyi dinle. Bir adım, ve başlıyorsun.
+kon: მკითხველი: და თუ ნაბიჯი დაგავიწყდა? = Ya adımı unutursan?
+kon: მსახიობი: მაშინ შენ დაიწყე და მე გამოგყვები. = O zaman sen başla, ben sana uyarım.
+anlat: Oyuncu ile okur, özgün metin ile çeviri gibidir: Biri görünür, öteki duyulur. İyi günlerinde hangisinin önde gittiği anlaşılmaz.
+yanlis: {ხელი ავწევ.}|{ხელს ავწევ.}|gelecekte nesne {-ს}
+yanlis: {ფარდა უკან დგას.} (perdenin arkasında)|{ფარდის უკან დგას.}|{-ის უკან}
+soz: ფარდა = perde
+soz: ავწევ = kaldıracağım
+soz: გამოგყვები = peşinden gelirim, sana uyarım
+soz: დაგავიწყდა = unuttun
+soz: გადაწყვიტე = karar ver; karar verdin
+soz: აანაზღაურე = karşılığını ver, telafi et
+soz: რაში = (masalda) sihirli at
+orn: ფარდა გასწიე, მზე შემოვიდეს. = Perdeyi çek, güneş girsin.
+orn: ხელი ასწიე, თუ იცი. = Biliyorsan elini kaldır.
+orn: გასაღები დაგავიწყდა? = Anahtarı mı unuttun?
+[dene]
+sec|“Canlı tablolar”da Gürcüce metni kim okuyordu?|perde arkasındaki bir kadın|sahnedeki Lear;salondaki izleyiciler;bir çocuk korosu|yan oda
+sec|{___ უკან ვდგავარ.} (perdenin)|{ფარდის}|{ფარდა};{ფარდას};{ფარდით}|{-ის უკან}
+[test]
+sirala|“Biliyorsan elini kaldır.”|{ხელი ასწიე, თუ იცი.}|{ხელს}|buyrukta nesne yalın
+esle|Fiili sorusuyla eşleştir.|{დათვალე}=kaç hece?;{მოუსმინე}=hangi ses?;{გადაწყვიტე}=ne kalacak?;{აანაზღაურე}=ne ödenecek?||Beş adımdan dördü
+sec|Provadaki okur, oyuncuyu neyle izler?|döşemedeki adım sesiyle|el işaretiyle;ışıkla;zille|{იატაკს მოუსმინე}
+
+@ 7|Dinleme|Sofradaki tercüman
+anlat: Nine Türkçe bilmiyor, konuk Gürcüce bilmiyor; torun arada. Hepsini torun Gürcüce anlatıyor. Metne bakmadan dinle: Söylenen ile çevrilen aynı mı? (Bu ders için yazıldı.)
+oku: ბებია: ჰკითხე, რატომ არის ასეთი გამხდარი. = Ninem: Sor bakalım, neden bu kadar zayıf.
+oku: მე ვთარგმნე: ბებია გეკითხება, გშია თუ არა. = Ben çevirdim: Ninem aç olup olmadığını soruyor.
+oku: სტუმარი: დიდი მადლობა, ახლახან ვჭამე. = Konuk: Çok teşekkürler, az önce yedim.
+oku: მე ვთარგმნე: ამბობს, რომ ყველაფერი ძალიან გემრიელად გამოიყურება. = Ben çevirdim: Her şeyin çok lezzetli göründüğünü söylüyor.
+oku: ბებია გაჩუმდა. მერე სტუმარს მის ენაზე უთხრა ერთადერთი სიტყვა, რომელიც იცოდა: „ჭამე“. = Ninem sustu. Sonra konuğa onun dilinde, bildiği tek sözcüğü söyledi: “Ye.”
+oku: სტუმარმა ქართულად უპასუხა, ისიც ერთადერთი სიტყვით: „გემრიელია“. = Konuk Gürcüce yanıt verdi, o da tek bir sözcükle: “Lezzetli.”
+oku: იმ საღამოს თარჯიმანი აღარავის სჭირდებოდა. = O akşam artık kimseye tercüman gerekmiyordu.
+soz: გამხდარი = zayıf, ince (insan)
+soz: გშია = açsın
+soz: ახლახან = az önce
+soz: გემრიელი = lezzetli
+soz: გამოიყურება = görünüyor
+soz: ერთადერთი = biricik, tek
+soz: თარჯიმანი = tercüman, sözlü çevirmen
+soz: გაჩუმდა = sustu
+tablo: Söylenen ve çevrilen|Söylenen;Çevrilen|{რატომ არის გამხდარი};{გშია თუ არა}|{ახლახან ვჭამე};{გემრიელად გამოიყურება}
+tablo: Torunun üç kararı|Karar;Nedeni|yumuşatmak;konuğu incitmemek|övgü eklemek;nineyi sevindirmek|susmak;artık gerek yok
+anlat: Torun iki kez “yanlış” çevirir, iki kez de niyeti doğru taşır. Şiirdeki soru burada da var: Sözcüğe mi bağlı kalmalı, etkiye mi? Mahkemede sözcüğe; sofrada, belki, etkiye. Son iki sözcükte ise ikisi birleşir.
+yanlis: {სტუმარი უპასუხა.}|{სტუმარმა უპასუხა.}|yanıtlayan {-მა}
+yanlis: {მე შია.}|{მე მშია.}|acıkan: {მ-}
+orn: გშია თუ გწყურია? = Aç mısın, susuz mu?
+orn: ახლახან მოვედი. = Az önce geldim.
+orn: დღეს კარგად გამოიყურები. = Bugün iyi görünüyorsun.
+anlat: Dinleme görevi: İkinci dinleyişte yalnız fiilleri yaz ({ჰკითხე, ვთარგმნე, უპასუხა} …). Sonra torunun yerine geç: Ninenin ilk sorusunu ne aynen ne de tümüyle değiştirerek, üçüncü bir yoldan aktaran bir Gürcüce cümle kur ve kaydet.
+[dene]
+sec|Nine gerçekte ne sordu?|Konuğun neden zayıf olduğunu|Konuğun aç olup olmadığını;Konuğun nereden geldiğini;Yemeğin adını|{გამხდარი}
+sec|{ახლახან ვჭამე} ne demektir?|Az önce yedim.|Şimdi yiyeceğim.;Hiç yemedim.;Yarın yerim.|{ახლახან}
+yaz|“Lezzetli” sözcüğünü Gürcüce yaz.|{გემრიელი}||{გემო}: tat
+sirala|“Bugün çok iyi görünüyorsun.”|{დღეს ძალიან კარგად გამოიყურები.}|{კარგი}|nasıl? {-ად}
+dinle|{გშია თუ გწყურია?}|Aç mısın, susuz mu?|Ne yemek istersin?;Çok mu yedin?;Su var mı?|{გშია}
+[test]
+esle|Kararı nedeniyle eşleştir.|yumuşatmak=konuğu incitmemek;övgü eklemek=nineyi sevindirmek;susmak=artık gerek yok;tek sözcük=doğrudan bağ||Torunun kararları
+sec|Ninenin konuğun dilinde bildiği tek sözcük neydi?|{ჭამე}|{მადლობა};{გემრიელია};{გამარჯობა}|“Ye”
+sirala|“Konuk tek bir sözcükle yanıt verdi.”|{სტუმარმა ერთი სიტყვით უპასუხა.}|{სტუმარი}|yanıtlayan {-მა}
+yaz|“Tercüman” sözcüğünü Gürcüce yaz.|{თარჯიმანი}||Türkçesiyle akraba
+sec|{მე ___.} (acıktım, açım)|{მშია}|{გშია};{შია};{ჭამა}|{მ-}
+dinle|{ახლახან მოვედი.}|Az önce geldim.|Şimdi gidiyorum.;Az sonra geleceğim.;Hep geç gelirim.|{ახლახან}
+sec|O akşam neden artık tercüman gerekmedi?|İkisi birbirinin dilinde birer sözcük söyledi.|Konuk gitti.;Torun uyudu.;Yemek bitti.|{ჭამე – გემრიელია}
+sec|{თარჯიმანი} konuşanı çevirir. Yazılı metni çeviren hangisidir?|{მთარგმნელი}|{მკითხველი};{მწერალი};{მსახიობი}|{თარგმნა}
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Önce özet. Her satırdaki Gürcüce sözü kapat, Türkçesinden geri çevir; sonra tersini yap.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Evde kalmayı yeğlerim;{ვამჯობინებ, სახლში დავრჩე}|Okumaya değer;{წაკითხვა ღირს}|Bana ne öğütlersin?;{რას მირჩევ?}|Duruma bağlı;{გააჩნია}|Emin misin?;{დარწმუნებული ხარ?}|Unuttun mu?;{დაგავიწყდა?}|Az önce geldim;{ახლახან მოვედი}
+anlat: Çeviri tuzağı: “Taşımak” Gürcücede dört ayrı iştir. Bir şeyi bir yerden ötekine geçirmek {გადატანა} (bu ünitenin adı da budur). Yükü gidip gelerek çekmek {ზიდვა}. Yanında gezdirmek {ტარება}. İnsanın yeni eve “taşınması” ise {გადასვლა}: geçip gitmek.
+yanlis: “Yeni eve taşındık.” = {ახალ სახლში გადავიტანეთ.}|“Yeni eve taşındık.” = {ახალ სახლში გადავედით.}|insan taşınır: {გადასვლა}
+orn: ყუთები მეორე ოთახში გადავიტანე. = Kutuları öteki odaya taşıdım.
+orn: ჯიბეში ყოველთვის ერთ ქვას დაატარებს. = Cebinde hep bir taş taşır.
+orn: შარშან ბათუმში გადავედით. = Geçen yıl Batumʼa taşındık.
+soz: გადავიტანე = (bir yerden ötekine) taşıdım
+soz: დაატარებს = yanında taşır, gezdirir
+soz: ეზიდება = (yük) taşır, çeker
+soz: გადავედით = taşındık; (öteye) geçtik
+oku: სარკის გადატანა = Aynayı taşımak
+oku: მზიას დიდი სარკე უნდა გადაეტანა ახალ სახლში, ქუჩის მეორე ბოლოში. = Mzia, büyük bir aynayı sokağın öteki ucundaki yeni evine taşıyacaktı.
+oku: მანქანაში სარკე არ ეტეოდა, და მზიამ და მისმა ძმამ ის ხელით წაიღეს. = Ayna arabaya sığmıyordu; Mzia ile kardeşi onu elde götürdü.
+oku: გზაში სარკეში ყველაფერი შედიოდა: ღრუბლები, აივნები, ერთი გაოცებული ძაღლი. = Yolda aynaya her şey giriyordu: bulutlar, balkonlar, şaşkın bir köpek.
+oku: მეზობლები ჩერდებოდნენ, თმას ისწორებდნენ და გზას უთმობდნენ. = Komşular duruyor, saçını düzeltiyor ve yol veriyordu.
+oku: ახალ სახლში სარკე კედელზე ჩამოკიდეს. კუთხეში პატარა ბზარი აღმოჩნდა. = Yeni evde aynayı duvara astılar. Köşesinde küçük bir çatlak çıktı.
+oku: „გატყდა,“ თქვა ძმამ. = “Kırıldı,” dedi kardeşi.
+oku: „არა,“ თქვა მზიამ. „გზა გამოჰყვა.“ = “Hayır,” dedi Mzia. “Yol peşinden geldi.”
+soz: ბზარი = çatlak
+soz: ეტეოდა = sığardı
+soz: აივანი = balkon
+soz: გაოცებული = şaşkın
+soz: კუთხე = köşe
+soz: აღმოჩნდა = (meğer) çıktı, bulundu
+soz: გამოჰყვა = peşinden geldi
+anlat: Ayna çeviridir: Yolda gördüğü her şeyi içine alır, yerine küçük bir çatlakla varır. Kardeşi kaybı görür, Mzia izi. {გამოჰყვა} fiili 6. dersteki {გამოგყვები} ile aynı köktendir: peşinden gelmek.
+anlat: Yazma görevi: Bir eşyanın bir evden ötekine taşınmasını on–on iki Gürcüce cümleyle anlat. Yolda bir şey değişsin; bir kişi buna “bozuldu”, öteki başka bir ad versin. “Taşımak”ın en az iki Gürcüce fiilini kullan.
+[dene]
+sec|Mzia çatlak için ne der?|Yol peşinden geldi.|Ayna eskiydi.;Kardeşim kırdı.;Yenisini alalım.|{გზა გამოჰყვა}
+sec|“Geçen yıl Batumʼa taşındık.”|{შარშან ბათუმში გადავედით.}|{შარშან ბათუმში გადავიტანეთ.};{შარშან ბათუმი დავატარეთ.};{შარშან ბათუმს ვეზიდებოდით.}|insan: {გადასვლა}
+sirala|“Kutuları öteki odaya taşıdım.”|{ყუთები მეორე ოთახში გადავიტანე.}|{ყუთებს}|geçmişte nesne yalın
+yaz|“Çatlak” sözcüğünü Gürcüce yaz.|{ბზარი}||{ბზ-არი}
+dinle|{ჯიბეში ყოველთვის ერთ ქვას დაატარებს.}|Cebinde hep bir taş taşır.|Cebine bir taş koydu.;Cebinde hiç taş yok.;Taşları eve götürdü.|{დაატარებს}
+[test]
+esle|“Taşımak”ı eşleştir.|öteki odaya={გადატანა};yük, gidip gelerek={ზიდვა};yanında gezdirmek={ტარება};yeni eve={გადასვლა}||Dört iş
+sec|Komşular aynanın önünde ne yapıyordu?|saçlarını düzeltiyordu|aynayı kırıyordu;fotoğraf çekiyordu;kapıyı kapatıyordu|{თმას ისწორებდნენ}
+sirala|“Ayna arabaya sığmıyordu.”|{სარკე მანქანაში არ ეტეოდა.}|{სარკეს}|sığan yalın
+dinle|{კუთხეში პატარა ბზარი აღმოჩნდა.}|Köşede küçük bir çatlak çıktı.|Köşede küçük bir ayna vardı.;Çatlağı köşede kapattılar.;Duvar köşeden yıkıldı.|{ბზარი}
+sec|Aynanın çeviriye benzediği yer neresidir?|Yolun izini üzerinde taşır.|Pahalıdır.;Duvara asılır.;İki kişi tarafından taşınır.|kayıp ve iz
+yaz|“Balkon” sözcüğünü Gürcüce yaz.|{აივანი}||{აივ-ანი}
+sec|{მანქანა ქვებს ___.} (yük taşıyor)|{ეზიდება}|{გადავიდა};{დაავიწყდა};{იყურება}|yük
+sec|Kardeşi ile Mzia aynı çatlağa ne der?|biri kırık, öteki yolun izi|ikisi de kırık;ikisi de süs;biri eski, öteki pahalı|bakış açısı
+
+@@
+sec|{ვამჯობინებ, სახლში ___.}|{დავრჩე}|{დავრჩი};{ვრჩები};{დარჩენა}|istek kipi
+esle|Sözcüğü anlamıyla eşleştir.|{სარკე}=ayna;{აბრა}=tabela;{ფარდა}=perde;{ბზარი}=çatlak||Yeni sözler
+sirala|“Bu kitap okunmaya değer.”|{ამ წიგნის წაკითხვა ღირს.}|{წიგნს}|{-ის წაკითხვა}
+dinle|{დარწმუნებული ხარ?}|Emin misin?|Yorgun musun?;Aç mısın?;Hazır mısın?|{დარწმუნებული}
+sec|“Kral Lear”in “canlı tablolar”ında Lear kimdi?|{ილია ჭავჭავაძე}|{ივანე მაჩაბელი};{ვაჟა-ფშაველა};{აკაკი წერეთელი}|sözsüz oyun

@@ -1,0 +1,290 @@
+@ 1
+tablo: Make or do?|{make};{do}|{make a mistake};{do the shopping}|{make a promise};{do someone a favour}|{make a noise};{do your best}
+tablo: Strong or heavy?|{strong};{heavy}|{strong tea};{heavy rain}|{a strong wind};{heavy traffic}|{a strong accent};{a heavy sleeper}
+anlat: Eşdizim yanlışı ayıp değildir; kimi zaman şiirdir. Bir kafede sınav günü:
+kon: Elif: Could I have a powerful tea, please? = Kudretli bir çay alabilir miyim lütfen?
+kon: Waiter: How powerful? = Ne kadar kudretli?
+kon: Elif: Very. I have a heavy exam. = Çok. Ağır bir sınavım var.
+kon: Waiter: A hard exam and a strong tea. Coming up. = Zor bir sınav ve demli bir çay. Hemen geliyor.
+kon: Elif: What did I say? = Ben ne dedim?
+kon: Waiter: Something better. I'm writing it on the board. = Daha iyi bir şey. Tahtaya yazıyorum.
+kon: Elif: "Powerful tea, two pounds"? = “Kudretli çay, iki sterlin” mi?
+kon: Waiter: It's sold out already. = Tükendi bile.
+anlat: Garson yanlışı düzeltmez, doğrusunu kendi cümlesinde söyler: {A hard exam and a strong tea.} En kibar düzeltme yolu budur. Tahtadaki {powerful tea} ise artık yanlış değil, reklamdır: Alışkanlığı bilen onu bilerek bozabilir.
+yanlis: {I did a mistake.}|{I made a mistake.}|yanlış: {make}
+yanlis: {There was a strong rain.}|{There was heavy rain.}|yağmur: {heavy}
+soz: powerful = güçlü, kudretli
+soz: strong tea = demli çay
+soz: Coming up! = Hemen geliyor!
+soz: sold out = tükendi, hepsi satıldı
+soz: accent = aksan
+soz: do your best = elinden geleni yapmak
+soz: a heavy sleeper = uykusu ağır kişi
+orn: Could you do me a favour? = Bana bir iyilik yapar mısın?
+orn: The tickets are sold out. = Biletler tükendi.
+orn: My brother is a heavy sleeper. = Kardeşimin uykusu ağırdır.
+[dene]
+sec|Garson yanlışı nasıl düzeltir?|Doğrusunu kendi cümlesinde kullanarak|Kural anlatarak;Gülerek;Hiç düzeltmeyerek|{a strong tea}
+sec|{She ___ a promise.}|{made}|{did};{took};{gave up}|söz: {make}
+[test]
+sirala|“Bana bir iyilik yapar mısın?”|{Could you do me a favour?}|{make}|iyilik: {do}
+esle|Sözcüğü arkadaşıyla eşleştir.|{strong}={tea};{heavy}={rain};{thick}={fog};{hard}={exam}||Eşdizim
+dinle|{The tickets are sold out.}|Biletler tükendi.|Biletler çok pahalı.;Bilet satıyorum.;Biletleri unuttum.|{sold out}
+
+@ 2
+tablo: Same meaning, different weather|Kötü haberle;İyi haberle|{cause damage};{bring joy}|{notorious for};{famous for}|{break out};{begin}
+tablo: Words that expect trouble|Sözcük;Yanındaki|{commit};{a crime}|{utterly};{ruined}|{set in};{winter, panic}
+anlat: Havası yanlış sözcük ciddi bir haberi güldürüye çevirir. Küçük bir gazetenin düzeltme köşesi (bu ders için yazıldı):
+oku: In yesterday's paper we said that happiness had broken out at number twelve. = Dünkü gazetede on iki numarada mutluluğun patlak verdiğini yazmıştık.
+oku: We also wrote that Mr and Mrs Dean had committed a wedding. = Ayrıca Dean çiftinin bir düğün işlediğini yazmıştık.
+oku: Our new reporter learned his English from crime stories, and we apologise. = Yeni muhabirimiz İngilizcesini polisiye öykülerden öğrendi; özür dileriz.
+oku: Mrs Dean has written to us. She says that the report was utterly accurate. = Bayan Dean bize yazdı. Haberin büsbütün doğru olduğunu söylüyor.
+oku: She would like six copies. = Altı nüsha rica ediyor.
+anlat: Muhabirin sözlüğü doğru, komşulukları yanlıştır: {commit} suç, {break out} yangın bekler. Bayan Dean de {utterly} ile oyunu sürdürür: O sözcük genellikle {wrong} ya da {ruined} ister, burada ise {accurate} alır.
+yanlis: {The music caused joy.}|{The music brought joy.}|iyi haber: {bring}
+yanlis: {He made a crime.}|{He committed a crime.}|suç: {commit}
+soz: commit = (suç) işlemek
+soz: crime = suç
+soz: accurate = doğru, kesin
+soz: reporter = muhabir
+soz: joy = neşe, sevinç
+soz: copy = nüsha; kopya
+soz: wedding = düğün
+orn: The storm caused a lot of damage. = Fırtına çok zarara yol açtı.
+orn: A fire broke out in the kitchen. = Mutfakta yangın çıktı.
+orn: Your visit brought us joy. = Gelişin bize neşe getirdi.
+[dene]
+sec|{commit} normalde neyin yanında durur?|{a crime}|{a wedding};{a holiday};{a birthday}|suç
+sec|İyi bir haber için hangisi uygundur?|{bring joy}|{cause joy};{commit joy};{break out joy}|{bring}
+[test]
+sirala|“Mutfakta yangın çıktı.”|{A fire broke out in the kitchen.}|{began on}|{break out}
+esle|Sözcüğü komşusuyla eşleştir.|{commit}={a crime};{break out}={a fire};{set in}={winter};{bring}={joy}||Sözcüğün havası
+sec|{He is ___ for his kindness.}|{famous}|{notorious};{guilty};{blatant}|iyi ün
+
+@ 3
+tablo: What the numbers are called|Söz;Türkçe|{an average};ortalama|{an outlier};aykırı değer|{a trend};eğilim|{a gap};boşluk
+tablo: Why is the sample biased?|Örneklem;Eksik kalan|{only newspapers};mutfak dili|{only my friends};başka görüşler|{only volunteers};susanlar
+anlat: Evde istatistik. Ivy iki haftadır çetele tutmuş:
+kon: Ivy: I've kept a tally. I washed up nineteen times. = Çetele tuttum. On dokuz kez bulaşık yıkadım.
+kon: Joe: Out of how many? = Kaçta on dokuz?
+kon: Ivy: Twenty-one. = Yirmi bir.
+kon: Joe: And who wrote the tally? = Peki çeteleyi kim yazdı?
+kon: Ivy: I did. = Ben.
+kon: Joe: So the data's biased. = Demek veri yanlı.
+kon: Ivy: The plates aren't. = Tabaklar değil.
+kon: Joe: ... Pass me the sponge. = ... Süngeri uzat.
+anlat: Joeʼnun iki sorusu gerçekten iyi sorulardır: “Kaçta kaç?” ve “Kim saydı?” Ivyʼnin yanıtı ise üçüncü bir ilke getirir: Verinin yanında bir de kanıt olsun. Tabaklar yalan söylemez.
+yanlis: {nineteen times from twenty-one}|{nineteen times out of twenty-one}|kaçta kaç: {out of}
+yanlis: {an evidence}|{a piece of evidence}|{evidence} sayılmaz
+soz: wash up = bulaşık yıkamak
+soz: out of = … içinden, …-de (kaçta kaç)
+soz: average = ortalama
+soz: gap = boşluk, aralık
+soz: plate = tabak
+soz: sponge = sünger
+soz: keep a tally = çetele tutmak
+orn: Nine out of ten people agree. = On kişiden dokuzu katılıyor.
+orn: On average, I sleep seven hours. = Ortalama yedi saat uyurum.
+orn: Whose turn is it to wash up? = Bulaşık sırası kimde?
+[dene]
+sec|Joeʼnun ilk iyi sorusu nedir?|{Out of how many?}|{Pass me the sponge.};{I did.};{The plates aren't.}|kaçta kaç
+sec|{seven ___ ten days}|{out of}|{from};{into};{of out}|kaçta kaç
+[test]
+sirala|“On kişiden dokuzu katılıyor.”|{Nine out of ten people agree.}|{from}|{out of}
+esle|Terimi eşleştir.|{average}=ortalama;{outlier}=aykırı değer;{trend}=eğilim;{gap}=boşluk||Veri
+sec|Yalnız gazetelerden kurulan bir örneklem neyi kaçırır?|evde konuşulan dili|sayıları;başlıkları;tarihleri|yanlı örneklem
+
+@ 4
+tablo: Fact, pattern, guess|Basamak;Kalıp|olgu;{It appears four times.}|örüntü;{It usually stands next to ...}|yorum;{This may mean that ...}
+tablo: How strong is your verb?|Fiil;Gücü|{may};olabilir|{seems to};gibi görünüyor|{suggests};düşündürüyor|{proves};kanıtlıyor (dikkat!)
+anlat: Tomos sözünü tuttu: varsayımını aynı gazeteyle değil, başka bir yerde sınadı (bu ders için yazıldı):
+oku: Tomos took a notebook to the town hall and copied every notice that had been on the board since January. = Tomos belediye binasına bir defter götürdü ve ocaktan beri panoda duran her duyuruyu yazdı.
+oku: The word "community" appeared four times, always in notices from the council. = “Topluluk” sözcüğü dört kez geçiyordu, hep belediyenin duyurularında.
+oku: The people who had lost cats, found keys, or needed a lift to the hospital never used it. = Kedisini yitirenler, anahtar bulanlar ya da hastaneye arabayla götürülmesi gerekenler onu hiç kullanmamıştı.
+oku: They wrote "please", "any time" and "ask for Joan". = “Lütfen”, “ne zaman olursa” ve “Joanʼu sorun” yazmışlardı.
+oku: He put this on his last slide, without comment. = Bunu son slaytına koydu, yorumsuz.
+oku: "Now that," said Dr Okoro, "is a finding." = “İşte bu,” dedi Dr. Okoro, “bir bulgudur.”
+anlat: Topluluk sözcüğünü kullanmayanlar, topluluk olanlardır. Tomos bunu söylemez; iki sütunu yan yana koyar ve susar. İlk sunumdaki “demek ki …” yerine boşluk bırakmayı öğrenmiştir.
+yanlis: {This proves that maybe people care.}|{This suggests that people may care.}|ölçülü fiil
+yanlis: {Ask to Joan.}|{Ask Joan.}|{ask} + kişi
+soz: notice = duyuru; fark etmek
+soz: a lift = arabayla götürme
+soz: finding = bulgu
+soz: town hall = belediye binası
+soz: suggest = düşündürmek; önermek
+soz: prove = kanıtlamak
+soz: any time = ne zaman olursa
+orn: Can you give me a lift to the station? = Beni istasyona bırakır mısın?
+orn: The results suggest a change. = Sonuçlar bir değişikliği düşündürüyor.
+orn: Call me any time. = Ne zaman olursa ara beni.
+[dene]
+sec|“Topluluk” sözcüğünü panoda kim kullanıyordu?|belediye|kedisini yitirenler;Joan;hastalar|{always in notices from the council}
+sec|En temkinli fiil hangisidir?|{may}|{proves};{is};{must}|olabilir
+[test]
+sirala|“Sonuçlar bir değişikliği düşündürüyor.”|{The results suggest a change.}|{prove}|ölçülü fiil
+esle|Basamağı kalıbıyla eşleştir.|olgu={It appears ...};örüntü={It usually stands next to ...};yorum={This may mean ...};aşırı sav={This proves ...}||Üç basamak ve bir tuzak
+dinle|{Can you give me a lift?}|Beni arabayla bırakır mısın?|Asansör çalışıyor mu?;Bana yardım kaldır.;Beni kaldırabilir misin?|{lift}
+
+@ 5
+tablo: What stands to the right of "fine"|Satır;Ardından|{we are all fine here};{only the roof ...}|{he is fine};{only quiet ...}|{I am quite fine now};{so do not come ...}
+tablo: The machine and the reader|Makine;Okur|sayar;neden diye sorar|sıralar;baştan okur|bulur;bekler
+anlat: Torun ilk kutuyu bitirince babasını aradı (konuşma bu ders için yazıldı):
+kon: Son: Dad, what happened in March 1961? = Baba, Mart 1961ʼde ne oldu?
+kon: Father: I was five. We had a lot of soup. = Beş yaşındaydım. Çok çorba içtik.
+kon: Son: Soup? = Çorba mı?
+kon: Father: The neighbours brought it. A different pan every day. = Komşular getirirdi. Her gün başka bir tencere.
+kon: Son: Did Gran say why? = Ninem nedenini söyledi mi?
+kon: Father: She said she was fine. = İyi olduğunu söyledi.
+kon: Son: She said it four hundred and twelve times. = Bunu dört yüz on iki kez söylemiş.
+kon: Father: ... Only four hundred? = ... Yalnız dört yüz mü?
+anlat: Babanın son sorusu külliyatın sınırını gösterir: Mektuplara girmeyen “iyiyim”ler vardı, mutfakta söylenenler. Veri kutudadır; geri kalanı bir çocuğun belleğindeki çorba tencerelerinde.
+yanlis: {What did happen?}|{What happened?}|özne sorusunda {did} yok
+yanlis: {She said me she was fine.}|{She told me she was fine.}|kişi varsa {tell}
+soz: neighbour = komşu
+soz: pan = tencere, tava
+soz: soup = çorba
+soz: happen = olmak, başına gelmek
+soz: roof = çatı
+soz: a lot of = çok, bir sürü
+soz: different = başka, farklı
+orn: What happened to your hand? = Eline ne oldu?
+orn: She told me everything. = Bana her şeyi anlattı.
+orn: We need a bigger pan. = Daha büyük bir tencere gerek.
+[dene]
+sec|Mart 1961ʼde komşular neden çorba getirdi?|Evde bir üzüntü ya da hastalık vardı.|Çorba yarışması vardı.;Mutfak onarılıyordu.;Çocuk çorbayı severdi.|söylenmez, sezdirilir
+sec|{She ___ me everything.}|{told}|{said};{spoke};{talked}|kişi varsa {tell}
+[test]
+sirala|“Eline ne oldu?”|{What happened to your hand?}|{did}|özne sorusu
+esle|Sözcüğü eşleştir.|{pan}=tencere;{roof}=çatı;{neighbour}=komşu;{soup}=çorba||Mart 1961
+sec|“Yalnız dört yüz mü?” sorusu neyi duyurur?|Sayının gerçeğe yetmediğini|Babanın saymayı sevdiğini;Mektupların yittiğini;Ninenin yalan söylediğini|külliyatın sınırı
+
+@ 6
+tablo: The short life of a ghost|Yıl;Olay|1931;fiş yazılır|1934;sözlüğe girer|1939;yakalanır
+tablo: What the slip meant|Yazan;Anlaşılan|{D or d};{dord}|bir kısaltma;bir ad|{density};“yoğunluk” anlamında bir sözcük
+kultur: Fişler de yanılır! 1934ʼte yayımlanan büyük Webster sözlüğünde {dord} diye bir madde vardı: fizik ve kimyada “yoğunluk”. Oysa böyle bir sözcük hiç olmamıştı. Kimya danışmanı 1931ʼde “D or d” yazan bir fiş göndermiş, “büyük ya da küçük D, yoğunluğun kısaltmasıdır” demek istemişti. Biri bunu tek sözcük sandı, bir başkası ona söyleniş bile ekledi. Yaklaşık beş yıl kimse kuşkulanmadı. 1939ʼun şubatında bir yönetmen, maddede köken bilgisi olmadığını gördü, dosyalara baktı ve hayaleti yakaladı. Sözlükçüler böyle maddelere {ghost word} (hayalet sözcük) der. Külliyat çağında bir hayaletin işi zordur: Hiç arkadaşı olmayan sözcük kuşku uyandırır.
+anlat: Bir sözlük odası (konuşma ve kişiler düşseldir, bu ders için yazıldı):
+kon: Editor: What does it mean? = Ne demek bu?
+kon: Assistant: Density. = Yoğunluk.
+kon: Editor: Who says so? = Kim diyor?
+kon: Assistant: We do. = Biz diyoruz.
+kon: Editor: And who else? = Başka kim?
+kon: Assistant: ... Nobody. = ... Kimse.
+kon: Editor: No examples? No origin? = Örnek yok mu? Köken yok mu?
+kon: Assistant: It hasn't got a single friend. = Tek bir arkadaşı yok.
+kon: Editor: Then it isn't a word. It's a mistake with a pronunciation. = O zaman sözcük değil. Söylenişi olan bir yanlış.
+anlat: Yönetmenin üç sorusu bugün de işler: Ne demek? Kim diyor? Başka kim? İnternette karşılaştığın “bilgi”ye de bu üçünü sor; kaynağı yalnız kendisi olan her şey bir {dord} olabilir.
+yanlis: {What means it?}|{What does it mean?}|soru: {does}
+yanlis: {It hasn't got any friend.}|{It hasn't got any friends.}|{any} + çoğul
+soz: ghost word = hayalet sözcük
+soz: density = yoğunluk
+soz: origin = köken
+soz: a single = tek bir
+soz: pronunciation = söyleniş, telaffuz
+soz: mistake = yanlış
+soz: Who says so? = Kim diyor?
+soz: assistant = yardımcı
+orn: What does this word mean? = Bu sözcük ne demek?
+orn: I didn't make a single mistake. = Tek bir yanlış yapmadım.
+orn: Nobody knows its origin. = Kökenini kimse bilmiyor.
+[dene]
+sec|{dord} sözlüğe nasıl girdi?|Bir kısaltma fişi yanlış okundu.|Bir şair uydurdu.;Bir okur önerdi.;Eski bir metinde bulundu.|{D or d}
+sec|“Bu sözcük ne demek?”|{What does this word mean?}|{What means this word?};{What is this word mean?};{What this word does mean?}|{does}
+[test]
+sirala|“Kökenini kimse bilmiyor.”|{Nobody knows its origin.}|{not}|tek olumsuz
+esle|Yılı olayla eşleştir.|1909=önceki baskı;1931=fiş;1934=sözlüğe giriş;1939=yakalanış||Hayaletin yaşamı
+sec|Yönetmen neden kuşkulandı?|Maddede köken yoktu.|Sözcük çok uzundu.;Harfleri silikti.;Bir okur yakındı.|{origin}
+
+@ 7|Yazma|A portrait in one word
+anlat: 5. dersin yazma görevini başkası yapsaydı … Bir sözcük portresi (kişiler düşseldir, bu ders için yazıldı):
+oku: My uncle's word was "nearly". = Amcamın sözcüğü “neredeyse”ydi.
+oku: Supper was nearly ready, the boat was nearly finished, and he had nearly married a dancer from Leeds. = Akşam yemeği neredeyse hazırdı, kayık neredeyse bitmişti ve neredeyse Leedsli bir dansçıyla evlenecekti.
+oku: I counted it for a week in a notebook: fifty-three times, and never about anything sad. = Bir hafta boyunca deftere saydım: elli üç kez, hiçbiri üzücü bir şey için değil.
+oku: When he was ill, the doctor asked him how he felt. "Nearly well," he said. = Hastalandığında hekim nasıl olduğunu sordu. “Neredeyse iyiyim,” dedi.
+oku: The boat is in my garden now. I could finish it in a day. = Kayık şimdi benim bahçemde. Bir günde bitirebilirim.
+oku: I've nearly started. = Neredeyse başladım.
+soz: nearly = neredeyse
+soz: supper = akşam yemeği
+soz: portrait = portre
+soz: notebook = defter
+soz: ill = hasta
+soz: uncle = amca, dayı
+soz: finish = bitirmek
+soz: dancer = dansçı
+tablo: The plan of a word portrait|Bölüm;Soru|sözcük;hangisi?|komşuları;nelerin yanında?|sayı;kaç kez?|sessizlik;ne zaman kullanmadı?|miras;sözcük şimdi kimde?
+tablo: Nearly and its cousins|Söz;Türkçe|{nearly};neredeyse (olacaktı)|{hardly};neredeyse hiç|{barely};güç bela, ancak
+anlat: Sayı (elli üç) bir merak uyandırır, asıl bilgi ise komşulardadır: “neredeyse” hep yarım işlerin yanındadır, acının yanında hiç değil. Son cümlede sözcük yeğene geçer. {I could finish it in a day} bir yetenek, bitirmemek ise bir seçimdir.
+yanlis: {I nearly not slept.} (hiç uyuyamadım)|{I hardly slept.}|neredeyse hiç: {hardly}
+yanlis: {He had nearly marry her.}|{He had nearly married her.}|{had} + 3. biçim
+orn: I nearly forgot your birthday. = Doğum gününü neredeyse unutuyordum.
+orn: I can barely hear you. = Seni güçlükle duyuyorum.
+orn: We're nearly there. = Neredeyse geldik.
+anlat: Yazma görevi: Tanıdığın birinin en sevdiği İngilizce ya da Türkçe sözcüğü seç; sekiz–on İngilizce cümlelik portresini yaz. Tablodaki beş bölümü sırayla izle. Kişiyi hiçbir sıfatla niteleme; onu sözcüğün komşuları anlatsın. Son cümlede sözcüğü sen kullan.
+[dene]
+sec|“Neredeyse” sözcüğü öykünün sonunda kime geçer?|anlatana|hekime;dansçıya;hiç kimseye|{I've nearly started}
+sec|“Seni güçlükle duyuyorum.”|{I can barely hear you.}|{I can nearly hear you not.};{I can hear you badly well.};{I can't hear you nearly.}|{barely}
+yaz|“Neredeyse” sözcüğünü İngilizce yaz.|{nearly}||{near-ly}
+sirala|“Neredeyse geldik.”|{We are nearly there.}|{hardly}|{nearly}
+dinle|{I hardly slept last night.}|Dün gece neredeyse hiç uyumadım.|Dün gece çok uyudum.;Dün gece zor uyandım.;Dün gece uyumak istemedim.|{hardly}
+[test]
+esle|Sözü eşleştir.|{nearly}=neredeyse;{hardly}=neredeyse hiç;{barely}=güç bela;{exactly}=tam||Ölçü sözleri
+sec|{I ___ missed the bus, but I caught it.}|{nearly}|{hardly};{never};{exactly}|olacaktı, olmadı
+sirala|“Doğum gününü neredeyse unutuyordum.”|{I nearly forgot your birthday.}|{barely}|{nearly} + geçmiş
+yaz|“Defter” sözcüğünü İngilizce yaz.|{notebook}||{note} + {book}
+sec|Portrede hiç sıfat olmaması neyi sağlar?|Kişiyi okur kurar.|Yazı kısalır.;Yanlış azalır.;Sayı artar.|göster, söyleme
+dinle|{I could finish it in a day.}|Onu bir günde bitirebilirim.|Bir gün onu bitirdim.;Bitirmem bir gün sürdü.;Bir günde bitiremedim.|{could}
+sec|Kayık neden bitmez?|Biterse sözcük de biter.|Tahta yoktur.;Bahçe küçüktür.;Yeğen denizi sevmez.|{nearly}
+sec|{Nearly well} yanıtı amcanın hangi yanını gösterir?|Acısını da “yarım kalmış iş” diye anlatır.|Hekime güvenmez.;Yalan söylemeyi sevmez.;Hastalığı ciddiye almaz ve gülmez.|komşuları
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özetteki her sözün bir sağına, bir soluna uygun birer komşu ekle.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Yanlış yaptım;{I made a mistake}|Şiddetli yağmur;{heavy rain}|Yangın çıktı;{A fire broke out}|On kişiden dokuzu;{nine out of ten}|Beni bırakır mısın?;{Can you give me a lift?}|Ne oldu?;{What happened?}|Neredeyse geldik;{We're nearly there}
+anlat: Çeviri tuzağı: “Kullanmak” Türkçede dört ayrı komşuyla gezer, İngilizcede her komşunun kendi fiili vardır. Araç, sözcük, telefon için {use}. Araba için {drive}. İlaç için {take}. Gözlük için {wear}.
+yanlis: “İlaç kullanıyorum.” = {I use medicine.}|“İlaç kullanıyorum.” = {I take medicine.}|ilaç: {take}
+orn: Can you drive? = Araba kullanabiliyor musun?
+orn: I take this medicine in the morning. = Bu ilacı sabahları kullanıyorum.
+orn: My father wears glasses. = Babam gözlük kullanıyor.
+soz: use = kullanmak
+soz: drive = (araba) kullanmak, sürmek
+soz: take medicine = ilaç kullanmak, içmek
+soz: wear glasses = gözlük kullanmak, takmak
+oku: The Last Slip = Son fiş
+oku: When the dictionary moved to a computer, Hugh was asked to empty the old cabinets. = Sözlük bilgisayara geçince Hughʼdan eski dolapları boşaltması istendi.
+oku: In the last drawer there was a single slip, and no headword on it. = Son çekmecede tek bir fiş vardı, üstünde madde başı yoktu.
+oku: There was only an example, in pencil, with a gap where the verb should be. = Yalnız kurşunkalemle yazılmış bir örnek vardı, fiilin olması gereken yerde bir boşlukla.
+oku: "He ... her scarf to the station, though she had not asked." = “Kadın istemediği hâlde atkısını istasyona ...”
+oku: "Carried," thought Hugh. "Brought." Neither was quite right. = “Taşıdı,” diye düşündü Hugh. “Getirdi.” İkisi de tam uymuyordu.
+oku: He asked the computer. It knew nine hundred million words, and it offered him forty verbs. = Bilgisayara sordu. Dokuz yüz milyon sözcük biliyordu ve ona kırk fiil önerdi.
+oku: On the back were a date, forty years old, and two sets of initials. = Arkasında kırk yıllık bir tarih ve iki kişinin baş harfleri vardı.
+oku: Hugh left the gap as it was, and filed the slip under "love". = Hugh boşluğu olduğu gibi bıraktı ve fişi “sevgi”nin altına koydu.
+soz: drawer = çekmece
+soz: cabinet = dolap
+soz: pencil = kurşunkalem
+soz: scarf = atkı
+soz: initials = adın baş harfleri
+soz: file = dosyalamak; dosya
+soz: neither = ikisi de değil
+soz: quite right = tam uygun, çok doğru
+anlat: Kırk fiil önerilir ve hiçbiri uymaz; çünkü eksik olan fiil değil, iki kişinin bildiği bir gündür. Hugh sözlükçülüğün iki yolunu birden kullanır: Örneği bozmaz (betimler), ama nereye konacağına karar verir. Bakan bulur.
+anlat: Yazma görevi: İçinde bir sözcüğü eksik, eski bir not bulan biri üzerine on–on iki İngilizce cümle yaz. Üç aday sözcük denensin, hiçbiri uymasın; boşluğun neden boş kaldığını okur sezsin. “Kullanmak”ın en az iki İngilizce karşılığı geçsin.
+[dene]
+sec|Fişte ne eksikti?|fiil ve madde başı|tarih;baş harfler;örnek cümle|{a gap}
+sec|“Babam gözlük kullanıyor.”|{My father wears glasses.}|{My father uses glasses on.};{My father drives glasses.};{My father takes glasses.}|gözlük: {wear}
+sirala|“Araba kullanabiliyor musun?”|{Can you drive a car?}|{use}|araba: {drive}
+yaz|“Çekmece” sözcüğünü İngilizce yaz.|{drawer}||{draw-er}
+dinle|{Neither was quite right.}|İkisi de tam uymuyordu.|İkisi de doğruydu.;Sağdaki daha iyiydi.;Hiç kimse haklı değildi.|{neither}
+[test]
+esle|“Kullanmak”ı eşleştir.|telefon={use};araba={drive};ilaç={take};gözlük={wear}||Dört komşu
+sec|Hugh fişi nereye koydu?|“sevgi”nin altına|çöpe;“atkı”nın altına;bilgisayara|{under love}
+sirala|“Bu ilacı sabahları kullanıyorum.”|{I take this medicine in the morning.}|{use}|ilaç: {take}
+dinle|{There was a single slip in the last drawer.}|Son çekmecede tek bir fiş vardı.|Son fiş çekmecede yoktu.;Çekmeceler fişle doluydu.;Tek çekmece boştu.|{a single}
+sec|Bilgisayar neden yardımcı olamadı?|Eksik olan ortak bir anıydı.|Bozuktu.;Sözcük bilmiyordu.;Hugh sormadı.|{forty verbs}
+yaz|“Atkı” sözcüğünü İngilizce yaz.|{scarf}||beş harf
+sec|{___ of them was right.} (ikisi de değil)|{Neither}|{Both};{Either one yes};{All}|iki kişi ya da şey
+sec|Hugh boşluğu neden doldurmaz?|Doldurursa örneği bozar.|Kalemi yoktur.;Zamanı azdır.;Fişi beğenmez.|{as it was}
+
+@@
+sec|{I ___ a mistake.}|{made}|{did};{committed on};{took}|yanlış: {make}
+esle|Sözcüğü anlamıyla eşleştir.|{drawer}=çekmece;{plate}=tabak;{roof}=çatı;{crime}=suç||Yeni sözler
+sirala|“Beni istasyona bırakır mısın?”|{Can you give me a lift to the station?}|{do}|{give} + {a lift}
+dinle|{What does this word mean?}|Bu sözcük ne demek?|Bu sözcüğü kim söyledi?;Bu sözcük nasıl yazılır?;Bu ne biçim söz?|{mean}
+sec|{dord} neydi?|hiç var olmamış bir sözcük|eski bir para;bir gemi türü;bir şair|{ghost word}
