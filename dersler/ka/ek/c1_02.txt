@@ -1,0 +1,290 @@
+@ 1
+tablo: Aynı söz, başka köyde|Ölçünlü;Ağızda;Nerede|{შეაშინა};{შააშინა};Kahet|{მოუტანა};{მუუტანა};Guria|{ძმა};{ძმაი};İmeret|{როგორ};{რაფერ};batı|{აქ};{აქანე};Guria
+tablo: Fark nerede?|Tür;Örnek|ses;{შეაშინა} → {შააშინა}|ek;{წერს} → {წერავს}|sözcük;{ბავშვი} → {ბოვში}
+anlat: Son satır üçüncü türdür: ses ya da ek değil, bütün sözcük değişir. {ბოვში} İmeret ağzında “çocuk”tur; Batı Gürcistanʼda {რაფერ ხარ?} diye sorulursa hâlin hatırın soruluyordur.
+anlat: Zura yıllar sonra okul arkadaşı Takoʼyu Kutaisiʼden arıyor. İlk cümlede bir şey kayıyor:
+kon: ზურა: ალო, თაკო, რაფერ ხარ? = Alo, Tako, nasılsın?
+kon: თაკო: რა თქვი? = Ne dedin?
+kon: ზურა: ვაიმე, ქუთაისიდან ვრეკავ და ენა თავისით შემეცვალა. = Eyvah, Kutaisiʼden arıyorum, dilim kendiliğinden değişti.
+kon: თაკო: არა, მომეწონა! კიდევ თქვი. = Hayır, hoşuma gitti! Bir daha söyle.
+kon: ზურა: ბავშვობაში სულ ასე ვლაპარაკობდი. = Çocukken hep böyle konuşurdum.
+kon: თაკო: და თბილისში რატომ აღარ? = Peki Tiflisʼte neden artık konuşmuyorsun?
+kon: ზურა: პირველ კვირას ყველა მაჯავრებდა. = İlk hafta herkes öykünüp bana takılıyordu.
+kon: თაკო: მეც? = Ben de mi?
+kon: ზურა: შენ არა. შენ მხოლოდ ერთხელ გაიცინე. = Sen değil. Sen yalnızca bir kez güldün.
+kon: თაკო: მაშინ ბოდიში, ოცი წლის დაგვიანებით. რაფერ ხარ, ზურა? = O zaman yirmi yıl gecikmeyle özür dilerim. Nasılsın Zura?
+kon: ზურა: კარგად, თაკო. ახლა უკვე კარგად. = İyiyim Tako. Artık iyiyim.
+yanlis: {რაფერ ბრძანდებით, ბატონო დირექტორო?} (resmî mektup)|{როგორ ბრძანდებით, ბატონო დირექტორო?}|resmî yazıda ölçünlü dil
+yanlis: {ქუთაისში ვრეკავ.} (Kutaisiʼden)|{ქუთაისიდან ვრეკავ.}|-den: {-იდან}
+soz: რაფერ = nasıl (batı ağızları)
+soz: აქანე = burada (Guria ağzı)
+soz: ბოვში = çocuk (İmeret ağzı)
+soz: თავისით = kendiliğinden
+soz: მაჯავრებდა = bana öykünüp takılıyordu
+soz: დაგვიანებით = gecikmeyle
+soz: შემეცვალა = (benim …m) değişti
+orn: კარი თავისით დაიხურა. = Kapı kendiliğinden kapandı.
+orn: მატარებელი დაგვიანებით მოვიდა. = Tren gecikmeyle geldi.
+orn: ნუ მაჯავრებ! = Bana öykünme! Takılma!
+[dene]
+sec|{რაფერ ხარ?} ölçünlü dilde nasıl söylenir?|{როგორ ხარ?}|{სად ხარ?};{ვინ ხარ?};{საიდან ხარ?}|batı ağızları
+sec|Tako neden yirmi yıl sonra özür diliyor?|Bir kez Zuraʼnın ağzına gülmüştü.|Telefonu açmamıştı.;Mektubu yitirmişti.;Zuraʼyı tanımamıştı.|{ერთხელ გაიცინე}
+[test]
+esle|Ağızdaki sözü ölçünlüsüyle eşleştir.|{რაფერ}={როგორ};{აქანე}={აქ};{ბოვში}={ბავშვი};{შააშინა}={შეაშინა}||Köyden kente
+sirala|“Tren gecikmeyle geldi.”|{მატარებელი დაგვიანებით მოვიდა.}|{წავიდა}|{დაგვიანებით}
+dinle|{ბავშვობაში სულ ასე ვლაპარაკობდი.}|Çocukken hep böyle konuşurdum.|Çocuklar hep böyle konuşur.;Çocukken hiç konuşmazdım.;Çocuğumla böyle konuşurum.|{ვლაპარაკობდი}
+
+@ 2
+tablo: Ağzı yazmanın üç yolu|Amaç;Yöntem|bilim;her ses yazılır|edebiyat;iki üç iz yeter|alay;her fark büyütülür
+tablo: Yazar kendine sorar|Soru;İyi yanıt|Kişinin düşüncesi var mı?;Evet, yalnız ağzı değil.|Kaç işaret koydum?;Az, ama yerinde.|O kişi okusa ne der?;“Bu benim.” der.
+anlat: Üçüncü soru en zorudur. Genç bir yazar onu ninesinin mutfağında yanıtlamak zorunda kalıyor. (Metin bu ders için yazıldı.)
+oku: ახალგაზრდა მწერალმა ბებიას თავისი მოთხრობა წაუკითხა. = Genç bir yazar ninesine kendi öyküsünü okudu.
+oku: მოთხრობაში ბებია ყოველ სიტყვას ამახინჯებდა. = Öyküde nine her sözcüğü bozuyordu.
+oku: ბებია ჩუმად უსმენდა და ლობიოს არჩევდა. = Nine sessizce dinliyor, fasulye ayıklıyordu.
+oku: „ეს ვინ არის?“ იკითხა ბოლოს. „შენ,“ თქვა მწერალმა. = “Bu kim?” diye sordu sonunda. “Sensin,” dedi yazar.
+oku: „მე ასე არ ვლაპარაკობ. ეს სხვა ქალია და, მგონი, არავის უყვარს.“ = “Ben böyle konuşmam. Bu başka bir kadın ve galiba kimse onu sevmiyor.”
+oku: მწერალი გაწითლდა. „მაშ, როგორ დავწერო?“ = Yazar kızardı. “Peki nasıl yazayım?”
+oku: „ერთი სიტყვა დატოვე,“ უთხრა ბებიამ. „ის, რომლითაც გეძახდი, როცა პატარა იყავი.“ = “Tek bir sözcük bırak,” dedi nine. “Küçükken sana seslendiğim sözcüğü.”
+oku: ახალ მოთხრობაში ბებია მხოლოდ სამჯერ ლაპარაკობს. მკითხველს მისი ხმა ბოლომდე ესმის. = Yeni öyküde nine yalnız üç kez konuşur. Okur onun sesini sonuna dek duyar.
+yanlis: {ბებიას მოთხრობა წაიკითხა.} (ona okudu)|{ბებიას მოთხრობა წაუკითხა.}|ona: {წა-უ-}
+yanlis: {სიტყვა, რომელიც გეძახდი}|{სიტყვა, რომლითაც გეძახდი}|onunla: {რომლითაც}
+soz: მოთხრობა = öykü (yazılı)
+soz: ამახინჯებდა = bozuyor, çirkinleştiriyordu
+soz: არჩევდა = ayıklıyordu; seçiyordu
+soz: გაწითლდა = kızardı
+soz: გეძახდი = sana seslenirdim
+soz: რომლითაც = ki onunla
+soz: დატოვე = bırak
+orn: ბებია ბრინჯს არჩევს. = Nine pirinç ayıklıyor.
+orn: სახლში „ნუცას“ მეძახიან. = Evde bana “Nutsa” derler.
+orn: კალამი, რომლითაც ვწერ, მამისაა. = Yazdığım kalem babamındır.
+[dene]
+sec|Nine öyküdeki kadını neden tanımadı?|Yazar onu değil, yalnız ağzını yazmıştı.|Adı değişikti.;Öykü çok kısaydı.;Yazar fısıltıyla okumuştu.|{ეს სხვა ქალია}
+sec|Son öyküde ninenin sesi neden daha güçlü?|Az ama yerinde konuşuyor.|Her sözcüğü bozuk yazılmış.;Hiç susmuyor.;Büyük harflerle yazılmış.|{მხოლოდ სამჯერ}
+[test]
+sirala|“Yazar ninesine öyküsünü okudu.”|{მწერალმა ბებიას მოთხრობა წაუკითხა.}|{წაიკითხა}|ona: {წა-უ-}
+sec|“Yazdığım kalem” hangisidir?|{კალამი, რომლითაც ვწერ}|{კალამი, რომელიც ვწერ};{კალამი, რომელმაც ვწერ};{კალამი, რომელზეც ვარ}|onunla
+dinle|{სახლში „ნუცას“ მეძახიან.}|Evde bana “Nutsa” derler.|Evde Nutsaʼyı çağırırım.;Nutsa evde değil.;Nutsa beni evden aradı.|{მეძახიან}
+
+@ 3
+tablo: İnsan mı, eşya mı?|Bölge;Oralı insan;Oranın şeyi|{კახეთი};{კახელი};{კახური}|{იმერეთი};{იმერელი};{იმერული}|{აჭარა};{აჭარელი};{აჭარული}|{სვანეთი};{სვანი};{სვანური}|{გურია};{გურული};{გურული}
+tablo: “Köşe”den doğanlar|Sözcük;Türkçe|{კუთხური};yöresel|{კუთხე-კუნჭული};köşe bucak|{სამკუთხედი};üçgen|{ოთხკუთხედი};dörtgen
+anlat: Guriaʼda insan ile şey aynı sözcüğü paylaşır; öteki bölgeler ikisini ayırır. {თბილისელი} (Tiflisli) ile {თბილისური} (Tiflisʼe özgü) de böyledir.
+anlat: Bir takside tahmin oyunu. Şoförün yöntemi güvenilir mi?
+kon: მძღოლი: გურული ხართ, არა? სწრაფად ლაპარაკობთ. = Gurialısınız, değil mi? Hızlı konuşuyorsunuz.
+kon: მგზავრი: კახელი ვარ. უბრალოდ, მატარებელზე მაგვიანდება. = Kahetliyim. Yalnızca trene geç kalıyorum.
+kon: მძღოლი: კახელი? კახელები ხომ ნელა ლაპარაკობენ! = Kahetli mi? Kahetliler yavaş konuşur ama!
+kon: მგზავრი: როცა მატარებელი არ ელოდებათ. = Onları tren beklemiyorsa.
+kon: მძღოლი: და მე საიდან ვარ? გამოიცანით! = Peki ben neredenim? Bilin bakalım!
+kon: მგზავრი: არ ვიცი. თქვენ ისე ლაპარაკობთ, როგორც მძღოლი. = Bilmiyorum. Siz bir şoför gibi konuşuyorsunuz.
+kon: მძღოლი: ოცდაათი წელია, ყველა კუთხის ხალხს ვუსმენ. ალბათ, ყველასგან ცოტა ავიღე. = Otuz yıldır her bölgenin insanını dinliyorum. Herhalde herkesten biraz aldım.
+kon: მგზავრი: მაშ, თქვენი კილო მთელი რუკაა. = O zaman sizin ağzınız koca bir harita.
+kon: მძღოლი: ჩქარა, კახელო, მოვედით! = Çabuk Kahetli, geldik!
+yanlis: {კახელი სიმღერა}|{კახური სიმღერა}|şey: {-ური}
+yanlis: {თბილისური ბებია}|{თბილისელი ბებია}|insan: {-ელი}
+soz: კუთხური = yöresel
+soz: კუთხე-კუნჭული = köşe bucak
+soz: იმერელი = İmeretli
+soz: სვანი = Svan
+soz: სწრაფად = hızlı, çabuk
+soz: მაგვიანდება = geç kalıyorum
+soz: გამოიცანით = bilin bakalım
+soz: რუკა = harita|foto/1f5fa
+orn: კუთხური სიტყვები მაინტერესებს. = Yöresel sözcükler ilgimi çekiyor.
+orn: გასაღები ყველა კუთხე-კუნჭულში ვეძებე. = Anahtarı köşe bucak aradım.
+orn: ჩემი მასწავლებელი იმერელია. = Öğretmenim İmeretli.
+[dene]
+sec|Şoförün tahmini neden yanlış çıktı?|Aceleyi ağızla karıştırdı.|Yolcu hiç konuşmadı.;Radyo açıktı.;Yolcu yabancıydı.|{მაგვიანდება}
+sec|“Kahet şarkısı” hangisidir?|{კახური სიმღერა}|{კახელი სიმღერა};{კახეთი სიმღერა};{კახელის სიმღერა}|şey: {-ური}
+[test]
+esle|Bölgeyi insanıyla eşleştir.|{იმერეთი}={იმერელი};{აჭარა}={აჭარელი};{სვანეთი}={სვანი};{გურია}={გურული}||Oralı
+sirala|“Yöresel sözcükler ilgimi çekiyor.”|{კუთხური სიტყვები მაინტერესებს.}|{ვიცი}|{კუთხური}
+sec|{გამოიცანით!} ne demektir?|Bilin bakalım!|Çıkın dışarı!;Beni tanıyın!;Yavaş konuşun!|bilmece
+
+@ 4
+tablo: Görüşü keskinleştir|Hamle;Kalıp|hak ver;{გეთანხმებით, რომ ...}|sınır çiz;{ოღონდ ...}|daralt;{უფრო ზუსტად, ...}|ölçüt koy;{თუ ..., მაშინ ...}
+tablo: Yer değişince değer değişir|Yer;{ეხლა} nedir?|defterde;yazım yanlışı|mutfakta;evin sesi|öyküde;kişinin izi
+anlat: {ეხლა}, {ახლა} (şimdi) sözcüğünün konuşmada çok duyulan biçimidir. Tartışmadan bir hafta sonra öğretmen yeni bir ödev veriyor:
+kon: მასწავლებელი: ყოველ ორშაბათს ერთი სიტყვა სახლიდან მოიტანეთ. = Her pazartesi evden bir sözcük getirin.
+kon: ლადო: თუ სიტყვა წიგნში არ წერია? = Sözcük kitapta yazmıyorsa?
+kon: მასწავლებელი: სწორედ ასეთი მინდა. = Tam da öylesini istiyorum.
+kon: ნინო: ჩემთან ყველა თბილისურად ლაპარაკობს. მე რა მოვიტანო? = Bizde herkes Tiflis ağzıyla konuşur. Ben ne getireyim?
+kon: თაკო: თბილისურიც კილოა! ბაბუაჩემი „ეხლა“-ს ამბობს. = Tiflisinki de bir ağız! Dedem “ahla” yerine “ehla” der.
+kon: ნინო: ეს შეცდომა არ არის? = O yanlış değil mi?
+kon: ლადო: რვეულში – შეცდომა. ბაბუის სამზარეულოში – სახლი. = Defterde yanlış. Dedenin mutfağında ise ev.
+kon: მასწავლებელი: ლადო, ხელი აწიე და ეს ხმამაღლა გაიმეორე. = Lado, elini kaldır ve bunu yüksek sesle yinele.
+kon: ლადო: ... ხელი უკვე აწეული მაქვს, მასწავლებელო. = ... Elim zaten havada, öğretmenim.
+yanlis: {ეხლა გწერთ, ბატონო დირექტორო.}|{ახლა გწერთ, ბატონო დირექტორო.}|yazıda ölçünlü biçim
+yanlis: {შენ ვეთანხმები.}|{შენ გეთანხმები.}|sana: {გ-}
+soz: გეთანხმებით = size katılıyorum
+soz: გეთანხმები = sana katılıyorum
+soz: ოღონდ = yalnız, şu koşulla ki
+soz: უფრო ზუსტად = daha doğrusu
+soz: აწეული = kalkık, kaldırılmış
+soz: გაიმეორე = yinele, tekrarla
+soz: ეხლა = şimdi (konuşma dili)
+orn: გეთანხმები, ოღონდ ერთი კითხვა მაქვს. = Sana katılıyorum, yalnız bir sorum var.
+orn: ხვალ მოვალ, უფრო ზუსტად, ხვალ საღამოს. = Yarın geleceğim, daha doğrusu yarın akşam.
+orn: გთხოვთ, კიდევ ერთხელ გაიმეორეთ. = Lütfen bir kez daha yineleyin.
+[dene]
+sec|{„ხელი უკვე აწეული მაქვს“} neden önemli?|Lado bir daha kaldırmadığı elini kaldırmış.|Kolu ağrıyor.;Öğretmen onu görmüyor.;Dersten çıkmak istiyor.|ana metindeki öykü
+sec|“Yalnız, şu koşulla ki” hangisidir?|{ოღონდ}|{ამიტომ};{მაშინ};{თითქოს}|sınır çizer
+[test]
+sirala|“Sana katılıyorum, yalnız bir sorum var.”|{გეთანხმები, ოღონდ ერთი კითხვა მაქვს.}|{რადგან}|{ოღონდ}
+esle|Hamleyi kalıbıyla eşleştir.|hak ver={გეთანხმებით};sınır çiz={ოღონდ};daralt={უფრო ზუსტად};ölçüt koy={თუ, მაშინ}||Dört hamle
+dinle|{ყოველ ორშაბათს ერთი სიტყვა სახლიდან მოიტანეთ.}|Her pazartesi evden bir sözcük getirin.|Pazartesi günü eve bir kitap götürün.;Her gün bir sözcük ezberleyin.;Pazartesi evde kalın.|{მოიტანეთ}
+
+@ 5
+tablo: Aynı kadın, iki dil|Aygıt için;Avlu için|{შეაშინა};{შააშინა}|{მდებარეობს};{ბიჭო, გააგდე!}|düzgün cümle;canlı cümle|gergin sırt;yüksek ses
+anlat: Öykünün ertesi saati (bu ders için yazıldı). Çaylar içildi, şimdi rolleri bir karıştıralım: Kim kimin dilini kaydediyor?
+oku: ჩაის შემდეგ მარიამმა ნატალია ეზოში გაიყვანა. = Çaydan sonra Mariam Nataliaʼyı avluya çıkardı.
+oku: „აბა, ეს რა არის?“ ჰკითხა და ძველ ხის ჭურჭელზე მიუთითა. = “Peki bu nedir?” diye sordu ve eski bir tahta kabı gösterdi.
+oku: ნატალიამ არ იცოდა. მარიამმა სახელი უთხრა და სტუდენტმა ჩაიწერა. = Natalia bilmiyordu. Mariam adını söyledi, öğrenci de kaydetti.
+oku: მერე მარიამმა თვითონ აიღო ჩამწერი: „ახლა შენ მითხარი, თქვენთან ამას რა ჰქვია?“ და ტელეფონი აჩვენა. = Sonra Mariam aygıtı kendisi aldı: “Şimdi sen söyle, sizde buna ne denir?” dedi ve telefonu gösterdi.
+oku: ნატალიამ ოცი სიტყვა თქვა და მარიამს ოცივე სასაცილოდ მოეჩვენა. = Natalia yirmi sözcük söyledi, yirmisi de Mariamʼa gülünç geldi.
+oku: საღამოს ორივეს თავისი რვეული ჰქონდა. = Akşama ikisinin de kendi defteri vardı.
+oku: მარიამისაზე ეწერა: „ქალაქური სიტყვები. სასწრაფოდ ჩასაწერია, იკარგება.“ = Mariamʼınkinin üstünde şöyle yazıyordu: “Kent sözcükleri. Acele kaydedilmeli, yitip gidiyor.”
+soz: გაიყვანა = (canlıyı) dışarı çıkardı
+soz: მიუთითა = işaret etti, gösterdi
+soz: ჭურჭელი = kap kacak
+soz: ჰქვია = adı ... dır, ... denir
+soz: ოცივე = yirmisi de
+soz: ქალაქური = kente özgü
+soz: სასწრაფოდ = acele, ivedi
+soz: იკარგება = yitiyor
+yanlis: {მარიამმა ნატალია ეზოში გაიტანა.}|{მარიამმა ნატალია ეზოში გაიყვანა.}|canlı: {-ყვანა}
+yanlis: {ოცი სიტყვები}|{ოცი სიტყვა}|sayıdan sonra tekil
+orn: ამას ქართულად რა ჰქვია? = Buna Gürcücede ne denir?
+orn: ძაღლი ეზოში გაიყვანე. = Köpeği avluya çıkar.
+orn: სასწრაფოდ დამირეკე! = Beni acele ara!
+[dene]
+sec|Mariamʼın defterindeki not neden gülümsetir?|Yitmekte olanın kent dili olduğunu düşünüyor.|Yazısı çok kötü.;Defteri boş bırakmış.;Nataliaʼnın adını unutmuş.|roller değişti
+sec|“Buna sizde ne denir?” hangisidir?|{თქვენთან ამას რა ჰქვია?}|{თქვენთან ეს ვინ არის?};{თქვენთან ამას რა უნდა?};{თქვენთან ეს სად არის?}|{ჰქვია}
+[test]
+sirala|“Köpeği avluya çıkar.”|{ძაღლი ეზოში გაიყვანე.}|{გაიტანე}|canlı
+esle|Sözcüğü anlamıyla eşleştir.|{ჭურჭელი}=kap kacak;{ქალაქური}=kente özgü;{სასწრაფოდ}=acele;{ოცივე}=yirmisi de||Avluda
+dinle|{საღამოს ორივეს თავისი რვეული ჰქონდა.}|Akşama ikisinin de kendi defteri vardı.|Akşam iki defter yitti.;İkisi de akşam defter aldı.;Akşam defterini ötekine verdi.|{ორივეს}
+
+@ 6
+tablo: Doğu ve batı|Doğu;Batı|{კახური};{იმერული}|{ქართლური};{გურული}|{ხევსურული};{აჭარული}|{ფშაური};{რაჭული}
+tablo: Bir ağzı ne yaşatır?|Yer;İşi|mutfak;günlük söz|şarkı;eski söz|okul;yazı ile bağ|yazar;yeni yaşam
+kultur: Gürcücenin en uzaktaki ağzı Kafkasyaʼda değil, İranʼda konuşulur: {ფერეიდნული}. 17. yüzyılın başında Şah Abbasʼın Doğu Gürcistanʼdan zorla göçürdüğü ailelerin torunları, İsfahan ilindeki Fereydan yöresinde bu dili yaklaşık dört yüz yıldır sürdürüyor. 1894ʼte oraya giden Lado Ağniaşvili, aynı eşyaya komşu köylerin ayrı ad verdiğini fark etti; gözlemlerini 1896ʼda kitap yaptı. Demek ki lehçenin de lehçesi olur!
+anlat: İki genç internette tanışıyor. Biri Tiflisʼten, öteki Fereydan yöresinden. (Konuşma bu ders için, ölçünlü dille yazıldı.)
+kon: მარიტა: ქართული სად ისწავლე? = Gürcüceyi nerede öğrendin?
+kon: ალი: არ მისწავლია. ბებია ასე ლაპარაკობდა. = Öğrenmedim. Ninem böyle konuşurdu.
+kon: მარიტა: და სკოლაში? = Ya okulda?
+kon: ალი: სკოლაში სპარსული გვქონდა. ქართული სამზარეულოში იყო. = Okulda Farsça vardı. Gürcüce mutfaktaydı.
+kon: მარიტა: ზოგ სიტყვას ვერ ვხვდები. = Bazı sözcükleri anlayamıyorum.
+kon: ალი: მეც შენსას. შენ ძალიან ახალი ხარ. = Ben de seninkileri. Sen çok yenisin.
+kon: მარიტა: ახალი? მე მეგონა, შენ იყავი შორს. = Yeni mi? Ben, uzakta olanın sen olduğunu sanıyordum.
+kon: ალი: გააჩნია, რუკას ვინ ხატავს. = Haritayı kimin çizdiğine bağlı.
+yanlis: {მე მეგონა, შენ არის შორს.}|{მე მეგონა, შენ იყავი შორს.}|sen: {იყავი}
+yanlis: {ბებიასთან ვისწავლე ეს სიტყვა.} (nineden)|{ბებიისგან ვისწავლე ეს სიტყვა.}|kişiden: {-გან}
+soz: ფერეიდნული = Fereydan ağzı
+soz: სპარსული = Farsça
+soz: ვხვდები = anlıyorum, kavrıyorum
+soz: მეგონა = sanıyordum
+soz: გააჩნია = duruma bağlı, değişir
+soz: შორს = uzakta
+soz: ზოგი = bazısı, kimi
+orn: გააჩნია, როგორი ამინდი იქნება. = Havanın nasıl olacağına bağlı.
+orn: მეგონა, დღეს კვირა იყო. = Bugünü pazar sanıyordum.
+orn: ზოგი მღერის, ზოგი უსმენს. = Kimi söyler, kimi dinler.
+[dene]
+sec|{„გააჩნია, რუკას ვინ ხატავს“} hangi düşünceyi anlatır?|“Uzak” ve “merkez” bakana göre değişir.|Haritalar hep yanlıştır.;Ali harita çizmeyi seviyor.;Tiflis haritada yoktur.|bakış açısı
+sec|Ağniaşvili neyi fark etti?|Komşu köylerde aynı eşyanın adı değişiyordu.|Köylerde kimse konuşmuyordu.;Bütün köyler aynı ağzı konuşuyordu.;Eşyaların adı yoktu.|1894
+[test]
+sirala|“Bugünü pazar sanıyordum.”|{მეგონა, დღეს კვირა იყო.}|{ვიცი}|{მეგონა}
+esle|Ağzı yönüyle eşleştir.|{კახური}=doğu ovası;{ხევსურული}=doğu dağları;{გურული}=batı;{ფერეიდნული}=İran||Harita
+sec|“Bunu ninemden öğrendim.” hangisidir?|{ეს ბებიისგან ვისწავლე.}|{ეს ბებიასთან ვისწავლე.};{ეს ბებიაზე ვისწავლე.};{ეს ბებიამდე ვისწავლე.}|{-გან}
+
+@ 7|Yazma|Yöresel sözlük maddesi
+anlat: Bir sözcüğü yitmekten kurtarmanın en kısa yolu onu iyi yazmaktır. Yöresel sözlük maddesi altı soruya yanıt verir: ne, ne demek, nerede, kimden, ne zaman, nasıl kullanılır?
+oku: რაფერ. ზმნიზედა. ნიშნავს: როგორ. = Rafer. Belirteç. Anlamı: nasıl.
+oku: სად: დასავლეთ საქართველოში. = Nerede: Batı Gürcistanʼda.
+oku: ვისგან: ოთხმოცდაორი წლის ციალასგან. = Kimden: seksen iki yaşındaki Tsialaʼdan.
+oku: როდის: დილით, როცა მეზობელს მიესალმა. = Ne zaman: sabah, komşusunu selamlarken.
+oku: მაგალითი: „რაფერ ხარ, შვილო?“ = Örnek: “Nasılsın evladım?”
+oku: შენიშვნა: ოფიციალურ წერილში არ იხმარება. სამზარეულოში – ყოველთვის. = Not: Resmî mektupta kullanılmaz. Mutfakta her zaman.
+soz: ზმნიზედა = belirteç, zarf
+soz: ზედსართავი = sıfat
+soz: არსებითი სახელი = ad, isim
+soz: შენიშვნა = not, açıklama
+soz: იხმარება = kullanılır
+soz: ოფიციალური = resmî
+soz: მიესალმა = selamladı
+soz: ჩანიშნა = not aldı
+tablo: Maddenin altı satırı|Satır;Gürcüce kalıp|tür;{ზმნიზედა / ზედსართავი}|anlam;{ნიშნავს: ...}|yer;{სად: ...}|kişi;{ვისგან: ...}|örnek;{მაგალითი: ...}|not;{შენიშვნა: ...}
+tablo: “Kullanılır” demenin üç yolu|Kalıp;Türkçe|{იხმარება};kullanılır|{ითქმის};söylenir|{იწერება};yazılır
+anlat: En değerli satır örnektir. Örnek uydurma: Kişinin gerçekten söylediği cümleyi, söylediği anla birlikte yaz. {„რაფერ ხარ, შვილო?“} içinde bir sabah, bir çit, bir komşu vardır.
+yanlis: {ეს სიტყვა ხმარობს სოფელში.}|{ეს სიტყვა იხმარება სოფელში.}|edilgen: {ი-...-ება}
+yanlis: {მეზობელი მიესალმა.} (komşuyu selamladı)|{მეზობელს მიესალმა.}|selam alan: {-ს}
+orn: ეს სიტყვა მხოლოდ მთაში იხმარება. = Bu sözcük yalnız dağda kullanılır.
+orn: შენიშვნა ბოლოში დაწერე. = Notu sona yaz.
+orn: დირექტორი ყველას მიესალმა. = Müdür herkesi selamladı.
+anlat: Yazma görevi: Ailende ya da köyünde duyduğun bir sözcük seç (Türkçe de olabilir). Altı satırlık bir madde yaz, açıklamalar Gürcüce olsun. Sonra maddeyi bir büyüğüne okut: “Bu doğru mu?” diye sor ve yanıtını nota ekle.
+[dene]
+sec|Maddenin en değerli satırı hangisidir?|gerçekten söylenmiş örnek|sözcüğün türü;sayfa numarası;yazarın adı|{მაგალითი}
+sec|{შენიშვნა} ne işe yarar?|kullanım uyarısı ekler|yeri gösterir;kişiyi tanıtır;sözcüğü siler|not
+yaz|“Not” (açıklama) sözcüğünü Gürcüce yaz.|{შენიშვნა}||{შენიშვნ-ა}
+sirala|“Bu sözcük yalnız dağda kullanılır.”|{ეს სიტყვა მხოლოდ მთაში იხმარება.}|{ხმარობს}|edilgen
+dinle|{შენიშვნა ბოლოში დაწერე.}|Notu sona yaz.|Notu başa yaz.;Son notu sil.;Notu bana oku.|{ბოლოში}
+[test]
+esle|Satırı kalıbıyla eşleştir.|anlam={ნიშნავს};yer={სად};kişi={ვისგან};örnek={მაგალითი}||Altı satır
+sec|“Bu sözcük dağda kullanılır.” hangisidir?|{ეს სიტყვა მთაში იხმარება.}|{ეს სიტყვა მთაში ხმარობს.};{ამ სიტყვას მთაში იხმარება.};{ეს სიტყვა მთა იხმარება.}|{ი-...-ება}
+dinle|{დირექტორი ყველას მიესალმა.}|Müdür herkesi selamladı.|Müdür herkesi çağırdı.;Herkes müdürü selamladı.;Müdür herkese yazdı.|{მიესალმა}
+yaz|“Sıfat” sözcüğünü Gürcüce yaz.|{ზედსართავი}||{ზედ-სართავ-ი}
+sec|{მიესალმა} fiili hangi durumu ister?|{-ს}: {მეზობელს}|{-მა}: {მეზობელმა};{-ით}: {მეზობლით};{-ად}: {მეზობლად}|kime
+sirala|“Notu sona yaz.”|{შენიშვნა ბოლოში დაწერე.}|{წაშალე}|{ბოლოში}
+sec|Örnek cümlede neden an da yazılır?|Sözün yaşadığı durumu gösterir.|Sayfayı doldurur.;Yazım kuralıdır.;Sözcüğün türünü belirler.|{როდის}
+sec|Hangisi iyi bir {ვისგან} satırıdır?|{ოთხმოცდაორი წლის ციალასგან}|{დასავლეთში};{დილით};{იხმარება}|kişi
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özeti oku ve her satır için bir kişi düşün: Bu sözü kim, nerede söylerdi? Lehçe, kişisiz bir liste değildir.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Nasılsın? (batı);{რაფერ ხარ?}|Buna ne denir?;{ამას რა ჰქვია?}|Kahet şarkısı;{კახური სიმღერა}|Sana katılıyorum;{გეთანხმები}|Yalnız ...;{ოღონდ ...}|Duruma bağlı;{გააჩნია}|Kullanılır;{იხმარება}
+anlat: Çeviri tuzağı: “Memleket” Gürcücede dört kapı açar. Yören {კუთხე} ya da {მხარე}, ülke {ქვეყანა}, vatan {სამშობლო}, doğduğun kent {მშობლიური ქალაქი}. “Memleket neresi?” diye sormak istiyorsan hiçbiri gerekmez: {სადაური ხარ?}
+yanlis: “Memleket neresi?” = {სად არის ქვეყანა?}|“Memleket neresi?” = {სადაური ხართ?}|nereli: {სადაური}
+orn: მე აქაური არ ვარ. = Ben buralı değilim.
+orn: სამშობლო ძალიან მენატრება. = Vatanımı çok özlüyorum.
+orn: ჩვენს მხარეში ზამთარი გრძელია. = Bizim yörede kış uzundur.
+soz: სადაური = nereli
+soz: აქაური = buralı
+soz: მხარე = yöre; yan
+soz: სამშობლო = vatan, yurt
+soz: მშობლიური = doğup büyünen, anayurda ait
+oku: სადაური ხარ? = Nerelisin?
+oku: თბილისში მკითხეს: „სადაური ხარ?“ „რაჭველი,“ ვუთხარი. = Tiflisʼte sordular: “Nerelisin?” “Raçalı,” dedim.
+oku: რაჭაში მკითხეს და სოფელი დავასახელე. = Raçaʼda sordular, köyümün adını söyledim.
+oku: სოფელში მკითხეს: „ვისი ხარ?“ და ბაბუის სახელი ვთქვი. = Köyde “Kimlerdensin?” diye sordular, dedemin adını verdim.
+oku: ბერლინში მკითხეს. „საქართველოდან ვარ,“ ვუპასუხე და პირველად მომეჩვენა, რომ პასუხი ძალიან დიდი იყო. = Berlinʼde sordular. “Gürcistanʼdanım,” diye yanıtladım ve ilk kez yanıt bana çok büyük geldi.
+oku: მერე თვითმფრინავში გვერდით ბავშვი მომიჯდა. ფანჯრიდან ღრუბლებს უყურებდა. = Sonra uçakta yanıma bir çocuk oturdu. Pencereden bulutlara bakıyordu.
+oku: „სადაური ხარ?“ ვკითხე. = “Nerelisin?” diye sordum.
+oku: „აქაური,“ თქვა მან. = “Buralı,” dedi.
+soz: რაჭველი = Raçalı
+soz: დავასახელე = adını söyledim
+soz: მომიჯდა = yanıma oturdu
+soz: ვისი ხარ = kimlerdensin (köyde)
+anlat: Yanıtın büyüklüğü soranın uzaklığına göre değişir: köy → bölge → ülke. Çocuk ise ölçüyü bozar: Bulutların arasındayken “burası” neresidir?
+anlat: Yazma görevi: Sekiz–on iki cümle: “Nerelisin?” sorusunu üç ayrı yerde üç ayrı kişiye yanıtla. Dördüncü yanıtın beklenmedik ve tek sözcük olsun.
+[dene]
+sec|Köyde neden {„ვისი ხარ?“} diye sorarlar?|Herkes aileyi tanır.|Kimse ad bilmez.;Köyde soru sormak yasaktır.;Yabancı dil konuşurlar.|kimlerdensin
+sec|“Ben buralı değilim.” hangisidir?|{მე აქაური არ ვარ.}|{მე აქ არ ვარ.};{მე სადაური ვარ.};{მე აქაურს არ ვარ.}|{აქაური}
+sirala|“Bizim yörede kış uzundur.”|{ჩვენს მხარეში ზამთარი გრძელია.}|{მოკლეა}|{მხარეში}
+yaz|“Vatan” sözcüğünü Gürcüce yaz.|{სამშობლო}||{სა-მშობლ-ო}
+dinle|{სადაური ხართ?}|Nerelisiniz?|Neredesiniz?;Nereye gidiyorsunuz?;Kimsiniz?|{სადაური}
+[test]
+esle|“Memleket”i eşleştir.|yöre={კუთხე};ülke={ქვეყანა};vatan={სამშობლო};nereli={სადაური}||Dört kapı
+sec|Çocuğun yanıtı neden şaşırtır?|“Burası” gökyüzüdür, kimsenin memleketi değildir.|Çocuk Berlinʼlidir.;Çocuk soruyu duymamıştır.;Uçak yere inmiştir.|{აქაური}
+dinle|{გვერდით ბავშვი მომიჯდა.}|Yanıma bir çocuk oturdu.|Çocuğun yanına oturdum.;Yanımdaki çocuk kalktı.;Çocuğu yanıma çağırdım.|{მომიჯდა}
+sirala|“Vatanımı çok özlüyorum.”|{სამშობლო ძალიან მენატრება.}|{მომწონს}|{მენატრება}
+sec|“Memleket neresi?” diye kibarca nasıl sorarsın?|{სადაური ბრძანდებით?}|{ქვეყანა სად არის?};{სამშობლო რა არის?};{კუთხე გაქვთ?}|nereli
+yaz|“Harita” sözcüğünü Gürcüce yaz.|{რუკა}||{რუ-კა}
+sec|{გააჩნია} hangi soruya iyi bir yanıttır?|{ხვალ მოხვალ?}|{რა გქვია?};{რომელი საათია?};{ეს ვისი ქუდია?}|duruma bağlı
+sec|Boşluğa ne gelir? {თბილისელი ბებია ___ ხაჭაპურს აცხობს.}|{იმერულ}|{იმერელ};{იმერეთ};{იმერელი}|şey: {-ული}
+
+@@
+sec|{შეაშინა → შააშინა} değişimi hangi türdendir?|ses|ek;sözcük;yazım yanlışı|benzeşme
+esle|Kişiyi yöresiyle eşleştir.|{კახელი}={კახეთი};{რაჭველი}={რაჭა};{იმერელი}={იმერეთი};{სვანი}={სვანეთი}||Oralı
+sirala|“Kapı kendiliğinden kapandı.”|{კარი თავისით დაიხურა.}|{გაიღო}|{თავისით}
+dinle|{ამას ქართულად რა ჰქვია?}|Buna Gürcücede ne denir?|Bunu Gürcüce kim yazdı?;Bu Gürcüce midir?;Gürcüceyi nerede öğrendin?|{ჰქვია}
+sec|Gürcücenin Fereydan ağzı nerede konuşulur?|İranʼda|Karadeniz kıyısında;Svanetiʼde;Berlinʼde|İsfahan ili

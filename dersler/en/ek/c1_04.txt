@@ -1,0 +1,295 @@
+@ 1
+tablo: Modal twins|Sentence;Hidden story|{You needn't have waited.};bekledin, gereksizdi|{I didn't need to wait.};gerekmedi|{You had better wait.};yoksa kötü olur|{He is bound to wait.};bundan eminim|{She is to wait here.};karar böyle
+tablo: Would rather|Who?;Pattern|ben;{I'd rather stay.}|sen;{I'd rather you stayed.}|sen, olumsuz;{I'd rather you didn't tell her.}|geçmiş;{I'd rather have stayed.}
+anlat: {I'd rather you didn't} İngilizcenin en kibar “Hayır, lütfen yapma”sıdır. Geçmiş biçim zamanı değil, uzaklığı gösterir.
+anlat: Fırtına yaklaşırken vapur iskelesinde (konuşmadaki kipleri say):
+kon: Captain: You'd better take the early boat. There's weather coming. = Erken vapura binseniz iyi olur. Hava bozuyor.
+kon: Nora: I'd rather wait for my brother. = Kardeşimi beklemeyi yeğlerim.
+kon: Captain: I'd rather you didn't. The last boat is to leave at four. = Beklememenizi yeğlerim. Son vapur dörtte kalkacak.
+kon: Nora: He's bound to come. He promised. = Mutlaka gelir. Söz verdi.
+kon: Captain: The sea hasn't promised anything. = Deniz hiçbir söz vermedi.
+kon: Nora: ... There he is! With a goat? = ... İşte orada! Keçiyle mi?
+kon: Brother: You needn't have waited! The goat and I could have swum. = Beklemenize gerek yokmuş! Keçiyle ben yüzebilirdik.
+kon: Captain: Nobody is to swim. And the goat is to pay. = Kimse yüzmeyecek. Keçi de bilet alacak.
+yanlis: {You had better to go.}|{You had better go.}|{had better} + yalın
+yanlis: {I'd rather you to stay.}|{I'd rather you stayed.}|başkası için geçmiş biçim
+soz: captain = kaptan
+soz: early = erken
+soz: weather = hava (durumu)
+soz: goat = keçi|foto/1f410
+soz: swim = yüzmek (swum)
+soz: promise = söz vermek; söz
+soz: be bound to = kesinlikle -ecek
+orn: You'd better hurry. = Acele etsen iyi olur.
+orn: I'd rather you didn't sing here. = Burada şarkı söylememenizi yeğlerim.
+orn: You needn't have brought a present! = Armağan getirmene gerek yoktu!
+[dene]
+sec|{You needn't have brought a present!} ne zaman söylenir?|Armağanı aldıktan sonra|Armağan gelmeden önce;Armağan yitince;Armağan isterken|getirdi bile
+sec|{The last boat is to leave at four.} neyi anlatır?|kesinleşmiş planı|bir dileği;bir olasılığı;bir öğüdü|{be to}
+[test]
+esle|Kipi gizli anlamıyla eşleştir.|{had better}=uyarı;{would rather}=yeğleme;{be bound to}=kesin beklenti;{be to}=plan, buyruk||İkizler
+sirala|“Ona söylememeni yeğlerim.”|{I would rather you didn't tell her.}|{don't}|geçmiş biçim
+sec|{Take a coat. It's ___ to rain.}|{bound}|{better};{rather};{need}|kesin
+
+@ 2
+tablo: The old "you"|Form;Türkçe|{thou};sen|{thee};seni, sana|{thy};senin|{thine};seninki|{thou art};sen ...-sin
+tablo: Status without a crown|Low;High|soruya yanıt verir;soruyu sorar|{Yes, sir.};{Are you sure?}|acele eder;zamanı vardır|açıklar;susar
+anlat: Güç, sözün anlamında değil, kimin kimi bekletebildiğindedir. Provada bir oyun: Kralın tacı var, ama güç hizmetçide:
+kon: Director: Play the scene again. This time the servant has the power. = Sahneyi yeniden oynayın. Bu kez güç hizmetçide.
+kon: King: Bring me my boots. = Çizmelerimi getir.
+kon: Servant: Which ones, sir? = Hangilerini efendim?
+kon: King: The brown ones. = Kahverengi olanları.
+kon: Servant: Are you quite sure, sir? = Tam emin misiniz efendim?
+kon: King: ... What's wrong with the brown ones? = ... Kahverengilerin nesi var?
+kon: Servant: Nothing at all, sir. If you like them. = Hiçbir şeyi efendim. Siz beğeniyorsanız.
+kon: Director: Stop! Did you see that? Not one command, and he has already lost the crown. = Durun! Gördünüz mü? Tek buyruk yok, ama tacını yitirdi bile.
+kon: King: I'd rather have the black ones. = Siyah olanları yeğlerim.
+yanlis: {the brown one boots}|{the brown ones}|çoğul: {ones}
+yanlis: {thou are}|{thou art}|eski biçim
+soz: servant = hizmetçi
+soz: crown = taç|foto/1f451
+soz: boots = çizme, bot
+soz: scene = sahne (oyunun bölümü)
+soz: power = güç, iktidar
+soz: quite sure = tam emin
+soz: thy = senin (eski)
+soz: nothing at all = hiçbir şey
+orn: What's wrong with this chair? = Bu sandalyenin nesi var?
+orn: I like the green ones best. = En çok yeşil olanları beğeniyorum.
+orn: Are you quite sure? = Tam emin misin?
+[dene]
+sec|Hizmetçi gücü nasıl ele geçirdi?|Kibar sorularla kuşku uyandırarak|Bağırarak;Çizmeleri saklayarak;Tacı takarak|{Are you quite sure, sir?}
+sec|{thy book} ne demektir?|senin kitabın|bu kitap;kitabı sana;onun kitabı|eski iyelik
+[test]
+sirala|“Bu sandalyenin nesi var?”|{What is wrong with this chair?}|{has}|{wrong with}
+esle|Eski biçimi bugünküyle eşleştir.|{thou}={you};{thy}={your};{thou art}={you are};{thine}={yours}||Eski “sen”
+sec|{These shoes are too small. Have you got bigger ___?}|{ones}|{one};{them};{some ones}|çoğul
+
+@ 3
+tablo: From excuse to peace|Word;How deep?|{excuse};küçük kusur, nezaket|{pardon};resmî bağış|{forgive};yürekten, tek kişi|{reconcile};ilişki, iki kişi
+tablo: The many lives of "spell"|Expression;Türkçe|{cast a spell on};büyü yapmak|{break the spell};büyüyü bozmak|{a spell of rain};kısa bir yağmur dönemi|{How do you spell it?};Nasıl yazılıyor?
+anlat: Büyücü ile yazıcının ortak derdi: Bir harf yanlışsa hiçbir şey olmaz, ya da başka bir şey olur. Bir çırağın kötü günü:
+kon: Master: What did the spell say? = Büyüde ne yazıyordu?
+kon: Apprentice: It said to turn the prince into a "hoarse". = Prensi “hoarse” yapın yazıyordu.
+kon: Master: H, o, a, r, s, e? = H, o, a, r, s, e mi?
+kon: Apprentice: Yes. Nothing much happened. He just lost his voice. = Evet. Pek bir şey olmadı. Yalnızca sesi kısıldı.
+kon: Master: That is "hoarse". They wanted a "horse". = O “hoarse”, yani kısık. İstedikleri “horse”, yani attı.
+kon: Apprentice: They sound the same! = Kulağa aynı geliyorlar!
+kon: Master: To you. Not to the prince. = Sana. Prense değil.
+kon: Apprentice: Shall I apologise? = Özür dileyeyim mi?
+kon: Master: You'd better. And do it in writing. He can't answer, but he can read. = Dilesen iyi olur. Üstelik yazıyla. Yanıt veremez ama okuyabilir.
+yanlis: {turn the prince to a horse}|{turn the prince into a horse}|dönüştürmek: {into}
+yanlis: {He made a spell on me.}|{He cast a spell on me.}|büyü yapmak: {cast}
+soz: hoarse = kısık (ses)
+soz: horse = at|foto/1f40e
+soz: turn into = -e dönüştürmek, dönüşmek
+soz: cast a spell = büyü yapmak
+soz: break the spell = büyüyü bozmak
+soz: a spell of = kısa bir ... dönemi
+soz: in writing = yazılı olarak
+soz: prince = prens
+orn: The rain turned into snow. = Yağmur kara döndü.
+orn: I shouted so much that I'm hoarse. = O kadar bağırdım ki sesim kısıldı.
+orn: We had a spell of cold weather. = Kısa bir soğuk dönemi yaşadık.
+[dene]
+sec|Çırağın büyüsü neden tutmadı?|Yanlış yazılmış, aynı okunan sözcük|Prens uzaktaydı.;Kitap kapalıydı.;At yorgundu.|{hoarse – horse}
+sec|İki kişinin gerektiği bağışlama hangisidir?|{reconcile}|{excuse};{forgive};{pardon}|ilişki
+[test]
+sirala|“Yağmur kara döndü.”|{The rain turned into snow.}|{to}|{turn into}
+esle|{spell} kalıplarını eşleştir.|{cast a spell}=büyü yapmak;{break the spell}=büyüyü bozmak;{a spell of rain}=kısa yağmur dönemi;{spell your name}=adını harf harf söylemek||Büyü
+dinle|{Please send it to me in writing.}|Lütfen bana yazılı olarak gönderin.|Lütfen bana mektup yazın, gelin.;Lütfen yazmayı bırakın.;Lütfen yazınızı düzeltin.|{in writing}
+
+@ 4
+tablo: Whose island?|Claim;Reason|Caliban;{I was born here.}|Prospero;{I brought order and books.}|Ariel;{I only want to leave.}|Miranda;{I grew up here.}
+tablo: Answer the hardest charge|Move;Phrase|kabul;{It is true that ...}|ama;{Even so, ...}|gözden kaçan;{What you forget is ...}|karşı soru;{What would you have done?}
+anlat: Tartışmada bir ses eksikti: Miranda. Adaya küçük bir çocukken gelen, başka yer bilmeyen kız. Oyuncusu Lina söz istiyor:
+kon: Lina: Nobody has asked Miranda. = Kimse Mirandaʼya sormadı.
+kon: Owen: She's the daughter. She makes no claim. = O, kızı. Bir hak iddia etmiyor.
+kon: Lina: I came here at three. I know every rock. It's the only place I have ever lived. = Buraya üç yaşında geldim. Her kayayı bilirim. Yaşadığım tek yer burası.
+kon: Priya: But you didn't choose it. = Ama burayı sen seçmedin.
+kon: Lina: Does anybody choose the place they come from? = Geldiği yeri seçen var mı?
+kon: Owen: And in the end she leaves without a word about it. = Sonunda da bununla ilgili tek söz etmeden gidiyor.
+kon: Lina: Without a word in the text. My back is to the audience. Leave that to me. = Metinde söz yok. Sırtım seyirciye dönük. Orayı bana bırakın.
+kon: Director: What will you do? = Ne yapacaksın?
+kon: Lina: Pick up a stone, and put it in my pocket. = Yerden bir taş alıp cebime koyacağım.
+kon: Director: ... Keep the stone. = ... Taş kalsın.
+yanlis: {It's the only place I ever have lived.}|{It's the only place I have ever lived.}|{have ever} + 3. biçim
+yanlis: {without to say a word}|{without saying a word}|{without} + {-ing}
+soz: rock = kaya
+soz: stone = taş
+soz: pocket = cep
+soz: audience = seyirci, dinleyici
+soz: pick up = yerden almak; (birini) almak
+soz: choose = seçmek (chose, chosen)
+soz: grow up = büyümek
+soz: leave it to me = bana bırak
+orn: He left without saying a word. = Tek söz etmeden gitti.
+orn: This is the best cake I have ever eaten. = Bu yediğim en iyi pasta.
+orn: Leave it to me. = Sen onu bana bırak.
+[dene]
+sec|Lina sözsüz bir anı nasıl dolduruyor?|küçük bir hareketle|yeni bir konuşmayla;şarkıyla;sahneden inerek|{Pick up a stone}
+sec|{What you forget is ...} ne işe yarar?|Gözden kaçanı öne çıkarır.|Özür diler.;Konuyu kapatır.;Teşekkür eder.|karşı hamle
+[test]
+sirala|“Tek söz etmeden gitti.”|{He left without saying a word.}|{to say}|{without} + {-ing}
+esle|Savı kişisiyle eşleştir.|{I was born here.}=Caliban;{I brought order.}=Prospero;{I only want to leave.}=Ariel;{I grew up here.}=Miranda||Ada
+sec|{It's the best film I have ___ seen.}|{ever}|{never};{yet};{already}|en iyi + {ever}
+
+@ 5
+tablo: The journey of the modals|Line;Step|{You would be sorry.};olasılık|{Would I?};soru|{I had better.};karar|{I shall miss you.};duygu|{I needn't have practised.};gülümseme
+tablo: Power put down|Object;What replaces it|kitap;yüz yüze söz|asa;boş el|buyruk;rica
+anlat: Ada boşaldı, bir yıl geçti. Ariel anlatmayı sürdürüyor (bu bölüm de ders için yazıldı):
+oku: A year later the wind turned, and I happened to be in it. = Bir yıl sonra yel döndü ve ben de rastlantıyla onun içindeydim.
+oku: I passed over a city with many roofs, and knew one of the windows. = Çatıları çok bir kentin üstünden geçtim ve pencerelerden birini tanıdım.
+oku: He was sitting at a table without a single book on it, shelling peas. = Üstünde tek kitap olmayan bir masada oturmuş, bezelye ayıklıyordu.
+oku: "There's a draught," said his daughter, and got up to close the window. = “Cereyan yapıyor,” dedi kızı ve pencereyi kapatmaya kalktı.
+oku: "Leave it," he said, not looking up. "It may be somebody." = “Bırak,” dedi başını kaldırmadan. “Belki biridir.”
+oku: I moved one sheet of paper from the table to the floor. It was all I could think of. = Masadan yere bir kâğıt düşürdüm. Aklıma başka bir şey gelmedi.
+oku: He picked it up, smiled at nothing, and put it back exactly where I could reach it. = Kâğıdı aldı, boşluğa gülümsedi ve tam benim uzanabileceğim yere geri koydu.
+soz: happen to be = rastlantıyla ... olmak
+soz: single = tek, bir tek
+soz: pea = bezelye
+soz: shell = kabuğunu ayıklamak; deniz kabuğu
+soz: draught = cereyan, hava akımı
+soz: sheet of paper = kâğıt yaprağı
+soz: reach = uzanmak, erişmek
+soz: get up = ayağa kalkmak
+yanlis: {a paper fell}|{a sheet of paper fell}|bir yaprak kâğıt
+yanlis: {There isn't a single books.}|{There isn't a single book.}|{single} + tekil
+orn: Do you happen to know her name? = Acaba adını biliyor musunuz?
+orn: There isn't a single cloud in the sky. = Gökyüzünde tek bulut yok.
+orn: I can't reach the top shelf. = Üst rafa yetişemiyorum.
+[dene]
+sec|Yaşlı adam pencereyi neden açık bıraktırdı?|Gelenin Ariel olabileceğini sezdi.|Sıcaktan bunalmıştı.;Pencere bozuktu.;Kızına kızmıştı.|{It may be somebody.}
+sec|Kâğıdı aynı yere koyması ne demektir?|Oyunu sürdürmeye çağrı|Düzeni sevdiği;Yorulduğu;Kâğıdı unuttuğu|{where I could reach it}
+[test]
+sirala|“Üst rafa yetişemiyorum.”|{I cannot reach the top shelf.}|{arrive}|{reach}
+sec|{Do you ___ to know the time?} (acaba)|{happen}|{maybe};{rather};{bound}|kibar soru
+esle|Satırı adımla eşleştir.|{You would be sorry.}=olasılık;{I had better.}=karar;{I shall miss you.}=duygu;{I needn't have practised.}=gülümseme||Kipler
+
+@ 6
+tablo: A play and its storms|Year;Event|1609;{Sea Venture} Bermudaʼda|1611;sarayda oyun|1623;Folioʼnun ilk oyunu|2012;Londra Olimpiyatları
+tablo: Three endings|Play;Last gesture|{Hamlet};öykümü anlat|{Macbeth};son dövüş|{The Tempest};beni özgür bırakın
+kultur: 27 Temmuz 2012ʼde Londra Olimpiyatlarıʼnın açılış törenine {Isles of Wonder} (Mucize Adalar) adı verildi; esin kaynaklarından biri bu oyundu. Stadyumda asılı yirmi üç tonluk tunç çanın üstünde Calibanʼın sözü yazılıydı: {Be not afeard, the isle is full of noises.} (Korkma, ada seslerle dolu.) Aynı sözleri törende oyuncu Kenneth Branagh, 19. yüzyıl mühendisi Brunelʼin kılığında söyledi. Çan bugün stadyumun yakınında duruyor.
+anlat: Çanın önünde bir baba ile kızı (konuşma bu ders için yazıldı):
+kon: Girl: What does it say on the bell? = Çanın üstünde ne yazıyor?
+kon: Father: "The isle is full of noises." It's from a play. = “Ada seslerle dolu.” Bir oyundan.
+kon: Girl: Who says it? The king? = Kim söylüyor? Kral mı?
+kon: Father: No. The one nobody listens to. = Hayır. Kimsenin dinlemediği kişi.
+kon: Girl: Well, they had to listen that night. = Eh, o gece dinlemek zorunda kaldılar.
+kon: Father: The whole world did. = Bütün dünya dinledi.
+kon: Girl: Can I ring it? = Çalabilir miyim?
+kon: Father: I'd rather you didn't. It weighs twenty-three tons, and we've just had tea. = Çalmamanı yeğlerim. Yirmi üç ton ve çayımızı yeni içtik.
+yanlis: {the one who nobody listens}|{the one nobody listens to}|{listen to}: ilgeç kalır
+yanlis: {It is twenty-three ton heavy.}|{It weighs twenty-three tons.}|ağırlık: {weigh}
+soz: isle = ada (şiirsel)
+soz: afeard = korkmuş (eski)
+soz: bell = çan, zil|foto/1f514
+soz: noise = ses, gürültü
+soz: opening ceremony = açılış töreni
+soz: ring = çalmak (zil, çan); yüzük
+soz: ton = ton (ağırlık)
+soz: engineer = mühendis
+orn: What does it say on the box? = Kutunun üstünde ne yazıyor?
+orn: She is the one I told you about. = Sana sözünü ettiğim kişi o.
+orn: How much does it weigh? = Ağırlığı ne kadar?
+[dene]
+sec|Olimpiyat çanında kimin sözü yazılıydı?|Calibanʼın|Prosperoʼnun;Hamletʼin;Kral Jamesʼin|{Be not afeard}
+sec|Kız “o gece dinlemek zorunda kaldılar” derken neyi fark eder?|Hor görülenin sesinin öne çıktığını|Çanın bozuk olduğunu;Kralın sustuğunu;Törenin iptal edildiğini|{The one nobody listens to}
+[test]
+sirala|“Sana sözünü ettiğim kişi o.”|{She is the one I told you about.}|{which}|ilgeç sonda
+esle|Yılı olayla eşleştir.|1609=gemi kazası;1611=sarayda oyun;1623=Folio;2012=çan||Fırtınanın yolculuğu
+sec|{How much does it ___?} (ağırlığı)|{weigh}|{weight};{heavy};{ton}|fiil
+
+@ 7|Yazma|An epilogue of your own
+anlat: Epilog, oyunun ışıkları sönerken bir oyuncunun kapıda söylediği sözdür. İyi bir epilog büyük konuşmaz; elindekini gösterir ve bir şey rica eder. Okul hademesinin epilogu (bu ders için yazıldı):
+oku: Now the lights are low, and the chairs are on the tables. = Şimdi ışıklar kısık, sandalyeler masaların üstünde.
+oku: For thirty years I have kept the keys of this building. Here they are. = Otuz yıl bu binanın anahtarlarını ben tuttum. İşte buradalar.
+oku: I have opened every door you came in by, and I have never once been thanked for the heating. = Girdiğiniz her kapıyı ben açtım; ısıtma için ise bir kez olsun teşekkür almadım.
+oku: I don't complain. I only mention it, since the play is over. = Yakınmıyorum. Oyun bittiğine göre yalnızca söylüyorum.
+oku: What I could mend, I mended. What I couldn't, I painted. = Onarabildiğimi onardım. Onaramadığımı boyadım.
+oku: If you would set me free, don't clap. Clapping is for actors. = Beni özgür bırakmak istiyorsanız alkışlamayın. Alkış oyuncular içindir.
+oku: Just take your cups back to the kitchen, as you go. = Yalnız, çıkarken bardaklarınızı mutfağa götürün.
+soz: caretaker = hademe, bina görevlisi
+soz: mend = onarmak
+soz: complain = yakınmak
+soz: mention = söz etmek, anmak
+soz: since = madem, -diğine göre; -den beri
+soz: clap = alkışlamak
+soz: set free = özgür bırakmak
+soz: as you go = giderken
+tablo: Five moves of an epilogue|Move;Example|yeri göster;{Now the lights are low.}|elindekini bırak;{Here they are.}|küçük sitem;{I only mention it.}|hesap;{What I could mend, I mended.}|rica;{Just take your cups back.}
+tablo: Big words, small things|Too big;Just right|{I served with honour.};{I opened every door.}|{I did my best.};{What I couldn't mend, I painted.}|{Remember me!};{Take your cups back.}
+anlat: Sağ sütunun sırrı: Her satırda elle tutulan bir şey vardır (kapı, boya, bardak). Duyguyu okur kendisi ekler.
+yanlis: {I have been never thanked.}|{I have never been thanked.}|{have never been}
+yanlis: {the door you came in}|{the door you came in by}|kapıdan: {by}
+orn: Since you're here, sit down. = Madem buradasın, otur.
+orn: Don't mention it! = Bir şey değil! (Sözünü bile etme)
+orn: He mended my old bicycle. = Eski bisikletimi onardı.
+anlat: Yazma görevi: Bitmekte olan bir şeyin (okul yılı, komşuluk, bir iş, bir yaz) epilogunu on–on iki İngilizce cümleyle yaz. Beş hamleyi kullan; “özlem”, “üzgün”, “unutma” anlamına gelen sözcükler yasak.
+[dene]
+sec|Hademenin son ricası neden dokunaklıdır?|Büyük bir veda yerine küçük bir iş ister.|Para ister.;Herkesi azarlar.;Anahtarı geri ister.|{your cups}
+sec|“Bir şey değil!” yerine ne denir?|{Don't mention it!}|{Don't complain!};{Don't say me!};{Nothing it is!}|teşekküre yanıt
+yaz|“Onarmak” fiilini İngilizce yaz.|{mend}||{m-e-n-d}
+sirala|“Madem buradasın, otur.”|{Since you are here, sit down.}|{for}|{since}
+dinle|{I have never been thanked.}|Bana hiç teşekkür edilmedi.|Hiç teşekkür etmedim.;Hiç düşünmedim.;Teşekkür etmeyi unuttum.|edilgen
+[test]
+esle|Hamleyi cümlesiyle eşleştir.|yeri göster={Now the lights are low.};elindekini bırak={Here they are.};hesap={What I could mend, I mended.};rica={Take your cups back.}||Epilog
+sec|Hangi cümle “göster” ilkesine uyar?|{I opened every door.}|{I was very useful.};{I was important.};{I felt sad.}|elle tutulur
+sirala|“Eski bisikletimi onardı.”|{He mended my old bicycle.}|{ended}|{mend}
+yaz|“Alkışlamak” fiilini İngilizce yaz.|{clap}||{c-l-a-p}
+dinle|{She never complains.}|O hiç yakınmaz.|O hep yakınır.;O hiç açıklamaz.;Ondan yakınma.|{complain}
+sec|{What I ___, I painted.} (onaramadığımı)|{couldn't mend}|{can't mended};{couldn't mended};{not could mend}|{couldn't} + yalın
+sec|{___ the shop is closed, let's go home.}|{Since}|{Because of};{During};{Despite}|madem
+sec|{Clapping is for actors.} cümlesi neyi sezdirir?|Kendisini sahne arkasında gören biri olduğunu|Oyuncuları sevmediğini;Gürültüden korktuğunu;Oyunu kötü bulduğunu|alçakgönüllülük
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özetteki her kalıp bir ilişkiyi ayarlar. Kime {I'd rather you didn't} dersin, kime {You'd better}? İki kişi düşün ve sesli dene.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Yapmamanı yeğlerim;{I'd rather you didn't}|Gerek yokmuş;{You needn't have ...}|Mutlaka gelir;{He's bound to come}|Nesi var?;{What's wrong with ...?}|-e dönüştü;{turned into ...}|Tek söz etmeden;{without saying a word}|Madem ...;{Since ...}
+anlat: Çeviri tuzağı: “Affedersiniz” İngilizcede önce mi, sonra mı söylediğine bakar. Yol isterken, soru sorarken {Excuse me}; çarptıktan, geciktikten sonra {Sorry}; duymadıysan {Pardon?}. “Bağışlamak” da ikidir: Yürekten affetmek {forgive}, hayır kurumuna vermek {donate}. {I forgive ten pounds} dersen on sterlin seninle barışır!
+yanlis: “Affedersiniz, saat kaç?” = {Sorry me, what time is it?}|“Affedersiniz, saat kaç?” = {Excuse me, what time is it?}|önceden: {Excuse me}
+orn: Excuse me, is this seat free? = Affedersiniz, bu yer boş mu?
+orn: Sorry I'm late! = Geç kaldığım için özür dilerim!
+orn: They donated two hundred books. = İki yüz kitap bağışladılar.
+soz: donate = bağış yapmak, bağışlamak
+soz: excuse me = affedersiniz (önceden)
+soz: Is this seat free? = bu yer boş mu?
+oku: The line in the sand = Kumdaki çizgi
+oku: Two men were washed up on the same small island on the same night. = İki adam aynı gece aynı küçük adada karaya vurdu.
+oku: In the morning they drew a line in the sand. "Mine," said one. "Mine," said the other. = Sabah kuma bir çizgi çektiler. “Benim,” dedi biri. “Benim,” dedi öteki.
+oku: One side had the coconuts. The other had the only knife. = Bir yanda hindistan cevizleri vardı. Öteki yanda tek bıçak.
+oku: For three days they looked at each other across the line, politely, getting hungrier. = Üç gün boyunca çizginin iki yanından kibarca bakıştılar, gitgide acıkarak.
+oku: On the fourth night the tide came in higher than usual. = Dördüncü gece sular her zamankinden çok yükseldi.
+oku: In the morning there was no line. = Sabah çizgi yoktu.
+oku: They stood looking at the smooth sand for some time. "Well," said one, "I suppose we had better have breakfast." = Bir süre dümdüz kuma bakıp durdular. “Eh,” dedi biri, “sanırım kahvaltı etsek iyi olur.”
+oku: Neither of them ever asked who had moved the sea. = Denizi kimin yerinden oynattığını ikisi de hiç sormadı.
+soz: wash up = karaya vurmak; bulaşık yıkamak
+soz: sand = kum
+soz: coconut = hindistan cevizi
+soz: across = karşı yanında; bir yandan öbür yana
+soz: smooth = düz, pürüzsüz
+soz: than usual = her zamankinden
+soz: neither of them = ikisi de (olumsuz)
+anlat: {had better} burada uyarı değil, barış önerisidir: “Yoksa ikimiz de aç kalacağız.” Kip aynı, sesin sıcaklığı başka.
+anlat: Yazma görevi: Bir çizginin iki yanında kalan iki kişi (komşu balkonlar, okul sırası, sınır) için on–on iki cümlelik İngilizce bir öykü yaz. Çizgiyi kişiler değil, doğa silsin.
+[dene]
+sec|Son cümle neyi sezdirir?|İkisi de çizgi gittiği için gizlice sevinir.|Denizi biri gerçekten itmiştir.;Kavga yeniden başlayacaktır.;Ada batmaktadır.|{Neither of them ever asked}
+sec|Birine yol sormadan önce ne dersin?|{Excuse me}|{Sorry for it};{Pardon you};{Forgive}|önceden
+sirala|“Affedersiniz, bu yer boş mu?”|{Excuse me, is this seat free?}|{empty}|{free}
+yaz|“Kum” sözcüğünü İngilizce yaz.|{sand}||{s-a-n-d}
+dinle|{They donated two hundred books.}|İki yüz kitap bağışladılar.|İki yüz kitap çaldılar.;İki yüz kitap okudular.;İki yüz kitabı affettiler.|{donate}
+[test]
+esle|Sözü anıyla eşleştir.|{Excuse me}=soru sormadan önce;{Sorry}=çarptıktan sonra;{Pardon?}=duymayınca;{I forgive you}=barışırken||Affedersiniz
+sec|Neden ikisi de aç kaldı?|Birinde yiyecek, ötekinde bıçak vardı.|Adada hiç yiyecek yoktu.;Bıçak denize düştü.;Hindistan cevizleri bozuktu.|çizgi
+sirala|“Geç kaldığım için özür dilerim.”|{I am sorry I am late.}|{excuse}|sonradan: {sorry}
+dinle|{The tide came in higher than usual.}|Sular her zamankinden çok yükseldi.|Dalgalar her zamanki gibiydi.;Sular erkenden çekildi.;Deniz hiç yükselmedi.|{than usual}
+sec|{___ of us knew the way.} (ikimiz de bilmiyorduk)|{Neither}|{None both};{Either not};{Both}|iki kişi, olumsuz
+yaz|“Taş” sözcüğünü İngilizce yaz.|{stone}||{s-t-o-n-e}
+sec|{had better} öyküde hangi tonu taşır?|barış önerisi|tehdit;emir;alay|{have breakfast}
+sec|{The frog turned ___ a prince.}|{into}|{to be};{in};{onto}|{turn into}
+
+@@
+sec|{I'd rather you ___ him.} (söylememeni)|{didn't tell}|{don't tell};{not tell};{won't tell}|geçmiş biçim
+esle|Sözcüğü anlamıyla eşleştir.|{servant}=hizmetçi;{pocket}=cep;{bell}=çan;{sand}=kum||Yeni sözler
+sirala|“Acele etsen iyi olur.”|{You had better hurry up.}|{to}|{had better} + yalın
+dinle|{I can't reach the top shelf.}|Üst rafa yetişemiyorum.|Üst rafı boyayamıyorum.;Raftaki kitabı okuyamıyorum.;Üst kata çıkamıyorum.|{reach}
+sec|2012ʼdeki çanda yazan {isle} sözcüğü ne demektir?|ada|çan;ses;yol|şiirsel

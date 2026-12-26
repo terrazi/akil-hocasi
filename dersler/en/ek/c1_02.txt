@@ -1,0 +1,299 @@
+@ 1
+tablo: The noun shows your hand|Noun;Your attitude|{the fact that ...};kabul ediyorum|{the claim that ...};o öyle diyor|{the rumour that ...};kulaktan kulağa|{the belief that ...};inanılıyor|{the hope that ...};diliyoruz
+tablo: Put the weight last|Heavy first;Heavy last|{That he was late surprised nobody.};{It surprised nobody that he was late.}|{Whether she knew is not clear.};{It is not clear whether she knew.}
+anlat: Bir gazetede tek bir ad ({fact}) bütün haberi değiştirebilir. Editör doğru adı arıyor:
+kon: Editor: "The fact that the mayor sold the bridge ..." Did he? = “Belediye başkanının köprüyü sattığı gerçeği ...” Sattı mı?
+kon: Reporter: A man in a café told me. = Kafede bir adam söyledi.
+kon: Editor: Then it isn't a fact. What is it? = O zaman bu bir gerçek değil. Nedir?
+kon: Reporter: The ... claim that he sold it? = ... Sattığı iddiası?
+kon: Editor: Whose claim? = Kimin iddiası?
+kon: Reporter: A man in a café's. = Kafedeki bir adamın.
+kon: Editor: And what does this man do for a living? = Peki bu adam ne iş yapar?
+kon: Reporter: ... He sells bridges. = ... Köprü satar.
+kon: Editor: Now that is a story. Write it again, and begin with "The rumour that". = İşte haber bu. Yeniden yaz ve “... söylentisi” ile başla.
+yanlis: {The fact that he was maybe late ...}|{The rumour that he was late ...}|{fact} kuşku kaldırmaz
+yanlis: {If we go is another question.}|{Whether we go is another question.}|özne: {whether}
+soz: rumour = söylenti
+soz: mayor = belediye başkanı
+soz: bridge = köprü
+soz: belief = inanç
+soz: hope = umut; ummak
+soz: do for a living = geçim için ... yapmak
+soz: reporter = muhabir
+orn: What do you do for a living? = Ne iş yapıyorsunuz?
+orn: It is not clear whether the shop is open. = Dükkânın açık olup olmadığı belli değil.
+orn: The belief that cats have nine lives is very old. = Kedilerin dokuz canlı olduğu inancı çok eskidir.
+[dene]
+sec|Emin olmadığın bir haberde hangi ad güvenlidir?|{the claim that}|{the fact that};{the truth that};{the proof that}|mesafe
+sec|Editör sonunda neyi haber sayıyor?|söylentiyi köprü satan birinin yaymasını|köprünün satılmasını;kafenin açılmasını;başkanın gelmesini|{He sells bridges.}
+[test]
+esle|Adı tutumla eşleştir.|{the fact that}=kabul;{the claim that}=mesafe;{the hope that}=dilek;{the rumour that}=söylenti||Tutum
+sirala|“Geçim için ne yapıyorsunuz?”|{What do you do for a living?}|{make}|{for a living}
+sec|{___ it will rain is another question.}|{Whether}|{If};{That if};{Unless}|özne
+
+@ 2
+tablo: Proverbs at war|One side;The other side|{Many hands make light work.};{Too many cooks spoil the broth.}|{Look before you leap.};{He who hesitates is lost.}|{Absence makes the heart grow fonder.};{Out of sight, out of mind.}
+tablo: The aphorist's tools|Tool;Example|üçleme;{reading, conference, writing}|koşutluk;{to read is ... – to write is ...}|eksilti;{some leave – others wait}
+anlat: İlk tablo özdeyişin sırrını ele verir: Atasözleri gerçeğin kendisi değil, bir anlık gerektir. Karşıtı da rafta hazır durur. Kahvaltıdan önce bir atasözü savaşı:
+kon: Gran: Many hands make light work. Come and help me, all of you. = Çok el işi hafifletir. Gelin, hepiniz yardım edin.
+kon: Grandpa: Too many cooks spoil the broth. I'll be in the garden. = Aşçı çok olunca çorba bozulur. Ben bahçedeyim.
+kon: Gran: The early bird catches the worm. = Erken kalkan yol alır.
+kon: Grandpa: The second mouse gets the cheese. = Peyniri ikinci fare yer.
+kon: Gran: Actions speak louder than words. = Davranış sözden yüksek konuşur.
+kon: Grandpa: Silence is golden. = Söz gümüşse sükût altındır.
+kon: Child: So which of you is right? = Peki hanginiz haklı?
+kon: Gran: Whoever is holding the spoon. = Kaşık kimin elindeyse o.
+yanlis: {Too much cooks spoil the broth.}|{Too many cooks spoil the broth.}|sayılır: {many}
+yanlis: {Who holds the spoon he is right.}|{Whoever holds the spoon is right.}|{whoever}, ikinci özne yok
+soz: proverb = atasözü
+soz: spoil = bozmak
+soz: broth = et suyu, çorba
+soz: leap = atlamak, sıçramak
+soz: worm = solucan
+soz: golden = altından; altın gibi
+soz: absence = yokluk, ayrılık
+soz: out of sight = gözden uzak
+orn: Don't tell him, you'll spoil the surprise. = Ona söyleme, sürprizi bozarsın.
+orn: Too many people know already. = Şimdiden çok fazla kişi biliyor.
+orn: Whoever finishes first may leave. = İlk bitiren çıkabilir.
+[dene]
+sec|Dedenin {second mouse} sözü neyi savunur?|Acele etmemeyi|Erken kalkmayı;Peynir yememeyi;Birlikte çalışmayı|ilk fare kapana yakalanır
+sec|Son yanıt tartışmayı nasıl bitirir?|Haklılığı işi yapana verir.|Bir atasözü ekler.;Dedeyi haklı bulur.;Çocuğu azarlar.|{holding the spoon}
+[test]
+esle|Atasözünü karşıtıyla eşleştir.|{Many hands make light work.}={Too many cooks spoil the broth.};{Look before you leap.}={He who hesitates is lost.};{Out of sight, out of mind.}={Absence makes the heart grow fonder.};{The early bird catches the worm.}={The second mouse gets the cheese.}||Savaş
+sirala|“İlk bitiren çıkabilir.”|{Whoever finishes first may leave.}|{who}|{whoever}
+sec|{Too ___ salt spoils the soup.}|{much}|{many};{few};{more}|sayılmaz
+
+@ 3
+tablo: How do you read?|Verb;What you read|{browse};kitapçı rafı|{skim};gazete başlıkları|{pore over};eski harita, mektup|{devour};sürükleyici roman|{digest};zor bir düşünce
+tablo: The kitchen of the mind|Expression;Türkçe|{a half-baked idea};yarım pişmiş, iyi düşünülmemiş|{hard to swallow};inanması güç|{chew it over};üzerinde düşünmek|{food for thought};düşünmeye değer|{spoon-feed};her şeyi hazır vermek
+anlat: Bir “Kitap Lokantası”nda garson mönüyü okuyor. Bütün deyimleri tabakta göreceksin:
+kon: Waiter: Good evening. Something light to begin with? A short poem? = İyi akşamlar. Başlangıç için hafif bir şey? Kısa bir şiir?
+kon: Guest: I'm rather hungry. What is the main course? = Oldukça açım. Ana yemek ne?
+kon: Waiter: The Russian novel. It takes about three weeks. = Rus romanı. Yaklaşık üç hafta sürer.
+kon: Guest: Is it hard to digest? = Sindirmesi güç mü?
+kon: Waiter: Only the names, sir. The rest melts in the mouth. = Yalnız adlar efendim. Gerisi ağızda erir.
+kon: Guest: I had a half-baked thriller at lunch. = Öğlen yarım pişmiş bir gerilim romanı yedim.
+kon: Waiter: I'm so sorry. Was it one of ours? = Çok üzgünüm. Bizimkilerden miydi?
+kon: Guest: No, the station's. = Hayır, istasyondakilerden.
+kon: Waiter: And for dessert, may I suggest a dictionary? Nobody ever finishes it, but it goes with everything. = Tatlı olarak bir sözlük önerebilir miyim? Kimse bitiremez ama her şeyle gider.
+yanlis: {This idea is half-cooked.}|{This idea is half-baked.}|deyim: {half-baked}
+yanlis: {It goes to everything.}|{It goes with everything.}|yakışmak: {go with}
+soz: main course = ana yemek
+soz: melt = erimek
+soz: half-baked = yarım pişmiş; iyi düşünülmemiş
+soz: hard to swallow = inanması, kabullenmesi güç
+soz: chew over = üzerinde uzun uzun düşünmek
+soz: thriller = gerilim romanı
+soz: go with = ile uyuşmak, yakışmak
+soz: dessert = tatlı (yemek sonu)
+orn: Does this scarf go with my coat? = Bu atkı paltoma uyuyor mu?
+orn: Give me a day to chew it over. = Düşünmem için bana bir gün ver.
+orn: The snow has melted. = Kar eridi.
+[dene]
+sec|{a half-baked plan} nasıl bir plandır?|iyi düşünülmemiş|çok sıcak;yarısı uygulanmış;lezzetli|yarım pişmiş
+sec|Eski bir haritaya nasıl bakarsın?|{I pore over it.}|{I skim it.};{I devour it.};{I browse it.}|eğilerek, dikkatle
+[test]
+sirala|“Bu atkı paltoma uyuyor mu?”|{Does this scarf go with my coat?}|{to}|{go with}
+esle|Deyimi anlamıyla eşleştir.|{hard to swallow}=inanması güç;{chew over}=uzun uzun düşünmek;{half-baked}=iyi düşünülmemiş;{food for thought}=düşünmeye değer||Mutfak
+dinle|{Give me a day to chew it over.}|Düşünmem için bana bir gün ver.|Bir gün sonra yemek yeriz.;Bütün gün çiğnedim.;Bana bir günlük yemek ver.|{chew over}
+
+@ 4
+tablo: Rebuild the question|Stuck;Moving|{Must we finish?};{Why do we stop?}|{Who is right?};{What are you both afraid of?}|{Is it good?};{Good for what?}
+tablo: Sixty seconds|Time;Sentence|0–10;{I believe that ...}|10–25;{because ...}|25–40;{Take, for example, ...}|40–50;{You may say that ...}|50–60;{So what I really mean is ...}
+anlat: Kulüpte bu hafta soru değişti: Bir kitap ikinci kez okunur mu? Bu kez kuşkucu olan Yara:
+kon: Yara: Reading a book twice is a waste. There are millions I haven't read once. = Bir kitabı iki kez okumak israf. Bir kez bile okumadığım milyonlarca kitap var.
+kon: Edmund: Do you listen to a song only once? = Bir şarkıyı yalnız bir kez mi dinlersin?
+kon: Yara: A song takes three minutes. = Şarkı üç dakika sürer.
+kon: Edmund: So your objection isn't to repeating. It's to the time it takes. = Demek itirazın yinelemeye değil, aldığı zamana.
+kon: Yara: ... Granted. Then give me one reason worth ten hours. = ... Kabul. O zaman bana on saate değecek bir neden göster.
+kon: Edmund: I read "Emma" at seventeen and thought it was about Emma. = “Emma”yı on yedi yaşında okudum ve Emmaʼyı anlattığını sandım.
+kon: Yara: And at forty? = Ya kırkında?
+kon: Edmund: At forty it turned out to be about everybody who is sure of being right. = Kırkında, haklı olduğundan emin olan herkesi anlattığı ortaya çıktı.
+kon: Yara: Including you? = Sen de dâhil mi?
+kon: Edmund: That's why I had to read it twice. = İki kez okumak zorunda kalmam bundan.
+yanlis: {It worths ten hours.}|{It is worth ten hours.}|{be worth}
+yanlis: {My objection is to wait.} (beklemeye)|{My objection is to waiting.}|{objection to} + {-ing}
+soz: waste = israf; boşa harcamak
+soz: objection = itiraz
+soz: be worth = değmek, değerinde olmak
+soz: turn out = (sonunda) ... çıkmak
+soz: including = dâhil
+soz: reason = neden, gerekçe
+soz: repeat = yinelemek, tekrarlamak
+orn: It's not worth the money. = Paraya değmez.
+orn: The stranger turned out to be my cousin. = Yabancı kuzenim çıktı.
+orn: Everybody laughed, including the teacher. = Öğretmen dâhil herkes güldü.
+[dene]
+sec|Edmundʼun ikinci hamlesi nedir?|İtirazın asıl nedenini adlandırmak|Konuyu şarkıya çevirmek;Yaraʼyı susturmak;Yeni bir kitap önermek|{your objection isn't to ...}
+sec|Roman neden iki kez okununca değişti?|Okur değişmişti.|Kitap yeniden yazılmıştı.;İlk baskı eksikti.;Yanlış kitabı okumuştu.|on yedi ve kırk
+[test]
+sirala|“Yabancı kuzenim çıktı.”|{The stranger turned out to be my cousin.}|{became}|{turn out to be}
+sec|{This film is ___ seeing twice.}|{worth}|{worthy};{value};{cost}|{worth} + {-ing}
+esle|Tıkalı soruyu açık olanla eşleştir.|{Must we finish?}={Why do we stop?};{Is it good?}={Good for what?};{Is it true?}={How do you know?};{Is he old?}={Too old for what?}||Yeniden kur
+
+@ 5
+tablo: Three kinds, then a fourth|Kind;Why unfinished?|{those we leave};can sıkıntısı|{those that leave us};korku|{those that wait};zaman yetmedi|{those we keep};bitmesin diye
+tablo: Bacon's scales|Left;Right|{to finish every book};{obedience}|{to finish none};{vanity}|{to know which};{judgement}
+anlat: Aynı üslupla ikinci, daha hafif bir deneme: {Of Umbrellas} (bu ders için yazıldı). Özdeyişin nerede kişisel öyküye döndüğünü yakala:
+oku: Umbrellas are of two kinds: those we have lost, and those we are about to lose. = Şemsiyeler iki türdür: yitirdiklerimiz ve yitirmek üzere olduklarımız.
+oku: To lend one is friendship; to ask for it back is courage. = Birini ödünç vermek dostluktur; geri istemek yürekliliktir.
+oku: He that carries one every day is called careful; he that carries one on the only wet day is called wise. = Her gün taşıyana tedbirli denir; yalnız yağan tek günde taşıyana bilge.
+oku: No man has ever bought his last umbrella. = Hiç kimse son şemsiyesini satın almamıştır.
+oku: In the lost property office of my city there are four hundred black ones, hanging like bats, and every one of them is exactly like mine. = Kentimin kayıp eşya bürosunda dört yüz siyah şemsiye var, yarasalar gibi asılı; hepsi de tıpatıp benimki.
+oku: Last winter I went to look for my own, and came home with a better one. = Geçen kış kendiminkini aramaya gittim ve eve daha iyisiyle döndüm.
+oku: I told myself that this was justice. = Kendime bunun adalet olduğunu söyledim.
+oku: I got wet all the same, for I had left it on the train. = Yine de ıslandım, çünkü onu trende bırakmıştım.
+soz: umbrella = şemsiye|foto/2602
+soz: be about to = -mek üzere olmak
+soz: courage = yüreklilik, cesaret
+soz: careful = dikkatli, tedbirli
+soz: lost property office = kayıp eşya bürosu
+soz: bat = yarasa; (oyunda) sopa|foto/1f987
+soz: justice = adalet
+soz: all the same = yine de
+soz: exactly like = tıpatıp aynı
+yanlis: {I am about leaving.}|{I am about to leave.}|{about to} + yalın
+yanlis: {I forgot it in the train.}|{I left it on the train.}|yerle birlikte {leave}
+orn: Hurry, the film is about to start! = Çabuk, film başlamak üzere!
+orn: I left my keys on the table. = Anahtarlarımı masada bıraktım.
+orn: It was raining. We went all the same. = Yağmur yağıyordu. Yine de gittik.
+[dene]
+sec|“Adalet” savını ne çürütür?|Yeni şemsiyeyi de trende bırakması|Büronun kapanması;Şemsiyenin kırık çıkması;Yağmurun dinmesi|{I had left it on the train}
+sec|{No man has ever bought his last umbrella.} ne anlatır?|Herkes yine yitirip yine alacaktır.|Şemsiyeler çok pahalıdır.;Kimse şemsiye almaz.;Son şemsiye satılmıştır.|sonsuz döngü
+[test]
+sirala|“Çabuk, film başlamak üzere!”|{Hurry, the film is about to start!}|{starting}|{about to}
+sec|{I ___ my bag on the bus.}|{left}|{forgot to};{lost at};{let}|yerle: {leave}
+esle|Parçayı eşleştir.|{to lend one}={friendship};{to ask for it back}={courage};{to know which to finish}={judgement};{to finish none}={vanity}||Terazi
+
+@ 6
+tablo: Two fathers of the essay|Montaigne;Bacon|{wandering};{aphoristic}|“ben”;“insan”|soruyla biter;yargıyla biter|uzun yürüyüş;kesme taş
+tablo: How do we know?|Witness;What he knew|{Bacon};son mektubunda deneyden söz eder|{Hobbes};gençliğinde Baconʼun yazmanı|{Aubrey};öyküyü Hobbesʼtan duydu|{we};Aubreyʼden okuyoruz
+kultur: Baconʼun ölümü üstüne ünlü bir öykü anlatılır: 1626 ilkbaharında Highgateʼte arabasından inmiş, soğuğun eti koruyup korumayacağını görmek için bir tavuğun içini karla doldurmuş, üşütüp birkaç gün sonra ölmüş. Öyküyü yazar John Aubrey, gençliğinde Baconʼa yazmanlık etmiş Thomas Hobbesʼtan duymuş. Baconʼun son mektubunda da böyle bir deney geçer; ama kimi araştırmacı ayrıntılardan kuşkuludur. Baconʼa yakışanı yap: Yutma, tart.
+anlat: Bir sınıf tam da bunu yapıyor (konuşma bu ders için yazıldı):
+kon: Pupil: Is the story of the chicken true? = Tavuk öyküsü doğru mu?
+kon: Teacher: Parts of it may be. Which part would you test first? = Bir bölümü olabilir. Önce hangisini sınardın?
+kon: Pupil: The snow. Was there any, in April? = Karı. Nisanda kar var mıydı?
+kon: Teacher: Good. Where would you look? = Güzel. Nereye bakardın?
+kon: Pupil: In somebody's diary. People always write about the weather. = Birinin günlüğüne. İnsanlar hep havayı yazar.
+kon: Teacher: And the chicken? = Ya tavuk?
+kon: Pupil: The chicken kept no diary. = Tavuk günlük tutmadı.
+kon: Teacher: Then weigh what you have, and say how heavy it is. = O zaman elindekini tart ve ne kadar ağır geldiğini söyle.
+yanlis: {He wrote a diary every day.} (alışkanlık)|{He kept a diary.}|günlük tutmak: {keep}
+yanlis: {He catched a cold.}|{He caught a cold.}|{catch – caught}
+soz: pupil = öğrenci (okul)
+soz: diary = günlük
+soz: keep a diary = günlük tutmak
+soz: catch a cold = üşütmek, nezle olmak
+soz: preserve = korumak, bozulmadan saklamak
+soz: secretary = yazman, sekreter
+soz: test = sınamak; sınav
+soz: heavy = ağır
+orn: Do you keep a diary? = Günlük tutuyor musun?
+orn: Put on your hat, or you'll catch a cold. = Şapkanı giy yoksa üşütürsün.
+orn: Salt preserves fish. = Tuz balığı korur.
+[dene]
+sec|Tavuk öyküsünü bize kim aktardı?|John Aubrey|Shakespeare;Montaigne;Caxton|Hobbesʼtan duymuş
+sec|Öğrencinin ilk sınadığı nedir?|havanın nasıl olduğu|tavuğun fiyatı;arabanın rengi;Baconʼun yaşı|{The snow}
+[test]
+sirala|“Günlük tutuyor musun?”|{Do you keep a diary?}|{write}|{keep}
+esle|Tanığı bilgisiyle eşleştir.|{Bacon}=kendi mektubu;{Hobbes}=eski yazmanı;{Aubrey}=duyduğunu yazan;{we}=yazılanı okuyan||Kanıt zinciri
+sec|{She ___ a cold last week.}|{caught}|{catched};{took up};{held}|geçmiş
+
+@ 7|Konuşma|One minute for the library
+anlat: Belediye küçük bir kitaplığı kapatmayı görüşüyor. Her konuşmacının yalnız bir dakikası var. Bayan Adair sayılarla mı, yoksa başka bir şeyle mi konuşuyor?
+kon: Chair: You each have one minute. Mrs Adair, please. = Her birinizin bir dakikası var. Buyurun Bayan Adair.
+kon: Mrs Adair: What a library lends is not books. It is somewhere to go. = Bir kitaplığın ödünç verdiği şey kitap değildir. Gidilecek bir yerdir.
+kon: Councillor: With respect, a park bench does the same, and needs no heating. = Saygısızlık olmasın ama park bankı da aynı işi görür, ısıtma da istemez.
+kon: Mrs Adair: Have you ever sat on a park bench in February? = Şubatta hiç park bankında oturdunuz mu?
+kon: Chair: Thirty seconds, Mrs Adair. = Otuz saniye, Bayan Adair.
+kon: Mrs Adair: Whether we can afford to keep it is one question. Whether we can afford to lose it is another. = Onu açık tutmaya gücümüz yeter mi, bu bir soru. Yitirmeye gücümüz yeter mi, bu başka bir soru.
+kon: Councillor: Last year only forty people a day came in. = Geçen yıl günde yalnız kırk kişi geldi.
+kon: Mrs Adair: I was one of them. The year my husband died I came every day, and nobody ever asked me what I was looking for. = Ben onlardan biriydim. Kocamın öldüğü yıl her gün geldim ve kimse bana ne aradığımı sormadı.
+kon: Councillor: ... What were you looking for? = ... Ne arıyordunuz?
+kon: Mrs Adair: Time's up, I'm afraid. = Korkarım sürem doldu.
+kon: Chair: Let the minutes show that nobody stopped her. = Tutanağa geçsin: Kimse onu durdurmadı.
+soz: lend = ödünç vermek
+soz: councillor = belediye meclisi üyesi
+soz: bench = bank, sıra
+soz: heating = ısıtma
+soz: with respect = saygısızlık olmasın ama
+soz: Time's up = süre doldu
+soz: minutes = tutanak; dakikalar
+soz: somewhere to go = gidilecek bir yer
+tablo: What persuades?|Tool;Example|yeni tanım;{What a library lends is ...}|somut soru;{Have you ever sat ...?}|ikiz cümle;{Whether we can ... / Whether we can ...}|bir yaşam;{I came every day.}
+tablo: Polite steel|Phrase;Türkçe|{With respect, ...};saygısızlık olmasın ama|{I hear what you say, but ...};sizi duyuyorum ama|{Let me put it another way.};başka türlü söyleyeyim|{I'm afraid I can't agree.};korkarım katılamam
+anlat: {minutes} şakasına dikkat: “dakikalar” ve “tutanak”. Başkan, süresini aşan bir konuşmayı tutanağa geçirterek ona zaman verir.
+yanlis: {What a library lends are not books.}|{What a library lends is not books.}|{What ...} tekil
+yanlis: {forty people in a day came}|{forty people a day came}|günde: {a day}
+orn: Take this three times a day. = Bunu günde üç kez al.
+orn: Let me put it another way. = Başka türlü söyleyeyim.
+orn: I have nowhere to go. = Gidecek yerim yok.
+anlat: Şimdi sen konuş: Mahallenden bir yer seç (park, durak, kahvehane, okul bahçesi). Bir dakikada savun: {What ... is ...} ile yeniden tanımla, bir somut soru sor, bir ikiz {whether} kur, bir yaşamla bitir.
+[dene]
+sec|Bayan Adair kitaplığı nasıl yeniden tanımlıyor?|gidilecek bir yer olarak|kitap deposu olarak;ucuz bir bina olarak;okul olarak|{somewhere to go}
+sec|{Let the minutes show ...} içindeki {minutes} nedir?|tutanak|dakika;küçük kişiler;süre|çift anlam
+dinle|{I'm afraid time's up.}|Korkarım süre doldu.|Zaman beni korkutuyor.;Saat kaç, bilmiyorum.;Vakit erken.|{Time's up}
+sirala|“Başka türlü söyleyeyim.”|{Let me put it another way.}|{say}|kalıp
+yaz|“Ödünç vermek” fiilini İngilizce yaz.|{lend}||{l-e-n-d}
+[test]
+sec|“Yitirmeye gücümüz yeter mi?” sorusu neyi değiştirir?|Maliyeti kapanmanın bedeline çevirir.|Konuyu kapatır.;Kitap sayısını sorar.;Başkanı suçlar.|yeniden kurulan soru
+esle|Aracı örneğiyle eşleştir.|yeni tanım={What a library lends is ...};somut soru={Have you ever sat ...?};ikiz cümle={Whether ... Whether ...};bir yaşam={I came every day.}||İkna
+dinle|{Take this three times a day.}|Bunu günde üç kez al.|Bunu üç gün al.;Üç gün dinlen.;Günde üç saat oku.|{a day}
+sirala|“Gidecek yerim yok.”|{I have nowhere to go.}|{somewhere}|{nowhere}
+yaz|“Isıtma” sözcüğünü İngilizce yaz.|{heating}||{heat-ing}
+sec|{What I need ___ two hours of sleep.}|{is}|{are};{be};{have}|{What ...} tekil
+sec|Hangisi kibar bir karşı çıkıştır?|{With respect, I can't agree.}|{You are wrong!};{Be quiet, please!};{Nobody asked you.}|{with respect}
+sec|Üye neden sonunda soru sordu?|Sayılar yerine bir insan görmeye başladı.|Süreyi uzatmak istedi.;Kitap arıyordu.;Tutanağı unuttu.|{What were you looking for?}
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özet bir terazi gibi: Solda düşünce, sağda onu taşıyan kalıp. Hangisi sana en ağır geliyor?
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|... söylentisi;{the rumour that ...}|Belli değil;{It is not clear whether ...}|Değmez;{It's not worth it}|Kuzenim çıktı;{turned out to be my cousin}|-mek üzere;{about to ...}|Yine de;{all the same}|Saygısızlık olmasın ama;{with respect}
+anlat: Çeviri tuzağı: “Tartışmak” Türkçede hem sakin hem ateşli olabilir. Birlikte ele almak {discuss} (ardından {about} gelmez!), savunarak ya da bağırarak {argue}, kurallı ve kürsüde {debate}, dargınlıkla biten {quarrel}. “Annemle tartıştık” derken {discuss} dersen kimse üzülmez; {quarrel} dersen herkes “barıştınız mı?” diye sorar.
+yanlis: “Sorunu tartıştık.” = {We discussed about the problem.}|“Sorunu tartıştık.” = {We discussed the problem.}|{discuss} doğrudan alır
+orn: Let's discuss it tomorrow. = Bunu yarın konuşalım.
+orn: They argue about money. = Para yüzünden tartışırlar.
+orn: The two brothers quarrelled and made up. = İki kardeş kavga edip barıştı.
+soz: discuss = görüşmek, ele almak
+soz: argue = tartışmak; savunmak
+soz: quarrel = kavga etmek; ağız kavgası
+soz: make up = barışmak
+oku: The comma = Virgül
+oku: Two old friends, both retired teachers, quarrelled about a comma. = İki eski dost, ikisi de emekli öğretmen, bir virgül yüzünden kavga etti.
+oku: He wanted it in; she wanted it out. = Adam konsun istiyordu, kadın çıkarılsın.
+oku: For eleven years they discussed it by post, once a month, in excellent English. = On bir yıl boyunca ayda bir, mektupla, kusursuz bir İngilizceyle bunu görüştüler.
+oku: He quoted Johnson. She quoted her mother. = Adam Johnsonʼdan alıntı yaptı. Kadın annesinden.
+oku: One spring no letter came. He waited a week, then another. = Bir ilkbahar mektup gelmedi. Bir hafta bekledi, sonra bir hafta daha.
+oku: Then he wrote: "Have it your way. Take it out. Only write." = Sonra yazdı: “Senin dediğin olsun. Çıkar gitsin. Yeter ki yaz.”
+oku: Her answer came by return. "I had a cold, that's all," it said. "Now put it back at once. I can't quarrel with a man who agrees with me." = Yanıt ilk postayla geldi. “Yalnızca nezleydim,” diyordu. “Şimdi onu hemen yerine koy. Bana hak veren bir adamla kavga edemem.”
+soz: comma = virgül
+soz: retired = emekli
+soz: by post = postayla
+soz: Have it your way = senin dediğin olsun
+soz: by return = ilk postayla, hemen
+soz: at once = hemen, derhâl
+soz: quote = alıntı yapmak
+anlat: Virgül hiç önemli değildi; mektup önemliydi. Kadının son sözü tartışmayı değil, dostluğu kurtarır: Kavga sürsün ki yazışma da sürsün.
+anlat: Yazma görevi: Çok küçük bir konu (perdenin rengi, tuzun miktarı) yüzünden yıllarca “tartışan” iki kişiyi on–on iki İngilizce cümlede anlat. Asıl konuyu yalnız sezdir.
+[dene]
+sec|Kadın virgülü neden geri istedi?|Yazışmanın sürmesini istiyordu.|Fikrini değiştirdi.;Mektubu yanlış anladı.;Yazım kuralını öğrendi.|{I can't quarrel with a man who agrees}
+sec|“Bunu yarın görüşelim.”|{Let's discuss it tomorrow.}|{Let's discuss about it tomorrow.};{Let's quarrel it tomorrow.};{Let's argue it with tomorrow.}|{discuss} + nesne
+sirala|“Para yüzünden tartışırlar.”|{They argue about money.}|{discuss}|{argue about}
+yaz|“Virgül” sözcüğünü İngilizce yaz.|{comma}||çift m
+dinle|{Have it your way.}|Senin dediğin olsun.|Yolunu bul.;Kendi yoluna git.;Bu yol senin.|kalıp
+[test]
+esle|“Tartışmak”ı eşleştir.|{discuss}=birlikte ele almak;{argue}=savunmak, atışmak;{debate}=kurallı tartışma;{quarrel}=dargınlık||Dört sıcaklık
+sec|Hangi cümle doğrudur?|{We discussed the plan.}|{We discussed about the plan.};{We discussed on the plan.};{We discussed with the plan.}|{about} yok
+sirala|“İki kardeş kavga edip barıştı.”|{The two brothers quarrelled and made up.}|{made out}|{make up}
+dinle|{Come here at once!}|Hemen buraya gel!|Bir kez gel!;Sonra gel!;Birlikte gelin!|{at once}
+yaz|“Emekli” sözcüğünü İngilizce yaz.|{retired}||{re-tired}
+sec|Öyküde virgül neyin yerini tutar?|dostluğun bahanesinin|bir yazım kuralının;bir mektup pulunun;bir okulun|{Only write.}
+sec|{It turned out ___ a mistake.}|{to be}|{being};{be};{as}|{turn out to be}
+sec|{She answered by ___.} (ilk postayla)|{return}|{turn};{back};{once}|kalıp
+
+@@
+sec|{The ___ that he left is not true.} (söylenti)|{rumour}|{fact};{truth};{proof}|doğru değilse {fact} olmaz
+esle|Sözcüğü anlamıyla eşleştir.|{proverb}=atasözü;{umbrella}=şemsiye;{diary}=günlük;{bench}=bank||Yeni sözler
+sirala|“Paraya değmez.”|{It is not worth the money.}|{worthy}|{worth}
+dinle|{The film is about to start.}|Film başlamak üzere.|Film başlangıç üstüne.;Film yeni bitti.;Film geç başlayacak.|{about to}
+sec|{Whether we can afford to lose it ___ another question.}|{is}|{are};{be};{it is}|{whether} öbeği tekil özne

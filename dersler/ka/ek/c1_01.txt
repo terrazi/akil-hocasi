@@ -1,0 +1,299 @@
+@ 1
+tablo: {დავუხატავთ} sözcüğünü sökelim|Parça;Görevi|{და-};bitirme|{ვ-};ben|{უ-};onun için|{ხატ};çiz (kök)|{ავ};gövde eki|{თ};çoğul: biz
+tablo: Tek ünlü, dört ayrı kişi|Biçim;Türkçe|{დავხატავ};çizeceğim|{დავიხატავ};kendime çizeceğim|{დავუხატავ};ona çizeceğim|{დაგიხატავ};sana çizeceğim
+anlat: İkinci tabloda kök hiç kıpırdamaz; bütün iş üçüncü odadaki ünlüdedir. Hiçbiri yoksa resim ortadadır, {ი} resmi kendine çeker, {უ} başkasına uzatır.
+anlat: Beka ev ödevini saatçi dedesinin tezgâhında yapıyor. Bir fiil ile bir saat ne kadar benzer olabilir?
+kon: ბექა: ბაბუ, ზმნა უნდა დავშალო და ვერ ვშლი. = Dede, bir fiili parçalarına ayırmam gerek, ayıramıyorum.
+kon: მესაათე: საათს რომ ვშლი, პირველად რას ვაკეთებ? = Saat sökerken önce ne yaparım?
+kon: ბექა: მაგიდაზე თეთრ ქაღალდს აფენ. = Masaya beyaz kâğıt seriyorsun.
+kon: მესაათე: და ნაწილებს რიგზე ვაწყობ, რომ არ ამერიოს. = Parçaları da sırayla dizerim, karıştırmayayım diye.
+kon: ბექა: „გავუკეთებთ“: გა, ვ, უ, კეთ, ებ, თ. ექვსი ნაწილი! = “Ona yapacağız”: ga, v, u, ket, eb, t. Altı parça!
+kon: მესაათე: რომელი აბრუნებს ყველაფერს? = Her şeyi döndüren hangisi?
+kon: ბექა: „კეთ“. ის რომ ამოვიღო, საქმე აღარ არის. = “ket”. Onu çıkarırsam ortada iş kalmaz.
+kon: მესაათე: აი, ეს არის ზამბარა. დანარჩენი მხოლოდ დროს აჩვენებს. = İşte yay odur. Gerisi yalnızca zamanı gösterir.
+kon: ბექა: დროს და პირს, ბაბუ. = Zamanı ve kişiyi, dede.
+kon: მესაათე: მაშინ შენი საათი ჩემსაზე ჭკვიანია! = O zaman senin saatin benimkinden akıllı!
+yanlis: {უვხატავ}|{ვუხატავ}|önce kişi, sonra ünlü
+yanlis: {დაგვიხატავ.} (sana çizeceğim)|{დაგიხატავ.}|{გვი-} bize, {გი-} sana
+soz: მესაათე = saatçi
+soz: ნაწილი = parça
+soz: ზამბარა = (makinede) yay
+soz: დანარჩენი = geri kalan
+soz: დავშალო = sökeyim, parçalarına ayırayım
+soz: ვაწყობ = diziyorum, düzenliyorum
+soz: რიგზე = sırayla
+soz: გავუკეთებთ = ona yapacağız
+orn: ეს საათი ერთ საათში დავშალე. = Bu saati bir saatte söktüm.
+orn: ნაწილები რიგზე დაალაგე. = Parçaları sırayla diz.
+orn: წვნიანს მე გაგიკეთებ. = Çorbayı sana ben yaparım.
+[dene]
+sec|“Kendime çizeceğim” hangisidir?|{დავიხატავ}|{დავხატავ};{დავუხატავ};{დაგიხატავ}|{ი}: kendine
+sec|Saatçinin “yay”ı fiilde neye karşılıktır?|köke|kişi ekine;yön ekine;çoğul ekine|{კეთ}
+[test]
+esle|Fiili kişisiyle eşleştir.|{დავხატავ}=çizeceğim;{დავიხატავ}=kendime çizeceğim;{დავუხატავ}=ona çizeceğim;{დაგიხატავ}=sana çizeceğim||Tek ünlü
+sirala|“Çorbayı sana ben yaparım.”|{წვნიანს მე გაგიკეთებ.}|{გავუკეთებ}|{გა-გი-}
+sec|{გავუკეთებთ} sözcüğünde son {თ} neyi gösterir?|yapanların çok olduğunu|işin bittiğini;zamanın geçtiğini;işin kendisi için olduğunu|biz
+
+@ 2
+tablo: En küçük fark|Çift;Farkın anlamı|{ვწერ – წერ};{ვ-}: ben|{წერ – წერს};{-ს}: o|{წერს – დაწერს};{და-}: bitirecek|{წერს – უწერს};{უ-}: onun için|{ხატავ – ხატავთ};{-თ}: çoğul
+tablo: Görünmeyen kişiyi bul|Biçim;Yapan → alan|{ვწერ};ben → ona|{გწერ};ben → sana|{მწერ};sen → bana|{გწერს};o → sana|{მწერს};o → bana
+anlat: {მწერ} biçiminde “sen” hiç ses vermez; onu ancak {მწერს} ile yan yana koyunca duyarsın. Susan oda da odadır.
+anlat: Aşağıdaki örnek çözümleme notu bu ders için yazıldı. Kısa bir biçimin içinde kaç ayrı durum gizli olduğunu izle.
+oku: „გიხატავთ“. რამდენი ადამიანია ამ სიტყვაში? = “Gihatavt”. Bu sözcükte kaç kişi var?
+oku: თუ „მე თქვენ გიხატავთ“, ხატავს ერთი, უყურებს ბევრი. = “Ben size çiziyorum” ise bir kişi çiziyor, çok kişi bakıyor.
+oku: თუ „ჩვენ შენ გიხატავთ“, ხატავს ბევრი, უყურებს ერთი. = “Biz sana çiziyoruz” ise çok kişi çiziyor, bir kişi bakıyor.
+oku: თუ „ის თქვენ გიხატავთ“, „ს“ დაიკარგა, რადგან „თ“ უფრო ძლიერია. = “O size çiziyor” ise “s” yitmiştir, çünkü “t” daha güçlüdür.
+oku: ერთი „თ“ რამდენიმე ამბავს ინახავს. = Tek bir “t” birkaç öyküyü birden saklıyor.
+oku: მაშ, საიდან ვიცით, ვინ ხატავს? ნაცვალსახელიდან, წინა წინადადებიდან ან ფანჯრიდან: გავიხედოთ, ფუნჯი ვის უჭირავს. = Peki kimin çizdiğini nereden biliriz? Adıldan, önceki cümleden ya da pencereden: Bakalım fırça kimin elinde.
+oku: ღია კითხვა: რატომ სჯერდება ენა ერთ „თ“-ს? = Açık soru: Dil neden tek bir “t” ile yetiniyor?
+yanlis: {მე შენ ვგწერ.}|{მე შენ გწერ.}|{გ} kazanır, {ვ} susar
+yanlis: {ის თქვენ გიხატავსთ.}|{ის თქვენ გიხატავთ.}|{თ} gelince {ს} düşer
+soz: ნაცვალსახელი = adıl, zamir
+soz: ფუნჯი = fırça|foto/1f58c
+soz: უჭირავს = elinde tutuyor
+soz: ინახავს = saklıyor
+soz: სჯერდება = (azla) yetiniyor
+soz: წინა = önceki
+soz: ბუნდოვანი = belirsiz, bulanık
+orn: ეს სიტყვა ბუნდოვანია. = Bu sözcük belirsiz.
+orn: ფუნჯი ვის უჭირავს? = Fırça kimin elinde?
+orn: ხვალ ყველას მოგწერთ. = Yarın hepinize yazacağım.
+[dene]
+sec|{მწერ} ne demektir?|Sen bana yazıyorsun.|Ben sana yazıyorum.;O bana yazıyor.;Ben ona yazıyorum.|“sen” ses vermez
+sec|“O size çiziyor” hangisidir?|{ის თქვენ გიხატავთ.}|{ის თქვენ გიხატავსთ.};{ის თქვენ გვიხატავს.};{ის თქვენ უხატავთ.}|{ს} düşer
+[test]
+esle|Biçimi anlamıyla eşleştir.|{გწერ}=ben sana;{მწერ}=sen bana;{ვწერ}=ben ona;{მწერს}=o bana||Kim, kime?
+sirala|“Yarın hepinize yazacağım.”|{ხვალ ყველას მოგწერთ.}|{მომწერთ}|{მო-გ-}
+sec|{„გიხატავთ“} neden belirsizdir?|Tek {-თ} yapanı da alanı da çoğul gösterebilir.|Kökü bilinmiyor.;Zamanı belli değil.;Eski bir biçimdir.|bir ek, birkaç durum
+
+@ 3
+tablo: Günlük söz, dilbilim terimi|Sözcük;Evde;Derste|{გვარი};soyadı;çatı|{ბრუნვა};dönme;ad durumu|{კილო};ağız, ton;kip|{ქცევა};davranış;kimin için
+tablo: Yedi durumun adı|Durum;“Adam”|{სახელობითი};{კაცი}|{მოთხრობითი};{კაცმა}|{მიცემითი};{კაცს}|{ნათესაობითი};{კაცის}|{მოქმედებითი};{კაცით}|{ვითარებითი};{კაცად}|{წოდებითი};{კაცო}
+anlat: Durum adları konuşur: {მოთხრობითი} “öykü” ({მოთხრობა}) sözcüğündendir, çünkü olup biteni anlatan geçmiş zamanın öznesidir. {მიცემითი} “verme”, {წოდებითი} “seslenme” durumudur.
+anlat: {კილო} bir de tartıda çıkar karşına: kilo! Bütün gece makale yazmış bir dilbilimci sabah pazara iner:
+kon: გამყიდველი: რამდენი კილო გნებავთ? = Kaç kilo istersiniz?
+kon: ენათმეცნიერი: ქართულს ჩვიდმეტზე მეტი კილო აქვს. = Gürcücenin on yediden çok ağzı var.
+kon: გამყიდველი: მე ვაშლს ვყიდი, ქალბატონო. = Ben elma satıyorum hanımefendi.
+kon: ენათმეცნიერი: უკაცრავად! მთელი ღამე სტატიას ვწერდი. ორი კილო. = Bağışlayın! Bütün gece makale yazdım. İki kilo.
+kon: გამყიდველი: გვარი მითხარით, სახლში მოგიტანთ. = Soyadınızı söyleyin, evinize getireyim.
+kon: ენათმეცნიერი: გვარი? მოქმედებითი თუ ვნებითი? = Çatı mı? Etken mi, edilgen mi?
+kon: გამყიდველი: ... თქვენი, ქალბატონო. კარზე რომ აწერია. = ... Sizinki hanımefendi. Kapınızda yazan.
+kon: ენათმეცნიერი: ახ, ის გვარი! ლომიძე. = Ah, o! Lomidze.
+kon: გამყიდველი: ქალბატონო ლომიძე, თქვენი ზმნა დაღლილია. დაისვენეთ! = Lomidze Hanım, sizin fiiliniz yorulmuş. Dinlenin!
+yanlis: {ორი კილოები ვაშლი}|{ორი კილო ვაშლი}|sayıdan sonra tekil
+yanlis: {მე ვაშლი ვყიდი.}|{მე ვაშლს ვყიდი.}|geniş zaman nesnesi {-ს}
+soz: სტატია = makale
+soz: გნებავთ = ister misiniz (çok kibar)
+soz: მოქმედებითი = etken; (ad durumunda) araç durumu
+soz: ვნებითი = edilgen
+soz: მოთხრობითი = “öykü durumu”: {-მა}
+soz: მიცემითი = “verme durumu”: {-ს}
+soz: წოდებითი = “seslenme durumu”: {-ო}
+soz: ბრუნვის ნიშანი = durum eki
+orn: თქვენი გვარი როგორ იწერება? = Soyadınız nasıl yazılır?
+orn: ბრუნვის ნიშანი სიტყვის ბოლოშია. = Durum eki sözcüğün sonundadır.
+orn: სტატია უკვე გამოქვეყნდა. = Makale yayımlandı bile.
+[dene]
+sec|Konuşmadaki şaka hangi iki sözcüğe dayanır?|{კილო} ve {გვარი}|{ვაშლი} ve {სახლი};{ღამე} ve {კარი};{ზმნა} ve {სტატია}|çift anlam
+sec|{კაცმა} hangi durumdadır?|{მოთხრობითი}|{მიცემითი};{სახელობითი};{წოდებითი}|{-მა}
+[test]
+esle|Durumu biçimiyle eşleştir.|{სახელობითი}={კაცი};{მიცემითი}={კაცს};{მოქმედებითი}={კაცით};{წოდებითი}={კაცო}||Yedi durum
+dinle|{თქვენი გვარი როგორ იწერება?}|Soyadınız nasıl yazılır?|Adınız ne anlama gelir?;Makaleniz nasıl bitti?;Soyadınızı kim yazdı?|{გვარი}
+sirala|“Makale yayımlandı bile.”|{სტატია უკვე გამოქვეყნდა.}|{დაიკარგა}|{უკვე}
+
+@ 4
+tablo: Seminerin dört adımı|Adım;Kalıp|gözlem;{შევნიშნე, რომ ...}|varsayım;{შესაძლოა, ...}|kanıt;{ამას ადასტურებს ...}|karşı örnek;{მაგრამ არის გამონაკლისი: ...}
+tablo: İnsana gelen fiiller|Türkçe;Bana;Ona|acıkmak;{მშია};{შია}|hatırlamak;{მახსოვს};{ახსოვს}|korkmak;{მეშინია};{ეშინია}|sevmek;{მიყვარს};{უყვარს}|sahip olmak;{მაქვს};{აქვს}
+anlat: Seminer ertesi hafta sürüyor. Bu kez sunan Salome, soran Guga. Karşı örneğin varsayıma ne yaptığına bak: yıkıyor mu, büyütüyor mu?
+kon: სალომე: შევნიშნე, რომ ცოცხალი არსება „მყავს“, ნივთი კი „მაქვს“. = Bir şey fark ettim: Canlı varlık için ayrı, eşya için ayrı bir “var” kullanıyoruz.
+kon: გუგა: მაგალითი? = Örnek?
+kon: სალომე: ძმა მყავს, წიგნი მაქვს. = Erkek kardeşim var, kitabım var.
+kon: გუგა: და მანქანა? = Ya araba?
+kon: სალომე: ... მანქანა მყავს. = ... Arabam var. (canlıymış gibi)
+kon: გუგა: ესე იგი, მანქანა ცოცხალია? = Demek araba canlı?
+kon: სალომე: ზამთარში, როცა არ იქოქება, ნამდვილად თავისი ხასიათი აქვს. = Kışın çalışmadığında gerçekten kendine özgü bir huyu var.
+kon: პროფესორი: ხუმრობა გვერდზე. რა აქვთ საერთო ცხენსა და მანქანას? = Şaka bir yana. At ile arabanın ortak yanı ne?
+kon: სალომე: ორივეს მივყავართ! მაშ, მთავარი სიცოცხლე კი არა, მოძრაობაა. = İkisi de bizi götürür! Demek belirleyici olan can değil, hareket.
+kon: პროფესორი: აი, ჰიპოთეზა უკეთესი გახდა. გამონაკლისმა გაამდიდრა. = İşte varsayım iyileşti. Ayrıksı örnek onu zenginleştirdi.
+yanlis: {მანქანა მაქვს.}|{მანქანა მყავს.}|araba da bizi götürür
+yanlis: {ნინოს კატა აქვს.}|{ნინოს კატა ჰყავს.}|canlı: {ჰყავს}
+soz: არსება = varlık (canlı)
+soz: ნივთი = eşya, nesne
+soz: გამონაკლისი = ayrıksı durum, istisna
+soz: ადასტურებს = doğruluyor, destekliyor
+soz: შევნიშნე = fark ettim
+soz: მოძრაობა = hareket
+soz: იქოქება = (motor) çalışıyor
+soz: ხუმრობა გვერდზე = şaka bir yana
+orn: ორი ძმა მყავს. = İki erkek kardeşim var.
+orn: ბებიაჩემს თეთრი კატა ჰყავს. = Ninemin beyaz bir kedisi var.
+orn: ყველა წესს გამონაკლისი აქვს. = Her kuralın ayrıksı bir örneği vardır.
+[dene]
+sec|Araba örneği varsayımı ne yaptı?|geliştirdi|çöpe attı;değiştirmedi;yasakladı|{უკეთესი გახდა}
+sec|“Karnı aç” (o) hangisidir?|{შია}|{მშია};{გშია};{შიათ}|{მ-} yok
+[test]
+esle|Adımı kalıbıyla eşleştir.|gözlem={შევნიშნე, რომ};varsayım={შესაძლოა};kanıt={ამას ადასტურებს};karşı örnek={მაგრამ არის გამონაკლისი}||Seminer
+sirala|“Ninemin beyaz bir kedisi var.”|{ბებიაჩემს თეთრი კატა ჰყავს.}|{აქვს}|canlı
+sec|Hangisi “götüren ya da canlı” sayılır ve {მყავს} ister?|{მანქანა}|{წიგნი};{საათი};{სტატია}|hareket
+
+@ 5
+tablo: Kim çıktı, ne kaldı?|Biçim;Anlam|{დაგვიხატავ};bize çizeceksin|{გვიხატავ};bize çiziyorsun|{დაიხატავ};kendine çizeceksin|{დაგვხატავ};bizi çizeceksin|{დაგვიხატე!};bize çiz!
+anlat: Ertesi gece toplantıya biri daha geliyor. (Devam bölümü de bu ders için yazıldı.)
+oku: მეორე ღამეს კარზე ვიღაცამ დააკაკუნა. = İkinci gece biri kapıyı çaldı.
+oku: „მე „თ“ ვარ,“ თქვა მან. „ადგილი გაქვთ?“ = “Ben ‘t’yim,” dedi. “Yeriniz var mı?”
+oku: „ხუთნი ვართ და ისედაც ვიწროდ ვსხედვართ,“ უპასუხა „და“-მ. = “Beş kişiyiz, zaten sıkışık oturuyoruz,” diye yanıtladı “da”.
+oku: „მე ბოლოში დავდგები,“ თქვა „თ“-მ ჩუმად. = “Ben en sonda dururum,” dedi “t” sessizce.
+oku: დადგა და სიტყვა გაიზარდა: „დაგვიხატავთ“. = Durdu ve sözcük büyüdü: “dagvihatavt”.
+oku: „რა შეიცვალა?“ იკითხა „გვ“-მ. „სურათი ხომ ისევ ჩვენთვისაა.“ = “Ne değişti?” diye sordu “gv”. “Resim yine bizim için değil mi?”
+oku: „კი, მაგრამ მხატვარი მარტო აღარ არის,“ თქვა „ხატ“-მა. = “Evet ama ressam artık yalnız değil,” dedi “hat”.
+oku: „ან ერთია, მაგრამ პატივს ვცემთ,“ დაუმატა „ი“-მ. = “Ya da tek kişidir ama ona saygı gösteriyoruz,” diye ekledi “i”.
+oku: ერთი ასო ბოლოში იდგა და მთელი სიტყვა ქუდს იხდიდა. = Tek bir harf sonda duruyor, bütün sözcük de şapka çıkarıyordu.
+soz: დააკაკუნა = kapıyı çaldı, tıklattı
+soz: ვიწროდ = sıkışık, dar
+soz: ისედაც = zaten
+soz: დავდგები = (ayakta) dururum
+soz: დაუმატა = ekledi
+soz: პატივს ვცემთ = saygı gösteriyoruz
+soz: ქუდი = şapka, başlık|foto/1f3a9
+soz: იხდიდა = (üstünden) çıkarıyordu
+yanlis: {თქვენ დაგვიხატავ.}|{თქვენ დაგვიხატავთ.}|siz: {-თ}
+yanlis: {ბატონო გია, როგორ ხარ?}|{ბატონო გია, როგორ ხართ?}|saygı da {-თ} ister
+orn: ჯერ კარზე დააკაკუნე! = Önce kapıyı çal!
+orn: ბოლოში დადექი. = En sona geç.
+orn: სახლში შესვლისას ქუდს ვიხდით. = Eve girerken şapkamızı çıkarırız.
+[dene]
+sec|{„დაგვიხატავთ“} iki durumu anlatır. Hangileri?|çok kişi ya da saygı duyulan bir kişi|geçmiş ya da gelecek;istek ya da soru;kadın ya da erkek|{-თ}
+sec|“Bize çiz!” hangisidir?|{დაგვიხატე!}|{დაგვხატე!};{დაიხატე!};{დამიხატე!}|{გვი-}
+[test]
+esle|Biçimi anlamıyla eşleştir.|{დაგვიხატავ}=bize çizeceksin;{დაგვხატავ}=bizi çizeceksin;{დაიხატავ}=kendine çizeceksin;{დაგვიხატე}=bize çiz||Toplantı
+sirala|“Eve girerken şapkamızı çıkarırız.”|{სახლში შესვლისას ქუდს ვიხდით.}|{ვიცვამთ}|{ვიხდით}
+dinle|{ხუთნი ვართ და ისედაც ვიწროდ ვსხედვართ.}|Beş kişiyiz, zaten sıkışık oturuyoruz.|Beşimiz de ayakta duruyoruz.;Beş koltuk boş duruyor.;Beş kişi daha bekliyoruz.|{ვიწროდ}
+
+@ 6
+tablo: İki gramer, iki soru|{ნორმატიული};{აღწერითი}|“Nasıl söylenmeli?”;“Nasıl söyleniyor?”|örnek: okul kitabı;örnek: sokağın dili|yanlışı çizer;farkı not eder
+anlat: Kuralı okul kitabı koyar, dil evde yaşar. Nini defterinden kırmızı bir çizgiyle dönmüş:
+kon: ნინი: „რამოდენიმე დღე“ დავწერე და წითლად გადამიხაზეს. = “Birkaç gün”ü duyduğum gibi yazdım, üstünü kırmızıyla çizdiler.
+kon: ბაბუა: სწორია „რამდენიმე“. = Doğrusu “ramdenime”dir.
+kon: ნინი: მაგრამ შენ თვითონ ასე ამბობ! = Ama sen kendin öyle söylüyorsun!
+kon: ბაბუა: ვამბობ. ენა ერთია, რვეული – სხვა. = Söylüyorum. Dil başka, defter başka.
+kon: ნინი: მაშ, ვინ არის მართალი: შენ თუ წიგნი? = Peki kim haklı: sen mi, kitap mı?
+kon: ბაბუა: წიგნი ამბობს, როგორ სჯობს. მე კი გიჩვენებ, როგორ ხდება. = Kitap hangisinin yeğ olduğunu söyler. Ben ise nasıl olduğunu gösteririm.
+kon: ნინი: ესე იგი, შენ აღწერითი ბაბუა ხარ. = Demek sen betimleyici bir dedesin.
+kon: ბაბუა: ბებიაშენი კი ნორმატიულია. ხელები დაიბანე! = Ninen ise kural koyucudur. Ellerini yıka!
+yanlis: {რამოდენიმე დღე}|{რამდენიმე დღე}|ölçünlü yazı
+yanlis: {რამდენიმე დღეები}|{რამდენიმე დღე}|ardından tekil
+soz: რამდენიმე = birkaç
+soz: გადამიხაზეს = (yazımın) üstünü çizdiler
+soz: სჯობს = yeğdir, daha iyidir
+soz: ხდება = oluyor
+soz: ხსოვნა = anı (ölenin anısı)
+soz: უდროოდ = zamansız, erken
+soz: მიუძღვნა = (ona) adadı, ithaf etti
+orn: რამდენიმე დღეში დავბრუნდები. = Birkaç gün içinde döneceğim.
+orn: წიგნი დედას მიუძღვნა. = Kitabı annesine adadı.
+orn: სჯობს, ადრე წავიდეთ. = Erken gitsek daha iyi.
+kultur: Bu ünitede söktüğün kişi eklerinin de bir araştırma öyküsü var. Genç dilbilimci Akaki Şanidze 1920ʼnin Ocak ayında Tiflis Üniversitesi yayını olarak koca bir kitap çıkardı; konusu, eski Gürcüce fiilde ikinci ve üçüncü kişiyi gösteren iki küçücük ön ekti. Kitabın başında bir adama yazısı durur: Üniversitenin zamansız yitirdiği ilk çalışanlarının anısına. Şanidze ise yüz yıl yaşadı (1887–1987).
+[dene]
+sec|“Betimleyici dede” ne yapar?|Sözün gerçekte nasıl söylendiğini gösterir.|Yanlışları kırmızıyla çizer.;Yeni kurallar koyar.;Hiç konuşmaz.|{როგორ ხდება}
+sec|Şanidzeʼnin 1920 tarihli kitabı neyi inceler?|iki küçük kişi ekini|yedi ad durumunu;şiir uyaklarını;yer adlarını|ön ekler
+[test]
+sirala|“Birkaç gün içinde döneceğim.”|{რამდენიმე დღეში დავბრუნდები.}|{დღეებში}|tekil
+sec|Defterde hangisi yazılmalı?|{რამდენიმე დღე}|{რამოდენიმე დღე};{რამდენიმე დღეები};{რამოდენიმე დღეები}|ölçünlü
+dinle|{სჯობს, ადრე წავიდეთ.}|Erken gitsek daha iyi.|Geç kalsak da olur.;Erken geldik.;Gitmesek daha iyi.|{სჯობს}
+
+@ 7|Dinleme|Radyoda bir harf saati
+anlat: Dilbilimci Nanuli radyoda tek bir harfi anlatacak. Metne bakmadan dinle ve şunu bul: Yayının en iyi açıklamasını kim yapıyor?
+kon: წამყვანი: ეთერშია „სიტყვის საათი“. სტუმრად გვყავს ენათმეცნიერი ნანული. = Yayında “Söz Saati”. Konuğumuz dilbilimci Nanuli.
+kon: ნანული: გამარჯობა. დღეს ერთ ასოზე ვილაპარაკებ: „უ“. = Merhaba. Bugün tek bir harften söz edeceğim: “u”.
+kon: წამყვანი: მთელი საათი ერთ ასოზე? = Koca bir saat tek harf üzerine mi?
+kon: ნანული: ვაშენებ სახლს. ვუშენებ სახლს. რა შეიცვალა? = Ev yapıyorum. Ona ev yapıyorum. Ne değişti?
+kon: მსმენელი: პირველში მარტო ვარ. მეორეში ვიღაც მელოდება. = Birincide yalnızım. İkincide biri beni bekliyor.
+kon: ნანული: რამდენი წლის ხარ? = Kaç yaşındasın?
+kon: მსმენელი: ცხრის. = Dokuz.
+kon: ნანული: სტუდენტებს ამას სამი კვირა ვუხსნი! = Öğrencilere bunu üç hafta anlatıyorum!
+kon: წამყვანი: კიდევ გაქვს კითხვა? = Başka sorun var mı?
+kon: მსმენელი: კი. რომელი ასო ნიშნავს „ჩვენთვის, ერთად“? = Evet. “Bizim için, hep birlikte” anlamına gelen harf hangisi?
+kon: ნანული: ... ეგ ასო არ არის. ეგ სუფრაა. = ... O bir harf değil. O, sofradır.
+soz: ეთერი = yayın (radyo, televizyon)
+soz: მსმენელი = dinleyici
+soz: სტუმრად = konuk olarak
+soz: ვაშენებ = inşa ediyorum
+soz: ვუშენებ = ona inşa ediyorum
+soz: ვუხსნი = ona açıklıyorum
+soz: ვუმზადებ = ona hazırlıyorum
+soz: გიმზადებ = sana hazırlıyorum
+soz: სუფრა = sofra
+tablo: {ა} mı, {უ} mu?|Ortada;Ona|{ვაშენებ};{ვუშენებ}|{ვაკეთებ};{ვუკეთებ}|{ვამზადებ};{ვუმზადებ}|{ვათბობ};{ვუთბობ}
+tablo: Dinlerken not al|Soru;Yanıt|konu;tek harf: {უ}|çocuğun yaşı;{ცხრა}|üniversitede süre;{სამი კვირა}|son yanıt;{სუფრა}
+anlat: Çocuk terim kullanmaz: “Biri beni bekliyor” der. İyi bir açıklama bazen bir terimi değil, bir insanı gösterir. Kendi notlarında da önce resmi, sonra terimi yaz.
+yanlis: {დედას ყავას ვამზადებ.}|{დედას ყავას ვუმზადებ.}|ona: {უ}
+yanlis: {შენ ყავას ვუმზადებ.}|{შენ ყავას გიმზადებ.}|sana: {გი-}
+orn: ბებიას სკამს ვუკეთებ. = Nineme sandalye yapıyorum.
+orn: ჩაის გიმზადებ. = Sana çay hazırlıyorum.
+orn: ბავშვებს ზღაპარს ვუყვები. = Çocuklara masal anlatıyorum.
+anlat: Şimdi sen: Kaydı bir kez daha dinle, yalnız {უ} geçen fiilleri say. Sonra evindeki bir işi iki kez söyle: önce {ა} ile, sonra birisi için {უ} ile.
+[dene]
+sec|{ვუშენებ სახლს} neyi ekler?|evin biri için yapıldığını|evin bittiğini;evin büyük olduğunu;evin eskidiğini|{უ}
+sec|Çocuk neden Nanuliʼyi şaşırttı?|Zor bir konuyu tek cümlede açıkladı.|Yanlış yanıt verdi.;Telefonu kapattı.;Soru sormadı.|{სამი კვირა}
+dinle|{ჩაის გიმზადებ.}|Sana çay hazırlıyorum.|Ona çay hazırlıyorum.;Bana çay hazırlıyorsun.;Çay içiyorsun.|{გი-}
+sirala|“Çocuklara masal anlatıyorum.”|{ბავშვებს ზღაპარს ვუყვები.}|{გიყვები}|ona, onlara: {ვუ-}
+yaz|“Dinleyici” sözcüğünü Gürcüce yaz.|{მსმენელი}||{მ-სმენ-ელი}
+[test]
+dinle|{სტუმრად გვყავს ენათმეცნიერი ნანული.}|Konuğumuz dilbilimci Nanuli.|Nanuli bize konuk çağırdı.;Dilbilimci Nanuli gelemedi.;Nanuli yeni bir kitap yazdı.|{სტუმრად}
+sec|“Nineme sandalye yapıyorum.” hangisidir?|{ბებიას სკამს ვუკეთებ.}|{ბებიას სკამს ვაკეთებ.};{ბებია სკამს გიკეთებ.};{ბებიას სკამი ვუკეთებ.}|{ვუ-} + {-ს}
+esle|Ortadakini “ona” biçimiyle eşleştir.|{ვაშენებ}={ვუშენებ};{ვაკეთებ}={ვუკეთებ};{ვამზადებ}={ვუმზადებ};{ვათბობ}={ვუთბობ}||{ა} → {უ}
+sec|Nanuli dersini öğrencilere ne kadar sürede anlatıyor?|üç hafta|bir saat;dokuz gün;bir yıl|{სამი კვირა}
+sirala|“Anneciğim, sana çay hazırlıyorum.”|{დედიკო, ჩაის გიმზადებ.}|{ვუმზადებ}|{გი-}
+sec|Son yanıtta sofra neyin adı oluyor?|“bizim için, birlikte” duygusunun|yeni bir ekin;bir yemeğin;yayının adının|{სუფრა}
+yaz|“Sofra” sözcüğünü Gürcüce yaz.|{სუფრა}||{სუფ-რა}
+dinle|{პირველში მარტო ვარ.}|Birincide yalnızım.|Birincisi bitti.;Birinci ben geldim.;Yalnız birini seçtim.|{მარტო}
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özete bakmadan önce bir deneme yap: Bugün yaptığın bir işi söyle, sonra aynı işi biri için, sonra sana yapılmış gibi söyle. Kaç oda değişti?
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Kendime çizeceğim;{დავიხატავ}|Ona yapacağız;{გავუკეთებთ}|Sen bana yazıyorsun;{მწერ}|Fark ettim ki;{შევნიშნე, რომ ...}|Her kuralın ayrıksısı var;{ყველა წესს გამონაკლისი აქვს}|Birkaç gün;{რამდენიმე დღე}|Size saygıyla;{-თ}
+anlat: Çeviri tuzağı: “Yapmak” Gürcücede ne yaptığına bakar. Genel iş {აკეთებს}, yapı {აშენებს}, yemek {ამზადებს}, sanat ve yaratı {ქმნის}. Konuşmada bir de {რას შვრები?} vardır: “Ne yapıyorsun, nasılsın?” Yemeği “inşa” edersen çorban tuğladan olur!
+yanlis: “Dedem çorba yapıyor.” = {ბაბუა წვნიანს აშენებს.}|“Dedem çorba yapıyor.” = {ბაბუა წვნიანს ამზადებს.}|yemek: {ამზადებს}
+orn: რას შვრები, როგორ ხარ? = Ne yapıyorsun, nasılsın?
+orn: მხატვარი ახალ სამყაროს ქმნის. = Ressam yeni bir dünya yaratıyor.
+orn: აქ სკოლას აშენებენ. = Buraya okul yapıyorlar.
+soz: ქმნის = yaratıyor
+soz: ამზადებს = hazırlıyor, (yemek) yapıyor
+soz: შვრები = yapıyorsun (konuşma dili)
+oku: ორი ასო = İki harf
+oku: ბაბუას დაბადების დღეზე ელენემ სახლი დახატა. = Dedesinin doğum gününde Elene bir ev çizdi.
+oku: ქვემოთ მიაწერა: „სახლი დავხატე“. = Altına da yazdı: “Bir ev çizdim.”
+oku: ბაბუამ სურათს დიდხანს უყურა. „ლამაზია,“ თქვა ბოლოს, „და ვინ ცხოვრობს იქ?“ = Dede resme uzun süre baktı. “Güzel,” dedi sonunda, “peki orada kim oturuyor?”
+oku: ელენე დაფიქრდა. სურათი უკან გამოართვა და მაგიდასთან დაჯდა. = Elene düşündü. Resmi geri aldı ve masanın başına oturdu.
+oku: ბაბუა ელოდა, რომ სახლში ვინმეს დახატავდა: ძაღლს, კატას, თვითონ მას. = Dede, evin içine birini çizmesini bekliyordu: bir köpek, bir kedi, belki kendisini.
+oku: ელენემ ერთი ასო წაშალა და ორი ჩაამატა. = Elene bir harf sildi, iki harf ekledi.
+oku: „სახლი დაგიხატე.“ = “Sana bir ev çizdim.”
+oku: ბაბუამ წაიკითხა და სათვალე მოიხსნა. სახლი უკვე დაკავებული იყო. = Dede okudu ve gözlüğünü çıkardı. Ev artık doluydu.
+soz: წაშალა = sildi
+soz: ჩაამატა = araya ekledi
+soz: გამოართვა = (elinden) aldı
+soz: მოიხსნა = (gözlüğünü) çıkardı
+soz: დაკავებული = dolu, meşgul
+anlat: Eleneʼnin düzeltmesine bak: {დავხატე} → {დაგიხატე}. {ვ} gitti, {გი} geldi; eve biri taşındı. Ünitenin bütün dil bilgisi bu iki harftedir.
+anlat: Yazma görevi: Sekiz–on iki cümlelik bir öykü yaz. Tek bir ek değişsin ve onunla birlikte bir ilişki değişsin. Son cümlede eki açıklama; bırak okur bulsun.
+[dene]
+sec|Dede neden “Ev artık doluydu” diye düşünür?|Ev artık onun için çizilmişti.|Eleneʼnin eve taşındığını sandı.;Resimde bir köpek vardı.;Kâğıtta yer kalmamıştı.|{დაგიხატე}
+sec|“Dedem çorba yapıyor.” hangisidir?|{ბაბუა წვნიანს ამზადებს.}|{ბაბუა წვნიანს აშენებს.};{ბაბუა წვნიანს ქმნის.};{ბაბუა წვნიანი ამზადებს.}|yemek
+sirala|“Buraya okul yapıyorlar.”|{აქ სკოლას აშენებენ.}|{ამზადებენ}|yapı
+yaz|“Makale” sözcüğünü Gürcüce yaz.|{სტატია}||{სტა-ტია}
+dinle|{რას შვრები, როგორ ხარ?}|Ne yapıyorsun, nasılsın?|Ne istiyorsun, neredesin?;Ne yazıyorsun, kime?;Ne oldu, neden geldin?|{შვრები}
+[test]
+esle|“Yapmak”ı eşleştir.|yapı={აშენებს};yemek={ამზადებს};sanat={ქმნის};genel iş={აკეთებს}||Dört fiil
+sec|{დავხატე} nasıl {დაგიხატე} olur?|{ვ} çıkar, {გი} girer|{და} çıkar, {გა} girer;{ე} çıkar, {ავ} girer;{ხ} çıkar, {კ} girer|bir harf eksi, iki harf artı
+dinle|{ელენემ ერთი ასო წაშალა და ორი ჩაამატა.}|Elene bir harf sildi, iki harf ekledi.|Elene iki harf sildi, bir harf ekledi.;Elene bir harfi iki kez yazdı.;Elene iki sözcük sildi.|{ჩაამატა}
+sirala|“Ressam yeni bir dünya yaratıyor.”|{მხატვარი ახალ სამყაროს ქმნის.}|{ამზადებს}|{ქმნის}
+sec|“Sen bana yazıyorsun.” hangisidir?|{შენ მე მწერ.}|{შენ მე გწერ.};{შენ მე ვწერ.};{შენ მე მწერს.}|{მ-}
+yaz|“Birkaç” sözcüğünü Gürcüce yaz.|{რამდენიმე}||{რამდენი-მე}
+sec|Boşluğa ne gelir? {ბებიას თბილ წინდებს ___.} (ona örüyorum)|{ვუქსოვ}|{ვქსოვ};{გიქსოვ};{მიქსოვს}|ona: {ვუ-}
+sec|{ყველა წესს გამონაკლისი აქვს.} ne demektir?|Her kuralın ayrıksı bir örneği vardır.|Her kural yanlıştır.;Hiçbir kural değişmez.;Kuralları herkes bilir.|{გამონაკლისი}
+
+@@
+sec|{დავუხატავთ} sözcüğündeki {უ} neyi söyler?|işin başka biri için yapıldığını|işin bittiğini;yapanın tek olduğunu;işin geçmişte kaldığını|onun için
+sirala|“Parçaları sırayla diz.”|{ნაწილები რიგზე დაალაგე.}|{დაშალე}|{რიგზე}
+esle|Terimi günlük anlamıyla eşleştir.|{გვარი}=soyadı;{ბრუნვა}=dönme;{ქცევა}=davranış;{კილო}=ağız, ton||Terimler
+sec|“Arabam var.” hangisidir?|{მანქანა მყავს.}|{მანქანა მაქვს.};{მანქანა ვარ.};{მანქანა მიყვარს.}|götüren şey
+dinle|{კარზე ვიღაცამ დააკაკუნა.}|Biri kapıyı çaldı.|Biri kapıyı açtı.;Biri kapıda uyudu.;Biri kapıyı boyadı.|{დააკაკუნა}

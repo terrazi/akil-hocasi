@@ -1,0 +1,298 @@
+@ 1
+tablo: Düzenli denklikler|Gürcüce;Megrelce;Türkçe|{კაცი};{კოჩი};adam|{ერთი};{ართი};bir|{გული};{გური};kalp|{თაფლი};{თოფური};bal|{ასი};{ოში};yüz (100)
+tablo: Ses kartları|Gürcüce;Megrelce|{ა};{ო}|{ე};{ა}|{ლ};{რ}|{ც};{ჩ}|{ძ};{ჯ}|{ს};{შ}
+anlat: Son satırı kendin kanıtla: {ასი} → {ოში}. Hem {ა → ო} hem {ს → შ} çalışıyor. Lazcada da “yüz” {ოში}ʼdir.
+anlat: Bilim kestirimle sınanır: Kuralı biliyorsan, görmediğin sözcüğü önceden söyleyebilmelisin. İki öğrenci deniyor:
+kon: ირაკლი: მოდი, ვიწინასწარმეტყველოთ. „თაფლი“ მეგრულად როგორ იქნება? = Gel, kestirelim. “Bal” Megrelcede nasıl olur?
+kon: მაკა: „ა“ გახდება „ო“, „ლ“ გახდება „რ“. თო...ფრი? = “a” “o” olur, “l” “r” olur. To...pri?
+kon: ირაკლი: თითქმის! „თოფური“. = Neredeyse! “Topuri”.
+kon: მაკა: „უ“ საიდან მოვიდა? = “u” nereden geldi?
+kon: ირაკლი: თანხმოვნებს შორის ჩაჯდა, რომ ენამ დაისვენოს. = Ünsüzlerin arasına oturdu ki dil dinlensin.
+kon: მაკა: ახლა მე! „წყალი“ ... „წყორი“! = Şimdi ben! “Su” ... “tskori”!
+kon: ირაკლი: „წყარი“. აქ „ა“ არ შეცვლილა. = “Tskari”. Burada “a” değişmemiş.
+kon: მაკა: ესე იგი, წესი იტყუება? = Yani kural yalan mı söylüyor?
+kon: ირაკლი: არა. ესე იგი, კიდევ ერთი წესი გვაკლია. = Hayır. Demek ki bir kuralımız daha eksik.
+yanlis: {მეგრული ლაპარაკობს.}|{მეგრულად ლაპარაკობს.}|hangi dilde: {-ად}
+yanlis: {ლაზური არის ქართულის კილო.}|{ლაზური ქართულის მონათესავე ენაა.}|lehçe değil, kardeş dil
+soz: თაფლი = bal|foto/1f36f
+soz: თოფური = bal (Megrelce, Lazca)
+soz: ოში = yüz, 100 (Megrelce, Lazca)
+soz: წყარი = su (Megrelce, Lazca)
+soz: თითქმის = neredeyse
+soz: იტყუება = yalan söylüyor
+soz: გვაკლია = bizde eksik
+soz: ვიწინასწარმეტყველოთ = önceden kestirelim
+orn: ჩაის თაფლით ვსვამ. = Çayı balla içerim.
+orn: ერთი კოვზი გვაკლია. = Bir kaşığımız eksik.
+orn: თითქმის მოვედით! = Neredeyse geldik!
+[dene]
+sec|Kuralın tutmadığı {წყარი} örneği neyi gösterir?|Başka bir kural daha olmalı.|Diller akraba değildir.;Megrelce yanlış söyler.;Bütün kurallar yalandır.|{წესი გვაკლია}
+sec|{ასი} → {ოში} hangi iki denkliği taşır?|{ა → ო} ve {ს → შ}|{ე → ა} ve {ლ → რ};{ც → ჩ} ve {ძ → ჯ};{ა → ე} ve {ს → ზ}|yüz
+[test]
+esle|Gürcüceyi Megrelcesiyle eşleştir.|{თაფლი}={თოფური};{კაცი}={კოჩი};{ერთი}={ართი};{ასი}={ოში}||Kardeş sözcükler
+sirala|“Bir kaşığımız eksik.”|{ერთი კოვზი გვაკლია.}|{გვაქვს}|{გვაკლია}
+sec|“Megrelce konuşuyor.” hangisidir?|{მეგრულად ლაპარაკობს.}|{მეგრული ლაპარაკობს.};{მეგრელი ლაპარაკობს.};{მეგრულს ლაპარაკობს.}|{-ად}
+
+@ 2
+tablo: Benzerliğin üç nedeni|Çift;Neden|{სამი – სუმი};miras|{ფანჯარა} – pencere;ödünç|{ენა} – İngilizce “any”;rastlantı
+tablo: Kapıdan giren konuklar|Gürcüce;Türkçe akrabası|{ფანჯარა};pencere|{ფარდა};perde|{ჯიბე};cep|{ბაზარი};pazar|{ოჯახი};ocak (Gürcücede “aile”)
+anlat: Son satır iyi bir ödünçleme dersidir: Sözcük sınırdan geçerken anlamını da değiştirebilir. Ateşin yandığı yer, çevresinde oturanların adı olmuş.
+anlat: Sözcükler bir sınır kapısından geçseydi ne olurdu? (Küçük masal bu ders için yazıldı.)
+oku: საზღვარზე სიტყვები რიგში იდგნენ. = Sınırda sözcükler sırada duruyordu.
+oku: „საიდან მოდიხართ?“ ჰკითხა მებაჟემ „ფანჯარას“. „სპარსეთიდან, ბატონო. დიდი ხნის წინ.“ = “Nereden geliyorsunuz?” diye sordu gümrükçü “pencere”ye. “İranʼdan efendim. Uzun zaman önce.”
+oku: „რატომ მამოწმებთ? მე უკვე ყველა სახლში ვარ!“ იწყინა „ფანჯარამ“. = “Beni neden denetliyorsunuz? Ben zaten her evdeyim!” diye gücendi “pencere”.
+oku: მერე „სამი“ მოვიდა. „თქვენ?“ „მე არსაიდან. აქ დავიბადე.“ = Sonra “üç” geldi. “Ya siz?” “Ben hiçbir yerden. Burada doğdum.”
+oku: მებაჟემ სათვალე გაისწორა: „ყველა ასე ამბობს. საბუთი გაქვთ?“ = Gümrükçü gözlüğünü düzeltti: “Herkes öyle der. Belgeniz var mı?”
+oku: „სამ ენაში სამი ნათესავი მყავს,“ უპასუხა „სამმა“. „ყველა ცოტათი მგავს და არავინ ზუსტად.“ = “Üç dilde üç akrabam var,” diye yanıtladı “üç”. “Hepsi bana biraz benzer, hiçbiri tıpatıp değil.”
+oku: მებაჟემ ბეჭედი დაარტყა. „ფანჯარამ“ კი სინათლე შემოუშვა. = Gümrükçü mührü bastı. “Pencere” ise içeriye ışık aldı.
+yanlis: {რიგში სიტყვა იდგნენ.}|{რიგში სიტყვები იდგნენ.}|çoğul fiil, çoğul özne
+yanlis: {ის დედას ჰგავს მე.} (bana benziyor)|{ის მე მგავს.}|bana: {მ-გავს}
+soz: მებაჟე = gümrükçü
+soz: საბაჟო = gümrük
+soz: საბუთი = belge
+soz: ბეჭედი = mühür; yüzük
+soz: მამოწმებთ = beni denetliyorsunuz
+soz: იწყინა = gücendi, alındı
+soz: შემოუშვა = içeri aldı
+soz: მგავს = bana benziyor
+soz: არსაიდან = hiçbir yerden
+orn: შენი ძმა ძალიან გგავს. = Kardeşin sana çok benziyor.
+orn: საბუთები მაგიდაზეა. = Belgeler masanın üstünde.
+orn: ნუ გეწყინება, ვიხუმრე. = Alınma, şaka yaptım.
+[dene]
+sec|“Üç”ün belgesi nedir?|öteki dillerdeki düzenli akrabaları|doğum tarihi;gümrük mührü;bir pencere|{სამი ნათესავი}
+sec|{„ყველა ცოტათი მგავს და არავინ ზუსტად“} neden iyi bir kanıttır?|Ödünç sözcük değişmez, akraba düzenli değişir.|Hepsi yanlış söylüyor.;Sözcükler hep aynıdır.;Sözcük yenidir.|miras
+[test]
+esle|Sözcüğü eşleştir.|{საბუთი}=belge;{მებაჟე}=gümrükçü;{ბეჭედი}=mühür;{არსაიდან}=hiçbir yerden||Sınır kapısı
+sirala|“Kardeşin sana çok benziyor.”|{შენი ძმა ძალიან გგავს.}|{მგავს}|sana: {გ-}
+dinle|{ნუ გეწყინება, ვიხუმრე.}|Alınma, şaka yaptım.|Gülme, ciddiyim.;Gitme, konuşalım.;Kızdın, biliyorum.|{ვიხუმრე}
+
+@ 3
+tablo: Soyut ada dönüş: {-ობა}|Kişi;Bağ|{ძმა};{ძმობა}: kardeşlik|{დედა};{დედობა}: annelik|{მეგობარი};{მეგობრობა}: dostluk|{მეზობელი};{მეზობლობა}: komşuluk|{ნათესავი};{ნათესაობა}: akrabalık
+tablo: Yamaçtaki soy|Yukarıdan aşağıya;Türkçe|{ფესვი};kök|{წინაპარი};ata|{თაობა};kuşak|{შთამომავალი};soydan gelen
+anlat: {მეგობარი}, {მეზობელი} ek alırken bir ünlü yitirir: {მეგობრობა, მეზობლობა}. İnsan sayısı arttıkça sözcük sıkışıyor gibi!
+anlat: Bebeğin çevresinde toplanan akrabalar farkında olmadan dilbilim yapıyor:
+kon: დეიდა: ცხვირი ბაბუისა აქვს! = Burnu tıpkı dedesinin!
+kon: ბიძა: არა, თვალებს შეხედეთ: სულ დედამისია. = Hayır, gözlerine bakın: tıpkı annesi.
+kon: სტუდენტი: ერთი მსგავსება არაფერს ამტკიცებს. = Tek bir benzerlik hiçbir şeyi kanıtlamaz.
+kon: დეიდა: რაო? = Ne dedi?
+kon: სტუდენტი: საჭიროა რეგულარული შესატყვისობა მთელ ოჯახში. = Bütün ailede düzenli denklik gerekir.
+kon: ბიძა: ესე იგი, ყველას ცხვირი უნდა გავზომოთ? = Yani herkesin burnunu mu ölçeceğiz?
+kon: სტუდენტი: და, რაც მთავარია, ხომ არ არის ნასესხები? = En önemlisi de: Ödünç alınmış olmasın?
+kon: დეიდა: ბავშვი?! = Bebek mi?!
+kon: სტუდენტი: ქუდი, დეიდა. ქუდი. = Şapkası teyze. Şapkası.
+yanlis: {თვალები შეხედეთ!}|{თვალებს შეხედეთ!}|bakılan: {-ს}
+yanlis: {მეგობარობა}|{მეგობრობა}|ünlü düşer
+soz: ცხვირი = burun|foto/1f443
+soz: გავზომოთ = ölçelim
+soz: რეგულარული = düzenli
+soz: რაც მთავარია = en önemlisi
+soz: ძმობა = kardeşlik
+soz: მეგობრობა = dostluk
+soz: მეზობლობა = komşuluk
+orn: ძველი მეგობრობა ძვირფასია. = Eski dostluk değerlidir.
+orn: ოთახი უნდა გავზომოთ. = Odayı ölçmemiz gerek.
+orn: დაისვენე და, რაც მთავარია, ნუ ინერვიულებ. = Dinlen ve en önemlisi, kaygılanma.
+[dene]
+sec|Öğrenci neyi ödünç sanıyor?|bebeğin şapkasını|bebeğin burnunu;bebeği;teyzenin gözlüğünü|{ქუდი}
+sec|“Dostluk” hangisidir?|{მეგობრობა}|{მეგობარობა};{მეგობარი};{სამეგობრო}|{-ობა}
+[test]
+sirala|“Eski dostluk değerlidir.”|{ძველი მეგობრობა ძვირფასია.}|{იაფია}|{ძვირფასი}
+esle|Kişiyi bağıyla eşleştir.|{ძმა}={ძმობა};{დედა}={დედობა};{მეზობელი}={მეზობლობა};{ნათესავი}={ნათესაობა}||{-ობა}
+sec|“Gözlerine bakın!” hangisidir?|{თვალებს შეხედეთ!}|{თვალები შეხედეთ!};{თვალებმა შეხედეთ!};{თვალებით შეხედეთ!}|{-ს}
+
+@ 4
+tablo: Zor soruyu karşılamak|Hamle;Kalıp|değer ver;{კარგი კითხვაა.}|farkı göster;{მაგრამ მნიშვნელობა სხვაა.}|yöntemi anlat;{ერთი მაგალითი წესი არ არის.}|geri ver;{თქვენ რას ფიქრობთ?}
+tablo: “Dil” sözcüğünün ailesi|Dil;“Dil”|Gürcüce;{ენა}|Megrelce;{ნინა}|Lazca;{ნენა}|Svanca;{ნინ}
+anlat: Bilim insanının en güç sınavı bazen seminer değil, röportajdır. Gazetecinin başlığı çoktan hazır:
+kon: ჟურნალისტი: სათაური უკვე მაქვს: „ქართული ყველა ენის დედაა!“ = Başlığım hazır: “Gürcüce bütün dillerin anasıdır!”
+kon: ელენე: ეს არ მითქვამს. = Bunu söylemedim.
+kon: ჟურნალისტი: მაგრამ ლამაზია! = Ama güzel!
+kon: ელენე: ხელოვნური ყვავილიც ლამაზია. = Yapma çiçek de güzeldir.
+kon: ჟურნალისტი: მაშ, რა დავწერო? = Peki ne yazayım?
+kon: ელენე: „ქართულს სამი მონათესავე ენა აქვს.“ ეს მართალია. = “Gürcücenin üç akraba dili var.” Bu doğru.
+kon: ჟურნალისტი: სამი? ეგ ხომ ცოტაა! = Üç mü? Ama bu az!
+kon: ელენე: სამი ნათესავი, რომელიც სადილად მოგივა, ათას უცნობს სჯობს. = Sana yemeğe gelen üç akraba, bin yabancıdan yeğdir.
+kon: ჟურნალისტი: აი, სათაური! = İşte başlık!
+yanlis: {მე ეს არ ვთქვი არასოდეს.}|{მე ეს არასოდეს მითქვამს.}|“hiç” ile 3. dizi
+yanlis: {სამი ათას უცნობი სჯობს.}|{სამი ათას უცნობს სჯობს.}|neyden: {-ს}
+soz: სათაური = başlık
+soz: ხელოვნური = yapay, yapma
+soz: ჟურნალისტი = gazeteci
+soz: უცნობი = yabancı, tanımadık
+soz: სადილად = öğle yemeğine
+soz: მითქვამს = söylemişim, söyledim (olumsuzda)
+soz: ნინა = dil (Megrelce)
+soz: ნენა = dil (Lazca)
+orn: სტატიის სათაური მოკლე უნდა იყოს. = Makalenin başlığı kısa olmalı.
+orn: ეს არასოდეს მითქვამს. = Bunu hiç söylemedim.
+orn: კვირას სადილად მოდი! = Pazar günü yemeğe gel!
+[dene]
+sec|Elene neden “yapma çiçek” der?|Güzel olan her söz doğru değildir.|Gazeteci çiçek getirmiştir.;Başlık çok uzundur.;Diller çiçeğe benzer.|{ხელოვნური}
+sec|“Bunu hiç söylemedim.” hangisidir?|{ეს არასოდეს მითქვამს.}|{ეს არასოდეს ვთქვი.};{ეს არასოდეს მითხრა.};{ეს არასოდეს ვამბობ.}|3. dizi
+[test]
+esle|“Dil”i diliyle eşleştir.|{ენა}=Gürcüce;{ნინა}=Megrelce;{ნენა}=Lazca;{ნინ}=Svanca||Bir sözcüğün ailesi
+sirala|“Makalenin başlığı kısa olmalı.”|{სტატიის სათაური მოკლე უნდა იყოს.}|{არის}|{უნდა იყოს}
+dinle|{ერთი მაგალითი წესი არ არის.}|Tek örnek kural değildir.|Her kuralın bir örneği vardır.;Tek kural örnek olamaz.;Bir örnek daha verin.|{წესი}
+
+@ 5
+tablo: Üçe kadar üç dilde|Gürcüce;Megrelce;Lazca|{ერთი};{ართი};{ართი}|{ორი};{ჟირი};{ჟური}|{სამი};{სუმი};{სუმი}
+tablo: Svancada üçe kadar|Svanca;Türkçe|{ეშხუ};bir|{იორი};iki (“yori”)|{სემი};üç
+anlat: Dağ geçidindeki öykünün ertesi kışı (bu ders için yazıldı). Geçen yıl herkes saymıştı, yalnız bir kişi hariç.
+oku: მომდევნო ზამთარს იმავე ავტობუსში ჩავჯექი. = Ertesi kış aynı otobüse bindim.
+oku: მძღოლმა მიცნო და გაიღიმა: „თქვენ ის ხართ, ვინც სამამდე ითვლიდა!“ = Şoför beni tanıdı ve gülümsedi: “Siz üçe kadar sayan o kişisiniz!”
+oku: „და თქვენ?“ ვკითხე. „თქვენ რომელ ენაზე დაითვალეთ?“ = “Ya siz?” diye sordum. “Siz hangi dilde saydınız?”
+oku: „მე მგზავრებს ვითვლიდი,“ თქვა მან. „ოთხი ავიყვანე, ოთხი უნდა ჩამეყვანა.“ = “Ben yolcuları sayıyordum,” dedi. “Dört kişi aldım, dört kişi indirmem gerekiyordu.”
+oku: თოვლი არ მოდიოდა. გზა ღია იყო და სკამების ნახევარი – ცარიელი. = Kar yağmıyordu. Yol açıktı, koltukların yarısı da boş.
+oku: უღელტეხილზე მან სიჩქარე შეანელა, თუმცა მიზეზი არ ჰქონდა. = Geçitte, bir neden yokken yavaşladı.
+oku: მივხვდი: ისიც უსმენდა. = Anladım: O da dinliyordu.
+soz: მომდევნო = sonraki, ertesi
+soz: მიცნო = beni tanıdı
+soz: ავიყვანე = (yolcuyu) aldım
+soz: ჩამეყვანა = (canlıyı) indirmem, götürmem
+soz: სიჩქარე = hız
+soz: შეანელა = yavaşlattı
+soz: მიზეზი = neden
+soz: ნახევარი = yarı, yarım
+yanlis: {ოთხი მგზავრი ავიტანე.}|{ოთხი მგზავრი ავიყვანე.}|canlı: {-ყვანა}
+yanlis: {ერთი ნახევარი საათი} (yarım saat)|{ნახევარი საათი}|yarım: {ნახევარი}
+orn: ნახევარ საათში მოვალ. = Yarım saatte gelirim.
+orn: სიჩქარე შეანელე, თოვლია! = Yavaşla, kar var!
+orn: რა მიზეზით დაიგვიანე? = Hangi nedenle geciktin?
+[dene]
+sec|Şoför neden saymıştı?|Yolcularını sağ salim indirmek için|Oyunu kazanmak için;Uyumamak için;Parasını hesaplamak için|{მგზავრებს ვითვლიდი}
+sec|Son cümle neyi sezdirir?|Şoför de geçen kışki sesleri anımsıyor.|Motor bozulmuştur.;Radyo çalıyordur.;Şoför yolu yitirmiştir.|{ისიც უსმენდა}
+[test]
+sirala|“Yarım saatte gelirim.”|{ნახევარ საათში მოვალ.}|{ერთი}|{ნახევარი}
+esle|“İki”yi diliyle eşleştir.|{ორი}=Gürcüce;{ჟირი}=Megrelce;{ჟური}=Lazca;{იორი}=Svanca||İki
+dinle|{მომდევნო ზამთარს იმავე ავტობუსში ჩავჯექი.}|Ertesi kış aynı otobüse bindim.|Geçen kış başka bir otobüse bindim.;Kışın otobüsten indim.;Her kış aynı yerde otururum.|{მომდევნო}
+
+@ 6
+tablo: Dört dilin durumu|Dil;Nerede yaşar?|Gürcüce;kitapta, okulda, evde|Megrelce;Batı Gürcistanʼda, daha çok sözde|Lazca;daha çok Türkiyeʼde, Karadeniz kıyısında|Svanca;yüksek dağ köylerinde
+tablo: Yaşayan dilin işleri|İş;Gürcüce|şaka;{ხუმრობა}|ninni;{იავნანა}|pazarlık;{ვაჭრობა}|düş;{სიზმარი}
+kultur: Bu dört dilin akrabalığını bilim yazısına ilk geçirenlerden biri, Rigalı doğa bilgini Johann Anton Güldenstädtʼtir. 1771ʼin Eylül ayında Gürcistanʼa girdi, ertesi yılın Ekim ayına dek kaldı. Bitkileri, kuşları, madenleri yazarken sözcükleri de topladı ve dilleri yan yana koyan listeler yaptı. Kendisi 1781ʼde öldü; defterleri 1787–1791 arasında iki cilt olarak basıldı.
+anlat: Dil derlemenin ünlü bir tuzağı vardır: Parmağınla gösterirsin, karşındaki parmağını görür! (Konuşma bu ders için uyduruldu.)
+kon: მოგზაური: ეს რა არის? = Bu nedir?
+kon: ბავშვი: თითი. = Parmak.
+kon: მოგზაური: და ეს? = Ya bu?
+kon: ბავშვი: ისევ თითი. = Yine parmak.
+kon: მოგზაური: ხესაც „თითი“ ჰქვია? და ცასაც? = Ağaca da mı “parmak” denir? Gökyüzüne de mi?
+kon: ბებია: ბავშვო, კაცი ხეს გაჩვენებს, თითს კი არა! = Çocuğum, adam sana ağacı gösteriyor, parmağını değil!
+kon: ბავშვი: რა ვიცი, ბებო, თითი უფრო ახლოს იყო. = Ne bileyim nine, parmak daha yakındı.
+kon: მოგზაური: ჩავწეროთ: „თითი“, ოთხჯერ. = Yazalım: “parmak”, dört kez.
+yanlis: {ეს რა ჰქვია?}|{ამას რა ჰქვია?}|adı sorulan: {-ს}
+yanlis: {კაცი ხე გაჩვენებს.}|{კაცი ხეს გაჩვენებს.}|gösterilen: {-ს}
+soz: მოგზაური = gezgin
+soz: თითი = parmak
+soz: ცა = gökyüzü
+soz: გაჩვენებს = sana gösteriyor
+soz: სია = liste
+soz: შეაგროვა = topladı, derledi
+soz: იავნანა = ninni
+soz: ვაჭრობა = ticaret, pazarlık
+orn: სიტყვების სია შევადგინე. = Sözcüklerin listesini yaptım.
+orn: ცაზე ერთი ღრუბელიც არ არის. = Gökyüzünde tek bulut yok.
+orn: ბებომ ძველი ზღაპრები შეაგროვა. = Nine eski masalları derledi.
+[dene]
+sec|Gezginin yanlışı neydi?|Neyi sorduğunu açıkça belirtmedi.|Dili çok iyi biliyordu.;Defterini unuttu.;Çocuğa kızdı.|{თითი}
+sec|Güldenstädtʼin defterleri ne zaman basıldı?|ölümünden sonra|Gürcistanʼa girmeden önce;1771ʼde;hiç basılmadı|1787–1791
+[test]
+sirala|“Gökyüzünde tek bulut yok.”|{ცაზე ერთი ღრუბელიც არ არის.}|{ზღვაზე}|{ცა}
+esle|Dilin işini sözcüğüyle eşleştir.|şaka={ხუმრობა};ninni={იავნანა};pazarlık={ვაჭრობა};düş={სიზმარი}||Yaşayan dil
+sec|“Buna ne denir?” hangisidir?|{ამას რა ჰქვია?}|{ეს რა ჰქვია?};{ამან რა ჰქვია?};{ამით რა ჰქვია?}|{-ს}
+
+@ 7|Konuşma|Aile toplantısı: Evde hangi dil?
+anlat: İki dilli bir evde karar sofrada verilir. Nine Megrelce konuşuyor, anne Gürcücenin okul için gerektiğini söylüyor, baba kaygılı. Kim neyi istiyor ve hangi noktada anlaşıyorlar?
+kon: დედა: ბავშვს სკოლაში ქართული სჭირდება. = Çocuğa okulda Gürcüce gerekiyor.
+kon: ბებია: ქართულს ისედაც ისწავლის. მეგრულს ვინ ასწავლის? = Gürcüceyi zaten öğrenir. Megrelceyi ona kim öğretecek?
+kon: მამა: ორი ენა ხომ არ აერევა? = İki dili karıştırmaz mı?
+kon: ბებია: მე ორი ენა მაქვს და არაფერი ამრევია. = Bende iki dil var, hiçbir şeyi karıştırmadım.
+kon: დედა: კარგი, მაგრამ როგორ გავაკეთოთ? = Peki ama nasıl yapalım?
+kon: ბებია: ჩემთან მხოლოდ მეგრულად. ზღაპარი, პური, ჩხუბი, ყველაფერი. = Benimle yalnız Megrelce. Masal, ekmek, kavga, her şey.
+kon: მამა: ჩხუბიც? = Kavga da mı?
+kon: ბებია: ჩხუბი პირველ რიგში! ენა, რომელზეც ვერ გაბრაზდები, შენი არ არის. = Kavga en başta! Kızamadığın dil senin değildir.
+kon: ბავშვი: ბებო, კიდევ ერთი ნამცხვარი მინდა. = Nine, bir çörek daha istiyorum.
+kon: ბებია: რა თქვი? ვერ გავიგე. = Ne dedin? Anlamadım.
+kon: დედა: აი, გაკვეთილი უკვე დაიწყო. = İşte, ders başladı bile.
+soz: აერევა = (kafası) karışır
+soz: ამრევია = karıştırmışım
+soz: პირველ რიგში = en başta, her şeyden önce
+soz: ჩხუბი = kavga
+soz: გაბრაზდები = kızarsın
+soz: ასწავლის = (ona) öğretir
+soz: შევთანხმდეთ = anlaşalım
+soz: პირობა = koşul
+tablo: Uzlaşma cümleleri|Gürcüce;Türkçe|{მოდი, შევთანხმდეთ.};Gel, anlaşalım.|{კარგი, ოღონდ ერთი პირობით.};Peki, yalnız bir koşulla.|{შენ რას მთავაზობ?};Sen ne öneriyorsun?|{ერთი თვე ვცადოთ.};Bir ay deneyelim.
+tablo: Kim ne istiyor?|Kişi;Gerekçe|anne;okul|baba;çocuk karıştırmasın|nine;dil yaşasın|çocuk;çörek!
+anlat: Ninenin ölçütü ilginçtir: Bir dil ancak bütün duygularla kullanılırsa senindir. Yalnız “güzel” işlere ayrılan dil, vitrindeki tabak gibidir.
+yanlis: {ბავშვი ქართული სჭირდება.}|{ბავშვს ქართული სჭირდება.}|gereksinen: {-ს}
+yanlis: {მოდი, ვთანხმდეთ.}|{მოდი, შევთანხმდეთ.}|bitirme eki: {შე-}
+orn: პირველ რიგში ხელები დაიბანე. = Her şeyden önce ellerini yıka.
+orn: მოდი, ერთი თვე ვცადოთ. = Gel, bir ay deneyelim.
+orn: მამა ცურვას მასწავლის. = Babam bana yüzmeyi öğretiyor.
+anlat: Şimdi sen konuş: Evde bir kural koyacak dört kişilik bir toplantı canlandır (telefonsuz sofra, sessiz saat, evcil hayvan ...). Her kişiye bir gerekçe ver, sonunda {„ოღონდ ერთი პირობით“} ile anlaşın.
+[dene]
+sec|Nine “anlamadım” derken aslında ne yapıyor?|Çocuğun Megrelce söylemesini bekliyor.|Gerçekten duymuyor.;Çöreği saklıyor.;Çocuğa kızıyor.|{გაკვეთილი დაიწყო}
+sec|“Peki, yalnız bir koşulla.” hangisidir?|{კარგი, ოღონდ ერთი პირობით.}|{კარგი, ამიტომ ერთი პირობა.};{კარგი, თითქოს ერთი პირობით.};{კარგი, რადგან პირობით.}|{ოღონდ}
+dinle|{მოდი, ერთი თვე ვცადოთ.}|Gel, bir ay deneyelim.|Gel, bir ay dinlenelim.;Bir ay sonra gel.;Bir aydır deniyoruz.|{ვცადოთ}
+sirala|“Babam bana yüzmeyi öğretiyor.”|{მამა ცურვას მასწავლის.}|{ვსწავლობ}|bana: {მ-ასწავლის}
+yaz|“Koşul” sözcüğünü Gürcüce yaz.|{პირობა}||{პირ-ობა}
+[test]
+esle|Kişiyi gerekçesiyle eşleştir.|anne=okul;baba=karışıklık korkusu;nine=dilin yaşaması;çocuk=çörek||Sofra
+sec|Ninenin ölçütüne göre bir dil ne zaman senindir?|onunla kızabildiğinde|kitabını okuduğunda;sınavı geçtiğinde;yazısını bildiğinde|{ჩხუბი}
+dinle|{ორი ენა ხომ არ აერევა?}|İki dili karıştırmaz mı?|İki dil öğrenemez mi?;İki dil yetmez mi?;İki dili kim öğretecek?|{აერევა}
+sirala|“Her şeyden önce ellerini yıka.”|{პირველ რიგში ხელები დაიბანე.}|{ბოლოს}|{პირველ რიგში}
+sec|“Çocuğa Gürcüce gerekiyor.” hangisidir?|{ბავშვს ქართული სჭირდება.}|{ბავშვი ქართული სჭირდება.};{ბავშვმა ქართული სჭირდება.};{ბავშვს ქართულს სჭირდება.}|{-ს} + yalın
+yaz|“Kavga” sözcüğünü Gürcüce yaz.|{ჩხუბი}||{ჩხუ-ბი}
+sec|“Sen ne öneriyorsun?” hangisidir?|{შენ რას მთავაზობ?}|{შენ რას მასწავლი?};{შენ რა გინდოდა?};{შენ რას მიჩვენებ?}|öneri
+sec|Boşluğa ne gelir? {მოდი, ___!} (anlaşalım)|{შევთანხმდეთ}|{შევთანხმდით};{ვთანხმდები};{შეთანხმდა}|dilek biçimi
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özete bak, sonra bir sözcük seç ve onun “aile fotoğrafını” çiz: akrabaları nerede, konukları kim, rastlantı benzeri hangisi?
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Bana benziyor;{მგავს}|Bir kuralımız eksik;{ერთი წესი გვაკლია}|Dostluk;{მეგობრობა}|Bunu hiç söylemedim;{ეს არასოდეს მითქვამს}|Neredeyse;{თითქმის}|Anlaşalım;{შევთანხმდეთ}|Her şeyden önce;{პირველ რიგში}
+anlat: Çeviri tuzağı: “Kardeş” Türkçede cinsiyet sormaz, Gürcüce sorar: kız ise {და}, erkek ise {ძმა}. Bilmiyorsan ya da ikisini birden kastediyorsan {დედმამიშვილი} (ana baba bir kardeş); kız-erkek kardeşler {და-ძმა}. “Kardeşin var mı?” diye sormanın yansız yolu: {დედმამიშვილი გყავს?}
+yanlis: “Bir kız kardeşim var.” = {ერთი ქალი ძმა მყავს.}|“Bir kız kardeşim var.” = {ერთი და მყავს.}|kız kardeş: {და}
+orn: დედმამიშვილი გყავს? = Kardeşin var mı?
+orn: ლუკა და ნია და-ძმაა. = Luka ile Nia kardeştir.
+orn: ჩემი უფროსი და ექიმია. = Ablam doktordur.
+soz: დედმამიშვილი = kardeş (kız ya da erkek)
+soz: და-ძმა = kız-erkek kardeşler
+soz: უფროსი = büyük (yaşça)
+oku: „და“ = “Da”
+oku: ქართულში „და“ ორი სიტყვაა: ერთი აერთებს, მეორე ბუზღუნებს. = Gürcücede “da” iki sözcüktür: Biri birleştirir, öteki söylenir durur.
+oku: ბავშვობაში მჯეროდა, რომ ორივე ერთი და იგივეა. = Çocukken ikisinin aynı şey olduğuna inanırdım.
+oku: „ნიკა და და,“ ვწერდი რვეულში და მასწავლებელი ზედმეტ სიტყვას წითლად შლიდა. = Defterime “Nika ve ablası” diye yazardım, öğretmen de fazla sandığı sözcüğü kırmızıyla silerdi.
+oku: ჩემი და თვრამეტი წლის იყო, როცა სხვა ქალაქში სასწავლებლად წავიდა. = Ablam başka bir kente okumaya gittiğinde on sekiz yaşındaydı.
+oku: იმ წელს ჩემი წინადადებები მოკლე გახდა. „ვჭამე. დავიძინე.“ = O yıl cümlelerim kısaldı. “Yedim. Uyudum.”
+oku: მერე წერილი მოვიდა. ბოლოში ეწერა: „და – შენი და.“ = Sonra bir mektup geldi. Sonunda şöyle yazıyordu: “Ve – ablan.”
+oku: მას მერე მგონია, რომ მასწავლებელი ცდებოდა. ის „და“ ზედმეტი არ იყო. = O günden beri öğretmenin yanıldığını düşünürüm. O “da” fazla değildi.
+soz: აერთებს = birleştiriyor
+soz: ბუზღუნებს = söyleniyor, homurdanıyor
+soz: მჯეროდა = inanırdım
+soz: ზედმეტი = fazla, gereksiz
+soz: შლიდა = siliyordu, silerdi
+soz: სასწავლებლად = okumaya, öğrenim için
+anlat: {და} (ve) ile {და} (kız kardeş) akraba mı? Büyük olasılıkla yalnızca rastlantı. Öykü ise rastlantıdan bir bağ kuruyor: Bilimin ayırdığını edebiyat birleştirebilir.
+anlat: Yazma görevi: Türkçeden aynı yazılan ama ayrı anlamlı iki sözcük seç (yüz, dal, gül ...). Sekiz–on iki cümlede ikisini aynı kişide buluştur.
+[dene]
+sec|Abla gidince cümleler neden kısaldı?|{„და“} hem bağlaç hem abla olarak eksildi.|Çocuk okulu bıraktı.;Defter bitti.;Öğretmen kısa yazmasını istedi.|çift anlam
+sec|“Kardeşin var mı?” (yansız) hangisidir?|{დედმამიშვილი გყავს?}|{ძმა გაქვს?};{და ხარ?};{მშობელი გყავს?}|kız ya da erkek
+sirala|“Ablam doktordur.”|{ჩემი უფროსი და ექიმია.}|{ძმა}|{უფროსი და}
+yaz|“Neredeyse” sözcüğünü Gürcüce yaz.|{თითქმის}||{თითქ-მის}
+dinle|{ლუკა და ნია და-ძმაა.}|Luka ile Nia kardeştir.|Luka Niaʼnın dostudur.;Luka ile Nia evlidir.;Luka Niaʼyı tanımaz.|{და-ძმა}
+[test]
+esle|“Kardeş”i eşleştir.|kız={და};erkek={ძმა};yansız={დედმამიშვილი};ikisi birden={და-ძმა}||Kardeşler
+sec|Mektubun sonundaki {„და – შენი და“} neden güzeldir?|Aynı ses hem bağ hem abla olur.|Bir yazım yanlışıdır.;Şiirden alınmıştır.;Çok uzundur.|çift anlam
+sirala|“Eski masalları nine derledi.”|{ძველი ზღაპრები ბებომ შეაგროვა.}|{დაკარგა}|{შეაგროვა}
+dinle|{ოთხი ავიყვანე, ოთხი უნდა ჩამეყვანა.}|Dört kişi aldım, dört kişi indirmem gerekiyordu.|Dört kez bindim, dört kez indim.;Dört kişi bindi, hiçbiri inmedi.;Dört bilet aldım.|{ჩამეყვანა}
+sec|{მგავს} ne demektir?|bana benziyor|sana benziyor;ona benziyorum;beni tanıyor|bana: {მ-}
+yaz|“Başlık” sözcüğünü Gürcüce yaz.|{სათაური}||{სა-თაურ-ი}
+sec|Boşluğa ne gelir? {ეს სიტყვა ___ არ არის.} (fazla değil)|{ზედმეტი}|{თითქმის};{მეგობრობა};{უფროსი}|gereksiz
+sec|Ödünç sözcüğü akrabadan en iyi ne ayırır?|düzenli ses denkliği olup olmaması|sözcüğün uzunluğu;sözcüğün güzelliği;yazının rengi|{შესატყვისობა}
+
+@@
+sec|Gürcüce {ა} sesine Megrelcede çoğu kez hangi ses denk gelir?|{ო}|{ი};{უ};{ე}|{კაცი – კოჩი}
+esle|Sözcüğü anlamıyla eşleştir.|{თაფლი}=bal;{საბუთი}=belge;{სათაური}=başlık;{პირობა}=koşul||Yeni sözler
+sirala|“Bir ay deneyelim.” (gel)|{მოდი, ერთი თვე ვცადოთ.}|{წელი}|{ვცადოთ}
+dinle|{ერთი მსგავსება არაფერს ამტკიცებს.}|Tek bir benzerlik hiçbir şeyi kanıtlamaz.|Her benzerlik bir kanıttır.;Hiçbir şey benzemiyor.;Kanıtlar birbirine benziyor.|{ამტკიცებს}
+sec|“Belge” hangisidir?|{საბუთი}|{ბეჭედი};{საბაჟო};{სათაური}|gümrük

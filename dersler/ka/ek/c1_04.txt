@@ -1,0 +1,297 @@
+@ 1
+tablo: Eskiden bugüne|Eski;Bugün;Türkçe|{აწ};{ახლა};şimdi|{რამეთუ};{რადგან};çünkü|{ვითარცა};{როგორც};gibi|{იხილა};{ნახა};gördü|{ჰრქუა};{უთხრა};ona dedi|{უწყის};{იცის};biliyor
+tablo: Sıra da değişti|Eski sıra;Bugünkü|{ასული ვარდანისი};{ვარდანის ასული}|{ციხესა მას შინა};{იმ ციხეში}|{წიგნი ესე};{ეს წიგნი}
+anlat: Eski sözcükler çekmecede uyur; birini çıkarıp günlük konuşmaya katarsan hem gülünç hem öğretici olur. Dato bunu dedesinde deniyor:
+kon: დათო: აწ წავიდეთ, ბაბუ! = Şimdi gidelim dede! (eski sözcükle)
+kon: ბაბუა: „აწ“? მთელი საუკუნით დაგაგვიანდა. = “Şimdi” mi? Koca bir yüzyıl geç kalmışsın.
+kon: დათო: გაკვეთილზე ძველ სიტყვებს ვსწავლობთ. ფრიად საინტერესოა! = Derste eski sözcükleri öğreniyoruz. Pek ilginç!
+kon: ბაბუა: ფრიად? კარგი, მაშინ ესე ვაშლი ჭამე. = Pek mi? Peki, o zaman işbu elmayı ye.
+kon: დათო: „ესე“ სახელის შემდეგ დგას: „ვაშლი ესე“! = “Ese” addan sonra durur: “vaşli ese”!
+kon: ბაბუა: ჯერ ვაშლი, მერე გრამატიკა. = Önce elma, sonra dil bilgisi.
+kon: დათო: გეთანხმები, ბაბუ, რამეთუ მშია. = Sana katılıyorum dede, zira karnım aç.
+kon: ბაბუა: ეს კი ყველა საუკუნეში ერთნაირად ითქმის. = İşte bu her yüzyılda aynı söylenir.
+yanlis: {აწ გირეკავ, დედა.} (bugün, telefonda)|{ახლა გირეკავ, დედა.}|çağa uygun söz
+yanlis: {იმ ციხე შინა ცხოვრობდა.}|{იმ ციხეში ცხოვრობდა.}|bugün: {-ში}
+soz: ფრიად = pek, çok (eski)
+soz: იხილა = gördü (eski)
+soz: ჰრქუა = ona dedi (eski)
+soz: უწყის = biliyor (eski)
+soz: საუკუნე = yüzyıl
+soz: ერთნაირად = aynı biçimde
+soz: ითქმის = söylenir
+soz: დაგაგვიანდა = geciktin, geç kaldın
+orn: ეს სიტყვა ორნაირად ითქმის. = Bu sözcük iki biçimde söylenir.
+orn: ხიდი მეცხრამეტე საუკუნეში ააშენეს. = Köprüyü on dokuzuncu yüzyılda yaptılar.
+orn: ყველა ერთნაირად ვფიქრობთ. = Hepimiz aynı biçimde düşünüyoruz.
+[dene]
+sec|{იხილა} bugün nasıl söylenir?|{ნახა}|{იცის};{უთხრა};{წავიდა}|gördü
+sec|Dato elmada hangi eski kuralı anımsatır?|{ესე} addan sonra gelir.|{ესე} çoğuldur.;{ესე} soru sorar.;{ესე} hiç kullanılmaz.|{ვაშლი ესე}
+[test]
+esle|Eskiyi yenisiyle eşleştir.|{აწ}={ახლა};{რამეთუ}={რადგან};{უწყის}={იცის};{ჰრქუა}={უთხრა}||Bin beş yüz yıl
+sirala|“Köprüyü on dokuzuncu yüzyılda yaptılar.”|{ხიდი მეცხრამეტე საუკუნეში ააშენეს.}|{წელს}|{საუკუნე}
+sec|“O kitapta” bugün hangisidir?|{იმ წიგნში}|{წიგნსა მას შინა};{წიგნი იგი};{იმ წიგნს შინა}|{-ში}
+
+@ 2
+tablo: Kopyacının üç izi|İz;Sonuç|göz atlaması;bir satır düşer|kulak yanlışı;benzer ses yazılır|iyi niyet;zor sözcük kolaylaşır
+tablo: Aynı satır, dört nüsha|Nüsha;Okuma|birinci;{ფრიად ციოდა}|ikinci;{ძალიან ციოდა}|üçüncü;{ძალიან ციოდა}|dördüncü;{ძალიან ციოდა}
+anlat: Üçe karşı bir! Oylama yapsak {ძალიან} kazanır. Araştırmacı ile öğrencisi neden oylama yapmıyor?
+kon: მკვლევარი: სამ ნუსხაში წერია „ძალიან“, ერთში – „ფრიად“. = Üç nüshada “çok” yazıyor, birinde “pek”.
+kon: სტუდენტი: სამი ერთს სჯობს! = Üç, birden üstündür!
+kon: მკვლევარი: და თუ სამივე ერთი ნუსხიდან გადაწერეს? = Ya üçü de tek bir nüshadan kopyalandıysa?
+kon: სტუდენტი: მაშინ ... ეს ერთია და არა სამი. = O zaman ... bir eder, üç değil.
+kon: მკვლევარი: რომელს შეცვლიდა გადამწერი: ადვილს თუ ძნელს? = Kopyacı hangisini değiştirirdi: kolayı mı, zoru mu?
+kon: სტუდენტი: ძნელს. ადვილს ხელს არავინ ახლებს. = Zoru. Kolaya kimse el sürmez.
+kon: მკვლევარი: მაშ, რომელია უფრო ძველი? = O hâlde hangisi daha eski?
+kon: სტუდენტი: „ფრიად“. საბრალოს მხოლოდ ერთი მოწმე ჰყავს. = “Pek”. Zavallının yalnız bir tanığı var.
+kon: მკვლევარი: ერთი, მაგრამ სანდო. = Bir tane ama güvenilir.
+yanlis: {სამი ერთი სჯობს.}|{სამი ერთს სჯობს.}|neyden: {-ს}
+yanlis: {სამ ნუსხებში}|{სამ ნუსხაში}|sayıdan sonra tekil
+soz: მკვლევარი = araştırmacı
+soz: სამივე = üçü de
+soz: ადვილი = kolay
+soz: ძნელი = zor, güç
+soz: საბრალო = zavallı
+soz: სანდო = güvenilir
+soz: ხელს არ ახლებს = el sürmez, dokunmaz
+soz: გადაწერა = kopya etmek, temize çekmek
+orn: ეს კითხვა ადვილი არ არის. = Bu soru kolay değil.
+orn: სანდო წყარო მჭირდება. = Bana güvenilir bir kaynak gerek.
+orn: სურათს ხელი არ ახლო! = Resme dokunma!
+[dene]
+sec|Üç nüsha neden tek tanık sayılabilir?|Üçü de aynı nüshadan kopyalanmış olabilir.|Üçü de çok yenidir.;Üçü de güzel yazılmıştır.;Üçünde de satır eksiktir.|tartılır, sayılmaz
+sec|“Güç okuma yeğdir” ilkesi burada hangisini seçer?|{ფრიად ციოდა}|{ძალიან ციოდა};{ახლა ცივა};{აღარ ციოდა}|zor sözcük
+[test]
+sirala|“Bana güvenilir bir kaynak gerek.”|{სანდო წყარო მჭირდება.}|{მყავს}|{სანდო}
+esle|İzi sonucuyla eşleştir.|göz atlaması=eksik satır;kulak yanlışı=benzer ses;iyi niyet=kolaylaşan sözcük;kenar notu=kopyacının sesi||Kopyacı
+dinle|{ადვილს ხელს არავინ ახლებს.}|Kolaya kimse el sürmez.|Kolayı herkes değiştirir.;Zora kimse bakmaz.;Kimse kolay yazmaz.|{ადვილი}
+
+@ 3
+tablo: “Yazmak” ailesi|Sözcük;Türkçe|{ხელნაწერი};el yazması|{მინაწერი};kenar notu|{გადამწერი};kopyacı|{წარწერა};yazıt|{დამწერლობა};yazı dizgesi
+tablo: Kitabın bedeni|Gürcüce;Türkçe|{ყდა};kapak, cilt|{ფურცელი};yaprak|{გვერდი};sayfa, “yan”|{სტრიქონი};satır|{აშია};kenar boşluğu
+anlat: {გვერდი} insanda “yan, böğür”dür: Kitabın da böğrü var. {ყდა} ise kitabın paltosudur.
+anlat: Kopyacılar kenar boşluğuna iç dökerdi. Aşağıdaki notlar bu ders için uyduruldu; ama soğuk, uyku ve kedi derdi gerçek yazmalarda da vardır:
+oku: „ხელი გამეყინა, მაგრამ ბოლო სტრიქონი თბილია.“ = “Elim dondu ama son satır sıcak.”
+oku: „კატამ მელანი დააქცია. ეს ლაქა მისი ხელმოწერაა.“ = “Kedi mürekkebi döktü. Bu leke onun imzasıdır.”
+oku: „თუ შეცდომას იპოვი, გაასწორე და ნუ გამიბრაზდები.“ = “Yanlış bulursan düzelt, bana kızma.”
+oku: „დღეს ათი გვერდი დავწერე და ერთი თევზი ვჭამე.“ = “Bugün on sayfa yazdım, bir balık yedim.”
+oku: „წიგნი დავამთავრე. ახლა გარეთ გავალ და ვნახავ, რომელი წელია.“ = “Kitabı bitirdim. Şimdi dışarı çıkıp hangi yılda olduğumuza bakacağım.”
+oku: „მკითხველო, შენ ვინ ხარ? აქ შენთვის ადგილი დავტოვე.“ = “Ey okur, sen kimsin? Burada sana yer bıraktım.”
+yanlis: {ნუ გამიბრაზდი!}|{ნუ გამიბრაზდები!}|{ნუ} + şimdi/gelecek
+yanlis: {კატამ მელანი დაიქცა.}|{კატამ მელანი დააქცია.}|döktü: {და-ა-}; döküldü: {და-ი-}
+soz: ხელნაწერი = el yazması
+soz: წარწერა = yazıt
+soz: ყდა = kitap kapağı, cilt
+soz: სტრიქონი = satır; dize
+soz: ლაქა = leke
+soz: ხელმოწერა = imza
+soz: გამეყინა = dondu (benim ...m)
+soz: დააქცია = döktü
+soz: გაასწორე = düzelt
+orn: აქ თქვენი ხელმოწერაა საჭირო. = Burada sizin imzanız gerekiyor.
+orn: პერანგზე ლაქა მაქვს. = Gömleğimde leke var.
+orn: წიგნს ლამაზი ყდა აქვს. = Kitabın güzel bir kapağı var.
+[dene]
+sec|“Hangi yılda olduğumuza bakacağım” notu neyi anlatır?|Yazmaya dalıp zamanı yitirdiğini|Takvim sattığını;Yazmayı bilmediğini;Dışarıda kaldığını|{რომელი წელია}
+sec|“İmza” hangisidir?|{ხელმოწერა}|{ხელნაწერი};{წარწერა};{მინაწერი}|{ხელი} + {მოწერა}
+[test]
+esle|Sözcüğü anlamıyla eşleştir.|{ხელნაწერი}=el yazması;{წარწერა}=yazıt;{ხელმოწერა}=imza;{მინაწერი}=kenar notu||“Yazmak” ailesi
+sirala|“Kedi mürekkebi döktü.”|{კატამ მელანი დააქცია.}|{დაიქცა}|{დააქცია}
+sec|{ყდა} kitabın nesidir?|kapağı|satırı;kenarı;yaprağı|palto
+
+@ 4
+tablo: Üç açıklama, üç kanıt|Açıklama;Gereken kanıt|ilk yaprak yitti;başı tam olan bir nüsha|bu bir mektup;okura sesleniş ve daha önceki mektup|yazar acele etti;metnin baştan sona tonu
+tablo: Ne kadar eminsin?|Kalıp;Güç|{დამტკიცებულია};kanıtlanmış|{სავარაუდოდ};büyük olasılıkla|{შესაძლოა};olabilir|{ნაკლებად სავარაუდოა};pek olası değil
+anlat: Aynı öğretmen bu kez öğrencilere yazdırıyor: Kendi öykün “ve” ile başlarsa ne olur?
+kon: მასწავლებელი: დაწერეთ მოთხრობა, რომელიც „და“-თი იწყება. = “Ve” ile başlayan bir öykü yazın.
+kon: თორნიკე: „და მაინც მოვიდა.“ = “Ve yine de geldi.”
+kon: ანა: ვინ? = Kim?
+kon: თორნიკე: არ ვიცი. ამიტომ არის კარგი. = Bilmiyorum. O yüzden iyi.
+kon: მასწავლებელი: რა მოხდა „და“-მდე? = “Ve”den önce ne oldu?
+kon: თორნიკე: ყველაფერი, რაც მკითხველმა უნდა წარმოიდგინოს. = Okurun düşlemesi gereken her şey.
+kon: ანა: ჩემი: „და მერე აღარავინ დარეკა.“ = Benimki: “Ve sonra artık kimse aramadı.”
+kon: მასწავლებელი: ერთი პატარა კავშირი და უკვე ორი დაკარგული ფურცელი. = Küçücük bir bağlaç, şimdiden iki yitik yaprak.
+yanlis: {მკითხველი უნდა წარმოიდგინოს.}|{მკითხველმა უნდა წარმოიდგინოს.}|{უნდა} + yapan: {-მა}
+yanlis: {აღარავინ არ დარეკავდა გუშინ.}|{გუშინ აღარავინ დარეკა.}|bitmiş iş, tek olumsuz yeter
+soz: კავშირი = bağlaç; bağ
+soz: მაინც = yine de; hiç değilse
+soz: წარმოიდგინოს = düşlesin, gözünde canlandırsın
+soz: დაკარგული = yitik, kayıp
+soz: აღარავინ = artık hiç kimse
+soz: ნაკლებად = daha az, pek değil
+soz: დამტკიცებულია = kanıtlanmıştır
+orn: წვიმდა და მაინც წავედით. = Yağmur yağıyordu, yine de gittik.
+orn: წარმოიდგინე, რომ ათასი წელი გავიდა. = Bin yıl geçtiğini düşle.
+orn: ნაკლებად სავარაუდოა, რომ დღეს მოვიდეს. = Bugün gelmesi pek olası değil.
+[dene]
+sec|“Ve” ile başlamak okurda ne uyandırır?|Öncesini kaçırdığı duygusunu|Öykünün bittiği duygusunu;Yazım yanlışı kuşkusunu;Uyku isteğini|yitik yaprak
+sec|“Pek olası değil” hangisidir?|{ნაკლებად სავარაუდოა}|{დამტკიცებულია};{სავარაუდოდ};{უეჭველია}|az güç
+[test]
+sirala|“Yağmur yağıyordu, yine de gittik.”|{წვიმდა და მაინც წავედით.}|{ამიტომ}|{მაინც}
+esle|Kalıbı gücüyle eşleştir.|{დამტკიცებულია}=kanıtlanmış;{სავარაუდოდ}=büyük olasılıkla;{შესაძლოა}=olabilir;{ნაკლებად სავარაუდოა}=pek olası değil||Emin misin?
+sec|“Okurun düşlemesi gerek.” hangisidir?|{მკითხველმა უნდა წარმოიდგინოს.}|{მკითხველი უნდა წარმოიდგინოს.};{მკითხველს უნდა წარმოიდგინოს.};{მკითხველმა უნდა წარმოადგინოს.}|{-მა}
+
+@ 5
+tablo: İki nüshanın karşılaştırması|Güzel nüsha;Küçük nüsha|{სწორი ხაზები};{დაღლილი ხელი}|{არცერთი ლაქა};{მინაწერი}|bir satır eksik;tam metin
+tablo: Bir satırın açtığı kapı|Satır varsa;Satır yoksa|anne bekler;anne uğurlar|çocuk yanıt verir;çocuk susar|{სანთელი} yanar;{სანთელი} hiç yoktur
+anlat: Güzel nüshanın kopyacısı o gece neden atladı? Bir düş kuralım. (Bu bölüm de ders için yazıldı.)
+oku: იმ ღამეს გადამწერი მარტო იყო. = O gece kopyacı yalnızdı.
+oku: ქარი ფანჯარას ურტყამდა და სანთელი კანკალებდა. = Rüzgâr pencereye vuruyor, mum titriyordu.
+oku: მან დაწერა „ნუ დაიგვიანებ“ და საკუთარი შვილი გაახსენდა. = “Geç kalma” yazdı ve aklına kendi çocuğu geldi.
+oku: შვილი გაზაფხულზე წავიდა და ჯერ არ დაბრუნებულიყო. = Çocuğu ilkbaharda gitmiş, henüz dönmemişti.
+oku: თვალები დახუჭა. როცა გაახილა, სანთელი ჩამქრალი იყო. = Gözlerini kapadı. Açtığında mum sönmüştü.
+oku: ხელახლა აანთო და იქიდან გააგრძელა, სადაც ეგონა, რომ გაჩერდა. = Yeniden yaktı ve durduğunu sandığı yerden sürdürdü.
+oku: ერთი სტრიქონი აკლდა. ის ამას ვერასოდეს გაიგებდა. = Bir satır eksikti. Bunu hiçbir zaman öğrenemeyecekti.
+oku: მაგრამ გამთენიისას კარი გაიღო. = Ama şafak sökerken kapı açıldı.
+soz: ურტყამდა = vuruyordu
+soz: კანკალებდა = titriyordu
+soz: გაახსენდა = aklına geldi
+soz: გაახილა = (gözünü) açtı
+soz: ჩამქრალი = sönmüş, sönük
+soz: ხელახლა = yeniden, baştan
+soz: აანთო = yaktı (ışık, mum)
+soz: აკლდა = eksikti
+soz: გამთენიისას = şafakta, tan ağarırken
+yanlis: {სანთელი ხელახლა ჩააქრო და დაინახა.} (yaktı)|{სანთელი ხელახლა აანთო და დაინახა.}|yakmak: {ანთება}
+yanlis: {თვალები გააღო.}|{თვალები გაახილა.}|göz: {გაახილა}, kapı: {გააღო}
+orn: შუქი აანთე, ბნელა! = Işığı yak, karanlık!
+orn: შენი სახელი ახლა გამახსენდა. = Adın şimdi aklıma geldi.
+orn: გამთენიისას თევზზე წავედით. = Şafakta balığa gittik.
+[dene]
+sec|Kopyacı satırı neden atladı?|Çocuğunu düşünürken dalıp yerini şaşırdı.|Satırı beğenmedi.;Mürekkebi bitti.;Metin çok uzundu.|{გაახსენდა}
+sec|“Gözlerini açtı” hangisidir?|{თვალები გაახილა}|{თვალები გააღო};{თვალები გახსნა};{თვალები დახუჭა}|göz
+[test]
+esle|Fiili nesnesiyle eşleştir.|{გაახილა}=göz;{გააღო}=kapı;{აანთო}=mum;{გადაშალა}=kitap||Açmak ve yakmak
+sirala|“Adın şimdi aklıma geldi.”|{შენი სახელი ახლა გამახსენდა.}|{დამავიწყდა}|{გამახსენდა}
+sec|Son cümledeki açılan kapı neyi sezdirir?|Beklenen çocuk dönmüş olabilir.|Rüzgâr çıkmıştır.;Kopyacı kaçmıştır.;Kitap çalınmıştır.|{შვილი}
+
+@ 6
+tablo: Bir metnin yolculuğu|Zaman;Olay|5. yüzyıl;tanık yazar|10. yüzyıl;elimizdeki en eski nüsha|matbaa çağı;yayım|bugün;sen okuyorsun
+tablo: Tanığa üç soru|Soru;Gürcüce|Ne gördün?;{რა ნახე?}|Ne duydun?;{რა გაიგონე?}|Neyi istiyordun?;{რა გინდოდა?}
+kultur: Parşömen pahalıydı; bu yüzden kimi yazıcı eski metni kazıyıp üstüne yenisini yazardı. Böyle iki katlı kitaba {პალიმფსესტი} denir. Sina Dağıʼndaki Azize Katerina Manastırıʼnda 1975ʼteki yangından sonra ortaya çıkan yazmaların ikisinde, Gürcüce metnin altında bambaşka bir yazı uyuyordu. Tarihçi Zaza Aleksidze onu tanıdı: Kafkas Albanlarının yazısı. Bu halkın dilinden bilinen ilk el yazması kalıntıları bunlardır; 2009ʼda yayımlandı. (Bu ad, Balkanlardaki Arnavutluk ile karıştırılmamalı.)
+anlat: Alt yazı çıplak gözle zor görülür; ışık değişince konuşur. Bir onarım atölyesinde (konuşma bu ders için yazıldı):
+kon: რესტავრატორი: ჩვეულებრივ სინათლეზე რას ხედავ? = Olağan ışıkta ne görüyorsun?
+kon: სტუდენტი: ქართულ ტექსტს. = Gürcüce bir metin.
+kon: რესტავრატორი: ახლა სხვა ნათურა ჩავრთოთ. = Şimdi başka bir lamba yakalım.
+kon: სტუდენტი: ქვემოთ კიდევ რაღაც ჩანს! სხვა ასოებია. = Altta bir şey daha görünüyor! Başka harfler.
+kon: რესტავრატორი: ვიღაცამ ძველი ტექსტი გაფხიკა, რადგან ტყავი ძვირი ღირდა. = Biri eski metni kazımış, çünkü deri pahalıydı.
+kon: სტუდენტი: მაშ, გაანადგურა? = Yani yok mu etti?
+kon: რესტავრატორი: ან გადაარჩინა. ცარიელ ფურცელს ვინ შეინახავდა ათასი წელი? = Ya da kurtardı. Boş yaprağı kim bin yıl saklardı?
+yanlis: {სინათლეში რას ხედავ?} (ışık altında)|{სინათლეზე რას ხედავ?}|ışıkta: {-ზე}
+yanlis: {ტყავი ძვირად იყო.}|{ტყავი ძვირი იყო.}|pahalıydı: {ძვირი იყო / ძვირი ღირდა}
+soz: პალიმფსესტი = palimpsest: üstüne yeniden yazılmış yazma
+soz: რესტავრატორი = onarımcı, restoratör
+soz: ნათურა = ampul, lamba|foto/1f4a1
+soz: გაფხიკა = kazıdı
+soz: ტყავი = deri
+soz: გაანადგურა = yok etti
+soz: გადაარჩინა = kurtardı
+soz: ჩვეულებრივი = olağan, sıradan
+soz: ღირდა = değerdi, (fiyatı) idi
+orn: ეს წიგნი რა ღირს? = Bu kitap kaça?
+orn: მეხანძრემ კატა გადაარჩინა. = İtfaiyeci kediyi kurtardı.
+orn: ჩვეულებრივი დღე იყო. = Sıradan bir gündü.
+[dene]
+sec|Palimpsest nedir?|Kazınıp üstüne yeniden yazılmış yazma|Çok büyük bir kitap;Basılmış ilk kitap;Taşa yazılmış yazıt|iki katlı
+sec|Onarımcıya göre kazıyan kişi neyi de sağlamış olabilir?|Yaprağın bin yıl saklanmasını|Metnin çevrilmesini;Derinin ucuzlamasını;Yazının unutulmamasını istemesini|{გადაარჩინა}
+[test]
+sirala|“İtfaiyeci kediyi kurtardı.”|{მეხანძრემ კატა გადაარჩინა.}|{გაანადგურა}|{გადაარჩინა}
+esle|Karşıtıyla eşleştir.|{გაანადგურა}={გადაარჩინა};{ადვილი}={ძნელი};{ძვირი}={იაფი};{ჩვეულებრივი}={უცნაური}||Karşıtlar
+sec|Sina yazmalarında Gürcüce metnin altında kimin yazısı bulundu?|Kafkas Albanlarının|Romalıların;Svanların;Mısırlıların|Zaza Aleksidze
+
+@ 7|Dinleme|Müzede sesli rehber: 3 numaralı vitrin
+anlat: Bir anne ile çocuğu müzede kulaklık takıyor. Sesli rehberde konuşan kişi değil, kitabın kendisi! Metne bakmadan dinle ve geçen beş sayıyı yaz.
+kon: წიგნი: გამარჯობა, სტუმარო. მე ვიტრინაში ვარ, მინაზე ნუ დააკაკუნებ. = Merhaba konuk. Ben vitrindeyim, cama vurma.
+kon: ბავშვი: დედა, წიგნი ლაპარაკობს! = Anne, kitap konuşuyor!
+kon: დედა: ეს აუდიოგიდია, შვილო. = O sesli rehber, çocuğum.
+kon: წიგნი: ათასი წლის ვარ. ჩემს ფურცლებს ორმოცდაათი ცხვარი დასჭირდა. = Bin yaşındayım. Yapraklarım için elli koyun gerekti.
+kon: ბავშვი: ორმოცდაათი! = Elli!
+kon: წიგნი: სამჯერ დამმალეს, ორჯერ დამწვეს და ერთხელ დამივიწყეს. = Üç kez beni sakladılar, iki kez yaktılar, bir kez de unuttular.
+kon: ბავშვი: რომელი იყო ყველაზე ცუდი? = Hangisi en kötüsüydü?
+kon: წიგნი: თუ გაინტერესებთ, რომელი იყო ყველაზე ცუდი, დააჭირეთ ღილაკს „ორი“. = Hangisinin en kötü olduğunu merak ediyorsanız “iki” düğmesine basın.
+kon: ბავშვი: დავაჭირე! = Bastım!
+kon: წიგნი: დავიწყება. ცეცხლში სითბო მაინც იყო. = Unutulmak. Ateşte hiç değilse sıcaklık vardı.
+kon: დედა: ... წავიდეთ, შვილო. = ... Gidelim çocuğum.
+kon: ბავშვი: მოიცა. ჯერ უნდა წავიკითხო. = Dur. Önce onu okumam gerek.
+soz: ვიტრინა = vitrin
+soz: აუდიოგიდი = sesli rehber
+soz: დამმალეს = beni sakladılar
+soz: დამწვეს = beni yaktılar
+soz: დამივიწყეს = beni unuttular
+soz: დააჭირეთ = basın (düğmeye)
+soz: ღილაკი = düğme
+soz: დავიწყება = unutma, unutulma
+soz: სითბო = sıcaklık
+soz: მოიცა = dur, bekle
+tablo: Sayıları yakaladın mı?|Sayı;Neyin sayısı?|{ათასი};kitabın yaşı|{ორმოცდაათი};koyun|{სამჯერ};saklandı|{ორჯერ};yakıldı|{ერთხელ};unutuldu
+tablo: “Sakladılar” kimi?|Biçim;Türkçe|{დამალეს};onu sakladılar|{დამმალეს};beni sakladılar|{დაგმალეს};seni sakladılar|{დაგვმალეს};bizi sakladılar
+anlat: Rehberin son sözünde {მაინც} “hiç değilse” demektir: Ateş kötüydü ama içinde sıcaklık vardı. Tek sözcük, unutulmanın soğuğunu gösterir.
+yanlis: {ღილაკი დააჭირეთ!}|{ღილაკს დააჭირეთ!}|basılan: {-ს}
+yanlis: {სამი ჯერ დამირეკა.}|{სამჯერ დამირეკა.}|kez: {-ჯერ} bitişik
+orn: მესამე სართულის ღილაკს დააჭირე. = Üçüncü kat düğmesine bas.
+orn: მოიცა, მეც მოვდივარ! = Dur, ben de geliyorum!
+orn: დღეს ხუთჯერ დამირეკეს. = Bugün beni beş kez aradılar.
+anlat: Şimdi sen: Evindeki eski bir eşya için otuz saniyelik sesli rehber metni yaz ve kaydet. Eşya “ben” diye konuşsun: kaç yaşında, neler gördü, en çok neden korkar?
+[dene]
+sec|Kitaba göre en kötüsü neydi?|unutulmak|yanmak;saklanmak;vitrine konmak|{დავიწყება}
+sec|Çocuk neden gitmek istemiyor?|Kitabı unutulmasın diye okumak istiyor.|Düğmeyi arıyor.;Annesine küsmüş.;Yorulup oturmuş.|{უნდა წავიკითხო}
+dinle|{ღილაკს ნუ დააჭერ!}|Düğmeye basma!|Düğmeyi dik!;Düğme nerede?;Düğmeye bas!|{ნუ}
+sirala|“Bugün beni beş kez aradılar.”|{დღეს ხუთჯერ დამირეკეს.}|{ხუთი}|{-ჯერ}
+yaz|“Düğme” sözcüğünü Gürcüce yaz.|{ღილაკი}||{ღილა-კი}
+[test]
+esle|Sayıyı olayıyla eşleştir.|{სამჯერ}=saklandı;{ორჯერ}=yakıldı;{ერთხელ}=unutuldu;{ორმოცდაათი}=koyun||Vitrin 3
+sec|“Bizi sakladılar” hangisidir?|{დაგვმალეს}|{დამმალეს};{დაგმალეს};{დამალეს}|{გვ-}
+dinle|{ათასი წლის ვარ.}|Bin yaşındayım.|Yüz yaşındayım.;Bin yıl bekledim.;Bin kez okundum.|{ათასი}
+sirala|“Dur, ben de geliyorum!”|{მოიცა, მეც მოვდივარ!}|{მივდიხარ}|{მოიცა}
+sec|{„სითბო მაინც იყო“} içinde {მაინც} ne demektir?|hiç değilse|her zaman;hiçbir zaman;belki|küçük avuntu
+yaz|“Sıcaklık” sözcüğünü Gürcüce yaz.|{სითბო}||{სი-თბ-ო}
+sec|Hangisi kitabın sesidir?|{„სამჯერ დამმალეს.“}|{„ეს აუდიოგიდია.“};{„დავაჭირე!“};{„წავიდეთ, შვილო.“}|{და-მ-მალეს}
+sec|Boşluğa ne gelir? {მინაზე ___ დააკაკუნებ!}|{ნუ}|{არ};{ვერ};{ნურავინ}|rica, yasak
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özete bak: Hangi satır eski çağdan, hangisi bugünden? İkisini tek cümlede buluşturmayı dene.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Şimdi (eski);{აწ}|Üç, birden üstündür;{სამი ერთს სჯობს}|Güvenilir kaynak;{სანდო წყარო}|Yine de gittik;{მაინც წავედით}|Aklıma geldi;{გამახსენდა}|Işığı yak;{შუქი აანთე}|Düğmeye bas;{ღილაკს დააჭირე}
+anlat: Çeviri tuzağı: “Yazı” Gürcücede dağılır. Okulda öğrenilen iş {წერა}, elinin izi {ხელწერა}, duvardaki ya da taştaki {წარწერა}, gazetedeki {სტატია}, alfabe dizgesi {დამწერლობა}. “Yazın çok güzel” derken {სტატია} dersen makaleyi, {ხელწერა} dersen harfleri översin.
+yanlis: “El yazın çok güzel.” = {ლამაზი წარწერა გაქვს.}|“El yazın çok güzel.” = {ლამაზი ხელწერა გაქვს.}|el yazısı: {ხელწერა}
+orn: ექიმის ხელწერა ვერ წავიკითხე. = Doktorun el yazısını okuyamadım.
+orn: კარზე წარწერაა: „ღიაა“. = Kapıda bir yazı var: “Açık”.
+orn: ქართული დამწერლობა ძალიან ძველია. = Gürcü yazısı çok eskidir.
+soz: ხელწერა = el yazısı (kişinin)
+soz: დამწერლობა = yazı dizgesi, alfabe
+oku: მინაწერი = Kenar notu
+oku: ბიბლიოთეკის წიგნში, ოცდამეშვიდე გვერდზე, ვიღაცას ფანქრით მიუწერია: „აქ ვიტირე.“ = Kütüphane kitabında, yirmi yedinci sayfaya biri kurşun kalemle not düşmüş: “Burada ağladım.”
+oku: ქვემოთ სხვა ხელით: „მეც.“ = Altında, başka bir elle: “Ben de.”
+oku: უფრო ქვემოთ, ლურჯი მელნით: „მე არა. რა არის აქ სატირალი?“ = Daha altta, mavi mürekkeple: “Ben ağlamadım. Burada ağlanacak ne var?”
+oku: და პასუხი: „ბოლომდე წაიკითხე და დაბრუნდი.“ = Ve yanıt: “Sonuna dek oku ve geri dön.”
+oku: მე ბოლომდე წავიკითხე და დავბრუნდი. = Ben sonuna dek okudum ve geri döndüm.
+oku: ლურჯი მელნის ქვეშ კიდევ ერთი სიტყვა იყო, პატარა ასოებით: „ბოდიში.“ = Mavi mürekkebin altında bir sözcük daha vardı, küçük harflerle: “Özür dilerim.”
+oku: ფანქარი ამოვიღე. მერე გადავიფიქრე და გვერდი ფრთხილად გადავფურცლე. = Kalemimi çıkardım. Sonra vazgeçtim ve sayfayı özenle çevirdim.
+soz: ფანქარი = kurşun kalem|foto/270f
+soz: სატირალი = ağlanacak şey
+soz: ბოლომდე = sonuna dek
+soz: გადავიფიქრე = vazgeçtim, fikrimi değiştirdim
+soz: ფრთხილად = özenle, dikkatle
+soz: გადავფურცლე = sayfayı çevirdim
+anlat: Mavi mürekkep iki kez konuşur: Önce alay eder, sonra özür diler. Arada koca bir kitap vardır. (Kütüphane kitabına yazmak elbette doğru değil; anlatıcı da kalemini cebine geri koyar.)
+anlat: Yazma görevi: Bir kitabın kenarında, birbirini hiç görmemiş dört okurun notlarını yaz. Son not, ilk notun anlamını değiştirsin.
+[dene]
+sec|Mavi mürekkepli okur neden özür diledi?|Sonunu okuyunca ağlayanları anladı.|Kitabı geç getirdi.;Kalemi bozuldu.;Yanlış sayfaya yazdı.|{ბოლომდე წაიკითხე}
+sec|“El yazın çok güzel.” hangisidir?|{ლამაზი ხელწერა გაქვს.}|{ლამაზი წარწერა გაქვს.};{ლამაზი სტატია გაქვს.};{ლამაზი დამწერლობა გაქვს.}|elinin izi
+sirala|“Doktorun el yazısını okuyamadım.”|{ექიმის ხელწერა ვერ წავიკითხე.}|{ნუ}|{ვერ}
+yaz|“Kurşun kalem” sözcüğünü Gürcüce yaz.|{ფანქარი}||{ფან-ქარ-ი}
+dinle|{მერე გადავიფიქრე.}|Sonra vazgeçtim.|Sonra düşündüm ve yazdım.;Sonra unuttum.;Sonra geri döndüm.|{გადავიფიქრე}
+[test]
+esle|“Yazı”yı eşleştir.|elinin izi={ხელწერა};taştaki={წარწერა};gazetedeki={სტატია};alfabe={დამწერლობა}||Beş yazı
+sec|Anlatıcı neden bir şey yazmadı?|Söylenecek her şey kenarda zaten vardı.|Kalemi yoktu.;Kitabı beğenmedi.;Sayfa yırtılmıştı.|{გადავიფიქრე}
+dinle|{ბოლომდე წაიკითხე და დაბრუნდი.}|Sonuna dek oku ve geri dön.|Oku ve bana anlat.;Sonunu okuma, geri ver.;Baştan oku ve bitir.|{ბოლომდე}
+sirala|“Gürcü yazısı çok eskidir.”|{ქართული დამწერლობა ძალიან ძველია.}|{ხელწერა}|{დამწერლობა}
+sec|“Kapıda bir yazı var.” hangisidir?|{კარზე წარწერაა.}|{კარზე ხელწერაა.};{კარზე დამწერლობაა.};{კარში სტატიაა.}|{წარწერა}
+yaz|“Güvenilir” sözcüğünü Gürcüce yaz.|{სანდო}||{სან-დო}
+sec|{აღარავინ} ne demektir?|artık hiç kimse|her kim;birisi;hepsi|{აღარ} + {ვინ}
+sec|Boşluğa ne gelir? {მინაა, ___ იყავი!} (dikkatli)|{ფრთხილად}|{ერთნაირად};{ხელახლა};{ნაკლებად}|cam
+
+@@
+sec|Metin eleştirisinde nüshalar için hangi söz doğrudur?|Sayılmaz, tartılır.|Yakılmaz, satılır.;Okunmaz, saklanır.;Tartılmaz, sayılır.|üç bir eder
+esle|Eski sözü bugünküyle eşleştir.|{იხილა}={ნახა};{ვითარცა}={როგორც};{ფრიად}={ძალიან};{აწ}={ახლა}||Çekmece
+sirala|“Bugün gelmesi pek olası değil.”|{ნაკლებად სავარაუდოა, რომ დღეს მოვიდეს.}|{დამტკიცებულია}|{ნაკლებად}
+dinle|{აქ თქვენი ხელმოწერაა საჭირო.}|Burada sizin imzanız gerekiyor.|Burada elinizi yıkayın.;Burada sizin el yazınız var.;İmzanız çok güzel.|{ხელმოწერა}
+sec|“Işığı yak!” hangisidir?|{შუქი აანთე!}|{შუქი გაახილე!};{შუქი ჩააქრე!};{შუქი გააღე!}|{ანთება}

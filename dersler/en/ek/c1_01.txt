@@ -1,0 +1,294 @@
+@ 1
+tablo: Plain or dressed up?|Plain;Fronted|{Although it seems strange, ...};{Strange as it may seem, ...}|{Although she tried hard, ...};{Hard though she tried, ...}|{Although I admire him, ...};{Much as I admire him, ...}
+tablo: What each front seat says|First words;Effect|{That I cannot explain.};konu öne geçer|{Strange as it may seem, ...};karşıtlık zarifleşir|{It is precisely this ...};parmakla gösterir|{What surprises me is ...};duygu önce gelir
+anlat: {Much as I admire him} tuzaklıdır: “Ona ne kadar hayransam” gibi durur, ama anlamı “Ona hayran olsam da”dır; ardından hep bir “ama” gelir.
+anlat: Bir yazım yarışması. Tilda yalnızca harfleri değil, harflerin suçunu da biliyor:
+kon: Judge: Your word is "knight". = Sözcüğün “knight”.
+kon: Tilda: With a sword or with a moon? = Kılıçlı mı, aylı mı?
+kon: Judge: With a sword. = Kılıçlı.
+kon: Tilda: K, n, i, g, h, t. Three of those I have never heard in my life. = K, n, i, g, h, t. Bunların üçünü yaşamımda hiç duymadım.
+kon: Judge: Correct. Strange as it may seem, people once said them all. = Doğru. Tuhaf görünse de insanlar bir zamanlar hepsini söylerdi.
+kon: Tilda: All of them? At the same time? = Hepsini mi? Aynı anda mı?
+kon: Judge: One after the other. It took longer to be a knight in those days. = Art arda. O günlerde şövalye olmak daha uzun sürerdi.
+kon: Tilda: What surprises me is that nobody has tidied up. = Beni şaşırtan, kimsenin ortalığı toplamamış olması.
+kon: Judge: That, young lady, is English. = Küçük hanım, İngilizce budur işte.
+yanlis: {Although strange as it may seem, ...}|{Strange as it may seem, ...}|tek bağlaç yeter
+yanlis: {The reason is because I forgot.} (özenli yazıda)|{The reason is that I forgot.}|{is that}
+soz: knight = şövalye
+soz: sword = kılıç
+soz: judge = yargıç; yarışma hakemi
+soz: tidy up = toplamak, derleyip düzenlemek
+soz: one after the other = art arda
+soz: much as = her ne kadar ... olsa da
+soz: admire = hayran olmak
+orn: Much as I love coffee, I can't drink it at night. = Kahveyi çok sevsem de gece içemem.
+orn: Tired as he was, he washed the dishes. = Yorgun olsa da bulaşıkları yıkadı.
+orn: This one I like; that one I don't. = Bunu beğeniyorum, onu ise beğenmiyorum.
+[dene]
+sec|Tilda neden “aylı mı?” diye soruyor?|{knight} ile {night} aynı okunur.|Sözcüğü bilmiyor.;Yarışma gece yapılıyor.;Hakem gökyüzüne bakıyor.|eşsesli
+sec|{Much as I admire him, ...} nasıl sürer?|{... I can't agree with him.}|{... I agree with him, too.};{... because he is kind.};{... so I follow him.}|karşıtlık
+[test]
+sirala|“Yorgun olsa da bulaşıkları yıkadı.”|{Tired as he was, he washed the dishes.}|{although}|{Tired as}
+sec|{Hard ___ she tried, she couldn't open it.}|{though}|{although};{despite};{because}|öne alma
+esle|Öne geçeni etkisiyle eşleştir.|{That I cannot explain}=konu önde;{Strange as it may seem}=zarif karşıtlık;{It is precisely this}=parmakla gösterme;{What surprises me is}=duygu önde||Ön koltuk
+
+@ 2
+tablo: One step up|Word;Then;Now|{time};“tiim”;“taym”|{sheep};uzun “e”;“şiip”|{moon};uzun “o”;“muun”|{house};“huus”;“haus”
+tablo: Shifted and unshifted|Long;Short|{five};{fifth}|{wise};{wisdom}|{keep};{kept}|{south};{southern}|{nature};{natural}
+anlat: İkinci tablo iki kardeşin fotoğrafıdır: Uzun ünlü merdiveni çıktı, kısa ünlü evde kaldı. Bir ailede iki çağ!
+anlat: Kaymayı bir apartman gibi düşün. (Masal bu ders için yazıldı.)
+oku: Once there was a tall, narrow house, and on every floor lived a long vowel. = Bir zamanlar uzun, dar bir ev vardı ve her katında bir uzun ünlü otururdu.
+oku: One morning the vowel on the ground floor decided to move up. = Bir sabah zemin kattaki ünlü bir üst kata taşınmaya karar verdi.
+oku: "Excuse me," said the one above, and moved up, too. = “Affedersiniz,” dedi üsttekisi ve o da yukarı taşındı.
+oku: So it went, floor by floor, very politely, for about three hundred years. = Böylece kat kat, pek kibarca, yaklaşık üç yüz yıl sürdü.
+oku: The two at the top had nowhere to go. They climbed out onto the roof, and there they split in two. = En üstteki ikisinin gidecek yeri yoktu. Çatıya çıktılar ve orada ikiye bölündüler.
+oku: Only the short vowels, who had no luggage, stayed exactly where they were. = Yalnız bavulu olmayan kısa ünlüler tam yerlerinde kaldı.
+oku: The postman noticed nothing. He went on delivering letters to the old addresses. = Postacı hiçbir şeyin farkına varmadı. Mektupları eski adreslere dağıtmayı sürdürdü.
+oku: That is why there is still an "i" on the door of "time", though nobody of that name has lived there for centuries. = İşte bu yüzden “time” kapısında hâlâ bir “i” yazar; oysa yüzyıllardır orada o adda kimse oturmuyor.
+yanlis: {the five floor}|{the fifth floor}|sıra sayısı, kısa ünlü
+yanlis: {His wise is famous.}|{His wisdom is famous.}|ad: {wisdom}
+soz: floor = kat; yer, zemin
+soz: ground floor = zemin kat
+soz: above = üstünde; yukarıdaki
+soz: roof = çatı
+soz: split = bölünmek; bölmek
+soz: luggage = bavul, yolcu eşyası
+soz: deliver = dağıtmak, teslim etmek
+soz: wisdom = bilgelik
+soz: narrow = dar
+orn: We live on the fifth floor. = Beşinci katta oturuyoruz.
+orn: The river splits in two here. = Irmak burada ikiye ayrılıyor.
+orn: My luggage has been delivered to the wrong hotel. = Bavulum yanlış otele teslim edilmiş.
+[dene]
+sec|Masalda postacı kimin yerine geçer?|yazımın|kısa ünlülerin;ünsüzlerin;kralın|eski adresler
+sec|En üstteki iki ünlü neden bölündü?|Çıkacak yerleri kalmadı.|Kavga ettiler.;Çok ağırdılar.;Ev yıkıldı.|{nowhere to go}
+[test]
+esle|Uzun ünlüyü kısa kardeşiyle eşleştir.|{five}={fifth};{wise}={wisdom};{keep}={kept};{nature}={natural}||Bir ailede iki çağ
+sirala|“Beşinci katta oturuyoruz.”|{We live on the fifth floor.}|{five}|{fifth}
+sec|{Her ___ helped the whole village.} (bilgeliği)|{wisdom}|{wise};{wisely};{wised}|ad
+
+@ 3
+tablo: The silent alphabet|Letter;Words|{k};{knee, knife, know}|{w};{write, wrong, wrist}|{b};{debt, lamb, thumb}|{t};{castle, listen, whistle}|{gh};{night, daughter, though}
+tablo: Is it a fossil?|Example;Kind|{knight} içindeki {k};bir zamanlar okunurdu|{debt} içindeki {b};sonradan takıldı|{sign} içindeki {g};akrabasında konuşur
+anlat: Okunmayan harflerin hepsi aynı değildir: kimi ölmüş bir sestir, kimi süs, kimi de ailenin ortak soyadı.
+anlat: Bir fırının tabelası eksik harfle asılmış. Müşteri uyarıyor, fırıncı hazırcevap:
+kon: Customer: Your sign says "Fresh Bred Daily". = Tabelanızda “Fresh Bred Daily” yazıyor.
+kon: Baker: Thank you. We're very proud of it. = Teşekkürler. Onunla gurur duyuyoruz.
+kon: Customer: I mean, the "a" is missing. = Yani, “a” eksik.
+kon: Baker: Which "a"? = Hangi “a”?
+kon: Customer: The one in "bread". = “Bread”in içindeki.
+kon: Baker: Do you hear an "a" in "bread"? = “Bread” derken “a” duyuyor musunuz?
+kon: Customer: ... No. = ... Hayır.
+kon: Baker: Neither does my oven. = Fırınım da duymuyor.
+kon: Customer: But "bred" means "raised". People will think you breed small loaves! = Ama “bred” “yetiştirilmiş” demek. İnsanlar küçük somunlar yetiştirdiğinizi sanacak!
+kon: Baker: Madam, that is precisely what I do. Every morning, at four. = Hanımefendi, ben tam da bunu yapıyorum. Her sabah, dörtte.
+yanlis: {I am proud with my shop.}|{I am proud of my shop.}|{proud of}
+yanlis: {It misses an a.}|{There is an a missing.}|eksik: {missing}
+soz: sign = tabela; işaret; imzalamak
+soz: missing = eksik, kayıp
+soz: breed = (hayvan) yetiştirmek
+soz: raise = yetiştirmek, büyütmek; kaldırmak
+soz: loaf = somun (ekmek)|foto/1f35e
+soz: oven = fırın
+soz: proud of = -den gurur duyan
+soz: thumb = başparmak
+soz: whistle = ıslık; ıslık çalmak
+orn: There is a page missing. = Bir sayfa eksik.
+orn: She raised three children alone. = Üç çocuğu tek başına büyüttü.
+orn: Two loaves of brown bread, please. = İki somun esmer ekmek lütfen.
+[dene]
+sec|{debt} içindeki {b} hangi türdendir?|sonradan eklenmiş süs|bir ses fosili;yazım yanlışı;kısaltma|Latinceye benzesin diye
+sec|Fırıncının şakası neye dayanır?|{bread} ile {bred} aynı okunur.|Müşteri yanlış okumuştur.;Fırın bozuktur.;Ekmek bayattır.|eşsesli
+[test]
+sirala|“Üç çocuğu tek başına büyüttü.”|{She raised three children alone.}|{rose}|{raised}
+esle|Okunmayan harfi bul.|{knife}={k};{thumb}={b};{listen}={t};{wrist}={w}||Sessizler
+dinle|{There is a page missing.}|Bir sayfa eksik.|Bir sayfa fazla.;Bu sayfayı özledim.;Bir sayfa yazdım.|{missing}
+
+@ 4
+tablo: Give a little, take a lot|Give;Take|{I concede that ...};{but ...}|{Granted, ...};{yet ...}|{That may be so.};{Even so, ...}|{You have a point.};{The question is ...}
+tablo: Silent here, speaking there|Silent;Speaking|{sign};{signature}|{bomb};{bombard}|{muscle};{muscular}|{autumn};{autumnal}
+anlat: İkinci tablo Magnusʼun en güçlü kanıtıdır: Sessiz harf, akrabasının evinde konuşur. Ama salondan gelen bir ses tartışmayı başka yere taşıyor:
+kon: Chair: One question from the floor. = Salondan bir soru.
+kon: Old man: I learnt to read at sixty. Every silent letter felt like a locked door. = Okumayı altmışımda öğrendim. Her okunmayan harf bana kilitli bir kapı gibi geldi.
+kon: Leila: So you would vote for the reform. = O zaman yenileştirmeye oy verirdiniz.
+kon: Old man: At sixty I would have. = Altmışımda verirdim.
+kon: Leila: And now? = Ya şimdi?
+kon: Old man: Now I have the keys. I'd rather you didn't change the locks. = Şimdi anahtarlar bende. Kilitleri değiştirmemenizi yeğlerim.
+kon: Magnus: Then you're on my side! = O hâlde benim tarafımdasınız!
+kon: Old man: No. I'd like you to hand out keys faster. = Hayır. Anahtarları daha çabuk dağıtmanızı isterim.
+kon: Chair: The motion is neither won nor lost. It has been improved. = Önerge ne kazandı ne yitirdi. İyileştirildi.
+yanlis: {It is neither won or lost.}|{It is neither won nor lost.}|{neither ... nor}
+yanlis: {You have right.}|{You are right.}|haklısın
+soz: lock = kilit; kilitlemek|foto/1f512
+soz: vote for = -e oy vermek
+soz: granted = kabul, doğru (ama ...)
+soz: even so = yine de, buna karşın
+soz: hand out = dağıtmak
+soz: improve = iyileştirmek; iyileşmek
+soz: neither ... nor = ne ... ne de
+soz: muscle = kas
+orn: Granted, it's cheap. Even so, I don't need it. = Kabul, ucuz. Yine de gereksinimim yok.
+orn: Neither the bus nor the train was on time. = Ne otobüs ne de tren zamanındaydı.
+orn: Could you hand out the plates, please? = Tabakları dağıtır mısın lütfen?
+[dene]
+sec|Yaşlı adamın asıl isteği nedir?|okumanın daha çabuk öğretilmesi|yazımın değişmesi;kapıların kilitlenmesi;tartışmanın bitmesi|{hand out keys faster}
+sec|{muscle} sözcüğünün okunmayan harfi nerede konuşur?|{muscular}|{music};{mussel};{must}|akraba
+[test]
+sirala|“Ne otobüs ne de tren zamanındaydı.”|{Neither the bus nor the train was on time.}|{or}|{neither ... nor}
+sec|{___, it is expensive. Even so, it is worth it.}|{Granted}|{Despite};{Because};{Unless}|küçük noktayı ver
+esle|Sessizi konuşan akrabasıyla eşleştir.|{sign}={signature};{bomb}={bombard};{muscle}={muscular};{autumn}={autumnal}||Aile
+
+@ 5
+tablo: Gifts of the Vikings|Word;Türkçe|{egg};yumurta|{sky};gökyüzü|{window};pencere|{husband};koca|{they};onlar
+tablo: Same root, two paths|South;North|{shirt};{skirt}|{church};{kirk}|{ditch};{dike}
+anlat: İkinci tablo ilginç bir kural gösterir: İngilizcenin yumuşattığı sesi (ş, ç) Vikinglerin dili sert tuttu ({sk, k}). Gömlek ile etek bir zamanlar aynı sözcüktü!
+anlat: Yumurta öyküsünü bir de evin hanımının torunundan dinle. (Bu ders için yazıldı.)
+oku: In our family the story is told differently. My great-grandmother was the woman of the house. = Bizim ailede öykü başka anlatılır. Evin hanımı benim büyük ninemdi.
+oku: "A stranger came to the door," she used to say, "and asked for something I had never heard of." = “Kapıya bir yabancı geldi,” derdi, “ve hiç duymadığım bir şey istedi.”
+oku: "I thought: poor man, so far from home, and nobody to talk to." = “Düşündüm ki: Zavallı adam, evinden bu kadar uzakta, konuşacak kimsesi yok.”
+oku: "So I told him I had no French. It was the kindest thing I could think of." = “Ben de ona Fransızca bilmediğimi söyledim. Aklıma gelen en kibar şey buydu.”
+oku: "Then he shouted, and I was not sorry for him any longer." = “Sonra bağırdı, artık ona acımaz oldum.”
+oku: "They ate six on my doorstep, and argued about the word until the wind rose." = “Eşiğimde altı tane yediler ve yel çıkana dek sözcük üstüne tartıştılar.”
+oku: "In the evening I found one on the step, unbroken. To this day I don't know which of them had left it." = “Akşam basamakta kırılmamış bir tane buldum. Hangisinin bıraktığını bugün bile bilmiyorum.”
+oku: "And what did you call it, Granny?" we would ask. "Supper," she said. = “Peki sen ona ne dedin nine?” diye sorardık. “Akşam yemeği,” derdi.
+soz: stranger = yabancı, tanınmayan kişi
+soz: doorstep = kapı eşiği
+soz: unbroken = kırılmamış
+soz: to this day = bugün bile, bugüne dek
+soz: skirt = etek
+soz: shirt = gömlek
+soz: great-grandmother = büyük nine (ninenin annesi)
+soz: rise = yükselmek, çıkmak (yel, güneş)
+yanlis: {the wind raised}|{the wind rose}|kendi çıktı: {rise – rose}
+yanlis: {I never have heard of it.}|{I have never heard of it.}|{never} ortada
+orn: The sun rises at six. = Güneş altıda doğar.
+orn: To this day he can't swim. = Bugün bile yüzemez.
+orn: Never open the door to strangers. = Kapıyı yabancılara asla açma.
+[dene]
+sec|Büyük nine Fransızcadan neden söz etmişti?|Yabancıya kibar davranmak için|Fransızca öğrenmek için;Onu kovmak için;Yumurta satmak için|{the kindest thing}
+sec|Son yanıt ({"Supper"}) neden gülümsetir?|Sözcük tartışmasını işe yararlığıyla bitirir.|Yumurtayı kaybetmiştir.;Torunları yanlış duymuştur.;Yabancı sözcük kullanır.|ne dersen de, yenir
+[test]
+esle|Viking armağanını eşleştir.|{sky}=gökyüzü;{window}=pencere;{husband}=koca;{egg}=yumurta||Kuzeyden
+sirala|“Kapıyı yabancılara asla açma.”|{Never open the door to strangers.}|{foreigners}|{stranger}
+sec|{The sun ___ at five in June.}|{rises}|{raises};{is risen};{raised}|kendi doğar
+
+@ 6
+tablo: Where {gh} lives|Place;Sound;Word|başta;“g”;{ghost}|sonda;“f”;{enough, laugh}|sonda;sessiz;{though, high}|{t} önünde;sessiz;{night, daughter}
+tablo: From sound to print|Year;Event|1476;Caxton Westminsterʼda|1604;ilk tek dilli İngilizce sözlük|1755;Johnsonʼun sözlüğü|bugün;otomatik düzeltme
+kultur: İngilizce yazımla alay eden ünlü bir şaka vardır: {fish} sözcüğünü {ghoti} diye yazabilirsin! {gh} {enough}ʼtan, {o} {women}ʼdan, {ti} {nation}ʼdan alınır. Şaka çoğu kez Bernard Shawʼa bağlanır; ama yazılarında bulunamadı. Bilinen en eski iz 11 Aralık 1855 tarihli bir mektuptur: Yayımcı Charles Ollier, bu yazımı oğlu Williamʼın bulduğunu Leigh Huntʼa anlatır. Shaw ise 1856ʼda doğdu!
+anlat: Şaka parlak ama hileli: {gh} sözcük başında hiçbir zaman “f” okunmaz, {ti} de yalnız {-tion} gibi eklerde “ş”dir. İngilizce yazım bile yer kurallarına uyar.
+anlat: Kıyıda bir lokantanın mönüsü (konuşma bu ders için yazıldı):
+kon: Waiter: Today's special is "ghoti" and chips. = Günün yemeği “ghoti” ve patates kızartması.
+kon: Guest: What on earth is "goaty"? = “Goaty” de neyin nesi?
+kon: Waiter: Fish, sir. "gh" as in "enough", "o" as in "women", "ti" as in "nation". = Balık efendim. “gh” “enough”taki gibi, “o” “women”daki gibi, “ti” “nation”daki gibi.
+kon: Guest: I see. And how do you spell "no, thank you"? = Anlıyorum. Peki “hayır, teşekkürler” nasıl yazılır?
+kon: Waiter: However you like, sir. Nobody will be able to read it. = Nasıl isterseniz efendim. Zaten kimse okuyamaz.
+yanlis: {What is on earth that?}|{What on earth is that?}|{on earth} soru sözcüğünün hemen ardında
+yanlis: {Two woman were waiting.}|{Two women were waiting.}|çoğul: {women}
+soz: enough = yeterli, yeter
+soz: today's special = günün yemeği
+soz: what on earth = ne ... de neyin nesi
+soz: nation = ulus
+soz: women = kadınlar
+soz: however you like = nasıl istersen
+soz: cheat = hile yapmak; aldatmak
+orn: What on earth are you doing up there? = Orada yukarıda ne yapıyorsun Allah aşkına?
+orn: Have you had enough soup? = Yeterince çorba içtin mi?
+orn: You can pay however you like. = Nasıl istersen öyle ödeyebilirsin.
+[dene]
+sec|{ghoti} şakası neden hilelidir?|Harflerin yerini hiçe sayar.|Balık sözcüğü yoktur.;Harfleri eksiktir.;Fransızcadır.|başta {gh} “f” olmaz
+sec|Şakanın bilinen en eski izi nerededir?|1855 tarihli bir mektupta|Shawʼun bir oyununda;Johnsonʼun sözlüğünde;Caxtonʼun önsözünde|Ollier
+[test]
+sirala|“Nasıl istersen öyle ödeyebilirsin.”|{You can pay however you like.}|{whoever}|{however}
+esle|{gh} sesini eşleştir.|{ghost}=g;{laugh}=f;{night}=sessiz, ardından t;{high}=sessiz, sonda||Yer kuralı
+dinle|{What on earth is that noise?}|Bu gürültü de neyin nesi?|Yeryüzünde gürültü var mı?;Bu gürültüyü kim duydu?;Dünya neden gürültülü?|{on earth}
+
+@ 7|Yazma|The life of a word
+anlat: Köken yazısı bir yaşam öyküsüdür: Sözcük nerede doğdu, kiminle yola çıktı, neyi geride bıraktı? Önce kısa bir örnek oku (bu ders için yazıldı):
+oku: "Window" came to England with the Vikings. = “Window” İngiltereʼye Vikinglerle geldi.
+oku: In their language it was a "wind-eye": an eye in the wall through which the wind looked in. = Onların dilinde “yel gözü”ydü: duvarda, yelin içeri baktığı bir göz.
+oku: English already had a word of its own, "eye-hole". It did not survive. = İngilizcenin zaten kendi sözcüğü vardı: “göz deliği”. O yaşamadı.
+oku: At first a window was only a hole. It let in the light, and with the light, the weather. = İlk başta pencere yalnızca bir delikti. İçeriye ışığı, ışıkla birlikte havayı da alırdı.
+oku: Then came glass, and the wind was shut out, but nobody told the word. = Sonra cam geldi ve yel dışarıda kaldı; ama bunu sözcüğe kimse söylemedi.
+oku: So every time we open a window, we let the word be true again. = Bu yüzden ne zaman pencere açsak, sözcüğün yeniden doğru olmasına izin veririz.
+soz: come from = -den gelmek
+soz: of its own = kendine ait
+soz: survive = yaşamını sürdürmek, ayakta kalmak
+soz: hole = delik
+soz: let in = içeri almak
+soz: shut out = dışarıda bırakmak
+soz: glass = cam; bardak
+soz: used to mean = eskiden ... demekti
+tablo: Five moves of a word story|Move;Sentence|doğum;{It came from ...}|ilk anlam;{In that language it meant ...}|rakip;{English already had ...}|dönüm;{Then came ...}|bugün;{So every time we ...}
+tablo: Verbs for change|Pattern;Türkçe|{used to mean};eskiden ... demekti|{has come to mean};... anlamına gelir oldu|{survives only in};yalnız ...ʼde yaşıyor|{has been replaced by};yerini ... aldı
+anlat: Örneğin gücü son cümlededir: Bilgi ({wind-eye}) bir harekete ({we open a window}) dönüşür. Okur kitabı kapatınca pencereyi hatırlar.
+yanlis: {It is coming from Old Norse.}|{It comes from Old Norse.}|köken: geniş zaman
+yanlis: {In the past it was meaning "hole".}|{In the past it meant "hole".}|{mean} -ing almaz
+orn: "Silly" used to mean "happy". = “Silly” eskiden “mutlu” demekti.
+orn: The word survives only in place names. = Sözcük yalnız yer adlarında yaşıyor.
+orn: Letters have been replaced by messages. = Mektupların yerini iletiler aldı.
+anlat: Yazma görevi: Bir sözcük seç (İngilizce ya da Türkçe). Beş hamleyle on–on iki cümlelik İngilizce yaşam öyküsünü yaz. Bilmediğin yeri uydurma: {Nobody is sure ...} de bir bilgidir.
+[dene]
+sec|Örnekte {wind-eye} ne demektir?|yel gözü|göz deliği;cam göz;kapı eşiği|{window}
+sec|“Eskiden mutlu demekti.”|{It used to mean "happy".}|{It is used to mean "happy".};{It was meaning "happy".};{It uses to mean "happy".}|{used to} + yalın
+yaz|“Delik” sözcüğünü İngilizce yaz.|{hole}||{h-o-l-e}
+sirala|“Mektupların yerini iletiler aldı.”|{Letters have been replaced by messages.}|{from}|{replaced by}
+dinle|{Then came glass.}|Sonra cam geldi.|Sonra bardak kırıldı.;O zaman camdı.;Cam sonradan gitti.|{Then came}
+[test]
+esle|Hamleyi cümlesiyle eşleştir.|doğum={It came from};rakip={English already had};dönüm={Then came};bugün={So every time we}||Beş hamle
+sec|Kökenini bilmiyorsan en dürüst cümle hangisidir?|{Nobody is sure where it comes from.}|{It is certainly Latin.};{Everybody knows it.};{It comes from my uncle.}|dürüstlük
+sirala|“Sözcük yalnız yer adlarında yaşıyor.”|{The word survives only in place names.}|{dies}|{survives only in}
+yaz|“Ayakta kalmak, yaşamını sürdürmek” fiilini yaz.|{survive}||{sur-vive}
+dinle|{English already had a word of its own.}|İngilizcenin zaten kendi sözcüğü vardı.|İngilizce sözcüğü ödünç aldı.;İngilizcenin tek sözcüğü kaldı.;İngilizce sözcüğü çoktan unuttu.|{of its own}
+sec|{It has ___ to mean "very good".}|{come}|{came};{gone};{become}|{has come to mean}
+sec|Örneğin son cümlesi neden etkilidir?|Bilgiyi okurun yapacağı bir işe bağlar.|Yeni bir tarih verir.;Kaynak gösterir.;Sözcüğü yineler.|{we open a window}
+sec|{The wind was shut out.} ne demektir?|Yel dışarıda bırakıldı.|Yel içeri girdi.;Yel pencereyi kırdı.;Yel kesildi.|{shut out}
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özeti sesli oku. Her kalıbı kendi yaşamından bir cümleyle doldur; boş kalıp bellekte kalmaz.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Tuhaf görünse de;{Strange as it may seem}|Çok sevsem de;{Much as I love ...}|Ne ... ne de;{neither ... nor}|Kabul, ama;{Granted, ... Even so, ...}|Neyin nesi?;{What on earth ...?}|Eskiden ... demekti;{used to mean}|Bugün bile;{to this day}
+anlat: Çeviri tuzağı: “Değişmek” İngilizcede dört yola ayrılır. Başkalaşmak {change}: {You've changed.} Yere, kişiye göre farklı olmak {vary}: {Prices vary.} Karşılıklı değiş tokuş {swap} ya da {exchange}: {Let's swap seats.} Üstünü değişmek {get changed}. Giysiyi daralttırmak ise {alter}.
+yanlis: “Fiyatlar mağazadan mağazaya değişir.” = {Prices change from shop to shop.}|“Fiyatlar mağazadan mağazaya değişir.” = {Prices vary from shop to shop.}|yere göre: {vary}
+orn: You haven't changed at all. = Hiç değişmemişsin.
+orn: Shall we swap seats? = Yer değiştirelim mi?
+orn: Wait, I have to get changed. = Bekle, üstümü değiştirmem gerek.
+soz: vary = (yere, duruma göre) değişmek
+soz: swap = değiş tokuş etmek
+soz: get changed = üstünü değiştirmek
+oku: Paid by the letter = Harf başına ücret
+oku: My grandfather painted signs, and he was paid by the letter. = Dedem tabela boyardı ve ücretini harf başına alırdı.
+oku: "There are three letters in 'knight' that nobody needs," he used to say, "and I have raised four children on them." = “‘Knight’ sözcüğünde kimseye gerekmeyen üç harf vardır,” derdi, “ben onlarla dört çocuk büyüttüm.”
+oku: One day a poor woman wanted a sign for her new shop: "Wrapping and Writing". = Bir gün yoksul bir kadın yeni dükkânı için bir tabela istedi: “Wrapping and Writing” (Paketleme ve Mektup Yazma).
+oku: He looked at her shoes, and left out both the w's. = Dedem kadının ayakkabılarına baktı ve iki “w”yi de atladı.
+oku: People came in all day to tell her that her sign was wrong, and nobody left without buying something. = İnsanlar bütün gün tabelanın yanlış olduğunu söylemeye geldi; hiç kimse bir şey almadan çıkmadı.
+oku: A year later she came back. "I can afford the w's now," she said. = Bir yıl sonra kadın geri geldi. “Artık ‘w’lere param yetiyor,” dedi.
+oku: "I wouldn't, if I were you," said my grandfather. "They have never worked so hard." = “Yerinizde olsam almazdım,” dedi dedem. “Hiç bu kadar çok çalışmamışlardı.”
+soz: be paid by = ... başına ücret almak
+soz: wrap = sarmak, paketlemek
+soz: leave out = atlamak, dışarıda bırakmak
+soz: afford = -e parası, gücü yetmek
+soz: if I were you = senin yerinde olsam
+anlat: Öykünün şakası ünitenin savını tersine çevirir: Orada olmayan sessiz harfler, oldukları zamandan daha çok ses çıkarıyor.
+anlat: Yazma görevi: Bir yazım yanlışının birine uğur getirdiği on–on iki cümlelik İngilizce bir öykü yaz. En az bir {Strange as it may seem} ve bir {to this day} kullan.
+[dene]
+sec|Dede “w”leri neden atladı?|Kadın daha az ödesin diye|Yazmayı bilmediği için;Boyası bittiği için;Tabela küçük olduğu için|{He looked at her shoes}
+sec|“Yer değiştirelim mi?”|{Shall we swap seats?}|{Shall we vary seats?};{Shall we alter seats?};{Shall we get changed?}|karşılıklı
+sirala|“Hiç değişmemişsin.”|{You haven't changed at all.}|{varied}|{at all}
+yaz|“Paketlemek, sarmak” fiilini İngilizce yaz.|{wrap}||okunmayan harf başta
+dinle|{I can't afford a new coat.}|Yeni bir paltoya param yetmiyor.|Yeni bir palto istemiyorum.;Yeni paltomu bulamıyorum.;Yeni palto sana yakışmaz.|{afford}
+[test]
+esle|“Değişmek”i eşleştir.|{change}=başkalaşmak;{vary}=yere göre farklı olmak;{swap}=değiş tokuş;{get changed}=üstünü değiştirmek||Dört yol
+sec|Yanlış tabela dükkâna nasıl yaradı?|Düzeltmeye gelenler alışveriş etti.|Kimse dükkânı görmedi.;Kadın tabelayı sattı.;Dede ücret almadı.|{nobody left without buying}
+sirala|“Senin yerinde olsam beklerdim.”|{I would wait if I were you.}|{am}|{if I were you}
+dinle|{Prices vary from shop to shop.}|Fiyatlar mağazadan mağazaya değişir.|Mağazalar fiyatları düşürdü.;Fiyatlar her gün artıyor.;Mağaza adları değişti.|{vary}
+sec|{He is paid ___ the hour.}|{by}|{for};{with};{from}|saat başına
+yaz|“Çatı” sözcüğünü İngilizce yaz.|{roof}||{r-oo-f}
+sec|{They have never worked so hard.} Kimler?|yazılmayan harfler|çocuklar;müşteriler;boyacılar|{the w's}
+sec|{Nobody left ___ buying something.}|{without}|{unless};{except for to};{instead}|{without} + {-ing}
+
+@@
+sec|{Tired ___ she was, she went on reading.}|{as}|{like};{than};{so}|öne alma
+sirala|“Beni şaşırtan, kimsenin sormaması.”|{What surprises me is that nobody asks.}|{it}|{What ... is that}
+esle|Sözcüğü anlamıyla eşleştir.|{roof}=çatı;{loaf}=somun;{sword}=kılıç;{thumb}=başparmak||Yeni sözler
+sec|{sign} içindeki okunmayan harfi hangi akrabası konuşturur?|{signature}|{sigh};{sight};{sing}|{g}
+dinle|{To this day nobody knows who wrote it.}|Kimin yazdığını bugün bile kimse bilmiyor.|Bugün kimin yazdığını öğrendik.;O gün kimse yazmadı.;Herkes yazanı tanıyordu.|{to this day}
