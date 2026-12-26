@@ -40,7 +40,7 @@ function DuyDiz(kok, V) {
     sirali.forEach(function (c) { const b = h('button', { class: 'tas', lang: V.dil, 'data-c': c }, T.hav, c); tasiyici(b); });
     if (D.ilk && L.length > 2) { const b = bul(L[0]); T.K[0].append(b); kilitle(b); }
     T.dug = h('div', { class: 'satir dort' }, kok); const dg = function (sm, ad, is, f) { simgeli(h('button', { 'data-is': is }, T.dug), sm, ad).onclick = f; };
-    dg('ampul', '', 'ipucu', ipucu); ipucuYaz(); dg('geri', 'Boşalt', 'bosalt', function () { if (!T.bitti) T.K.forEach(function (q) { geri(q.firstChild); }); }); dg('gec', 'Geç', 'gec', function () { sonuc.push({ x: T.x, y: 0 }); ileri(); }); dg('kapat', 'Bitir', 'cik', giris);
+    dg('ampul', '', 'ipucu', ipucu); ipucuYaz(); dg('yeniden', 'Boşalt', 'bosalt', function () { if (!T.bitti) T.K.forEach(function (q) { geri(q.firstChild); }); }); dg('gec', 'Geç', 'gec', function () { sonuc.push({ x: T.x, y: 0 }); ileri(); }); dg('kapat', 'Bitir', 'cik', giris);
     saat(); if (D.sure) cer = requestAnimationFrame(kare); oku().then(function () { if (T === k && !T.basladi) setTimeout(function () { if (T === k && !T.basladi) oku(); }, 1300); });
   }
   function oku() { return Ses.cal('k:' + T.x.s, V.sozSes(T.x.s)); }
@@ -91,7 +91,7 @@ function DuyDiz(kok, V) {
   function ileri() { sira++; if (sira < liste.length) tur(); else son(); }
   function son() {
     birak(); kok.textContent = ''; const top = sonuc.reduce(function (t, s) { return t + s.y; }, 0), en = liste.length * 3; if (liste.length === 5 && top > (kayit[der] || 0)) { kayit[der] = top; Depo.yaz(ANA, kayit); }
-    const gecti = top >= en * .8, var_ = der < DER.length - 1; h('h1', {}, kok, gecti ? 'Harika!' : top >= en * .5 ? 'Çok iyi!' : 'Güzel başlangıç!'); h('p', {}, kok, (der + 1) + '. derece (' + DER[der].ad + '): ' + top + ' / ' + en + ' yıldız.' + (gecti && var_ ? ' Sıradaki dereceye hazırsın.' : !gecti ? ' 12 yıldız toplayınca sıradaki dereceyi dene.' : ''));
+    const gecti = top >= en * .8, var_ = der < DER.length - 1; bitisSimge(kok, top >= en, top >= en * .5, 'roket'); h('h1', {}, kok, gecti ? 'Harika!' : top >= en * .5 ? 'Çok iyi!' : 'Güzel başlangıç!'); h('p', {}, kok, (der + 1) + '. derece (' + DER[der].ad + '): ' + top + ' / ' + en + ' yıldız.' + (gecti && var_ ? ' Sıradaki dereceye hazırsın.' : !gecti ? ' 12 yıldız toplayınca sıradaki dereceyi dene.' : ''));
     const u = h('ul', {}, kok); sonuc.forEach(function (s) { const l = h('li', {}, u); if (s.x.r) h('img', { src: s.x.r, alt: '' }, l); const m = h('span', {}, l); h('b', { lang: V.dil }, m, s.x.s); m.append(' '); h('small', {}, m, s.x.t + (s.y ? '' : ' · geçildi')); const z = h('span', { class: 'yildiz' }, l); z.innerHTML = yildiz(s.y); z.style.flex = 'none'; });
     const a = h('div', { class: 'satir' }, kok), dg = function (ad, is, f, ana) { h('button', { 'data-is': is, class: ana ? 'ana' : '' }, a, ad).onclick = f; };
     if (gecti && var_) dg('Sıradaki derece: ' + DER[der + 1].ad, 'ust', function () { der++; basla(); }, true); dg('Yeni beş sözcük', 'yeni', function () { basla(); }, !(gecti && var_)); dg('Derece seç', 'derece', giris);

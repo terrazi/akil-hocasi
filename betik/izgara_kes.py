@@ -5,7 +5,7 @@ Sayfa kodu dosya adından (N01.png), ızgara ve sözcükler gorsel/tarif/hepsi.j
 import sys,os,re,json,glob
 import numpy as np, cv2
 D='/home/claude/dil/'; CIK=D+'gorsel/yeni/'
-SAY={s['k']:(b['kod'],s) for b in json.load(open(D+'gorsel/tarif/hepsi.json',encoding='utf8')) for s in b['s']}
+SAY={s['k']:(b['kod'],s) for f in('hepsi','ek_sayfalar') for b in json.load(open(D+f'gorsel/tarif/{f}.json',encoding='utf8')) for s in b['s']}
 PANEL=('A','D','GB','GK','GO','IB','IK','IO')
 def zemin(im):
     """Saydamlık yoksa kenardan zemin rengini bulup maskeyi çıkarır. Döner: alfa, tür"""
@@ -99,4 +99,4 @@ def kes(yol):
     print('✓' if not so else '△',kod,s['b'],f'| {En}×{H} | {tur} | {len(P)}/{len(W)}',*(['| '+'; '.join(so)] if so else [])); return kod
 if __name__=='__main__':
     F=[f for a in sys.argv[1:] for f in (sorted(glob.glob(a+'/**/*.*',recursive=True)) if os.path.isdir(a) else [a]) if f.lower().endswith(('.png','.webp','.jpg','.jpeg'))]
-    G=[kes(f) for f in F]; eksik=[k for k in SAY if not os.path.isdir(CIK+k)]; print(len([g for g in G if g]),'sayfa işlendi;',len(SAY)-len(eksik),'/',len(SAY),'sayfa hazır')
+    G=[kes(f) for f in F]; SAY={k:v for k,v in SAY.items() if v[0]!='X'}; eksik=[k for k in SAY if not os.path.isdir(CIK+k)]; print(len([g for g in G if g]),'sayfa işlendi;',len(SAY)-len(eksik),'/',len(SAY),'sayfa hazır')

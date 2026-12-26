@@ -131,7 +131,7 @@ function Ders(kok, ders, V, S) {
     if (a.t === 'izle') { izleSayfa(a.p); if (i > 0) altDugme('Geri', 'geri', function () { git(i - 1); }, 'az'); altDugme(i + 1 < SP.length ? 'İleri' : 'Sen dene', 'ileri', function () { git(i + 1); }, 'ana'); return; }
     const test = a.t === 'test'; let ilk = true; const dv = altDugme('Devam', 'devam', function () { git(i + 1); }, 'ana'); dv.disabled = true;
     const kutu = h('div', {}, govde), gb = h('div', { class: 'geri', 'aria-live': 'polite', hidden: '' }, govde);
-    const yaz = function (c, bas, dogru, ac) { gb.hidden = false; gb.className = 'geri ' + c; gb.textContent = ''; h('b', { class: 'bas' }, gb, bas); if (dogru) { const p = h('p', {}, gb); p.append('Doğrusu: '); metin(p, dogru, true); } if (ac) metin(h('p', {}, gb), ac, true); gb.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); };
+    const yaz = function (c, bas, dogru, ac) { gb.hidden = false; gb.className = 'geri ' + c; gb.textContent = ''; simgeli(h('b', { class: 'bas' }, gb), c === 'd' ? 'tamam' : 'yanlis', bas); if (dogru) { const p = h('p', {}, gb); p.append('Doğrusu: '); metin(p, dogru, true); } if (ac) metin(h('p', {}, gb), ac, true); gb.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); };
     R = soruKur(kutu, a.q, function (d) {
       if (d) { R.kilit = true; R.goster(); if (test) puan++; yaz('d', test || ilk ? 'Doğru!' : 'Şimdi oldu!', null, a.q.a); dv.disabled = false; dv.focus({ preventScroll: true }); }
       else if (test || R.bitince) { R.kilit = true; R.goster(); yaz(test ? 'y' : 'd', test ? 'Bu olmadı.' : 'Tamamladın!', test && R.dogru, a.q.a); dv.disabled = false; }
@@ -139,7 +139,7 @@ function Ders(kok, ders, V, S) {
     }); R.q = a.q; if (R.basla) setTimeout(function () { if (sira === i && R && R.q === a.q) R.basla(); }, 350);
   }
   function bitis() {
-    const n = ADIM.length - testBas, gecti = puan >= gecme; cerceve(1, ''); const s = h('div', { class: 'sonuc' + (gecti ? '' : ' kaldi') }, govde); h('div', { class: 'puan' }, s, puan + ' / ' + n); h('p', { class: 'soru' }, s, gecti ? (S.gectiYazi || 'Tebrikler, dersi geçtin!') : (puan >= gecme - 1 ? 'Az kaldı!' : 'Konuyu bir daha izleyip yeniden dene.') + ' Geçmek için ' + gecme + ' doğru gerekiyor.');
+    const n = ADIM.length - testBas, gecti = puan >= gecme; cerceve(1, ''); const s = h('div', { class: 'sonuc' + (gecti ? '' : ' kaldi') }, govde); bitisSimge(s, puan === n, gecti); h('div', { class: 'puan' }, s, puan + ' / ' + n); h('p', { class: 'soru' }, s, gecti ? (S.gectiYazi || 'Tebrikler, dersi geçtin!') : (puan >= gecme - 1 ? 'Az kaldı!' : 'Konuyu bir daha izleyip yeniden dene.') + ' Geçmek için ' + gecme + ' doğru gerekiyor.');
     if (gecti) { const bt = function () { temizle(); if (S.bitti) S.bitti(true, puan); }; altDugme('Bitir', 'bitir', bt, S.sonraki ? 'az' : 'ana'); if (S.sonraki) altDugme(S.sonraki.yazi || 'Sonraki ders', 'sonraki', function () { temizle(); S.sonraki.git(); }, 'ana'); } else { if (SP.length) altDugme('Konuyu izle', 'bastan', function () { git(0); }); altDugme('Testi yinele', 'yinele', function () { git(testBas); }, 'ana'); }
     if (S.sonuc) S.sonuc(gecti, puan);
   }

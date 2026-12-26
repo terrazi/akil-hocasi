@@ -2,7 +2,7 @@
 import asyncio,sys
 from playwright.async_api import async_playwright
 K=sys.argv[1] if len(sys.argv)>1 else 'klasor'; U='file:///home/claude/dil/program/'+('cikti/index.html' if K=='klasor' else 'onizleme/Program deneme.html')
-TAS=open('/home/claude/dil/program/test/sina_uygulama.py',encoding='utf8').read().split("TAS='''")[1].split("'''")[0].replace("!e.closest('.sekme')","!e.closest('.sekme')&&!e.closest('.serit4')")
+TAS=open('/home/claude/dil/program/test/sina_uygulama.py',encoding='utf8').read().split("TAS='''")[1].split("'''")[0].replace("!e.closest('.konular')&&!e.closest('.sekme')","!e.closest('.konular')&&!e.closest('.sekme')&&!e.closest('.serit4')")
 async def m():
     async with async_playwright() as p:
         b=await p.chromium.launch(args=['--autoplay-policy=no-user-gesture-required'])

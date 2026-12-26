@@ -70,7 +70,7 @@ function Panel(kok, o) {
   /* ---- yedek ---- */
   function yedekBol(e) {
     h('h2', {}, e, 'Yedek'); h('p', { class: 'ack' }, e, 'Kayıtlar yalnız bu cihazda durur. Program silinirse ya da cihaz değişirse kaybolmasın diye arada bir yedek al; dosyayı başka cihaza taşıyıp orada yükleyebilirsin.');
-    const g = h('div', { class: 'sira' }, e), a = h('button', { class: 'ana', 'data-is': 'yedekal' }, g, 'Yedek al'), l = h('label', { class: 'pdos', 'data-is': 'yukle' }, g, 'Yedekten yükle'), f = h('input', { type: 'file', accept: '.json,application/json', id: 'pdosya' }, l), y = h('p', { class: 'pbil', 'aria-live': 'polite' }, e), k = h('div', {}, e); if (!Depo.profiller().length) a.disabled = true;
+    const g = h('div', { class: 'sira' }, e), a = simgeli(h('button', { class: 'ana', 'data-is': 'yedekal' }, g), 'yedekal', 'Yedek al'), l = simgeli(h('label', { class: 'pdos', 'data-is': 'yukle' }, g), 'yedekyukle', 'Yedekten yükle'), f = h('input', { type: 'file', accept: '.json,application/json', id: 'pdosya' }, l), y = h('p', { class: 'pbil', 'aria-live': 'polite' }, e), k = h('div', {}, e); if (!Depo.profiller().length) a.disabled = true;
     const bil = function (t, c) { y.textContent = t; y.className = 'pbil ' + (c || ''); };
     a.onclick = async function () {
       Sure.yaz(); const m = JSON.stringify(Yedek.al()), z = new Date(Date.now()), ik = function (x) { return String(x).padStart(2, '0'); }, ad = 'dil-programi-yedek-' + z.getFullYear() + '-' + ik(z.getMonth() + 1) + '-' + ik(z.getDate()) + '.json'; Panel.sonYedek = m;

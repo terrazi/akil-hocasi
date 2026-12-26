@@ -11,7 +11,7 @@ CIZGILI={'foto/'+x for x in('1f48a','1f4f2','1f4a1','1f4f1','1f4fb','1f4fa','279
 def kucult(a,n,q=82):
     i=Image.open(gorsel(a)).convert('RGBA')
     if a in CIZGILI: w,h=i.size; m=Image.new('L',(w,h),0); m.paste(255,(6,6,w-6,h-6)); z=Image.new('RGBA',(w,h),(0,0,0,0)); z.paste(i,(0,0),m); i=z
-    i.thumbnail((n,n)); f=io.BytesIO(); i.save(f,'WEBP',quality=q); return f.getvalue()
+    i.thumbnail((n,n)); f=io.BytesIO(); i.save(f,'WEBP',quality=92 if a[:6]=='simge/' else q); return f.getvalue()
 def resimler(U):
     L=[]
     for d in U['dersler']:
@@ -156,7 +156,7 @@ def sayfa(ek='',font=None):
 YUZ=re.findall(r"'([0-9a-f-]+)'",re.search(r'const YUZ = \[(.*?)\]',R('program/src/uygulama.js'))[1]); BOL=re.findall(r"'((?:1f|26|27)[0-9a-f]{2,3})'",R('program/src/uygulama.js'))
 if KIP=='sayfa': open(C+'index.html','w',encoding='utf8').write(sayfa())   # yalnız kod değiştiyse
 elif KIP=='klasor':
-    shutil.rmtree(C+'veri',ignore_errors=True); os.makedirs(C+'veri'); RE=set('foto/'+x for x in YUZ+BOL+['balon-mavi','balon-sari','saat-kadran']); SES=set()
+    shutil.rmtree(C+'veri',ignore_errors=True); os.makedirs(C+'veri'); RE=set('foto/'+x for x in YUZ+BOL+['balon-mavi','balon-sari','saat-kadran'])|{'simge/'+os.path.basename(f)[:-5] for f in glob.glob(D+'gorsel/kaynak/art/simge/*.webp')}; SES=set()
     V=lambda ad,o: open(C+f'veri/{ad}.js','w',encoding='utf8').write(f'VERI({J(ad)},{J(o)})')
     for l in('ka','en'):
         V('dizin_'+l,dizin(l)); V('sozluk_'+l,Y(f'program/veri/sozluk_{l}.json')); s=soz(l); V('soz_'+l,s); SES|=set(s['ses'].values()); B=diyaloglar(l); V('diyalog_'+l,[[x['id'],x['sev'],x['ad'],x['tr'],len(x['k'])] for x in B]); [V(f'diy_{l}_{x["id"]}',x) for x in B]; RE|={x['r'] for x in B}; SES|={h for x in B for h in [y[3] for y in x['c']]+list(x['s'].values())}; print(l,'diyalog',len(B)); q=cumleler(l); V('cumle_'+l,q); print(l,'cümle',{k:len(v) for k,v in q.items()}); X4=sozluk4(l); V('sozluk4_'+l,X4); RE|={x[3] for x in X4['M'] if x[3]}; SES|={x[4] for x in X4['M'] if x[4]}|{c[2] for x in X4['M'] for c in x[6]}; RE|={x[2] for x in s['oyun']}|({x[2] for q in s.get('ornek',{}).values() for x in q})
@@ -185,7 +185,7 @@ elif KIP=='klasor':
     for i,h in enumerate(HARF): shutil.copy(D+f'ders_ses/harf/{h}_ses.mp3',C+'ses/ha/harf%02d.mp3'%i)
     open(C+'index.html','w',encoding='utf8').write(sayfa()); print('klasör: görsel',len(RE),'ses',len(SES))
 else:
-    SR=set(); KUC=set(); a_=(sys.argv[2] if len(sys.argv)>2 else '2').split('-'); N0,N=(1,int(a_[0])) if len(a_)==1 else map(int,a_); DUZ=sys.argv[3] if len(sys.argv)>3 else 'a1'; ek=[]; RE=set('foto/'+x for x in YUZ+BOL+['balon-mavi','balon-sari','saat-kadran']); SES={}
+    SR=set(); KUC=set(); a_=(sys.argv[2] if len(sys.argv)>2 else '2').split('-'); N0,N=(1,int(a_[0])) if len(a_)==1 else map(int,a_); DUZ=sys.argv[3] if len(sys.argv)>3 else 'a1'; ek=[]; RE=set('foto/'+x for x in YUZ+BOL+['balon-mavi','balon-sari','saat-kadran'])|{'simge/'+os.path.basename(f)[:-5] for f in glob.glob(D+'gorsel/kaynak/art/simge/*.webp')}; SES={}
     V=lambda ad,o: ek.append(f'VERI({J(ad)},{J(o)});')
     for l in('ka','en'):
         X=dizin(l); V('dizin_'+l,X); SZ=Y(f'program/veri/sozluk_{l}.json'); s=soz(l); M=harita(l,DUZ); top=''; ds=sorted(glob.glob(D+f'program/veri/ders/{l}_{DUZ}_[0-2]*.json'))[N0-1:N]

@@ -125,7 +125,7 @@ function SozcukYaz(kok, V) {
   function ileri() { sira++; if (sira < liste.length) tur(); else son(); }
   function son() {
     birak(); kok.textContent = ''; const top = sonuc.reduce(function (t, s) { return t + s.y; }, 0);
-    h('h1', {}, kok, top >= liste.length * 2.6 ? 'Harika!' : top >= liste.length * 1.6 ? 'Çok iyi!' : 'Güzel başlangıç!'); h('p', {}, kok, liste.length + ' sözcükte ' + top + ' yıldız topladın (en çok ' + liste.length * 3 + ').');
+    bitisSimge(kok, top >= liste.length * 3, top >= liste.length * 1.6, 'roket'); h('h1', {}, kok, top >= liste.length * 2.6 ? 'Harika!' : top >= liste.length * 1.6 ? 'Çok iyi!' : 'Güzel başlangıç!'); h('p', {}, kok, liste.length + ' sözcükte ' + top + ' yıldız topladın (en çok ' + liste.length * 3 + ').');
     const u = h('ul', {}, kok); sonuc.forEach(function (s) { const l = h('li', {}, u); if (s.x.r) h('img', { src: s.x.r, alt: '' }, l); const m = h('span', {}, l); h('b', { lang: V.dil || 'ka' }, m, s.x.s); m.append(' '); h('small', {}, m, s.x.t + (s.y && sureli ? ' · ' + s.sn + ' sn' : s.y ? '' : ' · geçildi')); h('span', { class: 'yildiz' }, l).innerHTML = yildiz(s.y); l.lastChild.style.flex = 'none'; });
     const a = h('div', { class: 'satir' }, kok); const b = h('button', { class: 'ana', 'data-is': 'yeni' }, a, 'Yeni beş sözcük'); b.onclick = function () { basla(); }; const c = h('button', { 'data-is': 'aynı' }, a, 'Aynı sözcükler'); c.onclick = function () { basla(liste); }; h('button', { 'data-is': 'duzey' }, a, 'Düzey seç').onclick = giris;
   }

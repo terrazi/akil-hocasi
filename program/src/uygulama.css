@@ -60,3 +60,19 @@ html{-webkit-text-size-adjust:100%}body{margin:0;background:var(--kag);color:var
 .pdos{position:relative;display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 20px;border:1px solid var(--mavi);border-radius:12px;color:var(--mavi);font-weight:700;font-size:18px;cursor:pointer}.pdos input{position:absolute;inset:0;opacity:0;cursor:pointer;width:100%}.pdos:focus-within{outline:3px solid #e0a030;outline-offset:2px}.pbil{font-weight:600;margin-top:12px!important}.pbil:empty{display:none}.pbil.iyi{color:var(--yes)}.pbil.kotu{color:#a93226}
 .psec{border-top:1px solid var(--cizgi);margin-top:14px}.psk{display:grid;grid-template-columns:48px 1fr;gap:4px 12px;align-items:center;padding:10px 0}.psk img{width:48px;height:48px;object-fit:contain}.psk small{display:block;color:var(--sol);font-size:16px}.psk select{grid-column:1/-1;font:inherit;font-weight:600;min-height:48px;border:1px solid var(--mavi);border-radius:10px;background:var(--kart);color:var(--mavi);padding:0 10px;width:100%}.pvaz{min-height:54px;border:1px solid var(--cizgi);border-radius:12px;background:var(--kart);font-weight:600!important;padding:0 20px}@media(min-width:700px){.psk{grid-template-columns:48px 1fr minmax(260px,auto)}.psk select{grid-column:auto}}
 .sesyok{border:2px solid #b45309;border-radius:12px;background:#fdf1dc;padding:12px 14px;font-weight:600;margin:0 0 14px!important}
+
+/* yuvarlak simgeler (kullanıcının görselleri) */
+.ub .yuv{border:0;background:none;padding:0;min-width:48px;line-height:0;border-radius:50%}.ub .yuv .simge{width:46px!important;height:46px!important;vertical-align:middle!important}
+.tek .yuv{display:inline-flex;align-items:center;gap:8px;border-radius:26px;padding:3px 16px 3px 4px;min-height:48px}.tek .yuv .simge{width:40px!important;height:40px!important}
+.devam .ok .simge{width:100%!important;height:100%!important;vertical-align:middle!important;box-shadow:0 0 0 3px #fff;border-radius:50%}
+.liste i .simge{width:44px!important;height:44px!important;vertical-align:middle!important;background:none;padding:0}
+.ana .simge,[aria-pressed=true]>.simge,.sessat .simge{border-radius:50%}.ana .simge{box-shadow:0 0 0 2px #fff;margin-right:8px}
+.dil .harfler{display:flex;align-items:center;justify-content:center;gap:.3em;padding:.4em .3em;word-spacing:0;font-size:clamp(42px,6.2vw,64px);min-width:0}.dil .harfler img{width:1.55em;height:1.55em;border-radius:50%;box-shadow:0 0 0 3px #fff;flex:none}.dil .harfler span{white-space:nowrap}
+.duz.sim{display:inline-flex;align-items:center;gap:10px;text-decoration:none;min-height:50px}.duz.sim .simge{width:42px!important;height:42px!important}.duz.sim span{text-decoration:underline}
+.anahtar .simge{width:42px!important;height:42px!important;margin:0 10px}
+.form .tehlike .simge,.pnl .sira .simge{width:34px!important;height:34px!important;vertical-align:middle!important;margin-right:4px}
+.kisi.yeni img{padding:6px}
+.bitsim{text-align:center;line-height:0;margin:10px 0 12px}.bitsim .simge{width:112px!important;height:112px!important;vertical-align:middle!important}
+.konular{display:flex;gap:6px;overflow-x:auto;padding:4px 2px 10px;margin-bottom:8px;scrollbar-width:thin;overscroll-behavior-x:contain;position:relative}.konular button{flex:none;width:92px;border:0;background:none;padding:6px 4px;border-radius:14px;display:flex;flex-direction:column;align-items:center;gap:6px;color:var(--mur,#22313f)!important}.konular img{width:58px;height:58px;border-radius:50%;object-fit:contain}.konular img.ft{background:#fff;border:2px solid var(--mavi);padding:7px;object-fit:contain}.konular span{font-size:15px;line-height:1.2;font-weight:600;text-align:center}.konular [aria-pressed=true]{background:var(--acik);box-shadow:inset 0 0 0 2px var(--mavi)}
+.liste .als{width:40px;height:40px;margin-left:auto;flex:none;object-fit:contain;border-radius:50%;background:none;padding:0}
+@media (min-width:700px){.konular{flex-wrap:wrap;overflow:visible;gap:8px 6px}}

@@ -1,4 +1,4 @@
-/* Düğme simgeleri: tek renk, düğmenin yazı rengini alır. simge('ses') → svg metni; simgeli(dugme, 'ses', 'Dinle') → simge + yazı */
+/* Düğme simgeleri. Aşağıdaki çizgiler yalnız resim yüklenemeyen eski önizlemelerde yedektir. simge('ses') → svg metni; simgeli(dugme, 'ses', 'Dinle') → simge + yazı */
 const SIMGE = {
   goz: '<path d="M2 12s3.600-6.500 10-6.500S22 12 22 12s-3.600 6.500-10 6.500S2 12 2 12z"/><circle cx="12" cy="12" r="2.800"/>',
   ampul: '<path d="M9 18h6M10 21h4M12 3a6.200 6.200 0 0 0-3.900 11c.7.600.9 1.200.9 2h6c0-.8.2-1.400.9-2A6.200 6.200 0 0 0 12 3z"/>',
@@ -18,5 +18,12 @@ const SIMGE = {
   sure: '<circle cx="12" cy="13.500" r="7.500"/><path d="M12 9.500v4l2.600 1.700M9.500 2.500h5"/>'
 };
 const SES_GORSEL = { ses: SES_SIMGESI, yavas: SES_YAVAS, hizli: SES_HIZLI };   /* kullanıcının görselleri */
-function simge(ad) { if (SES_GORSEL[ad]) return '<img class="simge" src="' + SES_GORSEL[ad] + '" alt="" draggable="false" style="width:1.6em;height:1.6em;vertical-align:-.45em;flex:none">'; return '<svg class="simge" viewBox="0 0 24 24" width="1.25em" height="1.25em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="vertical-align:-.25em;flex:none">' + SIMGE[ad] + '</svg>'; }
+/* Kullanıcının simge sayfalarından kesilen yuvarlak düğmeler (gorsel/kaynak/art/simge, betik/simge_yap.py): eski ad → dosya */
+const SIMGE_RESIM = { goz: 'goster', ampul: 'ipucu', sil: 'sil', geri: 'geri', gec: 'atla', kapat: 'kapat', tekrar: 'surekli', yeniden: 'yeniden', resim: 'resim', oynat: 'oynat', hepsi: 'sirayla', durdur: 'dur', duraklat: 'duraklat', kupa: 'kupa', madalya: 'madalya', roket: 'roket', bayrak: 'bayrak', tac: 'tac', begen: 'begen', sonraki: 'sonraki', onceki: 'onceki', kalem: 'yaz', yari: 'yari', ok: 'ileri', tamam: 'dogru', yanlis: 'yanlis', sure: 'sure', okuyan: 'okuyan', yildiz: 'yildiz', yildizbos: 'yildizbos', ara: 'ara', kisiekle: 'kisiekle', kisisil: 'kisisil', duzenle: 'duzenle', ilerleme: 'ilerleme', yedekal: 'yedekal', yedekyukle: 'yedekyukle', buyukyazi: 'buyukyazi', kilit: 'kilit', bastan: 'bastan' };
+function simge(ad) {
+  const k = SES_GORSEL[ad] || (SIMGE_RESIM[ad] && typeof Kaynak !== 'undefined' && Kaynak.resimVar && Kaynak.resimVar('simge/' + SIMGE_RESIM[ad]) ? Kaynak.resim('simge/' + SIMGE_RESIM[ad]) : null);
+  if (k) return '<img class="simge" src="' + k + '" alt="" draggable="false" style="width:1.6em;height:1.6em;vertical-align:-.45em;flex:none">';
+  return '<svg class="simge" viewBox="0 0 24 24" width="1.25em" height="1.25em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="vertical-align:-.25em;flex:none">' + SIMGE[ad] + '</svg>'; }
+/* bitiş ekranının büyük simgesi: kusursuz → madalya, geçti → kupa, kaldı → yeniden (oyunlarda roket: güzel başlangıç) */
+function bitisSimge(ust, kusursuz, gecti, yoksa) { const d = document.createElement('div'); d.className = 'bitsim'; d.innerHTML = simge(kusursuz ? 'madalya' : gecti ? 'kupa' : yoksa || 'yeniden'); ust.append(d); return d; }
 function simgeli(b, ad, yazi) { b.innerHTML = simge(ad); if (yazi) { const s = document.createElement('span'); s.textContent = ' ' + yazi; b.append(s); } return b; }
