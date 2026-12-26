@@ -19,10 +19,13 @@ def dizin():
             if len(l)==5 and int(l[2])+int(l[3])<=b: V[(l[0],int(l[1]))]=(int(l[2]),int(l[3]),int(l[4]))
     return V
 def cevir():
-    if not os.path.exists('/tmp/pakla'): subprocess.run(['gcc','-O3','-march=native','-DKISA=28000','-DUZUN=22000','-o','/tmp/pakla',D+'kabuk/ses/pakla.c','-lopus','-lmpg123','-lm'],check=True)
+    # ana sesler 28/22 kbit; öbür üç İngilizce okuyucu (1–3) 20 kbit: PESQ 4,20 → 4,15, boyut üçte bir küçük (26.12 ölçümü)
+    for ad,k,u in(('/tmp/pakla',28000,22000),('/tmp/pakla20',20000,20000)):
+        if not os.path.exists(ad): subprocess.run(['gcc','-O3','-march=native',f'-DKISA={k}',f'-DUZUN={u}','-o',ad,D+'kabuk/ses/pakla.c','-lopus','-lmpg123','-lm'],check=True)
     G,V=gereken(),dizin(); yf=D+'kabuk/ses/yenile.txt'; YN={(l.split()[0],int(l.split()[1])) for l in open(yf) if l.strip()} if os.path.exists(yf) else set(); L=[k for k in G if k not in V or k in YN];   # onarılan sesin karması aynı kalır: yeniden çevrilip sona eklenir, dizinde son kayıt geçerlidir
     print('gereken',len(G),'çevrilecek',len(L),flush=True)
-    if L: open('/tmp/pak_liste','w').write(''.join(f'{h} {n} {G[(h,n)]}\n' for h,n in L)); subprocess.run(['nice','-n','15','/tmp/pakla',O,'/tmp/pak_liste'],check=True)
+    for ad,Q in(('/tmp/pakla',[k for k in L if k[1] not in(1,2,3)]),('/tmp/pakla20',[k for k in L if k[1] in(1,2,3)])):
+        if Q: open('/tmp/pak_liste','w').write(''.join(f'{h} {n} {G[(h,n)]}\n' for h,n in Q)); subprocess.run(['nice','-n','15',ad,O,'/tmp/pak_liste'],check=True)
     if YN: os.remove(yf)
 def paket(h):
     os.makedirs(h,exist_ok=True); G,V=gereken(),dizin(); e=[k for k in G if k not in V]; K=sorted((k for k in G if k in V),key=lambda k:(bytes.fromhex(k[0]),k[1])); y=0; R=[]
