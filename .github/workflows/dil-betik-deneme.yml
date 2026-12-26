@@ -1,0 +1,27 @@
+name: Dil programı betik denemesi
+# "Gemini resimleri.bat" gerçek Windows PowerShell'de, sahte bir yerel sunucuyla denenir (Google'a bağlanmaz, anahtar yoktur)
+on:
+  push:
+    branches: [dil-programi]
+    paths: ['indirici/gemini-resimleri.bat', 'indirici/sinama/**']
+permissions: { contents: read }
+jobs:
+  windows:
+    runs-on: windows-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false, sparse-checkout-cone-mode: false, sparse-checkout: "/indirici/", filter: 'blob:none' }
+      - run: python -m pip install -q pillow
+      - name: Dene
+        shell: bash
+        env: { SINAMA_ADRES: 'http://127.0.0.1:8791/', PYTHONUTF8: '1' }
+        run: |
+          python indirici/sinama/sunucu.py & sleep 3
+          mkdir masa; export SINAMA_KLASOR="$(cygpath -w "$PWD/masa")"; cp indirici/gemini-resimleri.bat "masa/Gemini resimleri.bat"
+          kos() { (cd masa; echo | cmd //c "Gemini resimleri.bat") | tail -n "$1"; }
+          SINAMA_ANAHTAR1=bedava SINAMA_ANAHTAR2=para SINAMA_YANIT=H kos 36
+          SINAMA_ANAHTAR1= SINAMA_ANAHTAR2=para SINAMA_SINIR=1,5 SINAMA_YANIT=E kos 12
+          ls -la masa "masa/Gemini Resimleri" | head -20
+          python -c "import glob;from PIL import Image;L=glob.glob('masa/Gemini Resimleri/*');print(len(L),{(Image.open(y).size,Image.open(y).format) for y in L})"
+          python -c "import zipfile;z=zipfile.ZipFile('masa/Gemini Resimleri 1.zip');print(z.testzip(),len(z.namelist()),z.namelist()[:3])"
