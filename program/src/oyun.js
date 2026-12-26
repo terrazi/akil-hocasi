@@ -15,7 +15,7 @@ const OY = (function () {
   }
   /* yalnız resme bakılarak ayırt edilemeyen kişi yüzleri (avukat, müdür, sekreter…): sözlükte ve derste görünür, "resim → sözcük" sorusunda kullanılmaz */
   const BELIRSIZ = {}; [95, 99, 107, 109, 110, 113, 114, 115, 127, 132, 144, 149, 151, 157, 159, 160, 161, 162, 172, 173, 174, 175, 177, 178, 180, 184, 192, 193, 195, 196, 197, 200, 206, 209, 212, 222, 225, 258, 271, 276, 283].forEach(function (n) { BELIRSIZ[n] = 1; });
-  const net = function (r) { const m = r && /yuz-(\d+)\.webp$/.exec(r); return !!r && !(m && (+m[1] > 288 || BELIRSIZ[+m[1]])) && !/g-(oda|mobilya|kapusonlu|derskitabi|ogun|etlipilav|cerez|tarcinlicorek|pulbiber|cigtavuk|peynirlitost|cezve|posetcay|cikolataparca|dilimekmek|zeytinyagi|tart|cuval|danaeti)\.webp$/.test(r); };
+  const net = function (r) { const m = r && /yuz-(\d+)\.webp$/.exec(r); return !!r && !(m && (+m[1] > 288 || BELIRSIZ[+m[1]])) && !/g-(manzara|tatil|patika|tarih|geometri|dusunmek|derscalismak|bina|alisveris|pus|yagmuryagiyor|karyagiyor|oda|mobilya|kapusonlu|derskitabi|ogun|etlipilav|cerez|tarcinlicorek|pulbiber|cigtavuk|peynirlitost|cezve|posetcay|cikolataparca|dilimekmek|zeytinyagi|tart|cuval|danaeti)\.webp$/.test(r); };
   const DUZ = [['a1'], ['a1', 'a2'], ['a2', 'b1'], ['b1', 'b2'], ['c1', 'c2']];
   /* dereceye uygun havuz; o: { resim, ses, tek (harf oyunu: tek sözcük), en, cok (harf sayısı) }. Yeterince yoksa koşul gevşer */
   function havuz(L, dil, d, o) {
