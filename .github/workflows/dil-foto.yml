@@ -10,12 +10,12 @@ concurrency: { group: dil-foto, cancel-in-progress: false }
 jobs:
   foto:
     runs-on: ubuntu-24.04
-    timeout-minutes: 170
+    timeout-minutes: 340
     steps:
       - uses: actions/checkout@v4
         with: { persist-credentials: false, sparse-checkout-cone-mode: false, sparse-checkout: "/gorsel_uzak/", filter: 'blob:none', path: depo }
       - name: Topla
-        env: { GH_TOKEN: '${{ github.token }}', DAL: dil-foto-gecici }
+        env: { GH_TOKEN: '${{ github.token }}', DAL: dil-foto-gecici, PEXELS_KEY: '${{ secrets.PEXELS_KEY }}', PIXABAY_KEY: '${{ secrets.PIXABAY_KEY }}' }
         run: |
           set -eo pipefail
           python3 -m pip install -q --break-system-packages pillow
@@ -26,4 +26,5 @@ jobs:
           gonder() { git add -A; git commit -qm "$1" || return 0; git push -q origin "HEAD:refs/heads/$DAL"; }
           if [ "$IS" = al ]; then python3 ../depo/gorsel_uzak/foto.py al; gonder "secilenler"; exit 0; fi
           if [ "$IS" = oi ]; then python3 ../depo/gorsel_uzak/foto_oi.py; gonder "oi aday"; exit 0; fi   # kullanıcı yönergesi 26.12 23:19
+          if [ "$IS" = px ]; then for ((b=BAS; b<SON; b+=48)); do python3 ../depo/gorsel_uzak/foto_px.py $b $((b+48)); gonder "px $b"; done; exit 0; fi
           for ((b=BAS; b<SON; b+=48)); do python3 ../depo/gorsel_uzak/foto.py ara $b $((b+48)); gonder "aday $b"; done
