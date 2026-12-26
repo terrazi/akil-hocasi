@@ -1,0 +1,282 @@
+@ 1
+tablo: Kim konuşuyor?|Zamir;Etkisi|{მე};sorumluluk bende|{ჩვენ};okur yanımda|{ადამიანი};genel doğru|{ამბობენ};uzak, belki kuşkulu
+tablo: Kapıyı aralık bırak|Kesin;Aralık|{ყოველთვის};{ხშირად}|{ყველა};{ბევრი}|{არასოდეს};{იშვიათად}|{აუცილებლად};{ალბათ}
+anlat: Kesin sözcük okuru sınar: “Herkes ...” dersen okur kendine bakar, uymuyorsa seni bırakır. Sağ sütun ona yer açar. Yeni köşe yazarı Salome bunu yazı işlerinde öğreniyor:
+yanlis: {ჩვენ გიყვარს ზამთარი.}|{ჩვენ გვიყვარს ზამთარი.}|“biz”: {გვ-}
+yanlis: {ადამიანი უნდა დასვენება.}|{ადამიანს უნდა დასვენება.}|{უნდა} (istiyor): isteyen {-ს}
+soz: სიცივე = soğuk (ad)
+soz: აუცილებლად = mutlaka
+soz: უკეთესი = daha iyi
+soz: წაიკითხავს = okuyacak
+soz: სვეტი = sütun; köşe (gazetede)
+soz: სიმართლე = gerçek, doğruluk
+soz: გვეჩქარება = acelemiz var
+orn: ზამთარი ბევრს უყვარს. = Kışı çok kişi sever.
+orn: ჩვენ ხშირად გვეჩქარება. = Sık sık acelemiz olur.
+orn: ეს სვეტი აუცილებლად წაიკითხე! = Bu köşeyi mutlaka oku!
+kon: რედაქტორი: ჩვენ ყველას გვიყვარს ზამთარი? მე არ მიყვარს. = “Hepimiz kışı severiz” mi? Ben sevmem.
+kon: სალომე: მაშინ: ზამთარი ბევრს უყვარს? = O zaman: “Kışı çok kişi sever” mi?
+kon: რედაქტორი: უკეთესია. და შენ? = Daha iyi. Ya sen?
+kon: სალომე: მე ... თოვლი მიყვარს, სიცივე არა. = Ben ... karı severim, soğuğu değil.
+kon: რედაქტორი: აი, ეს დაწერე! = İşte bunu yaz!
+kon: სალომე: მაგრამ ეს მხოლოდ ჩემზეა. = Ama bu yalnızca benimle ilgili.
+kon: რედაქტორი: სწორედ ამიტომ წაიკითხავს ყველა. = Tam da bu yüzden herkes okuyacak.
+kon: სალომე: ყველა? = Herkes mi?
+kon: რედაქტორი: ... ბევრი. მართალი ხარ. = ... Birçok kişi. Haklısın.
+[dene]
+sec|{ყოველთვის} sözcüğünün “aralık” karşılığı hangisidir?|{ხშირად}|{აუცილებლად};{არასოდეს};{ყველა}|sık sık
+sec|Salome sonunda editöre ne öğretti?|“Herkes” dememeyi|Kışı sevmeyi;Kısa yazmayı;Soru sormayı|{... ბევრი}
+[test]
+esle|Kesini aralıkla eşleştir.|{ყოველთვის}={ხშირად};{ყველა}={ბევრი};{არასოდეს}={იშვიათად};{აუცილებლად}={ალბათ}||Ölçülü dil
+sirala|“Kışı çok kişi sever.”|{ზამთარი ბევრს უყვარს.}|{ყველას}|{ბევრს}
+sec|“Acelemiz var.” hangisidir?|{გვეჩქარება.}|{მეჩქარება.};{ეჩქარება.};{გეჩქარება.}|{გვ-}
+
+@ 2
+tablo: Bağın işi|Bağ;Ne yapar?|{კერძოდ};örnekle daraltır|{სხვა სიტყვებით};başka sözle söyler|{შესაბამისად};sonuca bağlar|{ერთი სიტყვით};özetler|{სხვათა შორის};araya bir not sokar
+tablo: Eski – yeni zinciri|Cümlenin başı (eski);Sonu (yeni)|{დილით};{წერილი მოვიდა}|{წერილში};{ერთი სიტყვა ეწერა}|{ეს სიტყვა};{„კი“ იყო}
+anlat: Zincir kuralı: Bir cümlenin sonu, sonrakinin başı olur. Altı cümlelik bu küçük parçada her halkayı parmağınla göster (bu ders için yazıldı):
+oku: დილით წერილი მოვიდა. = Sabah bir mektup geldi.
+oku: წერილში მხოლოდ ერთი სიტყვა ეწერა. = Mektupta yalnızca bir sözcük yazılıydı.
+oku: ეს სიტყვა „კი“ იყო. = O sözcük “evet”ti.
+oku: „კი“ მოკლე პასუხია, მაგრამ მას ოცი წელი ვუცდიდი. = “Evet” kısa bir yanıttır, ama onu yirmi yıl bekledim.
+oku: ოცი წლის წინ ერთი კითხვა დავწერე. = Yirmi yıl önce bir soru yazmıştım.
+oku: კითხვა, სხვათა შორის, აღარ მახსოვს. = Soruyu, bu arada, artık anımsamıyorum.
+soz: ვუცდიდი = (onu) bekliyordum
+soz: სხვათა შორის = bu arada, laf arasında
+soz: ჯაჭვი = zincir
+soz: რგოლი = halka
+soz: წლის წინ = yıl önce
+soz: მოკლე = kısa
+yanlis: {ოცი წელი წინ}|{ოცი წლის წინ}|{წინ} (önce): {-ის}
+yanlis: {ერთი სიტყვაში, კარგად ვარ.}|{ერთი სიტყვით, კარგად ვარ.}|“kısacası”: {-ით}
+orn: ხუთი წლის წინ აქ ტყე იყო. = Beş yıl önce burada orman vardı.
+orn: სხვათა შორის, დედამ დარეკა. = Bu arada, annen aradı.
+orn: ერთი სიტყვით, ყველაფერი კარგადაა. = Kısacası her şey yolunda.
+[dene]
+sec|Son cümlenin şakası nedir?|Yanıt geldi, soru unutuldu.|Mektup boştu.;Yanıt “hayır”dı.;Mektup yanlış adrese geldi.|{აღარ მახსოვს}
+sec|“Beş yıl önce” hangisidir?|{ხუთი წლის წინ}|{ხუთი წელი წინ};{ხუთ წელში};{ხუთი წლის შემდეგ}|{-ის წინ}
+[test]
+sirala|“Bu arada, annen aradı.”|{სხვათა შორის, დედამ დარეკა.}|{მამამ}|{სხვათა შორის}
+esle|Bağı işiyle eşleştir.|{კერძოდ}=daraltır;{ერთი სიტყვით}=özetler;{შესაბამისად}=sonuç;{სხვათა შორის}=ara not||İplikler
+sec|Zinciri sürdüren cümle hangisidir? {ეზოში ხე დგას. ___}|{ხეზე ჩიტი ზის.}|{ხვალ კვირაა.};{ჩემს ძმას ათი წელი აქვს.};{ზღვა შორსაა.}|eski → yeni
+
+@ 3
+tablo: ... seven: {-მოყვარე}|Sözcük;Türkçe|{სტუმართმოყვარე};konuksever|{ცნობისმოყვარე};meraklı|{შრომისმოყვარე};çalışkan|{მშვიდობისმოყვარე};barışsever
+tablo: {აზრი} neler yapar?|Kalıp;Türkçe|{ჩემი აზრით};bence|{აზრი აქვს};anlamı var, değer|{აზრი არ აქვს};boşuna|{აზრი შეიცვალა};düşüncesini değiştirdi
+anlat: {შრომა} emek, {მშვიდობა} barıştır: Çalışkan “emek seven”, barışsever “barış seven”dir. Bu kalıbı bilince yeni sözcükleri kendin çözersin.
+anlat: Zevk tartışılır mı? İki arkadaş müzede mavi bir karenin önünde:
+yanlis: {შენ ცნობისმოყვარე არის.}|{შენ ცნობისმოყვარე ხარ.}|sen: {ხარ}
+yanlis: {გემოვნება არ ხარ.}|{გემოვნება არ გაქვს.}|“zevkin yok”: {გაქვს}
+soz: კვადრატი = kare
+soz: ცნობისმოყვარე = meraklı
+soz: შრომისმოყვარე = çalışkan
+soz: მშვიდობისმოყვარე = barışsever
+soz: ნუ შეეხებით = dokunmayın
+soz: სველი საღებავი = yaş boya
+soz: შეიცვალა = değiştirdi (kendi ...); değişti
+orn: ჩემი ძმა შრომისმოყვარეა. = Kardeşim çalışkandır.
+orn: კამათს აზრი არ აქვს. = Tartışmanın anlamı yok.
+orn: სურათებს ნუ შეეხებით! = Resimlere dokunmayın!
+kon: მაკა: ეს რა არის? ლურჯი კვადრატი? = Bu ne? Mavi bir kare mi?
+kon: ირაკლი: ჩემი აზრით, ზღვაა. = Bence deniz.
+kon: მაკა: ჩემი აზრით, კედელია. = Bence duvar.
+kon: ირაკლი: გემოვნება არ გაქვს. = Zevkin yok.
+kon: მაკა: მაქვს, მაგრამ ცნობისმოყვარეც ვარ. ქვემოთ რა წერია? = Var, ama meraklıyım da. Altında ne yazıyor?
+kon: ირაკლი: სველი საღებავი. ნუ შეეხებით. = Yaş boya. Dokunmayın.
+kon: მაკა: ესე იგი, ეს სურათი არ არის? = Yani bu bir tablo değil mi?
+kon: ირაკლი: ... ახალი კედელია. აზრი შევიცვალე. = ... Yeni bir duvar. Düşüncemi değiştirdim.
+soz: კამათი = tartışma
+[dene]
+sec|{შრომა} (emek) + {მოყვარე} → kim?|{შრომისმოყვარე}|{შრომმოყვარე};{მშრომელობა};{შრომისგარეშე}|{-ის-}
+sec|Tartışmayı kim kazandı?|Merak edip yazıya bakan|Daha çok konuşan;Denizi seven;Kimse|{ცნობისმოყვარე}
+[test]
+esle|Sözcüğü eşleştir.|{სტუმართმოყვარე}=konuksever;{ცნობისმოყვარე}=meraklı;{შრომისმოყვარე}=çalışkan;{მშვიდობისმოყვარე}=barışsever||{-მოყვარე}
+sirala|“Tartışmanın anlamı yok.”|{კამათს აზრი არ აქვს.}|{აზრით}|{აზრი არ აქვს}
+sec|“Dokunmayın!” hangisidir?|{ნუ შეეხებით!}|{ნუ შეეხები!};{არ შეეხო!};{შეეხეთ!}|siz + {ნუ}
+
+@ 4
+tablo: Üç dakika nasıl bölünür?|Süre;İş|ilk 20 saniye;küçük bir sahne|sonraki 100 saniye;düşünce, bir örnek|40 saniye;karşı ses|son 20 saniye;dinleyene bir soru
+anlat: Sunuş bitince asıl sınav başlar: sorular. Anaʼnın “Kuyruk” denemesine salondan bir el kalkıyor. Kısa, dürüst yanıtlara dikkat:
+yanlis: {რიგზე ვდგავარ.} (kuyruktayım)|{რიგში ვდგავარ.}|kuyrukta: {-ში}
+yanlis: {კიდევ ერთი კითხვები}|{კიდევ ერთი კითხვა}|{ერთი} + tekil
+soz: ითმენთ = sabrediyorsunuz
+soz: მოთმინება = sabır
+soz: მოითმინე = sabret
+soz: ვაკვირდები = gözlemliyorum
+soz: აბაზანა = banyo
+soz: საუბარი = sohbet, konuşma
+soz: ლოდინი = bekleyiş
+orn: ერთი საათია, რიგში ვდგავარ. = Bir saattir kuyruktayım.
+orn: ცოტა მოითმინე! = Biraz sabret!
+orn: კიდევ ერთი კითხვა მაქვს. = Bir sorum daha var.
+kon: მსმენელი: თქვენი ესე რიგზეა. თქვენ თვითონ ითმენთ? = Denemeniz kuyruk üzerine. Siz kendiniz sabreder misiniz?
+kon: ანა: არა. ამიტომ ვაკვირდები. = Hayır. Bu yüzden gözlemliyorum.
+kon: მსმენელი: ყველაზე გრძელი რიგი სად ნახეთ? = En uzun kuyruğu nerede gördünüz?
+kon: ანა: ბაბუაჩემის სახლში, აბაზანასთან. მას ექვსი და ჰყავდა. = Dedemin evinde, banyonun önünde. Altı kız kardeşi vardı.
+kon: მსმენელი: და რიგში რა ისწავლეთ? = Kuyrukta ne öğrendiniz?
+kon: ანა: რომ ლოდინი საუბარიც შეიძლება იყოს. = Bekleyişin bir sohbet de olabileceğini.
+kon: მსმენელი: მადლობა. კიდევ ერთი კითხვა ... = Teşekkürler. Bir soru daha ...
+kon: გიგა: ბატონო, რიგია! = Beyefendi, sıra var!
+[dene]
+sec|{„ბატონო, რიგია!“} şakası nerede?|Kuyruk üzerine konuşurken sırayı unutmuş.|Dinleyici geç kalmış.;Ana kızmış.;Salon boşmuş.|konu ile durum aynı
+sec|Ana neden dürüst görünüyor?|{„არა. ამიტომ ვაკვირდები.“}|{„მადლობა.“};{„კიდევ ერთი კითხვა ...“};{„რიგია!“}|kusurunu söylüyor
+[test]
+sirala|“Bir sorum daha var.”|{კიდევ ერთი კითხვა მაქვს.}|{პასუხი}|{კიდევ}
+sec|“Kuyruktayım.” hangisidir?|{რიგში ვდგავარ.}|{რიგზე ვდგავარ.};{რიგს ვდგავარ.};{რიგით ვდგავარ.}|{-ში}
+dinle|{ცოტა მოითმინე!}|Biraz sabret!|Biraz ye!;Hemen gel!;Az konuş!|{მოთმინება}
+
+@ 5
+tablo: Denemenin yürüyüşü|Adım;Eski bilet|küçük olay;{ბილეთი იდო}|soru;{წავიდა? დარჩა?}|genel düşünce;{ადამიანს უყვარს ის, რაც სხვას დარჩა}|şaşırtan son;{ჩემი ბილეთი ჩავდე}
+anlat: Kitapların içinde başkalarının izleri uyur. İkinci bir deneme oku (bu ders için yazıldı); bu kez bir kitaplıkta:
+oku: ბიბლიოთეკაში ერთი წიგნი ვიპოვე. ოცდაათი წელი არავის წაუღია. = Kitaplıkta bir kitap buldum. Otuz yıldır kimse almamış.
+oku: ბოლო თარიღის გვერდით სახელი ეწერა: „ლია“. = Son tarihin yanında bir ad yazılıydı: “Lia”.
+oku: გვერდებს შორის ბილეთი იდო: ბათუმი, მეორე ვაგონი. = Sayfaların arasında bir bilet duruyordu: Batum, ikinci vagon.
+oku: წავიდა? დარჩა? ნუთუ მატარებელზე დააგვიანდა? = Gitti mi? Kaldı mı? Yoksa treni mi kaçırdı?
+oku: ადამიანს უყვარს ის, რაც სხვას დარჩა. = İnsan, başkasından kalanı sever.
+oku: წიგნი ბოლომდე წავიკითხე, ბილეთი კი თავის ადგილას დავტოვე. = Kitabı sonuna dek okudum, bileti ise yerinde bıraktım.
+oku: გვერდით ჩემი ბილეთი ჩავდე. = Yanına kendi biletimi koydum.
+oku: იქნებ ოცდაათი წლის შემდეგ ვინმემ იკითხოს: წავიდა? დარჩა? = Belki otuz yıl sonra biri sorar: Gitti mi? Kaldı mı?
+soz: წაუღია = (meğer) almış, götürmüş
+soz: შორის = arasında
+soz: ჩავდე = (içine) koydum
+soz: იკითხოს = sorsun
+soz: დააგვიანდა = geç kaldı
+soz: თავის ადგილას = yerinde, yerine
+soz: დავტოვე = bıraktım
+yanlis: {გვერდები შორის}|{გვერდებს შორის}|{შორის}: {-ს}
+yanlis: {მე ბილეთი დატოვა.}|{მე ბილეთი დავტოვე.}|ben: {დავ-...-ე}
+orn: ორ სახლს შორის ერთი ხე დგას. = İki evin arasında bir ağaç duruyor.
+orn: წიგნი თავის ადგილას დადე. = Kitabı yerine koy.
+orn: ეს წიგნი არავის წაუღია. = Bu kitabı kimse almamış.
+[dene]
+sec|Yazar neden kendi biletini de koydu?|Soruyu geleceğe bıraktı.|Bileti eskiydi.;Liaʼyı tanıyordu.;Kitabı satacaktı.|{იქნებ ... იკითხოს}
+sec|Denemenin “genel düşünce” cümlesi hangisidir?|{ადამიანს უყვარს ის, რაც სხვას დარჩა.}|{წავიდა? დარჩა?};{ჩემი ბილეთი ჩავდე.};{სახელი ეწერა: „ლია“.}|{ადამიანს ...}
+[test]
+sirala|“Kitabı yerine koy.”|{წიგნი თავის ადგილას დადე.}|{აიღე}|{თავის ადგილას}
+sec|“İki evin arasında” hangisidir?|{ორ სახლს შორის}|{ორი სახლი შორის};{ორ სახლზე შორის};{ორი სახლის შორის}|{-ს შორის}
+dinle|{ბილეთი თავის ადგილას დავტოვე.}|Bileti yerinde bıraktım.|Biletim yerinde yoktu.;Biletle yerime oturdum.;Bileti ona verdim.|{დავტოვე}
+
+@ 6
+tablo: Eleştirinin üç işi|İş;Soru|betimlemek;{რა არის?}|yorumlamak;{რას ნიშნავს?}|değerlendirmek;{რა ღირებულება აქვს?}
+anlat: Eski gazeteler bugün ekranda. Kato ile dedesi, büyük dedenin adını arıyor (bu konuşma ders için yazıldı):
+kon: კატო: ბაბუ, აქ ჩვენი გვარია! = Dede, burada bizim soyadımız var!
+kon: ბაბუა: სად? = Nerede?
+kon: კატო: ეკრანზე. ათას ცხრაას ოცი წლის გაზეთია. = Ekranda. 1920 yılının gazetesi.
+kon: ბაბუა: რა წერია? რამე მნიშვნელოვანი? = Ne yazıyor? Önemli bir şey mi?
+kon: კატო: დაიკარგა ყვითელი ძაღლი, სახელად პროფესორი. = Sarı bir köpek yitmiştir, adı Profesör.
+kon: ბაბუა: აა! ესე იგი, პროფესორი ძაღლი იყო! მე კი მეგონა, ბიძა! = Ha! Demek Profesör köpekmiş! Ben de amca sanıyordum!
+kon: კატო: და იპოვეს? = Peki bulmuşlar mı?
+kon: ბაბუა: შემდეგი ნომერი გახსენი! = Sonraki sayıyı aç!
+soz: ეკრანი = ekran
+soz: ნომერი = numara; sayı (gazete)
+soz: სახელად = adı ... olan
+soz: მეგონა = sanıyordum
+soz: გახსენი = aç
+soz: გვარი = soyadı
+soz: რამე = bir şey (soruda)
+yanlis: {ძაღლი დაკარგა.} (yitti)|{ძაღლი დაიკარგა.}|“yitti”: {და-ი-}
+yanlis: {ბებია რამე იყიდა?}|{ბებიამ რამე იყიდა?}|Geçmişte yapan: {-მ}
+orn: ფანჯარა გახსენი, ცხელა. = Pencereyi aç, sıcak.
+orn: რამე ხომ არ გინდა? = Bir şey ister misin acaba?
+orn: კატა დაიკარგა, მაგრამ საღამოს დაბრუნდა. = Kedi yitti ama akşam geri döndü.
+kultur: Kita Abaşidzeʼnin kitapları bugün nerede? Eleştirmen, kendi kitaplığını 1918ʼde Tiflisʼte açılan ilk Gürcü üniversitesine bıraktı; üniversite kitaplığı bu armağanla kurulmaya başladı. Eski gazeteleri ise evinden okuyabilirsin: Gürcistan Ulusal Kitaplığıʼnın {„ივერიელი“} adlı sayısal arşivinde 2025ʼin başında beş yüz binden çok belge vardı. Kim bilir, içinde kaç yitik köpek ilanı!
+[dene]
+sec|Dede yıllarca neyi yanlış biliyordu?|Profesörʼün insan olduğunu|Gazetenin adını;Soyadını;Yılı|{მეგონა, ბიძა}
+sec|Kita Abaşidzeʼnin üniversiteye armağanı neydi?|kitapları|evi;gazetesi;ders notları|1918
+[test]
+sirala|“Pencereyi aç, sıcak.”|{ფანჯარა გახსენი, ცხელა.}|{კარი}|{გახსენი}
+esle|Eleştiri işini sorusuyla eşleştir.|betimlemek={რა არის?};yorumlamak={რას ნიშნავს?};değerlendirmek={რა ღირებულება აქვს?};kuşkulanmak={ნუთუ?}||Eleştiri
+sec|“Anahtar yitti.” hangisidir?|{გასაღები დაიკარგა.}|{გასაღები დაკარგა.};{გასაღებმა დაკარგა.};{გასაღებს დაიკარგა.}|{და-ი-}
+
+@ 7|Konuşma|Yuvarlak masa: {რატომ ვჩუმდებით ლიფტში?}
+anlat: Büyük konu gerekmez. Asansörde neden susarız? Üç kişi bunu tartışıyor. Kimin düşüncesi olaydan, kimin düşüncesi ilkeden çıkıyor?
+kon: წამყვანი: დღევანდელი თემა: რატომ ვჩუმდებით ლიფტში? = Bugünkü konu: Asansörde neden susuyoruz?
+kon: თინა: ჩემი აზრით, გვეშინია. უცხო ადამიანი ძალიან ახლოსაა. = Bence korkuyoruz. Yabancı biri çok yakın.
+kon: ოთო: მე სხვანაირად ვფიქრობ. ეს შიში კი არა, ზრდილობაა. = Ben başka türlü düşünüyorum. Bu korku değil, incelik.
+kon: წამყვანი: რას გულისხმობთ? = Ne demek istiyorsunuz?
+kon: ოთო: სხვას სიჩუმეს ვჩუქნით. = Ötekine sessizlik armağan ediyoruz.
+kon: თინა: ლამაზია. მაგრამ ერთხელ ლიფტი გაჩერდა. ოთხნი ვიყავით. = Güzel. Ama bir kez asansör durdu. Dört kişiydik.
+kon: წამყვანი: და რა მოხდა? = Ne oldu?
+kon: თინა: ათ წუთში ერთმანეთის შვილების სახელები ვიცოდით. = On dakikada birbirimizin çocuklarının adlarını biliyorduk.
+kon: ოთო: ესე იგი, ზრდილობა გაფუჭდა? = Yani incelik mi bozuldu?
+kon: თინა: არა, ლიფტი გაფუჭდა. ზრდილობა მერე დაიწყო. = Hayır, asansör bozuldu. İncelik ondan sonra başladı.
+soz: თემა = konu
+soz: ვჩუმდებით = susuyoruz
+soz: ზრდილობა = incelik, görgü
+soz: ვჩუქნით = armağan ediyoruz
+soz: გაფუჭდა = bozuldu
+soz: გვეშინია = korkuyoruz
+soz: სხვანაირად = başka türlü
+soz: გულისხმობთ = demek istiyorsunuz
+tablo: Tartışmanın sözleri|Amaç;Söz|görüş;{ჩემი აზრით, ...}|kibar karşı çıkış;{მე სხვანაირად ვფიქრობ.}|açıklatma;{რას გულისხმობთ?}|örnek;{ერთხელ ...}|bağlama;{ესე იგი, ...}
+tablo: İlke mi, olay mı?|İlkeden;Olaydan|{ეს ზრდილობაა.};{ერთხელ ლიფტი გაჩერდა.}|{ადამიანს სიჩუმე უნდა.};{ოთხნი ვიყავით.}
+anlat: İlke güzel cümle kurar, olay inandırır. En iyi konuşmacı ikisini sırayla kullanır: Önce olay, sonra ondan çıkan ilke. {გულისხმობთ} içinde yine {გული} var: “yüreğinizde ne duyuyorsunuz?”
+yanlis: {ჩვენ მეშინია.}|{ჩვენ გვეშინია.}|“biz”: {გვ-}
+yanlis: {ათი წუთში}|{ათ წუთში}|Sayı da kısalır
+orn: რას გულისხმობ? = Ne demek istiyorsun?
+orn: ჩაიდანი გაფუჭდა. = Çaydanlık bozuldu.
+orn: სახლში ხუთნი ვართ. = Evde beş kişiyiz.
+anlat: Şimdi sen konuş: Gündelik bir tuhaflık seç (Neden kapıda uzun uzun vedalaşırız? Neden gözlük takınca daha iyi duyarız?). Bir olay, bir ilke, bir karşı görüş: üç dakika.
+[dene]
+sec|Oto susmayı neye bağlıyor?|inceliğe|korkuya;yorgunluğa;acele etmeye|{ზრდილობა}
+sec|{რას გულისხმობთ?} ne zaman sorulur?|sözün anlamını açmak için|saati öğrenmek için;vedalaşırken;teşekkür ederken|“Ne demek istiyorsunuz?”
+dinle|{მე სხვანაირად ვფიქრობ.}|Ben başka türlü düşünüyorum.|Ben de öyle düşünüyorum.;Hiç düşünmedim.;Başkası düşünsün.|{სხვანაირად}
+sirala|“Çaydanlık yine bozuldu.”|{ჩაიდანი ისევ გაფუჭდა.}|{ლიფტი}|{გაფუჭდა}
+yaz|“Konu” sözcüğünü Gürcüce yaz.|{თემა}||{თე-მა}
+[test]
+sec|Tinaʼnın son sözü neyi savunuyor?|Gerçek incelik konuşmaktır.|Asansörler kötüdür.;Susmak daha iyidir.;Yabancılar tehlikelidir.|{მერე დაიწყო}
+esle|Amacı sözüyle eşleştir.|görüş={ჩემი აზრით};karşı çıkış={სხვანაირად ვფიქრობ};açıklatma={რას გულისხმობთ?};bağlama={ესე იგი}||Tartışma
+dinle|{სხვას სიჩუმეს ვჩუქნით.}|Ötekine sessizlik armağan ediyoruz.|Ötekiler bizi susturuyor.;Sessizlikten korkuyoruz.;Başkasına çiçek veriyoruz.|{ვჩუქნით}
+sirala|“Evde beş kişiyiz.”|{სახლში ხუთნი ვართ.}|{ხუთი}|{-ნი}
+yaz|“İncelik, görgü” sözcüğünü Gürcüce yaz.|{ზრდილობა}||{ზრდი-ლო-ბა}
+sec|“Korkuyoruz.” hangisidir?|{გვეშინია.}|{მეშინია.};{გეშინია.};{ეშინიათ.}|{გვ-}
+sec|{ერთმანეთი} ne demektir?|birbiri|bir kez;hiç kimse;yalnız başına|karşılıklı
+sec|En inandırıcı sıra hangisidir?|olay → ilke|ilke → ilke;özür → olay;soru → soru|önce göster
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özeti oku. Sonra bugün yanlış sandığın bir şeyi {მეგონა} ile yaz.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Acelemiz var;{გვეჩქარება}|Bu arada;{სხვათა შორის}|Beş yıl önce;{ხუთი წლის წინ}|Boşuna;{აზრი არ აქვს}|Sabret;{მოითმინე}|Ne demek istiyorsun?;{რას გულისხმობ?}|Başka türlü;{სხვანაირად}
+anlat: Çeviri tuzağı: “Düşünmek” ile “sanmak” Gürcücede kesin ayrılır. Kafan çalışıyorsa {ვფიქრობ}; emin değilsen {მგონია}; yanıldığını artık biliyorsan {მეგონა}. “Bugün pazar sanıyordum” {მეგონა, დღეს კვირა იყო}; burada {ვფიქრობდი} dersen hâlâ derin derin düşünüyormuşsun gibi olur.
+yanlis: “Seni evde sanıyordum.” = {ვფიქრობდი, სახლში ხარ.}|“Seni evde sanıyordum.” = {მეგონა, სახლში იყავი.}|yanılgı: {მეგონა}
+orn: მეგონა, დღეს კვირა იყო! = Bugünü pazar sanıyordum!
+orn: ამ წიგნზე რას ფიქრობ? = Bu kitap hakkında ne düşünüyorsun?
+orn: მას თავი ჭკვიანი ჰგონია. = Kendini akıllı sanıyor.
+soz: მგონია = sanıyorum
+soz: ჰგონია = sanıyor
+oku: მწვანე პალტო = Yeşil palto
+oku: ყოველ დილით მეტროში ერთ კაცს ვხედავდი მწვანე პალტოში. = Her sabah metroda yeşil paltolu bir adam görürdüm.
+oku: მეგონა, მასწავლებელი იყო: სულ წიგნს კითხულობდა. = Öğretmen sanıyordum: Hep kitap okurdu.
+oku: მერე მეგონა, მარტოხელა იყო: არასოდეს იღიმოდა. = Sonra yalnız yaşayan biri sandım: Hiç gülümsemezdi.
+oku: ერთ დილას მან წიგნი დახურა და მკითხა: „თქვენ ჟურნალისტი ხართ?“ = Bir sabah kitabı kapattı ve bana sordu: “Siz gazeteci misiniz?”
+oku: „სულ მიყურებთ და რაღაცას წერთ. მეგონა, ჩემზე წერდით.“ = “Hep bana bakıp bir şey yazıyorsunuz. Benim hakkımda yazdığınızı sanıyordum.”
+oku: გავწითლდი. რვეულში მართლაც მწვანე პალტო ეწერა. = Kızardım. Defterde gerçekten yeşil palto yazılıydı.
+oku: „მე მზარეული ვარ“, გაიცინა მან. „ეს კი რეცეპტების წიგნია.“ = “Ben aşçıyım,” diye güldü. “Bu da yemek tarifleri kitabı.”
+soz: მარტოხელა = yalnız yaşayan
+soz: იღიმოდა = gülümserdi
+soz: მზარეული = aşçı
+soz: რეცეპტი = tarif; reçete
+soz: პალტო = palto
+soz: გავწითლდი = kızardım
+anlat: Yazma görevi: Aynı sahneyi yeşil paltolu adamın köşe yazısı olarak yaz. Altı cümle; üç kez {მეგონა} kullan, üçü de yanlış çıksın.
+[dene]
+sec|Öyküde kim yanılıyor?|ikisi de|yalnız anlatıcı;yalnız aşçı;hiç kimse|{მეგონა} iki ağızda
+sec|“Seni doktor sanıyordum.” hangisidir?|{მეგონა, ექიმი იყავი.}|{ვფიქრობ, ექიმი ხარ.};{ვიცოდი, ექიმი იყავი.};{მინდოდა, ექიმი იყო.}|{მეგონა}
+sirala|“Bu kitap hakkında ne düşünüyorsun?”|{ამ წიგნზე რას ფიქრობ?}|{გგონია}|{ფიქრობ}
+yaz|“Aşçı” sözcüğünü Gürcüce yaz.|{მზარეული}||{მზა-რე-უ-ლი}
+dinle|{მას თავი ჭკვიანი ჰგონია.}|Kendini akıllı sanıyor.|Çok akıllı biridir.;Başı ağrıyor.;Seni akıllı sanıyor.|{თავი ... ჰგონია}
+[test]
+sec|Öykünün düşüncesi hangisidir?|Bakan da bakılır.|Aşçılar okumaz.;Metro kalabalıktır.;Yeşil güzeldir.|iki gözlemci
+sirala|“Her sabah metroda bir adam görürdüm.”|{ყოველ დილით მეტროში ერთ კაცს ვხედავდი.}|{საღამოს}|{ვხედავდი}
+dinle|{მეგონა, ჩემზე წერდით.}|Benim hakkımda yazdığınızı sanıyordum.|Bana yazdığınızı biliyordum.;Benim için yazın.;Bana hiç yazmadınız.|{მეგონა}
+esle|“Sanmak – düşünmek”i eşleştir.|{ვფიქრობ}=kafam çalışıyor;{მგონია}=emin değilim;{მეგონა}=yanılmışım;{ვიცი}=eminim||Dört derece
+yaz|“Sanıyordum” sözcüğünü Gürcüce yaz.|{მეგონა}||{მე-გო-ნა}
+sec|{მარტოხელა} kimdir?|yalnız yaşayan|yorgun olan;gazeteci;hep gülen|{მარტო}
+sec|Boşluğa ne gelir? {ორი ___ წინ დავიბადე.} (yüzyıl değil, yıl!)|{წლის}|{წელი};{წელს};{წლით}|{-ის წინ}
+sec|{რეცეპტი} hem mutfakta hem nerede geçer?|eczanede|metroda;gazetede;bankada|tarif – reçete
+
+@@
+sec|“Kısacası her şey yolunda.”|{ერთი სიტყვით, ყველაფერი კარგადაა.}|{ერთი სიტყვა, ყველაფერი კარგადაა.};{ერთხელ, ყველაფერი კარგადაა.};{ერთ სიტყვაში, ყველაფერი კარგადაა.}|{-ით}
+sirala|“Üç yıl önce burada ev vardı.”|{სამი წლის წინ აქ სახლი იყო.}|{შემდეგ}|{წლის წინ}
+dinle|{მეგონა, დღეს კვირა იყო!}|Bugünü pazar sanıyordum!|Bugün gerçekten pazar!;Pazar gününü severim!;Pazar günü geldi!|{მეგონა}
+sec|{ცნობისმოყვარე} kimdir?|meraklı|çalışkan;konuksever;umursamaz|{ცნობა} + {მოყვარე}
+yaz|“Sohbet” sözcüğünü Gürcüce yaz.|{საუბარი}||{სა-უ-ბა-რი}

@@ -1,0 +1,299 @@
+@ 1
+tablo: Leave it out, or replace it?|Tool;Example|atma;{She ordered tea, and I coffee.}|{to} ile atma;{You can stay if you want to.}|{one, ones};{a red pen and two blue ones}|{do so};{Please do so quietly.}|{so / not};{I hope so. I hope not.}
+tablo: Short answers with so and not|Verb;Yes / No|{hope};{I hope so. / I hope not.}|{think};{I think so. / I don't think so.}|{be afraid};{I'm afraid so. / I'm afraid not.}|{guess};{I guess so. / I guess not.}
+anlat: {I'm afraid so} üzülerek “evet”, {I'm afraid not} üzülerek “hayır” demektir. Bir sözcükle hem yanıt hem duygu verirsin.
+anlat: Birbirini kırk yıldır tanıyan iki kişi cümle kurmaz, parça söyler. Kahvaltı masasında:
+yanlis: {I hope it.} (umarım öyledir)|{I hope so.}|bütün cümlenin yeri: {so}
+yanlis: {I'd like a tea, a hot.}|{I'd like a tea, a hot one.}|sıfat yalnız kalmaz: {one}
+soz: toast = kızarmış ekmek
+soz: burnt = yanık
+soz: jam = reçel
+soz: guess = tahmin etmek
+soz: I'm afraid so = ne yazık ki evet
+soz: I'm afraid not = ne yazık ki hayır
+soz: usual = her zamanki
+orn: "Is it broken?" "I'm afraid so." = “Kırılmış mı?” “Ne yazık ki evet.”
+orn: I'll have the usual, please. = Her zamankinden lütfen.
+orn: These cups are dirty. Are there any clean ones? = Bu fincanlar kirli. Temiz olan var mı?
+kon: Arthur: Tea? = Çay?
+kon: Peg: Please. = Lütfen.
+kon: Arthur: Toast? = Kızarmış ekmek?
+kon: Peg: If there is any. = Varsa.
+kon: Arthur: There is. Burnt, I'm afraid. = Var. Korkarım yanık.
+kon: Peg: The usual, then. = Her zamanki öyleyse.
+kon: Arthur: Will it rain, do you think? = Sence yağar mı?
+kon: Peg: I hope not. I hope so for the roses. = Umarım yağmaz. Güller içinse umarım yağar.
+kon: Arthur: Happy? = Mutlu musun?
+kon: Peg: With the toast? = Ekmekten mi?
+kon: Arthur: In general. = Genel olarak.
+kon: Peg: I must be. I've never thought to ask. = Olmalıyım. Sormak hiç aklıma gelmedi.
+[dene]
+sec|{“Is the shop closed?” “I'm ___ so.”} (ne yazık ki evet)|{afraid}|{sorry to};{sad for};{hope}|{I'm afraid so}
+sec|Peg mutluluğunu nasıl anlatıyor?|sormaya gerek duymamasıyla|yanık ekmekle;gülerek;uzun uzun|{I've never thought to ask.}
+[test]
+esle|Yanıtı olumsuzuyla eşleştir.|{I hope so.}={I hope not.};{I think so.}={I don't think so.};{I'm afraid so.}={I'm afraid not.};{I guess so.}={I guess not.}||{so – not}
+sirala|“Temiz olan var mı?” (fincanlar)|{Are there any clean ones?}|{one}|çoğul: {ones}
+sec|{You can go if you ___ .}|{want to}|{want it};{want so};{want go}|{to} yalnız kalır
+
+@ 2
+tablo: The walk of an essay|Step;On an empty chair|nesne;{the fourth chair}|soru;{Is it a sad thing?}|sapma;{the dog? the move?}|anı;{Mother laughing in the rain}|dönüş;{Three of them are ours.}
+tablo: Marks of a wandering mind|Mark;Example|yarım cümle;{Blue once.}|kendine düzeltme;{No, before the dog.}|birden soru;{Four already?}|tire;{But where had she — oh, the keys!}
+anlat: Bilinç akışında noktalama düşüncenin soluğudur: Nokta durur, tire sıçrar, soru işareti geri döner. Yüksek sesle oku; soluğun nerede kesiliyorsa düşünce orada dönüyor demektir.
+anlat: Bir postanede kuyrukta bekleyen birinin aklından geçenler (bu ders için yazıldı). Hangi sıçramanın hangi ipi var, bul:
+yanlis: {Blue once was.} (tam cümle)|{It was blue once.}|tam cümlede özne gerek
+yanlis: {the smell of the bread fresh}|{the smell of fresh bread}|sıfat adın önünde
+soz: queue = kuyruk (sıra)
+soz: stamp = pul|foto/1f4ee
+soz: string = ip
+soz: parcel = koli, paket
+soz: remind = anımsatmak
+soz: forget – forgot = unutmak
+soz: post office = postane
+orn: This song reminds me of you. = Bu şarkı bana seni anımsatıyor.
+orn: There's a long queue at the post office. = Postanede uzun bir kuyruk var.
+orn: I've forgotten the stamps. = Pulları unuttum.
+oku: Six people in front. Seven, with the baby. = Önümde altı kişi. Bebekle yedi.
+oku: Brown paper, string. Who still uses string? Father did. He kept it in a drawer, every piece, tied in little circles. = Kahverengi kâğıt, ip. Hâlâ kim ip kullanır? Babam kullanırdı. Çekmecede saklardı, her parçasını, küçük halkalar yaparak.
+oku: Too short to use, said the label. He had a drawer for that, too. = Etikette “Kullanılamayacak kadar kısa” yazardı. Onun için de bir çekmecesi vardı.
+oku: The baby is looking at me. Hello, baby. Yes, a hat. = Bebek bana bakıyor. Merhaba bebek. Evet, şapka.
+oku: Did I turn off the oven? = Fırını kapattım mı?
+oku: Mother never laughed at the string. When he died she gave me one piece. Too short to use. = Annem ipe hiç gülmezdi. Babam ölünce bana bir parça verdi. Kullanılamayacak kadar kısa.
+oku: "Next, please!" And what was it I came for? = “Sıradaki lütfen!” Peki ben ne için gelmiştim?
+[dene]
+sec|{Did I turn off the oven?} neden araya giriyor?|Düşünce öyle akar.|Postanede fırın var.;Babası fırıncıydı.;Yazar yanılmış.|sıçrama
+sec|Bu parçanın gizli ipi nedir?|babanın sakladığı ip|bebek;pullar;kuyruk|{string}
+[test]
+sirala|“Bu şarkı bana seni anımsatıyor.”|{This song reminds me of you.}|{to}|{remind of}
+sec|{too short ___ use}|{to}|{for};{that};{than}|{too ... to}
+esle|İşareti örneğiyle eşleştir.|yarım cümle={Blue once.};düzeltme={No, before the dog.};ani soru={Four already?};tire={But where had she — oh, the keys!}||Bilinç akışı
+
+@ 3
+tablo: The moment family|Word;Türkçe|{moment};an|{momentary};bir anlık|{momentous};çok önemli|{momentum};hız, ivme
+tablo: Between inside and outside|Word;Where?|{threshold};kapının altı|{windowsill};pencerenin içi|{doorstep};kapı önü basamağı|{hallway};koridor, hol
+anlat: {threshold} gerçek bir eşikten çok eğretileme olarak yaşar: {on the threshold of a new life} (yeni bir yaşamın eşiğinde). Ağrı eşiği de {pain threshold}ʼdur.
+anlat: Eski evini bir günlüğüne gören bir kadın ve evin yeni sahibi, eşikte:
+yanlis: {It was a momentary day for our country.} (çok önemli)|{It was a momentous day for our country.}|{momentary} = bir anlık
+yanlis: {There is a draft from the window.} (İngiliz yazımı)|{There is a draught from the window.}|İngiltereʼde cereyan: {draught}
+soz: momentary = bir anlık
+soz: momentous = çok önemli, tarihî
+soz: doorstep = kapı önü (basamak)
+soz: hallway = koridor, hol
+soz: used to = eskiden -erdi
+soz: shelf – shelves = raf – raflar
+soz: height = boy, yükseklik
+orn: The milk is on the doorstep. = Süt kapının önünde.
+orn: There was a momentary silence. = Bir anlık sessizlik oldu.
+orn: I used to live here. = Eskiden burada yaşardım.
+kon: Owner: Yes? Can I help you? = Evet? Yardımcı olabilir miyim?
+kon: Visitor: I'm sorry. I used to live here. I only wanted to see the door. = Özür dilerim. Eskiden burada yaşardım. Yalnızca kapıyı görmek istemiştim.
+kon: Owner: The door's new, I'm afraid. = Korkarım kapı yeni.
+kon: Visitor: And the threshold? = Ya eşik?
+kon: Owner: That's the old one. There are pencil marks on the wall beside it. We never painted over them. = O eskisi. Yanındaki duvarda kurşun kalem izleri var. Üstlerini hiç boyamadık.
+kon: Visitor: My height. Every birthday. = Boyum. Her doğum günü.
+kon: Owner: "Nell, seven." Is that you? = “Nell, yedi.” Siz misiniz?
+kon: Visitor: I hope so. = Umarım öyledir.
+kon: Owner: Then come in. My son has started a line next to yours. = Öyleyse içeri girin. Oğlum sizinkinin yanına kendi çizgisini başlattı.
+[dene]
+sec|{I hope so.} yanıtı burada neden düşündürücü?|O kızdan geriye ne kaldığını soruyor.|Adını unutmuş.;Ev sahibine kızmış.;Yalan söylüyor.|{Is that you?}
+sec|{a ___ decision} (tarihî, çok önemli)|{momentous}|{momentary};{moment};{monthly}|önemli
+[test]
+sirala|“Eskiden burada yaşardım.”|{I used to live here.}|{living}|{used to}
+esle|Yeri eşleştir.|{threshold}=kapının altı;{windowsill}=pencerenin içi;{doorstep}=kapının önü;{ceiling}=yukarısı||Ev
+dinle|{There was a momentary silence.}|Bir anlık sessizlik oldu.|Uzun süre sustular.;Sessizlik çok önemliydi.;Kimse susmadı.|{momentary}
+
+@ 4
+tablo: Widening the question|Phrase;Türkçe|{Perhaps the real question is ...};belki asıl soru|{I'd put it differently.};ben başka türlü söylerdim|{It cuts both ways.};iki ucu var|{That's one way of looking at it.};bu bir bakış biçimi
+tablo: Room, money, time|A writer needs ...;But ...|{a room};mutfak masasında da yazılır|{silence};en iyi satır gürültüden gelebilir|{time};{the ten minutes before dinner}
+anlat: Bir yazara “Ne zaman yazıyorsun?” diye sorarsan yanıtı seni şaşırtabilir. Hazel bu kez okulda, çocukların sorularını yanıtlıyor:
+yanlis: {Perhaps is the real question this.}|{Perhaps the real question is this.}|{perhaps} sonrası düz sıra
+yanlis: {How many time do you need?}|{How much time do you need?}|sayılmaz: {much}
+soz: author = yazar
+soz: perhaps = belki
+soz: idea = düşünce, fikir
+soz: rubbish = çöp; saçma
+soz: brave = cesur
+soz: finish = bitirmek
+soz: page = sayfa
+orn: How much time do you need? = Ne kadar zamana gereksinimin var?
+orn: That's one way of looking at it. = Bu da bir bakış biçimi.
+orn: Where do you get your ideas? = Düşüncelerini nereden buluyorsun?
+kon: Boy: Where do you get your ideas? = Düşüncelerinizi nereden buluyorsunuz?
+kon: Hazel: From the washing-up, mostly. = Çoğunlukla bulaşıktan.
+kon: Girl: How many words do you write a day? = Günde kaç sözcük yazıyorsunuz?
+kon: Hazel: A thousand. Then I throw away nine hundred. = Bin. Sonra dokuz yüzünü atıyorum.
+kon: Boy: Why don't you just write a hundred? = Neden doğrudan yüz tane yazmıyorsunuz?
+kon: Hazel: Because I don't know which hundred. = Hangi yüz olduğunu bilmediğim için.
+kon: Girl: I've written a story. It's rubbish. = Ben bir öykü yazdım. Berbat.
+kon: Hazel: Good! That's your nine hundred. You're nearly there. = Güzel! O senin dokuz yüzün. Neredeyse vardın.
+soz: washing-up = bulaşık
+soz: throw away = atmak
+soz: nearly = neredeyse
+[dene]
+sec|{I don't know which hundred.} ne anlatır?|İyi sözcük, kötüler yazılınca bulunur.|Saymayı bilmiyor.;Az yazmak iyidir.;Sözlüğü yok.|taslak
+sec|Hazel kızı nasıl yüreklendirdi?|Kötü taslağı yolun parçası sayarak|Öyküyü överek;Ona ödül vererek;Yazmamasını söyleyerek|{You're nearly there.}
+[test]
+sirala|“Düşüncelerini nereden buluyorsun?”|{Where do you get your ideas?}|{when}|{get ideas}
+sec|{___ sugar do you take?}|{How much}|{How many};{How long};{How often}|sayılmaz
+esle|Kalıbı eşleştir.|{I'd put it differently.}=başka türlü söylerdim;{It cuts both ways.}=iki ucu var;{Perhaps the real question is}=belki asıl soru;{That's rubbish.}=bu saçma||Tartışma
+
+@ 5
+tablo: The essay comes home|Place;Sentence|ilk cümle;{There are four chairs, and three of us.}|orta;{An empty one asks a question.}|son cümle;{Three of them are ours.}
+tablo: What the object teaches|Object;Thought|{an empty chair};boşluk da soru sorar|{a pencil mark};büyümek görünür|{a short piece of string};değersiz olanı saklayan sever
+anlat: Komşu kadın o sandalyeyi nasıl gördü? Aynı pazar, kapının öteki yanından (bu ders için yazıldı):
+oku: I had salt. I had two boxes of it. = Tuzum vardı. İki kutu hem de.
+oku: But in a new house you hear every sound, and what I heard was three people laughing. = Ama yeni bir evde her sesi duyarsın ve benim duyduğum, gülen üç kişiydi.
+oku: One does not knock and say, "I heard you laughing." So: salt. = İnsan kapıyı çalıp “Güldüğünüzü duydum” diyemez. Onun için: tuz.
+oku: They were polite, and the kitchen was warm, and I saw there were four chairs. = Naziktiler, mutfak sıcaktı ve dört sandalye olduğunu gördüm.
+oku: I know a chair that is waiting. I have one myself. = Bekleyen bir sandalyeyi tanırım. Bende de bir tane var.
+oku: The brother moved it without a word. It creaked, and so did something in me. = Kardeş tek söz etmeden sandalyeyi çekti. Sandalye gıcırdadı, içimde bir şey de öyle.
+oku: I stayed for an hour and forgot the salt. = Bir saat kaldım ve tuzu unuttum.
+oku: On Monday there was a small packet on my doorstep, and on it, in pencil: "For next Sunday." = Pazartesi kapımın önünde küçük bir paket vardı; üstünde kurşun kalemle şu yazılıydı: “Gelecek pazar için.”
+soz: salt = tuz
+soz: sound = ses
+soz: polite = nazik
+soz: without a word = tek söz etmeden
+soz: packet = küçük paket
+soz: warm = sıcak, ılık
+soz: knock = (kapıyı) çalmak
+yanlis: {I heard three people to laugh.}|{I heard three people laughing.}|{hear somebody -ing}
+yanlis: {He left without to say goodbye.}|{He left without saying goodbye.}|{without} + {-ing}
+orn: I heard somebody singing. = Birinin şarkı söylediğini duydum.
+orn: She left without saying goodbye. = Vedalaşmadan gitti.
+orn: Somebody is knocking. = Biri kapıyı çalıyor.
+[dene]
+sec|Komşu neden tuz istedi?|Kapıyı çalmak için bir neden gerekiyordu.|Tuzu bitmişti.;Yemek yapıyordu.;Tuz ödünç vermişti.|{I had two boxes of it.}
+sec|{He went out without ___ his coat.}|{taking}|{to take};{take};{took}|{without} + {-ing}
+[test]
+sirala|“Birinin şarkı söylediğini duydum.”|{I heard somebody singing.}|{to}|{hear} + {-ing}
+sec|{"For next Sunday."} aslında ne demektir?|Yine gel.|Tuzu pazar geri ver.;Pazar günü kapalıyız.;Tuz pazar günü kullanılır.|örtük çağrı
+esle|Nesneyi düşünceyle eşleştir.|{empty chair}=boşluk soru sorar;{pencil mark}=büyümek görünür;{short string}=değersizi saklayan sever;{salt}=bahane||Deneme
+
+@ 6
+tablo: Mansfield's hat|Moment;What the hat does|{Mother gives it};soruyu örter|{Laura looks in the mirror};yalnız kendini görür|{at the cottage};utandırır
+anlat: Bir yazarın bahçedeki çalışma kulübesi bugün camın ardında. Ziyaretçi soruyor, görevli yanıtlıyor (konuşma ders için yazıldı):
+kon: Visitor: It's so small! And so tidy. = Ne kadar küçük! Ne kadar da derli toplu.
+kon: Guide: It wasn't. There were papers everywhere, they say. = Eskiden öyle değildi. Her yer kâğıt doluymuş.
+kon: Visitor: Is that her desk? = Şu onun masası mı?
+kon: Guide: Yes. But she often wrote in a low chair, with a board on her knees. = Evet. Ama çoğu kez alçak bir koltukta, dizinde bir tahtayla yazarmış.
+kon: Visitor: Then what was the desk for? = Öyleyse masa ne içindi?
+kon: Guide: To put things on. Like everybody's desk. = Üstüne bir şeyler koymak için. Herkesin masası gibi.
+kon: Visitor: And what did she see from here? = Buradan ne görürmüş?
+kon: Guide: A hill, some trees, a church. And the apples falling. = Bir tepe, birkaç ağaç, bir kilise. Bir de düşen elmaları.
+kon: Visitor: I live opposite a car park. = Ben bir otoparkın karşısında oturuyorum.
+kon: Guide: Then write about the car park. = Öyleyse otoparkı yazın.
+soz: tidy = derli toplu
+soz: board = tahta; kurul
+soz: knee = diz
+soz: opposite = karşısında; karşıt
+soz: car park = otopark
+soz: view = manzara; görüş
+soz: lodge = kulübe, küçük ev
+yanlis: {I live opposite of a car park.}|{I live opposite a car park.}|{opposite} edat almaz
+yanlis: {What was the desk?} (ne içindi)|{What was the desk for?}|amaç: {What ... for?}
+orn: What's this button for? = Bu düğme ne işe yarıyor?
+orn: The bank is opposite the station. = Banka istasyonun karşısında.
+orn: She wrote with the paper on her knees. = Kâğıdı dizine koyup yazdı.
+kultur: Virginia Woolf “bir yazara kendine ait bir oda gerekir” diye yazmıştı. Onun odası, {Monk's House} adlı köy evinin bahçesinde ahşap bir kulübeydi: önce dönüştürülmüş bir alet barakası, 1934ʼten sonra manzaralı yeni bir yapı. Sabahları bahçeyi geçer, öğlene dek yazardı. Ev de kulübe de bugün ziyaret edilebiliyor. Mansfield ile dost ve rakiptiler; ikisi de küçük bir anın bütün bir yaşamı taşıyabileceğine inanıyordu.
+[dene]
+sec|{Then write about the car park.} öğüdü ne der?|Yazmak için güzel manzara gerekmez.|Taşınmalısın.;Yazmak zordur.;Arabanı buraya bırak.|sıradan olan yeter
+sec|{What are these keys ___ ?} (ne için)|{for}|{of};{to};{at}|{What ... for?}
+[test]
+sirala|“Banka istasyonun karşısında.”|{The bank is opposite the station.}|{from}|{opposite}
+sec|Woolfʼun çalışma yeri neredeydi?|evinin bahçesinde|bir kitaplıkta;Londraʼda bir otelde;bir gemide|{Monk's House}
+esle|Şapkanın işini eşleştir.|{Mother gives it}=soruyu örter;{the mirror}=yalnız kendini görür;{the cottage}=utandırır;{the last words}=yarım kalır||{The Garden Party}
+
+@ 7|Konuşma|A minute about an ordinary thing
+anlat: Radyoda bir oyun: Sıradan bir nesne üzerine bir dakika konuş; duraksama, yineleme, konudan sapma yok! Dinle: Joel nerede takılıyor, sonunda onu ne kurtarıyor?
+kon: Host: Joel, your object is a button. You have one minute, starting now. = Joel, nesnen bir düğme. Bir dakikan var, başladı.
+kon: Joel: A button is a small round thing that, er ... = Düğme küçük yuvarlak bir şeydir ki, şey ...
+kon: Vera: Hesitation! = Duraksama!
+kon: Host: Correct. Try again, Joel. = Doğru. Yeniden dene Joel.
+kon: Joel: There is a tin in my mother's kitchen, and it is full of buttons. = Annemin mutfağında bir teneke kutu var, içi düğme dolu.
+kon: Joel: None of them match. Each one is the last of a family. = Hiçbiri birbirine uymaz. Her biri bir ailenin sonuncusudur.
+kon: Joel: The green one is from the coat she wore on the day I started school. She stood at the gate, waving, and it came off in her hand. = Yeşil olan, okula başladığım gün giydiği paltodan. Kapıda durmuş el sallıyordu, elinde kaldı.
+kon: Vera: Is that ... deviation? = Bu ... konudan sapma mı?
+kon: Host: Is it, Vera? = Öyle mi Vera?
+kon: Vera: ... No. Go on. = ... Hayır. Devam et.
+kon: Joel: She never sewed it back on. She says a coat needs a button, but a day needs one more. = Onu hiç geri dikmedi. Palto düğme ister ama bir gün daha çok ister, der.
+kon: Host: That's one minute exactly. = Tam bir dakika.
+soz: button = düğme
+soz: tin = teneke kutu
+soz: match = uymak, eşleşmek
+soz: come off = kopmak, çıkmak
+soz: sew = dikmek
+soz: hesitation = duraksama
+soz: deviation = sapma
+soz: exactly = tam, tam olarak
+tablo: From definition to story|Weak start;Strong start|{A button is a small round thing.};{There is a tin in my mother's kitchen.}|{Everybody knows umbrellas.};{I have lost eleven umbrellas.}|{Keys are important.};{I still carry a key to a house I sold.}
+tablo: Filling the pause|Phrase;Türkçe|{Let me think.};Dur düşüneyim.|{How shall I put it?};Nasıl desem?|{What I mean is ...};Demek istediğim ...|{Where was I?};Nerede kalmıştım?
+anlat: Tanımla başlayan konuşma uyutur, yerle başlayan uyandırır: {There is a tin in my mother's kitchen.} Takılırsan “er ...” yerine ikinci tablodan bir kalıp kullan; hem zaman kazanırsın hem doğal duyulursun.
+yanlis: {These two don't match with.}|{These two don't match.}|{match} tek başına yeter
+yanlis: {How shall I say it you?}|{How shall I put it?}|kalıp: {put it}
+orn: Your socks don't match! = Çorapların birbirine uymuyor!
+orn: Where was I? Oh yes, the key. = Nerede kalmıştım? Ha evet, anahtar.
+orn: A button has come off my shirt. = Gömleğimin bir düğmesi kopmuş.
+anlat: Şimdi sen konuş: Cebinden ya da çantandan bir nesne çıkar. Bir dakika konuş: bir yerle başla, bir anıya sap, nesneye dön. Kaydet; “er”leri say, sonra yeniden yap.
+[dene]
+sec|Joelʼi ne kurtardı?|tanımı bırakıp bir yere gitmesi|hızlı konuşması;Veraʼnın yardımı;sürenin bitmesi|{There is a tin ...}
+sec|Takılınca en doğal söz hangisidir?|{How shall I put it?}|{I am stopping now.};{This is difficult for me to be.};{Please wait my words.}|zaman kazandırır
+dinle|{Your socks don't match!}|Çorapların birbirine uymuyor!|Çorapların yok!;Çorabını yıkamamışsın!;Yeni çorap almalısın!|{match}
+sirala|“Gömleğimin bir düğmesi kopmuş.”|{A button has come off my shirt.}|{out}|{come off}
+yaz|“Düğme” sözcüğünü İngilizce yaz.|{button}||{but-ton}
+[test]
+sec|{Each one is the last of a family.} ne demektir?|Eşleri yitmiş düğmeler|Aile fotoğrafları;Pahalı düğmeler;Yeni düğmeler|benzetme
+esle|Kalıbı eşleştir.|{Let me think.}=düşüneyim;{How shall I put it?}=nasıl desem?;{What I mean is}=demek istediğim;{Where was I?}=nerede kalmıştım?||Zaman kazan
+dinle|{Where was I? Oh yes, the key.}|Nerede kalmıştım? Ha evet, anahtar.|Anahtar neredeydi?;Ben neredeyim?;Evet, anahtarı buldum.|{Where was I?}
+sirala|“Düğmeyi hiç geri dikmedi.” (kadın)|{She never sewed the button back on.}|{ever}|{sew back on}
+yaz|“Dikmek” fiilini İngilizce yaz.|{sew}||{s-e-w} (sou okunur)
+sec|Vera neden “Hayır, devam et” dedi?|Öykü onu yakaladı.|Kuralı unuttu.;Süre bitti.;Uyuyordu.|{No. Go on.}
+sec|En güçlü başlangıç hangisidir?|{I have lost eleven umbrellas.}|{Umbrellas are useful.};{Today I will talk about umbrellas.};{An umbrella is a thing.}|somut, kişisel
+sec|{a day needs one more} sözü neyi anlatır?|Küçük nesneler günleri saklar.|Günler kısadır.;Palto eskidir.;Düğme pahalıdır.|anı
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özeti oku. Sonra evindeki en işe yaramaz nesneye bak ve ona tek bir soru sor.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Ne yazık ki evet;{I'm afraid so}|Bana ... anımsatıyor;{It reminds me of ...}|Eskiden yaşardım;{I used to live}|Vedalaşmadan;{without saying goodbye}|Bu ne işe yarar?;{What's this for?}|Nasıl desem?;{How shall I put it?}|Uymuyorlar;{They don't match}
+anlat: Çeviri tuzağı: “Ev” İngilizcede ikiye ayrılır. Dört duvar, çatı, satılan şey {house}; içinde kendini yerinde duyduğun yer {home}. {A house is made of bricks, a home of people.} “Eve gidiyorum” {I'm going home}: {to} yok, {the} yok!
+yanlis: “Eve gidiyorum.” = {I'm going to the home.}|“Eve gidiyorum.” = {I'm going home.}|{go home}: edatsız
+orn: They bought an old house by the sea. = Deniz kıyısında eski bir ev aldılar.
+orn: Make yourself at home! = Evindeymiş gibi rahat ol!
+orn: Is anybody home? = Evde kimse var mı?
+soz: brick = tuğla
+soz: at home = evde
+oku: The house next door = Yandaki ev
+oku: The house next door was for sale for three years. = Yandaki ev üç yıl satılıktı.
+oku: People came, looked at the kitchen, measured the walls and went away. = İnsanlar geldi, mutfağa baktı, duvarları ölçtü ve gitti.
+oku: "Good house," they said. "Nobody's home." = “İyi ev,” dediler. “İçinde kimse yok.”
+oku: One evening Mrs Quinn, who was ninety, put a chair, a lamp and a cat behind its window. = Bir akşam doksan yaşındaki Bayan Quinn o evin penceresinin ardına bir sandalye, bir lamba ve bir kedi koydu.
+oku: The cat was hers. She only lent it. = Kedi kendisinindi. Yalnızca ödünç vermişti.
+oku: On Saturday a young couple stopped at the gate. They did not measure anything. = Cumartesi genç bir çift bahçe kapısında durdu. Hiçbir şeyi ölçmediler.
+oku: "Look," said the man. "We live there." = “Bak,” dedi adam. “Biz orada oturuyoruz.”
+oku: They bought the house in June. The cat goes to both. = Evi haziranda aldılar. Kedi ikisine de gidiyor.
+soz: for sale = satılık
+soz: measure = ölçmek
+soz: couple = çift
+soz: lend – lent = ödünç vermek
+soz: gate = bahçe kapısı
+soz: both = ikisi de
+anlat: Yazma görevi: Bir {house}ʼu {home} yapan üç nesne seç ve altı cümlelik bir sahne kur. {home} sözcüğünü yalnızca son cümlede kullan.
+[dene]
+sec|Bayan Quinn ne yaptı?|{house}ʼu {home} gibi gösterdi.|Evi satın aldı.;Kedisini sattı.;Duvarları boyadı.|sandalye, lamba, kedi
+sec|“Eve gidelim!” hangisidir?|{Let's go home!}|{Let's go to home!};{Let's go to the home!};{Let's go house!}|edatsız
+sirala|“Evindeymiş gibi rahat ol!”|{Make yourself at home!}|{house}|{at home}
+yaz|“Satılık” sözünü İngilizce yaz.|{for sale}||{for s-a-l-e}
+dinle|{Is anybody home?}|Evde kimse var mı?|Evi kim aldı?;Eve kimse gelmedi.;Ev kimin?|{home}
+[test]
+sec|{“We live there.”} neden şaşırtıcıdır?|Daha evi almamışlardı.|Orada büyümüşlerdi.;Kedi onlarındı.;Yanlış eve bakıyorlardı.|geleceği gördüler
+sirala|“Deniz kıyısında eski bir ev aldılar.”|{They bought an old house by the sea.}|{home}|{house}
+dinle|{The cat goes to both.}|Kedi ikisine de gidiyor.|İki kedi de gitti.;Kedi botlara giriyor.;Kedi hiçbirine gitmiyor.|{both}
+sec|{She always feels at ___ in our kitchen.}|{home}|{house};{the home};{the house}|kalıp
+yaz|“Ölçmek” fiilini İngilizce yaz.|{measure}||{mea-sure}
+esle|“Ev”i eşleştir.|{house}=yapı;{home}=yuva;{flat}=daire;{cottage}=köy evi||Dört ev
+sec|{“Good house. Nobody's home.”} çift anlamı nedir?|boş ev; ruhsuz ev|pahalı ev;gürültülü ev;yanan ev|{home}
+sec|{The cat was hers. She only ___ it.}|{lent}|{borrowed};{gave up};{sold}|geri alacak
+
+@@
+sec|{“Has he gone?” “I'm afraid ___ .”} (ne yazık ki evet)|{so}|{yes};{it};{that}|{I'm afraid so}
+dinle|{This smell reminds me of my school.}|Bu koku bana okulumu anımsatıyor.|Okulum kokuyordu.;Bu kokuyu okulda unuttum.;Okulu hiç anımsamıyorum.|{remind of}
+sirala|“Tek söz etmeden gitti.” (erkek)|{He left without saying a word.}|{to}|{without} + {-ing}
+sec|“Bu düğme ne işe yarıyor?”|{What's this button for?}|{What's this button?};{For what this button is?};{What does for this button?}|{What ... for?}
+yaz|“Belki” sözcüğünü İngilizce yaz.|{perhaps}||{per-haps}

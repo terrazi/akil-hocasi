@@ -1,0 +1,289 @@
+@ 1
+tablo: El ne iş yapar?|Deyim;Anlam|{ხელი შეუწყო};destek oldu|{ხელი შეუშალა};engel oldu|{ხელი აიღო};vazgeçti|{ხელი მოაწერა};imzaladı|{ხელი მოჰკიდა};tuttu, el attı
+tablo: Deyim zamanla çekilir|Geçmiş;Şimdi|{ხელი შემიშალა};{ხელს მიშლის}|{ხელი შემიწყო};{ხელს მიწყობს}|{ხელი მოაწერა};{ხელს აწერს}
+anlat: Dikkat, geçmişte {ხელი} yalın, şimdiki zamanda {ხელს} olur: Deyim de olsa dilbilgisi uyumaz. Yardım ile engel arasındaki fark bazen bir gölge kadardır:
+yanlis: {ხელი გიშლი?}|{ხელს გიშლი?}|Şimdiki zamanda {ხელს}
+yanlis: {ნინო ხელი მოაწერა.}|{ნინომ ხელი მოაწერა.}|Geçmişte yapan: {-მ}
+soz: ხელს მიშლის = bana engel oluyor, beni rahatsız ediyor
+soz: მოაწერა = imzaladı ({ხელი} ile)
+soz: დადექი = dur, dikil
+soz: დავიჭერ = tutarım, tutacağım
+soz: მიკანკალებს = titriyor (benim)
+soz: დახმარება = yardım
+soz: იქით = öteye, o yana
+orn: ნუ მიშლი ხელს, ვმუშაობ! = Beni rahatsız etme, çalışıyorum!
+orn: დირექტორმა წერილს ხელი მოაწერა. = Müdür mektubu imzaladı.
+orn: ცივა, ხელები მიკანკალებს. = Soğuk, ellerim titriyor.
+kon: დათო: ხელს შემიწყობ? = Bana destek olur musun?
+kon: ლიკა: რა თქმა უნდა. რა ვქნა? = Elbette. Ne yapayım?
+kon: დათო: არაფერი. ცოტა იქით დადექი. = Hiçbir şey. Biraz öteye dur.
+kon: ლიკა: ესე იგი, ხელს გიშლი? = Yani sana engel mi oluyorum?
+kon: დათო: არა, არა! უბრალოდ, შენს ჩრდილში ვწერ. = Hayır, hayır! Yalnızca senin gölgende yazıyorum.
+kon: ლიკა: მაშინ ლამპას დავიჭერ. = O zaman lambayı tutarım.
+kon: დათო: აი, ეს უკვე დახმარებაა. = İşte bu yardım.
+kon: ლიკა: და რას წერ? = Peki ne yazıyorsun?
+kon: დათო: წერილს. შენთვის. ნუ მიყურებ! = Mektup. Sana. Bakma!
+kon: ლიკა: ვაი! ახლა ლამპა მიკანკალებს. = Ay! Şimdi lamba titriyor elimde.
+[dene]
+sec|“Beni rahatsız etme!” hangisidir?|{ხელს ნუ მიშლი!}|{ხელს ნუ მიწყობ!};{ხელი აიღე!};{ხელი მოაწერე!}|{შეშლა}
+sec|Lamba neden titriyor?|Lika heyecanlandı.|Oda soğuk.;Lamba bozuk.;Dato itti.|{შენთვის}
+[test]
+esle|Deyimi anlamıyla eşleştir.|{ხელი შეუწყო}=destek oldu;{ხელი შეუშალა}=engel oldu;{ხელი აიღო}=vazgeçti;{ხელი მოაწერა}=imzaladı||El
+sirala|“Müdür mektubu imzaladı.”|{დირექტორმა წერილს ხელი მოაწერა.}|{შეუშალა}|{ხელი მოაწერა}
+sec|Hangisi doğrudur?|{ხმაური ხელს მიშლის.}|{ხმაური ხელი მიშლის.};{ხმაურმა ხელს მიშლის.};{ხმაურს ხელი მიშლის.}|şimdiki zaman
+
+@ 2
+tablo: İki dilde aynı resim|Gürcüce;Türkçe|{კბილს კბილი დააჭირა};dişini sıktı|{ცხვირი აიბზუა};burun kıvırdı|{თვალი დაადგა};göz koydu|{ყური დაუგდო};kulak verdi|{ერთი ყურით უსმენს};yarım kulakla dinliyor
+tablo: Çevirmenin üç kapısı|Kapı;Ne zaman?|eş deyim;resim iki dilde aynıysa|başka resim;anlam aynı, resim farklıysa|düz anlam;hiçbir resim uymuyorsa
+anlat: Beden herkeste aynı olduğu için iki dil çoğu kez aynı resmi görür. Deniz, Gürcüce öğrenen bir Türk; doktordan şaşkın dönüyor:
+yanlis: {მე ფეხი ტკივა.}|{მე ფეხი მტკივა.}|benim: {მ-}
+yanlis: {ერთი ყური მისმენს.} (yarım kulakla)|{ერთი ყურით მისმენს.}|“ile”: {-ით}
+soz: კბილი = diş
+soz: დააჭირა = bastırdı, sıktı
+soz: მოითმენ = sabredersin
+soz: მტკივა = ağrıyor (benim)
+soz: ცხვირი = burun
+soz: ყური დაუგდე = kulak ver
+soz: ნაკლებად = daha az
+orn: თავი მტკივა. = Başım ağrıyor.
+orn: ყური დაუგდე, რას ამბობს! = Kulak ver, ne diyor!
+orn: ახლა ნაკლებად მტკივა. = Şimdi daha az ağrıyor.
+kon: დენიზი: თაკო, ექიმმა მითხრა, კბილს კბილი დააჭირეო. კბილი არ მტკივა! = Tako, doktor bana “dişini dişine bastır” dedi. Dişim ağrımıyor ki!
+kon: თაკო: და რა გტკივა? = Peki neren ağrıyor?
+kon: დენიზი: ფეხი. = Ayağım.
+kon: თაკო: ეს ნიშნავს: ცოტა უნდა მოითმინო. = Bu şu demek: Biraz sabretmelisin.
+kon: დენიზი: აა! თურქულადაც ზუსტად ასე ვამბობთ! = Ha! Türkçede de tam böyle deriz!
+kon: თაკო: ხედავ? კბილს ყველა ენაზე ერთნაირად აჭერენ. = Gördün mü? Diş her dilde aynı sıkılıyor.
+kon: დენიზი: მაშინ ფეხი უკვე ნაკლებად მტკივა. = O zaman ayağım şimdiden daha az ağrıyor.
+kon: თაკო: ექიმს მაინც ყური დაუგდე! = Sen yine de doktora kulak ver!
+[dene]
+sec|{კბილს კბილი დააჭირა} deyiminin Türkçesi?|dişini sıktı|dişini çektirdi;dişini gösterdi;dilini ısırdı|eş deyim
+sec|Deniz neden şaşırdı?|Deyimi düz anladı.|Doktor yanlış ilaç verdi.;Dişi ağrıyordu.;Takoʼyu tanımadı.|sözcüğü sözcüğüne
+[test]
+esle|Deyimi Türkçesiyle eşleştir.|{ცხვირი აიბზუა}=burun kıvırdı;{თვალი დაადგა}=göz koydu;{ყური დაუგდო}=kulak verdi;{ენა დაება}=dili tutuldu||Beden
+sirala|“Şimdi daha az ağrıyor.”|{ახლა ნაკლებად მტკივა.}|{ძალიან}|{ნაკლებად}
+sec|“Başım ağrıyor.” hangisidir?|{თავი მტკივა.}|{თავი ტკივა.};{თავი გტკივა.};{თავს ვტკივა.}|{მ-}
+
+@ 3
+tablo: Kalpten sıfat|Sıfat;Türkçe|{გულმოდგინე};özenli, gayretli|{გულუბრყვილო};saf|{გულადი};yürekli|{გულმავიწყი};unutkan
+tablo: Gözün dört hareketi|Deyim;Türkçe|{თვალი მოჰკრა};gözüne ilişti|{თვალი აარიდა};gözünü kaçırdı|{თვალი ჩაუკრა};göz kırptı|{თვალი გააყოლა};ardından baktı
+anlat: Türkçede “safdil” sözünde de yürek (dil) vardır; {გულუბრყვილო} aynı düşünceyi taşır. Unutkan bir ninenin sabahına bak, gözü nerede açılıyor?
+yanlis: {მე გულმავიწყი გახდი.}|{მე გულმავიწყი გავხდი.}|ben: {გავ-}
+yanlis: {იმას, რომელიც ვეძებდი}|{იმას, რასაც ვეძებდი}|“aradığım şey”: {რასაც}
+soz: სათვალე = gözlük|foto/1f453
+soz: გიკეთია = (sende) takılı
+soz: ბუდე = yuva; kılıf, kap
+soz: გიჭირავს = elinde tutuyorsun
+soz: გულმოდგინე = özenli, gayretli
+soz: გულუბრყვილო = saf
+soz: ჩამიკრა = (bana) kırptı (göz)
+orn: ბიჭმა თვალი ჩამიკრა. = Oğlan bana göz kırptı.
+orn: გულმოდგინე მოსწავლეა. = Özenli bir öğrencidir.
+orn: სათვალე მაგიდაზე დაგრჩა. = Gözlüğün masada kaldı.
+kon: ბებია: სათვალე ვერ ვიპოვე. გულმავიწყი გავხდი! = Gözlüğümü bulamadım. Unutkan oldum!
+kon: საბა: ბებო, სათვალე თავზე გიკეთია. = Nine, gözlük başında takılı.
+kon: ბებია: ვაი! თვალი ამიხილე, შვილო! = Ay! Gözümü açtın yavrum!
+kon: საბა: ახლა რას ეძებ? = Şimdi ne arıyorsun?
+kon: ბებია: იმას, რასაც სათვალით ვეძებდი. = Gözlükle aradığım şeyi.
+kon: საბა: და რა იყო? = Neydi o?
+kon: ბებია: ... სათვალის ბუდე. = ... Gözlük kabı.
+kon: საბა: ხელში გიჭირავს. = Elinde tutuyorsun.
+kon: ბებია: გულზე მომეშვა! ახლა ჩაი დავლიოთ. = İçim rahatladı! Hadi çay içelim.
+kon: საბა: ჩაიდანი ერთი საათია, დუღს, ბებო. = Çaydanlık bir saattir kaynıyor nine.
+[dene]
+sec|{თვალი ჩაუკრა} ne demektir?|göz kırptı|göz yumdu;gözünü kaçırdı;göz koydu|{ჩაკვრა}
+sec|Nine hangi deyimi düz anlamına yakın kullandı?|{თვალი ამიხილე}|{გულზე მომეშვა};{გულმავიწყი};{ვაი}|gözlük!
+[test]
+esle|Sıfatı eşleştir.|{გულმოდგინე}=özenli;{გულუბრყვილო}=saf;{გულადი}=yürekli;{გულმავიწყი}=unutkan||{გულ-}
+sirala|“Gözlüğün masada kaldı.”|{სათვალე მაგიდაზე დაგრჩა.}|{თავზე}|{დაგრჩა}
+sec|“Unutkan oldum.” hangisidir?|{გულმავიწყი გავხდი.}|{გულმავიწყი გახდი.};{გულმავიწყი გახდა.};{გულმავიწყი ვიქნები.}|{გავ-...-ი}
+
+@ 4
+tablo: Sevgi sözleri|Söz;Sözcüğü sözcüğüne|{შენი ჭირიმე};derdin bana gelsin|{სიხარულო};ey sevinç|{სიცოცხლე};yaşam|{დედა გენაცვალოს};annen yerine geçsin
+tablo: Sofra sözleri|Söz;Ne zaman?|{მიირთვით};buyur ederken|{შეგარგოთ};yedikten sonra: yarasın|{ნუ გერიდება};konuk çekinirse|{დავნაყრდი};doyunca
+anlat: {დედა გენაცვალოს} sözünün temelinde “senin başına gelecek kötülük bana gelsin” düşüncesi vardır. Gürcücede sevgi bir yer değiştirmedir. Selin artık evinde haçapuri pişiriyor; nineye telefon açıyor:
+yanlis: {რუკა ჰგავს.} (haritaya benziyor)|{რუკას ჰგავს.}|neye benziyor: {-ს}
+yanlis: {რომელი ქვეყანის?}|{რომელი ქვეყნის?}|{ქვეყანა} → {ქვეყნის}: ünlü düşer
+soz: სიხარულო = sevincim (seslenme)
+soz: სიცოცხლე = yaşam; canım
+soz: გამოვაცხვე = pişirdim (fırında)
+soz: რუკა = harita
+soz: დაიწვა = yandı
+soz: არა უშავს = zararı yok
+soz: შეგარგოთ = yarasın
+soz: მიირთვით = buyurun, yiyin
+orn: გუშინ პური გამოვაცხვე. = Dün ekmek pişirdim.
+orn: არა უშავს, ყველას ემართება. = Zararı yok, herkesin başına gelir.
+orn: მიირთვით, სანამ ცხელია! = Sıcakken buyurun!
+kon: ბებია: სელინ, სიხარულო, როგორ ხარ? = Selin, sevincim, nasılsın?
+kon: სელინი: კარგად, ბებო. გუშინ ხაჭაპური გამოვაცხვე! = İyiyim nine. Dün haçapuri pişirdim!
+kon: ბებია: მართლა? და როგორი გამოვიდა? = Gerçekten mi? Nasıl oldu?
+kon: სელინი: მრგვალი არ გამოვიდა. რუკას ჰგავს. = Yuvarlak olmadı. Haritaya benziyor.
+kon: ბებია: რომელი ქვეყნის? = Hangi ülkenin?
+kon: სელინი: საქართველოსი. ბათუმი ცოტა დაიწვა. = Gürcistanʼın. Batum biraz yandı.
+kon: ბებია: არა უშავს, შენი ჭირიმე! თბილისი ხომ გემრიელია? = Zararı yok, kurban olduğum! Tiflis lezzetli ya?
+kon: სელინი: თბილისი ჩემმა ძმამ შეჭამა. = Tiflisʼi kardeşim yedi.
+soz: ემართება = başına geliyor
+[dene]
+sec|{შენი ჭირიმე} hangi duyguyu taşır?|sevgiyi|öfkeyi;şaşkınlığı;utancı|derdini üstüne alır
+sec|Haçapuri neye benzemiş?|haritaya|çiçeğe;güneşe;tabağa|{რუკა}
+[test]
+sirala|“Dün ekmek pişirdim.”|{გუშინ პური გამოვაცხვე.}|{ხვალ}|{გამოვაცხვე}
+esle|Sözü zamanıyla eşleştir.|{მიირთვით}=buyur ederken;{შეგარგოთ}=yedikten sonra;{დავნაყრდი}=doyunca;{ნუ გერიდება}=konuk çekinince||Sofra
+sec|“Güneşe benziyor.” hangisidir?|{მზეს ჰგავს.}|{მზე ჰგავს.};{მზის ჰგავს.};{მზედ ჰგავს.}|{-ს ჰგავს}
+
+@ 5
+tablo: Deyimin iki yaşamı|Mecaz;Elene ne anladı?|{გული გაუტყდა};yapıştırıcı gerek|{ხელი ჩაიქნია};eli saate çarptı|{ენა დაება};dili düğümlendi
+anlat: Elene ustayı bağışlamadı! Ertesi gün saatçiye gidiyor (öykünün devamı bu ders için yazıldı):
+oku: მეორე დღეს ელენე ხელოსანთან მივიდა. = Ertesi gün Elene ustaya gitti.
+oku: „ხელი ფრთხილად უნდა ჩაიქნიოთ“, უთხრა მკაცრად. „ბაბუას საათი გატეხეთ.“ = “Elinizi dikkatle sallamalısınız,” dedi sertçe. “Dedemin saatini kırdınız.”
+oku: ხელოსანმა თვალები დააჭყიტა. მერე მიხვდა. = Usta gözlerini fal taşı gibi açtı. Sonra anladı.
+oku: „მართალი ხარ“, თქვა. „ხელი ადრე ჩავიქნიე. მომიტანე ის საათი.“ = “Haklısın,” dedi. “Elimi erken salladım. O saati bana getir.”
+oku: მთელი კვირა მუშაობდა. ერთი პატარა ბორბალი თვითონ გააკეთა. = Bütün hafta çalıştı. Küçük bir çarkı kendisi yaptı.
+oku: შაბათს საათმა გაიღვიძა. ბაბუას ენა ისევ დაება. = Cumartesi saat uyandı. Dedenin dili yine tutuldu.
+oku: ხელოსანმა ფული არ აიღო. = Usta para almadı.
+oku: „თქვენს შვილიშვილთან ვალში ვარ“, თქვა. „მან ხელის ჩაქნევას გადამაჩვია.“ = “Torununuza borçluyum,” dedi. “Bana el sallamayı bıraktırdı.”
+soz: ფრთხილად = dikkatle
+soz: დააჭყიტა = fal taşı gibi açtı (gözlerini)
+soz: ბორბალი = tekerlek, çark
+soz: ვალი = borç
+soz: ვალში ვარ = borçluyum
+soz: გადამაჩვია = (alışkanlığı) bana bıraktırdı
+soz: მიხვდა = anladı, kavradı
+yanlis: {საათი გაიღვიძა.}|{საათმა გაიღვიძა.}|{გაიღვიძა}: uyanan {-მა}
+yanlis: {ხელოსანში მივიდა.}|{ხელოსანთან მივიდა.}|kişiye gitmek: {-თან}
+orn: ფრთხილად, კიბეა! = Dikkat, merdiven var!
+orn: ხვალ ექიმთან მივდივარ. = Yarın doktora gidiyorum.
+orn: ვალი დავაბრუნე. = Borcu geri verdim.
+[dene]
+sec|Usta Eleneʼden ne öğrendi?|kolay vazgeçmemeyi|saat onarmayı;para istemeyi;susmayı|{ხელის ჩაქნევა}
+sec|{საათმა გაიღვიძა} sözü nereden geliyor?|Eleneʼnin “uyuyor” sözünden|ustanın şakasından;sabah olmasından;çalar saatten|{სძინავს}
+[test]
+sirala|“Yarın doktora gidiyorum.”|{ხვალ ექიმთან მივდივარ.}|{ექიმში}|{-თან}
+sec|“Çocuk uyandı.” hangisidir?|{ბავშვმა გაიღვიძა.}|{ბავშვი გაიღვიძა.};{ბავშვს გაიღვიძა.};{ბავშვის გაიღვიძა.}|{-მა}
+dinle|{ფრთხილად, კიბეა!}|Dikkat, merdiven var!|Merdiveni getir!;Merdivende bekle!;Hızlı çık!|{ფრთხილად}
+
+@ 6
+tablo: Deyim sözlükte nasıl aranır?|Adım;Örnek|taşıyıcı sözcüğü bul;{გული}|fiili bul;{გაუტყდა}|resmi gör;kırık kalp|anlamı oku;hevesi kırıldı
+anlat: Kütüphanede bir öğrenci “kalp”i arıyor. Kütüphanecinin soruları neden komik? (Konuşma ders için yazıldı.)
+kon: სტუდენტი: „გული“ რომელ გვერდზეა? = “Kalp” hangi sayfada?
+kon: ბიბლიოთეკარი: რომელი გული? გატეხილი, ცივი თუ ოქროსი? = Hangi kalp? Kırık mı, soğuk mu, altın mı?
+kon: სტუდენტი: ყველა მჭირდება. = Hepsi gerekiyor.
+kon: ბიბლიოთეკარი: მაშინ სკამი აიღეთ. გული გრძელია. = O zaman sandalye alın. Kalp uzundur.
+kon: სტუდენტი: და ცხვირი? = Ya burun?
+kon: ბიბლიოთეკარი: ცხვირი მოკლეა. ხუთ წუთში მორჩებით. = Burun kısadır. Beş dakikada bitirirsiniz.
+kon: სტუდენტი: დღეს გულით დავიწყებ. = Bugün kalple başlayacağım.
+kon: ბიბლიოთეკარი: სწორი არჩევანია. ოღონდ რვაზე ვიკეტებით. = Doğru seçim. Yalnız sekizde kapanıyoruz.
+soz: ბიბლიოთეკარი = kütüphaneci
+soz: ოქროსი = altından (olan)
+soz: არჩევანი = seçim
+soz: ვიკეტებით = kapanıyoruz
+soz: მორჩებით = bitirirsiniz
+soz: ტომი = cilt (kitap)
+soz: გულით = yürekten; kalple
+yanlis: {ყველა ვჭირდება.}|{ყველა მჭირდება.}|“bana gerek”: {მ-}
+yanlis: {მაღაზია რვაზე კეტავს.} (kapanıyor)|{მაღაზია რვაზე იკეტება.}|kendisi kapanır: {ი-...-ება}
+orn: მაღაზია ცხრაზე იკეტება. = Dükkân dokuzda kapanıyor.
+orn: გულით გილოცავ! = Yürekten kutlarım!
+orn: ლექსიკონის მეორე ტომი არ გვაქვს. = Sözlüğün ikinci cildi bizde yok.
+kultur: Böyle bir sözlük gerçekten var: {„ქართული ხატოვანი სიტყვა-თქმანი“}, Gürcücenin resimli sözleri. Etnograf ve çevirmen Tedo Sahokia (1868–1956) derledi. Birinci cilt 1950ʼde, üçüncü ve son cilt 1955ʼte Tiflisʼte basıldı; ilk cilt çıktığında Sahokia seksenini geçmişti. Bugün ciltler Ulusal Kitaplığın sayısal arşivinden okunabiliyor. Halkın ağzından bir ömür söz toplamak: {გულმოდგინე} sözcüğünün canlı örneği!
+[dene]
+sec|{„გული გრძელია“} sözü neyi anlatır?|Kalple ilgili çok deyim olduğunu|Kalbin büyük olduğunu;Kitabın ağır olduğunu;Yolun uzun olduğunu|sözlük şakası
+sec|Sahokia ne derledi?|deyimleri|masalları;şarkıları;haritaları|1950–1955
+[test]
+sirala|“Dükkân dokuzda kapanıyor.”|{მაღაზია ცხრაზე იკეტება.}|{იღება}|{იკეტება}
+esle|Adımı eşleştir.|taşıyıcı sözcük={გული};fiil={გაუტყდა};resim=kırık kalp;anlam=hevesi kırıldı||Sözlükte
+sec|“Yürekten kutlarım!” hangisidir?|{გულით გილოცავ!}|{გული გილოცავ!};{გულში გილოცავ!};{გულს გილოცავ!}|{-ით}
+
+@ 7|Dinleme|{სიტყვის ექიმი}: Deyim hastaları
+anlat: Radyoda tuhaf bir program: “Söz Doktoru” telefonda deyim hastalarını dinliyor. Metne bakmadan dinle: İki hastanın şikâyeti ne? Kim iyileşti?
+kon: ექიმი: სიტყვის ექიმი გისმენთ. რა გაწუხებთ? = Söz Doktoru dinliyor. Neyiniz var?
+kon: ზურაბი: ექიმო, ენის წვერზე რაღაც მადგას. ორი დღეა! = Doktor, dilimin ucunda bir şey var. İki gündür!
+kon: ექიმი: რა არის? სიტყვა? სახელი? = Ne? Sözcük mü? Ad mı?
+kon: ზურაბი: ძველი მეგობრის სახელი. = Eski bir dostun adı.
+kon: ექიმი: დაისვენეთ. ღამით თვითონ გამოვა. შემდეგი! = Dinlenin. Gece kendiliğinden çıkar. Sıradaki!
+kon: ქეთი: ექიმო, მეცხრე ცაზე ვარ და ვერ ჩამოვდივარ. = Doktor, sevinçten havalara uçtum, inemiyorum.
+kon: ექიმი: რა მოხდა? = Ne oldu?
+kon: ქეთი: შვილიშვილი მეყოლა! = Torunum oldu!
+kon: ექიმი: ეს არ იკურნება. და ნუ ჩამოხვალთ! = Bunun ilacı yok. İnmeyin de!
+kon: ზურაბი: ექიმო! გამახსენდა! კონსტანტინე! = Doktor! Aklıma geldi! Konstantine!
+kon: ექიმი: ხედავთ? ერთი ავადმყოფი უკვე კარგადაა. = Görüyor musunuz? Bir hasta iyileşti bile.
+soz: გაწუხებთ = sizi rahatsız ediyor
+soz: დაისვენეთ = dinlenin
+soz: იკურნება = iyileşiyor, tedavi oluyor
+soz: ჩამოვდივარ = (aşağı) iniyorum
+soz: გამახსენდა = aklıma geldi, anımsadım
+soz: მეყოლა = oldu (çocuğum, torunum)
+soz: ავადმყოფი = hasta
+tablo: Şikâyet ve anlamı|Şikâyet;Gerçekte|{ენის წვერზე მადგას};adı anımsayamıyor|{მეცხრე ცაზე ვარ};çok mutlu|{ყელში ამომივიდა};canına tak etti|{ენა დამება};söz bulamadı
+tablo: Başıma gelen fiiller|Gürcüce;Türkçe|{გამახსენდა};aklıma geldi|{დამავიწყდა};unuttum|{შემეშინდა};korktum|{დამაგვიანდა};geç kaldım
+anlat: İkinci tabloya bak: Hepsinde {-მ-} var, çünkü bunlar benim yaptığım değil, başıma gelen şeylerdir. Gürcüce “anımsadım” demez, “aklıma düştü” der. Dinlerken {-მ-} sesini yakala: Konuşan kendinden söz ediyor.
+yanlis: {გამახსენე!} (aklıma geldi)|{გამახსენდა!}|{გამახსენე} = anımsat bana
+yanlis: {შვილიშვილი მექნა.}|{შვილიშვილი მეყოლა.}|canlı: {ყოლა}
+orn: ახლა გამახსენდა! = Şimdi aklıma geldi!
+orn: რა გაწუხებთ? = Neyiniz var?
+orn: ცოტა დაისვენეთ. = Biraz dinlenin.
+[dene]
+sec|Doktor Ketiʼye neden “inmeyin” diyor?|Sevinci sürsün diye|Merdiven bozuk diye;Hava soğuk diye;Sıra var diye|{მეცხრე ცა}
+sec|“Aklıma geldi!” hangisidir?|{გამახსენდა!}|{გამახსენე!};{გაგახსენდა!};{დამავიწყდა!}|{-მ-...-დ-ა}
+dinle|{რა გაწუხებთ?}|Neyiniz var?|Ne içersiniz?;Neredesiniz?;Ne aldınız?|{გაწუხებთ}
+sirala|“Dostun adını şimdi anımsadım.”|{მეგობრის სახელი ახლა გამახსენდა.}|{დამავიწყდა}|{გამახსენდა}
+yaz|“Hasta” sözcüğünü Gürcüce yaz.|{ავადმყოფი}||{ავად-მ-ყოფ-ი}
+[test]
+sec|Hangi hasta iyileşti?|adı anımsayan|torunu olan;doktor;hiçbiri|{გამახსენდა}
+esle|Şikâyeti anlamıyla eşleştir.|{ენის წვერზე მადგას}=anımsayamıyor;{მეცხრე ცაზე ვარ}=çok mutlu;{ყელში ამომივიდა}=canına tak etti;{ენა დამება}=söz bulamadı||Söz Doktoru
+dinle|{ცოტა დაისვენეთ.}|Biraz dinlenin.|Biraz bekleyin.;Az konuşun.;Biraz yiyin.|{დაისვენეთ}
+sirala|“Bir torunum oldu!”|{ერთი შვილიშვილი მეყოლა!}|{მექნა}|canlı
+yaz|“Dinlenin” sözcüğünü Gürcüce yaz.|{დაისვენეთ}||{და-ი-სვენ-ეთ}
+sec|{შემეშინდა} kimin başına geldi?|benim|senin;onun;bizim|{-მ-}
+sec|Doktorun ilacı neydi?|dinlenmek|çay;yürüyüş;susmak|{დაისვენეთ}
+sec|{„ეს არ იკურნება“} sözü burada nasıldır?|şakacı ve sıcak|üzücü;kızgın;resmî|sevinç hastalığı
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özeti oku. Sonra Türkçe üç “el” deyimi yaz ve Gürcücede hangi kapıdan geçeceğini belirle: eş deyim, başka resim, düz anlam.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Beni rahatsız etme;{ხელს ნუ მიშლი}|Başım ağrıyor;{თავი მტკივა}|Göz kırptı;{თვალი ჩაუკრა}|Zararı yok;{არა უშავს}|Doktora gidiyorum;{ექიმთან მივდივარ}|Aklıma geldi;{გამახსენდა}|Yürekten;{გულით}
+anlat: Çeviri tuzağı: “Almak” Gürcücede üç fiildir. Elinle uzanıp alırsan {აიღე}; para verip alırsan {იყიდე}; sana gelen bir şeyi alırsan {მიიღე} (mektup, karar, konuk, duş!). “Mektubunu aldım” {შენი წერილი მივიღე}; {ავიღე} dersen onu masadan kapmışsın gibi olur.
+yanlis: “Mektubunu dün aldım.” = {შენი წერილი გუშინ ვიყიდე.}|“Mektubunu dün aldım.” = {შენი წერილი გუშინ მივიღე.}|gelen şey: {მიღება}
+orn: მაღაზიაში რძე ვიყიდე. = Dükkândan süt aldım.
+orn: ქოლგა აიღე, წვიმს! = Şemsiyeni al, yağmur yağıyor!
+orn: დილით შხაპს ვიღებ. = Sabahları duş alırım.
+soz: მივიღე = aldım (bana geldi)
+soz: შხაპი = duş
+oku: ხელის თხოვნა = El istemek
+oku: კვირას ჩვენთან სტუმრები მოვიდნენ, ყვავილებითა და ტორტით. = Pazar günü bize konuklar geldi, çiçekler ve pastayla.
+oku: პატარა დათომ კართან გაიგონა: „ბიჭი ნინოს ხელს ითხოვს.“ = Küçük Dato kapıda duydu: “Oğlan Ninoʼnun elini istiyor.”
+oku: დათო შეშინდა. ნინო პიანინოზე უკრავდა, ორივე ხელი სჭირდებოდა! = Dato korktu. Nino piyano çalıyordu, iki eli de gerekliydi!
+oku: ოთახში შევარდა და დას ხელები მაგრად მოუჭირა. „არ მოგცემთ! არც ერთს!“ = Odaya daldı ve ablasının ellerini sımsıkı tuttu. “Vermem! İkisini de!”
+oku: ყველამ გაიცინა. მხოლოდ ბიჭი არ იცინოდა. დათოს გვერდით დაჯდა. = Herkes güldü. Yalnız oğlan gülmüyordu. Datoʼnun yanına oturdu.
+oku: „არ წავიღებ“, უთხრა ჩუმად. „მხოლოდ დავიჭერ. ფრთხილად.“ = “Götürmeyeceğim,” dedi alçak sesle. “Yalnızca tutacağım. Özenle.”
+oku: დათო დაფიქრდა. „მარცხენა“, თქვა ბოლოს. „მარჯვენა მე მჭირდება, როცა ქუჩაზე გადავდივართ.“ = Dato düşündü. “Sol,” dedi sonunda. “Sağ eli bana gerek, karşıdan karşıya geçerken.”
+soz: ითხოვს = istiyor, rica ediyor
+soz: შევარდა = (içeri) daldı
+soz: მაგრად = sımsıkı, kuvvetle
+soz: დაფიქრდა = düşünceye daldı
+soz: მარცხენა = sol
+soz: მარჯვენა = sağ
+soz: გადავდივართ = karşıya geçiyoruz
+anlat: Yazma görevi: Bir Türkçe deyimi Gürcüce düz anlamıyla duyan bir çocuk düşün ({ხელი აიღო} “elini aldı” sanıyor!). Altı cümlelik bir sahne yaz.
+[dene]
+sec|Oğlan Datoʼya neden güzel yanıt verdi?|Onun dilinden konuştu.|Onu kandırdı.;Ona para verdi.;Onu güldürdü.|{დავიჭერ, ფრთხილად}
+sec|“Mektubunu aldım.” hangisidir?|{შენი წერილი მივიღე.}|{შენი წერილი ვიყიდე.};{შენი წერილი დავიჭირე.};{შენი წერილი წავიღე.}|{მიღება}
+sirala|“Dükkândan süt aldım.”|{მაღაზიაში რძე ვიყიდე.}|{მივიღე}|{ყიდვა}
+yaz|“Sağ” sözcüğünü Gürcüce yaz.|{მარჯვენა}||{მარ-ჯვე-ნა}
+dinle|{დათო დაფიქრდა.}|Dato düşünceye daldı.|Dato güldü.;Dato korktu.;Dato gitti.|{დაფიქრდა}
+[test]
+sec|{ხელს ითხოვს} deyimi ne demektir?|evlenmek istiyor|yardım istiyor;elini uzatıyor;para istiyor|Türkçedeki “elini istemek”
+sirala|“Şemsiyeni al, yağmur yağıyor!”|{ქოლგა აიღე, წვიმს!}|{იყიდე}|{აიღე}
+dinle|{დილით შხაპს ვიღებ.}|Sabahları duş alırım.|Sabah şapka aldım.;Sabah süt içerim.;Duş bozuldu.|{შხაპი}
+esle|“Almak”ı eşleştir.|{აიღო}=eline aldı;{იყიდა}=satın aldı;{მიიღო}=ona geldi;{წაიღო}=alıp götürdü||Dört almak
+yaz|“Sol” sözcüğünü Gürcüce yaz.|{მარცხენა}||{მარ-ცხე-ნა}
+sec|Dato neden sol eli verdi?|Sağ eli kendisi için sakladı.|Sol el daha güzeldi.;Sağ el ağrıyordu.;Piyano için.|{მარჯვენა მე მჭირდება}
+sec|Boşluğa ne gelir? {კარი ___ დაიჭირე!} (sımsıkı)|{მაგრად}|{მაგარი};{მაგარს};{მაგრობა}|{-ად}
+sec|Öyküdeki yanlış anlama ne işe yaradı?|İki kişiyi yakınlaştırdı.|Herkesi üzdü.;Konukları kovdu.;Piyanoyu bozdu.|deyimden öyküye
+
+@@
+sec|“Gürültü beni rahatsız ediyor.”|{ხმაური ხელს მიშლის.}|{ხმაური ხელს მიწყობს.};{ხმაური ხელს აწერს.};{ხმაური ხელი აიღო.}|{შეშლა}
+sirala|“Adı şimdi aklıma geldi.”|{სახელი ახლა გამახსენდა.}|{დამავიწყდა}|{გამახსენდა}
+dinle|{არა უშავს, შენი ჭირიმე!}|Zararı yok, kurban olduğum!|Hasta mısın canım?;Hiç iyi değilim!;Derdini anlat bana!|{არა უშავს}
+sec|“Bugün bir mektup aldım.”|{დღეს წერილი მივიღე.}|{დღეს წერილი ვიყიდე.};{დღეს წერილი დავიჭირე.};{დღეს წერილი მოვაწერე.}|{მიღება}
+yaz|“Gözlük” sözcüğünü Gürcüce yaz.|{სათვალე}||{სა-თვალ-ე}

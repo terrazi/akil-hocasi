@@ -1,0 +1,291 @@
+@ 1
+tablo: Kime yazdı?|Geçmiş;Türkçe|{მომწერა};bana yazdı|{მოგწერა};sana yazdı|{მისწერა};ona yazdı|{მოგვწერა};bize yazdı
+tablo: 3. dizide kişi değişir|Yazdı;Yazmış|{ნინომ მომწერა};{ნინოს ჩემთვის მოუწერია}|{ნინომ მოგწერა};{ნინოს შენთვის მოუწერია}|{ნინომ მისწერა};{ნინოს მისთვის მიუწერია}
+anlat: Üçüncü dizide “bana” artık fiilin içine sığmaz, dışarı çıkar: {ჩემთვის}. Yapan da {-ს} alır. Harita değişti, ama anlam aynı yerde duruyor.
+anlat: Bir mektup, üç kişi, bir karışıklık. Kim kime yazmış?
+yanlis: {მან მე მისწერა.}|{მან მე მომწერა.}|bana: {მო-მ-}
+yanlis: {ნინომ ჩემთვის მოუწერია.}|{ნინოს ჩემთვის მოუწერია.}|3. dizide yapan {-ს}
+soz: მომწერა = bana yazdı
+soz: მოგწერა = sana yazdı
+soz: მოუწერია = (bana, sana) yazmış
+soz: ვის = kime; kimi
+soz: მაჩუქა = bana armağan etti
+soz: მოგწერ = sana yazarım
+soz: მივიღე = aldım (bana geldi)
+orn: ეს წიგნი ბაბუამ მაჩუქა. = Bu kitabı bana dedem armağan etti.
+orn: ვის სწერ? = Kime yazıyorsun?
+orn: ხვალ აუცილებლად მოგწერ. = Yarın sana mutlaka yazarım.
+kon: ეკა: ლუკამ მოგწერა? = Luka sana yazdı mı?
+kon: ნიკა: ჩემთვის არაფერი მოუწერია. რატომ მეკითხები? = Bana hiçbir şey yazmamış. Neden soruyorsun?
+kon: ეკა: მითხრა, ნიკას მივწერეო. = Bana “Nikaʼya yazdım” dedi.
+kon: ნიკა: ალბათ, სხვას მისწერა. = Herhalde başkasına yazmış.
+kon: ეკა: მაშინ ვიღაცას ძალიან ლამაზი წერილი აქვს. = O zaman birinde çok güzel bir mektup var.
+kon: ნიკა: საიდან იცი, რომ ლამაზია? = Güzel olduğunu nereden biliyorsun?
+kon: ეკა: ... დღეს დილით მივიღე. შენი სახელი ეწერა. = ... Bu sabah aldım. Üstünde senin adın yazıyordu.
+kon: ნიკა: და წაიკითხე?! = Sen de okudun mu?!
+kon: ეკა: მხოლოდ სამჯერ. = Yalnız üç kez.
+[dene]
+sec|“Bana armağan etti.” hangisidir?|{მაჩუქა}|{გაჩუქა};{აჩუქა};{გვაჩუქა}|{მ-}
+sec|Mektup kimin eline geçmiş?|Ekaʼnın|Nikaʼnın;Lukaʼnın;hiç kimsenin|{დილით მივიღე}
+[test]
+esle|Fiili kişisiyle eşleştir.|{მომწერა}=bana;{მოგწერა}=sana;{მისწერა}=ona;{მოგვწერა}=bize||Yazdı
+sirala|“Yarın sana mutlaka yazarım.”|{ხვალ აუცილებლად მოგწერ.}|{მომწერ}|{მო-გ-}
+sec|“Nino bana yazmış.” hangisidir?|{ნინოს ჩემთვის მოუწერია.}|{ნინომ ჩემთვის მოუწერია.};{ნინო მე მოუწერია.};{ნინოს მე მომწერა.}|3. dizi
+
+@ 2
+tablo: Ne atılır, ne kalır?|Taslak;Son biçim|{უცებ, მოულოდნელად, კარი გაიღო.};{კარი გაიღო.}|{ის ძალიან, ძალიან ბებერი იყო.};{ის ბაბუების ბაბუა იყო.}|{ოთახში ციოდა და მას სციოდა.};{პალტო არ გაუხდია.}
+tablo: Beş soruluk denetim|Soru;Araç|yineleme?;zamir|basamak?;{ძაან} → {ძალიან}|zayıf fiil?;{იყო} → {ზუზუნებდა}|kopuk bağ?;{თუმცა, რადგან}|söylüyor mu?;göster
+anlat: Son satırdaki sıraya bak: “Üşüyordu” demek yerine paltosunu çıkarmadığını göster. Editörle genç bir yazar bir kapı cümlesini dört kez yazıyor:
+yanlis: {კარი თვითონ გააღო.} (açıldı)|{კარი თვითონ გაიღო.}|kendi açıldı: {გა-ი-}
+yanlis: {იატაკში თოვლი დარჩა.}|{იატაკზე თოვლი დარჩა.}|yüzeyde: {-ზე}
+soz: მოულოდნელად = ansızın
+soz: ტყუპები = ikizler
+soz: გაუშვი = bırak gitsin; sal
+soz: იატაკი = yer (döşeme)
+soz: გაუხდია = (üstünden) çıkarmış
+soz: სციოდა = üşüyordu
+soz: ცარიელი = boş
+orn: ხელი გაუშვი! = Elimi bırak!
+orn: იატაკზე ნუ დაჯდები, ცივია. = Yere oturma, soğuk.
+orn: სტუმარი მოულოდნელად მოვიდა. = Konuk ansızın geldi.
+kon: ნია: უცებ, მოულოდნელად, კარი გაიღო. = Birden, ansızın kapı açıldı.
+kon: რედაქტორი: „უცებ“ და „მოულოდნელად“ ტყუპებია. ერთი გაუშვი. = “Birden” ile “ansızın” ikizdir. Birini bırak gitsin.
+kon: ნია: უცებ კარი გაიღო. = Birden kapı açıldı.
+kon: რედაქტორი: და „უცებ“ რატომ გჭირდება? = “Birden” neden gerekli?
+kon: ნია: კარი გაიღო. ... ცარიელია! = Kapı açıldı. ... Bomboş!
+kon: რედაქტორი: არა, ღიაა. ახლა მკითხველი შედის. = Hayır, açık. Şimdi okur içeri giriyor.
+kon: ნია: მაგრამ იქ ბაბუა იდგა! = Ama orada dedem duruyordu!
+kon: რედაქტორი: ნუ მეუბნები. მაჩვენე. = Söyleme bana. Göster.
+kon: ნია: კარი გაიღო. იატაკზე ბაბუას ჩექმებიდან თოვლი დარჩა. = Kapı açıldı. Yerde dedemin çizmelerinden kar kaldı.
+[dene]
+sec|{„არა, ღიაა“} sözü ne demek?|Boşluk, okura yer açar.|Kapı kilitlenmeli.;Cümle yanlıştır.;Oda soğuktur.|{მკითხველი შედის}
+sec|“Üşüyordu” yerine hangi cümle gösterir?|{პალტო არ გაუხდია.}|{ძალიან სციოდა.};{ოთახში ციოდა.};{ცუდად იყო.}|göster
+[test]
+sirala|“Konuk ansızın geldi.”|{სტუმარი მოულოდნელად მოვიდა.}|{წავიდა}|{მოულოდნელად}
+esle|Sorunu aracıyla eşleştir.|yineleme=zamir;karışık basamak={ძალიან};zayıf fiil={ზუზუნებდა};kopuk bağ={თუმცა}||Denetim
+sec|“Kapı kendiliğinden açıldı.” hangisidir?|{კარი თვითონ გაიღო.}|{კარი თვითონ გააღო.};{კარს თვითონ გაიღო.};{კარმა თვითონ გაიღო.}|{გა-ი-}
+
+@ 3
+tablo: {თავ-} ailesi|Sözcük;Türkçe|{თავმდაბალი};alçakgönüllü|{თავაზიანი};kibar|{თავხედი};küstah|{თავშესაფარი};sığınak|{თავდადება};özveri
+tablo: Sözcüğe üç ip bağla: {ზღურბლი}|İp;Örnek|kardeş;{კარი}|yer;{სახლი}|sahne;babam geç döndüğünde
+anlat: {თავშესაფარი} parça parça “başın sığacağı yer”dir. Türkçedeki “başını sokacak bir yer” sözüyle aynı resim!
+anlat: Sözcük oyunu: Biri söyler, ötekiler akla ilk geleni. Bakalım kim sözlük, kim yaşam konuşuyor:
+yanlis: {მე მახსენდები ბებია.}|{მე ბებია მახსენდება.}|akla gelen özne: {-ება}
+yanlis: {თავაზიანი კაცს ვხედავ.}|{თავაზიან კაცს ვხედავ.}|{-ს} önünde sıfat kısalır
+soz: მარტივი = basit, kolay
+soz: გახსენდებათ = aklınıza geliyor
+soz: მახსენდება = aklıma geliyor
+soz: არდადეგები = okul tatili
+soz: უხელოდ = elleri bırakarak, elsiz
+soz: ქულა = puan
+soz: თავაზიანი = kibar
+soz: თავხედი = küstah
+orn: ეს სავარჯიშო მარტივია. = Bu alıştırma basit.
+orn: ამ სიმღერაზე ზღვა მახსენდება. = Bu şarkıda aklıma deniz geliyor.
+orn: არდადეგები ივნისში იწყება. = Okul tatili haziranda başlıyor.
+kon: წამყვანი: თამაში მარტივია: თქვით, რაც პირველად გახსენდებათ. კერა! = Oyun basit: Aklınıza ilk geleni söyleyin. Ocak!
+kon: თედო: პური! = Ekmek!
+kon: მარი: ბებია. = Nine.
+kon: წამყვანი: ზღურბლი! = Eşik!
+kon: თედო: ფეხსაცმელი! = Ayakkabı!
+kon: მარი: მამა, როცა გვიან ბრუნდებოდა. = Babam, geç döndüğünde.
+kon: წამყვანი: თავისუფლება! = Özgürlük!
+kon: თედო: არდადეგები! = Tatil!
+kon: მარი: ველოსიპედი, უხელოდ. = Bisiklet, elleri bırakarak.
+kon: წამყვანი: თედომ ლექსიკონი თქვა, მარიმ – ცხოვრება. ორივეს ქულა! = Tedo sözlüğü söyledi, Mari yaşamı. İkinize de puan!
+soz: სავარჯიშო = alıştırma
+[dene]
+sec|{თავშესაფარი} nedir?|sığınak|şapka;yastık;kapı|başı sokacak yer
+sec|Mari sözcükleri neye bağlıyor?|kendi yaşamından sahnelere|karşıtlarına;uyaklarına;sözlüğe|üçüncü ip
+[test]
+esle|{თავ-} ailesini eşleştir.|{თავმდაბალი}=alçakgönüllü;{თავაზიანი}=kibar;{თავხედი}=küstah;{თავდადება}=özveri||Baş
+sirala|“Bu alıştırma çok basit.”|{ეს სავარჯიშო ძალიან მარტივია.}|{რთულია}|{მარტივი}
+sec|“Aklıma deniz geliyor.” hangisidir?|{ზღვა მახსენდება.}|{ზღვა მახსოვდი.};{ზღვას მახსენდება.};{ზღვა მახსენდები.}|{-ება}
+
+@ 4
+tablo: Levan ne değiştirdi?|Önce;Sonra|{ბევრი მნიშვნელოვანი საკითხი};{ერთი ხე}|{მინდა ვილაპარაკო};{ბაბუაჩემმა დარგო}|uzun cümle;kısa cümle|uyku;bir soru
+tablo: Konuşmanın üç kapısı|Bölüm;Süre|{კარი};20 saniye|{გზა};2 dakika|{ზღურბლი};son cümle
+anlat: İyi bir konuşma bazen bir ağacı kurtarır. Ertesi hafta bahçeye belediyeden biri geliyor:
+yanlis: {სიტყვა მოუსმინე!}|{სიტყვას მოუსმინე!}|dinlenen: {-ს}
+yanlis: {ხის ჩრდილზე ვზივარ.}|{ხის ჩრდილში ვზივარ.}|gölgede: {-ში}
+soz: მოხელე = görevli, memur
+soz: მოვისმინე = dinledim
+soz: დავდგათ = koyalım (ayakta duran şeyi)
+soz: დაიდგმება = konacak
+soz: დარგე = dik (fidan, ağaç)
+soz: ნერგი = fidan
+soz: ჩრდილში = gölgede
+orn: ხის ჩრდილში დავსხდეთ. = Ağacın gölgesinde oturalım.
+orn: სკამი სად დავდგათ? = Sandalyeyi nereye koyalım?
+orn: გაზაფხულზე სამი ნერგი დავრგეთ. = İlkbaharda üç fidan diktik.
+kon: მოხელე: ვინ არის ლევანი? = Levan kim?
+kon: ლევანი: მე ვარ. = Benim.
+kon: მოხელე: შენი სიტყვა მოვისმინე. სკამი სად დავდგათ? = Konuşmanı dinledim. Bankı nereye koyalım?
+kon: ლევანი: და ხე? = Ya ağaç?
+kon: მოხელე: ხე რჩება. სკამი მის ჩრდილში დაიდგმება. = Ağaç kalıyor. Bank onun gölgesine konacak.
+kon: ლევანი: ბაბუ! გაიგონე? = Dede! Duydun mu?
+kon: ბაბუა: გავიგონე. ახლა მეც მომისმინეთ, მხოლოდ ერთი წინადადებაა. = Duydum. Şimdi beni de dinleyin, yalnızca bir cümle.
+kon: მოხელე: გისმენთ. = Dinliyorum.
+kon: ბაბუა: ხე დარგე, შვილო, და ლაპარაკიც ისწავლე! = Ağaç dik evladım, konuşmayı da öğren!
+[dene]
+sec|Bank ile ağaç sorunu nasıl çözüldü?|Bank, ağacın gölgesine konacak.|Ağaç kesilecek.;Bank yapılmayacak.;Yeni ağaç dikilecek.|{მის ჩრდილში}
+sec|Dedenin tek cümlesi neyi birleştirir?|işi ve sözü|dünü ve yarını;ağacı ve bankı;suyu ve toprağı|{დარგე ... ისწავლე}
+[test]
+sirala|“Ağacın gölgesinde oturalım.”|{ხის ჩრდილში დავსხდეთ.}|{სკამზე}|{ჩრდილში}
+sec|“Beni dinle!” hangisidir?|{მომისმინე!}|{მოუსმინე!};{მოგისმინე!};{მოვისმინე!}|{-მ-}
+dinle|{გაზაფხულზე სამი ნერგი დავრგეთ.}|İlkbaharda üç fidan diktik.|İlkbaharda üç ağaç kestik.;Üç ilkbahar bekledik.;Üç fidan kurudu.|{ნერგი}
+
+@ 5
+tablo: Bavuldaki sözcükler|Ağırlık;Örnek|hafif;{ატამი, უკაცრავად}|ağır;{სამძიმარი}|kitaba sığmayan;{გენაცვალე}|sözlükte yazmayan;{დუმილი}
+anlat: Bavulun başına bir şey daha geldi: Havaalanında yitti! (Denemenin devamı bu ders için yazıldı.)
+oku: აეროპორტში ჩემოდანი დავკარგე. = Havaalanında bavulumu yitirdim.
+oku: თანამშრომელმა მკითხა: „რა ფერისაა?“ = Görevli bana sordu: “Ne renk?”
+oku: „ყავისფერი, ცალი სახელურით“, ვუთხარი. = “Kahverengi, tek saplı,” dedim.
+oku: „და რა იდო შიგ?“ „სიტყვები“, გავიცინე. „რვეულები, ორი წლის სიტყვები.“ = “İçinde ne vardı?” “Sözcükler,” diye güldüm. “Defterler, iki yılın sözcükleri.”
+oku: მან თავი ასწია: „მაგრამ თქვენ ახლაც ქართულად ლაპარაკობთ.“ = Başını kaldırdı: “Ama siz şu anda da Gürcüce konuşuyorsunuz.”
+oku: გავჩერდი. მართლაც, ყველაფერი ქართულად მეთქვა. = Durdum. Gerçekten, her şeyi Gürcüce söylemiştim.
+oku: ჩემოდანი მეორე დღეს იპოვეს. = Bavulu ertesi gün buldular.
+oku: სახლში რომ მივიტანე, ძალიან მსუბუქი მომეჩვენა. = Eve götürdüğümde bana çok hafif geldi.
+soz: დავკარგე = yitirdim
+soz: ცალი = tek (bir çiftin biri)
+soz: შიგ = içinde
+soz: იდო = (yatık) duruyordu
+soz: ასწია = kaldırdı
+soz: მივიტანე = götürdüm
+soz: მომეჩვენა = bana öyle geldi
+yanlis: {ჩემოდანში წიგნები იდგა.}|{ჩემოდანში წიგნები იდო.}|Yatık duran: {იდო}
+yanlis: {ქართული ლაპარაკობ.}|{ქართულად ლაპარაკობ.}|Hangi dilde: {-ად}
+orn: ცალი ხელთათმანი დავკარგე. = Eldivenimin tekini yitirdim.
+orn: შიგ რა დევს? = İçinde ne var?
+orn: ხმაური მომეჩვენა. = Bana bir gürültü olmuş gibi geldi.
+[dene]
+sec|Bavul neden hafif geldi?|Sözcükler artık kafasındaydı.|İçi boşaltılmıştı.;Defterler yanmıştı.;Bavul değişmişti.|{ახლაც ქართულად ლაპარაკობთ}
+sec|“İçinde defterler vardı.” hangisidir?|{შიგ რვეულები იდო.}|{შიგ რვეულები იდგა.};{შიგ რვეულები იჯდა.};{შიგ რვეულები ეკიდა.}|yatık
+[test]
+sirala|“Eldivenimin tekini yitirdim.”|{ცალი ხელთათმანი დავკარგე.}|{ვიპოვე}|{ცალი}
+esle|Duruşu fiiliyle eşleştir.|{იდო}=yatık durur;{იდგა}=ayakta durur;{ეკიდა}=asılı durur;{იჯდა}=oturur||Duruş
+sec|“Çok hafif geldi bana.”|{ძალიან მსუბუქი მომეჩვენა.}|{ძალიან მსუბუქი მოვეჩვენე.};{ძალიან მსუბუქად მომიტანა.};{ძალიან მსუბუქი მივიტანე.}|{მომეჩვენა}
+
+@ 6
+tablo: Çeviri kararları|Türkçe;Seçim|uymak (anahtar);{ერგება}|cebine koymak;{ჯიბეში ჩაიდო}|görülecek;{სანახავი}
+anlat: Atölyede ikinci parça. Önce Türkçesini kapatıp Gürcücesini oku, sonra tersini yap (parça bu ders için yazıldı):
+oku: ბაბუამ გასაღები ბავშვს გაუწოდა. = Dede anahtarı çocuğa uzattı.
+oku: „რომელი კარისაა?“ „არ ვიცი. კარი დაიკარგა, გასაღები დარჩა.“ = “Hangi kapının?” “Bilmiyorum. Kapı yitti, anahtar kaldı.”
+oku: ბავშვმა ის ჯიბეში ჩაიდო და მთელი ზაფხული ეზოებში დადიოდა. = Çocuk onu cebine koydu ve bütün yaz avlularda dolaştı.
+oku: შემოდგომაზე დაბრუნდა: „ბაბუ, არც ერთ კარს არ ერგება.“ = Sonbaharda döndü: “Dede, hiçbir kapıya uymuyor.”
+oku: „კარგია“, თქვა ბაბუამ. „მაშ, კიდევ ბევრი კარია სანახავი.“ = “İyi,” dedi dede. “Demek görülecek daha çok kapı var.”
+anlat: Karar: “uymuyor” için {არ უხდება} dersen kapıya anahtar “yakışmaz”, giysi gibi olur! Anahtar, ayakkabı, kapak {ერგება}: ölçüsü tutar.
+soz: ერგება = uyuyor (ölçüsü tutuyor)
+soz: ჩაიდო = (cebine) koydu
+soz: დადიოდა = dolaşıyordu
+soz: სანახავი = görülecek
+soz: ლექცია = ders (üniversitede), konferans
+soz: დაარსა = kurdu
+soz: რომელი = hangi
+yanlis: {გასაღები კარი ერგება.}|{გასაღები კარს ერგება.}|neye: {-ს}
+yanlis: {ფეხსაცმელი არ მიხდება.} (küçük geliyor)|{ფეხსაცმელი არ მერგება.}|ölçü: {ერგება}
+orn: ეს ფეხსაცმელი არ მერგება. = Bu ayakkabı bana olmuyor (küçük ya da büyük).
+orn: ეს ფერი ძალიან გიხდება. = Bu renk sana çok yakışıyor.
+orn: ლექცია ათზე იწყება. = Ders onda başlıyor.
+kultur: Gürcücenin üniversite kürsüsüne çıktığı günü tarihçi İvane Cavahişviliʼye borçluyuz. Tiflis Üniversitesi 26 Ocak 1918ʼde (eski takvimle) açıldı; birkaç gün sonra ilk dersi Cavahişvili verdi. Konusu insan kişiliğinin eski Gürcü edebiyatı ve yaşamındaki yeriydi. Bugün her 12 Şubatʼta üniversitede bu dersin anısına “yılın ilk açık dersi” yapılır. Cavahişvili 1940ʼta, yine halka açık bir konuşma yaparken yaşamını yitirdi. Söz ustalığı, onun için bir ömürdü.
+[dene]
+sec|{„კიდევ ბევრი კარია სანახავი“} neyi anlatır?|Aramanın kendisi armağandır.|Anahtar bozuktur.;Çocuk tembeldir.;Kapılar kilitlidir.|umut
+sec|Ayakkabı küçük geliyorsa ne dersin?|{არ მერგება.}|{არ მიხდება.};{არ მიყვარს.};{არ მეკუთვნის.}|ölçü
+[test]
+sirala|“Ders onda başlıyor.”|{ლექცია ათზე იწყება.}|{მთავრდება}|{ლექცია}
+esle|“Uymak”ı eşleştir.|anahtar kapıya={ერგება};renk sana={გიხდება};ayakkabı bana={მერგება};şapka ona={უხდება}||Ölçü mü, yakışma mı?
+sec|İlk Gürcüce üniversite dersini kim verdi?|İvane Cavahişvili|İvane Maçabeli;Tedo Sahokia;Geronti Kikodze|1918
+
+@ 7|Konuşma|Dilek konuşması: Ninenin doğum günü
+anlat: Aile toplantısında bir dakikalık dilek sözü söylemek Gürcü sofrasının güzel bir geleneğidir. Çayla da yapılır! Gia, ablası Nana ile hazırlanıyor. Hangi sözler gidiyor, hangisi kalıyor?
+kon: გია: ბებიის დაბადების დღეზე სიტყვა უნდა ვთქვა. რა ვთქვა? = Ninemin doğum gününde konuşmam gerek. Ne diyeyim?
+kon: ნანა: რა გახსენდება, როცა მის სახლზე ფიქრობ? = Evini düşününce aklına ne geliyor?
+kon: გია: კიბე. სულ კიბეზე იჯდა და გველოდებოდა. = Merdiven. Hep merdivende oturur, bizi beklerdi.
+kon: ნანა: აი, დასაწყისი. მერე? = İşte başlangıç. Sonra?
+kon: გია: მერე ვუსურვებ ჯანმრთელობას, ბედნიერებას ... = Sonra sağlık, mutluluk dilerim ...
+kon: ნანა: ამას ყველა ეტყვის. შენ რას უსურვებ? = Bunu herkes söyler. Sen ne dilersin?
+kon: გია: რომ აღარ დაგველოდოს. ჩვენ მივიდეთ, ადრე. = Artık bizi beklemesin. Biz gidelim, erkenden.
+kon: ნანა: გაჩერდი. მეტი აღარაფერი თქვა. = Dur. Başka bir şey söyleme.
+kon: გია: მოკლე არ არის? = Kısa değil mi?
+kon: ნანა: მე უკვე ვტირი, ბებია კი ჯერ არც მოსულა! = Ben ağlıyorum bile, ninem ise daha gelmedi!
+soz: ვუსურვებ = (ona) dilerim
+soz: გისურვებ = sana dilerim
+soz: ჯანმრთელობა = sağlık
+soz: ბედნიერება = mutluluk
+soz: გველოდებოდა = bizi beklerdi
+soz: დაგველოდოს = bizi beklesin
+soz: დაბადების დღე = doğum günü|foto/1f382
+soz: მივიდეთ = gidelim, varalım
+tablo: Dilek konuşmasının dört adımı|Adım;Gia|resim;{სულ კიბეზე იჯდა}|neden;{გველოდებოდა}|dilek;{აღარ დაგველოდოს}|sus!;{მეტი აღარაფერი}
+tablo: Dilemek kime göre değişir|Kime;Fiil|sana;{გისურვებ}|size;{გისურვებთ}|ona;{ვუსურვებ}|bana (sen dile);{მისურვე}
+anlat: Genel dilek (“sağlık, mutluluk”) güzeldir, ama kimseye ait değildir. Özel dilek bir anıdan doğar. Anıyı bul, dilek kendiliğinden gelir.
+yanlis: {გისურვებ ჯანმრთელობა.}|{გისურვებ ჯანმრთელობას.}|dilenen: {-ს}
+yanlis: {ამას ყველა იტყვიან.}|{ამას ყველა იტყვის.}|{ყველა} tekil fiil alır
+orn: გისურვებთ ბედნიერ გზას! = Size iyi yolculuklar dilerim!
+orn: დაბადების დღეს გილოცავ! = Doğum günün kutlu olsun!
+orn: ცოტა დამელოდე, მოვდივარ! = Biraz bekle beni, geliyorum!
+anlat: Şimdi sen konuş: Sevdiğin biri için bir dakikalık dilek konuşması hazırla. Bir resim, bir neden, bir özel dilek, sonra sus. “Sağlık, mutluluk, başarı” sözcükleri yasak!
+[dene]
+sec|Gianʼın dileği neden özel?|Kendi anısından doğuyor.|Çok uzun.;Kitaptan alınmış.;Herkes söylüyor.|merdiven
+sec|“Sana mutluluk dilerim.” hangisidir?|{გისურვებ ბედნიერებას.}|{გისურვებ ბედნიერება.};{ვუსურვებ ბედნიერებას.};{მისურვებ ბედნიერება.}|{გ-} + {-ს}
+dinle|{ცოტა დამელოდე, მოვდივარ!}|Biraz bekle beni, geliyorum!|Biraz beklerim, gelme!;Seni az bekledim.;Beni bekleme, git!|{დამელოდე}
+sirala|“Doğum günün kutlu olsun!” (nine)|{ბებო, დაბადების დღეს გილოცავ!}|{გისურვებ}|{გილოცავ}
+yaz|“Sağlık” sözcüğünü Gürcüce yaz.|{ჯანმრთელობა}||{ჯან-მრთელ-ობა}
+[test]
+sec|Nana neden “başka bir şey söyleme” dedi?|Söz tamamlanmıştı.|Konuşma kötüydü.;Nine gelmişti.;Zaman bitmişti.|sus!
+esle|Kişiyi fiiliyle eşleştir.|sana={გისურვებ};size={გისურვებთ};ona={ვუსურვებ};bana={მისურვე}||Dilemek
+dinle|{სულ კიბეზე იჯდა და გველოდებოდა.}|Hep merdivende oturur, bizi beklerdi.|Merdivenden düştü ve bekledi.;Bizi hiç beklemezdi.;Merdivende onu bekledik.|{გველოდებოდა}
+sirala|“Size iyi yolculuklar dilerim!”|{გისურვებთ ბედნიერ გზას!}|{გილოცავთ}|{გისურვებთ}
+yaz|“Mutluluk” sözcüğünü Gürcüce yaz.|{ბედნიერება}||{ბედ-ნიერ-ება}
+sec|“Bunu herkes söyler.” hangisidir?|{ამას ყველა იტყვის.}|{ამას ყველა იტყვიან.};{ამას ყველას იტყვის.};{ამას ყველამ იტყვის.}|tekil
+sec|Konuşmanın ilk cümlesi ne olmalı?|bir resim|bir özür;bir tarih;bir liste|{კიბე}
+sec|Boşluğa ne gelir? {დედა, მე ___ ?} (beni bekler misin)|{დამელოდები}|{დაგელოდები};{დაელოდები};{დაველოდები}|{-მ-}
+
+@ 8|Çeviri|B2ʼnin son atölyesi
+anlat: Özeti oku. Bu, B2ʼnin son özeti. Baktığında hangi satırı artık düşünmeden söylüyorsun? Onun yanına bir işaret koy: Orası artık senin dilin.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Bana yazdı;{მომწერა}|Ansızın;{მოულოდნელად}|Aklıma geliyor;{მახსენდება}|Gölgede;{ჩრდილში}|Bana olmuyor (ölçü);{არ მერგება}|Sana dilerim;{გისურვებ}|Beni bekle;{დამელოდე}
+anlat: Çeviri tuzağı: “Getirmek” Gürcücede canlıyı cansızdan ayırır. Eşya {მოიტანა}, insan, hayvan, hatta araba {მოიყვანა}. Götürürken de öyle: {წაიღო} (eşya), {წაიყვანა} (canlı). “Kardeşimi getirdim” derken {მოვიტანე} dersen kardeşini koltuğunun altında taşımış olursun!
+yanlis: “Kardeşimi de getirdim.” = {ჩემი ძმაც მოვიტანე.}|“Kardeşimi de getirdim.” = {ჩემი ძმაც მოვიყვანე.}|canlı: {მოყვანა}
+orn: წიგნები ხვალ მოიტანე. = Kitapları yarın getir.
+orn: შენი მეგობრებიც მოიყვანე! = Dostlarını da getir!
+orn: ბავშვი სკოლაში მამამ წაიყვანა. = Çocuğu okula babası götürdü.
+soz: მოიტანა = getirdi (eşya)
+soz: მოიყვანა = getirdi (canlı)
+oku: რა მოგაქვს? = Ne getiriyorsun?
+oku: „რა მოგაქვს?“ ჰკითხა დედამ კართან. „არაფერი“, თქვა ლევანმა და ქურთუკი მაგრად შეიკრა. = “Ne getiriyorsun?” diye sordu annesi kapıda. “Hiçbir şey,” dedi Levan ve montunu sıkıca kapattı.
+oku: ქურთუკი შეირხა. „აბა, ვინ მოგყავს?“ გაასწორა დედამ. = Mont kımıldadı. “Peki, kimi getiriyorsun?” diye düzeltti annesi.
+oku: ქურთუკიდან ორი ყური გამოჩნდა. = Monttan iki kulak göründü.
+oku: „კატა აქ ვერ დარჩება“, თქვა დედამ. „ხვალ უკან წაიყვან.“ = “Kedi burada kalamaz,” dedi annesi. “Yarın geri götürürsün.”
+oku: მეორე დღეს წვიმდა. მესამე დღესაც. = Ertesi gün yağmur yağıyordu. Üçüncü gün de.
+oku: ერთ კვირაში მამამ მაღაზიიდან პატარა ჯამი მოიტანა. = Bir hafta sonra babası dükkândan küçük bir kâse getirdi.
+oku: „ეს ვისთვისაა?“ ჰკითხა დედამ. „არავისთვის“, უპასუხა მამამ. ჯამზე უკვე ეწერა: „გრამატიკა“. = “Bu kimin için?” diye sordu annesi. “Hiç kimse için,” dedi babası. Kâsenin üstünde yazıyordu bile: “Gramer”.
+soz: მოგაქვს = getiriyorsun (eşya)
+soz: მოგყავს = getiriyorsun (canlı)
+soz: შეიკრა = (giysisini) ilikledi, kapattı
+soz: წაიყვან = götürürsün (canlı)
+soz: ჯამი = kâse
+soz: ქურთუკი = mont
+soz: დარჩება = kalacak, kalır
+anlat: Yazma görevi: Kedi “Gramer” kendi ağzından anlatsın: {მოიტანეს თუ მოიყვანეს?} (Beni eşya gibi mi getirdiler, can gibi mi?) Altı cümle. Sonra üçte birini kes. B2 bitti, kapı açık!
+[dene]
+sec|Annenin düzeltmesi neyi ele verdi?|Montta canlı olduğunu anlamıştı.|Levanʼın dili zayıftı.;Mont yırtıktı.;Kapı açıktı.|{ვინ მოგყავს?}
+sec|“Kız kardeşimi de getirdim.” hangisidir?|{ჩემი დაც მოვიყვანე.}|{ჩემი დაც მოვიტანე.};{ჩემი დაც წავიღე.};{ჩემი დაც მივიტანე.}|canlı
+sirala|“Kitapları yarın getir.”|{წიგნები ხვალ მოიტანე.}|{მოიყვანე}|eşya
+yaz|“Kâse” sözcüğünü Gürcüce yaz.|{ჯამი}||{ჯა-მი}
+dinle|{შენი მეგობრებიც მოიყვანე!}|Dostlarını da getir!|Dostların da geldi!;Dostlarını bekle!;Dostuna da götür!|{მოიყვანე}
+[test]
+sec|Kediye neden “Gramer” dendi?|Bir dilbilgisi yanlışıyla eve girdi.|Okula gidiyordu.;Kitap yemişti.;Babanın öğretmeniydi.|{რა} – {ვინ}
+sirala|“Çocuğu okula babası götürdü.”|{ბავშვი სკოლაში მამამ წაიყვანა.}|{წაიღო}|canlı
+dinle|{კატა აქ ვერ დარჩება.}|Kedi burada kalamaz.|Kedi burada kaldı.;Kedi buraya gelmez.;Kediyi burada bulduk.|{ვერ დარჩება}
+esle|Getir – götürʼü eşleştir.|{მოიტანა}=eşyayı getirdi;{მოიყვანა}=canlıyı getirdi;{წაიღო}=eşyayı götürdü;{წაიყვანა}=canlıyı götürdü||Canlı – cansız
+yaz|“Mont” sözcüğünü Gürcüce yaz.|{ქურთუკი}||{ქურ-თუ-კი}
+sec|Anne ne zaman razı oldu?|Bunu hiç söylemedi, biz anladık.|İlk gün;Kâseyi alınca kendisi;Yağmur dinince|söyleme, göster
+sec|Boşluğa ne gelir? {ეს ქურთუკი აღარ ___ , პატარაა.}|{მერგება}|{მიხდება};{მახსენდება};{მომწერა}|ölçü
+sec|{„არავისთვის“} sözü nasıl bir tondadır?|şakacı|kızgın;korkmuş;resmî|kâsede ad yazıyor
+
+@@
+sec|“Luka bana yazdı.” hangisidir?|{ლუკამ მომწერა.}|{ლუკამ მისწერა.};{ლუკამ მოგწერა.};{ლუკას მომწერა.}|{მო-მ-}
+sirala|“Kardeşimi de getirdim.”|{ჩემი ძმაც მოვიყვანე.}|{მოვიტანე}|canlı
+dinle|{ამ სიმღერაზე ზღვა მახსენდება.}|Bu şarkıda aklıma deniz geliyor.|Bu şarkı denizde söylenir.;Denizde bu şarkıyı duydum.;Denizi hiç anımsamıyorum.|{მახსენდება}
+sec|“Bu anahtar uymuyor.”|{ეს გასაღები არ ერგება.}|{ეს გასაღები არ უხდება.};{ეს გასაღები არ უყვარს.};{ეს გასაღები არ ელოდება.}|ölçü
+yaz|“Gölge” sözcüğünü Gürcüce yaz.|{ჩრდილი}||{ჩრდი-ლი}

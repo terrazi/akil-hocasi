@@ -1,0 +1,283 @@
+@ 1
+tablo: Six doors for one thought|Door;Effect|{It was Ruth who found it.};kişi parlar|{What she found was a letter.};nesne parlar|{She did find it!};kuşkuya yanıt|{Never had she seen such a thing.};yüksek ses|{Having found it, she sat down.};arka plan
+tablo: Which door, when?|Situation;Door|arkadaşın inanmıyor;{She did find it!}|yanlış kişi övülüyor;{It was Ruth who ...}|törensel konuşma;{Never had ...}|öykü akıyor;{Having found it, ...}
+anlat: Aynı olay, üç tanık. Biri komşu, biri gazeteci, biri büyükanne. Her biri kendi kapısından giriyor. Hangisi sana daha inandırıcı geliyor? (Metin bu ders için yazıldı.)
+oku: The neighbour said: "She did find it! I saw her face." = Komşu dedi ki: “Buldu işte! Yüzünü gördüm.”
+oku: The newspaper wrote: "It was in the attic that the lost letter was found." = Gazete yazdı: “Yitik mektup tavan arasında bulundu.”
+oku: The grandmother stood up at dinner. "Never have I been so glad to be wrong," she said. = Büyükanne yemekte ayağa kalktı. “Yanıldığıma hiç bu kadar sevinmemiştim,” dedi.
+oku: Ruth herself said very little. Having read the letter twice, she put it back. = Ruth ise çok az konuştu. Mektubu iki kez okuyup yerine koydu.
+oku: "What I found," she told me years later, "was my father's handwriting. The letter was only the paper it was on." = “Bulduğum şey,” dedi bana yıllar sonra, “babamın el yazısıydı. Mektup yalnızca üstüne yazıldığı kâğıttı.”
+yanlis: {Never I have been so glad.}|{Never have I been so glad.}|{Never} başta: devrik
+yanlis: {It was Ruth found the letter.}|{It was Ruth who found the letter.}|{who / that} gerekir
+soz: attic = tavan arası
+soz: glad = memnun, sevinçli
+soz: handwriting = el yazısı
+soz: witness = tanık
+soz: face = yüz
+soz: herself = kendisi (kadın)
+soz: lost = yitik, kayıp
+orn: Never have I seen so many stars. = Hiç bu kadar çok yıldız görmemiştim.
+orn: What I need is a cup of tea. = Bana gereken bir fincan çay.
+orn: She wrote it herself. = Onu kendisi yazdı.
+[dene]
+sec|Arkadaşın “Aramadın!” diyor. Hangi kapı?|{I did call!}|{Never did I call!};{It was a call that I.};{Having called, I sat.}|kuşkuya yanıt
+sec|Ruth asıl neyi buldu?|babasının el yazısını|bir kâğıdı;bir haberi;tavan arasını|{my father's handwriting}
+[test]
+esle|Kapıyı etkisiyle eşleştir.|{It was Ruth who ...}=kişi;{What she found was ...}=nesne;{She did find it!}=kuşkuya yanıt;{Never had she ...}=yüksek ses||Altı kapı
+sirala|“Hiç bu kadar çok yıldız görmemiştim.”|{Never have I seen so many stars.}|{much}|devrik
+sec|{___ the door, he took off his shoes.}|{Having closed}|{Have closed};{Having close};{He closing}|arka plan
+
+@ 2
+tablo: The editor's scissors|Before;After|{In my own personal opinion, I think};{I think}|{at this moment in time};{now}|{due to the fact that};{because}|{a free gift};{a gift}
+tablo: Say or show?|Say;Show|{He was nervous.};{He read the same line three times.}|{She loved the dog.};{She cut her sandwich in two.}|{The house was old.};{Every step had its own note.}
+anlat: Sol sütun fazla kilodur: {gift} zaten bedavadır, {opinion} zaten kişiseldir. Makası eline al, ama kemiğe dokunma. Bir editörle öğrencisi tek bir cümlenin üstünde:
+yanlis: {due the fact that it rained}|{because it rained}|kısa olan doğru ve güzel
+yanlis: {He more nervous was than me.}|{He was more nervous than me.}|sıra
+soz: scissors = makas|foto/2702
+soz: opinion = görüş
+soz: gift = armağan
+soz: adverb = belirteç, zarf
+soz: sentence = cümle; ceza (mahkemede)
+soz: delete = silmek
+soz: necessary = gerekli
+orn: In my opinion, it's too long. = Bence çok uzun.
+orn: Is this word necessary? = Bu sözcük gerekli mi?
+orn: Pass me the scissors, please. = Makası uzatır mısın lütfen?
+kon: Student: "He walked very slowly and sadly out of the big, dark, empty house." = “Büyük, karanlık, boş evden çok yavaş ve üzgün üzgün çıktı.”
+kon: Editor: Which word would you save from a fire? = Yangından hangi sözcüğü kurtarırdın?
+kon: Student: "Empty". = “Boş”u.
+kon: Editor: Then the house can stay. What about "very slowly"? = O zaman ev kalsın. Peki “çok yavaş”?
+kon: Student: I need it. He doesn't want to leave. = Gerekli. Gitmek istemiyor.
+kon: Editor: Show me his hand. = Bana elini göster.
+kon: Student: ... "He left the empty house and went back twice for his hat." = ... “Boş evden çıktı ve şapkası için iki kez geri döndü.”
+kon: Editor: Twice? = İki kez mi?
+kon: Student: The first time he forgot what he had come for. = İlkinde ne için geldiğini unuttu.
+[dene]
+sec|{at this moment in time} yerine:|{now}|{never};{then};{soon}|makas
+sec|Öğrenci üzüntüyü sonunda nasıl gösterdi?|iki kez geri döndürerek|“üzgün” yazarak;evi büyüterek;yangın çıkararak|göster
+[test]
+sirala|“Bu sözcük gerekli mi?”|{Is this word necessary?}|{does}|{necessary}
+esle|Fazlayı kısayla eşleştir.|{due to the fact that}={because};{at this moment in time}={now};{a free gift}={a gift};{In my own personal opinion}={I think}||Makas
+sec|Hangisi gösterir?|{She set two plates, then put one back.}|{She was lonely.};{She felt very sad.};{Her sadness was great.}|yalnızlık
+
+@ 3
+tablo: False friends|Word;Not ..., but ...|{sympathetic};sempatik değil, anlayışlı|{actually};aktüel değil, aslında|{sensible};hassas değil, aklı başında|{eventually};belki değil, sonunda|{chef};şef değil, aşçıbaşı
+tablo: Three strings for a new word|String;{threshold}|kardeş;{door}|karşıt;{the middle of the room}|sahne;yeni komşu, elinde tuz kutusu
+anlat: Yalancı dostlar en çok kendine güvenen konuşanı yakalar. {My mother is very sensible} dersen “aklı başında” dersin; hassas demek istiyorsan {sensitive}. Tek hece, başka anne!
+anlat: İş görüşmesinde bir yanlış anlama:
+yanlis: {My brother is sympathetic, everybody likes him.} (sempatik)|{My brother is likeable, everybody likes him.}|{sympathetic} = anlayışlı
+yanlis: {Eventually it will rain.} (belki yağar)|{It may rain.}|{eventually} = sonunda
+soz: sensible = aklı başında, mantıklı
+soz: sensitive = duyarlı, hassas
+soz: eventually = sonunda, en sonunda
+soz: chef = aşçıbaşı
+soz: boss = patron, şef
+soz: likeable = sempatik, sevilen
+soz: apply for = -e başvurmak
+orn: Be sensible! Take a coat. = Mantıklı ol! Palto al.
+orn: We eventually found the house. = Evi sonunda bulduk.
+orn: She has sensitive skin. = Cildi hassastır.
+kon: Manager: So, why did you leave your last job? = Peki, son işinizden neden ayrıldınız?
+kon: Selim: My chef shouted all day. = Aşçıbaşım bütün gün bağırırdı.
+kon: Manager: You worked in a restaurant? = Lokantada mı çalışıyordunuz?
+kon: Selim: No, in a bank. = Hayır, bankada.
+kon: Manager: The bank had a chef? = Bankanın aşçıbaşı mı vardı?
+kon: Selim: Of course! Every bank has one. He sat next to the window. = Elbette! Her bankada olur. Pencerenin yanında otururdu.
+kon: Manager: ... You mean your boss! = ... Patronunuzu diyorsunuz!
+kon: Selim: Ah. Yes. Eventually. = Ha. Evet. Sonunda.
+kon: Manager: You learn fast. When can you start? = Çabuk öğreniyorsunuz. Ne zaman başlayabilirsiniz?
+[dene]
+sec|“Mantıklı bir karar”|{a sensible decision}|{a sensitive decision};{a sympathetic decision};{an actual decision}|{sensible}
+sec|Selim hangi yalancı dosta takıldı?|{chef}|{bank};{window};{start}|patron {boss}
+[test]
+esle|Yalancı dostu gerçek anlamıyla eşleştir.|{sympathetic}=anlayışlı;{actually}=aslında;{sensible}=aklı başında;{eventually}=sonunda||Dikkat
+sirala|“Evi sonunda bulduk.”|{We eventually found the house.}|{maybe}|{eventually}
+sec|“Güneşe karşı hassas” hangisidir?|{sensitive to the sun}|{sensible to the sun};{sympathetic to the sun};{sentimental to the sun}|{sensitive}
+
+@ 4
+tablo: The three-minute speech|Part;Amara|sahne;{the only warm place on our street}|üçleme;{on Mondays, on Fridays, for ever}|duraklama;{... one, two, three ...}|dönüş;{I am still cold on Mondays.}
+tablo: Openings|Sleepy;Awake|{Today I am going to talk about ...};{When I was eight, ...}|{As you all know, ...};{Nobody told me that ...}|{Sorry, I'm nervous.};üç saniye sessizlik, sonra ilk cümle
+anlat: Konuşmanın görünmeyen yarısı salondadır. Amara konuştu; şimdi gerçek dinleyiciler soruyor. Zor soruya kısa ve dürüst yanıt ver:
+yanlis: {When I was eight years, ...}|{When I was eight, ...}|yaş: {years} yalnız kalmaz
+yanlis: {the only one warm place}|{the only warm place}|{only} + sıfat + ad
+soz: council = belediye meclisi, kurul
+soz: heating = ısıtma, kalorifer
+soz: cost = mal olmak; maliyet
+soz: borrow = ödünç almak
+soz: suggest = önermek
+soz: the only = tek, biricik
+soz: honest = dürüst
+orn: You're the only person who came. = Gelen tek kişi sensin.
+orn: How much does it cost? = Ne kadara mal oluyor?
+orn: That's an honest answer. = Bu dürüst bir yanıt.
+kon: Councillor: A lovely speech. But heating costs money. = Güzel bir konuşma. Ama ısıtma para ister.
+kon: Amara: It does. How much? = İster. Ne kadar?
+kon: Councillor: For Mondays? About as much as our Christmas lights. = Pazartesiler için mi? Aşağı yukarı yılbaşı ışıklarımız kadar.
+kon: Amara: Then I'd like to suggest a dark Christmas and a warm Monday. = O zaman karanlık bir yılbaşı ile sıcak bir pazartesi öneriyorum.
+kon: Man: And if nobody comes on Mondays? = Ya pazartesileri kimse gelmezse?
+kon: Amara: I'll be there. I'm the one who's eight. = Ben orada olacağım. Sekiz yaşında olan benim.
+kon: Man: You're not eight! = Sekiz yaşında değilsin ki!
+kon: Amara: No. But somebody is. = Değilim. Ama biri mutlaka öyle.
+kon: Councillor: ... Can we vote now? = ... Şimdi oylayabilir miyiz?
+soz: councillor = meclis üyesi
+[dene]
+sec|{But somebody is.} neden güçlü bir yanıttır?|Kendi öyküsünü herkesin yapar.|Yaşını gizler.;Soruyu geçiştirir.;Rakam verir.|her zaman sekiz yaşında biri var
+sec|{She was the ___ child in the room.} (tek)|{only}|{one only};{alone};{lonely one}|{the only}
+[test]
+sirala|“Gelen tek kişi sensin.”|{You are the only person who came.}|{alone}|{the only}
+sec|En uyanık açılış hangisidir?|{When I was eight, I stole a book.}|{Today I am going to talk about books.};{As you all know, books are good.};{Sorry, I'm nervous.}|sahne
+esle|Bölümü örneğiyle eşleştir.|sahne={the only warm place};üçleme={on Mondays, on Fridays, for ever};öneri={a warm Monday};dönüş={somebody is eight}||Konuşma
+
+@ 5
+tablo: What went, what stayed|Four pages;One minute|iki alıntı;bir pencere|köprü şakası;bir top|{nevertheless};{Now you know where the window is.}
+anlat: Dede o akşam ne düşündü? Peçetesinin arkasına bir şey yazmış. Torunu yıllar sonra buluyor (bu ders için yazıldı):
+oku: I found the napkin in his good jacket, folded in four. = Peçeteyi güzel ceketinde buldum, dörde katlanmış.
+oku: He had written on it with the pen he used for crosswords. = Üstüne bulmaca çözerken kullandığı kalemle yazmıştı.
+oku: "Things to say if they ask me to speak," it said, and there were five points. = “Konuşmamı isterlerse söylenecekler,” yazıyordu ve beş madde vardı.
+oku: One: thank everybody. Two: the cake. Three: do not mention the war, or your knee. = Bir: herkese teşekkür et. İki: pasta. Üç: savaştan da dizinden de söz etme.
+oku: Four was crossed out so well that I could not read it. = Dördüncünün üstü öyle iyi çizilmişti ki okuyamadım.
+oku: Five: "The window was already broken. I never told her. She needed to give it to me, and I needed to give back the ball." = Beş: “Pencere zaten kırıktı. Ona hiç söylemedim. Onun bana bunu vermesi, benim de topu geri vermem gerekiyordu.”
+oku: Nobody had asked him to speak. = Kimse ondan konuşmasını istememişti.
+oku: I read it aloud in the empty room, and it took less than a minute. = Boş odada yüksek sesle okudum; bir dakikadan az sürdü.
+soz: jacket = ceket
+soz: fold = katlamak
+soz: crossword = çapraz bulmaca
+soz: cross out = üstünü çizmek
+soz: aloud = yüksek sesle
+soz: point = madde; nokta
+soz: mention = sözünü etmek
+yanlis: {Don't mention about the war.}|{Don't mention the war.}|{mention} edat almaz
+yanlis: {It was crossed out so good that ...}|{It was crossed out so well that ...}|fiile {well}
+orn: Read it aloud, please. = Yüksek sesle oku lütfen.
+orn: He never mentioned her name. = Onun adını hiç anmadı.
+orn: Fold the paper in two. = Kâğıdı ikiye katla.
+[dene]
+sec|{The window was already broken.} neyi değiştirir?|Torunun suçu hiç olmamıştı.|Dede yalan söylemişti ve kızgındı.;Top yitmişti.;Ev satılmıştı.|sessiz armağan
+sec|{She sings so ___ that everybody stops.}|{well}|{good};{nice};{goodly}|fiili niteler
+[test]
+sirala|“Kâğıdı ikiye katla.”|{Fold the paper in two.}|{half}|{fold in}
+sec|Dördüncü maddenin üstü neden çizilmiş olabilir?|Söyleyemeyeceği bir şeydi.|Yazım yanlışıydı.;Pastayla ilgiliydi.;Kalem bitmişti.|çıkarım
+dinle|{He never mentioned her name.}|Onun adını hiç anmadı.|Adını hiç bilmedi.;Ona hiç ad vermedi.;Adını yanlış söyledi.|{mention}
+
+@ 6
+tablo: Three decisions|Türkçe;Bad / Good|düzeltti (şapka);{corrected} / {straightened}|karşılanmak;{to meet} / {being met}|çekti (perdeyi);{pulled away} / {drew the curtain}
+anlat: Atölyede ikinci parça. Önce Türkçesini oku, zihninde çevir: “Kar üç gün yağdı. Dördüncü gün babam kapıyı açtı ve durdu. Bahçede tek bir ayak izi vardı, bize doğru geliyor, geri dönmüyordu.” Şimdi karşılaştır (parça bu ders için yazıldı):
+oku: It snowed for three days. = Kar üç gün yağdı.
+oku: On the fourth day my father opened the door and stopped. = Dördüncü gün babam kapıyı açtı ve durdu.
+oku: There was one line of footprints in the garden, coming towards us and not going back. = Bahçede bize doğru gelen ve geri dönmeyen tek sıra ayak izi vardı.
+oku: "Who's there?" he asked the empty kitchen. = “Kim var orada?” diye sordu boş mutfağa.
+oku: Something behind the stove sneezed. = Sobanın arkasında bir şey hapşırdı.
+anlat: Karar 1: “tek bir ayak izi”. {one footprint} dersen tek ayaklı biri gelmiş olur! Türkçede tekil, İngilizcede {one line of footprints}.
+anlat: Karar 2: “geri dönmüyordu”. {not going back}: {-ing} biçimi izleri hâlâ yürüyormuş gibi canlı tutar.
+soz: footprint = ayak izi|foto/1f463
+soz: towards = -e doğru
+soz: stove = soba; ocak
+soz: sneeze = hapşırmak
+soz: line = sıra, çizgi
+soz: poster = afiş
+soz: carriage = vagon
+yanlis: {It snowed since three days.}|{It snowed for three days.}|süre: {for}
+yanlis: {He asked to the kitchen.}|{He asked the kitchen.}|{ask somebody}
+orn: It rained for a week. = Bir hafta yağmur yağdı.
+orn: She walked towards the door. = Kapıya doğru yürüdü.
+orn: Bless you! (after a sneeze) = Çok yaşa!
+kultur: İyi söylenmiş kısa söz, en kalabalık yerde bile duyulur. Londra metrosunda reklamların arasında bir şiir görebilirsin: {Poems on the Underground}. 1986 Ocakʼında yazar Judith Chernaik ile iki şair arkadaşının düşüncesiyle başladı; ilk seçkide Robert Burns ile Seamus Heaney yan yanaydı. Her yıl birkaç kez şiirler değişir. Üç durak arasında okunan sekiz dize, bazen bütün günü taşır.
+[dene]
+sec|“Tek sıra ayak izi” nasıl çevrildi?|{one line of footprints}|{one footprint};{a single foot};{one foot line}|karar 1
+sec|Şiirler Londraʼda nereye asılıyor?|metro vagonlarına|okul kapılarına;gemilere;posta kutularına|1986
+[test]
+sirala|“Kapıya doğru yürüdü.” (kadın)|{She walked towards the door.}|{until}|{towards}
+sec|{We waited ___ two hours.}|{for}|{since};{during};{until}|süre
+esle|Kararı eşleştir.|şapkasını düzeltti={straightened};karşılanmak={being met};perdeyi çekti={drew the curtain};geri dönmüyordu={not going back}||Çeviri
+
+@ 7|Dinleme|The station announcement
+anlat: Küçük bir istasyonda anons yapan Bay Obi bugün son gününü çalışıyor. Metne bakmadan dinle: Hangi anonslar “iş”, hangileri “veda”? Sesinin nerede değiştiğini işaretle.
+kon: Mr Obi: The train now arriving at platform two is the nine fifteen to York. = İkinci perona gelmekte olan tren, dokuz on beş York treni.
+kon: Mr Obi: Please mind the step. It has been there for a hundred years, and it still surprises people. = Lütfen basamağa dikkat edin. Yüz yıldır orada ve hâlâ insanları şaşırtıyor.
+kon: Woman: Did he just make a joke? = Şaka mı yaptı o?
+kon: Mr Obi: The lady in the red hat has left her umbrella on the bench. Again. = Kırmızı şapkalı hanım şemsiyesini yine bankta bıraktı.
+kon: Woman: That's me! How does he know? = O benim! Nereden biliyor?
+kon: Boy: He sees everything, Miss. He once announced my birthday. = Her şeyi görür hanımefendi. Bir kez benim doğum günümü anons etti.
+kon: Mr Obi: This is my last announcement. I was asked to keep it short. = Bu benim son anonsum. Kısa tutmam istendi.
+kon: Mr Obi: For thirty years I have told you where to stand. Thank you for standing there. = Otuz yıl size nerede duracağınızı söyledim. Orada durduğunuz için teşekkür ederim.
+kon: Woman: ... Nobody's getting on the train. = ... Kimse trene binmiyor.
+kon: Mr Obi: Ladies and gentlemen, the train will not wait. But I can see the driver, and he is clapping, too. = Bayanlar baylar, tren beklemez. Ama sürücüyü görüyorum, o da alkışlıyor.
+soz: announcement = anons, duyuru
+soz: announce = anons etmek, duyurmak
+soz: platform = peron
+soz: arrive = varmak, gelmek
+soz: mind the step = basamağa dikkat
+soz: keep it short = kısa tutmak
+soz: surprise = şaşırtmak; sürpriz
+tablo: Work or goodbye?|Announcement;Kind|{The train now arriving ...};iş|{Please mind the step.};iş + şaka|{Thank you for standing there.};veda|{He is clapping, too.};armağan
+tablo: Station English|You hear;Türkçe|{delayed};gecikmeli|{cancelled};iptal|{change at York};Yorkʼta aktarma|{stand clear of the doors};kapılardan uzak durun
+anlat: Bay Obiʼnin ustalığı: Anons kalıbını bozmaz, içine bir insan koyar. {Thank you for standing there.} B2ʼnin bütün üslup derslerini tek cümlede toplar: kısa, somut, beklenmedik.
+yanlis: {The train is delay.}|{The train is delayed.}|edilgen: {-ed}
+yanlis: {Thank you for to wait.}|{Thank you for waiting.}|{for} + {-ing}
+orn: The flight has been cancelled. = Uçuş iptal edildi.
+orn: Change at York for Leeds. = Leeds için Yorkʼta aktarma yapın.
+orn: Thank you for waiting. = Beklediğiniz için teşekkürler.
+[dene]
+sec|Bay Obi vedasını nasıl yaptı?|her gün kullandığı sözlerle|uzun bir konuşmayla;ağlayarak;bir şiirle|{where to stand}
+sec|Trene neden kimse binmedi?|Onu dinleyip alkışlıyorlardı.|Tren bozuktu.;Biletleri yoktu.;Yanlış perondaydılar.|{he is clapping, too}
+dinle|{The flight has been cancelled.}|Uçuş iptal edildi.|Uçuş gecikti.;Uçak kalkıyor.;Uçuş değiştirildi.|{cancelled}
+sirala|“Beklediğiniz için teşekkürler.”|{Thank you for waiting.}|{to}|{for} + {-ing}
+yaz|“Peron” sözcüğünü İngilizce yaz.|{platform}||{plat-form}
+[test]
+sec|{It still surprises people.} neden komiktir?|Yüz yıllık bir basamak hâlâ takılmaya yol açıyor.|Basamak yeni yapılmış.;Tren hep gecikiyor.;Kimse trene binmiyor.|{mind the step}
+esle|Anonsu türüyle eşleştir.|{The train now arriving}=iş;{mind the step}=uyarı;{Thank you for standing there}=veda;{her umbrella ... again}=tanıdıklık||İstasyon
+dinle|{Change at York for Leeds.}|Leeds için Yorkʼta aktarma yapın.|York yerine Leedsʼe gidin.;Yorkʼta para bozdurun.;Tren Leedsʼte durmaz.|{change at}
+sirala|“Tren yirmi dakika gecikmeli.”|{The train is twenty minutes delayed.}|{cancelled}|{delayed}
+yaz|“Duyuru” sözcüğünü İngilizce yaz.|{announcement}||{an-nounce-ment}
+sec|{I was asked to keep it short.} ne demektir?|Kısa tutmam istendi.|Kısa bir soru sordum.;Kısa olduğum söylendi.;Kısa bir yolculuk istedim.|edilgen
+sec|{Please stand clear ___ the doors.}|{of}|{from the};{at};{off to}|kalıp
+sec|Bay Obiʼnin son anonsu hangi üslup kuralını gösterir?|kısa ve somut ol|çok sıfat kullan;her şeyi açıkla;özür dile|{Thank you for standing there.}
+
+@ 8|Çeviri|B2ʼnin son atölyesi
+anlat: B2ʼnin son özeti. Her satırı bir kez yüksek sesle söyle. Hangisi artık düşünmeden geliyor?
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Hiç ... görmemiştim;{Never have I seen ...}|Bana gereken ...;{What I need is ...}|Sonunda;{eventually}|Mantıklı ol;{Be sensible}|Yüksek sesle;{aloud}|-e doğru;{towards}|Kısa tut;{keep it short}
+anlat: Çeviri tuzağı: “Söylemek” dört fiile dağılır. Söz önemliyse {say}: {She said yes.} Dinleyen önemliyse {tell}: {She told me.} Konuşma eylemiyse {speak}, karşılıklıysa {talk}. {say} kişiyi doğrudan almaz: {say to me}; {tell} ise kişisiz kalmaz: {tell me}.
+yanlis: “Bana gerçeği söyledi.” = {He said me the truth.}|“Bana gerçeği söyledi.” = {He told me the truth.}|{tell} + kişi
+orn: What did you say? = Ne dedin?
+orn: Don't tell anybody! = Kimseye söyleme!
+orn: May I speak to the manager? = Müdürle konuşabilir miyim?
+soz: tell the truth = gerçeği söylemek
+soz: speak to = ile konuşmak (resmî)
+oku: The shortest speech = En kısa konuşma
+oku: On the last day of the course the teacher asked each of us for one sentence. = Kursun son gününde öğretmen her birimizden bir cümle istedi.
+oku: Ana spoke about the sea. Yusuf told a joke, and we laughed before the end. = Ana denizden söz etti. Yusuf bir fıkra anlattı, sonu gelmeden güldük.
+oku: Then it was Mr Kim's turn. In two years he had hardly said a word. = Sonra sıra Bay Kimʼe geldi. İki yılda neredeyse tek söz etmemişti.
+oku: He stood up, buttoned his jacket and looked at the door, the window and the clock. = Ayağa kalktı, ceketini ilikledi; kapıya, pencereye ve saate baktı.
+oku: "On the first day," he said, "I understood only my name." = “İlk gün,” dedi, “yalnızca adımı anlamıştım.”
+oku: He sat down again. = Yeniden oturdu.
+oku: The teacher closed her book. "Well," she said, and for once she had no more to say, either. = Öğretmen kitabını kapattı. “Evet,” dedi ve bir kez olsun onun da söyleyecek başka sözü yoktu.
+oku: The door was open. It was the first warm evening of the year. = Kapı açıktı. Yılın ilk ılık akşamıydı.
+soz: course = kurs
+soz: hardly = neredeyse hiç
+soz: button = iliklemek; düğme
+soz: turn = sıra; dönmek
+soz: either = de, da (olumsuz)
+soz: evening = akşam
+anlat: Yazma görevi: Sıra sende. B2 bitti; ayağa kalktın, ceketini ilikledin. Tek cümlen ne? Önce on cümle yaz, sonra dokuzunu sil.
+[dene]
+sec|Bay Kimʼin cümlesi neden herkesi susturdu?|İki yılın yolunu tek cümlede gösterdi.|Çok uzundu.;Yanlıştı.;Komikti.|{only my name}
+sec|“Bana söyle!” hangisidir?|{Tell me!}|{Say me!};{Speak me!};{Talk me!}|{tell} + kişi
+sirala|“Kimseye söyleme!”|{Don't tell anybody!}|{say}|{tell}
+yaz|“Akşam” sözcüğünü İngilizce yaz.|{evening}||{eve-ning}
+dinle|{He had hardly said a word.}|Neredeyse tek söz etmemişti.|Çok zor bir sözcük söyledi.;Sert bir söz söyledi.;Sözünü tutmamıştı.|{hardly}
+[test]
+sec|Öyküdeki açık kapı neyi sezdirir?|yeni bir başlangıcı|soğuğu;birinin geç kaldığını;unutkanlığı|{The door was open.}
+sirala|“Müdürle konuşabilir miyim?”|{May I speak to the manager?}|{tell}|{speak to}
+dinle|{What did you say?}|Ne dedin?|Kime söyledin?;Ne zaman geldin?;Ne duydun?|{say}
+esle|“Söylemek”i eşleştir.|{say}=söz önemli;{tell}=dinleyen önemli;{speak}=resmî konuşma;{talk}=karşılıklı sohbet||Dört fiil
+yaz|“Kurs” sözcüğünü İngilizce yaz.|{course}||{c-o-u-r-s-e}
+sec|{She ___ us a story.}|{told}|{said};{spoke};{talked}|{tell} + kişi
+sec|{I can ___ hear you. Speak up!} (neredeyse hiç)|{hardly}|{hard};{harder};{hardest}|{hard} değil
+sec|Öğretmenin susması ne anlatır?|Söylenecek her şey söylenmişti.|Kızmıştı.;Dersi unutmuştu.;Yorgundu.|{no more to say}
+
+@@
+sec|{___ I heard such a kind speech.}|{Never have}|{Never I have};{I never had};{Have never}|devrik
+dinle|{Eventually he told her the truth.}|Sonunda ona gerçeği söyledi.|Belki ona gerçeği söyler.;Gerçeği hiç söylemedi.;Ona gerçekten kızdı.|{eventually}
+sirala|“Bana gereken bir fincan çay.”|{What I need is a cup of tea.}|{it}|{What I need is}
+sec|“Mantıklı bir soru.”|{a sensible question}|{a sensitive question};{an eventual question};{a sympathetic question}|{sensible}
+yaz|“El yazısı” sözcüğünü İngilizce yaz.|{handwriting}||{hand-writing}

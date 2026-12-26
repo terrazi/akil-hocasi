@@ -1,0 +1,280 @@
+@ 1
+tablo: İki yöntem, aynı sözcük|Özgün;Yerlileştirme / Yabancılaştırma|simit;{რგვალი პური} / {სიმითი}|ayran;{მაწვნის სასმელი} / {აირანი}|lokum;{ტკბილეული} / {ლოქუმი}
+tablo: Kim ne ister?|Kişi;İsteği|{ავტორი};sözcüğüm kalsın|{მკითხველი};kolayca okuyayım|{რედაქტორი};cümle aksın|{მთარგმნელი};hepsi!
+anlat: Adlar en zor sınavdır. Bir çizgi filmdeki yavru kedinin adı “Pamuk”. Gürcüceye nasıl geçsin? Yapımcı ile Nato tartışıyor:
+yanlis: {ეს კნუტი პამუკი ჰქვია.}|{ამ კნუტს პამუკი ჰქვია.}|Kimin adı: {-ს}
+yanlis: {ბავშვები ისწავლის.}|{ბავშვები ისწავლიან.}|Canlı çoğul, çoğul fiil
+soz: კნუტი = kedi yavrusu|foto/1f431
+soz: ბამბა = pamuk
+soz: ფიფქი = kar tanesi|foto/2744
+soz: რბილი = yumuşak
+soz: იყიდება = satılıyor
+soz: დავტოვოთ = bırakalım
+soz: უპასუხებს = yanıt verir
+orn: ამ ქუჩას რა ჰქვია? = Bu sokağın adı ne?
+orn: ეს ბალიში ძალიან რბილია. = Bu yastık çok yumuşak.
+orn: სახლი იყიდება. = Ev satılık.
+kon: პროდიუსერი: ამ კნუტს პამუკი ჰქვია. რა დავარქვათ? = Bu yavru kedinin adı Pamuk. Ona ne ad verelim?
+kon: ნატო: ბამბა. ზუსტი თარგმანია. = Bamba. Tam çevirisi.
+kon: პროდიუსერი: ბამბა აფთიაქში იყიდება. = Pamuk eczanede satılır.
+kon: ნატო: ფიფქი? თეთრიც არის და რბილიც. = Pipki, yani kar tanesi? Hem beyaz hem yumuşak.
+kon: პროდიუსერი: ლამაზია. მაგრამ ეს უკვე სხვა კნუტია. = Güzel. Ama bu artık başka bir kedi.
+kon: ნატო: მაშინ პამუკი დავტოვოთ. ბავშვები ახალ სიტყვას ისწავლიან. = O zaman Pamuk kalsın. Çocuklar yeni bir sözcük öğrenir.
+kon: პროდიუსერი: და თუ იკითხავენ, რას ნიშნავს? = Ya ne demek diye sorarlarsa?
+kon: ნატო: კნუტი თვითონ უპასუხებს: მიაუ, რბილი! = Yavru kedi kendisi yanıtlar: Miyav, yumuşak!
+soz: დავარქვათ = ad verelim
+[dene]
+sec|“Pamuk” olduğu gibi kalırsa bu hangi yöntemdir?|{გაუცხოება}|{გაშინაურება};{სქოლიო};{კორექტურა}|yabancı ad kaldı
+sec|{ფიფქი} neden reddedildi?|Kediyi değiştirirdi.|Çirkindi.;Uzundu.;Kötü anlamlıydı.|{სხვა კნუტია}
+[test]
+esle|Kişiyi isteğiyle eşleştir.|{ავტორი}=sözcüğüm kalsın;{მკითხველი}=kolay okuyayım;{რედაქტორი}=cümle aksın;{მთარგმნელი}=hepsi||Çeviri
+sirala|“Bu sokağın adı ne?”|{ამ ქუჩას რა ჰქვია?}|{ეს}|{-ს ჰქვია}
+sec|“Ev satılık.” hangisidir?|{სახლი იყიდება.}|{სახლი იყიდა.};{სახლს ყიდულობს.};{სახლი იყიდე.}|{ი-...-ება}
+
+@ 2
+tablo: Dört eleştiri sorusu|Soru;Olumlu yanıt|anlam;{აზრი ზუსტია.}|ses;{ბუნებრივად ჟღერს.}|şaka, ritim;{შენარჩუნებულია.}|akış;{ადვილად იკითხება.}
+tablo: Kırmadan söyle|Sert;Kibar|{ეს ცუდია.};{აქ ვბორძიკობ.}|{შეცდი.};{მე ასე ვთარგმნიდი.}|{არ ესმით.};{მკითხველი მიხვდება?}
+anlat: Türkçenin çevrilmesi en zor sözlerinden biri: “Kolay gelsin!” Sözcükleri tek tek çevirirsen anlaşılmaz bir büyü çıkar. Editör ile Nato karşı karşıya:
+yanlis: {თქვენ როგორ თარგმნიდი?}|{თქვენ როგორ თარგმნიდით?}|siz: {-თ}
+yanlis: {უცნაური ჟღერს.}|{უცნაურად ჟღერს.}|nasıl: {-ად}
+soz: სურვილი = dilek, istek
+soz: გაგიმარჯოს = kolay gelsin, selam (sözcüğü: zafer senin olsun)
+soz: იკარგება = yitiyor
+soz: სითბო = sıcaklık
+soz: თარგმნიდით = çevirirdiniz
+soz: ეტყოდა = (ona) derdi
+soz: წინადადება = cümle; öneri
+soz: ვბორძიკობ = tökezliyorum
+orn: თქვენ როგორ იტყოდით? = Siz nasıl derdiniz?
+orn: ეს სიტყვა უცნაურად ჟღერს. = Bu sözcük tuhaf tınlıyor.
+orn: ერთი წინადადება მაქვს. = Bir önerim var.
+kon: რედაქტორი: აქ წერია: მუშას უთხრა, ადვილად მოვიდესო. ეს რა არის? = Burada “İşçiye ‘kolayca gelsin’ dedi” yazıyor. Bu ne?
+kon: ნატო: თურქული სურვილია. ასე ეუბნებიან ადამიანს, ვინც მუშაობს. = Türkçe bir dilek. Çalışan kişiye böyle denir.
+kon: რედაქტორი: ქართულად უცნაურად ჟღერს. = Gürcücede tuhaf tınlıyor.
+kon: ნატო: თქვენ როგორ თარგმნიდით? = Siz nasıl çevirirdiniz?
+kon: რედაქტორი: გაგიმარჯოს! გლეხი გლეხს ასე ეტყოდა. = “Gagimarcos!” Köylü köylüye böyle derdi.
+kon: ნატო: ბუნებრივია. მაგრამ „ადვილი“ დაიკარგა. = Doğal. Ama “kolay” yitti.
+kon: რედაქტორი: ზოგჯერ სიტყვა იკარგება, რომ სითბო დარჩეს. = Bazen sözcük yiter ki sıcaklık kalsın.
+kon: ნატო: ჩაწერეთ! = Bunu yazın!
+[dene]
+sec|{გაგიმარჯოს} çözümü neyi kurtardı?|sözün sıcaklığını|sözcüğün anlamını;uyağı;dipnotu|{სითბო დარჩეს}
+sec|Hangi eleştiri kibardır?|{მე ასე ვთარგმნიდი.}|{ეს ცუდია.};{შეცდი.};{არ ესმით.}|koşul kipi
+[test]
+sirala|“Siz nasıl derdiniz?”|{თქვენ როგორ იტყოდით?}|{იტყოდი}|{-თ}
+esle|Sertliği kibarlığa çevir.|{ეს ცუდია.}={აქ ვბორძიკობ.};{შეცდი.}={მე ასე ვთარგმნიდი.};{არ ესმით.}={მკითხველი მიხვდება?};{წაშალე!}={იქნებ მოკლედ?}||Eleştiri
+sec|“Tuhaf tınlıyor.” hangisidir?|{უცნაურად ჟღერს.}|{უცნაური ჟღერს.};{უცნაურს ჟღერს.};{უცნაურით ჟღერს.}|{-ად}
+
+@ 3
+tablo: {გამო-} ailesi|Sözcük;Türkçe|{გამოსცა};yayımladı|{გამომცემელი};yayıncı|{გამოცემა};basım|{გამომცემლობა};yayınevi
+tablo: Kitabın yolu|Kişi;İşi|{მთარგმნელი};çevirir|{რედაქტორი};düzenler|{კორექტორი};yanlış avlar|{მხატვარი};kapağı çizer|{მკითხველი};yaşatır
+anlat: Baskı yanlışları da edebiyatın parçasıdır. Bir düzeltmen, basımdan bir gün önce kapağa bakıyor. {ზღვა} (deniz) ile {ზღვარი} (sınır) arasında yalnızca iki harf var:
+yanlis: {წიგნი ხვალ ბეჭდავს.}|{წიგნი ხვალ იბეჭდება.}|“basılıyor”: {ი-...-ება}
+yanlis: {ეს ზედმეტია სიტყვა.}|{ეს სიტყვა ზედმეტია.}|yüklem sonda
+soz: კორექტორი = düzeltmen
+soz: იბეჭდება = basılıyor
+soz: ზღვარი = sınır
+soz: ზედმეტი = fazla, gereksiz
+soz: სჯობია = daha iyi(dir)
+soz: გავზარდოთ = artıralım
+soz: გამოსცა = yayımladı
+orn: ეს სიტყვა ზედმეტია. = Bu sözcük fazla.
+orn: ახლა წასვლა სჯობია. = Şimdi gitmek daha iyi.
+orn: ჩვენი გაზეთი კვირაში ერთხელ იბეჭდება. = Gazetemiz haftada bir basılıyor.
+kon: კორექტორი: ქალბატონო თეა, ყდაზე შეცდომაა! = Tea Hanım, kapakta yanlış var!
+kon: გამომცემელი: რა შეცდომა? ხვალ იბეჭდება! = Ne yanlışı? Yarın basılıyor!
+kon: კორექტორი: სათაურია „თეთრი ზღვა“. ყდაზე წერია „თეთრი ზღვარი“. = Başlık “Beyaz Deniz”. Kapakta “Beyaz Sınır” yazıyor.
+kon: გამომცემელი: ორი ასო ზედმეტია! ავტორმა იცის? = İki harf fazla! Yazar biliyor mu?
+kon: კორექტორი: იცის. იცინის. ამბობს, ასე სჯობიაო. = Biliyor. Gülüyor. Böylesi daha iyi, diyor.
+kon: გამომცემელი: და წინასიტყვაობა? = Ya önsöz?
+kon: კორექტორი: უკვე დაწერა: მადლობა სტამბის შეცდომას. = Yazdı bile: Basımevinin yanlışına teşekkürler.
+kon: გამომცემელი: ... ტირაჟი გავზარდოთ! = ... Baskı sayısını artıralım!
+[dene]
+sec|Kapaktaki yanlış ne kadar?|iki harf|bir sözcük;bir satır;üç harf|{ორი ასო}
+sec|{„ასე სჯობიაო“} sözü kimin?|yazarın|düzeltmenin;yayıncının;okurun|{-ო}: aktarma
+[test]
+esle|Kişiyi işiyle eşleştir.|{რედაქტორი}=düzenler;{კორექტორი}=yanlış avlar;{მხატვარი}=kapağı çizer;{მთარგმნელი}=çevirir||Kitabın yolu
+sirala|“Şimdi gitmek daha iyi.”|{ახლა წასვლა სჯობია.}|{დარჩენა}|{სჯობია}
+sec|“Kitap yarın basılıyor.” hangisidir?|{წიგნი ხვალ იბეჭდება.}|{წიგნი ხვალ ბეჭდავს.};{წიგნს ხვალ იბეჭდება.};{წიგნმა ხვალ იბეჭდება.}|edilgen
+
+@ 4
+tablo: Dipnotsuz anlatmanın yolları|Yol;Simit için|işlevini göster;{გმირი ჭამს}|biçimini göster;{მრგვალია}|sesini göster;{ხრაშუნებს} (çıtırdıyor)|çevresini göster;{თოლიებს აჭმევენ}
+anlat: Liaʼnın dediği doğru mu, okur anlar mı? Bir okulda sınayalım. Çocuklar romanı okumuş, öğretmen “simit nedir?” sorusunu yanıtlamıyor, geri soruyor:
+yanlis: {თოლიები პურს აჭმევენ.} (martılara yediriyorlar)|{თოლიებს პურს აჭმევენ.}|kime: {-ს}
+yanlis: {გმირი ცა უყურებს.}|{გმირი ცას უყურებს.}|neye bakıyor: {-ს}
+soz: თოლია = martı
+soz: აჭმევენ = yediriyorlar
+soz: სევდიანი = hüzünlü
+soz: ხრაშუნებს = çıtırdıyor
+soz: მასში = onun içinde(n)
+soz: ვერც ერთი = hiçbiri (yapamaz)
+soz: გემო = tat
+orn: ჩიტებს პურს ვაჭმევ. = Kuşlara ekmek yediriyorum.
+orn: სევდიანი სიმღერაა. = Hüzünlü bir şarkı.
+orn: ახალი პური ხრაშუნებს. = Taze ekmek çıtırdıyor.
+kon: საბა: მასწავლებელო, სიმითი რა არის? = Öğretmenim, simit ne?
+kon: მასწავლებელი: წიგნში რას აკეთებენ სიმითით? = Kitapta simitle ne yapıyorlar?
+kon: საბა: ჭამენ. თოლიებსაც აჭმევენ. = Yiyorlar. Martılara da yediriyorlar.
+kon: ელა: მრგვალია! გმირი მასში ცას უყურებს. = Yuvarlak! Kahraman içinden göğe bakıyor.
+kon: მასწავლებელი: მაშ, უკვე იცით. = Demek biliyorsunuz artık.
+kon: საბა: და გემო? = Ya tadı?
+kon: ელა: ცოტა სევდიანი. ბოლო ნაჭერი ყოველთვის თოლიას რჩება. = Biraz hüzünlü. Son parça hep martıya kalıyor.
+kon: მასწავლებელი: ამას ვერც ერთი სქოლიო ვერ დაწერს. = Bunu hiçbir dipnot yazamaz.
+[dene]
+sec|Öğretmen neden tanım vermedi?|Metin zaten anlatıyordu.|Bilmiyordu.;Zamanı yoktu.;Yasaktı.|{უკვე იცით}
+sec|Ela “tat”ı nasıl anladı?|duygu olarak|tuz olarak;sıcaklık olarak;renk olarak|{სევდიანი}
+[test]
+sirala|“Kuşlara ekmek yediriyorum.”|{ჩიტებს პურს ვაჭმევ.}|{ვჭამ}|{ვაჭმევ}
+esle|Yolu örneğiyle eşleştir.|işlev={გმირი ჭამს};biçim={მრგვალია};ses={ხრაშუნებს};çevre={თოლიებს აჭმევენ}||Dipnotsuz
+dinle|{სევდიანი სიმღერაა.}|Hüzünlü bir şarkı.|Neşeli bir şarkı.;Şarkı bitti.;Şarkıyı kim söylüyor?|{სევდიანი}
+
+@ 5
+tablo: Bir sözcüğün üç denemesi|Deneme;Kayıp|{გული};fazla sıradan|{სული};fazla ağır|{სქოლიო};fazla soğuk|{გულით შენთან ვარ};sözcük yok, fısıltı var
+anlat: Çeviri özgün metnin yazarına ulaşınca ne olur? İstanbulʼdayız (bu ders için yazıldı):
+oku: თარგმანი ავტორთან სტამბოლში ჩავიდა. = Çeviri İstanbulʼa, yazara ulaştı.
+oku: მან ქართული არ იცოდა. ასოები ყურძნის მტევნებს ჰგავდა. = Gürcüce bilmiyordu. Harfler üzüm salkımlarına benziyordu.
+oku: მეზობელს დაურეკა, რომლის დედაც ბათუმიდან იყო. = Annesi Batumlu olan komşusunu aradı.
+oku: „აქ რა წერია?“ ჰკითხა და თითი იმ გვერდზე დადო. = “Burada ne yazıyor?” diye sordu ve parmağını o sayfaya koydu.
+oku: მეზობელმა წაიკითხა და გაჩუმდა. = Komşu okudu ve sustu.
+oku: „დედაჩემი ასე მეუბნებოდა“, თქვა ბოლოს, „როცა სკოლაში მივდიოდი.“ = “Annem bana böyle derdi,” dedi sonunda, “okula giderken.”
+oku: ავტორმა მეტი აღარაფერი იკითხა. = Yazar başka bir şey sormadı.
+oku: წიგნი თაროზე დადო, დედის ფოტოს გვერდით. = Kitabı rafa, annesinin fotoğrafının yanına koydu.
+soz: ყურძენი = üzüm|foto/1f347
+soz: მტევანი = salkım
+soz: ჰგავდა = benziyordu
+soz: მეუბნებოდა = bana derdi
+soz: აღარაფერი = artık hiçbir şey
+soz: ფოტო = fotoğraf
+soz: მივდიოდი = giderdim, gidiyordum
+yanlis: {ავტორი ქართული არ იცოდა.}|{ავტორმა ქართული არ იცოდა.}|{იცის}: bilen {-მა}
+yanlis: {ასოები მტევნები ჰგავდა.}|{ასოები მტევნებს ჰგავდა.}|neye: {-ს}
+orn: ჩემმა ბებიამ ბევრი ზღაპარი იცოდა. = Ninem çok masal bilirdi.
+orn: დედა ყოველ დილით რაღაცას მეუბნებოდა. = Annem her sabah bana bir şey söylerdi.
+orn: მეტი აღარაფერი მინდა. = Artık başka bir şey istemiyorum.
+[dene]
+sec|Komşu neden sustu?|Kendi annesini duydu.|Okuyamadı.;Yanlış buldu.;Acelesi vardı.|{დედაჩემი ასე მეუბნებოდა}
+sec|Yazar çevirinin iyi olduğunu nereden anladı?|komşunun suskunluğundan|sözlükten;dipnottan;kapaktan|{გაჩუმდა}
+[test]
+sirala|“Ninem çok masal bilirdi.”|{ჩემმა ბებიამ ბევრი ზღაპარი იცოდა.}|{ჩემი}|{-მა იცოდა}
+sec|“Annem Türkçe biliyor.” hangisidir?|{დედამ თურქული იცის.}|{დედა თურქული იცის.};{დედას თურქული იცის.};{დედის თურქული იცის.}|{იცის}: {-მ}
+dinle|{მეტი აღარაფერი მინდა.}|Artık başka bir şey istemiyorum.|Bir şey daha istiyorum.;Her şeyi istiyorum.;Neyi istediğimi bilmiyorum.|{აღარაფერი}
+
+@ 6
+tablo: Maçabeliʼnin kararı|Özgün düşünce;Gürcücesi|“ya da”;atıldı|tek soru;iki kısa soru|“sorun budur”;{საკითხავი აი ეს არის}
+anlat: Kitap fuarında Gürcistan standı. Bir ziyaretçi harflere bakıyor (konuşma ders için yazıldı):
+kon: სტუმარი: რა ლამაზი ასოებია! რა ენაა? = Ne güzel harfler! Hangi dil?
+kon: მასპინძელი: ქართული. ოცდაცამეტი ასო გვაქვს. = Gürcüce. Otuz üç harfimiz var.
+kon: სტუმარი: და მე რომელი წიგნი წავიკითხო? = Peki ben hangi kitabı okuyayım?
+kon: მასპინძელი: გერმანული იცით? = Almanca biliyor musunuz?
+kon: სტუმარი: ვიცი. = Biliyorum.
+kon: მასპინძელი: მაშინ ეს თარო თქვენია. ყველა ნათარგმნია. = O zaman bu raf sizin. Hepsi çevrilmiş.
+kon: სტუმარი: და ქართულად როდის წავიკითხავ? = Peki Gürcücesini ne zaman okurum?
+kon: მასპინძელი: პირველი ასო უკვე იცით: მას ყველა ბავშვი ამბობს. = İlk harfi zaten biliyorsunuz: Onu her bebek söyler.
+soz: მასპინძელი = ev sahibi
+soz: გერმანული = Almanca
+soz: წავიკითხო = okuyayım
+soz: ითარგმნა = çevrildi
+soz: ბაზრობა = fuar, pazar
+soz: საპატიო სტუმარი = onur konuğu
+yanlis: {თქვენ გერმანული იცი?}|{თქვენ გერმანული იცით?}|siz: {-თ}
+yanlis: {წიგნი გერმანულად თარგმნა.} (çevrildi)|{წიგნი გერმანულად ითარგმნა.}|edilgen: {ი-}
+orn: რა წავიკითხო? = Ne okuyayım?
+orn: ეს წიგნი ოც ენაზე ითარგმნა. = Bu kitap yirmi dile çevrildi.
+orn: გერმანული ცოტა ვიცი. = Biraz Almanca biliyorum.
+kultur: 2018ʼde Gürcistan, dünyanın en büyük kitap buluşmalarından Frankfurt Kitap Fuarıʼnın onur konuğuydu. Konuk salonu otuz üç harfin kıvrımlarından esinlenerek tasarlandı; İngilizce tanıtım sözünde “characters” sözcüğü hem “harfler” hem “kişiler” demekti. O yıl Gürcüce ve Gürcistan üzerine yüz elliden çok kitap Almanca olarak çıktı. Bir alfabe, bir ülkenin kapısı olabiliyor!
+[dene]
+sec|Ev sahibinin son şakası neye dayanıyor?|{ა} harfinin sesine|fuarın kalabalığına;kitabın kapağına;Almancaya|her bebek “a” der
+sec|Frankfurt salonunu ne esinledi?|harfler|dağlar;şarkılar;yemekler|2018
+[test]
+sirala|“Bu kitap yirmi dile çevrildi.”|{ეს წიგნი ოც ენაზე ითარგმნა.}|{თარგმნა}|edilgen
+sec|“Ne okuyayım?” hangisidir?|{რა წავიკითხო?}|{რა წავიკითხე?};{რას ვკითხულობ?};{რა წაიკითხე?}|{-ო}: -eyim
+esle|Kararı eşleştir.|“ya da”=atıldı;tek soru=ikiye bölündü;{საკითხავი}=iki anlamlı;{ყოფნა}=eylem adı||Hamlet
+
+@ 7|Yazma|Bir çeviri kitabını tanıt
+anlat: Gazetedeki kitap köşesi için kısa bir tanıtım yazısı oku. Kitap ve çevirmen bu ders için düşlendi. Övgü nerede, eleştiri nerede, öneri nerede?
+oku: „ბოლო ბორანი“ თურქული მოთხრობების კრებულია. = “Son Vapur” Türkçe öykülerden bir derlemedir.
+oku: ნატომ ის თურქულიდან თარგმნა და სამი წელი მუშაობდა. = Nato onu Türkçeden çevirdi, üç yıl çalıştı.
+oku: ენა ბუნებრივია: დიალოგები თითქოს ქუჩიდან მოდის. = Dil doğal: Konuşmalar sanki sokaktan geliyor.
+oku: თურქული სიტყვები ცოტაა, მაგრამ თავის ადგილასაა. = Türkçe sözcükler az, ama yerli yerinde.
+oku: ერთ ადგილას კი ვბორძიკობ: ხუმრობა ძალიან გრძელია. = Bir yerde ise tökezliyorum: Şaka çok uzun.
+oku: მე ასე ვთარგმნიდი: მოკლედ, ორი სიტყვით. = Ben şöyle çevirirdim: kısaca, iki sözcükle.
+oku: სამაგიეროდ, ბოლო გვერდი ხმამაღლა წასაკითხია. = Buna karşılık son sayfa yüksek sesle okunmalık.
+oku: თუ ზღვა გიყვართ, ეს წიგნი ჩემოდანში ჩადეთ. = Denizi seviyorsanız bu kitabı bavula koyun.
+soz: კრებული = derleme
+soz: ბორანი = vapur, feribot
+soz: თურქულიდან = Türkçeden
+soz: დიალოგი = karşılıklı konuşma
+soz: სამაგიეროდ = buna karşılık
+soz: წასაკითხი = okunacak, okunmalık
+soz: ჩადეთ = (içine) koyun
+tablo: Tanıtım yazısının planı|Cümle;İşi|1–2;kitap, çevirmen|3–4;iki övgü, kanıtıyla|5–6;bir eleştiri, bir öneri|7;denge: {სამაგიეროდ}|8;okura çağrı
+tablo: Yapılacak iş: {სა-...-ი}|Fiil;Sıfat|{კითხულობს};{წასაკითხი} (okunacak)|{წერს};{დასაწერი} (yazılacak)|{ნახულობს};{სანახავი} (görülecek)|{აკეთებს};{გასაკეთებელი} (yapılacak)
+anlat: İkinci tablodaki kalıp gündelik yaşamda çok işe yarar: {დღეს ბევრი საქმე მაქვს გასაკეთებელი} (Bugün yapılacak çok işim var).
+yanlis: {თურქულით თარგმნა} (Türkçeden)|{თურქულიდან თარგმნა}|kaynak dil: {-დან}
+yanlis: {ერთი ადგილას}|{ერთ ადგილას}|Sayı da kısalır
+orn: ეს ფილმი აუცილებლად სანახავია. = Bu film mutlaka görülmeli.
+orn: დღეს ბევრი საქმე მაქვს გასაკეთებელი. = Bugün yapacak çok işim var.
+anlat: Yazma görevi: Sevdiğin bir çeviri kitabı (ya da altyazılı bir film) için bu planla sekiz cümle yaz. Her övgünün yanına metinden bir kanıt koy.
+[dene]
+sec|{სამაგიეროდ} ne işe yarar?|Eleştiriyi dengeler.|Konuyu bitirir.;Soru sorar.;Neden bildirir.|buna karşılık
+sec|“Okunacak kitap” hangisidir?|{წასაკითხი წიგნი}|{კითხული წიგნი};{მკითხველი წიგნი};{წაკითხული წიგნი}|{სა-}
+dinle|{ეს ფილმი აუცილებლად სანახავია.}|Bu film mutlaka görülmeli.|Bu filmi gördüm.;Bu film çok uzun.;Bu filmi kimse görmedi.|{სანახავი}
+sirala|“Kitabı Türkçeden çevirdi.” (Nato)|{ნატომ წიგნი თურქულიდან თარგმნა.}|{თურქულად}|{-დან}
+yaz|“Vapur” sözcüğünü Gürcüce yaz.|{ბორანი}||{ბო-რა-ნი}
+[test]
+sec|Yazıdaki eleştiri neyle ilgili?|uzun bir şakayla|kapakla;fiyatla;adlarla|{ხუმრობა ძალიან გრძელია}
+esle|Fiili sıfatıyla eşleştir.|{კითხულობს}={წასაკითხი};{წერს}={დასაწერი};{ნახულობს}={სანახავი};{აკეთებს}={გასაკეთებელი}||{სა-}
+dinle|{დღეს ბევრი საქმე მაქვს გასაკეთებელი.}|Bugün yapacak çok işim var.|Bugün işim bitti.;Bugün hiç iş yok.;Dün çok çalıştım.|{გასაკეთებელი}
+sirala|“Bu kitabı bavula koyun.”|{ეს წიგნი ჩემოდანში ჩადეთ.}|{თაროზე}|{ჩადეთ}
+yaz|“Derleme” sözcüğünü Gürcüce yaz.|{კრებული}||{კრე-ბუ-ლი}
+sec|Övgünün kanıtı hangi cümlededir?|{დიალოგები თითქოს ქუჩიდან მოდის.}|{ენა ბუნებრივია.};{სამი წელი მუშაობდა.};{ბოლო ბორანი.}|gösterir
+sec|Son cümle okura ne yaptırır?|Kitabı yanına aldırır.|Kitabı geri verdirir.;Denize attırır.;Çevirmeni aratır.|çağrı
+sec|Boşluğa ne gelir? {წერილი ჯერ ___ .} (yazılacak, henüz yazılmadı)|{დასაწერია}|{დაწერილია};{მწერალია};{წერს}|{სა-...-ი}
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özeti oku. Sonra çevrilmesi zor bir Türkçe söz seç (“eline sağlık”, “geçmiş olsun”, “hayırlı olsun”) ve Gürcücede hangi yolla söyleyeceğini yaz.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Adı ne?;{რა ჰქვია?}|Satılık;{იყიდება}|Tuhaf tınlıyor;{უცნაურად ჟღერს}|... daha iyi;{... სჯობია}|Ne okuyayım?;{რა წავიკითხო?}|Türkçeden;{თურქულიდან}|Yapılacak iş;{გასაკეთებელი საქმე}
+anlat: Çeviri tuzağı: “Okumak” Gürcücede üçe bölünür. Kitap okuyan {კითხულობს}; okulda okuyan, yani öğrenim gören {სწავლობს}; şarkı okuyan {მღერის}. “Kızım üniversitede okuyor” derken {კითხულობს} dersen kampüste oturmuş kitap okuyor sanırlar!
+yanlis: “Kardeşim üniversitede okuyor.” = {ჩემი ძმა უნივერსიტეტში კითხულობს.}|“Kardeşim üniversitede okuyor.” = {ჩემი ძმა უნივერსიტეტში სწავლობს.}|öğrenim: {სწავლა}
+orn: მეორე კურსზე სწავლობს. = İkinci sınıfta okuyor (üniversite).
+orn: ბაბუა გაზეთს ხმამაღლა კითხულობს. = Dedem gazeteyi yüksek sesle okur.
+orn: ეს სიმღერა ვინ იმღერა? = Bu şarkıyı kim okudu?
+soz: უნივერსიტეტი = üniversite
+soz: კურსი = (üniversitede) sınıf; kurs
+oku: ორი ენა = İki dil
+oku: ბებიაჩემმა ორი ენა იცოდა და ორივეს ერთ წინადადებაში ხმარობდა. = Ninem iki dil bilirdi ve ikisini bir cümlede kullanırdı.
+oku: ბრაზობდა თურქულად, გვლოცავდა ქართულად. = Türkçe kızar, Gürcüce hayır dua ederdi.
+oku: ერთხელ ვკითხე: „სიზმრებს რომელ ენაზე ხედავ?“ = Bir kez sordum: “Düşlerini hangi dilde görüyorsun?”
+oku: დიდხანს იფიქრა. „სიზმარში არავინ ლაპარაკობს“, თქვა. „იქ დედაჩემი ცომს ზელს და იღიმის.“ = Uzun uzun düşündü. “Düşte kimse konuşmaz,” dedi. “Orada annem hamur yoğurur ve gülümser.”
+oku: ახლა მთარგმნელი ვარ. როცა სიტყვას ვერ ვპოულობ, ცომს ვზელ. = Şimdi çevirmenim. Sözcüğü bulamayınca hamur yoğururum.
+oku: ზოგჯერ სიტყვა მოდის. ზოგჯერ მხოლოდ პური გამოდის. = Bazen sözcük gelir. Bazen yalnızca ekmek çıkar.
+oku: ორივე კარგია, სანამ ცხელია. = İkisi de güzeldir, sıcakken.
+soz: ხმარობდა = kullanırdı
+soz: ბრაზობდა = kızardı, öfkelenirdi
+soz: გვლოცავდა = bize hayır dua ederdi
+soz: ცომი = hamur
+soz: ზელს = yoğuruyor
+soz: ვპოულობ = buluyorum
+soz: იღიმის = gülümsüyor
+anlat: Yazma görevi: Hangi duyguyu hangi dilde yaşıyorsun? Kızınca, sayı sayarken, düş görürken? Altı cümle; ikisinde {კითხულობს} ve {სწავლობს} geçsin.
+[dene]
+sec|Ninenin düşündeki dil nedir?|sessizlik ve hamur|Türkçe;Gürcüce;Almanca|{არავინ ლაპარაკობს}
+sec|“Üniversitede okuyorum.” hangisidir?|{უნივერსიტეტში ვსწავლობ.}|{უნივერსიტეტში ვკითხულობ.};{უნივერსიტეტში ვმღერი.};{უნივერსიტეტს ვკითხულობ.}|{სწავლა}
+sirala|“Dedem gazeteyi yüksek sesle okur.”|{ბაბუა გაზეთს ხმამაღლა კითხულობს.}|{სწავლობს}|{კითხულობს}
+yaz|“Hamur” sözcüğünü Gürcüce yaz.|{ცომი}||{ცო-მი}
+dinle|{სიზმარში არავინ ლაპარაკობს.}|Düşte kimse konuşmaz.|Düşümde seninle konuştum.;Düş gören herkes konuşur.;Kimse düş görmez.|{არავინ}
+[test]
+sec|{„ზოგჯერ მხოლოდ პური გამოდის“} ne demek ister?|Her gece çözüm bulunmaz, ama boş da geçmez.|Ekmek hep yanar.;Çeviri kolaydır.;Nine fırıncıdır.|sözcük ya da ekmek
+sirala|“Kardeşim ikinci sınıfta okuyor.”|{ჩემი ძმა მეორე კურსზე სწავლობს.}|{კითხულობს}|{კურსი}
+dinle|{ეს სიმღერა ვინ იმღერა?}|Bu şarkıyı kim okudu?|Bu şarkı kimin?;Bu şarkıyı kim yazdı?;Bu şarkı ne zaman bitti?|{იმღერა}
+esle|“Okumak”ı eşleştir.|{კითხულობს}=kitap;{სწავლობს}=üniversite;{მღერის}=şarkı;{თარგმნის}=bir dilden ötekine||Dört fiil
+yaz|“Üniversite” sözcüğünü Gürcüce yaz.|{უნივერსიტეტი}||{უ-ნი-ვერ-სი-ტე-ტი}
+sec|Nine dillerini nasıl kullanırdı?|İkisini bir cümlede karıştırarak|Gün aşırı değiştirerek;Yalnız evde konuşarak;Yalnız yazarak|{ერთ წინადადებაში}
+sec|Boşluğa ne gelir? {ბებიამ ორი ენა ___ .}|{იცოდა}|{იცნობდა};{იყო};{ესმის}|{-მ იცოდა}
+sec|{ჩემი და მღერის.} ne demektir?|Kız kardeşim şarkı söylüyor.|Kız kardeşim okuyor.;Kız kardeşim çeviriyor.;Kız kardeşim öğreniyor.|{მღერის}
+
+@@
+sec|{ამ სოფელს რა ___ ?} (adı ne)|{ჰქვია}|{არის};{აქვს};{ამბობს}|{-ს ჰქვია}
+sirala|“Bu sözcük bence fazla.”|{ეს სიტყვა, ჩემი აზრით, ზედმეტია.}|{ცოტაა}|{ზედმეტი}
+dinle|{წიგნი ხვალ იბეჭდება.}|Kitap yarın basılıyor.|Kitabı yarın okurum.;Kitap dün basıldı.;Kitap yarın satılıyor.|{იბეჭდება}
+sec|“Oğlum üniversitede okuyor.”|{ჩემი შვილი უნივერსიტეტში სწავლობს.}|{ჩემი შვილი უნივერსიტეტში კითხულობს.};{ჩემი შვილი უნივერსიტეტში მღერის.};{ჩემი შვილი უნივერსიტეტში იყიდება.}|öğrenim
+yaz|“Martı” sözcüğünü Gürcüce yaz.|{თოლია}||{თო-ლია}
