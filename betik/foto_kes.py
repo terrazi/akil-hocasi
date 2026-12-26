@@ -15,7 +15,7 @@ for a in sys.argv[1:]:
         y,x=divmod(i,n); st,su=K[y*n:y*n+n],K[x::n]; a_,b,c,d=K[i]; h=np.median(st[:,1]-st[:,0]); w_=np.median(su[:,3]-su[:,2])
         if b-a_<h*.96: a_,b=int(np.median(st[:,0])),int(np.median(st[:,1]))
         if d-c<w_*.96: c,d=int(np.median(su[:,2])),int(np.median(su[:,3]))
-        p=max(3,W//500); y0,y1,x0,x1=a_+max(p,int((b-a_)*US)),b-max(p,int((b-a_)*AL)),c+p,d-p   # yazı resmin içindeyse o şerit atılır (ust/alt)
+        p=max(3,W//500); y0,y1,x0,x1=a_+max(p,int((b-a_)*(US[i] if isinstance(US,list) else US))),b-max(p,int((b-a_)*AL)),c+p,d-p   # yazı resmin içindeyse o şerit atılır (ust/alt)
         q=im[y0:y1,x0:x1]; o=q.shape[1]/q.shape[0]
         print(k,ad,q.shape[1],'x',q.shape[0],'' if .85<o<1.25 and q.shape[1]>W/n*.7 else '!!! BAK')
         KON.append(cv2.copyMakeBorder(cv2.resize(q,(int(150*o),150),interpolation=cv2.INTER_AREA),4,4,4,190-int(150*o)-4 if o<1.22 else 4,cv2.BORDER_CONSTANT,value=(0,0,255)))

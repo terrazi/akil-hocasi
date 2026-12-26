@@ -1,11 +1,11 @@
 # Chromium tabanlı pencerede (WebView2, Android WebView) sayfaya bağlanır: betik çalıştırır, görüntü alır
-import json,time,base64,urllib.request,websocket
+import json,time,re,base64,urllib.request,websocket
 class Sayfa:
     def __init__(s,port,sn=90):
         t=time.time(); h=None
         while time.time()-t<sn:
             try:
-                L=[x for x in json.load(urllib.request.urlopen(f'http://127.0.0.1:{port}/json',timeout=5)) if x.get('type')=='page' and 'dil.yerel' in x.get('url','')]
+                L=[x for x in json.load(urllib.request.urlopen(f'http://127.0.0.1:{port}/json',timeout=5)) if x.get('type')=='page' and re.search(r'dil\.yerel|dil\.localhost|0\.0\.0\.1|chrome-error',x.get('url',''))]
                 if L: s.w=websocket.create_connection(L[0]['webSocketDebuggerUrl'],timeout=240,suppress_origin=True); s.n=0; return
             except Exception as e: h=e
             time.sleep(1)

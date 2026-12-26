@@ -19,16 +19,16 @@ def pencereler(): return subprocess.run('tasklist /v /fi "imagename eq DilProgra
 def oku(n=2500):
     try: return open(V+r'\gunluk.txt',encoding='utf8',errors='replace').read()[:n]
     except OSError as e: return 'günlük yok '+str(e)
-YON='0'
-for ym in('0','1'):   # hangi süzgeç gerçek Windows'ta çalışıyor
+YON='https://dil.localhost/'
+for ym in('https://dil.localhost/','http://dil.localhost/','https://0.0.0.1/'):   # hangi iç adres gerçek Windows'ta çalışıyor
     if os.path.exists(V+r'\gunluk.txt'): os.remove(V+r'\gunluk.txt')
-    p=subprocess.Popen([E,'--deneme'],env=dict(O,DIL_YONTEM=ym)); time.sleep(12)
+    p=subprocess.Popen([E,'--deneme'],env=dict(O,DIL_KOK=ym)); time.sleep(12)
     try: s=Sayfa(9222,30); r=s.calistir('return JSON.stringify([location.href,document.title,document.readyState,typeof window.UYG,document.documentElement.outerHTML.length])')
     except Exception as e: r=str(e)
     print('YÖNTEM',ym,r); print(oku(),flush=True); subprocess.run(['taskkill','/im','DilProgrami.exe'],capture_output=True); time.sleep(3); subprocess.run(['taskkill','/f','/im','DilProgrami.exe'],capture_output=True); time.sleep(1)
     print(f"::notice title=Windows yöntem {ym}::"+(str(r)+' || '+oku(1500)).replace('%','%25').replace('\r','').replace('\n','%0A'),flush=True)
     if '"object"' in r: YON=ym; break
-O['DIL_YONTEM']=YON; shutil.rmtree(V,ignore_errors=True)
+O['DIL_KOK']=YON; shutil.rmtree(V,ignore_errors=True)
 for a in(1,2,3):
     if a==3:
         for _ in range(30):
