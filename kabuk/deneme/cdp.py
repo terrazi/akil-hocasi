@@ -6,7 +6,7 @@ class Sayfa:
         while time.time()-t<sn:
             try:
                 L=[x for x in json.load(urllib.request.urlopen(f'http://127.0.0.1:{port}/json',timeout=5)) if x.get('type')=='page' and 'dil.yerel' in x.get('url','')]
-                if L: websocket.create_connection(L[0]['webSocketDebuggerUrl'],timeout=240,suppress_origin=True); s.n=0; return
+                if L: s.w=websocket.create_connection(L[0]['webSocketDebuggerUrl'],timeout=240,suppress_origin=True); s.n=0; return
             except Exception as e: h=e
             time.sleep(1)
         raise RuntimeError(f'sayfaya bağlanılamadı: {h}')

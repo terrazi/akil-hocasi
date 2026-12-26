@@ -3,7 +3,7 @@ name: Dil programı denemesi
 on:
   push:
     branches: [dil-programi]
-    paths: ['.github/workflows/dil-programi.yml', 'deneme/**']
+    paths: ['.github/workflows/dil-programi.yml', 'deneme/**', 'kabuk/deneme/**']
 permissions:
   contents: read
 concurrency:
@@ -68,7 +68,7 @@ jobs:
         shell: bash
         env: { PYTHONUTF8: '1' }
         run: |
-          pip install -q websocket-client pillow; unzip -p deneme/icerik.zip sesler.json > kabuk/deneme/sesler.json
+          pip install -q websocket-client pillow; python -c "import zipfile; zipfile.ZipFile('deneme/icerik.zip').extract('sesler.json','kabuk/deneme')"
           python kabuk/deneme/windows.py cikti/Kurulum.exe goruntu
       - uses: actions/upload-artifact@v4
         if: always()
