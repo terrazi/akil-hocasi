@@ -286,3 +286,5 @@ B2 PLANI yazıldı (ka/en plan_B2.md, 20'şer ünite). DERS B2 1-2. üniteler ya
 - 26.12 16:38 İLK KEZ BEŞ SİSTEM BİRDEN TEMİZ: Windows, Android 10, Android 14 (yan çevirme 4 kez), iPhone 16 iOS 18.5 + iPhone SE + iPad mini iOS 26.2 (51951554001; 1e508300). Yeni kabuk: kabuk/ios/Dil-kabuk.ipa (BUNU kullan). Üç tam paket ~420 MB derlendi (deneme; teslim değil), dene_kabuk temiz.
 - 26.12 16:38 Eski tarayıcı: html.eski sınıfı, dar ekranda tek sütun ızgara (Android 10ʼda ölçüldü 292/320).
 - 26.12 16:38 TÜRKÇE ANLATIM: a1, a2 bitti. Kalan b1 4316, b2 4550, c1 5458, c2 5914 (~30/dk → ~11–14 saat).
+- 26.12 16:54 RESİM: elde olup bağlanmamış kullanıcı resimlerinden 46 sözcük daha (resimli ka 652, en 714). betik/tarif_kalan.py Wordʼdeki tariflerden hâlâ gerekenleri sayar → gorsel/tarif/kalan.json. En yararlı sayfalar: M08 M09 E08 E12 E21 K01 K02 N17 N18 N24 N51 M06 M10 M14 E06 E09 E10 E11 E14 E28 D01 D06 N01 N06 N15 N19 N20 N23 N26 N27.
+- 26.12 16:54 sina_oyun telefon+tablet temiz; bilgisayar arka planda (/tmp/kar/sina_oyun_pc.txt).
