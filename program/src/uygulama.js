@@ -57,7 +57,11 @@ function Uygulama(kok) {
     const tem = function (t) { return t.replace(/…/g, '...').replace(/\s+/g, ' ').trim(); };
     return { dil: dil, sozluk: sozluk, harf: S.harf, ornek: S.ornek, resim: Kaynak.resim, harfSes: function (c) { return Kaynak.ses((S.harfSes || {})[c]); }, sozSes: function (s) { return Kaynak.ses(S.ses[s]); },
       anlatSes: function (h) { return Kaynak.sesYolu(h, 'tr'); }, oto: function (a) { if (arguments.length) Depo.yaz('oto_anlat', a ? 1 : 0); return !!Depo.al('oto_anlat'); },
-      sesKarma: Kaynak.ses, ses: function (t, kim) { const a = tem(t), M = seviye[dil] || {}; const y = dil === 'ka' ? a.replace(/-/g, '') : a; /* tireli Gürcüce sözcüklerin sesi tiresiz anahtarla kayıtlı */ return Kaynak.ses(kim ? M[a + '|' + kim] : M[a] || S.ses[a] || M[y]); }, oyun: S.oyun.map(function (x) { return { s: x[0], t: x[1], r: Kaynak.resim(x[2]) }; }) };
+      sesKarma: Kaynak.ses, ses: function (t, kim) {   /* tireli Gürcüce sözcüklerin sesi tiresiz, İngilizce metindeki Türkçe adların sesi sade harfli anahtarla kayıtlı (ders_ses/topla.py) */
+        const a = tem(t), M = seviye[dil] || {}, kn = a.replace(/^[–—\s]+|[–—\s]+$/g, ''), y = dil === 'ka' ? a.replace(/-/g, '') : a.replace(/[ğıçöüşĞİÇÖÜŞ]/g, function (c) { return { 'ğ': 'g', 'ı': 'i', 'ç': 'c', 'ö': 'o', 'ü': 'u', 'ş': 'sh', 'Ğ': 'G', 'İ': 'I', 'Ç': 'C', 'Ö': 'O', 'Ü': 'U', 'Ş': 'Sh' }[c]; });
+        const F = [a, kn, y, y.replace(/[.!?]+$/, '')]; for (const f of F) { const k = kim ? M[f + '|' + kim] : M[f] || S.ses[f] || (f.length === 1 && S.ses[f.toLowerCase()]); if (k) return Kaynak.ses(k); }
+        const e = !kim && S.ek && S.ek[a.replace(/[.,!?;:“”„"()…]/g, ' ').trim().replace(/^-+|-+$/g, '').replace(/\s+/g, ' ').trim().toLowerCase()]; return e ? Kaynak.ses(e) : null;
+      }, oyun: S.oyun.map(function (x) { return { s: x[0], t: x[1], r: Kaynak.resim(x[2]) }; }) };
   }
   async function sesler(dil, k) { seviye[dil] = await Kaynak.veri('ses_' + dil + '_' + k).catch(function () { return {}; }); }
 
@@ -327,5 +331,5 @@ function Uygulama(kok) {
 
   try { if (history.state && history.state.y) yol = history.state.y; else history.replaceState({ y: [] }, ''); } catch (e) { }
   ciz();
-  return { git: git, geri: geri, siradaki: siradaki, puanlar: puanlar, get yol() { return yol; }, get acik() { return acik; }, get V() { return V; } };
+  return { git: git, geri: geri, siradaki: siradaki, puanlar: puanlar, get yol() { return yol; }, get acik() { return acik; }, get V() { return V; }, sesler: sesler };
 }

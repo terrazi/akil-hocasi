@@ -34,6 +34,14 @@ def topla(d,k):
     def ek(t,kim,tur):
         t=temiz(d,t)
         if not t or (t,kim) in seen: return
+        if tur!='soru':   # programdaki kural (uygulama.js ses, ders.js oku): kenar tireleri okunmaz; ok ve artıyla ayrılan bölümler tek tek okunur; İngilizcede Türkçe harf sadeleşir
+            if tur in('orn','oku','kon') and re.search(r'^[–—]|[–—]$',t): return ek(re.sub(r'^[–—\s]+|[–—\s]+$','',t),kim,tur)
+            if re.search('[+→]| / ',t) and '=' not in t and '___' not in t:
+                for q in re.split(r'\s*[+→]\s*|\s+/\s+',t): q and ek(q,kim,tur)
+                if ' / ' not in t or re.search('[+→]',t): seen.add((t,kim)); return
+            if d=='en' and tur in('soz','orn','oku','kon') and re.search('[ğışçöüĞİŞÇÖÜ]',t) and '3. biçim' not in t:
+                t=t.translate(str.maketrans('ğıçöüĞİÇÖÜ','gicouGICOU')).replace('ş','sh').replace('Ş','Sh')
+                if (t,kim) in seen: return
         seen.add((t,kim)); harf=re.findall(r'[ა-ჰ]' if d=='ka' else r'[A-Za-z0-9]',t)
         if '___' in t or not harf or len(harf)<2 or t[0] in '-–' or t[-1] in '-–' or re.search('[+→=]',t) or (d=='ka' and re.search(r'[A-Za-zçğıöşü]',t)) or (d=='en' and re.search('[ğışçöüĞİŞ]',t)): at.append((t,tur)); return
         O.append((t,kim,tur))

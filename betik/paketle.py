@@ -57,6 +57,7 @@ def soz(l):
     S={w:h if h and dosya(h) else (oy[w][2] if len(oy[w])>2 else h or '') for w,h in S.items()}   # listeye sözlükten eklenen sözcüğün sesi (betik/duydiz_liste.py)
     ek_={} if l=='ka' else {k:hashlib.md5(('en'+w+'.None').encode()).hexdigest() for k,w in(('i','I'),('a','a'))}
     o=dict(ses={w:h for w,h in {**S,**ek_}.items() if dosya(h)},oyun=[[w,v[0],v[1]] for w,v in oy.items() if dosya(S[w])])
+    sys.path[:0]=[D+'betik']; import ek_ses; o['ek']={w:h for w,h in ek_ses.ek(l)[0].items() if dosya(h)}; print(l,'ek sözcük sesi',len(o['ek']))   # düzeyin haritasında olmayan tek sözcük, ek, harf
     if l=='ka': o.update(harf=HARF,ornek=Y('program/veri/ornek_ka.json'),harfSes={h:'harf%02d'%i for i,h in enumerate(HARF)})
     return o
 def harita(l,k):   # düzeyin haritası + genişletme dosyalarının haritaları (harita_<dil>_<düzey>ekNN.json)
@@ -202,7 +203,7 @@ elif KIP=='klasor':
     shutil.rmtree(C+'veri',ignore_errors=True); os.makedirs(C+'veri'); RE=set('foto/'+x for x in YUZ+BOL+['balon-mavi','balon-sari','saat-kadran'])|SIMGELER()|ROZET; SES=set()
     V=lambda ad,o: open(C+f'veri/{ad}.js','w',encoding='utf8').write(f'VERI({J(ad)},{J(o)})')
     for l in('ka','en'):
-        V('dizin_'+l,dizin(l)); V('sozluk_'+l,Y(f'program/veri/sozluk_{l}.json')); s=soz(l); V('soz_'+l,s); SES|=set(s['ses'].values()); B=diyaloglar(l); V('diyalog_'+l,[[x['id'],x['sev'],x['ad'],x['tr'],len(x['k'])] for x in B]); [V(f'diy_{l}_{x["id"]}',x) for x in B]; RE|={x['r'] for x in B}|{k[2] for x in B for k in x['k'] if k[2][:5]=='foto/'}; SES|={h for x in B for h in [y[3] for y in x['c']]+list(x['s'].values())}; print(l,'diyalog',len(B)); q=cumleler(l); V('cumle_'+l,q); print(l,'cümle',{k:len(v) for k,v in q.items()}); X4=sozluk4(l); V('sozluk4_'+l,X4); RE|={x[3] for x in X4['M'] if x[3]}; SES|={x[4] for x in X4['M'] if x[4]}|{c[2] for x in X4['M'] for c in x[6]}; RE|={x[2] for x in s['oyun']}|({x[2] for q in s.get('ornek',{}).values() for x in q})
+        V('dizin_'+l,dizin(l)); V('sozluk_'+l,Y(f'program/veri/sozluk_{l}.json')); s=soz(l); V('soz_'+l,s); SES|=set(s['ses'].values())|set(s['ek'].values()); B=diyaloglar(l); V('diyalog_'+l,[[x['id'],x['sev'],x['ad'],x['tr'],len(x['k'])] for x in B]); [V(f'diy_{l}_{x["id"]}',x) for x in B]; RE|={x['r'] for x in B}|{k[2] for x in B for k in x['k'] if k[2][:5]=='foto/'}; SES|={h for x in B for h in [y[3] for y in x['c']]+list(x['s'].values())}; print(l,'diyalog',len(B)); q=cumleler(l); V('cumle_'+l,q); print(l,'cümle',{k:len(v) for k,v in q.items()}); X4=sozluk4(l); V('sozluk4_'+l,X4); RE|={x[3] for x in X4['M'] if x[3]}; SES|={x[4] for x in X4['M'] if x[4]}|{c[2] for x in X4['M'] for c in x[6]}; RE|={x[2] for x in s['oyun']}|({x[2] for q in s.get('ornek',{}).values() for x in q})
         for k in DZ: h=harita(l,k); V(f'ses_{l}_{k}',h); SES|=set(h.values())
         AN=anlatim(l)
         for f in glob.glob(D+f'program/veri/ders/{l}_*.json'): U=RESIMLE(AN(json.load(open(f))),X4); V(os.path.basename(f)[:-5],U); RE|=set(resimler(U))

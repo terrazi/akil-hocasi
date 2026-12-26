@@ -11,9 +11,13 @@ function Ders(kok, ders, V, S) {
   /* ---- ses ---- */
   const harfMi = function (t) { return ka && t.split(/\s+/).every(function (w) { return Array.from(w).length === 1 && ALF.indexOf(w) >= 0; }); };
   async function oku(t, kisi) {
-    const no = ++okuma; t = duz(t).trim(); if (!t) return;
+    const no = ++okuma; t = duz(t).trim(); if (!t) return; if (ka && /^-?[ა-ჰ]-?$/.test(t)) t = t.replace('-', '');   /* tek harfli ek: harfin sesi */
     if (harfMi(t)) { for (const c of t.split(/\s+/)) { if (no !== okuma) return false; await Ses.cal('h:' + c, V.harfSes(c)); await bekle(180); } return no === okuma; }
-    const b = kisi && V.ses(t, kisi) || V.ses(t); if (b) await Ses.cal('d:' + t + (kisi || ''), b); return no === okuma;   /* false: başka bir ses araya girdi */
+    const b = kisi && V.ses(t, kisi) || V.ses(t); if (b) await Ses.cal('d:' + t + (kisi || ''), b);
+    else if (/[→+]|\s\/\s/.test(t)) for (const q of t.split(/\s*[→+]\s*|\s+\/\s+/)) {   /* წიგნი → წიგნები: iki yanı sırayla okunur */
+      if (no !== okuma) return false; const c = q && (V.ses(q, kisi) || V.ses(q)); if (c) { await Ses.cal('d:' + q, c); if (no === okuma) await bekle(320); }
+    }
+    return no === okuma;   /* false: başka bir ses araya girdi */
   }
   /* anlatım satırı: s.o = [[uzunluk, 't', Türkçe sesin karması] | [uzunluk, 'h', [hedef dildeki sesler]] | [uzunluk]]. Okunan bölüm ekranda işaretlenir */
   function anlatYaz(ust, s, dokun) {
