@@ -1,0 +1,296 @@
+@ 1
+tablo: Tags that break the rule|Sentence;Tag|{I'm late,};{aren't I?}|{Let's go,};{shall we?}|{Nobody called,};{did they?}|{There's no milk,};{is there?}|{Pass me the salt,};{would you?}
+tablo: How far do you stand from the news?|Phrase;Türkçe|{I hear that ...};duyduğuma göre|{apparently};meğer, görünüşe göre|{rumour has it that ...};söylentiye göre|{between you and me};aramızda kalsın|{don't quote me, but ...};benden duymuş olma ama
+anlat: İkinci tablo yukarıdan aşağıya ısınır: Son iki kalıbı duyunca bil ki sır, birazdan sır olmaktan çıkacak.
+anlat: Asansör dört metrekarelik bir dedikodu okuludur. Jean ile Omar yeni müdürü konuşuyor; yanlarında bir kadın var:
+kon: Jean: Between you and me, the new manager sleeps in the office, doesn't she? = Aramızda kalsın, yeni müdür ofiste uyuyor, değil mi?
+kon: Omar: I hear that she doesn't sleep at all. = Duyduğuma göre hiç uyumuyormuş.
+kon: Jean: Apparently she knows everybody's birthday. = Herkesin doğum gününü biliyormuş.
+kon: Omar: That's frightening, isn't it? = Ürkütücü, değil mi?
+kon: Woman: Third floor? = Üçüncü kat mı?
+kon: Jean: Yes, please. You're new here, aren't you? = Evet lütfen. Burada yenisiniz, değil mi?
+kon: Woman: Quite new. It's the fourteenth of May, isn't it, Jean? = Epey yeni. On dört Mayıs, değil mi Jean?
+kon: Jean: ... What is? = ... Ne on dört Mayıs?
+kon: Woman: Your birthday. This is my floor. Good morning, Omar. = Doğum gününüz. Burası benim katım. İyi günler Omar.
+yanlis: {I'm late, amn't I?}|{I'm late, aren't I?}|kural dışı eklenti
+yanlis: {Nobody called, didn't they?}|{Nobody called, did they?}|{nobody} zaten olumsuz
+soz: between you and me = aramızda kalsın
+soz: rumour has it that = söylentiye göre
+soz: don't quote me = benden duymuş olma
+soz: manager = müdür, yönetici
+soz: frightening = ürkütücü
+soz: lift = asansör; kaldırmak
+soz: apparently = meğer, görünüşe göre
+orn: You haven't seen my keys, have you? = Anahtarlarımı görmedin, değil mi?
+orn: The lift is out of order. = Asansör bozuk.
+orn: Rumour has it that the shop is closing. = Söylentiye göre dükkân kapanıyormuş.
+[dene]
+sec|{There's no milk, ___?}|{is there}|{isn't there};{is it};{does it}|olumsuz → olumlu
+sec|Kadın yeni müdür olduğunu nasıl belli etti?|Jeanʼin doğum gününü söyledi.|Kartını gösterdi.;Sinirlendi.;Ofiste uyuduğunu söyledi.|{everybody's birthday}
+[test]
+esle|Cümleyi eklentisiyle eşleştir.|{I'm late,}={aren't I?};{Let's go,}={shall we?};{Nobody called,}={did they?};{There's no milk,}={is there?}||Kural dışı
+sirala|“Asansör bozuk, değil mi?”|{The lift is out of order, isn't it?}|{doesn't}|{is} → {isn't it}
+sec|{You haven't seen my keys, ___?}|{have you}|{haven't you};{did you};{do you}|olumsuz → olumlu
+
+@ 2
+tablo: Four doors to an umbrella|Step;Sentence|düz;{Lend me your umbrella.}|sıcak;{You're so kind. Could I borrow it?}|mesafeli;{Might I possibly borrow it?}|örtük;{It does look like rain.}
+tablo: "Face" in English|Expression;Türkçe|{lose face};küçük düşmek|{save face};saygınlığını kurtarmak|{two-faced};ikiyüzlü|{keep a straight face};gülmemek için kendini tutmak|{face to face};yüz yüze
+anlat: Nezaketin de dozu vardır. Percy gece yarısı komşusunun kapısını çalıyor ve en kibar basamaktan başlıyor:
+kon: Percy: I'm terribly sorry to trouble you at this hour. = Bu saatte rahatsız ettiğim için çok üzgünüm.
+kon: Neighbour: Not at all, Percy. = Hiç önemli değil Percy.
+kon: Percy: I was wondering whether you might possibly have noticed a slight smell. = Acaba hafif bir koku fark etmiş olabilir misiniz diye merak ediyordum.
+kon: Neighbour: A smell? = Koku mu?
+kon: Percy: Of smoke, as it were. From your roof. = Duman kokusu, deyim yerindeyse. Çatınızdan.
+kon: Neighbour: My roof's on fire! Why didn't you shout? = Çatım yanıyor! Neden bağırmadın?
+kon: Percy: I didn't like to impose. = Yük olmak istemedim.
+kon: Neighbour: Percy, there are times when "Fire!" is the politest word in the language. = Percy, öyle anlar vardır ki dildeki en kibar sözcük “Yangın!”dır.
+kon: Percy: Quite so. ... Might I suggest a bucket? = Çok doğru. ... Bir kova önerebilir miyim?
+yanlis: {I was wondering if could you help.}|{I was wondering if you could help.}|dolaylı soruda düz sıra
+yanlis: {My roof is in fire!}|{My roof is on fire!}|{on fire}
+soz: smell = koku; koklamak
+soz: smoke = duman
+soz: on fire = yanıyor, tutuşmuş
+soz: bucket = kova
+soz: slight = hafif, az
+soz: shout = bağırmak
+soz: two-faced = ikiyüzlü
+soz: keep a straight face = gülmemek için kendini tutmak
+orn: I couldn't keep a straight face. = Gülmemek için kendimi tutamadım.
+orn: There's a strange smell in the kitchen. = Mutfakta tuhaf bir koku var.
+orn: I was wondering if you could help me. = Bana yardım edebilir misiniz acaba?
+[dene]
+sec|Yangında neden düz emir en kibarıdır?|Karşındakinin canını her şeyin önüne koyar.|Kısa olduğu için;Komşu yaşlı olduğu için;Gece olduğu için|{the politest word}
+sec|{keep a straight face} ne demektir?|gülmemek için kendini tutmak|düz yürümek;yüzünü yıkamak;yüz yüze konuşmak|ciddi kalmak
+[test]
+sirala|“Mutfakta tuhaf bir koku var.”|{There is a strange smell in the kitchen.}|{smoke}|{smell}
+esle|Basamağı cümlesiyle eşleştir.|düz={Lend me your umbrella.};sıcak={You're so kind. Could I borrow it?};mesafeli={Might I possibly borrow it?};örtük={It does look like rain.}||Dört kapı
+sec|{I was wondering whether ___ this Friday.}|{you were free}|{were you free};{are you free};{you free}|düz sıra
+
+@ 3
+tablo: How honest?|Word;In the shop mirror|{tactful};{The colour suits you.}|{candid};{I prefer the other one.}|{blunt};{It's too small.}|{brutal};{Did it shrink?}
+tablo: Compliments with a needle|They say;The needle|{How brave of you to sing!};kötü söyledin|{You look so well tonight!};öteki geceler?|{Not bad, for a beginner!};acemisin|{I love how you don't care about fashion.};giysin kötü
+anlat: İğneli iltifatın sınavı: Sözü yavaşça yinele. Övgü yinelendikçe güzelleşir, iğne yinelendikçe batar.
+anlat: Bir portrenin önünde dört kişi. Hangisi ince, hangisi içten, hangisi patavatsız?
+kon: Painter: Well? What do you think of the portrait? = Eee? Portreyi nasıl buldunuz?
+kon: Aunt May: What a beautiful frame! = Ne güzel bir çerçeve!
+kon: Uncle Stan: It doesn't look like her. = Ona benzemiyor.
+kon: Painter: Thank you, Aunt May. You're very tactful. = Teşekkürler May Hala. Çok incesiniz.
+kon: Aunt May: I'm not. It is a beautiful frame. = Değilim. Çerçeve gerçekten güzel.
+kon: Nell: I think it's exactly how I look on Mondays. = Bence pazartesileri tam böyle görünüyorum.
+kon: Painter: Is that a compliment, Nell? = Bu bir iltifat mı Nell?
+kon: Nell: No. It's candid. = Hayır. İçten bir söz.
+kon: Uncle Stan: Then hang it on Mondays. = O zaman pazartesileri asın.
+yanlis: {It doesn't look as her.}|{It doesn't look like her.}|benzemek: {look like}
+yanlis: {How do you think about the portrait?}|{What do you think of the portrait?}|{What ... think of}
+soz: suit = (giysi, renk) yakışmak; takım elbise
+soz: shrink = çekmek, küçülmek
+soz: beginner = acemi, yeni başlayan
+soz: fashion = moda
+soz: look like = benzemek, gibi görünmek
+soz: hang = asmak; asılı durmak
+soz: brutal = acımasız
+soz: frame = çerçeve
+orn: That hat really suits you. = O şapka sana gerçekten yakışıyor.
+orn: My jumper shrank in the wash. = Kazağım yıkanınca çekti.
+orn: What do you think of my idea? = Fikrimi nasıl buldun?
+[dene]
+sec|May Hala neden “ince değilim” diyor?|Çerçeveyi gerçekten beğenmiş, kaçamak yapmamış.|Ressamı sevmiyor.;Portreyi görmemiş.;Kilo almış.|{It is a beautiful frame.}
+sec|“Bu renk sana yakışıyor.”|{That colour suits you.}|{That colour fits to you.};{That colour looks you.};{That colour likes you.}|{suit}
+[test]
+esle|İğneyi gizli anlamıyla eşleştir.|{How brave of you to sing!}=kötü söyledin;{You look so well tonight!}=öteki geceler kötüydün;{Not bad, for a beginner!}=acemisin;{I love how you don't care about fashion.}=giysin kötü||İğne
+sirala|“Fikrimi nasıl buldun?”|{What do you think of my idea?}|{how}|{think of}
+sec|{She looks ___ her mother.}|{like}|{as};{such};{to}|benzemek
+
+@ 4
+tablo: The secret dictionary|You hear;It often means|{That's an interesting idea.};katılmıyorum|{I'll consider it.};hayır|{With the greatest respect, ...};çok yanılıyorsun|{Not bad.};iyi, hatta çok iyi|{I'm sure it's my fault, but ...};senin suçun
+tablo: Three steps to a good "no"|Step;Sentence|1 gerçek övgü;{I like it that you want ...}|2 kaygı;{My worry is that ...}|3 seçenek;{What if we ...?}
+anlat: Colin geçen sefer üçüncü adımı unutmuştu. Beatrixʼin yeni bir fikri var:
+kon: Beatrix: Right. Green carpets, green ceilings, green chairs. = Evet. Yeşil halılar, yeşil tavanlar, yeşil sandalyeler.
+kon: Colin: I like it that you want some life in the place. = Buraya biraz canlılık katmak istemeni beğeniyorum.
+kon: Yusuf: Here it comes. = İşte geliyor.
+kon: Colin: My worry is that we'd never find the door. = Kaygım, kapıyı bir daha bulamamamız.
+kon: Beatrix: The door? = Kapıyı mı?
+kon: Colin: It's green already. What if we kept the walls white, and bought plants? = O zaten yeşil. Ya duvarları beyaz bırakıp bitki alsak?
+kon: Beatrix: ... Real ones? = ... Gerçek bitki mi?
+kon: Colin: Real ones. And Yusuf could water them. = Gerçek. Yusuf da sular.
+kon: Yusuf: I have one small reservation. = Küçük bir çekincem var.
+kon: Beatrix: Now you're learning, both of you! = İşte öğreniyorsunuz, ikiniz de!
+yanlis: {What if we will buy plants?}|{What if we bought plants?}|öneri: geçmiş biçim
+yanlis: {I like that how you think.}|{I like how you think.}|tek bağlaç
+soz: carpet = halı
+soz: ceiling = tavan
+soz: plant = bitki; dikmek
+soz: water = sulamak; su
+soz: worry = kaygı; kaygılanmak
+soz: what if = ya ... -sa, ... -sak nasıl olur
+soz: fault = suç, kusur
+orn: What if we met at six? = Altıda buluşsak nasıl olur?
+orn: It wasn't your fault. = Senin suçun değildi.
+orn: Who will water the plants? = Bitkileri kim sulayacak?
+[dene]
+sec|Colinʼin üçüncü adımı neydi?|beyaz duvar ve bitki önerisi|yeşili övmesi;kapıyı boyaması;susması|{What if we ...}
+sec|{Not bad.} İngiliz ağzında çoğu kez ne demektir?|epey iyi|berbat;fena, düzelt;bilmiyorum|gizli sözlük
+[test]
+sirala|“Altıda buluşsak nasıl olur?”|{What if we met at six?}|{meeting}|{what if} + geçmiş
+esle|Adımı cümlesiyle eşleştir.|gerçek övgü={I like it that you want some life.};kaygı={My worry is that ...};seçenek={What if we bought plants?};kaçamak={I'll consider it.}||Güzel hayır
+dinle|{It wasn't your fault.}|Senin suçun değildi.|Senin sıran değildi.;Hata yapmadın mı?;Suçu üstlendin.|{fault}
+
+@ 5
+tablo: The arithmetic of rumour|Step;The news|1;{a suitcase}|2;{two suitcases}|3;{and a lady}|4;{they have eloped}|5;{it was Miss Lark}
+tablo: What was really there|Fact;Added by the Society|bir bavul;bir bavul daha|yaşlı annenin giysileri;bir hanım|hastane kermesi;bir kaçış
+anlat: Topluluk ertesi hafta yeniden toplanıyor (sahne bu ders için yazıldı). Miss Larkʼın en keskin silahı yine nezaket:
+oku: MISS LARK: The minutes of the last meeting. "Two suitcases were discussed. One lady was invented." = MISS LARK: Geçen toplantının tutanağı. “İki bavul görüşüldü. Bir hanım icat edildi.”
+oku: LADY PRIMM: Is it really necessary to read them aloud? = LADY PRIMM: Bunları yüksek sesle okumak gerçekten gerekli mi?
+oku: MISS LARK: It is usual, madam. "Mr Whisp was shocked and delighted." = MISS LARK: Âdettendir hanımefendi. “Bay Whisp sarsıldı ve sevindi.”
+oku: MR WHISP: I was chiefly shocked. = MR WHISP: Daha çok sarsıldım.
+oku: MISS LARK: I can correct it. "Mr Whisp was chiefly delighted." = MISS LARK: Düzeltebilirim. “Bay Whisp daha çok sevindi.”
+oku: LADY PRIMM: Enough! I propose that we speak only of ourselves today. = LADY PRIMM: Yeter! Bugün yalnız kendimizden söz etmemizi öneriyorum.
+oku: Nobody speaks. A clock ticks. MISS LARK writes it down. = Kimse konuşmaz. Bir saat tıkırdar. MISS LARK bunu tutanağa geçirir.
+soz: necessary = gerekli
+soz: usual = olağan, her zamanki
+soz: propose = önermek; evlenme teklif etmek
+soz: tick = tıkırdamak; tik işareti koymak
+soz: write down = yazmak, not etmek
+soz: aloud = yüksek sesle (duyulur biçimde)
+soz: chiefly = başlıca, daha çok
+yanlis: {I propose that we will go.}|{I propose that we go.}|yalın fiil
+yanlis: {Is it necessary read it?}|{Is it necessary to read it?}|{necessary to}
+orn: Write down your address, please. = Adresinizi yazın lütfen.
+orn: I'll have my usual, please. = Her zamankinden lütfen.
+orn: Tick the right answer. = Doğru yanıtı işaretleyin.
+[dene]
+sec|“Bir hanım icat edildi” sözü neyi açığa vurur?|Hanımı topluluğun uydurduğunu|Bir buluş yapıldığını;Hanımın geldiğini;Tutanağın yanlış olduğunu|{invented}
+sec|Sahnenin sonunda saatin tıkırtısı ne anlatır?|Kendilerinden söz edecek sözleri yoktur.|Saat bozuktur.;Geç kalmışlardır.;Çay hazırdır.|{Nobody speaks.}
+[test]
+sirala|“Adresinizi buraya yazın lütfen.”|{Write down your address here, please.}|{up}|{write down}
+esle|Olguyu eklentisiyle eşleştir.|bir bavul=ikinci bavul;yaşlı annenin giysileri=bir hanım;hastane kermesi=bir kaçış;sessizlik=saat tıkırtısı||Söylentinin aritmetiği
+sec|{I propose that the meeting ___ closed.}|{be}|{is};{will be};{being}|yalın {be}
+
+@ 6
+tablo: Said and meant|Said;Meant|{dance the flamingo};{dance the flamenco}|{a wolf in cheap clothing};{a wolf in sheep's clothing}|{for all intensive purposes};{for all intents and purposes}|{the pineapple of politeness};{the pinnacle of politeness}
+tablo: Names that give you away|Name;Hidden word|{Lady Sneerwell};{sneer}|{Mrs Candour};{candour}|{Joseph Surface};{surface}|{Mrs Malaprop};Fransızca “yersiz”
+kultur: Sheridanʼın ilk oyunu {The Rivals} 17 Ocak 1775ʼte Covent Gardenʼda açıldı ve ilk gece yuhalandı: uzundu, dağınıktı. Yazar oyunu geri çekti, on günde yeniden yazdı; 28 Ocakʼta aynı oyun alkışlandı. İçindeki {Mrs Malaprop} büyük sözcükleri sever ama hep yan komşusunu söyler. Dile kendi adını bıraktı: Benzer sesli sözcüğü yanlış yerde kullanmaya bugün {malapropism} denir. Yukarıdaki ananas onundur.
+anlat: Her ailede bir Mrs Malaprop vardır. Zoeʼnin büyükannesi tatilden dönmüş (konuşma bu ders için yazıldı):
+kon: Gran: On holiday I learnt to dance the flamingo. = Tatilde flamingo dansını öğrendim.
+kon: Zoe: The flamenco, Gran. = Flamenko, nine.
+kon: Gran: On one leg? = Tek ayak üstünde mi?
+kon: Zoe: ... No. That is the flamingo. = ... Hayır. O flamingo.
+kon: Gran: Then I was right. = Demek haklıymışım.
+kon: Zoe: And did you dance well? = Peki iyi dans ettin mi?
+kon: Gran: The teacher said that I had a great sense of humus. = Öğretmen büyük bir humus duygum olduğunu söyledi.
+kon: Zoe: Humour, Gran! = Mizah, nine!
+kon: Gran: That, too. = O da var.
+yanlis: {On holiday I learnt dance.}|{On holiday I learnt to dance.}|{learn to}
+yanlis: {She has a big sense of humour.}|{She has a good sense of humour.}|{good / great sense}
+soz: leg = bacak
+soz: holiday = tatil
+soz: sense of humour = mizah duygusu
+soz: malapropism = benzer sesli sözcüğü yanlış kullanma
+soz: pinnacle = doruk
+soz: politeness = kibarlık
+soz: sheep = koyun|foto/1f411
+soz: cheap = ucuz
+orn: He has no sense of humour. = Onda hiç mizah duygusu yok.
+orn: She stood on one leg. = Tek ayak üstünde durdu.
+orn: We're on holiday until Monday. = Pazartesiye dek tatildeyiz.
+[dene]
+sec|{malapropism} nedir?|benzer sesli sözcüğü yanlış yerde kullanmak|kaba konuşmak;uyaklı konuşmak;susarak alay etmek|{flamingo – flamenco}
+sec|Sheridan ilk gecenin başarısızlığına ne yaptı?|Oyunu geri çekip yeniden yazdı.|Tiyatroyu bıraktı.;Seyirciye kızdı.;Adını değiştirdi.|on gün
+[test]
+esle|Söyleneni kastedilenle eşleştir.|{flamingo}={flamenco};{cheap}={sheep's};{pineapple}={pinnacle};{humus}={humour}||Mrs Malaprop
+sirala|“Pazartesiye dek tatildeyiz.”|{We are on holiday until Monday.}|{in}|{on holiday}
+sec|{My uncle has a great ___ of humour.}|{sense}|{since};{scent};{sensitive}|duygu
+
+@ 7|Yazma|A tactful letter of complaint
+anlat: Yakınma mektubu töre komedisinin günlük hâlidir: Kızgınsın ama yüzünü kaybetmek istemezsin; karşındakinin yüzünü de. Bozuk bir çalar saat için yazılmış şu mektubu oku (bu ders için yazıldı):
+oku: Dear Sir or Madam, = Sayın Yetkili,
+oku: I bought one of your alarm clocks in March, and I should like to begin by saying how handsome it is. = Martta çalar saatlerinizden birini aldım ve önce ne kadar yakışıklı olduğunu söylemek isterim.
+oku: It has, however, one small weakness: it rings only when it feels like it. = Ancak küçük bir kusuru var: Yalnız canı isteyince çalıyor.
+oku: On Monday it let me sleep until ten. On Tuesday it woke the whole street at three. = Pazartesi ona kadar uyumama izin verdi. Salı günü üçte bütün sokağı uyandırdı.
+oku: I am sure that this was not your intention. = Niyetinizin bu olmadığından eminim.
+oku: I wonder whether you might be kind enough to repair it or, failing that, to write to my manager. = Acaba onu onarma ya da, bu olmazsa, müdürüme yazma nezaketini gösterir misiniz?
+oku: Yours faithfully, E. Drummond (still a little tired) = Saygılarımla, E. Drummond (hâlâ biraz yorgun)
+soz: complaint = yakınma, şikâyet
+soz: Dear Sir or Madam = Sayın Yetkili
+soz: however = ancak, bununla birlikte
+soz: feel like = canı istemek
+soz: intention = niyet
+soz: repair = onarmak; onarım
+soz: failing that = bu olmazsa
+soz: Yours faithfully = saygılarımla (adını bilmediğin kişiye)
+tablo: Five moves of a complaint|Move;Phrase|olgu;{I bought ... in March.}|övgü;{how handsome it is}|sorun;{It has, however, ...}|çıkış kapısı;{I am sure that this was not your intention.}|istek;{I wonder whether you might ...}
+tablo: Cool it down|Hot;Cool|{Your clock is rubbish!};{It has one small weakness.}|{Fix it now!};{I wonder whether you might repair it.}|{You lied to me!};{This is not quite what I expected.}
+anlat: Dördüncü hamle en akıllısıdır: Karşındakine “niyetiniz bu değildi” diyerek yüzünü kurtaracak bir kapı açarsın. O kapıdan çıkan, işini de yapar.
+yanlis: {Dear Sir or Madam, ... Love, Emma}|{Dear Sir or Madam, ... Yours faithfully, Emma}|resmî kapanış
+yanlis: {I feel like to go home.}|{I feel like going home.}|{feel like} + {-ing}
+orn: I don't feel like cooking tonight. = Bu akşam canım yemek yapmak istemiyor.
+orn: Can you repair this chair? = Bu sandalyeyi onarabilir misiniz?
+orn: I'd like to make a complaint. = Bir şikâyette bulunmak istiyorum.
+anlat: Yazma görevi: Bozuk çıkan bir eşya, gürültücü bir horoz ya da geç gelen bir tren için sekiz–on cümlelik İngilizce yakınma mektubu yaz. Beş hamleyi kullan, tek bir ünlem işareti bile koyma.
+[dene]
+sec|{I am sure that this was not your intention.} ne işe yarar?|Karşı tarafa yüzünü kurtaracak kapı açar.|Suçu artırır.;Mektubu bitirir.;Parayı geri ister.|çıkış kapısı
+sec|“Canım yürümek istemiyor.”|{I don't feel like walking.}|{I don't feel like to walk.};{I don't like feel walking.};{I'm not feeling to walk.}|{feel like} + {-ing}
+yaz|“Şikâyet” sözcüğünü İngilizce yaz.|{complaint}||{complain-t}
+sirala|“Bir şikâyette bulunmak istiyorum.”|{I would like to make a complaint.}|{do}|{make a complaint}
+dinle|{Can you repair this chair?}|Bu sandalyeyi onarabilir misiniz?|Bu sandalyeyi alabilir miyim?;Bu sandalyede oturabilir misiniz?;Bu sandalyeyi kim kırdı?|{repair}
+[test]
+esle|Hamleyi kalıbıyla eşleştir.|olgu={I bought it in March.};sorun={It has, however, one weakness.};çıkış kapısı={This was not your intention.};istek={I wonder whether you might ...}||Beş hamle
+sec|Adını bilmediğin birine mektubu nasıl kapatırsın?|{Yours faithfully}|{Lots of love};{See you soon};{Kisses}|resmî
+sirala|“Beklediğim tam olarak bu değil.”|{This is not quite what I expected.}|{which}|{what I expected}
+yaz|“Niyet” sözcüğünü İngilizce yaz.|{intention}||{intent-ion}
+dinle|{I don't feel like cooking tonight.}|Bu akşam canım yemek yapmak istemiyor.|Bu akşam yemekleri sevmedim.;Bu akşam aşçı gibi hissediyorum.;Bu akşam yemek yok.|{feel like}
+sec|{The room was cheap. It was, ___, very cold.}|{however}|{although};{because};{despite}|ancak
+sec|Mektuptaki şaka hangi cümlededir?|{it rings only when it feels like it}|{I bought one in March};{Dear Sir or Madam};{Yours faithfully}|saat kişileşir
+sec|{failing that} ne demektir?|bu olmazsa|başarısız olarak;düşünce;bunun yüzünden|yedek seçenek
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özetteki kalıpları bir merdivene diz: En yakın dostunla başlayıp tanımadığın bir müdürde bitir.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Aramızda kalsın;{between you and me}|Geç kaldım, değil mi?;{I'm late, aren't I?}|Yardım edebilir misiniz acaba?;{I was wondering if ...}|Sana yakışıyor;{It suits you}|-sak nasıl olur?;{What if we ...?}|Canım istemiyor;{I don't feel like it}|Bu olmazsa;{failing that}
+anlat: Çeviri tuzağı: “Rahatsız etmek / olmak” İngilizcede dağılır. Birinin işini bölmek {disturb}: {Please do not disturb.} Canını sıkmak {bother}: {Does the noise bother you?} Gücendirmek {offend}. Hasta olmak ise bambaşka: “Biraz rahatsızım” {I'm not feeling well}. {I'm uncomfortable} dersen sandalyeni değiştirirler!
+yanlis: “Bugün rahatsızım.” (hasta) = {I'm uncomfortable today.}|“Bugün rahatsızım.” (hasta) = {I'm not feeling well today.}|sağlık
+orn: Sorry to bother you, but is this your dog? = Rahatsız ediyorum ama bu köpek sizin mi?
+orn: I didn't mean to offend you. = Seni gücendirmek istemedim.
+orn: This chair is very uncomfortable. = Bu sandalye çok rahatsız.
+soz: disturb = rahatsız etmek, işini bölmek
+soz: bother = canını sıkmak, zahmet vermek
+soz: offend = gücendirmek
+soz: uncomfortable = rahatsız (konforsuz)
+oku: Nobody you know = Tanıdığın biri değil
+oku: Mrs Hale disliked her neighbour, and her neighbour disliked her. They had never met. = Bayan Hale komşusunu sevmezdi, komşusu da onu. Hiç karşılaşmamışlardı.
+oku: Each had heard about the other from the hairdresser. = Her biri ötekini kuaförden duymuştu.
+oku: One evening the lift stopped between the third floor and the fourth, with two women in it. = Bir akşam asansör, içinde iki kadınla, üçüncü katla dördüncü kat arasında durdu.
+oku: They talked for an hour, as people do when there is nothing to look at. = Bakacak bir şey olmayınca insanların yaptığı gibi bir saat konuştular.
+oku: "My neighbour is impossible," said Mrs Hale. "She counts other people's visitors." = “Komşum çekilmez biri,” dedi Bayan Hale. “Başkalarının konuklarını sayar.”
+oku: "Mine is worse," said the other. "She throws parties for her cat." = “Benimki daha beter,” dedi öteki. “Kedisi için parti verir.”
+oku: "I haven't got a cat," said Mrs Hale, after a while. = “Benim kedim yok,” dedi Bayan Hale bir süre sonra.
+oku: The lift began to move. At the fourth floor both of them got out. = Asansör hareket etti. Dördüncü katta ikisi de indi.
+soz: hairdresser = kuaför
+soz: visitor = konuk, ziyaretçi
+soz: throw a party = parti vermek
+soz: after a while = bir süre sonra
+soz: impossible = olanaksız; çekilmez
+soz: get out = inmek, dışarı çıkmak
+anlat: Öykünün dönüşü tek bir kısa cümlededir: {I haven't got a cat.} Dedikodu, hakkında konuşulan kişiyle aynı asansöre binince biter.
+anlat: Yazma görevi: Birbirini yalnız söylentiden tanıyan iki kişiyi dar bir yerde karşılaştır (kuyruk, bekleme odası, tren). On–on iki İngilizce cümle; gerçeği tek kısa cümle ortaya çıkarsın.
+[dene]
+sec|Bayan Hale gerçeği hangi cümleyle açığa vurdu?|{I haven't got a cat.}|{My neighbour is impossible.};{They had never met.};{The lift stopped.}|dönüş
+sec|“Bugün rahatsızım.” (hasta)|{I'm not feeling well today.}|{I'm uncomfortable today.};{I'm disturbed today.};{I'm bothering today.}|sağlık
+sirala|“Seni gücendirmek istemedim.”|{I didn't mean to offend you.}|{disturb}|{mean to}
+yaz|“Kuaför” sözcüğünü İngilizce yaz.|{hairdresser}||{hair-dresser}
+dinle|{Sorry to bother you.}|Rahatsız ettiğim için özür dilerim.|Üzgünüm, bıktım.;Seni özledim.;Kardeşin için üzgünüm.|{bother}
+[test]
+esle|“Rahatsız”ı eşleştir.|işini bölmek={disturb};canını sıkmak={bother};gücendirmek={offend};konforsuz={uncomfortable}||Dört rahatsızlık
+sec|İki kadın birbirini nereden “tanıyordu”?|kuaförün anlattıklarından|eski okuldan;asansörden;gazeteden|{from the hairdresser}
+sirala|“Bir süre sonra asansör hareket etti.”|{After a while the lift began to move.}|{until}|{after a while}
+dinle|{Please do not disturb.}|Lütfen rahatsız etmeyin.|Lütfen dağıtmayın.;Lütfen rahat olun.;Lütfen bekleyin.|{disturb}
+sec|{Does the light ___ you? I can turn it off.}|{bother}|{borrow};{bore of};{offend with}|canını sıkmak
+yaz|“Komşuluk” değil, “konuk, ziyaretçi” sözcüğünü yaz.|{visitor}||{visit-or}
+sec|Asansörden ikisinin de dördüncü katta inmesi ne anlatır?|Birbirlerinin komşusu olduklarını|Asansörün bozulduğunu;Yanlış kata geldiklerini;Kuaföre gittiklerini|{both of them}
+sec|{We got ___ at the fourth floor.}|{out}|{down of};{off from};{up}|asansörden inmek
+
+@@
+sec|{You've met my aunt, ___?}|{haven't you}|{have you};{didn't you};{don't you}|olumlu → olumsuz
+esle|Sözcüğü anlamıyla eşleştir.|{bucket}=kova;{ceiling}=tavan;{lift}=asansör;{frame}=çerçeve||Yeni sözler
+sirala|“Gülmemek için kendimi tutamadım.”|{I couldn't keep a straight face.}|{hold}|kalıp
+dinle|{Between you and me, he is leaving.}|Aramızda kalsın, gidiyor.|Seninle benim aramda duruyor.;İkimizden biri gidiyor.;Aramıza girdi.|{between you and me}
+sec|{Mrs Malaprop} hangi yazarın kişisidir?|Sheridanʼın|Shakespeareʼin;Shawʼun;Boswellʼin|{The Rivals}

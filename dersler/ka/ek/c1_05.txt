@@ -1,0 +1,283 @@
+@ 1
+tablo: Düz sözden övgüye|Düz;Yükselmiş|{ენის ძალა დიდია};{დიდია ენის ძალა}|{ჩემი ენა};{ენავ ჩემო}|{ტკბილი};{უტკბესი}
+tablo: En yüksek derece|Sıfat;“En ...”|{ძველი};{უძველესი}|{ახალი};{უახლესი}|{დიდი};{უდიდესი}|{მაღალი};{უმაღლესი}|{კარგი};{საუკეთესო}
+anlat: Son satır kurala uymaz: “daha iyi” {უკეთესი}, “en iyi” {საუკეთესო}. En çok kullanılan sözcükler her dilde kuralı en çok çiğneyenlerdir.
+anlat: Pazarda övgü ucuzdur. Bir öğretmen, bal satan adamın en yüksek derecelerini tartıya koyuyor:
+kon: გამყიდველი: უტკბესი თაფლი, უახლესი, უნაზესი! = En tatlı bal, en taze, en yumuşak!
+kon: მყიდველი: და გუშინ როგორი იყო? = Peki dün nasıldı?
+kon: გამყიდველი: გუშინაც უტკბესი. = Dün de en tatlısıydı.
+kon: მყიდველი: მაშინ რომელია უფრო ტკბილი: დღევანდელი თუ გუშინდელი? = O zaman hangisi daha tatlı: bugünkü mü, dünkü mü?
+kon: გამყიდველი: ... თქვენ მასწავლებელი ხართ? = ... Siz öğretmen misiniz?
+kon: მყიდველი: ვარ. = Öyleyim.
+kon: გამყიდველი: მაშინ უბრალოდ გეტყვით: კარგი თაფლია. დედაჩემი ყოველ დილით ჭამს. = O zaman yalınca söyleyeyim: İyi baldır. Annem her sabah yer.
+kon: მყიდველი: აი, ეს უმაღლესი ხარისხია. ორი ქილა მომეცით! = İşte en yüksek derece bu. İki kavanoz verin!
+yanlis: {ყველაზე უძველესი ხიდი}|{უძველესი ხიდი}|iki kez “en” olmaz
+yanlis: {უკარგესი დღე}|{საუკეთესო დღე}|düzensiz biçim
+soz: ხარისხი = nitelik, kalite; derece
+soz: უახლესი = en yeni
+soz: უნაზესი = en nazik, en yumuşak
+soz: საუკეთესო = en iyi
+soz: დღევანდელი = bugünkü
+soz: გუშინდელი = dünkü
+soz: ქილა = kavanoz
+soz: მყიდველი = alıcı, müşteri
+orn: დღევანდელი პური თბილია. = Bugünkü ekmek sıcak.
+orn: ეს ქალაქის უძველესი ხიდია. = Bu, kentin en eski köprüsü.
+orn: უახლესი ამბავი გაიგე? = Son haberi duydun mu?
+[dene]
+sec|Satıcının hangi cümlesi gerçekten ikna edici?|{დედაჩემი ყოველ დილით ჭამს}|{უტკბესი თაფლი};{გუშინაც უტკბესი};{უახლესი, უნაზესი}|övgü değil, ayrıntı
+sec|“En iyi gün” hangisidir?|{საუკეთესო დღე}|{უკარგესი დღე};{ყველაზე უკეთესი დღე};{უფრო კარგი დღე}|düzensiz
+[test]
+esle|Sıfatı en yüksek derecesiyle eşleştir.|{ძველი}={უძველესი};{ახალი}={უახლესი};{მაღალი}={უმაღლესი};{კარგი}={საუკეთესო}||{უ-...-ესი}
+sirala|“Bu, kentin en eski köprüsü.”|{ეს ქალაქის უძველესი ხიდია.}|{ყველაზე}|tek “en” yeter
+sec|{დღევანდელი} ne demektir?|bugünkü|gündüz;dünkü;günlük|{დღეს}
+
+@ 2
+tablo: İki göz|Şairin gözü;Dilbilimcinin gözü|{ჩემი ენა უნიკალურია.};{ყველა ენა თანასწორია.}|sevgi cümlesi;bilgi cümlesi|kanıt istemez;kanıt ister
+tablo: Zorluk nerede oturur?|Dil;Zor yanı|Gürcüce;fiilin odaları|Türkçe;uzun ek dizisi|Çince;ton|Fince;çok sayıda ad durumu
+anlat: İkinci tablonun dersi: Her dilin bir yerinde merdiven vardır. Çocuklar hangi eve doğduysa o merdiveni koşarak çıkar.
+anlat: Bilgi yarışmasında “söylence mi, gerçek mi” turu:
+kon: წამყვანი: მითი თუ სიმართლე: „ზოგი ენა მარტივია“? = Söylence mi, gerçek mi: “Kimi diller basittir”?
+kon: ნუცა: სიმართლე! ბაბუაჩემი დღეში ათ სიტყვას ამბობს. = Gerçek! Dedem günde on sözcük söyler.
+kon: წამყვანი: ეს ბაბუაა, ენა კი არა. = O dede, dil değil.
+kon: გელა: მითია. თუ ენა ერთ ადგილას მარტივია, მეორეში რთულია. = Söylence. Dil bir yerinde basitse, başka yerinde karmaşıktır.
+kon: წამყვანი: სწორია! შემდეგი: „თუ სიტყვა არ არის, გრძნობაც არ არის“? = Doğru! Sıradaki: “Sözcüğü yoksa duygusu da yoktur”?
+kon: ნუცა: მითია! ხანდახან სავსე მაცივართან ვდგავარ, მშია და არ ვიცი, რა მინდა. ამას რა ჰქვია? = Söylence! Kimi zaman dolu buzdolabının önünde dururum, açım ama ne istediğimi bilmem. Buna ne denir?
+kon: გელა: კვირა საღამო. = Pazar akşamı.
+kon: წამყვანი: ორივეს თითო ქულა! = İkinize de birer puan!
+yanlis: {ყველა ენები თანასწორია.}|{ყველა ენა თანასწორია.}|{ყველა} + tekil
+yanlis: {ეს უფრო უკეთესია.}|{ეს უკეთესია.}|iki kez “daha” olmaz
+soz: მარტივი = basit
+soz: რთული = karmaşık, zor
+soz: შემდეგი = sonraki
+soz: მაცივარი = buzdolabı
+soz: თითო = birer
+soz: ხანდახან = kimi zaman, ara sıra
+soz: გრძნობა = duygu
+orn: ბავშვებს თითო ვაშლი მისცა. = Çocuklara birer elma verdi.
+orn: მაცივარი ცარიელია. = Buzdolabı boş.
+orn: შემდეგი გაჩერება ჩვენია. = Sonraki durak bizim.
+[dene]
+sec|Nutsaʼnın buzdolabı örneği neyi kanıtlar?|Sözcüğü olmayan duygu da vardır.|Aç kalmak kötüdür.;Buzdolabı bozuktur.;Diller basittir.|{ამას რა ჰქვია?}
+sec|“Bütün diller eşittir” nasıl bir cümledir?|bilgi cümlesi|sevgi cümlesi;soru;buyruk|dilbilimci
+[test]
+sirala|“Çocuklara birer elma verdi.”|{ბავშვებს თითო ვაშლი მისცა.}|{ორი}|{თითო}
+sec|“Bu daha iyi.” hangisidir?|{ეს უკეთესია.}|{ეს უფრო უკეთესია.};{ეს უფრო საუკეთესოა.};{ეს უკარგესია.}|tek “daha”
+dinle|{შემდეგი გაჩერება ჩვენია.}|Sonraki durak bizim.|Durak çok uzakta.;Bu durakta bekleyin.;Durağı geçtik.|{შემდეგი}
+
+@ 3
+tablo: {ხმა} ailesi|Sözcük;Türkçe|{ხმამაღლა};yüksek sesle|{ხმადაბლა};alçak sesle|{უხმოდ};sessizce|{ერთხმად};oy birliğiyle|{ხმოვანი};ünlü (dil bilgisi)
+tablo: {წმინდა} iki yüzlü|Kullanım;Türkçe|{წმინდა ადგილი};kutsal yer|{წმინდა ხმა};duru ses|{წმინდა წყალი};arı su ya da kutsal su
+anlat: Seçimden bir gün önce bir aday koro provasına giriyor. {ხმა მომეცით!} sözünü herkes kendi işine göre anlıyor:
+kon: კანდიდატი: გამარჯობათ! ხვალ არჩევნებია. ხმა მომეცით! = Merhabalar! Yarın seçim var. Bana oy verin!
+kon: დირიჟორი: აქ გუნდია, ბატონო. ჩვენ ისედაც ხმას ვიძლევით. = Burası koro beyefendi. Biz zaten ses veriyoruz.
+kon: კანდიდატი: მშვენიერია! რამდენი ხმა გაქვთ? = Harika! Kaç oyunuz var?
+kon: დირიჟორი: სამი: მაღალი, საშუალო და ბანი. = Üç: tiz, orta ve bas.
+kon: კანდიდატი: მხოლოდ სამი? აქ ხომ ოცი კაცია! = Yalnız üç mü? Ama burada yirmi kişi var!
+kon: დირიჟორი: ოცი კაცი, სამი ხმა და ერთი სიმღერა. ეს თქვენც სცადეთ! = Yirmi kişi, üç ses ve tek şarkı. Bunu siz de deneyin!
+yanlis: {ხმამაღალი ილაპარაკე!}|{ხმამაღლა ილაპარაკე!}|nasıl: belirteç
+yanlis: {ოცი კაცები მღერის.}|{ოცი კაცი მღერის.}|sayıdan sonra tekil
+soz: არჩევნები = seçim (oy verilen)
+soz: გუნდი = koro; takım
+soz: ბანი = bas ses
+soz: საშუალო = orta
+soz: დირიჟორი = orkestra ya da koro şefi
+soz: ერთხმად = oy birliğiyle; hep bir ağızdan
+soz: უხმოდ = sessizce
+soz: ხმადაბლა = alçak sesle
+orn: ხმადაბლა ილაპარაკე, ბავშვს სძინავს. = Alçak sesle konuş, çocuk uyuyor.
+orn: კლასმა ერთხმად უპასუხა. = Sınıf hep bir ağızdan yanıt verdi.
+orn: ჩემი ძმა გუნდში მღერის. = Kardeşim koroda söylüyor.
+[dene]
+sec|Şaka hangi sözcüğün iki anlamına dayanır?|{ხმა}: ses ve oy|{გუნდი}: koro ve takım;{ბანი}: bas ve dam;{კაცი}: adam ve kişi|{ხმა მომეცით}
+sec|“Oy birliğiyle” hangisidir?|{ერთხმად}|{უხმოდ};{ხმადაბლა};{ხმამაღლა}|tek ses
+[test]
+esle|Sözcüğü anlamıyla eşleştir.|{ხმამაღლა}=yüksek sesle;{უხმოდ}=sessizce;{გუნდი}=koro;{არჩევნები}=seçim||{ხმა}
+sirala|“Sınıf hep bir ağızdan yanıt verdi.”|{კლასმა ერთხმად უპასუხა.}|{უხმოდ}|{ერთხმად}
+dinle|{ხმადაბლა ილაპარაკე, ბავშვს სძინავს.}|Alçak sesle konuş, çocuk uyuyor.|Yüksek sesle oku, çocuk dinliyor.;Çocuk alçak sesle konuşuyor.;Konuşma, çocuk uyandı.|{ხმადაბლა}
+
+@ 4
+tablo: Afişi sına|Soru;İlk afiş;Son afiş|kimi içeri alır?;yalnız “biz”i;herkesi|bağlamsız doğru mu?;hayır;evet|kimi üzer?;iki çocuğu;kimseyi
+tablo: “Anne” kaç dilde?|Dil;Sözcük|Gürcüce;{დედა}|Megrelce;{დიდა}|Svanca;{დი}|Azerbaycanca;ana|Ermenice;mayr
+anlat: Afiş asıldı. Ertesi sabah okulun bekçisi önünde uzun uzun duruyor:
+kon: დარაჯი: ეს თქვენ დაწერეთ? = Bunu siz mi yazdınız?
+kon: ლიკა: დიახ. რამე შეცდომაა? = Evet. Bir yanlış mı var?
+kon: დარაჯი: არა. უბრალოდ, ერთი „დედა“ აკლია. = Hayır. Yalnızca bir “anne” eksik.
+kon: ნარინე: რომელი? = Hangisi?
+kon: დარაჯი: ჩემი. მე სახლში სვანურად ვლაპარაკობ: „დი“. = Benimki. Ben evde Svanca konuşurum: “di”.
+kon: სანდრო: „დი“? რა მოკლეა! = “Di” mi? Ne kadar kısa!
+kon: დარაჯი: მთაში შორიდან ეძახი. მოკლე სიტყვა უფრო სწრაფად აღწევს. = Dağda uzaktan seslenirsin. Kısa sözcük daha çabuk ulaşır.
+kon: ლიკა: ვინმემ ფანქარი მოგვცეს! = Biri bize kalem versin!
+yanlis: {ვიღაცამ ფანქარი მოგვცეს!}|{ვინმემ ფანქარი მოგვცეს!}|herhangi biri: {ვინმე}
+yanlis: {ერთი დედა აკლა.} (eksik)|{ერთი დედა აკლია.}|eksik: {აკლია}
+soz: დარაჯი = bekçi, nöbetçi
+soz: აკლია = eksik
+soz: აღწევს = ulaşıyor, erişiyor
+soz: ვინმე = (herhangi) biri
+soz: რამე = (herhangi) bir şey
+soz: ეძახი = sesleniyorsun
+soz: დი = anne (Svanca)
+orn: ვინმე შინ არის? = Evde kimse var mı?
+orn: რამე გინდა? = Bir şey ister misin?
+orn: სუპს მარილი აკლია. = Çorbanın tuzu eksik.
+[dene]
+sec|Bekçi neyi eksik buldu?|kendi anadilini|bir çiviyi;afişin rengini;öğretmenin imzasını|{ერთი „დედა“ აკლია}
+sec|“Evde kimse var mı?” hangisidir?|{ვინმე შინ არის?}|{ვიღაც შინ არის?};{არავინ შინ არის?};{ვინ შინ არის?}|soruda {ვინმე}
+[test]
+sirala|“Çorbanın tuzu eksik.”|{სუპს მარილი აკლია.}|{აქვს}|{აკლია}
+esle|“Anne”yi diliyle eşleştir.|{დედა}=Gürcüce;{დიდა}=Megrelce;{დი}=Svanca;ana=Azerbaycanca||Bir sözcük
+sec|{რამე გინდა?} ne demektir?|Bir şey ister misin?|Ne istiyorsun?;Kimi istiyorsun?;Hiçbir şey istemiyor musun?|{რამე}
+
+@ 5
+tablo: Uyuyan ve uyanan|Metinde;Ne uyudu, ne uyandı?|ninenin yemenisi;sarılıp saklanan dil|{იავნანა};bütün bir şarkı|üç sözlük;adı olmayan şey|{ანბანი};yeni selamlar
+anlat: Öykünün ertesi yılı (bu ders için yazıldı). Mutfak masasında artık iki öğrenci var.
+oku: ახლა სახლში ორი მოსწავლე გვყავს. = Şimdi evde iki öğrencimiz var.
+oku: ჩემი ქალიშვილი ოთხი წლისაა, მამა კი სამოცდათერთმეტის. ერთი და იგივე რვეული აქვთ. = Kızım dört yaşında, babam ise yetmiş bir. Defterleri ortak.
+oku: ბავშვი ასოებს ხმამაღლა ამბობს, მამა – ჩურჩულით. = Çocuk harfleri yüksek sesle söylüyor, babam fısıltıyla.
+oku: გუშინ მამამ პირველი სიტყვა დაწერა და დიდხანს უყურებდა, თითქოს ვიღაცის სურათი ყოფილიყო. = Dün babam ilk sözcüğünü yazdı ve sanki birinin fotoğrafıymış gibi uzun uzun baktı.
+oku: „ეს ბებიაჩემის სახელია,“ თქვა მან. „პირველად ვხედავ.“ = “Bu ninemin adı,” dedi. “İlk kez görüyorum.”
+oku: ბავშვმა ფანქარი აიღო და სახელს გვერდით მზე მიახატა. = Çocuk kalemi aldı ve adın yanına bir güneş çizdi.
+oku: „რატომ მზე?“ „იმიტომ, რომ გაიღვიძა.“ = “Neden güneş?” “Çünkü uyandı.”
+soz: მოსწავლე = öğrenci (okulda)
+soz: ჩურჩულით = fısıltıyla
+soz: მიახატა = yanına çizdi
+soz: გაიღვიძა = uyandı
+soz: გააღვიძა = uyandırdı
+soz: ყოფილიყო = (sanki) imiş gibi
+soz: პირველად = ilk kez
+yanlis: {ბავშვმა დედა გაიღვიძა.}|{ბავშვმა დედა გააღვიძა.}|uyandırdı: {გა-ა-}
+yanlis: {თითქოს სურათი არის.}|{თითქოს სურათი იყოს.}|{თითქოს} + dilek kipi
+orn: ჩიტებმა დილით გამაღვიძეს. = Sabah beni kuşlar uyandırdı.
+orn: ზღვა პირველად ვნახე. = Denizi ilk kez gördüm.
+orn: ჩურჩულით მითხარი. = Bana fısıltıyla söyle.
+[dene]
+sec|Çocuk güneşi neden çizdi?|Adın uyandığını düşündü.|Hava güneşliydi.;Harfleri bilmiyordu.;Kâğıt boştu.|{გაიღვიძა}
+sec|“Beni kuşlar uyandırdı.” hangisidir?|{ჩიტებმა გამაღვიძეს.}|{ჩიტებმა გაიღვიძეს.};{ჩიტები გამეღვიძა.};{ჩიტებს გავაღვიძე.}|{გა-მ-ა-}
+[test]
+sirala|“Denizi ilk kez gördüm.”|{ზღვა პირველად ვნახე.}|{ბოლოს}|{პირველად}
+esle|Biçimi anlamıyla eşleştir.|{გაიღვიძა}=uyandı;{გააღვიძა}=uyandırdı;{დაიძინა}=uyudu;{დააძინა}=uyuttu||Kendisi mi, başkası mı?
+dinle|{ერთი და იგივე რვეული აქვთ.}|Defterleri ortak.|İki ayrı defterleri var.;Defteri yitirdiler.;Defter artık doldu.|{ერთი და იგივე}
+
+@ 6
+tablo: Metnin iki sıfatı|{შემკული};{მდაბალი}|bezenmiş;hor görülen|kendi gözünde;başkalarının gözünde|dün ve yarın;bugün
+tablo: Uykudan sabaha|Gürcüce;Türkçe|{მძინარე};uyuyan|{ეძინება};uykusu geliyor|{იღვიძებს};uyanıyor|{ფხიზელი};uyanık
+kultur: Uyuyan dil benzetmesinin halk şarkısında bir kardeşi vardır. {იავნანა} adı iki çiçek saklar: {ია} (menekşe) ve ardından gelen {ვარდი} (gül). Altmıştan çok çeşitlemesi derlendi. Eskiden kızamık gibi hastalıkların {ბატონები} (“beyler”) denen konuk ruhlardan geldiğine inanılırdı; aile, odayı çiçeklerle süsler, konuklar incinmeden gitsin diye çocuğun başında bu ezgiyi söylerdi. (Bugün elbette doktora gidilir; şarkı ise kaldı.)
+anlat: Torun ile nine ninninin sözcüklerini açıyor (konuşma bu ders için yazıldı):
+kon: შვილიშვილი: ბებო, „იავნანა“ რას ნიშნავს? = Nine, “iavnana” ne demek?
+kon: ბებია: „ია“ ყვავილია, იისფერი, პატარა. „ვარდო“ ვარდია. = “İa” bir çiçektir, mor, küçük. “Vardo” da gül.
+kon: შვილიშვილი: და „ნანა“? = Ya “nana”?
+kon: ბებია: ზოგი ამბობს, ძველი ქალღმერთიაო. მე კი ვიცი, რომ ძილია. = Kimileri eski bir tanrıça, der. Bense uyku olduğunu bilirim.
+kon: შვილიშვილი: და რატომ მღერი, თუ ბავშვს ისედაც ეძინება? = Peki çocuğun zaten uykusu varsa neden söylüyorsun?
+kon: ბებია: ბავშვისთვის კი არა, ღამისთვის ვმღერი. რომ არ შეეშინდეს. = Çocuk için değil, gece için söylerim. Korkmasın diye.
+yanlis: {ბავშვი ეძინება.}|{ბავშვს ეძინება.}|uykusu gelen: {-ს}
+yanlis: {ეს ვარდი იისფერია და ეს ია წითელი არიან.}|{ეს ვარდი იისფერია, ეს ია კი – ლურჯი.}|tekil özne, tekil yüklem
+soz: ია = menekşe
+soz: იისფერი = mor, menekşe rengi
+soz: ქალღმერთი = tanrıça
+soz: ძილი = uyku
+soz: ეძინება = uykusu geliyor
+soz: შეეშინდეს = korksun
+soz: ფხიზელი = uyanık
+orn: უკვე მეძინება. = Artık uykum geliyor.
+orn: ტყეში პირველი ია ვნახე. = Ormanda ilk menekşeyi gördüm.
+orn: კარგი ძილი წამალია. = İyi uyku ilaçtır.
+[dene]
+sec|{იავნანა} adında hangi çiçek saklıdır?|menekşe|papatya;lale;karanfil|{ია}
+sec|Nine ninniyi kimin için söylediğini söylüyor?|gece için|kendisi için;komşular için;çiçekler için|{ღამისთვის}
+[test]
+sirala|“Ormanda ilk menekşeyi gördüm.”|{ტყეში პირველი ია ვნახე.}|{ვარდი}|{ია}
+sec|“Çocuğun uykusu geliyor.” hangisidir?|{ბავშვს ეძინება.}|{ბავშვი ეძინება.};{ბავშვმა ეძინება.};{ბავშვის ეძინება.}|{-ს}
+esle|Sözcüğü anlamıyla eşleştir.|{ძილი}=uyku;{ფხიზელი}=uyanık;{მძინარე}=uyuyan;{იისფერი}=mor||Gece
+
+@ 7|Yazma|Küçük bir şeye büyük övgü
+anlat: Övgü yalnız dile, dağa, krala mı yazılır? Eski bir alıştırma, övgü araçlarını gündelik bir eşyaya çevirir. Önce örneği oku: {ქება ჩაიდნისა} (Çaydanlığa övgü, bu ders için yazıldı).
+oku: დიდია შენი მოთმინება, ჩაიდანო ჩემო! = Büyüktür senin sabrın, ey çaydanlığım!
+oku: შენ დილით პირველი იღვიძებ და საღამოს ბოლო იძინებ. = Sabah ilk sen uyanır, akşam en son sen uyursun.
+oku: რაც ითქვა და რაც ვერ ითქვა, ყველაფერი გსმენია. = Söyleneni de söylenemeyeni de, hepsini duymuşsun.
+oku: მეფეებს გვირგვინი აქვთ, შენ – სახურავი, რომელიც ცეკვავს, როცა გიხარია. = Kralların tacı var, seninse sevinince dans eden bir kapağın.
+oku: უძველესი არ ხარ, არც უძვირფასესი. ცალი სახელური გაქვს. = En eski değilsin, en değerli de. Tek kulpun var.
+oku: მაგრამ როცა სახლში ვბრუნდები და შენი ხმა მესმის, ვიცი, რომ ვიღაც მელოდება. = Ama eve dönüp sesini duyunca birinin beni beklediğini bilirim.
+soz: ჩაიდანი = çaydanlık
+soz: გვირგვინი = taç|foto/1f451
+soz: სახურავი = kapak; çatı
+soz: სახელური = kulp, sap
+soz: გიხარია = seviniyorsun
+soz: გსმენია = duymuşsun
+soz: უძვირფასესი = en değerli
+soz: მესმის = duyuyorum, işitiyorum
+tablo: Övgünün beş hamlesi|Hamle;Örnek|seslen;{ჩაიდანო ჩემო}|işini söyle;{პირველი იღვიძებ}|kralla yarıştır;{მეფეებს ... შენ ...}|küçült;{უძველესი არ ხარ}|eve dön;{ვიღაც მელოდება}
+tablo: Seslenme biçimi|Yalın;Seslenirken|{ჩაიდანი};{ჩაიდანო}|{მეგობარი};{მეგობარო}|{მთა};{მთაო}|{ენა};{ენავ}
+anlat: Dördüncü hamle (küçültme) en önemlisidir: Kusuru söylemeyen övgü reklama benzer. {ცალი სახელური} okuru inandırır, son cümle ise duygulandırır.
+yanlis: {ჩემი მეგობარი, მოდი!}|{ჩემო მეგობარო, მოდი!}|seslenirken: {-ო}
+yanlis: {შენ იღვიძებს.}|{შენ იღვიძებ.}|2. kişide {-ს} yok
+orn: ძვირფასო მეგობარო, გწერ თბილისიდან. = Sevgili dostum, sana Tiflisʼten yazıyorum.
+orn: ქვაბის სახურავი სად არის? = Tencerenin kapağı nerede?
+orn: ზარის ხმა მესმის. = Zil sesi duyuyorum.
+anlat: Yazma görevi: Evindeki bir eşyaya (anahtar, terlik, eski bir kaşık) altı–sekiz cümlelik Gürcüce bir övgü yaz. Beş hamleyi sırayla kullan; bir kusurunu mutlaka söyle.
+[dene]
+sec|Çaydanlığın kusuru neden söylenir?|Övgüyü inandırıcı yapar.|Yenisini almak için;Alay etmek için;Ölçüyü vermek için|{ცალი სახელური}
+sec|“Sevgili dostum” (mektupta) hangisidir?|{ძვირფასო მეგობარო}|{ძვირფასი მეგობარი};{ძვირფასს მეგობარს};{ძვირფასმა მეგობარმა}|{-ო}
+yaz|“Çaydanlık” sözcüğünü Gürcüce yaz.|{ჩაიდანი}||{ჩაი} + {-დანი}
+sirala|“Zilin sesini duyuyorum.”|{ზარის ხმა მესმის.}|{ვხედავ}|{მესმის}
+dinle|{ვიცი, რომ ვიღაც მელოდება.}|Birinin beni beklediğini biliyorum.|Birini beklediğimi biliyorsun.;Beni kimse beklemiyor.;Kimi beklediğini bilmiyorum.|{მელოდება}
+[test]
+esle|Yalın biçimi seslenişle eşleştir.|{ჩაიდანი}={ჩაიდანო};{მეგობარი}={მეგობარო};{მთა}={მთაო};{ენა}={ენავ}||Ey!
+sec|Hangisi “kralla yarıştır” hamlesidir?|{მეფეებს გვირგვინი აქვთ, შენ – სახურავი}|{ჩაიდანო ჩემო};{ცალი სახელური გაქვს};{ვიღაც მელოდება}|karşılaştırma
+dinle|{ქვაბის სახურავი სად არის?}|Tencerenin kapağı nerede?|Tencere nerede duruyor?;Evin çatısı nerede?;Kapağı kim kapattı?|{სახურავი}
+sirala|“Ey çaydanlığım, büyüktür senin sabrın!”|{ჩაიდანო ჩემო, დიდია შენი მოთმინება!}|{პატარაა}|yüklem önde
+yaz|“Taç” sözcüğünü Gürcüce yaz.|{გვირგვინი}||{გვირ-გვინ-ი}
+sec|“Seviniyorsun” hangisidir?|{გიხარია}|{უხარია};{მიხარია};{გვიხარია}|sana: {გ-}
+sec|Son cümlede çaydanlık aslında neyi temsil eder?|bekleyen bir ev sıcaklığını|eski bir eşyayı;suyun sesini;mutfağın düzenini|{მელოდება}
+sec|Boşluğa ne gelir? {___ ხარ, მაგრამ მიყვარხარ!} (eski)|{ძველი}|{ძველად};{ძველო};{უძველესად}|yüklem
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özetteki her satırı bir övgü cümlesine çevirmeyi dene. Hangi satır bir şemsiye için de söylenebilir?
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|En iyi;{საუკეთესო}|Bugünkü;{დღევანდელი}|Hep bir ağızdan;{ერთხმად}|Evde kimse var mı?;{ვინმე შინ არის?}|Uyandırdı;{გააღვიძა}|Uykum geliyor;{მეძინება}|Sevgili dostum;{ძვირფასო მეგობარო}
+anlat: Çeviri tuzağı: “Uyumak” Gürcücede ana göre değişir. Şu an uykudaysa {სძინავს}, uykuya dalıyorsa ya da yatma alışkanlığından söz ediyorsan {იძინებს}, uykusu geldiyse {ეძინება}. İlk ve üçüncüde uyuyan {-ს} alır: Uyku insana gelir!
+yanlis: “Bebek uyuyor.” (şu an) = {ბავშვი იძინებს.}|“Bebek uyuyor.” (şu an) = {ბავშვს სძინავს.}|durum: {სძინავს}
+orn: ჩუმად, ბაბუას სძინავს! = Sessiz ol, dedem uyuyor!
+orn: მე თერთმეტზე ვიძინებ. = Ben on birde yatarım.
+orn: კატას სკამზე ეძინა. = Kedi sandalyede uyuyordu.
+soz: ვიძინებ = uyurum, yatarım
+soz: ეძინა = uyuyordu
+soz: მეძინება = uykum geliyor
+oku: მაღვიძარა = Çalar saat
+oku: ბაბუას ძველი მაღვიძარა ჰქონდა, რომელიც არასოდეს რეკავდა. = Dedemin hiç çalmayan eski bir çalar saati vardı.
+oku: ყოველ საღამოს მაინც მომართავდა, ექვსის ნახევარზე. = Yine de her akşam kurardı, beş buçuğa.
+oku: „რატომ, თუ გაფუჭებულია?“ ვეკითხებოდი. = “Neden, madem bozuk?” diye sorardım.
+oku: „ის არის გაფუჭებული, მე კი არა,“ მპასუხობდა ბაბუა და ზუსტად ექვსის ნახევარზე იღვიძებდა. = “O bozuk, ben değil,” diye yanıtlar ve tam beş buçukta uyanırdı.
+oku: როცა ბაბუა აღარ იყო, საათი მე დამრჩა. ოსტატმა შეაკეთა. = Dedem artık yokken saat bana kaldı. Usta onardı.
+oku: პირველ საღამოს მოვმართე და დავიძინე. = İlk akşam kurdum ve uyudum.
+oku: ექვსის ნახევრამდე ერთი წუთით ადრე გამეღვიძა. = Beş buçuğa bir dakika kala uyandım.
+oku: სიბნელეში ვიწექი და ველოდი, რომ დარეკავდა. = Karanlıkta yatıyor ve çalmasını bekliyordum.
+soz: მაღვიძარა = çalar saat
+soz: მომართავდა = (saati) kurardı
+soz: გაფუჭებული = bozuk
+soz: შეაკეთა = onardı
+soz: დამრჩა = bana kaldı
+soz: გამეღვიძა = uyandım, uyanıverdim
+soz: ვიწექი = yatıyordum
+anlat: Son cümlede saat çaldı mı? Metin söylemez. Çünkü asıl çalan, dedenin alışkanlığıdır ve o artık anlatıcının içindedir: uyuyan bir şey daha.
+anlat: Yazma görevi: Sekiz–on iki cümle: Birinden sana kalan bir alışkanlığı anlat. Eşya konuşsun, kişi susun. Uyku sözcüklerinden en az ikisini kullan.
+[dene]
+sec|Anlatıcı neden bir dakika önce uyandı?|Dedesinin alışkanlığı ona geçmişti.|Saat erken çaldı.;Uyuyamamıştı.;Usta yanlış kurmuştu.|{გამეღვიძა}
+sec|“Sessiz ol, dedem uyuyor!” hangisidir?|{ჩუმად, ბაბუას სძინავს!}|{ჩუმად, ბაბუა სძინავს!};{ჩუმად, ბაბუა იძინებს!};{ჩუმად, ბაბუას იძინებს!}|{-ს} + {სძინავს}
+sirala|“Ben on birde yatarım.”|{მე თერთმეტზე ვიძინებ.}|{მძინავს}|alışkanlık
+yaz|“Çalar saat” sözcüğünü Gürcüce yaz.|{მაღვიძარა}||{მ-აღვიძ-არა}
+dinle|{ოსტატმა საათი შეაკეთა.}|Usta saati onardı.|Usta saati sordu.;Usta saatinde geldi.;Saat ustayı bekledi.|{შეაკეთა}
+[test]
+esle|“Uyumak”ı eşleştir.|şu an uykuda={სძინავს};yatma alışkanlığı={იძინებს};uykusu geliyor={ეძინება};uyudu={დაიძინა}||Dört an
+sec|Dede bozuk saati neden kuruyordu?|Kendisi saat gibiydi, saat bahaneydi.|Onarılacağını umuyordu.;Bozuk olduğunu bilmiyordu.;Satmak istiyordu.|{მე კი არა}
+sirala|“Kedi sandalyede uyuyordu.”|{კატას სკამზე ეძინა.}|{იდგა}|{-ს} + {ეძინა}
+dinle|{უკვე მეძინება.}|Artık uykum geliyor.|Zaten uyudum.;Artık uyandım.;Hiç uyumam.|{მეძინება}
+sec|“Bozuk” hangisidir?|{გაფუჭებული}|{შეკეთებული};{ფხიზელი};{საშუალო}|saat
+yaz|“Uyku” sözcüğünü Gürcüce yaz.|{ძილი}||{ძილ-ი}
+sec|{საათი მე დამრჩა.} ne demektir?|Saat bana kaldı.|Saat yitti.;Saati bıraktım.;Saatim durdu.|{დამრჩა}
+sec|Boşluğa ne gelir? {ბავშვს ___, ნანა უთხარი.} (uykusu geliyor)|{ეძინება}|{იძინებს};{დაიძინა};{გაიღვიძა}|{-ს} ile
+
+@@
+sec|“En eski köprü” hangisidir?|{უძველესი ხიდი}|{ყველაზე უძველესი ხიდი};{უფრო ძველი ხიდი};{ძველესი ხიდი}|tek “en”
+esle|Sözcüğü anlamıyla eşleştir.|{მაცივარი}=buzdolabı;{ჩაიდანი}=çaydanlık;{მაღვიძარა}=çalar saat;{ქილა}=kavanoz||Evdeki eşyalar
+sirala|“Sabah beni kuşlar uyandırdı.”|{დილით ჩიტებმა გამაღვიძეს.}|{გაიღვიძეს}|{გა-მ-ა-}
+dinle|{ძვირფასო მეგობარო, გწერ თბილისიდან.}|Sevgili dostum, sana Tiflisʼten yazıyorum.|Sevgili dostum Tiflisʼe gidiyor.;Dostum bana Tiflisʼten yazdı.;Tiflisʼte bir dostum var.|{გწერ}
+sec|{ყველასი უტკბესია} sözü neden mantığa aykırı ama doğrudur?|Ölçüm değil, sevgi cümlesidir.|Diller ölçülebilir.;Bir yazım yanlışıdır.;Tek dil vardır.|paradoks

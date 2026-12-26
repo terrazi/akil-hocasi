@@ -1,0 +1,283 @@
+@ 1
+tablo: Tanımın üç hastalığı|Örnek;Sorun|{რუკა ქაღალდია};çok geniş|{რუკა მთების ნახატია};çok dar|{რუკა არის ის, რაც რუკაზეა};kendine döner
+tablo: Tanım kalıpları|Kalıp;Türkçe|{... არის ..., რომელიც ...};..., ... -en bir ...-dir|{... ეწოდება ...};...ʼe ... denir|{... მიეკუთვნება ...};... arasına girer|{... იყოფა ...};... ayrılır
+anlat: İkinci tablodaki son iki kalıp sınıflar: {მიეკუთვნება} küçükten büyüğe (kedi → hayvanlar), {იყოფა} büyükten küçüğe (hayvanlar → türler) yürür.
+anlat: Bir sınıf dolusu tanım. Öğretmen hangisinde teslim oluyor?
+kon: მასწავლებელი: განმარტეთ: რა არის ქოლგა? = Tanımlayın: Şemsiye nedir?
+kon: დავითი: საგანი, რომელსაც ავტობუსში ტოვებენ. = Otobüste bırakılan nesne.
+kon: მასწავლებელი: ავტობუსში ჩანთასაც ტოვებენ. ძალიან ფართოა. = Otobüste çanta da bırakılır. Çok geniş.
+kon: ელენე: სახურავი, რომელსაც ხელით ატარებენ. = Elde taşınan çatı.
+kon: მასწავლებელი: უკეთესია! და სკამი? = Daha iyi! Peki sandalye?
+kon: დავითი: ადგილი, სადაც კატა ზის. = Kedinin oturduğu yer.
+kon: მასწავლებელი: ეს ლოგიკური განმარტება არ არის. = Bu mantıklı bir tanım değil.
+kon: დავითი: მაშინ ჩემთან მოდით და დაჯექით. = O zaman bize gelin de oturun.
+yanlis: {ქოლგას არის საგანი.}|{ქოლგა არის საგანი.}|{არის} ile yalın
+yanlis: {ასეთი ნახაზი რუკა ეწოდება.}|{ასეთ ნახაზს რუკა ეწოდება.}|adlandırılan: {-ს}
+soz: განმარტება = tanım, açıklama
+soz: განმარტეთ = tanımlayın
+soz: საგანი = nesne; ders (okulda)
+soz: ფართო = geniş
+soz: ვიწრო = dar
+soz: ტოვებენ = bırakıyorlar
+soz: ლოგიკური = mantıklı
+orn: ქუჩა ვიწროა, ხიდი კი ფართო. = Sokak dar, köprü ise geniş.
+orn: კატა ცხოველებს მიეკუთვნება. = Kedi hayvanlar arasına girer.
+orn: ჩემი საყვარელი საგანი ისტორიაა. = En sevdiğim ders tarihtir.
+[dene]
+sec|“Harita kâğıttır” tanımının sorunu nedir?|çok geniş olması|çok dar olması;kendine dönmesi;yanlış yazılması|her kâğıt harita değil
+sec|Hangi kalıp büyükten küçüğe yürür?|{... იყოფა ...}|{... მიეკუთვნება ...};{... ეწოდება ...};{... არის ...}|ayrılır
+[test]
+sirala|“Sokak dar, köprü geniş.”|{ქუჩა ვიწროა, ხიდი კი ფართო.}|{ღრმა}|{კი}
+sec|“Buna ‘harita’ denir.” hangisidir?|{ამას „რუკა“ ეწოდება.}|{ეს „რუკა“ ეწოდება.};{ამან „რუკა“ ეწოდება.};{ამას „რუკას“ ეწოდება.}|{-ს} + yalın ad
+esle|Tanımı kusuruyla eşleştir.|{რუკა ქაღალდია}=çok geniş;{რუკა მთების ნახატია}=çok dar;{რუკა ის არის, რაც რუკაზეა}=kendine dönüyor;{რუკა მიწის შემცირებული გამოსახულებაა}=iyi tanım||Üç hastalık
+
+@ 2
+tablo: Terim nereden gelir?|Yol;Örnek|ödünç;{ატომი}|türetme;{მზომელი} (ölçümcü)|eski söze yeni iş;{ფესვი} (kök → karekök)
+tablo: Kaynağını söyle|Kalıp;Türkçe|{ვახუშტის მიხედვით};Vahuştiʼye göre|{ჩემი აზრით};bence|{ცნობილია, რომ ...};bilinir ki|{ჯერ უცნობია, ...};henüz bilinmiyor
+anlat: Bilim dili soğuk olmak zorunda değildir, ama soğukmuş gibi yapınca çok eğlencelidir. Bir öğrenci mutfağı gözlemlemiş (şaka metni bu ders için yazıldı):
+oku: დაკვირვების ობიექტი: ბებია. ადგილი: სამზარეულო. = Gözlem konusu: nine. Yer: mutfak.
+oku: ობიექტი ექვს საათზე იღვიძებს და დღეში დაახლოებით ცხრა ჭიქა ჩაის სვამს. = Konu saat altıda uyanmakta ve günde yaklaşık dokuz bardak çay içmektedir.
+oku: ცნობილია, რომ რეცეპტს არასოდეს იყენებს. = Hiçbir zaman tarif kullanmadığı bilinmektedir.
+oku: კითხვაზე „რამდენი მარილი?“ ობიექტი პასუხობს: „რამდენიც საჭიროა.“ = “Ne kadar tuz?” sorusuna konu şu yanıtı verir: “Ne kadar gerekiyorsa.”
+oku: დასკვნა: ზუსტი საზომი არსებობს, მაგრამ მეცნიერებისთვის ჯერ უცნობია. = Sonuç: Kesin bir ölçü vardır, ama bilimce henüz bilinmemektedir.
+oku: შენიშვნა: კვლევის დროს მკვლევარმა ოთხი ხაჭაპური შეჭამა. = Not: Araştırma sırasında araştırmacı dört haçapuri yemiştir.
+yanlis: {ჩემით აზრი, ეს სწორია.}|{ჩემი აზრით, ეს სწორია.}|bence: {ჩემი აზრით}
+yanlis: {კვლევაში დროს}|{კვლევის დროს}|sırasında: {-ის დროს}
+soz: ობიექტი = konu, nesne
+soz: რეცეპტი = yemek tarifi; reçete
+soz: იყენებს = kullanıyor
+soz: არსებობს = vardır, var
+soz: ჩემი აზრით = bence
+soz: კვლევის დროს = araştırma sırasında
+soz: მეცნიერება = bilim
+soz: მარილი = tuz
+orn: ჩემი აზრით, რუკა ძველია. = Bence harita eski.
+orn: რომელ ლექსიკონს იყენებ? = Hangi sözlüğü kullanıyorsun?
+orn: გაკვეთილის დროს ტელეფონი გამორთე. = Ders sırasında telefonunu kapat.
+[dene]
+sec|Metindeki şaka nereden doğar?|Sıcak bir ev sahnesini soğuk bilim diliyle anlatmaktan|Ninenin kötü yemek yapmasından;Tuzun çok olmasından;Öğrencinin uyumasından|üslup çatışması
+sec|“Ders sırasında” hangisidir?|{გაკვეთილის დროს}|{გაკვეთილში დროს};{გაკვეთილით დრო};{გაკვეთილამდე}|{-ის დროს}
+[test]
+sirala|“Hangi sözlüğü kullanıyorsun?”|{რომელ ლექსიკონს იყენებ?}|{რატომ}|{იყენებ}
+esle|Kalıbı anlamıyla eşleştir.|{ჩემი აზრით}=bence;{ცნობილია, რომ}=bilinir ki;{ჯერ უცნობია}=henüz bilinmiyor;{მიხედვით}=-e göre||Kaynak
+sec|{ფესვი} matematikte ne anlama gelir?|karekök|bölme;açı;sıfır|eski söze yeni iş
+
+@ 3
+tablo: Irmağın bedeni|Gürcüce;Türkçe|{სათავე};kaynak, baş|{შენაკადი};kol|{ხეობა};vadi|{ნაპირი};kıyı|{შესართავი};kavuştuğu yer
+tablo: Dört yön|Gürcüce;Türkçe|{ჩრდილოეთი};kuzey|{სამხრეთი};güney|{აღმოსავლეთი};doğu|{დასავლეთი};batı
+anlat: {სათავე} içinde {თავი} (baş) vardır: Irmağın başı dağda, kolları vadide, kavuştuğu yer ovada. Yön adları da resim çizer: {ჩრდილოეთი} “gölgeli yan”dır ({ჩრდილი} gölge).
+anlat: Dağda iki kişi ve bir harita. Kaybolanlar kim: insanlar mı, harita mı?
+kon: გია: რუკის მიხედვით, აქ მდინარე უნდა იყოს. = Haritaya göre burada ırmak olmalı.
+kon: სოფო: რუკა უკუღმა გიჭირავს. = Haritayı ters tutuyorsun.
+kon: გია: ... მაშინ აქ მთა უნდა იყოს. = ... O zaman burada dağ olmalı.
+kon: სოფო: მთა არის. ზედ ვდგავართ. = Dağ var. Üstünde duruyoruz.
+kon: გია: და სოფლამდე რამდენია? = Peki köye ne kadar var?
+kon: სოფო: ორი თითი. ოღონდ ბებიაჩემის თითი. = İki parmak. Ama ninemin parmağı.
+kon: მწყემსი: რუკა დაკეცეთ, შვილებო. იმ კვამლს ხედავთ? = Haritayı katlayın çocuklar. Şu dumanı görüyor musunuz?
+kon: გია: ვხედავთ! = Görüyoruz!
+kon: მწყემსი: იქ სოფელია. ჩემი ცოლი პურს აცხობს. ცხვირით იარეთ. = Orada köy var. Karım ekmek pişiriyor. Burnunuzu izleyin.
+yanlis: {რუკა უკუღმა ჭირავს.} (tutuyorsun)|{რუკა უკუღმა გიჭირავს.}|senin elinde: {გ-}
+yanlis: {სოფელამდე}|{სოფლამდე}|araya giren ünlü düşer
+soz: სათავე = (ırmağın) kaynağı
+soz: შესართავი = ırmakların kavuştuğu yer
+soz: გიჭირავს = (elinde) tutuyorsun
+soz: ზედ = üstünde
+soz: მწყემსი = çoban
+soz: კვამლი = duman
+soz: დაკეცეთ = katlayın
+soz: აცხობს = (fırında) pişiriyor
+orn: მდინარის სათავე მთაშია. = Irmağın kaynağı dağda.
+orn: ხელში რა გიჭირავს? = Elinde ne tutuyorsun?
+orn: ბებია ნამცხვარს აცხობს. = Ninem çörek pişiriyor.
+[dene]
+sec|{„ორი თითი“} hangi harita kavramıyla şakalaşır?|ölçekle|yönle;kıyıyla;atlasla|{მასშტაბი}
+sec|Çoban yolu neyle buldurdu?|dumanla ve kokuyla|yıldızlarla;pusulayla;haritayla|{კვამლი}
+[test]
+esle|Irmağın bölümünü eşleştir.|{სათავე}=kaynak;{შენაკადი}=kol;{ნაპირი}=kıyı;{შესართავი}=kavuştuğu yer||Irmak
+sirala|“Ninem çörek pişiriyor.”|{ბებია ნამცხვარს აცხობს.}|{ჭამს}|{აცხობს}
+sec|“Elinde ne tutuyorsun?” hangisidir?|{ხელში რა გიჭირავს?}|{ხელში რა ჭირავს?};{ხელით რა გაქვს?};{ხელზე რა გინდა?}|{გი-}
+
+@ 4
+tablo: Üç harita, bir mahalle|Çizen;Gördüğü|Marika;sokak, ırmak|Zura;köpek parkı|Keti;merdiven = duvar, rampa = yol
+tablo: Sunum kalıpları|Gürcüce;Türkçe|{როგორც ხედავთ, ...};gördüğünüz gibi|{ყურადღება მიაქციეთ ...};...ʼe dikkat edin|{რუკაზე არ ჩანს, რომ ...};haritada görünmüyor ki|{კითხვები ხომ არ გაქვთ?};sorunuz var mı?
+anlat: Üç harita üst üste kondu, sergilendi. Mahallenin en yaşlısı bastonuna dayanıp uzun uzun bakıyor:
+kon: მოხუცი: ლამაზი რუკაა. და ალუბლის ბაღი სად არის? = Güzel bir harita. Peki vişne bahçesi nerede?
+kon: მარიკა: აქ ბაღი არ არის, ბატონო. სადგურია. = Burada bahçe yok efendim. İstasyon var.
+kon: მოხუცი: ახლა – სადგური. როცა მე თქვენხელა ვიყავი – ბაღი. = Şimdi istasyon. Ben sizin yaşınızdayken bahçeydi.
+kon: ზურა: მეოთხე რუკა გვჭირდება! = Dördüncü bir haritaya gereksinimimiz var!
+kon: ქეთი: რა ფერით დავხატოთ ის, რაც აღარ არის? = Artık olmayanı hangi renkle çizelim?
+kon: მოხუცი: ფანქრით. რომ წაშლა შეიძლებოდეს და არავინ წაშალოს. = Kurşun kalemle. Silinebilsin, ama kimse silmesin.
+yanlis: {ყურადღება მიაქციეთ მდინარე!}|{ყურადღება მიაქციეთ მდინარეს!}|neye: {-ს}
+yanlis: {აქ აღარ ბაღი არის.}|{აქ ბაღი აღარ არის.}|olumsuzluk fiilin yanında
+soz: ალუბალი = vişne
+soz: ბაღი = bahçe
+soz: სადგური = istasyon
+soz: თქვენხელა = sizin yaşınızda, sizin kadar
+soz: პანდუსი = rampa
+soz: წაშალოს = silsin
+soz: აღარ არის = artık yok
+soz: როგორც ხედავთ = gördüğünüz gibi
+orn: როგორც ხედავთ, მდინარე ახლოსაა. = Gördüğünüz gibi ırmak yakın.
+orn: ჩემი ძმა შენხელაა. = Kardeşim senin yaşında.
+orn: სადგურამდე ფეხით ხუთი წუთია. = İstasyona yürüyerek beş dakika.
+[dene]
+sec|Dördüncü harita neyi gösterecek?|artık olmayan yerleri|yeni istasyonu;köpekleri;hava durumunu|{ის, რაც აღარ არის}
+sec|“Gördüğünüz gibi” hangisidir?|{როგორც ხედავთ}|{თუ ხედავთ};{რომ ხედავთ};{სადაც ხედავთ}|{როგორც}
+[test]
+sirala|“Kardeşim senin yaşında.”|{ჩემი ძმა შენხელაა.}|{ჩემხელა}|{შენ-ხელა}
+sec|“Irmağa dikkat edin!” hangisidir?|{ყურადღება მიაქციეთ მდინარეს!}|{ყურადღება მიაქციეთ მდინარე!};{ყურადღებას მიაქციეთ მდინარემ!};{ყურადღებით მდინარე იყავით!}|{-ს}
+dinle|{სადგურამდე ფეხით ხუთი წუთია.}|İstasyona yürüyerek beş dakika.|İstasyonda beş dakika bekledik.;İstasyon beşte kapanır.;İstasyona beş kişi gidiyor.|{ფეხით}
+
+@ 5
+tablo: Harita ve betimleme|Harita söyler;Betimleme söyler|{სად?};{როგორ?}|uzaklık;yorgunluk|ırmak çizgisi;suyun tadı|köprü;kimle geçildiği
+anlat: Öykünün sonrası: Mumu tutan çocuk büyüdü (bu ders için yazıldı; kişiler ve olaylar düşseldir).
+oku: თანაშემწე ბიჭი გაიზარდა და ერთხელ საქართველოში ჩავიდა. = Yardımcı çocuk büyüdü ve bir gün Gürcistanʼa gitti.
+oku: ხელში რუკის ასლი ეჭირა. = Elinde haritanın bir kopyası vardı.
+oku: ყველაფერი თავის ადგილზე იყო: ორმოცდაექვსი სახლი, წყალი, ქარი. = Her şey yerli yerindeydi: kırk altı ev, su, yel.
+oku: ხიდი კი არ იყო. ადიდებულ მდინარეს წაეღო. = Köprü ise yoktu. Taşan ırmak götürmüştü.
+oku: „აქ ხიდი იყო?“ ჰკითხა მან ბავშვებს. „არა,“ უპასუხეს, „აქ ხიდი არასოდეს ყოფილა.“ = “Burada köprü var mıydı?” diye sordu çocuklara. “Hayır,” dediler, “burada hiç köprü olmadı.”
+oku: მან რუკა გაშალა და აჩვენა. ბავშვები დიდხანს უყურებდნენ. = Haritayı açıp gösterdi. Çocuklar uzun uzun baktı.
+oku: გაზაფხულზე სოფელმა ხიდი ააშენა, ზუსტად იქ, სადაც კაცს ახსოვდა. = İlkbaharda köy bir köprü yaptı, tam da adamın hatırladığı yere.
+soz: ასლი = kopya
+soz: ეჭირა = (elinde) tutuyordu
+soz: ადიდებული = kabarmış, taşkın (ırmak)
+soz: წაეღო = götürmüştü
+soz: გაშალა = açtı, serdi
+soz: ყოფილა = olmuş; (olumsuz) olmadı
+soz: გაიზარდა = büyüdü
+yanlis: {აქ ხიდი არასოდეს იქნებოდა.} (hiç olmadı)|{აქ ხიდი არასოდეს ყოფილა.}|“hiç” ile 3. dizi
+yanlis: {ხელში რუკა დაიჭირა.} (tutuyordu)|{ხელში რუკა ეჭირა.}|durum: {ეჭირა}
+orn: პასპორტის ასლი გჭირდებათ. = Size pasaport kopyası gerekiyor.
+orn: ზღვაზე არასოდეს ვყოფილვარ. = Hiç denize gitmedim.
+orn: რა სწრაფად გაიზარდა! = Ne çabuk büyüdü!
+[dene]
+sec|Köprüyü sonunda ne geri getirdi?|bir insanın belleği, harita yoluyla|ırmağın çekilmesi;kralın buyruğu;çocukların oyunu|{სადაც კაცს ახსოვდა}
+sec|“Hiç denize gitmedim.” hangisidir?|{ზღვაზე არასოდეს ვყოფილვარ.}|{ზღვაზე არასოდეს ვიყავი.};{ზღვაზე არასოდეს ვიქნები.};{ზღვაზე არასოდეს ვარ.}|3. dizi
+[test]
+sirala|“Size pasaport kopyası gerekiyor.”|{პასპორტის ასლი გჭირდებათ.}|{გვჭირდება}|{გ-...-თ}
+esle|Sözcüğü anlamıyla eşleştir.|{ასლი}=kopya;{ხიდი}=köprü;{ადიდებული}=taşkın;{მდინარე}=ırmak||Köprü
+sec|{ხელში რუკა ეჭირა.} ne demektir?|Elinde harita vardı.|Haritayı yitirdi.;Haritayı çizdi.;Eline baktı.|{ეჭირა}
+
+@ 6
+tablo: Gürcü harfinin basım yolu|Yıl;Kent|1629;Roma: ilk basılı Gürcüce kitap|1687;Amsterdam: yeni harf kalıpları|1709;Tiflis: ülkedeki ilk matbaa
+tablo: Dizgicinin masası|Gürcüce;Türkçe|{ასო};harf|{ყალიბი};kalıp|{შრიფტი};yazı karakteri|{შეგირდი};çırak|{საბეჭდი მანქანა};basım makinesi
+kultur: Tiflisʼteki matbaadan yirmi yılı aşkın bir süre önce, Gürcü harfleri Amsterdamʼda metale kesildi. Yurdundan uzaktaki kral-şair Arçil, Hollandalı devlet adamı Nicolaas Witsenʼe bir mektup gönderip harf kalıbı istedi; mektuba elle yazılmış bir Gürcü alfabesi ekledi. İşi, kentte çalışan Erdelli Macar harf ustası Miklós Tótfalusi Kis üstlendi. 1687 tarihli örnek sayfası bugün de biliniyor. Bir Gürcü kralı, Hollandalı bir bilgin, Macar bir usta: Bir alfabe bazen çok dilli bir masada doğar.
+anlat: Matbaada bir felaket: Dizilmiş sayfa yere dökülür. (Konuşma bu ders için yazıldı.)
+kon: შეგირდი: ოსტატო, ასოები დამიცვივდა! = Usta, harfler elimden döküldü!
+kon: ოსტატი: რომელი სიტყვა იყო? = Hangi sözcüktü?
+kon: შეგირდი: არ ვიცი. ახლა აქ ოცდაათი ასო წევს და ყველა მე მიყურებს. = Bilmiyorum. Şimdi burada otuz harf yatıyor ve hepsi bana bakıyor.
+kon: ოსტატი: კარგი, ხელახლა ააწყვე. = Peki, yeniden diz.
+kon: შეგირდი: და თუ სხვა სიტყვა გამოვა? = Ya başka bir sözcük çıkarsa?
+kon: ოსტატი: ჯერ წაიკითხე. იქნებ უკეთესი იყოს. = Önce oku. Belki daha iyisidir.
+yanlis: {ასოები დავცვივდი!}|{ასოები დამიცვივდა!}|istemeden düşürmek: {და-მი-}
+yanlis: {ოცდაათი ასოები წევს.}|{ოცდაათი ასო წევს.}|sayıdan sonra tekil
+soz: შეგირდი = çırak
+soz: დამიცვივდა = elimden döküldü
+soz: ააწყვე = diz, kur
+soz: ყალიბი = kalıp
+soz: შრიფტი = yazı karakteri
+soz: წევს = yatıyor
+soz: იქნებ = belki
+soz: ხელახლა = yeniden, baştan
+orn: იქნებ ხვალ მოვიდეს. = Belki yarın gelir.
+orn: ჭიქა ხელიდან გამივარდა. = Bardak elimden düştü.
+orn: ძაღლი კართან წევს. = Köpek kapının yanında yatıyor.
+[dene]
+sec|Gürcü harflerini 1680ʼlerde Amsterdamʼda kim ısmarladı?|Kral Arçil|Vahuşti;I. Anton;I. Teimuraz|Witsenʼe mektup
+sec|Ustanın son sözü neyi övüyor?|rastlantının yaratıcılığını|hızı;eski harfleri;sessizliği|{იქნებ უკეთესი იყოს}
+[test]
+sirala|“Belki yarın gelir.” (o)|{იქნებ ხვალ ის მოვიდეს.}|{მოვიდა}|{იქნებ} + dilek kipi
+esle|Kenti yılıyla eşleştir.|Roma=1629;Amsterdam=1687;Tiflis=1709;UNESCO listesi=2013||Basım yolu
+sec|“Köpek yatıyor.” hangisidir?|{ძაღლი წევს.}|{ძაღლი დგას.};{ძაღლი დევს.};{ძაღლი კიდია.}|canlı yatar: {წევს}
+
+@ 7|Yazma|Arka kapak yazısı
+anlat: Arka kapak yazısı kitabın en kısa haritasıdır: Yolu göstermez, yola çıkarır. Düşsel bir atlasın arka kapağını oku (bu ders için yazıldı):
+oku: ეს ატლასი გზას არ გაჩვენებთ. = Bu atlas size yolu göstermez.
+oku: ის გაჩვენებთ, სად გაჩერდნენ სხვები: წყაროსთან, ხიდთან, ერთ ძველ კართან. = Başkalarının nerede durduğunu gösterir: bir pınarın, bir köprünün, eski bir kapının yanında.
+oku: ორმოცი რუკა, ას ოცი ამბავი და სამი თეთრი ადგილი. = Kırk harita, yüz yirmi öykü ve üç beyaz yer.
+oku: ავტორმა ათი წელი ფეხით იარა. ფეხსაცმელი ოთხჯერ გამოცვალა, აზრი – უფრო ხშირად. = Yazar on yıl yaya yürüdü. Ayakkabısını dört kez değiştirdi, fikrini daha sık.
+oku: წაიკითხეთ მგზავრობამდე. ან მგზავრობის ნაცვლად. = Yolculuktan önce okuyun. Ya da yolculuk yerine.
+oku: ყურადღება: ოცდამეშვიდე გვერდზე წვიმს. = Dikkat: Yirmi yedinci sayfada yağmur yağıyor.
+soz: წყარო = pınar; kaynak
+soz: ფეხით = yaya, yürüyerek
+soz: გამოცვალა = değiştirdi (giysi, ayakkabı)
+soz: ხშირად = sık sık
+soz: მგზავრობა = yolculuk
+soz: ნაცვლად = yerine
+soz: ყურადღება = dikkat
+soz: გარეკანი = kitap kapağı (dış)
+tablo: Beş hamle|Hamle;Örnek|şaşırt;{გზას არ გაჩვენებთ}|göster;{წყაროსთან, ხიდთან}|say;{ორმოცი რუკა}|yazarı tanıt;{ფეხსაცმელი ოთხჯერ გამოცვალა}|kapıyı aç;{წვიმს}
+tablo: Yolculuğun çevresi|Kalıp;Türkçe|{მგზავრობამდე};yolculuktan önce|{მგზავრობის დროს};yolculuk sırasında|{მგზავრობის შემდეგ};yolculuktan sonra|{მგზავრობის ნაცვლად};yolculuk yerine
+anlat: “Muhteşem, sürükleyici, eşsiz” gibi sözler arka kapakların en boş üç sözcüğüdür. Yerine sayı, eşya ve küçük bir tuhaflık koy: Dört çift ayakkabı, “çok gezdi”den fazlasını söyler.
+yanlis: {მგზავრობა ნაცვლად}|{მგზავრობის ნაცვლად}|yerine: {-ის ნაცვლად}
+yanlis: {ფეხზე ვიარე.} (yaya)|{ფეხით ვიარე.}|araç: {-ით}
+orn: ჩაის ნაცვლად წყალი დალია. = Çay yerine su içti.
+orn: სკოლაში ფეხით დავდივარ. = Okula yürüyerek giderim.
+orn: ტანსაცმელი გამოიცვალე! = Üstünü değiştir!
+anlat: Yazma görevi: Var olmayan bir kitap için altı–sekiz cümlelik Gürcüce arka kapak yaz. “Çok güzel”, “eşsiz”, “muhteşem” yasak. Bir sayı, bir eşya, bir uyarı olsun.
+[dene]
+sec|{„აზრი – უფრო ხშირად“} yazar için ne söyler?|Düşünmeye açık biri olduğunu|Yürümeyi sevmediğini;Unutkan olduğunu;Yoksul olduğunu|fikrini değiştirmek
+sec|“Çay yerine” hangisidir?|{ჩაის ნაცვლად}|{ჩაიმდე};{ჩაის დროს};{ჩაის შემდეგ}|{ნაცვლად}
+yaz|“Yolculuk” sözcüğünü Gürcüce yaz.|{მგზავრობა}||{მგზავრ-ობა}
+sirala|“Okula yürüyerek giderim.”|{სკოლაში ფეხით დავდივარ.}|{ავტობუსით}|{ფეხით}
+dinle|{წაიკითხეთ მგზავრობამდე.}|Yolculuktan önce okuyun.|Yolculukta okuyun.;Yolculuktan sonra yazın.;Yolculuk yerine okuyun.|{-მდე}
+[test]
+esle|Kalıbı anlamıyla eşleştir.|{მგზავრობამდე}=yolculuktan önce;{მგზავრობის დროს}=yolculuk sırasında;{მგზავრობის შემდეგ}=yolculuktan sonra;{მგზავრობის ნაცვლად}=yolculuk yerine||Yol
+sec|Atlasın ilk cümlesi neden etkili?|Beklentiyi tersine çevirir.|Fiyatı söyler.;Yazarı över.;Yolu tarif eder.|{გზას არ გაჩვენებთ}
+dinle|{ტანსაცმელი გამოიცვალე!}|Üstünü değiştir!|Giysilerini yıka!;Giysi al!;Üstünü ört!|{გამოცვლა}
+sirala|“Çay yerine su içti.”|{ჩაის ნაცვლად წყალი დალია.}|{შემდეგ}|{ნაცვლად}
+yaz|“Dikkat” sözcüğünü Gürcüce yaz.|{ყურადღება}||{ყურ-ადღება}
+sec|{წყარო} hangi iki anlamı taşır?|pınar ve (yazıda) kaynak|kıyı ve köprü;su ve yağmur;kapı ve yol|çift anlam
+sec|“Yaya yürüdüm.” hangisidir?|{ფეხით ვიარე.}|{ფეხზე ვიარე.};{ფეხში ვიარე.};{ფეხი ვიარე.}|{-ით}
+sec|Hangisi arka kapakta en çok iş görür?|{ოთხი წყვილი ფეხსაცმელი}|{ძალიან საინტერესო};{უნიკალური წიგნი};{საუკეთესო ავტორი}|sayı ve eşya
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özetteki kalıplarla bulunduğun odayı üç cümlede tanımla: önce harita gibi, sonra betimleme gibi, en son bir “beyaz yer” bırak.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Buna ... denir;{ამას ... ეწოდება}|Bence;{ჩემი აზრით}|Ders sırasında;{გაკვეთილის დროს}|Artık yok;{აღარ არის}|Gördüğünüz gibi;{როგორც ხედავთ}|Belki;{იქნებ}|Çay yerine;{ჩაის ნაცვლად}
+anlat: Çeviri tuzağı: “Yer” Gürcücede kat kat açılır. Oturulan, bulunulan yer {ადგილი}; ayak altındaki döşeme {იატაკი}; toprak {მიწა}; haritadaki konum {მდებარეობა}. Bir şey “yere” düşerse yeri değil yönü söylersin: {ძირს}. “Yer var mı?” ise {ადგილი არის?}
+yanlis: “Bardak yere düştü.” = {ჭიქა ადგილზე დაეცა.}|“Bardak yere düştü.” = {ჭიქა ძირს დაეცა.}|aşağı: {ძირს}
+orn: უკაცრავად, აქ ადგილი თავისუფალია? = Affedersiniz, burası boş mu?
+orn: კატა იატაკზე წევს. = Kedi yerde yatıyor.
+orn: სოფელს ლამაზი მდებარეობა აქვს. = Köyün konumu güzel.
+soz: ძირს = yere, aşağı
+soz: დაეცა = düştü
+soz: მდებარეობა = konum
+soz: თავისუფალი = boş; özgür
+oku: „თქვენ აქ ხართ“ = “Buradasınız”
+oku: სადგურში ქალაქის რუკა კიდია, წითელი წერტილით: „თქვენ აქ ხართ.“ = İstasyonda kentin haritası asılı, üstünde kırmızı bir nokta: “Buradasınız.”
+oku: ყველა, ვინც ჩამოდის, თითს ზედ ადებს. ოცი წლის შემდეგ წერტილი გაქრა. = Trenden inen herkes parmağını üstüne koyar. Yirmi yıl sonra nokta silindi.
+oku: მის ადგილას პატარა თეთრი ლაქა დარჩა. = Yerinde küçük, beyaz bir leke kaldı.
+oku: ერთხელ ერთი ბიჭი მას დიდხანს ეძებდა. „სად ვარ?“ იკითხა ბოლოს. = Bir gün bir oğlan uzun süre onu aradı. “Neredeyim?” diye sordu sonunda.
+oku: დარაჯმა თეთრი ლაქა აჩვენა: „აქ.“ = Bekçi beyaz lekeyi gösterdi: “Burada.”
+oku: „აქ არაფერი წერია.“ = “Burada hiçbir şey yazmıyor.”
+oku: „სწორედ ამიტომ,“ თქვა დარაჯმა. „აქ ყველა ყოფილა.“ = “İşte tam da bu yüzden,” dedi bekçi. “Burada herkes bulunmuş.”
+soz: წერტილი = nokta
+soz: კიდია = asılı duruyor
+soz: გაქრა = yok oldu, silindi
+soz: ჩამოდის = (trenden) iniyor
+soz: ადებს = üstüne koyuyor
+soz: ზედ = üstüne, üstünde
+anlat: 5. dersteki beyaz yer “kimse gitmedi” diyordu; buradaki “herkes geldi” diyor. Aynı boşluk, iki karşıt neden. Haritada neyi okuduğun, neyin silindiğine bağlıdır.
+anlat: Yazma görevi: Sekiz–on iki cümle: Çok dokunulduğu için aşınmış bir şeyi anlat (merdiven, düğme, kitap köşesi). Aşınma neyi siliyor, neyi yazıyor?
+[dene]
+sec|Leke neden beyaz kaldı?|Binlerce parmak noktayı sildi.|Harita yanlış basılmış.;Bekçi boyamış.;Güneş soldurmuş.|{თითს ზედ ადებს}
+sec|“Kedi yerde yatıyor.” hangisidir?|{კატა იატაკზე წევს.}|{კატა ადგილზე წევს.};{კატა მდებარეობაში წევს.};{კატა ძირი წევს.}|döşeme
+sirala|“Bardak yere düştü.”|{ჭიქა ძირს დაეცა.}|{ადგილი}|{ძირს}
+yaz|“Nokta” sözcüğünü Gürcüce yaz.|{წერტილი}||{წერტ-ილ-ი}
+dinle|{აქ ადგილი თავისუფალია?}|Burası boş mu?|Burada kim oturuyor?;Burası uzak mı?;Yerini buldun mu?|{თავისუფალი}
+[test]
+esle|“Yer”i eşleştir.|oturulan yer={ადგილი};döşeme={იატაკი};toprak={მიწა};haritadaki konum={მდებარეობა}||Kat kat
+sec|Bekçinin sözüne göre beyaz leke neyin kanıtıdır?|çok kişinin orada bulunduğunun|haritanın eskidiğinin;kentin küçüldüğünün;trenin geciktiğinin|{ყველა ყოფილა}
+sirala|“Köyün konumu güzel.”|{სოფელს ლამაზი მდებარეობა აქვს.}|{იატაკი}|{-ს ... აქვს}
+dinle|{როგორც ხედავთ, მდინარე ახლოსაა.}|Gördüğünüz gibi ırmak yakın.|Irmağı görüyor musunuz?;Irmağın yakınında oturuyorum.;Irmak görünmüyor.|{როგორც}
+sec|{გაქრა} ne demektir?|yok oldu|göründü;büyüdü;kırmızı oldu|silindi
+yaz|“İstasyon” sözcüğünü Gürcüce yaz.|{სადგური}||{სა-დგ-ურ-ი}
+sec|Boşluğa ne gelir? {ამ ხეს ცაცხვი ___.} (denir)|{ეწოდება}|{იყოფა};{მიეკუთვნება};{არსებობს}|{-ს} ... denir
+sec|{თავისუფალი} hangi iki anlamı taşır?|boş ve özgür|dolu ve dar;uzak ve yakın;yeni ve eski|yer ya da insan
+
+@@
+sec|“Bu ağaca ıhlamur denir.” cümlesinde adlandırılan hangi eki alır?|{-ს}|{-მა};{-ით};{-ად}|{ამ ხეს}
+esle|Sözcüğü anlamıyla eşleştir.|{სადგური}=istasyon;{ასლი}=kopya;{შეგირდი}=çırak;{მწყემსი}=çoban||Yeni sözler
+sirala|“Haritayı ters tutuyorsun.”|{რუკა უკუღმა გიჭირავს.}|{მიჭირავს}|{გი-}
+dinle|{ჩემი აზრით, რუკა ძველია.}|Bence harita eski.|Haritam çok eski.;Harita bence yeni değil mi?;Eski haritayı buldum.|{ჩემი აზრით}
+sec|Tiflisʼteki ilk matbaa hangi yıl açıldı?|1709|1629;1687;1755|VI. Vahtang

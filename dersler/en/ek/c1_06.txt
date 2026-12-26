@@ -1,0 +1,297 @@
+@ 1
+tablo: One habit, four colours|Sentence;Colour|{He used to sing.};artık söylemiyor|{He would sing in the car.};özlemle anlatı|{He kept singing.};ısrar|{He was always singing!};tatlı yakınma
+tablo: What "would" can't do|State;Right form|{He would have a beard.} (yanlış);{He used to have a beard.}|{She would be shy.} (yanlış);{She used to be shy.}|{They would live here.} (yanlış);{They used to live here.}
+anlat: Kural kısa: {would} bir iş ister (şarkı söylemek, kapı açmak). Durum anlatacaksan (sakal, utangaçlık, oturmak) {used to} gerekir.
+anlat: İki kardeş aynı arabanın arka koltuğunu hatırlıyor. Renkler neden farklı?
+kon: Ben: Dad used to sing in the car. = Babam arabada şarkı söylerdi.
+kon: Ada: Dad was always singing in the car! = Babam arabada durmadan şarkı söylerdi!
+kon: Ben: You make it sound like a crime. = Suçmuş gibi söylüyorsun.
+kon: Ada: It was the same song. He would forget the second line, and start again. = Hep aynı şarkıydı. İkinci dizeyi unutur, baştan başlardı.
+kon: Ben: I kept telling him the words. = Ona durmadan sözleri söylerdim.
+kon: Ada: He knew the words, Ben. = Sözleri biliyordu Ben.
+kon: Ben: What do you mean? = Nasıl yani?
+kon: Ada: He had come to see that you stopped fighting with me whenever you corrected him. = Onu düzelttiğin zaman benimle kavgayı bıraktığını zamanla anlamıştı.
+kon: Ben: ... For ten years? = ... On yıl mı?
+kon: Ada: He ended up hating that song. = Sonunda o şarkıdan nefret eder oldu.
+yanlis: {We would live in a village.} (oturuyorduk)|{We used to live in a village.}|durum: {used to}
+yanlis: {He ended up to hate it.}|{He ended up hating it.}|{end up} + {-ing}
+soz: beard = sakal
+soz: shy = utangaç
+soz: correct = düzeltmek; doğru
+soz: fight = kavga etmek; kavga
+soz: start again = baştan başlamak
+soz: end up = sonunda ... durumuna düşmek
+soz: line = satır, dize; çizgi
+orn: I used to be shy. = Eskiden utangaçtım.
+orn: We missed the bus and ended up walking. = Otobüsü kaçırdık, sonunda yürüdük.
+orn: Stop fighting, you two! = Kavgayı bırakın siz ikiniz!
+[dene]
+sec|Baba ikinci dizeyi neden “unuturdu”?|Çocukların kavgasını durdurmak için|Belleği zayıf olduğu için;Şarkıyı sevmediği için;Yolu şaşırdığı için|{He knew the words.}
+sec|{She ___ have long hair.} (artık kısa)|{used to}|{would};{kept};{was always}|durum
+[test]
+esle|Biçimi rengiyle eşleştir.|{used to sing}=artık değil;{would sing}=özlemli anlatı;{kept singing}=ısrar;{was always singing}=yakınma||Dört renk
+sirala|“Eskiden utangaçtım.”|{I used to be shy.}|{would}|durum
+sec|{We ended up ___ in the car.}|{sleeping}|{to sleep};{slept};{sleep}|{end up} + {-ing}
+
+@ 2
+tablo: How a witness earns trust|Tool;Example|ölçülü ses;{She folded our clothes.}|kesin ayrıntı;{It was ten past two.}|kişiden topluluğa;{I ... we}|okura dönüş;{Reader, consider ...}
+tablo: First the person|Label;Person|{a slave};{an enslaved person}|{the homeless};{people without a home}|{an illiterate};{someone nobody taught to read}
+anlat: İkinci tablodaki değişim yalnız nezaket değildir: Etiket kişiyi bir tek olguya indirir; sağ sütun olguyu yapan birinin olduğunu anımsatır.
+anlat: Evini bir gecede bırakmak zorunda kalan bir yazar, ilk taslağını editöre okuyor:
+kon: Writer: "It was a terrible, horrible, unbearable night." = “Korkunç, dehşet verici, dayanılmaz bir geceydi.”
+kon: Editor: What time was it? = Saat kaçtı?
+kon: Writer: Ten past two. I remember, because I kept looking at the clock. = İkiyi on geçe. Hatırlıyorum, çünkü durmadan saate bakıyordum.
+kon: Editor: What was your mother doing? = Annen ne yapıyordu?
+kon: Writer: Folding our clothes. Very neatly. We were leaving everything behind, and she folded it. = Giysilerimizi katlıyordu. Çok özenle. Her şeyi geride bırakıyorduk, o ise katlıyordu.
+kon: Editor: Write that. = Bunu yaz.
+kon: Writer: And "terrible"? = Peki “korkunç”?
+kon: Editor: The reader will bring that himself. = Onu okur kendisi getirir.
+yanlis: {We were leaving behind it everything.}|{We were leaving everything behind.}|{leave ... behind}
+yanlis: {It was two past ten.} (02.10)|{It was ten past two.}|önce dakika, sonra saat
+soz: fold = katlamak
+soz: neatly = düzgünce, özenle
+soz: leave behind = geride bırakmak
+soz: unbearable = dayanılmaz
+soz: clock = saat (duvar, masa)
+soz: clothes = giysiler
+soz: homeless = evsiz
+orn: Fold your shirt neatly, please. = Gömleğini düzgünce katla lütfen.
+orn: I left my umbrella behind. = Şemsiyemi geride bıraktım.
+orn: It's twenty past nine. = Saat dokuzu yirmi geçiyor.
+[dene]
+sec|Annenin giysi katlaması neden güçlü bir ayrıntıdır?|Umutsuzlukta düzeni koruyuşunu gösterir.|Giysiler pahalıdır.;Zaman çoktur.;Bavul küçüktür.|ölçülü ses
+sec|{people without a home} neden yeğlenir?|Önce kişiyi, sonra durumu söyler.|Daha kısadır.;Daha eskidir.;Daha resmîdir.|etiket değil
+[test]
+sirala|“Şemsiyemi geride bıraktım.”|{I left my umbrella behind.}|{forgot}|{leave behind}
+dinle|{It's ten past two.}|Saat ikiyi on geçiyor.|Saat ona iki var.;Saat ikiye on var.;Saat onu iki geçiyor.|{past}
+sec|Hangisi “ölçülü ses”e uyar?|{The kettle was still warm when we left.}|{It was the worst day in history!};{I was unbelievably, terribly sad.};{Nobody has ever suffered so much!}|bağırmayan ayrıntı
+
+@ 3
+tablo: Three steps of courage|Verb;Picture|{endure};yağmurda durmak|{resist};kapıyı tutmak|{overcome};tepeyi aşmak
+tablo: Many kinds of reading|Literacy;What do you read?|{digital literacy};ekranı|{media literacy};haberi|{financial literacy};faturayı|{emotional literacy};yüzleri
+anlat: Hak aramak bazen bir kapı çalmakla başlar. Komşu imza topluyor, Bay Finch ise hiç gece otobüsüne binmez:
+kon: Neighbour: Would you sign our petition? They want to stop the night bus. = Dilekçemizi imzalar mısınız? Gece otobüsünü kaldırmak istiyorlar.
+kon: Mr Finch: I never take the night bus. = Ben gece otobüsüne hiç binmem.
+kon: Neighbour: Do you know who does? = Kim biner, biliyor musunuz?
+kon: Mr Finch: Young people, I suppose. Singing. = Gençler, sanırım. Şarkı söyleyerek.
+kon: Neighbour: Nurses. And the man who bakes the bread on your table. = Hemşireler. Bir de sofranızdaki ekmeği pişiren adam.
+kon: Mr Finch: ... This bread? = ... Bu ekmeği mi?
+kon: Neighbour: Without the bus, there'll be no bread before nine. = Otobüs olmazsa dokuzdan önce ekmek olmayacak.
+kon: Mr Finch: Give me that pen. This is an injustice! = Şu kalemi verin. Bu bir haksızlık!
+yanlis: {I never drive the night bus.} (binmem)|{I never take the night bus.}|binmek: {take}
+yanlis: {He signed a signature.}|{He signed the petition.}|{sign} + belge
+soz: sign = imzalamak; tabela
+soz: nurse = hemşire
+soz: suppose = sanmak
+soz: take the bus = otobüse binmek
+soz: bake = (fırında) pişirmek
+soz: pen = dolma kalem, tükenmez kalem
+soz: bill = fatura, hesap
+orn: Sign here, please. = Burayı imzalayın lütfen.
+orn: My sister is a nurse. = Ablam hemşire.
+orn: I suppose you're right. = Sanırım haklısın.
+[dene]
+sec|Bay Finch neden fikrini değiştirdi?|Haksızlık kendi sofrasına dokundu.|Komşusunu çok sever.;Otobüse binmeye karar verdi.;Kalemi beğendi.|{This bread?}
+sec|Bir tepeyi aşmak hangi fiile benzer?|{overcome}|{endure};{suppose};{sign}|üstesinden gelmek
+[test]
+esle|Fiili anlamıyla eşleştir.|{endure}=katlanmak;{resist}=direnmek;{overcome}=üstesinden gelmek;{sign}=imzalamak||Üç basamak
+sirala|“Sanırım haklısın.”|{I suppose you are right.}|{have}|{be right}
+sec|Haberin kaynağını sorgulamak hangi okuryazarlıktır?|{media literacy}|{musical literacy};{financial literacy};{emotional literacy}|haber
+
+@ 4
+tablo: One object, three lives|Moment;The glasses|başta;gizler|ortada;açıklar|sonda;şaşırtır: {They were never mine.}
+tablo: Asking without asking|You hear;It may mean|{I've left my glasses at home.};okuyamıyorum|{I'm asking for a friend.};kendim için|{I'm just looking.};param yetmeyebilir
+anlat: Konuşma bitti, salon boşalıyor. Bir adam Bay Doyleʼa yaklaşıyor. İkinci tabloyu aklında tutarak dinle:
+kon: Man: Excuse me, Mr Doyle. Could you read this for me? I've left my glasses at home. = Affedersiniz Bay Doyle. Bunu bana okur musunuz? Gözlüğümü evde unuttum.
+kon: Mr Doyle: ... What a pity. = ... Ne yazık.
+kon: Man: Yes. It happens a lot. = Evet. Sık sık oluyor.
+kon: Mr Doyle: Mine were always in my pocket. = Benimki hep cebimdeydi.
+kon: Man: ... I don't know what you mean. = ... Ne demek istediğinizi anlamadım.
+kon: Mr Doyle: Tuesdays, seven o'clock, the library, second floor. I'll be at the door. = Salıları, saat yedi, kitaplık, ikinci kat. Kapıda olacağım.
+kon: Man: I'm only asking for a friend. = Yalnızca bir arkadaş için soruyorum.
+kon: Mr Doyle: Then bring him. Tell him to sit next to me. = O zaman onu getirin. Yanıma otursun.
+yanlis: {I forgot my glasses at home.}|{I left my glasses at home.}|yerle: {leave}
+yanlis: {Tell to him to sit down.}|{Tell him to sit down.}|{tell} + kişi
+soz: What a pity = ne yazık
+soz: second floor = ikinci kat
+soz: next to = yanına, yanında
+soz: a lot = sık sık; çok
+soz: It happens = olur böyle şeyler
+soz: glasses = gözlük|foto/1f453
+soz: library = kitaplık, kütüphane
+orn: What a pity you can't come! = Gelememen ne yazık!
+orn: Don't worry, it happens. = Üzülme, olur böyle şeyler.
+orn: The library is on the second floor. = Kütüphane ikinci katta.
+[dene]
+sec|Bay Doyle adamı nasıl utandırmadı?|“Arkadaş” oyununu bozmadan yer gösterdi.|Yüksek sesle okudu.;Ona gözlük aldı.;Konuyu değiştirdi.|{Then bring him.}
+sec|{Mine were always in my pocket.} neyi bildirir?|Ben de aynısını yaptım.|Gözlüğüm kayboldu.;Cebim büyüktü.;Gözlük takmam.|tanıma
+[test]
+sirala|“Gelememen ne yazık!”|{What a pity you can't come!}|{how}|{What a pity}
+sec|{Tell her ___ at the door.}|{to wait}|{wait};{waiting};{that wait}|{tell} + kişi + {to}
+dinle|{I'm only asking for a friend.}|Yalnızca bir arkadaş için soruyorum.|Arkadaşımı arıyorum.;Tek arkadaşım sensin.;Bir arkadaş istiyorum.|gizli anlam
+
+@ 5
+tablo: A fair bargain|Gives;Needs|sokak çocukları: harfler;ekmek|o: ekmek;harfler|{free};{fed}|{hungry};{not free}
+tablo: The sentence crossed|First half;Second half|{They were free, and hungry.};{He was fed, and was not free.}|{He had bread, but no letters.};{They had letters, but no bread.}
+anlat: Sokaktaki çocuklardan biri yaşlanmış olsaydı ne anlatırdı? (Bu bölüm bütünüyle düşseldir, ders için yazıldı.)
+oku: I was one of those boys. I am old now, and I tell it only to people who ask about the bread. = O çocuklardan biri bendim. Şimdi yaşlıyım ve bunu yalnız ekmeği soranlara anlatırım.
+oku: He would come round the corner running, as if somebody were timing him. = Köşeyi, biri süre tutuyormuş gibi koşarak dönerdi.
+oku: I taught him "house" and "ship", I think. I hadn't many words myself. = Ona “ev” ile “gemi”yi öğrettim, sanırım. Benim de çok sözcüğüm yoktu.
+oku: Years later a man was to speak in the big hall, and my daughter took me there. = Yıllar sonra büyük salonda bir adam konuşacaktı; kızım beni oraya götürdü.
+oku: I knew him by the way he held out his hand when he wanted us to finish a thought. = Onu, bir düşünceyi bizim tamamlamamızı istediğinde elini uzatışından tanıdım.
+oku: I did not go up to him. What should I have said? "You owe me for a ship"? = Yanına gitmedim. Ne deseydim? “Bana bir gemi borcun var” mı?
+oku: He used the word twice that evening. I counted. = O akşam sözcüğü iki kez kullandı. Saydım.
+soz: round the corner = köşeyi dönünce
+soz: time = süresini tutmak; zaman
+soz: hold out = (elini) uzatmak
+soz: owe = borçlu olmak
+soz: count = saymak
+soz: thought = düşünce
+soz: hall = salon; antre
+soz: go up to = yanına gitmek
+yanlis: {I owe ten pounds to pay you.}|{I owe you ten pounds.}|{owe} + kişi + para
+yanlis: {He came running round of the corner.}|{He came running round the corner.}|{of} yok
+orn: The bank is just round the corner. = Banka hemen köşede.
+orn: How much do I owe you? = Size borcum ne kadar?
+orn: Hold out your hand. = Elini uzat.
+[dene]
+sec|Yaşlı adam sözcüğü neden saydı?|Kendi verdiği armağanı tanıdı.|Konuşma sıkıcıydı.;Para istiyordu.;Yanlış arıyordu.|{ship}
+sec|Anlatıcı konuşmacıyı nasıl tanıdı?|elini uzatışından|sesinden;giysisinden;adından|{the way he held out his hand}
+[test]
+sirala|“Size borcum ne kadar?”|{How much do I owe you?}|{many}|{owe}
+esle|Cümlenin yarılarını eşleştir.|{They were free,}={and hungry.};{He was fed,}={and was not free.};{He had bread,}={but no letters.};{They had letters,}={but no bread.}||Çapraz
+sec|{The bakery is just round ___.}|{the corner}|{of the corner};{corner};{to corner}|kalıp
+
+@ 6
+tablo: Two books, two lives|Equiano;Douglass|1789, Londra;1845, Boston|kulağını kitaba dayadı;ekmekle harf aldı|dokuz baskı;yüz altmış fotoğraf
+tablo: Whose voice?|On the cover;It says|{Written by Himself};bunu ben yazdım|{a true account};inan bana|{portrait of the author};bana bak
+kultur: Frederick Douglass yalnız sözle değil, görüntüyle de konuştu. Araştırmacılar onun 160 ayrı fotoğrafını saptadı; bu sayı onu 19. yüzyıl Amerikaʼsının en çok fotoğrafı çekilen kişisi yapıyor, başkan Lincolnʼden bile çok. Fotoğrafı herkese açık, eşitlikçi bir sanat sayardı. Çoğunda ciddi durur, gülümsediği tek bir kare bilinir: Siyah insanları gülünç gösteren çizimlerin çağında yüzünün saygıyla okunmasını istiyordu.
+anlat: Aynı yıllarda herhangi bir stüdyoda, adı bilinmeyen bir müşteri (konuşma bu ders için uyduruldu):
+kon: Photographer: Keep still, sir. A pleasant expression, if you please. = Kıpırdamayın beyefendi. Hoş bir yüz ifadesi, lütfen.
+kon: Sitter: No, thank you. = Hayır, teşekkür ederim.
+kon: Photographer: People generally like to look agreeable. = İnsanlar genellikle sevimli görünmek ister.
+kon: Sitter: People are generally asked who they are first. = İnsanlara genellikle önce kim oldukları sorulur.
+kon: Photographer: ... Who are you, sir? = ... Kimsiniz beyefendi?
+kon: Sitter: Thank you. Now I'll look at you. = Teşekkür ederim. Şimdi size bakabilirim.
+kon: Photographer: At the camera, you mean? = Fotoğraf makinesine, demek istiyorsunuz?
+kon: Sitter: At whoever opens the album in a hundred years. = Yüz yıl sonra albümü açacak kişiye.
+yanlis: {He had taken his photograph.} (çektirdi)|{He had his photograph taken.}|çektirmek: {have ... taken}
+yanlis: {the most photographed man from the century}|{the most photographed man of the century}|{of}
+soz: photograph = fotoğraf|foto/1f4f7
+soz: expression = yüz ifadesi; deyim
+soz: keep still = kıpırdamamak
+soz: agreeable = hoş, sevimli
+soz: portrait = portre
+soz: camera = fotoğraf makinesi
+soz: album = albüm
+soz: generally = genellikle
+orn: Keep still, there's a bee on your hat! = Kıpırdama, şapkanda bir arı var!
+orn: I had my photograph taken for the passport. = Pasaport için fotoğraf çektirdim.
+orn: She has a tired expression. = Yüzünde yorgun bir ifade var.
+[dene]
+sec|Müşteri neden önce adının sorulmasını istedi?|Kişi olarak görülmek için|Fotoğrafa adını yazdırmak için;Zaman kazanmak için;Parasını ödememek için|{who they are}
+sec|“Fotoğraf çektirdim” hangisidir?|{I had my photograph taken.}|{I took my photograph.};{I had taken my photograph.};{I was taking a photograph.}|{have ... taken}
+[test]
+sirala|“Kıpırdama, şapkanda bir arı var!”|{Keep still, there is a bee on your hat!}|{stay}|{Keep still}
+esle|Kapak sözünü anlamıyla eşleştir.|{Written by Himself}=kendi eliyle yazdı;{a true account}=gerçek bir anlatı;{portrait of the author}=yazarın portresi;{ninth edition}=dokuzuncu baskı||Kapak
+sec|Douglassʼın bilinen fotoğraf sayısı kaçtır?|160|12;41;1845|en çok fotoğrafı çekilen
+
+@ 7|Dinleme|Tape nine
+anlat: Bir sözlü tarih arşivinde kayıt başlıyor. Arşivcinin ilk sorusu çok basit: “Adınız?” Metne bakmadan dinle: Bayan Okoroʼnun kaç adı var ve hangisi hangi yerde kullanıldı?
+kon: Archivist: Tape nine. Would you say your name, please? = Dokuzuncu kaset. Adınızı söyler misiniz lütfen?
+kon: Mrs Okoro: Which one? = Hangisini?
+kon: Archivist: How many have you got? = Kaç tane var?
+kon: Mrs Okoro: My mother called me Ngozi. The teacher couldn't say it, so she called me Nancy. = Annem bana Ngozi derdi. Öğretmen söyleyemedi, Nancy dedi.
+kon: Archivist: And which do you prefer? = Siz hangisini yeğlersiniz?
+kon: Mrs Okoro: At the factory I was Number Forty-One. I quite liked that. Nobody got it wrong. = Fabrikada Kırk Bir Numaraydım. Onu epey severdim. Kimse yanlış söylemezdi.
+kon: Archivist: So what shall I write on the box? = Peki kutuya ne yazayım?
+kon: Mrs Okoro: Have you got a pen? N, g, o, z, i. = Kaleminiz var mı? N, g, o, z, i.
+kon: Archivist: Ngozi. = Ngozi.
+kon: Mrs Okoro: Again. = Bir daha.
+kon: Archivist: Ngozi. = Ngozi.
+kon: Mrs Okoro: There. Sixty years, and it took you ten seconds. Now we can begin. = İşte. Altmış yıl; oysa sizin on saniyenizi aldı. Şimdi başlayabiliriz.
+soz: tape = kaset, bant
+soz: archivist = arşivci
+soz: oral history = sözlü tarih
+soz: prefer = yeğlemek
+soz: factory = fabrika
+soz: get something wrong = bir şeyi yanlış yapmak, yanlış söylemek
+soz: it took you = (şu kadar) zamanını aldı
+soz: box = kutu
+tablo: Three names, three places|Name;Place|{Ngozi};annesinin evi|{Nancy};okul|{Number Forty-One};fabrika|{Mrs Okoro};kasetin üstü (az kalsın)
+tablo: When you can't say a name|Say;Türkçe|{Could you say it again, please?};Bir daha söyler misiniz?|{Am I saying it right?};Doğru söylüyor muyum?|{How would you like to be called?};Size nasıl hitap edelim?
+anlat: {Nobody got it wrong} acı bir şakadır: Numara yanlış söylenmez, çünkü numara kimse değildir. Kayıt ancak ad doğru söylenince “başlar”.
+yanlis: {It took ten seconds to you.}|{It took you ten seconds.}|{take} + kişi + süre
+yanlis: {I prefer tea than coffee.}|{I prefer tea to coffee.}|{prefer ... to}
+orn: Did I get your name wrong? = Adınızı yanlış mı söyledim?
+orn: It took me an hour to find it. = Onu bulmak bir saatimi aldı.
+orn: I prefer walking to driving. = Yürümeyi araba kullanmaya yeğlerim.
+anlat: Şimdi sen: Büyüklerinden birine adını kimin, neden koyduğunu sor (izin alıp kaydet). Sonra İngilizce altı–sekiz cümleyle özetle; en az bir kez {She was called ... by ...} kullan.
+[dene]
+sec|{Now we can begin.} neden en sondadır?|Kişi ancak adıyla var sayılınca kayıt anlamlıdır.|Kaset yeni takılmıştır.;Arşivci geç kalmıştır.;Mikrofon açılmıştır.|ad
+sec|“Kırk Bir Numara” neyin yerini almıştı?|kişinin adının|makinenin;evin;kasetin|fabrika
+dinle|{It took you ten seconds.}|On saniyeni aldı.|On saniye geç kaldın.;On saniye bekle.;On kez söyledin.|{it took you}
+sirala|“Adınızı yanlış mı söyledim?”|{Did I get your name wrong?}|{bad}|{get ... wrong}
+yaz|“Yeğlemek” fiilini İngilizce yaz.|{prefer}||{pre-fer}
+[test]
+esle|Adı yeriyle eşleştir.|{Ngozi}=anne evi;{Nancy}=okul;{Number Forty-One}=fabrika;{tape nine}=arşiv||Dört yer
+sec|Hangisi saygılı bir sorudur?|{Am I saying it right?}|{Can't you have an easier name?};{May I call you Nancy?};{Is that a real name?}|çaba
+dinle|{How would you like to be called?}|Size nasıl hitap edelim?|Bizi neden aradınız?;Kaçta aransın istersiniz?;Adınızı kim koydu?|{be called}
+sirala|“Onu bulmak bir saatimi aldı.”|{It took me an hour to find it.}|{for}|{It took me}
+yaz|“Fabrika” sözcüğünü İngilizce yaz.|{factory}||{fact-ory}
+sec|{I prefer reading ___ watching television.}|{to}|{than};{from};{over than}|{prefer ... to}
+sec|{Nobody got it wrong.} sözündeki ince alay nedir?|Numara doğru söylenir ama kimseyi anlatmaz.|Fabrika çok iyidir.;Matematik kolaydır.;Herkes adını bilir.|{Number Forty-One}
+sec|Arşivci nasıl güven kazandı?|Adı yineleyerek doğru söyledi.|Hızlı konuştu.;Yeni bir ad verdi.;Kutuyu kapattı.|{Again.}
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özetteki kalıplardan üçüyle kendi okuma öykünü anlat: Önceden nasıldı, kim ısrar etti, sonunda ne oldu?
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Eskiden utangaçtım;{I used to be shy}|Sonunda yürüdük;{We ended up walking}|Geride bıraktım;{I left it behind}|Ne yazık!;{What a pity!}|Borcum ne kadar?;{How much do I owe you?}|Fotoğraf çektirdim;{I had my photograph taken}|Bir saatimi aldı;{It took me an hour}
+anlat: Çeviri tuzağı: “Okumak” Türkçede kitabı da okulu da kapsar. Kitap, mektup {read}; okul düzeyi {be at school / university}: {My son is at high school.} Alan söylemek için {study}: {She studies medicine.} Şiiri ezberden okumak {recite}. (İngiltereʼde üniversite için resmî dilde {read law} da duyulur, ama kitap gibi değil, bölüm anlamındadır.)
+yanlis: “Oğlum lisede okuyor.” = {My son reads in high school.}|“Oğlum lisede okuyor.” = {My son is at high school.}|okul: {be at}
+orn: What did you study at university? = Üniversitede ne okudun?
+orn: He recited the whole poem. = Bütün şiiri ezberden okudu.
+orn: Read me a story, please. = Bana bir öykü oku lütfen.
+soz: study = öğrenim görmek; ders çalışmak
+soz: recite = ezberden okumak
+soz: high school = lise
+oku: The first word = İlk sözcük
+oku: On the first evening the teacher asked each of us which word we wanted to learn first. = İlk akşam öğretmen her birimize önce hangi sözcüğü öğrenmek istediğimizi sordu.
+oku: A builder said "invoice". A young mother said "dinosaur". = Bir yapı ustası “fatura” dedi. Genç bir anne “dinozor”.
+oku: An old man in the back row said nothing, and she did not press him. = Arka sıradaki yaşlı bir adam hiçbir şey söylemedi; öğretmen de üstelemedi.
+oku: In March he stayed behind after class, and put a small tin on her desk. = Martta dersten sonra kaldı ve öğretmenin masasına küçük bir teneke kutu koydu.
+oku: It was full of notes. His wife had left them for him for thirty years, on doors, on milk bottles, and he had never told her. = İçi notlarla doluydu. Karısı otuz yıl boyunca kapılara, süt şişelerine ona not bırakmıştı; o ise karısına hiç söylememişti.
+oku: "Start anywhere," said the teacher. = “Herhangi bir yerden başla,” dedi öğretmen.
+oku: He took one, held it under the lamp, and moved his finger. "Gone ... to ... the ... shop," he read. "Back ... soon." = Birini aldı, lambanın altına tuttu ve parmağını yürüttü. “Dükkâna ... gittim,” diye okudu. “Birazdan ... dönerim.”
+oku: He folded it along the old line. "Well," he said, "that's one." = Onu eski çizgisinden katladı. “Eh,” dedi, “bir tane oldu.”
+soz: builder = yapı ustası, inşaatçı
+soz: invoice = fatura (iş)
+soz: dinosaur = dinozor
+soz: press = üstelemek; bastırmak
+soz: stay behind = (herkes çıkınca) kalmak
+soz: tin = teneke kutu; konserve
+soz: row = sıra
+soz: along = boyunca
+anlat: Not sıradan bir nottur; onu ağırlaştıran, otuz yıl okunmamış olmasıdır. {Back soon} sözü artık iki anlam taşır. Metin hiçbir duygunun adını vermez.
+anlat: Yazma görevi: Biri uzun yıllar sonra bir yazıyı ilk kez okuyabiliyor. On–on iki İngilizce cümle yaz: Yazı çok sıradan olsun, yük okurun yüreğinde kalsın.
+[dene]
+sec|Adam ilk akşam neden sustu?|İstediği sözcükler evdeki kutudaydı.|Soruyu duymadı.;Sözcük bilmiyordu.;Öğretmeni sevmedi.|{a small tin}
+sec|“Oğlum lisede okuyor.”|{My son is at high school.}|{My son reads high school.};{My son is reading at high school.};{My son recites high school.}|okul
+sirala|“Üniversitede ne okudun?”|{What did you study at university?}|{read}|{study}
+yaz|“Dinozor” sözcüğünü İngilizce yaz.|{dinosaur}||{dino-saur}
+dinle|{He recited the whole poem.}|Bütün şiiri ezberden okudu.|Bütün şiiri yazdı.;Şiirin bir bölümünü sildi.;Şiiri kitaptan okudu.|{recite}
+[test]
+esle|“Okumak”ı eşleştir.|kitap={read};bölüm={study};ezberden şiir={recite};okul düzeyi={be at school}||Dört okuma
+sec|{Back soon.} notu öyküde neden dokunaklıdır?|Yazan artık dönmeyecek olabilir.|Yazısı kötüdür.;Dükkân kapalıdır.;Not yenidir.|{His wife had left them}
+sirala|“Bana bir öykü oku lütfen.”|{Read me a story, please.}|{study}|{read}
+dinle|{She did not press him.}|Üstelemedi.|Onu itmedi.;Ona basmadı.;Onu dinlemedi.|{press}
+sec|{Three people stayed ___ after class.}|{behind}|{back of};{after};{rest}|kalmak
+yaz|“Fatura” (iş) sözcüğünü İngilizce yaz.|{invoice}||{in-voice}
+sec|{Start ___.} (herhangi bir yerden)|{anywhere}|{nowhere};{everywhere};{somewhere of}|fark etmez
+sec|{That's one.} son sözü neyi sezdirir?|Kutudaki bütün notları okuyacak.|Tek not vardır.;Ders bitmiştir.;Notu beğenmemiştir.|sıradakiler
+
+@@
+sec|{My uncle ___ have a moustache.} (artık yok)|{used to}|{would};{kept};{was always}|durum
+esle|Sözcüğü anlamıyla eşleştir.|{nurse}=hemşire;{factory}=fabrika;{builder}=yapı ustası;{archivist}=arşivci||Meslekler ve yerler
+sirala|“Otobüsü kaçırdık, sonunda yürüdük.”|{We missed the bus and ended up walking.}|{lost}|{miss}, {end up}
+dinle|{Did I get your name wrong?}|Adınızı yanlış mı söyledim?|Adınız ne?;Yanlış adrese mi geldim?;Adınızı unuttum mu?|{get wrong}
+sec|{Written by Himself} sözü neden kapağa konurdu?|Yazarlığına inanmayanlara karşı|Kitabı ucuzlatmak için;Yazarı gizlemek için;Çevirmeni tanıtmak için|kanıt

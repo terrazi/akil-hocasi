@@ -1,0 +1,290 @@
+@ 1
+tablo: {გულ-} ailesi|Sözcük;Türkçe|{გულთბილი};sıcak yürekli|{გულცივი};soğuk, ilgisiz|{გულკეთილი};iyi yürekli|{გულწრფელი};içten|{გულმავიწყი};unutkan
+tablo: Bedenin öteki lehimleri|Sözcük;Türkçe|{თვალხატულა};güzel gözlü|{ფეხშიშველი};yalınayak|{ხელცარიელი};eli boş|{ყურდაკეცილი};kulağı kıvrık
+anlat: {გულმავიწყი} güzel bir seçimdir: Gürcüce unutkanlığı kafaya değil yüreğe yazar. Unutan akıl değil, gönüldür.
+anlat: Birleşik sözcük süs değildir; yerine göre iş görür. İki çocuk yitik kedileri için ilan yazıyor:
+kon: ქეთო: დავწეროთ: „დაიკარგა კატა, შავი.“ = Yazalım: “Kedi yitti, siyah.”
+kon: ბექა: შავი კატა ასია. უფრო ზუსტად! = Siyah kediden yüz tane var. Daha kesin!
+kon: ქეთო: მწვანეთვალა, თეთრფეხა. = Yeşil gözlü, ak ayaklı.
+kon: ბექა: ხასიათი? = Huyu?
+kon: ქეთო: გულცივი. ხელიდან ჭამს, მაგრამ მადლობას არ ამბობს. = Soğuk. Elden yer ama teşekkür etmez.
+kon: ბექა: ეს ყველა კატაა. კიდევ? = Bu bütün kediler. Başka?
+kon: ქეთო: ყურდაკეცილი! ცალი ყური სულ დაკეცილი აქვს. = Kulağı kıvrık! Tek kulağı hep kıvrıktır.
+kon: ბექა: მწვანეთვალა, თეთრფეხა, ყურდაკეცილი ... ეს ხომ ის არის, შენს უკან რომ ზის! = Yeşil gözlü, ak ayaklı, kulağı kıvrık ... Bu, arkanda oturan değil mi!
+kon: ქეთო: ხედავ? ზუსტი სიტყვა კატასაც კი პოულობს. = Görüyor musun? Kesin sözcük kediyi bile bulur.
+yanlis: {გულითბილი კაცი}|{გულთბილი კაცი}|{-ი} düşer
+yanlis: {ხელებიცარიელი მოვიდა.}|{ხელცარიელი მოვიდა.}|yalnız kök
+soz: გულცივი = soğuk, ilgisiz
+soz: გულკეთილი = iyi yürekli
+soz: გულწრფელი = içten
+soz: გულმავიწყი = unutkan
+soz: ფეხშიშველი = yalınayak
+soz: ხელცარიელი = eli boş
+soz: მწვანეთვალა = yeşil gözlü
+soz: დაკეცილი = katlanmış, kıvrık
+orn: სტუმრად ხელცარიელი არ მიდიან. = Konukluğa eli boş gidilmez.
+orn: ბავშვები ქვიშაზე ფეხშიშველი დარბიან. = Çocuklar kumda yalınayak koşuyor.
+orn: გმადლობთ გულწრფელი პასუხისთვის. = İçten yanıtınız için teşekkürler.
+[dene]
+sec|{გულმავიწყი} biri neyi yapar?|unutur|ağlar;sever;yalan söyler|unutkan
+sec|İlan neden sonunda işe yaradı?|Sözcükler kediyi tam çizdi.|Ödül kondu.;Kedi okuma biliyordu.;Fotoğraf eklendi.|{ზუსტი სიტყვა}
+[test]
+esle|Birleşik sözcüğü eşleştir.|{გულწრფელი}=içten;{ფეხშიშველი}=yalınayak;{ხელცარიელი}=eli boş;{გულცივი}=ilgisiz||Lehim
+sirala|“Konukluğa eli boş gidilmez.”|{სტუმრად ხელცარიელი არ მიდიან.}|{ფეხშიშველი}|{ხელცარიელი}
+sec|“İyi yürekli” hangisidir?|{გულკეთილი}|{გულიკეთილი};{გულითკეთილი};{გულსკეთილი}|{-ი} düşer
+
+@ 2
+tablo: Süsün altında ne var?|Süslü;Yalın|gözyaşı ırmak oldu;{ვიტირე}|gül dikene yakındı;{მენატრები}|yüreğim fırtınada gemi;{მეშინია}
+tablo: “Gibi” demenin iki yolu|Kalıp;Örnek|{-ივით};{ქარივით} (yel gibi)|{როგორც};{როგორც ქარი} (yel gibi)
+anlat: {-ივით} ada yapışır ve dizeyi kısaltır; bu yüzden şairler onu sever. {ლომივით}, {ბავშვივით}, {ზღვასავით}: Ünlüyle biten ad araya {-სა-} alır.
+anlat: Hava durumunu bir barok şairi sunsaydı? (Şaka bu ders için yazıldı.)
+oku: „დღეს ცა ცრემლს ღვრის და მზე სევდის ღრუბელში იმალება.“ = “Bugün gök gözyaşı döküyor, güneş hüzün bulutunda gizleniyor.”
+oku: „ქარი მიჯნურივით კარზე აკაკუნებს და პასუხს არ ელის.“ = “Rüzgâr bir âşık gibi kapıyı çalıyor ve yanıt beklemiyor.”
+oku: „ხვალ ცის ოქრომჭედელი სხივებს გაფანტავს.“ = “Yarın göğün kuyumcusu ışınlar saçacak.”
+oku: უბრალოდ რომ ვთქვათ: დღეს წვიმს და ქარია, ხვალ მზე იქნება. = Yalınca söylersek: Bugün yağmurlu ve rüzgârlı, yarın güneş olacak.
+oku: ბებიაჩემის ვერსია კი ასეთია: „ქოლგა წაიღე.“ = Ninemin sürümü ise şöyle: “Şemsiyeni al.”
+yanlis: {ლომი როგორც იბრძოდა.}|{ლომივით იბრძოდა.}|gibi: {-ივით}
+yanlis: {ზღვაივით}|{ზღვასავით}|ünlüden sonra {-სავით}
+soz: იმალება = gizleniyor
+soz: ელის = bekliyor (yüksek üslup)
+soz: სხივი = ışın
+soz: გაფანტავს = saçacak, dağıtacak
+soz: ქოლგა = şemsiye|foto/2602
+soz: უბრალოდ რომ ვთქვათ = yalınca söylersek
+soz: ღრუბელი = bulut
+orn: ბავშვივით გაიცინა. = Çocuk gibi güldü.
+orn: კატა საწოლის ქვეშ იმალება. = Kedi yatağın altında gizleniyor.
+orn: ქოლგა სახლში დამრჩა. = Şemsiyem evde kaldı.
+[dene]
+sec|Üç sürümden hangisi en çok iş görür?|ninenin tek cümlesi|barok şairinki;hepsi eşit;hiçbiri|{ქოლგა წაიღე}
+sec|“Yel gibi” hangisidir?|{ქარივით}|{ქარიდან};{ქარისთვის};{ქარამდე}|{-ივით}
+[test]
+sirala|“Kedi yatağın altında gizleniyor.”|{კატა საწოლის ქვეშ იმალება.}|{ზის}|{იმალება}
+esle|Süslüyü yalınıyla eşleştir.|{ცა ცრემლს ღვრის}={წვიმს};{ცის ოქრომჭედელი}={მზე};{თეთრი საბანი}={თოვლი};{ღამის ფანარი}={მთვარე}||Barok
+dinle|{ქოლგა სახლში დამრჩა.}|Şemsiyem evde kaldı.|Şemsiyemi evden aldım.;Evde şemsiye yok.;Şemsiyeyi eve bıraktı.|{დამრჩა}
+
+@ 3
+tablo: Elin fiilleri|Gürcüce;Türkçe|{ქსოვს};örüyor, dokuyor|{კერავს};dikiyor|{ქარგავს};nakış işliyor|{ჭრის};kesiyor|{თლის};yontuyor
+tablo: Söz de el işidir|Zanaat;Yazıda|{ძაფი};öykünün ipi|{ნაკერი};iki cümlenin birleştiği yer|{ჩუქურთმა};süslü benzetme|{ზედმეტის მოჭრა};fazlayı kesmek
+anlat: Yontan yalnız çıkarır, ören yalnız ekler. Yazan ikisini de yapar; bu yüzden masasında hem iğne hem makas durur.
+anlat: Nine nakış işliyor. Torunu bir yanlış buluyor:
+kon: შვილიშვილი: ბებო, აქ შეცდომაა. ეს ჩიტი უკუღმა ზის. = Nine, burada yanlış var. Bu kuş ters duruyor.
+kon: ბებია: შეცდომა არ არის. ბებიაჩემი ყოველ ნაქარგში ერთ ჩიტს უკუღმა ქარგავდა. = Yanlış değil. Benim ninem her nakışta bir kuşu ters işlerdi.
+kon: შვილიშვილი: რატომ? = Neden?
+kon: ბებია: რომ ყველას სცოდნოდა, ვინ მოქარგა. = Herkes kimin işlediğini bilsin diye.
+kon: შვილიშვილი: ხელმოწერა! = İmza!
+kon: ბებია: მე კი ორს ვქარგავ. = Ben ise iki tane işlerim.
+kon: შვილიშვილი: რატომ ორს? = Neden iki?
+kon: ბებია: ერთი მისია. = Biri onun.
+yanlis: {ბებია ნაქარგი ქარგავს.}|{ბებია ნაქარგს ქარგავს.}|geniş zaman nesnesi {-ს}
+yanlis: {სვიტერს კერავს.} (örüyor)|{სვიტერს ქსოვს.}|örgü: {ქსოვს}
+soz: ქარგავს = nakış işliyor
+soz: მოქარგა = (nakışı) işledi
+soz: თლის = yontuyor
+soz: ჭრის = kesiyor
+soz: უკუღმა = ters, tersine
+soz: შეცდომა = yanlış, hata
+soz: სვიტერი = kazak
+orn: სვიტერი უკუღმა გაცვია. = Kazağını ters giymişsin.
+orn: ბაბუა ხისგან ცხენს თლის. = Dedem tahtadan at yontuyor.
+orn: ეს სვიტერი დეიდამ მოქსოვა. = Bu kazağı teyzem ördü.
+[dene]
+sec|Ninenin ikinci kuşu kimin içindir?|kendi ninesi için|torunu için;müşteri için;kuşlar için|{ერთი მისია}
+sec|Kazak için hangi fiil gerekir?|{ქსოვს}|{თლის};{ჭრის};{ქარგავს}|örmek
+[test]
+esle|Fiili nesnesiyle eşleştir.|{ქსოვს}=kazak;{კერავს}=ceket;{თლის}=tahta;{ქარგავს}=nakış||El işi
+sirala|“Dedem tahtadan at yontuyor.”|{ბაბუა ხისგან ცხენს თლის.}|{ქსოვს}|{თლის}
+sec|{სვიტერი უკუღმა გაცვია.} ne demektir?|Kazağını ters giymişsin.|Kazağın yırtılmış.;Kazağını çıkardın.;Kazağın büyük gelmiş.|{უკუღმა}
+
+@ 4
+tablo: Kazanç ve kayıp|Süslü;Yalın|ışıltı;açıklık|zengin ses;odak|ama: düşünce gizlenebilir;ama: kuru kalabilir
+tablo: Jüri nasıl konuşur?|Kalıp;Türkçe|{მომეწონა ის, რომ ...};şunu beğendim|{ვერ გავიგე, რატომ ...};neden ... anlamadım|{რა დარჩება, თუ ...?};... -sa ne kalır?|{გემოვნების საქმეა.};Zevk meselesi.
+anlat: Bir hafta sonra İrakli geri geliyor. Elinde aynı şiirin yeni sürümü var:
+kon: ჟიური: ირაკლი, ახალი ვერსია მოიტანე? = İrakli, yeni sürümü getirdin mi?
+kon: ირაკლი: კი. ოცი მეტაფორიდან ერთი დარჩა. = Evet. Yirmi eğretilemeden biri kaldı.
+kon: თეონა: რომელი? = Hangisi?
+kon: ირაკლი: „მამას ხმა დაავიწყდა. ახლა სახლი ლაპარაკობს: კიბე, კარი, ონკანი.“ = “Babam sesini unuttu. Şimdi ev konuşuyor: merdiven, kapı, musluk.”
+kon: თეონა: ონკანი! ... ეს მორთული არ არის. = Musluk! ... Bu süslü değil.
+kon: ირაკლი: და უბრალოც არ არის. = Yalın da değil.
+kon: ნოდარი: მაშ, რა არის? = Peki ne?
+kon: მაკა: ზუსტი. = Tam yerinde.
+yanlis: {ოცი მეტაფორებიდან ერთი}|{ოცი მეტაფორიდან ერთი}|sayıdan sonra tekil
+yanlis: {ხმა დაივიწყა მამას.} (elinde olmadan)|{მამას ხმა დაავიწყდა.}|istemeden unutan: {-ს}
+soz: ონკანი = musluk
+soz: ვერსია = sürüm, biçim
+soz: დაავიწყდა = unuttu (istemeden)
+soz: დამავიწყდა = unuttum (istemeden)
+soz: გემოვნება = zevk, beğeni
+soz: ბრწყინვალე = parlak, görkemli
+soz: დარჩება = kalacak
+orn: ონკანი დაკეტე, წყალი მოდის! = Musluğu kapat, su akıyor!
+orn: შენი დაბადების დღე არ დამავიწყდა. = Doğum gününü unutmadım.
+orn: კარგი გემოვნება გაქვს. = Zevkin iyi.
+[dene]
+sec|“Musluk” sözcüğü şiirde neden güçlüdür?|Evin sessizliğini tek bir sesle duyurur.|Uyağı tamamlar.;Yabancı bir sözcüktür.;Süslü durur.|kesin ayrıntı
+sec|“Doğum gününü unutmadım.” hangisidir?|{შენი დაბადების დღე არ დამავიწყდა.}|{შენი დაბადების დღე არ დაივიწყე.};{შენს დაბადების დღეს არ ვიცი.};{შენი დაბადების დღე არ დაავიწყდა.}|bana: {-მ-}
+[test]
+sirala|“Musluğu kapat, su akıyor!”|{ონკანი დაკეტე, წყალი მოდის!}|{გააღე}|{დაკეტე}
+esle|Jüri kalıbını eşleştir.|{მომეწონა ის, რომ}=şunu beğendim;{ვერ გავიგე, რატომ}=neden, anlamadım;{გემოვნების საქმეა}=zevk meselesi;{რა დარჩება, თუ}=-sa ne kalır||Jüri
+dinle|{ოცი მეტაფორიდან ერთი დარჩა.}|Yirmi eğretilemeden biri kaldı.|Yirmi bir eğretileme yazdı.;Bir şiirde yirmi eğretileme var.;Yirmi şiirden biri kazandı.|{დარჩა}
+
+@ 5
+tablo: “-sız” nasıl denir? {უ-...-ოდ}|Sözcük;-sız|{გასაღები};{უგასაღებოდ}|{წყალი};{უწყლოდ}|{სიტყვა};{უსიტყვოდ}|{შენ};{უშენოდ}
+tablo: Atışmanın adımları|Adım;İğne ile makas|övünme;{მე ვაერთებ}|iğneleme;{ცალთვალავ!}|sarsıntı;eski dikiş|tanıma;{კარგად გაჭერი}
+anlat: Aynı türde ikinci bir atışma: kilit ile anahtar (bu ders için yazıldı). Hangisi ötekini tanımadan yaşayabilir?
+oku: „შენ სულ „არა“-ს ამბობ,“ უთხრა გასაღებმა საკეტს. = “Sen hep ‘hayır’ diyorsun,” dedi anahtar kilide.
+oku: „შენ კი სულ დადიხარ და ხანდახან იკარგები,“ უპასუხა საკეტმა. = “Sen de hep geziyorsun, ara sıra da yitiyorsun,” diye yanıtladı kilit.
+oku: „მე კარს ვაღებ.“ „მე სახლს ვიცავ.“ = “Ben kapıyı açarım.” “Ben evi korurum.”
+oku: ერთ დღეს გასაღები მართლა დაიკარგა. სახლთან ხალხი შეიკრიბა. = Bir gün anahtar gerçekten yitti. Evin önünde insanlar toplandı.
+oku: „გავტეხოთ საკეტი!“ თქვა ვიღაცამ. საკეტი პირველად მიხვდა: უგასაღებოდ ის მხოლოდ კედელია. = “Kilidi kıralım!” dedi biri. Kilit ilk kez anladı: Anahtarsız yalnızca bir duvardı.
+oku: საღამოს ბავშვმა გასაღები ბალახში იპოვა. = Akşam bir çocuk anahtarı otların içinde buldu.
+oku: „სად იყავი?“ ჰკითხა საკეტმა. „არსად,“ უპასუხა გასაღებმა. „უსაკეტოდ ყველა ადგილი არსად არის.“ = “Neredeydin?” diye sordu kilit. “Hiçbir yerde,” dedi anahtar. “Kilitsiz her yer hiçbir yerdir.”
+soz: საკეტი = kilit|foto/1f512
+soz: ვიცავ = koruyorum
+soz: იკარგები = yitiyorsun
+soz: შეიკრიბა = toplandı
+soz: გავტეხოთ = kıralım
+soz: ბალახი = ot, çimen
+soz: არსად = hiçbir yerde
+soz: უგასაღებოდ = anahtarsız
+yanlis: {უშენიოდ ვერ ვიქნები.}|{უშენოდ ვერ ვიქნები.}|{უ-...-ოდ}
+yanlis: {ხალხი შეიკრიბნენ.}|{ხალხი შეიკრიბა.}|{ხალხი} tekil fiil alır
+orn: უშენოდ ზღვაზე არ წავალ. = Sensiz denize gitmem.
+orn: თევზი უწყლოდ ვერ ცოცხლობს. = Balık susuz yaşayamaz.
+orn: ბალახი ჯერ სველია. = Çimen hâlâ ıslak.
+[dene]
+sec|{„უსაკეტოდ ყველა ადგილი არსად არის“} ne anlatır?|İkisi birbirine anlam verir.|Kapılar gereksizdir.;Anahtar kaçmak ister.;Kilit kırılmıştır.|tanıma
+sec|“Sessizce, sözsüz” hangisidir?|{უსიტყვოდ}|{უშენოდ};{უწყლოდ};{უგასაღებოდ}|{სიტყვა}
+[test]
+sirala|“Balık susuz yaşayamaz.”|{თევზი უწყლოდ ვერ ცოცხლობს.}|{უშენოდ}|{უ-...-ოდ}
+esle|Sözcüğü anlamıyla eşleştir.|{საკეტი}=kilit;{გასაღები}=anahtar;{ბალახი}=ot;{არსად}=hiçbir yerde||Atışma
+sec|“İnsanlar toplandı.” hangisidir?|{ხალხი შეიკრიბა.}|{ხალხი შეიკრიბნენ.};{ხალხმა შეიკრიბა.};{ხალხს შეიკრიბა.}|tekil fiil
+
+@ 6
+tablo: İki kralın terazisi|{თეიმურაზი};{არჩილი}|gül, bülbül;ekmek, tarla|Fars şiiri;halk konuşması|{სინატიფე};{სიმარტივე}
+tablo: Mavi sofranın resimleri|Gürcüce;Türkçe|{თევზი};balık|{ირემი};geyik|{ჩიტი};kuş|{დანა-ჩანგალი};çatal bıçak
+kultur: Sözün işçiliği varsa kumaşın da vardır. {ლურჯი სუფრა} (mavi sofra), Gürcistanʼın çivit mavisi üstüne beyaz desenli pamuklu sofra örtüsüdür. Usta, tahta kalıplarla bezin beyaz kalacak yerlerine eritilmiş mum basar, sonra bezi boyaya daldırır. Üstünde balıklar, geyikler, kuşlar, hatta çizilmiş çatal bıçak dolaşır: Sofra daha tabak gelmeden kurulmuştur! Yöntem 20. yüzyılda unutulmaya yüz tuttu; Tiflis Sanat Akademisiʼnde açılan bir atölye 2010ʼlarda onu canlandırdı.
+anlat: Böyle bir örtünün başında konuk ile ev sahibesi (konuşma bu ders için yazıldı):
+kon: სტუმარი: რა ლამაზი თევზია! და რატომ არის ლურჯი? = Ne güzel bir balık! Neden mavi?
+kon: დიასახლისი: იმიტომ, რომ სუფრაზეა დახატული. = Çünkü sofra örtüsüne çizilmiş.
+kon: სტუმარი: დანა-ჩანგალიც? = Çatal bıçak da mı?
+kon: დიასახლისი: ისიც. = O da.
+kon: სტუმარი: მაშ, სუფრა უკვე გაშლილია! = Öyleyse sofra çoktan kurulmuş!
+kon: დიასახლისი: ნახევარი. მეორე ნახევარი თქვენ ხართ. = Yarısı. Öteki yarısı sizsiniz.
+yanlis: {სუფრა უკვე გაშალაა.}|{სუფრა უკვე გაშლილია.}|durum: {გა-შლ-ილ-ი}
+yanlis: {სუფრაში დახატულია.}|{სუფრაზეა დახატული.}|yüzeyde: {-ზე}
+soz: დიასახლისი = ev sahibesi, evin hanımı
+soz: დანა-ჩანგალი = çatal bıçak
+soz: ირემი = geyik
+soz: გაშლილი = kurulmuş, açılmış
+soz: ცვილი = balmumu, mum
+soz: ქსოვილი = kumaş, dokuma
+soz: სიმარტივე = yalınlık
+orn: სუფრა ეზოშია გაშლილი. = Sofra avluda kurulu.
+orn: დანა-ჩანგალი უჯრაშია. = Çatal bıçak çekmecede.
+orn: ტყეში ირემი დავინახეთ. = Ormanda bir geyik gördük.
+[dene]
+sec|Mavi sofrada desenler neden beyaz kalır?|Mum, boyanın geçmesini önler.|Sonradan beyaz boyanır.;Beyaz iplikle işlenir.;Güneşte solar.|{ცვილი}
+sec|Ev sahibesinin son sözü ne anlatır?|Sofrayı konuklar tamamlar.|Yemek yarımdır.;Konuk geç kalmıştır.;Örtü yırtıktır.|{მეორე ნახევარი}
+[test]
+sirala|“Ormanda bir geyik gördük.”|{ტყეში ირემი დავინახეთ.}|{თევზი}|{ირემი}
+esle|Resmi sözcüğüyle eşleştir.|balık={თევზი};geyik={ირემი};kuş={ჩიტი};çatal bıçak={დანა-ჩანგალი}||Mavi sofra
+sec|“Sofra kurulu.” hangisidir?|{სუფრა გაშლილია.}|{სუფრა გაშალა.};{სუფრა იშლება.};{სუფრამ გაშალა.}|durum
+
+@ 7|Dinleme|Zanaatların sesi
+anlat: Radyoda bir yarışma: Yalnız sesi dinle, zanaatı bil. Sunucu sesleri ağzıyla taklit ediyor. Metne bakmadan dinle: Üçüncü ses neden en zoru?
+kon: წამყვანი: ხმა ნომერი ერთი: კაკ, კაკ, კაკ ... ვინ მუშაობს? = Bir numaralı ses: tak, tak, tak ... Kim çalışıyor?
+kon: ანანო: მჭედელი! = Demirci!
+kon: წამყვანი: არა. უფრო პატარაა, უფრო ძვირფასი. = Hayır. Daha küçük, daha değerli.
+kon: ანანო: ოქრომჭედელი! = Kuyumcu!
+kon: წამყვანი: სწორია. ხმა ნომერი ორი: ჭრაჭ, ჭრაჭ ... = Doğru. İki numaralı ses: kırt, kırt ...
+kon: ანანო: მაკრატელი ქსოვილზე. მკერავი. = Kumaşın üstünde makas. Terzi.
+kon: წამყვანი: ბრწყინვალეა! და ბოლო ხმა: ... = Harika! Ve son ses: ...
+kon: ანანო: არაფერი მესმის. = Hiçbir şey duymuyorum.
+kon: წამყვანი: კიდევ მოუსმინეთ. = Bir daha dinleyin.
+kon: ანანო: ... ქაღალდი. კალამი ჩერდება. ვიღაც სიტყვას ეძებს. = ... Kâğıt. Kalem duruyor. Biri sözcük arıyor.
+kon: წამყვანი: პოეტი! ყველაზე ჩუმი სახელოსნო. = Şair! En sessiz atölye.
+soz: მჭედელი = demirci
+soz: მკერავი = terzi
+soz: სახელოსნო = atölye
+soz: ნომერი = numara
+soz: ჩერდება = duruyor
+soz: ეძებს = arıyor
+soz: ხელოსანი = zanaatkâr
+soz: ხელობა = zanaat, meslek
+tablo: İşten ustaya: {მ-}|İş;Usta|{ჭედავს};{მჭედელი}|{კერავს};{მკერავი}|{ხატავს};{მხატვარი}|{წერს};{მწერალი}|{მღერის};{მომღერალი}
+tablo: Duyduğunu söylemek|Kalıp;Türkçe|{მესმის ...};... duyuyorum|{ჰგავს ...};... gibi (benziyor)|{ალბათ, ...};herhalde ...|{დარწმუნებული ვარ};eminim
+anlat: Zanaatın sesi, ustanın düşünmesidir: Çekiç düzenli vurur, makas dikkatle ilerler, kalem ise en çok durduğu zaman çalışır.
+yanlis: {მე ხმა ვისმენ.}|{მე ხმას ვუსმენ.}|bilerek dinlemek: {ვუსმენ} + {-ს}
+yanlis: {მკერაველი}|{მკერავი}|terzi
+orn: ეს სახელოსნო ბაბუას ეკუთვნოდა. = Bu atölye dedeme aitti.
+orn: მკერავი ღილს აკერებს. = Terzi düğme dikiyor.
+orn: რა ხელობა გაქვს? = Mesleğin (zanaatın) ne?
+anlat: Şimdi sen: Gözlerini kapat ve bir dakika bulunduğun yeri dinle. Üç sesi Gürcüce yaz: {მესმის ...}. Sonra birinin “ustası”nı bul: O sesi kim çıkarıyor?
+[dene]
+sec|Üçüncü ses neden sessizdi?|Şair düşünürken kalem durur.|Mikrofon bozuktu.;Şair uyuyordu.;Süre bitmişti.|{კალამი ჩერდება}
+sec|“Terzi” hangisidir?|{მკერავი}|{მჭედელი};{მხატვარი};{მომღერალი}|{კერავს}
+dinle|{მკერავი ღილს აკერებს.}|Terzi düğme dikiyor.|Terzi kumaş kesiyor.;Terzi düğme arıyor.;Demirci çivi yapıyor.|{ღილი}
+sirala|“Bu atölye dedeme aitti.”|{ეს სახელოსნო ბაბუას ეკუთვნოდა.}|{იყო}|{ეკუთვნოდა}
+yaz|“Atölye” sözcüğünü Gürcüce yaz.|{სახელოსნო}||{სა-ხელ-ოს-ნ-ო}
+[test]
+esle|Ustayı işiyle eşleştir.|{მჭედელი}=demir;{მკერავი}=kumaş;{ოქრომჭედელი}=altın;{მწერალი}=söz||Zanaat
+dinle|{არაფერი მესმის.}|Hiçbir şey duymuyorum.|Hiçbir şey anlamıyorum.;Her şeyi duyuyorum.;Kimse beni duymuyor.|{მესმის}
+sec|İkinci ses hangi aletindi?|makasın|çekicin;kalemin;iğnenin|{მაკრატელი}
+sirala|“Sesi bir daha dinleyin.”|{ხმას კიდევ მოუსმინეთ.}|{მესმის}|{მოუსმინეთ}
+sec|{მ-} öneki {მწერალი, მხატვარი} sözcüklerinde neyi gösterir?|işi yapanı|işin yerini;işin aletini;işin zamanını|usta
+yaz|“Demirci” sözcüğünü Gürcüce yaz.|{მჭედელი}||{მ-ჭედ-ელი}
+sec|“Mesleğin ne?” hangisidir?|{რა ხელობა გაქვს?}|{რა ხელი გაქვს?};{რა სახელი გქვია?};{სად არის სახელოსნო?}|{ხელობა}
+sec|Sunucu “en sessiz atölye” derken neyi över?|düşünmeyi|gürültüyü;hızı;kalemi|şair
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özetten bir satır seç ve onu iki kez kullan: bir kez süslü, bir kez yalın. Hangisi senin sesin?
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Eli boş;{ხელცარიელი}|Çocuk gibi;{ბავშვივით}|Ters;{უკუღმა}|Unuttum;{დამავიწყდა}|Sensiz;{უშენოდ}|Sofra kurulu;{სუფრა გაშლილია}|Hiçbir yerde;{არსად}
+anlat: Çeviri tuzağı: “Dikmek” Türkçede hem iğneyle hem kürekle yapılır. Giysi, düğme {კერვა} ({კერავს}); ağaç, çiçek {დარგვა} ({დარგა}); anıt, direk {დადგმა} ({დადგა}). “Bahçeye gül diktim” derken {შევკერე} dersen gülü toprağa iplikle tutturmuş olursun!
+yanlis: “Bahçeye ağaç diktik.” = {ბაღში ხე შევკერეთ.}|“Bahçeye ağaç diktik.” = {ბაღში ხე დავრგეთ.}|toprağa: {დარგვა}
+orn: ბებიამ კაბა თვითონ შეკერა. = Ninem elbiseyi kendisi dikti.
+orn: ეზოში ვარდები დავრგეთ. = Avluya güller diktik.
+orn: მოედანზე ძეგლი დადგეს. = Meydana anıt diktiler.
+soz: შეკერა = dikti (giysi)
+soz: დავრგეთ = diktik (bitki)
+soz: ძეგლი = anıt, heykel
+oku: ღილი = Düğme
+oku: მკერავი ყოველ პალტოს შიგნიდან ერთ ზედმეტ ღილს აკერებდა. = Terzi her paltoya içeriden fazladan bir düğme dikerdi.
+oku: „რისთვის არის?“ ჰკითხა ერთმა ახალგაზრდამ. „სათადარიგოა,“ უთხრა მკერავმა. = “Bu ne için?” diye sordu bir genç. “Yedek,” dedi terzi.
+oku: ახალგაზრდა იმ პალტოთი შორს წავიდა. = Genç o paltoyla uzaklara gitti.
+oku: ღილები სათითაოდ დაკარგა: ერთი მატარებელში, ერთი ზღვასთან, ერთი ვიღაცის კართან. = Düğmelerini birer birer yitirdi: biri trende, biri deniz kıyısında, biri birinin kapısında.
+oku: ბოლოს მხოლოდ ის დარჩა, შიგნით. = Sonunda yalnız o kaldı, içerideki.
+oku: ხანდახან ხელს ჯიბეში ჩაიყოფდა და ეხებოდა. = Ara sıra elini cebine sokar ve ona dokunurdu.
+oku: „რატომ არ იკრავ პალტოს? ღილი ხომ გაქვს!“ ეუბნებოდნენ. = “Paltonu neden iliklemiyorsun? Düğmen var ya!” derlerdi.
+oku: „ეს სათადარიგოა,“ პასუხობდა ის. = “O yedek,” diye yanıtlardı.
+soz: ღილი = düğme (giyside)
+soz: სათადარიგო = yedek
+soz: აკერებდა = (üstüne) dikerdi
+soz: სათითაოდ = birer birer
+soz: იკრავ = (düğmeni) ilikliyorsun
+soz: ეხებოდა = dokunuyordu
+soz: შიგნიდან = içeriden
+anlat: Düğmeyi kullansa palto kapanırdı, ama “içeride” hiçbir şey kalmazdı. Yalın bir öykü, süslü bir düşünce: Yedek olan bazen asıl olandır.
+anlat: Yazma görevi: Sekiz–on iki cümle: Kullanılmayan ama atılamayan küçük bir nesneyi anlat. En az iki birleşik sıfat ve bir {უ-...-ოდ} biçimi kullan; duyguyu adıyla söyleme.
+[dene]
+sec|Genç neden son düğmeyi kullanmıyor?|Onu evden kalan tek şey olarak saklıyor.|Dikmeyi bilmiyor.;Düğme küçük.;Paltosu yok.|{სათადარიგოა}
+sec|“Avluya güller diktik.” hangisidir?|{ეზოში ვარდები დავრგეთ.}|{ეზოში ვარდები შევკერეთ.};{ეზოში ვარდები დავდგით.};{ეზოში ვარდები მოვქარგეთ.}|toprak
+sirala|“Ninem elbiseyi kendisi dikti.”|{ბებიამ კაბა თვითონ შეკერა.}|{დარგო}|{შეკერა}
+yaz|“Yedek” sözcüğünü Gürcüce yaz.|{სათადარიგო}||{სა-თადარიგ-ო}
+dinle|{ღილები სათითაოდ დაკარგა.}|Düğmelerini birer birer yitirdi.|Düğmelerin hepsini buldu.;Düğmeleri birden kopardı.;Düğmeleri tek tek dikti.|{სათითაოდ}
+[test]
+esle|“Dikmek”i eşleştir.|elbise={შეკერა};ağaç={დარგო};anıt={დადგა};nakış={მოქარგა}||Dört iş
+sec|Öyküde düğme neyin yerini tutar?|evin, geride kalanın|paranın;modanın;terzinin borcunun|içeride kalan
+sirala|“Meydana anıt diktiler.”|{მოედანზე ძეგლი დადგეს.}|{შეკერეს}|{დადგეს}
+dinle|{რატომ არ იკრავ პალტოს?}|Paltonu neden iliklemiyorsun?|Paltonu neden almıyorsun?;Paltonu kim dikti?;Palton neden ıslak?|{იკრავ}
+sec|“Birer birer” hangisidir?|{სათითაოდ}|{ერთხმად};{უსიტყვოდ};{უკუღმა}|tek tek
+yaz|“Düğme” (giyside) sözcüğünü Gürcüce yaz.|{ღილი}||{ღილ-ი}
+sec|Boşluğa ne gelir? {ლომ___ იბრძოდა.} (gibi)|{ივით}|{იდან};{ისთვის};{ამდე}|{-ივით}
+sec|{ხელცარიელი} nasıl kurulmuştur?|{ხელი} + {ცარიელი}|{ხელი} + {ცა};{ხე} + {ცარიელი};{სახელი} + {ცივი}|{-ი} düşer
+
+@@
+sec|“İçten” hangisidir?|{გულწრფელი}|{გულცივი};{გულმავიწყი};{გულდაწყვეტილი}|{გულ-}
+esle|Sözcüğü anlamıyla eşleştir.|{ონკანი}=musluk;{საკეტი}=kilit;{ღილი}=düğme;{სვიტერი}=kazak||Evin eşyaları
+sirala|“Çocuklar kumda yalınayak koşuyor.”|{ბავშვები ქვიშაზე ფეხშიშველი დარბიან.}|{ხელცარიელი}|{ფეხშიშველი}
+dinle|{უშენოდ ზღვაზე არ წავალ.}|Sensiz denize gitmem.|Seninle denize giderim.;Deniz sensiz güzel.;Denizden sana geldim.|{უშენოდ}
+sec|{ლურჯი სუფრა} üstündeki beyaz desen ne ile korunur?|eritilmiş mumla|iplikle;tuzla;kâğıtla|{ცვილი}
