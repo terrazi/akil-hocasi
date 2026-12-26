@@ -3,6 +3,7 @@ const OY = (function () {
   function h(ad, o, ust, yazi) { const e = document.createElement(ad); for (const k in o || {}) if (o[k] != null) e.setAttribute(k, o[k]); if (yazi != null) e.textContent = yazi; if (ust) ust.append(e); return e; }
   function kar(a) { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
   const rast = function (a, b) { return a + Math.floor(Math.random() * (b - a + 1)); }, ALF = { ka: 'აბგდევზთიკლმნოპჟრსტუფქღყშჩცძწჭხჯჰ', en: 'abcdefghijklmnopqrstuvwxyz' }, bekle = function (ms) { return new Promise(function (r) { setTimeout(r, ms); }); };
+  const LAT = { a: 'ა', b: 'ბ', g: 'გ', d: 'დ', e: 'ე', v: 'ვ', z: 'ზ', T: 'თ', i: 'ი', k: 'კ', l: 'ლ', m: 'მ', n: 'ნ', o: 'ო', p: 'პ', J: 'ჟ', r: 'რ', s: 'ს', t: 'ტ', u: 'უ', f: 'ფ', q: 'ქ', R: 'ღ', y: 'ყ', S: 'შ', C: 'ჩ', c: 'ც', Z: 'ძ', w: 'წ', W: 'ჭ', x: 'ხ', j: 'ჯ', h: 'ჰ' };   /* Gürcü klavyesinin Latin tuş karşılıkları */
   /* sözlük verisinden oyun sözcükleri: { s, t, r: resim|null, h: ses karması, k: düzey, P: anlam parçaları } */
   const HAZ = {};
   function sozcukler(dil, M) {
@@ -52,5 +53,5 @@ const OY = (function () {
     K.dis = { kutu: K, basla: basla, kapat: function () { sil(); document.removeEventListener('keydown', tus); }, geri: function () { if (!oyunda && kok.querySelector('.duzey')) return false; giris(); return true; } };
     giris(); return K;
   }
-  return { h: h, kar: kar, rast: rast, bekle: bekle, ALF: ALF, sozcukler: sozcukler, havuz: havuz, ayri: ayri, cal: cal, klavye: klavye, kutu: kutu };
+  return { h: h, kar: kar, rast: rast, bekle: bekle, ALF: ALF, LAT: LAT, sozcukler: sozcukler, havuz: havuz, ayri: ayri, cal: cal, klavye: klavye, kutu: kutu };
 })();

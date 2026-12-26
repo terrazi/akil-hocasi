@@ -124,10 +124,32 @@ def sesler(yalniz=None):
     M=Y('ders_ses/harita_en_a1.json'); return o,dict(v={a:''.join(h[:10] for h in L) for a,L in o.items()},ornek=[M[w] for w in ORNEK])
 def oyunek(l): sys.path[:0]=[D+'oyunveri']; import importlib.util as iu; m=iu.spec_from_file_location('oyap',D+'oyunveri/yap.py'); q=iu.module_from_spec(m); m.loader.exec_module(q); return q.veri(l)
 def yanlislar(l): sys.path[:0]=[D+'oyunveri']; import importlib.util as iu; m=iu.spec_from_file_location('oyap',D+'oyunveri/yap.py'); q=iu.module_from_spec(m); m.loader.exec_module(q); return q.yanlislar(l)
+# Aralıklı tekrar: W: [sözcük, anlam, resim|0, ses|0, düzey] · D: {ders: [sözcük sırası…]}; aynı sözcük bir kez durur, ilk geçtiği anlamıyla
+def tekrar(l):
+    X={x[0].lower():x for x in Y(f'program/veri/sozluk4_{l}.json')['M']}; W=[]; I={}; O={}
+    for k in DZ:
+        H=harita(l,k)
+        for f in sorted(glob.glob(D+f'program/veri/ders/{l}_{k}_[0-2]*.json')):
+            U=json.load(open(f)); n=os.path.basename(f)[:-5].split('_')[2]
+            for d in U['dersler']:
+                L=[]
+                for s in d['izle']:
+                    if s['t']!='soz': continue
+                    w=s['s'].strip(); a=s['a'].strip(); u=w.lower()
+                    if len(w)>26 or len(w)<2 or re.search(r'…|\.\.\.|→|–|/|=|\(|\d|,|„|“|"',w) or w[0]=='-' or w[-1]=='-' or l=='en' and re.match(r'(a|an|the) ',u): continue
+                    if len(a)>34: a=re.sub(r'\s*\([^)]*\)','',a)
+                    if len(a)>34: a=re.split(r'[;,]',a)[0].strip()
+                    if not a or len(a)>40: continue
+                    if u not in I:
+                        x=X.get(u); h=H.get(w) or (x[4] if x else 0) or 0; g=s.get('g') or (x[3] if x else 0) or 0
+                        I[u]=len(W); W.append([w,a,g if g and gorsel(g) else 0,h if h and dosya(h) else 0,k])
+                    if I[u] not in L: L.append(I[u])
+                if L: O[f"{k}_{n}_{d['no']}"]=L
+    return dict(W=W,D=O)
 def oek_ses(o): return {h for h in re.findall(r'"([0-9a-f]{32})"',J(o))}
 def oek_res(o): return {w[2] for g in o['kat'] for w in g[2] if w[2]}|{b[4] for b in o['ben'] if b[4]}
 def sozluk4(l): sys.path[:0]=[D+'sozluk']; import yap; return yap.yap(l)
-MOD_CSS=['uygulama','sozcukyaz','duydiz','cumlediz','oyun','diyalog','okuma','kesif','yarisma','sozluk','harfyaz','ders','alfabe']; MOD_JS=['depo','kaynak','ses','simge_ses','simge','harfyaz','sozcukyaz','duydiz','cumlediz','oyun','balon','kelimeavi','bulmaca','eslestir','oyun2','oyun3','oyun4','diyalog','okuma','kesif','yarisma','sozluk','ders','alfabe','uygulama']
+MOD_CSS=['uygulama','sozcukyaz','duydiz','cumlediz','oyun','diyalog','okuma','kesif','yarisma','sozluk','harfyaz','ders','alfabe']; MOD_JS=['depo','kaynak','ses','simge_ses','simge','harfyaz','sozcukyaz','duydiz','cumlediz','oyun','balon','kelimeavi','bulmaca','eslestir','oyun2','oyun3','oyun4','tekrar','diyalog','okuma','kesif','yarisma','sozluk','ders','alfabe','uygulama']
 def sayfa(ek='',font=None):
     F=''.join('@font-face{font-family:"Noto Sans Georgian";font-weight:%d;font-display:swap;src:url(data:font/woff2;base64,%s) format("woff2");unicode-range:U+10A0-10FF}'%(w,b64(open(D+f'program/font/noto-sans-georgian-georgian-{w}-normal.woff2','rb').read())) for w in(400,700))
     return '<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#f6f3ec"><title>Gürcüce ve İngilizce</title><style>'+F+''.join(R(f'program/src/{x}.css') for x in MOD_CSS)+'</style></head><body><div id="uyg"></div><script>\n'+'\n'.join(R(f'program/src/{x}.js') for x in MOD_JS)+'\n'+ek+'\nwindow.UYG=Uygulama(document.getElementById("uyg"));\n</script></body></html>'
@@ -146,7 +168,7 @@ elif KIP=='klasor':
         K_=kesif(l); V('kesif_'+l,[[x['id'],x['ad'],x['tr'],x['kat']] for x in K_]); [V(f'ksf_{l}_{x["id"]}',x) for x in K_]; RE|={'kesif/'+x['id'] for x in K_}; h=harita(l,'kesif'); V(f'ses_{l}_kesif',h); SES|=set(h.values()); print(l,'keşif',len(K_),'nesne',sum(len(x['n']) for x in K_),'sesli',sum(bool(y[2]) for x in K_ for y in x['n']))
     for l in('ka','en'):
         Q_=yaris(l); V('yaris_'+l,Q_); h=harita(l,'yaris'); V(f'ses_{l}_yaris',h); SES|=set(h.values()); print(l,'yarışma',len(Q_),'sesli parça',len(h))
-    for l in('ka','en'): E_=oyunek(l); V('oyunek_'+l,E_); SES|=oek_ses(E_); RE|=oek_res(E_); print(l,'oyun verisi sesli parça',len(oek_ses(E_))); N_=yanlislar(l); V('yanlis_'+l,N_); SES|=oek_ses(N_); print(l,'yanlış satırı',len(N_))
+    for l in('ka','en'): E_=oyunek(l); V('oyunek_'+l,E_); SES|=oek_ses(E_); RE|=oek_res(E_); print(l,'oyun verisi sesli parça',len(oek_ses(E_))); N_=yanlislar(l); V('yanlis_'+l,N_); SES|=oek_ses(N_); print(l,'yanlış satırı',len(N_)); T_=tekrar(l); V('tekrar_'+l,T_); SES|={x[3] for x in T_['W'] if x[3]}; RE|={x[2] for x in T_['W'] if x[2]}; print(l,'tekrar sözcüğü',len(T_['W']),'sesli',sum(bool(x[3]) for x in T_['W']),'resimli',sum(bool(x[2]) for x in T_['W']),'ders',len(T_['D']))
     SO,SV=sesler(); V('sesler_en',SV); print('okuyucu sesler',{a:len(L) for a,L in SO.items()})
     for a,L in SO.items():
         for h in L:
@@ -198,7 +220,7 @@ else:
     for l in('ka','en'):
         K_=kesif(l); V('kesif_'+l,[[x['id'],x['ad'],x['tr'],x['kat']] for x in K_]); KUC.update(x['id'] for x in K_); O_=[x for x in K_ if x['id'] in('ev-mutfak','se-park','do-ciftlik')]; [V(f'ksf_{l}_{x["id"]}',x) for x in O_]; KB|={'kesif/'+x['id'] for x in O_}; T_=J([[x['ad'],x['c'],[n[:2] for n in x['n']]] for x in O_]); h={a:b for a,b in harita(l,'kesif').items() if J(a)[1:-1] in T_}; V(f'ses_{l}_kesif',h); [SES.setdefault(b,b) for b in h.values()]
         rx=r"[ა-ჰ]+(?:-[ა-ჰ]+)*" if l=='ka' else r"[A-Za-z]+(?:['ʼ’-][A-Za-z]+)*"; W=set(re.findall(rx,T_)); W|={w.lower() for w in W}; SZ=Y(f'program/veri/sozluk_{l}.json'); ek.append(f'Kaynak.veri("sozluk_{l}").then(function(s){{Object.assign(s,{J({w:SZ[w] for w in W if w in SZ})})}});')
-    for l in('ka','en'): E_=oyunek(l); V('oyunek_'+l,E_); [SES.setdefault(h,h) for h in oek_ses(E_)]; SR|=oek_res(E_); N_=[y for y in yanlislar(l) if y[0] in('a1','a2')]; V('yanlis_'+l,N_); KUC.update(t[1] for t in E_['tam'])
+    for l in('ka','en'): E_=oyunek(l); V('oyunek_'+l,E_); [SES.setdefault(h,h) for h in oek_ses(E_)]; SR|=oek_res(E_); N_=[y for y in yanlislar(l) if y[0] in('a1','a2')]; V('yanlis_'+l,N_); KUC.update(t[1] for t in E_['tam']); T_=tekrar(l); T_=dict(W=[x if x[4]=='a1' else x[:2]+[0,0,x[4]] for x in T_['W']],D={a:b for a,b in T_['D'].items() if a[:2]=='a1'}); V('tekrar_'+l,T_); SR|={x[2] for x in T_['W'] if x[2]}
     SO,SV=sesler(set(SES)); V('sesler_en',SV); SES.update({a+':'+h:D+f'ders_ses/ses_{a}/{h}.mp3' for a,L in SO.items() for h in L})
     G={a:'data:image/webp;base64,'+b64(kucult(a,170 if a[:6]!='kesif/' else 420,72)) for a in sorted(RE) if gorsel(a)}; G.update({a:'data:image/webp;base64,'+b64(kucult(a,128 if a[:6]!='kesif/' else 200,66)) for a in SR if a not in G and gorsel(a)}); G.update({'kucuk/'+a:'data:image/webp;base64,'+b64(kucult('kesif/'+a,110,60)) for a in KUC}); G.update({a:'data:image/webp;base64,'+b64(kucult(a,820,70)) for a in KB}); S={h:b64(open(p if '/' in p else dosya(p),'rb').read()) for h,p in SES.items() if '/' in p or dosya(p)}
     t=sayfa(f'Kaynak.gom.yalniz=true;Object.assign(Kaynak.gom.resim,{J(G)});Object.assign(Kaynak.gom.ses,{J(S)});\n'+'\n'.join(ek))
