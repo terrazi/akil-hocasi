@@ -1,0 +1,288 @@
+@ 1
+tablo: One small word|Cümle;Anlamı|{Little is known.};pek az şey biliniyor: boşluk|{A little is known.};biraz şey biliniyor: boşluk kapanır
+tablo: Three steps into a paper|Adım;Kalıp|alanı kur;{Much has been written about ...}|boşluğu göster;{However, little is known about ...}|yerleş;{This paper aims to ...}
+anlat: Kahvaltı masasında üç adımlı bir giriş: Noor yeni araştırmasını babasına sunuyor (konuşma bu ders için yazıldı):
+kon: Noor: Much has been written about socks. = Çoraplar üzerine çok şey yazıldı.
+kon: Dad: Has it? = Öyle mi?
+kon: Noor: However, little is known about where the second one goes. = Ancak ikincisinin nereye gittiği konusunda pek az şey biliniyor.
+kon: Dad: And what's your method? = Peki yöntemin ne?
+kon: Noor: I shall mark them all, and watch the washing machine. = Hepsini işaretleyip çamaşır makinesini izleyeceğim.
+kon: Dad: For how long? = Ne kadar süre?
+kon: Noor: Until the funding runs out. = Ödenek bitene dek.
+kon: Dad: What funding? = Ne ödeneği?
+kon: Noor: Biscuits. = Bisküvi.
+anlat: Noor alanı, boşluğu ve yöntemi eksiksiz kurar; gülünç olan yalnız konudur. {Has it?} İngilizcede ilgi ya da kuşku bildiren kısa yankı sorusudur: Yardımcı fiil geri verilir.
+yanlis: {A little is known, so we need more research.}|{Little is known, so we need more research.}|boşluk için {a} yok
+yanlis: {Much have been written.}|{Much has been written.}|{much} tekil
+soz: mark = işaretlemek; not, iz
+soz: washing machine = çamaşır makinesi
+soz: run out = tükenmek, bitmek
+soz: funding = ödenek, mali destek
+soz: watch = izlemek; kol saati|foto/231a
+soz: however = ancak, bununla birlikte
+soz: paper = makale; kâğıt
+orn: We've run out of milk. = Sütümüz bitti.
+orn: Little is known about the painter. = Ressam hakkında pek az şey biliniyor.
+orn: "She's moved." "Has she?" = “Taşındı.” “Öyle mi?”
+[dene]
+sec|Boşluğu hangi cümle açar?|{Little is known.}|{A little is known.};{Much is known.};{Everything is known.}|{a} yok
+sec|{"They won." "___?"} (öyle mi)|{Did they}|{Do they};{Were they};{Have it}|yankı sorusu
+[test]
+sirala|“Ne yazık ki sütümüz bitti.”|{I'm afraid we have run out of milk.}|{off}|{run out of}
+esle|Adımı kalıbıyla eşleştir.|alan={Much has been written};boşluk={However, little is known};amaç={This paper aims to};yöntem={I shall mark them all}||Giriş
+dinle|{Much has been written about socks.}|Çoraplar üzerine çok şey yazıldı.|Çorapların üstünde yazı var.;Çok çorap satıldı.;Çorap üzerine hiç yazılmadı.|{much}
+
+@ 2
+tablo: The ladder of claims|Fiil;Gücü|{prove};kanıtlar|{show};gösterir|{suggest};işaret eder|{may};olabilir
+tablo: Answering a reviewer|İş;Kalıp|teşekkür;{We thank the reviewer for this point.}|değişiklik;{We have added a table.}|ayrı görüş;{We respectfully disagree.}
+anlat: Kuru rapor dili, sıcak bir öğleden sonra (bu ders için yazıldı):
+oku: Method. One uncle, one armchair, one hour after lunch. = Yöntem. Bir amca, bir koltuk, öğle yemeğinden bir saat sonra.
+oku: The uncle stated that he was only resting his eyes. = Amca yalnız gözlerini dinlendirdiğini belirtti.
+oku: Results. His breathing became slower, and then louder. = Bulgular. Soluk alışı önce yavaşladı, sonra gürültülendi.
+oku: When the television was switched off, he said at once, "I was watching that." = Televizyon kapatılınca hemen “Onu izliyordum,” dedi.
+oku: Discussion. The findings suggest that he was asleep. He disagrees, for two reasons. = Tartışma. Bulgular uyuduğuna işaret ediyor. Kendisi iki nedenle katılmıyor.
+oku: The experiment has been replicated every Sunday since 1994. = Deney 1994ʼten beri her pazar yinelenmiştir.
+anlat: {suggest} burada kusursuz seçilmiştir: Kanıt güçlüdür, ama denek karşı çıkıyordur. Raporun ciddiyeti hiç bozulmaz; {replicated} sözcüğü bir aile alışkanlığını bilime çevirir.
+yanlis: {His breathing became slowly.}|{His breathing became slower.}|{become} + sıfat
+yanlis: {every Sunday since three years}|{every Sunday for three years}|süre: {for}
+soz: armchair = koltuk
+soz: rest = dinlenmek, dinlendirmek; kalan
+soz: state = belirtmek; durum
+soz: switch off = (aygıtı) kapatmak
+soz: asleep = uykuda
+soz: disagree = katılmamak, aynı görüşte olmamak
+soz: experiment = deney
+orn: Switch off the lights, please. = Işıkları kapat lütfen.
+orn: The baby is asleep. = Bebek uyuyor.
+orn: I disagree with you. = Sana katılmıyorum.
+[dene]
+sec|Rapor neden {prove} demez?|Denek itiraz ediyordur; {suggest} daha ölçülüdür.|Amca uyanıktır.;Deney bir kez yapılmıştır.;Televizyon bozuktur.|güç merdiveni
+sec|{It's getting ___.} (soğuyor)|{colder}|{coldly};{coldest};{colding}|sıfat
+[test]
+sirala|“Işıkları kapat lütfen.”|{Switch off the lights, please.}|{on}|{switch off}
+esle|Bölümü cümlesiyle eşleştir.|{Method}=bir amca, bir koltuk;{Results}=soluk alış;{Discussion}=iki neden;{Replication}=her pazar||Rapor
+dinle|{The baby is asleep.}|Bebek uyuyor.|Bebek uyandı.;Bebek acıktı.;Bebeği uyut.|{asleep}
+
+@ 3
+tablo: Can you count it?|Sözcük;Sayılır mı?|{finding};evet|{evidence};hayır|{research};hayır|{piece of evidence};evet
+tablo: Together does not mean because|Birlikte artanlar;Ortak neden|dondurma ve güneş yanığı;yaz|şemsiye ve ıslak sokak;yağmur
+anlat: Rory bir doğa yasası bulduğuna inanıyor. Priti ortak nedeni arıyor (konuşma bu ders için yazıldı):
+kon: Rory: Whenever I wash the car, it rains. = Ne zaman arabayı yıkasam yağmur yağıyor.
+kon: Priti: That's a correlation. = Bu bir birlikte değişme.
+kon: Rory: I cause rain! = Yağmura ben neden oluyorum!
+kon: Priti: Or you wash it when it's dusty, and it's dusty when it hasn't rained for weeks. = Ya da tozlanınca yıkıyorsun; haftalarca yağmayınca da tozlanıyor.
+kon: Rory: My version is better. = Benim anlatımım daha güzel.
+kon: Priti: Then test it. Wash it every day for a month. = Öyleyse sına. Bir ay boyunca her gün yıka.
+kon: Rory: ... On reflection, it's the dust. = ... Düşününce, neden toz.
+anlat: Priti gizli değişkeni bulur (uzun kuraklık) ve varsayımı sınanabilir kılar. Roryʼnin geri adımı da öğreticidir: Bir savın bedeli bir ay araba yıkamaksa çoğumuz ölçülü konuşuruz.
+yanlis: {two evidences}|{two pieces of evidence}|sayılamaz
+yanlis: {It's raining whenever I wash the car.}|{It rains whenever I wash the car.}|yinelenen: geniş zaman
+soz: cause = neden olmak; neden
+soz: dust = toz
+soz: dusty = tozlu
+soz: on reflection = düşününce
+soz: test = sınamak; sınav
+soz: ice cream = dondurma
+soz: for weeks = haftalarca
+orn: What caused the fire? = Yangına ne neden oldu?
+orn: The shelf is dusty. = Raf tozlu.
+orn: I haven't slept for days. = Günlerdir uyumadım.
+[dene]
+sec|Yağmur ile araba yıkamanın ortak nedeni nedir?|uzun süren kuru hava|Roryʼnin elleri;arabanın rengi;sabun|{it hasn't rained for weeks}
+sec|{We found an important ___ of evidence.}|{piece}|{one};{number};{evidence}|{a piece of}
+[test]
+sirala|“Yangına ne neden oldu?”|{What caused the fire?}|{did}|özne sorusu
+esle|Terimi eşleştir.|{correlation}=birlikte değişme;{causation}=nedensellik;{variable}=değişken;{outlier}=aykırı değer||Ortak neden
+dinle|{I haven't slept for days.}|Günlerdir uyumadım.|Bütün gün uyudum.;Gündüz uyumam.;Dün iyi uyudum.|{for days}
+
+@ 4
+tablo: Shrinking a claim|Boy;Cümle|büyük;{Strangers talk when the clock is broken.}|küçük;{They talked in the three rooms where it was.}
+tablo: Three honest answers|İngilizce;Türkçe|{That's a fair question.};Yerinde bir soru.|{I can only say that ...};Yalnız şunu söyleyebilirim …|{I don't know, but I could find out.};Bilmiyorum, ama öğrenebilirim.
+anlat: Kurul karar verirken Mert koridorda bekler. Araştırması peşini bırakmaz (bu ders için yazıldı):
+oku: They asked Mert to wait in the corridor while they decided. = Karar verirken Mertʼten koridorda beklemesini istediler.
+oku: There was one other chair, and a woman on it with a bucket. = Bir sandalye daha vardı, üstünde kovalı bir kadın.
+oku: The clock on the wall said ten past four. It had said so for some time. = Duvardaki saat dördü on geçeyi gösteriyordu. Bir süredir öyle diyordu.
+oku: Mert looked at the clock. He looked at the woman. He said nothing, because of the method. = Mert saate baktı. Kadına baktı. Yöntem gereği hiçbir şey söylemedi.
+oku: "It's been broken since Easter," she said. "Are you waiting for something nice?" = “Paskalyadan beri bozuk,” dedi kadın. “Güzel bir şey mi bekliyorsunuz?”
+oku: "Room forty-one," he said softly, and took out his notebook. = “Kırk birinci oda,” dedi usulca ve defterini çıkardı.
+anlat: Bozuk saatli dördüncü oda, kurulun kapısının önündedir: Bulgu, savunma sürerken yinelenir. Mertʼin yanıtı kadınınkine uymaz, ama ona sorulmayan bir şeyi söyler: Araştırma bitmemiştir.
+yanlis: {It's broken since Easter.}|{It's been broken since Easter.}|{since} + {have been}
+yanlis: {They asked Mert wait.}|{They asked Mert to wait.}|{ask} + kişi + {to}
+soz: bucket = kova
+soz: because of = … yüzünden, gereği
+soz: for some time = bir süredir
+soz: softly = usulca, yumuşakça
+soz: wait = beklemek
+soz: Easter = Paskalya
+soz: decide = karar vermek
+orn: They asked me to wait. = Benden beklememi istediler.
+orn: We stayed in because of the rain. = Yağmur yüzünden evde kaldık.
+orn: It's been closed for some time. = Bir süredir kapalı.
+[dene]
+sec|{Room forty-one} neden önemlidir?|Kırk odalık araştırmaya yenisi eklenir.|Mertʼin oda numarasıdır.;Saatin yeridir.;Kadının işyeridir.|savunma sürerken bulgu
+sec|{She asked us ___ quiet.}|{to be}|{be};{being};{that be}|{ask} + kişi + {to}
+[test]
+sirala|“Benden beklememi istediler.”|{They asked me to wait.}|{waiting}|{ask} + kişi + {to}
+esle|Yanıtı işiyle eşleştir.|{That's a fair question}=zaman kazanmak;{I can only say that}=savı küçültmek;{I could find out}=yol göstermek;{I don't know}=dürüstlük||Savunma dili
+dinle|{We stayed in because of the rain.}|Yağmur yüzünden evde kaldık.|Yağmura karşın çıktık.;Yağmur içeri girdi.;Yağmur yağmadı.|{because of}
+
+@ 5
+tablo: Where the voice changes|Cümle;Dil|{The author does not mention the woman.};rapor|{It was a Tuesday.};insan|{I bring the bag.};davet
+tablo: Facts nobody measured|Olgu;Türü|{the second bench};yer|{seven o'clock};zaman|{nineteen years};süre|{a paper bag};nesne
+anlat: Yazar bir gün gerçekten meydana gider (bu ders için yazıldı):
+oku: The author went in April, on a Tuesday, at ten to seven. = Yazar nisanda, bir salı günü, yediye on kala gitti.
+oku: It had rained. The second bench was dry. = Yağmur yağmıştı. İkinci bank kuruydu.
+oku: An old man in a good suit was sitting at one end of it, with a paper bag on his knee. = Bir ucunda iyi takım elbiseli yaşlı bir adam oturuyordu, dizinde bir kesekâğıdıyla.
+oku: Neither of them said the word "reviewer". = İkisi de “hakem” sözcüğünü söylemedi.
+oku: At seven he held out the bag, and she took a handful, and they waited. = Yedide adam keseyi uzattı, kadın bir avuç aldı ve beklediler.
+oku: At twelve minutes past, one sparrow. = On iki geçe, bir serçe.
+oku: "Write that down," he said. = “Bunu yazın,” dedi.
+anlat: Adsızlık kuralı bozulmaz: Kimse kim olduğunu söylemez, ama kuru bank yetmiştir. {At twelve minutes past, one sparrow} fiilsiz bir gözlem notudur ve öykünün en sevinçli cümlesidir. Tek serçe bir eğilim değildir; ama bir veridir.
+yanlis: {Neither of them didn't say it.}|{Neither of them said it.}|{neither} zaten olumsuz
+yanlis: {at ten before seven}|{at ten to seven}|… kala: {to}
+soz: suit = takım elbise
+soz: knee = diz
+soz: handful = avuç dolusu
+soz: hold out = uzatmak
+soz: neither of them = ikisi de (olumsuz)
+soz: ten to seven = yediye on kala
+soz: dry = kuru; kurutmak
+orn: Neither of us can swim. = İkimiz de yüzemeyiz.
+orn: It's a quarter to nine. = Dokuza çeyrek var.
+orn: He held out his hand. = Elini uzattı.
+[dene]
+sec|Yazar adamı nasıl tanır?|bank, saat ve kesekâğıdından|adından;sesinden;fotoğrafından|kuru bank
+sec|{Neither of them ___ early.}|{came}|{didn't come};{not came};{don't come}|olumlu fiil
+[test]
+sirala|“İkimiz de yüzemeyiz.”|{Neither of us can swim.}|{both}|{neither of}
+esle|Saati eşleştir.|{ten to seven}=6.50;{ten past seven}=7.10;{a quarter to nine}=8.45;{half past six}=6.30||Meydandaki saat
+dinle|{He held out his hand.}|Elini uzattı.|Elini sakladı.;Elini yıkadı.;Elini kaldırdı.|{hold out}
+
+@ 6
+tablo: Two trays in one freezer|Süt;Sonuç|kaynar konan;önce dondu|soğuk konan;sonra dondu
+tablo: The career of a question|Yıl;Nerede?|1963;okulun buzluğunda|1969;bilim dergisinde
+kultur: İyi bir soru bazen dondurma kokar. 1963ʼte Tanzanyaʼda Erasto Mpemba adlı bir öğrenci, buzlukta yer kapmak için sütünü soğutmadan, kaynar kaynar koydu. Bir buçuk saat sonra onunki donmuştu, arkadaşınınki ise hâlâ sulu! Öğretmeni inanmadı, sınıf güldü. Mpemba vazgeçmedi: Okula konuşmaya gelen fizikçi Denis Osborneʼa aynı soruyu sordu. Osborne da ona inanmadı, ama laboratuvara dönünce denetti. 1969ʼda ikisi birlikte tek sözcük başlıklı bir makale yayımladı: {Cool?} Sıcak su gerçekten, hem de her koşulda önce donar mı? Tartışma sürüyor. Yani soru, sorulduğu günkü kadar sıcak.
+anlat: Bir okul mutfağında öğrenci ile öğretmeni (konuşma ve kişiler düşseldir, bu ders için yazıldı):
+kon: Pupil: Sir, why did mine freeze first? = Hocam, benimki neden önce dondu?
+kon: Teacher: It didn't. = Donmadı.
+kon: Pupil: It's in my hand, sir. = Elimde, hocam.
+kon: Teacher: You must have mixed up the trays. = Kapları karıştırmış olmalısın.
+kon: Pupil: Shall we do it again? = Yeniden yapalım mı?
+kon: Teacher: We haven't got time. = Vaktimiz yok.
+kon: Pupil: It only takes an hour. Less, if it's hot. = Yalnız bir saat sürüyor. Sıcaksa daha az.
+kon: Teacher: ... Bring me a spoon. = ... Bana bir kaşık getir.
+anlat: Öğretmen olguyu kurala uydurmaya çalışır: {You must have mixed up} güçlü bir tahmindir, kanıt değil. Öğrenci bağırmaz, yinelemeyi önerir ve savını şakasının içine koyar. Kaşık, açık zihnin en küçük aletidir.
+yanlis: {It freezed first.}|{It froze first.}|düzensiz fiil: {froze}
+yanlis: {You must have mix them up.}|{You must have mixed them up.}|{must have} + 3. biçim
+soz: freeze = donmak, dondurmak (froze, frozen)
+soz: boil = kaynatmak, kaynamak
+soz: mix up = (birbirine) karıştırmak
+soz: spoon = kaşık
+soz: tray = tepsi; (buz) kabı
+soz: take = (süre) sürmek; almak
+soz: pupil = öğrenci (okul)
+orn: The lake froze last night. = Göl dün gece dondu.
+orn: It takes an hour by train. = Trenle bir saat sürüyor.
+orn: I always mix up their names. = Adlarını hep karıştırırım.
+[dene]
+sec|Mpembaʼnın sorusu makaleye kaç yıl sonra dönüştü?|altı|bir;on iki;otuz|1963–1969
+sec|{You must have ___ your keys.}|{lost}|{lose};{losing};{loss}|{must have} + 3. biçim
+[test]
+sirala|“Trenle bir saat sürüyor.”|{It takes an hour by train.}|{with}|{it takes}
+esle|Fiili 3. biçimiyle eşleştir.|{freeze}={frozen};{take}={taken};{write}={written};{sew}={sewn}||Düzensizler
+dinle|{I always mix up their names.}|Adlarını hep karıştırırım.|Adlarını hiç bilmem.;Adlarını yazdım.;Adlarını kim koydu?|{mix up}
+
+@ 7|Dinleme|Who claims too much?
+anlat: Radyoda küçük bir yarışma: Üç öğrenci birer cümlelik araştırma sunuyor. Dinle ve karar ver: Kim verinin taşıyabileceğinden fazlasını söylüyor? (Bu ders için yazıldı.)
+kon: Host: Three students, one minute each. Who claims too much? = Üç öğrenci, birer dakika. Kim fazlasını savunuyor?
+kon: Voice one: I asked ten people in my street about sleep. This proves that the whole country is tired. = Sokağımda on kişiye uykuyu sordum. Bu, bütün ülkenin yorgun olduğunu kanıtlıyor.
+kon: Voice two: I asked ten people in my street. Eight of them said that they were tired. I should like to ask more. = Sokağımda on kişiye sordum. Sekizi yorgun olduğunu söyledi. Daha çok kişiye sormak isterim.
+kon: Voice three: I was going to ask ten people, but they were all asleep. = On kişiye soracaktım, ama hepsi uyuyordu.
+kon: Caller: Voice one claims too much. Voice two is right. = Birinci ses fazlasını savunuyor. İkincisi haklı.
+kon: Host: And voice three? = Ya üçüncüsü?
+kon: Caller: Voice three has the best data. = En iyi veri üçüncüsünde.
+soz: country = ülke; kır
+soz: whole = bütün, tüm
+soz: tired = yorgun
+soz: street = sokak, cadde
+soz: should like to = … -mek isterim
+soz: be going to = … -ecek olmak, niyetlenmek
+soz: data = veri
+soz: sleep = uyku; uyumak
+tablo: Say it in proportion|İngilizce;Türkçe|{eight out of ten};onda sekizi|{most of them};çoğu|{some of them};bir bölümü|{none of them};hiçbiri
+tablo: Three voices, three sizes|Ses;Savın boyu|birinci;bütün ülke|ikinci;bir sokak|üçüncü;uyuyan on kişi
+anlat: Birinci ses {prove} ile {the whole country} arasında bir uçurum atlar. İkincisi hem sayıyı hem isteğini söyler. Üçüncüsü soru soramamıştır, ama olgu gözünün önündedir: Şaka gibi görünen, gözlemin ta kendisidir.
+yanlis: {eight people from ten}|{eight people out of ten}|onda sekiz: {out of}
+yanlis: {I was going ask them.}|{I was going to ask them.}|{going to}
+orn: Nine out of ten people agree. = Onda dokuzu aynı görüşte.
+orn: I was going to call you. = Seni arayacaktım.
+orn: It rained the whole day. = Bütün gün yağmur yağdı.
+anlat: Dinleme görevi: İkinci dinleyişte üç sesin fiillerini yaz ({proves, said, were asleep}). Sonra kendi sokağın üzerine üç cümle kaydet: biri fazla büyük, biri tam boyunda, biri şaka gibi ama doğru. Dinleyen hangisinin hangisi olduğunu bulsun.
+[dene]
+sec|Birinci sesin yanlışı nedir?|On kişiden ülkeye atlar.|Sokağı bilmez.;Sayı vermez.;Uykuyu sormaz.|{the whole country}
+sec|“Onda dokuzu” nasıl denir?|{nine out of ten}|{nine from ten};{ten of nine};{nine to ten}|oran
+yaz|“Yorgun” sözcüğünü İngilizce yaz.|{tired}||{tire-d}
+sirala|“Seni arayacaktım.”|{I was going to call you.}|{will}|{was going to}
+dinle|{It rained the whole day.}|Bütün gün yağmur yağdı.|Bütün gece kar yağdı.;Yağmur bir an durdu.;Yağmurlu günleri severim.|{whole}
+[test]
+esle|Oranı eşleştir.|{all of them}=hepsi;{most of them}=çoğu;{some of them}=bir bölümü;{none of them}=hiçbiri||Ölçülü konuş
+sec|İkinci ses neden haklı bulunur?|Bulduğu kadarını söyler.|En uzun konuşandır.;Ülkeyi bilir.;Şaka yapar.|{said that they were tired}
+sirala|“Onda sekizi yorgundu.”|{Eight out of ten were tired.}|{from}|{out of}
+yaz|“Ülke” sözcüğünü İngilizce yaz.|{country}||{count-ry}
+sec|Üçüncü sesin verisi neden “en iyi”dir?|Söz değil, davranıştır.|En çok kişiyi içerir.;Sayısı kesindir.;Radyoda yayımlanmıştır.|{they were all asleep}
+dinle|{None of them came.}|Hiçbiri gelmedi.|Hepsi geldi.;Çoğu gelmedi.;Biri geldi.|{none of them}
+sec|{I ___ like to ask a question.}|{should}|{shall be};{do};{must to}|kibar istek
+sec|En ölçülü sonuç cümlesi hangisidir?|{The results suggest that many people here are tired.}|{This proves that everyone is tired.};{All people are tired.};{Nobody sleeps.}|{suggest}, {here}
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özetteki sözlerden üçünü seç ve onlarla üç cümlelik bir araştırma girişi kur: alan, boşluk, amaç.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Sütümüz bitti;{we've run out of milk}|Sana katılmıyorum;{I disagree with you}|Günlerdir;{for days}|Benden istediler;{they asked me to}|İkimiz de …-meyiz;{neither of us can}|Bir saat sürüyor;{it takes an hour}|Onda sekizi;{eight out of ten}
+anlat: Çeviri tuzağı: Araştırmanın fiili “göstermek” İngilizcede dört yöne gider. Bir şeyi birine göstermek {show}. Parmakla göstermek {point to}. Saatin göstermesi {say}. “Genç gösteriyor” gibi görünmek {look}.
+yanlis: “Genç gösteriyor.” = {She shows young.}|“Genç gösteriyor.” = {She looks young.}|görünmek: {look}
+orn: Show me your hands. = Bana ellerini göster.
+orn: He pointed to the map. = Haritayı gösterdi (parmağıyla).
+orn: My watch says ten past four. = Saatim dördü on geçeyi gösteriyor.
+soz: show = göstermek
+soz: point to = (parmakla) göstermek, işaret etmek
+soz: look = (genç, yorgun …) görünmek; bakmak
+soz: say = (saat, levha) göstermek; söylemek
+oku: The Second Row = İkinci sıra
+oku: Grandad had read that plants grow better if you talk to them. = Dedem, bitkilerin kendileriyle konuşulunca daha iyi büyüdüğünü okumuştu.
+oku: He wanted to be scientific, so he talked to one row of beans and not to the other. = Bilimsel olmak istiyordu; bu yüzden bir sıra fasulyeyle konuştu, öteki sırayla konuşmadı.
+oku: Every evening he told the first row about his day. The second row he only watered. = Her akşam birinci sıraya gününü anlattı. İkinci sırayı yalnız suladı.
+oku: By July there was no difference at all. He wrote it down, and was a little sad. = Temmuza doğru hiçbir fark yoktu. Bunu yazdı ve biraz üzüldü.
+oku: "Grandad," I said, "the second row can hear you." = “Dede,” dedim, “ikinci sıra seni duyuyor.”
+oku: He looked at them for a long time. = Onlara uzun uzun baktı.
+oku: "I'm so sorry," he said, to the second row. = “Çok özür dilerim,” dedi, ikinci sıraya.
+soz: row = sıra, dizi
+soz: plant = bitki; dikmek
+soz: scientific = bilimsel
+soz: difference = fark
+soz: sad = üzgün
+soz: at all = hiç, hiçbir
+soz: July = temmuz
+soz: better = daha iyi
+anlat: Torunun cümlesi kusursuz bir yöntem eleştirisidir: Denetim grubu sesten yalıtılmamıştır! Ama aynı cümle bir de vicdan sorusudur. Dede deneyini düzeltmez, özür diler; artık iki sıra da konuşulanlar arasındadır.
+anlat: Yazma görevi: Evde yapılan küçük, ciddi bir deneyi anlat (kedi, çay, saat, komşu); on–on iki İngilizce cümle. Yöntemde bir hata olsun ve onu bir çocuk bulsun. Sonuç bilimsel olarak boşa gitsin, insanca bir kazanç bıraksın. “Göstermek”in en az iki İngilizce karşılığını kullan.
+[dene]
+sec|Deneyin hatası nedir?|İkinci sıra da sesi duyuyordur.|Fasulye yanlış bitkidir.;Su azdır.;Dede sessizdir.|{can hear you}
+sec|“Genç gösteriyor.”|{She looks young.}|{She shows young.};{She points to young.};{She says young.}|görünmek
+sirala|“Haritayı parmağıyla gösterdi.”|{He pointed to the map.}|{showed}|{point to}
+yaz|“Fark” sözcüğünü İngilizce yaz.|{difference}||{differ-ence}
+dinle|{Show me your hands.}|Bana ellerini göster.|Ellerini yıka.;Bana elini ver.;Ellerin soğuk.|{show}
+[test]
+esle|“Göstermek”i eşleştir.|fotoğrafı={show};parmakla yolu={point to};saat={say};yaşını={look}||Dört gösterme
+sec|Dede sonunda neden özür diler?|İkinci sırayı dışarıda bırakmıştır.|Onu sulamamıştır.;Deneyi yarıda kesmiştir.;Fasulyeleri toplamıştır.|{to the second row}
+sirala|“Hiçbir fark yoktu.”|{There was no difference at all.}|{any}|{no ... at all}
+dinle|{You look tired.}|Yorgun görünüyorsun.|Yorgunluktan uyudun.;Bana bak, yorgunum.;Yorgun değilsin.|{look}
+sec|Torunun sözü hem neyi hem neyi eleştirir?|yöntemi ve kabalığı|havayı ve suyu;rengi ve boyu;dedeyi ve nineyi|iki anlam
+yaz|“Bitki” sözcüğünü İngilizce yaz.|{plant}||beş harf
+sec|{I don't like it ___.} (hiç)|{at all}|{at last};{after all};{all in}|pekiştirme
+sec|{The sign ___ "No entry".}|{says}|{shows to};{points};{looks}|levha
+
+@@
+sec|{She asked me ___ the door.}|{to open}|{open};{opening};{opened}|{ask} + kişi + {to}
+esle|Sözcüğü anlamıyla eşleştir.|{bucket}=kova;{spoon}=kaşık;{knee}=diz;{dust}=toz||Yeni sözler
+sirala|“Göl dün gece dondu.”|{The lake froze last night.}|{freezed}|{froze}
+dinle|{We've run out of milk.}|Sütümüz bitti.|Süt almaya koştuk.;Süt döküldü.;Sütü dışarı koy.|{run out of}
+sec|Sıcak sütün önce donduğunu fark eden öğrenci kimdi?|Erasto Mpemba|Denis Osborne;Braj Kachru;William Simpson|1963

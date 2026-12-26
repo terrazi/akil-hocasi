@@ -1,0 +1,287 @@
+@ 1
+tablo: Dil neden değişir?|Neden;Örnek|konu;{სამსახურზე თურქულად ლაპარაკობენ.}|kişi;{ბებია შემოვიდა და ქართულზე გადავიდნენ.}|duygu;{როცა ბრაზობს, ენას იცვლის.}
+tablo: Konuk sözcük ev eki giyer|Görevi;Biçimi|yalın;{დოსტი}|yapan;{დოსტმა}|kime;{დოსტს}
+anlat: İki kardeş sofrada sır saklamak için dil değiştiriyor (konuşma bu ders için yazıldı):
+kon: და: ქართულად თქვი, მამამ არ გაიგოს. = Gürcüce söyle, babam anlamasın.
+kon: ძმა: საჩუქარი სად დამალე? = Armağanı nereye sakladın?
+kon: და: კარადაში, პალტოს ქვეშ. = Dolaba, paltonun altına.
+kon: მამა: შვილებო, პალტო გუშინ ჩავიცვი. = Çocuklar, paltoyu dün giydim.
+kon: ძმა: მამა! ქართული იცი? = Baba! Gürcüce biliyor musun?
+kon: მამა: დედაჩემი მე ქართულად მიყვიროდა. = Annem bana Gürcüce bağırırdı.
+kon: და: და ... საჩუქარი მოგეწონა? = Peki ... armağanı beğendin mi?
+kon: მამა: რომელი საჩუქარი? = Hangi armağan?
+anlat: Baba dili bir duyguyla (azarla) öğrenmiştir ve yıllarca söylememiştir: Edilgin iki dillilik böyledir; anlar ama konuşmaz. Son yanıtı ise iki dilde de aynı nezakettir: Sürprizi bozmaz.
+yanlis: {დოსტი მითხრა.}|{დოსტმა მითხრა.}|konuk sözcük de yapan ekini alır
+yanlis: {მამამ არ გაიგო!} (anlamasın)|{მამამ არ გაიგოს!}|dilek: istek kipi
+soz: კარადა = dolap
+soz: პალტო = palto
+soz: დამალა = sakladı
+soz: ყვირის = bağırıyor
+soz: მოეწონა = beğendi
+soz: და = kız kardeş; ve
+soz: ძმა = erkek kardeş
+orn: ეს წიგნი მომეწონა. = Bu kitabı beğendim.
+orn: ნუ ყვირი, მესმის! = Bağırma, duyuyorum!
+orn: პალტო კარადაშია. = Palto dolapta.
+[dene]
+sec|Baba Gürcüceyi nereden bilir?|annesinden|kurstan;kitaplardan;çocuklarından|{დედაჩემი}
+sec|{დოსტმა} sözcüğündeki {-მა} ne işe yarar?|yapanı gösterir|çoğul yapar;soru sorar;yer bildirir|hâl eki
+[test]
+sirala|“Palto dolapta, armağan masada.”|{პალტო კარადაშია, საჩუქარი მაგიდაზეა.}|{ქვეშ}|{-ში} ve {-ზე}
+esle|Nedeni örneğiyle eşleştir.|konu=iş dili;kişi=odaya giren nine;duygu=öfke;sır=babadan saklamak||Dil değiştirme
+dinle|{ეს წიგნი მომეწონა.}|Bu kitabı beğendim.|Bu kitabı yazdım.;Bu kitabı okumadım.;Bu kitap kimin?|{მომეწონა}
+
+@ 2
+tablo: Göç dilinin üç izi|İz;Ne olur?|donma;eski sözcük yaşar|daralma;ev dili güçlü, resmî dil zayıf|kayma;sözcük komşunun anlamını da taşır
+tablo: {-ებური}: kimin tarzında?|Kök;Sözcük|{ჩვენ};{ჩვენებური}|{თქვენ};{თქვენებური}|{ძველი};{ძველებური}
+anlat: Tiflisʼten bir öğrenci, eski sözcükler peşinde uzak bir köye gelir (bu ders için yazıldı):
+oku: სტუდენტმა წყალი ითხოვა. ბებიამ ისეთი სიტყვით უპასუხა, რომელიც მას მხოლოდ ძველ წიგნში ენახა. = Öğrenci su istedi. Nine ona, yalnız eski bir kitapta gördüğü bir sözcükle yanıt verdi.
+oku: „ეს სიტყვა მკვდარია!“ თქვა სტუდენტმა გაოცებულმა. = “Bu sözcük ölüdür!” dedi öğrenci şaşkınlıkla.
+oku: „ვისთან?“ ჰკითხა ბებიამ. = “Kimin evinde?” diye sordu nine.
+oku: სტუდენტმა რვეული ამოიღო. ბებიამ ჯერ სუპი დაუდგა. = Öğrenci defterini çıkardı. Nine önce önüne çorba koydu.
+oku: საღამოს რვეულში ორმოცი ცოცხალი სიტყვა ეწერა, და ერთი ლაქა, სუპის. = Akşam defterde kırk canlı sözcük yazılıydı, bir de çorba lekesi.
+oku: სტუდენტმა ლაქასაც ნომერი მიაწერა: ორმოცდაერთი. = Öğrenci lekeye de bir numara verdi: kırk bir.
+anlat: {ვისთან?} sorusu bir dilbilim dersidir: Sözcük genel olarak ölmez, belli bir evde ölür ya da yaşar. Nine tanıklığını yemekle birlikte verir; kırk birinci madde de sözcüklerin geçtiği sofradır.
+yanlis: {სტუდენტმა წყალს ითხოვა.}|{სტუდენტმა წყალი ითხოვა.}|geçmişte nesne yalın
+yanlis: {ბებია სუპი დაუდგა.}|{ბებიამ სუპი დაუდგა.}|yapan: {-მ}
+soz: ითხოვა = istedi, rica etti
+soz: გაოცებული = şaşkın
+soz: ვისთან = kimin yanında, kimin evinde
+soz: სუპი = çorba
+soz: სოფელი = köy
+soz: ნომერი = numara; (dergi) sayı
+soz: ორმოცდაერთი = kırk bir
+orn: ვისთან ცხოვრობ? = Kiminle yaşıyorsun?
+orn: ბავშვმა წყალი ითხოვა. = Çocuk su istedi.
+orn: ეს ძველებური სახლია. = Bu, eski tarzda bir ev.
+[dene]
+sec|Nine “Kimin evinde?” derken neyi savunur?|Sözcük onun evinde yaşıyordur.|Ev satılıktır.;Öğrenci yanlış köydedir.;Su kalmamıştır.|{ცოცხალი}
+sec|“eski tarzda” hangisidir?|{ძველებური}|{ძველად};{ძველს};{ჩვენებური}|{-ებური}
+[test]
+sirala|“Çocuk nineden su istedi.”|{ბავშვმა ბებიას წყალი სთხოვა.}|{წყალს}|birinden istemek: {სთხოვა}
+esle|İzi örneğiyle eşleştir.|donma=eski sözcük;daralma=ev konuları;kayma=komşunun anlamı;ödünç=yeni sözcük||Göç dili
+dinle|{ვისთან ცხოვრობ?}|Kiminle yaşıyorsun?|Nerede yaşıyorsun?;Kim yaşıyor burada?;Ne zaman geldin?|{ვისთან}
+
+@ 3
+tablo: {გადა-}: öte yana|Sözcük;Türkçe|{გადასახლება};göç|{გადაცემა};aktarma, yayın|{გადაწერა};kopya etme
+tablo: Kuşaktan kuşağa|Gürcüce;Türkçe|{წინაპარი};ata|{მშობელი};anne ya da baba|{შვილი};çocuk, evlat|{შვილიშვილი};torun
+anlat: Gümrükte bir bavul. İçinde satın alınamayacak bir şey var (konuşma bu ders için yazıldı):
+kon: მებაჟე: ბარგში რა გაქვთ? = Bavulunuzda ne var?
+kon: ქალი: ქვაბი. = Bir tencere.
+kon: მებაჟე: ქვაბი აქაც იყიდება. = Tencere burada da satılıyor.
+kon: ქალი: ასეთი არა. ოთხი თაობის სადილი ამაში იხარშებოდა. = Böylesi satılmaz. Dört kuşağın yemeği bunda pişti.
+kon: მებაჟე: და შიგ რა არის? = Peki içinde ne var?
+kon: ქალი: მიწა. ცოტა, ბაღიდან. = Toprak. Azıcık, bahçeden.
+kon: მებაჟე: მიწის შეტანა აკრძალულია. = Toprak sokmak yasaktır.
+kon: ქალი: ეს მიწა არ არის. ეს სახლია. = Bu toprak değil. Bu, ev.
+kon: მებაჟე: ... „ქვაბი, ერთი.“ გაიარეთ. = ... “Tencere, bir adet.” Geçin.
+anlat: Gümrükçü formda tek bir sözcük yazar ve toprağı görmezden gelir: Kural ile merhamet arasında bir çeviri. {იყიდება} (satılıyor) dükkân vitrinlerinde en çok göreceğin sözcüklerdendir.
+yanlis: {ბარგი რა გაქვთ?}|{ბარგში რა გაქვთ?}|içinde: {-ში}
+yanlis: {ეს სახლი ყიდის.} (satılık)|{ეს სახლი იყიდება.}|satılıyor: {ი-…-ება}
+soz: ქვაბი = tencere
+soz: მიწა = toprak, yer
+soz: იყიდება = satılıyor, satılık
+soz: შეტანა = içeri sokmak
+soz: მებაჟე = gümrükçü
+soz: გაიარა = geçti
+soz: შვილი = çocuk, evlat
+orn: ეს სახლი იყიდება. = Bu ev satılık.
+orn: გაიარეთ, გეთაყვა. = Buyurun, geçin.
+orn: ქვაბი ღუმელზე დგას. = Tencere sobanın üstünde duruyor.
+[dene]
+sec|Gümrükçü forma ne yazar?|yalnız tencereyi|toprağı;dört kuşağı;hiçbir şeyi|{ქვაბი, ერთი}
+sec|Vitrindeki {იყიდება} ne demektir?|satılık|kiralık;kapalı;indirimli|{ყიდვა}
+[test]
+sirala|“Bu eski ev satılık.”|{ეს ძველი სახლი იყიდება.}|{ყიდის}|{იყიდება}
+esle|Kuşağı eşleştir.|{წინაპარი}=ata;{მშობელი}=anne ya da baba;{შვილი}=evlat;{შვილიშვილი}=torun||Aile
+dinle|{გაიარეთ, გეთაყვა.}|Buyurun, geçin.|Bekleyin lütfen.;Durun lütfen.;Dönün lütfen.|{გაიარეთ}
+
+@ 4
+tablo: Kapalı soru, açık soru|Kapalı;Açık|{ბედნიერი იყავით?};{მომიყევით იმ დღეზე.}|{დედა მღეროდა?};{რატომ ჩუმად?}
+tablo: Görüşmenin dört işi|İş;Söz|izin al;{ჩაწერა შეიძლება?}|sor;{მომიყევი ...}|bekle;{...}|teşekkür et;{დიდი მადლობა.}
+anlat: Elif kaydı babasına dinletiyor. Otuzuncu dakikada bir şey saklı (konuşma bu ders için yazıldı):
+kon: ელიფ: მამა, მოუსმინე. ოცდამეათე წუთი. = Baba, dinle. Otuzuncu dakika.
+kon: მამა: არაფერი ისმის. = Hiçbir şey duyulmuyor.
+kon: ელიფ: ხმას აუწიე. = Sesini aç.
+kon: მამა: ... ვიღაც ღიღინებს. = ... Biri mırıldanıyor.
+kon: ელიფ: ბებია. მე ჩაიზე ვიყავი გასული, ჩამწერი კი დამრჩა. = Nine. Ben çay almaya çıkmıştım, kayıt aygıtı açık kalmış.
+kon: მამა: ეს ის სიმღერაა? = O şarkı mı bu?
+kon: ელიფ: სიტყვები არ ახსოვს. მელოდია კი. = Sözlerini anımsamıyor. Ezgisini ise evet.
+kon: მამა: ... მე სიტყვები ვიცი. = ... Ben sözlerini biliyorum.
+anlat: En değerli kayıt, soranın odada olmadığı andır. Şarkı ailede ikiye bölünmüştür: ezgi ninede, sözler babada. Kimse bilmiyordu, çünkü kimse babaya sormamıştı. {ხმას აუწიე}: Kelimesi kelimesine “sese kaldır”.
+yanlis: {ხმა აუწიე.}|{ხმას აუწიე.}|sesini aç: {-ს}
+yanlis: {მე სიმღერას ვიცი.}|{მე სიმღერა ვიცი.}|{ვიცი} nesnesi yalın
+soz: ღიღინებს = mırıldanıyor
+soz: მელოდია = ezgi
+soz: ხმას აუწია = sesini açtı
+soz: ისმის = duyuluyor
+soz: წუთი = dakika
+soz: სიმღერა = şarkı
+soz: ოცდამეათე = otuzuncu
+orn: რადიოს ხმას აუწიე! = Radyonun sesini aç!
+orn: აქ არაფერი ისმის. = Burada hiçbir şey duyulmuyor.
+orn: ეს მელოდია ვიცი. = Bu ezgiyi biliyorum.
+[dene]
+sec|Şarkının sözlerini kim biliyor?|baba|nine;Elif;hiç kimse|{მე სიტყვები ვიცი}
+sec|Açık uçlu soru hangisidir?|{მომიყევით იმ დღეზე.}|{ბედნიერი იყავით?};{დედა მღეროდა?};{ეს თქვენია?}|kapıyı açar
+[test]
+sirala|“Radyonun sesini aç lütfen.”|{რადიოს ხმას აუწიე, გეთაყვა.}|{ხმა}|{ხმას აუწიე}
+esle|Şarkının payını eşleştir.|nine=ezgi;baba=sözler;Elif=kayıt;aygıt=unutulan dakika||Bölünmüş şarkı
+dinle|{აქ არაფერი ისმის.}|Burada hiçbir şey duyulmuyor.|Burada kimse yok.;Burası çok gürültülü.;Burada ne var?|{ისმის}
+
+@ 5
+tablo: Sözcükler hangi sırayla gider?|Sıra;Giden|önce;{ქუჩების სახელები}|sonra;{მეზობლების სახელები}|en son;{რიცხვები}
+tablo: {თვალი} iki yerde|Söz;Türkçe|{თვალებს ხუჭავს};gözlerini yumuyor|{თვალებს ითვლის};ilmekleri sayıyor
+anlat: Torun kursu bitiriyor. Son ödev: yüze kadar saymak (bu ders için yazıldı):
+oku: კურსის ბოლო დღეს მასწავლებელმა გვთხოვა, ასამდე დაგვეთვალა. = Kursun son günü öğretmen bizden yüze kadar saymamızı istedi.
+oku: მე ოცდაერთთან შევჩერდი. ყველას ეგონა, რომ დამავიწყდა. = Ben yirmi birde durakladım. Herkes unuttuğumu sandı.
+oku: არ დამვიწყებია. ხელზე ხელი ვიგრძენი. = Unutmamıştım. Elimin üstünde bir el duydum.
+oku: მერე გავაგრძელე, და ოთხმოცდაცხრამეტთან ისევ გავჩერდი. = Sonra sürdürdüm ve doksan dokuzda yine durdum.
+oku: „ასი?“ მიკარნახა მასწავლებელმა. = “Yüz?” diye fısıldadı öğretmen.
+oku: „ის ჩემს შვილს დავუტოვე,“ ვუთხარი. = “Onu çocuğuma bıraktım,” dedim.
+anlat: Ana öyküde “yüze kadar çıkmam gerek” demişti; şimdi son basamağı bilerek boş bırakır. Ninesinin yirmi birinci basamağı ona bıraktığı gibi. Miras, tamamlanan değil, eksik bırakılan sayıdır.
+yanlis: {ოთხმოცდაათი ცხრა}|{ოთხმოცდაცხრამეტი}|99: seksen artı on dokuz
+yanlis: {მან გვთხოვა, დაგვითვალა.}|{მან გვთხოვა, დაგვეთვალა.}|… -memizi istedi
+soz: ასი = yüz (100)
+soz: ოთხმოცდაცხრამეტი = doksan dokuz
+soz: შეჩერდა = durakladı
+soz: უკარნახა = (ona) fısıldadı, sufle verdi
+soz: კურსი = kurs
+soz: ითვლის = sayıyor
+soz: თვალებს ხუჭავს = gözlerini yumuyor
+orn: ათამდე დაითვალე. = Ona kadar say.
+orn: ბებიაჩემი ოთხმოცდაცხრამეტი წლისაა. = Ninem doksan dokuz yaşında.
+orn: მანქანა კართან შეჩერდა. = Araba kapıda durdu.
+[dene]
+sec|Torun neden “yüz” demez?|Onu çocuğuna bırakır.|Unutmuştur.;Öğretmen kızar.;Ders biter.|{შვილს დავუტოვე}
+sec|{ოთხმოცდაცხრამეტი} hangi sayıdır?|99|89;79;98|80 + 19
+[test]
+sirala|“Gözlerini yum ve ona kadar say.”|{თვალები დახუჭე და ათამდე დაითვალე.}|{გაახილე}|{დათვლა}
+esle|Sayıyı eşleştir.|{ოცდაერთი}=21;{ასი}=100;{ორმოცდაერთი}=41;{ოთხმოცდაცხრამეტი}=99||Basamaklar
+dinle|{მანქანა კართან შეჩერდა.}|Araba kapıda durdu.|Araba yola çıktı.;Arabayı kapıya çek.;Kapı arabaya çarptı.|{შეჩერდა}
+
+@ 6
+tablo: Bir derginin yaşamı|Ne?;Bilgi|kent;Paris|ilk sayı;1948|son sayı;1984|yayıncılar;{კალისტრატე და ნინო სალია}
+tablo: Dergi masası|Gürcüce;Türkçe|{ჟურნალი};dergi|{ნომერი};sayı|{რედაქტორი};yayın yönetmeni|{ავტორი};yazar
+kultur: Uzaktaki Gürcüce yalnız mutfakta yaşamadı; bir ara Parisʼte bir dergi masasında oturdu. 1948ʼde göçmen bir çift, Kalistrat ile Nino Salia, “Kartliʼnin Yazgısı” adlı bir dergi çıkarmaya başladı. Adını Nikoloz Barataşviliʼnin şiirinden aldılar. İlk yıllar yalnız Gürcüceydi; 1957ʼden sonra Fransızcaya, İngilizceye, Almancaya da kapı açıldı. Böylece birbirini hiç görmemiş araştırmacılar aynı sayfalarda buluştu. Dergi 1984ʼe dek sürdü: otuz altı yıl, iki imza! Bir dilin uzakta ayakta kalması için kalabalık gerekmeyebilir; bazen inatçı bir masa yeter.
+anlat: Düşsel bir göçmen çiftin mutfağı, dergi baskıya girecek (konuşma ve kişiler bu ders için yazıldı):
+kon: ცოლი: ახალი ნომერი მზადაა? = Yeni sayı hazır mı?
+kon: ქმარი: ერთი გვერდი ცარიელია. = Bir sayfa boş.
+kon: ცოლი: ვინ დააგვიანა? = Kim gecikti?
+kon: ქმარი: პროფესორმა ტოკიოდან. წერს, რომ თოვლია და ფოსტა არ მუშაობს. = Tokyoʼdaki profesör. Kar yağdığını, postanın çalışmadığını yazıyor.
+kon: ცოლი: თუ ფოსტა არ მუშაობს, წერილი როგორ მოვიდა? = Posta çalışmıyorsa mektup nasıl geldi?
+kon: ქმარი: ... = ...
+kon: ცოლი: მისი წერილი დაბეჭდე. ქართულად ძალიან კარგად იტყუება. = Mektubunu bas. Gürcüce çok güzel yalan söylüyor.
+anlat: Kadının ölçütü keskindir: Bir dilde inandırıcı bir özür uydurabiliyorsan o dildesindir. {იტყუება} (yalan söylüyor) burada bir övgüdür ve boş sayfa dolmuştur.
+yanlis: {ვინ დააგვიანდა?}|{ვინ დააგვიანა?}|geciken kişi etken
+yanlis: {ნომერი მზად.}|{ნომერი მზადაა.}|hazır(dır): {-აა}
+soz: ჟურნალი = dergi
+soz: მზად = hazır
+soz: ფოსტა = posta, postane|foto/1f4ee
+soz: დააგვიანა = gecikti, geç kaldı
+soz: იტყუება = yalan söylüyor
+soz: დაბეჭდა = bastı
+soz: პროფესორი = profesör
+orn: სადილი მზადაა! = Yemek hazır!
+orn: ბოდიში, დავაგვიანე. = Özür dilerim, geciktim.
+orn: ფოსტა სად არის? = Postane nerede?
+[dene]
+sec|“Kartliʼnin Yazgısı” dergisi nerede çıkıyordu?|Parisʼte|Tiflisʼte;Berlinʼde;İstanbulʼda|1948–1984
+sec|Kadın profesörün yalanını nereden anlar?|Mektup gelmiştir.|Kar dinmiştir.;Sesinden anlar.;Yazısı kötüdür.|{წერილი როგორ მოვიდა?}
+[test]
+sirala|“Özür dilerim, bugün geciktim.”|{ბოდიში, დღეს დავაგვიანე.}|{მზადაა}|{დაგვიანება}
+esle|Dergi sözcüğünü eşleştir.|{ჟურნალი}=dergi;{ნომერი}=sayı;{გვერდი}=sayfa;{წერილი}=mektup||Dergi masası
+dinle|{სადილი მზადაა!}|Yemek hazır!|Yemek bitti!;Yemek nerede?;Yemek soğudu!|{მზადაა}
+
+@ 7|Yazma|Eve yazılan mektubun üç denemesi
+anlat: Uzak bir kentte yaşayan biri annesine yazıyor. Her denemede mektup biraz daha doğru oluyor (bu ders için yazıldı):
+oku: პირველი ცდა. „დედა, აქ ყველაფერი კარგადაა. ნუ ღელავ.“ = İlk deneme. “Anne, burada her şey yolunda. Kaygılanma.”
+oku: კალამი გაჩერდა. სწორედ ამ სიტყვებზე დაიწყებდა ის ღელვას. = Kalem durdu. Tam da bu sözleri okuyunca kaygılanmaya başlardı.
+oku: მეორე ცდა. „დედა, აქ პური სხვანაირია. სახლები ჩუმია.“ = İkinci deneme. “Anne, burada ekmek başka türlü. Evler sessiz.”
+oku: ეს მართალი იყო, მაგრამ მე იქ არ ვჩანდი. = Bu doğruydu, ama ben orada görünmüyordum.
+oku: მესამე ცდა. „დედა, დღეს მეზობელმა ქვაბი მთხოვა. უკან სავსე დამიბრუნა.“ = Üçüncü deneme. “Anne, bugün komşum benden tencere istedi. Dolu geri verdi.”
+oku: ეს წერილი გავგზავნე. დედამ მხოლოდ ერთი რამ მომწერა: „რით სავსე?“ = Bu mektubu yolladım. Annem yalnız tek bir şey yazdı: “Neyle dolu?”
+soz: ღელავს = kaygılanıyor
+soz: სხვანაირი = başka türlü
+soz: სავსე = dolu
+soz: ცარიელი = boş
+soz: უკან = geri; arkada
+soz: ჩუმი = sessiz
+soz: ჩანს = görünüyor
+soz: მართალი = doğru; haklı
+tablo: Üç deneme|Deneme;Var;Yok|birinci;avuntu;gerçek|ikinci;ayrıntı;yazan kişi|üçüncü;olay ve komşu;açıklama
+tablo: Mektubun kapıları|Başta;Sonda|{ძვირფასო დედა,};{გკოცნი}|{გამარჯობა, ძმაო!};{მალე მოვალ}|{პატივცემულო ბატონო,};{პატივისცემით}
+anlat: Üçüncü denemede “yalnız değilim” sözü hiç geçmez, ama dolu dönen tencere bunu söyler. Annenin sorusu en iyi okur yanıtıdır: Mektup merak uyandırmış, yani konuşma sürecektir.
+yanlis: {ნუ იღელვე!}|{ნუ ღელავ!}|yasak: {ნუ} + şimdiki zaman
+yanlis: {ქვაბი წვნიანი სავსეა.}|{ქვაბი წვნიანით სავსეა.}|neyle dolu: {-ით}
+orn: ჭიქა წყლით სავსეა. = Bardak suyla dolu.
+orn: ნუ ღელავ, მალე მოვალ. = Kaygılanma, yakında gelirim.
+orn: აქედან ზღვა ჩანს. = Buradan deniz görünüyor.
+anlat: Yazma görevi: Uzaktaki birine Gürcüce üç deneme yaz. İlki yalnız avuntu olsun, ikincisi yalnız ayrıntı, üçüncüsü tek bir küçük olay (en çok beş cümle). Üçüncüde duygunun adını hiç yazma. Son olarak karşıdakinin tek satırlık yanıtını da uydur.
+[dene]
+sec|İkinci mektupta ne eksiktir?|yazanın kendisi|yer;ekmek;gerçek|{მე იქ არ ვჩანდი}
+sec|{სავსე} sözcüğünün karşıtı hangisidir?|{ცარიელი}|{ჩუმი};{მართალი};{თბილი}|dolu – boş
+yaz|“Dolu” sözcüğünü Gürcüce yaz.|{სავსე}||{სავ-სე}
+sirala|“Bardak suyla dolu.”|{ჭიქა წყლით სავსეა.}|{წყალი}|neyle: {-ით}
+dinle|{აქედან ზღვა ჩანს.}|Buradan deniz görünüyor.|Denize buradan gidilir.;Deniz çok uzak.;Buradan deniz duyuluyor.|{ჩანს}
+[test]
+esle|Mektubun başını sonuyla eşleştir.|{ძვირფასო დედა}={გკოცნი};{პატივცემულო ბატონო}={პატივისცემით};{გამარჯობა, ძმაო}={მალე მოვალ};{ბებო}={მომენატრე}||Mektup
+sec|“Kaygılanma!”|{ნუ ღელავ!}|{ნუ იღელვე!};{არ ღელავს!};{იღელვე!}|{ნუ}
+sirala|“Kaygılanma, yakında gelirim.”|{ნუ ღელავ, მალე მოვალ.}|{წავალ}|{მალე}
+yaz|“Boş” sözcüğünü Gürcüce yaz.|{ცარიელი}||{ცარი-ელი}
+sec|Dolu dönen tencere neyi söyler?|Komşuyla dostluk kurulmuştur.|Tencere eskidir.;Komşu gitmiştir.;Yemek kötüdür.|olay duyguyu taşır
+dinle|{აქ ყველაფერი კარგადაა.}|Burada her şey yolunda.|Burada hiçbir şey yok.;Burası çok uzak.;Herkes burada.|{კარგადაა}
+sec|Anne neden “Neyle dolu?” diye sorar?|Artık merak ediyordur.|Kızmıştır.;Mektubu okumamıştır.;Tencereyi geri ister.|{რით?}
+sec|Resmî mektup nasıl biter?|{პატივისცემით}|{გკოცნი};{ხო};{გენაცვალე}|saygılarımla
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özetteki sözleri uzaktaki birine telefonda söyler gibi oku; her birinden sonra yanıtını hayal et.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Beğendim;{მომეწონა}|Kiminle yaşıyorsun?;{ვისთან ცხოვრობ?}|Satılık;{იყიდება}|Sesini aç;{ხმას აუწიე}|Yüze kadar;{ასამდე}|Özür dilerim, geciktim;{ბოდიში, დავაგვიანე}|Kaygılanma;{ნუ ღელავ}
+anlat: Çeviri tuzağı: Göçün fiili “dönmek”tir ve Gürcücede dört yöne ayrılır. Eve, geri dönmek {დაბრუნება}. Yüzünü, arkasını dönmek {შემობრუნება}. Kendi ekseninde dönmek {ბრუნვა}. Başka bir şeye dönmek, dönüşmek {ქცევა}.
+yanlis: “Dünya dönüyor.” = {დედამიწა ბრუნდება.}|“Dünya dönüyor.” = {დედამიწა ბრუნავს.}|ekseninde: {ბრუნვა}
+orn: სახლში გვიან დავბრუნდი. = Eve geç döndüm.
+orn: შემობრუნდი და შემომხედე. = Dön ve bana bak.
+orn: წყალი ყინულად იქცა. = Su buza döndü.
+soz: დაბრუნდა = geri döndü
+soz: შემობრუნდა = (bu yana) döndü
+soz: ბრუნავს = (ekseninde) dönüyor
+soz: იქცა = … hâline döndü, dönüştü
+oku: გასაღები = Anahtar
+oku: ბაბუამ გასაღები თან წაიღო, როცა სოფლიდან წავიდა. = Dedem köyden giderken anahtarı yanına aldı.
+oku: ორმოცდაათი წელი ის ჩვენს კედელზე ეკიდა. ვიცოდით: ეს სახლია. = Elli yıl duvarımızda asılı durdu. Biliyorduk: O, evdi.
+oku: შარშან იქ ჩავედი. სახლი იდგა, კარზე კი საკეტი აღარ იყო. = Geçen yıl oraya gittim. Ev duruyordu, kapıda ise artık kilit yoktu.
+oku: „საკეტი რად გვინდა?“ თქვა ქალმა, რომელიც იქ ცხოვრობდა. „სულ ვიღაცას ველოდებით.“ = “Kilidi ne yapalım?” dedi orada yaşayan kadın. “Hep birini bekliyoruz.”
+oku: გასაღები მაგიდაზე დავუდე. აიღო და გაეცინა. = Anahtarı masaya, önüne koydum. Eline aldı ve gülmeye başladı.
+oku: „აჰა, სად ყოფილა! ერთი წელი ფანჯრიდან დავდიოდით.“ = “Hah, demek oradaymış! Bir yıl pencereden girip çıktık.”
+soz: გასაღები = anahtar|foto/1f511
+soz: საკეტი = kilit|foto/1f512
+soz: ეკიდა = asılıydı
+soz: თან წაიღო = yanına aldı
+soz: გაეცინა = gülesi geldi, gülmeye başladı
+soz: ყინული = buz
+soz: ჩავიდა = (oraya) vardı, indi
+soz: ორმოცდაათი = elli
+anlat: Bir aile için kutsal olan anahtar, öteki aile için pencereden girilen bir yıldır. İki anı da doğrudur ve ikisi de aynı masada güler. Kilidi olmayan kapı, dönüşün artık anahtar gerektirmediğini söyler.
+anlat: Yazma görevi: Taşınan bir ailenin yanında götürdüğü bir nesneyi (zil, kapı kolu, saksı) ve geride kalanların onsuz ne yaptığını anlat. On–on iki cümle; iki taraf da haklı olsun, son söz gülümsetsin. “Dönmek”in en az iki Gürcüce karşılığını kullan.
+[dene]
+sec|Kadın bir yıl eve nereden girip çıkmış?|pencereden|bahçeden;arka kapıdan;damdan|{ფანჯრიდან}
+sec|“Su buza döndü.”|{წყალი ყინულად იქცა.}|{წყალი ყინულად დაბრუნდა.};{წყალი ყინული ბრუნავს.};{წყალი ყინულს შემობრუნდა.}|dönüşmek
+sirala|“Dün eve geç döndüm.”|{გუშინ სახლში გვიან დავბრუნდი.}|{ადრე}|{დაბრუნება}
+yaz|“Anahtar” sözcüğünü Gürcüce yaz.|{გასაღები}||{გასაღ-ები}
+dinle|{შემობრუნდი და შემომხედე.}|Dön ve bana bak.|Git ve ona bak.;Dur ve dinle.;Geri dönme.|{შემობრუნდი}
+[test]
+esle|“Dönmek”i eşleştir.|eve={დაბრუნება};bana doğru={შემობრუნება};ekseninde={ბრუნვა};buza={ქცევა}||Dört dönüş
+sec|Evde neden artık kilit yoktur?|Hep birini bekliyorlardır.|Kilit pahalıdır.;Kapı kırıktır.;Köy boştur.|{სულ ვიღაცას ველოდებით}
+sirala|“Anahtar duvarda asılıydı.”|{გასაღები კედელზე ეკიდა.}|{იდგა}|{ეკიდა}
+dinle|{დედამიწა ბრუნავს.}|Dünya dönüyor.|Dünya yuvarlak.;Toprak ıslak.;Dünya büyük.|{ბრუნავს}
+sec|Anahtar dedenin ailesi için neydi?|evin kendisi|bir süs;bir armağan;bir şaka|{ეს სახლია}
+yaz|“Buz” sözcüğünü Gürcüce yaz.|{ყინული}||{ყინ-ული}
+sec|{ორმოცდაათი} hangi sayıdır?|50|40;60;45|40 + 10
+sec|Öykü neden gülerek biter?|Aynı nesnenin iki öyküsü buluşur.|Anahtar kırılır.;Kadın yalan söyler.;Ev yıkılır.|{გაეცინა}
+
+@@
+sec|{ჭიქა ___ სავსეა.} (sütle)|{რძით}|{რძე};{რძეს};{რძეზე}|neyle: {-ით}
+esle|Sözcüğü anlamıyla eşleştir.|{ქვაბი}=tencere;{საკეტი}=kilit;{ჟურნალი}=dergi;{კარადა}=dolap||Yeni sözler
+sirala|“Bu ezgiyi çok iyi biliyorum.”|{ეს მელოდია ძალიან კარგად ვიცი.}|{მელოდიას}|{ვიცი} nesnesi yalın
+dinle|{ბოდიში, დავაგვიანე.}|Özür dilerim, geciktim.|Özür dilerim, unuttum.;Neden geciktin?;Erken geldim.|{დავაგვიანე}
+sec|1948ʼde Parisʼte çıkmaya başlayan Gürcü dergisini kimler kurdu?|Kalistrat ve Nino Salia|İlia Çavçavadze ve arkadaşları;Marjory Wardrop;Akaki Şanidze|“Kartliʼnin Yazgısı”

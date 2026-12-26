@@ -1,0 +1,291 @@
+@ 1
+tablo: Bir girişin iki cümlesi|Biliyoruz;Bilmiyoruz|{ეს საკითხი შესწავლილია.};{თუმცა უცნობია, როგორ იცვლება.}|{ბევრი დაიწერა.};{თუმცა არავის უკითხავს, რატომ.}
+tablo: Boşluğun gücü|Tür;Güç|hiç bakılmamış;zayıf|çelişkili bulgular;güçlü|yanlış yerde aranmış;en güçlü
+anlat: İyi bir araştırma mutfakta da başlayabilir. Luka annesine projesini anlatıyor (konuşma bu ders için yazıldı):
+kon: ლუკა: მე კვლევას ვატარებ. = Araştırma yürütüyorum.
+kon: დედა: რის კვლევას? = Neyin araştırmasını?
+kon: ლუკა: კარგადაა შესწავლილი, სად სძინავს კატას დღისით. = Kedinin gündüz nerede uyuduğu iyi incelenmiştir.
+kon: დედა: და რა არის უცნობი? = Peki bilinmeyen ne?
+kon: ლუკა: სად მიდის ღამით. = Gece nereye gittiği.
+kon: დედა: შეიძლება პასუხი იყოს „არსად“? = Yanıt “hiçbir yere” olabilir mi?
+kon: ლუკა: შეიძლება. ამიტომაა კარგი კითხვა. = Olabilir. O yüzden iyi bir soru.
+kon: დედა: მაშ, ხვალ სკოლაში დაგაგვიანდება. = Öyleyse yarın okula geç kalacaksın.
+kon: ლუკა: ეს კვლევის შეზღუდვაა. = O, araştırmanın sınırlılığı.
+anlat: Anne üç sınavın ikincisini uygular: Yanıt “hayır” da olabilir mi? Luka boşluğu da, sınırlılığı da adıyla söyler. {კვლევას ატარებს}: Araştırma “yürütülür”.
+yanlis: {კატა სძინავს.}|{კატას სძინავს.}|uyuyan: {-ს}
+yanlis: {მე კვლევა ვატარებ.}|{მე კვლევას ვატარებ.}|şimdiki zamanda nesne: {-ს}
+soz: ატარებს = yürütüyor; taşıyor
+soz: სძინავს = uyuyor
+soz: ღამით = geceleyin
+soz: დღისით = gündüzün
+soz: არსად = hiçbir yerde, hiçbir yere
+soz: შეიძლება = olabilir, mümkün
+soz: უცნობი = bilinmeyen, yabancı
+orn: ბავშვს სძინავს, ჩუმად! = Çocuk uyuyor, sessiz olun!
+orn: ღამით აქ სიჩუმეა. = Geceleyin burası sessiz.
+orn: დღეს არსად მივდივარ. = Bugün hiçbir yere gitmiyorum.
+[dene]
+sec|Lukaʼnın sorusu neden iyidir?|Yanıtı “hayır” da olabilir.|Yanıtı bellidir.;Kedi konuşur.;Annesi istemiştir.|{არსად}
+sec|“Çocuk uyuyor.”|{ბავშვს სძინავს.}|{ბავშვი სძინავს.};{ბავშვმა სძინავს.};{ბავშვის სძინავს.}|uyuyan: {-ს}
+[test]
+sirala|“Bugün hiçbir yere gitmiyorum.”|{დღეს არსად მივდივარ.}|{სადღაც}|{არსად}
+esle|Boşluğu gücüyle eşleştir.|hiç bakılmamış=zayıf;çelişkili=güçlü;yanlış yerde aranmış=en güçlü;yanıtı belli=soru değil||Boşluk
+dinle|{ღამით აქ სიჩუმეა.}|Geceleyin burası sessiz.|Gece burası kalabalık.;Bu gece gelirim.;Burada gece yok.|{ღამით}
+
+@ 2
+tablo: Güç merdiveni|Fiil;Gücü|{ამტკიცებს};kanıtlıyor|{აჩვენებს};gösteriyor|{მიუთითებს};işaret ediyor|{შესაძლოა};olabilir
+tablo: Hakeme yanıt|Adım;Kalıp|teşekkür;{გმადლობთ შენიშვნისთვის.}|değişiklik;{ტექსტი შესწორებულია.}|gerekçe;{ვერ დავეთანხმებით, რადგან ...}
+anlat: Yöntem, bulgu, varsayım … Bir ninenin mutfak deneyi (bu ders için yazıldı):
+oku: მეთოდი: ბებიამ ორი ჭიქა ჩაი დადგა, ერთი ფანჯარასთან, ერთი ღუმელთან. = Yöntem: Ninem iki bardak çay koydu, biri pencerenin yanına, biri sobanın yanına.
+oku: გაზომვა: ყოველ ხუთ წუთში, თითით. = Ölçme: beş dakikada bir, parmakla.
+oku: შედეგი: ფანჯარასთან ჩაი ოც წუთში გაცივდა. ღუმელთან ჭიქა ცარიელი აღმოჩნდა. = Bulgu: Pencerenin yanındaki çay yirmi dakikada soğudu. Sobanın yanındaki bardak boş çıktı.
+oku: ჰიპოთეზა: ბაბუა. = Varsayım: dedem.
+oku: შემოწმება: ბაბუას ცხელი ჩაი უყვარს, და ღუმელთან მისი სათვალე იპოვეს. = Sınama: Dedem sıcak çayı sever ve sobanın yanında gözlüğü bulundu.
+oku: დასკვნა: ექსპერიმენტი უნდა გავიმეოროთ, სამი ჭიქით. = Sonuç: Deneyi yinelemeliyiz, üç bardakla.
+anlat: Rapor dili ciddidir, konu bir bardak çaydır; gülme bu aralıktan doğar. Yine de her adım doğrudur: Beklenmedik bulgu çöpe atılmaz, yeni bir varsayım doğurur. Üçüncü bardak hem yöntem hem sevgidir.
+yanlis: {ყოველი ხუთი წუთში}|{ყოველ ხუთ წუთში}|{-ში} önünde {-ი} düşer
+yanlis: {ბაბუა ჩაი უყვარს.}|{ბაბუას ჩაი უყვარს.}|seven: {-ს}
+soz: ღუმელი = soba, fırın
+soz: გაცივდა = soğudu
+soz: ექსპერიმენტი = deney
+soz: გაიმეორა = yineledi
+soz: ყოველ = her
+soz: აღმოჩნდა = (… olduğu) ortaya çıktı
+soz: შემოწმება = sınama, denetleme
+orn: ჩაი გაცივდა. = Çay soğudu.
+orn: ყოველ დილით ვვარჯიშობ. = Her sabah spor yapıyorum.
+orn: გაიმეორეთ, გეთაყვა. = Yineleyin lütfen.
+[dene]
+sec|Sobanın yanındaki bardak neden boştur?|Dede çayı içmiştir.|Bardak kırılmıştır.;Çay hiç konmamıştır.;Kedi devirmiştir.|{სათვალე}
+sec|En zayıf sav hangi sözcükle kurulur?|{შესაძლოა}|{ამტკიცებს};{აჩვენებს};{მიუთითებს}|olabilir
+[test]
+sirala|“Beş dakikada bir bak.”|{ყოველ ხუთ წუთში ნახე.}|{ყოველი}|{-ში}
+esle|Başlığı içeriğiyle eşleştir.|{მეთოდი}=iki bardak;{შედეგი}=biri boş;{ჰიპოთეზა}=dede;{დასკვნა}=üç bardak||Mutfak deneyi
+dinle|{ჩაი გაცივდა.}|Çay soğudu.|Çay hazır.;Çay bitti.;Çay çok sıcak.|{გაცივდა}
+
+@ 3
+tablo: Makalenin parçaları|Gürcüce;Türkçe|{ანოტაცია};özet|{შესავალი};giriş|{მეთოდი};yöntem|{დანართი};ek
+tablo: {დაცვა}: korumak ve savunmak|Söz;Türkçe|{ტყის დაცვა};ormanı koruma|{დისერტაციის დაცვა};tez savunması
+anlat: Danışman, öğrencinin anahtar sözcük listesine bakıyor (konuşma bu ders için yazıldı):
+kon: ხელმძღვანელი: საკვანძო სიტყვა რამდენი გაქვს? = Kaç anahtar sözcüğün var?
+kon: სტუდენტი: ოცდაშვიდი. = Yirmi yedi.
+kon: ხელმძღვანელი: ხუთი. = Beş.
+kon: სტუდენტი: მაგრამ ყველა მნიშვნელოვანია! = Ama hepsi önemli!
+kon: ხელმძღვანელი: შენს სახლს რამდენი კარი აქვს? = Evinin kaç kapısı var?
+kon: სტუდენტი: ერთი. = Bir.
+kon: ხელმძღვანელი: და მეგობრები მაინც გპოულობენ. = Arkadaşların yine de seni buluyor.
+kon: სტუდენტი: ... ოთხს დავტოვებ. და ერთ ფანჯარას. = ... Dört tane bırakırım. Bir de pencere.
+anlat: Öğrencinin son sözü eğretilemeyi sürdürür: dört kapı ve bir pencere, yani beş. Anahtar sözcük metni anlatmaz, bulunmasını sağlar. {ყველა მნიშვნელოვანია}: {ყველა} ile fiil tekildir.
+yanlis: {სახლი ერთი კარი აქვს.}|{სახლს ერთი კარი აქვს.}|sahip olan: {-ს}
+yanlis: {ყველა სიტყვა მნიშვნელოვანი არიან.}|{ყველა სიტყვა მნიშვნელოვანია.}|{ყველა} + tekil
+soz: მნიშვნელოვანი = önemli
+soz: მაინც = yine de
+soz: ოცდაშვიდი = yirmi yedi
+soz: ტყე = orman
+soz: კარი = kapı
+soz: დაცვა = koruma; savunma
+soz: ხელმძღვანელი = danışman, yönetici
+orn: ეს ძალიან მნიშვნელოვანი კითხვაა. = Bu çok önemli bir soru.
+orn: წვიმს, მაგრამ მაინც მივდივარ. = Yağmur yağıyor, ama yine de gidiyorum.
+orn: ტყე უნდა დავიცვათ. = Ormanı korumalıyız.
+[dene]
+sec|Danışmana göre anahtar sözcük neye benzer?|kapıya|duvara;pencere perdesine;çatıya|bulunmayı sağlar
+sec|{დანართი} nerededir?|yazının sonunda|başlıkta;özette;kapakta|ek
+[test]
+sirala|“Yağmur yağıyor, ama yine de gidiyorum.”|{წვიმს, მაგრამ მაინც მივდივარ.}|{რადგან}|{მაინც}
+esle|Terimi eşleştir.|{ანოტაცია}=özet;{შესავალი}=giriş;{დანართი}=ek;{დაცვა}=savunma||Makale
+dinle|{ტყე უნდა დავიცვათ.}|Ormanı korumalıyız.|Ormana gitmeliyiz.;Orman çok güzel.;Ormanda kaybolduk.|{დაცვა}
+
+@ 4
+tablo: Laliʼnin dört hamlesi|Hamle;Söz|eksiği listele;{დანართში მათი სიაა.}|sınırı önceden yaz;{ეს შეზღუდვა მიწერია.}|karşı varsayımı sına;{შევამოწმე.}|bilmediğini bil;{არ ვიცი.}
+tablo: “Bilmiyorum” demenin üç yolu|Gürcüce;Türkçe|{არ ვიცი.};bilmiyorum|{ჯერ არ ვიცი.};henüz bilmiyorum|{არ ვიცი, მაგრამ შევამოწმებ.};bilmiyorum, ama bakacağım
+anlat: Savunma bitti. Koridorda profesör Laliʼyi durduruyor (konuşma bu ders için yazıldı):
+kon: პროფესორი: ჩემს სოფელშიც არის წყარო. „თამარის“ ჰქვია. = Benim köyümde de bir çeşme var. Adı “Tamarʼınki”.
+kon: ლალი: ოთხმოცდამეერთე! და რატომ თამარის? = Seksen birinci! Peki neden Tamarʼın?
+kon: პროფესორი: თამარი ბებიაჩემი იყო. წყალი პირველმა მან იპოვა. = Tamar ninemdi. Suyu ilk o bulmuş.
+kon: ლალი: ეს უკვე საბუთია! = Bu artık bir kanıt!
+kon: პროფესორი: არა. ეს ბებიას ნაამბობია. = Hayır. Bu, ninemin anlattığı.
+kon: ლალი: ჩავწერ: „ზეპირი წყარო.“ = Yazıyorum: “Sözlü kaynak.”
+kon: პროფესორი: წყარო წყაროს შესახებ. = Kaynak üzerine kaynak.
+anlat: {წყარო} burada iki kez çalışır: su kaynağı ve bilgi kaynağı. Zor soruları soran kişi kendi varsayımını savunma bitene dek saklamıştır; kurulda sormak, kanıt sunmak değildir.
+yanlis: {ოთხმოცი ერთი}|{ოთხმოცდაერთი}|81: {-და-}
+yanlis: {წყალი პირველი იპოვა.}|{წყალი პირველმა იპოვა.}|yapan: {-მა}
+soz: ნაამბობი = anlatılan, anlatı
+soz: ზეპირი = sözlü
+soz: შესახებ = üzerine, hakkında
+soz: ოთხმოცდამეერთე = seksen birinci
+soz: ჰქვია = adı …, … denir
+soz: წყალი = su
+soz: სია = liste
+orn: რა გქვია? = Adın ne?
+orn: წიგნი საქართველოს შესახებ. = Gürcistan üzerine bir kitap.
+orn: ხვალ ზეპირი გამოცდა მაქვს. = Yarın sözlü sınavım var.
+[dene]
+sec|Profesör çeşmenin öyküsünü neden savunmada söylemez?|Kanıt değil, anlatıdır.|Unutmuştur.;Çeşmeyi sevmez.;Köyü bilmez.|{ნაამბობი}
+sec|“… üzerine, hakkında” hangisidir?|{შესახებ}|{შემდეგ};{შორის};{გარეთ}|konu
+[test]
+sirala|“Suyu ilk Tamar buldu.”|{წყალი პირველმა თამარმა იპოვა.}|{თამარი}|yapan: {-მა}
+esle|Hamleyi sözüyle eşleştir.|eksik={მათი სიაა};sınır={შეზღუდვა მიწერია};karşı varsayım={შევამოწმე};bilinmeyen={არ ვიცი}||Savunma
+dinle|{ხვალ ზეპირი გამოცდა მაქვს.}|Yarın sözlü sınavım var.|Yarın yazılı sınav yok.;Dün sınavdan kaldım.;Yarın ders var.|{ზეპირი}
+
+@ 5
+tablo: Rapor ve insan|Başlık;İçinde|{ჰიპოთეზა};yankı sözcük ekler|{შედეგი};ek sözcük yok|{შეზღუდვა};tek gözlem, kayıt yok
+tablo: İnsanlar kaç saniye dinler?|Köy;Süre|söylencesi olan;kırk saniye|söylencesi olmayan;üç saniye
+anlat: Rapor yayımlandı. Araştırmacı bir yıl sonra öteki köye döner (bu ders için yazıldı):
+oku: ერთი წლის შემდეგ მეზობელ სოფელში დავბრუნდი, იქ, სადაც ლეგენდა არ ჰქონდათ. = Bir yıl sonra komşu köye döndüm, söylencesi olmayana.
+oku: ხევთან ბავშვი იდგა და ითვლიდა: „... ოცდათვრამეტი, ოცდაცხრამეტი, ორმოცი.“ = Boğazda bir çocuk durmuş sayıyordu: “... otuz sekiz, otuz dokuz, kırk.”
+oku: „რას აკეთებ?“ ვკითხე. = “Ne yapıyorsun?” diye sordum.
+oku: „ერთმა მეცნიერმა დაწერა, რომ ორმოცი წამი უნდა უსმინო.“ = “Bir bilim insanı yazmış, kırk saniye dinlemek gerekirmiş.”
+oku: ეს არ დამიწერია. მაგრამ არ გამისწორებია. = Ben bunu yazmamıştım. Ama düzeltmedim.
+oku: „და რა ისმის?“ ბავშვმა თითი ტუჩებთან მიიტანა. = “Peki ne duyuluyor?” Çocuk parmağını dudaklarına götürdü.
+anlat: Araştırma, incelediği dünyayı değiştirmiştir: Artık komşu köyün de bir söylencesi var ve kaynağı bilim! Gözlemcinin etkisi raporun hiçbir bölümüne sığmaz. {უნდა უსმინო}: “dinlemelisin”.
+yanlis: {ორმოცი წამი უნდა უსმენ.}|{ორმოცი წამი უნდა უსმინო.}|{უნდა} + istek kipi
+yanlis: {მეცნიერი დაწერა.}|{მეცნიერმა დაწერა.}|yazan: {-მა}
+soz: მეცნიერი = bilim insanı
+soz: გაასწორა = düzeltti
+soz: აკეთებს = yapıyor
+soz: ოცდათვრამეტი = otuz sekiz
+soz: ტუჩი = dudak
+soz: მიიტანა = götürdü, yaklaştırdı
+soz: მეზობელი = komşu
+orn: რას აკეთებ ხვალ? = Yarın ne yapıyorsun?
+orn: ეს შეცდომა გაასწორე. = Bu yanlışı düzelt.
+orn: ექიმს უნდა უსმინო. = Hekimi dinlemelisin.
+[dene]
+sec|Çocuk kırk saniyeyi nereden biliyor?|yanlış anlaşılan rapordan|Vanoʼdan;yankıdan;okuldan|{მეცნიერმა დაწერა}
+sec|Araştırmacı yanlışı neden düzeltmez?|İnsanları dinlemeye götürüyordur.|Çocuktan korkar.;Yanlış olduğunu bilmez.;Vakti yoktur.|{არ გამისწორებია}
+[test]
+sirala|“Hekimi dinlemelisin.”|{ექიმს უნდა უსმინო.}|{უსმენ}|{უნდა} + istek
+esle|Sayıyı eşleştir.|{ოცდათვრამეტი}=38;{ოცდაცხრამეტი}=39;{ორმოცი}=40;{ოცდაერთი}=21||Yankıyı saymak
+dinle|{რას აკეთებ ხვალ?}|Yarın ne yapıyorsun?|Dün ne yaptın?;Yarın nereye gidiyorsun?;Bunu kim yaptı?|{აკეთებ}
+
+@ 6
+tablo: Bir gözlemevinin üç tarihi|Yıl;Olay|1892;küçük teleskop kulesi|1932;gözlemevinin kuruluşu|1937;Kanobili Dağıʼna taşınma
+tablo: Gökyüzüne bakanın sözcükleri|Gürcüce;Türkçe|{ვარსკვლავი};yıldız|{ცა};gök|{ტელესკოპი};teleskop|{ასტრონომი};gökbilimci
+kultur: Boşluk bulmak, bulunmuşun peşinden gitmek: Gürcistanʼın güneybatısındaki Abastumaniʼnin öyküsü tam budur. 1892ʼde gökbilimci Sergey Glazenap, çam ormanlarının içindeki bu dağ kasabasına küçük bir kule kurdu ve teleskobunu yıldızlara çevirdi. Notları öyle temizdi ki okyanusun ötesindeki bir meslektaşı şaşırdı: Bu gök neden bu kadar duru? Kırk yıl sonra genç Evgeni Haradze o soruyu ciddiye aldı. 1932ʼde Abastumani Gözlemevi kuruldu; beş yıl sonra 1.650 metredeki Kanobili Dağıʼna taşındı ve Sovyetler Birliğiʼnin ilk yüksek dağ gözlemevi oldu. Bir dipnot bazen bir dağa çıkar!
+anlat: Böyle bir dağda bulutlu bir gece (konuşma ve kişiler düşseldir, bu ders için yazıldı):
+kon: სტუდენტი: დღეს ღრუბელია. წავიდეთ. = Bugün bulut var. Gidelim.
+kon: ასტრონომი: კიდევ ოცდაათი წუთი. = Otuz dakika daha.
+kon: სტუდენტი: სამი საათია, ამას ამბობთ. = Üç saattir bunu söylüyorsunuz.
+kon: ასტრონომი: ვარსკვლავი იქ არის. ღრუბელი სტუმარია. = Yıldız orada. Bulut konuk.
+kon: სტუდენტი: და თუ არ წავიდა? = Ya gitmezse?
+kon: ასტრონომი: მაშინ რვეულში ჩავწერთ: „ღრუბელი.“ = O zaman deftere yazarız: “Bulut.”
+kon: სტუდენტი: ესეც მონაცემია? = Bu da veri mi?
+kon: ასტრონომი: ორმოც წელიწადში იქნება. ჩაი დაასხი. = Kırk yıl sonra olur. Çay koy.
+anlat: Gökbilimci olumsuz sonucu da yazar: Bulut da gözlemdir. {ორმოც წელიწადში} (kırk yıl içinde) kutudaki tarihe göz kırpar: Bugünün notunu belki kırk yıl sonra biri ciddiye alacaktır.
+yanlis: {ვარსკვლავები ცაზე არიან.}|{ვარსკვლავები ცაზეა.}|cansız çoğulda fiil tekil
+yanlis: {ჩაი დაასხამ!} (koy!)|{ჩაი დაასხი!}|buyruk kipi
+soz: ვარსკვლავი = yıldız|foto/2b50
+soz: ცა = gök
+soz: ტელესკოპი = teleskop
+soz: ასტრონომი = gökbilimci
+soz: დაასხა = (sıvı) koydu, döktü
+soz: კიდევ = daha, bir daha
+soz: ღრუბელი = bulut
+orn: ცაზე ვარსკვლავები ჩანს. = Gökte yıldızlar görünüyor.
+orn: კიდევ ერთი ჩაი, თუ შეიძლება. = Bir çay daha lütfen.
+orn: დღეს ღრუბლიანი დღეა. = Bugün bulutlu bir gün.
+[dene]
+sec|Abastumani Gözlemevi hangi yıl kuruldu?|1932|1892;1832;1992|Haradze
+sec|Gökbilimciye göre bulut nedir?|geçici bir konuk|bir yanlış;bir yıldız;bir düşman|{სტუმარია}
+[test]
+sirala|“Bir çay daha lütfen.”|{კიდევ ერთი ჩაი, თუ შეიძლება.}|{უკვე}|{კიდევ}
+esle|Gök sözcüğünü eşleştir.|{ცა}=gök;{ვარსკვლავი}=yıldız;{ღრუბელი}=bulut;{მთვარე}=ay||Gece
+dinle|{ცაზე ვარსკვლავები ჩანს.}|Gökte yıldızlar görünüyor.|Gök bulutlu.;Yıldızlar kayboldu.;Yıldızı kim gördü?|{ვარსკვლავი}
+
+@ 7|Konuşma|Araştırmanı dedene anlat
+anlat: Nino yeni projesini dedesine açıklıyor. İlk cümlede dede kayboluyor, son cümlede kaynak oluyor (konuşma bu ders için yazıldı):
+kon: ბაბუა: რას სწავლობ მაგ უნივერსიტეტში? = Ne inceliyorsun o üniversitede?
+kon: ნინო: სასოფლო ტოპონიმების სემანტიკურ ველებს. = Kırsal yer adlarının anlam alanlarını.
+kon: ბაბუა: ქართულად თქვი. = Gürcüce söyle.
+kon: ნინო: ... რატომ ჰქვია ადგილებს ის, რაც ჰქვია. = ... Yerlere neden o adların verildiğini.
+kon: ბაბუა: ამისთვის უნივერსიტეტი გჭირდება? მე მკითხე. = Bunun için üniversiteye mi gereksinimin var? Bana sor.
+kon: ნინო: კარგი. რატომ ჰქვია ჩვენს მინდორს „ქალების“? = Peki. Bizim tarlaya neden “Kadınlarınki” deniyor?
+kon: ბაბუა: ომის დროს კაცები არ იყვნენ. ქალებმა მოხნეს. = Savaşta erkekler yoktu. Kadınlar sürdü.
+kon: ნინო: ეს არც ერთ წიგნში არ წერია! = Bu hiçbir kitapta yazmıyor!
+kon: ბაბუა: ახლა ეწერება. ჩაიწერე: „ბაბუა, პირადი საუბარი.“ = Artık yazar. Not al: “Dede, kişisel görüşme.”
+soz: უნივერსიტეტი = üniversite
+soz: მინდორი = tarla, çayır
+soz: მოხნა = (toprağı) sürdü
+soz: ომი = savaş
+soz: საუბარი = konuşma, görüşme
+soz: ადგილი = yer
+soz: პირადი = kişisel
+soz: სჭირდება = gereksinim duyuyor, gerekiyor
+tablo: Aynı araştırma, üç dinleyen|Dinleyen;Cümle|kurul;{სასოფლო ტოპონიმების სემანტიკა}|dede;{რატომ ჰქვია ადგილებს ის, რაც ჰქვია}|çocuk;{ვინ დაარქვა?}
+tablo: Yalınlaştırma kalıpları|Gürcüce;Türkçe|{უფრო მარტივად რომ ვთქვათ, ...};daha yalın söylersek …|{მაგალითად, ...};örneğin …|{მოკლედ, ...};kısacası …
+anlat: Dedenin “Gürcüce söyle” buyruğu bir hakaret değil, en iyi hakem raporudur. Yalın soru sorulunca yanıt da gelir: Kaynak bütün zaman sofrada oturuyormuş. {პირადი საუბარი} gerçek bir atıf biçimidir!
+yanlis: {ადგილები რა ჰქვია?}|{ადგილებს რა ჰქვია?}|adı olan: {-ს}
+yanlis: {ქალები მოხნეს.}|{ქალებმა მოხნეს.}|yapan: {-მა}
+orn: უფრო მარტივად მითხარი. = Bana daha yalın söyle.
+orn: დახმარება გჭირდება? = Yardıma gereksinimin var mı?
+orn: ამ ადგილს რა ჰქვია? = Bu yerin adı ne?
+anlat: Konuşma görevi: Yaptığın bir işi (araştırma, meslek, uğraş) üç dinleyene anlat: önce bir kurula, sonra dedene, sonra yedi yaşında bir çocuğa. Her biri otuz saniye. İkincisinde {უფრო მარტივად რომ ვთქვათ} kalıbını kullan ve dinleyenine bir soru sor.
+[dene]
+sec|Tarlanın adı neden “Kadınlarınki”dir?|Savaşta onu kadınlar sürmüştür.|Kadınlar satın almıştır.;Adı yanlış yazılmıştır.;Orada kadın heykeli vardır.|{ქალებმა მოხნეს}
+sec|{მოკლედ} ne demektir?|kısacası|örneğin;yalnız;sonunda|{მოკლე}
+yaz|“Tarla, çayır” sözcüğünü Gürcüce yaz.|{მინდორი}||{მინდ-ორი}
+sirala|“Bu yerin adı ne?”|{ამ ადგილს რა ჰქვია?}|{ადგილი}|adı olan: {-ს}
+dinle|{დახმარება გჭირდება?}|Yardıma gereksinimin var mı?|Yardım ettin mi?;Kim yardım etti?;Yardım istemiyorum.|{გჭირდება}
+[test]
+esle|Cümleyi dinleyeniyle eşleştir.|{სემანტიკა}=kurul;{რატომ ჰქვია}=dede;{ვინ დაარქვა?}=çocuk;{პირადი საუბარი}=kaynakça||Kime anlatıyorsun?
+sec|Dedenin en yararlı sözü hangisidir?|{ქართულად თქვი.}|{რას სწავლობ?};{ახლა ეწერება.};{ომის დროს.}|yalınlaştırma
+sirala|“Bana daha yalın söyle.”|{უფრო მარტივად მითხარი.}|{ნელა}|{მარტივი}
+yaz|“Savaş” sözcüğünü Gürcüce yaz.|{ომი}||üç harf
+sec|{პირადი საუბარი} kaynakçada neyi gösterir?|kişisel görüşmeyi|kitabı;dergiyi;haritayı|sözlü kaynak
+dinle|{უფრო მარტივად მითხარი.}|Bana daha yalın söyle.|Bana daha yüksek söyle.;Bunu bir daha söyleme.;Bana yavaş söyle.|{მარტივად}
+sec|Örnek verirken hangi söz kullanılır?|{მაგალითად}|{მოკლედ};{მაინც};{თუმცა}|örneğin
+sec|{უნივერსიტეტი გჭირდება?} sorusunda gereksinimi olan kimdir?|sen|ben;o;biz|{გ-}
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özetteki her sözü bir araştırma sorusuna çevir: ne biliyoruz, ne bilmiyoruz?
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Çocuk uyuyor;{ბავშვს სძინავს}|Beş dakikada bir;{ყოველ ხუთ წუთში}|Yine de gidiyorum;{მაინც მივდივარ}|Adın ne?;{რა გქვია?}|Ne yapıyorsun?;{რას აკეთებ?}|Bir çay daha;{კიდევ ერთი ჩაი}|Daha yalın söyle;{უფრო მარტივად მითხარი}
+anlat: Çeviri tuzağı: Araştırma masasında herkes “çalışır”, ama Gürcüce sorar: Nasıl? İşte çalışmak, makinenin çalışması {მუშაობს}. Ders çalışmak {მეცადინეობს}. Bir şeyi yapmaya çalışmak {ცდილობს}. Sporcunun, müzisyenin çalışması {ვარჯიშობს}.
+yanlis: “Sınava çalışıyorum.” = {გამოცდისთვის ვმუშაობ.}|“Sınava çalışıyorum.” = {გამოცდისთვის ვმეცადინეობ.}|ders: {მეცადინეობა}
+orn: ლიფტი არ მუშაობს. = Asansör çalışmıyor.
+orn: გამოცდისთვის ვმეცადინეობ. = Sınava çalışıyorum.
+orn: ვცდილობ, ადრე ავდგე. = Erken kalkmaya çalışıyorum.
+soz: მუშაობს = (işte, makine) çalışıyor
+soz: მეცადინეობს = ders çalışıyor
+soz: ცდილობს = çalışıyor, çabalıyor
+soz: ვარჯიშობს = antrenman, alıştırma yapıyor
+oku: ნაბიჯი = Adım
+oku: ბაბუამ ეზო ნაბიჯებით გაზომა: ოცი. = Dedem avluyu adımla ölçtü: yirmi.
+oku: მე ოცდათორმეტი დავთვალე და ავტირდი. მეგონა, შევცდი. = Ben otuz iki saydım ve ağlamaya başladım. Yanıldım sandım.
+oku: „არ შემცდარხარ,“ მითხრა ბაბუამ. „შენი ეზო უფრო დიდია.“ = “Yanılmadın,” dedi dedem. “Senin avlun daha büyük.”
+oku: ყოველ ზაფხულს ისევ ვზომავდით. ოცდაათი. ოცდაექვსი. ოცდაორი. = Her yaz yeniden ölçerdik. Otuz. Yirmi altı. Yirmi iki.
+oku: ერთ ზაფხულს ორივემ ოცი დავთვალეთ, და ბაბუამ ხელი ჩამომართვა. = Bir yaz ikimiz de yirmi saydık ve dedem elimi sıktı.
+oku: წელს ის ნელა მიდიოდა. მას ოცდათორმეტი გამოუვიდა. = Bu yıl yavaş yürüyordu. Onunki otuz iki çıktı.
+oku: „შენი ეზო უფრო დიდია,“ ვუთხარი. = “Senin avlun daha büyük,” dedim.
+soz: ნაბიჯი = adım
+soz: გაზომა = ölçtü
+soz: შეცდა = yanıldı
+soz: ატირდა = ağlamaya başladı
+soz: ხელი ჩამოართვა = elini sıktı
+soz: ოცდათორმეტი = otuz iki
+soz: გამოუვიდა = (sonucu) çıktı, başardı
+soz: ეზო = avlu
+anlat: Ölçü değişmez, ölçen değişir. Dedenin ilk cümlesi bir çocuğu yanlıştan, son cümlede dönen aynı söz bir yaşlıyı utançtan kurtarır. “Veri” yalnız sayılardır: 32, 30, 26, 22, 20 … ve yeniden 32. Bir ömür, tek bir sütunda!
+anlat: Yazma görevi: Yıllar içinde yinelenen tek bir ölçüm seç (boy çizgisi, merdiven sayısı, sofradaki tabak). On–on iki cümlede yalnız sayıları ve bir sözü kullan; söz başta ve sonda, başka ağızda geçsin. “Çalışmak”ın en az iki Gürcüce karşılığını kullan.
+[dene]
+sec|Dede neden son yıl otuz iki sayar?|Adımları küçülmüştür.|Avlu büyümüştür.;Sayı bilmez.;Şaka yapar.|{ნელა მიდიოდა}
+sec|“Asansör çalışmıyor.”|{ლიფტი არ მუშაობს.}|{ლიფტი არ ცდილობს.};{ლიფტი არ მეცადინეობს.};{ლიფტი არ ვარჯიშობს.}|makine
+sirala|“Erken kalkmaya çalışıyorum.”|{ვცდილობ, ადრე ავდგე.}|{ვმუშაობ}|çabalamak
+yaz|“Adım” sözcüğünü Gürcüce yaz.|{ნაბიჯი}||{ნაბ-იჯი}
+dinle|{გამოცდისთვის ვმეცადინეობ.}|Sınava çalışıyorum.|Sınavı geçtim.;Sınav ne zaman?;Sınavdan çıktım.|{მეცადინეობა}
+[test]
+esle|“Çalışmak”ı eşleştir.|işte={მუშაობს};sınava={მეცადინეობს};kalkmaya={ცდილობს};piyanoya, spora={ვარჯიშობს}||Dört çalışma
+sec|Son cümleyi bu kez kim söyler?|torun|dede;anlatıcının annesi;komşu|{ვუთხარი}
+sirala|“Dedem avluyu adımla ölçtü.”|{ბაბუამ ეზო ნაბიჯებით გაზომა.}|{ბაბუა}|yapan: {-მ}
+dinle|{ბაბუამ ხელი ჩამომართვა.}|Dedem elimi sıktı.|Dedem elimi tutmadı.;Dedem el salladı.;Dedem elini yıkadı.|{ჩამოართვა}
+sec|Sayılar neyi ölçer?|büyümeyi ve yaşlanmayı|avlunun değişmesini;adımın sesini;yazın uzunluğunu|aynı avlu
+yaz|“Avlu” sözcüğünü Gürcüce yaz.|{ეზო}||üç harf
+sec|{ოცდათორმეტი} hangi sayıdır?|32|22;23;42|20 + 12
+sec|{შევცდი} ne demektir?|yanıldım|ağladım;ölçtüm;yürüdüm|{შეცდომა}
+
+@@
+sec|{___ უყვარს ცხელი ჩაი.} (dedem)|{ბაბუას}|{ბაბუა};{ბაბუამ};{ბაბუის}|seven: {-ს}
+esle|Sözcüğü anlamıyla eşleştir.|{ცა}=gök;{ტყე}=orman;{ომი}=savaş;{ღუმელი}=soba||Yeni sözler
+sirala|“Bu çok önemli bir soru.”|{ეს ძალიან მნიშვნელოვანი კითხვაა.}|{პასუხი}|{მნიშვნელოვანი}
+dinle|{ლიფტი არ მუშაობს.}|Asansör çalışmıyor.|Asansör geldi.;Asansör dolu.;Asansör nerede?|{მუშაობს}
+sec|Abastumani neden gözlemevi için seçildi?|Göğü çok durudur.|Başkente yakındır.;Deniz kıyısındadır.;Eski bir kaledir.|1892 gözlemleri

@@ -1,0 +1,291 @@
+@ 1
+tablo: Önsözün dört sorusu|Soru;Kalıp|Neden bu kitap?;{ეს წიგნი ავირჩიე, რადგან ...}|Nasıl çevirdim?;{შევეცადე, ...}|Neyi yapamadım?;{ერთი სიტყვა ვერ ვთარგმნე.}|Kime teşekkür?;{მადლობას ვუხდი ...}
+tablo: Yalancı ve gerçek alçakgönüllülük|Yalancı;Gerçek|{ბოდიში ყველაფრისთვის.};{მესამე თავში ხუმრობა დავკარგე.}|{ჩემი პატარა ნაშრომი ...};{ეს ადგილი ცარიელი დავტოვე.}
+anlat: Bir yemek tarifine de önsöz yazılır mı? Keti ninesinin tarifini çevirmiş (konuşma bu ders için yazıldı):
+kon: ქეთი: ბებო, შენი რეცეპტი ვთარგმნე. წინასიტყვაობაც დავწერე. = Nine, tarifini çevirdim. Önsöz de yazdım.
+kon: ბებია: რეცეპტს წინასიტყვაობა რად უნდა? = Tarife önsöz ne gerek?
+kon: ქეთი: მისმინე: „შევეცადე, გემო არ დამეკარგა.“ = Dinle: “Tadı yitirmemeye çalıştım.”
+kon: ბებია: კარგია. მერე? = Güzel. Sonra?
+kon: ქეთი: „ერთი სიტყვა ვერ ვთარგმნე: ცოტა.“ = “Tek bir sözcüğü çeviremedim: azıcık.”
+kon: ბებია: რატომ? ცოტა ცოტაა. = Neden? Azıcık azıcıktır.
+kon: ქეთი: შენი „ცოტა“ ორი კოვზია. = Senin “azıcık”ın iki kaşık.
+kon: ბებია: ორნახევარი. = İki buçuk.
+kon: ქეთი: ... სქოლიოს დავამატებ. = ... Bir dipnot ekleyeceğim.
+anlat: Keti dört sorudan ikisini yanıtlar: nasıl çevirdiğini ve neyi yapamadığını. {შევეცადე, ... არ დამეკარგა}: “… yitirmemeye çalıştım”. Çevrilemeyen sözcük en kısa olanıdır; ölçüsü ninenin elindedir.
+yanlis: {შევეცადე, გემო არ დავკარგე.}|{შევეცადე, გემო არ დამეკარგა.}|… -memeye çalıştım
+yanlis: {მადლობას ვუხდი ბებია.}|{მადლობას ვუხდი ბებიას.}|teşekkür edilen: {-ს}
+soz: რეცეპტი = tarif; reçete
+soz: გემო = tat
+soz: რად უნდა = ne gerek, neden ister
+soz: ორნახევარი = iki buçuk
+soz: დაამატა = ekledi
+soz: მადლობას უხდის = teşekkür ediyor
+soz: აირჩია = seçti
+orn: შევეცადე, არ დამეგვიანა. = Geç kalmamaya çalıştım.
+orn: ცოტა მარილი დაამატე. = Azıcık tuz ekle.
+orn: მადლობას ვუხდი ჩემს მასწავლებელს. = Öğretmenime teşekkür ederim.
+[dene]
+sec|Keti hangi sözcüğü çeviremez?|{ცოტა}|{გემო};{კოვზი};{მარილი}|ninenin ölçüsü
+sec|“Geç kalmamaya çalıştım.”|{შევეცადე, არ დამეგვიანა.}|{შევეცადე, არ დავაგვიანე.};{ვცდილობ, დავაგვიანო.};{შევეცადე, დამეგვიანა.}|istek kipi, geçmiş
+[test]
+sirala|“Azıcık tuz ekle.”|{ცოტა მარილი დაამატე.}|{ბევრი}|{დამატება}
+esle|Soruyu kalıbıyla eşleştir.|neden?={ავირჩიე};nasıl?={შევეცადე};neyi yapamadım?={ვერ ვთარგმნე};kime teşekkür?={მადლობას ვუხდი}||Önsöz
+dinle|{ერთი სიტყვა ვერ ვთარგმნე.}|Tek bir sözcüğü çeviremedim.|Tek sözcükle anlattım.;Sözcüğü hemen çevirdim.;Bir sözcük söyledi.|{ვერ}
+
+@ 2
+tablo: Tek cümle, üç yol|Yol;Cümle|sadık;{მან ზღვა დაინახა და გაჩუმდა.}|özgür;{ზღვამ სიტყვა წაართვა.}|açıklamalı;{მან ზღვა დაინახა, პირველად ცხოვრებაში, და გაჩუმდა.}
+tablo: Okura göre seç|Okur;Yol|kültürü bilmeyen;{განმარტებითი}|yetişmiş;{სიტყვასიტყვითი}|esin arayan;{თავისუფალი}
+anlat: Üç yol bir vasiyette karşılaşırsa? Kısa bir öykü (bu ders için yazıldı):
+oku: მამამ სამ შვილს ერთი წინადადება დაუტოვა უცხო ენაზე: „ბაღი თქვენშია.“ = Baba üç oğluna yabancı dilde tek bir cümle bıraktı: “Bahçe sizdedir.”
+oku: უფროსმა სიტყვასიტყვით თარგმნა: „ბაღი თქვენს შიგნითაა.“ და ექიმთან წავიდა. = Büyüğü sözcüğü sözcüğüne çevirdi: “Bahçe içinizde.” Ve hekime gitti.
+oku: შუათანამ თავისუფლად თარგმნა: „იყავით მშვიდად.“ და დაიძინა. = Ortancası özgürce çevirdi: “Sakin olun.” Ve uyudu.
+oku: უმცროსმა განმარტება დაუმატა: „ბაღი თქვენს შორისაა, ანუ უნდა გაიყოთ.“ = Küçüğü açıklama ekledi: “Bahçe aranızda, yani paylaşacaksınız.”
+oku: ნოტარიუსმა დედანი ნახა. სიტყვა ერთი იყო, და სამივე მნიშვნელობა ჰქონდა. = Noter özgün metne baktı. Sözcük tekti ve üç anlamı da vardı.
+oku: ბაღი დღეს სამივესია. შუაგულში სკამი დგას, დასაძინებლად. = Bahçe bugün üçünün. Tam ortasında bir sıra duruyor, uyumak için.
+anlat: Hiçbir oğul yanlış çevirmemiştir; her biri sözcüğün bir yüzünü taşımıştır. {თქვენშია} gerçekten “içinizde” de “aranızda” da olabilir. Özgün metni gören noter ise yargıç değil, okurdur.
+yanlis: {მან სიტყვასიტყვითი თარგმნა.}|{მან სიტყვასიტყვით თარგმნა.}|nasıl: {-ით}
+yanlis: {ის ექიმი წავიდა.} (hekime)|{ის ექიმთან წავიდა.}|yanına: {-თან}
+soz: ექიმი = hekim
+soz: დაიძინა = uyudu
+soz: განმარტება = açıklama
+soz: გაიყო = bölüştü, ayrıldı
+soz: მნიშვნელობა = anlam; önem
+soz: დედანი = özgün metin
+soz: შუაგული = tam orta
+orn: ხვალ ექიმთან მივდივარ. = Yarın hekime gidiyorum.
+orn: ამას მნიშვნელობა არ აქვს. = Bunun önemi yok.
+orn: ბავშვმა უკვე დაიძინა. = Çocuk uyudu bile.
+[dene]
+sec|Büyük oğul neden hekime gider?|Sözcüğü sözcüğüne anlamıştır.|Hastadır.;Bahçeyi satacaktır.;Hekim akrabasıdır.|{თქვენს შიგნითაა}
+sec|“Hekime gidiyorum.”|{ექიმთან მივდივარ.}|{ექიმი მივდივარ.};{ექიმზე მივდივარ.};{ექიმში მივდივარ.}|kişinin yanına
+[test]
+sirala|“Bunun önemi yok.”|{ამას მნიშვნელობა არ აქვს.}|{არის}|sahip olmak
+esle|Oğlu çeviri yoluyla eşleştir.|büyük={სიტყვასიტყვითი};ortanca={თავისუფალი};küçük={განმარტებითი};noter={დედანი}||Üç yol
+sec|Öykünün savı hangisidir?|Bir sözcük birden çok doğru çeviriye izin verir.|Yalnız küçük oğul haklıdır.;Vasiyet yanlış yazılmıştır.;Çeviri olanaksızdır.|üç anlam
+
+@ 3
+tablo: Kopyacının masası|Gürcüce;Türkçe|{მელანი};mürekkep|{ეტრატი};parşömen|{ბატის ფრთა};kaz tüyü|{არშია};kenar boşluğu
+tablo: {-ელი}: nereli?|Yer;Kişi|{თბილისი};{თბილისელი}|{ქუთაისი};{ქუთაისელი}|{ბათუმი};{ბათუმელი}
+anlat: Müzede bir okul gezisi. Camın altında bin yıllık bir sayfa var (konuşma bu ders için yazıldı):
+kon: ბავშვი: აქ ვიღაცას დაუჩხაპნია! = Buraya biri karalamış!
+kon: მცველი: ეს მინაწერია. მეათე საუკუნის. = O bir kenar notu. Onuncu yüzyıldan.
+kon: ბავშვი: და რა წერია? = Peki ne yazıyor?
+kon: მცველი: „ხელი დამეღალა. როდის იქნება სადილი?“ = “Elim yoruldu. Yemek ne zaman?”
+kon: ბავშვი: მართლა? = Gerçekten mi?
+kon: მცველი: დაახლოებით. = Aşağı yukarı.
+kon: ბავშვი: მეც ასე ვწერ, მათემატიკის რვეულში. = Ben de öyle yazıyorum, matematik defterime.
+kon: მცველი: შეინახე. ათას წელიწადში ჩვენთან მოიტანენ. = Sakla. Bin yıl sonra bize getirirler.
+anlat: Müze görevlisi haklı: Metni herkes kopyalar, kenar notunu ise yalnız o gün o masada oturan yazar. {დაახლოებით} (aşağı yukarı) dürüst bir çevirmen sözcüğüdür.
+yanlis: {ათასი წელიწადში}|{ათას წელიწადში}|{-ში} önünde sayı {-ი} yitirir
+yanlis: {მე რვეულში წერ.}|{მე რვეულში ვწერ.}|ben: {ვ-}
+soz: საუკუნე = yüzyıl
+soz: სადილი = öğle yemeği
+soz: რვეული = defter
+soz: დაახლოებით = aşağı yukarı
+soz: შეინახა = sakladı
+soz: დაიღალა = yoruldu
+soz: მათემატიკა = matematik
+orn: ძალიან დავიღალე. = Çok yoruldum.
+orn: სადილი როდის იქნება? = Yemek ne zaman?
+orn: რვეული სახლში დამრჩა. = Defterim evde kaldı.
+[dene]
+sec|Çocuk kenar notunu ne sanır?|karalama|resim;imza;harita|{დაუჩხაპნია}
+sec|Batumlu kişi hangisidir?|{ბათუმელი}|{ბათუმი};{ბათუმში};{ბათუმური}|{-ელი}
+[test]
+sirala|“Bugün çok yoruldum.”|{დღეს ძალიან დავიღალე.}|{რვეული}|{დაღლა}
+esle|Aracı anlamıyla eşleştir.|{მელანი}=mürekkep;{არშია}=kenar;{ეტრატი}=parşömen;{ფრთა}=tüy, kanat||Yazı masası
+dinle|{რვეული სახლში დამრჩა.}|Defterim evde kaldı.|Defterimi yitirdim.;Evde defter yok.;Defteri eve getir.|{დამრჩა}
+
+@ 4
+tablo: Tekleʼnin savunması|Adım;Söz|kararı göster;{ავტორმა გაბედა.}|okura güven;{მეორეზე შეეჩვევა.}|kendi yanlışını söyle;{ხუმრობა დავკარგე.}
+tablo: Hangisi daha tehlikeli?|Söz;Ne yapar?|{უცხო სიტყვა};kapıyı çalar|{დაკარგული სიტყვა};sessizce gider
+anlat: Kitap basıldı. Bir hafta sonra yayıncıya bir okur telefon ediyor (konuşma bu ders için yazıldı):
+kon: მკითხველი: მეათე გვერდზე შეცდომაა. სახლი ადამიანებს ვერ შეჭამს. = Onuncu sayfada yanlış var. Ev insanları yiyemez.
+kon: გამომცემელი: ბატონო, რამდენი ხანია, ერთ სახლში ცხოვრობთ? = Beyefendi, ne zamandır aynı evde yaşıyorsunuz?
+kon: მკითხველი: ორმოცი წელია. = Kırk yıldır.
+kon: გამომცემელი: და ბოლოს როდის გახვედით გარეთ? = Peki en son ne zaman dışarı çıktınız?
+kon: მკითხველი: ... = ...
+kon: მკითხველი: შემდეგი გვერდი რომელია? = Sonraki sayfa hangisi?
+kon: გამომცემელი: მეთერთმეტე. = On birinci.
+kon: მკითხველი: ქუდს დავიხურავ და პარკში წავიკითხავ. = Şapkamı giyip parkta okuyacağım.
+anlat: Yayıncı artık Tekleʼnin savını kendisi savunur, hem de tek açıklama yapmadan: Soruyla okuru cümlenin içine sokar. Okurun suskunluğu, “tuhaf” çevirinin iş gördüğü andır.
+yanlis: {ორმოცი წელი, აქ ვცხოვრობ.}|{ორმოცი წელია, აქ ვცხოვრობ.}|… yıldır: {-ა}
+yanlis: {ბატონო, როდის გახვედი?}|{ბატონო, როდის გახვედით?}|resmî “siz”: {-თ}
+soz: გვერდი = sayfa; yan
+soz: პარკი = park
+soz: გარეთ = dışarıda, dışarı
+soz: შემდეგი = sonraki
+soz: რამდენი ხანია = ne zamandır
+soz: ავტორი = yazar
+soz: ბოლოს = en son, sonunda
+orn: რამდენი ხანია, აქ მუშაობთ? = Ne zamandır burada çalışıyorsunuz?
+orn: შემდეგი გაჩერება რომელია? = Sonraki durak hangisi?
+orn: ბავშვები გარეთ თამაშობენ. = Çocuklar dışarıda oynuyor.
+[dene]
+sec|Okur sonunda ne yapar?|Dışarı çıkıp okumayı sürdürür.|Kitabı geri verir.;Çevirmene kızar.;Evini satar.|{პარკში}
+sec|“Ne zamandır” nasıl sorulur?|{რამდენი ხანია}|{რომელი საათია};{რა დროს};{როდის არის}|süre
+[test]
+sirala|“Sonraki durak hangisi?”|{შემდეგი გაჩერება რომელია?}|{ბოლოს}|{შემდეგი}
+esle|Kişiyi savıyla eşleştir.|{თეკლე}=Yazar cesaret etti;{გამომცემელი}=Dipnot koyalım;{მკითხველი}=Ev insanı yemez;{ავტორი}=Ev onları yedi||Tuhaf cümle
+dinle|{ბავშვები გარეთ თამაშობენ.}|Çocuklar dışarıda oynuyor.|Çocuklar içeride uyuyor.;Çocuklar nerede?;Çocuklar eve geldi.|{გარეთ}
+
+@ 5
+tablo: Zincirin dört halkası|Kim?;İzi|hoca;{ადგილი დავტოვე.}|öğrenci;{განვაგრძობ მე.}|adsız;{ვიპოვე.}|onarımcı;{მე წავიკითხე.}
+tablo: Harfler konuşur|Harf;Anlamı|küçük ve sağlam;hoca|iri ve ürkek;öğrenci|başka mürekkep;başka yüzyıl
+anlat: Zincire bir halka daha eklenir. Onarımcı kadın yıllar sonra anlatıyor (bu ders için yazıldı):
+oku: პენსიაზე რომ გავედი, რვეული სამუშაო მაგიდის უჯრაში დამრჩა. = Emekliye ayrıldığımda defterim çalışma masasının çekmecesinde kaldı.
+oku: წელს ახალმა რესტავრატორმა დამირეკა. „თქვენი რვეული ვიპოვე,“ თქვა. = Bu yıl yeni onarımcı beni aradı. “Defterinizi buldum,” dedi.
+oku: „არშიაზე წერია: თბილა. მე წავიკითხე.“ = “Kenarında yazıyor: Hava ılık. Ben okudum.”
+oku: „წაშალეთ,“ ვუთხარი. შემრცხვა. = “Silin,” dedim. Utandım.
+oku: „გვიანია,“ მიპასუხა. „ქვემოთ უკვე მივაწერე: ცხელა. მეც.“ = “Geç kaldınız,” diye yanıtladı. “Altına yazdım bile: Hava sıcak. Ben de.”
+anlat: Bin yıl önce “ayaz var” diye başlayan söz, {თბილა} ve {ცხელა} ile sürer: Hava değişir, okuyan değişir, kenar boşluğu aynı kalır. Tek sözcüklük {მეც} (ben de) bütün zinciri kapatır ve yeniden açar.
+yanlis: {დღეს ცხელია.} (hava)|{დღეს ცხელა.}|hava durumu: {-ა}
+yanlis: {მე შერცხვა.}|{მე შემრცხვა.}|bana oldu: {-მ-}
+soz: უჯრა = çekmece
+soz: წაშალა = sildi
+soz: შემრცხვა = utandım
+soz: ცხელა = hava sıcak
+soz: თბილა = hava ılık
+soz: გვიანია = geç, geç oldu
+soz: დამირეკა = beni aradı
+orn: დღეს ძალიან ცხელა. = Bugün hava çok sıcak.
+orn: საღამოს დამირეკე. = Akşam beni ara.
+orn: გასაღები უჯრაშია. = Anahtar çekmecede.
+[dene]
+sec|Yeni onarımcı ne yapmıştır?|Notun altına not eklemiştir.|Notu silmiştir.;Defteri yakmıştır.;Müdüre vermiştir.|{მივაწერე}
+sec|“Hava sıcak.”|{ცხელა.}|{ცხელი.};{ცივა.};{თბილი ვარ.}|hava durumu
+[test]
+sirala|“Akşam beni ara lütfen.”|{საღამოს დამირეკე, გეთაყვა.}|{დაურეკა}|beni ara
+esle|Notu yazanla eşleştir.|{ყინავს}=hoca;{განვაგრძობ მე}=öğrenci;{ვიპოვე}=adsız;{მეც}=yeni onarımcı||Kenar notları
+dinle|{გასაღები უჯრაშია.}|Anahtar çekmecede.|Anahtar kapıda.;Çekmece kilitli.;Anahtar yok.|{უჯრა}
+
+@ 6
+tablo: Bir kitabın yolculuğu|Ne?;Bilgi|yazıldığı yer;Oşki Manastırı|yıl;978|yaprak;950ʼden çok|bugünkü yeri;Athos, İviron
+tablo: Kopyadan kitaba|Gürcüce;Türkçe|{გადაწერა};kopya etmek|{შედარება};karşılaştırmak|{აკინძვა};ciltlemek
+kultur: Athosʼtaki Gürcü kitaplığının en ünlü konuğu nereden geldi dersin? Bugünkü Türkiyeʼden! 978ʼde kopyacılar, Oşki Manastırıʼnda, yani Erzurumʼun bugünkü Çamlıyamaç köyünde, Eski Ahitʼin Gürcüce çevirisini deri yapraklara geçirdiler. Dokuz yüz elliden çok yaprak! Kitap, yeni kurulan İviron Manastırı için hazırlanmıştı; bin yılı aşkın süredir orada saklanıyor ve bugün iki koca cilt. Bilginler ona Oşki Kutsal Kitabı diyor: metnin neredeyse eksiksiz en eski Gürcüce nüshası. Oşkiʼnin taş kilisesini gezebilirsin; rafından eksilen kitap ise denizin öte yanında bir dağda.
+anlat: Kopyalama odasında bir usta ile öğrencisi (konuşma ve kişiler düşseldir, bu ders için yazıldı):
+kon: ოსტატი: დავამთავრე! = Bitirdim!
+kon: მოწაფე: მთელი წიგნი? = Bütün kitabı mı?
+kon: ოსტატი: არა. ეს ფურცელი. = Hayır. Bu yaprağı.
+kon: მოწაფე: და რამდენი დარჩა? = Peki kaç tane kaldı?
+kon: ოსტატი: არ დათვალო. ვინც ითვლის, ის წყვეტს. = Sayma. Sayan bırakır.
+kon: მოწაფე: და ვინ წაიკითხავს იქ, შორს? = Peki kim okuyacak orada, uzakta?
+kon: ოსტატი: ვიღაც, ვისაც სცივა. = Üşüyen biri.
+kon: მოწაფე: საიდან იცი? = Nereden biliyorsun?
+kon: ოსტატი: იქაც მთაა. = Orası da dağ.
+anlat: Usta okurunu tanımaz, ama ortak yanlarını bilir: dağ ve soğuk. {ვიღაც, ვისაც სცივა} (üşüyen biri): Üşümek Gürcücede kişiye “gelir”, onun için {-ს}. Büyük işin sırrı da burada: Bitirilen kitap değil, yapraktır.
+yanlis: {არ დათვალე!} (sayma!)|{არ დათვალო!}|yasak: {არ} + istek kipi
+yanlis: {ვინც სცივა}|{ვისაც სცივა}|üşüyen: {-ს}
+soz: ფურცელი = yaprak, sayfa
+soz: დაამთავრა = bitirdi
+soz: წყვეტს = kesiyor, bırakıyor
+soz: სცივა = üşüyor
+soz: საიდან = nereden
+soz: მთელი = bütün
+soz: მოწაფე = öğrenci, çırak
+orn: მცივა, ფანჯარა დახურე. = Üşüyorum, pencereyi kapat.
+orn: საიდან ხართ? = Nerelisiniz?
+orn: წიგნი დღეს დავამთავრე. = Kitabı bugün bitirdim.
+[dene]
+sec|Oşki Kutsal Kitabı hangi yıl yazıldı?|978|1028;1712;1832|bin yılı aşkın
+sec|“Üşüyorum.”|{მცივა.}|{ვცივა.};{ცივი ვარ.};{ვცივდები.}|bana: {მ-}
+[test]
+sirala|“Kitabı bugün bitirdim.”|{წიგნი დღეს დავამთავრე.}|{დაიწყო}|{დამთავრება}
+esle|İşi eşleştir.|{გადაწერა}=kopya etmek;{შედარება}=karşılaştırmak;{აკინძვა}=ciltlemek;{თარგმნა}=çevirmek||Kitap yapmak
+dinle|{საიდან ხართ?}|Nerelisiniz?|Nereye gidiyorsunuz?;Ne zaman geldiniz?;Neredesiniz?|{საიდან}
+
+@ 7|Dinleme|Kenardaki üç ses
+anlat: Radyoda bir elyazması bilmecesi: Aynı sayfanın kenarına üç ayrı çağda üç kişi yazmış. Dinle ve sırala: Hangisi en eski? (Bu ders için yazıldı.)
+oku: წამყვანი: ერთი გვერდი, სამი ხელი. რომელი დაიწერა პირველი? = Sunucu: Tek sayfa, üç el. Hangisi ilk yazıldı?
+oku: პირველი ხმა: „სანთელი თავდება. ხვალ გავაგრძელებ.“ = Birinci ses: “Mum bitiyor. Yarın sürdüreceğim.”
+oku: მეორე ხმა: „ბიბლიოთეკის საკუთრება. გატანა აკრძალულია.“ = İkinci ses: “Kitaplığın malıdır. Dışarı çıkarmak yasaktır.”
+oku: მესამე ხმა: „ბებიაჩემის წიგნი. ნუ დახევ, ლუკა.“ = Üçüncü ses: “Ninemin kitabı. Yırtma, Luka.”
+oku: მსმენელი: ჯერ სანთელი, მერე ბებია, ბოლოს ბიბლიოთეკა. = Dinleyici: Önce mum, sonra nine, en son kitaplık.
+oku: წამყვანი: სწორია! = Sunucu: Doğru!
+oku: მსმენელი: და გვერდი ... დახეულია? = Dinleyici: Peki sayfa ... yırtık mı?
+oku: წამყვანი: სანთლამდე. = Sunucu: Muma kadar.
+soz: სანთელი = mum
+soz: თავდება = bitiyor
+soz: საკუთრება = mülk, mal
+soz: გატანა = dışarı çıkarmak
+soz: დახეული = yırtık
+soz: გააგრძელა = sürdürdü
+soz: ჯერ = önce; daha
+soz: სწორია = doğru
+tablo: İpuçları|Ses;İpucu;Çağ|birinci;{სანთელი};en eski|üçüncü;{ბებიაჩემი};ortada|ikinci;{აკრძალულია};en yeni
+tablo: Sıralama sözcükleri|Gürcüce;Türkçe|{ჯერ};önce|{მერე};sonra|{ბოლოს};en sonunda
+anlat: Her not kendi çağının kaygısını taşır: ışık, aile, mülkiyet. Son söz ({სანთლამდე}) Lukaʼnın ninesini dinlemediğini söyler; ama en eski not kurtulmuştur. {-მდე}: “… -e kadar”.
+yanlis: {სანთელიმდე}|{სანთლამდე}|{-ამდე} önünde ünlü düşer
+yanlis: {ნუ დახიე!}|{ნუ დახევ!}|yasak: {ნუ} + şimdiki/gelecek zaman
+orn: საღამომდე აქ ვარ. = Akşama kadar buradayım.
+orn: ჯერ ჭამე, მერე ითამაშე. = Önce ye, sonra oyna.
+orn: შეხვედრა თავდება. = Toplantı bitiyor.
+anlat: Dinleme görevi: İkinci dinleyişte üç notu Gürcüce yaz ve her birinin çağını ele veren tek sözcüğün altını çiz. Sonra bugünden dördüncü bir not ekle: İçinde bugünü ele veren tek bir sözcük olsun, ama tarih yazma.
+[dene]
+sec|En eski not hangisidir?|mum notu|kitaplık notu;Luka notu;sunucunun sözü|{სანთელი}
+sec|{აკრძალულია} hangi çağın sesidir?|kurumun, en yeni|keşişin;ninenin;Lukaʼnın|yasak
+yaz|“Mum” sözcüğünü Gürcüce yaz.|{სანთელი}||{სანთ-ელი}
+sirala|“Önce ye, sonra oyna.”|{ჯერ ჭამე, მერე ითამაშე.}|{ბოლოს}|{ჯერ ... მერე}
+dinle|{საღამომდე აქ ვარ.}|Akşama kadar buradayım.|Akşam gelirim.;Akşam burada değilim.;Akşam yemeği hazır.|{-მდე}
+[test]
+esle|Sesi kaygısıyla eşleştir.|birinci=ışık;ikinci=mülkiyet;üçüncü=aile;sunucu=sıralama||Üç çağ
+sec|“Yırtma!”|{ნუ დახევ!}|{ნუ დახიე!};{არ დახევს!};{დახიე!}|{ნუ}
+sirala|“Mum bitiyor, yarın sürdüreceğim.”|{სანთელი თავდება, ხვალ გავაგრძელებ.}|{გუშინ}|{გაგრძელება}
+yaz|“Yırtık” sözcüğünü Gürcüce yaz.|{დახეული}||{დახე-ული}
+sec|Sayfanın hangi bölümü kurtulmuştur?|mum notu ve ötesi|hiçbir yeri;ninenin notu;kitaplığın damgası|{სანთლამდე} yırtık
+dinle|{შეხვედრა თავდება.}|Toplantı bitiyor.|Toplantı başlıyor.;Toplantı ertelendi.;Toplantı nerede?|{თავდება}
+sec|{ბათუმამდე} ne demektir?|Batumʼa kadar|Batumʼdan;Batumʼda;Batumʼsuz|{-ამდე}
+sec|{საკუთრება} nedir?|mülk|yasak;mum;sayfa|kimin malı
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özetteki her sözün yanına bir kenar notu düş: Bunu bugün nerede söylerdin?
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Geç kalmamaya çalıştım;{შევეცადე, არ დამეგვიანა}|Hekime gidiyorum;{ექიმთან მივდივარ}|Aşağı yukarı;{დაახლოებით}|Ne zamandır?;{რამდენი ხანია?}|Hava sıcak;{ცხელა}|Nerelisiniz?;{საიდან ხართ?}|Akşama kadar;{საღამომდე}
+anlat: Çeviri tuzağı: Hoca boş yeri “bıraktı”. Türkçede tek fiil, Gürcücede dört el hareketi: Bir yerde bırakmak {დატოვება}. Tuttuğunu salmak {გაშვება}. Elindekini koymak {დადება}. Alışkanlığı, işi bırakmak {თავის დანებება}.
+yanlis: “Kahveyi bıraktım.” (artık içmiyorum) = {ყავა დავტოვე.}|“Kahveyi bıraktım.” = {ყავას თავი დავანებე.}|alışkanlık
+orn: ბარგი აქ დატოვეთ. = Bavulları burada bırakın.
+orn: ხელი გამიშვი! = Elimi bırak!
+orn: ყავას თავი დავანებე. = Kahveyi bıraktım.
+soz: დატოვა = (bir yerde) bıraktı
+soz: გაუშვა = saldı, bıraktı
+soz: დადო = koydu, (elinden) bıraktı
+soz: თავი დაანება = vazgeçti, (alışkanlığı) bıraktı
+oku: ლაქა = Leke
+oku: მოწაფეს მელანი დაეღვარა, ზუსტად გვერდის შუაში. = Öğrenci mürekkebi döktü, tam sayfanın ortasına.
+oku: ოსტატი დიდხანს უყურებდა. მერე კალამი აიღო და ლაქას ფრთები მიახატა. = Usta uzun uzun baktı. Sonra kalemi aldı ve lekeye kanat çizdi.
+oku: „ახლა ჩიტია,“ თქვა. „განაგრძე.“ = “Şimdi kuş oldu,” dedi. “Sürdür.”
+oku: მოწაფე ოსტატი გახდა, და მის ყველა წიგნში, შუაში, ერთი შავი ჩიტი ზის. = Öğrenci usta oldu; onun bütün kitaplarında, tam ortada, kara bir kuş oturur.
+oku: დღეს მეცნიერები კამათობენ, რას ნიშნავს ეს ჩიტი: სულს, თავისუფლებას თუ ღამეს. = Bugün bilginler bu kuşun ne anlama geldiğini tartışıyor: ruh mu, özgürlük mü, gece mi.
+oku: ერთხელ ჩემმა შვილმა შეხედა და თქვა: „ვიღაცას მელანი დაეღვარა.“ = Bir kez çocuğum baktı ve dedi ki: “Biri mürekkep dökmüş.”
+oku: ორივე მართალია. = İkisi de doğru.
+soz: დაეღვარა = (kazayla) döktü
+soz: ოსტატი = usta
+soz: ფრთა = kanat
+soz: შავი = siyah, kara
+soz: განაგრძო = sürdürdü
+soz: სული = ruh
+soz: თავისუფლება = özgürlük
+soz: კალამი = kalem
+anlat: Usta yanlışı silmez, ona kanat verir; öğrenci de bunu bir üslup olarak miras alır. Bilginlerin yorumu ile çocuğun gördüğü çelişmez: Simge çoğu kez bir kazanın ikinci yaşamıdır. Bu ünitenin çevirmenleri de boşluklarla aynı şeyi yapar.
+anlat: Yazma görevi: Bir ustanın bir yanlışı güzelliğe çevirdiği kısa bir öykü yaz (yamuk raf, yanmış ekmek, kırık fincan). On–on iki cümle. Yıllar sonra birileri yanlışa derin bir anlam yüklesin, bir çocuk gerçeği söylesin. “Bırakmak”ın en az iki Gürcüce karşılığını kullan.
+[dene]
+sec|Usta lekeyi neye dönüştürür?|bir kuşa|bir harfe;bir ağaca;bir yıldıza|{ფრთები}
+sec|“Elimi bırak!”|{ხელი გამიშვი!}|{ხელი დამიტოვე!};{ხელს თავი დაანებე!};{ხელი დადე!}|salmak
+sirala|“Bavulları burada bırakın.”|{ბარგი აქ დატოვეთ.}|{გაუშვით}|{დატოვება}
+yaz|“Kanat” sözcüğünü Gürcüce yaz.|{ფრთა}||dört harf
+dinle|{ერთი შავი ჩიტი ზის.}|Kara bir kuş oturuyor.|Kuş uçtu.;Bir ak kuş var.;Kara kedi oturuyor.|{შავი}
+[test]
+esle|“Bırakmak”ı eşleştir.|bavulu burada={დატოვება};elini={გაშვება};kitabı masaya={დადება};alışkanlığı={თავის დანებება}||Dört bırakış
+sec|Bilginler neyi tartışır?|kuşun anlamını|mürekkebin fiyatını;ustanın adını;sayfanın yaşını|{რას ნიშნავს}
+sirala|“Usta lekeye kanat çizdi.”|{ოსტატმა ლაქას ფრთები მიახატა.}|{ოსტატი}|yapan: {-მა}
+dinle|{ყავას თავი დავანებე.}|Kahveyi bıraktım.|Kahveyi masaya koydum.;Kahve istiyorum.;Kahve bitti.|{თავი დაანება}
+sec|Çocuğun sözü öyküde ne işe yarar?|Görüneni yalın biçimde söyler.|Ustayı suçlar.;Bilginleri kovar.;Kuşu siler.|{დაეღვარა}
+yaz|“Özgürlük” sözcüğünü Gürcüce yaz.|{თავისუფლება}||{თავისუფ-ლება}
+sec|“İkisi de doğru” cümlesindeki iki şey nedir?|simge ve kaza|kuş ve kedi;usta ve öğrenci;sayfa ve kitap|{ორივე}
+sec|{შავი} sözcüğünün karşıtı hangisidir?|{თეთრი}|{მსხვილი};{ცხელი};{მძიმე}|siyah – beyaz
+
+@@
+sec|{___ უყვარს ეს წიგნი?} (kim)|{ვის}|{ვინ};{ვინმა};{ვისი}|seven: {-ს}
+esle|Sözcüğü anlamıyla eşleştir.|{უჯრა}=çekmece;{სანთელი}=mum;{რვეული}=defter;{სადილი}=öğle yemeği||Yeni sözler
+sirala|“Çocuklar dışarıda oynuyor.”|{ბავშვები გარეთ თამაშობენ.}|{სახლში}|{გარეთ}
+dinle|{მცივა, ფანჯარა დახურე.}|Üşüyorum, pencereyi kapat.|Sıcak, pencereyi aç.;Pencere kırık.;Üşümüyorum.|{მცივა}
+sec|978 tarihli ünlü elyazması hangi manastırda yazıldı?|Oşki|Cvari;Gelati;Betania|bugün Erzurumʼda

@@ -1,0 +1,288 @@
+@ 1
+tablo: Tek haber, üç oda: “Süt bitti”|Oda;Cümle|resmî;{გაცნობებთ, რომ რძე დამთავრდა.}|arkadaşça;{რძე აღარაა!}|evde;{მაღაზიაში ვინ მიდის?}
+tablo: Kim kimdir?|Gürcüce;Türkçe|{სტუმარი};konuk|{მასპინძელი};ev sahibi|{შინაური};evden biri
+anlat: Kahvaltı masasında yanlış odanın dili, bilerek (konuşma bu ders için yazıldı):
+kon: ქმარი: გაცნობებთ, რომ რძე დამთავრდა. = Sütün bittiğini bilginize sunarım.
+kon: ცოლი: განცხადება მიღებულია. ვინ დალია? = Dilekçeniz alınmıştır. Kim içti?
+kon: ქმარი: საკითხი შესწავლის პროცესშია. = Konu inceleme sürecindedir.
+kon: ცოლი: ულვაში თეთრი გაქვს. = Bıyığın beyaz.
+kon: ქმარი: ... მაღაზიაში მივდივარ. = ... Dükkâna gidiyorum.
+kon: ცოლი: გმადლობთ თანამშრომლობისთვის. = İş birliğiniz için teşekkür ederiz.
+kon: ქმარი: პურიც ამოვიტანო? = Ekmek de getireyim mi?
+kon: ცოლი: ხო, გენაცვალე. = Hı hı, canım.
+anlat: Şaka, iki oda aynı masada durduğu sürece işler. {ულვაში თეთრი გაქვს} ile ev dili kapıyı aralar; son satırda herkes evdedir. {ხო} “evet”in en gündelik biçimidir: {დიახ} (resmî), {კი} (yansız), {ხო} (evde).
+yanlis: {რძე დაამთავრდა.}|{რძე დამთავრდა.}|kendiliğinden bitti
+yanlis: {პურიც ამოვიტან?} (getireyim mi)|{პურიც ამოვიტანო?}|öneri: istek kipi
+soz: რძე = süt|foto/1f95b
+soz: ულვაში = bıyık
+soz: დამთავრდა = bitti
+soz: თანამშრომლობა = iş birliği
+soz: ხო = hı hı, evet (gündelik)
+soz: თეთრი = beyaz
+soz: დალია = içti
+orn: ჩაი მოგიტანო? = Sana çay getireyim mi?
+orn: გაკვეთილი დამთავრდა. = Ders bitti.
+orn: რძე მაცივარშია. = Süt buzdolabında.
+[dene]
+sec|Sütü kimin içtiği nasıl anlaşılır?|bıyığından|sesinden;ayakkabısından;yazısından|{ულვაში თეთრი გაქვს}
+sec|En gündelik “evet” hangisidir?|{ხო}|{დიახ};{კი, ბატონო};{რა თქმა უნდა}|evde
+[test]
+sirala|“Süt bitti, dükkâna gidiyorum.”|{რძე დამთავრდა, მაღაზიაში მივდივარ.}|{დაამთავრა}|{დამთავრდა}
+esle|Cümleyi odasına yerleştir.|{გაცნობებთ}=resmî;{რძე აღარაა!}=arkadaşça;{გენაცვალე}=evde;{ერთხელ, დიდი ხნის წინ}=masal||Dört oda
+dinle|{ჩაი მოგიტანო?}|Sana çay getireyim mi?|Çayı kim getirdi?;Bana çay getir!;Çay içtin mi?|{მოგიტანო}
+
+@ 2
+tablo: Dünden bugüne|Değişen;Eski;Yeni|çoğul;{კაცნი};{კაცები}|kısalma;{რა არის};{რაა}|kısalma;{აღარ არის};{აღარაა}
+tablo: Eskinin yaşadığı yerler|Nerede?;Ne kalır?|atasözü;eski çoğul|tören dili;eski ekler|köy adları;unutulmuş sözcükler
+anlat: Bir öğretmen, bir duvar ve eksik bir harf (bu ders için yazıldı):
+oku: კედელზე ეწერა: „ნინო, დამელოდე.“ ერთი ასო აკლდა. = Duvarda “Nino, beni bekle” yazıyordu. Bir harfi eksikti.
+oku: მასწავლებელმა ასო ჩაამატა. მეორე დღეს ვიღაცას წაეშალა. = Öğretmen harfi ekledi. Ertesi gün biri silmişti.
+oku: სამჯერ ჩაამატა, სამჯერ წაშალეს. = Üç kez ekledi, üç kez sildiler.
+oku: მეოთხე საღამოს კუთხეში დადგა და დაელოდა. მოხუცი ქალი მოვიდა, ჩვრით ხელში. = Dördüncü akşam köşede durup bekledi. Yaşlı bir kadın geldi, elinde bezle.
+oku: „ის ყოველთვის ასე წერდა,“ თქვა ნინომ. = “O hep böyle yazardı,” dedi Nino.
+oku: მას შემდეგ მასწავლებელი გაკვეთილზე ხსნის: „ამ სიტყვას ორი მართლწერა აქვს.“ = O günden beri öğretmen derste şöyle açıklıyor: “Bu sözcüğün iki yazımı vardır.”
+anlat: Yazım kuralı herkes içindir; duvardaki yanlış ise tek bir kişinin sesidir. Nino adını söylemez, kim olduğunu biz {თქვა ნინომ} deyince anlarız. Kural bozulmamış, bir istisnayla zenginleşmiştir.
+yanlis: {სიტყვას ასოს აკლდა.}|{სიტყვას ასო აკლდა.}|eksik olan yalın
+yanlis: {სამი ჯერ}|{სამჯერ}|“… kez”: bitişik {-ჯერ}
+soz: აკლდა = eksikti
+soz: ჩაამატა = (içine) ekledi
+soz: სამჯერ = üç kez
+soz: ჩვარი = bez
+soz: კუთხე = köşe
+soz: ხსნის = açıklıyor; açıyor
+soz: ასო = harf
+orn: ორჯერ დავრეკე. = İki kez aradım.
+orn: მაღაზია კუთხეშია. = Dükkân köşede.
+orn: ერთი კოვზი აკლია. = Bir kaşık eksik.
+[dene]
+sec|Nino harfi neden siler?|Yazanın yanlışını korur.|Duvarı temizler.;Öğretmene kızar.;Okuma bilmez.|{ყოველთვის ასე წერდა}
+sec|“İki kez” nasıl denir?|{ორჯერ}|{ორი ჯერ};{მეორე};{ორივე}|{-ჯერ}
+[test]
+sirala|“Burada bir kaşık eksik.”|{აქ ერთი კოვზი აკლია.}|{კოვზს}|eksik olan yalın
+esle|Eskiyi yenisiyle eşleştir.|{კაცნი}={კაცები};{რა არის}={რაა};{აღარ არის}={აღარაა};{სად არის}={სადაა}||Kısalan dil
+dinle|{მაღაზია კუთხეშია.}|Dükkân köşede.|Dükkân kapalı.;Dükkân nerede?;Köşeyi dön.|{კუთხე}
+
+@ 3
+tablo: Metnin üç katı|Sözcük;Ne?|{ტექსტი};görünen|{ქვეტექსტი};duyulan|{კონტექსტი};çevresinde bilinen
+tablo: {-ობა}: kişiden kavrama|Kişi;Kavram|{ოსტატი};{ოსტატობა}|{მეგობარი};{მეგობრობა}|{მასპინძელი};{მასპინძლობა}
+anlat: Bir pencere, iki kişi ve bir alt metin (konuşma bu ders için yazıldı):
+kon: ეკა: ფანჯარა ღიაა. = Pencere açık.
+kon: გია: ლამაზი საღამოა. = Güzel bir akşam.
+kon: ეკა: გრილა. = Hava serin.
+kon: გია: ზაფხულში სასიამოვნოა. = Yazın hoş oluyor.
+kon: ეკა: გია, მცივა. = Gia, üşüyorum.
+kon: გია: აა! ეს ქვეტექსტი იყო? = Haa! O alt metin miydi?
+kon: ეკა: პირველი წინადადებიდან. = İlk cümleden beri.
+kon: გია: ოსტატობაა! ახლავე დავხურავ. = Ustalık bu! Hemen kapatıyorum.
+anlat: Eka isteğini üç basamakta açar: olgu ({ღიაა}), duyum ({გრილა}), kişi ({მცივა}). Gia metni okur, bağlamı kaçırır. C2ʼnin dinleme sınavı budur: Pencerenin açık olduğunu değil, neden söylendiğini duymak.
+yanlis: {მე მცივარ.}|{მე მცივა.}|üşümek kişiye gelir
+yanlis: {პირველ წინადადებისგან}|{პირველი წინადადებიდან}|… -den beri: {-იდან}
+soz: გრილა = hava serin
+soz: სასიამოვნო = hoş, keyifli
+soz: ღია = açık
+soz: ლამაზი = güzel
+soz: დახურა = kapattı
+soz: საღამო = akşam
+soz: ახლავე = hemen, şimdi
+orn: კარი დახურე, თუ შეიძლება. = Kapıyı kapat lütfen.
+orn: სასიამოვნოა თქვენი გაცნობა. = Tanıştığımıza memnun oldum.
+orn: საღამოს გრილა. = Akşamları serin olur.
+[dene]
+sec|Eka ilk cümlesinde aslında ne ister?|pencerenin kapanmasını|akşamı övmeyi;dışarı çıkmayı;su içmeyi|{ქვეტექსტი}
+sec|{მეგობრობა} ne demektir?|arkadaşlık|arkadaş;arkadaşça;arkadaşlar|{-ობა}
+[test]
+sirala|“Kapıyı kapat lütfen.”|{კარი დახურე, თუ შეიძლება.}|{გააღე}|{დახურვა}
+esle|Kişiyi kavramıyla eşleştir.|{ოსტატი}={ოსტატობა};{მეგობარი}={მეგობრობა};{მასპინძელი}={მასპინძლობა};{ბავშვი}={ბავშვობა}||{-ობა}
+dinle|{სასიამოვნოა თქვენი გაცნობა.}|Tanıştığımıza memnun oldum.|Sizi tanımıyorum.;Hoşça kalın.;Neredensiniz?|{გაცნობა}
+
+@ 4
+tablo: Dört yanıt, dört ölçüt|Kim?;Ölçüt|{ჯანერი};yabancı sayılmamak|{სელმა};düşte yanıt vermek|{დავითი};kötü şakayı anlamak|{მელექი};bulaşığı yıkamak
+tablo: Bir dakikalık konuşma|Bölüm;Başlangıç|an;{ერთ დილას ...}|nesne;{ხელში მეჭირა ...}|cümle;{მაშინ მივხვდი, რომ ...}
+anlat: Ders bitti, herkes gitti. Eteri ile Melek bulaşığın başında (konuşma bu ders için yazıldı):
+kon: მელექი: ჭიქები სად დავდო? = Bardakları nereye koyayım?
+kon: ეთერი: სადაც გინდა. = Nereye istersen.
+kon: მელექი: მარჯვნივ, ჭიქების თაროზე? = Sağa, bardakların rafına mı?
+kon: ეთერი: იცი და მეკითხები? = Biliyorsun da mı soruyorsun?
+kon: მელექი: სტუმარი კითხულობს. = Konuk sorar.
+kon: ეთერი: შინაური კი შაქარს თვითონ იღებს. = Evden biri ise şekeri kendi alır.
+kon: მელექი: შაქარი მეორე უჯრაშია. უკვე ავიღე. = Şeker ikinci çekmecede. Aldım bile.
+kon: ეთერი: ... ხომ გითხარი. = ... Demedim mi?
+anlat: Melek sözde konuktur, elinde ev sahibidir. Eteri kanıtı görünce hiçbir şey açıklamaz: {ხომ გითხარი} (demedim mi) hem övgü hem kabuldür. {კითხულობს} burada “okuyor” değil, “soruyor”.
+yanlis: {ჭიქები სად დავდე?} (koyayım)|{ჭიქები სად დავდო?}|soru + istek kipi
+yanlis: {შინაურმა თვითონ იღებს.}|{შინაური თვითონ იღებს.}|şimdiki zamanda yapan yalın
+soz: თარო = raf
+soz: ჭიქა = bardak
+soz: თვითონ = kendisi
+soz: შაქარი = şeker
+soz: იღებს = alıyor
+soz: სადაც გინდა = nereye istersen
+soz: მიხვდა = anladı, kavradı
+orn: სად დავდო პალტო? = Paltoyu nereye koyayım?
+orn: მე თვითონ გავაკეთებ. = Ben kendim yaparım.
+orn: წიგნები თაროზეა. = Kitaplar rafta.
+[dene]
+sec|Melekʼin evden biri olduğunu ne kanıtlar?|şekerin yerini bilmesi|soru sorması;geç kalması;bardak kırması|{უკვე ავიღე}
+sec|“Paltoyu nereye koyayım?”|{სად დავდო პალტო?}|{სად დადე პალტო?};{სად არის პალტო?};{სად დადო პალტო?}|ben + istek
+[test]
+sirala|“Ben kendim yaparım.”|{მე თვითონ გავაკეთებ.}|{შენ}|{თვითონ}
+esle|Kişiyi ölçütüyle eşleştir.|{ჯანერი}=taksi ücreti;{სელმა}=düş;{დავითი}=kötü şaka;{მელექი}=bulaşık||Ustalık
+dinle|{წიგნები თაროზეა.}|Kitaplar rafta.|Kitaplar masada.;Raf boş.;Kitabı aldım.|{თარო}
+
+@ 5
+tablo: Bir yanlışın dört evresi|Evre;Avluda|gaf;giden “geldim” der|şaka;çocuklar yineler|alışkanlık;kimse açıklamaz|kural;öğrenci kaydeder
+tablo: Gitmek ve gelmek|Gürcüce;Türkçe|{მოვედი};geldim|{წავედი};gittim|{მობრძანდი};hoş geldin, buyur|{საით?};nereye?
+anlat: Bir yıl sonra avluya kuralı bilmeyen biri taşınır (bu ders için yazıldı):
+oku: ნაზის ბინაში ახალი ოჯახი გადმოვიდა, პატარა გოგონათი. = Naziʼnin dairesine yeni bir aile taşındı, küçük bir kızla.
+oku: პირველ დილას გოგონა სკოლაში მიდიოდა. ჭიშკართან შემობრუნდა და დაიძახა: „წავედი!“ = İlk sabah kız okula gidiyordu. Bahçe kapısında dönüp seslendi: “Gittim!”
+oku: აივნებზე სიჩუმე ჩამოვარდა. არავინ იცოდა, რა ეპასუხა. = Balkonlara sessizlik çöktü. Kimse ne yanıt vereceğini bilmiyordu.
+oku: მე ფოსტალიონს შევხედე, ფოსტალიონმა მე. = Ben postacıya baktım, postacı bana.
+oku: „ჩვენთან ასე არ ამბობენ, შვილო,“ უთხრა ბოლოს ფოსტალიონმა. „აქ ყველა მოდის.“ = “Bizde öyle denmez yavrum,” dedi sonunda postacı. “Burada herkes gelir.”
+anlat: Bir zamanlar şaşıran postacı şimdi kuralı öğreten kişidir: Konuk ev sahibi olmuştur. {აქ ყველა მოდის} dilbilgisi açıklaması gibi başlar, avlunun felsefesi gibi biter.
+yanlis: {ოჯახი გადმოვიდნენ.}|{ოჯახი გადმოვიდა.}|topluluk adı tekil
+yanlis: {ჩვენთან ასე არ ამბობს.} (denmez)|{ჩვენთან ასე არ ამბობენ.}|genel özne: {-ენ}
+soz: ბინა = daire, konut
+soz: ოჯახი = aile
+soz: გადმოვიდა = (buraya) taşındı
+soz: ფოსტალიონი = postacı
+soz: დაიძახა = seslendi
+soz: სიჩუმე = sessizlik
+soz: სკოლა = okul
+orn: ახალ ბინაში გადავედით. = Yeni daireye taşındık.
+orn: აქ ასე არ ამბობენ. = Burada öyle denmez.
+orn: დიდი ოჯახი გვაქვს. = Kalabalık bir ailemiz var.
+[dene]
+sec|Kızın sözü neden sessizlik yaratır?|Avlunun kuralını bozar.|Çok yüksek seslidir.;Yanlış yazılmıştır.;Kaba bir sözdür.|{წავედი}
+sec|“Burada öyle denmez.”|{აქ ასე არ ამბობენ.}|{აქ ასე არ ვამბობ.};{აქ ასე არ თქვა.};{აქ ასე არ ამბობს.}|genel özne
+[test]
+sirala|“Kalabalık bir ailemiz var.”|{ჩვენ დიდი ოჯახი გვაქვს.}|{ოჯახები}|{გვაქვს}
+esle|Evreyi örneğiyle eşleştir.|gaf=ilk “geldim”;şaka=çocuklar;alışkanlık=yeni komşular;kural=postacının sözü||Avlu
+dinle|{ახალ ბინაში გადავედით.}|Yeni daireye taşındık.|Eski daireyi sattık.;Yeni daire kiralık.;Daire çok küçük.|{ბინა}
+
+@ 6
+tablo: Bir konuğun takvimi|Yıl;Olay|1887;Almanca Gürcü şiiri seçkisi|1889;Rustaveliʼnin Almancası|1892;Tiflisʼe yerleşir|1927;Didube Panteonu
+tablo: Seçki yapanın sözcükleri|Gürcüce;Türkçe|{რჩეული};seçki|{შემდგენელი};derleyen|{მთარგმნელი};çevirmen
+kultur: Bir dilin konuğu ev sahibi olabilir mi? 1852ʼde Breslauʼda doğan Alman yazar Arthur Leist Gürcistanʼa gezgin olarak geldi. Dili öğrenmekle kalmadı, 1887ʼde Gürcü şairlerinden ilk Almanca seçkiyi derledi; iki yıl sonra, İlia Çavçavadze ile İvane Maçabeliʼnin yardımıyla, “Kaplan Postlu Şövalye”yi Almancaya çevirdi. Sonra bavulunu bir daha açmamak üzere Tiflisʼe taşıdı. Gazete yönetti, yeni kurulan üniversitede ders verdi, kentin tanıdık yüzlerinden biri oldu. 1927ʼde öldüğünde Didube Panteonuʼna, Gürcü yazarların yanına gömüldü. Bir seçkinin önsözünü yazan konuk, sonunda o seçkinin bir sayfası oldu!
+anlat: Düşsel bir çevirmen ile bahçe komşusu (konuşma ve kişiler bu ders için yazıldı):
+kon: მეზობელი: ბატონო არნოლდ, სამშობლოში როდის ბრუნდებით? = Arnold Bey, yurdunuza ne zaman dönüyorsunuz?
+kon: არნოლდი: ხვალ. ოცი წელია, ხვალ. = Yarın. Yirmi yıldır yarın.
+kon: მეზობელი: და რა გაჩერებთ? = Peki sizi tutan ne?
+kon: არნოლდი: ერთი სტროფი ვერ ვთარგმნე. = Bir dörtlüğü çeviremedim.
+kon: მეზობელი: მხოლოდ ერთი? = Yalnız bir tane mi?
+kon: არნოლდი: ყოველ წელს სხვა. = Her yıl başka biri.
+kon: მეზობელი: მაშ, დარჩით. ბარდა დავთესე, ორი ოჯახისთვის. = Öyleyse kalın. Bezelye ektim, iki aile için.
+kon: არნოლდი: ... ხვალ გავთოხნი. = ... Yarın çapalarım.
+anlat: “Yarın” sözü iki kez söylenir: önce gidişi erteler, sonra kalışı başlatır. Çevrilemeyen dörtlük bahane, bezelye ise gerçektir. {ბატონო არნოლდ}: Seslenirken hem unvan hem ad biçim değiştirir.
+yanlis: {ბატონი არნოლდი!} (seslenme)|{ბატონო არნოლდ!}|seslenme hâli
+yanlis: {ოცი წელი ვცხოვრობ აქ უკვე.}|{უკვე ოცი წელია, აქ ვცხოვრობ.}|… yıldır: {-ა}
+soz: სამშობლო = yurt, vatan
+soz: სტროფი = dörtlük, kıta
+soz: დათესა = ekti
+soz: ბარდა = bezelye
+soz: თოხნის = çapalıyor
+soz: ყოველ წელს = her yıl
+soz: მთარგმნელი = (yazılı) çevirmen
+orn: ყოველ წელს ზღვაზე მივდივართ. = Her yıl denize gidiyoruz.
+orn: ბაღში ბარდა დავთესეთ. = Bahçeye bezelye ektik.
+orn: სამშობლო მენატრება. = Yurdumu özlüyorum.
+[dene]
+sec|Arthur Leist nereye gömüldü?|Didube Panteonuʼna|Breslauʼya;Berlinʼe;Batumiʼye|Tiflis
+sec|Arnold gitmemek için neyi gerekçe gösterir?|çevrilemeyen bir dörtlüğü|kötü havayı;parasızlığı;yitik pasaportu|{სტროფი}
+[test]
+sirala|“Her yıl denize gidiyoruz.”|{ყოველ წელს ზღვაზე მივდივართ.}|{ყოველი}|{-ს}
+esle|Yılı olayla eşleştir.|1887=seçki;1889=Rustaveli;1892=Tiflis;1927=Didube||Arthur Leist
+dinle|{სამშობლო მენატრება.}|Yurdumu özlüyorum.|Yurduma döndüm.;Yurdum uzakta.;Yurdum nerede?|{სამშობლო}
+
+@ 7|Dinleme|Avludan çıkan dört ses
+anlat: Son dinleme. Dört kişi avludan çıkarken bir şey söylüyor. Dinle ve bul: Kim konuk, kim ev sahibi? (Bu ders için yazıldı.)
+oku: წამყვანი: ოთხი ადამიანი ეზოდან მიდის. რომელი სტუმარია? = Sunucu: Dört kişi avludan çıkıyor. Hangisi konuk?
+oku: პირველი ხმა: ნახვამდის, დიდი მადლობა ყველაფრისთვის! = Birinci ses: Hoşça kalın, her şey için çok teşekkürler!
+oku: მეორე ხმა: პური ამოვიტანო? = İkinci ses: Ekmek getireyim mi?
+oku: მესამე ხმა: კარი არ ჩაკეტოთ, გასაღები დამრჩა! = Üçüncü ses: Kapıyı kilitlemeyin, anahtarım içeride kaldı!
+oku: მეოთხე ხმა: მოვედი! = Dördüncü ses: Geldim!
+oku: მსმენელი: პირველი სტუმარია. ძალიან ბევრი მადლობა. = Dinleyici: Birincisi konuk. Çok fazla teşekkür.
+oku: წამყვანი: და მეოთხე? = Sunucu: Ya dördüncüsü?
+oku: მსმენელი: მეოთხე ... ყველაზე შორს მიდის. = Dinleyici: Dördüncüsü ... en uzağa gidiyor.
+soz: ნახვამდის = hoşça kalın, görüşmek üzere
+soz: ჩაკეტა = kilitledi
+soz: დამრჩა = bende kaldı, (yanıma almayı) unuttum
+soz: მადლობა = teşekkür
+soz: ყველაფერი = her şey
+soz: შორს = uzağa, uzakta
+soz: ადამიანი = insan, kişi
+soz: ამოიტანა = (yukarı) getirdi
+tablo: Kim konuşuyor?|Ses;İpucu;Kim?|birinci;{დიდი მადლობა};konuk|ikinci;{პური};evden biri|üçüncü;{გასაღები};ev sahibi|dördüncü;{მოვედი!};avlunun dili
+tablo: Vedalaşma sözleri|Gürcüce;Türkçe|{ნახვამდის};görüşmek üzere|{მშვიდობით};elveda, esen kalın|{კარგად იყავი};iyi kal|{დროებით};şimdilik
+anlat: Yakınlık arttıkça teşekkür azalır, istek çoğalır: Konuk teşekkür eder, evden biri ekmek getirir, ev sahibi anahtarını unutur. Dördüncü sesi yalnız avlunun öyküsünü bilen çözer; dinleyicinin üç noktası bu yüzden uzundur.
+yanlis: {კარი არ ჩაკეტეთ!} (kilitlemeyin)|{კარი არ ჩაკეტოთ!}|yasak: {არ} + istek kipi
+yanlis: {მადლობა ყველაფერს!}|{მადლობა ყველაფრისთვის!}|… için: {-ისთვის}
+orn: მადლობა დახმარებისთვის! = Yardımınız için teşekkürler!
+orn: ნახვამდის, ხვალამდე! = Görüşmek üzere, yarına kadar!
+orn: ტელეფონი სახლში დამრჩა. = Telefonum evde kaldı.
+anlat: Dinleme görevi: İkinci dinleyişte dört cümleyi Gürcüce yaz. Sonra kendi evinden ya da işyerinden çıkarken söylenen dört cümle kaydet: konuk, evden biri, ev sahibi ve yalnız sizin anlayacağınız bir söz. Dinleyen dördünü de bulabiliyor mu?
+[dene]
+sec|Konuğu ele veren nedir?|fazla teşekkür|unutulan anahtar;ekmek sorusu;yüksek ses|birinci ses
+sec|Anahtarını unutan kimdir?|ev sahibi|konuk;postacı;sunucu|{გასაღები დამრჩა}
+yaz|“Teşekkür” sözcüğünü Gürcüce yaz.|{მადლობა}||{მადლ-ობა}
+sirala|“Telefonum evde kaldı.”|{ტელეფონი სახლში დამრჩა.}|{დავრჩი}|{დამრჩა}
+dinle|{ნახვამდის, ხვალამდე!}|Görüşmek üzere, yarına kadar!|Hoş geldiniz!;Yarın gelmeyin!;Dün görüştük.|{ნახვამდის}
+[test]
+esle|Sesi kişiyle eşleştir.|birinci=konuk;ikinci=evden biri;üçüncü=ev sahibi;dördüncü=avlunun dili||Dört çıkış
+sec|“Yardımınız için teşekkürler!”|{მადლობა დახმარებისთვის!}|{მადლობა დახმარება!};{მადლობა დახმარებას!};{დახმარება მადლობას!}|{-ისთვის}
+sirala|“Kapıyı kilitlemeyin lütfen.”|{კარი არ ჩაკეტოთ, გეთაყვა.}|{ჩაკეტეთ}|yasak
+yaz|“İnsan” sözcüğünü Gürcüce yaz.|{ადამიანი}||{ადამი-ანი}
+sec|En kesin ayrılık sözü hangisidir?|{მშვიდობით}|{დროებით};{ნახვამდის};{ხვალამდე}|elveda
+dinle|{მადლობა ყველაფრისთვის!}|Her şey için teşekkürler!|Her şey hazır!;Hepsi bu kadar!;Hiçbir şey istemem!|{ყველაფერი}
+sec|Dinleyici dördüncü ses için neden duraklar?|Sözün ardındaki vedayı sezer.|Sesi duymaz.;Yanıtı bilmez.;Sunucuya kızar.|{მოვედი}
+sec|{დროებით} ne demektir?|şimdilik|sonsuza dek;hemen;bazen|{დრო}
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Son özet. Her sözü üç odada söyle: tören salonunda, avluda, mutfakta.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Çay getireyim mi?;{ჩაი მოგიტანო?}|İki kez;{ორჯერ}|Memnun oldum;{სასიამოვნოა თქვენი გაცნობა}|Nereye koyayım?;{სად დავდო?}|Burada öyle denmez;{აქ ასე არ ამბობენ}|Her yıl;{ყოველ წელს}|Görüşmek üzere;{ნახვამდის}
+anlat: Çeviri tuzağı: Anlatıcı iki sözcüğü “karıştırıyordu”. Türkçede tek fiil, Gürcücede dört ayrı el: İki şeyi birbirine karıştırmak {არევა}. Çorbayı kaşıkla {მორევა}. Dergiyi, defteri {გადაფურცვლა}. Başkasının işine karışmak {ჩარევა}.
+yanlis: “Çorbayı karıştır.” = {წვნიანი აურიე.}|“Çorbayı karıştır.” = {წვნიანს მოურიე.}|kaşıkla: {მორევა}
+orn: თარიღები ამერია. = Tarihleri karıştırdım.
+orn: წვნიანს მოურიე, არ დაიწვას. = Çorbayı karıştır, dibi tutmasın.
+orn: ნუ ერევი, გეთაყვა. = Karışma lütfen.
+soz: აერია = (birbirine) karıştırdı
+soz: მოურია = (kaşıkla) karıştırdı
+soz: გადაფურცლა = (sayfaları) karıştırdı, çevirdi
+soz: ჩაერია = (işe, söze) karıştı
+oku: ზარი = Zil
+oku: ჩვენს ზართან სხვისი სახელი ეწერა, და ოცი წელი არ შეგვიცვლია. = Zilimizin yanında başkasının adı yazılıydı ve yirmi yıl değiştirmedik.
+oku: ჯერ დრო არ გვქონდა. მერე სტუმრებს უკვე ასე ვუხსნიდით: „დარეკეთ იქ, სადაც ჩვენ არ ვწერივართ.“ = Önce vaktimiz yoktu. Sonra konuklara artık böyle anlatıyorduk: “Bizim yazmadığımız zile basın.”
+oku: ერთ საღამოს ზარმა დარეკა. კართან უცნობი კაცი იდგა, ყვავილებით. = Bir akşam zil çaldı. Kapıda tanımadığımız bir adam duruyordu, çiçeklerle.
+oku: „ოცი წელი სხვაგან ვცხოვრობდი,“ თქვა. „მეგონა, აქ აღარავის ვახსოვდი.“ = “Yirmi yıl başka yerde yaşadım,” dedi. “Burada beni kimse anımsamaz sanıyordum.”
+oku: ეს ის სახელი იყო. = O addı bu.
+oku: ჩაი დავუსხით. მეორე დღეს მის სახელს ქვემოთ ჩვენი მივაწერეთ. = Ona çay koyduk. Ertesi gün onun adının altına kendimizinkini yazdık.
+soz: ზარი = zil, çan|foto/1f514
+soz: დარეკა = (zil, telefon) çaldı; aradı
+soz: სხვისი = başkasının
+soz: სხვაგან = başka yerde
+soz: შეცვალა = değiştirdi
+soz: სახელი = ad
+soz: ყვავილი = çiçek
+soz: ახსოვს = anımsıyor
+anlat: Tembellikten kalan bir etiket, bir insan için anımsanmanın kanıtı olur. Yanlış yirmi yılda kurala, sonra bir armağana dönüşür. Son cümlede ev sahibi kim, konuk kim? İki ad alt alta durduğuna göre soru kapanmıştır.
+anlat: Yazma görevi: Bu programdaki son öykünü yaz. Bir kapı, bir ad ve bir yanlış anlama olsun; on–on iki cümle. Konuk ile ev sahibi öykünün ortasında yer değiştirsin. “Karıştırmak”ın en az iki Gürcüce karşılığını kullan ve son cümleyi yüksek sesle oku.
+[dene]
+sec|Adamın adı kapıda neden kalmıştı?|Ev halkı değiştirmeye üşenmişti.|Onu bekliyorlardı.;Kural öyleydi.;Kapı eskiydi.|{დრო არ გვქონდა}
+sec|“Tarihleri karıştırdım.”|{თარიღები ამერია.}|{თარიღებს მოვურიე.};{თარიღებში ჩავერიე.};{თარიღები გადავფურცლე.}|birbirine
+sirala|“Bir akşam zil çaldı.”|{ერთ საღამოს ზარმა დარეკა.}|{ზარი}|çalan: {-მა}
+yaz|“Çiçek” sözcüğünü Gürcüce yaz.|{ყვავილი}||{ყვავ-ილი}
+dinle|{ნუ ერევი, გეთაყვა.}|Karışma lütfen.|Çorbayı karıştır lütfen.;Konuş lütfen.;Bana yardım et lütfen.|{ჩარევა}
+[test]
+esle|“Karıştırmak”ı eşleştir.|tarihleri={არევა};çorbayı={მორევა};dergiyi={გადაფურცვლა};işe={ჩარევა}||Dört karıştırma
+sec|Aile sonunda ne yapar?|Kendi adını onunkinin altına yazar.|Eski adı siler.;Evden taşınır.;Zili söker.|{ჩვენი მივაწერეთ}
+sirala|“Kapıda bir adam duruyordu.”|{კართან ერთი კაცი იდგა.}|{კაცმა}|süren geçmişte özne yalın
+dinle|{წვნიანს მოურიე.}|Çorbayı karıştır.|Çorbayı iç.;Çorbayı ısıt.;Çorba bitti.|{მორევა}
+sec|Adam neden çiçekle gelir?|Kendi adını görmeyi umar, konuk gibi gelir.|Çiçek satar.;Yanlış kapıya gelmiştir.;Düğüne gider.|{უცნობი კაცი}
+yaz|“Ad” sözcüğünü Gürcüce yaz.|{სახელი}||{სახ-ელი}
+sec|{სხვაგან} ne demektir?|başka yerde|başkasının;başka zaman;hiçbir yerde|yer
+sec|Öykünün son görüntüsü ünitenin hangi düşüncesini taşır?|Konuk ile ev sahibi aynı kapıda buluşur.|Kural bozulmamalıdır.;Ad önemsizdir.;Yirmi yıl kısadır.|iki ad alt alta
+
+@@
+sec|{სად ___ ჭიქა?} (koyayım)|{დავდო}|{დადო};{დავდე};{დადე}|ben + istek kipi
+esle|Sözcüğü anlamıyla eşleştir.|{ზარი}=zil;{თარო}=raf;{ბინა}=daire;{რძე}=süt||Son sözler
+sirala|“Bahçeye bezelye ektik.”|{ჩვენ ბაღში ბარდა დავთესეთ.}|{ბარდას}|geçmişte nesne yalın
+dinle|{აქ ყველა მოდის.}|Burada herkes gelir.|Buraya kimse gelmez.;Herkes gitti.;Herkes nerede?|{მოდის}
+sec|1892ʼde Tiflisʼe yerleşen, Rustaveliʼyi Almancaya çeviren yazar kimdir?|Arthur Leist|Nikoloz Barataşvili;Robert Sturua;Eldar Şengelaya|konuk ve ev sahibi
