@@ -1,0 +1,295 @@
+alın|\bforehead\b
+boyun|\b(scarf|necklace) (around|on) (his|her|the) neck
+omuz|\bon (his|her) shoulder
+sırt|\b(back view|backside) of (a|the) (man|boy|person)|facing back
+kol|\btattoo on (his|her) (arm|hand)
+diz|\b(knee|knees)\b
+ayak parmağı|\btoes?\b
+avuç|\bpalm of|\bon (his|her|the|a) palm
+baş ağrısı|\bhands? on (his|her) (head|forehead)
+akan burun|\bblowing (his|her) nose|tissue.{0,20}nose
+hasta|\b(lying|laying|sleeping) on (a|the) (hospital )?bed\b.{0,80}hospital|patient
+sargı bezi|\bbandage
+gözyaşı|\btears?\b.{0,20}(eye|cheek|face)|\bcrying
+ameliyat|\b(surgery|surgeon|operation theat)
+asker|\b(soldier|army (man|person|uniform))
+palyaço|\bclown
+şarkıcı|\bsinging\b.{0,60}\bmic
+yolcu|\bpassengers? (sitting|seated)|sitting (inside|in) (the|a) (bus|train)
+müşteri|\b(customer|billing counter|cash counter)
+seyirci|\b(audience|spectators)
+hakem|\b(referee|umpire)
+cam silici|\bcleaning (the|a) (glass|window)
+kürekçi|\browing
+gelin|\bbride\b
+ikizler|\btwins?\b|two (girls|boys|kids|babies).{0,40}same (dress|clothes)
+komşu|\btwo (women|men|people).{0,30}talking
+arkadaş|\bfriends\b|hands? on.{0,20}shoulders?.{0,30}smiling
+torun|\bold (woman|man|lady).{0,40}(kid|child|baby|boy|girl)
+kız kardeş|\btwo girls.{0,40}smiling
+erkek kardeş|\btwo boys.{0,40}(smiling|standing|sitting)
+anne baba|\b(man|woman) and a? ?(woman|man).{0,40}(baby|kid|child)
+nine ve dede|\bold (couple|man and (a |an )?(old )?woman)
+kız arkadaş|\bcouple\b.{0,40}(holding|smiling|standing)
+sınıf arkadaşı|\bstudents?\b.{0,40}(bench|desk|classroom)
+iş arkadaşı|\bpeople.{0,30}(laptop|table).{0,40}(office|meeting)
+kral|\bcrown on (his|the) head
+kraliçe|\bcrown on her head|\bqueen\b
+prens|\bprince\b
+prenses|\bprincess|\btiara
+şövalye|\barmou?r\b.{0,40}(horse|sword|shield|man|person)|\bknight
+cadı|\bwitch
+canavar|\bmonster
+hayalet|\bghost
+melek|\bangel\b
+süper kahraman|\b(superman|superhero|super hero|cape)\b
+nedime|\bbridesmaid
+kucak|\bon (his|her) lap
+şemsiyenin altında|\b(under|holding) (an|the) umbrella
+yorgun|\bsleeping (on|in).{0,30}(chair|bench|train|bus|desk|table)
+korkmuş|\b(scared|frightened|shocked)
+utangaç|\bcovering (his|her) face|\bshy\b
+neşeli|\b(laughing|cheerful)
+sakin|\bmeditat
+heyecanlı|\b(cheering|excited|raising (his|her|their) hands)
+gururlu|\bmedals?\b.{0,30}neck
+meraklı|\bmagnifying glass
+aç|\beating (food|a burger|pizza|noodles|rice)
+sabırlı|\bfishing (rod|pole|stick)
+uykulu|\byawn
+yalnız|\bperson (is )?sitting (alone )?on (a|the) bench|alone
+komik|\b(tongue out|funny face|sticking (out )?(his|her) tongue)
+meşgul|\b(working|typing) on (a|the|his|her) (laptop|computer)
+tembel|\b(lying|laying|sleeping) on (a|the) (sofa|couch)
+çalışkan|\bstudying|\breading (a|the) books?.{0,30}table
+cesur|\bfirefighter|\bfire fighter
+yaramaz|\b(kid|child|boy|girl|baby).{0,40}(paint|colou?rs) on (his|her)
+uslu|\b(kid|child|boy|girl) (is )?(sitting and )?reading
+uzun boylu|\bbasketball player
+iri yapılı|\b(body ?builder|muscular|muscles)
+zarif|\bballet|\bballerina|\bgown\b
+yaşlı|\bold (man|woman|person|lady)\b
+dalgalı saç|\bcurly hair
+uzanmak|\b(lying|laying) on (the )?(grass|ground|beach|sand)
+eğilmek|\bbending
+uyanmak|\bstretching|alarm clock
+yıkamak|\bwashing (his|her|their|the)? ?(hands?|face)
+giyinmek|\b(wearing|buttoning|tying).{0,20}(tie|shirt).{0,30}mirror|adjusting (his|her) (tie|shirt)
+içmek|\bdrinking\b
+dinlenmek|\bhammock
+esnemek|\bstretching\b
+duş almak|\bshower
+fırçalamak|\b(brushing|tooth ?brush.{0,30}mouth)
+dinlemek|\b(wearing|with|has) (a )?headphones?
+müzik dinlemek|\b(headset|earphones|headphones) (on|in|to) (his|her)
+konuşmak|\b(two|people|men|women|persons).{0,30}(are )?(talking|speaking) (to|with)
+öğretmek|\bteacher|\bteaching|board.{0,40}(classroom|explaining)
+öğrenmek|\bstudents?\b.{0,40}(writing|reading|listening)
+şarkı söylemek|\bsinging
+ödev yapmak|\b(kid|child|boy|girl|student).{0,30}writing (on|in)
+tıklamak|\bhand on (a|the) mouse|holding (a|the) (computer )?mouse
+gülmek|\blaughing
+ağlamak|\bcrying|\bweeping
+bağırmak|\b(shouting|screaming|yelling)
+fısıldamak|\bwhisper|\bin(to)? (his|her) ear\b
+öpmek|\bkissing
+teşekkür etmek|\b(shaking hands|handshake)
+özür dilemek|\b(folded hands|joining hands|bowing)
+göz kırpmak|\b(wink|one eye closed|closed one eye)
+oturmak|\b(man|woman|person|boy|girl) (is )?sitting on (a|the) chair\b
+ayakta durmak|\b(man|woman|person|boy|girl) (is )?standing and (smiling|posing)
+atlamak|\b(jumping over|long jump|hurdle)
+zıplamak|\bjumping\b
+düşmek|\b(falling|fell|fallen)\b.{0,20}(ground|snow|floor|down)
+sekmek|\b(bouncing|dribbling|basketball in (his|her) hand)
+sallanmak|\b(on|sitting on) (a|the) swing
+paten kaymak|\b(roller ?skat|skating|inline skates)
+çekmek|\bpulling (a|the)
+taşımak|\bcarrying (a|the|some)
+vermek|\bgiving (a|the|something|some)
+almak|\b(receiving|taking) (a|the|an) (award|gift|trophy|certificate)
+açmak|\bopening (a|the)
+kapatmak|\bclosed door|\bclosing (a|the)
+yakalamak|\b(catching|to catch) (a|the) (ball|frisbee)
+havaya atmak|\b(throwing|flying in the air).{0,20}(caps?|hats?|ball|baby)
+tutmak|\bholding (each other|hands|their hands)
+pişirmek|\bcooking\b
+kesmek|\bcutting (a|the|some|paper|cake)
+soymak|\bpeeling
+karıştırmak|\b(stirring|mixing)
+doldurmak|\bpouring
+kırmak|\b(broken egg|egg ?shells?|breaking)
+doğramak|\b(chopping|cutting (the )?vegetables)
+haşlamak|\bboil(ed|ing) eggs?
+yoğurmak|\b(knead|dough)
+rendelemek|\bgrat(er|ing)
+kızartmak|\bfrying|\bfry(ing)? pan
+sıkmak|\b(squeez|juicer)
+bulaşık yıkamak|\bwashing (the )?(dishes|utensils|plates|vessels)
+kahvaltı etmek|\bbreakfast
+yemek yemek|\b(people|persons|family).{0,30}(eating|having food)
+süslemek|\bdecorat(ing|ion).{0,30}(cake|tree)
+üflemek|\bblowing\b
+temizlemek|\b(cleaning|wiping)
+süpürmek|\bsweeping|\bbroom
+asmak|\bclothes.{0,30}(hanging|rope|hanged)
+dikmek|\b(stitching|sewing|knitting)
+onarmak|\brepairing|\bfixing
+paketlemek|\bgift (wrap|box)|wrapping
+ütü yapmak|\biron(ing)? (box|clothes|board)
+yatağı toplamak|\bbed\b.{0,30}(bed ?sheet|blanket|pillows)
+satın almak|\b(buying|shopping|super ?market)
+satmak|\b(selling|vendor)
+göndermek|\b(post ?box|letter ?box|mail ?box)
+aramak|\btalking (on|in|over) (a|the|his|her) (mobile|phone|telephone|cell)
+beklemek|\b(waiting|bus stop)
+göstermek|\bpointing (at|to|his|her|towards)
+bulmak|\b(searching|metal detector)
+yardım etmek|\bhelping
+bakmak|\bbinoculars?
+dokunmak|\btouching
+saklanmak|\bhiding
+vurmak|\b(hitting|hammer)
+oynamak|\b(kids|children) (are )?playing
+çalmak|\bplaying (a |the )?(guitar|violin|piano|drums)
+koklamak|\bsmelling
+çalışmak|\bworking\b
+kazanmak|\b(holding|lifting) (a|the) (trophy|cup)\b
+kutlamak|\b(celebrating|confetti)
+uçmak|\bbird (is )?flying in the (air|sky)
+görmek|\b(eye ?glass|spectacles).{0,40}eye|closeup.{0,20}eye
+giymek|\b(tying|wearing|putting on).{0,20}(shoe|shoelace)
+buluşmak|\bhugging
+doğmak|\b(new ?born|infant)
+anlatmak|\b(explaining|telling|storytell)
+sormak|\brais(ing|ed) (his|her|their) hands?
+tartışmak|\b(discussing|discussion|debate)
+kavga etmek|\b(fighting|boxing)
+barışmak|\bshaking (their )?hands
+paylaşmak|\bsharing|\bfeeding (the |a )?(man|woman|boy|girl|kid|child)
+hatırlamak|\b(photo album|photos? in (his|her) hand|looking at (a |the )?photo)
+seçmek|\bchoosing|\b(vegetables|fruits) in the (super ?market|store|market)
+dilek tutmak|\bblowing (the |a )?(candles?|dandelion)|dandelion
+hayal etmek|\blooking (through|outside|out of) (the |a )?window|thinking
+giyip denemek|\bhat\b.{0,40}(mirror|shop|store)
+sipariş vermek|\bwaiter|\bwaitress
+karar vermek|\b(sign ?boards?|direction boards?).{0,40}(pole|arrow)
+incelemek|\b(microscope|magnifying)
+büyümek|\b(sapling|seedling|sprout|small plants?)
+evlenmek|\bbride and (a |the )?(bride)?groom|\bwedding
+emekli olmak|\bold (man|woman|person|people).{0,30}(bench|chair)
+eğlenmek|\b(amusement park|carousel|merry go round|enjoying)
+korkutmak|\b(scary|halloween|mask)\b
+gıdıklamak|\btickl
+yalvarmak|\bdog.{0,30}(sitting and looking|looking up|begging)
+çığlık atmak|\bscreaming|mouth (wide )?open
+üfleyip söndürmek|\bblowing (the |a |out )*candles?
+tekme atmak|\bkicking
+fren yapmak|\bbicycle handle|\bbrake
+şarj etmek|\bcharg(er|ing)
+çiçek koparmak|\b(plucking|picking).{0,20}flower|holding (a )?flowers?.{0,30}(field|garden)
+üşümek|\b(jacket|coat|gloves|woolen).{0,40}snow
+giydirmek|\b(dressing|making (him|her) wear)
+trene yetişmek|\brunning\b.{0,40}(platform|station)
+yola çıkmak|\b(trekking|hiking|backpacks? .{0,20}walking|walking.{0,30}backpack)
+gezdirmek|\b(tourists?|guide)\b
+kaybolmak|\b(holding|looking (at|into)) (a |the )?map
+otobüse binmek|\b(boarding|getting (in|on|into)).{0,20}(bus|train)|entering (the )?bus
+inmek|\b(getting down|climbing down|walking down).{0,30}(stairs|steps|train|bus)
+karşıya geçmek|\b(crossing (the )?road|zebra crossing|crosswalk)
+kuyruğa girmek|\b(queue|standing in (a )?line)
+sulamak|\bwatering
+toplamak|\b(picking|plucking).{0,20}(fruit|apple|grape|berr|tomato|vegetable)
+biçmek|\b(lawn ?mower|grass cutter|cutting (the )?grass)
+kazmak|\bdigging|shovel
+binmek|\briding (a |the |on )*(horse|bicycle|bike)
+sürmek|\bdriving (a |the )?car|holding (a|the) steering
+kurtarmak|\brescu
+beslemek|\bfeeding
+yapıştırmak|\b(glue|pasting|sticker)
+saymak|\b(abacus|counting)
+ısırmak|\bbiting
+yakmak|\b(lighting|burning) (a |the )?(candle|matchstick|match stick)
+formda kalmak|\b(jogging|exercis|dumb ?bells?)
+yoga|\byoga
+yoga yapmak|\b(people|persons|women).{0,30}yoga
+havlamak|\bbark(ing)\b|dog.{0,30}mouth open
+ulumak|\bwolf|howl
+kükremek|\blion.{0,40}(mouth|roar|yawn)
+mırlamak|\bcat.{0,30}(eyes closed|sleeping)
+ötmek|\b(rooster|cock|hen)\b
+yumurtlamak|\beggs? in (a|the) nest|hen.{0,30}eggs?
+okşamak|\b(petting|touching|hand on).{0,15}(dog|cat|horse)
+yalamak|\blicking
+sağmak|\bmilking
+erimek|\b(melt|icicles?)
+donmak|\bfrozen|\bicicles?
+esmek|\b(hair (is )?flying|windsock|wind ?mill)
+konmak|\bbird.{0,30}(landing|spreading (its )?wings)
+havalanmak|\b(taking off|take off|aeroplane flying|airplane flying)
+çatlamak|\bcrack(s|ed)?\b
+kovalamak|\b(chasing|two dogs.{0,20}(running|playing))
+kaçmak|\bdeer.{0,20}running|\brunning (away|on (the )?(grass|ground))
+patlamak|\b(explo|bursting|burst)
+solmak|\b(dried|dry|withered) flowers?
+bölmek|\bslices of (bread|cake|chocolate)|chocolate bar
+yığmak|\b(pile|stack|heap) of (wood|logs|wooden logs|books)
+gömmek|\bdog.{0,30}(digging|sand|soil)
+gizlice gözetlemek|\bpeeping|peeking|looking through (a|the) (hole|fence)
+gözlük takmak|\bwearing (spectacles|specs|glasses|eyeglasses)
+dışarı bakmak|\b(cat|dog|person|boy|girl|man|woman).{0,30}looking (outside|through (the|a) window|out)
+yukarı bakmak|\blooking (up|upwards|at the sky)
+fişe takmak|\b(socket|plug)\b
+elektrik|\b(electric (pole|tower)|transmission tower|power lines)
+büyük|\belephants?\b
+küçük|\b(kitten|puppy|small (frog|lizard|bird|cat))
+uzun|\blong (train|bridge|snake)
+kalın|\bthick book|\bbig book|closed book
+dolu|\bglass (full of|with|filled with) (water|juice|milk)
+boş|\bempty (glass|chairs|room|road|bottle)
+sıcak|\b(hot (coffee|tea|water)|steam|smoke).{0,30}cup|cup.{0,30}(steam|smoke)
+soğuk|\b(ice cubes|snow man|snowman)
+kirli|\b(dirty|mud)\b
+yeni|\b(new|brand new) (car|shoe|bike)
+eski|\bold (car|shoes?|house|building|truck)
+açık|\bopen(ed)? (door|window)
+kapalı|\bclosed (door|window|shutter)
+ıslak|\bwet\b
+kuru|\b(dry land|dried land|cracked (soil|land|ground)|desert)
+yüksek|\b(tall|high) (building|tower|mountain)
+alçak|\bsmall wall|short wall|stone wall
+geniş|\b(wide road|highway|broad road)
+dar|\b(narrow|alley|lane between)
+hızlı|\b(cheetah|racing|horse (is )?running)
+yavaş|\b(snail|tortoise|turtle)
+ağır|\b(lifting weights?|weight ?lift|barbell)
+hafif|\bfeather|balloons? in the (air|sky)
+yumuşak|\bpillows?|cotton
+kırık|\bbroken (glass|window|plate|mirror)
+gürültülü|\b(drums?|loud ?speaker|megaphone)
+sessiz|\blibrary|finger on (his|her) lips
+mutlu|\b(happy|smiling) (kid|child|boy|girl|baby)|(kid|child|boy|girl|baby) (is )?smiling
+mutsuz|\bsad\b|crying (kid|baby|child)
+karanlık|\bdark (room|sky|background).{0,30}(light|moon)|\bat night\b
+aydınlık|\bsun ?light.{0,40}(room|window)|room.{0,40}windows?.{0,30}(light|sun)
+uzak|\bin the background.{0,30}mountains
+pahalı|\b(necklace|jewell?ery|diamond)
+içeride|\bsofa.{0,60}(room|television|lamp)
+dışarıda|\b(picnic|sitting on the grass)
+derin|\b(canyon|valley|scuba|under ?water)
+sığ|\bstanding in (the )?water|walking (in|on) (the )?water
+düzenli|\bbooks (are )?arranged|arranged in (a|the) (shelf|rack)
+dağınık|\b(messy|things? on the (floor|table)|scattered)
+içinde|\b(cat|kitten) (is )?(sitting |lying |laying )?(in|inside) (a|the) (box|basket|carton|bowl|sink)
+üstünde|\bcat (is )?(sitting |lying |laying |standing |sleeping )?on (a|the) (table|chair|sofa|car|wall|laptop|shelf)
+altında|\b(cat|dog) (is )?(sitting |lying |laying )?(under|below|beneath) (a|the)
+yanında|\bcat.{0,40}(beside|next to|near) (a|the)
+arkasında|\b(cat|dog).{0,30}behind (a|the)
+önünde|\b(cat|dog).{0,30}in front of
+arasında|\b(cat|dog|person|man|woman).{0,30}between
+karşısında|\b(two (cats|dogs|persons|men|women)).{0,30}(facing|looking at|opposite)
+yukarı|\b(climbing|walking up).{0,20}(stairs|steps|ladder|rock|wall)
+aşağı|\b(slide|sliding|coming down)
+dışarı|\b(cat|dog).{0,30}(door|window)
+boyunca|\b(path|walkway|road) (beside|along|near) (a |the )?(river|water|lake)
+köşede|\bstreet.{0,30}corner|corner of (the|a) (street|building)

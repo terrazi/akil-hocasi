@@ -25,4 +25,5 @@ jobs:
           if git fetch -q --depth 1 origin "$DAL" 2>/dev/null; then git reset -q --hard FETCH_HEAD; fi
           gonder() { git add -A; git commit -qm "$1" || return 0; git push -q origin "HEAD:refs/heads/$DAL"; }
           if [ "$IS" = al ]; then python3 ../depo/gorsel_uzak/foto.py al; gonder "secilenler"; exit 0; fi
+          if [ "$IS" = oi ]; then python3 ../depo/gorsel_uzak/foto_oi.py; gonder "oi aday"; exit 0; fi   # kullanıcı yönergesi 26.12 23:19
           for ((b=BAS; b<SON; b+=48)); do python3 ../depo/gorsel_uzak/foto.py ara $b $((b+48)); gonder "aday $b"; done
