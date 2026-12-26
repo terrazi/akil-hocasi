@@ -157,7 +157,7 @@ function Uygulama(kok) {
     const g = h('div', { class: 'uniteler' }, k), sr = siradaki(D, dil);
     birimler(D, dz).forEach(function (u) {
       const id = dz + '_' + u.n, simdi = sr && sr.k === dz && sr.u === u;
-      if (!u.d) { const b = dugme(g, 'sinavk' + (P[id] ? ' ok' : ''), 'sinav-' + u.n, function () { git([dil, 'sinav', dz, u.n]); }); img(b, u.n === 'bitirme' ? '1f3c6' : '1f4dd'); const s = h('span', {}, b); h('b', {}, s, u.tr); h('small', {}, s, u.s + ' soru, geçmek için ' + gecme(u.s) + ' doğru' + (P[id] ? ' · En iyi sonucun ' + P[id] : '')); return; }
+      if (!u.d) { const b = dugme(g, 'sinavk' + (P[id] ? ' ok' : ''), 'sinav-' + u.n, function () { git([dil, 'sinav', dz, u.n]); }); img(b, u.n === 'bitirme' ? 'simge/diploma' : 'simge/gorevler'); const s = h('span', {}, b); h('b', {}, s, u.tr); h('small', {}, s, u.s + ' soru, geçmek için ' + gecme(u.s) + ' doğru' + (P[id] ? ' · En iyi sonucun ' + P[id] : '')); return; }
       const b = dugme(g, 'unite' + (simdi ? ' simdi' : ''), 'unite-' + u.n, function () { git([dil, 'dersler', dz, u.n]); }); if (u.r) img(b, u.r); else h('i', { class: 'no' }, b, u.n.replace(/^0/, '')); const s = h('span', {}, b); h('small', {}, s, 'Ünite ' + u.n.replace(/^0/, '')); h('b', { lang: dil }, s, u.ad); h('span', { class: 'tr' }, s, u.tr);
       const n = h('span', { class: 'nokta', role: 'img', 'aria-label': u.d.filter(function (d) { return P[id + '_' + d.no]; }).length + ' / ' + u.d.length + ' ders bitti' + (P[id] ? ', test geçildi' : '') }, s); u.d.forEach(function (d) { h('i', { class: P[id + '_' + d.no] ? 'd' : null }, n); }); h('i', { class: 't' + (P[id] ? ' d' : '') }, n);
     });
@@ -186,7 +186,7 @@ function Uygulama(kok) {
   function sinavlar(D, dil) {
     const dz = yol[2] = D[yol[2]] ? yol[2] : 'a1', k = cerceve('Sınavlar', true, dil), P = puanlar(dil), L = function (d) { return D[d].ara.concat(D[d].bitirme || []); };
     sekmeler(k, D, dil, 'sinav', function (d) { return L(d).filter(function (u) { return P[d + '_' + u.n]; }).length + ' / ' + L(d).length; }); h('h2', { class: 'dzad' }, k, dz.toUpperCase() + ' · ' + DUZEY[dz]); h('p', { class: 'ack' }, k, 'Her ara sınav beş üniteyi, bitirme sınavı bütün düzeyi kapsar. İstediğin zaman yeniden girebilirsin.');
-    const g = h('div', { class: 'liste' }, k); L(dz).forEach(function (u) { const p = P[dz + '_' + u.n], c = dugme(g, p ? 'ok' : '', 'sinav-' + u.n, function () { git([dil, 'sinav', dz, u.n]); }); img(c, u.n === 'bitirme' ? '1f3c6' : '1f4dd'); const s = h('span', {}, c); h('b', {}, s, u.tr); h('small', {}, s, u.s + ' soru, geçmek için ' + gecme(u.s) + ' doğru'); if (p) h('em', {}, c, p + ' / ' + u.s); });
+    const g = h('div', { class: 'liste' }, k); L(dz).forEach(function (u) { const p = P[dz + '_' + u.n], c = dugme(g, p ? 'ok' : '', 'sinav-' + u.n, function () { git([dil, 'sinav', dz, u.n]); }); img(c, u.n === 'bitirme' ? 'simge/diploma' : 'simge/gorevler'); const s = h('span', {}, c); h('b', {}, s, u.tr); h('small', {}, s, u.s + ' soru, geçmek için ' + gecme(u.s) + ' doğru'); if (p) h('em', {}, c, p + ' / ' + u.s); });
   }
 
   /* ---- diyaloglar ---- */

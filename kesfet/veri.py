@@ -1,6 +1,7 @@
 # Keşfet verisi: veri(dil) → [{id,ad,tr,kat,r,n:[[ad,Türkçe,çokgen]],c:[[cümle,Türkçe]]}]   (kaynak: r.js bölgeleri, mekan*.txt, ka_nesne.txt, ka_yer.txt, ek_yer.txt)
 import json,re,collections
 D='/home/claude/dil/'; KAT={'x':'Ev','ev':'Ev','ok':'Okul','se':'Şehir','ul':'Ulaşım','do':'Doğa','dz':'Deniz','hv':'Hayvanlar','sp':'Spor','sa':'Sanat ve eğlence','is':'Meslekler','ku':'Kutlamalar','mv':'Mevsimler','uz':'Uzay','yi':'Yiyecek','gi':'Giyim','mu':'Müzik','ma':'Masal','vu':'Sağlık'}
+SAHNE={('ev-mutfak','cup'):'fincan',('ev-calisma','pen'):'tükenmez kalem',('ev-calisma','pencil'):'kurşun kalem',('se-avm','planter'):'çiçeklik'}   # aynı sahnede iki ayrı nesneye aynı Türkçe ad düşmesin
 def cumle(t): return [x.strip() for x in re.findall(r'[^.!?]+[.!?]+',t)]
 def yalin(b): return re.sub(r'\s*\([^)]*\)','',b).strip()
 def veri(l):
@@ -14,7 +15,7 @@ def veri(l):
         tr,en,tt,et=M[k]; n=[]
         for w,o in v['n'].items():
             if w not in S or not o.get('p'): continue
-            t=TRD.get(o['tr'],o['tr']); a=w if l=='en' else yalin(N.get(w+'|'+o['tr']) or N[w]); P=o['p'] if isinstance(o['p'][0][0],list) else [o['p']]; n.append([a,yalin(t) or t,[[[round(q[0],1),round(q[1],1)] for q in c] for c in P if len(c)>2]])
+            o=dict(o,tr=SAHNE.get((k,w),o['tr'])); t=TRD.get(o['tr'],o['tr']); a=w if l=='en' else yalin(N.get(w+'|'+o['tr']) or N[w]); P=o['p'] if isinstance(o['p'][0][0],list) else [o['p']]; n.append([a,yalin(t) or t,[[[round(q[0],1),round(q[1],1)] for q in c] for c in P if len(c)>2]])
         ad,m=(en,et) if l=='en' else Y[k]; A,B=cumle(m),cumle(tt)
         O.append(dict(id=k,ad=ad,tr=tr,kat=KAT[k.split('-')[0]],r=v['r'],n=n,c=[[a,b] for a,b in zip(A,B)] if len(A)==len(B) else [[m,tt]]))
     return O
