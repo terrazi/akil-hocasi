@@ -585,7 +585,11 @@ def egit(arg) -> None:
         istatistik.unlink(missing_ok=True)
         if time.time() > egitim_bitis - 600:
             break
-        ortam = {**os.environ, "PYTORCH_CUDA_ALLOC_CONF": "expandable_segments:True"}
+        # UNSLOTH_GC_KEEP_LAYERS=0: Unsloth'un Aralık 2026 sürümü gradyan kontrol noktalamasında bazı katmanların
+        # etkinleşmelerini boş bellekte tutuyor (2.7 GB); 26 Aralık'ta T4'lerde iki kartta da tek kartta da bellek
+        # taşmasıyla düştü. Eskisi gibi her katman yeniden hesaplanır.
+        ortam = {**os.environ, "PYTORCH_CUDA_ALLOC_CONF": "expandable_segments:True",
+                 "UNSLOTH_GC_KEEP_LAYERS": os.environ.get("UNSLOTH_GC_KEEP_LAYERS", "0")}
         ortam.pop("CUDA_VISIBLE_DEVICES", None)
         betik = [str(Path(__file__).resolve()), "ogren", "--model", hf_kimlik, "--veri", str(veri_dosyasi),
                  "--cikti", str(uyarlayici), "--istatistik", str(istatistik), "--bitis", str(egitim_bitis),
@@ -808,6 +812,7 @@ def llama_ortami(bin_k: Path) -> dict:
 def ogren(arg) -> None:
     """Eğitim süreci (torchrun ile her kartta bir tane). 4 bit taban + LoRA; süre dolunca bütün süreçler aynı adımda
     durur; 0. süreç uyarlayıcıyı ve istatistiği kaydeder."""
+    os.environ.setdefault("UNSLOTH_GC_KEEP_LAYERS", "0")   # unsloth yüklenmeden önce (bkz. egit)
     import torch
     import torch.distributed as dist
     from unsloth import FastLanguageModel  # noqa: I001 - unsloth, transformers'tan önce yüklenmeli
