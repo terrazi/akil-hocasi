@@ -31,6 +31,8 @@ def zaman(x,sr):
     return o
 def soyle(t,k):   # k. deneme: (ses, hız) ya da None
     if CUM: a=KT.generate(t.replace('’',"'"),sid=KSID,speed=((.86,.82,.9) if ne in('a1','a2') else (.94,.9,.98))[k%3]); return np.array(a.samples),a.sample_rate
+    if 3<=k<=6:   # kalıptan kesmede vurgusuz ilk hece gidiyor (instead→dead, return→turn): tek başına söyletilir
+        g=t.strip(); so=g[-1] if g[-1] in '!?' else ''; a=KT.generate(g.rstrip('.,!?;: ')+(so or '.!,?'[k-3]),sid=KSID,speed=(.88,.88,.88,.8)[k-3]); return np.array(a.samples),a.sample_rate
     ts=t.lower()[0] in 'szcjxg' or t.lower()[:2] in('sh','ch','th'); isl=re.match('s|z|ci|ce|cy',t.lower()) is not None; K=[KALIP[i] for i in((2,4,5,2,4,5) if isl else (1,4,2,5,0,3) if ts else (0,1,4,2,3,5))]; kl,c=K[k%6]
     g=t.strip(); so=g[-1] if g[-1] in '!?' else ''; g=g.rstrip('.,!?;: '); a=KT.generate((kl.format(g) if not so else kl.rstrip('.!').format(g)+so),sid=KSID,speed=(.88,.82,.94)[k//2%3]); x=np.array(a.samples); sr=a.sample_rate; Z=zaman(x,sr); i=next((n for n,z in enumerate(Z) if z[0]==c),None)
     if i is None or i+1>=len(Z): return None
@@ -63,6 +65,7 @@ def uz(a,b):
 def puan(t,h):
     a=nrm(t).replace(' ',''); b=nrm(h)
     if b.replace(' ','')==a or b in ESI.get(t.lower(),'').split(): return 0
+    if a[:1]=='a' and b[:2]=='a ' and len(t.split())==1 and re.sub(r'(.)\1',r'\1',b.replace(' ',''))==re.sub(r'(.)\1',r'\1',a): return 0   # afford → 'a ford', attend → 'a tend': aynı okunuş
     return uz(a,b.replace(' ',''))/max(1,len(a))+.5*(abs(len(b.split())-len(nrm(t).split())) if b else 1)     # fazladan sözcük ağır cezalı
 def kirp(x,sr):   # baştaki ve sondaki boşluğu at
     k=sr//100; e=np.array([np.sqrt(np.mean(x[i:i+k]**2)) for i in range(0,len(x)-k,k)]); v=np.where(e>.02*e.max())[0]; a=max(0,v[0]*k-int(.03*sr)); b=min(len(x),(v[-1]+1)*k+int(.06*sr)); return x[a:b]
@@ -72,17 +75,19 @@ def isle(x,sr,hedef,geri=True):   # son dosyaya giden işleme; dönen ses, dosya
     return np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',hedef,'-ar','16000','-ac','1','-f','f32le','-'],capture_output=True).stdout,'float32')
 TR='cumle' if os.environ.get('TUR')=='cumle' else 'sozcuk'; EK='' if AD=='heart' else AD+'_'; CK=os.environ.get('CIK') or Y+('ses/' if AD=='heart' else f'ses_{AD}/'); os.makedirs(CK,exist_ok=True)   # başka sesler ders_ses/ses_<ad>/ içinde, dosya adı aynı
 RF=(os.environ.get('CIK') or Y)+f'rapor_en_{TR}_{EK}{PC}.json'; RAP=json.load(open(RF)) if os.path.exists(RF) else {}
-HEP={}; [HEP.update(json.load(open(f))) for f in glob.glob((os.environ.get('CIK') or Y)+f'rapor_en_{TR}_{EK}[01].json')]
-W=[t for t in W if t not in HEP][PC::2]; HZ=(.85,.8,.92,.75,.88,.82,.95,.78)
+HEP={}; [HEP.update(json.load(open(f))) for f in glob.glob((os.environ.get('CIK') or Y)+f'rapor_en_{TR}_{EK}[0-9].json')]
+W=[t for t in W if t not in HEP][PC::int(os.environ.get('PAY','2'))]; HZ=(.85,.8,.92,.75,.88,.82,.95,.78)
 for n,t in enumerate(W):
     if time.time()-t0>dk*60: break
     en=(9,None,0,''); hazir=False
     for k in range(DEN):
         r=soyle(t,k)
-        if r is None: continue
+        if r is None or len(r[0])<r[1]*.08 or abs(r[0]).max()<1e-4: continue
         x,sr=r; p,h=enpuan(t,x,sr)
         if p<=.05 and not CUM:   # iki kez: ham kayıt ve son dosya
-            p2,h2=enpuan(t,isle(x,sr,'/tmp/es_%d.mp3'%PC),16000); p=max(p,p2); h=h2 if p>.05 else h; hazir=p<=ESIK   # denetlenen dosyanın kendisi kullanılır
+            z=isle(x,sr,'/tmp/es_%d.mp3'%PC)
+            if len(z)<1300: continue
+            p2,h2=enpuan(t,z,16000); p=max(p,p2); h=h2 if p>.05 else h; hazir=p<=ESIK   # denetlenen dosyanın kendisi kullanılır
         if p<en[0]: en=(p,x,sr,h,k)
         if p<=ESIK: break
     if en[1] is None: continue

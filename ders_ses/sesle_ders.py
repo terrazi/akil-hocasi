@@ -29,8 +29,8 @@ for t,kim,tur in O:
     if d=='en' and ton is None and len(t.split())<=3 and len(t)>1 and re.fullmatch(r"[A-Za-z'’ ,.!?-]+",t): gor.add(h); continue   # tek sözcükler en_sozcuk.py ile (Kokoro başa 'a/the' ekliyor)
     gor.add(h)
     if not os.path.exists(K+h+'.mp3') and not os.path.exists(DK+h+'.mp3'): J.append((u,ton,h))
-J=J[PC::2] if len(sys.argv)>4 else J
-if PC==0: json.dump(H,open(HF,'w'),ensure_ascii=False)
+PAY=int(os.environ.get('PAY','2')); J=J[PC::PAY] if len(sys.argv)>4 else J
+if PC==0 and '/' not in k: json.dump(H,open(HF,'w'),ensure_ascii=False)
 yok=sorted({x[1] for x in O if x[1] and x[1] not in TON})
 print(d,k,'parça',len(O),'dosya',len(gor),'kalan',len(J),'tonu olmayan kişiler',yok,flush=True)
 def yaz(x,r,p,h):

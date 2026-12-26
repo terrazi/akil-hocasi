@@ -11,6 +11,7 @@ def okun(t):
     return IP[t]
 def opuan(t,x,sr):   # iki tanımanın okunuş farkı: (iyisi, kötüsü, duyulanlar)
     a=okun(t); P=[]
+    if len(x)<sr//20: return 9,['','']
     for f in (duy2,duy):
         h=f(x,sr); q=0 if puan(t,h)==0 else uz(a,okun(h or 'x'))/max(1,len(a)) if h else 1
         if h and a[0] not in 'əɐa' and re.match(r'\W*(a|the|and|uh|in|oh)\W+\w',h.lower()) and not re.match('(a|the|and|in|oh) ',t.lower()): q+=.4   # başa eklenen ses (kullanıcı 25.12: sözcük tek başına)
@@ -20,7 +21,7 @@ SIRA=[('{0}.',.88),('{0}!',.88),('{0},',.88),('{0}?',.88),('{0}.',.78),('{0}!',.
 KAL=['{0}.','{0}!','{0}?','{0},','{0}. {0}.','I know... {0}.','I know; {0}.','I know - {0}.']
 def aday(t,kl,h):
     a=KT.generate(kl.format(t.strip().rstrip('.,!?')),sid=KSID,speed=h); x=np.array(a.samples); sr=a.sample_rate
-    if len(x)<sr//10: return None
+    if len(x)<sr//10 or abs(x).max()<1e-4: return None
     d=sr//100; e=np.array([np.sqrt(np.mean(x[j:j+d]**2)) for j in range(0,len(x)-d,d)]); e/=e.max(); v=e>.015
     if kl.count('{0}')==2 or 'know' in kl:   # en uzun durağın sonrasını al (en az 90 ms)
         i=int(np.argmax(v)); son=len(v)-int(np.argmax(v[::-1])); en=(0,0); j=i
@@ -38,7 +39,7 @@ for t in W:
     if time.time()-t0>DK*60: break
     u=t if t[-1] in '.!?' else t.rstrip(',:;')+'.'; es=Y+('ses/' if AK=='heart' else f'ses_{AK}/')+hashlib.md5(('en'+u+'None').encode()).hexdigest()+'.mp3'; ep=(9,['']); en=(9,None,0,[],'')
     if os.path.exists(es): ep=opuan(t,np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',es,'-ar','16000','-ac','1','-f','f32le','-'],capture_output=True).stdout,'float32'),16000)
-    if ep[0]>.06:
+    if ep[0]>.06 and okun(t):
         for kl,h in SIRA:
             r=aday(t,kl,h)
             if r is None: continue

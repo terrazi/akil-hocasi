@@ -1,0 +1,29 @@
+name: Dil programı sesleri
+# Yalnız dil-programi dalında; plan değişince çalışır. Kalan ders seslerini üretir, açık anahtarla şifreler; çıktı bir gün sonra silinir.
+on:
+  push:
+    branches: [dil-programi]
+    paths: ['ders_ses/uzak/plan.json']
+permissions:
+  contents: read
+concurrency: { group: dil-ses, cancel-in-progress: false }
+jobs:
+  ses:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      max-parallel: 18
+      matrix: { no: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19] }
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false, sparse-checkout-cone-mode: false, sparse-checkout: "/betik/\n/dersler/\n/ders_ses/*.py\n/ders_ses/*.json\n/ders_ses/*.txt\n/ders_ses/uzak/\n/diyalog/metin/\n/okuma/\n/kesfet/\n/oyunveri/\n/yarisma/\n/sozluk/" , filter: 'blob:none' }
+      - name: Araçlar
+        run: |
+          sudo apt-get update -q && sudo apt-get install -yq --no-install-recommends ffmpeg rubberband-cli >/dev/null
+          pip install -q --break-system-packages sherpa-onnx==1.13.8 numpy scipy soundfile
+          sudo mkdir -p /home/claude && sudo ln -sfn "$GITHUB_WORKSPACE" /home/claude/dil
+      - name: Üret
+        run: bash /home/claude/dil/betik/uzak/calis.sh ${{ matrix.no }} 320
+      - uses: actions/upload-artifact@v4
+        with: { name: 'ses-${{ matrix.no }}', path: 'cikti/', retention-days: 1, compression-level: 0, if-no-files-found: error }
