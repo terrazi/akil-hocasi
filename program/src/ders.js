@@ -39,7 +39,7 @@ function Ders(kok, ders, V, S) {
     return s;
   }
   function metin(ust, t, dokun) { t.split(/(\{[^}]*\})/).forEach(function (p) { if (p[0] === '{') hedefYaz(ust, p.slice(1, -1), dokun); else if (p) ust.append(p); }); return ust; }
-  function ara(w) { const S_ = V.sozluk || {}; let t = w.replace(/^[^A-Za-zა-ჰ]+|[^A-Za-zა-ჰ]+$/g, ''); if (!ka) t = t.toLowerCase(); return [t, S_[t] || S_[t.replace(/['’]/g, 'ʼ')] || S_[t.replace(/[ʼ’]/g, "'")]]; }
+  function ara(w) { const S_ = V.sozluk || {}; const o = w.replace(/^[^A-Za-zÀ-ɏა-ჰ]+|[^A-Za-zÀ-ɏა-ჰ]+$/g, ''), a = SozAnlam(S_, V.dil, o); return [ka || (a && a[0] === 'özel ad') ? o : o.toLowerCase(), a]; }
   function anlam(el, w) {
     kapatAnlam(); el.classList.add('ac'); const a = ara(w), k = gecici = h('div', { class: 'anlam', 'aria-live': 'polite' }, kok), i = h('div', {}, k); k.kz = el; dinleDugme(i, a[0]).classList.add('dn');
     const s = h('span', {}, i); h('b', { lang: V.dil }, s, a[0]); s.append(' '); s.append(a[1] ? a[1][0] : 'Bu sözcüğün anlamı sözlükte yok.'); if (a[1] && a[1][1]) h('small', {}, s, a[1][1]); const x = simgeli(h('button', { 'aria-label': 'Kapat' }, i), 'kapat'); x.onclick = kapatAnlam; oku(a[0]);

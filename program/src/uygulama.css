@@ -78,3 +78,10 @@ html{-webkit-text-size-adjust:100%}body{margin:0;background:var(--kag);color:var
 @media (min-width:700px){.konular{flex-wrap:wrap;overflow:visible;gap:8px 6px}}
 .duzey .ders7{line-height:0}.duzey .ders7 .simge{width:44px!important;height:44px!important;vertical-align:middle!important}.sy .duzey button{display:grid;grid-template-columns:44px 1fr;column-gap:12px;align-items:center}.sy .duzey button>i{grid-row:1/3}.sy .duzey button>b,.sy .duzey button>span{grid-column:2}
 .sozsec i .simge{border:2px solid #fff;border-radius:50%}
+
+/* nasıl kullanılır */
+.yrda{margin-top:18px!important}
+.yrd{max-width:760px;margin:auto;display:grid;gap:10px}.yrd details{border:1px solid var(--cizgi);border-radius:14px;background:var(--kart);min-width:0}.yrd details[open]{border-color:#b5c9f3}
+.yrd summary{display:flex;align-items:center;gap:14px;min-height:72px;padding:8px 14px;cursor:pointer;font-size:19px;list-style:none;-webkit-tap-highlight-color:transparent}.yrd summary::-webkit-details-marker{display:none}.yrd summary:focus-visible{outline:3px solid #e0a030;outline-offset:2px;border-radius:14px}
+.yrd summary img{width:52px;height:52px;object-fit:contain;flex:none}.yrd summary b{flex:1;min-width:0}.yrd summary:after{content:"";width:11px;height:11px;border-right:3px solid var(--mavi);border-bottom:3px solid var(--mavi);transform:rotate(45deg);margin:0 6px 6px 0;flex:none;transition:transform .15s}.yrd details[open] summary:after{transform:rotate(-135deg);margin-bottom:-6px}
+.yrd ul{margin:0;padding:2px 20px 18px 38px;font-size:18px;line-height:1.5}.yrd li{margin-bottom:9px}.yrd li:last-child{margin:0}

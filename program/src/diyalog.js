@@ -33,7 +33,7 @@ function Diyalog(kok, D, V, S) {
 
   /* ---- anlam kutusu ---- */
   const kutu = h('div', { class: 'anlamlar', hidden: '', 'aria-live': 'polite' }, kok), ic = h('div', {}, kutu);
-  function ara(w) { const z = V.sozluk, k = V.dil === 'en' ? w.toLowerCase() : w; return z[k] || z[k.replace(/['’]/g, 'ʼ')] || z[k.replace(/[ʼ’]/g, "'")]; }
+  function ara(w) { return SozAnlam(V.sozluk, V.dil, w); }
   function soyle(w) { const k = V.dil === 'en' ? w.toLowerCase() : w; return Ses.cal('w:' + w, V.sozSes(k) || V.ses(k) || V.sesKarma(D.s[w])); }
   function dokun(i, n, z) { if (caliyor) dur(); const k = sec.findIndex(function (x) { return x[0] === i && x[1] === n; }); if (sec.length && sec[0][0] !== i) { sec = []; } if (k >= 0) sec.splice(k, 1); else { sec.push([i, n]); soyle(tem(z.textContent)); } sec.sort(function (a, b) { return a[1] - b[1]; }); goster(); }
   function kapat() { sec = []; goster(); }

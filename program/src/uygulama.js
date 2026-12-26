@@ -39,7 +39,7 @@ function Uygulama(kok) {
     if (yol[0] === 'yeni' || yol[0] === 'profil') { profilForm(yol[0] === 'profil' ? p : null); return; }
     if (yol[0] !== 'panel') Panel.acik = false; Sure.dil(DILLER[yol[0]] ? yol[0] : null);
     if (yol[0] === 'profiller') { profiller(); return; } if (yol[0] === 'panel') { panel(); return; }
-    if (!yol.length) { diller(); return; }
+    if (yol[0] === 'yardim') { Yardim(cerceve('Nasıl kullanılır?', true), { resim: img }); return; } if (!yol.length) { diller(); return; }
     const dil = yol[0]; if (!DILLER[dil]) { git([], true); return; }
     let D; try { D = await hazirla(dil); } catch (e) { if (n === no) hata(e); return; } if (n !== no) return;
     const s = { undefined: dilSayfa, dersler: yol.length > 4 ? dersAc : yol.length === 4 ? unite : dersler, sinav: yol.length > 3 ? sinavAc : sinavlar, alfabe: alfabe, oyun: yol.length > 2 ? oyunAc : oyunlar, diyalog: yol.length > 2 ? diyalogAc : diyaloglar, oku: yol.length > 2 ? okuAc : okumalar, kesfet: yol.length > 2 ? kesifAc : kesifler, yarisma: yarismaAc, tekrar: tekrarAc, sozluk: yol.length > 2 ? sozlukAc : sozlukler, ses: dil === 'en' ? sesler_ : null }[yol[1]];
@@ -110,6 +110,7 @@ function Uygulama(kok) {
       const x = DILLER[d], b = dugme(g, 'dil ' + d, 'dil-' + d, function () { git([d]); }); const hf = h('span', { class: 'harfler', 'aria-hidden': 'true' }, b); img(hf, d === 'ka' ? 'simge/gurcuce' : 'simge/ingilizce'); h('span', { lang: d }, hf, x.harf); h('b', {}, b, x.ad); h('span', { class: 'oz', lang: d }, b, x.oz); const a = h('small', {}, b, ' ');
       dizin(d).then(function (D) { if (n !== no) return; const P = puanlar(d); if (!say(P)) { a.textContent = 'Yeni başlıyorsun'; return; } const s = siradaki(D, d); a.textContent = s ? s.k.toUpperCase() + ' · ' + (s.u.d ? s.u.n.replace(/^0/, '') + '. ünite' : s.u.tr) : 'Bütün dersler bitti!'; }).catch(function () { });
     }
+    simgeli(dugme(h('p', { class: 'orta yrda' }, k), 'duz sim', 'yardim', function () { git(['yardim']); }), 'yardim', 'Nasıl kullanılır?');
   }
 
   /* ---- dilin ana sayfası ---- */

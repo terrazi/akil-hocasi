@@ -1,7 +1,7 @@
 /* Oku ve dinle: sözcüğe dokununca okunur, Türkçesi altta görünür; hoparlöre dokununca cümle okunur ve Türkçesi açılır.
    Okuma(kok, T, V, o)  T: { ad, tr, dz, r, c: [[cümle, Türkçe]…], q: [{ s, d, y: […] }], bilgi }   o: { bitti(doğru, soru), sonraki(), yildiz: { al(biçim) → {madde, var}|null, koy(madde, v) } } */
 function Okuma(kok, T, V, o) {
-  const h = OY.h, dil = V.dil, RX = dil === 'ka' ? /[ა-ჰ]+(?:-[ა-ჰ]+)*/g : /[A-Za-z]+(?:['ʼ’-][A-Za-z]+)*/g, S = V.sozluk; let secili = null, calan = 0, no = 0, tr = Depo.al('okutr_' + dil) === 1;
+  const h = OY.h, dil = V.dil, RX = dil === 'ka' ? /[ა-ჰ]+(?:-[ა-ჰ]+)*/g : /[A-Za-zÀ-ɏ]+(?:['ʼ’-][A-Za-zÀ-ɏ]+)*/g, S = V.sozluk; let secili = null, calan = 0, no = 0, tr = Depo.al('okutr_' + dil) === 1;
   kok.className = 'ok5' + (o.sade ? ' sade5' : ''); const bas = h('header', { class: 'bas5' }, kok); if (T.r) h('img', { src: V.resim(T.r), alt: '', draggable: 'false' }, bas); const bt = h('div', {}, bas); parcala(h('h1', {}, bt), T.ad); if (T.tr) h('p', {}, bt, T.tr); h('small', {}, bt, T.dz.toUpperCase());
   function parcala(ust, t) { String(t).split(/(\{[^}]*\})/).forEach(function (p) { if (p[0] === '{') h('span', { lang: dil }, ust, p.slice(1, -1)); else if (p) ust.append(p); }); return ust; }
   const dg = h('div', { class: 'dug5' }, kok), bHep = h('button', { class: 'ana', 'data-is': 'hepsi' }, dg), bTr = h('button', { 'data-is': 'turkce' }, dg); bHep.onclick = function () { if (calan) dur(); else hepsi(0); }; bTr.onclick = function () { tr = !tr; Depo.yaz('okutr_' + dil, tr ? 1 : 0); durum(); };
@@ -20,9 +20,7 @@ function Okuma(kok, T, V, o) {
     dur(); if (!T.q.length && o.bitti) o.bitti(0, 0);
   }
   /* ---- sözcük ---- */
-  const bul = function (w) {
-    const x = S[w] || S[w.toLowerCase()] || S[w.charAt(0).toUpperCase() + w.slice(1)]; if (x || dil === 'ka') return x; const m = w.match(/^(.+)['’ʼ]s$/), y = m && (S[m[1]] || S[m[1].toLowerCase()]); if (y) return [y[0] + ' (iyelik: -in, -nin)', m[1]]; return /^[A-Z]/.test(w) ? ['özel ad'] : null;
-  };
+  const bul = function (w) { return SozAnlam(S, dil, w); };
   function obek(i, k) { const W = C[i].W.map(function (b) { return dil === 'en' ? b.dataset.w.toLowerCase().replace(/[’ʼ]/g, "'") : b.dataset.w; }); for (let n = 4; n > 1; n--) for (let a = Math.max(0, k - n + 1); a <= k && a + n <= W.length; a++) { const t = W.slice(a, a + n).join(' '); if (S[t]) return [t, S[t][0], a, n]; } return null; }
   function kapatAlt() { if (secili) secili.classList.remove('sec5'); kok.querySelectorAll('.ob5').forEach(function (b) { b.classList.remove('ob5'); }); secili = null; alt.hidden = true; }
   function sozcuk(i, k) {
