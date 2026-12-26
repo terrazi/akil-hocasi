@@ -1,0 +1,94 @@
+name: Dil programı denemesi
+# Yalnız dil-programi dalında; deneme içeriği ya da bu dosya değişince çalışır. Android, Windows ve iPhone paketlerini gerçek sistemlerde dener.
+on:
+  push:
+    branches: [dil-programi]
+    paths: ['.github/workflows/dil-programi.yml', 'deneme/**']
+permissions:
+  contents: read
+concurrency:
+  group: dil-programi-deneme
+  cancel-in-progress: true
+jobs:
+  paket:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false, sparse-checkout: "kabuk\ndeneme" }
+      - name: Araçlar
+        run: sudo apt-get update -q && sudo apt-get install -yq --no-install-recommends aapt apksigner zipalign dalvik-exchange android-sdk-platform-23 mono-mcs libmono-system-windows-forms4.0-cil libmono-system-web-extensions4.0-cil libmono-system-drawing4.0-cil nsis
+      - name: Derle
+        run: |
+          mkdir -p ic cikti; unzip -q deneme/icerik.zip -d ic; mkdir -p kabuk/windows/kitaplik; cp -r ic/kitaplik/. kabuk/windows/kitaplik/
+          DENEME=1 bash kabuk/android/derle.sh ic/program cikti/dil-deneme.apk 1
+          bash kabuk/windows/derle.sh ic/program cikti/Kurulum.exe
+          rm -rf kabuk/android/imza; ls -l cikti
+      - uses: actions/upload-artifact@v4
+        with: { name: dil-paket, path: cikti/, retention-days: 7 }
+  android:
+    needs: paket
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix: { api: [29, 34] }
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false, sparse-checkout: "kabuk\ndeneme" }
+      - uses: actions/download-artifact@v4
+        with: { name: dil-paket, path: cikti }
+      - name: Hazırlık
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules; sudo udevadm control --reload-rules; sudo udevadm trigger --name-match=kvm
+          pip install --break-system-packages -q websocket-client; unzip -p deneme/icerik.zip sesler.json > kabuk/deneme/sesler.json
+      - uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: ${{ matrix.api }}
+          arch: x86_64
+          target: google_apis
+          disable-animations: true
+          script: python3 kabuk/deneme/android.py cikti/dil-deneme.apk goruntu
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: dil-android-${{ matrix.api }}
+          path: goruntu/
+          retention-days: 7
+  windows:
+    needs: paket
+    runs-on: windows-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false, sparse-checkout: "kabuk\ndeneme" }
+      - uses: actions/download-artifact@v4
+        with: { name: dil-paket, path: cikti }
+      - name: Dene
+        shell: bash
+        env: { PYTHONUTF8: '1' }
+        run: |
+          pip install -q websocket-client pillow; unzip -p deneme/icerik.zip sesler.json > kabuk/deneme/sesler.json
+          python kabuk/deneme/windows.py cikti/Kurulum.exe goruntu
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: dil-windows, path: goruntu/, retention-days: 7 }
+  iphone:
+    runs-on: macos-15
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false, sparse-checkout: "kabuk\ndeneme" }
+      - name: iPhone kabuğu
+        run: |
+          bash kabuk/ios/kabuk.sh; mkdir -p ic goruntu cikti; unzip -q deneme/icerik.zip -d ic; cp ic/sesler.json kabuk/deneme/
+          cp kabuk/ios/Dil-kabuk.ipa cikti/; python3 kabuk/ios/doldur.py cikti/Dil-kabuk.ipa ic/program cikti/Dil-deneme.ipa sesli; echo "::notice title=iPhone kabuk::$(stat -f %z cikti/Dil-kabuk.ipa) bayt, $(lipo -archs kabuk/ios/Payload/Dil.app/Dil)"
+      - uses: actions/upload-artifact@v4
+        with: { name: dil-iphone-kabuk, path: cikti/Dil-kabuk.ipa, retention-days: 30 }
+      - name: Benzetimcide dene
+        run: |
+          python3 -c "import websocket" 2>/dev/null || pip3 install --break-system-packages -q websocket-client
+          python3 kabuk/deneme/ios.py ic/program goruntu
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: dil-iphone, path: goruntu/, retention-days: 7 }

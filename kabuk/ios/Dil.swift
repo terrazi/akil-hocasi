@@ -148,6 +148,17 @@ final class Ekran: UIViewController, WKScriptMessageHandler, WKNavigationDelegat
     }
 
     @objc private func sesGeldiMi() { if Pak(Dosyalar.belgeler) != nil { NotificationCenter.default.removeObserver(self); view.window?.rootViewController = Ekran() } }
+#if DENEME
+    func webView(_ w: WKWebView, didFinish n: WKNavigation!) {   // yalnız sınama derlemesi: betiği çalıştırır, sonucu dosyaya yazar
+        let o = ProcessInfo.processInfo.environment
+        guard let b = o["DIL_BETIK"], let c = o["DIL_SONUC"], let j = try? String(contentsOfFile: b, encoding: .utf8) else { return }
+        w.callAsyncJavaScript(j, arguments: [:], in: nil, in: .page) { r in
+            var m = ""
+            switch r { case .success(let v): m = v as? String ?? "bos"; case .failure(let e): m = "HATA " + String(describing: e) }
+            try? Data(m.utf8).write(to: URL(fileURLWithPath: c), options: .atomic)
+        }
+    }
+#endif
     private func ac() { web.load(URLRequest(url: URL(string: "dil://program/index.html")!)) }
     func webViewWebContentProcessDidTerminate(_ w: WKWebView) { ac() }   // bellek darlığında sayfa kapanırsa yeniden açılır; kayıtlar durur
     func webView(_ w: WKWebView, decidePolicyFor a: WKNavigationAction, decisionHandler: @escaping (WKNavigationActionPolicy) -> Void) { decisionHandler(a.request.url?.scheme == "dil" ? .allow : .cancel) }

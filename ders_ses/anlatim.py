@@ -67,4 +67,10 @@ if __name__=='__main__':
         M=harita(l); V=len(M); M={**bekleyen(l),**M}; print(l,'sırada bekleyen',len(M)-V); Y={}; n=0
         for f in sorted(glob.glob(D+f'program/veri/ders/{l}_*.json')): n+=isle(json.load(open(f)),l,M,(T,Y))[0]
         L=sorted(Y,key=lambda z:(-Y[z],z)); open(D+f'ders_ses/hd_ek_{l}.txt','w',encoding='utf8').write('\n'.join(L)+'\n'); print(l,'satır',n,'ses anahtarı',len(M),'hedef dilde eksik',len(L),L[:90])
+    G=set()
+    for k in('a1','a2','b1','b2','c1','c2'):      # düzey düzey: önce başlangıç dersleri
+        P={}
+        for l in('ka','en'):
+            for f in sorted(glob.glob(D+f'program/veri/ders/{l}_{k}_*.json')): isle(json.load(open(f)),l,{},(P,{}))
+        P={h:t for h,t in P.items() if h not in G}; G|=set(P); json.dump(P,open(D+f'ders_ses/tr_liste_{k}.json','w',encoding='utf8'),ensure_ascii=False,indent=0); print('tr',k,len(P))
     json.dump(T,open(D+'ders_ses/tr_liste.json','w',encoding='utf8'),ensure_ascii=False,indent=0); print('Türkçe parça',len(T),'harf',sum(map(len,T.values())))

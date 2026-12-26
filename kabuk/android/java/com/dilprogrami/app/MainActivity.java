@@ -67,6 +67,9 @@ public class MainActivity extends Activity {
     }
 
     private void kur() {
+        if ((getApplicationInfo().flags & android.content.pm.ApplicationInfo.FLAG_DEBUGGABLE) != 0) {
+            WebView.setWebContentsDebuggingEnabled(true);   // yalnız deneme paketinde
+        }
         web = new WebView(this);
         web.setBackgroundColor(0xFFF6F3EC);
         web.setOverScrollMode(View.OVER_SCROLL_NEVER);

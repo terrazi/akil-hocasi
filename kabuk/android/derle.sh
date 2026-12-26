@@ -1,8 +1,9 @@
 #!/bin/bash
 # APK: bash derle.sh <program klasörü (index.html, veri, resim, ses/ha, ses.pak, ses.dzn)> <çıktı.apk> [sürüm no]
 set -e; P=$(realpath "$1"); O=$(realpath -m "$2"); cd "$(dirname "$0")"; N=${3:-1}; J=/usr/lib/android-sdk/platforms/android-23/android.jar; T=$(mktemp -d); trap 'rm -rf $T' EXIT; unset JAVA_TOOL_OPTIONS _JAVA_OPTIONS
+DD=; [ -n "$DENEME" ] && DD=--debug-mode   # DENEME=1: sınama paketi (dışarıdan denetlenebilir), kendi geçici anahtarıyla
 IMZA=imza/dil.p12; if [ ! -f $IMZA ]; then mkdir -p imza; head -c 24 /dev/urandom | base64 | tr -d '/+=' > imza/sifre.txt; keytool -genkeypair -storetype PKCS12 -keystore $IMZA -storepass "$(cat imza/sifre.txt)" -alias dil -keyalg RSA -keysize 3072 -validity 12000 -dname "CN=Dil Programi" 2>/dev/null; fi
-mkdir -p $T/gen $T/cls $T/stub $T/kok/assets; aapt package -f -m -J $T/gen -M AndroidManifest.xml -S res -I $J --min-sdk-version 24 --target-sdk-version 34 --version-code $N --version-name 1.0.$N -F $T/a.apk
+mkdir -p $T/gen $T/cls $T/stub $T/kok/assets; aapt package $DD -f -m -J $T/gen -M AndroidManifest.xml -S res -I $J --min-sdk-version 24 --target-sdk-version 34 --version-code $N --version-name 1.0.$N -F $T/a.apk
 python3 - $T/a.apk <<'P'
 import sys,zipfile,shutil   # configChanges: 0x40002fff → 0x5000ffff
 f=sys.argv[1]; a=zipfile.ZipFile(f); b=zipfile.ZipFile(f+'2','w')

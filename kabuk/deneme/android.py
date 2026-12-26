@@ -1,0 +1,28 @@
+# Gerçek Android sisteminde (emülatör) deneme: python3 android.py <apk> <görüntü klasörü>
+import subprocess,sys,os,time,re
+from cdp import Sayfa,betik,yaz
+Y=os.path.dirname(os.path.abspath(__file__)); P='com.dilprogrami.app'; apk,G=sys.argv[1:3]; os.makedirs(G,exist_ok=True); H=0
+def adb(*a,sn=300): r=subprocess.run(['adb',*a],capture_output=True,text=True,timeout=sn); return (r.stdout+r.stderr).strip()
+api=adb('shell','getprop','ro.build.version.sdk'); wv=adb('shell','dumpsys','webviewupdate'); print('Android',api,re.findall(r'Current WebView package.*',wv)); print(adb('install','-r',apk))
+adb('logcat','-c')
+def ac():
+    print(adb('shell','am','start','-W','-n',P+'/.MainActivity')[-200:]); t=time.time()
+    while time.time()-t<120:
+        pid=adb('shell','pidof',P).split(' ')[0]
+        if pid.isdigit():
+            adb('forward','--remove-all'); adb('forward','tcp:9222','localabstract:webview_devtools_remote_'+pid)
+            try: return Sayfa(9222,20)
+            except Exception as e: print('bekleniyor',e)
+        time.sleep(2)
+    raise SystemExit('::error title=Android '+api+'::sayfaya bağlanılamadı '+adb('logcat','-d','-t','60')[-1500:].replace('\n','%0A'))
+for a in(1,2,3):
+    adb('shell','am','force-stop',P); time.sleep(1)
+    if a==3: print(adb('shell','run-as',P,'rm','-rf','app_webview'))   # tarayıcı deposu silinir, kopya durur
+    s=ac(); H+=yaz('Android '+api,s.calistir(betik(a,'android',Y))); open(f'{G}/android{api}-{a}.png','wb').write(subprocess.run(['adb','exec-out','screencap','-p'],capture_output=True).stdout)
+# yan çevirme: ekran yeniden kurulmamalı
+s.calistir('window.__iz=7;UYG.git(["en","kesfet","ev-mutfak"])'); adb('shell','settings','put','system','accelerometer_rotation','0'); adb('shell','settings','put','system','user_rotation','1'); time.sleep(4)
+r=s.calistir('return JSON.stringify({iz:window.__iz,en:innerWidth,boy:innerHeight,tasma:document.documentElement.scrollWidth-innerWidth})'); open(f'{G}/android{api}-yan.png','wb').write(subprocess.run(['adb','exec-out','screencap','-p'],capture_output=True).stdout); print('yan',r)
+# geri tuşu: bir ekran geri gider, uygulama açık kalır
+adb('shell','settings','put','system','user_rotation','0'); time.sleep(3); o=s.calistir('return location.hash+"|"+document.title+"|"+document.querySelectorAll(".sahne6").length'); adb('shell','input','keyevent','4'); time.sleep(2); g=s.calistir('return location.hash+"|"+document.title+"|"+document.querySelectorAll(".sahne6").length')
+import json; j=json.loads(r); c=adb('logcat','-d','-b','crash'); H+=yaz('Android '+api+' ek',dict(asama='yan-geri',tamam=[f'yan {r}',f'geri {o} → {g}'],hata=([] if j.get('iz')==7 and j['en']>j['boy'] and j['tasma']<=1 else ['yan çevirme '+r])+([] if o!=g and adb('shell','pidof',P) else ['geri tuşu'])+([c[-900:]] if P in c else [])))
+sys.exit(1 if H else 0)

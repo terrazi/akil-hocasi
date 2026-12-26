@@ -4,8 +4,9 @@ import sys,os,json,time,subprocess,re,numpy as np,soundfile as sf,sherpa_onnx as
 Y='/home/claude/dil/ders_ses/'; sys.path[:0]=[Y]; from tr_ses import sup,de,cer,a
 SID={1:0,2:2,3:8,4:9}[int(sys.argv[1])]; dk=float(sys.argv[2]); PC=int(sys.argv[3]); LS=sys.argv[4] if len(sys.argv)>4 else Y+'tr_liste.json'; H=(sys.argv[5] if len(sys.argv)>5 else Y+'ses_tr').rstrip('/')+'/'
 os.makedirs(H,exist_ok=True); NO=H+'ses_no.txt'
-if os.path.exists(NO) and open(NO).read().strip()!=sys.argv[1]: sys.exit('klasörde '+open(NO).read()+' numaralı ses var; ses değişecekse önce klasörü boşalt')
-open(NO,'w').write(sys.argv[1]); t0=time.time(); L=[(h,t) for i,(h,t) in enumerate(json.load(open(LS,encoding='utf8')).items()) if i%2==PC and not os.path.exists(H+h+'.mp3')]
+if not os.path.exists(NO): open(NO,'w').write(sys.argv[1])
+if (open(NO).read().strip() or sys.argv[1])!=sys.argv[1]: sys.exit('klasörde '+open(NO).read()+' numaralı ses var; ses değişecekse önce klasörü boşalt')
+t0=time.time(); L=[(h,t) for i,(h,t) in enumerate(json.load(open(LS,encoding='utf8')).items()) if i%2==PC and not os.path.exists(H+h+'.mp3')]
 T=sup(); R=s.OfflineRecognizer.from_omnilingual_asr_ctc(model=a+'model.int8.onnx',tokens=a+'tokens.txt',num_threads=1); RP=Y+f'rapor_tr_{PC}.json' if H==Y+'ses_tr/' else H+f'rapor_{PC}.json'; RA=json.load(open(RP)) if os.path.exists(RP) else {}
 def duy_(x,sr): st=R.create_stream(); st.accept_waveform(sr,np.concatenate([np.zeros(sr//3),x/max(1e-6,abs(x).max())*.7,np.zeros(sr//3)]).astype('float32')); R.decode_stream(st); return st.result.text
 def kirp(x,sr): e=np.abs(x)>.012*np.abs(x).max(); i=np.where(e)[0]; return x[max(0,i[0]-int(.02*sr)):i[-1]+int(.04*sr)]

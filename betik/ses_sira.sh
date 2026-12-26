@@ -7,6 +7,7 @@ while true; do
   read -r tur ses duz <<< "$is"; q=()
   for i in 0 1; do
     if [ $tur = ka ]; then python3 sesle_ders.py ka $duz 9 $i > /tmp/kar/ks$i.txt 2>&1 9>&- & q+=($!)
+    elif [ $tur = tr ]; then python3 tr_uret.py $ses 9 $i /home/claude/dil/ders_ses/tr_liste_$duz.json > /tmp/kar/ks$i.txt 2>&1 9>&- & q+=($!)
     elif [ $tur = enkis ]; then python3 sesle_ders.py en $duz 9 $i > /tmp/kar/ks$i.txt 2>&1 9>&- & q+=($!)
     elif [ $tur = encum ]; then TUR=cumle SES=$ses python3 en_sozcuk.py $duz 9 $i > /tmp/kar/ks$i.txt 2>&1 9>&- & q+=($!)
     else SES=$ses python3 en_sozcuk.py $duz 9 $i > /tmp/kar/ks$i.txt 2>&1 9>&- & q+=($!); fi

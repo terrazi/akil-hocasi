@@ -10,4 +10,5 @@ mkdir -p ders_ses/harf_yapay; cp $S/ders_ses/harf_yapay/* ders_ses/harf_yapay/
 mkdir -p harf_yaz; cp $S/harf_yaz/*.{py,html,json} $S/harf_yaz/kaynak.png harf_yaz/
 mkdir -p kabuk; tar -C $S/kabuk --exclude=yapi --exclude=imza --exclude="*.dll" --exclude="onbellek.*" --exclude=__pycache__ -cf - . | tar -C kabuk -xf -   # imza anahtarı ve ses paketi yedeğe girmez (depo herkese açık)
 mkdir -p gorsel_simge; cp $S/gorsel/kaynak/simge/* gorsel_simge/; mkdir -p program indirici; rm -rf program/*; tar -C $S/program --exclude=cikti --exclude="*.png" -cf - . | tar -C program -xf -; cp $S/indirici/*.bat indirici/
+mkdir -p .github/workflows deneme; cp $S/kabuk/deneme/is.yml .github/workflows/dil-programi.yml; [ -f $S/kabuk/yapi/icerik_gonder.zip ] && cp $S/kabuk/yapi/icerik_gonder.zip deneme/icerik.zip   # gerçek sistem denemesi (kullanıcı onayı 26.12 13:40); içerik değişince iş yeniden çalışır
 git add -A; git commit -qm "$1"; git push -q origin dil-programi 2>&1 | tail -2; echo "yerel $(git rev-parse HEAD)"; git ls-remote --heads origin dil-programi
