@@ -1,0 +1,296 @@
+@ 1
+tablo: From clue to conclusion|Clue;Conclusion|{The kettle is hot.};{Someone must have been making tea.}|{The window is broken.};{It may have been hit by a ball.}|{His coat is still here.};{He can't have gone far.}
+tablo: Rumour, the formal way|People say ...;Formal|{They say he is rich.};{He is said to be rich.}|{They think she left.};{She is thought to have left.}|{They believe it is old.};{It is believed to be old.}
+anlat: Zaman ipucu: Söylenti bugünle ilgiliyse {to be}, geçmişle ilgiliyse {to have been} gelir. {He is said to be a spy.} (Casusmuş.) {He is said to have been a spy.} (Eskiden casusmuş.)
+anlat: Söylentinin kaynağı sorulunca ne olur? Ruby yeni komşudan kuşkulanıyor:
+yanlis: {She is said that she is rich.}|{She is said to be rich.}|{is said to} + fiil
+yanlis: {Someone must have been read.} (okuyor olmalıydı)|{Someone must have been reading.}|süren iş: {-ing}
+soz: spy = casus
+soz: fence = çit
+soz: hole = delik
+soz: feed – fed = beslemek
+soz: wave = el sallamak; dalga
+soz: is believed to = -diğine inanılıyor
+soz: rumour = söylenti
+orn: The castle is believed to be very old. = Şatonun çok eski olduğuna inanılıyor.
+orn: They can't have seen us. = Bizi görmüş olamazlar.
+orn: She waved from the window. = Pencereden el salladı.
+kon: Ruby: The new neighbour is said to be a spy. = Yeni komşunun casus olduğu söyleniyor.
+kon: Max: Said by whom? = Kim söylüyor?
+kon: Ruby: By me. His light was on at three. He must have been sending messages. = Ben. Işığı üçte yanıyordu. İleti gönderiyor olmalıydı.
+kon: Max: Or he may have been feeding a baby. = Ya da bir bebeği besliyor olabilirdi.
+kon: Ruby: He had a small black bag! = Küçük siyah bir çantası vardı!
+kon: Max: Doctors have small black bags. = Doktorların küçük siyah çantaları olur.
+kon: Ruby: And he never says hello. = Üstelik hiç selam vermiyor.
+kon: Max: You were watching him through a hole in the fence. = Onu çitteki bir delikten izliyordun.
+kon: Ruby: ... He can't have seen me. = ... Beni görmüş olamaz.
+kon: Max: Ruby, he waved. = Ruby, adam el salladı.
+[dene]
+sec|{The grass is wet. It ___ in the night.}|{must have been raining}|{must be rained};{can't have rained};{is said to rain}|süren çıkarım
+sec|Söylentinin kaynağı kimdi?|Rubyʼnin kendisi|Max;gazete;komşu|{By me.}
+[test]
+esle|İpucunu sonuca bağla.|{hot kettle}={making tea};{wet umbrella}={it was raining};{warm lamp}={someone was reading};{empty nest}={the birds have flown}||Çıkarım
+sirala|“Bizi görmüş olamazlar.”|{They can't have seen us.}|{mustn't}|{can't have} + 3. biçim
+sec|“Eskiden casus olduğu söyleniyor.” (erkek)|{He is said to have been a spy.}|{He is said to be a spy.};{He said to be a spy.};{He is saying he was a spy.}|geçmiş: {to have been}
+
+@ 2
+tablo: Same house, two voices|Gothic story;Advertisement|{gloomy};{cosy}|{cold and empty};{fresh and spacious}|{the stairs creaked};{original wooden stairs}|{far from any help};{wonderfully quiet}
+tablo: Tools of the gothic|Tool;Example|yüz verilen yapı;{The windows look like eyes.}|eksik ışık;{a dim light upstairs}|belirsizlik;{I can't say what it was.}
+anlat: Aynı evi iki dil anlatır: Gotik yazar korkutur, emlakçı satar. İkisi de sözcük seçer. Sağ sütunu okurken hep solu düşün!
+anlat: Alıcı gotik konuşuyor, emlakçı ilan dilinde yanıt veriyor:
+yanlis: {The windows look eyes.}|{The windows look like eyes.}|ad gelince {look like}
+yanlis: {The light has gone away.}|{The light has gone out.}|sönmek: {go out}
+soz: gloomy = kasvetli
+soz: cosy = sıcacık, rahat
+soz: creak = gıcırdamak
+soz: hall = hol, giriş
+soz: upstairs = yukarıda, üst katta
+soz: go out = sönmek; dışarı çıkmak
+soz: buyer = alıcı
+soz: character = kişilik; öykü kişisi
+orn: The stairs creaked behind me. = Arkamda merdivenler gıcırdadı.
+orn: The fire has gone out. = Ateş söndü.
+orn: It's a small but cosy room. = Küçük ama sıcacık bir oda.
+kon: Agent: It's a house with character. = Kişiliği olan bir ev.
+kon: Buyer: The windows look like eyes. = Pencereler göze benziyor.
+kon: Agent: Lots of light! = Bol ışık!
+kon: Buyer: There's a cold wind in the hall. = Holde soğuk bir rüzgâr var.
+kon: Agent: Free fresh air. = Bedava temiz hava.
+kon: Buyer: And that dim light upstairs? Nobody lives here, you said. = Ya yukarıdaki o loş ışık? Burada kimse yaşamıyor demiştiniz.
+kon: Agent: ... Nobody does. = ... Yaşamıyor.
+kon: Buyer: It's just gone out. = Az önce söndü.
+kon: Agent: Shall we see the garden? Quickly? = Bahçeyi görelim mi? Çabucak?
+[dene]
+sec|İlanda {wonderfully quiet} gotik dilde ne olur?|{far from any help}|{full of friends};{near the school};{warm and dry}|bakış değişir
+sec|{The candle has just ___ out.}|{gone}|{been};{left};{come}|{go out}
+[test]
+sirala|“Arkamda merdivenler gıcırdadı.”|{The stairs creaked behind me.}|{under}|{creak}
+esle|Gotiği ilan diline çevir.|{gloomy}={cosy};{cold and empty}={fresh and spacious};{creaking stairs}={original stairs};{far from help}={quiet}||İki ses
+sec|Emlakçı son sözünde ne yapıyor?|Konuyu değiştirip kaçıyor.|Fiyatı düşürüyor.;Işığı açıklıyor.;Alıcıyı kutluyor.|{Quickly?}
+
+@ 3
+tablo: Hidden and shown|Hide;Show|{conceal};{reveal}|{cover up};{uncover}|{keep quiet};{speak out}|{pretend};{admit}
+tablo: Idioms of the double life|Idiom;Türkçe|{two-faced};iki yüzlü|{a wolf in sheep's clothing};kuzu postunda kurt|{behind closed doors};kapalı kapılar ardında|{lead a double life};çifte yaşam sürmek
+anlat: {disguise} ile {mask} ayrıdır: Maske yüzü kapatır, {disguise} seni başka biri yapar (peruk, giysi, yürüyüş). En iyi kılık, kimsenin ikinci kez bakmadığıdır.
+anlat: Kostüm dükkânına giren hanımın amacı parti değil:
+yanlis: {He leads a two life.}|{He leads a double life.}|deyim: {double}
+yanlis: {Nobody recognised to me.}|{Nobody recognised me.}|{recognise} edat almaz
+soz: recognise = tanımak
+soz: pretend = -miş gibi yapmak
+soz: fool = kandırmak; budala
+soz: in peace = rahatça, huzur içinde
+soz: fraction = kesir
+soz: glasses = gözlük|foto/1f453
+soz: completely different = bambaşka
+orn: I didn't recognise you in that hat. = Seni o şapkayla tanımadım.
+orn: He pretended to be asleep. = Uyuyormuş gibi yaptı.
+orn: Let me eat in peace! = Bırak da rahatça yiyeyim!
+kon: Assistant: Are you looking for a mask? = Maske mi arıyorsunuz?
+kon: Customer: Something in which nobody will recognise me. = İçinde kimsenin beni tanımayacağı bir şey.
+kon: Assistant: For a party? = Parti için mi?
+kon: Customer: No. I'm a teacher, and I'd like to go shopping in peace. = Hayır. Öğretmenim, rahatça alışveriş etmek istiyorum.
+kon: Assistant: Try these glasses. = Şu gözlüğü deneyin.
+kon: Customer: How do I look? = Nasılım?
+kon: Assistant: Completely different, Miss Hall. = Bambaşka, Bayan Hall.
+kon: Customer: Thank you. Wait ... how do you know my name? = Teşekkür ederim. Bir dakika ... adımı nereden biliyorsunuz?
+kon: Assistant: Year Four. You taught me fractions. = Dördüncü sınıf. Bana kesirleri öğretmiştiniz.
+[dene]
+sec|{She pretended ___ the letter.} (okumamış gibi yaptı)|{not to have read}|{not reading of};{don't read};{to not has read}|{pretend to}
+sec|Kılık neden işe yaramadı?|Tezgâhtar eski öğrencisiydi.|Gözlük küçüktü.;Dükkân karanlıktı.;Adını kendisi söyledi.|{You taught me fractions.}
+[test]
+esle|Karşıtını bul.|{conceal}={reveal};{cover up}={uncover};{pretend}={admit};{keep quiet}={speak out}||Gizle – göster
+sirala|“Uyuyormuş gibi yaptı.” (erkek)|{He pretended to be asleep.}|{admitted}|{pretend to}
+sec|{a wolf in sheep's clothing} kimdir?|iyi görünen kötü|utangaç biri;çoban;kötü görünen iyi|kuzu postu
+
+@ 4
+tablo: Private or secret?|Word;Meaning|{private};herkes bilir ki var, içi sana ait|{secret};varlığı bile saklanır|{personal};senin yaşamınla ilgili|{confidential};bir iş için verildi, yayılmaz
+anlat: Tablodaki sınır ince ama işe yarar. Bir anneyle oğlu bu sınırı yatağın altındaki bir kutu üzerinde tartışıyor:
+yanlis: {Can I speak to you in special?}|{Can I speak to you in private?}|“özel olarak”: {in private}
+yanlis: {It must have be alive.}|{It must have been alive.}|{have} + 3. biçim
+soz: exist = var olmak
+soz: worried = kaygılı
+soz: smell = kokmak; koku
+soz: alive = canlı, yaşıyor
+soz: once = bir zamanlar; bir kez
+soz: in private = baş başa, özel olarak
+soz: keep a secret = sır saklamak
+orn: Can you keep a secret? = Sır saklar mısın?
+orn: I'd like to speak to you in private. = Sizinle özel olarak konuşmak istiyorum.
+orn: Is the plant still alive? = Bitki hâlâ canlı mı?
+kon: Mum: What's in the box under your bed? = Yatağının altındaki kutuda ne var?
+kon: Finn: It's private. = Özel.
+kon: Mum: Private or secret? = Özel mi, gizli mi?
+kon: Finn: What's the difference? = Farkı ne?
+kon: Mum: If it's private, I may know it exists. If it's secret, you're worried that I know. = Özelse var olduğunu bilebilirim. Gizliyse bilmem seni kaygılandırır.
+kon: Finn: ... Then it's private. But it smells. = ... O zaman özel. Ama kokuyor.
+kon: Mum: Finn. Is it alive? = Finn. Canlı mı?
+kon: Finn: It must have been, once. = Bir zamanlar canlı olmalı.
+kon: Mum: Is it a sandwich? = Sandviç mi?
+kon: Finn: ... It was private. = ... Özeldi.
+[dene]
+sec|Doktorunla konuştukların nedir?|{confidential}|{two-faced};{respectable};{anonymous}|iş gereği verildi
+sec|Anneye göre sır ne zaman başlar?|bilinmesinden korkunca|kutu kapanınca;gece olunca;soru sorulunca|{worried that I know}
+[test]
+sirala|“Sır saklar mısın?”|{Can you keep a secret?}|{hide}|{keep a secret}
+sec|“Sizinle özel olarak konuşabilir miyim?”|{Can I speak to you in private?}|{Can I speak to you in special?};{Can I speak you private?};{Can I private speak to you?}|{in private}
+dinle|{It must have been alive once.}|Bir zamanlar canlı olmalı.|Bir kez yaşamalı.;Hâlâ canlı olmalı.;Hiç yaşamamış olmalı.|{once}
+
+@ 5
+tablo: What the tray says|Clue;What it suggests|{the salt was finished};başka bir ağız tadı|{he ate with his fingers};başka bir görgü|{the note: "H."};aynı baş harf!
+anlat: Aynı evin mutfağından bir tanık daha. O kapıyı hiç görmedi, ama tepsiyi her gün gördü (bu ders için yazıldı):
+oku: I cooked for Dr Jekyll for eleven years, and I can tell you one thing: a tray never lies. = Dr Jekyllʼe on bir yıl yemek pişirdim, size bir şey söyleyeyim: Tepsi hiç yalan söylemez.
+oku: The doctor liked his soup mild and his tea weak. = Doktor çorbasını acısız, çayını açık severdi.
+oku: That winter the tray began to come back from the back room with all the salt gone. = O kış tepsi arka odadan bütün tuzu bitmiş olarak dönmeye başladı.
+oku: Someone in there was eating with his fingers. = İçeride biri parmaklarıyla yiyordu.
+oku: I said nothing. I put out a smaller spoon, and a knife that would not cut. = Bir şey demedim. Daha küçük bir kaşık ve kesmeyen bir bıçak koydum.
+oku: One morning there was a note on the tray: "Thank you for the spoon. H." = Bir sabah tepside bir not vardı: “Kaşık için teşekkürler. H.”
+oku: The doctor's first name was Henry. = Doktorun ilk adı Henryʼydi.
+oku: I have thought about that letter ever since. = O zamandan beri o harfi düşünürüm.
+soz: tray = tepsi
+soz: lie – lied = yalan söylemek
+soz: mild = hafif, acısız; ılıman
+soz: weak = zayıf; açık (çay)
+soz: spoon = kaşık|foto/1f944
+soz: finger = parmak
+soz: ever since = o zamandan beri
+soz: letter = harf; mektup
+yanlis: {I think about it ever since.}|{I have thought about it ever since.}|{ever since} + {have}
+yanlis: {I'd like an open tea.}|{I'd like a weak tea.}|“açık çay”: {weak}
+orn: I moved here in May and have been happy ever since. = Mayısta buraya taşındım, o zamandan beri mutluyum.
+orn: Weak or strong tea? = Açık mı, demli mi çay?
+orn: Don't lie to me! = Bana yalan söyleme!
+[dene]
+sec|{H.} neden korkutucudur?|Hem Henry hem Hyde olabilir.|Hiçbir ada uymaz.;Aşçının adıdır.;Yanlış yazılmıştır.|iki kişi, tek harf
+sec|Kesmeyen bıçak neyi gösterir?|Aşçının korktuğunu|Aşçının unutkanlığını;Etin yumuşaklığını;Evin yoksulluğunu|söylenmeyen
+[test]
+sirala|“O zamandan beri mutluyum.”|{I have been happy ever since.}|{ago}|{ever since}
+sec|“Açık çay” hangisidir?|{weak tea}|{open tea};{light-hearted tea};{pale tea}|{weak – strong}
+esle|İpucunu anlamıyla eşleştir.|{all the salt gone}=başka ağız tadı;{fingers}=başka görgü;{H.}=ortak harf;{smaller spoon}=aşçının korkusu||Tepsinin dili
+
+@ 6
+tablo: Three doors in Edinburgh|Who?;Two sides|{Deacon Brodie};gündüz marangoz, gece hırsız|{the city};düzgün yeni kent, karanlık eski kent|{Dr Jekyll};saygın doktor, Mr Hyde
+anlat: Brodieʼnin yaptığı dolap bugün bir müzede. Ziyaretçi hayal kırıklığına uğramış, bekçi ise alışkın (konuşma ders için yazıldı):
+kon: Visitor: Is this the wardrobe? It's only a wardrobe. = Dolap bu mu? Sıradan bir dolap.
+kon: Guard: In the daytime, yes. = Gündüzleri, evet.
+kon: Visitor: Why? What happens at night? = Neden, geceleri ne oluyor?
+kon: Guard: I go home at five. I've never asked it. = Ben beşte eve giderim. Ona hiç sormadım.
+kon: Visitor: May I touch it? = Dokunabilir miyim?
+kon: Guard: No, but you may count the doors. = Hayır, ama kapaklarını sayabilirsiniz.
+kon: Visitor: Two. = İki.
+kon: Guard: One for the day, one for the night. = Biri gündüz için, biri gece için.
+kon: Visitor: You say that to everyone, don't you? = Bunu herkese söylüyorsunuz, değil mi?
+kon: Guard: Every day, madam. At night I'm quite boring. = Her gün hanımefendi. Geceleri epey sıkıcıyımdır.
+soz: guard = bekçi, görevli
+soz: daytime = gündüz
+soz: touch = dokunmak
+soz: boring = sıkıcı
+soz: riding boots = binici çizmesi
+soz: engraved = kazınmış, işlenmiş
+soz: chief = şef, önder
+yanlis: {I'm very boring in this lesson.} (sıkılıyorum)|{I'm very bored in this lesson.}|{bored} sıkılan, {boring} sıkan
+yanlis: {Bats sleep at the daytime.}|{Bats sleep in the daytime.}|{in the daytime}
+orn: Please do not touch the pictures. = Lütfen resimlere dokunmayın.
+orn: The film was so boring that I fell asleep. = Film öyle sıkıcıydı ki uyuyakaldım.
+orn: Bats sleep in the daytime. = Yarasalar gündüz uyur.
+kultur: Stevensonʼın çocukluk odasında duran dolap bugün Edinburghʼdaki Yazarlar Müzesiʼndedir ({The Writers' Museum}); dar bir avlunun içinde, 1622ʼden kalma bir ev. Dolabın yakınında yazarın binici çizmeleri ve bir Samoa önderinin armağan ettiği yüzük de sergilenir. Yüzüğe {Tusitala} sözcüğü kazınmıştır: “öyküler anlatan”.
+[dene]
+sec|{Tusitala} ne demektir?|öyküler anlatan|iki yüzlü;denizci;ince marangoz|Samoa dili
+sec|{The lesson is ___ and I am ___ .}|{boring – bored}|{bored – boring};{boring – boring};{bore – bored}|sıkan – sıkılan
+[test]
+sirala|“Yarasalar gündüz uyur.”|{Bats sleep in the daytime.}|{night}|{in the daytime}
+esle|Eşyayı öyküsüyle eşleştir.|{wardrobe}=Brodie yaptı;{ring}=bir önderin armağanı;{boots}=ata binerken;{house}=1622ʼden kalma||Müze
+sec|Bekçinin son sözündeki şaka nedir?|Onun da iki yüzü var gibi konuşur.|Dolabı satmak ister.;Müzeden ayrılacaktır.;Ziyaretçiyi tanır.|gündüz – gece
+
+@ 7|Konuşma|Real names or masks?
+anlat: Bir tartışma programı: İnternette gerçek ad mı, takma ad mı? Kimin düşüncesi değişiyor ve hangi sözle? Metne bakmadan bir kez dinle.
+kon: Host: Tonight: should people use their real names online? Amir? = Bu gece: İnsanlar internette gerçek adlarını mı kullanmalı? Amir?
+kon: Amir: On the whole, yes. People are kinder when we can see their names. = Genelde evet. Adlarını görebildiğimizde insanlar daha nazik.
+kon: Beth: Are they? My uncle is rude under his full name, with a photo. = Öyle mi? Amcam tam adıyla, fotoğrafıyla kaba.
+kon: Amir: Fair point. But a mask makes it easier to be cruel. = Haklısın. Ama maske acımasız olmayı kolaylaştırır.
+kon: Beth: It also makes it easier to ask for help. Not everyone dares to sign a sad letter. = Yardım istemeyi de kolaylaştırır. Herkes üzgün bir mektuba imza atmayı göze alamaz.
+kon: Amir: I hadn't thought of that. = Bunu düşünmemiştim.
+kon: Host: So is the mask good or bad? = Öyleyse maske iyi mi, kötü mü?
+kon: Beth: It depends on what's behind it. = Arkasında ne olduğuna bağlı.
+kon: Amir: And on who is allowed to take it off. = Bir de onu kimin çıkarabildiğine.
+kon: Host: Let's leave it there. Thank you both. = Burada bırakalım. İkinize de teşekkürler.
+soz: on the whole = genelde, bütününe bakınca
+soz: fair point = haklısın, yerinde söz
+soz: cruel = acımasız
+soz: dare = cesaret etmek, göze almak
+soz: it depends on = -e bağlı
+soz: anonymous = adsız, kimliği gizli
+soz: online = internette, çevrimiçi
+soz: allowed to = -mesine izin verilmiş
+tablo: Phrases for a fair debate|Job;Phrase|genelle;{On the whole, ...}|hakkını ver;{Fair point.}|nazikçe sorgula;{Are they? Is it?}|koşula bağla;{It depends on ...}|kapat;{Let's leave it there.}
+tablo: The same mask, two uses|It can hide ...;Example|acımasızlığı;kaba bir yorum|korkuyu;yardım isteyen biri|alçakgönüllülüğü;adsız bir bağışçı
+anlat: Bethʼin {Are they?} sorusuna dikkat: Karşısındakinin yardımcı fiilini alıp soruya çevirir. Üç hecelik kibar bir kuşku! Vurgu {are} üzerindedir ve ses yükselir.
+yanlis: {It depends from the person.}|{It depends on the person.}|{depend on}
+yanlis: {Fair point, but I am not agree.}|{Fair point, but I don't agree.}|{agree} fiildir
+orn: It depends on the weather. = Havaya bağlı.
+orn: On the whole, I liked the film. = Genelde filmi beğendim.
+orn: I didn't dare to look down. = Aşağı bakmaya cesaret edemedim.
+anlat: Şimdi sen konuş: Önce bir yanı, sonra öteki yanı bir dakika savun. Her turda bir {Fair point} ve bir {It depends on ...} kullan. Kaydını dinle: Hangi yanda sesin daha inandırıcıydı?
+[dene]
+sec|Amirʼin düşüncesi hangi sözle açıldı?|{I hadn't thought of that.}|{On the whole, yes.};{Thank you both.};{Is it good or bad?}|yeni bakış
+sec|{It depends ___ the price.}|{on}|{from};{to};{of}|{depend on}
+dinle|{On the whole, I agree with you.}|Genelde sana katılıyorum.|Bütünüyle karşıyım.;Sana hiç katılmıyorum.;Hepimiz aynı düşüncedeyiz.|{on the whole}
+sirala|“Aşağı bakmaya cesaret edemedim.”|{I didn't dare to look down.}|{up}|{dare}
+yaz|“Acımasız” sözcüğünü İngilizce yaz.|{cruel}||{cru-el}
+[test]
+sec|{My sister can fly.} sözüne kibar kuşku hangisidir?|{Can she?}|{Does she?};{Is she?};{Has she?}|yardımcı fiili yinele
+esle|Kalıbı işiyle eşleştir.|{On the whole}=genelleme;{Fair point}=hak verme;{It depends on}=koşul;{Let's leave it there}=kapanış||Tartışma
+dinle|{It depends on what's behind it.}|Arkasında ne olduğuna bağlı.|Arkasında bir şey var.;Arkana bak.;Bu ona bağlı değil.|{depend on}
+sirala|“Bunu hiç düşünmemiştim.”|{I had never thought of that.}|{about}|{think of}
+yaz|“Adsız, kimliği gizli” sözcüğünü İngilizce yaz.|{anonymous}||{a-non-y-mous}
+sec|Beth maskeyi neden savunuyor?|Korkan insan da sesini duyurabilsin diye|Amcası gibi konuşabilsin diye;Adını sevmediği için;Program eğlenceli olsun diye|{ask for help}
+sec|Boşluğa ne gelir? {You are not ___ to park here.}|{allowed}|{dared};{let};{left}|{allowed to}
+sec|İyi tartışmacı {Fair point} deyince ne olur?|Dinlediğini gösterir.|Tartışmayı yitirir.;Konuyu değiştirir.;Susar.|hak vermek güçtür
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özeti oku. Sonra odandaki bir eşyadan iki çıkarım yap: biri süren ({must have been ...ing}), biri edilgen.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Okuyor olmalıydı;{must have been reading}|Olduğu söyleniyor;{is said to be}|-miş gibi yapmak;{pretend to}|Sönmek;{go out}|O zamandan beri;{ever since}|-e bağlı;{It depends on}|Genelde;{on the whole}
+anlat: Çeviri tuzağı: “Gölge” İngilizcede ikidir. Güneşten kaçıp oturduğun serin yer {shade}, yere düşen karanlık biçim ise {shadow}. Ağacın altında {in the shade} oturursun; duvarda seni izleyen {your shadow}. Hydeʼa yakışan ikincisi!
+yanlis: “Gölgede oturalım.” = {Let's sit in the shadow.}|“Gölgede oturalım.” = {Let's sit in the shade.}|serin yer: {shade}
+orn: It's cooler in the shade. = Gölge daha serin.
+orn: The cat is afraid of its own shadow. = Kedi kendi gölgesinden korkuyor.
+orn: Our shadows grow long in the evening. = Akşam gölgelerimiz uzar.
+soz: shade = gölge (serin yer)
+soz: shadow = gölge (biçim)
+oku: The other Mr Reed = Öteki Bay Reed
+oku: For ten years Mr Reed got letters for another Mr Reed. = Bay Reed on yıl boyunca başka bir Bay Reedʼin mektuplarını aldı.
+oku: The other one was invited to parties. He won prizes. Somebody called Rosa missed him. = Öteki partilere çağrılıyordu. Ödüller kazanıyordu. Rosa adlı biri onu özlüyordu.
+oku: Our Mr Reed closed the envelopes again and carried them to number forty-seven. = Bizim Bay Reed zarfları yeniden kapatır, kırk yedi numaraya götürürdü.
+oku: One day there was no number forty-seven, only a hole with a crane in it. = Bir gün kırk yedi numara yoktu; yalnızca içinde vinç duran bir çukur.
+oku: That evening he sat down and wrote: "Dear Rosa, he has moved. He was always glad of your letters." = O akşam oturup yazdı: “Sevgili Rosa, o taşındı. Mektuplarınıza hep sevinirdi.”
+oku: She answered. He answered. = Rosa yanıtladı. O da yanıtladı.
+oku: In June he was invited to a party. He put on a clean shirt and practised his own name in the mirror. = Haziranda bir partiye çağrıldı. Temiz bir gömlek giydi ve aynada kendi adını çalıştı.
+soz: envelope = zarf
+soz: prize = ödül
+soz: crane = vinç; turna
+soz: be glad of = -e sevinmek
+soz: practise = çalışmak, alıştırma yapmak
+soz: mirror = ayna
+soz: move = taşınmak
+anlat: Yazma görevi: Partinin kapısı açılıyor. Rosa ne diyor? Altı cümle yaz; bir cümlede {must have}, bir cümlede {shadow} geçsin.
+[dene]
+sec|Bay Reed neden kendi adını çalışıyor?|İlk kez kendisi olarak çağrıldı.|Adını unuttu.;Oyuncu olacak.;Rosa adını yanlış yazdı.|{his own name}
+sec|“Gölgede oturalım.” hangisidir?|{Let's sit in the shade.}|{Let's sit in the shadow.};{Let's sit under the shadow.};{Let's sit at the shade.}|{shade}
+sirala|“Kedi kendi gölgesinden korkuyor.”|{The cat is afraid of its own shadow.}|{shade}|{shadow}
+yaz|“Zarf” sözcüğünü İngilizce yaz.|{envelope}||{en-ve-lope}
+dinle|{He was always glad of your letters.}|Mektuplarınıza hep sevinirdi.|Mektuplarınızı hiç açmadı.;Size hep mektup yazardı.;Mektuplarınız hep geç geldi.|{glad of}
+[test]
+sec|Öyküde “çifte yaşam” nasıl biter?|Bay Reed kendi yaşamına başlar.|Öteki Bay Reed döner.;Rosa mektup yazmayı bırakır.;Ev yeniden yapılır.|ödünç yaşam → kendi yaşamı
+sirala|“Gölge daha serin.”|{It's cooler in the shade.}|{shadow}|{in the shade}
+dinle|{Our shadows grow long in the evening.}|Akşam gölgelerimiz uzar.|Akşam gölgede otururuz.;Akşam uzun sürer.;Gölgemiz akşam yiter.|{shadow}
+sec|Boşluğa ne gelir? {He ___ to like the soup.} (beğenmiş gibi yaptı)|{pretended}|{admitted};{revealed};{recognised}|{pretend to}
+yaz|“Ayna” sözcüğünü İngilizce yaz.|{mirror}||{mir-ror}
+sec|{The letter ___ to the wrong house.} (götürülmüş olmalı)|{must have been taken}|{must have taken};{must be taking};{can't have taken}|edilgen çıkarım
+esle|Sözcüğü tanımıyla eşleştir.|{shade}=serin yer;{shadow}=karanlık biçim;{mask}=yüzü örter;{disguise}=başka biri yapar||İnce ayrımlar
+sec|{crane} sözcüğünün öteki anlamı nedir?|turna kuşu|gölge;zarf;merdiven|kuş ve vinç
+
+@@
+sec|{She is thought ___ the country.} (ayrılmış)|{to have left}|{to leave it};{having left};{that she left}|{is thought to have}
+dinle|{The kettle is hot. Someone must have been making tea.}|Çaydanlık sıcak. Biri çay yapıyor olmalıydı.|Çaydanlık sıcak. Çay ister misin?;Çaydanlık soğuk. Kimse çay yapmamış.;Biri çaydanlığı almış olmalı.|süren çıkarım
+sirala|“Havaya bağlı.”|{It depends on the weather.}|{from}|{depend on}
+sec|“Seni tanımadım!” (yüzünü çıkaramadım)|{I didn't recognise you!}|{I didn't pretend you!};{I wasn't introduced you!};{I didn't reveal you!}|{recognise}
+yaz|“Söylenti” sözcüğünü İngilizce yaz.|{rumour}||{ru-mour}

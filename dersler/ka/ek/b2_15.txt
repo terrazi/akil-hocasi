@@ -1,0 +1,288 @@
+@ 1
+tablo: Masalın hazır taşları|Yer;Kalıp|başta;{იყო და არა იყო რა}|yolda;{იარა, იარა, ბევრი იარა}|uzakta;{ცხრა მთას იქით}|sonda;{ჭირი იქა, ლხინი აქა}
+tablo: Masalın sayıları|Sayı;Nerede?|{სამი};{სამი ძმა}|{შვიდი};{შვიდი დღე და ღამე}|{ცხრა};{ცხრა მთა}|{ასი};{ასი წლის ბებერი}
+anlat: Bitiş kalıbının anlamı güzeldir: {ჭირი იქა, ლხინი აქა}, yani “dert orada, şenlik burada”. Masal kötülüğü öteki dağın ardında bırakır, sofrayı buraya kurar.
+anlat: Peki dinleyen çocuk kalıpları gerçek sanırsa? Ninenin sabrını ölçelim:
+yanlis: {ცხრა მთებს იქით}|{ცხრა მთას იქით}|Sayıdan sonra tekil
+yanlis: {იყვნენ სამი ძმა.}|{იყო სამი ძმა.}|Sayılı özne, tekil fiil
+soz: ჭირი = dert, sıkıntı
+soz: ლხინი = şenlik
+soz: მოყევი = anlat
+soz: კილომეტრი = kilometre
+soz: ნაყინი = dondurma
+soz: ჩაიცვი = giyin
+soz: ბებერი = yaşlı, kocamış
+orn: იყო სამი ძმა: ორი ჭკვიანი, ერთი ზარმაცი. = Üç kardeş varmış: ikisi akıllı, biri tembel.
+orn: ჩაიცვი, გარეთ ცივა! = Giyin, dışarısı soğuk!
+orn: აბა, მოყევი, რა მოხდა? = Hadi anlat, ne oldu?
+kon: ბებია: იყო და არა იყო რა, იყო ერთი ღარიბი კაცი ... = Bir varmış bir yokmuş, yoksul bir adam varmış ...
+kon: საბა: იყო თუ არ იყო? = Var mıymış, yok muymuş?
+kon: ბებია: ორივე. იარა, იარა, ბევრი იარა ... = İkisi de. Gitmiş, gitmiş, çok gitmiş ...
+kon: საბა: რამდენი კილომეტრი? = Kaç kilometre?
+kon: ბებია: ცხრა მთას იქით! = Dokuz dağın ötesine!
+kon: საბა: ავტობუსით? = Otobüsle mi?
+kon: ბებია: ... საბა, შენ მოყევი. = ... Saba, sen anlat.
+kon: საბა: იყო და არა იყო რა, იყო ერთი ბებია. ბევრი იარა და ნაყინი იყიდა. = Bir varmış bir yokmuş, bir nine varmış. Çok gitmiş ve dondurma almış.
+kon: ბებია: კარგი ზღაპარია. ჩაიცვი! = Güzel masal. Giyin!
+[dene]
+sec|{ჭირი იქა, ლხინი აქა} masalın neresindedir?|sonunda|başında;ortasında;adında|bitiş kalıbı
+sec|Ninenin son sözü ne demek ister?|Dondurma almaya gidiyoruz.|Uyku saati geldi.;Masal kötüydü.;Dışarısı sıcak.|{ჩაიცვი!}
+[test]
+esle|Kalıbı yeriyle eşleştir.|{იყო და არა იყო რა}=başta;{იარა, იარა}=yolda;{ცხრა მთას იქით}=uzakta;{ჭირი იქა, ლხინი აქა}=sonda||Masal
+sirala|“Giyin, dışarısı soğuk!”|{ჩაიცვი, გარეთ ცივა!}|{სახლში}|{ჩაიცვი}
+sec|“Üç kardeş varmış.” hangisidir?|{იყო სამი ძმა.}|{იყვნენ სამი ძმა.};{იყო სამი ძმები.};{იყვნენ სამი ძმები.}|sayı → tekil
+
+@ 2
+tablo: Eski biçim, bugünkü biçim|Eski;Bugün|{მეცა};{მეც}|{დედისა};{დედის}|{მომეც};{მომეცი}|{ჰქრის};{ქრის}|{მთანი};{მთები}
+tablo: {უ-...}: -sız, -siz|Sözcük;Türkçe|{უწვერული};sakalsız|{უშიშარი};korkusuz|{უძილო};uykusuz|{უსახლო};evsiz
+anlat: Eski sözcük ölmez, yalnızca az konuşur. Bir şiirde, bir türküde, bir de dedenin telefonunda yaşar:
+yanlis: {რას ნიშნავ ეს სიტყვა?}|{რას ნიშნავს ეს სიტყვა?}|o → {-ს}
+yanlis: {უშიში კაცი}|{უშიშარი კაცი}|kök: {შიშ-}, ek: {უ-...-არი}
+soz: ნიშნავს = demek, anlamına geliyor
+soz: ღერი = tel, tane (kıl, ot)
+soz: ნიკაპი = çene
+soz: მამაცი = yürekli, cesur
+soz: უშიშარი = korkusuz
+soz: უძილო = uykusuz
+soz: უსახლო = evsiz
+orn: რას ნიშნავს ეს სიტყვა? = Bu sözcük ne demek?
+orn: წუხელ უძილო ღამე მქონდა. = Dün gece uykusuz bir gece geçirdim.
+orn: ნინო პატარაა, მაგრამ მამაცი. = Nino küçük ama yürekli.
+kon: ლუკა: ბაბუ, რას ნიშნავს მოყმე? = Dede, “moqme” ne demek?
+kon: ბაბუა: ახალგაზრდა და მამაც კაცს. = Genç ve yürekli adam demek.
+kon: ლუკა: მაშ, მეც მოყმე ვარ! = Demek ben de moqmeyim!
+kon: ბაბუა: თოთხმეტი წლის ხარ. ჯერ უწვერული ხარ. = On dört yaşındasın. Daha sakalın yok.
+kon: ლუკა: ერთი ღერი მაქვს! ნახე! = Bir tel var! Bak!
+kon: ბაბუა: სად? = Nerede?
+kon: ლუკა: აგერ, ნიკაპზე. = İşte, çenemde.
+kon: ბაბუა: ეგ შოკოლადია, მოყმე. = O çikolata, yiğidim.
+[dene]
+sec|{უსახლო} → anlamı|evsiz|sessiz;isimsiz;korkusuz|{სახლი} + {უ-}
+sec|Dede sonunda neden {მოყმე} dedi?|şakayla ve sevgiyle|kızgınlıkla;korkuyla;yanlışlıkla|çikolata
+[test]
+esle|Eskiyi bugünküyle eşleştir.|{მეცა}={მეც};{დედისა}={დედის};{ჰქრის}={ქრის};{მთანი}={მთები}||Eski biçimler
+sirala|“Bu sözcük ne demek?”|{რას ნიშნავს ეს სიტყვა?}|{ვინ}|{ნიშნავს}
+sec|“Uykusuz gece” hangisidir?|{უძილო ღამე}|{უშიშარი ღამე};{უსახლო ღამე};{ძილი ღამე}|{ძილი} + {უ-}
+
+@ 3
+tablo: İçinde yürek olan sözcükler|Parçalar;Sözcük|{გული} + {კეთილი};{გულკეთილი} (iyi yürekli)|{გული} + {ქვა};{გულქვა} (taş yürekli)|{დიდი} + {სული};{დიდსულოვანი} (yüce gönüllü)|{ცივი} + {სისხლი};{ცივსისხლიანი} (soğukkanlı)
+tablo: Avın sözleri|Gürcüce;Türkçe|{თოფი};tüfek|{კვალი};iz|{ნაბიჯი};adım|{ისარი};ok
+anlat: Bileşiklerde sıraya dikkat: {გულკეთილი} derken yürek önce, sıfat sonra gelir; {ცივსისხლიანი} derken tersi. Bunlar tek tek öğrenilir, ama parçaları tanıyınca anlam kendiliğinden açılır.
+anlat: Kahramanlık her zaman tetiği çekmek değildir. Duvarda asılı bir tüfeğin öyküsü:
+yanlis: {თოფი კედელში კიდია.}|{თოფი კედელზე კიდია.}|Duvarda (asılı): {-ზე}
+yanlis: {კეთილგული ბებია}|{გულკეთილი ბებია}|Yürek önce
+soz: კიდია = asılı duruyor
+soz: ნაბიჯი = adım
+soz: ესროლე = (ona) ateş ettin; attın
+soz: დავახველეთ = öksürdük
+soz: ვბერდებით = yaşlanıyoruz
+soz: ისვენებს = dinleniyor
+soz: გულკეთილი = iyi yürekli
+soz: გულქვა = taş yürekli
+orn: სურათი კედელზე კიდია. = Resim duvarda asılı.
+orn: ბებიაჩემი გულკეთილი ქალია. = Ninem iyi yürekli bir kadındır.
+orn: მაღაზია აქედან ას ნაბიჯშია. = Dükkân buradan yüz adım ötede.
+kon: გიგა: ბაბუ, თოფი კედელზე რატომ კიდია? = Dede, tüfek neden duvarda asılı?
+kon: ბაბუა: ისვენებს. უკვე ოცი წელია. = Dinleniyor. Yirmi yıldır.
+kon: გიგა: ცუდი მონადირე იყავი? = Kötü bir avcı mıydın?
+kon: ბაბუა: საუკეთესო. ერთხელ ჯიხვი ათი ნაბიჯიდან დავინახე. = En iyisiydim. Bir kez on adımdan bir dağ keçisi gördüm.
+kon: გიგა: და ესროლე? = Ateş ettin mi?
+kon: ბაბუა: შემომხედა. მეც შევხედე. მერე ორივემ დავახველეთ. = Bana baktı. Ben de ona baktım. Sonra ikimiz de öksürdük.
+kon: გიგა: და მერე? = Ya sonra?
+kon: ბაბუა: მე სახლში წამოვედი, ის – მთაში. აგერ, ორივე ვბერდებით. = Ben eve geldim, o dağa gitti. İşte, ikimiz de yaşlanıyoruz.
+[dene]
+sec|Dede neden ateş etmedi?|Hayvanda kendini gördü.|Tüfeği yoktu.;Çok uzaktı.;Hayvan kaçtı.|ikisi de öksürdü
+sec|“Taş yürekli” hangisidir?|{გულქვა}|{გულკეთილი};{დიდსულოვანი};{ცივსისხლიანი}|{ქვა} = taş
+[test]
+esle|Bileşiği anlamıyla eşleştir.|{გულკეთილი}=iyi yürekli;{გულქვა}=taş yürekli;{დიდსულოვანი}=yüce gönüllü;{ცივსისხლიანი}=soğukkanlı||Yürekli sözler
+sirala|“Resim duvarda asılı.”|{სურათი კედელზე კიდია.}|{მაგიდაზე}|{კიდია}
+dinle|{ორივე ვბერდებით.}|İkimiz de yaşlanıyoruz.|İkisi de yaşlandı.;İkimiz de gidiyoruz.;Herkes yaşlanır.|{ვ-...-თ}
+
+@ 4
+tablo: Zamandan sıfat|Zaman;Sıfat|{გუშინ};{გუშინდელი}|{დღეს};{დღევანდელი}|{ხვალ};{ხვალინდელი}|{ახლა};{ახლანდელი}
+tablo: Derlemecinin defteri|Soru;Neden?|{ვინ გასწავლათ?};kaynağı bilmek için|{სად?};yöreyi yazmak için|{როდის მღერიან?};töreyi anlamak için|{სხვაგვარად იცით?};çeşitlemeyi bulmak için
+anlat: Derlemecinin en kötü günü: Kaydı açarsın ve başka biri konuşur. Nino ile Giorgi Dede dünkü bandı dinliyor:
+yanlis: {გუშინის გაზეთი}|{გუშინდელი გაზეთი}|{-დელი} eki
+yanlis: {გუშინდელი ჩანაწერს მოვუსმინოთ!}|{გუშინდელ ჩანაწერს მოვუსმინოთ!}|{-ს} önünde sıfatın {-ი}ʼsi düşer
+soz: გუშინდელი = dünkü
+soz: დღევანდელი = bugünkü
+soz: ხმადაბლა = alçak sesle
+soz: ხმამაღლა = yüksek sesle
+soz: მამალი = horoz|foto/1f413
+soz: სხვაგვარად = başka türlü
+soz: მოვუსმინოთ = dinleyelim
+orn: გუშინდელი გაზეთი სად არის? = Dünkü gazete nerede?
+orn: ხმადაბლა ილაპარაკე, ბავშვს სძინავს. = Alçak sesle konuş, çocuk uyuyor.
+orn: დღევანდელი ამინდი მშვენიერია. = Bugünkü hava harika.
+kon: ნინო: ბაბუა გიორგი, გუშინდელ ჩანაწერს მოვუსმინოთ! = Giorgi Dede, dünkü kaydı dinleyelim!
+kon: გიორგი: აბა, აბა! = Hadi bakalım!
+kon: ნინო: ... მამალი. სულ მამალი. = ... Horoz. Hep horoz.
+kon: გიორგი: და ჩემი ლექსი სად არის? = Peki benim şiirim nerede?
+kon: ნინო: თქვენ ხმადაბლა ამბობდით, ის კი – ხმამაღლა. = Siz alçak sesle söylüyordunuz, o ise yüksek sesle.
+kon: გიორგი: მაშინ ესეც ვარიანტია. ოცდამეექვსე. = O zaman bu da bir çeşitleme. Yirmi altıncı.
+kon: ნინო: და ავტორად ვინ ჩავწერო? = Yazar olarak kimi yazayım?
+kon: გიორგი: ხალხი. და მამალი. = Halkı. Bir de horozu.
+[dene]
+sec|{ხვალ} → yarınki|{ხვალინდელი}|{ხვალის};{ხვალანდელი};{ხვალდელი}|{-ინდელი}
+sec|Kayıtta neden şiir duyulmuyor?|Horoz daha yüksek sesle ötmüş.|Mikrofon kapalıymış.;Dede unutmuş.;Nino uyumuş.|{ხმამაღლა}
+[test]
+esle|Zamanı sıfatıyla eşleştir.|{გუშინ}={გუშინდელი};{დღეს}={დღევანდელი};{ხვალ}={ხვალინდელი};{ახლა}={ახლანდელი}||{-დელი}
+sirala|“Dünkü gazete nerede?”|{გუშინდელი გაზეთი სად არის?}|{ხვალინდელი}|{გუშინდელი}
+sec|“Yüksek sesle oku!” hangisidir?|{ხმამაღლა წაიკითხე!}|{ხმადაბლა წაიკითხე!};{ხმაური წაიკითხე!};{ხმა წაიკითხე!}|{მაღალი}
+
+@ 5
+tablo: İki anne, bir acı|İnsan anne;Kaplan anne|{შავი თავსაფარი};{ცარიელი გამოქვაბული}|{ღამით ვერ იძინებს};{სამი ღამე ღრიალებს}|{მთაში მიდის};{ადგილს უთმობს}
+anlat: Aynı ziyareti bir de mağaradan dinle. Kaplan anne konuşsa ne derdi? (Bu ders için yazıldı.)
+oku: ჩემთან ადამიანები ორჯერ მოვიდნენ. = Bana insanlar iki kez geldi.
+oku: პირველი ხმლით მოვიდა და აღარ დაბრუნდა. ჩემი შვილიც აღარ დაბრუნდა. = İlki kılıçla geldi ve bir daha dönmedi. Yavrum da dönmedi.
+oku: მეორე შავებში მოვიდა. ხელში არაფერი ეჭირა. = İkincisi karalar içinde geldi. Elinde hiçbir şey yoktu.
+oku: კარგად ვიცნობ შიშის სუნს. მას სხვა სუნი ჰქონდა. = Korkunun kokusunu iyi bilirim. Onun kokusu başkaydı.
+oku: დაჯდა და რაღაც თქვა. სიტყვები არ მესმოდა, ხმა კი ნაცნობი იყო. = Oturdu ve bir şey söyledi. Sözleri anlamıyordum ama ses tanıdıktı.
+oku: მეც ზუსტად ასე ვღრიალებდი სამი ღამე. = Ben de üç gece tam böyle kükremiştim.
+oku: როცა წავიდა, ბილიკამდე გავაცილე. = Gittiğinde patikaya dek onu uğurladım.
+oku: შორიდან, რომ არ შეშინებოდა. = Uzaktan, korkmasın diye.
+soz: ხმალი = kılıç
+soz: შავები = karalar, yas giysisi
+soz: ნაცნობი = tanıdık
+soz: ვღრიალებდი = kükrüyordum
+soz: გავაცილე = uğurladım
+soz: შეშინებოდა = korkmasın, korksaydı
+soz: უთმობს = (yerini) veriyor
+yanlis: {სიტყვები არ მესმოდნენ.}|{სიტყვები არ მესმოდა.}|Cansız çoğul, tekil fiil
+yanlis: {ხელში არაფერი ჭირა.}|{ხელში არაფერი ეჭირა.}|“elinde tutuyordu”: {ეჭირა}
+orn: სტუმრები კარამდე გავაცილე. = Konukları kapıya dek uğurladım.
+orn: ეს ხმა ნაცნობია. = Bu ses tanıdık.
+orn: ზუსტად ასე მითხრა. = Bana tam böyle dedi.
+[dene]
+sec|Kaplan anne sözleri anlamadı. Neyi anladı?|yasın sesini|kadının adını;dağın yasasını;özrün nedenini|{ხმა ნაცნობი იყო}
+sec|Neden uzaktan uğurladı?|kadını korkutmamak için|yorgun olduğu için;yolu bilmediği için;kızgın olduğu için|{რომ არ შეშინებოდა}
+[test]
+sirala|“Konukları kapıya dek uğurladım.”|{სტუმრები კარამდე გავაცილე.}|{ბილიკამდე}|{-მდე}
+esle|İki kişiyi işaretiyle eşleştir.|ilk gelen={ხმალი};ikinci gelen={შავები};korku={სუნი};uğurlama={ბილიკი}||Mağaradan
+dinle|{ეს ხმა ნაცნობია.}|Bu ses tanıdık.|Bu sesi tanımıyorum.;Bu ses çok yüksek.;Bu ses kimin?|{ნაცნობი}
+
+@ 6
+tablo: Baladın yolculuğu|Zaman;Öyküde ne öne çıkıyor?|en eski katman;av yasağı|sonra;boğuşma ve yiğitlik|en yeni katman;iki anne
+anlat: Halkın sesi yalnız defterlerde değil, balmumu silindirlerde de saklandı. Bir ses arşivinde (konuşma ders için yazıldı, kişiler düşseldir):
+kon: ლალი: ეს ხმა ვისია? = Bu ses kimin?
+kon: არქივარიუსი: ერთი ქართველი გლეხის. ათას ცხრაას თექვსმეტი წელი. = Gürcü bir köylünün. 1916 yılı.
+kon: ლალი: სად ჩაწერეს? = Nerede kaydettiler?
+kon: არქივარიუსი: გერმანიაში, ტყვეთა ბანაკში. = Almanyaʼda, bir esir kampında.
+kon: ლალი: ტყვე იყო და მღეროდა? = Esirdi ve şarkı mı söylüyordu?
+kon: არქივარიუსი: სახლიდან მხოლოდ სიმღერა წაიღო. = Evinden yanına yalnız şarkıyı almıştı.
+kon: ლალი: ბებიაჩემიც ამ სიმღერას მღერის. ოღონდ სხვაგვარად. = Ninem de bu şarkıyı söyler. Ama başka türlü.
+kon: არქივარიუსი: ჩაწერე, სანამ მღერის! = Söylüyorken kaydet!
+soz: ტყვე = esir, tutsak
+soz: ბანაკი = kamp
+soz: არქივი = arşiv
+soz: სანამ = -iken, -dıkça; -meden önce
+soz: ოღონდ = ama, yalnız
+soz: წაიღო = götürdü, yanına aldı
+soz: ცვილი = balmumu
+yanlis: {ეს ხმა ვინ არის?} (kimin?)|{ეს ხმა ვისია?}|“kimin”: {ვისი}
+yanlis: {ბებია სიმღერა მღერის.}|{ბებია სიმღერას მღერის.}|Şimdiki zamanda nesne {-ს}
+orn: ეს ქოლგა ვისია? = Bu şemsiye kimin?
+orn: სანამ ცხელია, ჭამე! = Sıcakken ye!
+orn: წაიღე, ოღონდ ხვალ დამიბრუნე. = Al götür, ama yarın geri ver.
+kultur: Birinci Dünya Savaşıʼnda Almanyaʼdaki esir kamplarında bulunan Gürcülerin şarkıları 1916–1918 arasında balmumu silindirlere kaydedildi. Silindirler Berlin Ses Arşiviʼnde kaldı. 2014ʼte Tiflis Devlet Konservatuvarı ile Berlin arşivi bu kayıtları birlikte yayımladı; dizinin adı “Geçmişten Yankılar”dı. Neredeyse yüz yıl sonra sesler eve döndü.
+[dene]
+sec|{სანამ ცხელია, ჭამე!} ne demektir?|Sıcakken ye!|Soğuyunca ye!;Yemek sıcak mı?;Önce ısıt!|{სანამ}
+sec|Kayıtlar neyin üzerine yapıldı?|balmumu silindirlerin|taş plakların;kâğıdın;teyp bandının|1916–1918
+[test]
+sirala|“Bu şemsiye kimin?”|{ეს ქოლგა ვისია?}|{ვინ}|{ვისი}
+esle|Katmanı konusuyla eşleştir.|en eski=av yasağı;sonraki=boğuşma;en yeni=iki anne;arşiv=balmumu||Halkın belleği
+sec|Memur neden acele ettirdi?|Ses, söyleyenle birlikte yiter.|Arşiv kapanıyor.;Silindir pahalı.;Nine ünlü.|{სანამ მღერის}
+
+@ 7|Dinleme|{გაფუჭებული ტელეფონი}: Kulaktan kulağa
+anlat: Türkçede “kulaktan kulağa”, Gürcücede {გაფუჭებული ტელეფონი}, yani “bozuk telefon”: aynı oyun! Metne bakmadan dinle ve her halkada neyin değiştiğini not al.
+kon: წამყვანი: თამაში იწყება! ნანა, პირველი სიტყვა შენია. = Oyun başlıyor! Nana, ilk söz senin.
+kon: ნანა: მონადირემ მთაში თეთრი ჯიხვი ნახა. = Avcı dağda ak bir dağ keçisi gördü.
+kon: ბექა: მონადირემ მთაში თეთრი ჩიტი ნახა. = Avcı dağda ak bir kuş gördü.
+kon: თეა: მონადირემ ზღვაში თეთრი ჩიტი ნახა. = Avcı denizde ak bir kuş gördü.
+kon: ლადო: მონადირემ ზღვაში დიდი ჩიტი ნახა და შეეშინდა. = Avcı denizde kocaman bir kuş gördü ve korktu.
+kon: მაია: მონადირე დიდმა ჩიტმა ზღვაში წაიყვანა! = Avcıyı kocaman bir kuş denize götürdü!
+kon: წამყვანი: ნანა, შენ რა თქვი? = Nana, sen ne demiştin?
+kon: ნანა: მე ჯიხვი ვთქვი! ჩიტი საიდან მოვიდა? = Ben dağ keçisi dedim! Kuş nereden çıktı?
+kon: ბექა: ცუდად გავიგონე. = Kötü duydum.
+kon: თეა: მე კი ზღვა უფრო მიყვარს. = Ben de denizi daha çok severim.
+kon: წამყვანი: აი, ასე იბადება ახალი ვარიანტი! = İşte, yeni çeşitleme böyle doğar!
+soz: გაფუჭებული = bozuk, bozulmuş
+soz: გავიგონე = duydum
+soz: შეეშინდა = korktu
+soz: იბადება = doğuyor
+soz: თამაში = oyun
+soz: საიდან = nereden
+soz: იწყება = başlıyor
+tablo: Halka halka değişim|Kişi;Ne değişti?|Beka;{ჯიხვი} → {ჩიტი} (yanlış duydu)|Tea;{მთა} → {ზღვა} (gönlü öyle istedi)|Lado;{თეთრი} → {დიდი}, + korku|Maia;avcı artık özne değil!
+tablo: Öyküyü değiştiren üç güç|Güç;Örnek|kulak;benzer sesli sözcük|gönül;sevilen yer, sevilen renk|heyecan;her şey büyür, korku eklenir
+anlat: Maiaʼnın cümlesine iyi bak: {მონადირემ ... ნახა} (avcı gördü) → {მონადირე ... წაიყვანა} (avcıyı götürdü). Avcının {-მ} eki kuşa geçti: {ჩიტმა}. Bir ek yer değiştirdi, av avcı oldu!
+yanlis: {ჩიტი მონადირე წაიყვანა.}|{ჩიტმა მონადირე წაიყვანა.}|Geçmişte yapan: {-მა}
+yanlis: {მე შეეშინდა.}|{მე შემეშინდა.}|“korktum”: {შემ-}
+orn: ტელეფონი გაფუჭებულია. = Telefon bozuk.
+orn: რაღაც ხმა გავიგონე. = Bir ses duydum.
+orn: ფილმი რვაზე იწყება. = Film sekizde başlıyor.
+[dene]
+sec|{ჯიხვი} neden kuşa dönüştü?|Sesleri benzediği için|Kuş daha güzel olduğu için;Dağda kuş olduğu için;Nana yanıldığı için|{ჯიხვი} – {ჩიტი}
+sec|Kim bilerek değiştirdi?|Tea|Beka;Nana;sunucu|{ზღვა უფრო მიყვარს}
+dinle|{რაღაც ხმა გავიგონე.}|Bir ses duydum.|Sesini duymadım.;Bir şey söyledim.;Hiç ses yoktu.|{გავიგონე}
+sirala|“Film sekizde başlıyor.”|{ფილმი რვაზე იწყება.}|{მთავრდება}|{იწყება}
+yaz|“Kuş” sözcüğünü Gürcüce yaz.|{ჩიტი}||{ჩი-ტი}
+[test]
+sec|Son cümlede özne kimdir?|kuş|avcı;deniz;dağ keçisi|{ჩიტმა}
+esle|Kişiyi değişiklikle eşleştir.|Beka=dağ keçisi → kuş;Tea=dağ → deniz;Lado=korkuyu ekledi;Maia=özneyi değiştirdi||Zincir
+dinle|{ტელეფონი გაფუჭებულია.}|Telefon bozuk.|Telefon çalıyor.;Telefonu onardılar.;Telefon kimin?|{გაფუჭებული}
+sirala|“Kötü duydum, yinele lütfen.”|{ცუდად გავიგონე, გაიმეორე, გთხოვ.}|{კარგად}|{გაიმეორე}
+yaz|“Oyun” sözcüğünü Gürcüce yaz.|{თამაში}||{თა-მა-ში}
+sec|“Kuş nereden çıktı?” hangisidir?|{ჩიტი საიდან მოვიდა?}|{ჩიტი სად წავიდა?};{ჩიტი როდის მოვიდა?};{ჩიტი ვინ ნახა?}|{საიდან}
+sec|Sözlü edebiyat bu oyuna hangi yönden benzemez?|Söyleyenler ustadır, değişiklik güzelleştirir.|Sözle aktarılır.;Her aktaran değiştirir.;Kulakla öğrenilir.|fark
+sec|{შემეშინდა} ne demektir?|korktum|korktu;korktun;korkuttum|{მე}
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özeti oku. Sonra ailenden birine “Bana bir şey anlat” de ve dinlerken yalnız üç sözcük yaz.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Dokuz dağın ötesinde;{ცხრა მთას იქით}|Ne demek?;{რას ნიშნავს?}|Korkusuz;{უშიშარი}|İyi yürekli;{გულკეთილი}|Dünkü;{გუშინდელი}|Bu kimin?;{ეს ვისია?}|-iken, -dıkça;{სანამ}
+anlat: Çeviri tuzağı: “Hikâye” deyince Gürcüce sana sorar: Hangisi? Peri masalıysa {ზღაპარი}, yazarın kitaptaki öyküsüyse {მოთხრობა}, başından geçen olay ya da haberse {ამბავი}. “Bana masal anlatma!” (inanmıyorum) Gürcücede de aynıdır: {ზღაპრებს ნუ მიყვები!}
+yanlis: “Başıma garip bir olay geldi.” = {უცნაური ზღაპარი შემემთხვა.}|“Başıma garip bir olay geldi.” = {უცნაური ამბავი შემემთხვა.}|yaşanmış olay: {ამბავი}
+orn: ზღაპრებს ნუ მიყვები! = Bana masal anlatma!
+orn: რა ამბავია? = Ne var ne yok? Ne oluyor?
+orn: ნინოშვილის მოთხრობა წავიკითხე. = Ninoşviliʼnin öyküsünü okudum.
+soz: ამბავი = olay, haber, öykü
+soz: შემემთხვა = başıma geldi
+soz: უცნაური = garip, tuhaf
+oku: დაუმთავრებელი ზღაპარი = Bitmemiş masal
+oku: ბებია ყოველ ღამეს ერთსა და იმავე ზღაპარს მიყვებოდა. = Ninem her gece bana aynı masalı anlatırdı.
+oku: ბოლო არასოდეს გამიგონია: მანამდე მეძინებოდა. = Sonunu hiç duymadım: Ondan önce uykum gelirdi.
+oku: წლების შემდეგ ვკითხე, რით მთავრდებოდა. = Yıllar sonra neyle bittiğini sordum.
+oku: დიდხანს იფიქრა. „არ ვიცი“, მითხრა. „მეც მანამდე ვიძინებდი.“ = Uzun uzun düşündü. “Bilmiyorum,” dedi. “Ben de ondan önce uyurdum.”
+oku: ახლა ჩემი ქალიშვილი მისმენს. ვხედავ, თვალები ეხუჭება. = Şimdi kızım beni dinliyor. Görüyorum, gözleri kapanıyor.
+oku: ვჩქარობ. ბოლო უნდა მოვიგონო! მაგრამ მას უკვე სძინავს. = Acele ediyorum. Bir son uydurmalıyım! Ama o uyudu bile.
+oku: კარგი. ძველ ზღაპარს ხვალ გავაგრძელებ. = Peki. Eski masalı yarın sürdürürüm.
+soz: დაუმთავრებელი = bitmemiş
+soz: მანამდე = ondan önce, o zamana dek
+soz: მიყვებოდა = bana anlatırdı
+soz: ეხუჭება = (gözü) kapanıyor
+soz: მოვიგონო = uydurayım, bulayım
+soz: გავაგრძელებ = sürdürürüm
+soz: მეძინებოდა = uykum gelirdi
+anlat: Yazma görevi: Bitmemiş masala bir son yaz, ama okur onu duymadan uyusun: Son cümlen yarım kalsın. Beş cümle.
+[dene]
+sec|Masalın sonunu neden kimse bilmiyor?|Herkes ondan önce uyumuş.|Kitap yitmiş.;Nine sır saklamış.;Masal çok kısaymış.|{მანამდე}
+sec|Kitaptaki öykü hangisidir?|{მოთხრობა}|{ამბავი};{ზღაპარი};{ხმაური}|yazarı olan
+sirala|“Bana masal anlatma, Gio!”|{ზღაპრებს ნუ მიყვები, გიო!}|{ამბავს}|{ნუ}
+yaz|“Olay, haber” sözcüğünü Gürcüce yaz.|{ამბავი}||{ამ-ბა-ვი}
+dinle|{მას უკვე სძინავს.}|O uyudu bile.|O henüz uyumadı.;Uykusu yok.;Onu uyandırdım.|{უკვე}
+[test]
+sec|Bitmemiş masal neyin simgesidir?|kuşaktan kuşağa süren bağın|kötü belleğin;kısa gecelerin;yitik kitapların|{გავაგრძელებ}
+sirala|“Eski masalı yarın sürdürürüm.”|{ძველ ზღაპარს ხვალ გავაგრძელებ.}|{გუშინ}|{გავაგრძელებ}
+dinle|{უცნაური ამბავი შემემთხვა.}|Başıma garip bir olay geldi.|Garip bir masal okudum.;Garip bir adam gördüm.;Sana bir haberim var.|{შემემთხვა}
+esle|“Hikâye”yi eşleştir.|{ზღაპარი}=peri masalı;{მოთხრობა}=yazarın öyküsü;{ამბავი}=yaşanmış olay;{ბალადა}=şiirle öykü||Dört anlatı
+yaz|“Garip” sözcüğünü Gürcüce yaz.|{უცნაური}||{უცნა-ური}
+sec|“Dünkü masal” hangisidir?|{გუშინდელი ზღაპარი}|{გუშინ ზღაპარი};{გუშინის ზღაპარი};{დღევანდელი ზღაპარი}|{-დელი}
+sec|{რა ამბავია?} ne zaman söylenir?|ne olduğunu merak edince|masal bitince;vedalaşırken;yemek yerken|haber sormak
+sec|Boşluğa ne gelir? {___ მღერის, ჩაწერე!} (-iken)|{სანამ}|{თუმცა};{რადგან};{ნეტავ}|{სანამ}
+
+@@
+sec|{ეს სახლი ___ ?} (kimin)|{ვისია}|{ვინ არის};{ვის};{რისია}|{ვისი}
+sirala|“Dokuz dağın ötesinde bir adam yaşarmış.”|{ცხრა მთას იქით ერთი კაცი ცხოვრობდა.}|{შვიდი}|{იქით}
+dinle|{გუშინდელ ჩანაწერს მოვუსმინოთ!}|Dünkü kaydı dinleyelim!|Dün kaydı dinledik.;Bugünkü kaydı dinle!;Kaydı yarın yapalım!|{გუშინდელ}
+sec|“İyi yürekli komşu” hangisidir?|{გულკეთილი მეზობელი}|{კეთილგული მეზობელი};{გულქვა მეზობელი};{უგულო მეზობელი}|{გულ-}
+yaz|“Dondurma” sözcüğünü Gürcüce yaz.|{ნაყინი}||{ნა-ყინ-ი}

@@ -1,0 +1,292 @@
+@ 1
+tablo: Zincirin halkaları|Görev;Sözcük|neden;{რადგან}|sonuç;{ამიტომ}|ekleme;{გარდა ამისა}|karşıtlık;{თუმცა}|çıkarım;{მაშასადამე}
+tablo: Sağlam mı, çürük mü?|Zincir;Karar|{წვიმს, ამიტომ მიწა სველია.};sağlam|{მიწა სველია, მაშასადამე, წვიმდა.};belki (biri sulamış olabilir)|{მამალი ყივის, ამიტომ მზე ამოდის.};çürük
+anlat: Zinciri tersinden okumak en sık yapılan yanlıştır: Yağmur yeri ıslatır, ama her ıslak yer yağmurdan değildir. {მაშასადამე} demeden önce sor: Başka bir neden olabilir mi?
+anlat: Küçük Elene mutfakta bir “suç” buldu. Zinciri halka halka izle:
+yanlis: {ავად იყო, რადგან არ მოვიდა.}|{ავად იყო, ამიტომ არ მოვიდა.}|Önce neden, sonra {ამიტომ}
+yanlis: {გარდა ეს, ციოდა.}|{გარდა ამისა, ციოდა.}|{გარდა} + {-ის(ა)}
+soz: თუმცა = yine de, oysa
+soz: ულვაში = bıyık
+soz: კრემი = krema
+soz: ქაფი = köpük
+soz: საპარსი = tıraş için
+soz: ნაჭერი = dilim, parça|foto/1f370
+soz: სველი = ıslak
+orn: წვიმდა, თუმცა მაინც წავედით. = Yağmur yağıyordu, yine de gittik.
+orn: ერთი ნაჭერი მეც მინდა. = Bir dilim de ben istiyorum.
+orn: ძვირია, გარდა ამისა, არ მჭირდება. = Pahalı, üstelik gerekmiyor.
+kon: ელენე: ტორტი აღარ არის. უპირველეს ყოვლისა, ვინ იყო სახლში? = Pasta yok artık. Her şeyden önce, evde kim vardı?
+kon: ბექა: მე და მამა. = Ben ve babam.
+kon: ელენე: შენ ტორტი არ გიყვარს. მაშასადამე, მამა! = Sen pasta sevmezsin. Demek ki babam!
+kon: მამა: რატომ მე? = Neden ben?
+kon: ელენე: რადგან ულვაშზე კრემი გაქვს. = Çünkü bıyığında krema var.
+kon: მამა: ეს საპარსი ქაფია! = Bu tıraş köpüğü!
+kon: ელენე: მაგრამ ის შოკოლადისაა. = Ama bu çikolatalı.
+kon: მამა: ... საბოლოოდ, ერთი ნაჭერი დარჩა. გინდა? = ... Sonuç olarak, bir dilim kaldı. İster misin?
+[dene]
+sec|Eleneʼnin en güçlü kanıtı nedir?|kremanın çikolatalı olması|babasının evde olması;Bekaʼnın susması;pastanın bitmesi|{შოკოლადისაა}
+sec|{წვიმდა, ___ მაინც წავედით.}|{თუმცა}|{ამიტომ};{რადგან};{მაშასადამე}|karşıtlık
+[test]
+esle|Sözcüğü göreviyle eşleştir.|{რადგან}=neden;{ამიტომ}=sonuç;{თუმცა}=karşıtlık;{გარდა ამისა}=ekleme||Halkalar
+sirala|“Bir dilim de ben istiyorum.”|{ერთი ნაჭერი მეც მინდა.}|{შენც}|{მეც}
+sec|Hangi zincir çürüktür?|{მამალი ყივის, ამიტომ მზე ამოდის.}|{ცივა, ამიტომ ქურთუკი ჩავიცვი.};{წვიმს, ამიტომ მიწა სველია.};{მშია, რადგან არ მისაუზმია.}|ardından ≠ yüzünden
+
+@ 2
+tablo: Gündelik mi, resmî mi?|Gündelik (biz);Resmî (edilgen)|{გადავწყვიტეთ};{გადაწყდა}|{დავხურეთ};{დაიხურა}|{გავაგზავნეთ};{გაიგზავნა}|{მივიღეთ};{მიღებულ იქნა}
+tablo: İtiraz dilekçesinin altı parçası|Parça;Söz|kime;{ბატონო დირექტორო,}|karar;{ორი მაისის გადაწყვეტილება}|itiraz;{არ ვეთანხმები, რადგან ...}|istek;{გთხოვთ, განიხილოთ}|ek;{თან ვურთავ ...}|son;{თარიღი, ხელმოწერა}
+anlat: Edilgen çoğu kez {-ი-} ile kurulur: {გააგზავნა} (gönderdi) → {გაიგზავნა} (gönderildi). Tek harf, yapanı sahneden indirir.
+anlat: Bir görevli yalnız edilgen konuşursa ne olur? Yurttaş, “ben” diyen birini arıyor:
+yanlis: {წერილი გუშინ გააგზავნა.} (gönderildi)|{წერილი გუშინ გაიგზავნა.}|Edilgen: {-ი-}
+yanlis: {მე რომ ვიცი, გეტყოდით.}|{მე რომ ვიცოდე, გეტყოდით.}|“bilsem”: {ვიცოდე}
+soz: მოქალაქე = yurttaş
+soz: თანამშრომელი = görevli, çalışan
+soz: განცხადება = dilekçe; duyuru
+soz: გადაწყვეტილება = karar
+soz: ხელმოწერა = imza
+soz: გადაიგზავნა = yönlendirildi, iletildi
+soz: გაიცემა = verilir, verilecek (resmî)
+soz: ბოლოს და ბოლოს = en sonunda
+orn: მაღაზია უკვე დაიხურა. = Dükkân kapandı artık.
+orn: წერილი გუშინ გაიგზავნა. = Mektup dün gönderildi.
+orn: ბოლოს და ბოლოს, მოხვედი! = En sonunda geldin!
+kon: მოქალაქე: ჩემი განცხადება სად არის? = Dilekçem nerede?
+kon: თანამშრომელი: განცხადება მიღებულ იქნა. = Dilekçe alınmıştır.
+kon: მოქალაქე: ვინ მიიღო? = Kim aldı?
+kon: თანამშრომელი: განცხადება გადაიგზავნა. = Dilekçe iletilmiştir.
+kon: მოქალაქე: სად? ვისთან? = Nereye? Kime?
+kon: თანამშრომელი: პასუხი გაიცემა. = Yanıt verilecektir.
+kon: მოქალაქე: როდის?! = Ne zaman?!
+kon: თანამშრომელი: ... ქალბატონო, მე რომ ვიცოდე, გეტყოდით. = ... Hanımefendi, ben bilsem söylerdim.
+kon: მოქალაქე: აი! ბოლოს და ბოლოს, ვიღაც გამოჩნდა! = İşte! En sonunda biri ortaya çıktı!
+[dene]
+sec|Yurttaş son sözde neden sevindi?|Görevli sonunda “ben” dedi.|Dilekçesi bulundu.;Yanıt geldi.;Büro kapandı.|{მე რომ ვიცოდე}
+sec|{დავხურეთ} (kapattık) → kapandı|{დაიხურა}|{დახურა};{დავხურე};{დახურეს}|{-ი-}
+[test]
+sirala|“Mektup dün gönderildi.”|{წერილი გუშინ გაიგზავნა.}|{გააგზავნა}|edilgen
+esle|Gündeliği resmîyle eşleştir.|{გადავწყვიტეთ}={გადაწყდა};{დავხურეთ}={დაიხურა};{გავაგზავნეთ}={გაიგზავნა};{მივიღეთ}={მიღებულ იქნა}||Edilgen
+sec|Dilekçede isteği hangi söz bildirir?|{გთხოვთ, განიხილოთ}|{თან ვურთავ};{არ ვეთანხმები};{ბატონო დირექტორო}|{გთხოვთ}
+
+@ 3
+tablo: {მართალი} ailesi|Sözcük;Türkçe|{მართალი};haklı, doğru söyleyen|{სიმართლე};gerçek, doğruluk|{სამართალი};hukuk|{სამართლიანი};adil|{მოსამართლე};yargıç
+tablo: Hak ile ödev|{უფლება};{მოვალეობა}|{ლაპარაკი};{მოსმენა}|{დასვენება};{მუშაობა}|{არჩევა};{პასუხისმგებლობა}
+anlat: Tablonun başlığını oku: solda hak ({უფლება}), sağda ödev ({მოვალეობა}). Konuşma hakkının karşısında dinleme ödevi durur. Bir sınıf bunu kendi yasasını yazarak öğreniyor:
+yanlis: {შესვლა აკრძალული.}|{შესვლა აკრძალულია.}|Sonda {-ა} (-dır) gerekir
+yanlis: {მართალი არის შენ.}|{შენ მართალი ხარ.}|“haklısın”: {ხარ}
+soz: აკრძალული = yasak
+soz: დასვენება = dinlenme, teneffüs
+soz: დავალება = ödev, görev
+soz: მომხრე = yandaş, destekleyen
+soz: წინააღმდეგი = karşı olan
+soz: გარდა = -den başka
+soz: სიმართლე = gerçek, doğruluk
+soz: პასუხისმგებლობა = sorumluluk
+orn: აქ შესვლა აკრძალულია. = Buraya girmek yasaktır.
+orn: შენ მართალი ხარ, მე შევცდი. = Sen haklısın, ben yanıldım.
+orn: სიმართლე მითხარი! = Bana gerçeği söyle!
+orn: მე წინააღმდეგი ვარ. = Ben karşıyım.
+kon: მასწავლებელი: დღეს კლასის კანონებს თქვენ წერთ. = Bugün sınıfın yasalarını siz yazıyorsunuz.
+kon: ლუკა: პირველი კანონი: საშინაო დავალება აკრძალულია! = Birinci yasa: Ev ödevi yasaktır!
+kon: მაკა: მაშინ მეორე: დასვენებაც აკრძალულია. = O zaman ikincisi: Teneffüs de yasaktır.
+kon: ლუკა: რატომ?! ეს უსამართლობაა! = Neden?! Bu haksızlık!
+kon: მაკა: თუ მოვალეობა არ გაქვს, უფლებაც არ გაქვს. = Ödevin yoksa hakkın da yok.
+kon: ლუკა: კარგი. ცოტა დავალება, დიდი დასვენება. = Peki. Az ödev, uzun teneffüs.
+kon: მასწავლებელი: ვინ არის მომხრე? = Kim destekliyor?
+kon: მაკა: ყველა, თქვენს გარდა! = Sizden başka herkes!
+[dene]
+sec|Maka hangi düşünceyi savunuyor?|Hak ile ödev birlikte gelir.|Ödev gereksizdir.;Teneffüs kötüdür.;Yasa yazılmamalı.|{უფლება} – {მოვალეობა}
+sec|“Haklısın.” hangisidir?|{მართალი ხარ.}|{სამართალი ხარ.};{სიმართლე ხარ.};{მოსამართლე ხარ.}|{მართალი}
+[test]
+esle|Aileyi eşleştir.|{სამართალი}=hukuk;{სიმართლე}=gerçek;{სამართლიანი}=adil;{მოსამართლე}=yargıç||{მართალი}
+sirala|“Buraya girmek yasaktır.”|{აქ შესვლა აკრძალულია.}|{აკრძალული}|{-ია}
+sec|{მე წინააღმდეგი ვარ.} ne demektir?|Ben karşıyım.|Ben destekliyorum.;Ben haklıyım.;Ben başkanım.|{მომხრე} değil
+
+@ 4
+tablo: Olgu mu, varsayım mı?|Söz;Tür|{ხელში ბურთი ეჭირა.};{ფაქტი}|{მან გატეხა.};{ვარაუდი}|{მიწა სველი იყო.};{ფაქტი}|{ალბათ, გაიქცა.};{ვარაუდი}
+tablo: Mahkemede kim konuşur?|Kişi;İşi|{ბრალმდებელი};suçlar|{დამცველი};savunur|{მოწმე};gördüğünü anlatır|{მოსამართლე};karar verir
+anlat: Ormanda da mahkeme var! Karga ile tilkinin eski davası bugün yargıcın önünde. Kim olgu söylüyor, kim varsayım?
+yanlis: {მან ყველს მომპარა.}|{მან ყველი მომპარა.}|Geçmişte nesne yalın
+yanlis: {ვაშლი ხეზე ჩამოვარდა.}|{ვაშლი ხიდან ჩამოვარდა.}|“ağaçtan”: {-დან}
+soz: ყვავი = karga
+soz: მომპარა = benden çaldı
+soz: უჩივის = (ondan) şikâyetçi
+soz: ჩამოვარდა = (yukarıdan) düştü
+soz: დანაშაული = suç
+soz: მტკიცებულება = kanıt
+soz: მკაცრი = sert, katı
+orn: ვაშლი ხიდან ჩამოვარდა. = Elma ağaçtan düştü.
+orn: მკაცრი მასწავლებელია, მაგრამ სამართლიანი. = Sert bir öğretmendir ama adildir.
+orn: მტკიცებულება გაქვთ? = Kanıtınız var mı?
+kon: მოსამართლე: ყვავო, რატომ უჩივი მელას? = Karga, neden tilkiden şikâyetçisin?
+kon: ყვავი: ყველი მომპარა! = Peynirimi çaldı!
+kon: მელა: ეს ვარაუდია! ყველი თვითონ ჩამოვარდა. = Bu bir varsayım! Peynir kendiliğinden düştü.
+kon: ყვავი: მან მთხოვა, მემღერა! = Benden şarkı söylememi istedi!
+kon: მელა: კარგი მუსიკა მიყვარს. ეს დანაშაული არ არის. = Güzel müziği severim. Bu suç değil.
+kon: მოსამართლე: ყველი სად არის ახლა? = Peynir şimdi nerede?
+kon: მელა: ... მტკიცებულება აღარ არსებობს. = ... Kanıt artık yok.
+kon: მოსამართლე: გადაწყდა: მელა ერთი თვე ყოველდღე მოუსმენს ყვავს. = Karar verildi: Tilki bir ay boyunca her gün kargayı dinleyecek.
+kon: მელა: ეს ძალიან მკაცრია! = Bu çok ağır!
+[dene]
+sec|{მტკიცებულება აღარ არსებობს} sözü neyi ele veriyor?|Peyniri yediğini|Peynirin düşmediğini;Karganın yalan söylediğini;Yargıcın yanıldığını|şaka
+sec|Ceza neden komiktir?|Tilki övdüğü sesi dinlemek zorunda.|Karga susacak.;Peynir geri gelecek.;Yargıç şarkı söyleyecek.|{კარგი მუსიკა მიყვარს}
+[test]
+esle|Kişiyi işiyle eşleştir.|{ბრალმდებელი}=suçlar;{დამცველი}=savunur;{მოწმე}=gördüğünü anlatır;{მოსამართლე}=karar verir||Mahkeme
+sirala|“Elma ağaçtan düştü.”|{ვაშლი ხიდან ჩამოვარდა.}|{ხეზე}|{-დან}
+sec|Hangisi olgudur?|{მიწა სველი იყო.}|{ალბათ, მან გატეხა.};{მგონი, გაიქცა.};{შეიძლება, დამნაშავეა.}|görülebilen
+
+@ 5
+tablo: İki Gogia, tek harf|Lomidze;Lomadze|{გადაიხადა};{არ გადაიხადა}|{ყვიროდა};{ჩუმად იყო}|{ძროხა დაკარგა};{ძილი დაკარგა}
+anlat: Defterde yazmayan bir kişi daha vardı: Öteki Gogia. Onu kimse sormadı. Şimdi o konuşuyor (bu ders için yazıldı):
+oku: მეც გოგია ვარ. ის მეორე, ლომაძე. = Ben de Gogiaʼyım. O ikincisi, Lomadze.
+oku: იმ დღეს, როცა ძროხა წაიყვანეს, მე ფანჯარასთან ვიდექი. = İneği götürdükleri gün pencerenin yanında duruyordum.
+oku: ვიცოდი, რომ გადასახადი მე არ მქონდა გადახდილი. = Vergiyi ödemeyenin ben olduğumu biliyordum.
+oku: ხმა არ ამოვიღე. ღამით სხვისი ზარის ხმა მესმოდა. = Sesimi çıkarmadım. Geceleri başkasının çanının sesini duyuyordum.
+oku: ზამთარში წერილი მოვიდა და სიმართლე თავისით დაბრუნდა. = Kışın mektup geldi ve gerçek kendiliğinden döndü.
+oku: ახლა ჩემი ჯერი იყო. მაგრამ მე ძროხა არ მყავდა. = Şimdi sıra bendeydi. Ama benim ineğim yoktu.
+oku: დილით კარზე მარინე იდგა, ხელში რძე ეჭირა. = Sabah kapıda Marine duruyordu, elinde süt vardı.
+oku: „მამამ გამოგზავნა“, თქვა მან. „წერა თქვენც გასწავლოთ?“ = “Babam gönderdi,” dedi. “Yazmayı size de öğreteyim mi?”
+soz: ვიდექი = duruyordum (ayakta)
+soz: გადახდილი = ödenmiş
+soz: ამოვიღე = çıkardım
+soz: თავისით = kendiliğinden
+soz: ჯერი = sıra
+soz: გამოგზავნა = (bize) gönderdi
+soz: სხვისი = başkasının
+yanlis: {მე ძროხა არ მქონდა.}|{მე ძროხა არ მყავდა.}|Canlıda {ყოლა}: {მყავს}
+yanlis: {ახლა შენ ჯერი.}|{ახლა შენი ჯერია.}|“senin sıran”
+orn: ახლა შენი ჯერია. = Şimdi sıra sende.
+orn: კარი თავისით გაიღო. = Kapı kendiliğinden açıldı.
+orn: ხმას რატომ არ იღებ? = Neden sesini çıkarmıyorsun?
+[dene]
+sec|Öteki Gogiaʼyı geceleri ne rahatsız ediyordu?|vicdanı|köpek sesi;soğuk;açlık|{სხვისი ზარის ხმა}
+sec|Süt neyin işaretidir?|bağışlamanın|borcun;öfkenin;korkunun|{მამამ გამოგზავნა}
+[test]
+sirala|“Şimdi sıra sende.”|{ახლა შენი ჯერია.}|{ჩემი}|{ჯერი}
+sec|Boşluğa ne gelir? {მე ძაღლი ___ .} (köpeğim vardı)|{მყავდა}|{მქონდა};{ვიყავი};{მინდოდა}|canlı
+dinle|{კარი თავისით გაიღო.}|Kapı kendiliğinden açıldı.|Kapıyı kendisi açtı.;Kapı bir daha açılmadı.;Kapıyı ona açtılar.|{თავისით}
+
+@ 6
+tablo: Üç gerçekçi yazar|Yazar;Bakışı|Ilia Çavçavadze;dışarıdan, ironiyle|Aleksandre Kazbegi;dağdan, onurla|Egnate Ninoşvili;içeriden, yaşayarak
+anlat: “Kristine” öyküsü filme alındı, ama filmin bir bölümü yitti. Film arşivinde iki kişi (bu konuşma ders için yazıldı):
+kon: ეკა: ეს რა ყუთია? = Bu ne kutusu?
+kon: ვანო: ძველი ფირი. ნახევარი აკლია. = Eski film. Yarısı eksik.
+kon: ეკა: მაშინ როგორ გავიგებთ, რით მთავრდება? = O zaman neyle bittiğini nasıl öğreneceğiz?
+kon: ვანო: წიგნში წერია. ჯერ მოთხრობა იყო. = Kitapta yazıyor. Önce öyküydü.
+kon: ეკა: ესე იგი, წიგნმა ფილმი გადაარჩინა? = Yani kitap filmi mi kurtardı?
+kon: ვანო: ფილმმა კი – სახეები. შეხედე, ეს მსახიობი ასი წელია, ტირის. = Film de yüzleri. Bak, bu oyuncu yüz yıldır ağlıyor.
+kon: ეკა: ხმა არ აქვს. = Sesi yok.
+kon: ვანო: აქვს. უბრალოდ, კარგად უყურე. = Var. Yalnızca iyi bak.
+soz: ფირი = film (şeridi)
+soz: აკლია = eksik
+soz: მთავრდება = bitiyor
+soz: ესე იგი = yani
+soz: რეჟისორი = yönetmen
+soz: გავიგებთ = öğreneceğiz
+soz: ყუთი = kutu
+yanlis: {წიგნი ერთი გვერდი აკლია.}|{წიგნს ერთი გვერდი აკლია.}|Neyin eksiği: {-ს}
+yanlis: {ფილმი როდის მთავრდებს?}|{ფილმი როდის მთავრდება?}|“bitiyor”: {-ება}
+orn: ფილმი ცხრაზე მთავრდება. = Film dokuzda bitiyor.
+orn: წიგნს ერთი გვერდი აკლია. = Kitabın bir sayfası eksik.
+orn: ამ ფილმის რეჟისორი ვინ არის? = Bu filmin yönetmeni kim?
+kultur: {„ქრისტინე“} 1916–1918 arasında çekildi; yönetmeni Aleksandre Tsutsunava, yapımcısı Germane Gogitidzeʼydi. Çoğu kaynak onu “ilk Gürcü konulu filmi” sayar. Oysa aynı yönetmen 1909ʼda bugün yitik olan başka bir film çekmişti: {„ბერიკაობა-ყეენობა“}. “Kristine”nin de ancak bir bölümü günümüze ulaştı. Bir yerde “ilk” sözcüğünü görünce bu ünitenin sorusunu sor: Kanıtı ne?
+[dene]
+sec|Vanoʼya göre film neyi kurtardı?|yüzleri|kitabı;sesi;kutuyu|{სახეები}
+sec|“İlk film” sözüne neden dikkat etmeli?|Daha erken, yitik bir film var.|Film renkliydi.;Yönetmeni bilinmiyor.;Öyküsü yok.|1909
+[test]
+sirala|“Kitabın bir sayfası eksik.”|{წიგნს ერთი გვერდი აკლია.}|{წიგნი}|{-ს აკლია}
+esle|Yazarı bakışıyla eşleştir.|Ilia=ironi;Kazbegi=dağın onuru;Ninoşvili=içeriden;Tsutsunava=kamera||Gerçekçiler
+sec|{ესე იგი} ne işe yarar?|sonucu başka sözle söyler|soru sorar;yadsır;selam verir|yani
+
+@ 7|Konuşma|Arabulucu: İki komşu, bir trombon
+anlat: Her anlaşmazlık mahkemeye gitmez. Arabulucu ({შუამავალი}) karar vermez, dinletir. Kuralı şudur: Yanıt vermeden önce ötekinin sözünü yinele. Dinle ve bak: Buzlar hangi sözde çözülüyor?
+kon: შუამავალი: მე მოსამართლე არ ვარ, შუამავალი ვარ. ჯერ ქალბატონი ლია. = Ben yargıç değilim, arabulucuyum. Önce Lia Hanım.
+kon: ლია: ღამით საავადმყოფოში ვმუშაობ, დილის რვაზე კი მისი საყვირი იწყებს! = Geceleri hastanede çalışıyorum, sabah sekizde ise onun borazanı başlıyor!
+kon: ზაზა: ეს საყვირი კი არა, ტრომბონია. და მე გამოცდა მაქვს. = O borazan değil, trombon. Benim de sınavım var.
+kon: შუამავალი: ზაზა, გაიმეორეთ, რა თქვა ქალბატონმა ლიამ. = Zaza, Lia Hanımʼın dediğini yineleyin.
+kon: ზაზა: თქვა, რომ ხმაურიანი ვარ. = Gürültücü olduğumu söyledi.
+kon: შუამავალი: ეს არ უთქვამს. კიდევ ერთხელ. = Bunu demedi. Bir kez daha.
+kon: ზაზა: თქვა, რომ ... ღამით მუშაობს. ესე იგი, დილით სძინავს. ეს არ ვიცოდი. = Dedi ki ... geceleri çalışıyormuş. Yani sabahları uyuyor. Bunu bilmiyordum.
+kon: შუამავალი: ახლა თქვენ, ქალბატონო ლია. = Şimdi siz Lia Hanım.
+kon: ლია: გამოცდა აქვს. როდის? = Sınavı varmış. Ne zaman?
+kon: ზაზა: ორ კვირაში. დღისით რომ დავუკრა, სამ საათზე? = İki hafta sonra. Gündüz çalsam, saat üçte?
+kon: ლია: სამზე მეც მოგისმენთ. მაგრამ ერთი პირობით: ყალბად ნუ დაუკრავთ! = Üçte ben de sizi dinlerim. Ama bir koşulla: Falsolu çalmayın!
+soz: შუამავალი = arabulucu
+soz: საყვირი = borazan, boru
+soz: ტრომბონი = trombon
+soz: ხმაურიანი = gürültülü
+soz: პირობა = koşul
+soz: დღისით = gündüzün
+soz: ყალბად = falsolu; sahte biçimde
+soz: ორ კვირაში = iki hafta sonra, iki haftada
+tablo: Arabulucunun dört adımı|Adım;Söz|dinle;{რა მოხდა?}|yinelet;{გაიმეორეთ, რა თქვა.}|gereksinimi bul;{რა გჭირდებათ?}|koşulu yaz;{რა პირობით?}
+tablo: Suçlama yerine|Kırar;Açar|{შენ ხმაურიანი ხარ!};{დილით მძინავს.}|{ყოველთვის აგვიანებ!};{შენს გარეშე ვერ ვიწყებთ.}|{არ მისმენ!};{შეგიძლია, გაიმეორო?}
+anlat: Sağ sütun suçlamaz, bir gereksinim söyler. “Sen ...sin” diyen cümle kapıyı kapatır, “bana ... gerek” diyen cümle açar.
+yanlis: {ერთი პირობა, ყალბად ნუ დაუკრავთ!}|{ერთი პირობით: ყალბად ნუ დაუკრავთ!}|“bir koşulla”: {-ით}
+yanlis: {გამოცდა ორი კვირაში მაქვს.}|{გამოცდა ორ კვირაში მაქვს.}|Sayı da çekilir: {ორ}
+orn: ორ კვირაში ზღვაზე მივდივართ. = İki hafta sonra denize gidiyoruz.
+orn: დღისით მძინავს, ღამით ვმუშაობ. = Gündüz uyuyorum, gece çalışıyorum.
+anlat: Şimdi sen konuş: Üç kişi olun: iki taraf, bir arabulucu. Konu: tek bilgisayar, iki kardeş. Her taraf önce ötekinin sözünü yinelesin. Tek başınaysan üç sesi de sen yap ve kaydet.
+[dene]
+sec|Buzlar hangi sözle çözüldü?|{ეს არ ვიცოდი.}|{მე გამოცდა მაქვს.};{ხმაურიანი ვარ.};{მე მოსამართლე არ ვარ.}|yeni bilgi
+sec|Hangi söz suçlamadan anlatır?|{დილით მძინავს.}|{შენ ხმაურიანი ხარ!};{არ მისმენ!};{ყოველთვის აგვიანებ!}|gereksinim
+dinle|{ერთი პირობით მოვალ.}|Bir koşulla gelirim.|Bir kez geldim.;Koşulsuz gelirim.;Biri gelecek.|{პირობით}
+sirala|“Gündüz uyuyorum, gece çalışıyorum.”|{დღისით მძინავს, ღამით ვმუშაობ.}|{დილით}|{დღისით}
+yaz|“Koşul” sözcüğünü Gürcüce yaz.|{პირობა}||{პი-რო-ბა}
+[test]
+sec|Arabulucu ne yapmaz?|karar vermez|dinlemez;soru sormaz;söz vermez|{მოსამართლე არ ვარ}
+esle|Adımı sözüyle eşleştir.|dinle={რა მოხდა?};yinelet={გაიმეორეთ};gereksinim={რა გჭირდებათ?};koşul={რა პირობით?}||Arabulucu
+dinle|{გამოცდა ორ კვირაში მაქვს.}|İki hafta sonra sınavım var.|İki sınavım var.;Sınavım iki hafta sürdü.;İki haftadır çalışıyorum.|{ორ კვირაში}
+sirala|“Bunu bilmiyordum, özür dilerim.”|{ეს არ ვიცოდი, ბოდიში.}|{ვიცი}|{არ ვიცოდი}
+yaz|“Gündüzün” sözcüğünü Gürcüce yaz.|{დღისით}||{დღის-ით}
+sec|Lia Hanımʼın koşulu neyi gösterir?|Artık onu desteklediğini|Hâlâ kızgın olduğunu;Müziği sevmediğini;Taşınacağını|şakacı koşul
+sec|Boşluğa ne gelir? {გაიმეორეთ, რა ___ მან.}|{თქვა}|{თქვი};{ვთქვი};{თქვით}|o
+sec|{ყალბად უკრავს} ne demektir?|Falsolu çalıyor.|Yavaş çalıyor.;Güzel çalıyor.;Hiç çalmıyor.|{ყალბი}
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özeti oku. Sonra bugün duyduğun iki haberi ikiye ayır: Neyi olgu, neyi varsayım?
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Demek ki;{მაშასადამე}|Yine de;{თუმცა}|Gönderildi;{გაიგზავნა}|Yasaktır;{აკრძალულია}|Haklısın;{მართალი ხარ}|Sıra bende;{ჩემი ჯერია}|Bir koşulla;{ერთი პირობით}
+anlat: Çeviri tuzağı: “Doğru” Türkçede çok iş görür. Yanıt doğruysa {სწორი პასუხი}; kişi doğru söylüyorsa {მართალია}; eşya sahiciyse {ნამდვილი}; aradığın şey gerçeğin kendisiyse {სიმართლე}. Öğretmen {სწორია!} der, yargıç {მართალია} der.
+yanlis: “Yanıtın doğru.” = {შენი პასუხი ნამდვილია.}|“Yanıtın doğru.” = {შენი პასუხი სწორია.}|yanıt: {სწორი}
+orn: სწორი პასუხი მესამეა. = Doğru yanıt üçüncüsü.
+orn: ეს ნამდვილი ოქროა? = Bu gerçek altın mı?
+orn: ის ყოველთვის სიმართლეს ამბობს. = O hep doğruyu söyler.
+soz: სწორი = doğru, düzgün
+soz: ნამდვილი = gerçek, sahici
+oku: ერთი ჭრის, მეორე ირჩევს = Biri keser, öteki seçer
+oku: ძმები ნამცხვრის ბოლო ნაჭერზე ჩხუბობდნენ. = Kardeşler kekin son dilimi için kavga ediyordu.
+oku: „მე უფროსი ვარ!“ „მე უფრო მშია!“ = “Ben büyüğüm!” “Ben daha açım!”
+oku: ბებიამ დანა მაგიდაზე დადო. „ერთი ჭრის“, თქვა, „მეორე ირჩევს.“ = Nine bıçağı masaya koydu. “Biri keser,” dedi, “öteki seçer.”
+oku: უფროსმა სახაზავი მოიტანა. ათი წუთი ზომავდა. = Büyük olan cetvel getirdi. On dakika ölçtü.
+oku: ნაჭრები ისეთი თანაბარი იყო, რომ უმცროსმა ვერ აირჩია. = Dilimler öyle eşitti ki küçük olan seçemedi.
+oku: ბოლოს ორივემ თავისი ნაჭრის ნახევარი ბებიას მისცა. = Sonunda ikisi de diliminin yarısını nineye verdi.
+oku: ახლა ყველაზე დიდი წილი მას ჰქონდა. „აი, სამართლიანობა“, თქვა და ჩაი დაისხა. = Şimdi en büyük pay onundu. “İşte adalet,” dedi ve kendine çay koydu.
+soz: ნამცხვარი = kek, pasta
+soz: დანა = bıçak
+soz: სახაზავი = cetvel
+soz: ზომავდა = ölçüyordu
+soz: თანაბარი = eşit
+soz: აირჩია = seçti
+soz: წილი = pay
+soz: დაისხა = kendine koydu (içecek)
+anlat: Yazma görevi: Aynı yöntemi başka bir paylaşıma uygula: iki çocuk, tek pencere yanı; iki kardeş, tek oda. Altı cümle; bir {თუმცა}, bir {მაშასადამე} kullan.
+[dene]
+sec|“Biri keser, öteki seçer” neden adildir?|Kesen, eşit kesmek zorunda kalır.|Büyük olan çok alır.;Nine karar verir.;Kek büyür.|kural işi görür
+sec|“Doğru yanıt” hangisidir?|{სწორი პასუხი}|{ნამდვილი პასუხი};{მართალი პასუხი};{სიმართლე პასუხი}|{სწორი}
+sirala|“O hep doğruyu söyler.”|{ის ყოველთვის სიმართლეს ამბობს.}|{სწორი}|{სიმართლე}
+yaz|“Cetvel” sözcüğünü Gürcüce yaz.|{სახაზავი}||{სა-ხაზ-ავი}
+dinle|{ნაჭრები თანაბარი იყო.}|Dilimler eşitti.|Dilimler küçüktü.;Dilim kalmamıştı.;Dilimleri seçti.|{თანაბარი}
+[test]
+sec|En büyük pay sonunda neden ninede?|İki kardeş de yarısını verdi.|Kendisi kesti.;Kardeşler yemedi.;Keki o yaptı.|yarım + yarım
+sirala|“Bu gerçek altın mı?”|{ეს ნამდვილი ოქროა?}|{სწორი}|{ნამდვილი}
+dinle|{უმცროსმა ვერ აირჩია.}|Küçük olan seçemedi.|Küçük olan seçmek istemedi.;Küçüğü seçtiler.;Küçük olan seçti.|{ვერ}
+esle|“Doğru” sözünü eşleştir.|{სწორი}=yanıt;{მართალი}=kişi;{ნამდვილი}=eşya;{სიმართლე}=gerçeğin kendisi||Dört doğru
+yaz|“Eşit” sözcüğünü Gürcüce yaz.|{თანაბარი}||{თანა-ბარი}
+sec|Boşluğa ne gelir? {ისეთი დაღლილი იყო, ___ დაიძინა.}|{რომ}|{თუ};{რადგან};{თუმცა}|öyle ... ki
+sec|{აი, სამართლიანობა} sözü nasıl bir tondadır?|şakacı|öfkeli;üzgün;korkmuş|çay koyuyor
+sec|{წილი} ne demektir?|pay|bıçak;kural;sofra|paylaşım
+
+@@
+sec|{ავად ვარ, ___ სკოლაში არ მივდივარ.}|{ამიტომ}|{რადგან};{თუმცა};{გარდა}|sonuç
+sirala|“Karar dün gönderildi.”|{გადაწყვეტილება გუშინ გაიგზავნა.}|{გააგზავნა}|edilgen
+dinle|{შენ მართალი ხარ, მე შევცდი.}|Sen haklısın, ben yanıldım.|Sen yanıldın, ben haklıyım.;İkimiz de yanıldık.;Sen doğru söyledin mi?|{მართალი}
+sec|Hangisi varsayımdır?|{ალბათ, მან დაკარგა.}|{კარი დაკეტილი იყო.};{მაგიდაზე წიგნი იდო.};{მიწა სველი იყო.}|{ალბათ}
+yaz|“İmza” sözcüğünü Gürcüce yaz.|{ხელმოწერა}||{ხელ-მოწერა}

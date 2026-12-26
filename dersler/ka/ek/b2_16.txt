@@ -1,0 +1,286 @@
+@ 1
+tablo: Seslerin eğilimi|Sesler;Örnek|yumuşak {ლ, მ, ნ};{ნელი ნიავი}|soluklu {ქ, ხ, ჰ};{ქარი ქრის}|sert {კ, ტ, ყ};{კლდე ტყდება}|sızan {ს, შ};{შრიალი, სიჩუმე}
+tablo: Müziğin terimleri|Terim;Ne yineler?|{ალიტერაცია};ünsüzü|{ასონანსი};ünlüyü|{რითმა};dize sonunu|{რეფრენი};bütün dizeyi
+anlat: Tekerleme, ünsüz yinelemesinin oyun biçimidir. En ünlü Gürcüce tekerleme: {ბაყაყი წყალში ყიყინებს} (Kurbağa suda vıraklıyor). Beş {ყ} boğazda sıçrar, tıpkı kurbağa gibi!
+anlat: Bir oyuncu “rüzgâr esiyor” cümlesini söylemeye çalışıyor. Yönetmen ise rüzgârı duymak istiyor:
+yanlis: {ექიმი დაურეკეთ!}|{ექიმს დაურეკეთ!}|Kime: {-ს}
+yanlis: {ასე დატოვებ!} (buyruk)|{ასე დატოვე!}|buyruk biçimi {-ე}
+soz: კონდიციონერი = klima
+soz: მტვერსასრუტი = elektrik süpürgesi
+soz: რეპეტიცია = prova
+soz: პრემიერა = ilk gösterim, gala
+soz: დატოვე = bırak
+soz: მგონი = galiba
+soz: ბაყაყი = kurbağa|foto/1f438
+soz: ყიყინებს = vıraklıyor
+orn: მგონი, წვიმა იწყება. = Galiba yağmur başlıyor.
+orn: ფანჯარა ღია დატოვე. = Pencereyi açık bırak.
+orn: ხვალ ბოლო რეპეტიციაა. = Yarın son prova var.
+kon: რეჟისორი: კიდევ ერთხელ: ქარი ქრის. = Bir kez daha: Rüzgâr esiyor.
+kon: მსახიობი: ქარი ქრის. = Rüzgâr esiyor.
+kon: რეჟისორი: ეს ქარი არ არის, ეს კონდიციონერია. = Bu rüzgâr değil, klima.
+kon: მსახიობი: ქარი ქრის! = Rüzgâr esiyor!
+kon: რეჟისორი: ახლა მტვერსასრუტია. = Şimdi de elektrik süpürgesi.
+kon: მსახიობი: ბატონო ოთარ, მგონი, ავად ვარ. ხმა აღარ მაქვს. = Otar Bey, galiba hastayım. Sesim kalmadı.
+kon: რეჟისორი: აი! აი, ქარი! ასე დატოვე! = İşte! İşte rüzgâr! Böyle bırak!
+kon: მსახიობი: ექიმს დაურეკეთ ... = Doktoru arayın ...
+kon: რეჟისორი: პრემიერის შემდეგ! = Galadan sonra!
+[dene]
+sec|{ბაყაყი წყალში ყიყინებს} hangi aracı kullanır?|{ალიტერაცია}|{რეფრენი};{რითმა};{ასონანსი}|yinelenen {ყ}
+sec|Yönetmen rüzgârı ne zaman duydu?|Oyuncunun sesi kısılınca|Oyuncu bağırınca;Pencere açılınca;Klima çalışınca|soluk kaldı
+[test]
+esle|Terimi eşleştir.|{ალიტერაცია}=ünsüz;{ასონანსი}=ünlü;{რითმა}=dize sonu;{რეფრენი}=bütün dize||Yineleme
+sirala|“Pencereyi açık bırak.”|{ფანჯარა ღია დატოვე.}|{დახურე}|{დატოვე}
+sec|“Doktoru arayın!” hangisidir?|{ექიმს დაურეკეთ!}|{ექიმი დაურეკეთ!};{ექიმმა დაურეკეთ!};{ექიმის დაურეკეთ!}|{-ს}
+
+@ 2
+tablo: Vurgu yeri fiilin önüdür|Soru;Yanıt|{ვინ მიიღო წერილი?};{წერილი ანამ მიიღო.}|{რა მიიღო ანამ?};{ანამ წერილი მიიღო.}|{როდის მიიღო?};{ანამ წერილი გუშინ მიიღო.}
+tablo: Kim kimi ısırdı?|Cümle;Isıran|{კაცს უკბინა ძაღლმა.};köpek|{ძაღლმა კაცს უკბინა.};köpek|{ძაღლს უკბინა კაცმა.};adam!|{კაცმა ძაღლს უკბინა.};adam!
+anlat: Sıra değişince ısıran değişmez, çünkü onu ek gösterir: {-მა} yapan, {-ს} uğrayan. Yalnız başa bakan okur yanılır. Bir yazı işleri müdürü de:
+yanlis: {კაცი ძაღლს უკბინა.}|{კაცმა ძაღლს უკბინა.}|Geçmişte yapan: {-მა}
+yanlis: {ანამ წერილს მიიღო.}|{ანამ წერილი მიიღო.}|Geçmişte nesne yalın
+soz: უკბინა = (onu) ısırdı
+soz: სათაური = başlık
+soz: შეგეშალა = yanıldın, karıştırdın
+soz: მართლა = gerçekten
+soz: ჟურნალისტი = gazeteci
+soz: გვერდი = sayfa; yan
+soz: მოხდა = oldu, gerçekleşti
+orn: ბოდიში, ნომერი შემეშალა. = Özür dilerim, numarayı karıştırdım.
+orn: მართლა ასე მოხდა? = Gerçekten böyle mi oldu?
+orn: წერილი ანამ მიიღო, მე კი არა. = Mektubu Ana aldı, ben değil.
+kon: რედაქტორი: ეს რა სათაურია: ძაღლს უკბინა კაცმა? = Bu ne başlık: Köpeği ısırdı adam?
+kon: ჟურნალისტი: ასე მოხდა. = Öyle oldu.
+kon: რედაქტორი: ალბათ შეგეშალა: კაცს უკბინა ძაღლმა. = Herhalde karıştırdın: Adamı ısırdı köpek.
+kon: ჟურნალისტი: არა. ბოლოს შეხედეთ: კაცმა. = Hayır. Sonuna bakın: Adam, yapan o.
+kon: რედაქტორი: მართლა კაცმა? რატომ?! = Gerçekten adam mı? Neden?!
+kon: ჟურნალისტი: ძაღლმა მისი ხაჭაპური შეჭამა. = Köpek onun haçapurisini yemiş.
+kon: რედაქტორი: ... მაშინ მესმის. პირველ გვერდზე! = ... O zaman anlarım. Birinci sayfaya!
+[dene]
+sec|{ძაღლს უკბინა კაცმა} cümlesinde ısıran kim?|adam|köpek;gazeteci;belli değil|{-მა}
+sec|{ვინ მიიღო წერილი?} sorusuna en doğal yanıt?|{წერილი ანამ მიიღო.}|{ანამ მიიღო წერილს.};{წერილმა ანა მიიღო.};{მიიღო წერილს ანა.}|fiilin önü
+[test]
+sirala|“Numarayı karıştırdım, özür dilerim.”|{ნომერი შემეშალა, ბოდიში.}|{შეგეშალა}|{შემ-}
+esle|Soruyu yanıttaki vurguyla eşleştir.|{ვინ?}={ანამ};{რა?}={წერილი};{როდის?}={გუშინ};{სად?}={სახლში}||Vurgu
+dinle|{მართლა ასე მოხდა?}|Gerçekten böyle mi oldu?|Neden böyle oldu?;Böyle olmasın!;Ne zaman oldu?|{მართლა}
+
+@ 3
+tablo: Rengi eşyadan yap: {-ფერი}|Eşya;Renk|{ვარდი};{ვარდისფერი} (pembe)|{ყავა};{ყავისფერი} (kahverengi)|{იასამანი};{იასამნისფერი} (leylak)|{ნაცარი};{ნაცრისფერი} (gri)
+tablo: Rengin tonu|Ton;Örnek|koyu {მუქი};{მუქი ლურჯი}|açık {ღია};{ღია მწვანე}|-ımsı {მო-...-ო};{მოლურჯო}|karma;{შავ-თეთრი}
+anlat: {მო-...-ო} rengi bulandırır: {წითელი} → {მოწითალო} (kırmızımsı), {ლურჯი} → {მოლურჯო} (mavimsi). Şair bu eki sever, çünkü alacakaranlıkta hiçbir renk kesin değildir.
+anlat: Anıdaki renk hangi kutudadır? Boyacı dükkânında:
+yanlis: {ბნელი ლურჯი}|{მუქი ლურჯი}|Renk için {მუქი}; {ბნელი} oda içindir
+yanlis: {ყავაფერი}|{ყავისფერი}|{-ის-} gerekir: {ყავისფერი}
+soz: საღებავი = boya
+soz: მუქი = koyu
+soz: ღია = açık
+soz: მოლურჯო = mavimsi
+soz: ნაცრისფერი = gri, kül rengi
+soz: ვარდისფერი = pembe
+soz: თარო = raf
+soz: ისეთი = öyle, öylesi
+orn: მუქი ლურჯი კაბა მიყვარს. = Koyu mavi elbiseyi severim.
+orn: ცა დღეს ნაცრისფერია. = Gök bugün gri.
+orn: წიგნი მეორე თაროზეა. = Kitap ikinci rafta.
+kon: კლიენტი: ლურჯი საღებავი მინდა. = Mavi boya istiyorum.
+kon: გამყიდველი: რომელი? ზღვისფერი, ცისფერი, მუქი ლურჯი? = Hangisi? Deniz rengi, gök mavisi, koyu mavi?
+kon: კლიენტი: ისეთი, როგორიც ბებიას ფანჯარა იყო. = Ninemin penceresi nasılsa, öylesi.
+kon: გამყიდველი: ფოტო გაქვთ? = Fotoğrafınız var mı?
+kon: კლიენტი: შავ-თეთრი. = Siyah beyaz.
+kon: გამყიდველი: ... დახუჭეთ თვალები. ახლა რას ხედავთ? = ... Gözlerinizi kapatın. Şimdi ne görüyorsunuz?
+kon: კლიენტი: დილას. მოლურჯოს, ცოტა ნაცრისფერს. = Sabahı. Mavimsi, biraz gri.
+kon: გამყიდველი: მეშვიდე თარო. „დილა“ ჰქვია. = Yedinci raf. Adı “Sabah”.
+[dene]
+sec|“Kırmızımsı” hangisidir?|{მოწითალო}|{წითელფერი};{უწითელო};{წითლისფერი}|{მო-...-ო}
+sec|Satıcı müşteriye nasıl yardım etti?|anısına baktırarak|fotoğrafı büyüterek;fiyatı düşürerek;duvarı boyayarak|{დახუჭეთ თვალები}
+[test]
+esle|Eşyayı rengiyle eşleştir.|{ვარდი}=pembe;{ყავა}=kahverengi;{ნაცარი}=gri;{ვერცხლი}=gümüş rengi||{-ფერი}
+sirala|“Gök bugün gri.”|{ცა დღეს ნაცრისფერია.}|{მწვანეა}|{ნაცრისფერი}
+sec|“Koyu mavi” hangisidir?|{მუქი ლურჯი}|{ბნელი ლურჯი};{ღია ლურჯი};{მძიმე ლურჯი}|{მუქი}
+
+@ 4
+tablo: Yinelemenin basamakları|Kaç kez?;Ne olur?|{ერთხელ};haber|{ორჯერ};duygu|{სამჯერ};dünya
+tablo: {მესმის}: iki anlam|Cümle;Türkçe|{ხმა მესმის.};Ses duyuyorum.|{მესმის, რას ამბობ.};Ne dediğini anlıyorum.
+anlat: Şiir yalnız kulakla mı duyulur? Teona işitme engelli bir şair; şiirlerini Gürcü işaret diliyle, elleriyle söylüyor. Arkadaşı Nutsa öğreniyor (konuşma ders için yazıldı):
+yanlis: {თითები ნელა ეშვებიან.}|{თითები ნელა ეშვება.}|Cansız (organ) çoğul, tekil fiil
+yanlis: {უფრო ნელი თქვი.}|{უფრო ნელა თქვი.}|“yavaşça”: {ნელა}
+soz: თითი = parmak
+soz: ეშვება = iniyor
+soz: ბალიში = yastık
+soz: ერთნაირი = birbirinin aynı, benzer
+soz: რითმა = uyak
+soz: ჟესტური ენა = işaret dili
+soz: ჟესტი = el hareketi
+orn: ჟესტურ ენას ვსწავლობ. = İşaret dili öğreniyorum.
+orn: უფრო ნელა, თუ შეიძლება. = Daha yavaş lütfen.
+orn: ტყუპებს ერთნაირი ქუდები აქვთ. = İkizlerin şapkaları birbirinin aynı.
+kon: ნუცა: თეონა, თოვლს ხელებით როგორ ამბობ? = Teona, “kar”ı ellerinle nasıl söylüyorsun?
+kon: თეონა: თითები ნელა ეშვება. ნახე. = Parmaklar yavaşça iner. Bak.
+kon: ნუცა: და ბევრი თოვლი? = Ya çok kar?
+kon: თეონა: უფრო ნელა. = Daha yavaş.
+kon: ნუცა: უფრო დიდი არა? = Daha büyük değil mi?
+kon: თეონა: არა. ბევრი თოვლი ჩუმია. = Hayır. Çok kar sessizdir.
+kon: ნუცა: და რითმა? = Ya uyak?
+kon: თეონა: ორი ერთნაირი ჟესტი. შეხედე: თოვლი ... ბალიში. = Birbirine benzeyen iki el hareketi. Bak: kar ... yastık.
+kon: ნუცა: მესმის! = Duyuyorum!
+kon: თეონა: აი, ახლა ლექსია. = İşte şimdi şiir oldu.
+[dene]
+sec|{მესმის!} burada neden güzel bir sözdür?|Hem “anlıyorum” hem “duyuyorum” demektir.|Yüksek sesle söylenir.;Teona sesi duydu.;Uyaklıdır.|iki anlam
+sec|İşaret dilinde uyak nedir?|benzer el hareketleri|yüksek ses;aynı harf;hızlı parmaklar|{ერთნაირი ჟესტი}
+[test]
+sirala|“İşaret dili öğreniyorum.”|{ჟესტურ ენას ვსწავლობ.}|{ვასწავლი}|{ვსწავლობ}
+esle|Sayıyı etkisiyle eşleştir.|{ერთხელ}=haber;{ორჯერ}=duygu;{სამჯერ}=dünya;{არასოდეს}=sessizlik||Yineleme
+dinle|{უფრო ნელა, თუ შეიძლება.}|Daha yavaş lütfen.|Daha hızlı lütfen.;Biraz yüksek sesle.;Yavaş konuşma.|{ნელა}
+
+@ 5
+tablo: Üç deneme, bir pencere|Dize;Neden silindi?|{ქარი};yalnız ad|{ძლიერი ქარი};yalnız ölçü|{ქარი, რომელიც ხეებს ხრის};camın ardından
+anlat: Dolabın altındaki sayfayı biri buldu. Söz bu kez kâğıtta (bu ders için yazıldı):
+oku: მე ის ფურცელი ვარ, რომელიც კარადის ქვეშ იპოვეს. = Dolabın altında bulunan sayfa benim.
+oku: სამჯერ დამწერეს და სამჯერ წამშალეს. = Beni üç kez yazdılar, üç kez sildiler.
+oku: ქაღალდს ყველაფერი ახსოვს. კალამი მსუბუქად დადის, კვალი კი რჩება. = Kâğıt her şeyi anımsar. Kalem hafifçe yürür, izi ise kalır.
+oku: დილით ერთმა გოგონამ ამიღო და ფანჯარასთან მიმიტანა. = Sabah bir kız beni aldı ve pencereye götürdü.
+oku: „ცარიელია“, თქვა ვიღაცამ. „მოიცა“, თქვა მან. = “Boş,” dedi biri. “Dur,” dedi o.
+oku: სინათლეზე ასოები გამოჩნდა: ქარი, ქარი, ქარი. = Işıkta harfler belirdi: rüzgâr, rüzgâr, rüzgâr.
+oku: მან არ იცოდა, რომ ეს სამი წაშლილი სიტყვა იყო. = Bunların silinmiş üç sözcük olduğunu bilmiyordu.
+oku: გადაწერა და სათაურის ადგილი ცარიელი დატოვა. = Kopyaladı ve başlığın yerini boş bıraktı.
+soz: წამშალეს = beni sildiler
+soz: მსუბუქად = hafifçe
+soz: რჩება = kalıyor
+soz: სინათლე = ışık
+soz: გამოჩნდა = belirdi, göründü
+soz: წაშლილი = silinmiş
+soz: მოიცა = dur, bekle
+soz: გადაწერა = kopyaladı, yazıya geçirdi
+yanlis: {ასოები გამოჩნდნენ.}|{ასოები გამოჩნდა.}|Cansız çoğul, tekil fiil
+yanlis: {ფურცელი, რომელი იპოვეს}|{ფურცელი, რომელიც იპოვეს}|İlgi adılı {-ც} ister
+orn: მოიცა, მეც მოვდივარ! = Dur, ben de geliyorum!
+orn: სინათლე ჩააქრე. = Işığı söndür.
+orn: ერთი ბილეთი რჩება. = Bir bilet kalıyor.
+[dene]
+sec|“Üç kez rüzgâr” şiiri aslında nasıl oluştu?|silinmiş denemelerden|kızın düşünden;bir kitaptan;rüzgârın sesinden|{წაშლილი}
+sec|Kâğıt hangi özelliğiyle övünüyor?|anımsamasıyla|beyazlığıyla;hafifliğiyle;yaşıyla|{ყველაფერი ახსოვს}
+[test]
+sirala|“Dur, ben de geliyorum!”|{მოიცა, მეც მოვდივარ!}|{შენ}|{მოიცა}
+sec|Hangi cümle doğrudur?|{ასოები გამოჩნდა.}|{ასოები გამოჩნდნენ.};{ასოებმა გამოჩნდა.};{ასოებს გამოჩნდნენ.}|cansız çoğul
+dinle|{ქაღალდს ყველაფერი ახსოვს.}|Kâğıt her şeyi anımsar.|Kâğıt her şeyi siler.;Her şey kâğıtta yazıyor.;Kâğıdı anımsıyorum.|{ახსოვს}
+
+@ 6
+tablo: Simgeci ne yapar?|Düz söz;Simge|{მარტო ვარ.};{ცარიელი სახლი}|{მიყვარს.};{ლურჯი ცხენები}|{მეშინია.};{ქარი, ქარი, ქარი}
+anlat: 1919ʼda Tiflisʼte şairlerle ressamlar bir bodrumda buluşurdu. Kapıdaki görevliyle bir konuk (konuşma ders için yazıldı, kişiler düşseldir):
+kon: მეკარე: თქვენ ვინ ბრძანდებით? = Siz kimsiniz efendim?
+kon: სტუმარი: პოეტი. = Şair.
+kon: მეკარე: დღეს უკვე ოცდასამი პოეტია. მაგიდა აღარ არის. = Bugün yirmi üç şair var bile. Masa kalmadı.
+kon: სტუმარი: მაშინ მხატვარი ვარ. = O zaman ressamım.
+kon: მეკარე: კედელიც აღარ არის. = Duvar da kalmadı.
+kon: სტუმარი: და თუ მხოლოდ მოსმენა მინდა? = Ya yalnızca dinlemek istiyorsam?
+kon: მეკარე: მსმენელი?! ბატონებო, მსმენელი მოვიდა! ადგილი გაუთავისუფლეთ! = Dinleyici mi?! Beyler, bir dinleyici geldi! Ona yer açın!
+soz: კაფე = kafe
+soz: სარდაფი = bodrum
+soz: მოსმენა = dinlemek, dinleme
+soz: გაუთავისუფლეთ = (ona) boşaltın
+soz: მოხატა = (duvarı) resimledi
+soz: კედელი = duvar
+soz: მეშინია = korkuyorum
+yanlis: {ოცდასამი პოეტებია.}|{ოცდასამი პოეტია.}|Sayıdan sonra tekil
+yanlis: {თუ მოსმენა ვინდა?}|{თუ მოსმენა მინდა?}|“istiyorum”: {მინდა}
+orn: კაფე სარდაფშია. = Kafe bodrumda.
+orn: მხოლოდ მოსმენა მინდა. = Yalnızca dinlemek istiyorum.
+orn: ამ სკოლის კედლები ბავშვებმა მოხატეს. = Bu okulun duvarlarını çocuklar resimledi.
+kultur: Kafenin adı {ქიმერიონი} idi. 1919ʼda, bugünkü Rustaveli Tiyatrosuʼnun alt katında açıldı. Simgeci şairler topluluğu {ცისფერყანწელები} duvarları resimlesinler diye ressamları çağırdı: Lado Gudiaşvili, Davit Kakabadze, Sergey Sudeykin ve başkaları. Kafe 1922ʼde kapandı; duvar resimlerinin bir bölümü onarıldı ve bugün görülebiliyor. Şiirin yankısı duvarda kaldı!
+[dene]
+sec|Kafede en az bulunan kimdi?|dinleyici|şair;ressam;kapıcı|şaka
+sec|{ქიმერიონი} bugün hangi yapının altındadır?|Rustaveli Tiyatrosu|Opera;Ulusal Müze;İstasyon|1919
+[test]
+sirala|“Yalnızca dinlemek istiyorum.”|{მხოლოდ მოსმენა მინდა.}|{ლაპარაკი}|{მოსმენა}
+esle|Düz sözü simgesiyle eşleştir.|yalnızlık={ცარიელი სახლი};korku={ქარი, ქარი, ქარი};özlem={ლურჯი ცხენები};ayrılık={მტირალი ტირიფი}||Simge
+sec|Simgeciliğin ilkesi nedir?|Adını söyleme, sezdir.|Her şeyi açıkla.;Yalnız uyak kur.;Eski sözcük kullanma.|{სიმბოლო}
+
+@ 7|Yazma|Bir şiiri çözümle
+anlat: İki dizelik küçük bir şiir bu ders için yazıldı. Ardından gelen altı cümle onu çözümlüyor. Önce şiiri sesli oku, sonra çözümlemenin hangi adımda olduğunu bul: ses, sıra, simge, görüş.
+oku: „ძველი კიბე ჭრიალებს, ჭრიალებს, ჭრიალებს, = “Eski merdiven gıcırdıyor, gıcırdıyor, gıcırdıyor,
+oku: სახლი ცარიელია, მე კი ვიღაცას ველი.“ = ev boş, bense birini bekliyorum.”
+oku: ამ ორ სტრიქონში ერთი სიტყვა სამჯერ მეორდება. = Bu iki dizede bir sözcük üç kez yineleniyor.
+oku: მისი ბგერები მკვეთრია: ხის ხმა ყურში რჩება. = Sesleri keskin: Ahşabın sesi kulakta kalıyor.
+oku: მეორე სტრიქონი უფრო ჩუმია. = İkinci dize daha sessiz.
+oku: ბოლო სიტყვა მნიშვნელოვანია: ლექსი ლოდინით მთავრდება. = Son sözcük önemli: Şiir bekleyişle bitiyor.
+oku: კიბე აქ სიმბოლოა. მას ახსოვს ის, ვინც აღარ ამოდის. = Merdiven burada bir simge. Artık çıkmayan kişiyi anımsıyor.
+oku: ჩემი აზრით, ამ ლექსში ყველაზე ხმამაღალი სიჩუმეა. = Bence bu şiirde en yüksek ses sessizlik.
+soz: მეორდება = yineleniyor
+soz: სტრიქონი = dize, satır
+soz: მკვეთრი = keskin
+soz: ლოდინი = bekleyiş
+soz: მნიშვნელოვანი = önemli
+soz: ამოდის = yukarı çıkıyor
+soz: ჩემი აზრით = bence
+soz: ყური = kulak
+tablo: Çözümleme cümleleri|Adım;Kalıp|ses;{... სამჯერ მეორდება}|sıra;{ბოლო სიტყვა მნიშვნელოვანია}|simge;{... აქ სიმბოლოა}|görüş;{ჩემი აზრით, ...}
+tablo: İyi çözümleme, zayıf çözümleme|Zayıf;İyi|{ლექსი ლამაზია.};{ლექსი ლოდინით მთავრდება.}|{კარგად წერს.};{ერთი სიტყვა სამჯერ მეორდება.}|{მომეწონა.};{ჩემი აზრით, ... , რადგან ...}
+anlat: Zayıf cümle beğenir, iyi cümle gösterir. Her görüşünün yanına şiirden bir sözcük koy: Kanıtın odur.
+yanlis: {ერთი სიტყვა სამჯერ იმეორებს.}|{ერთი სიტყვა სამჯერ მეორდება.}|“yineleniyor”: {მეორდება}
+yanlis: {ჩემი აზრი, კიბე სიმბოლოა.}|{ჩემი აზრით, კიბე სიმბოლოა.}|“bence”: {აზრით}
+orn: ჩემი აზრით, მართალი ხარ. = Bence haklısın.
+orn: ეს შეცდომა ხშირად მეორდება. = Bu yanlış sık sık yineleniyor.
+anlat: Yazma görevi: Sevdiğin bir Gürcüce şiirin ya da şarkının iki dizesini seç. Dört adımla, sekiz cümlede çözümle. En az bir {რადგან}, bir {ჩემი აზრით} kullan.
+[dene]
+sec|{კიბე აქ სიმბოლოა} hangi adımdır?|simge|ses;sıra;özet|{სიმბოლო}
+sec|Hangi cümle iyi bir çözümleme cümlesidir?|{ლექსი ლოდინით მთავრდება.}|{ლექსი ლამაზია.};{მომეწონა.};{კარგად წერს.}|gösterir
+dinle|{ჩემი აზრით, მართალი ხარ.}|Bence haklısın.|Bence yanılıyorsun.;Benim düşüncem yok.;Haklı olan benim.|{აზრით}
+sirala|“Bu yanlış sık sık yineleniyor.”|{ეს შეცდომა ხშირად მეორდება.}|{იშვიათად}|{მეორდება}
+yaz|“Kulak” sözcüğünü Gürcüce yaz.|{ყური}||{ყუ-რი}
+[test]
+sec|Şiirde {ჭრიალებს} neden üç kez geçiyor?|Ses, boş evde yankılansın diye|Şair başka söz bulamamış;Uyak için;Merdiven uzun olduğu için|yineleme
+esle|Adımı kalıbıyla eşleştir.|ses={სამჯერ მეორდება};sıra={ბოლო სიტყვა};simge={აქ სიმბოლოა};görüş={ჩემი აზრით}||Dört adım
+dinle|{ხმა ყურში რჩება.}|Ses kulakta kalıyor.|Kulağım ağrıyor.;Sesi duymuyorum.;Ses uzaktan geliyor.|{რჩება}
+sirala|“Bence bu şiir çok güzel.”|{ჩემი აზრით, ეს ლექსი ძალიან ლამაზია.}|{შენი}|{ჩემი აზრით}
+yaz|“Keskin” sözcüğünü Gürcüce yaz.|{მკვეთრი}||{მ-კვეთ-რი}
+sec|{მას ახსოვს ის, ვინც აღარ ამოდის} kimi anlatır?|gideni|bekleyeni;şairi;komşuyu|{აღარ}
+sec|Görüşünü neyle desteklersin?|şiirden bir sözcükle|yüksek sesle;uzun cümleyle;başka görüşle|kanıt
+sec|Boşluğa ne gelir? {ფილმი სიმღერით ___ .} (bitiyor)|{მთავრდება}|{იწყებს};{მეორდება};{რჩება}|{-ით მთავრდება}
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özeti oku. Sonra bir cümleyi üç ayrı sözcük sırasıyla söyle ve ışığın nereye kaydığını dinle.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Galiba;{მგონი}|Yanıldım, karıştırdım;{შემეშალა}|Koyu mavi;{მუქი ლურჯი}|Mavimsi;{მოლურჯო}|Daha yavaş;{უფრო ნელა}|Dur, bekle;{მოიცა}|Bence;{ჩემი აზრით}
+anlat: Çeviri tuzağı: “Hava” Türkçede tek, Gürcücede üçtür. Soluduğun {ჰაერი}, yağmurlu ya da güneşli olan {ამინდი}, kararan ise ikisi de değil: {დაბნელდა} (hava karardı). “Hava almaya çıkalım” {ჰაერზე გავიდეთ} olur.
+yanlis: “Bugün hava güzel.” = {დღეს კარგი ჰაერია.}|“Bugün hava güzel.” = {დღეს კარგი ამინდია.}|güneş, yağmur: {ამინდი}
+orn: მთაში სუფთა ჰაერია. = Dağda temiz hava var.
+orn: დაბნელდა, სახლში წავიდეთ. = Hava karardı, eve gidelim.
+orn: ხვალ როგორი ამინდი იქნება? = Yarın hava nasıl olacak?
+soz: ჰაერი = hava (soluduğumuz)
+soz: დაბნელდა = hava karardı
+oku: ქარის გამყიდველი = Rüzgâr satıcısı
+oku: ბაზარში ერთი ბიჭი ცარიელ ქილებს ყიდდა. ეწერა: „ქარი. ორი ლარი.“ = Pazarda bir çocuk boş kavanozlar satıyordu. Üstünde yazıyordu: “Rüzgâr. İki lari.”
+oku: ხალხი იცინოდა და მიდიოდა. = İnsanlar gülüp geçiyordu.
+oku: საღამოს ერთი მოხუცი მეზღვაური მოვიდა. „ზღვის ქარი გაქვს?“ = Akşam yaşlı bir denizci geldi. “Deniz rüzgârın var mı?”
+oku: ბიჭმა ბოლო ქილა გაუწოდა. მოხუცმა გახსნა და თვალები დახუჭა. = Çocuk son kavanozu uzattı. Yaşlı adam açtı ve gözlerini kapattı.
+oku: ქილაში არაფერი იყო. მისი თმა მაინც ოდნავ შეირხა. = Kavanozda hiçbir şey yoktu. Yine de saçı hafifçe kımıldadı.
+oku: „მარილი აკლია“, თქვა მან, „მაგრამ ნამდვილია.“ = “Tuzu eksik,” dedi, “ama gerçek.”
+oku: ფული მისცა და ქილა ღია დატოვა, რომ ხვალისთვისაც დარჩენილიყო. = Parayı verdi ve kavanozu açık bıraktı, yarına da kalsın diye.
+soz: ქილა = kavanoz
+soz: მეზღვაური = denizci
+soz: გახსნა = açtı
+soz: ოდნავ = hafifçe, azıcık
+soz: შეირხა = kımıldadı
+soz: დარჩენილიყო = kalsın, kalsaydı
+anlat: Yazma görevi: Sen pazarda ne satardın? Sessizlik mi, çocukluk mu, yağmur sonrası koku mu? Altı cümle yaz; adını koymadan sezdir.
+[dene]
+sec|Kavanoz neden açık bırakıldı?|Rüzgâr yeniden dolsun diye|Kapağı yittiği için;Boş olduğu için;Kırıldığı için|{ხვალისთვისაც}
+sec|“Temiz hava” hangisidir?|{სუფთა ჰაერი}|{სუფთა ამინდი};{სუფთა ცა};{სუფთა ქარი}|{ჰაერი}
+sirala|“Hava karardı, eve gidelim.”|{დაბნელდა, სახლში წავიდეთ.}|{გათენდა}|{დაბნელდა}
+yaz|“Hava (soluduğumuz)” sözcüğünü Gürcüce yaz.|{ჰაერი}||{ჰა-ე-რი}
+dinle|{მისი თმა ოდნავ შეირხა.}|Saçı hafifçe kımıldadı.|Saçını taradı.;Saçı çok uzundu.;Saçı rüzgârda uçtu.|{ოდნავ}
+[test]
+sec|{მარილი აკლია} sözü neyi gösterir?|Denizi iyi tanıdığını|Acıktığını;Kavanozun kirli olduğunu;Şaka yapmadığını|deniz rüzgârı
+sirala|“Yarın hava nasıl olacak?”|{ხვალ როგორი ამინდი იქნება?}|{ჰაერი}|{ამინდი}
+dinle|{მთაში სუფთა ჰაერია.}|Dağda temiz hava var.|Dağda hava bozuk.;Dağ çok yüksek.;Dağda rüzgâr var.|{ჰაერი}
+esle|“Hava”yı eşleştir.|{ჰაერი}=solunan;{ამინდი}=yağmur, güneş;{ცა}=yukarıdaki mavi;{დაბნელდა}=akşam oldu||Dört hava
+yaz|“Denizci” sözcüğünü Gürcüce yaz.|{მეზღვაური}||{მე-ზღვა-ური}
+sec|Çocuk aslında ne satıyordu?|düş gücü|cam;tuz;şemsiye|boş kavanoz
+sec|Boşluğa ne gelir? {___ , ხვალ თოვლი მოვა.} (galiba)|{მგონი}|{მოიცა};{დატოვე};{მართლა}|{მგონი}
+sec|“Pencereyi açık bıraktı.” hangisidir?|{ფანჯარა ღია დატოვა.}|{ფანჯარა ღია დატოვე.};{ფანჯარა მუქი დატოვა.};{ფანჯარას ღიას დატოვა.}|{დატოვა}
+
+@@
+sec|{მელას უკბინა კატამ.} Isıran kim?|kedi|tilki;ikisi de;belli değil|{-მ}
+sirala|“Galiba yağmur başlıyor.”|{მგონი, წვიმა იწყება.}|{თოვლი}|{მგონი}
+dinle|{მუქი ლურჯი საღებავი მინდა.}|Koyu mavi boya istiyorum.|Açık mavi boya istiyorum.;Mavi boyam bitti.;Koyu yeşil boya aldım.|{მუქი}
+sec|“Bugün hava güzel.” hangisidir?|{დღეს კარგი ამინდია.}|{დღეს კარგი ჰაერია.};{დღეს კარგი ცაა.};{დღეს კარგი ქარია.}|{ამინდი}
+yaz|“Parmak” sözcüğünü Gürcüce yaz.|{თითი}||{თი-თი}
