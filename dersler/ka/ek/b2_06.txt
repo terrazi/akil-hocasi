@@ -1,0 +1,288 @@
+@ 1
+tablo: Değişen sıfat, değişmeyen sıfat|Değişir;Değişmez|{ბრძენი მეფე};{ბრწყინვალე მეფე}|{ბრძენმა მეფემ};{ბრწყინვალე მეფემ}|{ბრძენ მეფეს};{ბრწყინვალე მეფეს}|{ბრძენი მეფის};{ბრწყინვალე მეფის}
+tablo: Sıfat mı, kanıt mı?|Sıfat;Kanıt|{კეთილი ქალი};{ქალი, რომელმაც პური გაგვიყო}|{მამაცი ბიჭი};{ბიჭი, რომელიც სიმართლეს ამბობს}|{დიდებული მეფე};{მეფე, რომელმაც სკოლა ააშენა}
+anlat: Övgüye tek soruyla dayan: {რატომ?} (Neden?) Yanıtı olmayan övgü pohpohlamadır. Aşağıdaki saray şairi bunu zor yoldan öğreniyor.
+yanlis: {ბრძენი მეფემ ტაძარი ააშენა.}|{ბრძენმა მეფემ ტაძარი ააშენა.}|Sıfat da ek alır
+yanlis: {ბრწყინვალემ მეფემ}|{ბრწყინვალე მეფემ}|Ünlüyle biten sıfat değişmez
+soz: მამაცი = yiğit
+soz: კეთილი = iyi yürekli
+soz: გაქებთ = sizi övüyorum
+soz: უკაცრავად = affedersiniz
+soz: ჩამოინგრა = yıkıldı, göçtü
+soz: სიმართლე = gerçek, doğruluk
+soz: გაგვიყო = bizimle paylaştı
+orn: ბრძენმა ქალმა კარგი რჩევა მოგვცა. = Bilge kadın bize iyi bir öğüt verdi.
+orn: ბრძენ კაცს ყველა უსმენს. = Bilge adamı herkes dinler.
+orn: ბრწყინვალე იდეა მაქვს! = Parlak bir fikrim var!
+kon: პოეტი: უბადლო, დიდებულო, ბრწყინვალე მეფეო! = Eşsiz, görkemli, parlak kralım!
+kon: მეფე: გისმენ. რა გინდა? = Dinliyorum. Ne istiyorsun?
+kon: პოეტი: არაფერი! მხოლოდ გაქებთ. = Hiçbir şey! Yalnızca sizi övüyorum.
+kon: მეფე: კარგი. დიდებული ვარ. რატომ? = Peki. Görkemliyim. Neden?
+kon: პოეტი: უკაცრავად? = Affedersiniz?
+kon: მეფე: რა გავაკეთე დიდებული? = Görkemli ne yaptım?
+kon: პოეტი: თქვენ ... ხიდი ააშენეთ! = Siz ... köprü yaptırdınız!
+kon: მეფე: ხიდი გუშინ ჩამოინგრა. = Köprü dün yıkıldı.
+kon: პოეტი: დიახ, მაგრამ რა ლამაზად ჩამოინგრა, მეფეო! = Evet, ama ne güzel yıkıldı, kralım!
+[dene]
+sec|{___ მეფემ სკოლა დააარსა.}|{ბრძენმა}|{ბრძენი};{ბრძენს};{ბრძენის}|yapan
+sec|Kral şairin övgüsünde neyi arıyor?|kanıt|uyak;daha çok sıfat;armağan|{რატომ?}
+[test]
+sirala|“Bilge adamı herkes dinler.”|{ბრძენ კაცს ყველა უსმენს.}|{ბრძენმა}|dinlenen {-ს}
+esle|Sıfatı ada uydur.|{ბრძენი}={მეფე};{ბრძენმა}={მეფემ};{ბრძენ}={მეფეს};{დიდებულმა}={ტაძარმა}||Uyum
+sec|Hangi sıfat hiç değişmez?|{ბრწყინვალე}|{ბრძენი};{მამაცი};{კეთილი}|ünlüyle biter
+
+@ 2
+tablo: {რომელიც} hangi eki alır?|Görev;Biçim|özne;{რომელიც}|yapan (geçmişte);{რომელმაც}|kime, neyi;{რომელსაც}|kimin;{რომლის}|neyle;{რომლითაც}
+tablo: Yazı dili, konuşma dili|Yazıda;Konuşmada|{კაცი, რომელიც კართან დგას};{კაცი, კართან რომ დგას}|{წიგნი, რომელიც მომეცი};{წიგნი, შენ რომ მომეცი}
+anlat: Konuşma dilinde uzun {რომელიც} yerine kısacık {რომ} gelir, ama yeri değişir: fiilin hemen önünde durur. {ის კაცი, კართან რომ დგას} (şu kapıda duran adam). Bunu duyunca şaşırma, yazarken {რომელიც} kullan.
+yanlis: {კაცი, რომელიც ხიდი ააშენა}|{კაცი, რომელმაც ხიდი ააშენა}|Yapan: {-მაც}
+yanlis: {წიგნი რომელიც ვიყიდე დავკარგე.}|{წიგნი, რომელიც ვიყიდე, დავკარგე.}|Virgül iki yanda
+soz: ქოლგა = şemsiye|foto/2602
+soz: დაკარგული = kayıp, yitik
+soz: სახელური = sap, kulp
+soz: მოტეხა = kopardı, kırdı
+soz: რომლითაც = ki onunla
+soz: წაიღეთ = alın, götürün
+soz: აპირებს = niyetleniyor
+soz: თანამშრომელი = görevli, çalışan
+orn: გასაღები, რომლითაც კარი გავაღე, გატყდა. = Kapıyı açtığım anahtar kırıldı.
+orn: კაცი, კართან რომ დგას, ბიძაჩემია. = Kapıda duran adam amcamdır.
+orn: სოფელი, სადაც დავიბადე, პატარაა. = Doğduğum köy küçüktür.
+kon: თანამშრომელი: რა დაკარგეთ? = Ne kaybettiniz?
+kon: ქალი: ქოლგა, რომელიც წითელია. = Kırmızı olan bir şemsiye.
+kon: თანამშრომელი: აქ თერთმეტი წითელი ქოლგაა. = Burada on bir kırmızı şemsiye var.
+kon: ქალი: სახელური ძაღლის თავია, რომელსაც ერთი ყური აქვს. = Sapı, tek kulağı olan bir köpek başı.
+kon: თანამშრომელი: ერთი ყური? = Tek kulak mı?
+kon: ქალი: მეორე ჩემმა შვილმა მოტეხა. = Ötekini çocuğum kırdı.
+kon: თანამშრომელი: აი, ძაღლი. მაგრამ ამას ორივე ყური აქვს. = İşte köpek. Ama bunun iki kulağı da var.
+kon: ქალი: მოიცათ ... ეს ხომ ის ქოლგაა, რომელიც სამი წლის წინ დავკარგე! = Durun ... Bu üç yıl önce kaybettiğim şemsiye!
+kon: თანამშრომელი: ორივე წაიღეთ. წვიმას აპირებს. = İkisini de alın. Yağmur yağacak gibi.
+[dene]
+sec|{ქალი, ___ პური გვაჭამა}|{რომელმაც}|{რომელიც};{რომელსაც};{რომლის}|yapan
+sec|Kadın büroda ne buldu?|üç yıl önceki şemsiyesini|köpeğini;çocuğunu;cüzdanını|beklenmedik
+[test]
+esle|Görevi biçimiyle eşleştir.|özne={რომელიც};yapan={რომელმაც};kime={რომელსაც};neyle={რომლითაც}||{რომელიც} ailesi
+sirala|“Kapıda duran adam amcamdır.” (konuşma dili)|{კაცი, კართან რომ დგას, ბიძაჩემია.}|{რომელმაც}|{რომ} fiilin önünde
+sec|{ის სახლი, შენ რომ ხედავ} ne demektir?|gördüğün o ev|seni gören ev;görmediğin ev;evi gören sen|konuşma dili
+
+@ 3
+tablo: Usta ne yapar?|Usta;İşi|{მშენებელი};{აშენებს}|{მხატვარი};{ხატავს}|{მთარგმნელი};{თარგმნის}|{მომღერალი};{მღერის}
+tablo: Duvarda ne var?|Ad;Nasıl yapılır?|{ფრესკა};ıslak sıvaya boya|{მოზაიკა};küçük renkli taş ve cam|{ხატი};ahşap üstüne resim|{მინანქარი};metal üstüne eritilmiş renkli cam
+anlat: Freskçinin düşmanı saattir: Boya, sıva kurumadan sürülmeli. Kuruduktan sonra duvar boyayı kendi içine kilitler. Yanlış da doğru da taş olur!
+yanlis: {ოსტატი დახატა ფრესკა.}|{ოსტატმა დახატა ფრესკა.}|Yapan: {-მა}
+soz: მინანქარი = mine (metal üstüne renkli cam)
+soz: მთარგმნელი = çevirmen
+soz: შეგირდი = çırak
+soz: შრება = kuruyor
+soz: გაშრა = kurudu
+soz: სველი = ıslak
+soz: ანგელოზი = melek
+soz: შეცდომა = yanlış, hata
+orn: ტანსაცმელი მზეზე შრება. = Giysiler güneşte kuruyor.
+orn: ფრესკა სველ კედელზე იხატება. = Fresk ıslak duvara yapılır.
+orn: შეცდომისგან ვსწავლობთ. = Yanlıştan öğreniriz.
+kon: შეგირდი: ოსტატო, რატომ ჩქარობთ? = Ustam, neden acele ediyorsunuz?
+kon: ოსტატი: კედელი შრება. ხატვა სველზე უნდა დავამთავროთ. = Duvar kuruyor. Resmi ıslakken bitirmeliyiz.
+kon: შეგირდი: და თუ შევცდი? = Ya yanılırsam?
+kon: ოსტატი: მაშინ შენი შეცდომა ათას წელს იცოცხლებს. = O zaman yanlışın bin yıl yaşar.
+kon: შეგირდი: ოსტატო ... ამ ანგელოზს ექვსი თითი აქვს. = Ustam ... Bu meleğin altı parmağı var.
+kon: ოსტატი: რა?! ვინ დახატა? = Ne?! Kim çizdi?
+kon: შეგირდი: მე. დილით. = Ben. Sabah.
+kon: ოსტატი: და კედელი? = Ya duvar?
+kon: შეგირდი: გაშრა. = Kurudu.
+kon: ოსტატი: ... კარგი. ძალიან ხელგაშლილი ანგელოზია. = ... Peki. Pek eli açık bir melek.
+soz: ხელგაშლილი = eli açık, cömert
+[dene]
+sec|{მინანქარი} nedir?|metal üstüne renkli cam işi|duvar resmi;taş yazıt;ipek örtü|mine
+sec|Ustanın son sözündeki şaka nerede?|Fazla parmak “cömertlik” oluyor.|Melek kötü biri çıkıyor.;Duvar yıkılıyor.;Çırak kaçıyor.|{ხელგაშლილი}
+[test]
+esle|Ustayı işiyle eşleştir.|{მშენებელი}={აშენებს};{მხატვარი}={ხატავს};{მთარგმნელი}={თარგმნის};{მომღერალი}={მღერის}||Kim ne yapar?
+sirala|“Fresk ıslak duvara yapılır.”|{ფრესკა სველ კედელზე იხატება.}|{მშრალ}|{სველ} ıslak
+sec|Fresk neden aceleyle yapılır?|Sıva kurumadan bitmelidir.|Boya pahalıdır.;Usta yaşlıdır.;Işık azalır.|{შრება}
+
+@ 4
+tablo: Ne kadar eminsin?|Söz;Dayanak|{ვიცით, რომ ...};belge var|{ჩანს, რომ ...};izler öyle gösteriyor|{ამბობენ, რომ ...};söylenti|{ვფიქრობ, რომ ...};benim görüşüm
+tablo: Dersin merdiveni|Söz;Türkçe|{ჯერ ერთი};birincisi|{გარდა ამისა};bunun dışında|{მაგალითად};örneğin|{ერთი სიტყვით};kısacası
+anlat: Söylenti çöpe atılmaz, etiketlenir. {ამბობენ} dediğin anda dinleyen, sözün hangi raftan geldiğini bilir. Aşağıda Elene, köyünün ağacını bu raflara yerleştiriyor.
+yanlis: {ვიცით რომ ხე ძველია.}|{ვიცით, რომ ხე ძველია.}|{რომ} önünde virgül
+yanlis: {ეს ხე თამარი დარგო.}|{ეს ხე თამარმა დარგო.}|Diken: {-მა}
+soz: დარგო = dikti (ağaç)
+soz: ჩანს = görünüyor, anlaşılıyor
+soz: გარდა ამისა = bunun dışında, ayrıca
+soz: ერთი სიტყვით = kısacası, tek sözle
+soz: ჯერ ერთი = birincisi, bir kere
+soz: უი = ay, eyvah
+soz: მოხსენება = sunum, bildiri
+orn: ჩანს, რომ აქ მდინარე იყო. = Burada bir ırmak olduğu anlaşılıyor.
+orn: ერთი სიტყვით, კარგი დღე იყო. = Kısacası, güzel bir gündü.
+orn: ბაბუამ ეზოში კაკალი დარგო. = Dedem bahçeye ceviz dikti.
+kon: ელენე: ჩვენს სოფელში დიდი ხე დგას. ამბობენ, რომ თამარ მეფემ დარგო. = Köyümüzde büyük bir ağaç var. Onu Kral Tamarʼın diktiğini söylerler.
+kon: მასწავლებელი: ამბობენ. და რა ვიცით? = Söylerler. Peki ne biliyoruz?
+kon: ელენე: ვიცით, რომ ხე ოთხასი წლისაა. = Ağacın dört yüz yaşında olduğunu biliyoruz.
+kon: მასწავლებელი: თამარი როდის ცხოვრობდა? = Tamar ne zaman yaşadı?
+kon: ელენე: რვაასი წლის წინ ... უი! = Sekiz yüz yıl önce ... Ay!
+kon: მასწავლებელი: მაშ, რას ფიქრობ? = Öyleyse ne düşünüyorsun?
+kon: ელენე: ვფიქრობ, რომ ხე სოფელმა დარგო. სახელი კი მერე „დარგეს“. = Bence ağacı köy dikti. Adı ise sonradan “diktiler”.
+kon: მასწავლებელი: ბრწყინვალეა! ესეც ისტორიაა. = Parlak! Bu da tarihtir.
+[dene]
+sec|Belgen yoksa ama izler öyle gösteriyorsa ne dersin?|{ჩანს, რომ ...}|{ვიცით, რომ ...};{გეფიცები, რომ ...};{ამბობენ, რომ ...}|görünüyor ki
+sec|Elene “Ay!” deyince neyi fark etti?|Ağacın Tamarʼdan genç olduğunu|Köyün küçük olduğunu;Dersin bittiğini;Adını unuttuğunu|400 – 800
+[test]
+esle|Sözü rafına koy.|{ვიცით}=belge;{ჩანს}=izler;{ამბობენ}=söylenti;{ვფიქრობ}=görüş||Dört raf
+sirala|“Kısacası, güzel bir gündü.”|{ერთი სიტყვით, კარგი დღე იყო.}|{ორი}|{ერთი სიტყვით}
+dinle|{ჩანს, რომ აქ მდინარე იყო.}|Burada bir ırmak olduğu anlaşılıyor.|Burada ırmak akıyor.;Irmağı burada görmüşler.;Burada ırmak olmaz.|{ჩანს}
+
+@ 5
+tablo: Aynı kişi, iki anlatım|Ansiklopedi;Öykü|tarih;tek bir akşam|unvan;çamurlu ayakkabı|yapıt listesi;tek bir taş
+anlat: Tornikeʼnin ilk akşamı da olsun (bu ders için yazıldı). Sorularını getirmişti ya!
+oku: საღამოს თორნიკე მაგიდასთან იჯდა. მას ას ერთი კითხვა ჰქონდა. = Akşam Tornike masada oturuyordu. Yüz bir sorusu vardı.
+oku: მეფე თიხიანი ფეხსაცმლით შემოვიდა. = Kral çamurlu ayakkabılarıyla içeri girdi.
+oku: „ჯერ ყველაზე მძიმე კითხვა“, უთხრა მან ბიჭს. = “Önce en ağır soru,” dedi çocuğa.
+oku: თორნიკემ დიდხანს იფიქრა: „რატომ ეზიდებით ქვებს, თუ მეფე ხართ?“ = Tornike uzun uzun düşündü: “Kralsanız neden taş taşıyorsunuz?”
+oku: „ქვამ არ იცის, რომ მეფე ვარ. ის ყველასთვის ერთნაირად მძიმეა.“ = “Taş, kral olduğumu bilmez. Herkes için aynı ağırlıktadır.”
+oku: ბიჭმა ეს ჩაიწერა. მერე კიდევ ერთი სიტყვა მიუმატა: „კითხვაც.“ = Çocuk bunu yazdı. Sonra bir sözcük daha ekledi: “Soru da.”
+oku: მეფემ გაიცინა და სანთელი ბიჭს დაუტოვა. = Kral güldü ve mumu çocuğa bıraktı.
+oku: იმ ღამით გელათში ერთი ფანჯარა ყველაზე გვიან ჩაქრა. = O gece Gelatiʼde bir pencere en geç söndü.
+soz: თიხიანი = çamurlu, killi
+soz: ერთნაირად = aynı biçimde
+soz: ჩაიწერა = not aldı, yazdı
+soz: მიუმატა = ekledi
+soz: დაუტოვა = (ona) bıraktı
+soz: ჩაქრა = söndü
+soz: მძიმე = ağır
+yanlis: {თიხიანი ფეხსაცმელით}|{თიხიანი ფეხსაცმლით}|Ek gelince {ე} düşer
+yanlis: {სანთელი ბიჭი დაუტოვა.}|{სანთელი ბიჭს დაუტოვა.}|Kime: {-ს}
+orn: შუქი ჩაქრა. სანთელი სად არის? = Işık söndü. Mum nerede?
+orn: ყველაფერი ჩავიწერე. = Her şeyi not aldım.
+orn: წვნიანს მარილი მიუმატა. = Çorbaya tuz ekledi.
+[dene]
+sec|Tornike deftere neden “Soru da” yazdı?|Soru da herkes için aynı ağırlıkta.|Sorusunu unuttu.;Taş soru sordu.;Kral öyle istedi.|{ერთნაირად მძიმე}
+sec|En geç sönen pencere kimindi?|Tornikeʼnin|kralın;keşişin;işçilerin|mum onda kaldı
+[test]
+sirala|“Çorbaya tuz ekledi.”|{წვნიანს მარილი მიუმატა.}|{შაქარი}|{მიუმატა}
+sec|“Taş, kral olduğumu bilmez” sözü ne öğretir?|Unvan işin ağırlığını azaltmaz.|Taşlar canlıdır.;Kral yorgundur.;Yapı bitmiştir.|eşitlik
+dinle|{ყველაფერი ჩავიწერე.}|Her şeyi not aldım.|Her şeyi unuttum.;Her şey yazılı değil.;Hepsini sildim.|{ჩავიწერე}
+
+@ 6
+tablo: Akademinin dersleri|Küme;Dersler|söz sanatları;{გრამატიკა, რიტორიკა, ლოგიკა}|sayı sanatları;{არითმეტიკა, გეომეტრია, მუსიკა, ასტრონომია}
+anlat: Müzik neden sayı dersidir? Çünkü bir telin yarısı aynı sesin incesini verir: Ses, orandır. Orta Çağ okulunda müzik kulaktan önce hesapla öğretilirdi.
+yanlis: {გელათი ახალი ათენი ეძახდნენ.}|{გელათს ახალ ათენს ეძახდნენ.}|Ad verilen de ad da {-ს}
+soz: საფლავი = mezar
+soz: შეჩერდი = dur
+soz: სთხოვა = rica etti, istedi
+soz: გადამიაროს = üstümden geçsin
+soz: გვერდს ავუვლი = yanından dolaşırım
+soz: მაინც = yine de
+soz: იქნებ = belki
+soz: ლოგიკა = mantık
+orn: იქნებ ხვალ მოვიდეს. = Belki yarın gelir.
+orn: წვიმს, მაგრამ მაინც მივდივარ. = Yağmur yağıyor ama yine de gidiyorum.
+orn: ლოგიკის გაკვეთილი დილით არის. = Mantık dersi sabahleyin.
+kon: ბავშვი: დედა, შეჩერდი! ქვაზე რაღაც წერია. = Anne, dur! Taşta bir şey yazıyor.
+kon: დედა: ეს დავით მეფის საფლავია. = Bu, Kral Davitʼin mezarı.
+kon: ბავშვი: და გზაში რატომ დევს? = Peki neden yolun üstünde?
+kon: დედა: ამბობენ, თვითონ სთხოვა: ყველამ გადამიაროსო. = Kendisi istemiş derler: Herkes üstümden geçsin diye.
+kon: ბავშვი: მე მაინც გვერდს ავუვლი. = Ben yine de yanından dolaşacağım.
+kon: დედა: რატომ? = Neden?
+kon: ბავშვი: იქნებ სძინავს. = Belki uyuyordur.
+kultur: Gelatiʼnin en değerli hazinesi uzaktan gelmişti: Hahuli Triptiği. Kurucu Davit bu büyük ikonayı, bugün Türkiyeʼnin kuzeydoğusunda kalan Hahuli Manastırıʼndan getirtti. Kanatları açılınca eni iki metreyi bulur ve üstünde yüzden çok mine parçası taşır. 1859ʼda çalındı, altını ve taşları söküldü. Kalan bölümü 1923ʼte geri döndü, bugün Tiflisʼte müzededir.
+[dene]
+sec|{იქნებ სძინავს} çocuğun nesini gösterir?|inceliğini|yorgunluğunu;korkusunu;öfkesini|{იქნებ} belki
+sec|Hahuli Triptiği 1859ʼda ne yaşadı?|çalındı|yapıldı;yandı;satın alındı|1923ʼte döndü
+[test]
+sirala|“Belki yarın gelir.”|{იქნებ ხვალ მოვიდეს.}|{მოვიდა}|{იქნებ} + istek kipi
+esle|Dersi kümesine koy.|{რიტორიკა}=söz;{გეომეტრია}=sayı;{ლოგიკა}=akıl yürütme;{ასტრონომია}=gökyüzü||Akademi
+sec|{გადამიაროსო} sonundaki {-ო} neyi gösterir?|sözün aktarıldığını|çoğulu;soruyu;geçmişi|{ამბობენ ... -ო}
+
+@ 7|Dinleme|{გამოიცანი, ვინ ვარ!}: Bil bakalım kimim!
+anlat: Radyo yarışması. Konuklar insan değil, eski bir tapınağın parçaları. Metne bakmadan dinle, yarışmacılardan önce bil!
+kon: წამყვანი: დღეს ჩვენთან ძველი ტაძრის ხმები არიან. ბავშვებო, გამოიცანით! = Bugün bizimle eski bir tapınağın sesleri var. Çocuklar, bilin bakalım!
+kon: პირველი ხმა: მე ვარ ის, რომელსაც ყველა ფეხს ადგამს, მაგრამ მადლობას არავინ ეუბნება. = Ben herkesin bastığı, ama kimsenin teşekkür etmediğiyim.
+kon: ანა: იატაკი! = Döşeme!
+kon: პირველი ხმა: თითქმის. მე მაღლა ავდივარ. = Neredeyse. Ben yukarı çıkarım.
+kon: ანა: კიბე! = Merdiven!
+kon: წამყვანი: სწორია! მეორე ხმა? = Doğru! İkinci ses?
+kon: მეორე ხმა: მე ვარ ის, რომელიც დილით ოქროსფერია, ღამით კი – შავი. მინა მაქვს, მაგრამ ჭიქა არ ვარ. = Ben sabah altın rengi, gece siyah olanım. Camım var ama bardak değilim.
+kon: ლუკა: ფანჯარა! = Pencere!
+kon: წამყვანი: ყოჩაღ! მესამე ხმა? ... მესამე ხმა? = Aferin! Üçüncü ses? ... Üçüncü ses?
+kon: ანა: არაფერი ისმის. = Hiçbir şey duyulmuyor.
+kon: ლუკა: ვიცი! სიჩუმეა! = Biliyorum! Sessizlik!
+kon: წამყვანი: ბრწყინვალეა! ტაძრის ყველაზე ძველი ბინადარი! = Parlak! Tapınağın en eski sakini!
+soz: გამოიცანი = bil, tahmin et
+soz: ფეხს ადგამს = basıyor (ayakla)
+soz: თითქმის = neredeyse
+soz: კიბე = merdiven
+soz: ოქროსფერი = altın rengi
+soz: მინა = cam
+soz: ყოჩაღ = aferin
+soz: სიჩუმე = sessizlik
+soz: ბინადარი = sakin (bir yerde yaşayan)
+tablo: Bilmece nasıl kurulur?|Adım;Kalıp|kendini tanıt;{მე ვარ ის, რომელიც ...}|başkasını kat;{რომელსაც ყველა ხედავს}|yanıltıcı benzerlik;{მინა მაქვს}|geri çevir;{მაგრამ ჭიქა არ ვარ}
+anlat: Dinleme ipucu: Bilmecede en önemli sözcük {მაგრამ}dir (ama). Ondan önceki seni yanıltır, sonraki doğru yola sokar. {ფურცლები მაქვს, მაგრამ ხე არ ვარ.} (Yapraklarım var ama ağaç değilim.) Kimim? Kitap!
+yanlis: {მე ვარ ის, რომელიც ყველა ხედავს.}|{მე ვარ ის, რომელსაც ყველა ხედავს.}|Görülen {-ს} alır
+yanlis: {არაფერი არ ისმის ხმა.}|{არაფერი ისმის.}|{არაფერი} yeter
+orn: ფურცლები მაქვს, მაგრამ ხე არ ვარ. = Yapraklarım var ama ağaç değilim.
+orn: თითქმის გამოვიცანი! = Neredeyse bildim!
+[dene]
+sec|Üçüncü ses neden konuşmadı?|Kendisi sessizlikti.|Uyuyakalmıştı.;Radyo bozuldu.;Süre bitti.|{სიჩუმე}
+sec|Birinci sesin ikinci ipucu neydi?|yukarı çıkması|camı olması;siyah olması;eski olması|{მაღლა ავდივარ}
+dinle|{ღამით შავი ვარ.}|Gece siyahım.|Gece uyurum.;Sabah siyahım.;Siyah gecedir.|pencere
+sirala|“Yapraklarım var ama ağaç değilim.”|{ფურცლები მაქვს, მაგრამ ხე არ ვარ.}|{წიგნი}|bilmece kalıbı
+yaz|“Merdiven” sözcüğünü Gürcüce yaz.|{კიბე}||{კი-ბე}
+[test]
+sec|{მე ვარ ის, ___ ყველა ხედავს.}|{რომელსაც}|{რომელიც};{რომელმაც};{რომლის}|görülen
+dinle|{არაფერი ისმის.}|Hiçbir şey duyulmuyor.|Her şey duyuluyor.;Hiçbir şey görünmüyor.;Kimse dinlemiyor.|{ისმის}
+esle|İpucunu yanıtla eşleştir.|{ფეხს მადგამენ}={კიბე};{მინა მაქვს}={ფანჯარა};{ფურცლები მაქვს}={წიგნი};{ხმა არ მაქვს}={სიჩუმე}||Bilmeceler
+sirala|“Ben neredeyse bildim!”|{მე თითქმის გამოვიცანი!}|{ვერ}|{თითქმის}
+yaz|“Sessizlik” sözcüğünü Gürcüce yaz.|{სიჩუმე}||{სი-ჩუ-მე}
+sec|{ყოჩაღ!} ne zaman söylenir?|birini kutlarken|özür dilerken;vedalaşırken;soru sorarken|aferin
+sec|Sessizlik neden “en eski sakin”?|Yapıdan önce de oradaydı.|En yaşlı keşişti.;Duvara yazılmıştı.;İlk yapılan odaydı.|ince düşünce
+sec|Bilmecede {მაგრამ}dan sonrası ne işe yarar?|yanlış yanıtı eler|uyak kurar;zamanı bildirir;selam verir|{ჭიქა არ ვარ}
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özeti oku. Sonra evindeki bir eşya için {მე ვარ ის, რომელიც ...} ile başlayan bir bilmece yaz.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Bilge (yapan);{ბრძენმა}|Yaptıran ki;{რომელმაც}|Seven ki;{რომელსაც}|Konuşma dili;{კართან რომ დგას}|Anlaşılıyor ki;{ჩანს, რომ}|Kısacası;{ერთი სიტყვით}|Belki;{იქნებ}
+anlat: Çeviri tuzağı: “Bilmek” ikiye ayrılır. Bilgi için {ვიცი}, kişi ve yer için {ვიცნობ}. “Türkçe bilirim” {თურქული ვიცი}; “Davitʼi bilirim (tanırım)” {დავითს ვიცნობ}. {ვიცნობ} tanıdığını {-ს} ile alır.
+yanlis: “Bu kadını tanıyorum.” = {ამ ქალი ვიცი.}|“Bu kadını tanıyorum.” = {ამ ქალს ვიცნობ.}|kişi: {ვიცნობ}
+orn: ამ ქალაქს კარგად ვიცნობ. = Bu kenti iyi tanırım.
+orn: ცურვა ვიცი. = Yüzmeyi bilirim.
+orn: მას სახელით ვიცნობ. = Onu adıyla tanırım.
+soz: ვიცნობ = tanıyorum
+oku: უსახელო ოსტატი = Adsız usta
+oku: ტაძარი დამთავრდა. მეფემ დაიბარა ოსტატი, რომელმაც კედლები ააშენა. = Tapınak bitti. Kral, duvarları yapan ustayı çağırttı.
+oku: „დაწერე შენი სახელი ქვაზე“, უთხრა მან. „დაიმსახურე.“ = “Adını taşa yaz,” dedi ona. “Hak ettin.”
+oku: ოსტატმა მთელი ღამე იფიქრა. = Usta bütün gece düşündü.
+oku: მას ახსოვდა ბიჭი, რომელიც წყალს ეზიდებოდა, და ქალი, რომელიც პურს აცხობდა. = Su taşıyan çocuğu ve ekmek pişiren kadını anımsıyordu.
+oku: დილით მეფემ ქვაზე სახელი ეძება, მაგრამ ვერ იპოვა. = Sabah kral taşta bir ad aradı ama bulamadı.
+oku: იქ მხოლოდ ხელი იყო ამოჭრილი, რომელსაც ქვა ეჭირა. = Orada yalnızca taş tutan bir el oyulmuştu.
+oku: „ეს ვისი ხელია?“ ჰკითხა მეფემ. = “Bu kimin eli?” diye sordu kral.
+oku: „ყველასი“, უპასუხა ოსტატმა. = “Herkesin,” diye yanıtladı usta.
+soz: უსახელო = adsız
+soz: დაიბარა = çağırttı
+soz: დაიმსახურე = hak ettin
+soz: აცხობდა = pişiriyordu (ekmek, pasta)
+soz: ამოჭრილი = oyulmuş
+soz: ეჭირა = tutuyordu
+anlat: Yazma görevi: Taştaki eli yıllar sonra gören biri ne düşünür? Altı cümle yaz, en az üç {რომელიც} biçimi kullan.
+[dene]
+sec|Usta neden adını yazmadı?|İş herkesindi.|Yazmayı bilmiyordu.;Kralı sevmiyordu.;Taş çok sertti.|{ყველასი}
+sec|“Bu kenti iyi tanırım.” hangisidir?|{ამ ქალაქს კარგად ვიცნობ.}|{ეს ქალაქი კარგად ვიცი.};{ამ ქალაქს კარგად ვარ.};{ეს ქალაქი კარგად მიცნობს.}|{ვიცნობ} + {-ს}
+sirala|“Onu adıyla tanırım.”|{მას სახელით ვიცნობ.}|{ვიცი}|kişi
+yaz|“Belki” sözcüğünü Gürcüce yaz.|{იქნებ}||{იქ-ნებ}
+dinle|{ეს ვისი ხელია?}|Bu kimin eli?|Bu el nerede?;Kim el salladı?;Elinde ne var?|{ვისი}
+[test]
+sec|Taştaki el neyin simgesi?|adsız emeğin|kralın gücünün;yasağın;selamın|{უსახელო}
+sirala|“Kral taşta bir ad aradı.”|{მეფემ ქვაზე სახელი ეძება.}|{მეფეს}|yapan {-მ}
+dinle|{წვიმს, მაგრამ მაინც მივდივარ.}|Yağmur yağıyor ama yine de gidiyorum.|Yağmur dinince giderim.;Yağmur yağarsa gitmem.;Yağmurda kaldım.|{მაინც}
+sec|Boşluğa ne gelir? {ქალი, ___ პურს აცხობდა}|{რომელიც}|{რომელმაც};{რომელსაც};{რომლითაც}|sürekli geçmişte özne yalın
+yaz|“Şemsiye” sözcüğünü Gürcüce yaz.|{ქოლგა}||{ქოლ-გა}
+sec|{ცურვა ვიცი} neden {ვიცნობ} değil?|Beceri ve bilgi {ვიცი} ister.|Su canlı değildir.;Geçmiş zamandır.;Resmî dildir.|bilmek – tanımak
+esle|İki yarıyı birleştir.|{მეფე, რომელმაც}={სკოლა ააშენა};{ბიჭი, რომელსაც}={კითხვა აქვს};{გასაღები, რომლითაც}={კარი გავაღე};{სოფელი, სადაც}={დავიბადე}||İlgi cümleleri
+sec|{ხელგაშლილი} kişi nasıldır?|cömert|sakar;yorgun;uzun boylu|açık el
+
+@@
+sec|{კაცი, ___ ხიდი ააშენა}|{რომელმაც}|{რომელიც};{რომელსაც};{რომლის}|yapan
+dinle|{ერთი სიტყვით, კარგი დღე იყო.}|Kısacası, güzel bir gündü.|Tek sözcük söyledi.;Bir gün iyi olacak.;Gün kısaydı.|{ერთი სიტყვით}
+sirala|“Bilge kadın bize öğüt verdi.”|{ბრძენმა ქალმა რჩევა მოგვცა.}|{ბრძენი}|ikisi de {-მა}
+sec|“Belki uyuyordur.” hangisidir?|{იქნებ სძინავს.}|{ნუთუ სძინავს?};{უკვე სძინავს.};{აღარ სძინავს.}|{იქნებ}
+yaz|“Cam” sözcüğünü Gürcüce yaz.|{მინა}||{მი-ნა}

@@ -1,0 +1,294 @@
+@ 1
+tablo: The storyteller turns the sentence|Plain;Dramatic|{It was so dark that ...};{So dark was it that ...}|{The rain came down.};{Down came the rain.}|{The lamp went out.};{Out went the lamp.}
+tablo: SO or SUCH?|Pattern;Example|{so} + sıfat;{so quiet}|{such a} + sıfat + ad;{such a quiet night}|{such} + çoğul ad;{such quiet nights}|{so many} + çoğul ad;{so many stars}
+anlat: Bir incelik: Özne adıl ise yer değiştirmez. {Down came the rain}, ama {Down it came}. Masalcı bu devrik kapıyı kapı gıcırdar gibi açar. Aşağıda Gran anlatıyor, Ivy gerçekçi sorularla kesiyor.
+yanlis: {It was a so dark night.}|{It was such a dark night.}|ad varsa {such}
+yanlis: {So dark the night was that ...}|{So dark was the night that ...}|Fiil öne
+soz: lamp = lamba
+soz: go out – went out = sönmek; dışarı çıkmak
+soz: lie down – lay down = yatmak, uzanmak
+soz: pour = bardaktan boşanmak; dökmek
+soz: hide – hid – hidden = saklanmak
+soz: storyteller = öykücü, masalcı
+orn: Out ran the dog! = Köpek dışarı fırladı!
+orn: There were so many stars that we stopped counting. = O kadar çok yıldız vardı ki saymayı bıraktık.
+orn: It was such a good story that nobody moved. = O kadar güzel bir öyküydü ki kimse kımıldamadı.
+kon: Gran: So dark was the night that nobody could see his own hand. = Gece öyle karanlıktı ki kimse kendi elini göremiyordu.
+kon: Ivy: Didn't they have phones? = Telefonları yok muydu?
+kon: Gran: Such was the wind that the trees lay down! = Rüzgâr öyle güçlüydü ki ağaçlar yere yattı!
+kon: Ivy: Trees can't lie down. = Ağaçlar yatamaz.
+kon: Gran: Down came the rain! Out went the lamp! = Yağmur bir boşandı! Lamba bir söndü!
+kon: Ivy: ... Gran, the lamp really went out. = ... Nine, lamba gerçekten söndü.
+kon: Gran: Did it? = Öyle mi?
+kon: Ivy: And somebody's knocking. = Biri de kapıyı çalıyor.
+kon: Gran: Under no circumstances must you open ... Oh. It's your grandfather. = Hiçbir koşulda açmamalısın ... Ha. Dedenmiş.
+kon: Grandpa: It's pouring! Why are you two hiding under the table? = Bardaktan boşanıyor! Siz ikiniz neden masanın altında saklanıyorsunuz?
+[dene]
+sec|{It was ___ a long way.}|{such}|{so};{so much};{too}|{a} + ad
+sec|{Down it came} neden {Down came it} değil?|Adıl yer değiştirmez.|Yağmur tekildir.;Geçmiş zamandır.;Soru değildir.|{it}
+[test]
+sirala|“Köpek dışarı fırladı!”|{Out ran the dog!}|{run}|yer sözü önde
+sec|{___ was the storm that we stayed at home.}|{Such}|{So};{Too};{Very}|adla: {such}
+esle|İki yarıyı eşleştir.|{so}={dark};{such a}={dark night};{so many}={stars};{such}={dark nights}||so – such
+
+@ 2
+tablo: Words that sound like themselves|Sound;Words|fısıltı;{hiss, hush, whisper}|patlama;{bang, crash, thud}|su;{drip, plop, splash}|uğultu;{hum, murmur, buzz}
+tablo: Two footsteps|Step;Words|ti-TUM;{begin, today, alone}|TUM-ti;{button, trouble, water}
+anlat: Büyü dilinin kalıbını kullanarak kendi zararsız büyümüzü yazalım: kayıp eşya bulma büyüsü (bu ders için yazıldı). {Sock and button, spoon and key, / come at once and follow me!} Vurguyu elinle say: TUM-ti, TUM-ti.
+yanlis: {The snake hushed at us.}|{The snake hissed at us.}|yılan: {hiss}
+soz: spell = büyü sözü; hecelemek
+soz: button = düğme
+soz: at once = hemen, derhâl
+soz: in a circle = daire çizerek
+soz: step on = üstüne basmak
+soz: hiss = tıslamak
+soz: drip = damlamak
+soz: buzz = vızıldamak
+orn: The tap was dripping all night. = Musluk bütün gece damladı.
+orn: Bees were buzzing in the garden. = Bahçede arılar vızıldıyordu.
+orn: Come here at once! = Hemen buraya gel!
+kon: Fay: I've written a spell for finding lost things. = Kayıp eşyaları bulmak için bir büyü yazdım.
+kon: Rob: Does it work? = İşe yarıyor mu?
+kon: Fay: “Sock and button, spoon and key, come at once and follow me!” = “Çorap, düğme, kaşık, anahtar, hemen gelin, arkamdan bakar!”
+kon: Rob: Nothing's happening. = Hiçbir şey olmuyor.
+kon: Fay: You have to walk in a circle. = Daire çizerek yürümen gerek.
+kon: Rob: “Sock and button, spoon and ...” Ow! = “Çorap, düğme, kaşık ve ...” Ah!
+kon: Fay: What is it? = Ne oldu?
+kon: Rob: I've stepped on something. It's ... my key! = Bir şeye bastım. Bu ... anahtarım!
+kon: Fay: You see? = Gördün mü?
+kon: Rob: That's not magic. That's walking. = Bu büyü değil. Yürümek.
+kon: Fay: Most magic is. = Büyünün çoğu öyledir.
+[dene]
+sec|{Double, double} hangi adımla yürür?|TUM-ti|ti-TUM;ti-ti-TUM;TUM-TUM|vurgu başta
+sec|Musluk ne yapar?|{drips}|{hisses};{buzzes};{bangs}|damla
+[test]
+esle|Sesi sahibiyle eşleştir.|{snake}={hiss};{bee}={buzz};{tap}={drip};{door}={bang}||Ses sözcükleri
+sirala|“Hemen buraya gel!”|{Come here at once!}|{ones}|{at once}
+sec|Hangi sözcük ti-TUM adımıyla söylenir?|{today}|{water};{button};{trouble}|vurgu sonda
+
+@ 3
+tablo: Conscience at work|Phrase;Türkçe|{a guilty conscience};rahatsız vicdan|{a clear conscience};rahat vicdan|{a guilty pleasure};utandıran küçük zevk|{haunted by};aklından çıkmayan
+tablo: Little words after big ones|Word;Example|{guilty of};{guilty of lying}|{ambitious for};{ambitious for her children}|{resist};{resist temptation}|{regret} + {-ing};{regret saying it}
+anlat: Vicdan yalnız kralları rahatsız etmez. Aşağıdaki iş görüşmesinde yirmi yıllık bir sandviç masaya geliyor.
+yanlis: {He is guilty for lying.}|{He is guilty of lying.}|{guilty of}
+yanlis: {I regret to take it yesterday.}|{I regret taking it yesterday.}|geçmiş: {regret} + {-ing}
+soz: colleague = iş arkadaşı
+soz: extremely = son derece
+soz: resist = direnmek, dayanmak
+soz: guilty pleasure = gizli küçük zevk
+soz: explain = açıklamak
+soz: interviewer = görüşmeci
+soz: tomato = domates|foto/1f345
+orn: I regret saying that. = Bunu söylediğime pişmanım.
+orn: She couldn't resist the last cake. = Son pastaya dayanamadı.
+orn: Old cartoons are my guilty pleasure. = Eski çizgi filmler benim gizli zevkimdir.
+kon: Interviewer: Are you ambitious, Mr Cole? = Hırslı mısınız Bay Cole?
+kon: Mr Cole: Extremely. I'd like to have your job. = Son derece. Sizin işinizi isterim.
+kon: Interviewer: My job?! = Benim işimi mi?!
+kon: Mr Cole: Not today. I can wait until Thursday. = Bugün değil. Perşembeye kadar beklerim.
+kon: Interviewer: Do you have any regrets? = Pişmanlığınız var mı?
+kon: Mr Cole: I once took a colleague's lunch. I've been haunted by it ever since. = Bir kez bir iş arkadaşımın yemeğini aldım. O günden beri aklımdan çıkmıyor.
+kon: Interviewer: What was it? = Neydi?
+kon: Mr Cole: Cheese and tomato. In 2006. = Peynirli domatesli. 2006ʼda.
+kon: Interviewer: ... That was you? = ... O sen miydin?
+kon: Mr Cole: I can explain, sir. = Açıklayabilirim efendim.
+[dene]
+sec|{She was found guilty ___ stealing.}|{of}|{for};{from};{with}|{guilty of}
+sec|Görüşmeci aslında kimdi?|yemeği alınan kişi|Bay Coleʼun kardeşi;aşçı;polis|{That was you?}
+[test]
+esle|Deyimi anlamıyla eşleştir.|{a clear conscience}=rahat vicdan;{a guilty conscience}=rahatsız vicdan;{a guilty pleasure}=gizli zevk;{haunted by}=aklından çıkmayan||Vicdan
+sirala|“Bunu söylediğime pişmanım.”|{I regret saying that.}|{say}|{regret} + {-ing}
+sec|{I can't resist chocolate.} ne demektir?|Çikolataya dayanamam.|Çikolata sevmem.;Çikolata satmam.;Çikolatam bitti.|{resist}
+
+@ 4
+tablo: Who did it?|Phrase;Türkçe|{She's to blame.};Suç onda.|{It's her fault.};Onun kabahati.|{She had a hand in it.};Onun da parmağı var.|{She's responsible for it.};Sorumlusu o.
+tablo: Agree first, then turn|Opening;Türkçe|{Granted, ...};Kabul, ...|{That may be true, but ...};Doğru olabilir, ama ...|{You've got a point, but ...};Haklı yanın var, ama ...
+anlat: {to blame} etken görünür, edilgen anlatır: {She is to blame.} (Suçlanması gereken o.) {fault} kabahat, {guilt} suçluluktur: “Benim kabahatim” {my fault}, “benim suçluluğum” {my guilt}. Evde bile tragedya var, buyurun:
+yanlis: {Who is to blamed?}|{Who is to blame?}|{to blame} değişmez
+yanlis: {It's my guilt that you're late.}|{It's my fault that you're late.}|kabahat: {fault}
+soz: vase = vazo
+soz: kick = tekme atmak, (topa) vurmak
+soz: goal = gol; kale; amaç
+soz: fault = kabahat, kusur
+soz: bookcase = kitaplık
+soz: broom = süpürge
+soz: granted = kabul, tamam
+orn: Granted, it's expensive, but it will last. = Kabul, pahalı ama dayanır.
+orn: It wasn't your fault. = Senin kabahatin değildi.
+orn: He had a hand in the plan. = Planda onun da parmağı vardı.
+kon: Mum: Who broke my vase? = Vazomu kim kırdı?
+kon: Lou: The ball did. = Top.
+kon: Mum: And who kicked the ball? = Peki topa kim vurdu?
+kon: Lou: Granted, I kicked it. But Zoe shouted “Goal!” before I did. That's a prophecy. = Kabul, ben vurdum. Ama Zoe daha ben vurmadan “Gol!” diye bağırdı. Bu bir kehanet.
+kon: Zoe: I only said what I saw coming! = Ben yalnızca geleceğini gördüğümü söyledim!
+kon: Lou: And who put a vase next to the goal? = Peki kalenin yanına kim vazo koydu?
+kon: Mum: That isn't a goal. That's my bookcase. = O kale değil. Benim kitaplığım.
+kon: Zoe: So we're all a little to blame. = Demek hepimizin biraz suçu var.
+kon: Mum: You've got a point. And we've got one broom. Lou? = Haklı yanın var. Bir de süpürgemiz var. Lou?
+[dene]
+sec|{Granted, he was late, ___ he called.}|{but}|{so};{because};{or}|kabul et, çevir
+sec|Louʼnun savunması hangi oyunu anımsatıyor?|{Macbeth}|{Hamlet};{Beowulf};{Emma}|kehanet
+[test]
+sirala|“Senin kabahatin değildi.”|{It was not your fault.}|{guilt}|{fault}
+esle|Sözü Türkçesiyle eşleştir.|{to blame}=suçlu olan;{fault}=kabahat;{a hand in it}=parmağı var;{responsible}=sorumlu||Kim yaptı?
+sec|{You've got a point, but ...} ne yapar?|önce onaylar, sonra çevirir|konuyu kapatır;özür diler;soru sorar|tartışma
+
+@ 5
+tablo: One morning, two men|Guard;Soldier|{sees a wood move};{sees only leaves}|{is afraid};{is seventeen}|{hears nothing};{hears a bird}
+anlat: Nöbetçi korunun yürüdüğünü gördü. Peki yürüyen “ağaçlardan” biri ne gördü? (Bu ders için yazıldı.)
+oku: They gave me an oak branch and told me to be a tree. = Bana bir meşe dalı verip ağaç olmamı söylediler.
+oku: "Walk slowly," said the captain. "Trees are never in a hurry." = “Yavaş yürü,” dedi yüzbaşı. “Ağaçların acelesi olmaz.”
+oku: I was seventeen. I had never seen a castle, and now I could see one only through leaves. = On yedi yaşındaydım. Hiç kale görmemiştim, şimdi de ancak yaprakların arasından görebiliyordum.
+oku: Halfway up the hill a small bird landed on my branch and began to sing. = Tepenin yarısında dalıma küçük bir kuş kondu ve ötmeye başladı.
+oku: I did not dare to move. Behind me forty trees bumped into each other. = Kımıldamaya cesaret edemedim. Arkamda kırk ağaç birbirine çarptı.
+oku: "What's the matter with that oak?" hissed the captain. "It's got a bird, sir," I said. = “O meşenin nesi var?” diye tısladı yüzbaşı. “Kuşu var efendim,” dedim.
+oku: He came and looked. For a whole minute the army waited for a bird. = Gelip baktı. Ordu tam bir dakika bir kuşu bekledi.
+oku: History says that the wood walked. It does not say that the wood once stood still. = Tarih korunun yürüdüğünü söyler. Bir kez de durduğunu söylemez.
+soz: oak = meşe
+soz: captain = yüzbaşı; kaptan
+soz: in a hurry = acelesi olan
+soz: halfway = yarı yolda
+soz: land = konmak, inmek; kara
+soz: dare = cesaret etmek
+soz: bump into = çarpmak; rastlamak
+soz: stand still = kımıldamadan durmak
+yanlis: {I didn't dare moving.}|{I didn't dare to move.}|{dare} + {to}
+yanlis: {What's the matter of you?}|{What's the matter with you?}|{matter with}
+orn: I'm in a hurry. Can we talk later? = Acelem var. Sonra konuşabilir miyiz?
+orn: The plane landed ten minutes ago. = Uçak on dakika önce indi.
+orn: I bumped into an old friend yesterday. = Dün eski bir arkadaşıma rastladım.
+[dene]
+sec|Ordu neden durdu?|dala konan kuş yüzünden|yağmur yüzünden;kral kaçtığı için;yol bittiği için|{for a whole minute}
+sec|{What's the matter ___ your car?}|{with}|{of};{to};{for}|nesi var?
+[test]
+sirala|“Uçak on dakika önce indi.”|{The plane landed ten minutes ago.}|{before}|{ago}
+sec|{Trees are never in a hurry.} neden iyi bir emirdir?|Hem öğüt hem şakadır.|Ağaçlar koşar.;Yüzbaşı ağaçtır.;Zaman çoktur.|yavaş yürü
+dinle|{I didn't dare to move.}|Kımıldamaya cesaret edemedim.|Kımıldamak istemedim.;Bana kımılda dedi.;Taşınmaya karar verdim.|{dare}
+
+@ 6
+tablo: Theatre rules nobody wrote|Do not say;Say|{Macbeth};{the Scottish play}|{Good luck!};{Break a leg!}
+anlat: Batıl inanç, belirsiz işin sigortasıdır: Her akşam yeniden başlayan bir işte oyuncular küçük törenlere tutunur. Yeni bir oyuncunun ilk günü:
+kon: New Actor: I'm so excited about Macbeth! = Macbeth için çok heyecanlıyım!
+kon: Old Actress: Out! = Dışarı!
+kon: New Actor: What did I say? = Ne dedim ki?
+kon: Old Actress: You said the name. Go out, turn round three times and knock. = Adını söyledin. Dışarı çık, üç kez dön, kapıyı çal.
+kon: New Actor: That's ridiculous! = Bu çok saçma!
+kon: Old Actress: The last person who said that sat on a cake. = Bunu en son söyleyen pastanın üstüne oturdu.
+kon: New Actor: ... Knock, knock. May I come in? = ... Tak, tak. Girebilir miyim?
+kon: Old Actress: What are you playing in? = Hangi oyundasın?
+kon: New Actor: The Scottish play. = İskoç oyununda.
+kon: Old Actress: Welcome back, dear. Mind the cake. = Yeniden hoş geldin canım. Pastaya dikkat et.
+soz: excited = heyecanlı
+soz: ridiculous = gülünç, saçma
+soz: turn round = dönmek, arkasını dönmek
+soz: mind = dikkat etmek; aldırmak
+soz: superstitious = batıl inançlı
+soz: survive = ayakta kalmak, sağ çıkmak
+soz: ancient = çok eski
+yanlis: {Mind to the step!}|{Mind the step!}|{mind} doğrudan nesne alır
+yanlis: {I'm very exciting!}|{I'm very excited!}|duyan: {-ed}
+orn: Mind the step! = Basamağa dikkat!
+orn: Are you superstitious? = Batıl inançların var mı?
+orn: Only one letter survived the fire. = Yangından yalnızca bir mektup kurtuldu.
+kultur: Yürüyen koru gerçekten var! İskoçyaʼda, Dunkeld yakınında, Tay Irmağıʼnın kıyısında duran Birnam Meşesiʼnin o eski ormandan kalan son ağaçlardan biri olduğuna inanılır. Yaşının beş-altı yüz yıl olduğu sanılıyor; ağır dalları bugün tahta desteklerle ayakta duruyor. Shakespeareʼin zamanında genç ve güçlü bir ağaçtı.
+[dene]
+sec|Tiyatrocular {Macbeth} yerine ne der?|{the Scottish play}|{the short play};{the king's play};{the dark play}|batıl inanç
+sec|Birnam Meşesi bugün nasıl ayakta duruyor?|dalları desteklerle tutuluyor|cam altında;saksıda;kalede|beş-altı yüz yaşında
+[test]
+sirala|“Yangından yalnızca bir mektup kurtuldu.”|{Only one letter survived the fire.}|{from}|{survive} + nesne
+sec|{I'm so ___ about the trip!}|{excited}|{exciting};{excite};{excitement}|duyan kişi
+esle|İki yarıyı birleştir.|{Mind}={the step!};{Break}={a leg!};{Turn}={round!};{Knock}={at the door!}||Tiyatroda
+
+@ 7|Konuşma|A story for a dark evening
+anlat: Ürpertici öykü anlatmanın sırrı hız değil, bekletmektir. Örneği oku; üç noktada gerçekten dur! Sonunda korku mu var, kahkaha mı? (Ders için yazıldı.)
+oku: This happened to my aunt, so it must be true. = Bu teyzemin başına geldi, demek ki doğru.
+oku: She lived alone in a house at the end of a long road. = Uzun bir yolun sonundaki evde yalnız yaşardı.
+oku: One night, so quiet was the house that she could hear the clock think. = Bir gece ev öyle sessizdi ki saatin düşündüğünü duyabiliyordu.
+oku: Then she heard it. Tap. Tap. Tap. = Sonra onu duydu. Tık. Tık. Tık.
+oku: She held her breath. It was coming from the kitchen. = Nefesini tuttu. Ses mutfaktan geliyordu.
+oku: "Under no circumstances," she told herself, "will I open that door." = “Hiçbir koşulda,” dedi kendi kendine, “o kapıyı açmam.”
+oku: She opened the door. = Kapıyı açtı.
+oku: In the moonlight, in the middle of the floor, stood a goose. It was tapping on the fridge. = Ay ışığında, yerin ortasında bir kaz duruyordu. Buzdolabına vuruyordu.
+oku: She laughed and gave it some bread. = Güldü ve ona biraz ekmek verdi.
+oku: But here is the strange part. The door was locked, and nobody within ten miles keeps geese. = Ama tuhaf yanı şu: Kapı kilitliydi ve on mil içinde kimse kaz beslemez.
+soz: tap = tıklatmak; musluk
+soz: fridge = buzdolabı
+soz: moonlight = ay ışığı
+soz: hold one's breath – held = nefesini tutmak
+soz: within = içinde (bir uzaklık, süre)
+soz: strange = tuhaf
+soz: keep geese = kaz beslemek
+soz: happen to = başına gelmek
+tablo: How to make them wait|Step;Example|güven ver;{This happened to my aunt.}|sessizliği kur;{So quiet was the house ...}|sesi ver;{Tap. Tap. Tap.}|yasakla;{Under no circumstances ...}|yasağı boz;{She opened the door.}|güldür;{a goose}|kuyruk bırak;{The door was locked.}
+anlat: En kısa cümle en güçlü yerde: {She opened the door.} Uzun yasaktan sonra dört sözcük! {stood a goose} de devriktir: Önce ışık, yer, orta ... en sonda kaz. Bilgi ne kadar geç gelirse o kadar çarpar.
+yanlis: {This happened my aunt.}|{This happened to my aunt.}|{happen to}
+yanlis: {In the kitchen stood it.}|{It stood in the kitchen.}|Adıl ile devirme yok
+orn: What happened to your hand? = Eline ne oldu?
+orn: We'll be there within an hour. = Bir saat içinde orada oluruz.
+anlat: Konuşma görevi: Bir dakikalık ürpertici ama zararsız bir öykü anlat. Bir {So ... was ... that}, bir yasak, bir kısa cümle, sonunda gülünç bir sürpriz olsun. En az üç kez dur!
+[dene]
+sec|Teyzenin yasağı neden işe yarıyor?|Bozulunca heyecan doğuyor.|Kapı açılmıyor.;Öykü bitiyor.;Kaz kaçıyor.|yasak + bozma
+sec|{What happened ___ him?}|{to}|{with it};{at};{for}|{happen to}
+dinle|{Nobody within ten miles keeps geese.}|On mil içinde kimse kaz beslemez.|On kaz bir mil yürüdü.;Kazlar on mil uzakta.;Herkesin kazı var.|{within}
+sirala|“Kaz yerin ortasında duruyordu.” (devrik)|{In the middle of the floor stood a goose.}|{it}|yer sözü önde
+yaz|“Buzdolabı” sözcüğünü İngilizce yaz (kısa biçim).|{fridge}||{f-r-i-d-g-e}
+[test]
+sec|{She opened the door.} cümlesinin gücü nereden gelir?|kısalığından|uzunluğundan;uyağından;sorusundan|uzun yasaktan sonra
+esle|Adımı örneğiyle eşleştir.|güven={my aunt};ses={Tap. Tap.};yasak={Under no circumstances};kuyruk={The door was locked.}||Bekletme
+dinle|{She held her breath.}|Nefesini tuttu.|Nefes nefeseydi.;Elini tuttu.;Derin soluk aldı.|{hold}
+sirala|“Bir saat içinde orada oluruz.”|{We will be there within an hour.}|{since}|{within}
+yaz|“Tuhaf” sözcüğünü İngilizce yaz.|{strange}||{s-t-r-a-n-g-e}
+sec|{the clock think} neden hoş bir abartıdır?|Sessizliği duyurur.|Saat bozuktur.;Teyze uyur.;Zaman yanlıştır.|düşünen saat
+sec|Son iki bilgi öyküye ne katar?|gülmeden sonra yeni bir kuşku|mutlu son;ders;adres|kuyruk
+sec|Anlatırken üç noktada ne yaparsın?|durur, beklerim|hızlanırım;bağırırım;gülerim|bekletmek
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özeti oku. Sonra dün geceyi bir masalcı gibi üç devrik cümleyle anlat.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Öyle ... ki;{So dark was ... that}|Öyle bir ... ki;{such a ... that}|Yağmur boşandı;{Down came the rain}|-diğime pişmanım;{regret -ing}|Suç kimde?;{Who is to blame?}|Kabul, ama;{Granted, ... but}|Başına gelmek;{happen to}
+anlat: Çeviri tuzağı: “Hırs” İngilizcede dağılır. Başarma isteği {ambition}, doymak bilmeyen istek {greed}, öfke ve çaresizlik {frustration}. “Hırslı öğrenci” {an ambitious student}; “para hırsı” {greed for money}; “hırsından ağladı” {she cried with frustration}.
+yanlis: “Hırsından ağladı.” = {She cried with ambition.}|“Hırsından ağladı.” = {She cried with frustration.}|çaresiz öfke
+orn: Greed ruined him. = Açgözlülük onu mahvetti.
+orn: She is an ambitious young doctor. = Hırslı genç bir doktordur.
+orn: He kicked the door in frustration. = Çaresiz bir öfkeyle kapıya tekme attı.
+soz: greed = açgözlülük
+soz: frustration = çaresiz öfke, engellenme duygusu
+soz: ruin = mahvetmek; yıkıntı
+oku: The highest chair = En yüksek sandalye
+oku: Mr Crane wanted the highest chair in the office. It belonged to Miss Webb, who had been there for forty years. = Bay Crane bürodaki en yüksek sandalyeyi istiyordu. Sandalye, kırk yıldır orada olan Bayan Webbʼindi.
+oku: One evening, when everybody had gone home, he exchanged the two chairs. = Bir akşam herkes gidince iki sandalyeyi değiştirdi.
+oku: In the morning he sat above the whole room. Nobody said a word. = Sabah bütün odanın üstünde oturuyordu. Kimse tek söz etmedi.
+oku: But from up there he could see everything: who was tired, who had been crying, whose shoes had holes. = Ama oradan her şeyi görebiliyordu: kim yorgun, kim ağlamış, kimin ayakkabısı delik.
+oku: Nobody had told him that the highest chair was not for being seen. It was for seeing. = En yüksek sandalyenin görünmek için olmadığını ona kimse söylememişti. Görmek içindi.
+oku: By Friday he had bought three pairs of shoes, in secret. = Cumaya dek gizlice üç çift ayakkabı almıştı.
+oku: That night he put the chairs back. In the drawer he found a list in Miss Webb's handwriting: = O gece sandalyeleri geri koydu. Çekmecede Bayan Webbʼin el yazısıyla bir liste buldu:
+oku: forty years of birthdays, coughs and shoe sizes. = kırk yılın doğum günleri, öksürükleri ve ayakkabı numaraları.
+soz: exchange = değiş tokuş etmek
+soz: hole = delik; çukur
+soz: pair = çift
+soz: in secret = gizlice
+soz: drawer = çekmece
+soz: cough = öksürük; öksürmek
+soz: size = beden, numara, boy
+anlat: Yazma görevi: Bay Crane listeye bir satır ekledi. Ne yazdı, kimin için? Sonrasını sekiz cümleyle anlat.
+[dene]
+sec|Bay Crane sandalyede ne öğrendi?|Yükseklik sorumluluktur.|Yükseklik rahattır.;Herkes ondan korkar.;Ayakkabı pahalıdır.|{for seeing}
+sec|“Para hırsı” hangisidir?|{greed for money}|{ambition of money};{frustration for money};{money's hurry}|açgözlülük
+sirala|“Hırslı genç bir doktordur.” (kadın)|{She is an ambitious young doctor.}|{greedy}|olumlu hırs
+yaz|“Çekmece” sözcüğünü İngilizce yaz.|{drawer}||{draw-er}
+dinle|{He put the chairs back.}|Sandalyeleri geri koydu.|Sandalyelere yaslandı.;Sandalyeleri arkaya attı.;Sandalyeler geri geldi.|{put back}
+[test]
+sec|Listenin varlığı Bayan Webb için ne söylüyor?|Kırk yıldır sessizce gözetiyormuş.|Herkesi şikâyet ediyormuş.;Ayakkabı satıyormuş.;Unutkanmış.|{coughs and shoe sizes}
+sirala|“Çaresiz öfkeyle kapıya tekme attı.” (erkek)|{He kicked the door in frustration.}|{ambition}|{in frustration}
+dinle|{It was such a good story that nobody moved.}|Öyle güzel öyküydü ki kimse kımıldamadı.|Öykü güzeldi ama kimse gelmedi.;Kimse öyküyü sevmedi.;Öykü bitince kalktılar.|{such a ... that}
+sec|Boşluğa ne gelir? {I regret ___ the letter.} (attığıma)|{throwing away}|{to throw away};{throw away};{threw away}|{regret} + {-ing}
+yaz|“Meşe” sözcüğünü İngilizce yaz.|{oak}||{o-a-k}
+sec|{So dark was it that we got lost.} düz biçimi hangisidir?|{It was so dark that we got lost.}|{It was such dark that we got lost.};{So it was dark, we got lost.};{Dark was it so that we lost.}|devrik – düz
+esle|İki yarıyı birleştir.|{guilty}={of lying};{haunted}={by the past};{step}={on a key};{in}={a hurry}||Ünitenin kalıpları
+sec|Öykünün ilk ve son sandalye değişimi arasında ne değişti?|Bay Craneʼin kendisi|büro;Bayan Webb;sandalyenin boyu|görmeyi öğrendi
+
+@@
+sec|{___ was the night that we lost the road.}|{So dark}|{Such dark};{So a dark};{Very dark}|{so} + sıfat
+dinle|{Who is to blame?}|Suç kimde?|Kim suçlandı?;Kim özür dileyecek?;Kimi suçluyorsun?|{to blame}
+sirala|“Eline ne oldu?”|{What happened to your hand?}|{with}|{happen to}
+sec|{Mind the step!} ne zaman söylenir?|basamak varken|dans ederken;adım sayarken;yol sorarken|uyarı
+yaz|“Pişmanlık duymak” fiilini İngilizce yaz.|{regret}||{re-gret}

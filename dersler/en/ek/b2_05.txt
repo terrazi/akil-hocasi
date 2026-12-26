@@ -1,0 +1,288 @@
+@ 1
+tablo: One little word, many joins|Short;Türkçe|{Knowing the way, ...};Yolu bildiği için|{Having finished, ...};Bitirince|{Built in 1080, ...};1080ʼde yapılmış olan|{Not wanting to wake him, ...};Uyandırmak istemediği için
+tablo: Whose half is it?|Gülünç;Doğru|{Running for the bus, my hat fell off.};{Running for the bus, I lost my hat.}|{Covered in chocolate, we ate the cake.};{We ate the cake, covered in chocolate.}
+anlat: Ortaçla başlayan yarım cümle bir soru sorar: Kim? Yanıt, virgülden sonraki ilk addır. Orada yanlış ad duruyorsa cümle fıkraya döner. Bir editörün masasına bakalım.
+yanlis: {Having finish the work, he left.}|{Having finished the work, he left.}|{having} + 3. biçim
+yanlis: {No wanting to wake him, I left.}|{Not wanting to wake him, I left.}|Olumsuzu: {not}
+soz: editor = editör, yayına hazırlayan
+soz: fall off – fell off = düşmek (üstünden)
+soz: covered in = ile kaplı
+soz: feed – fed = beslemek
+soz: energetic = enerjik, canlı
+soz: belong to = -e ait olmak
+soz: actually = aslında, doğrusu
+orn: Feeling cold, she closed the window. = Üşüdüğü için pencereyi kapattı.
+orn: Having lost my key, I climbed in through the window. = Anahtarımı yitirdiğim için pencereden tırmanıp girdim.
+orn: Written by hand, the letter took three days. = Elle yazılan mektup üç gün sürdü.
+kon: Editor: “Running for the bus, my hat fell off.” Was your hat running for the bus? = “Otobüse koşarken şapkam düştü.” Otobüse şapkan mı koşuyordu?
+kon: Writer: No! I was. = Hayır! Ben koşuyordum.
+kon: Editor: “Covered in chocolate, we ate the cake.” Did you have a wash first? = “Çikolata kaplı hâlde pastayı yedik.” Önce yıkandınız mı?
+kon: Writer: The cake was covered in chocolate! = Çikolata kaplı olan pastaydı!
+kon: Editor: “Having slept all winter, Grandma fed the bear.” = “Bütün kış uyuduktan sonra ninem ayıyı besledi.”
+kon: Writer: ... Grandma is actually very energetic. = ... Ninem aslında çok enerjiktir.
+kon: Editor: Always ask: who does the first half belong to? = Hep sor: İlk yarı kime ait?
+kon: Writer: Feeling tired, this conversation must end. = Yorgun hissettiği için bu konuşma bitmeli.
+kon: Editor: The conversation is tired? = Konuşma mı yorgun?
+kon: Writer: Yes. That one was on purpose. = Evet. Onu bilerek yaptım.
+[dene]
+sec|{___ the letter, she cried.} (okuyunca)|{Having read}|{Having reading};{Have read};{Being read}|{having} + 3. biçim
+sec|{Running for the bus, my hat fell off.} neden gülünç?|Şapka koşuyor gibi.|Otobüs düşüyor gibi.;Şapka konuşuyor.;Zaman yanlış.|gizli özne
+[test]
+sirala|“Üşüdüğü için pencereyi kapattı.” (kadın)|{Feeling cold, she closed the window.}|{felt}|ortaçla başla
+esle|Kısaltmayı anlamıyla eşleştir.|{Knowing the way}=bildiği için;{Having finished}=bitirince;{Built in 1080}=yapılmış;{Not wanting to go}=istemediği için||Ortaçlar
+sec|Hangi cümle doğrudur?|{Walking home, I met Tom.}|{Walking home, the rain began.};{Walking home, my shoe broke.};{Walking home, it was dark.}|yürüyen: {I}
+
+@ 2
+tablo: Words that kept an old plural|One;Two|{child};{children}|{mouse};{mice}|{goose};{geese}|{sheep};{sheep}
+tablo: Letters that fell asleep|Word;Uyuyan harf|{knight};{k}, {gh}|{write};{w}|{gnaw};{g}|{folk};{l}
+anlat: Eski sözcükler kimi kez yalnız bir deyimin içinde yaşar. {to and fro} (ileri geri) içindeki {fro}, {spick and span} (pırıl pırıl) içindeki {spick} tek başına artık kullanılmaz. Deyimler dilin müzesidir!
+yanlis: {two childs}|{two children}|Eski çoğul
+yanlis: {three sheeps}|{three sheep}|Hiç değişmez
+soz: moose = Kanada geyiği
+soz: mouse – mice = fare – fareler
+soz: at all = hiç (olumsuz ve soruda)
+soz: plenty = bol bol, pek çok
+soz: century = yüzyıl
+soz: to and fro = ileri geri, gidip gelerek
+soz: spick and span = pırıl pırıl, tertemiz
+orn: He walked to and fro all night. = Bütün gece ileri geri yürüdü.
+orn: The kitchen was spick and span. = Mutfak pırıl pırıldı.
+orn: I don't like it at all. = Onu hiç beğenmiyorum.
+kon: Student: One goose, two geese. = Bir kaz, iki kaz.
+kon: Teacher: Good. = Güzel.
+kon: Student: One moose, two meese. = Bir Kanada geyiği, iki “meese”.
+kon: Teacher: No. Two moose. = Hayır. İki tane de olsa “moose”.
+kon: Student: Why?! = Neden?!
+kon: Teacher: The word came from America, four hundred years ago. Too late for the old rule. = Sözcük dört yüz yıl önce Amerikaʼdan geldi. Eski kural için çok geç.
+kon: Student: One mouse, two mice. One house, two hice? = Bir fare, iki fare. Bir ev, iki “hice” mı?
+kon: Teacher: Houses. = “Houses” denir.
+kon: Student: Does English have any rules at all? = İngilizcenin hiç kuralı var mı?
+kon: Teacher: Plenty. They're just not all from the same century. = Bol bol. Yalnız hepsi aynı yüzyıldan değil.
+[dene]
+sec|{one sheep, two ___}|{sheep}|{sheeps};{shoop};{sheepen}|değişmez
+sec|{moose} neden {meese} olmaz?|Sözcük eski kuraldan sonra geldi.|Hayvan çok büyüktür.;Yazımı zordur.;Çoğulu yoktur.|dört yüz yıl önce
+[test]
+esle|Teki çoğuluyla eşleştir.|{child}={children};{mouse}={mice};{ox}={oxen};{house}={houses}||Dört yol
+sirala|“Mutfak pırıl pırıldı.”|{The kitchen was spick and span.}|{fro}|deyim
+sec|{write} içinde hangi harf uyur?|{w}|{r};{t};{i}|“rayt”
+
+@ 3
+tablo: Warm words, cool words|Eski İngilizce;Fransızcadan|{begin};{commence}|{help};{aid}|{freedom};{liberty}|{answer};{respond}
+tablo: Digging words|Word;Türkçe|{dig – dug};kazmak|{bury};gömmek|{unearth};gün ışığına çıkarmak|{treasure};hazine|{treasure hunt};define avı
+anlat: Bir dostuna {help}, hastaneye {medical aid} dersin. {begin} bir sohbeti, {commence} bir töreni başlatır. İki sözcükten hangisini seçtiğin, üstünde hangi ceketin olduğunu söyler!
+yanlis: {The church dates back in 1100.}|{The church dates back to 1100.}|{date back to}
+soz: commence = başlamak (resmî)
+soz: aid = yardım (resmî)
+soz: liberty = özgürlük
+soz: dig – dug – dug = kazmak
+soz: beep = bip sesi çıkarmak
+soz: treasure = hazine
+soz: put back = geri koymak
+soz: granddaughter = kız torun
+orn: They dug a deep hole. = Derin bir çukur kazdılar.
+orn: The ceremony commences at noon. = Tören öğlen başlıyor.
+orn: Put it back where you found it. = Bulduğun yere geri koy.
+kon: Grandad: The machine's beeping! Dig, Ellie! = Makine ötüyor! Kaz, Ellie!
+kon: Ellie: It's ... a coin! Is it Roman? = Bu ... bir para! Romaʼdan mı?
+kon: Grandad: Clean it carefully. What can you see? = Dikkatle temizle. Ne görüyorsun?
+kon: Ellie: There's a head on it. And a date! = Üstünde bir baş var. Bir de tarih!
+kon: Grandad: What date? = Hangi tarih?
+kon: Ellie: Two thousand and four. = İki bin dört.
+kon: Grandad: ... In two thousand years it'll be treasure. = ... İki bin yıl sonra hazine olur.
+kon: Ellie: Shall we put it back? = Geri koyalım mı?
+kon: Grandad: Yes. Somebody's granddaughter will be very happy. = Evet. Birinin torunu çok sevinecek.
+[dene]
+sec|{commence} hangi üsluptadır?|resmî|çocuk dili;kaba;şaka|{begin} – {commence}
+sec|Dede parayı neden gömdürdü?|Geleceğe bir buluş bırakmak için|Değersiz olduğu için;Roma parası olduğu için;Ellie istemediği için|{somebody's granddaughter}
+[test]
+esle|Sıcak sözcüğü serin eşiyle eşleştir.|{begin}={commence};{help}={aid};{freedom}={liberty};{answer}={respond}||Katmanlar
+sirala|“Bulduğun yere geri koy.”|{Put it back where you found it.}|{who}|{put back}
+sec|{The bridge dates back ___ 1750.}|{to}|{in};{from};{at}|{date back to}
+
+@ 4
+tablo: The documentary voice|Trick;Example|yere koy;{Here, in the kitchen, ...}|yavaşlat;{Bear with us.}|bilimsel adlandır;{a male, a female}|ortaçla başla;{Having found no food, ...}
+anlat: Belgesel dilini mutfağa taşı, gülmece hazır: Ağırbaşlı ses + sıradan olay. Maxʼın sabah kahvaltısını nasıl anlattığını dinle.
+yanlis: {Disturbing by the noise, she arrives.}|{Disturbed by the noise, she arrives.}|Rahatsız edilen: 3. biçim
+soz: male = erkek (canlı)
+soz: female = dişi, kadın
+soz: mug = kulplu kupa
+soz: disturb = rahatsız etmek
+soz: rare = ender, seyrek
+soz: nervous = gergin, sinirli
+soz: film = film; filme çekmek
+orn: This bird is very rare. = Bu kuş çok enderdir.
+orn: Please don't disturb him while he's working. = Çalışırken lütfen onu rahatsız etme.
+orn: Disturbed by the light, the owl flew away. = Işıktan rahatsız olan baykuş uçup gitti.
+kon: Max: It is seven o'clock. Here, in the kitchen, a male is looking for food. = Saat yedi. Burada, mutfakta, bir erkek yiyecek arıyor.
+kon: Dad: I can hear you, Max. = Seni duyabiliyorum Max.
+kon: Max: Having found no clean cups, he becomes nervous. = Temiz fincan bulamayınca geriliyor.
+kon: Dad: Who used my mug? = Kupamı kim kullandı?
+kon: Max: Disturbed by the noise, the female arrives. = Gürültüden rahatsız olan dişi geliyor.
+kon: Mum: Good morning. Your mug's in your hand, Tom. = Günaydın. Kupan elinde Tom.
+kon: Max: Bear with us. This is very rare: he's laughing before coffee. = Bizden ayrılmayın. Bu çok ender: Kahveden önce gülüyor.
+kon: Dad: Max, having finished your film, will you wash the cups? = Max, filmini bitirdiğine göre fincanları yıkar mısın?
+[dene]
+sec|{___ by the noise, the cat ran away.}|{Frightened}|{Frightening};{Frighten};{Having frighten}|korkutulan
+sec|Maxʼın anlatımı neden komik?|Ağır üslup, sıradan olay|Yanlış bilgi veriyor;Kimse yok;Çok kısa|karşıtlık
+[test]
+esle|Yöntemi örneğiyle eşleştir.|yere koy={Here, in the kitchen};yavaşlat={Bear with us};adlandır={a male};ortaç={Having found no cups}||Belgesel
+sirala|“Bu kuş çok enderdir.”|{This bird is very rare.}|{rarely}|{rare} sıfat
+sec|“Kupam elinde” hangisidir?|{My mug's in your hand.}|{My mug has in your hand.};{My mug's on you.};{In your hand my mug.}|{is}
+
+@ 5
+tablo: The big book and the small page|Big book;Small page|{twelve men};{the miller sings}|{two ploughs};{nineteen dogs}|{one mill};{a girl and a tree}
+anlat: Kralın yazmanı büyük deftere yalnız sayıları yazdı. Peki o gece uyuyamayıp küçük bir sayfa daha yazdıysa? (Bu ders için yazıldı.)
+oku: That night, having eaten his soup, the clerk could not sleep. = O gece çorbasını içtikten sonra yazman uyuyamadı.
+oku: In the big book he had written: twelve men, two ploughs, one mill. = Büyük deftere şöyle yazmıştı: on iki adam, iki saban, bir değirmen.
+oku: He took a small piece of parchment that nobody had counted. = Kimsenin saymadığı küçük bir parşömen parçası aldı.
+oku: "The miller sings," he wrote. "He is very bad at it. Nobody tells him." = “Değirmenci şarkı söylüyor,” diye yazdı. “Çok kötü söylüyor. Kimse ona demiyor.”
+oku: "A girl asked me whether I had counted the thorn tree. She looked at me as if I had forgotten the church." = “Bir kız bana dikenli ağacı sayıp saymadığımı sordu. Kiliseyi unutmuşum gibi baktı.”
+oku: "There are nineteen dogs, and one of them follows me." = “On dokuz köpek var, biri peşimden geliyor.”
+oku: In the morning he rode away with the big book. He left the small page under the tree. = Sabah büyük defterle at sürüp gitti. Küçük sayfayı ağacın altına bıraktı.
+oku: The page has never been found. But in Thornby people still sing badly, and nobody tells them. = Sayfa hiç bulunmadı. Ama Thornbyʼde insanlar hâlâ kötü şarkı söyler ve kimse onlara demez.
+soz: parchment = parşömen
+soz: miller = değirmenci
+soz: count = saymak
+soz: follow = izlemek, peşinden gitmek
+soz: whether = -ip -mediğini
+soz: be bad at = -de kötü olmak
+soz: piece = parça
+yanlis: {She asked me had I counted it.}|{She asked me whether I had counted it.}|dolaylı soru: {whether} + düz sıra
+yanlis: {He is bad in singing.}|{He is bad at singing.}|{bad at}
+orn: I don't know whether he's coming. = Gelip gelmediğini bilmiyorum.
+orn: She's very good at drawing. = Resim yapmakta çok iyidir.
+orn: A strange dog followed me home. = Yabancı bir köpek eve kadar peşimden geldi.
+[dene]
+sec|Küçük sayfa neyi kurtarıyor?|sayılmayan yaşamı|vergiyi;kralın adını;yolu|şarkı, köpek, kız
+sec|{I wonder ___ it's true.}|{whether}|{that};{what};{does}|-ip -mediğini
+[test]
+sirala|“Resim yapmakta çok iyidir.” (kadın)|{She is very good at drawing.}|{in}|{good at}
+sec|Hangi ayrıntı büyük deftere girmez?|değirmencinin sesi|saban sayısı;değirmen sayısı;adam sayısı|sayılamaz
+dinle|{A strange dog followed me home.}|Yabancı bir köpek eve dek peşimden geldi.|Köpeğim evi izledi.;Köpek evde beni bekledi.;Evde yabancı bir köpek var.|{follow}
+
+@ 6
+tablo: Things that say “I”|Thing;What it says|eski bir takı;{Alfred ordered me to be made.}|kitap kapağı;{This book belongs to Lucy.}|kapı;{Push me!}
+anlat: Eski İngilizcede eşya kendi ağzından konuşurdu: “Beni şu yaptı, şuna aitim.” Okuma bilmeyen için de sahibini söyleyen bir sesti bu. Bugün konuşan eşya yine moda, yalnız söyledikleri değişti!
+yanlis: {Alfred ordered to make me.}|{Alfred ordered me to be made.}|Yaptırılan: {me to be made}
+soz: jewel = mücevher
+soz: pointer = gösterge çubuğu, işaret çubuğu
+soz: order = buyurmak; sipariş etmek
+soz: bookmark = ayraç (kitap)
+soz: battery = pil
+soz: low = düşük, az; alçak
+soz: speak for itself = kendi kendini anlatmak
+orn: The results speak for themselves. = Sonuçlar ortada.
+orn: The king ordered a bridge to be built. = Kral bir köprü yapılmasını buyurdu.
+orn: My battery is low. = Pilim azaldı.
+kon: Visitor: What's that little gold thing? = Şu küçük altın şey ne?
+kon: Guide: Probably the end of a pointer, for following the lines in a book. = Büyük olasılıkla bir işaret çubuğunun ucu; kitapta satırları izlemek için.
+kon: Visitor: Like a very expensive bookmark? = Çok pahalı bir ayraç gibi mi?
+kon: Guide: Read what it says. = Üstünde ne yazıyor, okuyun.
+kon: Visitor: “Alfred ordered me to be made.” ... It says “me”! = “Alfred beni yaptırdı.” ... “Beni” diyor!
+kon: Guide: Things used to speak for themselves. = Eşyalar eskiden kendileri konuşurdu.
+kon: Visitor: My phone still does. = Telefonum hâlâ konuşuyor.
+kon: Guide: And what does it say? = Peki ne diyor?
+kon: Visitor: “Battery low.” = “Pil azaldı.”
+kultur: Bu takının adı Alfred Mücevheri. 1693ʼte Somersetʼte tarla sürülürken bulundu, bugün Oxfordʼdaki Ashmolean Müzesiʼnde. Altın, mine ve kaya kristalinden yapılmıştır. Kenarındaki yazı Eski İngilizcedir: “Alfred beni yaptırdı.” Araştırmacıların çoğu onu, okurken satır izlemeye yarayan bir çubuğun başı sayar.
+[dene]
+sec|Alfred Mücevheri büyük olasılıkla ne işe yarıyordu?|okurken satır izlemeye|taç süslemeye;kapı açmaya;para saymaya|işaret çubuğu
+sec|{The results speak for themselves.} ne demektir?|Açıklamaya gerek yok.|Sonuçlar gizli.;Sonuçlar yanlış.;Kimse konuşmuyor.|ortada
+[test]
+sirala|“Kral bir köprü yapılmasını buyurdu.”|{The king ordered a bridge to be built.}|{building}|{order ... to be}
+sec|Takıdaki “me” kimdir?|takının kendisi|kral;bulan çiftçi;müze|konuşan eşya
+esle|Eşyayı sözüyle eşleştir.|takı={Alfred ordered me to be made.};kapı={Push me!};telefon={Battery low.};kitap={This book belongs to Lucy.}||Konuşan eşya
+
+@ 7|Dinleme|The village under the lake
+anlat: Radyo belgeseli: Bir gölün kıyısındayız. Önce metne bakmadan dinle: O sabah annesi ne yaptı? (Ders için yazıldı, köy düşseldir.)
+kon: Presenter: We're standing by a lake. Under the water there's a village. Mr Hale, you were born there. = Bir gölün kıyısındayız. Suyun altında bir köy var. Bay Hale, siz orada doğdunuz.
+kon: Mr Hale: In the third house on the left. You'd need a boat to visit. = Solda üçüncü evde. Ziyaret için size tekne gerekir.
+kon: Presenter: When did the water come? = Su ne zaman geldi?
+kon: Mr Hale: I was nine. The city needed water, so they built a wall across the valley. We left on a Tuesday. = Dokuz yaşındaydım. Kentin suya gereksinimi vardı, vadiye bir duvar yaptılar. Bir salı günü ayrıldık.
+kon: Rosie: Grandad, tell them about the floor. = Dede, onlara döşemeyi anlat.
+kon: Mr Hale: That morning my mother washed the floor. Every corner. My father said, “Anna, it's going to be under a lake.” = O sabah annem döşemeyi yıkadı. Her köşesini. Babam “Anna, burası gölün altında kalacak,” dedi.
+kon: Presenter: And what did she say? = Peki o ne dedi?
+kon: Mr Hale: “Then it'll be a clean lake.” = “O zaman temiz bir göl olur.”
+kon: Rosie: And she locked the door! = Kapıyı da kilitledi!
+kon: Mr Hale: She did. I've still got the key. Listen. = Kilitledi. Anahtar hâlâ bende. Dinleyin.
+kon: Presenter: For our listeners: that's an iron key on a wooden table. = Dinleyicilerimiz için: Bu, tahta masada demir bir anahtar.
+kon: Mr Hale: In dry summers the chimney comes out of the water. I row past and say good morning. = Kurak yazlarda baca sudan çıkar. Kürek çekip yanından geçer, günaydın derim.
+soz: lake = göl
+soz: valley = vadi
+soz: floor = döşeme, yer; kat
+soz: corner = köşe
+soz: wooden = tahta, ahşap
+soz: dry = kuru, kurak
+soz: chimney = baca
+soz: row = kürek çekmek; sıra
+soz: listener = dinleyici
+tablo: Listen for the turn|You hear;You learn|{In the third house};kişisel bilgi|{We left on a Tuesday.};ayrıntı = gerçeklik|{Then it'll be a clean lake.};onur|{I've still got the key.};bağ
+anlat: Radyoda görüntü yoktur, bu yüzden sunucu sesi açıklar: {For our listeners: that's an iron key.} İyi belgesel sesi gösterir, sonra susar. Anahtarın sesi bütün köyü geri getirir.
+yanlis: {I still have got the key it.}|{I've still got the key.}|{still} yardımcı fiilden sonra
+yanlis: {You would need boat.}|{You would need a boat.}|sayılan tekil ad: {a}
+orn: We rowed across the lake. = Kürek çekerek gölü geçtik.
+orn: The house has a tall chimney. = Evin uzun bir bacası var.
+[dene]
+sec|Anne neden döşemeyi yıkadı?|Evine son saygısını gösterdi.|Göl kirliydi.;Konuk bekliyordu.;Su erken geldi.|onur
+sec|Bay Haleʼin elinde bugün ne var?|evin anahtarı|köyün haritası;annesinin fotoğrafı;bir tuğla|{I've still got the key.}
+dinle|{We left on a Tuesday.}|Bir salı günü ayrıldık.|Salı günleri geliriz.;Salı günü kaldık.;Perşembe ayrıldık.|{on} + gün
+sirala|“Kürek çekerek gölü geçtik.”|{We rowed across the lake.}|{along}|{across} karşıya
+yaz|“Vadi” sözcüğünü İngilizce yaz.|{valley}||{val-ley}
+[test]
+sec|{In dry summers the chimney comes out of the water.} Neden?|Su azalır.|Baca uzar.;Kar erir.;Köy taşınır.|kurak yaz
+esle|Sözü öğrettiğiyle eşleştir.|{We left on a Tuesday.}=ayrıntı;{a clean lake}=onur;{the key}=bağ;{I say good morning}=özlem||Alt metin
+dinle|{That's an iron key on a wooden table.}|Bu, tahta masada demir bir anahtar.|Anahtar tahtadan, masa demirden.;Masanın anahtarı yok.;Tahta kapının anahtarı bu.|{iron, wooden}
+sirala|“Anahtar hâlâ bende.”|{I have still got the key.}|{yet}|{still}
+yaz|“Baca” sözcüğünü İngilizce yaz.|{chimney}||{chim-ney}
+sec|Köy neden su altında kaldı?|Kente su sağlamak için|Deprem oldu;Fırtına çıktı;Irmak yön değiştirdi|{The city needed water}
+sec|{You'd need a boat.} içindeki {'d} nedir?|{would}|{had};{did};{should}|gerekirdi
+sec|Sunucu anahtarı neden açıkladı?|Dinleyici göremez.|Anahtar pahalıydı.;Rosie istedi.;Ses kötüydü.|radyo
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özeti oku. Sonra evindeki bir eşyayı “ben” diye konuştur: {Somebody bought me in ...}
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Bitirince;{Having finished}|Yapılmış;{Built in ...}|İstemediği için;{Not wanting to}|-e uzanmak;{date back to}|-ip -mediğini;{whether}|-de iyi, kötü;{good at, bad at}|Yaptırdı;{ordered it to be made}
+anlat: Çeviri tuzağı: “Kaldı” üç sözcük ister. Konuk olarak kalmak {stay}, değişmeden sürmek {remain}, geriye kalmak {be left}. “Otelde kaldık” {We stayed at a hotel}; “Kapı kapalı kaldı” {The door remained closed}; “Bir ekmek kaldı” {There is one loaf left}.
+yanlis: “Bir elma kaldı.” = {One apple stayed.}|“Bir elma kaldı.” = {There is one apple left.}|geriye kalan: {left}
+orn: How much time is left? = Ne kadar zaman kaldı?
+orn: We stayed with my aunt for a week. = Bir hafta teyzemde kaldık.
+orn: The reason remains a mystery. = Nedeni bir giz olarak kalıyor.
+soz: remain = kalmak (değişmeden)
+soz: be left = geriye kalmak
+soz: mystery = giz, gizem
+oku: The farmer's wall = Çiftçinin duvarı
+oku: Needing stones for a wall, a farmer went up to the old castle. = Duvarı için taşa gereksinimi olan bir çiftçi eski kaleye çıktı.
+oku: He took a few every year. His father had done the same, and his father's father. = Her yıl birkaç tane alırdı. Babası da öyle yapmıştı, babasının babası da.
+oku: One day a professor arrived, holding a map. "Where is the castle?" he asked. "It should be here." = Bir gün elinde haritayla bir profesör geldi. “Kale nerede?” diye sordu. “Burada olmalı.”
+oku: The farmer looked at his walls, his barn, his well and his kitchen. "Everywhere," he said. = Çiftçi duvarlarına, ambarına, kuyusuna ve mutfağına baktı. “Her yerde,” dedi.
+oku: The professor was angry for an hour. Then he began to measure. = Profesör bir saat kızgın kaldı. Sonra ölçmeye başladı.
+oku: For three summers he walked from farm to farm, drawing stones. In a hen house he found a king's window. = Üç yaz boyunca taş çizerek çiftlik çiftlik dolaştı. Bir kümeste bir kralın penceresini buldu.
+oku: The castle in his book is complete. The one on the hill is grass. = Kitabındaki kale eksiksiz. Tepedeki ise çimen.
+oku: When it rains, the hens still look out through the window of a king. = Yağmur yağınca tavuklar hâlâ bir kralın penceresinden bakar.
+soz: barn = ambar, ahır
+soz: well = kuyu; iyi
+soz: measure = ölçmek
+soz: hen = tavuk
+soz: complete = eksiksiz, tam
+soz: from farm to farm = çiftlik çiftlik
+anlat: Yazma görevi: Tavuklardan birinin ağzından altı cümle yaz. Pencereden ne görüyor? En az iki ortaçlı yapı kullan.
+[dene]
+sec|Kale gerçekte nerede?|çevredeki çiftliklerde|gölün altında;müzede;başka ülkede|{Everywhere}
+sec|“Bir elma kaldı.” hangisidir?|{There is one apple left.}|{One apple stayed.};{One apple is remaining it.};{It left one apple.}|{left}
+sirala|“Ne kadar zaman kaldı?”|{How much time is left?}|{stays}|{be left}
+yaz|“Kuyu” sözcüğünü İngilizce yaz.|{well}||{w-e-l-l}
+dinle|{Then he began to measure.}|Sonra ölçmeye başladı.|Sonra kızmaya başladı.;Ölçmeyi bıraktı.;Önce ölçtü.|{began to}
+[test]
+sec|Profesörün öfkesi neden geçti?|Kalenin dağılmış ama yaşıyor olduğunu gördü.|Çiftçi özür diledi.;Para aldı.;Yanlış yere gelmişti.|yeniden kurdu
+sirala|“Bir hafta teyzemde kaldık.”|{We stayed with my aunt for a week.}|{remained}|{stay with}
+dinle|{Needing stones, he went up to the castle.}|Taş gerektiği için kaleye çıktı.|Kaleden taş attı.;Kaleye taş götürdü.;Kale için taş aradı.|ortaç: neden
+sec|Boşluğa ne gelir? {___ a map, he looked around.}|{Holding}|{Held of};{Hold};{Having hold}|aynı anda
+yaz|“Hazine” sözcüğünü İngilizce yaz.|{treasure}||{trea-sure}
+sec|Son cümle neden gülümsetir?|Kral penceresinden tavuk bakıyor.|Tavuklar konuşuyor.;Kral geri dönüyor.;Yağmur duruyor.|yüce + sıradan
+esle|“Kaldı”yı eşleştir.|otelde={stayed};kapalı={remained};bir tane={left};geride={left behind}||Dört “kaldı”
+sec|{from farm to farm} ne demektir?|çiftlik çiftlik|çiftlikten eve;çiftliğe karşı;iki çiftlik arası|{from ... to ...}
+
+@@
+sec|{___ in 1750, the bridge is still strong.}|{Built}|{Building};{Having build};{It built}|edilgen
+dinle|{I don't know whether he's coming.}|Gelip gelmediğini bilmiyorum.|Ne zaman geldiğini bilmiyorum.;Geldiğini biliyorum.;Nereye geldiğini bilmiyorum.|{whether}
+sirala|“Tören öğlen başlıyor.”|{The ceremony commences at noon.}|{on}|{at noon}
+sec|“iki fare” hangisidir?|{two mice}|{two mouses};{two mouse};{two mices}|ünlü değişir
+yaz|“Yüzyıl” sözcüğünü İngilizce yaz.|{century}||{cen-tu-ry}

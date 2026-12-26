@@ -1,0 +1,291 @@
+@ 1
+tablo: One step back|I mean;I say|şimdi;{I wish I knew.}|geçmiş;{I wish I had known.}|başkasına yakınma;{I wish you would listen.}|beceri, olanak;{I wish I could swim.}
+tablo: Three cousins of WISH|Pattern;Türkçe|{It's time we left.};Artık gitme vakti.|{I'd rather you stayed.};Kalmanı yeğlerim.|{as if he were the king};kralmış gibi
+anlat: Kendin için {I wish I would} denmez, çünkü kendi istencinden yakınamazsın; {I wish I could} dersin. Bir de küçük tartışma: Konuşurken {I wish I was}, özenli yazıda {I wish I were}. Aşağıdaki kuyu eski kafalıdır!
+yanlis: {I wish I would be taller.}|{I wish I were taller.}|Kendin için {would} yok
+yanlis: {It's time we leave.}|{It's time we left.}|Bir adım geri
+soz: coin = madeni para
+soz: strict = katı, kuralcı
+soz: grant = (dileği) yerine getirmek
+soz: correct = düzeltmek; doğru
+soz: centimetre = santimetre
+soz: grammar = dil bilgisi
+soz: I'd rather = yeğlerim
+orn: I wish I could play the piano. = Keşke piyano çalabilsem.
+orn: It's time you went to bed. = Artık yatma vaktin geldi.
+orn: I'd rather you didn't smoke here. = Burada sigara içmemenizi yeğlerim.
+kon: Well: Good evening. One coin, one wish. = İyi akşamlar. Bir para, bir dilek.
+kon: Ben: I wish I was taller. = Keşke daha uzun olsam.
+kon: Well: “Were”. = “Were” diyeceksin.
+kon: Ben: Sorry? = Efendim?
+kon: Well: “I wish I were taller.” Old wells are strict. = “I wish I were taller.” Eski kuyular kuralcıdır.
+kon: Ben: I wish I were taller! = Keşke daha uzun olsam!
+kon: Well: Granted. One centimetre. Next? = Kabul. Bir santim. Sıradaki?
+kon: Ben: I wish I had studied grammar at school! = Keşke okulda dil bilgisi çalışsaydım!
+kon: Well: That's the past. Wells don't do the past. = O geçmiş. Kuyular geçmişe bakmaz.
+kon: Ben: Then I wish you wouldn't correct me! = O zaman keşke beni düzeltmesen!
+kon: Well: Everybody wishes that. Good night. = Onu herkes diler. İyi geceler.
+[dene]
+sec|{I wish I ___ swim.}|{could}|{can};{would};{will}|beceri
+sec|Kuyu hangi dileği yerine getiremez?|geçmişle ilgili olanı|boyla ilgili olanı;parayla olanı;ilk dileği|{the past}
+[test]
+esle|Durumu kalıbıyla eşleştir.|şimdi={I wish I knew.};geçmiş={I wish I had known.};yakınma={I wish you would stop.};beceri={I wish I could fly.}||Dört keşke
+sirala|“Artık yatma vaktin geldi.”|{It is time you went to bed.}|{go}|bir adım geri
+sec|{I'd rather you ___ him.} (söylemeseydin / söyleme)|{didn't tell}|{don't tell};{won't tell};{not tell}|başka özne: geçmiş biçim
+
+@ 2
+tablo: How a mind sounds|Sign;Example|kendine soru;{Or was he?}|düzeltme;{No, he was careful.}|sayma;{the hat, the coat, the key}|yarım kalma;{If only she ...}
+tablo: Nearly the same sound|Word;Ses eşi|{sun};{son}|{flour};{flower}|{knight};{night}|{whole};{hole}
+anlat: Alt metni duymanın en kolay yolu, düşünceyi yüksek sesle konuşturmaktır. Aşağıda Theo kibarca konuşurken aklı ({Mind}) gerçeği söylüyor. Sonunda ikisi aynı şeyi söylemeye başlıyor!
+yanlis: {You'd tell me, isn't it?}|{You'd tell me, wouldn't you?}|Kuyruk soru yardımcı fiili yineler
+soz: knit = örmek (yün)
+soz: unique = eşsiz, tek
+soz: sleeve = kol, yen (giyside)
+soz: auntie = teyzeciğim, halacığım
+soz: flour = un
+soz: whole = bütün
+soz: mind = akıl, zihin
+orn: My aunt knitted me a jumper. = Teyzem bana kazak ördü.
+orn: I ate the whole cake. = Bütün pastayı yedim.
+orn: Every fingerprint is unique. = Her parmak izi eşsizdir.
+kon: Aunt Iris: I knitted it myself. Do you like it? = Kendim ördüm. Beğendin mi?
+kon: Theo: It's ... unique! = Bu ... eşsiz!
+kon: Mind: It has three sleeves. = Üç kolu var.
+kon: Aunt Iris: I wasn't sure about the colour. = Renginden emin olamadım.
+kon: Theo: It looks very warm. = Çok sıcak tutar gibi.
+kon: Mind: It's the colour of old soup. = Bayat çorba renginde.
+kon: Aunt Iris: You'd tell me if you didn't like it, wouldn't you? = Beğenmesen söylerdin, değil mi?
+kon: Theo: Of course! = Elbette!
+kon: Mind: Never. She sat by my bed for a week when I was ill. = Asla. Hastayken bir hafta yatağımın başında oturdu.
+kon: Theo: Auntie, what's the third sleeve for? = Teyzeciğim, üçüncü kol ne için?
+kon: Aunt Iris: For a friend, dear. In case you get lonely. = Bir dost için canım. Yalnız kalırsan diye.
+soz: in case = diye, olur da ... diye
+[dene]
+sec|Theo neden gerçeği söylemiyor?|Teyzesini sevdiği için|Korktuğu için;Unuttuğu için;Kazağı beğendiği için|{She sat by my bed}
+sec|{You'd come, ___?}|{wouldn't you}|{isn't it};{don't you};{hadn't you}|kuyruk soru
+[test]
+esle|Ses eşlerini eşleştir.|{sun}={son};{flour}={flower};{whole}={hole};{knight}={night}||Aynı ses
+sirala|“Teyzem bana kazak ördü.”|{My aunt knitted me a jumper.}|{knits}|{knit}
+sec|Alt metin nedir?|sözün altındaki asıl anlam|sayfanın altındaki yazı;oyunun sonu;çeviri|{subtext}
+
+@ 3
+tablo: From verb to noun|Verb;Noun|{suspect};{suspicion}|{deceive};{deception}|{flatter};{flattery}|{betray};{betrayal}
+tablo: What spies do|Verb;Türkçe|{spy on};gizlice gözetlemek|{listen in on};gizlice dinlemek|{see through};içyüzünü görmek|{give away};ele vermek
+anlat: {see through} “içinden görmek”tir: Birinin camdan yapılmış gibi yalanını görürsün. {I can see right through you!} (Senin içini görüyorum!) Aşağıdaki kraliçenin buna gereksinimi bile yok, perdenin ayakkabısı var.
+yanlis: {He pretended that to sleep.}|{He pretended to be asleep.}|{pretend to}
+yanlis: {It's against my conscious.}|{It's against my conscience.}|vicdan: {conscience}
+soz: betray = ihanet etmek, ele vermek
+soz: flattery = pohpohlama
+soz: curtain = perde
+soz: furniture = mobilya
+soz: Your Majesty = Majesteleri (seslenme)
+soz: see through = içyüzünü görmek
+soz: suspicious = kuşkulu, kuşku uyandıran
+orn: His shoes gave him away. = Ayakkabıları onu ele verdi.
+orn: Flattery will get you nowhere. = Pohpohlamak sana bir şey kazandırmaz.
+orn: She saw through his excuse at once. = Bahanesinin içyüzünü hemen gördü.
+kon: Queen: Is there anyone behind that curtain? = Şu perdenin arkasında kimse var mı?
+kon: Curtain: No, Your Majesty. = Hayır Majesteleri.
+kon: Queen: Curtains don't usually answer. = Perdeler genellikle yanıt vermez.
+kon: Curtain: I'm a very polite curtain. = Ben çok kibar bir perdeyim.
+kon: Queen: You're wearing large shoes. = Kocaman ayakkabıların var.
+kon: Curtain: They were a gift. = Armağandı.
+kon: Queen: Were you spying on me, Baxter? = Beni mi gözetliyordun Baxter?
+kon: Curtain: Not at all! I was pretending to be furniture. = Hiç de değil! Mobilya gibi davranıyordum.
+kon: Queen: Come out. There's soup. = Çık dışarı. Çorba var.
+kon: Curtain: ... What kind? = ... Ne çorbası?
+[dene]
+sec|{His voice gave him ___.}|{away}|{out};{in};{up}|ele verdi
+sec|Baxter en sonunda neden ortaya çıktı?|çorba için|korktuğu için;tacı almak için;perde düştüğü için|{What kind?}
+[test]
+esle|Fiili adıyla eşleştir.|{suspect}={suspicion};{deceive}={deception};{flatter}={flattery};{betray}={betrayal}||Söz ailesi
+sirala|“Ayakkabıları onu ele verdi.”|{His shoes gave him away.}|{out}|{give away}
+sec|{She pretended ___ asleep.}|{to be}|{being};{that she};{be}|{pretend to}
+
+@ 4
+tablo: One line, four meanings: {I know what you did.}|Basılan sözcük;Anlam|{I};başkası değil, ben biliyorum|{know};sanmıyorum, biliyorum|{you};o değil, sen|{did};söylediğini değil, yaptığını
+tablo: Backstage English|Phrase;Türkçe|{Break a leg!};Başarılar! (sahne öncesi)|{Once more, with feeling.};Bir daha, duyarak.|{Take five.};Beş dakika ara.
+anlat: Sahneye çıkana {Good luck!} demek uğursuz sayılır; onun yerine {Break a leg!} (Bacağını kır!) denir. Küçük rolün büyük oyuncusu Hugoʼyu dinle:
+yanlis: {I am thinking about it since a week.}|{I've been thinking about it for a week.}|{for} + süre
+soz: carriage = at arabası; vagon
+soz: servant = hizmetçi, uşak
+soz: role = rol
+soz: tear – tears = gözyaşı
+soz: feeling = duygu
+soz: get ready = hazırlamak, hazırlanmak
+soz: Break a leg! = Başarılar! (sahne)
+orn: She played three roles in one evening. = Bir akşamda üç rol oynadı.
+orn: There were tears in his eyes. = Gözlerinde yaş vardı.
+orn: Who got the table ready? = Masayı kim hazırladı?
+kon: Director: Hugo, you've got one line. = Hugo, tek bir repliğin var.
+kon: Hugo: “The carriage is ready.” I've been thinking about it for a week. = “Araba hazır.” Bir haftadır bunu düşünüyorum.
+kon: Director: Just say it. = Söyle gitsin.
+kon: Hugo: But who got it ready? Does he love the horse? = Ama onu kim hazırladı? Atı seviyor mu?
+kon: Director: Hugo. = Hugo.
+kon: Hugo: I wish I knew his name. = Keşke adını bilsem.
+kon: Director: He hasn't got a name. He's “Servant”. = Adı yok. O “Uşak”.
+kon: Hugo: Then nobody has ever asked him. ... “The carriage is ready.” = Demek ona kimse hiç sormamış. ... “Araba hazır.”
+kon: Director: ... Good heavens. I've got tears in my eyes about a carriage. = ... Aman Tanrım. Bir at arabası yüzünden gözlerim doldu.
+[dene]
+sec|{I know what YOU did.} neyi vurgular?|başkasını değil, seni|benim bildiğimi;yaptığın işi;geçmişi|basılan sözcük
+sec|Hugo tek repliği nasıl derinleştirdi?|Kişinin yaşamını düşündü.|Bağırarak söyledi.;Sözleri değiştirdi.;Atı getirdi.|{Nobody has ever asked him.}
+[test]
+sirala|“Gözlerinde yaş vardı.” (erkek)|{There were tears in his eyes.}|{was}|çoğul: {were}
+sec|Sahneye çıkacak arkadaşına ne dersin?|{Break a leg!}|{Good luck to your leg!};{Fall down!};{Take five!}|uğur sözü
+dinle|{I've been thinking about it for a week.}|Bir haftadır bunu düşünüyorum.|Bir hafta sonra düşüneceğim.;Geçen hafta düşündüm.;Bu hafta düşünme.|{have been -ing}
+
+@ 5
+tablo: What the dead king heard|Sound;Meaning|{a drop of water};sahne|{somebody stops breathing};suçluluk|{a chair falls};kaçış|{“You died very well.”};kanıt
+anlat: Aynı akşamı “ölen kralı” oynayan oyuncudan dinleyelim. Gözleri kapalı, ama kulakları açık. (Bu ders için yazıldı.)
+oku: I was the king who died. It is not a difficult part: you lie down and you close your eyes. = Ben ölen kraldım. Zor rol değildir: Yatar, gözlerini kaparsın.
+oku: The prince had given us twelve new lines. "Speak them gently," he said. = Prens bize on iki yeni dize vermişti. “Yumuşak söyleyin,” dedi.
+oku: But an actor can hear an audience with his eyes closed. = Ama oyuncu, gözleri kapalıyken seyirciyi duyar.
+oku: When the water touched my ear, somebody in the front row stopped breathing. = Su kulağıma değince ön sırada birinin soluğu kesildi.
+oku: I have played kings for twenty years, and nobody has ever believed me so much. = Yirmi yıldır kral oynarım, kimse bana hiç bu kadar inanmamıştı.
+oku: Then a chair fell, and there was shouting, and light, and feet. = Sonra bir sandalye düştü; bağrış, ışık, ayak sesleri.
+oku: I lay still. Nobody had told me that the play was over. = Kımıldamadan yattım. Oyunun bittiğini bana kimse söylememişti.
+oku: When I opened my eyes, the prince was looking at me. "Thank you," he said. "You died very well." = Gözlerimi açınca prens bana bakıyordu. “Teşekkür ederim,” dedi. “Çok güzel öldün.”
+oku: He looked like a man who wished he had been wrong. = Keşke yanılmış olsaydım diyen bir adama benziyordu.
+soz: part = rol; parça
+soz: gently = yumuşakça, incelikle
+soz: audience = seyirci
+soz: front row = ön sıra
+soz: breathe = solumak, nefes almak
+soz: lie still = kımıldamadan yatmak
+soz: be over = bitmek
+yanlis: {with his eyes closing}|{with his eyes closed}|{with} + ad + 3. biçim
+yanlis: {When the play is over yesterday}|{When the play was over yesterday}|{be over} zamana uyar
+orn: She can type with her eyes closed. = Gözleri kapalı yazabilir (klavyede).
+orn: The film is over. Let's go. = Film bitti. Gidelim.
+orn: Breathe slowly. = Yavaş soluk al.
+[dene]
+sec|Soluğu kesilen kimdi? (çıkarım)|kral, Hamletʼin amcası|Hamlet;Horatio;oyuncu|ön sırada
+sec|{He slept with the window ___.}|{open}|{opened up it};{opening it};{is open}|{with} + ad + durum
+[test]
+sirala|“Film bitti.”|{The film is over.}|{finish}|{be over}
+esle|Sesi anlamıyla eşleştir.|{water}=sahne;{no breath}=suçluluk;{a chair falls}=kaçış;{thank you}=kanıt||Gözü kapalı
+sec|Prens neden mutlu görünmüyor?|Doğru çıkmak acı veriyor.|Oyun kötüydü.;Oyuncu yaralandı.;Dizeler unutuldu.|{wished he had been wrong}
+
+@ 6
+tablo: Two princes, one story|Amleth;Hamlet|{acts};{thinks}|{pretends to be mad};{pretends ... or not?}|{wins};{hesitates}
+anlat: Hamlet yalnız İngiltereʼnin değil. Oyunu bavula koyup dünyayı dolaşan bir topluluk da oldu. Bir sınır kapısında geçen bu konuşma ders için yazıldı:
+kon: Officer: What's in the big box? = Büyük kutuda ne var?
+kon: Actor: Four swords, a crown and a skull. = Dört kılıç, bir taç, bir kafatası.
+kon: Officer: I beg your pardon? = Anlayamadım, ne dediniz?
+kon: Actor: We're actors. We're playing Hamlet tonight. = Biz oyuncuyuz. Bu akşam Hamletʼi oynuyoruz.
+kon: Officer: Is that the one with the ghost? = Hayaletli olan mı?
+kon: Actor: That's the one. = Ta kendisi.
+kon: Officer: My daughter's reading it at school. She says he thinks too much. = Kızım okulda onu okuyor. Çok düşündüğünü söylüyor.
+kon: Actor: And what do you say? = Siz ne diyorsunuz?
+kon: Officer: I'd rather he thought too much than too little. Welcome! = Az düşünmesindense çok düşünmesini yeğlerim. Hoş geldiniz!
+kon: Actor: Here: two tickets. One for you, one for your daughter. = Buyurun: iki bilet. Biri size, biri kızınıza.
+soz: sword = kılıç
+soz: skull = kafatası
+soz: I beg your pardon? = Efendim? Anlayamadım?
+soz: officer = görevli, memur; subay
+soz: border = sınır
+soz: too much = gereğinden çok
+soz: too little = gereğinden az
+yanlis: {I'd rather he thinks less.}|{I'd rather he thought less.}|Başka özne: geçmiş biçim
+orn: We crossed the border at night. = Sınırı gece geçtik.
+orn: You worry too much. = Gereğinden çok kaygılanıyorsun.
+orn: Is that the one with the dog? = Köpekli olan mı?
+kultur: Londraʼdaki Shakespeareʼs Globe tiyatrosu 23 Nisan 2014ʼte, yazarın 450. doğum yıl dönümünde bir topluluğu yola çıkardı. Amaç “Hamlet”i dünyanın her ülkesinde oynamaktı. İki yılda yaklaşık 310 bin kilometre gittiler, 190 kadar ülkede sahneye çıktılar. Tur, ölümünün 400. yılında, 23 Nisan 2016ʼda Londraʼda bitti.
+[dene]
+sec|Görevlinin tercihi nedir?|az yerine çok düşünmek|hiç düşünmemek;hızlı davranmak;susmak|{I'd rather}
+sec|Dünya turunun amacı neydi?|Hamletʼi her ülkede oynamak|en uzun oyunu yazmak;film çekmek;kitap satmak|2014–2016
+[test]
+sirala|“Gereğinden çok kaygılanıyorsun.”|{You worry too much.}|{many}|{too much}
+sec|{I beg your pardon?} ne işe yarar?|Yinelemesini istersin.|Dilenirsin.;Vedalaşırsın.;Kutlarsın.|kibar “efendim?”
+esle|İki prensi ayır.|{Amleth}=eyleme geçer;{Hamlet}=düşünür;{Saxo}=söylenceyi yazdı;{Shakespeare}=oyunu yazdı||Danimarka
+
+@ 7|Yazma|The last biscuit
+anlat: Büyük soruları krallar sorar, ama iç konuşma için taht gerekmez. Bir tabak yeter. Önce örneği oku: Konuşan kişi kaç kez fikrini değiştiriyor? (Ders için yazıldı.)
+oku: There is one biscuit left. = Bir bisküvi kaldı.
+oku: I could eat it. Nobody would know. Nobody except me, and I am not a reliable witness. = Yiyebilirim. Kimse bilmez. Benden başka kimse, ben de güvenilir tanık değilim.
+oku: But whose is it? I had four. He had three. Or did I have five? = Ama kimin? Ben dört yedim. O üç. Yoksa ben beş mi yedim?
+oku: If I break it in two, one half will be bigger. Then I shall have to choose again. = İkiye bölersem biri daha büyük olur. O zaman yine seçmek zorunda kalırım.
+oku: He is asleep. He got up at five this morning to repair my car. = O uyuyor. Bu sabah arabamı onarmak için beşte kalktı.
+oku: My car. In the rain. = Benim arabamı. Yağmurda.
+oku: I wish I hadn't started thinking about this. = Keşke bunu düşünmeye hiç başlamasaydım.
+oku: I'll put it on his plate and write: "This one is yours." = Tabağına koyup şöyle yazacağım: “Bu senin.”
+oku: Though perhaps, if I took just one small corner ... = Gerçi belki, yalnızca küçük bir köşesini alsam ...
+soz: biscuit = bisküvi
+soz: except = -den başka, dışında
+soz: reliable = güvenilir
+soz: witness = tanık
+soz: repair = onarmak
+soz: plate = tabak
+soz: choose – chose = seçmek
+soz: though = gerçi, yine de
+tablo: How the mind walks|Step;Example|durum;{There is one biscuit left.}|olanak;{I could eat it.}|itiraz;{But whose is it?}|kuşku;{Or did I have five?}|dönüm;{In the rain.}|karar;{I'll put it on his plate.}|kırılma;{Though perhaps ...}
+anlat: Dönüm noktası iki sözcük: {In the rain.} Konuşan kişi kendine öğüt vermez, bir görüntü anımsar ve görüntü kararı verir. Son satır da onu insan yapar: Karar verilmiştir, ama el hâlâ tabaktadır!
+yanlis: {There is left one biscuit.}|{There is one biscuit left.}|{left} addan sonra
+yanlis: {I wish I didn't start yesterday.}|{I wish I hadn't started yesterday.}|geçmiş pişmanlık
+orn: Everybody came except Tom. = Tomʼdan başka herkes geldi.
+orn: He is the most reliable person I know. = Tanıdığım en güvenilir kişi odur.
+anlat: Yazma görevi: Küçük bir ikilem seç: son dilim, açık kapı, okunmamış mesaj. Yedi adımla bir iç konuşma yaz. Ne düşündüğünü değil, düşüncenin nasıl yürüdüğünü göster. Dokuz-on cümle.
+[dene]
+sec|Kararı ne değiştirdi?|yağmurda onarılan araba|bisküvinin boyu;tanık korkusu;saat|{In the rain.}
+sec|“Bir bisküvi kaldı.” hangisidir?|{There is one biscuit left.}|{One biscuit is staying.};{It is left a biscuit.};{There left one biscuit.}|{left} sonda
+dinle|{Nobody except me knew it.}|Bunu benden başka kimse bilmiyordu.|Bunu ben de bilmiyordum.;Beni kimse tanımıyordu.;Herkes bunu biliyordu.|{except}
+sirala|“Tomʼdan başka herkes geldi.”|{Everybody came except Tom.}|{accept}|{except} dışında
+yaz|“Tanık” sözcüğünü İngilizce yaz.|{witness}||{wit-ness}
+[test]
+sec|Son cümle konuşan kişiyi neden sevimli yapar?|İyi karardan sonra bile canı çekiyor.|Çok dürüsttür.;Kimseyi sevmez.;Bisküviyi atar.|{just one small corner}
+esle|Adımı örneğiyle eşleştir.|olanak={I could eat it.};itiraz={But whose is it?};kuşku={Or did I have five?};karar={I'll put it on his plate.}||Zihnin yürüyüşü
+dinle|{Or did I have five?}|Yoksa ben beş mi yedim?|Bende beş tane mi var?;Beşte mi kalktım?;Beş kişi miydik?|{have} yemek
+sirala|“Tanıdığım en güvenilir kişi odur.” (erkek)|{He is the most reliable person I know.}|{more}|üstünlük
+yaz|“Güvenilir” sözcüğünü İngilizce yaz.|{reliable}||{re-li-a-ble}
+sec|{I wish I ___ started.}|{hadn't}|{haven't};{don't};{wouldn't}|geçmiş
+sec|{Though perhaps ...} ne yapar?|kararı yeniden sarsar|konuyu kapatır;özür diler;zamanı söyler|gerçi belki
+sec|İç konuşmada üç noktanın işi nedir?|düşünceyi yarım bırakmak|liste yapmak;alıntı açmak;bağırmak|zihin sürer
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özeti oku. Sonra {I know what you did.} cümlesini dört ayrı vurguyla yüksek sesle söyle.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Keşke yapabilsem;{I wish I could}|Keşke yapmasaydım;{I wish I hadn't}|Kalmanı yeğlerim;{I'd rather you stayed}|Gitme vakti;{It's time we left}|Ele vermek;{give away}|İçyüzünü görmek;{see through}|-den başka;{except}
+anlat: Çeviri tuzağı: Türkçedeki “oyun” dört kapı açar. Tiyatro oyunu {play}, kurallı oyun ve maç {game}, oyunculuk {acting}, birine edilen oyun {trick}. “Bana oyun oynadı!” {He played a trick on me!} “Çok iyi oyun çıkardı” (sahnede) {Her acting was excellent}.
+yanlis: “Bana oyun oynadılar.” = {They played me a game.}|“Bana oyun oynadılar.” = {They played a trick on me.}|aldatmak: {trick}
+orn: We saw a play at the open-air theatre. = Açık hava tiyatrosunda bir oyun izledik.
+orn: Chess is my favourite game. = Satranç en sevdiğim oyundur.
+orn: Is this a trick? = Bu bir oyun mu (aldatmaca mı)?
+soz: acting = oyunculuk
+soz: play a trick on = oyun oynamak, aldatmak
+oku: The prompter = Suflör
+oku: For thirty years Mr Finch sat in a small box under the stage and whispered. = Otuz yıl boyunca Bay Finch sahnenin altındaki küçük bir kutuda oturup fısıldadı.
+oku: He knew every play by heart. When an actor forgot a line, the audience never noticed. = Her oyunu ezbere bilirdi. Bir oyuncu repliğini unutunca seyirci hiç fark etmezdi.
+oku: Nobody had ever seen his face. "That's the job," he used to say. = Yüzünü kimse görmemişti. “İş bu,” derdi.
+oku: On his last night, the great actress Vera Lorne stopped in the middle of a speech. = Son gecesinde büyük oyuncu Vera Lorne bir konuşmanın ortasında durdu.
+oku: Mr Finch whispered the line. She did not move. He whispered it again, louder. = Bay Finch repliği fısıldadı. Kadın kımıldamadı. Yine fısıldadı, daha yüksek.
+oku: "I'm sorry," she said to the audience, "I can't hear him. Would you come up here, Mr Finch?" = “Özür dilerim,” dedi seyirciye, “onu duyamıyorum. Buraya çıkar mısınız Bay Finch?”
+oku: He came up, blinking in the light, and said the line: "And who has helped us all this time, and never said a word?" = Işıkta gözlerini kırpıştırarak çıktı ve repliği söyledi: “Peki bunca zaman bize kim yardım etti de tek söz etmedi?”
+oku: She had not forgotten anything. = Kadın hiçbir şeyi unutmamıştı.
+soz: prompter = suflör
+soz: by heart = ezbere
+soz: actress = kadın oyuncu
+soz: in the middle of = ortasında
+soz: speech = konuşma, söylev
+soz: blink = göz kırpmak
+anlat: Yazma görevi: Alkış başladığında Bay Finchʼin aklından ne geçti? Yedi cümlelik bir iç konuşma yaz: soru, düzeltme, anı, karar.
+[dene]
+sec|Vera Lorne neden durdu?|Suflörü sahneye çıkarmak için|Repliği unuttuğu için;Hasta olduğu için;Işık söndüğü için|{She had not forgotten anything.}
+sec|“Bana oyun oynadı!” (aldattı) hangisidir?|{He played a trick on me!}|{He played a game me!};{He acted a play on me!};{He made me a play!}|{trick}
+sirala|“Her oyunu ezbere bilirdi.” (erkek)|{He knew every play by heart.}|{game}|{by heart}
+yaz|“Ezbere” sözünü İngilizce yaz.|{by heart}||iki sözcük
+dinle|{I'd rather you stayed.}|Kalmanı yeğlerim.|Kalmayı yeğledin.;Kaldığına sevindim.;Kalsan iyi olurdu demiştim.|{I'd rather you}
+[test]
+sec|Replik öykünün sonunda kimi anlatıyor?|Bay Finchʼin kendisini|seyirciyi;kraliçeyi;yazarı|bunca zaman yardım eden
+sirala|“Satranç en sevdiğim oyundur.”|{Chess is my favourite game.}|{play}|kurallı oyun
+dinle|{She saw through his excuse.}|Bahanesinin içyüzünü gördü.|Bahanesine inandı.;Bahane uydurdu.;Bahaneyi duymadı.|{see through}
+sec|Boşluğa ne gelir? {It's time we ___ home.}|{went}|{go};{going};{will go}|bir adım geri
+yaz|“Perde” sözcüğünü İngilizce yaz.|{curtain}||{cur-tain}
+sec|{with his eyes closed} ne demektir?|gözleri kapalı|gözlerini kapatarak kaçtı;gözü kör;gözlüğüyle|durum
+esle|“Oyun”u eşleştir.|tiyatro={play};satranç={game};oyunculuk={acting};aldatmaca={trick}||Dört oyun
+sec|Suflörün “İş bu” sözü nasıl bir insanı gösterir?|alçakgönüllü|kibirli;tembel;kıskanç|görünmeyen emek
+
+@@
+sec|{I wish I ___ the piano.} (çalabilsem)|{could play}|{can play};{would play};{will play}|beceri
+dinle|{I beg your pardon?}|Efendim, anlayamadım?|Dileğiniz nedir?;Beni bağışlamayın.;Kim yalvarıyor?|yineleme isteği
+sirala|“Artık gitme vaktimiz geldi.”|{It is time we left.}|{leave}|bir adım geri
+sec|{My boots gave me ___.}|{away}|{off me};{over it};{through}|ele vermek
+yaz|“Seyirci” sözcüğünü İngilizce yaz.|{audience}||{au-di-ence}

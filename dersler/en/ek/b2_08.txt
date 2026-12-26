@@ -1,0 +1,298 @@
+@ 1
+tablo: Long and light|Long;Light|{the man who is standing there};{the man standing there}|{the cake which was made by Ann};{the cake made by Ann}|{the first person who arrived};{the first to arrive}|{something that I can read};{something to read}
+tablo: Newspaper English|Headline;Full sentence|{BRIDGE CLOSED};{A bridge has been closed.}|{DOG FOUND IN TREE};{A dog has been found in a tree.}
+anlat: Gazete başlıkları kısaltmanın şampiyonudur: {is, was, has been, a, the} hepsi düşer. Sonuç kimi zaman bilmecedir. Bir haber odasına girelim.
+yanlis: {the letters writing in prison}|{the letters written in prison}|Yazılan: 3. biçim
+yanlis: {the first arriving person}|{the first person to arrive}|sıra sözü + {to}
+soz: headline = manşet, haber başlığı
+soz: intern = stajyer
+soz: bite – bit – bitten = ısırmak
+soz: statue = heykel
+soz: argument = tartışma; sav
+soz: serious = ciddi
+soz: take one's time = acele etmemek
+orn: The girl sitting next to me is my cousin. = Yanımda oturan kız kuzenim.
+orn: Bread baked at home smells better. = Evde pişirilen ekmek daha güzel kokar.
+orn: Take your time. We're not in a hurry. = Acele etme. Acelemiz yok.
+kon: Editor: Read me today's headlines. = Bana bugünün başlıklarını oku.
+kon: Intern: “Dog bitten by man in park.” = “Parkta köpek adam tarafından ısırıldı.”
+kon: Editor: Are you sure? = Emin misin?
+kon: Intern: He was very hungry. Next: “Woman seen talking to statue.” = Çok açmış. Sıradaki: “Heykelle konuşan kadın görüldü.”
+kon: Editor: And? = Ee?
+kon: Intern: “Statue wins argument.” = “Tartışmayı heykel kazandı.”
+kon: Editor: Haven't we got anything serious? = Ciddi bir şeyimiz yok mu?
+kon: Intern: “Bridge begun in 1920 opened yesterday.” = “1920ʼde başlanan köprü dün açıldı.”
+kon: Editor: They took their time. = Hiç acele etmemişler.
+[dene]
+sec|{the bridge ___ in 1820} (yapılan)|{built}|{building};{was built it};{build}|edilgen
+sec|{the last person ___}|{to leave}|{leaving it};{leave};{left it}|sıra sözü
+[test]
+sirala|“Evde pişirilen ekmek daha güzel kokar.”|{Bread baked at home smells better.}|{baking}|3. biçim
+esle|Uzunu kısasıyla eşleştir.|{who is waiting}={waiting};{which was stolen}={stolen};{that I can drink}={to drink};{who arrived first}={the first to arrive}||Kısaltma
+sec|{DOG FOUND IN TREE} başlığında ne düşmüş?|{a, has been, a}|{dog};{tree};{found}|küçük sözcükler
+
+@ 2
+tablo: Build a conceit: friendship is a library card|Step;Sentence|ilk bakış;{You can borrow without paying.}|kural;{But you must bring things back.}|zaman;{Leave it for years, and it still has your name on it.}|sonuç;{Nobody can use it for you.}
+anlat: İyi {conceit} her adımda yeni bir benzerlik bulur; kötüsü ilk adımda biter. Percyʼnin sevgilisine kurduğu benzetme önce tökezliyor, sonra kaynamaya başlıyor.
+yanlis: {You are like as a kettle.}|{You are like a kettle.}|{like} yeter
+yanlis: {He compared me with to a kettle.}|{He compared me to a kettle.}|benzetmek: {compare to}
+soz: kettle = çaydanlık, su ısıtıcı
+soz: toaster = ekmek kızartıcı
+soz: whenever = ne zaman ... -se
+soz: compare to = -e benzetmek
+soz: careless = dikkatsiz
+soz: rather = oldukça; daha çok
+soz: Go on. = Devam et.
+orn: Whenever I see the sea, I think of her. = Ne zaman denizi görsem onu düşünürüm.
+orn: She compared the city to a sleeping cat. = Kenti uyuyan bir kediye benzetti.
+orn: It's rather cold today. = Bugün oldukça soğuk.
+kon: Percy: My love, you are like a ... kettle. = Sevgilim, sen bir ... çaydanlık gibisin.
+kon: Violet: A kettle? = Çaydanlık mı?
+kon: Percy: You're quiet at first. Then you sing. = Önce sessizsin. Sonra şarkı söylersin.
+kon: Violet: Go on. = Devam et.
+kon: Percy: And whenever you sing, somebody gets a cup of tea. = Ve ne zaman şarkı söylesen birine bir fincan çay düşer.
+kon: Violet: That's rather sweet. = Bu oldukça tatlı.
+kon: Percy: And if I'm careless ... = Dikkatsiz olursam da ...
+kon: Violet: Careful, Percy. = Dikkat et Percy.
+kon: Percy: ... I learn something. = ... bir şey öğrenirim.
+kon: Violet: Who else have you compared to a kettle? = Başka kimi çaydanlığa benzettin?
+kon: Percy: Nobody! The others were all toasters. = Hiç kimseyi! Ötekilerin hepsi ekmek kızartıcıydı.
+[dene]
+sec|İyi bir {conceit} nasıl ilerler?|Her adımda yeni bir benzerlik bulur.|Tek sözcükle biter.;Karşıtını söyler.;Uyakla kurulur.|adım adım
+sec|{___ it rains, he sings.}|{Whenever}|{Whoever};{However};{Whatever}|ne zaman ... -se
+[test]
+sirala|“Kenti uyuyan bir kediye benzetti.” (kadın)|{She compared the city to a sleeping cat.}|{like}|{compare to}
+sec|“Arkadaşlık bir kütüphane kartıdır”: hangi adım uyar?|{You must bring things back.}|{It has four wheels.};{It is made of glass.};{It barks at night.}|ödünç – geri verme
+esle|Çaydanlığın özelliğini sevgiliyle eşleştir.|{quiet at first}=önce sessiz;{it sings}=sonra coşar;{a cup of tea}=iyilik yapar;{hot}=dikkat ister||Percyʼnin benzetmesi
+
+@ 3
+tablo: Four ways to be alone|Word;Feeling|{alone};yansız: yanında kimse yok|{lonely};üzgün: birini özlüyor|{solitude};huzurlu: seçilmiş yalnızlık|{isolated};kopuk: ulaşmak zor
+tablo: Old roots, new roots|Germen;Latin|{short};{brief}|{everlasting};{eternal}|{mankind};{humanity}
+anlat: Acısı olan birine ne denir? İngilizcede kalıplar çoktur: {I'm so sorry for your loss.} (Başın sağ olsun.) Ama en doğru söz kimi kez “ne diyeceğimi bilmiyorum”dur. Ruth bunu Paulʼdan öğreniyor, ya da tersi.
+yanlis: {I live lonely.} (tek başıma)|{I live alone.}|durum: {alone}
+yanlis: {an alone man}|{a lonely man}|{alone} addan önce gelmez
+soz: solitude = huzurlu yalnızlık
+soz: isolated = kopuk, yalıtılmış
+soz: everlasting = sonsuza dek süren
+soz: heal = iyileşmek, iyileştirmek
+soz: loss = kayıp, yitim
+soz: wash the dishes = bulaşık yıkamak
+soz: I'm so sorry for your loss. = Başınız sağ olsun.
+orn: He lives alone, but he isn't lonely. = Yalnız yaşıyor ama yalnızlık çekmiyor.
+orn: She enjoys the solitude of early mornings. = Sabah erkenin huzurlu yalnızlığını sever.
+orn: The cut healed in a week. = Kesik bir haftada iyileşti.
+kon: Ruth: Martin's dog has died. I don't know what to say to him. = Martinʼin köpeği öldü. Ona ne diyeceğimi bilmiyorum.
+kon: Paul: Then say that. = O zaman bunu söyle.
+kon: Ruth: Say what? = Neyi?
+kon: Paul: “I don't know what to say.” = “Ne diyeceğimi bilmiyorum.”
+kon: Ruth: That isn't much comfort. = Bu pek avuntu değil.
+kon: Paul: When my grandmother died, forty people told me that time heals. = Ninem öldüğünde kırk kişi bana zamanın iyileştirdiğini söyledi.
+kon: Ruth: And? = Ee?
+kon: Paul: One person brought soup and washed the dishes. = Bir kişi çorba getirip bulaşıkları yıkadı.
+kon: Ruth: Who? = Kim?
+kon: Paul: You. = Sen.
+kon: Ruth: ... I didn't know what to say. = ... Ne diyeceğimi bilmiyordum.
+[dene]
+sec|Huzurlu, seçilmiş yalnızlık hangisidir?|{solitude}|{loneliness};{isolation};{loss}|sabah erken
+sec|Paul için en iyi avuntu neydi?|sözsüz bir yardım|uzun bir mektup;kırk ziyaret;bir şiir|{soup, dishes}
+[test]
+esle|Sözcüğü duygusuyla eşleştir.|{alone}=yansız;{lonely}=üzgün;{solitude}=huzurlu;{isolated}=kopuk||Yalnızlık
+sirala|“Kesik bir haftada iyileşti.”|{The cut healed in a week.}|{heals}|{heal}
+sec|“Başın sağ olsun.” hangisidir?|{I'm so sorry for your loss.}|{I'm sorry, you lost.};{Your head be well.};{Lose no time.}|kalıp
+
+@ 4
+tablo: Gentle questions|Question;Türkçe|{What do you mean by ...?};... ile ne demek istiyorsun?|{How do you know?};Nereden biliyorsun?|{Does that always work?};Bu hep işe yarar mı?|{What would happen if ...?};... olsa ne olurdu?
+tablo: Giving in with style|Phrase;Türkçe|{Fair point.};Haklısın.|{I hadn't thought of that.};Bunu düşünmemiştim.|{You've got me there.};Beni yakaladın.|{I stand corrected.};Düzeltmeyi kabul ediyorum.
+anlat: “Yalnız kalmak isteyenler kulübü” olabilir mi? Sözün kendisi çelişkidir; bu tür şakaya {paradox} (paradoks) denir. Kapıdaki ziyaretçi yalnız soru soruyor, kulüp kendi kendini açıklıyor.
+yanlis: {What do you mean with that?}|{What do you mean by that?}|{mean by}
+yanlis: {How many member are there?}|{How many members are there?}|{how many} + çoğul
+soz: club = kulüp
+soz: member = üye
+soz: separate = ayrı; ayırmak
+soz: hall = salon; koridor
+soz: serve = ikram etmek; hizmet etmek
+soz: secretary = sekreter
+soz: rude = kaba
+soz: I stand corrected. = Yanılmışım, doğru söylüyorsun.
+orn: We sat at separate tables. = Ayrı masalarda oturduk.
+orn: Lunch is served at one. = Öğle yemeği birde verilir.
+orn: I stand corrected: it was Tuesday. = Yanılmışım: Salıydı.
+kon: Visitor: Is this the Club for People Who Want to Be Alone? = Yalnız Kalmak İsteyenler Kulübü burası mı?
+kon: Secretary: It is. We meet every Tuesday. = Burası. Her salı toplanırız.
+kon: Visitor: You meet? = Toplanır mısınız?
+kon: Secretary: We sit in separate corners. = Ayrı köşelerde otururuz.
+kon: Visitor: Do you talk? = Konuşur musunuz?
+kon: Secretary: Only about how nice it is not to talk. = Yalnızca konuşmamanın ne güzel olduğunu.
+kon: Visitor: How many members are there? = Kaç üye var?
+kon: Secretary: Two hundred. We're looking for a bigger hall. = İki yüz. Daha büyük bir salon arıyoruz.
+kon: Visitor: ... Do you serve tea? = ... Çay ikram ediyor musunuz?
+kon: Secretary: Of course. We're alone, not rude. = Elbette. Yalnızız, kaba değiliz.
+[dene]
+sec|Kulübün paradoksu nedir?|Yalnız kalmak için birlikte toplanıyorlar.|Çay vermiyorlar.;Salon çok büyük.;Üyeleri yok.|{We meet}
+sec|{What do you mean ___ “alone”?}|{by}|{with};{from};{at}|{mean by}
+[test]
+sirala|“Bunu düşünmemiştim.”|{I had not thought of that.}|{think}|{had thought}
+esle|Sözü Türkçesiyle eşleştir.|{Fair point.}=Haklısın.;{You've got me there.}=Beni yakaladın.;{I stand corrected.}=Yanılmışım.;{I hadn't thought of that.}=Bunu düşünmemiştim.||Zarif kabul
+dinle|{We sat at separate tables.}|Ayrı masalarda oturduk.|Masaları ayırdık.;Aynı masada oturduk.;Masa ayırttık.|{separate}
+
+@ 5
+tablo: The bell had a grammar|Strokes;Who?|{nine};erkek|{six};kadın|{three};çocuk
+anlat: Birçok İngiliz köyünde çan, ölenin kim olduğunu vuruş sayısıyla söylerdi; ardından yaşı kadar vuruş gelirdi. Aynı kışı çanı çalandan dinleyelim. (Bu ders için yazıldı, kişiler düşseldir.)
+oku: I rang the bell of our church for twenty-two years. = Yirmi iki yıl kilisemizin çanını ben çaldım.
+oku: People think a bell-ringer knows everything. I knew only how many times to pull the rope. = İnsanlar çancının her şeyi bildiğini sanır. Ben yalnızca ipi kaç kez çekeceğimi bilirdim.
+oku: That winter I hardly slept. My arms learned the news before my ears did. = O kış güçlükle uyudum. Haberi kollarım kulaklarımdan önce öğreniyordu.
+oku: Across the street a candle burned in a sick man's window. Somebody there was writing. = Sokağın karşısında hasta bir adamın penceresinde mum yanıyordu. Orada biri yazıyordu.
+oku: I used to think: at least one person is awake with me. = Şöyle düşünürdüm: En azından benimle uyanık olan biri var.
+oku: In spring a thin man came to the church and looked at the rope for a long time. = Baharda zayıf bir adam kiliseye gelip uzun uzun ipe baktı.
+oku: He asked whether it was heavy. "Not the rope," I said. = Ağır olup olmadığını sordu. “İp değil,” dedim.
+oku: He nodded, and that night the candle burned again. = Başını salladı, o gece mum yine yandı.
+soz: pull = çekmek
+soz: rope = ip, halat
+soz: stroke = vuruş
+soz: hardly = güçlükle, neredeyse hiç
+soz: at least = en azından
+soz: nod = başıyla onaylamak
+soz: thin = zayıf, ince
+soz: awake = uyanık
+yanlis: {I hard slept.}|{I hardly slept.}|“neredeyse hiç”: {hardly}
+yanlis: {He asked was it heavy.}|{He asked whether it was heavy.}|dolaylı soru düz sıra
+orn: I can hardly hear you. = Seni güçlükle duyuyorum.
+orn: At least it isn't raining. = En azından yağmur yağmıyor.
+orn: Pull the door, don't push it. = Kapıyı çek, itme.
+[dene]
+sec|{Not the rope} sözündeki alt metin nedir?|Ağır olan, taşıdığı haberler.|İp yenidir.;Çan küçüktür.;Adam güçsüzdür.|söylenmeyen
+sec|{I ___ know him.} (neredeyse hiç)|{hardly}|{hard};{harder};{hardest}|{hardly}
+[test]
+sirala|“En azından yağmur yağmıyor.”|{At least it is not raining.}|{last}|{at least}
+sec|Mum ile çan arasındaki bağ nedir?|İkisi de uyanık iki yalnızı birleştirir.|İkisi de kilisededir.;İkisi de söner.;İkisini de aynı kişi yapmıştır.|{awake with me}
+dinle|{I can hardly hear you.}|Seni güçlükle duyuyorum.|Seni çok iyi duyuyorum.;Beni duymuyorsun.;Zor bir şey duydum.|{hardly}
+
+@ 6
+tablo: Three signs, one sentence each|Sign;Heard in Donne's prose|konuşma sesi;{No man is an island}|mantık;{every man is a piece of the continent}|şaşırtan resim;{the bell}
+anlat: Donneʼun heykeli bugün Londraʼda, Aziz Paul Katedraliʼndedir. Heykelin önünde bir çocukla rehber (bu konuşma ders için yazıldı):
+kon: Child: Why is that man wearing a sheet? = O adam neden çarşaf giymiş?
+kon: Guide: They say he posed for it like that. He's John Donne, the poet. = Öyle poz verdiği söylenir. O, şair John Donne.
+kon: Child: Was he a ghost? = Hayalet miydi?
+kon: Guide: No, but he had a strange sense of humour. = Hayır, ama tuhaf bir mizah anlayışı vardı.
+kon: Child: What are those dark marks at the bottom? = Alttaki şu koyu izler ne?
+kon: Guide: Fire. In 1666 the old cathedral burned down. He came through it. = Yangın. 1666ʼda eski katedral yandı. O sağ çıktı.
+kon: Child: In a sheet?! = Çarşafla mı?!
+kon: Guide: In stone. = Taştan.
+kon: Child: So he was an island after all! = Demek sonunda bir adaymış!
+kon: Guide: ... Do you know, nobody has ever said that to me before. = ... Biliyor musun, bunu bana daha önce kimse söylemedi.
+soz: sheet = çarşaf; kâğıt yaprağı
+soz: pose = poz vermek
+soz: sense of humour = mizah anlayışı
+soz: mark = iz, leke; not
+soz: cathedral = katedral
+soz: burn down = yanıp kül olmak
+soz: come through = sağ çıkmak
+soz: after all = sonuçta, ne de olsa
+yanlis: {The house burned down itself.}|{The house burned down.}|kendiliğinden, nesnesiz
+orn: He has a great sense of humour. = Harika bir mizah anlayışı var.
+orn: Don't be angry with him. He's only a child, after all. = Ona kızma. Ne de olsa çocuk.
+orn: The old theatre burned down in 1910. = Eski tiyatro 1910ʼda yandı.
+kultur: Heykeli Nicholas Stone yaptı: Donne kefene sarılı, bir vazonun üstünde ayakta durur. 1666ʼdaki Büyük Yangınʼda eski katedral yıkıldı, heykel ise molozun içinden neredeyse bütün çıktı. Katedralin yangın öncesinden kalan tek eksiksiz anıtıdır; altındaki yanık izleri bugün de görülür.
+[dene]
+sec|Donneʼun heykeli hangi olaydan sağ çıktı?|1666 yangınından|depremden;selden;savaştan|{Great Fire}
+sec|Çocuğun “ada” sözü neden zekice?|Donneʼun ünlü sözünü ters çeviriyor.|Heykel denizdedir.;Londra adadır.;Heykel küçüktür.|{No man is an island}
+[test]
+sirala|“Eski tiyatro 1910ʼda yandı.”|{The old theatre burned down in 1910.}|{off}|{burn down}
+esle|İşareti örneğiyle eşleştir.|konuşma sesi={No man is an island};mantık={a piece of the continent};resim={the bell};mizah={a man in a sheet}||Donne
+sec|{after all} ne demektir?|ne de olsa|her şeyden önce;hepsinden sonra gelen;hiçbir zaman|kalıp
+
+@ 7|Dinleme|Is anybody there?
+anlat: Telsiz konuşması: Ada görevlisi Isla dokuz gündür kimseyle konuşmadı. Telsizde söz bitince {over} (tamam) denir. Metne bakmadan dinle: Isla ne istiyor? (Ders için yazıldı.)
+kon: Isla: This is Skerry Island. Is anybody there? Over. = Burası Skerry Adası. Orada kimse var mı? Tamam.
+kon: Captain Boyd: Good evening, Skerry Island. This is the fishing boat Marigold. Over. = İyi akşamlar Skerry Adası. Burası balıkçı teknesi Marigold. Tamam.
+kon: Isla: Thank goodness! I haven't spoken to anyone for nine days. Over. = Çok şükür! Dokuz gündür kimseyle konuşmadım. Tamam.
+kon: Captain Boyd: Are you in trouble? Over. = Başınız dertte mi? Tamam.
+kon: Isla: No, no. I count birds. Four thousand and eleven so far. I just wanted to hear a voice. Over. = Hayır, hayır. Kuş sayıyorum. Şimdiye dek dört bin on bir. Yalnızca bir ses duymak istedim. Tamam.
+kon: Captain Boyd: What would you like to hear? Over. = Ne duymak istersiniz? Tamam.
+kon: Isla: Anything. What did you have for lunch? Over. = Ne olursa. Öğle yemeğinde ne yediniz? Tamam.
+kon: Captain Boyd: Carrot soup. Too much salt. My brother made it. Over. = Havuç çorbası. Tuzu fazla. Kardeşim yaptı. Tamam.
+kon: Isla: That's the best thing I've heard all week. Over. = Bütün hafta duyduğum en güzel şey bu. Tamam.
+kon: Captain Boyd: Same time tomorrow? He's threatening to make a pie. Over. = Yarın aynı saatte mi? Börek yapmakla tehdit ediyor. Tamam.
+kon: Isla: Same time tomorrow. Over and out. = Yarın aynı saatte. Tamam ve kapatıyorum.
+kon: Captain Boyd: Nobody says that, you know. It's either “over” or “out”. = Kimse öyle demez aslında. Ya “tamam” denir ya “kapatıyorum”.
+kon: Isla: Then I'll only say “over”. = O zaman ben yalnızca “tamam” derim.
+soz: over = (telsizde) tamam; üstünde; bitmiş
+soz: so far = şimdiye dek
+soz: in trouble = başı dertte
+soz: Thank goodness! = Çok şükür!
+soz: threaten = tehdit etmek
+soz: pie = börek, turta
+soz: either ... or = ya ... ya
+soz: carrot = havuç|foto/1f955
+soz: voice = ses (insan)
+tablo: Radio words|Word;Meaning|{over};sözüm bitti, sıra sende|{out};konuşma bitti|{Do you read me?};Beni duyuyor musun?|{loud and clear};gayet iyi
+anlat: {over} “sıra sende”, {out} “bitti” demektir; ikisini birlikte söylemek mantıksızdır, filmler sever! Isla son sözünde {out} demeyi reddediyor: Konuşma bitmesin. Bütün duygu bir telsiz kuralının içinde.
+yanlis: {I didn't speak to anyone since nine days.}|{I haven't spoken to anyone for nine days.}|bugüne süren: {have} + {for}
+yanlis: {either tea and coffee}|{either tea or coffee}|{either ... or}
+orn: Do you read me? – Loud and clear. = Beni duyuyor musun? – Gayet iyi.
+orn: So far, so good. = Şimdilik her şey yolunda.
+[dene]
+sec|Isla neden çağrı yaptı?|bir insan sesi duymak için|başı dertte olduğu için;yemek istediği için;yolunu yitirdiği için|{to hear a voice}
+sec|Isla neden {out} demek istemiyor?|Konuşma bitsin istemiyor.|Sözcüğü bilmiyor.;Kuralı sevmiyor.;Pil az.|{out} = bitti
+dinle|{So far, so good.}|Şimdilik her şey yolunda.|Çok uzak, çok güzel.;Uzakta kaldık.;Artık iyi değil.|deyim
+sirala|“Dokuz gündür kimseyle konuşmadım.”|{I have not spoken to anyone for nine days.}|{since}|{for} + süre
+yaz|“Havuç” sözcüğünü İngilizce yaz.|{carrot}||{car-rot}
+[test]
+sec|Kaptanın önerisi neydi?|yarın aynı saatte konuşmak|adaya gelmek;kuş saymak;çorba göndermek|{Same time tomorrow?}
+esle|Telsiz sözünü eşleştir.|{over}=sıra sende;{out}=bitti;{Do you read me?}=duyuyor musun?;{loud and clear}=gayet iyi||Telsiz
+dinle|{Are you in trouble?}|Başınız dertte mi?|Sizi rahatsız ettim mi?;Derdinizi anlattınız mı?;Sorun çıkarıyor musunuz?|{in trouble}
+sirala|“Ya çay ya kahve var.”|{There is either tea or coffee.}|{and}|{either ... or}
+yaz|“Tehdit etmek” fiilini İngilizce yaz.|{threaten}||{threat-en}
+sec|Tuzlu çorba neden “en güzel şey”?|Sıradan bir insan ayrıntısı olduğu için|Çok lezzetli olduğu için;Isla aç olduğu için;Kardeşi aşçı olduğu için|yakınlık
+sec|{Four thousand and eleven so far.} ne anlatır?|Sayım sürüyor.|Sayım bitti.;Kuşlar uzakta.;Kuşlar uçtu.|{so far}
+sec|Bu konuşma hangi sözü kanıtlıyor?|{No man is an island.}|{Time is a thief.};{Fair is foul.};{Break a leg!}|bir adada bile
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özeti oku. Sonra {Friendship is a ...} ile başlayan dört adımlık bir {conceit} kur.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Orada duran;{standing there}|Yapılan;{made by}|İlk gelen;{the first to arrive}|Benzetmek;{compare to}|Ne demek istiyorsun?;{What do you mean by ...?}|Güçlükle;{hardly}|Ne de olsa;{after all}
+anlat: Çeviri tuzağı: “Herkes” ile “her birimiz” İngilizcede tekildir: {Everyone has a story.} {Each of us has a story.} Ama “hepimiz” çoğuldur: {All of us have a story.} Türkçede “herkes geldiler” demeyiz; İngilizcede de {everyone are} denmez!
+yanlis: “Herkesin bir öyküsü var.” = {Everyone have a story.}|“Herkesin bir öyküsü var.” = {Everyone has a story.}|{everyone} tekil
+orn: Each of us is different. = Her birimiz farklıyız.
+orn: All of us are tired. = Hepimiz yorgunuz.
+orn: Is everyone here? = Herkes burada mı?
+soz: each of us = her birimiz
+soz: all of us = hepimiz
+oku: The man who drew islands = Ada çizen adam
+oku: A mapmaker lived alone and was proud of it. He drew nothing but islands. = Bir haritacı yalnız yaşar ve bununla gururlanırdı. Adadan başka bir şey çizmezdi.
+oku: One day a girl knocked on his door. "Your map is wrong," she said. "There's a line missing." = Bir gün kapısını bir kız çaldı. “Haritanız yanlış,” dedi. “Bir çizgi eksik.”
+oku: "What line?" – "The one my father takes," she said, "with the letters." = “Hangi çizgi?” – “Babamın gittiği,” dedi kız, “mektuplarla.”
+oku: He laughed, and drew a thin line from one island to another: the post boat. = Adam güldü ve bir adadan ötekine ince bir çizgi çekti: posta teknesi.
+oku: Next morning a fisherman knocked. Then a teacher. Then two old friends who lived on different rocks. = Ertesi sabah kapıyı bir balıkçı çaldı. Sonra bir öğretmen. Sonra ayrı kayalıklarda yaşayan iki eski dost.
+oku: By the end of the summer the sea was so full of lines that you could hardly see the water. = Yaz sonunda deniz öyle çok çizgiyle dolmuştu ki su güçlükle görünüyordu.
+oku: It did not look like islands any more. It looked like a net. = Artık adalara benzemiyordu. Bir ağa benziyordu.
+oku: He took his pen and drew one last line, from his own door to the harbour. = Kalemini aldı ve son bir çizgi çekti, kendi kapısından limana.
+soz: mapmaker = haritacı
+soz: nothing but = yalnızca, -den başka hiçbir şey
+soz: missing = eksik, kayıp
+soz: post boat = posta teknesi
+soz: harbour = liman
+soz: net = ağ
+soz: fisherman = balıkçı
+anlat: Yazma görevi: Son çizginin öbür ucunda ne oldu? Haritacı limanda kiminle karşılaştı? Sekiz cümle yaz, iki kısaltılmış ilgi cümlesi kullan.
+[dene]
+sec|Son çizgi neyi gösteriyor?|haritacının artık yalnız olmak istemediğini|yeni bir adayı;fırtına yolunu;haritanın yanlışını|{from his own door}
+sec|{Each of us ___ a name.}|{has}|{have};{are};{having}|tekil
+sirala|“Hepimiz yorgunuz.”|{All of us are tired.}|{is}|çoğul
+yaz|“Liman” sözcüğünü İngilizce yaz.|{harbour}||{har-bour}
+dinle|{There's a line missing.}|Bir çizgi eksik.|Bir çizgi fazla.;Çizgiyi özledim.;Sıra çok uzun.|{missing}
+[test]
+sec|Harita neden sonunda ağa benziyor?|İnsanlar arasındaki yollar çizilince|Balıkçı çizdiği için;Kâğıt yırtıldığı için;Adalar battığı için|bağlar
+sirala|“Adadan başka bir şey çizmezdi.” (erkek)|{He drew nothing but islands.}|{anything}|{nothing but}
+dinle|{Take your time.}|Acele etme.|Saatini al.;Zamanın doldu.;Zamanında gel.|{take one's time}
+sec|Boşluğa ne gelir? {the woman ___ by the window} (oturan)|{sitting}|{sat};{sits};{is sitting}|kısaltma
+yaz|“Üye” sözcüğünü İngilizce yaz.|{member}||{mem-ber}
+sec|“Herkes burada mı?” hangisidir?|{Is everyone here?}|{Are everyone here?};{Does everyone here?};{Everyone are here?}|tekil
+esle|İki yarıyı birleştir.|{compare}={to a kettle};{mean}={by that};{sense}={of humour};{either}={tea or coffee}||Ünitenin kalıpları
+sec|{I live alone, but I'm not lonely.} ne demektir?|Yalnız yaşıyorum ama yalnızlık çekmiyorum.|Yalnızım ve üzgünüm.;Kimseyle yaşamıyorum, sıkılıyorum.;Yalnız yaşamak istemiyorum.|{alone – lonely}
+
+@@
+sec|{The letters ___ in prison survived.}|{written}|{writing};{wrote};{were written it}|edilgen
+dinle|{Everyone has a story.}|Herkesin bir öyküsü var.|Herkes öykü anlattı.;Hiç kimsenin öyküsü yok.;Bütün öyküler aynı.|{has}
+sirala|“İlk gelen oydu.” (kadın)|{She was the first to arrive.}|{arriving}|{the first to}
+sec|{He is only a child, ___.} (ne de olsa)|{after all}|{at all};{for all};{all over}|kalıp
+yaz|“Yalnızlık çeken” sözcüğünü İngilizce yaz.|{lonely}||{lone-ly}

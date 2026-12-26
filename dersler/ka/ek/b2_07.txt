@@ -1,0 +1,285 @@
+@ 1
+tablo: İki tempo|Ölçü;Hece düzeni|{მაღალი შაირი};4 + 4 + 4 + 4|{დაბალი შაირი};5 + 3 + 5 + 3
+tablo: Hece say|Sözcük;Bölünüşü|{მეგობარი};{მე-გო-ბა-რი}: 4|{მოყვარე};{მო-ყვა-რე}: 3|{მტერია};{მტე-რი-ა}: 3|{გზა};{გზა}: 1
+anlat: Kural tek satır: Kaç ünlü varsa o kadar hece. Ünsüzler ne kadar kalabalık olursa olsun hece yapmaz: {მწვრთნელი} (çalıştırıcı) altı ünsüz art arda taşır, ama yalnız iki hecedir!
+anlat: Şimdi kendi dizelerimizi kuralım (bu ders için yazıldı). Yüksek ölçü: {დილით ადრე / გზაზე გავალ, / მეგობარი / მელოდება.} (Sabah erken yola çıkarım, dostum beni bekler.) Alçak ölçü: {ღამე მშვიდია / და გრილი, / მთვარე ანათებს / ჩუმ ზღვასა.} (Gece dingin ve serin, ay sessiz denizi aydınlatır.)
+yanlis: {მტე-რია}: 2 hece|{მტე-რი-ა}: 3 hece|Yan yana iki ünlü, iki hece
+yanlis: {ოთხი სტრიქონები}|{ოთხი სტრიქონი}|Sayıdan sonra tekil
+soz: მწვრთნელი = çalıştırıcı, antrenör
+soz: რიტმი = ritim
+soz: დათვალე = say
+soz: რეპი = rap
+soz: მშვიდი = dingin, sakin
+soz: გრილი = serin
+soz: ანათებს = aydınlatıyor
+soz: დაღლილა = yorulmuş
+orn: დათვალე, რამდენი მარცვალია! = Say bakalım kaç hece var!
+orn: მთვარე გზას ანათებს. = Ay yolu aydınlatıyor.
+orn: ამ სიმღერას კარგი რიტმი აქვს. = Bu şarkının ritmi güzel.
+kon: ლაშა: მასწავლებელო, შაირი ძველია. მე რეპს ვწერ. = Öğretmenim, şairi eskidi. Ben rap yazıyorum.
+kon: მასწავლებელი: ერთი სტრიქონი მითხარი. = Bir dize söyle bana.
+kon: ლაშა: „დილით ადრე გზაზე გავალ, მეგობარი მელოდება!“ = “Sabah erken yola çıkarım, dostum beni bekler!”
+kon: მასწავლებელი: დათვალე მარცვლები. = Heceleri say.
+kon: ლაშა: ოთხი ... რვა ... თორმეტი ... თექვსმეტი. არა! = Dört ... sekiz ... on iki ... on altı. Olamaz!
+kon: მასწავლებელი: ეს მაღალი შაირია. გილოცავ! = Bu yüksek şairi. Kutlarım!
+kon: ლაშა: მაგრამ მე ხომ რეპს ვწერდი! = Ama ben rap yazıyordum ya!
+kon: მასწავლებელი: რვაასი წელია, ეს რიტმი არ დაღლილა. = Bu ritim sekiz yüz yıldır yorulmadı.
+[dene]
+sec|{მტერია} kaç hecedir?|üç|iki;dört;bir|{მტე-რი-ა}
+sec|Laşa farkında olmadan ne yaptı?|Yüksek ölçüyle dize yazdı.|Bir atasözü buldu.;Düzyazı yazdı.;Dizeyi unuttu.|16 hece
+[test]
+esle|Sözcüğü hece sayısıyla eşleştir.|{მეგობარი}=4;{მოყვარე}=3;{გზა}=1;{მწვრთნელი}=2||Ünlüleri say
+sirala|“Ay yolu aydınlatıyor.”|{მთვარე გზას ანათებს.}|{მზე}|aydınlanan {-ს}
+sec|5 + 3 + 5 + 3 hangi ölçüdür?|{დაბალი შაირი}|{მაღალი შაირი};{თეთრი ლექსი};{რეპი}|ağır tempo
+
+@ 2
+tablo: Destan dili, bugünkü dil|Destanda;Bugün|{ხამს};{უნდა}|{იგი};{ის}|{მოყვარესა};{მოყვარეს}|{თავისა};{თავის}|{რასაცა};{რასაც}
+tablo: Özdeyiş kalıpları|Kalıp;Türkçe|{ვინც ..., ის ...};Kim ... ise o ...|{რასაც ..., ის ...};Neyi ... ise o ...|{სადაც ..., იქ ...};Nerede ... ise orada ...
+anlat: Çift kalıplı özdeyişin sırrı terazidir: {რასაც გასცემ, შენია} (Verdiğin senindir). Bir kefede “vermek”, ötekinde “sahip olmak”. Karşıt iki şeyi eşitleyince söz akılda kalır.
+yanlis: {ვინც მეგობარს ეძებს, ის იპოვის მეგობარი.}|{ვინც მეგობარს ეძებს, ის მეგობარს იპოვის.}|Bulunan da {-ს}
+soz: გასცემ = verirsin, dağıtırsın
+soz: შოკოლადი = çikolata|foto/1f36b
+soz: უკვე = zaten, çoktan
+soz: მიეცი = (ona) ver
+soz: თვითონ = kendisi
+soz: ყოფილა = -mış (öyleymiş)
+soz: სადაც ..., იქ = nerede ... ise orada
+orn: ვინც ეძებს, ის იპოვის. = Arayan bulur.
+orn: სადაც წყალია, იქ სიცოცხლეა. = Suyun olduğu yerde yaşam vardır.
+orn: ეს ამბავი მართალი ყოფილა. = Bu olay doğruymuş.
+kon: ნიკა: ბებია, ლანამ ჩემი კანფეტი წაიღო! = Nine, Lana şekerimi aldı!
+kon: ბებია: პოემაში წერია: რასაც გასცემ, შენია. = Destanda yazıyor: Verdiğin senindir.
+kon: ნიკა: მე არ მიმიცია! თვითონ წაიღო! = Ben vermedim! Kendisi aldı!
+kon: ბებია: მაშინ ახლა მიეცი. = O zaman şimdi ver.
+kon: ნიკა: კარგი. ლანა, გჩუქნი კანფეტს, რომელიც უკვე შეჭამე. = Peki. Lana, sana zaten yediğin şekeri armağan ediyorum.
+kon: ლანა: გმადლობ! შენ კი ჩემი შოკოლადი აიღე. = Teşekkürler! Sen de benim çikolatamı al.
+kon: ნიკა: ... ბებია, ეს მართალი ყოფილა! = ... Nine, bu doğruymuş!
+[dene]
+sec|{ხამს} bugün hangi sözcükle söylenir?|{უნდა}|{შეიძლება};{უკვე};{ხომ}|gerekir
+sec|Özdeyiş nasıl “doğru çıktı”?|Verince çikolata geldi.|Şeker geri verildi.;Nine şeker aldı.;Lana özür diledi.|{რასაც გასცემ, შენია}
+[test]
+sirala|“Suyun olduğu yerde yaşam vardır.”|{სადაც წყალია, იქ სიცოცხლეა.}|{ვინც}|{სადაც ..., იქ ...}
+esle|Destan sözünü bugünküyle eşleştir.|{იგი}={ის};{ხამს}={უნდა};{მოყვარესა}={მოყვარეს};{რასაცა}={რასაც}||Sekiz yüz yıl
+sec|“Arayan bulur.” hangisidir?|{ვინც ეძებს, ის იპოვის.}|{ვინც იპოვის, ის ეძებს.};{ვინ ეძებს იპოვის ვინ?};{ის ეძებს, რომ იპოვის.}|{ვინც ..., ის ...}
+
+@ 3
+tablo: Dostluğu gösteren fiiller|Fiil;Türkçe|{ენდობა};ona güvenir|{ეხმარება};ona yardım eder|{პატიობს};onu bağışlar|{ელოდება};onu bekler
+tablo: Karşıtlar|Işık;Gölge|{ერთგულება};{ღალატი}|{სიმართლე};{ტყუილი}|{ფიცს ასრულებს};{ფიცს ტეხს}
+anlat: {ერთგული} (vefalı) sözcüğünü aç: {ერთი} (bir) + {გული} (yürek): “tek yürekli”. İki yüreği olan, iki yana da gider. Vefanın bundan kısa bir tanımı az bulunur!
+yanlis: {მეგობარი ვენდობი.}|{მეგობარს ვენდობი.}|Güvenilen {-ს} alır
+yanlis: {დანაპირები უნდა შევასრულე.}|{დანაპირები უნდა შევასრულო.}|{უნდა} + istek kipi
+soz: ერთგული = vefalı, sadık
+soz: ვენდობი = (ona) güveniyorum
+soz: სართული = kat (yapıda)
+soz: ლიფტი = asansör
+soz: ყუთი = kutu
+soz: პიანინო = piyano
+soz: დაკვრა = çalmak (çalgı)
+soz: ავიტანოთ = yukarı çıkaralım
+orn: ჩემს მეგობარს ვენდობი. = Dostuma güveniyorum.
+orn: ლიფტი ისევ გაფუჭდა. = Asansör yine bozuldu.
+orn: ძაღლი ერთგული ცხოველია. = Köpek vefalı bir hayvandır.
+kon: გიო: დაგპირდი, გადასვლაში დაგეხმარები-მეთქი, და აქ ვარ! = Taşınmana yardım edeceğim diye söz verdim, işte buradayım!
+kon: სანდრო: გმადლობ! მეხუთე სართულია. ლიფტი არ მუშაობს. = Teşekkürler! Beşinci kat. Asansör çalışmıyor.
+kon: გიო: ... რამდენი ყუთია? = ... Kaç kutu var?
+kon: სანდრო: ორმოცდაათი. და პიანინო. = Elli. Bir de piyano.
+kon: გიო: ავთანდილს პიანინო არ ჰქონია! = Avtandilʼin piyanosu yokmuş ama!
+kon: სანდრო: ფიცი ფიცია, ძმობილო. = Ant anttır, kan kardeşim.
+kon: გიო: კარგი. მაგრამ ბოლოს რამეს დამიკრავ. = Peki. Ama sonunda bana bir şey çalacaksın.
+kon: სანდრო: დაკვრა არ ვიცი. ბებიაჩემის პიანინოა. = Çalmayı bilmiyorum. Ninemin piyanosu.
+kon: გიო: ... მაშინ ფრთხილად ავიტანოთ. = ... O zaman dikkatle çıkaralım.
+[dene]
+sec|{ერთგული} sözcüğü nelerden oluşur?|bir + yürek|bir + gün;iki + yürek;söz + yürek|{ერთი} + {გული}
+sec|Gioʼnun sesi son sözde neden değişti?|Piyanonun anısını anladı.|Piyano hafifmiş.;Asansör çalıştı.;Vazgeçti.|{ბებიაჩემის}
+[test]
+sirala|“Dostuma güveniyorum.”|{ჩემს მეგობარს ვენდობი.}|{მეგობარი}|{-ს}
+esle|Işığı gölgesiyle eşleştir.|{ერთგულება}={ღალატი};{სიმართლე}={ტყუილი};{მეგობარი}={მტერი};{ფიცს ასრულებს}={ფიცს ტეხს}||Karşıtlar
+sec|“Sözümü tutmalıyım.” hangisidir?|{დანაპირები უნდა შევასრულო.}|{დანაპირები უნდა შევასრულე.};{დანაპირები უნდა ვასრულებ.};{დანაპირებს უნდა შესრულება.}|{უნდა} + istek
+
+@ 4
+tablo: Yorumcunun cümleleri|Cümle;Türkçe|{აქ წერია ...};Burada ... yazıyor|{ეს სიტყვა მიანიშნებს ...};Bu sözcük ... sezdiriyor|{მე სხვანაირად მესმის.};Ben başka anlıyorum.|{გეთანხმები, მაგრამ ...};Sana katılıyorum, ama ...
+tablo: Tahmin mi, yorum mu?|Tahmin;Yorum|“Bence kızgın.”;“Kısa cümlelerle yazmış, demek kızgın.”|“Güzel şiir.”;“Sesler yinelendiği için kulakta kalıyor.”
+anlat: {სვამს} iki işe yarar: {ჩაის სვამს} (çay içiyor), {წერტილს სვამს} (nokta koyuyor), {კითხვას სვამს} (soru soruyor). Gürcücede soru da nokta da “konur”, çay ise içilir; fiil aynı görünür!
+yanlis: {კითხვას ვაკეთებ.}|{კითხვას ვსვამ.}|“Soru sormak”: {კითხვის დასმა}
+soz: ნიშნავს = anlamına geliyor
+soz: მიანიშნებს = sezdiriyor, işaret ediyor
+soz: წერტილი = nokta
+soz: მნიშვნელოვანი = önemli
+soz: გაბრაზებული = kızgın
+soz: ყოველთვის = her zaman
+soz: მომწერა = bana yazdı
+orn: რას ნიშნავს ეს სიტყვა? = Bu sözcük ne anlama geliyor?
+orn: კითხვას ყოველთვის ბოლოს სვამს. = Soruyu hep en sonda sorar.
+orn: წერტილიც მნიშვნელოვანია. = Nokta da önemlidir.
+kon: ზურა: მან მომწერა: „კარგი.“ რას ნიშნავს? = Bana “Peki.” yazdı. Ne demek bu?
+kon: სალომე: ბოლოში წერტილია? = Sonunda nokta var mı?
+kon: ზურა: არის. = Var.
+kon: სალომე: მაშინ გაბრაზებულია. ტექსტში ყველაფერი მნიშვნელოვანია! = O zaman kızgın. Metinde her şey önemlidir!
+kon: გია: მე სხვანაირად მესმის. ის წერტილს ყოველთვის სვამს. = Ben başka anlıyorum. O noktayı her zaman koyar.
+kon: ზურა: შენ საიდან იცი? = Sen nereden biliyorsun?
+kon: გია: ჩემი დაა. = Kız kardeşim.
+kon: ზურა: ... და „კარგი“ რას ნიშნავს? = ... Peki “peki” ne demek?
+kon: გია: „კარგს“ ნიშნავს, ზურა. = “Peki” demek, Zura.
+[dene]
+sec|Salomeʼnin yorumu neden yanlış çıktı?|Yazanın alışkanlığını bilmiyordu.|Noktayı görmedi.;Dili bilmiyordu.;Metin uzundu.|bağlam
+sec|“Soru soruyorum.” hangisidir?|{კითხვას ვსვამ.}|{კითხვას ვჭამ.};{კითხვას ვაკეთებ.};{კითხვა ვიცი.}|{სვამს}
+[test]
+sirala|“Bu sözcük ne anlama geliyor?”|{რას ნიშნავს ეს სიტყვა?}|{ვინ}|{ნიშნავს}
+esle|Söz öbeğini anlamıyla eşleştir.|{ჩაის სვამს}=çay içiyor;{წერტილს სვამს}=nokta koyuyor;{კითხვას სვამს}=soru soruyor;{აქ წერია}=burada yazıyor||{სვამს}
+dinle|{მე სხვანაირად მესმის.}|Ben başka türlü anlıyorum.|Beni başka türlü duyuyor.;Başkasını dinliyorum.;Seni anlamıyorum.|{სხვანაირად}
+
+@ 5
+tablo: Bir mektup, üç okur|Okuyan;Duygusu|{მეფე};{გაბრაზდა}|{მამა};{შეშინდა}|{მასწავლებელი};{გაიღიმა}
+anlat: Avtandilʼin mektubunu okuduk. Peki Kral Rostevan yanıt verseydi? (Bu ders için yazıldı.)
+oku: ავთანდილ, შენი წერილი სამჯერ წავიკითხე. = Avtandil, mektubunu üç kez okudum.
+oku: პირველად მეფემ წაიკითხა და გაბრაზდა: ვინ გაბედა? = İlkinde kral okudu ve kızdı: Kim cesaret etti?
+oku: მეორედ მამამ წაიკითხა და შეშინდა: გზა შორია. = İkincisinde bir baba okudu ve korktu: Yol uzun.
+oku: მესამედ მასწავლებელმა წაიკითხა და გაიღიმა: ჩემი სიტყვები გხსომებია. = Üçüncüsünde bir öğretmen okudu ve gülümsedi: Sözlerimi unutmamışsın.
+oku: შენი ქონება არავისთვის მიმიცია. ჯერ ცოცხალი ხარ. = Malını kimseye vermedim. Daha yaşıyorsun.
+oku: ერთი ხიდი კი ავაშენე, იქ, სადაც შენი გზა მდინარეს კვეთს. = Ama bir köprü yaptırdım, yolunun ırmağı kestiği yerde.
+oku: როცა დაბრუნდები, მეგობარიც მოიყვანე. = Döndüğünde dostunu da getir.
+oku: ხიდი განიერია. ორი ცხენი გაივლის. = Köprü geniş. İki at yan yana geçer.
+soz: სამჯერ = üç kez
+soz: გაბედა = cesaret etti
+soz: შეშინდა = korktu
+soz: გაიღიმა = gülümsedi
+soz: კვეთს = kesiyor (yolu, ırmağı)
+soz: ცოცხალი = canlı, yaşayan
+soz: მოიყვანე = getir (kişiyi)
+soz: განიერი = geniş, enli
+yanlis: {მეგობარიც მოიტანე!}|{მეგობარიც მოიყვანე!}|Canlı {მოყვანა}, cansız {მოტანა}
+yanlis: {ხიდი, სად გზა მდინარეს კვეთს}|{ხიდი, სადაც გზა მდინარეს კვეთს}|İlgi sözcüğü: {სადაც}
+orn: ბავშვები მოიყვანე, ნამცხვარი კი მე მოვიტან. = Çocukları getir, pastayı ben getiririm.
+orn: ვინ გაბედა ამის თქმა? = Bunu söylemeye kim cesaret etti?
+orn: ეს ქუჩა მთავარ გზას კვეთს. = Bu sokak ana yolu kesiyor.
+[dene]
+sec|Kral barıştığını nasıl gösteriyor?|köprü yaptırarak|mal göndererek;yola çıkarak;mektubu yakarak|{ორი ცხენი}
+sec|{___ მოიყვანე!}|{შენი და}|{პური};{წიგნი};{სკამი}|canlı
+[test]
+esle|Okuyanı duygusuyla eşleştir.|{მეფე}={გაბრაზდა};{მამა}={შეშინდა};{მასწავლებელი}={გაიღიმა};{მეგობარი}={დაელოდა}||Bir mektup
+sirala|“Bu sokak ana yolu kesiyor.”|{ეს ქუჩა მთავარ გზას კვეთს.}|{მდინარე}|{კვეთს}
+sec|Bir kişinin üç kez okuması ne anlatır?|Aynı insanda üç ayrı ses vardır.|Yazı okunaksızdır.;Üç kopya vardır.;Kral unutkandır.|kral, baba, öğretmen
+
+@ 6
+tablo: Üç dost, üç ülke|Kahraman;Ülkesi|{ავთანდილი};Arabistan|{ტარიელი};Hindistan|{ფრიდონი};Mulgazanzar
+anlat: Destanın yiğitleri sık sık ve utanmadan ağlar. Orada gözyaşı güçsüzlük değil, bağlılığın kanıtıdır. Bir sergide bunu ilk kez fark eden ziyaretçiyi dinle:
+kon: მნახველი: ამ სურათზე ტარიელი რომელია? = Bu resimde Tariel hangisi?
+kon: გიდი: ის, რომელსაც ვეფხვის ტყავი აცვია. = Kaplan postu giyen.
+kon: მნახველი: და ეს, ვინც ტირის? = Ya şu ağlayan?
+kon: გიდი: ეს ავთანდილია. = O Avtandil.
+kon: მნახველი: და ის, იქ? ისიც ტირის! = Ya şuradaki? O da ağlıyor!
+kon: გიდი: ის ფრიდონია. = O Pridon.
+kon: მნახველი: გმირები ასე ხშირად ტირიან? = Kahramanlar bu kadar sık mı ağlar?
+kon: გიდი: ამ პოემაში – დიახ. ვინც ტირის, იმას უყვარს. = Bu destanda, evet. Ağlayan, seviyordur.
+kon: მნახველი: მაშინ მეც გმირი ვარ. ფილმებზე სულ ვტირი. = O zaman ben de kahramanım. Filmlerde hep ağlarım.
+soz: მნახველი = ziyaretçi, izleyici
+soz: ტყავი = deri, post
+soz: აცვია = (üstünde) giyili
+soz: ვეფხვი = kaplan
+soz: ხშირად = sık sık
+soz: გამოფენა = sergi
+soz: შეკვეთა = sipariş
+yanlis: {ტარიელი ვეფხვის ტყავი აცვია.}|{ტარიელს ვეფხვის ტყავი აცვია.}|Giyen {-ს} alır
+orn: ბავშვს წითელი ქუდი აცვია ... არა, ახურავს! = Çocuk kırmızı şapka “giymiş” ... hayır, “takmış”!
+orn: გამოფენა კვირამდე ღიაა. = Sergi pazara kadar açık.
+orn: ის ხშირად მწერს. = Bana sık sık yazar.
+anlat: İncelik: Giysi için {აცვია}, şapka için {ახურავს}, gözlük için {უკეთია}. Türkçenin “giymek – takmak” ayrımı gibi, ama üç kollu!
+kultur: Destanın bugün en tanınan resimlerini Macar ressam Mihály Zichy yaptı. 1880ʼlerde ona yedi resim ısmarlanmıştı; şiire öyle kapıldı ki otuz beş resim yaptı ve para almayıp hepsini Gürcülere armağan etti. 1882ʼde Tiflisʼte destandan sahneleri tiyatroda canlı tablolar hâlinde de sergiledi.
+[dene]
+sec|Zichy resimler için ne aldı?|hiçbir şey|altın;at;bir saray|armağan etti
+sec|Rehbere göre ağlamak neyin işareti?|sevginin|yenilginin;hastalığın;yaşlılığın|{იმას უყვარს}
+[test]
+esle|Giyileni fiiliyle eşleştir.|{ტყავი}={აცვია};{ქუდი}={ახურავს};{სათვალე}={უკეთია};{ხმალი}={უჭირავს}||Üstünde ne var?
+sirala|“Sergi pazara kadar açık.”|{გამოფენა კვირამდე ღიაა.}|{დაკეტილია}|{-მდე} -e kadar
+sec|{___ ვეფხვის ტყავი აცვია.}|{ტარიელს}|{ტარიელი};{ტარიელმა};{ტარიელის}|giyen
+
+@ 7|Yazma|{წერილი, რომელიც პატიებას ითხოვს}: Özür mektubu
+anlat: Destanın dostları birbirini sınar, bağışlar. Biz de dostluğun en zor metnini yazacağız: özür mektubu. Örneği oku ve sor: Özür tam olarak hangi cümlede? (Ders için yazıldı.)
+oku: ძვირფასო ილია, = Sevgili İlia,
+oku: გუშინ შენი საიდუმლო სხვას ვუთხარი. = Dün sırrını bir başkasına söyledim.
+oku: შემეძლო მეთქვა, რომ დაღლილი ვიყავი. ეს სიმართლეა, მაგრამ მიზეზი არ არის. = Yorgundum diyebilirdim. Bu doğru, ama neden değil.
+oku: მინდოდა, საინტერესო ვყოფილიყავი. ამიტომ შენი სიტყვები ვისესხე. = İlginç olmak istedim. Bunun için senin sözlerini ödünç aldım.
+oku: წერია, ვინც მეგობარს არ ეძებს, თავისი თავის მტერიაო. მე უარესი გავაკეთე: ვიპოვე და არ გავუფრთხილდი. = Dost aramayan kendine düşmandır diye yazar. Ben daha kötüsünü yaptım: Buldum ve kıymetini bilmedim.
+oku: თუ გინდა, ერთი თვე ნუ დამელაპარაკები. მე მაინც აქ ვიქნები. = İstersen bir ay benimle konuşma. Ben yine burada olacağım.
+oku: შენი ველოსიპედი შევაკეთე. ეს ქრთამი არ არის. უბრალოდ, გატეხილი იყო. = Bisikletini onardım. Bu rüşvet değil. Yalnızca bozuktu.
+oku: შენი გიორგი = Giorgiʼn
+soz: საიდუმლო = sır, giz
+soz: მიზეზი = neden, sebep
+soz: ვისესხე = ödünç aldım
+soz: უარესი = daha kötü
+soz: გავუფრთხილდი = üstüne titredim, kıymetini bildim
+soz: შევაკეთე = onardım
+soz: ქრთამი = rüşvet
+soz: უბრალოდ = yalnızca, sadece
+soz: პატიება = bağışlama
+tablo: Özrün beş basamağı|Basamak;Örnek|ne yaptığını söyle;{შენი საიდუმლო სხვას ვუთხარი}|bahaneyi geri çevir;{ეს მიზეზი არ არის}|gerçek nedeni bul;{მინდოდა, საინტერესო ვყოფილიყავი}|ona yer bırak;{თუ გინდა, ნუ დამელაპარაკები}|bir iş yap;{ველოსიპედი შევაკეთე}
+anlat: Mektupta “özür dilerim” sözü hiç geçmiyor, ama her cümle özür diliyor. {ბოდიში} (özür) sözcüğü kapıdır; içeri girmek için ne yaptığını adıyla söylemen gerekir.
+yanlis: {ბოდიში, თუ გეწყინა.} (Alındıysan özür dilerim.)|{ბოდიში, რომ გაწყენინე.} (Seni kırdığım için özür dilerim.)|Suçu karşıya atma
+yanlis: {შენი საიდუმლო სხვა ვუთხარი.}|{შენი საიდუმლო სხვას ვუთხარი.}|Kime: {-ს}
+orn: ბოდიში, რომ დავაგვიანე. = Geciktiğim için özür dilerim.
+orn: ამის მიზეზი არ ვიცი. = Bunun nedenini bilmiyorum.
+anlat: Yazma görevi: Gerçek ya da düşsel bir özür mektubu yaz. Beş basamağı izle, {ბოდიში} sözcüğünü en çok bir kez kullan. Sekiz-on cümle.
+[dene]
+sec|Giorgi gerçek nedeni nasıl söylüyor?|İlginç görünmek istemiş.|Yorgunmuş.;Kızgınmış.;Unutmuş.|{საინტერესო ვყოფილიყავი}
+sec|Hangi özür suçu karşıya atar?|{ბოდიში, თუ გეწყინა.}|{ბოდიში, რომ გაწყენინე.};{ბოდიში, რომ დავაგვიანე.};{ეს ჩემი შეცდომაა.}|“alındıysan”
+dinle|{ამის მიზეზი არ ვიცი.}|Bunun nedenini bilmiyorum.|Bu sırrı bilmiyorum.;Bunu yapmayı bilmiyorum.;Bu benim suçum değil.|{მიზეზი}
+sirala|“Geciktiğim için özür dilerim.”|{ბოდიში, რომ დავაგვიანე.}|{თუ}|{რომ}
+yaz|“Sır” sözcüğünü Gürcüce yaz.|{საიდუმლო}||{სა-ი-დუმ-ლო}
+[test]
+sec|Bisikletin onarılması mektupta hangi basamaktır?|iş, eylem|bahane;selam;gizleme|söz yetmez
+esle|Basamağı örneğiyle eşleştir.|ne yaptım={სხვას ვუთხარი};bahaneyi reddet={ეს მიზეზი არ არის};yer bırak={თუ გინდა ...};iş yap={შევაკეთე}||Özür
+dinle|{შენი საიდუმლო სხვას ვუთხარი.}|Sırrını bir başkasına söyledim.|Sırrımı sana söyledim.;Başkasının sırrını biliyorum.;Sırrını sakladım.|{სხვას}
+sirala|“Ben yine burada olacağım.”|{მე მაინც აქ ვიქნები.}|{იქ}|{მაინც} yine de
+yaz|“Neden, sebep” sözcüğünü Gürcüce yaz.|{მიზეზი}||{მი-ზე-ზი}
+sec|“Bu rüşvet değil” demesi neye yarar?|Karşılık beklemediğini gösterir.|Parayı saklar.;Bisikleti över.;Konuyu kapatır.|{უბრალოდ, გატეხილი იყო}
+sec|{ამიტომ შენი სიტყვები ___ .} (ödünç aldım)|{ვისესხე}|{ვისესხები};{გასესხე};{ისესხა}|ben, geçmiş
+sec|Mektupta özür sözcüğü neden yok?|Her cümle zaten özür diliyor.|Giorgi suçsuz.;Sözcüğü bilmiyor.;İlia yasaklamış.|göster, söyleme
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özeti oku. Sonra yüksek ölçüyle (4 + 4 + 4 + 4) tek dize yaz. Elinle vurarak dene!
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Arayan bulur;{ვინც ეძებს, ის იპოვის}|Verdiğin senindir;{რასაც გასცემ, შენია}|Dosta güvenmek;{მეგობარს ვენდობი}|Soru sormak;{კითხვას ვსვამ}|Kişi getirmek;{მოყვანა}|Üstünde giyili;{აცვია}|... için özür;{ბოდიში, რომ ...}
+anlat: Çeviri tuzağı: Türkçedeki “söz” üçe ayrılır. Ağızdan çıkan tek birim {სიტყვა}, verilen söz {დანაპირები} ya da {პირობა}, şarkının sözleri {სიმღერის სიტყვები}. “Söz veriyorum!” ise tek fiildir: {გპირდები!}
+yanlis: “Söz veriyorum!” = {სიტყვა ვაძლევ!}|“Söz veriyorum!” = {გპირდები!}|tek fiil
+orn: გპირდები, ხვალ დაგირეკავ. = Söz veriyorum, yarın seni ararım.
+orn: ამ სიმღერის სიტყვები ზეპირად ვიცი. = Bu şarkının sözlerini ezbere biliyorum.
+orn: პირობა პირობაა! = Söz sözdür!
+soz: გპირდები = sana söz veriyorum
+soz: პირობა = söz, koşul
+oku: ნახევარი ვაშლი = Yarım elma
+oku: ორი მეგობარი სკოლაში ყოველდღე ერთ ვაშლს იყოფდა. = İki arkadaş okulda her gün bir elmayı bölüşürdü.
+oku: ერთი ჭრიდა, მეორე ირჩევდა. ასე არავინ ჩხუბობდა. = Biri keser, öteki seçerdi. Böylece kimse kavga etmezdi.
+oku: ორმოცი წლის შემდეგ ისინი სასამართლოში შეხვდნენ. ერთად ნაყიდი მიწა უნდა გაეყოთ. = Kırk yıl sonra mahkemede karşılaştılar. Birlikte aldıkları toprağı bölmeleri gerekiyordu.
+oku: ადვოკატები სამ საათს ლაპარაკობდნენ. = Avukatlar üç saat konuştu.
+oku: ბოლოს მოსამართლემ იკითხა: „რამის თქმა ხომ არ გინდათ?“ = Sonunda yargıç sordu: “Bir şey söylemek ister misiniz?”
+oku: ერთმა ჯიბიდან ვაშლი ამოიღო და მაგიდაზე დადო. = Biri cebinden bir elma çıkarıp masaya koydu.
+oku: მეორემ გაიცინა: „შენ გაჭერი, მე ავირჩევ.“ = Öteki güldü: “Sen kes, ben seçerim.”
+oku: ადვოკატებს ვაშლი არ შეხვდათ. = Avukatlara elma düşmedi.
+soz: სასამართლო = mahkeme
+soz: მოსამართლე = yargıç
+soz: ადვოკატი = avukat
+soz: გაჭერი = kes, böl
+soz: ავირჩევ = seçerim
+soz: შეხვდათ = onlara düştü (pay); karşılaştınız
+anlat: Yazma görevi: “Biri keser, öteki seçer” kuralı neden adildir? Altı cümleyle açıkla ve yaşamından bir örnek ver.
+[dene]
+sec|Çocukluk kuralı neden adildi?|Kesen, eşit kesmek zorundaydı.|Elma büyüktü.;Yargıç koymuştu.;İkisi de toktu.|öteki seçer
+sec|“Söz veriyorum!” hangisidir?|{გპირდები!}|{სიტყვა ვარ!};{გელაპარაკები!};{ვამბობ სიტყვას!}|tek fiil
+sirala|“Bu şarkının sözlerini biliyorum.”|{ამ სიმღერის სიტყვები ვიცი.}|{პირობა}|{სიტყვები}
+yaz|“Avukat” sözcüğünü Gürcüce yaz.|{ადვოკატი}||{ად-ვო-კა-ტი}
+dinle|{შენ გაჭერი, მე ავირჩევ.}|Sen kes, ben seçerim.|Sen seç, ben keserim.;Ben kestim, sen al.;Sen yedin, ben baktım.|öykünün kuralı
+[test]
+sec|Son cümle neyi sezdiriyor?|İki dost avukatsız anlaştı.|Elma çürüktü.;Avukatlar acıkmıştı.;Dava uzadı.|{არ შეხვდათ}
+sirala|“Söz veriyorum, yarın seni ararım.”|{გპირდები, ხვალ დაგირეკავ.}|{გუშინ}|{გპირდები}
+dinle|{ვინ გაბედა ამის თქმა?}|Bunu söylemeye kim cesaret etti?|Bunu kim duydu?;Bunu bana kim söyledi?;Kim korktu bundan?|{გაბედა}
+sec|Boşluğa ne gelir? {ვინც ეძებს, ___ იპოვის.}|{ის}|{ვინ};{იქ};{რომ}|{ვინც ..., ის ...}
+yaz|“Vefalı” sözcüğünü Gürcüce yaz.|{ერთგული}||{ერთ-გუ-ლი}
+sec|{ბავშვები ___ , წიგნი კი მოიტანე!}|{მოიყვანე}|{მოიტანე};{წაიღე};{აიღე}|canlı – cansız
+esle|İki yarıyı birleştir.|{კითხვას}={ვსვამ};{მეგობარს}={ვენდობი};{ხმალი}={მიჭირავს};{ქუდი}={მახურავს}||Ben
+sec|{პირობა პირობაა!} ne demektir?|Söz sözdür!|Kural yoktur!;Koşul ağırdır!;Sözcük kısadır!|verilen söz
+
+@@
+sec|{___ ეძებს, ის იპოვის.}|{ვინც}|{რასაც};{სადაც};{რომლის}|özdeyiş kalıbı
+dinle|{ჩემს მეგობარს ვენდობი.}|Dostuma güveniyorum.|Dostumu bekliyorum.;Dostum bana güvenir.;Dostumu arıyorum.|{ვენდობი}
+sirala|“Say bakalım kaç hece var!”|{დათვალე, რამდენი მარცვალია!}|{მარცვლები}|{რამდენი} + tekil
+sec|“Seni kırdığım için özür dilerim.” hangisidir?|{ბოდიში, რომ გაწყენინე.}|{ბოდიში, თუ გეწყინა.};{ბოდიში, მაწყენინე.};{ბოდიში, რომ მეწყინა.}|{რომ}
+yaz|“Mahkeme” sözcüğünü Gürcüce yaz.|{სასამართლო}||{სა-სა-მარ-თლო}

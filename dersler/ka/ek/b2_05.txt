@@ -1,0 +1,285 @@
+@ 1
+tablo: Alfabeden ayrılan harfler|Eski harf;Bugün yerine|{ჴ};{ხ}|{ჲ};düştü ya da {ი}|{ჱ};{ე}|{ჳ};{უ} ya da {ვ}|{ჵ};{ო}
+tablo: Bin yıllık fark|Eskiden;Bugün|{კაცმან};{კაცმა}|{ჴელი};{ხელი}|{დედაჲ};{დედა}|{უწყის};{იცის}
+anlat: Eski alfabede otuz sekiz harf vardı, bugünkünde otuz üç var. Beş harf on dokuzuncu yüzyılda ayrıldı, çünkü sesleri artık duyulmuyordu. Ama {ჴ} sesi büsbütün ölmedi: Hevsureti gibi dağ yörelerinin ağzında bugün de yaşar.
+yanlis: {კაცმან კარი გააღო.}|{კაცმა კარი გააღო.}|Bugünkü ek: {-მა}
+yanlis: {ჴელი მტკივა.}|{ხელი მტკივა.}|{ჴ} bugün yazılmaz
+soz: თანამედროვე = çağdaş
+soz: გაიგონებ = duyarsın
+soz: პენსია = emeklilik; emekli aylığı
+soz: შვებულება = izin, tatil (işten)
+soz: ვახსოვარ = beni anımsıyor (o)
+soz: ხევსურეთი = Hevsureti (dağ yöresi)
+soz: ენათმეცნიერი = dilbilimci
+orn: თანამედროვე მკითხველი ძველ ტექსტსაც იგებს. = Çağdaş okur eski metni de anlıyor.
+orn: მთაში ძველი სიტყვები დღესაც ცოცხლობს. = Dağda eski sözcükler bugün de yaşıyor.
+orn: ხვალიდან შვებულებაში ვარ. = Yarından başlayarak izindeyim.
+anlat: Aşağıda alfabeden ayrılan bir harf, yerine geçen harfle konuşuyor:
+kon: ძველი ასო: ეს ჩემი სკამი იყო! = Bu benim sandalyemdi!
+kon: ახალი ასო: ვიცი. ახლა მე ვზივარ აქ. = Biliyorum. Şimdi burada ben oturuyorum.
+kon: ძველი ასო: ათას წელზე მეტი ვიმუშავე. = Bin yıldan çok çalıştım.
+kon: ახალი ასო: მაგრამ შენი ხმა აღარავის ესმოდა. = Ama sesini artık kimse duymuyordu.
+kon: ძველი ასო: აღარავის? მთაში ხალხს დღესაც ვახსოვარ. = Hiç kimse mi? Dağda halk beni bugün de anımsıyor.
+kon: ახალი ასო: მართალია. ხევსურეთში შენს ხმას დღესაც გაიგონებ. = Doğru. Hevsuretiʼde sesini bugün de duyarsın.
+kon: ძველი ასო: მაშ, პენსიაზე არ ვარ? = Öyleyse emekli değil miyim?
+kon: ახალი ასო: არა. შვებულებაში ხარ. მთაში! = Hayır. İzindesin. Dağda!
+[dene]
+sec|{კაცმან} bugün nasıl söylenir?|{კაცმა}|{კაცნი};{კაცთა};{კაცის}|{-მან → -მა}
+sec|Eski harf neden “izinde” sayılıyor?|Sesi dağda yaşıyor.|Yeniden basıldı.;Kentte duyuluyor.;Adı değişti.|{ხევსურეთში}
+[test]
+esle|Eskiyi yeniyle eşleştir.|{კაცმან}={კაცმა};{ჴელი}={ხელი};{დედაჲ}={დედა};{უწყის}={იცის}||Bin yıl
+sirala|“Dağda eski sözcükler bugün de yaşıyor.”|{მთაში ძველი სიტყვები დღესაც ცოცხლობს.}|{გუშინ}|{დღესაც} bugün de
+sec|Bugünkü Gürcü alfabesinde kaç harf var?|otuz üç|otuz sekiz;yirmi dokuz;kırk bir|beş harf ayrıldı
+
+@ 2
+tablo: Üç durumda iki çoğul|Bugünkü;Eski|{კაცები};{კაცნი}|{კაცების};{კაცთა}|{მეგობრებო!};{მეგობარნო!}
+tablo: Eski çoğulla yaşayan adlar|Ad;Türkçe|{მეცნიერებათა აკადემია};Bilimler Akademisi|{მასწავლებელთა სახლი};Öğretmenler Evi|{ბავშვთა დაცვის დღე};Çocukları Koruma Günü|{სხვათა შორის};bu arada
+anlat: Aynı kişi aynı gün iki çoğulu da kullanır: Evde {მეგობრები მოდიან} (dostlar geliyor) der, kürsüde {ძვირფასო მეგობარნო!} (aziz dostlar!) diye başlar. Dil bilgisi değil, giysi değişir!
+yanlis: {ძვირფასო მეგობარნი!}|{ძვირფასო მეგობარნო!}|Seslenme eki: {-ნო}
+yanlis: {ორი კილო ვაშლნი მინდა.}|{ორი კილო ვაშლი მინდა.}|Miktar sözünden sonra tekil
+soz: მიმართვა = hitap, seslenme; başvuru
+soz: საზეიმო = törensel, bayramlık
+soz: დაცვა = koruma
+soz: მეცნიერება = bilim
+soz: ფილოლოგია = filoloji, dil ve edebiyat bilimi
+soz: დავამთავრე = bitirdim
+soz: ყიდით = satıyorsunuz
+orn: მეცნიერებათა აკადემია ამ ქუჩაზეა. = Bilimler Akademisi bu caddededir.
+orn: მეგობარნო, დღეს საზეიმო დღეა! = Dostlar, bugün törensel bir gün!
+orn: სხვათა შორის, ხვალ ბაზარი დაკეტილია. = Bu arada, yarın pazar kapalı.
+kon: პროფესორი: ქალბატონო, რა ღირს ვაშლნი თქვენნი? = Hanımefendi, elmalarınız kaçadır?
+kon: გამყიდველი: რომელნი, ბატონო? წითელნი თუ მწვანენი? = Hangileri beyefendi? Kırmızılar mı, yeşiller mi?
+kon: პროფესორი: თქვენ ძველი ქართული იცით?! = Siz eski Gürcüce biliyor musunuz?!
+kon: გამყიდველი: ფილოლოგია დავამთავრე, ბატონო. = Filoloji bitirdim beyefendi.
+kon: პროფესორი: და ვაშლს ყიდით? = Ve elma mı satıyorsunuz?
+kon: გამყიდველი: ვაშლი ახალია, სიტყვები – ძველი. ორივე გემრიელია. = Elma taze, sözcükler eski. İkisi de lezzetli.
+kon: პროფესორი: მაშინ ორი კილო მომეცით. = O zaman iki kilo verin.
+kon: გამყიდველი: ვაშლი თუ ლექსი? = Elma mı, şiir mi?
+[dene]
+sec|Kürsüde “Aziz dostlar!” nasıl denir?|{ძვირფასო მეგობარნო!}|{ძვირფასო მეგობარნი!};{ძვირფასი მეგობრების!};{ძვირფასო მეგობართა!}|{-ნო}
+sec|Satıcı profesörü neyle şaşırttı?|Aynı eski üslupla yanıt verdi.|Elmayı pahalı sattı.;Onu tanımadı.;Pazarı kapattı.|{რომელნი, ბატონო?}
+[test]
+esle|Bugünkü biçimi eskisiyle eşleştir.|{კაცები}={კაცნი};{კაცების}={კაცთა};{მეგობრებო}={მეგობარნო};{წითლები}={წითელნი}||İki çoğul
+sirala|“Bilimler Akademisi bu caddededir.”|{მეცნიერებათა აკადემია ამ ქუჩაზეა.}|{ქალაქში}|{-თა}
+sec|{ბავშვთა დაცვის დღე} neyin günüdür?|çocukları korumanın|öğretmenlerin;kitapların;kadınların|{ბავშვთა} çocukların
+
+@ 3
+tablo: Yazının yolculuğu|Üstüne;Neyle|{ქვა};{ჩაქუჩი}|{ეტრატი};{ფრთა}|{ქაღალდი};{კალამი}|{ეკრანი};{თითი}
+tablo: Kaynağa dört soru|Soru;Türkçe|{ვინ დაწერა?};Kim yazdı?|{როდის დაწერა?};Ne zaman yazdı?|{სად ინახება?};Nerede saklanıyor?|{ვის მიმართავს?};Kime sesleniyor?
+anlat: {ხელი} (el) kökünden bir aile: {ხელნაწერი} (el yazması), {ხელმოწერა} (imza), {ხელოვანი} (sanatçı), {ხელსაქმე} (el işi). Gürcücede yazı da sanat da elden doğar!
+yanlis: {წარწერა მეხუთე საუკუნეა.}|{წარწერა მეხუთე საუკუნისაა.}|“-e ait”: {-ისაა}
+soz: ჩაქუჩი = çekiç
+soz: ინახება = saklanıyor
+soz: მიმართავს = sesleniyor, hitap ediyor
+soz: შეისწავლეს = incelediler
+soz: ხელმოწერა = imza
+soz: ხელოვანი = sanatçı
+soz: ნამდვილად = gerçekten
+soz: მცველი = bekçi, koruyucu
+orn: წერილი ხელმოწერის გარეშეა. = Mektup imzasız.
+orn: ეს ქრონიკა სად ინახება? = Bu kronik nerede saklanıyor?
+orn: მეცნიერებმა ხელნაწერი შეისწავლეს. = Bilginler el yazmasını incelediler.
+kon: ბიჭი: ეს ქვა ნამდვილად ძველია? = Bu taş gerçekten eski mi?
+kon: მცველი: ათას ხუთასი წლისაა. = Bin beş yüz yıllık.
+kon: ბიჭი: საიდან იცით? = Nereden biliyorsunuz?
+kon: მცველი: მეცნიერებმა ასოები შეისწავლეს. = Bilginler harfleri inceledi.
+kon: ბიჭი: და რა წერია? = Peki ne yazıyor?
+kon: მცველი: „ეს ქვა დავითმა დადო.“ = “Bu taşı Davit koydu.”
+kon: ბიჭი: სულ ეს არის? = Hepsi bu mu?
+kon: მცველი: დავითი დიდი ხანია აღარ არის, მაგრამ შენ დღეს მისი სახელი გაიგე. = Davit çoktandır yok, ama sen bugün onun adını öğrendin.
+kon: ბიჭი: მაშინ მეც დავწერ ჩემს სახელს! = O zaman ben de adımı yazacağım!
+kon: მცველი: ქაღალდზე! = Kâğıda!
+[dene]
+sec|{ხელმოწერა} ne demektir?|imza|el işi;yazıt;eldiven|el + yazma
+sec|Bekçi son sözünü neden aceleyle söyledi?|Çocuk taşı çizmesin diye|Çocuk kâğıt istedi diye;Müze kapandı diye;Taş düştü diye|{ქაღალდზე!}
+[test]
+esle|Yüzeyi aracıyla eşleştir.|{ქვა}={ჩაქუჩი};{ეტრატი}={ფრთა};{ქაღალდი}={კალამი};{ეკრანი}={თითი}||Yazı
+sirala|“Bilginler el yazmasını incelediler.”|{მეცნიერებმა ხელნაწერი შეისწავლეს.}|{წიგნი}|yapanlar: {-მა}
+sec|“Yazıt beşinci yüzyıldandır.” hangisidir?|{წარწერა მეხუთე საუკუნისაა.}|{წარწერა მეხუთე საუკუნეა.};{წარწერა ხუთი საუკუნეშია.};{წარწერა მეხუთე საუკუნეს.}|{-ისაა}
+
+@ 4
+tablo: Programcının soruları|Soru;Türkçe|{რას გვიყვება ეს ნივთი?};Bu eşya bize ne anlatıyor?|{ვის ეკუთვნოდა?};Kime aitti?|{საიდან ვიცით?};Nereden biliyoruz?|{რამ გაგაკვირვათ?};Sizi ne şaşırttı?
+anlat: Eski yazıcılar başlıkları çoğu kez kırmızı mürekkeple yazardı. Bugün “kırmızı başlık” geleneğini renkli kalemle sürdüren her öğrenci, bilmeden bin yıllık bir alışkanlığı yaşatır.
+yanlis: {ეს წიგნი ბებიაჩემი ეკუთვნოდა.}|{ეს წიგნი ბებიაჩემს ეკუთვნოდა.}|Kime aitse {-ს} alır
+soz: მსმენელი = dinleyici
+soz: ხაზზე = hatta (telefonda)
+soz: სათაური = başlık
+soz: ეკუთვნოდა = aitti
+soz: ალუბალი = vişne
+soz: მურაბა = reçel
+soz: რეცეპტი = tarif; reçete
+soz: შლიდა = açardı (sayfayı)
+orn: ეს სახლი ვის ეკუთვნოდა? = Bu ev kime aitti?
+orn: სათაური წითელი მელნით წერია. = Başlık kırmızı mürekkeple yazılı.
+orn: ხაზზე ხართ, გისმენთ! = Hattasınız, sizi dinliyoruz!
+kon: წამყვანი: ხაზზე ჩვენი მსმენელია. გისმენთ! = Hatta bir dinleyicimiz var. Sizi dinliyoruz!
+kon: მსმენელი: გამარჯობა! მეც მაქვს ძველი წიგნი. ლაქაც აქვს! = Merhaba! Benim de eski bir kitabım var. Lekesi de var!
+kon: მანანა: რა საინტერესოა! რა ფერის ლაქაა? = Ne ilginç! Leke ne renk?
+kon: მსმენელი: წითელი. = Kırmızı.
+kon: მანანა: შეიძლება, მელანია. ძველად სათაურებს წითელი მელნით წერდნენ. = Belki mürekkeptir. Eskiden başlıkları kırmızı mürekkeple yazarlardı.
+kon: მსმენელი: არა მგონია. ალუბლის სუნი აქვს. = Sanmam. Vişne kokuyor.
+kon: მანანა: ... რა წიგნია? = ... Ne kitabı bu?
+kon: მსმენელი: ბებიაჩემის რეცეპტები. მურაბის გვერდია. = Ninemin tarifleri. Reçel sayfası.
+kon: მანანა: მაშინ ესეც წყაროა! ბებიათქვენი ამ გვერდს ყველაზე ხშირად შლიდა. = O zaman bu da kaynaktır! Nineniz en çok bu sayfayı açarmış.
+[dene]
+sec|“Bu ev kime aitti?” hangisidir?|{ეს სახლი ვის ეკუთვნოდა?}|{ეს სახლი ვინ ეკუთვნოდა?};{ეს სახლი ვისი ეკუთვნოდა?};{ეს სახლი ვინ იყო?}|{ვის}
+sec|Vişne lekesi ninenin nesini anlatıyor?|en sevdiği tarifi|okuma bilmediğini;yaşını;kitabı sevmediğini|leke de kaynaktır
+[test]
+sirala|“Başlık kırmızı mürekkeple yazılı.”|{სათაური წითელი მელნით წერია.}|{ფანქრით}|{მელნით} mürekkeple
+dinle|{ხაზზე ხართ, გისმენთ!}|Hattasınız, sizi dinliyoruz!|Hat kesildi, bekleyin!;Beni dinleyin!;Çizgiyi çizin!|yayın dili
+sec|Manana neden önce mürekkep dedi?|Eskiden başlıklar kırmızı yazılırdı.|Vişneyi sevmez.;Kitabı görmüştü.;Dinleyici öyle dedi.|kırmızı başlık
+
+@ 5
+tablo: Tarihi canlandır|Geçmiş;Canlı şimdiki|{წერდნენ};{წერენ}|{გამოვიდა};{გამოდის}|{დაიწყო};{იწყება}|{მოვიდა};{მოდის}
+anlat: Çizelgeye bir örnek daha: ekmeğin tarihi (bu ders için yazıldı). Yıl yok, ama sıra sözcükleri var: {ჯერ} (önce), {მერე} (sonra), {დღეს} (bugün). Fiiller geçmişten şimdiye nasıl kayıyor, izle.
+oku: ჯერ იყო ხორბალი, ველური და პატარა. = Önce buğday vardı, yabani ve küçük.
+oku: ერთ დღეს ადამიანმა მარცვალი მიწაში ჩააგდო და დაელოდა. = Bir gün insan taneyi toprağa attı ve bekledi.
+oku: ეს პირველი მოთმინება იყო. = Bu, ilk sabırdı.
+oku: მერე მოდის ქვა, რომელიც მარცვალს ფქვავს. = Sonra taneyi öğüten taş gelir.
+oku: მერე მოდის ცეცხლი და თონე. სახლში პირველად პურის სუნი დგას. = Sonra ateş ve tandır gelir. Evde ilk kez ekmek kokusu vardır.
+oku: მერე მოდის ქალაქი, რიგი და ფასი. = Sonra kent, kuyruk ve fiyat gelir.
+oku: დღეს პური პარკში იყიდება, თხლად დაჭრილი. = Bugün ekmek poşette, ince dilimlenmiş satılıyor.
+oku: მაგრამ როცა ვინმე ცხელ პურს ხელით ტეხს, საათი ჩერდება. = Ama biri sıcak ekmeği eliyle böldü mü saat durur.
+oku: ათასი წლის წინაც ასე ტეხდნენ. = Bin yıl önce de böyle bölerlerdi.
+soz: ხორბალი = buğday
+soz: ველური = yabani, vahşi
+soz: მოთმინება = sabır
+soz: ფქვავს = öğütüyor
+soz: თონე = tandır (ekmek için)
+soz: რიგი = kuyruk, sıra
+soz: პარკი = poşet; park
+soz: ტეხს = bölüyor, kırıyor
+yanlis: {ქვა, რომელიც მარცვალი ფქვავს}|{ქვა, რომელიც მარცვალს ფქვავს}|Öğütülen şey {-ს} alır
+orn: სახლში ყავის სუნი დგას. = Evde kahve kokusu var.
+orn: პურის რიგში ათი კაცი იდგა. = Ekmek kuyruğunda on kişi duruyordu.
+orn: მოთმინება არ მყოფნის. = Sabrım yetmiyor.
+[dene]
+sec|Metne göre “ilk sabır” neydi?|taneyi ekip beklemek|kuyrukta durmak;ekmeği kesmek;ateş yakmak|{დაელოდა}
+sec|{საათი ჩერდება} ne anlatır?|Değişmeyen bir an|Saatin bozulduğunu;Fırının kapandığını;Ekmeğin bittiğini|bugün = bin yıl önce
+[test]
+sirala|“Evde kahve kokusu var.”|{სახლში ყავის სუნი დგას.}|{ჩაის}|{სუნი დგას}
+esle|Geçmişi canlı şimdikiyle eşleştir.|{წერდნენ}={წერენ};{გამოვიდა}={გამოდის};{დაიწყო}={იწყება};{მოვიდა}={მოდის}||Tarihsel şimdi
+sec|{თონე} nedir?|ekmek pişirilen tandır|buğday tarlası;ekmek poşeti;değirmen taşı|ateş ve ekmek
+
+@ 6
+tablo: Kalıp ve Merçule|Türün kalıbı;Merçuleʼnin eki|mucizeler;yol, iklim, ekmek|kusursuz kişi;yorulan insan|gökyüzü;kaya, toprak, su
+anlat: Aşağıdaki konuşma bu ders için yazıldı. Kayalık bir yamaçta iki kişi ilk günü yaşıyor:
+kon: მუშა: მამაო, აქ ვერაფერს ავაშენებთ. სულ კლდეა! = Peder, burada hiçbir şey kuramayız. Hep kaya!
+kon: ბერი: კლდე კარგია. სახლი არ ჩამოიშლება. = Kaya iyidir. Ev yıkılmaz.
+kon: მუშა: და ბაღი? კლდეზე კომბოსტო არ იზრდება! = Ya bahçe? Kayada lahana yetişmez!
+kon: ბერი: მიწას ქვემოდან ამოვიტანთ, კალათით. = Toprağı aşağıdan, sepetle çıkarırız.
+kon: მუშა: რამდენი კალათი დაგვჭირდება? = Kaç sepet gerekecek?
+kon: ბერი: ერთი. = Bir.
+kon: მუშა: ერთი?! = Bir mi?!
+kon: ბერი: ერთი დღეს. და ერთი ხვალ. = Bugün bir. Yarın da bir.
+soz: სასწაული = mucize
+soz: ჩამოიშლება = yıkılır, çöker
+soz: კომბოსტო = lahana
+soz: კალათა = sepet
+soz: ამოვიტანთ = yukarı çıkarırız
+soz: დაგვჭირდება = bize gerekecek
+soz: მამაო = peder (seslenme)
+yanlis: {რამდენი კალათები დაგვჭირდება?}|{რამდენი კალათი დაგვჭირდება?}|{რამდენი} + tekil
+orn: ახალი ხიდი არ ჩამოიშლება. = Yeni köprü yıkılmaz.
+orn: კიდევ ერთი კაცი დაგვჭირდება. = Bize bir kişi daha gerekecek.
+orn: მას სასწაულის სჯერა. = Mucizeye inanıyor.
+kultur: Yazıcıları en iyi yine kendi notları tanıtır. Yoane Zosime onuncu yüzyılda Filistinʼde ve Sina Dağıʼnda çalışmış bir Gürcü keşişiydi: Kitap çoğaltır, eskiyenleri yeniden ciltlerdi. Yaşamı üstüne bilinenlerin çoğu, ciltlediği kitaplara düştüğü bu küçük notlardan gelir.
+[dene]
+sec|Keşişin yöntemi neye dayanıyor?|her gün küçük bir adıma|büyük paraya;çok işçiye;mucizeye|{ერთი დღეს, ერთი ხვალ}
+sec|Yoane Zosimeʼyi nereden tanıyoruz?|kitaplara yazdığı notlardan|heykellerden;filmlerden;mektuplarına gelen yanıtlardan|kenar notu
+[test]
+sirala|“Bize bir kişi daha gerekecek.”|{კიდევ ერთი კაცი დაგვჭირდება.}|{კაცები}|{კიდევ ერთი}
+sec|{კლდეზე კომბოსტო არ იზრდება} işçinin hangi kaygısıdır?|yiyecek|soğuk;yalnızlık;uzaklık|bahçe nerede?
+esle|Sözcüğü anlamıyla eşleştir.|{სასწაული}=mucize;{კალათა}=sepet;{კლდე}=kaya;{ნიადაგი}=ekilen toprak||Handzta
+
+@ 7|Konuşma|{მუზეუმი ჩემს სახლში}: Evimdeki müze
+anlat: Küçük Nutsa evini müzeye çevirdi. Dayısı ilk ziyaretçi. Rehber dilini dinle; sonra kendi evini sen gezdireceksin!
+kon: ნუცა: კეთილი იყოს თქვენი მობრძანება ჩვენს მუზეუმში! ბილეთი ერთი კანფეტი ღირს. = Müzemize hoş geldiniz! Bilet bir şekerdir.
+kon: ბიძია: რა ძვირია! აი, ინებეთ. = Ne pahalı! İşte, buyurun.
+kon: ნუცა: პირველი ექსპონატი: სავარძელი, მეოცე საუკუნე. ბაბუას აქ ყოველ საღამოს სძინავს. = Birinci eser: koltuk, yirminci yüzyıl. Dedem her akşam burada uyur.
+kon: ბაბუა: არ მძინავს, ვფიქრობ! = Uyumuyorum, düşünüyorum!
+kon: ნუცა: მეორე ექსპონატი: ხაზები კედელზე. ეს ჩვენი ქრონიკაა. აქ დედაჩემი ხუთი წლისაა, აქ კი – ათის. = İkinci eser: duvardaki çizgiler. Bu bizim kroniğimiz. Burada annem beş yaşında, burada ise on.
+kon: ბიძია: და ეს ხაზი, ყველაზე დაბალი? = Ya şu en alçak çizgi?
+kon: ნუცა: ეს შენ ხარ. დედა ამბობს, რომ სულ ტიროდი. = O sensin. Annem hep ağladığını söylüyor.
+kon: ბიძია: ეს წყარო სანდო არ არის! = Bu kaynak güvenilir değil!
+kon: ნუცა: მესამე ექსპონატი ბაბუაა. ხელით ნუ შეეხებით! = Üçüncü eser dedem. Elle dokunmayın!
+kon: ბაბუა: გვერდით დაჯდომა შეიძლება. = Yanıma oturmak serbest.
+soz: კეთილი იყოს თქვენი მობრძანება! = hoş geldiniz! (resmî)
+soz: ინებეთ = buyurun, alın
+soz: ექსპონატი = sergilenen eser
+soz: სავარძელი = koltuk
+soz: სანდო = güvenilir
+soz: შეეხებით = dokunursunuz
+soz: კანფეტი = şeker, şekerleme
+soz: გვერდით = yanına, yanında
+tablo: Rehberin beş cümlesi|İş;Cümle|karşıla;{კეთილი იყოს თქვენი მობრძანება!}|göster;{აქ ხედავთ ...}|dikkat çek;{ყურადღება მიაქციეთ ...}|soru iste;{შეკითხვა ხომ არ გაქვთ?}|bitir;{გმადლობთ ყურადღებისთვის!}
+anlat: Nutsa her esere bir yüzyıl ve bir insan ekler: {მეოცე საუკუნე} + “dedem”. Müze dili soğuktur, ama yanına bir insan koyunca eşya konuşur. “Dokunmayın”la başlayıp “oturun”la biten gezi, kısa bir öykü olur.
+yanlis: {ყურადღება მიაქციეთ ეს ხაზები!}|{ყურადღება მიაქციეთ ამ ხაზებს!}|{-ს} ister
+yanlis: {ხელით შეეხებით ნუ!}|{ხელით ნუ შეეხებით!}|{ნუ} fiilin önünde
+orn: ყურადღება მიაქციეთ ამ ლაქას! = Şu lekeye dikkat edin!
+orn: შეკითხვა ხომ არ გაქვთ? = Sorunuz var mı acaba?
+orn: ეს ინფორმაცია სანდოა. = Bu bilgi güvenilir.
+anlat: Konuşma görevi: Evinde üç “eser” seç. Her birine bir yüzyıl, bir kişi, bir sır ver. Beş rehber cümlesini de kullan, iki dakika konuş.
+[dene]
+sec|Duvardaki çizgiler neyin kroniği?|çocukların boyunun|evin fiyatının;depremlerin;konukların|büyüme
+sec|Dayı neden “kaynak güvenilir değil” dedi?|Ağladığı söylenince utandı.|Bilet pahalıydı.;Çizgi silinmişti.;Kronik kayıptı.|şaka
+dinle|{შეკითხვა ხომ არ გაქვთ?}|Sorunuz var mı acaba?|Yanıtınız yok mu?;Soru sormayın!;Sorunuzu unuttunuz mu?|{ხომ არ} kibar soru
+sirala|“Şu lekeye dikkat edin!”|{ყურადღება მიაქციეთ ამ ლაქას!}|{ლაქა}|{ყურადღება მიაქციეთ} + {-ს}
+yaz|“Koltuk” sözcüğünü Gürcüce yaz.|{სავარძელი}||{სა-ვარ-ძე-ლი}
+[test]
+sec|Dedenin son sözü müzeyi neye çevirdi?|sıcak bir eve|kapalı bir yere;dükkâna;okula|oturmak serbest
+esle|İşi cümlesiyle eşleştir.|karşıla={კეთილი იყოს თქვენი მობრძანება!};göster={აქ ხედავთ ...};soru iste={შეკითხვა ხომ არ გაქვთ?};bitir={გმადლობთ ყურადღებისთვის!}||Rehber
+dinle|{ხელით ნუ შეეხებით!}|Elle dokunmayın!|Elinizi yıkayın!;Elinizi verin!;Dokunabilirsiniz!|{ნუ}
+sirala|“Bu bilgi güvenilir.”|{ეს ინფორმაცია სანდოა.}|{არ}|{სანდო} + {-ა}
+yaz|“Güvenilir” sözcüğünü Gürcüce yaz.|{სანდო}||{სან-დო}
+sec|{ეს ექსპონატი მეოცე ___ .}|{საუკუნისაა}|{საუკუნეს};{საუკუნემ};{საუკუნეები}|ait olma
+sec|“Elle dokunmayın!” hangisidir?|{ხელით ნუ შეეხებით!}|{ხელით შეეხებით ნუ!};{ხელი ნუ შეეხება!};{ხელით შეეხეთ!}|{ნუ} önde
+sec|Biletin bir şeker olması ne katıyor?|oyun havası|kâr;öfke;hüzün|çocuk müzesi
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özeti oku. Sonra evindeki en eski sözcüğü bul: Ailende kullanılan ama arkadaşlarının bilmediği bir söz var mı?
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Eski yapan;{კაცმან → კაცმა}|Eski çoğul;{კაცნი, კაცთა}|Aziz dostlar!;{ძვირფასო მეგობარნო!}|... yüzyıldan;{საუკუნისაა}|Kime aitti?;{ვის ეკუთვნოდა?}|Dikkat edin;{ყურადღება მიაქციეთ}|Güvenilir;{სანდო}
+anlat: Çeviri tuzağı: “Eski” üç ayrı sözcüktür. Yaşı çoksa {ძველი}, görevi bittiyse {ყოფილი}, yıprandıysa {გაცვეთილი}. {ძველი მეგობარი} uzun yılların dostudur; {ყოფილი მეგობარი} ise artık dost değildir!
+yanlis: “Eski müdürümüz” (artık müdür değil) = {ჩვენი ძველი დირექტორი}|“Eski müdürümüz” = {ჩვენი ყოფილი დირექტორი}|görevi bitmiş: {ყოფილი}
+orn: ის ჩემი ძველი მეგობარია. = O benim eski dostumdur.
+orn: ეს სახლი ყოფილი სკოლაა. = Bu ev eski bir okuldur (eskiden okuldu).
+orn: გაცვეთილი ფეხსაცმელი გადააგდე. = Eskimiş ayakkabıyı at.
+soz: ყოფილი = eski, önceki (görevi bitmiş)
+oku: მინაწერი = Kenar notu
+oku: ბიბლიოთეკაში ძველი წიგნი იყო, რომელსაც ფართო კიდეები ჰქონდა. = Kitaplıkta geniş kenarlı eski bir kitap vardı.
+oku: პირველ გვერდზე ვიღაცას ეწერა: „ცივა. მარტო ვარ.“ = İlk sayfaya biri şunu yazmıştı: “Soğuk. Yalnızım.”
+oku: ქვემოთ, სხვა ხელით: „მეც. ორასი წლის შემდეგ.“ = Altında, başka bir elle: “Ben de. İki yüz yıl sonra.”
+oku: კიდევ უფრო ქვემოთ, ფანქრით: „გარეთ ომია. ამ წიგნს სარდაფში ვკითხულობ. მარტო არ ხართ.“ = Daha da aşağıda, kurşun kalemle: “Dışarıda savaş var. Bu kitabı bodrumda okuyorum. Yalnız değilsiniz.”
+oku: ბიბლიოთეკარი მკაცრი ქალი იყო. ის ყველას ეუბნებოდა: „წიგნებში წერა აკრძალულია!“ = Kitaplık görevlisi sert bir kadındı. Herkese şöyle derdi: “Kitaplara yazmak yasaktır!”
+oku: იმ საღამოს მან კარი დაკეტა, სინათლე აანთო და კალამი აიღო. = O akşam kapıyı kilitledi, ışığı yaktı ve kalemi aldı.
+oku: დილით წიგნი ისევ თავის ადგილას იდო. = Sabah kitap yine yerinde duruyordu.
+oku: კიდეზე ერთი ახალი სტრიქონი ეწერა: „მეც აქ ვარ.“ = Kenarında yeni bir satır vardı: “Ben de buradayım.”
+soz: ფართო = geniş
+soz: სარდაფი = bodrum
+soz: მკაცრი = sert, katı
+soz: აკრძალულია = yasaktır
+soz: ეწერა = yazılıydı; yazmıştı
+soz: ვიღაცას = birinin, birine
+anlat: Yazma görevi: Aynı kitaba yüz yıl sonra sen ne yazardın? Bir satır yaz, sonra o satırı kimin okuyacağını altı cümlede düşle.
+[dene]
+sec|Görevli neden kendi kuralını bozdu?|Notlar onu da yalnız bırakmadı.|Kalemi denemek istedi.;Müdür istedi.;Kitap kendisinindi.|{მეც აქ ვარ}
+sec|“Eski müdürümüz” (artık değil) hangisidir?|{ჩვენი ყოფილი დირექტორი}|{ჩვენი ძველი დირექტორი};{ჩვენი გაცვეთილი დირექტორი};{ჩვენი უძველესი დირექტორი}|{ყოფილი}
+sirala|“O benim eski dostumdur.”|{ის ჩემი ძველი მეგობარია.}|{ყოფილი}|{ძველი}
+yaz|“Yasaktır” sözcüğünü Gürcüce yaz.|{აკრძალულია}||{აკრ-ძა-ლუ-ლი-ა}
+dinle|{მარტო არ ხართ.}|Yalnız değilsiniz.|Yalnızsınız.;Yalnız mısınız?;Yalnız kalmayın.|{არ ხართ}
+[test]
+sec|Kurşun kalemli not hangi zamanda yazılmış?|savaşta|bin yıl önce;bu sabah;bayramda|{გარეთ ომია}
+sirala|“Kitaplara yazmak yasaktır!”|{წიგნებში წერა აკრძალულია!}|{კითხვა}|eylem adı: {წერა}
+dinle|{ეს სახლი ყოფილი სკოლაა.}|Bu ev eskiden okuldu.|Bu ev okula yakın.;Okul bu evden eski.;Bu eski ev okul olacak.|{ყოფილი}
+sec|Boşluğa ne gelir? {ეს წიგნი ___ ეკუთვნოდა?}|{ვის}|{ვინ};{ვისი};{ვინმე}|kime
+yaz|“Geniş” sözcüğünü Gürcüce yaz.|{ფართო}||{ფარ-თო}
+sec|Eskimiş ayakkabı nasıldır?|{გაცვეთილი}|{ყოფილი};{თანამედროვე};{ველური}|yıpranmış
+esle|“Eski”yi eşleştir.|{ძველი}=yaşı çok;{ყოფილი}=görevi bitmiş;{გაცვეთილი}=yıpranmış;{უძველესი}=en eski||Dört eski
+sec|Kitabın kenarları neye dönüştü?|yüzyıllar süren bir konuşmaya|bir haritaya;bir tarife;bir faturaya|{მეც}
+
+@@
+sec|{ყურადღება მიაქციეთ ___!}|{ამ წარწერას}|{ეს წარწერა};{ამ წარწერამ};{ეს წარწერის}|{-ს}
+dinle|{წარწერა მეხუთე საუკუნისაა.}|Yazıt beşinci yüzyıldandır.|Yazıt beş yüz yıllıktır.;Beşinci yazıt burada.;Yazıt beş satırdır.|{საუკუნისაა}
+sirala|“Çağdaş okur eski metni de anlıyor.”|{თანამედროვე მკითხველი ძველ ტექსტსაც იგებს.}|{წერს}|{-საც} de
+sec|{ძვირფასო მეგობარნო!} nerede söylenir?|kürsüde|kasada;telefonda mesajda;otobüste|törensel üslup
+yaz|“Mucize” sözcüğünü Gürcüce yaz.|{სასწაული}||{სას-წა-უ-ლი}
