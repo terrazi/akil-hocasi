@@ -14,10 +14,10 @@ async def m():
                 await g.screenshot(path=f'/tmp/kar/r_{ad}_{i}.png')
             T=lambda s: g.click(f'[data-is="{s}"]')
             await g.goto(U); await T('yeni'); await g.fill('#pad','Deniz')
-            await g.click('.yuzsek button:nth-child(1)'); n=[await g.locator('.yuzler button').count()]; await bak('1yuz'); assert await g.evaluate("[...document.querySelectorAll('.yuzler button')].slice(0,2).map(b=>b.dataset.r).join()")=='yuz-289,yuz-290'
+            await g.click('.yuzsek button:nth-child(1)'); n=[await g.locator('.yuzler button').count()]; await bak('1yuz'); assert await g.evaluate("[...document.querySelectorAll('.yuzler button')].slice(0,2).map(b=>b.dataset.r).join()")=='yuz-343,yuz-344'
             for i in range(2,7): await g.click(f'.yuzsek button:nth-child({i})'); n.append(await g.locator('.yuzler button').count()); await g.wait_for_timeout(100)
-            assert sum(n)==288+53+18,n
-            r=await g.evaluate("(()=>{const o=[];document.querySelectorAll('.yuzsek button').forEach(b=>{b.click();document.querySelectorAll('.yuzler button').forEach(x=>o.push(x.dataset.r))});return [o.length,new Set(o).size,o.includes('yuz-327')]})()"); assert r==[359,359,False],r
+            assert sum(n)==288+89+18,n
+            r=await g.evaluate("(()=>{const o=[];document.querySelectorAll('.yuzsek button').forEach(b=>{b.click();document.querySelectorAll('.yuzler button').forEach(x=>o.push(x.dataset.r))});return [o.length,new Set(o).size,o.includes('yuz-327')]})()"); assert r==[395,395,False],r
             await T('kaydet'); await g.wait_for_selector('.dil')
             for l,N in(('ka',15),('en',14)):
                 await T('dil-'+l); await g.wait_for_selector('.bolumler'); assert not await g.locator('.rozb').count(); assert 'Çalıştıkça' in await g.inner_text('[data-is=rozet]'); await T('rozet'); await g.wait_for_selector('.rozl'); assert await g.locator('.rozl li').count()==N,await g.locator('.rozl li').count(); assert not await g.locator('.rozl .ok').count(); await bak(l+'2bos')
