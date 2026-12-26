@@ -323,3 +323,6 @@ B2 PLANI yazıldı (ka/en plan_B2.md, 20'şer ünite). DERS B2 1-2. üniteler ya
 - Art4Apps ÇİZİMLERİ (yaklaşık 130 sözcük, CC BY-SA 3.0): kullanıcı fotoğraf istediği için KONMADI; örnek tablo teslim/"Cizim ornekleri.jpg" gösterildi, yanıtına göre.
 - TESLİMDEN ÖNCE: yardım sayfasına "Görsel kaynakları" bölümü (acik_kaynak.json'dan; CC BY-SA için ad ve lisans şart).
 - 26.12 21:41 SES: 9 parça alındı, yeni 90.545 ses dosyası; kalan parçalar 0 4 5 6 12 13 14 16 17 18 19.
+- 26.12 21:52 FOTOĞRAF ARAMASI HAZIR: gorsel/commons_sorgu.txt (634 sözcük, hepsinin İngilizce arama sözü) + gorsel/commons.py (ara → tablo → gözle seçip gorsel/commons_secim.txt yaz → al → /tmp/commons_bag.txt'yi gözden geçirip resim_bag.txt'ye ekle → yap.py, duydiz_liste.py, gorsel_kaynak.py, paketle klasor). Lisans süzgeci ve kesme yerelde sınandı; siteye BAĞLANILMADI, kullanıcının "ekledim" demesi bekleniyor.
+- Yardım sayfasına "Görsel kaynakları" bölümü eklendi: betik/gorsel_kaynak.py → program/src/gorsel_kaynak.js (acik_kaynak.json'dan; yalnız kullanılan resimler). Paketlemeden önce çalıştır.
+- Sınamalar temiz: Sözcük Yaz (1.050 sözcük × 2 ekran), panel, rozet, sözlük, yardım.

@@ -1,0 +1,2 @@
+/* betik/gorsel_kaynak.py üretir */
+const GORSEL_KAYNAK = [["Tux Paint resim koleksiyonu (GPL 2 ya da kamu malı)", "Jüpiter, güve, karatavuk, kiraz, nergis, sümüklü böcek, tarlakuşu, tekerlek, viyolonsel, yaban arısı, zencefil"], ["Art4Apps, art4apps.org (Creative Commons BY-SA 3.0; kare kesildi)", "akrep, erik, kabak, vadi, yaban tavşanı, çalıkuşu, ısıtıcı"], ["Kamu malı ve CC0 fotoğraflar", "billur, buzul, devedikeni, duman, fosil, krater, kum tepesi, kuş tüyü, mermer, motor, sarmal, ufuk, vazo, zırh"]];
