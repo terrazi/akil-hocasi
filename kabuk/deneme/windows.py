@@ -12,6 +12,21 @@ if not wv():   # deneme bilgisayarında bileşen yoksa Microsoft'un kendi kurucu
 t=time.time(); r=subprocess.run([K,'/S'],timeout=600).returncode; print('kurulum',r,round(time.time()-t,1),'sn'); E=U+r'\DilProgrami.exe'; D=sum(len(f) for _,_,f in os.walk(U)); kisayol=[x for x in os.listdir(os.path.join(os.environ['USERPROFILE'],'Desktop')) if x.endswith('.lnk')]
 H+=yaz('Windows kurulum',dict(asama='kurulum',tamam=[f'kod {r}',f'dosya {D}',f'kısayol {kisayol}',f'WebView2 {wv()}'],hata=[] if r==0 and os.path.isfile(E) and D>50 and kisayol else ['kurulum eksik']))
 O=dict(os.environ)
+def wr():   # istek karşılama yolları: hem mono (paketteki derleyici) hem Windows'un kendi derleyicisi
+    k=os.path.abspath('kabuk/deneme/wr.cs'); csc=r'C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe'; d=os.path.abspath('wrd'); os.makedirs(d,exist_ok=True)
+    for x in('Microsoft.Web.WebView2.Core.dll','Microsoft.Web.WebView2.WinForms.dll'): shutil.copy(U+'\\'+x,d)
+    shutil.copytree(U+r'\kitaplik',d+r'\kitaplik',dirs_exist_ok=True); r=subprocess.run([csc,'/nologo','/target:winexe','/out:'+d+r'\wr_csc.exe','/r:'+d+r'\Microsoft.Web.WebView2.Core.dll','/r:'+d+r'\Microsoft.Web.WebView2.WinForms.dll',k],capture_output=True); print('csc',r.returncode,r.stdout.decode('utf8','replace')[-800:])
+    if os.path.exists('cikti/wr_mono.exe'): shutil.copy('cikti/wr_mono.exe',d)
+    for ad in('wr_csc','wr_mono'):
+        T=''
+        for m in((1,2,3,4,5,6,7) if ad=='wr_csc' else (1,4,5)):
+            if not os.path.exists(d+f'\\{ad}.exe'): continue
+            g=d+f'\\{ad}{m}.txt'; p=subprocess.Popen([d+f'\\{ad}.exe',str(m),g])
+            try: p.wait(30)
+            except subprocess.TimeoutExpired: p.kill()
+            T+=f'[{m}] '+(open(g,encoding='utf8',errors='replace').read().replace('\r\n',' | ')[:420] if os.path.exists(g) else 'günlük yok')+'\n'
+        print(T); print(f'::notice title=WebView2 yolları {ad}::'+T.replace('%','%25').replace('\n','%0A'),flush=True)
+wr()
 def ekran(ad):
     try: from PIL import ImageGrab; ImageGrab.grab().save(f'{G}/{ad}.png'); gunluk(f'{G}/{ad}.png',ad,1000)
     except Exception as e: print('görüntü',e)

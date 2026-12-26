@@ -6,7 +6,7 @@ class Sayfa:
         while time.time()-t<sn:
             try:
                 L=[x for x in json.load(urllib.request.urlopen(f'http://127.0.0.1:{port}/json',timeout=5)) if x.get('type')=='page' and re.search(r'dil\.yerel|dil\.localhost|0\.0\.0\.1|chrome-error',x.get('url',''))]
-                if L: s.w=websocket.create_connection(L[0]['webSocketDebuggerUrl'],timeout=240,suppress_origin=True); s.n=0; return
+                if L: s.w=websocket.create_connection(L[0]['webSocketDebuggerUrl'],timeout=240,suppress_origin=True); s.n=0; s.hazir(); return
             except Exception as e: h=e
             time.sleep(1)
         raise RuntimeError(f'sayfaya bağlanılamadı: {h}')
@@ -17,6 +17,13 @@ class Sayfa:
             if y.get('id')==s.n:
                 if 'error' in y: raise RuntimeError(y['error'])
                 return y['result']
+    def hazir(s,sn=45):   # sayfa kurulana dek bekler (yükleme sürerken çalıştırılan betik yarıda kesilir)
+        t=time.time()
+        while time.time()-t<sn:
+            try: v=s.cagir('Runtime.evaluate',expression='location.protocol+(typeof window.UYG)',returnByValue=True)['result'].get('value','')
+            except RuntimeError: v=''
+            if v.endswith('object') or v.startswith('chrome-error'): time.sleep(.5); return
+            time.sleep(.5)
     def calistir(s,js):
         r=s.cagir('Runtime.evaluate',expression='(async()=>{'+js+'})()',awaitPromise=True,returnByValue=True); return r['result'].get('value') or json.dumps(dict(hata=[str(r.get('exceptionDetails',r))[:600]],tamam=[]))
     def goruntu(s,d): open(d,'wb').write(base64.b64decode(s.cagir('Page.captureScreenshot',format='png')['data']))
