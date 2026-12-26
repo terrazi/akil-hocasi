@@ -1,0 +1,289 @@
+@ 1
+tablo: Doğanın sesleri|Kim?;Ne yapar?|{წყარო};{ჩუხჩუხებს}|{ფოთლები};{შრიალებს}|{ფუტკარი};{ბზუის}|{ცეცხლი};{ტკაცუნებს}|{ქარი};{ზუზუნებს}
+tablo: Hayvanların fiilleri|Kim?;Ne yapar?|{ძაღლი};{ყეფს}|{კატა};{კნავის}|{მამალი};{ყივის}|{ჩიტი};{ჭიკჭიკებს}
+anlat: Sesli fiil kuralı hâlâ geçerli: Cansız çoğul özne tekil fiil alır ({ფოთლები შრიალებს}), canlı çoğul özne çoğul fiil ({ძაღლები ყეფენ}). Dilbilgisi canlıyı cansızdan kulağıyla ayırır!
+yanlis: {ფოთლები შრიალებენ.}|{ფოთლები შრიალებს.}|Cansız çoğul, tekil fiil
+yanlis: {ბავშვები იცინის.}|{ბავშვები იცინიან.}|Canlı çoğul, çoğul fiil
+soz: ყეფს = havlıyor
+soz: კნავის = miyavlıyor
+soz: ჭიკჭიკებს = cıvıldıyor
+soz: ხვრინავს = horluyor
+soz: კარავი = çadır
+soz: დათვი = ayı
+soz: ჯობდა = daha iyiydi
+soz: გათენება = gün ağarması, sabah oluşu
+orn: მეზობლის ძაღლი მთელი ღამე ყეფდა. = Komşunun köpeği bütün gece havladı.
+orn: დილით ჩიტები ჭიკჭიკებენ. = Sabahleyin kuşlar cıvıldıyor.
+orn: გათენებამდე ერთი საათი დარჩა. = Gün ağarmasına bir saat kaldı.
+kon: ლანა: გიო, რა ხმაა? = Gio, bu ne sesi?
+kon: გიო: ქარია. ზუზუნებს. = Rüzgâr. Uğulduyor.
+kon: ლანა: და ეს? = Ya bu?
+kon: გიო: ტოტი ჭრიალებს. = Dal gıcırdıyor.
+kon: ლანა: და ის, ძალიან ახლოს? = Ya şu, çok yakındaki?
+kon: გიო: ... დათვია! არ გაინძრე! = ... Ayı! Kımıldama!
+kon: ლანა: გიო, ეს მამაა. ხვრინავს. = Gio, bu babam. Horluyor.
+kon: გიო: დათვი ჯობდა. = Ayı daha iyiydi.
+kon: ლანა: რატომ? = Neden?
+kon: გიო: დათვი გათენებამდე წავიდოდა. = Ayı sabah olmadan giderdi.
+soz: გაინძრე = kımılda
+[dene]
+sec|{ქვები ___ .} (gıcırdıyor)|{ჭრიალებს}|{ჭრიალებენ};{ყეფენ};{კნავიან}|cansız çoğul
+sec|Gioʼya göre ayı neden daha iyi?|Sabaha dek susardı, giderdi.|Daha küçüktür.;Konuşurdu.;Çadırı severdi.|{წავიდოდა}
+[test]
+esle|Hayvanı sesiyle eşleştir.|{ძაღლი}={ყეფს};{კატა}={კნავის};{მამალი}={ყივის};{ჩიტი}={ჭიკჭიკებს}||Kim ne der?
+sirala|“Gün ağarmasına bir saat kaldı.”|{გათენებამდე ერთი საათი დარჩა.}|{ორი}|{-მდე}
+sec|Hangi cümle doğrudur?|{ფოთლები შრიალებს.}|{ფოთლები შრიალებენ.};{ფოთოლი შრიალებენ.};{ფოთლებს შრიალებს.}|cansız çoğul
+
+@ 2
+tablo: Fiilden sıfat|Fiil;Sıfat-fiil|{იცინის};{მომცინარი}|{ტირის};{მტირალი}|{დგას};{მდგარი}|{ძინავს};{მძინარე}|{ცეკვავს};{მოცეკვავე}
+tablo: Doğaya insan fiili|Kim?;Ne yapıyor?|{მთა};{ფიქრობს}|{მდინარე};{ლაპარაკობს}|{ქარი};{კარზე აკაკუნებს}|{მზე};{იღიმის}
+anlat: Kişileştirme tuzdur: Bir tutamı tat verir, avucu yemeği bozar. Hava durumunu şiir gibi sunan bir spiker ne yapar? Editör deliye döner, izleyici bayılır.
+yanlis: {ძინარე ტყე}|{მძინარე ტყე}|{მ-...-არე}
+yanlis: {მოცეკვავი ქოლგა}|{მოცეკვავე ქოლგა}|{მო-...-ე}
+soz: ამინდი = hava (durumu)
+soz: მოცეკვავე = dans eden, dansçı
+soz: ესტუმრება = konuk olacak
+soz: ტემპერატურა = sıcaklık
+soz: გრადუსი = derece
+soz: მომღიმარი = gülümseyen
+soz: გააფერადებს = renklendirecek
+soz: მტირალი = ağlayan
+orn: ხვალ კარგი ამინდი იქნება. = Yarın hava güzel olacak.
+orn: მძინარე ბავშვს ნუ გააღვიძებ. = Uyuyan çocuğu uyandırma.
+orn: გარეთ ოცი გრადუსია. = Dışarısı yirmi derece.
+kon: წამყვანი: ახლა ამინდი. დილით მძინარე ნისლი ხეობაში დარჩება. = Şimdi hava durumu. Sabahleyin uyuyan sis vadide kalacak.
+kon: რედაქტორი: ნიკა, უბრალოდ თქვი: ნისლი იქნება. = Nika, yalnızca şunu söyle: Sis olacak.
+kon: წამყვანი: შუადღისას მომღერალი წვიმა გვესტუმრება. = Öğleyin şarkı söyleyen yağmur bize konuk olacak.
+kon: რედაქტორი: ხალხს უთხარი, ქოლგა წაიღონ! = İnsanlara söyle, şemsiye alsınlar!
+kon: წამყვანი: მოცეკვავე ქოლგები ქუჩებს გააფერადებს. = Dans eden şemsiyeler sokakları renklendirecek.
+kon: რედაქტორი: და ტემპერატურა?! = Ya sıcaklık?!
+kon: წამყვანი: თორმეტი. და ერთი მომღიმარი გრადუსი. = On iki. Bir de gülümseyen bir derece.
+kon: რედაქტორი: ... მაყურებელი რეკავს. ხვალაც შენ გითხოვენ. = ... İzleyiciler arıyor. Yarın da seni istiyorlar.
+[dene]
+sec|{ცეკვავს} fiilinden sıfat hangisidir?|{მოცეკვავე}|{ცეკვარე};{მცეკვარი};{ნაცეკვი}|{მო-...-ე}
+sec|İzleyici Nikaʼyı neden istedi?|Haberi şiire çevirdiği için|Yanlış bilgi verdiği için;Sustuğu için;Şemsiye sattığı için|kişileştirme
+[test]
+sirala|“Uyuyan çocuğu uyandırma.”|{მძინარე ბავშვს ნუ გააღვიძებ.}|{მომღერალ}|{მძინარე}
+esle|Fiili sıfatıyla eşleştir.|{იცინის}={მომცინარი};{ტირის}={მტირალი};{ძინავს}={მძინარე};{დგას}={მდგარი}||Sıfat-fiil
+sec|{ქარი კარზე აკაკუნებს} nedir?|kişileştirme|sayı sözü;buyruk;olumsuzluk|insan fiili
+
+@ 3
+tablo: Ağacın bölümleri|Gürcüce;Türkçe|{ფესვი};kök|{ტანი};gövde|{ტოტი};dal|{კვირტი};tomurcuk|{ფოთოლი};yaprak
+tablo: Üç “kuru”|Sözcük;Ne için?|{ხმელი};ağaç, meyve|{მშრალი};giysi, toprak, hava|{გამხმარი};kuruyup kalmış (ekmek, çiçek)
+anlat: Kışın çıplak bir ağaca bakınca “ölmüş” sanırsın. Oysa ilkbahar daha ocak ayında dalın ucunda hazırdır: {კვირტი}. Zura ile öğretmeni bunu inceliyor.
+yanlis: {მშრალი ხე} (yaşlı, kurumuş ağaç)|{ხმელი ხე}|Ağaç için {ხმელი}
+soz: მკვდარი = ölü
+soz: ტანი = gövde, beden
+soz: საბანი = yorgan
+soz: შეხედე = bak
+soz: დაყენებული = kurulu, ayarlanmış
+soz: იანვარი = ocak (ay)
+soz: მარტი = mart
+soz: გამხმარი = kuruyup kalmış
+orn: ამ ხეს სქელი ტანი აქვს. = Bu ağacın kalın bir gövdesi var.
+orn: მაღვიძარა შვიდზეა დაყენებული. = Çalar saat yediye kurulu.
+orn: გამხმარი პური ჩიტებს მივეცი. = Kurumuş ekmeği kuşlara verdim.
+kon: ზურა: მასწავლებელო, ეს ხე მკვდარია! = Öğretmenim, bu ağaç ölmüş!
+kon: მასწავლებელი: რატომ? = Neden?
+kon: ზურა: არც ერთი ფოთოლი არ აქვს. = Tek bir yaprağı bile yok.
+kon: მასწავლებელი: ახლა იანვარია. შენ იანვარში დილით სად ხარ? = Şimdi ocak ayı. Sen ocakta sabahları neredesin?
+kon: ზურა: საბანში. = Yorganın içinde.
+kon: მასწავლებელი: ხეც საბანშია. აბა, ტოტს შეხედე. = Ağaç da yorganın içinde. Hadi, dala bak.
+kon: ზურა: პატარა ... კვირტია! = Küçük bir ... tomurcuk!
+kon: მასწავლებელი: ეს მისი მაღვიძარაა. მარტზეა დაყენებული. = O, ağacın çalar saati. Marta kurulu.
+soz: სქელი = kalın
+[dene]
+sec|Tomurcuk burada neye benzetiliyor?|çalar saate|yorgana;yaprağa;köke|{მაღვიძარა}
+sec|Çamaşır için “kuru” hangisidir?|{მშრალი}|{ხმელი};{მკვდარი};{სქელი}|giysi
+[test]
+esle|Bölümü Türkçesiyle eşleştir.|{ფესვი}=kök;{ტანი}=gövde;{ტოტი}=dal;{კვირტი}=tomurcuk||Ağaç
+sirala|“Çalar saat yediye kurulu.”|{მაღვიძარა შვიდზეა დაყენებული.}|{რვაზე}|{-ზეა}
+sec|{არც ერთი ფოთოლი არ აქვს} ne demektir?|Tek bir yaprağı yok.|Bir yaprağı var.;Yaprakları sarı.;Yaprağı düştü.|{არც ერთი}
+
+@ 4
+tablo: Kulağın yolu|Durak;Köyde;Kentte|uzak;{წყალი};{მანქანები}|yakın;{ფოთლები};{ლიფტი}|en yakın;{კოდალა};{ჩაიდანი}
+anlat: Dedenin dağda öğrettiği oyunu bu kez torun kentte oynatıyor. Aynı soru, aynı sıra, başka sesler. Kent de konuşur mu?
+yanlis: {დახუჭე თვალებს!}|{დახუჭე თვალები!}|Buyrukta nesne yalın
+yanlis: {ერთი და იგივე ადგილას}|{ერთსა და იმავე ადგილას}|Çekilince: {იმავე}
+soz: ხმაური = gürültü
+soz: ჩაიდანი = çaydanlık
+soz: ცდება = yanılıyor
+soz: ერთსა და იმავე = hep aynı (yerde)
+soz: ადგილას = yerde
+soz: მესამე სართული = üçüncü kat
+soz: კიბე = merdiven
+orn: ქუჩიდან ხმაური ისმის. = Sokaktan gürültü geliyor.
+orn: ჩაიდანი უკვე დუღს. = Çaydanlık kaynıyor artık.
+orn: სულ ერთსა და იმავე კითხვას სვამს. = Hep aynı soruyu soruyor.
+kon: ანა: ახლა შენ დახუჭე თვალები, ბაბუ. რა გესმის? = Şimdi sen gözlerini kapat dedeciğim. Ne duyuyorsun?
+kon: ბაბუა: ხმაური. = Gürültü.
+kon: ანა: კარგი დასაწყისია. ახლა? = İyi bir başlangıç. Şimdi?
+kon: ბაბუა: მანქანები ... შორს. ზღვასავით. = Arabalar ... uzakta. Deniz gibi.
+kon: ანა: კიდევ? = Daha?
+kon: ბაბუა: ვიღაც პიანინოზე უკრავს, მესამე სართულზე. სულ ერთსა და იმავე ადგილას ცდება! = Biri piyano çalıyor, üçüncü katta. Hep aynı yerde yanılıyor!
+kon: ანა: და ძალიან ახლოს? = Ya çok yakında?
+kon: ბაბუა: ჩაიდანი ... და შენ. იცინი. = Çaydanlık ... ve sen. Gülüyorsun.
+kon: ანა: ხომ გითხარი, ქალაქიც ლაპარაკობს. = Demiştim ya, kent de konuşur.
+soz: დუღს = kaynıyor
+[dene]
+sec|Dede uzaktaki arabaları neye benzetti?|denize|rüzgâra;arıya;piyanoya|{ზღვასავით}
+sec|{სულ ერთსა და იმავე ადგილას} ne demektir?|hep aynı yerde|her yerde;tek seferde;başka yerde|{იმავე}
+[test]
+sirala|“Çaydanlık kaynıyor artık.”|{ჩაიდანი უკვე დუღს.}|{ქვაბი}|{უკვე}
+esle|Sesi uzaklığıyla eşleştir.|{მანქანები}=uzak;{პიანინო}=üçüncü kat;{ჩაიდანი}=mutfak;{ანა}=yanında||Kentin sesi
+dinle|{ქუჩიდან ხმაური ისმის.}|Sokaktan gürültü geliyor.|Sokakta kimse yok.;Sokak sessiz.;Sokağa ses veriyor.|{-დან}
+
+@ 5
+tablo: Ağaç ve adam|Ağaç bilir;Adam bilir|{სამი ღია პირი};{სამი შვილი სახლში}|{ის არ მომჭრის};{შეშა არ მაქვს}
+anlat: Baltalı adam ağacı neden kesmedi? Bu kez o anlatıyor (bu ders için yazıldı):
+oku: ნაჯახი მხარზე მქონდა, ზამთრის შიში კი – გულში. = Omzumda balta vardı, yüreğimde ise kış korkusu.
+oku: შეშა მჭირდებოდა. ამ ხეს სამი წელი ფოთოლი არ ჰქონია. = Odun gerekiyordu. Bu ağacın üç yıldır yaprağı olmamıştı.
+oku: მერე სამი პატარა პირი დავინახე. ჩემს სახლშიც სამი პირია. = Sonra üç küçük ağız gördüm. Benim evimde de üç ağız var.
+oku: დავჯექი. პური გავტეხე და ნამცეცები ფესვებთან დავყარე. = Oturdum. Ekmeği böldüm, kırıntılarını köklerin yanına serptim.
+oku: სახლში ცოლმა მკითხა: „შეშა სად არის?“ = Evde karım sordu: “Odun nerede?”
+oku: „დაკავებულია“, ვუთხარი. = “Dolu,” dedim.
+oku: ის გაჩუმდა და ბავშვებს მეორე საბანი დააფარა. = Sustu ve çocukların üstüne ikinci yorganı örttü.
+oku: იმ ზამთარს ციოდა, მაგრამ ეს არავის უთქვამს. = O kış soğuktu ama bunu kimse söylemedi.
+soz: შეშა = odun
+soz: ნამცეცი = kırıntı
+soz: დავყარე = serptim, döktüm
+soz: დაკავებული = dolu, meşgul
+soz: დააფარა = (üstüne) örttü
+soz: ციოდა = soğuktu
+soz: პირი = ağız
+yanlis: {სამი პატარა პირები}|{სამი პატარა პირი}|Sayıdan sonra tekil
+yanlis: {ბავშვები საბანი დააფარა.}|{ბავშვებს საბანი დააფარა.}|Kime: {-ს}
+orn: ხაზი დაკავებულია, მერე დარეკეთ. = Hat meşgul, sonra arayın.
+orn: ეს ადგილი დაკავებულია? = Bu yer dolu mu?
+orn: მაგიდაზე ნამცეცები დარჩა. = Masada kırıntılar kaldı.
+[dene]
+sec|{„დაკავებულია“} şakası nerede?|Ağaçtan ev gibi söz ediyor.|Balta yitmiş.;Ağaç kesilmiş.;Kapı kilitli.|içinde yuva var
+sec|Karısı onu anladığını nasıl gösterdi?|ikinci yorganı örterek|bağırarak;odun getirerek;giderek|sözsüz
+[test]
+sirala|“Bu yer dolu mu?”|{ეს ადგილი დაკავებულია?}|{თავისუფალია}|{დაკავებული}
+sec|Adam ile ağaç arasındaki ortak şey nedir?|İkisi de üç küçük can taşıyor.|İkisi de yaşlı.;İkisi de üşüyor.;İkisi de konuşkan.|{სამი პირი}
+dinle|{ხაზი დაკავებულია.}|Hat meşgul.|Hat kesildi.;Çizgi düz.;Hattı kapat.|{დაკავებული}
+
+@ 6
+tablo: Vajaʼnın konuşanları|Kim?;Ne anlatır?|{ია};kısa yaşamı|{ხმელი წიფელი};eski günleri|{მთანი მაღალნი};bekleyişi
+anlat: Dağlar neyi bekler? İki dağın konuşmasını dinleyelim (bu ders için yazıldı). Küçüğü sabırsız, büyüğü ... dağ gibi.
+kon: პატარა მთა: რას ველოდებით? = Neyi bekliyoruz?
+kon: დიდი მთა: მოიცადე. = Bekle.
+kon: პატარა მთა: უკვე მილიონი წელია, ველოდები! = Bir milyon yıldır bekliyorum zaten!
+kon: დიდი მთა: ახალგაზრდა ხარ. = Gençsin.
+kon: პატარა მთა: აგერ, ვიღაც მოდის! ეს არის? = Bak, biri geliyor! Bu mu?
+kon: დიდი მთა: არა. სურათს გადაიღებს და წავა. = Hayır. Fotoğraf çekip gidecek.
+kon: პატარა მთა: და ეს, ვინც დაჯდა და უბრალოდ გვიყურებს? = Ya şu oturup yalnızca bize bakan?
+kon: დიდი მთა: ... ჩუმად. იქნებ ეს არის. = ... Sessiz ol. Belki budur.
+soz: მოიცადე = bekle
+soz: მილიონი = milyon
+soz: აგერ = işte, bak (şurada)
+soz: გადაიღებს = (fotoğraf) çeker
+soz: გვიყურებს = bize bakıyor
+soz: ჩუმად = sessizce; sessiz ol
+soz: გამყინვარება = buzul çağı
+yanlis: {ხუთი წელი ველოდები.} (hâlâ)|{ხუთი წელია, ველოდები.}|Süren bekleyiş: {-ია}
+orn: ორი საათია, გელოდები. = İki saattir seni bekliyorum.
+orn: სურათი გადამიღე, რა! = Fotoğrafımı çeksene!
+orn: აგერ, ჩვენი ავტობუსი! = İşte bizim otobüs!
+kultur: Gürcistanʼın Karadeniz kıyısında, Batumi çevresinde, buzul çağlarından sağ çıkmış ormanlar vardır: Kolhis yağmur ormanları. Buzlar ilerlerken sıcağı seven bitkiler buraya sığındı. 2021ʼde UNESCO bu ormanları ve sulak alanları Dünya Doğa Mirası listesine aldı; ülkenin bu listedeki ilk doğa varlığıdır. Yani kimi ağaçlar gerçekten çok uzun süredir bekliyor!
+[dene]
+sec|Büyük dağ kimi bekliyordu? (çıkarım)|durup gerçekten bakanı|fotoğraf çekeni;ağaç keseni;hızlı yürüyeni|{უბრალოდ გვიყურებს}
+sec|Kolhis ormanlarının özelliği nedir?|buzul çağından sağ çıkmaları|en yüksek olmaları;insan eliyle dikilmeleri;kuru olmaları|2021
+[test]
+sirala|“İki saattir seni bekliyorum.”|{ორი საათია, გელოდები.}|{საათი}|{-ია}
+esle|Konuşanı konusuyla eşleştir.|{ია}=kısa yaşam;{ხმელი წიფელი}=anılar;{მთანი მაღალნი}=bekleyiş;{ხე}=yuva||Doğanın sesi
+sec|“Fotoğrafımı çeksene!” hangisidir?|{სურათი გადამიღე, რა!}|{სურათი დამიხატე!};{სურათი მაჩვენე!};{სურათს მიყურე!}|{გადაღება}
+
+@ 7|Dinleme|{ტყის რადიო}: Orman radyosu
+anlat: Sabah yayını, sunucu bir ağaçkakan! Metne bakmadan dinle: Kim yatıyor, kim koşuyor, kim bir şey yitirmiş?
+kon: კოდალა: დილა მშვიდობისა! ტაკ-ტაკ! ეს ტყის რადიოა. = Günaydın! Tak-tak! Burası Orman Radyosu.
+kon: კოდალა: ჯერ ამინდი. ნისლო, როგორ ხარ? = Önce hava durumu. Sis, nasılsın?
+kon: ნისლი: ხეობაში ვწევარ. ათ საათამდე არ ავდგები. = Vadide yatıyorum. Saat ondan önce kalkmam.
+kon: კოდალა: გმადლობთ. მდინარე, რა არის ახალი? = Teşekkürler. Irmak, ne var ne yok?
+kon: მდინარე: თოვლი დნება! ვჩქარობ, მერე მოგიყვებით! = Kar eriyor! Acelem var, sonra anlatırım!
+kon: კოდალა: ძველო წიფელო, თქვენ რას გვეტყვით? ... წიფელო? = Yaşlı kayın, siz bize ne söylersiniz? ... Kayın?
+kon: წიფელი: ვფიქრობ. ხვალ მკითხეთ. = Düşünüyorum. Yarın sorun.
+kon: კოდალა: და ბოლოს, განცხადება. ციყვს სიტყვა. = Son olarak bir duyuru. Söz sincapta.
+kon: ციყვი: ას ოცი კაკალი დავმალე და აღარ მახსოვს, სად! თუ იპოვით, ნუ შეჭამთ! = Yüz yirmi ceviz sakladım, nerede olduğunu artık anımsamıyorum! Bulursanız yemeyin!
+kon: კოდალა: ნუ გეშინია. გაზაფხულზე იქ ას ოცი ხე ამოვა. ტაკ-ტაკ, ნახვამდის! = Korkma. İlkbaharda orada yüz yirmi ağaç çıkar. Tak-tak, hoşça kalın!
+soz: დნება = eriyor
+soz: ციყვი = sincap
+soz: კაკალი = ceviz
+soz: დავმალე = sakladım
+soz: ვწევარ = yatıyorum
+soz: ავდგები = kalkarım
+soz: მოგიყვებით = size anlatırım
+soz: ამოვა = (topraktan) çıkar
+tablo: Kim nasıl konuşuyor?|Konuşan;Huyu|{ნისლი};tembel, ağır|{მდინარე};aceleci|{წიფელი};ağırbaşlı|{ციყვი};telaşlı, unutkan
+anlat: Dinleme ipucu: Kişiyi sözünden önce hızından tanırsın. Irmak yarım cümleler kurar, kayın iki sözcük söyler. Kişileştirmenin en iyisi budur: Varlık kendi huyuyla konuşur.
+yanlis: {ნისლი, როგორ ხარ?}|{ნისლო, როგორ ხარ?}|Seslenme: {-ო}
+yanlis: {ასოცი კაკლები}|{ას ოცი კაკალი}|Sayıdan sonra tekil
+orn: თოვლი დნება, გაზაფხული მოდის. = Kar eriyor, bahar geliyor.
+orn: გასაღები დავმალე და დამავიწყდა, სად. = Anahtarı sakladım ve nereye olduğunu unuttum.
+[dene]
+sec|Sincabın unutkanlığı ormana ne kazandırır?|yeni ağaçlar|yeni yuvalar;su;ses|{ას ოცი ხე}
+sec|Irmak neden kısa konuşuyor?|Kar suyuyla hızlı akıyor.|Uykusu var.;Küsmüş.;Sesi kısık.|{ვჩქარობ}
+dinle|{ათ საათამდე არ ავდგები.}|Saat ondan önce kalkmam.|Saat onda kalktım.;On saat uyudum.;Onda yatarım.|{-მდე}
+sirala|“Kar eriyor, bahar geliyor.”|{თოვლი დნება, გაზაფხული მოდის.}|{ზამთარი}|{დნება}
+yaz|“Ceviz” sözcüğünü Gürcüce yaz.|{კაკალი}||{კა-კა-ლი}
+[test]
+sec|Kayın ne yanıt verdi?|Düşünüyorum, yarın sorun.|Acelem var.;Yatıyorum.;Bir şey yitirdim.|{ვფიქრობ}
+esle|Konuşanı huyuyla eşleştir.|{ნისლი}=tembel;{მდინარე}=aceleci;{წიფელი}=ağırbaşlı;{ციყვი}=unutkan||Orman halkı
+dinle|{თუ იპოვით, ნუ შეჭამთ!}|Bulursanız yemeyin!|Bulup yediler.;Yerseniz bulursunuz.;Bulamazsanız sorun.|{ნუ}
+sirala|“Yarın bana sorun, lütfen.”|{ხვალ მკითხეთ, გთხოვთ.}|{გუშინ}|{მ-} bana
+yaz|“Sincap” sözcüğünü Gürcüce yaz.|{ციყვი}||{ციყ-ვი}
+sec|Sise nasıl seslenilir?|{ნისლო!}|{ნისლს!};{ნისლმა!};{ნისლის!}|{-ო}
+sec|{თოვლი დნება} hangi mevsimin işaretidir?|ilkbaharın|yazın;sonbaharın;kışın başının|kar eriyor
+sec|Sunucunun son sözü neden avutucudur?|Yitiğin boşa gitmediğini söylüyor.|Cevizleri buldu.;Yeni ceviz verdi.;Sincabı güldürdü.|yitik → orman
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özeti oku. Sonra pencereni aç, üç ses duy, her birine bir Gürcüce fiil ver.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Yapraklar hışırdıyor;{ფოთლები შრიალებს}|Uyuyan;{მძინარე}|Dans eden;{მოცეკვავე}|Kurumuş ağaç;{ხმელი ხე}|Dolu, meşgul;{დაკავებული}|İki saattir;{ორი საათია}|Hep aynı;{ერთი და იგივე}
+anlat: Çeviri tuzağı: “Ses” üçe ayrılır. İnsanın ve şeylerin sesi {ხმა}, rahatsız eden {ხმაური}, dilbilgisindeki ve fizikteki ses {ბგერა}. “Ses yapma!” derken {ნუ ხმაურობ!} dersin; {ბგერა} yalnız derste geçer: {ქართულში ოცდაცამეტი ბგერაა} (Gürcücede otuz üç ses vardır).
+yanlis: “Sokaktan ses geliyor, uyuyamıyorum.” = {ქუჩიდან ბგერა ისმის.}|“Sokaktan ses geliyor, uyuyamıyorum.” = {ქუჩიდან ხმაური ისმის.}|rahatsız eden: {ხმაური}
+orn: ნუ ხმაურობთ, ბავშვს სძინავს! = Gürültü yapmayın, çocuk uyuyor!
+orn: მისი ხმა ტელეფონშიც ვიცანი. = Sesini telefonda bile tanıdım.
+orn: „ყ“ რთული ბგერაა. = “ყ” zor bir sestir.
+soz: ბგერა = ses (dilbilgisi, fizik)
+soz: ხმაურობთ = gürültü yapıyorsunuz
+soz: რთული = zor, karmaşık
+oku: ხე, რომელიც აგვიანებდა = Geç kalan ağaç
+oku: პარკში ყველა ხე აპრილში ყვაოდა. ერთი – ივნისში. = Parkta bütün ağaçlar nisanda çiçek açardı. Biri ise haziranda.
+oku: „ზარმაცია“, ამბობდა მებაღე. = “Tembel,” derdi bahçıvan.
+oku: ერთ აპრილს უცებ თოვლი მოვიდა და ყველა ყვავილი დაიღუპა. = Bir nisan ansızın kar yağdı ve bütün çiçekler yitti.
+oku: ფუტკრები ცარიელ პარკში დაფრინავდნენ და აღარ ბზუოდნენ. = Arılar boş parkta uçuşuyor, artık vızıldamıyordu.
+oku: ივნისში გვიანმა ხემ ერთი თეთრი ყვავილი გაშალა, მერე ასი, მერე ათასი. = Haziranda geç kalan ağaç bir beyaz çiçek açtı, sonra yüz, sonra bin.
+oku: მთელი პარკი აზუზუნდა. = Bütün park uğuldamaya başladı.
+oku: მებაღემ ქუდი მოიხადა: „ბოდიში, ქალბატონო. საათი მე მქონდა არასწორი.“ = Bahçıvan şapkasını çıkardı: “Özür dilerim hanımefendi. Saati yanlış olan bendim.”
+soz: ყვაოდა = çiçek açardı
+soz: ზარმაცი = tembel
+soz: მებაღე = bahçıvan
+soz: დაიღუპა = yok oldu, yitti
+soz: დაფრინავდნენ = uçuşuyorlardı
+soz: გაშალა = açtı (çiçek, yelken)
+soz: მოიხადა = çıkardı (şapkayı)
+soz: არასწორი = yanlış
+anlat: Yazma görevi: Ağaç bahçıvana ne yanıt verirdi? Beş cümle yaz; ilk ve son cümle aynı olsun, ama anlamı değişsin.
+[dene]
+sec|Bahçıvan neyi anladı?|Her canlının kendi zamanı vardır.|Ağaç hastaydı.;Saat bozuktu.;Arılar tembeldi.|{საათი მე მქონდა არასწორი}
+sec|“Gürültü yapmayın!” hangisidir?|{ნუ ხმაურობთ!}|{ნუ ბგერა!};{ხმა თქვით!};{ხმაური კარგია!}|{ხმაური}
+sirala|“Sesini telefonda bile tanıdım.”|{მისი ხმა ტელეფონშიც ვიცანი.}|{ბგერა}|{-შიც}
+yaz|“Tembel” sözcüğünü Gürcüce yaz.|{ზარმაცი}||{ზარ-მა-ცი}
+dinle|{ფუტკრები აღარ ბზუოდნენ.}|Arılar artık vızıldamıyordu.|Arılar hep vızıldıyordu.;Arı kalmamıştı.;Arılar uyanmıştı.|{აღარ}
+[test]
+sec|Geç kalmak kimi kurtardı?|arıları|bahçıvanı;öteki ağaçları;karı|tek çiçekli ağaç
+sirala|“Bütün park uğuldamaya başladı.”|{მთელი პარკი აზუზუნდა.}|{ქალაქი}|{ა-} başlama
+dinle|{ყველა ხე აპრილში ყვაოდა.}|Bütün ağaçlar nisanda çiçek açardı.|Nisanda bir ağaç diktiler.;Ağaçlar nisanda kurudu.;Her nisan kar yağardı.|{ყვაოდა}
+sec|Boşluğa ne gelir? {სამი საათია, ___ .} (seni bekliyorum)|{გელოდები}|{დაგელოდე};{მელოდე};{ელოდება}|süren
+yaz|“Yağmur” sözcüğünü Gürcüce yaz.|{წვიმა}||{წვი-მა}
+sec|{მებაღე} ne iş yapar?|bahçeye bakar|baca temizler;ekmek pişirir;ağaç satar|{ბაღი}
+esle|“Ses”i eşleştir.|{ხმა}=insanın sesi;{ხმაური}=gürültü;{ბგერა}=dilbilgisi;{სიჩუმე}=sessizlik||Dört kulak
+sec|Şapka çıkarmak burada ne demektir?|saygı ve özür|sıcak hava;veda;şaşkınlık|{ქუდი მოიხადა}
+
+@@
+sec|{წყარო ___ .}|{ჩუხჩუხებს}|{ყეფს};{შრიალებს};{ბზუის}|su sesi
+dinle|{მძინარე ბავშვს ნუ გააღვიძებ.}|Uyuyan çocuğu uyandırma.|Çocuk uyanmış.;Çocuğu uyut.;Çocuk uyumuyor.|{მძინარე}
+sirala|“Masada kırıntılar kaldı.”|{მაგიდაზე ნამცეცები დარჩა.}|{იატაკზე}|cansız çoğul, tekil fiil
+sec|{ხუთი წელია, აქ ვცხოვრობ.} ne demektir?|Beş yıldır burada yaşıyorum.|Beş yıl burada yaşadım, gittim.;Beş yıl sonra yaşayacağım.;Beş yaşındayım.|{-ია}
+yaz|“Gürültü” sözcüğünü Gürcüce yaz.|{ხმაური}||{ხმა-უ-რი}

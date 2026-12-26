@@ -1,0 +1,284 @@
+@ 1
+tablo: Which pattern?|Pattern;Verbs|fiil + {-ing};{admit, deny, suggest, regret}|fiil + {to};{refuse, promise, threaten, offer}|fiil + kişi + {to};{beg, warn, persuade, invite}|fiil + kişi + edat + {-ing};{accuse of, blame for, thank for}
+tablo: From speech to report|They said;Report|{“Sorry I'm late.”};{He apologised for being late.}|{“I'll help you.”};{She offered to help.}|{“Come to dinner!”};{They invited us to come.}
+anlat: Aktarma fiili sözü kısaltırken konuşanın yüzünü de verir. Müfettişin raporunu dinle: Hiç alıntı yok, ama bütün lokantayı görüyorsun.
+yanlis: {He suggested to go by train.}|{He suggested going by train.}|{suggest} + {-ing}
+yanlis: {They accused him for lying.}|{They accused him of lying.}|{accuse of}
+soz: apologise for = -diği için özür dilemek
+soz: offer to = -meyi önermek (kendisi yapacak)
+soz: inspector = müfettiş
+soz: sergeant = komiser yardımcısı; çavuş
+soz: cook = aşçı; pişirmek
+soz: owner = sahip
+soz: taste = tatmak; tat
+orn: She offered to carry my bag. = Çantamı taşımayı önerdi.
+orn: He apologised for shouting. = Bağırdığı için özür diledi.
+orn: They thanked us for coming. = Geldiğimiz için bize teşekkür ettiler.
+kon: Inspector: The cook admitted putting in too much salt. = Aşçı fazla tuz attığını kabul etti.
+kon: Sergeant: And the waiter? = Ya garson?
+kon: Inspector: He denied tasting the soup. = Çorbayı tattığını yadsıdı.
+kon: Sergeant: What about the guests? = Peki konuklar?
+kon: Inspector: Two threatened to leave, and one refused to pay. = İkisi gitmekle tehdit etti, biri ödemeyi reddetti.
+kon: Sergeant: And the owner? = Ya lokanta sahibi?
+kon: Inspector: He begged them to try the cake. = Pastayı denemeleri için yalvardı.
+kon: Sergeant: Did it work? = İşe yaradı mı?
+kon: Inspector: They forgave the cook for being in love. = Aşçıyı âşık olduğu için bağışladılar.
+kon: Sergeant: In love? = Âşık mı?
+kon: Inspector: It explains the salt. = Tuzu açıklıyor.
+[dene]
+sec|{She offered ___ us.}|{to help}|{helping};{help};{of helping}|{offer to}
+sec|Müfettiş tuzu neye bağladı?|aşka|dikkatsizliğe;pastaya;garsona|{being in love}
+[test]
+esle|Fiili kalıbıyla eşleştir.|{deny}={doing};{refuse}={to do};{beg}={somebody to do};{accuse}={somebody of doing}||Dört kalıp
+sirala|“Bağırdığı için özür diledi.” (erkek)|{He apologised for shouting.}|{to}|{apologise for}
+sec|“Trenle gitmeyi önerdi.” hangisidir?|{He suggested going by train.}|{He suggested to go by train.};{He suggested me go by train.};{He suggested go by train.}|{suggest} + {-ing}
+
+@ 2
+tablo: Count the beats: 4 – 3 – 4 – 3|Line;Beats|{The baker rose at half past three};4|{and lit the oven fire.};3|{The town was still as still could be,};4|{the smoke climbed ever higher.};3
+tablo: What a ballad does not say|You ask;The ballad|{Why?};bir sonraki sahneye atlar|{How do they feel?};bir eylem gösterir|{Is it over?};nakaratı yineler
+anlat: Fırıncı dörtlüğü bu ders için yazıldı: “Fırıncı üç buçukta kalktı / ve yaktı ocağını. / Kasaba sessizdi, sessiz mi sessiz; / duman tırmandıkça tırmandı.” {fire – higher} uyağını duydun mu? Şimdi iki arkadaş kendi baladını kuruyor.
+yanlis: {The town was still like still could be.}|{The town was still as still could be.}|Balad kalıbı: {as ... as}
+soz: beat = vuruş; yenmek
+soz: oven = fırın
+soz: smoke = duman
+soz: blow away – blown = uçup gitmek (rüzgârda)
+soz: windy = rüzgârlı
+soz: land on = üstüne konmak, düşmek
+soz: repeat = yinelemek
+orn: Smoke was coming from the chimney. = Bacadan duman çıkıyordu.
+orn: My hat was blown away. = Şapkamı rüzgâr uçurdu.
+orn: Could you repeat that, please? = Bunu yineler misiniz lütfen?
+kon: Bess: “A sailor lost his Sunday hat ...” = “Bir denizci bayramlık şapkasını yitirdi ...”
+kon: Tom: Four beats! “... upon a windy day.” = Dört vuruş! “... rüzgârlı bir günde.”
+kon: Bess: “It landed on the captain's cat ...” = “Kaptanın kedisinin başına kondu ...”
+kon: Tom: “... and both were blown away!” = “... ve ikisi birden uçup gitti!”
+kon: Bess: Why was the cat on the ship? = Kedi neden gemideydi?
+kon: Tom: A ballad never explains. = Balad hiç açıklamaz.
+kon: Bess: And how did the sailor feel? = Peki denizci ne hissetti?
+kon: Tom: “He bought another hat.” That's how he felt. = “Yeni bir şapka aldı.” İşte böyle hissetti.
+[dene]
+sec|{A sailor lost his Sunday hat} dizesinde kaç vuruş var?|dört|üç;beş;iki|{SAI, LOST, SUN, HAT}
+sec|Baladda duygu nasıl verilir?|eylemle|uzun açıklamayla;dipnotla;soru sorarak|{He bought another hat.}
+[test]
+sirala|“Şapkamı rüzgâr uçurdu.”|{My hat was blown away.}|{blew}|3. biçim
+esle|Uyaklı çiftleri eşleştir.|{fire}={higher};{day}={away};{hat}={cat};{three}={be}||Uyak
+sec|Balad dörtlüğünde hangi dizeler mutlaka uyaklıdır?|ikinci ve dördüncü|birinci ve ikinci;üçüncü ve dördüncü;hiçbiri|4 – 3 – 4 – 3
+
+@ 3
+tablo: The sea in the office|Idiom;Türkçe|{plain sailing};çocuk oyuncağı, kolay iş|{all at sea};şaşkın, ne yapacağını bilmez|{learn the ropes};işi öğrenmek|{in the same boat};aynı durumda|{rock the boat};düzeni bozmak
+tablo: Parts of a ship|English;Türkçe|{deck};güverte|{mast};direk|{sail};yelken|{anchor};çapa
+anlat: Deniz ülkesinin dili gemi doludur. Bir büroda bile rüzgâr eser: Yeni gelen, müdürünün deyimlerinden masanın altında gerçek bir tekne arıyor!
+yanlis: {We are at the same boat.}|{We are in the same boat.}|{in}
+yanlis: {He learned the rope.} (işi öğrendi)|{He learned the ropes.}|deyim çoğul
+soz: aboard = gemide, (gemiye) binmiş
+soz: newcomer = yeni gelen
+soz: completely = bütünüyle
+soz: anchor = çapa|foto/2693
+soz: plain = düz, sade
+soz: rock = sallamak; kaya
+soz: soon = yakında, çok geçmeden
+orn: Don't worry, we're all in the same boat. = Üzülme, hepimiz aynı durumdayız.
+orn: You'll soon learn the ropes. = Çok geçmeden işi öğrenirsin.
+orn: After the exam it was plain sailing. = Sınavdan sonrası kolaydı.
+kon: Manager: Welcome aboard! It's all plain sailing here. = Gemiye hoş geldiniz! Burada her şey kolay.
+kon: Newcomer: I'm afraid I'm all at sea. = Korkarım ne yapacağımı bilmiyorum.
+kon: Manager: You'll soon learn the ropes. = Çok geçmeden öğrenirsiniz.
+kon: Newcomer: Who's that under the desk? = Masanın altındaki kim?
+kon: Manager: That's Philip. We're all in the same boat, but he thinks it's sinking. = O Philip. Hepimiz aynı gemideyiz, ama o battığını sanıyor.
+kon: Philip: Don't rock the boat! = Gemiyi sallamayın!
+kon: Newcomer: Is this an office or a ship? = Burası büro mu, gemi mi?
+kon: Manager: On Mondays it's hard to say. Coffee? = Pazartesileri bilmesi zor. Kahve?
+kon: Newcomer: Aye aye, Captain. = Emredersiniz kaptan.
+[dene]
+sec|{I'm all at sea.} ne demektir?|Ne yapacağımı bilmiyorum.|Tatildeyim.;Yüzüyorum.;Gemi battı.|deyim
+sec|{Don't rock the boat!} ne ister?|düzenin bozulmamasını|hızlı gitmeyi;tekne almayı;susamayı|Philip
+[test]
+esle|Deyimi anlamıyla eşleştir.|{plain sailing}=kolay iş;{learn the ropes}=işi öğrenmek;{in the same boat}=aynı durumda;{all at sea}=şaşkın||Deniz dili
+sirala|“Hepimiz aynı durumdayız.”|{We are all in the same boat.}|{at}|{in the same boat}
+sec|Geminin yelkenini taşıyan nedir?|{the mast}|{the anchor};{the deck};{the crew}|direk
+
+@ 4
+tablo: Hooks that stop people|Hook;Example|kısa olgu;{There was a cake.}|ölçü;{It was as tall as you.}|engel;{The van stopped.}|tek sözcük;{Ducks.}
+anlat: Denizcinin oltası bugün de işler. Durakta otobüs bekleyen bir çocuk, yaşlı bir kadın ve yedi katlı bir pasta:
+yanlis: {It needed nine days to make it.}|{It took nine days to make it.}|süre: {take}
+yanlis: {There's other bus in ten minutes.}|{There's another bus in ten minutes.}|bir tane daha: {another}
+soz: duck = ördek
+soz: van = kamyonet
+soz: take – took = (süre) sürmek, tutmak
+soz: another = bir başka, bir tane daha
+soz: just enough = tam yetecek kadar
+soz: on the way to = -e giderken, yolunda
+soz: tall = uzun, yüksek
+orn: How long does it take? = Ne kadar sürer?
+orn: Ten minutes is just enough. = On dakika tam yeter.
+orn: On the way to school I met Kate. = Okula giderken Kateʼle karşılaştım.
+kon: Old Woman: There was a cake. = Bir pasta vardı.
+kon: Boy: Sorry, my bus is coming. = Özür dilerim, otobüsüm geliyor.
+kon: Old Woman: It was as tall as you. = Senin boyundaydı.
+kon: Boy: ... The cake? = ... Pasta mı?
+kon: Old Woman: Seven floors. It took nine days. And on the way to the wedding, the van stopped. = Yedi kat. Dokuz gün sürdü. Düğüne giderken de kamyonet durdu.
+kon: Boy: Why? = Neden?
+kon: Old Woman: Ducks. = Ördekler.
+kon: Boy: Ducks?! And the cake? ... Oh no, my bus has gone. = Ördekler mi?! Peki pasta? ... Olamaz, otobüsüm gitti.
+kon: Old Woman: There's another one in ten minutes. That's just enough. = On dakikaya bir tane daha var. Tam yeter.
+[dene]
+sec|{It ___ nine days.} (sürdü)|{took}|{needed it};{lasted it};{made}|{take}
+sec|Çocuğu hangi söz durdurdu?|{It was as tall as you.}|{Sorry.};{There's another one.};{Why?}|beklenmedik ölçü
+[test]
+sirala|“Ne kadar sürer?”|{How long does it take?}|{many}|{how long}
+sec|“Tam yeter” hangisidir?|{just enough}|{too much};{not enough};{very little}|ne az ne çok
+dinle|{There's another one in ten minutes.}|On dakikaya bir tane daha var.|On dakikadır bekliyorum.;Ötekinin on dakikası var.;Bir on dakika daha kaldı.|{another}
+
+@ 5
+tablo: The story moves on|Before;After|{He is in a hurry.};{She is in a hurry.}|{He has to listen.};{He has to tell.}|{“I have never liked cats.”};{“How beautiful you are.”}
+anlat: Düğün konuğuna ne oldu? Şiir yalnızca “ertesi sabah daha üzgün, daha bilge kalktı” der. Biz ertesi sabahı yazalım (bu ders için yazıldı):
+oku: I missed my sister's wedding. I heard the music through the wall. = Kız kardeşimin düğününü kaçırdım. Müziği duvarın ardından duydum.
+oku: When the old man had finished, he simply let go of my arm. My sleeve was wet, and it had not rained. = Yaşlı adam bitirince kolumu bırakıverdi. Kolum ıslaktı, oysa yağmur yağmamıştı.
+oku: I did not go in. I walked home by the harbour, slowly, like a man carrying a full glass. = İçeri girmedim. Limandan eve yürüdüm; yavaşça, dolu bir bardak taşıyan biri gibi.
+oku: A cat was sitting on the steps. I have never liked cats. = Basamaklarda bir kedi oturuyordu. Kedileri hiç sevmem.
+oku: "How beautiful you are," I said, to see if it would work. It looked at me as cats do. = “Ne kadar güzelsin,” dedim, işe yarayacak mı diye. Kedilerin baktığı gibi baktı bana.
+oku: In the morning I went to my sister's house. "Where were you?" she asked. = Sabah kız kardeşimin evine gittim. “Neredeydin?” diye sordu.
+oku: I opened my mouth to explain. "There was a ship," I said. = Açıklamak için ağzımı açtım. “Bir gemi vardı,” dedim.
+oku: She was in a hurry. She sat down. = Acelesi vardı. Oturdu.
+soz: miss = kaçırmak; özlemek
+soz: sleeve = kol, yen (giyside)
+soz: harbour = liman
+soz: steps = basamaklar
+soz: carry = taşımak
+soz: as cats do = kedilerin yaptığı gibi
+soz: to see if = -ip -mediğini görmek için
+yanlis: {He let go my arm.}|{He let go of my arm.}|{let go of}
+yanlis: {She was in hurry.}|{She was in a hurry.}|{a} gerekli
+orn: Don't let go of my hand! = Elimi bırakma!
+orn: He shook the box to see if it was empty. = Boş mu diye kutuyu salladı.
+orn: I miss my old school. = Eski okulumu özlüyorum.
+[dene]
+sec|Son iki cümle neyi gösteriyor?|Öykü yeni bir anlatıcı buldu.|Kardeşi kızgın.;Gemi geri döndü.;Kedi kaçtı.|{She sat down.}
+sec|{like a man carrying a full glass} ne anlatır?|dikkatli ve dolu yürüdüğünü|susadığını;koştuğunu;bardak çaldığını|benzetme
+[test]
+sirala|“Elimi bırakma!”|{Don't let go of my hand!}|{leave}|{let go of}
+sec|{I missed the bus.} burada ne demektir?|Otobüsü kaçırdım.|Otobüsü özledim.;Otobüsü bekledim.;Otobüse bindim.|{miss}
+esle|Önceyi sonrayla eşleştir.|{He listens}={He tells};{He is in a hurry}={She is in a hurry};{He hates cats}={He calls one beautiful};{dry sleeve}={wet sleeve}||Değişim
+
+@ 6
+tablo: Two friends share the work|Poet;Task|Wordsworth;sıradan olanı büyülü kılmak|Coleridge;büyülü olanı inandırıcı kılmak
+anlat: Beş sterline ısmarlanan şiir dergiye sığmadı. Bir derginin odasında (bu konuşma ders için yazıldı, kişiler düşseldir):
+kon: Editor: What's this? I asked for something short. = Bu ne? Kısa bir şey istemiştim.
+kon: Assistant: It's a poem, sir. Six hundred lines. = Bir şiir efendim. Altı yüz dize.
+kon: Editor: Six hundred! What happens in it? = Altı yüz mü! Ne oluyor içinde?
+kon: Assistant: A man shoots a bird. = Bir adam bir kuşu vuruyor.
+kon: Editor: And? = Ee?
+kon: Assistant: He's sorry. = Pişman oluyor.
+kon: Editor: For six hundred lines?! = Altı yüz dize boyunca mı?!
+kon: Assistant: I started it at lunch, sir. I still haven't eaten. = Öğle yemeğinde başladım efendim. Hâlâ yemek yemedim.
+kon: Editor: Is it that good? = O kadar mı güzel?
+kon: Assistant: I gave my sandwich to the pigeons. = Sandviçimi güvercinlere verdim.
+soz: assistant = yardımcı
+soz: pigeon = güvercin
+soz: be sorry = pişman olmak, üzgün olmak
+soz: ask for = istemek
+soz: voyage = deniz yolculuğu
+soz: storm = fırtına
+soz: that good = o kadar iyi
+yanlis: {I asked something short.}|{I asked for something short.}|{ask for} istemek
+yanlis: {A five-pounds poem}|{a five-pound poem}|sıfat olunca tekil
+orn: Is it that far? = O kadar uzak mı?
+orn: I asked for tea, not coffee. = Çay istedim, kahve değil.
+orn: She's really sorry. = Gerçekten üzgün.
+kultur: Albatrosu vuran bir denizci gerçekten vardı! Kaptan George Shelvocke, dünya çevresindeki yolculuğunu anlatan kitabında, 1719ʼda Horn Burnuʼnun fırtınalarında ikinci kaptanı Simon Hatleyʼnin siyah bir albatrosu vurduğunu yazar. Hatley kuşu uğursuz saymıştı. Wordsworth bu kitabı okuyordu; yürüyüşte dostuna anlattı, gerisini Coleridge yazdı.
+[dene]
+sec|Gerçek denizci Hatley kuşu neden vurdu?|uğursuz saydığı için|acıktığı için;oyun olsun diye;kaptan istediği için|1719
+sec|Yardımcı şiiri sevdiğini nasıl kanıtladı?|yemeğini unutarak|ağlayarak;ezberleyerek;satın alarak|{I gave my sandwich ...}
+[test]
+sirala|“Çay istedim, kahve değil.”|{I asked for tea, not coffee.}|{to}|{ask for}
+sec|{a ___ note} (beş sterlinlik banknot)|{five-pound}|{five-pounds};{five pound's};{fifth-pound}|sıfat tekil
+esle|Kişiyi işiyle eşleştir.|{Shelvocke}=yolculuğu yazdı;{Hatley}=kuşu vurdu;{Wordsworth}=olayı anlattı;{Coleridge}=şiiri yazdı||Albatrosun yolu
+
+@ 7|Yazma|The ballad of the black umbrella
+anlat: Üç dörtlük, bir şemsiye, bir yıl. Bu balad bu ders için yazıldı. Önce vuruşları say (4 – 3 – 4 – 3), sonra neyin söylenmediğini bul.
+oku: She borrowed it one rainy night, she said she'd bring it back. = Yağmurlu bir gece ödünç aldı, geri getireceğim, dedi.
+oku: The street was wet, the moon was white, and my umbrella black. = Sokak ıslaktı, ay beyazdı, şemsiyem ise siyah.
+oku: The summer came, the summer went, I never saw her face. = Yaz geldi, yaz geçti, yüzünü hiç görmedim.
+oku: I wondered what the silence meant, and stayed indoors, in case. = Bu sessizlik ne demek diye düşündüm ve ne olur ne olmaz evde kaldım.
+oku: Last night I heard a knock, and there she stood, wet through with rain. = Dün gece kapı çalındı; oradaydı, yağmurdan sırılsıklam.
+oku: "I've brought it back," she said. "I swear. May I borrow it again?" = “Geri getirdim,” dedi, “yemin ederim. Yine ödünç alabilir miyim?”
+soz: borrow = ödünç almak
+soz: bring back = geri getirmek
+soz: wonder = merak etmek, düşünmek
+soz: indoors = içeride, evde
+soz: in case = ne olur ne olmaz
+soz: wet through = sırılsıklam
+soz: swear = yemin etmek
+soz: silence = sessizlik
+tablo: Three stanzas, three jobs|Stanza;Job|birinci;söz ver ({she'd bring it back})|ikinci;boşluk bırak ({the silence})|üçüncü;dön ve şaşırt ({again?})
+anlat: Söylenmeyen: “Onu bekledim.” Onun yerine {stayed indoors, in case} var: Yağmur yağar da şemsiye gerekir diye mi, yoksa kapı çalınır diye mi evde kaldı? {in case} iki anlamı da taşır.
+yanlis: {She borrowed me her umbrella.}|{She lent me her umbrella.}|vermek {lend}, almak {borrow}
+yanlis: {I wonder what does it mean.}|{I wonder what it means.}|dolaylı soruda düz sıra
+orn: May I borrow your pen? = Kalemini ödünç alabilir miyim?
+orn: Take a jumper, in case it gets cold. = Ne olur ne olmaz kazak al, soğuyabilir.
+anlat: Yazma görevi: Üç balad dörtlüğü yaz (4 – 3 – 4 – 3; ikinci ve dördüncü dize uyaklı) ya da öykünü on iki kısa cümleyle anlat. Ortada bir boşluk bırak, sonda bir eşya geri gelsin.
+[dene]
+sec|{stayed indoors, in case} neyi gizliyor?|onu beklediğini|hasta olduğunu;yağmuru sevdiğini;şemsiyesi olmadığını|{in case}
+sec|{May I ___ your pen?}|{borrow}|{lend};{owe};{bring}|ödünç almak
+dinle|{I wonder what it means.}|Ne anlama geldiğini merak ediyorum.|Anlamı harika.;Bu ne demek diye sordu.;Anlamını biliyorum.|{wonder}
+sirala|“Bana şemsiyesini ödünç verdi.” (kadın)|{She lent me her umbrella.}|{borrowed}|{lend – lent}
+yaz|“Sessizlik” sözcüğünü İngilizce yaz.|{silence}||{si-lence}
+[test]
+sec|Son soru neden umutludur?|Yine geleceğini sezdirir.|Şemsiye yitmiştir.;Yağmur dinmiştir.;Kapı kapanmıştır.|{again}
+esle|Dörtlüğü işiyle eşleştir.|birinci=söz verir;ikinci=boşluk bırakır;üçüncü=geri döner;nakarat=yineler||Balad
+dinle|{She was wet through.}|Sırılsıklamdı.|Yağmurdan geçti.;Suyun içindeydi.;Islanmamıştı.|{wet through}
+sirala|“Geri getireceğine söz verdi.” (kadın)|{She promised to bring it back.}|{bringing}|{promise to}
+yaz|“İçeride, evde” sözcüğünü İngilizce yaz.|{indoors}||{in-doors}
+sec|Uyaklı çift hangisidir?|{back – black}|{night – back};{face – white};{rain – there}|ikinci ve dördüncü dize
+sec|{The summer came, the summer went} ne sağlar?|zamanı tek dizede geçirir|yazı betimler;soru sorar;uyağı bozar|yineleme
+sec|{I wonder where ___ .}|{she is}|{is she};{does she};{she does is}|düz sıra
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özeti oku. Sonra dün duyduğun üç sözü üç ayrı aktarma fiiliyle yaz.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Önerdi (yapmayı);{suggested doing}|Özür diledi;{apologised for}|Suçladı;{accused him of}|Aynı durumda;{in the same boat}|Ne kadar sürer?;{How long does it take?}|Bırakma;{let go of}|Ne olur ne olmaz;{in case}
+anlat: Çeviri tuzağı: “Ödünç” Türkçede tek sözcüktür, İngilizcede yön belirler: Bana doğru gelirse {borrow} (almak), benden giderse {lend} (vermek). “Bana kalemini ödünç ver” {Lend me your pen}; “Kalemini ödünç alabilir miyim?” {May I borrow your pen?} Bankanın verdiği {loan}, yani borçtur.
+yanlis: “Bana 10 sterlin ödünç ver.” = {Borrow me ten pounds.}|“Bana 10 sterlin ödünç ver.” = {Lend me ten pounds.}|benden sana değil, senden bana: {lend}
+orn: I borrowed this book from the library. = Bu kitabı kitaplıktan ödünç aldım.
+orn: Never lend books to Uncle Jim. = Jim Amcaʼya asla kitap ödünç verme.
+orn: They got a loan to buy the house. = Evi almak için kredi aldılar.
+soz: loan = borç, kredi
+soz: lend – lent = ödünç vermek
+oku: The bird on the balcony = Balkondaki kuş
+oku: A boy threw a stone at a pigeon, and for once he hit it. = Bir çocuk bir güvercine taş attı ve ilk kez vurdu.
+oku: It did not die. It sat on the balcony with one wing open, like a book. = Kuş ölmedi. Bir kanadı açık, kitap gibi balkonda oturdu.
+oku: His mother did not shout. She put a shoebox on the table and left the room. = Annesi bağırmadı. Masaya bir ayakkabı kutusu koyup odadan çıktı.
+oku: For three weeks he got up at six. He learned what pigeons eat, and that they hate singing. = Üç hafta altıda kalktı. Güvercinlerin ne yediğini, şarkıdan nefret ettiklerini öğrendi.
+oku: Nobody forgave him. He noticed that nobody had blamed him, either. = Kimse onu bağışlamadı. Kimsenin suçlamadığını da fark etti.
+oku: On a windy Sunday the wing closed and opened and closed. Then the shoebox was empty. = Rüzgârlı bir pazar kanat kapandı, açıldı, kapandı. Sonra kutu boştu.
+oku: He is a vet now. On his desk there is a small grey stone. = Şimdi veteriner. Masasında küçük, gri bir taş var.
+oku: People ask him if it is from a holiday. "No," he says. "It's my first teacher." = Tatilden mi, diye sorarlar. “Hayır,” der. “O benim ilk öğretmenim.”
+soz: wing = kanat
+soz: shoebox = ayakkabı kutusu
+soz: for once = bir kereliğine, ilk kez
+soz: balcony = balkon
+soz: vet = veteriner
+soz: grey = gri
+soz: either = de, da (olumsuz)
+anlat: Yazma görevi: Annenin aklından geçenleri aktarma fiilleriyle yaz: {She refused to ..., she regretted ..., she trusted ...} Altı cümle.
+[dene]
+sec|Anne neden yalnızca kutuyu bıraktı?|Sorumluluğu çocuğa verdi.|Kızgındı.;Kuştan korktu.;Yemek yapacaktı.|öğüt değil, iş
+sec|“Bana kitabını ödünç ver.” hangisidir?|{Lend me your book.}|{Borrow me your book.};{Loan of me your book.};{Give back me your book.}|{lend}
+sirala|“Bu kitabı kitaplıktan ödünç aldım.”|{I borrowed this book from the library.}|{lent}|{borrow from}
+yaz|“Kanat” sözcüğünü İngilizce yaz.|{wing}||{w-i-n-g}
+dinle|{Nobody had blamed him, either.}|Kimse onu suçlamamıştı da.|Herkes onu suçladı.;Kimse suçu üstlenmedi.;Onu biri suçlamıştı.|{either}
+[test]
+sec|Masadaki taş neyi simgeliyor?|hatadan öğrenmeyi|tatili;zenginliği;öfkeyi|{my first teacher}
+sirala|“Kuşu vurduğunu kabul etti.” (erkek)|{He admitted hitting the bird.}|{denied}|{admit} + {-ing}
+dinle|{Take a jumper, in case it gets cold.}|Kazak al, soğuyabilir.|Soğuksa kazağı çıkar.;Kazağını bana ver.;Hava soğudu, kazak al.|{in case}
+sec|Boşluğa ne gelir? {They blamed him ___ the storm.}|{for}|{of};{to};{with}|{blame for}
+yaz|“Ödünç almak” fiilini İngilizce yaz.|{borrow}||{bor-row}
+sec|{She thanked me ___ .}|{for helping}|{to help};{of helping};{helping}|{thank for}
+esle|Öyküdeki eşyayı anlamıyla eşleştir.|{stone}=hata;{shoebox}=sorumluluk;{open wing}=yara;{empty box}=özgürlük||Simge
+sec|{a book} benzetmesi neyi anlatır?|yan duran açık kanadı|kuşun rengini;çocuğun okulunu;balkonun biçimini|{one wing open}
+
+@@
+sec|{He denied ___ the window.}|{breaking}|{to break};{break};{of breaking}|{deny} + {-ing}
+dinle|{We're all in the same boat.}|Hepimiz aynı durumdayız.|Hepimiz tekneye bindik.;Teknemiz aynı.;Tekne hepimize yeter.|deyim
+sirala|“Pastayı denememiz için yalvardı.” (erkek)|{He begged us to try the cake.}|{trying}|{beg somebody to}
+sec|{I wonder where ___ .}|{they are}|{are they};{they be};{do they}|düz sıra
+yaz|“Duman” sözcüğünü İngilizce yaz.|{smoke}||{s-m-o-k-e}

@@ -1,0 +1,288 @@
+@ 1
+tablo: How sure are you?|Sentence;Sure?|{It is broken.};kesin|{It seems to be broken.};belirtiler öyle|{It may be broken.};olabilir|{It could possibly be broken.};zayıf olasılık
+tablo: Softening a big claim|Phrase;Türkçe|{on the whole};genel olarak|{as a rule};çoğu kez, kural olarak|{in most cases};çoğu durumda|{somewhat};biraz, bir ölçüde
+anlat: Çit yanlış yere kurulursa gülünç olur. Suyun içinde duran birine “Yerde su olduğu öne sürülebilir” denmez! Aşağıdaki tesisatçı yalnız tek konuda kesin konuşuyor.
+yanlis: {People tends to forget.}|{People tend to forget.}|{people} çoğul
+yanlis: {It seems that to be right.}|{It seems to be right.}|{seem to}
+soz: pipe = boru
+soz: plumber = tesisatçı
+soz: fix = onarmak
+soz: somewhat = biraz, bir ölçüde
+soz: possibility = olasılık
+soz: definitely = kesinlikle
+soz: on the whole = genel olarak
+soz: wet = ıslak
+orn: On the whole, it was a good year. = Genel olarak iyi bir yıldı.
+orn: I'm somewhat tired. = Biraz yorgunum.
+orn: He seems to know everybody. = Herkesi tanıyor gibi.
+kon: Mrs Dunn: Is the pipe broken? = Boru mu patlamış?
+kon: Plumber: It would appear that there may be some water on the floor. = Yerde bir miktar su olabileceği görünüyor.
+kon: Mrs Dunn: I'm standing in it! = İçinde duruyorum!
+kon: Plumber: It could be argued that your feet are somewhat wet. = Ayaklarınızın bir ölçüde ıslak olduğu öne sürülebilir.
+kon: Mrs Dunn: Can you fix it? = Onarabilir misiniz?
+kon: Plumber: I tend to think so. To some extent. = Öyle düşünme eğilimindeyim. Bir ölçüde.
+kon: Mrs Dunn: Today? = Bugün mü?
+kon: Plumber: That seems to be a possibility. = Bu bir olasılık gibi görünüyor.
+kon: Mrs Dunn: And will I have to pay? = Peki ödemem gerekecek mi?
+kon: Plumber: Definitely. = Kesinlikle.
+[dene]
+sec|{He ___ to be right.}|{seems}|{seem};{seeming};{is seem}|tekil
+sec|Tesisatçı hangi konuda çit kurmadı?|para|su;zaman;ayaklar|{Definitely.}
+[test]
+esle|Cümleyi kesinliğiyle eşleştir.|{It is}=kesin;{It seems to be}=belirti var;{It may be}=olabilir;{It could possibly be}=zayıf||Merdiven
+sirala|“Genel olarak iyi bir yıldı.”|{On the whole, it was a good year.}|{all}|{on the whole}
+sec|{People ___ to complain about the weather.}|{tend}|{tends};{tending};{are tend}|çoğul
+
+@ 2
+tablo: Two halves that pull apart|First half;Second half|{The clever win the argument,};{the wise keep the friend.}|{To talk is easy,};{to stop is an art.}|{Some books are read,};{others are only owned.}
+anlat: Bu üç özdeyiş bu ders için yazıldı. Ortak düzenekleri: aynı kalıp, ters anlam, vurucu sözcük sonda. İkinci yarıyı kapatıp kendin tamamlamayı dene!
+anlat: Nükteli atışmada altın kural: Karşındakinin sözcüğünü al, ters çevir, geri ver. Leydi Ash bu oyunun ustası.
+tablo: Return the ball|He says;She turns it|{dull people are punctual};{rude people are late}|{You wound me!};{I only scratched.}
+yanlis: {To talk is easy, stopping is an art.}|{To talk is easy, to stop is an art.}|Koşutluk bozulmasın
+soz: dull = sıkıcı; donuk
+soz: punctual = dakik
+soz: wound = yaralamak; yara
+soz: scratch = çizmek, tırmalamak
+soz: clever = zeki, kurnaz
+soz: wise = bilge
+soz: indeed = gerçekten
+orn: Please be punctual. = Lütfen dakik ol.
+orn: The cat scratched my hand. = Kedi elimi tırmaladı.
+orn: It was a very long speech indeed. = Gerçekten çok uzun bir konuşmaydı.
+kon: Lady Ash: You are late, Mr Vane. = Geciktiniz Bay Vane.
+kon: Mr Vane: Only dull people are punctual, madam. = Yalnız sıkıcı insanlar dakiktir hanımefendi.
+kon: Lady Ash: And only rude people are late. = Yalnız kabalar da gecikir.
+kon: Mr Vane: I was writing something clever. = Zekice bir şey yazıyordum.
+kon: Lady Ash: Then you must have started very early indeed. = O zaman gerçekten çok erken başlamış olmalısınız.
+kon: Mr Vane: You wound me! = Beni yaralıyorsunuz!
+kon: Lady Ash: I only scratched you. The clock did the rest. = Ben yalnızca çizdim. Gerisini saat yaptı.
+kon: Mr Vane: May I use that in my play? = Bunu oyunumda kullanabilir miyim?
+kon: Lady Ash: You may. But give the line to a lady. = Kullanın. Ama repliği bir hanıma verin.
+[dene]
+sec|{To err is human, ___ divine.}|{to forgive}|{forgiving is};{forgave};{for forgive}|koşutluk
+sec|Leydi Ash neden repliğin bir hanıma verilmesini istedi?|Söz kendisinindi.|Oyunu sevmiyor.;Bay Vane unutkan.;Kadın oyuncu yok.|sahiplik
+[test]
+esle|Yarımları birleştir.|{The clever win the argument,}={the wise keep the friend.};{To talk is easy,}={to stop is an art.};{Some books are read,}={others are only owned.};{To err is human,}={to forgive divine.}||Karşıtlık
+sirala|“Kedi elimi tırmaladı.”|{The cat scratched my hand.}|{wounded}|{scratch}
+sec|{punctual} kişi nasıldır?|tam vaktinde gelir|hep gecikir;çok konuşur;sıkıcıdır|dakik
+
+@ 3
+tablo: Inside a newspaper|Part;Türkçe|{headline};başlık|{column};köşe yazısı|{letters to the editor};okur mektupları|{crossword};bulmaca|{small ads};küçük ilanlar
+tablo: How a rumour grows|Step;Words|kaynaksız söz;{They say ...}|ekleme;{I heard it was two.}|yorum;{He must be leaving.}|duygu;{His poor wife!}
+anlat: Dedikodunun en tehlikeli sözcüğü {they}dir: {They say ...} Kim diyor? Bir gazeteci önce kaynağı ({source}) sorar. Fırıncının “atı” sokakta büyürken izle!
+yanlis: {The news are good.}|{The news is good.}|{news} tekildir
+yanlis: {I heard an advice.}|{I heard some advice.}|{advice} sayılmaz
+soz: journey = yolculuk
+soz: source = kaynak
+soz: spread – spread = yayılmak, yaymak
+soz: crossword = bulmaca
+soz: they say = derler ki, diyorlar
+soz: poor = zavallı; yoksul
+soz: wooden = tahta, ahşap
+orn: Rumours spread quickly. = Söylentiler çabuk yayılır.
+orn: What's your source? = Kaynağın ne?
+orn: She does the crossword every morning. = Her sabah bulmaca çözer.
+kon: Mr Pike: Have you heard? The baker has bought a horse. = Duydunuz mu? Fırıncı at almış.
+kon: Mrs Lamb: I heard it was two horses. = Ben iki at diye duydum.
+kon: Mr Pike: For a long journey, they say. = Uzun bir yolculuk içinmiş, diyorlar.
+kon: Mrs Lamb: So he's leaving the country! = Demek ülkeyi terk ediyor!
+kon: Mr Pike: And his poor wife? = Ya zavallı karısı?
+kon: Baker: Good morning! Fresh bread? = Günaydın! Taze ekmek?
+kon: Mr Pike: Is it true about the horse? = At doğru mu?
+kon: Baker: Yes! A wooden one. It's my son's birthday. = Evet! Tahtadan. Oğlumun doğum günü.
+kon: Mrs Lamb: ... I always said it was wooden. = ... Ben hep tahta demiştim.
+[dene]
+sec|{The news ___ bad.}|{is}|{are};{were};{have}|tekil
+sec|Söylentiyi en çok ne büyüttü?|herkesin bir ayrıntı eklemesi|atın büyüklüğü;fırıncının sözleri;gazete|{I heard ...}
+[test]
+sirala|“Söylentiler çabuk yayılır.”|{Rumours spread quickly.}|{quick}|zarf
+esle|Bölümü Türkçesiyle eşleştir.|{headline}=başlık;{crossword}=bulmaca;{column}=köşe yazısı;{small ads}=küçük ilanlar||Gazete
+sec|Gazetecinin ilk sorusu ne olmalı?|{What's your source?}|{How fast is it?};{Is it funny?};{Who is poor?}|kaynak
+
+@ 4
+tablo: The four balls|Ball;Phrase|at;{What do you make of ...?}|yakala;{Go on!}|ekle;{That reminds me of ...}|geri at;{And you?}
+tablo: Used to: a door to memories|Pattern;Türkçe|{She used to hide letters.};Mektup saklardı.|{We used to live here.};Eskiden burada yaşardık.|{Did you use to sing?};Eskiden şarkı söyler miydin?
+anlat: En iyi sohbet açıcı, gözünün önündeki sıradan şeydir. Bozulan bir asansörde iki yabancı var; konu: halı!
+yanlis: {She was used to hide letters.} (saklardı)|{She used to hide letters.}|{be used to} “alışık olmak”tır
+yanlis: {It reminds me my gran.}|{It reminds me of my gran.}|{of}
+soz: lift = asansör; kaldırmak
+soz: carpet = halı
+soz: stranger = yabancı, tanımadık kişi
+soz: used to = eskiden ... -erdi
+soz: small talk = havadan sudan konuşma
+soz: weather = hava
+soz: floor = kat; döşeme
+orn: Is this seat taken? = Bu yer dolu mu?
+orn: We used to play here. = Eskiden burada oynardık.
+orn: I'm not good at small talk. = Havadan sudan konuşmakta iyi değilim.
+kon: Ned: Nice weather. = Hava güzel.
+kon: Rosa: We're in a lift. = Asansördeyiz.
+kon: Ned: So we are. Nice lift. = Öyle. Güzel asansör.
+kon: Rosa: It's stopped. = Durdu.
+kon: Ned: Then we have time. What do you make of the carpet? = O zaman vaktimiz var. Halıya ne dersiniz?
+kon: Rosa: It reminds me of my gran's. She used to hide letters under hers. = Ninemin halısını anımsatıyor. Altına mektup saklardı.
+kon: Ned: Letters? Go on! = Mektup mu? Devam edin!
+kon: Rosa: From a sailor. Fifty-two of them ... Oh. The door's open. = Bir denizciden. Tam elli iki tane ... Ah. Kapı açıldı.
+kon: Ned: Which floor did you want? = Kaçıncı kata çıkacaktınız?
+kon: Rosa: I've forgotten. And you? What did your gran hide? = Unuttum. Ya siz? Sizin nineniz ne saklardı?
+[dene]
+sec|{We ___ live in a small village.} (eskiden)|{used to}|{are used to};{use};{were used}|geçmiş alışkanlık
+sec|Rosa hangi topu geri attı?|{And you?}|{Nice lift.};{It's stopped.};{We're in a lift.}|soru
+[test]
+sirala|“Bu yer dolu mu?”|{Is this seat taken?}|{took}|3. biçim
+esle|Topu sözüyle eşleştir.|at={What do you make of it?};yakala={Go on!};ekle={That reminds me ...};geri at={And you?}||Sohbet
+dinle|{She used to hide letters.}|Eskiden mektup saklardı.|Mektup saklamaya alışkın.;Mektupları buldu.;Mektup yazmayı bıraktı.|{used to}
+
+@ 5
+tablo: The price of silence|Week;He paid|birinci;{four shillings}|ikinci;{one shilling}|üçüncü;{nothing at all}
+anlat: Dinleyiciler kulübünün üyesi denemesini yazmıştı. Bir hafta sonra gazeteye yanıt geldi, eşinden! (Bu ders için, eski üslupla yazıldı.)
+oku: Sir, I am the wife of your quiet man. He has spoken of a bowl. Allow me to speak of its contents. = Efendim, ben sizin sessiz adamınızın eşiyim. Bir kâseden söz etmiş. İzninizle içindekilerden söz edeyim.
+oku: In the first week he paid me four shillings. I bought a hat. = İlk hafta bana dört şilin ödedi. Bir şapka aldım.
+oku: In the second week he paid me one, and asked about the hat. = İkinci hafta bir şilin ödedi ve şapkayı sordu.
+oku: In the third he said nothing at breakfast, nothing at dinner, and coughed in a meaningful way. = Üçüncü hafta kahvaltıda hiçbir şey, akşam yemeğinde hiçbir şey demedi ve anlamlı anlamlı öksürdü.
+oku: On Sunday I could bear it no longer. I put a penny in the bowl myself and said, "My dear, talk to me." = Pazar günü daha fazla dayanamadım. Kâseye kendim bir peni koydum ve “Canım, konuş benimle,” dedim.
+oku: He talked until midnight. He tends to. = Gece yarısına dek konuştu. Eğilimi budur.
+oku: I have learned, sir, that silence is cheap and a husband is dear. = Efendim, sessizliğin ucuz, kocanın ise “dear” olduğunu öğrendim.
+oku: The bowl now holds apples. = Kâsede şimdi elmalar duruyor.
+soz: contents = içindekiler
+soz: shilling = şilin (eski para)
+soz: bear – bore = dayanmak, katlanmak
+soz: meaningful = anlamlı
+soz: dear = sevgili, canım; pahalı
+soz: husband = koca, eş
+soz: allow me to = izninizle
+anlat: Son nükte {dear} sözcüğünde: Hem “sevgili” hem “pahalı”. {cheap} (ucuz) karşısında duyunca önce “pahalı” anlarsın, sonra gülümsersin. Türkçeye çevrilemez; çevirmen kimi kez sözcüğü olduğu gibi bırakır.
+yanlis: {I couldn't bear it no longer.}|{I couldn't bear it any longer.}|Tek olumsuz yeter
+yanlis: {The bowl contents apples.}|{The bowl contains apples.}|fiil: {contain}
+orn: I can't bear this noise. = Bu gürültüye dayanamıyorum.
+orn: He gave me a meaningful look. = Bana anlamlı bir bakış attı.
+orn: Allow me to introduce my sister. = İzninizle kız kardeşimi tanıtayım.
+[dene]
+sec|{dear} sözcüğünün iki anlamı nedir?|sevgili ve pahalı|ucuz ve sessiz;yakın ve uzak;eski ve yeni|sözcük oyunu
+sec|Kâsede neden elma var?|Kural kalktı, konuşma serbest.|Para bitti.;Kâse kırıldı.;Kulüp kapandı.|mutlu son
+[test]
+sirala|“Bu gürültüye dayanamıyorum.”|{I can't bear this noise.}|{wear}|{bear}
+sec|Eşi neden kendi parasını koydu?|Sessizliğe dayanamadı.|Kuralı bozdu.;Şapka almak istedi.;Kulübe girdi.|{talk to me}
+dinle|{He talked until midnight.}|Gece yarısına dek konuştu.|Gece yarısı sustu.;Gece yarısından sonra geldi.;Gece konuşmadı.|{until}
+
+@ 6
+tablo: From coffee to insurance|Then;Now|{a cup of coffee};{an office}|{a list on the wall};{a computer}|{the waiter};{still called "waiter"}
+anlat: Londraʼda her kahvehanenin bir konusu vardı: birinde şiir, birinde hisse senedi, birinde gemiler. Gemicilerin kahvehanesinde bir masa (bu ders için yazıldı):
+kon: Captain: Coffee, please, and the news. = Kahve lütfen, bir de haberler.
+kon: Waiter: The Marigold is late, the Swallow is safe, and sugar is getting dearer. = Marigold gecikti, Swallow sağ salim, şeker de pahalanıyor.
+kon: Captain: My own ship sails on Friday. If she sinks, I'm ruined. = Benim gemim cuma günü yola çıkıyor. Batarsa mahvolurum.
+kon: Merchant: I'll take a part of that risk, for a price. = Ben o riskin bir bölümünü alırım, bir bedel karşılığında.
+kon: Captain: You'd bet against the sea? = Denize karşı bahse mi girersiniz?
+kon: Merchant: Not alone. Everybody in this room signs for a little. = Tek başıma değil. Bu odadaki herkes küçük bir bölüm için imza atar.
+kon: Captain: So if the ship goes down, nobody goes down with her. = Yani gemi batarsa kimse onunla batmaz.
+kon: Waiter: Your coffee is getting cold, sir. = Kahveniz soğuyor efendim.
+soz: insurance = sigorta
+soz: risk = risk
+soz: sign = imzalamak; işaret
+soz: sink – sank = batmak – battı
+soz: safe = güvende, sağ salim
+soz: ruined = mahvolmuş
+soz: bet = bahse girmek
+soz: waiter = garson
+yanlis: {If the ship will sink, I'm ruined.}|{If the ship sinks, I'm ruined.}|{if} yanında {will} yok
+orn: Do you have travel insurance? = Seyahat sigortanız var mı?
+orn: Sign here, please. = Buraya imza atın lütfen.
+orn: The boat sank in the storm. = Tekne fırtınada battı.
+kultur: Dünyanın ünlü sigorta pazarı {Lloyd's of London}, adını bir kahveciden alır! Edward Lloydʼun kahvehanesi ilk kez 1688ʼde bir gazete ilanında geçer. Kaptanlar ve tüccarlar gemi haberi için orada buluşur, riski aralarında bölüşürdü. Bugün cam ve çelik bir yapıda çalışıyorlar, ama üniformalı görevlilere hâlâ {waiter} (garson) deniyor.
+[dene]
+sec|{Lloyd's of London} nereden doğdu?|bir kahvehaneden|bir bankadan;bir gemiden;bir okuldan|1688
+sec|Tüccarın düşüncesi neye dayanıyor?|riski bölüşmeye|gemiyi satmaya;denizden kaçmaya;şeker almaya|{signs for a little}
+[test]
+sirala|“Tekne fırtınada battı.”|{The boat sank in the storm.}|{sinks}|{sink – sank}
+esle|Sözcüğü Türkçesiyle eşleştir.|{insurance}=sigorta;{sign}=imzalamak;{sink}=batmak;{safe}=sağ salim||Kahve masası
+sec|Bugün {Lloyd's} görevlilerine ne denir?|{waiters}|{captains};{sailors};{bakers}|gelenek
+
+@ 7|Konuşma|A few words about the queue
+anlat: Küçük konu, ağırbaşlı ton: 18. yüzyıl deneme sanatı bugün de alkış alır. Örnek konuşmayı sesli oku; son iki cümlede yavaşla. (Ders için yazıldı.)
+oku: Ladies and gentlemen, I should like to say a few words about the queue. = Hanımlar, beyler, kuyruk üzerine birkaç söz söylemek isterim.
+oku: A queue is a sentence made of people. It begins with a need and ends with a full stop at the counter. = Kuyruk, insanlardan yapılmış bir cümledir. Bir gereksinimle başlar ve tezgâhta noktayla biter.
+oku: In a queue we are equal. A rich man's feet hurt exactly as much as mine. = Kuyrukta eşitiz. Zenginin ayakları da tam benimkiler kadar ağrır.
+oku: It could be argued that a queue is the smallest fair country in the world. = Kuyruğun dünyanın en küçük adil ülkesi olduğu öne sürülebilir.
+oku: And yet there is always one gentleman who "only wants to ask something". = Yine de her zaman “yalnızca bir şey soracak” bir beyefendi vardır.
+oku: We do not shout at him. We cough. An entire nation coughs. = Ona bağırmayız. Öksürürüz. Bütün bir ulus öksürür.
+oku: Last Tuesday I was that gentleman. = Geçen salı o beyefendi bendim.
+oku: I heard the cough. I have never asked anything since. = Öksürüğü duydum. O gün bugündür hiçbir şey sormadım.
+soz: queue = kuyruk, sıra
+soz: counter = tezgâh, gişe
+soz: equal = eşit
+soz: fair = adil
+soz: entire = bütün, tüm
+soz: nation = ulus
+soz: and yet = yine de, oysa
+soz: cough = öksürük; öksürmek
+tablo: Build a small speech|Step;Example|ağırbaşlı aç;{I should like to say a few words about ...}|beklenmedik benzetme;{a sentence made of people}|büyük sav, bir çit;{It could be argued that ...}|dönüş;{And yet ...}|abart;{An entire nation coughs.}|aynayı çevir;{I was that gentleman.}
+anlat: Benzetme sonuna kadar yürüyor: cümle, gereksinimle başlar, noktayla biter. Kapanışta konuşmacı kendine güler; bu yüzden biz de kendimize gülebiliriz.
+yanlis: {There is always one gentleman who only want to ask.}|{There is always one gentleman who only wants to ask.}|{who} tekile uyar
+yanlis: {I didn't ask anything since.}|{I haven't asked anything since.}|o günden bugüne
+orn: Excuse me, are you in the queue? = Affedersiniz, sırada mısınız?
+orn: That's not fair! = Bu adil değil!
+anlat: Konuşma görevi: Küçük bir konu seç: şemsiye, asansör, çay kaşığı. Altı basamakla iki dakika konuş. Son cümlede aynayı kendine çevir.
+[dene]
+sec|{a sentence made of people} benzetmesinde “nokta” nedir?|tezgâh|insan;öksürük;ülke|{full stop at the counter}
+sec|Konuşma neden kendine gülerek bitiyor?|Dinleyen de kendine gülebilsin diye|Konu bitti diye;Kızdığı için;Unuttuğu için|ayna
+dinle|{Are you in the queue?}|Sırada mısınız?|Soru soruyor musunuz?;Kuyruğunuz var mı?;Sırayı kim bozdu?|{queue}
+sirala|“Bu adil değil!”|{That is not fair!}|{far}|{fair}
+yaz|“Eşit” sözcüğünü İngilizce yaz.|{equal}||{e-qual}
+[test]
+sec|{And yet} hangi işi görür?|konuyu tersine çevirir|örnek verir;özür diler;zamanı söyler|yine de
+esle|Basamağı örneğiyle eşleştir.|çit={It could be argued that ...};dönüş={And yet ...};abartma={An entire nation coughs.};ayna={I was that gentleman.}||Küçük konuşma
+dinle|{I have never asked anything since.}|O günden beri hiçbir şey sormadım.|Hiç soru sormazdım.;Bir şey soracaktım.;Bana hiç sormadılar.|{since}
+sirala|“Birkaç söz söylemek isterim.”|{I should like to say a few words.}|{little}|{a few} + çoğul
+yaz|“Kuyruk” (sıra) sözcüğünü İngilizce yaz.|{queue}||{q-u-e-u-e}
+sec|“Zenginin ayakları” örneği hangi savı destekler?|kuyrukta eşitlik|kuyruğun uzunluğu;zenginin sabrı;ayakkabı fiyatı|{equal}
+sec|Bağırmak yerine öksürmek ne gösterir?|örtük, kibar bir uyarı|hastalık;onay;ilgisizlik|görgü
+sec|{fair} burada ne demektir?|adil|güzel;fuar;sarışın|çok anlamlı
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özeti oku. Sonra bugün duyduğun bir haberi önce kesin, sonra bir çitle söyle.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Eğiliminde;{tend to}|Genel olarak;{on the whole}|Derler ki;{They say ...}|Eskiden ... -erdi;{used to}|Anımsatmak;{remind of}|Dayanamıyorum;{I can't bear it}|Yine de;{and yet}
+anlat: Çeviri tuzağı: “Konuşma” dörde ayrılır. Sohbet {chat} ya da {conversation}, kürsüde yapılan {speech}, bilgilendiren sunum {talk}, arkadan yapılan {gossip}. “Konuşma yaptı” {She gave a speech}; {She made a conversation} demezsin!
+yanlis: “Düğünde konuşma yaptı.” = {He did a conversation at the wedding.}|“Düğünde konuşma yaptı.” = {He gave a speech at the wedding.}|kürsü: {speech}
+orn: We had a nice chat over coffee. = Kahve içerken güzel sohbet ettik.
+orn: Dr Bell gave a talk on whales. = Dr. Bell balinalar üzerine bir konuşma yaptı.
+orn: Don't listen to gossip. = Dedikoduya kulak asma.
+soz: chat = sohbet; sohbet etmek
+soz: talk = konuşma, sunum; konuşmak
+oku: Yesterday's newspaper = Dünün gazetesi
+oku: Mr Dobbs read yesterday's newspaper every morning, because his neighbour gave it to him when he had finished with it. = Bay Dobbs her sabah dünün gazetesini okurdu, çünkü komşusu işi bitince ona verirdi.
+oku: So Mr Dobbs was always a day behind. He carried an umbrella on sunny days. = Bu yüzden Bay Dobbs hep bir gün geriden gelirdi. Güneşli günlerde şemsiye taşırdı.
+oku: When everybody was angry, he was still happy. When they had calmed down, he was just beginning. = Herkes kızgınken o hâlâ mutluydu. Onlar yatışınca o yeni başlardı.
+oku: "How can you live like that?" people asked. "Quietly," he said. = “Böyle nasıl yaşıyorsunuz?” diye sorarlardı. “Sessizce,” derdi.
+oku: One Tuesday he read that the bridge had been dangerous on Monday. He had crossed it on Monday, singing. = Bir salı, köprünün pazartesi tehlikeli olduğunu okudu. Pazartesi günü köprüden şarkı söyleyerek geçmişti.
+oku: In June the neighbour moved away. On the last day he brought Mr Dobbs that morning's paper, still warm. = Haziranda komşu taşındı. Son gün Bay Dobbsʼa o sabahın gazetesini getirdi, daha sıcaktı.
+oku: Mr Dobbs thanked him, put it on the shelf, and read it the next day. = Bay Dobbs teşekkür etti, gazeteyi rafa koydu ve ertesi gün okudu.
+soz: be behind = geride kalmak
+soz: calm down = yatışmak
+soz: dangerous = tehlikeli
+soz: cross = karşıya geçmek
+soz: shelf = raf
+soz: move away = (başka yere) taşınmak
+soz: sunny = güneşli
+anlat: Yazma görevi: Bir haftayı “bir gün geriden” yaşasan ne olurdu? {tend to} ve {used to} kullanarak yedi cümlelik ince alaylı bir deneme yaz.
+[dene]
+sec|Bay Dobbs neden taze gazeteyi hemen okumadı?|Kendi temposunu seviyor.|Gözlüğü yoktu.;Gazete ıslaktı.;Komşuya kızgındı.|{Quietly}
+sec|“Kahve içerken sohbet ettik.” hangisidir?|{We had a chat over coffee.}|{We gave a speech over coffee.};{We made a talk on coffee.};{We did gossip coffee.}|{have a chat}
+sirala|“Dedikoduya kulak asma.”|{Don't listen to gossip.}|{hear}|{listen to}
+yaz|“Tehlikeli” sözcüğünü İngilizce yaz.|{dangerous}||{dan-ger-ous}
+dinle|{He was always a day behind.}|Hep bir gün geriden gelirdi.|Bir gün sonra geldi.;Her gün arkada otururdu.;Bir günlüğüne kaldı.|{behind}
+[test]
+sec|Köprü ayrıntısı neyi sezdiriyor?|Bilmemek bazen kaygıyı önler.|Köprü yenidir.;Gazete yalan yazar.;Şarkı tehlikelidir.|{singing}
+sirala|“Genel olarak haklısın.”|{On the whole, you are right.}|{hole}|{on the whole}
+dinle|{Allow me to introduce my sister.}|İzninizle kız kardeşimi tanıtayım.|Kardeşime izin verin.;Kardeşimi tanıyor musunuz?;Kardeşim izin istedi.|{allow me to}
+sec|Boşluğa ne gelir? {She gave a ___ on birds.}|{talk}|{chat};{gossip};{rumour}|sunum
+yaz|“Söylenti” sözcüğünü İngilizce yaz.|{rumour}||{ru-mour}
+sec|{As a rule, he is punctual.} ne demektir?|Çoğu kez dakiktir.|Kural koyar.;Hep gecikir.;Dakik olmalı.|{as a rule}
+esle|“Konuşma”yı eşleştir.|sohbet={chat};kürsü={speech};sunum={talk};dedikodu={gossip}||Dört konuşma
+sec|Öykünün tonu nasıldır?|yumuşak, gülümseyen bir yergi|öfkeli;korkunç;resmî|{Quietly}
+
+@@
+sec|{This ___ to be the main reason.}|{seems}|{seem};{is seem};{seeming}|tekil
+dinle|{What do you make of this?}|Bu konuda ne düşünüyorsun?|Bunu sen mi yaptın?;Bundan ne yapılır?;Bunu kime yaptın?|kalıp
+sirala|“Eskiden burada oynardık.”|{We used to play here.}|{are}|{used to}
+sec|{___ is easy, to finish is hard.}|{To begin}|{Beginning to};{Begin};{Began}|koşutluk
+yaz|“Sigorta” sözcüğünü İngilizce yaz.|{insurance}||{in-sur-ance}

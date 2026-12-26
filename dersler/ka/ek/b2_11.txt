@@ -1,0 +1,289 @@
+@ 1
+tablo: Terazinin iki kefesi|Söz;Türkçe|{ერთი მხრივ ...};bir yandan|{მეორე მხრივ ...};öte yandan|{სამაგიეროდ};buna karşılık|{მიუხედავად ამისა};buna karşın|{თუმცა};gerçi, ama
+tablo: Hem ... hem|Kalıp;Örnek|iki duygu;{თან მეშინია, თან მიხარია}|iki iş;{თან მღერის, თან რეცხავს}|iki kişi;{შენც, მეც}
+anlat: Bağlaç bir karar vermez, yalnız tartar. Kararı en sondaki {მაინც} (yine de) verir: {ყველაფერი ვიცი, მაინც მივდივარ.} (Her şeyi biliyorum, yine de gidiyorum.) Aşağıda bir ev halkı köpek almayı tartıyor.
+yanlis: {მიუხედავად ეს, წავედი.}|{მიუხედავად ამისა, წავედი.}|Kalıp: {ამისა}
+yanlis: {ერთი მხრივ კარგია და ცუდია.}|{ერთი მხრივ, კარგია, მეორე მხრივ, ცუდია.}|İki kefe de gerekli
+soz: გაიზრდება = büyüyecek
+soz: ვივლით = yürüyeceğiz, yürürüz
+soz: გადავწყვიტოთ = karar verelim
+soz: ვბრაზობ = kızıyorum
+soz: რეცხავს = yıkıyor (çamaşır, bulaşık)
+soz: მიხარია = seviniyorum
+soz: მეტი = daha çok
+orn: ბინა პატარაა, სამაგიეროდ, ნათელია. = Daire küçük, buna karşılık aydınlık.
+orn: ის თან მღერის, თან ჭურჭელს რეცხავს. = Hem şarkı söylüyor hem bulaşık yıkıyor.
+orn: წვიმდა. მიუხედავად ამისა, ყველა მოვიდა. = Yağmur yağıyordu. Buna karşın herkes geldi.
+kon: ლელა: ძაღლი მინდა. ერთი მხრივ, ბინა პატარაა. = Köpek istiyorum. Bir yandan, daire küçük.
+kon: სანდრო: და მეორე მხრივ? = Öte yandan?
+kon: ლელა: მეორე მხრივ, ძაღლიც პატარაა. = Öte yandan, köpek de küçük.
+kon: სანდრო: თუმცა გაიზრდება. = Gerçi büyüyecek.
+kon: ლელა: სამაგიეროდ, ჩვენ მეტს ვივლით. = Buna karşılık biz daha çok yürürüz.
+kon: სანდრო: კარგი. ხვალ გადავწყვიტოთ. = Peki. Yarın karar verelim.
+kon: ლელა: თუმცა ... ის უკვე სამზარეულოშია. = Gerçi ... o zaten mutfakta.
+kon: სანდრო: თან ვბრაზობ, თან მიხარია. რა ჰქვია? = Hem kızıyorum hem seviniyorum. Adı ne?
+kon: ლელა: თუმცა. = Gerçi.
+[dene]
+sec|{წვიმდა. ___ , ყველა მოვიდა.}|{მიუხედავად ამისა}|{იმიტომ, რომ};{ამიტომ};{ერთი მხრივ}|karşıtlık
+sec|Köpeğin adı neden gülünç?|Tartışmanın bağlacı ad olmuş.|Köpek küçük.;Adı çok uzun.;Adı yok.|{თუმცა}
+[test]
+esle|Bağlacı Türkçesiyle eşleştir.|{სამაგიეროდ}=buna karşılık;{თუმცა}=gerçi;{მაინც}=yine de;{თან ... თან}=hem ... hem||Terazi
+sirala|“Daire küçük ama aydınlık.”|{ბინა პატარაა, თუმცა ნათელია.}|{დიდია}|{თუმცა}
+sec|{თან მღერის, თან რეცხავს} ne demektir?|Hem şarkı söylüyor hem yıkıyor.|Önce söyledi, sonra yıkadı.;Ne söylüyor ne yıkıyor.;Yıkarken sustu.|aynı anda
+
+@ 2
+tablo: Üç “hayır”, dört sözcük|Seçim;Olanak;Yasak|{არ};{ვერ};{ნუ}|{აღარ};{ვეღარ};{ნუღარ}|{არავინ};{ვერავინ};{ნურავინ}|{არაფერი};{ვერაფერი};{ნურაფერი}
+tablo: Gücünü ayarla|Söz;Türkçe|{თითქმის არ};neredeyse hiç|{სულაც არ};hiç de değil|{არასოდეს};asla (gelmez)|{ვერასოდეს};asla (gelemez)
+anlat: {ვერ} sık sık bahane olur: “Yapamadım” demek “Yapmadım” demekten kolaydır. Gürcücede bu iki sözcük birbirine benzemediği için kaçış zordur. Lukaʼnın babası farkı hemen duyuyor.
+yanlis: {ნუ წახვედი!}|{ნუ წახვალ!}|{ნუ} geçmişle kullanılmaz
+yanlis: {ვერ ვიცი.}|{არ ვიცი.}|“Bilmiyorum” hep {არ}
+soz: გამორთული = kapalı (aygıt)
+soz: გამორთო = kapattı (aygıtı)
+soz: დარეკე = telefon ettin
+soz: დამიძახებდი = beni çağırırdın
+soz: სათევზაოდ = balık tutmaya
+soz: ნურავინ = kimse ... -mesin
+soz: ვერავინ = kimse ... -emez
+orn: ნურავინ შეწუხდება! = Kimse zahmet etmesin!
+orn: ამას ვერავინ დაიჯერებს. = Buna kimse inanamaz.
+orn: სულაც არ მცივა. = Hiç de üşümüyorum.
+kon: მამა: რატომ არ დარეკე? = Neden aramadın?
+kon: ლუკა: ვერ დავრეკე. ტელეფონი გამორთული იყო. = Arayamadım. Telefon kapalıydı.
+kon: მამა: ვინ გამორთო? = Kim kapattı?
+kon: ლუკა: ... მე. = ... Ben.
+kon: მამა: მაშინ „ვერ“ კი არა, „არ“. = O zaman “arayamadım” değil, “aramadım”.
+kon: ლუკა: კარგი. არ დავრეკე. ვიცოდი, სახლში დამიძახებდი. = Peki. Aramadım. Beni eve çağıracağını biliyordum.
+kon: მამა: სიმართლე თქვი. აღარ ვბრაზობ. = Doğruyu söyledin. Artık kızmıyorum.
+kon: ლუკა: და ხვალ ფეხბურთზე წავალ? = Yarın futbola gidebilir miyim?
+kon: მამა: ვერ წახვალ. ხვალ ერთად სათევზაოდ მივდივართ. = Gidemezsin. Yarın birlikte balığa gidiyoruz.
+soz: შეწუხდება = zahmet eder, üzülür
+soz: დაიჯერებს = inanır
+[dene]
+sec|Telefonu sen kapattıysan hangisi dürüsttür?|{არ დავრეკე.}|{ვერ დავრეკე.};{ნუ დავრეკე.};{ვეღარ დავრეკე.}|seçim
+sec|“Buna kimse inanamaz.” hangisidir?|{ამას ვერავინ დაიჯერებს.}|{ამას არავინ დაიჯერა.};{ამას ნურავინ დაიჯერებს.};{ამას ყველა დაიჯერებს.}|olanak yok
+[test]
+esle|Seçimi olanakla eşleştir.|{არ}={ვერ};{აღარ}={ვეღარ};{არავინ}={ვერავინ};{არაფერი}={ვერაფერი}||İki “hayır”
+sirala|“Hiç de üşümüyorum.” (“ben” ile)|{მე სულაც არ მცივა.}|{ვერ}|{სულაც არ}
+sec|{ნურავინ შევა!} ne demektir?|Kimse girmesin!|Kimse giremez.;Kimse girmedi.;Biri girsin.|yasak
+
+@ 3
+tablo: “Seven” ailesi|Sözcük;Türkçe|{სტუმართმოყვარე};konuksever|{კაცთმოყვარე};insancıl|{შრომისმოყვარე};çalışkan (emeksever)|{თავმოყვარე};onurlu, gururuna düşkün
+tablo: Barışmanın dört basamağı|Basamak;Türkçe|{დავა};anlaşmazlık|{ბოდიში};özür|{პატიება};bağışlama|{შერიგება};barışma
+anlat: {-მოყვარე} (seven) eklenince ad huy olur. {თავმოყვარე} ilginçtir: “başını, kendini seven”, yani onuruna laf söyletmeyen. Konuksever bir evden erken kalkmak da işte o onura dokunur!
+yanlis: {სტუმარი ვეპატიჟები.}|{სტუმარს ვეპატიჟები.}|Çağrılan {-ს}
+soz: გაათენე = sabahla, geceyi geçir
+soz: ვახშამი = akşam yemeği
+soz: დავურეკავ = (ona) telefon ederim
+soz: ტყვედ = tutsak olarak
+soz: გამათავისუფლებ = beni serbest bırakırsın
+soz: ოდესმე = bir gün, günün birinde
+soz: შრომისმოყვარე = çalışkan
+soz: სტუმართმოყვარე = konuksever
+orn: ის ძალიან სტუმართმოყვარე ქალია. = O çok konuksever bir kadındır.
+orn: ვახშამი უკვე მზადაა. = Akşam yemeği hazır.
+orn: ოდესმე სვანეთში წავალ. = Bir gün Svanetiʼye gideceğim.
+kon: სტუმარი: მხოლოდ ერთი ჩაი და წავალ. = Yalnız bir çay içip gideceğim.
+kon: მასპინძელი: ერთი ჩაი? ჩემს ჭერქვეშ? შეუძლებელია! = Bir çay mı? Benim çatımın altında mı? Olanaksız!
+kon: სტუმარი: კარგი, ხაჭაპურიც. = Peki, haçapuri de.
+kon: მასპინძელი: და ღამეც აქ გაათენე. = Geceyi de burada geçir.
+kon: სტუმარი: ხვალ სამსახური მაქვს. = Yarın işim var.
+kon: მასპინძელი: სამსახურში მე დავრეკავ. = İşyerini ben ararım.
+kon: სტუმარი: და რას ეტყვი? = Ne diyeceksin?
+kon: მასპინძელი: სიმართლეს: ტყვედ გვყავს. = Gerçeği: Elimizde tutsak.
+kon: სტუმარი: ოდესმე გამათავისუფლებ? = Beni bir gün serbest bırakır mısın?
+kon: მასპინძელი: მესამე ვახშმის შემდეგ. ეს ადათია. = Üçüncü akşam yemeğinden sonra. Töre böyle.
+[dene]
+sec|{შრომისმოყვარე} kimdir?|çalışmayı seven|konuk seven;kitap seven;kendini seven|{შრომა} emek
+sec|Ev sahibinin “tutsak” şakası neyi anlatır?|abartılı konukseverliği|düşmanlığı;yoksulluğu;öfkeyi|{ადათია}
+[test]
+sirala|“Bir gün Svanetiʼye gideceğim.”|{ოდესმე სვანეთში წავალ.}|{არასოდეს}|{ოდესმე}
+esle|Basamağı Türkçesiyle eşleştir.|{დავა}=anlaşmazlık;{ბოდიში}=özür;{პატიება}=bağışlama;{შერიგება}=barışma||Dört basamak
+sec|{სტუმარს ___ .} (davet ediyorum)|{ვეპატიჟები}|{ვპატიჟი};{მეპატიჟება};{ეპატიჟება}|ben
+
+@ 4
+tablo: Üç terazi, üç soru|Terazi;Soru|sonuç;{ვის რა მოუვა?}|görev;{რა პირობა მივეცი?}|kişilik;{ვინ გავხდები?}
+anlat: Ahlak sorusu büyük destanlarda değil, çoğu kez kaldırımda çıkar. Beka bir cüzdan buldu. İlanını nasıl yazdığına dikkat et: hem dürüst hem akıllı.
+yanlis: {მე საფულე იპოვა.}|{მე საფულე ვიპოვე.}|“Ben”: {ვ-}
+yanlis: {საფულე ვისია ის?}|{ვისია ეს საფულე?}|Soru sözcüğü başta
+soz: საფულე = cüzdan
+soz: განცხადება = ilan, duyuru
+soz: გავაკრავ = asarım, yapıştırırım
+soz: პატრონი = sahip
+soz: გაიგებს = öğrenir, anlar
+soz: ლარი = lari (Gürcü parası)
+soz: ფოტო = fotoğraf
+soz: მოუვა = (ona) olur, başına gelir
+orn: ვისია ეს საფულე? = Bu cüzdan kimin?
+orn: კედელზე განცხადება გავაკარი. = Duvara ilan astım.
+orn: ძაღლმა პატრონი იპოვა. = Köpek sahibini buldu.
+kon: ბექა: საფულე ვიპოვე. შიგნით სამასი ლარია! = Cüzdan buldum. İçinde üç yüz lari var!
+kon: თაკო: ვისია? = Kimin?
+kon: ბექა: სახელი არ წერია. მხოლოდ ფოტოა: მოხუცი ქალი და კატა. = Adı yazmıyor. Yalnız bir fotoğraf var: yaşlı bir kadın ve bir kedi.
+kon: თაკო: ერთი მხრივ, ვერავინ გაიგებს. = Bir yandan, kimse öğrenemez.
+kon: ბექა: მეორე მხრივ, მე ვიცი. = Öte yandan, ben biliyorum.
+kon: თაკო: და კატამაც. = Kedi de.
+kon: ბექა: განცხადებას გავაკრავ: „ვეძებ კატის პატრონს.“ = İlan asacağım: “Bir kedinin sahibini arıyorum.”
+kon: თაკო: ფულზე არაფერს წერ? = Para hakkında bir şey yazmıyor musun?
+kon: ბექა: არა. ნამდვილი პატრონი თვითონ იტყვის. = Hayır. Gerçek sahibi kendisi söyler.
+[dene]
+sec|Beka ilana parayı neden yazmadı?|Gerçek sahibi sınamak için|Parayı saklamak için;Unuttuğu için;Yer olmadığı için|{თვითონ იტყვის}
+sec|{ვინ გავხდები?} hangi terazidir?|kişilik|sonuç;görev;yasa|kim olurum?
+[test]
+esle|Teraziyi sorusuyla eşleştir.|sonuç={ვის რა მოუვა?};görev={რა პირობა მივეცი?};kişilik={ვინ გავხდები?};çoğunluk={რას ამბობს სოფელი?}||Tartmak
+sirala|“Köpek sahibini buldu.”|{ძაღლმა პატრონი იპოვა.}|{ძაღლი}|bulan {-მა}
+dinle|{ვისია ეს საფულე?}|Bu cüzdan kimin?|Cüzdan nerede?;Cüzdanda ne var?;Cüzdanı kim aldı?|{ვისია}
+
+@ 5
+tablo: Sandığı ve gerçek|Konuk sandı ki;Oysa|{მე მდარაჯობს};{კარს იცავდა}|{არაფერს მკითხავს};{ყველაფერი იცოდა}
+anlat: O geceyi bir de konuktan dinle. Suyu kapatan adam anlatıyor (bu ders için yazıldı):
+oku: მე ვიცოდი, ვის კარზე ვაკაკუნებდი. სხვა სინათლე არ ჩანდა. = Kimin kapısını çaldığımı biliyordum. Başka ışık görünmüyordu.
+oku: ის არაფერს მეკითხებოდა, და ეს კითხვაზე მძიმე იყო. = Bana hiçbir şey sormuyordu ve bu, sorudan daha ağırdı.
+oku: წვნიანი ცხელი იყო. ვჭამდი და იმ წყალზე ვფიქრობდი, რომელიც მე ჩავკეტე. = Çorba sıcaktı. Yiyor ve kapattığım suyu düşünüyordum.
+oku: კარს მიღმა ხმები გავიგონე. ჩემი სახელი სამჯერ თქვეს. = Kapının ardında sesler duydum. Adımı üç kez söylediler.
+oku: მერე სიჩუმე ჩამოვარდა. ზღურბლზე ვიღაც დაჯდა. = Sonra sessizlik çöktü. Eşiğe biri oturdu.
+oku: მთელი ღამე მეგონა, რომ მე მდარაჯობდა. = Bütün gece beni gözetlediğini sandım.
+oku: დილით კარი გავაღე და მივხვდი: ის კარს იცავდა. = Sabah kapıyı açtım ve anladım: O, kapıyı koruyordu.
+oku: სახლში დავბრუნდი და ორი დღე გასაღებს ვუყურებდი. = Eve döndüm ve iki gün anahtara baktım.
+soz: სინათლე = ışık
+soz: გავიგონე = duydum
+soz: მიღმა = ardında, ötesinde
+soz: მდარაჯობდა = beni gözetliyordu
+soz: მივხვდი = anladım, kavradım
+soz: იცავდა = koruyordu
+soz: სიჩუმე ჩამოვარდა = sessizlik çöktü
+yanlis: {ის წყალი, რომელმაც ჩავკეტე}|{ის წყალი, რომელიც ჩავკეტე}|Kapatılan şey yalın
+yanlis: {კარი მიღმა}|{კარს მიღმა}|{მიღმა} {-ს} ister
+orn: მთას მიღმა ზღვაა. = Dağın ardında deniz var.
+orn: ბოლოს მივხვდი, რას ამბობდა. = Sonunda ne dediğini anladım.
+orn: ძაღლი სახლს იცავს. = Köpek evi koruyor.
+[dene]
+sec|Konuğun yanıldığı nokta neydi?|Gelaʼnın kimi koruduğu|Çorbanın tadı;Suyun yeri;Kapının rengi|{კარს იცავდა}
+sec|İki gün anahtara bakması neye yol açtı?|üçüncü gün suyun gelmesine|kavgaya;tipiye;göçe|öyküyü birleştir
+[test]
+sirala|“Dağın ardında deniz var.”|{მთას მიღმა ზღვაა.}|{მთა}|{მიღმა} + {-ს}
+sec|“Soru sormaması sorudan ağırdı.” Neden?|Suçluluk kendi konuştu.|Duymuyordu.;Dilleri ayrıydı.;Çorba yanmıştı.|vicdan
+dinle|{ბოლოს მივხვდი, რას ამბობდა.}|Sonunda ne dediğini anladım.|Sonunda sustu.;Ne dediğini hiç anlamadım.;En sonda konuştu.|{მივხვდი}
+
+@ 6
+tablo: Düştü mü, attım mı?|İstemeden;Bilerek|{დამივარდა};{დავაგდე}|{გამიტყდა};{გავტეხე}|{დამავიწყდა};{არ ვთქვი}
+anlat: {დამივარდა} “bana düştü”dür: İstemedim, oldu. {დავაგდე} ise “attım”dır. Aşağıdaki ninenin başörtüsü düşmedi; bin yıllık bir iş gördü.
+yanlis: {მანდილი დავვარდი.}|{მანდილი დამივარდა.}|İstemeden: {და-მი-...}
+kon: ვანო: ეს ჩემი ადგილია! = Burası benim yerim!
+kon: გოგი: ქუჩა ყველასია! = Sokak herkesindir!
+kon: ვანო: ოცი წელია, მანქანას აქ ვაყენებ! = Yirmi yıldır arabamı buraya koyuyorum!
+kon: ბებია: კმარა! = Yeter!
+kon: გოგი: ბებია, მანდილი დაგივარდათ. = Nine, başörtünüz düştü.
+kon: ბებია: არ დამივარდა. დავაგდე. ბებიაჩემიც ასე აჩერებდა ჩხუბს. = Düşmedi. Attım. Ninem de kavgayı böyle durdururdu.
+kon: ვანო: ... გოგი, ხვალ შენ დააყენე. = ... Gogi, yarın sen koy.
+kon: გოგი: არა, ხვალ შენ. მე – ზეგ. = Hayır, yarın sen. Ben öbür gün.
+kon: ბებია: და ახლა ვინმემ მანდილი მომაწოდოს. ცივა! = Şimdi biri bana başörtümü versin. Hava soğuk!
+soz: მანდილი = başörtüsü
+soz: კმარა = yeter
+soz: დავაგდე = attım, yere bıraktım
+soz: აჩერებდა = durdururdu
+soz: ზეგ = öbür gün
+soz: ვაყენებ = koyuyorum, park ediyorum
+soz: გამიტყდა = (istemeden) kırdım, bende kırıldı
+orn: უი, ჭიქა გამიტყდა! = Ay, bardağı kırdım! (istemeden)
+orn: შეხვედრა ზეგ არის. = Toplantı öbür gün.
+orn: კმარა ლაპარაკი, წავედით! = Bu kadar konuşma yeter, gidelim!
+kultur: Bu davranış gerçek bir dağ geleneğidir. Hevsuretiʼde kavga eden iki erkeğin arasına bir kadın başörtüsünü attı mı, dövüş o anda durmalıydı. Gelenek bugün Hevsur dansında da yaşar: Kılıçlar havadayken bir başörtüsü yere düşer ve müzik değişir.
+[dene]
+sec|“Ay, bardağı kırdım!” (istemeden) hangisidir?|{ჭიქა გამიტყდა!}|{ჭიქა გავტეხე!};{ჭიქა დავაგდე!};{ჭიქა ტყდება!}|{გა-მი-}
+sec|Hevsuretiʼde başörtüsü atmak ne demekti?|Dövüşü durdurun!|Kaçın!;Hoş geldiniz!;Dans edin!|{მანდილი}
+[test]
+sirala|“Toplantı öbür gün.”|{შეხვედრა ზეგ არის.}|{გუშინ}|{ზეგ}
+esle|İstemedeni bilerekle eşleştir.|{დამივარდა}={დავაგდე};{გამიტყდა}={გავტეხე};{დამეკარგა}={დავკარგე};{დამეღვარა}={დავღვარე}||Kim suçlu?
+sec|İki komşu neden birden kibarlaştı?|Ninenin hareketinden utandılar.|Araba bozuldu.;Polis geldi.;Yağmur başladı.|gelenek
+
+@ 7|Konuşma|{მე მაინც ...}: Kalabalığa karşı söz
+anlat: Sınıfta cam kırılmış, herkes yeni öğrenciyi suçluyor. Biri ayağa kalkıyor. Konuşmayı oku: Önce kime hak veriyor? (Ders için yazıldı.)
+oku: მეგობრებო, ერთი წუთი. ვიცი, ყველა დაიღალა. = Arkadaşlar, bir dakika. Biliyorum, herkes yoruldu.
+oku: ერთი მხრივ, მართალი ხართ: ფანჯარა გატყდა და ვიღაცამ უნდა გადაიხადოს. = Bir yandan haklısınız: Pencere kırıldı ve birinin ödemesi gerek.
+oku: მეორე მხრივ, არავის უნახავს, რომ ეს თორნიკემ გააკეთა. = Öte yandan, bunu Tornikeʼnin yaptığını kimse görmedi.
+oku: ჩვენ ვთქვით „ის“, რადგან ის ახალია. ახალი ადვილი მისამართია. = “O yaptı” dedik, çünkü yeni. Yeni olan kolay bir adrestir.
+oku: მეც ვყოფილვარ ახალი. მაშინ ყოველი გატეხილი ნივთი ჩემი იყო. = Ben de yeni oldum. O zaman kırılan her şey benimdi.
+oku: თუ დამნაშავეა, საბუთი ვიპოვოთ. თუ არა, ბოდიში მოვუხადოთ. = Suçluysa kanıt bulalım. Değilse özür dileyelim.
+oku: თქვენ როგორც გინდათ. მე მაინც მის გვერდით დავჯდები. = Siz nasıl isterseniz. Ben yine de onun yanına oturacağım.
+soz: გადაიხადოს = ödesin
+soz: მისამართი = adres
+soz: ნივთი = eşya, nesne
+soz: დამნაშავე = suçlu
+soz: ვიპოვოთ = bulalım
+soz: ვყოფილვარ = olmuşluğum var, oldum
+soz: მოვუხადოთ = (ona) dileyelim (özür)
+soz: სიმამაცე = cesaret
+tablo: Kalabalığa konuşmanın basamakları|Basamak;Cümle|durdur;{ერთი წუთი}|hak ver;{ერთი მხრივ, მართალი ხართ}|çevir;{მეორე მხრივ, ...}|kendinden kat;{მეც ვყოფილვარ ახალი}|yol göster;{საბუთი ვიპოვოთ}|yerini seç;{მე მაინც ...}
+anlat: Konuşmacı “siz haksızsınız” demiyor; {ჩვენ ვთქვით} (biz dedik) diyor ve kendini de suça katıyor. Kalabalık, içinden gelen sese daha kolay kulak verir. Son cümle ise söz değil, bir sandalyedir.
+yanlis: {არავის უნახავს, რომ თორნიკე გააკეთა.}|{არავის უნახავს, რომ თორნიკემ გააკეთა.}|Yapan: {-მ}
+yanlis: {ბოდიში მოვიხადოთ ის.}|{ბოდიში მოვუხადოთ მას.}|Kimden: {მას}
+orn: ამის მისამართი არ ვიცი. = Bunun adresini bilmiyorum.
+orn: სიმამაცე შიშის გარეშე არ არსებობს. = Korkusuz cesaret olmaz.
+anlat: Konuşma görevi: Herkesin aynı şeyi söylediği bir an düşün (ortak bir önyargı, haksız bir suçlama). Altı basamağı izle, iki dakikada konuş, {მე მაინც ...} ile bitir.
+soz: არსებობს = var, bulunuyor
+[dene]
+sec|{ახალი ადვილი მისამართია} ne demektir?|Yeni gelen kolayca suçlanır.|Yeni evi bulmak kolaydır.;Adres değişti.;Yeni öğrenci yakında oturuyor.|eğretileme
+sec|Konuşmacı neden “biz dedik” diyor?|Kendini de sorumluluğa katıyor.|Kimin dediğini bilmiyor.;Suçu Tornikeʼye atıyor.;Çoğul kuralı böyle.|{ჩვენ ვთქვით}
+dinle|{მე მაინც მის გვერდით დავჯდები.}|Ben yine de onun yanına oturacağım.|Ben onun yanından kalktım.;O benim yanıma oturur.;Yanına oturmam.|{მაინც}
+sirala|“Suçluysa kanıt bulalım.”|{თუ დამნაშავეა, საბუთი ვიპოვოთ.}|{თუმცა}|{თუ} -se
+yaz|“Adres” sözcüğünü Gürcüce yaz.|{მისამართი}||{მი-სა-მარ-თი}
+[test]
+sec|Hangi basamak karşındakine hak verir?|{ერთი მხრივ, მართალი ხართ}|{ერთი წუთი};{მე მაინც ...};{საბუთი ვიპოვოთ}|önce onay
+esle|Basamağı cümlesiyle eşleştir.|durdur={ერთი წუთი};çevir={მეორე მხრივ};kendinden kat={მეც ვყოფილვარ ახალი};yerini seç={მე მაინც ...}||Konuşma
+dinle|{ვიღაცამ უნდა გადაიხადოს.}|Birinin ödemesi gerek.|Kimse ödemesin.;Herkes ödedi.;Ödemek istemiyorum.|{გადაიხადოს}
+sirala|“Ben de yeni oldum.” (deneyim)|{მეც ვყოფილვარ ახალი.}|{ძველი}|{ვყოფილვარ}
+yaz|“Cesaret” sözcüğünü Gürcüce yaz.|{სიმამაცე}||{სი-მა-მა-ცე}
+sec|Konuşma neden bir hareketle bitiyor?|Davranış sözden güçlüdür.|Sözü unuttu.;Zil çaldı.;Yer boştu.|yanına oturmak
+sec|{საბუთი} ne demektir?|kanıt, belge|suç;ceza;özür|{ვიპოვოთ საბუთი}
+sec|“Kimse görmedi.” hangisidir?|{არავის უნახავს.}|{არავინ ხედავს.};{ვერავინ დაინახავს.};{ნურავინ ნახავს.}|geçmiş, kanıtsız
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özeti oku. Sonra bugün verdiğin küçük bir kararı {ერთი მხრივ ... მეორე მხრივ ... მაინც ...} ile üç cümlede anlat.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Bir yandan;{ერთი მხრივ}|Buna karşın;{მიუხედავად ამისა}|Aramadım – arayamadım;{არ, ვერ დავრეკე}|Kimse girmesin;{ნურავინ შევა}|Konuksever;{სტუმართმოყვარე}|Bardağı kırdım (istemeden);{ჭიქა გამიტყდა}|Yine de;{მაინც}
+anlat: Çeviri tuzağı: “Yabancı” üç ayrı kişidir. Başka ülkeden gelen {უცხოელი}, tanımadığın {უცნობი}, sana ait olmayan, uzak duran {უცხო}. “Kapıda bir yabancı var” dersen çoğu kez {უცნობი} gerekir: Belki de yan sokaktandır!
+yanlis: “Tanımadığım bir adam aradı.” = {უცხოელმა კაცმა დარეკა.}|“Tanımadığım bir adam aradı.” = {უცნობმა კაცმა დარეკა.}|tanınmayan: {უცნობი}
+orn: ქალაქში ბევრი უცხოელი სტუდენტია. = Kentte çok yabancı öğrenci var.
+orn: უცნობმა ქალმა გზა მაჩვენა. = Tanımadığım bir kadın bana yolu gösterdi.
+orn: უცხო სახლში ცუდად მძინავს. = Yabancı bir evde kötü uyurum.
+soz: უცხოელი = yabancı (başka ülkeden)
+soz: უცნობი = tanınmayan kişi
+soz: მაჩვენა = bana gösterdi
+oku: ორი კარი = İki kapı
+oku: ორი მეზობელი ოცი წელი არ ლაპარაკობდა. მიზეზი აღარავის ახსოვდა. = İki komşu yirmi yıl konuşmadı. Nedenini artık kimse anımsamıyordu.
+oku: მათი კარები პირდაპირ იდგა. ერთი მხოლოდ მაშინ გადიოდა, როცა მეორე კარი დაკეტილი იყო. = Kapıları karşı karşıyaydı. Biri ancak öteki kapı kapalıyken çıkardı.
+oku: ერთ დღეს ახალმა ფოსტალიონმა შეცდომა დაუშვა: ერთის წერილი მეორეს მისცა. = Bir gün yeni postacı yanlışlık yaptı: birinin mektubunu ötekine verdi.
+oku: კონვერტზე ეწერა: „სასწრაფო“. = Zarfın üstünde “Acele” yazıyordu.
+oku: კაცი თავის კართან იდგა: ერთ ხელში ოცი წელი, მეორეში – ერთი სიტყვა. = Adam kapısında duruyordu: bir elinde yirmi yıl, ötekinde tek sözcük.
+oku: მან დააკაკუნა. მეზობელმა წერილი წაიკითხა და ხელები აუკანკალდა: „შვილიშვილი დამებადა!“ = Kapıyı çaldı. Komşu mektubu okudu ve elleri titredi: “Torunum olmuş!”
+oku: „შემოდი“, თქვა მერე. „მარტო ვერ გავიხარებ.“ = “İçeri gel,” dedi sonra. “Yalnız sevinemem.”
+oku: ახალ ფოსტალიონს დღემდე უკვირს, რატომ აჩუქეს ორი ნამცხვარი. = Yeni postacı, kendisine neden iki pasta armağan edildiğine bugün bile şaşıyor.
+soz: პირდაპირ = karşı karşıya; doğrudan
+soz: კონვერტი = zarf
+soz: სასწრაფო = acele, ivedi
+soz: აუკანკალდა = (elleri) titremeye başladı
+soz: გავიხარებ = sevinirim
+soz: უკვირს = şaşıyor
+soz: შეცდომა დაუშვა = yanlış yaptı
+anlat: Yazma görevi: Adam mektubu geri postaya atsaydı ne olurdu? Öbür kapıyı anlat: altı cümle, en az iki {ვერ}.
+[dene]
+sec|Barışı kim başlattı?|yanlışlık yapan postacı, farkında olmadan|torun;polis;ev sahibi|{შეცდომა}
+sec|“Tanımadığım bir kadın” hangisidir?|{უცნობი ქალი}|{უცხოელი ქალი};{ნაცნობი ქალი};{უცხო ქვეყანა}|tanınmayan
+sirala|“Zarfın üstünde ‘acele’ yazıyordu.”|{კონვერტზე სასწრაფო ეწერა.}|{წიგნზე}|{-ზე}
+yaz|“Zarf” sözcüğünü Gürcüce yaz.|{კონვერტი}||{კონ-ვერ-ტი}
+dinle|{მიზეზი აღარავის ახსოვდა.}|Nedeni artık kimse anımsamıyordu.|Neden herkesçe bilinirdi.;Kimse neden sormadı.;Nedenini unutma.|{აღარავის}
+[test]
+sec|{ერთ ხელში ოცი წელი} ne anlatır?|yirmi yıllık küslüğün ağırlığını|yaşını;ağır paketi;eski mektupları|eğretileme
+sirala|“Yalnız sevinemem.” (“ben” ile)|{მე მარტო ვერ გავიხარებ.}|{არ}|{ვერ} olanak
+dinle|{უცნობმა ქალმა გზა მაჩვენა.}|Tanımadığım bir kadın bana yolu gösterdi.|Yabancı ülkede yolumu yitirdim.;Kadına yolu gösterdim.;Yolda bir kadın gördüm.|{უცნობმა}
+sec|Boşluğa ne gelir? {___ შევა!} (kimse girmesin)|{ნურავინ}|{ვერავინ};{არავინ};{ვიღაც}|yasak
+yaz|“Komşu” sözcüğünü Gürcüce yaz.|{მეზობელი}||{მე-ზო-ბე-ლი}
+sec|{ჭიქა გამიტყდა} diyen kişi ne demek istiyor?|İstemeden oldu.|Bilerek yaptım.;Bardak yeniydi.;Sen kırdın.|{გა-მი-}
+esle|“Yabancı”yı eşleştir.|{უცხოელი}=başka ülkeden;{უცნობი}=tanınmayan;{უცხო}=bize ait olmayan;{სტუმარი}=konuk||Kapıdaki kim?
+sec|Postacı neden şaşıyor?|Yanlışının iyi sonuç verdiğini bilmiyor.|Pasta sevmiyor.;Mektup yitirdi.;Komşular taşındı.|{ორი ნამცხვარი}
+
+@@
+sec|{ყველაფერი ვიცი, ___ მივდივარ.}|{მაინც}|{იმიტომ, რომ};{ერთი მხრივ};{ვერ}|yine de
+dinle|{ამას ვერავინ დაიჯერებს.}|Buna kimse inanamaz.|Buna herkes inanır.;Buna kimse inanmasın.;Buna inandım.|{ვერავინ}
+sirala|“Köpek evi koruyor.”|{ძაღლი სახლს იცავს.}|{კატა}|korunan {-ს}
+sec|“Bardak elimden düştü.” hangisidir?|{ჭიქა დამივარდა.}|{ჭიქა დავაგდე.};{ჭიქა დავდე.};{ჭიქა ავიღე.}|istemeden
+yaz|“Cüzdan” sözcüğünü Gürcüce yaz.|{საფულე}||{სა-ფუ-ლე}

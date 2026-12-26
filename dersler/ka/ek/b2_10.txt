@@ -1,0 +1,280 @@
+@ 1
+tablo: Kitap dili, sokak dili|Kitapta;Sokakta|{ახლა};{ეხლა}|{კარგი};{კაი}|{როგორ ხარ?};{როგორა ხარ?}|{რას აკეთებ?};{რას შვრები?}
+tablo: Sokağın kısa sözleri|Söz;Türkçe|{რას შვრები?};Ne yapıyorsun, ne haber?|{არა უშავს};fena değil, zararı yok|{რა გჭირს?};Neyin var?|{კაი, წავედი!};Tamam, ben kaçtım!
+anlat: {რას შვრები?} iş sormaz, selam verir. Yanıtı da uzun değildir: {არა უშავს} (fena değil). Arkadaşına kitap gibi konuşursan sana “Hasta mısın?” diye sorar! Irakliʼnin başına gelen tam bu.
+yanlis: Dilekçede: {ეხლა გწერთ}|Dilekçede: {ახლა გწერთ}|Yazıda ölçünlü biçim
+yanlis: Öğretmene: {როგორა ხარ?}|Öğretmene: {როგორ ბრძანდებით?}|Saygılı soru
+soz: რას შვრები = ne yapıyorsun, ne haber
+soz: არა უშავს = fena değil, zararı yok
+soz: რა გჭირს = neyin var
+soz: ამჟამად = şu anda (resmî)
+soz: ვწუხვარ = üzgünüm (resmî)
+soz: შემოგიერთდებით = size katılırım
+soz: მანდ = orada (senin yanında)
+orn: რა გჭირს? ავად ხარ? = Neyin var? Hasta mısın?
+orn: ხუთ წუთში მანდ ვარ! = Beş dakikada oradayım!
+orn: ამჟამად ოფისი დაკეტილია. = Büro şu anda kapalıdır.
+kon: რეზო: ალო! რას შვრები? = Alo! Ne haber?
+kon: ირაკლი: გამარჯობა, რეზო. ამჟამად წიგნს ვკითხულობ. = Merhaba Rezo. Şu anda kitap okumaktayım.
+kon: რეზო: რა გჭირს? ავად ხარ? = Neyin var? Hasta mısın?
+kon: ირაკლი: არა. მეფის როლს ვამზადებ. = Hayır. Kral rolünü hazırlıyorum.
+kon: რეზო: კაი, მეფეო. ფეხბურთზე მოდიხარ? = Tamam kralım. Futbola geliyor musun?
+kon: ირაკლი: ვწუხვარ, ვერ შემოგიერთდებით. = Üzgünüm, size katılamayacağım.
+kon: რეზო: ბიჭო, მეკარე არ გვყავს! = Oğlum, kalecimiz yok!
+kon: ირაკლი: ... კაი, ხუთ წუთში მანდ ვარ! = ... Tamam, beş dakikada oradayım!
+[dene]
+sec|{რას შვრები?} çoğu kez ne işe yarar?|selamlaşmaya|iş sormaya;özür dilemeye;vedalaşmaya|ne haber
+sec|Irakliʼnin dili ne zaman değişti?|kaleci gerekince|kitap bitince;hastalanınca;kral olunca|{კაი}
+[test]
+esle|Kitap dilini sokak diliyle eşleştir.|{ახლა}={ეხლა};{კარგი}={კაი};{ძალიან}={ძაან};{რას აკეთებ?}={რას შვრები?}||İki dil
+sirala|“Beş dakikada oradayım!”|{ხუთ წუთში მანდ ვარ!}|{აქ}|{მანდ}
+sec|Resmî duyuruda hangisi yazılır?|{ამჟამად დაკეტილია.}|{ეხლა დაკეტილი არი.};{კაი, დაკეტილია.};{დაკეტილია, ბიჭო!}|ölçünlü
+
+@ 2
+tablo: “Kapıyı kapat” merdiveni|Ton;Söz|buyruk;{დაკეტე კარი!}|yakın rica;{დაკეტე კარი, რა!}|kibar;{ხომ ვერ დაკეტავდი კარს?}|resmî;{გთხოვთ, დაკეტოთ კარი.}
+tablo: İki tür “yapma!”|Söz;Ne zaman?|{ნუ ყვირი!};şu an bağırıyorsun, kes|{არ იყვირო!};daha bağırmadın, uyarıyorum
+anlat: {ნუ} şimdiki zamanla, {არ} istek kipiyle gelir. Annen {ნუ ჭამ!} derse elin çoktan tabaktadır. {არ ჭამო!} derse seni kapıda görmüştür.
+yanlis: {ნუ იყვირო!}|{ნუ ყვირი!}|{ნუ} + şimdiki zaman
+yanlis: {არ დაგავიწყდება!} (uyarı)|{არ დაგავიწყდეს!}|{არ} + istek kipi
+soz: მომაწოდე = bana uzat
+soz: მარილი = tuz|foto/1f9c2
+soz: ყვირი = bağırıyorsun
+soz: ჯარი = ordu, askerlik
+soz: თბება = ısınıyor
+soz: გაცივდა = soğudu
+soz: ბებო = nineciğim
+orn: არ დაგავიწყდეს პური! = Ekmeği unutma!
+orn: ნუ ტირი, ყველაფერი კარგად იქნება. = Ağlama, her şey iyi olacak.
+orn: ხომ ვერ მომაწოდებდი წყალს? = Bana suyu uzatabilir miydin?
+kon: გიორგი: მარილი! = Tuz!
+kon: ბებია: ვის ელაპარაკები? კედელს? = Kiminle konuşuyorsun? Duvarla mı?
+kon: გიორგი: მომაწოდე მარილი. = Tuzu uzat.
+kon: ბებია: ჯარში ვარ? = Askerde miyim?
+kon: გიორგი: ბებო, მომაწოდე, რა. = Nineciğim, uzatsana.
+kon: ბებია: უკვე თბება. = Isınmaya başladı.
+kon: გიორგი: ჩემო ოქროს ბებო, ხომ ვერ მომაწოდებდი მარილს? = Altın nineciğim, tuzu uzatabilir miydin acaba?
+kon: ბებია: აი, შვილო! მაგრამ წვნიანი უკვე გაცივდა. = İşte evladım! Ama çorba çoktan soğudu.
+[dene]
+sec|Çocuk şu an koşuyor. Ne dersin?|{ნუ დარბიხარ!}|{არ ირბინო!};{არ დარბიხარ!};{ნუ ირბინო!}|{ნუ} + şimdiki
+sec|Nine hangi tonu bekliyordu?|sıcak ricayı|kısa buyruğu;resmî dili;susmayı|{ჩემო ოქროს ბებო}
+[test]
+sirala|“Ekmeği unutma!”|{არ დაგავიწყდეს პური!}|{ნუ}|{არ} + istek
+esle|Tonu sözüyle eşleştir.|buyruk={დაჯექი!};yakın rica={დაჯექი, რა!};saygılı={დაბრძანდით!};öneri={მოდი, დავსხდეთ.}||Otur
+sec|{ნუ ყვირი!} ne zaman söylenir?|biri bağırırken|kimse bağırmadan önce;ertesi gün;teşekkür ederken|şu an
+
+@ 3
+tablo: Kim ne yapar?|Kişi;İşi|{რეჟისორი};{ხელმძღვანელობს}|{მსახიობი};{თამაშობს}|{სუფლიორი};{ჩურჩულებს}|{მაყურებელი};{ტაშს უკრავს}
+tablo: Eylemden kişi: {მ- ... -ელი}|Eylem;Kişi|{კითხვა};{მკითხველი}|{წერა};{მწერალი}|{ყურება};{მაყურებელი}|{სწავლება};{მასწავლებელი}
+anlat: Alkış Gürcücede “çalınır”: {ტაშს უკრავს}, sözcüğü sözcüğüne “alkış çalıyor”. Yani seyirci de oyunun sonunda bir çalgıdır!
+yanlis: {მაყურებელი ტაში დაუკრა.}|{მაყურებელმა ტაში დაუკრა.}|Yapan: {-მა}
+soz: ტაშს უკრავს = alkışlıyor
+soz: შუქი = ışık
+soz: გამნათებელი = ışıkçı
+soz: მთავარი როლი = başrol
+soz: მონოლოგი = monolog
+soz: სიბნელე = karanlık
+soz: ხელმძღვანელობს = yönetiyor
+orn: მთავარ როლს ახალგაზრდა მსახიობი თამაშობს. = Başrolü genç bir oyuncu oynuyor.
+orn: მაყურებელი ფეხზე ადგა. = Seyirci ayağa kalktı.
+orn: შუქი ჩაქრა და სპექტაკლი დაიწყო. = Işık söndü ve gösteri başladı.
+kon: მსახიობი: შუქი სად არის? ვერავინ მხედავს! = Işık nerede? Beni kimse göremiyor!
+kon: გამნათებელი: შუქი მთვარეზეა, ქალბატონო. = Işık ayın üstünde hanımefendi.
+kon: მსახიობი: მაგრამ მთავარ როლს მე ვთამაშობ! = Ama başrolü ben oynuyorum!
+kon: გამნათებელი: მთვარე არასოდეს აგვიანებს. = Ay hiç geç kalmaz.
+kon: მსახიობი: მონოლოგი სიბნელეში უნდა ვთქვა? = Monoloğu karanlıkta mı söyleyeceğim?
+kon: გამნათებელი: დიახ. სიბნელეში ხმა უკეთ ისმის. = Evet. Karanlıkta ses daha iyi duyulur.
+kon: მსახიობი: და მაყურებელი? = Ya seyirci?
+kon: გამნათებელი: მოუსმინეთ, ქალბატონო. ყველა გაჩუმდა. = Dinleyin hanımefendi. Herkes sustu.
+soz: სპექტაკლი = gösteri, temsil
+[dene]
+sec|{კითხვა} eyleminden kişi nasıl yapılır?|{მკითხველი}|{ნაკითხი};{უკითხავი};{კითხულობა}|{მ-...-ელი}
+sec|Işıkçı ne kanıtlamak istedi?|Ses, ışıksız da yeter.|Ay daha güzeldir.;Oyuncu geç kaldı.;Lamba bozuktur.|{ხმა უკეთ ისმის}
+[test]
+esle|Kişiyi işiyle eşleştir.|{რეჟისორი}={ხელმძღვანელობს};{მსახიობი}={თამაშობს};{სუფლიორი}={ჩურჩულებს};{მაყურებელი}={ტაშს უკრავს}||Tiyatro
+sirala|“Seyirci ayağa kalktı.”|{მაყურებელი ფეხზე ადგა.}|{დაჯდა}|{ფეხზე}
+sec|“Seyirci alkışladı.” hangisidir?|{მაყურებელმა ტაში დაუკრა.}|{მაყურებელი ტაში დაუკრა.};{მაყურებელს ტაში დაუკრა.};{მაყურებლის ტაში დაუკრა.}|{-მა}
+
+@ 4
+tablo: “Hayır” mı, “Evet, ve ...” mi?|Kapı kapatan;Kapı açan|{არა, ეს კატა არ არის.};{დიახ, და ის ლაპარაკობს!}|{არა, ტელეფონი არ რეკავს.};{დიახ, და ეს დედოფალია!}
+anlat: Doğaçlamada arkadaşının attığı her top altındır. Aşağıda kralın cebinde telefon çalıyor; uşak onu büyülü bir taşa çeviriyor.
+yanlis: {მეფე, ტელეფონი რეკავს!}|{მეფეო, ტელეფონი რეკავს!}|Seslenme: {-ო}
+soz: ჯიბე = cep
+soz: ჯადოსნური = büyülü
+soz: დედოფალი = kraliçe
+soz: დიდება = şan, övgü
+soz: მტერი = düşman
+soz: ომი = savaş
+soz: უპასუხეთ = yanıt verin
+orn: ტელეფონი ჯიბეში მაქვს. = Telefonum cebimde.
+orn: ზღაპარში ჯადოსნური ბეჭედი იყო. = Masalda büyülü bir yüzük vardı.
+orn: უპასუხეთ, გთხოვთ! = Yanıt verin, lütfen!
+kon: მეფე: მტერი ჩვენს კართანაა! ... უი. = Düşman kapımızda! ... Ay.
+kon: მსახური: მეფეო, თქვენი ჯიბე მღერის. = Kralım, cebiniz şarkı söylüyor.
+kon: მეფე: ეს ... ეს ჯადოსნური ქვაა! = Bu ... bu büyülü bir taş!
+kon: მსახური: და რას ამბობს ქვა? = Peki taş ne diyor?
+kon: მეფე: ამბობს, რომ ... დედაჩემია. = Diyor ki ... annemmiş.
+kon: მსახური: დედოფალი! უპასუხეთ, მეფეო! = Kraliçe! Yanıt verin kralım!
+kon: მეფე: დედა, ახლა ომი მაქვს. პურს მერე ვიყიდი. = Anne, şimdi savaşım var. Ekmeği sonra alırım.
+kon: მსახური: დიდება დედოფალს, რომელსაც ომშიც პური ახსოვს! = Savaşta bile ekmeği unutmayan kraliçeye övgüler olsun!
+soz: ბეჭედი = yüzük; mühür
+[dene]
+sec|Uşak telefonu neye çevirdi?|oyunun bir parçasına|çöpe;şakaya karşı öfkeye;ışığa|{ჯადოსნური ქვა}
+sec|Doğaçlamanın altın kuralı nedir?|“Evet, ve ...”|“Hayır, çünkü ...”;“Dur, baştan!”;“Kim yaptı?”|kabul et, ekle
+[test]
+sirala|“Telefonum cebimde.”|{ტელეფონი ჯიბეში მაქვს.}|{ჩანთაში}|{ჯიბე}
+sec|Krala nasıl seslenilir?|{მეფეო!}|{მეფემ!};{მეფეს!};{მეფით!}|{-ო}
+dinle|{თქვენი ჯიბე მღერის.}|Cebiniz şarkı söylüyor.|Cebiniz boş.;Şarkınız güzel.;Cebinizi kapatın.|{ჯიბე}
+
+@ 5
+tablo: Kimse söylemez, eşya söyler|Sahne notu;Bize anlattığı|{გახეული ფეხსაცმელი};yoksul|{ულვაშს ეფერება};kendini beğenmiş|{ულვაში თეთრდება};değişmeye başladı
+anlat: Prens ilk perdede bir değirmen istemişti. İkinci perdede değirmenin kapısını çalıyor. (Bu sahne bu ders için yazıldı.)
+oku: მეორე მოქმედება. წისქვილი. დილა. = İkinci perde. Değirmen. Sabah.
+oku: ნატალია ტომარას ეზიდება. შემოდის თავადი, ფეხსაცმელი ისევ გახეული აქვს. = Natalia çuval taşıyor. Prens girer, ayakkabısı hâlâ yırtık.
+oku: თავადი: ქალბატონო, თქვენთან საქმე მაქვს. = Prens: Hanımefendi, sizinle bir işim var.
+oku: ნატალია: ქმარი არ მჭირდება. = Natalia: Koca gerekmiyor.
+oku: თავადი: მე კი სამუშაო მჭირდება. = Prens: Bana ise iş gerekiyor.
+oku: პაუზა. ნატალია პირველად უყურებს მას და არა მის ულვაშს. = Duraklama. Natalia ilk kez onun bıyığına değil, ona bakar.
+oku: ნატალია: ტომარა მძიმეა, თავადო. = Natalia: Çuval ağırdır, prens.
+oku: თავადი ტომარას იღებს. ულვაში ფქვილით თეთრდება. = Prens çuvalı alır. Bıyığı undan ağarır.
+oku: კულისებიდან ორი ხმა: „მე ვიპოვე!“ – „არა, მე!“ ფარდა. = Kulisten iki ses: “Ben buldum!” – “Hayır, ben!” Perde.
+soz: ტომარა = çuval
+soz: საქმე = iş, mesele
+soz: ქმარი = koca, eş
+soz: სამუშაო = iş (çalışılan)
+soz: იღებს = alıyor
+soz: ფქვილი = un
+soz: თეთრდება = ağarıyor
+soz: გახეული = yırtık
+yanlis: {თავადი ტომარა აიღო.}|{თავადმა ტომარა აიღო.}|Yapan, geçmişte {-მა}
+orn: ზამთარში მთები თეთრდება. = Kışın dağlar ağarır.
+orn: შენთან პატარა საქმე მაქვს. = Seninle küçük bir işim var.
+orn: ფქვილი და წყალი საკმარისია. = Un ve su yeter.
+[dene]
+sec|Prens bu kez ne istiyor?|çalışmak|evlenmek;para;bıyık|{სამუშაო მჭირდება}
+sec|Undan ağaran bıyık neyin imgesi?|kibrin çalışmaya dönüşmesinin|yaşlılığın;kışın;hastalığın|{თეთრდება}
+[test]
+sirala|“Seninle küçük bir işim var.”|{შენთან პატარა საქმე მაქვს.}|{დიდი}|{საქმე}
+sec|Kulisteki iki ses kimin?|çöpçatanların|işçilerin;kralların;çocukların|{„მე ვიპოვე!“}
+esle|Sahne notunu anlamıyla eşleştir.|{გახეული ფეხსაცმელი}=yoksulluk;{ულვაშს ეფერება}=kibir;{ულვაში თეთრდება}=değişim;{პაუზა}=duraklama||Eşya konuşur
+
+@ 6
+tablo: Gürcü tiyatrosundan üç durak|Tarih;Ne oldu?|1850;{„გაყრა“}|1882;{„ხანუმა“}|14 Ocak;Gürcü Tiyatrosu Günü
+anlat: “Paylaşma”nın konusu bugün de güldürür: Mirası bölen kardeşler. Kendi küçük sahnemiz (bu ders için yazıldı): İki kardeş merdiveni bölüyor.
+kon: უფროსი ძმა: სახლი ორად გავყოთ. = Evi ikiye bölelim.
+kon: უმცროსი ძმა: კარი ვისია? = Kapı kimin?
+kon: უფროსი ძმა: ჩემი. = Benim.
+kon: უმცროსი ძმა: მაშინ ფანჯარა ჩემია. = O zaman pencere benim.
+kon: უფროსი ძმა: და კიბე? = Ya merdiven?
+kon: უმცროსი ძმა: ნახევარი შენი, ნახევარი ჩემი. = Yarısı senin, yarısı benim.
+kon: უფროსი ძმა: ქვედა ნახევარი ჩემია! = Alt yarısı benim!
+kon: უმცროსი ძმა: მაშინ მაღლა როგორ ავალ? = O zaman yukarı nasıl çıkacağım?
+kon: უფროსი ძმა: ფანჯრიდან. ის ხომ შენია! = Pencereden. O senin ya!
+soz: გავყოთ = bölelim, paylaşalım
+soz: უფროსი = büyük (yaşça); yönetici
+soz: უმცროსი = küçük (yaşça)
+soz: ქვედა = alt, alttaki
+soz: ზედა = üst, üstteki
+soz: ავალ = yukarı çıkarım
+soz: თოჯინა = kukla, oyuncak bebek
+yanlis: {სახლი ორი გავყოთ.}|{სახლი ორად გავყოთ.}|“İkiye”: {ორად}
+orn: ვაშლი სამად გაჭერი. = Elmayı üçe böl.
+orn: ჩემი უფროსი და ექიმია. = Ablam doktordur.
+orn: ზედა თაროზე წიგნებია. = Üst rafta kitaplar var.
+kultur: Büyük sahnelerin yanında çok küçük bir Tiflis tiyatrosu da dünyaca tanınır: 1981ʼde Rezo Gabriadzeʼnin kurduğu kukla tiyatrosu. Salonu yalnızca seksen kişiliktir. Kapısındaki söz de bir komedi dersidir: “Gözyaşı yalnızca soğan doğrarken aksın.”
+[dene]
+sec|“Elmayı üçe böl.” hangisidir?|{ვაშლი სამად გაჭერი.}|{ვაშლი სამი გაჭერი.};{სამი ვაშლი გაჭერი.};{ვაშლი მესამე გაჭერი.}|{-ად}
+sec|Gabriadze Tiyatrosuʼnun salonu kaç kişiliktir?|seksen|sekiz yüz;sekiz bin;sekiz|kukla tiyatrosu
+[test]
+sirala|“Evi ikiye bölelim.”|{სახლი ორად გავყოთ.}|{სამად}|{ორად}
+esle|Karşıtları eşleştir.|{უფროსი}={უმცროსი};{ქვედა}={ზედა};{კომედია}={ტრაგედია};{შემოდის}={გადის}||Zıtlar
+sec|Büyük kardeşin son sözü neden gülünç?|Kuralı saçma bir yere götürür.|Pencere yoktur.;Ev satılmıştır.;Merdiven kırıktır.|{ფანჯრიდან}
+
+@ 7|Yazma|{სცენა უსიტყვოდ}: Sözsüz sahne
+anlat: Bu kez hiç konuşma yok. Yalnız sahne notlarıyla bir öykü yazacağız. Örneği oku: Adamın kimi beklediğini nereden anlıyorsun? (Ders için yazıldı.)
+oku: სადგური. ღამე. სკამზე მოხუცი კაცი ზის, გვერდით ორი ჩემოდანი უდგას. = İstasyon. Gece. Bankta yaşlı bir adam oturuyor, yanında iki bavul duruyor.
+oku: ის საათს უყურებს. მერე – კარს. მერე ისევ საათს. = Saate bakar. Sonra kapıya. Sonra yine saate.
+oku: ჯიბიდან ორ ბილეთს იღებს. ერთს უკან დებს. = Cebinden iki bilet çıkarır. Birini geri koyar.
+oku: შემოდის ახალგაზრდა ქალი. კაცი დგება. ქალი გვერდით ჩაივლის. კაცი ჯდება. = Genç bir kadın girer. Adam kalkar. Kadın yanından geçer. Adam oturur.
+oku: ისმის მატარებლის ხმა. კაცი არ დგება. = Trenin sesi duyulur. Adam kalkmaz.
+oku: შემოდის მოხუცი ქალი, ხელში ერთი პატარა ყვავილი. = Yaşlı bir kadın girer, elinde küçük bir çiçek.
+oku: ისინი ერთმანეთს უყურებენ. ქალი მეორე ჩემოდანს იღებს. = Birbirlerine bakarlar. Kadın ikinci bavulu alır.
+oku: კაცი ჯიბიდან მეორე ბილეთს იღებს. ფარდა. = Adam cebinden ikinci bileti çıkarır. Perde.
+soz: სადგური = istasyon, gar
+soz: ბილეთი = bilet
+soz: ჩემოდანი = bavul
+soz: დგება = kalkıyor
+soz: ჯდება = oturuyor (oturma eylemi)
+soz: დებს = koyuyor
+soz: ჩაივლის = geçip gider
+soz: ერთმანეთი = birbiri
+tablo: Eşyanın öyküsü|Eşya;Anlattığı|{ორი ჩემოდანი};iki kişilik yol|{ორი ბილეთი};umut|{ერთი ბილეთი უკან};kuşku|{პატარა ყვავილი};yanıt
+anlat: Kural: Sahne notuna duygu yazılmaz, kamera onu göremez! “Üzgündür” yerine {საათს უყურებს} (saate bakar). Seyirci üzüntüyü kendisi bulursa daha derinden duyar.
+yanlis: {კაცი ადგა და წავიდა.} (sahne notu)|{კაცი დგება და მიდის.}|Sahne notu şimdiki zamandadır
+yanlis: {კაცი ძალიან ნერვიულობს.}|{კაცი საათს უყურებს.}|Duyguyu değil, hareketi yaz
+orn: ის ყოველ დილით ექვსზე დგება. = Her sabah altıda kalkar.
+orn: მატარებელი სადგურიდან გადის. = Tren istasyondan çıkıyor.
+anlat: Yazma görevi: Bir asansör, bir mutfak ya da bir bekleme odası seç. İki kişi, iki eşya, hiç söz yok. Sekiz sahne notu yaz; son satırda bir eşya yer değiştirsin.
+[dene]
+sec|Bir bileti geri koyması neyi gösterir?|umudunun azaldığını|biletin eski olduğunu;yalnız gitmek istediğini;parasının bittiğini|{უკან დებს}
+sec|Sahne notunda hangisi doğrudur?|{ქალი კარს აღებს.}|{ქალმა კარი გააღო.};{ქალი ძალიან ბედნიერია.};{ქალი გააღებდა კარს.}|şimdiki zaman, hareket
+dinle|{ისმის მატარებლის ხმა.}|Trenin sesi duyulur.|Tren kaçırıldı.;Tren gecikiyor.;Trende konuşuluyor.|{ისმის}
+sirala|“Kadın ikinci bavulu alır.”|{ქალი მეორე ჩემოდანს იღებს.}|{პირველ}|{იღებს}
+yaz|“Bilet” sözcüğünü Gürcüce yaz.|{ბილეთი}||{ბი-ლე-თი}
+[test]
+sec|Adam genç kadın girince neden kalktı?|Onu beklediği kişi sandı.|Yer vermek istedi.;Tren geldi.;Üşüdü.|sonra yine oturdu
+esle|Eşyayı anlattığıyla eşleştir.|{ორი ბილეთი}=umut;{უკან დადებული ბილეთი}=kuşku;{ყვავილი}=yanıt;{საათი}=bekleyiş||Sözsüz sahne
+dinle|{ისინი ერთმანეთს უყურებენ.}|Birbirlerine bakarlar.|Birbirlerini ararlar.;Onlar aynaya bakar.;Bir kişiye bakarlar.|{ერთმანეთს}
+sirala|“Her sabah altıda kalkar.”|{ის ყოველ დილით ექვსზე დგება.}|{ჯდება}|{დგება}
+yaz|“İstasyon” sözcüğünü Gürcüce yaz.|{სადგური}||{სად-გუ-რი}
+sec|“Üzgündür” yerine ne yazılmalı?|{იატაკს უყურებს.}|{სევდიანია.};{სევდა აქვს.};{ძალიან სევდიანი კაცია.}|hareket
+sec|Son sahne notunda ne değişti?|İkinci bilet yeniden ortaya çıktı.|Tren gitti.;Çiçek düştü.;Bavul kayboldu.|umut geri geldi
+sec|{დგება} sözcüğünün karşıtı hangisidir?|{ჯდება}|{იღებს};{დებს};{ისმის}|kalkar – oturur
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özeti oku. Sonra “kapıyı kapat”ı dört tonla yüksek sesle söyle. Hangisinde kapı kendiliğinden kapanırdı?
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Ne haber?;{რას შვრები?}|Kes, bağırma!;{ნუ ყვირი!}|Bağırma, sakın!;{არ იყვირო!}|Alkışlıyor;{ტაშს უკრავს}|İkiye bölmek;{ორად გაყოფა}|Kralım!;{მეფეო!}|Birbirine;{ერთმანეთს}
+anlat: Çeviri tuzağı: Türkçe her şeyi “oynar”. Top ve rol {თამაშობს}, halk oyunu {ცეკვავს}, diş ya da masa ayağı {ირყევა}. Çalgı ise “çalınır”: {უკრავს}. “Dişim oynuyor” derken {კბილი თამაშობს} dersen, dişin sahneye çıkmış olur!
+yanlis: “Düğünde herkes oynuyor.” = {ქორწილში ყველა თამაშობს.}|“Düğünde herkes oynuyor.” = {ქორწილში ყველა ცეკვავს.}|dans: {ცეკვავს}
+orn: ბავშვები ეზოში ბურთს თამაშობენ. = Çocuklar bahçede top oynuyor.
+orn: კბილი ირყევა. = Diş oynuyor (sallanıyor).
+orn: ბიძაჩემი გიტარაზე უკრავს. = Amcam gitar çalıyor.
+soz: ირყევა = sallanıyor, oynuyor
+oku: ცარიელი სკამი = Boş koltuk
+oku: თეატრში ერთი სკამი ყოველთვის ცარიელი იყო: მეშვიდე რიგი, მეთოთხმეტე ადგილი. = Tiyatroda bir koltuk hep boştu: yedinci sıra, on dördüncü yer.
+oku: მისი ბილეთი კი ყოველ საღამოს იყიდებოდა. = Oysa bileti her akşam satılırdı.
+oku: ახალმა მსახიობმა იკითხა: „ვინ ყიდულობს?“ არავინ იცოდა. = Yeni oyuncu sordu: “Kim alıyor?” Kimse bilmiyordu.
+oku: ერთ საღამოს ის სალაროსთან დადგა და დაელოდა. = Bir akşam gişenin yanında durup bekledi.
+oku: მოვიდა ქალი, რომელიც ყოველ დილით სცენას ასუფთავებდა, და ფული დადო. = Her sabah sahneyi temizleyen kadın geldi ve parayı koydu.
+oku: „თვითონ რატომ არ ჯდებით?“ ჰკითხა მსახიობმა. = “Neden kendiniz oturmuyorsunuz?” diye sordu oyuncu.
+oku: „ჩემს ქმარს თეატრი უყვარდა“, თქვა ქალმა. „მე კულისებიდან ვუყურებ, ის კი – იქიდან.“ = “Kocam tiyatroyu severdi,” dedi kadın. “Ben kulisten izliyorum, o ise oradan.”
+oku: იმ საღამოს მსახიობმა მთელი როლი მეშვიდე რიგს უთამაშა. = O akşam oyuncu bütün rolünü yedinci sıraya oynadı.
+soz: რიგი = sıra
+soz: სალარო = gişe, kasa
+soz: იყიდებოდა = satılırdı
+soz: ყიდულობს = satın alıyor
+soz: ასუფთავებდა = temizlerdi
+soz: კულისებიდან = kulisten
+soz: იქიდან = oradan
+anlat: Yazma görevi: Aynı sahneyi yalnız sahne notlarıyla yaz: tiyatro boşalıyor, kadın süpürüyor. Koltuğa gelince ne yapıyor? Altı satır.
+[dene]
+sec|Koltuk kimin için alınıyordu?|kadının artık yaşamayan eşi için|kral için;oyuncu için;müdür için|{ჩემს ქმარს}
+sec|“Çocuklar top oynuyor.” hangisidir?|{ბავშვები ბურთს თამაშობენ.}|{ბავშვები ბურთს ცეკვავენ.};{ბავშვები ბურთს უკრავენ.};{ბავშვები ბურთს ირყევიან.}|{თამაშობს}
+sirala|“Amcam gitar çalıyor.”|{ბიძაჩემი გიტარაზე უკრავს.}|{თამაშობს}|{უკრავს}
+yaz|“Perde arkası, kulis” sözcüğünü Gürcüce yaz.|{კულისები}||{კუ-ლი-სე-ბი}
+dinle|{ბილეთი ყოველ საღამოს იყიდებოდა.}|Bilet her akşam satılırdı.|Bilet her akşam kaybolurdu.;Biletler tükendi.;Akşamları bilet yoktu.|{იყიდებოდა}
+[test]
+sec|Oyuncu son akşam neyi değiştirdi?|Kime oynadığını|Rolün sözlerini;Koltuğun yerini;Biletin fiyatını|{მეშვიდე რიგს}
+sirala|“Kim alıyor?” diye sordu oyuncu.|{მსახიობმა იკითხა, ვინ ყიდულობს.}|{მსახიობი}|yapan {-მა}
+dinle|{ნუ ტირი, ყველაფერი კარგად იქნება.}|Ağlama, her şey iyi olacak.|Ağlama, sakın söyleme.;Ağladı ama iyi oldu.;Her şey kötü, ağlama.|{ნუ}
+sec|Boşluğa ne gelir? {___ დაგავიწყდეს ბილეთი!}|{არ}|{ნუ};{ვერ};{აღარავინ}|istek kipi
+yaz|“Alkış” sözcüğünü Gürcüce yaz.|{ტაში}||{ტა-ში}
+sec|Düğünde halay çekenler için hangisi doğru?|{ცეკვავენ}|{თამაშობენ};{უკრავენ};{ირყევიან}|dans
+esle|“Oynamak”ı eşleştir.|top={თამაშობს};halay={ცეკვავს};gitar={უკრავს};diş={ირყევა}||Dört fiil
+sec|{რომელიც ყოველ დილით სცენას ასუფთავებდა} kimi anlatır?|kadını|oyuncuyu;kocayı;yönetmeni|ilgi cümlesi
+
+@@
+sec|Bağıran birine “bağırma!” nasıl denir?|{ნუ ყვირი!}|{არ იყვირე!};{ვერ ყვირი!};{ნუ იყვირო!}|{ნუ} + şimdiki
+dinle|{რა გჭირს? ავად ხარ?}|Neyin var? Hasta mısın?|Ne istiyorsun? Aç mısın?;Neredesin? Geç mi kaldın?;Ne oldu? Kim geldi?|{რა გჭირს}
+sirala|“Elmayı üçe böl.”|{ვაშლი სამად გაჭერი.}|{სამი}|{-ად}
+sec|{მაყურებელი} kimdir?|izleyen kişi|oynayan;yazan;fısıldayan|{ყურება}
+yaz|“Tuz” sözcüğünü Gürcüce yaz.|{მარილი}||{მა-რი-ლი}

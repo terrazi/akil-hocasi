@@ -1,0 +1,275 @@
+@ 1
+tablo: Yapılmış ve yapılmamış|Eylem;Yapılmış;Yapılmamış|{ნახვა};{ნანახი};{უნახავი}|{თქმა};{ნათქვამი};{უთქმელი}|{წერა};{ნაწერი};{დაუწერელი}|{ჭამა};{ნაჭამი};{უჭმელი}
+tablo: “-maz, -mez” sıfatları|Gürcüce;Türkçe|{დაუვიწყარი};unutulmaz|{შეუძლებელი};olanaksız|{აუტანელი};dayanılmaz|{უსაზღვრო};sınırsız
+anlat: {უ-} her zaman başta durmaz: Fiilin bir önfiili varsa onun arkasına girer: {და-უ-წერ-ელი} (yazılmamış), {შე-უ-ძლებ-ელი} (olanaksız). Kapıdan sonra, ama ev sahibinden önce!
+yanlis: {უდაწერელი წიგნი}|{დაუწერელი წიგნი}|{უ-} önfiilden sonra
+yanlis: {ნაყიდილი პური}|{ნაყიდი პური}|{ნა-...-ი} yeter
+soz: ნათქვამი = söylenmiş (söz)
+soz: დაუწერელი = yazılmamış
+soz: ნაჭამი = yenmiş
+soz: შეუძლებელი = olanaksız
+soz: აუტანელი = dayanılmaz
+soz: კრემი = krema
+soz: ზოგი რამ = bazı şeyler
+soz: დარჩეს = kalsın
+orn: ნათქვამი სიტყვა უკან აღარ ბრუნდება. = Söylenmiş söz geri dönmez.
+orn: დღეს სიცხე აუტანელია. = Bugün sıcak dayanılmaz.
+orn: საუკეთესო წიგნი ჯერ დაუწერელია. = En iyi kitap henüz yazılmadı.
+kon: დედა: ნინი, ეს ნამცხვარი ნაჭამია! = Nini, bu pasta yenmiş!
+kon: ნინი: არა, დედა. ნანახია. მე მხოლოდ ვუყურე. = Hayır anne. Görülmüş. Ben yalnızca baktım.
+kon: დედა: ნახევარი აკლია. = Yarısı eksik.
+kon: ნინი: ზოგი რამ უთქმელი უნდა დარჩეს. = Bazı şeyler söylenmeden kalmalı.
+kon: დედა: და ეს კრემი შენს ცხვირზე? = Peki burnundaki bu krema?
+kon: ნინი: ... დაუვიწყარი იყო. = ... Unutulmazdı.
+[dene]
+sec|“Yazılmamış mektup” hangisidir?|{დაუწერელი წერილი}|{დაწერილი წერილი};{ნაწერი წერილი};{უდაწერელი წერილი}|{და-უ-...-ელი}
+sec|Niniʼyi ne ele verdi?|burnundaki krema|boş tabak;annesinin saati;pastanın adı|kanıt
+[test]
+esle|Yapılmışı yapılmamışla eşleştir.|{ნანახი}={უნახავი};{ნათქვამი}={უთქმელი};{ნაწერი}={დაუწერელი};{ნაჭამი}={უჭმელი}||{ნა-} ve {უ-}
+sirala|“Bugün sıcak dayanılmaz.”|{დღეს სიცხე აუტანელია.}|{სიცივე}|{აუტანელი}
+sec|{დაუვიწყარი} hangi fiilden gelir?|unutmak|görmek;söylemek;yazmak|{დავიწყება}
+
+@ 2
+tablo: Ortak bahçenin imgeleri|İmge;Anlattığı|{ვარდი};sevilen kişi, güzellik|{ბულბული};seven, şarkı söyleyen|{მარგალიტი};diş, gözyaşı|{მთვარე};yüz
+tablo: Benzet, sonra “gibi”yi at|Benzetme;Eğretileme|{თვალები ვარსკვლავებს ჰგავს};{თვალები ვარსკვლავებია}|{მთვარესავით ლამაზი ხარ};{მთვარე ხარ}
+anlat: Eskimiş imge tehlikelidir: Bin kez söylenmiş “gözlerin yıldız” artık parlamaz. İki yolun var: ya eskiyi yeni bir ayrıntıyla parlat ya da imgeyi bırak, gerçeği söyle. Sandro ikinci yolu rastlantıyla buluyor.
+yanlis: {შენ მთვარე ჰგავხარ.}|{შენ მთვარეს ჰგავხარ.}|Benzenen {-ს} alır
+soz: ვარსკვლავი = yıldız
+soz: მრგვალი = yuvarlak
+soz: სიცილი = gülüş, gülme
+soz: ჰგავხარ = benziyorsun
+soz: კბილი = diş
+soz: მომეწონა = hoşuma gitti
+soz: შავი ზღვა = Karadeniz
+orn: შენ ბებიაშენს ჰგავხარ. = Ninene benziyorsun.
+orn: მისი სიცილი ყველას ესმის. = Onun gülüşünü herkes duyar.
+orn: მთვარე დღეს სულ მრგვალია. = Ay bugün yusyuvarlak.
+kon: სანდრო: შენი თვალები ზღვაა! = Gözlerin deniz!
+kon: ლიზა: რომელი ზღვა? = Hangi deniz?
+kon: სანდრო: შავი ზღვა. = Karadeniz.
+kon: ლიზა: მე ლურჯი თვალები მაქვს. = Benim gözlerim mavi.
+kon: სანდრო: შავი ზღვაც ლურჯია! და კბილები ... მარგალიტებია. = Karadeniz de mavidir! Dişlerin de ... inci.
+kon: ლიზა: მარგალიტი მრგვალია, სანდრო. = İnci yuvarlaktır, Sandro.
+kon: სანდრო: კარგი. შენი სიცილი ... უბრალოდ, შენი სიცილია. = Peki. Gülüşün ... yalnızca senin gülüşün.
+kon: ლიზა: აი, ეს მომეწონა. = İşte bu hoşuma gitti.
+[dene]
+sec|{შენ ვარდს ___ .}|{ჰგავხარ}|{ხარ};{გიყვარს};{გქვია}|benzemek
+sec|Liza neden son cümleyi beğendi?|Yalın ve yalnız ona aitti.|En uzunuydu.;Uyaklıydı.;İnciden söz ediyordu.|eskimemiş söz
+[test]
+esle|İmgeyi anlamıyla eşleştir.|{ვარდი}=sevilen;{ბულბული}=seven;{მარგალიტი}=diş;{მთვარე}=yüz||Ortak hazine
+sirala|“Ninene benziyorsun.”|{შენ ბებიაშენს ჰგავხარ.}|{ბებიაშენი}|{-ს}
+sec|Hangisi eğretilemedir?|{შენი თვალები ვარსკვლავებია.}|{შენი თვალები ვარსკვლავებს ჰგავს.};{ვარსკვლავებივით თვალები გაქვს.};{მე ვარსკვლავებს ვუყურებ.}|“gibi” yok
+
+@ 3
+tablo: Hâl ve başlangıç|Sürüyor;Birden başladı|{მიყვარს};{შემიყვარდა}|{მეშინია};{შემეშინდა}|{მცივა};{შემცივდა}|{მშია};{მომშივდა}
+tablo: Duygunun yönü|Söz;Türkçe|{მომწონს};hoşuma gidiyor|{მენატრება};özlüyorum|{მძულს};nefret ediyorum|{მაინტერესებს};merak ediyorum
+anlat: Türkçe “sevmeye başladım” der, Gürcüce tek fiile kapı takar: {შე-მ-იყვარ-და}. {შე-} içeri girmektir: Sevgi, korku ve soğuk insanın içine girer!
+yanlis: {მე ეს სიმღერა მოვწონვარ.}|{მე ეს სიმღერა მომწონს.}|Beğenen: {მ-}
+soz: შემეშინდა = korktum (birden)
+soz: შემცივდა = üşüdüm
+soz: მომშივდა = acıktım
+soz: დამაინტერესა = merak ettim
+soz: ძვალი = kemik
+soz: ეხუტები = (ona) sarılıyorsun
+soz: მთხოვე = benden istedin, rica ettin
+orn: სიბნელეში შემეშინდა. = Karanlıkta korktum.
+orn: უკვე მომშივდა. როდის ვჭამთ? = Acıktım artık. Ne zaman yiyoruz?
+orn: ეს წიგნი ძალიან დამაინტერესა. = Bu kitap çok merakımı çekti.
+kon: თეა: ლადო, ეჭვიანობ? = Lado, kıskanıyor musun?
+kon: ლადო: მე? არა! უბრალოდ დამაინტერესა, ვინ არის მარკო. = Ben mi? Hayır! Yalnızca merak ettim, Marko kim?
+kon: თეა: მარკო ძაღლია. = Marko bir köpek.
+kon: ლადო: ... ვიცოდი. = ... Biliyordum.
+kon: თეა: საიდან? = Nereden?
+kon: ლადო: გუშინ მთხოვე, მარკოსთვის ძვალი მეყიდა. = Dün benden Marko için kemik almamı istedin.
+kon: თეა: და მაინც ეჭვიანობ? = Yine de mi kıskanıyorsun?
+kon: ლადო: მას უფრო ხშირად ეხუტები. = Ona daha sık sarılıyorsun.
+[dene]
+sec|“Üşüdüm” (birden) hangisidir?|{შემცივდა}|{მცივა};{ცივა};{ციოდა}|{შე-}
+sec|Lado kimi kıskanıyor?|köpeği|komşuyu;kemiği;şarkıcıyı|{მარკო}
+[test]
+esle|Hâli başlangıcıyla eşleştir.|{მიყვარს}={შემიყვარდა};{მეშინია}={შემეშინდა};{მცივა}={შემცივდა};{მშია}={მომშივდა}||Başladı
+sirala|“Bu kitap çok merakımı çekti.”|{ეს წიგნი ძალიან დამაინტერესა.}|{მძულს}|{და-}
+sec|{ეს ქალაქი შემიყვარდა} ne demektir?|Bu kenti sevmeye başladım.|Bu kenti sevmiyorum.;Bu kent beni seviyor.;Bu kenti özledim.|{შემიყვარდა}
+
+@ 4
+tablo: Şarkıya dört soru|Soru;Türkçe|{ვინ მღერის?};Kim söylüyor?|{ვის უმღერის?};Kime söylüyor?|{ვინ არის ვარდი?};Gül kim?|{რას მალავს ჰანგი?};Ezgi neyi saklıyor?
+anlat: Şarkı çözümlemesinde en sık yanılgı: Her şarkıyı aşk şarkısı sanmak. Bazen gül gerçekten güldür; bazen de şarkı bir şemsiye üzerinedir!
+yanlis: {სიმღერას ვმღერი შენ.}|{სიმღერას გიმღერი.}|“Sana” fiilin içinde: {გი-}
+soz: სასიყვარულო = aşk (şarkısı, şiiri)
+soz: ვიმღერო = şarkı söyleyeyim
+soz: უმღერის = (ona) şarkı söylüyor
+soz: მალავს = saklıyor
+soz: ბიძაშვილი = kuzen
+soz: დამიბრუნოს = bana geri versin
+soz: შენთან = sende, senin yanında
+orn: დედა ბავშვს უმღერის. = Anne çocuğa şarkı söylüyor.
+orn: რას მალავ? = Ne saklıyorsun?
+orn: ეს სასიყვარულო ლექსია. = Bu bir aşk şiiri.
+kon: თემო: რა ვიმღერო? = Ne söyleyeyim?
+kon: მაია: რამე სასიყვარულო. = Aşk üzerine bir şey.
+kon: თემო: „წვიმს, და ჩემი ქოლგა შენთან დარჩა ...“ = “Yağmur yağıyor, şemsiyem ise sende kaldı ...”
+kon: მაია: რა სევდიანია! ძალიან გიყვარდა? = Ne hüzünlü! Çok mu seviyordun?
+kon: თემო: ქოლგა? ძალიან. = Şemsiyeyi mi? Çok.
+kon: მაია: არა, ის ქალი! = Hayır, o kadını!
+kon: თემო: ის ჩემი ბიძაშვილია. ქოლგა დამიბრუნოს! = O benim kuzenim. Şemsiyemi geri versin!
+kon: მაია: ანუ ეს სასიყვარულო სიმღერა არ არის. = Yani bu bir aşk şarkısı değil.
+kon: თემო: როგორ არა? ქოლგაზეა. = Nasıl değil? Şemsiye üzerine.
+[dene]
+sec|{დედა ბავშვს ___ .} (şarkı söylüyor)|{უმღერის}|{მღერიან};{გიმღერი};{ვიმღერო}|ona: {უ-}
+sec|Şarkıdaki “sen” kimdir?|şemsiyeyi alan kuzen|sevgilisi;Maia;yağmur|{ბიძაშვილი}
+[test]
+sirala|“Bu bir aşk şiiri.”|{ეს სასიყვარულო ლექსია.}|{სიმღერა}|{სასიყვარულო}
+esle|Soruyu Türkçesiyle eşleştir.|{ვინ მღერის?}=Kim söylüyor?;{ვის უმღერის?}=Kime söylüyor?;{რას მალავს?}=Neyi saklıyor?;{ვინ არის ვარდი?}=Gül kim?||Dört soru
+dinle|{ჩემი ქოლგა შენთან დარჩა.}|Şemsiyem sende kaldı.|Şemsiyen bende kaldı.;Şemsiyemi yitirdim.;Şemsiyeni getir.|{შენთან}
+
+@ 5
+tablo: Bahçıvanın verdiği işler|Kim?;Ne yaptı?|{დედა};{ხეები დარგო}|{მეგობარი};{კიბე შეაკეთა}|{პოეტი};{მიწა მორწყა}
+anlat: Hüzün bahçesinin bekçisi hiçbir şey sormazdı. Ama küçük bir defteri vardı (bu ders için yazıldı):
+oku: ბაღბანს პატარა რვეული ჰქონდა. სახელებს არ წერდა, მხოლოდ სამუშაოს. = Bahçıvanın küçük bir defteri vardı. Adları yazmazdı, yalnız işi yazardı.
+oku: „ქალი, რომელსაც შვილი შორს ჰყავს: ხუთი ხე დარგო.“ = “Çocuğu uzakta olan kadın: beş ağaç dikti.”
+oku: „კაცი, რომელმაც მეგობარს აწყენინა: კიბე შეაკეთა.“ = “Dostunu kıran adam: merdiveni onardı.”
+oku: „ბიჭი, რომელმაც ძაღლი დაკარგა: ჩიტებს საჭმელი მისცა.“ = “Köpeğini yitiren çocuk: kuşlara yem verdi.”
+oku: „პოეტი: ცარიელი მიწა მორწყა.“ = “Şair: boş toprağı suladı.”
+oku: ბოლო გვერდზე მისი საკუთარი ამბავი ეწერა: „მე: ვერავის ვეუბნებოდი. კარი გავაღე.“ = Son sayfada kendi öyküsü yazıyordu: “Ben: Kimseye söyleyemiyordum. Kapıyı açtım.”
+oku: ქვემოთ თარიღი იდო, ორმოცი წლის წინანდელი. = Altında bir tarih vardı, kırk yıl öncesinin.
+soz: რვეული = defter
+soz: სამუშაო = iş
+soz: აწყენინა = (onu) kırdı, gücendirdi
+soz: საჭმელი = yemek, yem
+soz: საკუთარი = kendi, kendine ait
+soz: თარიღი = tarih (gün)
+soz: წინანდელი = önceki, ... önceki
+soz: დარგო = dikti (ağaç)
+yanlis: {კაცი, რომელიც მეგობარს აწყენინა}|{კაცი, რომელმაც მეგობარს აწყენინა}|Yapan: {-მაც}
+orn: ეს ჩემი საკუთარი ოთახია. = Bu benim kendi odam.
+orn: წერილს თარიღი არ აქვს. = Mektubun tarihi yok.
+orn: ბოდიში, თუ გაწყენინე. = Seni kırdıysam özür dilerim.
+[dene]
+sec|Bahçeyi ilk kim için açmıştı?|kendisi için|şair için;kent için;kral için|{ვერავის ვეუბნებოდი}
+sec|Defterde neden ad yok?|Gizleri korumak için|Unuttuğu için;Yazı bilmediği için;Yer olmadığı için|yalnız iş
+[test]
+sirala|“Mektubun tarihi yok.”|{წერილს თარიღი არ აქვს.}|{სახელი}|{თარიღი}
+esle|Kişiyi işiyle eşleştir.|anne={ხეები დარგო};dost={კიბე შეაკეთა};çocuk={ჩიტებს საჭმელი მისცა};şair={მიწა მორწყა}||Defter
+sec|{საკუთარი} ne demektir?|kendi, kendine ait|komşunun;ortak;ödünç|{საკუთარი ოთახი}
+
+@ 6
+tablo: Yalın ve süslü|Yalın;Süslü|{პური მინდა.};{ოქროსფერო შვილო თონისა!}|{მიყვარხარ.};{გული ბულბულივით მღერის.}|{წვიმს.};{ცა ტირის.}
+anlat: Aynı isteği iki şair iki yoldan söyler. Bu konuşma bu ders için yazıldı; yer, bir tandır fırını:
+kon: ლექსო: ო, ოქროსფერო შვილო თონისა! = Ey tandırın altın rengi evladı!
+kon: გამყიდველი: რა გნებავთ, ბატონო? = Ne arzu edersiniz beyefendi?
+kon: დათო: ერთი პური უნდა. = Bir ekmek istiyor.
+kon: ლექსო: შენი სუნი დილის სიმღერაა! = Kokun sabahın şarkısıdır!
+kon: დათო: ცხელი, თუ შეიძლება. = Sıcak olsun, olursa.
+kon: გამყიდველი: ოცი წელია, პურს ვყიდი. ეს არავის უთქვამს. = Yirmi yıldır ekmek satarım. Bunu kimse söylememişti.
+kon: ლექსო: მოგეწონათ? = Hoşunuza gitti mi?
+kon: გამყიდველი: ძალიან. ორი აიღეთ: ერთი ლექსისთვის. = Çok. İki tane alın: biri şiir için.
+kon: დათო: ... ხვალ მეც ლექსს ვიტყვი. = ... Yarın ben de şiir söyleyeceğim.
+soz: გნებავთ = arzu edersiniz (kibar)
+soz: ვყიდი = satıyorum
+soz: აიღეთ = alın
+soz: ვიტყვი = söyleyeceğim
+soz: მოგეწონათ = hoşunuza gitti
+soz: არავის უთქვამს = kimse söylememiş
+soz: მელოდია = ezgi, melodi
+yanlis: {რა მინდათ?}|{რა გნებავთ?}|Kibar soru: {გნებავთ}
+orn: ყავა გნებავთ თუ ჩაი? = Kahve mi arzu edersiniz, çay mı?
+orn: ეს აქამდე არავის უთქვამს. = Bunu şimdiye dek kimse söylemedi.
+orn: მელოდია ადვილი დასამახსოვრებელია. = Ezgi kolay akılda kalıyor.
+kultur: Gül ile bülbül, en ünlü Gürcü şarkısında da karşına çıkar: “Suliko”. Sevdiğini arayan kişi sırayla bir güle ve bir bülbüle sorar. Sözleri 1895ʼte Akaki Tsereteli yazdı; ezgisini, onun ricasıyla Varinka Tsereteli besteledi. Şarkı uzun süre “halk türküsü” diye söylendi, bestecisi yıllarca adını kabul ettirmeye çalıştı.
+[dene]
+sec|“Suliko”nun ezgisi kimindir?|Varinka Tsereteliʼnin|Besikiʼnin;Sayat Novaʼnın;bilinmiyor|1895
+sec|Satıcı ikinci ekmeği neden verdi?|şiirin karşılığı olarak|ekmek bayat diye;Dato istediği için;yanlışlıkla|{ლექსისთვის}
+[test]
+sirala|“Kahve mi arzu edersiniz, çay mı?”|{ყავა გნებავთ თუ ჩაი?}|{წყალი}|{გნებავთ}
+esle|Yalını süslüsüyle eşleştir.|{პური}={ოქროსფერო შვილო თონისა};{წვიმს}={ცა ტირის};{მიყვარხარ}={გული ბულბულივით მღერის};{დილაა}={მზემ თვალი გაახილა}||İki üslup
+sec|Dato sonunda ne öğrendi?|Güzel söz de bir armağandır.|Ekmek pahalıdır.;Şiir gereksizdir.;Sıcak ekmek yoktur.|{მეც ლექსს ვიტყვი}
+
+@ 7|Dinleme|{ღამის რადიო}: Gece radyosu
+anlat: Gece yarısı istek programı. Metne bakmadan dinle: Zurab şarkıyı kime gönderiyor, o kişinin adını biliyor mu?
+kon: წამყვანი: ღამე მშვიდობისა, თბილისო! ხაზზე ზურაბია. = İyi geceler Tiflis! Hatta Zurab var.
+kon: ზურაბი: მინდა, სიმღერა ვაჩუქო ქალს, რომელიც მოპირდაპირე ფანჯარაში ცხოვრობს. = Karşı pencerede yaşayan kadına bir şarkı armağan etmek istiyorum.
+kon: წამყვანი: რა ჰქვია? = Adı ne?
+kon: ზურაბი: არ ვიცი. ყოველ საღამოს ყვავილებს რწყავს და მღერის. = Bilmiyorum. Her akşam çiçek sular ve şarkı söyler.
+kon: წამყვანი: არასოდეს გილაპარაკიათ? = Hiç konuşmadınız mı?
+kon: ზურაბი: ერთხელ ხელი დავუქნიე. მან ფარდა ჩამოუშვა. = Bir kez el salladım. Perdeyi indirdi.
+kon: წამყვანი: მაშ, ეს სიმღერა თქვენთვის, უცნობო ქალბატონო ... მოიცათ, მეორე ხაზზე ვიღაცაა. = O zaman bu şarkı sizin için, bilinmeyen hanımefendi ... Durun, ikinci hatta biri var.
+kon: ნანა: გამარჯობა. ფარდა იმიტომ ჩამოვუშვი, რომ თმა დავარცხნილი არ მქონდა. = Merhaba. Perdeyi, saçım taranmamış olduğu için indirdim.
+kon: წამყვანი: ზურაბ, გესმით? ... ზურაბ? = Zurab, duyuyor musunuz? ... Zurab?
+kon: ნანა: ის ხაზზე აღარ არის. ფანჯარასთან დგას და ხელს მიქნევს. = O artık hatta değil. Pencerede duruyor ve bana el sallıyor.
+soz: მოპირდაპირე = karşı, karşıdaki
+soz: ვაჩუქო = armağan edeyim
+soz: უცნობი = tanınmayan, bilinmeyen
+soz: ჩამოუშვა = indirdi (perdeyi)
+soz: დავარცხნილი = taranmış
+soz: ხელს მიქნევს = bana el sallıyor
+soz: ღამე მშვიდობისა = iyi geceler
+soz: იმიტომ, რომ = çünkü
+tablo: Radyocunun kalıpları|Kalıp;Türkçe|{ხაზზე ზურაბია.};Hatta Zurab var.|{ეს სიმღერა თქვენთვისაა.};Bu şarkı sizin için.|{მოიცათ, ვიღაც რეკავს.};Durun, biri arıyor.|{გესმით?};Duyuyor musunuz?
+anlat: Dinleme ipucu: Aynı olayın iki yorumu var: Zurab için inen perde “hayır”dı, Nana için “saçım dağınık”. {იმიტომ, რომ ...} (çünkü) sözünü duyunca kulağını aç: Gerçek neden orada!
+yanlis: {ქალი, რომელმაც ფანჯარაში ცხოვრობს}|{ქალი, რომელიც ფანჯარაში ცხოვრობს}|Şimdiki zamanda özne yalın
+yanlis: {სიმღერა ვაჩუქო ქალი}|{სიმღერა ვაჩუქო ქალს}|Kime: {-ს}
+orn: მოპირდაპირე სახლში ახალი მეზობელი გვყავს. = Karşıdaki evde yeni bir komşumuz var.
+orn: დავაგვიანე იმიტომ, რომ ავტობუსი არ მოვიდა. = Otobüs gelmediği için geciktim.
+[dene]
+sec|Nana perdeyi neden indirmişti?|saçı taranmamıştı|kızmıştı;uyuyordu;soğuktu|{თმა დავარცხნილი არ მქონდა}
+sec|Zurab neden yanıt vermiyor?|Pencereye koştu.|Uyudu.;Hattı kapatıldı.;Küstü.|{ფანჯარასთან დგას}
+dinle|{მეორე ხაზზე ვიღაცაა.}|İkinci hatta biri var.|İkinci katta biri var.;Hatta kimse yok.;İki kişi arıyor.|{ხაზზე}
+sirala|“Bu şarkı sizin için.”|{ეს სიმღერა თქვენთვისაა.}|{ჩემთვის}|{-თვის}
+yaz|“Perde” sözcüğünü Gürcüce yaz.|{ფარდა}||{ფარ-და}
+[test]
+sec|Zurab kadının adını biliyor muydu?|Hayır, bilmiyordu.|Evet, Nanaʼydı.;Yanlış biliyordu.;Unutmuştu.|{არ ვიცი}
+esle|Sözü Türkçesiyle eşleştir.|{უცნობი}=tanınmayan;{მოპირდაპირე}=karşıdaki;{დავარცხნილი}=taranmış;{იმიტომ, რომ}=çünkü||Gece radyosu
+dinle|{ის ხაზზე აღარ არის.}|O artık hatta değil.|O hâlâ hatta.;O hiç aramadı.;Hat hep dolu.|{აღარ}
+sirala|“Her akşam çiçek suluyor.”|{ის ყოველ საღამოს ყვავილებს რწყავს.}|{დილით}|{რწყავს}
+yaz|“Pencere” sözcüğünü Gürcüce yaz.|{ფანჯარა}||{ფან-ჯა-რა}
+sec|İnen perdeyi iki kişi nasıl anladı?|biri “hayır”, öteki “dağınığım” diye|ikisi de “gel” diye;ikisi de “git” diye;hiçbiri görmedi|iki yorum
+sec|{___ , რომ ავტობუსი არ მოვიდა.}|{იმიტომ}|{თუმცა};{ამიტომ};{მაშინ}|neden
+sec|Konuşmanın sonunda radyo neden gereksizleşti?|İkisi doğrudan el salladı.|Pil bitti.;Şarkı bitti.;Sabah oldu.|{ხელს მიქნევს}
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özeti oku. Sonra eskimiş bir imge seç (gül, ay, inci) ve onu bir ayrıntıyla yenile.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Unutulmaz;{დაუვიწყარი}|Yazılmamış;{დაუწერელი}|Ona benziyorsun;{მას ჰგავხარ}|Sevmeye başladım;{შემიყვარდა}|Ona şarkı söylüyor;{უმღერის}|Ne arzu edersiniz?;{რა გნებავთ?}|Çünkü;{იმიტომ, რომ}
+anlat: Çeviri tuzağı: Türkçe her şeye “güzel” der. Göze güzel {ლამაზი}, ağza güzel {გემრიელი}, iyi geçen {კარგი}, olağanüstü {მშვენიერი}. “Yemek çok güzel” dersen Gürcü sofrasında {გემრიელია} beklenir; {ლამაზია} dersen tabağın süsünü övmüş olursun!
+yanlis: “Çorba çok güzel!” = {წვნიანი ძალიან ლამაზია!}|“Çorba çok güzel!” = {წვნიანი ძალიან გემრიელია!}|tat: {გემრიელი}
+orn: წუხელ კარგად მეძინა. = Dün gece güzel uyudum.
+orn: რა მშვენიერი დღეა! = Ne güzel bir gün!
+orn: ეს ნამცხვარი ლამაზიც არის და გემრიელიც. = Bu pasta hem güzel hem lezzetli.
+soz: მშვენიერი = çok güzel, olağanüstü
+oku: დაუმთავრებელი სიმღერა = Bitmemiş şarkı
+oku: ბაბუამ სიმღერა დაწერა, მაგრამ ბოლო სტრიქონი აკლდა. = Dedem bir şarkı yazdı ama son dizesi eksikti.
+oku: „რატომ არ ამთავრებ?“ ეკითხებოდა ყველა. ის იღიმოდა. = “Neden bitirmiyorsun?” diye sorardı herkes. O gülümserdi.
+oku: ქორწილებში სიმღერა ბოლო სტრიქონამდე მიდიოდა და ჩერდებოდა. = Düğünlerde şarkı son dizeye kadar gelir ve dururdu.
+oku: მაშინ ვიღაც თავის სიტყვას ამატებდა: ზოგი – სახელს, ზოგი – ხუმრობას. = O zaman biri kendi sözünü eklerdi: kimi bir ad, kimi bir şaka.
+oku: ერთხელ სტუმარმა, რომელიც არასოდეს მღეროდა, ჩუმად თქვა: „დედა“. ყველა გაჩუმდა. = Bir keresinde hiç şarkı söylemeyen bir konuk alçak sesle “anne” dedi. Herkes sustu.
+oku: ბაბუას შემდეგ მისი ქაღალდები ვნახეთ. ბოლო სტრიქონი იქ ეწერა. ძალიან ლამაზი იყო. = Dedemden sonra kâğıtlarını bulduk. Son dize orada yazılıydı. Çok güzeldi.
+oku: ქვემოთ კი: „არავის უთხრათ.“ = Altında ise: “Kimseye söylemeyin.”
+soz: დაუმთავრებელი = bitmemiş
+soz: ამთავრებ = bitiriyorsun
+soz: ქორწილი = düğün
+soz: ამატებდა = eklerdi
+soz: ხუმრობა = şaka
+soz: ჩერდებოდა = dururdu
+soz: უთხრათ = söyleyin, söylersiniz
+anlat: Yazma görevi: Dedenin gizlediği son dizeyi yazma! Onu bulan torunun ne yaptığını altı cümleyle anlat.
+[dene]
+sec|Dede son dizeyi neden gizledi?|Yer herkese açık kalsın diye|Dize kötüydü.;Unutmuştu.;Yazamamıştı.|herkes kendi sözünü ekliyor
+sec|“Çorba çok güzel!” hangisidir?|{წვნიანი გემრიელია!}|{წვნიანი ლამაზია!};{წვნიანი ნაზია!};{წვნიანი მიყვარხარ!}|tat
+sirala|“Dün gece güzel uyudum.”|{წუხელ კარგად მეძინა.}|{ლამაზად}|{კარგად}
+yaz|“Düğün” sözcüğünü Gürcüce yaz.|{ქორწილი}||{ქორ-წი-ლი}
+dinle|{ბოლო სტრიქონი აკლდა.}|Son dizesi eksikti.|Son dizesi güzeldi.;İlk dizesi yoktu.;Dizeleri uzundu.|{აკლდა}
+[test]
+sec|Konuğun “anne” sözünden sonra neden herkes sustu?|Söz herkese dokundu.|Yanlış söyledi.;Şarkı bitti.;Müzik bozuldu.|tek sözcük
+sirala|“Ne güzel bir gün!”|{რა მშვენიერი დღეა!}|{გემრიელი}|{მშვენიერი}
+dinle|{არავის უთხრათ.}|Kimseye söylemeyin.|Kimse söylemedi.;Herkese söyleyin.;Kim söyledi?|{არავის}
+sec|Boşluğa ne gelir? {შენ დედაშენს ___ .}|{ჰგავხარ}|{ჰგავს};{ვგავარ};{ხარ}|sen
+yaz|“Şaka” sözcüğünü Gürcüce yaz.|{ხუმრობა}||{ხუმ-რო-ბა}
+sec|{შემიყვარდა} ile {მიყვარს} arasındaki ayrım nedir?|başlangıç – süren hâl|geçmiş – gelecek;kibar – kaba;ben – sen|{შე-}
+esle|“Güzel”i eşleştir.|{ლამაზი}=göze;{გემრიელი}=ağza;{კარგი}=iyi geçen;{მშვენიერი}=olağanüstü||Dört güzel
+sec|Şarkı neden aslında bitmişti?|Her söyleyişte yeniden tamamlanıyordu.|Kimse söylemiyordu.;Dize kısaydı.;Kâğıt yitikti.|{დაუმთავრებელი}
+
+@@
+sec|{უნახავი} ne demektir?|görülmemiş|görülmüş;gören;görünen|{უ-}
+dinle|{ეს ქალაქი პირველივე დღეს შემიყვარდა.}|Bu kenti daha ilk gün sevdim.|Bu kenti hiç sevmedim.;Bu kent beni sevdi.;Bu kentte bir gün kaldım.|{შემიყვარდა}
+sirala|“Söylenmiş söz geri dönmez.”|{ნათქვამი სიტყვა უკან აღარ ბრუნდება.}|{უთქმელი}|{ნა-}
+sec|{შენ ვარდს ჰგავხარ} nedir?|benzetme|eğretileme;soru;buyruk|{ჰგავს}
+yaz|“Yıldız” sözcüğünü Gürcüce yaz.|{ვარსკვლავი}||{ვარ-სკვლა-ვი}
