@@ -20,11 +20,13 @@ jobs:
         run: |
           set -eo pipefail
           read -r RUN PARCA < depo/ders_ses/uzak/tasi.txt
+          ON=; case "$RUN" in *:*) ON=${RUN#*:}; RUN=${RUN%%:*};; esac   # "<çalışma>:u 0 1 …" → dosyalar ses_u0…
           mkdir g; cd g; git init -q -b "$DAL"; git config user.name ses; git config user.email ses@users.noreply.github.com; git config core.compression 0; git config gc.auto 0; git config http.postBuffer 157286400
           git remote add origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}"
           if git fetch -q --depth 1 origin "$DAL" 2>/dev/null; then git reset -q --soft FETCH_HEAD; git reset -q; fi
           for n in $PARCA; do
             rm -rf ../a; gh run download "$RUN" -R "$GITHUB_REPOSITORY" -n "ses-$n" -D ../a || { echo "ses-$n yok"; continue; }
+            if [ -n "$ON" ]; then for u in bin key; do mv "../a/ses_$n.$u" "../a/ses_$ON$n.$u"; done; fi; n=$ON$n
             split -b 90m -d -a 2 "../a/ses_$n.bin" "ses_$n.bin."; cp "../a/ses_$n.key" .; (cd ../a; sha256sum "ses_$n.bin") > "ses_$n.ozet"
             git add "ses_$n".*; git commit -qm "ses $n"; git push -q origin "HEAD:refs/heads/$DAL"; echo "ses-$n gönderildi $(du -h ../a/ses_$n.bin | cut -f1)"; rm -f "ses_$n".*; git update-index --assume-unchanged -- $(git ls-files "ses_$n.*") 
           done

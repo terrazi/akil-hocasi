@@ -37,7 +37,8 @@ def al():
         ad='c-'+kisa(t); y=next((p for p in((F+f'd/cikti/buyuk/{ad}.jpg',) if n[0] in 'oh' else (f'/home/claude/oi/buyuk/cikti/buyuk/{ad}.jpg',)) if os.path.exists(p)),'')
         if not y: yok.append(t); continue
         a=bul(A,t,n); im=ImageOps.exif_transpose(Image.open(y)).convert('RGB'); m=min(im.size); fx,fy=im.width-m,im.height-m
-        if kr!='t': x={'s':0,'r':fx}.get(kr,fx//2); q={'u':0,'a':fy}.get(kr,fy//2); im=im.crop((x,q,x+m,q+m))
+        if ',' in kr: x,q,m=[round(float(v)*im.width) for v in kr.split(',')]; im=im.crop((x,q,x+m,q+m))   # 'sol,üst,kenar' (genişliğin oranı)
+        elif kr!='t': x={'s':0,'r':fx}.get(kr,fx//2); q={'u':0,'a':fy}.get(kr,fy//2); im=im.crop((x,q,x+m,q+m))
         im.thumbnail((620,620),Image.LANCZOS); im.save(D+f'gorsel/kaynak/art/foto/{ad}.webp',quality=88); K[ad]=dict(kaynak=a['sayfa'],lisans=a['lisans'],lisans_url=a['lisans_url'],eser=a['ad'],kisi=a['kisi']); B+=[f'{w}=foto/{ad}' for w in (BAG.get(t) or [f'{l}:{w}' for l in('en','ka') for w in E.get(t,{}).get(l,[])])]
     json.dump(K,open(KP,'w'),ensure_ascii=False,indent=0); open('/tmp/foto_bag.txt','w').write('\n'.join(B)+'\n'); print(len(B),'bağ; inmeyen',yok)
 {'cek':cek,'liste':liste,'al':al}[sys.argv[1]]()
