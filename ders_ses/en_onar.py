@@ -33,7 +33,7 @@ def aday(t,kl,h):
         if en[0]<9: return None
         x=x[max(0,en[1]*d-int(.03*sr)):]
     return x,sr
-W=json.load(open(LS))[PC::2]; RF=C+f'onar_{PC}.json'; RP=json.load(open(RF)) if os.path.exists(RF) else {}
+W=json.load(open(LS))[PC::int(os.environ.get('PAY','2'))]; RF=C+f'onar_{PC}.json'; RP=json.load(open(RF)) if os.path.exists(RF) else {}
 for t in W:
     if t in RP: continue
     if time.time()-t0>DK*60: break

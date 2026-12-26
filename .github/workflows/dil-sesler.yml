@@ -20,7 +20,7 @@ jobs:
         with: { persist-credentials: false, sparse-checkout-cone-mode: false, sparse-checkout: "/betik/\n/dersler/\n/ders_ses/*.py\n/ders_ses/*.json\n/ders_ses/*.txt\n/ders_ses/uzak/\n/diyalog/metin/\n/okuma/\n/kesfet/\n/oyunveri/\n/yarisma/\n/sozluk/" , filter: 'blob:none' }
       - name: Araçlar
         run: |
-          sudo apt-get update -q && sudo apt-get install -yq --no-install-recommends ffmpeg rubberband-cli >/dev/null
+          sudo apt-get update -q && sudo apt-get install -yq --no-install-recommends ffmpeg rubberband-cli espeak-ng >/dev/null
           pip install -q --break-system-packages sherpa-onnx==1.13.8 numpy scipy soundfile
           sudo mkdir -p /home/claude && sudo ln -sfn "$GITHUB_WORKSPACE" /home/claude/dil
       - name: Üret
