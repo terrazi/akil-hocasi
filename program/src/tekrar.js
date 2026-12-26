@@ -55,12 +55,12 @@ function Tekrar(kok, V, o) {
   }
   function tip(c) {
     const x = c.x, k = c.yeni ? 0 : (Df.kart(c.a) || [0])[0], n = HARF(x.s).length, yazilir = n >= 2 && n <= 12 && x.s.split(' ').length < 3; if (c.yine) return 'anlam';
-    if (k <= 1) return x.r && Math.random() < .5 ? 'resim' : 'anlam'; if (k === 2) return 'sozcuk'; if (k === 3) return sesli(x) ? 'dinle' : 'sozcuk'; return yazilir ? 'yaz' : sesli(x) ? 'dinle' : 'sozcuk';
+    if (k <= 1) return OY.net(x.r) && Math.random() < .5 ? 'resim' : 'anlam'; if (k === 2) return 'sozcuk'; if (k === 3) return sesli(x) ? 'dinle' : 'sozcuk'; return yazilir ? 'yaz' : sesli(x) ? 'dinle' : 'sozcuk';
   }
   function secenek(x, r) {
     const O = [x], P = {}, S = {}; x.P.forEach(function (p) { P[p] = 1; }); S[Df.an(x.s)] = 1; const uz = function (y) { return Math.abs(y[r === 'a' ? 1 : 0].length - x[r === 'a' ? 't' : 's'].length) + Math.random() * 6; };
     const L = OY.kar(r === 'r' ? X.W.filter(function (y) { return y[2]; }) : hv()).slice(0, 120).map(function (y) { return [uz(y), y]; }).sort(function (a, b) { return a[0] - b[0]; });
-    for (const z of L) { if (O.length >= 4) break; const w = z[1], a = Df.an(w[0]); if (S[a] || r === 'r' && O.some(function (q) { return q.rr === w[2]; })) continue; const q = yap(w[0], w[1], w[2], w[3], w[4]); if (r === 'r' && (!q.r || q.r === x.r)) continue; if (q.P.some(function (p) { return P[p] || x.P.some(function (u) { return u.indexOf(p) >= 0 || p.indexOf(u) >= 0; }); }) || q.h && q.h === x.h) continue; q.rr = w[2]; S[a] = 1; q.P.forEach(function (p) { P[p] = 1; }); O.push(q); }
+    for (const z of L) { if (O.length >= 4) break; const w = z[1], a = Df.an(w[0]); if (S[a] || r === 'r' && O.some(function (q) { return q.rr === w[2]; })) continue; const q = yap(w[0], w[1], w[2], w[3], w[4]); if (r === 'r' && (!OY.net(q.r) || q.r === x.r)) continue; if (q.P.some(function (p) { return P[p] || x.P.some(function (u) { return u.indexOf(p) >= 0 || p.indexOf(u) >= 0; }); }) || q.h && q.h === x.h) continue; q.rr = w[2]; S[a] = 1; q.P.forEach(function (p) { P[p] = 1; }); O.push(q); }
     return OY.kar(O);
   }
   function ustcizgi(ad) { const u = h('div', { class: 'ust' }, kok); h('span', {}, u, ad); const c = h('div', { class: 'sure' }, u); h('i', {}, c).style.transform = 'scaleX(' + (T.toplam ? T.bitti / T.toplam : 0) + ')'; h('b', {}, u, T.bitti + ' / ' + T.toplam); }

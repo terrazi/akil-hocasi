@@ -13,10 +13,13 @@ const OY = (function () {
       return { s: x[0], t: t, r: x[3] && Kaynak.resimVar(x[3]) ? Kaynak.resim(x[3]) : null, h: x[4], k: x[2], P: x[1].replace(/\([^)]*\)/g, '').split(/[,;]/).map(function (p) { return p.trim(); }) };
     }).filter(function (x) { return x.t && x.t.length <= 34 && !gor[x.s] && (gor[x.s] = 1); });
   }
+  /* yalnız resme bakılarak ayırt edilemeyen kişi yüzleri (avukat, müdür, sekreter…): sözlükte ve derste görünür, "resim → sözcük" sorusunda kullanılmaz */
+  const BELIRSIZ = {}; [95, 99, 107, 109, 110, 113, 114, 115, 127, 132, 144, 149, 151, 157, 159, 160, 161, 162, 172, 173, 174, 175, 177, 178, 180, 184, 192, 193, 195, 196, 197, 200, 206, 209, 212, 222, 225, 258, 271, 276, 283].forEach(function (n) { BELIRSIZ[n] = 1; });
+  const net = function (r) { const m = r && /yuz-(\d+)\.webp$/.exec(r); return !!r && !(m && BELIRSIZ[+m[1]]); };
   const DUZ = [['a1'], ['a1', 'a2'], ['a2', 'b1'], ['b1', 'b2'], ['c1', 'c2']];
   /* dereceye uygun havuz; o: { resim, ses, tek (harf oyunu: tek sözcük), en, cok (harf sayısı) }. Yeterince yoksa koşul gevşer */
   function havuz(L, dil, d, o) {
-    const uy = function (x) { return (!o.resim || x.r) && (!o.tek || Array.from(x.s).every(function (c) { return ALF[dil].indexOf(c) >= 0; })) && (!o.en || Array.from(x.s).length >= o.en) && (!o.cok || Array.from(x.s).length <= o.cok); }, sesli = function (x) { return !!Kaynak.ses(x.h); };
+    const uy = function (x) { return (!o.resim || net(x.r)) && (!o.tek || Array.from(x.s).every(function (c) { return ALF[dil].indexOf(c) >= 0; })) && (!o.en || Array.from(x.s).length >= o.en) && (!o.cok || Array.from(x.s).length <= o.cok); }, sesli = function (x) { return !!Kaynak.ses(x.h); };
     let A = L.filter(uy), B = A.filter(function (x) { return DUZ[d].indexOf(x.k) >= 0; }); if (B.length < 30) B = A; const S = B.filter(sesli); if (o.ses) return S.length >= 12 ? S : A.filter(sesli); return S.length >= 40 ? S : B;
   }
   /* anlamları ya da yazılışları birbirine karışmayan n sözcük */
@@ -53,5 +56,5 @@ const OY = (function () {
     K.dis = { kutu: K, basla: basla, kapat: function () { sil(); document.removeEventListener('keydown', tus); }, geri: function () { if (!oyunda && kok.querySelector('.duzey')) return false; giris(); return true; } };
     giris(); return K;
   }
-  return { h: h, kar: kar, rast: rast, bekle: bekle, ALF: ALF, LAT: LAT, sozcukler: sozcukler, havuz: havuz, ayri: ayri, cal: cal, klavye: klavye, kutu: kutu };
+  return { h: h, kar: kar, rast: rast, bekle: bekle, ALF: ALF, LAT: LAT, sozcukler: sozcukler, havuz: havuz, net: net, ayri: ayri, cal: cal, klavye: klavye, kutu: kutu };
 })();

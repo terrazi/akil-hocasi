@@ -46,6 +46,8 @@ jobs:
           arch: x86_64
           target: google_apis
           disable-animations: true
+          ram-size: 3072M
+          heap-size: 512M   # varsayılan 16 MB: sanal cihazın kendi sistemi bellekten çöküyordu (26.12 15:17)
           script: python3 kabuk/deneme/android.py cikti/dil-deneme.apk goruntu
       - uses: actions/upload-artifact@v4
         if: always()
