@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ad">Gürcüce ve İngilizce</string>
+    <color name="zemin">#F6F3EC</color>
+    <style name="Tema" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/zemin</item>
+        <item name="android:statusBarColor">@color/zemin</item>
+        <item name="android:navigationBarColor">#22303F</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>

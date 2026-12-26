@@ -3,7 +3,7 @@
 const Depo = (function () {
   const ON = 'dilprog_', bellek = {};
   function oku(k) { if (k in bellek) return bellek[k]; let v; try { v = JSON.parse(localStorage.getItem(ON + k)); } catch (e) { } if (v == null) v = undefined; return bellek[k] = v; }
-  function koy(k, v) { bellek[k] = v; try { if (v === undefined) localStorage.removeItem(ON + k); else localStorage.setItem(ON + k, JSON.stringify(v)); return true; } catch (e) { return false; } }
+  function koy(k, v) { bellek[k] = v; Kabuk.degisti(); try { if (v === undefined) localStorage.removeItem(ON + k); else localStorage.setItem(ON + k, JSON.stringify(v)); return true; } catch (e) { return false; } }
   let P = oku('profiller') || { secili: null, liste: [] };
   const sakla = function () { koy('profiller', P); }, bul = function (id) { return P.liste.find(function (p) { return p.id === id; }); };
   const ad = function (id, k) { return 'p' + id + '_' + k; };

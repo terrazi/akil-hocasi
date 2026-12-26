@@ -74,6 +74,7 @@ function Panel(kok, o) {
     const bil = function (t, c) { y.textContent = t; y.className = 'pbil ' + (c || ''); };
     a.onclick = async function () {
       Sure.yaz(); const m = JSON.stringify(Yedek.al()), z = new Date(Date.now()), ik = function (x) { return String(x).padStart(2, '0'); }, ad = 'dil-programi-yedek-' + z.getFullYear() + '-' + ik(z.getMonth() + 1) + '-' + ik(z.getDate()) + '.json'; Panel.sonYedek = m;
+      if (Kabuk.ad) { const d = await Kabuk.dosya(ad, m); bil(d === 'tamam' ? 'Yedek kaydedildi: ' + ad : d === 'vazgec' ? 'Yedek alınmadı.' : 'Yedek kaydedilemedi. Başka bir yer seçip yeniden dene.', d === 'tamam' ? 'iyi' : d === 'hata' ? 'kotu' : ''); return; }
       try { const D = new File([m], ad, { type: 'application/json' }); if (matchMedia('(pointer:coarse)').matches && navigator.canShare && navigator.canShare({ files: [D] })) { await navigator.share({ files: [D] }); bil('Yedek hazır: ' + ad, 'iyi'); return; } } catch (x) { if (x && x.name === 'AbortError') { bil('Yedek alınmadı.'); return; } }
       const u = URL.createObjectURL(new Blob([m], { type: 'application/json' })), b = h('a', { href: u, download: ad }, document.body); b.click(); b.remove(); setTimeout(function () { URL.revokeObjectURL(u); }, 30000); bil('Yedek indirildi: ' + ad, 'iyi');
     };

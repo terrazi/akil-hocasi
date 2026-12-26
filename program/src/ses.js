@@ -30,7 +30,8 @@ const Ses = (function () {
   /* ses öğesiyle çalar; çalınamazsa null */
   async function oynat(b64, hiz, no) {
     try {
-      const o = oge = new Audio(yolMu(b64) ? b64 : 'data:audio/mpeg;base64,' + b64); o.preservesPitch = o.webkitPreservesPitch = true; o.playbackRate = hiz; await o.play(); if (no !== sira) { o.pause(); return true; }
+      let y = yolMu(b64) ? b64 : 'data:audio/mpeg;base64,' + b64; if (Kabuk.ad === 'iphone' && yolMu(b64)) { y = URL.createObjectURL(await (await fetch(b64)).blob()); setTimeout(URL.revokeObjectURL, 60000, y); if (no !== sira) return true; }   /* iPhone ses öğesi uygulama içi adresleri güvenilir açmıyor */
+      const o = oge = new Audio(y); o.preservesPitch = o.webkitPreservesPitch = true; o.playbackRate = hiz; await o.play(); if (no !== sira) { o.pause(); return true; }
       return await new Promise(function (r) { o.onended = o.onpause = o.onerror = function () { r(true); }; });
     } catch (e) { return no !== sira ? true : null; }
   }

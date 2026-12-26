@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- İnternet izni yok: program yalnız paketin içindeki dosyalarla çalışır.
+     configChanges: ekran dönünce, yazı boyu ya da dil değişince sayfa baştan yüklenmez (API 24 sonrası eklenen density, colorMode, grammaticalGender, fontWeightAdjustment derle.sh içinde eklenir: buradaki derleyici adlarını tanımıyor). -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.dilprogrami.app">
+    <application android:allowBackup="true" android:icon="@mipmap/ic_launcher" android:label="@string/ad" android:supportsRtl="false" android:theme="@style/Tema" android:largeHeap="true">
+        <activity android:name=".MainActivity" android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|layoutDirection|fontScale" android:exported="true" android:launchMode="singleTask" android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>
