@@ -5,6 +5,11 @@ Y=os.path.dirname(os.path.abspath(__file__)); P='com.dilprogrami.app'; apk,G=sys
 def adb(*a,sn=300): r=subprocess.run(['adb',*a],capture_output=True,text=True,timeout=sn); return (r.stdout+r.stderr).strip()
 api=adb('shell','getprop','ro.build.version.sdk'); wv=adb('shell','dumpsys','webviewupdate'); print('Android',api,re.findall(r'Current WebView package.*',wv)); print(adb('install','-r',apk))
 adb('logcat','-c')
+def olay():   # bağlantı koparsa neden: çökme, sistemin kapatması ya da yalnız hata ayıklama köprüsü
+    T=adb('logcat','-d','-b','crash')[-2500:]; E=[x for x in adb('logcat','-d','-b','events').split('\n') if re.search(r'am_(proc_died|kill|crash|anr|low_memory|proc_start)|killinfo',x) and (P in x or 'webview' in x or 'lmk' in x or 'killinfo' in x)][-25:]; L=[x for x in adb('logcat','-d').split('\n') if re.search(r'lowmemorykiller|chromium|Zygote.*exited|libprocessgroup|adbd|'+re.escape(P),x)][-60:]
+    return 'süreç '+(adb('shell','pidof',P) or 'YOK')+'\nÇÖKME '+T+'\nOLAY '+'\n'.join(E)+'\nGÜNLÜK '+'\n'.join(L)+'\nBELLEK '+adb('shell','cat','/proc/meminfo')[:220]
+def kop(t,h,b): print('KOPTU',h); o=olay(); print(o,flush=True); print(('::error title=Android '+api+' koptu::'+str(h)+' | '+o[:3300]).replace('%','%25').replace('\r','').replace('\n','%0A'),flush=True); sys.__excepthook__(t,h,b)
+sys.excepthook=kop
 def cek(ad): open(f'{G}/{ad}.png','wb').write(subprocess.run(['adb','exec-out','screencap','-p'],capture_output=True).stdout); gunluk(f'{G}/{ad}.png',ad,420)
 def ac():
     print(adb('shell','am','start','-W','-n',P+'/.MainActivity')[-200:]); t=time.time()

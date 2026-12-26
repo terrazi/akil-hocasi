@@ -64,7 +64,7 @@ def harita(l,k):   # düzeyin haritası + genişletme dosyalarının haritaları
     return {t:h for t,h in H.items() if dosya(h)}
 # Diyaloglar: dizin + diyalog başına veri
 def diyaloglar(l):
-    sys.path[:0]=[D+'okuma',D+'diyalog']; from veri import coz; import dveri; B=[];md=lambda t:hashlib.md5(t.encode()).hexdigest(); tem=lambda w:re.sub(r'[.,!?“”";:…]','',w); say={}
+    sys.path[:0]=[D+'okuma',D+'diyalog']; from veri import coz; import dveri,yuz; B=[];md=lambda t:hashlib.md5(t.encode()).hexdigest(); tem=lambda w:re.sub(r'[.,!?“”";:…]','',w); say={}
     ozel=dveri.KA if l=='ka' else dveri.EN; KL={x.split('=')[0].strip():x.split('=',1)[1].strip() for x in R(f'diyalog/metin/{l}_kalip.txt').replace('\n',';').split(';') if '=' in x}
     X=[(ozel['resim'],ozel['sev'],ozel['baslik'],ozel['btr'],[[a,b[0],str(b[1])] for a,b in ozel['k'].items()],[(k,' '.join(x[0] for x in coz(m)),t) for k,m,t in ozel['c']],{**KL,**ozel['o']})]
     for f in sorted(glob.glob(D+f'diyalog/metin/{l}_[0-9]*.txt')):
@@ -78,7 +78,7 @@ def diyaloglar(l):
         say[r]=say.get(r,0)+1; i=r+('' if say[r]==1 else '-2'); no={a[0]:n for n,a in enumerate(k)}; C=[[no[a],m,t,md(l+m+k[no[a]][2])] for a,m,t in c]
         for x in C: assert dosya(x[3]),(i,x)
         W={w for x in C for w in tem(x[1]).split()}; T=' '.join(tem(x[1]) for x in C).lower()
-        B.append(dict(id=i,sev=sev,ad=ad,tr=tr,r='kesif/'+r,k=[[a[0],a[1]] for a in k],c=C,s={w:md(l+w+'.None') for w in sorted(W) if dosya(md(l+w+'.None'))},o={a:b for a,b in o.items() if a.lower() in T}))
+        B.append(dict(id=i,sev=sev,ad=ad,tr=tr,r='kesif/'+r,k=[[a[0],a[1],y] for a,y in zip(k,yuz.yuz(l,i,k))],c=C,s={w:md(l+w+'.None') for w in sorted(W) if dosya(md(l+w+'.None'))},o={a:b for a,b in o.items() if a.lower() in T}))
     DS=['A1','A2','B1','B2']; B.sort(key=lambda x:(DS.index(x['sev']),sira.get(x['id'].replace('-2',''),999))); return B
 # Cümle Diz: derslerdeki 3–10 sözcüklük, sesi olan cümleler. [cümle, Türkçe, ses, küçük harfli ilk taş]
 def cumleler(l):
@@ -198,7 +198,7 @@ elif KIP=='klasor':
     shutil.rmtree(C+'veri',ignore_errors=True); os.makedirs(C+'veri'); RE=set('foto/'+x for x in YUZ+BOL+['balon-mavi','balon-sari','saat-kadran'])|SIMGELER(); SES=set()
     V=lambda ad,o: open(C+f'veri/{ad}.js','w',encoding='utf8').write(f'VERI({J(ad)},{J(o)})')
     for l in('ka','en'):
-        V('dizin_'+l,dizin(l)); V('sozluk_'+l,Y(f'program/veri/sozluk_{l}.json')); s=soz(l); V('soz_'+l,s); SES|=set(s['ses'].values()); B=diyaloglar(l); V('diyalog_'+l,[[x['id'],x['sev'],x['ad'],x['tr'],len(x['k'])] for x in B]); [V(f'diy_{l}_{x["id"]}',x) for x in B]; RE|={x['r'] for x in B}; SES|={h for x in B for h in [y[3] for y in x['c']]+list(x['s'].values())}; print(l,'diyalog',len(B)); q=cumleler(l); V('cumle_'+l,q); print(l,'cümle',{k:len(v) for k,v in q.items()}); X4=sozluk4(l); V('sozluk4_'+l,X4); RE|={x[3] for x in X4['M'] if x[3]}; SES|={x[4] for x in X4['M'] if x[4]}|{c[2] for x in X4['M'] for c in x[6]}; RE|={x[2] for x in s['oyun']}|({x[2] for q in s.get('ornek',{}).values() for x in q})
+        V('dizin_'+l,dizin(l)); V('sozluk_'+l,Y(f'program/veri/sozluk_{l}.json')); s=soz(l); V('soz_'+l,s); SES|=set(s['ses'].values()); B=diyaloglar(l); V('diyalog_'+l,[[x['id'],x['sev'],x['ad'],x['tr'],len(x['k'])] for x in B]); [V(f'diy_{l}_{x["id"]}',x) for x in B]; RE|={x['r'] for x in B}|{k[2] for x in B for k in x['k'] if k[2][:5]=='foto/'}; SES|={h for x in B for h in [y[3] for y in x['c']]+list(x['s'].values())}; print(l,'diyalog',len(B)); q=cumleler(l); V('cumle_'+l,q); print(l,'cümle',{k:len(v) for k,v in q.items()}); X4=sozluk4(l); V('sozluk4_'+l,X4); RE|={x[3] for x in X4['M'] if x[3]}; SES|={x[4] for x in X4['M'] if x[4]}|{c[2] for x in X4['M'] for c in x[6]}; RE|={x[2] for x in s['oyun']}|({x[2] for q in s.get('ornek',{}).values() for x in q})
         for k in DZ: h=harita(l,k); V(f'ses_{l}_{k}',h); SES|=set(h.values())
         AN=anlatim(l)
         for f in glob.glob(D+f'program/veri/ders/{l}_*.json'): U=RESIMLE(AN(json.load(open(f))),X4); V(os.path.basename(f)[:-5],U); RE|=set(resimler(U))
@@ -254,7 +254,7 @@ else:
                 for w,t,a in q: RE.add(a); s['ses'][w]=hashlib.md5(('ka'+w+'.None').encode()).hexdigest()
             for i,h in enumerate(HARF): SES['harf%02d'%i]=D+f'ders_ses/harf/{h}_ses.mp3'
         RE|={x[2] for x in s['oyun']}; [SES.setdefault(h,h) for h in s['ses'].values()]; V('soz_'+l,s)
-        B=diyaloglar(l); orn=B[:1]+[x for x in B if x['id'] in('se-pazar','se-kafe','ev-mutfak')][:3]; V('diyalog_'+l,[[x['id'],x['sev'],x['ad'],x['tr'],len(x['k'])] for x in B]); [V(f'diy_{l}_{x["id"]}',x) for x in orn]; RE|={x['r'] for x in orn}; [SES.setdefault(h,h) for x in orn for h in [y[3] for y in x['c']]+list(x['s'].values())]; KUC.update(x['r'][6:] for x in B)
+        B=diyaloglar(l); orn=B[:1]+[x for x in B if x['id'] in('se-pazar','se-kafe','ev-mutfak')][:3]; V('diyalog_'+l,[[x['id'],x['sev'],x['ad'],x['tr'],len(x['k'])] for x in B]); [V(f'diy_{l}_{x["id"]}',x) for x in orn]; RE|={x['r'] for x in orn}|{k[2] for x in orn for k in x['k'] if k[2][:5]=='foto/'}; [SES.setdefault(h,h) for x in orn for h in [y[3] for y in x['c']]+list(x['s'].values())]; KUC.update(x['r'][6:] for x in B)
         import random; random.seed(5); q={'a1':[],'a2':[]}
         for k in q:
             H=cumleler(l).get(k,[])

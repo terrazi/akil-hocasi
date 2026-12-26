@@ -25,7 +25,7 @@ for f in sorted(glob.glob(D+'gorsel/gelen/V??.*')):
     if len(K)!=9: sys.exit(f'{f}: {len(K)} daire')
     for x0,y0,w,h,al in K:
         n+=1; m=min(w,h); assert abs(w/h-1)<.02 and abs(al/(np.pi*w*h/4)-1)<.02,(f,n,w,h,al)
-        q=cv2.resize(cv2.cvtColor(p[y0+(h-m)//2:y0+(h-m)//2+m,x0+(w-m)//2:x0+(w-m)//2+m,:3],cv2.COLOR_RGB2BGR),(B,B),interpolation=cv2.INTER_AREA)
+        q=cv2.resize(cv2.cvtColor(p[y0+(h-m)//2:y0+(h-m)//2+m,x0+(w-m)//2:x0+(w-m)//2+m,:3],cv2.COLOR_RGB2BGR),(B,B),interpolation=cv2.INTER_AREA if m>=B else cv2.INTER_CUBIC)
         cv2.imwrite(D+f'gorsel/kaynak/art/foto/yuz-{n:02d}.webp',np.dstack([q,M]),[cv2.IMWRITE_WEBP_QUALITY,90]); T.append(q)
 print(n,'yüz'); k=[cv2.resize(t,(48,48),interpolation=cv2.INTER_AREA).astype(int) for t in T]
 print('en benzer çiftler',sorted((round(float(np.abs(k[a]-k[b]).mean()),1),a+1,b+1) for a in range(n) for b in range(a))[:8])
