@@ -20,8 +20,10 @@ def dizin():
     return V
 def cevir():
     if not os.path.exists('/tmp/pakla'): subprocess.run(['gcc','-O3','-march=native','-DKISA=28000','-DUZUN=22000','-o','/tmp/pakla',D+'kabuk/ses/pakla.c','-lopus','-lmpg123','-lm'],check=True)
-    G,V=gereken(),dizin(); L=[k for k in G if k not in V]; print('gereken',len(G),'çevrilecek',len(L),flush=True)
+    G,V=gereken(),dizin(); yf=D+'kabuk/ses/yenile.txt'; YN={(l.split()[0],int(l.split()[1])) for l in open(yf) if l.strip()} if os.path.exists(yf) else set(); L=[k for k in G if k not in V or k in YN];   # onarılan sesin karması aynı kalır: yeniden çevrilip sona eklenir, dizinde son kayıt geçerlidir
+    print('gereken',len(G),'çevrilecek',len(L),flush=True)
     if L: open('/tmp/pak_liste','w').write(''.join(f'{h} {n} {G[(h,n)]}\n' for h,n in L)); subprocess.run(['nice','-n','15','/tmp/pakla',O,'/tmp/pak_liste'],check=True)
+    if YN: os.remove(yf)
 def paket(h):
     os.makedirs(h,exist_ok=True); G,V=gereken(),dizin(); e=[k for k in G if k not in V]; K=sorted((k for k in G if k in V),key=lambda k:(bytes.fromhex(k[0]),k[1])); y=0; R=[]
     with open(O,'rb') as f,open(h+'/ses.pak','wb') as p:
