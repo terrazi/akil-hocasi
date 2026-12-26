@@ -1,0 +1,292 @@
+@ 1
+tablo: Bir olay, üç giysi|Dizi;Yapan;Nesne|1: kırıyor;{ბიჭი};{ქილას}|2: kırdı;{ბიჭმა};{ქილა}|3: kırmış;{ბიჭს};{ქილა}
+tablo: Öznenin üç aday tanığı|Ölçüt;Zayıf yanı|ek;diziden diziye değişir|kişi işareti;{გაუტეხია} yapanı nesne gibi gösterir|anlam;her fiilde “yapan” yoktur
+anlat: Aynı soru, bu kez pastayla. İki öğrenci iki ayrı kanıt getiriyor:
+kon: მასწავლებელი: „ნინოს ნამცხვარი შეუჭამია.“ ვინ არის აქ მთავარი? = “Nino pastayı yemiş.” Burada asıl kişi kim?
+kon: ქეთი: ნამცხვარი. ის სახელობითშია. = Pasta. O yalın durumda.
+kon: ლუკა: ნინო! კუჭი მას სტკივა და არა ნამცხვარს! = Nino! Karnı ağrıyan o, pasta değil!
+kon: მასწავლებელი: კარგი საბუთია, მაგრამ ექიმისთვის. = İyi bir kanıt, ama hekim için.
+kon: ლუკა: მაშ, გრამატიკოსს რა უნდა? = Dilbilgici ne ister o zaman?
+kon: მასწავლებელი: მეორე ზმნა: „შეუჭამია და დაუძინია.“ ვის დაუძინია? = İkinci bir fiil: “Yemiş ve uyumuş.” Kim uyumuş?
+kon: ქეთი: ... ნინოს. ნამცხვარს არ სძინავს. = ... Nino. Pasta uyumaz.
+kon: მასწავლებელი: აი, ახლა ეს გრამატიკაა. = İşte, şimdi bu dilbilgisi.
+anlat: Lukaʼnın kanıtı yaşamdan, öğretmeninki dizimden gelir. İkisi aynı kişiyi bulsa da bilimde yol da sonuç kadar önemlidir.
+yanlis: {ნინო ნამცხვარი შეუჭამია.}|{ნინოს ნამცხვარი შეუჭამია.}|3. dizi: yapan {-ს}
+yanlis: {ნინოს ნამცხვარს შეუჭამია.}|{ნინოს ნამცხვარი შეუჭამია.}|3. dizi: nesne yalın
+soz: ნამცხვარი = pasta, kek
+soz: მთავარი = asıl, ana
+soz: კუჭი = mide
+soz: სტკივა = (onun …i) ağrıyor
+soz: შეუჭამია = yemiş
+soz: დაუძინია = uyumuş
+soz: გრამატიკოსი = dilbilgici
+orn: თურმე ბავშვს მთელი ნამცხვარი შეუჭამია. = Meğer çocuk bütün pastayı yemiş.
+orn: ბებიას თავი სტკივა. = Ninemin başı ağrıyor.
+orn: მთავარი კითხვა ეს არის. = Asıl soru bu.
+[dene]
+sec|Öğretmenin deneyi nedir?|“ve” ile ikinci bir fiil bağlayıp gizli kişiyi sormak|Pastayı saymak;Ninoʼya sormak;Ekleri silmek|{შეუჭამია და დაუძინია}
+sec|{თურმე ბებია___ დაუძინია.}|{ს}|{მ};{ი};{თი}|3. dizi
+[test]
+esle|Diziyi yapanın biçimiyle eşleştir.|1. dizi={ბიჭი};2. dizi={ბიჭმა};3. dizi={ბიჭს};nesne, 2. dizi={ქილა}||Üç giysi
+sirala|“Meğer çocuk pastayı yemiş.”|{თურმე ბავშვს ნამცხვარი შეუჭამია.}|{ბავშვმა}|yapan {-ს}
+sec|“Başım ağrıyor.”|{თავი მტკივა.}|{თავს ვტკივარ.};{თავმა მტკივა.};{თავი ვტკივი.}|ağrıyan yalın
+
+@ 2
+tablo: Suç kimde?|Fiil;Kimde?|{გავტეხე};bende|{გატყდა};hiç kimsede|{გამიტყდა};bende, istemeden|{გამატეხინეს};yaptıranlarda
+tablo: Başıma gelenler|Fiil;Türkçe|{დამავიწყდა};unuttum|{დამეკარგა};kaybettim|{დამივარდა};elimden düştü|{გამიცივდა};(benimki) soğudu
+anlat: Telefon onarım dükkânı. Görevli dilbilgisini iyi biliyor:
+kon: თანამშრომელი: ტელეფონს რა დაემართა? = Telefona ne oldu?
+kon: კლიენტი: გატყდა. = Kırıldı.
+kon: თანამშრომელი: თავისით? = Kendi kendine mi?
+kon: კლიენტი: ... დამივარდა. = ... Elimden düştü.
+kon: თანამშრომელი: საიდან? = Nereden?
+kon: კლიენტი: აივნიდან. = Balkondan.
+kon: თანამშრომელი: დაგივარდათ თუ გადააგდეთ? = Elinizden mi düştü, attınız mı?
+kon: კლიენტი: უფროსმა დარეკა. = Şefim aradı.
+kon: თანამშრომელი: გასაგებია. ვწერ: „გადააგდებინეს.“ = Anlaşıldı. Yazıyorum: “Attırdılar.”
+anlat: Müşteri adım adım sorumluluğa yaklaşır: {გატყდა → დამივარდა}. Son basamağı görevli kurar; ettirgen fiil suçu şefe verir. Fiiller mahkeme gibi çalışır.
+yanlis: {მე სახელი დავივიწყე უცებ.} (istemeden)|{სახელი უცებ დამავიწყდა.}|istemeden: {დამ-}
+yanlis: {ტელეფონს დამივარდა.}|{ტელეფონი დამივარდა.}|düşen yalın
+soz: დაემართა = başına geldi
+soz: დამივარდა = elimden düştü
+soz: გადააგდო = attı (fırlattı)
+soz: გადააგდებინეს = attırdılar
+soz: თანამშრომელი = görevli, çalışan
+soz: კლიენტი = müşteri
+soz: გასაგებია = anlaşıldı
+soz: აივანი = balkon
+orn: რა დაგემართა? = Sana ne oldu?
+orn: გასაღები დამეკარგა. = Anahtarımı kaybettim.
+orn: ჩაი გამიცივდა. = Çayım soğudu.
+[dene]
+sec|{დამივარდა} neyi söyler?|İstemedim, ama benim elimden oldu.|Bilerek attım.;Hiç düşmedi.;Başkası düşürdü.|{მი-}
+sec|“Anahtarımı kaybettim.” (istemeden)|{გასაღები დამეკარგა.}|{გასაღები დაიკარგავს.};{გასაღებს დავეკარგე.};{გასაღებმა დამკარგა.}|{დამ-}
+[test]
+esle|Fiili suçluyla eşleştir.|{გავტეხე}=ben, bilerek;{გამიტყდა}=ben, istemeden;{გატყდა}=kimse;{გამატეხინეს}=yaptıranlar||Kimin suçu?
+sirala|“Çayım soğudu, bağışlayın.”|{ჩაი გამიცივდა, მაპატიეთ.}|{ჩაის}|{გამიცივდა}
+dinle|{რა დაგემართა?}|Sana ne oldu?|Ne dedin?;Ne düşürdün?;Neredeydin?|{დაემართა}
+
+@ 3
+tablo: Eylem öteye geçiyor mu?|{გარდამავალი};{გარდაუვალი}|{აშენებს};{მიდის}|{კითხულობს};{ზის}|{ტეხს};{ტყდება}
+tablo: {მართვა} nerede?|Alan;Anlamı|dilbilgisi;fiilin adı yönetmesi|yol;araç kullanma|kurum;yönetim
+anlat: Bir trafik polisi, direksiyonda bir dilbilimci. {მართვა} sözcüğü araya giriyor:
+kon: პოლიციელი: მართვის მოწმობა, თუ შეიძლება. = Sürücü belgesi lütfen.
+kon: ენათმეცნიერი: რისი მართვის? ზმნის თუ მანქანის? = Neyi yönetme belgesi? Fiili mi, arabayı mı?
+kon: პოლიციელი: მანქანის. = Arabayı.
+kon: ენათმეცნიერი: ინებეთ. ზმნისა სახლში დამრჩა. = Buyurun. Fiilinki evde kalmış.
+kon: პოლიციელი: წითელზე გაიარეთ. = Kırmızıda geçtiniz.
+kon: ენათმეცნიერი: მე არ გამივლია. მანქანამ გაიარა. = Ben geçmedim. Araba geçti.
+kon: პოლიციელი: კარგი. ჯარიმას მანქანა გადაიხდის. = Peki. Cezayı araba öder.
+kon: ენათმეცნიერი: ... გავიარე. = ... Geçtim.
+anlat: Dilbilimci özneyi arabaya devreder; polis cezayı da aynı özneye yazar. Özne seçmenin bedeli vardır: Üç sözcük sonra birinci kişi geri gelir.
+yanlis: {მანქანა წითელზე გაიარა.}|{მანქანამ წითელზე გაიარა.}|{გაიარა}: yapan {-მ}
+yanlis: {ჯარიმა მანქანა გადაიხდის.}|{ჯარიმას მანქანა გადაიხდის.}|gelecekte nesne {-ს}
+soz: ენათმეცნიერი = dilbilimci
+soz: მოწმობა = belge
+soz: ჯარიმა = para cezası
+soz: გადაიხდის = ödeyecek
+soz: პოლიციელი = polis
+soz: ინებეთ = buyurun (nazik)
+soz: მართვის მოწმობა = sürücü belgesi
+soz: ტყდება = kırılıyor
+orn: ჯარიმა უკვე გადავიხადე. = Cezayı ödedim bile.
+orn: მართვის მოწმობა სად გაქვთ? = Sürücü belgeniz nerede?
+orn: ყინული ადვილად ტყდება. = Buz kolay kırılır.
+[dene]
+sec|Dilbilimci son sözünde neden “geçtim” der?|Suçu arabaya verince ceza da arabaya kalır, oyun biter.|Polis arabayı alır.;Belgesini bulur.;Işık yeşile döner.|özne seçimi
+sec|Hangisi geçişsizdir?|{ზის}|{აშენებს};{კითხულობს};{ტეხს}|nesnesiz
+[test]
+esle|Geçişliyi geçişsiziyle eşleştir.|{ტეხს}={ტყდება};{აშენებს}={შენდება};{აღებს}={იღება};{აქრობს}={ქრება}||İki ses
+sirala|“Cezayı dün ödedim.”|{ჯარიმა გუშინ გადავიხადე.}|{ჯარიმას}|geçmişte nesne yalın
+sec|“Buyurun” (nazikçe uzatırken)|{ინებეთ}|{იარეთ};{იცინეთ};{ინანეთ}|nazik
+
+@ 4
+tablo: Bir varsayımı sınamak|Adım;Örnek|bağla;{გატეხა და გაიქცა}|gizli kişiyi sor;{ვინ გაიქცა?}|yanıtla;{ბიჭი}
+tablo: Komşu iki soru|Soru;Yanıt|{რომელი სახელია სახელობითში?};{ქილა}|{ვინ მოქმედებს?};{ბიჭი}
+anlat: Ertesi duruşma. Bu kez tanık sandalyesinde kavanozun kendisi var:
+kon: მოსამართლე: მოწმე ქილა, რა მოხდა? = Tanık kavanoz, ne oldu?
+kon: ქილა: მე სახელობითში ვიდექი, ბატონო მოსამართლე. = Ben yalın durumda duruyordum, sayın yargıç.
+kon: მოსამართლე: და მერე? = Ya sonra?
+kon: ქილა: მერე მომავალი დრო მოვიდა და მიცემითში გადამიყვანეს. = Sonra gelecek zaman geldi, beni verme durumuna geçirdiler.
+kon: მოსამართლე: გეტკინათ? = Canınız yandı mı?
+kon: ქილა: მხოლოდ ნამყოში. = Yalnız geçmişte.
+kon: მოსამართლე: ვის ადანაშაულებთ? = Kimi suçluyorsunuz?
+kon: ქილა: დაბოლოებებს. = Ekleri.
+anlat: Şaka doğrudur: {ქილას გატეხს} (kavanozu kıracak), {ქილა გატეხა} (kavanozu kırdı). Kavanoz yerinden kımıldamaz; zaman değişince eki değişir.
+yanlis: {ბიჭი ქილა გატეხს.}|{ბიჭი ქილას გატეხს.}|gelecekte nesne {-ს}
+yanlis: {ის ბიჭი ადანაშაულებს.} (oğlanı)|{ის ბიჭს ადანაშაულებს.}|suçlanan {-ს}
+soz: მოწმე = tanık
+soz: ნამყო = geçmiş zaman
+soz: მომავალი დრო = gelecek zaman
+soz: ადანაშაულებს = suçluyor
+soz: ვიდექი = (ayakta) duruyordum
+soz: მოქმედებს = eyliyor, davranıyor
+soz: გადამიყვანეს = beni (başka yere) geçirdiler
+orn: მე არავის ვადანაშაულებ. = Ben kimseyi suçlamıyorum.
+orn: მოწმემ სიმართლე თქვა. = Tanık doğruyu söyledi.
+orn: ფანჯარასთან ვიდექი. = Pencerenin yanında duruyordum.
+[dene]
+sec|Kavanozun eki ne zaman değişir?|Fiilin zamanı değişince|Kavanoz kırılınca;Oğlan kaçınca;Yargıç sorunca|{ქილას – ქილა}
+sec|{___ სიმართლე თქვა.}|{მოწმემ}|{მოწმე};{მოწმეს};{მოწმის}|söyleyen {-მ}
+[test]
+sirala|“Ben kimseyi suçlamıyorum.”|{მე არავის ვადანაშაულებ.}|{არავინ}|suçlanan {-ს}
+esle|Soruyu yanıtıyla eşleştir.|{ვინ გატეხა?}={ბიჭმა};{რა გატეხა?}={ქილა};{ვის გაუტეხია?}={ბიჭს};{რას გატეხს?}={ქილას}||Soru sözcüğü eki ele verir
+dinle|{ფანჯარასთან ვიდექი.}|Pencerenin yanında duruyordum.|Pencereyi açıyordum.;Pencereden düştüm.;Pencerede kim var?|{ვიდექი}
+
+@ 5
+tablo: Dört ağız|Kişi;Fiil|{გია};{გატყდა}|{ლევანი};{თურმე გაუტეხია}|{ნუცა};{გამიტყდა}|{ბებია};{გაგვიტყდა}
+tablo: İki harfin ağırlığı|İki harfsiz;İki harfle|{გატყდა};{გამიტყდა}|{დაიკარგა};{დამეკარგა}
+anlat: Yirmi yıl geçti. En küçük, en zor fiili öğreten kişi oldu (bu ders için yazıldı):
+oku: ოცი წლის შემდეგ ნუცა უნივერსიტეტში ზმნებს ასწავლის. მაგიდაზე ლურჯი ქილა უდგას. = Yirmi yıl sonra Nutsa üniversitede fiilleri öğretiyor. Masasında mavi bir kavanoz duruyor.
+oku: „რატომ გაქვთ გატეხილი ქილა?“ ეკითხებიან სტუდენტები. = “Neden kırık bir kavanozunuz var?” diye soruyor öğrenciler.
+oku: „გატეხილი არ არის. შეწებებულია,“ პასუხობს ის. „ეს სხვა ზმნაა.“ = “Kırık değil. Yapıştırılmış,” diye yanıtlıyor. “Bu başka bir fiil.”
+oku: ერთ დღეს სტუდენტმა ჭიქა გატეხა და სწრაფად თქვა: „გატყდა!“ = Bir gün bir öğrenci bardağı kırdı ve hemen dedi: “Kırıldı!”
+oku: ნუცამ ცოცხი მიაწოდა. „ორი ასო აკლია,“ უთხრა. = Nutsa ona süpürgeyi uzattı. “İki harf eksik,” dedi.
+oku: სტუდენტი დაფიქრდა. „... გამიტყდა.“ = Öğrenci düşündü. “... Elimde kırıldı.”
+oku: „ახლა ერთად დავგავოთ,“ თქვა ნუცამ. = “Şimdi birlikte süpürelim,” dedi Nutsa.
+anlat: Eksik iki harf {მი}ʼdir: “benim elimde”. Nutsa ninesinin iki hareketini de yineler: Önce fiili düzeltir, sonra çoğula geçer ({დავგავოთ}: süpürelim).
+yanlis: {სტუდენტმა ჭიქა გაუტყდა.}|{სტუდენტს ჭიქა გაუტყდა.}|elinde kırılan kişi {-ს}
+yanlis: {ქილა შეწებებულია არის.}|{ქილა შეწებებულია.}|{-ა} zaten “-dir”
+soz: გატეხილი = kırık
+soz: შეწებებული = yapıştırılmış
+soz: მიაწოდა = (ona) uzattı
+soz: აკლია = eksik
+soz: დავგავოთ = süpürelim
+soz: ასწავლის = öğretiyor
+soz: ასო = harf
+orn: წვნიანს მარილი აკლია. = Çorbanın tuzu eksik.
+orn: იატაკი ერთად დავგავოთ. = Yeri birlikte süpürelim.
+orn: გატეხილი სარკე გადააგდე. = Kırık aynayı at.
+[dene]
+sec|Nutsaʼya göre eksik iki harf neyi ekler?|sorumluluğu|zamanı;çoğulu;soruyu|{მი}
+sec|“Kırık” ile “yapıştırılmış” farkı onun için nedir?|Birinde kaza, ötekinde emek vardır.|İkisi aynıdır.;Biri eski, biri yenidir.;Biri camdandır.|başka bir fiil
+[test]
+sirala|“Çorbanın tuzu eksik.”|{წვნიანს მარილი აკლია.}|{მარილს}|eksik olan yalın
+esle|Kişiyi fiiliyle eşleştir.|{გია}={გატყდა};{ლევანი}={გაუტეხია};{ნუცა}={გამიტყდა};{ბებია}={გაგვიტყდა}||Dört ahlak
+sec|{___ ჭიქა გაუტყდა.}|{ბავშვს}|{ბავშვმა};{ბავშვი};{ბავშვით}|elinde kırılan
+
+@ 6
+tablo: İki yöntem, iki soru|Betimlemek;Köken aramak|{როგორ მუშაობს?};{საიდან მოდის?}|{აკაკი შანიძე};{არნოლდ ჩიქობავა}
+tablo: {-მა} kuramı zorluyor|Cümle;Nesne?|{ბიჭმა ქილა გატეხა.};var|{ბიჭმა იცინა.};yok|{ბიჭი წავიდა.};yok, ek de yok
+kultur: Bir sözlük kaç kez başlar? Kutaisili Kita Çhenkeli 1920ʼlerde ülkesine dönemeyince Hamburgʼda Gürcüce dersi verdi. Hazırladığı dil kitabının bütün malzemesi, kitaplığıyla birlikte 1943 bombardımanında yandı! Zürihʼte her şeye baştan başladı ve 1958ʼde ünlü dilbilgisi kitabını çıkardı. 1963ʼte öldüğünde büyük Gürcüce–Almanca sözlüğü yarımdı; onu çalışma arkadaşları Lea Flury, Yolanda Marchev ve Ruth Neukomm tamamladı. Üç ciltlik yapıt bugün de başvuru kaynağıdır.
+anlat: Yarım kalmış bir sözlüğün başında iki kişi (konuşma ve kişiler düşseldir, bu ders için yazıldı):
+kon: ლექსიკოგრაფი: ბოლო სიტყვა რომელია? = Son sözcük hangisi?
+kon: თანაშემწე: ის, რომელზეც გაჩერდა. = Üzerinde durduğu.
+kon: ლექსიკოგრაფი: ბარათი დაწერილი აქვს? = Kartını yazmış mı?
+kon: თანაშემწე: ნახევარი. მაგალითი აკლია. = Yarısını. Örnek eksik.
+kon: ლექსიკოგრაფი: მაშინ მაგალითი ჩვენ დავწეროთ. = O zaman örneği biz yazalım.
+kon: თანაშემწე: რა დავწეროთ? = Ne yazalım?
+kon: ლექსიკოგრაფი: „მან დაიწყო, ჩვენ დავამთავრეთ.“ = “O başladı, biz bitirdik.”
+yanlis: {ის დაიწყო წიგნი.}|{მან დაიწყო წიგნი.}|geçmişte yapan: {მან}
+yanlis: {მაგალითს აკლია.}|{მაგალითი აკლია.}|eksik olan yalın
+soz: ლექსიკოგრაფი = sözlükçü
+soz: ბარათი = kart
+soz: ნახევარი = yarım, yarısı
+soz: მაგალითი = örnek
+soz: დავამთავრეთ = bitirdik
+soz: შრომა = emek, çalışma
+soz: მასალა = malzeme
+orn: ერთი მაგალითი მომიყვანე. = Bana bir örnek ver.
+orn: საქმე ერთად დავამთავრეთ. = İşi birlikte bitirdik.
+orn: ვაშლის ნახევარი შენია. = Elmanın yarısı senin.
+[dene]
+sec|Çhenkeliʼnin sözlüğünü kim tamamladı?|üç kadın çalışma arkadaşı|kendisi, Hamburgʼda;Akaki Şanidze;bir yayınevi müdürü|Zürih
+sec|Sözlükçünün önerdiği örnek neden iyidir?|Hem dilbilgisini hem yaşanan şeyi anlatır.|Çok uzundur.;Uyaklıdır.;Eski dildedir.|{მან დაიწყო}
+[test]
+sirala|“İşi birlikte bitirdik.”|{საქმე ერთად დავამთავრეთ.}|{საქმეს}|nesne yalın
+esle|Soruyu adıyla eşleştir.|{როგორ მუშაობს?}=Şanidze;{საიდან მოდის?}=Çikobava;{რას ნიშნავს?}=sözlükçü;{სად არის ქვემდებარე?}=5. dersteki nine||Dört merak
+dinle|{ვაშლის ნახევარი შენია.}|Elmanın yarısı senin.|Elma senin için.;Yarım elma istiyorum.;Elma yarına kaldı.|{ნახევარი}
+
+@ 7|Yazma|Fiili doğru seçilmiş özür
+anlat: Özür mektubunda en önemli karar sıfat değil fiildir. Komşunun çiçeği için iki mektup (bu ders için yazıldı):
+oku: პირველი წერილი. ძვირფასო მეზობელო, თქვენი ყვავილი დაჭკნა. ვწუხვარ. = Birinci mektup. Sevgili komşum, çiçeğiniz soldu. Üzgünüm.
+oku: მეორე წერილი. ძვირფასო მეზობელო, თქვენი ყვავილი დამიჭკნა. = İkinci mektup. Sevgili komşum, çiçeğiniz benim elimde soldu.
+oku: სამი დღე მორწყვა დამავიწყდა. მეოთხე დღეს მეტისმეტად მოვრწყე. = Üç gün sulamayı unuttum. Dördüncü gün fazlasıyla suladım.
+oku: ახალს არ გიყიდით, რადგან ის სხვა ყვავილი იქნება. = Size yenisini almayacağım, çünkü o başka bir çiçek olur.
+oku: ამის თესლი შევინახე. თუ ნებას მომცემთ, გაზაფხულზე ერთად დავრგოთ. = Bunun tohumunu sakladım. İzin verirseniz ilkbaharda birlikte dikelim.
+soz: დაჭკნა = soldu
+soz: დამიჭკნა = benim elimde soldu
+soz: ვწუხვარ = üzgünüm
+soz: მორწყვა = sulama
+soz: მოვრწყე = suladım
+soz: თესლი = tohum
+soz: დავრგოთ = dikelim
+soz: ნება = izin; istenç
+tablo: Özrün dört fiili|İş;Fiil|üstlenmek;{დამიჭკნა}|anlatmak;{დამავიწყდა}|korumak;{შევინახე}|önermek;{დავრგოთ}
+tablo: Kaçan ve üstlenen|Kaçan;Üstlenen|{დაჭკნა};{დამიჭკნა}|{დაიკარგა};{დამეკარგა}|{გატყდა};{გამიტყდა}
+anlat: Birinci mektup kısa ve kibardır ama kimse yoktur içinde. İkincisi “çok üzgünüm” demez; dört fiil o işi görür. En sondaki “birlikte”, özrü bir davete çevirir.
+yanlis: {მორწყვას დამავიწყდა.}|{მორწყვა დამავიწყდა.}|unutulan yalın
+yanlis: {ყვავილი დავჭკენი.} (istemeden)|{ყვავილი დამიჭკნა.}|istemeden: {დამ-}
+orn: ყვავილი ყოველ დილით მორწყე. = Çiçeği her sabah sula.
+orn: თუ ნებას მომცემთ, ფანჯარას გავაღებ. = İzin verirseniz pencereyi açacağım.
+orn: ბაღში ვაშლის ხე დავრგეთ. = Bahçeye elma ağacı diktik.
+anlat: Yazma görevi: Gerçek ya da düşsel küçük bir kusurun için sekiz–on Gürcüce cümlelik bir özür mektubu yaz. “Üzgünüm”ü en çok bir kez kullan; üstlenen, anlatan, koruyan ve öneren birer fiil seç. Sonra aynı mektubu kaçan fiillerle yaz ve ikisini sesli oku.
+[dene]
+sec|Birinci mektupta ne eksiktir?|sorumluluğu üstlenen kişi|selam;çiçeğin adı;tarih|{დაჭკნა}
+sec|İkinci mektupta tohum neyi gösterir?|Zararı onarma isteğini|Çiçeğin fiyatını;Komşunun mesleğini;Mevsimi|{შევინახე}
+yaz|“Tohum” sözcüğünü Gürcüce yaz.|{თესლი}||{თესლ-ი}
+sirala|“Çiçeği her sabah sula.”|{ყვავილი ყოველ დილით მორწყე.}|{ყვავილს}|buyrukta nesne yalın
+dinle|{ბაღში ვაშლის ხე დავრგეთ.}|Bahçeye elma ağacı diktik.|Bahçede elma yedik.;Elma ağacı kurudu.;Bahçeyi suladık.|{დავრგეთ}
+[test]
+esle|İşi fiiliyle eşleştir.|üstlenmek={დამიჭკნა};anlatmak={დამავიწყდა};korumak={შევინახე};önermek={დავრგოთ}||Dört fiil
+sec|Kaçan fiil hangisidir?|{დაიკარგა}|{დამეკარგა};{გამიტყდა};{დამიჭკნა}|kimse yok
+sirala|“İzin verirseniz pencereyi açacağım.”|{თუ ნებას მომცემთ, ფანჯარას გავაღებ.}|{ფანჯარა}|gelecekte nesne {-ს}
+yaz|“Üzgünüm” sözünü Gürcüce yaz.|{ვწუხვარ}||{ვ-წუხ-ვარ}
+sec|“Yenisini almayacağım” cümlesi neden kaba değildir?|Çiçeğin biricik olduğunu kabul eder.|Para yoktur.;Komşu istemez.;Çiçekçi kapalıdır.|{სხვა ყვავილი}
+dinle|{სამი დღე მორწყვა დამავიწყდა.}|Üç gün sulamayı unuttum.|Üç günde bir sularım.;Üç gün yağmur yağdı.;Üçüncü gün suladım.|{დამავიწყდა}
+sec|Mektubu davete çeviren sözcük|{ერთად}|{მეტისმეტად};{რადგან};{ახალს}|birlikte
+sec|{წიგნი ___.} (elimde yırtıldı)|{დამეხა}|{დაიხა};{დავხიე};{დახიეს}|istemeden, benim
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özetteki fiillerden üçünü kullanarak bugün başına gelen küçük bir kazayı dürüstçe anlat.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Sana ne oldu?;{რა დაგემართა?}|Kaybettim (istemeden);{დამეკარგა}|Elimden düştü;{დამივარდა}|Tuzu eksik;{მარილი აკლია}|Buyurun;{ინებეთ}|Bir örnek ver;{მაგალითი მომიყვანე}|İzin verirseniz;{თუ ნებას მომცემთ}
+anlat: Çeviri tuzağı: “Kırmak” Gürcücede kırılana bakar. Camı, kavanozu {გატეხა}; bir şeyi paramparça {დაამტვრია}; dalı {მოტეხა} (kırıp ayırdı). İnsanı, gönlünü kırmak ise bambaşka: {აწყენინა}. Arkadaşına {გაგტეხე} dersen onu bir kavanoza çevirirsin!
+yanlis: “Beni kırdın.” (gönlümü) = {გამტეხე.}|“Beni kırdın.” (gönlümü) = {მაწყენინე.}|{აწყენინა}
+orn: მაპატიე, თუ გაწყენინე. = Seni kırdıysam bağışla.
+orn: ქარმა ტოტი მოტეხა. = Rüzgâr dalı kırdı.
+orn: ბავშვმა სათამაშოები დაამტვრია. = Çocuk oyuncakları paramparça etti.
+soz: დაამტვრია = paramparça etti
+soz: მოტეხა = (dalı) kırdı, kopardı
+soz: აწყენინა = (gönlünü) kırdı, incitti
+soz: ტოტი = dal
+oku: ღია ფანჯარა = Açık pencere
+oku: დილით საკლასო ოთახი ჩიტებით იყო სავსე. ფანჯარა ღია დარჩენილა. = Sabah sınıf kuşlarla doluydu. Pencere açık kalmış.
+oku: „ვინ დატოვა?“ იკითხა დირექტორმა. ოცდაათი მოსწავლე ჭერს უყურებდა. = “Kim bıraktı?” diye sordu müdür. Otuz öğrenci tavana bakıyordu.
+oku: „თავისით გაიღო,“ თქვა ერთმა. „ქარმა გააღო,“ თქვა მეორემ. „ვიღაცამ გააღო,“ თქვა მესამემ. = “Kendiliğinden açıldı,” dedi biri. “Rüzgâr açtı,” dedi öteki. “Birisi açtı,” dedi üçüncüsü.
+oku: მასწავლებელმა სამივე წინადადება დაფაზე დაწერა და ცარცი გაგვიწოდა. „ერთი აკლია,“ თქვა. = Öğretmen üç cümleyi de tahtaya yazdı ve tebeşiri bize uzattı. “Biri eksik,” dedi.
+oku: ჩიტებს ჩვენი დიქტანტები იატაკზე გაეფანტათ. ერთი ჩიტი გლობუსზე იჯდა. = Kuşlar diktelerimizi yere saçmıştı. Biri yerkürenin üstünde oturuyordu.
+oku: ბოლოს ნატა ადგა. „მე დავტოვე,“ თქვა მან. „ერთ ჩიტს სციოდა.“ = Sonunda Nata ayağa kalktı. “Ben bıraktım,” dedi. “Kuşlardan biri üşüyordu.”
+oku: დირექტორმა ოთახს კიდევ ერთხელ შეხედა. „მხოლოდ ერთს?“ იკითხა. = Müdür odaya bir kez daha baktı. “Yalnız biri mi?” diye sordu.
+oku: „გუშინ ერთს,“ თქვა ნატამ. = “Dün bir taneydi,” dedi Nata.
+soz: დატოვა = bıraktı
+soz: ჭერი = tavan
+soz: ცარცი = tebeşir
+soz: გაფანტა = saçtı, dağıttı
+soz: გლობუსი = yerküre (maket)
+soz: სციოდა = üşüyordu
+soz: მოსწავლე = öğrenci
+soz: საკლასო ოთახი = sınıf, derslik
+anlat: Tahtadaki üç cümlede özne sırayla kaçar: pencere, rüzgâr, “birisi”. Eksik olan “ben”dir. Nataʼnın “ben”i ise bir suç değil, bir iyilik çıkar: {ერთ ჩიტს სციოდა}.
+anlat: Yazma görevi: Bir “Kim yaptı?” sorusuna dört ayrı yanıt veren bir sınıf ya da aile sahnesi yaz. On iki Gürcüce cümle; dördüncü yanıtta “ben” bir iyiliği açığa çıkarsın.
+[dene]
+sec|Tahtadaki eksik cümlenin öznesi hangisidir?|{მე}|{ქარი};{ფანჯარა};{ვიღაც}|sorumluluk
+sec|“Seni kırdıysam bağışla.”|{მაპატიე, თუ გაწყენინე.}|{მაპატიე, თუ გაგტეხე.};{მაპატიე, თუ მოგტეხე.};{მაპატიე, თუ დაგამტვრიე.}|gönül
+sirala|“Rüzgâr büyük dalı kırdı.”|{ქარმა დიდი ტოტი მოტეხა.}|{ქარი}|yapan {-მა}
+yaz|“Dal” sözcüğünü Gürcüce yaz.|{ტოტი}||{ტოტ-ი}
+dinle|{ერთ ჩიტს სციოდა.}|Bir kuş üşüyordu.|Bir kuş ötüyordu.;Bir kuş uyuyordu.;Bir kuş kaçtı.|{სციოდა}
+[test]
+esle|“Kırmak”ı eşleştir.|cam={გატეხა};paramparça={დაამტვრია};dal={მოტეხა};gönül={აწყენინა}||Dört kırık
+sec|{გუშინ ერთს} (Dün bir taneydi) sözü neyi anlatır?|Bir iyiliğin çoğaldığını|Kuşların kaçtığını;Nataʼnın yanıldığını;Pencerenin kırıldığını|bir → oda dolusu
+sirala|“Çocuk oyuncakları paramparça etti.”|{ბავშვმა სათამაშოები დაამტვრია.}|{აწყენინა}|{დაამტვრია}
+dinle|{მოსწავლეები ჭერს უყურებდნენ.}|Öğrenciler tavana bakıyordu.|Öğrenciler kuşlara bakıyordu.;Öğrenciler gülüyordu.;Tavandan su damlıyordu.|{ჭერი}
+sec|Üç yanıtta sırayla kim suçlanır?|kimse, rüzgâr, birisi|Nata, kuş, müdür;müdür, rüzgâr, kapı;kuş, kimse, Nata|kaçan özne
+yaz|“Tebeşir” sözcüğünü Gürcüce yaz.|{ცარცი}||iki {ც}
+sec|{ბავშვს ___.} (üşüyordu)|{სციოდა}|{ციოდა ის};{სციდა};{იცივა}|üşüyen {-ს}
+sec|Öğretmen neden azarlamak yerine tebeşir uzatır?|Doğru cümleyi öğrencilere buldurmak için|Yazı yazmayı sevdiği için;Müdürden korktuğu için;Ders bittiği için|{ერთი აკლია}
+
+@@
+sec|{გასაღები ___.} (istemeden kaybettim)|{დამეკარგა}|{დავკარგავს};{დაიკარგები};{დაკარგეს}|{დამ-}
+esle|Sözcüğü anlamıyla eşleştir.|{ნამცხვარი}=pasta;{თესლი}=tohum;{ჯარიმა}=ceza;{ტოტი}=dal||Yeni sözler
+sirala|“Tanık doğruyu söyledi.”|{მოწმემ სიმართლე თქვა.}|{მოწმე}|söyleyen {-მ}
+dinle|{იატაკი ერთად დავგავოთ.}|Yeri birlikte süpürelim.|Yer çok kirli.;Yeri kim süpürdü?;Yere birlikte oturalım.|{დავგავოთ}
+sec|Kita Çhenkeliʼnin ilk dil malzemesine ne oldu?|Hamburgʼda yandı.|Tiflisʼte basıldı.;Zürihʼte satıldı.;Denizde kayboldu.|1943

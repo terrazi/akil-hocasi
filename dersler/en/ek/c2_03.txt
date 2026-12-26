@@ -1,0 +1,287 @@
+@ 1
+tablo: Three ways to make them wait|Tool;Example|{not that ..., but that ...};{It was not that he lied, but that he hurried.}|{not un-};{It was not an unkind letter.}|{as it seemed to her};{It was, as it seemed to her, too late.}
+tablo: Half a step back|Phrase;How far?|{kind};tam|{not unkind};yarım adım geride|{unkind};soğuk
+anlat: Kit geç dönem bir Henry James cümlesini yüksek sesle okuyor ve tükeniyor:
+kon: Kit: Where does this sentence end? = Bu cümle nerede bitiyor?
+kon: Tutor: Where she forgives him. = Kadının onu affettiği yerde.
+kon: Kit: I ran out of breath halfway. = Yarı yolda soluğum tükendi.
+kon: Tutor: So did she. = Onun da.
+kon: Kit: Couldn't he just write "She forgave him, slowly"? = Yalnızca “Onu yavaşça affetti” yazamaz mıydı?
+kon: Tutor: Say it. How long did that take? = Söyle bakalım. Ne kadar sürdü?
+kon: Kit: Two seconds. = İki saniye.
+kon: Tutor: That isn't slowly. = O, yavaşça değil.
+anlat: Uzun cümlenin savunması tek satırda: “Yavaşça” demek ile yavaş olmak ayrı şeylerdir. Dizim, süreyi yaşatır.
+yanlis: {It was not that he lied, but he hurried.}|{It was not that he lied, but that he hurried.}|{not that … but that}
+yanlis: {I ran out from breath.}|{I ran out of breath.}|{run out of}
+soz: forgive = affetmek
+soz: breath = soluk
+soz: run out of = (bir şeyi) tüketmek, bitmek
+soz: halfway = yarı yolda
+soz: unkind = kaba, sevgisiz
+soz: hurry = acele etmek
+soz: slowly = yavaşça
+orn: We've run out of sugar. = Şekerimiz bitti.
+orn: Please forgive me. = Lütfen beni affet.
+orn: Take a deep breath. = Derin bir soluk al.
+[dene]
+sec|{not unkind} ne kadar kibardır?|tam kibar değil, kaba da değil|çok kibar;çok kaba;hiçbiri değil, soğuk|yarım adım
+sec|“Şekerimiz bitti.”|{We've run out of sugar.}|{We've run out from sugar.};{Sugar ran us out.};{We're finished sugar.}|{run out of}
+[test]
+esle|Sözü uzaklığıyla eşleştir.|{kind}=sıcak;{not unkind}=ölçülü;{unkind}=soğuk;{cruel}=acımasız||Ölçü
+sirala|“Derin bir soluk al.”|{Take a deep breath.}|{breathe}|ad: {breath}
+sec|{It was not that she forgot, but ___ she was afraid.}|{that}|{what};{which};{for that}|{but that}
+
+@ 2
+tablo: Who does what?|Who?;Verb|konuşan sezdirir;{imply}|dinleyen çıkarır;{infer}
+tablo: Same second, two readers|The child saw;The reader saw|{Mamma laughed.};{She did not drink.}|{They spoke quietly.};{They were quarrelling.}|{He tied his shoe.};{He was hiding his face.}
+anlat: Akşam yemeğini yedi yaşındaki biri anlatıyor. Oyunun adını sen koy (bu ders için yazıldı):
+oku: My brother says that grown-ups play a game at supper. = Ağabeyim, yetişkinlerin akşam yemeğinde bir oyun oynadığını söylüyor.
+oku: Daddy says, "Lovely soup," and Mummy says, "It's only soup," and then nobody says anything, and the first one to look up loses. = Babam “Çorba nefis,” diyor, annem “Yalnızca çorba,” diyor, sonra kimse bir şey demiyor ve başını ilk kaldıran kaybediyor.
+oku: Tonight Daddy lost on purpose. = Bu akşam babam bilerek kaybetti.
+oku: He looked up and said, "I forgot, didn't I?" and Mummy said, "Nine years," and passed him the bread. = Başını kaldırıp “Unuttum, değil mi?” dedi; annem “Dokuz yıl,” dedi ve ona ekmeği uzattı.
+oku: I think it is a good game, but the rules are hard. = Bence iyi bir oyun, ama kuralları zor.
+anlat: Çocuk her sözü doğru aktarır; “oyun” adı yanlıştır. Unutulan şey bir yıldönümüdür ve hiç söylenmez. Barış da adını almaz: Uzatılan ekmektir.
+yanlis: {She inferred that I was late.} (bana sezdirdi)|{She implied that I was late.}|konuşan: {imply}
+yanlis: {the first one who look up}|{the first one to look up}|{the first … to}
+soz: infer = çıkarsamak
+soz: imply = sezdirmek
+soz: grown-up = yetişkin
+soz: quarrel = kavga etmek; kavga
+soz: look up = başını kaldırmak; (sözlükte) bakmak
+soz: hide = saklamak, saklanmak
+soz: tie = bağlamak; kravat
+orn: Are you implying that I'm wrong? = Yanıldığımı mı ima ediyorsun?
+orn: Who was the first to arrive? = İlk kim geldi?
+orn: Tie your shoes. = Ayakkabılarını bağla.
+[dene]
+sec|Anne babanın “oyunu” aslında nedir?|Unutulan bir yıldönümünün suskunluğu|Bir kart oyunu;Çorba yarışması;Saklambaç|{Nine years}
+sec|Sözüyle sezdiren kişi ne yapar?|{He implies.}|{He infers.};{He invents.};{He insists on it.}|konuşan
+[test]
+sirala|“İlk kim geldi?”|{Who was the first to arrive?}|{arrived}|{the first to}
+esle|Çocuğun gördüğünü okurunkiyle eşleştir.|{Mamma laughed.}={She did not drink.};{They spoke quietly.}={They were quarrelling.};{He tied his shoe.}={He was hiding his face.};{Daddy lost.}={He said sorry.}||Tek pencere
+sec|{From your face I ___ that you're tired.}|{infer}|{imply};{invite};{inform me}|dinleyen, gören
+
+@ 3
+tablo: Four kinds of silence|Word;Kimin için?|{reticent};huyu öyle|{tactful};seni korur|{evasive};kendini korur|{secretive};bir şey saklar
+tablo: Letters that keep silent|Word;Sessiz harf|{subtle};b|{know};k|{listen};t|{honest};h
+anlat: Nine ile torun. Kazak konusunda incelik mi yapılıyor, kaçamak mı?
+kon: Gran: Do you like the jumper I knitted you? = Sana ördüğüm kazağı beğendin mi?
+kon: Zoe: I've never seen another one like it. = Onun gibi bir tane daha görmedim.
+kon: Gran: Is that tact or evasion? = Bu incelik mi, kaçamak mı?
+kon: Zoe: ... What's the difference? = ... Farkı ne?
+kon: Gran: Tact is for my sake. Evasion is for yours. = İncelik benim için olur. Kaçamak senin için.
+kon: Zoe: Then it's tact. = O zaman incelik.
+kon: Gran: And the third sleeve? = Ya üçüncü kol?
+kon: Zoe: I thought that was for the cat. = Onu kedi için sandım.
+anlat: {I've never seen another one like it} gerçek bir cümledir ve hiçbir şey ele vermez. İyi incelik yalan söylemez, seçerek doğru söyler.
+yanlis: {He is very reticence.}|{He is very reticent.}|sıfat: {reticent}
+yanlis: {Do it for my sakes.}|{Do it for my sake.}|kalıp: tekil
+soz: jumper = kazak
+soz: knit = örmek
+soz: for my sake = benim hatırım için
+soz: sleeve = giysi kolu
+soz: honest = dürüst
+soz: tactful = ince, düşünceli
+soz: evasion = kaçamak yanıt
+orn: Stay a little longer, for my sake. = Biraz daha kal, benim hatırım için.
+orn: To be honest, I don't like it. = Dürüst olmak gerekirse, hoşuma gitmedi.
+orn: She knitted a scarf for me. = Bana bir atkı ördü.
+[dene]
+sec|Nineye göre incelik ile kaçamak arasındaki fark nedir?|kimi koruduğu|kaç sözcük olduğu;yüksek sesle söylenmesi;yazılı olması|{for whose sake}
+sec|{subtle} sözcüğünde okunmayan harf|b|t;s;l|satl
+[test]
+esle|Sözcüğü anlamıyla eşleştir.|{reticent}=az konuşan;{tactful}=ince, düşünceli;{evasive}=kaçamak;{candid}=açık sözlü||Suskunluklar
+sirala|“Bana bir atkı ördü.”|{She knitted a scarf for me.}|{to}|{knit for}
+dinle|{To be honest, I don't like it.}|Dürüst olmak gerekirse, hoşuma gitmedi.|Dürüst insanları severim.;Onu gerçekten beğendim.;Bana yalan söyleme.|{to be honest}
+
+@ 4
+tablo: Three clues between the lines|Clue;Example|fazla söz;{perfectly}|alışılmadık biçim;{I shall}|eksik bilgi;{no plans for Sunday}
+tablo: What people say, what they may mean|They say;Perhaps|{I'm fine.};{Please ask again.}|{It's up to you.};{I'd rather not choose.}|{Don't go to any trouble.};{A little trouble would be nice.}
+anlat: Pazar öğleni. Rhona ile Aled annelerinin kapısında, ellerinde bir tencere:
+kon: Mother: I told you not to trouble. = Zahmet etmeyin demiştim.
+kon: Rhona: We were just passing. = Yalnızca geçiyorduk.
+kon: Mother: With a chicken? = Tavukla mı?
+kon: Aled: It was passing too. = O da geçiyordu.
+kon: Mother: ... I've laid three places. = ... Üç kişilik sofra kurmuştum.
+kon: Rhona: You said you'd be perfectly all right! = Gayet iyi olurum demiştin!
+kon: Mother: I said "perfectly". I thought you'd notice. = “Gayet” dedim. Fark edersin sandım.
+anlat: Rhonaʼnın “belki”si doğru çıkar. Ama anne de okurunu tanır: Üç tabak, iletinin yanıtını önceden yazmıştır. İki taraf da söylemeden anlaşır.
+yanlis: {I told you to not trouble.}|{I told you not to trouble.}|{not to}
+yanlis: {I'd rather to stay.}|{I'd rather stay.}|{would rather} + yalın
+soz: trouble = zahmet; sorun
+soz: would rather = yeğlemek
+soz: it's up to you = sana kalmış
+soz: be passing = yoldan geçiyor olmak
+soz: chicken = tavuk
+soz: lay a place = (sofrada) bir kişilik yer hazırlamak
+soz: all right = iyi, sorun yok
+orn: I'd rather walk. = Yürümeyi yeğlerim.
+orn: Tea or coffee? It's up to you. = Çay mı, kahve mi? Sana kalmış.
+orn: She told me not to wait. = Bana beklememi söyledi.
+[dene]
+sec|Üç kişilik sofra neyi gösterir?|Annenin iletisinin anlaşılacağını umduğunu|Başka konuk beklediğini;Yanlış saydığını;Yemeğin çok olduğunu|{three places}
+sec|{I'd rather ___ at home.}|{stay}|{to stay};{staying};{stayed at}|yalın
+[test]
+sirala|“Bana beklememi söyledi.”|{She told me not to wait.}|{don't}|{not to}
+esle|Sözü olası anlamıyla eşleştir.|{I'm fine.}=bir daha sor;{It's up to you.}=ben seçmeyeyim;{Don't go to any trouble.}=biraz zahmet hoş olurdu;{We were just passing.}=seni görmek istedik||Satır arası
+dinle|{I'd rather walk.}|Yürümeyi yeğlerim.|Yürümek zorundayım.;Daha hızlı yürü.;Yürüyerek geldim.|{would rather}
+
+@ 5
+tablo: Two postal services|Words;Things|{the boat};{a shell}|{the school};{a button}|{the piano};{a lemon}
+tablo: Felix's word, our word|Felix;Reader|{a new kind of question};babanın özlemi|{so that was all right};annenin saklanışı|{in the way};kavuşma yolu
+anlat: Öykünün sonu açıktı. İşte olası bir devam; başka devamlar da yazılabilir (bu ders için yazıldı):
+oku: When Felix was forty he found a box at the back of his mother's cupboard. = Felix kırk yaşındayken annesinin dolabının arkasında bir kutu buldu.
+oku: In it were a shell, a button, and something small and brown which had once been a lemon. = İçinde bir deniz kabuğu, bir düğme ve bir zamanlar limon olan küçük, kahverengi bir şey vardı.
+oku: He took it to his father, who was mending a chair in the next room. = Onu yan odada bir sandalye onaran babasına götürdü.
+oku: "I believe these are yours," said Felix. "I was told that they were not messages." = “Sanırım bunlar senin,” dedi Felix. “Bana ileti olmadıkları söylenmişti.”
+oku: His father looked at the lemon for some time. "That one," he said, "was a question." = Babası limona bir süre baktı. “O,” dedi, “bir soruydu.”
+oku: "And did she answer?" His father pointed with the hammer at the kitchen, where somebody was singing, not very well. = “Peki yanıtladı mı?” Babası çekiciyle mutfağı gösterdi; orada biri şarkı söylüyordu, pek de iyi değil.
+anlat: {in the next room} üç küçük sözcükle bütün sonucu verir: Ev artık birdir. Kırk yaşındaki Felix de sonunda doğru adı koyar: Onlar iletiydi; biri bir soruydu.
+yanlis: {It was told me that they were not messages.}|{I was told that they were not messages.}|edilgende kişi özne
+yanlis: {something brown who had been a lemon}|{something brown which had been a lemon}|nesne: {which}
+soz: cupboard = dolap
+soz: hammer = çekiç|foto/1f528
+soz: button = düğme
+soz: message = ileti, mesaj
+soz: at the back of = arkasında, dibinde
+soz: next = yan, sonraki
+soz: sing = şarkı söylemek
+orn: I was told to wait here. = Bana burada beklemem söylendi.
+orn: The cups are in the cupboard. = Fincanlar dolapta.
+orn: Who lives in the next house? = Yandaki evde kim oturuyor?
+[dene]
+sec|Annenin yanıtı neydi?|Mutfaktan gelen şarkı ve aynı ev|Bir mektup;Bir telefon;Yeni bir limon|{somebody was singing}
+sec|{I was ___ that the shop was shut.}|{told}|{said};{spoken};{talked}|edilgen
+[test]
+sirala|“Bana burada beklemem söylendi.”|{I was told to wait here.}|{said}|{was told to}
+esle|Felixʼin adını okurunkiyle eşleştir.|{not a message}=sevgi iletisi;{a new kind of question}=özlem;{all right}=gizlenen gözyaşı;{in the way}=kavuşma yolu||İki okuma
+sec|{The box ___ was on the table is empty.}|{which}|{who};{whose it};{what}|nesne
+
+@ 6
+tablo: Where does the window stand?|Writer;Window|{Jane Austen};dışarıda, gülümseyen|{Henry James};tek bir zihnin içinde|{Virginia Woolf};zihinden zihne
+tablo: Three dates|Yıl;Olay|1884;{The Art of Fiction}|1897;{What Maisie Knew}|1907;yazman Theodora Bosanquet işe başlar
+kultur: Jamesʼin uzun cümlelerinin bir sırrı daktilodur. 1897 dolaylarında bileği ağrıyınca romanlarını yüksek sesle söyleyip yazdırmaya başladı. Yazmanı Theodora Bosanquetʼin anlattığına göre artık {Remington} marka makinenin tıkırtısı olmadan güçlükle çalışabiliyordu! Makine bozulup yerine başka bir marka gelince rahatsız oldu; hiç ses çıkarmayan bir makine ise onu büsbütün şaşırttı. O dolambaçlı cümleler bir masada değil, odada yürüyen bir seste doğdu.
+anlat: Yürüyen bir romancı ile oturan bir daktilocu (konuşma ve kişiler düşseldir, bu ders için yazıldı):
+kon: Novelist: "She was, if one could say so, not unhappy." No. Strike that. = “Kadın, deyim yerindeyse, mutsuz değildi.” Hayır. Çizin.
+kon: Typist: Strike all of it? = Hepsini mi çizeyim?
+kon: Novelist: Strike "not unhappy". = “Mutsuz değildi”yi çizin.
+kon: Typist: Then she was, if one could say so. = O zaman kadın, deyim yerindeyse, vardı.
+kon: Novelist: ... Precisely. Leave it. = ... Tam da bu. Kalsın.
+kon: Typist: New paragraph? = Yeni paragraf mı?
+kon: Novelist: Not before Thursday. = Perşembeden önce olmaz.
+yanlis: {He dictated to her his novels.}|{He dictated his novels to her.}|önce şey, sonra {to} + kişi
+yanlis: {not before of Thursday}|{not before Thursday}|{before} + ad
+soz: dictate = söyleyip yazdırmak
+soz: typewriter = daktilo
+soz: typist = daktilocu
+soz: wrist = bilek
+soz: precisely = tam olarak, tam da öyle
+soz: click = tıkırtı; tıklamak
+soz: paragraph = paragraf
+orn: He dictated the letter to his son. = Mektubu oğluna yazdırdı.
+orn: My wrist hurts. = Bileğim ağrıyor.
+orn: At two o'clock precisely, the bell rang. = Tam saat ikide zil çaldı.
+[dene]
+sec|James romanlarını neden yazdırmaya başladı?|Bileği ağrıyordu.|Yazı bilmiyordu.;Gözleri görmüyordu.;Yayıncısı istedi.|1897
+sec|Daktilocunun okuduğu cümle neden iyidir?|Kadının varlığını tek başına söyler.|Çok uzundur.;Yanlıştır.;Mutluluğu anlatır.|{she was}
+[test]
+sirala|“Mektubu oğluna yazdırdı.”|{He dictated the letter to his son.}|{for}|{dictate to}
+esle|Yazarı penceresiyle eşleştir.|{Austen}=dışarıda, gülümseyen;{James}=tek zihnin içinde;{Woolf}=zihinden zihne;{Bosanquet}=daktilonun başında||Pencereler
+sec|{At nine o'clock ___, the train left.}|{precisely}|{precise};{precision};{preciseness of}|belirteç
+
+@ 7|Konuşma|The art of the hint
+anlat: Rhona alt kattaki kardeşine müziğin sesinden söz edecek. Bakalım kaçıncı basamakta anlaşılacak? (Bu ders için yazıldı.)
+kon: Rhona: Your music sounded lovely last night. = Müziğin dün gece çok hoş geliyordu.
+kon: Aled: Oh, thanks! = Sağ ol!
+kon: Rhona: All of it. Until two. = Hepsi. İkiye dek.
+kon: Aled: You were up late, then. = Demek geç yattın.
+kon: Rhona: Later than I'd planned. = Planladığımdan geç.
+kon: Aled: Was it keeping you awake? = Seni uyutmuyor muydu?
+kon: Rhona: I know all the words now. = Artık bütün sözlerini biliyorum.
+kon: Aled: Are you asking me to turn it down? = Sesini kısmamı mı istiyorsun?
+kon: Rhona: I'm asking you to learn a new song. = Yeni bir şarkı öğrenmeni istiyorum.
+soz: hint = ima; ipucu
+soz: turn down = (sesini) kısmak; geri çevirmek
+soz: keep awake = uyutmamak
+soz: request = rica, istek
+soz: warning = uyarı
+soz: suppose = sanmak, varsaymak
+soz: last night = dün gece
+soz: lovely = çok hoş, güzel
+tablo: The ladder of hints|Step;Line|{a hint};{All of it. Until two.}|{a question};{Could you turn it down after ten?}|{a request};{Please turn it down after ten.}|{a warning};{This can't go on.}
+tablo: Softeners|Phrase;Türkçe|{I was wondering if ...};… mı acaba|{I don't suppose ...};… değildir herhâlde|{It's just that ...};yalnız şu var ki
+anlat: Aled dört imayı kaçırır, beşincide anlar. Rhona ise doğrudan “evet” demez; suçlamayı bir şakaya çevirir ve kapıyı açık bırakır.
+yanlis: {I was wondering if could you help.}|{I was wondering if you could help.}|düz sıra
+yanlis: {I don't suppose you haven't a pen.}|{I don't suppose you have a pen.}|tek olumsuz
+orn: I was wondering if you could help me. = Bana yardım edebilir misin acaba?
+orn: Could you turn the radio down? = Radyonun sesini kısar mısın?
+orn: The baby kept us awake. = Bebek bizi uyutmadı.
+anlat: Konuşma görevi: Bir isteğini (bulaşık, ödünç kitap, açık pencere) dört basamakta İngilizce söyle ve kaydet: ima, soru, rica, uyarı. Sesin her basamakta nasıl değişiyor? Sonra hangi basamağın hangi kişiyle uygun olduğunu bir cümleyle açıkla.
+[dene]
+sec|Merdivenin en alt basamağı nedir?|{a hint}|{a request};{a warning};{a question}|ima
+sec|{I know all the words now.} neyi sezdirir?|Müziği bütün gece dinlemek zorunda kaldığını|Şarkıyı çok sevdiğini;Ders çalıştığını;Şarkıcı olduğunu|ima
+yaz|“İma, ipucu” sözcüğünü İngilizce yaz.|{hint}||{h-int}
+sirala|“Radyonun sesini kısar mısın?”|{Could you turn the radio down?}|{off}|{turn down}
+dinle|{The baby kept us awake.}|Bebek bizi uyutmadı.|Bebek uyuyakaldı.;Bebeği uyandırdık.;Bebek hâlâ uyuyor.|{keep awake}
+[test]
+esle|Basamağı örneğiyle eşleştir.|{a hint}={All of it. Until two.};{a question}={Could you turn it down?};{a request}={Please turn it down.};{a warning}={This can't go on.}||İma merdiveni
+sec|{I was wondering if you ___ free on Monday.}|{were}|{are you};{be};{being}|düz sıra
+sirala|“Bana yardım edebilir misin acaba?”|{I was wondering if you could help me.}|{can}|{I was wondering if}
+yaz|“Uyarı” sözcüğünü İngilizce yaz.|{warning}||{warn-ing}
+sec|{turn down} hangi iki anlama gelir?|sesini kısmak ve geri çevirmek|açmak ve kapatmak;düşmek ve kalkmak;dönmek ve durmak|bağlam
+dinle|{I don't suppose you have a pen.}|Kalemin yoktur herhâlde.|Kalemin nerede?;Kalemini sevmiyorum.;Bir kalem almalısın.|{I don't suppose}
+sec|Rhona suçlamadan nasıl kaçınır?|Son sözünü şakaya çevirir.|Kapıyı çarpar.;Mektup yazar.;Susup gider.|{a new song}
+sec|{This can't go on.}|Bu böyle süremez.|Bu açılmıyor.;Bu gitmez, küçük.;Buraya gelme.|uyarı
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özetteki kalıplardan üçüyle bir şey iste, ama ne istediğini hiç söyleme.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Şekerimiz bitti;{We've run out of sugar}|İlk gelen;{the first to arrive}|Benim hatırım için;{for my sake}|Sana kalmış;{It's up to you}|Yürümeyi yeğlerim;{I'd rather walk}|Bana söylendi ki;{I was told that ...}|… mı acaba;{I was wondering if ...}
+anlat: Çeviri tuzağı: “Fark etmek” İngilizcede dağılır. Gözle yakalamak {notice}: {Did you notice his shoes?} Sonucu değiştirmek {make a difference}. Ayırt etmek {tell the difference}. “Fark etmez” ise bir yeğlemesizliktir: {I don't mind} ya da {It doesn't matter}. “Çay mı, kahve mi?” sorusuna {It doesn't notice} dersen çayın gözleri olduğunu sanırlar!
+yanlis: “Çay mı, kahve mi? – Fark etmez.” = {It doesn't notice.}|“Çay mı, kahve mi? – Fark etmez.” = {I don't mind.}|yeğleme yok
+orn: Nobody noticed the mistake. = Yanlışı kimse fark etmedi.
+orn: One vote can make a difference. = Tek bir oy fark yaratabilir.
+orn: I can't tell the difference between the twins. = İkizleri birbirinden ayıramıyorum.
+soz: notice = fark etmek
+soz: make a difference = fark yaratmak
+soz: tell the difference = ayırt etmek
+soz: I don't mind = benim için fark etmez
+oku: Mrs Lund's curtains = Bayan Lundʼun perdeleri
+oku: For thirty years Mrs Lund had drawn her curtains at nine, and for thirty years Mr Beck, across the road, had set his watch by them. = Otuz yıldır Bayan Lund perdelerini dokuzda çekerdi; otuz yıldır karşıdaki Bay Beck saatini ona göre ayarlardı.
+oku: They had never spoken, unless "Good evening" is speaking. = Hiç konuşmamışlardı, “iyi akşamlar” konuşmak sayılmazsa.
+oku: One Tuesday the curtains did not move. Nine; ten past nine; a quarter past. = Bir salı perdeler kımıldamadı. Dokuz; dokuzu on geçe; çeyrek geçe.
+oku: Mr Beck put on his coat, took it off, put it on, and crossed the road with a cup in his hand, so as to have a reason. = Bay Beck paltosunu giydi, çıkardı, giydi ve bir nedeni olsun diye elinde bir fincanla karşıya geçti.
+oku: She opened the door at once. "You're late," she said. "I've been watching you since five to." = Kadın kapıyı hemen açtı. “Geç kaldınız,” dedi. “Beş kaladan beri sizi izliyorum.”
+oku: "I came to borrow some sugar," said Mr Beck. = “Biraz şeker ödünç almaya geldim,” dedi Bay Beck.
+oku: She looked at the cup. It was full of sugar. = Kadın fincana baktı. Şekerle doluydu.
+soz: curtain = perde
+soz: draw the curtains = perdeleri çekmek
+soz: across = karşıda, karşısında
+soz: at once = hemen
+soz: reason = neden
+soz: unless = -medikçe, -mezse
+soz: sugar = şeker
+soz: full of = … dolu
+anlat: İki yalan, bir gerçek: Perde bilerek çekilmemiştir, şeker de bahanedir. Dolu fincan her şeyi söyler ve kimse söylememiş olur. James bu kapıda beklerdi!
+anlat: Yazma görevi: İki kişi birbirine yıllardır söyleyemediğini bir nesnenin kusuruyla (dolu fincan, bozuk olmayan radyo, yanlış şemsiye) belli etsin. On–on iki İngilizce cümle; duygu sözcüğü yasak, son satır nesneye kalsın.
+[dene]
+sec|Dolu fincan neyi ele verir?|Şekerin yalnız bir bahane olduğunu|Bay Beckʼin zengin olduğunu;Şekerin bozuk olduğunu;Fincanın kadının olduğunu|{a reason}
+sec|“Benim için fark etmez.”|{I don't mind.}|{I don't notice.};{I make no difference.};{I can't tell.}|yeğleme yok
+sirala|“Yanlışı kimse fark etmedi.”|{Nobody noticed the mistake.}|{didn't}|tek olumsuz
+yaz|“Perde” sözcüğünü İngilizce yaz.|{curtain}||{cur-tain}
+dinle|{One vote can make a difference.}|Tek bir oy fark yaratabilir.|Bir oy farkla kazandık.;Oylar birbirinden farklı.;Oy vermek fark etmez.|{make a difference}
+[test]
+esle|“Fark etmek”i eşleştir.|gözle yakalamak={notice};sonucu değiştirmek={make a difference};ayırt etmek={tell the difference};“fark etmez”={I don't mind}||Dört fark
+sec|Bayan Lund perdeleri neden çekmedi?|Bay Beckʼin gelmesini istedi.|Hastaydı.;Unuttu.;Perdeler bozuktu.|{I've been watching you}
+sirala|“Kapıyı hemen açtı.”|{She opened the door at once.}|{once a}|{at once}
+dinle|{Draw the curtains, please.}|Perdeleri çek lütfen.|Perdeyi çiz lütfen.;Pencereyi aç lütfen.;Perdeleri yıka lütfen.|{draw}
+sec|{He put it on, took it off, put it on.} neyi gösterir?|kararsızlığı|havanın soğukluğunu;paltonun küçüklüğünü;acelesini|eylem = duygu
+yaz|“Şeker” sözcüğünü İngilizce yaz.|{sugar}||{s} burada “ş” okunur
+sec|{I'll come ___ it rains.} (yağmazsa)|{unless}|{until that};{because};{despite}|-medikçe
+sec|Öyküde kim kime “ileti” gönderdi?|İkisi de birbirine|Yalnız Bay Beck;Yalnız Bayan Lund;Postacı|perde ve fincan
+
+@@
+sec|{She ___ me not to worry.}|{told}|{said};{spoke};{talked}|{tell} + kişi
+esle|Sözcüğü anlamıyla eşleştir.|{jumper}=kazak;{hammer}=çekiç;{cupboard}=dolap;{wrist}=bilek||Yeni sözler
+sirala|“Çay mı, kahve mi, sana kalmış.”|{Tea or coffee, it's up to you.}|{for}|{up to}
+dinle|{Stay a little longer, for my sake.}|Biraz daha kal, benim hatırım için.|Biraz uzakta dur lütfen.;Benimle birlikte gel.;Hatırladığın kadar kal.|{for my sake}
+sec|Jamesʼin çalışırken duymak istediği ses hangisiydi?|daktilonun tıkırtısı|saatin çanı;denizin sesi;bir piyano|{Remington}

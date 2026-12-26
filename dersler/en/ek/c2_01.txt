@@ -1,0 +1,285 @@
+@ 1
+tablo: Three side doors|Mark;Feeling|{brackets};fısıltı|{dashes};ani sıçrama|{commas};sakin bir ara
+tablo: Ways back|Phrase;When?|{to return to my subject};uzun bir sapmadan sonra|{as I was saying};sözün kesilince|{be that as it may};tartışmayı kapatırken
+anlat: Vera Hala yol tarif ediyor. Yan kapıların hepsi açık; ana kapı ise trenle birlikte gidiyor:
+kon: Kit: Aunt Vera, how do I get to the station? = Vera Hala, istasyona nasıl giderim?
+kon: Aunt Vera: You turn left at the baker's, who (this is not important) was once a sailor. = Fırıncıdan sola dönersin; kendisi (önemli değil ama) bir zamanlar denizciydi.
+kon: Kit: Left at the baker's. Then? = Fırıncıdan sola. Sonra?
+kon: Aunt Vera: Then the bridge, where your uncle, holding the famous umbrella, proposed to me. = Sonra köprü; amcan, elinde o ünlü şemsiye, bana orada evlenme teklif etmişti.
+kon: Kit: The bridge. And the station? = Köprü. Ya istasyon?
+kon: Aunt Vera: What station? = Hangi istasyon?
+kon: Kit: My train, Aunt Vera! = Trenim, Vera Hala!
+kon: Aunt Vera: Oh, you've missed that. Now, the umbrella ... = Ha, onu kaçırdın. Şimdi, şemsiyeye gelince ...
+anlat: Halanın tarifi üç yan kapıdan oluşur ve hepsi bir insana açılır: denizci fırıncı, amca, şemsiye. Yolu öğrenemeyiz ama kenti tanırız.
+yanlis: {My uncle, who he never lied, told this badly.}|{My uncle, who never lied, told this badly.}|fazladan özne yok
+yanlis: {To return on my subject}|{To return to my subject}|{return to}
+soz: brackets = parantez, ayraç
+soz: dash = uzun çizgi
+soz: propose = evlenme teklif etmek; önermek
+soz: once = bir zamanlar; bir kez
+soz: famous = ünlü
+soz: left = sol
+soz: turn left = sola dönmek
+orn: Turn left at the bridge. = Köprüden sola dön.
+orn: This house was once a school. = Bu ev bir zamanlar okuldu.
+orn: He proposed to her on a bus. = Ona otobüste evlenme teklif etti.
+[dene]
+sec|Sözün kesildikten sonra konuya hangi sözle dönersin?|{As I was saying}|{Be that as it may};{This is not important};{Once upon a time}|dediğim gibi
+sec|{My aunt, ___ lives in Bath, never writes.}|{who}|{who she};{that she};{which she}|fazladan özne yok
+[test]
+esle|İşareti duygusuyla eşleştir.|{brackets}=fısıltı;{dashes}=ani sıçrama;{commas}=sakin ara;{full stop}=kapalı kapı||Yan kapılar
+sirala|“Bu ev bir zamanlar okuldu.”|{This house was once a school.}|{one}|{once}
+sec|{to return ___ my subject}|{to}|{on};{at};{for}|{return to}
+
+@ 2
+tablo: What a digression can do|Job;Example|merakı uzatır;{But first, the umbrella.}|kişiyi gösterir;{I never could pass a clock.}|zamanı tartışır;{I am still not born.}
+tablo: Three ways to take the reader's arm|Tone;Line|nazik;{You are tired, Madam. Sit down.}|sitemli;{You have skipped a page, Sir.}|suç ortağı;{Let us not tell the others.}
+anlat: Bölümleriyle oynayan küçücük bir roman (bu ders için yazıldı):
+oku: Chapter Four. There is no Chapter Four. The cat was sitting on it. = Dördüncü bölüm. Dördüncü bölüm yok. Üstünde kedi oturuyordu.
+oku: Chapter Five, then, in which my aunt arrives; but you have guessed that, Madam, from the noise. = Öyleyse beşinci bölüm; halam gelir; ama hanımefendi, bunu gürültüden anlamışsınızdır.
+oku: If you will look back at page two, you will find that I promised you a wedding. = İkinci sayfaya dönüp bakarsanız size bir düğün söz verdiğimi göreceksiniz.
+oku: I am sorry. The bride has read ahead. = Üzgünüm. Gelin ileriyi okumuş.
+oku: The cat, meanwhile, has moved, and Chapter Four turns out to be excellent. = Bu arada kedi yer değiştirdi ve dördüncü bölüm meğer harikaymış.
+anlat: Dört katman iç içe: kitap, yazar, okur, kedi. {The bride has read ahead} en cüretkâr şakadır: Kişi, kendi kitabının okuru olmuş ve sonunu beğenmemiş.
+yanlis: {Let us not to tell the others.}|{Let us not tell the others.}|yalın fiil
+yanlis: {It turns out being true.}|{It turns out to be true.}|{turn out to be}
+soz: skip = atlamak
+soz: bride = gelin
+soz: meanwhile = bu arada
+soz: turn out = … çıkmak, meğer … olmak
+soz: noise = gürültü
+soz: excellent = harika, mükemmel
+soz: read ahead = ileriyi okumak
+orn: The soup turned out to be excellent. = Çorba harika çıktı.
+orn: Don't skip breakfast. = Kahvaltıyı atlama.
+orn: I'll cook; meanwhile, lay the table. = Ben pişireyim; bu arada sen sofrayı kur.
+[dene]
+sec|Gelin neden evlenmez?|Kitabın devamını okumuştur.|Kedi sayfada oturur.;Hala geç gelir.;Bölüm kaybolmuştur.|{read ahead}
+sec|{The box turned out ___ empty.}|{to be}|{being};{be};{is}|meğer
+[test]
+sirala|“Çorba harika çıktı.”|{The soup turned out to be excellent.}|{being}|{turn out to be}
+esle|Sözü tonuyla eşleştir.|{Sit down, Madam.}=nazik;{You have skipped a page.}=sitemli;{Let us not tell the others.}=suç ortağı;{But first, the umbrella.}=merak uzatan||Okura seslenme
+sec|{Let us not ___ late.}|{be}|{to be};{being};{are}|yalın
+
+@ 3
+tablo: How exactly did you get lost?|Verb;Way|{wander};amaçsızca|{stray};olmaman gereken yere|{ramble};konuşarak, tatlı tatlı|{go off on a tangent};birden kopup
+tablo: Four faces of {wind up}|Phrase;Türkçe|{wind up the clock};saati kurmak|{wind up the meeting};toplantıyı bitirmek|{wind somebody up};biriyle dalga geçmek|{wind up in the wrong town};kendini yanlış kentte bulmak
+anlat: Arabada baba ile kız. Baba “kaybolmak” sözcüğünü kullanmamakta kararlı:
+kon: Zoe: Are we lost? = Kaybolduk mu?
+kon: Dad: We're taking the scenic route. = Manzaralı yoldan gidiyoruz.
+kon: Zoe: That's the third time I've seen that cow. = O ineği üçüncü görüşüm.
+kon: Dad: There are many cows like that. = Öyle inek çok.
+kon: Zoe: With a hat? = Şapkalı mı?
+kon: Dad: ... All right. We've gone off on a tangent. = ... Peki. Biraz yoldan koptuk.
+kon: Zoe: When do we get to Gran's? = Nineme ne zaman varırız?
+kon: Dad: When the cow takes her hat off. = İnek şapkasını çıkarınca.
+anlat: {the scenic route} bir örtmecedir: Kaybolmayı bir seçim gibi gösterir. Kötü bir sapma ile iyi bir sapma arasındaki fark da çoğu kez yalnız adıdır.
+yanlis: {It's the third time I see that cow.}|{It's the third time I've seen that cow.}|{the third time} + {have}
+yanlis: {We're lost our way.}|{We've lost our way.}|{lose one's way}
+soz: scenic route = manzaralı yol
+soz: cow = inek|foto/1f404
+soz: lose one's way = yolunu kaybetmek
+soz: get to = -e varmak
+soz: take off = (giysi) çıkarmak
+soz: lost = kaybolmuş, yitik
+soz: wind somebody up = biriyle dalga geçmek
+orn: This is the first time I've eaten octopus. = Ahtapotu ilk kez yiyorum.
+orn: We lost our way in the fog. = Siste yolumuzu kaybettik.
+orn: Are you winding me up? = Benimle dalga mı geçiyorsun?
+[dene]
+sec|{the scenic route} babanın ağzında ne demektir?|kaybolmanın kibar adı|en kısa yol;otoyol;tren yolu|örtmece
+sec|{We wound up in the wrong town.}|Kendimizi yanlış kentte bulduk.|Yanlış kentte saati kurduk.;Kentte toplantı bitti.;Yanlış kentle dalga geçtik.|{wind up in}
+[test]
+esle|Kalıbı anlamıyla eşleştir.|{wind up the clock}=kurmak;{wind up the meeting}=bitirmek;{wind somebody up}=dalga geçmek;{wind up in}=kendini bulmak||{wind up}
+sirala|“Onu ilk kez görüyorum.”|{This is the first time I have seen her.}|{see}|{have seen}
+sec|Konuşurken tatlı tatlı dolanan kişi ne yapar?|{He rambles.}|{He strays.};{He ticks.};{He climbs.}|konuşma
+
+@ 4
+tablo: The chair's toolbox|Phrase;İşi|{And how does that bring us back?};ipi eline verir|{I'd love to hear more over tea.};onurlandırıp erteler|{Two minutes left, I'm afraid.};sınır koyar
+tablo: Mr Pym's road|From;To|{the clock};{my grandmother}|{the pram};{the window}|{people's faces};{a vote}
+anlat: Üç ay sonra saat yerinde. Rhona küçük bir kusur bulmuş, Bay Pym ise bir sapma:
+kon: Rhona: The clock is five minutes fast, Mr Pym. = Saat beş dakika ileri, Bay Pym.
+kon: Mr Pym: My cousin Albert was always early, even for his own birth. = Kuzenim Albert hep erken gelirdi, kendi doğumuna bile.
+kon: Rhona: Should I tell the council? = Belediyeye bildireyim mi?
+kon: Mr Pym: Heavens, no. Look at the bus stop. = Aman, sakın. Otobüs durağına bak.
+kon: Rhona: Everybody's there in time. = Herkes yetişmiş.
+kon: Mr Pym: With five minutes to spare. So what do they do? = Beş dakikaları da artmış. Ne yapıyorlar?
+kon: Rhona: ... They're talking. = ... Konuşuyorlar.
+kon: Mr Pym: And you thought it was a mistake. = Sen de bunu yanlışlık sandın.
+anlat: {on time} tam vaktinde, {in time} yetişecek kadar erken demektir. Bay Pymʼin saati herkesi {in time} getirir; artan beş dakikadan bir mahalle doğar.
+yanlis: {The train left in time, at nine exactly.}|{The train left on time, at nine exactly.}|tam vaktinde: {on time}
+yanlis: {The clock goes five minutes forward.}|{The clock is five minutes fast.}|(saat) ileri: {fast}
+soz: council = belediye meclisi
+soz: cousin = kuzen
+soz: on time = tam vaktinde
+soz: in time = yetişecek kadar erken
+soz: to spare = artan, fazladan
+soz: bus stop = otobüs durağı
+soz: birth = doğum
+orn: We got there just in time. = Tam zamanında yetiştik.
+orn: My watch is ten minutes slow. = Saatim on dakika geri.
+orn: Have you got five minutes to spare? = Ayıracak beş dakikan var mı?
+[dene]
+sec|{I arrived ___ to say goodbye.} (yetiştim)|{in time}|{on time};{at time};{by time}|yetişmek
+sec|Bay Pym saatin düzeltilmesini neden istemez?|Artan beş dakikada insanlar konuşuyor.|Saat onundur.;Belediyeyi sevmez.;Albert kızar.|{to spare}
+[test]
+sirala|“Ayıracak beş dakikan var mı?”|{Have you got five minutes to spare?}|{for}|{to spare}
+esle|Saati anlamıyla eşleştir.|{fast}=ileri;{slow}=geri;{on time}=tam vaktinde;{in time}=yetişecek kadar erken||Saat dili
+dinle|{My watch is ten minutes slow.}|Saatim on dakika geri.|Saatim çok ağır.;On dakika bekle.;Saat onu geçti.|{slow}
+
+@ 5
+tablo: The night and the desk|Told;Telling|{three to four o'clock};{breakfast to candlelight}|{the rain};{a shorter candle}|{the umbrella opens};{a space on the page}
+tablo: Doors left shut|Line;What it hides|{That is another chapter.};hanımın yazgısı|{I leave a space here.};amcanın düşüncesi|{I have still not been born.};asıl konu
+anlat: Anlatıcı “O başka bir bölüm,” demişti. İşte o bölüm (bu ders için yazıldı):
+oku: The other chapter is short, and I shall be blamed for it. = Öteki bölüm kısadır ve suçu bana yüklenecek.
+oku: The lady came out of the shop by the other door. There are shops like that, Sir; I could name you several. = Hanım dükkândan öteki kapıdan çıktı. Böyle dükkânlar vardır beyefendi; size birkaçını sayabilirim.
+oku: She looked for him for eleven minutes in the wrong street, in the rain, which is how she came to marry a doctor. = Onu yanlış sokakta, yağmurda, on bir dakika aradı; bir hekimle evlenmesi de böyle oldu.
+oku: On the night when I was not yet born she heard a knock, and lent the midwife a lamp. = Henüz doğmadığım gece kapının çalındığını duydu ve ebeye bir lamba ödünç verdi.
+oku: "What a small umbrella," she said, looking out. "I had one like it." = “Ne küçük bir şemsiye,” dedi dışarı bakarak. “Benim de böyle bir tane vardı.”
+oku: My uncle, who was standing under it, or rather beside it, said that it was a common kind. = Altında, daha doğrusu yanında duran amcam, sık görülen bir tür olduğunu söyledi.
+anlat: On bir dakika ile on bir kış yan yana. Amcanın son cümlesi bir yalan değil, bir armağandır: Kadının kapanmış kapısını açmaz. {or rather beside it} ise anlatıcının sevgi dolu dipnotudur.
+yanlis: {which is how she came marry a doctor}|{which is how she came to marry a doctor}|{come to}
+yanlis: {I had one alike it.}|{I had one like it.}|{like} + ad ya da zamir
+soz: blame = suçlamak
+soz: several = birkaç
+soz: marry = evlenmek
+soz: or rather = daha doğrusu
+soz: common = yaygın, sık görülen
+soz: lend = ödünç vermek
+soz: kind = tür; iyi yürekli
+orn: Don't blame the weather. = Suçu havaya atma.
+orn: She married a baker, or rather, a bakery. = Bir fırıncıyla, daha doğrusu bir fırınla evlendi.
+orn: How did you come to live here? = Burada yaşamaya nasıl başladın?
+[dene]
+sec|Amca şemsiye için neden “sık görülen bir tür” der?|Kadının geçmişini açmamak için|Şemsiyeyi beğenmediği için;Satmak istediği için;Tanımadığı için|bir armağan
+sec|{How did you ___ to know him?}|{come}|{came};{coming};{go}|{come to}
+[test]
+sirala|“Suçu havaya atma.”|{Don't blame the weather.}|{for}|{blame} + nesne
+esle|Süreyi kişisiyle eşleştir.|on bir kış=amca;on bir dakika=hanım;bir gün=anlatıcının masası;bir saat=doğum gecesi||Saatler
+sec|{I have a bag ___ yours.}|{like}|{alike};{as};{likely}|gibi
+
+@ 6
+tablo: Pages that speak|Page;What it says|{black};yas|{blank};okurun işi|{marbled};yinelenemez an
+tablo: A novel in instalments|Yıl;Olay|1759;ilk iki cilt|1761;ebrulu sayfa, üçüncü ciltte|1767;dokuzuncu cilt
+kultur: Sterneʼin siyah sayfası ilk baskıda 73. sayfaydı ve sevilen bir kişinin, Yorickʼin ölümünü bildiriyordu. 2009ʼda, 250. yılında, Sterneʼin evi Shandy Hallʼda bir sergi açıldı: Tam 73 sanatçı ve yazardan kendi “siyah sayfa”larını yapmaları istendi! İki yıl sonra sıra ebrulu sayfaya geldi; o 169. sayfadaydı, bu yüzden 169 sanatçı çağrıldı. Yapıtlar açık artırmayla satıldı, alıcı kimin yaptığını ancak sonra öğrendi. Bir sayfa numarası, konuk listesi oldu.
+anlat: Böyle bir sergide bir ziyaretçi ile salon görevlisi (konuşma ve yapıtlar düşseldir, bu ders için yazıldı):
+kon: Visitor: It's just black. = Bu yalnızca siyah.
+kon: Guard: That one's wool. = O yünden.
+kon: Visitor: And this one? = Ya bu?
+kon: Guard: Burnt toast. = Yanmış ekmek.
+kon: Visitor: You're winding me up. = Benimle dalga geçiyorsunuz.
+kon: Guard: Smell it. = Koklayın.
+kon: Visitor: ... So it is. And what does it mean? = ... Gerçekten öyle. Peki ne anlama geliyor?
+kon: Guard: That depends on who you're missing, sir. = Bu, kimi özlediğinize bağlı efendim.
+yanlis: {It depends from you.}|{It depends on you.}|{depend on}
+yanlis: {The page marks the dead of Yorick.}|{The page marks the death of Yorick.}|ad: {death}
+soz: mourning = yas
+soz: guard = görevli, bekçi
+soz: death = ölüm
+soz: depend on = -e bağlı olmak
+soz: blank = boş (sayfa)
+soz: smell = koklamak; koku
+soz: visitor = ziyaretçi
+orn: It depends on the weather. = Havaya bağlı.
+orn: Smell these roses! = Şu gülleri kokla!
+orn: The last page is blank. = Son sayfa boş.
+[dene]
+sec|2009 sergisine neden 73 sanatçı çağrıldı?|Siyah sayfa ilk baskıda 73. sayfadaydı.|Sterne 73 yıl yaşadı.;Roman 73 bölümdü.;Salonda 73 sandalye vardı.|{the black page}
+sec|{It depends ___ the time.}|{on}|{from};{of};{to}|{depend on}
+[test]
+sirala|“Bu, havaya bağlı.”|{It depends on the weather.}|{from}|{depend on}
+esle|Sayfayı anlamıyla eşleştir.|{black}=yas;{blank}=okurun işi;{marbled}=yinelenemez an;{skipped}=oyun||Konuşan sayfalar
+dinle|{The last page is blank.}|Son sayfa boş.|Son sayfa siyah.;Son sayfa yırtık.;Son sayfayı okudum.|{blank}
+
+@ 7|Dinleme|The announcement that lost its way
+anlat: Küçük bir istasyonda akşam duyurusu. Metne bakmadan dinle: Yolcuya gereken üç bilgi nedir, gerisi kimin yüreğidir? (Bu ders için yazıldı.)
+oku: Good evening. The seven-fifteen to Dover is running eleven minutes late. = İyi akşamlar. Doverʼa giden yedi on beş treni on bir dakika gecikmeli.
+oku: This is owing to a swan on the line at Marsh Lane, which, the driver tells us, is in no hurry. = Bunun nedeni Marsh Laneʼde rayın üstündeki bir kuğu; sürücünün dediğine göre hiç acelesi yokmuş.
+oku: My late wife used to feed them. But I digress. = Rahmetli eşim onları beslerdi. Ama konudan sapıyorum.
+oku: Passengers for Dover may wait on platform two, where there is a bench with a view of the sunset, which is on time. = Dover yolcuları ikinci peronda bekleyebilir; orada gün batımını gören bir bank var; gün batımı tam vaktinde.
+oku: To return to my subject: the swan has moved. We apologise for any inconvenience, and for the end of the sunset. = Konuma dönersem: Kuğu çekildi. Verdiğimiz rahatsızlık için özür dileriz; gün batımının bitişi için de.
+soz: announcement = duyuru
+soz: owing to = … yüzünden, nedeniyle
+soz: late = geç; rahmetli
+soz: feed = beslemek
+soz: passenger = yolcu
+soz: sunset = gün batımı
+soz: inconvenience = rahatsızlık, zahmet
+soz: apologise = özür dilemek
+tablo: Facts and feelings|Fact;Digression|{eleven minutes late};{in no hurry}|{platform two};{a view of the sunset}|{the swan has moved};{the end of the sunset}
+tablo: Two kinds of late|Phrase;Türkçe|{The train is late.};Tren gecikti.|{my late wife};rahmetli eşim|{It's getting late.};Geç oluyor.
+anlat: Üç bilgi yeter: on bir dakika, ikinci peron, kuğu çekildi. Ama duyuruyu unutulmaz yapan, trenle aynı cümleye sığan iki gecikmedir: {eleven minutes late} ve {my late wife}.
+yanlis: {The train has eleven minutes late.}|{The train is eleven minutes late.}|{be late}
+yanlis: {We apologise of the delay.}|{We apologise for the delay.}|{apologise for}
+orn: The match was cancelled owing to rain. = Maç yağmur yüzünden iptal edildi.
+orn: Please don't feed the ducks. = Lütfen ördekleri beslemeyin.
+orn: It's getting late; let's go home. = Geç oluyor; eve gidelim.
+anlat: Dinleme görevi: Kaydı ikinci kez dinle ve duyuruyu yalnız bilgiyle, üç kısa cümlede yaz. Sonra kendi duyurunu kaydet: bir gecikme, bir neden, iki sapma ve {But I digress}. Dinleyen kaç bilgiyi yakalayabildi?
+[dene]
+sec|Tren neden gecikti?|Rayda bir kuğu vardı.|Gün batımı uzundu.;Sürücü hastaydı.;Peron doluydu.|{owing to a swan}
+sec|{my late wife} ne demektir?|rahmetli eşim|geç kalan eşim;yaşlı eşim;eski evim|{late}
+yaz|“Yolcu” sözcüğünü İngilizce yaz.|{passenger}||iki {s}
+sirala|“Tren on dakika gecikmeli.”|{The train is ten minutes late.}|{has}|{be late}
+dinle|{Please don't feed the ducks.}|Lütfen ördekleri beslemeyin.|Lütfen ördekleri kovalamayın.;Ördekler acıkmış.;Ördeklere ekmek verin.|{feed}
+[test]
+esle|Bilgiyi sapmasıyla eşleştir.|{eleven minutes late}={in no hurry};{platform two}={a view of the sunset};{the swan has moved}={the end of the sunset};{Marsh Lane}={My wife used to feed them}||Duyuru
+sec|{We apologise ___ the noise.}|{for}|{of};{about to};{from}|{apologise for}
+dinle|{It's getting late.}|Geç oluyor.|Geç kaldın.;Daha erken.;Tren geldi.|{get late}
+sirala|“Maç yağmur yüzünden iptal edildi.”|{The match was cancelled owing to rain.}|{because}|{owing to} + ad
+yaz|“Gün batımı” sözcüğünü İngilizce yaz.|{sunset}||{sun-set}
+sec|Duyurucu en çok neye üzülür?|gün batımının bitmesine|trenin gecikmesine;kuğunun gitmesine;yolcuların azlığına|son cümle
+sec|Yolcuya gerekmeyen bilgi hangisidir?|Eşinin kuğuları beslediği|Trenin on bir dakika geciktiği;Peron numarası;Kuğunun çekildiği|sapma
+dinle|{The sunset is on time.}|Gün batımı tam vaktinde.|Gün batımı bitti.;Güneş geç doğdu.;Akşam erken geldi.|{on time}
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özetteki sözlerden üçünü kullanarak bir yol tarifi yaz; tarifin en az iki yan kapısı olsun.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Dediğim gibi;{as I was saying}|Harika çıktı;{It turned out to be excellent}|İlk kez görüyorum;{It's the first time I've seen it}|Tam yetiştik;{just in time}|Daha doğrusu;{or rather}|Duruma bağlı;{It depends}|Yağmur yüzünden;{owing to rain}
+anlat: Çeviri tuzağı: “Merak etmek” İngilizcede dörde ayrılır. İçinden sormak {wonder}: {I wonder where he is.} Kaygılanmak {worry}: {Don't worry!} İlgi duymak {be curious about}. Bir uğraşa merak sarmak ise {take up}: {She took up painting.} Birine {Don't wonder!} dersen onu avutmaz, düşünmesini yasaklarsın.
+yanlis: “Merak etme, gelir.” = {Don't wonder, he'll come.}|“Merak etme, gelir.” = {Don't worry, he'll come.}|kaygı
+orn: I wonder what time it is. = Acaba saat kaç?
+orn: He took up chess at seventy. = Yetmişinde satranca merak sardı.
+orn: Cats are curious about boxes. = Kediler kutuları merak eder.
+soz: wonder = merak etmek, acaba demek
+soz: worry = kaygılanmak
+soz: curious = meraklı
+soz: take up = (bir uğraşa) başlamak
+oku: The tour guide = Tur rehberi
+oku: The tour was called The Castle in One Hour, and in nineteen years Mrs Quill had never once got there. = Turun adı “Bir Saatte Kale”ydi ve Bayan Quill on dokuz yılda oraya bir kez bile varmamıştı.
+oku: "Before the castle," she would say, "the pump"; and from the pump one came to the well, and from the well to the boy who fell in, and his hat. = “Kaleden önce,” derdi, “tulumba”; tulumbadan kuyuya, kuyudan da içine düşen oğlana ve şapkasına gelinirdi.
+oku: Visitors complained. Then they went home and told everybody about the hat. = Ziyaretçiler yakınırdı. Sonra evlerine gider, herkese şapkayı anlatırlardı.
+oku: The council sent a young man to do the tour properly. He did the castle in fifty-five minutes, with dates. = Belediye turu düzgün yapsın diye genç bir adam gönderdi. Kaleyi elli beş dakikada, tarihleriyle bitirdi.
+oku: At the end a small girl put up her hand. "Where's the hat?" = Sonunda küçük bir kız elini kaldırdı. “Şapka nerede?”
+oku: He looked it up. There was no hat. There had never been a boy. There was hardly a well. = Araştırdı. Şapka yoktu. Oğlan hiç olmamıştı. Kuyu bile yok sayılırdı.
+oku: On Monday he took the tour as far as the pump, and stopped, and heard himself say, "Before the castle ..." = Pazartesi günü turu tulumbaya dek götürdü, durdu ve kendini şöyle derken duydu: “Kaleden önce ...”
+soz: castle = kale, şato
+soz: tour guide = tur rehberi
+soz: pump = tulumba; pompa
+soz: well = kuyu
+soz: complain = yakınmak
+soz: properly = düzgün, gerektiği gibi
+soz: hardly = neredeyse hiç
+soz: as far as = -e kadar (yer)
+anlat: Genç adam doğruları anlatır, kimse sormaz; Bayan Quill şapkayı anlatır, bir çocuk onu arar. {There was hardly a well} cümlesi gerçeği azaltır, öyküyü büyütür. Son sözcükler: Sapma artık bulaşmıştır.
+anlat: Yazma görevi: Bir işini hep yarıda bırakıp başka bir şey anlatan birini on–on iki İngilizce cümlede yaz. Yerine gelen “doğru” kişi, son cümlede onun kalıbını kullansın.
+[dene]
+sec|Küçük kız neyi arar?|hiç var olmamış bir şapkayı|kaleyi;tulumbayı;rehberi|öykünün gücü
+sec|“Merak etme!”|{Don't worry!}|{Don't wonder!};{Don't be curious!};{Don't take up!}|kaygı
+sirala|“Acaba saat kaç?”|{I wonder what time it is.}|{is it}|dolaylı soru: düz sıra
+yaz|“Kale” sözcüğünü İngilizce yaz.|{castle}||{t} okunmaz
+dinle|{He took up chess at seventy.}|Yetmişinde satranca merak sardı.|Yetmiş kez satranç oynadı.;Satranç tahtasını kaldırdı.;Yetmişinde satrancı bıraktı.|{take up}
+[test]
+esle|“Merak etmek”i eşleştir.|içinden sormak={wonder};kaygılanmak={worry};ilgi duymak={be curious};uğraşa başlamak={take up}||Dört merak
+sec|Genç rehber pazartesi neden tulumbada durur?|Sapmanın değerini anlamıştır.|Yolu unutmuştur.;Kale kapalıdır.;Yorulmuştur.|{Before the castle ...}
+sirala|“Kediler kutuları merak eder.”|{Cats are curious about boxes.}|{for}|{curious about}
+dinle|{There was hardly a well.}|Kuyu yok denecek kadardı.|Kuyu çok derindi.;Kuyu zor bulundu.;Kuyudan su çekildi.|{hardly}
+sec|{He looked it up.} ne demektir?|Kaynaklardan araştırdı.|Yukarı baktı.;Onu kaldırdı.;Gözden kaçırdı.|{look up}
+yaz|“Yakınmak” sözcüğünü İngilizce yaz.|{complain}||{com-plain}
+sec|Ziyaretçiler evde neyi anlatır?|şapkayı|tarihleri;biletin fiyatını;kalenin boyunu|akılda kalan
+sec|{We walked as ___ as the river.}|{far}|{long};{much};{near}|yer sınırı
+
+@@
+sec|{I wonder where ___.}|{she is}|{is she};{does she};{she is it}|düz sıra
+esle|Sözcüğü anlamıyla eşleştir.|{cousin}=kuzen;{castle}=kale;{bride}=gelin;{sunset}=gün batımı||Yeni sözler
+sirala|“Tam zamanında yetiştik.”|{We got there just in time.}|{on}|{in time}
+dinle|{Turn left at the bridge.}|Köprüden sola dön.|Köprüde sola park et.;Köprüyü geçme.;Köprü solda kaldı.|{turn left}
+sec|Shandy Hallʼdaki 169 sanatçılık sergi hangi sayfayı kutladı?|ebrulu sayfayı|siyah sayfayı;boş sayfayı;ilk sayfayı|{the marbled page}

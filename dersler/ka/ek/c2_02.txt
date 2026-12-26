@@ -1,0 +1,282 @@
+@ 1
+tablo: Yapılamaz sıfatlar|Kök;Sıfat;Türkçe|{დაშრობა};{დაუშრობელი};kurutulamaz|{დავიწყება};{დაუვიწყარი};unutulmaz|{დაღლა};{დაუღალავი};yorulmaz|{შედარება};{შეუდარებელი};eşsiz
+tablo: Ad seslenişe dönünce|Ad;Sesleniş|{მზე};{მზეო}|{ზღვა};{ზღვაო}|{მეგობარი};{მეგობარო}|{უღრუბლო ცა};{ცაო უღრუბლოვ}
+anlat: Kaside sıfatları bugün en çok reklamda yaşar. Çay satıcısı ile sabırlı bir müşteri:
+kon: გამყიდველი: დაუვიწყარი, შეუდარებელი, დაუშრობელი ჩაი! = Unutulmaz, eşsiz, tükenmez çay!
+kon: მყიდველი: დაუშრობელი? = Tükenmez mi?
+kon: გამყიდველი: ეს პოეზიაა. = Bu şiir.
+kon: მყიდველი: და გემო როგორი აქვს? = Peki tadı nasıl?
+kon: გამყიდველი: გემო ... ჩაის. = Tadı ... çay tadı.
+kon: მყიდველი: მაშინ ერთი კოლოფი მომეცით. = O zaman bir kutu verin.
+kon: გამყიდველი: რომელი? დაუვიწყარი თუ შეუდარებელი? = Hangisinden? Unutulmazdan mı, eşsizden mi?
+kon: მყიდველი: იაფი. = Ucuzundan.
+anlat: Üç büyük sıfat, tek küçük soruyla söner: “Tadı nasıl?” Övgü, övülene dokunmuyorsa yalnız sestir.
+yanlis: {მეგობარი, მოდი აქ!}|{მეგობარო, მოდი აქ!}|sesleniş: {-ო}
+yanlis: {ეს დღე დაივიწყარია.}|{ეს დღე დაუვიწყარია.}|{და-უ-}
+soz: დაუვიწყარი = unutulmaz
+soz: დაუღალავი = yorulmaz
+soz: გემო = tat
+soz: კოლოფი = kutu
+soz: იაფი = ucuz
+soz: პოეზია = şiir (sanatı)
+soz: მყიდველი = alıcı, müşteri
+orn: ეს დაუვიწყარი საღამო იყო. = Unutulmaz bir akşamdı.
+orn: სუპს კარგი გემო აქვს. = Çorbanın tadı güzel.
+orn: იაფი ბილეთი აღარ დარჩა. = Ucuz bilet kalmadı.
+[dene]
+sec|“Yorulmaz” hangisidir?|{დაუღალავი}|{დაღლილი};{დაუვიწყარი};{უღრუბლო}|{დაღლა}
+sec|{ზღვა} adına nasıl seslenilir?|{ზღვაო}|{ზღვავ};{ზღვას};{ზღვით}|{-ო}
+[test]
+esle|Kökü sıfatıyla eşleştir.|{დაშრობა}={დაუშრობელი};{დავიწყება}={დაუვიწყარი};{დაღლა}={დაუღალავი};{შედარება}={შეუდარებელი}||Yapılamaz
+sirala|“Unutulmaz bir akşamdı.”|{ეს დაუვიწყარი საღამო იყო.}|{საღამოს}|{იყო} sonda
+sec|{ცაო უღრუბლო___!}|{ვ}|{ს};{მ};{თ}|{-ო} ile bitene
+
+@ 2
+tablo: Uyak çiftleri|Söz;Uyağı|{მზიანო};{ხმიანო}|{ნათელი};{სანთელი}|{ქარი};{კარი}|{მთვარე};{მწარე}
+tablo: Her adım başka bir duyu|Duyu;Sıfat|göz;{ელვარე}|kulak;{ხმიანი}|el;{რბილი}|dil;{ტკბილი}
+anlat: Yaşlı bir şairin atölyesi. {მარცვალი} sözcüğünün iki anlamı bir avuçta buluşuyor (bu ders için yazıldı):
+oku: მოხუცი პოეტი შეგირდს ყოველ დილით ხუთ მარცვალს აძლევდა, ნამდვილ ხორბალს. = Yaşlı şair çırağına her sabah beş tane verirdi, gerçek buğday.
+oku: „თითო ნაბიჯს თითო მუჭა. მეტი ნუ აიღებ.“ = “Her adıma bir avuç. Fazlasını alma.”
+oku: შეგირდმა ერთხელ მეექვსე მარცვალი ჩამალა, ძალიან ლამაზი სიტყვისთვის. = Çırak bir keresinde altıncı bir tane sakladı, çok güzel bir sözcük için.
+oku: ლექსი ხმამაღლა წაიკითხა. კართან ქათამი იდგა. მან თავი გვერდზე გადახარა. = Şiiri yüksek sesle okudu. Kapıda bir tavuk duruyordu. Başını yana eğdi.
+oku: „ხედავ?“ თქვა პოეტმა. „ქათამმაც იცის, რომ ერთი მარცვალი ზედმეტია.“ = “Görüyor musun?” dedi şair. “Bir tanenin fazla olduğunu tavuk bile biliyor.”
+anlat: Tavuk taneyi mi duydu, heceyi mi? Şaka tek sözcükte döner. Ölçü bilgisi önce kulakta, sonra parmakta, en son kuramdadır.
+yanlis: {ხუთ მარცვლებს აძლევდა.}|{ხუთ მარცვალს აძლევდა.}|sayıdan sonra tekil
+yanlis: {ქათამი თავი გადახარა.}|{ქათამმა თავი გადახარა.}|yapan {-მა}
+soz: შეგირდი = çırak
+soz: ხორბალი = buğday
+soz: მუჭა = avuç dolusu
+soz: ქათამი = tavuk
+soz: ჩამალა = (içine) sakladı
+soz: რბილი = yumuşak
+soz: თითო = birer
+soz: გადახარა = (yana) eğdi
+orn: ბავშვებს თითო ვაშლი მივეცი. = Çocuklara birer elma verdim.
+orn: ეს პური რბილია. = Bu ekmek yumuşak.
+orn: ერთი მუჭა მარილი დაამატე. = Bir avuç tuz ekle.
+[dene]
+sec|{მარცვალი} hangi iki anlamı taşır?|hece ve tane|dize ve kapı;tavuk ve buğday;uyak ve ışık|şakanın kaynağı
+sec|{ნათელი} sözünün uyağı hangisidir?|{სანთელი}|{ხორბალი};{ქათამი};{რბილი}|son sesler
+[test]
+sirala|“Çocuklara birer elma verdim.”|{ბავშვებს თითო ვაშლი მივეცი.}|{ვაშლები}|{თითო} + tekil
+esle|Sıfatı duyusuyla eşleştir.|{ელვარე}=göz;{ხმიანი}=kulak;{რბილი}=el;{ტკბილი}=dil||Duyular
+dinle|{ეს პური რბილია.}|Bu ekmek yumuşak.|Bu ekmek sıcak.;Bu ekmek kuru.;Bu ekmek benim.|{რბილი}
+
+@ 3
+tablo: Hangi soruyu soruyor?|Övgü;Dalkavukluk|{რა გააკეთა?};{რა მინდა მისგან?}|{კარს აღებდა ყველას};{ბატონო, ბრწყინვალე ხართ!}
+tablo: Işığın dört basamağı|Sözcük;Türkçe|{ნათელი};aydınlık|{ელვარე};pırıl pırıl|{ბრწყინვალე};göz alıcı|{დიდებული};ulu
+anlat: Müdürün yeni şapkası. Odada üç kişi, tek gözlemci:
+kon: უფროსი: ჩემი ახალი ქუდი როგორია? = Yeni şapkam nasıl?
+kon: პირველი თანაშემწე: ბრწყინვალე! = Göz alıcı!
+kon: მეორე თანაშემწე: დიდებული! = Muhteşem!
+kon: უფროსი: თქვენ რატომ დუმხართ? = Siz neden susuyorsunuz?
+kon: დამლაგებელი: ფასი ჰკიდია. = Fiyat etiketi asılı.
+kon: უფროსი: ... მართლა? = ... Gerçekten mi?
+kon: დამლაგებელი: უკან. დილიდან. = Arkada. Sabahtan beri.
+kon: უფროსი: ხვალიდან ქუდებზე თქვენ გკითხავთ. = Yarından sonra şapkaları size soracağım.
+anlat: Dalkavuk yalan söylemez belki, ama gördüğünü saklar. Gerçek saygı kimi zaman bir etiketi göstermektir.
+yanlis: {ფასს ჰკიდია.}|{ფასი ჰკიდია.}|asılı olan yalın
+yanlis: {ხვალიდან მას ქუდს ვკითხავ.}|{ხვალიდან მას ქუდზე ვკითხავ.}|konu: {-ზე}
+soz: თანაშემწე = yardımcı, asistan
+soz: დამლაგებელი = temizlik görevlisi
+soz: ჰკიდია = asılı duruyor
+soz: უფროსი = şef, amir; büyük (yaşça)
+soz: დუმხართ = susuyorsunuz
+soz: ხვალიდან = yarından başlayarak
+soz: დილიდან = sabahtan beri
+orn: კედელზე სურათი ჰკიდია. = Duvarda resim asılı.
+orn: დილიდან წვიმს. = Sabahtan beri yağmur yağıyor.
+orn: ხვალიდან ადრე ავდგები. = Yarından sonra erken kalkacağım.
+[dene]
+sec|Müdür neden temizlik görevlisine danışacak?|Gördüğünü söyleyen tek kişi odur.|Şapka satar.;En eski çalışandır.;Onu övmüştür.|etiket
+sec|“Sabahtan beri”|{დილიდან}|{დილამდე};{დილისთვის};{დილით}|{-იდან}
+[test]
+sirala|“Duvarda büyük bir resim asılı.”|{კედელზე დიდი სურათი ჰკიდია.}|{სურათს}|asılı olan yalın
+esle|Sözcüğü anlamıyla eşleştir.|{ხოტბა}=övgü şiiri;{მლიქვნელი}=dalkavuk;{თავმდაბლობა}=alçakgönüllülük;{დამსახურება}=hak ediş||Övgü sözlüğü
+sec|Işık basamaklarının en üstü|{დიდებული}|{ნათელი};{ელვარე};{ბრწყინვალე}|ışık değil, ululuk
+
+@ 4
+tablo: Sıfatın yerine olgu|Sıfat;Olgu|{კეთილი};{ხელთათმანი იპოვა}|{მზრუნველი};{კლასს ათბობდა}|{თავმდაბალი};{კიბის ქვეშ იდგა}
+tablo: Konuşmanın üç kapısı|Kapı;Örnek|sahne;{ზამთარში დილის ექვსზე მოდის}|ayrıntı;{სამი ხელთათმანი მან იპოვა}|teşekkür;{გმადლობთ, ბატონო შალვა}
+anlat: Tören günü. Kısa konuşma okundu, şimdi söz Şalva Beyʼde:
+kon: ნინო: ბატონო შალვა, სიტყვა თქვენია. = Şalva Bey, söz sizin.
+kon: შალვა: სიტყვა არ მაქვს. ცოცხი მაქვს. = Sözüm yok. Süpürgem var.
+kon: ლევანი: მაშინ ის გვაჩვენეთ! = O zaman bize onu gösterin!
+kon: შალვა: ოცდაათი წელია, ერთი და იგივე ცოცხი. ტარი ორჯერ გამოვცვალე, თავი – ცხრაჯერ. = Otuz yıldır aynı süpürge. Sapını iki kez değiştirdim, başını dokuz kez.
+kon: ანა: მაშ, ძველი რა დარჩა? = Peki eskiden ne kaldı?
+kon: შალვა: დილის ექვსი საათი. = Sabahın altısı.
+kon: ნინო: ... ეს დღის საუკეთესო სიტყვა იყო. = ... Bu, günün en iyi konuşmasıydı.
+anlat: Şalva Bey bilmeden eski bir felsefe sorusunu yanıtlar: Bütün parçaları değişen şey aynı mıdır? Ona göre süpürgeyi aynı kılan parça değil, saattir.
+yanlis: {თავი ცხრა გამოვცვალე.}|{თავი ცხრაჯერ გამოვცვალე.}|kez: {-ჯერ}
+yanlis: {მე ცოცხი ვარ.}|{მე ცოცხი მაქვს.}|bende var
+soz: ტარი = sap
+soz: გამოვცვალე = değiştirdim
+soz: მზრუნველი = özenli, ilgilenen
+soz: საუკეთესო = en iyi
+soz: ათბობდა = ısıtırdı
+soz: გვაჩვენეთ = bize gösterin
+soz: კეთილი = iyi yürekli
+orn: ნათურა გამოვცვალე. = Ampulü değiştirdim.
+orn: ეს ჩემი საუკეთესო მეგობარია. = Bu benim en iyi arkadaşım.
+orn: კვირაში ორჯერ ვცურავ. = Haftada iki kez yüzerim.
+[dene]
+sec|Şalva Beyʼe göre süpürgeyi aynı kılan nedir?|her sabahın altısı|sapı;başı;rengi|alışkanlık
+sec|“İki kez”|{ორჯერ}|{ორი};{ორივე};{მეორე}|{-ჯერ}
+[test]
+sirala|“Haftada üç kez yüzerim.”|{კვირაში სამჯერ ვცურავ.}|{სამი}|{-ჯერ}
+esle|Sıfatı olgusuyla eşleştir.|{კეთილი}={ხელთათმანი იპოვა};{მზრუნველი}={კლასს ათბობდა};{თავმდაბალი}={კიბის ქვეშ იდგა};{დაუღალავი}={ოცდაათი წელი მუშაობდა}||Olgu ver
+dinle|{ეს ჩემი საუკეთესო მეგობარია.}|Bu benim en iyi arkadaşım.|Arkadaşım çok iyi.;Bu arkadaşımın evi.;İyi bir arkadaş arıyorum.|{საუკეთესო}
+
+@ 5
+tablo: İki övgü|Beka;Makvala|{მზეო დაუბნელებელო};{გუშინ ჭასთან დაგინახე}|{ოქრო};{სათლი}
+tablo: Kraliçenin yüzünde|An;İşaret|Beka bitirince;{თავი დაუქნია}|Makvala söyleyince;{გაწითლდა}|en sonda;{ბეჭედი მოიძრო}
+anlat: Peki kovası düşen çocuk ne biliyordu? Öykünün öteki kapısı (bu ders için yazıldı):
+oku: ბავშვი, რომელსაც სათლი ჩაუვარდა, იმ საღამოს შინ გვიან დაბრუნდა. = Kovasını düşüren çocuk o akşam eve geç döndü.
+oku: „სად იყავი?“ ჰკითხა მამამ. „ერთი ქალი დამეხმარა.“ = “Neredeydin?” diye sordu babası. “Bir kadın bana yardım etti.”
+oku: „ვინ?“ „არ ვიცი. ხელები ჩემსავით ცივი ჰქონდა.“ = “Kim?” “Bilmiyorum. Elleri benimkiler gibi soğuktu.”
+oku: მეორე დღეს კართან ახალი სათლი იდგა. ზედ არაფერი ეწერა. = Ertesi gün kapıda yeni bir kova duruyordu. Üstünde hiçbir şey yazmıyordu.
+oku: ბავშვმა წყალი ამოიღო, სათლში ჩაიხედა და გაიღიმა. = Çocuk su çekti, kovanın içine baktı ve gülümsedi.
+oku: წყალში ცა იდგა, უღრუბლო. = Suda gök duruyordu, bulutsuz.
+anlat: Son cümlede iki övgü birleşir: Bekaʼnın “bulutsuz gök”ü, Makvalaʼnın kovasının içinde görünür. Çocuk ise kraliçeyi hiç tanımadan onu en doğru sözle över: “Elleri benimkiler gibi soğuktu.”
+yanlis: {ერთმა ქალმა დამეხმარა.}|{ერთი ქალი დამეხმარა.}|yardım eden yalın
+yanlis: {ბავშვი წყალი ამოიღო.}|{ბავშვმა წყალი ამოიღო.}|yapan {-მა}
+soz: დამეხმარა = bana yardım etti
+soz: ჩაიხედა = içine baktı
+soz: გაიღიმა = gülümsedi
+soz: ამოიღო = (içinden) çıkardı
+soz: გვიან = geç
+soz: ეწერა = yazıyordu
+soz: სასახლე = saray
+orn: უცნობი კაცი დამეხმარა. = Tanımadığım bir adam bana yardım etti.
+orn: სარკეში ჩაიხედა და გაიღიმა. = Aynaya baktı ve gülümsedi.
+orn: დღეს გვიან მოვალ. = Bugün geç geleceğim.
+[dene]
+sec|Yeni kovayı kimin gönderdiğini okur nereden bilir?|Üstünde hiçbir şey yazmamasından|Kovanın altın olmasından;Babanın sözünden;Kovadaki imzadan|sessiz iyilik
+sec|{ერთი ქალ___ დამეხმარა.}|{ი}|{მა};{ს};{ით}|yardım eden yalın
+[test]
+sirala|“Tanımadığım bir adam bana yardım etti.”|{უცნობი კაცი დამეხმარა.}|{კაცმა}|yalın
+esle|Sözü şairiyle ya da kişisiyle eşleştir.|{მზეო დაუბნელებელო}=Beka;{ჭასთან დაგინახე}=Makvala;{ხელები ცივი ჰქონდა}=çocuk;{ბექას ოქრო მიეცით}=kraliçe||Dört ses
+sec|Son görüntü hangi iki övgüyü birleştirir?|bulutsuz gök ve kova|altın ve yüzük;alkış ve kuyu;taç ve taht|suda gök
+
+@ 6
+tablo: İki kaside şairi|{ჩახრუხაძე};{შავთელი}|müzikli;kitabî|Tamar;Davit ile Tamar
+tablo: Unvan merdiveni|Unvan;Türkçe|{დედოფალი};kraliçe (kralın eşi)|{მეფე};kral, hükümdar|{მეფეთ მეფე};krallar kralı
+kultur: Tamarʼın sözle çizilmiş portresi çok, boyayla çizilmişi azdır: Bugüne yalnız dört ya da beş duvar resmi kaldı. Bunlardan biri, Tiflis yakınındaki Betania Kilisesiʼnde yüzyıllarca kir altında uyudu. 1851ʼde ressam Grigori Gagarin yıkık yapıda onu buldu, temizledi ve dünyaya duyurdu! Yanındaki yazı ona “kraliçe” demez: “krallar kralı”dır. Kasidenin sesiyle duvarın yazısı aynı unvanda buluşur.
+anlat: Bugün bir onarım iskelesinde (kişiler düşseldir, bu ders için yazıldı):
+kon: სტუდენტი: ქალია, წარწერა კი ამბობს: მეფე. = Bir kadın bu, ama yazıt “kral” diyor.
+kon: რესტავრატორი: ფრთხილად. საღებავი ჯერ სუსტია. = Dikkat. Boya daha zayıf.
+kon: სტუდენტი: იქნებ მხატვარი შეცდა? = Belki ressam yanıldı?
+kon: რესტავრატორი: ყველა ტაძარში ერთნაირად? = Her kilisede aynı biçimde mi?
+kon: სტუდენტი: ... მაშ, შეცდომა არ არის. = ... Demek yanlış değil.
+kon: რესტავრატორი: სიტყვა საქმეს ასახელებს და არა კაბას. = Sözcük işi adlandırır, giysiyi değil.
+yanlis: {ყველა ტაძრებში}|{ყველა ტაძარში}|{ყველა} + tekil
+yanlis: {მხატვარმა შეცდა.}|{მხატვარი შეცდა.}|yanılan yalın
+soz: წარწერა = yazıt
+soz: ფრთხილად = dikkatle; dikkat!
+soz: საღებავი = boya
+soz: სუსტი = zayıf
+soz: ტაძარი = kilise, tapınak
+soz: შეცდა = yanıldı
+soz: ფრესკა = duvar resmi (fresk)
+orn: ფრთხილად, კიბე სველია! = Dikkat, merdiven ıslak!
+orn: ამ წარწერას ვერ ვკითხულობ. = Bu yazıtı okuyamıyorum.
+orn: ყველა ადამიანი ცდება. = Her insan yanılır.
+[dene]
+sec|Betaniaʼdaki resmi 1851ʼde kim ortaya çıkardı?|Grigori Gagarin|İoane Şavteli;Çahruhadze;Akaki Şanidze|kir altından
+sec|Yazıt Tamarʼa neden “kral” der?|Unvan işe verildiği için|Ressam yanıldığı için;Kralı çizdiği için;Boya silindiği için|{მეფე}
+[test]
+sirala|“Dikkat, merdiven ıslak ve dar!”|{ფრთხილად, კიბე სველი და ვიწროა!}|{კიბეს}|{ფრთხილად}
+esle|Unvanı anlamıyla eşleştir.|{დედოფალი}=kraliçe;{მეფე}=hükümdar;{მეფეთ მეფე}=krallar kralı;{მეხოტბე}=övgü şairi||Saray
+sec|{ყველა ___ ცდება.}|{ადამიანი}|{ადამიანები};{ადამიანს};{ადამიანმა}|tekil, yalın
+
+@ 7|Dinleme|Üç övgü, bir kişi
+anlat: Üç kişi aynı kişiyi övüyor; mesleğini kimse söylemiyor. Metne bakmadan dinle ve son cümleden önce tahmin et (bu ders için yazıldı):
+oku: პირველი ქება. ქალაქის თავი: ოცდახუთი წლის უნაკლო სამსახურისთვის, ღრმა პატივისცემით. = Birinci övgü. Belediye başkanı: Yirmi beş yıllık kusursuz hizmeti için, derin saygıyla.
+oku: მეორე ქება. მეზობელი: წვიმაში სამ წუთს მიცდიდა. სამი წუთი ცოტა არ არის. = İkinci övgü. Komşu: Yağmurda üç dakika beni beklerdi. Üç dakika az değildir.
+oku: მესამე ქება. ბავშვი: ერთხელ საჭესთან დამსვა და მე დავასიგნალე! = Üçüncü övgü. Çocuk: Bir keresinde beni direksiyona oturttu ve kornaya ben bastım!
+oku: და თვითონ რა თქვა? „მე მხოლოდ კარს ვაღებდი. ხალხი თვითონ ამოდიოდა.“ = Peki kendisi ne dedi? “Ben yalnızca kapıyı açardım. İnsanlar kendileri binerdi.”
+soz: უნაკლო = kusursuz
+soz: პატივისცემა = saygı
+soz: მიცდიდა = beni beklerdi
+soz: საჭე = direksiyon
+soz: დავასიგნალე = kornaya bastım
+soz: ვაღებდი = açardım
+soz: მძღოლი = sürücü
+soz: ამოდიოდა = (yukarı, içeri) binerdi
+tablo: Kanıtına bak|Konuşan;Kanıtı|{ქალაქის თავი};{ოცდახუთი წელი}|{მეზობელი};{სამი წუთი}|{ბავშვი};{საჭე}
+tablo: Üç ton|Ton;Söz|resmî;{ღრმა პატივისცემით}|sıcak;{ცოტა არ არის}|coşkulu;{დავასიგნალე!}
+anlat: Yirmi beş yıl büyük sayıdır, ama akılda kalan üç dakikadır. Sürücünün kendi cümlesi ise alçakgönüllülüğün ders kitabıdır: Yolculuğu yolcuya verir.
+yanlis: {ხალხი თვითონ ამოდიოდნენ.}|{ხალხი თვითონ ამოდიოდა.}|{ხალხი} tekil
+yanlis: {მე კარი ვაღებდი.}|{მე კარს ვაღებდი.}|sürekli: nesne {-ს}
+orn: ხალხი უკვე შეიკრიბა. = İnsanlar toplandı bile.
+orn: პატივისცემით, ნინო. = Saygılarımla, Nino.
+orn: მძღოლმა კარი გააღო. = Sürücü kapıyı açtı.
+anlat: Dinleme görevi: Kaydı ikinci kez dinle, her övgüde yalnız sayıları ve nesneleri yaz. Sonra başka bir meslek seç, adını söylemeden üç kişinin ağzından öv ve kaydet; dinleyen tahmin etsin.
+[dene]
+sec|Övülen kişi kimdir?|otobüs sürücüsü|öğretmen;postacı;hekim|{საჭე, კარი}
+sec|En resmî söz hangisidir?|{ღრმა პატივისცემით}|{ცოტა არ არის};{დავასიგნალე};{მიცდიდა}|belediye başkanı
+yaz|“Sürücü” sözcüğünü Gürcüce yaz.|{მძღოლი}||üç ünsüzle başlar
+sirala|“Sürücü kapıyı bize açtı.”|{მძღოლმა კარი გაგვიღო.}|{მძღოლი}|yapan {-მა}
+dinle|{წვიმაში სამ წუთს მიცდიდა.}|Yağmurda üç dakika beni beklerdi.|Üç dakikada yağmur dindi.;Yağmurda üç kişi bekledik.;Üç dakika sonra geldi.|{მიცდიდა}
+[test]
+esle|Konuşanı kanıtıyla eşleştir.|{ქალაქის თავი}=yirmi beş yıl;{მეზობელი}=üç dakika;{ბავშვი}=direksiyon;{თვითონ}=kapı||Övgüler
+sec|{ხალხი უკვე ___.}|{შეიკრიბა}|{შეიკრიბნენ};{შეკრიბეს};{შევიკრიბე}|{ხალხი} tekil
+sirala|“İnsanlar kendileri binerdi.”|{ხალხი თვითონ ამოდიოდა.}|{ამოდიოდნენ}|{ხალხი} tekil
+yaz|“Saygı” sözcüğünü Gürcüce yaz.|{პატივისცემა}||{პატივის-ცემა}
+sec|Çocuğun övgüsünde kanıt nedir?|kendi yaşadığı bir an|bir belge;bir sayı;bir unvan|{საჭესთან დამსვა}
+dinle|{სამი წუთი ცოტა არ არის.}|Üç dakika az değildir.|Üç dakika kaldı.;Üç dakika yetmez.;Az önce üç dakika geçti.|{ცოტა}
+sec|Sürücü kendi işini nasıl anlatır?|“Yalnızca kapıyı açardım.”|“Çok yoruldum.”;“En iyisi bendim.”;“Kimse teşekkür etmedi.”|alçakgönüllülük
+sec|{უნაკლო} nasıl kurulmuştur?|{უ-…-ო}: kusuru olmayan|{და-}: çok kusurlu;{-ელი}: kusur bulan;{-ობა}: kusur|{ნაკლი}: kusur
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özetteki kalıplardan üçüyle, adını vermeden apartmanındaki birine teşekkür notu yaz.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Unutulmaz;{დაუვიწყარი}|Birer elma;{თითო ვაშლი}|Sabahtan beri;{დილიდან}|İki kez;{ორჯერ}|Bana yardım etti;{დამეხმარა}|Dikkat!;{ფრთხილად!}|Saygılarımla;{პატივისცემით}
+anlat: Çeviri tuzağı: “Büyük” Gürcücede dört ayrı ölçüdür. Boyca büyük {დიდი}: {დიდი სახლი}. Yaşça büyük {უფროსი}: {უფროსი და}. Ulu, yüce {დიადი}: {დიადი იდეა}. İri, kalın {მსხვილი}: {მსხვილი ვაშლი}. Ablana {დიდი და} dersen yaşını değil bedenini söylemiş olursun!
+yanlis: “Bu benim büyük ablam.” = {ეს ჩემი დიდი დაა.}|“Bu benim büyük ablam.” = {ეს ჩემი უფროსი დაა.}|yaşça: {უფროსი}
+orn: ჩემი უფროსი ძმა ექიმია. = Ağabeyim hekim.
+orn: მსხვილი ვაშლები ცალკე დადე. = İri elmaları ayrı koy.
+orn: ეს დიდი ქალაქია. = Burası büyük bir kent.
+soz: დიდი = büyük (boyca)
+soz: დიადი = ulu, yüce
+soz: მსხვილი = iri, kalın
+soz: ცალკე = ayrı
+oku: მადლობის დაფა = Teşekkür panosu
+oku: ჩვენს სადარბაზოში დაფა ჰკიდია. ჩვეულებრივ იქ წერია: „ლიფტი გაფუჭებულია.“ = Apartman girişimizde bir pano asılı. Genellikle orada “Asansör bozuk” yazar.
+oku: ერთ დილას ვიღაცამ პატარა ფურცელი მიამაგრა: „გმადლობთ სინათლისთვის. მეხუთე სართული.“ = Bir sabah biri küçük bir kâğıt iliştirmiş: “Işık için teşekkürler. Beşinci kat.”
+oku: ყველამ ერთმანეთს ჰკითხა, ვინ გამოცვალა ნათურა. არავინ გამოტყდა. = Herkes birbirine ampulü kimin değiştirdiğini sordu. Kimse itiraf etmedi.
+oku: მეორე დღეს ახალი ფურცელი გაჩნდა: „გმადლობთ, რომ არ ხმაურობთ, როცა ბავშვს სძინავს.“ = Ertesi gün yeni bir kâğıt belirdi: “Çocuk uyurken gürültü yapmadığınız için teşekkürler.”
+oku: იმ კვირიდან კიბეზე ყველა ფეხაკრეფით დადის. = O haftadan beri merdivende herkes parmak ucunda yürüyor.
+oku: ბოლო ფურცელს ხელმოწერა არ აქვს: „ნათურა მე გამოვცვალე. მეც მეშინოდა სიბნელის.“ = Son kâğıtta imza yok: “Ampulü ben değiştirdim. Karanlıktan ben de korkuyordum.”
+oku: ლიფტი ისევ გაფუჭებულია. ამაზე აღარავინ წერს. = Asansör hâlâ bozuk. Bunu artık kimse yazmıyor.
+soz: დაფა = pano; yazı tahtası
+soz: სადარბაზო = apartman girişi
+soz: ფურცელი = kâğıt, yaprak
+soz: მიამაგრა = iliştirdi
+soz: ნათურა = ampul|foto/1f4a1
+soz: გამოტყდა = itiraf etti
+soz: ფეხაკრეფით = parmak ucunda
+soz: ხელმოწერა = imza
+anlat: İkinci kâğıt yaşanmamış bir iyiliğe teşekkür eder ve onu gerçek kılar: Övgü burada bir belge değil, bir tohumdur. Son not ise övgüyü geri çevirir: Yaptığımı kendim için yaptım.
+anlat: Yazma görevi: Bir panoya art arda asılan beş kısa Gürcüce not yaz. İkincisi henüz yapılmamış bir iyiliğe teşekkür etsin, beşincisi bir sırrı açsın. Not aralarına birer cümlelik anlatı koy.
+[dene]
+sec|İkinci not neden ustacadır?|Teşekkür ederek davranışı değiştirir.|Kimseyi övmez.;İmzalıdır.;Asansörü onarır.|övgü çağırır
+sec|“Ağabeyim hekim.”|{ჩემი უფროსი ძმა ექიმია.}|{ჩემი დიდი ძმა ექიმია.};{ჩემი მსხვილი ძმა ექიმია.};{ჩემი დიადი ძმა ექიმია.}|yaşça
+sirala|“Ampulü ben değiştirdim.”|{ნათურა მე გამოვცვალე.}|{ნათურას}|odak fiilin önünde
+yaz|“Ampul” sözcüğünü Gürcüce yaz.|{ნათურა}||{ნათ-ურა}
+dinle|{არავინ გამოტყდა.}|Kimse itiraf etmedi.|Kimse dışarı çıkmadı.;Kimse gelmedi.;Herkes itiraf etti.|{გამოტყდა}
+[test]
+esle|“Büyük”ü eşleştir.|boyca={დიდი};yaşça={უფროსი};ulu={დიადი};iri={მსხვილი}||Dört büyük
+sec|Son nottaki gerekçe nedir?|karanlıktan korkmak|övülmek istemek;asansörü sevmemek;yalnız yaşamak|{მეშინოდა}
+sirala|“İri elmaları ayrı koy.”|{მსხვილი ვაშლები ცალკე დადე.}|{უფროსი}|iri: {მსხვილი}
+dinle|{კიბეზე ყველა ფეხაკრეფით დადის.}|Merdivende herkes parmak ucunda yürüyor.|Merdivende herkes koşuyor.;Merdivenden kimse geçmiyor.;Herkes yaya geliyor.|{ფეხაკრეფით}
+sec|Kâğıtlar apartmanda neyi değiştirdi?|insanların birbirini fark etmesini|asansörün durumunu;kira ücretini;kapının rengini|övgünün işi
+yaz|“İmza” sözcüğünü Gürcüce yaz.|{ხელმოწერა}||{ხელი} + {წერა}
+sec|{მეშინოდა სიბნელ___.}|{ის}|{ს};{მა};{ით}|-den korkmak
+sec|{დიადი} hangi adla kullanılır?|{იდეა}|{ვაშლი};{და};{ნათურა}|yüce
+
+@@
+sec|{სუპს კარგი ___ აქვს.}|{გემო}|{გემოს};{გემომ};{გემოთი}|var olan yalın
+esle|Sözcüğü anlamıyla eşleştir.|{ქათამი}=tavuk;{საღებავი}=boya;{ფურცელი}=kâğıt;{ხორბალი}=buğday||Yeni sözler
+sirala|“Yarından sonra erken kalkacağım.”|{ხვალიდან ადრე ავდგები.}|{ხვალამდე}|{-იდან}
+dinle|{იაფი ბილეთი აღარ დარჩა.}|Ucuz bilet kalmadı.|Bilet çok pahalı.;Bir bilet kaldı.;Bileti kaybettim.|{იაფი}
+sec|Duvar yazılarında Tamarʼın unvanı nedir?|{მეფეთ მეფე}|{დედოფალი};{მეხოტბე};{ბატონი}|krallar kralı

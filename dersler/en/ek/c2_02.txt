@@ -1,0 +1,285 @@
+@ 1
+tablo: From law to life|Legal;Plain|{The Tenant shall pay monthly.};{You must pay every month.}|{The parties hereby agree.};{We agree.}|{Notwithstanding clause 4, ...};{Even though clause 4 says otherwise, ...}
+tablo: Words that do things|Say it;And it is done|{I promise.};söz|{I hereby resign.};istifa|{I name this ship Daisy.};ad koyma|{I apologise.};özür
+anlat: İki kardeş hukuk dilini odada deniyor. {hereby} iyi bir büyüdür, ama iki yana da çalışır:
+kon: Zoe: I hereby give you my half of the room. = İşbu belgeyle odanın bana düşen yarısını sana veriyorum.
+kon: Max: Which half? = Hangi yarısını?
+kon: Zoe: The ceiling. = Tavanı.
+kon: Max: You can't give me the ceiling! = Bana tavanı veremezsin!
+kon: Zoe: I just have. I said "hereby". = Verdim bile. “Hereby” dedim.
+kon: Max: Then I hereby invite a spider. = O zaman ben de işbu belgeyle bir örümcek davet ediyorum.
+kon: Zoe: Notwithstanding the spider, it's your ceiling. = Örümceğe karşın, tavan senin.
+anlat: Edimsel sözün bir koşulu vardır: Söyleyenin o işe yetkisi olmalı. Tavan Zoeʼnin değildir; “hereby” boşa söylenmiştir. Hukuk buna {void} der.
+yanlis: {The Tenant shall to pay.}|{The Tenant shall pay.}|{shall} + yalın
+yanlis: {I hereby am resign.}|{I hereby resign.}|yalın şimdiki zaman
+soz: resign = istifa etmek
+soz: ceiling = tavan
+soz: spider = örümcek
+soz: invite = davet etmek
+soz: half = yarı, yarısı
+soz: otherwise = başka türlü; yoksa
+soz: even though = … -e karşın
+orn: She has resigned from her job. = İşinden istifa etti.
+orn: There's a spider on the ceiling. = Tavanda bir örümcek var.
+orn: Hurry up, otherwise we'll be late. = Acele et, yoksa geç kalırız.
+[dene]
+sec|{hereby} neden boşa gider?|Zoe tavanın sahibi değildir.|Sözcük eskidir.;Max duymamıştır.;Örümcek küçüktür.|yetki
+sec|{I name this ship Daisy.} demek neden bir iştir?|Söylendiği an gemi adını alır.|Gemi yola çıkar.;Daisy konuşur.;Gemi satılır.|edimsel söz
+[test]
+esle|Hukuk dilini yalınıyla eşleştir.|{shall}={must};{notwithstanding}={even though};{the Lessee}={you};{null and void}={not valid}||Yalınlaştır
+sirala|“Acele et, yoksa geç kalırız.”|{Hurry up, otherwise we'll be late.}|{unless}|{otherwise}
+sec|{The Landlord shall ___ the roof.}|{repair}|{to repair};{repairs};{repairing}|yalın
+
+@ 2
+tablo: One twin is enough|Doublet;Plain|{null and void};{not valid}|{each and every};{every}|{cease and desist};{stop}|{true and correct};{true}
+tablo: Long road, short road|Long;Short|{prior to};{before}|{commence};{start}|{with regard to};{about}|{in the event that};{if}
+anlat: Bir parkta tek duyurunun dört yaşamı (bu ders için yazıldı):
+oku: Before. Persons desirous of commencing a picnic are hereby requested to refrain from so doing on or upon the grass. = Önce. Piknik yapmaya başlama arzusundaki kişilerden, çimlerin üzerinde yahut üstünde bu eylemden kaçınmaları işbu duyuruyla rica olunur.
+oku: After. Please don't picnic on the grass. = Sonra. Lütfen çimlerde piknik yapmayın.
+oku: Better. There are picnic tables behind the pond. = Daha iyisi. Göletin arkasında piknik masaları var.
+oku: Best. Somebody has put a cloth on one of them, and a jar of flowers. Nobody has needed the notice since. = En iyisi. Biri masalardan birine bir örtü ve bir kavanoz çiçek koydu. O günden beri duyuruya kimse gerek duymadı.
+anlat: Birinciden ikinciye sözcükler azalır; ikinciden üçüncüye yasak yol gösterir; dördüncüde dilin işi biter. İyi duyurunun amacı gereksizleşmektir.
+yanlis: {Please don't to picnic here.}|{Please don't picnic here.}|yalın fiil
+yanlis: {prior than Monday}|{prior to Monday}|{prior to}
+soz: valid = geçerli
+soz: prior to = … -den önce (resmî)
+soz: commence = başlamak (resmî)
+soz: refrain from = kaçınmak
+soz: pond = gölet
+soz: picnic = piknik; piknik yapmak
+soz: behind = arkasında
+soz: need = gerek duymak
+orn: Is this ticket still valid? = Bu bilet hâlâ geçerli mi?
+orn: The cat is behind the sofa. = Kedi kanepenin arkasında.
+orn: Please refrain from feeding the animals. = Lütfen hayvanları beslemekten kaçının.
+[dene]
+sec|Üçüncü duyuru neden ikinciden iyidir?|Yasaklamak yerine yol gösterir.|Daha kısadır.;Daha resmîdir.;Hiç bilgi vermez.|{behind the pond}
+sec|{commence} yerine yalın dilde ne denir?|{start}|{stop};{comment};{common}|başlamak
+[test]
+esle|İkizi yalınıyla eşleştir.|{each and every}={every};{cease and desist}={stop};{true and correct}={true};{will and testament}={will}||Tek yeter
+sirala|“Bu bilet hâlâ geçerli mi?”|{Is this ticket still valid?}|{does}|{still}
+sec|{Please refrain ___ smoking.}|{from}|{of};{to};{about}|{refrain from}
+
+@ 3
+tablo: Two sides of a door|One side;Other side|{landlord};{tenant}|kiraya verir;kirayı öder|{deposit};{rent}|geri alınır;geri alınmaz
+tablo: Sound-alikes that cost money|Word;Türkçe|{waive};haktan vazgeçmek|{wave};el sallamak, dalga|{lease};kira sözleşmesi|{least};en az
+anlat: {reasonable} sözcüğünün sınırı bir müzik aletiyle ölçülüyor:
+kon: Tenant: The contract says "reasonable noise". = Sözleşmede “makul gürültü” yazıyor.
+kon: Landlord: Well? = Evet?
+kon: Tenant: Is a trumpet reasonable? = Trompet makul mü?
+kon: Landlord: At three in the morning? = Sabahın üçünde mi?
+kon: Tenant: At three in the afternoon. = Öğleden sonra üçte.
+kon: Landlord: How good are you? = Ne kadar iyisin?
+kon: Tenant: I started on Tuesday. = Salı günü başladım.
+kon: Landlord: ... Then there is no reasonable hour. = ... O zaman makul saat yok.
+anlat: Sayı vermeyen ölçü koşula bakar: saat, komşu, ustalık. Sözleşmede “makul” gördüğünde şunu sor: Kime göre, hangi durumda?
+yanlis: {I'm liable of the damage.}|{I'm liable for the damage.}|{liable for}
+yanlis: {I wave my right to a refund.}|{I waive my right to a refund.}|haktan vazgeçmek: {waive}
+soz: rent = kira
+soz: trumpet = trompet|foto/1f3ba
+soz: damage = zarar
+soz: refund = para iadesi
+soz: right = hak; sağ; doğru
+soz: least = en az
+soz: afternoon = öğleden sonra
+orn: The rent is due on the first. = Kira ayın birinde ödenir.
+orn: Can I get a refund? = Paramı geri alabilir miyim?
+orn: Who is liable for the damage? = Zarardan kim sorumlu?
+[dene]
+sec|Ev sahibine göre neden makul saat yoktur?|Kiracı trompete yeni başlamıştır.|Trompet çok pahalıdır.;Komşu yoktur.;Sözleşme bitmiştir.|{Tuesday}
+sec|“Hakkımdan vazgeçiyorum.”|{I waive my right.}|{I wave my right.};{I weigh my right.};{I lease my right.}|{waive}
+[test]
+esle|Sözcüğü anlamıyla eşleştir.|{deposit}=güvence parası;{rent}=kira;{refund}=para iadesi;{breach}=aykırılık||Sözleşme
+sirala|“Zarardan kim sorumlu?”|{Who is liable for the damage?}|{of}|{liable for}
+dinle|{Can I get a refund?}|Paramı geri alabilir miyim?|Yeni bir fon var mı?;Borcumu ödeyebilir miyim?;Fişi alabilir miyim?|{refund}
+
+@ 4
+tablo: Ask without accusing|Blunt;Better|{This is unfair.};{Could we look at this again?}|{I don't trust you.};{Could we put that in writing?}|{I don't get it.};{How would you explain it to a friend?}
+tablo: Turn a promise into a clause|Spoken;Written|{It's just for repairs.};{for repairs only}|{We always ring first.};{with 24 hours' notice}|{You'll get it back.};{within thirty days}
+anlat: Emlakçının telefonundan sonra ev sahibi Noorʼu kendisi arıyor:
+kon: Owner: My agent says you've read clause nine. = Emlakçım 9. maddeyi okuduğunuzu söylüyor.
+kon: Noor: And clause ten. = 10. maddeyi de.
+kon: Owner: Nobody reads clause ten. = Onu kimse okumaz.
+kon: Noor: "The Tenant shall water the Landlord's geranium." = “Kiracı, ev sahibinin sardunyasını sulamakla yükümlüdür.”
+kon: Owner: It's in the kitchen window. It was my mother's. = Mutfak penceresinde. Annemindi.
+kon: Noor: Is it a joke or a clause? = Şaka mı, madde mi?
+kon: Owner: ... Could it be a favour? = ... Bir rica olabilir mi?
+kon: Noor: Then strike it out, and I'll water it. = O zaman üstünü çizin, ben de sularım.
+anlat: Noor maddenin gücünü siler ve iyiliğin gücünü bırakır. Yükümlülük ile rica aynı işi istetebilir; aralarındaki fark, yapanın özgürlüğüdür.
+yanlis: {Could we put that in write?}|{Could we put that in writing?}|kalıp: {in writing}
+yanlis: {Do me a favour and waters it.}|{Do me a favour and water it.}|yalın
+soz: in writing = yazılı olarak
+soz: favour = iyilik, rica
+soz: strike out = üstünü çizmek
+soz: owner = sahip
+soz: accuse = suçlamak
+soz: unfair = haksız, adil olmayan
+soz: within = içinde (süre)
+soz: water = sulamak; su
+orn: Could you do me a favour? = Bana bir iyilik yapar mısın?
+orn: I need that in writing. = Onu yazılı istiyorum.
+orn: They will reply within a week. = Bir hafta içinde yanıt verecekler.
+[dene]
+sec|Noor neden maddenin çizilmesini ister?|Çiçeği zorunluluktan değil, isteyerek sulamak için|Çiçeği sevmediği için;Sözleşmeyi uzun bulduğu için;Ev sahibine kızdığı için|{favour}
+sec|“Bir hafta içinde”|{within a week}|{until a week};{since a week};{by a week}|süre
+[test]
+sirala|“Bana bir iyilik yapar mısın?”|{Could you do me a favour?}|{make}|{do a favour}
+esle|Sözü yazılı biçimiyle eşleştir.|{We always ring first.}={with 24 hours' notice};{It's just for repairs.}={for repairs only};{You'll get it back soon.}={within thirty days};{Of course you can stay.}={the tenant may stay}||Yazıya dök
+sec|Hangisi en nazik sorudur?|{Could we look at this again?}|{This is unfair!};{Why did you lie?};{What is this?}|suçlamadan
+
+@ 5
+tablo: Two pencils|Square hand;Round hand|{She may have it from one.};{The ground does not make jam.}|{She may look as she likes.};{Is this a joke, Mr Oakes?}
+tablo: What the clause is really about|Clause;Behind it|{one};öğle uykusu|{three};umut|{five};özür
+anlat: Avukat dosyayı kapatmadan önce altındaki kâğıdı da okuyor (bu ders için yazıldı):
+oku: In the same folder there was a second agreement, dated the following spring. = Aynı dosyada, ertesi ilkbahar tarihli ikinci bir anlaşma vardı.
+oku: Clause one. The fence, having no further purpose, shall be firewood. = Madde bir. Çit, başka bir işlevi kalmadığından, odun olacaktır.
+oku: Clause two. The party of the first part shall stop calling himself the party of the first part. = Madde iki. Birinci taraf, kendisinden birinci taraf diye söz etmeyi bırakacaktır.
+oku: Clause three. Jam is jointly owned. Whoever finishes the jar shall say so. = Madde üç. Reçel ortak maldır. Kavanozu bitiren bunu söyleyecektir.
+oku: Clause four. This agreement has no end, and lawyers may make of that what they like. = Madde dört. Bu anlaşmanın sonu yoktur; avukatlar bundan ne anlarsa anlasın.
+oku: It was signed twice in pencil, and once, lower down, with a small paw. = İki kez kurşun kalemle, bir kez de daha aşağıda küçük bir patiyle imzalanmıştı.
+anlat: İlk anlaşma imzasızdı ve işe yaradı; ikincisi üç imzalıdır ve bir şaka gibidir. {having no further purpose} çit için yazılır, yalnızlık için okunur.
+yanlis: {Whoever finish the jar shall say so.}|{Whoever finishes the jar shall say so.}|{whoever} + tekil
+yanlis: {having not purpose}|{having no purpose}|addan önce {no}
+soz: firewood = odun
+soz: jar = kavanoz
+soz: jointly = ortaklaşa
+soz: whoever = kim … -se
+soz: folder = dosya
+soz: following = ertesi, sonraki
+soz: paw = pati|foto/1f43e
+soz: purpose = amaç
+orn: Whoever comes first makes the tea. = İlk gelen çayı yapar.
+orn: The house is jointly owned. = Ev ortak mal.
+orn: We left the following day. = Ertesi gün ayrıldık.
+[dene]
+sec|Çit neden odun olur?|İki bahçe artık bir olmuştur.|Çürümüştür.;Kış gelmiştir.;Ağaç devrilmiştir.|{no further purpose}
+sec|{Whoever ___ last, close the door.}|{leaves}|{leave};{leaving};{to leave}|tekil
+[test]
+sirala|“İlk gelen çayı yapar.”|{Whoever comes first makes the tea.}|{come}|{whoever} + tekil
+esle|Maddeyi ardındaki şeyle eşleştir.|{the shade from one}=öğle uykusu;{looking hopeful}=umut;{until one apologises}=özür;{the fence shall be firewood}=evlilik||Maddelerin ardı
+sec|İkinci anlaşmayı kim imzalamış?|iki insan ve bir evcil hayvan|avukat ve yazman;yalnız Bay Oakes;hiç kimse|{a small paw}
+
+@ 6
+tablo: Two good things in conflict|Plainness;Precision|{Everyone can read it.};{Nobody can misread it.}|{short};{complete}
+tablo: The long quarrel|Yıl;Olay|1853;{Bleak House} tamamlanır|1979;{the Plain English Campaign}|2010;ABDʼde yalın yazım yasası
+kultur: Bir virgül kaç para eder? ABDʼnin Maine eyaletinde süt dağıtan sürücüler fazla mesai ücreti istedi. Yasa ücret verilmeyecek işleri sayıyordu, sonu da şöyleydi: {packing for shipment or distribution}. {shipment} sözcüğünden sonra virgül yoktu! “Dağıtım” ayrı bir iş miydi, yoksa yalnız “dağıtım için paketleme” mi? 2017ʼde mahkeme belirsizliği sürücülerden yana yorumladı; 2018ʼde şirket beş milyon dolar ödemeyi kabul etti. Küçük işaret, büyük fatura.
+anlat: Vasiyet okuyan iki yazman (konuşma bu ders için yazıldı):
+kon: First clerk: "I leave my boat to my brothers, Tom and Jack." = “Teknemi kardeşlerime, Tom ve Jackʼe bırakıyorum.”
+kon: Second clerk: Two people, then. = İki kişi demek.
+kon: First clerk: Or four. = Ya da dört.
+kon: Second clerk: Aren't Tom and Jack his brothers? = Tom ile Jack kardeşleri değil mi?
+kon: First clerk: Jack is his dog. = Jack köpeği.
+kon: Second clerk: ... Can a dog own a boat? = ... Bir köpeğin teknesi olabilir mi?
+kon: First clerk: Only jointly. = Ancak ortaklaşa.
+yanlis: {It costed five million dollars.}|{It cost five million dollars.}|{cost – cost – cost}
+yanlis: {The drivers they won the case.}|{The drivers won the case.}|çift özne yok
+soz: driver = sürücü
+soz: court = mahkeme
+soz: cost = (fiyatı) olmak, mal olmak
+soz: clerk = yazman, memur
+soz: settle = uzlaşmak; yerleşmek
+soz: misread = yanlış okumak
+soz: case = dava; durum
+soz: overtime = fazla mesai
+orn: How much did it cost? = Ne kadar tuttu?
+orn: The court will decide. = Mahkeme karar verecek.
+orn: I misread the date. = Tarihi yanlış okudum.
+[dene]
+sec|Maine davasında belirsizliği ne yarattı?|eksik bir virgül|yanlış bir tarih;silik bir imza;yabancı bir sözcük|{shipment or distribution}
+sec|{How much did it ___?}|{cost}|{costed};{costs};{costing}|yalın
+[test]
+sirala|“Tarihi yanlış okudum.”|{I misread the date.}|{wrong}|{misread}
+esle|Yılı olayıyla eşleştir.|1853={Bleak House};1979={the Plain English Campaign};2010=yalın yazım yasası;2017=virgül kararı||Küçük yazılar
+dinle|{The court will decide.}|Mahkeme karar verecek.|Mahkeme bitti.;Avukat gelecek.;Karar bozuldu.|{court}
+
+@ 7|Yazma|A letter that a person can read
+anlat: Kütüphaneden gecikmiş kitap mektubu. Önce eskisi, sonra yenisi. Hangisini açınca yüreğin sıkışırdı? (Bu ders için yazıldı.)
+oku: The old letter. It has come to our attention that the item referred to below remains outstanding, and that a penalty is accruing. = Eski mektup. Aşağıda anılan materyalin hâlen iade edilmediği ve cezanın işlemekte olduğu tarafımızca tespit edilmiştir.
+oku: The new letter. Dear Mr Finch, you still have our book about owls. = Yeni mektup. Sayın Bay Finch, baykuşlarla ilgili kitabımız hâlâ sizde.
+oku: Please bring it back by Friday the ninth. There is nothing to pay. = Lütfen 9 Cuma gününe dek getirin. Ödeyecek bir şey yok.
+oku: If you have lost it, tell us; it happens. If you haven't finished it, tell us that too, and keep it another week. = Kaybettiyseniz bize söyleyin; olur böyle şeyler. Bitirmediyseniz onu da söyleyin ve bir hafta daha tutun.
+oku: A boy of six is waiting for it. We have told him that owls are never in a hurry. = Altı yaşında bir çocuk onu bekliyor. Ona baykuşların hiç acelesi olmadığını söyledik.
+soz: owl = baykuş|foto/1f989
+soz: outstanding = ödenmemiş, bekleyen; olağanüstü
+soz: penalty = ceza
+soz: bring back = geri getirmek
+soz: by Friday = en geç cuma
+soz: it happens = olur böyle şeyler
+soz: item = parça, madde
+soz: another week = bir hafta daha
+tablo: Four questions a letter must answer|Question;Answer|{What?};{our book about owls}|{By when?};{by Friday the ninth}|{What if I can't?};{tell us}|{Why does it matter?};{a boy is waiting}
+tablo: By, until, within|Phrase;Türkçe|{by Friday};en geç cuma|{until Friday};cumaya dek (süren iş)|{within a week};bir hafta içinde
+anlat: Yeni mektup daha uzundur! Yalın dil kısalık değil, yol göstermektir. Son iki cümle ise nedeni bir insana dönüştürür: Ceza korkusu gider, bir çocuk gelir.
+yanlis: {Bring it back until Friday.}|{Bring it back by Friday.}|en geç: {by}
+yanlis: {Keep it by Friday.}|{Keep it until Friday.}|süren iş: {until}
+orn: I'll finish it by Monday. = En geç pazartesi bitiririm.
+orn: The shop is open until nine. = Dükkân dokuza dek açık.
+orn: Don't worry, it happens. = Üzülme, olur böyle şeyler.
+anlat: Yazma görevi: Sana gelmiş soğuk bir resmî iletiyi (kişisel bilgileri silerek) İngilizce, yalın dille yeniden yaz: altı–sekiz cümle. Dört soruya yanıt ver, suçlama sözü kullanma, sonunu bir insanla bitir. Altına bir satır ekle: Hangi hukuk sözcüğünü neden bıraktın?
+[dene]
+sec|“En geç cuma”|{by Friday}|{until Friday};{since Friday};{on Friday only}|{by}
+sec|Yeni mektupta ceza yerine ne vardır?|bekleyen bir çocuk|daha büyük bir ceza;bir avukat;bir sayı|neden
+yaz|“Baykuş” sözcüğünü İngilizce yaz.|{owl}||üç harf
+sirala|“En geç pazartesi bitiririm.”|{I will finish it by Monday.}|{until}|{by}
+dinle|{The shop is open until nine.}|Dükkân dokuza dek açık.|Dükkân dokuzda açılıyor.;Dükkân dokuz gün kapalı.;Dükkân dokuzdan beri açık.|{until}
+[test]
+esle|Soruyu yanıtıyla eşleştir.|{What?}={our book about owls};{By when?}={by the ninth};{What if I can't?}={tell us};{Why?}={a boy is waiting}||Mektubun dört sorusu
+sec|{We waited ___ midnight.}|{until}|{by};{within};{at the}|süren iş
+sirala|“Kitabı cumaya kadar geri getir.”|{Bring the book back by Friday.}|{until}|{by}
+yaz|“Ceza” sözcüğünü İngilizce yaz.|{penalty}||{pen-alty}
+dinle|{Keep it another week.}|Bir hafta daha tut.|Bir hafta sonra getir.;Başka bir gün gel.;Bu hafta okuma.|{another week}
+sec|Yeni mektup neden daha uzundur?|Seçenekleri ve nedeni de söyler.|Hukuk sözcükleri ekler.;Aynı şeyi yineler.;Kitabı özetler.|yalın ≠ kısa
+sec|{outstanding} hangi iki anlama gelir?|ödenmemiş ve olağanüstü|ayakta ve dışarıda;kısa ve uzun;eski ve yeni|bağlam seçer
+sec|{There is nothing ___.}|{to pay}|{paying it};{pays};{for pay it}|{nothing to}
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özetteki kalıplardan üçünü kullanarak evin için üç maddelik, gülümseten bir kural listesi yaz.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Yoksa geç kalırız;{otherwise we'll be late}|Hâlâ geçerli mi?;{Is it still valid?}|Bana bir iyilik yap;{Do me a favour}|Yazılı olarak;{in writing}|İlk gelen;{whoever comes first}|En geç cuma;{by Friday}|Olur böyle şeyler;{It happens}
+anlat: Çeviri tuzağı: “Uymak” İngilizcede dörde ayrılır. Kurala uymak {follow} ya da {obey}. Bedene uymak {fit}: {These shoes don't fit.} Yakışmak ya da zamana uymak {suit}: {Does Monday suit you?} Renkçe birbirine uymak {match}. Dar bir ceket için {It doesn't suit me} dersen satıcı başka renk getirir!
+yanlis: “Bu ceket bana uymuyor, dar.” = {This jacket doesn't suit me, it's tight.}|“Bu ceket bana uymuyor, dar.” = {This jacket doesn't fit me, it's tight.}|beden: {fit}
+orn: Does Friday suit you? = Cuma sana uyar mı?
+orn: Everyone must follow the rules. = Herkes kurallara uymalı.
+orn: Your socks don't match. = Çorapların birbirine uymuyor.
+soz: follow = uymak; izlemek
+soz: fit = (bedene) uymak
+soz: suit = yakışmak; uygun olmak
+soz: match = birbirine uymak
+oku: The rules of the pond = Göletin kuralları
+oku: The board beside the pond had nineteen rules, and the last one said: Do not read this board while walking. = Göletin yanındaki panoda on dokuz kural vardı; sonuncusu şöyle diyordu: Bu panoyu yürürken okumayınız.
+oku: Every accident had left a rule behind it, as the tide leaves a shell. = Her kaza ardında bir kural bırakmıştı, gelgitin bir kabuk bırakması gibi.
+oku: No bicycles was Tom Baird, in 1962. No singing was the postman. = “Bisiklet yasak” Tom Bairdʼdi, 1962ʼde. “Şarkı söylemek yasak” ise postacı.
+oku: In April the board fell into the water, and the council asked the school to write a new one. = Nisanda pano suya düştü ve belediye yenisini yazmasını okuldan istedi.
+oku: The children worked for a week. They walked round the pond; they asked the ducks; they asked Tom Baird. = Çocuklar bir hafta çalıştı. Göletin çevresinde yürüdüler; ördeklere sordular; Tom Bairdʼe sordular.
+oku: The new board has one line. Look where you are, it says; and under it there is a bench. = Yeni panoda tek satır var. Bulunduğun yere bak, diyor; altında da bir bank var.
+oku: There has been one accident since. A man sat down, and stayed all day. = O günden beri tek bir kaza oldu. Bir adam oturdu ve bütün gün kaldı.
+soz: board = pano, tahta
+soz: accident = kaza
+soz: tide = gelgit
+soz: rule = kural
+soz: round = çevresinde; yuvarlak
+soz: since = o günden beri
+soz: fall into = içine düşmek
+anlat: On dokuz yasak geçmişe bakar, tek cümle şimdiye. Son satırdaki {accident} sözcüğü anlam değiştirir: Artık kaza, başına gelen iyi bir şeydir.
+anlat: Yazma görevi: Bir yerin (asansör, otobüs, oyun alanı) kurallarının tarihini anlat: Her kural kimin hangi günüdür? On–on iki İngilizce cümle; sonunda bütün kuralların yerini tek bir cümle alsın.
+[dene]
+sec|Eski kurallar nereden doğmuştu?|kazalardan|bir kitaptan;ördeklerden;öğrencilerden|{Every accident had left a rule}
+sec|“Cuma sana uyar mı?”|{Does Friday suit you?}|{Does Friday fit you?};{Does Friday match you?};{Does Friday obey you?}|uygun olmak
+sirala|“Çorapların birbirine uymuyor.”|{Your socks don't match.}|{fit}|{match}
+yaz|“Kural” sözcüğünü İngilizce yaz.|{rule}||{ru-le}
+dinle|{The board fell into the water.}|Pano suya düştü.|Pano sudan çıktı.;Panoyu suya koydular.;Su panoya geldi.|{fall into}
+[test]
+esle|“Uymak”ı eşleştir.|kurala={follow};bedene={fit};yakışmak={suit};renkçe={match}||Dört uyum
+sec|Son cümledeki “kaza” nedir?|Bir adamın orada huzur bulması|Bir düşme;Bir bisiklet çarpması;Panonun kırılması|anlam değişimi
+sirala|“Herkes kurallara uymalı.”|{Everyone must follow the rules.}|{to}|{must} + yalın
+dinle|{These shoes don't fit.}|Bu ayakkabılar bana olmuyor.|Bu ayakkabılar bana yakışmıyor.;Bu ayakkabılar eskimiş.;Bu ayakkabılar benim değil.|{fit}
+sec|Yeni pano neyi yasaklar?|hiçbir şeyi|bisikleti;şarkıyı;oturmayı|{Look where you are}
+yaz|“Kaza” sözcüğünü İngilizce yaz.|{accident}||iki {c}
+sec|{as the tide leaves a shell} ne tür bir anlatımdır?|benzetme|yasak;istatistik;soru|{as}
+sec|{Nothing has changed ___.} (o günden beri)|{since}|{ago};{for};{until}|{since}
+
+@@
+sec|{Bring it back ___ Monday.} (en geç)|{by}|{until};{since};{during}|{by}
+esle|Sözcüğü anlamıyla eşleştir.|{ceiling}=tavan;{pond}=gölet;{jar}=kavanoz;{rent}=kira||Yeni sözler
+sirala|“Onu yazılı istiyorum.”|{I need that in writing.}|{written}|{in writing}
+dinle|{She has resigned from her job.}|İşinden istifa etti.|İşini çok seviyor.;Yeni bir işe girdi.;İşi imzaladı.|{resign}
+sec|Maineʼdeki davayı kim kazançlı kapattı?|sürücüler|şirket;yasa yazarları;kimse|virgül

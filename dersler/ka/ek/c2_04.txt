@@ -1,0 +1,286 @@
+@ 1
+tablo: Üç ölçü, üç yürüyüş|Ölçü;Adımlar;Benzeri|{მაღალი შაირი};4+4+4+4;koşan at|{დაბალი შაირი};5+3+5+3;salınan adım|{ბესიკური};5+4+5;ortada bir köprü
+tablo: Rustaveliʼnin iki vitesi|Ölçü;İşi|{მაღალი შაირი};hız, olay|{დაბალი შაირი};düşünce, öğüt
+anlat: Ölçüyü duymak için kitap gerekmez, kaldırım yeter. Bir baba ile oğlu durağa yürüyor:
+kon: შვილი: მამა, რას ითვლი? = Baba, neyi sayıyorsun?
+kon: მამა: ლექსს. ოთხი, ოთხი, ოთხი, ოთხი. = Şiiri. Dört, dört, dört, dört.
+kon: შვილი: ეს ხომ ჩემი ნაბიჯებია! = Bunlar benim adımlarım ya!
+kon: მამა: ჰოდა, შენ მაღალი შაირი ხარ. = İşte, sen yüksek şairisin.
+kon: შვილი: და ბებია? = Ya ninem?
+kon: მამა: ხუთი, სამი. ხუთი, სამი. ჯოხით. = Beş, üç. Beş, üç. Bastonla.
+kon: შვილი: და შენ? = Ya sen?
+kon: მამა: მე ვერლიბრი ვარ. ავტობუსზე მივრბივარ! = Ben serbest koşuğum. Otobüse koşuyorum!
+anlat: Şaka doğru bir düşünce taşır: Ölçü bedenden gelir. Dizenin ayağı var, durağı var, soluğu var; terimlerin çoğu yürüyen insandan ödünçtür.
+yanlis: {მამა ლექსი ითვლის.}|{მამა ლექსს ითვლის.}|sayılan {-ს}
+yanlis: {შენ მაღალ შაირი ხარ.}|{შენ მაღალი შაირი ხარ.}|yalın durumda {-ი} kalır
+soz: ითვლის = sayıyor
+soz: ჯოხი = baston, sopa
+soz: მივრბივარ = koşuyorum (oraya)
+soz: ჰოდა = işte, öyleyse
+soz: მაღალი = yüksek, uzun boylu
+soz: დაბალი = alçak, kısa boylu
+soz: ნაბიჯ-ნაბიჯ = adım adım
+orn: ჩემი ძმა ძალიან მაღალია. = Erkek kardeşim çok uzun boylu.
+orn: ბაბუა ჯოხით დადის. = Dedem bastonla yürüyor.
+orn: ნაბიჯ-ნაბიჯ ვსწავლობ. = Adım adım öğreniyorum.
+[dene]
+sec|Ninenin yürüyüşü hangi ölçüdür?|{დაბალი შაირი}|{მაღალი შაირი};{ბესიკური};{ვერლიბრი}|5+3
+sec|5+4+5 hangi ölçünün adımlarıdır?|{ბესიკური}|{მაღალი შაირი};{დაბალი შაირი};{პროზა}|ortada köprü
+[test]
+esle|Ölçüyü adımlarıyla eşleştir.|{მაღალი შაირი}=4+4+4+4;{დაბალი შაირი}=5+3+5+3;{ბესიკური}=5+4+5;{ვერლიბრი}=değişken||Ölçüler
+sirala|“Adım adım Gürcüce öğreniyorum.”|{ნაბიჯ-ნაბიჯ ქართულს ვსწავლობ.}|{ქართული}|öğrenilen {-ს}
+sec|{ის ნაბიჯებ___ ითვლის.}|{ს}|{მა};{ი};{ით}|sayılan
+
+@ 2
+tablo: Aynı gece, iki ses|Fısıltı;Gürleme|{შრიალებს ფოთოლი};{გრგვინავს ღრუბელი}|{ჩუმად ჩადის შუქი};{რეკავს დიდი ზარი}
+tablo: Beklenen hece gelmeyince|Yer;Etkisi|dizenin ortası;tökezleme|dizenin sonu;açık kapı|son dize;suskunluk
+anlat: Bir fırtınanın ses haritası. Harfleri dinle: hangi satır fısıldıyor, hangisi yuvarlanıyor? (Bu ders için yazıldı.)
+oku: ჯერ შრიალი იყო: ფოთლები, შუშა, ჩემი სუნთქვა. = Önce hışırtı vardı: yapraklar, cam, soluğum.
+oku: მერე გრგვინვა: კარი, გზა, გული. = Sonra gürleme: kapı, yol, yürek.
+oku: მერე ისევ შრიალი, მაგრამ სხვა: წვიმა. = Sonra yine hışırtı, ama başka bir hışırtı: yağmur.
+oku: დილით მეზობელმა მკითხა: „გაიგონე ჭექა-ქუხილი?“ = Sabah komşum bana sordu: “Gök gürültüsünü duydun mu?”
+oku: „არა,“ ვუთხარი. „სიჩუმე გავიგონე, მის შემდეგ.“ = “Hayır,” dedim. “Sessizliği duydum, ondan sonrakini.”
+anlat: Kırılan ölçü gibi: Kulak gürültüye alışır, onun bittiği yerde uyanır. Şair de en önemli sözcüğü çoğu kez susuştan hemen sonra koyar.
+yanlis: {მეზობელი მკითხა.}|{მეზობელმა მკითხა.}|soran {-მა}
+yanlis: {სიჩუმეს გავიგონე.}|{სიჩუმე გავიგონე.}|geçmişte nesne yalın
+soz: შრიალი = hışırtı
+soz: ჭექა-ქუხილი = gök gürültüsü
+soz: ფოთოლი = yaprak
+soz: ზარი = zil, çan
+soz: რეკავს = çalıyor (zil)
+soz: გაიგონე = duydun
+soz: გრგვინავს = gürlüyor
+orn: ზარი რეკავს, კარი გააღე. = Zil çalıyor, kapıyı aç.
+orn: შემოდგომაზე ფოთლები ცვივა. = Sonbaharda yapraklar dökülür.
+orn: წუხელ უცნაური ხმა გავიგონე. = Dün gece tuhaf bir ses duydum.
+[dene]
+sec|Anlatıcı neyi duydu?|gürültüden sonraki sessizliği|gök gürültüsünü;zili;komşusunu|kırılan ses
+sec|Hangi sözcük fısıldar?|{შრიალი}|{გრგვინვა};{ღრუბელი};{ზარი}|{შ}
+[test]
+sirala|“Dün gece tuhaf bir ses duydum.”|{წუხელ უცნაური ხმა გავიგონე.}|{ხმას}|nesne yalın
+esle|Sesi kaynağıyla eşleştir.|{შრიალი}=yaprak;{გრგვინვა}=bulut;{კაკუნი}=kapı;{რეკვა}=zil||Sesler
+dinle|{ზარი რეკავს, კარი გააღე.}|Zil çalıyor, kapıyı aç.|Zil bozuk, kapıyı vur.;Kapı açık, gir.;Zili kim çaldı?|{რეკავს}
+
+@ 3
+tablo: İki mavi|Koyu;Açık|{ლურჯი};{ცისფერი}|derin deniz;sabah göğü|ağırlık;uçuş
+tablo: Gecenin basamakları|Sözcük;Türkçe|{ბინდი};alacakaranlık|{ღამე};gece|{შუაღამე};gece yarısı|{განთიადი};şafak
+anlat: Boyacı dükkânında bir duvar rengi aranıyor. Satıcının renk sözlüğü biraz başka:
+kon: მყიდველი: ლურჯი საღებავი მინდა. = Mavi boya istiyorum.
+kon: გამყიდველი: რომელი ლურჯი? = Hangi mavi?
+kon: მყიდველი: ცის. = Göğün mavisi.
+kon: გამყიდველი: დილის ცის თუ საღამოს? = Sabah göğünün mü, akşam göğünün mü?
+kon: მყიდველი: ისეთი, როცა ვიღაცას ელოდები. = Hani birini beklerken olur ya, öyle.
+kon: გამყიდველი: აა. ეს ქილა ბოლოა. ამ ფერს ხშირად ითხოვენ. = Ha. Bu son kutu. Bu rengi sık isterler.
+kon: მყიდველი: და რა ჰქვია? = Peki adı ne?
+kon: გამყიდველი: ნომერი ჩვიდმეტი. = On yedi numara.
+anlat: Alıcı bir an tarif eder, satıcı onu tanır, etiket ise sayıdır. Simgeci şair tam bu boşlukta çalışır: Numarası olan rengin adını arar.
+yanlis: {ლურჯი საღებავს მინდა.}|{ლურჯი საღებავი მინდა.}|istenen yalın
+yanlis: {ვიღაც ელოდები.}|{ვიღაცას ელოდები.}|beklenen {-ს}
+soz: შუაღამე = gece yarısı
+soz: ითხოვენ = istiyorlar, talep ediyorlar
+soz: ხშირად = sık sık
+soz: ჰქვია = adı …
+soz: ნომერი = numara
+soz: ელოდები = (onu) bekliyorsun
+soz: ფერი = renk
+orn: ამ ქუჩას რა ჰქვია? = Bu sokağın adı ne?
+orn: შუაღამემდე ვმუშაობდი. = Gece yarısına dek çalıştım.
+orn: შენი საყვარელი ფერი რომელია? = En sevdiğin renk hangisi?
+[dene]
+sec|Alıcı rengi nasıl tarif eder?|bir duyguyla|bir numarayla;bir fiyatla;bir kentle|{როცა ვიღაცას ელოდები}
+sec|“Şafak” hangisidir?|{განთიადი}|{ბინდი};{შუაღამე};{საღამო}|gecenin sonu
+[test]
+sirala|“En sevdiğin renk hangisi?”|{შენი საყვარელი ფერი რომელია?}|{ფერს}|yalın
+esle|Rengi adıyla eşleştir.|{ლურჯი}=koyu mavi;{ცისფერი}=açık mavi;{იასამნისფერი}=leylak rengi;{მკრთალი}=solgun||Renkler
+sec|{___ ელოდები?} (Kimi?)|{ვის}|{ვინ};{ვისი};{ვით}|beklenen {-ს}
+
+@ 4
+tablo: Boz ve dinle|Değişiklik;Sonuç|sözcük ekle;{სუნთქვა აღარ გყოფნის}|sözcük çıkar;{ხიდი წყდება}|yer değiştir;{ფოკუსი იცვლება}
+tablo: İki kanıt|Kim?;Nasıl?|{გიორგი};{ითვლის}|{სალომე};{სუნთქავს}
+anlat: Seminerden çıkış, kar yağıyor. Giorgi ile Salomeʼnin dersi sokakta sürüyor:
+kon: სალომე: გესმის? შენი ფეხსაცმელი კოჭლობს. = Duyuyor musun? Ayakkabın topallıyor.
+kon: გიორგი: ქუსლი მოძვრა. = Topuğu çıktı.
+kon: სალომე: ხუთი, ოთხი, ხუთი. = Beş, dört, beş.
+kon: გიორგი: ესე იგი, ლექსი ფეხით დავწერე! = Demek şiiri ayağımla yazdım!
+kon: სალომე: ნელა იარე. თოვლი გისმენს. = Yavaş yürü. Kar seni dinliyor.
+kon: გიორგი: და თუ ქუსლს შევაკეთებ? = Ya topuğu onarırsam?
+kon: სალომე: მაშინ პროზა გამოვა. = O zaman düzyazı olur.
+anlat: Kusur ritim doğurur, onarım onu siler. Şiirin bir kuralı da budur: Her düzeltme bir kazanç değildir; önce neyi susturduğuna bak.
+yanlis: {ხვალ ქუსლი შევაკეთებ.}|{ხვალ ქუსლს შევაკეთებ.}|gelecekte nesne {-ს}
+yanlis: {ლექსს ფეხით დავწერე.}|{ლექსი ფეხით დავწერე.}|geçmişte nesne yalın
+soz: ქუსლი = topuk
+soz: მოძვრა = (yerinden) çıktı
+soz: პროზა = düzyazı
+soz: იარე = yürü
+soz: გისმენს = seni dinliyor
+soz: გყოფნის = sana yetiyor
+soz: იცვლება = değişiyor
+orn: ფული გყოფნის? = Paran yetiyor mu?
+orn: ნელა იარე, ყინულია. = Yavaş yürü, buz var.
+orn: ამინდი სწრაფად იცვლება. = Hava çabuk değişiyor.
+[dene]
+sec|Salomeʼye göre topuk onarılırsa ne olur?|Ritim kaybolur, düzyazı kalır.|Kar durur.;Şiir uzar.;Ayakkabı küçülür.|{პროზა}
+sec|{ფული ___?} (Paran yetiyor mu?)|{გყოფნის}|{ყოფნის მე};{ვყოფნი};{ყოფნა}|sana
+[test]
+sirala|“Yavaş yürü, yolda buz var.”|{ნელა იარე, გზაზე ყინულია.}|{სწრაფად}|{ნელა}
+esle|Değişikliği sonucuyla eşleştir.|sözcük ekle=soluk yetmez;sözcük çıkar=köprü kopar;yer değiştir=odak kayar;yavaş oku=sessizlik büyür||Boz ve dinle
+dinle|{ამინდი სწრაფად იცვლება.}|Hava çabuk değişiyor.|Hava bugün güzel.;Hava yavaş yavaş açıyor.;Çabuk ol, hava bozuyor.|{იცვლება}
+
+@ 5
+tablo: Aynı ritim kimin sesi?|Geçiş;Ses|birinci;{საათი}|ikinci;{თითები}|üçüncü;{ელისოს ნაბიჯები}|dördüncü;{ლექსი}
+tablo: Baştan sona|Başta;Sonda|{სიჩუმე};{ლექსი}|{გაცვეთილი კბილანა};{ღია კარი}
+anlat: İosebʼin dükkânına sonbaharda başka bir saat geliyor (bu ders için yazıldı):
+oku: შემოდგომაზე იოსებთან ახალგაზრდა ქალი მივიდა და მაჯის საათი დაუდო. = Sonbaharda İosebʼe genç bir kadın gitti ve önüne bir kol saati koydu.
+oku: „ჩქარობს,“ თქვა მან. „დღეში სამი წუთით.“ = “İleri gidiyor,” dedi. “Günde üç dakika.”
+oku: იოსებმა ყური მიადო: ოთხი, ოთხი, ოთხი, ოთხი. = İoseb kulağını dayadı: dört, dört, dört, dört.
+oku: „ვის ელოდებით?“ ჰკითხა. ქალი გაწითლდა. = “Kimi bekliyorsunuz?” diye sordu. Kadın kızardı.
+oku: „გასწორება შემიძლია,“ თქვა იოსებმა, „მაგრამ მაშინ ის სამი წუთით გვიან მოვა.“ = “Düzeltebilirim,” dedi İoseb, “ama o zaman o, üç dakika geç gelir.”
+oku: ქალმა საათი ისევ მაჯაზე გაიკეთა. = Kadın saati yeniden bileğine taktı.
+anlat: Topallayan saat bir kaybın, koşan saat bir bekleyişin sesidir. İoseb artık saatleri değil, sahiplerini dinliyor. {ჩქარობს} hem “ileri gidiyor” hem “acele ediyor”dur; öykü bu iki anlamın üstünde yürür.
+yanlis: {ქალი საათი გაიკეთა.}|{ქალმა საათი გაიკეთა.}|yapan {-მა}
+yanlis: {სამი წუთი გვიან მოვა.}|{სამი წუთით გვიან მოვა.}|ne kadar: {-ით}
+soz: მაჯის საათი = kol saati|foto/231a
+soz: ჩქარობს = acele ediyor; (saat) ileri gidiyor
+soz: გაიკეთა = taktı, üstüne aldı
+soz: შემოდგომა = sonbahar
+soz: დღეში = günde
+soz: მაჯა = bilek
+soz: მიადო = dayadı, bastırdı
+orn: ნუ ჩქარობ, დრო გვაქვს. = Acele etme, zamanımız var.
+orn: ჩემი საათი ხუთი წუთით ჩქარობს. = Saatim beş dakika ileri.
+orn: სათვალე გაიკეთა და წაიკითხა. = Gözlüğünü taktı ve okudu.
+[dene]
+sec|{ჩქარობს} sözünün iki anlamı nedir?|ileri gidiyor ve acele ediyor|duruyor ve bekliyor;çalıyor ve susuyor;geri kalıyor ve uyuyor|saat ve insan
+sec|{ავტობუსი ათი წუთ___ გვიან მოვიდა.}|{ით}|{ი};{ს};{მა}|ne kadar
+[test]
+sirala|“Acele etme, zamanımız var.”|{ნუ ჩქარობ, დრო გვაქვს.}|{არა}|yasak: {ნუ}
+esle|Ritmi anlamıyla eşleştir.|{ხუთი, ოთხი, ხუთი}=bir kayıp;{ოთხი, ოთხი, ოთხი, ოთხი}=bir bekleyiş;{სიჩუმე}=boş ev;{ლექსი}=geri dönen ses||İosebʼin kulağı
+sec|Kadın saati neden onartmadan geri alır?|Beklediğine geç kalmak istemez.|Parası yoktur.;Saat bozulmuştur.;İosebʼe kızmıştır.|üç dakika
+
+@ 6
+tablo: İki kitabın arası|Yıl;Kitap|1914;birinci kitap|1919;{„არტისტული ყვავილები“}
+tablo: Ölçünün zinciri|Şair;Getirdiği|{რუსთაველი};iki şairi|{ბესიკი};5+4+5|{გალაკტიონი};içeriden yenileme
+kultur: Ölçü yalnız kitapta mı yaşar? Pşavi dağlarında {კაფია} denen bir gelenek vardır: iki kişi karşı karşıya geçer ve ölçülü, uyaklı, şakacı sözlerle atışır. Kâğıt yok, hazırlık yok; yanıt o anda, aynı ritimle verilecek! Dilbilimciler bu söz düellolarını kaydedip incelemiştir. Vaja-Pşavela da bu dağların çocuğuydu: Büyük şiirin altında hazırcevap bir halk kulağı vardır.
+anlat: Kısa bir atışma örneği (bu ders için kuruldu). Say: ilk iki satır beş artı beş. Üçüncüsü altı artı altı: Rakip soluğu uzatıyor!
+kon: პირველი მოშაირე: ქუდი გაქვს დიდი, თავი კი მშვიდი! = Şapkan pek büyük, kafan pek sakin!
+kon: მეორე მოშაირე: ცხენი გყავს ნელი, ენა კი გრძელი! = Atın pek yavaş, dilin pek uzun!
+kon: პირველი მოშაირე: ენა თუ გრძელია, გზაც უფრო ძნელია! = Dil eğer uzunsa yol da daha zordur!
+kon: მეორე მოშაირე: გზა თუ გაქვს ძნელი, მომეცი ხელი! = Yolun zorsa eğer, ver bana elini!
+anlat: Uyak çiftleri: {დიდი – მშვიდი, ნელი – გრძელი, გრძელია – ძნელია, ძნელი – ხელი}. Atışma iğneyle başlar, el uzatmakla biter. İyi karşılık rakibin sözcüğünü alır ve onu iyiliğe çevirir.
+yanlis: {ცხენი გაქვს ნელი.}|{ცხენი გყავს ნელი.}|canlı: {გყავს}
+yanlis: {ქუდი გყავს დიდი.}|{ქუდი გაქვს დიდი.}|cansız: {გაქვს}
+soz: კაფია = şiirli atışma
+soz: მოშაირე = atışma şairi
+soz: მშვიდი = sakin
+soz: ძნელი = zor
+soz: ენა = dil
+soz: მომეცი = bana ver
+soz: გყავს = sende var (canlı)
+soz: გრძელი = uzun
+orn: ხელი მომეცი, აქ სრიალაა. = Elini ver, burası kaygan.
+orn: ეს ძნელი კითხვაა. = Bu zor bir soru.
+orn: ზღვა დღეს მშვიდია. = Deniz bugün sakin.
+[dene]
+sec|{კაფია} nedir?|doğaçlama, uyaklı söz düellosu|bir sofra yemeği;bir saat türü;bir halk dansı|Pşavi
+sec|{ძნელი} sözünün atışmadaki uyağı hangisidir?|{ხელი}|{დიდი};{ქუდი};{თავი}|{-ელი}
+[test]
+sirala|“Elini ver, yol zor.”|{ხელი მომეცი, გზა ძნელია.}|{ხელს}|buyrukta nesne yalın
+esle|Uyakları eşleştir.|{დიდი}={მშვიდი};{ნელი}={გრძელი};{ძნელია}={გრძელია};{ქარი}={კარი}||Uyak çiftleri
+sec|{ძაღლი ___?} (Köpeğin var mı?)|{გყავს}|{გაქვს};{ხარ};{გინდა}|canlı
+
+@ 7|Konuşma|Bir soluk, iki oyun
+anlat: Tiyatro provası. Kâğıtta noktalama yok: {წავიდა ნინო მოვიდა თამარი}. Soluğun yeri kimin gittiğini belirleyecek (bu ders için yazıldı):
+kon: რეჟისორი: წაიკითხე. ნიშნები არ არის. = Oku. Noktalama yok.
+kon: მსახიობი: წავიდა ნინო. მოვიდა თამარი. = Gitti Nino. Geldi Tamar.
+kon: რეჟისორი: ახლა სხვაგან ისუნთქე. = Şimdi başka yerde soluk al.
+kon: მსახიობი: წავიდა ... ნინო მოვიდა! თამარი ... = Gitti ... Nino geldi! Tamar ...
+kon: რეჟისორი: ახლა ვინ წავიდა? = Şimdi giden kim?
+kon: მსახიობი: თამარი. ის აღარ არის, მხოლოდ სახელი დარჩა. = Tamar. O artık yok, yalnız adı kaldı.
+kon: რეჟისორი: ერთი სუნთქვა, და მთელი პიესა შეიცვალა. = Bir soluk ve bütün oyun değişti.
+kon: მსახიობი: და რომელი დავტოვოთ? = Peki hangisini bırakalım?
+kon: რეჟისორი: ის, რომლის შემდეგაც დარბაზი აღარ სუნთქავს. = Ardından salonun soluk almadığını.
+soz: ისუნთქე = soluk al
+soz: სხვაგან = başka yerde
+soz: პიესა = tiyatro oyunu
+soz: ნიშანი = işaret
+soz: წერტილი = nokta
+soz: მძიმე = virgül; ağır
+soz: მსახიობი = oyuncu
+soz: დავტოვოთ = bırakalım
+tablo: Soluk işaretleri|İşaret;Soluk|{წერტილი};uzun, kapalı|{მძიმე};kısa|{სამი წერტილი};askıda
+tablo: Aynı dört sözcük|Okuyuş;Giden|{წავიდა ნინო. მოვიდა თამარი.};{ნინო}|{წავიდა ... ნინო მოვიდა!};{თამარი}
+anlat: Gürcücede virgülün adı {მძიმე}, yani “ağır”dır: Orada ses bir an ağırlaşır. Söz sırası özgür olduğu için soluğun yükü daha da büyüktür.
+yanlis: {ნინომ წავიდა.}|{ნინო წავიდა.}|giden yalın
+yanlis: {სხვა ისუნთქე.}|{სხვაგან ისუნთქე.}|başka yerde: {-გან}
+orn: ღრმად ისუნთქე. = Derin soluk al.
+orn: აქ მძიმე აკლია. = Burada virgül eksik.
+orn: გუშინ თეატრში კარგი პიესა ვნახეთ. = Dün tiyatroda iyi bir oyun izledik.
+anlat: Konuşma görevi: Noktalamasız dört sözcüklük bir Gürcüce dizi kur ({დარჩი არა წახვალ სახლში} gibi). Onu üç ayrı soluk yeriyle oku ve kaydet. Her okuyuşta kim konuşuyor, ne istiyor? Yanıtı sesinden bulsunlar.
+[dene]
+sec|İkinci okuyuşta giden kimdir?|{თამარი}|{ნინო};{რეჟისორი};{მსახიობი}|soluğun yeri
+sec|{მძიმე} sözcüğünün iki anlamı|ağır ve virgül|uzun ve nokta;soluk ve ses;zor ve kolay|{ნიშანი}
+yaz|“Nokta” sözcüğünü Gürcüce yaz.|{წერტილი}||{წერ-ტილი}
+sirala|“Dün tiyatroda iyi bir oyun izledik.”|{გუშინ თეატრში კარგი პიესა ვნახეთ.}|{პიესას}|geçmişte nesne yalın
+dinle|{ღრმად ისუნთქე.}|Derin soluk al.|Soluğunu tut.;Derin uyudun.;Hızlı yürü.|{ღრმად}
+[test]
+esle|İşareti soluğuyla eşleştir.|{წერტილი}=uzun;{მძიმე}=kısa;{სამი წერტილი}=askıda;{კითხვის ნიშანი}=yükselen||Noktalama
+sec|Yönetmen hangi okuyuşu seçer?|Salonun soluğunu kesen okuyuşu|En hızlı okuyuşu;En kısa okuyuşu;Birinci okuyuşu|{აღარ სუნთქავს}
+sirala|“Burada bir virgül eksik.”|{აქ ერთი მძიმე აკლია.}|{მძიმეს}|eksik olan yalın
+yaz|“Tiyatro oyunu” sözcüğünü Gürcüce yaz.|{პიესა}||{პიეს-ა}
+sec|Gürcücede soluğun yeri neden bu denli önemlidir?|Söz sırası özgürdür.|Sözcükler kısadır.;Harfler eğridir.;Soru eki çoktur.|esnek dizim
+dinle|{ახლა ვინ წავიდა?}|Şimdi kim gitti?|Şimdi nereye gidiyorsun?;Kim geldi?;Ne zaman gitti?|{ვინ}
+sec|{აღარ არის, მხოლოდ სახელი დარჩა.} hangi duyguyu taşır?|özlem|öfke;sevinç;korku|{თამარი ...}
+sec|{ის ___ ცხოვრობს.} (başka yerde)|{სხვაგან}|{სხვა};{სხვისი};{სხვას}|{-გან}
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özetteki sözlerden üçünü 5+5 heceli iki dizeye yerleştirmeyi dene; parmağınla say.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Adım adım;{ნაბიჯ-ნაბიჯ}|Zil çalıyor;{ზარი რეკავს}|Adı ne?;{რა ჰქვია?}|Paran yetiyor mu?;{ფული გყოფნის?}|Acele etme;{ნუ ჩქარობ}|Elini ver;{ხელი მომეცი}|Derin soluk al;{ღრმად ისუნთქე}
+anlat: Çeviri tuzağı: “Düşmek” Gürcücede nereden düştüğüne bakar. Ayakta duran kişi {დაეცა}. Raftan, daldan, yukarıdan {ჩამოვარდა}. Bir şeyin içine, suya, kuyuya {ჩავარდა}. Elinden, istemeden {დამივარდა}. Raftaki kitap için {დაეცა} dersen kitap ayakta yürüyormuş gibi olur.
+yanlis: “Kitap raftan düştü.” = {წიგნი თაროდან დაეცა.}|“Kitap raftan düştü.” = {წიგნი თაროდან ჩამოვარდა.}|yukarıdan
+orn: ბავშვი დაეცა, მაგრამ არ უტირია. = Çocuk düştü ama ağlamadı.
+orn: ბურთი წყალში ჩავარდა. = Top suya düştü.
+orn: ჭიქა დამივარდა. = Bardak elimden düştü.
+soz: დაეცა = düştü (ayaktaki)
+soz: ჩამოვარდა = (yukarıdan) düştü
+soz: ჩავარდა = (içine) düştü
+soz: დამივარდა = elimden düştü
+oku: პურის საზომი = Ekmeğin ölçüsü
+oku: ჩვენს ქუჩაზე მცხობელი დილით პურს თონეს აკრავდა: ტყაპ, ტყაპ, ტყაპ, პაუზა. = Sokağımızdaki fırıncı sabahları ekmeği taş fırına yapıştırırdı: şlap, şlap, şlap, ara.
+oku: უსინათლო ნიკო ფანჯარასთან იჯდა და ითვლიდა. „ოთხი, ოთხი. მშვიდი დღე იქნება,“ ამბობდა. = Görmeyen Niko pencerede oturur ve sayardı. “Dört, dört. Sakin bir gün olacak,” derdi.
+oku: ერთ დილას თავი ასწია: ხუთი, სამი, ხუთი. „დღეს სხვა აცხობს.“ = Bir sabah başını kaldırdı: beş, üç, beş. “Bugün başkası pişiriyor.”
+oku: მართლაც, მცხობელი ავად იყო. თონესთან მისი თორმეტი წლის გოგონა იდგა. = Gerçekten de fırıncı hastaydı. Fırının başında on iki yaşındaki kızı duruyordu.
+oku: ნიკო ქუჩაში გამოვიდა, კედელს მიუყვა და კართან დადგა. ხელით ოთხი დააკაკუნა. = Niko sokağa çıktı, duvar boyunca yürüdü ve kapıda durdu. Eliyle dört vuruş yaptı.
+oku: გოგონამ მოუსმინა. ტყაპ, ტყაპ, ტყაპ, პაუზა. = Kız dinledi. Şlap, şlap, şlap, ara.
+oku: იმ დღეს პური ცოტა მრუდე იყო, საზომი კი – სწორი. = O gün ekmek biraz eğriydi, ölçü ise doğru.
+soz: მცხობელი = fırıncı
+soz: თონე = (kuyu biçimli) taş fırın
+soz: აკრავდა = yapıştırırdı
+soz: უსინათლო = görmeyen
+soz: მრუდე = eğri
+soz: მიუყვა = boyunca yürüdü
+soz: დააკაკუნა = (kapıya) vurdu
+soz: საზომი = ölçü
+anlat: Üç vuruş ve bir ara: “Ara” da sayılır; dördüncü vuruş sessizliktir. Niko görmediği sokağı ritminden okur ve öğretmenliği tek sözcük söylemeden yapar.
+anlat: Yazma görevi: Bir işin sesini (halı dövme, yayık, dikiş makinesi, bahçe kazma) ölçü olarak kullan. On–on iki Gürcüce cümle; ritim bir kez bozulsun, biri bunu duysun ve düzeltsin.
+[dene]
+sec|Niko fırıncının değiştiğini nasıl anladı?|Vuruşların ölçüsü değişmişti.|Ekmeğin kokusu yoktu.;Biri ona söyledi.;Fırın kapalıydı.|5, 3, 5
+sec|“Top suya düştü.”|{ბურთი წყალში ჩავარდა.}|{ბურთი წყალში დაეცა ფეხზე.};{ბურთი წყალს დამივარდა.};{ბურთმა წყალში ჩავარდა.}|içine
+sirala|“Bardak elimden düştü ve kırıldı.”|{ჭიქა დამივარდა და გატყდა.}|{ჭიქამ}|düşen yalın
+yaz|“Fırıncı” sözcüğünü Gürcüce yaz.|{მცხობელი}||{მ-ცხობ-ელი}
+dinle|{წიგნი თაროდან ჩამოვარდა.}|Kitap raftan düştü.|Kitabı rafa koydum.;Kitap rafta duruyor.;Raftan kitap aldım.|{ჩამოვარდა}
+[test]
+esle|“Düşmek”i eşleştir.|ayaktaki kişi={დაეცა};raftan={ჩამოვარდა};suya={ჩავარდა};elimden={დამივარდა}||Dört düşüş
+sec|Dördüncü vuruş nedir?|sessizlik|kapı;adım;zil|{პაუზა}
+sirala|“Çocuk düştü ama ağlamadı.”|{ბავშვი დაეცა, მაგრამ არ უტირია.}|{ბავშვმა}|düşen yalın
+dinle|{პური ცოტა მრუდე იყო.}|Ekmek biraz eğriydi.|Ekmek çok azdı.;Ekmek yanmıştı.;Ekmek yumuşaktı.|{მრუდე}
+sec|Niko kıza nasıl öğretti?|Kapıya ritmi vurarak|Bağırarak;Mektup yazarak;Ekmeği düzelterek|{ოთხი}
+yaz|“Eğri” sözcüğünü Gürcüce yaz.|{მრუდე}||{მრუდ-ე}
+sec|Son cümle neyi öne çıkarır?|İlk günün kusuru önemsizdir, ritim öğrenilmiştir.|Ekmek satılmamıştır.;Niko yanılmıştır.;Fırıncı dönmüştür.|{საზომი კი – სწორი}
+sec|{ფოთოლი ხიდან ___.}|{ჩამოვარდა}|{ჩავარდა შიგ};{დამივარდა};{ადგა}|yukarıdan
+
+@@
+sec|{ჩემი საათი სამი წუთით ___.}|{ჩქარობს}|{მირბის};{ხტება};{ცურავს}|ileri
+esle|Sözcüğü anlamıyla eşleştir.|{ფოთოლი}=yaprak;{ქუსლი}=topuk;{ჯოხი}=baston;{ზარი}=zil||Yeni sözler
+sirala|“Bu sokağın adı ne?”|{ამ ქუჩას რა ჰქვია?}|{ეს}|{ამ} … {-ს}
+dinle|{ზღვა დღეს მშვიდია.}|Deniz bugün sakin.|Deniz bugün dalgalı.;Deniz çok derin.;Bugün denize gidiyoruz.|{მშვიდი}
+sec|Doğaçlama söz düellosu {კაფია} hangi yörenin geleneğidir?|{ფშავი}|{აჭარა};{ლონდონი};{იმერეთი}|dağlar

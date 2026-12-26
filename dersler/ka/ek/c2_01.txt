@@ -1,0 +1,292 @@
+@ 1
+tablo: Eski kardeş, yeni kardeş|Eski;Bugün;Türkçe|{აღდგა};{ადგა};kalktı|{წარვიდა};{წავიდა};gitti|{იხილა};{ნახა};gördü|{ჰრქუა};{უთხრა};dedi (ona)
+tablo: Fiil zincirinin halkaları|Fiil;İşi|{ადგა};karar|{აიღო};hazırlık|{წავიდა};yol|{დაბრუნდა};son
+anlat: Müzede sekiz yüz yıllık bir kılıç. Üstündeki sözcüğü çocuk bugünün kulağıyla okuyor:
+kon: ბავშვი: ვისი ხმალია? = Kimin kılıcı bu?
+kon: გიდი: არ ვიცით. ზედ ერთი სიტყვა წერია: „მოვიდეს“. = Bilmiyoruz. Üstünde tek sözcük yazıyor: “movides”.
+kon: ბავშვი: მოვიდეს? ვინ მოვიდეს? = Gelsin mi? Kim gelsin?
+kon: გიდი: დღეს ასე ჟღერს. მაშინ კი ნიშნავდა: მოვიდნენ. = Bugün öyle duyuluyor. O zamansa “geldiler” demekti.
+kon: ბავშვი: და მართლა მოვიდნენ? = Peki gerçekten gelmişler mi?
+kon: გიდი: ერთი მაინც მოვიდა. ხმალი აქ არის. = En azından biri gelmiş. Kılıç burada.
+kon: ბავშვი: და მეორე? = Ya öteki?
+kon: გიდი: მეორე, ალბათ, უხმლოდ წავიდა. = Öteki herhâlde kılıçsız gitmiş.
+anlat: Tek biçim, iki yüzyıl, iki kip: Çocuk dileği duyar, rehber olguyu. Eski metinde önce bu soruyu sor: Bu ek o gün ne iş yapıyordu?
+yanlis: {გმირი ადგა და ხმალს აიღო.}|{გმირი ადგა და ხმალი აიღო.}|geçmişte nesne eksiz
+yanlis: {გმირმა ადგა.}|{გმირი ადგა.}|nesnesiz hareket: yalın
+soz: გიდი = rehber
+soz: ზედ = üstünde
+soz: ჟღერს = duyuluyor, tınlıyor
+soz: მაინც = en azından; yine de
+soz: უხმლოდ = kılıçsız
+soz: მართლა = gerçekten
+soz: ჯაჭვი = zincir
+orn: ერთხელ მაინც მოდი! = Bir kez olsun gel!
+orn: ეს სიტყვა ძველებურად ჟღერს. = Bu sözcük eski zaman kokuyor.
+orn: წიგნს ზედ ჩემი სახელი აწერია. = Kitabın üstünde adım yazıyor.
+[dene]
+sec|Rehbere göre kılıçtaki {მოვიდეს} ne demekti?|geldiler|gelsin;gelirler;gelme|eski geçmiş
+sec|{___ ადგა და წავიდა.}|{გმირი}|{გმირმა};{გმირს};{გმირის}|nesnesiz hareket
+[test]
+esle|Eskiyi yeniyle eşleştir.|{აღდგა}={ადგა};{წარვიდა}={წავიდა};{იხილა}={ნახა};{ჰრქუა}={უთხრა}||Sekiz yüz yıl
+sirala|“Bir kez olsun bize gel!”|{ერთხელ მაინც მოდი ჩვენთან!}|{მოვიდეს}|{მაინც}
+sec|{ადგა} fiili zincirde hangi iştir?|karar|son;yol;ödül|ilk halka
+
+@ 2
+tablo: Abartı ölçü verir|Boş söz;Ölçü|{ძალიან ძლიერი};{ცალი ხელით ხე ამოაძრო}|{ძალიან სწრაფი};{ქარს გაუსწრო}|{ძალიან დიდი};{მის ჩრდილში სოფელი ეტეოდა}
+tablo: Değişmez sıfatlar|Ad;Sıfat|{გმირი};{უშიშარი}|{დევი};{ცხრათავიანი}|{ცხენი};{ქარივით სწრაფი}
+anlat: Destan yalnız kılıç ister mi? Aynı araçlarla bir pazar alışverişi (bu ders için yazıldı):
+oku: ბებია ადგა, ჩანთა აიღო და ბაზარში წავიდა. = Nine kalktı, çantasını aldı ve pazara gitti.
+oku: გზად სამი კიბე დაამარცხა. = Yolda üç merdiveni yendi.
+oku: გამყიდველმა ფასი თქვა. ბებიამ წარბი ასწია, და ფასი შეირყა. = Satıcı fiyatı söyledi. Nine kaşını kaldırdı ve fiyat sarsıldı.
+oku: პირველად უარი თქვა. მეორედ უარი თქვა. მესამედ პომიდორი მისი იყო. = Birincide hayır dedi. İkincide hayır dedi. Üçüncüde domates onundu.
+oku: საღამოს შინ დაბრუნდა, და მთელმა სახლმა სალათი ჭამა. = Akşam eve döndü ve bütün ev salata yedi.
+anlat: Kalıp söz, üçleme ve abartı yerinde; değişen yalnız kılıcın yerine geçen çanta. Güldüren şey, küçük işin büyük giysi giymesidir. Buna “sahte destan” denir.
+yanlis: {ბებიამ ბაზარში წავიდა.}|{ბებია ბაზარში წავიდა.}|giden yalın
+yanlis: {სამი კიბეები}|{სამი კიბე}|sayıdan sonra tekil
+soz: უშიშარი = korkusuz
+soz: წარბი = kaş
+soz: ფასი = fiyat
+soz: უარი = ret, hayır
+soz: გზად = yolda, yol üstünde
+soz: პომიდორი = domates|foto/1f345
+soz: სწრაფი = hızlı
+soz: გაუსწრო = (onu) geçti, önüne geçti
+orn: ფასი ძალიან მაღალია. = Fiyat çok yüksek.
+orn: გზად პური იყიდე, თუ შეიძლება. = Yolda ekmek al lütfen.
+orn: მან უარი თქვა ჩაიზე. = Çayı geri çevirdi.
+[dene]
+sec|{ქარს გაუსწრო} hangi boş sözün yerine geçer?|{ძალიან სწრაფი}|{ძალიან დიდი};{ძალიან ძლიერი};{ძალიან ძვირი}|ölçü
+sec|Parçada “kılıcın” yerini ne alır?|{ჩანთა}|{პომიდორი};{კიბე};{წარბი}|sahte destan
+[test]
+esle|Adı değişmez sıfatıyla eşleştir.|{გმირი}={უშიშარი};{დევი}={ცხრათავიანი};{ცხენი}={ქარივით სწრაფი};{ზღვა}={უძირო}||Destan sıfatları
+sirala|“Yolda ekmek al lütfen.”|{გზად პური იყიდე, თუ შეიძლება.}|{პურს}|{გზად}
+sec|{ფასი შეირყა} neden komiktir?|Yer sarsılması için söylenen söz fiyata söylenir.|Fiyat yanlış okunur.;Satıcı düşer.;Nine şaka anlatır.|büyük giysi, küçük iş
+
+@ 3
+tablo: Zafer ile merhaba|Sözcük;Türkçe|{გამარჯვება};zafer|{გამარჯობა};merhaba|{გაგიმარჯოს};sana da zafer olsun (yanıt)|{გაიმარჯვა};zafer kazandı
+tablo: Ant içenler|Sözcük;Türkçe|{ფიცი};ant|{ფიცავს};ant içiyor|{ძმადნაფიცი};ant kardeşi
+anlat: Her sabah aynı selam. Bir gün çocuk onu ciddiye alıyor:
+kon: ბიჭი: გამარჯობა, ბაბუა! = Merhaba dede!
+kon: მოხუცი: გაგიმარჯოს, შვილო! = Sana da zafer olsun yavrum!
+kon: ბიჭი: ვის უნდა ვაჯობო? = Kimi yenmem gerekiyor?
+kon: მოხუცი: ჯერ ძილს. = Önce uykuyu.
+kon: ბიჭი: უკვე ვაჯობე! = Yendim bile!
+kon: მოხუცი: მერე საშინაო დავალებას. = Sonra ev ödevini.
+kon: ბიჭი: ... ის ძალიან ძლიერია. = ... O çok güçlü.
+kon: მოხუცი: ამიტომაც გეუბნები ყოველ დილით. = İşte bu yüzden sana her sabah söylüyorum.
+anlat: Dilin içinde uyuyan destan bir çocuk sorusuyla uyanır. Gürcü selamı kuru bir “merhaba” değil, günün sınavına yollanan bir dilektir.
+yanlis: {ბიჭმა დევი აჯობა.}|{ბიჭმა დევს აჯობა.}|{აჯობა}: yenilen {-ს}
+yanlis: {გაგიმარჯოს, ბატონებო!}|{გაგიმარჯოთ, ბატონებო!}|siz: {-თ}
+soz: აჯობა = yendi, üstün geldi
+soz: გაგიმარჯოს = sana da (selama yanıt)
+soz: ძლიერი = güçlü
+soz: საშინაო დავალება = ev ödevi
+soz: ამიტომ = bu yüzden
+soz: ფიცავს = ant içiyor
+soz: ძილი = uyku
+orn: დღეს სიზარმაცეს ვაჯობე. = Bugün tembelliği yendim.
+orn: ავად იყო, ამიტომ არ მოვიდა. = Hastaydı, bu yüzden gelmedi.
+orn: საშინაო დავალება უკვე დავწერე. = Ev ödevini yazdım bile.
+[dene]
+sec|{გამარჯობა} selamına samimi yanıt hangisidir?|{გაგიმარჯოს}|{გაიმარჯვა};{გამარჯვება};{ფიცავს}|sana da
+sec|{ძილ___ ვაჯობე.}|{ს}|{ი};{მა};{ით}|yenilen
+[test]
+esle|Sözcüğü anlamıyla eşleştir.|{გამარჯვება}=zafer;{ფიცი}=ant;{სიმამაცე}=cesaret;{მოწყალება}=merhamet||Destan sözlüğü
+sirala|“Ev ödevini yazdım bile.”|{საშინაო დავალება უკვე დავწერე.}|{დავალებას}|geçmişte nesne eksiz
+dinle|{ავად იყო, ამიტომ არ მოვიდა.}|Hastaydı, bu yüzden gelmedi.|Hastaydı ama geldi.;Geldi ve hastalandı.;Hasta mısın, neden gelmedin?|{ამიტომ}
+
+@ 4
+tablo: Anlatıcının vitesleri|Söyleyiş;Etkisi|{სწრაფად};soluk kesen yol|{ნელა};önem, veda|{ჩუმად};sır, yakınlık
+tablo: Aynı söz, üç gece|Gece;Dinleyen|{პირველი};{უსმენს}|{მეოთხე};{ხმამაღლა იმეორებს}|{მეცამეტე};{სუნთქვას იკავებს}
+anlat: Festivalde Lado kalıp sözü çok yavaş söyledi. Gösteriden sonra yanına küçük bir dinleyici geliyor:
+kon: ბავშვი: ძია, ხმალი ასე ნელა რატომ აიღე? = Amca, kılıcı neden öyle yavaş aldın?
+kon: ლადო: მძიმე იყო. = Ağırdı.
+kon: ბავშვი: წინა კარში მსუბუქი იყო! = Önceki kapıda hafifti!
+kon: ლადო: მაშინ გმირი ახალგაზრდა იყო. = O zaman kahraman gençti.
+kon: ბავშვი: ერთ საღამოში დაბერდა? = Bir akşamda mı yaşlandı?
+kon: ტინა: ზღაპარში ხდება ხოლმე. = Masalda olur öyle.
+kon: ბავშვი: ბებიაჩემიც ასე დაბერდა. ერთ საღამოში. = Ninem de öyle yaşlandı. Bir akşamda.
+kon: ლადო: ... ხვალაც მოდი. იმ კარს შენ მოყვები. = ... Yarın da gel. O kapıyı sen anlatacaksın.
+anlat: Çocuk yavaşlığın anlamını tek başına bulur, sonra onu kendi yaşamına bağlar. Lado susar, avutmaz; ona anlatıcının yerini verir.
+yanlis: {ბებიაჩემმა დაბერდა.}|{ბებიაჩემი დაბერდა.}|değişim fiili: yalın
+yanlis: {ხმალი მძიმედ იყო.}|{ხმალი მძიმე იყო.}|“olmak” ile sıfat
+soz: მსუბუქი = hafif
+soz: მძიმე = ağır
+soz: დაბერდა = yaşlandı
+soz: წინა = önceki
+soz: ხოლმე = olur, hep (alışkanlık bildirir)
+soz: იმეორებს = yineliyor
+soz: მოყვები = anlatacaksın
+orn: დილაობით ვსეირნობ ხოლმე. = Sabahları yürürüm (alışkanlığım).
+orn: ჩანთა მსუბუქია, მე წავიღებ. = Çanta hafif, ben taşırım.
+orn: წინა გაჩერებაზე ჩავიდა. = Bir önceki durakta indi.
+[dene]
+sec|{ხოლმე} ne bildirir?|yinelenen, alışılmış iş|gelecek;engel;buyruk|olur öyle
+sec|Lado çocuğa neden kendi yerini verir?|Çocuğun anlatacak gerçek bir kapısı vardır.|Lado yorulmuştur.;Çocuk Ladoʼyu düzeltir.;Festival bitmiştir.|tanık
+[test]
+sirala|“Sabahları hep yürürüm.”|{დილაობით ვსეირნობ ხოლმე.}|{ერთხელ}|{ხოლმე}
+esle|Söyleyişi etkisiyle eşleştir.|{სწრაფად}=soluk kesen yol;{ნელა}=veda;{ჩუმად}=sır;{ხმამაღლა}=çağrı||Vitesler
+sec|“Ağır” sözcüğünün karşıtı|{მსუბუქი}|{მძიმე};{ნელი};{წინა}|hafif
+
+@ 5
+tablo: On iki kapı ve on üçüncü|Destan;Sabah|{ხმალი აიღო};{ხმალი არ აიღო}|{წავიდა};{დარჩა}|{დევი დაამარცხა};{კარი დახურა}
+tablo: Kim neyi sayar?|Kişi;Saydığı|{გმირი};on iki sınav|{დედა};yirmi yıl|{მაკა};bir sabah
+anlat: Ertesi kış mumu Maka istiyor. Bu kez kahraman başka biri (bu ders için yazıldı):
+oku: მეორე ზამთარს მაკამ სანთელი თვითონ აანთო. = Ertesi kış mumu Maka kendisi yaktı.
+oku: „ადგა,“ თქვა მან. „დედა ადგა და კარი გააღო, სანამ გმირს ეძინა.“ = “Kalktı,” dedi. “Anne kalktı ve kapıyı açtı, kahraman uyurken.”
+oku: „პირველ წელს თოვლი გადახვეტა. მეორე წელს სახურავი შეაკეთა. მესამე წელს მგელი გააგდო, ცოცხით.“ = “Birinci yıl karı kürüdü. İkinci yıl çatıyı onardı. Üçüncü yıl kurdu kovdu, süpürgeyle.”
+oku: „ხმალი არ ჰქონდა?“ იკითხა ვიღაცამ. „ხმალი შვილმა წაიღო,“ უპასუხა მაკამ. = “Kılıcı yok muydu?” diye sordu biri. “Kılıcı oğlu götürmüştü,” diye yanıtladı Maka.
+oku: კაცებმა თავი დახარეს. ქალებმა ერთმანეთს შეხედეს. = Erkekler başlarını eğdi. Kadınlar birbirine baktı.
+oku: „ასეთი ოცი კარი ვიცი,“ თქვა მაკამ. „რომელი გინდათ?“ = “Böyle yirmi kapı biliyorum,” dedi Maka. “Hangisini istersiniz?”
+anlat: Maka destanın bütün araçlarını kullanır: kalıp söz, üçleme, sıralı fiil. Yalnız özneyi değiştirir. On iki sınavın yanına yirmi yıl konunca kapı sayısı artar.
+yanlis: {კარი გააღო, სანამ გმირი ეძინა.}|{კარი გააღო, სანამ გმირს ეძინა.}|uyuyan {-ს}
+yanlis: {ქალებმა ერთმანეთი შეხედეს.}|{ქალებმა ერთმანეთს შეხედეს.}|bakılan {-ს}
+soz: გადახვეტა = kürüdü, süpürdü
+soz: სახურავი = çatı
+soz: შეაკეთა = onardı
+soz: გააგდო = kovdu, attı
+soz: ცოცხი = süpürge|foto/1f9f9
+soz: დახარეს = eğdiler
+soz: აანთო = yaktı (mum, ışık)
+orn: სახურავიდან წყალი წვეთავს. = Çatıdan su damlıyor.
+orn: მამამ სკამი შეაკეთა. = Babam sandalyeyi onardı.
+orn: ცოცხი კართან დგას. = Süpürge kapının yanında duruyor.
+[dene]
+sec|{ხმალი შვილმა წაიღო} sözü neyi sezdirir?|Evi annenin silahsız koruduğunu|Kılıcın kırıldığını;Oğlun döndüğünü;Annenin korktuğunu|görünmeyen yiğitlik
+sec|{სანამ გმირ___ ეძინა}|{ს}|{ი};{მა};{ით}|uyuyan
+[test]
+sirala|“Babam eski sandalyeyi onardı.”|{მამამ ძველი სკამი შეაკეთა.}|{სკამს}|yapan {-მ}
+esle|Yılı işle eşleştir.|{პირველი წელი}=kar;{მეორე წელი}=çatı;{მესამე წელი}=kurt;{მეოცე წელი}=açık kapı||Annenin destanı
+sec|Makaʼnın anlatımında değişen tek öge hangisidir?|özne|kalıp söz;üçleme;fiil sırası|{დედა ადგა}
+
+@ 6
+tablo: Kitabın Amiranʼı, dağın Amiraniʼsi|Kitap;Söylence|yazılı, 12. yüzyıl;sözlü, köyden köye|on iki kapı;pek çok anlatım|{მოსე ხონელი};{ბაბუა, ბებია, მეზობელი}
+tablo: Bir resmin yolu|Fiil;Adım|{ნახა};kral resmi gördü|{იკითხა};bunlar kim, dedi|{მოძებნა};tanığı aradı|{მოუსმინა};dinledi
+kultur: Kitap tek, söylence kalabalıktır. Halkbilimci Mikheil Çikovani 1947ʼde zincirli Amirani üzerine büyük bir çalışma yayımladı ve içine ülkenin çeşitli yörelerinden derlenmiş tam altmış sekiz anlatım koydu! Aynı kahraman bir köyde başka, ötekinde başka doğar. Svaneti anlatımlarında annesi, sarp kayalıklarda yaşayan av tanrıçası Daliʼdir. Hangisi “doğru”? Sözlü destanda hepsi asıldır.
+anlat: Defteriyle bir derleyici, eşikte bir ihtiyar (konuşma ve kişiler düşseldir, bu ders için yazıldı):
+kon: ფოლკლორისტი: ბაბუა, ამირანის ამბავი იცით? = Dede, Amiraniʼnin öyküsünü bilir misiniz?
+kon: მოხუცი: რომელი? = Hangisini?
+kon: ფოლკლორისტი: რამდენია? = Kaç tane var?
+kon: მოხუცი: ჩემი, ცოლის და მეზობლის. მეზობლისა ტყუილია. = Benimki, karımınki ve komşununki. Komşununki yalan.
+kon: ფოლკლორისტი: და თქვენი? = Ya sizinki?
+kon: მოხუცი: ჩემი ბაბუაჩემისაა. = Benimki dedemden.
+kon: ფოლკლორისტი: სამივეს ჩავწერ. = Üçünü de yazacağım.
+kon: მოხუცი: მაშინ ტყუილით დაიწყე. ის უფრო გრძელია. = O zaman yalandan başla. O daha uzun.
+yanlis: {ამბავს იცით?}|{ამბავი იცით?}|{ვიცი}: bilinen yalın
+yanlis: {სამივე ჩავწერ.}|{სამივეს ჩავწერ.}|gelecekte nesne {-ს}
+soz: თქმულება = söylence
+soz: ფოლკლორისტი = halkbilimci
+soz: ტყუილი = yalan
+soz: მეზობელი = komşu
+soz: სამივე = üçü de
+soz: ჩავწერ = yazacağım, kaydedeceğim
+soz: კლდე = kaya, sarp kayalık
+orn: სამივე ბავშვი ჩემია. = Çocukların üçü de benim.
+orn: მეზობელმა ვაშლი მოგვიტანა. = Komşu bize elma getirdi.
+orn: ეს თქმულება ყველამ იცის. = Bu söylenceyi herkes bilir.
+[dene]
+sec|1947 tarihli çalışmada kaç Amirani anlatımı vardı?|altmış sekiz|on iki;yirmi;üç yüz|Çikovani
+sec|İhtiyarın şakası neyi anlatır?|Her evin kendi anlatımı olduğunu|Komşunun hırsız olduğunu;Destanın kısa olduğunu;Derleyicinin yanıldığını|{ტყუილით დაიწყე}
+[test]
+sirala|“Bu söylenceyi herkes bilir.”|{ეს თქმულება ყველამ იცის.}|{ყველა}|bilen {-მ}
+esle|Fiili adımıyla eşleştir.|{ნახა}=gördü;{იკითხა}=sordu;{მოძებნა}=aradı;{მოუსმინა}=dinledi||Resimden destana
+sec|{ხვალ ამ სიმღერა___ ჩავწერ.}|{ს}|{მა};{თი};{ში}|gelecekte nesne
+
+@ 7|Konuşma|Günün destanı
+anlat: Bir oyun: Sıradan gününü üçüncü kişiyle, destan diliyle anlat. Lado telefonla Tinaʼya anlatıyor (bu ders için yazıldı):
+kon: ტინა: დღემ როგორ ჩაიარა? ეპოსივით მომიყევი. = Günün nasıl geçti? Bana destan gibi anlat.
+kon: ლადო: ადგა, ტელეფონი აიღო და წავიდა. = Kalktı, telefonunu aldı ve gitti.
+kon: ტინა: პირველი განსაცდელი? = İlk sınav?
+kon: ლადო: ლიფტი გაფუჭებული იყო. გმირმა ცხრა სართული ფეხით დაამარცხა. = Asansör bozuktu. Kahraman dokuz katı yaya yendi.
+kon: ტინა: მეორე? = İkincisi?
+kon: ლადო: რიგი ბანკში. სამჯერ დადგა, სამჯერ სხვა სარკმელთან გაგზავნეს. = Bankada sıra. Üç kez girdi, üç kez başka gişeye gönderdiler.
+kon: ტინა: და მესამე? = Ya üçüncüsü?
+kon: ლადო: დედამ დარეკა და ჰკითხა: „რამე ჭამე?“ = Annesi aradı ve sordu: “Bir şey yedin mi?”
+kon: ტინა: და გმირმა? = Ya kahraman?
+kon: ლადო: გმირმა იცრუა. = Kahraman yalan söyledi.
+kon: ტინა: აი, ეს უკვე მეცამეტე კარია. = İşte bu artık on üçüncü kapı.
+soz: ლიფტი = asansör
+soz: გაფუჭებული = bozuk
+soz: სართული = kat
+soz: სარკმელი = gişe; küçük pencere
+soz: გაგზავნეს = gönderdiler
+soz: დარეკა = telefon etti
+soz: იცრუა = yalan söyledi
+soz: ჩაიარა = geçti (gün, olay)
+tablo: Günlükten destana|Günlük;Destan|{ავდექი};{ადგა}|{ლიფტი გაფუჭდა};{ცხრა სართული დაამარცხა}|{დედამ დარეკა};{შორიდან ხმა მოესმა}
+tablo: Anlatının dört durağı|Durak;İşi|{წასვლა};kalıp söz|{განსაცდელი};üç engel|{სიჩუმე};kırılma|{დაბრუნება};kapanan kapı
+anlat: İlk iki sınav abartıyla güldürür; üçüncüde abartı düşer, yalın bir cümle kalır: {გმირმა იცრუა}. Dinleyen tam orada kahramanı bırakır, insanı görür.
+yanlis: {დედა დარეკა.}|{დედამ დარეკა.}|telefon eden {-მ}
+yanlis: {ცხრა სართულები}|{ცხრა სართული}|sayıdan sonra tekil
+orn: დღემ სწრაფად ჩაიარა. = Gün çabuk geçti.
+orn: მეოთხე სართულზე ვცხოვრობთ. = Dördüncü katta oturuyoruz.
+orn: გუშინ მეგობარმა დამირეკა. = Dün bir arkadaşım beni aradı.
+anlat: Konuşma görevi: Bugününü üçüncü kişiyle, üç dakikada, Gürcüce anlat ve kaydet. Kalıp sözle başla, iki sınavı abart, üçüncüde sesini yavaşlat ve tek bir yalın gerçek söyle. Dinlerken nerede susmuş olduğuna bak.
+[dene]
+sec|Üçüncü sınav neden farklıdır?|Abartı kalkar, yalın gerçek gelir.|Daha uzundur.;Kahraman yenilir.;Banka kapanır.|{იცრუა}
+sec|“Asansör bozuk.”|{ლიფტი გაფუჭებულია.}|{ლიფტს გაფუჭდა.};{ლიფტი აფუჭებს.};{ლიფტმა გაფუჭდა.}|durum
+yaz|“Kat” (yapıda) sözcüğünü Gürcüce yaz.|{სართული}||{სართ-ული}
+sirala|“Dördüncü katta oturuyoruz.”|{მეოთხე სართულზე ვცხოვრობთ.}|{სართული}|{-ზე}
+dinle|{დღემ სწრაფად ჩაიარა.}|Gün çabuk geçti.|Gün yeni başladı.;Bugün çok yavaştı.;Yarın çabuk gel.|{ჩაიარა}
+[test]
+esle|Günlüğü destanla eşleştir.|{ავდექი}={ადგა};{რიგში ვიდექი}={სამჯერ დადგა};{ლიფტი გაფუჭდა}={ცხრა სართული დაამარცხა};{დედამ დარეკა}={ხმა მოესმა}||İki dil
+sec|{მეგობარ___ დამირეკა.}|{მა}|{ი};{ს};{ის}|telefon eden
+sirala|“Dün annem beni aradı.”|{გუშინ დედამ დამირეკა.}|{დედა}|{დედამ}
+yaz|“Asansör” sözcüğünü Gürcüce yaz.|{ლიფტი}||{ლიფტ-ი}
+sec|Anlatıcı neden “ben” yerine “o” der?|Kendine uzaktan bakmak ve destan tonu kurmak için|Adını unuttuğu için;Başkasını anlattığı için;Tina istemediği için|üçüncü kişi
+dinle|{სამჯერ სხვა სარკმელთან გაგზავნეს.}|Üç kez başka gişeye gönderdiler.|Üç gişe birden açıktı.;Gişede üç kişi vardı.;Üçüncü gişe kapalıydı.|{სარკმელი}
+sec|Dört duraktan hangisi “kırılma”dır?|{სიჩუმე}|{წასვლა};{განსაცდელი};{დაბრუნება}|sessizlik
+sec|{იცრუა} ne demektir?|yalan söyledi|doğru söyledi;sustu;güldü|{ტყუილი}
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özetteki kalıplardan üçünü seç ve bir ev işini destan diliyle üç cümlede anlat.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Bir kez olsun;{ერთხელ მაინც}|Yolda (yol üstünde);{გზად}|Uykuyu yendim;{ძილს ვაჯობე}|Hep yürürüm;{ვსეირნობ ხოლმე}|Bu yüzden;{ამიტომ}|Üçü de;{სამივე}|Destan gibi;{ეპოსივით}
+anlat: Çeviri tuzağı: “Kazanmak” Gürcücede dört ayrı alandır. Savaşı, seçimi {გაიმარჯვა} (zafer kazandı). Oyunu, ödülü {მოიგო}. Parayı emekle {შოულობს} (kazanıyor, buluyor). Saygıyı, güveni {დაიმსახურა} (hak etti). Maaşa {გამარჯვება} dersen her ay sonunda bir ordu yenmiş olursun!
+yanlis: “Parasını çalışarak kazanıyor.” = {ფულს შრომით იმარჯვებს.}|“Parasını çalışarak kazanıyor.” = {ფულს შრომით შოულობს.}|geçim
+orn: ჩვენმა გუნდმა თამაში მოიგო. = Takımımız maçı kazandı.
+orn: მან ხალხის ნდობა დაიმსახურა. = O, halkın güvenini kazandı.
+orn: მამა ფულს შრომით შოულობს. = Babam parasını çalışarak kazanıyor.
+soz: გაიმარჯვა = zafer kazandı
+soz: მოიგო = (oyunu, ödülü) kazandı
+soz: შოულობს = (para) kazanıyor; buluyor
+soz: დაიმსახურა = hak etti, kazandı
+oku: გმირის ძეგლი = Kahramanın heykeli
+oku: ჩვენს მოედანზე ბრინჯაოს გმირი დგას. ერთ დილას ხმალი აღარ ჰქონდა. = Meydanımızda tunçtan bir kahraman durur. Bir sabah kılıcı artık yoktu.
+oku: „მოიპარეს!“ თქვა ქალაქის თავმა. „ახალი უნდა შევუკვეთოთ.“ = “Çalmışlar!” dedi belediye başkanı. “Yenisini ısmarlamamız gerek.”
+oku: სანამ ფულს ეძებდნენ, გმირი გაწვდილი, ცარიელი ხელით იდგა. = Para ararlarken kahraman uzanmış, boş eliyle durdu.
+oku: პირველ კვირას ვიღაცამ ხელში ვაშლი ჩაუდო. მეორე კვირას – დაკარგული ხელთათმანი. = Birinci hafta biri eline bir elma koydu. İkinci hafta, yitik bir eldiven.
+oku: მესამე კვირას პატარა გოგონამ ამ ხელს ხელი ჩასჭიდა და დედას დაელოდა. = Üçüncü hafta küçük bir kız o eli tuttu ve annesini bekledi.
+oku: ხმალი გაზაფხულზე იპოვეს, მდინარეში. = Kılıcı ilkbaharda buldular, ırmakta.
+oku: ქალაქის თავი დიდხანს უყურებდა ძეგლს. „მუზეუმში წაიღეთ,“ თქვა ბოლოს. „აქ მას ხელი სჭირდება.“ = Belediye başkanı heykele uzun uzun baktı. “Müzeye götürün,” dedi sonunda. “Burada ona eli gerekiyor.”
+soz: ძეგლი = anıt, heykel|foto/1f5ff
+soz: ბრინჯაო = tunç
+soz: მოედანი = meydan
+soz: ქალაქის თავი = belediye başkanı
+soz: შევუკვეთოთ = ısmarlayalım
+soz: გაწვდილი = uzatılmış
+soz: ჩასჭიდა = (elini) tuttu
+soz: მოიპარეს = çaldılar
+anlat: Üçleme yine iş başında: elma, eldiven, bir çocuğun eli. Boş el önce eksiktir, sonra kap olur, en sonda ele dönüşür. Kılıç müzeye, el meydana kalır.
+anlat: Yazma görevi: Bir heykelden bir parça eksilsin. Kent halkının boşluğu üç adımda nasıl doldurduğunu on iki Gürcüce cümlede anlat; son kararı bir yetkili versin ve gerekçesi tek cümle olsun.
+[dene]
+sec|Belediye başkanı neden kılıcı yerine takmaz?|Boş el insanlar için daha değerli olmuştur.|Kılıç kırıktır.;Para bulunamamıştır.;Heykel satılmıştır.|{ხელი სჭირდება}
+sec|“Takımımız maçı kazandı.”|{ჩვენმა გუნდმა თამაში მოიგო.}|{ჩვენმა გუნდმა თამაში იშოვა.};{ჩვენმა გუნდმა თამაში დაიმსახურა.};{ჩვენი გუნდი თამაშს შოულობს.}|oyun
+sirala|“Halkın güvenini kazandı.”|{მან ხალხის ნდობა დაიმსახურა.}|{მოიგო}|hak etmek
+yaz|“Meydan” sözcüğünü Gürcüce yaz.|{მოედანი}||{მოედან-ი}
+dinle|{ხმალი მდინარეში იპოვეს.}|Kılıcı ırmakta buldular.|Kılıcı ırmağa attılar.;Kılıç ırmakta kayboldu.;Irmakta kılıç aradılar.|{იპოვეს}
+[test]
+esle|“Kazanmak”ı eşleştir.|savaş={გაიმარჯვა};oyun={მოიგო};para={შოულობს};güven={დაიმსახურა}||Dört kazanç
+sec|Heykelin eline konanların sırası nedir?|elma, eldiven, çocuğun eli|eldiven, kılıç, elma;çocuğun eli, elma, çiçek;kitap, elma, eldiven|üçleme
+sirala|“Yenisini ısmarlamamız gerek.”|{ახალი უნდა შევუკვეთოთ.}|{ახალს}|{უნდა}
+dinle|{გოგონა დედას დაელოდა.}|Kız annesini bekledi.|Kız annesini aradı.;Anne kızını bekledi.;Kız annesine koştu.|{დაელოდა}
+sec|{გაწვდილი ხელი} öyküde önce neyi gösterir?|bir eksikliği|bir tehdidi;bir ödülü;bir selamı|boş el
+yaz|“Çaldılar” (hırsızlık) sözünü Gürcüce yaz.|{მოიპარეს}||{მო-იპარ-ეს}
+sec|Öykü yiğitliği nereye taşır?|savaştan güvene|müzeden ırmağa;kentten köye;gündüzden geceye|{ხელი}
+sec|{ის ფულს ___.} (çalışarak kazanıyor)|{შოულობს}|{იმარჯვებს};{იგებს ომს};{იმსახურებს ქებას}|geçim
+
+@@
+sec|{ბიჭი სკოლაში გვიან მოვიდა, ___ მასწავლებელი გაბრაზდა.}|{ამიტომ}|{სანამ};{თითქოს};{ხოლმე}|bu yüzden
+esle|Sözcüğü anlamıyla eşleştir.|{სახურავი}=çatı;{ძეგლი}=anıt;{წარბი}=kaş;{ტყუილი}=yalan||Yeni sözler
+sirala|“Komşu bize elma getirdi.”|{მეზობელმა ვაშლი მოგვიტანა.}|{მეზობელი}|getiren {-მა}
+dinle|{ჩანთა მსუბუქია, მე წავიღებ.}|Çanta hafif, ben taşırım.|Çanta ağır, sen taşı.;Çantam yok, ben giderim.;Çantayı kim taşıdı?|{მსუბუქი}
+sec|Svaneti anlatımlarında Amiraniʼnin annesi kimdir?|av tanrıçası Dali|Kraliçe Tamar;bir ebe;bir köylü kızı|kayalıklar
