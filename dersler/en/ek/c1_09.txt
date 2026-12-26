@@ -1,0 +1,295 @@
+@ 1
+tablo: What fell off the front?|Said;Full sentence|{Seen my keys?};{Have you seen my keys?}|{Can't complain.};{I can't complain.}|{Doesn't matter.};{It doesn't matter.}|{Coming out?};{Are you coming out?}
+tablo: Every crack touches a nerve|Crack;What it tells|{I just — no.};cesaret bitti|{or rather};gerçek düzeltildi|{I mean};yanlış anlaşılma korkusu|{Clever man, my uncle.};yargı kişiden önce geldi
+anlat: Leo özür dilemek için telesekreteri seçti: Makine yargılamaz. Ama telefonu Nell açtı:
+kon: Leo: Hi. Me again. I just — no. I mean, it's about the ladder. Well, not the ladder. = Merhaba. Yine ben. Ben yalnızca — yok. Yani, merdiven hakkında. Şey, merdiven değil.
+kon: Nell: Leo? I'm here. = Leo? Buradayım.
+kon: Leo: Oh. You weren't supposed to answer. = Ah. Açmaman gerekiyordu.
+kon: Nell: Shall I hang up? = Kapatayım mı?
+kon: Leo: No. Yes. Could you be the machine for a minute? = Hayır. Evet. Bir dakikalığına makine olur musun?
+kon: Nell: ... Please speak after the tone. Beep. = ... Lütfen sinyalden sonra konuşun. Bip.
+kon: Leo: I'm sorry I said you were selfish. You're not. I was. = Sana bencil dediğim için özür dilerim. Değilsin. Bendim.
+kon: Nell: ... Message received. Come and get your ladder. = ... İleti alındı. Gel de merdivenini al.
+anlat: İlk cümlede üç kırık var, özürde hiç yok. Kırıkların bitişi, Leoʼnun sonunda söylemek istediği yere vardığını gösterir.
+yanlis: {Close the phone.}|{Hang up.}|telefonu kapatmak
+yanlis: {You didn't suppose to answer.}|{You weren't supposed to answer.}|{be supposed to}
+soz: hang up = telefonu kapatmak
+soz: ladder = (taşınır) merdiven
+soz: selfish = bencil
+soz: be supposed to = -mesi gerekmek (beklenmek)
+soz: tone = sinyal sesi; ton
+soz: message = ileti, mesaj
+soz: receive = almak
+orn: Don't hang up! = Telefonu kapatma!
+orn: You were supposed to be here at six. = Altıda burada olman gerekiyordu.
+orn: There are three new messages. = Üç yeni ileti var.
+[dene]
+sec|Leo neden Nellʼden makine olmasını ister?|Yüzüne karşı söylemek zor gelir.|Telefonu bozuktur.;Şaka yapmak ister.;Merdiveni satacaktır.|{Could you be the machine}
+sec|{Can't complain.} cümlesinden ne düşmüştür?|{I}|{it};{do you};{have}|baştan düşme
+[test]
+esle|Kısasını tamıyla eşleştir.|{Seen Tom?}={Have you seen Tom?};{Coming?}={Are you coming?};{Doesn't matter.}={It doesn't matter.};{Lovely day.}={It's a lovely day.}||Eksilti
+sirala|“Altıda burada olman gerekiyordu.”|{You were supposed to be here at six.}|{must}|{be supposed to}
+sec|{He was my friend, ___, I was his.}|{or rather}|{never mind};{in case};{so that}|kendini düzeltme
+
+@ 2
+tablo: Three unreliable voices|Voice;Example|yalan söyleyen;{I never touched the cake.} (dudağında krema)|kendini kandıran;{I never think of her.}|anlamayan;{Dad was cutting onions. In the garden.}
+tablo: Read the clue|Clue;What it suggests|{Nobody asked, but I'm fine.};iyi değil|{I'm not counting, but there are twenty-six.};sayıyor|{Everyone else was wrong.};belki kendisi
+anlat: Bir bahçıvanın günlüğü. Tek yalan yok, tek dürüst cümle de yok (bu ders için yazıldı):
+oku: Monday. I do not look over the fence. I happened to be standing on a chair. = Pazartesi. Çitin üstünden bakmam. Bir sandalyenin üstünde duruyormuşum, o kadar.
+oku: His tomatoes are large. Size is not everything. = Domatesleri iri. Boy her şey değildir.
+oku: Tuesday. I am not counting, but there are twenty-six. = Salı. Saymıyorum ama yirmi altı tane.
+oku: Wednesday. It rained on both gardens. More on his. = Çarşamba. İki bahçeye de yağmur yağdı. Onunkine daha çok.
+oku: Thursday. He gave me a bag of them and smiled. Some people will do anything for attention. = Perşembe. Bana bir torba verdi ve gülümsedi. Kimi insan ilgi çekmek için her şeyi yapar.
+oku: Friday. They were quite good. I told nobody. = Cuma. Oldukça güzeldiler. Kimseye söylemedim.
+oku: Saturday. I have moved the chair closer to the fence. For the sun. = Cumartesi. Sandalyeyi çite yaklaştırdım. Güneş için.
+anlat: Son iki sözcük ({For the sun}) bir itiraftır: Kimse nedenini sormamıştı. Günlük yalnız kendine yazıldığı hâlde kendinden saklanır.
+yanlis: {I am happened to see him.}|{I happened to see him.}|{happen to}: tesadüfen
+yanlis: {Some people will do anything for take attention.}|{Some people will do anything for attention.}|{for} + ad
+soz: diary = günlük
+soz: fence = çit
+soz: happen to = tesadüfen -mek
+soz: attention = ilgi; dikkat
+soz: tomato = domates|foto/1f345
+soz: size = boy, büyüklük
+soz: quite = oldukça
+orn: Do you happen to know his name? = Adını biliyor olabilir misiniz?
+orn: The cat is sitting on the fence. = Kedi çitin üstünde oturuyor.
+orn: Pay attention, please. = Dikkat edin lütfen.
+[dene]
+sec|Bahçıvan hangi türdendir?|kendini kandıran|yalan söyleyen;anlamayan;her şeyi bilen|kıskançlığını görmez
+sec|{Size is not everything.} cümlesi neyi ele verir?|Boyun onu rahatsız ettiğini|Domatesi sevmediğini;Bahçenin küçük olduğunu;Komşunun kısa olduğunu|gereksiz yadsıma
+[test]
+sirala|“Kedi çitin üstünde oturuyor.”|{The cat is sitting on the fence.}|{at}|{on the fence}
+esle|İpucunu anlamıyla eşleştir.|{I'm not counting}=sayıyor;{I'm not jealous}=kıskanıyor;{I told nobody}=utanıyor;{For the sun}=bahane||Tersini oku
+sec|{Do you ___ to know the time?}|{happen}|{chance of};{suppose};{accident}|nazik soru
+
+@ 3
+tablo: How does a secret get out?|Verb;How?|{reveal};bile isteye|{let slip};ağızdan kaçarak|{give away};yüzle, sesle, izle|{hint at};yarım ağızla
+tablo: How sure are you?|Word;Türkçe|{plausible};akla yakın|{probable};büyük olasılıkla|{proven};kanıtlanmış
+anlat: Zoeʼnin görevi tek şeydi: Cumartesi partisini kardeşine söylememek. Söylemedi de, sayılır:
+kon: Ben: What are you doing on Saturday evening? = Cumartesi akşamı ne yapıyorsun?
+kon: Zoe: Nothing. Why? Nobody is doing anything on Saturday. = Hiç. Neden? Cumartesi kimse bir şey yapmıyor.
+kon: Ben: Nobody? = Kimse mi?
+kon: Zoe: Not at seven, anyway. And not at Grandma's. = En azından yedide değil. Ninemin evinde de değil.
+kon: Ben: I see. Should I wear something nice for nothing? = Anlıyorum. “Hiç” için güzel bir şey giyeyim mi?
+kon: Zoe: A clean shirt. For nothing. = Temiz bir gömlek. “Hiç” için.
+kon: Ben: Zoe, have you let something slip? = Zoe, ağzından bir şey mi kaçırdın?
+kon: Zoe: No. And act surprised. = Hayır. Bir de şaşırmış gibi yap.
+yanlis: {She let slipped the secret.}|{She let slip the secret.}|{let} + yalın fiil
+yanlis: {Nobody isn't doing anything.}|{Nobody is doing anything.}|{nobody} zaten olumsuz
+soz: give away = ele vermek
+soz: secret = sır; gizli
+soz: surprised = şaşırmış
+soz: act = davranmak; rol yapmak
+soz: anyway = zaten, en azından
+soz: probable = olası
+soz: proven = kanıtlanmış
+soz: shirt = gömlek
+orn: Your face gave you away. = Yüzün seni ele verdi.
+orn: Can you keep a secret? = Sır tutabilir misin?
+orn: Act as if nothing had happened. = Hiçbir şey olmamış gibi davran.
+[dene]
+sec|Zoe sırrı en çok nasıl ele verdi?|Kimsenin sormadığı yeri ve saati yadsıyarak|Yüksek sesle bağırarak;Mektup yazarak;Hiç konuşmayarak|{Not at seven}
+sec|“Yüzün seni ele verdi.”|{Your face gave you away.}|{Your face gave up you.};{Your face let you slip.};{Your face revealed away.}|{give away}
+[test]
+esle|Fiili yoluyla eşleştir.|{reveal}=bile isteye;{let slip}=ağızdan kaçarak;{hint at}=yarım ağızla;{conceal}=saklayarak||Sırrın yolları
+sirala|“Sır tutabilir misin?”|{Can you keep a secret?}|{hold}|{keep a secret}
+dinle|{Act surprised.}|Şaşırmış gibi yap.|Çabuk davran.;Sürprizi bozma.;Şaşırdım.|{act}
+
+@ 4
+tablo: From clue to verdict|Word;Weight|{clue};bir iz|{evidence};bir araya gelen izler|{proof};kuşku bırakmayan kanıt|{verdict};hüküm
+tablo: One fact, two stories|He knew it was cracked;İşi|{He broke it.};suçlayan|{Somebody told him.};aklayan|{Where was the crack?};ikisini ayıran soru
+anlat: Müfettiş, ayıran soruyu Bay Pellʼe sordu. Yanıt iki açıklamayı da çürüttü:
+kon: Inspector: Mr Pell, where exactly was the crack? = Bay Pell, çatlak tam olarak neredeydi?
+kon: Mr Pell: At the back, near the bottom. Shaped like a small river. = Arkada, dibe yakın. Küçük bir ırmak biçiminde.
+kon: Inspector: Nobody can see the back. It faces the wall. = Arkasını kimse göremez. Duvara dönük.
+kon: Mr Pell: ... I clean it. I used to. Every Friday, for thirty years. = ... Onu ben siliyorum. Silerdim. Otuz yıl boyunca her cuma.
+kon: Inspector: Then why didn't you say so? = Peki neden söylemediniz?
+kon: Mr Pell: I reported the crack years ago. Nobody wrote it down. = Çatlağı yıllar önce bildirdim. Kimse yazmadı.
+kon: Inspector: So you didn't break it. = Demek siz kırmadınız.
+kon: Mr Pell: No. But I knew that one day it would. I stood by the clock because I couldn't watch. = Hayır. Ama bir gün kırılacağını biliyordum. Bakamadığım için saatin yanında durdum.
+anlat: “Vazolara hiç yaklaşmam” cümlesi suç değil, üzüntüydü. İyi bir müfettiş (ve iyi bir okur) üçüncü olasılığa yer bırakır.
+yanlis: {We need a proof.}|{We need proof.}|{proof} sayılmaz
+yanlis: {We found an evidence.}|{We found a piece of evidence.}|{evidence} sayılmaz
+soz: clue = ipucu
+soz: evidence = kanıt(lar)
+soz: proof = kesin kanıt
+soz: verdict = hüküm, karar
+soz: exactly = tam olarak
+soz: face = -e bakmak, dönük olmak; yüz
+soz: report = bildirmek; rapor
+soz: bottom = dip, alt
+orn: My window faces the sea. = Pencerem denize bakar.
+orn: What exactly happened? = Tam olarak ne oldu?
+orn: We need proof, not stories. = Bize öykü değil, kanıt gerek.
+[dene]
+sec|Bay Pell çatlağı nereden biliyordu?|Vazoyu yıllarca kendisi silmişti.|Onu kırmıştı.;Gazetede okumuştu.;Kartpostalda görmüştü.|{Every Friday}
+sec|Hangisi en kesin sözcüktür?|{proof}|{clue};{hint};{evidence}|kuşku bırakmaz
+[test]
+esle|Sözcüğü ağırlığıyla eşleştir.|{clue}=bir iz;{evidence}=toplanan izler;{proof}=kesin kanıt;{verdict}=hüküm||Merdiven
+sirala|“Pencerem denize bakar.”|{My window faces the sea.}|{looks}|{face}
+sec|{I found an interesting ___ of evidence.}|{piece}|{bread};{number};{few}|sayılmaz ad
+
+@ 5
+tablo: What Mrs Hale gives away|She says;We hear|{Not that I counted.};saymış|{for he always forgot it};her alışkanlığını biliyor|{What else would there be?};başka bir şey vardı|{it comes back with my own name on it};ona yazmış
+tablo: The silent listener moves|She says;He or she ...|{You are looking at the bookshelf.};kitaplığa baktı|{You smile.};gülümsedi|{The rent? I told you downstairs.};kirayı yeniden sordu
+anlat: Peki susan dinleyici ne düşündü? Akşam evine bir mektup yazdı (devam bölümü de bu ders için yazıldı):
+oku: Dear Mum, I have found a room. The landlady talks a great deal and says nothing, or rather, the other way round. = Sevgili anne, bir oda buldum. Ev sahibesi çok konuşuyor ve hiçbir şey söylemiyor; daha doğrusu, tam tersi.
+oku: There is a blue scarf in the wardrobe. I have left it where it was. = Dolapta mavi bir atkı var. Olduğu yerde bıraktım.
+oku: I went down for the post at eight, and she was in the hall with a duster. = Sekizde postaya indim; holdeydi, elinde bir toz bezi.
+oku: "You found the ninth stair," she said. "I heard you not fall." = “Dokuzuncu basamağı buldunuz,” dedi. “Düşmediğinizi duydum.”
+oku: There was a letter from the north, addressed to her. She put it in her pocket and dusted the same picture twice. = Kuzeyden ona yazılmış bir mektup vardı. Cebine koydu ve aynı resmin tozunu iki kez aldı.
+oku: This evening there is a second cup on her tray. I don't think it is for me. = Bu akşam tepsisinde ikinci bir fincan var. Benim için olduğunu sanmıyorum.
+oku: Don't worry about the rent. It is a little less than she said. = Kira için kaygılanma. Söylediğinden biraz daha az.
+anlat: Dinleyici de ele verir kendini: Atkıyı yerinde bırakması ve hiçbir şey sormaması, Bayan Haleʼi anladığını gösterir.
+yanlis: {I heard you don't fall.}|{I heard you not fall.}|{hear} + kişi + yalın fiil
+yanlis: {The letter addressed for her.}|{The letter was addressed to her.}|{addressed to}
+soz: the other way round = tam tersi
+soz: duster = toz bezi
+soz: tray = tepsi
+soz: post = posta
+soz: addressed to = -e yazılmış
+soz: a great deal = çok, epeyce
+soz: dust = toz; toz almak
+orn: No, it's the other way round. = Hayır, tam tersi.
+orn: Put the cups on the tray. = Fincanları tepsiye koy.
+orn: Is there any post for me? = Bana posta var mı?
+[dene]
+sec|Kuzeyden gelen mektup kimden olabilir?|Bay Finchʼten|annesinden;postacıdan;yeni kiracıdan|{in the north}
+sec|Aynı resmin tozunu iki kez alması neyi gösterir?|Aklının mektupta olduğunu|Titiz olduğunu;Resmi sevmediğini;Gözlerinin bozuk olduğunu|nesne konuşur
+[test]
+sirala|“Fincanları tepsiye koy lütfen.”|{Please put the cups on the tray.}|{in}|{on the tray}
+esle|Cümleyi ele verdiğiyle eşleştir.|{Not that I counted.}=saydı;{You smile.}=dinleyici gülümsedi;{That was all.}=hepsi bu değildi;{Mind the ninth stair.}=onu hâlâ düşünüyor||Tersini oku
+sec|“Tam tersi”|{the other way round}|{the same way round};{the wrong way side};{the opposite of way}|kalıp
+
+@ 6
+tablo: Two old men at evening|Andrea;Ulysses|kusursuz ama soğuk;yorgun ama aç|kalır ve pişman olur;gider ve ardına bakmaz|karısına konuşur;denizcilerine konuşur
+tablo: Strong verbs of the last line|Now;Then|{strive};{strove}|{seek};{sought}|{find};{found}|{yield};{yielded}
+kultur: Dramatik monologun ustası bir gün makineye konuştu. 1889 ilkbaharında, ressam dostu Rudolf Lehmannʼın evinde Browningʼe Edisonʼun yeni ses makinesi uzatıldı. Kendi şiirini okumaya başladı, birkaç dize sonra unuttu! Özür diledi, bir daha denedi, sonra vazgeçip bu şaşırtıcı buluşu övdü. Kayıt bugün hâlâ dinlenebilir. İçinde 1. dersin bütün kırıkları var: kesilme, yeniden başlama, özür.
+anlat: Müzenin ses odasında iki genç o türden bir kaydı dinliyor (konuşma bu ders için yazıldı):
+kon: Lily: Is that really him? It sounds like somebody frying eggs. = Bu gerçekten o mu? Yumurta kızartan biri gibi.
+kon: Sam: That's the machine. He's behind the eggs. = O makinenin sesi. O, yumurtaların arkasında.
+kon: Lily: He's stopped. = Durdu.
+kon: Sam: He's forgotten his own poem. = Kendi şiirini unuttu.
+kon: Lily: In front of everybody? = Herkesin önünde mi?
+kon: Sam: In front of everybody, for ever. = Herkesin önünde, sonsuza dek.
+kon: Lily: Poor man. ... Play it again. = Zavallı adam. ... Bir daha çal.
+kon: Sam: The poem? = Şiiri mi?
+kon: Lily: No. The bit where he says sorry. = Hayır. Özür dilediği yeri.
+yanlis: {He has forgot his poem.}|{He has forgotten his poem.}|{forget – forgot – forgotten}
+yanlis: {It sounds as somebody frying eggs.}|{It sounds like somebody frying eggs.}|{sound like}
+soz: recording = kayıt
+soz: invention = buluş, icat
+soz: fry = (yağda) kızartmak
+soz: for ever = sonsuza dek
+soz: bit = parça, kısım
+soz: sought = aradı, aranmış
+soz: egg = yumurta|foto/1f95a
+soz: forgotten = unutulmuş, unutmuş
+orn: I've forgotten her name. = Adını unuttum.
+orn: The telephone was a great invention. = Telefon büyük bir buluştu.
+orn: Play it again, please. = Bir daha çal lütfen.
+[dene]
+sec|Lily neden özür bölümünü duymak ister?|Şair orada en insan hâliyledir.|Şiir kötüdür.;Ses orada daha yüksektir.;Özür çok uzundur.|kırıklar
+sec|{seek} fiilinin geçmişi nedir?|{sought}|{seeked};{sook};{soughted}|düzensiz
+[test]
+esle|Fiili geçmişiyle eşleştir.|{strive}={strove};{seek}={sought};{forget}={forgot};{find}={found}||Güçlü fiiller
+sirala|“Telefon büyük bir buluştu.”|{The telephone was a great invention.}|{invented}|{invention}
+sec|Browning kayıtta ne yaşadı?|Kendi dizelerini unuttu.|Konuşmayı reddetti.;Başkasının şiirini okudu.;Makineyi kırdı.|1889
+
+@ 7|Dinleme|Who left the gate open?
+anlat: Önce metne bakmadan dinle. Üç kişi aynı pazar gününü anlatıyor. İki soruya yanıt ara: Kapıyı kim açık bıraktı? Gereğinden çok konuşan kim?
+kon: Mr Bell: I closed the gate myself. I always do. Ask anyone. = Kapıyı ben kendim kapattım. Hep kapatırım. Kime isterseniz sorun.
+kon: Mrs Bell: I was in the kitchen. I saw nothing, except the dog going past with a chicken. = Ben mutfaktaydım. Hiçbir şey görmedim, ağzında tavukla geçen köpek dışında.
+kon: Ned: I never went near the gate. And it squeaks, so you would have heard me. = Ben kapının yanına hiç gitmedim. Hem gıcırdıyor, beni duyardınız.
+kon: Mr Bell: It doesn't squeak. I oiled it on Sunday, after lunch. = Gıcırdamıyor. Pazar günü öğle yemeğinden sonra yağladım.
+kon: Ned: ... Oh. After I had gone through, then. = ... Ah. Demek ben geçtikten sonra.
+kon: Mrs Bell: Ned! = Ned!
+kon: Ned: I was running. It was raining on your washing. I brought it in. = Koşuyordum. Çamaşırınıza yağmur yağıyordu. Onu içeri aldım.
+kon: Mrs Bell: So that was you! I've been thanking my husband all week. = Demek sendin! Bütün hafta kocama teşekkür ettim.
+kon: Mr Bell: ... I did wonder. = ... Ben de merak ediyordum.
+soz: gate = bahçe kapısı
+soz: squeak = gıcırdamak, cikcik etmek
+soz: oil = yağlamak; yağ
+soz: washing = (yıkanan) çamaşır
+soz: except = dışında, hariç
+soz: wonder = merak etmek
+soz: bring in = içeri almak
+soz: go past = önünden geçmek
+tablo: Three listenings|Turn;Listen for|birinci;kim, nerede?|ikinci;kim kimsenin sormadığını söylüyor?|üçüncü;hangi ayrıntı kişiyi ele veriyor?
+tablo: The slips|Slip;Why?|{Ask anyone.};kimse sormamıştı|{it squeaks};yaklaşmayan bilemez|{I did wonder.};bir hafta susmuş
+anlat: İki suçlu var: Ned kapıyı açık bıraktı ama iyilik yaptı; Bay Bell kapıyı kapattı ama hak etmediği teşekkürü aldı. Hangisi daha ağır?
+yanlis: {I thanked to my husband.}|{I thanked my husband.}|{thank} + kişi
+yanlis: {Ask to anyone.}|{Ask anyone.}|{ask} + kişi
+orn: Close the gate, please. = Bahçe kapısını kapat lütfen.
+orn: Everyone came except Tom. = Tom dışında herkes geldi.
+orn: I wonder who called. = Acaba kim aradı.
+anlat: Dinleme görevi: Konuşmayı bir kez daha dinle ve her kişinin son cümlesini yaz. Sonra Bay Bell ne demeliydi? Onun için dürüst bir cümle kur.
+[dene]
+sec|Kapıyı kim açık bıraktı?|{Ned}|{Mr Bell};{Mrs Bell};{the dog}|{After I had gone through}
+sec|Nedʼi hangi ayrıntı ele verdi?|kapının gıcırdaması|tavuk;öğle yemeği;yağmur|{it squeaks}
+dinle|{Everyone came except Tom.}|Tom dışında herkes geldi.|Herkes Tomʼu bekledi.;Yalnız Tom geldi.;Tom herkesi çağırdı.|{except}
+sirala|“Çamaşırınıza yağmur yağıyordu.”|{It was raining on your washing.}|{dishes}|{washing}
+yaz|“Çamaşır” sözcüğünü İngilizce yaz.|{washing}||{wash-ing}
+[test]
+sec|Bayan Bell bütün hafta kime teşekkür etti?|{her husband}|{Ned};{the dog};{a neighbour}|yanlış kişiye
+sec|{I did wonder.} sözündeki {did} ne yapar?|vurgular|soru kurar;olumsuz yapar;geleceği anlatır|{did} + yalın
+dinle|{I wonder who called.}|Acaba kim aradı.|Kimi aradın?;Biri beni çağırdı.;Arayanı tanıyorum.|{wonder}
+esle|Cümleyi ele verdiğiyle eşleştir.|{Ask anyone.}=kimse sormamıştı;{It squeaks.}=yanından geçmiş;{I did wonder.}=bir hafta susmuş;{I was running.}=acelesi varmış||Sürçmeler
+sirala|“Kapının yanına hiç gitmedim.”|{I never went near the gate.}|{to}|{near} yalnız gelir
+yaz|“Bahçe kapısı” sözcüğünü İngilizce yaz.|{gate}||{g-ate}
+sec|{I ___ my neighbour for his help.}|{thanked}|{thanked to};{thanks to};{thanked at}|{thank} + kişi
+sec|Bay Bellʼin suçu nedir?|başkasının iyiliğini üstlenmek|kapıyı açık bırakmak;köpeği salmak;çamaşırı ıslatmak|bir hafta susmak
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özetteki kalıplardan üçüyle yarım kalmış bir telefon konuşması kur; kırıkları sinirlere denk getir.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Daha doğrusu;{or rather}|Tam tersi;{the other way round}|Ağzından kaçırdı;{She let it slip}|Seni ele verdi;{It gave you away}|Gelmen gerekiyordu;{You were supposed to come}|Bize kanıt gerek;{We need proof}|Acaba kim aradı;{I wonder who called}
+anlat: Çeviri tuzağı: “Kaçırmak” İngilizcede dağılır. Otobüsü, fırsatı {miss}: {I missed the bus.} Ağzından {let slip}. Gözünden {overlook}: {I overlooked it.} Kuşları ürkütüp {scare away}. Uykunu ise {lose}: {I lost sleep over it.}
+yanlis: “Treni kaçırdım.” = {I escaped the train.}|“Treni kaçırdım.” = {I missed the train.}|{escape}: elinden kurtulmak
+orn: I missed the last bus. = Son otobüsü kaçırdım.
+orn: You scared the birds away! = Kuşları kaçırdın!
+orn: Sorry, I overlooked it. = Özür dilerim, gözümden kaçmış.
+soz: miss = kaçırmak; özlemek
+soz: overlook = gözden kaçırmak
+soz: scare away = ürkütüp kaçırmak
+soz: escape = kaçmak, kurtulmak
+oku: Wrong number = Yanlış numara
+oku: Every Sunday at five the telephone rang, and a man asked for Margaret. = Her pazar saat beşte telefon çalar, bir adam Margaretʼi sorardı.
+oku: "I'm afraid you have the wrong number," said Mrs Lowe, every Sunday. = “Korkarım yanlış numara,” derdi Bayan Lowe, her pazar.
+oku: "So sorry," he said. "And how is your weather?" = “Çok özür dilerim,” derdi adam. “Orada hava nasıl?”
+oku: She told him about hers, and he told her about his. It took about an hour. = O kendi havasını anlatır, adam da kendininkini anlatırdı. Aşağı yukarı bir saat sürerdi.
+oku: In the spring her daughter changed the number, so that her mother should have some peace. = İlkbaharda kızı, annesi rahat etsin diye numarayı değiştirdi.
+oku: On Sunday, at five, Mrs Lowe put on her glasses and her good cardigan, and dialled. = Pazar günü beşte Bayan Lowe gözlüğünü taktı, iyi hırkasını giydi ve numarayı çevirdi.
+oku: "Hello," said a man. "May I speak to Margaret?" she said. = “Alo,” dedi bir adam. “Margaret ile görüşebilir miyim?” dedi.
+oku: There was a long silence. = Uzun bir sessizlik oldu.
+oku: "I'm afraid you have the wrong number," he said, very happily. = “Korkarım yanlış numara,” dedi adam, çok mutlu bir sesle.
+soz: wrong number = yanlış numara
+soz: dial = (numarayı) çevirmek
+soz: cardigan = hırka
+soz: I'm afraid = korkarım, ne yazık ki
+soz: silence = sessizlik
+soz: ask for = (birini) istemek, sormak
+anlat: İki kişi de doğruyu bilir, ikisi de söylemez. {wrong number} öykünün başında gerçektir, sonunda bir selamdır.
+anlat: Yazma görevi: Gerçek nedeni hiç söylemeden her hafta aynı bahaneyle buluşan iki kişi yaz. On–on iki İngilizce cümle; bir {or rather}, bir {happened to} kullan. Bahaneyi son cümlede öteki kişi kullansın.
+[dene]
+sec|Bayan Lowe neden “Margaret”i sordu?|Oyunu sürdürüp konuşmak için|Margaret onun kızı olduğu için;Numarayı karıştırdığı için;Adama kızdığı için|bahane değişti
+sec|“Treni kaçırdım.”|{I missed the train.}|{I escaped the train.};{I lost the train.};{I let slip the train.}|{miss}
+sirala|“Son otobüsü kaçırdım dün gece.”|{I missed the last bus last night.}|{lost}|{miss the bus}
+yaz|“Hırka” sözcüğünü İngilizce yaz.|{cardigan}||{car-di-gan}
+dinle|{I'm afraid you have the wrong number.}|Korkarım yanlış numara.|Numaradan korkuyorum.;Yanlış yoldasınız korkarım.;Numaranızı kaybettim.|{wrong number}
+[test]
+esle|“Kaçırmak”ı eşleştir.|otobüsü={miss};ağzından={let slip};gözünden={overlook};kuşları={scare away}||Dört kaçış
+sec|{It took about an hour} cümlesi neyi gösterir?|Aramanın yanlışlıkla olmadığını|Telefonun yavaş olduğunu;Havanın kötü olduğunu;Margaretʼin geciktiğini|bahane
+sirala|“Kuşları ürkütüp kaçırdın!”|{You scared the birds away!}|{missed}|{scare away}
+dinle|{Sorry, I overlooked it.}|Özür dilerim, gözümden kaçmış.|Özür dilerim, üstüne oturdum.;Üzgünüm, bakamam.;Affedersin, aradım.|{overlook}
+sec|Kızı numarayı neden değiştirdi?|Annesinin rahatsız edildiğini sandı.|Fatura yüksekti.;Taşındılar.;Annesi istedi.|iyi niyetli yanlış
+yaz|“Sessizlik” sözcüğünü İngilizce yaz.|{silence}||{sil-ence}
+sec|{A man asked ___ you while you were out.}|{for}|{to};{at};{with}|{ask for}: birini sormak
+sec|{He said, very happily.} Sözcüğün türü nedir?|zarf|sıfat;ad;bağlaç|{happy → happily}
+
+@@
+sec|{You ___ supposed to tell her!}|{weren't}|{didn't};{haven't};{don't}|{be supposed to}
+esle|Sözcüğü anlamıyla eşleştir.|{fence}=çit;{gate}=bahçe kapısı;{ladder}=merdiven;{tray}=tepsi||Yeni sözler
+sirala|“Bize kanıt gerek, öykü değil.”|{We need proof, not stories.}|{a}|{proof} sayılmaz
+dinle|{Your face gave you away.}|Yüzün seni ele verdi.|Yüzünü yıka.;Yüzünden vazgeçtin.;Sana yüz verdi.|{give away}
+sec|Browning ses makinesine konuşurken ne yaptı?|dizelerini unutup özür diledi|şarkı söyledi;Tennysonʼı taklit etti;sustu|1889

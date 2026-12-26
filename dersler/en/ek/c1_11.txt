@@ -1,0 +1,297 @@
+@ 1
+tablo: The last place is the heaviest|Order;Effect|{her keys, her job and her patience};şaka sonda patlar|{her patience, her job and her keys};şaka baştan biter
+tablo: Keep in step|Limping;Walking|{reading, to swim and films};{reading, swimming and films}|{quickly, careful and with love};{quickly, carefully and lovingly}|{to wash, cook and cleaning};{to wash, cook and clean}
+anlat: Bavul hazırlanıyor. Annenin bir listesi var, Kitʼin bir şiiri:
+kon: Mum: What have you packed? = Bavula ne koydun?
+kon: Kit: A shirt, a torch, a map and a sandwich. = Bir gömlek, bir fener, bir harita ve bir sandviç.
+kon: Mum: No socks? = Çorap yok mu?
+kon: Kit: A shirt and a torch and a map and a sandwich and no socks. = Gömlek ve fener ve harita ve sandviç ve çorap yok.
+kon: Mum: That's the same list. = Bu aynı liste.
+kon: Kit: The first was packing. The second is an adventure. = İlki bavuldu. İkincisi serüven.
+kon: Mum: Then pack socks, socks, socks. = O zaman çorap, çorap, çorap koy.
+kon: Kit: Is that poetry? = Bu şiir mi?
+kon: Mum: No. That's a mother. = Hayır. Bu, anne.
+anlat: Annenin listesi de bir düzendir: bağlaçsız ve yinelemeli. Üç {sock} bir buyruktan güçlüdür.
+yanlis: {I have packed my luggages.}|{I have packed my luggage.}|{luggage} sayılmaz
+yanlis: {two pair of socks}|{two pairs of socks}|çoğul: {pairs}
+soz: pack = (bavul) hazırlamak, koymak
+soz: torch = el feneri
+soz: sock = çorap|foto/1f9e6
+soz: adventure = serüven
+soz: patience = sabır
+soz: luggage = bavullar, yolcu eşyası
+soz: a pair of = bir çift
+soz: lovingly = sevgiyle
+orn: Have you packed your bag? = Çantanı hazırladın mı?
+orn: My socks are wet. = Çoraplarım ıslak.
+orn: I need a new pair of shoes. = Yeni bir çift ayakkabıya gereksinimim var.
+[dene]
+sec|Kitʼin ikinci listesini “serüven” yapan nedir?|her öğeden önce gelen {and}|yeni eşyalar;çorap sayısı;kısa cümle|birikme, coşku
+sec|Hangi liste aynı kalıpta yürür?|{reading, swimming and films}|{reading, to swim and films};{read, swimming and to film};{to read, swim and films}|koşutluk
+[test]
+sirala|“Yeni bir çift ayakkabım var.”|{I have a new pair of shoes.}|{shoe}|{a pair of}
+esle|Liste türünü etkisiyle eşleştir.|{A, B and C}=düz liste;{A and B and C}=birikme;{A, B, C}=hız;{A, A, A}=ısrar||Dört düzen
+sec|{Is this all your ___?}|{luggage}|{luggages};{luggage's};{a luggage}|sayılmaz
+
+@ 2
+tablo: Where do you cut?|Line break;What you hear|{The door is open / to nobody.};yalnızlık|{The door / is open to nobody.};kapının inadı|{The door is / open to nobody.};bir an duraksama
+tablo: Prose becomes verse|Prose;Free verse|{I hear the baker, the bus and the rain.};{I hear the baker. I hear the bus. I hear the rain.}|{There are many people here.};{Here is the tall one. Here is the late one.}
+anlat: Kısa bir serbest koşuk (bu ders için yazıldı). Yedi satır aynı sözle başlıyor; biri başlamıyor:
+oku: I hear the key of the first shop, turning. = İlk dükkânın anahtarını duyarım, dönerken.
+oku: I hear the broom, and the man behind the broom, and the song behind the man. = Süpürgeyi, süpürgenin ardındaki adamı, adamın ardındaki şarkıyı duyarım.
+oku: I hear the schoolbags, each with its small thunder of pencils. = Okul çantalarını duyarım, her birinde kalemlerden küçük bir gök gürültüsü.
+oku: I hear the bus breathe out, and forty people breathe in. = Otobüsün soluk verişini, kırk kişinin soluk alışını duyarım.
+oku: I hear an old woman telling the pigeons the news. = Güvercinlere haberleri anlatan yaşlı bir kadını duyarım.
+oku: I hear the window on the second floor, which does not open. = İkinci kattaki, açılmayan pencereyi duyarım.
+oku: I wait. = Beklerim.
+oku: I hear it open. = Açıldığını duyarım.
+anlat: Anafor bir ritim kurar; {I wait} onu bozar. Uzun dizelerin arasındaki tek kısa dize, bütün sokağın sustuğu andır.
+yanlis: {I hear the bus to breathe out.}|{I hear the bus breathe out.}|{hear} + yalın fiil
+yanlis: {The news are good.}|{The news is good.}|{news} tekildir
+soz: broom = süpürge|foto/1f9f9
+soz: schoolbag = okul çantası
+soz: thunder = gök gürültüsü
+soz: breathe in = soluk almak
+soz: breathe out = soluk vermek
+soz: pigeon = güvercin
+soz: floor = kat; döşeme
+soz: news = haber(ler)
+orn: Breathe in, breathe out. = Soluk al, soluk ver.
+orn: Did you hear the thunder? = Gök gürültüsünü duydun mu?
+orn: The news is good. = Haberler iyi.
+[dene]
+sec|{I wait.} dizesinin işi nedir?|Ritmi bozup bir an yaratmak|Şiiri bitirmek;Uyak kurmak;Otobüsü anlatmak|kısa dize
+sec|“Haberler iyi.”|{The news is good.}|{The news are good.};{The new is good.};{News have good.}|tekil
+[test]
+esle|Sesi kaynağıyla eşleştir.|{turning}=anahtar;{small thunder}=kalemler;{breathe out}=otobüs;{the song}=süpüren adam||Sokak
+sirala|“Pencerenin açıldığını duyarım.”|{I hear the window open.}|{to}|{hear} + yalın
+dinle|{Breathe in, breathe out.}|Soluk al, soluk ver.|İçeri gir, dışarı çık.;Işığı aç, kapat.;Yavaş ye, yavaş iç.|{breathe}
+
+@ 3
+tablo: Plurals with a surprise|One;Many|{passer-by};{passers-by}|{mother-in-law};{mothers-in-law}|{runner-up};{runners-up}
+tablo: Four words for work|Word;Feels like|{work};her şey|{job};aylık ve saat|{labour};ter|{trade};elin bildiği
+anlat: Marangozhanede ilk hafta. Çırağın elleri konuşuyor:
+kon: Apprentice: When will my hands stop hurting? = Ellerimin acısı ne zaman geçer?
+kon: Carpenter: Which blister? = Hangi su toplaması?
+kon: Apprentice: All of them. = Hepsi.
+kon: Carpenter: First you have blisters. Then you have hard hands. Then you have a trade. = Önce ellerin su toplar. Sonra sertleşir. Sonra bir zanaatın olur.
+kon: Apprentice: And after that? = Ondan sonra?
+kon: Carpenter: After that you have an apprentice. = Ondan sonra bir çırağın olur.
+kon: Apprentice: Did you complain as much as I do? = Siz de benim kadar yakınır mıydınız?
+kon: Carpenter: Worse. I sang. = Daha beter. Şarkı söylerdim.
+yanlis: {two passer-bys}|{two passers-by}|çoğalan “geçen”
+yanlis: {I'm looking for a work.}|{I'm looking for a job.}|sayılan iş: {job}
+soz: apprentice = çırak
+soz: hurt = acımak, acıtmak
+soz: complain = yakınmak
+soz: hard = sert; zor
+soz: mother-in-law = kayınvalide
+soz: runner-up = (yarışmada) ikinci
+soz: worse = daha kötü
+orn: My feet hurt. = Ayaklarım acıyor.
+orn: Stop complaining! = Yakınmayı bırak!
+orn: She's looking for a job. = İş arıyor.
+[dene]
+sec|Ustanın “sonra bir çırağın olur” sözü ne anlatır?|Zanaat elden ele geçer.|Çıraklar tembeldir.;İş hiç bitmez.;Eller iyileşmez.|zincir
+sec|“İki kayınvalide”|{two mothers-in-law}|{two mother-in-laws};{two mothers-in-laws};{two mother-ins-law}|çoğalan anne
+[test]
+esle|Tekili çoğuluyla eşleştir.|{passer-by}={passers-by};{runner-up}={runners-up};{man}={men};{foot}={feet}||Şaşırtan çoğullar
+sirala|“Ayaklarım çok acıyor bugün.”|{My feet hurt a lot today.}|{foot}|{feet}
+sec|{It was hard ___, but he loved his trade.}|{labour}|{a job};{labours of};{a work}|ter
+
+@ 4
+tablo: Map of a long line|Part;Voice|{I hear America singing,};soluk al|{the varied carols};açıl, genişle|{I hear};son sözcüğü taşı, düşürme
+tablo: Who is missing?|The list;Bir soru|{mechanics, carpenters, masons};{Who sweeps the street?}|{mothers, fathers, brothers};{Where are the sisters?}|{kings and generals};{Who fed the horses?}
+anlat: Kit pencereyi açtı ve listede eksik olan sese seslendi:
+kon: Kit: Excuse me! What are you singing? = Affedersiniz! Ne söylüyorsunuz?
+kon: Street cleaner: Me? Nothing. It's what the broom sings. = Ben mi? Hiç. Süpürgenin şarkısı bu.
+kon: Director: Would you read with us on Saturday? = Cumartesi bizimle okur musunuz?
+kon: Street cleaner: I can't read poems. = Ben şiir okuyamam.
+kon: Kit: You don't need to. Just sweep. = Gerek yok. Yalnızca süpürün.
+kon: Street cleaner: On a stage? = Sahnede mi?
+kon: Director: We'll start when you start, and breathe when you breathe. = Siz başlayınca başlarız, siz soluk alınca soluk alırız.
+kon: Street cleaner: ... And who's going to do my street? = ... Peki benim sokağımı kim yapacak?
+kon: Kit: We are. Afterwards. All forty of us. = Biz. Sonra. Kırkımız birden.
+anlat: Eksik olanı şiire almak yetmez; onun işini de paylaşmak gerekir. Kitʼin yanıtı, “listede kim eksik?” sorusunun en iyi karşılığıdır.
+yanlis: {We'll start when you will start.}|{We'll start when you start.}|{when} ardında şimdiki biçim
+yanlis: {all we forty}|{all forty of us}|{all … of us}
+soz: sweep = süpürmek
+soz: stage = sahne; aşama
+soz: afterwards = sonra, ardından
+soz: street cleaner = sokak temizlikçisi
+soz: need to = -mesi gerekmek
+soz: fed = besledi
+soz: all of us = hepimiz
+orn: Sweep the floor, please. = Yeri süpür lütfen.
+orn: All of us are tired. = Hepimiz yorgunuz.
+orn: You don't need to wait. = Beklemene gerek yok.
+[dene]
+sec|Provanın ritmini artık kim belirliyor?|sokak temizlikçisi|yönetmen;Kit;Whitman|{when you breathe}
+sec|{kings and generals} listesinde eksik olan nasıl bulunur?|{Who fed the horses?} diye sorarak|listeyi alfabetik dizerek;kralları sayarak;tarihi ezberleyerek|eleştiri sorusu
+[test]
+sirala|“Sen başlayınca biz başlarız.”|{We will start when you start.}|{if}|{when} + şimdiki
+esle|Sözü anlamıyla eşleştir.|{sweep}=süpürmek;{stage}=sahne;{afterwards}=sonra;{rehearse}=prova yapmak||Sahne
+dinle|{You don't need to wait.}|Beklemene gerek yok.|Beklemen gerek.;Beklemeni istemiyorum.;Neden bekliyorsun?|{need to}
+
+@ 5
+tablo: Column and margin|In the column;In the margin|{occupation: baker};{the smell of four o'clock}|{occupation: washing};{she sings to the shirts}|{household: eleven};{one bed, in turns}
+tablo: When you receive, not give|Biri verdi;Bana verildi|{They gave me a form.};{I was given a form.}|{They told him to copy it.};{He was told to copy it.}|{They asked us to wait.};{We were asked to wait.}
+anlat: On yıl sonra yeni bir sayım geldi. Öykünün devamı (bu ders için yazıldı):
+oku: Ten years later Mr Finch was given the same form and the same street. = On yıl sonra Bay Finchʼe aynı form ve aynı sokak verildi.
+oku: The baker's son was now the baker. The violin had been sold a third time. = Fırıncının oğlu artık fırıncıydı. Keman üçüncü kez satılmıştı.
+oku: At number nine there were two people and eleven chairs. = Dokuz numarada iki kişi ve on bir sandalye vardı.
+oku: At number twelve a tall young man opened the door. "Occupation?" said Mr Finch. = On iki numarada uzun boylu bir genç kapıyı açtı. “Meslek?” dedi Bay Finch.
+oku: The young man thought. "Postman," he said. "But I whistle." = Genç adam düşündü. “Postacı,” dedi. “Ama ıslık çalarım.”
+oku: Mr Finch looked at the column. It was very narrow. = Bay Finch sütuna baktı. Çok dardı.
+oku: He turned the form on its side, and wrote right across all four. = Formu yan çevirdi ve dört sütunu boydan boya geçerek yazdı.
+anlat: {two people and eleven chairs}: Yazar “gittiler” demez, sandalyeleri sayar. Son hareket ise küçük bir devrimdir: Memur kenara değil, ortaya yazar.
+yanlis: {Mr Finch gave the form.} (ona verildi)|{Mr Finch was given the form.}|alan kişi: {was given}
+yanlis: {It was sold third time.}|{It was sold a third time.}|{a third time}
+soz: postman = postacı
+soz: narrow = dar
+soz: right across = boydan boya
+soz: be given = (birine) verilmek
+soz: be told = (birine) söylenmek
+soz: on its side = yan yatmış, yan
+soz: a third time = üçüncü kez
+orn: I was given a key. = Bana bir anahtar verildi.
+orn: The street is too narrow for a bus. = Sokak otobüs için fazla dar.
+orn: We were told to wait. = Bize beklememiz söylendi.
+[dene]
+sec|On bir sandalye ne anlatır?|Ailenin dağıldığını|Evin zenginliğini;Misafir geleceğini;Sandalyecilik yapıldığını|nesne sayar
+sec|“Bana bir anahtar verildi.”|{I was given a key.}|{I gave a key.};{I was gave a key.};{A key gave me.}|{be given}
+[test]
+sirala|“Bize beklememiz söylendi.”|{We were told to wait.}|{said}|{be told}
+esle|Etkeni edilgeniyle eşleştir.|{They gave me}={I was given};{They told him}={He was told};{They asked us}={We were asked};{They sold it}={It was sold}||Alan kişi başta
+sec|Bay Finch formu neden yan çevirdi?|Söz sütuna sığmıyordu.|Kâğıt yırtıktı.;Işık kötüydü.;Müdür istedi.|{narrow}
+
+@ 6
+tablo: Two poets, one century|Dickinson;Whitman|kısa dize, tire;uzun dize, {and}|çekmece;sokak|adını gizledi;kendini övdü
+tablo: The book that grew|Edition;Size|{1855};on iki şiir|{1892};dört yüz kadar şiir
+kultur: Whitman kitabını yazdı, parasını ödeyip bastırdı, sonra bir iş daha yaptı: Adını gizleyip kendi kitabını öven yazılar yazdı! 1855ʼte en az üç dergi ve gazetede çıkan bu yazılardan biri {An American bard at last!} (Sonunda bir Amerikan ozanı!) diye başlıyordu. Daha o günlerde kuşkulananlar oldu. Hile mi, özgüven mi? {Leaves of Grass}ʼın “ben”i zaten kendini kutlamakla başlar: Belki eleştiri yazıları kitabın bir parçasıydı.
+anlat: Bu yöntem bugün de yaşıyor. Maxʼin limonata tezgâhı (konuşma bu ders için yazıldı):
+kon: Olive: "The best lemonade in the whole street." Who wrote this? = “Bütün sokağın en iyi limonatası.” Bunu kim yazdı?
+kon: Max: A customer. = Bir müşteri.
+kon: Olive: His handwriting is exactly like yours. = El yazısı tıpkı seninki gibi.
+kon: Max: It's a common style. = Yaygın bir yazıdır.
+kon: Olive: How many customers have you had? = Kaç müşterin oldu?
+kon: Max: Counting me? = Beni de sayarsak mı?
+kon: Olive: Max! Is it any good? = Max! Bari güzel mi?
+kon: Max: Taste it. = Tat.
+kon: Olive: ... Oh. Give me the pen. = ... Aa. Kalemi ver.
+yanlis: {the best lemonade of the street}|{the best lemonade in the street}|yer: {in}
+yanlis: {Taste to it.}|{Taste it.}|{taste} + nesne
+soz: review = eleştiri, tanıtım yazısı
+soz: customer = müşteri
+soz: lemonade = limonata|foto/1f34b
+soz: taste = tatmak; tat
+soz: bard = ozan
+soz: praise = övmek; övgü
+soz: common = yaygın, ortak
+orn: I read a good review of that film. = O film için iyi bir eleştiri okudum.
+orn: Taste the soup first. = Önce çorbanın tadına bak.
+orn: It's the best café in town. = Kentin en iyi kafesi.
+[dene]
+sec|Whitman kendi kitabı için ne yaptı?|İmzasız övgüler yazdı.|Onu yaktı.;Adını her sayfaya yazdı.;Yalnız dostlarına verdi.|1855
+sec|Olive sonunda neden kalemi ister?|Kendi övgüsünü yazacaktır.|Yazıyı silecektir.;Resim yapacaktır.;Fiyatı değiştirecektir.|limonata güzel
+[test]
+sirala|“Kentin en iyi kafesi.” (Orası …)|{It is the best café in town.}|{of}|{in town}
+esle|Şairi özelliğiyle eşleştir.|{Dickinson}=tire;{Whitman}=uzun dize;{Poe}=nakarat;{Browning}=dramatik monolog||Yüzyılın sesleri
+sec|{bard} ne demektir?|ozan|baskı;sakal;kuş|{American bard}
+
+@ 7|Konuşma|Who have we forgotten?
+anlat: Yıl sonu töreninde müdür teşekkür listesini okuyor. Öğrenciler listeyi büyütüyor. Kimin adı yok?
+kon: Headteacher: I'd like to thank the teachers, the parents and the governors. = Öğretmenlere, anne babalara ve okul yönetim kuruluna teşekkür etmek istiyorum.
+kon: Priya: And the man who opens the gate at six. = Ve kapıyı altıda açan adama.
+kon: Headteacher: ... And Mr Lamb, who opens the gate at six. = ... Ve kapıyı altıda açan Bay Lambʼe.
+kon: Joe: And the lady who says "Take two". = Ve “İki tane al,” diyen hanıma.
+kon: Headteacher: Which lady? = Hangi hanım?
+kon: Joe: In the canteen. When she can see that you've had no breakfast. = Kantindeki. Kahvaltı etmediğini anladığında.
+kon: Priya: And whoever mends the red ball. = Ve kırmızı topu her kim onarıyorsa ona.
+kon: Headteacher: Does somebody mend it? = Onu biri mi onarıyor?
+kon: Joe: It's been new for three years. = Üç yıldır yeni.
+kon: Headteacher: Then I'd like to start again. And this time, please, all of you, shout. = O zaman yeniden başlamak istiyorum. Bu kez lütfen hepiniz bağırın.
+soz: governor = okul yönetim kurulu üyesi; vali
+soz: canteen = kantin, yemekhane
+soz: whoever = her kim
+soz: breakfast = kahvaltı
+soz: shout = bağırmak
+soz: staff = çalışanlar, personel
+soz: caretaker = okul görevlisi, hizmetli
+tablo: Name or act?|The column;The poem|{the caretaker};{the man who opens the gate at six}|{the canteen staff};{the lady who says "Take two"}|{unknown};{whoever mends the red ball}
+tablo: A speech that is a list|Move;Phrase|aç;{I'd like to thank ...}|kişiyi işiyle tanıt;{... who opens the gate at six}|adsızı an;{whoever mends ...}|sona en ağırını koy;{and last, ...}
+anlat: Joeʼnun {It's been new for three years} sözüne dikkat: Bir topun üç yıl “yeni” kalması olanaksızdır; demek ki biri her gece çalışıyor. Kanıt var, ad yok.
+yanlis: {I'd like to thank to the teachers.}|{I'd like to thank the teachers.}|{thank} + kişi
+yanlis: {whoever mend it}|{whoever mends it}|{whoever} tekil
+orn: Whoever did this, thank you. = Bunu kim yaptıysa teşekkürler.
+orn: She left without breakfast. = Kahvaltı etmeden çıktı.
+orn: Don't shout, I can hear you. = Bağırma, seni duyuyorum.
+anlat: Şimdi sen konuş: Okulun, işyerin ya da apartmanın için bir dakikalık teşekkür konuşması yap. En az üç kişiyi adıyla değil işiyle an, birini {whoever} ile. En ağırını sona sakla. Bitince sor: {Who have we forgotten?}
+[dene]
+sec|Kırmızı top neden üç yıldır “yeni”dir?|Biri onu gizlice onarıyor.|Kimse oynamıyor.;Her yıl satın alınıyor.;Boyası çok iyi.|{whoever}
+sec|Hangisi kişiyi en canlı tanıtır?|{the lady who says "Take two"}|{the canteen staff};{a worker};{somebody}|iş ve söz
+dinle|{Whoever did this, thank you.}|Bunu kim yaptıysa teşekkürler.|Bunu kim yaptı, söyleyin.;Ne yaptıysan teşekkürler.;Kimse yapmadı mı?|{whoever}
+sirala|“Kahvaltı etmeden çıktı.”|{She left without breakfast.}|{no}|{without}
+yaz|“Kahvaltı” sözcüğünü İngilizce yaz.|{breakfast}||{break-fast}
+[test]
+esle|Hamleyi kalıbıyla eşleştir.|aç={I'd like to thank};işiyle tanıt={who opens the gate};adsızı an={whoever mends it};bitir={and last}||Konuşma
+sec|{fast} eskiden “oruç” demekti. {breakfast} öyleyse nedir?|orucu bozan yemek|hızlı yemek;geç yemek;kırık ekmek|{break} + {fast}
+sirala|“Kapıyı altıda açan adam geldi.”|{The man who opens the gate at six came.}|{which}|{who}
+dinle|{Don't shout, I can hear you.}|Bağırma, seni duyuyorum.|Bağır, seni duyamıyorum.;Susma, seni dinliyorum.;Koşma, seni bekliyorum.|{shout}
+yaz|“Her kim” sözcüğünü İngilizce yaz.|{whoever}||{who-ever}
+sec|{I'd like to ___ my parents.}|{thank}|{thank to};{thanks};{thanking}|{thank} + kişi
+sec|Müdür neden “bağırın” der?|Unutulanları herkes duysun diye|Kızdığı için;Mikrofon olduğu için;Töreni bitirmek için|liste büyür
+sec|Bir listeye hep sorulan eleştiri sorusu hangisidir?|{Who is missing?}|{How long is it?};{Is it alphabetical?};{Who can sing?}|11. ünite
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özetteki kalıplardan yedi satırlık bir katalog kur; her satır {I need} ya da {I was given} ile başlasın.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Bir çift çorap;{a pair of socks}|Haberler iyi;{The news is good}|Hepimiz;{all of us}|Gerek yok;{You don't need to}|Bana verildi;{I was given}|Her kim;{whoever}|Kentin en iyisi;{the best in town}
+anlat: Çeviri tuzağı: “Saymak” İngilizcede dörde ayrılır. Sayı {count}: {Count to ten.} Saygı {respect}: {I respect her.} Yerine koymak {consider}: {I consider him a friend.} Adlarını sıralamak {list}. Babanı {count} edersen bir tane bulursun; asıl istediğin onu {respect} etmektir!
+yanlis: “Onu çok sayarım.” = {I count him a lot.}|“Onu çok sayarım.” = {I respect him a lot.}|saygı
+orn: Count to ten. = Ona kadar say.
+orn: I consider her a friend. = Onu arkadaş sayarım.
+orn: We all respect him. = Hepimiz onu sayarız.
+soz: respect = saygı duymak, saymak; saygı
+soz: consider = … saymak, … olarak görmek
+soz: count = saymak
+oku: The last bus = Son otobüs
+oku: Mr Dove had driven the last bus for thirty years, and he knew his passengers by their coughs. = Bay Dove otuz yıldır son otobüsü kullanıyordu ve yolcularını öksürüklerinden tanırdı.
+oku: The nurse, the baker's boy, the man with the flowers, the two sisters who never spoke to each other, the cellist and the cello. = Hemşire, fırıncının çırağı, çiçekli adam, birbiriyle hiç konuşmayan iki kız kardeş, çellocu ve çello.
+oku: On his last night he said nothing. It was not in the rules. = Son gecesinde hiçbir şey söylemedi. Kurallarda yoktu.
+oku: At the last stop nobody got off. = Son durakta kimse inmedi.
+oku: "This is the end," said Mr Dove. "We know," said the nurse. = “Burası son,” dedi Bay Dove. “Biliyoruz,” dedi hemşire.
+oku: The baker's boy had brought a loaf. The man gave out the flowers, one each, and one for the cello. = Fırıncının çırağı bir somun getirmişti. Adam çiçekleri dağıttı, herkese birer tane, bir tane de çelloya.
+oku: The two sisters began to speak at the same moment, and stopped, and laughed. = İki kız kardeş aynı anda konuşmaya başladı, sustu ve güldü.
+oku: Then somebody started to hum, and he drove them home, singing, door to door, all down the long street. = Sonra biri mırıldanmaya başladı; o da onları şarkılarla, kapı kapı, uzun sokak boyunca evlerine götürdü.
+soz: passenger = yolcu
+soz: cough = öksürük; öksürmek
+soz: each other = birbiri
+soz: loaf = somun (ekmek)|foto/1f35e
+soz: give out = dağıtmak
+soz: door to door = kapı kapı
+soz: cellist = çellocu
+soz: one each = birer tane
+anlat: Liste iki kez gelir: önce sütun gibi (yolcular), sonra yaşam gibi (ekmek, çiçek, söz). Aradaki fark, birbirlerine dönmüş olmalarıdır. Son dize uzar; otobüs de.
+anlat: Yazma görevi: Birbirini her gün görüp hiç konuşmayan en az beş kişiyi önce bir liste olarak ver, sonra listeyi canlandır. On–on iki İngilizce cümle. En uzun cümlen sonda olsun.
+[dene]
+sec|Yolcular son durakta neden inmedi?|Bay Doveʼu uğurlamak için|Uyudukları için;Durak yanlış olduğu için;Kapı açılmadığı için|{We know}
+sec|“Onu arkadaş sayarım.”|{I consider him a friend.}|{I count him to friend.};{I number him friend.};{I respect him friend.}|{consider}
+sirala|“Çiçekleri herkese dağıttı.”|{He gave out the flowers to everybody.}|{off}|{give out}
+yaz|“Yolcu” sözcüğünü İngilizce yaz.|{passenger}||çift s
+dinle|{We all respect him.}|Hepimiz onu sayarız.|Hepimiz onu bekleriz.;Hepsi bizi sayar.;Hepimiz onu sırayla ararız.|{respect}
+[test]
+esle|“Saymak”ı eşleştir.|sayı={count};saygı={respect};yerine koymak={consider};adları sıralamak={list}||Dört sayma
+sec|İki kız kardeşin gülmesi neyi gösterir?|küslüğün bittiğini|otobüsün bozulduğunu;ekmeğin bayat olduğunu;şarkının kötü olduğunu|{at the same moment}
+sirala|“Birbirleriyle hiç konuşmazlardı.”|{They never spoke to each other.}|{themselves}|{each other}
+dinle|{Count to ten.}|Ona kadar say.|On tane al.;Onu say.;Ona güven.|{count}
+sec|{one for the cello} neden gülümsetir?|Çello da yolcu sayılmıştır.|Çello çiçek yer.;Çiçek artmıştır.;Çello bir kadındır.|liste kucaklar
+yaz|“Öksürük” sözcüğünü İngilizce yaz.|{cough}||{-ough} “of” okunur
+sec|{He knew them ___ their coughs.}|{by}|{with};{at};{than}|{know by}: -den tanımak
+sec|Öykünün son cümlesi neden uzundur?|Yolculuk bitsin istemez.|Yazar yorulmuştur.;Noktalama yanlıştır.;Liste kısadır.|biçim anlamı taşır
+
+@@
+sec|{The news ___ very good today.}|{is}|{are};{were};{have}|tekil
+esle|Sözcüğü anlamıyla eşleştir.|{broom}=süpürge;{torch}=el feneri;{apprentice}=çırak;{customer}=müşteri||Yeni sözler
+sirala|“Bana yeni bir form verildi.”|{I was given a new form.}|{gave}|{be given}
+dinle|{All of us are tired.}|Hepimiz yorgunuz.|Hepsi eve gitti.;Hiçbirimiz yorgun değil.;Hepiniz geç kaldınız.|{all of us}
+sec|{An American bard at last!} sözünü kim yazdı?|adını gizleyen Whitman|Dickinson;Emerson;bir okur|kendi kitabı için

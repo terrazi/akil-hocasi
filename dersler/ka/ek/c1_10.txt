@@ -1,0 +1,299 @@
+@ 1
+tablo: Yapıyor mu, yaptırıyor mu?|Yapıyor;Yaptırıyor|{წერს};{აწერინებს}|{კითხულობს};{აკითხებს}|{სვამს};{ასმევს}|{იცინის};{აცინებს}|{სძინავს};{აძინებს}
+tablo: Zorla mı, izinle mi?|Cümledeki ipucu;Anlam|{ძალით დააწერინა.};zorla yazdırdı|{თვითონ უნდოდა და დააწერინა.};yazmasına izin verdi|{სთხოვა და დააწერინა.};rica edip yazdırdı
+anlat: Fiilin kendisi zor ile izni ayırmaz; ayıran, yanındaki küçük sözcüktür. Çeviride o sözcüğü atarsan anneyi zalim yaparsın.
+anlat: Oyuncak çay partisinde herkes birine bir şey yaptırıyor. Kim kime ne yaptırıyor?
+kon: ბებია: რას აკეთებ, შვილო? = Ne yapıyorsun oğlum?
+kon: მამა: თაკო ჩაის მასმევს. = Tako bana çay içiriyor.
+kon: ბებია: ფინჯანი ცარიელია. = Fincan boş.
+kon: მამა: ვიცი. ეს მესამეა. = Biliyorum. Bu üçüncü.
+kon: თაკო: მამა, დათვსაც აჭამე! = Baba, ayıya da yedir!
+kon: მამა: დათვს არ შია. = Ayı aç değil.
+kon: თაკო: მორიდებულია. სთხოვე! = Utangaçtır. Rica et!
+kon: მამა: ბატონო დათვო, გთხოვთ, მიირთვით! = Bay Ayı, lütfen buyurun!
+kon: ბებია: და მე? მე არაფერს მაჭმევთ? = Ya ben? Bana bir şey yedirmiyor musunuz?
+kon: თაკო: დაჯექი, ბებო. მამა მოგიმზადებს. = Otur nine. Babam sana hazırlar.
+yanlis: {დედა შვილი წერილს აწერინებს.}|{დედა შვილს წერილს აწერინებს.}|gerçekte yapan {-ს}
+yanlis: {დედამ ბავშვს სუპს აჭამა.}|{დედამ ბავშვს სუპი აჭამა.}|2. dizide iş eksiz
+soz: აკითხებს = okutuyor
+soz: აცინებს = güldürüyor
+soz: აძინებს = uyutuyor
+soz: აჭამე = yedir
+soz: ცარიელი = boş
+soz: მორიდებული = çekingen, utangaç
+soz: ძალით = zorla
+soz: მოგიმზადებს = sana hazırlar
+orn: მამა ბავშვს აძინებს. = Baba çocuğu uyutuyor.
+orn: ეს ფილმი ყველას აცინებს. = Bu film herkesi güldürüyor.
+orn: მასწავლებელი ლექსს გვაკითხებს. = Öğretmen bize şiir okutuyor.
+[dene]
+sec|{„თაკო ჩაის მასმევს“} cümlesinde çayı kim içer?|baba|Tako;nine;ayı|{მ-}: bana
+sec|“Baba çocuğu uyutuyor.”|{მამა ბავშვს აძინებს.}|{მამა ბავშვს სძინავს.};{ბავშვი მამას აძინებს.};{მამას ბავშვი სძინავს.}|ettirgen
+[test]
+esle|Fiili ettirgeniyle eşleştir.|{სვამს}={ასმევს};{იცინის}={აცინებს};{კითხულობს}={აკითხებს};{სძინავს}={აძინებს}||Yaptırmak
+sirala|“Öğretmen bize şiir okutuyor.”|{მასწავლებელი ლექსს გვაკითხებს.}|{კითხულობს}|{გვ-}: bize
+sec|{დედამ ბავშვს სუპ___ აჭამა.}|{ი}|{ს};{მა};{ით}|2. dizi: iş eksiz
+
+@ 2
+tablo: Aynı an, üç anlatıcı|Anlatıcı;Cümle|her şeyi bilen;{დედა წუხდა.}|sınırlı;{ალბათ დედას სციოდა.}|yalnız kamera;{დედა ფანჯარასთან იდგა.}
+tablo: Sınırın dört işareti|Sözcük;Türkçe|{ალბათ};belki, herhâlde|{მგონი};galiba|{თითქოს};sanki|{ვერ მივხვდი};anlayamadım
+anlat: Yedi yaşında bir anlatıcı. O bilmiyor, sen üçüncü cümlede anlıyorsun (bu ders için yazıldı):
+oku: დღეს ყველა უცნაურად იქცევა. = Bugün herkes tuhaf davranıyor.
+oku: დედამ თქვა, სამზარეულოში ნუ შეხვალო. = Annem “Mutfağa girme,” dedi.
+oku: მამას ცხვირზე ფქვილი აქვს. მტვერიაო, მითხრა. = Babamın burnunda un var. Bana “Toz,” dedi.
+oku: ბებიამ ჩემი ასაკი ორჯერ მკითხა, თუმცა მთელი ცხოვრება მიცნობს. = Ninem yaşımı iki kez sordu, oysa beni ömür boyu tanıyor.
+oku: მგონი, რაღაც დავაშავე. = Galiba bir kabahat işledim.
+oku: საღამოს სინათლე ჩააქრეს. ვიფიქრე, დენი წავიდა-მეთქი. = Akşam ışığı söndürdüler. Elektrik gitti sandım.
+oku: მერე კარი გაიღო და შვიდი პატარა ცეცხლი შემოვიდა. = Sonra kapı açıldı ve yedi küçük ateş içeri girdi.
+anlat: Öyküde “doğum günü” sözü hiç geçmez. Un, yaş sorusu, yedi ateş: Üç iz okura yeter. Sınırlı anlatıcı okura görev verir.
+yanlis: {ბებია მე იცნობს.}|{ბებია მე მიცნობს.}|“beni”: {მ-}
+yanlis: {სამზარეულოში ნუ შეხვალო, დედა თქვა.}|{სამზარეულოში ნუ შეხვალო, დედამ თქვა.}|söyleyen: {-მ}
+soz: უცნაურად = tuhaf biçimde
+soz: იქცევა = davranıyor
+soz: ფქვილი = un
+soz: მგონი = galiba
+soz: დავაშავე = kabahat işledim
+soz: ჩააქრეს = söndürdüler
+soz: დენი = (elektrik) akım
+soz: ორჯერ = iki kez
+orn: მგონი, წვიმა მოდის. = Galiba yağmur yağıyor.
+orn: დენი არ არის, სანთელი მოიტანე. = Elektrik yok, mum getir.
+orn: ბავშვი კარგად იქცევა. = Çocuk uslu davranıyor.
+[dene]
+sec|Yedi küçük ateş nedir?|pastadaki mumlar|yıldızlar;kibritler;lambalar|doğum günü
+sec|Hangi cümlenin anlatıcısı sınırlıdır?|{ალბათ დედას სციოდა.}|{დედა წუხდა.};{დედას შვილი ენატრებოდა.};{დედამ ყველაფერი იცოდა.}|{ალბათ}
+[test]
+esle|İşareti anlamıyla eşleştir.|{მგონი}=galiba;{თითქოს}=sanki;{ალბათ}=belki;{ვერ მივხვდი}=anlayamadım||Sınır
+sirala|“Galiba yağmur yağıyor.”|{მგონი, წვიმა მოდის.}|{ნამდვილად}|{მგონი}
+sec|Babanın burnundaki un neyi ele verir?|pasta yapıldığını|tozlu yolu;uykusuzluğu;kavgayı|iz
+
+@ 3
+tablo: {უ-…-ო}: -sız|Ad;-sız|{წყალი};{უწყლო}|{სახელი};{უსახელო}|{ძილი};{უძილო}|{ადგილი};{უადგილო}
+tablo: Üç sözcük, üç soru|Sözcük;Kendi sorusu|{უფლება};Ne yapabilirim?|{მოვალეობა};Ne yapmalıyım?|{არჩევანი};Hangisini istiyorum?
+anlat: Dede “kız işi, oğlan işi” diyor. Torun tartışmıyor, dedenin pantolonunu gösteriyor:
+kon: ბაბუა: ხელსაქმე გოგოს საქმეა. = El işi kız işidir.
+kon: ნიკა: ბაბუ, შარვალი გაგხევია. = Dede, pantolonun yırtılmış.
+kon: ბაბუა: ... სად არის დალი? = ... Dali nerede?
+kon: ნიკა: დალი შეშას ჭრის. = Dali odun kesiyor.
+kon: ბაბუა: შეშას ბიჭი ჭრის! = Odunu oğlan keser!
+kon: ნიკა: მე ვკერავ. მოიტანე შარვალი. = Ben dikiyorum. Pantolonu getir.
+kon: ბაბუა: ვინ გასწავლა? = Kim öğretti sana?
+kon: ნიკა: დალიმ. მე კი მას ხერხი ვასწავლე. = Dali. Ben de ona testereyi öğrettim.
+kon: ბაბუა: ეს რა ოჯახია! = Bu nasıl aile!
+kon: ნიკა: თბილი სახლი და მთელი შარვალი. = Sıcak bir ev ve sağlam bir pantolon.
+yanlis: {უწყალო ჭა} (susuz kuyu)|{უწყლო ჭა}|{უწყალო}: acımasız!
+yanlis: {დალიმ შეშას ჭრის.}|{დალი შეშას ჭრის.}|şimdiki zaman: eksiz
+soz: შარვალი = pantolon
+soz: შეშა = odun
+soz: ხერხი = testere
+soz: ვკერავ = dikiyorum
+soz: არჩევანი = seçim, seçenek
+soz: უწყლო = susuz
+soz: უძილო = uykusuz
+soz: უსახელო = adsız
+orn: უძილო ღამე იყო. = Uykusuz bir geceydi.
+orn: ეს შენი არჩევანია. = Bu senin seçimin.
+orn: ხერხი ფრთხილად დაიჭირე! = Testereyi dikkatli tut!
+[dene]
+sec|{უწყალო} ne demektir?|acımasız|susuz;ıslak;sudan|{უწყლო} değil!
+sec|Nikaʼnın en güçlü kanıtı nedir?|dikilmiş pantolon|yüksek ses;okul kitabı;babasının sözü|gösterir, tartışmaz
+[test]
+sirala|“Bu senin seçimin olmalı.”|{ეს შენი არჩევანი უნდა იყოს.}|{ვალი}|{არჩევანი}
+esle|Sözcüğü sorusuyla eşleştir.|{უფლება}=Ne yapabilirim?;{მოვალეობა}=Ne yapmalıyım?;{არჩევანი}=Hangisini istiyorum?;{ვალი}=Kime borçluyum?||Dört soru
+sec|“Adsız bir öykü”|{უსახელო მოთხრობა}|{უსახლო მოთხრობა};{სახელიანი მოთხრობა};{უსახური მოთხრობა}|{სახელი} → {უსახელო}
+
+@ 4
+tablo: Kim nereden bakar?|Anlatıcı;Gördüğü|{კატა};ayaklar|{ბავშვი};kaşıklar, yataklar|{დედა};yüzler
+tablo: Saklanan duygu|Anlatıcı;Sığındığı nesne|{მამა};{ცხელი სუპი}|{პატარა ძმა};{საწოლი}|{დედა};{პურის ნაჭერი}
+anlat: Atölyede bir anlatıcı eksik kalmıştı: masanın altındaki. Aynı akşam, on beş santim yükseklikten:
+kon: ხელმძღვანელი: ერთი მთხრობელი დაგვრჩა: კატა. = Bir anlatıcımız kaldı: kedi.
+kon: ლიზი: „მაგიდის ქვეშ რვა ფეხია. ორი სულ მოძრაობს.“ = “Masanın altında sekiz ayak var. İkisi hep kımıldıyor.”
+kon: გურამი: ნანასი! = Nananınkiler!
+kon: ლიზი: არა. დედის. = Hayır. Annenin.
+kon: ხელმძღვანელი: მშვენიერია. კატა ცრემლს ვერ ხედავს, ფეხს ხედავს. = Harika. Kedi gözyaşını göremez, ayağı görür.
+kon: ლიზი: „მერე ერთი ცხელი წვეთი ცხვირზე დამეცა. მარილიანი იყო.“ = “Sonra burnuma sıcak bir damla düştü. Tuzluydu.”
+kon: გურამი: სუპი? = Çorba mı?
+kon: ლიზი: კატამაც ასე იფიქრა. = Kedi de öyle sandı.
+anlat: {მარილიანი} (tuzlu) sözcüğü bütün sahneyi taşır. Kedi yanılır, okur yanılmaz: Güvenilir olmayan ama dürüst anlatıcı.
+yanlis: {კატა ცრემლს ხედავს ვერ.}|{კატა ცრემლს ვერ ხედავს.}|{ვერ} fiilin hemen önünde
+yanlis: {რვა ფეხები}|{რვა ფეხი}|sayıdan sonra tekil
+soz: ქვეშ = altında
+soz: მოძრაობს = kımıldıyor
+soz: ცრემლი = gözyaşı
+soz: წვეთი = damla
+soz: დამეცა = üstüme düştü
+soz: მარილიანი = tuzlu
+soz: მშვენიერია = harika, çok güzel
+orn: ძაღლი მაგიდის ქვეშ წევს. = Köpek masanın altında yatıyor.
+orn: სუპი ძალიან მარილიანია. = Çorba çok tuzlu.
+orn: წვიმის წვეთი ცხვირზე დამეცა. = Burnuma bir yağmur damlası düştü.
+[dene]
+sec|Sıcak, tuzlu damla nedir?|annenin gözyaşı|çorba;yağmur;çay|kedi yanılır
+sec|Masada kaç kişi vardır?|dört|sekiz;iki;üç|sekiz ayak
+[test]
+sirala|“Köpek masanın altında yatıyor.”|{ძაღლი მაგიდის ქვეშ წევს.}|{თავზე}|{ქვეშ}
+esle|Anlatıcıyı sığındığı nesneyle eşleştir.|{მამა}=çorba;{პატარა ძმა}=yatak;{დედა}=ekmek;{კატა}=ayaklar||Dört kaçış
+dinle|{სუპი ძალიან მარილიანია.}|Çorba çok tuzlu.|Çorba çok sıcak.;Çorba bitti.;Çorba tuzsuz.|{მარილიანი}
+
+@ 5
+tablo: Pencerenin üç hâli|Cam;Tatia|{დახურული};yalnız görür|{ღია};duyar|{ორთქლიანი};yazar
+tablo: Kim kime yön veriyor?|Biçim;Kim kime?|{აღარ გააწმენდინა};Maro → Tatia|{მამა არ უშვებს};baba → Tatia|{დაგაწერინო};Tatia → baba
+anlat: Son satıra bak: Yazdıran artık dokuz yaşındaki kız, yazan babadır. Ettirgen yön değiştirince dünya da değişir.
+anlat: On dördüncü öğrencinin ilk günü. Öykünün devamı (bu ders için yazıldı):
+oku: თათიას მამა ბოლო მერხზე იჯდა. მუხლები არ ეტეოდა. = Tatiaʼnın babası son sırada oturuyordu. Dizleri sığmıyordu.
+oku: მარომ ცარცი მისცა: „დაწერეთ სიტყვა, რომელიც გიყვართ.“ = Maro ona tebeşir verdi: “Sevdiğiniz bir sözcük yazın.”
+oku: ხელი, რომელიც ხეებს ჭრიდა, ახლა კანკალებდა. = Ağaç kesen eli şimdi titriyordu.
+oku: დაფაზე დაწერა: „ნინო“. = Tahtaya “Nino” yazdı.
+oku: „ეს ვინ არის?“ იკითხეს ბიჭებმა. „თათიას დედა,“ უპასუხა მან და გაწითლდა. = “Bu kim?” diye sordu oğlanlar. “Tatiaʼnın annesi,” diye yanıtladı ve kızardı.
+oku: საღამოს თათიამ პატარა ცარცი სახლში წაიღო. სამზარეულოს კარი დაფასავით შავი იყო. = Akşam Tatia küçük bir tebeşiri eve götürdü. Mutfak kapısı yazı tahtası gibi karaydı.
+oku: დილით კარზე ორი სიტყვა ეწერა, ორი სხვადასხვა ხელით. = Sabah kapıda iki ayrı elle iki sözcük yazılıydı.
+oku: ზემოთ: „ნინო“. ქვემოთ, ძალიან ფრთხილად: „მე“. = Yukarıda: “Nino”. Aşağıda, çok dikkatle: “ben”.
+anlat: İlk öyküde susan anne burada tek sözcükle konuşur. Okula gelmedi; okul onun mutfağına geldi.
+yanlis: {ცარცი სახლში წაიყვანა.}|{ცარცი სახლში წაიღო.}|cansızı götürmek: {წაიღო}
+yanlis: {ორი სხვადასხვა ხელებით}|{ორი სხვადასხვა ხელით}|sayıdan sonra tekil
+soz: მერხი = okul sırası
+soz: ეტეოდა = sığıyordu
+soz: მუხლი = diz
+soz: კანკალებდა = titriyordu
+soz: გაწითლდა = kızardı
+soz: სხვადასხვა = ayrı ayrı, çeşitli
+soz: ზემოთ = yukarıda
+soz: ქვემოთ = aşağıda
+orn: ეს სკამი ოთახში არ ეტევა. = Bu sandalye odaya sığmıyor.
+orn: ქვემოთ ჩამოდი! = Aşağı in!
+orn: მუხლი მტკივა. = Dizim ağrıyor.
+[dene]
+sec|{„მე“} sözcüğünü kim yazdı?|anne|baba;Tatia;Maro|iki ayrı el
+sec|Babanın eli neden titriyor?|Yazmak ona ağaç kesmekten zor gelir.|Hava soğuktur.;Çok yaşlıdır.;Kızgındır.|ilk tebeşir
+[test]
+sirala|“Bu sandalye odaya sığmıyor.”|{ეს სკამი ოთახში არ ეტევა.}|{ვერ}|{ეტევა}
+esle|Yeri karşıtıyla eşleştir.|{ზემოთ}={ქვემოთ};{შიგნით}={გარეთ};{წინ}={უკან};{ახლოს}={შორს}||Karşıtlar
+sec|{დაფა___ შავი} (yazı tahtası gibi)|{სავით}|{ივით};{თან};{მდე}|ünlüden sonra
+
+@ 6
+tablo: Bir ağın halkaları|Halka;Ne yapıldı|okul;köylü çocukları okudu|çocuk dergisi;{ჯეჯილი}|takma ad;{განდეგილი}|gazete;{ხმა ქართველი ქალისა}
+tablo: “Ses”in üç işi|Söz;Türkçe|{ხმა მესმის};ses duyuyorum|{ხმას ვაძლევ};oy veriyorum|{ხმა ამოიღო};sesini çıkardı, konuştu
+kultur: Bu kuşağın ardından bir gazete geldi. 4 Nisan 1917ʼde {ხმა ქართველი ქალისა} (Gürcü Kadınının Sesi) yayıma başladı. Editörü Kato Mikeladze, Brükselʼde toplum ve siyaset bilimleri okumuş, 1916ʼda yurduna dönmüştü. Gazete, yasanın kadınla erkeği eşit saymasını istiyordu. İki yıl sonra, 1919ʼda seçilen mecliste beş kadın vardı. {ხმა} Gürcücede hem “ses” hem “oy” demektir: Ad iki kez isabetlidir.
+anlat: Sokakta ilk sayı satılıyor. Satıcı çocuk ile bir beyefendi (konuşma bu ders için yazıldı, kişiler düşseldir):
+kon: გამყიდველი: ახალი გაზეთი! „ხმა ქართველი ქალისა“! = Yeni gazete! “Gürcü Kadınının Sesi”!
+kon: ბატონი: ხმა ისედაც მესმის. ყოველდღე, სამზარეულოდან. = O sesi zaten duyuyorum. Her gün, mutfaktan.
+kon: გამყიდველი: ეს სხვა ოთახიდანაა, ბატონო. = Bu başka bir odadan, beyefendi.
+kon: ბატონი: რომელი ოთახიდან? = Hangi odadan?
+kon: გამყიდველი: იქიდან, სადაც მაგიდაზე კალამი დევს. = Masasında kalem duran odadan.
+kon: ბატონი: ... რა ღირს? = ... Kaç para?
+kon: გამყიდველი: ორი აიღეთ: ერთი თქვენ, ერთი სამზარეულოს. = İki tane alın: biri size, biri mutfağa.
+yanlis: {ხმას მესმის.}|{ხმა მესმის.}|duyulan şey eksiz
+yanlis: {ეს გაზეთი რას ღირს?}|{ეს გაზეთი რა ღირს?}|fiyat sorusu: {რა ღირს}
+soz: გამყიდველი = satıcı
+soz: ისედაც = zaten
+soz: ღირს = (fiyatı) …dir; değer
+soz: თანასწორი = eşit
+soz: კანონი = yasa
+soz: იქიდან = oradan
+soz: დევს = (cansız) duruyor
+orn: ეს წიგნი რა ღირს? = Bu kitap kaç para?
+orn: ყველა თანასწორია. = Herkes eşittir.
+orn: კალამი მაგიდაზე დევს. = Kalem masada duruyor.
+[dene]
+sec|{ხმა} sözcüğünün iki anlamı nedir?|ses ve oy|ses ve gazete;oy ve kalem;kadın ve hak|{ხმას ვაძლევ}
+sec|Satıcı neden “iki tane alın” der?|Biri de mutfaktaki kadın içindir.|Gazete çok incedir.;İkincisi bedavadır.;Bey okuyamaz.|{ერთი სამზარეულოს}
+[test]
+sirala|“Kalem masada duruyor.”|{კალამი მაგიდაზე დევს.}|{წევს}|cansız: {დევს}
+esle|Yayını türüyle eşleştir.|{ჯეჯილი}=çocuk dergisi;{ხმა ქართველი ქალისა}=gazete;{განდეგილი}=takma ad;{წერა-კითხვა}=okuma yazma||Ağ
+sec|“Oy veriyorum.”|{ხმას ვაძლევ.}|{ხმა მესმის.};{ხმას ვუგდებ.};{ხმა მაქვს.}|{ხმა}: oy
+
+@ 7|Dinleme|Duvarın ötesindeki ders
+anlat: Önce metne bakmadan dinle ve üç soruyu yanıtla: Kadın nerede oturuyor? Elinde ne var? Öykünün sonunda ne saklanıyor? Sonra ikinci kez, izleyerek dinle (bu ders için yazıldı):
+oku: ბებიაჩემის ბებია სკოლაში არ დადიოდა. სკოლა მასთან დადიოდა. = Ninemin ninesi okula gitmezdi. Okul ona giderdi.
+oku: კედლის იქით მისი ძმები სწავლობდნენ. ის კედელთან იჯდა და ქსოვდა. = Duvarın ötesinde erkek kardeşleri ders çalışırdı. O duvarın dibinde oturur, örgü örerdi.
+oku: მასწავლებელი ხმამაღლა კითხულობდა, ის კი ჩუმად იმეორებდა. = Öğretmen yüksek sesle okur, o da sessizce yinelerdi.
+oku: ყოველ ახალ სიტყვაზე ახალ რიგს იწყებდა. = Her yeni sözcükte yeni bir sıraya başlardı.
+oku: ზამთრის ბოლოს წინდა ძალიან გრძელი გამოვიდა. = Kış sonunda çorap çok uzun oldu.
+oku: „ეს რა არის?“ გაუკვირდა დედას. „გეოგრაფია,“ უპასუხა მან. = “Bu ne?” diye şaştı annesi. “Coğrafya,” diye yanıtladı.
+oku: ის წინდა დღემდე გვაქვს. არავინ ატარებს. = O çorap bugüne dek bizde. Kimse giymiyor.
+oku: როცა რამე მავიწყდება, ბებია მეუბნება: „რიგები დაითვალე.“ = Bir şey unuttuğumda ninem bana “Sıraları say,” der.
+soz: რიგი = sıra, dizi
+soz: წინდა = çorap
+soz: ქსოვდა = örüyordu
+soz: იმეორებდა = yineliyordu
+soz: გეოგრაფია = coğrafya
+soz: დღემდე = bugüne dek
+soz: დაითვალე = say
+soz: მავიწყდება = unutuyorum
+tablo: Üç dinleyiş|Kaçıncı;Ne ararsın?|birinci;kim, nerede, ne yapıyor|ikinci;sırayla ne oluyor|üçüncü;hangi sözcük iki iş görüyor
+tablo: {რიგი}nin üç yeri|Nerede?;Kalıp|örgüde;{წინდის რიგი}|dükkânda;{რიგში ვდგავარ}|sınıfta;{მერხების რიგი}
+anlat: Dinlerken “iki iş gören” sözcüğü yakala: {რიგი} hem örgünün hem dersin sırasıdır. Çorap bir deftere dönüşür.
+yanlis: {რიგს ვდგავარ.}|{რიგში ვდგავარ.}|sırada: {-ში}
+yanlis: {ის ქსოვდა და ჩუმად ვიმეორებდა.} (o)|{ის ქსოვდა და ჩუმად იმეორებდა.}|“o” için {ვ-} yok
+orn: რიგში ვდგავარ. = Sırada bekliyorum.
+orn: ერთი წინდა დავკარგე. = Bir çorabımı kaybettim.
+orn: ფული დაითვალე. = Parayı say.
+anlat: Dinleme görevi: Metni bir kez daha dinle ve durdurarak üç cümleyi yaz. Sonra ailenden birinden okumayı nasıl öğrendiğini dinle; en çok beş Gürcüce cümleyle özetle.
+[dene]
+sec|{„სკოლა მასთან დადიოდა“} ne demek ister?|Dersi duvarın ötesinden dinliyordu.|Öğretmen onun evinde yaşıyordu.;Okul taşınmıştı.;Okulun sahibiydi.|{კედლის იქით}
+sec|Çorap neden çok uzun oldu?|Her yeni sözcük bir sıraydı.|Yün ucuzdu.;Ayağı büyüktü.;Saymayı bilmiyordu.|{რიგი}
+dinle|{რიგში ვდგავარ.}|Sırada bekliyorum.|Sırayı bozuyorum.;Sırtım ağrıyor.;Sınıfta oturuyorum.|{რიგში}
+sirala|“Bir çorabımı kaybettim.”|{ერთი წინდა დავკარგე.}|{ვიპოვე}|{წინდა}
+yaz|“Coğrafya” sözcüğünü Gürcüce yaz.|{გეოგრაფია}||{გეო-გრაფია}
+[test]
+sec|Kız neden sessizce yinelerdi?|Dinlediği bilinmesin diye|Sesi kısıktı diye;Uykusu vardı diye;Şarkı söylediği için|{ჩუმად}
+sec|{„გეოგრაფია“} yanıtı neyi gösterir?|Örgünün aslında ders olduğunu|Çorabın haritaya benzediğini;Annenin öğretmen olduğunu;Yünün uzaktan geldiğini|şaka ve gerçek
+dinle|{წინდა ძალიან გრძელი გამოვიდა.}|Çorap çok uzun oldu.|Çorap çok kısa oldu.;Çok uzun yürüdük.;Kış çok uzundu.|{გრძელი}
+sirala|“Çorap bugüne dek bizde.”|{წინდა დღემდე გვაქვს.}|{აღარ}|{დღემდე}
+esle|Fiili anlamıyla eşleştir.|{ქსოვდა}=örerdi;{იმეორებდა}=yinelerdi;{ისმენდა}=dinlerdi;{ინახავდა}=saklardı||-rdi
+yaz|“Çorap” sözcüğünü Gürcüce yaz.|{წინდა}||{წინ-და}
+sec|Ninenin “sıraları say” sözü bugün ne anlama gelir?|Sabırla, adım adım öğren.|Çorabı ör.;Sırada bekle.;Parayı hesapla.|ders sürer
+sec|“Bir şey unuttuğumda”|{როცა რამე მავიწყდება}|{როცა რამე ვავიწყდება};{როცა რამეს მავიწყდება};{როცა რამე ვიწყდება}|unutan: {მ-}
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özetteki ettirgenleri bir aile sahnesine diz: Kim kime ne yaptırıyor, kim kendi yapıyor?
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Yazdırıyor;{აწერინებს}|Uyutuyor;{აძინებს}|Galiba;{მგონი}|Susuz;{უწყლო}|Masanın altında;{მაგიდის ქვეშ}|Kaç para?;{რა ღირს?}|Sırada bekliyorum;{რიგში ვდგავარ}
+anlat: Çeviri tuzağı: “İstemek” Gürcücede kapı kapı dolaşır. Canın istiyorsa {მინდა}: {წყალი მინდა.} Birinden rica ediyorsan {ვთხოვ}: {მეზობელს წყალი ვთხოვე.} Hakkını istiyorsan {მოვითხოვ}: {ახსნა მოითხოვა.} (Açıklama istedi.) İlki duygudur, ikincisi ricadır, üçüncüsü masaya vurulan eldir.
+yanlis: “Ondan yardım istedim.” = {მას დახმარება მინდოდა.}|“Ondan yardım istedim.” = {მას დახმარება ვთხოვე.}|rica: {ვთხოვე}
+orn: მეზობელს დახმარება ვთხოვე. = Komşudan yardım istedim.
+orn: მან ახსნა მოითხოვა. = Açıklama istedi.
+orn: რა გინდა? = Ne istiyorsun?
+soz: ვთხოვე = rica ettim, (ondan) istedim
+soz: მოითხოვა = (hakkı olarak) istedi
+soz: დახმარება = yardım
+soz: ახსნა = açıklama
+oku: სოფლის კალამი = Köyün kalemi
+oku: სოფელში წერა მარტო ელისომ იცოდა. = Köyde yazmayı yalnız Eliso bilirdi.
+oku: ყველა მასთან მოდიოდა: „დაწერე, რომ მენატრება.“ ისიც წერდა. = Herkes ona gelirdi: “Yaz, onu özlüyorum.” O da yazardı.
+oku: წელიწადში ორასი წერილი. არც ერთში არ ეწერა „ელისო“. = Yılda iki yüz mektup. Hiçbirinde “Eliso” yazmazdı.
+oku: ხანდახან ცოტას უმატებდა: ერთ ხეს, ერთ ღიმილს. = Bazen biraz eklerdi: bir ağaç, bir gülümseme.
+oku: შვილები ქალაქიდან ბრუნდებოდნენ და დედებს ეუბნებოდნენ: „რა კარგად წერ!“ = Çocuklar kentten döner, annelerine “Ne güzel yazıyorsun!” derlerdi.
+oku: დედები წითლდებოდნენ და ელისოს უყურებდნენ. = Anneler kızarır, Elisoʼya bakarlardı.
+oku: როცა ელისო დაბერდა, ფოსტალიონმა ორასი კონვერტი მოუტანა. = Eliso yaşlanınca postacı ona iki yüz zarf getirdi.
+oku: ყველაში ერთი და იგივე სიტყვა ეწერა, ორასი დაკლაკნილი ხელით: „მადლობა“. = Hepsinde, iki yüz eğri büğrü elle, aynı sözcük yazılıydı: “Teşekkürler”.
+oku: სოფელს წერა ესწავლა. = Köy yazmayı öğrenmişti.
+soz: უმატებდა = eklerdi, ekliyordu
+soz: წითლდებოდნენ = kızarırlardı
+soz: ფოსტალიონი = postacı
+soz: კონვერტი = zarf
+soz: დაკლაკნილი = eğri büğrü, kıvrımlı
+soz: წელიწადში = yılda
+anlat: Son cümle iki işi birden yapar: olayı açıklar ve Elisoʼyu gereksiz kılar. İyi öğretmenin ödülü budur: artık ona gerek kalmaması.
+anlat: Yazma görevi: Başkaları adına konuşan, yazan ya da çeviren birini on–on iki Gürcüce cümlede anlat. En az iki ettirgen fiil kullan; teşekkür en sona ve tek sözcükle gelsin.
+[dene]
+sec|Mektuplarda neden “Eliso” yazmazdı?|Başkaları adına yazıyordu.|Adını yazamıyordu.;Adı yasaktı.;Kâğıt yetmiyordu.|köyün kalemi
+sec|“Komşudan yardım istedim.”|{მეზობელს დახმარება ვთხოვე.}|{მეზობელს დახმარება მინდოდა.};{მეზობელი დახმარებას მინდა.};{მეზობელს დახმარება მოვუმატე.}|rica
+sirala|“Postacı bir zarf getirdi.”|{ფოსტალიონმა კონვერტი მოიტანა.}|{ფოსტალიონი}|{-მა}
+yaz|“Zarf” sözcüğünü Gürcüce yaz.|{კონვერტი}||{კონ-ვერტი}
+dinle|{რა კარგად წერ!}|Ne güzel yazıyorsun!|Ne yazıyorsun?;Neden yazmıyorsun?;Güzel bir yazı arıyorum.|{რა კარგად}
+[test]
+esle|“İstemek”i eşleştir.|canı istemek={მინდა};rica etmek={ვთხოვ};hak olarak istemek={მოვითხოვ};dilemek={ვნატრობ}||Dört istek
+sec|Son cümle neyi açıklar?|Köylülerin artık kendilerinin yazdığını|Elisoʼnun öldüğünü;Postanın geciktiğini;Kentin büyüdüğünü|{წერა ესწავლა}
+sirala|“Açıklama istedi bizden o.”|{მან ჩვენგან ახსნა მოითხოვა.}|{ის}|{მან}
+dinle|{ხანდახან ცოტას უმატებდა.}|Bazen biraz eklerdi.|Bazen biraz susardı.;Bazen biraz yerdi.;Bazen az öderdi.|{უმატებდა}
+sec|Anneler neden kızarır?|Övgü aslında Elisoʼnundur.|Hava sıcaktır.;Çocuklarına kızarlar.;Mektuplar kayıptır.|utanma
+yaz|“Postacı” sözcüğünü Gürcüce yaz.|{ფოსტალიონი}||kökü: {ფოსტა}
+sec|{სოფელ___ წერა ესწავლა.}|{ს}|{მა};{ი};{ში}|III. dizi: yapan {-ს}
+sec|“Yılda iki yüz mektup”|{წელიწადში ორასი წერილი}|{წელში ორასი წერილები};{წელიწადი ორასი წერილი};{წლით ორასი წერილს}|{წელიწადში}
+
+@@
+sec|{დედა ბავშვს ___.} (uyutuyor)|{აძინებს}|{სძინავს};{იძინებს};{დაიძინა}|ettirgen
+esle|Sözcüğü anlamıyla eşleştir.|{შარვალი}=pantolon;{წინდა}=çorap;{მერხი}=okul sırası;{ხერხი}=testere||Yeni sözler
+sirala|“Kitap kaç para bu?”|{ეს წიგნი რა ღირს?}|{ვინ}|{რა ღირს}
+dinle|{მგონი, რაღაც დავაშავე.}|Galiba bir kabahat işledim.|Galiba bir şey buldum.;Sanırım biri geldi.;Bir şey unutmuşum.|{მგონი}
+sec|{უწყალო} ile {უწყლო}: hangisi kuyu içindir?|{უწყლო}|{უწყალო};ikisi de;hiçbiri|susuz

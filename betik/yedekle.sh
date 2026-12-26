@@ -1,9 +1,9 @@
 #!/bin/bash
 # dil-programi dalına yedek (kullanıcı onayladı 23.12 18:18)
 set -e; S=/home/claude/dil; cd /home/claude/akil-hocasi; [ "$(git branch --show-current)" = dil-programi ]
-cp $S/NOTLAR.md .; cp $S/betik/*.{py,sh} betik/; cp $S/diyalog/metin/*.{txt,py,json} diyalog/metin/; cp -u $S/diyalog/ses/*.mp3 diyalog/ses/; mkdir -p yarisma; cp $S/yarisma/*.{txt,py} yarisma/
+cp $S/NOTLAR.md .; cp $S/betik/*.{py,sh} betik/; cp $S/diyalog/metin/*.{txt,py,json} diyalog/metin/; find $S/diyalog/ses -maxdepth 1 -name '*.mp3' -exec cp -u -t diyalog/ses/ {} +; mkdir -p yarisma; cp $S/yarisma/*.{txt,py} yarisma/
 mkdir -p dersler; cp -r $S/dersler/. dersler/
-mkdir -p ders_ses/ses; cp $S/ders_ses/*.{py,json,txt} ders_ses/; cp -u $S/ders_ses/ses/*.mp3 ders_ses/ses/
+mkdir -p ders_ses/ses; cp $S/ders_ses/*.{py,json,txt} ders_ses/; find $S/ders_ses/ses -maxdepth 1 -name '*.mp3' -exec cp -u -t ders_ses/ses/ {} +
 mkdir -p ders_ses/harf; cp $S/ders_ses/harf/* ders_ses/harf/
 mkdir -p ders_ses/harf_yapay; cp $S/ders_ses/harf_yapay/* ders_ses/harf_yapay/
 mkdir -p harf_yaz; cp $S/harf_yaz/*.{py,html,json} $S/harf_yaz/kaynak.png harf_yaz/

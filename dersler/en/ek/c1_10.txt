@@ -1,0 +1,293 @@
+@ 1
+tablo: If marks could speak|Mark;It says|{colon};“işte!”|{semicolon};“bir de şu”|{dash};“bir dakika!”|{full stop};“bitti”
+tablo: Two commas, two families|Sentence;Meaning|{My brother, who lives in Rome, is a cook.};tek kardeşim var|{My brother who lives in Rome is a cook.};başka kardeşlerim de var
+anlat: Bir okul tabelası, bir tabelacı ve para eden noktalama. {SLOW CHILDREN CROSSING}: Yavaş olan kim?
+kon: Painter: Here's your sign, madam: SLOW CHILDREN CROSSING. = İşte tabelanız hanımefendi: YAVAŞ ÇOCUKLAR GEÇİYOR.
+kon: Headteacher: Our children are not slow! = Bizim çocuklarımız yavaş değil!
+kon: Painter: The cars should be slow. = Yavaş olması gereken arabalar.
+kon: Headteacher: Then put something after SLOW. = O zaman YAVAŞʼtan sonra bir şey koyun.
+kon: Painter: A comma is two pounds. A dash is three. = Virgül iki sterlin. Tire üç.
+kon: Headteacher: What does a dash do? = Tire ne işe yarar?
+kon: Painter: It makes people stop and think. = İnsanı durup düşündürür.
+kon: Headteacher: And a full stop? = Ya nokta?
+kon: Painter: It makes them stop. Four pounds. = Durdurur. Dört sterlin.
+kon: Headteacher: ... We'll take the full stop. = ... Noktayı alıyoruz.
+yanlis: {My mother who is a nurse sings.}|{My mother, who is a nurse, sings.}|tek anne: virgül gerekir
+yanlis: {It makes people to stop.}|{It makes people stop.}|{make} + yalın fiil
+soz: sign = tabela, işaret
+soz: headteacher = okul müdürü
+soz: cross = karşıya geçmek
+soz: slow = yavaş
+soz: semicolon = noktalı virgül
+soz: pound = sterlin
+soz: slow down = yavaşlamak
+orn: Look both ways before you cross. = Karşıya geçmeden önce iki yana da bak.
+orn: Slow down, please! = Yavaşla lütfen!
+orn: What does that sign say? = O tabelada ne yazıyor?
+[dene]
+sec|Noktasız tabela neyi yanlış söyler?|Çocukların yavaş olduğunu|Arabaların hızlı olduğunu;Okulun kapalı olduğunu;Yolun dar olduğunu|{SLOW. CHILDREN CROSSING}
+sec|{My brother who lives in Rome is a cook.} Kaç kardeşim olabilir?|birden çok|yalnız bir;hiç;kesin iki|virgülsüz: seçer
+[test]
+sirala|“O tabelada ne yazıyor?”|{What does that sign say?}|{write}|{say}
+esle|İşareti sesiyle eşleştir.|{colon}=işte!;{dash}=bir dakika!;{full stop}=bitti;{question mark}=acaba?||Noktalama
+sec|{It makes people ___ and think.}|{stop}|{to stop};{stopping};{stops}|{make} + yalın
+
+@ 2
+tablo: Full and slant|Tam uyak;Yarım uyak|{light – night};{light – late}|{bone – alone};{gone – alone}|{room – bloom};{room – storm}
+tablo: Squeeze the line|Uzun;Yoğun|{because it was winter};{winter –}|{I was afraid that it would leave};{it could leave –}|{there was only one cup};{one cup –}
+anlat: Sıkıştırılmış dilin nasıl çalıştığını küçük bir dörtlükte gör (bu ders için yazıldı):
+oku: The kettle stopped. The house grew wide – = Çaydanlık sustu. Ev genişledi –
+oku: I set one cup – and then the second – = Bir fincan koydum – sonra ikincisini –
+oku: A habit is a patient thing – = Alışkanlık sabırlı bir şeydir –
+oku: it lays the table – for the absent – = kurar sofrayı – orada olmayana –
+anlat: {second} ile {absent} tam oturmaz: yarım uyak. Sofrada da bir yer dolmamıştır. Ses ile anlam aynı eksiği gösterir.
+anlat: Dört adımı dene: Düz cümlesi ne? (Yalnızım ama hâlâ iki kişilik sofra kuruyorum.) Atılan ne? (kimin gittiği) En garip söz? ({patient}) Sıradan olsaydı? (Alışkanlık inatçı değil, sabırlı: Şiir onu bağışlıyor.)
+yanlis: {She lied the table.}|{She laid the table.}|{lay – laid – laid}
+yanlis: {He is absent from Monday.}|{He has been absent since Monday.}|başlayıp süren
+soz: kettle = çaydanlık
+soz: habit = alışkanlık
+soz: patient = sabırlı; hasta (kişi)
+soz: absent = olmayan, gelmemiş
+soz: lay the table = sofra kurmak
+soz: wide = geniş
+soz: rhyme = uyak
+soz: second = ikinci; saniye
+orn: Please lay the table. = Sofrayı kur lütfen.
+orn: Two children are absent today. = Bugün iki çocuk yok.
+orn: Be patient! = Sabırlı ol!
+[dene]
+sec|İkinci fincan neyi söyler?|Artık orada olmayan birini|Misafir geldiğini;Çayın çok olduğunu;Fincanın kırık olduğunu|{for the absent}
+sec|Hangisi yarım uyaktır?|{gone – alone}|{light – night};{day – say};{room – bloom}|oturmayan ses
+[test]
+esle|Uzununu yoğunuyla eşleştir.|{because it was winter}={winter –};{there was only one cup}={one cup –};{it could leave me}={it could leave –};{the house was silent}={silence –}||Sıkıştırma
+sirala|“Bugün iki çocuk yok.”|{Two children are absent today.}|{is}|{absent}
+sec|{She ___ the table an hour ago.}|{laid}|{lied};{lay};{lain}|{lay – laid}
+
+@ 3
+tablo: Unclear in four ways|Word;Why?|{vague};ne dediği seçilmez|{ambiguous};iki şey birden söyler|{elusive};tam tutacakken kaçar|{mysterious};nedenini saklar
+tablo: Being alone|Word;Kim karar verir?|{solitude};sen seçersin|{loneliness};başına gelir|{privacy};korumak istersin
+anlat: Falcı bulanık konuşmakta ustadır; ama bir konuda çok nettir:
+kon: Fortune teller: I see a journey. = Bir yolculuk görüyorum.
+kon: Owen: Where to? = Nereye?
+kon: Fortune teller: Somewhere ... with weather. = Bir yere ... havası olan bir yere.
+kon: Owen: That's rather vague. = Bu epey bulanık.
+kon: Fortune teller: You will meet somebody tall, or sitting down. = Uzun boylu ya da oturan biriyle karşılaşacaksın.
+kon: Owen: Could you be more precise? = Biraz daha kesin olabilir misiniz?
+kon: Fortune teller: Of course. That will be five pounds. = Elbette. Beş sterlin.
+kon: Owen: Now that was perfectly clear. = İşte bu tümüyle açıktı.
+yanlis: {The word is vague: it has two clear meanings.}|{The word is ambiguous: it has two clear meanings.}|iki net anlam
+yanlis: {Where to are you going?}|{Where are you going?}|kısa soruda {Where to?} olur
+soz: precise = kesin, net
+soz: clear = açık, net
+soz: privacy = özel yaşam, mahremiyet
+soz: mysterious = gizemli
+soz: rather = epey; -den çok
+soz: fortune teller = falcı
+soz: journey = yolculuk
+soz: tall = uzun boylu, yüksek
+orn: Could you be more precise? = Daha kesin olabilir misiniz?
+orn: It's rather cold today. = Bugün hava epey soğuk.
+orn: Everyone needs some privacy. = Herkesin biraz mahremiyete gereksinimi vardır.
+[dene]
+sec|{somebody tall, or sitting down} neden gülünçtür?|Neredeyse herkes bu tanıma uyar.|Falcı kısa boyludur.;Kimse oturmaz.;Çok kesindir.|{vague}
+sec|“Ben içeride tek başıma kalmayı seçtim.” Hangi sözcük?|{solitude}|{loneliness};{absence};{mystery}|seçilir
+[test]
+esle|Sözcüğü anlamıyla eşleştir.|{vague}=bulanık;{ambiguous}=iki anlamlı;{elusive}=ele geçmeyen;{precise}=kesin||Açık – kapalı
+sirala|“Bugün hava epey soğuk.”|{It is rather cold today.}|{colder}|{rather}
+dinle|{Could you be more precise?}|Daha kesin olabilir misiniz?|Daha sessiz olabilir misiniz?;Fiyatı söyler misiniz?;Daha kibar olur musunuz?|{precise}
+
+@ 4
+tablo: Weak claim, strong claim|Weak;Strong|{I think it's sad.};{"Perches" suggests that it could leave.}|{It's about a bird.};{She never says "bird".}|{It's beautiful.};{"Thing" keeps it a mystery.}
+tablo: Phrases for close reading|İş;Kalıp|göstermek;{Look at the word ...}|sezdirmek;{This suggests that ...}|seçenek sunmak;{Or it could mean ...}|geri dönmek;{I'd like to change my mind.}
+anlat: Aynı masa, bir hafta sonra: Bu kez şiir 2. dersteki çaydanlık dörtlüğü. Aled artık “çözüldü” demiyor:
+kon: Tutor: "I set one cup – and then the second –" What is the strangest word? = “Bir fincan koydum – sonra ikincisini –” En garip sözcük hangisi?
+kon: Aled: None. They're all kitchen words. = Hiçbiri. Hepsi mutfak sözcüğü.
+kon: Noor: "Then." She set one cup first, and that was correct. = “Sonra.” Önce bir fincan koydu, bu doğruydu.
+kon: Aled: ... And then her hand went on. = ... Sonra eli sürdürdü.
+kon: Tutor: And the dash after "second"? = Ya “ikinci”den sonraki tire?
+kon: Noor: It's the moment when she notices. = Fark ettiği an.
+kon: Aled: Or when she decides not to. = Ya da fark etmemeye karar verdiği.
+kon: Tutor: Can you support that? = Bunu destekleyebilir misin?
+kon: Aled: "A habit is a patient thing." She forgives it. = “Alışkanlık sabırlı bir şeydir.” Onu bağışlıyor.
+yanlis: {I suggest you to read it aloud.}|{I suggest that you read it aloud.}|{suggest that}
+yanlis: {She decided to not go.}|{She decided not to go.}|{not to} + fiil
+soz: suggest = sezdirmek; önermek
+soz: notice = fark etmek
+soz: decide = karar vermek
+soz: forgive = bağışlamak
+soz: mystery = gizem
+soz: go on = sürmek, sürdürmek
+soz: change my mind = fikrimi değiştirmek
+orn: Have you noticed anything? = Bir şey fark ettin mi?
+orn: She decided not to go. = Gitmemeye karar verdi.
+orn: I've changed my mind. = Fikrimi değiştirdim.
+[dene]
+sec|Hangisi metinden kanıt gösterir?|{"Perches" suggests that it could leave.}|{I think it's sad.};{It's beautiful.};{I like it.}|sözcüğe dayanır
+sec|Aledʼin yorumu hangi sözcüğe dayanır?|{patient}|{kettle};{wide};{table}|bağışlama
+[test]
+sirala|“Gitmemeye karar verdi.”|{She decided not to go.}|{didn't}|{not to}
+esle|Kalıbı işiyle eşleştir.|{Look at the word}=göstermek;{This suggests that}=sezdirmek;{Or it could mean}=seçenek sunmak;{I've changed my mind}=geri dönmek||Yakın okuma
+sec|{The dash ___ that she hesitates.}|{suggests}|{suggests me};{advises to};{says me}|sezdirmek
+
+@ 5
+tablo: What each dash lets in|Dash;Enters|ilki;{the clock}|ikincisi;{his own breath}|sondaki;{the open door}
+tablo: Neat or true?|Mr Ames's version;Hers|{commas and full stops};{dashes}|{titles};{gaps}|{respectable};{alive}
+anlat: Altmış yıl sonra kutuyu bir öğrenci açtı. Öykünün devamı (bu ders için yazıldı):
+oku: Sixty years later a student opened the box and read what was written on the lid. = Altmış yıl sonra bir öğrenci kutuyu açtı ve kapakta yazılanı okudu.
+oku: She had come to count the poems. She forgot to count. = Şiirleri saymaya gelmişti. Saymayı unuttu.
+oku: On top lay the tenth, and under it nine sheets in another hand. = Üstte onuncu duruyordu, altında da başka bir el yazısıyla dokuz yaprak.
+oku: Mr Ames had written out the nine again, from memory, and had put back every dash that he could remember. = Bay Ames dokuzunu bellekten yeniden yazmış, anımsayabildiği her tireyi geri koymuştu.
+oku: Where he was not sure, he had left a space, and in the space he had written: "Something was here." = Emin olmadığı yerde bir boşluk bırakmış, boşluğa “Burada bir şey vardı” yazmıştı.
+oku: The student sat for a long time. = Öğrenci uzun süre oturdu.
+oku: Then she took out her pencil, looked at it, and put it away again. = Sonra kalemini çıkardı, ona baktı ve yeniden kaldırdı.
+anlat: {Something was here} bir editörün yazabileceği en dürüst nottur: Bilmediğini saklamaz, yerini gösterir. Öğrencinin kaldırdığı kalem de aynı saygıdır.
+yanlis: {She forgot counting them.} (saymadı)|{She forgot to count them.}|yapmayı unutmak: {to}
+yanlis: {I'm not sure from the date.}|{I'm not sure about the date.}|{sure about}
+soz: sheet = kâğıt yaprağı; çarşaf
+soz: from memory = bellekten
+soz: put away = yerine koymak, kaldırmak
+soz: put back = geri koymak
+soz: space = boşluk; uzay
+soz: be sure = emin olmak
+soz: write out = tam olarak yazmak
+orn: Put your toys away. = Oyuncaklarını kaldır.
+orn: She drew the map from memory. = Haritayı bellekten çizdi.
+orn: Are you sure about the time? = Saatten emin misin?
+[dene]
+sec|{Something was here} notu neden değerlidir?|Bilinmeyeni saklamadan gösterir.|Şiiri tamamlar.;Yazarı eleştirir.;Kutuyu adlandırır.|dürüst boşluk
+sec|Öğrenci kalemini neden kaldırdı?|Bir şey eklemek istemedi.|Kalemi kırıldı.;Zamanı bitti.;Sayı saymayı bilmiyordu.|saygı
+[test]
+sirala|“Haritayı bellekten çizdi.”|{She drew the map from memory.}|{by}|{from memory}
+sec|“Saymayı unuttu.” (saymadı)|{She forgot to count.}|{She forgot counting.};{She forgot the count to.};{She forgets counted.}|{to}
+esle|Bileşik fiili anlamıyla eşleştir.|{put away}=kaldırmak;{put back}=geri koymak;{write out}=tam yazmak;{take out}=çıkarmak||Fiiller
+
+@ 6
+tablo: Three dates of one book|Tarih;Ne oldu?|{1886};Emily Dickinson öldü|{1890};düzeltilmiş ilk seçki|{1955};şiirler yazıldığı gibi
+tablo: The paper helps the poem|Paper;Poem|{an envelope flap};{a house}|{a bus ticket};{a goodbye}|{a paper bag};{something to hold}
+kultur: Dickinson son yıllarında elindeki ne varsa onun üstüne yazdı: zarf parçalarına, hatta bir çikolata kâğıdına. Bir gün bir zarfı açıp sivri kapağını yukarı çevirdi ve {The way hope builds his house} (Umudun evini kurma biçimi) diye başlayan şiiri o çatının altına yazdı: ev üstüne bir şiir, eve benzeyen bir kâğıtta! Bu parçalar bugün Amherst Collegeʼda korunuyor. Kâğıt bazen yalnız taşımaz, düşünür.
+anlat: Bir öğretmen aynı oyunu sınıfta deniyor (konuşma bu ders için yazıldı):
+kon: Teacher: Choose your paper first, and then your subject. = Önce kâğıdınızı seçin, sonra konunuzu.
+kon: Theo: I've got a bus ticket. It's very short. = Bende otobüs bileti var. Çok kısa.
+kon: Teacher: What's short about a bus? = Otobüste kısa olan nedir?
+kon: Theo: Goodbyes. = Vedalar.
+kon: Iris: I've got a paper bag. = Bende kâğıt torba var.
+kon: Teacher: What does it want to say? = Ne söylemek istiyor?
+kon: Iris: Nothing. It wants to hold something. = Hiçbir şey. Bir şey taşımak istiyor.
+kon: Teacher: ... Write that down, quickly, before it turns into an essay. = ... Yaz onu, çabuk, bir denemeye dönüşmeden.
+yanlis: {Write down it.}|{Write it down.}|zamir ortaya girer
+yanlis: {I have got a paper.} (bir kâğıt yaprağı)|{I have got a piece of paper.}|{a paper}: gazete, makale
+soz: envelope = zarf
+soz: flap = (zarfın) kapağı
+soz: subject = konu; ders
+soz: ticket = bilet
+soz: goodbye = veda; hoşça kal
+soz: hold = tutmak, taşımak
+soz: write down = not almak, yazmak
+soz: turn into = -e dönüşmek
+orn: Write it down before you forget. = Unutmadan not al.
+orn: I've lost my ticket. = Biletimi kaybettim.
+orn: Water turns into ice. = Su buza dönüşür.
+[dene]
+sec|Zarfın kapağı şiire ne ekledi?|ev biçimini|rengini;kokusunu;adresini|çatı gibi
+sec|“Not al.” hangisidir?|{Write it down.}|{Write down it.};{Write up down.};{Down write it.}|zamir ortada
+[test]
+sirala|“Su buza dönüşür.”|{Water turns into ice.}|{returns}|{turn into}
+esle|Tarihi olayla eşleştir.|{1886}=ölümü;{1890}=ilk seçki;{1955}=yazıldığı gibi basım;{1891}=“Umut” şiirinin basılması||Dört tarih
+sec|“Bir yaprak kâğıt”|{a piece of paper}|{a paper};{a papers};{one of paper}|sayılmaz ad
+
+@ 7|Yazma|A note in the margin
+anlat: İyi bir editör şiiri onarmaz, şaire soru sorar. Ruthʼun genç bir yazara notunu oku (bu ders için yazıldı):
+oku: Dear Nora, = Sevgili Nora,
+oku: Thank you for sending me "The Lighthouse". I read it twice, once for pleasure and once with a pencil. = “Deniz Feneri”ni gönderdiğin için teşekkürler. İki kez okudum: bir kez keyif için, bir kez kalemle.
+oku: Keep the opening. I could smell the salt. = Açılışı koru. Tuzun kokusunu aldım.
+oku: On page two you tell us that he is lonely. The two plates have already told us. = İkinci sayfada yalnızlık çektiğini söylüyorsun. İki tabak bunu zaten söylemişti.
+oku: I have put three question marks in the margin. They are questions, not corrections. = Kenara üç soru işareti koydum. Bunlar soru, düzeltme değil.
+oku: The last line puzzled me. Please don't explain it to me. = Son satır kafamı karıştırdı. Lütfen onu bana açıklama.
+oku: It is your story. Ignore me where I am wrong. = Öykü senin. Yanıldığım yerde beni dikkate alma.
+oku: Warmly, Ruth = Sevgiyle, Ruth
+soz: lighthouse = deniz feneri
+soz: pleasure = keyif, zevk
+soz: correction = düzeltme
+soz: puzzle = kafasını karıştırmak; bulmaca
+soz: ignore = dikkate almamak
+soz: question mark = soru işareti
+soz: explain = açıklamak
+soz: salt = tuz
+tablo: Five moves of a kind editor|Move;Phrase|teşekkür;{Thank you for sending ...}|koru;{Keep the opening.}|göster;{On page two you tell us ...}|sor;{They are questions, not corrections.}|geri ver;{It is your story.}
+tablo: From verdict to question|Hüküm;Soru|{This is wrong.};{Did you mean ...?}|{Cut this.};{Do we need this?}|{I don't understand.};{The last line puzzled me.}
+anlat: Üçüncü hamle en zarifidir: “Çok açıklıyorsun” demez; iki tabağın işini zaten yaptığını gösterir. Övgü ile eleştiri aynı cümlede.
+yanlis: {Thank you for send it.}|{Thank you for sending it.}|{for} + {-ing}
+yanlis: {Please don't explain me it.}|{Please don't explain it to me.}|{explain} + şey + {to} + kişi
+orn: Ignore the noise. = Gürültüye aldırma.
+orn: It's a pleasure to meet you. = Tanıştığımıza sevindim.
+orn: Can you explain it to me? = Onu bana açıklayabilir misin?
+anlat: Yazma görevi: Bir arkadaşının (ya da kendi eski) yazısına sekiz–on cümlelik İngilizce bir kenar notu yaz. Beş hamleyi kullan; en az iki cümlen soru olsun, hiçbir cümlen buyruk gibi durmasın.
+[dene]
+sec|Ruth neden “iki tabak bunu zaten söylemişti” der?|Gereksiz açıklamayı incitmeden göstermek için|Yemek istemek için;Sayfa sayısını düzeltmek için;Öyküyü reddetmek için|göster, söyleme
+sec|“Onu bana açıkla.”|{Explain it to me.}|{Explain me it.};{Explain to me it.};{Explain it me.}|{to} + kişi
+yaz|“Deniz feneri” sözcüğünü İngilizce yaz.|{lighthouse}||{light-house}
+sirala|“Gönderdiğin için teşekkür ederim.”|{Thank you for sending it.}|{send}|{for} + {-ing}
+dinle|{Ignore the noise.}|Gürültüye aldırma.|Gürültü yapma.;Gürültüyü dinle.;Burnunu kapat.|{ignore}
+[test]
+esle|Hamleyi kalıbıyla eşleştir.|teşekkür={Thank you for sending it.};koru={Keep the opening.};sor={Do we need this?};geri ver={It is your story.}||Beş hamle
+sec|Hangisi hükmü soruya çevirir?|{Did you mean "alone"?}|{This is wrong.};{Cut this.};{You must change it.}|nazik editör
+sirala|“Son satır kafamı karıştırdı.”|{The last line puzzled me.}|{I}|{puzzle}
+yaz|“Düzeltme” sözcüğünü İngilizce yaz.|{correction}||{correct-ion}
+dinle|{It's a pleasure to meet you.}|Tanıştığımıza sevindim.|Keyfin yerinde mi?;Buluşmak zor oldu.;Et çok lezzetli.|{pleasure}
+sec|{once ___ pleasure and once with a pencil}|{for}|{to};{by};{at}|{for pleasure}
+sec|{Ignore me where I am wrong.} cümlesi yazara ne verir?|son sözü|ceza;yeni bir ödev;övgü|öykü onundur
+sec|{I ___ the letter yesterday; I put it away.} Hangisi düzgündür?|{read}|{readed};{have read};{was read}|yazılış aynı, ses {red}
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özetteki sözlerden dördünü seçip aralarına yalnız tire koyarak küçük bir şiir kur.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Sofra kur;{Lay the table}|Epey bulanık;{rather vague}|Fikrimi değiştirdim;{I've changed my mind}|Bellekten;{from memory}|Not al;{Write it down}|Onu bana açıkla;{Explain it to me}|Aldırma;{Ignore it}
+anlat: Çeviri tuzağı: “Boş” İngilizcede doldurana göre değişir. Kutu {empty}, sayfa {blank}, zaman ve koltuk {free}, kiralık oda ya da açık iş {vacant}. “Boş ver” ise {never mind}: {vacant give} diye bir şey yok!
+yanlis: “Boş zamanım var.” = {I have empty time.}|“Boş zamanım var.” = {I have free time.}|zaman: {free}
+orn: Is this seat free? = Bu koltuk boş mu?
+orn: The box is empty. = Kutu boş.
+orn: He handed in a blank page. = Boş sayfa verdi.
+soz: blank = boş (yazısız)
+soz: empty = boş (içinde bir şey yok)
+soz: vacant = boş (oda, iş)
+soz: seat = koltuk, oturacak yer
+oku: The blank page = Boş sayfa
+oku: "Describe your grandfather," said the exam paper. "Two hundred words." = “Dedenizi anlatın,” diyordu sınav kâğıdı. “İki yüz sözcük.”
+oku: Sami wrote for ten minutes, read it, and rubbed it out. = Sami on dakika yazdı, okudu ve sildi.
+oku: He wrote again, and rubbed it out again. The paper grew thin. = Yeniden yazdı, yeniden sildi. Kâğıt inceldi.
+oku: At the end he handed in a page that looked blank. = Sonunda boş görünen bir sayfa verdi.
+oku: Miss Reed was about to write a nought. Then she held the page up to the window. = Bayan Reed sıfır yazmak üzereydi. Sonra sayfayı pencereye doğru kaldırdı.
+oku: The light came through, and there they were, all the lines he had taken away, one on top of another: = Işık içinden geçti; işte oradaydılar, sildiği bütün satırlar, üst üste:
+oku: his hands — he smelled of — every morning — he never said — I didn't ask — = elleri — şey kokardı — her sabah — hiç söylemedi — sormadım —
+oku: She counted the words, for that was the rule. There were about two hundred. = Sözcükleri saydı, çünkü kural buydu. Aşağı yukarı iki yüz taneydi.
+oku: She gave it back with only one mark on it: a dash. = Onu üstünde tek bir işaretle geri verdi: bir tire.
+soz: describe = betimlemek, anlatmak
+soz: rub out = (silgiyle) silmek
+soz: hand in = teslim etmek
+soz: nought = sıfır
+soz: be about to = -mek üzere olmak
+soz: hold up = yukarı kaldırmak, tutmak
+soz: thin = ince
+anlat: {mark} hem “not” hem “işaret”tir. Öğretmenin verdiği tire ikisi birdendir: En yüksek not, “sürüyor” anlamına gelen bir işaret.
+anlat: Yazma görevi: Birini, yalnız sildiğin cümlelerle anlat: on iki–on beş parça, aralarında tire. Hiçbir parça tam cümle olmasın; son parça yarıda kalsın.
+[dene]
+sec|Bayan Reed sayfanın boş olmadığını nasıl gördü?|Işığa tutunca silinenler göründü.|Sami ona söyledi.;Arkasını çevirdi.;Kokladı.|{held the page up}
+sec|“Bu koltuk boş mu?”|{Is this seat free?}|{Is this seat blank?};{Is this seat empty time?};{Is this seat never mind?}|koltuk: {free}
+sirala|“Boş zamanım yok bugün.”|{I have no free time today.}|{empty}|{free time}
+yaz|“Sıfır” (İngiliz İngilizcesinde not) sözcüğünü yaz.|{nought}||{n-ought}
+dinle|{The train is about to leave.}|Tren kalkmak üzere.|Tren hakkında konuşalım.;Tren kalktı.;Tren gelmeyecek.|{be about to}
+[test]
+esle|“Boş”u eşleştir.|kutu={empty};sayfa={blank};zaman={free};kiralık oda={vacant}||Dört boşluk
+sec|Son tire neden en iyi nottur?|Anlatının bitmediğini, sürdüğünü söyler.|Sıfırdan küçüktür.;Kuralı bozar.;Sözcük sayısını gösterir.|{mark}: not ve işaret
+sirala|“Sıfır yazmak üzereydi öğretmen.”|{The teacher was about to write a nought.}|{for}|{be about to}
+dinle|{The box is empty.}|Kutu boş.|Kutu ağır.;Kutu kapalı.;Kutu kayıp.|{empty}
+sec|{He rubbed it ___.}|{out}|{off of};{down up};{in}|silgiyle silmek
+yaz|“İnce” sözcüğünü İngilizce yaz.|{thin}||{th-in}
+sec|“Boş ver, önemli değil.”|{Never mind.}|{Vacant give.};{Empty it.};{Blank mind.}|kalıp
+sec|Sami neden hep sildi?|Hiçbir cümle dedesine yetmedi.|Yazısı çirkindi.;Süresi vardı.;Silgisi yeniydi.|söylenemeyen
+
+@@
+sec|Hangi cümlenin noktalaması doğrudur?|{My mother, who is a nurse, sings.}|{My mother who is a nurse, sings.};{My mother, who is a nurse sings.};{My, mother who is a nurse sings.}|tek anne: iki virgül
+esle|Sözcüğü anlamıyla eşleştir.|{kettle}=çaydanlık;{habit}=alışkanlık;{envelope}=zarf;{lighthouse}=deniz feneri||Yeni sözler
+sirala|“Unutmadan onu not al.”|{Write it down before you forget.}|{after}|{write down}
+dinle|{I've changed my mind.}|Fikrimi değiştirdim.|Aklımı kaçırdım.;Odamı değiştirdim.;Aklıma geldi.|{change my mind}
+sec|Dickinson {The way hope builds his house} şiirini neye yazdı?|bir zarfın iç yüzüne|bir duvara;bir tabağa;bir ağaca|ev biçimi

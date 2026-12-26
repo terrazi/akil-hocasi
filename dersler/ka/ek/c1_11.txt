@@ -1,0 +1,296 @@
+@ 1
+tablo: Gördüğün ve “meğer”|Olay;Meğer …|{მოვიდა};{თურმე მოსულა}|{წავიდა};{თურმე წასულა}|{არის};{თურმე ყოფილა}|{დაავიწყდა};{თურმე დავიწყებია}|{მოიგო};{თურმე მოუგია}
+tablo: Alayın üç anahtarı|Söz;Türkçe|{ვითომ};güya|{როგორ არა!};tabii tabii!|{ერთი ამას დამიხედეთ!};bakın hele şuna!
+anlat: Aynı cümle iki ağızda iki ayrı şey olur. Zura ile Nini satranç oynuyor:
+kon: ზურა: ჭადრაკში ჩემპიონი ვარ. = Satrançta şampiyonum.
+kon: ნინი: როგორ არა! = Tabii tabii!
+kon: ზურა: სამ სვლაში მოგიგებ. = Seni üç hamlede yenerim.
+kon: ნინი: ვნახოთ. ... შამათი. = Görelim. ... Mat.
+kon: ზურა: უკვე? თურმე რა ძლიერი ყოფილხარ! = Şimdiden mi? Meğer ne güçlüymüşsün!
+kon: ნინი: თურმე რა ჩემპიონი ყოფილხარ! = Meğer ne şampiyonmuşsun!
+kon: ზურა: ეს ირონია იყო? = Bu alay mıydı?
+kon: ნინი: არა. სიტყვა შენია, მე უბრალოდ დაგიბრუნე. = Hayır. Söz senin, ben yalnızca geri verdim.
+kon: ზურა: მაგრამ მე გულწრფელად ვთქვი! = Ama ben içtenlikle söyledim!
+kon: ნინი: ხედავ? სიტყვა ერთია, ხმა კი ორი. = Gördün mü? Söz bir, ses iki.
+yanlis: {თურმე ნინი მოუგია.}|{თურმე ნინის მოუგია.}|III. dizide yapan {-ს}
+yanlis: {თურმე რა ძლიერი ყოფილა!} (sen)|{თურმე რა ძლიერი ყოფილხარ!}|“-mışsın”: {ყოფილხარ}
+soz: ჩემპიონი = şampiyon
+soz: სვლა = hamle
+soz: მოგიგებ = seni yenerim
+soz: შამათი = şah mat
+soz: ირონია = ironi, alay
+soz: გულწრფელად = içtenlikle
+soz: დაგიბრუნე = sana geri verdim
+orn: თურმე კარი ღია დარჩენილა. = Meğer kapı açık kalmış.
+orn: გულწრფელად მითხარი. = Bana içtenlikle söyle.
+orn: ახლა შენი სვლაა. = Şimdi hamle senin.
+[dene]
+sec|Zuraʼnın ve Niniʼnin cümlelerini ne ayırır?|ses tonu|dil bilgisi;sözcük sayısı;zaman|{სიტყვა ერთია, ხმა კი ორი}
+sec|“Meğer Nini kazanmış.”|{თურმე ნინის მოუგია.}|{თურმე ნინი მოუგია.};{თურმე ნინიმ მოუგია.};{თურმე ნინი მოსულა.}|yapan {-ს}
+[test]
+esle|Olayı “meğer” biçimiyle eşleştir.|{მოვიდა}={მოსულა};{წავიდა}={წასულა};{არის}={ყოფილა};{მოიგო}={მოუგია}||{თურმე}
+sirala|“Meğer kapı açık kalmış.”|{თურმე კარი ღია დარჩენილა.}|{დარჩა}|{თურმე}
+sec|{როგორ არა!} alaylı söylenince ne demektir?|İnanmıyorum.|Nasılsın?;Hayır, olmaz.;Çok iyiyim.|tabii tabii
+
+@ 2
+tablo: Yüksek söz, küçük nesne|Söz;Nesne|{ბრძანა};{ნახევარი მჭადი}|{მიირთვა};{ერთი კარტოფილი}|{დარბაზი};{სამზარეულო}
+tablo: Gülüşün yönü|Gülüş;Nereden nereye?|{დაცინვა};yukarıdan aşağı|{ღიმილი};karşıdakine doğru|{თანაგრძნობა};yan yana
+anlat: Bir saray yemeği. Anlatıcı hiç gülmüyor; gülmek okurun işi (bu ders için yazıldı):
+oku: მისმა ბრწყინვალებამ ვახშამი რვა საათზე ბრძანა. = Ekselansları akşam yemeğini saat sekize buyurdu.
+oku: დარბაზში, რომელიც სამზარეულოც იყო, ერთი სანთელი ენთო. = Aynı zamanda mutfak da olan salonda tek bir mum yanıyordu.
+oku: ჯერ კარტოფილი შემოიტანეს. მერე – კარტოფილი. = Önce patates getirildi. Sonra – patates.
+oku: „დესერტი?“ იკითხა მისმა ბრწყინვალებამ. = “Tatlı?” diye sordu Ekselansları.
+oku: „კარტოფილი, ბატონო, მაგრამ სხვა თეფშზე.“ = “Patates efendim, ama başka tabakta.”
+oku: მან ხელსახოცი ისე ნელა გაშალა, თითქოს სასახლის ფარდა ყოფილიყო. = Peçetesini bir saray perdesiymiş gibi yavaşça açtı.
+oku: მზარეულმა პირი იბრუნა. ის მისი ცოლი იყო. = Aşçı yüzünü öteye çevirdi. O, karısıydı.
+anlat: Son satırda bir sözcük değişir: “aşçı” birden “karısı” olur. Bütün oyun bir evliliğin içindeymiş. Dönüş budur: Kahkaha bir an durur.
+yanlis: {მან ვახშამი ბრძანებს.}|{მან ვახშამი ბრძანა.}|{მან} geçmiş zaman ister
+yanlis: {თითქოს ფარდა არის ყოფილიყო.}|{თითქოს ფარდა ყოფილიყო.}|{თითქოს} + {ყოფილიყო}
+soz: მისი ბრწყინვალება = Ekselansları (unvan)
+soz: დარბაზი = salon
+soz: სანთელი = mum
+soz: კარტოფილი = patates
+soz: დესერტი = tatlı (yemek sonu)
+soz: ხელსახოცი = peçete
+soz: მზარეული = aşçı
+soz: პირი იბრუნა = yüzünü çevirdi
+orn: ხელსახოცი მომაწოდე. = Peçeteyi uzat.
+orn: დესერტზე რა გვაქვს? = Tatlı olarak ne var?
+orn: სანთელი ჩააქრე. = Mumu söndür.
+[dene]
+sec|Aşçı neden yüzünü çevirdi?|Kocasının oyunu onu duygulandırdı.|Yemeği yaktı.;Mum söndü.;Misafir geldi.|{ის მისი ცოლი იყო}
+sec|Komikliği en çok ne kurar?|ciddi anlatıcı ve üçüncü patates|uzun cümleler;kötü sözler;gürültü|yüksek söz, küçük nesne
+[test]
+sirala|“Tatlı olarak ne var bugün?”|{დღეს დესერტზე რა გვაქვს?}|{ვინ}|{დესერტზე}
+esle|Gülüşü yönüyle eşleştir.|{დაცინვა}=yukarıdan aşağı;{ღიმილი}=karşıdakine doğru;{თანაგრძნობა}=yan yana;{ირონია}=ters yönden||Dört gülüş
+sec|{თითქოს სასახლის ფარდა ___.}|{ყოფილიყო}|{იყოს იყო};{ყოფილხარ};{არისო}|sanki … -mış gibi
+
+@ 3
+tablo: {გა-…-ებული}: -laşmış|Sıfat;Ortaç|{ღარიბი};{გაღარიბებული}|{მდიდარი};{გამდიდრებული}|{ლამაზი};{გალამაზებული}|{თეთრი};{გათეთრებული}
+tablo: Üç gurur|Sözcük;Sınavı|{ღირსება};kimse alamaz|{თავმოყვარეობა};bir bakışla incinir|{თავის მოჩვენება};yalnız kalınca biter
+anlat: Yoksul bir soylu ile eski bir terzi. Terzi bir yalan söylüyor; en temiz yalanlardan biri:
+kon: აზნაური: ქურთუკი ახალს უნდა ჰგავდეს. = Ceket yeniye benzemeli.
+kon: თერძი: ბატონო, ეს მეექვსე ნაკერია. = Beyefendi, bu altıncı dikiş.
+kon: აზნაური: ჩუმად! ხალხი გვისმენს. = Sessiz! İnsanlar bizi dinliyor.
+kon: თერძი: დუქანში მარტო ვართ. = Dükkânda yalnızız.
+kon: აზნაური: ... რა ღირს? = ... Kaç para?
+kon: თერძი: მამათქვენმა წინასწარ გადაიხადა. = Babanız önceden ödemişti.
+kon: აზნაური: მამაჩემი ოცი წელია აღარ არის. = Babam yirmi yıldır yok.
+kon: თერძი: ძალიან წინასწარ გადაიხადა, ბატონო. = Çok önceden ödedi, beyefendi.
+anlat: Terzi “para istemem” deseydi {თავმოყვარეობა} incinirdi. Borcu ölmüş babaya ödeterek iki onuru da korur.
+yanlis: {ახალი ჰგავს.}|{ახალს ჰგავს.}|neye benzer: {-ს}
+yanlis: {მამათქვენი გადაიხადა.}|{მამათქვენმა გადაიხადა.}|geçmişte yapan {-მა}
+soz: თერძი = terzi
+soz: ქურთუკი = ceket, mont
+soz: დუქანი = dükkân
+soz: ჰგავს = benziyor
+soz: წინასწარ = önceden
+soz: გადაიხადა = ödedi
+soz: გამდიდრებული = zenginleşmiş
+soz: გალამაზებული = güzelleşmiş
+orn: შენ დედას ჰგავხარ. = Sen annene benziyorsun.
+orn: ბილეთი წინასწარ იყიდე. = Bileti önceden al.
+orn: ვინ გადაიხადა? = Kim ödedi?
+[dene]
+sec|Terzi neden “babanız ödedi” der?|Soylunun gururunu incitmemek için|Babasını sevdiği için;Hesabı karıştırdığı için;Daha çok para almak için|temiz yalan
+sec|{გაღარიბებული} ne demektir?|yoksullaşmış|yoksul doğmuş;yoksula yardım eden;cimri|{გა-…-ებული}
+[test]
+sirala|“Sen annene benziyorsun.”|{შენ დედას ჰგავხარ.}|{დედა}|{-ს ჰგავს}
+esle|Sıfatı ortacıyla eşleştir.|{ღარიბი}={გაღარიბებული};{მდიდარი}={გამდიდრებული};{ლამაზი}={გალამაზებული};{თეთრი}={გათეთრებული}||-laşmış
+sec|{___ წინასწარ გადაიხადა.} (baban)|{მამაშენმა}|{მამაშენი};{მამაშენს};{მამაშენით}|{-მა}
+
+@ 4
+tablo: Gülmenin fiilleri|Fiil;Türkçe|{იცინის};gülüyor|{იღიმის};gülümsüyor|{დასცინის};(onunla) alay ediyor|{ეცინება};gülesi geliyor
+tablo: Natoʼnun ölçüsü|Soru;Yanıt ne gösterir?|{ვის ვუცინი?};kime|{ვისთან ერთად ვიცინი?};kiminle birlikte|{სცენაზე მე რომ ვიჯდე?};kendi yerinde
+anlat: Oyundaki boş sandık Vano dedeye bir şey hatırlattı. Çocuklar ertesi gün soruyor:
+kon: ეკა: ბაბუ, შენც გქონდა ცარიელი სკივრი? = Dede, senin de boş bir sandığın var mıydı?
+kon: ბაბუა ვანო: მქონდა. შიგ ქვები ჩავდე. = Vardı. İçine taş koydum.
+kon: ლევანი: რატომ? = Neden?
+kon: ბაბუა ვანო: ცარიელი ძალიან მსუბუქი იყო. მეზობლები უყურებდნენ. = Boşken çok hafifti. Komşular bakıyordu.
+kon: ეკა: და მერე? = Peki sonra?
+kon: ბაბუა ვანო: ბებიაშენი დამეხმარა. ასწია და თქვა: „ოჰო, ოქროა?“ = Ninen yardım etti. Kaldırdı ve “Ooo, altın mı?” dedi.
+kon: ლევანი: იცოდა? = Biliyor muydu?
+kon: ბაბუა ვანო: ორმოცი წლის მერე მითხრა: „კარგი ქვები იყო.“ = Kırk yıl sonra bana “İyi taşlardı,” dedi.
+anlat: Ninenin sorusu ({ოქროა?}) alay gibi durur, ama kırk yıl boyunca sır saklar. Sıcak gülüşün ölçüsü budur: Sırrı kimse duymaz.
+yanlis: {ის მე დასცინის.}|{ის მე დამცინის.}|“benimle”: {და-მ-}
+yanlis: {მეზობელმა დამეხმარა.}|{მეზობელი დამეხმარა.}|bu fiilde özne eksiz
+soz: მსუბუქი = hafif
+soz: მძიმე = ağır
+soz: ჩავდე = içine koydum
+soz: ასწია = kaldırdı
+soz: დამეხმარა = bana yardım etti
+soz: იღიმის = gülümsüyor
+soz: დასცინის = alay ediyor
+soz: ეცინება = gülesi geliyor
+orn: ნუ დასცინი! = Alay etme!
+orn: ეს ჩანთა მსუბუქია. = Bu çanta hafif.
+orn: მეზობელი დამეხმარა. = Komşu bana yardım etti.
+[dene]
+sec|Dede sandığa neden taş koydu?|Boş olduğu anlaşılmasın diye|Taş sattığı için;Sandık uçmasın diye;Yol yapmak için|{მსუბუქი}
+sec|“Benimle alay ediyor.”|{დამცინის}|{დასცინის};{ეცინება};{მიცინებს}|{მ-}
+[test]
+esle|Fiili anlamıyla eşleştir.|{იცინის}=gülüyor;{იღიმის}=gülümsüyor;{დასცინის}=alay ediyor;{ეცინება}=gülesi geliyor||Gülmek
+sirala|“Komşu bana yardım etti.”|{მეზობელი მე დამეხმარა.}|{მეზობელმა}|{დამეხმარა}: özne eksiz
+dinle|{ეს ჩანთა მსუბუქია.}|Bu çanta hafif.|Bu çanta ağır.;Bu çanta boş.;Bu çanta benim.|{მსუბუქი}
+
+@ 5
+tablo: Söylenen ve gerçek|Söylenen;Gerçek|{შემწვარი ინდაური};{ნახევარი მჭადი}|{ჭექს};{მუცელი}|{კატას ვეძებდი};{მშიოდა}
+tablo: Bir “buyurun”, dört kapı|Gürcüce;Ne zaman?|{მობრძანდით};gelin, girin|{დაბრძანდით};oturun|{მიირთვით};yiyin, için|{ინებეთ};alın (verirken)
+anlat: Beso evine döndü. Ertesi gün Simonaʼya bir mektup geldi. Oyun sürüyor (bu ders için yazıldı):
+oku: „ძვირფასო სიმონა, ინდაურს ახლაც ვიხსენებ.“ = “Sevgili Simona, hindiyi hâlâ anıyorum.”
+oku: „ცოლს მოვუყევი და შეშურდა.“ = “Karıma anlattım, imrendi.”
+oku: „გიგზავნით პატარა საჩუქარს თქვენი კატისთვის.“ = “Kediniz için küçük bir armağan gönderiyorum.”
+oku: ყუთში ათი კვერცხი და ერთი მთელი მჭადი იდო. = Kutuda on yumurta ve bütün bir mısır ekmeği vardı.
+oku: სიმონამ მაშინვე უპასუხა: „კატა მადლობას გიხდით.“ = Simona hemen yanıtladı: “Kedi size teşekkür ediyor.”
+oku: მერე ცოტა იფიქრა და დაუმატა: = Sonra biraz düşündü ve ekledi:
+oku: „კვირას გეპატიჟებით. ინდაური ისევ გველოდება.“ = “Pazar günü sizi davet ediyoruz. Hindi yine bizi bekliyor.”
+anlat: Kediye gönderilen on yumurta! Yardımın adı “yardım” değildir. Dil iki yoksul evin arasında gizli bir köprü kurar.
+yanlis: {ბატონო, დაჯექი!}|{ბატონო, დაბრძანდით!}|saygı biçimi
+yanlis: {ინდაურს გველოდება.}|{ინდაური გველოდება.}|bekleyen özne eksiz
+soz: შეშურდა = imrendi, kıskandı
+soz: გიგზავნით = size gönderiyorum
+soz: კვერცხი = yumurta
+soz: დაუმატა = ekledi
+soz: გეპატიჟებით = sizi davet ediyorum
+soz: დაბრძანდით = buyurun, oturun
+soz: მობრძანდით = buyurun, gelin
+soz: მაშინვე = hemen, o anda
+orn: საღამოს ჩვენთან გეპატიჟებით. = Akşam sizi bize davet ediyoruz.
+orn: ორი კვერცხი დაუმატე. = İki yumurta ekle.
+orn: მობრძანდით, კარი ღიაა! = Buyurun, kapı açık!
+[dene]
+sec|Yumurtalar gerçekte kimin içindir?|Simonaʼnın ailesi|kedi;hindi;Besoʼnun karısı|nezaket
+sec|Konuğa sandalye gösterirken ne denir?|{დაბრძანდით!}|{მიირთვით!};{ინებეთ!};{მობრძანებულხარ!}|oturun
+[test]
+esle|“Buyurun”u durumuyla eşleştir.|{მობრძანდით}=kapıda;{დაბრძანდით}=sandalyede;{მიირთვით}=sofrada;{ინებეთ}=bir şey verirken||Dört buyurun
+sirala|“Çorbaya iki yumurta ekle.”|{სუპს ორი კვერცხი დაუმატე.}|{კვერცხები}|{დაუმატე}
+sec|{ცოლს შე___.} (imrendi)|{შურდა}|{იშურა};{ეშურება};{შურს}|{შე-შურდა}
+
+@ 6
+tablo: Bir dilin iki kez öğrenilişi|Yaş;Dil|küçük çocuk;evde yalnız Gürcüce|dokuz yaş;Kievʼde yalnız Rusça|on iki yaş;annesiyle çevirmen aracılığıyla|sonraki yazlar;Gürcüce geri geliyor
+tablo: Akraba yazarlar|Yazar;Kahramanı|Gogol;küçük memur|Çehov;sıradan insan, sessiz hüzün|Kldiaşvili;şapkası dik, cebi boş soylu
+kultur: Davit Kldiaşvili dokuz yaşında Kievʼe, askerî okula gönderildi ve üç yıl evine dönemedi. Döndüğünde Gürcüceyi unutmuştu; annesi de Rusça bilmiyordu. Anneyle oğul arasında bir kuzen çevirmenlik yaptı! Her yaz dilinden biraz daha geri aldı, okula dönerken yanında küçük Gürcüce kitaplar götürdü. Dilini ikinci kez öğrenen o çocuk, sonra Gürcü gülmecesinin en ince kulağı oldu.
+anlat: Bugün de olur: Yurt dışında büyüyen torun, nine ve arada bir kuzen (konuşma bu ders için yazıldı):
+kon: ბებია: ნუცა, ჰკითხე, შია თუ არა. = Nutsa, sor bakalım aç mı değil mi.
+kon: ნუცა: სანდრო, გშია? = Sandro, aç mısın?
+kon: სანდრო: ეს სიტყვა ვიცი! მშია! = Bu sözcüğü biliyorum! Açım!
+kon: ბებია: აჰა! და კიდევ რა იცის? = Aha! Başka ne biliyor?
+kon: სანდრო: ბებია. პური. კიდევ. = Nine. Ekmek. Daha.
+kon: ბებია: ნუცა, შენ თავისუფალი ხარ. სამი სიტყვა გვეყოფა. = Nutsa, sen serbestsin. Üç sözcük bize yeter.
+kon: სანდრო: მადლობა! = Teşekkürler!
+kon: ბებია: უკვე ოთხი! = Dört oldu bile!
+yanlis: {მან ენა დაავიწყდა.}|{მას ენა დაავიწყდა.}|unutan {-ს}
+yanlis: {სამი სიტყვები გვეყოფა.}|{სამი სიტყვა გვეყოფა.}|sayıdan sonra tekil
+soz: თარჯიმანი = çevirmen (sözlü)
+soz: თავისუფალი = serbest, boş, özgür
+soz: გვეყოფა = bize yeter
+soz: დაავიწყდა = unuttu
+soz: კიდევ = daha, bir daha
+soz: დამავიწყდა = unuttum
+soz: ბიძაშვილი = kuzen (amca ya da dayı çocuğu)
+orn: სახელი დამავიწყდა. = Adı unuttum.
+orn: დღეს თავისუფალი ვარ. = Bugün boşum.
+orn: კიდევ ერთი, გთხოვთ. = Bir tane daha lütfen.
+[dene]
+sec|Küçük Davit annesiyle nasıl konuştu?|bir kuzenin çevirisiyle|yazıyla;işaretle;hiç konuşmadı|Gürcüceyi unutmuştu
+sec|“Adı unuttum.”|{სახელი დამავიწყდა.}|{სახელი დაავიწყდა.};{სახელი დავავიწყე.};{სახელს დამავიწყდა.}|{მ-}: ben
+[test]
+sirala|“Bugün ben boşum.”|{მე დღეს თავისუფალი ვარ.}|{ხარ}|{თავისუფალი}
+esle|Yazarı kahramanıyla eşleştir.|Gogol=küçük memur;Çehov=sessiz hüzün;Kldiaşvili=yoksul soylu;Gabaşvili=köy öğretmeni||Akrabalar
+sec|{ოთხი სიტყვა ___.} (bize yeter)|{გვეყოფა}|{გეყოფა};{მეყოფა};{ეყოფა}|{გვ-}
+
+@ 7|Yazma|Ciddi bir tutanak
+anlat: Trajikomik yazının en kolay kapısı resmî dildir. Bir polis gibi yaz, bir aile gibi hisset. Örnek metni oku (bu ders için yazıldı):
+oku: ოქმი ნომერი ერთი. = Bir numaralı tutanak.
+oku: დღეს, ექვს საათზე, სამზარეულოდან ტორტი გაქრა. = Bugün saat altıda mutfaktan pasta yok oldu.
+oku: მოწმე ნომერი ერთი, ბებია, ამტკიცებს, რომ ეძინა. = Bir numaralı tanık nine, uyuduğunu ileri sürüyor.
+oku: მოწმე ნომერი ორი, ძაღლი, დუმს, მაგრამ კუდს აქიცინებს. = İki numaralı tanık köpek susuyor ama kuyruğunu sallıyor.
+oku: ბაბუის ულვაშზე კრემი აღმოაჩინეს. = Dedenin bıyığında krema bulundu.
+oku: ბაბუამ განაცხადა: „ეს თოვლია.“ აგვისტოა. = Dede “Bu kar,” diye açıkladı. Ağustostayız.
+oku: საქმე დახურულია. ტორტი ბაბუის დაბადების დღისთვის იყო. = Dosya kapandı. Pasta dedenin doğum günü içindi.
+oku: მარტო ჭამა, რომ სანთლები არავის დაეთვალა. = Mumları kimse saymasın diye tek başına yemiş.
+soz: ოქმი = tutanak
+soz: მოწმე = tanık
+soz: გაქრა = yok oldu
+soz: ამტკიცებს = ileri sürüyor
+soz: აღმოაჩინეს = (bulup) ortaya çıkardılar
+soz: განაცხადა = açıkladı, bildirdi
+soz: ტორტი = pasta
+soz: კუდი = kuyruk
+tablo: Tutanak dili, ev dili|Tutanak;Ev|{განაცხადა};{თქვა}|{აღმოაჩინეს};{იპოვეს}|{ამტკიცებს};{ამბობს}|{დუმს};{ხმას არ იღებს}
+tablo: Tutanağın dört hamlesi|Hamle;Örnek|olay;{ტორტი გაქრა}|tanıklar;{ამტკიცებს, რომ ეძინა}|kanıt;{კრემი ულვაშზე}|dönüş;{სანთლები}
+anlat: Dördüncü hamleye dikkat: Pasta komikti; mumlar ise yaşlanmak demektir. Tutanak orada mektuba dönüşür.
+yanlis: {ძაღლმა კუდს აქიცინებს.}|{ძაღლი კუდს აქიცინებს.}|şimdiki zaman: eksiz
+yanlis: {კრემი აღმოაჩინეს ულვაშში.}|{კრემი ულვაშზე აღმოაჩინეს.}|bıyığın üstünde: {-ზე}
+orn: ძაღლი კუდს აქიცინებს. = Köpek kuyruğunu sallıyor.
+orn: მოწმე ვინ არის? = Tanık kim?
+orn: ჩემი გასაღები გაქრა! = Anahtarım yok oldu!
+anlat: Yazma görevi: Evde küçük bir “olay” seç: biten reçel, yitik terlik, açık kalan pencere. Sekiz–on iki Gürcüce cümlelik bir tutanak yaz. Hiç gülme; son cümlede olayın gerçek nedenini, yani duyguyu ver.
+[dene]
+sec|Dede pastayı neden tek başına yedi?|Yaşını kimse saymasın diye|Çok aç olduğu için;Pasta bozulduğu için;Köpekten korktuğu için|{სანთლები}
+sec|{„აგვისტოა“} sözü ne iş görür?|Dedenin yalanını tek sözcükle bozar.|Havayı anlatır.;Tarihi bildirir.;Köpeği savunur.|ciddi anlatıcı
+yaz|“Tanık” sözcüğünü Gürcüce yaz.|{მოწმე}||{მო-წმე}
+sirala|“Köpek kuyruğunu sallıyor.”|{ძაღლი კუდს აქიცინებს.}|{ძაღლმა}|{კუდს}
+dinle|{ჩემი გასაღები გაქრა!}|Anahtarım yok oldu!|Anahtarım kırıldı!;Anahtarımı buldum!;Anahtar senin!|{გაქრა}
+[test]
+esle|Tutanak sözünü ev sözüyle eşleştir.|{განაცხადა}={თქვა};{აღმოაჩინეს}={იპოვეს};{ამტკიცებს}={ამბობს};{დუმს}={ხმას არ იღებს}||İki dil
+sec|Tutanak hangi satırda duyguya döner?|mumların sayılmadığı satırda|ilk satırda;köpeğin satırında;saat satırında|dönüş
+sirala|“Tanık uyuduğunu ileri sürüyor.”|{მოწმე ამტკიცებს, რომ ეძინა.}|{თითქოს}|{ამტკიცებს, რომ}
+yaz|“Kuyruk” sözcüğünü Gürcüce yaz.|{კუდი}||{კუდ-ი}
+sec|Resmî bir yazıda “dedi” yerine hangisi gelir?|{განაცხადა}|{ახარხარდა};{წაიბუტბუტა};{დაიყვირა}|tutanak dili
+dinle|{მოწმე ვინ არის?}|Tanık kim?|Tanık nerede?;Tanık geldi mi?;Kim bekliyor?|{მოწმე}
+sec|“Saat altıda” nasıl yazılır?|{ექვს საათზე}|{ექვსი საათში};{ექვსის საათი};{ექვს საათს}|{-ზე}
+sec|İyi bir trajikomik tutanakta anlatıcı ne yapmaz?|gülmez, açıklamaz|kanıt göstermez;tanık yazmaz;saat vermez|ciddiyet
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özetteki sözleri önce içtenlikle, sonra alayla söyle. Hangisi iki sese de uyuyor?
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Meğer kazanmış;{თურმე მოუგია}|Güya;{ვითომ}|Annene benziyorsun;{დედას ჰგავხარ}|Adı unuttum;{სახელი დამავიწყდა}|Alay etme;{ნუ დასცინი}|Buyurun, oturun;{დაბრძანდით}|Bize yeter;{გვეყოფა}
+anlat: Çeviri tuzağı: “Acımak” Gürcücede üçe ayrılır. Canın yanınca {მეტკინა}: {ხელი მეტკინა.} Birine acıyınca {შემეცოდა}: {კნუტი შემეცოდა.} Dil yanınca: biberli yemek {ცხარე}, kahve ya da ilaç {მწარე}. Elin, kalbin ve dilin ayrı ayrı acır.
+yanlis: “Kediye acıdım.” = {კატა მეტკინა.}|“Kediye acıdım.” = {კატა შემეცოდა.}|duygudaşlık
+orn: ხელი მეტკინა. = Elim acıdı.
+orn: კნუტი შემეცოდა და სახლში წამოვიყვანე. = Yavru kediye acıdım ve eve getirdim.
+orn: ეს სოუსი ძალიან ცხარეა. = Bu sos çok acı.
+soz: მეტკინა = canım yandı, acıdı
+soz: შემეცოდა = ona acıdım
+soz: ცხარე = acı (biberli)
+soz: მწარე = acı (kahve, ilaç)
+soz: კნუტი = yavru kedi
+oku: სავსე დარბაზი = Dolu salon
+oku: პატარა თეატრში იმ საღამოს ერთი მაყურებელი მოვიდა. = Küçük tiyatroya o akşam tek bir izleyici geldi.
+oku: მსახიობებმა ფარდიდან გაიხედეს: „დავიწყოთ?“ = Oyuncular perdenin arasından baktı: “Başlayalım mı?”
+oku: „რა თქმა უნდა,“ თქვა რეჟისორმა. „დარბაზი სავსეა, უბრალოდ ძალიან ფართოა.“ = “Elbette,” dedi yönetmen. “Salon dolu, yalnızca çok geniş.”
+oku: ისინი ისე თამაშობდნენ, თითქოს ასი კაცი მჯდარიყო. = Yüz kişi oturuyormuş gibi oynadılar.
+oku: მაყურებელი იცინოდა, სადაც საჭირო იყო, და ტიროდა, სადაც საჭირო იყო. = İzleyici gereken yerde güldü, gereken yerde ağladı.
+oku: ბოლოს ადგა და ისე ძლიერად დაუკრა ტაში, რომ ფარდა შეირხა. = Sonunda ayağa kalktı ve öyle güçlü alkışladı ki perde kıpırdadı.
+oku: „ვინ ბრძანდებით?“ ჰკითხა რეჟისორმა. = “Kimsiniz efendim?” diye sordu yönetmen.
+oku: „დარაჯი,“ უპასუხა მან. „კარი უნდა დამეკეტა, მაგრამ მეგონა, რომ ხალხი იყო.“ = “Bekçi,” diye yanıtladı. “Kapıyı kilitlemem gerekiyordu ama içeride kalabalık var sandım.”
+soz: მაყურებელი = izleyici, seyirci
+soz: სავსე = dolu
+soz: ფართო = geniş
+soz: ტაში დაუკრა = alkışladı
+soz: რა თქმა უნდა = elbette
+soz: შეირხა = kıpırdadı
+anlat: Bekçinin son sözü bir övgüdür: Oyuncular boş salonu öyle doldurmuş ki o da kalabalık var sanmış. Gülünç durum, en güzel alkışa dönüşür.
+anlat: Yazma görevi: Boş bir yerin “dolu” sayıldığı bir öykü yaz (sınıf, otobüs, düğün …). On–on iki Gürcüce cümle; bir {თითქოს ... -იყო}, bir saygı fiili ({ბრძანდებით, მიირთვით}) kullan. Acı ile gülüş aynı cümlede buluşsun.
+[dene]
+sec|Salonu “dolu” yapan nedir?|oyuncuların inancı|bilet sayısı;yüksek ses;geniş perde|{თითქოს ასი კაცი}
+sec|“Yavru kediye acıdım.”|{კნუტი შემეცოდა.}|{კნუტი მეტკინა.};{კნუტი ცხარეა.};{კნუტი დამავიწყდა.}|duygudaşlık
+sirala|“Bu sos çok acı.”|{ეს სოუსი ძალიან ცხარეა.}|{მეტკინა}|biberli: {ცხარე}
+yaz|“İzleyici” sözcüğünü Gürcüce yaz.|{მაყურებელი}||{მა-ყურებ-ელი}
+dinle|{ვინ ბრძანდებით?}|Kimsiniz efendim?|Ne buyurdunuz?;Nerede oturuyorsunuz?;Kim geliyor?|saygı
+[test]
+esle|“Acı”yı eşleştir.|elin acıması={მეტკინა};birine acımak={შემეცოდა};biberin acısı={ცხარე};ilacın acısı={მწარე}||Dört acı
+sec|Bekçi kapıyı neden kilitlemedi?|İçeride kalabalık var sandı.|Anahtarı yoktu.;Oyuncuydu.;Uyuyakaldı.|{მეგონა}
+sirala|“Salon dolu ve geniş.”|{დარბაზი სავსეა და ფართოა.}|{ცარიელი}|{სავსე}
+dinle|{რა თქმა უნდა!}|Elbette!|Ne dedin?;Ne istiyorsun?;Söyleme!|{რა თქმა უნდა}
+sec|Yönetmenin “yalnızca çok geniş” sözü nedir?|boşluğu nazikçe adlandırmak|ölçü bilgisi;şikâyet;yalan ifade|yüksek söz, küçük nesne
+yaz|“Dolu” sözcüğünü Gürcüce yaz.|{სავსე}||{სავს-ე}
+sec|{თითქოს ასი კაცი ___.}|{მჯდარიყო}|{ზის};{იჯდება};{დაჯექი}|sanki oturuyormuş gibi
+sec|“Elim acıdı.”|{ხელი მეტკინა.}|{ხელი შემეცოდა.};{ხელი მწარეა.};{ხელს მეტკინა.}|{მ-}
+
+@@
+sec|{თურმე რა ძლიერი ___!} (sen)|{ყოფილხარ}|{იყავი ხარ};{ყოფილა};{იქნები}|“-mışsın”
+esle|Sözcüğü anlamıyla eşleştir.|{თერძი}=terzi;{მზარეული}=aşçı;{მოწმე}=tanık;{თარჯიმანი}=çevirmen||Kişiler
+sirala|“Bileti önceden al sen.”|{შენ ბილეთი წინასწარ იყიდე.}|{იყიდა}|{წინასწარ}
+dinle|{მობრძანდით, კარი ღიაა!}|Buyurun, kapı açık!|Durun, kapı kapalı!;Kapıyı açın!;Buyurun, oturun!|{მობრძანდით}
+sec|{სახელი ___.} (unuttum)|{დამავიწყდა}|{დაავიწყდა};{დაგავიწყდა};{დავავიწყდი}|{მ-}

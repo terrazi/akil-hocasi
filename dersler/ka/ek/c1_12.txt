@@ -1,0 +1,299 @@
+@ 1
+tablo: Uzunu ve kısası|Uzun;Kısa|{ღამე იყო და სიჩუმე იყო.};{ღამე. სიჩუმე.}|{ის მოვიდა და დაჯდა.};{მოვიდა. დაჯდა.}|{ის მარტო ვახშმობდა.};{ერთი თეფში.}
+tablo: Ne atılır, ne kalır?|Öğe;Karar|{არის, იყო};atılır|{და};çoğu kez atılır|bilinen kişi;atılır, fiilde zaten var|okurun bulamayacağı bilgi;kalır
+anlat: Telgrafta her sözcük paradır. Gişedeki memur ülkenin en iyi editörü olabilir:
+kon: კაცი: მინდა დავწერო: „ძვირფასო დედა, მშვიდობით ჩამოვედი და ძალიან მენატრები.“ = Şunu yazmak istiyorum: “Sevgili anne, sağ salim geldim ve seni çok özlüyorum.”
+kon: მოხელე: შვიდი სიტყვა. თითო ლარი. = Yedi sözcük. Tanesi bir lari.
+kon: კაცი: ძვირია. „ჩამოვედი. მენატრები.“ = Pahalı. “Geldim. Seni özlüyorum.”
+kon: მოხელე: ორი. კიდევ შეიძლება. = İki. Daha da olur.
+kon: კაცი: რომელი წავშალო? = Hangisini sileyim?
+kon: მოხელე: დედას „ჩამოვედი“ ჰყოფნის. = Anneye “geldim” yeter.
+kon: კაცი: და „მენატრები“? = Ya “seni özlüyorum”?
+kon: მოხელე: ეგ უფასოა. ყოველ წერილს თვითონ მიჰყვება. = O bedava. Her mektuba kendiliğinden eklenir.
+anlat: Memurun dersi: En önemli duygu, yazılmadığında bile okunuyorsa silinebilir. Okunmuyorsa bir lariye kıy.
+yanlis: {მე ჩამოვედი მე.}|{ჩამოვედი.}|kişi zaten fiilde
+yanlis: {დედა ერთი სიტყვა ჰყოფნის.}|{დედას ერთი სიტყვა ჰყოფნის.}|kime yeter: {-ს}
+soz: დეპეშა = telgraf
+soz: მოხელე = memur
+soz: მშვიდობით = sağ salim; hoşça kal
+soz: თითო = birer, tanesi
+soz: ძვირია = pahalı
+soz: უფასო = ücretsiz, bedava
+soz: ჰყოფნის = (ona) yetiyor
+soz: ჩამოვედი = geldim, vardım
+orn: შესვლა უფასოა. = Giriş ücretsiz.
+orn: მშვიდობით ჩამოხვედი? = Sağ salim vardın mı?
+orn: ერთი პური გვყოფნის. = Bir ekmek bize yetiyor.
+[dene]
+sec|Memura göre “seni özlüyorum” neden silinebilir?|Mektubun kendisi zaten onu söyler.|Yanlış yazılmıştır.;Anne okuyamaz.;Çok uzundur.|{უფასოა}
+sec|Telgraf en sonunda kaç sözcük olur?|bir|iki;üç;yedi|{ჩამოვედი}
+[test]
+sirala|“Bir ekmek bize yetiyor.”|{ერთი პური გვყოფნის.}|{მყოფნის}|{გვ-}: bize
+esle|Uzununu kısasıyla eşleştir.|{ის მარტო ვახშმობდა}={ერთი თეფში};{ღამე იყო}={ღამე};{ის მოვიდა}={მოვიდა};{ყველა წავიდა}={ცარიელი ოთახი}||Kısaltma
+sec|{დედა___ ერთი სიტყვა ჰყოფნის.}|{ს}|{მ};{ით};{ზე}|kime
+
+@ 2
+tablo: Pencerenin üç kuralı|Kural;Ne demek?|{გვიან შედი};olay sürerken başla|{ადრე გადი};bitmeden bırak|{ერთი დეტალი};tek ama özel
+tablo: Genel uyutur, özel uyandırır|Genel;Özel|{ღარიბი კაცი};{კაცი, რომელიც ერთ ჩაის ორჯერ ადუღებს}|{მარტოსული ქალი};{ქალი, რომელიც რადიოს პასუხობს}|{ძველი სახლი};{სახლი, რომლის კარიც აღარ იკეტება}
+anlat: Bir gar, bir kadın, iki bilet. Yedi satırlık minyatür (bu ders için yazıldı):
+oku: სადგური. ექვსს ხუთი წუთი აკლია. = Gar. Altıya beş var.
+oku: ქალი. ორი ბილეთი. = Bir kadın. İki bilet.
+oku: საათს უყურებს. კარს უყურებს. ისევ საათს. = Saate bakıyor. Kapıya bakıyor. Yine saate.
+oku: კონდუქტორი: „მობრძანდებით?“ = Kondüktör: “Geliyor musunuz?”
+oku: ქალი ერთ ბილეთს ჩანთაში დებს. მეორეს კონდუქტორს აძლევს. ადის. = Kadın biletlerden birini çantasına koyuyor. Ötekini kondüktöre veriyor. Biniyor.
+oku: ექვსი საათი. ცარიელი ბაქანი. = Saat altı. Boş peron.
+oku: სირბილის ხმა. = Bir koşu sesi.
+anlat: Son satır kapıyı aralar: Kim koşuyor? Yetişti mi? Yazar bileti (umudu) çantada, sesi peronda bırakır ve çıkar.
+yanlis: {ბაქანში ველოდები.}|{ბაქანზე ველოდები.}|peronda: {-ზე}
+yanlis: {ექვსი ხუთი წუთი აკლია.}|{ექვსს ხუთი წუთი აკლია.}|kaça var: {-ს}
+soz: სადგური = gar, istasyon
+soz: ბაქანი = peron
+soz: კონდუქტორი = kondüktör
+soz: აკლია = eksik; (saate) var
+soz: ადუღებს = kaynatıyor
+soz: ადის = çıkıyor, biniyor
+soz: მარტოსული = yapayalnız
+orn: რვას ათი წუთი აკლია. = Sekize on var.
+orn: დედა წყალს ადუღებს. = Annem su kaynatıyor.
+orn: ბაქანზე ხუთი კაცი იდგა. = Peronda beş kişi duruyordu.
+[dene]
+sec|Kadın ikinci bileti neden atmaz, çantasına koyar?|Umudu tümüyle bırakmaz.|Parasını geri alacaktır.;Yanlış bilettir.;Kondüktör ister.|{ჩანთაში დებს}
+sec|Hangisi özel ayrıntıdır?|{ქალი, რომელიც რადიოს პასუხობს}|{კარგი ქალი};{ძველი სახლი};{ლამაზი დღე}|uyandırır
+[test]
+sirala|“Sekize on dakika var.”|{რვას ათი წუთი აკლია.}|{რვა}|{-ს აკლია}
+esle|Kuralı örneğiyle eşleştir.|geç gir={ექვსს ხუთი წუთი აკლია};erken çık={სირბილის ხმა};tek ayrıntı={ორი ბილეთი};sessizlik={ცარიელი ბაქანი}||Minyatür
+sec|Öykü neden {„სირბილის ხმა“} ile biter?|Sonu okura bırakmak için|Tren kaza yaptığı için;Spor anlatmak için;Kadın geri döndüğü için|aralık kapı
+
+@ 3
+tablo: {-იანი}: -lı|Ad;-lı|{ჟანგი};{ჟანგიანი}|{მტვერი};{მტვრიანი}|{ხავსი};{ხავსიანი}|{ნისლი};{ნისლიანი}
+tablo: İz okuma|İz;Olası öykü|{ბზარი};bir şey düştü|{მტვერი};çoktandır kimse gelmedi|{ნაფეხურები};biri geldi ya da kaçtı|{ჟანგი};yıllar geçti
+anlat: İki çocuk terk edilmiş değirmende iz sürüyor. En ürkütücü iz ses çıkarıyor:
+kon: გიო: აქ ასი წელია არავინ ყოფილა. = Buraya yüz yıldır kimse gelmemiş.
+kon: ანი: მაშინ ეს ნაფეხურები ვისია? = O zaman bu ayak izleri kimin?
+kon: გიო: ... ჩემი. = ... Benim.
+kon: ანი: შიგნიდან გარეთ მიდიან. = İçeriden dışarı gidiyorlar.
+kon: გიო: გუშინაც აქ ვიყავი. = Dün de buradaydım.
+kon: ანი: და რატომ გაიქეცი? = Peki neden kaçtın?
+kon: გიო: ვიღაცამ სახელით დამიძახა! = Biri beni adımla çağırdı!
+kon: ანი: შენ რა დაიყვირე? = Sen ne bağırmıştın?
+kon: გიო: ... ჩემი სახელი. = ... Kendi adımı.
+kon: ანი: გაიცანი: ეს ექოა. = Tanış: Bu, yankı.
+yanlis: {ჟანგური გასაღები}|{ჟანგიანი გასაღები}|-lı: {-იანი}
+yanlis: {აქ არავინ იყო ყოფილა.}|{აქ არავინ ყოფილა.}|tek fiil yeter
+soz: ნაფეხური = ayak izi
+soz: გაიქეცი = kaçtın, koştun
+soz: დაიყვირე = bağırdın
+soz: მტვრიანი = tozlu
+soz: ხავსიანი = yosunlu
+soz: ნისლიანი = sisli
+soz: შიგნიდან = içeriden
+soz: გარეთ = dışarı, dışarıda
+orn: თოვლში ნაფეხურები ჩანს. = Karda ayak izleri görünüyor.
+orn: თაროზე მტვრიანი წიგნები დევს. = Rafta tozlu kitaplar duruyor.
+orn: ნუ ყვირი! = Bağırma!
+[dene]
+sec|Gioʼyu adıyla çağıran kimdi?|yankı|Ani;değirmenci;hayalet|{ექო}
+sec|“Sisli bir sabah”|{ნისლიანი დილა}|{ნისლური დილა};{უნისლო დილა};{ნისლი დილა}|{-იანი}
+[test]
+esle|Adı -lı biçimiyle eşleştir.|{ჟანგი}={ჟანგიანი};{მტვერი}={მტვრიანი};{ხავსი}={ხავსიანი};{ნისლი}={ნისლიანი}||{-იანი}
+sirala|“Karda ayak izleri görünüyor.”|{თოვლში ნაფეხურები ჩანს.}|{ხედავს}|{ჩანს}
+dinle|{ნუ ყვირი!}|Bağırma!|Ağlama!;Kaçma!;Korkma!|{ყვირი}
+
+@ 4
+tablo: İyi editörün üç cümlesi|Cümle;İşi|{წაშალე, რადგან ...};gerekçe verir|{ეს დავკარგეთ.};uyarır|{აღარ შეეხო.};durdurur
+tablo: Datoʼnun öyküsü eriyor|Tur;Kalan|birinci;{ფეხსაცმელი დახეული იყო. წვიმდა.}|ikinci;{დახეული ფეხსაცმელი. წვიმა.}|üçüncü;{დახეული ფეხსაცმელი. წვიმა. ბიჭი უსტვენს.}
+anlat: Üçüncü turda öykü uzadı ve iyileşti. Kısalık sözcük saymak değildir; boşa giden sözcük bırakmamaktır.
+anlat: Kulübün son turu: üç sözcükle bir ömür.
+kon: ანა: შემდეგი რაუნდი: მოთხრობა სამ სიტყვაში. = Sonraki tur: üç sözcükte bir öykü.
+kon: დათო: „ორი ჩაი, გთხოვთ.“ = “İki çay, lütfen.”
+kon: ზურა: ეს კაფეა, მოთხრობა კი არა. = Bu kafe, öykü değil.
+kon: ანა: მოიცადე. გუშინ რამდენი შეუკვეთა? = Dur. Dün kaç tane söylemişti?
+kon: დათო: ერთი. ოცი წელი – ერთი. = Bir. Yirmi yıl boyunca bir.
+kon: ზურა: ... ვინ მოვიდა? = ... Kim geldi?
+kon: დათო: არ ვიტყვი. სიტყვები გამითავდა. = Söylemem. Sözcüklerim bitti.
+yanlis: {სამ სიტყვებში}|{სამ სიტყვაში}|sayıdan sonra tekil
+yanlis: {სიტყვები მე გათავდა.}|{სიტყვები გამითავდა.}|“bende bitti”: {გა-მ-ი-}
+soz: რაუნდი = tur
+soz: შეუკვეთა = sipariş etti, söyledi (kafede)
+soz: მოიცადე = bekle, dur
+soz: რამდენი = kaç
+soz: გამითავდა = (bendeki) bitti
+soz: ვიტყვი = söylerim, söyleyeceğim
+soz: შევუკვეთე = sipariş ettim
+orn: ორი ყავა შევუკვეთე. = İki kahve söyledim.
+orn: ფული გამითავდა. = Param bitti.
+orn: ცოტა მოიცადე. = Biraz bekle.
+[dene]
+sec|{„ორი ჩაი, გთხოვთ.“} neden bir öyküdür?|Bir gün önce yalnız bir çaydı.|Çay pahalıdır.;Kafe yenidir.;Dato susamıştır.|önce olan yazılmaz
+sec|“Param bitti.”|{ფული გამითავდა.}|{ფული გაუთავდა.};{ფულმა გამითავდა.};{ფული ვათავებ.}|{-მ-}
+[test]
+sirala|“Dün iki kahve söyledim.”|{გუშინ ორი ყავა შევუკვეთე.}|{ყავები}|sayıdan sonra tekil
+sec|İyi editörün en zor cümlesi hangisidir?|{აღარ შეეხო.}|{წაშალე.};{დაწერე.};{წაიკითხე.}|durmayı bilmek
+dinle|{არ ვიტყვი.}|Söylemem.|Bilmem.;Gelmem.;Beklemem.|{ვიტყვი}
+
+@ 5
+tablo: Sayılar ne söyler?|Sayı;Anlam|{ერთი კედელი};kalan|{სამი წევს};yitirilen|{ორი ჩრდილი};birlikte olanlar
+tablo: Karşıt hareketler|Hareket;Karşıtı|{აღებს};{კეტავს}|{სწევს};{უშვებს}|{შემოდის};{გადის}|{მაღლა};{დაბლა}
+anlat: Yirmi yıl sonra aynı anahtar. Öykünün devamı yine parça parça (bu ders için yazıldı):
+oku: ოცი წლის შემდეგ. ქალაქი. პატარა ბინა. = Yirmi yıl sonra. Kent. Küçük bir daire.
+oku: კედელზე ლურსმანი. ლურსმანზე გასაღები. = Duvarda bir çivi. Çivide anahtar.
+oku: სტუმარი: „რას აღებს?“ = Konuk: “Neyi açıyor?”
+oku: კაცი იღიმის. თითით ჰაერში კარს ხაზავს. = Adam gülümsüyor. Parmağıyla havaya bir kapı çiziyor.
+oku: სტუმარი იცინის და პირდაპირ გადის. = Konuk gülüyor ve dümdüz geçiyor.
+oku: „ზღურბლი,“ ამბობს კაცი ჩუმად. = “Eşik,” diyor adam alçak sesle.
+oku: პატარა გოგონა ოთახში შემოდის. ფეხს მაღლა სწევს. = Küçük bir kız odaya giriyor. Ayağını yukarı kaldırıyor.
+anlat: Konuk oyunu görür, kız eşiği görür. Aradaki fark tek bir harekettir. Miras bazen bir ayak hareketidir.
+yanlis: {კედელში საათი კიდია.}|{კედელზე საათი კიდია.}|duvarda: {-ზე}
+yanlis: {ფეხს მაღალი სწევს.}|{ფეხს მაღლა სწევს.}|yön: {მაღლა}, sıfat: {მაღალი}
+soz: ბინა = daire (konut)
+soz: ლურსმანი = çivi
+soz: პირდაპირ = dümdüz, doğrudan
+soz: გოგონა = küçük kız
+soz: კეტავს = kilitliyor
+soz: უშვებს = bırakıyor
+soz: მაღლა = yukarı
+soz: დაბლა = aşağı
+orn: კედელზე საათი კიდია. = Duvarda saat asılı.
+orn: პირდაპირ წადი, მერე მარჯვნივ. = Düz git, sonra sağa.
+orn: კარს ვინ კეტავს? = Kapıyı kim kilitliyor?
+[dene]
+sec|Küçük kız eşiği nereden biliyor?|Oyun ona da geçmiş.|Eşik gerçekten var.;Konuk söyledi.;Duvarda yazılı.|miras
+sec|{მაღლა} ile {მაღალი} farkı nedir?|biri yön, öteki sıfat|ikisi aynı;biri eski, öteki yeni;biri çoğul|{მაღლა სწევს}
+[test]
+esle|Hareketi karşıtıyla eşleştir.|{აღებს}={კეტავს};{სწევს}={უშვებს};{შემოდის}={გადის};{მაღლა}={დაბლა}||Karşıtlar
+sirala|“Duvarda büyük bir saat asılı.”|{კედელზე დიდი საათი კიდია.}|{დევს}|asılı: {კიდია}
+sec|Konuğun {პირდაპირ} geçmesi neyi gösterir?|Eşiği görmediğini|Acelesi olduğunu;Evi bildiğini;Kapının kapalı olduğunu|dümdüz
+
+@ 6
+tablo: Az sözle çok, üç sanatta|Araç;Nasıl susar?|{ფუნჯი};renk noktasıyla|{კალამი};fiilsiz cümleyle|{კამერა};sessiz hareketle
+tablo: Söz yerine hareket|Söylenecek söz;Görünen|“Özür dilerim.”;kapalı şemsiyeyle yağmurda durmak|“Seni bekledim.”;soğumuş iki çay|“Gidiyorum.”;kapının yanındaki bavul
+kultur: Gürcü sinemasında Miheil Kobahidze, Lortkipanidzeʼnin minyatürde yaptığını kamerayla yaptı: 1960ʼlarda çektiği kısa filmlerde kimse konuşmaz. {„ქორწილი“} (Düğün, 1964) Oberhausenʼda, {„ქოლგა“} (Şemsiye) 1967ʼde Krakovʼda büyük ödülü aldı. “Şemsiye”de demiryolunun kıyısında yaşayan iki sevgilinin yaşamına bir gün uçan bir şemsiye karışır. Film yaklaşık yirmi dakikadır; altyazıya gerek yoktur.
+anlat: Bir okul kulübü kendi sessiz filmini çekiyor (konuşma bu ders için yazıldı):
+kon: ლალი: ჩვენს ფილმში სიტყვა არ იქნება. = Filmimizde söz olmayacak.
+kon: ბექა: მაშინ ბოდიში როგორ მოვიხადო? = O zaman nasıl özür dileyeyim?
+kon: ლალი: ქოლგა გაუწოდე. = Şemsiyeyi uzat.
+kon: ბექა: და თუ არ აიღო? = Ya almazsa?
+kon: ლალი: მაშინ შენც დასველდი. = O zaman sen de ıslan.
+kon: ბექა: ქოლგა ხელში მაქვს და ვსველდები? = Şemsiye elimde ve ıslanıyor muyum?
+kon: ლალი: ეგ არის ბოდიში. = İşte özür bu.
+yanlis: {მან არც ერთი სიტყვა თქვა.}|{მან არც ერთი სიტყვა არ თქვა.}|{არც ერთი} + {არ}
+yanlis: {ბოდიშს ვაკეთებ.}|{ბოდიშს ვიხდი.}|özür dilemek: {ბოდიშს იხდის}
+soz: ქოლგა = şemsiye|foto/2602
+soz: ფილმი = film
+soz: კამერა = kamera
+soz: ქორწილი = düğün
+soz: გაუწოდე = ona uzat
+soz: დასველდი = ıslan; ıslandın
+soz: ბოდიშს ვიხდი = özür dilerim
+soz: არც ერთი = hiçbiri, tek bir
+orn: ქოლგა წაიღე, წვიმს. = Şemsiye al, yağmur yağıyor.
+orn: წვიმაში დავსველდი. = Yağmurda ıslandım.
+orn: მან ხელი გამომიწოდა. = Bana elini uzattı.
+[dene]
+sec|Kobahidzeʼnin kısa filmlerinin ortak özelliği nedir?|Konuşma yoktur.|Renklidir.;Çok uzundur.;Hepsi kent belgeselidir.|sessiz hareket
+sec|Sahnede özür neyle söylenir?|şemsiye kapalıyken ıslanmakla|yüksek sesle;mektupla;çiçekle|{შენც დასველდი}
+[test]
+sirala|“Şemsiyeyi al, yağmur yağıyor.”|{ქოლგა წაიღე, წვიმს.}|{წაიყვანე}|cansız: {წაიღე}
+sec|“Özür dilerim.”|{ბოდიშს ვიხდი.}|{ბოდიშს ვაკეთებ.};{ბოდიში მაქვს.};{ბოდიშს ვამბობს.}|{იხდის}
+esle|Aracı susma biçimiyle eşleştir.|{ფუნჯი}=renk noktası;{კალამი}=fiilsiz cümle;{კამერა}=sessiz hareket;{პაუზა}=sessizlik||Üç sanat
+
+@ 7|Konuşma|Otuz saniyelik eşya
+anlat: Bir sahne, bir masa, bir kum saati. Herkes yanında getirdiği bir eşyayı otuz saniyede anlatıyor. Kim fazla konuştu, kim tam yerinde durdu?
+kon: წამყვანი: ყველას ერთი ნივთი აქვს და ოცდაათი წამი. დაიწყეთ! = Herkesin bir eşyası ve otuz saniyesi var. Başlayın!
+kon: თეა: ღილი. პალტო აღარ არის. ღილი არის. = Düğme. Palto artık yok. Düğme var.
+kon: წამყვანი: დრო კიდევ გაქვთ. = Daha zamanınız var.
+kon: თეა: მეტი არ მჭირდება. = Fazlasına gereksinimim yok.
+kon: გია: ბურთი. დაშვებული. მე შორს ვცხოვრობ, ჩემი ძმა – აქ. დღეს ჩამოვედი. ტუმბო მაქვს. = Top. Sönmüş. Ben uzakta yaşıyorum, kardeşim burada. Bugün geldim. Pompam var.
+kon: ქალბატონი მზია: ჭიქა. ორი იყო. მეორე მეზობელმა ისესხა. = Bardak. İki taneydi. Ötekini komşum ödünç aldı.
+kon: წამყვანი: როდის? = Ne zaman?
+kon: ქალბატონი მზია: ოცდაათი წლის წინ. მას მერე ყოველ კვირას მოდის და ბოდიშს იხდის. = Otuz yıl önce. O günden beri her hafta gelir, özür diler.
+kon: წამყვანი: ... გატყდა? = ... Kırıldı mı?
+kon: ქალბატონი მზია: არ მიკითხავს. ჩაი ცივდება ხოლმე. = Sormadım. Çay soğuyor hep.
+soz: ნივთი = eşya
+soz: ღილი = düğme
+soz: დაშვებული = inmiş, sönmüş
+soz: ტუმბო = pompa
+soz: ისესხა = ödünç aldı
+soz: ცივდება = soğuyor
+soz: მჭირდება = bana gerek
+soz: მოკლედ = kısaca, kısacası
+tablo: Otuz saniyenin planı|Adım;Kalıp|nesne;{ეს ღილია.}|eksik olan;{პალტო აღარ არის.}|şimdi;{დღეს ჩამოვედი.}|sus;{...}
+tablo: Kısaltan sözler|Söz;Türkçe|{მოკლედ};kısacası|{ერთი სიტყვით};tek sözcükle|{მეტს არ ვიტყვი};fazlasını söylemem
+anlat: Mzia Hanımʼın son cümlesine bak: Bardağın kırık olduğunu biliyor ve sormuyor; çünkü sorarsa komşu artık gelmeyebilir. Bunların hiçbirini söylemez.
+yanlis: {მეტი არ მჭირს.}|{მეტი არ მჭირდება.}|{მჭირს}: hastalığım, derdim var
+yanlis: {მეზობელი ჭიქა ისესხა.}|{მეზობელმა ჭიქა ისესხა.}|geçmişte yapan {-მა}
+orn: რა გჭირს? = Neyin var?
+orn: წიგნი მეგობრისგან ვისესხე. = Kitabı arkadaşımdan ödünç aldım.
+orn: მოკლედ, აღარ მოვდივარ. = Kısacası artık gelmiyorum.
+anlat: Şimdi sen konuş: Evinden bir eşya seç. Dört adım, otuz saniye. Duyguyu adlandırma; süre artarsa uzatma, sus. Dinleyenlere sor: Ne söylemediğimi duydunuz?
+[dene]
+sec|Mzia Hanım bardağı neden sormuyor?|Komşunun ziyaretleri bitmesin diye|Bardak ucuz olduğu için;Komşudan korktuğu için;Unuttuğu için|{ჩაი ცივდება}
+sec|“Neyin var?” (hasta görünen birine)|{რა გჭირს?}|{რა გჭირდება?};{რა გაქვს ხელში?};{რა გქვია?}|{მჭირს}
+dinle|{მოკლედ, აღარ მოვდივარ.}|Kısacası artık gelmiyorum.|Kısa boyluyum, gelmem.;Yakında geliyorum.;Artık bilmiyorum.|{მოკლედ}
+sirala|“Kitabı arkadaşımdan ödünç aldım.”|{წიგნი მეგობრისგან ვისესხე.}|{მეგობარს}|{-ისგან}
+yaz|“Düğme” sözcüğünü Gürcüce yaz.|{ღილი}||{ღილ-ი}
+[test]
+esle|Eşyayı eksik olanla eşleştir.|{ღილი}=palto;{ბურთი}=kardeş;{ჭიქა}=öteki bardak;{გასაღები}=kapı||Eksik olan
+sec|Giaʼnın pompası ne söylemeden anlatır?|Yeniden oynamak istediğini|Araba tamir ettiğini;Topu satacağını;Kardeşine kızdığını|{დღეს ჩამოვედი}
+sirala|“Fazlasına gereksinimim yok benim.”|{მე მეტი არ მჭირდება.}|{მჭირს}|{მჭირდება}
+dinle|{რა გჭირს?}|Neyin var?|Neye gereksinimin var?;Nereye gidiyorsun?;Kim o?|{გჭირს}
+yaz|“Eşya, nesne” sözcüğünü Gürcüce yaz.|{ნივთი}||{ნივთ-ი}
+sec|“Tek sözcükle”|{ერთი სიტყვით}|{ერთი სიტყვა};{ერთ სიტყვას};{ერთი სიტყვიდან}|{-ით}
+sec|{___ წიგნი ისესხა.} (komşu)|{მეზობელმა}|{მეზობელი};{მეზობელს};{მეზობლის}|{-მა}
+sec|Süren artarsa ne yaparsın?|Susarım.|Açıklarım.;Baştan başlarım.;Özür dilerim.|az sözle çok
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özetteki kalıpların her birinden tek satırlık bir öykü çıkar: En az bir şey söylenmemiş kalsın.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Sekize on var;{რვას ათი წუთი აკლია}|Paslı;{ჟანგიანი}|Param bitti;{ფული გამითავდა}|Düz git;{პირდაპირ წადი}|Özür dilerim;{ბოდიშს ვიხდი}|Kısacası;{მოკლედ}|Fazlası gerekmez;{მეტი არ მჭირდება}
+anlat: Çeviri tuzağı: “Kısa” Gürcücede neyin kısa olduğuna bakar. Yol, kalem, öykü {მოკლე}; insan {დაბალი}; süre, ömür, yağmur {ხანმოკლე}. Karşıtları da ayrılır: {გრძელი} (uzun yol), {მაღალი} (uzun boylu), {ხანგრძლივი} (uzun süren).
+yanlis: “Kardeşim kısa boylu.” = {ჩემი ძმა მოკლეა.}|“Kardeşim kısa boylu.” = {ჩემი ძმა დაბალია.}|insan: {დაბალი}
+orn: ეს გზა უფრო მოკლეა. = Bu yol daha kısa.
+orn: ბაბუა დაბალი იყო, ქუდი კი მაღალი. = Dedem kısaydı, şapkası ise yüksek.
+orn: ხანმოკლე წვიმა იყო. = Kısa süreli bir yağmurdu.
+soz: დაბალი = kısa boylu, alçak
+soz: ხანმოკლე = kısa süreli
+soz: ხანგრძლივი = uzun süren
+soz: მოკლე = kısa
+oku: კიბე = Merdiven
+oku: ხუთი სართული. ოთხმოცდაათი საფეხური. ლიფტი არ არის. = Beş kat. Doksan basamak. Asansör yok.
+oku: დილა. მოხუცი ჩამოდის. პური. = Sabah. Yaşlı adam iniyor. Ekmek.
+oku: საღამო. ადის. მესამე სართულზე ჩერდება. ისვენებს. = Akşam. Çıkıyor. Üçüncü katta duruyor. Dinleniyor.
+oku: ერთ დღეს იქ სკამი დგას. ვისი? არავინ იცის. = Bir gün orada bir sandalye duruyor. Kimin? Kimse bilmiyor.
+oku: მეორე დღეს სკამზე ბალიში. მესამე დღეს გაზეთი. = Ertesi gün sandalyede bir yastık. Üçüncü gün gazete.
+oku: ზამთარი. სკამი. თბილი ჩაი. ორთქლი. = Kış. Sandalye. Sıcak çay. Buğu.
+oku: მოხუცი სვამს. მოპირდაპირე კარს უყურებს. კარი ოდნავ ღიაა. = Yaşlı adam içiyor. Karşıdaki kapıya bakıyor. Kapı hafif aralık.
+oku: „მადლობა,“ ეუბნება კარს. = “Teşekkür ederim,” diyor kapıya.
+oku: კარი ჩუმად იხურება. = Kapı sessizce kapanıyor.
+soz: სართული = kat
+soz: საფეხური = basamak
+soz: ლიფტი = asansör
+soz: ჩერდება = duruyor
+soz: ისვენებს = dinleniyor
+soz: ბალიში = yastık
+soz: ორთქლი = buhar, buğu
+soz: მოპირდაპირე = karşıdaki
+soz: იხურება = kapanıyor
+anlat: İyiliği yapan hiç görünmez; yalnız kapısı görünür. Öyküde “iyi, yalnız, yardım” sözcükleri yoktur. Sandalye, yastık, gazete, çay: Dört nesne yeter.
+anlat: Yazma görevi: Görünmeyen birinin iyiliğini nesnelerle anlat. En çok on iki kısa Gürcüce cümle; yarısı fiilsiz olsun. İyilik eden kişinin adı, yüzü, sesi yasak.
+[dene]
+sec|Sandalyeyi kim koymuş olabilir?|kapısı aralık duran komşu|yaşlı adam;postacı;kapıcı|{მადლობა}
+sec|“Kardeşim kısa boylu.”|{ჩემი ძმა დაბალია.}|{ჩემი ძმა მოკლეა.};{ჩემი ძმა ხანმოკლეა.};{ჩემი ძმა ცოტაა.}|insan
+sirala|“Kısa süreli bir yağmurdu.”|{ხანმოკლე წვიმა იყო.}|{დაბალი}|süre
+yaz|“Asansör” sözcüğünü Gürcüce yaz.|{ლიფტი}||{ლიფტ-ი}
+dinle|{კარი ჩუმად იხურება.}|Kapı sessizce kapanıyor.|Kapı gıcırdıyor.;Kapı ardına kadar açık.;Kapıyı kim çalıyor?|{იხურება}
+[test]
+esle|“Kısa”yı eşleştir.|yol={მოკლე};insan={დაბალი};yağmur={ხანმოკლე};sözle={მოკლედ}||Dört kısa
+esle|Karşıtları eşleştir.|{მოკლე}={გრძელი};{დაბალი}={მაღალი};{ხანმოკლე}={ხანგრძლივი};{სავსე}={ცარიელი}||Uzun – kısa
+sec|Yaşlı adam neden kapıya teşekkür eder?|İyilik edenin görünmek istemediğini anlar.|Kapıyla konuşmayı sever.;Gözleri görmez.;Kapı çok güzeldir.|saygı
+sirala|“Yaşlı adam üçüncü katta dinleniyor.”|{მოხუცი მესამე სართულზე ისვენებს.}|{სართულში}|katta: {-ზე}
+dinle|{ლიფტი არ არის.}|Asansör yok.|Asansör bozuk.;Asansör geldi.;Asansöre binme.|{არ არის}
+yaz|“Basamak” sözcüğünü Gürcüce yaz.|{საფეხური}||{სა-ფეხ-ური}
+sec|{საფეხური} sözcüğünde hangi sözcük saklı?|{ფეხი}|{ფერი};{სახე};{ხური}|ayak yeri
+sec|“Kapı hafif aralık.”|{კარი ოდნავ ღიაა.}|{კარი ძალიან ღიაა.};{კარი მსუბუქია.};{კარი იკეტება.}|{ოდნავ}
+
+@@
+sec|{ექვს___ ხუთი წუთი აკლია.}|{ს}|{ი};{ზე};{ით}|altıya beş var
+esle|Sözcüğü anlamıyla eşleştir.|{ღილი}=düğme;{ლურსმანი}=çivi;{ბაქანი}=peron;{ბალიში}=yastık||Yeni sözler
+sirala|“Düz git, sonra sağa.”|{პირდაპირ წადი, მერე მარჯვნივ.}|{მარცხნივ}|{პირდაპირ}
+dinle|{ბოდიშს ვიხდი.}|Özür dilerim.|Teşekkür ederim.;Bedelini öderim.;Boyum kısa.|{ბოდიშს}
+sec|{სიტყვები ___.} (sözcüklerim bitti)|{გამითავდა}|{გაუთავდა};{გაგითავდა};{გათავდი}|{-მ-}

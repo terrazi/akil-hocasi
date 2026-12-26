@@ -1,0 +1,297 @@
+@ 1
+tablo: Durum mu, başlangıç mı?|Sürüyor;Birden başladı|{მიყვარს};{შემიყვარდა}|{მენატრება};{მომენატრა}|{მახსოვს};{გამახსენდა}|{მეშინია};{შემეშინდა}|{მიხარია};{გამიხარდა}
+tablo: Özlem kime geliyor?|Biçim;Türkçe|{მენატრება};onu özlüyorum|{მენატრები};seni özlüyorum|{ენატრები};o seni özlüyor|{გვენატრება};onu özlüyoruz
+anlat: Son tabloya iki ucundan bak: Baştaki harf duyguyu taşıyanı, sondaki harf özleneni gösterir. {მენატრები}: {მ-} ben, {-ი} sen. Tek sözcükte iki kişi!
+anlat: Lika on gündür yaz kampında. Annesi telefonda. Hangi fiilde kapı açılıyor?
+kon: დედა: აბა, სახლი გენატრება? = Ee, evi özlüyor musun?
+kon: ლიკა: არა, სულ არა. = Hayır, hiç.
+kon: დედა: ბებია? = Nineni?
+kon: ლიკა: არც ბებია. ... როგორ არის? = Ninemi de değil. ... Nasıl o?
+kon: დედა: კარგად. ენატრები. = İyi. Seni özlüyor.
+kon: ლიკა: და კატა? = Ya kedi?
+kon: დედა: კატა შენს საწოლზე წევს და კარს უყურებს. = Kedi senin yatağında yatıyor ve kapıya bakıyor.
+kon: ლიკა: ... დედა, ახლა მომენატრა. = ... Anne, şimdi özledim.
+kon: დედა: ვინ? = Kimi?
+kon: ლიკა: ყველაფერი ერთად. = Hepsini birden.
+yanlis: {ნინო ზღვა ენატრება.}|{ნინოს ზღვა ენატრება.}|duygunun sahibi {-ს}
+yanlis: {მე მენატრება შენ.}|{შენ მენატრები.}|özlenen özne olur
+soz: გამახსენდა = aklıma geldi, anımsadım
+soz: შემეშინდა = (birden) korktum
+soz: გამიხარდა = sevindim
+soz: მიხარია = seviniyorum
+soz: მენატრები = seni özlüyorum
+soz: ენატრები = o seni özlüyor
+soz: უცებ = birden
+orn: სახელი ვერ გავიხსენე, მერე უცებ გამახსენდა. = Adı anımsayamadım, sonra birden aklıma geldi.
+orn: ძაღლი დავინახე და შემეშინდა. = Köpeği gördüm ve korktum.
+orn: შენი წერილი ძალიან გამიხარდა. = Mektubuna çok sevindim.
+[dene]
+sec|“Seni özlüyorum.” hangisidir?|{მენატრები}|{ენატრები};{გენატრება};{ენატრება}|{მ-} ben, {-ი} sen
+sec|Lika en sonda neden {მომენატრა} der?|Özlem o anda bastırdı.|Özlemi bitti.;Kediyi unuttu.;Eve dönmüştü.|başlangıç fiili
+[test]
+esle|Süren duyguyu başlangıcıyla eşleştir.|{მიყვარს}={შემიყვარდა};{მახსოვს}={გამახსენდა};{მეშინია}={შემეშინდა};{მიხარია}={გამიხარდა}||Durum – başlangıç
+sirala|“Mektubuna çok sevindim.”|{შენი წერილი ძალიან გამიხარდა.}|{მიხარიხარ}|{გამიხარდა}
+sec|{___ ზღვა ენატრება.} (Nino)|{ნინოს}|{ნინო};{ნინომ};{ნინოთი}|duygunun sahibi
+
+@ 2
+tablo: Aynı doğa, iki göz|Klasik;Romantik|{მთვარე ლამაზია.};{მთვარეც მარტოა.}|{მდინარე მიედინება.};{მდინარე მტოვებს.}|{ქარი ქრის.};{ქარი ჩემს სახელს ეძახის.}
+tablo: Dört işaret, dört sözcük|İşaret;Örnek|“ben” merkezde;{ჩემი მთვარე}|uzak olan çeker;{იქ, მთების იქით}|karşıtlık;{გუშინ და დღეს}|yanıtsız soru;{სად მიდიხარ, მდინარევ?}
+anlat: Romantik şair ile balıkçı aynı kıyıda. İkisi de denizle konuşuyor, ama başka türlü:
+kon: პოეტი: შეხედეთ, ზღვა ტირის! = Bakın, deniz ağlıyor!
+kon: მეთევზე: ზღვა არ ტირის. ქარია. = Deniz ağlamıyor. Yel var.
+kon: პოეტი: მაგრამ მე ხომ ვგრძნობ! = Ama ben hissediyorum!
+kon: მეთევზე: მაშინ თქვენ ტირით. = O zaman siz ağlıyorsunuz.
+kon: პოეტი: ... თქვენ ზღვას არასოდეს ელაპარაკებით? = ... Siz denizle hiç konuşmaz mısınız?
+kon: მეთევზე: ყოველ დილით. ვეუბნები: დღეს წყნარად იყავი! = Her sabah. Ona “Bugün uslu dur!” derim.
+kon: პოეტი: და გისმენთ? = Peki sizi dinler mi?
+kon: მეთევზე: არა. მაგრამ მე ვმშვიდდები. = Hayır. Ama ben yatışırım.
+kon: პოეტი: ეს ლექსია! = Bu bir şiir!
+kon: მეთევზე: ეს თევზაობაა, ბატონო. = Bu balıkçılık, beyefendi.
+anlat: Balıkçı hem eleştirmen hem romantiktir: Denizin ağlamadığını bilir, yine de onunla konuşur. İyi şair de böyle yapar.
+yanlis: {ზღვას ტირის.}|{ზღვა ტირის.}|ağlayan özne eksiz
+yanlis: {ზღვა ველაპარაკები.}|{ზღვას ველაპარაკები.}|biriyle konuşmak: {-ს}
+soz: მეთევზე = balıkçı
+soz: თევზაობა = balık tutma, balıkçılık
+soz: წყნარად = sakince, usulca
+soz: ვმშვიდდები = yatışıyorum
+soz: ქარია = yel var, rüzgârlı
+soz: იქით = ötede, öteye
+soz: მიედინება = akıyor
+orn: წყნარად ილაპარაკე, ბავშვს სძინავს. = Sakin konuş, çocuk uyuyor.
+orn: მთების იქით ზღვაა. = Dağların ötesinde deniz var.
+orn: ბაბუა დილით თევზაობს. = Dedem sabahları balık tutar.
+[dene]
+sec|{„მაშინ თქვენ ტირით“} sözü hangi eleştiriyi özetler?|Duygu denizde değil, bakandadır.|Deniz tuzludur.;Şair yalan söyler.;Balık ağlamaz.|yanılgı
+sec|{„სად მიდიხარ, მდინარევ?“} hangi işarettir?|yanıtsız soru|karşıtlık;uzaklık;abartı|ırmak akar
+[test]
+sirala|“Dağların ötesinde deniz var.”|{მთების იქით ზღვაა.}|{აქეთ}|{იქით}
+sec|{ზღვა___ ველაპარაკები.}|{ს}|{მ};{თი};{ში}|biriyle konuşmak
+esle|Klasik sözü romantik karşılığıyla eşleştir.|{მთვარე ლამაზია}={მთვარეც მარტოა};{მდინარე მიედინება}={მდინარე მტოვებს};{ქარი ქრის}={ქარი მეძახის};{ღამეა}={ღამე მისმენს}||Ayna doğa
+
+@ 3
+tablo: Gecenin saatleri|Sözcük;-de biçimi|{საღამო};{საღამოს}|{შუაღამე};{შუაღამისას}|{განთიადი};{განთიადისას}|{დილა};{დილით}
+tablo: Çağlar iki kalıpla kurulur|Kişi;Çağ|{ბავშვი};{ბავშვობა}|{ახალგაზრდა};{ახალგაზრდობა}|{ჭაბუკი};{სიჭაბუკე}|{ბერი};{სიბერე}
+anlat: Bir kentin gecesi saat saat değişir. Bekçi her saate ad takıyor (bu ders için yazıldı):
+oku: ღამის დარაჯი ქალაქს ყოველ საათში სხვა სახელით ეძახდა. = Gece bekçisi kente her saat başka bir adla seslenirdi.
+oku: საღამოს ქალაქს „ბატონი“ ერქვა, რადგან ყველას ეჩქარებოდა. = Akşam kentin adı “beyefendi”ydi, çünkü herkesin acelesi vardı.
+oku: შუაღამისას – „მეგობარი“, რადგან მათ გარდა არავის ეღვიძა. = Gece yarısı “arkadaş”, çünkü ikisinden başka kimse uyanık değildi.
+oku: ნისლში სახლები ერთმანეთს ბავშვებივით ეხუტებოდნენ. = Siste evler birbirine çocuklar gibi sarılırdı.
+oku: განთიადისას პურის სუნი მოდიოდა და დარაჯი ქუდს იხდიდა: „დილა მშვიდობისა, სიჭაბუკევ!“ = Şafakta ekmek kokusu gelirdi ve bekçi şapkasını çıkarırdı: “Günaydın gençlik!”
+oku: „რატომ სიჭაბუკე?“ ჰკითხა ერთხელ მეპურემ. = “Neden gençlik?” diye sordu bir gün fırıncı.
+oku: „იმიტომ, რომ ყოველ დილით თავიდან იწყება,“ უპასუხა დარაჯმა და დასაძინებლად წავიდა. = “Çünkü her sabah yeniden başlar,” diye yanıtladı bekçi ve yatmaya gitti.
+yanlis: {სიბავშვე}|{ბავშვობა}|her çağ kendi kalıbını seçer
+yanlis: {შუაღამეს მოვიდა.}|{შუაღამისას მოვიდა.}|gece yarısında: {-ისას}
+soz: დარაჯი = bekçi
+soz: შუაღამისას = gece yarısında
+soz: განთიადისას = şafakta
+soz: თავიდან = baştan, yeniden
+soz: ბავშვობა = çocukluk
+soz: ახალგაზრდობა = gençlik
+soz: ეხუტებოდნენ = sarılırlardı
+soz: მეპურე = fırıncı, ekmekçi
+orn: ბავშვობა სოფელში გავატარე. = Çocukluğumu köyde geçirdim.
+orn: თავიდან დაიწყე! = Baştan başla!
+orn: ნისლში გზა აღარ ჩანს. = Siste yol artık görünmüyor.
+[dene]
+sec|Bekçi gece yarısı kente neden “arkadaş” der?|İkisinden başka uyanık yoktur.|Kent ona ekmek verir.;Kent çok küçüktür.;Adını unutmuştur.|{შუაღამისას}
+sec|“Şafakta” nasıl denir?|{განთიადისას}|{განთიადს};{განთიადში};{განთიადით}|{-ისას}
+[test]
+esle|Kişiyi çağıyla eşleştir.|{ბავშვი}={ბავშვობა};{ახალგაზრდა}={ახალგაზრდობა};{ჭაბუკი}={სიჭაბუკე};{ბერი}={სიბერე}||İki kalıp
+sirala|“Çocukluğumu köyde geçirdim.”|{ბავშვობა სოფელში გავატარე.}|{სიბერეში}|{ბავშვობა}
+dinle|{თავიდან დაიწყე!}|Baştan başla!|Başını kaldır!;Bugün başla!;Baştan savma!|{თავიდან}
+
+@ 4
+tablo: Kime okuyorsun?|Dinleyen;Ses|{მთვარე};alçak ve yakın|{ბებია};sıcak ve yavaş|{დარბაზი};açık ve uzağa
+tablo: Nerede durulur?|Yer;Süre|dize sonu;yarım soluk|nokta;bir soluk|anlam değişince;karşındaki anlayana dek
+anlat: Luka provadan sonra dörtlüğü evde deniyor. İlk dinleyicisi zor bir eleştirmen:
+kon: ლუკა: ბებო, მინდა ლექსი წაგიკითხო. მომისმენ? = Nine, sana bir şiir okumak istiyorum. Dinler misin?
+kon: ბებია: გისმენ. ხელები სუფთა გაქვს? = Dinliyorum. Ellerin temiz mi?
+kon: ლუკა: ბებო, ეს ლექსია, სადილი კი არა! = Nine, bu şiir, yemek değil!
+kon: ბებია: კარგი, კარგი. წაიკითხე. = Peki, peki. Oku.
+kon: ლუკა: „შენ არ დაბერდი. მე არ ვჩივი ამაზე ...“ = “Sen yaşlanmadın. Bundan yakınmıyorum ...”
+kon: ბებია: ვის ეუბნები, მე? = Kime söylüyorsun, bana mı?
+kon: ლუკა: მთვარეს! = Aya!
+kon: ბებია: სამწუხაროა. ძალიან მესიამოვნა. = Yazık. Çok hoşuma gitmişti.
+kon: ლუკა: ... მაშინ ბოლო სტრიქონი შენ გეკუთვნის: „ვიღაცას უნდა ახსოვდეს, რა იყო.“ = ... O zaman son dize senin: “Birinin neyin olduğunu hatırlaması gerek.”
+kon: ბებია: მახსოვს, შვილო. ამიტომაც გკითხე ხელებზე. = Hatırlıyorum yavrum. Ellerini de o yüzden sordum.
+anlat: Dinleyen değişince dizenin anlamı da değişti. Okumanın gizli kuralı: Şiir, okuduğun kişinin adını alır.
+yanlis: {მინდა ლექსი წაგიკითხავ.}|{მინდა ლექსი წაგიკითხო.}|{მინდა} + dilek kipi
+yanlis: {ეს სკამი მე ეკუთვნის.}|{ეს სკამი მე მეკუთვნის.}|“bana ait”: {მ-}
+soz: სტრიქონი = dize, satır
+soz: მომისმენ = beni dinlersin, dinler misin
+soz: მესიამოვნა = hoşuma gitti
+soz: გეკუთვნის = sana ait
+soz: მეკუთვნის = bana ait
+soz: სამწუხაროა = yazık, üzücü
+soz: ხმადაბლა = alçak sesle
+orn: ეს სკამი ვის ეკუთვნის? = Bu sandalye kime ait?
+orn: ხმადაბლა წაიკითხე. = Alçak sesle oku.
+orn: შენი ნახვა მესიამოვნა. = Seni görmek hoşuma gitti.
+[dene]
+sec|Nine {„შენ არ დაბერდი“} dizesine neden sevindi?|Kendisine söylendiğini sandı.|Ayı çok sever.;Şiiri kendi yazdı.;Yemek hazırdı.|{ვის ეუბნები, მე?}
+sec|“Sana okumak istiyorum.”|{მინდა წაგიკითხო.}|{მინდა წაგიკითხავ.};{მინდა წაიკითხე.};{მინდა წაგიკითხე.}|dilek kipi
+[test]
+sirala|“Bu sandalye kime ait?”|{ეს სკამი ვის ეკუთვნის?}|{ვინ}|{ვის}
+esle|Dinleyeni sesiyle eşleştir.|{მთვარე}=alçak ve yakın;{ბებია}=sıcak ve yavaş;{დარბაზი}=açık ve uzağa;{პაუზა}=sessiz||Ses seçimi
+sec|{ეს წიგნი მე ___.}|{მეკუთვნის}|{გეკუთვნის};{ეკუთვნის};{მეკუთვნი}|bana ait
+
+@ 5
+tablo: Adamın hâli, gölün sesi|Adam;Göl|{შეყვარებული};{ტალღები მღეროდნენ}|{მიტოვებული};{ტალღები ტიროდნენ}|{უსახლო};{ღამესავით შავი}|{დაბერებული};{სარკესავით სწორი}
+tablo: “Gibi” eki|Ad;Gibi|{გული};{გულივით}|{სტუმარი};{სტუმარივით}|{ღამე};{ღამესავით}|{სარკე};{სარკესავით}
+anlat: Kural: Adın sonundaki {-ი} düşerse {-ივით}, ünlü kalırsa {-სავით}.
+anlat: Ertesi yaz taş boş değildi. Öykünün devamı (bu ders için yazıldı):
+oku: მომდევნო ზაფხულს ქვაზე ბავშვი იჯდა. = Ertesi yaz taşın üstünde bir çocuk oturuyordu.
+oku: „ეს ჩემი ქვაა,“ უნდოდა ეთქვა კაცს, მაგრამ არ თქვა. = Adam “Bu benim taşım,” demek istedi ama demedi.
+oku: „რას უყურებ?“ ჰკითხა. „თევზს,“ უპასუხა ბავშვმა. = “Neye bakıyorsun?” diye sordu. “Balığa,” diye yanıtladı çocuk.
+oku: „ტალღები არ გესმის? ზოგჯერ მღერიან.“ = “Dalgaları duymuyor musun? Bazen şarkı söylerler.”
+oku: ბავშვმა ყური დაუგდო. „არა. თევზი ჭამს.“ = Çocuk kulak verdi. “Hayır. Balık yiyor.”
+oku: კაცი გვერდით დაჯდა, ბალახზე. = Adam yanına, otların üstüne oturdu.
+oku: „სად?“ „აი, იქ!“ ორივე დიდხანს უყურებდა. = “Nerede?” “İşte orada!” İkisi de uzun süre baktı.
+anlat: Adam taşı bırakır, yere oturur. Şarkı söyleyen dalgalardan yemek yiyen balığa iniş, bütün ömrünün en kısa yolculuğudur.
+yanlis: {ღამევით შავი}|{ღამესავით შავი}|ünlüden sonra {-სავით}
+yanlis: {უნდოდა თქვა.}|{უნდოდა ეთქვა.}|{უნდოდა} + {ეთქვა}
+soz: მომდევნო = ertesi, sonraki
+soz: ზოგჯერ = bazen
+soz: ყური დაუგდო = kulak verdi
+soz: ბალახი = ot, çimen
+soz: ორივე = ikisi de
+soz: გვერდით = yanında, yanına
+soz: ეთქვა = söylesin, demek (istedi)
+orn: ზოგჯერ აქ ირემი მოდის. = Bazen buraya geyik gelir.
+orn: თოვლივით თეთრია. = Kar gibi beyaz.
+orn: ორივე აქ არის. = İkisi de burada.
+[dene]
+sec|Adam taş için neden bir şey demez?|Yer kavgası artık ona küçük gelir.|Taşı tanımaz.;Çocuktan korkar.;Taş kırılmıştır.|yere oturur
+sec|“Ayna gibi” nasıl denir?|{სარკესავით}|{სარკივით};{სარკევით};{სარკეებრ}|ünlü kalır
+[test]
+esle|Adı “gibi” biçimiyle eşleştir.|{გული}={გულივით};{ღამე}={ღამესავით};{თოვლი}={თოვლივით};{სარკე}={სარკესავით}||{-ივით / -სავით}
+sirala|“Bazen buraya geyik gelir.”|{ზოგჯერ აქ ირემი მოდის.}|{ყოველთვის}|{ზოგჯერ}
+sec|Çocuğun balığı görmesi neyi gösterir?|Doğaya kendisi olarak bakmayı|Balık tutmayı;Dalgalardan korkmayı;Aç olmayı|ayna değil, balık
+
+@ 6
+tablo: Bir evde üç rüzgâr|Nereden;Ne geldi|Avrupa;kuyruklu piyano, geniş bahçe|Doğu;ezgili eski şiir biçimleri|yurdun kendisi;dağ, kule, Gürcüce
+tablo: Dönem merdiveni|Kim;Anahtar sözcük|{ბესიკი};{სიყვარული}|{ჭავჭავაძე და ორბელიანი};{წარსული}|{ბარათაშვილი};{გზა}|{ილია ჭავჭავაძე};{ხალხი}
+kultur: Aleksandre Çavçavadzeʼnin Tsinandaliʼdeki evi 1947ʼden beri müzedir. Gürcistanʼdaki ilk kuyruklu piyanonun bu evin salonunda çaldığı anlatılır. Dışarıda da yeni bir şey vardı: Avrupaʼdan çağrılan ustalar, ağaçları sıraya dizmek yerine doğaya benzeyen kıvrımlı bir park kurdular. Romantik bahçenin ustalığı budur: Emek verildiğini belli etmemek.
+anlat: Bugün evi gezen bir sınıf ve cevabı olmayan bir soru (konuşma bu ders için yazıldı):
+kon: გიდი: ეს როიალი საქართველოში პირველი იყო. = Bu kuyruklu piyano Gürcistanʼda ilkti.
+kon: ბიჭი: და ვინ ასწავლა დაკვრა, თუ სხვას არავის ჰქონდა? = Peki başka kimsede yoksa çalmayı kim öğretti?
+kon: გიდი: ... კარგი კითხვაა. = ... İyi soru.
+kon: ბიჭი: ნეტავ პირველად რა დაუკრეს? = Acaba ilk kez ne çaldılar?
+kon: გიდი: ეს არავინ იცის. = Bunu kimse bilmiyor.
+kon: ბიჭი: მე ვიცი. ერთი თითით: დო. = Ben biliyorum. Tek parmakla: do.
+kon: გიდი: რატომ ასე? = Neden öyle?
+kon: ბიჭი: მეც ასე დავიწყე. = Ben de öyle başladım.
+yanlis: {როიალს თამაშობს.}|{როიალზე უკრავს.}|çalgı: {-ზე უკრავს}
+yanlis: {სხვას არავინ ჰქონდა.}|{სხვას არავის ჰქონდა.}|sahip olan {-ს}
+soz: როიალი = kuyruklu piyano
+soz: დაკვრა = (çalgı) çalma
+soz: დაუკრეს = çaldılar
+soz: ნეტავ = acaba; keşke
+soz: გიდი = rehber
+soz: პირველად = ilk kez
+soz: უკრავს = (çalgı) çalıyor
+orn: ჩემი და როიალზე უკრავს. = Ablam piyano çalıyor.
+orn: ნეტავ ვინ მოვა? = Acaba kim gelecek?
+orn: აქ პირველად ვარ. = Buraya ilk kez geliyorum.
+[dene]
+sec|Romantik bahçenin ustalığı nedir?|emeği belli etmemek|ağaçları sıraya dizmek;yalnız gül dikmek;duvar örmek|doğaya benzer
+sec|“Piyano çalıyor.”|{როიალზე უკრავს.}|{როიალს თამაშობს.};{როიალს რეკავს.};{როიალში უკრავს.}|{-ზე}
+[test]
+sirala|“Acaba kim gelecek?”|{ნეტავ ვინ მოვა?}|{ვის}|{ნეტავ}
+esle|Yazarı anahtar sözcüğüyle eşleştir.|{ბესიკი}=süslü aşk;{გრიგოლ ორბელიანი}=yitirilen geçmiş;{ნიკოლოზ ბარათაშვილი}=iç yolculuk;{ილია ჭავჭავაძე}=toplum||Merdiven
+sec|Çavçavadzeʼnin evi nerededir?|Tsinandaliʼde|Batumiʼde;Mestiaʼda;Vardziaʼda|müze
+
+@ 7|Konuşma|Gece yarısı radyosu
+anlat: Gece yarısı bir radyo programı. Kural tek: Özlediğin şeyi anlat ama “özlemek” sözcüğünü kullanma. Önce dinle:
+kon: წამყვანი: ღამის თორმეტი საათია. დღევანდელი კითხვა: ვინ ან რა გაკლიათ? სიტყვა „მენატრება“ აკრძალულია. = Gece saat on iki. Bugünkü soru: Kimin ya da neyin yeri boş? “Özlüyorum” sözcüğü yasak.
+kon: პირველი მსმენელი: ჩვენს ეზოში ჭა იყო. ახლა იქ მანქანა დგას. მე მაინც გვერდს ვუვლი. = Avlumuzda bir kuyu vardı. Şimdi orada araba duruyor. Ben yine de çevresinden dolanıyorum.
+kon: წამყვანი: მანქანას? = Arabanın mı?
+kon: პირველი მსმენელი: ჭას. = Kuyunun.
+kon: წამყვანი: ... მადლობა. შემდეგი! = ... Teşekkürler. Sıradaki!
+kon: მეორე მსმენელი: მამაჩემი ზამთარში კართან ფეხს სამჯერ აბაკუნებდა. = Babam kışın kapıda ayağını üç kez yere vururdu.
+kon: წამყვანი: და ახლა? = Ya şimdi?
+kon: მეორე მსმენელი: ახლა მე ვაბაკუნებ. ზაფხულშიც. = Şimdi ben vuruyorum. Yazın da.
+kon: წამყვანი: ... ეს ღამე თქვენია, მეგობრებო. = ... Bu gece sizin, dostlar.
+soz: აკრძალულია = yasak, yasaktır
+soz: მსმენელი = dinleyici
+soz: დღევანდელი = bugünkü
+soz: გვერდს ვუვლი = çevresinden dolanıyorum
+soz: სამჯერ = üç kez
+soz: ვაბაკუნებ = (ayağımı) yere vuruyorum
+soz: გაკლიათ = sizde eksik, yeri boş
+tablo: Duygunun yerine nesne|Duygu;Söylenen|yitirilen ev;{ჭას გვერდს ვუვლი}|yitirilen baba;{ფეხს ვაბაკუნებ}|bekleme;{ორი ჭიქა დავდგი}
+tablo: Bir dakikalık anlatının planı|Adım;Kalıp|bir zamanlar;{ჩვენს ეზოში ... იყო.}|şimdi;{ახლა იქ ...}|yine de;{მე მაინც ...}|sus;{...}
+anlat: Üçüncü adım işin kalbidir: {მაინც} (yine de). Akıl kuyunun olmadığını bilir, ayak bilmez.
+yanlis: {აქ სირბილი აკრძალულია არის.}|{აქ სირბილი აკრძალულია.}|{-ა} zaten “-dır”
+yanlis: {ჭა გვერდს ვუვლი.}|{ჭას გვერდს ვუვლი.}|neyin çevresinden: {-ს}
+orn: აქ სირბილი აკრძალულია. = Burada koşmak yasak.
+orn: დღევანდელი გაზეთი სად არის? = Bugünkü gazete nerede?
+orn: სამჯერ დაგირეკე. = Seni üç kez aradım.
+anlat: Şimdi sen konuş: Radyoyu ara. Dört adımı kullan, bir dakikayı geçme. {მენატრება, მიყვარს, დარდი} sözcükleri yasak. Kaydını dinle: Hangi nesne duyguyu taşıdı?
+[dene]
+sec|Birinci dinleyici neyin çevresinden dolanıyor?|artık olmayan kuyunun|arabanın;evin;ağacın|{ჭას}
+sec|“Yine de” hangisidir?|{მაინც}|{თითქმის};{უცებ};{ზოგჯერ}|ayak bilmez
+dinle|{სამჯერ დაგირეკე.}|Seni üç kez aradım.|Üç kişi seni aradı.;Saat üçte aradım.;Beni üç kez aradın.|{სამჯერ}
+sirala|“Burada koşmak yasak.”|{აქ სირბილი აკრძალულია.}|{შეიძლება}|{აკრძალულია}
+yaz|“Dinleyici” sözcüğünü Gürcüce yaz.|{მსმენელი}||{მ-სმენ-ელი}
+[test]
+esle|Adımı kalıbıyla eşleştir.|bir zamanlar={ჩვენს ეზოში იყო};şimdi={ახლა იქ დგას};yine de={მე მაინც};sus={...}||Plan
+sec|İkinci dinleyici yazın neden ayağını vuruyor?|babasını sürdürmek için|kar yağdığı için;üşüdüğü için;kapı bozuk olduğu için|{ზაფხულშიც}
+sec|“Bugünkü gazete”|{დღევანდელი გაზეთი}|{დღეს გაზეთი};{დღიური გაზეთი};{დღიანი გაზეთი}|{-ანდელი}
+sirala|“Bugünkü gazete nerede?”|{დღევანდელი გაზეთი სად არის?}|{გუშინდელი}|{დღევანდელი}
+dinle|{ახლა მე ვაბაკუნებ.}|Şimdi ben (ayağımı) vuruyorum.|Şimdi ben bağırıyorum.;Şimdi beni çağırıyorlar.;Şimdi kapıyı kapatıyorum.|{ვაბაკუნებ}
+yaz|“Üç kez” nasıl yazılır?|{სამჯერ}||{სამ-ჯერ}
+sec|Sunucunun ikinci üç noktası neyi taşır?|etkilenip susmayı|sözü unutmayı;kızgınlığı;reklamı|sessizlik
+sec|Hangisi yasak sözcük kullanmadan özlemi anlatır?|{ორი ჭიქა ისევ მაგიდაზე დევს.}|{ძალიან მენატრება.};{გული მტკივა დარდით.};{ის მიყვარს.}|nesne
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özetteki duygu sözlerini bir güne yay: Sabah hangisi, gece hangisi?
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Seni özlüyorum;{მენატრები}|Birden özledim;{მომენატრა}|Bana öyle geldi;{მომეჩვენა}|Ayna gibi;{სარკესავით}|Bana ait;{მეკუთვნის}|Acaba;{ნეტავ}|Yasak;{აკრძალულია}
+anlat: Çeviri tuzağı: “Sıkılmak” Gürcücede üç ayrı odadır. Bir şeyden bıkınca {მომბეზრდა}: {ეს სიმღერა მომბეზრდა.} Neşen yoksa {მოწყენილი ვარ}. Çekiniyor, utanıyorsan {მერიდება}: {მერიდება კითხვა.} (Sormaya sıkılıyorum.) Bir de limon var tabii: O {იწურება}, sen değil!
+yanlis: “Bu şarkıdan sıkıldım.” = {ეს სიმღერა მერიდება.}|“Bu şarkıdan sıkıldım.” = {ეს სიმღერა მომბეზრდა.}|bıkmak
+orn: ნუ გერიდება, მკითხე! = Çekinme, sor bana!
+orn: რატომ ხარ მოწყენილი? = Neden canın sıkkın?
+orn: ერთი და იგივე სუპი მომბეზრდა. = Hep aynı çorbadan bıktım.
+soz: მომბეზრდა = bıktım, sıkıldım
+soz: მოწყენილი = canı sıkkın, neşesiz
+soz: მერიდება = çekiniyorum, sıkılıyorum
+soz: იწურება = sıkılıyor (limon); sona eriyor
+oku: ეზოს მთვარე = Avlunun ayı
+oku: ბებიაჩემი ყოველ ღამე ფანჯრიდან მთვარეს ესალმებოდა. = Ninem her gece pencereden ayı selamlardı.
+oku: „საღამო მშვიდობისა, მეზობელო,“ ეტყოდა და ფარდას ჩამოუშვებდა. = “İyi akşamlar komşu,” der, perdeyi indirirdi.
+oku: ერთხელ მივხვდი, რომ ეს მთვარე არ იყო. ქუჩის ლამპიონი იყო, ხის უკან. = Bir gün anladım ki o ay değildi. Ağacın ardındaki sokak lambasıydı.
+oku: ბებიას არაფერი ვუთხარი. = Nineme hiçbir şey söylemedim.
+oku: ერთ ზამთარს ლამპიონი ჩაქრა. ბებია სამი ღამე ფანჯარასთან იდგა. = Bir kış lamba söndü. Ninem üç gece pencerenin önünde durdu.
+oku: მეოთხე დღეს მერიას წერილი მივწერე: „გთხოვთ, შეაკეთოთ მთვარე.“ = Dördüncü gün belediyeye bir mektup yazdım: “Lütfen ayı onarın.”
+oku: საღამოს სინათლე დაბრუნდა. „აი, ისიც!“ თქვა ბებიამ. „ავად ყოფილა.“ = Akşam ışık geri geldi. “İşte o!” dedi ninem. “Hastaymış.”
+oku: მერიიდან პასუხიც მოვიდა: „შეკეთებულია. თუ დაგჭირდებათ, ვარსკვლავებიც გვაქვს.“ = Belediyeden yanıt da geldi: “Onarıldı. Gerekirse yıldızlarımız da var.”
+soz: ლამპიონი = sokak lambası
+soz: ესალმებოდა = selamlardı
+soz: ჩაქრა = söndü
+soz: მერია = belediye
+soz: შეკეთებულია = onarıldı, onarılmış
+soz: ავად = hasta
+anlat: Öyküde üç kişi aynı oyunu oynar: nine bilmeden, torun bilerek, belediye memuru ise bir mektuptan anlayarak. Romantizmin en güzel biçimi budur: başkasının ayını korumak.
+anlat: Yazma görevi: Birinin güzel bir yanılgısını koruyan bir kişiyi on–on iki Gürcüce cümlede anlat. Bir {თურმე} ya da {ყოფილა}, bir {-სავით / -ივით} kullan. Yanılgıyı kimse yüksek sesle düzeltmesin.
+[dene]
+sec|Torun belediyeye neden “ayı onarın” yazdı?|Ninesinin ayını korumak için|Şaka yapıp para almak için;Ay gerçekten bozulduğu için;Adresi bilmediği için|{გთხოვთ, შეაკეთოთ მთვარე}
+sec|“Bu şarkıdan sıkıldım.”|{ეს სიმღერა მომბეზრდა.}|{ეს სიმღერა მერიდება.};{ეს სიმღერა იწურება.};{ეს სიმღერა მოწყენილია.}|bıkmak
+sirala|“Çekinme, sor bana!”|{ნუ გერიდება, მკითხე!}|{არ}|{ნუ}
+yaz|“Belediye” sözcüğünü Gürcüce yaz.|{მერია}||{მერი-ა}
+dinle|{რატომ ხარ მოწყენილი?}|Neden canın sıkkın?|Neden bekledin?;Neden buradasın?;Neden hoşuna gitti?|{მოწყენილი}
+[test]
+esle|“Sıkılmak”ı eşleştir.|bıkmak={მომბეზრდა};neşesiz olmak={მოწყენილი ვარ};çekinmek={მერიდება};limonun sıkılması={იწურება}||Dört oda
+sec|{„ავად ყოფილა“} sözündeki {ყოფილა} neyi bildirir?|sonradan anlaşılanı|buyruğu;geleceği;koşulu|“-mış”
+sirala|“Akşam ışık geri geldi.”|{საღამოს სინათლე დაბრუნდა.}|{ჩაქრა}|{დაბრუნდა}
+dinle|{ლამპიონი ჩაქრა.}|Sokak lambası söndü.|Sokak lambası yandı.;Lambayı aldım.;Lamba kırıldı.|{ჩაქრა}
+sec|Belediyenin yanıtı neden hoştur?|Oyuna katılır.|Para ister.;Mektubu düzeltir.;Nineyi azarlar.|{ვარსკვლავებიც გვაქვს}
+yaz|“Hasta” sözcüğünü Gürcüce yaz.|{ავად}||{ავად ყოფილა}
+sec|{მერიდება} hangi cümleye uyar?|Yabancı birine soru sormaktan çekiniyorum.|Aynı filmi on kez izledim.;Limonu sıktım.;Yağmur yağıyor.|çekinmek
+sec|{ბებია მთვარე___ ესალმებოდა.}|{ს}|{მ};{ზე};{თი}|kimi selamlar
+
+@@
+sec|{შენ ძალიან ___.} (seni çok özlüyorum)|{მენატრები}|{ენატრები};{მენატრება};{გენატრები}|{მ-…-ი}
+esle|Sözcüğü anlamıyla eşleştir.|{დარაჯი}=bekçi;{მეთევზე}=balıkçı;{გიდი}=rehber;{მსმენელი}=dinleyici||Kişiler
+sirala|“Baştan başla şimdi!”|{ახლა თავიდან დაიწყე!}|{ბოლოს}|{თავიდან}
+dinle|{ხმადაბლა წაიკითხე.}|Alçak sesle oku.|Sessizce yaz.;Yüksek sesle oku.;Sesini duymuyorum.|{ხმადაბლა}
+sec|{თოვლ___ თეთრია.}|{ივით}|{სავით};{ით};{ის}|“kar gibi”
