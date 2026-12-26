@@ -7,9 +7,9 @@ import sys,os,re,json,glob,subprocess
 from PIL import Image,ImageOps
 D='/home/claude/dil/'; F='/home/claude/oi/foto/'; tr=str.maketrans('çğıöşüâîû','cgiosuaiu'); kisa=lambda a: re.sub('[^a-z0-9]','',a.lower().translate(tr))
 def bul(A,t,n):
-    """n: '3' Commons, 'o3' Open Images, 'p3' Pexels/Pixabay"""
-    if n[0] in 'op':
-        for y in glob.glob(F+('d/cikti/oi_aday.json' if n[0]=='o' else 'd/cikti/px_aday_*.json')):
+    """n: '3' Commons, 'o3' Open Images, 'h3' Megalith/PD12M, 'p3' Pexels/Pixabay"""
+    if n[0] in 'oph':
+        for y in glob.glob(F+({'o':'d/cikti/oi_aday.json','h':'d/cikti/hf_aday.json','p':'d/cikti/px_aday_*.json'}[n[0]])):
             for v in json.load(open(y)):
                 if v['tr']==t: return [a for a in v['L'] if a['n']==int(n[1:])][0]
     return [a for a in A[t]['L'] if a['n']==int(n)][0]
@@ -33,8 +33,8 @@ def liste():
 def al():
     A=aday(); E=json.load(open(D+'sozluk/eksik.json')); KP=D+'gorsel/kaynak/acik_kaynak.json'; K=json.load(open(KP)); B=[]; yok=[]
     for t,n,kr in secim():
-        ad='c-'+kisa(t); y=F+f'd/cikti/buyuk/{ad}.jpg'
-        if not os.path.exists(y): yok.append(t); continue
+        ad='c-'+kisa(t); y=next((p for p in(f'/home/claude/oi/buyuk/cikti/buyuk/{ad}.jpg',F+f'd/cikti/buyuk/{ad}.jpg') if os.path.exists(p)),'')
+        if not y: yok.append(t); continue
         a=bul(A,t,n); im=ImageOps.exif_transpose(Image.open(y)).convert('RGB'); m=min(im.size); fx,fy=im.width-m,im.height-m
         if kr!='t': x={'s':0,'r':fx}.get(kr,fx//2); q={'u':0,'a':fy}.get(kr,fy//2); im=im.crop((x,q,x+m,q+m))
         im.thumbnail((620,620),Image.LANCZOS); im.save(D+f'gorsel/kaynak/art/foto/{ad}.webp',quality=88); K[ad]=dict(kaynak=a['sayfa'],lisans=a['lisans'],lisans_url=a['lisans_url'],eser=a['ad'],kisi=a['kisi']); B+=[f'{w}=foto/{ad}' for w in (BAG.get(t) or [f'{l}:{w}' for l in('en','ka') for w in E.get(t,{}).get(l,[])])]
