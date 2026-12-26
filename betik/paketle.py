@@ -177,7 +177,9 @@ def ESKI_CSS(s):   # güncellenmemiş Android'ler (2019 tarayıcısı): min/clam
             if ad.strip()=='inset': O+=[k+':'+v for k in('top','right','bottom','left')]
             elif y!=v: (E if ad.strip()[:2]=='--' else O).append(ad+':'+y)
             O.append(d)
-        return m[1]+'{'+';'.join(O)+'}'+('@supports not (width:min(1px,2px)){'+m[1]+'{'+';'.join(E)+'}}' if E else '')
+        dar=re.search(r'grid-template-columns:repeat\(auto-fi(?:ll|t),minmax\(min\(100%,(\d+)px\)',m[2])
+        dar='@supports not (width:min(1px,2px)){@media(max-width:%dpx){%s{grid-template-columns:1fr}}}'%(int(dar[1])+44,m[1]) if dar else ''   # dar ekranda kartlar sağdan taşmasın
+        return m[1]+'{'+';'.join(O)+'}'+dar+('@supports not (width:min(1px,2px)){'+m[1]+'{'+';'.join(E)+'}}' if E else '')
     return re.sub(r'([^{}]+)\{([^{}]*)\}',lambda m:m[0] if m[1].strip()[:10]=='@font-face' else kural(m),s)+'@supports not (aspect-ratio:1){.yuzler img{height:auto}}'
 def RESIMLE(U,X4):   # dersteki resimsiz sözcük satırına, sözlükte aynı anlamla resmi olan sözcüğün fotoğrafı (yer görüntülerinin küçüğü)
     if not hasattr(RESIMLE,'P') or RESIMLE.X is not X4: RESIMLE.X=X4; RESIMLE.P={x[0]:(x[1],x[3]) for x in X4['M'] if x[3]}; RESIMLE.n=getattr(RESIMLE,'n',0)
@@ -188,7 +190,7 @@ def RESIMLE(U,X4):   # dersteki resimsiz sözcük satırına, sözlükte aynı a
     return U
 def SIMGELER():   # yalnız arayüz kodunda adı geçen simgeler pakete girer (içeriğe, sözcüklere simge konmaz: kullanıcı 26.12 13:50)
     J=''.join(open(f,encoding='utf8').read() for f in glob.glob(D+'program/src/*.js') if not f.endswith('simge_ses.js')); return {'simge/'+a for a in (os.path.basename(f)[:-5] for f in glob.glob(D+'gorsel/kaynak/art/simge/*.webp')) if re.search(r"['\"/]"+re.escape(a)+r"['\"]",J)}
-MOD_CSS=['uygulama','sozcukyaz','duydiz','cumlediz','oyun','diyalog','okuma','kesif','yarisma','sozluk','harfyaz','ders','alfabe']; MOD_JS=['kabuk','depo','kaynak','sure','ses','simge_ses','simge','harfyaz','sozcukyaz','duydiz','cumlediz','oyun','balon','kelimeavi','bulmaca','eslestir','oyun2','oyun3','oyun4','tekrar','panel','diyalog','okuma','kesif','yarisma','sozluk','ders','alfabe','uygulama']
+MOD_CSS=['uygulama','sozcukyaz','duydiz','cumlediz','oyun','diyalog','okuma','kesif','yarisma','sozluk','harfyaz','ders','alfabe']; MOD_JS=['eski','kabuk','depo','kaynak','sure','ses','simge_ses','simge','harfyaz','sozcukyaz','duydiz','cumlediz','oyun','balon','kelimeavi','bulmaca','eslestir','oyun2','oyun3','oyun4','tekrar','panel','diyalog','okuma','kesif','yarisma','sozluk','ders','alfabe','uygulama']
 def sayfa(ek='',font=None):
     F=''.join('@font-face{font-family:"Noto Sans Georgian";font-weight:%d;font-display:swap;src:url(data:font/woff2;base64,%s) format("woff2");unicode-range:U+10A0-10FF}'%(w,b64(open(D+f'program/font/noto-sans-georgian-georgian-{w}-normal.woff2','rb').read())) for w in(400,700))
     return '<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#f6f3ec"><title>Gürcüce ve İngilizce</title><style>'+F+ESKI_CSS(''.join(R(f'program/src/{x}.css') for x in MOD_CSS))+'</style></head><body><div id="uyg"></div><script>\n'+'\n'.join(R(f'program/src/{x}.js') for x in MOD_JS)+'\n'+ek+'\nwindow.UYG=Uygulama(document.getElementById("uyg"));\n</script></body></html>'
