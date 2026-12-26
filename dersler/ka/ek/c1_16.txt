@@ -1,0 +1,292 @@
+@ 1
+tablo: Ben gider, ölçü gelir|Günlük;Akademik|{სამი ლექსი წავიკითხე.};{განხილულია სამი ლექსი.}|{ვფიქრობ, რომ ...};{შეიძლება ითქვას, რომ ...}|{შევადარე და ვნახე.};{შედარება აჩვენებს, რომ ...}
+tablo: Kanıt merdiveni|Söz;Kanıt|{უეჭველია};tam|{როგორც ჩანს};iz var|{შეიძლება ითქვას};yorum|{სავარაუდოდ};tahmin
+anlat: Akademik dil mutfağa girerse ne olur? Saba bir çorba tabağını bilimsel olarak savunuyor:
+kon: დედა: სუპი შეჭამე? = Çorbayı yedin mi?
+kon: საბა: შეიძლება ითქვას, რომ სუპი ნაწილობრივ შეჭმულია. = Denebilir ki çorba kısmen yenmiştir.
+kon: დედა: ნაწილობრივ? = Kısmen mi?
+kon: საბა: როგორც ჩანს, სტაფილო დარჩა. = Göründüğü kadarıyla havuç kaldı.
+kon: დედა: და ვინ დატოვა? = Peki kim bıraktı?
+kon: საბა: ნაშრომში ავტორი დასახელებული არ არის. = Çalışmada yazarın adı belirtilmemiştir.
+kon: დედა: უეჭველია, რომ ავტორი დღეს ტორტს არ მიიღებს. = Yazarın bugün pasta almayacağı kuşkusuzdur.
+kon: საბა: ... მეთოდს შევცვლი. = ... Yöntemi değiştireceğim.
+anlat: Sabaʼnın edilgeni sorumluluğu saklıyor: “bırakıldı”, ama kimce? Akademik edilgen, yapan önemsizse dürüsttür; yapan sensen değil.
+yanlis: {სტატიაში განხილულია სამ ლექსს.}|{სტატიაში განხილულია სამი ლექსი.}|ele alınan eksiz
+yanlis: {შეიძლება ითქვა, რომ ...}|{შეიძლება ითქვას, რომ ...}|{შეიძლება} + dilek kipi
+soz: ნაწილობრივ = kısmen
+soz: სტაფილო = havuç|foto/1f955
+soz: დასახელებული = adı belirtilmiş
+soz: მიიღებს = alacak
+soz: შევცვლი = değiştireceğim
+soz: განხილულია = ele alınmıştır
+soz: შეწყდა = durdu, kesildi
+orn: სამუშაო ნაწილობრივ დასრულებულია. = İş kısmen bitti.
+orn: როგორც ჩანს, წვიმა შეწყდა. = Göründüğü kadarıyla yağmur durdu.
+orn: ხვალ გეგმას შევცვლი. = Yarın planı değiştireceğim.
+[dene]
+sec|Saba havucu kimin bıraktığını nasıl saklıyor?|edilgen ve “yazar” sözüyle|yalan söyleyerek;susarak;kardeşini suçlayarak|{დასახელებული არ არის}
+sec|Kanıtın yalnız tahminse hangisini seçersin?|{სავარაუდოდ}|{უეჭველია};{როგორც ჩანს};{ყველამ იცის}|en alt basamak
+[test]
+esle|Sözü kanıtıyla eşleştir.|{უეჭველია}=tam kanıt;{როგორც ჩანს}=iz var;{შეიძლება ითქვას}=yorum;{სავარაუდოდ}=tahmin||Merdiven
+sirala|“Göründüğü kadarıyla yağmur durdu.”|{როგორც ჩანს, წვიმა შეწყდა.}|{დაიწყო}|{შეწყდა}
+sec|{სტატიაში ___ ოთხი მოთხრობა.}|{განხილულია}|{განიხილა};{ვიხილავ};{განხილვას}|ele alınmıştır
+
+@ 2
+tablo: Üç pencere ve kör noktaları|Pencere;Sorusu;Unuttuğu|biçim;Nasıl yapılmış?;çağ|tarih;Ne zaman, kimin için?;müzik|okur;Bende ne yapıyor?;metnin direnci
+anlat: Tek bir dize, üç eleştirmen ve orada oynayan bir çocuk (bu ders için yazıldı):
+oku: სტრიქონი ერთია: „ზღვა დღეს ჩუმია.“ = Dize tek: “Deniz bugün sessiz.”
+oku: პირველი კრიტიკოსი ითვლის: სამი სიტყვა, ბოლო ყველაზე რბილია. = Birinci eleştirmen sayıyor: üç sözcük, sonuncusu en yumuşağı.
+oku: მეორე თარიღს კითხულობს: ომის ბოლო დღე. = İkincisi tarihi okuyor: savaşın son günü.
+oku: მესამე დიდხანს დუმს. მერე ამბობს: „მამაჩემი მეზღვაური იყო.“ = Üçüncüsü uzun süre susuyor. Sonra diyor ki: “Babam denizciydi.”
+oku: სტრიქონი იგივეა. ზღვა კი უკვე სამია. = Dize aynı. Ama deniz artık üç tane.
+oku: ბავშვი, რომელიც იქვე თამაშობს, ამატებს: „თევზებს სძინავთ.“ = Hemen orada oynayan çocuk ekliyor: “Balıklar uyuyor.”
+oku: კრიტიკოსები იწერენ. = Eleştirmenler not alıyor.
+anlat: Dördüncü pencere hangisi? Çocuk ne sayar, ne tarih sorar, ne de kendini anlatır: Dizenin dünyasına girer. Eleştirmenlerin not alması, yazarın gülümsemesidir.
+yanlis: {თევზები სძინავთ.}|{თევზებს სძინავთ.}|uyuyan {-ს}
+yanlis: {ეს იგივე სტრიქონს არის.}|{ეს იგივე სტრიქონია.}|aynı dize: eksiz
+soz: კრიტიკოსი = eleştirmen
+soz: ითვლის = sayıyor
+soz: რბილი = yumuşak
+soz: მეზღვაური = denizci
+soz: იგივე = aynı
+soz: იქვე = hemen orada
+soz: ამატებს = ekliyor
+soz: იწერენ = not alıyorlar
+orn: ბალიში რბილია. = Yastık yumuşak.
+orn: მაღაზია იქვეა, სადგურთან. = Dükkân hemen orada, istasyonun yanında.
+orn: ისევ იგივე კითხვა! = Yine aynı soru!
+[dene]
+sec|{„მამაჩემი მეზღვაური იყო“} hangi penceredir?|okur|biçim;tarih;yazar|kendi yaşamı
+sec|Biçimci eleştirmen neye bakar?|sözcük sayısına ve sesine|savaşa;babasına;balıklara|{ითვლის}
+[test]
+esle|Eleştirmeni penceresiyle eşleştir.|{ითვლის}=biçim;{თარიღს კითხულობს}=tarih;{მამას იხსენებს}=okur;{თევზებს ხედავს}=çocuk||Dört bakış
+sirala|“Balıklar şimdi uyuyor.”|{თევზებს ახლა სძინავთ.}|{თევზები}|{-ს სძინავთ}
+dinle|{ბალიში რბილია.}|Yastık yumuşak.|Yastık küçük.;Yastık nerede?;Yastık sert.|{რბილი}
+
+@ 3
+tablo: Alıntının üç koşulu|Koşul;Örnek|kısa olsun;{ერთი სტრიქონი}|tırnakta olsun;{„ზღვა დღეს ჩუმია“}|kaynağı olsun;{ავტორი, წელი, გვერდი}
+tablo: İz sürenin ailesi|Sözcük;Türkçe|{კვალი};iz|{კვლევა};araştırma|{მკვლევარი};araştırmacı|{გამოკვლევა};inceleme
+anlat: Zaza ödevini teslim ediyor. Profesör bir cümleyi çok beğeniyor; fazla beğeniyor:
+kon: პროფესორი: ეს წინადადება ძალიან ლამაზია. = Bu cümle çok güzel.
+kon: ზაზა: გმადლობთ! = Teşekkür ederim!
+kon: პროფესორი: ოცი წლის წინ მეც ასე ვიფიქრე, როცა დავწერე. = Yirmi yıl önce, yazdığımda, ben de öyle düşünmüştüm.
+kon: ზაზა: ... თქვენ დაწერეთ? = ... Siz mi yazdınız?
+kon: პროფესორი: ბრჭყალები დაგავიწყდათ. = Tırnakları unutmuşsunuz.
+kon: ზაზა: ბოდიში. ახლავე დავამატებ. = Özür dilerim. Hemen eklerim.
+kon: პროფესორი: წყაროც. გვერდი ორმოცდაორი. = Kaynağı da. Sayfa kırk iki.
+kon: ზაზა: ზეპირად გახსოვთ? = Ezbere mi hatırlıyorsunuz?
+kon: პროფესორი: თქვენ გარდა ის გვერდი არავის წაუკითხავს. = O sayfayı sizden başka okuyan olmadı.
+anlat: Hoca hem uyarır hem teşekkür eder. Alıntının iki yüzü budur: Kaynağı yazmak bir kural değil yalnız, bir selamdır da: “Seni okudum.”
+yanlis: {თქვენ გარდა არავინ წაუკითხავს.}|{თქვენ გარდა არავის წაუკითხავს.}|III. dizide yapan {-ს}
+yanlis: {ბრჭყალები დაგავიწყდით.}|{ბრჭყალები დაგავიწყდათ.}|“siz unuttunuz”: {და-გ-…-ათ}
+soz: ბრჭყალები = tırnak işaretleri
+soz: ახლავე = hemen şimdi
+soz: ზეპირად = ezbere
+soz: გარდა = -den başka
+soz: წინადადება = cümle; öneri
+soz: გამოკვლევა = inceleme, araştırma
+soz: გვერდი = sayfa; yan
+orn: ეს ლექსი ზეპირად ვიცი. = Bu şiiri ezbere biliyorum.
+orn: ახლავე მოვალ! = Hemen geliyorum!
+orn: ჩემ გარდა ყველა აქ იყო. = Benden başka herkes buradaydı.
+[dene]
+sec|Zazaʼnın eksiği neydi?|tırnak ve kaynak|noktalama ve başlık;sayfa numarası yalnız;özet|aşırma sınırı
+sec|“Benden başka”|{ჩემ გარდა}|{ჩემთან ერთად};{ჩემ შესახებ};{ჩემ წინ}|{გარდა}
+[test]
+sirala|“Bu şiiri ezbere biliyorum.”|{ეს ლექსი ზეპირად ვიცი.}|{ახლავე}|{ზეპირად}
+esle|Sözcüğü anlamıyla eşleştir.|{კვალი}=iz;{კვლევა}=araştırma;{მკვლევარი}=araştırmacı;{წყარო}=kaynak||İz sürmek
+sec|{ის წიგნი ___ წაუკითხავს.} (kimse)|{არავის}|{არავინ};{არავინაც};{არავისგან}|III. dizi
+
+@ 4
+tablo: Eleştiriye dört iyi yanıt|Yanıt;Türkçe|{მართალი ხართ.};Haklısınız.|{სათაურს შევცვლი.};Başlığı değiştireceğim.|{ამას შევამოწმებ.};Bunu denetleyeceğim.|{ესეც საინტერესო ახსნაა.};Bu da ilginç bir açıklama.
+tablo: Geniş başlık, dar başlık|Geniş;Dar|{ხალხური ლექსი};{თორმეტი ლექსი ერთი სოფლიდან}|{ბავშვების ენა};{სამი ბავშვის ენა ერთ ეზოში}
+anlat: Sıra Levanʼda. Konusu, sunumun kendisinde saklı:
+kon: ლევანი: ჩემი მოხსენება ეხება ... = Sunumumun konusu ...
+kon: ანა: რას? = Neyi?
+kon: ლევანი: პაუზას. ეს იყო მაგალითი. = Duraklamayı. Bu bir örnekti.
+kon: პროფესორი: რამდენ ხანს გაგრძელდა? = Ne kadar sürdü?
+kon: ლევანი: სამი წამი. ოთხი რომ ყოფილიყო, იფიქრებდით, დაავიწყდაო. = Üç saniye. Dört olsaydı, unuttu derdiniz.
+kon: ანა: და ორი? = Ya iki?
+kon: ლევანი: ორს ვერავინ შეამჩნევდა. = İkiyi kimse fark etmezdi.
+kon: პროფესორი: ეს უკვე დასკვნაა. კითხვები გაქვთ? = Bu artık bir sonuç. Sorularınız var mı?
+kon: ანა: ... არა, ყველაფერი გასაგებია. = ... Hayır, her şey anlaşılır.
+kon: ლევანი: სამი წამი! = Üç saniye!
+yanlis: {მოხსენება ეხება პაუზა.}|{მოხსენება ეხება პაუზას.}|konu alınan {-ს}
+yanlis: {ოთხი რომ იყო, იფიქრებდით ...}|{ოთხი რომ ყოფილიყო, იფიქრებდით ...}|gerçekleşmemiş koşul
+soz: მაგალითი = örnek
+soz: გაგრძელდა = sürdü
+soz: შეამჩნევდა = fark ederdi
+soz: წამი = saniye, an
+soz: გასაგებია = anlaşılır, anlaşıldı
+soz: შევამოწმებ = denetleyeceğim
+soz: რამდენ ხანს = ne kadar süre
+orn: მაგალითი მომიყვანე. = Bana bir örnek ver.
+orn: ფილმი ორ საათს გაგრძელდა. = Film iki saat sürdü.
+orn: ამას ხვალ შევამოწმებ. = Bunu yarın denetleyeceğim.
+[dene]
+sec|Levan sunumuna neden duraklayarak başladı?|Konusunu göstererek anlatmak için|Unuttuğu için;Heyecanlandığı için;Su içtiği için|örnek
+sec|Hangi başlık en sağlamdır?|{თორმეტი ლექსი ერთი სოფლიდან}|{ხალხური ლექსი};{ქართული ლიტერატურა};{ყველა ლექსი}|dar ama sağlam
+[test]
+sirala|“Film iki saat sürdü.”|{ფილმი ორ საათს გაგრძელდა.}|{ორი}|süre: {-ს}
+esle|Yanıtı Türkçesiyle eşleştir.|{მართალი ხართ}=Haklısınız;{სათაურს შევცვლი}=Başlığı değiştireceğim;{შევამოწმებ}=Denetleyeceğim;{გასაგებია}=Anlaşıldı||Seminer dili
+dinle|{მაგალითი მომიყვანე.}|Bana bir örnek ver.|Bana bir kalem ver.;Örneği sil.;Beni bekle.|{მაგალითი}
+
+@ 5
+tablo: Dört ses, dört yanıt|Kim?;Ne diyor?;Pencere|{ნიკა};{სიტყვა ორჯერ მეორდება};biçim|{სალომე};{ომის დროის ლექსია};tarih|{ლუკა};{ბებიაჩემიც ტოვებს სინათლეს};okur|{ოთარი};{ავიწყდებოდა};yazar
+anlat: O gece şair eve döndü. Öykünün devamı (bu ders için yazıldı):
+oku: იმ ღამით ბატონი ოთარი შინ დაბრუნდა და ნათურა არ ჩააქრო. = O gece Otar Bey eve döndü ve lambayı söndürmedi.
+oku: „ისევ დაგავიწყდა,“ უთხრა დილით შვილიშვილმა. = “Yine unutmuşsun,” dedi sabah torunu.
+oku: ოთარმა პირი გააღო, რომ აეხსნა, და გადაიფიქრა. = Otar açıklamak için ağzını açtı ve vazgeçti.
+oku: „დამავიწყდა,“ უპასუხა მან. = “Unuttum,” diye yanıtladı.
+oku: ოცი წლის შემდეგ შვილიშვილი ლექსს დაწერს. = Yirmi yıl sonra torun bir şiir yazacak.
+oku: სემინარზე კი ვიღაც ხელს ასწევს. = Seminerde ise biri elini kaldıracak.
+anlat: “Unuttum” bu kez bilerek söylenir; sevgi bir unutkanlık kılığına girer. Halka kapanır: Şiirin ilk dizesinde yanan ışık, bir kuşak sonra yine yanlış ve doğru anlaşılacaktır.
+yanlis: {ნათურა არ ჩაქრო.}|{ნათურა არ ჩააქრო.}|birinin söndürmesi: {ჩა-ა-}
+yanlis: {პირი გააღო, რომ ახსნა.}|{პირი გააღო, რომ აეხსნა.}|amaç: geçmişte {აეხსნა}
+soz: ჩააქრო = söndürdü
+soz: გადაიფიქრა = vazgeçti
+soz: აეხსნა = açıklasın diye
+soz: დაწერს = yazacak
+soz: ასწევს = kaldıracak
+soz: პირი = ağız; yüz
+soz: ნათურა = lamba, ampul|foto/1f4a1
+orn: გადავიფიქრე, არ მივდივარ. = Vazgeçtim, gitmiyorum.
+orn: სინათლე ვინ ჩააქრო? = Işığı kim söndürdü?
+orn: ხელი ასწიე, თუ იცი. = Biliyorsan elini kaldır.
+[dene]
+sec|Otar neden “unuttum” der?|Ninesinin yaptığını sürdürür ve saklar.|Gerçekten unutmuştur.;Torununa kızmıştır.;Işık bozuktur.|sevgi kılık değiştirir
+sec|Son iki cümle neden gelecek zamandadır?|Halkanın süreceğini göstermek için|Yanlışlıkla;Bilimkurgu olduğu için;Torun küçük olduğu için|{დაწერს, ასწევს}
+[test]
+sirala|“Işığı kim söndürdü?”|{სინათლე ვინ ჩააქრო?}|{ჩაქრა}|{ჩააქრო}
+esle|Kişiyi penceresiyle eşleştir.|{ნიკა}=biçim;{სალომე}=tarih;{ლუკა}=okur;{ოთარი}=yazar||Dört ses
+sec|“Vazgeçtim, gitmiyorum.”|{გადავიფიქრე, არ მივდივარ.}|{დავფიქრდი, მივდივარ.};{ვიფიქრე, მოვდივარ.};{გადავწყვიტე, მივდივარ.}|{გადა-}
+
+@ 6
+tablo: Üç okul, üç soru|Okul;Soru|biçimciler;{როგორ არის გაკეთებული?}|tarihçiler;{როდის და ვისთვის?}|okur odaklılar;{და მკითხველი სად არის?}
+tablo: Bir şiirin odaları|Gürcüce;Türkçe|{ფერი};renk|{ვარსკვლავი};yıldız|{მზე};güneş|{სიყვარული};aşk
+kultur: Tek bir şiire pencere açmak bir ömür sürebilir. Viktor Nozadze, Gürcistanʼa dönemediği otuz yıl boyunca ülkeden ülkeye taşındı ve {ვეფხისტყაოსანი} (Kaplan Postlu Şövalye) üstüne altı kalın cilt yazdı. İlki 1953ʼte Buenos Airesʼte çıktı ve yalnız renklerin dilini inceliyordu; sonra yıldızlar, güneş, aşk geldi. Kitapların kimi Santiagoʼda, kimi Parisʼte basıldı. Yurdunda onun adını anmak uzun süre yasaktı.
+anlat: Bir gümrük kapısı, ağır bavullu bir yolcu (konuşma bu ders için yazıldı, kişiler düşseldir):
+kon: მებაჟე: ჩემოდანში რა გაქვთ? = Bavulda ne var?
+kon: მგზავრი: ერთი ლექსი. = Bir şiir.
+kon: მებაჟე: ორმოცი კილო? = Kırk kilo mu?
+kon: მგზავრი: ჯერ მხოლოდ ფერებია. ვარსკვლავებს მერე ჩამოვიტან. = Şimdilik yalnız renkler. Yıldızları sonra getireceğim.
+kon: მებაჟე: და ლექსი თვითონ? = Peki şiirin kendisi?
+kon: მგზავრი: აქ არის, თავში. წაგიკითხოთ? = Burada, kafamda. Size okuyayım mı?
+kon: მებაჟე: ... დიდი ხანი დასჭირდება? = ... Uzun sürer mi?
+kon: მგზავრი: ოცდაათი წელი. = Otuz yıl.
+kon: მებაჟე: გაიარეთ, გაიარეთ! = Geçin, geçin!
+yanlis: {ოცდაათი წლები}|{ოცდაათი წელი}|sayıdan sonra tekil
+yanlis: {ჩემოდანზე რა გაქვთ?} (içinde)|{ჩემოდანში რა გაქვთ?}|içinde: {-ში}
+soz: მებაჟე = gümrük memuru
+soz: მგზავრი = yolcu
+soz: ჩემოდანი = bavul
+soz: კილო = kilo
+soz: ჩამოვიტან = getireceğim
+soz: გაიარეთ = geçin
+soz: ფერი = renk
+soz: ტომი = cilt
+orn: ჩემოდანი ძალიან მძიმეა. = Bavul çok ağır.
+orn: შენი საყვარელი ფერი რომელია? = En sevdiğin renk hangisi?
+orn: ორი კილო ვაშლი, გთხოვთ. = İki kilo elma lütfen.
+[dene]
+sec|Nozadze ilk cildinde neyi inceledi?|renkleri|yıldızları;atları;uyağı|1953
+sec|Yolcunun bavulu neden ağırdır?|Bir şiir üstüne ciltlerce not vardır.|Taş taşır.;Altın kaçırır.;Giysi doludur.|{მხოლოდ ფერებია}
+[test]
+sirala|“Bavul çok ağır.”|{ჩემოდანი ძალიან მძიმეა.}|{მსუბუქია}|{მძიმე}
+esle|Soruyu okulla eşleştir.|{როგორ არის გაკეთებული?}=biçimci;{როდის და ვისთვის?}=tarihsel;{მკითხველი სად არის?}=okur odaklı;{რა უნდოდა ავტორს?}=niyet||Okullar
+sec|“İki kilo elma”|{ორი კილო ვაშლი}|{ორი კილოები ვაშლი};{ორი კილო ვაშლს};{ორ კილოში ვაშლი}|tekil
+
+@ 7|Dinleme|Bir sözcüğün dersi
+anlat: Bir üniversite dersinin başı. Metne bakmadan dinle ve not al: Kaç masal? Kaç “ve”? Hoca ne ileri sürüyor? Öğrenci ne soruyor? (Ders ve sayılar düşseldir; bu ders için yazıldı.)
+oku: კეთილი იყოს თქვენი მობრძანება. დღეს ერთ სიტყვაზე ვილაპარაკებთ: „და“. = Hoş geldiniz. Bugün tek bir sözcükten söz edeceğiz: “ve”.
+oku: ჩვენ ოცი ზღაპარი წავიკითხეთ და ყველა „და“ დავთვალეთ. = Yirmi masal okuduk ve bütün “ve”leri saydık.
+oku: საშუალოდ, ერთ გვერდზე თორმეტი იყო. = Ortalama, bir sayfada on iki taneydi.
+oku: რატომ ამდენი? როგორც ჩანს, მთხრობელი ასე ისვენებს. = Neden bu kadar çok? Göründüğü kadarıyla anlatıcı böyle dinlenir.
+oku: შეიძლება ითქვას, რომ „და“ ჩასუნთქვაა. = Denebilir ki “ve” bir soluk almadır.
+oku: ერთმა სტუდენტმა მკითხა: „და თუ მთხრობელს უბრალოდ უყვარს ეს სიტყვა?“ = Bir öğrenci bana sordu: “Ve eğer anlatıcı bu sözcüğü yalnızca seviyorsa?”
+oku: კარგი კითხვაა. შეამჩნიეთ, რომელი სიტყვით დაიწყო? = İyi soru. Hangi sözcükle başladığını fark ettiniz mi?
+soz: ზღაპარი = masal
+soz: საშუალოდ = ortalama (olarak)
+soz: დავთვალეთ = saydık
+soz: ჩასუნთქვა = soluk alma
+soz: სტუდენტი = (üniversite) öğrenci(si)
+soz: შეამჩნიეთ = fark ettiniz
+soz: ამდენი = bu kadar çok
+soz: კეთილი იყოს თქვენი მობრძანება = hoş geldiniz
+tablo: Ders notu|Bölüm;Not|olgu;{ოცი ზღაპარი, თორმეტი „და“}|sav;{„და“ ჩასუნთქვაა}|ölçü;{შეიძლება ითქვას}|karşı soru;{და თუ უბრალოდ უყვარს?}
+tablo: Dinlerken işaret sözcükleri|Duyunca;Hazırlan|{საშუალოდ};sayı geliyor|{როგორც ჩანს};sav geliyor|{რატომ?};açıklama geliyor|{და თუ ...?};itiraz geliyor
+anlat: Son cümle dersin kanıtını öğrencinin ağzından verir: Soru da {და} ile başladı! İyi hoca, itirazı bile örneğe çevirir.
+yanlis: {ოცი ზღაპრები}|{ოცი ზღაპარი}|sayıdan sonra tekil
+yanlis: {მთხრობელი უყვარს ეს სიტყვა.}|{მთხრობელს უყვარს ეს სიტყვა.}|seven {-ს}
+orn: საშუალოდ რვა საათი მძინავს. = Ortalama sekiz saat uyurum.
+orn: შეამჩნიეთ რამე? = Bir şey fark ettiniz mi?
+orn: ბებია ზღაპარს მიყვება. = Ninem bana masal anlatıyor.
+anlat: Dinleme görevi: Kaydı ikinci kez dinle, tabloyu kendi sözlerinle doldur. Sonra bir masal kaydında (ya da ninenin anlattığı bir öyküde) iki dakika boyunca {და} say ve sonucu ölçülü bir savla yaz.
+[dene]
+sec|Bir sayfada ortalama kaç {და} vardı?|on iki|yirmi;iki;on|{საშუალოდ}
+sec|Hocanın savı nedir?|“Ve” anlatıcının soluk alma yeridir.|“Ve” gereksizdir.;Masallar uzundur.;Öğrenciler dikkatsizdir.|{ჩასუნთქვაა}
+dinle|{შეამჩნიეთ რამე?}|Bir şey fark ettiniz mi?|Bir şey yediniz mi?;Bir şey söylediniz mi?;Bir şey unuttunuz mu?|{შეამჩნიეთ}
+sirala|“Ninem bana masal anlatıyor.”|{ბებია ზღაპარს მიყვება.}|{ლექსი}|{ზღაპარი}
+yaz|“Masal” sözcüğünü Gürcüce yaz.|{ზღაპარი}||{ზღაპ-არი}
+[test]
+esle|İşaret sözcüğünü habercisiyle eşleştir.|{საშუალოდ}=sayı;{როგორც ჩანს}=sav;{რატომ?}=açıklama;{და თუ?}=itiraz||Dinleme
+sec|Hoca savını hangi sözle ölçülü kılar?|{შეიძლება ითქვას}|{უეჭველია};{ყველამ იცის};{აუცილებლად}|yorum
+sirala|“Ortalama sekiz saat uyurum.”|{საშუალოდ რვა საათი მძინავს.}|{საათები}|{საშუალოდ}
+dinle|{კეთილი იყოს თქვენი მობრძანება.}|Hoş geldiniz.|Güle güle.;Kolay gelsin.;İyi ki doğdunuz.|karşılama
+yaz|“Ortalama” sözcüğünü Gürcüce yaz.|{საშუალოდ}||{შუა}: orta
+sec|Öğrencinin sorusu neden iyi bir itirazdır?|Başka bir açıklama önerir.|Hocayı güldürür.;Dersi bitirir.;Sayıyı düzeltir.|karşı açıklama
+sec|{მთხრობელ___ უყვარს.}|{ს}|{ი};{მა};{ის}|seven
+sec|Bu dersin yöntemi nedir?|sayıp yorumlamak|ezberlemek;çevirmek;yarıştırmak|olgu → sav
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özetteki akademik kalıplarla mutfağını ya da odanı “incele”: üç cümle yeter.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Kısmen;{ნაწილობრივ}|Aynı soru;{იგივე კითხვა}|Ezbere;{ზეპირად}|Benden başka;{ჩემ გარდა}|Örnek ver;{მაგალითი მომიყვანე}|Vazgeçtim;{გადავიფიქრე}|Ortalama;{საშუალოდ}
+anlat: Çeviri tuzağı: “Demek” Gürcücede dört iştir. Anlamı olmak {ნიშნავს}: {რას ნიშნავს?} Söylemek {ამბობს}: {რას ამბობს?} Kastetmek {გულისხმობს}: {რას გულისხმობ?} Sonuca varmak {ესე იგი}: {ესე იგი, მოდიხარ!} (Demek geliyorsun!)
+yanlis: “Bu sözcük ne demek?” = {ეს სიტყვა რას ამბობს?}|“Bu sözcük ne demek?” = {ეს სიტყვა რას ნიშნავს?}|anlam: {ნიშნავს}
+orn: ეს სიტყვა რას ნიშნავს? = Bu sözcük ne demek?
+orn: ესე იგი, ხვალ მოდიხარ! = Demek yarın geliyorsun!
+orn: რას გულისხმობ? = Ne demek istiyorsun?
+soz: ნიშნავს = anlamına geliyor
+soz: გულისხმობს = kastediyor
+soz: ესე იგი = demek ki
+oku: სქოლიო = Dipnot
+oku: ერთი პროფესორი ოცი წელი ერთ წიგნს წერდა. = Bir profesör yirmi yıl tek bir kitap yazdı.
+oku: წიგნი სქელი იყო, სქოლიოები კი კიდევ უფრო სქელი. = Kitap kalındı, dipnotlar ise daha da kalın.
+oku: კრიტიკოსებმა მეთოდი შეაქეს და შედეგები გააკრიტიკეს. = Eleştirmenler yöntemi övdü, sonuçları eleştirdi.
+oku: მხოლოდ ერთმა სტუდენტმა წაიკითხა ასმეერთე სქოლიო: = Yalnız bir öğrenci yüz birinci dipnotu okudu:
+oku: „ამ გვერდს რომ ვწერდი, ჩემი ქალიშვილი მაგიდის ქვეშ მღეროდა. სიმღერა ვერ ჩავწერე. მაპატიეთ.“ = “Bu sayfayı yazarken kızım masanın altında şarkı söylüyordu. Şarkıyı yazamadım. Beni bağışlayın.”
+oku: სტუდენტმა ავტორს მისწერა: „რომელი სიმღერა იყო?“ = Öğrenci yazara yazdı: “Hangi şarkıydı?”
+oku: პასუხი მალე მოვიდა, სულ სხვა ხელით დაწერილი. კონვერტში ნოტები იდო. = Yanıt çabuk geldi, bambaşka bir elden yazılmış. Zarfın içinde notalar vardı.
+oku: მეორე გამოცემაში წიგნი უფრო თხელია. ასმეერთე სქოლიო კი – უფრო გრძელი. = İkinci baskıda kitap daha ince. Yüz birinci dipnot ise daha uzun.
+soz: სქელი = kalın
+soz: თხელი = ince
+soz: შეაქეს = övdüler
+soz: გააკრიტიკეს = eleştirdiler
+soz: ნოტი = nota
+soz: მისწერა = (ona) yazdı
+soz: მაპატიეთ = beni bağışlayın
+soz: შედეგი = sonuç
+anlat: Yanıtı kim yazdı? “Bambaşka bir el”: Masanın altındaki kız büyümüş. Eleştirmenlerin görmediğini görmek için bazen kitabın en altına inmek gerekir.
+anlat: Yazma görevi: Ciddi bir metin (tutanak, yönerge, rapor) ve içine sızmış tek bir kişisel dipnot yaz. On–on iki Gürcüce cümle; bir {შეიძლება ითქვას}, bir {ესე იგი} kullan. Dipnotu kimin okuduğunu son cümlede sezdir.
+[dene]
+sec|Mektubu kim yazdı?|profesörün kızı|öğrenci;eleştirmen;yayıncı|{სხვა ხელით}
+sec|“Bu sözcük ne demek?”|{ეს სიტყვა რას ნიშნავს?}|{ეს სიტყვა რას ამბობს?};{ეს სიტყვა ესე იგი?};{ეს სიტყვა ვინ არის?}|{ნიშნავს}
+sirala|“Demek yarın geliyorsun!”|{ესე იგი, ხვალ მოდიხარ!}|{ნიშნავს}|{ესე იგი}
+yaz|“İnce” sözcüğünü Gürcüce yaz.|{თხელი}||{თხელ-ი}
+dinle|{რას გულისხმობ?}|Ne demek istiyorsun?|Kimi bekliyorsun?;Neye gülüyorsun?;Ne istiyorsun?|{გულისხმობ}
+[test]
+esle|“Demek”i eşleştir.|anlamı olmak={ნიშნავს};söylemek={ამბობს};kastetmek={გულისხმობს};sonuca varmak={ესე იგი}||Dört demek
+sec|İkinci baskıda dipnot neden uzadı?|Şarkı artık içindeydi.|Kaynak eksikti.;Yazı büyütüldü.;Eleştirmenler istedi.|{ნოტები}
+sirala|“Bu kitap çok kalın.”|{ეს წიგნი ძალიან სქელია.}|{თხელია}|{სქელი}
+dinle|{მაპატიეთ!}|Beni bağışlayın!|Bana verin!;Beni bekleyin!;Beni dinleyin!|{პატიება}
+sec|Eleştirmenler neyi kaçırdı?|dipnottaki yaşamı|kitabın adını;yazarın yaşını;fiyatı|en alt satır
+yaz|“Nota” (müzik) sözcüğünü Gürcüce yaz.|{ნოტი}||{ნოტ-ი}
+sec|{კრიტიკოსებ___ მეთოდი შეაქეს.}|{მა}|{ი};{ს};{ის}|geçmişte yapan
+sec|{სქელი} sözcüğünün karşıtı nedir?|{თხელი}|{რბილი};{მძიმე};{მოკლე}|kalın – ince
+
+@@
+sec|{მოხსენება ეხება ძველ სიმღერ___.}|{ებს}|{ები};{ა};{ებმა}|konu alınan {-ს}
+esle|Sözcüğü anlamıyla eşleştir.|{ჩემოდანი}=bavul;{ზღაპარი}=masal;{სტაფილო}=havuç;{ნათურა}=lamba||Yeni sözler
+sirala|“Hemen geliyorum, bekle!”|{ახლავე მოვალ, მოიცადე!}|{გუშინ}|{ახლავე}
+dinle|{ეს ლექსი ზეპირად ვიცი.}|Bu şiiri ezbere biliyorum.|Bu şiiri yeni yazdım.;Bu şiiri sevmem.;Bu şiiri kim yazdı?|{ზეპირად}
+sec|Altı ciltlik Rustaveli incelemesini yurdundan uzakta kim yazdı?|Viktor Nozadze|Viktor Şklovski;Kato Mikeladze;İlia Zdaneviç|1953, Buenos Aires

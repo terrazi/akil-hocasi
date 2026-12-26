@@ -1,0 +1,292 @@
+@ 1
+tablo: What can a fragment do?|Fragment;Job|{Light. Bells. A river.};hız: gözün sırası|{Not one word.};vurgu|{Smaller than that.};kendini düzeltme
+tablo: Length is a voice|Pattern;Effect|uzun, uzun, kısa;çekiç|kısa, kısa, kısa;koşu|uzun, uzun, uzun;uyku
+anlat: Bir kafede iki arkadaş kartpostal yazıyor. Biri her şeyi söylüyor, öteki yalnız bir dakikayı:
+kon: Ben: "The weather is nice. The food is nice. The hotel is nice." = “Hava güzel. Yemek güzel. Otel güzel.”
+kon: Tess: Your aunt will fall asleep. = Halan uyuyakalacak.
+kon: Ben: What have you written? = Sen ne yazdın?
+kon: Tess: "Rain. Umbrella lost. Found a café with a singing waiter. Staying for ever." = “Yağmur. Şemsiye kayıp. Şarkı söyleyen garsonlu bir kafe bulduk. Sonsuza dek kalıyoruz.”
+kon: Ben: But it isn't raining. = Ama yağmur yağmıyor.
+kon: Tess: It was at two o'clock. = Saat ikide yağıyordu.
+kon: Ben: For one minute! = Bir dakika!
+kon: Tess: That was the minute worth writing about. = Yazmaya değer dakika oydu.
+anlat: Tessʼin kartında dört kesit bir öykü kurar: neden (yağmur), kayıp (şemsiye), buluş (kafe), sonuç. {nice} ise üç kez gelip hiçbir şey söylemez.
+yanlis: {It's worth to read this book.}|{This book is worth reading.}|{worth} + {-ing}
+yanlis: {The weather is nice today, isn't?}|{The weather is nice today, isn't it?}|eklenti soruda özne gerekir
+soz: postcard = kartpostal
+soz: waiter = garson
+soz: worth = değer, -e değer
+soz: weather = hava (durumu)
+soz: for ever = sonsuza dek
+soz: hotel = otel
+soz: aunt = hala, teyze
+orn: This film is worth seeing. = Bu film izlemeye değer.
+orn: The weather was awful. = Hava berbattı.
+orn: Send me a postcard! = Bana kartpostal gönder!
+[dene]
+sec|Benʼin kartı neden uyutur?|Hepsi aynı uzunlukta ve genel cümledir.|Çok kısadır.;Yağmuru anlatır.;Halası yoktur.|{nice}
+sec|“Bu film izlemeye değer.”|{This film is worth seeing.}|{This film is worth to see.};{This film worths seeing.};{This film is worth of see.}|{worth} + {-ing}
+[test]
+esle|Kesiti işiyle eşleştir.|{Light. Bells. A river.}=hız;{Not one word.}=vurgu;{Smaller than that.}=düzeltme;{It rained.}=çekiç||Kısa cümle
+sirala|“Bana bir kartpostal gönder.”|{Send me a postcard.}|{to}|{send me}
+sec|Hangi kartpostal özel bir ayrıntı verir?|{Found a café with a singing waiter.}|{The food is nice.};{Everything is good.};{We are fine.}|özel uyandırır
+
+@ 2
+tablo: Watch the object change|First;Then;At the end|{the window is shut};{she looks through it};{she leans out}|{the letter is sealed};{it is carried about};{it is read aloud}|{the chair is empty};{a cat takes it};{nobody moves the cat}
+tablo: Three questions before you say "symbol"|Question;Glove|{Does it come back?};evet, üç kez|{At important moments?};evet, tünelden sonra|{Does it change?};evet, giyili → yerde
+anlat: Kapının yanındaki çizmeleri izle. Öykü hiç kimsenin adını söylemez (bu ders için yazıldı):
+oku: First winter. One pair of boots by the door. = İlk kış. Kapının yanında bir çift çizme.
+oku: Second winter. Two pairs, side by side. = İkinci kış. İki çift, yan yana.
+oku: Fifth winter. Three pairs, and one of them very small indeed. = Beşinci kış. Üç çift; biri gerçekten çok küçük.
+oku: Twentieth winter. Two pairs, and a postcard with a palm tree. = Yirminci kış. İki çift ve palmiyeli bir kartpostal.
+oku: Fortieth winter. One pair. She has filled the other with earth, and planted snowdrops. = Kırkıncı kış. Bir çift. Ötekini toprakla doldurmuş ve kardelen dikmiş.
+oku: This morning there were very small footprints in the snow, coming in. = Bu sabah karda çok küçük ayak izleri vardı; içeri doğru.
+anlat: Beş kış, bir ömür. Çizme önce kişi sayar, sonra eksiği, en sonda çiçeği taşır. Son satırda çizme yoktur; yalnız izi vardır. Simge açıklanmadığı için yaşar.
+yanlis: {She filled it by earth.}|{She filled it with earth.}|{fill with}
+yanlis: {a pair of boot}|{a pair of boots}|çift: çoğul ad
+soz: side by side = yan yana
+soz: palm tree = palmiye|foto/1f334
+soz: earth = toprak; dünya
+soz: plant = dikmek; bitki
+soz: snowdrop = kardelen
+soz: fill = doldurmak
+soz: sealed = kapalı, mühürlü
+soz: indeed = gerçekten
+orn: Fill the glass with water. = Bardağı suyla doldur.
+orn: They sat side by side. = Yan yana oturdular.
+orn: We planted a tree yesterday. = Dün bir ağaç diktik.
+[dene]
+sec|Yirminci kışta küçük çizmeler neden yok?|Çocuk büyüyüp uzağa gitmiş.|Çizmeler çalınmış.;Kar yağmamış.;Kapı değişmiş.|palmiyeli kartpostal
+sec|Son satırdaki ayak izleri kimin olabilir?|bir torunun|hırsızın;kedinin;postacının|{very small}
+[test]
+sirala|“Bardağı suyla doldur.”|{Fill the glass with water.}|{by}|{fill with}
+esle|Kışı durumla eşleştir.|{first winter}=yalnız biri;{second winter}=iki kişi;{fifth winter}=bir çocuk;{fortieth winter}=kardelenler||Çizmeler
+sec|Bir nesneyi simge saymak için ne gerekir?|Yinelenmesi ve değişmesi|Pahalı olması;Kırmızı olması;Başlıkta geçmesi|üç “evet”
+
+@ 3
+tablo: Words that disagree with themselves|Word;One side;Other side|{overlook};tepeden görmek;gözden kaçırmak|{dust};tozunu almak;üstüne serpmek|{left};kalan;ayrılıp giden
+tablo: Four kinds of seeing|Word;Where?|{view};pencereden|{scenery};yolda, kırda|{sight};görülecek yer|{scene};sahnede, romanda
+anlat: Bir otelin danışması. {view} ile {overlook} bu konuşmada durmadan yer değiştiriyor:
+kon: Guest: I booked a room with a view. = Manzaralı bir oda ayırtmıştım.
+kon: Clerk: Yes, madam. It overlooks the car park. = Evet hanımefendi. Otoparka bakıyor.
+kon: Guest: That is not a view. = Bu manzara değil.
+kon: Clerk: In my view, it is. You can see my car. = Bana göre öyle. Arabamı görebilirsiniz.
+kon: Guest: I was told there was a sea. = Bana deniz var denmişti.
+kon: Clerk: There is. We overlooked it in the brochure. = Var. Broşürde gözden kaçırmışız.
+kon: Guest: Which room has it? = Hangi oda görüyor?
+kon: Clerk: Mine. ... Would you like to change? = Benimki. ... Değişmek ister misiniz?
+anlat: Son öneri kaba mı, kibar mı? 6. derste aynı soruyla başlayan bir roman bekliyor.
+yanlis: {There is a beautiful scenery here.}|{The scenery is beautiful here.}|{scenery} sayılmaz
+yanlis: {I reserved a room with view.}|{I reserved a room with a view.}|{a view}
+soz: book = (yer) ayırtmak
+soz: car park = otopark
+soz: brochure = broşür
+soz: scenery = (doğal) manzara
+soz: sight = görülecek yer; görme
+soz: scene = sahne
+soz: left = kaldı, kalan; ayrıldı; sol
+orn: I'd like to book a table for two. = İki kişilik masa ayırtmak istiyorum.
+orn: Is there any milk left? = Süt kaldı mı?
+orn: Our room overlooks the river. = Odamız ırmağa bakıyor.
+[dene]
+sec|{We overlooked it in the brochure.} ne demektir?|Broşürde gözden kaçırdık.|Broşürde ona baktık.;Broşürün üstünde duruyor.;Broşürü beğendik.|{overlook}
+sec|“Süt kaldı mı?”|{Is there any milk left?}|{Is there any milk stayed?};{Does milk leave?};{Is any milk rest?}|{left}
+[test]
+esle|Sözcüğü yeriyle eşleştir.|{view}=pencere;{scenery}=yol boyu;{sight}=görülecek yer;{scene}=sahne||Dört görme
+sirala|“İki kişilik masa ayırtmak istiyorum.”|{I would like to book a table for two.}|{buy}|{book}
+dinle|{Our room overlooks the river.}|Odamız ırmağa bakıyor.|Odamızı ırmak bastı.;Irmağı göremiyoruz.;Oda ırmaktan uzak.|{overlook}
+
+@ 4
+tablo: Two ways to travel|List;String|{eleven churches};{one chair}|{a timetable};{two lost hours}|{photographs};{a knot}
+tablo: Thank you without "thank you"|Sentence;Türkçe|{Without your list, we'd have missed the train.};Listen olmasa treni kaçırırdık.|{Without your map, we'd still be walking.};Haritan olmasa hâlâ yürüyor olurduk.
+anlat: Rhonaʼnın ipi tuttuğu akşam, sandalyeci evinde olanları anlatıyor. Aynı an, öteki uçtan:
+kon: Chair-mender: A girl held the string for me today. = Bugün bir kız ipi benim için tuttu.
+kon: Daughter: A customer? = Müşteri mi?
+kon: Chair-mender: Lost, I think. She didn't look lost. = Kaybolmuş, sanırım. Kaybolmuş gibi durmuyordu.
+kon: Daughter: Did she speak our language? = Dilimizi biliyor muydu?
+kon: Chair-mender: Not a word. She never stopped talking. = Tek sözcük bile. Hiç susmadı.
+kon: Daughter: What about? = Ne hakkında?
+kon: Chair-mender: The chair, I hope. I agreed with everything. = Umarım sandalye hakkında. Her şeye katıldım.
+kon: Daughter: And is it finished? = Peki bitti mi?
+kon: Chair-mender: Yes. It's the only one with a knot that isn't mine. = Evet. Benim atmadığım bir düğümü olan tek sandalye.
+anlat: Rhonaʼda fotoğraf yoktu; ustada bir düğüm kaldı. İki kişi birbirinin dilini bilmeden birbirine bir iz bıraktı: {only connect}.
+yanlis: {Without your help, we would miss it yesterday.}|{Without your help, we would have missed it yesterday.}|geçmişe dönük
+yanlis: {I am agree with you.}|{I agree with you.}|{agree} zaten fiil
+soz: look lost = kaybolmuş gibi durmak
+soz: language = dil
+soz: hope = ummak; umut
+soz: finished = bitmiş
+soz: customer = müşteri
+soz: still = hâlâ; dingin
+soz: only = tek; yalnızca
+orn: I hope you're well. = Umarım iyisindir.
+orn: You look lost. Can I help? = Kaybolmuş gibisiniz. Yardım edeyim mi?
+orn: Without you, I would have given up. = Sen olmasan vazgeçerdim.
+[dene]
+sec|Usta için o sandalyeyi özel yapan nedir?|yabancı bir düğüm|pahalı ahşap;eski olması;müşterinin adı|{a knot that isn't mine}
+sec|{Not a word.} burada ne demektir?|Tek sözcük bile bilmiyordu.|Bir şey söyleme.;Sözcük yanlıştı.;Konuşmak istemedi.|kesit cümle
+[test]
+sirala|“Sen olmasan vazgeçerdim.”|{Without you, I would have given up.}|{give}|{would have} + 3. biçim
+sec|{I ___ with you completely.}|{agree}|{am agree};{agreeing};{am agreed to}|fiil
+esle|Listeyi iple eşleştir.|{eleven churches}={one chair};{a timetable}={two lost hours};{photographs}={a knot};{a guidebook}={a conversation}||İki gezi
+
+@ 5
+tablo: Follow the gloves|Moment;Gloves|yolun başı;{very clean}|dört dakika kala;{She took them off.}|yolun sonu;{a glove on the floor}
+tablo: Three fragments, three speakers|Fragment;Whose mind?|{Not seats. Not fruit.};halanın kuralları|{Four minutes.};saatin tıkırtısı|{Not blue.};Ivyʼnin kendi gözü
+anlat: Hala gerçekten uyuyor muydu? Yıllar sonra kendi anlatıyor (bu ders için yazıldı):
+oku: The aunt told the story differently, for thirty years. = Hala öyküyü otuz yıl boyunca başka türlü anlattı.
+oku: "I closed my eyes after the tunnel," she would say. "I was never asleep." = “Tünelden sonra gözlerimi kapattım,” derdi. “Hiç uyumadım.”
+oku: "One cannot give permission for such things. One can only fail to notice." = “İnsan böyle şeylere izin veremez. Yalnızca fark etmeyebilir.”
+oku: "I heard the seats change. I heard her say Oh. I smelled the orange." = “Yerlerin değiştiğini duydum. ‘Ah’ dediğini duydum. Portakalın kokusunu aldım.”
+oku: "And the sea, aunt? Did you look?" = “Ya deniz, hala? Baktınız mı?”
+oku: "I had seen the sea before," she said. "I had never seen Ivy's face." = “Denizi daha önce görmüştüm,” dedi. “Ivyʼnin yüzünü hiç görmemiştim.”
+anlat: {asleep} sözcüğü öykünün en büyük yalanıymış. Hala da yaşlı adam gibi denize değil, Ivyʼye bakmış. Kuralın bekçisi, kapıyı aralık bırakan kişiymiş.
+yanlis: {I heard her to say "Oh".}|{I heard her say "Oh".}|{hear} + yalın
+yanlis: {You failed noticing it.}|{You failed to notice it.}|{fail to}
+soz: permission = izin
+soz: fail to = -meyi başaramamak, -memek
+soz: differently = başka türlü
+soz: such = böyle, öyle
+soz: seat = oturacak yer, koltuk
+soz: thirty = otuz
+soz: smell = kokmak, koklamak; koku
+orn: You need permission to park here. = Buraya park etmek için izin gerekir.
+orn: He failed to answer the letter. = Mektubu yanıtlamadı.
+orn: The kitchen smells of coffee. = Mutfak kahve kokuyor.
+[dene]
+sec|Hala neden uyuyor gibi yaptı?|İzin veremeyeceği şeye engel olmamak için|Yorgun olduğu için;Denizi sevmediği için;Portakal istediği için|{fail to notice}
+sec|{I heard her ___ my name.}|{say}|{to say};{says};{said to}|{hear} + yalın
+[test]
+sirala|“Mutfak kahve kokuyor.”|{The kitchen smells of coffee.}|{from}|{smell of}
+esle|Kesiti sahibiyle eşleştir.|{Not seats. Not fruit.}=hala;{Not blue.}=Ivy;{Four minutes.}=saat;{Take mine.}=yaşlı adam||Kimin sesi?
+sec|Hala ile yaşlı adamın ortak yanı nedir?|İkisi de Ivyʼnin yüzünü izledi.|İkisi de uyudu.;İkisi de portakal yedi.;İkisi de kuralları savundu.|{view}
+
+@ 6
+tablo: Three Forster years|Yıl;Kitap ya da öykü|{1908};{A Room with a View}|{1909};{The Machine Stops}|{1910};{Howards End}
+tablo: Connect what with what?|One end;Other end|{prose};{passion}|{rich};{poor}|{past};{present}|{room};{view}
+kultur: Forsterʼın bilimkurgu yazdığını bilen azdır. 1909ʼda çıkan {The Machine Stops} (Makine Duruyor) öyküsünde insanlar yer altında tek kişilik odalarda yaşar. Yemek, müzik, konuşma, her şey bir Makineden gelir; herkes herkesi yuvarlak bir levhada görür, ama kimse kimseye dokunmaz. Televizyondan bile önce, görüntülü konuşmayı andıran bir düş! Bir yıl sonraki {Only connect} sözü bu odaya verilmiş yanıt gibidir: Bağlantı kurmak ile bağ kurmak aynı şey değildir.
+anlat: Bugünkü bir mutfakta aynı ayrım (konuşma bu ders için yazıldı):
+kon: Grandma: Is everybody connected? = Herkes bağlandı mı?
+kon: Leo: Yes, Grandma. = Evet nine.
+kon: Grandma: Good. Then who's laying the table? = Güzel. O zaman sofrayı kim kuruyor?
+kon: Nell: I sent Leo a message about it. = Leoʼya bununla ilgili bir ileti gönderdim.
+kon: Leo: I'm sitting next to you! = Yanında oturuyorum!
+kon: Grandma: I've sent you both something, too. = Ben de ikinize bir şey gönderdim.
+kon: Nell: I haven't got anything. = Bana bir şey gelmedi.
+kon: Grandma: It's in the oven. It arrives when you put those down. = Fırında. Onları elinizden bırakınca geliyor.
+yanlis: {I sent to Leo a message.}|{I sent Leo a message.}|{send} + kişi + şey
+yanlis: {Put down it.}|{Put it down.}|zamir ortada
+soz: connection = bağlantı
+soz: machine = makine
+soz: oven = fırın
+soz: put down = (elinden) bırakmak
+soz: underground = yer altında
+soz: send = göndermek
+soz: passion = tutku, coşku
+soz: connected = bağlı
+orn: Put your phone down and look at me. = Telefonunu bırak ve bana bak.
+orn: The bread is in the oven. = Ekmek fırında.
+orn: I'll send you the photos tonight. = Fotoğrafları bu akşam gönderirim.
+[dene]
+sec|{The Machine Stops} öyküsünde insanlar nerede yaşar?|yer altında tek kişilik odalarda|gemilerde;ormanda;Floransaʼda|1909
+sec|Ninenin “gönderdiği” şey nedir?|yemek|ileti;fotoğraf;mektup|{in the oven}
+[test]
+sirala|“Telefonunu bırak ve bana bak.”|{Put your phone down and look at me.}|{off}|{put down}
+esle|Yılı yapıtla eşleştir.|{1908}={A Room with a View};{1909}={The Machine Stops};{1910}={Howards End};{1855}={Leaves of Grass}||Yıllar
+sec|{connection} ile bağ arasındaki farkı hangisi anlatır?|Yan yana oturup iletiyle konuşmak|Mektup yazmak;Sofra kurmak;Fotoğraf çekmek|{I'm sitting next to you!}
+
+@ 7|Yazma|One place, twice
+anlat: Aynı yeri iki kez yaz: önce kartpostal, sonra mektup. Kartpostal kesitlerle nefes alır; mektup bir nesneyi üç kez döndürür. Örnek (bu ders için yazıldı):
+oku: Postcard. Arrived. Sea. Wind. Three dogs, no shops. Happy. = Kartpostal. Vardık. Deniz. Rüzgâr. Üç köpek, sıfır dükkân. Mutluyum.
+oku: Letter. Dear Joan, there is a blue door here that nobody can explain. = Mektup. Sevgili Joan, burada kimsenin açıklayamadığı mavi bir kapı var.
+oku: It stands in a field, with no house round it. = Bir tarlada duruyor, çevresinde ev yok.
+oku: On Monday I walked past it. On Wednesday I knocked. Don't laugh. One does. = Pazartesi yanından geçtim. Çarşamba çaldım. Gülme. İnsan çalıyor.
+oku: This morning somebody had put a chair beside it. So I sat, and waited to be let in, or out. = Bu sabah biri yanına bir sandalye koymuş. Ben de oturdum ve içeri alınmayı bekledim; ya da dışarı.
+oku: I shall bring you a photograph. It won't help. = Sana bir fotoğraf getireceğim. İşe yaramayacak.
+soz: field = tarla
+soz: knock = (kapıyı) çalmak
+soz: beside = yanında
+soz: let in = içeri almak
+soz: walk past = önünden, yanından geçmek
+soz: photograph = fotoğraf|foto/1f4f7
+soz: arrive = varmak
+soz: shall = -ecek (biçimsel)
+tablo: The door, three times|Day;What happens|{Monday};{I walked past it.}|{Wednesday};{I knocked.}|{this morning};{I sat beside it.}
+tablo: Postcard or letter?|Postcard;Letter|kesitler;tam cümleler ve bir iki kesit|her şey;tek bir şey|şimdi;üç zaman
+anlat: {let in, or out} kapıyı simgeye çevirir ama açıklamaz. {It won't help} ise okura güvenir: Kapıyı anlamak için orada oturmak gerekir.
+yanlis: {I arrived to the village.}|{I arrived in the village.}|{arrive in, arrive at}
+yanlis: {Somebody had put a chair besides it.}|{Somebody had put a chair beside it.}|{besides}: ayrıca
+orn: We arrived in London at midnight. = Gece yarısı Londraʼya vardık.
+orn: Come and sit beside me. = Gel, yanıma otur.
+orn: The dog let nobody in. = Köpek kimseyi içeri almadı.
+anlat: Yazma görevi: Gerçek ya da düşsel bir yeri önce en çok on iki sözcüklük bir kartpostalla, sonra on–on iki cümlelik bir mektupla anlat. Mektupta bir nesne üç kez geçsin ve her geçişte seninle arasındaki uzaklık değişsin. Simgeyi açıklama.
+[dene]
+sec|Kapı her geçişte nasıl değişir?|Anlatıcı ona yaklaşır.|Rengi koyulaşır.;Küçülür.;Kapanır.|geçmek → çalmak → oturmak
+sec|{One does.} sözü kimden söz eder?|herkesten, insandan|kapıdan;Joanʼdan;bir köpekten|{one}
+yaz|“Tarla” sözcüğünü İngilizce yaz.|{field}||{i} önce, {e} sonra
+sirala|“Gel, yanıma otur.”|{Come and sit beside me.}|{besides}|{beside}
+dinle|{We arrived in London at midnight.}|Gece yarısı Londraʼya vardık.|Gece yarısı Londraʼdan ayrıldık.;Londraʼya hiç varmadık.;Öğlen Londraʼdaydık.|{arrive in}
+[test]
+esle|Günü davranışla eşleştir.|{Monday}=yanından geçti;{Wednesday}=kapıyı çaldı;{this morning}=yanına oturdu;{tomorrow}=(bilinmiyor)||Üç geçiş
+sec|{besides} ne demektir?|ayrıca, -den başka|yanında;arkasında;içinde|{beside}: yanında
+sirala|“Köpek kimseyi içeri almadı.”|{The dog let nobody in.}|{anybody}|{let in}
+yaz|“Fotoğraf” sözcüğünün uzun biçimini İngilizce yaz.|{photograph}||{photo-graph}
+dinle|{Somebody is knocking at the door.}|Biri kapıyı çalıyor.|Biri kapıyı kilitliyor.;Biri kapıdan çıkıyor.;Biri kapıyı boyuyor.|{knock}
+sec|{It won't help.} neden iyi bir son cümledir?|Okuru meraka bırakır.|Joanʼı azarlar.;Fotoğrafı över.;Yolculuğu bitirir.|açıklamaz
+sec|{I arrived ___ the station at six.}|{at}|{to};{in to};{on}|nokta yer: {at}
+sec|Kartpostalda hangisi kesittir?|{Three dogs, no shops.}|{There is a blue door here.};{I walked past it.};{It stands in a field.}|fiilsiz
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özetteki kalıplardan üçünü seç; aralarına tek sözcüklük bir kesit koyarak bir paragrafın kapısını ve penceresini kur.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|İzlemeye değer;{worth seeing}|Suyla doldur;{Fill it with water}|Masa ayırtmak;{to book a table}|Sen olmasan;{Without you, ...}|Yanıtlamadı;{He failed to answer}|Telefonu bırak;{Put your phone down}|Yanıma otur;{Sit beside me}
+anlat: Çeviri tuzağı: “Yer” İngilizcede beşe bölünür. Oturacak yer {seat}, boşluk {room} ya da {space}, bir mekân {place}, içerideki zemin {floor}, dışarıdaki zemin {ground}. “Senin yerinde olsam” ise bambaşka: {If I were you}. Trende {Is this place empty?} dersen koltuğu değil bütün kasabayı sormuş olursun!
+yanlis: “Bu yer boş mu?” (koltuk) = {Is this place empty?}|“Bu yer boş mu?” (koltuk) = {Is this seat free?}|{seat}
+orn: The glove is on the floor. = Eldiven yerde. (içeride)
+orn: Is there room for me? = Bana yer var mı?
+orn: This is a lovely place. = Burası çok güzel bir yer.
+soz: ground = yer, zemin (dışarıda)
+soz: place = yer, mekân
+soz: space = boş yer; uzay
+soz: floor = yer, döşeme; kat
+oku: Lost property = Kayıp eşya
+oku: Every evening Mr Quill locked up the lost property office: forty umbrellas, nine hats, one trombone. = Bay Quill her akşam kayıp eşya bürosunu kilitlerdi: kırk şemsiye, dokuz şapka, bir trombon.
+oku: Nobody had ever come for the trombone. = Trombon için kimse gelmemişti.
+oku: One day a woman asked for a brown glove. He had eleven, all left. = Bir gün bir kadın kahverengi bir eldiven sordu. On bir tane vardı, hepsi sol tek.
+oku: "Mine is a right," she said, and looked at the shelf. "What does that sound like?" = “Benimki sağ tek,” dedi ve rafa baktı. “Şunun sesi nasıl?”
+oku: "I've never asked," said Mr Quill. = “Hiç sormadım,” dedi Bay Quill.
+oku: On Thursday she came back. She had not found the glove. She had brought a book: The Trombone, Volume One. = Perşembe geri geldi. Eldiveni bulamamıştı. Yanında bir kitap getirmişti: Trombon, Birinci Cilt.
+oku: The noise was terrible. People on platform two looked up. = Gürültü korkunçtu. İkinci perondakiler başlarını kaldırdı.
+oku: By April nobody on platform two was in a hurry. = Nisanda ikinci peronda artık kimsenin acelesi yoktu.
+oku: In May somebody lost a violin there. On purpose. = Mayısta biri orada bir keman kaybetti. Bilerek.
+soz: lost property = kayıp eşya
+soz: lock up = kilitlemek, kapatmak
+soz: trombone = trombon
+soz: shelf = raf
+soz: volume = cilt; ses düzeyi
+soz: platform = peron
+soz: in a hurry = acelesi olan
+soz: terrible = korkunç
+anlat: Trombon üç kez geçer: unutulmuş nesne, sorulan soru, korkunç gürültü. Dördüncü geçişte adı değişir: keman. {On purpose} kesiti tek başına bir topluluğun doğduğunu söyler.
+anlat: Yazma görevi: Unutulmuş bir nesne iki yabancıyı buluştursun. On–on iki İngilizce cümle; nesne üç kez geçsin, en az iki kesit cümle olsun. {connect} sözcüğü yasak: Bağı göster.
+[dene]
+sec|Biri kemanını neden “bilerek” kaybetti?|Müziğe katılmak için|Eskidiği için;Yolculuk uzadığı için;Bay Quillʼi kızdırmak için|{On purpose.}
+sec|“Bu yer boş mu?” (trende koltuk)|{Is this seat free?}|{Is this place empty?};{Is this ground free?};{Is this floor vacant?}|{seat}
+sirala|“Bana yer var mı?”|{Is there room for me?}|{place}|boşluk: {room}
+yaz|“Raf” sözcüğünü İngilizce yaz.|{shelf}||çoğulu {shelves}
+dinle|{I'm in a hurry.}|Acelem var.|Açım.;Üzgünüm.;Hastayım.|{in a hurry}
+[test]
+esle|“Yer”i eşleştir.|koltuk={seat};boşluk={room};mekân={place};içerideki zemin={floor}||Dört yer
+sec|{He had eleven, all left.} cümlesinde {left} ne demektir?|sol|kalan;ayrılmış;unutulmuş|eldiven
+sirala|“Eldiven yerde duruyor.”|{The glove is on the floor.}|{ground}|içeride: {floor}
+dinle|{This is a lovely place.}|Burası çok güzel bir yer.|Bu yer boş.;Burası çok uzak.;Bu yeri severler.|{place}
+sec|{By April nobody was in a hurry.} neyi anlatır?|Yolcular müziği dinlemeye başladı.|Trenler durdu.;Büro kapandı.;Kadın gitti.|{platform two}
+yaz|“Peron” sözcüğünü İngilizce yaz.|{platform}||{plat-form}
+sec|Kaybolan eldiven bulundu mu?|Hayır, ama başka bir şey bulundu.|Evet, rafta duruyordu.;Evet, trombonun içindeydi.;Hayır, satılmıştı.|bağ
+sec|“Senin yerinde olsam”|{If I were you}|{In your place of};{On your seat};{If I am your room}|kalıp
+
+@@
+sec|{This museum is worth ___.}|{visiting}|{to visit};{visit};{visited}|{worth} + {-ing}
+esle|Sözcüğü anlamıyla eşleştir.|{field}=tarla;{shelf}=raf;{oven}=fırın;{waiter}=garson||Yeni sözler
+sirala|“Umarım sen de iyisindir.”|{I hope you are well, too.}|{wish}|{hope}
+dinle|{You look lost. Can I help?}|Kaybolmuş gibisiniz. Yardım edeyim mi?|Kaybettiniz. Üzgünüm.;Yolu biliyor musunuz?;Bir şey mi arıyordum?|{look lost}
+sec|Forsterʼın insanları yer altındaki odalarda anlattığı öykü hangisidir?|{The Machine Stops}|{Howards End};{A Room with a View};{Goblin Market}|1909

@@ -1,0 +1,295 @@
+@ 1
+tablo: Okumanın dört ortacı|Ortaç;Türkçe|{მკითხველი};okuyan|{წაკითხული};okunmuş|{წასაკითხი};okunacak|{წაუკითხავი};okunmamış
+tablo: Bulaşığın üç hâli|Ortaç;Durum|{დასარეცხი};yıkanacak|{დარეცხილი};yıkanmış|{დაურეცხავი};yıkanmamış
+anlat: Üçüncü sözcükte olumsuzluk ortada saklanır: {და-უ-რეცხ-ავი}. Önek yerinde kalır, {უ} ondan sonra gelir.
+anlat: Bir oda, bir anne ve bir sürü ortaç. Hangi iş gerçekten yapılmış?
+kon: დედა: ეს რა არის? = Bu ne?
+kon: ბექა: დასარეცხი მაისური. = Yıkanacak tişört.
+kon: დედა: და ეს? = Ya bu?
+kon: ბექა: წასაკითხი წიგნი. = Okunacak kitap.
+kon: დედა: ესეც? = Bu da mı?
+kon: ბექა: არა, ეს დასაწერი დავალებაა. = Hayır, bu yazılacak ödev.
+kon: დედა: ამ ოთახში რამე გაკეთებულია? = Bu odada yapılmış bir şey var mı?
+kon: ბექა: კი. შეჭმული ტორტი. = Evet. Yenmiş bir pasta.
+kon: დედა: ეს ჩემი ტორტი იყო! = O benim pastamdı!
+kon: ბექა: მაშინ ... გამოსაცხობი ტორტი. = O zaman ... pişirilecek bir pasta.
+yanlis: {უწაკითხავი წიგნი}|{წაუკითხავი წიგნი}|{უ} önekten sonra
+yanlis: {წასაკითხული წიგნი}|{წასაკითხი წიგნი}|okunacak: {სა-…-ი}
+soz: დავალება = ödev, görev
+soz: მაისური = tişört
+soz: ჭურჭელი = bulaşık, kap kacak
+soz: გაკეთებული = yapılmış
+soz: შეჭმული = yenmiş
+soz: გამოსაცხობი = (fırında) pişirilecek
+soz: დასარეცხი = yıkanacak
+soz: წაუკითხავი = okunmamış
+orn: დასარეცხი ჭურჭელი სად არის? = Yıkanacak bulaşık nerede?
+orn: ეს წერილი ჯერ წაუკითხავია. = Bu mektup henüz okunmamış.
+orn: ყველაფერი გაკეთებულია. = Her şey yapılmış.
+[dene]
+sec|Odada tamamlanmış tek iş nedir?|pastanın yenmesi|ödevin yazılması;tişörtün yıkanması;kitabın okunması|{შეჭმული}
+sec|“Yazılmamış mektup” hangisidir?|{დაუწერელი წერილი}|{დასაწერი წერილი};{დაწერილი წერილი};{უდაწერელი წერილი}|{და-უ-წერ-ელი}
+[test]
+esle|Ortacı anlamıyla eşleştir.|{მკითხველი}=okuyan;{წაკითხული}=okunmuş;{წასაკითხი}=okunacak;{წაუკითხავი}=okunmamış||Dört ortaç
+sirala|“Yıkanacak bulaşık burada.”|{დასარეცხი ჭურჭელი აქ არის.}|{დარეცხილი}|{და-სა-}
+sec|{ეს ___ ტორტია, ხვალ გამოვაცხობთ.}|{გამოსაცხობი}|{გამომცხვარი};{შეჭმული};{გამოუცხობელს}|yarın pişecek
+
+@ 2
+tablo: Üç katman, üç dil|Katman;Kanıt dili|belgeli;{წყაროს მიხედვით}|söylence;{ლეგენდა ამბობს}|kurmaca;{ავტორმა გამოიგონა}
+tablo: Aynı taşa üç soru|Kim?;Sorusu|{ისტორიკოსი};Ne oldu?|{რომანისტი};Nasıl bir duyguydu?|{არქეოლოგი};Geriye ne kaldı?
+anlat: Bir köprü, üç katman. Hangi cümle hangisine ait? (Köprü ve kişiler düşseldir; bu ders için yazıldı.)
+oku: წყაროს მიხედვით, ხიდი ერთ ზაფხულში ააშენეს. = Kaynağa göre köprü tek bir yazda yapıldı.
+oku: ლეგენდა ამბობს, რომ მდინარე სამი დღე გაჩერდა. = Söylence, ırmağın üç gün durduğunu söyler.
+oku: ავტორმა კი გამოიგონა გოგონა, რომელიც ოსტატებს წყალს უზიდავდა. = Yazar ise ustalara su taşıyan bir kız uydurdu.
+oku: „რატომ გაჩერდა მდინარე?“ ჰკითხა მას კალატოზმა. = “Irmak neden durdu?” diye sordu ona duvarcı ustası.
+oku: „არ გაჩერებულა,“ უპასუხა გოგონამ. „თქვენ მუშაობდით და ვერ გაიგეთ.“ = “Durmadı,” diye yanıtladı kız. “Siz çalışıyordunuz, duymadınız.”
+oku: დღეს ხიდზე ვდგავარ. წყაროსი მჯერა, ლეგენდა მიყვარს, გოგონა კი მახსოვს. = Bugün köprünün üstündeyim. Kaynağa inanıyorum, söylenceyi seviyorum, kızı ise hatırlıyorum.
+anlat: Son cümle tarih romanının bütün sırrıdır: üç katman, üç fiil ({მჯერა, მიყვარს, მახსოვს}). Uydurulan kız, en çok akılda kalan olur.
+yanlis: {წყარო მიხედვით}|{წყაროს მიხედვით}|{მიხედვით} öncesi {-ს}
+yanlis: {ლეგენდა მჯერა.}|{ლეგენდის მჯერა.}|inandığın şey {-ის} alır
+soz: მიხედვით = -e göre
+soz: გამოიგონა = uydurdu; icat etti
+soz: უზიდავდა = (onlara) taşırdı
+soz: ააშენეს = yaptılar, inşa ettiler
+soz: მჯერა = inanıyorum
+soz: არქეოლოგი = arkeolog
+soz: გაჩერდა = durdu
+orn: რუკის მიხედვით, ხიდი აქ არის. = Haritaya göre köprü burada.
+orn: ეს ამბავი ვინ გამოიგონა? = Bu öyküyü kim uydurdu?
+orn: მე შენი მჯერა. = Sana inanıyorum.
+[dene]
+sec|Irmağın üç gün durması hangi katmandadır?|söylence|belgeli;ölçüm;tanıklık|{ლეგენდა ამბობს}
+sec|“Haritaya göre” nasıl denir?|{რუკის მიხედვით}|{რუკა მიხედვით};{რუკას მიხედვა};{რუკით მიხედვით}|{-ის მიხედვით}
+[test]
+esle|Kanıt dilini katmanla eşleştir.|{წყაროს მიხედვით}=belgeli;{ლეგენდა ამბობს}=söylence;{ავტორმა გამოიგონა}=kurmaca;{სავარაუდოდ}=tahmin||Kanıt dili
+sirala|“Bu öyküyü kim uydurdu?”|{ეს ამბავი ვინ გამოიგონა?}|{ვის}|yapan: {ვინ}
+sec|{მე შენ___ მჯერა.}|{ი}|{ს};{თან};{ზე}|{შენი მჯერა}
+
+@ 3
+tablo: “El” ailesi|Sözcük;Türkçe|{ხელი};el|{ხელობა};zanaat|{ხელოსანი};zanaatkâr|{ხელოვნება};sanat|{ხელსაწყო};alet
+tablo: Yapının gövdesi|Bölüm;İşi|{საძირკველი};altta kalır, taşır|{სვეტი};dik durur, taşır|{თაღი};iki yanı birleştirir|{სახურავი};örter
+anlat: Gürcücede sanat da zanaat da elden doğar. Aralarındaki sınırı çizmek isteyen, önce eli ikiye bölmek zorundadır.
+anlat: Bir sınav: Usta soruyor, çırak yanıt arıyor. Doğru yanıt üç kez değişiyor:
+kon: ოსტატი: რომელი ქვაა მთავარი? = En önemli taş hangisi?
+kon: შეგირდი: თაღის შუა ქვა. ყველა ხედავს. = Kemerin orta taşı. Herkes görüyor.
+kon: ოსტატი: კიდევ იფიქრე. = Bir daha düşün.
+kon: შეგირდი: საძირკვლის ქვა? არავინ ხედავს. = Temel taşı mı? Kimse görmüyor.
+kon: ოსტატი: კიდევ. = Bir daha.
+kon: შეგირდი: ... არ ვიცი. = ... Bilmiyorum.
+kon: ოსტატი: ის, რომელიც ხელში გიჭირავს. = Elinde tuttuğun.
+kon: შეგირდი: ეს უბრალო ქვაა! = Bu sıradan bir taş!
+kon: ოსტატი: ყველა უბრალოა, სანამ დადებ. = Koyana kadar hepsi sıradandır.
+yanlis: {თაღი შუა ქვა}|{თაღის შუა ქვა}|kemerin: {-ის}
+yanlis: {შენ ხელში ქვას გიჭირავს.}|{შენ ხელში ქვა გიჭირავს.}|tutulan şey eksiz
+soz: ხელობა = zanaat, meslek
+soz: ხელოსანი = zanaatkâr, usta
+soz: ხელოვნება = sanat
+soz: ხელსაწყო = alet
+soz: მთავარი = ana, en önemli
+soz: გიჭირავს = (elinde) tutuyorsun
+soz: დადებ = koyarsın, koyacaksın
+soz: უბრალო = sıradan, yalın
+orn: ხელში რა გიჭირავს? = Elinde ne tutuyorsun?
+orn: მთავარი კარი სად არის? = Ana kapı nerede?
+orn: ხელოვნება სიყვარულია. = Sanat sevgidir.
+[dene]
+sec|Ustanın yanıtı neyi öğretir?|O anda yaptığın iş en önemlisidir.|Orta taş en ağırıdır.;Temel gereksizdir.;Taşlar aynı değildir.|{ხელში გიჭირავს}
+sec|{ხელობა} ile {ხელოვნება} arasındaki fark nedir?|zanaat – sanat|el – kol;usta – çırak;alet – taş|aynı kök
+[test]
+esle|Sözcüğü anlamıyla eşleştir.|{ხელობა}=zanaat;{ხელოსანი}=zanaatkâr;{ხელოვნება}=sanat;{ხელსაწყო}=alet||{ხელი}
+sirala|“Elinde ne tutuyorsun?”|{ხელში რა გიჭირავს?}|{ვინ}|{გიჭირავს}
+sec|{___ ქვა ყველაზე მაღლაა.} (kemerin)|{თაღის}|{თაღი};{თაღს};{თაღმა}|{-ის}
+
+@ 4
+tablo: Romancının ölçüsü|Durum;Ne yapar?|{წყარო დუმს};konuşur|{წყარო ლაპარაკობს};susar, dinler|{წიგნი მთავრდება};okura gerçeği söyler
+tablo: Kanıt sormanın dili|Soru;Türkçe|{საიდან იცით?};Nereden biliyorsunuz?|{წყარო რომელია?};Kaynak hangisi?|{ეს გამოგონილია?};Bu uydurma mı?
+anlat: Oturum bitti, küçük bir öğrenci söz aldı. Bir köpeğin adı bir keşfe yol açtı:
+kon: მოსწავლე ქეთი: ქალბატონო ნინო, მეფის ძაღლს მართლა „ბროლი“ ერქვა? = Nino Hanım, kralın köpeğinin adı gerçekten “Billur” muydu?
+kon: მწერალი ნინო: არა. ეს ჩემი ძაღლის სახელია. = Hayır. O benim köpeğimin adı.
+kon: მოსწავლე ქეთი: და მეფემ სიმღერა იცოდა? = Peki kral şarkı söylemeyi biliyor muydu?
+kon: მწერალი ნინო: ეს არავის ჩაუწერია. = Bunu kimse yazmamış.
+kon: ისტორიკოსი დავითი: სასახლის ანგარიშში ერთი ჩანგი წერია. = Sarayın hesap defterinde bir çeng yazıyor.
+kon: მწერალი ნინო: ჩანგი? ეს არ ვიცოდი! = Çeng mi? Bunu bilmiyordum!
+kon: ისტორიკოსი დავითი: ორჯერ წერია: ჯერ ნაყიდი, მერე შეკეთებული. = İki kez yazıyor: önce satın alınmış, sonra onarılmış.
+kon: მოსწავლე ქეთი: ესე იგი, უკრავდნენ! = Demek ki çalıyorlarmış!
+kon: მწერალი ნინო: დავით, მეორე გამოცემაში მჭირდებით. = Davit, ikinci baskıda size gereksinimim var.
+anlat: En küçük kanıt en büyük cümleyi kurdu: Kullanılmayan çalgı onarılmaz. Tarihçinin satırı, romancının sahnesi oldu; bağı kuran ise bir öğrenci.
+yanlis: {ეს არავინ ჩაუწერია.}|{ეს არავის ჩაუწერია.}|III. dizide yapan {-ს}
+yanlis: {ძაღლი ბროლი ერქვა.}|{ძაღლს ბროლი ერქვა.}|adı olan {-ს}
+soz: ბროლი = billur, kristal
+soz: ერქვა = adı … idi
+soz: ჩანგი = çeng, arp
+soz: ნაყიდი = satın alınmış
+soz: გამოცემა = baskı, basım
+soz: მჭირდებით = size gereksinimim var
+soz: შეკეთებული = onarılmış
+orn: ბებიას რა ერქვა? = Ninenin adı neydi?
+orn: ეს პური დღეს არის ნაყიდი. = Bu ekmek bugün alınmış.
+orn: შენ მჭირდები. = Sana gereksinimim var.
+[dene]
+sec|Çalgının çalındığını hangi kayıt kanıtlar?|onarılmış olması|satın alınması;köpeğin adı;kralın yaşı|kullanılmayan bozulmaz
+sec|“Ninenin adı neydi?”|{ბებიას რა ერქვა?}|{ბებია რა ერქვა?};{ბებიას ვინ იყო?};{ბებიის რა ჰქვიოდა?}|{-ს ერქვა}
+[test]
+sirala|“Bu ekmek bugün alınmış.”|{ეს პური დღეს არის ნაყიდი.}|{გაყიდა}|{ნაყიდი}
+esle|Soruyu Türkçesiyle eşleştir.|{საიდან იცით?}=Nereden biliyorsunuz?;{წყარო რომელია?}=Kaynak hangisi?;{ეს გამოგონილია?}=Bu uydurma mı?;{ვინ ჩაწერა?}=Kim yazdı?||Kanıt sormak
+sec|{ძაღლ___ ბროლი ერქვა.}|{ს}|{ი};{მა};{ის}|adı olan
+
+@ 5
+tablo: Üç çiçek|Çiçek;Kimin eli?|{პირველი};usta Giorgi|{მეორე, ცოტა მრუდე};çırak Data|{მესამე, სულ სხვა};Dataʼnın çırağı
+tablo: {სვეტი}nin iki evi|Nerede?;Kalıp|taşta;{ტაძრის სვეტი}|kâğıtta;{ცარიელი სვეტი}
+anlat: Ana öyküde üçüncü çiçeği kimin oyduğu söylenmemişti. İşte onun öyküsü (bu ders için yazıldı):
+oku: მესამე ყვავილს თავისი ამბავი აქვს. = Üçüncü çiçeğin kendi öyküsü var.
+oku: დათას შეგირდი ცხრა წლის იყო და ჩაქუჩს ორივე ხელით სწევდა. = Dataʼnın çırağı dokuz yaşındaydı ve çekici iki eliyle kaldırıyordu.
+oku: „აქ ვინ დაინახავს?“ იკითხა მან. = “Burada kim görecek?” diye sordu.
+oku: დათას გაეცინა, თვალები კი დაუსველდა. ამ კითხვას ბევრი წელი ელოდა. = Dataʼnın gülesi geldi, gözleri ise ıslandı. Bu soruyu yıllardır bekliyordu.
+oku: „შენ,“ უპასუხა მან. = “Sen,” diye yanıtladı.
+oku: ბავშვმა ქვას დახედა, მერე თავის ხელებს. = Çocuk taşa baktı, sonra kendi ellerine.
+oku: პირველ ორ ყვავილს ხუთი ფურცელი აქვს. მესამეს – ექვსი. = İlk iki çiçeğin beş yaprağı var. Üçüncünün altı.
+oku: შეცდომაა? თუ ახალი წესი? = Bir yanlış mı? Yoksa yeni bir kural mı?
+anlat: Usta “duvar için” demişti, Data “sen” der. Aynı soru, bir kuşak sonra daha sıcak bir yanıt bulur. Altıncı yaprak ise geleneğin soluk aldığı yerdir.
+yanlis: {დათა გაეცინა.}|{დათას გაეცინა.}|gülesi gelen {-ს}
+yanlis: {პირველი ორს ყვავილს}|{პირველ ორ ყვავილს}|sıfatlar {-ს} almaz
+soz: დაუსველდა = (gözü) ıslandı
+soz: დახედა = (aşağı) baktı
+soz: ფურცელი = yaprak; kâğıt
+soz: წესი = kural
+soz: ორივე = iki, her ikisi
+soz: ელოდა = bekliyordu
+soz: სწევდა = kaldırıyordu
+orn: ეს რა წესია? = Bu nasıl kural?
+orn: ქვემოთ დახედე! = Aşağı bak!
+orn: ყვავილს ხუთი ფურცელი აქვს. = Çiçeğin beş yaprağı var.
+[dene]
+sec|Dataʼnın gözleri neden ıslandı?|Bir zamanlar aynı soruyu kendisi sormuştu.|Toz kaçtı.;Çırağa kızdı.;Çekici düşürdü.|yıllarca bekledi
+sec|Altıncı yaprak neyi düşündürür?|Geleneğin değişerek yaşadığını|Çırağın sayamadığını;Taşın kırıldığını;Çiçeğin gerçek olduğunu|yanlış mı, kural mı?
+[test]
+sirala|“Çiçeğin beş yaprağı var.”|{ყვავილს ხუთი ფურცელი აქვს.}|{ფურცლები}|sayıdan sonra tekil
+sec|{___ გაეცინა.} (Data)|{დათას}|{დათა};{დათამ};{დათათი}|{-ს}
+esle|Çiçeği eliyle eşleştir.|{პირველი}=usta;{მეორე}=biraz eğri;{მესამე}=altı yapraklı;{მეფის სახელი}=büyük harfli||Çatının altı
+
+@ 6
+tablo: Taşa kim işlenmiş?|Yapı;Görünen|Svetitshoveli;mimarın eli ve adı|Korogo;taş taşıyan işçiler|öykümüzdeki tapınak;üç çiçek
+tablo: Kornişteki işler|Gürcüce;Türkçe|{ქვას ტეხს};taş kırıyor|{წყალს ეზიდება};su taşıyor|{ქვას მარხილით მიათრევს};taşı kızakla çekiyor|{კედელს აშენებს};duvar örüyor
+kultur: Dağlık Hada vadisinde küçük, yalın bir yapı vardır: 10. yüzyıl sonundan kalma Korogo kilisesi. Batı cephesinin üst şeridinde çok ender bir şey anlatılır: kilisenin kendi yapılışı! Ocakta taş kıran, harç ve su taşıyan, kızakla blok çeken işçiler art arda dizilmiştir. Kapı yanındaki bir taşta ise bağışçı, elinde yapının planını tutar. Kralların değil, emeğin taşa geçtiği bir duvar.
+anlat: Gece, kornişteki iki işçi konuşuyor (konuşma bu ders için yazıldı):
+kon: პირველი მუშა: რამდენი წელია, ამ ქვას ვეზიდებით? = Bu taşı kaç yıldır taşıyoruz?
+kon: მეორე მუშა: ათასი. = Bin.
+kon: პირველი მუშა: და როდის დავდებთ? = Peki ne zaman bırakacağız?
+kon: მეორე მუშა: როცა ტაძარი დასრულდება. = Tapınak bitince.
+kon: პირველი მუშა: ის ხომ დასრულებულია! = Bitti ya!
+kon: მეორე მუშა: ჩუმად! თუ გაიგეს, ქვას წაგვართმევენ. = Sus! Duyarlarsa taşı elimizden alırlar.
+kon: პირველი მუშა: მერე რა? = Ne olmuş?
+kon: მეორე მუშა: მერე ხელში რა გვეჭირება? = Sonra elimizde ne kalacak?
+yanlis: {ქვა ვეზიდებით.}|{ქვას ვეზიდებით.}|taşınan {-ს}
+yanlis: {ათასი წლები}|{ათასი წელი}|sayıdan sonra tekil
+soz: მუშა = işçi
+soz: მარხილი = kızak
+soz: გეგმა = plan
+soz: ვეზიდებით = taşıyoruz
+soz: დასრულდება = bitecek
+soz: წაგვართმევენ = elimizden alırlar
+soz: ტეხს = kırıyor
+orn: მუშებმა სახლი ააშენეს. = İşçiler evi yaptı.
+orn: ჩვენი გეგმა მარტივია. = Planımız basit.
+orn: ფილმი როდის დასრულდება? = Film ne zaman bitecek?
+[dene]
+sec|Korogoʼnun kornişi neyi anlatır?|kilisenin yapılışını|kralın avını;bir düğünü;deniz yolculuğunu|işçiler taşta
+sec|İşçi taşı neden bırakmak istemez?|Elinde yaptığı işten başka bir şey yoktur.|Taş altındır.;Yol uzundur.;Usta kızar.|{ხელში რა გვეჭირება?}
+[test]
+sirala|“İşçiler evi yaptı.”|{მუშებმა სახლი ააშენეს.}|{მუშები}|yapan: {-მა}
+esle|İşi Türkçesiyle eşleştir.|{ქვას ტეხს}=taş kırıyor;{წყალს ეზიდება}=su taşıyor;{კედელს აშენებს}=duvar örüyor;{გეგმა უჭირავს}=planı tutuyor||Korniş
+sec|Bağışçı elinde ne tutar?|yapının planını|çekiç;taç;çiçek|kapı yanındaki taş
+
+@ 7|Yazma|Müze etiketi
+anlat: Müzede bir nesnenin yanında altı satırlık yer var. Az yer, çok dürüstlük ister: Ne biliyoruz, ne çıkarıyoruz, neyi bilmiyoruz? Örnek etiket (bu ders için yazıldı):
+oku: ხის კოვზი. უცნობი ოსტატი. დაახლოებით ასი წლის. = Tahta kaşık. Bilinmeyen usta. Yaklaşık yüz yaşında.
+oku: სახელური მარცხნივ არის გაცვეთილი: პატრონი ცაცია იყო. = Sapı sol yandan aşınmış: Sahibi solaktı.
+oku: კიდეზე პატარა ნაკბენი ჩანს. სავარაუდოდ, ბავშვის. = Kenarında küçük bir diş izi görünüyor. Büyük olasılıkla bir çocuğun.
+oku: კოვზი ორჯერ არის შეკეთებული, ორი სხვადასხვა ხელით. = Kaşık iki kez, iki ayrı elle onarılmış.
+oku: არ ვიცით, ვინ გააკეთა. = Kimin yaptığını bilmiyoruz.
+oku: ვიცით, რომ მისი გადაგდება არავის უნდოდა. = Onu atmayı kimsenin istemediğini biliyoruz.
+soz: კოვზი = kaşık|foto/1f944
+soz: სახელური = sap, kol, tutacak
+soz: გაცვეთილი = aşınmış
+soz: პატრონი = sahip
+soz: ცაცია = solak
+soz: ნაკბენი = ısırık, diş izi
+soz: კიდე = kenar
+soz: დაახლოებით = yaklaşık
+tablo: Etiketin dört basamağı|Basamak;Örnek|ne;{ხის კოვზი}|iz;{გაცვეთილი სახელური}|çıkarım;{პატრონი ცაცია იყო}|sınır;{არ ვიცით, ვინ გააკეთა}
+tablo: Bildiğin kadar söyle|Bilgi;Sözcük|gördüğüm;{ჩანს}|çıkardığım;{სავარაუდოდ}|bilmediğim;{უცნობია}
+anlat: Etiketin son cümlesi bir çıkarımdır ama duyguyu taşır: İki onarım, bir sevgi demektir. “Çok değerli bir kaşık” deseydi hiçbir şey söylememiş olurdu.
+yanlis: {კოვზი ხის არის გაკეთებული.}|{კოვზი ხისგან არის გაკეთებული.}|-den yapılmış: {-სგან}
+yanlis: {დაახლოებით ზუსტად ასი წლის}|{დაახლოებით ასი წლის}|yaklaşık ya da tam: biri
+orn: მაგიდა ხისგან არის გაკეთებული. = Masa ahşaptan yapılmış.
+orn: ჩემი ძმა ცაციაა. = Erkek kardeşim solaktır.
+orn: დაახლოებით ხუთი წუთი დარჩა. = Yaklaşık beş dakika kaldı.
+anlat: Yazma görevi: Evinden eski, sıradan bir nesne seç. Sekiz–on Gürcüce cümlelik bir müze etiketi yaz: iki iz, iki çıkarım, bir “bilmiyoruz”. Övgü sıfatı kullanma; değeri iz göstersin.
+[dene]
+sec|Sahibinin solak olduğu nereden anlaşılır?|sapın sol yandan aşınmasından|diş izinden;kaşığın yaşından;onarımdan|iz → çıkarım
+sec|{სავარაუდოდ} sözcüğü neden gerekli?|Çocuğa ait olduğu kesin değildir.|Cümle uzun olsun diye.;Kaşık küçük olduğu için.;Etiket boş kalmasın diye.|ölçülü sav
+yaz|“Kaşık” sözcüğünü Gürcüce yaz.|{კოვზი}||{კოვზ-ი}
+sirala|“Masa ahşaptan yapılmış.”|{მაგიდა ხისგან არის გაკეთებული.}|{ხეზე}|{-სგან}
+dinle|{ჩემი ძმა ცაციაა.}|Erkek kardeşim solaktır.|Erkek kardeşim sağırdır.;Erkek kardeşim soldadır.;Kardeşim sessizdir.|{ცაცია}
+[test]
+esle|Basamağı örneğiyle eşleştir.|ne={ხის კოვზი};iz={ნაკბენი};çıkarım={პატრონი ცაცია იყო};sınır={არ ვიცით}||Etiket
+sec|Hangi cümle değeri iz ile gösterir?|{კოვზი ორჯერ არის შეკეთებული.}|{კოვზი ძალიან ლამაზია.};{კოვზი საუკეთესოა.};{კოვზი ძვირფასია.}|göster, övme
+sirala|“Yaklaşık beş dakika kaldı.”|{დაახლოებით ხუთი წუთი დარჩა.}|{ზუსტად}|{დაახლოებით}
+yaz|“Yaklaşık” sözcüğünü Gürcüce yaz.|{დაახლოებით}||{ახლოს}: yakın
+sec|{კოვზი ხის___ არის გაკეთებული.}|{გან}|{ზე};{თან};{ში}|-den
+dinle|{მისი გადაგდება არავის უნდოდა.}|Onu atmayı kimse istemiyordu.|Onu herkes atmak istedi.;Onu kimse bulamadı.;Onu almak yasaktı.|{გადაგდება}
+sec|Etikette “bilmiyoruz” yazmak neden iyidir?|Okur öteki cümlelere daha çok güvenir.|Yer doldurur.;Müzeyi gizler.;Ustayı küçültür.|sınır, güven verir
+sec|“Kenar” sözcüğü hangisidir?|{კიდე}|{კიდევ};{კიდია};{კიბე}|{კიდევ}: daha
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özetteki ortaçlardan üçüyle, henüz yapılmamış bir şeyi anlat; okur onu görsün.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Okunacak kitap;{წასაკითხი წიგნი}|Kaynağa göre;{წყაროს მიხედვით}|Sana inanıyorum;{შენი მჯერა}|Adı … idi;{... ერქვა}|Elinde tutuyorsun;{ხელში გიჭირავს}|Ahşaptan;{ხისგან}|Yaklaşık;{დაახლოებით}
+anlat: Çeviri tuzağı: “Kurmak” Gürcücede beş alet ister. Yapı {ააშენა}, okul ya da dernek {დააარსა}, parçalı dolap {ააწყო}, saat {მომართა}, sofra {გაშალა}. “Hayal kurdu” ise {იოცნება}: Orada kurulan şey tek fiilin içindedir.
+yanlis: “Saati kurdum.” = {საათი ავაშენე.}|“Saati kurdum.” = {საათი მოვმართე.}|{ავაშენე}: inşa ettim
+orn: ბაბუამ სკოლა დააარსა. = Dedem bir okul kurdu.
+orn: კარადა თვითონ ავაწყვე. = Dolabı kendim kurdum.
+orn: სუფრა გავშალეთ. = Sofrayı kurduk.
+soz: დააარსა = (kurum) kurdu
+soz: ააწყო = (parçaları) kurdu, monte etti
+soz: მომართა = (saati) kurdu
+soz: იოცნება = hayal kurdu
+oku: მოკლე ფეხი = Kısa ayak
+oku: ბაბუამ სკამი გააკეთა. ერთი ფეხი ოდნავ მოკლე გამოვიდა. = Dedem bir sandalye yaptı. Bir ayağı biraz kısa oldu.
+oku: „გავასწორებ,“ თქვა, მაგრამ მანამდე მე დამსვა, ოთხი წლის. = “Düzeltirim,” dedi, ama ondan önce beni oturttu; dört yaşındaydım.
+oku: სკამი შეირხა. მე გავიცინე და კიდევ შევაქანე. = Sandalye oynadı. Güldüm ve bir daha salladım.
+oku: ბაბუამ ჩაქუჩი დადო. = Dedem çekici bıraktı.
+oku: მას შემდეგ ჩვენი ოჯახის ყველა ბავშვი იმ სკამზე იზრდებოდა. = O günden sonra ailemizin bütün çocukları o sandalyede büyüdü.
+oku: შარშან რესტავრატორმა მითხრა: „კარგი სკამია, ერთი შეცდომა აქვს. გავასწორო?“ = Geçen yıl onarımcı bana “İyi sandalye, bir kusuru var. Düzelteyim mi?” dedi.
+oku: „ჯერ დაბრძანდით,“ ვუთხარი მე. = “Önce buyurun oturun,” dedim.
+oku: ის დაჯდა, შეირხა და გაიღიმა. „არა,“ თქვა. „დასრულებულია.“ = Oturdu, sallandı ve gülümsedi. “Hayır,” dedi. “Tamamlanmış.”
+soz: გავასწორებ = düzeltirim
+soz: დამსვა = beni oturttu
+soz: შევაქანე = salladım
+soz: იზრდებოდა = büyürdü
+soz: შარშან = geçen yıl
+soz: შეირხა = kıpırdadı, oynadı
+soz: დასრულებულია = tamamlanmış, bitmiş
+anlat: “Kusur” ile “tamamlanmış” aynı ayağın iki adıdır. Usta düzeltmeyi bilir; büyük usta düzeltmemeyi de bilir. Onarımcı anlatılınca değil, oturunca anlar.
+anlat: Yazma görevi: Kusuru sayesinde sevilen bir nesnenin öyküsünü on–on iki Gürcüce cümlede yaz. En az üç ortaç kullan. Neden sevildiğini söyleme; birini o nesneye dokundur.
+[dene]
+sec|Dede ayağı neden düzeltmedi?|Çocuk sallanmayı sevdi.|Aleti kayboldu.;Zamanı yoktu.;Kusuru görmedi.|{გავიცინე}
+sec|“Saati kurdum.”|{საათი მოვმართე.}|{საათი ავაშენე.};{საათი დავაარსე.};{საათი გავშალე.}|{მომართა}
+sirala|“Dolabı kendim kurdum.”|{კარადა თვითონ ავაწყვე.}|{ავაშენე}|parça: {ააწყო}
+yaz|“Geçen yıl” nasıl yazılır?|{შარშან}||{შარ-შან}
+dinle|{ბაბუამ სკოლა დააარსა.}|Dedem bir okul kurdu.|Dedem okula gitti.;Dedem okulu boyadı.;Dedem okulda çalıştı.|{დააარსა}
+[test]
+esle|“Kurmak”ı eşleştir.|yapı={ააშენა};okul={დააარსა};saat={მომართა};sofra={გაშალა}||Dört kuruş
+sec|Onarımcı neden “tamamlanmış” dedi?|Kusurun bir işe yaradığını anladı.|Sandalye yeniydi.;Yorulmuştu.;Para istemedi.|oturunca
+sirala|“Sofrayı bahçede kurduk.”|{სუფრა ბაღში გავშალეთ.}|{ავაშენეთ}|{გაშალა}
+dinle|{ერთი შეცდომა აქვს.}|Bir kusuru var.|Bir sandalyesi var.;Bir sorusu var.;Bir ayağı var.|{შეცდომა}
+sec|{ოცნება} hangi “kurmak”tır?|hayal kurmak|saat kurmak;okul kurmak;tuzak kurmak|{იოცნება}
+yaz|“Kısa” sözcüğünü Gürcüce yaz.|{მოკლე}||{მოკლ-ე}
+sec|{სკამ___ ერთი ფეხი მოკლე აქვს.}|{ს}|{ი};{მა};{ის}|sahip olan
+sec|Öykünün son sözcüğü hangi ortaçtır?|yapılmış, bitmiş|yapılacak;yapılmamış;yapan|{დასრულებული}
+
+@@
+sec|{ეს წიგნი ჯერ ___.} (okunmadı)|{წაუკითხავია}|{წასაკითხავს};{წაკითხულია};{უკითხავს}|{წა-უ-კითხ-ავი}
+esle|Sözcüğü anlamıyla eşleştir.|{კოვზი}=kaşık;{მუშა}=işçi;{წესი}=kural;{გეგმა}=plan||Yeni sözler
+sirala|“Haritaya göre köprü burada.”|{რუკის მიხედვით, ხიდი აქ არის.}|{რუკა}|{-ის მიხედვით}
+dinle|{ხელში რა გიჭირავს?}|Elinde ne tutuyorsun?|Eline ne oldu?;Elini kim tuttu?;Ellerin neden kirli?|{გიჭირავს}
+sec|Korogo kilisesinin işçileri nerede görünür?|kornişte, taşa oyulmuş|bir kitapta;kubbede altınla;bir madalyada|10. yüzyıl

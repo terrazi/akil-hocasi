@@ -1,0 +1,295 @@
+@ 1
+tablo: Söylenen ve kastedilen|Söylenen;Kastedilen|{აქ ცივა.};{დახურე ფანჯარა.}|{უკვე გვიანია.};{წადით შინ.}|{ლამაზი კაბა აცვია.};{ცუდად მღერის.}|{მარილი ხომ არ არის?};{მარილი მომაწოდე.}
+tablo: Ricayı yumuşatanlar|Kalıp;Türkçe|{ხომ არ შეგიძლია ...?};… -ebilir misin acaba?|{იქნებ ...};belki … (nazik öneri)|{თუ არ შეწუხდები, ...};zahmet olmazsa …
+anlat: Bir ev sahibesi ve imadan hiç anlamayan bir konuk. Her cümlenin altında tek bir söz var: “Gidin!”
+kon: დიასახლისი: ოჰ, უკვე თორმეტი საათია! = Oo, saat on iki olmuş bile!
+kon: სტუმარი: დრო როგორ გარბის! = Zaman nasıl da koşuyor!
+kon: დიასახლისი: ხვალ ადრე ვდგები. = Yarın erken kalkıyorum.
+kon: სტუმარი: მეც! კიდევ ერთი ჩაი? = Ben de! Bir çay daha?
+kon: დიასახლისი: ჩაი ... დამთავრდა. = Çay ... bitti.
+kon: სტუმარი: არა უშავს, წყალიც კარგია. = Olsun, su da güzel.
+kon: დიასახლისი: ჩემს ქმარს უკვე სძინავს. = Kocam çoktan uyuyor.
+kon: სტუმარი: რა კარგად ხვრინავს! = Ne güzel horluyor!
+kon: დიასახლისი: ... პალტო მოგიტანოთ? = ... Paltonuzu getireyim mi?
+kon: სტუმარი: გმადლობთ, არ მცივა. = Teşekkür ederim, üşümüyorum.
+anlat: Konuk her cümlenin sözünü anlar, hiçbirinin işini anlamaz. İma iki kişiliktir: Biri örtüyle verir, öteki örtüyü kaldırır.
+yanlis: {მე ცივა.}|{მე მცივა.}|üşüyen kişi: {მ-}
+yanlis: {იქნებ ფანჯარა დახურავ?}|{იქნებ ფანჯარა დახურო?}|{იქნებ} + dilek kipi
+soz: დამთავრდა = bitti
+soz: ხვრინავს = horluyor
+soz: ვდგები = (ayağa) kalkıyorum
+soz: არა უშავს = önemli değil, olsun
+soz: ქმარი = koca, eş
+soz: იქნებ = belki
+soz: მცივა = üşüyorum
+soz: კაბა = elbise
+orn: არა უშავს, ხდება ხოლმე. = Olsun, olur böyle şeyler.
+orn: მცივა, ფანჯარა დახურე. = Üşüyorum, pencereyi kapat.
+orn: ფილმი დამთავრდა. = Film bitti.
+[dene]
+sec|{„პალტო მოგიტანოთ?“} ne demek ister?|Artık gidin.|Üşüyor musunuz?;Paltonuz güzel.;Dışarısı soğuk.|ima
+sec|“Üşüyorum.”|{მცივა.}|{ცივა.};{გცივა.};{ვცივარ.}|{მ-}
+[test]
+esle|Söyleneni kastedilenle eşleştir.|{აქ ცივა}=Pencereyi kapat.;{უკვე გვიანია}=Gidin artık.;{მარილი ხომ არ არის?}=Tuzu uzat.;{ლამაზი კაბა აცვია}=Kötü söylüyor.||İma
+sirala|“Üşüyorum, pencereyi kapat.”|{მცივა, ფანჯარა დახურე.}|{გააღე}|{მცივა}
+dinle|{ჩაი დამთავრდა.}|Çay bitti.|Çay demlendi.;Çay soğudu.;Çay geldi.|{დამთავრდა}
+
+@ 2
+tablo: Araç ve panzehiri|Söz;Sorulacak soru|{ყველამ იცის};{ვინ?}|{მხოლოდ დღეს!};{ხვალ რა შეიცვლება?}|{საუკეთესო};{რის მიხედვით?}|{არავის დაუჩივლია};{ვინმემ სცადა?}
+anlat: Aşağıdaki ilanda tek yalan yok. Her cümleden sonra dur ve tablodaki soruyu sor (bu ders için yazıldı):
+oku: ჩვენი ქოლგა ქალაქის ერთ-ერთი საუკეთესო ქოლგაა! = Şemsiyemiz kentin en iyi şemsiyelerinden biridir!
+oku: მზიან ამინდში ის არასოდეს გაფუჭებულა. = Güneşli havada hiç bozulmadı.
+oku: ას მყიდველს ვკითხეთ და ყველამ გვიპასუხა. = Yüz müşteriye sorduk, hepsi yanıt verdi.
+oku: მეცნიერები ამბობენ, რომ წვიმა სველია. = Bilim insanları yağmurun ıslak olduğunu söylüyor.
+oku: ფასი განახევრდა! = Fiyat yarıya indi!
+oku: გუშინ ის გავაორმაგეთ. = Dün iki katına çıkarmıştık.
+oku: იჩქარეთ: ქოლგები მალე დამთავრდება, რადგან მხოლოდ სამი გვაქვს. = Acele edin: Şemsiyeler yakında bitecek, çünkü yalnız üç tane var.
+anlat: Altıncı cümle ilanın yazmayacağı cümledir; ama öteki beşini çözen de odur. Dürüst ilan, okurun soracağını önce kendi söyler.
+yanlis: {ერთ-ერთი საუკეთესო ქოლგები}|{ერთ-ერთი საუკეთესო ქოლგა}|-lerden biri: tekil
+yanlis: {ყველამ გვიპასუხეს.}|{ყველამ გვიპასუხა.}|{ყველა} tekil fiil ister
+soz: ერთ-ერთი = -lerden biri
+soz: განახევრდა = yarıya indi
+soz: გავაორმაგეთ = iki katına çıkardık
+soz: იჩქარეთ = acele edin
+soz: სცადა = denedi
+soz: მეცნიერი = bilim insanı
+soz: მალე = yakında
+soz: რის მიხედვით = neye göre
+orn: ის ერთ-ერთი საუკეთესო მოსწავლეა. = O en iyi öğrencilerden biri.
+orn: იჩქარე, გვაგვიანდება! = Acele et, geç kalıyoruz!
+orn: მალე მოვალ. = Yakında geleceğim.
+[dene]
+sec|{„ყველამ გვიპასუხა“} neyi söylemiyor?|Ne yanıt verdiklerini|Kaç kişi olduklarını;Soru sorulduğunu;Müşteri olduklarını|{რა უპასუხეს?}
+sec|{საუკეთესო} sözüne hangi soru uyar?|{რის მიხედვით?}|{სად არის?};{რომელი საათია?};{ვისი ბრალია?}|neye göre
+[test]
+sirala|“Yakında geleceğim ben.”|{მე მალე მოვალ.}|{გვიან}|{მალე}
+esle|Aracı panzehiriyle eşleştir.|{ყველამ იცის}={ვინ?};{მხოლოდ დღეს}={ხვალ რა შეიცვლება?};{საუკეთესო}={რის მიხედვით?};{არავის დაუჩივლია}={ვინმემ სცადა?}||Dört soru
+sec|{ერთ-ერთი საუკეთესო ___}|{წიგნი}|{წიგნები};{წიგნებს};{წიგნებით}|tekil
+
+@ 3
+tablo: Güven ailesi|Sözcük;Türkçe|{ნდობა};güven|{სანდო};güvenilir|{ვენდობი};ona güveniyorum|{გენდობი};sana güveniyorum|{უნდობლობა};güvensizlik
+tablo: Var mı, yok mu?|Kök;Var;Yok|{სინდისი};{სინდისიერი};{უსინდისო}|{ეჭვი};{საეჭვო};{უეჭველი}|{ნიღაბი};{ნიღბიანი};{უნიღბო}
+anlat: {სინდისი} (vicdan) taşıyan {სინდისიერი}, taşımayan {უსინდისო}. Dikkat: {ეჭვიანი} “kuşkulu” değil, “kıskanç, kuşkucu” kişidir!
+anlat: Maske dükkânında zor bir istek: Hem saklayacak hem güven verecek.
+kon: ქალი: ნიღაბი მინდა. სანდო. = Bir maske istiyorum. Güvenilir olsun.
+kon: გამყიდველი: სანდო ნიღაბი? = Güvenilir maske mi?
+kon: ქალი: ისეთი, რომ ვერავინ მიცნოს. = Kimsenin beni tanıyamayacağı türden.
+kon: გამყიდველი: აი, ეს: მშვიდი სახე. ყველაზე კარგად იყიდება. = İşte bu: sakin yüz. En çok o satılıyor.
+kon: ქალი: და ეს? = Ya bu?
+kon: გამყიდველი: ეს სარკეა, ქალბატონო. = O ayna, hanımefendi.
+kon: ქალი: ... ესეც მშვიდია. რა ღირს? = ... Bu da sakin. Kaç para?
+yanlis: {ძმა ვენდობი.}|{ძმას ვენდობი.}|kime güvenir: {-ს}
+yanlis: {ეჭვიანი ზარი} (kuşkulu telefon)|{საეჭვო ზარი}|{ეჭვიანი}: kıskanç
+soz: ვენდობი = (ona) güveniyorum
+soz: გენდობი = sana güveniyorum
+soz: უნდობლობა = güvensizlik
+soz: მშვიდი = sakin
+soz: იყიდება = satılıyor, satılık
+soz: სინდისი = vicdan
+soz: სინდისიერი = vicdanlı
+soz: ეჭვიანი = kıskanç, kuşkucu
+orn: მე შენ გენდობი. = Sana güveniyorum.
+orn: ეს სახლი იყიდება. = Bu ev satılık.
+orn: მშვიდად ილაპარაკე. = Sakin konuş.
+[dene]
+sec|Kadın aynada ne görür?|“sakin yüz” maskesini kendi yüzünde|satıcıyı;başka bir müşteriyi;fiyatı|{ესეც მშვიდია}
+sec|“Vicdansız” hangisidir?|{უსინდისო}|{სინდისიერი};{უნიღბო};{უნდობელი ხმა}|{უ-…-ო}
+[test]
+esle|Sözcüğü anlamıyla eşleştir.|{სანდო}=güvenilir;{საეჭვო}=kuşkulu;{ეჭვიანი}=kıskanç;{მიამიტი}=saf||Güven ve kuşku
+sirala|“Bu ev satılık değil.”|{ეს სახლი არ იყიდება.}|{ყიდის}|{იყიდება}
+sec|{მე შენ ___.} (sana güveniyorum)|{გენდობი}|{ვენდობი};{მენდობი};{ენდობა}|{გ-}: sana
+
+@ 4
+tablo: Üç kırmızı ışık|Söz;İşaret|{სასწრაფოა!};acele|{არავის უთხრათ!};gizlilik|{კოდი მითხარით!};kod
+tablo: Üç güvenli yanıt|Söz;Türkçe|{თვითონ დავრეკავ.};Kendim ararım.|{ჯერ შვილს ვკითხავ.};Önce çocuğuma sorarım.|{სახელი და გვარი მითხარით.};Adınızı ve soyadınızı söyleyin.
+anlat: Bir hafta sonra telefon yine çaldı. Bu kez arayan “torun”du. Nine artık öğretmen:
+kon: უცნობი: ბებო, მე ვარ! გავცივდი, ხმა შემეცვალა. = Nine, benim! Üşüttüm, sesim değişti.
+kon: ბებია: რომელი ხარ, შვილო? = Hangisisin yavrum?
+kon: უცნობი: შენი შვილიშვილი! ფული სასწრაფოდ მჭირდება. = Torunun! Acilen para gerek.
+kon: ბებია: ვაი, საწყალი! მითხარი, ჩვენს კატას რა ჰქვია? = Vah zavallım! Söyle bakayım, kedimizin adı ne?
+kon: უცნობი: ... მურკა? = ... Murka mı?
+kon: ბებია: ჩვენ კატა არასოდეს გვყოლია. = Bizim hiç kedimiz olmadı.
+kon: უცნობი: ... კავშირი ცუდია, ბებო! = ... Hat kötü, nine!
+kon: ბებია: კავშირი კარგია, შვილო. კითხვა იყო ცუდი. შენთვის. = Hat iyi yavrum. Soru kötüydü. Senin için.
+anlat: Altın kural: Yanıtını yalnız gerçek yakınının bileceği bir soru sor, sonra telefonu kapatıp onu kendi numarasından ara. Ailece bir “parola soru” belirlemek de iyi bir alışkanlıktır.
+yanlis: {კატა არასოდეს გვქონია.}|{კატა არასოდეს გვყოლია.}|canlıya sahip olmak: {ყოლა}
+yanlis: {ფულს მჭირდება.}|{ფული მჭირდება.}|gereken şey eksiz
+soz: გავცივდი = üşüttüm
+soz: შემეცვალა = (benimki) değişti
+soz: სასწრაფოდ = acilen
+soz: კავშირი = bağlantı, hat
+soz: გვყოლია = bizim olmuş (canlı)
+soz: გვარი = soyadı
+soz: შვილიშვილი = torun
+orn: გავცივდი, ხმა არ მაქვს. = Üşüttüm, sesim yok.
+orn: ძაღლი არასოდეს მყოლია. = Hiç köpeğim olmadı.
+orn: სახელი და გვარი აქ დაწერეთ. = Adınızı ve soyadınızı buraya yazın.
+[dene]
+sec|Ninenin sorusu neden kusursuzdur?|Doğru yanıtı, kedinin olmadığını bilmektir.|Çok uzundur.;Banka sorusudur.;Yanıtı herkes bilir.|tuzak soru
+sec|“Hiç köpeğim olmadı.”|{ძაღლი არასოდეს მყოლია.}|{ძაღლი არასოდეს მქონია.};{ძაღლს არასოდეს ვიყავი.};{ძაღლი არასოდეს მინდოდა.}|canlı: {ყოლა}
+[test]
+esle|Sözü işaretiyle eşleştir.|{სასწრაფოა}=acele;{არავის უთხრათ}=gizlilik;{კოდი მითხარით}=kod;{თვითონ დავრეკავ}=güvenli yanıt||Telefon
+sirala|“Adınızı ve soyadınızı söyleyin.”|{სახელი და გვარი მითხარით.}|{კოდი}|{გვარი}
+dinle|{თვითონ დავრეკავ.}|Kendim ararım.|Beni ararsınız.;Kapıyı çalarım.;Kimseyi aramam.|{თვითონ}
+
+@ 5
+tablo: Doğru söz, yanlış bütün|Söz;Gerçek|{სახელი არ დამვიწყებია};kimse adını unutmaz zaten|{არავის დაუჩივლია};aynı gece kentten ayrılmış|{ექიმებს ცუდი არაფერი უთქვამთ};hekimler hiç görmemiş
+tablo: Keto Nineʼnin üç adımı|Adım;Söz|sor;{შიგნით რა ასხია?}|ısrar et;{ეს პასუხი არ არის.}|adını koy;{ესე იგი, წყალი.}
+anlat: Bir yıl sonra yüksek şapka yine pazardaydı. Öykünün devamı (bu ders için yazıldı):
+oku: ერთი წლის შემდეგ ბაზარში ისევ მაღალი ქუდი გამოჩნდა. = Bir yıl sonra pazarda yine o yüksek şapka belirdi.
+oku: მაგიდაზე ბოთლები ეწყო, წარწერით: „წყალი. სუფთა და ცივი. ორი თეთრი.“ = Masada şişeler dizili, üstlerinde yazı: “Su. Temiz ve soğuk. İki tetri.”
+oku: ზაფხული იყო. რიგი ხიდამდე იდგა. = Yazdı. Kuyruk köprüye kadar uzanıyordu.
+oku: ბებია ქეთომ ერთი ბოთლი დალია და იკითხა: „მეხსიერებისთვისაც კარგია?“ = Keto Nine bir şişe içti ve sordu: “Bellek için de iyi mi?”
+oku: კაცი გაწითლდა: „არა, ქალბატონო. მხოლოდ წყურვილისთვის.“ = Adam kızardı: “Hayır hanımefendi. Yalnız susuzluk için.”
+oku: „უცნაურია,“ თქვა ბებიამ. „მე კი ყველაფერი გამახსენდა.“ = “Tuhaf,” dedi nine. “Oysa ben her şeyi hatırladım.”
+anlat: Aynı su, aynı şişe, aynı adam; değişen yalnız etikettir. Ninenin son sözü ise bir ödüldür: Dürüst satıcıya, eskiden yalan olan iyiliği armağan eder.
+yanlis: {ხიდიმდე}|{ხიდამდე}|-e kadar: {-ამდე}
+yanlis: {ბებია ყველაფერი გაახსენდა.}|{ბებიას ყველაფერი გაახსენდა.}|hatırlayan {-ს}
+soz: წყურვილი = susuzluk
+soz: თეთრი = tetri (kuruş); beyaz
+soz: დალია = içti
+soz: გამოჩნდა = belirdi, göründü
+soz: წარწერა = yazı, etiket
+soz: სუფთა = temiz
+soz: მწყურია = susadım
+orn: მწყურია, წყალი მომეცი. = Susadım, bana su ver.
+orn: სკოლამდე ფეხით მივდივარ. = Okula kadar yürüyorum.
+orn: ერთი ბოთლი წყალი, თუ შეიძლება. = Bir şişe su lütfen.
+[dene]
+sec|İkinci yılda değişen nedir?|etiketteki dürüstlük|şişelerin rengi;suyun tadı;adamın şapkası|{„წყალი“}
+sec|“Köprüye kadar”|{ხიდამდე}|{ხიდში};{ხიდიდან};{ხიდთან}|{-ამდე}
+[test]
+sirala|“Okula kadar yürüyorum.”|{სკოლამდე ფეხით მივდივარ.}|{სკოლიდან}|{-მდე}
+sec|Ninenin “her şeyi hatırladım” sözü nedir?|satıcıya küçük bir armağan|hekim raporu;yakınma;alay|sıcak şaka
+esle|Sözü gerçeğiyle eşleştir.|{არავის დაუჩივლია}=satıcı kaçmıştı;{ექიმებს ცუდი არ უთქვამთ}=hekimler görmemişti;{სახელი არ დამვიწყებია}=kimse unutmaz;{წყალი. სუფთა.}=gerçekten su||Etiket denetimi
+
+@ 6
+tablo: İki düzenbaz|{კინტო};{კვაჭი}|sokağın şakacısı;romanın dolandırıcısı|bir şeftali satar;güveni satar|yakalanınca güler;yakalanınca maske değiştirir
+tablo: Tartının sözleri|Gürcüce;Türkçe|{სასწორი};terazi|{წონა};ağırlık|{წონის};tartıyor|{იწონის};(kendisi) ağır geliyor
+kultur: Eski Tiflis pazarının ustası kintoydu: malını başının üstünde taşıyan seyyar satıcı. Terazisi üstündeydi: Gümüş kemerinden sarkan ipek şalı çeker, seçilen meyveyi içine sarar ve havada tartardı! Hızlı, senli benli ve kurnaz bilinirdi. Bugün onu sahnede görürsün: {კინტოური} adlı kent dansı, bu satıcıların oyunbaz yürüyüşünden doğdu.
+anlat: İpek terazinin karşısında bu kez bir matematik öğretmeni var (konuşma bu ders için yazıldı):
+kon: მასწავლებელი: ეს აბრეშუმი სასწორია? = Bu ipek terazi mi?
+kon: კინტო: საუკეთესო! არასოდეს ტყუის, რადგან არ ლაპარაკობს. = En iyisi! Hiç yalan söylemez, çünkü konuşmaz.
+kon: მასწავლებელი: და რამდენია? = Peki ne kadar geldi?
+kon: კინტო: ზუსტად იმდენი, რამდენიც გჭირდებათ. = Tam size gereken kadar.
+kon: მასწავლებელი: ეს რიცხვი არ არის. = Bu bir sayı değil.
+kon: კინტო: ბატონო, თქვენ რიცხვი გინდათ თუ ატამი? = Beyefendi, siz sayı mı istiyorsunuz, şeftali mi?
+kon: მასწავლებელი: ... ერთი ატამი. ერთი რიცხვია. = ... Bir şeftali. Bir, sayıdır.
+kon: კინტო: მოიგეთ! = Kazandınız!
+yanlis: {რამდენი ატმები?}|{რამდენი ატამი?}|{რამდენი} + tekil
+yanlis: {სასწორს ტყუის.}|{სასწორი ტყუის.}|yapan özne eksiz
+soz: აბრეშუმი = ipek
+soz: სასწორი = terazi
+soz: რიცხვი = sayı
+soz: იმდენი = o kadar
+soz: ატამი = şeftali|foto/1f351
+soz: კინტო = kinto (eski Tiflisʼte seyyar satıcı)
+soz: წონა = ağırlık
+orn: ეს კაბა აბრეშუმისაა. = Bu elbise ipekten.
+orn: რამდენი ატამი გინდათ? = Kaç şeftali istersiniz?
+orn: რიცხვი სიტყვით დაწერეთ. = Sayıyı yazıyla yazın.
+[dene]
+sec|Kintonun terazisi neydi?|ipek şalı|bakır tepsi;ahşap kutu;elleri|{აბრეშუმი}
+sec|“Tam size gereken kadar” neden yanıt değildir?|Ölçü vermez.|Çok uzundur.;Kabadır.;Yanlıştır.|yaldızlı belirsizlik
+[test]
+sirala|“Kaç şeftali istersiniz siz?”|{თქვენ რამდენი ატამი გინდათ?}|{ატმები}|tekil
+esle|Sözcüğü anlamıyla eşleştir.|{სასწორი}=terazi;{აბრეშუმი}=ipek;{რიცხვი}=sayı;{წონა}=ağırlık||Tartı
+sec|{კინტოური} nedir?|kent dansı|bir yemek;bir terazi;bir roman|satıcının yürüyüşü
+
+@ 7|Konuşma|Yalnız gerçeği söyleyen satıcılar
+anlat: Bir yarışma: Eşyanı sat, ama kusurunu da söyle. Yalan söyleyen elenir. Dinle: Dürüstlük kime ne kazandırıyor?
+kon: წამყვანი: წესი ერთია: გაყიდეთ ნივთი და თქვით მხოლოდ სიმართლე. = Tek kural var: Eşyayı satın ve yalnız gerçeği söyleyin.
+kon: ნატა: ეს საწვიმარი ყვითელია. წვიმაში ხელები გისველდება, გუნება კი – არა. = Bu yağmurluk sarı. Yağmurda ellerin ıslanır, keyfin ıslanmaz.
+kon: წამყვანი: ნაკლი? = Kusuru?
+kon: ნატა: ჯიბე ერთი აქვს. მაგრამ ღრმა. = Tek cebi var. Ama derin.
+kon: ლადო: ეს სკამი ჭრიალებს. სამაგიეროდ, ყოველთვის იცით, რომ ვიღაც დაჯდა. = Bu sandalye gıcırdar. Buna karşılık birinin oturduğunu her zaman bilirsiniz.
+kon: წამყვანი: და ვინ იყიდის? = Peki kim alır?
+kon: ლადო: ვინც მარტო ცხოვრობს. = Yalnız yaşayan.
+kon: წამყვანი: ... თქვენ, ქალბატონო ელზა? = ... Siz, Elza Hanım?
+kon: ქალბატონი ელზა: ვყიდი წიგნს: „როგორ ვთქვათ არა“. გირჩევთ, არ იყიდოთ. = Bir kitap satıyorum: “Nasıl Hayır Denir”. Almamanızı öneririm.
+kon: წამყვანი: რატომ? = Neden?
+kon: ქალბატონი ელზა: თუ არ იყიდეთ, ესე იგი, უკვე იცით. = Almadıysanız demek ki zaten biliyorsunuz.
+soz: საწვიმარი = yağmurluk
+soz: ნაკლი = kusur, eksik
+soz: ღრმა = derin
+soz: ჭრიალებს = gıcırdıyor
+soz: სამაგიეროდ = buna karşılık
+soz: გირჩევთ = size öneririm
+soz: ვყიდი = satıyorum
+soz: გუნება = keyif, ruh hâli
+tablo: Dürüst satışın dört cümlesi|Adım;Kalıp|nesne;{ეს ... არის.}|kusur;{ნაკლი ის არის, რომ ...}|karşılığı;{სამაგიეროდ, ...}|kime uygun;{იყიდის ის, ვინც ...}
+tablo: Bir harf, iki yön|Fiil;Türkçe|{ვყიდი};satıyorum|{ვყიდულობ};satın alıyorum
+anlat: {სამაგიეროდ} (buna karşılık) dürüst satışın sihirli sözcüğüdür: Kusuru saklamaz, ona bir iş verir.
+yanlis: {პურს ვყიდი.} (satın alıyorum)|{პურს ვყიდულობ.}|{ვყიდი}: satıyorum
+yanlis: {გირჩევთ, არ იყიდავთ.}|{გირჩევთ, არ იყიდოთ.}|{გირჩევთ} + dilek
+orn: ბაზარში ხილს ვყიდულობ. = Pazarda meyve satın alıyorum.
+orn: გირჩევთ, ადრე მოხვიდეთ. = Erken gelmenizi öneririm.
+orn: კიბე ჭრიალებს. = Merdiven gıcırdıyor.
+anlat: Şimdi sen konuş: Eski bir eşyanı bir dakikada sat. Dört cümleyi kullan; {საუკეთესო, მხოლოდ დღეს, ყველამ იცის} yasak. Dinleyenler iki soru sorsun; “Bu yanıt değil” deme hakları var.
+[dene]
+sec|Lado sandalyenin kusurunu neye çevirdi?|yalnız yaşayana bir yoldaşlığa|indirime;müziğe;şakaya|{ვინც მარტო ცხოვრობს}
+sec|“Meyve satın alıyorum.”|{ხილს ვყიდულობ.}|{ხილს ვყიდი.};{ხილი იყიდება.};{ხილს ვიყიდი გუშინ.}|{ვყიდულობ}
+dinle|{გირჩევთ, ადრე მოხვიდეთ.}|Erken gelmenizi öneririm.|Geç gelmişsiniz.;Erken gelmeyin.;Erkenden çıktım.|{გირჩევთ}
+sirala|“Merdiven gece gıcırdıyor.”|{კიბე ღამით ჭრიალებს.}|{ხვრინავს}|{ჭრიალებს}
+yaz|“Kusur, eksik” sözcüğünü Gürcüce yaz.|{ნაკლი}||{აკლია}: eksik
+[test]
+esle|Adımı kalıbıyla eşleştir.|nesne={ეს სკამი არის};kusur={ნაკლი ის არის};karşılık={სამაგიეროდ};uygun kişi={იყიდის ის, ვინც}||Dürüst satış
+sec|Elza Hanım kitabını almamanızı neden önerir?|“Hayır” demeyi bildiğinizi göstermiş olursunuz.|Kitap kötüdür.;Son bir tane kalmıştır.;Fiyatı yüksektir.|kitabın adı
+sirala|“Pazarda meyve satın alıyorum.”|{ბაზარში ხილს ვყიდულობ.}|{ვყიდი}|satın almak
+yaz|“Yağmurluk” sözcüğünü Gürcüce yaz.|{საწვიმარი}||{წვიმა}: yağmur
+dinle|{სამაგიეროდ, ჯიბე ღრმაა.}|Buna karşılık cebi derin.|Üstelik cebi yırtık.;Ne yazık ki cebi yok.;Bu yüzden cebi boş.|{სამაგიეროდ}
+sec|Kusuru söylemek satıcıya ne kazandırır?|öteki sözlerine güven|daha yüksek fiyat;daha çok zaman;sessizlik|{ნდობა}
+sec|{___ წიგნს.} (satıyorum)|{ვყიდი}|{ვყიდულობ};{იყიდება};{იყიდა}|satmak
+sec|Hangisi yarışmada yasaktır?|{მხოლოდ დღეს!}|{სამაგიეროდ};{ნაკლი ის არის};{იყიდის ის, ვინც}|acele aracı
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özetteki sözleri bir “dur işareti” gibi kullan: Hangi cümleyi duyunca hangisini söylersin?
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Üşüyorum;{მცივა}|-lerden biri;{ერთ-ერთი}|Sana güveniyorum;{გენდობი}|Kedimiz olmadı;{კატა არ გვყოლია}|Susadım;{მწყურია}|Buna karşılık;{სამაგიეროდ}|Demek ki;{ესე იგი}
+anlat: Çeviri tuzağı: “İnanmak” Gürcücede üç basamaktır. Söze inanırsın: {მისი მჯერა} ({-ის}/{-ი} ile). Değere, iyiliğe inanırsın: {სიკეთის მწამს}. Kişiye güvenirsin: {მას ვენდობი} ({-ს} ile). İlk ikisinde inanan ben {მ-} ile gelir, inanılan {-ის} ile.
+yanlis: “Sana inanıyorum.” = {მე შენ მჯერა.}|“Sana inanıyorum.” = {მე შენი მჯერა.}|{შენი}
+orn: მე შენი მჯერა. = Sana inanıyorum.
+orn: სიკეთის მწამს. = İyiliğe inanırım.
+orn: ამ ექიმს ვენდობი. = Bu doktora güveniyorum.
+soz: მწამს = (derinden) inanıyorum
+soz: მჯერა = (söze) inanıyorum
+soz: სიკეთე = iyilik
+oku: ბებიის სვიტერი = Ninenin kazağı
+oku: ბებიამ გიოს სვიტერი მოუქსოვა. ერთი სახელო მუხლამდე იყო. = Ninesi Gioʼya kazak ördü. Bir kolu dizine kadardı.
+oku: „მოგწონს?“ ჰკითხა ბებიამ. = “Beğendin mi?” diye sordu ninesi.
+oku: გიო ტყუილს ვერ ამბობდა. სვიტერს დიდხანს უყურა. = Gio yalan söyleyemezdi. Kazağa uzun uzun baktı.
+oku: „ბებო, ასეთი თბილი სვიტერი არასოდეს მქონია.“ = “Nineciğim, hiç bu kadar sıcak bir kazağım olmamıştı.”
+oku: „და სახელო?“ „სახელო გრძელია. შიგ შენი ხელიც ჩაეტევა.“ = “Ya kolu?” “Kolu uzun. İçine senin elin de sığar.”
+oku: მთელი ზამთარი ასე დადიოდნენ: ერთ სახელოში ორი ხელი. = Bütün kış öyle gezdiler: bir kolda iki el.
+oku: გაზაფხულზე ბებიამ სათვალე იყიდა და სვიტერი დაინახა. = İlkbaharda nine gözlük aldı ve kazağı gördü.
+oku: „რატომ არაფერი მითხარი?“ „გითხარი, ბებო. ყველაფერი გითხარი.“ = “Neden bir şey söylemedin?” “Söyledim nine. Her şeyi söyledim.”
+soz: სვიტერი = kazak
+soz: სახელო = giysi kolu
+soz: ტყუილი = yalan
+soz: მუხლამდე = dize kadar
+soz: ჩაეტევა = içine sığar
+soz: სათვალე = gözlük|foto/1f453
+soz: გაზაფხული = ilkbahar
+anlat: Doğrucu Satıcıʼnın tersi: O doğru sözlerle kandırıyordu, Gio doğru sözlerle koruyor. Aynı araç, iki niyet. Ölçü şu: Karşıdaki gerçeği öğrenince üzülür mü, sarılır mı?
+anlat: Yazma görevi: Yalan söylemeden birini incitmekten kurtaran bir yanıtın öyküsünü on–on iki Gürcüce cümlede yaz. Gerçeğin tümü öyküde bulunsun, ama kırmadan. Bir {სამაგიეროდ} kullan.
+[dene]
+sec|Gio yalan söyledi mi?|Hayır, her sözü doğruydu.|Evet, kazak sıcak değildi.;Evet, kolu kısaydı.;Hayır, hiç konuşmadı.|{ყველაფერი გითხარი}
+sec|“Sana inanıyorum.”|{შენი მჯერა.}|{შენ მჯერა.};{შენს მჯერა.};{შენით მჯერა.}|{-ი}
+sirala|“Bu doktora güveniyorum.”|{ამ ექიმს ვენდობი.}|{მჯერა}|{-ს ვენდობი}
+yaz|“Gözlük” sözcüğünü Gürcüce yaz.|{სათვალე}||{თვალი}: göz
+dinle|{სახელო გრძელია.}|Kolu uzun.|Adı uzun.;Yolu uzun.;Eli uzun.|{სახელო} – {სახელი}
+[test]
+esle|“İnanmak”ı eşleştir.|söze inanmak={მჯერა};değere inanmak={მწამს};kişiye güvenmek={ვენდობი};sana güvenmek={გენდობი}||Üç basamak
+sec|{სახელო} ile {სახელი} farkı nedir?|giysi kolu – ad|el – ayak;ad – soyadı;kazak – kol|bir harf
+sirala|“Hiç bu kadar sıcak kazağım olmadı.”|{ასეთი თბილი სვიტერი არასოდეს მქონია.}|{მყოლია}|eşya: {მქონია}
+dinle|{ტყუილს ვერ ამბობდა.}|Yalan söyleyemezdi.|Yalana inanmazdı.;Hiç konuşmazdı.;Yalanı severdi.|{ტყუილი}
+sec|Kısa cevap “beğenmedim” yerine Gio ne yaptı?|Gerçeğin işe yarayan yanını söyledi.|Konuyu değiştirdi.;Kazağı sakladı.;Annesine sordu.|{სამაგიეროდ} mantığı
+yaz|“İlkbahar” sözcüğünü Gürcüce yaz.|{გაზაფხული}||{ზაფხული}: yaz
+sec|{სიკეთ___ მწამს.}|{ის}|{ე};{ეს};{ით}|{-ის მწამს}
+sec|Doğrucu Satıcı ile Gio arasındaki fark nedir?|niyet|yaş;dil;hava|biri kandırır, biri korur
+
+@@
+sec|{___, ფანჯარა დახურე.} (üşüyorum)|{მცივა}|{ცივა ვარ};{გცივა};{ვცივდი}|{მ-}
+esle|Sözcüğü anlamıyla eşleştir.|{საწვიმარი}=yağmurluk;{აბრეშუმი}=ipek;{სვიტერი}=kazak;{კაბა}=elbise||Yeni sözler
+sirala|“Susadım, bana su ver.”|{მწყურია, წყალი მომეცი.}|{მშია}|{მწყურია}
+dinle|{ეს პასუხი არ არის.}|Bu bir yanıt değil.|Yanıt burada değil.;Bunu bilmiyorum.;Bana yanıt ver.|{პასუხი}
+sec|Telefonda kod isteyen “banka”ya ne denir?|{თვითონ დავრეკავ.}|{აი, კოდი.};{მალე გიპასუხებთ.};{არავის ვეტყვი.}|kapat ve ara

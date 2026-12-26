@@ -1,0 +1,292 @@
+@ 1
+tablo: Çağrının dört kapısı|Biçim;Türkçe|{გავხსნათ!};açalım!|{დაე, იყოს!};varsın olsun!|{ნუ გეშინიათ!};korkmayın!|{გაუმარჯოს!};yaşasın!
+tablo: Eki unutma|Haykırış;Ad nasıl gelir?|{ძირს};eksiz: {ძირს მოწყენილობა!}|{გაუმარჯოს};{-ს} ile: {გაუმარჯოს სიცილს!}
+anlat: Bildiri yazmak için kafe gerekmez, uyku saati yeter. İki kardeş ve bir baba:
+kon: კოტე: დავწეროთ მანიფესტი! = Bir bildiri yazalım!
+kon: ნინი: რის წინააღმდეგ? = Neye karşı?
+kon: კოტე: ძილის წინააღმდეგ. ძირს ცხრა საათი! = Uykuya karşı. Kahrolsun saat dokuz!
+kon: ნინი: გაუმარჯოს ათ საათს! = Yaşasın saat on!
+kon: კოტე: დაე, ბალიშები ცარიელი იყოს! = Varsın yastıklar boş kalsın!
+kon: მამა: მშვენიერი მანიფესტია. ხელს მეც მოვაწერ. = Güzel bildiri. Ben de imzalarım.
+kon: ნინი: მართლა? = Gerçekten mi?
+kon: მამა: ერთ სტრიქონს დავამატებ: „დავიძინოთ და ხვალ დავიწყოთ!“ = Bir satır ekleyeceğim: “Uyuyalım ve yarın başlayalım!”
+kon: კოტე: ... ეს უკვე სხვა მანიფესტია. = ... Bu artık başka bir bildiri.
+anlat: Babanın hilesi dil bilgisidir: Aynı “-alım” kalıbını kullanır, içine kendi isteğini koyar. Bildiriyi okurken hep sor: “Biz” kim?
+yanlis: {გაუმარჯოს სიცილი!}|{გაუმარჯოს სიცილს!}|{გაუმარჯოს} + {-ს}
+yanlis: {არ გეშინიათ!} (korkmayın!)|{ნუ გეშინიათ!}|rica gibi yasak: {ნუ}
+soz: წინააღმდეგ = karşı
+soz: ხელს მოვაწერ = imza atarım
+soz: დავამატებ = ekleyeceğim
+soz: დავიძინოთ = uyuyalım
+soz: დავიწყოთ = başlayalım
+soz: მშვენიერი = çok güzel, harika
+soz: დაე = varsın, bırak
+orn: დავიწყოთ! = Başlayalım!
+orn: ხელი აქ მოაწერეთ. = Buraya imza atın.
+orn: მე ომის წინააღმდეგ ვარ. = Ben savaşa karşıyım.
+[dene]
+sec|Babanın eklediği satır neyi değiştirir?|bildirinin amacını|yazı rengini;çocukların adını;saati|“biz” değişir
+sec|“Yaşasın müzik!” nasıl yazılır?|{გაუმარჯოს მუსიკას!}|{გაუმარჯოს მუსიკა!};{ძირს მუსიკას!};{დაე, მუსიკას!}|{-ს}
+[test]
+esle|Biçimi anlamıyla eşleştir.|{დავწეროთ}=yazalım;{დაე, იყოს}=varsın olsun;{ნუ გეშინიათ}=korkmayın;{ძირს}=kahrolsun||Dört kapı
+sirala|“Ben savaşa karşıyım.”|{მე ომის წინააღმდეგ ვარ.}|{ომს}|{-ის წინააღმდეგ}
+dinle|{დავიძინოთ და ხვალ დავიწყოთ!}|Uyuyalım ve yarın başlayalım!|Uyanalım ve hemen başlayalım!;Uyuyanlar yarın gelsin!;Yarın uyuruz, şimdi başlayalım!|“-alım”
+
+@ 2
+tablo: Duyular karışınca|Söz;Hangi duyular?|{ცისფერი ხმა};göz + kulak|{მჟავე შუქი};dil + göz|{თბილი სიტყვა};ten + kulak|{მძიმე სუნი};el + burun
+tablo: Her akımın sorusu|Akım;Soru|{რეალიზმი};Gerçekte ne oldu?|{სიმბოლიზმი};Bu şey neyin kapısı?|{ავანგარდი};Bu kural neden var?
+anlat: Sabahın altısı, duyuları karışmış bir kent (bu ders için yazıldı):
+oku: ექვსი საათია. ქალაქი ახველებს და სინათლეს ანთებს. = Saat altı. Kent öksürüyor ve ışık yakıyor.
+oku: ტრამვაი მწვანე ხმით გადის. = Tramvay yeşil bir sesle geçiyor.
+oku: ყავის სუნი კიბეზე ფეხშიშველი ადის. = Kahve kokusu merdiveni yalınayak çıkıyor.
+oku: ვიღაცის სიმღერას მარილის გემო აქვს. = Birinin şarkısında tuz tadı var.
+oku: ზარი რეკავს: ერთი წითელი, ორი ლურჯი. = Çan çalıyor: bir kırmızı, iki mavi.
+oku: მე ფანჯარასთან ვდგავარ და სიჩუმეს ვსუნთქავ. = Ben pencerenin yanında duruyor ve sessizliği soluyorum.
+anlat: Her satırda bir duyu ötekinin sandalyesine oturur. Deney: Bir satırı düzelt ({ტრამვაი ხმაურით გადის}: tramvay gürültüyle geçiyor). Ne yitti?
+yanlis: {სიმღერა მარილის გემო აქვს.}|{სიმღერას მარილის გემო აქვს.}|sahip olan {-ს}
+yanlis: {ფანჯარას ვდგავარ.}|{ფანჯარასთან ვდგავარ.}|yanında: {-თან}
+soz: გემო = tat
+soz: ანთებს = (ışık, ateş) yakıyor
+soz: ფეხშიშველი = yalınayak
+soz: ზარი = çan, zil
+soz: ვსუნთქავ = soluyorum
+soz: ტრამვაი = tramvay
+soz: მჟავე = ekşi|foto/1f34b
+soz: ახველებს = öksürüyor
+orn: ამ სუპს კარგი გემო აქვს. = Bu çorbanın tadı güzel.
+orn: სინათლე აანთე. = Işığı yak.
+orn: ზარი რეკავს, კარი გააღე. = Zil çalıyor, kapıyı aç.
+[dene]
+sec|{მწვანე ხმა} neden bir yanlış değil, üsluptur?|Bilerek ve bir amaçla kurulmuştur.|Tramvay yeşildir.;Sözlükte yazar.;Çeviri hatasıdır.|amaç ve yineleme
+sec|“Bu çorbanın tadı güzel.”|{ამ სუპს კარგი გემო აქვს.}|{ეს სუპი კარგი გემო აქვს.};{ამ სუპმა კარგი გემო აქვს.};{ამ სუპს კარგ გემოს აქვს.}|{-ს … აქვს}
+[test]
+esle|Sözü duyularıyla eşleştir.|{ცისფერი ხმა}=göz ve kulak;{მჟავე შუქი}=dil ve göz;{თბილი სიტყვა}=ten ve kulak;{მძიმე სუნი}=el ve burun||Karışan duyular
+sirala|“Zil çalıyor, kapıyı aç.”|{ზარი რეკავს, კარი გააღე.}|{დახურე}|{რეკავს}
+sec|{___ მარილის გემო აქვს.} (deniz)|{ზღვას}|{ზღვა};{ზღვამ};{ზღვის}|sahip olan
+
+@ 3
+tablo: Üç “eski”|Sözcük;Tavır|{ძველი};yansız|{მოძველებული};“atın gitsin”|{უძველესი};“saygıyla eğilin”
+tablo: En … -i|Sıfat;En üstünü|{ძველი};{უძველესი}|{ლამაზი};{ულამაზესი}|{დიდი};{უდიდესი}|{კარგი};{საუკეთესო}
+anlat: Son satır kural dışıdır, tıpkı Türkçedeki “iyi” gibi en çok kullanılan sözcük kendi yolunu çizer.
+anlat: Antikacıda üç “eski”den hangisinin söylendiğine dikkat et:
+kon: მყიდველი: ეს საათი ძველია? = Bu saat eski mi?
+kon: ანტიკვარი: უძველესი! = Çok eski!
+kon: მყიდველი: მუშაობს? = Çalışıyor mu?
+kon: ანტიკვარი: ... მოძველებული არ არის. = ... Modası geçmiş değil.
+kon: მყიდველი: ეს პასუხი არ არის. = Bu bir yanıt değil.
+kon: ანტიკვარი: დღეში ორჯერ ზუსტ დროს აჩვენებს. = Günde iki kez tam saati gösteriyor.
+kon: მყიდველი: ესე იგი, გაჩერებულია. = Demek ki durmuş.
+kon: ანტიკვარი: ის უბრალოდ ელოდება, სანამ დრო დაბრუნდება. = O yalnızca zamanın geri dönmesini bekliyor.
+kon: მყიდველი: ... ვიყიდი. = ... Alıyorum.
+yanlis: {უკარგესი მეგობარი}|{საუკეთესო მეგობარი}|kural dışı
+yanlis: {დღეს ორჯერ} (günde iki kez)|{დღეში ორჯერ}|{დღეს}: bugün
+soz: მყიდველი = alıcı, müşteri
+soz: ანტიკვარი = antikacı
+soz: ზუსტი = tam, kesin
+soz: აჩვენებს = gösteriyor
+soz: გაჩერებულია = durmuş, duruyor
+soz: საუკეთესო = en iyi
+soz: უდიდესი = en büyük, çok büyük
+soz: დღეში = günde
+orn: ის ჩემი საუკეთესო მეგობარია. = O benim en iyi arkadaşım.
+orn: საათი გაჩერებულია. = Saat durmuş.
+orn: დღეში სამჯერ ვჭამ. = Günde üç kez yemek yerim.
+[dene]
+sec|Durmuş bir saat neden günde iki kez doğrudur?|O saat gerçekten günde iki kez gelir.|Antikacı onu kurar.;Pili iki kez çalışır.;Müşteri öyle görür.|şaka ve mantık
+sec|“En iyi arkadaşım”|{ჩემი საუკეთესო მეგობარი}|{ჩემი უკარგესი მეგობარი};{ჩემი უძველესი მეგობარი};{ჩემი კარგისი მეგობარი}|kural dışı
+[test]
+esle|Sıfatı en üstünüyle eşleştir.|{ძველი}={უძველესი};{ლამაზი}={ულამაზესი};{დიდი}={უდიდესი};{კარგი}={საუკეთესო}||En …
+sirala|“Günde üç kez yemek yerim.”|{დღეში სამჯერ ვჭამ.}|{დღეს}|{დღეში}
+sec|Artık işe yaramayan bir telefon için hangisi?|{მოძველებული}|{უძველესი};{ულამაზესი};{საუკეთესო}|modası geçmiş
+
+@ 4
+tablo: Her tür kendi sorusunu ister|Tür;Doğru soru|{მანიფესტი};Neyi değiştirmek istiyor?|{ანგარიში};Ne oldu?|{ლექსი};Ne duyuruyor?
+tablo: Mayaʼdan üç kalıp|Kalıp;İşi|{მაგრამ შენი ლექსი ...};karşıdakinin elindeki kanıt|{ანუ ...?};yeniden söyleyip sormak|{სწორედ ეს არის ...};adını koymak
+anlat: Tartışma bitti, kapıda iki kuşak kaldı. Yaşlı adamın da bir bildirisi varmış:
+kon: თემო: ბატონო აკაკი, თქვენც დაგიწერიათ მანიფესტი? = Akaki Bey, siz de bildiri yazdınız mı?
+kon: ბატონი აკაკი: დამიწერია. ოცი წლის ვიყავი: „ძირს ხავერდის ფარდები!“ = Yazdım. Yirmi yaşındaydım: “Kahrolsun kadife perdeler!”
+kon: თემო: და მერე? = Peki sonra?
+kon: ბატონი აკაკი: მერე თეატრის დირექტორი გავხდი. = Sonra tiyatro müdürü oldum.
+kon: თემო: ფარდები ჩამოხსენით? = Perdeleri indirdiniz mi?
+kon: ბატონი აკაკი: მაშინვე. და გავიგე, რატომ ეკიდა: ციოდა. = Hemen. Ve neden asılı olduklarını anladım: Soğuktu.
+kon: თემო: მაშ, მანიფესტი შეცდომა იყო? = O hâlde bildiri bir yanlış mıydı?
+kon: ბატონი აკაკი: არა, შვილო. ახლა ფარდები იმიტომ კიდია, რომ ვიცი, რატომ. = Hayır yavrum. Şimdi perdeler, nedenini bildiğim için asılı.
+anlat: Akaki Beyʼin yanıtı 3. dersin cümlesini tamamlar: Yenilik geleneği silmez, ona nedenini sorar. Nedeni kalan yaşar.
+yanlis: {დირექტორს გავხდი.}|{დირექტორი გავხდი.}|bir şey olmak: eksiz
+yanlis: {ფარდები კიდიან.}|{ფარდები კიდია.}|cansız çoğulda fiil tekil
+soz: ხავერდი = kadife
+soz: ფარდა = perde
+soz: დირექტორი = müdür
+soz: გავხდი = oldum
+soz: ჩამოხსენით = indirdiniz; indirin
+soz: კიდია = asılı
+soz: შეცდომა = yanlış, hata
+orn: ჩემი და ექიმი გახდა. = Ablam doktor oldu.
+orn: ფარდა ჩამოხსენი და გარეცხე. = Perdeyi indir ve yıka.
+orn: სურათი კედელზე კიდია. = Resim duvarda asılı.
+[dene]
+sec|Perdeler neden yeniden asıldı?|Bir işe yaradıkları anlaşıldı.|Yasa öyle istedi.;Müdür değişti.;Yeni perde bulundu.|{ციოდა}
+sec|“Ablam doktor oldu.”|{ჩემი და ექიმი გახდა.}|{ჩემმა დამ ექიმი გახდა.};{ჩემი და ექიმს გახდა.};{ჩემს დას ექიმი გახდა.}|eksiz
+[test]
+sirala|“Resim duvarda asılı.”|{სურათი კედელზე კიდია.}|{დევს}|{კიდია}
+esle|Türü sorusuyla eşleştir.|{მანიფესტი}=Neyi değiştirmek istiyor?;{ანგარიში}=Ne oldu?;{ლექსი}=Ne duyuruyor?;{რეკლამა}=Ne satıyor?||Doğru soru
+sec|Akaki Beyʼe göre geleneği yaşatan nedir?|nedenini bilmek|yaşını bilmek;hiç dokunmamak;onu saklamak|{ვიცი, რატომ}
+
+@ 5
+tablo: Bir bildiri, dört okur|Okur;Ne aldı?|{ქალი};{ფანჯარა გახსნა}|{მასწავლებელი};{ჯიბეში ჩაიდო}|{პატარა გოგო};{„ცისფერი ხმა“}|{მეპურე};{მეორე გვერდი}
+tablo: “Hepsi!” ama …|İstisna;Gerekçe|{რუსთაველი};{ადრე მოვიდა}|{ბებიის სიმღერები};{მიყვარს}
+anlat: Şairler sözünü tuttu ve ikinci sayfayı yazdı. Öykünün devamı (bu ders için yazıldı):
+oku: მეორე გვერდი ასე იწყებოდა: „გმადლობთ, უცნობო ქალო, რომ ფანჯარა გახსენით.“ = İkinci sayfa şöyle başlıyordu: “Teşekkürler, pencereyi açan yabancı kadın.”
+oku: „გმადლობთ, მასწავლებელო, რომ გაბრაზდით. ესე იგი, წაგიკითხავთ.“ = “Teşekkürler öğretmenim, kızdığınız için. Demek ki okumuşsunuz.”
+oku: „გმადლობთ, სერგო. თქვენ ჩვენი პირველი გამომცემელი ხართ.“ = “Teşekkürler Sergo. Siz bizim ilk yayıncımızsınız.”
+oku: მეორე დილით რიგი საცხობის გარეთაც იდგა. = Ertesi sabah kuyruk fırının dışına taşmıştı.
+oku: ზოგი პურისთვის მოვიდა, ზოგი – გვერდისთვის. = Kimi ekmek için gelmişti, kimi sayfa için.
+oku: სერგომ ორივე ერთ ფასად გაყიდა. = Sergo ikisini aynı fiyata sattı.
+oku: საღამოს ლადომ ცარიელ ჯიბეში პატარა ქაღალდი იპოვა. ბავშვის ხელით ეწერა: „კიდევ.“ = Akşam Lado boş cebinde küçük bir kâğıt buldu. Çocuk eliyle yazılmıştı: “Daha.”
+anlat: Birinci bildiri {ძირს} ile başlamıştı, ikincisi {გმადლობთ} ile. Gürültü kapıyı açtı, teşekkür içeri aldı. Edebiyat tarihinin en kısa övgüsü de bir çocuktan gelir: {კიდევ}.
+yanlis: {ზოგი მოვიდნენ.}|{ზოგი მოვიდა.}|{ზოგი} tekil fiil ister
+yanlis: {ბავშვი ხელით ეწერა.}|{ბავშვის ხელით ეწერა.}|kimin eliyle: {-ის}
+soz: გამომცემელი = yayıncı
+soz: საცხობი = fırın (dükkân)
+soz: ზოგი = kimi, bazısı
+soz: ფასი = fiyat
+soz: გაყიდა = sattı
+soz: უცნობო = ey yabancı
+soz: გმადლობთ = teşekkür ederim
+orn: ზოგს ჩაი უყვარს, ზოგს – ყავა. = Kimi çay sever, kimi kahve.
+orn: რა ფასად ყიდით? = Kaça satıyorsunuz?
+orn: საცხობი შვიდ საათზე იღება. = Fırın yedide açılır.
+[dene]
+sec|Öğretmene neden teşekkür edildi?|Kızması, okuduğunu gösteriyordu.|Ekmek aldığı için;Şiir yazdığı için;Kâğıdı yırttığı için|{წაგიკითხავთ}
+sec|“Kimi çay sever.”|{ზოგს ჩაი უყვარს.}|{ზოგი ჩაი უყვარს.};{ზოგს ჩაის უყვარს.};{ზოგმა ჩაი უყვარს.}|seven {-ს}
+[test]
+sirala|“Fırın yedide açılır.”|{საცხობი შვიდ საათზე იღება.}|{იხურება}|{იღება}
+esle|Okuru aldığıyla eşleştir.|{ქალი}=eylem;{მასწავლებელი}=öfke;{პატარა გოგო}=düş;{მეპურე}=müşteri||Dört okur
+dinle|{რა ფასად ყიდით?}|Kaça satıyorsunuz?|Kaç tane aldınız?;Ne zaman satarsınız?;Kim satıyor?|{ფასად}
+
+@ 6
+tablo: Adlar nasıl kuruldu?|Ad;İki kaynak|{ცისფერი ყანწები};Avrupaʼnın mavi çiçeği + Gürcü boynuzu|{ორმოცდაერთი გრადუსი};bir enlem + yüksek ateş|{ფანტასტიკური დუქანი};düş + bodrum kat
+kultur: Aynı yılların Tiflisʼinde bir bodrumda gece şiirler okunurdu: {ფანტასტიკური დუქანი} (Düşsel Dükkân). Oranın sesi İlia Zdaneviç, 1919ʼda iki arkadaşıyla 41° adlı yayınevini kurdu. Ad iki kez okunur: Tiflis 41. enlemdedir, 41 derece ise yüksek ateştir! Dizgiciliği de öğrenen Zdaneviç, harfleri sayfada büyütüp küçülterek dans ettirdi. Sonra Parisʼe gitti, İliazd imzasını kullandı ve Picasso ile çalıştı.
+anlat: Bir basımevinde o gecelerden biri (konuşma bu ders için yazıldı, kişiler düşseldir):
+kon: პოეტი: ეს ასო დიდი იყოს, ეს პატარა, ეს კი გვერდზე იწვეს. = Bu harf büyük olsun, bu küçük, bu da yan yatsın.
+kon: მბეჭდავი: ავადაა? = Hasta mı?
+kon: პოეტი: არა, ცეკვავს! = Hayır, dans ediyor!
+kon: მბეჭდავი: ჩემთან ასოები რიგში დგანან. = Bende harfler sırada durur.
+kon: პოეტი: ერთხელ მაინც გაუშვით! = Bir kez olsun bırakın onları!
+kon: მბეჭდავი: და მკითხველი? = Peki ya okur?
+kon: პოეტი: ისიც ადგება და იცეკვებს. = O da kalkıp dans eder.
+kon: მბეჭდავი: ... ერთი ასო. სანამ ოსტატი დაბრუნდება. = ... Tek bir harf. Usta dönene kadar.
+yanlis: {ორმოცდაერთი გრადუსები}|{ორმოცდაერთი გრადუსი}|sayıdan sonra tekil
+yanlis: {ეს ასო დიდი იყოს უნდა.}|{ეს ასო დიდი უნდა იყოს.}|{უნდა} fiilden önce
+soz: გრადუსი = derece
+soz: მბეჭდავი = matbaacı
+soz: ცეკვავს = dans ediyor
+soz: გვერდზე = yana, yan
+soz: ერთხელ მაინც = bir kez olsun
+soz: გაუშვით = bırakın
+soz: სარდაფი = bodrum kat
+orn: დღეს ოცი გრადუსია. = Bugün hava yirmi derece.
+orn: ბავშვები ეზოში ცეკვავენ. = Çocuklar avluda dans ediyor.
+orn: ერთხელ მაინც მომისმინე! = Bir kez olsun beni dinle!
+[dene]
+sec|41° adı neden iki anlamlıdır?|Hem enlem hem ateş derecesidir.|Hem yıl hem sokak numarasıdır.;Hem yaş hem sayfa sayısıdır.;Hem harf hem nota adıdır.|Tiflis
+sec|“Bugün yirmi derece.”|{დღეს ოცი გრადუსია.}|{დღეს ოცი გრადუსებია.};{დღეს ოცს გრადუსია.};{დღეს ოცი გრადუსს.}|tekil
+[test]
+sirala|“Çocuklar avluda dans ediyor.”|{ბავშვები ეზოში ცეკვავენ.}|{ცეკვავს}|çoğul
+esle|Adı kaynağıyla eşleştir.|{ყანწი}=Gürcü sofrası;{ცისფერი}=özlem rengi;{გრადუსი}=ateş ve enlem;{დუქანი}=dükkân||Adların kökü
+sec|Zdaneviç harfleri sayfada nasıl kullandı?|resim gibi, boy boy|yalnız küçük;hiç kullanmadı;ters sırayla|dans eden harfler
+
+@ 7|Dinleme|Kim bu “biz”? Üç bildiri
+anlat: Üç ses üç bildiri okuyor. Metne bakmadan dinle ve bul: Konuşan “biz” kim? İkinci dinleyişte kanıtını yaz (bu ders için yazıldı):
+oku: პირველი ხმა. ჩვენ ოცდაცამეტნი ვართ! = Birinci ses. Biz otuz üç kişiyiz!
+oku: ნუ დაგვწერთ მხოლოდ მაშინ, როცა მაღაზიაში მიდიხართ! = Bizi yalnız dükkâna giderken yazmayın!
+oku: დაგვაწყვეთ ისე, რომ ვიღაცას გული აუჩქარდეს! = Bizi öyle dizin ki birinin yüreği hızlansın!
+oku: მეორე ხმა. ჩვენ პარკში ვდგავართ, წვიმაშიც და თოვლშიც. = İkinci ses. Biz parkta dururuz, yağmurda da karda da.
+oku: გაუმარჯოს იმას, ვისაც დრო არ აქვს და მაინც დაჯდება! = Yaşasın zamanı olmayıp da yine de oturan!
+oku: მესამე ხმა. ჩვენ ორნი ვართ და ერთმანეთს ვერასოდეს ვხედავთ. = Üçüncü ses. Biz iki kişiyiz ve birbirimizi hiç göremeyiz.
+oku: დაე, ვიღაცამ სარკე მოგვიტანოს! = Varsın biri bize bir ayna getirsin!
+soz: ოცდაცამეტნი = otuz üç kişi
+soz: დაგვაწყვეთ = bizi dizin
+soz: აუჩქარდეს = (yüreği) hızlansın
+soz: ერთმანეთი = birbiri
+soz: პარკი = park
+soz: ორნი = iki kişi
+soz: მოგვიტანოს = bize getirsin
+soz: დაჯდება = oturur, oturacak
+tablo: Yanıtlar|Ses;“Biz”;Kanıt|birinci;harfler;{ოცდაცამეტნი}|ikinci;banklar;{დაჯდება}|üçüncü;gözler;{სარკე}
+tablo: Kişi sayarken {-ნი}|Sayı;… kişi|{ორი};{ორნი}|{სამი};{სამნი}|{ათი};{ათნი}
+anlat: Eşyanın ağzından konuşmak bildiriyi bilmeceye çevirir. Kanıt sayıda ({ოცდაცამეტნი}: Gürcü alfabesi 33 harftir), fiilde ({დაჯდება}) ve nesnede ({სარკე}) saklıdır.
+yanlis: {ჩვენ ორი ვართ.}|{ჩვენ ორნი ვართ.}|kişi sayarken {-ნი}
+yanlis: {ოცდაცამეტნი ასო}|{ოცდაცამეტი ასო}|ad varsa düz sayı
+orn: ჩვენ სამნი ვართ. = Biz üç kişiyiz.
+orn: ერთმანეთს ვეხმარებით. = Birbirimize yardım ederiz.
+orn: პარკში ბევრი სკამია. = Parkta çok bank var.
+anlat: Dinleme görevi: Kayıtları bir daha dinle ve her bildiriden bir buyruk ya da dilek fiilini yaz. Sonra evdeki bir eşya için üç cümlelik bildiri kur ve bir arkadaşına “Kim bu biz?” diye sor.
+[dene]
+sec|Birinci sesin kimliğini hangi söz ele verir?|{ოცდაცამეტნი}|{მაღაზიაში};{გული};{ვიღაცას}|33 harf
+sec|Üçüncü sesin aynaya neden gereksinimi var?|İki göz birbirini ancak orada görür.|Karanlıktan korkar.;Saçını tarar.;Ayna satar.|{ერთმანეთს ვერ ვხედავთ}
+dinle|{ჩვენ სამნი ვართ.}|Biz üç kişiyiz.|Bizim üç tanemiz var.;Saat üçte geliriz.;Siz üç kişisiniz.|{სამნი}
+sirala|“Birbirimize yardım ederiz.”|{ჩვენ ერთმანეთს ვეხმარებით.}|{ერთმანეთი}|{-ს}
+yaz|“Ayna” sözcüğünü Gürcüce yaz.|{სარკე}||{სარკ-ე}
+[test]
+esle|Sesi kimliğiyle eşleştir.|{ოცდაცამეტნი ვართ}=harfler;{პარკში ვდგავართ}=banklar;{ერთმანეთს ვერ ვხედავთ}=gözler;{ათნი ვართ და ვწერთ}=parmaklar||Kim bu biz?
+sec|İkinci ses kimi över?|vakti olmayıp yine de oturanı|bankı boyayanı;parkı kapatanı;hızlı yürüyeni|{მაინც დაჯდება}
+sirala|“Parkta çok bank var.”|{პარკში ბევრი სკამია.}|{სკამები}|{ბევრი} + tekil
+dinle|{დაე, ვიღაცამ სარკე მოგვიტანოს!}|Varsın biri bize bir ayna getirsin!|Biri aynamızı kırdı!;Ayna getirmeyin!;Aynada kim var?|{მოგვიტანოს}
+yaz|“Park” sözcüğünü Gürcüce yaz.|{პარკი}||{პარკ-ი}
+sec|{ჩვენ ___ ვართ.} (dört kişi)|{ოთხნი}|{ოთხი};{ოთხჯერ};{მეოთხე}|{-ნი}
+sec|Birinci ses nasıl bir yazı ister?|yürek hızlandıran|çok uzun;yalnız alışveriş listesi;rakam dolu|{გული აუჩქარდეს}
+sec|Bildiriyi bilmeceye çeviren nedir?|konuşanın kimliğini saklamak|uyak;yüksek ses;uzun cümle|“biz”
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özetteki kalıplardan en az dördüyle küçük bir “sabah bildirisi” kur.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Başlayalım!;{დავიწყოთ!}|Karşıyım;{წინააღმდეგ ვარ}|Tadı güzel;{კარგი გემო აქვს}|En iyi;{საუკეთესო}|Doktor oldu;{ექიმი გახდა}|Biz üç kişiyiz;{ჩვენ სამნი ვართ}|Bir kez olsun;{ერთხელ მაინც}
+anlat: Çeviri tuzağı: “Açmak” Gürcücede ne açtığına bakar. Kapı {გააღო}; kutu, armağan, toplantı {გახსნა}; ışık, radyo, bilgisayar {ჩართო}; kitap, sofra, kanat {გაშალა} ya da {გადაშალა}. Pencere için {გააღო} da {გახსნა} da duyulur.
+yanlis: “Radyoyu açtı.” = {რადიო გააღო.}|“Radyoyu açtı.” = {რადიო ჩართო.}|elektrikli şey
+orn: რადიო ჩართე. = Radyoyu aç.
+orn: საჩუქარი გახსენი! = Armağanı aç!
+orn: წიგნი მეათე გვერდზე გადაშალე. = Kitabı onuncu sayfada aç.
+soz: ჩართო = (elektrikli şeyi) açtı
+soz: გადაშალა = (kitabı) açtı
+soz: გააღო = (kapıyı) açtı
+soz: გახსნა = (kutuyu, armağanı) açtı
+oku: ძირს ყვითელი! = Kahrolsun sarı!
+oku: მხატვრებმა მანიფესტი დაწერეს: „ძირს ყვითელი!“ = Ressamlar bir bildiri yazdı: “Kahrolsun sarı!”
+oku: მეორე დღეს ყვითელი საღებავი აღარავინ იყიდა. = Ertesi gün kimse sarı boya almadı.
+oku: მზე თეთრი გახდა, ლიმონი – ლურჯი, შემოდგომა კი ძალიან მოკლე. = Güneş beyaz oldu, limon mavi, sonbahar ise çok kısa.
+oku: პატარა მარიამი სურათს ხატავდა. ფურცელზე მწვანე ბალახი იყო, შუაში კი – თეთრი ადგილი. = Küçük Mariam resim yapıyordu. Kâğıtta yeşil otlar vardı, ortada ise beyaz bir yer.
+oku: „ეს რა არის?“ „ჩემი ძაღლი. დაიკარგა.“ = “Bu ne?” “Köpeğim. Kayboldu.”
+oku: „რა ფერის იყო?“ მარიამმა მანიფესტს შეხედა და გაჩუმდა. = “Ne renkti?” Mariam bildiriye baktı ve sustu.
+oku: იმ ღამით მხატვრებმა ქალაქის ყველა კედელზე ყვითელი ძაღლი დახატეს. = O gece ressamlar kentin bütün duvarlarına sarı bir köpek çizdi.
+oku: დილით ძაღლი იპოვეს. მანიფესტი კი აღარავის უძებნია. = Sabah köpek bulundu. Bildiriyi ise kimse aramadı.
+soz: მხატვარი = ressam
+soz: საღებავი = boya
+soz: დაიკარგა = kayboldu
+soz: დახატეს = çizdiler
+soz: შუაში = ortada
+soz: შემოდგომა = sonbahar
+soz: ყვითელი = sarı
+anlat: Kuralı yıkan bir tartışma değil, kâğıttaki beyaz boşluktur. Ressamlar özür dilemez; boyarlar. Bildiri bir insana değince sınanır.
+anlat: Yazma görevi: Bir şeyi yasaklayan bir bildiri ve onu eriten küçük bir an yaz. On–on iki Gürcüce cümle; bir {ძირს}, bir {გაუმარჯოს}, bir “-alım” kullan. Pişmanlığı söyleme, bir eylemle göster.
+[dene]
+sec|Mariam neden sustu?|“Sarı” demek yasaktı.|Köpeği unutmuştu.;Ressamlardan korkmazdı.;Rengi bilmiyordu.|{მანიფესტს შეხედა}
+sec|“Radyoyu açtı.”|{რადიო ჩართო.}|{რადიო გააღო.};{რადიო გაშალა.};{რადიო გადაშალა.}|elektrikli
+sirala|“Kitabı onuncu sayfada aç.”|{წიგნი მეათე გვერდზე გადაშალე.}|{ჩართე}|kitap: {გადაშალე}
+yaz|“Boya” sözcüğünü Gürcüce yaz.|{საღებავი}||{სა-ღებ-ავი}
+dinle|{საჩუქარი გახსენი!}|Armağanı aç!|Armağanı ver!;Armağanı sakla!;Armağan geldi!|{გახსენი}
+[test]
+esle|“Açmak”ı eşleştir.|kapı={გააღო};radyo={ჩართო};kitap={გადაშალა};armağan={გახსნა}||Dört açma
+sec|Ressamlar pişmanlıklarını nasıl gösterdi?|Duvarlara sarı köpek çizerek|Bildiriyi yakarak;Özür mektubu yazarak;Mariamʼa para vererek|eylem
+sirala|“Köpeğim dün kayboldu.”|{ჩემი ძაღლი გუშინ დაიკარგა.}|{დავკარგე}|{დაიკარგა}
+dinle|{რა ფერის იყო?}|Ne renkti?|Neredeydi?;Kaç yaşındaydı?;Kimindi?|{ფერი}
+sec|{შემოდგომა კი ძალიან მოკლე} neden?|Sonbahar sarısız kalmıştır.|Kar erken yağmıştır.;Takvim değişmiştir.;Okul açılmıştır.|renk oyunu
+yaz|“Ressam” sözcüğünü Gürcüce yaz.|{მხატვარი}||{ხატავს}: çiziyor
+sec|“Güneş beyaz oldu.”|{მზე თეთრი გახდა.}|{მზე თეთრს გახდა.};{მზემ თეთრი გახდა.};{მზეს თეთრი გახდა.}|{გახდა}: eksiz
+sec|Son cümle neyi sezdirir?|Kuralın sessizce unutulduğunu|Bildirinin çalındığını;Köpeğin kaçtığını;Sarının bittiğini|{აღარავის უძებნია}
+
+@@
+sec|{გაუმარჯოს ___!} (dostluk)|{მეგობრობას}|{მეგობრობა};{მეგობრობამ};{მეგობრობის}|{-ს}
+esle|Sözcüğü anlamıyla eşleştir.|{ფარდა}=perde;{საცხობი}=fırın;{სარკე}=ayna;{საღებავი}=boya||Yeni sözler
+sirala|“Bir kez olsun beni dinle!”|{ერთხელ მაინც მომისმინე!}|{ორჯერ}|{ერთხელ მაინც}
+dinle|{საათი გაჩერებულია.}|Saat durmuş.|Saat geç oldu.;Saat pahalı.;Saat çalıyor.|{გაჩერებულია}
+sec|{41°} adındaki sayı hangi kentin enlemidir?|Tiflisʼin|Parisʼin;Kutaisiʼnin;Moskovaʼnın|yayınevi

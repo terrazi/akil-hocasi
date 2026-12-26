@@ -1,0 +1,291 @@
+@ 1
+tablo: Pressing words together|Long;Pressed|{a roof covered with snow};{a snow-covered roof}|{a walk of ten minutes};{a ten-minute walk}|{a girl with blue eyes};{a blue-eyed girl}|{a cake made at home};{a home-made cake}
+tablo: One little line|With hyphen;Without|{a man-eating fish}: insan yiyen balık;{a man eating fish}: balık yiyen adam|{twenty-odd people}: yirmi küsur kişi;{twenty odd people}: yirmi tuhaf kişi
+anlat: Çizgi küçüktür ama bir yaşam kurtarabilir. Pazarda çizgisi unutulmuş bir tabela: {MAN EATING FISH}.
+kon: Zoe: Look at that sign! "Man eating fish, two pounds." = Şu tabelaya bak! “İnsan yiyen balık, iki sterlin.”
+kon: Dad: Where? I don't see any fish. = Nerede? Balık görmüyorum.
+kon: Zoe: I don't see any man. = Ben de adam görmüyorum.
+kon: Stallholder: Can I help you? = Yardımcı olabilir miyim?
+kon: Zoe: We'd like to see the man. = Adamı görmek istiyoruz.
+kon: Stallholder: What man? = Hangi adamı?
+kon: Dad: She means that there's a hyphen missing. = Bir kısa çizgi eksik demek istiyor.
+kon: Stallholder: Oh, the man. He's on his lunch break. = Ha, adam. O öğle molasında.
+kon: Zoe: And what's he eating? = Peki ne yiyor?
+kon: Stallholder: ... Chicken. = ... Tavuk.
+yanlis: {a ten-minutes walk}|{a ten-minute walk}|birleşik sıfatta tekil
+yanlis: {a five-years-old girl}|{a five-year-old girl}|{year} tekil
+soz: stallholder = tezgâhtar, pazarcı
+soz: lunch break = öğle molası
+soz: odd = tuhaf; tek (sayı)
+soz: snow-covered = karla kaplı
+soz: home-made = ev yapımı
+soz: blue-eyed = mavi gözlü
+soz: chicken = tavuk|foto/1f357
+orn: It's a ten-minute walk to the station. = İstasyon yürüyerek on dakika.
+orn: My sister is a five-year-old artist. = Kız kardeşim beş yaşında bir sanatçı.
+orn: I'm on my lunch break. = Öğle molasındayım.
+[dene]
+sec|{twenty odd people} (çizgisiz) ne demektir?|yirmi tuhaf kişi|yirmi küsur kişi;yirminci kişi;tek sayıda kişi|çizgi sayıyı kurar
+sec|“Beş yaşında bir çocuk”|{a five-year-old child}|{a five-years-old child};{a five years old child};{a child five-year}|tekil
+[test]
+esle|Uzununu birleşiğiyle eşleştir.|{covered with snow}={snow-covered};{made at home}={home-made};{with blue eyes}={blue-eyed};{of ten minutes}={ten-minute}||Sıkıştırma
+sirala|“İstasyon yürüyerek on dakika.”|{It is a ten-minute walk to the station.}|{minutes}|{ten-minute}
+sec|{She has a ___ cat.} (yeşil gözlü)|{green-eyed}|{green-eye};{greened-eyes};{green-eyes}|{-ed}
+
+@ 2
+tablo: One clap or two?|Say it;Claps|{a blackbird};bir: karatavuk|{a black bird};iki: kara bir kuş|{a greenhouse};bir: sera|{a green house};iki: yeşil bir ev
+tablo: Old rhymes keep the beat|Line;Strong beats|{Ding, dong, bell.};üç|{Rain, rain, go away.};dört
+anlat: Bir gece istasyonu, iki ritim. Kısa satırlarda üç vuruş yan yana; uzun satırlarda aynı sözlerin arasına zayıf heceler giriyor (bu ders için yazıldı):
+oku: Rain. Rails. Night. = Yağmur. Raylar. Gece.
+oku: The rain on the rails in the night. = Gecede, rayların üstünde yağmur.
+oku: Stop. Door. Cold. = Duruş. Kapı. Soğuk.
+oku: The stop and the door and the cold. = Duruş ve kapı ve soğuk.
+oku: Man. Bag. Light. = Adam. Çanta. Işık.
+oku: And the man with the bag in the light. = Ve ışığın içinde çantalı adam.
+anlat: Masaya vur: Kısa satır da uzun satır da üç güçlü vuruştur. Yay sıkışır ({Rain. Rails. Night.}), sonra açılır. Hopkinsʼin buluşu bu kadar yalındır.
+yanlis: {We grow tomatoes in the green house.} (sera)|{We grow tomatoes in the greenhouse.}|bitişik: sera
+yanlis: {I counted three beat in this line.}|{I counted three beats in this line.}|çoğul
+soz: rail = ray; tırabzan
+soz: blackbird = karatavuk
+soz: greenhouse = sera
+soz: line = hat; dize; çizgi
+soz: rain = yağmur
+soz: grow = yetiştirmek; büyümek
+soz: light = ışık; hafif
+orn: We grow tomatoes in the greenhouse. = Serada domates yetiştiriyoruz.
+orn: A blackbird is singing on the roof. = Çatıda bir karatavuk ötüyor.
+orn: The train runs on rails. = Tren ray üstünde gider.
+[dene]
+sec|{The rain on the rails in the night.} kaç güçlü vuruş taşır?|üç|sekiz;bir;hiç|{rain, rails, night}
+sec|“Sera” hangisidir?|{greenhouse}|{green house};{house green};{green-housed}|bitişik
+[test]
+esle|Yazılışı anlamıyla eşleştir.|{blackbird}=karatavuk;{black bird}=kara bir kuş;{greenhouse}=sera;{green house}=yeşil ev||Vuruş
+sirala|“Çatıda bir karatavuk ötüyor.”|{A blackbird is singing on the roof.}|{black}|bitişik
+sec|{Ding, dong, bell.} kaç vuruştur?|üç|bir;altı;iki|her sözcük bir vuruş
+
+@ 3
+tablo: Four ways to shine|Word;Think of|{glow};sönmeye yüz tutmuş kor|{gleam};parlatılmış kaşık|{glitter};güneşli kar|{shimmer};sıcakta göl
+tablo: Four ways to be spotted|Word;Think of|{dappled};ağaç altı|{freckled};çilli yüz|{speckled};kuş yumurtası|{striped};zebra
+anlat: Hayvanat bahçesinde Noor her hayvana bir sıfat arıyor. Bakıcı bir tanesini özellikle seviyor:
+kon: Noor: Is a zebra white with black stripes, or black with white ones? = Zebra siyah çizgili beyaz mı, beyaz çizgili siyah mı?
+kon: Keeper: Ask the zebra. = Zebraya sor.
+kon: Noor: What about that one? It's got spots! = Ya şu? Onun benekleri var!
+kon: Keeper: That's mud. = O çamur.
+kon: Noor: And the one lying under the tree? = Ya ağacın altında yatan?
+kon: Keeper: Striped and dappled. Two patterns for the price of one. = Hem çizgili hem ışık benekli. Bir fiyata iki desen.
+kon: Noor: Which is your favourite? = En sevdiğiniz hangisi?
+kon: Keeper: The plain one. = Düz olan.
+kon: Noor: There isn't a plain one. = Düz olan yok ki.
+kon: Keeper: That's the donkey. She's very proud of it. = O, eşek. Bununla çok övünür.
+yanlis: {She's proud with it.}|{She's proud of it.}|{proud of}
+yanlis: {a stripes shirt}|{a striped shirt}|sıfat: {striped}
+soz: stripe = çizgi, şerit
+soz: spot = benek, leke
+soz: mud = çamur
+soz: keeper = bakıcı, bekçi
+soz: plain = düz, sade
+soz: favourite = en sevilen
+soz: donkey = eşek|foto/1facf
+soz: proud of = ile gururlu
+orn: I'm proud of you. = Seninle gurur duyuyorum.
+orn: Your boots are covered in mud. = Çizmelerin çamur içinde.
+orn: She wore a striped shirt. = Çizgili bir gömlek giymişti.
+[dene]
+sec|Bakıcı eşeği neden sever?|Desensiz olması onu ayırır.|En büyüğü odur.;Az yer.;Zebradan hızlıdır.|{plain}
+sec|Sıcakta titreyen su için hangisi?|{shimmer}|{glow};{speckle};{stripe}|titrek ışık
+[test]
+esle|Sözcüğü görüntüsüyle eşleştir.|{glow}=kor;{glitter}=güneşli kar;{freckled}=çilli yüz;{speckled}=kuş yumurtası||Parıltı ve benek
+sirala|“Seninle gurur duyuyorum.”|{I am proud of you.}|{with}|{proud of}
+dinle|{Your boots are covered in mud.}|Çizmelerin çamur içinde.|Çizmelerin nerede?;Çizmelerin yeni mi?;Ayakların ıslak.|{covered in}
+
+@ 4
+tablo: Where the tongue trips|Words;What happens|{spare, strange};iki vuruş çarpışır, durursun|{fickle, freckled};ikisi de seker, koşarsın|{swift, slow};aynı ses, ters anlam
+tablo: Two endings|Phrase;Voice|{"Who knows how?"};şaşar, açık kalır|{"I give up."};kapanır
+anlat: Rhona küçük kardeşine ritmi bir tekerlemeyle öğretiyor:
+kon: Rhona: Say it slowly. "Six slim swans swam south." = Yavaş söyle: “Altı ince kuğu güneye yüzdü.”
+kon: Ollie: Six swim slams ... = Altı ... yüz ... çarp ...
+kon: Rhona: Clap it first. Five words, five claps. = Önce el çırp. Beş sözcük, beş çırpış.
+kon: Ollie: Six. Slim. Swans. Swam. South. = Altı. İnce. Kuğu. Yüzdü. Güneye.
+kon: Rhona: Perfect! Now without the claps. = Harika! Şimdi çırpmadan.
+kon: Ollie: Six slim ... Why did they go south? = Altı ince ... Neden güneye gittiler?
+kon: Rhona: Because it begins with an S. = Çünkü S ile başlıyor.
+kon: Ollie: Poor swans. = Zavallı kuğular.
+anlat: Ollieʼnin sorusu ciddidir: Şiirde ses kimi zaman anlamı sürükler. İyi şair kuğuları gerçekten gitmek istedikleri yere gönderir, üstelik S ile.
+yanlis: {They swimmed south.}|{They swam south.}|{swim – swam – swum}
+yanlis: {Say me it slowly.}|{Say it to me slowly.}|{say} + şey + {to me}
+soz: slim = ince
+soz: swan = kuğu
+soz: swam = yüzdü
+soz: south = güney
+soz: tongue twister = dil dolaştıran tekerleme
+soz: perfect = kusursuz, harika
+soz: poor = zavallı; yoksul
+orn: We swam in the lake. = Gölde yüzdük.
+orn: Birds fly south in autumn. = Kuşlar sonbaharda güneye uçar.
+orn: Try this tongue twister! = Bu tekerlemeyi dene!
+[dene]
+sec|Kuğular neden “güneye” gitti?|Sözcük S ile başladığı için|Üşüdükleri için;Ollie istediği için;Göl orada olduğu için|ses yinelemesi
+sec|{swim} fiilinin geçmişi|{swam}|{swimmed};{swum};{swan}|düzensiz
+[test]
+sirala|“Kuşlar sonbaharda güneye uçar.”|{Birds fly south in autumn.}|{to}|{fly south}
+esle|Fiili geçmişiyle eşleştir.|{swim}={swam};{begin}={began};{ring}={rang};{sing}={sang}||{i → a}
+sec|{Say it ___ slowly.} (bana)|{to me}|{me};{for me it};{at me}|{say to}
+
+@ 5
+tablo: Three walks in one story|Words;Walk|{Grey socks, grey caps, grey gate};okul: tekdüze|{freckled, speckled, never-the-same-twice};palto: sıçrar|{sea-born, slow-footed, wool-thick};sis: ağır adım
+tablo: What the coat remembers|Piece;From|{sail-white};bir yelken|{red};bir bayrak|{the thread};herkesin işi bitmiş eşyası
+anlat: Sisli günden sonra Yaşlı Wrenʼin kapısında bir kuyruk oluştu. Öykünün devamı (bu ders için yazıldı):
+oku: On Tuesday there was a queue at Old Wren's door, forty children long. = Salı günü Yaşlı Wrenʼin kapısında kırk çocukluk bir kuyruk vardı.
+oku: Each had brought one thing: a glove without a partner, a grandfather's tie, half a flag. = Her biri bir şey getirmişti: eşi olmayan bir eldiven, bir dedenin kravatı, yarım bir bayrak.
+oku: "I can't make forty coats," said Wren. "I've two hands and one lamp." = “Kırk palto yapamam,” dedi Wren. “İki elim, bir lambam var.”
+oku: "One," said Peg. "One very long one." = “Bir tane,” dedi Peg. “Çok uzun bir tane.”
+oku: It took till spring. It had eighty sleeves. = İlkbahara kadar sürdü. Seksen kolu vardı.
+oku: Nobody could wear it alone, which was the point of it. = Kimse onu tek başına giyemezdi; zaten bütün amacı buydu.
+oku: The headmistress held it up against the rule. The rule said nothing about eighty sleeves. = Müdire onu kuralla karşılaştırdı. Kuralda seksen kol için bir şey yazmıyordu.
+oku: She had brought a button. It was blue. = Yanında bir düğme getirmişti. Maviydi.
+anlat: Birinci bölümde müdire denize bakıp görmezden gelmişti; ikincide bir düğmeyle katılır. Kural değişmedi, kuralın çevresinde bir palto büyüdü.
+yanlis: {Nobody couldn't wear it alone.}|{Nobody could wear it alone.}|tek olumsuz
+yanlis: {It took to spring.}|{It took till spring.}|-e kadar sürmek: {till}
+soz: partner = eş; ortak
+soz: tie = kravat; bağlamak|foto/1f454
+soz: eighty = seksen
+soz: till = -e kadar
+soz: the point = asıl amaç, mesele
+soz: alone = tek başına
+soz: hold against = (yanına tutup) karşılaştırmak
+orn: Wait till I come back. = Ben dönene kadar bekle.
+orn: What's the point of this game? = Bu oyunun amacı ne?
+orn: She lives alone. = Tek başına yaşıyor.
+[dene]
+sec|Seksen kollu palto neyi zorunlu kılar?|birlikte yürümeyi|sıcak tutmayı;kuralı bozmayı;evde kalmayı|kırk çocuk
+sec|Müdirenin düğmesi neyi gösterir?|Katıldığını|Kızdığını;Paltosunu yitirdiğini;Dikiş bilmediğini|küçük hareket
+[test]
+sirala|“Ben dönene kadar bekle.”|{Wait till I come back.}|{will}|{till} + şimdiki
+esle|Parçayı yürüyüşüyle eşleştir.|okul=tekdüze;palto=sıçrayan;sis=ağır;seksen kollu palto=birlikte||Ritim
+sec|{Nobody ___ see her in the fog.}|{could}|{couldn't};{can't};{didn't can}|tek olumsuz
+
+@ 6
+tablo: Two ways to be great|Hopkins;Rossetti|sıkıştırır;boşaltır|{couple-colour};{I, you, wind}|yaşarken bilinmez;yaşarken okunur
+tablo: We know it by its traces|Trace;Unseen thing|{The leaves tremble.};{the wind}|{There is smoke.};{a fire}|{There are footprints.};{somebody passed}
+kultur: Christinaʼnın ağabeyi ressam Dante Gabriel Rossetti, Londraʼdaki evinin bahçesinde tuhaf hayvanlar beslerdi. 1869 eylülünde eve bir vombat geldi: adı Top! Konukların peşinden odadan odaya yürürdü. Christina onu görünce hemen İtalyanca bir şiir yazdı: “O Uommibatto”. Aslında vombat onun dünyasına daha önce girmişti: 1862ʼdeki {Goblin Market}ʼte cinlerden biri bir vombat gibi, kürklü kürklü sinsice dolaşır. Top o kışı göremedi; ressam ardından gözyaşlı bir karikatür çizdi.
+anlat: O bahçede ilk kez bulunan bir konuk ve deneyimli bir hizmetçi (konuşma bu ders için yazıldı):
+kon: Visitor: Excuse me. Something is following me. = Affedersiniz. Beni bir şey izliyor.
+kon: Maid: Round, brown and rather slow? = Yuvarlak, kahverengi ve epey yavaş mı?
+kon: Visitor: Yes! = Evet!
+kon: Maid: That's Top, sir. He likes hats. = O Top, efendim. Şapkaları sever.
+kon: Visitor: He seems very friendly. = Çok cana yakın görünüyor.
+kon: Maid: He is, sir. I'd hold on to the hat. = Öyledir efendim. Ben olsam şapkayı sıkı tutardım.
+kon: Visitor: ... Where is my hat? = ... Şapkam nerede?
+kon: Maid: I did say he likes them. = Sevdiğini söylemiştim.
+yanlis: {Something is following to me.}|{Something is following me.}|{follow} + nesne
+yanlis: {He seems very friend.}|{He seems very friendly.}|sıfat: {friendly}
+soz: friendly = cana yakın
+soz: hold on to = sıkı tutmak
+soz: tremble = titremek
+soz: smoke = duman
+soz: footprint = ayak izi|foto/1f463
+soz: brown = kahverengi
+soz: maid = (evde) hizmetçi
+orn: Hold on to your hat! = Şapkanı sıkı tut!
+orn: Our neighbours are very friendly. = Komşularımız çok cana yakın.
+orn: Her hands were trembling. = Elleri titriyordu.
+[dene]
+sec|Vombat Top kimin evindeydi?|Dante Gabriel Rossettiʼnin|Hopkinsʼin;Bridgesʼin;Dickensʼın|1869
+sec|Rossettiʼnin rüzgâr şiirindeki düşünce hangisidir?|Görünmeyeni izinden biliriz.|Rüzgâr yoktur.;Yapraklar yalan söyler.;Herkes rüzgârı görür.|{tremble}
+[test]
+sirala|“Şapkanı sıkı tut!” (şimdi)|{Hold on to your hat now!}|{at}|{hold on to}
+esle|İzi görünmeyenle eşleştir.|{trembling leaves}={wind};{smoke}={fire};{footprints}={a visitor};{wet streets}={rain}||İz
+sec|{The dog is very ___.}|{friendly}|{friend};{friends};{friendlily}|sıfat
+
+@ 7|Dinleme|Riddles by ear
+anlat: Dört ses bilmecesi, bol birleşik sıfat. Metne bakmadan dinle; her birinden sonra durdur ve yanıtını yaz (bu ders için yazıldı):
+oku: One. Thin-necked, round-bellied, silent till it sings. It sings when it boils. = Bir. İnce boyunlu, yuvarlak karınlı, şarkı söyleyene dek sessiz. Kaynayınca şarkı söyler.
+oku: Two. Flat-footed, four-legged, and it never walks. It waits all day with open arms. = İki. Düz ayaklı, dört bacaklı ve hiç yürümez. Bütün gün kollarını açmış bekler.
+oku: Three. Grey-coated, soft-spoken, broad-shouldered. It comes in from the sea and takes away the town. = Üç. Gri paltolu, yumuşak sesli, geniş omuzlu. Denizden gelir ve kasabayı alıp götürür.
+oku: By noon it has given it back. = Öğleye doğru geri vermiş olur.
+oku: Four. One-eyed, sharp-nosed, long-tailed. The more it runs, the shorter its tail. = Dört. Tek gözlü, sivri burunlu, uzun kuyruklu. Koştukça kuyruğu kısalır.
+soz: neck = boyun
+soz: belly = karın
+soz: sharp = sivri, keskin
+soz: tail = kuyruk
+soz: broad = geniş
+soz: shoulder = omuz
+soz: soft-spoken = yumuşak sesli
+soz: armchair = koltuk
+tablo: Answers|Riddle;Answer;Clue|bir;{a kettle};{it sings when it boils}|iki;{an armchair};{with open arms}|üç;{fog};{takes away the town}|dört;{a needle and thread};{the shorter its tail}
+tablo: Build your own|Parts;Adjective|{thin} + {neck};{thin-necked}|{four} + {leg};{four-legged}|{broad} + {shoulder};{broad-shouldered}
+anlat: Her bilmece aynı kalıpla kurulur: üç birleşik sıfat (gövde), bir çelişki ({it never walks}), bir hareket. Çelişki kulağı uyandırır.
+yanlis: {a four-legs animal}|{a four-legged animal}|{-ed}
+yanlis: {More it runs, shorter its tail.}|{The more it runs, the shorter its tail.}|{the … the …}
+orn: The more I read, the less I know. = Okudukça ne kadar az bildiğimi anlıyorum.
+orn: The cat has a long tail. = Kedinin uzun bir kuyruğu var.
+orn: Be careful, the knife is sharp. = Dikkat et, bıçak keskin.
+anlat: Dinleme görevi: Bilmeceleri bir daha dinle ve duyduğun bütün birleşik sıfatları yaz. Sonra evdeki bir eşya için üç birleşik sıfat ve bir çelişkiyle kendi İngilizce bilmeceni kur; sesli kaydet, birine dinlet.
+[dene]
+sec|Üçüncü bilmecenin yanıtı nedir?|{fog}|{a sheep};{the sea};{a policeman}|{takes away the town}
+sec|İğnenin “kuyruğu” nedir?|iplik|göz;kumaş;parmak|{the shorter its tail}
+dinle|{The knife is sharp.}|Bıçak keskin.|Bıçak nerede?;Bıçak kısa.;Bıçak kırık.|{sharp}
+sirala|“Kedinin uzun bir kuyruğu var.”|{The cat has a long tail.}|{tall}|{tail} – {tall}
+yaz|“Omuz” sözcüğünü İngilizce yaz.|{shoulder}||{should-er}
+[test]
+esle|Bilmeceyi yanıtıyla eşleştir.|{sings when it boils}={kettle};{waits with open arms}={armchair};{takes away the town}={fog};{one-eyed}={needle}||Dört bilmece
+sec|{The more it runs, ___ its tail.}|{the shorter}|{shorter};{the short};{more short}|{the … the …}
+dinle|{It waits all day with open arms.}|Bütün gün kollarını açmış bekler.|Bütün gün kapıda bekler.;Kollarını hiç açmaz.;Bütün gün uyur.|{open arms}
+sirala|“Dört bacaklı bir hayvandır.”|{It is a four-legged animal.}|{legs}|{four-legged}
+yaz|“Kuyruk” (hayvanda) sözcüğünü İngilizce yaz.|{tail}||{t-ail}
+sec|“Geniş omuzlu”|{broad-shouldered}|{broad-shoulders};{shoulder-broad};{wide-shoulder}|{-ed}
+sec|İyi bir bilmecede kulağı uyandıran nedir?|çelişki|uzunluk;yüksek ses;yabancı sözcük|{it never walks}
+sec|{By noon it has given it back.} Sis ne yapmış olur?|kasabayı geri vermiş|öğle yemeği yemiş;denize dönmemiş;geceye kalmış|{by noon}
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özetteki sıfatlardan üçünü yan yana koy ve bir sokağı üç vuruşla çiz.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|On dakikalık yürüyüş;{a ten-minute walk}|Mavi gözlü;{blue-eyed}|Seninle gurur duyuyorum;{I'm proud of you}|Sıkı tut;{Hold on to it}|Okudukça … azalıyor;{the more ..., the less ...}|Dönene kadar;{till I come back}|Kuşlar güneye uçar;{Birds fly south}
+anlat: Çeviri tuzağı: “Giymek” İngilizcede durum ile hareketi ayırır. Üstünde olmak {wear}: {She's wearing a coat.} Giyme hareketi {put on}: {Put on your coat!} Baştan aşağı giyinmek {get dressed}. Denemek {try on}, çıkarmak {take off}. Türkçede paltonun içindeyken de giyerken de “giyiyorum” dersin; İngilizce hangisi diye sorar.
+yanlis: “Bekle, giyiniyorum.” = {Wait, I'm wearing.}|“Bekle, giyiniyorum.” = {Wait, I'm getting dressed.}|hareket
+orn: She's wearing a red coat. = Üstünde kırmızı bir palto var.
+orn: Put on your shoes. = Ayakkabılarını giy.
+orn: Can I try this on? = Bunu deneyebilir miyim?
+soz: wear = giymek (üstünde olmak)
+soz: put on = giymek (hareket), takmak
+soz: get dressed = giyinmek
+soz: try on = (giysi) denemek
+oku: The umbrella-mender = Şemsiye onarıcısı
+oku: He came with the rain, tap-tapping down the hill, a thin-legged, long-coated, whistling man. = Yağmurla gelirdi, yokuştan tıkır tıkır; ince bacaklı, uzun paltolu, ıslık çalan bir adam.
+oku: "Umbrellas! Broken-boned, inside-out, blown-away umbrellas!" = “Şemsiyeler! Kemiği kırık, içi dışına dönmüş, uçup gitmiş şemsiyeler!”
+oku: My mother gave him ours, black as a crow and just as cross. = Annem ona bizimkini verdi; karga gibi kara, karga kadar da ters.
+oku: He mended it on the step, with a needle, a wire and a square of something yellow. = Onu eşikte onardı; bir iğne, bir tel ve sarı bir şeyin bir karesiyle.
+oku: "That doesn't match," said my mother. "No," he said. "That's so the sun can find you." = “Bu uymadı,” dedi annem. “Hayır,” dedi adam. “Güneş sizi bulabilsin diye.”
+oku: She laughed, which she had not done since the autumn. = Annem güldü; sonbahardan beri yapmadığı bir şeydi.
+oku: I am older now than she was then, and I have never changed the yellow square. = Şimdi onun o günkü yaşından büyüğüm ve sarı kareyi hiç değiştirmedim.
+oku: On grey days I stand under it, and wait to be found. = Gri günlerde altında dururum ve bulunmayı beklerim.
+soz: mender = onarıcı
+soz: crow = karga
+soz: cross = kızgın, ters
+soz: wire = tel
+soz: match = uymak, eşleşmek
+soz: step = basamak, eşik; adım
+soz: whistle = ıslık çalmak
+anlat: Şemsiyedeki sarı kare {Pied Beauty}ʼnin küçük kardeşidir: Uymayan parça, bütünü güzelleştirir. {since the autumn} ise sonbaharda ne olduğunu sormadan geçer; şiir de sormaz.
+anlat: Yazma görevi: Bir kez kapına gelmiş bir zanaatçıyı ya da satıcıyı on–on iki İngilizce cümlede anlat. En az üç birleşik sıfat uydur, bir yerde üç vuruşu yan yana koy, uymayan bir parça bırak.
+[dene]
+sec|Sarı kare ne işe yarar?|umut taşır|yağmuru durdurur;şemsiyeyi satar;adamı gizler|{so the sun can find you}
+sec|“Bekle, giyiniyorum.”|{Wait, I'm getting dressed.}|{Wait, I'm wearing.};{Wait, I'm trying on.};{Wait, I put a dress.}|hareket
+sirala|“Bunu deneyebilir miyim?” (mağazada)|{Can I try this on?}|{wear}|{try on}
+yaz|“Tel” sözcüğünü İngilizce yaz.|{wire}||{w-ire}
+dinle|{That doesn't match.}|Bu uymadı.|Bu bir maç değil.;Kibrit yanmıyor.;Bu çok değil.|{match}
+[test]
+esle|“Giymek”i eşleştir.|üstünde olmak={wear};giyme hareketi={put on};giyinmek={get dressed};çıkarmak={take off}||Dört giysi fiili
+sec|{since the autumn} neyi sezdirir?|O sonbaharda üzücü bir şey olduğunu|Havanın soğuduğunu;Şemsiyenin eski olduğunu;Annenin güldüğünü|söylenmeyen
+sirala|“Üstünde kırmızı bir palto var.”|{She is wearing a red coat.}|{putting}|durum: {wear}
+dinle|{Put on your shoes.}|Ayakkabılarını giy.|Ayakkabılarını kaldır.;Ayakkabıların nerede?;Ayakkabını çıkar.|{put on}
+sec|{black as a crow and just as cross} ne tür bir şakadır?|Şemsiyeyi bir karga huyuyla anlatır.|Kargayı korkutur.;Rengi yanlış söyler.;Annesini eleştirir.|benzetme
+yaz|“Karga” sözcüğünü İngilizce yaz.|{crow}||{c-row}
+sec|Anlatıcı son cümlede neyi bekler?|bulunmayı|onarıcıyı;yağmuru;annesini|{to be found}
+sec|{broken-boned umbrella} şemsiyenin nesi kırık?|telleri|kumaşı;sapı;rengi|kemik = tel
+
+@@
+sec|{a ___ film} (iki saatlik)|{two-hour}|{two-hours};{two hour's};{two-houred}|tekil
+esle|Sözcüğü anlamıyla eşleştir.|{swan}=kuğu;{donkey}=eşek;{crow}=karga;{blackbird}=karatavuk||Yeni sözler
+sirala|“Göl kıyısında yüzdük dün.”|{We swam near the lake yesterday.}|{swimmed}|{swam}
+dinle|{What's the point of this game?}|Bu oyunun amacı ne?|Bu oyunda kaç puan var?;Oyun ne zaman bitiyor?;Bu oyunu kim yaptı?|{the point}
+sec|Christina Rossetti hangi hayvana İtalyanca şiir yazdı?|vombata|kuzguna;kediye;kuğuya|“O Uommibatto”

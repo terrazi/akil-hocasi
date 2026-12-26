@@ -1,0 +1,300 @@
+@ 1
+tablo: One sentence, four reporters|Report;Who is right?|{He said it was cold.};bilmiyoruz|{He claimed it was cold.};belki yanılıyor|{He pointed out that it was cold.};haklı|{He complained that it was cold.};mızmızlanıyor
+tablo: Adverbs take sides, too|Report;The writer likes ...|{She calmly explained.};onu seviyor|{She coldly explained.};onu sevmiyor|{She explained at last.};sabrı tükenmiş
+anlat: Bir bisiklet, iki kardeş, dört aktarma fiili. Baba yargıç koltuğunda:
+kon: Dad: What did Mia say? = Mia ne dedi?
+kon: Jack: She admitted that she'd taken my bike. = Bisikletimi aldığını itiraf etti.
+kon: Dad: Mia? = Mia?
+kon: Mia: I mentioned that I'd borrowed it. = Ödünç aldığımı söyledim.
+kon: Jack: She claims she asked me. = Bana sorduğunu ileri sürüyor.
+kon: Mia: I did ask. He was asleep. = Sordum. Uyuyordu.
+kon: Dad: So you asked him while he was asleep. = Demek ona uyurken sordun.
+kon: Mia: I pointed out that he didn't say no. = “Hayır” demediğine dikkat çektim.
+kon: Dad: ... I suggest that you both clean it. = ... Bence ikiniz birden temizleyin.
+anlat: {admitted} suçu varsayar, {mentioned} küçültür. İki çocuk da yalan söylemez; ikisi de fiil seçer.
+yanlis: {She admitted me that she took it.}|{She admitted to me that she took it.}|{admit to}
+yanlis: {He said me that it was cold.}|{He told me that it was cold.}|{tell} + kişi
+soz: mention = sözünü etmek, söylemek
+soz: borrow = ödünç almak
+soz: complain = yakınmak
+soz: calmly = sakince
+soz: coldly = soğukça
+soz: at last = sonunda
+soz: bike = bisiklet|foto/1f6b2
+orn: Did I mention that it's my birthday? = Bugün doğum günüm olduğunu söylemiş miydim?
+orn: Can I borrow your pen? = Kalemini ödünç alabilir miyim?
+orn: She's always complaining. = Hep yakınıyor.
+[dene]
+sec|Jack neden {admitted} der?|Miaʼyı suçlu göstermek için|Yansız olmak için;Bisikleti övmek için;Uyuduğunu saklamak için|suç varsayar
+sec|“Bana soğuk olduğunu söyledi.”|{He told me that it was cold.}|{He said me that it was cold.};{He told that it was cold to me.};{He said to it was cold me.}|{tell} + kişi
+[test]
+esle|Fiili tavrıyla eşleştir.|{say}=yansız;{claim}=kuşkulu;{point out}=haklı bulan;{admit}=suçlu sayan||Aktaran fiil
+sirala|“Kalemini ödünç alabilir miyim?”|{Can I borrow your pen?}|{lend}|{borrow}: almak
+sec|{She ___ that the soup was cold again.} (mızmız)|{complained}|{admitted};{pointed};{assured}|yakınmak
+
+@ 2
+tablo: A pocket dictionary of the North|Northern;Standard|{aye};{yes}|{nowt};{nothing}|{owt};{anything}|{summat};{something}|{lad, lass};{boy, girl}
+tablo: How much dialect?|Ölçü;Okur|her sözcükte kesme işareti;takılır, güler|birkaç sözcük ve ritim;duyar, dinler
+anlat: Yaşlı bir dokumacı ve onun sözünü yazan genç bir memur (bu ders için yazıldı):
+oku: "There's nowt wrong with the clock," said the old weaver. "It's the master's watch that's slow." = “Saatin bir şeyi yok,” dedi yaşlı dokumacı. “Geri kalan, patronun saati.”
+oku: "He says we come five minutes late. Aye. And we go home ten minutes late, and he says nowt about that." = “Beş dakika geç geliyoruz diyor. Evet. Eve de on dakika geç gidiyoruz; ona bir şey dediği yok.”
+oku: The young clerk wrote: "The woman complained about the clock." = Genç memur yazdı: “Kadın saatten yakındı.”
+oku: "Read me that back, lad," she said. He read it. = “Şunu bana geri oku evlat,” dedi. Memur okudu.
+oku: "That's a sentence with nowt in it," said the weaver. "Put in what I said." = “İçinde hiçbir şey olmayan bir cümle bu,” dedi dokumacı. “Benim dediğimi koy.”
+oku: He thought of the spelling, and of the master, and took a clean sheet of paper. = Memur yazımı düşündü, patronu düşündü ve temiz bir kâğıt aldı.
+anlat: En keskin düşünce ağızla konuşanda: Hem zamanı hem cümleyi o ölçer. Memur iki şeyden korkar ({the spelling, the master}); ikisi de aynı düzenin bekçisidir.
+yanlis: {I haven't got nothing.}|{I haven't got anything.}|ölçünlü dilde tek olumsuz
+yanlis: {It's the watch of master that slow.}|{It's the master's watch that's slow.}|{'s} + vurgu kalıbı
+soz: aye = evet (kuzey ağzı)
+soz: owt = herhangi bir şey (kuzey ağzı)
+soz: lad = oğlan, evlat (kuzey ağzı)
+soz: master = patron, usta
+soz: watch = kol ya da cep saati|foto/231a
+soz: clerk = memur, yazman
+soz: read back = geri okumak
+soz: sentence = cümle; ceza
+orn: My watch is five minutes slow. = Saatim beş dakika geri.
+orn: Could you read that back to me? = Onu bana geri okur musunuz?
+orn: Is there anything wrong? = Bir sorun mu var?
+[dene]
+sec|Memurun ilk cümlesinde ne yitmiştir?|kadının savı|kadının adı;saatin markası;noktalama|{complained} küçültür
+sec|{nowt} ne demektir?|hiçbir şey|şimdi;not;biraz|kuzey ağzı
+[test]
+esle|Ağız sözcüğünü ölçünlü karşılığıyla eşleştir.|{aye}={yes};{nowt}={nothing};{summat}={something};{lass}={girl}||Kuzey
+sirala|“Saatim beş dakika geri.”|{My watch is five minutes slow.}|{late}|{slow}
+sec|{I haven't got ___ to say.} (ölçünlü)|{anything}|{nothing};{nowt};{none thing}|tek olumsuz
+
+@ 3
+tablo: From begging to ordering|Verb;Force|{beg};yalvarır|{request};rica eder|{ask for};ister|{demand};diretir|{order};buyurur
+tablo: One verb, four strikes|Sentence;Türkçe|{The clock struck six.};saat altıyı vurdu|{The weavers struck.};dokumacılar grev yaptı|{An idea struck her.};aklına bir düşünce geldi|{He struck a match.};kibrit çaktı
+anlat: Evde bir grev! Sendika iki çocuktan oluşuyor; biri çok aç:
+kon: Ella: We're on strike. No more washing-up. = Grevdeyiz. Artık bulaşık yok.
+kon: Mum: I see. What are your demands? = Anlıyorum. İstemleriniz neler?
+kon: Ella: Pancakes on Sundays, and a later bedtime. = Pazarları krep, bir de daha geç yatmak.
+kon: Mum: And your last offer? = Peki son öneriniz?
+kon: Max: Pancakes. = Krep.
+kon: Ella: Max! We said both! = Max! İkisi demiştik!
+kon: Mum: I accept. Pancakes on Sunday, washing-up today. = Kabul ediyorum. Krep pazara, bulaşık bugüne.
+kon: Ella: You settled too early, Max. = Çok erken anlaştın Max.
+kon: Max: I was hungry. = Açtım.
+anlat: Annenin hamlesi ustacadır: “Son öneriniz ne?” diyerek diretmeyi ({demand}) öneriye ({offer}) çevirir. Müzakerede soru, yanıttan güçlüdür.
+yanlis: {We make a strike.}|{We are on strike.}|grevde olmak
+yanlis: {I accept to wash up.}|{I agree to wash up.}|{agree to} + fiil
+soz: on strike = grevde
+soz: washing-up = bulaşık yıkama
+soz: pancake = krep
+soz: bedtime = yatma saati
+soz: offer = öneri; önermek
+soz: accept = kabul etmek
+soz: beg = yalvarmak
+soz: order = buyurmak; sipariş
+orn: The bus drivers are on strike. = Otobüs sürücüleri grevde.
+orn: It's your turn to do the washing-up. = Bulaşık sırası sende.
+orn: I accept your offer. = Önerinizi kabul ediyorum.
+[dene]
+sec|Max pazarlığı neden kaybettirdi?|Tek isteğe razı oldu.|Bağırdı.;Annesine kızdı.;Bulaşığı yıkadı.|{You settled too early}
+sec|{An idea struck her.} ne demektir?|Aklına bir düşünce geldi.|Ona biri vurdu.;Grev yaptı.;Saat çaldı.|{strike}
+[test]
+esle|Fiili gücüyle eşleştir.|{beg}=yalvarmak;{request}=rica etmek;{demand}=diretmek;{order}=buyurmak||Merdiven
+sirala|“Otobüs sürücüleri grevde.”|{The bus drivers are on strike.}|{in}|{on strike}
+sec|{She ___ to help us.}|{agreed}|{accepted};{demanded us};{offered to us}|{agree to}
+
+@ 4
+tablo: Position and need|What they say;What they need|{I want overtime.};{I need to get home safely.}|{Turn that music down!};{I need to sleep.}|{Close the window!};{I need to work without wind.}
+tablo: Cool the verb|Hot;Cool|{He claimed ...};{He said ...}|{She demanded ...};{She asked for ...}|{They refused ...};{They said no to ...}
+anlat: Bir apartman, bir davul, bir arabulucu. İki yabancı aslında her gece karşılaşıyormuş:
+kon: Mr Flint: She plays the drums all night! = Bütün gece davul çalıyor!
+kon: Mediator: Zadie, what did Mr Flint say? = Zadie, Bay Flint ne dedi?
+kon: Zadie: That I play all night. I play from five to seven. = Bütün gece çaldığımı. Ben beşten yediye kadar çalıyorum.
+kon: Mediator: Mr Flint, when do you sleep? = Bay Flint, siz ne zaman uyuyorsunuz?
+kon: Mr Flint: From noon to seven. I drive the last bus. = Öğleden yediye kadar. Son otobüsü ben kullanıyorum.
+kon: Zadie: The last bus? That's my bus home! = Son otobüs mü? Eve onunla dönüyorum!
+kon: Mr Flint: Are you the girl who falls asleep at the back? = Arkada uyuyakalan kız sen misin?
+kon: Zadie: ... And you always wake me at my stop. = ... Siz de beni hep durağımda uyandırıyorsunuz.
+kon: Mediator: Shall we say, drums after seven? = Davul yediden sonra diyelim mi?
+kon: Mr Flint: Half past. I'll have my coffee first. = Yedi buçuk. Önce kahvemi içerim.
+anlat: {all night} ile {from five to seven} aynı saattir: Gece çalışan için gece, öğleden sonradır. Arabulucu haklıyı aramadı, saati sordu.
+yanlis: {She plays drum all night.}|{She plays the drums all night.}|çalgı: {the}
+yanlis: {I drive the bus since ten years.}|{I've been driving the bus for ten years.}|süren iş
+soz: drums = davul, bateri|foto/1f941
+soz: noon = öğle (on iki)
+soz: fall asleep = uyuyakalmak
+soz: stop = durak; durmak
+soz: turn down = (sesini) kısmak
+soz: safely = güvenle
+soz: at the back = arkada
+orn: I fell asleep on the bus. = Otobüste uyuyakaldım.
+orn: Could you turn the music down? = Müziği kısar mısınız?
+orn: We get off at the next stop. = Gelecek durakta iniyoruz.
+[dene]
+sec|Arabulucunun kilidi açan sorusu hangisidir?|{When do you sleep?}|{Who is right?};{Whose drums are they?};{Why are you angry?}|gereksinim
+sec|İki komşu nereden tanışıyormuş?|son otobüsten|okuldan;konserden;fabrikadan|{at the back}
+[test]
+esle|İsteği gereksinimiyle eşleştir.|{Turn it down!}=uyku;{I want overtime.}=güvenli dönüş;{Close the window!}=rüzgârsız çalışma;{Drums after seven!}=çalışma saati||İstek – gereksinim
+sirala|“Otobüste uyuyakaldım.”|{I fell asleep on the bus.}|{slept}|{fall asleep}
+dinle|{Could you turn the music down?}|Müziği kısar mısınız?|Müziği açar mısınız?;Müziği sever misiniz?;Müzik nereden geliyor?|{turn down}
+
+@ 5
+tablo: Two dictionaries|Mr Harrow;Hannah Dale|{a mob};{five of us}|{demanded};{asked}|{claimed};{told him}|{refused to listen};{never looked at the thread}
+tablo: Who broke the window?|Sentence;What it does|{A window was broken.};kişiyi saklar|{I need not say by whom.};yanlış kişiyi gösterir|{He leaned too hard.};gerçeği söyler
+anlat: Aynı akşam üçüncü bir mektup daha yazılmıştı; onu kimse postalamadı (bu ders için yazıldı):
+oku: The third letter was written in large round letters, and it had no stamp. = Üçüncü mektup iri, yuvarlak harflerle yazılmıştı ve pulu yoktu.
+oku: "Dear Mrs Dale, it was me who broke the window. I was waving because you waved first." = “Sayın Bayan Dale, camı kıran bendim. Önce siz el salladığınız için ben de sallıyordum.”
+oku: "Papa says that a mob came. I counted five. Is five a mob?" = “Babam bir güruh geldi diyor. Ben beş saydım. Beş, güruh mudur?”
+oku: "There is a fire in the parlour again, and nobody in the room. I have asked if it could be sent to you." = “Salonda yine ateş yanıyor, odada kimse yok. Size gönderilebilir mi diye sordum.”
+oku: "Papa did not answer, but he has gone to find his boots." = “Babam yanıt vermedi ama çizmelerini aramaya gitti.”
+oku: "Yours truly, Edward Harrow, aged six and three quarters." = “Saygılarımla, Edward Harrow, altı yaş dokuz aylık.”
+anlat: Çocuk iki sözlüğü birden sınar: {Is five a mob?} Sayı, sıfatı söker. {boots} sözcüğü ise babanın fabrikaya neden indiğini, kimse söylemeden anlatır.
+yanlis: {I asked if could it be sent.}|{I asked if it could be sent.}|dolaylı soruda düz sıra
+yanlis: {He aged six.}|{He is aged six.}|{aged}: yaşında
+soz: stamp = pul
+soz: wave = el sallamak; dalga
+soz: aged = … yaşında
+soz: quarter = çeyrek
+soz: Yours truly = saygılarımla
+soz: boots = çizme, bot|foto/1f97e
+soz: round = yuvarlak
+orn: Put a stamp on the letter. = Mektuba pul yapıştır.
+orn: She waved from the window. = Pencereden el salladı.
+orn: It's a quarter past four. = Saat dördü çeyrek geçiyor.
+[dene]
+sec|{Is five a mob?} sorusu neyi yıkar?|babanın seçtiği sözcüğü|kadının mektubunu;camı;fabrikanın kapısını|sayı sıfatı söker
+sec|Çizmeler neyi sezdirir?|Babanın fabrikaya gideceğini|Yağmur yağdığını;Çocuğun üşüdüğünü;Misafir geleceğini|nesne konuşur
+[test]
+sirala|“Pencereden el salladı.”|{She waved from the window.}|{waited}|{wave}
+sec|{I asked if ___ help me.}|{she could}|{could she};{she can to};{can she}|düz sıra
+esle|Harrowʼun sözünü Hannahʼnınkiyle eşleştir.|{a mob}={five of us};{demanded}={asked};{claimed}={told him};{refused to listen}={never looked at the thread}||İki sözlük
+
+@ 6
+tablo: Two novelists of the city|Dickens;Gaskell|büyütür;yaklaştırır|dev bir ayna;iki sandalyeli bir masa|güldürür, sonra kızdırır;konuşturur, sonra düşündürür
+tablo: Reading by instalments|Then;Now|{a chapter every week};{an episode every week}|{end on a question};{the same}|{the post brings it};{the screen brings it}
+kultur: Gaskellʼin Manchesterʼdaki evi bugün müzedir. Charlotte Brontë orada üç kez kaldı ve son derece çekingendi. 1853 ilkbaharında beklenmedik bir konuk gelince salondaki ağır perdenin arkasına saklandı! Rehberler o pencereyi hâlâ gösterir. Gaskell bu utangaç dostunu unutmadı: Charlotte 1855ʼte ölünce onun yaşamöyküsünü yazdı. Konuşturmayı bilen yazar, susanı da dinlemişti.
+anlat: O salonda bugün bir rehber ve hiçbir şeyi kaçırmayan bir çocuk (konuşma bu ders için yazıldı):
+kon: Guide: And here, behind this curtain, a famous guest once hid. = Ve burada, bu perdenin arkasına, bir zamanlar ünlü bir konuk saklanmış.
+kon: Daisy: Is she still there? = Hâlâ orada mı?
+kon: Guide: I don't think so. = Sanmıyorum.
+kon: Daisy: Have you looked? = Baktınız mı?
+kon: Guide: ... Not recently. = ... Son zamanlarda bakmadım.
+kon: Daisy: I can see shoes. = Ayakkabı görüyorum.
+kon: Guide: Ah. That's Peter. He's new. He doesn't like crowds. = Ah. O Peter. Yeni başladı. Kalabalığı sevmez.
+kon: Daisy: Hello, Peter. You're in good company. = Merhaba Peter. İyi birinin izindesin.
+yanlis: {She hided behind the curtain.}|{She hid behind the curtain.}|{hide – hid}
+yanlis: {behind of the curtain}|{behind the curtain}|{behind} yalnız gelir
+soz: guest = konuk
+soz: hide = saklanmak, saklamak
+soz: behind = arkasında
+soz: recently = son zamanlarda
+soz: shoe = ayakkabı|foto/1f45e
+soz: episode = bölüm (dizi)
+soz: still = hâlâ
+orn: The cat is hiding behind the sofa. = Kedi koltuğun arkasında saklanıyor.
+orn: Have you seen her recently? = Onu son zamanlarda gördün mü?
+orn: We're having guests tonight. = Bu akşam konuklarımız var.
+[dene]
+sec|Charlotte Brontë neden perdenin arkasına saklandı?|Beklenmedik konuktan çekindi.|Oyun oynuyordu.;Gaskellʼden korkuyordu.;Üşümüştü.|çekingenlik
+sec|“İyi birinin izindesin” sözü Peterʼe ne sağlar?|Çekingenliğini onurlandırır.|Onu azarlar.;İşten çıkarır.;Güldürür yalnız.|{in good company}
+[test]
+sirala|“Kedi koltuğun arkasında saklanıyor.”|{The cat is hiding behind the sofa.}|{of}|{behind}
+esle|Fiili geçmişiyle eşleştir.|{hide}={hid};{shut}={shut};{lean}={leaned};{forget}={forgot}||Geçmiş
+sec|Gaskell kimin yaşamöyküsünü yazdı?|Charlotte Brontëʼnin|Charles Dickensʼın;Emily Dickinsonʼın;Ada Lovelaceʼin|dostluk
+
+@ 7|Konuşma|The quiet headline
+anlat: Bir okul gazetesinde başlık atılıyor. Gürültülü haber ile doğru haber aynı masada:
+kon: Editor: Read me your headline. = Başlığını oku bana.
+kon: Reporter: "Angry mob attacks school dinners." = “Öfkeli güruh okul yemeklerine saldırdı.”
+kon: Editor: How many were there? = Kaç kişiydiler?
+kon: Reporter: Eleven. = On bir.
+kon: Editor: And what did they do? = Ne yaptılar?
+kon: Reporter: They wrote a letter. About the peas. = Bir mektup yazdılar. Bezelyeler hakkında.
+kon: Editor: Were they angry? = Öfkeliler miydi?
+kon: Reporter: They wrote "Yours faithfully". = “Saygılarımızla” yazmışlar.
+kon: Editor: So? = O hâlde?
+kon: Reporter: "Eleven pupils ask for fewer peas." = “On bir öğrenci daha az bezelye istedi.”
+kon: Editor: Will anybody read it? = Bunu okuyan olur mu?
+kon: Reporter: The cook will. = Aşçı okur.
+soz: headline = gazete başlığı
+soz: pupil = öğrenci
+soz: pea = bezelye|foto/1fadb
+soz: attack = saldırmak; saldırı
+soz: fewer = daha az (sayılan)
+soz: cook = aşçı; pişirmek
+soz: reporter = muhabir
+tablo: Loud and true|Loud;True|{an angry mob};{eleven pupils}|{attacks};{writes a letter about}|{slams};{disagrees with}|{chaos};{a queue}
+tablo: Four questions before you speak|Question;Removes|{Who exactly?};{mob}|{How many?};{everybody}|{What did they do?};{attacked}|{What do they need?};öfke
+anlat: Muhabirin son yanıtı haberciliğin özetidir: Haberi herkes okumayabilir; onu değiştirebilecek kişi okusun yeter.
+yanlis: {less peas}|{fewer peas}|sayılan: {fewer}
+yanlis: {They asked fewer peas.}|{They asked for fewer peas.}|{ask for}
+orn: There are fewer cars on Sundays. = Pazarları daha az araba var.
+orn: The dog attacked the postman's bag. = Köpek postacının çantasına saldırdı.
+orn: My brother is a very good cook. = Erkek kardeşim çok iyi bir aşçıdır.
+anlat: Şimdi sen konuş: Bugün duyduğun gürültülü bir haberi ya da dedikoduyu seç. Dört soruyu yüksek sesle sor ve yanıtla. Sonra haberi yirmi saniyede, yansız fiillerle ver: {said, asked for, wrote}.
+[dene]
+sec|{The cook will.} yanıtı neyi savunur?|Doğru kişinin okuması yeter.|Herkes okumalıdır.;Aşçı kızacaktır.;Bezelye ucuzdur.|amaç
+sec|“Daha az araba”|{fewer cars}|{less cars};{few cars than};{little cars}|sayılan
+dinle|{There are fewer cars on Sundays.}|Pazarları daha az araba var.|Pazarları hiç araba yok.;Pazar arabaları pahalı.;Pazarları yeni arabalar var.|{fewer}
+sirala|“Daha az bezelye istediler.”|{They asked for fewer peas.}|{less}|{ask for}
+yaz|“Muhabir” sözcüğünü İngilizce yaz.|{reporter}||{report-er}
+[test]
+esle|Gürültülü sözü doğrusuyla eşleştir.|{mob}={eleven pupils};{attacks}={writes about};{slams}={disagrees with};{chaos}={a queue}||Başlık
+sec|{Who exactly?} sorusu hangi sözcüğü söker?|{mob}|{eleven};{letter};{peas}|kim, kaç kişi
+sirala|“Erkek kardeşim çok iyi aşçıdır.”|{My brother is a very good cook.}|{cooker}|{cook}: aşçı
+dinle|{Read me your headline.}|Başlığını oku bana.|Başın mı ağrıyor?;Son satırı oku.;Başlığı sil.|{headline}
+yaz|“Öğrenci” (okul çocuğu) sözcüğünü yaz.|{pupil}||{pup-il}
+sec|{there is ___ milk than yesterday}|{less}|{fewer};{few};{least}|sayılmaz: {less}
+sec|Yansız bir haberde hangi fiil kalır?|{asked for}|{demanded};{begged};{slammed}|soğuk fiil
+sec|Mektubun {Yours faithfully} ile bitmesi neyi çürütür?|öfkeli güruh sözünü|öğrenci sayısını;bezelye konusunu;tarihi|kanıt
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özetteki kalıplarla küçük bir uzlaşma cümlesi yaz; iki taraf da imzalayabilsin.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Bana söyledi;{He told me}|Dikkat çekti;{She pointed out}|Grevdeler;{They are on strike}|Uyuyakaldım;{I fell asleep}|Müziği kıs;{Turn the music down}|Daha az araba;{fewer cars}|Perdenin arkasında;{behind the curtain}
+anlat: Çeviri tuzağı: “Anlaşmak” İngilizcede dört kapıdır. Aynı düşüncede olmak {agree}: {We agree.} Geçinmek {get on}: {We get on well.} Söz kesmek, bağlamak {make a deal}. Birbirinin dilini çözmek {understand each other}. Komşunla {get on} edebilir ama hiçbir konuda {agree} etmeyebilirsin!
+yanlis: “Kardeşimle iyi anlaşırız.” = {My brother and I agree well.}|“Kardeşimle iyi anlaşırız.” = {My brother and I get on well.}|geçinmek
+orn: I agree with you. = Sana katılıyorum.
+orn: Do you get on with your neighbours? = Komşularınla iyi geçinir misin?
+orn: Let's make a deal. = Hadi anlaşalım.
+soz: agree = aynı düşüncede olmak, katılmak
+soz: get on = (iyi) geçinmek
+soz: make a deal = anlaşma yapmak
+soz: understand = anlamak
+oku: The go-between = Aracı
+oku: The Marsh brothers had not spoken for nine years, and they shared one shop. = Marsh kardeşler dokuz yıldır konuşmuyordu ve aynı dükkânı paylaşıyorlardı.
+oku: I was twelve, and it was my job to carry their words from one counter to the other. = On iki yaşındaydım ve işim sözlerini bir tezgâhtan ötekine taşımaktı.
+oku: "Tell him his prices are a disgrace," said Mr Albert. = “Söyle ona, fiyatları yüz karası,” dedi Bay Albert.
+oku: It was eleven steps. By the sixth I had begun to translate. = On bir adımdı. Altıncıda çevirmeye başlamıştım.
+oku: "Mr Albert was wondering about the prices," I said. = “Bay Albert fiyatları merak ediyordu,” dedim.
+oku: "Was he?" said Mr Henry. "He never used to wonder." And he looked across, for a second. = “Öyle mi?” dedi Bay Henry. “Eskiden hiç merak etmezdi.” Ve bir saniyeliğine karşıya baktı.
+oku: I carried that back as well. I said that Mr Henry had asked after him. = Onu da geri taşıdım. Bay Henryʼnin hatırını sorduğunu söyledim.
+oku: In the spring I lost my job. Nobody needed me any more. = İlkbaharda işimi kaybettim. Artık kimsenin bana gereksinimi yoktu.
+oku: They gave me a month's wages and a bag of sugar, and argued about which of them should pay. = Bana bir aylık ücret ve bir torba şeker verdiler; hangisinin ödeyeceğini de tartıştılar.
+soz: go-between = aracı
+soz: counter = tezgâh
+soz: disgrace = yüz karası, utanç
+soz: share = paylaşmak
+soz: ask after = hatırını sormak
+soz: wages = ücret, haftalık
+soz: argue = tartışmak
+soz: across = karşıya; bir yandan öbür yana
+anlat: Çocuk yalan mı söyledi, çeviri mi yaptı? Fiili değiştirdi: {disgrace} → {wondering}, {looked across} → {asked after him}. On bir adımlık yol, dokuz yıllık küslükten uzun geldi.
+anlat: Yazma görevi: İki küs kişi arasında söz taşıyan birinin öyküsünü on–on iki İngilizce cümlede yaz. En az üç aktarma fiili kullan; birini yolda değiştir. Son cümlede aracı gereksiz kalsın.
+[dene]
+sec|Çocuk işini neden kaybetti?|Kardeşler doğrudan konuşmaya başladı.|Yalanı ortaya çıktı.;Dükkân kapandı.;Çok yavaştı.|{Nobody needed me}
+sec|“Kardeşimle iyi geçinirim.”|{I get on well with my brother.}|{I agree well with my brother.};{I make a deal with my brother.};{I ask after my brother.}|{get on}
+sirala|“Sana bu konuda katılıyorum.”|{I agree with you about this.}|{to}|{agree with}
+yaz|“Tezgâh” sözcüğünü İngilizce yaz.|{counter}||{count-er}
+dinle|{She asked after your mother.}|Annenin hatırını sordu.|Annenden sonra sordu.;Anneni arıyordu.;Annene sordu.|{ask after}
+[test]
+esle|“Anlaşmak”ı eşleştir.|aynı düşünce={agree};geçinmek={get on};pazarlık={make a deal};dilini çözmek={understand each other}||Dört kapı
+sec|{By the sixth I had begun to translate.} Çocuk neyi çeviriyordu?|sert fiilleri|yabancı dili;fiyatları;adımları|yumuşatma
+sirala|“Aynı dükkânı paylaşıyorlardı.”|{They shared the same shop.}|{parted}|{share}
+dinle|{Let's make a deal.}|Hadi anlaşalım.|Hadi yemek yapalım.;Hadi gidelim.;Hadi tartışalım.|{deal}
+sec|Son cümledeki tartışma neden iyi haberdir?|Artık doğrudan konuşuyorlar.|Para kazandılar.;Şeker ucuzdu.;Çocuk büyüdü.|{argued}
+yaz|“Paylaşmak” fiilini İngilizce yaz.|{share}||{sh-are}
+sec|{They argued ___ the bill.}|{about}|{on to};{for of};{at}|{argue about}
+sec|{He never used to wonder.} ne demektir?|Eskiden hiç merak etmezdi.|Merak etmeye alışık değil.;Merakı hiç kullanmadı.;Hiç şaşırmadı bugün.|{used to}
+
+@@
+sec|{He ___ me that he was tired.}|{told}|{said};{claimed};{mentioned}|{tell} + kişi
+esle|Sözcüğü anlamıyla eşleştir.|{stamp}=pul;{headline}=başlık;{pupil}=öğrenci;{guest}=konuk||Yeni sözler
+sirala|“Önerinizi kabul ediyorum hemen.”|{I accept your offer at once.}|{agree}|{accept} + ad
+dinle|{Is there anything wrong?}|Bir sorun mu var?|Yanlış bir yerde miyiz?;Bir şey ister misin?;Her şey yanlış.|{wrong}
+sec|Gaskellʼin salonunda perdenin arkasına kim saklandı?|Charlotte Brontë|Charles Dickens;Florence Nightingale;Christina Rossetti|çekingen konuk
