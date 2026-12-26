@@ -12,7 +12,7 @@ import java.nio.channels.FileChannel;
 
 /** ses.pak + ses.dzn okuyucu: karma sırasında ikili arama. Dizin bellekte, ses gerektiğinde paketten okunur. */
 final class Pak {
-    private static final String[] AD = {"", "bella", "michael", "emma"};
+    private static final String[] AD = {"", "bella", "michael", "emma", "tr"};
     private final byte[] d;
     private final int n;
     private final FileChannel kanal;

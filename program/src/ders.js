@@ -12,9 +12,25 @@ function Ders(kok, ders, V, S) {
   const harfMi = function (t) { return ka && t.split(/\s+/).every(function (w) { return Array.from(w).length === 1 && ALF.indexOf(w) >= 0; }); };
   async function oku(t, kisi) {
     const no = ++okuma; t = duz(t).trim(); if (!t) return;
-    if (harfMi(t)) { for (const c of t.split(/\s+/)) { if (no !== okuma) return; await Ses.cal('h:' + c, V.harfSes(c)); await bekle(180); } return; }
-    const b = kisi && V.ses(t, kisi) || V.ses(t); if (b) await Ses.cal('d:' + t + (kisi || ''), b);
+    if (harfMi(t)) { for (const c of t.split(/\s+/)) { if (no !== okuma) return false; await Ses.cal('h:' + c, V.harfSes(c)); await bekle(180); } return no === okuma; }
+    const b = kisi && V.ses(t, kisi) || V.ses(t); if (b) await Ses.cal('d:' + t + (kisi || ''), b); return no === okuma;   /* false: başka bir ses araya girdi */
   }
+  /* anlatım satırı: s.o = [[uzunluk, 't', Türkçe sesin karması] | [uzunluk, 'h', [hedef dildeki sesler]] | [uzunluk]]. Okunan bölüm ekranda işaretlenir */
+  function anlatYaz(ust, s, dokun) {
+    if (!s.o || !V.anlatSes) { metin(ust, s.m, dokun); return null; }
+    let k = 0; const B = s.o.map(function (x) { const e = h('span', { class: 'sg' }, ust), p = s.m.slice(k, k + x[0]); k += x[0]; metin(e, p, dokun); return [e, x, /[.!?:]["”’)]*\s*$/.test(p)]; });
+    return async function () {
+      const no = ++okuma;
+      for (const b of B) {
+        if (no !== okuma) return false; const x = b[1]; if (x.length < 2) continue; b[0].classList.add('sesli');
+        for (const i of x[1] === 't' ? [x[2]] : x[2]) { if (no !== okuma) break; if (x[1] === 't') await Ses.cal('t:' + i, V.anlatSes(i)); else if (i[1] === ':') await Ses.cal(i, V.harfSes(i[2])); else await Ses.cal('k:' + i, V.sesKarma(i)); if (no === okuma) await bekle(x[2].length > 1 && x[1] === 'h' ? 200 : 40); }
+        b[0].classList.remove('sesli'); if (no === okuma) await bekle(b[2] ? 260 : 50);
+      }
+      return no === okuma;
+    };
+  }
+  /* satırın başına dinle düğmesi koyar; f yoksa satır olduğu gibi kalır */
+  function anlatDugme(kutu, f) { if (!f) return; kutu.classList.add('sesli_'); const b = simgeli(h('button', { class: 'dn', 'aria-label': 'Anlatımı dinle', 'data-is': 'anlat' }), 'ses'); kutu.prepend(b); b.onclick = function (e) { e.stopPropagation(); if (kutu.classList.contains('okunan')) { okuma++; Ses.dur(); return; } kutu.classList.add('okunan'); f().then(function () { kutu.classList.remove('okunan'); }); }; }
   function dinleDugme(ust, t, kisi) { const b = simgeli(h('button', { class: 'dn', 'aria-label': 'Dinle' }, ust), 'ses'); b.onclick = function (e) { e.stopPropagation(); oku(t, kisi); }; return b; }
   /* ---- metin: {…} hedef dildir; sözcüğe dokununca anlamı altta görünür ---- */
   function hedefYaz(ust, t, dokun) {
@@ -61,7 +77,7 @@ function Ders(kok, ders, V, S) {
   }
   if (!window.TBS_) { window.TBS_ = 1; window.addEventListener('resize', function () { document.querySelectorAll('.tbk>.tablo_').forEach(sigdir); }); }
   function izleSayfa(P) {
-    const g = govde; let kisiler = [], calinir = [];
+    const g = govde; let kisiler = [], calinir = [], anlatim = false;
     if (P[0].t === 'harf' && ka) {
       const s = P[0], b = h('div', { class: 'harfbas' }, g); h('span', { class: 'buyuk', lang: 'ka' }, b, s.h); const p = h('p', {}, b); p.append('Okunuşu: '); h('b', {}, p, s.o); if (s.s) { h('br', {}, p); p.append('Örnek: '); hedefYaz(p, s.s, false); p.append(' = ' + s.a); const d = dinleDugme(b, s.s); d.style.cssText = 'margin-left:auto;border:0;background:none;padding:0;width:48px;flex:none'; }
       hy = HarfYaz(h('div', {}, g), { harf: V.harf, harfler: [s.h], harfSes: V.harfSes, ornek: V.ornek, resim: V.resim, sozSes: V.sozSes, basla: 'izle' }); return;
@@ -69,15 +85,28 @@ function Ders(kok, ders, V, S) {
     if (P[0].t === 'harfyaz') { h('p', { class: 'anlat' }, g, 'Şimdi öğrendiğin harfleri kendin yaz. Kırmızı noktadan başla, oku izle.'); hy = HarfYaz(h('div', {}, g), { harf: V.harf, harfler: P[0].h, harfSes: V.harfSes, ornek: V.ornek, resim: V.resim, sozSes: V.sozSes, basla: 'yaz' }); return; }
     P.forEach(function (s) {
       if (s.t === 'tablo') { tabloCiz(g, s); return; }
-      if (s.t === 'yanlis') { const k = h('div', { class: 'yanlis' }, g); h('b', { class: 'yb' }, k, 'Sık yapılan yanlış'); metin(h('p', { class: 'yy' }, k), s.y, false); metin(h('p', { class: 'yd' }, k), s.s, true); metin(h('p', { class: 'ya' }, k), s.m, true); return; }
+      if (s.t === 'yanlis') { const k = h('div', { class: 'yanlis' }, g); h('b', { class: 'yb' }, k, 'Sık yapılan yanlış'); metin(h('p', { class: 'yy' }, k), s.y, false); metin(h('p', { class: 'yd' }, k), s.s, true); const f = anlatYaz(h('p', { class: 'ya' }, k), s, true), t = f && async function () { const no = okuma + 1; if (await oku(s.s) === false) return false; await bekle(250); return okuma === no ? f() : false; }; anlatDugme(k, t); if (t) calinir.push([k, t]); return; }
       if (s.t === 'resim') { h('img', { class: 'resim', src: V.resim(s.g), alt: '' }, g); return; }
-      if (s.t === 'anlat' || s.t === 'kultur') { metin(h('p', { class: 'anlat ' + s.t }, g), s.m, true); return; }
+      if (s.t === 'anlat' || s.t === 'kultur') { const k = h('div', { class: 'anlk' }, g), f = anlatYaz(h('p', { class: 'anlat ' + s.t }, k), s, true); anlatDugme(k, f); if (f) { calinir.push([k, f]); anlatim = true; } return; }
       if (s.t === 'harf') { const r = h('div', { class: 'satir' }, g), y = h('span', {}, r); h('span', { class: 'hd', lang: V.dil }, y, s.h); h('small', {}, y, s.o); return; }
       if (s.t === 'kon' && kisiler.indexOf(s.k) < 0) kisiler.push(s.k);
       const r = h('div', { class: 'satir ' + s.t + (s.t === 'kon' ? kisiler.indexOf(s.k) % 2 ? ' b' : ' a' : '') }, g); if (s.g) h('img', { class: 'g', src: V.resim(s.g), alt: '' }, r);
-      const y = h('span', {}, r); if (s.k) h('span', { class: 'kisi', lang: V.dil }, y, s.k); hedefYaz(y, s.s, s.t !== 'soz'); h('small', {}, y, s.a); dinleDugme(r, s.s, s.k); calinir.push([r, s.s, s.k]); r.addEventListener('click', function () { oku(s.s, s.k); });
+      const y = h('span', {}, r); if (s.k) h('span', { class: 'kisi', lang: V.dil }, y, s.k); hedefYaz(y, s.s, s.t !== 'soz'); h('small', {}, y, s.a); dinleDugme(r, s.s, s.k); calinir.push([r, function () { return oku(s.s, s.k); }]); r.addEventListener('click', function () { oku(s.s, s.k); });
     });
-    if (calinir.length > 1) { const b = simgeli(h('button', { 'data-is': 'hepsi' }, g), 'hepsi', 'Hepsini sırayla dinle'); b.style.width = '100%'; b.onclick = async function () { if (b.dataset.on) { delete b.dataset.on; okuma++; Ses.dur(); simgeli(b, 'hepsi', 'Hepsini sırayla dinle'); return; } b.dataset.on = 1; simgeli(b, 'durdur', 'Durdur'); for (const c of calinir) { if (!b.dataset.on || !b.isConnected) break; c[0].classList.add('okunan'); if (c[0].scrollIntoView) c[0].scrollIntoView({ block: 'nearest', behavior: 'smooth' }); await oku(c[1], c[2]); await bekle(350); c[0].classList.remove('okunan'); } if (b.isConnected) { delete b.dataset.on; simgeli(b, 'hepsi', 'Hepsini sırayla dinle'); } }; }
+    const sesli = (ders.izle || []).some(function (x) { return x.o; });
+    if (calinir.length > 1 || sesli && calinir.length) {
+      const YZ = anlatim ? 'Sayfayı baştan dinle' : 'Hepsini sırayla dinle', b = simgeli(h('button', { 'data-is': 'hepsi' }, g), 'hepsi', YZ); b.style.width = '100%';
+      const basla = async function () {
+        b.dataset.on = 1; simgeli(b, 'durdur', 'Durdur');
+        for (const c of calinir) { if (!b.dataset.on || !b.isConnected) break; c[0].classList.add('okunan'); if (c[0].scrollIntoView) c[0].scrollIntoView({ block: 'nearest', behavior: 'smooth' }); const tam = await c[1](); if (tam !== false) await bekle(350); c[0].classList.remove('okunan'); if (tam === false) break; }
+        if (b.isConnected) { delete b.dataset.on; simgeli(b, 'hepsi', YZ); }
+      };
+      b.onclick = function () { if (b.dataset.on) { delete b.dataset.on; okuma++; Ses.dur(); simgeli(b, 'hepsi', YZ); return; } basla(); };
+      if (sesli && V.oto) {   /* kendiliğinden okuma: kişinin seçimi, bütün derslerde geçerli */
+        const o = h('button', { 'data-is': 'oto', class: 'oto' }, kok.querySelector('.bol') || g), goster = function () { const a = V.oto(); o.setAttribute('aria-pressed', String(!!a)); simgeli(o, a ? 'anlatim' : 'sessiz', a ? 'Kendiliğinden oku: açık' : 'Kendiliğinden oku: kapalı'); };
+        o.onclick = function () { V.oto(!V.oto()); goster(); if (V.oto()) { if (!b.dataset.on) basla(); } else if (b.dataset.on) b.onclick(); }; goster(); if (V.oto()) setTimeout(function () { if (b.isConnected && !b.dataset.on) basla(); }, 350);
+      }
+    }
   }
 
   /* ---- sorular ---- */

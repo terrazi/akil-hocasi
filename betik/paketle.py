@@ -37,6 +37,18 @@ def dizin(l):
         O[k]=dict(u=u,ara=ara,**({'bitirme':bit} if bit else {}))
     return O
 HARF=Y('harf_yaz/harfler.json')
+def anlatim(l):   # Türkçe anlatım seslerini ders satırlarına bağlayan işlev; kullanılan karmaları TR_/HD_ kümelerine toplar
+    sys.path[:0]=[D+'ders_ses']; import anlatim as A; M=A.harita(l)
+    def f(U):
+        n,k=A.isle(U,l,M); SAY[0]+=n; SAY[1]+=k
+        for d in U['dersler']:
+            for s in d['izle']:
+                for o in s.get('o',[]):
+                    if len(o)>1 and o[1]=='t': TR_.add(o[2])
+                    elif len(o)>1: HD_.update(h for h in o[2] if h[1]!=':')
+        return U
+    return f
+TR_=set(); HD_=set(); SAY=[0,0]
 def soz(l):
     oy=Y(f'program/veri/duydiz_{l}.json'); S={}
     if l=='ka': S={w:hashlib.md5(('ka'+w+'.None').encode()).hexdigest() for w in oy}
@@ -161,7 +173,8 @@ elif KIP=='klasor':
     for l in('ka','en'):
         V('dizin_'+l,dizin(l)); V('sozluk_'+l,Y(f'program/veri/sozluk_{l}.json')); s=soz(l); V('soz_'+l,s); SES|=set(s['ses'].values()); B=diyaloglar(l); V('diyalog_'+l,[[x['id'],x['sev'],x['ad'],x['tr'],len(x['k'])] for x in B]); [V(f'diy_{l}_{x["id"]}',x) for x in B]; RE|={x['r'] for x in B}; SES|={h for x in B for h in [y[3] for y in x['c']]+list(x['s'].values())}; print(l,'diyalog',len(B)); q=cumleler(l); V('cumle_'+l,q); print(l,'cümle',{k:len(v) for k,v in q.items()}); X4=sozluk4(l); V('sozluk4_'+l,X4); RE|={x[3] for x in X4['M'] if x[3]}; SES|={x[4] for x in X4['M'] if x[4]}|{c[2] for x in X4['M'] for c in x[6]}; RE|={x[2] for x in s['oyun']}|({x[2] for q in s.get('ornek',{}).values() for x in q})
         for k in DZ: h=harita(l,k); V(f'ses_{l}_{k}',h); SES|=set(h.values())
-        for f in glob.glob(D+f'program/veri/ders/{l}_*.json'): U=json.load(open(f)); V(os.path.basename(f)[:-5],U); RE|=set(resimler(U))
+        AN=anlatim(l)
+        for f in glob.glob(D+f'program/veri/ders/{l}_*.json'): U=AN(json.load(open(f))); V(os.path.basename(f)[:-5],U); RE|=set(resimler(U))
     for l in('ka','en'):
         O_,F_=okumalar(l); V('oku_'+l,O_); V('fikra_'+l,F_); RE|={x[5] for x in O_}; print(l,'okuma',len(O_)); h=harita(l,'oku') if os.path.exists(D+f'ders_ses/harita_{l}_oku.json') else {}; V(f'ses_{l}_oku',h); SES|=set(h.values())
     for l in('ka','en'):
@@ -174,6 +187,11 @@ elif KIP=='klasor':
         for h in L:
             p=C+f'ses/{a}/{h[:2]}/{h}.mp3'
             if not os.path.exists(p): os.makedirs(os.path.dirname(p),exist_ok=True); os.link(D+f'ders_ses/ses_{a}/{h}.mp3',p)
+    SES|=HD_; print('anlatım satırı',SAY[0],'sesli',SAY[1],'Türkçe ses',len(TR_))
+    for h in TR_:
+        p=C+f'ses/tr/{h[:2]}/{h}.mp3'; k=D+f'ders_ses/ses_tr/{h}.mp3'; e=os.path.exists(p)
+        if e and not os.path.samefile(p,k): os.remove(p); e=False   # ses yeniden üretilmiş
+        if not e: os.makedirs(os.path.dirname(p),exist_ok=True); os.link(k,p)
     yok=[a for a in RE if not gorsel(a)]; print('görseli olmayan',yok)
     for a in RE:
         p=C+f'resim/{a}.webp'
@@ -193,7 +211,8 @@ else:
         for k in DZ:
             for u in X[k]['u']:
                 if k not in('a1','a2'): u.pop('r',None)
-        for f in ds: U=json.load(open(f)); V(os.path.basename(f)[:-5],U); RE|=set(resimler(U)); top+=J(U)
+        AN=anlatim(l)
+        for f in ds: U=AN(json.load(open(f))); V(os.path.basename(f)[:-5],U); RE|=set(resimler(U)); top+=J(U)
         rx=r"[ა-ჰ]+(?:-[ა-ჰ]+)*" if l=='ka' else r"[A-Za-z]+(?:['ʼ’-][A-Za-z]+)*"; W=set(re.findall(rx,top)); W|={w.lower() for w in W}
         V('sozluk_'+l,{w:v for w,v in SZ.items() if w in W})
         top+=re.sub(r'(?<=[ა-ჰ])-(?=[ა-ჰ])','',top) if l=='ka' else ''; K={t:h for t,h in M.items() if J(t.split('|')[0])[1:-1].replace('...','…') in top or J(t.split('|')[0])[1:-1] in top}; V('ses_'+l+'_'+DUZ,K); [SES.setdefault(h,h) for h in K.values()]
@@ -221,7 +240,7 @@ else:
         K_=kesif(l); V('kesif_'+l,[[x['id'],x['ad'],x['tr'],x['kat']] for x in K_]); KUC.update(x['id'] for x in K_); O_=[x for x in K_ if x['id'] in('ev-mutfak','se-park','do-ciftlik')]; [V(f'ksf_{l}_{x["id"]}',x) for x in O_]; KB|={'kesif/'+x['id'] for x in O_}; T_=J([[x['ad'],x['c'],[n[:2] for n in x['n']]] for x in O_]); h={a:b for a,b in harita(l,'kesif').items() if J(a)[1:-1] in T_}; V(f'ses_{l}_kesif',h); [SES.setdefault(b,b) for b in h.values()]
         rx=r"[ა-ჰ]+(?:-[ა-ჰ]+)*" if l=='ka' else r"[A-Za-z]+(?:['ʼ’-][A-Za-z]+)*"; W=set(re.findall(rx,T_)); W|={w.lower() for w in W}; SZ=Y(f'program/veri/sozluk_{l}.json'); ek.append(f'Kaynak.veri("sozluk_{l}").then(function(s){{Object.assign(s,{J({w:SZ[w] for w in W if w in SZ})})}});')
     for l in('ka','en'): E_=oyunek(l); V('oyunek_'+l,E_); [SES.setdefault(h,h) for h in oek_ses(E_)]; SR|=oek_res(E_); N_=[y for y in yanlislar(l) if y[0] in('a1','a2')]; V('yanlis_'+l,N_); KUC.update(t[1] for t in E_['tam']); T_=tekrar(l); T_=dict(W=[x if x[4]=='a1' else x[:2]+[0,0,x[4]] for x in T_['W']],D={a:b for a,b in T_['D'].items() if a[:2]=='a1'}); V('tekrar_'+l,T_); SR|={x[2] for x in T_['W'] if x[2]}
-    SO,SV=sesler(set(SES)); V('sesler_en',SV); SES.update({a+':'+h:D+f'ders_ses/ses_{a}/{h}.mp3' for a,L in SO.items() for h in L})
+    [SES.setdefault(h,h) for h in HD_]; SES.update({'tr:'+h:D+f'ders_ses/ses_tr/{h}.mp3' for h in TR_}); SO,SV=sesler(set(SES)); V('sesler_en',SV); SES.update({a+':'+h:D+f'ders_ses/ses_{a}/{h}.mp3' for a,L in SO.items() for h in L})
     G={a:'data:image/webp;base64,'+b64(kucult(a,170 if a[:6]!='kesif/' else 420,72)) for a in sorted(RE) if gorsel(a)}; G.update({a:'data:image/webp;base64,'+b64(kucult(a,128 if a[:6]!='kesif/' else 200,66)) for a in SR if a not in G and gorsel(a)}); G.update({'kucuk/'+a:'data:image/webp;base64,'+b64(kucult('kesif/'+a,110,60)) for a in KUC}); G.update({a:'data:image/webp;base64,'+b64(kucult(a,820,70)) for a in KB}); S={h:b64(open(p if '/' in p else dosya(p),'rb').read()) for h,p in SES.items() if '/' in p or dosya(p)}
     t=sayfa(f'Kaynak.gom.yalniz=true;Object.assign(Kaynak.gom.resim,{J(G)});Object.assign(Kaynak.gom.ses,{J(S)});\n'+'\n'.join(ek))
     open(D+'program/onizleme/Program deneme.html','w',encoding='utf8').write(t); print(round(len(t)/1e6,1),'MB görsel',len(G),'ses',len(S))

@@ -7,7 +7,7 @@ TUR={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','
 def al(y):
     p=y.split('/')
     if p[0]=='ses' and len(p[-1])==36:
-        k=bytes.fromhex(p[-1][:32])+bytes([['','bella','michael','emma'].index(p[1] if len(p)==4 else '')]); i=bisect.bisect_left(K,k)
+        k=bytes.fromhex(p[-1][:32])+bytes([['','bella','michael','emma','tr'].index(p[1] if len(p)==4 else '')]); i=bisect.bisect_left(K,k)
         if i<N and K[i]==k: o=12+i*24; F.seek(int.from_bytes(D[o+20:o+24],'big')); return F.read(int.from_bytes(D[o+17:o+20],'big')),'audio/webm'
         return None,None
     return (open(Y+y,'rb').read(),TUR.get(os.path.splitext(y)[1],'')) if os.path.isfile(Y+y) else (None,None)
@@ -42,7 +42,7 @@ async def m():
                 if x=='cik': break
                 await g.wait_for_timeout(150)
             # sesler: paketten çözülüp çalınır; yavaş çalma ses öğesiyle; harf sesi mp3
-            H=[K[i*(N//60)] for i in range(60)]; V=['','bella/','michael/','emma/']; H=['ses/'+V[k[16]]+k[:16].hex()[:2]+'/'+k[:16].hex()+'.mp3' for k in H]
+            H=[K[i*(N//60)] for i in range(60)]; V=['','bella/','michael/','emma/','tr/']; H=['ses/'+V[k[16]]+k[:16].hex()[:2]+'/'+k[:16].hex()+'.mp3' for k in H]
             t=await g.evaluate("async H=>{const a=new OfflineAudioContext(1,1,48000);let s=0,k=0;for(const y of H){try{const d=await a.decodeAudioData(await (await fetch(y)).arrayBuffer());s+=d.duration;k++}catch(e){}}return [k,Math.round(s)]}",H)
             cal=await g.evaluate("async H=>[await Ses.cal('x1',H[0]),await Ses.cal('x2',H[1],.7),await Ses.cal('x3','ses/ha/harf00.mp3')]",H); print(ad,'| geri',L,x,'| çözülen',t,'çalan',cal,'| dış istek',dis,'yok',yok[:3],'hata',er,'|',S)
             assert await g.locator('.sesyok').count()==0; await g.evaluate("window.DIL_SES=false;UYG.git([])"); await g.wait_for_selector('.sesyok'); await g.screenshot(path='/tmp/kar/sesyok.png'); await g.evaluate("delete window.DIL_SES")

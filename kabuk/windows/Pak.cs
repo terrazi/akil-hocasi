@@ -1,7 +1,7 @@
 // ses.pak + ses.dzn okuyucu: karma sırasında ikili arama. Dizin bellekte (ses başına 24 bayt), ses gerektiğinde dosyadan okunur.
 using System; using System.IO;
 public sealed class Pak {
-    readonly byte[] d; readonly int n; readonly FileStream f; static readonly string[] Ad = { "", "bella", "michael", "emma" };
+    readonly byte[] d; readonly int n; readonly FileStream f; static readonly string[] Ad = { "", "bella", "michael", "emma", "tr" };
     public Pak(string klasor) {
         d = File.ReadAllBytes(Path.Combine(klasor, "ses.dzn")); if (d.Length < 12 || d[0] != 'D' || d[4] != '1') throw new InvalidDataException("ses.dzn"); n = d[8] << 24 | d[9] << 16 | d[10] << 8 | d[11];
         f = new FileStream(Path.Combine(klasor, "ses.pak"), FileMode.Open, FileAccess.Read, FileShare.Read);

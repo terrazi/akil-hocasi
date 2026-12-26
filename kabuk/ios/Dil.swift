@@ -10,7 +10,7 @@ final class Pak {
     private let n: Int
     private let f: FileHandle
     private let kilit = NSLock()
-    private static let ad = ["": 0, "bella": 1, "michael": 2, "emma": 3]
+    private static let ad = ["": 0, "bella": 1, "michael": 2, "emma": 3, "tr": 4]
 
     init?(_ klasor: URL) {
         guard let x = try? Data(contentsOf: klasor.appendingPathComponent("ses.dzn")), x.count >= 12, x[0] == 0x44, x[4] == 0x31,

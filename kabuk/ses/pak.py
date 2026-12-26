@@ -1,7 +1,7 @@
 # Ses paketi: python3 pak.py cevir → eksik sesleri Opus'a çevirip önbellek paketine ekler; python3 pak.py paket <klasör> → yalnız programın kullandıklarını ses.pak + ses.dzn yapar
 # ses.dzn: "DSES1\0\0\0", u32 adet, karma sırasıyla kayıtlar: 16 bayt karma, 1 bayt ses no, 3 bayt uzunluk, 4 bayt konum (büyük uçlu)
 import sys,os,subprocess,struct
-D='/home/claude/dil/'; C=D+'program/cikti/ses/'; O=D+'kabuk/ses/onbellek.pak'; SES={'':0,'bella':1,'michael':2,'emma':3}
+D='/home/claude/dil/'; C=D+'program/cikti/ses/'; O=D+'kabuk/ses/onbellek.pak'; SES={'':0,'bella':1,'michael':2,'emma':3,'tr':4}
 def gereken():   # programın bütün sesleri: (karma, ses no) → mp3 yolu   (harf sesleri olduğu gibi kalır, pakete girmez)
     G={}
     for a,n in SES.items():

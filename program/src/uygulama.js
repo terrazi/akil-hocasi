@@ -56,6 +56,7 @@ function Uygulama(kok) {
   function kur(dil, sozluk, S) {   /* S: { ses:{sözcük:karma}, harf:{ა:{w,v}}, harfSes:{ა:karma}, ornek:{…}, oyun:[[sözcük,Türkçe,resim]] } */
     const tem = function (t) { return t.replace(/…/g, '...').replace(/\s+/g, ' ').trim(); };
     return { dil: dil, sozluk: sozluk, harf: S.harf, ornek: S.ornek, resim: Kaynak.resim, harfSes: function (c) { return Kaynak.ses((S.harfSes || {})[c]); }, sozSes: function (s) { return Kaynak.ses(S.ses[s]); },
+      anlatSes: function (h) { return Kaynak.sesYolu(h, 'tr'); }, oto: function (a) { if (arguments.length) Depo.yaz('oto_anlat', a ? 1 : 0); return !!Depo.al('oto_anlat'); },
       sesKarma: Kaynak.ses, ses: function (t, kim) { const a = tem(t), M = seviye[dil] || {}; const y = dil === 'ka' ? a.replace(/-/g, '') : a; /* tireli Gürcüce sözcüklerin sesi tiresiz anahtarla kayıtlı */ return Kaynak.ses(kim ? M[a + '|' + kim] : M[a] || S.ses[a] || M[y]); }, oyun: S.oyun.map(function (x) { return { s: x[0], t: x[1], r: Kaynak.resim(x[2]) }; }) };
   }
   async function sesler(dil, k) { seviye[dil] = await Kaynak.veri('ses_' + dil + '_' + k).catch(function () { return {}; }); }
