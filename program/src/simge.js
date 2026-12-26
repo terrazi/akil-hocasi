@@ -17,5 +17,6 @@ const SIMGE = {
   tamam: '<path d="M4.500 12.500 10 18 19.500 7" stroke-width="3"/>',
   sure: '<circle cx="12" cy="13.500" r="7.500"/><path d="M12 9.500v4l2.600 1.700M9.500 2.500h5"/>'
 };
-function simge(ad) { if (ad === 'ses') return '<img class="simge" src="' + SES_SIMGESI + '" alt="" draggable="false" style="width:1.6em;height:1.6em;vertical-align:-.45em;flex:none">'; return '<svg class="simge" viewBox="0 0 24 24" width="1.25em" height="1.25em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="vertical-align:-.25em;flex:none">' + SIMGE[ad] + '</svg>'; }
+const SES_GORSEL = { ses: SES_SIMGESI, yavas: SES_YAVAS, hizli: SES_HIZLI };   /* kullanıcının görselleri */
+function simge(ad) { if (SES_GORSEL[ad]) return '<img class="simge" src="' + SES_GORSEL[ad] + '" alt="" draggable="false" style="width:1.6em;height:1.6em;vertical-align:-.45em;flex:none">'; return '<svg class="simge" viewBox="0 0 24 24" width="1.25em" height="1.25em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="vertical-align:-.25em;flex:none">' + SIMGE[ad] + '</svg>'; }
 function simgeli(b, ad, yazi) { b.innerHTML = simge(ad); if (yazi) { const s = document.createElement('span'); s.textContent = ' ' + yazi; b.append(s); } return b; }
