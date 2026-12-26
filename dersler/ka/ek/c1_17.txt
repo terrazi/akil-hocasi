@@ -1,0 +1,293 @@
+@ 1
+tablo: Evde nasıl seslenilir?|Sözcük;Seslenme|{ბებია};{ბებო}|{ბაბუა};{ბაბუ}|{შვილი};{შვილო}|{დედა};{დედიკო}
+tablo: Aynı ek, iki ton|Söz;Sevecen;Küçümseyen|{კაცუნა};sevimli adamcık;adamın teki|{წიგნუკა};minik kitap;kitap dediğin
+anlat: Bir evde aynı çocuğun kaç adı olur? Seslenen herkes kendi adını armağan eder:
+kon: ლუკა: დედა, რატომ მეძახი „დედიკოს“? მე ხომ ლუკა ვარ. = Anne, neden bana “anneciğim” diyorsun? Ben Lukaʼyım ya.
+kon: დედა: იმიტომ, რომ მიყვარხარ, დედიკო. = Seni sevdiğim için, anneciğim.
+kon: ლუკა: მამა კი „მამიკოს“ მეძახის. = Babam da bana “babacığım” diyor.
+kon: დედა: მართალია. = Doğru.
+kon: ბებია: რა მოხდა, ბებო? = Ne oldu nineciğim?
+kon: ლუკა: აი, კიდევ ერთი! მაშ, ლუკას ვინ მეძახის? = İşte bir tane daha! Peki bana kim Luka diyor?
+kon: დედა: მე. როცა ოთახს არ ალაგებ. = Ben. Odanı toplamadığında.
+anlat: Sevgi eki yakınlığın ölçüsüdür. Ek düşüp çıplak ad kalınca çocuk hemen anlar: İş ciddi!
+yanlis: {ბიჭუნამ მოვიდა.}|{ბიჭუნა მოვიდა.}|gelen {-მ} almaz
+yanlis: {დათუნია სძინავს.}|{დათუნიას სძინავს.}|uyuyan {-ს}
+soz: ბებო = nineciğim
+soz: ბაბუ = dedeciğim
+soz: შვილო = yavrum, evladım
+soz: გოგონა = kızcağız, genç kız
+soz: მეძახის = beni çağırıyor, bana (…) diyor
+soz: ალაგებს = topluyor, düzenliyor
+soz: წიგნუკა = kitapçık
+orn: ოთახი დაალაგე, დედიკო! = Odanı topla, anneciğim!
+orn: დათუნიას ისევ სძინავს. = Ayıcık hâlâ uyuyor.
+orn: ჩიტუნა ფანჯარასთან ზის. = Kuşçuk pencerenin yanında duruyor.
+[dene]
+sec|Annesi “Luka” deyince çocuk ne anlar?|Odasını toplaması gerektiğini|Yemeğin hazır olduğunu;Ninesinin geldiğini;Adının değiştiğini|sevgi eki düşer
+sec|Nine torununa sevgiyle nasıl seslenir?|{ბებო}|{დედიკო};{მამიკო};{კაცუნა}|kendi adını verir
+[test]
+esle|Sözcüğü seslenmeyle eşleştir.|{ბებია}={ბებო};{ბაბუა}={ბაბუ};{შვილი}={შვილო};{მამა}={მამიკო}||Evde
+sirala|“Odanı topla, anneciğim!”|{ოთახი დაალაგე, დედიკო!}|{ოთახს}|{დაალაგე}
+sec|{დათუნია___ სძინავს.}|{ს}|{მ};{ი};{თ}|uyuyan
+
+@ 2
+tablo: Öğüt mü, öykü mü?|Öğüt;Öykü|Paylaş.;{ვაშლი შუაზე გაჭრა.}|Yalan söyleme.;{ყურები გაუწითლდა.}|Korkma.;{სანთელი აანთო.}
+tablo: Duyduğun gibi yaz|Ses;Kim?|{ჰავ-ჰავ};köpek|{მიაუ};kedi|{ყიყლიყო};horoz|{წკაპ-წკუპ};damla
+anlat: Beş kuralın hepsi altı cümlede. Öğüdü ara; bulamayacaksın (bu ders için yazıldı):
+oku: ღამით ონკანი: წკაპ, წკუპ, წკაპ. = Geceleyin musluk: şıp, şup, şıp.
+oku: კატამ ყური ასწია. „ვინ არის?“ = Kedi kulağını dikti. “Kim o?”
+oku: წკაპ. „შემოდი!“ თქვა კატამ. = Şıp. “Gir!” dedi kedi.
+oku: წკუპ. არავინ შემოვიდა. = Şup. Kimse girmedi.
+oku: კატა ონკანთან მივიდა და წვეთს თათი დაადო. = Kedi musluğa gitti ve patisini damlanın üstüne koydu.
+oku: სიჩუმე. „კაკუნი იცოდი,“ თქვა კატამ, „შემოსვლა კი არა.“ = Sessizlik. “Kapı çalmayı biliyordun,” dedi kedi, “girmeyi bilmiyordun.”
+anlat: Kedi damlayı kapı çalan bir konuk sanır. Çocuk kitabının inceliği budur: Dünyaya yanlış ama mantıklı bakan bir kahraman.
+yanlis: {კატა ყური ასწია.}|{კატამ ყური ასწია.}|yapan {-მ}
+yanlis: {წვეთი ეცემიან.}|{წვეთი ეცემა.}|tekil
+soz: ონკანი = musluk
+soz: შუაზე = ortadan, ikiye
+soz: გაჭრა = kesti
+soz: აანთო = yaktı (ışık, mum)
+soz: ასწია = kaldırdı
+soz: შემოსვლა = içeri girme
+soz: მიაუ = miyav
+soz: სანთელი = mum
+orn: ვაშლი შუაზე გაჭრა. = Elmayı ikiye böldü.
+orn: სანთელი აანთე, ბნელა. = Mumu yak, karanlık.
+orn: ონკანი დაკეტე, თუ შეიძლება. = Musluğu kapat lütfen.
+[dene]
+sec|Kedi damlayı ne sanır?|kapı çalan bir konuk|bir balık;bir fare;yağmur|{კაკუნი}
+sec|“Paylaş” öğüdünün öykülü biçimi hangisidir?|{ვაშლი შუაზე გაჭრა.}|{სანთელი აანთო.};{კატამ დაიძინა.};{ონკანი დაკეტა.}|göster
+[test]
+esle|Sesi sahibiyle eşleştir.|{ჰავ-ჰავ}=köpek;{მიაუ}=kedi;{ყიყლიყო}=horoz;{წკაპ-წკუპ}=damla||Yansıma sözler
+sirala|“Musluğu kapat lütfen.”|{ონკანი დაკეტე, თუ შეიძლება.}|{ონკანს}|{თუ შეიძლება}
+dinle|{სანთელი აანთე, ბნელა.}|Mumu yak, karanlık.|Mumu söndür, uyuyoruz.;Mum bitti.;Pencereyi aç, sıcak.|{აანთე}
+
+@ 3
+tablo: Oyun fabrikası {-ობანა}|Kök;Oyun;Türkçe|{დამალვა};{დამალობანა};saklambaç|{დაჭერა};{დაჭერობანა};yakalamaca|{ექიმი};{ექიმობანა};doktorculuk|{სახლი};{სახლობანა};evcilik
+tablo: Ne için? {სა-}|Sözcük;Ne için?|{სათამაშო};oynamak|{საძინებელი};uyumak (yatak odası)|{სათვალავი};saymak
+anlat: Parkta iki çocuk. {-ობანა} ekiyle her meslek beş saniyede oyun olur:
+kon: ნიკა: რა ვითამაშოთ? = Ne oynayalım?
+kon: ელენე: დამალობანა. = Saklambaç.
+kon: ნიკა: გუშინ ისე კარგად დაიმალე, რომ ვახშმამდე გეძებდით. = Dün öyle iyi saklandın ki akşam yemeğine dek seni aradık.
+kon: ელენე: მაშინ ექიმობანა. = O zaman doktorculuk.
+kon: ნიკა: კარგი. ექიმი მე ვარ. რა გტკივათ? = Peki. Doktor benim. Neyiniz ağrıyor?
+kon: ელენე: არაფერი. მე დათვი ვარ. = Hiçbir yerim. Ben ayıyım.
+kon: ნიკა: და დათვი ექიმთან რატომ მოვიდა? = Peki ayı doktora neden geldi?
+kon: ელენე: ზამთარში ვერ იძინებს. = Kışın uyuyamıyor.
+kon: ნიკა: მიიღეთ ერთი ზღაპარი დღეში. ძილის წინ. = Günde bir masal alın. Yatmadan önce.
+yanlis: {დამალობანა ვთამაშობთ.}|{დამალობანას ვთამაშობთ.}|şimdiki zamanda {-ს}
+yanlis: {რა გტკივა, ქალბატონო?}|{რა გტკივათ, ქალბატონო?}|siz: {-თ}
+soz: ექიმობანა = doktorculuk
+soz: სახლობანა = evcilik
+soz: ვახშამი = akşam yemeği
+soz: დაიმალა = saklandı
+soz: საძინებელი = yatak odası
+soz: გტკივათ = (sizin …n) ağrıyor
+soz: ძილის წინ = yatmadan önce
+orn: ბავშვები ეზოში დამალობანას თამაშობენ. = Çocuklar avluda saklambaç oynuyor.
+orn: ვახშამი მზად არის. = Akşam yemeği hazır.
+orn: ძილის წინ ზღაპარი მომიყევი. = Yatmadan önce bana masal anlat.
+[dene]
+sec|{-ობანა} eki ne yapar?|Sözcüğü oyuna çevirir.|Sözcüğü küçültür.;Sözcüğü olumsuz yapar.;Yer bildirir.|{ექიმობანა}
+sec|Doktor “ayıya” ne yazdı?|günde bir masal|bal;sıcak çay;kar|{ძილის წინ}
+[test]
+esle|Kökü oyunuyla eşleştir.|{დამალვა}={დამალობანა};{დაჭერა}={დაჭერობანა};{ექიმი}={ექიმობანა};{სახლი}={სახლობანა}||{-ობანა}
+sirala|“Yatmadan önce bana masal anlat.”|{ძილის წინ ზღაპარი მომიყევი.}|{ძილი}|{ძილის წინ}
+sec|{ბავშვები დამალობანა___ თამაშობენ.}|{ს}|{მ};{ში};{თ}|oynanan
+
+@ 4
+tablo: Korku basamak basamak|Önce;Sonra;En sonda|{კვალი};{ჩრდილი};{მგელი}|{ხმა};{სიჩუმე};{სინათლე}
+tablo: İtiraz ve yanıt|İtiraz;Yanıt|{საშიშია.};{მაგრამ ფარანი აქვს.}|{გრძელია.};{მაგრამ ბევრი სურათია.}|{სევდიანია.};{მაგრამ ბოლოს ყველა სახლშია.}
+anlat: Bir hafta sonra kapak konuşuluyor. Danışman yine Nini:
+kon: რედაქტორი: ნინი, ყდაზე მგელი დავხატოთ? = Nini, kapağa kurdu çizelim mi?
+kon: ნინი: არა. ყდაზე კურდღელი იყოს. = Hayır. Kapakta tavşan olsun.
+kon: მხატვარი: და მგელი სად იყოს? = Kurt nerede olsun peki?
+kon: ნინი: უკან. ვინც წიგნს დახურავს, იმან ნახოს. = Arkada. Kitabı kapatan görsün.
+kon: მხატვარი: ბრაზიანი? = Kızgın mı?
+kon: ნინი: მარტო. = Yalnız.
+kon: რედაქტორი: მგელი მარტოა? = Kurt yalnız mı?
+kon: ნინი: ყველა სახლში წავიდა. იმას კი ფარანი არ აქვს. = Herkes evine gitti. Onunsa feneri yok.
+kon: მხატვარი: მგონი, კიდევ ერთი წიგნი გვჭირდება. = Galiba bir kitap daha gerekiyor bize.
+anlat: Birinci toplantıda soru “Kurt olsun mu?” idi, ikincide “Kurdun feneri kimde?” Çocuk, öykünün dışında kalanı görür; yeni kitaplar oradan doğar.
+yanlis: {მგელის კვალი}|{მგლის კვალი}|{ე} düşer
+yanlis: {ბავშვებს შეეშინდებიან.}|{ბავშვებს შეეშინდებათ.}|korkan {-ს}, çoğul {-თ}
+soz: ჩრდილი = gölge
+soz: ყდა = kapak (kitap)
+soz: დავხატოთ = çizelim
+soz: ბრაზიანი = kızgın, öfkeli
+soz: კურდღელი = tavşan|foto/1f407
+soz: დახურავს = kapatacak
+soz: სინათლე = ışık
+orn: ყდაზე ჩემი სახელი წერია. = Kapakta benim adım yazıyor.
+orn: ჩრდილი დიდია, კატა კი პატარა. = Gölge büyük, kedi ise küçük.
+orn: მგონი, წვიმა მოდის. = Galiba yağmur yağıyor.
+[dene]
+sec|Nini kurdu neden arka kapağa ister?|Yalnız kaldığını kitabı kapatan görsün diye|Çocuklar korkmasın diye;Kurdu sevmediği için;Kapakta yer olmadığı için|{მარტო}
+sec|{მგონი} ne bildirir?|sanma, tahmin|buyruk;kesinlik;olumsuzluk|galiba
+[test]
+sirala|“Kapakta benim adım yazıyor.”|{ყდაზე ჩემი სახელი წერია.}|{ჩემს}|{წერია}
+esle|İtirazı yanıtıyla eşleştir.|{საშიშია}={ფარანი აქვს};{გრძელია}={ბევრი სურათია};{სევდიანია}={ბოლოს ყველა სახლშია};{ძვირია}={ბიბლიოთეკაში არის}||Kitabı savun
+sec|“Kurdun izi”|{მგლის კვალი}|{მგელის კვალი};{მგელს კვალი};{მგელმა კვალი}|{ე} düşer
+
+@ 5
+tablo: Üç bakış|Bakış;Gördüğü|{პირველი};{ბნელოდა}|{მეორე};{ქარი იყო}|{მესამე};{თოვდა}
+tablo: Kısa cümlenin gücü|Tek sözcük;Duyu|{ცივი.};dokunma|{პატარა.};görme|{ჩუმი.};işitme
+anlat: Peki ikinci kış ne oldu? Öykünün devamı (bu ders için yazıldı):
+oku: მეორე ზამთარს დედა დათვმა ბუნაგი ისევ ფოთლებით გაავსო. = İkinci kış anne ayı ini yine yapraklarla doldurdu.
+oku: „დედიკო,“ უთხრა დათუნიას, „როცა მოვა, გამაღვიძე. ერთი წუთით.“ = “Anneciğim,” dedi ayıcığa, “geldiğinde beni uyandır. Bir dakikalığına.”
+oku: მოვიდა. დათუნიამ დედას ყურში უთხრა: „აქ არის.“ = Geldi. Ayıcık annesinin kulağına söyledi: “Burada.”
+oku: დედამ ჯერ ცალი თვალი გაახილა, მერე მეორე. = Anne önce bir gözünü açtı, sonra ötekini.
+oku: გარეთ გავიდნენ. დიდი კვალი, პატარა კვალი: ხრაშ, ხრაშ, ხრაშ. = Dışarı çıktılar. Büyük iz, küçük iz: hırş, hırş, hırş.
+oku: „ბებიასაც რომ ენახა!“ თქვა დედამ ჩუმად. = “Keşke ninen de görseydi!” dedi anne sessizce.
+oku: დათუნიამ ცას შეხედა, საიდანაც თოვდა. = Ayıcık, karın yağdığı yere, göğe baktı.
+oku: „დედიკო,“ თქვა მან, „მგონი, ის გვიგზავნის.“ = “Anneciğim,” dedi, “galiba o gönderiyor bize.”
+anlat: Üç kuşak, bir kar tanesi. Öykü ninenin yokluğunu tek sözcükle bile açıklamaz; çocuk soruyu gökyüzüne çevirir. Zor bir konu, küçük bir ışıkla.
+yanlis: {დედა თვალი გაახილა.}|{დედამ თვალი გაახილა.}|yapan {-მ}
+yanlis: {ცალი თვალები}|{ცალი თვალი}|çiftin teki: tekil
+soz: გამაღვიძე = beni uyandır
+soz: ერთი წუთით = bir dakikalığına
+soz: ცალი = (çiftin) teki
+soz: გაახილა = (gözünü) açtı
+soz: საიდანაც = -dığı yerden, nereden
+soz: გვიგზავნის = bize gönderiyor
+soz: ცა = gök
+orn: დილით შვიდ საათზე გამაღვიძე. = Sabah yedide beni uyandır.
+orn: ერთი წუთით გარეთ გავალ. = Bir dakikalığına dışarı çıkacağım.
+orn: ბებია წერილებს გვიგზავნის. = Ninem bize mektup gönderiyor.
+[dene]
+sec|{ის გვიგზავნის} sözünde “o” kimdir?|nine|bulut;anne;kar|öykü adını söylemez
+sec|{ბებიასაც რომ ენახა!} neyi bildirir?|gerçekleşmemiş dilek|soru;buyruk;gelecek planı|keşke
+[test]
+sirala|“Sabah yedide beni uyandır.”|{დილით შვიდ საათზე გამაღვიძე.}|{შვიდი}|{შვიდ საათზე}
+esle|Sözcüğü duyuyla eşleştir.|{ცივი}=dokunma;{ჩუმი}=işitme;{თეთრი}=görme;{ტკბილი}=tatma||Duyular
+sec|“Bir dakikalığına”|{ერთი წუთით}|{ერთი წუთი};{ერთ წუთში};{ერთი წუთის}|{-ით}
+
+@ 6
+tablo: İki dergi|Dergi;Yıl;Adının anlamı|{ნობათი};1883;armağan|{ჯეჯილი};1890;yeşil ekin
+tablo: Kim ne verdi?|Kişi;Armağan|{იაკობ გოგებაშვილი};ders kitabı|{ანასტასია თუმანიშვილი};dergi|{რაფიელ ერისთავი};şiir
+kultur: Çocuğu ciddiye almanın raylı biçimi: 1935ʼte Tiflisʼin Muştaidi bahçesinde dünyanın ilk çocuk demiryollarından biri açıldı! Amaç yalnız gezdirmek değildi; çocuklara tren kullanmayı öğretmekti. Gerçek lokomotif, gerçek ray, küçük boy görevliler. Bugün de bahçede çocuk treni işliyor. Kitapta, dergide ya da rayda düşünce aynı: Çocuğa oyuncak değil, iş verilince gözü parlar.
+anlat: Küçük bir kondüktörle büyük bir yolcu (konuşma bu ders için yazıldı):
+kon: კონდუქტორი: ბილეთი, თუ შეიძლება. = Bilet lütfen.
+kon: მგზავრი: რამდენი წლის ბრძანდებით, ბატონო კონდუქტორო? = Kaç yaşındasınız kondüktör bey?
+kon: კონდუქტორი: ათის. ბილეთი, ბატონო. = On. Bilet, efendim.
+kon: მგზავრი: სახლში დამრჩა. მე ხომ ბაბუაშენი ვარ! = Evde kalmış. Ben senin dedenim ya!
+kon: კონდუქტორი: ვიცი, ბაბუ. ბილეთი მაინც საჭიროა. = Biliyorum dedeciğim. Bilet yine de gerekli.
+kon: მგზავრი: და რა ვქნა? = Ne yapayım peki?
+kon: კონდუქტორი: შემდეგ სადგურზე ჩადით. = Bir sonraki istasyonda inin.
+kon: მგზავრი: ეს ხომ იგივე სადგურია! მატარებელი წრეზე დადის. = Bu aynı istasyon ama! Tren daire çiziyor.
+kon: კონდუქტორი: ჰოდა, ბილეთიც იქ იყიდება. = İşte, bilet de orada satılıyor.
+yanlis: {ბილეთი სახლში დავრჩი.}|{ბილეთი სახლში დამრჩა.}|unutulan: {დამრჩა}
+yanlis: {შემდეგი სადგურზე ჩადით.}|{შემდეგ სადგურზე ჩადით.}|sıfat da uyar
+soz: ბილეთი = bilet
+soz: სადგური = istasyon
+soz: რკინიგზა = demiryolu
+soz: კონდუქტორი = kondüktör
+soz: წრე = daire, çember
+soz: საჭიროა = gerekli
+soz: ჩადით = inin
+orn: ქოლგა ავტობუსში დამრჩა. = Şemsiyem otobüste kaldı.
+orn: მატარებელი რვა საათზე გადის. = Tren sekizde kalkıyor.
+orn: ბილეთი სად იყიდება? = Bilet nerede satılıyor?
+[dene]
+sec|Muştaidi bahçesindeki çocuk demiryolu ne zaman açıldı?|1935|1883;1890;1967|Tiflis
+sec|{ჯეჯილი} sözcüğü ne demektir?|yeşil ekin|armağan;çocuk;güneş|dergi adı
+[test]
+sirala|“Şemsiyem otobüste kaldı.”|{ქოლგა ავტობუსში დამრჩა.}|{დავრჩი}|{დამრჩა}
+esle|Kişiyi armağanıyla eşleştir.|{გოგებაშვილი}=ders kitabı;{თუმანიშვილი}=dergi;{ერისთავი}=şiir;{მუშთაიდი}=çocuk treni||Çocuklara armağan
+dinle|{ბილეთი სად იყიდება?}|Bilet nerede satılıyor?|Bilet kaç para?;Biletiniz var mı?;Bilet kimde kaldı?|{იყიდება}
+
+@ 7|Yazma|Yedi sayfalık kitap
+anlat: Bir resimli kitabı yedi sayfada yaz: Her sayfada bir ya da iki kısa cümle. Resim neyi gösteriyorsa yazı onu yinelemesin. Örnek: {„ქუდი“} (bu ders için yazıldı).
+oku: პირველი გვერდი. ქარმა ქუდი წაიღო. = Birinci sayfa. Rüzgâr şapkayı götürdü.
+oku: მეორე გვერდი. ქუდი ხეს დაეცა. „გმადლობ,“ თქვა ხემ. = İkinci sayfa. Şapka ağacın üstüne düştü. “Teşekkür ederim,” dedi ağaç.
+oku: მესამე გვერდი. ქარმა ისევ დაუბერა. ქუდი ძაღლს დაეცა. „გმადლობ,“ თქვა ძაღლმა. = Üçüncü sayfa. Rüzgâr yine esti. Şapka köpeğin üstüne düştü. “Teşekkür ederim,” dedi köpek.
+oku: მეოთხე გვერდი. ქარმა მესამედ დაუბერა: ფუუუ! = Dördüncü sayfa. Rüzgâr üçüncü kez esti: Fuuu!
+oku: მეხუთე გვერდი. ქუდი ზღვაში ჩავარდა. სიჩუმე. = Beşinci sayfa. Şapka denize düştü. Sessizlik.
+oku: მეექვსე გვერდი. ზღვაზე ქუდი ცურავს. ქუდში თოლია ზის. = Altıncı sayfa. Denizde bir şapka yüzüyor. Şapkada bir martı oturuyor.
+oku: მეშვიდე გვერდი. „გმადლობ,“ თქვა თოლიამ. „ხვალ პალტოც მოიტანე.“ = Yedinci sayfa. “Teşekkür ederim,” dedi martı. “Yarın palto da getir.”
+soz: ქუდი = şapka
+soz: დაუბერა = esti, üfledi
+soz: ჩავარდა = içine düştü
+soz: ცურავს = yüzüyor
+soz: თოლია = martı
+soz: პალტო = palto
+soz: მოიტანე = getir
+soz: წაიღო = götürdü
+tablo: Yedi sayfanın işi|Sayfa;İş|1;olay|2 ve 3;yineleme|4;üçüncü kez|5;sessizlik|6 ve 7;şaka
+tablo: Sıra sayıları|Sayı;Sıra|{ერთი};{პირველი}|{ორი};{მეორე}|{სამი};{მესამე}|{შვიდი};{მეშვიდე}
+anlat: Beşinci sayfa boşluğun sayfasıdır: Okur “Şapka battı mı?” diye korkar. Altıncı sayfa çevrilince korku gülüşe döner. Sayfa çevirmek de bir noktalama işaretidir.
+yanlis: {ქარი ქუდი წაიღო.}|{ქარმა ქუდი წაიღო.}|yapan {-მა}
+yanlis: {მეერთე გვერდი}|{პირველი გვერდი}|birinci: {პირველი}
+orn: ხვალ წიგნი მოიტანე, თუ შეიძლება. = Yarın kitabı getir lütfen.
+orn: თოლია ზღვაზე ცურავს. = Martı denizde yüzüyor.
+orn: მეორე გვერდზე სურათია. = İkinci sayfada bir resim var.
+anlat: Yazma görevi: Yedi sayfalık kendi kitabını Gürcüce yaz. Bir nesne kaybolsun, üç kez el değiştirsin; beşinci sayfada sessizlik, yedincide şaka olsun. Her sayfanın yanına Türkçe tek satırla resmin ne göstereceğini not et.
+[dene]
+sec|Beşinci sayfa ne işe yarar?|Okuru bir an merakta bırakır.|Öğüt verir.;Öyküyü bitirir.;Yeni kişi tanıtır.|{სიჩუმე}
+sec|Martı son sayfada ne ister?|palto|balık;ağaç;yeni şapka|{პალტოც}
+yaz|“Martı” sözcüğünü Gürcüce yaz.|{თოლია}||{თოლ-ია}
+sirala|“Yarın kitabı getir lütfen.”|{ხვალ წიგნი მოიტანე, თუ შეიძლება.}|{წიგნს}|{მოიტანე}
+dinle|{თოლია ზღვაზე ცურავს.}|Martı denizde yüzüyor.|Martı denizin üstünde uçuyor.;Martı balık tutuyor.;Martı denizi görüyor.|{ცურავს}
+[test]
+esle|Sayıyı sırasıyla eşleştir.|{ერთი}={პირველი};{ორი}={მეორე};{სამი}={მესამე};{შვიდი}={მეშვიდე}||Sıra sayıları
+sec|“Rüzgâr şapkayı götürdü.”|{ქარმა ქუდი წაიღო.}|{ქარი ქუდი წაიღო.};{ქარმა ქუდს წაიღო.};{ქარს ქუდი წაიღო.}|yapan {-მა}
+sirala|“İkinci sayfada bir resim var.”|{მეორე გვერდზე სურათია.}|{გვერდი}|{გვერდზე}
+yaz|“Şapka” sözcüğünü Gürcüce yaz.|{ქუდი}||{ქუდ-ი}
+sec|Resim ile yazı arasındaki en iyi iş bölümü hangisidir?|Yazı, resmin gösterdiğini yinelemez.|Yazı resmi açıklar.;Resim yazıyı süsler.;İkisi aynı şeyi söyler.|iki ses
+dinle|{ქუდი ზღვაში ჩავარდა.}|Şapka denize düştü.|Şapka denizden çıktı.;Şapka ağaçta kaldı.;Şapkayı denizde buldum.|{ჩავარდა}
+sec|“Altıncı” hangisidir?|{მეექვსე}|{მეშვიდე};{მეხუთე};{მეექვსი}|{მე-…-ე}
+sec|Rüzgâr kaç kez eser?|üç|bir;yedi;iki|üçleme
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özetteki kalıplardan üçünü kullanarak bir ninniye ya da sayışmacaya dört dize yaz.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Odanı topla;{ოთახი დაალაგე}|Mumu yak;{სანთელი აანთე}|Saklambaç oynuyoruz;{დამალობანას ვთამაშობთ}|Galiba;{მგონი}|Bir dakikalığına;{ერთი წუთით}|Evde kaldı (unuttum);{სახლში დამრჩა}|Yatmadan önce;{ძილის წინ}
+anlat: Çeviri tuzağı: Türkçe “çocuk” iki soruyu birden yanıtlar: Kaç yaşında? Kimin? Gürcüce ayırır. Yaşça küçük olan {ბავშვი}, birinin evladı {შვილი}. Kırk yaşındaki oğlun hâlâ {შვილი}ʼdir ama artık {ბავშვი} değildir! Sokaktaki oğlan {ბიჭი}, kız {გოგო}; çocukluk yılları ise {ბავშვობა}.
+yanlis: “İki çocuğum var.” = {ორი ბავშვი მაქვს.}|“İki çocuğum var.” = {ორი შვილი მყავს.}|evlat, canlı
+orn: ჩემი შვილი უკვე ბავშვი აღარ არის. = Çocuğum artık çocuk değil.
+orn: ბავშვობაში სოფელში ვცხოვრობდი. = Çocukluğumda köyde yaşıyordum.
+orn: ბავშვები სად არიან? = Çocuklar nerede?
+soz: ბავშვი = çocuk (yaşça)
+soz: შვილი = çocuk (evlat)
+soz: ბავშვობა = çocukluk
+soz: მყავს = var (bende, canlı)
+oku: სათამაშოების ექიმი = Oyuncak doktoru
+oku: ბატონ გურამს სარდაფში პატარა სახელოსნო აქვს. კარზე წერია: „სათამაშოების ექიმი“. = Guram Beyʼin bodrumda küçük bir atölyesi var. Kapıda “Oyuncak doktoru” yazıyor.
+oku: ერთ დღეს სამოცი წლის ქალი მოვიდა. ხელში უთვალო დათუნია ეჭირა. = Bir gün altmış yaşında bir kadın geldi. Elinde gözsüz bir ayıcık tutuyordu.
+oku: „ვისია?“ ჰკითხა ექიმმა. „ჩემი შვილიშვილის,“ უპასუხა ქალმა და გაწითლდა. = “Kimin?” diye sordu doktor. “Torunumun,” diye yanıtladı kadın ve kızardı.
+oku: ექიმმა ორი ღილი ამოიღო, ლურჯი და ყავისფერი. „რა ფერის თვალები ჰქონდა?“ = Doktor iki düğme çıkardı, mavi ve kahverengi. “Gözleri ne renkti?”
+oku: „ყავისფერი,“ თქვა ქალმა უცებ. „ჩემსავით.“ = “Kahverengi,” dedi kadın birden. “Benimkiler gibi.”
+oku: ექიმმა რვეულში ჩაწერა: პაციენტი დათუნია, ორმოცდათხუთმეტი წლის. = Doktor deftere yazdı: Hasta Ayıcık, elli beş yaşında.
+oku: „სამ დღეში მზად იქნება,“ თქვა მან. „თქვენ კი ამაღამ როგორ დაიძინებთ?“ = “Üç güne hazır olur,” dedi. “Peki siz bu gece nasıl uyuyacaksınız?”
+oku: მერე თაროდან ძველი სათამაშო ცხენი ჩამოიღო. „სამი დღით წაიყვანეთ. მასაც მარტო ეშინია.“ = Sonra raftan eski bir oyuncak at indirdi. “Üç günlüğüne götürün. O da yalnız kalmaktan korkuyor.”
+soz: სახელოსნო = atölye
+soz: უთვალო = gözsüz
+soz: ღილი = düğme
+soz: პაციენტი = hasta (hekimin baktığı)
+soz: რვეული = defter
+soz: ყავისფერი = kahverengi
+soz: ჩემსავით = benim gibi
+soz: წაიყვანეთ = (canlıyı) götürün
+anlat: Doktor cansız at için {წაიღეთ} değil {წაიყვანეთ} der: canlılar için kullanılan “götürün”. Tek fiil, atı diriltir. Yalanı da yüzüne vurmaz; yaşı deftere yazar: elli beş.
+anlat: Yazma görevi: Çocukluğundan kalan bir nesneyi bir yetişkinin eline ver. On–on iki kısa Gürcüce cümle; duygu sözcüğü kullanma, bir yerde cansız şeye {წაიყვანა} de.
+[dene]
+sec|Doktor ayıcığın sahibini nereden anladı?|Gözlerin rengini hemen söylemesinden|Adını deftere yazmasından;Ayıcığın kokusundan;Kapıdaki yazıdan|{ჩემსავით}
+sec|“İki çocuğum var.”|{ორი შვილი მყავს.}|{ორი ბავშვი მაქვს.};{ორი ბიჭი აქვს.};{ორი შვილი მაქვს.}|evlat + canlı
+sirala|“Çocukluğumda köyde yaşıyordum.”|{ბავშვობაში სოფელში ვცხოვრობდი.}|{ბავშვი}|{ბავშვობაში}
+yaz|“Düğme” sözcüğünü Gürcüce yaz.|{ღილი}||{ღილ-ი}
+dinle|{ბავშვები სად არიან?}|Çocuklar nerede?|Çocuklar kaç kişi?;Çocuklar ne yapıyor?;Çocuk kimin?|{ბავშვები}
+[test]
+esle|“Çocuk”u eşleştir.|yaşça küçük={ბავშვი};birinin evladı={შვილი};oğlan={ბიჭი};çocukluk={ბავშვობა}||Dört sözcük
+sec|{წაიყვანეთ} oyuncak at için neden özeldir?|Ata canlı gibi davranır.|Geçmiş zamandır.;Kaba bir sözdür.;Atı satar.|{ყვანა}: canlı
+sirala|“Çocuğum artık çocuk değil.”|{ჩემი შვილი უკვე ბავშვი აღარ არის.}|{შვილს}|{შვილი} – {ბავშვი}
+dinle|{რა ფერის თვალები ჰქონდა?}|Gözleri ne renkti?|Gözleri neredeydi?;Kaç düğmesi vardı?;Gözleri ağrıyor muydu?|{რა ფერის}
+sec|{ის ჩემი ___ია.} (kırk yaşında oğlum)|{შვილ}|{ბავშვ};{ბავშვობა};{ბაბუ}|evlat
+yaz|“Defter” sözcüğünü Gürcüce yaz.|{რვეული}||{რვე-ული}
+sec|Kadın neden kızardı?|Ayıcık torununun değil, kendisinindi.|Hava çok sıcaktı.;Parası yoktu.;Doktoru tanıyordu.|elli beş yaşında ayıcık
+sec|Öyküdeki en ince iyilik hangisidir?|Üç geceliğine bir arkadaş vermesi|Kapıyı açması;Düğme satması;Deftere yazması|{მარტო ეშინია}
+
+@@
+sec|{წიგნი სახლში ___.} (unuttum)|{დამრჩა}|{დავრჩი};{დარჩი};{დატოვა}|{დამრჩა}
+esle|Sözcüğü anlamıyla eşleştir.|{თოლია}=martı;{ღილი}=düğme;{ჩრდილი}=gölge;{ონკანი}=musluk||Yeni sözler
+sirala|“Çocuklar avluda saklambaç oynuyor.”|{ბავშვები ეზოში დამალობანას თამაშობენ.}|{ეზო}|{-ს}
+dinle|{მგონი, წვიმა მოდის.}|Galiba yağmur yağıyor.|Yağmur dindi.;Yağmuru severim.;Yarın yağmur yağacak.|{მგონი}
+sec|Tiflisʼteki çocuk demiryolunun amacı neydi?|Çocuklara tren kullanmayı öğretmek|Kitap taşımak;Dağları birleştirmek;Film çekmek|1935

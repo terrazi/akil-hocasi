@@ -1,0 +1,288 @@
+@ 1
+tablo: Unpack it from the end|Türkçe;English|dün aldığım kitap;{the book I bought yesterday}|kapıda bekleyen adam;{the man waiting at the door}|annemin yaptığı çorba;{the soup my mother made}
+tablo: Who is “o”?|Türkçe;English|O geldi. (kadın);{She came.}|O bozuldu. (saat);{It broke.}|Biri aradı, adını vermedi.;{They didn't give a name.}
+anlat: Telefondaki kişinin kim olduğu bilinmiyor. Türkçede sorun çıkmaz; İngilizcede bir zamir seçmek gerekir:
+kon: Zoe: Somebody rang for you. = Seni biri aradı.
+kon: Dad: What did he want? = Ne istiyormuş?
+kon: Zoe: They didn't say. = Söylemedi.
+kon: Dad: They? How many were there? = “They” mi? Kaç kişiydiler?
+kon: Zoe: One. I just don't know if it was a he or a she. = Bir. Yalnızca erkek mi kadın mı, bilmiyorum.
+kon: Dad: Didn't you hear the voice? = Sesini duymadın mı?
+kon: Zoe: It was a very bad line. Mostly they coughed. = Hat çok kötüydü. Çoğunlukla öksürdü.
+kon: Dad: Ah. That was my mother. = Ha. O annemdi.
+anlat: Tekil {they}, kimliği bilinmeyen tek kişi için bugün de çok kullanılır. Fiili yine çoğul biçimdedir: {they were}, {they don't}.
+yanlis: {I saw the woman who she sold the clock.}|{I saw the woman who sold the clock.}|fazladan özne yok
+yanlis: {Yesterday I bought book is good.}|{The book I bought yesterday is good.}|önce ad, sonra niteleme
+soz: cough = öksürmek
+soz: mostly = çoğunlukla
+soz: ring = (telefonla) aramak; çalmak
+soz: break = kırılmak, bozulmak
+soz: somebody = biri
+soz: line = hat; dize
+soz: unpack = açmak, boşaltmak (bavul)
+orn: The man waiting at the door is my uncle. = Kapıda bekleyen adam amcam.
+orn: Somebody has left their umbrella. = Biri şemsiyesini unutmuş.
+orn: My watch broke yesterday. = Saatim dün bozuldu.
+[dene]
+sec|Kim olduğu bilinmeyen tek kişi için hangi zamir uygundur?|{they}|{it};{we};{you}|tekil {they}
+sec|“Annemin yaptığı çorba”|{the soup my mother made}|{my mother made the soup};{the my mother made soup};{the soup made my mother it}|ad önce
+[test]
+esle|Türkçesini İngilizcesiyle eşleştir.|dün aldığım kitap={the book I bought yesterday};kapıda bekleyen adam={the man waiting at the door};annemin yaptığı çorba={the soup my mother made};hiç çalışmayan saat={the clock that never worked}||Niteleme
+sirala|“Kapıda bekleyen adam amcam.”|{The man waiting at the door is my uncle.}|{waits}|önce {the man}
+sec|{Somebody has left ___ umbrella.}|{their}|{there};{they};{them}|kimlik belirsiz
+
+@ 2
+tablo: False friends at the door|English;Sanılan;Gerçek|{eventually};belki;sonunda|{sensible};hassas;aklı başında|{fabric};fabrika;kumaş|{sympathetic};sempatik;halden anlayan
+tablo: Paying for “-mış”|Türkçe;English|Gelmiş.;{Apparently he's here.}|Zenginmiş.;{They say he's rich.}|Uyuyakalmışım!;{I must have fallen asleep!}
+anlat: Küçük bir otelin duvarında, sevgi ve sözlükle çevrilmiş bir duyuru. Türkçe satırlar İngilizcenin gerçekte ne dediğini gösteriyor (bu ders için yazıldı):
+oku: Dear guest, the fabric across the road may wake you at six. = Sayın konuğumuz, yolun karşısındaki kumaş sizi altıda uyandırabilir.
+oku: Our cook is very sensible; please do not shout at him. = Aşçımız çok aklı başındadır; lütfen ona bağırmayın.
+oku: Eventually there is hot water. = Eninde sonunda sıcak su vardır.
+oku: Actually we have no pool. = Aslında havuzumuz yok.
+oku: We wish you a genial stay, and we mean it. = Size güleç bir konaklama dileriz; bunu yürekten söylüyoruz.
+anlat: Otelci ne demek istemişti? {factory, sensitive, perhaps, at the moment, great}. Beş yalancı dost, beş kaza. Ama son üç sözcük kusursuz: {we mean it}.
+yanlis: {There was a fire at the fabric.}|{There was a fire at the factory.}|fabrika
+yanlis: {Actually I'm working in a bank.} (şu anda)|{At the moment I'm working in a bank.}|şu anda
+soz: factory = fabrika
+soz: sympathetic = halden anlayan, anlayışlı
+soz: cook = aşçı; pişirmek
+soz: pool = havuz
+soz: at the moment = şu anda
+soz: fall asleep = uyuyakalmak
+soz: perhaps = belki
+soz: wake = uyandırmak, uyanmak
+orn: At the moment we have no rooms. = Şu anda boş odamız yok.
+orn: She was very sympathetic when I lost my job. = İşimi kaybettiğimde bana çok anlayışlı davrandı.
+orn: I fell asleep on the bus. = Otobüste uyuyakaldım.
+[dene]
+sec|{Eventually there is hot water.} okura ne düşündürür?|Sıcak su çok geç gelir.|Sıcak su belki vardır.;Su hep sıcaktır.;Su yoktur.|sonunda
+sec|Otelci {sensible} yerine hangi sözcüğü istemişti?|{sensitive}|{sympathetic};{simple};{serious}|hassas
+[test]
+esle|Sözcüğü gerçek anlamıyla eşleştir.|{fabric}=kumaş;{factory}=fabrika;{sensible}=aklı başında;{sensitive}=hassas||Yalancı dostlar
+sirala|“Şu anda boş odamız yok.”|{At the moment we have no rooms.}|{actually}|{at the moment}
+sec|“Uyuyakalmışım!”|{I must have fallen asleep!}|{Apparently I sleep!};{I must sleep!};{They say I'm asleep!}|{must have} + 3. biçim
+
+@ 3
+tablo: To the reader, or to the writer?|To the reader;To the writer|{flatbread};lahmacun|{my dear};canım|{village tea house};kahvehane
+tablo: Literal or idiomatic?|Türkçe;Literal;Idiomatic|Kafam karıştı.;{My head got mixed.};{I'm confused.}|Canım sıkılıyor.;{My soul is squeezed.};{I'm bored.}|Gözüm tutmadı.;{My eye didn't hold it.};{I don't trust it.}
+anlat: Defne ile meslektaşı bir deyimle boğuşuyor. Sorun deyim değil, sonraki sahne:
+kon: Defne: "It's raining cats and dogs." What do I write? = “Bardaktan boşanırcasına yağıyor.” Ne yazayım?
+kon: Emre: Say that it's pouring. = Çok yağıyor de.
+kon: Defne: But in the next scene a cat falls off the roof. = Ama sonraki sahnede çatıdan bir kedi düşüyor.
+kon: Emre: You're joking. = Şaka yapıyorsun.
+kon: Defne: And the old man looks at it and says, "I told you so." = Yaşlı adam da ona bakıp “Dememiş miydim,” diyor.
+kon: Emre: ... How many characters have you got? = ... Kaç harfin var?
+kon: Defne: Thirty-two. = Otuz iki.
+kon: Emre: Then let it rain cats. = O zaman bırak kedi yağsın.
+kon: Defne: And the dogs? = Ya köpekler?
+kon: Emre: Too long. = Çok uzun.
+anlat: Kural “deyimi deyimle karşıla”dır; ama şaka deyimin sözcük anlamına yaslanıyorsa kural bozulur. Önce sahneye, sonra sözlüğe bak.
+yanlis: {I'm boring in this film.}|{I'm bored in this film.}|duyan kişi: {-ed}
+yanlis: {A cat fell the roof.}|{A cat fell off the roof.}|{fall off}
+soz: pour = dökmek; çok yağmak
+soz: idiom = deyim
+soz: confused = kafası karışık
+soz: bored = canı sıkılmış
+soz: trust = güvenmek
+soz: roof = çatı
+soz: fall off = -den düşmek
+soz: colleague = meslektaş
+orn: It's pouring. Take a taxi. = Çok yağıyor. Taksiye bin.
+orn: I'm confused. Can you explain it again? = Kafam karıştı. Yeniden açıklar mısın?
+orn: Don't you trust me? = Bana güvenmiyor musun?
+[dene]
+sec|Emre neden deyimi olduğu gibi bırakır?|Sonraki sahnede gerçekten bir kedi düşer.|Deyimi bilmez.;Yer çoktur.;Köpekleri sevmez.|şaka
+sec|“Canım sıkılıyor.”|{I'm bored.}|{I'm boring.};{My life is tight.};{I'm confused.}|{-ed}
+[test]
+esle|Türkçesini deyimsel karşılığıyla eşleştir.|Kafam karıştı={I'm confused};Canım sıkılıyor={I'm bored};Gözüm tutmadı={I don't trust it};Çok yağıyor={It's pouring}||Deyimsel
+sirala|“Çatıdan bir kedi düştü.”|{A cat fell off the roof.}|{from off}|{fall off}
+dinle|{Don't you trust me?}|Bana güvenmiyor musun?|Beni duymuyor musun?;Bana inanır mısın?;Beni tanıyor musun?|{trust}
+
+@ 4
+tablo: Three ways out of “o”|Way;Price|{he, she};kimliği ele verir|{the baker};yineleme|{they};kaç kişi olduğu karışabilir
+tablo: Me too, me neither|Someone says;You say|{I'm tired.};{So am I.}|{I love it.};{So do I.}|{I can't swim.};{Neither can I.}
+anlat: Selin ile yayınevi editörü. Konu yine tek harflik zamir:
+kon: Editor: You've written "the baker" four hundred times. = “Fırıncı”yı dört yüz kez yazmışsın.
+kon: Selin: Four hundred and twelve. = Dört yüz on iki.
+kon: Editor: Readers will get tired of it. = Okurlar bundan yorulacak.
+kon: Selin: So does the baker. = Fırıncı da yoruluyor.
+kon: Editor: Couldn't we use "they"? = “They” kullanamaz mıyız?
+kon: Selin: Then everybody will count two bakers. = O zaman herkes iki fırıncı sayar.
+kon: Editor: And on page two hundred? = Ya iki yüzüncü sayfada?
+kon: Selin: "She." One word. After four hundred bakers, nobody will miss it. = “She.” Tek sözcük. Dört yüz fırıncıdan sonra kimse gözden kaçırmaz.
+anlat: Editör yinelemeyi kusur sanır, Selin onu yay gibi kurar: Dört yüz kez saklanan zamir, bir kez söylenince patlar. Telafinin en güzel türü budur.
+yanlis: {"I'm hungry." "So I am."} (ben de)|{"I'm hungry." "So am I."}|devrik
+yanlis: {"I don't know." "So do I."}|{"I don't know." "Neither do I."}|olumsuzda {neither}
+soz: neither = (olumsuzda) … de değil
+soz: get tired of = -den bıkmak
+soz: editor = editör
+soz: baker = fırıncı
+soz: reveal = açığa çıkarmak
+soz: miss = gözden kaçırmak; özlemek
+soz: count = saymak
+orn: "I love this song." "So do I." = “Bu şarkıyı çok seviyorum.” “Ben de.”
+orn: "I can't sleep." "Neither can I." = “Uyuyamıyorum.” “Ben de.”
+orn: I'm getting tired of this game. = Bu oyundan bıkmaya başladım.
+[dene]
+sec|Selin yinelemeyi neden savunur?|Tek “she”nin gücünü artırdığı için|Sözcük sayısı için;Başka sözcük bilmediği için;Yazar öyle istediği için|yay
+sec|{"I don't like it." "___ do I."}|{Neither}|{So};{Too};{Also}|olumsuz
+[test]
+esle|Sözü yanıtıyla eşleştir.|{I'm late.}={So am I.};{I like tea.}={So do I.};{I can't see.}={Neither can I.};{I don't know.}={Neither do I.}||Ben de
+sirala|“Bu oyundan bıktım.”|{I am tired of this game.}|{from}|{tired of}
+sec|{"She has a cat." "So ___ I."}|{do}|{am};{have got};{does}|{has} asıl fiil
+
+@ 5
+tablo: Four tries, four accidents|Subtitle;Sounds like|{Health to your hands.};hekim|{That was delicious.};konuk|{Thank you.};dokuz yıl hiç yokmuş gibi|{Bless you.};hapşırık
+tablo: Will it fit? (32)|Line;Characters|{Health to your hands.};21|{That was delicious.};19|{Is there any more, love?};24
+anlat: Londraʼdaki sinemada pencere arayan o adam, film bitince ne yaptı? (Bu ders için yazıldı.)
+oku: The man in the fourth row did not speak a word of Turkish. = Dördüncü sıradaki adam tek sözcük Türkçe bilmiyordu.
+oku: He did not know that two words had become five. = İki sözcüğün beş olduğunu bilmiyordu.
+oku: On the way home he bought onions and a piece of meat, and rang a number that he had not rung for some time. = Eve dönerken soğan ve bir parça et aldı ve bir süredir aramadığı bir numarayı aradı.
+oku: "How do you make that stew of yours?" he asked. = “Senin o yemeğini nasıl yapıyorsun?” diye sordu.
+oku: There was a silence, about as long as a line of subtitles. = Bir sessizlik oldu; aşağı yukarı bir altyazı satırı kadar.
+oku: "You'd better come here and eat it," said his daughter. "There's always more." = “En iyisi gelip burada ye,” dedi kızı. “Her zaman daha var.”
+anlat: Defneʼnin “fazladan” sorusu ({Is there any more?}) yanıtını başka bir ülkede, başka bir baba–kızdan alır: {There's always more.} Bir çeviri, anlattığı barışı yapabilir de.
+yanlis: {You'd better to come.}|{You'd better come.}|{had better} + yalın
+yanlis: {a number he didn't ring since years}|{a number he hadn't rung for years}|geçmişin geçmişi
+soz: had better = -se iyi olur
+soz: meat = et
+soz: a piece of = bir parça
+soz: on the way home = eve giderken
+soz: silence = sessizlik
+soz: become = olmak, dönüşmek
+soz: delicious = çok lezzetli
+orn: You'd better take a coat. = Yanına palto alsan iyi olur.
+orn: I met her on the way home. = Eve giderken ona rastladım.
+orn: The soup was delicious. = Çorba çok lezzetliydi.
+[dene]
+sec|Adamın telefonu neyi başlatır?|kendi barışını|bir film çekimini;Türkçe dersini;bir kavgayı|{There's always more}
+sec|{You'd better ___ now.}|{go}|{to go};{going};{went}|yalın
+[test]
+sirala|“Yanına palto alsan iyi olur.”|{You had better take a coat.}|{to}|{had better} + yalın
+esle|Altyazıyı kazasıyla eşleştir.|{Health to your hands.}=hekim;{That was delicious.}=konuk;{Bless you.}=hapşırık;{Is there any more, love?}=barış||Dört deneme
+sec|{ring – rang – ___}|{rung}|{ringed};{rong};{ringen}|3. biçim
+
+@ 6
+tablo: Three soft reproaches|English;Türkçe|{You could have written.};Yazabilirdin.|{You might have told me.};Bana söyleyebilirdin.|{You should have come.};Gelmeliydin.
+tablo: Details that must not get lost|Detail;Why?|{It smelled of dog.};tuhaflık|{They had no dog.};gizem|{He was still holding his hat.};gidecek mi, kalacak mı?
+kultur: İrlandalı yazar Samuel Beckett en ünlü oyunu “Waiting for Godot”yu (Godotʼyu Beklerken) ana dilinde değil, Fransızca yazdı! Fransızcada üslupsuz yazmanın daha kolay olduğunu söylüyordu: Yabancı dil süsü elinden alıyordu. Sonra oyunu İngilizceye kendisi çevirdi, çevirirken de değiştirdi; İngilizcesine Fransızcasında olmayan bir alt başlık ekledi. Şimdi söyle: Hangisi özgün metin, hangisi çeviri?
+anlat: Kit bu düşünceyi bir hafta denemiş:
+kon: Kit: I've kept my diary in French for a week. = Bir haftadır günlüğümü Fransızca tutuyorum.
+kon: Tutor: Is your French good? = Fransızcan iyi mi?
+kon: Kit: Terrible. I could only say true things. = Berbat. Yalnızca doğru şeyler söyleyebildim.
+kon: Tutor: For example? = Örneğin?
+kon: Kit: "I am cold. I was rude to Noor. The soup was good." = “Üşüyorum. Noorʼa kaba davrandım. Çorba güzeldi.”
+kon: Tutor: And in English? = Ya İngilizcesi?
+kon: Kit: Three pages. And I never mentioned Noor. = Üç sayfa. Üstelik Noorʼdan hiç söz etmedim.
+anlat: Az sözcük, az saklanacak yer demektir. Öğrendiğin dilde yazdığın kısa ve yanlışlı günlük, kimi gün ana dilindekinden daha dürüst olabilir.
+yanlis: {He translated himself the play.}|{He translated the play himself.}|{himself} sonda
+yanlis: {I was rude with Noor.}|{I was rude to Noor.}|{rude to}
+soz: rude = kaba
+soz: mention = sözünü etmek
+soz: diary = günlük
+soz: play = (tiyatro) oyun
+soz: himself = kendisi (erkek)
+soz: French = Fransızca
+soz: reproach = sitem
+orn: She never mentions her brother. = Erkek kardeşinden hiç söz etmez.
+orn: Don't be rude to the waiter. = Garsona kaba davranma.
+orn: He built the house himself. = Evi kendisi yaptı.
+[dene]
+sec|“Waiting for Godot” ilk hangi dilde yazıldı?|Fransızca|İngilizce;Almanca;İrlandaca|Beckett
+sec|{You might have told me.} cümlesinin tonu nedir?|sitem|sevinç;merak;teşekkür|{might have}
+[test]
+sirala|“Evi kendisi yaptı.”|{He built the house himself.}|{him}|{himself} sonda
+esle|İngilizceyi Türkçesiyle eşleştir.|{You could have written}=Yazabilirdin;{You should have come}=Gelmeliydin;{You might have told me}=Bana söyleyebilirdin;{You must have known}=Biliyor olmalıydın||Sitem ve çıkarım
+dinle|{She never mentions her brother.}|Erkek kardeşinden hiç söz etmez.|Erkek kardeşini hiç görmez.;Erkek kardeşi hiç aramaz.;Kardeşini hep sorar.|{mention}
+
+@ 7|Yazma|A recipe in two languages
+anlat: Ev tarifleri çevirmenin en zor sınavıdır: Ölçü yok, güven var. Bir nine tarifinin İngilizcesi ve altındaki çevirmen notu (bu ders için yazıldı):
+oku: My grandmother's bread. Flour: enough. Water: until it answers. = Ninemin ekmeği. Un: yetecek kadar. Su: yanıt verene dek.
+oku: Salt: as much as you would lend a neighbour. = Tuz: komşuna ödünç vereceğin kadar.
+oku: Knead it until your arms want to talk about something else. = Kolların başka bir şeyden söz etmek isteyene dek yoğur.
+oku: Leave it under a cloth. Do not look. It knows. = Bir bezin altında bırak. Bakma. O bilir.
+oku: Translator's note: the Turkish says "by the decision of the eye". I have tried to let the eye decide. = Çevirmenin notu: Türkçesi “göz kararı” der. Kararı göze bırakmaya çalıştım.
+soz: recipe = yemek tarifi
+soz: flour = un
+soz: salt = tuz
+soz: knead = yoğurmak
+soz: cloth = bez
+soz: enough = yeterli, yeterince
+soz: soft = yumuşak
+soz: arm = kol
+tablo: Measuring by feeling|Türkçe;English|göz kararı;{by eye}|aldığı kadar un;{as much flour as it takes}|kulak memesi yumuşaklığında;{as soft as an earlobe}
+tablo: A good translator's note|Part;Example|{What it says};{by the decision of the eye}|{What it means};{without scales}|{What I did};{I let the eye decide.}
+anlat: Notun üç işi: ne diyor, ne demek, ben ne yaptım? Üç kısa cümle yeter. Uzun not okurun elinden tarifi alır, kuramı bırakır.
+yanlis: {as soft like an earlobe}|{as soft as an earlobe}|{as … as}
+yanlis: {Is there flour enough?}|{Is there enough flour?}|{enough} + ad
+orn: We don't have enough chairs. = Yeterince sandalyemiz yok.
+orn: This bread is as hard as a stone. = Bu ekmek taş gibi sert.
+orn: Pass me the salt, please. = Tuzu uzatır mısın lütfen?
+anlat: Yazma görevi: Evindeki bir tarifi İngilizceye çevir (altı–sekiz cümle). En az iki ölçüyü duyguyla ver, bir {as … as} benzetmesi kullan. Altına üç cümlelik çevirmen notu yaz: ne diyor, ne demek, sen ne yaptın?
+[dene]
+sec|“Göz kararı” tarifte nasıl karşılanır?|{by eye}|{eye's judge};{with an eye};{in my eyes}|kalıp
+sec|Tuzun ölçüsü ne anlatır?|komşuluğun ölçüsünü|gram sayısını;yemeğin rengini;kabın boyunu|{lend a neighbour}
+yaz|“Un” sözcüğünü İngilizce yaz.|{flour}||{fl-our}
+sirala|“Yeterince sandalyemiz yok.”|{We don't have enough chairs.}|{many}|{enough} + ad
+dinle|{Pass me the salt, please.}|Tuzu uzatır mısın lütfen?|Bana tuz deme lütfen.;Tuzu geçtim, dur.;Biraz daha tuz koy.|{pass me}
+[test]
+esle|Ölçüyü İngilizcesiyle eşleştir.|göz kararı={by eye};aldığı kadar={as much as it takes};bir tutam={a pinch of};bir parça={a piece of}||Mutfak ölçüleri
+sec|{This bread is as hard ___ a stone.}|{as}|{like};{than};{so}|{as … as}
+sirala|“Bir bezin altında bırak.”|{Leave it under a cloth.}|{let}|{leave}
+yaz|“Tuz” sözcüğünü İngilizce yaz.|{salt}||{s-alt}
+sec|İyi bir çevirmen notunda hangisi yoktur?|uzun bir kuram|ne dediği;ne demek olduğu;çevirmenin ne yaptığı|üç kısa cümle
+dinle|{Is there enough flour?}|Yeterince un var mı?|Çiçek yetti mi?;Un nerede?;Biraz un al.|{flour} – {flower}
+sec|{Water: until it answers.} hangi beceriyi ister?|hamuru dinlemeyi|saat tutmayı;tartı kullanmayı;yazı yazmayı|duyguyla ölçmek
+sec|{Knead it until your arms want to talk about something else.} ne demektir?|Kolların yorulana dek yoğur.|Yoğururken konuş.;Kollarını yıka.;Hamuru konuştur.|şaka
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özetteki kalıplardan üçünü Türkçe düşün, İngilizce söyle; hangisinde sözcük sırası tersine döndü?
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Dün aldığım kitap;{the book I bought yesterday}|Şu anda;{at the moment}|Uyuyakalmışım;{I must have fallen asleep}|Ben de (değil);{Neither do I}|Alsan iyi olur;{You'd better take it}|Taş gibi sert;{as hard as a stone}|Kendisi yaptı;{He did it himself}
+anlat: Çeviri tuzağı: Türkçede suyu da çorbayı da ilacı da “içeriz”. İngilizcede bardaktan içilen {drink}, kaşıkla yenen çorba {eat} ya da {have}, ilaç ise {take} ister. “Bir çay içelim” için de çoğu kez {Let's have a cup of tea} denir. {I drank soup} dersen herkes kâseyi kafana diktiğini sanır!
+yanlis: “Çorba içtim.” = {I drank soup.}|“Çorba içtim.” = {I had soup.}|kaşıkla: {have, eat}
+orn: Let's have a cup of tea. = Bir çay içelim.
+orn: Take this medicine twice a day. = Bu ilacı günde iki kez iç.
+orn: I had soup for lunch. = Öğle yemeğinde çorba içtim.
+soz: have soup = çorba içmek
+soz: take medicine = ilaç içmek
+soz: a cup of = bir fincan
+soz: twice = iki kez
+oku: The Dutch cat = Hollandalı kedi
+oku: The cat came off a ship from Rotterdam, and for a month it took no notice of anybody. = Kedi Rotterdamʼdan gelen bir gemiden indi ve bir ay boyunca kimseye aldırmadı.
+oku: "Here, puss," said Harbour Road. "Supper! Down! No!" The cat looked at them as one looks at rain. = “Gel pisi,” dedi Liman Yolu. “Yemek! İn aşağı! Hayır!” Kedi onlara yağmura bakar gibi baktı.
+oku: Then old Mrs Dekker, who had not spoken Dutch since her husband died, dropped her shopping and said one short word. = Sonra, kocası öldüğünden beri Felemenkçe konuşmamış olan yaşlı Bayan Dekker alışverişini düşürdü ve kısacık bir sözcük söyledi.
+oku: The cat crossed the road. = Kedi yolun karşısına geçti.
+oku: She would never tell us what the word meant. It was not, she said, a word for children. = O sözcüğün anlamını bize hiç söylemedi. Çocuklara göre bir sözcük değilmiş, öyle dedi.
+oku: Now every evening at six, on the step, one of them talks and the other listens, and they take turns. = Şimdi her akşam altıda, eşikte, biri konuşuyor, öteki dinliyor; hem de sırayla.
+soz: Dutch = Hollandalı; Felemenkçe
+soz: ship = gemi|foto/1f6a2
+soz: take notice of = aldırmak, dikkate almak
+soz: harbour = liman
+soz: supper = akşam yemeği
+soz: shopping = alışveriş
+soz: husband = koca, eş
+soz: take turns = sırayla yapmak
+anlat: Kedi İngilizceye sağır değildir, yalnızca henüz çevrilmemiştir. Bayan Dekkerʼin ağzından çıkan sözcük ise kendi sessizliğini bozar: Kimi dil, onu anlayan tek kişi için yeniden konuşulur.
+anlat: Yazma görevi: Bir dili yıllardır konuşmamış birine o dili yeniden konuşturan küçük bir olay yaz. On–on iki İngilizce cümle; söylenen sözcüğün anlamını okura söyleme.
+[dene]
+sec|Kedi neden kimseye aldırmıyordu?|İngilizce anlamıyordu.|Sağırdı.;Hastaydı.;Aç değildi.|{Rotterdam}
+sec|“Öğle yemeğinde çorba içtim.”|{I had soup for lunch.}|{I drank soup for lunch.};{I took soup for lunch.};{I poured soup for lunch.}|{have}
+sirala|“Bir çay içelim.” (fincan)|{Let's have a cup of tea.}|{drinking}|{have}
+yaz|“Liman” sözcüğünü İngilizce yaz.|{harbour}||{har-bour}
+dinle|{Take this medicine twice a day.}|Bu ilacı günde iki kez iç.|İki gün sonra gel.;Bu ilacı ikiye böl.;İlacı kim aldı?|{twice}
+[test]
+esle|“İçmek”i eşleştir.|su={drink};çorba={have};ilaç={take};bir fincan çay={have a cup}||İçmek
+sec|Son cümlede kedi ile kadın ne yapar?|Sırayla konuşup dinlerler.|Kavga ederler.;Birlikte yemek yerler.;Gemiye binerler.|{take turns}
+sirala|“Kimseye aldırmadı.”|{It took no notice of anybody.}|{nobody}|tek olumsuz
+dinle|{They take turns.}|Sırayla yapıyorlar.|Geri dönüyorlar.;Tur atıyorlar.;Sıraya giriyorlar.|{turn}
+sec|{The cat looked at them as one looks at rain.} ne anlatır?|ilgisizliği|korkuyu;sevgiyi;ıslaklığı|benzetme
+yaz|“Gemi” sözcüğünü İngilizce yaz.|{ship}||{sh-ip}
+sec|Sözcüğün anlamı neden söylenmez?|Okur merak etsin, öykü gizini korusun diye|Yazar bilmediği için;Kedi kaçtığı için;Sözcük uzun olduğu için|“çocuklara göre değil”
+sec|{He drinks ___ and takes ___.} hangi sıra doğrudur?|{water, medicine}|{soup, water};{medicine, soup};{medicine, water}|{drink water, take medicine}
+
+@@
+sec|{"I'm hungry." "___"} (ben de)|{So am I.}|{So I am.};{Neither am I.};{Also me is.}|devrik
+esle|Sözcüğü anlamıyla eşleştir.|{flour}=un;{roof}=çatı;{harbour}=liman;{pool}=havuz||Yeni sözler
+sirala|“Garsona kaba davranma.”|{Don't be rude to the waiter.}|{with}|{rude to}
+dinle|{I fell asleep on the bus.}|Otobüste uyuyakaldım.|Otobüsten düştüm.;Otobüsü kaçırdım.;Otobüste oturdum.|{fall asleep}
+sec|Beckett oyununu İngilizceye kime çevirtti?|kendisi çevirdi|kız kardeşine;yayıncısına;bir öğrencisine|{himself}

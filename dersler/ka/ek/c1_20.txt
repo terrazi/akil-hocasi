@@ -1,0 +1,289 @@
+@ 1
+tablo: Haritada üç nokta|Cümle;Uzaklık;Kesinlik|{წერილი მოვიდა.};uzak;kesin|{თურმე წერილი მოსვლია.};uzak;duyum|{გახსენი, ქალო!};yakın;buyruk
+tablo: Aynı yağmur, dört ses|Kim?;Cümle|haber;{ხვალ იწვიმებს.}|nine;{მუხლი მტკივა, იწვიმებს.}|çocuk;{ცა რატომ ტირის?}|şair;{წვიმა ქუჩას კითხულობს.}
+anlat: Genç gazeteci aynı haberi iki kez söylüyor. Arada tek sözcük beliriyor:
+kon: რედაქტორი: ერთი წინადადებით: რა მოხდა? = Tek cümleyle: Ne oldu?
+kon: ჟურნალისტი: მდინარემ ხიდი წაიღო. = Irmak köprüyü götürdü.
+kon: რედაქტორი: კარგი. ახლა ბებიაშენს მოუყევი. = Güzel. Şimdi ninene anlat.
+kon: ჟურნალისტი: ბებო, ჩვენი ხიდი აღარ არის. = Nineciğim, köprümüz artık yok.
+kon: რედაქტორი: ხედავ? „ჩვენი“ გაჩნდა. = Gördün mü? “Bizim” ortaya çıktı.
+kon: ჟურნალისტი: გაზეთში ასე ხომ არ დაიწერება? = Gazetede böyle yazılmaz, değil mi?
+kon: რედაქტორი: სათაურში არა. ბოლო წინადადებაში – აუცილებლად. = Başlıkta yazılmaz. Son cümlede, mutlaka.
+anlat: İlk cümlede özne ırmaktır, ikincide “bizim” köprümüz. Olay değişmedi; konuşan, uzaktan eşiğe geldi.
+yanlis: {მდინარე ხიდი წაიღო.}|{მდინარემ ხიდი წაიღო.}|yapan {-მ}
+yanlis: {ბებიაშენი მოუყევი.}|{ბებიაშენს მოუყევი.}|kime: {-ს}
+soz: ჟურნალისტი = gazeteci
+soz: გაზეთი = gazete
+soz: სათაური = başlık
+soz: მდინარე = ırmak
+soz: მუხლი = diz
+soz: გაჩნდა = ortaya çıktı
+soz: მოუყევი = (ona) anlat
+soz: აუცილებლად = mutlaka
+orn: ხვალ აუცილებლად დაგირეკავ. = Yarın seni mutlaka ararım.
+orn: გაზეთის სათაური წავიკითხე. = Gazetenin başlığını okudum.
+orn: ამ მდინარეზე ახალი ხიდია. = Bu ırmağın üstünde yeni bir köprü var.
+[dene]
+sec|Nineye söylenen cümlede ne ortaya çıkar?|“bizim”|“ırmak”;“dün”;“gazete”|{ჩვენი}
+sec|{თურმე წერილი მოსვლია.} kesinliği nedir?|duyum|kesin bilgi;buyruk;soru|{თურმე}
+[test]
+esle|Cümleyi sesiyle eşleştir.|{ხვალ იწვიმებს}=haber;{მუხლი მტკივა, იწვიმებს}=nine;{ცა რატომ ტირის}=çocuk;{წვიმა ქუჩას კითხულობს}=şair||Dört ses
+sirala|“Yarın seni mutlaka ararım.”|{ხვალ აუცილებლად დაგირეკავ.}|{გუშინ}|{აუცილებლად}
+sec|{ამბავი ბაბუა___ მოუყევი.}|{ს}|{მ};{თი};{ში}|kime
+
+@ 2
+tablo: Karadan aka|Karalama;Temiz|{ძალიან, ძალიან დიდი სახლი};{სახლი თორმეტი ფანჯრით}|{ტირილი დაიწყო};{ატირდა}|{ეს ის წიგნია, რომელიც მიყვარს};{ეს წიგნი მიყვარს}
+tablo: Ek denetimi|Dizi;Yapan;Nesne|1: şimdi;{მწერალი};{წიგნს}|2: geçmiş;{მწერალმა};{წიგნი}|3: duyum;{მწერალს};{წიგნი}
+anlat: Bir cümlenin üç yazımı. Her yazımda bir duygu sözcüğü daha silinir (bu ders için yazıldı):
+oku: პირველი ვარიანტი: იმ საღამოს ბაბუა ძალიან მოწყენილი იყო და ბევრს ფიქრობდა. = Birinci yazım: O akşam dedem çok üzgündü ve çok düşünüyordu.
+oku: მეორე ვარიანტი: იმ საღამოს ბაბუამ ჩაი არ დალია. = İkinci yazım: O akşam dedem çayını içmedi.
+oku: მესამე ვარიანტი: ბაბუას ჩაი დილამდე იდგა მაგიდაზე. = Üçüncü yazım: Dedemin çayı sabaha dek masada durdu.
+oku: რა წავშალე? „ძალიან“, „მოწყენილი“, „ფიქრობდა“. = Neyi sildim? “Çok”u, “üzgün”ü, “düşünüyordu”yu.
+oku: რა დარჩა? ბაბუა. = Ne kaldı? Dedem.
+anlat: Üçüncü yazımda dede öznesi bile değildir cümlenin; özne çaydır. Yine de en çok orada görünür. Silmek azaltmak değil, yer açmaktır.
+yanlis: {მწერალმა წიგნს წერს.}|{მწერალი წიგნს წერს.}|şimdi: yapan yalın
+yanlis: {მწერალს წიგნს დაუწერია.}|{მწერალს წიგნი დაუწერია.}|3. dizi: nesne yalın
+soz: ატირდა = ağlamaya başladı
+soz: მოწყენილი = üzgün, canı sıkkın
+soz: დალია = içti
+soz: წავშალე = sildim
+soz: ვარიანტი = sürüm, biçim
+soz: დილამდე = sabaha dek
+soz: იდგა = duruyordu
+orn: ეს სიტყვა წავშალე. = Bu sözcüğü sildim.
+orn: დილამდე არ მეძინა. = Sabaha dek uyumadım.
+orn: რატომ ხარ მოწყენილი? = Neden üzgünsün?
+[dene]
+sec|Üçüncü yazımda özne nedir?|çay|dede;masa;akşam|nesne konuşur
+sec|{მწერალ___ წიგნი დაწერა.}|{მა}|{ი};{ს};{ით}|geçmiş
+[test]
+esle|Karalamayı temiziyle eşleştir.|{ტირილი დაიწყო}={ატირდა};{სიცილი დაიწყო}={გაიცინა};{ლაპარაკი შეწყვიტა}={გაჩუმდა};{ძილი დაიწყო}={დაიძინა}||Tek fiil
+sirala|“Bu sözcüğü de sildim.”|{ეს სიტყვაც წავშალე.}|{სიტყვას}|geçmişte nesne eksiz
+dinle|{რატომ ხარ მოწყენილი?}|Neden üzgünsün?|Neden geciktin?;Neden gülüyorsun?;Neden yorgunsun?|{მოწყენილი}
+
+@ 3
+tablo: Dört düğüm|Düğüm;Sözcükler|iz;{კვალი, მკვლევარი}|ses;{ხმა, ექო}|el;{ხელი, ხელობა}|yüz;{სახე, ნიღაბი}
+tablo: {პირი} kaç yüzlü?|Kullanım;Türkçe|{პირი გააღე};ağzını aç|{პირველი პირი};birinci kişi|{შავი პირი};karalama|{პირისპირ};yüz yüze
+anlat: Çağrışım oyunu. Bir oyuncu sözlükten, öteki belleğinden çeker:
+kon: ქეთი: სიტყვა თქვი. = Bir sözcük söyle.
+kon: ლუკა: ხელი. = El.
+kon: ქეთი: ხელობა. = Zanaat.
+kon: ლუკა: ბაბუა. = Dede.
+kon: ქეთი: რატომ ბაბუა? = Neden dede?
+kon: ლუკა: მის ხელებს ხის სუნი ჰქონდა. = Onun elleri ağaç kokardı.
+kon: ქეთი: ... კარგი. ტყე. = ... Peki. Orman.
+kon: ლუკა: დათვი. = Ayı.
+kon: ქეთი: აქ ლექსიკონი მთავრდება, ლუკა. შენი ქსელი იწყება. = Sözlük burada bitiyor Luka. Senin ağın başlıyor.
+anlat: {ხელი → ხელობა} herkesin bağıdır, {ხელობა → ბაბუა} yalnız Lukaʼnın. Kendi sesin, ikinci türden bağların toplamıdır.
+yanlis: {პირველი პირში წერს.}|{პირველ პირში წერს.}|sıfat uyar
+yanlis: {ხის სუნს აქვს.}|{ხის სუნი აქვს.}|var olan şey yalın
+soz: სუნი = koku
+soz: ქსელი = ağ
+soz: ხელობა = zanaat, meslek
+soz: იწყება = başlıyor
+soz: მთავრდება = bitiyor
+soz: პირისპირ = yüz yüze
+soz: ექო = yankı
+orn: ამ ოთახს წიგნების სუნი აქვს. = Bu oda kitap kokuyor.
+orn: გაკვეთილი ცხრა საათზე იწყება. = Ders dokuzda başlıyor.
+orn: პირისპირ ვილაპარაკოთ. = Yüz yüze konuşalım.
+[dene]
+sec|Hangi bağ yalnız Lukaʼnındır?|zanaat → dede|el → zanaat;orman → ayı;ağaç → orman|kendi belleği
+sec|{შავი პირი} ne demektir?|karalama, taslak|kara yüz (yara);akşam;birinci kişi|{თეთრი პირი}
+[test]
+esle|Sözcüğü düğümüyle eşleştir.|{მკვლევარი}=iz;{ექო}=ses;{ხელობა}=el;{ნიღაბი}=yüz||C1 ağı
+sirala|“Ders dokuzda başlıyor.”|{გაკვეთილი ცხრა საათზე იწყება.}|{მთავრდება}|{იწყება}
+sec|“Yüz yüze konuşalım.”|{პირისპირ ვილაპარაკოთ.}|{პირი პირი ვილაპარაკოთ.};{სახეში ვილაპარაკოთ.};{პირველად ვილაპარაკოთ.}|{პირისპირ}
+
+@ 4
+tablo: On dakikanın haritası|Dakika;Bölüm|1;{შესავალი}|2–3;{თეზისი}|4–7;{მტკიცებულება}|8–9;{საწინააღმდეგო აზრი}|10;{დასკვნითი სიტყვა}
+tablo: Zor an cümleleri|Durum;Cümle|sözcüğü unuttum;{ამ სიტყვას ვეძებ}|soruyu anlamadım;{კითხვა გამიმეორეთ, თუ შეიძლება}|yanıtı bilmiyorum;{ეს ჯერ არ ვიცი}
+anlat: Nato ertesi gün hocasının önerisini uyguladı. Soru bölümü:
+kon: პირველი მსმენელი: თქვენ ათი წამი დუმდით. დაგავიწყდათ? = On saniye sustunuz. Unuttunuz mu?
+kon: ნატო: არა. თქვენ რა გაიგონეთ? = Hayır. Siz ne duydunuz?
+kon: პირველი მსმენელი: ... საათი. ვიღაცის სკამი. ჩემი გული. = ... Saati. Birinin sandalyesini. Kalbimi.
+kon: ნატო: ეს ჩემი პირველი მტკიცებულებაა. = Bu benim ilk kanıtım.
+kon: მეორე მსმენელი: და თუ სიჩუმე უბრალოდ სიჩუმეა? = Ya sessizlik yalnızca sessizlikse?
+kon: ნატო: გმადლობთ. თქვენი სახელი როგორ იწერება? = Teşekkür ederim. Adınız nasıl yazılıyor?
+anlat: Son sorudaki incelik: Nato karşı görüşe hemen yanıt vermez, adını sorar. Çünkü itiraz edenin adı dipnota girecektir.
+yanlis: {კითხვას გამიმეორეთ.}|{კითხვა გამიმეორეთ.}|buyrukta nesne yalın
+yanlis: {მე ხმა ვკანკალებ.}|{ხმა მიკანკალებს.}|bana olan: {მი-}
+soz: გამიმეორეთ = bana yineleyin
+soz: მტკიცებულება = kanıt
+soz: გაიგონეთ = duydunuz
+soz: გული = kalp
+soz: იწერება = yazılıyor
+soz: დაგავიწყდათ = unuttunuz
+soz: ვიღაც = biri
+orn: ეს სიტყვა როგორ იწერება? = Bu sözcük nasıl yazılıyor?
+orn: ვიღაც კარზე აკაკუნებს. = Biri kapıyı çalıyor.
+orn: კითხვა გამიმეორეთ, თუ შეიძლება. = Soruyu yineleyin lütfen.
+[dene]
+sec|Natoʼnun on saniyelik sessizliği neye dönüştü?|ilk kanıta|bir özre;bir şakaya;bir araya|dinleyici duydu
+sec|Yanıtı bilmiyorsan hangisini söylersin?|{ეს ჯერ არ ვიცი}|{თქვენი სახელი?};{გაჩუმდით};{დაგავიწყდათ?}|dürüst
+[test]
+sirala|“Bu sözcük nasıl yazılıyor?”|{ეს სიტყვა როგორ იწერება?}|{წერს}|{იწერება}
+esle|Dakikayı bölümle eşleştir.|1={შესავალი};2–3={თეზისი};4–7={მტკიცებულება};10={დასკვნითი სიტყვა}||Sunum
+dinle|{ვიღაც კარზე აკაკუნებს.}|Biri kapıyı çalıyor.|Kapı açık kaldı.;Kapıda kimse yok.;Biri kapıyı kapattı.|{ვიღაც}
+
+@ 5
+tablo: İrakliʼnin sesleri|Ses;Ne zaman?|{დიქტორი};ilk denemede|{მოხუცი მეფე};ikinci denemede|{მგელი};üçüncüde|{ნამდვილი};kimse istemeyince
+tablo: Karşıtlar|Söz;Karşıtı|{ყალბი};{ნამდვილი}|{ხმამაღლა};{ჩუმად}|{ყველა};{არავინ}
+anlat: Kayıt okulda dinleniyor. Öykünün devamı (bu ders için yazıldı):
+oku: ანამ ჩანაწერი კლასს მოასმენინა. = Ana kaydı sınıfa dinletti.
+oku: „ეს ვინ არის?“ იკითხა მასწავლებელმა. „ჩემს ბავშვობაში რადიოში ასეთი ხმა არ იყო.“ = “Bu kim?” diye sordu öğretmen. “Çocukluğumda radyoda böyle bir ses yoktu.”
+oku: „იყო,“ თქვა ანამ. „ყოველ საღამოს. მგლის უკან.“ = “Vardı,” dedi Ana. “Her akşam. Kurdun arkasında.”
+oku: შაბათს ირაკლიმ რადიოში ბოლო ზღაპარი წაიკითხა. = Cumartesi günü İrakli radyoda son masalını okudu.
+oku: მეფე მეფის ხმით ლაპარაკობდა, მგელი მგლის ხმით. = Kral kral sesiyle, kurt kurt sesiyle konuşuyordu.
+oku: ბოლოს კი თქვა: „ძილი ნებისა, ბავშვებო.“ ცოტა ყალბად, ცოტა ჩუმად. = En sonda ise şöyle dedi: “İyi uykular çocuklar.” Biraz falsolu, biraz sessiz.
+oku: იმ ღამით ბევრმა დიდმა ადამიანმა მშვიდად დაიძინა. = O gece birçok yetişkin huzurla uyudu.
+anlat: {ყალბად} geri döner; artık bir kusur değil, bir imzadır. “Kurdun arkasında”: Kendi sesimiz çoğu kez en iyi taklidimizin hemen ardında bekler.
+yanlis: {ყოველი საღამოს}|{ყოველ საღამოს}|{ყოველ}
+yanlis: {ირაკლი ზღაპარი წაიკითხა.}|{ირაკლიმ ზღაპარი წაიკითხა.}|yapan {-მ}
+soz: ჩანაწერი = kayıt
+soz: მოასმენინა = dinletti
+soz: ძილი ნებისა = iyi uykular, iyi geceler
+soz: ყოველ საღამოს = her akşam
+soz: ასეთი = böyle
+soz: ხმამაღლა = yüksek sesle
+soz: მშვიდად = huzurla, sakince
+orn: ყოველ საღამოს რადიოს ვუსმენ. = Her akşam radyo dinlerim.
+orn: ხმამაღლა წაიკითხე, თუ შეიძლება. = Yüksek sesle oku lütfen.
+orn: ძილი ნებისა, ხვალამდე! = İyi geceler, yarın görüşürüz!
+[dene]
+sec|Anaʼya göre dedesinin gerçek sesi neredeydi?|kurdun arkasında|radyonun içinde;okulda;kralın önünde|{მგლის უკან}
+sec|“Yetişkinler” neden huzurla uyudu?|Çocukluklarının gerçek sesini duydular.|Radyo bozuldu.;Masal çok kısaydı.;Haberler iyiydi.|kırk yıllık masal
+[test]
+sirala|“Her akşam radyo dinlerim.”|{ყოველ საღამოს რადიოს ვუსმენ.}|{ყოველი}|{ყოველ საღამოს}
+esle|Sözü karşıtıyla eşleştir.|{ყალბი}={ნამდვილი};{ხმამაღლა}={ჩუმად};{ყველა}={არავინ};{პირველი}={ბოლო}||Karşıtlar
+sec|Akşam ayrılırken ne denir?|{ძილი ნებისა}|{დილა მშვიდობისა};{გემრიელად მიირთვით};{გილოცავ}|iyi geceler
+
+@ 6
+tablo: İskelenin soruları|Bölüm;Soru|{შესავალი};{რამ გამაჩერა?}|{თეზისი};{რას ვამტკიცებ?}|{მტკიცებულება};{სად წერია?}|{დასკვნა};{რა შეიცვალა?}
+tablo: Kanıtın kadar konuş|Kanıt;Söz|her öyküde var;{აშკარად ჩანს}|bir öyküde var;{შეიძლება ითქვას}|yalnız sezgi;{მგონია}
+kultur: Üç sesli bir ezgi tek kişiyle söylenir mi? 1966ʼda Artem Erkomaişvili söyledi! Guriaʼnın son büyük ilahi ustalarındandı ve ona eşlik edecek kimse kalmamıştı. Yetmiş dokuz yaşında Tiflis Konservatuvarıʼna gitti: Önce üst sesi söyledi, bir teyp kaydetti; sonra kaydı dinleyerek ikinci sesi, ardından da bası ekledi. Yüz kadar eski ezgi böyle kurtuldu. Bir gelenek, tek bir adamın üç sesinde yaşadı.
+anlat: Benzer bir kaydı ilk kez dinleyen bir öğrenci (kişiler düşseldir, bu ders için yazıldı):
+kon: სტუდენტი: სამი ხმა მესმის, მომღერალი კი ერთია! = Üç ses duyuyorum, şarkıcı ise bir tane!
+kon: ხმის ოპერატორი: ჯერ ზედა ხმა ჩაწერა. = Önce üst sesi kaydetmiş.
+kon: სტუდენტი: და მერე? = Peki sonra?
+kon: ხმის ოპერატორი: თავის თავს მოუსმინა და მეორე ხმა დაამატა. = Kendini dinlemiş ve ikinci sesi eklemiş.
+kon: სტუდენტი: და მესამე? = Ya üçüncü?
+kon: ხმის ოპერატორი: ახლა უკვე ორს უსმენდა. = Bu kez artık iki kişiyi dinliyordu.
+kon: სტუდენტი: ესე იგი, მარტო იყო. = Demek ki yalnızdı.
+kon: ხმის ოპერატორი: მოუსმინე კიდევ ერთხელ. = Bir kez daha dinle.
+anlat: Ses görevlisi son soruya yanıt vermez, kanıtı gösterir: “Bir kez daha dinle.” İyi bir incelemenin son cümlesi de böyledir.
+yanlis: {თავის თავი მოუსმინა.}|{თავის თავს მოუსმინა.}|dinlenen {-ს}
+yanlis: {სამი ხმები მესმის.}|{სამი ხმა მესმის.}|sayıdan sonra tekil
+soz: მომღერალი = şarkıcı
+soz: ზედა = üst, üstteki
+soz: მოუსმინა = dinledi
+soz: გალობა = ilahi söyleme
+soz: აშკარად = açıkça
+soz: კონსერვატორია = konservatuvar
+soz: გამაჩერა = beni durdurdu
+orn: ამ მომღერალს ლამაზი ხმა აქვს. = Bu şarkıcının güzel bir sesi var.
+orn: ზედა თაროზე რა დევს? = Üst rafta ne duruyor?
+orn: ამან გამაჩერა და დამაფიქრა. = Bu beni durdurdu ve düşündürdü.
+[dene]
+sec|Artem Erkomaişvili neden üç sesi tek başına söyledi?|Eşlik edecek kimse kalmamıştı.|Yarışma için;Şaka olsun diye;Öyle daha hızlıydı|1966
+sec|Yalnız sezgin varsa hangi söz uygundur?|{მგონია}|{აშკარად ჩანს};{უეჭველია};{ყველამ იცის}|ölçülü
+[test]
+sirala|“Bu şarkıcının güzel bir sesi var.”|{ამ მომღერალს ლამაზი ხმა აქვს.}|{ეს}|{ამ} … {-ს}
+esle|Bölümü sorusuyla eşleştir.|{შესავალი}={რამ გამაჩერა?};{თეზისი}={რას ვამტკიცებ?};{მტკიცებულება}={სად წერია?};{დასკვნა}={რა შეიცვალა?}||İskele
+sec|{სამი ___ მესმის.}|{ხმა}|{ხმები};{ხმას};{ხმებს}|sayıdan sonra tekil
+
+@ 7|Yazma|Altı ay sonraki bana
+anlat: C1ʼin son yazısı bir mektuptur: Gürcüce, elle, silmeden. Alıcısı altı ay sonraki sensin. Örnek (bu ders için yazıldı):
+oku: ძვირფასო მე, ექვსი თვის შემდეგ! = Sevgili ben, altı ay sonraki!
+oku: ამ წერილს შავი პირი არ ჰქონია. შეცდომებს ნუ გაასწორებ. გაიცანი. = Bu mektubun karalaması olmadı. Yanlışları düzeltme. Tanış onlarla.
+oku: დღეს ორი სიტყვა მიყვარს: „კვალი“ და „თურმე“. შენ რომელი გიყვარს? = Bugün iki sözcüğü seviyorum: “iz” ve “meğer”. Sen hangisini seviyorsun?
+oku: ჯერ კიდევ მეშინია ტელეფონზე ლაპარაკის. იმედი მაქვს, შენ უკვე იცინი. = Telefonda konuşmaktan hâlâ korkuyorum. Umarım sen artık gülüyorsundur.
+oku: ერთი თხოვნა მაქვს: ვინც ახლა იწყებს, იმას ნელა ელაპარაკე. = Bir ricam var: Şimdi başlayanlarla yavaş konuş.
+oku: შენი ძველი ხმა. = Senin eski sesin.
+soz: თხოვნა = rica
+soz: ჯერ კიდევ = hâlâ
+soz: გაასწორებ = düzelteceksin
+soz: გაიცანი = tanış
+soz: ელაპარაკე = (onunla) konuş
+soz: ვცდილობ = çabalıyorum
+soz: ვასწავლი = öğretiyorum
+soz: ვსწავლობ = öğreniyorum
+tablo: Mektubun beş parçası|Parça;Cümle|sesleniş;{ძვირფასო მე}|bugünün izi;{დღეს ... მიყვარს}|korku;{ჯერ კიდევ მეშინია}|rica;{ერთი თხოვნა მაქვს}|imza;{შენი ძველი ხმა}
+tablo: Şimdi ve altı ay sonra|Şimdi;Sonra|{მეშინია};{აღარ მეშინია}|{ვსწავლობ};{ვასწავლი}|{ვცდილობ};{შემიძლია}
+anlat: Mektupta hiçbir “hedef listesi” yok; bir korku, bir sevgi, bir rica var. İmza ise bütün ünitenin yanıtıdır: Eski sesin de senindir.
+yanlis: {მეშინია ტელეფონი.}|{მეშინია ტელეფონის.}|-den korkmak: {-ის}
+yanlis: {ექვსი თვეების შემდეგ}|{ექვსი თვის შემდეგ}|sayıdan sonra tekil
+orn: ერთი თხოვნა მაქვს, დამეხმარე. = Bir ricam var, bana yardım et.
+orn: ჯერ კიდევ აქ ხარ? = Hâlâ burada mısın?
+orn: ქართულს ვსწავლობ და ძალიან მომწონს. = Gürcüce öğreniyorum ve çok hoşuma gidiyor.
+anlat: Yazma görevi: On–on beş Gürcüce cümlelik mektubunu yaz. Beş parçanın hepsi olsun; bir yanlışını bilerek bırak. Tarihi yaz, bir kitabın arasına koy ve altı ay sonra aç.
+[dene]
+sec|Mektupta yanlışlar neden düzeltilmiyor?|Bugünkü sesin izi oldukları için|Yazar yanlış yapmadığı için;Zaman olmadığı için;Gürcüce zor olduğu için|{გაიცანი}
+sec|{შენი ძველი ხმა} mektubun hangi parçasıdır?|imza|sesleniş;rica;korku|son satır
+yaz|“Rica” sözcüğünü Gürcüce yaz.|{თხოვნა}||{თხოვ-ნა}
+sirala|“Bir ricam var, bana yardım et.”|{ერთი თხოვნა მაქვს, დამეხმარე.}|{ვარ}|{მაქვს}
+dinle|{ჯერ კიდევ აქ ხარ?}|Hâlâ burada mısın?|Buraya ne zaman geldin?;Burası neresi?;Yine mi geldin?|{ჯერ კიდევ}
+[test]
+esle|Şimdiyi sonrayla eşleştir.|{მეშინია}={აღარ მეშინია};{ვსწავლობ}={ვასწავლი};{ვცდილობ}={შემიძლია};{არ ვიცი}={ვიცი}||Altı ay
+sec|{მეშინია ძაღლ___.}|{ის}|{ს};{ი};{მა}|-den korkmak
+sirala|“Gürcüce öğreniyorum ve çok seviyorum.”|{ქართულს ვსწავლობ და ძალიან მიყვარს.}|{ქართული}|öğrenilen {-ს}
+yaz|“Öğreniyorum” sözünü Gürcüce yaz.|{ვსწავლობ}||{ვ-სწავლობ}
+sec|{ვასწავლი} ile {ვსწავლობ} arasındaki fark nedir?|öğretiyorum – öğreniyorum|okudum – okuyorum;yazıyorum – çiziyorum;biliyorum – bilmiyorum|{ა} öğretir
+dinle|{შეცდომებს ნუ გაასწორებ.}|Yanlışları düzeltme.|Yanlışları say.;Yanlış yapmadın.;Yanlışı kim yaptı?|{ნუ}
+sec|Mektuptaki rica kimin içindir?|yeni başlayanlar|öğretmenler;yazarın ninesi;postacı|{ვინც ახლა იწყებს}
+sec|{ექვსი ___ შემდეგ} (altı ay sonra)|{თვის}|{თვეები};{თვეების};{თვე}|tekil {-ის}
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özetteki son satırı bugünün tarihiyle birlikte defterinin ilk sayfasına yaz. C2 oradan başlayacak.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Mutlaka;{აუცილებლად}|Nasıl yazılıyor?;{როგორ იწერება?}|Soruyu yineleyin;{კითხვა გამიმეორეთ}|Her akşam;{ყოველ საღამოს}|İyi geceler;{ძილი ნებისა}|Bir ricam var;{ერთი თხოვნა მაქვს}|Gürcüce öğreniyorum;{ქართულს ვსწავლობ}
+anlat: Çeviri tuzağı: “Denemek” Türkçede her kapıyı açar. Çabalamak {ცდა}: {სცადე!} Giysi denemek {მოზომება}: {მოიზომე!} Yemeği denemek, tatmak {გასინჯვა}: {გასინჯე!} Bir aygıtı ya da insanı sınamak {გამოცდა}. Mağazada “dene”yi yanlış seçersen paltoyu ısırman beklenir!
+yanlis: “Paltoyu denedim.” = {პალტო გავსინჯე.}|“Paltoyu denedim.” = {პალტო მოვიზომე.}|{გასინჯვა}: tatmak
+orn: ეს ფეხსაცმელი მოიზომე. = Bu ayakkabıyı dene.
+orn: წვნიანი გასინჯე, ძალიან გემრიელია. = Çorbayı dene, çok lezzetli.
+orn: კიდევ ერთხელ სცადე! = Bir kez daha dene!
+soz: მოიზომე = (giysiyi) dene
+soz: გასინჯე = tat, tadına bak
+soz: სცადე = dene, çabala
+soz: გამოცდა = sınav; sınama
+oku: ექოს კლდე = Yankı kayası
+oku: ჩვენს სოფელში ერთი კლდე ყველას პასუხობს. = Köyümüzde bir kaya herkese yanıt verir.
+oku: ბავშვები თავიანთ სახელს ეძახიან, კლდე კი უკან აბრუნებს. = Çocuklar kendi adlarını seslenir, kaya da geri verir.
+oku: ნატალია პირველად რვა წლის მოვიდა. „ვინ ხარ?“ დაიძახა მან. = Natalia ilk kez sekiz yaşında geldi. “Kimsin?” diye seslendi.
+oku: „ვინ ხარ?“ ჰკითხა კლდემ. = “Kimsin?” diye sordu kaya.
+oku: ათი წლის შემდეგ ბევრი პასუხი ჰქონდა, გრძელი და ლამაზი. კლდემ მხოლოდ ბოლო სიტყვა დააბრუნა. = On yıl sonra pek çok yanıtı vardı, uzun ve güzel. Kaya yalnız son sözcüğü geri verdi.
+oku: ოცდაათი წლის შემდეგ ქალიშვილი მოიყვანა. გოგონა კლდესთან დადგა და დადუმდა. = Otuz yıl sonra kızını getirdi. Kız kayanın yanında durdu ve sustu.
+oku: „დაიძახე რამე,“ უთხრა დედამ. = “Bir şey seslen,” dedi annesi.
+oku: „ჯერ ვუსმენ,“ უპასუხა გოგონამ. = “Önce dinliyorum,” diye yanıtladı kız.
+oku: „ვუსმენ,“ თქვა კლდემ. = “Dinliyorum,” dedi kaya.
+soz: კლდე = kaya
+soz: დაიძახა = seslendi, bağırdı
+soz: აბრუნებს = geri veriyor
+soz: დააბრუნა = geri verdi
+soz: ქალიშვილი = kız evlat
+soz: მოიყვანა = (canlıyı) getirdi
+soz: ვუსმენ = dinliyorum
+soz: რამე = bir şey
+anlat: Yankı hep aynı kuralla çalışır, ama üç kuşakta üç başka yanıt verir: soruya soru, uzun söze tek sözcük, dinlemeye dinleme. Kendi sesini arayan, sonunda kulağını bulur.
+anlat: Yazma görevi: Yankı kayasına sen gitseydin ne seslenirdin, kaya neyi geri verirdi? On–on iki Gürcüce cümle; yankı en az iki kez yanıt versin ve ikinci yanıtta anlam değişsin.
+[dene]
+sec|Kaya son sahnede neden özel bir yanıt vermiş gibi görünür?|“Dinliyorum” sözü iki tarafa da uyar.|Kaya yeni sözcük öğrenmiştir.;Annesi konuşmuştur.;Yankı durmuştur.|{ვუსმენ}
+sec|“Bu ayakkabıyı dene.”|{ეს ფეხსაცმელი მოიზომე.}|{ეს ფეხსაცმელი გასინჯე.};{ეს ფეხსაცმელი დაიძახე.};{ეს ფეხსაცმელი დააბრუნე.}|giysi
+sirala|“Bir kez daha dene!” (haydi)|{მიდი, კიდევ ერთხელ სცადე!}|{გასინჯე}|{სცადე}
+yaz|“Kaya” sözcüğünü Gürcüce yaz.|{კლდე}||üç ünsüz {კ, ლ, დ}
+dinle|{დაიძახე რამე.}|Bir şey seslen.|Biri seni çağırıyor.;Sessiz ol.;Bir şey al.|{დაიძახე}
+[test]
+esle|“Denemek”i eşleştir.|çabalamak={სცადე};giysi={მოიზომე};yemek={გასინჯე};sınav={გამოცდა}||Dört deneme
+sec|Natalia on yıl sonra neden tek sözcük duydu?|Yankı yalnız sözün sonunu geri verir.|Kaya kızmıştı.;Çok sessiz konuştu.;Kaya uzaklaşmıştı.|{ბოლო სიტყვა}
+sirala|“Çorbayı dene, çok lezzetli.”|{წვნიანი გასინჯე, ძალიან გემრიელია.}|{მოიზომე}|{გასინჯე}
+dinle|{ჯერ ვუსმენ.}|Önce dinliyorum.|Henüz duymadım.;Beni dinle.;Artık susuyorum.|{ვუსმენ}
+sec|{დედამ ქალიშვილი ___.} (getirdi)|{მოიყვანა}|{მოიტანა};{მოიზომა};{მოუსმინა}|canlı
+yaz|“Dinliyorum” sözünü Gürcüce yaz.|{ვუსმენ}||{ვ-უსმენ}
+sec|Öykünün üç kuşağında sıra nedir?|sormak, anlatmak, dinlemek|dinlemek, gülmek, kaçmak;yazmak, okumak, silmek;susmak, bağırmak, susmak|üçleme
+sec|{გამოცდა} hangi cümlede doğrudur?|{ხვალ ქართულის გამოცდა მაქვს.}|{წვნიანის გამოცდა გემრიელია.};{პალტოს გამოცდა ვჭამე.};{გამოცდა ცურავს.}|sınav
+
+@@
+sec|{ყოველ ___ ვვარჯიშობ.} (her sabah)|{დილით}|{დილა};{დილის};{დილამ}|{ყოველ დილით}
+esle|Sözcüğü anlamıyla eşleştir.|{მდინარე}=ırmak;{კლდე}=kaya;{სუნი}=koku;{გაზეთი}=gazete||Yeni sözler
+sirala|“Adınız nasıl yazılıyor, lütfen?”|{თქვენი სახელი როგორ იწერება, გეთაყვა?}|{იწერენ}|{იწერება}
+dinle|{ამ ოთახს წიგნების სუნი აქვს.}|Bu oda kitap kokuyor.|Bu odada kitap yok.;Bu oda kitapla dolu.;Bu kitap odada kaldı.|{სუნი}
+sec|1966 kayıtlarında Artem Erkomaişvili kaç sesi söyledi?|üçünü de|yalnız üst sesi;ikisini;hiçbirini|tek kişi, üç ses

@@ -1,0 +1,296 @@
+@ 1
+tablo: Duygu yazılmaz, gösterilir|Duygu;Görüntü|{ეშინია};{კარს ორჯერ კეტავს}|{ელოდება};{საათს უყურებს}|{გაბრაზებულია};{ჩემოდანს ალაგებს}
+tablo: Kamera nerede duruyor?|Fiil;Kamera|{ამოდის};yukarıda, onu bekliyor|{ადის};aşağıda, arkasından bakıyor|{ჩამოდის};aşağıda, onu bekliyor|{ჩადის};yukarıda, arkasından bakıyor
+anlat: Çekim başlamadan önce oyuncu hep aynı şeyi sorar. Yönetmen ise yalnız görünen işi söyler:
+kon: რეჟისორი: შემოდიხარ, წერილს ხედავ და ჩერდები. = Giriyorsun, mektubu görüyorsun ve duruyorsun.
+kon: მსახიობი: რას ვგრძნობ? = Ne hissediyorum?
+kon: რეჟისორი: არ ვიცი. პალტოს ნუ იხდი. = Bilmiyorum. Paltonu çıkarma.
+kon: მსახიობი: რატომ? ცივა? = Neden? Soğuk mu?
+kon: რეჟისორი: არა. ნებისმიერ წუთს შეგიძლია წახვიდე. = Hayır. Her an gidebilirsin.
+kon: მსახიობი: აა. მაშინ კარსაც ღიას დავტოვებ. = Ha. O zaman kapıyı da açık bırakırım.
+kon: რეჟისორი: ხედავ? უკვე იცი, რას გრძნობ. = Gördün mü? Ne hissettiğini biliyorsun bile.
+yanlis: {ნინო პალტო არ იხდის.}|{ნინო პალტოს არ იხდის.}|çıkarılan {-ს}
+yanlis: {მე გარეთ ვარ, ის სახლში შემოდის.}|{მე გარეთ ვარ, ის სახლში შედის.}|benden öteye: {შე-}
+soz: მსახიობი = oyuncu
+soz: ღია = açık
+soz: კეტავს = kilitliyor, kapatıyor
+soz: ჩემოდანი = bavul
+soz: ელოდება = (onu) bekliyor
+soz: ნებისმიერი = herhangi bir
+soz: ვგრძნობ = hissediyorum
+orn: კარი ღიაა, შემოდი! = Kapı açık, gir!
+orn: ის ყოველთვის საათს უყურებს. = O hep saate bakıyor.
+orn: ჩემოდანი უკვე მზად არის. = Bavul hazır bile.
+[dene]
+sec|Yönetmen neden “Paltonu çıkarma” der?|Kişinin her an gidebileceği görünsün diye|Oyuncu üşümesin diye;Palto güzel olduğu için;Oda soğuk olduğu için|görünen iş
+sec|{ჩამოდის} fiilinde kamera nerededir?|aşağıda, onu bekliyor|yukarıda, arkasından bakıyor;evin içinde;trende|bize doğru iniyor
+[test]
+esle|Duyguyu görüntüsüyle eşleştir.|{ეშინია}={კარს კეტავს};{ელოდება}={საათს უყურებს};{გაბრაზებულია}={ჩემოდანს ალაგებს};{ცივა}={პალტოს არ იხდის}||Göster
+sirala|“Kapı açık, içeri gir!”|{კარი ღიაა, შიგნით შემოდი!}|{შედი}|bize doğru: {შემო-}
+sec|{ის პალტო___ იხდის.}|{ს}|{მ};{ში};{თ}|çıkarılan
+
+@ 2
+tablo: Sayfadan kareye|Kitapta;Filmde|iç titreme;{ხელი კანკალებს}|uzun bekleyiş;{ჩაი გაცივდა}|geçen yıllar;{პატარა ფეხსაცმელი, დიდი ფეხსაცმელი}
+tablo: Üç işlem, üç soru|Soru;Örnek yanıt|{რა ამოიღო?};mektubun metnini|{რა დაამატა?};yağmuru|{რა თარგმნა?};korkuyu ele
+anlat: Aynı an, iki dil. Önce kitabın tek cümlesi, sonra filmin üç hareketi (bu ders için yazıldı):
+oku: წიგნში: ოცი წელი მას ელოდა და ოცი წელი ეშინოდა, რომ ვერ იცნობდა. = Kitapta: Yirmi yıl onu bekledi ve yirmi yıl onu tanıyamamaktan korktu.
+oku: ფილმში: ბაქანი. მატარებელი ჩერდება. = Filmde: Peron. Tren duruyor.
+oku: ქალი ჩანთიდან სურათს იღებს. უყურებს. ხალხს უყურებს. ისევ სურათს. = Kadın çantasından bir resim çıkarıyor. Bakıyor. İnsanlara bakıyor. Yine resme.
+oku: სურათზე ხუთი წლის ბიჭია. = Resimde beş yaşında bir oğlan var.
+oku: მის უკან ახალგაზრდა კაცი დგას და ქუდს იხდის. = Arkasında genç bir adam duruyor ve şapkasını çıkarıyor.
+anlat: “Yirmi yıl” filmde hiç söylenmez: Resimdeki beş yaş ile arkadaki genç adam arasındaki boşluktan hesaplanır. Seyirci sayı saymayı sever, hele yüreğiyle.
+yanlis: {ფილმი წიგნზე უფრო კარგია.}|{ფილმი წიგნზე უკეთესია.}|düzensiz: {უკეთესი}
+yanlis: {ეს ფილმი რომანის მიხედვით არის გადაღებულია.}|{ეს ფილმი რომანის მიხედვით არის გადაღებული.}|bir {არის} yeter
+soz: ბაქანი = peron
+soz: ამოიღო = çıkardı
+soz: დაამატა = ekledi
+soz: კანკალებს = titriyor
+soz: მიხედვით = -e göre, -den yola çıkarak
+soz: უკეთესი = daha iyi
+soz: გადაღებული = çekilmiş (film)
+orn: ეს ფილმი რომანის მიხედვით არის გადაღებული. = Bu film romandan yola çıkılarak çekilmiş.
+orn: შენი იდეა უკეთესია. = Senin düşüncen daha iyi.
+orn: ხელები სიცივისგან უკანკალებს. = Elleri soğuktan titriyor.
+[dene]
+sec|Seyirci yirmi yılı nereden anlar?|Resimdeki çocuk ile arkadaki genç adamdan|Kadının sözlerinden;Trenin numarasından;Bir alt yazıdan|boşluğu hesaplar
+sec|“Daha iyi” hangisidir?|{უკეთესი}|{უფრო კარგიანი};{კარგესი};{უკარგესი}|düzensiz
+[test]
+sirala|“Senin düşüncen daha iyi.” (vurgulu: çok daha)|{შენი იდეა ბევრად უკეთესია.}|{უფრო}|{უკეთესი}
+esle|Kitaptakini filmdekiyle eşleştir.|korku={ხელი კანკალებს};bekleyiş={ჩაი გაცივდა};yıllar={დიდი ფეხსაცმელი};ayrılık={ცარიელი ბაქანი}||Çeviri
+sec|{ფილმი რომანის ___ არის გადაღებული.}|{მიხედვით}|{მიხედვა};{ხედვით};{მიხედავს}|-den yola çıkarak
+
+@ 3
+tablo: Kim ne yapar?|Kişi;İşi|{სცენარისტი};senaryoyu yazar|{ოპერატორი};kamerayı kullanır|{მსახიობი};rolü oynar|{მემონტაჟე};kareleri birleştirir
+tablo: Aynı yüz, başka anlam|Yanındaki kare;Okuduğumuz|{წვნიანი};açlık|{სათამაშო};sevgi|{ცარიელი სკამი};özlem
+anlat: Kurgu odası. En zor soru: Nereden kesmeli?
+kon: მემონტაჟე: სად გავჭრა? = Nereden keseyim?
+kon: რეჟისორი: სანამ ტირილს დაიწყებს. = Ağlamaya başlamadan önce.
+kon: მემონტაჟე: მაგრამ ძალიან კარგად ტირის! = Ama çok iyi ağlıyor!
+kon: რეჟისორი: მეტისმეტად კარგად. მაყურებელს აღარაფერს უტოვებს. = Fazlasıyla iyi. Seyirciye bir şey bırakmıyor.
+kon: მემონტაჟე: და მერე რა კადრი დავდო? = Peki sonra hangi kareyi koyayım?
+kon: რეჟისორი: ფანჯარა. = Pencere.
+kon: მემონტაჟე: ცარიელი? = Boş mu?
+kon: რეჟისორი: ცარიელი. იქ ყველა თავისას დაინახავს. = Boş. Orada herkes kendininkini görecek.
+anlat: Kurguda en güçlü kare çoğu kez en boş olandır. Seyirci boşluğu kendi yaşamıyla doldurur; bu yüzden aynı filmden herkes başka bir filmle çıkar.
+yanlis: {ოპერატორი კამერა უჭირავს.}|{ოპერატორს კამერა უჭირავს.}|tutan {-ს}
+yanlis: {ფილმი რეჟისორი გადაიღო.}|{ფილმი რეჟისორმა გადაიღო.}|yapan {-მა}
+soz: სცენარისტი = senaryo yazarı
+soz: ოპერატორი = kameraman, görüntü yönetmeni
+soz: მემონტაჟე = kurgucu
+soz: ცარიელი = boş
+soz: უჭირავს = (elinde) tutuyor
+soz: ტირილი = ağlama
+soz: თავისას = kendininkini
+soz: მეტისმეტად = fazlasıyla
+orn: ჭიქა ცარიელია. = Bardak boş.
+orn: ბავშვს ხელში ბურთი უჭირავს. = Çocuk elinde top tutuyor.
+orn: ეს მეტისმეტად ძვირია. = Bu fazlasıyla pahalı.
+[dene]
+sec|Yönetmen ağlama sahnesini neden kestirir?|Seyirciye de iş kalsın diye|Oyuncu kötü ağladığı için;Film uzadığı için;Işık yetmediği için|{უტოვებს}
+sec|Kurgucunun Gürcücesi|{მემონტაჟე}|{ოპერატორი};{მაყურებელი};{სცენარისტი}|{მონტაჟი}
+[test]
+esle|Kişiyi işiyle eşleştir.|{სცენარისტი}=yazar;{ოპერატორი}=çeker;{მსახიობი}=oynar;{მემონტაჟე}=birleştirir||Film ekibi
+sirala|“Çocuk elinde kırmızı bir top tutuyor.”|{ბავშვს ხელში წითელი ბურთი უჭირავს.}|{ბავშვი}|tutan {-ს}
+dinle|{ჭიქა ცარიელია.}|Bardak boş.|Bardak dolu.;Bardak kırık.;Bardak nerede?|{ცარიელი}
+
+@ 4
+tablo: Bitmiş işin sahibi|Kalıp;Türkçe|{წიგნი წაკითხული მაქვს.};Kitabı okumuşum.|{ფილმი ნანახი მაქვს.};Filmi görmüşüm.|{წერილი დაწერილი მაქვს.};Mektup yazılı, hazır.
+tablo: Sonu ele verme!|Ele verir;Merak bırakır|{ბოლოს ის ბრუნდება!};{ბოლომდე უყურე.}|{წერილი ცარიელია!};{წერილს დააკვირდი.}
+anlat: Gişede alışılmadık bir istek. Herkes sürpriz ister sanırız:
+kon: მოლარე: გამარჯობა. რომელ ფილმზე? = Merhaba. Hangi filme?
+kon: ბებია: იმაზე, რომელიც კარგად მთავრდება. = İyi biten filme.
+kon: მოლარე: ვერ გეტყვით, ქალბატონო. სიურპრიზი გაფუჭდება. = Söyleyemem hanımefendi. Sürpriz bozulur.
+kon: ბებია: შვილო, ოთხმოცი წლის ვარ. სიურპრიზი აღარ მინდა. = Yavrum, seksen yaşındayım. Artık sürpriz istemiyorum.
+kon: მოლარე: ... კარგი. მეორე დარბაზი. = ... Peki. İkinci salon.
+kon: ბებია: და ბოლოს ყველა ერთად არის? = Sonunda herkes bir arada mı?
+kon: მოლარე: ყველა. ძაღლიც. = Herkes. Köpek de.
+kon: ბებია: მაშინ ორი ბილეთი. თქვენც წამოდით. = O zaman iki bilet. Siz de gelin.
+anlat: Ninenin iki bileti konuşmanın son karesidir: “Herkes bir arada” yalnız filmde kalmasın ister. {იმაზე, რომელიც …} (… olana) kalıbını da kulağına yerleştir.
+yanlis: {წიგნი წაკითხული ვარ.}|{წიგნი წაკითხული მაქვს.}|iş bende: {მაქვს}
+yanlis: {რომელი ფილმზე?}|{რომელ ფილმზე?}|sıfat gibi uyar
+soz: მოლარე = kasiyer, gişe görevlisi
+soz: დარბაზი = salon
+soz: სიურპრიზი = sürpriz
+soz: ნანახი = görülmüş
+soz: ბოლომდე = sonuna dek
+soz: მთავრდება = bitiyor
+soz: დააკვირდი = dikkatle bak
+orn: ეს ფილმი უკვე ნანახი მაქვს. = Bu filmi görmüştüm.
+orn: ფილმი როდის მთავრდება? = Film ne zaman bitiyor?
+orn: დარბაზი სავსეა. = Salon dolu.
+[dene]
+sec|Nine neden iki bilet alır?|Görevli de gelsin diye|İki film izlemek için;Köpeği için;Yanlışlıkla|{თქვენც წამოდით}
+sec|“Bu filmi görmüştüm (iş bitmiş).”|{ეს ფილმი ნანახი მაქვს.}|{ეს ფილმი ნანახი ვარ.};{ამ ფილმს ნანახი აქვს.};{ეს ფილმი ვნახავ.}|{მაქვს}
+[test]
+sirala|“Film ne zaman bitiyor?” (bu film)|{ეს ფილმი როდის მთავრდება?}|{სად}|{როდის}
+esle|Eylemi hazır biçimiyle eşleştir.|{კითხვა}={წაკითხული};{ნახვა}={ნანახი};{წერა}={დაწერილი};{გადაღება}={გადაღებული}||Bitmiş iş
+sec|{___ ფილმზე მიდიხარ?}|{რომელ}|{რომელი};{რომელმა};{რომელს}|uyum
+
+@ 5
+tablo: Kim ne dedirtti?|Seslendiren;Söz|{მეთევზე ამირანი};{წყალი ცივია}|{მკერავი თამარი};{ეს კაბა ჩემი დისაა}|{ფოსტალიონი ვასო};{თქვენ წერილი გაქვთ}|{ბებია სოფიო};{მოდი}
+tablo: Beliren ve sönen|Fiil;Türkçe|{ჩნდება};beliriyor|{ანათებს};ışık veriyor|{ქრება};sönüyor
+anlat: Üçüncü hafta film de yok. Öykünün devamı, yine şimdiki zamanla (bu ders için yazıldı):
+oku: მესამე კვირას კინომექანიკოსი ხელცარიელი მოდის. ფილმი დაიკარგა. = Üçüncü hafta makinist eli boş geliyor. Film kaybolmuş.
+oku: სოფელი მაინც ზის. ზეწარი კიდია. აპარატი ანათებს. = Köy yine de oturuyor. Çarşaf asılı. Aygıt ışık veriyor.
+oku: ერთი ბავშვი დგება და სინათლეში ხელს სწევს. ეკრანზე ჩიტი მიფრინავს. = Bir çocuk kalkıyor ve ışığa elini kaldırıyor. Perdede bir kuş uçuyor.
+oku: მეთევზე ხელებით ნავს აკეთებს, მკერავი – სახლს. = Balıkçı elleriyle bir kayık yapıyor, terzi bir ev.
+oku: ბებია სოფიო ნელა დგება, ეკრანთან მიდის და თავის ჩრდილს უყურებს. = Sopio Nine yavaşça kalkıyor, perdeye gidiyor ve kendi gölgesine bakıyor.
+oku: მის გვერდით მეორე ჩრდილი ჩნდება. კინომექანიკოსის. = Yanında ikinci bir gölge beliriyor. Makinistin.
+oku: „აქ ვარ,“ ამბობს ის. აპარატი თავისით მუშაობს. = “Buradayım,” diyor. Aygıt kendi kendine çalışıyor.
+anlat: İlk akşam ses, ikinci hafta istek, üçüncüde film yitti; köy her eksiği bir oyuna çevirdi. Sopio Nineʼnin iki hafta önceki tek sözcüğü {მოდი} ise yanıtını buldu: {აქ ვარ}.
+yanlis: {ეკრანში ჩიტი მიფრინავს.}|{ეკრანზე ჩიტი მიფრინავს.}|yüzeyde: {-ზე}
+yanlis: {ის უყურებს თავისი ჩრდილი.}|{ის თავის ჩრდილს უყურებს.}|bakılan {-ს}
+soz: ხელცარიელი = eli boş
+soz: დაიკარგა = kayboldu
+soz: ანათებს = ışık veriyor
+soz: მიფრინავს = uçuyor (öteye)
+soz: სწევს = kaldırıyor
+soz: გვერდით = yanında
+soz: თავისით = kendi kendine
+soz: ნელა = yavaşça
+orn: კარი თავისით გაიღო. = Kapı kendi kendine açıldı.
+orn: ჩემ გვერდით დაჯექი. = Yanıma otur.
+orn: ჩიტი ზღვისკენ მიფრინავს. = Kuş denize doğru uçuyor.
+[dene]
+sec|{აქ ვარ} hangi söze yanıttır?|{მოდი}|{წყალი ცივია};{ხმა გამორთე};{წადით სახლში}|Sopio Nine
+sec|Film kaybolunca köy ne yapar?|El gölgeleriyle kendi filmini kurar.|Evine döner.;Makinisti kovar.;Yeni film ister.|{ჩრდილი}
+[test]
+sirala|“Kapı kendi kendine açıldı.” (birden)|{უცებ კარი თავისით გაიღო.}|{თვითონს}|{თავისით}
+esle|Kişiyi sözüyle eşleştir.|{მეთევზე}={წყალი ცივია};{მკერავი}={კაბა ჩემი დისაა};{ფოსტალიონი}={წერილი გაქვთ};{ბებია}={მოდი}||Kendi mesleğinden
+sec|“Yanıma otur.”|{ჩემ გვერდით დაჯექი.}|{ჩემი გვერდი დაჯექი.};{მე გვერდით დაჯექი.};{ჩემთვის დაჯექი.}|{ჩემ გვერდით}
+
+@ 6
+tablo: Üç uyarlama|Film;Yıl;Kaynak|{„ვედრება“};1967;Vajaʼnın şiirleri|{„დიდოსტატის მარჯვენა“};1969;Gamsahurdiaʼnın romanı|{„სამანიშვილის დედინაცვალი“};1977;Kldiaşviliʼnin öyküsü
+tablo: Şairin yolculuğu, 1912|Soru;Yanıt|{ვინ?};{აკაკი წერეთელი}|{სად?};{რაჭა-ლეჩხუმი}|{ვინ გადაიღო?};{ვასილ ამაშუკელი}
+kultur: Gürcü sineması bir şairle yürümeye başladı! 1912 yazında Vasil Amaşukeli, yaşlı şair Akaki Tsereteliʼnin Raça-Leçhum dağlarına yaptığı yolculuğa kamerasıyla katıldı; köylerin onu nasıl karşıladığını çekti. İlk uzun Gürcü belgeseli sayılan film o sonbahar Kutaisiʼde gösterildi. Salonda oturanlardan biri de Akakiʼnin kendisiydi: Şair, halkının sevgisini perdede izledi.
+anlat: O akşam salonda bir çocuk olsaydı ne sorardı? (Konuşma ve kişiler düşseldir, bu ders için yazıldı.)
+kon: ბავშვი: დედა, ის კაცი ეკრანზეა! = Anne, o adam perdede!
+kon: დედა: ვიცი. ჩუმად. = Biliyorum. Sessiz.
+kon: ბავშვი: მაგრამ აქაც ზის! მესამე რიგში! = Ama burada da oturuyor! Üçüncü sırada!
+kon: დედა: ესეც ის არის. = Bu da o.
+kon: ბავშვი: მაშ, ნამდვილი რომელია? = Peki gerçek olan hangisi?
+kon: დედა: ის, რომელიც ახველებს. = Öksüren.
+kon: ბავშვი: ეკრანზე რატომ არ ახველებს? = Perdede neden öksürmüyor?
+kon: დედა: ახველებს. ჩვენ არ გვესმის. = Öksürüyor. Biz duymuyoruz.
+anlat: Annenin son sözü sessiz filmin en kısa tanımıdır. Sayfa da öyledir: Yazar hep konuşur; duymak okura kalmıştır.
+yanlis: {ეს ფილმი აკაკი ეხება.}|{ეს ფილმი აკაკის ეხება.}|konu {-ს}
+yanlis: {ის ფილმი დარბაზში ნახა.}|{მან ფილმი დარბაზში ნახა.}|yapan: {მან}
+soz: მოგზაურობა = yolculuk, gezi
+soz: რიგი = sıra
+soz: პრემიერა = ilk gösterim
+soz: ახველებს = öksürüyor
+soz: გვესმის = duyuyoruz; anlıyoruz
+soz: მთა = dağ
+soz: ეხება = … ile ilgili
+orn: მესამე რიგში ვზივართ. = Üçüncü sırada oturuyoruz.
+orn: ეს წიგნი მთებს ეხება. = Bu kitap dağlarla ilgili.
+orn: კარგად გვესმის, გმადლობთ. = İyi duyuyoruz, teşekkürler.
+[dene]
+sec|1912 filminde kimin yolculuğu anlatılır?|Akaki Tsereteliʼnin|Vaja-Pşavelaʼnın;Abuladzeʼnin;Kldiaşviliʼnin|Raça-Leçhum
+sec|Anneye göre gerçek olan hangisidir?|öksüren|perdedeki;ayakta duran;gülen|{ახველებს}
+[test]
+sirala|“Bu kitap dağlarla ilgili.”|{ეს წიგნი მთებს ეხება.}|{მთები}|{ეხება} + {-ს}
+esle|Filmi kaynağıyla eşleştir.|{„ვედრება“}=Vaja-Pşavela;{„დიდოსტატის მარჯვენა“}=Gamsahurdia;{„სამანიშვილის დედინაცვალი“}=Kldiaşvili;1912 belgeseli=Akakiʼnin yolculuğu||Sayfadan perdeye
+dinle|{მესამე რიგში ვზივართ.}|Üçüncü sırada oturuyoruz.|Üç kişiyiz.;Üçüncü salondayız.;Sırada bekliyoruz.|{რიგი}
+
+@ 7|Konuşma|Tek sözcük, beş niyet
+anlat: Dublaj stüdyosu. Oyuncunun önünde tek sözcük var: {კარგი}. Anlamı yazı değil ses verir. Önce dinle, sonra her birini kendin söyle (bu ders için yazıldı):
+kon: რეჟისორი: დღეს ერთი სიტყვა გაქვს: კარგი. = Bugün tek sözcüğün var: peki.
+kon: მსახიობი: კარგი. = Peki.
+kon: რეჟისორი: ეს თანხმობაა. ახლა გაბრაზებული. = Bu onay. Şimdi kızgın.
+kon: მსახიობი: კარგი! = İyi!
+kon: რეჟისორი: ახლა დაღლილი. = Şimdi yorgun.
+kon: მსახიობი: კარგი ... = Peki ...
+kon: რეჟისორი: ახლა გაკვირვებული. = Şimdi şaşkın.
+kon: მსახიობი: კარგი? = İyi mi?
+kon: რეჟისორი: ახლა კი ისე, თითქოს სამუდამოდ ემშვიდობები. = Şimdi de sonsuza dek vedalaşıyormuş gibi.
+kon: მსახიობი: ... კარგი. = ... Peki.
+kon: რეჟისორი: სწორედ ეს. ჩაწერე! = İşte bu. Kaydet!
+kon: მსახიობი: და ფილმში რომელი იქნება? = Peki filmde hangisi olacak?
+kon: რეჟისორი: პირველი. დანარჩენი თვალებში უნდა ჩანდეს. = Birincisi. Gerisi gözlerinde görünmeli.
+soz: თანხმობა = onay, rıza
+soz: გაბრაზებული = kızgın
+soz: დაღლილი = yorgun
+soz: გაკვირვებული = şaşkın
+soz: სამუდამოდ = sonsuza dek
+soz: ემშვიდობები = vedalaşıyorsun
+soz: დანარჩენი = gerisi, geri kalan
+soz: ინტონაცია = tonlama
+tablo: Beş niyet|Niyet;Yazılışı|onay;{კარგი.}|öfke;{კარგი!}|yorgunluk;{კარგი ...}|şaşma;{კარგი?}|veda;{... კარგი.}
+tablo: Çekim sözleri|Söz;Ne zaman?|{სიჩუმე!};çekimden önce|{დავიწყეთ!};başlarken|{სტოპ!};bitince|{კიდევ ერთხელ!};yinelemek için
+anlat: Gürcücede soru çoğu kez yalnız tonla kurulduğu için {კარგი.} ile {კარგი?} arasındaki tek fark sesindir. Noktalama burada bir ses yönergesidir.
+yanlis: {მე დაღლილი.}|{მე დაღლილი ვარ.}|{ვარ} gerekir
+yanlis: {ერთხელ კიდევაც!}|{კიდევ ერთხელ!}|kalıp
+orn: კიდევ ერთხელ, თუ შეიძლება. = Bir kez daha lütfen.
+orn: დღეს ძალიან დაღლილი ვარ. = Bugün çok yorgunum.
+orn: დანარჩენი ხვალ მოგიყვები. = Gerisini yarın anlatacağım.
+anlat: Konuşma görevi: {არაფერი} (hiçbir şey) sözcüğünü beş niyetle sesli kaydet: gerçek, kırgın, gizleyen, şakacı, korkmuş. Karışık sırada birine dinlet; kaçını bildi? Sonra iki kişilik, yalnız {კი} ve {არა}dan oluşan on satırlık bir sahne oyna.
+[dene]
+sec|Yönetmen sonunda neden birinci {კარგი}ʼyi seçer?|Duygu gözlerde görünsün, ses sade kalsın diye|Öbürleri kötü olduğu için;Oyuncu yorulduğu için;Kayıt bozulduğu için|{თვალებში}
+sec|{კარგი?} hangi niyeti taşır?|şaşma, soru|öfke;veda;onay|yükselen ton
+yaz|“Yorgun” sözcüğünü Gürcüce yaz.|{დაღლილი}||{დაღლ-ილი}
+sirala|“Bugün çok yorgunum.”|{დღეს ძალიან დაღლილი ვარ.}|{მაქვს}|{ვარ}
+dinle|{კიდევ ერთხელ, თუ შეიძლება.}|Bir kez daha lütfen.|Bir kez yeter.;Bir tane daha verin.;Bir daha olmasın.|{კიდევ ერთხელ}
+[test]
+esle|Niyeti yazılışıyla eşleştir.|onay={კარგი.};öfke={კარგი!};şaşma={კარგი?};yorgunluk={კარგი ...}||Tek sözcük
+sec|Çekim biterken ne denir?|{სტოპ!}|{სიჩუმე!};{დავიწყეთ!};{გმადლობთ!}|bitiş
+sirala|“Gerisini yarın anlatacağım.” (sana)|{დანარჩენი ხვალ მოგიყვები.}|{მომიყვები}|sana: {მო-გ-}
+yaz|“Şaşkın” sözcüğünü Gürcüce yaz.|{გაკვირვებული}||{გაკვირვ-ებული}
+sec|{სამუდამოდ} ne demektir?|sonsuza dek|bir kez daha;hemen;kimi zaman|veda
+dinle|{დანარჩენი თვალებში უნდა ჩანდეს.}|Gerisi gözlerde görünmeli.|Gözlerin çok güzel.;Gerisini görmedim.;Gözlerini kapatmalısın.|{დანარჩენი}
+sec|{მე გაბრაზებული ___.}|{ვარ}|{მაქვს};{არის};{ხარ}|ben
+sec|Yazıda tonlamayı en çok ne taşır?|noktalama|sözcük sayısı;büyük harf;sayfa numarası|{. ! ? ...}
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özetteki sözlerden üçünü seç ve onları hiç duygu adı kullanmadan beş satırlık bir sahneye yerleştir.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Kapı açık;{კარი ღიაა}|Daha iyi;{უკეთესია}|Görmüştüm (bitti);{ნანახი მაქვს}|Kendi kendine;{თავისით}|… ile ilgili;{... ეხება}|Bir kez daha;{კიდევ ერთხელ}|Yanıma otur;{ჩემ გვერდით დაჯექი}
+anlat: Çeviri tuzağı: “Bakmak” Gürcücede birkaç fiildir. Uzun uzun seyretmek {უყურებს}, bir an göz atmak {შეხედა}. Çocuğa ya da hastaya bakmak bambaşka: {უვლის}. “Bak!” derken {შეხედე!}, “sözlüğe bak” derken {ლექსიკონში ნახე}. Yanlış fiil, sevecen nineyi televizyon izleyen birine çevirir!
+yanlis: “Nine bebeğe bakıyor.” (büyütüyor) = {ბებია ბავშვს უყურებს.}|“Nine bebeğe bakıyor.” (büyütüyor) = {ბებია ბავშვს უვლის.}|bakım
+orn: შეხედე, რა ლამაზი ცაა! = Bak, ne güzel bir gökyüzü!
+orn: დედა ავადმყოფ ბებიას უვლის. = Annem hasta nineme bakıyor.
+orn: ეს სიტყვა ლექსიკონში ნახე. = Bu sözcüğe sözlükte bak.
+soz: შეხედე = bak (bir an)
+soz: უყურე = izle, seyret
+soz: უვლის = bakıyor (bakım)
+soz: ავადმყოფი = hasta
+oku: კაცი უკანა პლანზე = Arka plandaki adam
+oku: ზურაბი ორმოც ფილმში თამაშობდა და ერთი სიტყვაც არ უთქვამს. = Zurab kırk filmde oynadı ve tek sözcük bile söylemedi.
+oku: ის ქუჩაში მიდიოდა, ბაზარში ვაშლს ყიდულობდა, მატარებელს უცდიდა. = Sokakta yürür, pazarda elma alır, tren beklerdi.
+oku: სახლში ამაყად ამბობდა: „დღეს ქოლგა მეჭირა.“ = Evde gururla söylerdi: “Bugün şemsiye tuttum.”
+oku: შვილიშვილმა ყველა ფილმი ნახა და რვეულში ჩაწერა: სად, რომელ წუთზე, რამდენი წამი. = Torunu bütün filmleri izledi ve deftere yazdı: nerede, hangi dakikada, kaç saniye.
+oku: მერე ეს კადრები ერთმანეთს შეაწება. = Sonra bu kareleri birbirine yapıştırdı.
+oku: საღამოს ოჯახი ეკრანთან დაჯდა. სულ თერთმეტი წუთი. = Akşam aile perdenin karşısına oturdu. Toplam on bir dakika.
+oku: ახალგაზრდა კაცი ქუჩაში მიდის. ვაშლს ყიდულობს. თმა უთეთრდება. მატარებელს უცდის. ქოლგა უჭირავს. = Genç bir adam sokakta yürüyor. Elma alıyor. Saçı ağarıyor. Tren bekliyor. Şemsiye tutuyor.
+oku: „შეხედე,“ თქვა ზურაბმა ჩუმად. „მთელი ცხოვრება სადღაც მივდიოდი.“ = “Bak,” dedi Zurab sessizce. “Bütün ömrümce bir yere gidiyormuşum.”
+soz: უკანა პლანი = arka plan
+soz: ამაყად = gururla
+soz: წამი = saniye
+soz: შეაწება = yapıştırdı
+soz: უთეთრდება = (saçı) ağarıyor
+soz: უცდის = bekliyor
+soz: სადღაც = bir yere, bir yerde
+soz: ცხოვრება = yaşam
+anlat: Kurgunun gücü: Kırk filmin arka planından bir ön plan çıkar. {თმა უთეთრდება} cümlesi kırk yılı üç saniyeye sığdırır; hiçbir yönetmen bunu planlamadı.
+anlat: Yazma görevi: Hiç konuşmayan birinin bir gününü on kareyle yaz. Her kare tek Gürcüce cümle, şimdiki zaman, yalnız görünen iş. Son karede tek bir söz söylesin.
+[dene]
+sec|Torun ne yaptı?|Dedesinin karelerini birleştirip bir film kurdu.|Dedesine rol buldu.;Yeni bir film çekti.;Filmleri sattı.|{შეაწება}
+sec|“Annem hasta nineme bakıyor.”|{დედა ავადმყოფ ბებიას უვლის.}|{დედა ავადმყოფ ბებიას უყურებს.};{დედა ბებიას ეძებს.};{დედამ ბებიას შეხედა.}|bakım
+sirala|“Bak, ne güzel bir gökyüzü!”|{შეხედე, რა ლამაზი ცაა!}|{უვლის}|{შეხედე}
+yaz|“Saniye” sözcüğünü Gürcüce yaz.|{წამი}||{წამ-ი}
+dinle|{ეს სიტყვა ლექსიკონში ნახე.}|Bu sözcüğe sözlükte bak.|Bu sözcük sözlükte yok.;Bu sözlük benim.;Bu sözcüğü söyle.|{ლექსიკონი}
+[test]
+esle|“Bakmak”ı eşleştir.|seyretmek={უყურებს};göz atmak={შეხედა};bakım={უვლის};sözlüğe bakmak={ნახე}||Dört bakış
+sec|Zurabʼın son sözü neyi fark ettirir?|Küçük rollerin toplamı bir yaşam olmuştur.|Tren kaçmıştır.;Elma pahalıdır.;Filmler kötüdür.|{მთელი ცხოვრება}
+sirala|“Tren bekliyor ve şemsiye tutuyor.”|{მატარებელს უცდის და ქოლგა უჭირავს.}|{მატარებელი}|{უცდის} + {-ს}
+sec|{თმა უთეთრდება} filmde neyi anlatır?|yılların geçişini|karın yağışını;ışığın yanışını;şapkanın rengini|kurgu
+dinle|{მთელი ცხოვრება სადღაც მივდიოდი.}|Bütün ömrümce bir yere gidiyordum.|Bütün gün evde oturdum.;Her yıl geziye çıkarım.;Yaşam çok kısa.|{სადღაც}
+yaz|“Yaşam” sözcüğünü Gürcüce yaz.|{ცხოვრება}||{ცხოვრ-ება}
+sec|Zurab eve gelince neden gururludur?|Küçük işini de önemser.|Çok para kazandığı için;Başrol oynadığı için;Şemsiye aldığı için|{ამაყად}
+sec|{ბებია ბავშვს ___.} (büyütüyor)|{უვლის}|{შეხედა};{ნახე};{უცდის}|bakım
+
+@@
+sec|{ეს ფილმი უკვე ნანახი ___.}|{მაქვს}|{ვარ};{ხარ};{ვიყავი}|bende
+esle|Sözcüğü anlamıyla eşleştir.|{დარბაზი}=salon;{ბაქანი}=peron;{რიგი}=sıra;{წამი}=saniye||Yeni sözler
+sirala|“Yanıma otur ve izle.”|{ჩემ გვერდით დაჯექი და უყურე.}|{ჩემი}|{ჩემ გვერდით}
+dinle|{ჩემოდანი უკვე მზად არის.}|Bavul hazır bile.|Bavul kayboldu.;Bavul çok ağır.;Bavulu kim aldı?|{მზად}
+sec|Akakiʼnin 1912ʼdeki yolculuğunu kim filme aldı?|Vasil Amaşukeli|Tengiz Abuladze;Eldar Şengelaia;Vaja-Pşavela|ilk uzun belgesel

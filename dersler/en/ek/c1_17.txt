@@ -1,0 +1,289 @@
+@ 1
+tablo: Three marks, three waits|Mark;Picture|{comma};bir soluk|{semicolon};bir dalga|{full stop};kıyı
+tablo: Three ways to mend it|Sentence;Tool|{It rained. We stayed.};nokta|{It rained, so we stayed.};sonuç bağlacı|{Because it rained, we stayed.};neden bağlacı
+anlat: Rhona dedesinin alışveriş listesiyle manavda. Dedesi eskiden matbaacıymış; belli oluyor:
+kon: Grocer: What does this say? "Eggs; milk; the small onions, if he has them; hope." = Burada ne yazıyor? “Yumurta; süt; varsa küçük soğanlar; umut.”
+kon: Rhona: It's my grandfather's list. = Dedemin listesi.
+kon: Grocer: We're out of small onions. = Küçük soğan kalmadı.
+kon: Rhona: And hope? = Ya umut?
+kon: Grocer: Try the post office. = Postaneyi deneyin.
+kon: Rhona: He used to be a printer. He puts a semicolon in everything. = Eskiden matbaacıydı. Her şeye noktalı virgül koyar.
+kon: Grocer: What's wrong with a comma? = Virgülün nesi var?
+kon: Rhona: He says a comma is always in a hurry. = Virgülün hep acelesi var der.
+anlat: Dedenin listesi küçük bir dalga cümledir: üç yiyecek, bir dilek. Son noktalı virgülden sonra gelen {hope} listeyi bir anda şiire çevirir.
+yanlis: {The shop was shut, we went home.}|{The shop was shut; we went home.}|iki tam cümle
+yanlis: {We're out from onions.}|{We're out of onions.}|tükenmek: {out of}
+soz: comma = virgül
+soz: full stop = nokta
+soz: be out of = (bir şeyi) kalmamak, tükenmek
+soz: grocer = manav, bakkal
+soz: printer = matbaacı; yazıcı
+soz: onion = soğan
+soz: used to = eskiden … -di
+soz: post office = postane
+orn: We're out of milk. = Sütümüz kalmamış.
+orn: I used to live in Bath. = Eskiden Bathʼta yaşardım.
+orn: The rain stopped; the birds began. = Yağmur dindi; kuşlar başladı.
+[dene]
+sec|Listeyi şiire çeviren sözcük hangisidir?|{hope}|{eggs};{milk};{onions}|yenmeyen tek şey
+sec|“Sütümüz kalmamış.”|{We're out of milk.}|{We're out from milk.};{Milk is outside.};{We don't out milk.}|{out of}
+[test]
+esle|İşareti resmiyle eşleştir.|{comma}=soluk;{semicolon}=dalga;{full stop}=kıyı;{dash}=sıçrayış||Noktalama
+sirala|“Eskiden burada yaşardım.”|{I used to live here.}|{lived}|{used to} + yalın
+sec|İki tam cümleyi bağlaçsız hangisi birleştirir?|{semicolon}|{comma};{apostrophe};{hyphen}|{It was late; we left.}
+
+@ 2
+tablo: Doors into the past|Door;Where it leads|{a bell};okul|{the smell of bread};ninenin mutfağı|{wet wool};uzun bir tren yolculuğu
+tablo: Whose words are these?|Sentence;Voice|{He was late.};anlatıcı|{He was late, of course.};kişinin kendi içi|{"I'm late!"};yüksek sesle söylenen
+anlat: Asansörde on saniye. Kapıdaki saat iki kat sayar, içerideki kırk yıl (bu ders için yazıldı):
+oku: The doors closed. Third floor, please. = Kapılar kapandı. Üçüncü kat lütfen.
+oku: Somebody had been eating an orange; and he was seven again, under the table, at his aunt's wedding. = Biri portakal yemişti; ve o yine yedi yaşındaydı, masanın altında, halasının düğününde.
+oku: Shoes, shoes, a hundred shoes, all dancing; and one small hand, holding out a slice. = Ayakkabılar, ayakkabılar, yüz ayakkabı, hepsi dans ediyor; ve küçük bir el, bir dilim uzatıyor.
+oku: What had she been called? Helen. No. Hannah. It was the same backwards; she had been so proud of that. = Adı neydi? Helen. Hayır. Hannah. Tersten de aynıydı; bununla nasıl övünürdü.
+oku: Second floor, said the lift. = İkinci kat, dedi asansör.
+anlat: Geçiş kapısı kokudur. Geri dönüşü asansörün sesi yapar. {What had she been called?} tırnaksız sorudur: Kimse sormadı, zihin sordu.
+yanlis: {He remembered to eat oranges under the table.}|{He remembered eating oranges under the table.}|geçmiş anı: {-ing}
+yanlis: {What she had been called?}|{What had she been called?}|soru sırası
+soz: lift = asansör
+soz: floor = kat; döşeme
+soz: hold out = uzatmak
+soz: slice = dilim
+soz: wedding = düğün
+soz: backwards = tersten; geriye doğru
+soz: wool = yün
+orn: The lift is out of order. = Asansör bozuk.
+orn: Would you like a slice of cake? = Bir dilim kek ister misin?
+orn: Say the alphabet backwards. = Alfabeyi tersten söyle.
+[dene]
+sec|Adamı geçmişe götüren kapı hangisidir?|portakal kokusu|asansörün sesi;bir ayakkabı;bir zil|koku
+sec|“Hannah” adında özel olan nedir?|Tersten de aynı okunur.|Çok uzundur.;Çiçek adıdır.;Yalnız bir hecedir.|{the same backwards}
+[test]
+esle|Cümleyi sesiyle eşleştir.|{She was tired.}=anlatıcı;{She was tired, naturally.}=iç ses;{"I'm tired!"}=yüksek ses;{Was she tired?}=soru||Kim konuşuyor?
+sirala|“Bir dilim kek ister misin?”|{Would you like a slice of cake?}|{piece}|{a slice of}
+sec|{I remember ___ here as a child.} (oynadığımı)|{playing}|{to play};{play};{played}|anı: {-ing}
+
+@ 3
+tablo: Small moves in town|Word;Picture|{stroll};acelesiz yürüyüş|{cross};karşı kaldırıma geçiş|{queue};sırada bekleyiş|{nod};başla selam
+tablo: Opposites of a moment|Word;Opposite|{fleeting};{lasting}|{ordinary};{rare}|{crowded};{empty}
+anlat: Park kapanıyor. Bayan Adair bankta; bekçinin elinde anahtarlar. Bütün mesele tek sözcükte:
+kon: Keeper: We're closing, madam. = Kapatıyoruz hanımefendi.
+kon: Mrs Adair: I'm not staying. I'm lingering. = Kalmıyorum. Oyalanıyorum.
+kon: Keeper: What's the difference? = Farkı ne?
+kon: Mrs Adair: When you stay, you've decided. = Kalıyorsan karar vermişsindir.
+kon: Keeper: And when you linger? = Ya oyalanıyorsan?
+kon: Mrs Adair: The bench decides. = Bank karar verir.
+kon: Keeper: The bench closes at six. = Bank altıda kapanıyor.
+kon: Mrs Adair: Then it has five more minutes to think. = O zaman düşünmek için beş dakikası daha var.
+anlat: Bekçi yetkiyi, Bayan Adair sözcüğü kullanır. {The bench closes at six} ile bekçi oyuna katılmış olur; kavga orada biter.
+yanlis: {Please wait me.}|{Please wait for me.}|{wait for}
+yanlis: {five more minute}|{five more minutes}|çoğul
+soz: bench = bank (oturulan)
+soz: difference = fark
+soz: decide = karar vermek
+soz: queue = sıra, kuyruk
+soz: nod = başıyla onaylamak, selamlamak
+soz: rare = ender
+soz: lasting = kalıcı
+orn: Wait for me at the gate. = Beni kapıda bekle.
+orn: What's the difference between them? = Aralarındaki fark ne?
+orn: There's a long queue outside. = Dışarıda uzun bir sıra var.
+[dene]
+sec|{linger} ile {stay} farkı nedir?|{linger}: karar vermeden oyalanmak|{linger}: hızla gitmek;{linger}: oturmak;Fark yoktur.|{The bench decides}
+sec|{fleeting} sözcüğünün karşıtı|{lasting}|{ordinary};{crowded};{late}|kalıcı
+[test]
+sirala|“Beni kapıda bekle.”|{Wait for me at the gate.}|{to}|{wait for}
+esle|Hareketi resmiyle eşleştir.|{stroll}=acelesiz yürüyüş;{nod}=başla selam;{queue}=sırada bekleyiş;{cross}=karşıya geçiş||Kentte
+dinle|{There's a long queue outside.}|Dışarıda uzun bir sıra var.|Dışarısı çok soğuk.;Dışarıda uzun bir yol var.;Sıra bize geldi.|{queue}
+
+@ 4
+tablo: Questions that open a day|Question;Sense|{What was the first sound?};kulak|{What did you touch?};el|{Who did something for you?};yürek
+tablo: How long?|Phrase;Meaning|{since five o'clock};başlangıç noktası|{for thirty years};süre|{all my life};bütünü
+anlat: Ertesi sabah, saat beş. Aled mutfağa iniyor:
+kon: Aled: Dad, you can drop the spoon. = Baba, kaşığı düşürebilirsin.
+kon: Father: You're up! = Kalkmışsın!
+kon: Aled: I've been awake since half past four. I set my alarm. = Dört buçuktan beri uyanığım. Saati kurdum.
+kon: Father: What for? = Ne için?
+kon: Aled: To hear you being quiet. = Senin sessiz oluşunu duymak için.
+kon: Father: ... Tea? = ... Çay?
+kon: Aled: Please. And stir it as loudly as you like. = Lütfen. İstediğin kadar da gürültülü karıştır.
+kon: Father: I don't know how any more. = Artık nasıl yapılır bilmiyorum.
+anlat: “Teşekkür ederim” hiç söylenmez. Saat kurmak onun yerine geçer; çay da yanıtın. Babanın son cümlesi yılların sessizliğini tek satırda sayar.
+yanlis: {He does this since years.}|{He has been doing this for years.}|süre: {for}
+yanlis: {I'm awake since five.}|{I've been awake since five.}|geçmişten bugüne
+soz: drop = düşürmek
+soz: awake = uyanık
+soz: alarm = çalar saat, alarm
+soz: stir = karıştırmak
+soz: loudly = gürültüyle, yüksek sesle
+soz: any more = artık (olumsuzda)
+soz: touch = dokunmak
+orn: Set the alarm for six. = Alarmı altıya kur.
+orn: Stir the soup, please. = Çorbayı karıştır lütfen.
+orn: He doesn't live here any more. = Artık burada yaşamıyor.
+[dene]
+sec|Aled neden erken kalktı?|Babasının sessizliğini duymak için|İşe gitmek için;Çay yapmak için;Uyuyamadığı için|{being quiet}
+sec|{I've lived here ___ 2010.}|{since}|{for};{from};{at}|başlangıç
+[test]
+sirala|“Beşten beri uyanığım.”|{I have been awake since five.}|{for}|{since}
+esle|Sözü anlamıyla eşleştir.|{since Monday}=pazartesiden beri;{for a week}=bir haftadır;{all my life}=ömrümce;{any more}=artık||Süre
+dinle|{He doesn't live here any more.}|Artık burada yaşamıyor.|Hiç burada yaşamadı.;Buraya bir daha gelecek.;Burada daha çok kişi var.|{any more}
+
+@ 5
+tablo: Two clocks, one hour|The bank;Mrs Adair|{ten};{nine years old, and late}|{the quarter};{a boy at a gate}|{eleven};{An hour.}
+tablo: Quotation marks keep time|Words;When?|{"Can I help you, love?"};şimdi|{Are they for me?};elli yıl önce
+anlat: Aynı saat, tezgâhtaki kızın kafasının içinden. {where no one could see} diyordu öykü; pek de öyle değilmiş (bu ders için yazıldı):
+oku: Ten past ten, and her feet hurt already; it was the shoes; they were her sister's shoes. = Onu on geçiyordu ve ayakları şimdiden ağrıyordu; ayakkabılardandı; kız kardeşinin ayakkabılarıydı.
+oku: An old lady stopped and looked at the sweet peas as if they owed her something. = Yaşlı bir hanım durdu ve ıtırşahilere, kendisine borçluymuşlar gibi baktı.
+oku: "I am only looking," she said; they all said that; but this one looked. = “Yalnızca bakıyorum,” dedi; hepsi öyle derdi; ama bu bakıyordu.
+oku: At ten to eleven she came back and bought them after all. = On bire on kala geri geldi ve sonunda onları aldı.
+oku: And at the corner, when she thought nobody could see, she turned them upside down. = Ve köşede, kimse göremez sanırken, onları baş aşağı çevirdi.
+oku: Upside down! thought the girl; and for as long as it takes to laugh, her feet did not hurt at all. = Baş aşağı ha! diye düşündü kız; ve bir gülüş sürdüğü kadar, ayakları hiç ağrımadı.
+anlat: İki zihin, aynı çiçek. Bayan Adairʼin gizli hareketi bir yabancının sabahını hafifletir ve o bunu hiç bilmeyecektir. Bir kentin gizli ipleri böyle çekilir.
+yanlis: {Her feet hurts.}|{Her feet hurt.}|{feet} çoğul
+yanlis: {at ten before eleven}|{at ten to eleven}|kala: {to}
+soz: hurt = ağrımak, acıtmak
+soz: already = şimdiden, çoktan
+soz: owe = borçlu olmak
+soz: corner = köşe
+soz: feet = ayaklar
+soz: sister = kız kardeş
+soz: past = geçe (saat); geçmiş
+orn: My feet hurt. = Ayaklarım ağrıyor.
+orn: You owe me five pounds. = Bana beş sterlin borçlusun.
+orn: It's ten to eight already! = Sekize on var bile!
+[dene]
+sec|Kız neden bir an ağrısını unuttu?|Çiçeklerin baş aşağı çevrildiğini görüp güldüğü için|Yeni ayakkabı aldığı için;Tezgâh kapandığı için;Para kazandığı için|{to laugh}
+sec|{at ten to eleven}|on bire on kala|onu on bir geçe;on bire on geçe;on ile on bir arası|{to}: kala
+[test]
+sirala|“Bana beş sterlin borçlusun.”|{You owe me five pounds.}|{to}|{owe} + kişi + şey
+esle|Saati okunuşuyla eşleştir.|10.10={ten past ten};10.50={ten to eleven};10.30={half past ten};10.15={a quarter past ten}||Saatler
+sec|{Her feet ___ all day.}|{hurt}|{hurts};{is hurting};{has hurt it}|çoğul
+
+@ 6
+tablo: The novel on a postcard|Soru;Yanıt|Nerede?;Londra|Ne kadar sürer?;haziranda bir gün|Ne olur?;bir davet|İlk adı neydi?;{The Hours}
+tablo: From wide to narrow|Words;Size|{life};en geniş|{London};bir kent|{this moment of June};tek an
+kultur: Virginia Woolf yalnız yazmadı, dizdi de! 1917ʼde eşi Leonardʼla küçük bir el baskı makinesi aldılar ve onu Richmondʼdaki evlerinin yemek odasına, masanın üstüne kurdular. Virginia metal harfleri tek tek diziyor, Leonard kolu çeviriyordu. İlk kitapları “Two Stories” (İki Öykü) o yaz çıktı; ikisinden birer öykü. Elle dizilen her noktalı virgül, parmak ucunda soğuk bir metal parçasıydı.
+anlat: Bugün bir baskı atölyesinde Kit ilk satırını diziyor (konuşma bu ders için yazıldı):
+kon: Tutor: Read it in the mirror. = Aynada oku.
+kon: Kit: "My bog is asleep by the fire." = “Bataklığım ateşin yanında uyuyor.”
+kon: Tutor: Look at your first "d". = İlk “d”ne bak.
+kon: Kit: Oh. It's a "b". = Ah. “b” olmuş.
+kon: Tutor: In metal, every letter is back to front. = Metalde her harf terstir.
+kon: Kit: One small letter, and I've lost a dog. = Küçücük bir harf ve bir köpek yitirdim.
+kon: Tutor: Now you know why printers like short words. = Matbaacıların kısa sözcükleri neden sevdiğini artık biliyorsun.
+kon: Kit: And semicolons? = Ya noktalı virgülleri?
+kon: Tutor: Only if you mean them. = Yalnız gerçekten istiyorsan.
+yanlis: {The story takes place at June.}|{The story takes place in June.}|ay: {in}
+yanlis: {She set the letters by hands.}|{She set the letters by hand.}|kalıp: {by hand}
+soz: take place = geçmek, olmak
+soz: by hand = elle
+soz: mirror = ayna
+soz: bog = bataklık
+soz: back to front = ters yüz
+soz: mean = kastetmek, gerçekten istemek
+soz: fire = ateş
+orn: This scarf was made by hand. = Bu atkı elle yapıldı.
+orn: Your jumper is on back to front. = Kazağını ters giymişsin.
+orn: The meeting takes place in May. = Toplantı mayısta yapılıyor.
+[dene]
+sec|Woolfʼların baskı makinesi önce nerede duruyordu?|yemek odasındaki masada|bir okulda;bir gemide;bir müzede|Richmond, 1917
+sec|“dog” neden “bog” oldu?|“d” yerine “b” dizildi.|Köpek kaçtı.;Ayna kırıktı.;Sözcük uzundu.|ters harf
+[test]
+sirala|“Bu atkı elle yapıldı.”|{This scarf was made by hand.}|{hands}|{by hand}
+esle|Kişiyi işiyle eşleştir.|{Virginia}=harfleri dizer;{Leonard}=makineyi çalıştırır;{Kit}=“dog” yerine “bog” dizer;{Tutor}=aynayı gösterir||Baskı masası
+sec|{Mrs Dalloway takes place ___ a single day.}|{on}|{at};{to};{by}|gün: {on}
+
+@ 7|Konuşma|Say everything for one minute
+anlat: Bir yürüyüş oyunu: Bir kişi bir dakika boyunca gördüğünü ve aklına geleni hiç durmadan söyler, öteki yalnız soru sorar (bu ders için yazıldı):
+kon: Rhona: One minute. Say everything you notice. Don't stop. = Bir dakika. Fark ettiğin her şeyi söyle. Durma.
+kon: Aled: Er ... a red door. A dog. A man with a ladder. = Şey ... kırmızı bir kapı. Bir köpek. Merdivenli bir adam.
+kon: Rhona: That's a list. Where does the ladder take you? = Bu bir liste. Merdiven seni nereye götürüyor?
+kon: Aled: It reminds me of my uncle's apple tree. I was six. I climbed up and couldn't get down. = Bana amcamın elma ağacını anımsatıyor. Altı yaşındaydım. Çıktım, inemedim.
+kon: Rhona: Did he shout? = Bağırdı mı?
+kon: Aled: No. He climbed up and sat next to me. We ate apples till it got dark. = Hayır. Çıktı, yanıma oturdu. Hava kararana dek elma yedik.
+kon: Rhona: Time! = Süre doldu!
+kon: Aled: Already? Hang on. I'm still in the tree. = Şimdiden mi? Dur biraz. Hâlâ ağaçtayım.
+soz: ladder = (el) merdiveni
+soz: climb = tırmanmak
+soz: remind = anımsatmak
+soz: uncle = amca, dayı
+soz: shout = bağırmak
+soz: get dark = (hava) kararmak
+soz: hang on = bekle, dur biraz
+soz: anyway = neyse, her neyse
+tablo: From the street to the memory|Now;Then|{a ladder};{my uncle's apple tree}|{a red door};{the house we left}|{a dog};{the one who waited}
+tablo: Phrases for thinking aloud|Phrase;Türkçe|{That reminds me of ...};Bu bana … anımsatıyor.|{Where was I?};Nerede kalmıştım?|{Anyway, ...};Neyse, …|{Hang on a second.};Bir saniye dur.
+anlat: Rhona yalnız üç soru sorar ve hiç yorum yapmaz. Dinleyen “ne güzel” deseydi ağaçtan inilirdi. Bilinç akışını konuşturan şey, araya girmeyen sorudur.
+yanlis: {That remembers me my uncle.}|{That reminds me of my uncle.}|anımsatmak: {remind … of}
+yanlis: {We played till it made dark.}|{We played till it got dark.}|{get dark}
+orn: You remind me of my sister. = Bana kız kardeşimi anımsatıyorsun.
+orn: It gets dark early in winter. = Kışın hava erken kararır.
+orn: Sorry, where was I? = Pardon, nerede kalmıştım?
+anlat: Konuşma görevi: Sokağa ya da pencereye bakarak bir dakika hiç durmadan İngilizce konuş ve kaydet. En az bir geçiş kapısı aç ({That reminds me of …}), sonra {Anyway} ile bugüne dön. Dinle: Hangi cümlede sesin değişti?
+[dene]
+sec|Merdiven hangi anıya açılır?|elma ağacına|bir düğüne;bir okula;bir yangına|{reminds me of}
+sec|“Nerede kalmıştım?”|{Where was I?}|{Where I was?};{Where am I staying?};{Where did I stop there?}|kalıp
+yaz|“Merdiven” (el merdiveni) sözcüğünü İngilizce yaz.|{ladder}||iki {d}
+sirala|“Kışın hava erken kararır.”|{It gets dark early in winter.}|{makes}|{get dark}
+dinle|{You remind me of my sister.}|Bana kız kardeşimi anımsatıyorsun.|Kız kardeşimi tanıyor musun?;Kız kardeşin beni anımsıyor.;Kız kardeşime söyle.|{remind of}
+[test]
+esle|Sözü işiyle eşleştir.|{Anyway}=konuya dönmek;{Hang on}=süre istemek;{Where was I?}=ipi aramak;{That reminds me}=anıya geçmek||Sesli düşünmek
+sec|Amca ne yaptı?|Çıkıp yanına oturdu.|Merdiveni aldı.;Bağırdı.;Ağacı kesti.|{sat next to me}
+sirala|“Bana amcamı anımsatıyorsun.”|{You remind me of my uncle.}|{remember}|{remind of}
+dinle|{We ate apples till it got dark.}|Hava kararana dek elma yedik.|Karanlıkta elma topladık.;Elmalar karardı.;Elma yiyince eve döndük.|{till}
+yaz|“Bağırmak” sözcüğünü İngilizce yaz.|{shout}||{sh-out}
+sec|{Hang on a second!}|Bir saniye dur!|İkincisini as!;Hemen git!;İki kez dene!|beklemek
+sec|Rhona neden yorum yapmaz?|Akış kesilmesin diye|Öyküyü beğenmediği için;Acelesi olduğu için;Uyuduğu için|yalnız soru
+sec|{I'm still in the tree.} sözü neyi anlatır?|Zihni hâlâ anıdadır.|Aled gerçekten ağaçtadır.;Ağaç kesilmiştir.;Süre başlamamıştır.|içerideki saat
+
+@ 8|Çeviri|Ünite atölyesi
+anlat: Özetteki kalıplardan üçünü tek bir dalga cümlede noktalı virgüllerle bağla.
+tablo: Bu ünitede öğrendiklerim|Konu;Kalıp|Süt kalmamış;{We're out of milk}|Eskiden yaşardım;{I used to live}|Beni bekle;{Wait for me}|Beşten beri;{since five}|Artık (değil);{any more}|Bana … anımsatıyor;{It reminds me of ...}|Elle;{by hand}
+anlat: Çeviri tuzağı: “Geçmek” İngilizcede dağılır. Zaman geçer: {Time goes by.} Yoldan karşıya geçersin: {cross the road}. Dükkânın önünden geçersin: {walk past the shop}. Sınavı geçersin: {pass the exam}. Bir üzüntüyü atlatırsın: {get over it}. Bir de öykü bir kentte geçer: {It is set in London.}
+yanlis: “Yolu geçtik.” (karşıya) = {We passed the road.}|“Yolu geçtik.” (karşıya) = {We crossed the road.}|karşıya: {cross}
+orn: Time goes by so quickly. = Zaman ne çabuk geçiyor.
+orn: Look before you cross the road. = Yolun karşısına geçmeden önce bak.
+orn: I passed the exam! = Sınavı geçtim!
+soz: go by = (zaman) geçmek
+soz: cross the road = karşıya geçmek
+soz: pass an exam = sınavı geçmek
+soz: get over = atlatmak, üstesinden gelmek
+oku: Five minutes slow = Beş dakika geri
+oku: The clock at Little Marsh station was five minutes slow; everybody knew it; nobody said so. = Little Marsh istasyonunun saati beş dakika geriydi; herkes biliyordu; kimse söylemiyordu.
+oku: In June a young inspector came. He had a notebook; he had a ladder; he had the right time. = Haziranda genç bir müfettiş geldi. Defteri vardı; merdiveni vardı; doğru saati vardı.
+oku: "Who is responsible for this?" he asked. = “Bundan kim sorumlu?” diye sordu.
+oku: The stationmaster looked down the road. A woman was running, with a basket, with her hat in her hand. = İstasyon şefi yola baktı. Bir kadın koşuyordu; sepetiyle, şapkası elinde.
+oku: "She is," he said. "She has been late for the ten-fifteen for thirty years." = “O,” dedi. “Otuz yıldır on on beş trenine geç kalır.”
+oku: The inspector looked at the woman; at the clock; at the train, which was waiting, as it always did, for the clock. = Müfettiş kadına baktı; saate baktı; her zamanki gibi saati bekleyen trene baktı.
+oku: He put the ladder back. In his notebook he wrote: Clock correct. = Merdiveni yerine koydu. Defterine yazdı: Saat doğru.
+soz: slow = (saat) geri; yavaş
+soz: inspector = müfettiş
+soz: notebook = defter
+soz: responsible = sorumlu
+soz: stationmaster = istasyon şefi
+soz: basket = sepet
+soz: correct = doğru
+anlat: Üç noktalı virgüllü cümle, üç bakış. Sonuncuda müfettişin gözü kadından saate, saatten trene gider ve orada durur: Köy, saati değil kadını kurmuştur. {Clock correct} yalan mı? Hangi saate göre?
+anlat: Yazma görevi: Bir kasabada, herkesin bildiği ama kimsenin söylemediği küçük bir “yanlış”ı on–on iki İngilizce cümlede anlat. En az iki dalga cümle kur; sonda bir yabancı kararını değiştirsin.
+[dene]
+sec|Saat neden beş dakika geri?|Bir yolcu trene yetişebilsin diye|Bozuk olduğu için;Müfettiş geldiği için;Yağmur yağdığı için|otuz yıllık iyilik
+sec|“Yolun karşısına geçmeden önce bak.”|{Look before you cross the road.}|{Look before you pass the road.};{Look before you go by the road.};{Look before you get over the road.}|{cross}
+sirala|“Sınavı sonunda geçtim!”|{I passed the exam at last!}|{crossed}|{pass}
+yaz|“Sepet” sözcüğünü İngilizce yaz.|{basket}||{bask-et}
+dinle|{Time goes by so quickly.}|Zaman ne çabuk geçiyor.|Saat kaçta gidiyoruz?;Zamanımız çok.;Çabuk ol, geç kaldık.|{go by}
+[test]
+esle|“Geçmek”i eşleştir.|zaman={go by};karşıya={cross};sınav={pass};üzüntü={get over}||Dört geçiş
+sec|Tren neyi bekler?|saati|müfettişi;merdiveni;yağmuru|{for the clock}
+sirala|“Bundan kim sorumlu?”|{Who is responsible for this?}|{of}|{responsible for}
+dinle|{The clock is five minutes slow.}|Saat beş dakika geri.|Saat beşe beş var.;Beş dakika sonra gel.;Saat yavaşça durdu.|{slow}
+sec|Müfettiş neden “Saat doğru” yazdı?|Köyün iyiliğini korumak için|Saati onardığı için;Saate bakmadığı için;Merdiveni kaybettiği için|bakışlar
+yaz|“Doğru” (hatasız) sözcüğünü İngilizce yaz.|{correct}||iki {r}
+sec|{The story is ___ in Paris.} (geçiyor)|{set}|{passed};{crossed};{gone}|{be set in}
+sec|{everybody knew it; nobody said so} noktalı virgül ne yapar?|İki karşıt gerçeği yan yana koyar.|Cümleyi bitirir.;Soru sorar.;Sayı bildirir.|açıklamadan
+
+@@
+sec|{We're out ___ bread.}|{of}|{from};{off};{with}|{out of}
+esle|Sözcüğü anlamıyla eşleştir.|{ladder}=merdiven;{mirror}=ayna;{bench}=bank;{lift}=asansör||Yeni sözler
+sirala|“Çorbayı yavaşça karıştır.”|{Stir the soup slowly.}|{loudly}|{stir}
+dinle|{Sorry, where was I?}|Pardon, nerede kalmıştım?|Pardon, burası neresi?;Üzgünüm, evde yoktum.;Pardon, sen neredeydin?|kalıp
+sec|Woolfʼların elle bastığı ilk kitap hangisidir?|{Two Stories}|{Mrs Dalloway};{The Hours};{Howards End}|1917
