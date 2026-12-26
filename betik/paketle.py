@@ -123,10 +123,11 @@ def sesler(yalniz=None):
         d=D+f'ders_ses/ses_{a}/'; o[a]=[x[:-4] for x in sorted(os.listdir(d)) if x.endswith('.mp3') and (yalniz is None or x[:-4] in yalniz)] if os.path.isdir(d) else []
     M=Y('ders_ses/harita_en_a1.json'); return o,dict(v={a:''.join(h[:10] for h in L) for a,L in o.items()},ornek=[M[w] for w in ORNEK])
 def oyunek(l): sys.path[:0]=[D+'oyunveri']; import importlib.util as iu; m=iu.spec_from_file_location('oyap',D+'oyunveri/yap.py'); q=iu.module_from_spec(m); m.loader.exec_module(q); return q.veri(l)
+def yanlislar(l): sys.path[:0]=[D+'oyunveri']; import importlib.util as iu; m=iu.spec_from_file_location('oyap',D+'oyunveri/yap.py'); q=iu.module_from_spec(m); m.loader.exec_module(q); return q.yanlislar(l)
 def oek_ses(o): return {h for h in re.findall(r'"([0-9a-f]{32})"',J(o))}
 def oek_res(o): return {w[2] for g in o['kat'] for w in g[2] if w[2]}|{b[4] for b in o['ben'] if b[4]}
 def sozluk4(l): sys.path[:0]=[D+'sozluk']; import yap; return yap.yap(l)
-MOD_CSS=['uygulama','sozcukyaz','duydiz','cumlediz','oyun','diyalog','okuma','kesif','yarisma','sozluk','harfyaz','ders','alfabe']; MOD_JS=['depo','kaynak','ses','simge_ses','simge','harfyaz','sozcukyaz','duydiz','cumlediz','oyun','balon','kelimeavi','bulmaca','eslestir','oyun2','oyun3','diyalog','okuma','kesif','yarisma','sozluk','ders','alfabe','uygulama']
+MOD_CSS=['uygulama','sozcukyaz','duydiz','cumlediz','oyun','diyalog','okuma','kesif','yarisma','sozluk','harfyaz','ders','alfabe']; MOD_JS=['depo','kaynak','ses','simge_ses','simge','harfyaz','sozcukyaz','duydiz','cumlediz','oyun','balon','kelimeavi','bulmaca','eslestir','oyun2','oyun3','oyun4','diyalog','okuma','kesif','yarisma','sozluk','ders','alfabe','uygulama']
 def sayfa(ek='',font=None):
     F=''.join('@font-face{font-family:"Noto Sans Georgian";font-weight:%d;font-display:swap;src:url(data:font/woff2;base64,%s) format("woff2");unicode-range:U+10A0-10FF}'%(w,b64(open(D+f'program/font/noto-sans-georgian-georgian-{w}-normal.woff2','rb').read())) for w in(400,700))
     return '<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#f6f3ec"><title>Gürcüce ve İngilizce</title><style>'+F+''.join(R(f'program/src/{x}.css') for x in MOD_CSS)+'</style></head><body><div id="uyg"></div><script>\n'+'\n'.join(R(f'program/src/{x}.js') for x in MOD_JS)+'\n'+ek+'\nwindow.UYG=Uygulama(document.getElementById("uyg"));\n</script></body></html>'
@@ -145,7 +146,7 @@ elif KIP=='klasor':
         K_=kesif(l); V('kesif_'+l,[[x['id'],x['ad'],x['tr'],x['kat']] for x in K_]); [V(f'ksf_{l}_{x["id"]}',x) for x in K_]; RE|={'kesif/'+x['id'] for x in K_}; h=harita(l,'kesif'); V(f'ses_{l}_kesif',h); SES|=set(h.values()); print(l,'keşif',len(K_),'nesne',sum(len(x['n']) for x in K_),'sesli',sum(bool(y[2]) for x in K_ for y in x['n']))
     for l in('ka','en'):
         Q_=yaris(l); V('yaris_'+l,Q_); h=harita(l,'yaris'); V(f'ses_{l}_yaris',h); SES|=set(h.values()); print(l,'yarışma',len(Q_),'sesli parça',len(h))
-    for l in('ka','en'): E_=oyunek(l); V('oyunek_'+l,E_); SES|=oek_ses(E_); RE|=oek_res(E_); print(l,'oyun verisi sesli parça',len(oek_ses(E_)))
+    for l in('ka','en'): E_=oyunek(l); V('oyunek_'+l,E_); SES|=oek_ses(E_); RE|=oek_res(E_); print(l,'oyun verisi sesli parça',len(oek_ses(E_))); N_=yanlislar(l); V('yanlis_'+l,N_); SES|=oek_ses(N_); print(l,'yanlış satırı',len(N_))
     SO,SV=sesler(); V('sesler_en',SV); print('okuyucu sesler',{a:len(L) for a,L in SO.items()})
     for a,L in SO.items():
         for h in L:
@@ -197,7 +198,7 @@ else:
     for l in('ka','en'):
         K_=kesif(l); V('kesif_'+l,[[x['id'],x['ad'],x['tr'],x['kat']] for x in K_]); KUC.update(x['id'] for x in K_); O_=[x for x in K_ if x['id'] in('ev-mutfak','se-park','do-ciftlik')]; [V(f'ksf_{l}_{x["id"]}',x) for x in O_]; KB|={'kesif/'+x['id'] for x in O_}; T_=J([[x['ad'],x['c'],[n[:2] for n in x['n']]] for x in O_]); h={a:b for a,b in harita(l,'kesif').items() if J(a)[1:-1] in T_}; V(f'ses_{l}_kesif',h); [SES.setdefault(b,b) for b in h.values()]
         rx=r"[ა-ჰ]+(?:-[ა-ჰ]+)*" if l=='ka' else r"[A-Za-z]+(?:['ʼ’-][A-Za-z]+)*"; W=set(re.findall(rx,T_)); W|={w.lower() for w in W}; SZ=Y(f'program/veri/sozluk_{l}.json'); ek.append(f'Kaynak.veri("sozluk_{l}").then(function(s){{Object.assign(s,{J({w:SZ[w] for w in W if w in SZ})})}});')
-    for l in('ka','en'): E_=oyunek(l); V('oyunek_'+l,E_); [SES.setdefault(h,h) for h in oek_ses(E_)]; SR|=oek_res(E_)
+    for l in('ka','en'): E_=oyunek(l); V('oyunek_'+l,E_); [SES.setdefault(h,h) for h in oek_ses(E_)]; SR|=oek_res(E_); N_=[y for y in yanlislar(l) if y[0] in('a1','a2')]; V('yanlis_'+l,N_); KUC.update(t[1] for t in E_['tam'])
     SO,SV=sesler(set(SES)); V('sesler_en',SV); SES.update({a+':'+h:D+f'ders_ses/ses_{a}/{h}.mp3' for a,L in SO.items() for h in L})
     G={a:'data:image/webp;base64,'+b64(kucult(a,170 if a[:6]!='kesif/' else 420,72)) for a in sorted(RE) if gorsel(a)}; G.update({a:'data:image/webp;base64,'+b64(kucult(a,128 if a[:6]!='kesif/' else 200,66)) for a in SR if a not in G and gorsel(a)}); G.update({'kucuk/'+a:'data:image/webp;base64,'+b64(kucult('kesif/'+a,110,60)) for a in KUC}); G.update({a:'data:image/webp;base64,'+b64(kucult(a,820,70)) for a in KB}); S={h:b64(open(p if '/' in p else dosya(p),'rb').read()) for h,p in SES.items() if '/' in p or dosya(p)}
     t=sayfa(f'Kaynak.gom.yalniz=true;Object.assign(Kaynak.gom.resim,{J(G)});Object.assign(Kaynak.gom.ses,{J(S)});\n'+'\n'.join(ek))

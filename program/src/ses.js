@@ -27,9 +27,17 @@ const Ses = (function () {
     if (oge) { oge.pause(); oge = null; }
   }
   let sira = 0;
+  /* ses öğesiyle çalar; çalınamazsa null */
+  async function oynat(b64, hiz, no) {
+    try {
+      const o = oge = new Audio(yolMu(b64) ? b64 : 'data:audio/mpeg;base64,' + b64); o.preservesPitch = o.webkitPreservesPitch = true; o.playbackRate = hiz; await o.play(); if (no !== sira) { o.pause(); return true; }
+      return await new Promise(function (r) { o.onended = o.onpause = o.onerror = function () { r(true); }; });
+    } catch (e) { return no !== sira ? true : null; }
+  }
   /* çalar; biter bitmez true, çalınamazsa false döner */
   async function cal(anahtar, b64, hiz) {
     const no = ++sira; dur(); if (!b64) return false;
+    if (hiz && hiz !== 1) { const y = await oynat(b64, hiz, no); if (y !== null) return y; }   /* hız değişince ses kalınlaşmasın: tarayıcının tını koruyan çaları */
     const a = baglam();
     if (a) try {
       const t = await coz(anahtar, b64); if (no !== sira) return true;
@@ -40,10 +48,7 @@ const Ses = (function () {
         setTimeout(function () { r(true); }, t.duration * 1000 / (hiz || 1) + 400);
       });
     } catch (e) { delete onbellek[anahtar]; }
-    try {
-      const o = oge = new Audio(yolMu(b64) ? b64 : 'data:audio/mpeg;base64,' + b64); o.playbackRate = hiz || 1; await o.play();
-      return await new Promise(function (r) { o.onended = o.onpause = o.onerror = function () { r(true); }; });
-    } catch (e) { return false; }
+    const y = await oynat(b64, hiz || 1, no); return y === null ? false : y;
   }
   return { bosalt: function () { ANAHTAR.length = 0; for (const k in onbellek) delete onbellek[k]; }, cal: cal, dur: function () { sira++; dur(); }, baglam: baglam };
 })();

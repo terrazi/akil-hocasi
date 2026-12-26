@@ -270,6 +270,10 @@ function Uygulama(kok) {
     { is: 'hizli', r: '1f440', ad: 'Hızlı Göz', ack: 'Bir an görünen sözcüğü tanı.', dil: 'ka en', veri: 'sozluk4', f: function (y, S) { return HizliGoz(y, { dil: V.dil, sozcuk: OY.sozcukler(V.dil, S.M) }); } },
     { is: 'dinleanla', r: '1f4e2', ad: 'Dinle ve Anla', ack: 'Cümleyi dinle, ne dediğini bul.', dil: 'ka en', veri: 'cumle', f: function (y, S) { return DinleAnla(y, { dil: V.dil, cumle: S }); } },
     { is: 'atasozu', r: '1f4dc', ad: 'Atasözünü Tamamla', ack: 'Eksik sözcüğü bul, atasözünü öğren.', dil: 'ka en', veri: 'oyunek', f: function (y, S) { return Atasozu(y, { dil: V.dil, ek: S }); } },
+    { is: 'dikte', r: '270d', ad: 'Dikte', ack: 'Cümleyi dinle, duyduğunu harf harf yaz.', dil: 'ka en', veri: 'cumle', f: function (y, S) { return Dikte(y, { dil: V.dil, cumle: S }); } },
+    { is: 'tekerleme', r: '1f445', ad: 'Tekerleme', ack: 'Giderek hızlanan tekerlemede eksik sözcüğü yakala.', dil: 'ka en', veri: 'oyunek', f: function (y, S) { return Tekerleme(y, { dil: V.dil, ek: S }); } },
+    { is: 'konusma', r: '1f4ac', ad: 'Konuşmayı Tamamla', ack: 'Söylenene en uygun yanıtı seç.', dil: 'ka en', veri: 'oyunek', f: function (y, S) { return KonusmaTamamla(y, { dil: V.dil, ek: S }); } },
+    { is: 'yanlis', r: '274c', ad: 'Yanlışı Bul', ack: 'Sık yapılan yanlışları yakala, doğrusunu öğren.', dil: 'ka en', veri: 'yanlis', f: function (y, S) { return YanlisiBul(y, { dil: V.dil, yanlis: S }); } },
     { is: 'fiil', r: '23f0', ad: 'Fiil Çekimi', ack: 'Kişiye ve zamana uyan biçimi bul.', dil: 'ka', veri: 'oyunek', f: function (y, S) { return FiilOyunu(y, { dil: V.dil, ek: S }); } },
     { is: 'fiil', r: '23f0', ad: 'Düzensiz Fiiller', ack: 'go – went – gone: istenen biçimi bul.', dil: 'en', veri: 'oyunek', f: function (y, S) { return FiilOyunu(y, { dil: V.dil, ek: S }); } },
     { is: 'sozcukyaz', r: '270f', ad: 'Sözcük Yaz', ack: 'Harflerin üzerinden geçerek sözcüğü süre bitmeden yaz.', dil: 'ka', f: function (y) { return SozcukYaz(y, { dil: V.dil, harf: V.harf, sozcuk: V.oyun, harfSes: V.harfSes, sozSes: V.sozSes }); } }
