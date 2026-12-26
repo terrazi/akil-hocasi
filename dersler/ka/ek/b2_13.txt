@@ -26,7 +26,7 @@ kon: კლიენტი: ... რა ღირს? = ... Kaça?
 kon: მესაათე: შეკეთება – ათი ლარი. რჩევა – უფასოდ: ხუთი წუთით ადრე გამოდით! = Onarım on lari. Öğüt bedava: Beş dakika erken çıkın!
 [dene]
 sec|{ცხვარი} (koyun) → çoban|{მეცხვარე}|{ცხვარჩი};{მცხვარელი};{ცხვარისტი}|{მე-...-ე}
-sec|Saatçi onarım yerine neyi öneriyor?|evden daha erken çıkmayı|yeni saat almayı;işi bırakmayı;saati satmayı|{ადრე გამოდით}
+sec|Saatçi onarım yerine neyi öneriyor?|evden daha erken çıkmayı|yeni saat almayı;işini tümüyle bırakmayı;saati satmayı|{ადრე გამოდით}
 [test]
 esle|İşi ustasıyla eşleştir.|{საათი}={მესაათე};{ფუტკარი}={მეფუტკრე};{კარი}={მეკარე};{პური}={მეპურე}||{მე-...-ე}
 sirala|“Kaleci topu tuttu.”|{მეკარემ ბურთი დაიჭირა.}|{მებაღემ}|{მეკარე} + {-მ}
@@ -92,7 +92,7 @@ kon: მეზობელი: მაშინ სადილობს. კა�
 kon: ნინო: ტელეფონი არ აქვს? = Telefonu yok mu?
 kon: მეზობელი: აქვს, მაგრამ კატა უფრო ზუსტია. = Var ama kedi daha kesin.
 [dene]
-sec|Ayakkabıcının açık olduğu nereden anlaşılır?|penceredeki kediden|çandan;telefondan;tabeladan|{კატა ზის}
+sec|Ayakkabıcının açık olduğu nereden anlaşılır?|penceredeki kediden|çandan;telefondan;kapıdaki tabeladan|{კატა ზის}
 sec|{ხელოსანი} → ustanın yeri|{სახელოსნო}|{მეხელოსნე};{ხელოსნული};{უხელოსნო}|{სა-...-ო}
 [test]
 esle|Yeri Türkçesiyle eşleştir.|{საცხობი}=fırın;{სახელოსნო}=atölye;{საპარიკმახერო}=kuaför;{სამკერვალო}=terzi atölyesi||{სა-}
@@ -186,7 +186,7 @@ orn: დღეს რა თარიღია? = Bugün ayın kaçı?
 orn: რომელ წელს დაიბადეთ? = Hangi yıl doğdunuz?
 kultur: Tiflisʼin ilk tramvayını atlar çekiyordu! 1883ʼte açıldı, halk ona {კონკა} dedi. 1904ʼün sonunda elektrikli tramvay geldi. Son sefer 4 Aralık 2006ʼda yapıldı; raylar birkaç yıl içinde söküldü. Bugün eski kentte, Bambis Rigi Sokağıʼnda anı olarak bir {კონკა} durur. Grişaşvili yaşasaydı, sanırız “din, din” sesini de defterine yazardı.
 [dene]
-sec|{შენ თარიღი გაქვს, მე – ხმა} ne anlatır?|Belge ile anı birbirini tamamlar.|Tamar tarihi sevmez.;Öğrenci sağırdır.;Tramvay sessizdi.|özlem + belge
+sec|{შენ თარიღი გაქვს, მე – ხმა} ne anlatır?|Belge ile anı birbirini tamamlar.|Tamar tarihi sevmez.;Öğrenci anlatılanı duymuyor.;Tramvay sessizdi.|özlem + belge
 sec|{კონკა} neydi?|atlı tramvay|elektrikli tramvay;otobüs;teleferik|1883
 [test]
 sirala|“Hangi yıl doğdunuz?”|{რომელ წელს დაიბადეთ?}|{როდის}|{რომელ წელს}
@@ -220,7 +220,7 @@ orn: თითქოს სადღაც გნახე. = Sanki seni bir yer
 orn: რა კარგი სუნია! = Ne güzel koku!
 anlat: Yazma görevi: Mahallenden bir ustayı bu planla sekiz cümlede yaz. “İyi, çalışkan, sevecen” sözcükleri yasak! Bunları okura buldur.
 [dene]
-sec|{ქუჩა თითქოს ყრუა} neyi anlatır?|Nodarʼsız sokağın sessizliğini|sokağın gürültüsünü;kapının rengini;ekmeğin tadını|yokluk
+sec|{ქუჩა თითქოს ყრუა} neyi anlatır?|Nodarʼsız sokağın sessizliğini|sokağın bitmeyen gürültüsünü;kapının rengini;ekmeğin tadını|yokluk
 sec|Hangi cümle özgür dolaylıdır?|{ცხელია, აბა რა იქნება!}|{ერთხელ ვკითხე.};{ჯერ სუნი მოდის.};{კარი დაკეტილია.}|ünlem, tırnaksız
 dinle|{რა კარგი სუნია!}|Ne güzel koku!|Ne güzel ses!;Koku nereden?;Tadı çok iyi.|{სუნი}
 sirala|“Sanki seni bir yerde görmüştüm.”|{თითქოს სადღაც გნახე.}|{არსად}|{თითქოს}
@@ -231,7 +231,7 @@ esle|Duyuyu cümlesiyle eşleştir.|göz={ანათებს};burun={სუ�
 dinle|{კვირას კარი დაკეტილია.}|Pazar günü kapı kapalı.|Pazar günü kapıyı açtı.;Kapı hep açık.;Pazartesi kapalı.|{დაკეტილი}
 sirala|“Sabahın beşinde bir pencere ışıyor.”|{დილის ხუთ საათზე ერთი ფანჯარა ანათებს.}|{საღამოს}|{-ზე}
 yaz|“Koku” sözcüğünü Gürcüce yaz.|{სუნი}||{სუ-ნი}
-sec|{„მაშინ მზეს ვინ გააღვიძებს?“} sözü neyi gösterir?|İşini sevdiğini, önemsediğini|Yorgun olduğunu;Güneşi sevmediğini;İşi bırakacağını|şaka ve onur
+sec|{„მაშინ მზეს ვინ გააღვიძებს?“} sözü neyi gösterir?|İşini sevdiğini, önemsediğini|Yorgun olduğunu;Güneşi sevmediğini;Yakında işini bırakacağını|şaka ve onur
 sec|Boşluğa ne gelir? {___ ვიღაცას ეძებს.} (sanki)|{თითქოს}|{ნუთუ};{ნეტავ};{აბა}|benzetme
 sec|“Neden işini değiştirmediğini sordum.” hangisidir?|{ვკითხე, რატომ არ იცვლის სამსახურს.}|{ვკითხე, რატომ იცვლის სამსახურს?};{მკითხა, რატომ ვიცვლი სამსახურს.};{ვკითხე, როდის იცვლის სამსახურს.}|{რატომ არ}
 
@@ -263,13 +263,13 @@ soz: იშვიათად = seyrek, nadiren
 soz: დანარჩენი = geri kalan, öteki
 anlat: Yazma görevi: Oğlan büyüdü. Yirmi yıl sonra aynı metronun önünden geçiyor. Beş cümle yaz; biri özgür dolaylı olsun ({ნუთუ ...?}).
 [dene]
-sec|Yaşlı adam oğlana neden para verdi?|Onu gerçek dinleyici saydı.|Oğlan yoksuldu.;Parayı düşürmüştü.;Keman satacaktı.|{მსმენელი}
+sec|Yaşlı adam oğlana neden para verdi?|Onu gerçek dinleyici saydı.|Oğlan yoksuldu.;Oğlan yere para düşürmüştü.;Keman satacaktı.|{მსმენელი}
 sec|“Telefon çalıyor.” hangisidir?|{ტელეფონი რეკავს.}|{ტელეფონი უკრავს.};{ტელეფონი იპარავს.};{ტელეფონი აკაკუნებს.}|{რეკავს}
 sirala|“Biri kapıyı çalıyor.”|{ვიღაც კარზე აკაკუნებს.}|{უკრავს}|{აკაკუნებს}
 yaz|“Dinleyici” sözcüğünü Gürcüce yaz.|{მსმენელი}||{მ-სმენ-ელი}
 dinle|{ბიჭმა ბოლომდე მოუსმინა.}|Oğlan sonuna dek dinledi.|Oğlan sonunu dinlemedi.;Oğlan sonunda geldi.;Oğlan dinlemeden gitti.|{ბოლომდე}
 [test]
-sec|{მხოლოდ ბილეთი იყიდეს} ne demek ister?|Para verdiler ama dinlemediler.|Konsere gittiler.;Bileti unuttular.;Kemanı satın aldılar.|bilet ≠ dinlemek
+sec|{მხოლოდ ბილეთი იყიდეს} ne demek ister?|Para verdiler ama dinlemediler.|Konsere gidip çok eğlendiler.;Bileti unuttular.;Kemanı satın aldılar.|bilet ≠ dinlemek
 sirala|“Telefon çalıyor, aç!”|{ტელეფონი რეკავს, აიღე!}|{უკრავს}|{რეკავს}
 dinle|{მელა ქათამს იპარავს.}|Tilki tavuk çalıyor.|Tilki tavuğu arıyor.;Tavuk tilkiden kaçıyor.;Tilki müzik çalıyor.|{იპარავს}
 esle|“Çalmak” sözünü eşleştir.|{უკრავს}=keman;{აკაკუნებს}=kapı;{რეკავს}=telefon;{იპარავს}=hırsız||Dört çalmak

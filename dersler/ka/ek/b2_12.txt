@@ -28,7 +28,7 @@ kon: გიო: დათვი გათენებამდე წავი�
 soz: გაინძრე = kımılda
 [dene]
 sec|{ქვები ___ .} (gıcırdıyor)|{ჭრიალებს}|{ჭრიალებენ};{ყეფენ};{კნავიან}|cansız çoğul
-sec|Gioʼya göre ayı neden daha iyi?|Sabaha dek susardı, giderdi.|Daha küçüktür.;Konuşurdu.;Çadırı severdi.|{წავიდოდა}
+sec|Gioʼya göre ayı neden daha iyi?|Sabaha dek susardı, giderdi.|İnsandan daha küçüktür.;Konuşurdu.;Çadırı severdi.|{წავიდოდა}
 [test]
 esle|Hayvanı sesiyle eşleştir.|{ძაღლი}={ყეფს};{კატა}={კნავის};{მამალი}={ყივის};{ჩიტი}={ჭიკჭიკებს}||Kim ne der?
 sirala|“Gün ağarmasına bir saat kaldı.”|{გათენებამდე ერთი საათი დარჩა.}|{ორი}|{-მდე}
@@ -157,11 +157,11 @@ orn: ხაზი დაკავებულია, მერე დარე�
 orn: ეს ადგილი დაკავებულია? = Bu yer dolu mu?
 orn: მაგიდაზე ნამცეცები დარჩა. = Masada kırıntılar kaldı.
 [dene]
-sec|{„დაკავებულია“} şakası nerede?|Ağaçtan ev gibi söz ediyor.|Balta yitmiş.;Ağaç kesilmiş.;Kapı kilitli.|içinde yuva var
-sec|Karısı onu anladığını nasıl gösterdi?|ikinci yorganı örterek|bağırarak;odun getirerek;giderek|sözsüz
+sec|{„დაკავებულია“} şakası nerede?|Ağaçtan ev gibi söz ediyor.|Balta yitmiş.;Gece ormanda ağaç kesilmiş.;Kapı kilitli.|içinde yuva var
+sec|Karısı onu anladığını nasıl gösterdi?|ikinci yorganı örterek|bağırarak;sobaya odun atarak;giderek|sözsüz
 [test]
 sirala|“Bu yer dolu mu?”|{ეს ადგილი დაკავებულია?}|{თავისუფალია}|{დაკავებული}
-sec|Adam ile ağaç arasındaki ortak şey nedir?|İkisi de üç küçük can taşıyor.|İkisi de yaşlı.;İkisi de üşüyor.;İkisi de konuşkan.|{სამი პირი}
+sec|Adam ile ağaç arasındaki ortak şey nedir?|İkisi de üç küçük can taşıyor.|İkisi de yaşlı.;İkisi de her gece çok üşüyor.;İkisi de konuşkan.|{სამი პირი}
 dinle|{ხაზი დაკავებულია.}|Hat meşgul.|Hat kesildi.;Çizgi düz.;Hattı kapat.|{დაკავებული}
 
 @ 6
@@ -223,7 +223,7 @@ orn: თოვლი დნება, გაზაფხული მოდი�
 orn: გასაღები დავმალე და დამავიწყდა, სად. = Anahtarı sakladım ve nereye olduğunu unuttum.
 [dene]
 sec|Sincabın unutkanlığı ormana ne kazandırır?|yeni ağaçlar|yeni yuvalar;su;ses|{ას ოცი ხე}
-sec|Irmak neden kısa konuşuyor?|Kar suyuyla hızlı akıyor.|Uykusu var.;Küsmüş.;Sesi kısık.|{ვჩქარობ}
+sec|Irmak neden kısa konuşuyor?|Kar suyuyla hızlı akıyor.|Uykusu var.;Küsmüş.;Soğuktan sesi kısılmış.|{ვჩქარობ}
 dinle|{ათ საათამდე არ ავდგები.}|Saat ondan önce kalkmam.|Saat onda kalktım.;On saat uyudum.;Onda yatarım.|{-მდე}
 sirala|“Kar eriyor, bahar geliyor.”|{თოვლი დნება, გაზაფხული მოდის.}|{ზამთარი}|{დნება}
 yaz|“Ceviz” sözcüğünü Gürcüce yaz.|{კაკალი}||{კა-კა-ლი}
@@ -235,7 +235,7 @@ sirala|“Yarın bana sorun, lütfen.”|{ხვალ მკითხეთ, �
 yaz|“Sincap” sözcüğünü Gürcüce yaz.|{ციყვი}||{ციყ-ვი}
 sec|Sise nasıl seslenilir?|{ნისლო!}|{ნისლს!};{ნისლმა!};{ნისლის!}|{-ო}
 sec|{თოვლი დნება} hangi mevsimin işaretidir?|ilkbaharın|yazın;sonbaharın;kışın başının|kar eriyor
-sec|Sunucunun son sözü neden avutucudur?|Yitiğin boşa gitmediğini söylüyor.|Cevizleri buldu.;Yeni ceviz verdi.;Sincabı güldürdü.|yitik → orman
+sec|Sunucunun son sözü neden avutucudur?|Yitiğin boşa gitmediğini söylüyor.|Cevizleri buldu.;Onun yerine yeni ceviz veriyor.;Sincabı güldürdü.|yitik → orman
 
 @ 8|Çeviri|Ünite atölyesi
 anlat: Özeti oku. Sonra pencereni aç, üç ses duy, her birine bir Gürcüce fiil ver.
@@ -266,7 +266,7 @@ soz: მოიხადა = çıkardı (şapkayı)
 soz: არასწორი = yanlış
 anlat: Yazma görevi: Ağaç bahçıvana ne yanıt verirdi? Beş cümle yaz; ilk ve son cümle aynı olsun, ama anlamı değişsin.
 [dene]
-sec|Bahçıvan neyi anladı?|Her canlının kendi zamanı vardır.|Ağaç hastaydı.;Saat bozuktu.;Arılar tembeldi.|{საათი მე მქონდა არასწორი}
+sec|Bahçıvan neyi anladı?|Her canlının kendi zamanı vardır.|Ağaç aslında çok hastaydı.;Saat bozuktu.;Arılar tembeldi.|{საათი მე მქონდა არასწორი}
 sec|“Gürültü yapmayın!” hangisidir?|{ნუ ხმაურობთ!}|{ნუ ბგერა!};{ხმა თქვით!};{ხმაური კარგია!}|{ხმაური}
 sirala|“Sesini telefonda bile tanıdım.”|{მისი ხმა ტელეფონშიც ვიცანი.}|{ბგერა}|{-შიც}
 yaz|“Tembel” sözcüğünü Gürcüce yaz.|{ზარმაცი}||{ზარ-მა-ცი}
@@ -283,7 +283,7 @@ sec|Şapka çıkarmak burada ne demektir?|saygı ve özür|sıcak hava;veda;şa�
 
 @@
 sec|{წყარო ___ .}|{ჩუხჩუხებს}|{ყეფს};{შრიალებს};{ბზუის}|su sesi
-dinle|{მძინარე ბავშვს ნუ გააღვიძებ.}|Uyuyan çocuğu uyandırma.|Çocuk uyanmış.;Çocuğu uyut.;Çocuk uyumuyor.|{მძინარე}
+dinle|{მძინარე ბავშვს ნუ გააღვიძებ.}|Uyuyan çocuğu uyandırma.|Uyuyan çocuk uyanmış.;Çocuğu uyut.;Çocuk uyumuyor.|{მძინარე}
 sirala|“Masada kırıntılar kaldı.”|{მაგიდაზე ნამცეცები დარჩა.}|{იატაკზე}|cansız çoğul, tekil fiil
 sec|{ხუთი წელია, აქ ვცხოვრობ.} ne demektir?|Beş yıldır burada yaşıyorum.|Beş yıl burada yaşadım, gittim.;Beş yıl sonra yaşayacağım.;Beş yaşındayım.|{-ია}
 yaz|“Gürültü” sözcüğünü Gürcüce yaz.|{ხმაური}||{ხმა-უ-რი}

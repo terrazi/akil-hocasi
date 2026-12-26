@@ -59,7 +59,7 @@ kon: ადმინისტრატორი: დავწერ საჩი
 kon: სტუმარი: და კიდევ დაწერეთ: ხმა კარგი აქვს. = Bir de şunu yazın: Sesi güzel.
 soz: ადმინისტრატორი = resepsiyon görevlisi, yönetici
 [dene]
-sec|Konuk gerçekte ne istiyor?|kurbağanın daha alçak sesle söylemesini|başka oda;parasını geri;kurbağayı almak|{უფრო ჩუმად იმღეროს}
+sec|Konuk gerçekte ne istiyor?|kurbağanın daha alçak sesle söylemesini|başka oda;parasını geri;kurbağayı satın alıp eve götürmek|{უფრო ჩუმად იმღეროს}
 sec|{არა უშავს} ne zaman söylenir?|özre karşılık|selam verirken;teşekkür ederken;şikâyet ederken|zararı yok
 [test]
 esle|Adımı tümcesiyle eşleştir.|olgu={ლამპა არ ანთია};süre={უკვე ათი დღეა};sonuç={კიბე არ ჩანს};rica={გთხოვთ, შეცვალოთ}||Dört adım
@@ -154,7 +154,7 @@ orn: ეს ადგილი განზრახ დავტოვე ც�
 soz: დავტოვე = bıraktım
 [dene]
 sec|Bank neden geniş yapıldı?|Üç kişi otursun diye|Tahta çoktu;Usta yanıldı;Dede kiloluydu|{მესამე ადგილი ჩემია}
-sec|{შენს წერილში ერთი ბაბუა ცხოვრობდა} ne demek ister?|Mektup canlı bir insanı gösteriyordu.|Dede postanede yaşıyordu.;Mektup çok uzundu.;Dede yazmıştı.|Ayrıntının gücü
+sec|{შენს წერილში ერთი ბაბუა ცხოვრობდა} ne demek ister?|Mektup canlı bir insanı gösteriyordu.|Dede yıllardır postanede yaşıyordu.;Mektup çok uzundu.;Dede yazmıştı.|Ayrıntının gücü
 [test]
 sirala|“Mektubu uzun süre bekledim.”|{მე წერილს დიდხანს ველოდი.}|{წერილი}|{ველოდი}: beklenen {-ს}
 esle|Mektubu kapanışıyla eşleştir.|belediyeye={პატივისცემით};nineye={სიყვარულით};arkadaşa={მალე გნახავ!};öğretmene={გმადლობთ, თქვენი მოსწავლე}||Kapanışlar
@@ -222,12 +222,12 @@ orn: გასაღები დავკარგე და კარი დ�
 orn: ძაღლი სადგურზე პატრონს ელოდება. = Köpek istasyonda sahibini bekliyor.
 [dene]
 sec|Şemsiyenin işareti neydi?|bir delik|ahşap sap;bir yıldız;bir ad|{ერთი ნახვრეტი}
-sec|Kedi neden büroda?|Sahibini beklerken işe başlamış.|Ninoʼnun kedisi.;Şemsiye arıyor.;Yanlışlıkla girmiş.|{ახლა აქ მუშაობს}
+sec|Kedi neden büroda?|Sahibini beklerken işe başlamış.|Ninoʼnun kedisi.;Yağmur için şemsiye arıyormuş.;Yanlışlıkla girmiş.|{ახლა აქ მუშაობს}
 dinle|{იქიდან ვარსკვლავებს ვუყურებ.}|Oradan yıldızlara bakıyorum.|Orada yıldız yok.;Yıldızlar bana bakıyor.;Yıldızları sayıyorum.|{ვუყურებ} bakıyorum
 sirala|“Anahtarı kaybettim.”|{მე სახლის გასაღები დავკარგე.}|{გასაღებს}|Nesne yalın
 yaz|“Yıldız” sözcüğünü Gürcüce yaz.|{ვარსკვლავი}||{ვარს-კვლა-ვი}
 [test]
-sec|Görevlinin sözünde komik olan nedir?|Şemsiyeye saygılı söz kullanması|Yüksek sesle konuşması;Rengi unutması;Kapıyı kapatması|{ბრძანდება}
+sec|Görevlinin sözünde komik olan nedir?|Şemsiyeye saygılı söz kullanması|Yüksek sesle konuşması;Rengi unutması;Kapıyı çok yavaş kapatması|{ბრძანდება}
 esle|Soruyu yanıtıyla eşleştir.|{რა ფერისაა?}={წითელი};{სად დაკარგეთ?}={ავტობუსში};{როდის?}={გუშინ};{ვისია კატა?}={უცნობია}||Kayıp eşya
 dinle|{ძაღლი პატრონს ელოდება.}|Köpek sahibini bekliyor.|Köpeğin sahibi yok.;Köpek kayboldu.;Sahibi köpeği arıyor.|{ელოდება}
 sirala|“Dün otobüste şemsiyemi kaybettim.”|{გუშინ ავტობუსში ქოლგა დავკარგე.}|{ქოლგას}|Bitmiş iş: nesne yalın
@@ -265,7 +265,7 @@ soz: დაარტყა = vurdu, bastı
 soz: ღელავს = kaygılanıyor, heyecanlanıyor
 anlat: Yazma görevi: Kadının çocuğu belgeyi alınca ne yanıt yazdı? {ძვირფასო დედა!} diye başla, {სიყვარულით} ile bitir (sekiz tümce). Bir resmî kalıbı şaka olarak kullan.
 [dene]
-sec|Görevli neden kendi avlusuna baktı?|Kadının sözü onu da uyandırdı.|Bir ses duydu.;Gül satacaktı.;Yağmur yağıyordu.|Gülü ilk kez gördü.
+sec|Görevli neden kendi avlusuna baktı?|Kadının sözü onu da uyandırdı.|Bir ses duydu.;Yeni bir gül satın alacaktı.;Yağmur yağıyordu.|Gülü ilk kez gördü.
 sec|Birine kalem uzatırken ne dersin?|{ინებეთ}|{მობრძანდით};{დაბრძანდით};{მიირთვით}|buyurun, alın
 sirala|“Bahçede bir gül açtı.”|{ბაღში ერთი ვარდი გაიშალა.}|{ვარდმა}|{გაიშალა} geçişsiz
 yaz|“Mutluluk” sözcüğünü Gürcüce yaz.|{ბედნიერება}||{ბედ-ნი-ე-რე-ბა}
@@ -278,10 +278,10 @@ sec|Boşluğa ne gelir? {გთხოვთ, ფორმა ___.}|{შეავ
 yaz|“Adres” sözcüğünü Gürcüce yaz.|{მისამართი}||{მი-სა-მარ-თი}
 sec|Resmî bir mektup nasıl biter?|{პატივისცემით}|{სიყვარულით};{მალე გნახავ!};{ძვირფასო}|Saygılarımla
 esle|Durumu “buyurun” ile eşleştir.|kapıda={მობრძანდით};sandalyede={დაბრძანდით};sofrada={მიირთვით};bir şey uzatırken={ინებეთ}||Dört “buyurun”
-sec|{ცნობა ბედნიერების შესახებ} neden komik ve güzel?|Mutluluk resmî belgeyle kanıtlanmaz.|Belge çok pahalıdır.;Mühür yanlıştır.;Kadın şaka yapıyordur.|Resmî dil + duygu
+sec|{ცნობა ბედნიერების შესახებ} neden komik ve güzel?|Mutluluk resmî belgeyle kanıtlanmaz.|Mutluluk belgesi çok pahalıdır.;Mühür yanlıştır.;Kadın şaka yapıyordur.|Resmî dil + duygu
 
 @@
-sec|{მე ექიმი გახლავართ} nasıl bir sözdür?|alçakgönüllü|kaba;soru;şaka|{გახლავართ}
+sec|{მე ექიმი გახლავართ} nasıl bir sözdür?|alçakgönüllü|kaba;sert bir soru;şaka|{გახლავართ}
 dinle|{ეს ადგილი თავისუფალია?}|Bu yer boş mu?|Bu yer sizin mi?;Burası uzak mı?;Bu yer dolu.|{თავისუფალი}
 sirala|“Lütfen formu imzalayın.”|{გთხოვთ, ფორმას ხელი მოაწეროთ.}|{მოაწერთ}|Rica: istek biçimi
 sec|{გვარი} ne demektir?|soyadı|ad;adres;imza|{-ძე, -შვილი}

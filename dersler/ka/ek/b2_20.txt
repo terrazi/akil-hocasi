@@ -96,7 +96,7 @@ kon: წამყვანი: თედომ ლექსიკონი თ�
 soz: სავარჯიშო = alıştırma
 [dene]
 sec|{თავშესაფარი} nedir?|sığınak|şapka;yastık;kapı|başı sokacak yer
-sec|Mari sözcükleri neye bağlıyor?|kendi yaşamından sahnelere|karşıtlarına;uyaklarına;sözlüğe|üçüncü ip
+sec|Mari sözcükleri neye bağlıyor?|kendi yaşamından sahnelere|karşıtlarına;uyaklarına;sözlükteki tanımlarına|üçüncü ip
 [test]
 esle|{თავ-} ailesini eşleştir.|{თავმდაბალი}=alçakgönüllü;{თავაზიანი}=kibar;{თავხედი}=küstah;{თავდადება}=özveri||Baş
 sirala|“Bu alıştırma çok basit.”|{ეს სავარჯიშო ძალიან მარტივია.}|{რთულია}|{მარტივი}
@@ -128,7 +128,7 @@ kon: ბაბუა: გავიგონე. ახლა მეც მომ
 kon: მოხელე: გისმენთ. = Dinliyorum.
 kon: ბაბუა: ხე დარგე, შვილო, და ლაპარაკიც ისწავლე! = Ağaç dik evladım, konuşmayı da öğren!
 [dene]
-sec|Bank ile ağaç sorunu nasıl çözüldü?|Bank, ağacın gölgesine konacak.|Ağaç kesilecek.;Bank yapılmayacak.;Yeni ağaç dikilecek.|{მის ჩრდილში}
+sec|Bank ile ağaç sorunu nasıl çözüldü?|Bank, ağacın gölgesine konacak.|Bank için yaşlı ağaç kesilecek.;Bank yapılmayacak.;Yeni ağaç dikilecek.|{მის ჩრდილში}
 sec|Dedenin tek cümlesi neyi birleştirir?|işi ve sözü|dünü ve yarını;ağacı ve bankı;suyu ve toprağı|{დარგე ... ისწავლე}
 [test]
 sirala|“Ağacın gölgesinde oturalım.”|{ხის ჩრდილში დავსხდეთ.}|{სკამზე}|{ჩრდილში}
@@ -159,7 +159,7 @@ orn: ცალი ხელთათმანი დავკარგე. = Eld
 orn: შიგ რა დევს? = İçinde ne var?
 orn: ხმაური მომეჩვენა. = Bana bir gürültü olmuş gibi geldi.
 [dene]
-sec|Bavul neden hafif geldi?|Sözcükler artık kafasındaydı.|İçi boşaltılmıştı.;Defterler yanmıştı.;Bavul değişmişti.|{ახლაც ქართულად ლაპარაკობთ}
+sec|Bavul neden hafif geldi?|Sözcükler artık kafasındaydı.|İçi boşaltılmıştı.;Eski defterler yolda yanmıştı.;Bavul değişmişti.|{ახლაც ქართულად ლაპარაკობთ}
 sec|“İçinde defterler vardı.” hangisidir?|{შიგ რვეულები იდო.}|{შიგ რვეულები იდგა.};{შიგ რვეულები იჯდა.};{შიგ რვეულები ეკიდა.}|yatık
 [test]
 sirala|“Eldivenimin tekini yitirdim.”|{ცალი ხელთათმანი დავკარგე.}|{ვიპოვე}|{ცალი}
@@ -189,7 +189,7 @@ orn: ეს ფერი ძალიან გიხდება. = Bu renk san
 orn: ლექცია ათზე იწყება. = Ders onda başlıyor.
 kultur: Gürcücenin üniversite kürsüsüne çıktığı günü tarihçi İvane Cavahişviliʼye borçluyuz. Tiflis Üniversitesi 26 Ocak 1918ʼde (eski takvimle) açıldı; birkaç gün sonra ilk dersi Cavahişvili verdi. Konusu insan kişiliğinin eski Gürcü edebiyatı ve yaşamındaki yeriydi. Bugün her 12 Şubatʼta üniversitede bu dersin anısına “yılın ilk açık dersi” yapılır. Cavahişvili 1940ʼta, yine halka açık bir konuşma yaparken yaşamını yitirdi. Söz ustalığı, onun için bir ömürdü.
 [dene]
-sec|{„კიდევ ბევრი კარია სანახავი“} neyi anlatır?|Aramanın kendisi armağandır.|Anahtar bozuktur.;Çocuk tembeldir.;Kapılar kilitlidir.|umut
+sec|{„კიდევ ბევრი კარია სანახავი“} neyi anlatır?|Aramanın kendisi armağandır.|Anahtar bozuktur.;Kapıya bakan çocuk çok tembeldir.;Kapılar kilitlidir.|umut
 sec|Ayakkabı küçük geliyorsa ne dersin?|{არ მერგება.}|{არ მიხდება.};{არ მიყვარს.};{არ მეკუთვნის.}|ölçü
 [test]
 sirala|“Ders onda başlıyor.”|{ლექცია ათზე იწყება.}|{მთავრდება}|{ლექცია}
@@ -268,18 +268,18 @@ soz: ქურთუკი = mont
 soz: დარჩება = kalacak, kalır
 anlat: Yazma görevi: Kedi “Gramer” kendi ağzından anlatsın: {მოიტანეს თუ მოიყვანეს?} (Beni eşya gibi mi getirdiler, can gibi mi?) Altı cümle. Sonra üçte birini kes. B2 bitti, kapı açık!
 [dene]
-sec|Annenin düzeltmesi neyi ele verdi?|Montta canlı olduğunu anlamıştı.|Levanʼın dili zayıftı.;Mont yırtıktı.;Kapı açıktı.|{ვინ მოგყავს?}
+sec|Annenin düzeltmesi neyi ele verdi?|Montta canlı olduğunu anlamıştı.|Levanʼın dili zayıftı.;Mont yırtıktı.;Dış kapının açık kaldığını görmüştü.|{ვინ მოგყავს?}
 sec|“Kız kardeşimi de getirdim.” hangisidir?|{ჩემი დაც მოვიყვანე.}|{ჩემი დაც მოვიტანე.};{ჩემი დაც წავიღე.};{ჩემი დაც მივიტანე.}|canlı
 sirala|“Kitapları yarın getir.”|{წიგნები ხვალ მოიტანე.}|{მოიყვანე}|eşya
 yaz|“Kâse” sözcüğünü Gürcüce yaz.|{ჯამი}||{ჯა-მი}
 dinle|{შენი მეგობრებიც მოიყვანე!}|Dostlarını da getir!|Dostların da geldi!;Dostlarını bekle!;Dostuna da götür!|{მოიყვანე}
 [test]
-sec|Kediye neden “Gramer” dendi?|Bir dilbilgisi yanlışıyla eve girdi.|Okula gidiyordu.;Kitap yemişti.;Babanın öğretmeniydi.|{რა} – {ვინ}
+sec|Kediye neden “Gramer” dendi?|Bir dilbilgisi yanlışıyla eve girdi.|Okula gidiyordu.;Babanın dilbilgisi kitabını yemişti.;Babanın öğretmeniydi.|{რა} – {ვინ}
 sirala|“Çocuğu okula babası götürdü.”|{ბავშვი სკოლაში მამამ წაიყვანა.}|{წაიღო}|canlı
 dinle|{კატა აქ ვერ დარჩება.}|Kedi burada kalamaz.|Kedi burada kaldı.;Kedi buraya gelmez.;Kediyi burada bulduk.|{ვერ დარჩება}
 esle|Getir – götürʼü eşleştir.|{მოიტანა}=eşyayı getirdi;{მოიყვანა}=canlıyı getirdi;{წაიღო}=eşyayı götürdü;{წაიყვანა}=canlıyı götürdü||Canlı – cansız
 yaz|“Mont” sözcüğünü Gürcüce yaz.|{ქურთუკი}||{ქურ-თუ-კი}
-sec|Anne ne zaman razı oldu?|Bunu hiç söylemedi, biz anladık.|İlk gün;Kâseyi alınca kendisi;Yağmur dinince|söyleme, göster
+sec|Anne ne zaman razı oldu?|Bunu hiç söylemedi, biz anladık.|İlk gün;Kâseyi alınca kendisi;İkinci gün yağmur dinince söyledi.|söyleme, göster
 sec|Boşluğa ne gelir? {ეს ქურთუკი აღარ ___ , პატარაა.}|{მერგება}|{მიხდება};{მახსენდება};{მომწერა}|ölçü
 sec|{„არავისთვის“} sözü nasıl bir tondadır?|şakacı|kızgın;korkmuş;resmî|kâsede ad yazıyor
 

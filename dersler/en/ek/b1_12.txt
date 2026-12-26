@@ -225,8 +225,8 @@ orn: Can you lay the table for four? = Sofrayı dört kişilik kurar mısın?
 orn: The rent is cheap, but the stairs are long. = Kira ucuz ama merdivenler uzun.
 [dene]
 sec|Alıcıyı ne korkuttu?|internetin olmaması|{Edmund};dokuz tabak;soğuk rüzgâr|{Now THAT is scary.}
-sec|Ev neden ucuzdu?|İçinde hayaletler vardı.|Küçüktü.;Kente yakındı.;Yeniydi.|Son sahibi söylememelerini istedi.
-dinle|{The last owner asked us not to tell anybody.}|Son sahibi kimseye söylemememizi rica etti.|Son sahibi herkese anlattı.;Sahibi bize bir şey sormadı.;Kimse evin sahibini bilmiyor.|{ask ... not to}
+sec|Ev neden ucuzdu?|İçinde hayaletler vardı.|Küçüktü.;Kente çok yakın duruyordu.;Yeniydi.|Son sahibi söylememelerini istedi.
+dinle|{The last owner asked us not to tell anybody.}|Son sahibi kimseye söylemememizi rica etti.|Son sahibi herkese anlattı.;Sahibi bize bir şey sormadı.;Son sahibinin kim olduğunu kimse bilmiyor.|{ask ... not to}
 sirala|“Sofrayı dört kişilik kurar mısın?”|{Can you lay the table for four?}|{lie}|{lay the table}
 yaz|“Hayalet” sözcüğünü İngilizce yaz.|{ghost}||{h} okunmaz
 [test]
@@ -266,15 +266,15 @@ soz: wet = ıslak
 anlat: {One must be polite}: {one} burada “bir” değil, “insan, kişi” demektir. Biraz eski, biraz resmî, tam bir fener bekçisi sözü!
 anlat: Yazma görevi: O gece neler konuştular? Sekiz tümceyle yaz; en az üç soruyu aktararak ver: {The boy asked him if ...}
 [dene]
-sec|Bekçinin sesi neden titriyordu?|Yıllarca beklediği konuk gelmişti.|Üşümüştü.;Korkmuştu.;Kızmıştı.|{his voice wasn't quite steady}
+sec|Bekçinin sesi neden titriyordu?|Yıllarca beklediği konuk gelmişti.|Üşümüştü.;Karanlıkta bir ses duyup korkmuştu.;Kızmıştı.|{his voice wasn't quite steady}
 sec|“Biri kapıyı çalıyor.” hangisidir?|{Somebody is knocking on the door.}|{Somebody is stealing the door.};{Somebody is playing the door.};{Somebody is ringing the door.}|{knock on}
 sirala|“Henüz kimse gelmedi.”|{Nobody has come yet.}|{came}|{has} + üçüncü biçim
 yaz|“Bekçi” (fener bekçisi) sözcüğünü İngilizce yaz.|{keeper}||{keep} + er
-dinle|{He asked who the second cup was for.}|İkinci fincanın kimin için olduğunu sordu.|İki fincan çay istedi.;Fincanı kimin kırdığını sordu.;İkinci fincanı kime verdi?|aktarılan soru
+dinle|{He asked who the second cup was for.}|İkinci fincanın kimin için olduğunu sordu.|İki fincan çay istedi.;Fincanı kimin kırdığını sordu.;İkinci fincanı kimin kırdığını sordu.|aktarılan soru
 [test]
 sec|{One must be polite.} sözünde {one} ne demektir?|insan, kişi|bir;yalnız;birinci|genel özne
 sirala|“Sis öyle yoğundu ki tekne dönemedi.”|{The mist was so thick that the boat couldn't return.}|{such}|{so} + sıfat + {that}
-dinle|{She lives alone, but she isn't lonely.}|Tek başına yaşıyor ama yalnızlık çekmiyor.|Yalnız yaşamak istemiyor.;Yalnız ve üzgün.;Kimseyle konuşmuyor.|{alone} – {lonely}
+dinle|{She lives alone, but she isn't lonely.}|Tek başına yaşıyor ama yalnızlık çekmiyor.|Tek başına yaşamak istemiyor, çok üzgün.;Yalnız ve üzgün.;Kimseyle konuşmuyor.|{alone} – {lonely}
 sec|Boşluğa ne gelir? {He asked me ___ I was hungry.}|{if}|{that};{did};{what}|-ip -mediği
 yaz|“Henüz” sözcüğünü İngilizce yaz.|{yet}||{y-e-t}
 sec|“Zil çaldı.” hangisidir?|{The bell rang.}|{The bell knocked.};{The bell played.};{The bell stole.}|{ring – rang – rung}

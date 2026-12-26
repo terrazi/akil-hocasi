@@ -118,8 +118,8 @@ kon: Maya: ... Yes. = ... Evet.
 soz: emergency = acil durum
 soz: fridge = buzdolabı
 [dene]
-sec|{Let's agree to disagree.} ne işe yarar?|Tartışmayı dostça bitirir.|Kavgayı başlatır.;Özür diler.;Soru sorar.|Anlaşamadığımız konusunda anlaşalım.
-sec|Mayaʼnın sonunda {Yes} demesi neden komik?|Telefona karşıydı ama videoyu merak etti.|Kedisi vardı.;Oscarʼı duymadı.;Telefonunu unuttu.|Merak kazandı!
+sec|{Let's agree to disagree.} ne işe yarar?|Tartışmayı dostça bitirir.|Yeni bir kavgayı başlatır.;Özür diler.;Soru sorar.|Anlaşamadığımız konusunda anlaşalım.
+sec|Mayaʼnın sonunda {Yes} demesi neden komik?|Telefona karşıydı ama videoyu merak etti.|Kedisi vardı.;Oscarʼı duymadı.;Telefonunu evde unuttuğunu o an anladı.|Merak kazandı!
 [test]
 esle|Kalıbı adımıyla eşleştir.|{I see your point}=dinlediğini gösterir;{because}=neden verir;{What if}=soru sorar;{Let's agree to disagree}=dostça bitirir||İyi tartışma
 sirala|“Beni ikna edemedin.”|{You have not convinced me.}|{convince}|{have not} + üçüncü hâl
@@ -148,11 +148,11 @@ yanlis: {Neither drivers wanted to go back.}|{Neither driver wanted to go back.}
 orn: Neither answer is correct. = İki yanıt da doğru değil.
 orn: The smell of bread stops every fight. = Ekmek kokusu her kavgayı durdurur.
 [dene]
-sec|İki sürücüyü ne barıştırdı?|tarçınlı ekmek|polis;ördek;yağmur|{Is that cinnamon?}
+sec|İki sürücüyü ne barıştırdı?|tarçınlı ekmek|polis;ördek;birden yağan yağmur|{Is that cinnamon?}
 sec|Robin ile Little Johnʼun ortak yanı neydi?|İkisi de geri çekilmedi.|İkisi de yüzemiyordu.;İkisi de kraldı.;İkisi de korktu.|Aynı inat
 [test]
 sirala|“İki yanıt da doğru değil.”|{Neither answer is correct.}|{answers}|{neither} + tekil
-sec|Son tümce neyi anlatıyor?|Kimin kazandığı önemini yitirdi.|Herkes unutkandı.;Köprü yıkıldı.;Kimse geçemedi.|{Nobody remembers who went back first.}
+sec|Son tümce neyi anlatıyor?|Kimin kazandığı önemini yitirdi.|Oradaki herkes biraz unutkandı.;Köprü yıkıldı.;Kimse geçemedi.|{Nobody remembers who went back first.}
 dinle|{She turned off her engine.}|Motorunu kapattı.|Motorunu çalıştırdı.;Geri döndü.;Işığı yaktı.|{turn off} kapatmak
 
 @ 6
@@ -180,7 +180,7 @@ kon: Zoe: And who told him? = Ona kim söylemiş?
 kon: Guide: The man who sells the breakfast. = Kahvaltı satan adam.
 [dene]
 sec|{Excalibur} nedir?|Arthurʼun kılıcı|Arthurʼun şatosu;bir büyücü;bir orman|{sword}
-sec|Major Oak neden ünlüdür?|Robin Hood efsanesiyle bağlantılı olduğu için|en genç ağaç olduğu için;Londraʼda olduğu için;altından yapıldığı için|Oyuk gövdesi
+sec|Major Oak neden ünlüdür?|Robin Hood efsanesiyle bağlantılı olduğu için|en genç ağaç olduğu için;Londraʼnın tam ortasında durduğu için;altından yapıldığı için|Oyuk gövdesi
 [test]
 esle|Türü örneğiyle eşleştir.|{myth}={Icarus};{legend}={Robin Hood};{fairy tale}={Cinderella};{fable}={the cock and the fox}||Dört anlatı türü
 sirala|“Bu öykünün pek çok biçimi var.”|{There are many versions of this story.}|{is}|Çoğul: {there are}
@@ -216,12 +216,12 @@ yaz|“Ev işi” sözcüğünü İngilizce yaz.|{housework}||{house} + {work}
 [test]
 sec|{In conclusion} ne zaman kullanılır?|bitirirken|başlarken;soru sorarken;örnek verirken|sonuç olarak
 esle|Paragrafı işiyle eşleştir.|{Firstly}=ilk neden;{Secondly}=ikinci neden;{On the other hand}=karşı görüş;{In conclusion}=sonuç||Yazının iskeleti
-dinle|{Nobody should wash dishes at midnight.}|Kimse gece yarısı bulaşık yıkamamalı.|Bulaşıkları gece yıkadım.;Gece yarısı yemek yenmez.;Bulaşık makinesi bozuk.|{midnight}
+dinle|{Nobody should wash dishes at midnight.}|Kimse gece yarısı bulaşık yıkamamalı.|Bulaşıkları gece yıkadım.;Gece yarısı yemek yenmez.;Gece yarısı bulaşık makinesi çalışmaz.|{midnight}
 sirala|“İki tarafta da iyi nedenler var.”|{There are good reasons on both sides.}|{side}|{both sides}
 yaz|“Çekmece” sözcüğünü İngilizce yaz.|{drawer}||{d-r-a-w-e-r}
 sec|Hangisi gereksiz yineleme içerir?|{In my opinion, I think ...}|{In my opinion, ...};{I think ...};{In my view, ...}|İki kez “bence”
-sec|İyi bir görüş yazısı karşı görüşe ne yapar?|yer verir, sonra yanıtlar|gizler;alay eder;kopyalar|Okur güvenir.
-sec|{Some people think that ...} neden iyi bir başlangıçtır?|Tartışmalı bir konu olduğunu gösterir.|Yazıyı bitirir.;Kimseyi ilgilendirmez.;Kanıt verir.|İki taraf var.
+sec|İyi bir görüş yazısı karşı görüşe ne yapar?|yer verir, sonra yanıtlar|gizler;alay eder, sonra susar;kopyalar|Okur güvenir.
+sec|{Some people think that ...} neden iyi bir başlangıçtır?|Tartışmalı bir konu olduğunu gösterir.|Yazıyı bitirir.;Kimseyi ilgilendirmez.;Söyleneni kanıtlayan bir sayı verir.|İki taraf var.
 
 @ 8|Çeviri|Ünite atölyesi
 anlat: Özeti oku. Sonra çocukluğundaki bir alışkanlığı önce {used to}, sonra {would} ile anlat.
@@ -266,7 +266,7 @@ sec|“Bir çay isterdim.” (kibar) nasıl çevrilir?|{I'd like a tea.}|{I used
 
 @@
 sec|Boşluğa ne gelir? {I ___ be afraid of dogs, but now I have three.}|{used to}|{would};{am used to};{use to}|Durum
-dinle|{Let's agree to disagree.}|Anlaşamadığımız konusunda anlaşalım.|Hemen anlaşalım.;Hiç anlaşamayız, git.;Bana katıl.|Dostça bitiş
+dinle|{Let's agree to disagree.}|Anlaşamadığımız konusunda anlaşalım.|Bu konuda hemen şimdi anlaşalım.;Hiç anlaşamayız, git.;Bana katıl.|Dostça bitiş
 sirala|“Biri bisikletimi çaldı.”|{Somebody stole my bike.}|{robbed}|Nesne: {steal}
 sec|{innocent} ne demektir?|suçsuz|suçlu;yasal;zengin|{guilty} karşıtı
 yaz|“Yargıç” sözcüğünü İngilizce yaz.|{judge}||{j-u-d-g-e}

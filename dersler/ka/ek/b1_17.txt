@@ -96,7 +96,7 @@ kon: ბექა: ყველა ტაშს გვიკრავს! = Herk
 kon: თეკლა: ჰგონიათ, რომ ახალი ცეკვაა. = Yeni bir dans sanıyorlar.
 [dene]
 sec|Boşluğa ne gelir? {ქურდი ჩანთას ___.}|{იპარავს}|{უკრავს};{რეკავს};{თამაშობს}|hırsız çalar
-sec|Konuklar neden alkışladı?|Yeni bir dans sandılar.|Müzik güzeldi.;Düğün bitti.;Beka düştü.|{ახალი ცეკვაა}
+sec|Konuklar neden alkışladı?|Yeni bir dans sandılar.|Müzik güzeldi.;Düğün sonunda bitti.;Beka düştü.|{ახალი ცეკვაა}
 [test]
 esle|Fiili işiyle eşleştir.|{უკრავს}=gitar;{რეკავს}=zil;{იპარავს}=hırsız;{თამაშობს}=top||Hangi çalmak?
 sirala|“Kız kardeşim gitar çalıyor.”|{ჩემი და გიტარაზე უკრავს.}|{თამაშობს}|{-ზე უკრავს}
@@ -131,7 +131,7 @@ sec|Sonunda sahnede ne vardı?|sessizlik|üç şarkıcı;bir davul;otobüs|{„�
 [test]
 esle|İşi sözüyle eşleştir.|açılış={ქალბატონებო და ბატონებო!};alkış={შევხვდეთ ტაშით!};düzeltme={უფრო სწორად};istek={გთხოვთ}||Sunucu
 sirala|“Bayanlar baylar, konser başlıyor!”|{ქალბატონებო და ბატონებო, კონცერტი იწყება!}|{მთავრდება}|açılış
-sec|İkinci şarkıcı nereye gitti?|üçüncüyü karşılamaya|eve;yemeğe;hastaneye|{დასახვედრად}
+sec|İkinci şarkıcı nereye gitti?|üçüncüyü karşılamaya|dinlenmek için eve;yemeğe;hastaneye|{დასახვედრად}
 
 @ 5
 tablo: Bir ses nasıl olur?|Gürcüce;Türkçe|{ღრმა};derin|{მაღალი};tiz, yüksek|{დაბალი};pes, alçak|{თბილი};sıcak|{ხავერდოვანი};kadifemsi
@@ -157,7 +157,7 @@ orn: თვალები დახუჭე და მოუსმინე! =
 orn: ყველას გაუკვირდა. = Herkes şaşırdı.
 [dene]
 sec|Kasetteki ses kimindi?|dedenin dedesinin|Lukaʼnın;babasının;radyocunun|{ეს ბაბუაჩემია}
-sec|{სამი დრო მღეროდა} ne anlatır?|Kuşaklar bir şarkıda buluştu.|Üç saat söylediler.;Üç şarkı vardı.;Saat üçtü.|imge
+sec|{სამი დრო მღეროდა} ne anlatır?|Kuşaklar bir şarkıda buluştu.|Aynı şarkıyı üç saat söylediler.;Üç şarkı vardı.;Saat üçtü.|imge
 [test]
 sirala|“Uzaktan bir şarkı duyuluyordu.”|{შორიდან ერთი სიმღერა ისმოდა.}|{უსმენდა}|kendiliğinden: {ისმოდა}
 sec|{ხავერდოვანი ხმა} nasıl bir sestir?|yumuşak ve sıcak|tiz ve kırık;çok hızlı;duyulmayan|kadife gibi
@@ -191,7 +191,7 @@ kon: ზიპი: როგორც ჩანს, იმ პლანეტა
 kon: ზუპი: მაშინ იქ გავფრინდეთ! = O zaman oraya uçalım!
 [dene]
 sec|Altın plakta kaç müzik parçası var?|27|3;100;1.977|Voyager
-sec|Uzaylı Zupi neye şaştı?|Farklı sözlerin birlikte söylenmesine|Gezegenin rengine;Şarkının uzunluğuna;Sessizliğe|{მაგრამ ერთად}
+sec|Uzaylı Zupi neye şaştı?|Farklı sözlerin birlikte söylenmesine|Gezegenin rengine;Söylenen şarkının çok uzun olmasına;Sessizliğe|{მაგრამ ერთად}
 [test]
 esle|Sesi göreviyle eşleştir.|{მთქმელი}=başlatan;{ბანი}=taşıyan;{კრიმანჭული}=tepede dolaşan;{მსმენელი}=dinleyen||Çoksesli
 sirala|“Görünen o ki yağmur yağacak.”|{როგორც ჩანს, წვიმა იქნება.}|{იყო}|gelecek: {იქნება}
@@ -281,7 +281,7 @@ sec|Boşluğa ne gelir? {___ მუსიკა მესმის.} (Yemek yerk
 yaz|“Sessizlik” sözcüğünü Gürcüce yaz.|{სიჩუმე}||{სი-ჩუ-მე}
 sec|{მომღერალი} hangi sorunun yanıtıdır?|Kim söylüyor?|Ne söylendi?;Ne söylenecek?;Nerede söylendi?|yapan
 esle|İki yarıyı birleştir.|{თან ჭამს}={თან ლაპარაკობს};{დოლზე}={უკრავს};{ზარი}={რეკავს};{გასვლის}={შემდეგ}||Ünitenin kalıpları
-sec|{ქართული} dansında ne yasaktır?|erkeğin kadına dokunması|gülümsemek;müzik;dönmek|kültür notu
+sec|{ქართული} dansında ne yasaktır?|erkeğin kadına dokunması|gülümsemek;müzik;kadının hızlı dönmesi|kültür notu
 
 @@
 sec|{წასაკითხი წიგნი} nasıl bir kitaptır?|okunacak|okunmuş;okuyan;okunmamış ve yırtık|yapılacak

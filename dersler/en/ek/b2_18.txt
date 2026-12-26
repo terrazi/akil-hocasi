@@ -192,7 +192,7 @@ orn: What time did you get to London? = Londraʼya kaçta vardın?
 orn: The forecast is good for Sunday. = Pazar için hava tahmini iyi.
 kultur: Bu program gerçektir: {The Shipping Forecast}. İngiliz adalarının çevresindeki deniz 31 bölgeye ayrılır; {Dogger, Fisher, German Bight} gibi adlar hep aynı sırayla, saat yönünde okunur. Kökü, Amiral Robert FitzRoyʼun 1861ʼde telgrafla başlattığı fırtına uyarılarına uzanır; BBC onu 1925ʼten beri yayımlıyor. Metin birkaç yüz sözcüğü geçemez. Denizciler için güvenlik, karadakiler için ninni!
 [dene]
-sec|Bayan Bell programı neden dinliyor?|Babasının dönüşünü anımsattığı için|Teknesi olduğu için;Uyuyamadığı için;Coğrafya sevdiği için|{I could sleep}
+sec|Bayan Bell programı neden dinliyor?|Babasının dönüşünü anımsattığı için|Teknesi olduğu için;Uyuyamadığı için;Coğrafyayı okuldan beri sevdiği için|{I could sleep}
 sec|Yayında deniz kaç bölgeye ayrılır?|31|12;61;100|{The Shipping Forecast}
 [test]
 sirala|“Denizden uzaktayız.”|{We are far from the sea.}|{of}|{far from}
@@ -239,7 +239,7 @@ sirala|“Adaya hiç gitmedim.”|{I have never been to the island.}|{ever}|{nev
 yaz|“Rıhtım” sözcüğünü İngilizce yaz.|{quay}||{q-u-a-y} (kii okunur)
 sec|{They smiled at ___ .} (birbirlerine)|{each other}|{themselves};{another};{both}|karşılıklı
 sec|“Fırsatı kaçırma!” hangisidir?|{Don't miss the boat!}|{Don't lose the boat!};{Don't rock the boat!};{Don't leave the boat!}|{miss}
-sec|İyi deyim öyküsünün son cümlesi ne yapar?|Deyimin anlamını tersine çevirir.|Deyimi açıklar.;Yeni bir deyim ekler.;Özür diler.|şaşırtan son
+sec|İyi deyim öyküsünün son cümlesi ne yapar?|Deyimin anlamını tersine çevirir.|Deyimi açıklar.;Listeye yeni bir deyim ekler.;Özür diler.|şaşırtan son
 
 @ 8|Çeviri|Ünite atölyesi
 anlat: Özeti oku. Sonra evindeki üç eşyaya birer {phrasal verb} ver: {turn off the lamp, put away the shoes ...}
@@ -268,7 +268,7 @@ soz: noon = öğle
 soz: note = not
 anlat: Yazma görevi: Bay Gow taksiciye bir yanıt yazar. Dört cümle; bir deniz deyimi ve bir {phrasal verb} kullansın.
 [dene]
-sec|Not Bay Gowʼa ne verdi?|yeniden bir iş, bir anlam|para;bir taksi;bir tekne|{He can find our street now.}
+sec|Not Bay Gowʼa ne verdi?|yeniden bir iş, bir anlam|para;bir taksi;eski, küçük bir tekne|{He can find our street now.}
 sec|“Yolculuk iki saat sürüyor.” hangisidir?|{The journey takes two hours.}|{The travel takes two hours.};{The voyage makes two hours.};{The trip is during two hours.}|{journey}
 sirala|“Bathʼa günübirlik gittik.”|{We went on a day trip to Bath.}|{travel}|{day trip}
 yaz|“Deniz feneri” sözcüğünü İngilizce yaz.|{lighthouse}||{light-house}
@@ -276,7 +276,7 @@ dinle|{He packed one bag.}|Bir çanta hazırladı.|Bir çanta aldı.;Çantasın�
 [test]
 sec|{Then he cleaned the glass.} neyi gösterir?|İşine yeniden başladı.|Evi satacak.;Gitmeye hazırlanıyor.;Canı sıkılıyor.|fenerin camı
 sirala|“İyi yolculuklar dilerim!”|{I wish you a safe journey!}|{travel}|{safe journey}
-dinle|{It was too dark, and nothing turned.}|Fazla karanlıktı ve hiçbir şey dönmüyordu.|Çok geçti ve kimse dönmedi.;Karanlıkta yolu döndü.;Işık çok parlaktı.|{turn}
+dinle|{It was too dark, and nothing turned.}|Fazla karanlıktı ve hiçbir şey dönmüyordu.|Çok geçti ve kimse dönmedi.;Karanlıkta yanlış yola döndü ve kayboldu.;Işık çok parlaktı.|{turn}
 esle|“Yolculuk”u eşleştir.|{journey}=yol ve süre;{trip}=gidip dönmek;{voyage}=uzun deniz yolculuğu;{travel}=genel olarak gezme||Dört yolculuk
 yaz|“Öğle” sözcüğünü İngilizce yaz.|{noon}||{n-o-o-n}
 sec|Boşluğa ne gelir? {She works as a lighthouse ___ .}|{keeper}|{holder};{taker};{maker}|bekçi

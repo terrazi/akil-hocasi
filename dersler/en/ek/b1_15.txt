@@ -94,7 +94,7 @@ sec|Söylenti gerçekte nereden çıktı?|kapıdaki yazıdan|gazeteden;müdürde
 [test]
 esle|Sözcüğü anlamıyla eşleştir.|{fact}=olgu;{opinion}=görüş;{rumour}=söylenti;{truth}=gerçek||Haber okuru
 sirala|“Sana iki haberim var.”|{I have two pieces of news for you.}|{piece}|çoğul: {pieces}
-sec|{reportedly} yazarın ne kadar emin olduğunu gösterir?|Tam emin değil, aktarıyor.|Kesin biliyor.;Yalan söylüyor.;Kendisi gördü.|bildirildiğine göre
+sec|{reportedly} yazarın ne kadar emin olduğunu gösterir?|Tam emin değil, aktarıyor.|Kesin biliyor, kanıtı var.;Yalan söylüyor.;Kendisi gördü.|bildirildiğine göre
 
 @ 4
 tablo: The top of the story|Question;Answer|{Who?};{a frog}|{What?};{stopped a lesson}|{Where?};{in Room 4}|{When?};{on Tuesday morning}|{Why?};{It liked the warm piano.}
@@ -153,11 +153,11 @@ orn: She tied a string to the box. = Kutuya bir ip bağladı.
 orn: Do you believe in ghosts? = Hayaletlere inanır mısın?
 [dene]
 sec|Bert gerçeği ne zamandan beri biliyordu?|{since 1958}|{since 1957};{since that morning};{He never knew.}|{I've known since 1958.}
-sec|Bert neden sustu?|Kimin ona eşlik edeceğini merak etti.|Utanıyordu.;Unutmuştu.;Torununa kızdı.|{believe in it with me}
+sec|Bert neden sustu?|Kimin ona eşlik edeceğini merak etti.|Utanıyordu.;Unutmuştu.;Torununun söylediği söze çok kızdı.|{believe in it with me}
 [test]
 sirala|“Bu gürültüye dayanamıyorum.”|{I cannot bear this noise.}|{bears}|{cannot} + yalın
 sec|Torunun yaptığı şey için en doğru sözcük hangisi?|{kindness}|{theft};{revenge};{anger}|sevgi dolu bir şaka
-dinle|{Nobody told him that it was a joke.}|Bunun şaka olduğunu ona kimse söylemedi.|Kimseye şaka yapmadı.;Şakayı kimse beğenmedi.;Herkes ona şaka yaptı.|{nobody told him}
+dinle|{Nobody told him that it was a joke.}|Bunun şaka olduğunu ona kimse söylemedi.|O gün kimseye hiç şaka yapmadığını söyledi.;Şakayı kimse beğenmedi.;Herkes ona şaka yaptı.|{nobody told him}
 
 @ 6
 tablo: How news travelled|Way;Speed|{on foot};{days}|{on horseback};{hours}|{by telegraph};{minutes}|{online};{seconds}
@@ -217,7 +217,7 @@ orn: We've run out of milk. = Sütümüz bitti.
 orn: According to the map, we are in the lake. = Haritaya göre gölün içindeyiz.
 anlat: Konuşma görevi: Evinden ya da sokağından bir dakikalık bülten sun: üç küçük haber + hava durumu. En az iki edilgen, bir {According to ...}, bir {And finally} olsun. Masaya otur, kâğıtlarını düzelt, öyle başla!
 [dene]
-sec|Altmış ekmeği kim almış olabilir? (çıkarım)|güvercinleri besleyen biri|fırıncı;asansörcü;şemsiyenin sahibi|{never looked happier}
+sec|Altmış ekmeği kim almış olabilir? (çıkarım)|güvercinleri besleyen biri|fırıncı;asansörcü;şemsiyenin yeni sahibi|{never looked happier}
 sec|{According to ___, rain is coming.}|{the radio}|{me};{my opinion};{I}|başka kaynak
 dinle|{The lift is being repaired.}|Asansör onarılıyor.|Asansör onarıldı.;Asansörü onaracağım.;Asansör yeni.|{is being}
 sirala|“Sütümüz bitti.”|{We have run out of milk.}|{ran}|{have run out of}
@@ -262,9 +262,9 @@ sec|Posyʼye göre haber nedir?|olmuş ama bilinmeyen şey|üzücü olan şey;ü
 sec|“Hazine bulunduğu bildirildi.” hangisidir?|{A treasure has reportedly been found.}|{A treasure reported to find.};{A treasure is finding.};{They reportedly a treasure.}|{reportedly}
 sirala|“Eski köprü hâlâ ayakta.”|{The old bridge is still standing.}|{yet}|{still} hâlâ
 yaz|“Hazine” sözcüğünü İngilizce yaz.|{treasure}||{trea-sure}
-dinle|{No news is good news.}|Haber gelmemesi iyi haberdir.|İyi haber yok.;Yeni haberler güzel.;Haberler iyi değil.|atasözü
+dinle|{No news is good news.}|Haber gelmemesi iyi haberdir.|Bugün hiç iyi haber yokmuş.;Yeni haberler güzel.;Haberler iyi değil.|atasözü
 [test]
-sec|İnsanlar neden başlarını kaldırdı?|Kimin gülümsediğini görmek için|Tren geldiği için;Yağmur başladığı için;Posy bağırdığı için|{to see who had smiled}
+sec|İnsanlar neden başlarını kaldırdı?|Kimin gülümsediğini görmek için|Tren geldiği için;Yağmur başladığı için;Posy birden yüksek sesle bağırdığı için|{to see who had smiled}
 sirala|“Ona üç soru soruldu.” (erkek)|{He was asked three difficult questions.}|{asks}|edilgen
 dinle|{The bridge has been repaired.}|Köprü onarıldı.|Köprü onarılıyor.;Köprü onarılacak.;Köprüyü onardık.|{has been}
 sec|Boşluğa ne gelir? {The cake ___ by midnight.} (gelecek)|{will be eaten}|{will eat};{is eating};{will been eaten}|{will be} + üçüncü biçim

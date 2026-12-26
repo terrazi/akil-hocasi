@@ -60,7 +60,7 @@ kon: Student: Does English have any rules at all? = İngilizcenin hiç kuralı v
 kon: Teacher: Plenty. They're just not all from the same century. = Bol bol. Yalnız hepsi aynı yüzyıldan değil.
 [dene]
 sec|{one sheep, two ___}|{sheep}|{sheeps};{shoop};{sheepen}|değişmez
-sec|{moose} neden {meese} olmaz?|Sözcük eski kuraldan sonra geldi.|Hayvan çok büyüktür.;Yazımı zordur.;Çoğulu yoktur.|dört yüz yıl önce
+sec|{moose} neden {meese} olmaz?|Sözcük eski kuraldan sonra geldi.|Hayvan çoğul olamayacak kadar büyüktür.;Yazımı zordur.;Çoğulu yoktur.|dört yüz yıl önce
 [test]
 esle|Teki çoğuluyla eşleştir.|{child}={children};{mouse}={mice};{ox}={oxen};{house}={houses}||Dört yol
 sirala|“Mutfak pırıl pırıldı.”|{The kitchen was spick and span.}|{fro}|deyim
@@ -158,7 +158,7 @@ sec|{I wonder ___ it's true.}|{whether}|{that};{what};{does}|-ip -mediğini
 [test]
 sirala|“Resim yapmakta çok iyidir.” (kadın)|{She is very good at drawing.}|{in}|{good at}
 sec|Hangi ayrıntı büyük deftere girmez?|değirmencinin sesi|saban sayısı;değirmen sayısı;adam sayısı|sayılamaz
-dinle|{A strange dog followed me home.}|Yabancı bir köpek eve dek peşimden geldi.|Köpeğim evi izledi.;Köpek evde beni bekledi.;Evde yabancı bir köpek var.|{follow}
+dinle|{A strange dog followed me home.}|Yabancı bir köpek eve dek peşimden geldi.|Köpeğim evi izledi.;Yabancı bir köpek bütün gün evde beni bekledi.;Evde yabancı bir köpek var.|{follow}
 
 @ 6
 tablo: Things that say “I”|Thing;What it says|eski bir takı;{Alfred ordered me to be made.}|kitap kapağı;{This book belongs to Lucy.}|kapı;{Push me!}
@@ -185,7 +185,7 @@ kon: Guide: And what does it say? = Peki ne diyor?
 kon: Visitor: “Battery low.” = “Pil azaldı.”
 kultur: Bu takının adı Alfred Mücevheri. 1693ʼte Somersetʼte tarla sürülürken bulundu, bugün Oxfordʼdaki Ashmolean Müzesiʼnde. Altın, mine ve kaya kristalinden yapılmıştır. Kenarındaki yazı Eski İngilizcedir: “Alfred beni yaptırdı.” Araştırmacıların çoğu onu, okurken satır izlemeye yarayan bir çubuğun başı sayar.
 [dene]
-sec|Alfred Mücevheri büyük olasılıkla ne işe yarıyordu?|okurken satır izlemeye|taç süslemeye;kapı açmaya;para saymaya|işaret çubuğu
+sec|Alfred Mücevheri büyük olasılıkla ne işe yarıyordu?|okurken satır izlemeye|kralın tacını süslemeye;kapı açmaya;para saymaya|işaret çubuğu
 sec|{The results speak for themselves.} ne demektir?|Açıklamaya gerek yok.|Sonuçlar gizli.;Sonuçlar yanlış.;Kimse konuşmuyor.|ortada
 [test]
 sirala|“Kral bir köprü yapılmasını buyurdu.”|{The king ordered a bridge to be built.}|{building}|{order ... to be}
@@ -222,7 +222,7 @@ yanlis: {You would need boat.}|{You would need a boat.}|sayılan tekil ad: {a}
 orn: We rowed across the lake. = Kürek çekerek gölü geçtik.
 orn: The house has a tall chimney. = Evin uzun bir bacası var.
 [dene]
-sec|Anne neden döşemeyi yıkadı?|Evine son saygısını gösterdi.|Göl kirliydi.;Konuk bekliyordu.;Su erken geldi.|onur
+sec|Anne neden döşemeyi yıkadı?|Evine son saygısını gösterdi.|Gölün suyu çok kirliydi.;Konuk bekliyordu.;Su erken geldi.|onur
 sec|Bay Haleʼin elinde bugün ne var?|evin anahtarı|köyün haritası;annesinin fotoğrafı;bir tuğla|{I've still got the key.}
 dinle|{We left on a Tuesday.}|Bir salı günü ayrıldık.|Salı günleri geliriz.;Salı günü kaldık.;Perşembe ayrıldık.|{on} + gün
 sirala|“Kürek çekerek gölü geçtik.”|{We rowed across the lake.}|{along}|{across} karşıya
@@ -265,18 +265,18 @@ soz: complete = eksiksiz, tam
 soz: from farm to farm = çiftlik çiftlik
 anlat: Yazma görevi: Tavuklardan birinin ağzından altı cümle yaz. Pencereden ne görüyor? En az iki ortaçlı yapı kullan.
 [dene]
-sec|Kale gerçekte nerede?|çevredeki çiftliklerde|gölün altında;müzede;başka ülkede|{Everywhere}
+sec|Kale gerçekte nerede?|çevredeki çiftliklerde|gölün en derin yerinde;müzede;başka ülkede|{Everywhere}
 sec|“Bir elma kaldı.” hangisidir?|{There is one apple left.}|{One apple stayed.};{One apple is remaining it.};{It left one apple.}|{left}
 sirala|“Ne kadar zaman kaldı?”|{How much time is left?}|{stays}|{be left}
 yaz|“Kuyu” sözcüğünü İngilizce yaz.|{well}||{w-e-l-l}
 dinle|{Then he began to measure.}|Sonra ölçmeye başladı.|Sonra kızmaya başladı.;Ölçmeyi bıraktı.;Önce ölçtü.|{began to}
 [test]
-sec|Profesörün öfkesi neden geçti?|Kalenin dağılmış ama yaşıyor olduğunu gördü.|Çiftçi özür diledi.;Para aldı.;Yanlış yere gelmişti.|yeniden kurdu
+sec|Profesörün öfkesi neden geçti?|Kalenin dağılmış ama yaşıyor olduğunu gördü.|Çiftçi özür diledi.;Para aldı.;Yanlış köye geldiğini sonunda kendisi de anladı.|yeniden kurdu
 sirala|“Bir hafta teyzemde kaldık.”|{We stayed with my aunt for a week.}|{remained}|{stay with}
-dinle|{Needing stones, he went up to the castle.}|Taş gerektiği için kaleye çıktı.|Kaleden taş attı.;Kaleye taş götürdü.;Kale için taş aradı.|ortaç: neden
+dinle|{Needing stones, he went up to the castle.}|Taş gerektiği için kaleye çıktı.|Kaleden taş attı.;Kaleye bir araba dolusu taş götürdü.;Kale için taş aradı.|ortaç: neden
 sec|Boşluğa ne gelir? {___ a map, he looked around.}|{Holding}|{Held of};{Hold};{Having hold}|aynı anda
 yaz|“Hazine” sözcüğünü İngilizce yaz.|{treasure}||{trea-sure}
-sec|Son cümle neden gülümsetir?|Kral penceresinden tavuk bakıyor.|Tavuklar konuşuyor.;Kral geri dönüyor.;Yağmur duruyor.|yüce + sıradan
+sec|Son cümle neden gülümsetir?|Kral penceresinden tavuk bakıyor.|Tavuklar konuşuyor.;Eski kral kalesine geri dönüyor.;Yağmur duruyor.|yüce + sıradan
 esle|“Kaldı”yı eşleştir.|otelde={stayed};kapalı={remained};bir tane={left};geride={left behind}||Dört “kaldı”
 sec|{from farm to farm} ne demektir?|çiftlik çiftlik|çiftlikten eve;çiftliğe karşı;iki çiftlik arası|{from ... to ...}
 

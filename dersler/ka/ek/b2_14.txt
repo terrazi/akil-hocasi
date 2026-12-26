@@ -93,7 +93,7 @@ kon: ლუკა: კარგი. ცოტა დავალება, დ�
 kon: მასწავლებელი: ვინ არის მომხრე? = Kim destekliyor?
 kon: მაკა: ყველა, თქვენს გარდა! = Sizden başka herkes!
 [dene]
-sec|Maka hangi düşünceyi savunuyor?|Hak ile ödev birlikte gelir.|Ödev gereksizdir.;Teneffüs kötüdür.;Yasa yazılmamalı.|{უფლება} – {მოვალეობა}
+sec|Maka hangi düşünceyi savunuyor?|Hak ile ödev birlikte gelir.|Ödev gereksizdir.;Teneffüs kötüdür.;Yasa hiçbir zaman yazılmamalı.|{უფლება} – {მოვალეობა}
 sec|“Haklısın.” hangisidir?|{მართალი ხარ.}|{სამართალი ხარ.};{სიმართლე ხარ.};{მოსამართლე ხარ.}|{მართალი}
 [test]
 esle|Aileyi eşleştir.|{სამართალი}=hukuk;{სიმართლე}=gerçek;{სამართლიანი}=adil;{მოსამართლე}=yargıç||{მართალი}
@@ -127,7 +127,7 @@ kon: მოსამართლე: გადაწყდა: მელა ე�
 kon: მელა: ეს ძალიან მკაცრია! = Bu çok ağır!
 [dene]
 sec|{მტკიცებულება აღარ არსებობს} sözü neyi ele veriyor?|Peyniri yediğini|Peynirin düşmediğini;Karganın yalan söylediğini;Yargıcın yanıldığını|şaka
-sec|Ceza neden komiktir?|Tilki övdüğü sesi dinlemek zorunda.|Karga susacak.;Peynir geri gelecek.;Yargıç şarkı söyleyecek.|{კარგი მუსიკა მიყვარს}
+sec|Ceza neden komiktir?|Tilki övdüğü sesi dinlemek zorunda.|Karga susacak.;Peynir geri gelecek.;Yargıç akşama dek şarkı söyleyecek.|{კარგი მუსიკა მიყვარს}
 [test]
 esle|Kişiyi işiyle eşleştir.|{ბრალმდებელი}=suçlar;{დამცველი}=savunur;{მოწმე}=gördüğünü anlatır;{მოსამართლე}=karar verir||Mahkeme
 sirala|“Elma ağaçtan düştü.”|{ვაშლი ხიდან ჩამოვარდა.}|{ხეზე}|{-დან}
@@ -190,11 +190,11 @@ orn: ამ ფილმის რეჟისორი ვინ არის? 
 kultur: {„ქრისტინე“} 1916–1918 arasında çekildi; yönetmeni Aleksandre Tsutsunava, yapımcısı Germane Gogitidzeʼydi. Çoğu kaynak onu “ilk Gürcü konulu filmi” sayar. Oysa aynı yönetmen 1909ʼda bugün yitik olan başka bir film çekmişti: {„ბერიკაობა-ყეენობა“}. “Kristine”nin de ancak bir bölümü günümüze ulaştı. Bir yerde “ilk” sözcüğünü görünce bu ünitenin sorusunu sor: Kanıtı ne?
 [dene]
 sec|Vanoʼya göre film neyi kurtardı?|yüzleri|kitabı;sesi;kutuyu|{სახეები}
-sec|“İlk film” sözüne neden dikkat etmeli?|Daha erken, yitik bir film var.|Film renkliydi.;Yönetmeni bilinmiyor.;Öyküsü yok.|1909
+sec|“İlk film” sözüne neden dikkat etmeli?|Daha erken, yitik bir film var.|Film renkliydi.;Yönetmeninin adı bilinmiyor.;Öyküsü yok.|1909
 [test]
 sirala|“Kitabın bir sayfası eksik.”|{წიგნს ერთი გვერდი აკლია.}|{წიგნი}|{-ს აკლია}
 esle|Yazarı bakışıyla eşleştir.|Ilia=ironi;Kazbegi=dağın onuru;Ninoşvili=içeriden;Tsutsunava=kamera||Gerçekçiler
-sec|{ესე იგი} ne işe yarar?|sonucu başka sözle söyler|soru sorar;yadsır;selam verir|yani
+sec|{ესე იგი} ne işe yarar?|sonucu başka sözle söyler|soru sorar;yadsır;konuşanlara selam verir|yani
 
 @ 7|Konuşma|Arabulucu: İki komşu, bir trombon
 anlat: Her anlaşmazlık mahkemeye gitmez. Arabulucu ({შუამავალი}) karar vermez, dinletir. Kuralı şudur: Yanıt vermeden önce ötekinin sözünü yinele. Dinle ve bak: Buzlar hangi sözde çözülüyor?
@@ -269,13 +269,13 @@ soz: წილი = pay
 soz: დაისხა = kendine koydu (içecek)
 anlat: Yazma görevi: Aynı yöntemi başka bir paylaşıma uygula: iki çocuk, tek pencere yanı; iki kardeş, tek oda. Altı cümle; bir {თუმცა}, bir {მაშასადამე} kullan.
 [dene]
-sec|“Biri keser, öteki seçer” neden adildir?|Kesen, eşit kesmek zorunda kalır.|Büyük olan çok alır.;Nine karar verir.;Kek büyür.|kural işi görür
+sec|“Biri keser, öteki seçer” neden adildir?|Kesen, eşit kesmek zorunda kalır.|Büyük olan çok alır.;Hangi payın büyük olduğuna nine karar verir.;Kek büyür.|kural işi görür
 sec|“Doğru yanıt” hangisidir?|{სწორი პასუხი}|{ნამდვილი პასუხი};{მართალი პასუხი};{სიმართლე პასუხი}|{სწორი}
 sirala|“O hep doğruyu söyler.”|{ის ყოველთვის სიმართლეს ამბობს.}|{სწორი}|{სიმართლე}
 yaz|“Cetvel” sözcüğünü Gürcüce yaz.|{სახაზავი}||{სა-ხაზ-ავი}
 dinle|{ნაჭრები თანაბარი იყო.}|Dilimler eşitti.|Dilimler küçüktü.;Dilim kalmamıştı.;Dilimleri seçti.|{თანაბარი}
 [test]
-sec|En büyük pay sonunda neden ninede?|İki kardeş de yarısını verdi.|Kendisi kesti.;Kardeşler yemedi.;Keki o yaptı.|yarım + yarım
+sec|En büyük pay sonunda neden ninede?|İki kardeş de yarısını verdi.|Kendisi kesti.;Kardeşler keki hiç sevmedi.;Keki o yaptı.|yarım + yarım
 sirala|“Bu gerçek altın mı?”|{ეს ნამდვილი ოქროა?}|{სწორი}|{ნამდვილი}
 dinle|{უმცროსმა ვერ აირჩია.}|Küçük olan seçemedi.|Küçük olan seçmek istemedi.;Küçüğü seçtiler.;Küçük olan seçti.|{ვერ}
 esle|“Doğru” sözünü eşleştir.|{სწორი}=yanıt;{მართალი}=kişi;{ნამდვილი}=eşya;{სიმართლე}=gerçeğin kendisi||Dört doğru

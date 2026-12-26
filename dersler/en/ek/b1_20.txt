@@ -122,7 +122,7 @@ kon: Nina: Yes! There was bread, so there were mice. And there were mice, so ...
 kon: Teacher: ... there were cats. Brilliant! = ... kediler vardı. Harika!
 kon: Nina: To sum up: never waste a picture. = Özetle: Hiçbir resmi boşa harcamayın.
 [dene]
-sec|Nina yanlış resimleri nasıl kurtardı?|Kediyi ekmeğin öyküsüne bağladı.|Resimleri sildi.;Sunumu bıraktı.;Konuyu öğretmene verdi.|ekmek – fare – kedi
+sec|Nina yanlış resimleri nasıl kurtardı?|Kediyi ekmeğin öyküsüne bağladı.|Resimleri sildi.;Sunumu bıraktı.;Bütün konuyu öğretmene bıraktı.|ekmek – fare – kedi
 sec|{Never mind.} ne demektir?|Önemli değil.|Asla düşünme!;Aklım yok.;Dikkat et!|boş ver
 [test]
 esle|Sorunu sözle eşleştir.|resim yok={I'll describe it.};zor soru={I'll find out.};ses az={Can you hear me?};telaş={Don't panic!}||Sakin sunucu
@@ -160,7 +160,7 @@ sec|{Neither of them was hers.} nasıl çevrilir?|İkisi de onun değildi.|İkis
 sec|{rain cats and dogs} çevrilirken ne korunmalı?|anlamı|kediler;köpekler;sözcük sayısı|deyim
 [test]
 sirala|“Bu kimin ayakkabısı?”|{Whose shoe is this?}|{Who}|iyelik: {whose}
-sec|Denizin yanıtı nasıl bir ton taşıyor?|mahcup ve sevimli|öfkeli;resmî;alaycı|{This is all I've got.}
+sec|Denizin yanıtı nasıl bir ton taşıyor?|mahcup ve sevimli|öfkeli;çok resmî ve soğuk;alaycı|{This is all I've got.}
 esle|Günlük sözcüğü resmî olanla eşleştir.|{kid}={minor};{get}={obtain};{help}={assist};{ask for}={request}||Sözcüğün giysisi
 
 @ 6
@@ -185,11 +185,11 @@ orn: The dog is loyal to its owner. = Köpek sahibine sadıktır.
 orn: The word disappeared, but the idea stayed. = Sözcük yok oldu ama düşünce kaldı.
 kultur: Asteriksʼin küçük köpeğinin Fransızca adı {Idéfix}ʼtir: {idée fixe}, yani “saplantı”. İngilizceye çeviren Anthea Bell ile Derek Hockridge ona {Dogmatix} dedi: hem {dogmatic} (dediğim dedik) hem de içinde {dog} (köpek) var! Kimi eleştirmenler, bu adın özgününden bile iyi olduğunu söyler.
 [dene]
-sec|{You translated my face} ne demek ister?|Duygumu ve şakamı aktardın.|Fotoğrafımı çizdin.;Yüzümü tanıdın.;Adımı değiştirdin.|imge
-sec|Walter {bank} için neden özür diledi?|İki anlamlı sözcük çeviriyi zorlar.|Parası yoktu.;Bankada çalışıyordu.;Kitap çok uzundu.|kıyı ve banka
+sec|{You translated my face} ne demek ister?|Duygumu ve şakamı aktardın.|Fotoğrafımı çizdin.;Yüzümü uzaktan görüp tanıdın.;Adımı değiştirdin.|imge
+sec|Walter {bank} için neden özür diledi?|İki anlamlı sözcük çeviriyi zorlar.|Parası yoktu.;Eskiden bir bankada çalışıyordu.;Kitap çok uzundu.|kıyı ve banka
 [test]
 sirala|“Başta sevmemiştim ama şimdi bayılıyorum.”|{At first I did not like it, but now I love it.}|{First}|{at first}
-sec|{Dogmatix} adı neden başarılıdır?|İki anlamı birden taşır.|Kısadır.;Fransızcadır.;Okunması zordur.|{dogmatic + dog}
+sec|{Dogmatix} adı neden başarılıdır?|İki anlamı birden taşır.|Kısadır.;Fransızcadır.;Çocuklar için okunması zordur.|{dogmatic + dog}
 dinle|{The word disappeared, but the idea stayed.}|Sözcük yok oldu ama düşünce kaldı.|Düşünce yok oldu, sözcük kaldı.;Sözcüğü bulamadım.;Yeni bir düşüncem var.|{disappear – stay}
 
 @ 7|Yazma|A letter to my future self
@@ -218,7 +218,7 @@ orn: When you see her, give her this letter. = Onu görünce bu mektubu ver.
 orn: He collects stamps and stories. = Pul ve öykü biriktirir.
 anlat: Yazma görevi: Beş yıl sonraki kendine sekiz tümce yaz. Altı adımı izle. Kâğıda yaz, zarfa koy, üstüne açılacağı tarihi at ve bir kitabın arasına sakla. Gerçekten!
 [dene]
-sec|Yazan bir yıl önce neyi yapamıyordu?|İngilizce sandviç istemeyi|film izlemeyi;çay yapmayı;pul toplamayı|{couldn't order}
+sec|Yazan bir yıl önce neyi yapamıyordu?|İngilizce sandviç istemeyi|film izlemeyi;çay yapmayı;yabancı pul toplamayı|{couldn't order}
 sec|{When you ___ this, call me.}|{read}|{will read};{reads};{are read}|{when} ardından {will} yok
 dinle|{I hope you are still curious.}|Umarım hâlâ meraklısındır.|Umarım artık merak etmiyorsundur.;Neden meraklısın?;Merak etme, umut var.|{still}
 sirala|“Pul ve öykü biriktirir.” (erkek)|{He collects stamps and stories.}|{collect}|tekil: {collects}
@@ -262,7 +262,7 @@ soz: thin = ince
 soz: except for = dışında
 anlat: Yazma görevi: Mavi kitabın son sayfasını yaz. On tümce, istediğin zamanlar, istediğin son. Sonra bugünün tarihini at. B1 tamam: {Well done!}
 [dene]
-sec|Mavi kitap kimin öyküsüydü?|anlatanın kendi yaşamı|kitapçının;denizcinin;küçük kızın|{My name was on the cover.}
+sec|Mavi kitap kimin öyküsüydü?|anlatanın kendi yaşamı|kitapçının;yaşlı bir denizcinin;küçük kızın|{My name was on the cover.}
 sec|“Uyuyakalmışım!” hangisidir?|{I must have fallen asleep!}|{I must fall asleep!};{I can't have fallen asleep!};{I will fall asleep!}|yeni fark etme
 sirala|“İzmirʼe taşınmışlar.”|{Apparently, they have moved to Izmir.}|{moving}|söylenti
 yaz|“Liman” sözcüğünü İngilizce yaz.|{harbour}||İngiliz yazımı: {-our}

@@ -29,7 +29,7 @@ kon: Arthur: In general. = Genel olarak.
 kon: Peg: I must be. I've never thought to ask. = Olmalıyım. Sormak hiç aklıma gelmedi.
 [dene]
 sec|{“Is the shop closed?” “I'm ___ so.”} (ne yazık ki evet)|{afraid}|{sorry to};{sad for};{hope}|{I'm afraid so}
-sec|Peg mutluluğunu nasıl anlatıyor?|sormaya gerek duymamasıyla|yanık ekmekle;gülerek;uzun uzun|{I've never thought to ask.}
+sec|Peg mutluluğunu nasıl anlatıyor?|sormaya gerek duymamasıyla|yanık ekmekle;gülerek;uzun uzun konuşarak|{I've never thought to ask.}
 [test]
 esle|Yanıtı olumsuzuyla eşleştir.|{I hope so.}={I hope not.};{I think so.}={I don't think so.};{I'm afraid so.}={I'm afraid not.};{I guess so.}={I guess not.}||{so – not}
 sirala|“Temiz olan var mı?” (fincanlar)|{Are there any clean ones?}|{one}|çoğul: {ones}
@@ -61,7 +61,7 @@ oku: Mother never laughed at the string. When he died she gave me one piece. Too
 oku: "Next, please!" And what was it I came for? = “Sıradaki lütfen!” Peki ben ne için gelmiştim?
 [dene]
 sec|{Did I turn off the oven?} neden araya giriyor?|Düşünce öyle akar.|Postanede fırın var.;Babası fırıncıydı.;Yazar yanılmış.|sıçrama
-sec|Bu parçanın gizli ipi nedir?|babanın sakladığı ip|bebek;pullar;kuyruk|{string}
+sec|Bu parçanın gizli ipi nedir?|babanın sakladığı ip|kızın eski bebeği;pullar;kuyruk|{string}
 [test]
 sirala|“Bu şarkı bana seni anımsatıyor.”|{This song reminds me of you.}|{to}|{remind of}
 sec|{too short ___ use}|{to}|{for};{that};{than}|{too ... to}
@@ -94,7 +94,7 @@ kon: Owner: "Nell, seven." Is that you? = “Nell, yedi.” Siz misiniz?
 kon: Visitor: I hope so. = Umarım öyledir.
 kon: Owner: Then come in. My son has started a line next to yours. = Öyleyse içeri girin. Oğlum sizinkinin yanına kendi çizgisini başlattı.
 [dene]
-sec|{I hope so.} yanıtı burada neden düşündürücü?|O kızdan geriye ne kaldığını soruyor.|Adını unutmuş.;Ev sahibine kızmış.;Yalan söylüyor.|{Is that you?}
+sec|{I hope so.} yanıtı burada neden düşündürücü?|O kızdan geriye ne kaldığını soruyor.|Adını unutmuş.;Ev sahibine kızmış.;Arkadaşlarına bilerek yalan söylüyor.|{Is that you?}
 sec|{a ___ decision} (tarihî, çok önemli)|{momentous}|{momentary};{moment};{monthly}|önemli
 [test]
 sirala|“Eskiden burada yaşardım.”|{I used to live here.}|{living}|{used to}
@@ -129,8 +129,8 @@ soz: washing-up = bulaşık
 soz: throw away = atmak
 soz: nearly = neredeyse
 [dene]
-sec|{I don't know which hundred.} ne anlatır?|İyi sözcük, kötüler yazılınca bulunur.|Saymayı bilmiyor.;Az yazmak iyidir.;Sözlüğü yok.|taslak
-sec|Hazel kızı nasıl yüreklendirdi?|Kötü taslağı yolun parçası sayarak|Öyküyü överek;Ona ödül vererek;Yazmamasını söyleyerek|{You're nearly there.}
+sec|{I don't know which hundred.} ne anlatır?|İyi sözcük, kötüler yazılınca bulunur.|Saymayı bilmiyor.;Az yazmak her zaman daha iyidir.;Sözlüğü yok.|taslak
+sec|Hazel kızı nasıl yüreklendirdi?|Kötü taslağı yolun parçası sayarak|Öyküsünü herkesin önünde överek;Ona ödül vererek;Yazmamasını söyleyerek|{You're nearly there.}
 [test]
 sirala|“Düşüncelerini nereden buluyorsun?”|{Where do you get your ideas?}|{when}|{get ideas}
 sec|{___ sugar do you take?}|{How much}|{How many};{How long};{How often}|sayılmaz
@@ -161,7 +161,7 @@ orn: I heard somebody singing. = Birinin şarkı söylediğini duydum.
 orn: She left without saying goodbye. = Vedalaşmadan gitti.
 orn: Somebody is knocking. = Biri kapıyı çalıyor.
 [dene]
-sec|Komşu neden tuz istedi?|Kapıyı çalmak için bir neden gerekiyordu.|Tuzu bitmişti.;Yemek yapıyordu.;Tuz ödünç vermişti.|{I had two boxes of it.}
+sec|Komşu neden tuz istedi?|Kapıyı çalmak için bir neden gerekiyordu.|Tuzu bitmişti.;Yemek yapıyordu.;Ona geçen hafta kendi tuzunu ödünç vermişti.|{I had two boxes of it.}
 sec|{He went out without ___ his coat.}|{taking}|{to take};{take};{took}|{without} + {-ing}
 [test]
 sirala|“Birinin şarkı söylediğini duydum.”|{I heard somebody singing.}|{to}|{hear} + {-ing}
@@ -195,7 +195,7 @@ orn: The bank is opposite the station. = Banka istasyonun karşısında.
 orn: She wrote with the paper on her knees. = Kâğıdı dizine koyup yazdı.
 kultur: Virginia Woolf “bir yazara kendine ait bir oda gerekir” diye yazmıştı. Onun odası, {Monk's House} adlı köy evinin bahçesinde ahşap bir kulübeydi: önce dönüştürülmüş bir alet barakası, 1934ʼten sonra manzaralı yeni bir yapı. Sabahları bahçeyi geçer, öğlene dek yazardı. Ev de kulübe de bugün ziyaret edilebiliyor. Mansfield ile dost ve rakiptiler; ikisi de küçük bir anın bütün bir yaşamı taşıyabileceğine inanıyordu.
 [dene]
-sec|{Then write about the car park.} öğüdü ne der?|Yazmak için güzel manzara gerekmez.|Taşınmalısın.;Yazmak zordur.;Arabanı buraya bırak.|sıradan olan yeter
+sec|{Then write about the car park.} öğüdü ne der?|Yazmak için güzel manzara gerekmez.|Hemen başka bir eve taşınmalısın.;Yazmak zordur.;Arabanı buraya bırak.|sıradan olan yeter
 sec|{What are these keys ___ ?} (ne için)|{for}|{of};{to};{at}|{What ... for?}
 [test]
 sirala|“Banka istasyonun karşısında.”|{The bank is opposite the station.}|{from}|{opposite}
@@ -234,7 +234,7 @@ orn: Where was I? Oh yes, the key. = Nerede kalmıştım? Ha evet, anahtar.
 orn: A button has come off my shirt. = Gömleğimin bir düğmesi kopmuş.
 anlat: Şimdi sen konuş: Cebinden ya da çantandan bir nesne çıkar. Bir dakika konuş: bir yerle başla, bir anıya sap, nesneye dön. Kaydet; “er”leri say, sonra yeniden yap.
 [dene]
-sec|Joelʼi ne kurtardı?|tanımı bırakıp bir yere gitmesi|hızlı konuşması;Veraʼnın yardımı;sürenin bitmesi|{There is a tin ...}
+sec|Joelʼi ne kurtardı?|tanımı bırakıp bir yere gitmesi|hızlı konuşması;Veraʼnın ona fısıldadığı yanıt;sürenin bitmesi|{There is a tin ...}
 sec|Takılınca en doğal söz hangisidir?|{How shall I put it?}|{I am stopping now.};{This is difficult for me to be.};{Please wait my words.}|zaman kazandırır
 dinle|{Your socks don't match!}|Çorapların birbirine uymuyor!|Çorapların yok!;Çorabını yıkamamışsın!;Yeni çorap almalısın!|{match}
 sirala|“Gömleğimin bir düğmesi kopmuş.”|{A button has come off my shirt.}|{out}|{come off}
@@ -242,12 +242,12 @@ yaz|“Düğme” sözcüğünü İngilizce yaz.|{button}||{but-ton}
 [test]
 sec|{Each one is the last of a family.} ne demektir?|Eşleri yitmiş düğmeler|Aile fotoğrafları;Pahalı düğmeler;Yeni düğmeler|benzetme
 esle|Kalıbı eşleştir.|{Let me think.}=düşüneyim;{How shall I put it?}=nasıl desem?;{What I mean is}=demek istediğim;{Where was I?}=nerede kalmıştım?||Zaman kazan
-dinle|{Where was I? Oh yes, the key.}|Nerede kalmıştım? Ha evet, anahtar.|Anahtar neredeydi?;Ben neredeyim?;Evet, anahtarı buldum.|{Where was I?}
+dinle|{Where was I? Oh yes, the key.}|Nerede kalmıştım? Ha evet, anahtar.|Anahtar neredeydi?;Ben neredeyim?;Evet, anahtarı sonunda ben buldum.|{Where was I?}
 sirala|“Düğmeyi hiç geri dikmedi.” (kadın)|{She never sewed the button back on.}|{ever}|{sew back on}
 yaz|“Dikmek” fiilini İngilizce yaz.|{sew}||{s-e-w} (sou okunur)
 sec|Vera neden “Hayır, devam et” dedi?|Öykü onu yakaladı.|Kuralı unuttu.;Süre bitti.;Uyuyordu.|{No. Go on.}
 sec|En güçlü başlangıç hangisidir?|{I have lost eleven umbrellas.}|{Umbrellas are useful.};{Today I will talk about umbrellas.};{An umbrella is a thing.}|somut, kişisel
-sec|{a day needs one more} sözü neyi anlatır?|Küçük nesneler günleri saklar.|Günler kısadır.;Palto eskidir.;Düğme pahalıdır.|anı
+sec|{a day needs one more} sözü neyi anlatır?|Küçük nesneler günleri saklar.|Günler kısadır.;Palto eskidir.;Eski düğmeler çok pahalıdır.|anı
 
 @ 8|Çeviri|Ünite atölyesi
 anlat: Özeti oku. Sonra evindeki en işe yaramaz nesneye bak ve ona tek bir soru sor.

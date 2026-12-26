@@ -67,7 +67,7 @@ sec|Zura neyi unutmuştu?|pantolonunu|şapkasını;dişlerini fırçalamayı;ça
 [test]
 esle|Eşyayı fiiliyle eşleştir.|{ქურთუკი}={ჩავიცვი};{ქუდი}={დავიხურე};{სათვალე}={გავიკეთე};{კბილები}={გავიხეხე}||Nereye ne?
 sirala|“Dedem gözlüğünü taktı.”|{ბაბუამ სათვალე გაიკეთა.}|{ბაბუა}|{გაიკეთა} taktı
-sec|{დედამ ბავშვს ქუდი დაახურა.} kim şapka taktı?|çocuk (annesi taktı)|anne;ikisi de;kimse|{ა}: başkasına
+sec|{დედამ ბავშვს ქუდი დაახურა.} kim şapka taktı?|çocuk (annesi taktı)|anne;ikisi de birbirine;kimse|{ა}: başkasına
 
 @ 3
 tablo: Alet ve işi|Alet;İşi|{ხერხი};{ხეს ვხერხავთ}|{ჩაქუჩი};{ლურსმანს ვაჭედებთ}|{ფუნჯი};{კედელს ვღებავთ}|{კიბე};{მაღლა ავდივართ}|{ქანჩი};{ხრახნს ვამაგრებთ}
@@ -122,7 +122,7 @@ soz: საზამთრო = karpuz|foto/1f349
 soz: ნუ იჩქარებთ = acele etmeyin
 [dene]
 sec|“Kaça mal olur?” hangisidir?|{რა დაჯდება?}|{რა მოხდა?};{რა გქვია?};{რა დრო არის?}|İşin ücreti
-sec|Asansörde kaç kişi vardı?|iki kişi ve bir karpuz|bir kişi;üç kişi;hiç kimse|{ერთ ბატონთან და ერთ საზამთროსთან}
+sec|Asansörde kaç kişi vardı?|iki kişi ve bir karpuz|bir kişi;üç kişi ve bir köpek;hiç kimse|{ერთ ბატონთან და ერთ საზამთროსთან}
 [test]
 esle|Adımı kalıbıyla eşleştir.|sorun={ონკანი წვეთავს};zaman={როდის შეძლებთ?};ücret={რა დაჯდება?};teşekkür={წინასწარ გმადლობთ}||Usta çağırmak
 sirala|“Ne zaman gelebilirsiniz?”|{თქვენ როდის შეძლებთ მოსვლას?}|{შეძლებ}|Siz: {-თ}
@@ -155,8 +155,8 @@ sec|Vano ilk gece neden uyuyamadı?|Onaracak bir şey yoktu.|Çatı akıyordu.;�
 sec|Eliso Nine neden geldi?|fasulye getirmek için|sandalye onartmak için;evi görmek için;para istemek için|{ლობიო მოგიტანე}
 [test]
 sirala|“Saatim çoktan bozuldu.”|{ჩემი საათი უკვე გამიფუჭდა.}|{საათმა}|{გამი-}: benimki
-sec|Kapıdaki yeni yazı neyi gösterir? (çıkarım)|Vano artık yalnız değil.|Vano taşınıyor.;Kapı bozuk.;Ev satılık.|{შემოდით. ღიაა.}
-dinle|{არაფერი წვეთავს, არაფერი ჭრიალებს.}|Hiçbir şey damlamıyor, gıcırdamıyor.|Her şey damlıyor.;Kapı çok gıcırdıyor.;Hiçbir şey görmüyorum.|{არაფერი} hiçbir şey
+sec|Kapıdaki yeni yazı neyi gösterir? (çıkarım)|Vano artık yalnız değil.|Vano taşınıyor.;Kapının zili bozulmuş.;Ev satılık.|{შემოდით. ღიაა.}
+dinle|{არაფერი წვეთავს, არაფერი ჭრიალებს.}|Hiçbir şey damlamıyor, gıcırdamıyor.|Her şey damlıyor.;Kapı her sabah çok gıcırdıyor.;Hiçbir şey görmüyorum.|{არაფერი} hiçbir şey
 
 @ 6
 tablo: Coğrafya ve ev|Yöre;Ev;Neden?|{სვანეთი};{კოშკი};tehlike ve kar|{ქართლი};{დარბაზი};ısıyı korumak|{სამეგრელო};{ოდა};yağmur ve nem|{თუშეთი};{კოშკი};uzak vadiler
@@ -186,7 +186,7 @@ soz: ნახვრეტი = delik
 soz: კვამლი = duman
 soz: სინათლე = ışık
 [dene]
-sec|{დედაბოძი} evin neresidir?|çatıyı taşıyan ana direk|kapısı;penceresi;bahçesi|{დედა} + {ბოძი}
+sec|{დედაბოძი} evin neresidir?|çatıyı taşıyan ana direk|kapısı;penceresi;bahçeye açılan kapısı|{დედა} + {ბოძი}
 sec|Batıda evler neden ayaklar üstündedir?|nem ve yağmur yüzünden|deprem yüzünden;manzara için;ucuz olduğu için|Altından hava geçer.
 [test]
 esle|Yöreyi eviyle eşleştir.|{სვანეთი}={კოშკი};{სამეგრელო}={ოდა};{ქართლი}={დარბაზი};{ქალაქი}={ბინა}||Coğrafya ve ev
@@ -218,7 +218,7 @@ orn: გთხოვთ, დამირეკოთ. = Beni aramanızı rica ed
 orn: სტუმრებს კარი ღია დავუტოვე. = Konuklara kapıyı açık bıraktım.
 anlat: Yazma görevi: Evinde bozuk bir şey seç. Beş parçalı istek mesajını yaz, sonra onarıldığını düşünüp ayrıntılı bir teşekkür yaz. En az iki {გი-} ya da {მი-} ünlülü fiil kullan.
 [dene]
-sec|Natelaʼnın sorunu neydi?|balkon kapısı kapanmıyordu|musluk damlıyordu;kedi kaçmıştı;ışık yanmıyordu|{აივნის კარი არ იკეტება}
+sec|Natelaʼnın sorunu neydi?|balkon kapısı kapanmıyordu|mutfak musluğu damlıyordu;kedi kaçmıştı;ışık yanmıyordu|{აივნის კარი არ იკეტება}
 sec|Teşekkürü unutulmaz yapan ne?|kedi ayrıntısı|uzunluğu;resmî oluşu;ücreti|{კატაც ვერ ამჩნევს}
 dinle|{გთხოვთ, დამირეკოთ.}|Beni aramanızı rica ederim.|Beni aramayın lütfen.;Sizi arayacağım.;Telefonunuz çalıyor.|{დამირეკოთ} beni arayasınız
 sirala|“Size kek pişirdim.”|{მე თქვენ ნამცხვარი გამოგიცხვეთ.}|{გამოვიცხვე}|{გი- ... -თ} size

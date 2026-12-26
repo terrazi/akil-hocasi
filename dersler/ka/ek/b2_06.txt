@@ -59,7 +59,7 @@ kon: ქალი: მოიცათ ... ეს ხომ ის ქოლგ�
 kon: თანამშრომელი: ორივე წაიღეთ. წვიმას აპირებს. = İkisini de alın. Yağmur yağacak gibi.
 [dene]
 sec|{ქალი, ___ პური გვაჭამა}|{რომელმაც}|{რომელიც};{რომელსაც};{რომლის}|yapan
-sec|Kadın büroda ne buldu?|üç yıl önceki şemsiyesini|köpeğini;çocuğunu;cüzdanını|beklenmedik
+sec|Kadın büroda ne buldu?|üç yıl önceki şemsiyesini|köpeğini;çocuğunu;çantasında kalan cüzdanını|beklenmedik
 [test]
 esle|Görevi biçimiyle eşleştir.|özne={რომელიც};yapan={რომელმაც};kime={რომელსაც};neyle={რომლითაც}||{რომელიც} ailesi
 sirala|“Kapıda duran adam amcamdır.” (konuşma dili)|{კაცი, კართან რომ დგას, ბიძაჩემია.}|{რომელმაც}|{რომ} fiilin önünde
@@ -93,12 +93,12 @@ kon: შეგირდი: გაშრა. = Kurudu.
 kon: ოსტატი: ... კარგი. ძალიან ხელგაშლილი ანგელოზია. = ... Peki. Pek eli açık bir melek.
 soz: ხელგაშლილი = eli açık, cömert
 [dene]
-sec|{მინანქარი} nedir?|metal üstüne renkli cam işi|duvar resmi;taş yazıt;ipek örtü|mine
+sec|{მინანქარი} nedir?|metal üstüne renkli cam işi|duvara yapılan eski resim;taş yazıt;ipek örtü|mine
 sec|Ustanın son sözündeki şaka nerede?|Fazla parmak “cömertlik” oluyor.|Melek kötü biri çıkıyor.;Duvar yıkılıyor.;Çırak kaçıyor.|{ხელგაშლილი}
 [test]
 esle|Ustayı işiyle eşleştir.|{მშენებელი}={აშენებს};{მხატვარი}={ხატავს};{მთარგმნელი}={თარგმნის};{მომღერალი}={მღერის}||Kim ne yapar?
 sirala|“Fresk ıslak duvara yapılır.”|{ფრესკა სველ კედელზე იხატება.}|{მშრალ}|{სველ} ıslak
-sec|Fresk neden aceleyle yapılır?|Sıva kurumadan bitmelidir.|Boya pahalıdır.;Usta yaşlıdır.;Işık azalır.|{შრება}
+sec|Fresk neden aceleyle yapılır?|Sıva kurumadan bitmelidir.|Boya pahalıdır.;Usta yaşlıdır.;Akşam olunca ışık azalır.|{შრება}
 
 @ 4
 tablo: Ne kadar eminsin?|Söz;Dayanak|{ვიცით, რომ ...};belge var|{ჩანს, რომ ...};izler öyle gösteriyor|{ამბობენ, რომ ...};söylenti|{ვფიქრობ, რომ ...};benim görüşüm
@@ -126,11 +126,11 @@ kon: ელენე: ვფიქრობ, რომ ხე სოფელმ
 kon: მასწავლებელი: ბრწყინვალეა! ესეც ისტორიაა. = Parlak! Bu da tarihtir.
 [dene]
 sec|Belgen yoksa ama izler öyle gösteriyorsa ne dersin?|{ჩანს, რომ ...}|{ვიცით, რომ ...};{გეფიცები, რომ ...};{ამბობენ, რომ ...}|görünüyor ki
-sec|Elene “Ay!” deyince neyi fark etti?|Ağacın Tamarʼdan genç olduğunu|Köyün küçük olduğunu;Dersin bittiğini;Adını unuttuğunu|400 – 800
+sec|Elene “Ay!” deyince neyi fark etti?|Ağacın Tamarʼdan genç olduğunu|Köyün sandığından küçük olduğunu;Dersin bittiğini;Adını unuttuğunu|400 – 800
 [test]
 esle|Sözü rafına koy.|{ვიცით}=belge;{ჩანს}=izler;{ამბობენ}=söylenti;{ვფიქრობ}=görüş||Dört raf
 sirala|“Kısacası, güzel bir gündü.”|{ერთი სიტყვით, კარგი დღე იყო.}|{ორი}|{ერთი სიტყვით}
-dinle|{ჩანს, რომ აქ მდინარე იყო.}|Burada bir ırmak olduğu anlaşılıyor.|Burada ırmak akıyor.;Irmağı burada görmüşler.;Burada ırmak olmaz.|{ჩანს}
+dinle|{ჩანს, რომ აქ მდინარე იყო.}|Burada bir ırmak olduğu anlaşılıyor.|Burada ırmak akıyor.;Irmağı geçen yıl burada görmüşler.;Burada ırmak olmaz.|{ჩანს}
 
 @ 5
 tablo: Aynı kişi, iki anlatım|Ansiklopedi;Öykü|tarih;tek bir akşam|unvan;çamurlu ayakkabı|yapıt listesi;tek bir taş
@@ -156,11 +156,11 @@ orn: შუქი ჩაქრა. სანთელი სად არის?
 orn: ყველაფერი ჩავიწერე. = Her şeyi not aldım.
 orn: წვნიანს მარილი მიუმატა. = Çorbaya tuz ekledi.
 [dene]
-sec|Tornike deftere neden “Soru da” yazdı?|Soru da herkes için aynı ağırlıkta.|Sorusunu unuttu.;Taş soru sordu.;Kral öyle istedi.|{ერთნაირად მძიმე}
+sec|Tornike deftere neden “Soru da” yazdı?|Soru da herkes için aynı ağırlıkta.|Sorusunu unuttu.;Taş soru sordu.;Kral ondan öyle yazmasını istedi.|{ერთნაირად მძიმე}
 sec|En geç sönen pencere kimindi?|Tornikeʼnin|kralın;keşişin;işçilerin|mum onda kaldı
 [test]
 sirala|“Çorbaya tuz ekledi.”|{წვნიანს მარილი მიუმატა.}|{შაქარი}|{მიუმატა}
-sec|“Taş, kral olduğumu bilmez” sözü ne öğretir?|Unvan işin ağırlığını azaltmaz.|Taşlar canlıdır.;Kral yorgundur.;Yapı bitmiştir.|eşitlik
+sec|“Taş, kral olduğumu bilmez” sözü ne öğretir?|Unvan işin ağırlığını azaltmaz.|Taşlar canlıdır.;Kral o gün herkesten çok yorgundur.;Yapı bitmiştir.|eşitlik
 dinle|{ყველაფერი ჩავიწერე.}|Her şeyi not aldım.|Her şeyi unuttum.;Her şey yazılı değil.;Hepsini sildim.|{ჩავიწერე}
 
 @ 6
@@ -192,7 +192,7 @@ sec|Hahuli Triptiği 1859ʼda ne yaşadı?|çalındı|yapıldı;yandı;satın al
 [test]
 sirala|“Belki yarın gelir.”|{იქნებ ხვალ მოვიდეს.}|{მოვიდა}|{იქნებ} + istek kipi
 esle|Dersi kümesine koy.|{რიტორიკა}=söz;{გეომეტრია}=sayı;{ლოგიკა}=akıl yürütme;{ასტრონომია}=gökyüzü||Akademi
-sec|{გადამიაროსო} sonundaki {-ო} neyi gösterir?|sözün aktarıldığını|çoğulu;soruyu;geçmişi|{ამბობენ ... -ო}
+sec|{გადამიაროსო} sonundaki {-ო} neyi gösterir?|sözün aktarıldığını|sözün çoğul olduğunu;soruyu;geçmişi|{ამბობენ ... -ო}
 
 @ 7|Dinleme|{გამოიცანი, ვინ ვარ!}: Bil bakalım kimim!
 anlat: Radyo yarışması. Konuklar insan değil, eski bir tapınağın parçaları. Metne bakmadan dinle, yarışmacılardan önce bil!
@@ -273,7 +273,7 @@ dinle|{ეს ვისი ხელია?}|Bu kimin eli?|Bu el nerede?;Kim el 
 [test]
 sec|Taştaki el neyin simgesi?|adsız emeğin|kralın gücünün;yasağın;selamın|{უსახელო}
 sirala|“Kral taşta bir ad aradı.”|{მეფემ ქვაზე სახელი ეძება.}|{მეფეს}|yapan {-მ}
-dinle|{წვიმს, მაგრამ მაინც მივდივარ.}|Yağmur yağıyor ama yine de gidiyorum.|Yağmur dinince giderim.;Yağmur yağarsa gitmem.;Yağmurda kaldım.|{მაინც}
+dinle|{წვიმს, მაგრამ მაინც მივდივარ.}|Yağmur yağıyor ama yine de gidiyorum.|Yağmur dinince giderim.;Yağmur böyle yağarsa ben gitmem.;Yağmurda kaldım.|{მაინც}
 sec|Boşluğa ne gelir? {ქალი, ___ პურს აცხობდა}|{რომელიც}|{რომელმაც};{რომელსაც};{რომლითაც}|sürekli geçmişte özne yalın
 yaz|“Şemsiye” sözcüğünü Gürcüce yaz.|{ქოლგა}||{ქოლ-გა}
 sec|{ცურვა ვიცი} neden {ვიცნობ} değil?|Beceri ve bilgi {ვიცი} ister.|Su canlı değildir.;Geçmiş zamandır.;Resmî dildir.|bilmek – tanımak

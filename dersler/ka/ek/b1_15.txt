@@ -156,7 +156,7 @@ orn: თოვლში ახალი კვალი გამოჩნდა
 orn: ხმამაღალი სიტყვა ტყეს აშინებს. = Yüksek sesli söz ormanı korkutur.
 soz: აშინებს = korkutuyor
 [dene]
-sec|{დღეს არაფერი გავაკეთე. კარგად გავაკეთე.} ne demek ister?|Karışmamak bazen en iyi yardımdır.|Korucu tembeldir.;Defter boştur.;Ormanda iş yoktur.|çıkarım
+sec|{დღეს არაფერი გავაკეთე. კარგად გავაკეთე.} ne demek ister?|Karışmamak bazen en iyi yardımdır.|Korucu işini yapmayan bir tembeldir.;Defter boştur.;Ormanda iş yoktur.|çıkarım
 sec|İkinci iz kimindi?|annenin|avcının;köpeğin;korucunun|{უფრო დიდი}
 [test]
 sirala|“Karda yeni bir iz belirdi.”|{თოვლში ახალი კვალი გამოჩნდა.}|{კვალმა}|{გამოჩნდა} geçişsiz
@@ -189,7 +189,7 @@ kon: გიდი: „ელიფ-რიზელა“! უკვე ერთ
 soz: გმართებს = borçlusun
 [dene]
 sec|{„ხმელი წიფელი“} öyküsünde kim anlatır?|kurumuş bir ağaç|bir avcı;bir çoban;bir çocuk|kayın
-sec|Lagodehi neyin ilkiydi?|Kafkasyaʼda doğa koruma alanlarının|müzelerin;gazetelerin;okulların|1912
+sec|Lagodehi neyin ilkiydi?|Kafkasyaʼda doğa koruma alanlarının|müzelerin;ülkedeki günlük gazetelerin;okulların|1912
 [test]
 esle|Yılı olayla eşleştir.|1861=yazar doğdu;1883=karaca öyküsü;1889={„ხმელი წიფელი“};1912={ნაკრძალი}||Zaman çizgisi
 sirala|“Burada avlanmak kesinlikle yasaktır.”|{აქ ნადირობა მკაცრად აკრძალულია.}|{ნადირობს}|İş adı: {ნადირობა}
@@ -223,18 +223,18 @@ anlat: Yazma görevi: Bir ayakkabının, çantanın ya da asansörün yedi günl
 [dene]
 sec|Şemsiyenin en mutlu günü hangisiydi?|{ხუთშაბათი}|{პარასკევი};{შაბათი};{ორშაბათი}|{წვიმა! გავიშალე.}
 sec|Boşluğa ne gelir? {ავტობუსში ქოლგა ___.} (unuttular)|{დაივიწყეს}|{დაივიწყა};{დამივიწყეს};{დავივიწყე}|onlar, onu
-dinle|{კარადა ამბობს, რომ ზარმაცი ვარ.}|Dolap tembel olduğumu söylüyor.|Dolap çok tembel.;Dolapta uyuyorum.;Dolaba tembel dedim.|{ზარმაცი}
+dinle|{კარადა ამბობს, რომ ზარმაცი ვარ.}|Dolap tembel olduğumu söylüyor.|Dolap çok tembel.;Dolapta uyuyorum.;Dolaba tembel olduğunu söyledim.|{ზარმაცი}
 sirala|“Çarşamba bütün gün yağmur yağdı.”|{ოთხშაბათს მთელი დღე იწვიმა.}|{ოთხშაბათში}|Gün: {-ს}
 yaz|“Günlük” (defter) sözcüğünü Gürcüce yaz.|{დღიური}||{დღი-უ-რი}
 [test]
-sec|Pazar günü neden umutluydu?|Yarın yağmur bekleniyordu.|Eve dönmüştü.;Dolap özür diledi.;Güneş vardı.|{ხვალ იწვიმებს}
+sec|Pazar günü neden umutluydu?|Yarın yağmur bekleniyordu.|Sonunda evine dönmüştü.;Dolap özür diledi.;Güneş vardı.|{ხვალ იწვიმებს}
 esle|Günü duyguyla eşleştir.|{ორშაბათი}=can sıkıntısı;{ოთხშაბათი}=heyecan;{ხუთშაბათი}=mutluluk;{პარასკევი}=utanç||Şemsiyenin haftası
 dinle|{ქარმა გადამაბრუნა.}|Rüzgâr beni ters çevirdi.|Rüzgâr dindi.;Rüzgâra karşı yürüdüm.;Rüzgâr kapıyı açtı.|{გადამაბრუნა}
 sirala|“Dolap tembel olduğumu söylüyor.”|{კარადა ამბობს, რომ ზარმაცი ვარ.}|{არის}|Ben: {ვარ}
 yaz|“Tembel” sözcüğünü Gürcüce yaz.|{ზარმაცი}||{ზარ-მა-ცი}
 sec|Günlükte tek sözcüklük tümceler ne sağlar?|hız ve heyecan|uzunluk;resmîlik;uyak|{ღრუბლები!}
 sec|{გავიშალე} şemsiye için ne demektir?|açıldım|kapandım;kırıldım;ıslandım|{წვიმა! გავიშალე.}
-sec|Şemsiye neyi bilemezdi?|otobüsten sonra eski sahibinin ne yaptığını|havayı;dolabın sözünü;kendi utancını|“Ben” anlatıcısının sınırı
+sec|Şemsiye neyi bilemezdi?|otobüsten sonra eski sahibinin ne yaptığını|havayı;dolabın onun hakkında söylediği sözü;kendi utancını|“Ben” anlatıcısının sınırı
 
 @ 8|Çeviri|Ünite atölyesi
 anlat: Özeti oku. Sonra bu sabahı önce “ben”, sonra evdeki bir eşyanın ağzından anlat.
@@ -270,9 +270,9 @@ sec|Mektupları gerçekte kim yazıyordu?|bekçi|ağaç;müdür;çocuklar|{მ�
 sec|“Kuş uçarak geldi.” için en iyi söyleyiş hangisi?|{ჩიტი მოფრინდა.}|{ჩიტი მოვიდა.};{ჩიტმა მოირბინა.};{ჩიტი ახტა.}|{მო-} + uçmak
 sirala|“Dallarımda on bir yuva var.”|{ჩემს ტოტებზე თერთმეტი ბუდეა.}|{ბუდეები}|Sayıdan sonra tekil
 yaz|“Dal” sözcüğünü Gürcüce yaz.|{ტოტი}||{ტო-ტი}
-dinle|{მახსოვს, როგორ თოვდა.}|Nasıl kar yağdığını anımsıyorum.|Ne zaman kar yağdı?;Kar yağdığını unuttum.;Kar yağacak sanıyorum.|{მახსოვს}
+dinle|{მახსოვს, როგორ თოვდა.}|Nasıl kar yağdığını anımsıyorum.|Ne zaman kar yağdı?;Kar yağdığını çoktan unuttum.;Kar yağacak sanıyorum.|{მახსოვს}
 [test]
-sec|Müdürün fikrini ne değiştirdi?|Ağacın bir “öyküsü” olduğunu görmesi|Yasa çıkması;Ağacın çiçek açması;Bekçinin gitmesi|çıkarım
+sec|Müdürün fikrini ne değiştirdi?|Ağacın bir “öyküsü” olduğunu görmesi|Belediyenin yeni bir yasa çıkarması;Ağacın çiçek açması;Bekçinin gitmesi|çıkarım
 sirala|“Kuş ansızın havalandı.”|{ჩიტი უცებ აფრინდა.}|{ჩიტმა}|{აფრინდა} ek istemez
 dinle|{წარმოიდგინე, რომ ხე ხარ.}|Ağaç olduğunu hayal et.|Ağaca bakıyorsun.;Ağacı ben diktim.;Ağaç gibi durma.|{წარმოიდგინე}
 sec|Boşluğa ne gelir? {ბებიას ძველი სიმღერა ___.}|{ახსოვს}|{მახსოვს};{იცის};{იხსენებს}|Anımsayan {-ს}: {ახსოვს}
@@ -282,8 +282,8 @@ esle|İki yarıyı birleştir.|{ბაყაყი წყალში}={ჩა�
 sec|{დარწმუნებული ვარ} ne demektir?|Eminim.|Kuşkuluyum.;Yorgunum.;Haklısın.|{დარწმუნებული}
 
 @@
-sec|{გადაფრინდა} hangi yönü gösterir?|karşıya, üstünden|içeri;aşağı;buraya|{გადა-}
+sec|{გადაფრინდა} hangi yönü gösterir?|karşıya, üstünden|içeri, aşağıya;aşağı;buraya|{გადა-}
 dinle|{ექიმმა ძაღლი გადაარჩინა.}|Doktor köpeği kurtardı.|Köpek doktoru ısırdı.;Doktorun köpeği var.;Doktor köpeği salıverdi.|{გადაარჩინა}
 sirala|“Kurbağa büyük göle atladı.”|{ბაყაყი დიდ ტბაში ჩახტა.}|{ბაყაყმა}|{ჩახტა} ek istemez
-sec|Güvenilmez anlatıcı kimdir?|sözüne tam inanamadığımız “ben”|hiç konuşmayan kişi;üçüncü kişi;yazarın kendisi|{მე მხოლოდ გავიარე}
+sec|Güvenilmez anlatıcı kimdir?|sözüne tam inanamadığımız “ben”|hiç konuşmayan kişi;öyküye hiç katılmayan üçüncü kişi;yazarın kendisi|{მე მხოლოდ გავიარე}
 yaz|“Kanat” sözcüğünü Gürcüce yaz.|{ფრთა}||{ფრ-თა}

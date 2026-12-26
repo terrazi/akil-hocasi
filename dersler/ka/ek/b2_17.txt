@@ -118,7 +118,7 @@ kon: ანა: რომ ლოდინი საუბარიც შეი�
 kon: მსმენელი: მადლობა. კიდევ ერთი კითხვა ... = Teşekkürler. Bir soru daha ...
 kon: გიგა: ბატონო, რიგია! = Beyefendi, sıra var!
 [dene]
-sec|{„ბატონო, რიგია!“} şakası nerede?|Kuyruk üzerine konuşurken sırayı unutmuş.|Dinleyici geç kalmış.;Ana kızmış.;Salon boşmuş.|konu ile durum aynı
+sec|{„ბატონო, რიგია!“} şakası nerede?|Kuyruk üzerine konuşurken sırayı unutmuş.|Dinleyici konuşmaya bir saat geç kalmış.;Ana kızmış.;Salon boşmuş.|konu ile durum aynı
 sec|Ana neden dürüst görünüyor?|{„არა. ამიტომ ვაკვირდები.“}|{„მადლობა.“};{„კიდევ ერთი კითხვა ...“};{„რიგია!“}|kusurunu söylüyor
 [test]
 sirala|“Bir sorum daha var.”|{კიდევ ერთი კითხვა მაქვს.}|{პასუხი}|{კიდევ}
@@ -181,7 +181,7 @@ orn: რამე ხომ არ გინდა? = Bir şey ister misin acaba
 orn: კატა დაიკარგა, მაგრამ საღამოს დაბრუნდა. = Kedi yitti ama akşam geri döndü.
 kultur: Kita Abaşidzeʼnin kitapları bugün nerede? Eleştirmen, kendi kitaplığını 1918ʼde Tiflisʼte açılan ilk Gürcü üniversitesine bıraktı; üniversite kitaplığı bu armağanla kurulmaya başladı. Eski gazeteleri ise evinden okuyabilirsin: Gürcistan Ulusal Kitaplığıʼnın {„ივერიელი“} adlı sayısal arşivinde 2025ʼin başında beş yüz binden çok belge vardı. Kim bilir, içinde kaç yitik köpek ilanı!
 [dene]
-sec|Dede yıllarca neyi yanlış biliyordu?|Profesörʼün insan olduğunu|Gazetenin adını;Soyadını;Yılı|{მეგონა, ბიძა}
+sec|Dede yıllarca neyi yanlış biliyordu?|Profesörʼün insan olduğunu|Aldığı gazetenin adını;Soyadını;Yılı|{მეგონა, ბიძა}
 sec|Kita Abaşidzeʼnin üniversiteye armağanı neydi?|kitapları|evi;gazetesi;ders notları|1918
 [test]
 sirala|“Pencereyi aç, sıcak.”|{ფანჯარა გახსენი, ცხელა.}|{კარი}|{გახსენი}

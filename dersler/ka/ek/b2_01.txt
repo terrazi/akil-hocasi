@@ -61,7 +61,7 @@ kon: გიო: დიდი მადლობა! = Çok teşekkürler!
 kon: მასწავლებელი: ხვალ დაფასთან გვიამბობ მასზე, ძმაო. = Yarın tahtada bize onu anlatırsın, kardeşim.
 [dene]
 sec|Dilekçeye hangisi yakışır?|{მსურს}|{რავი};{კაი};{ძაან}|resmî
-sec|Öğretmenin son sözü neden güldürür?|Sokak sözünü bilerek kullanıyor.|Giorgiʼyi tanımıyor.;Dersi iptal ediyor.;Kızıp bağırıyor.|basamağı bozdu
+sec|Öğretmenin son sözü neden güldürür?|Sokak sözünü bilerek kullanıyor.|Giorgiʼyi tanımıyor.;Dersi iptal ediyor.;Çok kızıp herkese bağırıyor.|basamağı bozdu
 [test]
 esle|Sokak sözünü yazı diline çevir.|{კაი}={კარგი};{მაგარია}={შესანიშნავია};{რავი}={არ ვიცი};{ძაან}={ძალიან}||Üslup
 sirala|“Görüşünüzü öğrenmek dilerim.”|{მსურს, გავიგო თქვენი აზრი.}|{მინდოდა}|{მსურს} + istek
@@ -232,7 +232,7 @@ dinle|{ეს სახლი იყიდება.}|Bu ev satılık.|Bu evi al
 sirala|“Tek düşmanı var: yabancı.”|{მტერი ერთი ჰყავს: უცხო.}|{აქვს}|kişi gibi: {ჰყავს}
 yaz|“Adres” sözcüğünü Gürcüce yaz.|{მისამართი}||{მი-სა-მარ-თი}
 [test]
-sec|Eşdizim nedir?|sözcüğün sık gezdiği sözcükler|sözcüğün hecesi;sözcüğün kökeni;sözcüğün çoğulu|arkadaşları
+sec|Eşdizim nedir?|sözcüğün sık gezdiği sözcükler|sözcüğün hecesi;sözcüğün eski bir dildeki kökeni;sözcüğün çoğulu|arkadaşları
 esle|Portre çizgisini örneğiyle eşleştir.|ikizi={სახლში};sesi=tek hece;düşmanı={უცხო};arkadaşı={დაბრუნება}||{შინ}
 dinle|{გვიანია, შინ დავბრუნდეთ.}|Geç oldu, evimize dönelim.|Evde geç kaldık.;Yeni eve geç taşındık.;Dönüş çok uzun sürdü.|{შინ}
 sirala|“Bu sözcüğün iki hecesi var.”|{ამ სიტყვას ორი მარცვალი აქვს.}|{მარცვლები}|sayıdan sonra tekil
@@ -271,9 +271,9 @@ sec|Öykünün düşüncesi nedir?|Görmek, bilmekten ayrıdır.|Beyaz boya paha
 sec|“Dün güzel bir film gördüm.” hangisidir?|{გუშინ კარგი ფილმი ვნახე.}|{გუშინ კარგი ფილმი დავინახე.};{გუშინ კარგ ფილმს ვხედავ.};{გუშინ კარგი ფილმი მოვკარი.}|{ნახვა}
 sirala|“Uzakta bir ışık gördüm.”|{მე შორს სინათლე დავინახე.}|{ვნახე}|gözüyle seçmek
 yaz|“Boya” sözcüğünü Gürcüce yaz.|{საღებავი}||{სა-ღე-ბა-ვი}
-dinle|{ბინდდებოდა.}|Akşam karanlığı çöküyordu.|Gün doğuyordu.;Kar yağıyordu.;Fener sönmüştü.|{ბინდი}
+dinle|{ბინდდებოდა.}|Akşam karanlığı çöküyordu.|Gün doğuyordu.;Kar yağıyordu.;Akşam bütün fenerler sönmüştü.|{ბინდი}
 [test]
-sec|İnsanlar neden “ne beyaz kar” dedi?|Resimdeki renkler gerçeği duyurdu.|Resim bembeyazdı.;Resme bakmadan geçtiler.;Ressam öyle yazmıştı.|gölge ve ışık
+sec|İnsanlar neden “ne beyaz kar” dedi?|Resimdeki renkler gerçeği duyurdu.|Resim bembeyazdı.;Resme hiç bakmadan önünden geçtiler.;Ressam öyle yazmıştı.|gölge ve ışık
 sirala|“Pazar günü ninemi görmeliyim.”|{კვირას ბებია უნდა ვნახო.}|{დავინახო}|görüşmek: {ვნახო}
 dinle|{თუ არ ვცდები, სამშაბათი იყო.}|Yanılmıyorsam salıydı.|Salı günü yanıldım.;Salı olursa gelirim.;Salı değildi, eminim.|{თუ არ ვცდები}
 sec|Boşluğa ne gelir? {მაშინ ___, რომ ყველაფერი ვიცოდი.} (sanıyordum)|{მეგონა}|{მახსოვს};{მესმის};{მსურს}|sanmak
@@ -284,7 +284,7 @@ sec|Hangisi en resmîdir?|{გთხოვთ, გადმომცეთ}|{მ
 
 @@
 sec|{აღიარა} ne demektir?|itiraf etti|yakındı;ekledi;önerdi|“ben yaptım” derken
-dinle|{კატა ჩიტისკენ მიიპარება.}|Kedi sezdirmeden kuşa sokuluyor.|Kedi kuşla oynuyor.;Kuş kediden kaçtı.;Kedi kuşa bağırıyor.|{მიიპარება}
+dinle|{კატა ჩიტისკენ მიიპარება.}|Kedi sezdirmeden kuşa sokuluyor.|Kedi kuşla oynuyor.;Kuş kediden kaçıp ağaca kondu.;Kedi kuşa bağırıyor.|{მიიპარება}
 sirala|“Bugüne dek bu anıyı saklıyorum.”|{ამ მოგონებას დღემდე ვინახავ.}|{დავკარგე}|{დღემდე}
 sec|Hangisi istemli bir eylemdir?|{უსმენს}|{ესმის};{ახსოვს};{ხედავს}|dinlemek
 yaz|“Tanık” sözcüğünü Gürcüce yaz.|{მოწმე}||{მოწ-მე}

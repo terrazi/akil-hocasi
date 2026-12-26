@@ -27,7 +27,7 @@ kon: Ruby: ... He can't have seen me. = ... Beni görmüş olamaz.
 kon: Max: Ruby, he waved. = Ruby, adam el salladı.
 [dene]
 sec|{The grass is wet. It ___ in the night.}|{must have been raining}|{must be rained};{can't have rained};{is said to rain}|süren çıkarım
-sec|Söylentinin kaynağı kimdi?|Rubyʼnin kendisi|Max;gazete;komşu|{By me.}
+sec|Söylentinin kaynağı kimdi?|Rubyʼnin kendisi|Max;yerel bir gazete;komşu|{By me.}
 [test]
 esle|İpucunu sonuca bağla.|{hot kettle}={making tea};{wet umbrella}={it was raining};{warm lamp}={someone was reading};{empty nest}={the birds have flown}||Çıkarım
 sirala|“Bizi görmüş olamazlar.”|{They can't have seen us.}|{mustn't}|{can't have} + 3. biçim
@@ -66,7 +66,7 @@ sec|{The candle has just ___ out.}|{gone}|{been};{left};{come}|{go out}
 [test]
 sirala|“Arkamda merdivenler gıcırdadı.”|{The stairs creaked behind me.}|{under}|{creak}
 esle|Gotiği ilan diline çevir.|{gloomy}={cosy};{cold and empty}={fresh and spacious};{creaking stairs}={original stairs};{far from help}={quiet}||İki ses
-sec|Emlakçı son sözünde ne yapıyor?|Konuyu değiştirip kaçıyor.|Fiyatı düşürüyor.;Işığı açıklıyor.;Alıcıyı kutluyor.|{Quickly?}
+sec|Emlakçı son sözünde ne yapıyor?|Konuyu değiştirip kaçıyor.|Evin fiyatını biraz düşürüyor.;Işığı açıklıyor.;Alıcıyı kutluyor.|{Quickly?}
 
 @ 3
 tablo: Hidden and shown|Hide;Show|{conceal};{reveal}|{cover up};{uncover}|{keep quiet};{speak out}|{pretend};{admit}
@@ -129,7 +129,7 @@ kon: Mum: Is it a sandwich? = Sandviç mi?
 kon: Finn: ... It was private. = ... Özeldi.
 [dene]
 sec|Doktorunla konuştukların nedir?|{confidential}|{two-faced};{respectable};{anonymous}|iş gereği verildi
-sec|Anneye göre sır ne zaman başlar?|bilinmesinden korkunca|kutu kapanınca;gece olunca;soru sorulunca|{worried that I know}
+sec|Anneye göre sır ne zaman başlar?|bilinmesinden korkunca|kutu kapanınca;gece olunca;biri soru sorunca|{worried that I know}
 [test]
 sirala|“Sır saklar mısın?”|{Can you keep a secret?}|{hide}|{keep a secret}
 sec|“Sizinle özel olarak konuşabilir miyim?”|{Can I speak to you in private?}|{Can I speak to you in special?};{Can I speak you private?};{Can I private speak to you?}|{in private}
@@ -160,7 +160,7 @@ orn: I moved here in May and have been happy ever since. = Mayısta buraya taş�
 orn: Weak or strong tea? = Açık mı, demli mi çay?
 orn: Don't lie to me! = Bana yalan söyleme!
 [dene]
-sec|{H.} neden korkutucudur?|Hem Henry hem Hyde olabilir.|Hiçbir ada uymaz.;Aşçının adıdır.;Yanlış yazılmıştır.|iki kişi, tek harf
+sec|{H.} neden korkutucudur?|Hem Henry hem Hyde olabilir.|Hiçbir ada uymaz.;Evin yaşlı aşçısının adıdır.;Yanlış yazılmıştır.|iki kişi, tek harf
 sec|Kesmeyen bıçak neyi gösterir?|Aşçının korktuğunu|Aşçının unutkanlığını;Etin yumuşaklığını;Evin yoksulluğunu|söylenmeyen
 [test]
 sirala|“O zamandan beri mutluyum.”|{I have been happy ever since.}|{ago}|{ever since}
@@ -199,7 +199,7 @@ sec|{The lesson is ___ and I am ___ .}|{boring – bored}|{bored – boring};{bo
 [test]
 sirala|“Yarasalar gündüz uyur.”|{Bats sleep in the daytime.}|{night}|{in the daytime}
 esle|Eşyayı öyküsüyle eşleştir.|{wardrobe}=Brodie yaptı;{ring}=bir önderin armağanı;{boots}=ata binerken;{house}=1622ʼden kalma||Müze
-sec|Bekçinin son sözündeki şaka nedir?|Onun da iki yüzü var gibi konuşur.|Dolabı satmak ister.;Müzeden ayrılacaktır.;Ziyaretçiyi tanır.|gündüz – gece
+sec|Bekçinin son sözündeki şaka nedir?|Onun da iki yüzü var gibi konuşur.|Dolabı satmak ister.;Yakında müzedeki işinden ayrılacaktır.;Ziyaretçiyi tanır.|gündüz – gece
 
 @ 7|Konuşma|Real names or masks?
 anlat: Bir tartışma programı: İnternette gerçek ad mı, takma ad mı? Kimin düşüncesi değişiyor ve hangi sözle? Metne bakmadan bir kez dinle.

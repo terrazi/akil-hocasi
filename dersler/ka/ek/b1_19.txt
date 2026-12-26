@@ -156,7 +156,7 @@ orn: კრება ხუთ საათზე დაიწყება. = To
 soz: ეხება = ilgilendiriyor
 [dene]
 sec|Müdürü ne durdurdu?|iki bardak su|yasa;gazete;para|kanıtın gücü
-sec|{ვიღაცამ ჭიქაც უნდა მოიტანოს} ne demek ister?|Yasa yetmez, sorumluluk alan biri gerekir.|Bardaklar kırılmış.;Herkes susamış.;Müdür su getirmeli.|imge
+sec|{ვიღაცამ ჭიქაც უნდა მოიტანოს} ne demek ister?|Yasa yetmez, sorumluluk alan biri gerekir.|Bardaklar kırılmış.;Herkes susamış.;Müdür herkese kendi eliyle su getirmeli.|imge
 [test]
 sirala|“Asansör yine bozuldu.”|{ლიფტი ისევ გაფუჭდა.}|{გააფუჭა}|kendiliğinden: {გაფუჭდა}
 sec|Mektubun sonunda hangisi yazılır?|{პატივისცემით}|{პატივცემულო};{გამარჯობა};{გწერთ}|saygılarımla
@@ -223,7 +223,7 @@ orn: ქოლგა გაშალე, წვიმს! = Şemsiyeni aç, yağ
 anlat: Konuşma görevi: Şunlardan birini bir dakika savun: pazartesi günü, bulaşık yıkamak, geç kalan otobüs, soğan. Altı adımı izle ve bir gülümsetme ekle.
 [dene]
 sec|Yağmurun arkadaşlık getirmesinin nedeni nedir?|Şemsiye paylaşılır.|Herkes eve koşar.;Hava soğur.;Ekmek pişer.|{ერთ ქოლგას იყოფს}
-sec|{ფეხსაცმელი გაშრება, მოგონება კი დარჩება} hangi adımdır?|karşı görüşü yanıtlama|selamlama;sonuç;soru|{მართალია, ... მაგრამ}
+sec|{ფეხსაცმელი გაშრება, მოგონება კი დარჩება} hangi adımdır?|karşı görüşü yanıtlama|dinleyenleri selamlama;sonuç;soru|{მართალია, ... მაგრამ}
 dinle|{ცისარტყელას ორივე სჭირდება.}|Gökkuşağına ikisi de gerekir.|Gökkuşağı iki renklidir.;Gökkuşağını ikimiz gördük.;İki gökkuşağı var.|{ორივე}
 sirala|“Doğru, uzak ama güzel.”|{მართალია, შორსაა, მაგრამ ლამაზია.}|{ახლოსაა}|{მართალია ... მაგრამ}
 yaz|“Gökkuşağı” sözcüğünü Gürcüce yaz.|{ცისარტყელა}||{ცის} + {სარტყელი}: göğün kuşağı
@@ -264,13 +264,13 @@ soz: შევხვდით = karşılaştık
 soz: კამათობდნენ = tartışıyorlardı
 anlat: Yazma görevi: Köprünün yanına asılacak levha için dört tümce yaz: Kim kurdu, neden adsız kaldı, adını kim verdi, geçenden ne istiyoruz?
 [dene]
-sec|Köprünün adını gerçekte ne koydu?|iki çocuğun karşılaşması|başkan;kavga;on yıl|{სადაც შევხვდით}
+sec|Köprünün adını gerçekte ne koydu?|iki çocuğun karşılaşması|başkanın uzun konuşması;kavga;on yıl|{სადაც შევხვდით}
 sec|“Okulun karşısında” hangisidir?|{სკოლის პირდაპირ}|{სკოლის წინააღმდეგი};{სკოლის მიუხედავად};{სკოლისკენ}|yer: {პირდაპირ}
 sirala|“Akşama doğru hava çok soğudu.”|{საღამოსკენ ძალიან აცივდა.}|{დილით}|{-სკენ} doğru
 yaz|“Adsız” sözcüğünü Gürcüce yaz.|{უსახელო}||{უ-სახელ-ო}
 dinle|{ხიდზე არავინ დადიოდა.}|Köprüden kimse geçmiyordu.|Köprüde herkes yürüyordu.;Köprü yıkılmıştı.;Köprüyü kimse kurmadı.|{არავინ}
 [test]
-sec|Öykünün iletisi hangisidir?|Karşılaşmak, haklı çıkmaktan değerlidir.|Köprü kurmak pahalıdır.;Rüzgâr tehlikelidir.;Adlar uzun olmalıdır.|ileti bir tümcedir
+sec|Öykünün iletisi hangisidir?|Karşılaşmak, haklı çıkmaktan değerlidir.|Yeni bir köprü kurmak çok pahalıdır.;Rüzgâr tehlikelidir.;Adlar uzun olmalıdır.|ileti bir tümcedir
 sirala|“Herkesin kendi görüşü vardır.”|{ყველას თავისი აზრი აქვს.}|{ყველა}|sahip {-ს} alır
 dinle|{არა მგონია, რომ ის მოვიდეს.}|Geleceğini sanmıyorum.|Gelmesini istemiyorum.;Geldiğini biliyorum.;Gelirse sevinirim.|{არა მგონია}
 sec|Boşluğa ne gelir? {წვიმის ___ პური არ იქნება.} (yağmursuz)|{გარეშე}|{გამო};{მიხედვით};{შემდეგ}|{-ის გარეშე}

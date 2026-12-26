@@ -153,7 +153,7 @@ orn: შაბათი მეგონა, დღეს კი პარას�
 orn: ხის ჩრდილში დავისვენეთ. = Ağacın gölgesinde dinlendik.
 [dene]
 sec|Yaşlı ekinci adama neden güvendi?|ayaklarını gördüğü için|dilini bildiği için;onu tanıdığı için;ekmeği olduğu için|{ასეთი ფეხებით}
-sec|Kötü söylenmiş sözcük neden “en güzeli”ydi?|İçinde güven arayışı vardı.|Doğru söylenmişti.;Uyaklıydı.;Uzundu.|tek ortak sözcük
+sec|Kötü söylenmiş sözcük neden “en güzeli”ydi?|İçinde güven arayışı vardı.|Doğru ve düzgün söylenmişti.;Uyaklıydı.;Uzundu.|tek ortak sözcük
 [test]
 sirala|“Ağacın gölgesinde dinlendik.”|{ხის ჩრდილში დავისვენეთ.}|{მზეზე}|{ჩრდილში}
 sec|{კურდღელი მეგონა} ne demektir?|Tavşan sandım.|Tavşan gördüm.;Tavşan kaçtı.;Tavşanı severim.|{მეგონა}
@@ -186,7 +186,7 @@ orn: ხეს ერთი ფოთოლი დარჩა. = Ağaçta tek b
 orn: ძველმა მეგობარმა ვერ მიცნო. = Eski arkadaşım beni tanıyamadı.
 kultur: Guramişvili yalnız şiir yazmadı. Ukraynaʼda köylülere Gürcü usulü su değirmeni yapmayı öğrettiği anlatılır. “Davitiani”nin el yazmasında kendi çizdiği bir özportre de vardır. Yurduna dönemeyen şair, kitabıyla birlikte yüzünü de göndermiştir!
 [dene]
-sec|Bekaʼnın “ilk yaprağı” nedir?|annesinin şarkıyı tanıması|yeni gitar;ödül almak;ağrının geçmesi|{იცნო!}
+sec|Bekaʼnın “ilk yaprağı” nedir?|annesinin şarkıyı tanıması|babasının yeni gitar alması;ödül almak;ağrının geçmesi|{იცნო!}
 sec|“Davitiani” el yazmasında şiirden başka ne var?|şairin özportresi|bir harita;notalar;yemek tarifleri|yüzünü de gönderdi
 [test]
 esle|Ağacın bölümünü anlamıyla eşleştir.|{ძირი}=zorluk;{ტოტი}=sürdürmek;{ფოთოლი}=ilk sonuç;{კენწერო}=tatlı uç||Öğrenmek
@@ -219,7 +219,7 @@ orn: მოუსმინე ჩემს რჩევას. = Öğüdümü di
 orn: მეკარემ ბურთი დაიჭირა. = Kaleci topu yakaladı.
 anlat: Konuşma görevi: Uzaktaki birine bir dakikalık sesli mektup gönder. Çevrenden iki gerçek ses dinlet, bir yanıtsız soru sor, “özledim” deme!
 [dene]
-sec|Kapı neden onarılmıyor?|Sandroʼnun gelişini hatırlatıyor.|Usta yok.;Kapı yeni.;Para bitmiş.|{შენს მოსვლას ასე ვიგებდით}
+sec|Kapı neden onarılmıyor?|Sandroʼnun gelişini hatırlatıyor.|Usta yok.;Kapı yeni.;Onarım için para kalmamış.|{შენს მოსვლას ასე ვიგებდით}
 sec|{კარი} sözcüğünün iki anlamı nedir?|kapı ve kale|kapı ve pencere;çatı ve kapı;top ve kale|sözcük oyunu
 dinle|{ახლა გავჩუმდები.}|Şimdi susacağım.|Şimdi konuş.;Şimdi sustu.;Artık susma.|{გავჩუმდები}
 sirala|“Öğüdümü dinle.”|{მოუსმინე ჩემს რჩევას.}|{რჩევა}|dinlenen {-ს}
@@ -230,9 +230,9 @@ esle|Durağı örneğiyle eşleştir.|ses dinlet={ეს წვიმაა};dol
 dinle|{კარი ისევ ჭრიალებს.}|Kapı hâlâ gıcırdıyor.|Kapı yine kapandı.;Kapıyı yağla.;Kapı sessiz.|{ჭრიალებს}
 sirala|“Kaleci topu yakaladı.”|{მეკარემ ბურთი დაიჭირა.}|{ხელი}|yapan {-მ}
 yaz|“Kaleci” sözcüğünü Gürcüce yaz.|{მეკარე}||{მე-კა-რე}
-sec|“İyiyim” yanıtını neden istemiyor?|Gerçek bir ayrıntı duymak istiyor.|Kızgın olduğu için.;Vakti olmadığı için.;Duymadığı için.|{რა ხმა ისმის?}
+sec|“İyiyim” yanıtını neden istemiyor?|Gerçek bir ayrıntı duymak istiyor.|Kızgın olduğu için.;Dinlemeye hiç vakti olmadığı için.;Duymadığı için.|{რა ხმა ისმის?}
 sec|“Daha iyi” hangisidir?|{უკეთ}|{უარესი};{ცუდად};{ერთნაირად}|{კარგად} → {უკეთ}
-sec|Mektup neden sessizlikle bitiyor?|Yağmur ortak bir ev sesi olduğu için.|Pil bittiği için.;Söz unutulduğu için.;Çatı aktığı için.|ses, özlemdir
+sec|Mektup neden sessizlikle bitiyor?|Yağmur ortak bir ev sesi olduğu için.|Pil bittiği için.;Söz unutulduğu için.;Çatı aktığı için konuşma kesildi.|ses, özlemdir
 
 @ 8|Çeviri|Ünite atölyesi
 anlat: Özeti oku. Sonra {უშენოდ} ile başlayan üç cümle yaz: bir kişiye, bir kente, bir nesneye.
@@ -261,7 +261,7 @@ soz: თავიდან = baştan, yeniden
 soz: გთხოვ = lütfen, rica ederim
 anlat: Yazma görevi: Nia bu kez sözcüklerle yanıt yazıyor. On ikinci mektubu sen yaz: altı cümle, bir yanıtsız soru, bir çizim önerisi.
 [dene]
-sec|Nia yazıyı anlamadan doğru olanı nasıl yaptı?|Resme resimle yanıt verdi.|Sözlük kullandı.;Öğretmene sordu.;Mektubu attı.|{დახატე, გთხოვ!}
+sec|Nia yazıyı anlamadan doğru olanı nasıl yaptı?|Resme resimle yanıt verdi.|Sözlük kullandı.;Yazıyı öğretmenine sordu.;Mektubu attı.|{დახატე, გთხოვ!}
 sec|“Yalnız bir sorum var.” hangisidir?|{მხოლოდ ერთი კითხვა მაქვს.}|{მარტო კითხვა ვარ.};{ოღონდ კითხვა მაქვს.};{ერთი კითხვა მარტოა.}|sadece
 sirala|“Dedem yalnız yaşıyor.”|{ბაბუა მარტო ცხოვრობს.}|{მხოლოდ}|tek başına
 yaz|“Şişe” sözcüğünü Gürcüce yaz.|{ბოთლი}||{ბოთ-ლი}

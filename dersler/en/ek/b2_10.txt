@@ -93,7 +93,7 @@ kon: Baker: Yes! A wooden one. It's my son's birthday. = Evet! Tahtadan. Oğlumu
 kon: Mrs Lamb: ... I always said it was wooden. = ... Ben hep tahta demiştim.
 [dene]
 sec|{The news ___ bad.}|{is}|{are};{were};{have}|tekil
-sec|Söylentiyi en çok ne büyüttü?|herkesin bir ayrıntı eklemesi|atın büyüklüğü;fırıncının sözleri;gazete|{I heard ...}
+sec|Söylentiyi en çok ne büyüttü?|herkesin bir ayrıntı eklemesi|atın büyüklüğü;fırıncının sabahki sözleri;gazete|{I heard ...}
 [test]
 sirala|“Söylentiler çabuk yayılır.”|{Rumours spread quickly.}|{quick}|zarf
 esle|Bölümü Türkçesiyle eşleştir.|{headline}=başlık;{crossword}=bulmaca;{column}=köşe yazısı;{small ads}=küçük ilanlar||Gazete
@@ -159,7 +159,7 @@ orn: He gave me a meaningful look. = Bana anlamlı bir bakış attı.
 orn: Allow me to introduce my sister. = İzninizle kız kardeşimi tanıtayım.
 [dene]
 sec|{dear} sözcüğünün iki anlamı nedir?|sevgili ve pahalı|ucuz ve sessiz;yakın ve uzak;eski ve yeni|sözcük oyunu
-sec|Kâsede neden elma var?|Kural kalktı, konuşma serbest.|Para bitti.;Kâse kırıldı.;Kulüp kapandı.|mutlu son
+sec|Kâsede neden elma var?|Kural kalktı, konuşma serbest.|Para bitti.;Kâse kırıldı.;Kulüp o hafta kapandı.|mutlu son
 [test]
 sirala|“Bu gürültüye dayanamıyorum.”|{I can't bear this noise.}|{wear}|{bear}
 sec|Eşi neden kendi parasını koydu?|Sessizliğe dayanamadı.|Kuralı bozdu.;Şapka almak istedi.;Kulübe girdi.|{talk to me}
@@ -224,18 +224,18 @@ orn: That's not fair! = Bu adil değil!
 anlat: Konuşma görevi: Küçük bir konu seç: şemsiye, asansör, çay kaşığı. Altı basamakla iki dakika konuş. Son cümlede aynayı kendine çevir.
 [dene]
 sec|{a sentence made of people} benzetmesinde “nokta” nedir?|tezgâh|insan;öksürük;ülke|{full stop at the counter}
-sec|Konuşma neden kendine gülerek bitiyor?|Dinleyen de kendine gülebilsin diye|Konu bitti diye;Kızdığı için;Unuttuğu için|ayna
+sec|Konuşma neden kendine gülerek bitiyor?|Dinleyen de kendine gülebilsin diye|Konuşacak başka bir konu bitti diye;Kızdığı için;Unuttuğu için|ayna
 dinle|{Are you in the queue?}|Sırada mısınız?|Soru soruyor musunuz?;Kuyruğunuz var mı?;Sırayı kim bozdu?|{queue}
 sirala|“Bu adil değil!”|{That is not fair!}|{far}|{fair}
 yaz|“Eşit” sözcüğünü İngilizce yaz.|{equal}||{e-qual}
 [test]
-sec|{And yet} hangi işi görür?|konuyu tersine çevirir|örnek verir;özür diler;zamanı söyler|yine de
+sec|{And yet} hangi işi görür?|konuyu tersine çevirir|örnek verir;özür diler;olayın zamanını söyler|yine de
 esle|Basamağı örneğiyle eşleştir.|çit={It could be argued that ...};dönüş={And yet ...};abartma={An entire nation coughs.};ayna={I was that gentleman.}||Küçük konuşma
-dinle|{I have never asked anything since.}|O günden beri hiçbir şey sormadım.|Hiç soru sormazdım.;Bir şey soracaktım.;Bana hiç sormadılar.|{since}
+dinle|{I have never asked anything since.}|O günden beri hiçbir şey sormadım.|Eskiden de hiç soru sormazdım.;Bir şey soracaktım.;Bana hiç sormadılar.|{since}
 sirala|“Birkaç söz söylemek isterim.”|{I should like to say a few words.}|{little}|{a few} + çoğul
 yaz|“Kuyruk” (sıra) sözcüğünü İngilizce yaz.|{queue}||{q-u-e-u-e}
 sec|“Zenginin ayakları” örneği hangi savı destekler?|kuyrukta eşitlik|kuyruğun uzunluğu;zenginin sabrı;ayakkabı fiyatı|{equal}
-sec|Bağırmak yerine öksürmek ne gösterir?|örtük, kibar bir uyarı|hastalık;onay;ilgisizlik|görgü
+sec|Bağırmak yerine öksürmek ne gösterir?|örtük, kibar bir uyarı|geçmeyen bir hastalık;onay;ilgisizlik|görgü
 sec|{fair} burada ne demektir?|adil|güzel;fuar;sarışın|çok anlamlı
 
 @ 8|Çeviri|Ünite atölyesi
@@ -271,14 +271,14 @@ sirala|“Dedikoduya kulak asma.”|{Don't listen to gossip.}|{hear}|{listen to}
 yaz|“Tehlikeli” sözcüğünü İngilizce yaz.|{dangerous}||{dan-ger-ous}
 dinle|{He was always a day behind.}|Hep bir gün geriden gelirdi.|Bir gün sonra geldi.;Her gün arkada otururdu.;Bir günlüğüne kaldı.|{behind}
 [test]
-sec|Köprü ayrıntısı neyi sezdiriyor?|Bilmemek bazen kaygıyı önler.|Köprü yenidir.;Gazete yalan yazar.;Şarkı tehlikelidir.|{singing}
+sec|Köprü ayrıntısı neyi sezdiriyor?|Bilmemek bazen kaygıyı önler.|Köprü bu yıl yeni yapılmıştır.;Gazete yalan yazar.;Şarkı tehlikelidir.|{singing}
 sirala|“Genel olarak haklısın.”|{On the whole, you are right.}|{hole}|{on the whole}
 dinle|{Allow me to introduce my sister.}|İzninizle kız kardeşimi tanıtayım.|Kardeşime izin verin.;Kardeşimi tanıyor musunuz?;Kardeşim izin istedi.|{allow me to}
 sec|Boşluğa ne gelir? {She gave a ___ on birds.}|{talk}|{chat};{gossip};{rumour}|sunum
 yaz|“Söylenti” sözcüğünü İngilizce yaz.|{rumour}||{ru-mour}
 sec|{As a rule, he is punctual.} ne demektir?|Çoğu kez dakiktir.|Kural koyar.;Hep gecikir.;Dakik olmalı.|{as a rule}
 esle|“Konuşma”yı eşleştir.|sohbet={chat};kürsü={speech};sunum={talk};dedikodu={gossip}||Dört konuşma
-sec|Öykünün tonu nasıldır?|yumuşak, gülümseyen bir yergi|öfkeli;korkunç;resmî|{Quietly}
+sec|Öykünün tonu nasıldır?|yumuşak, gülümseyen bir yergi|öfkeli;korkunç;soğuk ve çok resmî bir dil|{Quietly}
 
 @@
 sec|{This ___ to be the main reason.}|{seems}|{seem};{is seem};{seeming}|tekil

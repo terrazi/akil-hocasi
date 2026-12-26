@@ -58,7 +58,7 @@ kon: Percy: ... I learn something. = ... bir şey öğrenirim.
 kon: Violet: Who else have you compared to a kettle? = Başka kimi çaydanlığa benzettin?
 kon: Percy: Nobody! The others were all toasters. = Hiç kimseyi! Ötekilerin hepsi ekmek kızartıcıydı.
 [dene]
-sec|İyi bir {conceit} nasıl ilerler?|Her adımda yeni bir benzerlik bulur.|Tek sözcükle biter.;Karşıtını söyler.;Uyakla kurulur.|adım adım
+sec|İyi bir {conceit} nasıl ilerler?|Her adımda yeni bir benzerlik bulur.|Tek bir sözcükle başlar ve hemen biter.;Karşıtını söyler.;Uyakla kurulur.|adım adım
 sec|{___ it rains, he sings.}|{Whenever}|{Whoever};{However};{Whatever}|ne zaman ... -se
 [test]
 sirala|“Kenti uyuyan bir kediye benzetti.” (kadın)|{She compared the city to a sleeping cat.}|{like}|{compare to}
@@ -128,7 +128,7 @@ kon: Secretary: Two hundred. We're looking for a bigger hall. = İki yüz. Daha 
 kon: Visitor: ... Do you serve tea? = ... Çay ikram ediyor musunuz?
 kon: Secretary: Of course. We're alone, not rude. = Elbette. Yalnızız, kaba değiliz.
 [dene]
-sec|Kulübün paradoksu nedir?|Yalnız kalmak için birlikte toplanıyorlar.|Çay vermiyorlar.;Salon çok büyük.;Üyeleri yok.|{We meet}
+sec|Kulübün paradoksu nedir?|Yalnız kalmak için birlikte toplanıyorlar.|Çay vermiyorlar.;Toplandıkları salon iki kişi için çok büyük.;Üyeleri yok.|{We meet}
 sec|{What do you mean ___ “alone”?}|{by}|{with};{from};{at}|{mean by}
 [test]
 sirala|“Bunu düşünmemiştim.”|{I had not thought of that.}|{think}|{had thought}
@@ -160,7 +160,7 @@ orn: I can hardly hear you. = Seni güçlükle duyuyorum.
 orn: At least it isn't raining. = En azından yağmur yağmıyor.
 orn: Pull the door, don't push it. = Kapıyı çek, itme.
 [dene]
-sec|{Not the rope} sözündeki alt metin nedir?|Ağır olan, taşıdığı haberler.|İp yenidir.;Çan küçüktür.;Adam güçsüzdür.|söylenmeyen
+sec|{Not the rope} sözündeki alt metin nedir?|Ağır olan, taşıdığı haberler.|Bu ip dükkândan yeni alınmıştır.;Çan küçüktür.;Adam güçsüzdür.|söylenmeyen
 sec|{I ___ know him.} (neredeyse hiç)|{hardly}|{hard};{harder};{hardest}|{hardly}
 [test]
 sirala|“En azından yağmur yağmıyor.”|{At least it is not raining.}|{last}|{at least}
@@ -195,7 +195,7 @@ orn: The old theatre burned down in 1910. = Eski tiyatro 1910ʼda yandı.
 kultur: Heykeli Nicholas Stone yaptı: Donne kefene sarılı, bir vazonun üstünde ayakta durur. 1666ʼdaki Büyük Yangınʼda eski katedral yıkıldı, heykel ise molozun içinden neredeyse bütün çıktı. Katedralin yangın öncesinden kalan tek eksiksiz anıtıdır; altındaki yanık izleri bugün de görülür.
 [dene]
 sec|Donneʼun heykeli hangi olaydan sağ çıktı?|1666 yangınından|depremden;selden;savaştan|{Great Fire}
-sec|Çocuğun “ada” sözü neden zekice?|Donneʼun ünlü sözünü ters çeviriyor.|Heykel denizdedir.;Londra adadır.;Heykel küçüktür.|{No man is an island}
+sec|Çocuğun “ada” sözü neden zekice?|Donneʼun ünlü sözünü ters çeviriyor.|Heykel denizdedir.;Londra gerçekten büyük bir adadır.;Heykel küçüktür.|{No man is an island}
 [test]
 sirala|“Eski tiyatro 1910ʼda yandı.”|{The old theatre burned down in 1910.}|{off}|{burn down}
 esle|İşareti örneğiyle eşleştir.|konuşma sesi={No man is an island};mantık={a piece of the continent};resim={the bell};mizah={a man in a sheet}||Donne
@@ -233,17 +233,17 @@ orn: Do you read me? – Loud and clear. = Beni duyuyor musun? – Gayet iyi.
 orn: So far, so good. = Şimdilik her şey yolunda.
 [dene]
 sec|Isla neden çağrı yaptı?|bir insan sesi duymak için|başı dertte olduğu için;yemek istediği için;yolunu yitirdiği için|{to hear a voice}
-sec|Isla neden {out} demek istemiyor?|Konuşma bitsin istemiyor.|Sözcüğü bilmiyor.;Kuralı sevmiyor.;Pil az.|{out} = bitti
+sec|Isla neden {out} demek istemiyor?|Konuşma bitsin istemiyor.|Sözcüğü bilmiyor.;Bu kuralı hiç sevmiyor.;Pil az.|{out} = bitti
 dinle|{So far, so good.}|Şimdilik her şey yolunda.|Çok uzak, çok güzel.;Uzakta kaldık.;Artık iyi değil.|deyim
 sirala|“Dokuz gündür kimseyle konuşmadım.”|{I have not spoken to anyone for nine days.}|{since}|{for} + süre
 yaz|“Havuç” sözcüğünü İngilizce yaz.|{carrot}||{car-rot}
 [test]
-sec|Kaptanın önerisi neydi?|yarın aynı saatte konuşmak|adaya gelmek;kuş saymak;çorba göndermek|{Same time tomorrow?}
+sec|Kaptanın önerisi neydi?|yarın aynı saatte konuşmak|adaya gelmek;kuş saymak;adaya sıcak çorba göndermek|{Same time tomorrow?}
 esle|Telsiz sözünü eşleştir.|{over}=sıra sende;{out}=bitti;{Do you read me?}=duyuyor musun?;{loud and clear}=gayet iyi||Telsiz
 dinle|{Are you in trouble?}|Başınız dertte mi?|Sizi rahatsız ettim mi?;Derdinizi anlattınız mı?;Sorun çıkarıyor musunuz?|{in trouble}
 sirala|“Ya çay ya kahve var.”|{There is either tea or coffee.}|{and}|{either ... or}
 yaz|“Tehdit etmek” fiilini İngilizce yaz.|{threaten}||{threat-en}
-sec|Tuzlu çorba neden “en güzel şey”?|Sıradan bir insan ayrıntısı olduğu için|Çok lezzetli olduğu için;Isla aç olduğu için;Kardeşi aşçı olduğu için|yakınlık
+sec|Tuzlu çorba neden “en güzel şey”?|Sıradan bir insan ayrıntısı olduğu için|Çok lezzetli olduğu için;Isla aç olduğu için;Kardeşi ünlü bir aşçı olduğu için|yakınlık
 sec|{Four thousand and eleven so far.} ne anlatır?|Sayım sürüyor.|Sayım bitti.;Kuşlar uzakta.;Kuşlar uçtu.|{so far}
 sec|Bu konuşma hangi sözü kanıtlıyor?|{No man is an island.}|{Time is a thief.};{Fair is foul.};{Break a leg!}|bir adada bile
 
@@ -275,13 +275,13 @@ soz: net = ağ
 soz: fisherman = balıkçı
 anlat: Yazma görevi: Son çizginin öbür ucunda ne oldu? Haritacı limanda kiminle karşılaştı? Sekiz cümle yaz, iki kısaltılmış ilgi cümlesi kullan.
 [dene]
-sec|Son çizgi neyi gösteriyor?|haritacının artık yalnız olmak istemediğini|yeni bir adayı;fırtına yolunu;haritanın yanlışını|{from his own door}
+sec|Son çizgi neyi gösteriyor?|haritacının artık yalnız olmak istemediğini|yeni bir adayı;fırtına yolunu;haritanın baştan sona yanlış çizildiğini|{from his own door}
 sec|{Each of us ___ a name.}|{has}|{have};{are};{having}|tekil
 sirala|“Hepimiz yorgunuz.”|{All of us are tired.}|{is}|çoğul
 yaz|“Liman” sözcüğünü İngilizce yaz.|{harbour}||{har-bour}
 dinle|{There's a line missing.}|Bir çizgi eksik.|Bir çizgi fazla.;Çizgiyi özledim.;Sıra çok uzun.|{missing}
 [test]
-sec|Harita neden sonunda ağa benziyor?|İnsanlar arasındaki yollar çizilince|Balıkçı çizdiği için;Kâğıt yırtıldığı için;Adalar battığı için|bağlar
+sec|Harita neden sonunda ağa benziyor?|İnsanlar arasındaki yollar çizilince|Balıkçı çizdiği için;Islanan kâğıt ortadan yırtıldığı için;Adalar battığı için|bağlar
 sirala|“Adadan başka bir şey çizmezdi.” (erkek)|{He drew nothing but islands.}|{anything}|{nothing but}
 dinle|{Take your time.}|Acele etme.|Saatini al.;Zamanın doldu.;Zamanında gel.|{take one's time}
 sec|Boşluğa ne gelir? {the woman ___ by the window} (oturan)|{sitting}|{sat};{sits};{is sitting}|kısaltma

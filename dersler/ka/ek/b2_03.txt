@@ -156,7 +156,7 @@ orn: ეს ტკივილი მალე გამივლის. = Bu a�
 orn: ძაღლი კვალს გაჰყვა. = Köpek izi sürdü.
 orn: ბაბუამ თვალი ჩამიკრა. = Dedem bana göz kırptı.
 [dene]
-sec|Çocuk izleri neden sildi?|Marta gibi gizli kalmak istedi.|Karı temizliyordu.;Oyun oynuyordu.;Suçluydu.|öğrenilmiş incelik
+sec|Çocuk izleri neden sildi?|Marta gibi gizli kalmak istedi.|Karı temizliyordu.;Karda arkadaşıyla oyun oynuyordu.;Suçluydu.|öğrenilmiş incelik
 sec|Süpürge neyi ele verdi?|silinen izin kendisini|odunun fiyatını;hekimin adresini;saatin kaçını|iz bırakan iz silici
 [test]
 sirala|“Köpek izi sürdü.”|{ძაღლი კვალს გაჰყვა.}|{წაშალა}|{გაჰყვა}: {-ს} ister
@@ -189,12 +189,12 @@ kon: მარცხენა: ... ფიცარი გვაქვს. = ... 
 kon: მარჯვენა: ჩვენ – ლურსმნები. = Bizde de çivi.
 soz: დაგვცინოდით = bizimle alay ediyordunuz
 [dene]
-sec|İki kıyıyı gerçekte ne ayırdı?|yanlış varsayımlar|uzaklık;yağmur;para|{გვეგონა}
+sec|İki kıyıyı gerçekte ne ayırdı?|yanlış varsayımlar|uzaklık;yağmur;taşıma parası|{გვეგონა}
 sec|Son iki söz ne anlatır?|Onarım birlikte olur.|Kavga başlıyor.;Köprü satılıyor.;Irmak kurudu.|{ფიცარი, ლურსმნები}
 [test]
 esle|Yapıtı temasıyla eşleştir.|{კაცია-ადამიანი?!}=boş yaşam;{ოტარაანთ ქვრივი}=sessiz acı;{მგზავრის წერილები}=yurda dönüş;{ჩემი თავგადასავალი}=çocukluk||Yapıtlar
 sirala|“Bizi unuttunuz sandık.”|{გვეგონა, რომ დაგვივიწყეთ.}|{ვიცოდით}|{გვეგონა}
-sec|1879ʼda kurulan dernek ne yaptı?|okul ve kitaplık açtı|köprü yaptı;tiyatro yıktı;yol kapattı|okuryazarlık
+sec|1879ʼda kurulan dernek ne yaptı?|okul ve kitaplık açtı|köprü yaptı;eski bir tiyatro yıktı;yol kapattı|okuryazarlık
 
 @ 7|Dinleme|“Söylenmemiş Sözler” programı
 anlat: Lia Radyoʼda dinleyiciler yıllardır söyleyemedikleri tümceyi söylüyor. Önce metne bakmadan dinle: Hangi iki kişi birbirini buluyor?
@@ -286,7 +286,7 @@ sec|{გული დაგწყდა?} kime sorulur?|üzülen arkadaşına|su
 
 @@
 sec|{შემეძლო მეთქვა} ne demektir?|Söyleyebilirdim.|Söylemeliyim.;Söyledim.;Söyleyemem.|{შემეძლო}
-dinle|{გმადლობთ დახმარებისთვის.}|Yardımınız için teşekkür ederim.|Yardım istiyorum.;Yardım etmek isterim.;Teşekkür gerekmez.|{-ისთვის}
+dinle|{გმადლობთ დახმარებისთვის.}|Yardımınız için teşekkür ederim.|Yardım istiyorum.;Size yardım etmek isterdim, ama olmaz.;Teşekkür gerekmez.|{-ისთვის}
 sirala|“Sen arayınca içim rahatladı.”|{რომ დამირეკე, გულზე მომეშვა.}|{დამწყდა}|{მომეშვა}
 sec|{რა უნდა ექნა?} hangi anlatımın sesidir?|serbest dolaylı|dilekçe;buyruk;selamlaşma|kahramanın sorusu
 yaz|“Çivi” sözcüğünü Gürcüce yaz.|{ლურსმანი}||{ლურს-მა-ნი}

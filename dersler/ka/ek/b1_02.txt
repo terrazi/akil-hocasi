@@ -55,7 +55,7 @@ soz: ვმჯდარვარ = oturmuşluğum, binmişliğim var
 soz: მართავ = (araba) sürüyorsun; yönetiyorsun
 soz: მშვიდად = rahatça, sakince
 [dene]
-sec|Datoʼnun listesindeki tek şey ne?|arabada rahatça uyumak|deveye binmek;dağa çıkmak;gece yüzmek|{ერთხელ მაინც მშვიდად დავიძინო}
+sec|Datoʼnun listesindeki tek şey ne?|arabada rahatça uyumak|deveye binmek;dağa çıkmak;gece denizde yüzmek|{ერთხელ მაინც მშვიდად დავიძინო}
 sec|Boşluğa ne gelir? {ორი დღის წინ ის ___.}|{ვნახე}|{მინახავს};{ვნახავ};{გინახავს}|{... წინ} düz geçmiş ister.
 [test]
 esle|Sözcüğü zamanıyla eşleştir.|{გუშინ}={ვნახე};{არასოდეს}={მინახავს};{ხვალ}={ვნახავ};{ახლა}={ვხედავ}||Zamanı sözcük seçer.
@@ -116,7 +116,7 @@ soz: კარუსელი = atlıkarınca
 soz: თავბრუ დამეხვა = başım döndü
 soz: ერქვა = adı ... idi
 [dene]
-sec|Levanʼın bindiği fil neydi?|atlıkarıncadaki tahta fil|gerçek bir fil;bir film;bir oyuncak|{სპილო კი ხის იყო}
+sec|Levanʼın bindiği fil neydi?|atlıkarıncadaki tahta fil|sirkten gelen gerçek bir fil;bir film;bir oyuncak|{სპილო კი ხის იყო}
 sec|Kuşkunu hangi sözle gösterirsin?|{ნუთუ?!}|{გმადლობთ!};{კარგად იყავი!};{გემრიელად!}|Olur mu öyle şey?!
 [test]
 esle|Soruyu amacıyla eşleştir.|{გინახავს?}=deneyim;{სად ნახე?}=yer;{როდის იყო?}=zaman;{რა იგრძენი?}=duygu||Sohbeti derinleştir.
@@ -147,8 +147,8 @@ yanlis: {დათომ გაქრა.}|{დათო გაქრა.}|Geçi
 orn: მთიდან ხედი შესანიშნავია. = Dağdan manzara harika.
 orn: კოშკი ოცი მეტრი სიმაღლისაა. = Kule yirmi metre yüksekliğinde.
 [dene]
-sec|Dato nerede bulundu?|kulenin dördüncü katında|arabada;ormanda;mutfakta|{კოშკში ვიპოვეთ, მეოთხე სართულზე}
-sec|Ev sahibesinin şakası ne?|Kuleler korkanlar için yapılmıştır.|Dato kuleyi satın almalı.;Kule yıkılacak.;Kule çok sıcak.|{შეშინებულებისთვის!}
+sec|Dato nerede bulundu?|kulenin dördüncü katında|arabada;ormandaki eski yolda;mutfakta|{კოშკში ვიპოვეთ, მეოთხე სართულზე}
+sec|Ev sahibesinin şakası ne?|Kuleler korkanlar için yapılmıştır.|Dato kuleyi hemen satın almalıymış.;Kule yıkılacak.;Kule çok sıcak.|{შეშინებულებისთვის!}
 [test]
 sirala|“Biz de yolu temizlemeye yardım ettik.”|{ჩვენც გზის გაწმენდაში დავეხმარეთ.}|{გზა}|“Yolun temizlenmesi”: {გზის გაწმენდა}
 sec|Dato neden “Burada kalacağım” dedi? (çıkarım)|Arabaya binmek istemiyordu.|Manzarayı ilk kez gördü.;Kulede yemek vardı.;Köye taşınacaktı.|Uçurumlu yoldan korkuyor.
@@ -211,13 +211,13 @@ anlat: Yazma görevi: Hayalindeki yerden birine kartpostal yaz. Beş tümce; bir
 [dene]
 sec|Kartpostalı kim, kime yazıyor?|Nata, ninesine|nine, Nataʼya;Dato, annesine;Nata, öğretmenine|{ძვირფასო ბებო ... შენი ნატა}
 sec|Kubdari nasılmış?|sıcak ve acı|soğuk ve tatlı;tuzsuz;yumuşak ve ekşi|{ცხელია, ცხარე}
-dinle|{შენ გარდა ყველაფერი აქ არის!}|Burada senden başka her şey var!|Burada hiçbir şey yok!;Her şeyi sana getirdim!;Sen de buradasın!|{გარდა} -den başka
+dinle|{შენ გარდა ყველაფერი აქ არის!}|Burada senden başka her şey var!|Burada hiçbir şey yok!;Buradaki her şeyi sana getirdim!;Sen de buradasın!|{გარდა} -den başka
 sirala|“Dün eski bir kuleye çıktım.”|{გუშინ ერთ ძველ კოშკში ავედი.}|{ავსულვარ}|{გუშინ} + düz geçmiş
 yaz|“Pul” sözcüğünü Gürcüce yaz.|{მარკა}||{მარ-კა}
 [test]
 sec|Nata neyi her gün giyiyor?|ninesinin çoraplarını|yeni paltosunu;şapkasını;eldivenini|{შენი თბილი წინდები}
 sec|Kartpostal nasıl bitirilir?|{მაგრად გკოცნი!}|{იყო და არა იყო რა};{რა ღირს?};{გისმენთ!}|Kocaman öperim!
-dinle|{ასეთი თეთრი მთები არასოდეს მინახავს.}|Bu kadar beyaz dağları hiç görmedim.|Bu dağlar çok uzak.;Dağları dün gördüm.;Dağlarda hiç kar yok.|{არასოდეს მინახავს}
+dinle|{ასეთი თეთრი მთები არასოდეს მინახავს.}|Bu kadar beyaz dağları hiç görmedim.|Bu dağlar çok uzak.;Dağları dün gördüm.;Bu dağlarda artık hiç kar yok.|{არასოდეს მინახავს}
 sirala|“Üç gündür Mestiaʼdayım.”|{უკვე სამი დღეა, მესტიაში ვარ.}|{ვიყავი}|Hâlâ sürüyor: {ვარ}
 esle|Tümceyi göreviyle eşleştir.|{სამი დღეა, აქ ვარ}=ne zamandır;{არასოდეს მინახავს}=deneyim;{გუშინ ავედი}=dünkü olay;{გკოცნი}=veda||Kartpostalın iskeleti
 yaz|“Vadi” sözcüğünü Gürcüce yaz.|{ხეობა}||{ხე-ო-ბა}
@@ -252,7 +252,7 @@ soz: ყიდდა = satardı
 anlat: Yazma görevi: Yaşlı adamın defterine bir sayfa ekle. Bir yolcu ol ve gördüğün tuhaf bir şeyi altı tümceyle anlat: bir {მინახავს}, iki düz geçmiş, bir {ისეთი ... რომ}.
 [dene]
 sec|Defterin neden yüz yazarı var?|Yolcuların anlattıkları yazılı olduğu için|Yaşlı adam yüz kişi olduğu için;Kitaplıktan alındığı için;Yüz sayfa olduğu için|Her yolcu bir öykü bıraktı.
-sec|“Hiç görmedim” ile “dün görmedim” arasındaki fark ne?|biri deneyim, öteki tek olay|ikisi aynı;biri soru;biri gelecek|{არასოდეს მინახავს} deneyim, {გუშინ არ ვნახე} tek olay
+sec|“Hiç görmedim” ile “dün görmedim” arasındaki fark ne?|biri deneyim, öteki tek olay|ikisi aynı;biri soru, öteki yanıt;biri gelecek|{არასოდეს მინახავს} deneyim, {გუშინ არ ვნახე} tek olay
 sirala|“Gemiyle henüz yolculuk yapmadım.”|{გემით მე ჯერ არ მიმოგზაურია.}|{უკვე}|{ჯერ არ} henüz değil
 yaz|“İstasyon” sözcüğünü Gürcüce yaz.|{სადგური}||{სად-გუ-რი}
 dinle|{ზღვა გინახავთ?}|Denizi gördünüz mü?|Denize gidiyor musunuz?;Deniz nerede?;Denizi sever misiniz?|{გინახავთ} siz

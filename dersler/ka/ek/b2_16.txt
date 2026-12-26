@@ -27,7 +27,7 @@ kon: მსახიობი: ექიმს დაურეკეთ ... = Do
 kon: რეჟისორი: პრემიერის შემდეგ! = Galadan sonra!
 [dene]
 sec|{ბაყაყი წყალში ყიყინებს} hangi aracı kullanır?|{ალიტერაცია}|{რეფრენი};{რითმა};{ასონანსი}|yinelenen {ყ}
-sec|Yönetmen rüzgârı ne zaman duydu?|Oyuncunun sesi kısılınca|Oyuncu bağırınca;Pencere açılınca;Klima çalışınca|soluk kaldı
+sec|Yönetmen rüzgârı ne zaman duydu?|Oyuncunun sesi kısılınca|Oyuncu bağırınca;Açık pencere çarpınca;Klima çalışınca|soluk kaldı
 [test]
 esle|Terimi eşleştir.|{ალიტერაცია}=ünsüz;{ასონანსი}=ünlü;{რითმა}=dize sonu;{რეფრენი}=bütün dize||Yineleme
 sirala|“Pencereyi açık bırak.”|{ფანჯარა ღია დატოვე.}|{დახურე}|{დატოვე}
@@ -125,7 +125,7 @@ kon: თეონა: ორი ერთნაირი ჟესტი. შე
 kon: ნუცა: მესმის! = Duyuyorum!
 kon: თეონა: აი, ახლა ლექსია. = İşte şimdi şiir oldu.
 [dene]
-sec|{მესმის!} burada neden güzel bir sözdür?|Hem “anlıyorum” hem “duyuyorum” demektir.|Yüksek sesle söylenir.;Teona sesi duydu.;Uyaklıdır.|iki anlam
+sec|{მესმის!} burada neden güzel bir sözdür?|Hem “anlıyorum” hem “duyuyorum” demektir.|Yüksek sesle ve hep iki kez söylenir.;Teona sesi duydu.;Uyaklıdır.|iki anlam
 sec|İşaret dilinde uyak nedir?|benzer el hareketleri|yüksek ses;aynı harf;hızlı parmaklar|{ერთნაირი ჟესტი}
 [test]
 sirala|“İşaret dili öğreniyorum.”|{ჟესტურ ენას ვსწავლობ.}|{ვასწავლი}|{ვსწავლობ}
@@ -189,11 +189,11 @@ orn: ამ სკოლის კედლები ბავშვებმა
 kultur: Kafenin adı {ქიმერიონი} idi. 1919ʼda, bugünkü Rustaveli Tiyatrosuʼnun alt katında açıldı. Simgeci şairler topluluğu {ცისფერყანწელები} duvarları resimlesinler diye ressamları çağırdı: Lado Gudiaşvili, Davit Kakabadze, Sergey Sudeykin ve başkaları. Kafe 1922ʼde kapandı; duvar resimlerinin bir bölümü onarıldı ve bugün görülebiliyor. Şiirin yankısı duvarda kaldı!
 [dene]
 sec|Kafede en az bulunan kimdi?|dinleyici|şair;ressam;kapıcı|şaka
-sec|{ქიმერიონი} bugün hangi yapının altındadır?|Rustaveli Tiyatrosu|Opera;Ulusal Müze;İstasyon|1919
+sec|{ქიმერიონი} bugün hangi yapının altındadır?|Rustaveli Tiyatrosu|Opera;Ulusal Müzeʼnin eki;İstasyon|1919
 [test]
 sirala|“Yalnızca dinlemek istiyorum.”|{მხოლოდ მოსმენა მინდა.}|{ლაპარაკი}|{მოსმენა}
 esle|Düz sözü simgesiyle eşleştir.|yalnızlık={ცარიელი სახლი};korku={ქარი, ქარი, ქარი};özlem={ლურჯი ცხენები};ayrılık={მტირალი ტირიფი}||Simge
-sec|Kafenin duvarları nasıldı?|Şairlerin çevresindeki ressamlar resimlemişti.|Bembeyaz ve bomboştu.;Kitap raflarıyla kaplıydı.;Yalnız aynalarla doluydu.|{მოხატა}
+sec|Kafenin duvarları nasıldı?|Şairlerin çevresindeki ressamlar resimlemişti.|Ressamlar gelmediği için bembeyaz ve bomboştu.;Kitap raflarıyla kaplıydı.;Yalnız aynalarla doluydu.|{მოხატა}
 
 @ 7|Yazma|Bir şiiri çözümle
 anlat: İki dizelik küçük bir şiir bu ders için yazıldı. Ardından gelen altı cümle onu çözümlüyor. Önce şiiri sesli oku, sonra çözümlemenin hangi adımda olduğunu bul: ses, sıra, simge, görüş.

@@ -23,7 +23,7 @@ kon: ბაბუა: ვაშლი მინდოდა. = Elma istedim.
 kon: ლევანი: ეს ხომ ნაძვი იყო! = Ama o ladindi ya!
 kon: ბაბუა: თურმე ვაშლის ხე ნაძვს ჰგავს! = Meğer elma ağacı ladine benziyormuş!
 [dene]
-sec|{თურმე} ne anlatır?|sonradan öğrenilen şeyi|kesin bilgiyi;buyruğu;soruyu|meğer
+sec|{თურმე} ne anlatır?|sonradan öğrenilen şeyi|kesin bilinen bilgiyi;buyruğu;soruyu|meğer
 sec|Dede ağaca gerçekte neden çıkmıştı?|kurttan korktuğu için|elma için;manzara için;ladin kesmek için|{ეს ხომ ნაძვი იყო!}
 [test]
 esle|Sözü anlamıyla eşleştir.|{აბა}=hadi bakalım;{თურმე}=meğer;{ვითომ}=güya;{მაინც}=yine de||Küçük sözler
@@ -152,11 +152,11 @@ orn: ვინც ეძებს, ის პოულობს. = Arayan bulur.
 orn: მუსიკა დამთავრდა და დარბაზი გაჩუმდა. = Müzik bitti ve salon sustu.
 orn: ბავშვებიც კი ჩუმად იყვნენ. = Çocuklar bile sessizdi.
 [dene]
-sec|Elektrik gelince kimse neden televizyonu açmadı? (çıkarım)|Birlikte olmak hoşlarına gitti.|Televizyon bozuldu.;Uykuları geldi.;Elektrik pahalıydı.|sessizliğin değeri
+sec|Elektrik gelince kimse neden televizyonu açmadı? (çıkarım)|Birlikte olmak hoşlarına gitti.|Televizyon o akşam bozulmuştu.;Uykuları geldi.;Elektrik pahalıydı.|sessizliğin değeri
 sec|{კედლებიც კი} ne demektir?|duvarlar bile|duvar ve kapı;yalnız duvarlar;duvarsız|{-ც კი}
 [test]
 sirala|“Arayan bulur.”|{ვინც ეძებს, ის პოულობს.}|{ვის}|{ვინც ... ის}
-sec|Levan dağdan kente ne getirmişti?|çanı ve dinlemeyi|koyunu;yamçıyı;haritayı|{ბაბუის ზარი}
+sec|Levan dağdan kente ne getirmişti?|çanı ve dinlemeyi|koyunu;yamçıyı;eski bir haritayı|{ბაბუის ზარი}
 dinle|{ქალაქი უცებ გაჩუმდა.}|Kent birden sustu.|Kent hep gürültülü.;Kentte biri bağırdı.;Kentten gittiler.|{გაჩუმდა}
 
 @ 6
@@ -221,18 +221,18 @@ yanlis: {თხამ ტურისტები მოიტანა.}|{თ�
 orn: სახლში ოთხნი ვართ. = Evde dört kişiyiz.
 orn: მეგობარი მოვიყვანე და ტორტი მოვიტანე. = Arkadaşımı getirdim, pasta da getirdim.
 [dene]
-sec|Turistler ne yapacak?|keçinin peşinden gidecek|çadır kuracak;bekleyecek;bağıracak|{თხას გაჰყევით}
+sec|Turistler ne yapacak?|keçinin peşinden gidecek|dağda çadır kuracak;bekleyecek;bağıracak|{თხას გაჰყევით}
 sec|Margalita saat beşte ne yapar?|eve döner|süt verir;uyur;şelaleye gider|{სახლში ბრუნდება}
 dinle|{ნისლია და არაფერი ჩანს.}|Sis var, hiçbir şey görünmüyor.|Kar yağıyor, yol kapalı.;Sis dağıldı, dağ görünüyor.;Gece oldu, korkuyorum.|{ნისლი}
 sirala|“Evde dört kişiyiz.”|{ჩვენ სახლში ოთხნი ვართ.}|{ოთხი}|İnsan: {ოთხნი}
 yaz|“Keçi” sözcüğünü Gürcüce yaz.|{თხა}||{თ-ხა}
 [test]
-sec|Görevli keçiyi nasıl tanıdı?|çanından ve kurdelesinden|sesinden;renginden;adından|{წითელი ლენტით}
+sec|Görevli keçiyi nasıl tanıdı?|çanından ve kurdelesinden|uzaktan gelen sesinden;renginden;adından|{წითელი ლენტით}
 esle|Soruyu yanıtla eşleştir.|{რამდენი ხართ?}={ორნი};{რა მოხდა?}={გზა დაგვეკარგა};{რა ჩანს?}={არაფერი, ნისლია};{ვისია თხა?}={ვანოსი}||Telsiz
 dinle|{წელს უკვე ცხრა ტურისტი მოიყვანა.}|Bu yıl dokuz turist getirdi bile.|Dokuz yıl önce turist geldi.;Dokuz turist kayboldu.;Dokuzuncu turist benim.|{მოიყვანა}
 sirala|“Bugün arkadaşımı getirdim.”|{დღეს მეგობარი მოვიყვანე.}|{მოვიტანე}|Canlı: {მოვიყვანე}
 yaz|“Boyun, boğaz” sözcüğünü Gürcüce yaz.|{ყელი}||{ყე-ლი}
-sec|{თითქოს რაღაცის თქმა უნდა} ne demektir?|sanki bir şey söylemek istiyor|bir şey söyledi;hiçbir şey istemiyor;söyleyecek sözü yok|{თითქოს}
+sec|{თითქოს რაღაცის თქმა უნდა} ne demektir?|sanki bir şey söylemek istiyor|bir şey söyledi;hiçbir şey istemiyor;söyleyecek hiçbir sözü yok|{თითქოს}
 sec|Acil numara iki ülkede de kaçtır?|112|155;110;911|ortak numara
 sec|Telsizde hangisi yanlıştır?|hemen kapatmak|sakin olmak;kısa konuşmak;soruyu beklemek|Görevli kapatana dek bekle.
 
@@ -266,13 +266,13 @@ soz: აღარავის = artık kimsenin
 soz: ნოემბერი = kasım
 anlat: Yazma görevi: Bir ailede ya da köyde yalnız bir kişinin söylediği bir sözcük uydur: anlamı ne, kim, ne zaman söyler, ona kim öğretti? Sekiz tümce. {თითქოს} ve {თურმე} kullan.
 [dene]
-sec|Sözcük “sonuncu” olmaktan nasıl kurtuldu?|Öğrenci onu yaşayarak öğrendi.|Aygıta kaydedildi.;Sözlüğe yazıldı.;Nine kitap yazdı.|{თვითონ თქვა}
+sec|Sözcük “sonuncu” olmaktan nasıl kurtuldu?|Öğrenci onu yaşayarak öğrendi.|Aygıta kaydedildi.;Yeni bir sözlüğe yazıldı.;Nine kitap yazdı.|{თვითონ თქვა}
 sec|“Meğer sessizlik de bir dilmiş.” hangisidir?|{თურმე სიჩუმეც ენა ყოფილა.}|{თითქოს სიჩუმე ენა იყოს.};{სიჩუმე ხომ ენაა!};{განა სიჩუმე ენაა?}|{თურმე ... ყოფილა}
 sirala|“Hava birden değişti.”|{ჰაერი უცებ შეიცვალა.}|{ჰაერს}|{შეიცვალა} geçişsiz
 yaz|“Şelale” sözcüğünü Gürcüce yaz.|{ჩანჩქერი}||{ჩან-ჩქე-რი}
 dinle|{ეს სიტყვა ზამთარში ცხოვრობს.}|Bu sözcük kışın yaşar.|Kışın burada kimse yaşamaz.;Bu sözcüğü kışın öğrendim.;Kış bu yıl uzun.|{ზამთარში}
 [test]
-sec|Nine sözcüğü neden yazın söylemedi?|Sözcük ancak yaşanınca anlamlıydı.|Unutmuştu.;Öğrenciye kızmıştı.;Sesi kısılmıştı.|{ზამთარში ცხოვრობს}
+sec|Nine sözcüğü neden yazın söylemedi?|Sözcük ancak yaşanınca anlamlıydı.|Unutmuştu.;Soru soran öğrenciye kızmıştı.;Sesi kısılmıştı.|{ზამთარში ცხოვრობს}
 sirala|“Biz bugün üç kişi geldik.”|{ჩვენ დღეს სამნი მოვედით.}|{სამი}|İnsan: {სამნი}
 dinle|{შენ ხომ იცი!}|Biliyorsun ya!|Biliyor musun ki?;Kimse bilmiyor!;Sen ne biliyorsun?|{ხომ} hatırlatma
 sec|Boşluğa ne gelir? {ის ___ მუშაობს.} (şoför olarak)|{მძღოლად}|{მძღოლი};{მძღოლს};{მძღოლმა}|{-ად}

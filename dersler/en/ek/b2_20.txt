@@ -21,7 +21,7 @@ orn: What I need is a cup of tea. = Bana gereken bir fincan çay.
 orn: She wrote it herself. = Onu kendisi yazdı.
 [dene]
 sec|Arkadaşın “Aramadın!” diyor. Hangi kapı?|{I did call!}|{Never did I call!};{It was a call that I.};{Having called, I sat.}|kuşkuya yanıt
-sec|Ruth asıl neyi buldu?|babasının el yazısını|bir kâğıdı;bir haberi;tavan arasını|{my father's handwriting}
+sec|Ruth asıl neyi buldu?|babasının el yazısını|bir kâğıdı;eski bir gazete haberi;tavan arasını|{my father's handwriting}
 [test]
 esle|Kapıyı etkisiyle eşleştir.|{It was Ruth who ...}=kişi;{What she found was ...}=nesne;{She did find it!}=kuşkuya yanıt;{Never had she ...}=yüksek ses||Altı kapı
 sirala|“Hiç bu kadar çok yıldız görmemiştim.”|{Never have I seen so many stars.}|{much}|devrik
@@ -121,7 +121,7 @@ kon: Amara: No. But somebody is. = Değilim. Ama biri mutlaka öyle.
 kon: Councillor: ... Can we vote now? = ... Şimdi oylayabilir miyiz?
 soz: councillor = meclis üyesi
 [dene]
-sec|{But somebody is.} neden güçlü bir yanıttır?|Kendi öyküsünü herkesin yapar.|Yaşını gizler.;Soruyu geçiştirir.;Rakam verir.|her zaman sekiz yaşında biri var
+sec|{But somebody is.} neden güçlü bir yanıttır?|Kendi öyküsünü herkesin yapar.|Yaşını gizler.;Soruyu şakayla geçiştirir.;Rakam verir.|her zaman sekiz yaşında biri var
 sec|{She was the ___ child in the room.} (tek)|{only}|{one only};{alone};{lonely one}|{the only}
 [test]
 sirala|“Gelen tek kişi sensin.”|{You are the only person who came.}|{alone}|{the only}
@@ -218,13 +218,13 @@ orn: The flight has been cancelled. = Uçuş iptal edildi.
 orn: Change at York for Leeds. = Leeds için Yorkʼta aktarma yapın.
 orn: Thank you for waiting. = Beklediğiniz için teşekkürler.
 [dene]
-sec|Bay Obi vedasını nasıl yaptı?|her gün kullandığı sözlerle|uzun bir konuşmayla;ağlayarak;bir şiirle|{where to stand}
+sec|Bay Obi vedasını nasıl yaptı?|her gün kullandığı sözlerle|bir saat süren bir konuşmayla;ağlayarak;bir şiirle|{where to stand}
 sec|Trene neden kimse binmedi?|Onu dinleyip alkışlıyorlardı.|Tren bozuktu.;Biletleri yoktu.;Yanlış perondaydılar.|{he is clapping, too}
 dinle|{The flight has been cancelled.}|Uçuş iptal edildi.|Uçuş gecikti.;Uçak kalkıyor.;Uçuş değiştirildi.|{cancelled}
 sirala|“Beklediğiniz için teşekkürler.”|{Thank you for waiting.}|{to}|{for} + {-ing}
 yaz|“Peron” sözcüğünü İngilizce yaz.|{platform}||{plat-form}
 [test]
-sec|{It still surprises people.} neden komiktir?|Yüz yıllık bir basamak hâlâ takılmaya yol açıyor.|Basamak yeni yapılmış.;Tren hep gecikiyor.;Kimse trene binmiyor.|{mind the step}
+sec|{It still surprises people.} neden komiktir?|Yüz yıllık bir basamak hâlâ takılmaya yol açıyor.|Basamak yeni yapılmış.;Tren yüz yıldır her sabah gecikiyor.;Kimse trene binmiyor.|{mind the step}
 esle|Anonsu türüyle eşleştir.|{The train now arriving}=iş;{mind the step}=uyarı;{Thank you for standing there}=veda;{her umbrella ... again}=tanıdıklık||İstasyon
 dinle|{Change at York for Leeds.}|Leeds için Yorkʼta aktarma yapın.|York yerine Leedsʼe gidin.;Yorkʼta para bozdurun.;Tren Leedsʼte durmaz.|{change at}
 sirala|“Tren yirmi dakika gecikmeli.”|{The train is twenty minutes delayed.}|{cancelled}|{delayed}
@@ -260,7 +260,7 @@ soz: either = de, da (olumsuz)
 soz: evening = akşam
 anlat: Yazma görevi: Sıra sende. B2 bitti; ayağa kalktın, ceketini ilikledin. Tek cümlen ne? Önce on cümle yaz, sonra dokuzunu sil.
 [dene]
-sec|Bay Kimʼin cümlesi neden herkesi susturdu?|İki yılın yolunu tek cümlede gösterdi.|Çok uzundu.;Yanlıştı.;Komikti.|{only my name}
+sec|Bay Kimʼin cümlesi neden herkesi susturdu?|İki yılın yolunu tek cümlede gösterdi.|Kimsenin izleyemeyeceği kadar uzundu.;Yanlıştı.;Komikti.|{only my name}
 sec|“Bana söyle!” hangisidir?|{Tell me!}|{Say me!};{Speak me!};{Talk me!}|{tell} + kişi
 sirala|“Kimseye söyleme!”|{Don't tell anybody!}|{say}|{tell}
 yaz|“Akşam” sözcüğünü İngilizce yaz.|{evening}||{eve-ning}
@@ -273,7 +273,7 @@ esle|“Söylemek”i eşleştir.|{say}=söz önemli;{tell}=dinleyen önemli;{sp
 yaz|“Kurs” sözcüğünü İngilizce yaz.|{course}||{c-o-u-r-s-e}
 sec|{She ___ us a story.}|{told}|{said};{spoke};{talked}|{tell} + kişi
 sec|{I can ___ hear you. Speak up!} (neredeyse hiç)|{hardly}|{hard};{harder};{hardest}|{hard} değil
-sec|Öğretmenin susması ne anlatır?|Söylenecek her şey söylenmişti.|Kızmıştı.;Dersi unutmuştu.;Yorgundu.|{no more to say}
+sec|Öğretmenin susması ne anlatır?|Söylenecek her şey söylenmişti.|Kızmıştı.;O günkü dersi unutmuştu.;Yorgundu.|{no more to say}
 
 @@
 sec|{___ I heard such a kind speech.}|{Never have}|{Never I have};{I never had};{Have never}|devrik

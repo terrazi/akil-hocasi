@@ -59,7 +59,7 @@ sec|Hangisi en sert öğüttür?|{ნუ წახვალ!}|{სჯობს, 
 [test]
 sirala|“Yerinde olsam erken yatardım.”|{შენს ადგილას ადრე დავიძინებდი.}|{უნდა}|{-დი}: -rdım
 esle|Sorunu öğütle eşleştir.|{დავიღალე}={სჯობს, დაისვენო};{მცივა}={თბილად ჩაიცვი};{თავი მტკივა}={გირჩევ, წყალი დალიო};{დავაგვიანე}={ბოდიში მოიხადე}||Uygun öğüdü bul.
-sec|{გვიან სჯობს, ვიდრე არასდროს.} ne anlatır?|Geç kalmak hiç yapmamaktan iyidir.|Geç kalan hiç gelmesin.;Erken kalkan yol alır.;Geç yatmak iyidir.|{ვიდრე} -den
+sec|{გვიან სჯობს, ვიდრე არასდროს.} ne anlatır?|Geç kalmak hiç yapmamaktan iyidir.|Geç kalan artık hiç gelmesin.;Erken kalkan yol alır.;Geç yatmak iyidir.|{ვიდრე} -den
 
 @ 3
 tablo: Dört atasözü daha|Gürcüce;Türkçe kardeşi|{წვეთ-წვეთ ტბა დადგება};Damlaya damlaya göl olur|{ვინც ეძებს, ის პოულობს};Arayan bulur|{ერთი მერცხალი გაზაფხულს ვერ მოიყვანს};Bir çiçekle yaz gelmez|{ძალა ერთობაშია};Birlikten kuvvet doğar
@@ -113,12 +113,12 @@ soz: თავისებური = kendine özgü
 soz: გაპატიე = seni bağışladım
 soz: იგივე = aynı
 [dene]
-sec|Nata özrü kabul ederken ne istiyor?|Tornikeʼnin de aynı saçı yaptırmasını|yeni bir şapka;dedeyi aramasını;çiçek|{შენც იგივე ვარცხნილობა გაიკეთე!}
+sec|Nata özrü kabul ederken ne istiyor?|Tornikeʼnin de aynı saçı yaptırmasını|yeni bir şapka;kaybolan dedeyi hemen aramasını;çiçek|{შენც იგივე ვარცხნილობა გაიკეთე!}
 sec|Hangi sözcük özrü bozar?|{მაგრამ}|{ბოდიში};{ჩემი};{გმადლობ}|“Özür dilerim ama ...”
 [test]
 esle|Özrün parçasını kalıbıyla eşleştir.|ne yaptım={ვიჩქარე};suç kimin={ჩემი ბრალია};düzeltme={როგორ გამოვასწორო?};bağışlama={გაპატიე}||İyi bir özür
 sirala|“Nata gücendi ama barıştılar.”|{ნატას ეწყინა, მაგრამ შერიგდნენ.}|{ნატა}|{ეწყინა}: gücenen {-ს} alır.
-sec|{თავისებური} sözü neden tehlikeliydi?|İyi mi kötü mü belli değil.|Yasak bir sözcük.;Çok uzun.;Kimse bilmiyor.|Nata da bunu soruyor.
+sec|{თავისებური} sözü neden tehlikeliydi?|İyi mi kötü mü belli değil.|Yasak bir sözcük.;Çok uzun.;Kimse anlamını bilmiyor.|Nata da bunu soruyor.
 
 @ 5
 tablo: Öykünün dönüm noktaları|An;Gela ne yaptı?|{დავალება};{არ გაზომა}|{შეცდომა};{სახელო მოკლე გამოვიდა}|{გადარჩენა};{„ახალი მოდაა!“}|{გაკვეთილი};{ახლა ასჯერ ზომავს}
@@ -215,9 +215,9 @@ orn: მესმის, ეს ადვილი არ არის. = Anlıy
 orn: საიდუმლო მხოლოდ ბალიშს უთხარი! = Sırrını yalnız yastığına söyle!
 anlat: Konuşma görevi: İki kişi: biri arayan, öteki Medea. Bir dert uydur (küçük ve komik olabilir). Medea önce iki soru sorsun, sonra öğüt versin ve bir atasözüyle bitirsin.
 [dene]
-sec|Goçaʼnın durumu neden komik?|Küslüğün nedenini unutmuş.|Komşusu yokmuş.;Pasta sevmiyormuş.;Radyosu bozukmuş.|{აღარ მახსოვს}
+sec|Goçaʼnın durumu neden komik?|Küslüğün nedenini unutmuş.|Yakında hiç komşusu yokmuş.;Pasta sevmiyormuş.;Radyosu bozukmuş.|{აღარ მახსოვს}
 sec|Medea Ladoʼya ne diyor?|Artık karar ver.|Hiç bisiklet alma.;Üç gün daha bekle.;Bana sor.|{ას მეერთედ უკვე გაჭერი}
-dinle|{საიდუმლო მხოლოდ ბალიშს უთხარი!}|Sırrını yalnız yastığına söyle!|Sırrını herkese anlat!;Yastığın altına bak!;Bu bir sır değil!|{საიდუმლო} sır
+dinle|{საიდუმლო მხოლოდ ბალიშს უთხარი!}|Sırrını yalnız yastığına söyle!|Sırrını herkese anlat!;Sırrını yastığının altına yaz!;Bu bir sır değil!|{საიდუმლო} sır
 sirala|“Komşumla artık konuşmuyorum.”|{მე მეზობელს აღარ ველაპარაკები.}|{მეზობელი}|{ველაპარაკები}: konuşulan {-ს} alır.
 yaz|“Sır” sözcüğünü Gürcüce yaz.|{საიდუმლო}||{სა-ი-დუმ-ლო}
 [test]
@@ -269,7 +269,7 @@ dinle|{რას ყიდით?}|Ne satıyorsunuz?|Ne alıyorsunuz?;Kaç para?
 sec|Tüccar neden on kutu daha istedi?|Sözün işe yaradığını gördü.|Kâğıdı kaybetti.;Kardeşine satacaktı.;Kutuları sevdi.|Kardeşiyle barıştı.
 sirala|“Akşam kardeşiyle kavga etti.”|{საღამოს ძმასთან იჩხუბა.}|{ძმას}|{-სთან} ile
 dinle|{ის ერთი არასოდეს თავდება.}|O bir tanesi hiç bitmez.|O bir daha gelmez.;Bir tane bile yok.;Hepsi bitti.|{თავდება} bitiyor
-sec|“Söz Demeti” nedir?|Orbelianiʼnin sözlüğü|bir şiir;bir çiçekçi;bir masal|{სიტყვის კონა}
+sec|“Söz Demeti” nedir?|Orbelianiʼnin sözlüğü|bir şiir;bir çiçekçi;uzun bir halk masalı|{სიტყვის კონა}
 yaz|“Kutu” sözcüğünü Gürcüce yaz.|{ყუთი}||{ყუ-თი}
 sec|Deyim çevirirken en önemlisi nedir?|anlamı taşımak|sözcük sayısı;kafiye;sözcük sırası|Resim değişebilir.
 esle|İki yarıyı birleştir.|{წვეთ-წვეთ}={ტბა დადგება};{ენას}={ძვალი არ აქვს};{ასჯერ გაზომე,}={ერთხელ გაჭერი};{ვინც ეძებს,}={ის პოულობს}||Dört atasözü
@@ -279,5 +279,5 @@ sec|Boşluğa ne gelir? {არ ვიცი, მოვა ___ არა.}|{თ�
 sec|Boşluğa ne gelir? {შენს ადგილას ადრე ___.}|{დავიძინებდი}|{დავიძინო};{დავიძინე};{დავიძინებ}|“-rdım”: {-დი}
 dinle|{ჩემი ბრალია.}|Benim suçum.|Senin suçun.;Suç değil.;Kimin suçu?|{ბრალი} suç
 sirala|“Gelip gelmeyeceğini bilmiyorum.”|{არ ვიცი, მოვა თუ არა.}|{რომ}|{თუ არა}
-sec|{წვეთ-წვეთ ტბა დადგება} ne öğütler?|azar azar biriktirmeyi|göle gitmeyi;susmayı;acele etmeyi|Damlaya damlaya göl olur.
+sec|{წვეთ-წვეთ ტბა დადგება} ne öğütler?|azar azar biriktirmeyi|göle gitmeyi;susmayı;hemen acele etmeyi|Damlaya damlaya göl olur.
 yaz|“Eldiven” sözcüğünü Gürcüce yaz.|{ხელთათმანი}||{ხელ-თათ-მა-ნი}

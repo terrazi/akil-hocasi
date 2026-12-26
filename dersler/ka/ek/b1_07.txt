@@ -26,7 +26,7 @@ soz: ვსვამ = içiyorum
 soz: წამალი = ilaç
 [dene]
 sec|{„რა გქვია?“} sorusu nasıl aktarılır?|{მკითხა, რა მქვია.}|{მკითხა, რა გქვია.};{მკითხა, რომ რა მქვია.};{მითხრა, რა ჰქვია.}|Kişi değişir: {მქვია}
-sec|Dede doktora neyi söylemedi?|hangi ilacı içtiğini|adını;yaşını;evini|{მან არ მკითხა, რომელს}
+sec|Dede doktora neyi söylemedi?|hangi ilacı içtiğini|adını;yaşını;hangi evde oturduğunu|{მან არ მკითხა, რომელს}
 [test]
 esle|Soruyu aktarılmış biçimiyle eşleştir.|{სად მიდიხარ?}={სად მივდივარ};{მოხვალ?}={მოვალ თუ არა};{ვინ ხარ?}={ვინ ვარ};{რა გინდა?}={რა მინდა}||Bana sordu: ...
 sirala|“Bana ne olduğunu söyle!”|{მითხარი, რა მოხდა!}|{რომ}|Soru sözcüğü bağlar.
@@ -153,7 +153,7 @@ sec|Üçüncü ressam kralı nasıl çizdi?|avda nişan alırken|uyurken;tahtın
 sec|İkinci ressamın yanlışı neydi?|gerçeği gizledi|kralı çirkin çizdi;resmi bitirmedi;boya kullanmadı|{ეს ტყუილია!}
 [test]
 sirala|“Gerçeği söylemek de bir sanattır.”|{სიმართლის თქმაც ხელოვნებაა.}|{ტყუილი}|“Gerçeğin söylenmesi”: {სიმართლის თქმა}
-sec|Bu kıssanın dersi nedir? (çıkarım)|Gerçek, incitmeden de söylenebilir.|Krallar resim sevmez.;Yalan her zaman kazanır.;Ressamlar avlanmalıdır.|Doğru bakış açısını seçti.
+sec|Bu kıssanın dersi nedir? (çıkarım)|Gerçek, incitmeden de söylenebilir.|Krallar resim sevmez.;Yalan söyleyen her zaman kazanır.;Ressamlar avlanmalıdır.|Doğru bakış açısını seçti.
 esle|Ressamı sonucuyla eşleştir.|birinci={შენ მე დამცინი!};ikinci={ეს ტყუილია!};üçüncü={გაიღიმა};kral={დამხატე!}||Üç resim, bir kral
 
 @ 6
@@ -181,7 +181,7 @@ kon: მასწავლებელი: აი, შესანიშნა�
 soz: თარჯიმანი = çevirmen (sözlü)
 soz: ნეტავ = acaba; keşke
 [dene]
-sec|Saba Parisʼte kiminle görüştü?|Fransa Kralı XIV. Louis ile|Rustaveli ile;Wardrop ile;Papa ile Parisʼte|1714
+sec|Saba Parisʼte kiminle görüştü?|Fransa Kralı XIV. Louis ile|Rustaveli ile;Wardrop ile;Osmanlı Padişahının elçisi ile|1714
 sec|{მორალი} öyküde nedir?|çıkarılan ders|kahraman;başlık;yazarın adı|kıssadan hisse
 [test]
 esle|Türü tanımıyla eşleştir.|{იგავი}=ders veren kısa öykü;{ლექსიკონი}=sözcükler kitabı;{ზღაპარი}=masal;{ანდაზა}=atasözü||Söz türleri
@@ -217,8 +217,8 @@ orn: მე უდანაშაულო ვარ, თქვენო პა�
 orn: განაჩენი: ერთი თვე უტორტოდ. = Karar: bir ay pastasız.
 anlat: Konuşma görevi: Kendi mahkemenizi kurun: yargıç, sanık, iki tanık. Suç küçük ve komik olsun. Her tanık en az bir {რომ}, bir dolaylı soru kullansın. Karar şaşırtsın!
 [dene]
-sec|Pastayı kim yemiş olabilir?|yargıç Medea|Gia;Nino;Tina|{თქვენს მანტიაზე კრემია}
-sec|Giaʼyı ne kuşkulu gösterdi?|kitaplıkta kaşık sorması|koşması;kremalı elleri;gülmesi|{სად ინახება კოვზები}
+sec|Pastayı kim yemiş olabilir?|yargıç Medea|Gia;avukat Nino;Tina|{თქვენს მანტიაზე კრემია}
+sec|Giaʼyı ne kuşkulu gösterdi?|kitaplıkta kaşık sorması|koşması;ellerinin kremalı olması;gülmesi|{სად ინახება კოვზები}
 dinle|{მე უდანაშაულო ვარ!}|Ben suçsuzum!|Ben tanığım!;Ben yargıcım!;Suç senin!|{უდანაშაულო}
 sirala|“Tanık krema gördüğünü söyledi.”|{მოწმემ თქვა, რომ კრემი ნახა.}|{მოწმე}|{-მ ... რომ ...}
 yaz|“Tanık” sözcüğünü Gürcüce yaz.|{მოწმე}||{მოწ-მე}
@@ -269,14 +269,14 @@ sirala|“Bilge çok sorar, az söyler.”|{ბრძენი ბევრს �
 yaz|“Gerçek” (doğruluk) sözcüğünü Gürcüce yaz.|{სიმართლე}||{სი-მართ-ლე}
 dinle|{მითხარი სიმართლე!}|Bana gerçeği söyle!|Gerçeği biliyorum!;Yalan söyleme!;Haklısın!|{მითხარი} bana söyle
 [test]
-sec|“Beni gerçekten kim seviyor?” sorusunun yanıtı neyi anlatıyor?|Gerçek dost zor günde belli olur.|Para mutluluk getirir.;Kimse kimseyi sevmez.;Dostlar para ister.|{როცა ფული აღარ გექნება}
+sec|“Beni gerçekten kim seviyor?” sorusunun yanıtı neyi anlatıyor?|Gerçek dost zor günde belli olur.|Para mutluluk getirir.;Kimse kimseyi sevmez.;Dostlar en çok para olunca gelir.|{როცა ფული აღარ გექნება}
 sirala|“Gelip gelmeyeceğini merak ediyorum.”|{მაინტერესებს, მოვა თუ არა.}|{რომ}|{თუ არა}
 dinle|{უკვე გიპასუხე.}|Sana çoktan yanıt verdim.|Bana yanıt ver.;Yanıtı bilmiyorum.;Sorumu anladın mı?|{გიპასუხე} sana yanıt verdim
-sec|{აღიარა} ile {იუარა} arasındaki fark ne?|biri itiraf, öteki inkâr|ikisi aynı;biri soru;biri söz verme|Tutum fiilleri
+sec|{აღიარა} ile {იუარა} arasındaki fark ne?|biri itiraf, öteki inkâr|ikisi aynı;biri soru, öteki yanıt;biri söz verme|Tutum fiilleri
 yaz|“Yalan” sözcüğünü Gürcüce yaz.|{ტყუილი}||{ტყუ-ი-ლი}
 sec|Boşluğa ne gelir? {ექიმმა მკითხა, რა ___.}|{მტკიოდა}|{გტკივა};{რომ};{სტკიოდა}|Bana sordu: neyimin ağrıdığını
 esle|İki yarıyı birleştir.|{მკითხა,}={სად ვცხოვრობ};{აღიარა,}={რომ ტორტი შეჭამა};{არ ვიცი,}={მოვა თუ არა};{მოკლედ}={რომ ვთქვა}||Aktarma kalıpları
-sec|“Yalancı paradoksu” neden çözülemez?|Doğruysa yalan, yalansa doğru olur.|Çok uzundur.;Yunancadır.;Kimse duymamıştır.|Kültür kutusunda anlatıldı.
+sec|“Yalancı paradoksu” neden çözülemez?|Doğruysa yalan, yalansa doğru olur.|Çok uzundur.;Yunancadır.;Kimse Yunancasını anlamamıştır.|Kültür kutusunda anlatıldı.
 
 @@
 sec|{„რატომ იცინი?“} nasıl aktarılır?|{მკითხა, რატომ ვიცინი.}|{მკითხა, რატომ იცინი.};{მკითხა, რომ ვიცინი.};{მითხრა, იცინე.}|Kişi değişir.

@@ -120,7 +120,7 @@ kon: საბა: და გემო? = Ya tadı?
 kon: ელა: ცოტა სევდიანი. ბოლო ნაჭერი ყოველთვის თოლიას რჩება. = Biraz hüzünlü. Son parça hep martıya kalıyor.
 kon: მასწავლებელი: ამას ვერც ერთი სქოლიო ვერ დაწერს. = Bunu hiçbir dipnot yazamaz.
 [dene]
-sec|Öğretmen neden tanım vermedi?|Metin zaten anlatıyordu.|Bilmiyordu.;Zamanı yoktu.;Yasaktı.|{უკვე იცით}
+sec|Öğretmen neden tanım vermedi?|Metin zaten anlatıyordu.|Sözcüğü o da bilmiyordu.;Zamanı yoktu.;Yasaktı.|{უკვე იცით}
 sec|Ela “tat”ı nasıl anladı?|duygu olarak|tuz olarak;sıcaklık olarak;renk olarak|{სევდიანი}
 [test]
 sirala|“Kuşlara ekmek yediriyorum.”|{ჩიტებს პურს ვაჭმევ.}|{ვჭამ}|{ვაჭმევ}
@@ -152,7 +152,7 @@ orn: დედა ყოველ დილით რაღაცას მე�
 orn: მეტი აღარაფერი მინდა. = Artık başka bir şey istemiyorum.
 [dene]
 sec|Komşu neden sustu?|Kendi annesini duydu.|Okuyamadı.;Yanlış buldu.;Acelesi vardı.|{დედაჩემი ასე მეუბნებოდა}
-sec|Yazar çevirinin iyi olduğunu nereden anladı?|komşunun suskunluğundan|sözlükten;dipnottan;kapaktan|{გაჩუმდა}
+sec|Yazar çevirinin iyi olduğunu nereden anladı?|komşunun suskunluğundan|sözlükteki tanımlardan;dipnottan;kapaktan|{გაჩუმდა}
 [test]
 sirala|“Ninem çok masal bilirdi.”|{ჩემმა ბებიამ ბევრი ზღაპარი იცოდა.}|{ჩემი}|{-მა იცოდა}
 sec|“Annem Türkçe biliyor.” hangisidir?|{დედამ თურქული იცის.}|{დედა თურქული იცის.};{დედას თურქული იცის.};{დედის თურქული იცის.}|{იცის}: {-მ}
@@ -221,9 +221,9 @@ dinle|{ეს ფილმი აუცილებლად სანახა�
 sirala|“Kitabı Türkçeden çevirdi.” (Nato)|{ნატომ წიგნი თურქულიდან თარგმნა.}|{თურქულად}|{-დან}
 yaz|“Vapur” sözcüğünü Gürcüce yaz.|{ბორანი}||{ბო-რა-ნი}
 [test]
-sec|Yazıdaki eleştiri neyle ilgili?|uzun bir şakayla|kapakla;fiyatla;adlarla|{ხუმრობა ძალიან გრძელია}
+sec|Yazıdaki eleştiri neyle ilgili?|uzun bir şakayla|kapağın rengiyle;fiyatla;adlarla|{ხუმრობა ძალიან გრძელია}
 esle|Fiili sıfatıyla eşleştir.|{კითხულობს}={წასაკითხი};{წერს}={დასაწერი};{ნახულობს}={სანახავი};{აკეთებს}={გასაკეთებელი}||{სა-}
-dinle|{დღეს ბევრი საქმე მაქვს გასაკეთებელი.}|Bugün yapacak çok işim var.|Bugün işim bitti.;Bugün hiç iş yok.;Dün çok çalıştım.|{გასაკეთებელი}
+dinle|{დღეს ბევრი საქმე მაქვს გასაკეთებელი.}|Bugün yapacak çok işim var.|Bugünkü işimi çoktan bitirdim.;Bugün hiç iş yok.;Dün çok çalıştım.|{გასაკეთებელი}
 sirala|“Bu kitabı bavula koyun.”|{ეს წიგნი ჩემოდანში ჩადეთ.}|{თაროზე}|{ჩადეთ}
 yaz|“Derleme” sözcüğünü Gürcüce yaz.|{კრებული}||{კრე-ბუ-ლი}
 sec|Övgünün kanıtı hangi cümlededir?|{დიალოგები თითქოს ქუჩიდან მოდის.}|{ენა ბუნებრივია.};{სამი წელი მუშაობდა.};{ბოლო ბორანი.}|gösterir
@@ -257,18 +257,18 @@ soz: ვპოულობ = buluyorum
 soz: იღიმის = gülümsüyor
 anlat: Yazma görevi: Hangi duyguyu hangi dilde yaşıyorsun? Kızınca, sayı sayarken, düş görürken? Altı cümle; ikisinde {კითხულობს} ve {სწავლობს} geçsin.
 [dene]
-sec|Ninenin düşündeki dil nedir?|sessizlik ve hamur|Türkçe;Gürcüce;Almanca|{არავინ ლაპარაკობს}
+sec|Ninenin düşündeki dil nedir?|sessizlik ve hamur|Türkçe;Gürcüce fısıltı;Almanca|{არავინ ლაპარაკობს}
 sec|“Üniversitede okuyorum.” hangisidir?|{უნივერსიტეტში ვსწავლობ.}|{უნივერსიტეტში ვკითხულობ.};{უნივერსიტეტში ვმღერი.};{უნივერსიტეტს ვკითხულობ.}|{სწავლა}
 sirala|“Dedem gazeteyi yüksek sesle okur.”|{ბაბუა გაზეთს ხმამაღლა კითხულობს.}|{სწავლობს}|{კითხულობს}
 yaz|“Hamur” sözcüğünü Gürcüce yaz.|{ცომი}||{ცო-მი}
 dinle|{სიზმარში არავინ ლაპარაკობს.}|Düşte kimse konuşmaz.|Düşümde seninle konuştum.;Düş gören herkes konuşur.;Kimse düş görmez.|{არავინ}
 [test]
-sec|{„ზოგჯერ მხოლოდ პური გამოდის“} ne demek ister?|Her gece çözüm bulunmaz, ama boş da geçmez.|Ekmek hep yanar.;Çeviri kolaydır.;Nine fırıncıdır.|sözcük ya da ekmek
+sec|{„ზოგჯერ მხოლოდ პური გამოდის“} ne demek ister?|Her gece çözüm bulunmaz, ama boş da geçmez.|Ekmek hep yanar.;Çeviri gerçekte çok kolay bir iştir, uzamaz.;Nine fırıncıdır.|sözcük ya da ekmek
 sirala|“Kardeşim ikinci sınıfta okuyor.”|{ჩემი ძმა მეორე კურსზე სწავლობს.}|{კითხულობს}|{კურსი}
 dinle|{ეს სიმღერა ვინ იმღერა?}|Bu şarkıyı kim okudu?|Bu şarkı kimin?;Bu şarkıyı kim yazdı?;Bu şarkı ne zaman bitti?|{იმღერა}
 esle|“Okumak”ı eşleştir.|{კითხულობს}=kitap;{სწავლობს}=üniversite;{მღერის}=şarkı;{თარგმნის}=bir dilden ötekine||Dört fiil
 yaz|“Üniversite” sözcüğünü Gürcüce yaz.|{უნივერსიტეტი}||{უ-ნი-ვერ-სი-ტე-ტი}
-sec|Nine dillerini nasıl kullanırdı?|İkisini bir cümlede karıştırarak|Gün aşırı değiştirerek;Yalnız evde konuşarak;Yalnız yazarak|{ერთ წინადადებაში}
+sec|Nine dillerini nasıl kullanırdı?|İkisini bir cümlede karıştırarak|Gün aşırı değiştirerek;Yalnız evde ve alçak sesle konuşarak;Yalnız yazarak|{ერთ წინადადებაში}
 sec|Boşluğa ne gelir? {ბებიამ ორი ენა ___ .}|{იცოდა}|{იცნობდა};{იყო};{ესმის}|{-მ იცოდა}
 sec|{ჩემი და მღერის.} ne demektir?|Kız kardeşim şarkı söylüyor.|Kız kardeşim okuyor.;Kız kardeşim çeviriyor.;Kız kardeşim öğreniyor.|{მღერის}
 

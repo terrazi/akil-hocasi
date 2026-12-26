@@ -30,7 +30,7 @@ sec|Defterin ilk sayfası neden komiktir?|Uyarı işe yaramamış.|Sayfa boş.;Y
 [test]
 esle|Olumsuzunu bul.|{ვიღაც}={არავინ};{რაღაც}={არაფერი};{სადღაც}={არსად};{ოდესღაც}={არასოდეს}||Hiç
 sirala|“Hiçbir konuk gelmemiş.”|{არც ერთი სტუმარი არ მოსულა.}|{სტუმრები}|tekil
-sec|{თითოეულ სტუმარს} neden daha sıcaktır?|Her birine tek tek seslenir.|Daha kısadır.;Kalabalığı gösterir.;Resmî değildir.|tek tek
+sec|{თითოეულ სტუმარს} neden daha sıcaktır?|Her birine tek tek seslenir.|Daha kısadır.;Salonun çok kalabalık olduğunu gösterir.;Resmî değildir.|tek tek
 
 @ 2
 tablo: Yalan mı, şaka mı, ironi mi?|Söz;Söyleyen ne ister?|{ტყუილი} (yalan);inanmanı|{ხუმრობა} (şaka);gülmeni|{ირონია};tersini anlamanı|{სარკაზმი};canının yanmasını
@@ -93,7 +93,7 @@ soz: კანდიდატი = aday
 soz: დამარწმუნებს = beni inandırır
 [dene]
 sec|Seven biri {ჯიუტი} yerine ne der?|{მტკიცე}|{ძუნწი};{უტაქტო};{ზარმაცი}|kararlı
-sec|Aday kendini nerede ele verdi?|“En alçakgönüllü benim” derken|adını söylerken;gülerken;kapıyı kapatırken|çelişki
+sec|Aday kendini nerede ele verdi?|“En alçakgönüllü benim” derken|adını söylerken;gülerken;giderken kapıyı hızla kapatırken|çelişki
 [test]
 esle|Övgüyü yergisiyle eşleştir.|{თავდაჯერებული}={ამპარტავანი};{მომჭირნე}={ძუნწი};{მტკიცე}={ჯიუტი};{გულღია}={უტაქტო}||İki ad
 sirala|“Hekim soğukkanlı olmalıdır.”|{ექიმი ცივსისხლიანი უნდა იყოს.}|{არის}|{უნდა} + istek
@@ -154,11 +154,11 @@ orn: ნუთუ უკვე ათი საათია? = Yoksa saat on mu 
 orn: სანთელი ნელ-ნელა ქრება. = Mum yavaş yavaş sönüyor.
 orn: სახელოები აიკეცე და დავიწყოთ! = Kollarını sıva da başlayalım!
 [dene]
-sec|Yağmur listeye ne iyilik yaptı?|Yalnız gerekli sözcüğü bıraktı.|Onu temizledi.;Onu uzattı.;Onu duvara yapıştırdı.|{დავიწყო}
-sec|{მძიმე დაამატა} neden güldürür?|Büyük iş beklenirken virgül geldi.|Virgül ağırdı.;Kalem yazmadı.;Liste bitti.|beklentiyi boşa çıkarma
+sec|Yağmur listeye ne iyilik yaptı?|Yalnız gerekli sözcüğü bıraktı.|Onu temizledi.;Onu uzattı.;Onu karşıki duvara yapıştırdı.|{დავიწყო}
+sec|{მძიმე დაამატა} neden güldürür?|Büyük iş beklenirken virgül geldi.|Virgül ağırdı.;Kalem o gün bir türlü yazmadı.;Liste bitti.|beklentiyi boşa çıkarma
 [test]
 sirala|“Kollarını sıva da başlayalım!”|{სახელოები აიკეცე და დავიწყოთ!}|{დაიწყეს}|çağrı
-sec|{ნუთუ} hangi duyguyu taşır?|şaşkınlık ve kuşku|kesinlik;öfke;alay|yoksa ...?
+sec|{ნუთუ} hangi duyguyu taşır?|şaşkınlık ve kuşku|kesinlik ve güven;öfke;alay|yoksa ...?
 dinle|{მხოლოდ ერთი სიტყვა დამრჩა.}|Bende tek bir sözcük kaldı.|Tek sözcükle yanıtladı.;Bir sözcüğü unuttum.;Bana bir söz verdi.|{დამრჩა}
 
 @ 6
@@ -219,7 +219,7 @@ orn: ტელეფონი დაჯდა. = Telefonun şarjı bitti.
 soz: მოვასწარით = yetiştirdik
 anlat: Konuşma görevi: Birini ironiyle öv: geciken otobüs, sabah alarmı, yan dairenin matkabı, bitmeyen toplantı. Bir dakika, en az üç {რა ... -ა!} ve bir {საბედნიეროდ}. Hiç gülme!
 [dene]
-sec|“Korkunç akşam” gerçekte nasıldı?|güzeldi: çocuğuyla konuştu|telefonu çalındı;hastalandı;elektrik kesildi|ters duygu
+sec|“Korkunç akşam” gerçekte nasıldı?|güzeldi: çocuğuyla konuştu|telefonu çalındı;hastalandı;berbattı: bütün gece elektrik kesildi|ters duygu
 sec|“Senin sayende” hangisidir?|{შენი წყალობით}|{შენი გამო};{შენ მიუხედავად};{შენს წინააღმდეგ}|{წყალობით}
 dinle|{ტელეფონი დაჯდა.}|Telefonun şarjı bitti.|Telefon çaldı.;Telefon düştü.;Telefonun yanına oturdu.|{დაჯდა}
 sirala|“O hiçbir zaman yorulmaz.”|{ის არასოდეს იღლება.}|{ყოველთვის}|{არასოდეს}
@@ -259,13 +259,13 @@ soz: ცხვირსახოცი = mendil
 soz: ჩამოხსნა = indirdi, söktü
 anlat: Yazma görevi: Pencereden ilk bakan kral ne gördü? Kim ona ne dedi? Sekiz tümce; bir {ვიღაც}, bir {თითოეული} ve bir ironik övgü olsun.
 [dene]
-sec|Kral aynanın yerine neden pencere koydurdu?|Gerçeği dışarıdakiler söylüyordu.|Oda karanlıktı.;Ayna kırılmıştı.;Pencere modaydı.|imge
+sec|Kral aynanın yerine neden pencere koydurdu?|Gerçeği dışarıdakiler söylüyordu.|Oda karanlıktı.;Ayna kırılmıştı.;O yıl sarayda pencere modaydı.|imge
 sec|“Nino kendi kitabını aldı.” hangisidir?|{ნინომ თავისი წიგნი აიღო.}|{ნინომ მისი წიგნი აიღო.};{ნინო თავის წიგნი აიღო.};{ნინოს თავისი წიგნი აიღო.}|{თავისი}
 sirala|“Herkes kendi evini sever.”|{ყველას თავისი სახლი უყვარს.}|{მისი}|kendisininki
 yaz|“Mürekkep” sözcüğünü Gürcüce yaz.|{მელანი}||{მე-ლა-ნი}
 dinle|{როგორ გამოვიყურები?}|Nasıl görünüyorum?|Nereye bakıyorum?;Nasıl bakıyorsun?;Kime benziyor?|{გამოვიყურები}
 [test]
-sec|Saraylılar neden burunlarını boyadı?|Gerçeği söylemekten korktular.|Yağmur yağmıştı.;Kral emretmişti.;Mürekkep dökülmüştü.|yergi
+sec|Saraylılar neden burunlarını boyadı?|Gerçeği söylemekten korktular.|Yağmur yağmıştı.;Kral törenden önce öyle emretmişti.;Mürekkep dökülmüştü.|yergi
 sirala|“Bir sabah sessizlik çöktü.”|{ერთ დილას სიჩუმე ჩამოვარდა.}|{ხმაური}|{სიჩუმე}
 dinle|{არც ერთი ფანჯარა ღია არ იყო.}|Hiçbir pencere açık değildi.|Bir pencere açıktı.;Bütün pencereler açıktı.;Pencereyi kimse kapatmadı.|{არც ერთი}
 sec|Boşluğa ne gelir? {___ მე დავივიწყე?!} (yoksa)|{ნუთუ}|{ჰოდა};{თითოეული};{წყალობით}|şaşkınlık

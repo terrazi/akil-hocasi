@@ -147,7 +147,7 @@ orn: სიტყვა ენის წვერზე მაქვს! = Sözc
 orn: წიგნზე მტვერი იყო, შიგნით კი – მთელი ზღვა. = Kitabın üstünde toz vardı, içinde ise koca bir deniz.
 [dene]
 sec|Kadının aradığı sözcük neydi?|akşam|elma;top;anne|{საღამო}
-sec|{ენის წვერზე მაქვს} ne zaman söylenir?|sözcük aklına gelmeyince|dilin yanınca;tatlı yiyince;susayınca|Dilimin ucunda
+sec|{ენის წვერზე მაქვს} ne zaman söylenir?|sözcük aklına gelmeyince|dilin yanınca;tatlı yiyince;çok uzun süre susayınca|Dilimin ucunda
 [test]
 sirala|“Kitabın üstünde toz vardı.”|{წიგნზე ბევრი მტვერი იყო.}|{წიგნში}|{-ზე} üstünde
 sec|“Akşam” kavanozundan ne çıktı?|avlunun sesleri|elma kokusu yalnız;karanlık;bir mektup|{მთელი ეზოს ხმა შემოვიდა}
@@ -252,8 +252,8 @@ soz: მეშინია = korkuyorum
 soz: კალამი = kalem
 anlat: Yazma görevi: Çırak öğrendiği ilk sözcükle ne yazdı? Altı tümceyle anlat. İçinde bir {რომელმაც}, bir {-ობა}, bir {უ-...-ო} olsun.
 [dene]
-sec|Kopyacı kitabı neden bitirmiyordu?|Bitince amacı kalmayacaktı.|Mürekkebi bitmişti.;Harfi unutmuştu.;Parası yoktu.|{დილით რისთვის უნდა ავდგე?}
-sec|Son tümcedeki “ilk harf” hangisi?|çırağa öğreteceği yazının ilk harfi|kitabın ilk harfi;kendi adının harfi;alfabenin son harfi|Yeni bir başlangıç
+sec|Kopyacı kitabı neden bitirmiyordu?|Bitince amacı kalmayacaktı.|Mürekkebi bitmişti.;Son harfi unutmuştu.;Parası yoktu.|{დილით რისთვის უნდა ავდგე?}
+sec|Son tümcedeki “ilk harf” hangisi?|çırağa öğreteceği yazının ilk harfi|kitabın ilk harfi;kendi adının ilk harfi, imza olarak;alfabenin son harfi|Yeni bir başlangıç
 sirala|“Üç sözlük yazan bir kadın tanıyorum.”|{ვიცნობ ქალს, რომელმაც სამი ლექსიკონი დაწერა.}|{რომელიც}|{რომელმაც}
 yaz|“Kalem” sözcüğünü Gürcüce yaz.|{კალამი}||{კა-ლა-მი}
 dinle|{მასწავლე წერა!}|Bana yazmayı öğret!|Öğretmen yazıyor!;Ders bitti!;Bana yaz!|{მასწავლე} bana öğret

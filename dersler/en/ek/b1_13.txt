@@ -29,7 +29,7 @@ sec|Jo ilk dileğini neden yitirdi?|{can} yerine {could} demeliydi.|Çok yavaş 
 [test]
 esle|Gerçeği dileğiyle eşleştir.|{I can't swim.}={I wish I could swim.};{It's Monday.}={I wish it were Friday.};{I opened it.}={I wish I hadn't opened it.};{He never calls.}={I wish he would call.}||Bir adım geri
 sirala|“Artık eve gitme vaktimiz geldi.”|{It's time we went home.}|{go}|{It's time} + geçmiş biçim
-sec|{I wish it would stop.} ne anlatır?|sabırsızlık, yakınma|sevinç;geçmiş;kesin bilgi|{would}
+sec|{I wish it would stop.} ne anlatır?|sabırsızlık, yakınma|sevinç;geçmiş;kesin bilgi, kanıt|{would}
 
 @ 2
 tablo: One small word, three meanings|Sentence;Meaning|{Only I saw the cat.};Kediyi yalnız ben gördüm.|{I only saw the cat.};Kediyi yalnızca gördüm.|{I saw only the cat.};Yalnız kediyi gördüm.
@@ -123,7 +123,7 @@ sec|{key} hangi iki anlama gelir?|anahtar ve tuş|kapı ve anahtar;müzik ve ses
 [test]
 esle|Bilmeceyi yanıtıyla eşleştir.|{It has keys but no doors.}={a piano};{It has hands but can't clap.}={a clock};{It has a neck but no head.}={a bottle};{It has teeth but can't bite.}={a comb}||Bilmeceler
 sirala|“Ne kadar okursan o kadar bilirsin.”|{The more you read, the more you know.}|{much}|{the more ..., the more ...}
-dinle|{The more, the merrier!}|Ne kadar kalabalık, o kadar neşeli!|Daha fazla yer yok!;Herkes evine gitsin!;Neşeli bir şarkı söyle!|çağrı sözü
+dinle|{The more, the merrier!}|Ne kadar kalabalık, o kadar neşeli!|Daha fazla yer yok!;Herkes evine gitsin!;Ne kadar neşeli bir şarkı bu!|çağrı sözü
 
 @ 5
 tablo: The town of Backwards|Normal town;Backwards|{say hello};{say goodbye}|{soup first};{pudding first}|{walk forwards};{walk backwards}
@@ -148,7 +148,7 @@ orn: What a beautiful garden! = Ne güzel bir bahçe!
 orn: Can you say the alphabet backwards? = Alfabeyi tersten söyleyebilir misin?
 orn: No more cake, thank you. I'm full. = Başka pasta istemem, teşekkürler. Doydum.
 [dene]
-sec|{It is called a conversation.} sözü ne anlatır?|İki bakış birleşince her şey görülür.|Yürürken konuşulmaz.;Pazar günü sıkıcıdır.;Başkan çok konuşur.|imge
+sec|{It is called a conversation.} sözü ne anlatır?|İki bakış birleşince her şey görülür.|Yürürken konuşulmaz.;Pazar günü sıkıcıdır.;Başkan pazar günleri çok konuşur.|imge
 sec|{___ a surprise!}|{What}|{How};{So};{Which}|{What a} + ad
 [test]
 sirala|“Ne güzel bir bahçe!”|{What a beautiful garden!}|{How}|ad varsa {What a}
@@ -222,14 +222,14 @@ dinle|{I've been alone since Tuesday.}|Salıdan beri yalnızım.|Salı günü ya
 sirala|“Parkın yakınında bir dairede oturuyoruz.”|{We live in a flat near the park.}|{house}|{flat} daire
 yaz|“Koro” sözcüğünü İngilizce yaz.|{choir}||{c-h-o-i-r}
 [test]
-sec|{They're a bit flat.} neden şakadır?|Çoraplar hem yassı hem sesleri düşük.|Çoraplar ıslak.;Koro çok kalabalık.;Makine bozuk.|{flat} iki anlam
+sec|{They're a bit flat.} neden şakadır?|Çoraplar hem yassı hem sesleri düşük.|Çoraplar yağmurda ıslanmış, ağırlaşmış.;Koro çok kalabalık.;Makine bozuk.|{flat} iki anlam
 esle|Kişiyi sözüyle eşleştir.|{Judge}={Who stole the left sock?};{Machine}={I got hungry.};{Right Sock}={I've been alone.};{the choir}={eleven others}||Duruşma
 dinle|{Every sock must find a friend.}|Her çorap bir arkadaş bulmalı.|Çorapların arkadaşı yok.;Arkadaşım çorap arıyor.;Bir çorap daha al.|{every} + tekil
 sirala|“Çok zor bir karardı.”|{It was a very difficult decision.}|{decide}|Ad: {decision}
 yaz|“Çorap” (tek) sözcüğünü İngilizce yaz.|{sock}||{s-o-c-k}
 sec|{Your Honour} kime söylenir?|yargıca|garsona;doktora;müdüre|mahkemede
 sec|{a flat tyre} nedir?|inmiş lastik|yassı taş;küçük daire;kötü şarkı|araba
-sec|{No. It's Monday.} yanıtı neden saçma ve komik?|Soruyla ilgisi yok ama çok ciddi.|Gün yanlış.;Yargıç uyuyor.;Çorap pazartesi doğdu.|saçma mantık
+sec|{No. It's Monday.} yanıtı neden saçma ve komik?|Soruyla ilgisi yok ama çok ciddi.|Gün yanlış.;Yargıç o sırada uyuyor ve duymuyor.;Çorap pazartesi doğdu.|saçma mantık
 
 @ 8|Çeviri|Ünite atölyesi
 anlat: Özeti oku. Sonra bir “keşke”, bir “umarım” ve bir “ne kadar ... o kadar ...” yaz.
@@ -258,7 +258,7 @@ soz: size = ölçü, beden
 soz: worried = kaygılı
 anlat: Yazma görevi: Bay Pim izlerin sonunda nereye vardı? Sekiz tümceyle yaz. İçinde bir {The more ..., the more ...} ve bir {What a ...!} olsun.
 [dene]
-sec|Aynadaki adam kimdi? (çıkarım)|Bay Pimʼin cesur hâli|bir hırsız;kardeşi;satıcı|{I wish I were brave!}
+sec|Aynadaki adam kimdi? (çıkarım)|Bay Pimʼin cesur hâli|bir hırsız;Bay Pimʼin kardeşi;satıcı|{I wish I were brave!}
 sec|“Ne kadar erken, o kadar iyi.” hangisidir?|{The sooner, the better.}|{Sooner is better soon.};{As soon as better.};{So soon, so good.}|{the ..., the ...}
 sirala|“Ne tuhaf bir düş!”|{What a strange dream!}|{How}|ad var: {What a}
 yaz|“Ayna” sözcüğünü İngilizce yaz.|{mirror}||{mir-ror}

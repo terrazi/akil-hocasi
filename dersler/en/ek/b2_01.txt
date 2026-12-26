@@ -26,7 +26,7 @@ kon: Ines: Peer at the menu. Pretend you've lost your glasses. = Gözünü kıs�
 kon: Hugh: I have lost my glasses. Is that a cake or a hat? = Gerçekten yitirdim. Şu pasta mı, şapka mı?
 [dene]
 sec|{I ___ them talking on the bus.} (istemeden)|{overheard}|{listened};{eavesdropped};{glared}|kulak misafiri
-sec|Kadın neden ters ters baktı?|Kendisine bakıldığını sandı.|Pastası çalındı.;Hugh bağırdı.;Işık söndü.|{glare}
+sec|Kadın neden ters ters baktı?|Kendisine bakıldığını sandı.|Pastası çalındı.;Hugh bağırdı.;O anda ışıklar söndü.|{glare}
 [test]
 esle|Işığı özelliğiyle eşleştir.|{flash}=bir an, güçlü;{glow}=yumuşak ve sürekli;{twinkle}=göz kırpar gibi;{glare}=göz alan||Beş ışık
 sirala|“Senden söz ettiklerini istemeden duydum.”|{I overheard them talking about you.}|{listened}|{overhear} + kişi + {-ing}
@@ -60,7 +60,7 @@ kon: Zara: I regret to inform you that it has already been eaten. = Üzülerek b
 kon: Dad: ... You'll make a wonderful lawyer. = ... Senden harika bir avukat olur.
 [dene]
 sec|{I'm afraid we're closed.} ne demektir?|Ne yazık ki kapalıyız.|Kapanmaktan korkuyoruz.;Kapatmak üzereyiz.;Hiç kapanmayız.|kibar üzüntü
-sec|Zara resmî dili neden kullandı?|Babasının oyununa katılmak için|Kızgın olduğu için;Avukat olduğu için;Okulda öğrendiği için|basamak şakası
+sec|Zara resmî dili neden kullandı?|Babasının oyununa katılmak için|Babasına çok kızgın olduğu için;Avukat olduğu için;Okulda öğrendiği için|basamak şakası
 [test]
 esle|Günlük sözü resmî olanla eşleştir.|{lots of}={a great deal of};{but}={however};{come}={attend};{can't}={be unable to}||Basamaklar
 sirala|“Bunu yazılı alabilir miyim?”|{Could I have that in writing?}|{written}|{in writing}
@@ -129,7 +129,7 @@ kon: Customer: That's it! What's it called again? = İşte o! Adı neydi, neydi?
 kon: Assistant: ... I'll write it on your hand. = ... Elinize yazayım.
 [dene]
 sec|{This key is used ___ the garage.}|{for opening}|{to opening};{for open};{of opening}|{used for} + {-ing}
-sec|Köprü yoksa ne yaparsın? (benzetmeye göre)|çevresinden dolaşırım|susarım;geri dönerim;yüzerim|{paraphrase}
+sec|Köprü yoksa ne yaparsın? (benzetmeye göre)|çevresinden dolaşırım|susarım;geldiğim yoldan dönerim;yüzerim|{paraphrase}
 [test]
 esle|Gereksinimi kalıbıyla eşleştir.|malzeme={It's made of ...};iş={It's used for ...};benzeyiş={It's a bit like ...};aile={It's a kind of ...}||Tanım
 sirala|“Bu düğme ne işe yarıyor?”|{What is this button used for?}|{use}|{used for}
@@ -159,11 +159,11 @@ orn: She has a garden of her own. = Kendine ait bir bahçesi var.
 orn: If you're ever in Izmir, call me. = Bir gün İzmirʼe gelirsen beni ara.
 [dene]
 sec|{We were not well paid.} tümcesi ekmek kokusuna ne ekler?|Açlığı sezdirir.|Zenginliği gösterir.;Yemeği över.;İşi kolaylaştırır.|örtük anlatım
-sec|{The others live in kitchens.} hangi sözcükler?|yazıya geçmemiş ev sözcükleri|yemek adları;yabancı sözcükler;yanlış yazılanlar|{kitchen words}
+sec|{The others live in kitchens.} hangi sözcükler?|yazıya geçmemiş ev sözcükleri|yemek adları;yabancı sözcükler;sözlükte yanlış yazılanlar|{kitchen words}
 [test]
 sirala|“Kimin kazandığı önemli değil.”|{It does not matter who wins.}|{important}|{matter}
-sec|Yardımcının fişi neden değerli?|Annesinin sözünü yaşatıyor.|Para ediyor.;Kitapta var.;Ünlü biri yazdı.|çıkarım
-dinle|{She has a garden of her own.}|Kendine ait bir bahçesi var.|Bahçesini sattı.;Bahçede yalnız.;Onun bahçesi kapalı.|{of her own}
+sec|Yardımcının fişi neden değerli?|Annesinin sözünü yaşatıyor.|Para ediyor.;Kitapta var.;Onu çok ünlü biri yazdı.|çıkarım
+dinle|{She has a garden of her own.}|Kendine ait bir bahçesi var.|Bahçesini sattı.;Bahçede yalnız.;Onun bahçesi hep kapalı duruyor.|{of her own}
 
 @ 6
 tablo: How many jobs can RUN do?|Example;Türkçe|{run a race};yarış koşmak|{run a shop};dükkân işletmek|{The tap is running.};Musluk akıyor.|{My nose is running.};Burnum akıyor.|{run for mayor};başkanlığa aday olmak|{Time is running out.};Süre doluyor.
@@ -223,19 +223,19 @@ orn: Did you notice the new sign? = Yeni levhayı fark ettin mi?
 anlat: Konuşma görevi: Bir sözcük seç (Türkçeden de olabilir: “yakamoz”, “gurbet”, “imece”) ve İngilizce bir dakikada sat. Altı adımı kullan. Fiyatını da sen koy!
 [dene]
 sec|{apricity} ne demekti?|kışın güneş sıcaklığı|kayısı reçeli;ikinci el eşya;nisan yağmuru|{warmth of the sun in winter}
-sec|Üçüncü neden neden en güçlüsü?|Adı olan şeyi daha çok görürüz.|En ucuzudur.;En kısasıdır.;Sözcük çok yenidir.|{you notice it more often}
+sec|Üçüncü neden neden en güçlüsü?|Adı olan şeyi daha çok görürüz.|En ucuzu ve en kolayı odur.;En kısasıdır.;Sözcük çok yenidir.|{you notice it more often}
 dinle|{Use it once this week.}|Bu hafta bir kez kullanın.|Bu hafta kullanmayın.;Haftada bir yıkayın.;Bir hafta bekleyin.|{once}
 sirala|“Yeni levhayı fark ettin mi?”|{Did you notice the new sign?}|{noticed}|{did} + yalın
 yaz|“Yararlı” sözcüğünü İngilizce yaz.|{useful}||{use} + {ful}
 [test]
-sec|{in perfect condition} ne demektir?|kusursuz durumda|kusurlu;pahalı;çok eski|ikinci el eşya
+sec|{in perfect condition} ne demektir?|kusursuz durumda|kusurlu;pahalı;çok eski ve yıpranmış|ikinci el eşya
 esle|Adımı kalıbıyla eşleştir.|çengel={I'd like to sell you a word.};duygu={You know the feeling.};geçmiş={It appeared in 1623.};çağrı={Use it once this week.}||Satış
 dinle|{It's second-hand, but in good condition.}|İkinci el ama iyi durumda.|İki eli de iyi durumda.;Yeni ama bozuk.;İkincisi daha iyi.|{second-hand}
 sirala|“Kasımdan marta kadar işe yarar.”|{It is useful from November to March.}|{since}|{from ... to}
 yaz|“Fiyat” sözcüğünü İngilizce yaz.|{price}||{p-r-i-c-e}
 sec|{once} burada hangi anlamdadır: {English once had a word}?|bir zamanlar|bir kez;hemen;-ince|geçmişte
 sec|Neden dört değil üç neden?|Akılda en iyi üçü kalır.|Kural zorunludur.;Süre bitmiştir.;Dört yanlıştır.|üçlü kural
-sec|{You know the feeling.} ne işe yarar?|Dinleyeni duyguya ortak eder.|Konuyu bitirir.;Fiyatı söyler.;Özür diler.|ortaklık
+sec|{You know the feeling.} ne işe yarar?|Dinleyeni duyguya ortak eder.|Konuyu bitirip vedalaşır.;Fiyatı söyler.;Özür diler.|ortaklık
 
 @ 8|Çeviri|Ünite atölyesi
 anlat: Özeti oku. Sonra bugünkü havayı üç tonda yaz: arkadaşına, gazeteye, bir şiire.
@@ -268,12 +268,12 @@ sirala|“Komşum kedimize bakıyor.”|{My neighbour looks after our cat.}|{at}
 yaz|“Eksik, kayıp” sözcüğünü İngilizce yaz.|{missing}||{miss} + {ing}
 dinle|{There is no such weather.}|Böyle bir hava yok.|Hava çok güzel.;Bugün hava yağmurlu.;Havaya güvenilmez.|{such}
 [test]
-sec|İnsanlar camlara neden yazdı?|Yitirdikleri tonları geri istediler.|Camlar kirliydi.;Yeni müdür istedi.;Kâğıt bitmişti.|sessiz karşı çıkış
+sec|İnsanlar camlara neden yazdı?|Yitirdikleri tonları geri istediler.|Camlar kirliydi.;Yeni müdür onlardan bunu istedi.;Kâğıt bitmişti.|sessiz karşı çıkış
 sirala|“Toplantıya katılamadı.” (kadın)|{She was unable to attend the meeting.}|{can't}|{be unable to}
 dinle|{Who left the tap running?}|Musluğu kim açık bıraktı?|Musluğu kim onardı?;Kim koşarak geldi?;Musluk nerede?|{running}
 sec|Boşluğa ne gelir? {He admitted ___ the letter.}|{reading}|{to read};{read};{of read}|{admit} + {-ing}
 yaz|“Memur” sözcüğünü İngilizce yaz.|{clerk}||{c-l-e-r-k}
-sec|{She strode in.} nasıl girdi?|kendinden emin, uzun adımlarla|sürünerek;topallayarak;sessizce|{stride – strode}
+sec|{She strode in.} nasıl girdi?|kendinden emin, uzun adımlarla|sürünerek;bir ayağı üstünde topallayarak;sessizce|{stride – strode}
 esle|İki yarıyı birleştir.|{look after}={the baby};{look up}={a word};{look for}={my keys};{look at}={the picture}||{LOOK}
 sec|{made that town whisper} hangi sanattır?|kişileştirme|abartısız bilgi;soru;benzetme ({like})|kent fısıldar
 

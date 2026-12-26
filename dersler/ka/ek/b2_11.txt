@@ -25,7 +25,7 @@ kon: სანდრო: თან ვბრაზობ, თან მიხა
 kon: ლელა: თუმცა. = Gerçi.
 [dene]
 sec|{წვიმდა. ___ , ყველა მოვიდა.}|{მიუხედავად ამისა}|{იმიტომ, რომ};{ამიტომ};{ერთი მხრივ}|karşıtlık
-sec|Köpeğin adı neden gülünç?|Tartışmanın bağlacı ad olmuş.|Köpek küçük.;Adı çok uzun.;Adı yok.|{თუმცა}
+sec|Köpeğin adı neden gülünç?|Tartışmanın bağlacı ad olmuş.|Köpek küçük.;Köpeğin adı gereğinden uzun.;Adı yok.|{თუმცა}
 [test]
 esle|Bağlacı Türkçesiyle eşleştir.|{სამაგიეროდ}=buna karşılık;{თუმცა}=gerçi;{მაინც}=yine de;{თან ... თან}=hem ... hem||Terazi
 sirala|“Daire küçük ama aydınlık.”|{ბინა პატარაა, თუმცა ნათელია.}|{დიდია}|{თუმცა}
@@ -94,7 +94,7 @@ kon: სტუმარი: ოდესმე გამათავისუფ
 kon: მასპინძელი: მესამე ვახშმის შემდეგ. ეს ადათია. = Üçüncü akşam yemeğinden sonra. Töre böyle.
 [dene]
 sec|{შრომისმოყვარე} kimdir?|çalışmayı seven|konuk seven;kitap seven;kendini seven|{შრომა} emek
-sec|Ev sahibinin “tutsak” şakası neyi anlatır?|abartılı konukseverliği|düşmanlığı;yoksulluğu;öfkeyi|{ადათია}
+sec|Ev sahibinin “tutsak” şakası neyi anlatır?|abartılı konukseverliği|düşmanlığı;dağdaki yoksulluğu;öfkeyi|{ადათია}
 [test]
 sirala|“Bir gün Svanetiʼye gideceğim.”|{ოდესმე სვანეთში წავალ.}|{არასოდეს}|{ოდესმე}
 esle|Basamağı Türkçesiyle eşleştir.|{დავა}=anlaşmazlık;{ბოდიში}=özür;{პატიება}=bağışlama;{შერიგება}=barışma||Dört basamak
@@ -157,8 +157,8 @@ orn: მთას მიღმა ზღვაა. = Dağın ardında deniz var.
 orn: ბოლოს მივხვდი, რას ამბობდა. = Sonunda ne dediğini anladım.
 orn: ძაღლი სახლს იცავს. = Köpek evi koruyor.
 [dene]
-sec|Konuğun yanıldığı nokta neydi?|Gelaʼnın kimi koruduğu|Çorbanın tadı;Suyun yeri;Kapının rengi|{კარს იცავდა}
-sec|İki gün anahtara bakması neye yol açtı?|üçüncü gün suyun gelmesine|kavgaya;tipiye;göçe|öyküyü birleştir
+sec|Konuğun yanıldığı nokta neydi?|Gelaʼnın kimi koruduğu|Çorbanın tadı;Suyun nereden geldiği;Kapının rengi|{კარს იცავდა}
+sec|İki gün anahtara bakması neye yol açtı?|üçüncü gün suyun gelmesine|iki aile arasında kavgaya;tipiye;göçe|öyküyü birleştir
 [test]
 sirala|“Dağın ardında deniz var.”|{მთას მიღმა ზღვაა.}|{მთა}|{მიღმა} + {-ს}
 sec|“Soru sormaması sorudan ağırdı.” Neden?|Suçluluk kendi konuştu.|Duymuyordu.;Dilleri ayrıydı.;Çorba yanmıştı.|vicdan
@@ -194,7 +194,7 @@ sec|Hevsuretiʼde başörtüsü atmak ne demekti?|Dövüşü durdurun!|Kaçın!;
 [test]
 sirala|“Toplantı öbür gün.”|{შეხვედრა ზეგ არის.}|{გუშინ}|{ზეგ}
 esle|İstemedeni bilerekle eşleştir.|{დამივარდა}={დავაგდე};{გამიტყდა}={გავტეხე};{დამეკარგა}={დავკარგე};{დამეღვარა}={დავღვარე}||Kim suçlu?
-sec|İki komşu neden birden kibarlaştı?|Ninenin hareketinden utandılar.|Araba bozuldu.;Polis geldi.;Yağmur başladı.|gelenek
+sec|İki komşu neden birden kibarlaştı?|Ninenin hareketinden utandılar.|Yoldaki eski araba bozuldu.;Polis geldi.;Yağmur başladı.|gelenek
 
 @ 7|Konuşma|{მე მაინც ...}: Kalabalığa karşı söz
 anlat: Sınıfta cam kırılmış, herkes yeni öğrenciyi suçluyor. Biri ayağa kalkıyor. Konuşmayı oku: Önce kime hak veriyor? (Ders için yazıldı.)
@@ -233,7 +233,7 @@ esle|Basamağı cümlesiyle eşleştir.|durdur={ერთი წუთი};çevi
 dinle|{ვიღაცამ უნდა გადაიხადოს.}|Birinin ödemesi gerek.|Kimse ödemesin.;Herkes ödedi.;Ödemek istemiyorum.|{გადაიხადოს}
 sirala|“Ben de yeni oldum.” (deneyim)|{მეც ვყოფილვარ ახალი.}|{ძველი}|{ვყოფილვარ}
 yaz|“Cesaret” sözcüğünü Gürcüce yaz.|{სიმამაცე}||{სი-მა-მა-ცე}
-sec|Konuşma neden bir hareketle bitiyor?|Davranış sözden güçlüdür.|Sözü unuttu.;Zil çaldı.;Yer boştu.|yanına oturmak
+sec|Konuşma neden bir hareketle bitiyor?|Davranış sözden güçlüdür.|Söyleyeceği sözü unuttu.;Zil çaldı.;Yer boştu.|yanına oturmak
 sec|{საბუთი} ne demektir?|kanıt, belge|suç;ceza;özür|{ვიპოვოთ საბუთი}
 sec|“Kimse görmedi.” hangisidir?|{არავის უნახავს.}|{არავინ ხედავს.};{ვერავინ დაინახავს.};{ნურავინ ნახავს.}|geçmiş, kanıtsız
 
@@ -266,20 +266,20 @@ soz: უკვირს = şaşıyor
 soz: შეცდომა დაუშვა = yanlış yaptı
 anlat: Yazma görevi: Adam mektubu geri postaya atsaydı ne olurdu? Öbür kapıyı anlat: altı cümle, en az iki {ვერ}.
 [dene]
-sec|Barışı kim başlattı?|yanlışlık yapan postacı, farkında olmadan|torun;polis;ev sahibi|{შეცდომა}
+sec|Barışı kim başlattı?|yanlışlık yapan postacı, farkında olmadan|torun;yıllardır iki tarafı da dinleyen polis;ev sahibi|{შეცდომა}
 sec|“Tanımadığım bir kadın” hangisidir?|{უცნობი ქალი}|{უცხოელი ქალი};{ნაცნობი ქალი};{უცხო ქვეყანა}|tanınmayan
 sirala|“Zarfın üstünde ‘acele’ yazıyordu.”|{კონვერტზე სასწრაფო ეწერა.}|{წიგნზე}|{-ზე}
 yaz|“Zarf” sözcüğünü Gürcüce yaz.|{კონვერტი}||{კონ-ვერ-ტი}
 dinle|{მიზეზი აღარავის ახსოვდა.}|Nedeni artık kimse anımsamıyordu.|Neden herkesçe bilinirdi.;Kimse neden sormadı.;Nedenini unutma.|{აღარავის}
 [test]
-sec|{ერთ ხელში ოცი წელი} ne anlatır?|yirmi yıllık küslüğün ağırlığını|yaşını;ağır paketi;eski mektupları|eğretileme
+sec|{ერთ ხელში ოცი წელი} ne anlatır?|yirmi yıllık küslüğün ağırlığını|yaşını;çantadaki ağır bir paketi;eski mektupları|eğretileme
 sirala|“Yalnız sevinemem.” (“ben” ile)|{მე მარტო ვერ გავიხარებ.}|{არ}|{ვერ} olanak
 dinle|{უცნობმა ქალმა გზა მაჩვენა.}|Tanımadığım bir kadın bana yolu gösterdi.|Yabancı ülkede yolumu yitirdim.;Kadına yolu gösterdim.;Yolda bir kadın gördüm.|{უცნობმა}
 sec|Boşluğa ne gelir? {___ შევა!} (kimse girmesin)|{ნურავინ}|{ვერავინ};{არავინ};{ვიღაც}|yasak
 yaz|“Komşu” sözcüğünü Gürcüce yaz.|{მეზობელი}||{მე-ზო-ბე-ლი}
 sec|{ჭიქა გამიტყდა} diyen kişi ne demek istiyor?|İstemeden oldu.|Bilerek yaptım.;Bardak yeniydi.;Sen kırdın.|{გა-მი-}
 esle|“Yabancı”yı eşleştir.|{უცხოელი}=başka ülkeden;{უცნობი}=tanınmayan;{უცხო}=bize ait olmayan;{სტუმარი}=konuk||Kapıdaki kim?
-sec|Postacı neden şaşıyor?|Yanlışının iyi sonuç verdiğini bilmiyor.|Pasta sevmiyor.;Mektup yitirdi.;Komşular taşındı.|{ორი ნამცხვარი}
+sec|Postacı neden şaşıyor?|Yanlışının iyi sonuç verdiğini bilmiyor.|Pasta sevmiyor.;Mektup yitirdi.;Komşuların çoktan taşındığını sanıyor.|{ორი ნამცხვარი}
 
 @@
 sec|{ყველაფერი ვიცი, ___ მივდივარ.}|{მაინც}|{იმიტომ, რომ};{ერთი მხრივ};{ვერ}|yine de

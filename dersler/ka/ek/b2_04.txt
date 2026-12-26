@@ -65,7 +65,7 @@ sec|{მანამდე ზღვა არასოდეს მენახ
 [test]
 esle|Köprüyü anlamıyla eşleştir.|{იმავე საღამოს}=aynı akşam;{მეორე დილით}=ertesi sabah;{ამასობაში}=bu arada;{დღემდე}=bugüne dek||Zaman köprüleri
 sirala|“Aynı akşam bir mektup yazdım.”|{იმავე საღამოს წერილი დავწერე.}|{იგივე}|çekimli: {იმავე}
-sec|Adam gerçekte ne yapıyordu?|ayakkabısını arıyordu|ağlıyordu;uyuyordu;dua ediyordu|yorum yanıltır
+sec|Adam gerçekte ne yapıyordu?|ayakkabısını arıyordu|için için ağlıyordu;uyuyordu;dua ediyordu|yorum yanıltır
 
 @ 3
 tablo: Irmağın bedeni|Gürcüce;Türkçe|{სათავე};kaynak, baş|{კალაპოტი};yatak|{ნაპირი};kıyı|{ჩქერი};ivinti, çağıltılı yer|{შესართავი};kavuşma yeri
@@ -97,7 +97,7 @@ kon: მესაზღვრე: ჩაისუნთქეთ. ნუ იჩ�
 soz: ღრმად = derin derin
 [dene]
 sec|{სათავე} ırmağın neresidir?|kaynağı|ağzı;kıyısı;yatağı|baş
-sec|Sınır görevlisi neyi “buldu”?|Yasada olmayan bir incelik|kaçak eşya;eksik belge;yanlış ad|{სიაში არ წერია}
+sec|Sınır görevlisi neyi “buldu”?|Yasada olmayan bir incelik|kaçak eşya;Pasaporttaki eksik bir sayfa;yanlış ad|{სიაში არ წერია}
 [test]
 esle|Irmağın yerini eşleştir.|{სათავე}=kaynak;{კალაპოტი}=yatak;{ნაპირი}=kıyı;{შესართავი}=kavuşma yeri||Irmağın bedeni
 sirala|“Yaşam eski düzenine döndü.”|{ცხოვრება თავის კალაპოტს დაუბრუნდა.}|{სათავეს}|mecaz
@@ -134,7 +134,7 @@ sec|Tina kapının onarılmasını neden istemiyor?|O sesi özlemiş.|Pahalı ol
 [test]
 esle|Yalını vurguluyla eşleştir.|{იქ}={იქვე};{დღეს}={დღესვე};{ისეთი}={ისეთივე};{ის}={იგივე}||{-ვე}
 sirala|“İstasyonda beni kardeşim karşıladı.”|{სადგურზე ძმა დამხვდა.}|{შევხვდი}|{დამხვდა}
-sec|Defterin ikinci sayfası neden dokunaklıdır?|Küçük Tina hep dönmeyi düşünmüş.|Yazısı kötü.;Sayfa yırtık.;Annesi yazmış.|{დავბრუნდები}
+sec|Defterin ikinci sayfası neden dokunaklıdır?|Küçük Tina hep dönmeyi düşünmüş.|Yazısı kötü.;Sayfa yırtık.;O sayfayı gizlice annesi yazmış.|{დავბრუნდები}
 
 @ 5
 tablo: Bir soru, iki defter|Gezgin yazdı;Çoban yazdı|{მთა ამაყია და ცივი} (çizildi);{ყველას სხვა ხასიათი აქვს}|düşünceler;koyunların adları
@@ -267,13 +267,13 @@ soz: იქნებ = belki de
 soz: უფასო = ücretsiz
 anlat: Kimi köyler baraj göllerinin altında kaldı; Türkiyeʼde de Gürcistanʼda da. Yazma görevi: Artık var olmayan bir yere (yıkılan ev, kapanan dükkân) bilet al. Orada ne duyarsın? Sekiz tümce.
 [dene]
-sec|“Dönüş ücretsizdir” sözü ne demek ister?|Anıya dönmek için para gerekmez.|Bilet yanlış basılmış.;Otobüs bozuk.;Kadın parayı aldı.|imge
+sec|“Dönüş ücretsizdir” sözü ne demek ister?|Anıya dönmek için para gerekmez.|Bilet yanlış basılmış.;Otobüs bozuk.;Kadın yolcudan önceden para aldı.|imge
 sec|“Beni özledin mi?” hangisidir?|{მოგენატრე?}|{მომენატრე?};{გენატრება?};{მენატრები?}|sana: {მოგ-}
 sirala|“Çocukluğumun sokağını özlüyorum.”|{მე ბავშვობის ქუჩა მენატრება.}|{ქუჩას}|özlenen yalın
 yaz|“Bilet” sözcüğünü Gürcüce yaz.|{ბილეთი}||{ბი-ლე-თი}
 dinle|{იქნებ ღრუბელი იყო.}|Belki de buluttu.|Kesinlikle buluttu.;Bulut yoktu.;Bulut büyüdü.|{იქნებ}
 [test]
-sec|Adam şapkasını neden çıkardı?|Evine girer gibi saygı gösterdi.|Hava sıcaktı.;Şapkası ıslanmıştı.;Rüzgâr kaptı.|{სახლში შესვლისას}
+sec|Adam şapkasını neden çıkardı?|Evine girer gibi saygı gösterdi.|Hava sıcaktı.;Şapkası yağmurdan ıslanıp ağırlaşmıştı.;Rüzgâr kaptı.|{სახლში შესვლისას}
 sirala|“Dönmek gitmekten zordur.”|{დაბრუნება უფრო ძნელია, ვიდრე წასვლა.}|{წავიდა}|eylem adları
 dinle|{ძალიან მომენატრეთ!}|Sizi çok özledim!|Beni çok özlediniz!;Bizi unuttunuz!;Çok geç kaldınız!|{მომენატრეთ}
 sec|Boşluğa ne gelir? {იჩქარე, ___ დაგვაგვიანდება!}|{თორემ}|{ამასობაში};{იქნებ};{სანახავად}|yoksa

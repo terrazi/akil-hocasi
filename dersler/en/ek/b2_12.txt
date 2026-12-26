@@ -90,8 +90,8 @@ kon: Newcomer: Is this an office or a ship? = Burası büro mu, gemi mi?
 kon: Manager: On Mondays it's hard to say. Coffee? = Pazartesileri bilmesi zor. Kahve?
 kon: Newcomer: Aye aye, Captain. = Emredersiniz kaptan.
 [dene]
-sec|{I'm all at sea.} ne demektir?|Ne yapacağımı bilmiyorum.|Tatildeyim.;Yüzüyorum.;Gemi battı.|deyim
-sec|{Don't rock the boat!} ne ister?|düzenin bozulmamasını|hızlı gitmeyi;tekne almayı;susamayı|Philip
+sec|{I'm all at sea.} ne demektir?|Ne yapacağımı bilmiyorum.|Tatildeyim.;Denizde tek başıma yüzüyorum.;Gemi battı.|deyim
+sec|{Don't rock the boat!} ne ister?|düzenin bozulmamasını|kıyıya çok hızlı gitmeyi;tekne almayı;susamayı|Philip
 [test]
 esle|Deyimi anlamıyla eşleştir.|{plain sailing}=kolay iş;{learn the ropes}=işi öğrenmek;{in the same boat}=aynı durumda;{all at sea}=şaşkın||Deniz dili
 sirala|“Hepimiz aynı durumdayız.”|{We are all in the same boat.}|{at}|{in the same boat}
@@ -153,8 +153,8 @@ orn: Don't let go of my hand! = Elimi bırakma!
 orn: He shook the box to see if it was empty. = Boş mu diye kutuyu salladı.
 orn: I miss my old school. = Eski okulumu özlüyorum.
 [dene]
-sec|Son iki cümle neyi gösteriyor?|Öykü yeni bir anlatıcı buldu.|Kardeşi kızgın.;Gemi geri döndü.;Kedi kaçtı.|{She sat down.}
-sec|{like a man carrying a full glass} ne anlatır?|dikkatli ve dolu yürüdüğünü|susadığını;koştuğunu;bardak çaldığını|benzetme
+sec|Son iki cümle neyi gösteriyor?|Öykü yeni bir anlatıcı buldu.|Kardeşi kızgın.;Yitik gemi limana geri döndü.;Kedi kaçtı.|{She sat down.}
+sec|{like a man carrying a full glass} ne anlatır?|dikkatli ve dolu yürüdüğünü|susadığını;koştuğunu;birinin bardağını çaldığını|benzetme
 [test]
 sirala|“Elimi bırakma!”|{Don't let go of my hand!}|{leave}|{let go of}
 sec|{I missed the bus.} burada ne demektir?|Otobüsü kaçırdım.|Otobüsü özledim.;Otobüsü bekledim.;Otobüse bindim.|{miss}
@@ -220,7 +220,7 @@ anlat: Yazma görevi: Üç balad dörtlüğü yaz (4 – 3 – 4 – 3; ikinci v
 [dene]
 sec|{stayed indoors, in case} neyi gizliyor?|onu beklediğini|hasta olduğunu;yağmuru sevdiğini;şemsiyesi olmadığını|{in case}
 sec|{May I ___ your pen?}|{borrow}|{lend};{owe};{bring}|ödünç almak
-dinle|{I wonder what it means.}|Ne anlama geldiğini merak ediyorum.|Anlamı harika.;Bu ne demek diye sordu.;Anlamını biliyorum.|{wonder}
+dinle|{I wonder what it means.}|Ne anlama geldiğini merak ediyorum.|Anlamı harika.;Bu ne demek diye sordu.;Ne anlama geldiğini artık biliyorum.|{wonder}
 sirala|“Bana şemsiyesini ödünç verdi.” (kadın)|{She lent me her umbrella.}|{borrowed}|{lend – lent}
 yaz|“Sessizlik” sözcüğünü İngilizce yaz.|{silence}||{si-lence}
 [test]
@@ -230,7 +230,7 @@ dinle|{She was wet through.}|Sırılsıklamdı.|Yağmurdan geçti.;Suyun içinde
 sirala|“Geri getireceğine söz verdi.” (kadın)|{She promised to bring it back.}|{bringing}|{promise to}
 yaz|“İçeride, evde” sözcüğünü İngilizce yaz.|{indoors}||{in-doors}
 sec|Uyaklı çift hangisidir?|{back – black}|{night – back};{face – white};{rain – there}|ikinci ve dördüncü dize
-sec|{The summer came, the summer went} ne sağlar?|zamanı tek dizede geçirir|yazı betimler;soru sorar;uyağı bozar|yineleme
+sec|{The summer came, the summer went} ne sağlar?|zamanı tek dizede geçirir|yazın sıcağını uzun uzun betimler;soru sorar;uyağı bozar|yineleme
 sec|{I wonder where ___ .}|{she is}|{is she};{does she};{she does is}|düz sıra
 
 @ 8|Çeviri|Ünite atölyesi
@@ -261,7 +261,7 @@ soz: grey = gri
 soz: either = de, da (olumsuz)
 anlat: Yazma görevi: Annenin aklından geçenleri aktarma fiilleriyle yaz: {She refused to ..., she regretted ..., she trusted ...} Altı cümle.
 [dene]
-sec|Anne neden yalnızca kutuyu bıraktı?|Sorumluluğu çocuğa verdi.|Kızgındı.;Kuştan korktu.;Yemek yapacaktı.|öğüt değil, iş
+sec|Anne neden yalnızca kutuyu bıraktı?|Sorumluluğu çocuğa verdi.|Kızgındı.;Kuştan korktu.;Akşama yemek yapacaktı.|öğüt değil, iş
 sec|“Bana kitabını ödünç ver.” hangisidir?|{Lend me your book.}|{Borrow me your book.};{Loan of me your book.};{Give back me your book.}|{lend}
 sirala|“Bu kitabı kitaplıktan ödünç aldım.”|{I borrowed this book from the library.}|{lent}|{borrow from}
 yaz|“Kanat” sözcüğünü İngilizce yaz.|{wing}||{w-i-n-g}

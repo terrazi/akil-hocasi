@@ -159,7 +159,7 @@ orn: Everybody came except the cat. = Kedi dışında herkes geldi.
 orn: Who waters the plants when you are away? = Sen yokken bitkileri kim suluyor?
 [dene]
 sec|Bitkiyi kapıya kim koymuştu?|{Rosa}|{the man};{the snail};{a neighbour's child}|{I was the somebody.}
-sec|{like a signature} neye benzetilmiş?|salyangozun izi imzaya|yağmur çizgiye;cam kâğıda;bitki kaleme|{a silver line}
+sec|{like a signature} neye benzetilmiş?|salyangozun izi imzaya|yağmurun izi çizgiye;cam kâğıda;bitki kaleme|{a silver line}
 [test]
 sirala|“Kedi dışında herkes geldi.”|{Everybody came except the cat.}|{expect}|{except} dışında
 sec|Boşluğa ne gelir? {It ___ raining since Monday.}|{has been}|{is};{was};{will be}|{since} + {has been -ing}
@@ -223,7 +223,7 @@ anlat: Yazma görevi: {After midnight, On the bus, In my grandmother's kitchen} 
 [dene]
 sec|Yağmur ne yapıyor?|{practising}|{arguing};{breathing};{singing}|{on the window}
 sec|Şiiri kapatan dizede ne var?|sessizlik|babası;otobüs;çatı|{the quiet, holding it all}
-dinle|{Two pigeons are arguing about a roof.}|İki güvercin bir çatı üzerine tartışıyor.|İki güvercin çatıya kondu.;Çatıda iki güvercin uyuyor.;Güvercinler çatıyı yapıyor.|{argue}
+dinle|{Two pigeons are arguing about a roof.}|İki güvercin bir çatı üzerine tartışıyor.|İki güvercin birlikte bir çatıya kondu.;Çatıda iki güvercin uyuyor.;Güvercinler çatıyı yapıyor.|{argue}
 sirala|“Her akşam piyano çalışır.” (kadın)|{She practises the piano every evening.}|{practice}|Fiil: {practises}
 yaz|“Köşe” sözcüğünü İngilizce yaz.|{corner}||{cor-ner}
 [test]
@@ -234,7 +234,7 @@ sirala|“Boş yere tartışıyorlar.”|{They are arguing about nothing.}|{anyt
 yaz|“Çatı” sözcüğünü İngilizce yaz.|{roof}||{r-oo-f}
 sec|Otobüsün nefes alması hangi söz sanatıdır?|kişileştirme|uyak;abartı;soru|Nesne insan gibi
 sec|Liste şiirinde şart olmayan nedir?|uyak|ses;yer;zaman|Uyaksız da şiirdir.
-sec|{My own name} dizesi şiire ne katar?|kişisel bir an|bilgi;şaka;korku|Yalnız ona seslenilir.
+sec|{My own name} dizesi şiire ne katar?|kişisel bir an|bilgi;komik bir şaka;korku|Yalnız ona seslenilir.
 
 @ 8|Çeviri|Ünite atölyesi
 anlat: Özeti oku. Sonra pencereden bak: bir {simile}, bir {metaphor} yaz.
@@ -267,14 +267,14 @@ sec|Bay Reed sözcüğü nerede buldu?|torununun elinde|sözlükte;çaydanlıkta
 sec|Boşluğa ne gelir? {Her smile is ___ the sun.}|{like}|{as};{so};{than}|Ad önünde {like}
 sirala|“İyi şiir az söyler.”|{A good poem says less.}|{fewer}|{less} daha az
 yaz|“Taş” sözcüğünü İngilizce yaz.|{stone}||{s-t-o-n-e}
-dinle|{She put her hand into his.}|Elini onun elinin içine koydu.|Elini cebine soktu.;Ona elini uzatmadı.;Eli çok soğuktu.|{into his (hand)}
+dinle|{She put her hand into his.}|Elini onun elinin içine koydu.|Elini cebine soktu.;Ona elini uzatmak istemedi.;Eli çok soğuktu.|{into his (hand)}
 [test]
 sec|Ulusal Şiir Günü (İngiltere) ne zamandır?|ekimin ilk perşembesi|21 Mart;1 Ocak;mayısın son pazarı|1994ʼten beri
 sirala|“Bu şarkı bana evi düşündürüyor.”|{This song makes me think of home.}|{to}|{make} + kişi + yalın
 dinle|{It has been raining since Monday.}|Pazartesiden beri yağmur yağıyor.|Pazartesi yağmur yağacak.;Pazartesi yağmur durdu.;Yalnız pazartesi yağdı.|{has been -ing since}
 sec|{He is ___ university student.}|{a}|{an};{the};{-}|“yu” sesi
 yaz|“Köprü” sözcüğünü İngilizce yaz.|{bridge}||{br-idge}
-sec|{it was his best poem} neden şaşırtıcı?|O gün hiçbir şey yazmamıştı.|Şiiri çalmıştı.;Şiir çok uzundu.;Torunu yazmıştı.|Yaşanan an, şiirdir.
+sec|{it was his best poem} neden şaşırtıcı?|O gün hiçbir şey yazmamıştı.|Şiiri çalmıştı.;Şiir herkesin okuyamayacağı kadar uzundu.;Torunu yazmıştı.|Yaşanan an, şiirdir.
 esle|İki yarıyı birleştir.|{Everybody came}={except the cat.};{The sun rises}={in the east.};{My aunt is}={an engineer.};{It makes me}={think of summer.}||Ünitenin kalıpları
 sec|Hangisi {metaphor}dur?|{Life is a journey.}|{Life is like a journey.};{He is as tall as a tree.};{She sings like a bird.}|{like / as} yok
 

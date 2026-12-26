@@ -155,8 +155,8 @@ orn: Is this lamp for sale? = Bu lamba satılık mı?
 orn: I got it for half the price. = Onu yarı fiyatına aldım.
 orn: We're waiting for the rain to stop. = Yağmurun dinmesini bekliyoruz.
 [dene]
-sec|Dükkâncı çekmeceyi neden kapadı?|Gerçeği söylemek armağanı bozardı.|Kadından korktu.;Saat kırıktı.;Zinciri yoktu.|çıkarım
-sec|{He held it a little too long.} neyi gösterir?|Saatten ayrılmak zordu.|Saat ağırdı.;Adam zengindi.;Eli üşümüştü.|küçük ayrıntı
+sec|Dükkâncı çekmeceyi neden kapadı?|Gerçeği söylemek armağanı bozardı.|Kadından korktu.;Saatin camı kırıktı, utandı.;Zinciri yoktu.|çıkarım
+sec|{He held it a little too long.} neyi gösterir?|Saatten ayrılmak zordu.|Saat sandığından ağırdı.;Adam zengindi.;Eli üşümüştü.|küçük ayrıntı
 [test]
 sirala|“Yağmurun dinmesini bekliyoruz.”|{We are waiting for the rain to stop.}|{stops}|{wait for ... to}
 sec|{It isn't for sale.} ne demektir?|Satılık değil.|Yelkenli değil.;İndirimde değil.;Satın alınmış.|{for sale}
@@ -221,7 +221,7 @@ orn: I need a new pair of glasses. = Yeni bir gözlüğe ihtiyacım var.
 orn: She hid the letter under the bed. = Mektubu yatağın altına sakladı.
 anlat: Konuşma görevi: “Kaybettiğim bir şey” üzerine bir dakikalık öykü anlat. Bir {such ... that}, bir {Guess what!} ve bir durak olsun. Sesini kaydet, dinle, bir kez daha anlat.
 [dene]
-sec|Babanın gerçek armağanı neydi?|birlikte geçen gün|eldivenler;gitar;çizmeler|{the best present}
+sec|Babanın gerçek armağanı neydi?|birlikte geçen gün|deri eldivenler;gitar;çizmeler|{the best present}
 sec|{I'm looking forward to ___ you.}|{meeting}|{meet};{met};{to meet}|{to} + {-ing}
 dinle|{She hid the letter under the bed.}|Mektubu yatağın altına sakladı.|Mektup yatağın altından çıktı.;Yatağa mektup yazdı.;Mektubu yatakta okudu.|{hide – hid}
 sirala|“Yeni bir çift eldivene ihtiyacım var.”|{I need a new pair of gloves.}|{glove}|{a pair of}
@@ -267,7 +267,7 @@ sirala|“Mektubu herkesi gülümsetti.” (kadın)|{Her letter made everyone sm
 yaz|“Boş” sözcüğünü İngilizce yaz.|{empty}||{emp-ty}
 dinle|{I had it made by a carpenter.}|Onu bir marangoza yaptırdım.|Marangoz olmak istedim.;Marangoz onu aldı.;Onu ben yaptım.|{have it made}
 [test]
-sec|Kız kutuya neden “dolu” dedi?|Armağanın düşüncesini anladı.|İçinde şeker vardı.;Kutu ağırdı.;Şaka yaptı.|çıkarım
+sec|Kız kutuya neden “dolu” dedi?|Armağanın düşüncesini anladı.|İçinde birkaç tane şeker vardı.;Kutu ağırdı.;Şaka yaptı.|çıkarım
 sirala|“Kutuyu mavi kâğıda sardım.”|{I wrapped the box in blue paper.}|{wrap}|{wrap – wrapped}
 dinle|{They let the children stay up late.}|Çocukların geç yatmasına izin verdiler.|Çocuklar geç geldi.;Çocukları erken uyandırdılar.;Çocuklar geç kalktı.|{let}
 sec|Boşluğa ne gelir? {The film made me ___.}|{cry}|{to cry};{crying};{cried}|{make} + yalın

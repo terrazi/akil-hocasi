@@ -59,12 +59,12 @@ kon: Coach: That's a tricolon. Say it again, more slowly. = Bu bir üçleme. Yen
 kon: Jonah: And then? = Sonra?
 kon: Coach: Then stop. Let the roof do the talking. = Sonra dur. Bırak çatı konuşsun.
 [dene]
-sec|Üçlemenin üçüncü parçası neden güçlü?|Bekleneni bozar: yine de geliyoruz.|En kısasıdır.;Sorudur.;Çatıyı anlatır.|{and we still come}
+sec|Üçlemenin üçüncü parçası neden güçlü?|Bekleneni bozar: yine de geliyoruz.|En kısasıdır.;Sorudur.;Yalnızca damdaki çatıyı anlatır.|{and we still come}
 sec|{Why should I trust you?} hangi ayağın sorusudur?|{ethos}|{logos};{pathos};{tricolon}|güven
 [test]
 esle|Aracı örneğiyle eşleştir.|{tricolon}={We came, we saw, we stayed.};{anaphora}={We can wait. We can begin.};karşıtlık={not a wall, but a bridge};yanıtsız soru={If not us, who?}||Hitabet
 sirala|“Çatı yine akıyor.”|{The roof is leaking again.}|{wall}|{leak}
-sec|{Let the roof do the talking.} ne demek ister?|Olgu yeter, fazla söz ekleme.|Çatıda konuş.;Çatıyı onar.;Bağırarak konuş.|duraklama
+sec|{Let the roof do the talking.} ne demek ister?|Olgu yeter, fazla söz ekleme.|Konuşmanı çatının üstünde yap.;Çatıyı onar.;Bağırarak konuş.|duraklama
 
 @ 3
 tablo: Rights and duties|Right;Duty|{the right to speak};{the duty to listen}|{the right to vote};{the duty to accept the result}|{the right to use the park};{the duty to keep it clean}
@@ -127,7 +127,7 @@ kon: Sana: There was no chair left for me to sit on and write. = Oturup yazacağ
 kon: Head: So you've lost your quiet chair. = Demek sessiz sandalyeni yitirdin.
 kon: Sana: I have. Could we talk about Sundays? = Yitirdim. Pazarları konuşabilir miyiz?
 [dene]
-sec|Dördüncü haftanın sayısını ne anlatıyor?|boş sandalye kalmaması|imza listesi;müdürün yüzü;pazar günü|{no chair left}
+sec|Dördüncü haftanın sayısını ne anlatıyor?|boş sandalye kalmaması|uzun bir imza listesi;müdürün yüzü;pazar günü|{no chair left}
 sec|{Is there any bread ___ ?} (kaldı mı)|{left}|{stay};{rest};{leaving}|{left}
 [test]
 sirala|“Süt kaldı mı?”|{Is there any milk left?}|{right}|{left}
@@ -160,7 +160,7 @@ orn: What a beautiful view! = Ne güzel manzara!
 orn: To be honest, I'm tired. = Dürüst olmak gerekirse yorgunum.
 orn: It was cold. However, we stayed. = Hava soğuktu. Yine de kaldık.
 [dene]
-sec|Mektubu yalnızca resmî olmaktan ne çıkarıyor?|sorusu ve cuma çağrısı|tarihi;imzası;uzunluğu|{We can go slowly.}
+sec|Mektubu yalnızca resmî olmaktan ne çıkarıyor?|sorusu ve cuma çağrısı|altındaki uzun tarihi;imzası;uzunluğu|{We can go slowly.}
 sec|Adını bilmediğin birine nasıl başlarsın?|{Dear Sir or Madam,}|{Dear Mrs,};{Hello you,};{Yours faithfully,}|ad yok
 [test]
 sirala|“Dürüst olmak gerekirse yorgunum.”|{To be honest, I'm tired.}|{honesty}|{to be honest}
@@ -197,7 +197,7 @@ sec|{get on your soapbox} ne demektir?|nutuk atmaya başlamak|sabunla yıkanmak;
 sec|Konuşmacı neden karşı çıkana kutusunu verdi?|Söz hakkına inandığı için|Yenildiği için;Kutuyu sattığı için;Kızdığı için|{Good! ... tell us why.}
 [test]
 sirala|“Katılmıyorum ama dinliyorum.”|{I disagree, but I'm listening.}|{agree}|{disagree}
-sec|{I do not say that ..., but that ...} kalıbı ne sağlar?|yanlış anlaşılmayı önler|konuşmayı uzatır;soru sorar;özür diler|Wollstonecraft
+sec|{I do not say that ..., but that ...} kalıbı ne sağlar?|yanlış anlaşılmayı önler|konuşmayı biraz uzatır;soru sorar;özür diler|Wollstonecraft
 esle|Adımı kalıbıyla eşleştir.|gözlem={People say that};başka açıklama={But perhaps the reason is};netleştirme={I do not say that};sınama={Try it, and see}||Savın yapısı
 
 @ 7|Yazma|An open letter
@@ -228,7 +228,7 @@ orn: Are you still awake? = Hâlâ uyanık mısın?
 orn: The bus leaves five minutes later on Sundays. = Otobüs pazarları beş dakika sonra kalkar.
 anlat: Yazma görevi: Altı parçalı iskeletle on cümlelik bir açık mektup yaz. İsteğin otuz saniyede yapılabilecek kadar küçük olsun. Bir {tricolon}, bir {You may say that ...} kullan.
 [dene]
-sec|{You may say that ...} ne işe yarar?|Karşı itirazı önceden karşılar.|Özür diler.;İsteği yineler.;Tarihi verir.|{ethos}
+sec|{You may say that ...} ne işe yarar?|Karşı itirazı önceden karşılar.|Özür diler.;İlk paragraftaki isteği yineler.;Tarihi verir.|{ethos}
 sec|En ölçülebilir istek hangisidir?|{Please open the door five minutes earlier.}|{Please be kinder.};{Please change everything.};{Please think of us.}|denenebilir
 dinle|{She arrived out of breath.}|Soluk soluğa vardı.|Nefes almadan gitti.;Hiç yorulmadan vardı.;Geç kalmadan vardı.|{out of breath}
 sirala|“Hâlâ uyanık mısın?”|{Are you still awake?}|{asleep}|{still}
@@ -236,12 +236,12 @@ yaz|“Yolcu” sözcüğünü İngilizce yaz.|{passenger}||{pas-sen-ger}
 [test]
 sec|{With thirty seconds, ...} yinelenince hangi araç oluşur?|{anaphora}|{rhyme};{irony};{fronting}|baş yineleme
 esle|Parçayı cümlesiyle eşleştir.|kimsin={I am a nurse.};istek={I ask you to look.};itiraz={You may say that ...};kapanış={All we ask is ...}||İskelet
-dinle|{I do not ask you to break the rules.}|Kuralları çiğnemenizi istemiyorum.|Kuralları siz koydunuz.;Kuralları sormuyorum.;Kuralları çiğnediniz mi?|{ask you to}
+dinle|{I do not ask you to break the rules.}|Kuralları çiğnemenizi istemiyorum.|Kuralları siz koydunuz.;Size kuralların ne olduğunu sormuyorum.;Kuralları çiğnediniz mi?|{ask you to}
 sirala|“Bir saat daha uyuyabilirim.”|{I can sleep an hour more.}|{many}|ölçü + {more}
 yaz|“Uyanık” sözcüğünü İngilizce yaz.|{awake}||{a-wake}
-sec|Hannah öteki yolculara neden sordu?|İtiraz doğmadan kanıt getirmek için|Onları tanımak için;Otobüsü durdurmak için;Zaman geçirmek için|{logos}
+sec|Hannah öteki yolculara neden sordu?|İtiraz doğmadan kanıt getirmek için|Onları tanımak için;Otobüsü bir süre durdurmak için;Zaman geçirmek için|{logos}
 sec|Boşluğa ne gelir? {I ask you ___ later.}|{to leave}|{leaving};{leave};{that leave}|{ask somebody to}
-sec|Mektubun kapanışı neden akılda kalır?|Tek ve küçük bir şey ister.|Uzundur.;Soru sorar.;Korkutur.|{one look}
+sec|Mektubun kapanışı neden akılda kalır?|Tek ve küçük bir şey ister.|Uzundur.;Soru sorar.;Okuyanı sonunda korkutur.|{one look}
 
 @ 8|Çeviri|Ünite atölyesi
 anlat: Özeti oku. Sonra yaşadığın yerde otuz saniyede düzelebilecek bir şey bul ve tek cümleyle iste.
@@ -269,7 +269,7 @@ soz: for himself = kendi gözüyle, kendisi (erkek)
 soz: tank = akvaryum; depo; tank
 anlat: Yazma görevi: Almaʼnın bir sonraki dilekçesi ne olur? Üç cümlelik dilekçeyi yaz; bir {logos}, bir {pathos} kanıtı koy.
 [dene]
-sec|Almaʼnın kanıtı neydi?|balığın parmağını izlemesi|çok imza;müdürün sözü;kitaptaki bilgi|gözlem
+sec|Almaʼnın kanıtı neydi?|balığın parmağını izlemesi|çok imza;müdürün verdiği söz;kitaptaki bilgi|gözlem
 sec|“Bana beklememi söyledi, rica etti.” (kadın)|{She asked me to wait.}|{She asked me wait for.};{She wanted from me wait.};{She asked to me wait.}|{ask somebody to}
 sirala|“Bir bardak su istedi.” (erkek)|{He asked for a glass of water.}|{to}|{ask for}
 yaz|“Yalnız (yalnızlık çeken)” sözcüğünü İngilizce yaz.|{lonely}||{lone-ly}

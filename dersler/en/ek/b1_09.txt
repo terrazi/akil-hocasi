@@ -27,7 +27,7 @@ kon: Grandma: I'm only looking for my glasses! = Yalnızca gözlüğümü arıyo
 kon: Nan: In the chocolate cake? = Çikolatalı pastanın içinde mi?
 [dene]
 sec|{He's in Rome. It ___ be him.}|{can't}|{mustn't};{must};{may}|Olamaz
-sec|{They must be at home.} ne anlatır?|Evde olduklarına neredeyse eminim.|Evde kalmak zorundalar.;Evde değiller.;Eve gitmeliler.|Kanıta dayanan tahmin
+sec|{They must be at home.} ne anlatır?|Evde olduklarına neredeyse eminim.|Bu akşam evde kalmak zorundalar.;Evde değiller.;Eve gitmeliler.|Kanıta dayanan tahmin
 [test]
 esle|Tümceyi kesinliğiyle eşleştir.|{It is Tom.}=kesin;{It must be Tom.}=neredeyse kesin;{It might be Tom.}=zayıf olasılık;{It can't be Tom.}=olamaz||Merdiven
 sirala|“Bu doğru olamaz!”|{That can't be right!}|{mustn't}|Tahminde {can't be}
@@ -156,12 +156,12 @@ yanlis: {I heard him to say it.}|{I heard him say it.}|{hear / see} + kişi + ya
 orn: She smiled as if nothing had happened. = Hiçbir şey olmamış gibi gülümsedi.
 orn: I saw him leave the room. = Odadan çıktığını gördüm.
 [dene]
-sec|Kızın güldüğü hâlde kırıldığını ne gösterir?|yelpazeyi sımsıkı tutması|gülmesi;yanında oturması;gözleri|{holding her fan very tightly}
+sec|Kızın güldüğü hâlde kırıldığını ne gösterir?|yelpazeyi sımsıkı tutması|gülmesi;kardeşinin yanında oturması;gözleri|{holding her fan very tightly}
 sec|{a slow dance} burada neyi anlatır? (mecaz)|yavaş başlayan bir aşkı|yorgun müzisyeni;kötü müziği;uzun geceyi|{I know a slow dance when I see one}
 [test]
 sirala|“Odadan çıktığını gördüm.” (o adamın)|{I saw him leave the room.}|{to}|{see} + kişi + yalın fiil
 sec|{Wickham} nasıl biridir?|çekici ama yalancı|kaba ama dürüst;utangaç ve yoksul;yaşlı ve bilge|{charming}, {a liar}
-dinle|{He looked as if he had toothache.}|Dişi ağrıyormuş gibi bakıyordu.|Dişi çok ağrıyordu.;Dişçiye bakıyordu.;Dişini gösterdi.|{as if} sanki
+dinle|{He looked as if he had toothache.}|Dişi ağrıyormuş gibi bakıyordu.|Dişi ağrıdığı için dişçiye gitti.;Dişçiye bakıyordu.;Dişini gösterdi.|{as if} sanki
 
 @ 6
 tablo: Four novels|Year;Title|1811;{Sense and Sensibility}|1813;{Pride and Prejudice}|1814;{Mansfield Park}|1815;{Emma}
@@ -192,7 +192,7 @@ sec|Hangisi doğru?|{Austen wrote six novels.}|{Austen has written six novels.};
 [test]
 esle|Romanı yılıyla eşleştir.|{Sense and Sensibility}=1811;{Pride and Prejudice}=1813;{Mansfield Park}=1814;{Emma}=1815||Dört roman
 sirala|“İnsanları sessizce gözlemlerdi.”|{She observed people very quietly.}|{quiet}|Nasıl? {quietly}
-sec|Rehbere göre kutunun “pili” neydi?|kalem, mürekkep, sabır|kömür;güneş;mum|{a lot of patience}
+sec|Rehbere göre kutunun “pili” neydi?|kalem, mürekkep, sabır|kömür, buhar, demir;güneş;mum|{a lot of patience}
 
 @ 7|Yazma|The advice column
 anlat: Gazetelerde okurların sorduğu, bir yazarın yanıtladığı köşeye {advice column} (öğüt köşesi) denir. Önce mektubu ve yanıtı oku. Aunt Olive hangi sözlerle yumuşatıyor?
@@ -220,7 +220,7 @@ orn: Can I give you a piece of advice? = Sana bir öğüt verebilir miyim?
 orn: That colour suits you. = O renk sana yakışıyor.
 anlat: Yazma görevi: Bir okur mektubu uydur (komik bir dert, imza: {Tired in Turkey} gibi) ve yanıtını yaz. İki {could}, bir {However}, bir {might ... but won't} kullan.
 [dene]
-sec|Olive Teyzeʼye göre ilk ne aranmalı?|doğru ve güzel bir şey|yeni bir şapka;kaçış yolu;başka arkadaş|{true and kind}
+sec|Olive Teyzeʼye göre ilk ne aranmalı?|doğru ve güzel bir şey|yeni bir şapka;en yakın kaçış yolu;başka arkadaş|{true and kind}
 sec|{some ___}|{advice}|{advices};{advise};{an advice}|Sayılamaz ad
 dinle|{That colour suits you.}|O renk sana yakışıyor.|O rengi sevmiyorum.;Rengi sen seç.;Takımın renkli.|{suit} yakışmak
 sirala|“Sana bir öğüt verebilir miyim?”|{Can I give you a piece of advice?}|{an}|{a piece of advice}
@@ -228,10 +228,10 @@ yaz|“Güvercin” sözcüğünü İngilizce yaz.|{pigeon}||{pi-geon}
 [test]
 sec|En güçlü öğüt hangisi?|{You must go.}|{You might go.};{You could go.};{You should go.}|{must} şart
 esle|Adımı sözüyle eşleştir.|selam={Dear Worried,};ilk öneri={You could say ...};ikinci durum={However, if ...};bitiş={You won't lose a friend.}||Öğüt mektubu
-dinle|{However, she may really want to know.}|Ancak gerçekten bilmek istiyor olabilir.|O artık her şeyi biliyor.;Bilmek istemiyor.;Ona nasıl söyledin?|{however}
+dinle|{However, she may really want to know.}|Ancak gerçekten bilmek istiyor olabilir.|O artık her şeyi biliyor.;Ancak o bunu gerçekten bilmek istemiyor.;Ona nasıl söyledin?|{however}
 sirala|“Ona nazikçe söylemelisin.” (kadına)|{You should tell her gently.}|{to}|{should} + yalın fiil
 yaz|“Öğüt” sözcüğünü İngilizce yaz.|{advice}||{ad-vice}
-sec|{I've never seen a hat like that!} neden akıllıca?|Dürüst ama kırıcı değil.|Yalan ama tatlı.;Kaba ama doğru.;Soru soruyor.|{honest}, {not rude}
+sec|{I've never seen a hat like that!} neden akıllıca?|Dürüst ama kırıcı değil.|Yalan ama tatlı.;Kaba ama söylediği doğru.;Soru soruyor.|{honest}, {not rude}
 sec|{P.S.} nerede yazılır?|imzadan sonra|en başta;zarfın üstünde;ortada|not
 sec|Mektubun imzası {Worried in Whitby} ne işe yarar?|Yazan adını gizler.|Adresini verir.;Yaşını söyler.;Şapkayı anlatır.|Takma ad
 
@@ -272,7 +272,7 @@ dinle|{He was talking to himself.}|Kendi kendine konuşuyordu.|Kendini anlatıyo
 sec|{First Impressions} hangi kitabın ilk adıydı?|{Pride and Prejudice}|{Emma};{Jane Eyre};{Sense and Sensibility}|İlk izlenimler
 sirala|“Onun Tom olması olanaksız.” (Tom olamaz)|{It can't be Tom.}|{mustn't}|Olamaz: {can't be}
 dinle|{Could you lend me your pen?}|Kalemini ödünç verir misin?|Kalemini ödünç alayım mı?;Kalemini kaybettin mi?;Kalem kimin?|{lend} vermek
-sec|Öyküde yalnız çocuk neyi yaptı?|sormak yerine oturup dinledi|polisi çağırdı;alay etti;adamı kovdu|Yargılamadan önce dinlemek
+sec|Öyküde yalnız çocuk neyi yaptı?|sormak yerine oturup dinledi|koşup köşedeki polisi çağırdı;alay etti;adamı kovdu|Yargılamadan önce dinlemek
 yaz|“Cömert” sözcüğünü İngilizce yaz.|{generous}||{ge-ne-rous}
 sec|Boşluğa ne gelir? {She walked away ___ she hadn't seen us.}|{as if}|{even};{because of};{so that}|sanki
 esle|İki yarıyı birleştir.|{I'd love to come,}={but I have to work.};{The lights are on.}={They must be at home.};{Would you mind}={waiting a minute?};{She smiled}={as if nothing had happened.}||Ünitenin kalıpları

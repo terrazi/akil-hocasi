@@ -26,7 +26,7 @@ kon: ზურა: უპუროდ. = Ekmeksiz.
 kon: ანა: მაშინ გადავდოთ. ყველაფერს საზღვარი აქვს! = O zaman erteleyelim. Her şeyin bir sınırı var!
 [dene]
 sec|“Kar yağsa bile gelirim.” hangisidir?|{თუნდაც თოვდეს, მოვალ.}|{თოვლის გამო მოვალ.};{თუ თოვს, არ მოვალ.};{თოვდა, მაგრამ მოვედი.}|{თუნდაც} + istek
-sec|Anaʼyı ne vazgeçirdi?|ekmeğin olmaması|yağmur;rüzgâr;soğuk|{უპუროდ?!}
+sec|Anaʼyı ne vazgeçirdi?|ekmeğin olmaması|yağmur yağması;rüzgâr;soğuk|{უპუროდ?!}
 [test]
 esle|İki yarıyı birleştir.|{წვიმის გამო}={სახლში დავრჩით};{წვიმის მიუხედავად}={წავედით};{თუნდაც წვიმდეს,}={წავალ};{წვიმდა, მაგრამ}={არ დავსველდით}||Neden ve engel
 sirala|“Soğuğa karşın dışarıda oynadılar.”|{სიცივის მიუხედავად გარეთ ითამაშეს.}|{გამო}|engel: {მიუხედავად}
@@ -122,7 +122,7 @@ kon: თანამშრომელი: არ არის. თუმცა 
 kon: ტურისტი: ორი კვირით ვრჩები! = İki haftalığına kalıyorum!
 [dene]
 sec|Boşluğa ne gelir? {ეს მხარე ___ არის ცნობილი.} (baliyle)|{თაფლით}|{თაფლი};{თაფლს};{თაფლის}|{-ით}
-sec|Köyde otel yerine ne var?|ninenin üç yatağı|bir çadır;bir şato;bir gemi|{სამი საწოლი}
+sec|Köyde otel yerine ne var?|ninenin üç yatağı|bir çadır;eski bir şato;bir gemi|{სამი საწოლი}
 [test]
 esle|Kalıbı işiyle eşleştir.|{მდებარეობს}=yer;{ცნობილია}=ün;{აუცილებლად ნახეთ}=öneri;{გაითვალისწინეთ}=uyarı||Tanıtım
 sirala|“Eski köprüyü mutlaka görün!”|{აუცილებლად ნახეთ ძველი ხიდი!}|{ხიდს}|Buyrukta nesne yalın
@@ -151,8 +151,8 @@ orn: ერთსა და იმავე ქუჩაზე ვცხოვ�
 orn: უკანასკნელი ნაჭერი გავიყვეთ! = Son dilimi bölüştük!
 soz: გავიყვეთ = bölüştük
 [dene]
-sec|Tüccarlar neyi anlayınca güldü?|İkisi de aynı şeyi söylüyordu.|Biri şaka yapmıştı.;Ekmek yoktu.;Duvar yıkılmıştı.|{„პური“}
-sec|{აქ ყველა ენას პურის სუნი აქვს} ne anlatır?|Farklı diller aynı gereksinimi söyler.|Kervansaray fırındır.;Dil öğrenmek zordur.;Duvarda ekmek resmi var.|imge
+sec|Tüccarlar neyi anlayınca güldü?|İkisi de aynı şeyi söylüyordu.|İçlerinden biri şaka yapmıştı.;Ekmek yoktu.;Duvar yıkılmıştı.|{„პური“}
+sec|{აქ ყველა ენას პურის სუნი აქვს} ne anlatır?|Farklı diller aynı gereksinimi söyler.|Kervansaray fırındır.;Yabancı dil öğrenmek çok zordur.;Duvarda ekmek resmi var.|imge
 [test]
 sirala|“Birbirimizi iyi tanırız.”|{ჩვენ ერთმანეთს კარგად ვიცნობთ.}|{ერთმანეთი}|Süren iş: {-ს}
 sec|Hangisi “aynı” demektir?|{ერთი და იგივე}|{ერთი და მეორე};{ერთმანეთი};{მას შემდეგ}|aynı şey
@@ -221,7 +221,7 @@ dinle|{მარჯვნივ ყველაზე ძველი სახ�
 sirala|“Bu banka dikkat edin!”|{ამ სკამს მიაქციეთ ყურადღება!}|{სკამი}|Neye? {-ს}
 yaz|“Fırın” (dükkân) sözcüğünü Gürcüce yaz.|{საცხობი}||{სა-ცხო-ბი}
 [test]
-sec|Bankın önemi nedir?|Orada bir evlilik başladı.|En yeni banktır.;Kırıktır.;Kedi yapmıştır.|{ხელი სთხოვა}
+sec|Bankın önemi nedir?|Orada bir evlilik başladı.|Köyün en yeni bankıdır.;Kırıktır.;Kedi yapmıştır.|{ხელი სთხოვა}
 esle|İşi kalıbıyla eşleştir.|karşılama={კეთილი იყოს თქვენი მობრძანება!};yön={მარცხნივ ხედავთ};uyarı={ფრთხილად!};kapanış={ტური დამთავრდა}||Rehber
 dinle|{მარცხნივ ხედავთ საცხობს.}|Solda fırını görüyorsunuz.|Sağda fırın kapalı.;Fırına sola dönün.;Fırıncı size bakıyor.|{მარცხნივ}
 sirala|“Kapısı hiç kilitlenmez.”|{მისი კარი არასდროს იკეტება.}|{კარს}|{იკეტება} edilgen
@@ -269,7 +269,7 @@ sec|Boşluğa ne gelir? {ბათუმი ზღვით ___ ცნობი�
 yaz|“Ada” sözcüğünü Gürcüce yaz.|{კუნძული}||{კუნ-ძუ-ლი}
 sec|{ქართული სუფრა} neden {ქართველი} değil?|Sofra insan değildir.|Sofra çoğuldur.;Sofra eskidir.;Yanlış yazılmıştır.|şey: {ქართული}
 esle|İki yarıyı birleştir.|{თუნდაც}={თოვდეს};{სოფელი ყველით}={არის ცნობილი};{ქართულად}={ლაპარაკობს};{ხიდსა და წყაროს}={შორის}||Ünitenin kalıpları
-sec|Dede neden gözlüğünü çıkardı? (çıkarım)|Başka türlü görmeye başladı.|Gözlüğü kırıldı.;Uyuyacaktı.;Haritayı sattı.|imge
+sec|Dede neden gözlüğünü çıkardı? (çıkarım)|Başka türlü görmeye başladı.|Gözlüğü kırıldı.;Uyuyacaktı.;Haritayı satmaya karar verdi.|imge
 
 @@
 sec|{დაღლილობის მიუხედავად} ne demektir?|yorgunluğa karşın|yorgunluk yüzünden;yorulana kadar;yorgun değilse|engel

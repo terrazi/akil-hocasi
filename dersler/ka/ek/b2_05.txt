@@ -57,7 +57,7 @@ kon: პროფესორი: მაშინ ორი კილო მო�
 kon: გამყიდველი: ვაშლი თუ ლექსი? = Elma mı, şiir mi?
 [dene]
 sec|Kürsüde “Aziz dostlar!” nasıl denir?|{ძვირფასო მეგობარნო!}|{ძვირფასო მეგობარნი!};{ძვირფასი მეგობრების!};{ძვირფასო მეგობართა!}|{-ნო}
-sec|Satıcı profesörü neyle şaşırttı?|Aynı eski üslupla yanıt verdi.|Elmayı pahalı sattı.;Onu tanımadı.;Pazarı kapattı.|{რომელნი, ბატონო?}
+sec|Satıcı profesörü neyle şaşırttı?|Aynı eski üslupla yanıt verdi.|Elmayı ona çok pahalıya sattı.;Onu tanımadı.;Pazarı kapattı.|{რომელნი, ბატონო?}
 [test]
 esle|Bugünkü biçimi eskisiyle eşleştir.|{კაცები}={კაცნი};{კაცების}={კაცთა};{მეგობრებო}={მეგობარნო};{წითლები}={წითელნი}||İki çoğul
 sirala|“Bilimler Akademisi bu caddededir.”|{მეცნიერებათა აკადემია ამ ქუჩაზეა.}|{ქალაქში}|{-თა}
@@ -127,7 +127,7 @@ sec|Vişne lekesi ninenin nesini anlatıyor?|en sevdiği tarifi|okuma bilmediği
 [test]
 sirala|“Başlık kırmızı mürekkeple yazılı.”|{სათაური წითელი მელნით წერია.}|{ფანქრით}|{მელნით} mürekkeple
 dinle|{ხაზზე ხართ, გისმენთ!}|Hattasınız, sizi dinliyoruz!|Hat kesildi, bekleyin!;Beni dinleyin!;Çizgiyi çizin!|yayın dili
-sec|Manana neden önce mürekkep dedi?|Eskiden başlıklar kırmızı yazılırdı.|Vişneyi sevmez.;Kitabı görmüştü.;Dinleyici öyle dedi.|kırmızı başlık
+sec|Manana neden önce mürekkep dedi?|Eskiden başlıklar kırmızı yazılırdı.|Vişneyi sevmez.;Kitabı görmüştü.;Yarışmadaki dinleyici öyle fısıldadı.|kırmızı başlık
 
 @ 5
 tablo: Tarihi canlandır|Geçmiş;Canlı şimdiki|{წერდნენ};{წერენ}|{გამოვიდა};{გამოდის}|{დაიწყო};{იწყება}|{მოვიდა};{მოდის}
@@ -159,7 +159,7 @@ sec|{საათი ჩერდება} ne anlatır?|Değişmeyen bir an|Saa
 [test]
 sirala|“Evde kahve kokusu var.”|{სახლში ყავის სუნი დგას.}|{ჩაის}|{სუნი დგას}
 esle|Geçmişi canlı şimdikiyle eşleştir.|{წერდნენ}={წერენ};{გამოვიდა}={გამოდის};{დაიწყო}={იწყება};{მოვიდა}={მოდის}||Tarihsel şimdi
-sec|{თონე} nedir?|ekmek pişirilen tandır|buğday tarlası;ekmek poşeti;değirmen taşı|ateş ve ekmek
+sec|{თონე} nedir?|ekmek pişirilen tandır|buğday tarlası;ekmek poşeti;un öğüten değirmen taşı|ateş ve ekmek
 
 @ 6
 tablo: Kalıp ve Merçule|Türün kalıbı;Merçuleʼnin eki|mucizeler;yol, iklim, ekmek|kusursuz kişi;yorulan insan|gökyüzü;kaya, toprak, su
@@ -185,7 +185,7 @@ orn: კიდევ ერთი კაცი დაგვჭირდება
 orn: მას სასწაულის სჯერა. = Mucizeye inanıyor.
 kultur: Yazıcıları en iyi yine kendi notları tanıtır. Yoane Zosime onuncu yüzyılda Filistinʼde ve Sina Dağıʼnda çalışmış bir Gürcü keşişiydi: Kitap çoğaltır, eskiyenleri yeniden ciltlerdi. Yaşamı üstüne bilinenlerin çoğu, ciltlediği kitaplara düştüğü bu küçük notlardan gelir.
 [dene]
-sec|Keşişin yöntemi neye dayanıyor?|her gün küçük bir adıma|büyük paraya;çok işçiye;mucizeye|{ერთი დღეს, ერთი ხვალ}
+sec|Keşişin yöntemi neye dayanıyor?|her gün küçük bir adıma|büyük paraya;çok sayıda işçiye;mucizeye|{ერთი დღეს, ერთი ხვალ}
 sec|Yoane Zosimeʼyi nereden tanıyoruz?|kitaplara yazdığı notlardan|heykellerden;filmlerden;mektuplarına gelen yanıtlardan|kenar notu
 [test]
 sirala|“Bize bir kişi daha gerekecek.”|{კიდევ ერთი კაცი დაგვჭირდება.}|{კაცები}|{კიდევ ერთი}
@@ -222,7 +222,7 @@ orn: ეს ინფორმაცია სანდოა. = Bu bilgi güven
 anlat: Konuşma görevi: Evinde üç “eser” seç. Her birine bir yüzyıl, bir kişi, bir sır ver. Beş rehber cümlesini de kullan, iki dakika konuş.
 [dene]
 sec|Duvardaki çizgiler neyin kroniği?|çocukların boyunun|evin fiyatının;depremlerin;konukların|büyüme
-sec|Dayı neden “kaynak güvenilir değil” dedi?|Ağladığı söylenince utandı.|Bilet pahalıydı.;Çizgi silinmişti.;Kronik kayıptı.|şaka
+sec|Dayı neden “kaynak güvenilir değil” dedi?|Ağladığı söylenince utandı.|Tiyatro bileti çok pahalıydı.;Çizgi silinmişti.;Kronik kayıptı.|şaka
 dinle|{შეკითხვა ხომ არ გაქვთ?}|Sorunuz var mı acaba?|Yanıtınız yok mu?;Soru sormayın!;Sorunuzu unuttunuz mu?|{ხომ არ} kibar soru
 sirala|“Şu lekeye dikkat edin!”|{ყურადღება მიაქციეთ ამ ლაქას!}|{ლაქა}|{ყურადღება მიაქციეთ} + {-ს}
 yaz|“Koltuk” sözcüğünü Gürcüce yaz.|{სავარძელი}||{სა-ვარ-ძე-ლი}
@@ -262,7 +262,7 @@ soz: ეწერა = yazılıydı; yazmıştı
 soz: ვიღაცას = birinin, birine
 anlat: Yazma görevi: Aynı kitaba yüz yıl sonra sen ne yazardın? Bir satır yaz, sonra o satırı kimin okuyacağını altı cümlede düşle.
 [dene]
-sec|Görevli neden kendi kuralını bozdu?|Notlar onu da yalnız bırakmadı.|Kalemi denemek istedi.;Müdür istedi.;Kitap kendisinindi.|{მეც აქ ვარ}
+sec|Görevli neden kendi kuralını bozdu?|Notlar onu da yalnız bırakmadı.|Yeni kalemini denemek istedi.;Müdür istedi.;Kitap kendisinindi.|{მეც აქ ვარ}
 sec|“Eski müdürümüz” (artık değil) hangisidir?|{ჩვენი ყოფილი დირექტორი}|{ჩვენი ძველი დირექტორი};{ჩვენი გაცვეთილი დირექტორი};{ჩვენი უძველესი დირექტორი}|{ყოფილი}
 sirala|“O benim eski dostumdur.”|{ის ჩემი ძველი მეგობარია.}|{ყოფილი}|{ძველი}
 yaz|“Yasaktır” sözcüğünü Gürcüce yaz.|{აკრძალულია}||{აკრ-ძა-ლუ-ლი-ა}
@@ -275,7 +275,7 @@ sec|Boşluğa ne gelir? {ეს წიგნი ___ ეკუთვნოდა?
 yaz|“Geniş” sözcüğünü Gürcüce yaz.|{ფართო}||{ფარ-თო}
 sec|Eskimiş ayakkabı nasıldır?|{გაცვეთილი}|{ყოფილი};{თანამედროვე};{ველური}|yıpranmış
 esle|“Eski”yi eşleştir.|{ძველი}=yaşı çok;{ყოფილი}=görevi bitmiş;{გაცვეთილი}=yıpranmış;{უძველესი}=en eski||Dört eski
-sec|Kitabın kenarları neye dönüştü?|yüzyıllar süren bir konuşmaya|bir haritaya;bir tarife;bir faturaya|{მეც}
+sec|Kitabın kenarları neye dönüştü?|yüzyıllar süren bir konuşmaya|bir haritaya;unutulmuş bir yemek tarifine;bir faturaya|{მეც}
 
 @@
 sec|{ყურადღება მიაქციეთ ___!}|{ამ წარწერას}|{ეს წარწერა};{ამ წარწერამ};{ეს წარწერის}|{-ს}
