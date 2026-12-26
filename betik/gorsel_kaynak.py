@@ -1,5 +1,5 @@
 # Yardım sayfasının "Görsel kaynakları" bölümü: gorsel/kaynak/acik_kaynak.json → program/src/gorsel_kaynak.js (yalnız programda kullanılan resimler). python3 betik/gorsel_kaynak.py
-import json,re,collections
+import json,re,collections,html
 D='/home/claude/dil/'; K=json.load(open(D+'gorsel/kaynak/acik_kaynak.json')); T={}
 for l in('en','ka'):
     for m in json.load(open(D+f'program/veri/sozluk4_{l}.json'))['M']:
@@ -11,7 +11,10 @@ for a,k in sorted(K.items(),key=lambda x:T.get(x[0],'')):
     if k['kaynak'].startswith('Tux'): g='Tux Paint resim koleksiyonu (GPL 2 ya da kamu malı)'
     elif k['kaynak'].startswith('Art4Apps'): g='Art4Apps, art4apps.org (Creative Commons BY-SA 3.0; kare kesildi)'
     elif re.match(r'(?i)cc0|pdm|public|pd|cc.zero',l): g='Kamu malı ve CC0 fotoğraflar'
-    else: g='Wikimedia Commons (kare kesildi)'; s=f"{s}: {k.get('kisi') or 'adı belirtilmemiş'}, {l}"
+    else:
+        g='Open Images, flickr.com (CC BY 2.0; kare kesildi)' if 'flickr' in k['kaynak'] else 'Wikimedia Commons (Creative Commons; kare kesildi)'
+        ki=re.sub(r'\s+',' ',re.sub(r'<?[\w.+-]+@[\w.-]+>?|https?://\S+|www\.\S+','',html.unescape(k.get('kisi') or ''))).strip(' ,;()') or 'adı belirtilmemiş'
+        s=f"{s}: {ki}"+('' if 'flickr' in k['kaynak'] else f", {l}")
     G.setdefault(g,[]).append(s)
-J=[[g,('; ' if 'Wikimedia' in g else ', ').join(L)] for g,L in G.items()]
+J=[[g,('; ' if 'Wikimedia' in g or 'Open Images' in g else ', ').join(L)] for g,L in G.items()]
 open(D+'program/src/gorsel_kaynak.js','w').write('/* betik/gorsel_kaynak.py üretir */\nconst GORSEL_KAYNAK = '+json.dumps(J,ensure_ascii=False)+';\n'); print(say,'resim',[(g,len(L)) for g,L in G.items()])

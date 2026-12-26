@@ -9,7 +9,7 @@ function Yardim(kok, o) {
     ['simge/sozluk', 'Sözlük', ['Her dilin sözlüğü ayrıdır ve iki yönde açılır: Türkçeden o dile, o dilden Türkçeye.', 'Gürcüce sözcüğü Latin harfleriyle de arayabilirsin: “gamarcoba” yazınca <span lang="ka">გამარჯობა</span> çıkar.']],
     ['simge/kisiler', 'Birden çok kişi', ['Herkes kendi adı ve resmiyle girer; ilerlemeler birbirine karışmaz.', 'Kişi değiştirmek için sağ üstteki resme dokun. <b>Büyük yazı</b> da kişinin ayarlarındadır.']],
     ['simge/yedekal', 'Yedek ve başka cihaza geçiş', ['Program internet kullanmaz; kayıtlar yalnız bu cihazda durur.', 'Sağ üstteki resme, sonra <b>İlerleme ve yedek</b> düğmesine dokun. “Yedek al” bir dosya verir; o dosyayı başka cihazda “Yedekten yükle” ile açınca kaldığın yerden sürersin.', 'Programı silersen kayıtlar da silinir. Silmeden önce yedek al.']],
-    ['simge/fotograf', 'Görsel kaynakları', ['Aşağıdaki fotoğraflar serbest kullanımlı arşivlerden alındı.'].concat(GORSEL_KAYNAK.map(function (x) { return '<b>' + kac(x[0]) + ':</b> ' + kac(x[1]) + '.'; }))]
+    ['simge/fotograf', 'Görsel kaynakları', ['Aşağıdaki fotoğraflar serbest kullanımlı arşivlerden alındı. Creative Commons lisanslarının metni: creativecommons.org/licenses'].concat(GORSEL_KAYNAK.map(function (x) { return '<b>' + kac(x[0]) + ':</b> ' + kac(x[1]) + '.'; }))]
   ];
   const g = h('div', { class: 'yrd' }, kok);
   B.forEach(function (b, i) { const d = h('details', i ? {} : { open: '' }, g), s = h('summary', {}, d); o.resim(s, b[0]); h('b', {}, s, b[1]); const u = h('ul', {}, d); b[2].forEach(function (t) { h('li', {}, u).innerHTML = t; }); d.addEventListener('toggle', function () { if (d.open) Array.prototype.forEach.call(g.children, function (x) { if (x !== d) x.open = false; }); }); });
