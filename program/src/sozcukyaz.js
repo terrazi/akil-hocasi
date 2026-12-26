@@ -23,7 +23,7 @@ function SozcukYaz(kok, V) {
     birak(); kok.textContent = '';
     h('h1', {}, kok, 'Sözcük Yaz'); h('p', {}, kok, 'Silik harflerin üzerinden parmağınla geç. Kırmızı noktadan başla, akan okların yönüne git. Süre ilk dokunuşunla başlar.');
     const d = h('div', { class: 'duzey' }, kok);
-    Object.keys(DUZEY).forEach(function (k) { const b = h('button', { 'data-d': k }, d); h('b', {}, b, DUZEY[k].ad); h('span', {}, b, DUZEY[k].acik); b.onclick = function () { dz = k; basla(); }; });
+    Object.keys(DUZEY).forEach(function (k) { const b = h('button', { 'data-d': k }, d); dereceSimge(b, DUZEY[k].ad); h('b', {}, b, DUZEY[k].ad); h('span', {}, b, DUZEY[k].acik); b.onclick = function () { dz = k; basla(); }; });
     const s = h('button', { 'aria-pressed': sureli, 'data-is': 'sure' }, h('div', { class: 'satir' }, kok), ''); const yaz = function () { simgeli(s, 'sure', sureli ? 'Süre: açık' : 'Süre: kapalı'); s.setAttribute('aria-pressed', sureli); }; yaz();
     s.onclick = function () { sureli = !sureli; yaz(); };
   }

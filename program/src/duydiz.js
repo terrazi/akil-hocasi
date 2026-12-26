@@ -22,7 +22,7 @@ function DuyDiz(kok, V) {
 
   function giris() {
     birak(); kok.textContent = ''; h('h1', {}, kok, 'Duy ve Diz'); h('p', {}, kok, 'Resme bak, sözcüğü dinle. Harfleri kutucuklara sürükleyip bırakarak yaz. Harfe dokunman da yeter.');
-    const d = h('div', { class: 'duzey' }, kok); DER.forEach(function (x, i) { const b = h('button', { 'data-d': i }, d); h('i', {}, b, i + 1); h('b', {}, b, x.ad); if (kayit[i] != null) h('em', { class: 'yildiz', 'aria-label': 'en iyi ' + kayit[i] + ' yıldız', style: 'font-style:normal' }, b, '★ ' + kayit[i] + '/15'); h('span', {}, b, x.acik); b.onclick = function () { der = i; basla(); }; });
+    const d = h('div', { class: 'duzey' }, kok); DER.forEach(function (x, i) { const b = h('button', { 'data-d': i }, d); dereceSimge(b, x.ad); h('b', {}, b, x.ad); if (kayit[i] != null) h('em', { class: 'yildiz', 'aria-label': 'en iyi ' + kayit[i] + ' yıldız', style: 'font-style:normal' }, b, '★ ' + kayit[i] + '/15'); h('span', {}, b, x.acik); b.onclick = function () { der = i; basla(); }; });
   }
   function basla(s) { liste = s || kar(uygun(DER[der])).slice(0, 5); sira = 0; sonuc = []; tur(); }
 

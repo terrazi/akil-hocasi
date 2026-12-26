@@ -24,7 +24,7 @@ function CumleDiz(kok, V) {
   function giris() {
     birak(); kok.textContent = ''; h('h1', {}, kok, 'Cümle Diz'); h('p', {}, kok, ka ? 'Cümleyi dinle. Karışık sözcükleri duyduğun sırayla yan yana diz.' : 'Karışık sözcükleri doğru sırayla yan yana dizip cümleyi kur.');
     if (DZ.length > 1) { const s = h('div', { class: 'dzsec', role: 'group', 'aria-label': 'Cümlelerin düzeyi' }, kok); DZ.forEach(function (k) { const b = h('button', { 'data-dz': k, 'aria-pressed': String(k === dz) }, s, k.toUpperCase()); b.onclick = function () { dz = kayit.dz = k; Depo.yaz(ANA, kayit); giris(); }; }); }
-    const d = h('div', { class: 'duzey' }, kok); DER.forEach(function (x, i) { const b = h('button', { 'data-d': i }, d); h('i', {}, b, i + 1); h('b', {}, b, x.ad); const p = enIyi(i); if (p != null) h('em', { 'aria-label': 'en iyi ' + p + ' puan' }, b, p + ' / ' + TUR * TAM); h('span', {}, b, x.acik); b.onclick = function () { der = i; basla(); }; });
+    const d = h('div', { class: 'duzey' }, kok); DER.forEach(function (x, i) { const b = h('button', { 'data-d': i }, d); dereceSimge(b, x.ad); h('b', {}, b, x.ad); const p = enIyi(i); if (p != null) h('em', { 'aria-label': 'en iyi ' + p + ' puan' }, b, p + ' / ' + TUR * TAM); h('span', {}, b, x.acik); b.onclick = function () { der = i; basla(); }; });
     if (kayit.toplam) h('p', { class: 'toplam' }, kok, 'Bu oyunda topladığın puan: ' + kayit.toplam);
   }
   function basla(s) { liste = s || kar(uygun(DER[der])).slice(0, TUR); sira = 0; sonuc = []; tur(); }

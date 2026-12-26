@@ -72,8 +72,8 @@ function Uygulama(kok) {
     const c = h('div', { class: 'konular', role: 'group', 'aria-label': etiket }, ust), B = L.map(function (x) { const b = dugme(c, '', is + '-' + (x[0] || 'hepsi'), function () { koy(x[0]); goster(); }); img(b, x[2], x[2].indexOf('foto') === 0 ? 'ft' : null).loading = 'eager'; h('span', {}, b, x[1]); return b; });
     const goster = function () { L.forEach(function (x, i) { const v = al() === x[0]; B[i].setAttribute('aria-pressed', String(v)); if (v) requestAnimationFrame(function () { c.scrollLeft = B[i].offsetLeft - (c.clientWidth - B[i].offsetWidth) / 2; }); }); }; goster(); return c;
   };
-  const KONU_S = { ev: 'simge/ev', se: 'simge/dukkan', yi: 'simge/yemek', gi: 'simge/etiket', ok: 'simge/mezuniyet', is: 'simge/evrakcanta', ul: 'simge/araba', vu: 'simge/ilkyardim', 'do': 'simge/agac', dz: 'simge/gemi', mv: 'simge/gunes', hv: 'foto/1f431', sa: 'simge/maske', mu: 'simge/muzik', sp: 'simge/futbol', ku: 'simge/konfeti', 'x-': 'simge/kisiler', ma: 'simge/tac', uz: 'simge/roket' };
-  const ALAN_S = { 'Dil Bilgisi': 'yapboz', 'Konuşma': 'diyalog', 'Çeviri': 'ceviri', 'Sözcük': 'sozluk', 'Okuma': 'kitap', 'Edebiyat': 'atasozu', 'Yazma': 'yaz', 'Dinleme': 'kulaklik', 'Kültür': 'dunya', 'Harf ve Ses': 'alfabe' };
+  const KONU_S = { ev: 'simge/ev', se: 'simge/dukkan', yi: 'simge/yemek', gi: 'simge/aski', ok: 'simge/mezuniyet', is: 'simge/evrakcanta', ul: 'simge/araba', vu: 'simge/ilkyardim', 'do': 'simge/agac', dz: 'simge/gemi', mv: 'simge/gunes', hv: 'simge/pati', sa: 'simge/maske', mu: 'simge/muzik', sp: 'simge/futbol', ku: 'simge/konfeti', 'x-': 'simge/kisiler', ma: 'simge/tac', uz: 'simge/roket' };
+  const ALAN_S = { 'Dil Bilgisi': 'yapboz', 'Konuşma': 'diyalog', 'Çeviri': 'ceviri', 'Sözcük': 'sozluk', 'Okuma': 'kitap', 'Edebiyat': 'tuykalem', 'Yazma': 'yaz', 'Dinleme': 'kulaklik', 'Kültür': 'dunya', 'Harf ve Ses': 'alfabe' };
   const cubuk = function (ust, a, b) { const c = h('div', { class: 'cubuk', role: 'img', 'aria-label': b + ' adımın ' + a + ' tanesi bitti' }, ust); h('i', {}, c).style.transform = 'scaleX(' + (b ? a / b : 0) + ')'; return c; };
 
   /* ---- profiller ---- */
@@ -214,9 +214,10 @@ function Uygulama(kok) {
   async function okumalar(D, dil, n) {
     const B = await Kaynak.veri('oku_' + dil); if (n !== no) return; const k = cerceve('Oku ve dinle', true, dil), P = Depo.al('oku_' + dil) || {}, f = okuSuz[dil] = okuSuz[dil] || { kat: '', dz: '' }, a = h('div', { class: 'suz' }, k);
     const cip = function (ad, L, al, koy) { const g = h('div', { class: 'cip', role: 'group', 'aria-label': ad }, a), E = L.map(function (x) { const b = dugme(g, '', ad + '-' + x[0], function () { koy(x[0]); ciz_(); }); b.textContent = x[1]; b.dataset.s = x[0]; return b; }); return function () { E.forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.s === al())); }); }; };
-    const c1 = cip('tür', [['', 'Hepsi']].concat(Object.keys(KAT).filter(function (x) { return B.some(function (y) { return y[1] === x; }); }).map(function (x) { return [x, KAT[x]]; })), function () { return f.kat; }, function (v) { f.kat = v; }), c2 = cip('düzey', [['', 'Bütün düzeyler']].concat(DZ.map(function (d) { return [d, d.toUpperCase()]; })), function () { return f.dz; }, function (v) { f.dz = v; });
+    const TS = { f: 'maske', o: 'kitapsayfa', e: 'tuykalem', k: 'dunya' }; serit(k, 'tür', 'Tür', [['', 'Hepsi', 'simge/oku']].concat(Object.keys(KAT).filter(function (x) { return B.some(function (y) { return y[1] === x; }); }).map(function (x) { return [x, KAT[x], 'simge/' + TS[x]]; })), function () { return f.kat; }, function (v) { f.kat = v; ciz_(); });
+    const c2 = cip('düzey', [['', 'Bütün düzeyler']].concat(DZ.map(function (d) { return [d, d.toUpperCase()]; })), function () { return f.dz; }, function (v) { f.dz = v; });
     const s_ = h('p', { class: 'ack' }, k), g = h('div', { class: 'sahneler' }, k);
-    function ciz_() { c1(); c2(); const L = okuSec(B, f); s_.textContent = L.length + ' metin' + (say(P) ? ', ' + L.filter(function (x) { return P[x[0]]; }).length + ' tanesini okudun' : ''); g.textContent = '';
+    function ciz_() { c2(); const L = okuSec(B, f); s_.textContent = L.length + ' metin' + (say(P) ? ', ' + L.filter(function (x) { return P[x[0]]; }).length + ' tanesini okudun' : ''); g.textContent = '';
       L.forEach(function (x) { const p = P[x[0]], b = dugme(g, 'sahnek' + (p ? ' ok' : ''), 'oku-' + x[0], function () { git([dil, 'oku', x[0]]); }); h('img', { src: Kaynak.resim(x[5]), alt: '', loading: 'lazy', draggable: 'false', class: 'sig' }, b); const s = h('span', {}, b); metin(h('b', {}, s), x[3], dil); if (x[4]) h('span', {}, s, x[4]); h('small', {}, s, x[2].toUpperCase() + ' · ' + KAT[x[1]].replace(/lar$|ler$/, '') + ' · ' + x[6] + ' cümle' + (p ? ' · okudun' + (p[1] ? ' ' + p[0] + '/' + p[1] : '') : '')); }); }
     ciz_();
   }
@@ -300,11 +301,11 @@ function Uygulama(kok) {
     { is: 'atasozu', r: 'simge/atasozu', ad: 'Atasözünü Tamamla', ack: 'Eksik sözcüğü bul, atasözünü öğren.', dil: 'ka en', veri: 'oyunek', f: function (y, S) { return Atasozu(y, { dil: V.dil, ek: S }); } },
     { is: 'dikte', r: 'simge/dikte', ad: 'Dikte', ack: 'Cümleyi dinle, duyduğunu harf harf yaz.', dil: 'ka en', veri: 'cumle', f: function (y, S) { return Dikte(y, { dil: V.dil, cumle: S }); } },
     { is: 'tekerleme', r: 'simge/tekerleme', ad: 'Tekerleme', ack: 'Giderek hızlanan tekerlemede eksik sözcüğü yakala.', dil: 'ka en', veri: 'oyunek', f: function (y, S) { return Tekerleme(y, { dil: V.dil, ek: S }); } },
-    { is: 'konusma', r: 'simge/diyalog', ad: 'Konuşmayı Tamamla', ack: 'Söylenene en uygun yanıtı seç.', dil: 'ka en', veri: 'oyunek', f: function (y, S) { return KonusmaTamamla(y, { dil: V.dil, ek: S }); } },
-    { is: 'yanlis', r: 'simge/yanlis', ad: 'Yanlışı Bul', ack: 'Sık yapılan yanlışları yakala, doğrusunu öğren.', dil: 'ka en', veri: 'yanlis', f: function (y, S) { return YanlisiBul(y, { dil: V.dil, yanlis: S }); } },
-    { is: 'fiil', r: 'simge/tekrar', ad: 'Fiil Çekimi', ack: 'Kişiye ve zamana uyan biçimi bul.', dil: 'ka', veri: 'oyunek', f: function (y, S) { return FiilOyunu(y, { dil: V.dil, ek: S }); } },
-    { is: 'fiil', r: 'simge/tekrar', ad: 'Düzensiz Fiiller', ack: 'go – went – gone: istenen biçimi bul.', dil: 'en', veri: 'oyunek', f: function (y, S) { return FiilOyunu(y, { dil: V.dil, ek: S }); } },
-    { is: 'sozcukyaz', r: 'simge/izliyaz', ad: 'Sözcük Yaz', ack: 'Harflerin üzerinden geçerek sözcüğü süre bitmeden yaz.', dil: 'ka', f: function (y) { return SozcukYaz(y, { dil: V.dil, harf: V.harf, sozcuk: V.oyun, harfSes: V.harfSes, sozSes: V.sozSes }); } }
+    { is: 'konusma', r: 'simge/sozbalonu', ad: 'Konuşmayı Tamamla', ack: 'Söylenene en uygun yanıtı seç.', dil: 'ka en', veri: 'oyunek', f: function (y, S) { return KonusmaTamamla(y, { dil: V.dil, ek: S }); } },
+    { is: 'yanlis', r: 'simge/durbun', ad: 'Yanlışı Bul', ack: 'Sık yapılan yanlışları yakala, doğrusunu öğren.', dil: 'ka en', veri: 'yanlis', f: function (y, S) { return YanlisiBul(y, { dil: V.dil, yanlis: S }); } },
+    { is: 'fiil', r: 'simge/kosu', ad: 'Fiil Çekimi', ack: 'Kişiye ve zamana uyan biçimi bul.', dil: 'ka', veri: 'oyunek', f: function (y, S) { return FiilOyunu(y, { dil: V.dil, ek: S }); } },
+    { is: 'fiil', r: 'simge/beyin', ad: 'Düzensiz Fiiller', ack: 'go – went – gone: istenen biçimi bul.', dil: 'en', veri: 'oyunek', f: function (y, S) { return FiilOyunu(y, { dil: V.dil, ek: S }); } },
+    { is: 'sozcukyaz', r: 'simge/tuykalem', ad: 'Sözcük Yaz', ack: 'Harflerin üzerinden geçerek sözcüğü süre bitmeden yaz.', dil: 'ka', f: function (y) { return SozcukYaz(y, { dil: V.dil, harf: V.harf, sozcuk: V.oyun, harfSes: V.harfSes, sozSes: V.sozSes }); } }
   ];
   function oyunlar(D, dil) {
     const k = cerceve('Oyunlar', true, dil), g = h('div', { class: 'oyunlar' }, k); OYUN.filter(function (o) { return o.dil.indexOf(dil) >= 0; }).forEach(function (o) { const b = dugme(g, 'oyunk', 'oyun-' + o.is, function () { git([dil, 'oyun', o.is]); }); img(b, o.r); const s = h('span', {}, b); h('b', {}, s, o.ad); h('small', {}, s, o.ack); });
