@@ -33,7 +33,7 @@ def liste():
 def al():
     A=aday(); E=json.load(open(D+'sozluk/eksik.json')); KP=D+'gorsel/kaynak/acik_kaynak.json'; K=json.load(open(KP)); B=[]; yok=[]
     for t,n,kr in secim():
-        ad='c-'+kisa(t); y=next((p for p in(f'/home/claude/oi/buyuk/cikti/buyuk/{ad}.jpg',F+f'd/cikti/buyuk/{ad}.jpg') if os.path.exists(p)),'')
+        ad='c-'+kisa(t); y=next((p for p in((F+f'd/cikti/buyuk/{ad}.jpg',) if n[0] in 'oh' else (f'/home/claude/oi/buyuk/cikti/buyuk/{ad}.jpg',)) if os.path.exists(p)),'')
         if not y: yok.append(t); continue
         a=bul(A,t,n); im=ImageOps.exif_transpose(Image.open(y)).convert('RGB'); m=min(im.size); fx,fy=im.width-m,im.height-m
         if kr!='t': x={'s':0,'r':fx}.get(kr,fx//2); q={'u':0,'a':fy}.get(kr,fy//2); im=im.crop((x,q,x+m,q+m))
