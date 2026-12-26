@@ -7,13 +7,14 @@ import sys,os,re,json,glob,subprocess
 from PIL import Image,ImageOps
 D='/home/claude/dil/'; F='/home/claude/oi/foto/'; tr=str.maketrans('çğıöşüâîû','cgiosuaiu'); kisa=lambda a: re.sub('[^a-z0-9]','',a.lower().translate(tr))
 def bul(A,t,n):
-    """n: '3' Commons, 'o3' Open Images, 'h3' Megalith/PD12M, 'p3' Pexels/Pixabay"""
+    """n: '3' Commons, 'o3' Open Images, 'h3' Megalith/PD12M, 'y3' ikinci tur Commons, 'p3' Pexels/Pixabay"""
     if n[0] in 'oph':
         for y in glob.glob(F+({'o':'d/cikti/oi_aday.json','h':'d/cikti/hf_aday.json','p':'d/cikti/px_aday_*.json'}[n[0]])):
             for v in json.load(open(y)):
                 if v['tr']==t: return [a for a in v['L'] if a['n']==int(n[1:])][0]
+    if n[0]=='y': return [a for a in aday(638,9999)[t]['L'] if a['n']==int(n[1:])][0]   # y3: ikinci tur Commons araması (konu.txt 638 ve sonrası)
     return [a for a in A[t]['L'] if a['n']==int(n)][0]
-def aday(): return {v['tr']:v for y in sorted(glob.glob(F+'d/cikti/aday_*.json')) for v in json.load(open(y))}
+def aday(b=0,s=638): return {v['tr']:v for y in sorted(glob.glob(F+'d/cikti/aday_*.json')) for v in json.load(open(y)) if b<=v['i']<s}
 BAG={}   # 4. sütun: yalnız bu sözcüklere bağla (Türkçesi aynı, kendisi başka nesne olanlar için)
 def secim():
     S=[]

@@ -5,7 +5,7 @@ from PIL import Image
 C='/home/claude/oi/foto/d/cikti/'; S={l.split('|')[0] for l in open('/home/claude/dil/gorsel/foto_secim.txt',encoding='utf8') if '|' in l}; k=sys.argv[1]; b=int(sys.argv[2]) if len(sys.argv)>2 else 0
 A=json.load(open(C+k+'_aday.json')) if k!='aday' else [v for y in sorted(glob.glob(C+'aday_*.json')) for v in json.load(open(y))]; on={'oi':'tabloo_','hf':'tabloh_','aday':'tablo_'}[k]; R=[]
 for v in A:
-    if v['tr'] in S or not v['L'] or v['i']<b: continue
+    if v['tr'] in S or not v['L'] or v['i']<b or (k=='aday' and b==0 and v['i']>=638): continue
     n=v['i']//12*12; y=C+f'{on}{n:03d}.jpg'
     if os.path.exists(y): R.append((v['i'],v['tr'],y,v['i']-n))
 for f in glob.glob('/tmp/kar/kalan_*.jpg'): os.remove(f)
