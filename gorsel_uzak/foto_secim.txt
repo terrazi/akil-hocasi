@@ -255,7 +255,6 @@ fısıldamak|7|o|en:whisper
 çekirdek|h1
 börek|h2
 süt ürünleri|h0
-atlet|h9
 çatı|h8
 soy ağacı|h2
 kare|h9|o|en:square,ka:კვადრატი
@@ -272,27 +271,25 @@ sınıf arkadaşı|h3
 iş arkadaşı|h3
 şövalye|h4
 süper kahraman|h0
-gururlu|h4
 aç|h6|o|en:hungry,ka:მშიერი
 endişeli|h2
 komik|h0
-horlamak|h3
 fırçalamak|h1
 konuşmak|h4
 şarkı söylemek|h0
-atlamak|h4|o|en:leap,ka:გადახტომა
+atlamak|2|o|en:leap,ka:გადახტომა
 zıplamak|h0
 sekmek|h5
 çekmek|h1|o|en:pull
 taşımak|h9|o|en:carry
 vermek|h1
-yakalamak|h4
-havaya atmak|h9
+yakalamak|h4|r
+havaya atmak|9|o
 karıştırmak|h7|o|en:mix,en:stir
 doldurmak|h0
 kırmak|h7
 doğramak|h2
-yoğurmak|h7
+yoğurmak|1|o
 kızartmak|h3|o|en:fry
 sıkmak|h9|o|ka:დაწურვა
 kahvaltı etmek|h7
@@ -333,7 +330,7 @@ incelemek|h3|o|ka:შესწავლა
 büyümek|h4|o|en:grow,ka:ზრდა
 evlenmek|h5
 taşınmak|h4|o|en:move house
-emekli olmak|h3
+emekli olmak|h3|r
 yalvarmak|h3
 üfleyip söndürmek|h4
 tekme atmak|h2
@@ -345,14 +342,14 @@ kuyruğa girmek|h5
 toplamak|h3|o|en:gather,en:collect,ka:მოგროვება,ka:შეგროვება
 biçmek|h3|o|ka:გაკრეჭა
 kazmak|h7
-beslemek|h0
-yapıştırmak|h7
+beslemek|h0|s
+yapıştırmak|h7|s
 saymak|h0
 yakmak|h4
 formda kalmak|h8
 yoga|h0
 yoga yapmak|h0
-havlamak|h3
+havlamak|h3|r
 kükremek|h9
 mırlamak|h4
 ötmek|h2|o|ka:ყივილი
@@ -378,7 +375,7 @@ yukarı bakmak|h8
 fişe takmak|h9
 elektrik|h3
 uzun|h2|o|en:long,ka:გრძელი
-kısa|h3|o|en:short,ka:მოკლე
+kısa|h3|t|en:short,ka:მოკლე
 dolu|h2|o|en:full,ka:სავსე
 boş|h6|o|en:empty,ka:ცარიელი
 sıcak|h2
@@ -419,7 +416,7 @@ altında|h4
 yanında|h5
 arkasında|h5|o|en:behind
 önünde|h3
-arasında|h5|o|en:between,ka:შორის
+arasında|h5|t|en:between,ka:შორის
 aşağı|h1|o|en:down,ka:ქვევით
 boyunca|h6
 köşede|h3
@@ -436,7 +433,6 @@ sarkıt|h1
 köy|h6
 kasaba|h8
 avlu|h8
-hapishane|h6
 katedral|h8
 asansör|h4
 telefon kulübesi|h6
@@ -456,7 +452,7 @@ demiryolu|h1
 kulis|h6
 sahaf|h7
 maraton|h5
-kuş gözlemi|h3
+kuş gözlemi|h3|r
 temizlik etkinliği|h4
 trafik|h0
 dönel kavşak|h9
@@ -469,3 +465,61 @@ kır evi|h9
 apartman dairesi|h2
 konak|h9
 yol levhası|h1
+oturmak|8|o|en:sit,ka:ჩამოჯდომა
+ayakta durmak|8
+düşmek|0|o|en:fall,ka:დაცემა
+paten kaymak|3
+kesmek|1|o|en:cut,ka:გაჭრა,ka:დაჭრა
+soymak|0|o|en:peel
+haşlamak|2
+rendelemek|4
+bulaşık yıkamak|3
+onarmak|5|o|en:fix,en:mend,en:repair
+ütü yapmak|0
+satın almak|6|u
+satmak|3
+göndermek|4|o|en:send,ka:გაგზავნა
+omuz|o1
+yolcu|o7|o|en:passenger,ka:მგზავრი
+cam silici|o6
+komşu|o0
+erkek kardeş|o6
+kral|o5
+kraliçe|o5
+korkmuş|o0
+gururlu|o4
+uyanmak|o9
+esnemek|o3
+göz kırpmak|o2|o|en:wink
+tutmak|o2|o|en:hold,ka:ჭერა
+pişirmek|o2
+vurmak|o4|o|en:hit
+oynamak|o0
+çalışmak|o0
+barışmak|o2
+hayal etmek|o4
+giyip denemek|o3
+sipariş vermek|o0
+eğlenmek|o4
+korkutmak|o3
+çığlık atmak|o4|r
+şarj etmek|o0
+trene yetişmek|o1
+kaybolmak|o8|o|en:get lost
+otobüse binmek|o2
+inmek|o6|o|en:go down,ka:ჩამოსვლა,ka:ჩასვლა
+karşıya geçmek|o4
+sulamak|o2
+binmek|o9|o|en:ride
+kurtarmak|o2
+ısırmak|o9
+bölmek|o1
+büyük|o1|o|en:big,en:large,ka:დიდი
+küçük|o0
+geniş|o1
+sessiz|o5|o|en:quiet,en:silent,ka:ჩუმი
+mutsuz|o3
+dışarıda|o5|o|en:outside,ka:გარეთ
+karşısında|o2
+yukarı|o4
+dışarı|o0
