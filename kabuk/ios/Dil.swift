@@ -139,7 +139,12 @@ final class Ekran: UIViewController, WKScriptMessageHandler, WKNavigationDelegat
         web.allowsBackForwardNavigationGestures = true
         web.navigationDelegate = self
         view.addSubview(web)
-        ac()
+        // program çevrimdışıdır: ağa giden her istek (resim, ses, fetch, soket) WebKit'in içinde engellenir; kural derlenemezse sayfa yine açılır
+        let kural = #"[{"trigger":{"url-filter":"^https?:"},"action":{"type":"block"}},{"trigger":{"url-filter":"^wss?:"},"action":{"type":"block"}}]"#
+        WKContentRuleListStore.default().compileContentRuleList(forIdentifier: "cevrimdisi", encodedContentRuleList: kural) { [weak self] l, _ in
+            if let l = l { self?.web.configuration.userContentController.add(l) }
+            self?.ac()
+        }
         if !sesli {   // klasör Dosyalar'da görünsün diye bir not bırakılır; paket konup programa dönülünce ekran yeniden kurulur
             try? Data("ses.pak ve ses.dzn dosyalarını bu klasöre koyup programa dönün.\n".utf8).write(to: Dosyalar.belgeler.appendingPathComponent("Ses paketini buraya koyun.txt"))
             NotificationCenter.default.addObserver(self, selector: #selector(sesGeldiMi), name: UIApplication.didBecomeActiveNotification, object: nil)
