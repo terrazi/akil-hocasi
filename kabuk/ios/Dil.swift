@@ -157,9 +157,9 @@ final class Ekran: UIViewController, WKScriptMessageHandler, WKNavigationDelegat
     func webView(_ w: WKWebView, didFinish n: WKNavigation!) {   // yalnız sınama derlemesi: betiği çalıştırır, sonucu dosyaya yazar
         let o = ProcessInfo.processInfo.environment
         guard let b = o["DIL_BETIK"], let c = o["DIL_SONUC"], let j = try? String(contentsOfFile: b, encoding: .utf8) else { return }
-        w.callAsyncJavaScript(j, arguments: [:], in: nil, in: .page) { r in
-            var m = ""
-            switch r { case .success(let v): m = v as? String ?? "bos"; case .failure(let e): m = "HATA " + String(describing: e) }
+        // Swift'e özgü sarmalayıcı kullanılmaz: libswiftWebKit.dylib yalnız iOS 26'da var, eski sürümde program açılmaz
+        w.__callAsyncJavaScript(j, arguments: [:], inFrame: nil, in: .page) { v, e in
+            let m = v as? String ?? (e.map { "HATA " + String(describing: $0) } ?? "bos")
             try? Data(m.utf8).write(to: URL(fileURLWithPath: c), options: .atomic)
         }
     }
