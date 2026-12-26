@@ -26,16 +26,18 @@ for a in(1,2,3):
     if a==3: print(adb('shell','run-as',P,'rm','-rf','app_webview'))   # tarayıcı deposu silinir, kopya durur
     s=ac(); H+=yaz('Android '+api,s.calistir(betik(a,'android',Y))); cek(f'android{api}-{a}')
 if api=='29':   # eski tarayıcı: ekranlar gözle de bakılsın
-    for y,ad in(('["ka"]','ana'),('["ka","dersler","a1","01","1"]','ders'),('["ka","diyalog"]','diyalog'),('["en","kesfet","ev-mutfak"]','kesif'),('["yeni"]','yeni'),('["ka","sozluk","dt"]','sozluk')): s.calistir('UYG.git('+y+');await new Promise(r=>setTimeout(r,1500))'); cek(f'android{api}-{ad}')
+    for y,ad in(('["ka"]','ana'),('["ka","dersler","a1","01","1"]','ders'),('["ka","diyalog"]','diyalog'),('["en","kesfet","ev-mutfak"]','kesif'),('["yeni"]','yeni'),('["ka","sozluk","dt"]','sozluk')): s.calistir('UYG.git('+y+');await new Promise(r=>setTimeout(r,1500))'); cek(f'android{api}-{ad}'); ad=='diyalog' and print('::notice title=Android 29 ızgara::'+s.calistir('const g=document.querySelector(".sahneler"),c=getComputedStyle(g);return JSON.stringify({sutun:c.gridTemplateColumns,en:g.getBoundingClientRect().width,kart:g.firstElementChild.getBoundingClientRect().width,minvar:CSS.supports("width","min(1px,2px)"),not:CSS.supports("not (width:min(1px,2px))"),mq:matchMedia("(max-width:364px)").matches,sinif:document.documentElement.className})'))
 # yan çevirme: ekran yeniden kurulmamalı
 s.calistir('window.__iz=7;UYG.git(["en","kesfet","ev-mutfak"])'); adb('shell','settings','put','system','accelerometer_rotation','0'); adb('shell','settings','put','system','user_rotation','1'); time.sleep(4)
 r=s.calistir('return JSON.stringify({iz:window.__iz,en:innerWidth,boy:innerHeight,tasma:document.documentElement.scrollWidth-innerWidth})'); cek(f'android{api}-yan'); print('yan',r)
+for i in range(4):   # yan çevirme kapatıyor mu: art arda
+    adb('shell','settings','put','system','user_rotation',str(i%2)); time.sleep(2.5); print('çevir',i,adb('shell','pidof',P),flush=True)
 # geri tuşu: bir ekran geri gider, uygulama açık kalır
 p1=adb('shell','pidof',P); adb('shell','settings','put','system','user_rotation','0'); time.sleep(3); p2=adb('shell','pidof',P)
 try: s.calistir('return "1"')
 except Exception as e:   # bağlantı koptu: program mı kapandı, yalnız hata ayıklama bağlantısı mı?
-    print('bağlantı koptu',e,'süreç',p1,'→',p2,'\n',adb('logcat','-d','-b','crash')[-3000:],'\n',adb('logcat','-d','-t','250')[-9000:])
-    if p1!=p2 or P in adb('logcat','-d','-b','crash'): H+=yaz('Android '+api+' ek',dict(asama='yan-geri',tamam=[],hata=[f'yan çevirince program kapandı {p1} → {p2} '+adb('logcat','-d','-b','crash')[-1500:]]))
+    o_=olay(); print('bağlantı koptu',e,'süreç',p1,'→',p2,o_,flush=True)
+    if p1!=p2: H+=yaz('Android '+api+' ek',dict(asama='yan-geri',tamam=[],hata=[f'yan çevirince program kapandı {p1} → {p2} '+o_[:3000]]))
     else: print(f'::notice title=Android {api}::hata ayıklama bağlantısı koptu, program açık ({p2}); yeniden bağlanıldı')
     s=ac()
 o=s.calistir('return location.hash+"|"+document.title+"|"+document.querySelectorAll(".sahne6").length'); adb('shell','input','keyevent','4'); time.sleep(2); g=s.calistir('return location.hash+"|"+document.title+"|"+document.querySelectorAll(".sahne6").length')

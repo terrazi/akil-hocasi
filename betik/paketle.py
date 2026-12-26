@@ -178,7 +178,7 @@ def ESKI_CSS(s):   # güncellenmemiş Android'ler (2019 tarayıcısı): min/clam
             elif y!=v: (E if ad.strip()[:2]=='--' else O).append(ad+':'+y)
             O.append(d)
         dar=re.search(r'grid-template-columns:repeat\(auto-fi(?:ll|t),minmax\(min\(100%,(\d+)px\)',m[2])
-        dar='@supports not (width:min(1px,2px)){@media(max-width:%dpx){%s{grid-template-columns:1fr}}}'%(int(dar[1])+44,m[1]) if dar else ''   # dar ekranda kartlar sağdan taşmasın
+        dar='@media(max-width:%dpx){%s{grid-template-columns:minmax(0,1fr)}}'%(int(dar[1])+44,','.join('html.eski '+z.strip() for z in re.sub(r'/\*.*?\*/','',m[1],flags=re.S).split(','))) if dar else ''   # dar ekranda kartlar sağdan taşmasın
         return m[1]+'{'+';'.join(O)+'}'+dar+('@supports not (width:min(1px,2px)){'+m[1]+'{'+';'.join(E)+'}}' if E else '')
     return re.sub(r'([^{}]+)\{([^{}]*)\}',lambda m:m[0] if m[1].strip()[:10]=='@font-face' else kural(m),s)+'@supports not (aspect-ratio:1){.yuzler img{height:auto}}'
 def RESIMLE(U,X4):   # dersteki resimsiz sözcük satırına, sözlükte aynı anlamla resmi olan sözcüğün fotoğrafı (yer görüntülerinin küçüğü)

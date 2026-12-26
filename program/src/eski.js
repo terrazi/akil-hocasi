@@ -3,6 +3,7 @@
 (function () {
   function var_mi() { const k = document.createElement('div'); k.style.cssText = 'display:flex;flex-direction:column;row-gap:1px;position:absolute'; k.appendChild(document.createElement('i')); k.appendChild(document.createElement('i')); document.documentElement.appendChild(k); const v = k.scrollHeight === 1; k.remove(); return v; }
   if (!window.DIL_GAPSIZ && var_mi()) return;
+  document.documentElement.classList.add('eski');
   const px = function (v) { return parseFloat(v) || 0; }, son = function (k) { for (let n = k.nextSibling; n; n = n.nextSibling) if (n.nodeType === 1 || n.nodeType === 3 && n.nodeValue.trim()) return false; return true; };
   function kutu(e) {
     if (!e.__g) { const c = getComputedStyle(e); if (c.display.indexOf('flex') < 0) return; e.__g = [px(c.columnGap), px(c.rowGap), c.flexDirection.indexOf('column') === 0, c.flexWrap !== 'nowrap']; if (e.__g[0] || e.__g[1]) e.style.gap = '0px'; }
