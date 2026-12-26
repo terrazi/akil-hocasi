@@ -18,7 +18,7 @@ function Uygulama(kok) {
   function kaydet(dil, id, p) { const o = puanlar(dil); if (p > (o[id] || 0)) { o[id] = p; Depo.yaz('ders_' + dil, o); } }
   const dizin = function (dil) { return Kaynak.veri('dizin_' + dil); };
   const birimler = function (D, k) { const L = []; D[k].u.forEach(function (u, i) { L.push(u); const a = D[k].ara[(i + 1) / 5 - 1]; if ((i + 1) % 5 === 0 && a) L.push(a); }); if (D[k].bitirme) L.push(D[k].bitirme); return L; };   /* ünite ve sınavlar, sırasıyla */
-  function oran(D, dil, k) { const P = puanlar(dil); let t = 0, g = 0; birimler(D, k).forEach(function (u) { (u.d || []).forEach(function (d) { t++; if (P[k + '_' + u.n + '_' + d.no]) g++; }); t++; if (P[k + '_' + u.n]) g++; }); return [g, t]; }
+  function oran(D, dil, k, P_) { const P = P_ || puanlar(dil); let t = 0, g = 0; birimler(D, k).forEach(function (u) { (u.d || []).forEach(function (d) { t++; if (P[k + '_' + u.n + '_' + d.no]) g++; }); t++; if (P[k + '_' + u.n]) g++; }); return [g, t]; }
   /* sırası gelen ders ya da sınav: son çalışılan yerden sonraki ilk geçilmemiş adım */
   function siradaki(D, dil, sonra) {
     const P = puanlar(dil), L = []; DZ.forEach(function (k) { if (D[k]) birimler(D, k).forEach(function (u) { (u.d || []).forEach(function (d) { L.push({ k: k, u: u, d: d, id: k + '_' + u.n + '_' + d.no }); }); L.push({ k: k, u: u, d: null, id: k + '_' + u.n }); }); });
@@ -30,14 +30,15 @@ function Uygulama(kok) {
   /* ---- gezinme ---- */
   function git(y, sessiz) { yol = y.slice(); if (!sessiz) try { history.pushState({ y: yol }, ''); } catch (e) { } ciz(); }
   function geri() { if (acik && acik.geri && acik.geri()) return; git(ust(yol)); }
-  function ust(y) { if (y[1] === 'sozluk') return y.slice(0, y.length > 2 ? 2 : 1); if (y[1] === 'dersler' && y.length > 4) return y.slice(0, 4); if (y[1] === 'dersler' && y.length === 4) return y.slice(0, 3); if (y[1] === 'dersler' || y[1] === 'sinav') return y.length > 3 ? y.slice(0, 3) : y.slice(0, 1); return y.slice(0, -1); }
+  function ust(y) { if (y[0] === 'panel') return ['profiller']; if (y[1] === 'sozluk') return y.slice(0, y.length > 2 ? 2 : 1); if (y[1] === 'dersler' && y.length > 4) return y.slice(0, 4); if (y[1] === 'dersler' && y.length === 4) return y.slice(0, 3); if (y[1] === 'dersler' || y[1] === 'sinav') return y.length > 3 ? y.slice(0, 3) : y.slice(0, 1); return y.slice(0, -1); }
   window.addEventListener('popstate', function (e) { if (e.state && e.state.y) git(e.state.y, true); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && yol.length && !kok.querySelector('.drs')) geri(); });
   function temizle() { no++; if (acik && acik.kapat) acik.kapat(); acik = null; Ses.dur(); kok.textContent = ''; kok.className = 'uyg'; const p = Depo.profil(); document.documentElement.style.zoom = p && p.buyuk ? 1.15 : ''; }
   async function ciz() {
-    temizle(); const n = no, p = Depo.profil(); if (!p && yol[0] !== 'yeni') { profiller(); return; }
+    temizle(); const n = no, p = Depo.profil(); if (!p && yol[0] !== 'yeni' && yol[0] !== 'panel') { profiller(); return; }
     if (yol[0] === 'yeni' || yol[0] === 'profil') { profilForm(yol[0] === 'profil' ? p : null); return; }
-    if (yol[0] === 'profiller') { profiller(); return; }
+    if (yol[0] !== 'panel') Panel.acik = false; Sure.dil(DILLER[yol[0]] ? yol[0] : null);
+    if (yol[0] === 'profiller') { profiller(); return; } if (yol[0] === 'panel') { panel(); return; }
     if (!yol.length) { diller(); return; }
     const dil = yol[0]; if (!DILLER[dil]) { git([], true); return; }
     let D; try { D = await hazirla(dil); } catch (e) { if (n === no) hata(e); return; } if (n !== no) return;
@@ -74,7 +75,10 @@ function Uygulama(kok) {
     const g = h('div', { class: 'kisiler' }, k); L.forEach(function (p) { const b = dugme(g, 'kisi', 'sec', function () { Depo.sec(p.id); git([]); }); img(b, p.resim); h('b', {}, b, p.ad); });
     const y = dugme(g, 'kisi yeni', 'yeni', function () { git(['yeni']); }); h('i', { 'aria-hidden': 'true' }, y, '+'); h('b', {}, y, L.length ? 'Yeni kişi' : 'Başla');
     if (Depo.profil()) { const s = h('p', { class: 'orta' }, k); dugme(s, 'duz', 'duzenle', function () { git(['profil']); }).textContent = Depo.profil().ad + ' için ayarlar'; }
+    const s = h('p', { class: 'orta' }, k); dugme(s, 'duz', 'panel', function () { git(['panel']); }).textContent = L.length ? 'İlerleme ve yedek' : 'Yedekten yükle';
   }
+  /* veli paneli */
+  function panel() { const k = cerceve('İlerleme ve yedek', true), d = {}; Object.keys(DILLER).forEach(function (x) { d[x] = { ad: DILLER[x].ad }; }); acik = Panel(h('div', {}, k), { diller: d, duzey: DUZEY, dizin: dizin, oran: oran, oyun: OYUN, resim: img, yuz: YUZ, kisi: yol[1] ? +yol[1] : null, sec: function (id) { yol = ['panel', String(id)]; try { history.replaceState({ y: yol }, ''); } catch (e) { } } }); }
   function profilForm(p) {
     const k = cerceve(p ? p.ad + ' için ayarlar' : 'Yeni kişi', p || Depo.profiller().length > 0); let r = p ? p.resim : YUZ[Math.floor(Math.random() * 6)], b = p ? !!p.buyuk : false;
     const f = h('form', { class: 'form' }, k); h('label', { for: 'pad' }, f, 'Adı'); const a = h('input', { id: 'pad', maxlength: 18, autocomplete: 'off', placeholder: 'Örneğin Ayşe', value: p ? p.ad : null }, f);

@@ -11,6 +11,10 @@ const Depo = (function () {
   return {
     al: function (k) { return P.secili == null ? oku('misafir_' + k) : oku(ad(P.secili, k)); },
     yaz: function (k, v) { return koy(P.secili == null ? 'misafir_' + k : ad(P.secili, k), v); },
+    /* seçili olmayan profilin kaydı (veli paneli, yedek) */
+    alP: function (id, k) { return oku(ad(id, k)); },
+    hepsi: function (id) { const o = {}, n = ad(id, '').length; anahtarlar(id).forEach(function (k) { const v = oku(k); if (v !== undefined) o[k.slice(n)] = v; }); return JSON.parse(JSON.stringify(o)); },
+    hepsiYaz: function (id, V) { anahtarlar(id).forEach(function (k) { koy(k, undefined); }); return Object.keys(V).every(function (k) { return koy(ad(id, k), V[k]); }); },
     genel: function (k, v) { return arguments.length > 1 ? koy('g_' + k, v) : oku('g_' + k); },
     profiller: function () { return P.liste.slice(); },
     profil: function () { return bul(P.secili) || null; },

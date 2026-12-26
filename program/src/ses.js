@@ -36,7 +36,7 @@ const Ses = (function () {
   }
   /* çalar; biter bitmez true, çalınamazsa false döner */
   async function cal(anahtar, b64, hiz) {
-    const no = ++sira; dur(); if (!b64) return false;
+    const no = ++sira; dur(); if (!b64) return false; if (typeof Sure !== 'undefined') Sure.dokun();
     if (hiz && hiz !== 1) { const y = await oynat(b64, hiz, no); if (y !== null) return y; }   /* hız değişince ses kalınlaşmasın: tarayıcının tını koruyan çaları */
     const a = baglam();
     if (a) try {
