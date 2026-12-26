@@ -8,7 +8,7 @@ def gereken():   # programın bütün sesleri: (karma, ses no) → mp3 yolu   (h
         k=C+(a+'/' if a else '')
         if os.path.isdir(k):
             for x in os.scandir(k):
-                if x.is_dir() and len(x.name)==2 and x.name!='ha':
+                if x.is_dir() and len(x.name)==2 and x.name not in('ha','tr'):   # tr: Türkçe anlatım klasörü
                     for f in os.scandir(x.path): G[(f.name[:-4],n)]=f.path
     return G
 def dizin():
