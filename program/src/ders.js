@@ -168,7 +168,7 @@ function Ders(kok, ders, V, S) {
     }); R.q = a.q; if (R.basla) setTimeout(function () { if (sira === i && R && R.q === a.q) R.basla(); }, 350);
   }
   function bitis() {
-    const n = ADIM.length - testBas, gecti = puan >= gecme; cerceve(1, ''); const s = h('div', { class: 'sonuc' + (gecti ? '' : ' kaldi') }, govde); bitisSimge(s, puan === n, gecti); h('div', { class: 'puan' }, s, puan + ' / ' + n); h('p', { class: 'soru' }, s, gecti ? (S.gectiYazi || 'Tebrikler, dersi geçtin!') : (puan >= gecme - 1 ? 'Az kaldı!' : 'Konuyu bir daha izleyip yeniden dene.') + ' Geçmek için ' + gecme + ' doğru gerekiyor.');
+    const n = ADIM.length - testBas, gecti = puan >= gecme; cerceve(1, ''); const s = h('div', { class: 'sonuc' + (gecti ? '' : ' kaldi') }, govde); const bs = bitisSimge(s, puan === n, gecti); if (gecti && S.rozet) { bs.textContent = ''; h('img', { src: S.rozet, alt: 'Düzey rozeti', class: 'brozet' }, bs); } h('div', { class: 'puan' }, s, puan + ' / ' + n); h('p', { class: 'soru' }, s, gecti ? (S.gectiYazi || 'Tebrikler, dersi geçtin!') : (puan >= gecme - 1 ? 'Az kaldı!' : 'Konuyu bir daha izleyip yeniden dene.') + ' Geçmek için ' + gecme + ' doğru gerekiyor.');
     if (gecti) { const bt = function () { temizle(); if (S.bitti) S.bitti(true, puan); }; altDugme('Bitir', 'bitir', bt, S.sonraki ? 'az' : 'ana'); if (S.sonraki) altDugme(S.sonraki.yazi || 'Sonraki ders', 'sonraki', function () { temizle(); S.sonraki.git(); }, 'ana'); } else { if (SP.length) altDugme('Konuyu izle', 'bastan', function () { git(0); }); altDugme('Testi yinele', 'yinele', function () { git(testBas); }, 'ana'); }
     if (S.sonuc) S.sonuc(gecti, puan);
   }

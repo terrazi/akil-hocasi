@@ -15,7 +15,7 @@ const OY = (function () {
   }
   /* yalnız resme bakılarak ayırt edilemeyen kişi yüzleri (avukat, müdür, sekreter…): sözlükte ve derste görünür, "resim → sözcük" sorusunda kullanılmaz */
   const BELIRSIZ = {}; [95, 99, 107, 109, 110, 113, 114, 115, 127, 132, 144, 149, 151, 157, 159, 160, 161, 162, 172, 173, 174, 175, 177, 178, 180, 184, 192, 193, 195, 196, 197, 200, 206, 209, 212, 222, 225, 258, 271, 276, 283].forEach(function (n) { BELIRSIZ[n] = 1; });
-  const net = function (r) { const m = r && /yuz-(\d+)\.webp$/.exec(r); return !!r && !(m && BELIRSIZ[+m[1]]); };
+  const net = function (r) { const m = r && /yuz-(\d+)\.webp$/.exec(r); return !!r && !(m && (+m[1] > 288 || BELIRSIZ[+m[1]])); };
   const DUZ = [['a1'], ['a1', 'a2'], ['a2', 'b1'], ['b1', 'b2'], ['c1', 'c2']];
   /* dereceye uygun havuz; o: { resim, ses, tek (harf oyunu: tek sözcük), en, cok (harf sayısı) }. Yeterince yoksa koşul gevşer */
   function havuz(L, dil, d, o) {
@@ -47,8 +47,8 @@ const OY = (function () {
     function sure(sn, bitti) { const n = K.no, t0 = performance.now(); K.cub.style.visibility = ''; cancelAnimationFrame(cer); (function kare() { if (n !== K.no) return; const k = Math.max(0, sn - (performance.now() - t0) / 1000), y = k / sn; K.dolu.style.transform = 'scaleX(' + y + ')'; K.cub.className = 'sure' + (y < .15 ? ' bitti' : y < .4 ? ' az' : ''); K.saat.textContent = Math.ceil(k) + ' sn'; if (k <= 0) bitti(); else cer = requestAnimationFrame(kare); })(); }
     /* R: [{ x: sözcük, p: puan, y: yazı|null }] */
     function bitir(R) {
-      const p = K.p, en = o.en(K.d, K), d = K.d, gecti = p >= en * .8, var_ = d < o.dereceler.length - 1; sil(); kay.p = kay.p || {}; if (p > (kay.p[enAd(d)] || 0)) kay.p[enAd(d)] = p; Depo.yaz(ANA, kay);
-      bitisSimge(kok, p >= en, p >= en * .5, 'roket'); h('h1', {}, kok, gecti ? 'Harika!' : p >= en * .5 ? 'Çok iyi!' : 'Güzel başlangıç!'); h('div', { class: 'buyukpuan' }, kok, p + ' puan'); h('p', {}, kok, o.dereceler[d].ad + ', en çok ' + en + ' puan alınabilirdi.' + (gecti && var_ ? ' Sıradaki dereceye hazırsın.' : !gecti ? ' ' + Math.ceil(en * .8) + ' puana ulaşınca sıradaki dereceyi dene.' : ''));
+      const p = K.p, en = o.en(K.d, K), d = K.d, gecti = p >= en * .8, var_ = d < o.dereceler.length - 1; sil(); kay.p = kay.p || {}; const once = kay.p[enAd(d)] || 0; if (p > (kay.p[enAd(d)] || 0)) kay.p[enAd(d)] = p; Depo.yaz(ANA, kay);
+      bitisSimge(kok, p >= en, p >= en * .5, 'roket', once > 0 && p > once); h('h1', {}, kok, gecti ? 'Harika!' : p >= en * .5 ? 'Çok iyi!' : 'Güzel başlangıç!'); h('div', { class: 'buyukpuan' }, kok, p + ' puan'); rekorYaz(kok, once, p); h('p', {}, kok, o.dereceler[d].ad + ', en çok ' + en + ' puan alınabilirdi.' + (gecti && var_ ? ' Sıradaki dereceye hazırsın.' : !gecti ? ' ' + Math.ceil(en * .8) + ' puana ulaşınca sıradaki dereceyi dene.' : ''));
       const a = h('div', { class: 'satir' }, kok), g = function (ad, is, f, ana) { h('button', { 'data-is': is, class: ana ? 'ana' : null }, a, ad).onclick = f; }; if (gecti && var_) g('Sıradaki derece: ' + o.dereceler[d + 1].ad, 'ustder', function () { basla(d + 1); }, true); g('Yeniden oyna', 'yeni', function () { basla(d); }, !(gecti && var_)); g('Derece seç', 'derece', giris);
       const u = h('ul', {}, kok); R.forEach(function (r) { const l = h('li', {}, u), x = r.x; if (Kaynak.ses(x.h)) { const b = simgeli(h('button', { class: 'kucuk', 'aria-label': x.s + ' dinle' }, l), 'ses'); b.onclick = function () { cal(x); }; } const m = h('span', {}, l); h('b', { lang: o.dil }, m, x.s); h('small', {}, m, x.t); if (x.r) h('img', { src: x.r, alt: '' }, l); h('em', { class: r.p ? null : 'yok' }, l, r.p ? '+' + r.p : r.y || '0'); }); window.scrollTo(0, 0);
     }
