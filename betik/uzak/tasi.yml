@@ -1,0 +1,30 @@
+name: Dil programı seslerini taşı
+# Kullanıcı onayı 26.12 18:30: üretilen şifreli sesler geçici dil-ses-gecici dalına konur, alınınca dal silinir. tasi.txt değişince çalışır: "<çalışma no> <parça> <parça> …"
+on:
+  push:
+    branches: [dil-programi]
+    paths: ['ders_ses/uzak/tasi.txt']
+permissions:
+  contents: write
+  actions: read
+concurrency: { group: dil-ses-tasi, cancel-in-progress: false }
+jobs:
+  tasi:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false, sparse-checkout-cone-mode: false, sparse-checkout: "/ders_ses/uzak/tasi.txt", filter: 'blob:none', path: depo }
+      - name: Taşı
+        env: { GH_TOKEN: '${{ github.token }}', DAL: dil-ses-gecici }
+        run: |
+          set -eo pipefail
+          read -r RUN PARCA < depo/ders_ses/uzak/tasi.txt
+          mkdir g; cd g; git init -q -b "$DAL"; git config user.name ses; git config user.email ses@users.noreply.github.com; git config core.compression 0; git config gc.auto 0; git config http.postBuffer 157286400
+          git remote add origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}"
+          if git fetch -q --depth 1 origin "$DAL" 2>/dev/null; then git reset -q --soft FETCH_HEAD; git reset -q; fi
+          for n in $PARCA; do
+            rm -rf ../a; gh run download "$RUN" -R "$GITHUB_REPOSITORY" -n "ses-$n" -D ../a || { echo "ses-$n yok"; continue; }
+            split -b 90m -d -a 2 "../a/ses_$n.bin" "ses_$n.bin."; cp "../a/ses_$n.key" .; (cd ../a; sha256sum "ses_$n.bin") > "ses_$n.ozet"
+            git add "ses_$n".*; git commit -qm "ses $n"; git push -q origin "HEAD:refs/heads/$DAL"; echo "ses-$n gönderildi $(du -h ../a/ses_$n.bin | cut -f1)"; rm -f "ses_$n".*; git update-index --assume-unchanged -- $(git ls-files "ses_$n.*") 
+          done
