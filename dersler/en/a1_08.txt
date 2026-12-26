@@ -9,8 +9,8 @@ soz: cook = yemek pişirmek
 soz: sing = şarkı söylemek
 soz: run = koşmak|foto/1f3c3
 soz: ride a bike = bisiklete binmek|foto/1f6b4
-soz: take photos = fotoğraf çekmek|foto/1f4f7
-soz: play the guitar = gitar çalmak|foto/1f3b8
+soz: take photos = fotoğraf çekmek|foto/g-fotografcilik
+soz: play the guitar = gitar çalmak|foto/g-gitarcalmak
 anlat: Sporlarda {play football}, çalgılarda {play the guitar} denir. Çalgılardan önce {the} gelir.
 orn: I play the piano. = Piyano çalarım.
 orn: We play basketball. = Basketbol oynarız.
@@ -20,7 +20,7 @@ dinle|{cook}|yemek pişirmek|koşmak;şarkı söylemek;resim çizmek|{Cook} yeme
 sec|Boşluğa ne gelir? {I play ___ guitar.}|{the}|{a};{an};{to}|Çalgılardan önce {the} gelir.
 [test]
 resim|foto/1f6b4|{ride a bike}|{take photos};{sing};{cook}|Bisiklete binmek {ride a bike} demektir.
-resim|foto/1f4f7|{take photos}|{draw};{swim};{ride a bike}|Fotoğraf çekmek {take photos} demektir.
+resim|foto/g-fotografcilik|{take photos}|{draw};{swim};{ride a bike}|Fotoğraf çekmek {take photos} demektir.
 dinle|{sing}|şarkı söylemek|yüzmek;dans etmek;koşmak|{Sing} şarkı söylemek demektir.
 sec|Hangisi doğrudur?|{I play tennis.}|{I play the tennis.};{I play a tennis.};{I tennis play.}|Sporlardan önce {the} gelmez.
 esle|Eşleştir.|{run}=koşmak;{dance}=dans etmek;{draw}=resim çizmek;{swim}=yüzmek||Dört hobi.
@@ -141,7 +141,7 @@ sirala|“O gece çalışır.” (erkek)|{He works at night.}|{work}|{He} ile {w
 dinle|{My uncle is an inventor.}|Dayım bir mucit.|Teyzem bir mucit.;Dayım bir aşçı.;Dayımın robotu var.|{Inventor} mucit demektir.
 
 @@ünite testi
-resim|foto/1f3b8|{play the guitar}|{ride a bike};{take photos};{swim}|Gitar çalmak {play the guitar} demektir.
+resim|foto/g-gitarcalmak|{play the guitar}|{ride a bike};{take photos};{swim}|Gitar çalmak {play the guitar} demektir.
 sec|Boşluğa ne gelir? {She ___ to school by bus.}|{goes}|{go};{gos};{is go}|{Go}, {she} ile {goes} olur.
 sec|“Kahve içmez.” hangisidir?|{He doesn't drink coffee.}|{He don't drink coffee.};{He doesn't drinks coffee.};{He isn't drink coffee.}|{Doesn't} + yalın fiil
 sirala|“O tenis oynar mı?” (erkek)|{Does he play tennis?}|{plays}|{Does} başa gelir.

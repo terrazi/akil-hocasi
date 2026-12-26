@@ -58,7 +58,7 @@ orn: მე ვჭამ. = Ben yiyorum.
 orn: შენ ჭამ. = Sen yiyorsun.
 orn: ის ჭამს. = O yiyor.
 soz: ვწერ = yazıyorum
-soz: ვხატავ = resim yapıyorum|foto/1f3a8
+soz: ვხატავ = resim yapıyorum|foto/g-resimyapmak
 soz: ვსწავლობ = öğreniyorum, okuyorum (okulda)
 soz: ვთამაშობ = oynuyorum
 soz: ვკითხულობ = (kitap) okuyorum|foto/1f4d6
@@ -139,7 +139,7 @@ oku: საღამოს მე და ბაბუა ჭადრაკს �
 oku: ბაბუა ყოველთვის იგებს. = Hep dedem kazanır.
 oku: ათ საათზე ვიძინებ. ბაბუა ჯერ კიდევ ჭადრაკზე ფიქრობს! = Saat onda uyurum. Dedem hâlâ satrancı düşünür!
 soz: იწყება = başlıyor
-soz: ჭადრაკი = satranç|foto/265f
+soz: ჭადრაკი = satranç|foto/g-satranc
 soz: ვთამაშობთ = oynuyoruz
 soz: იგებს = kazanıyor
 soz: ჯერ კიდევ = hâlâ
@@ -165,6 +165,6 @@ sec|Boşluğa ne gelir? {მე რვეულში ___.}|{ვწერ}|{წ�
 sirala|“O her gün oynuyor.”|{ის ყოველდღე თამაშობს.}|{ვთამაშობ}|“O” için sona {-ს} gelir.
 sec|“Saat yedide” hangisidir?|{შვიდ საათზე}|{შვიდი საათია};{შვიდში};{შვიდის ნახევარი}|{ი} düşer, {-ზე} gelir.
 dinle|{დილით რას აკეთებ?}|Sabahları ne yapıyorsun?|Akşam ne yapıyorsun?;Sabah nereye gidiyorsun?;Saat kaç?|{დილით} sabahleyin demektir.
-resim|foto/265f|{ჭადრაკი}|{ფეხბურთი};{საათი};{წიგნი}|Satranç {ჭადრაკი} demektir.
+resim|foto/g-satranc|{ჭადრაკი}|{ფეხბურთი};{საათი};{წიგნი}|Satranç {ჭადრაკი} demektir.
 esle|Eşleştir.|{დილა}=sabah;{შუადღე}=öğle;{საღამო}=akşam;{ღამე}=gece||Günün bölümleri.
 yaz|“Yarın” sözcüğünü Gürcüce yaz.|{ხვალ}||{ხ ვ ა ლ}

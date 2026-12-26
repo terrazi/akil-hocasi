@@ -7,7 +7,7 @@ soz: მათემატიკა = matematik|foto/1f522
 soz: ისტორია = tarih
 soz: გეოგრაფია = coğrafya|foto/1f30d
 soz: მუსიკა = müzik|foto/1f3b5
-soz: ხატვა = resim (dersi), resim yapma|foto/1f3a8
+soz: ხატვა = resim (dersi), resim yapma|foto/g-resimyapmak
 soz: სპორტი = spor|foto/26bd
 soz: ქართული ენა = Gürcüce, Gürcü dili
 soz: დავალება = ödev
@@ -20,7 +20,7 @@ dinle|{გეოგრაფია}|coğrafya|tarih;spor;matematik|{გეოგ
 sec|{დავალება} ne demektir?|ödev|ders;sınav;tahta|Evde yapılan iştir.
 [test]
 resim|foto/1f3b5|{მუსიკა}|{სპორტი};{გეოგრაფია};{ისტორია}|Müzik {მუსიკა} demektir.
-resim|foto/1f3a8|{ხატვა}|{მათემატიკა};{მუსიკა};{სპორტი}|Resim dersi {ხატვა} demektir.
+resim|foto/g-resimyapmak|{ხატვა}|{მათემატიკა};{მუსიკა};{სპორტი}|Resim dersi {ხატვა} demektir.
 dinle|{ისტორია}|tarih|coğrafya;müzik;ders|{ისტორია} tarih demektir.
 sec|{გაკვეთილი} ne demektir?|ders|okul;öğrenci;sınıf|{გაკვეთილი} ders demektir.
 sirala|“Bugün dört dersim var.”|{დღეს ოთხი გაკვეთილი მაქვს.}|{მყავს}|Ders cansızdır, {მაქვს} kullanılır.

@@ -53,9 +53,10 @@ def soz(l):
     oy=Y(f'program/veri/duydiz_{l}.json'); S={}
     if l=='ka': S={w:hashlib.md5(('ka'+w+'.None').encode()).hexdigest() for w in oy}
     else:
-        M={}; [M.update({a:b for a,b in Y(f'ders_ses/harita_en_{k}.json').items() if a not in M}) for k in('a1','a2')]; S={w:M[w] for w in oy}
+        M={}; [M.update({a:b for a,b in Y(f'ders_ses/harita_en_{k}.json').items() if a not in M}) for k in('a1','a2')]; S={w:M.get(w) for w in oy}
+    S={w:h if h and dosya(h) else (oy[w][2] if len(oy[w])>2 else h or '') for w,h in S.items()}   # listeye sözlükten eklenen sözcüğün sesi (betik/duydiz_liste.py)
     ek_={} if l=='ka' else {k:hashlib.md5(('en'+w+'.None').encode()).hexdigest() for k,w in(('i','I'),('a','a'))}
-    o=dict(ses={w:h for w,h in {**S,**ek_}.items() if dosya(h)},oyun=[[w,t,a] for w,(t,a) in oy.items() if dosya(S[w])])
+    o=dict(ses={w:h for w,h in {**S,**ek_}.items() if dosya(h)},oyun=[[w,v[0],v[1]] for w,v in oy.items() if dosya(S[w])])
     if l=='ka': o.update(harf=HARF,ornek=Y('program/veri/ornek_ka.json'),harfSes={h:'harf%02d'%i for i,h in enumerate(HARF)})
     return o
 def harita(l,k):   # düzeyin haritası + genişletme dosyalarının haritaları (harita_<dil>_<düzey>ekNN.json)
