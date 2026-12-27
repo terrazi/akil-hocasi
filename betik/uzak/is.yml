@@ -21,7 +21,7 @@ jobs:
       - name: Araçlar
         run: |
           sudo apt-get update -q && sudo apt-get install -yq --no-install-recommends ffmpeg rubberband-cli espeak-ng >/dev/null
-          pip install -q --break-system-packages sherpa-onnx==1.13.8 numpy scipy soundfile
+          pip install -q --break-system-packages sherpa-onnx==1.13.8 numpy scipy soundfile onnxruntime
           sudo mkdir -p /home/claude && sudo ln -sfn "$GITHUB_WORKSPACE" /home/claude/dil
       - name: Üret
         run: bash /home/claude/dil/betik/uzak/calis.sh ${{ matrix.no }} 320

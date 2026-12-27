@@ -1,0 +1,29 @@
+name: Dil programı İngilizce sesleri
+# Yalnız dil-programi dalında; tam/TETIK değişince çalışır. İngilizce seslerin tamamını doğru ses yazımıyla yeniden üretir, her birini konuşma tanımayla denetler; çıktı şifrelenir, bir gün sonra silinir. (Kullanıcı 27.12 08:06: "Kontrol et ve düzelt hata ihtimalini minimum yap")
+on:
+  push:
+    branches: [dil-programi]
+    paths: ['ders_ses/uzak/tam/TETIK']
+permissions:
+  contents: read
+concurrency: { group: dil-tam, cancel-in-progress: false }
+jobs:
+  ses:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix: { no: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19] }
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false, sparse-checkout-cone-mode: false, sparse-checkout: "/betik/\n/dersler/\n/ders_ses/*.py\n/ders_ses/*.json\n/ders_ses/*.txt\n/ders_ses/uzak/\n/kabuk/ses/\n/diyalog/metin/\n/okuma/\n/kesfet/\n/oyunveri/\n/yarisma/\n/sozluk/" , filter: 'blob:none' }
+      - name: Araçlar
+        run: |
+          sudo apt-get update -q && sudo apt-get install -yq --no-install-recommends ffmpeg espeak-ng libopus-dev libmpg123-dev >/dev/null
+          pip install -q --break-system-packages sherpa-onnx==1.13.8 numpy scipy soundfile onnxruntime
+          sudo mkdir -p /home/claude && sudo ln -sfn "$GITHUB_WORKSPACE" /home/claude/dil
+      - name: Üret
+        run: bash /home/claude/dil/betik/uzak/tam.sh ${{ matrix.no }} 330
+      - uses: actions/upload-artifact@v4
+        with: { name: 'ses-${{ matrix.no }}', path: 'cikti/', retention-days: 1, compression-level: 0, if-no-files-found: error }

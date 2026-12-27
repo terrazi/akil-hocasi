@@ -20,7 +20,7 @@ def para(p,k):
     p=int(p.replace(',','')); k=int(k or 0); s=(sayi(p)+(' pound' if p==1 else ' pounds')) if p else ''
     return (s+' '+sayi(k)+('' if p else ' pence')).strip() if k else s
 AY='January February March April May June July August September October November December'.split(); A_='|'.join(AY)
-OZEL={'REcord / reCORD':'Reckord. Rikord.','V&A':'V and A','sb':'somebody','sth':'something'}
+OZEL={'REcord / reCORD':'record, record','V&A':'V and A','sb':'somebody','sth':'something'}
 def tek(s): return ' '.join('oh' if c=='0' else B[int(c)] for c in s)
 def oku_metni(t):
     if t in OZEL: return OZEL[t]
@@ -46,7 +46,7 @@ def oku_metni(t):
     t=re.sub(r'(\w)-ing\b(?= ?$|\.)',r'\1 ing',t) if ' -ing' in t else t
     t=t.replace('...-ing','... ing').replace(' -ing',' ing').replace('Blue7Cloud!Tiger29','Blue, seven, cloud, exclamation mark, tiger, twenty-nine').replace('da-DUM-da-da-DUM-da-da-DUM','da dum da da dum da da dum').replace('da-DUM','da dum')
     t=re.sub(r'\s*/\s*','¦ ',t); t=re.sub(r'\s+[–—]\s+|\s*—\s*','¦ ',t); t=re.sub(r'\s*[–—]\s*¦','¦',t); t=re.sub(r'\s*[–—](?=\W*$|")','...',t); t=re.sub(r'([.,!?;:])\s*¦',r'\1',t); t=re.sub(r'¦(?=\s*[.!?]*$)|^¦','',t).replace('¦',','); t=re.sub(r'\.{4,}','...',re.sub(r'\.\.\. \.','...',t))
-    if re.fullmatch('[A-Z]{2,}[a-z]+[.]?',t) and t[:3]!='GCS': t=t.lower()
+    t=re.sub(r'\b(?=[A-Za-z]*[a-z])(?=[A-Za-z]*[A-Z]{2})(?!GCSE|FitzG|MacD)[A-Za-z]{3,}\b',lambda m:m[0].lower(),t)   # iMAgine, CURious: vurgu gösterimi
     if re.fullmatch(r"[A-Za-z]+(-[A-Za-z]+)+[.!?]?",t) and re.search('[A-Z]{2}',t): t=t.replace('-','').lower()       # in-VI-ta-tion → invitation
     t=re.sub(r"\b(?!(?:AABB|ABAB|BBC|DNA|GMT|GP|HMS|HP|NHS|RP|RSVP|SS|TV|UK|USA|CV|OK|GCSEs?|LAX)\b)[A-Z]{2,}(?:'[A-Z]+)?\b",lambda m:m[0].capitalize() if m.start()==0 or t[m.start()-2:m.start()] in('. ','! ','? ') else m[0].lower(),t)
     t=re.sub(r'\bAABB\b','A, A, B, B',t); t=re.sub(r'\bABAB\b','A, B, A, B',t)

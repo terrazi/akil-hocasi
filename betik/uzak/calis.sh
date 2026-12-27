@@ -18,6 +18,7 @@ IS=$(cut -d' ' -f1 /tmp/is.txt | sort -u | tr '\n' ' '); echo "işler: $IS"
 if [ -z "$MODEL_VAR" ]; then
   case "$IS" in *ka*) al tts-models vits-piper-ka_GE-natia-medium;; esac
   case "$IS" in *ka*|*tr*) al asr-models sherpa-onnx-omnilingual-asr-1600-languages-300M-ctc-int8-2025-11-12;; esac
+  case "$IS" in *kaonar*|*tronar*) al asr-models sherpa-onnx-omnilingual-asr-1600-languages-1B-ctc-int8-2025-11-12;; esac
   case "$IS" in *tr*) al tts-models sherpa-onnx-supertonic-3-tts-int8-2026-05-11;; esac
   case "$IS" in *enkis*) al tts-models kokoro-en-v0_19;; esac
   case "$IS" in *enonar2*) al tts-models kokoro-multi-lang-v1_0; al asr-models sherpa-onnx-nemo-parakeet-tdt-0.6b-v2-int8; al asr-models sherpa-onnx-whisper-small.en;; esac
@@ -33,6 +34,9 @@ while read -r tur ses ad; do
       tr) python3 ders_ses/tr_uret.py $ses $KAL $i $D/ders_ses/$ad;;
       encum) TUR=cumle SES=$ses python3 ders_ses/en_sozcuk.py $D/ders_ses/$ad $KAL $i;;
       enonar) SES=$ses python3 ders_ses/en_onar.py $D/ders_ses/$ad $KAL $i;;   # kuşkulu sözcük onarımı; eski ses burada yok, seçim yerelde (ders_ses/onar_sec.py)
+      kaonar) python3 ders_ses/ka_onar2.py ka $D/ders_ses/$ad $i $KAL;;
+      tronar) python3 ders_ses/ka_onar2.py tr $D/ders_ses/$ad $i $KAL;;
+      enonar2k) TUR=karma python3 ders_ses/en_onar2.py $ses $D/ders_ses/$ad $i $KAL;;
       enonar2c) TUR=cumle python3 ders_ses/en_onar2.py $ses $D/ders_ses/$ad $i $KAL;;
       enonar2) python3 ders_ses/en_onar2.py $ses $D/ders_ses/$ad $i $KAL;;   # kalıp ortasından kesme + güçlü tanıma (27.12)
       ensoz) SES=$ses python3 ders_ses/en_sozcuk.py $D/ders_ses/$ad $KAL $i;;
