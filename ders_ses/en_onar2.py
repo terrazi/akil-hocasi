@@ -12,11 +12,12 @@ def kirp(x,sr):
 def isle(x,sr,hedef):   # en_sozcuk.py ile aynı son işleme
     x=kirp(x,sr); f=hedef+'.wav'; sf.write(f,x/abs(x).max()*.85,sr); subprocess.run(['ffmpeg','-v','error','-y','-i',f,'-af','highpass=f=70,adelay=40,apad=pad_dur=0.1,loudnorm=I=-18:TP=-2:LRA=7','-ar','24000','-ac','1','-b:a','48k',hedef],check=True)
 # Sözcük bir kalıbın ORTASINDA söyletilir; Parakeet'in zamanlarıyla iki yandaki duraktan kesilir. Kokoro kısa sözde başa "a/you", sona "ah" ekliyor (comes → "comes a"); ortada bu kusur yok.
-CUM=os.environ.get('TUR')=='cumle'
+TUR=os.environ.get('TUR'); from en_metin import oku_metni
+CUMLE=lambda t: TUR=='cumle' or TUR=='karma' and (len(oku_metni(t).split())>3 or bool(re.search(r'[,;:.!?].',oku_metni(t))))   # karma: kısa söz kalıpla, ötekiler tümce olarak
 KAL=['Read it. {0}; please.','Say it now; {0}; please.','Repeat it. {0}; please.','Say it, {0}; please.','Start. {0}; please.','Say it now... {0}... please.','Now read it... {0}; please.']
 ONCE=[('it',),('now',),('it',),('it',),('start',),('now',),('it',)]
 SIRA=[(0,.86),(1,.86),(2,.84),(3,.86),(4,.86),(0,.78),(1,.78),(6,.86),(2,.95),(5,.86)]
-if CUM: SIRA=[(0,.92),(0,.88),(0,.96),(0,.84),(0,1.0),(0,.9)]
+SIRAC=[(0,.92),(0,.88),(0,.96),(0,.84),(0,1.0),(0,.9)]
 def sakin(e,a,b):   # [a,b) çerçevelerinde en uzun sessizlik (ortası, boyu)
     a,b=max(0,a),min(len(e),b); en=(0,0); j=a; m=.012*e.max()
     while j<b:
@@ -27,8 +28,9 @@ def sakin(e,a,b):   # [a,b) çerçevelerinde en uzun sessizlik (ortası, boyu)
         j=r
     return en
 def uret(t,kl,h):
+    CUM=CUMLE(t); t=oku_metni(t)
     if CUM:   # tam cümle: kalıpsız, değişik hızla
-        a=KT.generate(t.replace('’',"'"),sid=ANA,speed=h); return (np.array(a.samples),a.sample_rate) if len(a.samples)>2400 else None
+        t=t if re.search(r'[.!?]["”)]?$',t) else t.rstrip(',:;')+'.'; a=KT.generate(t.replace('’',"'"),sid=ANA,speed=h); return (np.array(a.samples),a.sample_rate) if len(a.samples)>2400 else None
     g=t.strip().rstrip('.,!?;:'); a=KT.generate(KAL[kl].format(g),sid=ANA,speed=h); x=np.array(a.samples); sr=a.sample_rate
     if len(x)<sr//2: return None
     y=np.interp(np.arange(0,len(x),sr/16000),np.arange(len(x)),x); s_=pk().create_stream(); s_.accept_waveform(16000,np.concatenate([np.zeros(6400,'float32'),y.astype('float32'),np.zeros(8000,'float32')])); pk().decode_stream(s_); r=s_.result
@@ -50,13 +52,14 @@ if __name__=='__main__':
         if not ok(t): continue
         es=dosya(t,AD); q0,h0,_=yargi(t,oku(es)) if os.path.exists(es) else (9,[''],0)   # GitHub'da eski ses yok: q0=9, seçim yerelde (en_sec2.py)
         en=(9,[''],'')
-        for kl,h in SIRA:
+        CUM=CUMLE(t); esik=(.03 if len(t)>60 else .015) if CUM else 0
+        for kl,h in(SIRAC if CUM else SIRA):
             r=uret(t,kl,h)
             if r is None: continue
             x,sr=r
             if len(x)<sr//10 or abs(x).max()<1e-4: continue
             gec=f'/tmp/on2_{AD}{PC}.mp3'; isle(x,sr,gec); q,hh,_=yargi(t,oku(gec))
             if q<en[0]: en=(q,hh,f'{KAL[kl]}{h}'); shutil.copy(gec,gec+'.iyi')
-            if q<=(.015 if CUM else 0): break
+            if q<=esik: break
         if en[0]<q0-.04: shutil.copy(f'/tmp/on2_{AD}{PC}.mp3.iyi',C+os.path.basename(es))
         R[t]=[q0,h0,en[0],en[1],en[2]]; json.dump(R,open(RF,'w'),ensure_ascii=False); print(t,R[t],flush=True)
