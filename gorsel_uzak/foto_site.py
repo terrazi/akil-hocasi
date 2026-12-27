@@ -5,14 +5,14 @@ import sys,re,json,io,os,threading,queue; import foto as F; from PIL import Imag
 O='cikti/site/'; os.makedirs(O,exist_ok=True); b,s=int(sys.argv[1]),int(sys.argv[2])
 SANAT=re.compile(r'(\||^)(drawing|painting|engraving|woodcut|illustration|lithograph|\\bicon\\b|\\bmaps\?\\b|mural|flag of|\\b1\[5-8\]\\d\\d\\b|\\b19\[0-6\]\\d\\b)'); KG=F.KOTU; KA=re.compile('|'.join(p for p in F.KOTU.pattern.split('|') if not SANAT.search(p)),re.I)
 ORT=dict(prop='imageinfo|coordinates',iiprop='url|size|mime|extmetadata',iiurlwidth=330,iiextmetadatafilter='LicenseShortName|LicenseUrl|Artist|ImageDescription|Assessments',colimit='max')
-YAKIN={'k-ilia','k-akaki','k-vaja','k-galaktion','k-gogebasvili','k-pirosmani','k-palias','k-javah','k-paracanov','k-baratasvili','f-kutaisi','t-1918'}; ANIT=re.compile(r'(?i)monument|statue|museum|house|grave|tomb|bust|memorial|university|pantheon|sculpture|relief|manuscript|act of|building|street|square|theat')   # yakın dönem kişileri: kişinin fotoğrafı değil, yalnız anıt, ev, eser
-KIM=['']
+YAKIN={'k-ilia','k-akaki','k-vaja','k-galaktion','k-gogebasvili','k-pirosmani','k-palias','k-javah','k-paracanov','k-baratasvili','f-kutaisi','t-1918'}; ANIT=re.compile(r'(?i)monument|statue|museum|house|grave|tomb|bust|memorial|university|pantheon|sculpture|sculptor|relief|plaque|barelief|bas-relief|necropolis|cemetery|ძეგლ|ბიუსტ|памятник|бюст|могила|manuscript|act of|building|street|square|theat')   # yakın dönem kişileri: kişinin fotoğrafı değil, yalnız anıt, ev, eser
+RESIM={'p-cavcavadze','p-gorbeliani','p-nino','p-dadiani','p-bagration','p-antim','p-iberi','p-mirian','p-kakabadze'}; RESIMDE=re.compile(r'(?i)portrait|painting|oil|icon|fresco|mosaic|by |miniature|engrav|lithograph|watercolou?r|dawe|winterhalter'); KIM=['']
 def sec(r,kat,tur,arama):
     L=[]; K=KG if tur=='g' else KA
     for x in r.get('query',{}).get('pages',{}).values():
         i=(x.get('imageinfo') or [{}])[0]; m=i.get('extmetadata',{}); g=lambda k:F.temiz(str(m.get(k,{}).get('value',''))); l=g('LicenseShortName'); w,h=i.get('width',0),i.get('height',0); ad=x['title'][5:]
         if i.get('mime') not in('image/jpeg','image/png') or not F.IZIN.search(l) or F.RET.search(l) or max(w,h)<(1400 if tur=='g' else 900) or min(w,h)<600 or max(w,h)/min(w,h)>2.6: continue
-        if KIM[0] in YAKIN and not ANIT.search(ad): continue
+        if (KIM[0] in YAKIN or KIM[0][:2]=='p-') and not (ANIT.search(ad) or (KIM[0] in RESIM and RESIMDE.search(ad+' '+g('ImageDescription')[:120]))): continue
         if K.search(ad+' '+g('ImageDescription')[:200]): continue
         q=g('Assessments'); o=w/h; p=5*('featured' in q)+4*('quality' in q)+3*('valued' in q)+min(w*h/1e6,16)/8+(1.3 if 1.25<=o<=1.9 else 0)-(1.5 if o<1 and tur=='g' else 0)-1.2*bool(re.match(r'(IMG|DSC|P\d|\d{5,})',ad))+(2.2-x.get('index',9)*.06 if arama else .6)
         c=(x.get('coordinates') or [None])[0]; L.append(dict(id=x['pageid'],ad=ad,lisans=l,lisans_url=g('LicenseUrl'),kisi=g('Artist')[:120],sayfa=i.get('descriptionurl',''),url=(i.get('thumburl') or '').split('?')[0],w=w,h=h,bilgi=g('ImageDescription')[:220],kalite=q,yer=[round(c['lon'],4),round(c['lat'],4)] if c else None,kat=kat,p=round(p,2)))
