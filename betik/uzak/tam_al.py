@@ -1,8 +1,8 @@
 # tam (İngilizce) sonuçlarını alır: python3 tam_al.py <gelen klasörü> <önek> [yaz]  → seçim + onbellek.pak'a ekleme. Eski ses yalnız yenisi belirgin kötüyse kalır; okunuşu kökten yanlış olanlarda (zorla, es_kotu) hep yenisi.
 import sys,os,glob,json,subprocess,tempfile,shutil,gzip,hashlib,collections
-D='/home/claude/dil/'; Y=D+'ders_ses/'; G,ON=sys.argv[1],sys.argv[2]; YAZ=len(sys.argv)>3; AN='/home/claude/uzak_anahtar/ozel.pem'; W='/home/claude/ses_gecici/tam/'; os.makedirs(W,exist_ok=True)
-for b in sorted(glob.glob(f'{G}/ses_{ON}*.bin')):
-    n=os.path.basename(b)[4+len(ON):-4]; h=W+n
+D='/home/claude/dil/'; Y=D+'ders_ses/'; G,ONL=sys.argv[1],sys.argv[2].split(','); YAZ=len(sys.argv)>3; AN='/home/claude/uzak_anahtar/ozel.pem'; W='/home/claude/ses_gecici/tam/'; os.makedirs(W,exist_ok=True)
+for b in [x for ON in ONL for x in sorted(glob.glob(f'{G}/ses_{ON}*.bin'))]:
+    n=os.path.basename(b)[4:-4]; n=n[1:] if n[0]=='t' else n; h=W+n
     if os.path.exists(h+'/tamam'): continue
     shutil.rmtree(h,ignore_errors=True); os.makedirs(h); subprocess.run(['openssl','pkeyutl','-decrypt','-inkey',AN,'-pkeyopt','rsa_padding_mode:oaep','-in',b[:-4]+'.key','-out',h+'/a'],check=True)
     p=subprocess.Popen(['openssl','enc','-d','-aes-256-cbc','-pbkdf2','-pass','file:'+h+'/a','-in',b],stdout=subprocess.PIPE); subprocess.run(['tar','xf','-','-C',h,'--no-same-owner'],stdin=p.stdout,check=True); assert p.wait()==0; os.remove(h+'/a'); open(h+'/tamam','w').close(); print(n,'açıldı',flush=True)
