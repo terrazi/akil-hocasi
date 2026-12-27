@@ -415,8 +415,11 @@ class CevapHatti:
 
         # 6) YORDAMA + SENTEZ
         adim(6, "Kural duruma uygulanıyor ve cevap yazılıyor")
+        # Teşhis (muhakeme ilkesi): doğrudan hükümlü cevabın gerekçe (uygulama) bölümü hangi adımda boş kaldı?
+        iz = cevap.tarama.setdefault("muhakeme", {})
         if cevap.kaynaklar and self.model.hazir:
             self._model_ile_sentez(cevap, dogrudan, coz.zorluk, dersler)
+            iz["taslak"] = len(cevap.uygulama)
             dk.ekle("uygula", "Model taslağı hazırladı",
                     f"{len(cevap.kisa_cevap)} sonuç, {len(cevap.uygulama)} gerekçe cümlesi")
         elif cevap.kaynaklar and dogrudan:
@@ -430,10 +433,15 @@ class CevapHatti:
         secilen = list(cevap.kaynaklar)                 # sınama kullanılmayanları ayıklar; düzeltme hepsini görmeli
         self.dogrulama.dogrula(cevap)
         cikan = cevap.denetim.get("cikarilanlar", [])
+        iz["sinama"] = len(cevap.uygulama)
+        silinen = [c.get("test", "") for c in cikan if c.get("bolum") == "uygulama"]
+        if silinen:
+            iz["sinama_testleri"] = {t: silinen.count(t) for t in sorted(set(silinen))}
         dk.ekle("denetle", f"Sınama: {cevap.durum.value}",
                 f"{len(cikan)} cümle çıkarıldı" if cikan else "tüm cümleler geçti")
         if self.model.hazir and cevap.kaynaklar and mod == "derin":
             self._elestir_duzelt(cevap, coz, dersler, dk, ek, havuz, n_aday, secilen)
+            iz["duzeltme"] = len(cevap.uygulama)
         if cevap.durum == Durum.HUKUM_YOK and dogrudan and self.model.hazir and secilen:
             # Model doğrudan hükmü kaçırdı ya da cümleleri sınamadan geçemedi: soruyu doğrudan karşılayan
             # madde varken "hüküm yok" denmez; alıntıya dayalı cevaba dönülür ve yeniden sınanır.
@@ -444,6 +452,7 @@ class CevapHatti:
             cevap.adimlar = adimlar_karttan
             self.dogrulama.dogrula(cevap)
             cevap.denetim["alintiya_donus"] = True       # model sınavlarında modelin kendi başarısı sayılmaz
+            iz["alinti"] = True
             dk.ekle("denetle", "Model doğrudan hükmü karşılayamadı", "alıntıya dayalı cevaba dönüldü ve yeniden sınandı")
 
         if cevap.durum == Durum.HUKUM_YOK:
@@ -669,9 +678,12 @@ class CevapHatti:
         veri = self._model_cagir(sistem, taslak_girdisi(cevap.soru, cevap.kaynaklar, cevap.cozumleme),
                                  SENTEZ_SEMASI, 1400, float(self.ayar("sentez", "sicaklik")), dusunme=dusun)
         if not veri:
+            cevap.tarama.setdefault("muhakeme", {})["bos_cikti"] = True
             if dogrudan:
                 self._alintiya_dayali_taslak(cevap)
             return
+        if veri.get("dogrudan_cevap") is False:
+            cevap.tarama.setdefault("muhakeme", {})["red"] = True    # model doğrudan hüküm olmadığını söyledi
         self._taslagi_uygula(cevap, veri)
 
     def _elestir_duzelt(self, cevap: Cevap, coz, dersler: list[str], dk: DusunceKaydi, ek: list[str],

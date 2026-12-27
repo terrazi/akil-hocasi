@@ -331,3 +331,18 @@ def test_iptal_listesindeki_defter_surumu_calismaz(hat_modulu, tmp_path, monkeyp
     assert hat_modulu.iptal_kaydi(N(komut="egit", sure_saat=7.6, isinma="akilhocasi-4b-20261226")) is None
     assert hat_modulu.iptal_kaydi(N(komut="egit", sure_saat=5.0, isinma="")) is None          # süresi dolmuş
     assert hat_modulu.iptal_kaydi(N(komut="veri", sure_saat=7.8, isinma="akilhocasi-4b-20261226")) is None
+
+
+def test_muhakeme_kirilimi_gerekcesiz_hukumleri_nedenine_gore_sayar(hat_modulu):
+    from types import SimpleNamespace as N
+    d = N(value="Doğrulandı")
+    cevaplar = [N(durum=N(value="Doğrudan hüküm yok"), uygulama=[], tarama={}),
+                N(durum=d, uygulama=["g"], tarama={"muhakeme": {"taslak": 2, "sinama": 1}}),
+                N(durum=d, uygulama=[], tarama={"muhakeme": {"red": True, "alinti": True}}),
+                N(durum=d, uygulama=[], tarama={"muhakeme": {"taslak": 0, "sinama": 0}}),
+                N(durum=d, uygulama=[], tarama={"muhakeme": {"taslak": 2, "sinama": 0,
+                                                              "sinama_testleri": {"Kaynak": 2}}}),
+                N(durum=d, uygulama=[], tarama={"muhakeme": {"taslak": 2, "sinama": 1, "duzeltme": 0}})]
+    assert hat_modulu.muhakeme_kirilimi(cevaplar) == {
+        "hukum_yok": 1, "gerekceli": 1, "alintiya_donus": 1, "model_yazmadi": 1, "sinama_sildi": 1,
+        "test:Kaynak": 2, "duzeltmede_kayboldu": 1}

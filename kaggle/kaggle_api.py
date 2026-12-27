@@ -288,8 +288,11 @@ def ayrinti_satiri(satir: str) -> str:
     for ad in ("temel", "yeni"):
         m = x.get(ad) or {}
         isaret = "KRİTİK" if m.get("kritik") else ("geçti" if m.get("gecti") else "kaldı")
+        gerekce = m.get("muhakeme", "")
         parcalar.append(f"{ad}: {isaret} ({m.get('durum', '')}) h{m.get('havuz_sira', 0)} s{m.get('sunulan_sira', 0)}"
-                        f" kaynak={','.join(m.get('kaynak', []))[:120]}")
+                        + (f" u{m.get('uygulama', 0)}" + (f"[{gerekce}]" if gerekce not in ("gerekceli", "hukum_yok")
+                                                         else "") if gerekce else "")
+                        + f" kaynak={','.join(m.get('kaynak', []))[:120]}")
     parcalar.append("soru: " + str(x.get("soru", "")).replace("\n", " ")[:160])
     return " | ".join(parcalar)
 

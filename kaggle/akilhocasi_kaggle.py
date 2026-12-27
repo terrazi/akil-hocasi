@@ -29,7 +29,7 @@ import sys
 import tarfile
 import threading
 import time
-from datetime import datetime
+from datetime import datetime, timezone
 from pathlib import Path
 from types import SimpleNamespace
 
@@ -626,7 +626,9 @@ def egit(arg) -> None:
            + (f", kayıp {kayiplar[0]:.3f} → {kayiplar[-1]:.3f}" if kayiplar else ""))
 
     # GGUF'a dönüştürme
-    surum = arg.surum or datetime.now().strftime("%Y%m%d")
+    # Saat-dakika eki: aynı gün iki eğitim biterse sonraki öncekinin sürümünü ve dosyasını ezmesin (26 Aralık'ta
+    # ısınma eğitimi aynı günkü 20261226 sürümünün üstüne yazıldı). Ad sıralaması tarih sırasını korur.
+    surum = arg.surum or datetime.now(timezone.utc).strftime("%Y%m%d-%H%M")
     kimlik = f"akilhocasi-{arg.ogrenci.lower()}-{surum}"
     model_k = CALISMA / MODEL_ADI
     model_k.mkdir(parents=True, exist_ok=True)
@@ -1179,6 +1181,19 @@ def sina(veri_k: Path, bin_k: Path, temel: Path, yeni: Path, sinir: int, bitis: 
                f"kritik {e.kritik} → {y.kritik}")
     es, ys = eski.sozluk(), yeni_k.sozluk()
     es["kirilim"] = ys["kirilim"] = kirilim
+    for ad, sozluk in (("temel", es), ("yeni", ys)):
+        try:
+            mk = muhakeme_kirilimi([sonuclar[ad][i][0] for i in ortak])
+            sozluk["muhakeme_kirilimi"] = mk
+            gerekcesiz = {k: v for k, v in mk.items() if k not in ("hukum_yok", "gerekceli") and not k.startswith("test:")}
+            bildir(f"Muhakeme kırılımı ({ad}): doğrudan hüküm {sum(v for k, v in mk.items() if k != 'hukum_yok' and not k.startswith('test:'))}"
+                   f", gerekçeli {mk.get('gerekceli', 0)}, gerekçesiz {sum(gerekcesiz.values())} "
+                   f"({', '.join(f'{k} {v}' for k, v in sorted(gerekcesiz.items())) or '-'})"
+                   + ("; sınamada silinen gerekçe testleri: "
+                      + ", ".join(f"{k[5:]} {v}" for k, v in sorted(mk.items()) if k.startswith("test:"))
+                      if any(k.startswith("test:") for k in mk) else ""))
+        except Exception as e:  # noqa: BLE001 - teşhis karneyi engellemez
+            bildir(f"Muhakeme kırılımı yazılamadı ({ad}): {e}")
     try:
         teshis = ayrinti_yaz(sorular, sonuclar, ortak, yeni.parent / "sinav_ayrinti.jsonl")
         es["teshis"], ys["teshis"] = teshis.get("temel", {}), teshis.get("yeni", {})
@@ -1193,6 +1208,38 @@ def _sira(anahtarlar: list[str], beklenen: list[str]) -> int:
         if any(a == d or a.startswith(d + "/") for d in beklenen):
             return i
     return 0
+
+
+def muhakeme_nedeni(c) -> str:
+    """Muhakeme ilkesi (doğrudan hükümlü cevapta gerekçe bölümü) için cevabın sınıfı: 'hukum_yok' (ölçülmez),
+    'gerekceli' ya da gerekçesizse boş kalma nedeni: alıntıya dönüş, model hiç yazmadı, sınama sildi,
+    düzeltmede kayboldu, diğer."""
+    if getattr(getattr(c, "durum", None), "value", "") == "Doğrudan hüküm yok":
+        return "hukum_yok"
+    if getattr(c, "uygulama", None):
+        return "gerekceli"
+    iz = (getattr(c, "tarama", {}) or {}).get("muhakeme", {})
+    if iz.get("alinti"):
+        return "alintiya_donus"
+    if not iz.get("taslak"):
+        return "model_yazmadi"
+    if not iz.get("sinama"):
+        return "sinama_sildi"
+    if "duzeltme" in iz and not iz["duzeltme"]:
+        return "duzeltmede_kayboldu"
+    return "diger"
+
+
+def muhakeme_kirilimi(cevaplar: list) -> dict[str, int]:
+    """Gerekçesiz doğrudan hükümlerin nedenlere göre sayısı ve sınamanın gerekçe cümlesi silme testleri."""
+    sayac: dict[str, int] = {}
+    for c in cevaplar:
+        n = muhakeme_nedeni(c)
+        sayac[n] = sayac.get(n, 0) + 1
+        if n == "sinama_sildi":
+            for t, k in ((getattr(c, "tarama", {}) or {}).get("muhakeme", {}).get("sinama_testleri", {}) or {}).items():
+                sayac[f"test:{t}"] = sayac.get(f"test:{t}", 0) + k
+    return sayac
 
 
 def ayrinti_yaz(sorular: list[dict], sonuclar: dict, ortak: list[int], dosya: Path) -> dict:
@@ -1213,6 +1260,8 @@ def ayrinti_yaz(sorular: list[dict], sonuclar: dict, ortak: list[int], dosya: Pa
                 kayit[ad] = {"durum": c.durum.value, "gecti": gecti, "kritik": kritik, "kaynak": kaynak[:6],
                              "havuz_sira": h, "sunulan_sira": su, "sunulan": tarama.get("sunulan", [])[:8],
                              "alintiya_donus": bool((c.denetim or {}).get("alintiya_donus")),
+                             "uygulama": len(getattr(c, "uygulama", []) or []),
+                             "muhakeme": muhakeme_nedeni(c), "iz": tarama.get("muhakeme", {}),
                              "kisa": " ".join(x.metin for x in c.kisa_cevap)[:240]}
                 if kritik and soru["beklenen_dayanak"]:
                     neden = "tarama" if not h else "secme" if not su else "model"

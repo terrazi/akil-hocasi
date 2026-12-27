@@ -269,3 +269,11 @@ def test_bagliksiz_soru_kelime_aramasinda_kullanilir(kutuphane, monkeypatch):
     hat.cevapla("Satın alma veya yazı işleri gibi idari birimlerde çalışan personelimizin yıllık izin süresi "
                 "kaç gündür?", kayit=False, yalniz_tarama=True)
     assert "yıllık izin" in sorgular[0] and "satın" not in sorgular[0].lower(), sorgular
+
+
+def test_muhakeme_izi_alintiya_donusu_kaydeder(kutuphane):
+    """Teşhis: gerekçesiz kalan doğrudan hükmün nedeni (burada model hükmü kaçırdı → alıntıya dönüş) izlenir."""
+    hat = CevapHatti(kutuphane, DogrulamaMotoru(kutuphane, BIRINCIL), model=_HukumuKaciranModel())
+    c = hat.cevapla("Memura isteği üzerine en fazla ne kadar aylıksız izin verilebilir?", "derin", kayit=False)
+    iz = c.tarama["muhakeme"]
+    assert iz["red"] and iz["alinti"] and iz["taslak"] == 0 and not c.uygulama
