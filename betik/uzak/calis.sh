@@ -20,7 +20,8 @@ if [ -z "$MODEL_VAR" ]; then
   case "$IS" in *ka*|*tr*) al asr-models sherpa-onnx-omnilingual-asr-1600-languages-300M-ctc-int8-2025-11-12;; esac
   case "$IS" in *tr*) al tts-models sherpa-onnx-supertonic-3-tts-int8-2026-05-11;; esac
   case "$IS" in *enkis*) al tts-models kokoro-en-v0_19;; esac
-  case "$IS" in *ensoz*|*encum*|*enonar*) al tts-models kokoro-multi-lang-v1_0; al asr-models sherpa-onnx-nemo-ctc-en-conformer-small; al asr-models sherpa-onnx-whisper-base.en;; esac
+  case "$IS" in *enonar2*) al tts-models kokoro-multi-lang-v1_0; al asr-models sherpa-onnx-nemo-parakeet-tdt-0.6b-v2-int8; al asr-models sherpa-onnx-whisper-small.en;; esac
+  case " $IS" in *" ensoz"*|*encum*|*"enonar "*) al tts-models kokoro-multi-lang-v1_0; al asr-models sherpa-onnx-nemo-ctc-en-conformer-small; al asr-models sherpa-onnx-whisper-base.en;; esac
 fi
 find . -name '*.mp3' -newer /tmp/is.txt -size +0 | head -1; touch /tmp/basla; export PAY=$CPU OLC_T=1 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1
 while read -r tur ses ad; do
@@ -32,6 +33,8 @@ while read -r tur ses ad; do
       tr) python3 ders_ses/tr_uret.py $ses $KAL $i $D/ders_ses/$ad;;
       encum) TUR=cumle SES=$ses python3 ders_ses/en_sozcuk.py $D/ders_ses/$ad $KAL $i;;
       enonar) SES=$ses python3 ders_ses/en_onar.py $D/ders_ses/$ad $KAL $i;;   # kuşkulu sözcük onarımı; eski ses burada yok, seçim yerelde (ders_ses/onar_sec.py)
+      enonar2c) TUR=cumle python3 ders_ses/en_onar2.py $ses $D/ders_ses/$ad $i $KAL;;
+      enonar2) python3 ders_ses/en_onar2.py $ses $D/ders_ses/$ad $i $KAL;;   # kalıp ortasından kesme + güçlü tanıma (27.12)
       ensoz) SES=$ses python3 ders_ses/en_sozcuk.py $D/ders_ses/$ad $KAL $i;;
     esac > /tmp/kar/u$i.txt 2>&1 </dev/null & q+=($!)
   done
