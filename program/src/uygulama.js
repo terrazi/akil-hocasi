@@ -60,7 +60,7 @@ function Uygulama(kok) {
       sesKarma: Kaynak.ses, ses: function (t, kim) {   /* tireli Gürcüce sözcüklerin sesi tiresiz, İngilizce metindeki Türkçe adların sesi sade harfli anahtarla kayıtlı (ders_ses/topla.py) */
         const a = tem(t), M = seviye[dil] || {}, kn = a.replace(/^[–—\s]+|[–—\s]+$/g, ''), y = dil === 'ka' ? a.replace(/-/g, '') : a.replace(/[ğıçöüşĞİÇÖÜŞ]/g, function (c) { return { 'ğ': 'g', 'ı': 'i', 'ç': 'c', 'ö': 'o', 'ü': 'u', 'ş': 'sh', 'Ğ': 'G', 'İ': 'I', 'Ç': 'C', 'Ö': 'O', 'Ü': 'U', 'Ş': 'Sh' }[c]; });
         const F = [a, kn, y, y.replace(/[.!?]+$/, '')]; for (const f of F) { const k = kim ? M[f + '|' + kim] : M[f] || S.ses[f] || (f.length === 1 && S.ses[f.toLowerCase()]); if (k) return Kaynak.ses(k); }
-        const e = !kim && S.ek && S.ek[a.replace(/[.,!?;:“”„"()…]/g, ' ').trim().replace(/^-+|-+$/g, '').replace(/\s+/g, ' ').trim().toLowerCase()]; return e ? Kaynak.ses(e) : null;
+        if (kim) return null; const s0 = a.replace(/[.,!?;:“”„"()…]/g, ' ').trim().replace(/^-+|-+$/g, '').replace(/\s+/g, ' ').trim(), e = (S.ek || {})[s0.toLowerCase()] || M[s0] || S.ses[s0]; return e ? Kaynak.ses(e) : null;
       }, oyun: S.oyun.map(function (x) { return { s: x[0], t: x[1], r: Kaynak.resim(x[2]) }; }) };
   }
   async function sesler(dil, k) { seviye[dil] = await Kaynak.veri('ses_' + dil + '_' + k).catch(function () { return {}; }); }
