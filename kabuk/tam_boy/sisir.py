@@ -6,6 +6,7 @@ var={r[:17] for r in R}
 while len(R)<268_770:
     k=random.randbytes(16)+bytes([random.randrange(5)])
     if k not in var: var.add(k); R.append(k+(5400).to_bytes(3,'big')+random.randrange(DOL-6000).to_bytes(4,'big'))
+R.append(b'\xff'*16+bytes([4])+(5400).to_bytes(3,'big')+(DOL+len(pak)).to_bytes(4,'big')); pak+=bytes(5400)   # gerçek pakette olduğu gibi dizinin son kaydı dosyanın sonunda (iPhone okuyucusu yarım kopyayı böyle ayıklar)
 R.sort(); open(P+'ses.dzn','wb').write(D[:8]+struct.pack('>I',len(R))+b''.join(R))
 with open(P+'ses.pak','wb') as f: f.seek(DOL); f.write(pak)
 print('ses.pak',os.path.getsize(P+'ses.pak'),'kayıt',len(R))

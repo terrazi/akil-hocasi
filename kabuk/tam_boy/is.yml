@@ -8,6 +8,7 @@ permissions:
   contents: read
 jobs:
   paket:
+    if: ${{ !contains(github.event.head_commit.message, 'yalniziphone') }}
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     steps:
