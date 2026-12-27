@@ -7,7 +7,7 @@ gonder() { git add -A "$@"; git diff --cached --quiet && { echo "değişmedi: $*
 sira() { L=(); for f in "$@"; do L+=("$f"); [ ${#L[@]} -ge 3 ] && { gonder "${L[@]}"; L=(); }; done; [ ${#L[@]} -gt 0 ] && gonder "${L[@]}"; true; }
 cat > /tmp/teslim_bol.py <<'P'
 import sys,zipfile,struct
-kip,A,PAK,T=sys.argv[1:]; N=90<<20; ATLA=55658797
+kip,A,PAK,T=sys.argv[1:]; N=90<<20; ATLA=55658852
 if kip=='ses': f=open(PAK,'rb'); o=0; f.seek(0,2); son=f.tell()
 else:
     f=open(A,'rb'); i=zipfile.ZipFile(A).getinfo('assets/program/ses.pak'); assert i.compress_type==0

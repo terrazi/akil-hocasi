@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Kullanıcının tarif sayfalarından (T01…; gorsel/tarif2/sayfalar.json) kesilen kareleri programdaki resimlerle yan yana koyar: python3 gorsel/karsilastir.py 1 11 → /tmp/kar/karsN.jpg (solda yeni, sağda şimdiki)"""
+"""Kullanıcının tarif sayfalarından (T01…; gorsel/tarif2/sayfalar_gelen.json) kesilen kareleri programdaki resimlerle yan yana koyar: python3 gorsel/karsilastir.py 1 11 → /tmp/kar/karsN.jpg (solda yeni, sağda şimdiki)"""
 import json,os,glob,sys
 from PIL import Image,ImageDraw,ImageFont
-D='/home/claude/dil/'; P=json.load(open(D+'gorsel/tarif/foto_sayfalar.json',encoding='utf8')); S=json.load(open(D+'gorsel/tarif2/sayfalar.json')); e=json.load(open(D+'sozluk/eksik.json')); V={}; a0,a1=int(sys.argv[1]),int(sys.argv[2])
+D='/home/claude/dil/'; P=json.load(open(D+'gorsel/tarif/foto_sayfalar.json',encoding='utf8')); S=json.load(open(D+'gorsel/tarif2/sayfalar_gelen.json')); e=json.load(open(D+'sozluk/eksik.json')); V={}; a0,a1=int(sys.argv[1]),int(sys.argv[2])
 for l in('en','ka'):
     for m in json.load(open(D+f'program/veri/sozluk4_{l}.json'))['M']: V[l+':'+m[0]]=m[3]
 def dosya(k):
@@ -12,6 +12,7 @@ f=ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf',13); H=[]
 for s in S:
     if not a0<=s['no']<=a1: continue
     for ad,w in zip(P[f"T{s['no']:02d}"],s['w']):
+        if not os.path.exists(D+f'gorsel/kaynak/art/foto/g-{ad}.webp'): continue
         K=[]
         for t in w[0]:
             for l in('en','ka'):

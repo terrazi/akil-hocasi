@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Tarif sayfalarındaki her kare için sözlükte aynı Türkçe anlamı taşıyan bütün sözcükleri (iki dil, şimdiki resmiyle) listeler: python3 gorsel/karsilik.py 28 38"""
 import json,sys,re
-D='/home/claude/dil/'; S=json.load(open(D+'gorsel/tarif2/sayfalar.json')); P=json.load(open(D+'gorsel/tarif/foto_sayfalar.json',encoding='utf8')); e=json.load(open(D+'sozluk/eksik.json')); V=[]
+D='/home/claude/dil/'; S=json.load(open(D+'gorsel/tarif2/sayfalar_gelen.json')); P=json.load(open(D+'gorsel/tarif/foto_sayfalar.json',encoding='utf8')); e=json.load(open(D+'sozluk/eksik.json')); V=[]
 for l in('en','ka'):
     for m in json.load(open(D+f'program/veri/sozluk4_{l}.json'))['M']: V.append((l,m[0],str(m[1]),str(m[3]).replace('foto/','')))
 a0,a1=int(sys.argv[1]),int(sys.argv[2]); ID='a-zçğıöşüâîû'
