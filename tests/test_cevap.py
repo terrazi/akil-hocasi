@@ -277,3 +277,12 @@ def test_muhakeme_izi_alintiya_donusu_kaydeder(kutuphane):
     c = hat.cevapla("Memura isteği üzerine en fazla ne kadar aylıksız izin verilebilir?", "derin", kayit=False)
     iz = c.tarama["muhakeme"]
     assert iz["red"] and iz["alinti"] and iz["taslak"] == 0 and not c.uygulama
+
+
+def test_sentez_semasi_dogrudan_hukumde_gerekce_ister():
+    """Model taslağı uygulama (kuralı duruma uygulama) bölümünü boş bırakamaz; kılavuz eki de bölümü anar."""
+    from akil_hocasi.answer.hat import KILAVUZ_EKI, SENTEZ_GOREVI, SENTEZ_SEMASI
+    assert SENTEZ_SEMASI["properties"]["uygulama"]["minItems"] == 1
+    assert "uygulama" in SENTEZ_SEMASI["required"]
+    assert "en az bir cümle" in SENTEZ_GOREVI and "uygulama" in KILAVUZ_EKI
+    assert "minItems" not in SENTEZ_SEMASI["properties"]["adimlar"]

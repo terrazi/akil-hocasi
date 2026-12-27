@@ -95,17 +95,22 @@ def dogrulanmis_cikti(cevap: Cevap) -> str:
 
 
 # ============================================================================ şemalar ve görevler
-def _cumle_listesi(en_cok: int) -> dict:
-    return {"type": "array", "maxItems": en_cok, "items": {"type": "object", "properties": {
+def _cumle_listesi(en_cok: int, en_az: int = 0) -> dict:
+    sema = {"type": "array", "maxItems": en_cok, "items": {"type": "object", "properties": {
         "metin": {"type": "string"}, "kaynaklar": {"type": "array", "items": {"type": "string"}}},
         "required": ["metin", "kaynaklar"]}}
+    if en_az:
+        sema["minItems"] = en_az
+    return sema
 
 
 SENTEZ_SEMASI = {
     "type": "object",
     "properties": {
         "dogrudan_cevap": {"type": "boolean"},
-        "kisa_cevap": _cumle_listesi(3), "uygulama": _cumle_listesi(6), "adimlar": _cumle_listesi(8),
+        # uygulama en az 1 cümle: 27 Aralık teşhis sınavında gerekçesiz doğrudan hükümlerin tamamı modelin taslakta
+        # uygulamayı hiç yazmamasından (boş dizi) çıktı. dogrudan_cevap=false iken bu bölüm zaten atılır.
+        "kisa_cevap": _cumle_listesi(3), "uygulama": _cumle_listesi(6, en_az=1), "adimlar": _cumle_listesi(8),
         "dikkat": _cumle_listesi(5), "degerlendirme": _cumle_listesi(3),
         "guven": {"type": "string", "enum": ["kesin", "yoruma_acik", "hukum_yok"]},
         "acik_nokta": {"type": "string"},
@@ -116,8 +121,8 @@ SENTEZ_SEMASI = {
 
 SENTEZ_GOREVI = (
     "Verilen durum ve kaynak parçalarıyla danışman cevabı hazırla. Bölümler: kisa_cevap (sonuç, en fazla 3 cümle); "
-    "uygulama (kuralı duruma uygula: her cümlede bir şartı ya da istisnayı bu durumla karşılaştır, örn. 'Şart: … "
-    "— Bu durumda: …'); adimlar (kim, neyi, hangi belge/formla yapacak; sıralı); dikkat (süre, istisna, risk); "
+    "uygulama (kuralı duruma uygula, en az bir cümle: her cümlede bir şartı ya da istisnayı bu durumla karşılaştır, "
+    "örn. 'Şart: … — Bu durumda: …'; durum ayrıntısı eksikse şartı koşullu karşılaştır); adimlar (kim, neyi, hangi belge/formla yapacak; sıralı); dikkat (süre, istisna, risk); "
     "degerlendirme (kaynakta açıkça yazmayan çıkarım ve yorumların; yeni sayı, süre, madde yazma); guven; "
     "acik_nokta (cevaplanamayan kısım). Her bilgi cümlesinin kaynaklar alanına dayandığı kaynak kimliklerini yaz "
     "(K1, K2…). Alıntıyı harfi harfine ve çift tırnakla yap. dogrudan_cevap=false yalnızca kaynaklarda sorunun "
@@ -129,7 +134,8 @@ SENTEZ_GOREVI = (
 KILAVUZ_EKI = (
     " Kaynak bir kullanım kılavuzu ise (etiketinde sayfa no 's.' geçer): adimlar'ı kılavuzdaki sırayla yaz; ekran, "
     "menü, düğme ve alan adlarını kılavuzdaki yazımıyla çift tırnak içinde ver (örn. “Kaydet” düğmesine basılır); menü "
-    "yolunu 'A > B > C' biçiminde yaz; kılavuzda geçmeyen hiçbir ekran, menü ya da düğme adı yazma. İşlemi kullanıcı "
+    "yolunu 'A > B > C' biçiminde yaz; kılavuzda geçmeyen hiçbir ekran, menü ya da düğme adı yazma. uygulama'da "
+    "kılavuzdaki ön koşulu (yetki, belgenin durumu, hangi ekranda olunduğu) kullanıcının durumuyla karşılaştır. İşlemi kullanıcı "
     "kendisi yapar: program sisteme girmez. Hata iletisi soruluyorsa kılavuzda o iletiye karşılık gelen çözümü yaz; "
     "yoksa acik_nokta'ya kılavuzda bulunamadığını yaz.")
 
