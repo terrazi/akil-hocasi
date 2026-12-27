@@ -14,10 +14,20 @@ def dugumler():
         time.sleep(3)
     return []
 def dokun(kalip):
-    L=dugumler(); y=[b for a,b in L if re.search(kalip,a)]
+    for _ in range(15):   # yavaş sanal cihazda ekran bilgisi geç gelir: 60 sn'ye kadar beklenir
+        L=dugumler(); y=[b for a,b in L if re.search(kalip,a)]
+        if y: break
+        time.sleep(4)
     if not y: H.append(f'bulunamadı: {kalip} | ekranda: '+' / '.join(a for a,_ in L)[:300]); return
     b=y[0]; adb('shell','input','tap',str((b[0]+b[2])//2),str((b[1]+b[3])//2)); time.sleep(4)
-adb('logcat','-c'); print(adb('shell','am','start','-W','-n',P+'/.MainActivity')[-200:]); time.sleep(12); cek('1-acilis'); print([a for a,_ in dugumler()][:12])
+adb('logcat','-c'); print(adb('shell','am','start','-W','-n',P+'/.MainActivity')[-200:]); 
+def ust(): m=re.search(r'(?:topResumedActivity|mResumedActivity)[=:].*?(\S+/\S+)',adb('shell','dumpsys','activity','activities')); return m[1] if m else '?'
+def gunce(): print('--- günlük'); print('\n'.join(x[:260] for x in adb('logcat','-d','-v','time').split('\n') if re.search(r'dilprogrami|ActivityManager|ActivityTaskManager|chromium|lowmemorykiller|lmkd|FATAL|Zygote.*exit|Launcher.*(onCreate|start)|START u0',x))[-14000:])
+U=[]
+for i in range(8): time.sleep(1.5); U.append(ust()+' pid '+(adb('shell','pidof',P) or 'yok'))
+print('üstteki ekran',U)
+if P not in U[-1]: print('::warning title=Android '+api+' açılış::ana ekran önde: '+' | '.join(U)); gunce(); print(adb('shell','am','start','-W','-n',P+'/.MainActivity')[-200:]); time.sleep(8); U2=ust(); print('yeniden',U2); H+=[] if P in U2 else ['açılmıyor '+U2]
+cek('1-acilis'); print([a for a,_ in dugumler()][:12])
 dokun('^Başla'); cek('2-kisi'); y=adb('shell','uiautomator','dump','/sdcard/u.xml'); x=adb('shell','cat','/sdcard/u.xml'); m=re.search(r'<node[^>]*class="android.widget.EditText"[^>]*bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"',x)
 if m: v=[int(q) for q in m.groups()]; adb('shell','input','tap',str((v[0]+v[2])//2),str((v[1]+v[3])//2)); time.sleep(2); adb('shell','input','text','Deneme'); time.sleep(1); adb('shell','input','keyevent','66'); time.sleep(5)   # Enter: form gönderilir
 else: H.append('ad kutusu yok')

@@ -50,7 +50,7 @@ jobs:
     timeout-minutes: 45
     strategy:
       fail-fast: false
-      matrix: { api: [29, 34] }
+      matrix: { api: [29, 34], kez: [1, 2, 3] }
     steps:
       - uses: actions/checkout@v4
         with: { persist-credentials: false, sparse-checkout: "kabuk\ndeneme" }
@@ -71,4 +71,4 @@ jobs:
           script: python3 kabuk/tam_boy/ac.py cikti/Dil-Programi.apk goruntu
       - uses: actions/upload-artifact@v7
         if: always()
-        with: { name: 'teslim-android-${{ matrix.api }}', path: goruntu/, retention-days: 7 }
+        with: { name: 'teslim-android-${{ matrix.api }}-${{ matrix.kez }}', path: goruntu/, retention-days: 7 }
