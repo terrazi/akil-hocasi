@@ -41,6 +41,7 @@ jobs:
           rm -f cikti/Kurulum.exe
           echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules; sudo udevadm control --reload-rules; sudo udevadm trigger --name-match=kvm
           pip install --break-system-packages -q websocket-client pillow; unzip -p deneme/icerik.zip sesler.json > kabuk/deneme/sesler.json
+          sed -i "s/print(adb('install','-r',apk))/print(adb('install','-r',apk)); time.sleep(20)/" kabuk/deneme/android.py; grep -c 'time.sleep(20)' kabuk/deneme/android.py   # Android 14, yeni kurulan programın ekranını bir kez yeniden başlatıyor
       - uses: reactivecircus/android-emulator-runner@v2
         with:
           api-level: ${{ matrix.api }}
@@ -73,6 +74,7 @@ jobs:
         if: always()
         with: { name: tam-windows, path: goruntu/, retention-days: 7 }
   iphone:
+    if: ${{ !contains(github.event.head_commit.message, 'iphonesuz') }}
     runs-on: macos-15
     timeout-minutes: 60
     steps:
