@@ -1,0 +1,74 @@
+name: Dil programı teslim paketleri
+# Kullanıcı 27.12 07:03: "eski yerinde devam et, program tamamen bitince sileriz". teslim_parca/ içindeki imzalı APK birleştirilir, aynı içerikten Windows ve iPhone paketi kurulur; üçü de zip'siz indirilebilir dosya olur (90 gün). Yayın (release) açmaz, depoya yazmaz.
+on:
+  push:
+    branches: [dil-programi]
+    paths: ['teslim_parca/HAZIR']
+permissions:
+  contents: read
+jobs:
+  paket:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false, sparse-checkout: "kabuk\ndeneme\nbetik/uzak\nteslim_parca" }
+      - name: Araçlar
+        run: sudo apt-get update -q && sudo apt-get install -yq --no-install-recommends aapt apksigner mono-mcs libmono-system-windows-forms4.0-cil libmono-system-web-extensions4.0-cil libmono-system-drawing4.0-cil nsis
+      - name: Kur
+        run: |
+          rm -rf .git; cat teslim_parca/apk.* > dil.apk; rm teslim_parca/apk.*; sha256sum dil.apk | cut -c1-64 | diff - teslim_parca/HAZIR && apksigner verify --min-sdk-version 24 dil.apk
+          mkdir ic; unzip -q deneme/icerik.zip 'kitaplik/*' -d ic; bash betik/uzak/paketle.sh dil.apk cikti ic/kitaplik; df -h . | tail -1
+          cd cikti; echo "::notice title=Paketler::$(stat -c '%n %s' * | tr '\n' ' ')"
+      - uses: actions/upload-artifact@v7
+        with: { path: cikti/Dil-Programi.apk, archive: false, retention-days: 90 }
+      - uses: actions/upload-artifact@v7
+        with: { path: cikti/Dil-Programi-Kurulum.exe, archive: false, retention-days: 90 }
+      - uses: actions/upload-artifact@v7
+        with: { path: cikti/Dil-Programi.ipa, archive: false, retention-days: 90 }
+  windows:   # teslim edilen kurulum dosyasının kendisi
+    needs: paket
+    runs-on: windows-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false, sparse-checkout: "kabuk\ndeneme" }
+      - uses: actions/download-artifact@v8
+        with: { name: Dil-Programi-Kurulum.exe, path: cikti }
+      - name: Dene
+        shell: bash
+        env: { PYTHONUTF8: '1' }
+        run: |
+          ls -l cikti; pip install -q websocket-client pillow; python -c "import zipfile; zipfile.ZipFile('deneme/icerik.zip').extract('sesler.json','kabuk/deneme')"
+          python kabuk/deneme/windows.py cikti/Dil-Programi-Kurulum.exe goruntu
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with: { name: teslim-windows, path: goruntu/, retention-days: 7 }
+  android:   # teslim edilen APK'nın kendisi: kurulum, açılış, ekran görüntüsü (hata ayıklama kapalı olduğundan içine bağlanılmaz)
+    needs: paket
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix: { api: [29, 34] }
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false, sparse-checkout: "kabuk\ndeneme" }
+      - uses: actions/download-artifact@v8
+        with: { name: Dil-Programi.apk, path: cikti }
+      - name: Hazırlık
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules; sudo udevadm control --reload-rules; sudo udevadm trigger --name-match=kvm; ls -l cikti; pip install --break-system-packages -q websocket-client pillow
+      - uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: ${{ matrix.api }}
+          arch: x86_64
+          target: google_apis
+          disable-animations: true
+          ram-size: 3072M
+          heap-size: 512M
+          disk-size: 8000M
+          script: python3 kabuk/tam_boy/ac.py cikti/Dil-Programi.apk goruntu
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with: { name: 'teslim-android-${{ matrix.api }}', path: goruntu/, retention-days: 7 }
