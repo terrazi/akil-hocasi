@@ -4,7 +4,7 @@ import sys,json,gzip,os,time,re,shutil,numpy as np
 AD,p,DK=(sys.argv[1],int(sys.argv[2]),float(sys.argv[3])) if __name__=='__main__' else ('heart',0,0); Y='/home/claude/dil/ders_ses/'; sys.path.insert(0,Y); os.environ['SES']=AD
 import kok,en_hakem as E,soundfile as sf,subprocess,hashlib
 from en_metin import oku_metni
-N=int(os.environ.get('DILIM','80')); t0=time.time(); U=Y+'uzak/tam/'; PH=json.load(gzip.open(U+'ph.json.gz','rt',encoding='utf8')); L=json.load(gzip.open(U+'liste.json.gz','rt',encoding='utf8'))[AD][p::N]
+N=int(os.environ.get('DILIM','80')); t0=time.time(); U=Y+'uzak/tam/'; PH=json.load(gzip.open(U+'ph.json.gz','rt',encoding='utf8')); L=json.load(gzip.open(Y+'uzak/'+os.environ.get('LISTE','tam')+'/liste.json.gz','rt',encoding='utf8'))[AD][p::N]
 C=Y+f'tam_{AD}/'; Q=Y+'kusku_tam/'; os.makedirs(C,exist_ok=True); os.makedirs(Q,exist_ok=True); RF=Q+f'onar_{AD}-{p}.json'; R=json.load(open(RF)) if os.path.exists(RF) else {}
 KISA=[(0,.88),(1,.88),(4,.86),(3,.88),(0,.8),(1,.95),(2,.86)]; UZUN=[.92,.87,.97,.82,1.02]
 def kirp(x,sr):
