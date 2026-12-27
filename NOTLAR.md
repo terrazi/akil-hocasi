@@ -423,3 +423,5 @@ B2 PLANI yazıldı (ka/en plan_B2.md, 20'şer ünite). DERS B2 1-2. üniteler ya
 - 27.12 23:04 KULLANICI: isimler için de cümleler olmalı. 23:05 sordu: ayrı bölüm gerektiren başka püf noktası var mı → altı konu önerildi (özne/nesne eki değişmesi; fiil ön ekleri; ben seni–sen beni; არ/ვერ/ნუ; benzer sesler; yirmili sayılar ve saat); itiraz gelmezse "Dil bilgisi" başlığı altında (host/dilbilgisi/…) fiil ve isimden SONRA yapılacak.
 - 27.12 23:07 KULLANICI ONAYLADI: altı dil bilgisi püf noktası bölümü de olacak ve hepsi TÜRKÇE olarak, mantığıyla anlatılacak (Türkçeyle karşılaştırarak, neden böyle).
 - 27.12 23:07 PORTRE: 30 gerçek yapıt (heykel/tablo/fresk), 30 yapay (kullanıcının), kalan çerçeve.
+- 27.12 23:19 KULLANICI: "Bir bölüm daha: Türkçe ve Gürcücede ortak ya da birbirine çok yakın sözcükler" → host/dilbilgisi/ortak-sozcukler/: konulara göre, sesli; ayrıca yanıltıcı benzerler (თოფი tüfek, ჯამი kâse); köken yalnız kaynakla doğrulananda; ses değişimi mantığı Türkçe anlatılır. SIRA: fiiller → isimler → altı püf noktası → ortak sözcükler.
+- 27.12 23:20 SES: betik/dil_ses.py (site) fiil/ses.txt, ses_isim.txt, ses_dil.txt okur; iki süreç yerelde.
