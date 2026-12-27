@@ -1,7 +1,7 @@
 # Bütün İngilizce sesleri doğru ses yazımıyla (misaki → Kokoro) yeniden üretir ve denetler: python3 en_tam.py <ses> <dilim> <dakika>   (DILIM ortam değişkeni: dilim sayısı)
 #   uzak/tam/ph.json.gz {yazı:[Amerikan, İngiliz]}, uzak/tam/liste.json.gz {ses:[yazı…]} → tam_<ses>/<karma>.mp3 + kusku_tam/onar_<ses>_<dilim>.json {karma: [fark, duyulan, deneme]}
 import sys,json,gzip,os,time,re,shutil,numpy as np
-AD,p,DK=sys.argv[1],int(sys.argv[2]),float(sys.argv[3]); sys.argv=['x']; Y='/home/claude/dil/ders_ses/'; sys.path.insert(0,Y); os.environ['SES']=AD
+AD,p,DK=(sys.argv[1],int(sys.argv[2]),float(sys.argv[3])) if __name__=='__main__' else ('heart',0,0); Y='/home/claude/dil/ders_ses/'; sys.path.insert(0,Y); os.environ['SES']=AD
 import kok,en_hakem as E,soundfile as sf,subprocess,hashlib
 from en_metin import oku_metni
 N=int(os.environ.get('DILIM','80')); t0=time.time(); U=Y+'uzak/tam/'; PH=json.load(gzip.open(U+'ph.json.gz','rt',encoding='utf8')); L=json.load(gzip.open(U+'liste.json.gz','rt',encoding='utf8'))[AD][p::N]
