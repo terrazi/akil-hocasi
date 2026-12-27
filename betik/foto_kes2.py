@@ -10,7 +10,7 @@ def buda(q,en=16):   # kenarda kalan ak ızgara şeridi atılır (en çok 16 pik
         q=q[n+2 if n else 0:]
     return np.ascontiguousarray(q)
 def aralik(d,n):
-    b=np.concatenate([[0],(d>2.2).astype(int),[0]]); f=np.flatnonzero(np.diff(b)); P=[(a,z) for a,z in zip(f[::2],f[1::2]) if z-a>len(d)/n*.6]; assert len(P)==n,(P,len(d)); w=np.median([z-a for a,z in P]); assert max(abs(z-a-w) for a,z in P)<=w*.06,P; return [(int(a),int(z)) for a,z in P]
+    b=np.concatenate([[0],(d>2.2).astype(int),[0]]); f=np.flatnonzero(np.diff(b)); P=[(a,z) for a,z in zip(f[::2],f[1::2]) if z-a>len(d)/n*(.6 if n>2 else .42)]; assert len(P)==n,(P,len(d)); w=np.median([z-a for a,z in P]); assert max(abs(z-a-w) for a,z in P)<=w*.06,P; return [(int(a),int(z)) for a,z in P]
 for a in sys.argv[1:]:
     if '=' not in a: continue
     k,f=a.split('='); im=cv2.imread(f); k_=255-cv2.blur(im.min(2),(3,3)).astype(np.float32); Y=aralik(k_.mean(1),ST); X=aralik(k_.mean(0),SN); L=AD[k]

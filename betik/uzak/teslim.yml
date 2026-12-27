@@ -17,7 +17,7 @@ jobs:
         run: sudo apt-get update -q && sudo apt-get install -yq --no-install-recommends aapt apksigner mono-mcs libmono-system-windows-forms4.0-cil libmono-system-web-extensions4.0-cil libmono-system-drawing4.0-cil nsis
       - name: Kur
         run: |
-          rm -rf .git; cat teslim_parca/apk.* > dil.apk; rm teslim_parca/apk.*; sha256sum dil.apk | cut -c1-64 | diff - teslim_parca/HAZIR && apksigner verify --min-sdk-version 24 dil.apk
+          rm -rf .git; bash betik/uzak/birlestir.sh teslim_parca dil.apk; rm -r teslim_parca; apksigner verify --min-sdk-version 24 dil.apk
           mkdir ic; unzip -q deneme/icerik.zip 'kitaplik/*' -d ic; bash betik/uzak/paketle.sh dil.apk cikti ic/kitaplik; df -h . | tail -1
           cd cikti; echo "::notice title=Paketler::$(stat -c '%n %s' * | tr '\n' ' ')"
       - uses: actions/upload-artifact@v7
