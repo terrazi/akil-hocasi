@@ -3,7 +3,7 @@ name: Dil programı teslim paketleri
 on:
   push:
     branches: [dil-programi]
-    paths: ['teslim_parca/HAZIR']
+    paths: ['teslim_parca/HAZIR','teslim_parca/TETIK']
 permissions:
   contents: read
 jobs:
@@ -39,7 +39,7 @@ jobs:
         shell: bash
         env: { PYTHONUTF8: '1' }
         run: |
-          ls -l cikti; pip install -q websocket-client pillow; python -c "import zipfile; zipfile.ZipFile('deneme/icerik.zip').extract('sesler.json','kabuk/deneme')"
+          ls -l cikti; pip install -q websocket-client pillow; python -c "import zipfile,json; json.dump([x for x in json.loads(zipfile.ZipFile('deneme/icerik.zip').read('sesler.json')) if 'deneme.mp3' not in x],open('kabuk/deneme/sesler.json','w'))"   # deneme.mp3 yalnız küçük deneme içeriğinde var
           python kabuk/deneme/windows.py cikti/Dil-Programi-Kurulum.exe goruntu
       - uses: actions/upload-artifact@v7
         if: always()
