@@ -3,7 +3,7 @@
 #   ka/tr: omnilingual 300M, kuşkuluda 1B; en: Parakeet 0.6b, kuşkuluda Whisper small. Yazıya değil okunuşa göre.
 import sys,json,gzip,os,time,subprocess,numpy as np
 Y='/home/claude/dil/ders_ses/'; sys.path.insert(0,Y); p=int(sys.argv[1]); DK=float(sys.argv[2]); t0=time.time(); N=int(os.environ.get('DILIM','80'))
-L=json.load(gzip.open(Y+'uzak/denet/liste.json.gz','rt',encoding='utf8'))[p::N]; C=Y+'kusku_denet/'; os.makedirs(C,exist_ok=True); RF=C+f'onar_{p}.json'; R=json.load(open(RF)) if os.path.exists(RF) else {}
+L=json.load(gzip.open(Y+'uzak/denet/liste.json.gz','rt',encoding='utf8'))[p::N]; L=[x for x in L if not os.environ.get('DILLER') or x[2] in os.environ['DILLER'].split(',')]; C=Y+'kusku_denet/'; os.makedirs(C,exist_ok=True); RF=C+f'onar_{p}.json'; R=json.load(open(RF)) if os.path.exists(RF) else {}
 P=open(sys.argv[3],'rb'); say=[0,0]
 def ses(l,y): P.seek(y); b=P.read(l); assert b[:4]==b'\x1aE\xdf\xa3'; return np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i','-','-ar','16000','-ac','1','-f','f32le','-'],input=b,capture_output=True).stdout,'float32')
 def yaz(): json.dump(R,open(RF+'.t','w'),ensure_ascii=False); os.replace(RF+'.t',RF)
