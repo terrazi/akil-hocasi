@@ -35,10 +35,6 @@ async function ayni(a: string, b: string): Promise<boolean> {
 }
 
 // ---- deneme sayacı (kilit ve hız sınırı)
-export async function sayac(env: Env, anahtar: string): Promise<number> {
-  return (await env.DB.prepare("SELECT sayi FROM deneme WHERE anahtar=? AND bitis>?")
-    .bind(anahtar, Date.now()).first<number>("sayi")) ?? 0;
-}
 export async function artir(env: Env, anahtar: string, sure = KILIT): Promise<number> {
   const s = Date.now();
   return (await env.DB.prepare(
@@ -47,8 +43,17 @@ export async function artir(env: Env, anahtar: string, sure = KILIT): Promise<nu
     .bind(anahtar, s + sure, s).first<number>("sayi")) ?? 1;
 }
 
+/** IPv6'da bir kişi /64 aralığının tamamını kullanabilir: aralık tek adres sayılır. */
+export function agAdresi(ip: string): string {
+  if (!ip.includes(":")) return ip;
+  const [bas, son] = ip.toLowerCase().split("::"), b = bas ? bas.split(":") : [], n = son ? son.split(":").length : 0;
+  while (son !== undefined && b.length < 8 - n) b.push("0");
+  return b.slice(0, 4).join(":") + "::/64";
+}
+
 export async function kayitOl(env: Env, g: any, ip: string) {
-  if ((await artir(env, "kayit:" + ip, 60 * DK)) > 5) throw new Hata(429, "Çok fazla kayıt denemesi; bir saat sonra deneyin");
+  // Üniversite ağındaki herkes aynı adresten görünür: sınır bir birimin aynı saatte kaydolmasına izin verir
+  if ((await artir(env, "kayit:" + ip, 60 * DK)) > 40) throw new Hata(429, "Çok fazla kayıt denemesi; bir saat sonra deneyin");
   const eposta = epostaDogrula(g.eposta);
   const ad = String(g.ad ?? "").trim().slice(0, 80), birim = String(g.birim ?? "").trim().slice(0, 120);
   if (ad.length < 3) throw new Hata(400, "Adınızı ve soyadınızı yazın");
@@ -75,18 +80,19 @@ export async function kayitOl(env: Env, g: any, ip: string) {
 export async function girisDogrula(env: Env, g: any, ip: string): Promise<Kullanici> {
   const eposta = epostaDogrula(g.eposta);
   const dar = `giris:${eposta}:${ip}`, genis = `giris:${eposta}`, adres = `giris-ip:${ip}`;
-  if ((await sayac(env, dar)) >= 5 || (await sayac(env, genis)) >= 20 || (await sayac(env, adres)) >= 60)
-    throw new Hata(429, "Çok fazla hatalı deneme; 15 dakika sonra yeniden deneyin");
+  // Önce sayılır, sonra denetlenir: aynı anda gönderilen istekler sınırı aşamaz. Başarılı giriş sayacı geri alır.
+  const [a, b, c] = [await artir(env, dar), await artir(env, genis), await artir(env, adres)];
+  if (a > 5 || b > 20 || c > 100) throw new Hata(429, "Çok fazla hatalı deneme; 15 dakika sonra yeniden deneyin");
   const ozet = await parolaOzeti(env, g.anahtar);
   const k = await env.DB.prepare("SELECT * FROM kullanici WHERE eposta=?").bind(eposta).first<any>();
   if (!(await ayni(ozet, k?.parola ?? "00".repeat(32))) || !k) {
-    await artir(env, dar); await artir(env, genis); await artir(env, adres);
     await kaydet(env, k?.id ?? null, "hatali_giris");
     throw new Hata(401, "E-posta ya da parola hatalı");
   }
+  await env.DB.batch([env.DB.prepare("DELETE FROM deneme WHERE anahtar IN (?,?)").bind(dar, genis),
+    env.DB.prepare("UPDATE deneme SET sayi=MAX(0,sayi-1) WHERE anahtar=?").bind(adres)]);
   if (k.durum === "bekliyor") throw new Hata(403, "Hesabınız yönetici onayı bekliyor");
   if (k.durum !== "aktif") throw new Hata(403, "Hesabınız dondurulmuş; yöneticiye başvurun");
-  await env.DB.prepare("DELETE FROM deneme WHERE anahtar IN (?,?)").bind(dar, genis).run();
   return k;
 }
 

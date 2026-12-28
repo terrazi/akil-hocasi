@@ -82,7 +82,14 @@ const gorunum = (r: any) => ({ id: r.id, soru: r.metin, durum: r.durum, zaman: r
 export async function soruYokla(env: Env, k: Kullanici, id: number, bekle: number) {
   const r = await env.DB.prepare("SELECT * FROM soru WHERE id=? AND kullanici_id=?").bind(id, k.id).first<any>();
   if (!r) throw new Hata(404, "Soru bulunamadı");
-  if (r.durum !== "suruyor" || !r.motor_is) return gorunum(r);
+  if (r.durum !== "suruyor") return gorunum(r);
+  if (!r.motor_is) {
+    // İş motora bırakılırken istek yarıda kesildiyse soru sonsuza dek "sürüyor" kalmasın
+    if (Date.now() - r.deneme_bas < 3 * 60_000) return gorunum(r);
+    const ileti = "Cevap üretilemedi; lütfen yeniden sorun";
+    await env.DB.prepare("UPDATE soru SET durum='hata',bit=?,ileti=? WHERE id=? AND durum='suruyor' AND motor_is IS NULL").bind(Date.now(), ileti, id).run();
+    return gorunum({ ...r, durum: "hata", ileti });
+  }
   const m = (await motorGetir(env, r.motor_id))?.m;
   let y: any;
   try {

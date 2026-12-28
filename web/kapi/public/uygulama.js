@@ -274,6 +274,7 @@ async function kullanicilar(m) {
       k.durum !== "bekliyor" ? h("button", { onclick: (o) => { o.target.remove(); li.append(h("div", { className: "ana" }, form([
         alan("Geçici parola", { name: "p", ...PAROLA, type: "text", autocomplete: "off" }, "Kişiye siz iletin; ilk girişte değiştirmesi istenir."),
       ], "Geçici parolayı kaydet", async (g) => { await is(k, "parola", { anahtar: await turet(k.eposta, g.p) }); bildir("Geçici parola kaydedildi"); }))); } }, "Parola sıfırla") : "",
+      k.durum === "aktif" ? (k.rol === "yonetici" ? onayliDugme("Yöneticiliği al", "Alınsın mı?", () => is(k, "personel")) : onayliDugme("Yönetici yap", "Yetki verilsin mi?", () => is(k, "yonetici"))) : "",
       onayliDugme("Sil", "Hesap ve geçmişi silinsin mi?", () => is(k, "sil")));
     return li;
   })));
@@ -314,7 +315,7 @@ async function ayarlar(m) {
   ], "Ayarları kaydet", async (g) => { await api("yonetim/ayarlar", g); return "Ayarlar kaydedildi"; })));
 }
 const OLAY = { kayit: "Kayıt oldu", ilk_yonetici: "İlk yönetici hesabı açıldı", giris: "Giriş yaptı", hatali_giris: "Hatalı giriş denemesi", parola_degisti: "Parolasını değiştirdi",
-  kullanici_onayla: "Kullanıcı onayladı", kullanici_dondur: "Kullanıcı dondurdu", kullanici_sil: "Kullanıcı sildi", kullanici_parola: "Geçici parola verdi", motor_kaydet: "Modal hesabı kaydetti", motor_sil: "Modal hesabı sildi", ayar: "Ayar değiştirdi" };
+  kullanici_onayla: "Kullanıcı onayladı", kullanici_dondur: "Kullanıcı dondurdu", kullanici_sil: "Kullanıcı sildi", kullanici_parola: "Geçici parola verdi", kullanici_yonetici: "Yöneticilik verdi", kullanici_personel: "Yöneticiliği aldı", motor_kaydet: "Modal hesabı kaydetti", motor_sil: "Modal hesabı sildi", ayar: "Ayar değiştirdi" };
 async function kayitlar(m) {
   const v = await yukle(m, () => api("yonetim/kayitlar")); if (!v) return;
   m.append(h("ul", { className: "liste" }, v.map((k) => h("li", {}, h("div", { className: "ana" }, `${k.ad ?? "Bilinmeyen kişi"}: ${OLAY[k.olay] ?? k.olay}`), h("small", { className: "not" }, tarih(k.zaman))))));

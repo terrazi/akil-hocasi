@@ -7,15 +7,18 @@ export async function yonetim(env: Env, k: Kullanici, yontem: string, yol: strin
   switch (anahtar) {
     case "GET kullanicilar":
       return (await env.DB.prepare("SELECT id,eposta,ad,birim,rol,durum,olusturma,son_giris FROM kullanici ORDER BY durum='bekliyor' DESC, ad LIMIT 1000").all()).results;
-    case "POST kullanicilar/onayla": case "POST kullanicilar/dondur": case "POST kullanicilar/sil": case "POST kullanicilar/parola": {
+    case "POST kullanicilar/onayla": case "POST kullanicilar/dondur": case "POST kullanicilar/sil": case "POST kullanicilar/parola":
+    case "POST kullanicilar/yonetici": case "POST kullanicilar/personel": {
       if (id === k.id) throw new Hata(400, "Bu işlemi kendi hesabınızda yapamazsınız");
       const cikar = env.DB.prepare("DELETE FROM oturum WHERE kullanici_id=?").bind(id);
       const is = eylem === "onayla" ? [env.DB.prepare("UPDATE kullanici SET durum='aktif' WHERE id=?").bind(id)]
         : eylem === "dondur" ? [env.DB.prepare("UPDATE kullanici SET durum='donduruldu' WHERE id=?").bind(id), cikar]
+        : eylem === "yonetici" ? [env.DB.prepare("UPDATE kullanici SET rol='yonetici' WHERE id=? AND durum='aktif'").bind(id)]
+        : eylem === "personel" ? [env.DB.prepare("UPDATE kullanici SET rol='kullanici' WHERE id=?").bind(id)]
         : eylem === "sil" ? [env.DB.prepare("DELETE FROM kullanici WHERE id=?").bind(id)]
         : [env.DB.prepare("UPDATE kullanici SET parola=?,parola_degistir=1 WHERE id=?").bind(await parolaOzeti(env, g.anahtar), id), cikar];
       const r = await env.DB.batch(is);
-      if (!r[0].meta.changes) throw new Hata(404, "Kullanıcı bulunamadı");
+      if (!r[0].meta.changes) throw new Hata(404, "Kullanıcı bulunamadı ya da aktif değil");
       await kaydet(env, k.id, "kullanici_" + eylem, String(id));
       return { tamam: true };
     }

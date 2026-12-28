@@ -1,5 +1,5 @@
 import { Env, Hata, json, kaydet } from "./ortak.ts";
-import { CEREZ_SIL, TUR_SAYISI, girisDogrula, kayitOl, oturumAc, oturumBul, parolaOzeti, temizle, tuz } from "./kimlik.ts";
+import { CEREZ_SIL, TUR_SAYISI, agAdresi, girisDogrula, kayitOl, oturumAc, oturumBul, parolaOzeti, temizle, tuz } from "./kimlik.ts";
 import { hepsiniYokla, sec } from "./motorlar.ts";
 import { konusmaGetir, soruSor, soruYokla } from "./sorular.ts";
 import { yonetim } from "./yonetim.ts";
@@ -16,7 +16,7 @@ async function api(istek: Request, env: Env, url: URL): Promise<Response> {
     try { g = JSON.parse(ham || "{}"); } catch { throw new Hata(400, "JSON geçersiz"); }
     if (!g || typeof g !== "object" || Array.isArray(g)) throw new Hata(400, "JSON geçersiz");
   } else if (yontem !== "GET") throw new Hata(405, "Yöntem desteklenmiyor");
-  const ip = istek.headers.get("cf-connecting-ip") ?? "yerel";
+  const ip = agAdresi(istek.headers.get("cf-connecting-ip") ?? "yerel");
 
   if (y === "POST tuz") return json({ tuz: await tuz(env, g.eposta), tur: TUR_SAYISI });
   if (y === "POST kayit") return json(await kayitOl(env, g, ip));

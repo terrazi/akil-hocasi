@@ -172,3 +172,26 @@ test("tek hesapla da çalışır; motor adresi yalnız modal.run olabilir; parol
   assert.equal((await api("parola", { eski: anahtar("e"), yeni: anahtar("9") }, c)).kod, 200);
   assert.equal((await api("soru", { soru: "bir soru" }, c)).kod, 200);
 });
+
+test("eşzamanlı parola denemeleri de sınırı aşamaz; başarılı giriş ortak ağı kilitlemez", async () => {
+  await kur(0);
+  const k = await Promise.all(Array.from({ length: 12 }, () => api("giris", { eposta: "yon@x.tr", anahtar: anahtar("f") })));
+  assert.equal(k.filter((x) => x.kod === 401).length, 5);
+  await db.prepare("DELETE FROM deneme").run();
+  for (let i = 0; i < 3; i++) await giris("yon@x.tr", "a");
+  assert.equal(await db.prepare("SELECT SUM(sayi) n FROM deneme").first("n"), 0);
+  const v6 = { "cf-connecting-ip": "2001:db8::1" };
+  for (let i = 0; i < 5; i++) await api("giris", { eposta: "yon@x.tr", anahtar: anahtar("f") }, null, { "cf-connecting-ip": "2001:db8::" + i });
+  assert.equal((await api("giris", { eposta: "yon@x.tr", anahtar: anahtar("a") }, null, v6)).kod, 429);
+});
+
+test("bölük yazılmış TC no maskelenir, telefon bozulmaz; yarıda kesilen iş kapanır; ikinci yönetici atanır", async () => {
+  const y = await kur(1); const id = await personel(y);
+  let c = await giris("p@x.tr", "b");
+  const s = await api("soru", { soru: "TC 100 000 001 46, tel 535 123 45 678" }, c);
+  assert.equal(istekler[0][1].soru, "TC 100******46, tel 535 123 45 678");
+  await db.prepare("UPDATE soru SET motor_is=NULL, deneme_bas=deneme_bas-200000").run();
+  assert.equal((await api("soru/" + s.v.id, undefined, c)).v.durum, "hata");
+  await api(`yonetim/kullanicilar/${id}/yonetici`, {}, y);
+  assert.equal((await api("yonetim/kullanicilar", undefined, c)).kod, 200);
+});

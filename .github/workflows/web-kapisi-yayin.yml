@@ -1,0 +1,33 @@
+# Giriş kapısını Cloudflare'e kurar ya da günceller. Gizli değerler: CLOUDFLARE_API_TOKEN, CLOUDFLARE_ACCOUNT_ID,
+# KURULUM_KODU (yalnız ilk yönetici hesabı için). Adımlar: web/KURULUM.md
+name: Web kapısını yayımla
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency: web-kapisi-yayin
+jobs:
+  yayimla:
+    runs-on: ubuntu-latest
+    if: github.ref == 'refs/heads/main'
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: web/kapi
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: npm ci
+      - run: npm test
+      - name: Yayımla
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          KURULUM_KODU: ${{ secrets.KURULUM_KODU }}
+        run: |
+          for ad in CLOUDFLARE_API_TOKEN CLOUDFLARE_ACCOUNT_ID; do
+            [ -n "${!ad}" ] || { echo "::error::$ad gizli değeri eksik"; exit 1; }
+          done
+          node yayin.mjs
