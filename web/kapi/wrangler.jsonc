@@ -1,0 +1,12 @@
+{
+  // Akıl Hocası giriş kapısı (Cloudflare Workers ücretsiz plan + D1)
+  // Gizli değerler (wrangler secret put): BIBER, SIFRE_ANAHTARI, KURULUM_KODU
+  "name": "akilhocasi",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-08-06",
+  "workers_dev": true,
+  "preview_urls": false,
+  "observability": { "enabled": false },
+  "triggers": { "crons": ["17 */6 * * *"] },
+  "d1_databases": [{ "binding": "DB", "database_name": "akilhocasi", "database_id": "KURULUMDA_YAZILIR", "migrations_dir": "goc" }]
+}

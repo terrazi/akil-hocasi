@@ -1,0 +1,24 @@
+name: Web kapısı sınaması
+on:
+  push:
+    branches: [main]
+    paths: ["web/kapi/**", ".github/workflows/web-kapisi.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  sina:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: web/kapi
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: npm ci
+      - run: npm run tur
+      - run: npm test
+      - run: npx wrangler deploy --dry-run
