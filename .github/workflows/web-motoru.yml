@@ -1,0 +1,77 @@
+# Akıl Hocası web motorunu bir ya da birkaç Modal hesabına kurar (hepsine aynı kod, model ve kütüphane).
+# Gizli değerler (Settings > Secrets and variables > Actions), her hesap için numarasıyla:
+#   MODAL_TOKEN_ID_1, MODAL_TOKEN_SECRET_1, MODAL_TOKEN_ID_2, ...   (eksik olan hesap atlanır)
+# Kütüphane Kaggle veri turunun çıktısından alınır (KAGGLE_API_TOKEN).
+name: Web motoru
+
+on:
+  workflow_dispatch:
+    inputs:
+      hesaplar:
+        description: "Kurulacak hesap numaraları (JSON listesi)"
+        default: "[1, 2, 3, 4]"
+      model:
+        description: "Çalışacak eğitilmiş model"
+        default: "akilhocasi-4b-20261128"
+      veri_turu:
+        description: "Kütüphanenin alınacağı Kaggle veri turu"
+        default: "5"
+      gpu:
+        description: "Ekran kartı"
+        default: "T4"
+
+permissions:
+  contents: read
+
+jobs:
+  kur:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        hesap: ${{ fromJSON(inputs.hesaplar) }}
+    concurrency: web-motoru-${{ matrix.hesap }}
+    env:
+      MODAL_TOKEN_ID: ${{ secrets[format('MODAL_TOKEN_ID_{0}', matrix.hesap)] }}
+      MODAL_TOKEN_SECRET: ${{ secrets[format('MODAL_TOKEN_SECRET_{0}', matrix.hesap)] }}
+      AKILHOCASI_GPU: ${{ inputs.gpu }}
+      MODEL: ${{ inputs.model }}
+      TUR: ${{ inputs.veri_turu }}
+      HESAP: ${{ matrix.hesap }}
+    steps:
+      - name: Anahtar var mı
+        id: anahtar
+        run: |
+          if [ -n "$MODAL_TOKEN_ID" ] && [ -n "$MODAL_TOKEN_SECRET" ]; then
+            echo "var=evet" >> "$GITHUB_OUTPUT"
+          else
+            echo "::notice::Hesap $HESAP için anahtar yok; atlandı"
+          fi
+      - uses: actions/checkout@v4
+        if: steps.anahtar.outputs.var == 'evet'
+      - uses: actions/setup-python@v5
+        if: steps.anahtar.outputs.var == 'evet'
+        with:
+          python-version: "3.12"
+      - name: Araçlar
+        if: steps.anahtar.outputs.var == 'evet'
+        run: pip install -q modal==1.7.1 kaggle six
+      - name: Kütüphaneyi al
+        if: steps.anahtar.outputs.var == 'evet'
+        env:
+          KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+          KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+          KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
+        run: python kaggle/kaggle_api.py kutuphane --tur "$TUR" --hedef kutuphane_indirilen
+      - name: Motoru kur
+        if: steps.anahtar.outputs.var == 'evet'
+        run: modal deploy web/motor/akilhocasi_modal.py
+      - name: Kütüphaneyi yükle ve birimi hazırla
+        if: steps.anahtar.outputs.var == 'evet'
+        run: |
+          modal volume put akilhocasi-veri kutuphane_indirilen/kutuphane.db /kutuphane/kutuphane.db --force
+          modal run web/motor/akilhocasi_modal.py::hazirla --model "$MODEL"
+      - name: Duman testi
+        if: steps.anahtar.outputs.var == 'evet'
+        run: modal run web/motor/akilhocasi_modal.py::duman

@@ -159,6 +159,38 @@ def paylas(arg) -> None:
     derleme_paylas(hedef)        # defter llama.cpp'yi yeniden derlediyse derleme veri seti de yenilenir
 
 
+def kutuphane_ozeti(yol: Path) -> tuple[int, int]:
+    """(belge sayısı, yürürlükteki madde sayısı); dosya geçerli bir kütüphane değilse hata verir."""
+    import sqlite3
+    b = sqlite3.connect(Path(yol).resolve().as_uri() + "?mode=ro", uri=True)
+    try:
+        belge = b.execute("SELECT COUNT(*) FROM belgeler").fetchone()[0]
+        madde = b.execute("SELECT COUNT(*) FROM maddeler WHERE yururluk_bitis IS NULL").fetchone()[0]
+    finally:
+        b.close()
+    return belge, madde
+
+
+def kutuphane_indir(arg) -> None:
+    """Veri turunun çıktısındaki kütüphaneyi (kutuphane.db) indirir: web motorları sınavda ölçülen kütüphaneyle
+    çalışır. Yalnız bu dosya istenir (defter çıktısının geri kalanı indirilmez)."""
+    k = f"{kullanici()}/akilhocasi-veri-{arg.tur}"
+    hedef = Path(arg.hedef)
+    shutil.rmtree(hedef, ignore_errors=True)
+    hedef.mkdir(parents=True)
+    kaggle("kernels", "output", k, "-p", str(hedef), "--file-pattern", r"kutuphane\.db$")
+    bulunan = sorted(hedef.rglob("kutuphane.db"), key=lambda y: y.stat().st_size, reverse=True)
+    if not bulunan:
+        raise SystemExit(f"{k} çıktısında kutuphane.db yok")
+    if bulunan[0] != hedef / "kutuphane.db":
+        shutil.move(str(bulunan[0]), hedef / "kutuphane.db")
+    belge, madde = kutuphane_ozeti(hedef / "kutuphane.db")
+    if not madde:
+        raise SystemExit("İndirilen kütüphane boş (yürürlükte madde yok)")
+    boyut = (hedef / "kutuphane.db").stat().st_size / 1e6
+    print(f"Kütüphane: {belge} belge, {madde} yürürlükte madde, {boyut:.0f} MB ← {k}")
+
+
 def gorus_veri_seti() -> str:
     return f"{kullanici()}/akilhocasi-gorusler"
 
@@ -517,7 +549,7 @@ def kalan_gpu_saat() -> tuple[float | None, str]:
 def main() -> None:
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("islem", choices=["baslat", "durum", "dogrula", "paylas", "gorus_dene", "gorus_topla",
-                                     "kilavuz_dene", "kilavuz_topla"])
+                                     "kilavuz_dene", "kilavuz_topla", "kutuphane"])
     p.add_argument("asama", choices=["veri", "egit", "sinav"], nargs="?", default="veri")
     p.add_argument("--tur", type=int, default=1, help="veri turu numarası (1, 2, 3…)")
     p.add_argument("--veri-turu", type=int, default=1, help="eğitimde kullanılacak veri turu sayısı")
@@ -543,9 +575,11 @@ def main() -> None:
     p.add_argument("--sistem", default="", help="kılavuz: yalnız bu sistemler (ör. EBYS,MYS)")
     p.add_argument("--sayfa-siniri", type=int, default=40, help="kılavuz: sistem başına en çok keşif sayfası")
     p.add_argument("--belge-siniri", type=int, default=20, help="kılavuz: sistem başına en çok kılavuz")
+    p.add_argument("--hedef", default="kaggle_cikti/kutuphane", help="kutuphane: dosyanın ineceği klasör")
     arg = p.parse_args()
     {"baslat": baslat, "durum": durum, "dogrula": dogrula, "paylas": paylas, "gorus_dene": gorus_dene,
-     "gorus_topla": gorus_topla, "kilavuz_dene": kilavuz_dene, "kilavuz_topla": kilavuz_topla}[arg.islem](arg)
+     "gorus_topla": gorus_topla, "kilavuz_dene": kilavuz_dene, "kilavuz_topla": kilavuz_topla,
+     "kutuphane": kutuphane_indir}[arg.islem](arg)
 
 
 if __name__ == "__main__":

@@ -12,6 +12,7 @@ from __future__ import annotations
 
 import json
 import logging
+import re
 import threading
 from collections.abc import Callable
 from pathlib import Path
@@ -64,6 +65,30 @@ def son_egitilmis(depo: str = DEPO, zaman_asimi: float = 20, api: str = API, har
         bildirim["yayin"] = s.get("published_at", "")
         return bildirim
     return None
+
+
+def belirli(kimlik: str, depo: str = DEPO, zaman_asimi: float = 30, taban: str = "https://github.com") -> dict:
+    """Kimliği bilinen eğitilmiş modelin bildirimi (web motoru hangi modeli çalıştıracağını adıyla söyler).
+    Sürüm dosyalarının doğrudan indirme adresi kullanılır: API çağrısı yapılmadığı için paylaşılan bulut
+    adreslerinde GitHub API sınırına takılmaz. Ön sürüm de alınabilir; seçim çağıranındır."""
+    if not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9._\-]{2,79}", kimlik or ""):
+        raise IndirmeHatasi("Geçersiz model kimliği")
+    kok = f"{taban}/{depo}/releases/download/model-{kimlik}"
+    try:
+        with _istek(f"{kok}/model.json", zaman_asimi=zaman_asimi) as y:
+            bildirim = json.loads(y.read().decode("utf-8"))
+    except Exception as e:                       # ağ hatası ya da bozuk bildirim aynı sonuca varır
+        raise IndirmeHatasi(f"Model bildirimi alınamadı (model-{kimlik}): {e}") from e
+    if not isinstance(bildirim, dict):
+        raise IndirmeHatasi(f"Model bildirimi geçersiz (model-{kimlik})")
+    varliklar = {str(p.get("ad", "")): f"{kok}/{p.get('ad', '')}" for p in bildirim.get("parcalar") or []
+                 if isinstance(p, dict)}
+    varliklar["model.json"] = f"{kok}/model.json"
+    if not bildirim_gecerli(bildirim, varliklar) or bildirim["bilgi"]["kimlik"] != kimlik:
+        raise IndirmeHatasi(f"Model bildirimi geçersiz (model-{kimlik})")
+    bildirim["varliklar"] = varliklar
+    bildirim["etiket"] = f"model-{kimlik}"
+    return bildirim
 
 
 def bildirim_gecerli(b: dict, varliklar: dict) -> bool:
