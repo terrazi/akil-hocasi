@@ -1223,9 +1223,11 @@ def sema_yoklamasi(sv, ad: str, bin_klasoru: Path | None = None) -> bool | None:
                                timeout=60)
             surum = " ".join((r.stdout + r.stderr).split())[:160]
             bildir(f"llama-server sürümü ({ad}): {surum}")
-        sema = {"type": "object", "properties": {"liste": {"type": "array", "minItems": 2, "items": {
-            "type": "string", "minLength": 3}}}, "required": ["liste"]}
-        cikti = sv.sohbet([{"role": "user", "content": 'Yalnızca şunu döndür: {"liste": []}'}], max_tokens=80,
+        # Kısa ve sınırlı öğeler: 28 Aralık'taki ilk yoklamada model şemaya uyup uzun dizeler yazdı, 80 belirteçte
+        # kesilen çıktı yanlışlıkla 'çalışmıyor' sayıldı.
+        sema = {"type": "object", "properties": {"liste": {"type": "array", "minItems": 2, "maxItems": 3, "items": {
+            "type": "string", "minLength": 3, "maxLength": 12}}}, "required": ["liste"]}
+        cikti = sv.sohbet([{"role": "user", "content": 'Yalnızca şunu döndür: {"liste": []}'}], max_tokens=200,
                           sicaklik=0.0, json_sema=sema, zaman_asimi=300)
         try:
             liste = json.loads(cikti).get("liste")
@@ -1241,8 +1243,8 @@ def sema_yoklamasi(sv, ad: str, bin_klasoru: Path | None = None) -> bool | None:
 
 def muhakeme_nedeni(c) -> str:
     """Muhakeme ilkesi (doğrudan hükümlü cevapta gerekçe bölümü) için cevabın sınıfı: 'hukum_yok' (ölçülmez),
-    'gerekceli' ya da gerekçesizse boş kalma nedeni: alıntıya dönüş, model hiç yazmadı, sınama sildi,
-    düzeltmede kayboldu, diğer."""
+    'gerekceli' ya da gerekçesizse boş kalma nedeni: alıntıya dönüş, model çıktısı alınamadı (bos_cikti), model
+    hiç yazmadı, sınama sildi, düzeltmede kayboldu, diğer."""
     if getattr(getattr(c, "durum", None), "value", "") == "Doğrudan hüküm yok":
         return "hukum_yok"
     if getattr(c, "uygulama", None):
@@ -1250,6 +1252,8 @@ def muhakeme_nedeni(c) -> str:
     iz = (getattr(c, "tarama", {}) or {}).get("muhakeme", {})
     if iz.get("alinti"):
         return "alintiya_donus"
+    if iz.get("bos_cikti"):                       # model çıktısı alınamadı (zaman aşımı, bozuk JSON): alıntı taslağı
+        return "bos_cikti"
     if not iz.get("taslak"):
         return "model_yazmadi"
     if not iz.get("sinama"):
@@ -1265,6 +1269,10 @@ def muhakeme_kirilimi(cevaplar: list) -> dict[str, int]:
     for c in cevaplar:
         n = muhakeme_nedeni(c)
         sayac[n] = sayac.get(n, 0) + 1
+        if n == "bos_cikti":
+            neden = str((getattr(c, "tarama", {}) or {}).get("muhakeme", {}).get("bos_cikti", ""))
+            anahtar = "zaman_asimi" if "timed out" in neden or "Timeout" in neden else neden.split(":")[0][:30]
+            sayac[f"test:{anahtar}"] = sayac.get(f"test:{anahtar}", 0) + 1
         if n == "sinama_sildi":
             for t, k in ((getattr(c, "tarama", {}) or {}).get("muhakeme", {}).get("sinama_testleri", {}) or {}).items():
                 sayac[f"test:{t}"] = sayac.get(f"test:{t}", 0) + k

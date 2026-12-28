@@ -293,6 +293,9 @@ def ayrinti_satiri(satir: str) -> str:
                         + (f" u{m.get('uygulama', 0)}" + (f"[{gerekce}]" if gerekce not in ("gerekceli", "hukum_yok")
                                                          else "") if gerekce else "")
                         + (f" ham={(m.get('iz') or {}).get('ham', '')[:90]!r}" if gerekce == "model_yazmadi" else "")
+                        + (f" neden={str((m.get('iz') or {}).get('bos_cikti', ''))[:70]!r}" if gerekce == "bos_cikti"
+                           else "")
+                        + (" onarıldı" if (m.get("iz") or {}).get("onarildi") else "")
                         + f" kaynak={','.join(m.get('kaynak', []))[:120]}")
     parcalar.append("soru: " + str(x.get("soru", "")).replace("\n", " ")[:160])
     return " | ".join(parcalar)

@@ -78,6 +78,48 @@ def json_cikar(metin: str) -> dict | None:
         return None
 
 
+def kesik_json_onar(metin: str) -> dict | None:
+    """Belirteç sınırında ya da bağlantı kesilince yarım kalan JSON nesnesinin TAMAMLANMIŞ kısmını kurtarır: son
+    tam öğeden sonrası atılır, açık diziler ve nesneler kapatılır. Hiçbir değer uydurulmaz; yarım cümle alınmaz."""
+    bas = (metin or "").find("{")
+    if bas < 0:
+        return None
+    s = metin[bas:]
+    yigin: list[str] = []
+    dizede = kacis = False
+    kesimler: list[tuple[int, tuple[str, ...]]] = []
+    for i, ch in enumerate(s):
+        if dizede:
+            if kacis:
+                kacis = False
+            elif ch == "\\":
+                kacis = True
+            elif ch == '"':
+                dizede = False
+            continue
+        if ch == '"':
+            dizede = True
+        elif ch in "{[":
+            yigin.append(ch)
+        elif ch in "}]":
+            if yigin:
+                yigin.pop()
+            if not yigin:
+                break
+            kesimler.append((i + 1, tuple(yigin)))
+        elif ch == ",":
+            kesimler.append((i, tuple(yigin)))
+    for konum, durum in reversed(kesimler[-80:]):
+        aday = s[:konum].rstrip().rstrip(",") + "".join("}" if c == "{" else "]" for c in reversed(durum))
+        try:
+            v = json.loads(aday)
+        except json.JSONDecodeError:
+            continue
+        if isinstance(v, dict):
+            return v
+    return None
+
+
 ANLAMA_ISTEMI = (
     "Sen bir üniversite idari personeline yardım eden arama asistanısın. Görevin yalnızca soruyu "
     "çözümlemek; cevap verme. Yalnızca şu JSON'u döndür: "

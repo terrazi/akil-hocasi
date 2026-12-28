@@ -279,17 +279,34 @@ def test_muhakeme_izi_alintiya_donusu_kaydeder(kutuphane):
     assert iz["red"] and iz["alinti"] and iz["taslak"] == 0 and not c.uygulama
 
 
-def test_sentez_semasi_dogrudan_hukumde_gerekce_ister():
-    """Model taslağı uygulama (kuralı duruma uygulama) bölümünü boş bırakamaz; kılavuz eki de bölümü anar."""
-    from akil_hocasi.answer.hat import KILAVUZ_EKI, SENTEZ_GOREVI, SENTEZ_SEMASI
-    assert SENTEZ_SEMASI["properties"]["uygulama"]["minItems"] == 1
-    assert "uygulama" in SENTEZ_SEMASI["required"]
-    assert "en az bir cümle" in SENTEZ_GOREVI and "uygulama" in KILAVUZ_EKI
-    assert "minItems" not in SENTEZ_SEMASI["properties"]["adimlar"]
-
-
 def test_muhakeme_izi_ham_uygulamayi_saklar(kutuphane):
     """Teşhis: model taslağındaki ham uygulama değeri (boş dizi, boş metinli öğe, düz dize…) izde görünür."""
     hat = CevapHatti(kutuphane, DogrulamaMotoru(kutuphane, BIRINCIL), model=_HukumuKaciranModel())
     c = hat.cevapla("Memura isteği üzerine en fazla ne kadar aylıksız izin verilebilir?", "derin", kayit=False)
     assert "ham" in c.tarama["muhakeme"]
+
+
+def test_kesik_json_yalniz_tamamlanmis_kismi_kurtarir():
+    from akil_hocasi.answer.llm import kesik_json_onar
+    yarim = ('{"dogrudan_cevap": true, "kisa_cevap": [{"metin": "A", "kaynaklar": ["657/102"]}], '
+             '"uygulama": [{"metin": "Şart: \\"yarım')
+    assert kesik_json_onar(yarim) == {"dogrudan_cevap": True, "kisa_cevap": [{"metin": "A", "kaynaklar": ["657/102"]}]}
+    assert kesik_json_onar('{"a": [1, {"b": "c"}, {"d": "e') == {"a": [1, {"b": "c"}]}
+    assert kesik_json_onar('{"a": "yarım') is None and kesik_json_onar("JSON yok") is None
+
+
+def test_model_cagrisi_akisli_ister_ve_nedeni_izler(kutuphane):
+    """Yavaş işlemcide bağlantı zaman aşımına düşmesin diye istek akışlı gönderilir; hata nedeni ize yazılır."""
+    gelen = {}
+
+    class AkisliModel:
+        hazir = True
+
+        def sohbet(self, mesajlar, max_tokens=700, sicaklik=0.1, json_mod=False, json_sema=None, dusunme=False,
+                   akis=None):
+            gelen["akis"] = akis is not None
+            raise TimeoutError("timed out")
+    hat = CevapHatti(kutuphane, DogrulamaMotoru(kutuphane, BIRINCIL), model=AkisliModel())
+    iz: dict = {}
+    assert hat._model_cagir("s", "k", {"type": "object"}, 10, 0.1, iz=iz) is None
+    assert gelen["akis"] and iz["bos_cikti"].startswith("TimeoutError")

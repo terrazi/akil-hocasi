@@ -342,10 +342,12 @@ def test_muhakeme_kirilimi_gerekcesiz_hukumleri_nedenine_gore_sayar(hat_modulu):
                 N(durum=d, uygulama=[], tarama={"muhakeme": {"taslak": 0, "sinama": 0}}),
                 N(durum=d, uygulama=[], tarama={"muhakeme": {"taslak": 2, "sinama": 0,
                                                               "sinama_testleri": {"Kaynak": 2}}}),
-                N(durum=d, uygulama=[], tarama={"muhakeme": {"taslak": 2, "sinama": 1, "duzeltme": 0}})]
+                N(durum=d, uygulama=[], tarama={"muhakeme": {"taslak": 2, "sinama": 1, "duzeltme": 0}}),
+                N(durum=d, uygulama=[], tarama={"muhakeme": {"bos_cikti": "ModelHatasi: Model isteği başarısız: "
+                                                                          "timed out", "taslak": 0}})]
     assert hat_modulu.muhakeme_kirilimi(cevaplar) == {
         "hukum_yok": 1, "gerekceli": 1, "alintiya_donus": 1, "model_yazmadi": 1, "sinama_sildi": 1,
-        "test:Kaynak": 2, "duzeltmede_kayboldu": 1}
+        "test:Kaynak": 2, "duzeltmede_kayboldu": 1, "bos_cikti": 1, "test:zaman_asimi": 1}
 
 
 def test_sema_yoklamasi_zorlamayi_ayirt_eder(hat_modulu):

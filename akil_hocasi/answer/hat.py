@@ -32,7 +32,7 @@ from ..core.turkce import katla
 from ..library.db import Kutuphane, Pasaj, _terim_kok
 from ..library.sozluk import birim_oner, genislet
 from .dogrulama import DogrulamaMotoru
-from .llm import BosModel, DilModeli, json_cikar
+from .llm import BosModel, DilModeli, json_cikar, kesik_json_onar
 from .modeller import BelgeRef, Cevap, Cumle, Durum, Kaynak
 
 IlerlemeFn = Callable[[int, int, str], None]
@@ -108,9 +108,7 @@ SENTEZ_SEMASI = {
     "type": "object",
     "properties": {
         "dogrudan_cevap": {"type": "boolean"},
-        # uygulama en az 1 cümle: 27 Aralık teşhis sınavında gerekçesiz doğrudan hükümlerin tamamı modelin taslakta
-        # uygulamayı hiç yazmamasından (boş dizi) çıktı. dogrudan_cevap=false iken bu bölüm zaten atılır.
-        "kisa_cevap": _cumle_listesi(3), "uygulama": _cumle_listesi(6, en_az=1), "adimlar": _cumle_listesi(8),
+        "kisa_cevap": _cumle_listesi(3), "uygulama": _cumle_listesi(6), "adimlar": _cumle_listesi(8),
         "dikkat": _cumle_listesi(5), "degerlendirme": _cumle_listesi(3),
         "guven": {"type": "string", "enum": ["kesin", "yoruma_acik", "hukum_yok"]},
         "acik_nokta": {"type": "string"},
@@ -121,8 +119,8 @@ SENTEZ_SEMASI = {
 
 SENTEZ_GOREVI = (
     "Verilen durum ve kaynak parçalarıyla danışman cevabı hazırla. Bölümler: kisa_cevap (sonuç, en fazla 3 cümle); "
-    "uygulama (kuralı duruma uygula, en az bir cümle: her cümlede bir şartı ya da istisnayı bu durumla karşılaştır, "
-    "örn. 'Şart: … — Bu durumda: …'; durum ayrıntısı eksikse şartı koşullu karşılaştır); adimlar (kim, neyi, hangi belge/formla yapacak; sıralı); dikkat (süre, istisna, risk); "
+    "uygulama (kuralı duruma uygula: her cümlede bir şartı ya da istisnayı bu durumla karşılaştır, örn. 'Şart: … "
+    "— Bu durumda: …'); adimlar (kim, neyi, hangi belge/formla yapacak; sıralı); dikkat (süre, istisna, risk); "
     "degerlendirme (kaynakta açıkça yazmayan çıkarım ve yorumların; yeni sayı, süre, madde yazma); guven; "
     "acik_nokta (cevaplanamayan kısım). Her bilgi cümlesinin kaynaklar alanına dayandığı kaynak kimliklerini yaz "
     "(K1, K2…). Alıntıyı harfi harfine ve çift tırnakla yap. dogrudan_cevap=false yalnızca kaynaklarda sorunun "
@@ -134,8 +132,7 @@ SENTEZ_GOREVI = (
 KILAVUZ_EKI = (
     " Kaynak bir kullanım kılavuzu ise (etiketinde sayfa no 's.' geçer): adimlar'ı kılavuzdaki sırayla yaz; ekran, "
     "menü, düğme ve alan adlarını kılavuzdaki yazımıyla çift tırnak içinde ver (örn. “Kaydet” düğmesine basılır); menü "
-    "yolunu 'A > B > C' biçiminde yaz; kılavuzda geçmeyen hiçbir ekran, menü ya da düğme adı yazma. uygulama'da "
-    "kılavuzdaki ön koşulu (yetki, belgenin durumu, hangi ekranda olunduğu) kullanıcının durumuyla karşılaştır. İşlemi kullanıcı "
+    "yolunu 'A > B > C' biçiminde yaz; kılavuzda geçmeyen hiçbir ekran, menü ya da düğme adı yazma. İşlemi kullanıcı "
     "kendisi yapar: program sisteme girmez. Hata iletisi soruluyorsa kılavuzda o iletiye karşılık gelen çözümü yaz; "
     "yoksa acik_nokta'ya kılavuzda bulunamadığını yaz.")
 
@@ -312,17 +309,31 @@ class CevapHatti:
             return []
 
     def _model_cagir(self, sistem: str, kullanici: str, sema: dict, max_tokens: int, sicaklik: float,
-                     dusunme: bool = False) -> dict | None:
+                     dusunme: bool = False, iz: dict | None = None) -> dict | None:
+        """Akışlı istek: yavaş işlemcide 1400 belirteçlik bir taslak tek parça beklenirse bağlantı zaman aşımına
+        düşüyordu (27–28 Aralık işlemci sınavlarında gerekçesiz cevapların kaynağı); akışta belirteçler geldikçe
+        bağlantı canlı kalır. Yarım kalan JSON'un tamamlanmış kısmı kurtarılır. iz: başarısızlığın nedeni."""
         mesajlar = [{"role": "system", "content": sistem}, {"role": "user", "content": kullanici}]
         try:
             try:
                 cikti = self.model.sohbet(mesajlar, max_tokens=max_tokens, sicaklik=sicaklik, json_mod=True,
-                                          json_sema=sema, dusunme=dusunme)
-            except TypeError:                     # sade arayüzlü modeller
-                cikti = self.model.sohbet(mesajlar, max_tokens=max_tokens, sicaklik=sicaklik, json_mod=True)
-        except Exception:  # noqa: BLE001 - model hatasında kural tabanlı yola düşülür
+                                          json_sema=sema, dusunme=dusunme, akis=lambda _p: None)
+            except TypeError:
+                try:
+                    cikti = self.model.sohbet(mesajlar, max_tokens=max_tokens, sicaklik=sicaklik, json_mod=True,
+                                              json_sema=sema, dusunme=dusunme)
+                except TypeError:                 # sade arayüzlü modeller
+                    cikti = self.model.sohbet(mesajlar, max_tokens=max_tokens, sicaklik=sicaklik, json_mod=True)
+        except Exception as e:  # noqa: BLE001 - model hatasında kural tabanlı yola düşülür
+            if iz is not None:
+                iz["bos_cikti"] = f"{type(e).__name__}: {str(e)[:100]}"
             return None
-        return json_cikar(cikti)
+        veri = json_cikar(cikti)
+        if veri is None:
+            veri = kesik_json_onar(cikti)
+            if iz is not None:
+                iz["onarildi" if veri is not None else "bos_cikti"] = f"bozuk JSON, {len(cikti or '')} karakter"
+        return veri
 
     # ------------------------------------------------------------------ ana giriş
     def cevapla(self, soru: str, mod: str = "derin", ilerleme: IlerlemeFn | None = None,
@@ -681,14 +692,14 @@ class CevapHatti:
             for o in self.ogrenme.benzer_ornekler(cevap.soru, n_ornek):
                 sistem += f"\n\nÖRNEK (doğrulanmış önceki cevap; yalnızca biçim için):\nSORU: {o['soru']}\nCEVAP: {o['cikti']}"
         dusun = bool(self.ayar("yordama", "dusunme_kipi")) and zorluk == "zor"
+        iz = cevap.tarama.setdefault("muhakeme", {})
         veri = self._model_cagir(sistem, taslak_girdisi(cevap.soru, cevap.kaynaklar, cevap.cozumleme),
-                                 SENTEZ_SEMASI, 1400, float(self.ayar("sentez", "sicaklik")), dusunme=dusun)
+                                 SENTEZ_SEMASI, 1400, float(self.ayar("sentez", "sicaklik")), dusunme=dusun, iz=iz)
         if not veri:
-            cevap.tarama.setdefault("muhakeme", {})["bos_cikti"] = True
+            iz.setdefault("bos_cikti", "boş çıktı")
             if dogrudan:
                 self._alintiya_dayali_taslak(cevap)
             return
-        iz = cevap.tarama.setdefault("muhakeme", {})
         if veri.get("dogrudan_cevap") is False:
             iz["red"] = True                                         # model doğrudan hüküm olmadığını söyledi
         ham = veri.get("uygulama", "<yok>")
