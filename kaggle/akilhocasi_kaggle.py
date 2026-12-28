@@ -1138,6 +1138,9 @@ def sina(veri_k: Path, bin_k: Path, temel: Path, yeni: Path, sinir: int, bitis: 
                 else:
                     os.environ["CUDA_VISIBLE_DEVICES"] = onceki
 
+        for ad, sv in sunucular.items():
+            sema_yoklamasi(sv, ad, bin_k if ad == "temel" else None)
+
         def calis(ad: str) -> None:
             s = servisler(k, anlam)
             s.hat.model = SunucuModeli(sunucular[ad], ad, dusunme_destegi=False)
@@ -1208,6 +1211,32 @@ def _sira(anahtarlar: list[str], beklenen: list[str]) -> int:
         if any(a == d or a.startswith(d + "/") for d in beklenen):
             return i
     return 0
+
+
+def sema_yoklamasi(sv, ad: str, bin_klasoru: Path | None = None) -> bool | None:
+    """llama-server JSON şemasını (minItems dahil) gerçekten zorluyor mu? Model boş liste istense de şema en az iki
+    öğe ister: uyan çıktı zorlamanın çalıştığını gösterir. 27 Aralık: işlemci sınavı (kaynaktan en yeni llama.cpp)
+    'uygulama' için minItems 1 eklendikten sonra da boş gerekçe verdi."""
+    try:
+        if bin_klasoru is not None:
+            r = subprocess.run([str(bin_klasoru / "llama-server"), "--version"], capture_output=True, text=True,
+                               timeout=60)
+            surum = " ".join((r.stdout + r.stderr).split())[:160]
+            bildir(f"llama-server sürümü ({ad}): {surum}")
+        sema = {"type": "object", "properties": {"liste": {"type": "array", "minItems": 2, "items": {
+            "type": "string", "minLength": 3}}}, "required": ["liste"]}
+        cikti = sv.sohbet([{"role": "user", "content": 'Yalnızca şunu döndür: {"liste": []}'}], max_tokens=80,
+                          sicaklik=0.0, json_sema=sema, zaman_asimi=300)
+        try:
+            liste = json.loads(cikti).get("liste")
+        except (ValueError, AttributeError):
+            liste = None
+        calisiyor = isinstance(liste, list) and len(liste) >= 2
+        bildir(f"Şema zorlaması ({ad}): {'ÇALIŞIYOR' if calisiyor else 'ÇALIŞMIYOR'} — çıktı: {cikti[:160]!r}")
+        return calisiyor
+    except Exception as e:  # noqa: BLE001 - teşhis sınavı engellemez
+        bildir(f"Şema yoklaması yapılamadı ({ad}): {e}")
+        return None
 
 
 def muhakeme_nedeni(c) -> str:

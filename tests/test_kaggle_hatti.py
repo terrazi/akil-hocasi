@@ -346,3 +346,16 @@ def test_muhakeme_kirilimi_gerekcesiz_hukumleri_nedenine_gore_sayar(hat_modulu):
     assert hat_modulu.muhakeme_kirilimi(cevaplar) == {
         "hukum_yok": 1, "gerekceli": 1, "alintiya_donus": 1, "model_yazmadi": 1, "sinama_sildi": 1,
         "test:Kaynak": 2, "duzeltmede_kayboldu": 1}
+
+
+def test_sema_yoklamasi_zorlamayi_ayirt_eder(hat_modulu):
+    class Sv:
+        def __init__(self, cikti):
+            self.cikti = cikti
+
+        def sohbet(self, mesajlar, **k):
+            assert k["json_sema"]["properties"]["liste"]["minItems"] == 2
+            return self.cikti
+    assert hat_modulu.sema_yoklamasi(Sv('{"liste": ["abc", "def"]}'), "t") is True
+    assert hat_modulu.sema_yoklamasi(Sv('{"liste": []}'), "t") is False
+    assert hat_modulu.sema_yoklamasi(Sv("bozuk"), "t") is False

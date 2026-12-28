@@ -286,3 +286,10 @@ def test_sentez_semasi_dogrudan_hukumde_gerekce_ister():
     assert "uygulama" in SENTEZ_SEMASI["required"]
     assert "en az bir cümle" in SENTEZ_GOREVI and "uygulama" in KILAVUZ_EKI
     assert "minItems" not in SENTEZ_SEMASI["properties"]["adimlar"]
+
+
+def test_muhakeme_izi_ham_uygulamayi_saklar(kutuphane):
+    """Teşhis: model taslağındaki ham uygulama değeri (boş dizi, boş metinli öğe, düz dize…) izde görünür."""
+    hat = CevapHatti(kutuphane, DogrulamaMotoru(kutuphane, BIRINCIL), model=_HukumuKaciranModel())
+    c = hat.cevapla("Memura isteği üzerine en fazla ne kadar aylıksız izin verilebilir?", "derin", kayit=False)
+    assert "ham" in c.tarama["muhakeme"]

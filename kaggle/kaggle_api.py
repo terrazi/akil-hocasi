@@ -292,6 +292,7 @@ def ayrinti_satiri(satir: str) -> str:
         parcalar.append(f"{ad}: {isaret} ({m.get('durum', '')}) h{m.get('havuz_sira', 0)} s{m.get('sunulan_sira', 0)}"
                         + (f" u{m.get('uygulama', 0)}" + (f"[{gerekce}]" if gerekce not in ("gerekceli", "hukum_yok")
                                                          else "") if gerekce else "")
+                        + (f" ham={(m.get('iz') or {}).get('ham', '')[:90]!r}" if gerekce == "model_yazmadi" else "")
                         + f" kaynak={','.join(m.get('kaynak', []))[:120]}")
     parcalar.append("soru: " + str(x.get("soru", "")).replace("\n", " ")[:160])
     return " | ".join(parcalar)

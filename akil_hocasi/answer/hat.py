@@ -688,8 +688,13 @@ class CevapHatti:
             if dogrudan:
                 self._alintiya_dayali_taslak(cevap)
             return
+        iz = cevap.tarama.setdefault("muhakeme", {})
         if veri.get("dogrudan_cevap") is False:
-            cevap.tarama.setdefault("muhakeme", {})["red"] = True    # model doğrudan hüküm olmadığını söyledi
+            iz["red"] = True                                         # model doğrudan hüküm olmadığını söyledi
+        ham = veri.get("uygulama", "<yok>")
+        iz["ham"] = (json.dumps(ham, ensure_ascii=False) if not isinstance(ham, str) else ham)[:240]
+        if "uygulama" not in veri:
+            iz["anahtarlar"] = list(veri)[:10]
         self._taslagi_uygula(cevap, veri)
 
     def _elestir_duzelt(self, cevap: Cevap, coz, dersler: list[str], dk: DusunceKaydi, ek: list[str],
