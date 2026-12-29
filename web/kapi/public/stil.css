@@ -36,7 +36,10 @@ a{color:var(--ana)}
 /* giriş ve kayıt */
 .kapi{max-width:430px;margin:0 auto;padding:36px 16px}
 .marka{text-align:center;margin-bottom:22px}
-.marka img{width:min(250px,70%);height:auto}
+.sahne{position:relative;aspect-ratio:4/3;margin:-10px 0 4px}
+.sahne img{height:88%;width:auto;margin-top:4%;transition:opacity .7s}
+.sahne video{position:absolute;inset:0;width:100%;height:100%;opacity:0;transition:opacity .7s;mix-blend-mode:multiply;-webkit-mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent);mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent)}
+.sahne.oynuyor img{opacity:0}.sahne.oynuyor video{opacity:1}
 .marka h1{font-size:28px;margin:10px 0 2px}.marka p{color:var(--metin2)}
 .kutu,.kart{background:var(--yuzey);border:1px solid var(--cizgi);border-radius:16px;padding:20px}
 .kapi .kutu{box-shadow:var(--golge)}
@@ -216,5 +219,5 @@ main>.not{margin-top:0;margin-bottom:14px}
 .yazi>.kart>.cipler{margin-bottom:12px}
 .sistem .araclar{margin-top:16px}
 ::placeholder{color:var(--soluk);opacity:1}
-[data-tema=koyu] .marka img{background:#fff;border-radius:24px;padding:14px}
+[data-tema=koyu] .sahne{background:#fff;border-radius:24px;margin-bottom:16px}
 .serit button{position:relative}.sayi-rozet{position:absolute;top:3px;right:8px;min-width:19px;height:19px;border-radius:10px;padding:0 5px;background:#D9AE5F;color:#112746;font-size:12px;line-height:19px;text-align:center}

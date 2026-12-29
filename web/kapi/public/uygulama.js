@@ -74,9 +74,29 @@ temaUygula(sakla("tema") ?? (matchMedia("(prefers-color-scheme:dark)").matches ?
 function temaDegistir() { const t = document.documentElement.dataset.tema === "koyu" ? "acik" : "koyu"; temaUygula(t); sakla("tema", t); }
 
 // ---------------------------------------------------------------- giriş, kayıt, parola
+/** Giriş ekranı açılışı: logo hareketlenir, bitince yerini yine durağan logoya bırakır. Olmazsa logo olduğu gibi kalır. */
+let acilisOynadi = false;
+async function acilisOynat() {
+  const sahne = kok.querySelector(".sahne");
+  if (acilisOynadi || !sahne || matchMedia("(prefers-reduced-motion:reduce)").matches || navigator.connection?.saveData) return;
+  acilisOynadi = true;
+  const v = document.createElement("video");
+  v.muted = v.playsInline = true; v.setAttribute("aria-hidden", "true"); v.disablePictureInPicture = true;
+  let adres;
+  try {
+    // Bütün dosya önce indirilir: takılmadan oynar, parça parça istek desteklemeyen sunucuda Safari'de de çalışır
+    const y = await fetch(v.canPlayType('video/mp4; codecs="avc1.64001f"') ? "/acilis.mp4" : "/acilis.webm");
+    if (!y.ok || !sahne.isConnected) return;
+    v.src = adres = URL.createObjectURL(await y.blob());
+    v.onended = () => { sahne.classList.remove("oynuyor"); setTimeout(() => { v.remove(); URL.revokeObjectURL(adres); }, 900); };
+    sahne.append(v);
+    await v.play();
+    sahne.classList.add("oynuyor");
+  } catch { v.remove(); if (adres) URL.revokeObjectURL(adres); }
+}
 const kapi = (altbaslik, ...ic) => {
   nesil++; sayfa = "";
-  kok.replaceChildren(h("div", { className: "kapi" }, h("div", { className: "marka" }, h("img", { src: "/logo.webp", alt: "Akıl Hocası – Kamu Danışmanı", width: 640, height: 656 }), h("p", {}, altbaslik)), ...ic));
+  kok.replaceChildren(h("div", { className: "kapi" }, h("div", { className: "marka" }, h("div", { className: "sahne" }, h("img", { src: "/logo.webp", alt: "Akıl Hocası – Kamu Danışmanı", width: 640, height: 656 })), h("p", {}, altbaslik)), ...ic));
 };
 const PAROLA = { type: "password", minLength: 10, maxLength: 200 };
 
@@ -88,6 +108,7 @@ function girisEkrani(metin, hata) {
     await api("giris", { eposta: v.eposta, anahtar: await turet(v.eposta, v.parola) });
     await basla();
   })), h("p", { className: "gecis" }, "Hesabınız yok mu? ", h("button", { onclick: () => kayitEkrani() }, "Kayıt ol")));
+  acilisOynat();
 }
 
 function kayitEkrani() {

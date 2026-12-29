@@ -33,7 +33,7 @@ const mf = new Miniflare({ modules: true, script: c.outputFiles[0].text, compati
 const db = await mf.getD1Database("DB");
 for (const d of readdirSync("goc").sort()) for (const s of readFileSync("goc/" + d, "utf8").replace(/--.*$/gm, "").split(";")) if (s.trim()) await db.prepare(s).run();
 const BASLIK = Object.fromEntries(readFileSync("public/_headers", "utf8").split("\n").filter((s) => /^\s+\S+:/.test(s)).map((s) => { const i = s.indexOf(":"); return [s.slice(0, i).trim(), s.slice(i + 1).trim()]; }));
-const TUR = { ".html": "text/html; charset=utf-8", ".js": "text/javascript", ".css": "text/css", ".svg": "image/svg+xml", ".json": "application/json", ".png": "image/png", ".webp": "image/webp" };
+const TUR = { ".html": "text/html; charset=utf-8", ".js": "text/javascript", ".css": "text/css", ".svg": "image/svg+xml", ".json": "application/json", ".png": "image/png", ".webp": "image/webp", ".mp4": "video/mp4", ".webm": "video/webm" };
 createServer(async (i, y) => {
   if (i.url.startsWith("/api/")) {
     const p = []; for await (const x of i) p.push(x);
