@@ -74,26 +74,30 @@ temaUygula(sakla("tema") ?? (matchMedia("(prefers-color-scheme:dark)").matches ?
 function temaDegistir() { const t = document.documentElement.dataset.tema === "koyu" ? "acik" : "koyu"; temaUygula(t); sakla("tema", t); }
 
 // ---------------------------------------------------------------- giriş, kayıt, parola
-/** Giriş ekranı açılışı: logo hareketlenir. Videonun ilk ve son karesi durağan logonun aynısıdır (aynı yer, aynı boy);
- *  bu yüzden değişim geçişsiz yapılır ve görünmez. Video oynamazsa logo olduğu gibi kalır. */
+/** Giriş ekranı açılışı: logo hareketlenir. Videonun ilk karesi logonun yazısız hâli, son karesi
+ *  tamamıdır (aynı yer, aynı boy); değişim bu yüzden görünmez. Yazılar videoda oluşana dek gizlidir (.sessiz).
+ *  Video oynamazsa logo yazısıyla birlikte durağan kalır. */
 let acilisOynadi = false;
 async function acilisOynat() {
   const sahne = kok.querySelector(".sahne");
   if (acilisOynadi || !sahne || matchMedia("(prefers-reduced-motion:reduce)").matches || navigator.connection?.saveData) return;
   acilisOynadi = true;
+  const marka = sahne.parentElement; marka.classList.add("sessiz");
   const v = document.createElement("video");
   v.muted = v.playsInline = true; v.setAttribute("aria-hidden", "true"); v.disablePictureInPicture = true;
   let adres;
   try {
     // Bütün dosya önce indirilir: takılmadan oynar, parça parça istek desteklemeyen sunucuda Safari'de de çalışır
     const y = await fetch(v.canPlayType('video/mp4; codecs="avc1.64001f"') ? "/acilis.mp4" : "/acilis.webm");
-    if (!y.ok || !sahne.isConnected) return;
+    if (!y.ok) throw new Error("video yok");
+    if (!sahne.isConnected) return;
     v.src = adres = URL.createObjectURL(await y.blob());
-    v.onended = () => { sahne.classList.remove("oynuyor"); v.remove(); URL.revokeObjectURL(adres); };
+    v.ontimeupdate = () => { if (v.currentTime > 7.5) marka.classList.remove("sessiz"); };
+    v.onended = () => { marka.classList.remove("sessiz"); sahne.classList.remove("oynuyor"); v.remove(); URL.revokeObjectURL(adres); };
     sahne.append(v);
     await v.play();
     sahne.classList.add("oynuyor");
-  } catch { v.remove(); if (adres) URL.revokeObjectURL(adres); }
+  } catch { marka.classList.remove("sessiz"); v.remove(); if (adres) URL.revokeObjectURL(adres); }
 }
 const kapi = (altbaslik, ...ic) => {
   nesil++; sayfa = "";

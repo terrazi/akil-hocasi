@@ -39,6 +39,7 @@ a{color:var(--ana)}
 .sahne{position:relative;aspect-ratio:4/3;margin:-10px 0 4px}
 .sahne img{height:88%;width:auto;margin-top:4%}
 .sahne video{position:absolute;inset:0;width:100%;height:100%;opacity:0;mix-blend-mode:multiply;-webkit-mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent);mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent)}
+.marka p{transition:opacity .8s}.marka.sessiz p{opacity:0}.marka.sessiz .sahne img{clip-path:inset(0 0 22.4% 0)}
 .sahne.oynuyor img{opacity:0}.sahne.oynuyor video{opacity:1}
 .marka h1{font-size:28px;margin:10px 0 2px}.marka p{color:var(--metin2)}
 .kutu,.kart{background:var(--yuzey);border:1px solid var(--cizgi);border-radius:16px;padding:20px}
