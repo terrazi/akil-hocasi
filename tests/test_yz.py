@@ -288,3 +288,10 @@ def test_uzun_maddenin_devami_da_vektorlenir(kutuphane, tmp_path, sahte_exe):
         assert len({i for i, _ in sonuc}) == len(sonuc)           # madde bir kez döner
     finally:
         s.durdur()
+
+
+def test_hangi_belgeyi_kastettigi_belirsiz_soru_ayiklanir():
+    from akil_hocasi.yz.oz_gelisim import belirsiz_gonderme
+    assert belirsiz_gonderme("Bu formu doldurmam gerekiyor mu?") and belirsiz_gonderme("Bu maddeye göre başvurabilir miyim?")
+    assert not belirsiz_gonderme("657 sayılı Kanun'un 104. maddesindeki izin, bu maddeye göre ücretli midir?")
+    assert not belirsiz_gonderme("Yıllık iznim kaç gün?") and not belirsiz_gonderme("Bu durumda ne yapmalıyım?")

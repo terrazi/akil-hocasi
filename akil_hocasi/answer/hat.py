@@ -308,6 +308,9 @@ DUZELTME_GOREVI = (
 
 
 class CevapHatti:
+    # Anlam aramasının ilk sonucunun kelime aramasının birincisine oranı ve her sırada azalması
+    ANLAM_BAS, ANLAM_ADIM = 0.85, 0.05
+
     @property
     def sinanan_ders(self) -> int | None:
         """Gelişim döngüsünde geçici olarak etkin sayılan aday ders; yalnız sınavı yürüten iş parçacığında geçerli."""
@@ -639,7 +642,7 @@ class CevapHatti:
             # altında kalır: tam ağırlıkta sorudaki sözcükleri birebir taşıyan kaynağı birinciliktan düşürüyordu.
             # İkisinin de bulduğu öne geçer.
             for sira, (madde_id, benzerlik) in enumerate(self.anlam.ara(sorgu, k)):
-                agirlik = taban * max(0.45, 0.85 - 0.05 * sira)
+                agirlik = taban * max(0.45, self.ANLAM_BAS - self.ANLAM_ADIM * sira)
                 if madde_id in havuz:
                     p = havuz[madde_id]
                     p.anlam = max(p.anlam, benzerlik)
@@ -667,6 +670,8 @@ class CevapHatti:
         sabit_id = {p.madde_id for p in sabit}
         kalan = sorted((p for p in havuz.values() if p.madde_id not in sabit_id),
                        key=lambda x: (x.belge_turu in ("emsal", "ipucu"), -x.skor))
+        sirali = cesitle(sabit + kalan, max(n, 10), sabit=len(sabit))
+        cevap.tarama["sirali"] = [f"{p.belge_kimlik}/{p.madde_no}" for p in sirali]     # ölçüm: kaynak sayısı etkisi
         pasajlar = cesitle(sabit + kalan, n, sabit=len(sabit))
         cevap.kaynaklar = [Kaynak(f"K{i}", p) for i, p in enumerate(pasajlar, 1)]
 

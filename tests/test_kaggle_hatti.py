@@ -361,3 +361,25 @@ def test_sema_yoklamasi_zorlamayi_ayirt_eder(hat_modulu):
     assert hat_modulu.sema_yoklamasi(Sv('{"liste": ["abc", "def"]}'), "t") is True
     assert hat_modulu.sema_yoklamasi(Sv('{"liste": []}'), "t") is False
     assert hat_modulu.sema_yoklamasi(Sv("bozuk"), "t") is False
+
+
+def test_tarama_denemeleri_her_ayari_olcer(hat_modulu, kutuphane, tmp_path, monkeypatch, capsys):
+    monkeypatch.setattr(hat_modulu, "CALISMA", tmp_path)
+    s = hat_modulu.servisler(kutuphane)
+    hat_modulu.tarama_denemeleri(s.hat, None, [{"soru": "yıllık izin kaç gün", "beklenen_dayanak": ["657/102"],
+                                                "tur": "sentetik", "id": "s1"}])
+    cikti = capsys.readouterr().out
+    assert cikti.count("DENEME [") == 2 * len(hat_modulu.TARAMA_DENEMELERI) and "ilk8=" in cikti
+
+
+def test_yayimli_modelle_kiyaslanamazsa_kapi_kapanir(hat_modulu, tmp_path, monkeypatch):
+    from types import SimpleNamespace
+    m = tmp_path / "akilhocasi-4b-20270102-0320.gguf"
+    m.write_bytes(b"x")
+    karne = {"notlar": {}, "basari": 0.5, "kritik": 0, "toplam": 1, "dogrulanan": 1}
+    monkeypatch.setattr(hat_modulu, "llama_dogrula", lambda b, m: b)
+    monkeypatch.setattr(hat_modulu, "sina", lambda *a: (karne, karne, (True, "iyi")))
+    hat_modulu.sinav_ve_bilgi(tmp_path, tmp_path, m, "qwen3.5-4b", m, SimpleNamespace(ogrenci="4B", sinav=1),
+                              "qwen3.5-4b", 8, {}, [], 0)
+    b = json.loads(m.with_suffix(".json").read_text("utf-8"))
+    assert b["egitim"]["kapi"] is False and "20270102-0320" in b["ad"]

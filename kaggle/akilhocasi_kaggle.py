@@ -1011,6 +1011,11 @@ def sinav_sorulari(veri_k: Path, sinir: int) -> list[dict]:
                                     "id": str(x.get("id", ""))})
                 except (ValueError, KeyError):
                     continue
+    from akil_hocasi.yz.oz_gelisim import belirsiz_gonderme
+    once = len(sorular)
+    sorular = [s for s in sorular if s["tur"] != "sentetik" or not belirsiz_gonderme(s["soru"])]
+    if once > len(sorular):
+        bildir(f"Hangi belgeyi kastettiği belli olmayan {once - len(sorular)} sentetik soru sınavdan çıkarıldı")
     # sıra: gerçek, gerçek, kılavuz, sentetik dönüşümlü; süre erken bitse de her türden soru sınanmış olur
     gruplar = {"g": [s for s in sorular if s["tur"] not in ("sentetik", "kilavuz")],
                "k": [s for s in sorular if s["tur"] == "kilavuz"],
@@ -1064,6 +1069,13 @@ def tarama_testi(arg) -> None:
     n = k.db.execute("SELECT SUM(mulga), SUM(length(metin)>1500), SUM(length(metin)>2400), COUNT(*) FROM maddeler"
                      " WHERE yururluk_bitis IS NULL").fetchone()
     bildir(f"Kütüphane: {n[3]} madde, mülga {n[0]}, 1500 karakterden uzun {n[1]}, 2400'den uzun {n[2]}")
+    if getattr(arg, "deneme", False):
+        try:
+            return tarama_denemeleri(hat, anlam, sorular)
+        finally:
+            if sa is not None:
+                sa.durdur()
+            k.kapat()
     kayitlar, toplam = [], {}
     alinti = {"n": 0, "ilk kaynak": 0, "soruyu en çok karşılayan": 0}
     try:
@@ -1132,6 +1144,40 @@ def tarama_testi(arg) -> None:
         bildir(f"  ISKA [{r['tur']}] {r['id']} beklenen={','.join(r['beklenen'])[:90]} h{r['havuz_sira']} | "
                f"sunulan={','.join(r['sunulan'])[:160]} | başlık: {'; '.join(r['basliklar'])[:160]} | "
                f"soru: {r['soru'][:260]}".replace("\n", " "))
+
+
+TARAMA_DENEMELERI = [            # (ad, strateji ayarı, ANLAM_BAS, ANLAM_ADIM)
+    ("bugünkü", 0.5, 0.85, 0.05), ("12 anlam adayı", 1.0, 0.85, 0.05), ("12 aday, yavaş azalma", 1.0, 0.85, 0.03),
+    ("12 aday, güçlü", 1.0, 0.95, 0.03), ("12 aday, çok güçlü", 1.0, 1.05, 0.04)]
+
+
+def tarama_denemeleri(hat, anlam, sorular: list[dict]) -> None:
+    """Birleştirme ayarlarını aynı sorularda karşılaştırır (sorgu vektörleri bir kez hesaplanır). Seçim 'ayar'
+    yarısına göre yapılır, 'kontrol' yarısı genel iyileşme olduğunu doğrular."""
+    if anlam is not None:
+        asil, bellek = anlam.sorgu_vektoru, {}
+        anlam.sorgu_vektoru = lambda q: bellek[q] if q in bellek else bellek.setdefault(q, asil(q))
+    asil_ayar = hat.ayar
+    satirlar = []
+    for ad, agirlik, bas_, adim in TARAMA_DENEMELERI:
+        t0 = time.monotonic()
+        hat.ANLAM_BAS, hat.ANLAM_ADIM = bas_, adim
+        hat.ayar = lambda y, a, w=agirlik: w if a == "anlam_agirligi" else asil_ayar(y, a)
+        s: dict[str, list] = {}
+        for x in sorular:
+            c = hat.cevapla(x["soru"], "derin", kayit=False, yalniz_tarama=True)
+            sira = _sira(c.tarama.get("sirali", []), x["beklenen_dayanak"])
+            grup = x["tur"] if x["tur"] in ("kilavuz", "sentetik") else "gercek"
+            for g in (_yari(x["id"] or x["soru"][:80]), grup):
+                s.setdefault(g, []).append((sira, bool(_sira(c.tarama.get("havuz", []), x["beklenen_dayanak"]))))
+        for g, v in sorted(s.items()):
+            yuzde = " ".join(f"ilk{n}=%{100 * sum(0 < r <= n for r, _ in v) / len(v):.1f}" for n in (1, 6, 8, 10))
+            satirlar.append(f"DENEME [{ad}] {g} ({len(v)}): {yuzde} havuz=%{100 * sum(h for _, h in v) / len(v):.1f}")
+            bildir(satirlar[-1])
+        bildir(f"  ({(time.monotonic() - t0) / 60:.0f} dk)")
+    model_k = CALISMA / MODEL_ADI
+    model_k.mkdir(parents=True, exist_ok=True)
+    (model_k / "EGITIM_RAPORU.md").write_text("# Tarama denemeleri\n\n" + "\n".join(f"- {x}" for x in satirlar), "utf-8")
 
 
 def sina(veri_k: Path, bin_k: Path, temel: Path, yeni: Path, sinir: int, bitis: float):
@@ -1437,6 +1483,7 @@ def main() -> None:
     s.add_argument("--model-adi", default="", help="girdilerdeki hangi model (ör. akilhocasi-4b-20261114)")
     s.add_argument("--teshis", action="store_true",
                    help="teşhis sınavı: soru başına ayrıntı toplanır; yayımlı sürüm ve kapı kararı değişmez")
+    s.add_argument("--deneme", action="store_true", help="--yalniz-tarama ile: arama ayarlarını karşılaştır")
     s.add_argument("--yalniz-tarama", action="store_true",
                    help="hızlı tarama testi: dil modeli yok; doğru kaynak bulunup modele sunuluyor mu (~30 dk)")
     for yok in ("--epoch", "--en-cok-belirtec", "--sinav-payi-saat"):          # ortak defter satırı için

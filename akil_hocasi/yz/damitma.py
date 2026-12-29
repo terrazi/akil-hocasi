@@ -411,6 +411,8 @@ class Damitici:
         sentetik = [h for h in sentetik if h["id"] not in self.islenen]
         ek = [h for h in ek if h["id"] not in self.islenen]
         # sırayla karıştırılır: süre bitse de hem mevzuat çalışma soruları hem kılavuz/kullanıcı soruları işlenmiş olur
+        from .oz_gelisim import belirsiz_gonderme
+        sentetik = [h for h in sentetik if not belirsiz_gonderme(h["soru"])]
         havuz = []
         for i in range(max(len(sentetik), len(ek))):
             havuz.extend(x[i] for x in (ek, sentetik) if i < len(x))

@@ -31,8 +31,22 @@ SORU_SEMASI = {"type": "object", "properties": {"sorular": {"type": "array", "ma
 SORU_GOREVI = (
     "Aşağıdaki mevzuat maddesini oku. Bir üniversitenin idari personelinin (personel, maaş, satın alma, yazı işleri "
     "vb.) bu maddeyle cevaplanabilecek, gerçek hayatta sorabileceği en fazla iki soru yaz. Soruyu günlük dille, "
-    "durum anlatarak sor; kanun numarası, madde numarası ve maddenin cümlelerini kopyalama. Madde idari personeli "
+    "durum anlatarak sor; soru tek başına anlaşılsın ('bu form', 'bu madde' deme); kanun numarası, madde numarası ve maddenin cümlelerini kopyalama. Madde idari personeli "
     "ilgilendirmiyorsa boş liste döndür.")
+
+
+_GONDERME = re.compile(r"\bbu\s+(?:form|madde|bolum|fikra|bent|gorev tanim)\w*")
+_GONDERME_KANUN = re.compile(r"\bbu\s+(?:kanun|yonetmeli|yonerge|duzenleme)\w*")
+_ACIK_BELGE = re.compile(r"\bfrm\b|\bgor\.\d|\d{3,4}\s+sayili[^.;?]{0,80}madde|madde\w*\s+\d|\d+\W{0,2}(?:inci|nci|uncu|ncu)?\s+madde")
+
+
+def belirsiz_gonderme(soru: str) -> bool:
+    """Soru, okuyanın bilemeyeceği bir belgeye mi gönderiyor ("bu formu doldurmam gerekir mi")? Hangi form ya da
+    madde olduğu yazılmadığı için cevaplanamaz: ne eğitim örneği ne sınav sorusu olur."""
+    k = katla(soru)
+    if _GONDERME.search(k):
+        return not _ACIK_BELGE.search(k)
+    return bool(_GONDERME_KANUN.search(k)) and "sayili" not in k
 
 
 def _kapsama(soru: str, metin: str) -> float:
@@ -89,7 +103,7 @@ class GeceZekaCalismasi:
                 continue
             for q in (json_cikar(cikti) or {}).get("sorular", [])[:2]:
                 soru = str(q.get("soru", "")).strip()
-                gecerli = 15 <= len(soru) <= 300 and _kapsama(soru, r["metin"] + " " + (r["baslik"] or "")) >= 0.25
+                gecerli = 15 <= len(soru) <= 300 and not belirsiz_gonderme(soru) and _kapsama(soru, r["metin"] + " " + (r["baslik"] or "")) >= 0.25
                 kullanim = "sinav" if int(hashlib.md5(soru.encode()).hexdigest(), 16) % 3 == 0 else "egitim"
                 try:
                     with self.k._kilit, self.k.db:
