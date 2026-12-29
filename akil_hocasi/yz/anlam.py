@@ -16,26 +16,13 @@ SEMA = """
 CREATE TABLE IF NOT EXISTS yz_anlam (
     madde_id INTEGER PRIMARY KEY, model TEXT NOT NULL, sha TEXT NOT NULL, vektor BLOB NOT NULL
 );
-CREATE TABLE IF NOT EXISTS yz_anlam_ek (
-    madde_id INTEGER NOT NULL, parca INTEGER NOT NULL, model TEXT NOT NULL, vektor BLOB NOT NULL,
-    PRIMARY KEY (madde_id, parca)
-);
 """
 VARSAYILAN_TALIMAT = ("Given a question from a Turkish public university administrative employee, retrieve the "
                       "legislation articles that answer it")
 
 
-PARCA, ORTUSME, EN_COK_PARCA = 2400, 200, 10
-
-
-def devam_parcalari(metin: str) -> list[str]:
-    """Uzun maddenin ilk vektöre sığmayan devamı, örtüşen parçalar hâlinde."""
-    adim = PARCA - ORTUSME
-    return [metin[i:i + PARCA] for i in range(adim, len(metin) - ORTUSME, adim)][:EN_COK_PARCA] if len(metin) > PARCA else []
-
-
 def madde_metni(baslik: str, belge: str, madde_no: str, metin: str) -> str:
-    return f"{belge} — madde {madde_no}" + (f" ({baslik})" if baslik else "") + f"\n{metin[:PARCA]}"
+    return f"{belge} — madde {madde_no}" + (f" ({baslik})" if baslik else "") + f"\n{metin[:2400]}"
 
 
 class AnlamDizini:
@@ -100,45 +87,18 @@ class AnlamDizini:
             islenen += len(parti)
             if ilerleme:
                 ilerleme(islenen, len(satirlar))
-        if len(satirlar) < sinir and not (durdur is not None and durdur.is_set()):
-            islenen += self._devamlari_isle(sinir - len(satirlar), durdur, belge_kimligi)
         if islenen:
             with self._kilit:
                 self._matris = None
         return islenen
 
-    def _devamlari_isle(self, sinir: int, durdur, belge_kimligi: str) -> int:
-        """Uzun maddelerin (disiplin, izin, ek ödeme gibi) ilk 2400 karakterden sonrası da aranabilsin."""
-        satirlar = self.k.db.execute(
-            "SELECT m.id, m.madde_no, m.baslik, m.metin, b.baslik AS belge FROM maddeler m"
-            " JOIN belgeler b ON b.id=m.belge_id WHERE m.yururluk_bitis IS NULL AND m.mulga=0 AND length(m.metin)>?"
-            " AND NOT EXISTS (SELECT 1 FROM yz_anlam_ek e WHERE e.madde_id=m.id AND e.model=?)"
-            " AND (?='' OR b.kimlik=?) ORDER BY m.id LIMIT ?",
-            (PARCA, self.model_kimlik, belge_kimligi, belge_kimligi, sinir)).fetchall()
-        n = 0
-        for r in satirlar:
-            if durdur is not None and durdur.is_set():
-                break
-            v = self.sunucu.vektor([madde_metni(r["baslik"] or "", r["belge"], r["madde_no"], p)
-                                    for p in devam_parcalari(r["metin"])])
-            with self.k._kilit, self.k.db:
-                self.k.db.execute("DELETE FROM yz_anlam_ek WHERE madde_id=?", (r["id"],))
-                for i, x in enumerate(v):
-                    self.k.db.execute("INSERT INTO yz_anlam_ek(madde_id, parca, model, vektor) VALUES(?,?,?,?)",
-                                      (r["id"], i, self.model_kimlik, x.astype(np.float16).tobytes()))
-            n += 1
-        return n
-
     def _yukle(self) -> None:
-        sayi = self.k.db.execute("SELECT (SELECT COUNT(*) FROM yz_anlam WHERE model=?) + (SELECT COUNT(*) FROM yz_anlam_ek WHERE model=?)",
-            (self.model_kimlik, self.model_kimlik)).fetchone()[0]
+        sayi = self.k.db.execute("SELECT COUNT(*) FROM yz_anlam WHERE model=?", (self.model_kimlik,)).fetchone()[0]
         if self._matris is not None and sayi == self._surum:
             return
         satirlar = self.k.db.execute(
             "SELECT a.madde_id, a.vektor FROM yz_anlam a JOIN maddeler m ON m.id=a.madde_id"
-            " WHERE a.model=? AND m.yururluk_bitis IS NULL UNION ALL"
-            " SELECT e.madde_id, e.vektor FROM yz_anlam_ek e JOIN maddeler m ON m.id=e.madde_id"
-            " WHERE e.model=? AND m.yururluk_bitis IS NULL", (self.model_kimlik, self.model_kimlik)).fetchall()
+            " WHERE a.model=? AND m.yururluk_bitis IS NULL", (self.model_kimlik,)).fetchall()
         if not satirlar:
             self._matris = np.zeros((0, 1), dtype=np.float32)
             self._kimlikler = np.zeros(0, dtype=np.int64)
@@ -161,9 +121,5 @@ class AnlamDizini:
             if q.shape[0] != self._matris.shape[1]:
                 return []
             skor = self._matris @ q
-            sonuc: dict[int, float] = {}                     # madde en iyi parçasıyla, bir kez
-            for i in np.argsort(-skor):
-                sonuc.setdefault(int(self._kimlikler[i]), float(skor[i]))
-                if len(sonuc) >= k:
-                    break
-            return list(sonuc.items())
+            en_iyi = np.argsort(-skor)[:k]
+            return [(int(self._kimlikler[i]), float(skor[i])) for i in en_iyi]

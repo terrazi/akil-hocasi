@@ -271,25 +271,6 @@ def test_kurulum_plani_egitilmis_modeli_secer(kutuphane, tmp_path, monkeypatch):
     assert "egitilmis" not in [p["kimlik"] for p in yz.kurulum_plani()]
 
 
-def test_uzun_maddenin_devami_da_vektorlenir(kutuphane, tmp_path, sahte_exe):
-    from akil_hocasi.yz.anlam import devam_parcalari
-    metin = "Madde 5 – " + "Genel hükümler uygulanır. " * 150 + "Refakat izni en çok üç aydır."
-    assert "".join(devam_parcalari(metin))[-29:] == metin[-29:] and devam_parcalari("kısa") == []
-    kutuphane.belge_kaydet(tur="kanun", kimlik="999", baslik="Deneme Kanunu", metin=metin, sha256="uzun")
-    s = LlamaSunucusu(str(_model_dosyasi(tmp_path, "anlam", "anlam")), "anlam", 512, 2, sahte_exe, tmp_path)
-    s.baslat()
-    try:
-        d = AnlamDizini(kutuphane, s, "anlam")
-        while d.eksikleri_isle(512):
-            pass
-        n = kutuphane.db.execute("SELECT COUNT(*) FROM yz_anlam_ek").fetchone()[0]
-        assert n == len(devam_parcalari(metin)) and d.eksikleri_isle(512) == 0
-        sonuc = d.ara("refakat izni", 50)
-        assert len({i for i, _ in sonuc}) == len(sonuc)           # madde bir kez döner
-    finally:
-        s.durdur()
-
-
 def test_hangi_belgeyi_kastettigi_belirsiz_soru_ayiklanir():
     from akil_hocasi.yz.oz_gelisim import belirsiz_gonderme
     assert belirsiz_gonderme("Bu formu doldurmam gerekiyor mu?") and belirsiz_gonderme("Bu maddeye göre başvurabilir miyim?")
