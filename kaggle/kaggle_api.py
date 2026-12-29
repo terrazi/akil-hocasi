@@ -511,6 +511,37 @@ def dogrula(arg) -> None:
     kaggle("kernels", "list", "--mine", "--page-size", "20")
     print("Kaggle kimliği çalışıyor.")
     kota_goster()
+    paylasilanlar()
+
+
+def paylasilanlar() -> None:
+    """Başkalarının bu hesapla paylaştığı defterler ve durumları (yalnız okuma). Günlükler herkese açık olduğundan
+    defter sahibinin adı yazılmaz."""
+    try:
+        from kaggle.api.kaggle_api_extended import KaggleApi
+        from kagglesdk.kernels.types.kernels_api_service import ApiGetKernelSessionStatusRequest, ApiListKernelsRequest
+        from kagglesdk.kernels.types.kernels_enums import KernelsListViewType
+        api = KaggleApi()
+        api.authenticate()
+        with api.build_kaggle_client() as istemci:
+            hizmet = istemci.kernels.kernels_api_client
+            istek = ApiListKernelsRequest()
+            istek.group, istek.page_size = KernelsListViewType.COLLABORATION, 50
+            ben = kullanici().lower()
+            digerleri = [k for k in hizmet.list_kernels(istek).kernels or [] if not str(k.ref).lower().startswith(ben + "/")]
+            print(f"PAYLAŞILAN DEFTER: {len(digerleri)}")
+            for k in digerleri:
+                sahip, ad = str(k.ref).split("/")[-2:]
+                try:
+                    d = ApiGetKernelSessionStatusRequest()
+                    d.user_name, d.kernel_slug = sahip, ad
+                    y = hizmet.get_kernel_session_status(d)
+                    durum_ = f"{getattr(y.status, 'name', y.status)} {str(y.failure_message or '')[:200]}"
+                except Exception as e:  # noqa: BLE001
+                    durum_ = f"durum okunamadı ({type(e).__name__})"
+                print(f"  {ad} · son çalışma {k.last_run_time} · {durum_}")
+    except Exception as e:  # noqa: BLE001
+        print(f"(paylaşılan defterler okunamadı: {type(e).__name__}: {str(e)[:200]})")
 
 
 def kota_goster() -> dict | None:
