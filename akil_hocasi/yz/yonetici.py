@@ -136,6 +136,16 @@ class YZYoneticisi:
                     eksik.append(m)
         return eksik
 
+    def kurulum_plani(self) -> list[dict]:
+        """Tarayıcıdaki "Modeli indir ve kur" düğmesinin kuracakları. Belleği yeten bilgisayarda genel model yerine
+        eğitilmiş Akıl Hocası modeli kurulur (kimlik "egitilmis"; sınavı geçmiş en yeni sürüm indirilir)."""
+        plan = [{"kimlik": m.kimlik, "tur": m.tur, "ad": m.ad, "gb": m.yaklasik_gb} for m in self.eksik_kurulum()]
+        egitilmis = any((m.get("egitim") or {}).get("kapi") for m in self.ozel_modeller())
+        if not egitilmis and bellek_gb()[0] + 0.5 >= 7.5:
+            plan = [p for p in plan if p["tur"] != "sohbet"]
+            plan.append({"kimlik": "egitilmis", "tur": "sohbet", "ad": "Akıl Hocası 4B (kendi eğittiğimiz model)", "gb": 2.7})
+        return plan
+
     def durum(self) -> dict:
         s = self._sohbet_secimi()
         a = self.secili("anlam")

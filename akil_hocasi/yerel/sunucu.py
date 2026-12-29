@@ -66,7 +66,7 @@ class Uygulama:
     """/api uçları. Her uç (yöntem, yol parçaları, gövde, kullanıcı) alır; JSON'a çevrilecek değer döndürür."""
 
     def __init__(self, servisler, depo: Depo, model_kur: Callable[[], None] | None = None,
-                 kurulum_durumu: Callable[[], str] = lambda: "", gemini_kur=GeminiModeli):
+                 kurulum_durumu: Callable[[], tuple[str, str]] = lambda: ("", ""), gemini_kur=GeminiModeli):
         self.s, self.d = servisler, depo
         self.zincir = Zincir(servisler, depo, gemini_kur)
         self.model_kur, self.kurulum_durumu, self._gemini_kur = model_kur, kurulum_durumu, gemini_kur
@@ -294,11 +294,11 @@ class Uygulama:
                                       "gemini_yazi": g.get("gemini_yazi") is True, "yerel_yine": g.get("yerel_yine") is True})
         elif yontem != "GET" or yol:
             raise Hata(404, "Bulunamadı")
-        y = self.s.yz.durum()
+        y, (kurulum, hata) = self.s.yz.durum(), self.kurulum_durumu()
         z = self.d.zeka(k["id"])
         return {"sira": self.zincir.durum(k["id"]), "gemini_var": bool(z["gemini"]), "gemini_yazi": z["gemini_yazi"], "yerel_yine": z["yerel_yine"],
-                "model": {"kurulu": bool(y["sohbet"]), "kurulum": self.kurulum_durumu(),
-                          "eksik": [{"ad": m.ad, "gb": m.yaklasik_gb} for m in self.s.yz.eksik_kurulum()] if y["sunucu_var"] else []}}
+                "model": {"kurulu": bool(y["sohbet"]), "kurulum": kurulum, "hata": hata, "kullanilan": y["model_adi"] if y["hazir"] else "",
+                          "eksik": [{"ad": p["ad"], "gb": p["gb"]} for p in self.s.yz.kurulum_plani()] if y["sunucu_var"] else []}}
 
     # ---- yönetim
     def _yonetim(self, yontem: str, yol: list[str], g: dict, k: dict) -> object:

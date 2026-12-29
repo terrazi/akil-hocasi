@@ -15,7 +15,7 @@ class TarayiciArayuzu(QObject):
     def __init__(self, servisler, pencere):
         super().__init__(pencere)
         self.depo = Depo(servisler.yollar.kok / "yerel.db")
-        uyg = Uygulama(servisler, self.depo, self._kur.emit, lambda: pencere.kurulum_metni)
+        uyg = Uygulama(servisler, self.depo, self._kur.emit, lambda: (pencere.kurulum_metni, pencere.kurulum_hatasi))
         try:
             self.sunucu = YerelSunucu(uyg).baslat()
         except Exception:

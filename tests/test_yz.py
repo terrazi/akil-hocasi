@@ -235,3 +235,22 @@ def test_istekler_onbellek_dostu_siralanir():
     assert m1[1]["content"].startswith("KAYNAKLAR: uzun blok") and m1[1]["content"].endswith("GÖREV: Taslak yaz.")
     sade = [{"role": "user", "content": "x"}]
     assert onbellek_dostu(sade) is sade
+
+
+def test_kurulum_plani_egitilmis_modeli_secer(kutuphane, tmp_path, monkeypatch):
+    from akil_hocasi.config import Ayarlar, Yollar
+    from akil_hocasi.yz import yonetici
+    yollar = Yollar(tmp_path / "veri").olustur()
+    yz = yonetici.YZYoneticisi(yollar, Ayarlar(yollar.ayarlar), kutuphane)
+    monkeypatch.setattr(yonetici, "bellek_gb", lambda: (7.8, 4.0))
+    assert [p["kimlik"] for p in yz.kurulum_plani()] == ["qwen3-embedding-0.6b", "egitilmis"]
+    _model_dosyasi(yollar.modeller, "qwen3.5-4b", "sohbet")                # genel model kurulu: eğitilmiş yine önerilir
+    assert "egitilmis" in [p["kimlik"] for p in yz.kurulum_plani()]
+    _model_dosyasi(yollar.modeller, "qwen3-embedding-0.6b", "anlam")
+    m = _model_dosyasi(yollar.modeller, "akilhocasi-4b-20261128", "sohbet")
+    m.with_suffix(".json").write_text(json.dumps({"kimlik": "akilhocasi-4b-20261128", "ad": "a", "tur": "sohbet",
+                                                  "dosya": m.name, "oncelik": 80, "egitim": {"kapi": True}}))
+    assert yz.kurulum_plani() == [] and yz.secili("sohbet")["kimlik"] == "akilhocasi-4b-20261128"
+    m.unlink()
+    monkeypatch.setattr(yonetici, "bellek_gb", lambda: (5.9, 3.0))         # az bellek: küçük genel model
+    assert "egitilmis" not in [p["kimlik"] for p in yz.kurulum_plani()]

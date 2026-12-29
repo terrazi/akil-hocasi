@@ -151,6 +151,7 @@ class AnaPencere(QMainWindow):
         self.setMinimumSize(1080, 700)
         self._cikiliyor = False
         self.tarayici_arayuzu = None                 # program tarayıcıda çalışıyorsa TarayiciArayuzu
+        self.kurulum_hatasi = ""
         self.kurulum_metni = ""                      # model indirme / başlatma durumu (tarayıcı arayüzü gösterir)
         self._tarama: TaramaCalisani | None = None
         self._takip: TakipCalisani | None = None
@@ -441,7 +442,27 @@ class AnaPencere(QMainWindow):
         kutu.open()
 
     def model_kurulumunu_baslat(self) -> None:
-        self._model_kur([m.kimlik for m in self.s.yz.eksik_kurulum()])
+        """Tarayıcıdaki düğme: önce anlam modeli (küçük), ardından eğitilmiş Akıl Hocası modeli."""
+        surum = getattr(self, "_surum_calisani", None)
+        if (self._indirme and self._indirme.isRunning()) or (surum is not None and surum.isRunning()):
+            return
+        self.kurulum_hatasi = ""
+        kimlikler = [p["kimlik"] for p in self.s.yz.kurulum_plani()]
+        katalogdan = [k for k in kimlikler if k != "egitilmis"]
+        if katalogdan:
+            self._model_kur(katalogdan)
+            if "egitilmis" in kimlikler:
+                self._indirme.finished.connect(self._egitilmis_kur)
+        elif kimlikler:
+            self._egitilmis_kur()
+
+    def _egitilmis_kur(self) -> None:
+        def hata(m: str) -> None:
+            self.kurulum_metni, self.kurulum_hatasi = "", m
+        self._surum_modeli_indir()
+        self.kurulum_metni = "Eğitilmiş model aranıyor…"
+        self._surum_calisani.ilerleme.connect(self._kurulum_ilerledi)
+        self._surum_calisani.hata.connect(hata)
 
     def _model_kur(self, kimlikler: list) -> None:
         if not kimlikler:
@@ -458,8 +479,9 @@ class AnaPencere(QMainWindow):
         self._indirme.bitti.connect(self._model_kuruldu)
         self._indirme.start()
 
-    def _kurulum_ilerledi(self, inen, toplam, _mesaj) -> None:
-        self.kurulum_metni = f"Model indiriliyor: %{int(100 * inen / toplam)}" if toplam else "Model indiriliyor…"
+    def _kurulum_ilerledi(self, inen, toplam, mesaj) -> None:
+        mesaj = mesaj or "Model indiriliyor"
+        self.kurulum_metni = f"{mesaj}: %{int(100 * inen / toplam)}" if toplam else f"{mesaj}…"
 
     def _model_kuruldu(self, sonuc: dict) -> None:
         self.kurulum_metni = ""
