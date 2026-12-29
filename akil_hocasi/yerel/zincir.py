@@ -20,7 +20,7 @@ from datetime import UTC, datetime, timedelta
 
 from ..answer.llm import BosModel
 from ..answer.modeller import Durum
-from ..answer.web_arastirma import WebArama, arastir, cevaba_ekle
+from ..answer.web_arastirma import TekArama, WebArama, cevaba_ekle, cevap_icin, on_bulgular
 from ..core.maskeleme import metni_maskele, tc_kimlik_gecerli
 from ..web.motor import cevap_sozlugu, tur_ozeti
 from .depo import Depo, coz
@@ -189,6 +189,8 @@ class ModalHavuzu:
 
 # ---------------------------------------------------------------------------- zincir
 class Zincir:
+    arama_bekle = 4.0
+
     def __init__(self, servisler, depo: Depo, gemini_kur=GeminiModeli, arama_kur=WebArama):
         self._arama_kur = arama_kur
         self.s, self.d, self.modal = servisler, depo, ModalHavuzu(depo)
@@ -225,9 +227,8 @@ class Zincir:
         c = hat.cevapla(g["soru"], g["mod"], ilerleme=ilerleme, kayit=kayit, baglam=SohbetBaglami(g["turlar"]) if g["turlar"] else None)
         w = None
         gozcu = isinstance(hat.model, _Gozcu)
-        if g.get("web") is not None and g["mod"] == "derin" and not (gozcu and hat.model.hata):
-            # Bu bilgisayardaki model yavaştır: daha az ve daha kısa parça okur
-            w = arastir(hat, c.soru, c, g["web"], lambda m: ilerleme(0, 0, m), *((3, 900) if kayit else (5, 1500)))
+        if g.get("web") is not None and not (gozcu and hat.model.hata):
+            w = cevap_icin(hat, c, g["mod"], g["web"], lambda m: ilerleme(0, 0, m), yavas=kayit)
             if gozcu:
                 hat.model.hata = None                    # internet bölümü yazılamadıysa hazır resmî cevap atılmaz
         return {"cevap": cevaba_ekle(cevap_sozlugu(c), w), "tur": tur_ozeti(c)}
@@ -262,12 +263,16 @@ class Zincir:
         return self._hatla(self.s.yz.model, is_, tur, gorev, bildir), "Bu bilgisayardaki yapay zekâ"
 
     def calistir(self, kim: int, gorev: dict, bildir: Callable[[str], None], ayar: dict | None = None,
-                 alinti: bool = True) -> dict | None:
+                 alinti: bool = True, on: Callable[[dict], None] | None = None) -> dict | None:
         """gorev: {"soru","mod","turlar"} ya da {"istek": doğrulanmış yazı isteği}. Dönüş: {"cevap","tur"}.
-        ayar: kayıtlı ayarın üstüne geçer. alinti=False: hiçbir yapay zekâ çalışmadıysa None döner."""
+        ayar: kayıtlı ayarın üstüne geçer. alinti=False: hiçbir yapay zekâ çalışmadıysa None döner.
+        on: internette bulunan ilk alıntılar, model çalışmaya başlamadan buraya verilir."""
         z = {**self.d.zeka(kim), **(ayar or {})}
         if "istek" not in gorev:
-            gorev = {**gorev, "web": self._arama_kur(coz(z["arama"])) if z["web"] else None}
+            gorev = {**gorev, "web": TekArama(self._arama_kur(coz(z["arama"])), self.arama_bekle) if z["web"] else None}
+            if on and gorev["web"] is not None:
+                bildir("İnternette araştırılıyor")
+                on(on_bulgular(maskele(gorev["soru"]), gorev["web"]))
         denenen: list[dict] = []
         yedek = None
         with self._kilit:

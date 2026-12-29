@@ -10,6 +10,7 @@ from __future__ import annotations
 import json
 import logging
 import re
+import time
 import urllib.error
 import urllib.request
 from collections.abc import Callable
@@ -20,7 +21,8 @@ from ..core.turkce import katla
 from ..crawler.beyaz_liste import IKINCIL
 from ..library.db import Pasaj
 from .dogrulama import DogrulamaMotoru
-from .modeller import Cevap, Cumle, Kaynak
+from .llm import BosModel
+from .modeller import Cevap, Cumle, Durum, Kaynak
 
 log = logging.getLogger("akilhocasi")
 ADRES = "https://api.tavily.com/search"
@@ -85,6 +87,24 @@ class WebArama:
             raise AramaHatasi("internet araması sonuç vermedi; ücretsiz arama anahtarı girin")
         return [r for r in sonuc if isinstance(r, dict) and str(r.get("url", "")).startswith("https://")
                 and not any(_alan(r["url"]) == a or _alan(r["url"]).endswith("." + a) for a in IKINCIL)]
+
+
+class TekArama:
+    """Bir sorunun araması bir kez yapılır; ön bulgular ve sıradaki yapay zekâlar aynı sonucu kullanır."""
+
+    def __init__(self, arama, bekle: float = 4.0):
+        self._arama, self._bekle, self._bulunan = arama, bekle, {}
+
+    def ara(self, sorgu: str, n: int = 6) -> list[dict]:
+        if sorgu not in self._bulunan:
+            try:
+                self._bulunan[sorgu] = self._arama.ara(sorgu, n)
+            except AramaHatasi as e:
+                if "sınırı doldu" not in str(e):
+                    raise
+                time.sleep(self._bekle)                  # sınır çoğu kez anlıktır: bir kez daha denenir
+                self._bulunan[sorgu] = self._arama.ara(sorgu, n)
+        return self._bulunan[sorgu]
 
 
 # ---------------------------------------------------------------------------- sayfadan ilgili parça
@@ -167,6 +187,24 @@ def arastir(hat, soru: str, resmi: Cevap | None, arama: WebArama, bildir: Callab
     cikti["kaynaklar"] = [{"kid": k.kid, "etiket": k.etiket, "url": k.pasaj.kaynak_url, "alan": _alan(k.pasaj.kaynak_url),
                            "resmi": resmi_site(k.pasaj.kaynak_url)} for k in kaynaklar if k.kid in kullanilan]
     return cikti
+
+
+class _Modelsiz:
+    model = BosModel()
+
+
+def on_bulgular(soru: str, arama) -> dict:
+    """Yapay zekâ çalışmadan önce gösterilecek kısa alıntılar (saniyeler sürer)."""
+    return arastir(_Modelsiz, soru, None, arama)
+
+
+def cevap_icin(hat, c: Cevap, mod: str, arama, bildir: Callable[[str], None] = lambda _m: None, yavas: bool = False) -> dict:
+    """Hızlı cevapta kısa alıntı; derin araştırmada ya da resmî kaynakta hüküm yoksa sayfaları model okur.
+    yavas: bilgisayardaki model, resmî cevap varken daha az ve daha kısa parça okur."""
+    yok = c.durum == Durum.HUKUM_YOK
+    if mod != "derin" and not yok:
+        return on_bulgular(c.soru, arama)
+    return arastir(hat, c.soru, c, arama, bildir, *((3, 900) if yavas and not yok else (5, 1200 if yavas else 1500)))
 
 
 def duz_metin(w: dict) -> str:

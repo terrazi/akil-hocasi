@@ -76,6 +76,7 @@ class Ortam:
         self.s = types.SimpleNamespace(hat=hat_kur(kutuphane), yz=yz, kutuphane=kutuphane)
         self.d, self.arama = Depo(":memory:"), Arama()
         self.uyg = Uygulama(self.s, self.d, gemini_kur=lambda _a: self.gemini, arama_kur=lambda _a: self.arama)
+        self.uyg.zincir.arama_bekle = 0
         self.sunucu = YerelSunucu(self.uyg, port=0).baslat()
         self.cerez = ""
 
@@ -244,7 +245,8 @@ def test_internet_bolumu_ayri_ve_sinanmis(o):
     assert w["kaynaklar"] == [{"kid": "W1", "etiket": "Aylıksız izin nasıl alınır?", "url": Arama.SAYFA["url"], "alan": "blog.example", "resmi": False}]
     assert "blog.example" in c["duz_metin"] and TC not in "".join(o.arama.gelen)
     n = len(o.arama.gelen)
-    assert "web" not in o.sor(mod="hizli") or len(o.arama.gelen) > n                           # hızlı cevapta aranmaz
+    h = o.sor(mod="hizli")["web"]                                        # hızlı cevapta kısa alıntı, modelsiz
+    assert len(o.arama.gelen) == n + 1 and h["bulgular"][0]["tur"] == "alinti"
     o.sira("modal", "gemini", "yerel", web=False)
     n = len(o.arama.gelen)
     assert "web" not in o.sor() and len(o.arama.gelen) == n
@@ -259,6 +261,31 @@ def test_internet_modelsiz_alintiyla_ve_hatada_resmi_cevap_kalir(o):
     assert c["web"] == {"hata": "internet araması sınırı doldu"} and c["kaynaklar"]
     o.arama.hata, o.arama.sonuc = None, [{"title": "x", "url": "https://a.example", "content": "ilgisiz sayfa " * 20}]
     assert o.sor()["web"]["kaynaklar"] == []
+
+
+def test_internet_modelden_once_gosterilir_ve_bir_kez_aranir(o):
+    o.s.yz.model = Model("yerel-model")
+    sira = []
+    asil = o.s.yz.model.sohbet
+    o.s.yz.model.sohbet = lambda *a, **k: (sira.append("model"), asil(*a, **k))[1]
+    n = len(o.arama.gelen)
+    y = o.uyg.zincir.calistir(0, {"soru": SORU, "mod": "derin", "turlar": []}, lambda _m: None, {"sira": ["yerel"], "kapali": [], "web": True},
+                              alinti=False, on=lambda w: sira.append(w["bulgular"][0]["tur"]))
+    assert sira[0] == "alinti" and "model" in sira and y["cevap"]["web"]["bulgular"] and len(o.arama.gelen) == n + 1
+
+
+def test_arama_siniri_anlik_ise_yeniden_denenir():
+    class A:
+        n = 0
+
+        def ara(self, sorgu, n=6):
+            self.n += 1
+            if self.n == 1:
+                raise wa.AramaHatasi("internet araması sınırı doldu (429)")
+            return [{"url": "https://a.example"}]
+    a = A()
+    t = wa.TekArama(a, 0)
+    assert t.ara("s") == t.ara("s") == [{"url": "https://a.example"}] and a.n == 2
 
 
 def test_resmi_hukum_yoksa_internette_bulunan_yeter(o):

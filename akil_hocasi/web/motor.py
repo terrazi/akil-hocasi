@@ -109,12 +109,12 @@ class MotorCekirdegi:
         if temiz:
             from ..cekirdek.muhakeme import SohbetBaglami
             baglam = SohbetBaglami(temiz)
-        from ..answer.web_arastirma import WebArama, arastir, cevaba_ekle
+        from ..answer.web_arastirma import TekArama, WebArama, cevaba_ekle, cevap_icin
 
         def is_():
             c = self.hat.cevapla(soru, mod, kayit=False, baglam=baglam)
-            # Derin araştırmada internet de taranır (anahtar isteğe bağlı: TAVILY_API_KEY)
-            w = arastir(self.hat, c.soru, c, WebArama(os.environ.get("TAVILY_API_KEY", ""))) if web and mod == "derin" else None
+            # İnternet de taranır (anahtar isteğe bağlı: TAVILY_API_KEY)
+            w = cevap_icin(self.hat, c, mod, TekArama(WebArama(os.environ.get("TAVILY_API_KEY", "")))) if web else None
             return c, w
 
         (c, w), olcum = self._calistir(is_)

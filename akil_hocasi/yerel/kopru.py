@@ -78,8 +78,9 @@ class Kopru:
         def bildir(m: str) -> None:
             i["asama"], i["zaman"] = m[:200], time.time()
 
+        i["on"] = None
         try:
-            y = self.u.zincir.calistir(KIM, gorev, bildir, ayar, alinti=False)
+            y = self.u.zincir.calistir(KIM, gorev, bildir, ayar, alinti=False, on=lambda w: i.update(on=w))
             if y is None:
                 i.update(durum="hata", ileti=(i.get("asama") or "çalışmadı").removesuffix(". Sıradakine geçiliyor"))
             else:
@@ -97,4 +98,4 @@ class Kopru:
             time.sleep(0.2)
         if i["durum"] != "suruyor":
             self.isler.pop(no, None)
-        return json.loads(json.dumps({k: v for k, v in i.items() if k != "zaman"}, ensure_ascii=False))
+        return json.loads(json.dumps({k: v for k, v in i.items() if k != "zaman" and (v is not None and (k != "on" or i["durum"] == "suruyor"))}, ensure_ascii=False))
