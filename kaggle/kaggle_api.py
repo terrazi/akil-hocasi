@@ -519,7 +519,9 @@ def paylasilanlar() -> None:
     defter sahibinin adı yazılmaz."""
     try:
         from kaggle.api.kaggle_api_extended import KaggleApi
-        from kagglesdk.kernels.types.kernels_api_service import ApiGetKernelSessionStatusRequest, ApiListKernelsRequest
+        from kagglesdk.kernels.types.kernels_api_service import (
+            ApiGetKernelRequest, ApiGetKernelSessionStatusRequest, ApiListKernelSessionOutputRequest,
+            ApiListKernelsRequest)
         from kagglesdk.kernels.types.kernels_enums import KernelsListViewType
         api = KaggleApi()
         api.authenticate()
@@ -538,8 +540,26 @@ def paylasilanlar() -> None:
                     y = hizmet.get_kernel_session_status(d)
                     durum_ = f"{getattr(y.status, 'name', y.status)} {str(y.failure_message or '')[:200]}"
                 except Exception as e:  # noqa: BLE001
-                    durum_ = f"durum okunamadı ({type(e).__name__})"
+                    durum_ = f"durum okunamadı ({getattr(getattr(e, 'response', None), 'status_code', type(e).__name__)})"
                 print(f"  {ad} · son çalışma {k.last_run_time} · {durum_}")
+                try:
+                    g = ApiGetKernelRequest()
+                    g.user_name, g.kernel_slug = sahip, ad
+                    y = hizmet.get_kernel(g)
+                    m, kaynak = y.metadata, str(getattr(y.blob, "source", "") or "")
+                    print(f"    sürüm {getattr(m, 'current_version_number', '?')} · GPU {m.enable_gpu} "
+                          f"{getattr(m, 'machine_shape', '')} · internet {m.enable_internet} · "
+                          f"katkı defteri {'akilhocasi_katki.zip' in kaynak} · kaynak {len(kaynak)} harf")
+                except Exception as e:  # noqa: BLE001
+                    print(f"    defter okunamadı ({getattr(getattr(e, 'response', None), 'status_code', type(e).__name__)})")
+                try:
+                    c = ApiListKernelSessionOutputRequest()
+                    c.user_name, c.kernel_slug = sahip, ad
+                    y = hizmet.list_kernel_session_output(c)
+                    print("    çıktı:", [f.file_name for f in y.files or []][:10])
+                    print("    günlük sonu:", str(y.log or "")[-1500:].replace(sahip, "…"))
+                except Exception as e:  # noqa: BLE001
+                    print(f"    çıktı okunamadı ({getattr(getattr(e, 'response', None), 'status_code', type(e).__name__)})")
     except Exception as e:  # noqa: BLE001
         print(f"(paylaşılan defterler okunamadı: {type(e).__name__}: {str(e)[:200]})")
 
