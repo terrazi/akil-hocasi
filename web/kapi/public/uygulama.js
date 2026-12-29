@@ -342,10 +342,14 @@ function danisma(kayitli, hazirSoru) {
   if (!kayitli) {
     turlar = [];
     akis.append(h("div", { className: "karsilama" }, h("div", { className: "afis" }, h("img", { src: "/baykus.webp", alt: "" }), h("div", {}, h("h1", {}, `Merhaba, ${ben.ad.split(" ")[0]}! `, h("em", {}, "Bugün neye bakalım?")),
-      h("p", {}, "Mevzuata dayanan, kaynağını gösteren cevaplar. Derin araştırma 1–2 dakika sürebilir."),
+      h("p", {}, "Mevzuata dayanan, kaynağını gösteren cevaplar. Süre, kullanılan yapay zekâya göre bir dakikadan yarım saate kadar değişir."),
       h("div", { className: "kisayol" }, hayalet("yazi", "Resmî yazı hazırla", () => yazi()), hayalet("ekran", "Sistemde takıldım", () => sistemler())))),
-      h("div", { className: "oneriler" }, ONERILER.map(([kat, renk, simge, soru]) => h("button", { type: "button", className: renk, onclick: () => { if (!d.disabled) { doldur(soru); f.requestSubmit(); } } },
-        h("strong", {}, h("i", {}, ikon(simge)), kat), soru)))));
+      h("div", { className: "oneriler" }, ONERILER.map(([kat, renk, simge, soru]) => h("button", { type: "button", className: renk, "aria-pressed": "false", onclick: (o) => {
+        if (d.disabled) return;
+        if (kutu.value.trim().length >= 3) return f.requestSubmit();         // kullanıcının yazdığı soru gider; örnek soru hiç gönderilmez
+        for (const x of o.currentTarget.parentNode.children) x.setAttribute("aria-pressed", String(x === o.currentTarget));
+        kutu.placeholder = `${kat} hakkında sorunuzu yazın…`; kutu.focus();
+      } }, h("strong", {}, h("i", {}, ikon(simge)), kat), h("small", {}, "Örnek: " + soru))))));
     if (hazirSoru) { doldur(hazirSoru); f.requestSubmit(); }
     return;
   }
