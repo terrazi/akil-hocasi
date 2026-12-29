@@ -3,7 +3,7 @@ import { Env, Hata, ayar, hex, hexCoz, yazi } from "./ortak.ts";
 
 export interface Motor { id: number; tur: string; ad: string; adres: string; anahtar: string; etkin: number;
   aylik_sinir: number; donem_gunu: number; birim_fiyat: number; bekleme_sn: number; saglik: string; surum: string;
-  hazirlandi: string; son_kontrol: number; dinlenme: number; acik_bitis: number; dolar?: number; soru?: number }
+  hazirlandi: string; model: string; son_kontrol: number; dinlenme: number; acik_bitis: number; dolar?: number; soru?: number }
 
 const PAY = 0.9;                       // sınırın %90'ında hesap dolu sayılır (sayaç kendi tahminimizdir)
 export const DINLENME = 5 * 60_000;    // hata veren motor bu süre sırada atlanır
@@ -86,17 +86,17 @@ export async function cagir(env: Env, m: Motor, yol: string, govde?: unknown, su
 }
 
 export async function saglikYokla(env: Env, m: Motor): Promise<string> {
-  let saglik = "ulasilamiyor", surum = "", hazirlandi = "", bekleme = m.bekleme_sn;
+  let saglik = "ulasilamiyor", model = "", surum = "", hazirlandi = "", bekleme = m.bekleme_sn;
   try {
     const y = await cagir(env, m, "/saglik", undefined, 45_000);
     saglik = ["hazir", "hazirlanmamis", "surum_uyumsuz"].includes(y.durum) ? y.durum : "ulasilamiyor";
-    surum = String(y.surum ?? "").slice(0, 40); hazirlandi = String(y.hazirlandi ?? "").slice(0, 40);
+    surum = String(y.surum ?? "").slice(0, 40); model = String(y.model ?? "").slice(0, 80); hazirlandi = String(y.hazirlandi ?? "").slice(0, 40);
     bekleme = Number(y.motor?.bekleme_sn) || bekleme;
   } catch (e) {
     if (/motor 40[13]/.test(String(e))) saglik = "anahtar_hatali";
   }
-  await env.DB.prepare("UPDATE motor SET saglik=?,surum=?,hazirlandi=?,bekleme_sn=?,son_kontrol=?,dinlenme=0 WHERE id=?")
-    .bind(saglik, surum, hazirlandi, bekleme, Date.now(), m.id).run();
+  await env.DB.prepare("UPDATE motor SET saglik=?,model=CASE WHEN ?2='' THEN model ELSE ?2 END,surum=?,hazirlandi=?,bekleme_sn=?,son_kontrol=?,dinlenme=0 WHERE id=?")
+    .bind(saglik, model, surum, hazirlandi, bekleme, Date.now(), m.id).run();
   return saglik;
 }
 export async function hepsiniYokla(env: Env) {

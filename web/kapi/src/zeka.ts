@@ -15,7 +15,8 @@ export async function zekaAyari(env: Env, id: number) {
 
 export async function zekaGetir(env: Env, k: Kullanici) {
   const h = await motorlar(env), acik = h.filter((m) => !neden(m, h)).length;
-  return { ...(await zekaAyari(env, k.id)), modal: { hazir: acik > 0, durum: h.length ? `${acik}/${h.length} hesap hazır` : "hesap eklenmemiş" },
+  return { ...(await zekaAyari(env, k.id)), modal: { hazir: acik > 0, durum: h.length ? `${acik}/${h.length} hesap hazır` : "hesap eklenmemiş",
+      model: h.filter((m) => m.etkin && m.saglik === "hazir").sort((a, b) => b.hazirlandi.localeCompare(a.hazirlandi))[0]?.model ?? "" },
     kurulum_adresi: await ayar(env, "kurulum_adresi") };
 }
 

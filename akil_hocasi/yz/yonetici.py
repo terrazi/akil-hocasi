@@ -13,6 +13,7 @@ import json
 import logging
 import re
 import threading
+import time
 from datetime import datetime
 from pathlib import Path
 
@@ -30,6 +31,7 @@ class YZYoneticisi:
     def __init__(self, yollar, ayarlar, kutuphane):
         self.yollar, self.ayarlar, self.k = yollar, ayarlar, kutuphane
         katalog_dosyasi = Path(yollar.kok) / "yz_katalog.json"
+        self._surum_denetimi, self._yayindaki = 0.0, ""
         self.katalog = Katalog(katalog_dosyasi.read_text("utf-8") if katalog_dosyasi.is_file() else None)
         self.indirici = ModelIndirici(self.model_klasoru(), ayarlar.al("yz.ayna", ""), ayarlar.al("yz.ortak_klasor", ""))
         self.sohbet_sunucusu: LlamaSunucusu | None = None
@@ -136,11 +138,46 @@ class YZYoneticisi:
                     eksik.append(m)
         return eksik
 
+    def egitilmis_surum(self) -> str:
+        """Kurulu en yeni eğitilmiş model ("akilhocasi-4b-20261128": addaki tarih sürümdür); yoksa boş."""
+        return max((m["kimlik"] for m in self.ozel_modeller() if (m.get("egitim") or {}).get("kapi")), default="",
+                   key=lambda k: k[-8:])
+
+    def yeni_surum(self) -> str:
+        """Yayımlanmış, sınavı geçmiş daha yeni model varsa kimliği. Denetim arka planda 6 saatte bir yapılır;
+        çağıran beklemez."""
+        s = time.monotonic()
+        if s >= self._surum_denetimi:
+            self._surum_denetimi = s + 6 * 3600
+
+            def bak() -> None:
+                from .surum_modeli import son_egitilmis
+                b = son_egitilmis()
+                if b is None:
+                    self._surum_denetimi = time.monotonic() + 600       # internet yoktu: 10 dakika sonra yeniden
+                else:
+                    self._yayindaki = b["bilgi"]["kimlik"]
+            threading.Thread(target=bak, name="surum_denetimi", daemon=True).start()
+        k = self.egitilmis_surum()
+        return self._yayindaki if k and self._yayindaki[-8:] > k[-8:] else ""
+
+    def eski_surumleri_sil(self) -> None:
+        """Çalışan eğitilmiş modelden eski olanları siler (her biri yaklaşık 2,7 GB; yeniden indirilebilir)."""
+        s = self._sohbet_secimi()
+        if not s or not self._calisiyor("sohbet") or not s["kimlik"].startswith("akilhocasi-"):
+            return
+        for m in self.ozel_modeller():
+            if m["kimlik"].startswith("akilhocasi-") and m["kimlik"][-8:].isdigit() and m["kimlik"][-8:] < s["kimlik"][-8:]:
+                try:
+                    self.sil(m["kimlik"])
+                except (ModelHatasi, OSError) as e:
+                    log.info("Eski model silinemedi (%s): %s", m["kimlik"], e)
+
     def kurulum_plani(self) -> list[dict]:
         """Tarayıcıdaki "Modeli indir ve kur" düğmesinin kuracakları. Belleği yeten bilgisayarda genel model yerine
         eğitilmiş Akıl Hocası modeli kurulur (kimlik "egitilmis"; sınavı geçmiş en yeni sürüm indirilir)."""
         plan = [{"kimlik": m.kimlik, "tur": m.tur, "ad": m.ad, "gb": m.yaklasik_gb} for m in self.eksik_kurulum()]
-        egitilmis = any((m.get("egitim") or {}).get("kapi") for m in self.ozel_modeller())
+        egitilmis = self.egitilmis_surum() and not self.yeni_surum()
         if not egitilmis and bellek_gb()[0] + 0.5 >= 7.5:
             plan = [p for p in plan if p["tur"] != "sohbet"]
             plan.append({"kimlik": "egitilmis", "tur": "sohbet", "ad": "Akıl Hocası 4B (kendi eğittiğimiz model)", "gb": 2.7})

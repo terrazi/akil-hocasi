@@ -13,7 +13,7 @@ function motorYaniti(istek) {
   const u = new URL(istek.url), m = motorlar[u.hostname];
   if (!m) return new MfResponse("yok", { status: 502 });
   if (istek.headers.get("modal-key") !== m.k || istek.headers.get("modal-secret") !== m.g) return new MfResponse("", { status: 401 });
-  if (u.pathname === "/saglik") return MfResponse.json({ durum: "hazir", surum: m.surum, hazirlandi: m.hazirlandi, motor: { bekleme_sn: 90 } });
+  if (u.pathname === "/saglik") return MfResponse.json({ durum: "hazir", surum: m.surum, model: "akilhocasi-4b-20261128", hazirlandi: m.hazirlandi, motor: { bekleme_sn: 90 } });
   if (m.bozuk) return new MfResponse("", { status: 500 });
   if (u.pathname === "/metin") return istek.arrayBuffer().then((b) => b.byteLength > 3 ? MfResponse.json({ metin: "TC 12345678950 dilekçesi" }) : MfResponse.json({ ileti: "Yalnız Word ve PDF" }, { status: 400 }));
   if (u.pathname === "/rehber") { istekler.push(["rehber"]); return MfResponse.json({ sistemler: [{ kimlik: "EBYS", kilavuz: 2, islemler: ["Evrak yazma"] }] }); }
@@ -283,7 +283,7 @@ test("www adresi asıl kapıya iletir: giriş çalışır, http https'e döner",
 test("yapay zekâ sırası kişiye özel; bilgisayardaki cevap yalnız kendi geçmişine yazılır", async () => {
   const y = await kur(0); await personel(y); const c = await giris("p@x.tr", "b");
   let z = (await api("zeka", undefined, c)).v;
-  assert.deepEqual([z.sira, z.kapali, z.web, z.modal], [["modal", "gemini", "yerel"], [], true, { hazir: false, durum: "hesap eklenmemiş" }]);
+  assert.deepEqual([z.sira, z.kapali, z.web, z.modal], [["modal", "gemini", "yerel"], [], true, { hazir: false, durum: "hesap eklenmemiş", model: "" }]);
   assert.equal((await api("zeka", { sira: ["yerel", "gemini", "modal"], kapali: ["modal"], web: false }, c)).kod, 200);
   assert.equal((await api("zeka", { sira: ["yerel"], kapali: [] }, c)).kod, 400);
   z = (await api("zeka", undefined, c)).v; assert.deepEqual([z.sira[0], z.kapali, z.web], ["yerel", ["modal"], false]);
@@ -306,4 +306,8 @@ test("kurulum bağlantısı yalnız https olabilir ve kullanıcıya iletilir", a
   assert.equal((await a("https://drive.google.com/file/d/x/view")).kod, 200);
   assert.match((await api("zeka", undefined, y)).v.kurulum_adresi, /drive/);
   assert.equal((await a("")).kod, 200);
+});
+
+test("Modal'daki modelin sürümü kullanıcıya bildirilir", async () => {
+  const y = await kur(1); assert.equal((await api("zeka", undefined, y)).v.modal.model, "akilhocasi-4b-20261128");
 });

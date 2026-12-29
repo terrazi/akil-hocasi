@@ -243,6 +243,7 @@ def test_kurulum_plani_egitilmis_modeli_secer(kutuphane, tmp_path, monkeypatch):
     yollar = Yollar(tmp_path / "veri").olustur()
     yz = yonetici.YZYoneticisi(yollar, Ayarlar(yollar.ayarlar), kutuphane)
     monkeypatch.setattr(yonetici, "bellek_gb", lambda: (7.8, 4.0))
+    yz._surum_denetimi = 1e12                                              # sınamada GitHub'a sorulmaz
     assert [p["kimlik"] for p in yz.kurulum_plani()] == ["qwen3-embedding-0.6b", "egitilmis"]
     _model_dosyasi(yollar.modeller, "qwen3.5-4b", "sohbet")                # genel model kurulu: eğitilmiş yine önerilir
     assert "egitilmis" in [p["kimlik"] for p in yz.kurulum_plani()]
@@ -251,6 +252,20 @@ def test_kurulum_plani_egitilmis_modeli_secer(kutuphane, tmp_path, monkeypatch):
     m.with_suffix(".json").write_text(json.dumps({"kimlik": "akilhocasi-4b-20261128", "ad": "a", "tur": "sohbet",
                                                   "dosya": m.name, "oncelik": 80, "egitim": {"kapi": True}}))
     assert yz.kurulum_plani() == [] and yz.secili("sohbet")["kimlik"] == "akilhocasi-4b-20261128"
+    # Yeni sürüm yayımlanınca önerilir; kurulunca eskisi silinir
+    yz._yayindaki = "akilhocasi-4b-20270102"
+    assert yz.yeni_surum() == "akilhocasi-4b-20270102" and [p["kimlik"] for p in yz.kurulum_plani()] == ["egitilmis"]
+    y = _model_dosyasi(yollar.modeller, "akilhocasi-4b-20270102", "sohbet")
+    y.with_suffix(".json").write_text(json.dumps({"kimlik": "akilhocasi-4b-20270102", "ad": "b", "tur": "sohbet",
+                                                  "dosya": y.name, "oncelik": 80, "egitim": {"kapi": True, "tarih": "2027-01-02"}}))
+    assert yz.yeni_surum() == "" and yz.egitilmis_surum() == "akilhocasi-4b-20270102"
+    yz.ayarlar.ayarla("yz.sohbet_modeli", "akilhocasi-4b-20270102")
+    monkeypatch.setattr(yz, "_calisiyor", lambda _t: True)
+    yz.eski_surumleri_sil()
+    assert not m.exists() and y.exists() and (yollar.modeller / "qwen3.5-4b.gguf").exists()
+    y.unlink()
+    monkeypatch.undo()
+    _model_dosyasi(yollar.modeller, "akilhocasi-4b-20261128", "sohbet")
     m.unlink()
     monkeypatch.setattr(yonetici, "bellek_gb", lambda: (5.9, 3.0))         # az bellek: küçük genel model
     assert "egitilmis" not in [p["kimlik"] for p in yz.kurulum_plani()]

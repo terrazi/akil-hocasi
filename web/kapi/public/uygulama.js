@@ -645,6 +645,13 @@ function baglaKutusu(v) {
     h("li", {}, h("button", { type: "button", onclick: bagla }, "Bu bilgisayarı bağla"))),
     h("p", { className: "not" }, "Bir kez yapılır. 8 GB bellek ve 7 GB boş disk gerekir. Model bilgisayarınızda çalışır; internet araştırmasını kapatırsanız sorunuz dışarı gitmez."));
 }
+const surumTarihi = (k) => { const t = /(\d{4})(\d{2})(\d{2})$/.exec(k ?? ""); return t ? `${t[3]}.${t[2]}.${t[1]}` : ""; };
+/** Kurulu modelin sürümü, yeni sürüm bilgisi ve Modal'daki modelle eşleşme. */
+function surumBilgisi(m, modal) {
+  if (!m.surum) return "";
+  return [h("p", {}, "Model sürümü: ", h("strong", {}, surumTarihi(m.surum)), " ", rozet(m.yeni ? ["Yeni sürüm var: " + surumTarihi(m.yeni), "uyari"] : ["Güncel", "iyi"])),
+    modal && h("p", { className: "not" }, modal === m.surum ? "Modal da aynı modeli kullanıyor." : `Modal'daki model farklı: ${surumTarihi(modal) || modal}. Aynı soruya biraz farklı cevap verebilirler.`)];
+}
 async function zeka(otomatik) {
   const m = cati("zeka", "", afis("isik", "Yapay zekâ sırası", "Sorunuz önce 1. sıradakine gider. Çalışmazsa ya da cevabı bulamazsa sıradakine geçilir. Sırayı oklarla değiştirin.")), v = await yukle(m, zekaVerisi);
   if (!v) return;
@@ -661,8 +668,8 @@ async function zeka(otomatik) {
     form([alan(v.gemini_var ? "Yeni anahtar" : "Anahtar", { name: "anahtar", type: "password", autocomplete: "off", minLength: 20, maxLength: 200 })], "Dene ve kaydet", async (g) => { await pc("gemini", g); await zeka(); bildir("Gemini anahtarı çalışıyor ve kaydedildi"); }),
     v.gemini_var ? h("p", { className: "araclar" }, onayliDugme("Anahtarı sil", "Silinsin mi?", async () => { await pc("gemini", { anahtar: "" }); await zeka(); })) : ""),
   yerelde && h("div", { className: "kutu" }, h("h2", {}, "Bu bilgisayardaki yapay zekâ"), h("p", {}, v.model.kurulum || ((v.model.kullanilan ? `Çalışan model: ${v.model.kullanilan}. ` : "") + (v.model.eksik.length ? `Bir kez indirilecek: ${v.model.eksik.map((x) => `${x.ad} (~${x.gb.toLocaleString("tr-TR")} GB)`).join(", ")}` : v.model.kurulu ? "Model kurulu." : "Bu bilgisayara uygun model bulunamadı."))),
-    v.model.hata ? ileti("Kurulum tamamlanamadı: " + v.model.hata, true) : "",
-    v.model.eksik.length && !v.model.kurulum ? h("button", { type: "button", className: "birincil", onclick: async () => { try { await pc("model", {}); await zeka(); } catch (e) { bildir(e.message, true); } } }, "Modeli indir ve kur") : ""),
+    surumBilgisi(v.model, v.modal?.model), v.model.hata ? ileti("Kurulum tamamlanamadı: " + v.model.hata, true) : "",
+    v.model.eksik.length && !v.model.kurulum ? h("button", { type: "button", className: "birincil", onclick: async () => { try { await pc("model", {}); await zeka(); } catch (e) { bildir(e.message, true); } } }, v.model.yeni ? "Yeni sürümü indir ve kur" : "Modeli indir ve kur") : ""),
   h("div", { className: "kutu" }, h("h2", {}, "İnternet araştırması"), h("label", { className: "sec" }, h("input", { type: "checkbox", checked: v.web, onchange: (o) => yaz({ web: o.target.checked }) }), "Danışma ve Sistemler'de internette de araştır (derin araştırmada)"),
     h("p", { className: "not" }, "Blog ve web sitelerinde bulunanlar cevabın altında ayrı bölümde, kaynağıyla gösterilir. Soru, TC ve IBAN gizlenerek Tavily arama hizmetine gider."),
     yerelde && h("p", {}, v.arama_var ? "Kendi anahtarınız kayıtlı (ayda 1.000 ücretsiz arama)." : "Anahtarsız çalışır; sınır dolarsa ücretsiz anahtar alın (ayda 1.000 arama): ", !v.arama_var && h("a", { href: "https://app.tavily.com", target: "_blank", rel: "noopener noreferrer" }, "app.tavily.com ↗")),

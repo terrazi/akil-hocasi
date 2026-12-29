@@ -401,6 +401,7 @@ class AnaPencere(QMainWindow):
         self.s.hat.model = yz.model
         self.s.hat.anlam = yz.anlam
         if yz.model.hazir:
+            yz.eski_surumleri_sil()
             olcum = durum.get("olcum") or {}
             self.durum.model.setText(f"Model: {yz.model.ad}" + (f" · {olcum['sure_sn']} sn" if olcum.get("sure_sn") else ""))
         else:

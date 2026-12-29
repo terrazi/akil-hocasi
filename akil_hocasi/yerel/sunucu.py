@@ -314,6 +314,7 @@ class Uygulama:
         return {"sira": self.zincir.durum(k["id"]), "gemini_var": bool(z["gemini"]), "gemini_yazi": z["gemini_yazi"], "yerel_yine": z["yerel_yine"],
                 "web": z["web"], "arama_var": bool(z["arama"]),
                 "model": {"kurulu": bool(y["sohbet"]), "kurulum": kurulum, "hata": hata, "kullanilan": y["model_adi"] if y["hazir"] else "",
+                          "surum": self.s.yz.egitilmis_surum(), "yeni": self.s.yz.yeni_surum(),
                           "eksik": [{"ad": p["ad"], "gb": p["gb"]} for p in self.s.yz.kurulum_plani()] if y["sunucu_var"] else []}}
 
     # ---- yönetim

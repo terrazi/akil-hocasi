@@ -71,7 +71,7 @@ class Model:
 class Ortam:
     def __init__(self, kutuphane):
         self.yerel, self.gemini = BosModel(), Model("gemini-deneme")
-        yz = types.SimpleNamespace(anlam=None, model=self.yerel, kurulum_plani=lambda: [{"kimlik": "egitilmis", "tur": "sohbet", "ad": "Akıl Hocası 4B", "gb": 2.7}], durum=lambda: {
+        yz = types.SimpleNamespace(anlam=None, model=self.yerel, egitilmis_surum=lambda: "akilhocasi-4b-20261128", yeni_surum=lambda: "akilhocasi-4b-20270102", kurulum_plani=lambda: [{"kimlik": "egitilmis", "tur": "sohbet", "ad": "Akıl Hocası 4B", "gb": 2.7}], durum=lambda: {
             "hazir": yz.model.hazir, "model_adi": yz.model.ad, "sohbet": None, "son_hata": "", "sunucu_var": True})
         self.s = types.SimpleNamespace(hat=hat_kur(kutuphane), yz=yz, kutuphane=kutuphane)
         self.d, self.arama = Depo(":memory:"), Arama()
