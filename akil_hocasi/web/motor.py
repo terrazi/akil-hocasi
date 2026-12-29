@@ -107,16 +107,28 @@ class MotorCekirdegi:
         if temiz:
             from ..cekirdek.muhakeme import SohbetBaglami
             baglam = SohbetBaglami(temiz)
+        c, olcum = self._calistir(lambda: self.hat.cevapla(soru, mod, kayit=False, baglam=baglam))
+        return {"cevap": cevap_sozlugu(c), "tur": tur_ozeti(c), "olcum": olcum, "surum": self.damga}
+
+    def yaz(self, istek: dict) -> dict:
+        """Resmî yazı taslağı (bkz. web/yazi.py)."""
+        from ..yazi.hazirlayici import YaziHazirlayici
+        from .yazi import istege_cevir, yazi_dogrula, yazi_sozlugu
+        ist = istege_cevir(yazi_dogrula(istek))
+        s, olcum = self._calistir(lambda: YaziHazirlayici(self.hat, getattr(self.hat, "dersler", None)).hazirla(ist))
+        cevap = yazi_sozlugu(s.yazi, s.kontrol, s.duzeltmeler, s.cikarilanlar, s.kaynak_metinler, s.dusunce,
+                             s.model_kullanildi)
+        return {"cevap": cevap, "tur": None, "olcum": olcum, "surum": self.damga}
+
+    def _calistir(self, is_: Callable[[], object]) -> tuple:
         with self._kilit:
             soguk, self._ilk = self._ilk, False
             bas = time.monotonic()
-            c = self.hat.cevapla(soru, mod, kayit=False, baglam=baglam)
+            sonuc = is_()
             sure = time.monotonic() - bas
             self.cevaplanan += 1
-        return {"cevap": cevap_sozlugu(c), "tur": tur_ozeti(c),
-                "olcum": {"sure_sn": round(sure, 2), "soguk": soguk,
-                          "acilis_sn": round(self.acilis_sn, 2) if soguk else 0.0},
-                "surum": self.damga}
+        return sonuc, {"sure_sn": round(sure, 2), "soguk": soguk,
+                       "acilis_sn": round(self.acilis_sn, 2) if soguk else 0.0}
 
     def kapat(self) -> None:
         if self._kapatici is not None:

@@ -266,6 +266,8 @@ def test_hazirlik_ve_motor_kurulumu(tmp_path, sahte_exe):
     assert surum["kutuphane"]["belge"] == 2 and surum["kutuphane"]["vektor"] > 0
     assert surum["model"]["dosya"] == "model/akilhocasi-4b-sinama.gguf" and surum["anlam"]["dosya"].startswith("modeller/")
     assert any("vektörlendi" in i for i in iletiler)
+    rehber = json.loads((veri / "rehber.json").read_text("utf-8"))
+    assert {"EBYS", "MYS", "KBS"} <= {r["kimlik"] for r in rehber}
     # İkinci hazırlık: vektörler hazır, kütüphane dosyasına dokunulmaz, damga değişmez
     db = veri / "kutuphane" / "kutuphane.db"
     onceki = _sha(db)
@@ -358,6 +360,7 @@ def test_modal_ag_katmani(modal_uygulamasi, tmp_path, monkeypatch):
 
     class SahteMotor:
         cevapla = SahteYontem("cevapla")
+        yaz = SahteYontem("yaz")
         isit = SahteYontem("isit")
 
     class SahteSonuc:
@@ -395,6 +398,13 @@ def test_modal_ag_katmani(modal_uygulamasi, tmp_path, monkeypatch):
     assert bitti["durum"] == "bitti" and bitti["surum"] == "d1"
     assert istemci.get("/sonuc", params={"is": "../x"}).status_code == 400
     assert istemci.post("/isit").json() == {"is": "fc-01SINAMA"} and birakilan[-1][0] == "isit"
+    y = istemci.post("/yazi", json={"tur": "gorus", "talimat": "Birimimizin görüşü olumludur.", "ek": 1})
+    assert y.json() == {"is": "fc-01SINAMA"} and birakilan[-1][0] == "yaz" and "ek" not in birakilan[-1][1][0]
+    n = len(birakilan)
+    assert istemci.post("/yazi", json={"tur": "gorus"}).status_code == 400
+    assert istemci.post("/yazi/denetle", json={"cevap": {}}).status_code == 400
+    assert istemci.post("/metin", content=b"MZ exe").json()["tur"] == "girdi"
+    assert istemci.get("/rehber").json() == {"sistemler": []} and len(birakilan) == n
     assert istemci.get("/docs").status_code == 404                       # belge sayfaları kapalı
 
 
@@ -423,3 +433,51 @@ def test_kutuphane_kaggle_ciktisindan_alinir(tmp_path, monkeypatch, capsys):
     monkeypatch.setattr(api, "kaggle", lambda *a, **k: "")              # çıktıda kütüphane yok
     with pytest.raises(SystemExit):
         api.kutuphane_indir(SimpleNamespace(tur=5, hedef=str(tmp_path / "bos")))
+
+
+# ------------------------------------------------------------------ resmî yazı
+def test_yazi_hazirlanir_duzenlenir_ve_word_olur(kutuphane, tmp_path):
+    import base64
+    import io
+
+    import docx
+
+    from akil_hocasi.web import yazi as w
+    motor = MotorCekirdegi(hat_kur(kutuphane), {"damga": "d1"}, acilis_sn=3)
+    y = motor.yaz({"tur": "bilgi_isteme", "muhatap": "Personel Daire Başkanlığı", "arastir": False,
+                   "talimat": "Birimimizde görevli personelin 2026 yılı izin listesinin gönderilmesi gerekmektedir.",
+                   "ekler": ["İzin formu (1 sayfa)"], "profil": {"birim": "Tokat Meslek Yüksekokulu Müdürlüğü"}})
+    c = y["cevap"]
+    json.dumps(y)
+    assert y["olcum"]["soguk"] is True and c["durum"] == "TASLAK" and c["sayfa"]["baslik"][0] == "T.C."
+    assert "Personel Daire Başkanlığı" in c["sayfa"]["muhatap"][0].title() or c["sayfa"]["muhatap"][0]
+    assert c["sayfa"]["sayi"] == "[EBYS verecek]" and c["sayfa"]["tarih"].startswith("[")   # sayı ve tarih uydurulmaz
+    assert "MUHATAP:" in c["ebys"] and c["kontrol"]
+    belge = docx.Document(io.BytesIO(base64.b64decode(c["word"])))
+    assert any("izin listesi" in p.text for p in belge.paragraphs)
+    # elle düzenleme: değişen paragraf kullanıcı beyanıdır; biçim denetimi yeniden çalışır
+    yeni = w.yeniden_denetle({"cevap": c, "konu": "izin listesi", "metin": "Liste 15.01.2027 tarihine kadar gönderilmelidir."
+                              "\n\nGereğini rica ederim."})
+    assert yeni["sayfa"]["paragraflar"][0].startswith("Liste 15.01.2027")
+    assert any(k["baslik"] == "Elle düzenleme" for k in yeni["kontrol"])
+    for bozuk in ({}, {"cevap": {"yazi": 5}, "metin": "a"}, {"cevap": c, "metin": " "}):
+        with pytest.raises(istek.GirdiHatasi):
+            w.yeniden_denetle(bozuk)
+    yol = tmp_path / "gelen.docx"
+    belge.save(yol)
+    assert "izin listesi" in w.dosyadan_metin(yol.read_bytes())
+
+
+def test_yazi_girdisi_sinirlanir():
+    from akil_hocasi.web.yazi import yazi_dogrula
+    for bozuk in (None, {}, {"talimat": "x", "tur": "yok"}, {"talimat": 5}, {"talimat": "x" * 4001},
+                  {"talimat": "x", "makam": "kral"}, {"talimat": "x", "ekler": "metin"}, {"gelen": "x" * 20001}):
+        with pytest.raises(istek.GirdiHatasi):
+            yazi_dogrula(bozuk)
+
+
+def test_web_sistem_katalogu_guncel():
+    spec = importlib.util.spec_from_file_location("sistemler_yaz", KOK / "web" / "sistemler_yaz.py")
+    m = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(m)
+    assert m.HEDEF.read_text("utf-8") == m.icerik(), "python web/sistemler_yaz.py çalıştırın"

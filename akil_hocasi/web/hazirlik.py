@@ -22,6 +22,7 @@ from .motor import KUTUPHANE_YOLU, SURUM_DOSYASI, MotorHatasi
 from .surum import kod_ozeti, surum_damgasi
 
 ANLAM_KIMLIK = "qwen3-embedding-0.6b"
+REHBER_DOSYASI = "rehber.json"
 
 
 def icerik_ozeti(kutuphane) -> tuple[str, int, int]:
@@ -39,6 +40,14 @@ def icerik_ozeti(kutuphane) -> tuple[str, int, int]:
         belgeler.add(kimlik)
         madde += 1
     return h.hexdigest(), len(belgeler), madde
+
+
+def rehber_ozeti(kutuphane) -> list[dict]:
+    """Sistemler sayfası: her sistemin kılavuz sayısı ve kılavuz başlıklarından gelen sık işlemler."""
+    from ..rehber import SistemRehberi
+    r = SistemRehberi(kutuphane)
+    return [{"kimlik": s["kimlik"], "kilavuz": s["kilavuz"], "son_guncelleme": s["son_guncelleme"],
+             "islemler": [i["baslik"][:120] for i in r.sik_islemler(s["kimlik"])]} for s in r.sistemler()]
 
 
 def _model_getir(kimlik: str, klasor: Path, bildir: Callable[[str], None]) -> tuple[Path, dict]:
@@ -110,6 +119,7 @@ def hazirla(veri: Path, gecici: Path, model_kimlik: str = "", llama: str = "", l
             bildir(f"Anlam dizini: {eklenen} madde vektörlendi")
         vektor, toplam = dizin.ilerleme()
         ozet, belge, madde = icerik_ozeti(kutuphane)
+        rehber = rehber_ozeti(kutuphane)
     finally:
         if sunucu is not None:
             sunucu.durdur()
@@ -138,6 +148,7 @@ def hazirla(veri: Path, gecici: Path, model_kimlik: str = "", llama: str = "", l
         "kutuphane": {"ozet": ozet, "belge": belge, "madde": madde, "vektor": vektor},
         "hazirlandi": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
     }
+    (veri / REHBER_DOSYASI).write_text(json.dumps(rehber, ensure_ascii=False), "utf-8")
     (veri / SURUM_DOSYASI).write_text(json.dumps(surum, ensure_ascii=False, indent=1), "utf-8")
     bildir(f"Sürüm damgası {surum['damga']}: model {model['kimlik']}, {belge} belge, {madde} madde")
     return surum

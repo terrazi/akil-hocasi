@@ -1,7 +1,7 @@
 // Gerçek Workers çalışma ortamında (workerd) uçtan uca sınama; Modal motorları sahte.
 import { after, before, beforeEach, test } from "node:test";
 import assert from "node:assert/strict";
-import { readFileSync } from "node:fs";
+import { readFileSync, readdirSync } from "node:fs";
 import { build } from "esbuild";
 import { Miniflare, Response as MfResponse } from "miniflare";
 
@@ -15,7 +15,10 @@ function motorYaniti(istek) {
   if (istek.headers.get("modal-key") !== m.k || istek.headers.get("modal-secret") !== m.g) return new MfResponse("", { status: 401 });
   if (u.pathname === "/saglik") return MfResponse.json({ durum: "hazir", surum: m.surum, hazirlandi: m.hazirlandi, motor: { bekleme_sn: 90 } });
   if (m.bozuk) return new MfResponse("", { status: 500 });
-  if (u.pathname === "/soru") return istek.json().then((g) => { istekler.push([u.hostname, g]); return MfResponse.json({ is: "fc-" + istekler.length + "aaaaaa" }); });
+  if (u.pathname === "/metin") return istek.arrayBuffer().then((b) => b.byteLength > 3 ? MfResponse.json({ metin: "TC 12345678950 dilekçesi" }) : MfResponse.json({ ileti: "Yalnız Word ve PDF" }, { status: 400 }));
+  if (u.pathname === "/rehber") { istekler.push(["rehber"]); return MfResponse.json({ sistemler: [{ kimlik: "EBYS", kilavuz: 2, islemler: ["Evrak yazma"] }] }); }
+  if (u.pathname === "/yazi/denetle") return istek.json().then((g) => MfResponse.json({ cevap: { ...g.cevap, konu: g.konu, metin: g.metin } }));
+  if (u.pathname === "/soru" || u.pathname === "/yazi") return istek.json().then((g) => { istekler.push([u.hostname, g]); return MfResponse.json({ is: "fc-" + istekler.length + "aaaaaa" }); });
   if (m.sonuc) return MfResponse.json(m.sonuc);
   return MfResponse.json({ durum: "bitti", cevap: { durum: "Doğrulandı", motor: u.hostname }, tur: { soru: "ö", ozet: "z" },
     olcum: { sure_sn: 50, soguk: true, acilis_sn: 30 }, surum: m.surum });
@@ -26,11 +29,12 @@ before(async () => {
   mf = new Miniflare({ modules: true, script: c.outputFiles[0].text, compatibilityDate: "2026-08-06", d1Databases: ["DB"],
     bindings: { BIBER: "biber", SIFRE_ANAHTARI: "sifre", KURULUM_KODU: "kurulum-kodu" }, outboundService: motorYaniti });
   db = await mf.getD1Database("DB");
-  for (const s of readFileSync("goc/0001_ilk.sql", "utf8").replace(/--.*$/gm, "").split(";")) if (s.trim()) await db.prepare(s).run();
+  for (const d of readdirSync("goc").sort()) for (const s of readFileSync("goc/" + d, "utf8").replace(/--.*$/gm, "").split(";")) if (s.trim()) await db.prepare(s).run();
 });
 after(() => mf.dispose());
 beforeEach(async () => {
   for (const t of ["kayit", "harcama", "soru", "konusma", "oturum", "kullanici", "motor", "deneme"]) await db.prepare(`DELETE FROM ${t}`).run();
+  await db.prepare("DELETE FROM ayar WHERE ad='rehber'").run();
   await db.prepare("UPDATE ayar SET deger=CASE ad WHEN 'dagitim' THEN 'sira' WHEN 'son_motor' THEN '0' ELSE '40' END").run();
   istekler = [];
   motorlar = Object.fromEntries([1, 2, 3, 4].map((i) => [`h${i}--m.modal.run`, { k: "kimlik-" + i, g: "gizli-" + i, surum: "s1", hazirlandi: "2026-12-28T10:00:00Z" }]));
@@ -194,4 +198,38 @@ test("bölük yazılmış TC no maskelenir, telefon bozulmaz; yarıda kesilen i�
   assert.equal((await api("soru/" + s.v.id, undefined, c)).v.durum, "hata");
   await api(`yonetim/kullanicilar/${id}/yonetici`, {}, y);
   assert.equal((await api("yonetim/kullanicilar", undefined, c)).kod, 200);
+});
+
+test("resmî yazı: profil saklanır, istek maskelenir, düzenleme yeniden denetlenir, soruya karışmaz", async () => {
+  const y = await kur(2); await personel(y);
+  const c = await giris("p@x.tr", "b");
+  assert.equal((await api("yazi", { tur: "cevap" }, c)).kod, 400);
+  await api("profil", { birim: "Tokat MYO", logo: true, "kötü ad": "x", sayi: 5 }, c);
+  assert.deepEqual((await api("profil", undefined, c)).v, { birim: "Tokat MYO", logo: true });
+  const s = await api("yazi", { tur: "gorus", talimat: "12345678950 TC'li personel hakkında görüş", ekler: ["liste 12345678950"], profil: { birim: "Sahte" } }, c);
+  const g = istekler[0][1];
+  assert.equal(g.profil.birim, "Tokat MYO"); assert.ok(!JSON.stringify(g).includes("12345678950"));
+  assert.equal((await api("soru/" + s.v.id, undefined, c)).v.durum, "bitti");
+  const d = await api(`yazi/${s.v.id}/denetle`, { konu: "Görüş", metin: "Yeni metin 12345678950" }, c);
+  assert.equal(d.v.cevap.metin, "Yeni metin 123******50");
+  assert.equal((await api("konusma/" + s.v.konusma, undefined, c)).v.sorular[0].cevap.konu, "Görüş");
+  assert.equal((await api(`yazi/${s.v.id}/denetle`, { metin: "x" }, y)).kod, 404);
+  assert.equal((await api("soru", { soru: "yazı konuşmasına soru", konusma: s.v.konusma }, c)).kod, 404);
+  assert.equal((await api("konusmalar", undefined, c)).v[0].cesit, "yazi");
+});
+
+test("dosya metni, sistem rehberi ve geri bildirim", async () => {
+  const y = await kur(1); await personel(y);
+  const c = await giris("p@x.tr", "b");
+  const dosya = async (b, tur = "application/octet-stream") => { const r = await mf.dispatchFetch(KOK + "/api/metin", { method: "POST", headers: { cookie: c, origin: KOK, "content-type": tur }, body: b }); return [r.status, await r.json()]; };
+  assert.deepEqual(await dosya("PKxxxx"), [200, { metin: "TC 123******50 dilekçesi" }]);
+  assert.deepEqual(await dosya("MZ"), [400, { hata: "Yalnız Word ve PDF" }]);
+  assert.equal((await dosya("PKxxxx", "text/plain"))[0], 415);
+  assert.equal((await api("rehber", undefined, c)).v[0].islemler[0], "Evrak yazma"); await api("rehber", undefined, c);
+  assert.equal(istekler.filter((x) => x[0] === "rehber").length, 1);                 // önbellekten
+  const s = await api("soru", { soru: "bir soru" }, c); await api("soru/" + s.v.id, undefined, c);
+  assert.equal((await api("geri", { id: s.v.id, tur: "yanlis", aciklama: "Eksik madde" }, y)).kod, 404);
+  assert.equal((await api("geri", { id: s.v.id, tur: "yanlis", aciklama: "Eksik madde" }, c)).kod, 200);
+  assert.equal((await api("yonetim/geri", undefined, y)).v[0].aciklama, "Eksik madde");
+  assert.equal((await api("konusma/" + s.v.konusma, undefined, c)).v.sorular[0].geri, "yanlis");
 });

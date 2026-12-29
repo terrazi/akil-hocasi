@@ -59,6 +59,7 @@ olmalı.
 ## Veriler nerede durur
 
 - Hesaplar, sorular ve cevaplar: Cloudflare D1, Avrupa Birliği bölgesi. Kullanıcı kendi geçmişini silebilir.
+- Yazı bölümünde seçilen Word/PDF dosyası metnini okumak için Modal'a maskelenmeden gider, saklanmaz; okunan metin maskelenir.
 - Motor günlüğe soru yazmaz; ancak Modal, işlerin girdi ve sonuçlarını kendi kuyruğunda 7 güne kadar tutabilir.
 - TC kimlik no ve IBAN kaydedilmeden ve Modal'a gönderilmeden önce maskelenir; ad gibi bilgiler maskelenmez.
 - Depo herkese açık olduğu için iş akışı günlüklerini de herkes görebilir: günlükte adresler yazar, anahtarlar yazmaz.

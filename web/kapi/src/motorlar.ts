@@ -74,11 +74,13 @@ export async function motorGetir(env: Env, id: number | null): Promise<{ m: Moto
 
 export async function cagir(env: Env, m: Motor, yol: string, govde?: unknown, sure = 30_000): Promise<any> {
   const [k, g] = (await coz(env, m.anahtar)).split("\n");
+  const ham = govde instanceof ArrayBuffer;
   const y = await fetch(m.adres + yol, {
     method: govde === undefined ? "GET" : "POST", redirect: "manual", signal: AbortSignal.timeout(sure),
-    headers: { "Modal-Key": k, "Modal-Secret": g, "content-type": "application/json" },
-    body: govde === undefined ? undefined : JSON.stringify(govde),
+    headers: { "Modal-Key": k, "Modal-Secret": g, "content-type": ham ? "application/octet-stream" : "application/json" },
+    body: govde === undefined ? undefined : ham ? govde : JSON.stringify(govde),
   });
+  if (y.status === 400) throw new Hata(400, String((await y.json<any>().catch(() => ({}))).ileti ?? "İstek geçersiz").slice(0, 300));
   if (y.status !== 200) throw new Error("motor " + y.status);
   return y.json();
 }

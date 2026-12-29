@@ -19,17 +19,18 @@ async function turlar(env: Env, konusma: number, haric: number) {
 }
 
 /** İşi motora bırakır; motor kabul etmezse sıradakini dener. Kabul eden motoru oturuma yazar. */
-async function birak(env: Env, k: Kullanici, ilk: Motor | null, konusma: number, soruId: number, metin: string, mod: string) {
-  const govde = { soru: metin, mod, turlar: await turlar(env, konusma, soruId) };
+async function birak(env: Env, k: Kullanici, ilk: Motor | null, konusma: number, soruId: number, metin: string, mod: string, istek: string | null) {
+  const govde = istek ? JSON.parse(istek) : { soru: metin, mod, turlar: await turlar(env, konusma, soruId) };
   let m = ilk;
   for (let i = 0; i < 2 && m; i++) {
     try {
-      const y = await cagir(env, m, "/soru", govde, 45_000);
+      const y = await cagir(env, m, istek ? "/yazi" : "/soru", govde, 45_000);
       if (typeof y.is !== "string") throw new Error("iş kimliği yok");
       if (m.id !== k.motor_id)
         await env.DB.prepare("UPDATE oturum SET motor_id=? WHERE ozet=?").bind(m.id, k.oturum).run();
       return { m, is: y.is as string };
-    } catch {
+    } catch (e) {
+      if (e instanceof Hata) throw e;                    // motor çalışıyor, istek geçersiz: başka hesaba gönderilmez
       await dinlendir(env, m);
       m = await sec(env, false, m.id);
     }
@@ -40,7 +41,23 @@ async function birak(env: Env, k: Kullanici, ilk: Motor | null, konusma: number,
 export async function soruSor(env: Env, k: Kullanici, g: any) {
   const ham = typeof g.soru === "string" ? g.soru.replace(/\0/g, "").trim() : "";
   if (ham.length < 3 || ham.length > 4000) throw new Hata(400, "Soru 3 ile 4000 karakter arasında olmalı");
-  const mod = g.mod === "hizli" ? "hizli" : "derin", metin = maskele(ham).slice(0, 4000), s = Date.now();
+  return isAc(env, k, maskele(ham).slice(0, 4000), g.mod === "hizli" ? "hizli" : "derin", g.konusma, null);
+}
+
+const maskeleHepsi = (v: any): any => typeof v === "string" ? maskele(v.replace(/\0/g, "")) : Array.isArray(v) ? v.slice(0, 40).map(maskeleHepsi)
+  : v && typeof v === "object" ? Object.fromEntries(Object.entries(v).slice(0, 40).map(([a, b]) => [a, maskeleHepsi(b)])) : v;
+
+/** Resmî yazı: soru gibi kuyruğa girer; aynı sınır, yedek hesap ve harcama kuralları geçerlidir. */
+export async function yaziIste(env: Env, k: Kullanici, g: any) {
+  const kayitli = JSON.parse((await env.DB.prepare("SELECT yazi_profil FROM kullanici WHERE id=?").bind(k.id).first<string>("yazi_profil")) || "{}");
+  const istek = maskeleHepsi({ ...g, profil: kayitli });
+  if (!String(istek.talimat ?? "").trim() && !String(istek.gelen ?? "").trim()) throw new Hata(400, "Gelen yazıyı ya da ne yazılacağını girin");
+  const baslik = "Yazı: " + (String(istek.talimat || istek.gelen).trim().replace(/\s+/g, " ").slice(0, 72));
+  return isAc(env, k, baslik, "yazi", null, JSON.stringify(istek));
+}
+
+async function isAc(env: Env, k: Kullanici, metin: string, mod: string, istenenKonusma: unknown, istek: string | null) {
+  const s = Date.now();
   // Yarım kalan eski iş yeni soruyu engellemesin
   await env.DB.prepare("UPDATE soru SET durum='hata',bit=?,ileti='Süre doldu' WHERE kullanici_id=? AND durum='suruyor' AND bas<?")
     .bind(s, k.id, s - EN_UZUN_IS).run();
@@ -51,20 +68,25 @@ export async function soruSor(env: Env, k: Kullanici, g: any) {
   if (!m) throw new Hata(503, YOK);
 
   let konusma = 0;
-  if (g.konusma) {
-    konusma = (await env.DB.prepare("SELECT id FROM konusma WHERE id=? AND kullanici_id=?").bind(Number(g.konusma) || 0, k.id).first<number>("id")) ?? 0;
+  if (istenenKonusma) {
+    konusma = (await env.DB.prepare("SELECT id FROM konusma WHERE id=? AND kullanici_id=? AND cesit='soru'").bind(Number(istenenKonusma) || 0, k.id).first<number>("id")) ?? 0;
     if (!konusma) throw new Hata(404, "Konuşma bulunamadı");
   }
   if (await env.DB.prepare("SELECT 1 FROM soru WHERE kullanici_id=? AND durum='suruyor'").bind(k.id).first())
     throw new Hata(409, "Önceki sorunuz hâlâ işleniyor");
-  konusma ||= (await env.DB.prepare("INSERT INTO konusma(kullanici_id,baslik,guncelleme) VALUES(?,?,?) RETURNING id")
-    .bind(k.id, metin.slice(0, 80), s).first<number>("id"))!;
+  konusma ||= (await env.DB.prepare("INSERT INTO konusma(kullanici_id,baslik,guncelleme,cesit) VALUES(?,?,?,?) RETURNING id")
+    .bind(k.id, metin.slice(0, 80), s, istek ? "yazi" : "soru").first<number>("id"))!;
   let id: number;
   try {
-    id = (await env.DB.prepare("INSERT INTO soru(konusma_id,kullanici_id,metin,mod,bas,deneme_bas) VALUES(?,?,?,?,?,?) RETURNING id")
-      .bind(konusma, k.id, metin, mod, s, s).first<number>("id"))!;
+    id = (await env.DB.prepare("INSERT INTO soru(konusma_id,kullanici_id,metin,mod,bas,deneme_bas,istek) VALUES(?,?,?,?,?,?,?) RETURNING id")
+      .bind(konusma, k.id, metin, mod, s, s, istek).first<number>("id"))!;
   } catch { throw new Hata(409, "Önceki sorunuz hâlâ işleniyor"); }
-  const b = await birak(env, k, m, konusma, id, metin, mod);
+  let b;
+  try { b = await birak(env, k, m, konusma, id, metin, mod, istek); }
+  catch (e) {
+    await env.DB.prepare("UPDATE soru SET durum='hata',bit=?,ileti=? WHERE id=?").bind(Date.now(), e instanceof Hata ? e.message : YOK, id).run();
+    throw e;
+  }
   if (!b) {
     await env.DB.prepare("UPDATE soru SET durum='hata',bit=?,ileti=? WHERE id=?").bind(Date.now(), YOK, id).run();
     throw new Hata(503, YOK);
@@ -76,7 +98,7 @@ export async function soruSor(env: Env, k: Kullanici, g: any) {
   return { id, konusma, soru: metin };
 }
 
-const gorunum = (r: any) => ({ id: r.id, soru: r.metin, durum: r.durum, zaman: r.bas,
+const gorunum = (r: any) => ({ id: r.id, soru: r.metin, durum: r.durum, zaman: r.bas, mod: r.mod, ...(r.geri ? { geri: r.geri } : {}),
   ...(r.durum === "bitti" ? { cevap: JSON.parse(r.cevap) } : {}), ...(r.durum === "hata" ? { ileti: r.ileti } : {}) });
 
 export async function soruYokla(env: Env, k: Kullanici, id: number, bekle: number) {
@@ -118,7 +140,7 @@ export async function soruYokla(env: Env, k: Kullanici, id: number, bekle: numbe
   if (!sahip.meta.changes) return gorunum(r);
   if (m) { await harca(env, m, r.deneme_bas, null, false); await dinlendir(env, m); }
   if (r.deneme < 2 && y.tur !== "girdi") {
-    const b = await birak(env, k, await sec(env, false, r.motor_id), r.konusma_id, id, r.metin, r.mod);
+    const b = await birak(env, k, await sec(env, false, r.motor_id), r.konusma_id, id, r.metin, r.mod, r.istek).catch(() => null);
     if (b) {
       await env.DB.prepare("UPDATE soru SET motor_id=?,motor_is=?,deneme=2,deneme_bas=? WHERE id=?").bind(b.m.id, b.is, Date.now(), id).run();
       return gorunum(r);
@@ -130,8 +152,55 @@ export async function soruYokla(env: Env, k: Kullanici, id: number, bekle: numbe
 }
 
 export async function konusmaGetir(env: Env, k: Kullanici, id: number) {
-  const c = await env.DB.prepare("SELECT id,baslik FROM konusma WHERE id=? AND kullanici_id=?").bind(id, k.id).first<any>();
+  const c = await env.DB.prepare("SELECT id,baslik,cesit FROM konusma WHERE id=? AND kullanici_id=?").bind(id, k.id).first<any>();
   if (!c) throw new Hata(404, "Konuşma bulunamadı");
-  const { results } = await env.DB.prepare("SELECT * FROM soru WHERE konusma_id=? ORDER BY id LIMIT 200").bind(id).all<any>();
+  const { results } = await env.DB.prepare("SELECT s.*, g.tur AS geri FROM soru s LEFT JOIN geri_bildirim g ON g.soru_id=s.id WHERE s.konusma_id=? ORDER BY s.id LIMIT 200").bind(id).all<any>();
   return { ...c, sorular: results.map(gorunum) };
+}
+
+/** Dil modeli gerektirmeyen motor işleri: uygun hesaplardan biri yapar, olmazsa sıradaki denenir. */
+async function hafifIs(env: Env, k: Kullanici, yol: string, govde?: unknown): Promise<any> {
+  const atanan = await motorGetir(env, k.motor_id);
+  let m = atanan?.uygun ? atanan.m : await sec(env, false);
+  for (let i = 0; i < 2 && m; i++) {
+    try { return await cagir(env, m, yol, govde, 60_000); }
+    catch (e) { if (e instanceof Hata) throw e; m = await sec(env, false, m.id); }
+  }
+  throw new Hata(503, YOK);
+}
+
+export async function yaziDenetle(env: Env, k: Kullanici, id: number, g: any) {
+  const r = await env.DB.prepare("SELECT * FROM soru WHERE id=? AND kullanici_id=? AND mod='yazi' AND durum='bitti'").bind(id, k.id).first<any>();
+  if (!r) throw new Hata(404, "Taslak bulunamadı");
+  const y = await hafifIs(env, k, "/yazi/denetle", { cevap: JSON.parse(r.cevap), konu: maskele(String(g.konu ?? "")), metin: maskele(String(g.metin ?? "")) });
+  const cevap = JSON.stringify(y.cevap);
+  await env.DB.prepare("UPDATE soru SET cevap=? WHERE id=?").bind(cevap, id).run();
+  return gorunum({ ...r, cevap });
+}
+
+export async function dosyaMetni(env: Env, k: Kullanici, istek: Request) {
+  if (Number(istek.headers.get("content-length") ?? 0) > 5_000_000) throw new Hata(413, "Dosya en çok 5 MB olabilir");
+  const veri = await istek.arrayBuffer();
+  if (!veri.byteLength || veri.byteLength > 5_000_000) throw new Hata(413, "Dosya en çok 5 MB olabilir");
+  return { metin: maskele(String((await hafifIs(env, k, "/metin", veri)).metin ?? "")) };
+}
+
+/** Sistemlerin sık işlemleri: motorun kütüphanesinden gelir, 6 saat önbellekte tutulur. */
+export async function rehber(env: Env, k: Kullanici) {
+  const eski = JSON.parse((await ayar(env, "rehber")) || '{"zaman":0,"sistemler":[]}');
+  if (Date.now() - eski.zaman < 6 * 3600_000) return eski.sistemler;
+  try {
+    const { sistemler } = await hafifIs(env, k, "/rehber");
+    await env.DB.prepare("INSERT INTO ayar VALUES('rehber',?1) ON CONFLICT(ad) DO UPDATE SET deger=?1").bind(JSON.stringify({ zaman: Date.now(), sistemler })).run();
+    return sistemler;
+  } catch { return eski.sistemler; }
+}
+
+export async function geriBildir(env: Env, k: Kullanici, g: any) {
+  if (g.tur !== "faydali" && g.tur !== "yanlis") throw new Hata(400, "Geri bildirim geçersiz");
+  const r = await env.DB.prepare("SELECT id FROM soru WHERE id=? AND kullanici_id=? AND durum='bitti'").bind(Number(g.id) || 0, k.id).first();
+  if (!r) throw new Hata(404, "Cevap bulunamadı");
+  await env.DB.prepare("INSERT INTO geri_bildirim VALUES(?1,?2,?3,?4) ON CONFLICT(soru_id) DO UPDATE SET tur=?2,aciklama=?3,zaman=?4")
+    .bind(Number(g.id), g.tur, maskele(String(g.aciklama ?? "").trim()).slice(0, 1000), Date.now()).run();
+  return { tamam: true };
 }

@@ -62,6 +62,8 @@ export async function yonetim(env: Env, k: Kullanici, yontem: string, yol: strin
       await kaydet(env, k.id, "ayar", `${g.dagitim} ${n}`);
       return { tamam: true };
     }
+    case "GET geri":
+      return (await env.DB.prepare("SELECT g.tur,g.aciklama,g.zaman,s.metin,k.ad FROM geri_bildirim g JOIN soru s ON s.id=g.soru_id JOIN kullanici k ON k.id=s.kullanici_id WHERE g.tur='yanlis' ORDER BY g.zaman DESC LIMIT 200").all()).results;
     case "GET kayitlar":
       return (await env.DB.prepare("SELECT y.zaman,y.olay,y.ayrinti,k.ad FROM kayit y LEFT JOIN kullanici k ON k.id=y.kullanici_id ORDER BY y.id DESC LIMIT 200").all()).results;
   }

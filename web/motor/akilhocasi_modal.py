@@ -15,6 +15,10 @@ Uçlar (hepsi Modal vekil anahtarı ister: Modal-Key ve Modal-Secret başlıklar
     GET  /saglik              sürüm damgası ve motor ayarları (GPU'yu uyandırmaz)
     POST /soru                {"soru", "mod", "turlar"} → {"is": kimlik}
     GET  /sonuc?is=..&bekle=  {"durum": "suruyor" | "bitti" | "hata", ...}
+    POST /yazi                resmî yazı isteği → {"is": kimlik} (sonuç /sonuc ile yoklanır)
+    POST /yazi/denetle        elle düzenlenen taslağı yeniden denetler (GPU'suz)
+    POST /metin               Word/PDF dosyasının metni (GPU'suz; dosya saklanmaz)
+    GET  /rehber              sistemlerin sık işlemleri
     POST /isit                motoru önceden uyandırır → {"is": kimlik}
 
 Ayarlar kurulum anında ortam değişkeninden okunur (iş akışı verir), kabın içinde de aynı değerler geçerlidir.
@@ -87,7 +91,8 @@ gpu_imaji = (
 # Küçük web kabı: yalnız isteği doğrular, işi kuyruğa bırakır ve sonucu yoklar (GPU kullanmaz)
 web_imaji = (
     modal.Image.debian_slim(python_version="3.12")
-    .pip_install("fastapi[standard]>=0.115")
+    .pip_install("fastapi[standard]>=0.115", "python-docx>=1.1", "PyMuPDF>=1.24", "beautifulsoup4>=4.12",
+                 "lxml>=5.0", "openpyxl>=3.1", "numpy>=1.26", "requests>=2.31")
     .env(ORTAM)
     .add_local_python_source("akil_hocasi")
 )
@@ -108,6 +113,10 @@ class Motor:
         return self.cekirdek.cevapla(soru, mod, turlar)
 
     @modal.method()
+    def yaz(self, istek: dict) -> dict:
+        return self.cekirdek.yaz(istek)
+
+    @modal.method()
     def isit(self) -> dict:
         return self.cekirdek.saglik()
 
@@ -116,17 +125,19 @@ class Motor:
         self.cekirdek.kapat()
 
 
-@app.function(image=web_imaji, volumes={str(VERI): birim.read_only()}, cpu=0.25, memory=512, max_containers=2,
+@app.function(image=web_imaji, volumes={str(VERI): birim.read_only()}, cpu=0.25, memory=768, max_containers=2,
               scaledown_window=60, timeout=120)
 @modal.concurrent(max_inputs=50)
 @modal.asgi_app(requires_proxy_auth=True)
 def web():
     from typing import Annotated, Any
 
-    from fastapi import Body, FastAPI, Query
+    from fastapi import Body, FastAPI, Query, Request
+    from fastapi.concurrency import run_in_threadpool
     from fastapi.responses import JSONResponse
 
     from akil_hocasi.web import istek
+    from akil_hocasi.web import yazi as web_yazi
 
     api = FastAPI(title="Akıl Hocası motoru", docs_url=None, redoc_url=None, openapi_url=None)
 
@@ -159,6 +170,42 @@ def web():
             return istek.is_birak(govde, baslat)
         except istek.GirdiHatasi as e:
             return hata(e)
+
+    @api.post("/yazi")
+    def yazi(govde: Annotated[Any, Body()] = None):
+        try:
+            return {"is": Motor().yaz.spawn(web_yazi.yazi_dogrula(govde)).object_id}
+        except istek.GirdiHatasi as e:
+            return hata(e)
+
+    # Aşağıdaki üç uç dil modeli kullanmaz: GPU uyanmaz
+    @api.post("/yazi/denetle")
+    def yazi_denetle(govde: Annotated[Any, Body()] = None):
+        try:
+            return {"cevap": web_yazi.yeniden_denetle(govde)}
+        except istek.GirdiHatasi as e:
+            return hata(e)
+
+    @api.post("/metin")
+    async def metin(request: Request):
+        parca = bytearray()
+        async for b in request.stream():
+            parca += b
+            if len(parca) > 5_000_000:
+                return hata(istek.GirdiHatasi("Dosya en çok 5 MB olabilir"))
+        try:
+            return {"metin": await run_in_threadpool(web_yazi.dosyadan_metin, bytes(parca))}
+        except istek.GirdiHatasi as e:
+            return hata(e)
+
+    @api.get("/rehber")
+    def rehber():
+        with contextlib.suppress(Exception):
+            birim.reload()
+        try:
+            return {"sistemler": json.loads((VERI / "rehber.json").read_text("utf-8"))}
+        except (OSError, ValueError):
+            return {"sistemler": []}
 
     @api.get("/sonuc")
     def sonuc(kimlik: Annotated[str, Query(alias="is")], bekle: float = 20.0):
