@@ -60,13 +60,13 @@ const hukumsuz = (c) => c.durum === "Doğrudan hüküm yok" && !dizi(c.web?.bulg
 /** Soruyu kişinin sırasıyla dener: çalışmayan ya da hüküm bulamayan atlanır. is: {yol, govde, mod, soru, kopruYol, kopruGovde}.
  *  Bu bilgisayarda hazırlanan cevap geçmişe yazılır. asama: ekrandaki ilerleme yazısı. */
 async function zincirle(is, asama) {
-  const z = await api("zeka"), denenen = [];
+  const baslangic = Date.now(), z = await api("zeka"), denenen = [];
   await kopruBul();
   let yedek = null, kayit = null, konusmaNo = is.govde.konusma ?? null;
   const bitir = async (s) => {
     s.cevap.yz = { ad: s.ad, denenen: denenen.filter((x) => x.ad !== ZEKA_AD[s.zeka]) };
     if (s.zeka === "modal") return { ...s, konusma: konusmaNo };
-    return api("kaydet", { konusma: konusmaNo, soru: is.soru, mod: is.mod, cevap: s.cevap, tur: s.tur, yerine: kayit });
+    return api("kaydet", { konusma: konusmaNo, soru: is.soru, mod: is.mod, cevap: s.cevap, tur: s.tur, yerine: kayit, sure: Date.now() - baslangic });
   };
   for (const t of z.sira.filter((x) => !z.kapali.includes(x))) {
     if (yedek && t === "yerel" && !z.yerel_yine) continue;
@@ -105,7 +105,7 @@ async function sonucBekle(getir, asama) {
 /** Zincirin ilerlemesini kart olarak gösterir; sonucu verilen yere basar. Sayfa değişse de cevap geçmişe yazılır. */
 async function zincirGoster(is, yer, n, goster) {
   let a = "Yapay zekâ seçiliyor";
-  const bas = Date.now(), k = ilerleme(a), p = k.querySelector("p"), yaz = () => { p.textContent = `${a} · ${Math.round((Date.now() - bas) / 1000)} sn`; };
+  const bas = Date.now(), k = ilerleme(a), p = k.querySelector("p"), yaz = () => { const sn = Math.round((Date.now() - bas) / 1000); p.textContent = `${a} · Soruldu: ${new Date(bas).toLocaleTimeString("tr-TR", { hour: "2-digit", minute: "2-digit" })} · Geçen süre: ${sn > 59 ? Math.floor(sn / 60) + " dk " : ""}${sn % 60} sn`; };
   yer.replaceChildren(k); yaz();
   const sayac = setInterval(yaz, 1000);
   try { const s = await zincirle(is, (m) => { a = m || a; yaz(); }); if (n === nesil) goster(s, yer, true); return s; }
@@ -395,6 +395,14 @@ function geriBildirim(s) {
   return yer;
 }
 
+/** Sorunun ve cevabın saati ile geçen süre. */
+function zamanBilgisi(s) {
+  if (!s.zaman || !s.bitis || s.bitis - s.zaman < 1000) return null;       // süresi kaydedilmemiş eski cevap
+  const a = new Date(s.zaman), b = new Date(s.bitis), saat = (t) => t.toLocaleTimeString("tr-TR", { hour: "2-digit", minute: "2-digit", second: "2-digit" });
+  const gun = (t) => t.toLocaleDateString("tr-TR", { day: "2-digit", month: "2-digit", year: "numeric" }), sn = Math.max(0, Math.round((b - a) / 1000)), d = Math.floor(sn / 60), st = Math.floor(d / 60);
+  const sure = [st && `${st} sa`, d % 60 && `${d % 60} dk`, `${sn % 60} sn`].filter(Boolean).join(" ");
+  return h("p", { className: "not zaman" }, `Soruldu: ${gun(a)} ${saat(a)} · Cevaplandı: ${gun(a) === gun(b) ? "" : gun(b) + " "}${saat(b)} · Süre: `, h("strong", {}, sure));
+}
 /** Cevabı hangi yapay zekânın verdiği ve önce denenenler (bilgisayara kurulan sürüm). */
 const kaynakZeka = (yz) => yz ? h("p", { className: "not" }, "Hazırlayan: " + yz.ad, dizi(yz.denenen).map((x) => ` · ${x.ad}: ${x.neden}`)) : null;
 
@@ -460,7 +468,7 @@ function sonuc(s, yer, yeni) {
         return u ? h("a", { className: "belge", href: u, target: "_blank", rel: "noopener noreferrer" }, ad) : h("span", { className: "belge" }, ad); }))) : null,
       bolum(sinif === "gri" ? "En yakın hükümler" : "Dikkat", c.dikkat, "zemin-sari"),
       bolum("Değerlendirme — Akıl Hocası'nın yorumu, kesin hüküm değildir", c.degerlendirme, "zemin-gri"), bolum("Önerilen yol", c.somut_yol, "zemin-ana"),
-      kaynakZeka(c.yz), ks.length ? h("section", { className: "dayanak" }, h("h3", {}, "Dayanak"), ks.map((k) => h("p", {}, h("button", { type: "button", onclick: () => kaynakGoster(c, k.kid) }, h("b", {}, `[${no(k.kid)}] `), String(k.etiket)),
+      kaynakZeka(c.yz), zamanBilgisi(s), ks.length ? h("section", { className: "dayanak" }, h("h3", {}, "Dayanak"), ks.map((k) => h("p", {}, h("button", { type: "button", onclick: () => kaynakGoster(c, k.kid) }, h("b", {}, `[${no(k.kid)}] `), String(k.etiket)),
         guvenliAdres(k.url) && h("a", { href: k.url, target: "_blank", rel: "noopener noreferrer" }, "Kaynağa git ↗")))) : null].filter(Boolean),
     ayrinti, h("div", { className: "araclar" }, kopya, ks.length ? hayalet("panel", "Kaynakları göster", () => kaynakGoster(c, ks[0].kid)) : "",
       hayalet("yazi", "Yazıya dönüştür", () => yazi(null, { tur: "gorus", talimat: c.soru ?? s.soru })),
@@ -589,7 +597,7 @@ function yaziSonucu(s, yer) {
     a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 10000);
   } }, ikon("indir"), "Word olarak indir");
   yer.className = "kart";
-  yer.replaceChildren(h("p", { className: "cipler" }, h("span", { className: "rozet " + (say("hata") ? "kotu" : "yesil") }, ikon(say("hata") ? "uyari" : "onay"), say("hata") ? say("hata") + " hata var" : "Hata yok"), say("uyari") ? h("span", { className: "guven sari" }, say("uyari") + " uyarı") : "", h("small", {}, String(c.tur_ad))), kaynakZeka(c.yz) ?? "",
+  yer.replaceChildren(h("p", { className: "cipler" }, h("span", { className: "rozet " + (say("hata") ? "kotu" : "yesil") }, ikon(say("hata") ? "uyari" : "onay"), say("hata") ? say("hata") + " hata var" : "Hata yok"), say("uyari") ? h("span", { className: "guven sari" }, say("uyari") + " uyarı") : "", h("small", {}, String(c.tur_ad))), kaynakZeka(c.yz) ?? "", zamanBilgisi(s) ?? "",
     dizi(c.eksikler).length ? h("section", { className: "zemin-sari" }, h("strong", {}, "Tamamlanacak: "), c.eksikler.join("; ")) : "", sekme, govde, h("div", { className: "araclar" }, word, kopya));
 }
 

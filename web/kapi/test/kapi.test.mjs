@@ -311,3 +311,11 @@ test("kurulum bağlantısı yalnız https olabilir ve kullanıcıya iletilir", a
 test("Modal'daki modelin sürümü kullanıcıya bildirilir", async () => {
   const y = await kur(1); assert.equal((await api("zeka", undefined, y)).v.modal.model, "akilhocasi-4b-20261128");
 });
+
+test("sorunun ve cevabın zamanı döner; bilgisayarda geçen süre korunur", async () => {
+  const y = await kur(1), a = await api("soru", { soru: "süre sorusu" }, y);
+  await db.prepare("UPDATE soru SET bas=bas-60000").run();
+  const r = (await api("soru/" + a.v.id, undefined, y)).v; assert.ok(r.bitis - r.zaman >= 60000 && r.bitis - r.zaman < 90000);
+  const k = (await api("kaydet", { soru: "yerel soru", mod: "derin", cevap: { durum: "Doğrulandı" }, sure: 1_200_000 }, y)).v; assert.equal(k.bitis - k.zaman, 1_200_000);
+  const d = (await api("kaydet", { yerine: k.id, soru: "yerel soru", cevap: { durum: "x" } }, y)).v; assert.equal(d.bitis, k.bitis);      // düzenleme süreyi değiştirmez
+});

@@ -102,7 +102,7 @@ async function isAc(env: Env, k: Kullanici, metin: string, mod: string, istenenK
   return { id, konusma, soru: metin };
 }
 
-export const gorunum = (r: any) => ({ id: r.id, soru: r.metin, durum: r.durum, zaman: r.bas, mod: r.mod, ...(r.geri ? { geri: r.geri } : {}),
+export const gorunum = (r: any) => ({ id: r.id, soru: r.metin, durum: r.durum, zaman: r.bas, bitis: r.bit ?? null, mod: r.mod, ...(r.geri ? { geri: r.geri } : {}),
   ...(r.durum === "bitti" ? { cevap: JSON.parse(r.cevap), tur: JSON.parse(r.tur || "null") } : {}), ...(r.durum === "hata" ? { ileti: r.ileti } : {}) });
 
 export async function soruYokla(env: Env, k: Kullanici, id: number, bekle: number) {
@@ -136,7 +136,7 @@ export async function soruYokla(env: Env, k: Kullanici, id: number, bekle: numbe
       await harca(env, m, r.deneme_bas, y.olcum, true);
       if (y.surum && y.surum !== m.surum) await hepsiniYokla(env);        // motor güncellenmiş
     }
-    return gorunum({ ...r, durum: "bitti", cevap: JSON.stringify(y.cevap) });
+    return gorunum({ ...r, durum: "bitti", bit: s, cevap: JSON.stringify(y.cevap) });
   }
 
   // Hata: işi bir istek sahiplenir (motor_is boşaltılır), sıradaki motora bir kez gönderilir

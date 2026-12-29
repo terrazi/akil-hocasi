@@ -209,7 +209,7 @@ class Uygulama:
     # ---- sorular
     @staticmethod
     def _gorunum(r: dict) -> dict:
-        v = {"id": r["id"], "soru": r["metin"], "durum": r["durum"], "zaman": r["bas"], "mod": r["mod"]}
+        v = {"id": r["id"], "soru": r["metin"], "durum": r["durum"], "zaman": r["bas"], "bitis": r["bit"], "mod": r["mod"]}
         if r.get("geri"):
             v["geri"] = r["geri"]
         if r["durum"] == "bitti":
