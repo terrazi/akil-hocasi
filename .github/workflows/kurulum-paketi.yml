@@ -58,3 +58,6 @@ jobs:
         uses: softprops/action-gh-release@v2
         with:
           files: derleme/cikti/*.exe
+          make_latest: "false"        # depodaki öbür programların "son sürüm" bağlantısı değişmesin
+          name: Akıl Hocası ${{ github.ref_name }}
+          body: "Windows kurulum dosyası. İndirip çalıştırın; program tarayıcınızda açılır."

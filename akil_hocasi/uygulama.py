@@ -222,10 +222,30 @@ def main() -> int:
     app.setFont(font)
     app.setStyleSheet(stil_sayfasi())
 
+    tepside = "--tepside" in sys.argv
+    acilis = None
+    if not tepside:                                      # hazırlık birkaç saniye sürer: program açılıyor bilgisi
+        from PySide6.QtWidgets import QSplashScreen
+
+        from .ui.ikonlar import logo_pixmap
+        acilis = QSplashScreen(logo_pixmap(220))
+        acilis.show()
+        app.processEvents()
     servisler = servisleri_kur()
     pencere = AnaPencere(servisler)
-    sunucu.newConnection.connect(lambda: (sunucu.nextPendingConnection(), pencere.goster()))
-    if "--tepside" not in sys.argv:
-        pencere.show()
+    if "--pencere" not in sys.argv:                      # asıl arayüz tarayıcıdadır
+        try:
+            from .ui.tarayici import TarayiciArayuzu
+            pencere.tarayici_arayuzu = TarayiciArayuzu(servisler, pencere)
+            app.aboutToQuit.connect(pencere.tarayici_arayuzu.durdur)
+        except Exception:
+            log.error("Tarayıcı arayüzü başlatılamadı; masaüstü penceresi açılıyor", exc_info=True)
+    sunucu.newConnection.connect(lambda: (sunucu.nextPendingConnection(), pencere.ac()))
+    if not tepside:
+        pencere.ac()
+        if pencere.tarayici_arayuzu is not None:
+            pencere._bildirim(UYGULAMA_ADI, "Program tarayıcınızda açıldı. Yeniden açmak için bu simgeye tıklayın.", pencere.ac)
+    if acilis is not None:
+        acilis.close()
     log.info("Akıl Hocası başladı")
     return app.exec()

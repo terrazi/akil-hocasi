@@ -19,6 +19,7 @@ async function api(istek: Request, env: Env, url: URL): Promise<Response> {
   } else if (yontem !== "GET") throw new Hata(405, "Yöntem desteklenmiyor");
   const ip = agAdresi(istek.headers.get("cf-connecting-ip") ?? "yerel");
 
+  if (y === "GET durum") return json({});              // bilgisayara kurulan sürüm burada kendini tanıtır
   if (y === "POST tuz") return json({ tuz: await tuz(env, g.eposta), tur: TUR_SAYISI });
   if (y === "POST kayit") return json(await kayitOl(env, g, ip));
   if (y === "POST giris") {

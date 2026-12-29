@@ -291,6 +291,7 @@ class DanismaSayfasi(QWidget):
         self.akis.addWidget(_ortala(self.karsilama))
         self.akis.addStretch(1)
         self.kaydirma.setWidget(akis_kap)
+        self._kaydir_bekliyor = False                 # sinyal kurulum bitmeden gelebilir
         self.kaydirma.verticalScrollBar().rangeChanged.connect(self._asagi_kaydir)
         dikey.addWidget(self.kaydirma, 1)
 
@@ -307,7 +308,6 @@ class DanismaSayfasi(QWidget):
         self.panel.kapat_istendi.connect(lambda: self.panel.setVisible(False))
         self.panel.setVisible(False)
         yatay.addWidget(self.panel)
-        self._kaydir_bekliyor = False
 
     # ------------------------------------------------------------------ akış
     def _ekle(self, w: QWidget) -> None:

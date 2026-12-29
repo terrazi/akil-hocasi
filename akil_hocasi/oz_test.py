@@ -425,6 +425,47 @@ def calistir(rapor_yolu: str) -> int:
                 f"kısa cevap {olcum.get('sure_sn', '?')} sn; çalışma sorusu üretimi: {uretim}")
     adim("Yerel dil modeli (uçtan uca)", yerel_model)
 
+    def tarayici_arayuzu():
+        """Paketteki arayüz dosyaları, giriş, anahtar koruması ve soru akışı gerçek sunucu üzerinden."""
+        import json as _json
+        import time as _time
+        import urllib.request as _ag
+
+        from .ui.tarayici import TarayiciArayuzu
+        from .yerel.depo import coz, sifrele
+        if coz(sifrele("gizli-ğüş")) != "gizli-ğüş":
+            raise RuntimeError("anahtar koruması çalışmıyor")
+        t = TarayiciArayuzu(s, pencere)
+        try:
+            a, cerez = t.sunucu.adres, ""
+
+            def cagir(yol, govde=None):
+                nonlocal cerez
+                r = _ag.Request(a + yol, None if govde is None else _json.dumps(govde).encode(),
+                                {"Origin": a[:-1], "Content-Type": "application/json", "Cookie": cerez})
+                with _ag.urlopen(r, timeout=60) as y:  # noqa: S310 - yerel adres
+                    cerez = (y.headers.get("Set-Cookie") or cerez).split(";")[0]
+                    return y.read()
+
+            for dosya in ("", "uygulama.js", "stil.css", "logo.webp", "acilis.mp4", "sistemler.json"):
+                if len(cagir(dosya)) < 300:
+                    raise RuntimeError(f"arayüz dosyası eksik: {dosya}")
+            cagir("api/kayit", {"eposta": "a@x.tr", "ad": "Öz Test", "anahtar": "a" * 64})
+            cagir("api/giris", {"eposta": "a@x.tr", "anahtar": "a" * 64})
+            cagir("api/zeka", {"sira": ["modal", "gemini", "yerel"], "kapali": ["modal", "gemini", "yerel"]})
+            no = _json.loads(cagir("api/soru", {"soru": "Deneme hükmüne göre başvuru kaç gün içinde yapılır?"}))["id"]
+            for _ in range(60):
+                y = _json.loads(cagir(f"api/soru/{no}?bekle=3"))
+                if y["durum"] != "suruyor":
+                    break
+                _time.sleep(0.2)
+            if y["durum"] != "bitti" or not y["cevap"]["kaynaklar"]:
+                raise RuntimeError(f"soru cevaplanmadı: {y['durum']}")
+            return f"{a} — {y['cevap']['yz']['ad']}, {len(y['cevap']['kaynaklar'])} kaynak"
+        finally:
+            t.durdur()
+    adim("Tarayıcı arayüzü", tarayici_arayuzu)
+
     pencere._cikiliyor = True
     adim("Kapanış (arka plan iş parçacıkları)", lambda: pencere.calisanlari_durdur(30_000) or "durduruldu")
     pencere.kisayol.kaldir()

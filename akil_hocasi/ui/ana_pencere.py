@@ -150,6 +150,8 @@ class AnaPencere(QMainWindow):
         self.resize(1360, 880)
         self.setMinimumSize(1080, 700)
         self._cikiliyor = False
+        self.tarayici_arayuzu = None                 # program tarayıcıda çalışıyorsa TarayiciArayuzu
+        self.kurulum_metni = ""                      # model indirme / başlatma durumu (tarayıcı arayüzü gösterir)
         self._tarama: TaramaCalisani | None = None
         self._takip: TakipCalisani | None = None
         self._ogrenme: OgrenmeCalisani | None = None
@@ -334,7 +336,7 @@ class AnaPencere(QMainWindow):
         self.tepsi = QSystemTrayIcon(QIcon(logo_pixmap(32)), self)
         self.tepsi.setToolTip(UYGULAMA_ADI)
         menu = QMenu()
-        for metin, fn in (("Aç", self.goster), ("Hızlı Yakala", self.hizli_yakala),
+        for metin, fn in (("Aç", self.ac), ("Masaüstü penceresi", self.goster), ("Hızlı Yakala", self.hizli_yakala),
                           ("Şimdi güncelle", lambda: self.guncelle(["hafif", "gece"])), (None, None),
                           ("Çıkış", self.cik)):
             if metin is None:
@@ -344,7 +346,7 @@ class AnaPencere(QMainWindow):
             a.triggered.connect(fn)
             menu.addAction(a)
         self.tepsi.setContextMenu(menu)
-        self.tepsi.activated.connect(lambda neden: self.goster() if neden == QSystemTrayIcon.ActivationReason.Trigger else None)
+        self.tepsi.activated.connect(lambda neden: self.ac() if neden == QSystemTrayIcon.ActivationReason.Trigger else None)
         self.tepsi.messageClicked.connect(self._bildirim_tiklandi)
         self._bildirim_eylemi = None
         if QSystemTrayIcon.isSystemTrayAvailable():
@@ -386,6 +388,7 @@ class AnaPencere(QMainWindow):
         if self._yz_baslatici and self._yz_baslatici.isRunning():
             return
         self.durum.model.setText("Model başlatılıyor…")
+        self.kurulum_metni = "Model başlatılıyor…"
         self._yz_baslatici = YZBaslatici(self.s.yz, degistir, self)
         self._yz_baslatici.ilerleme.connect(lambda m: self.durum.model.setText(m[:60]))
         self._yz_baslatici.bitti.connect(self._model_hazir)
@@ -393,6 +396,7 @@ class AnaPencere(QMainWindow):
 
     def _model_hazir(self, durum: dict) -> None:
         yz = self.s.yz
+        self.kurulum_metni = ""
         self.s.hat.model = yz.model
         self.s.hat.anlam = yz.anlam
         if yz.model.hazir:
@@ -409,6 +413,8 @@ class AnaPencere(QMainWindow):
     def _model_kurulumu_oner(self) -> None:
         """İlk açılışta: bu bilgisayara uygun model kurulu değilse bir kez sorar (kurulum sihirbazı gibi)."""
         yz, ayar = self.s.yz, self.s.ayarlar
+        if self.tarayici_arayuzu is not None:           # tarayıcıda Yapay zekâ sayfasından kurulur
+            return
         if ayar.al("yz.kurulum_soruldu", False) or (self._indirme and self._indirme.isRunning()):
             return
         from PySide6.QtWidgets import QApplication
@@ -434,6 +440,9 @@ class AnaPencere(QMainWindow):
         kutu.finished.connect(lambda _: kutu.clickedButton() == evet and self._model_kur([m.kimlik for m in eksik]))
         kutu.open()
 
+    def model_kurulumunu_baslat(self) -> None:
+        self._model_kur([m.kimlik for m in self.s.yz.eksik_kurulum()])
+
     def _model_kur(self, kimlikler: list) -> None:
         if not kimlikler:
             self.zeka.indirme_bitti("Bu bilgisayar için önerilen modeller zaten kurulu. Başka bir model için tablodan seçin.")
@@ -441,13 +450,19 @@ class AnaPencere(QMainWindow):
         if self._indirme and self._indirme.isRunning():
             return
         self._indirme = ModelIndirmeCalisani(self.s.yz, list(kimlikler), self)
+        self.kurulum_metni = "Model indiriliyor…"
         self._indirme.ilerleme.connect(self.zeka.indirme_durumu)
+        self._indirme.ilerleme.connect(self._kurulum_ilerledi)
         self._indirme.ilerleme.connect(
             lambda a, b, _m: self.durum.model.setText(f"Model indiriliyor %{int(100 * a / b)}" if b else "Model indiriliyor"))
         self._indirme.bitti.connect(self._model_kuruldu)
         self._indirme.start()
 
+    def _kurulum_ilerledi(self, inen, toplam, _mesaj) -> None:
+        self.kurulum_metni = f"Model indiriliyor: %{int(100 * inen / toplam)}" if toplam else "Model indiriliyor…"
+
     def _model_kuruldu(self, sonuc: dict) -> None:
+        self.kurulum_metni = ""
         self.zeka.indirme_bitti(sonuc.get("mesaj", ""))
         self._bildirim("Model kurulumu", sonuc.get("mesaj", "")[:200])
         self.zeka.yenile()
@@ -901,6 +916,13 @@ class AnaPencere(QMainWindow):
         self._bildirim(UYGULAMA_ADI, "Ayarlar kaydedildi.")
 
     # ================================================================== pencere
+    def ac(self) -> None:
+        """Programın asıl arayüzünü açar: tarayıcı; yerel sunucu başlatılamadıysa masaüstü penceresi."""
+        if self.tarayici_arayuzu is not None:
+            self.tarayici_arayuzu.ac()
+        else:
+            self.goster()
+
     def goster(self) -> None:
         self.show()
         self.setWindowState(self.windowState() & ~Qt.WindowMinimized | Qt.WindowActive)

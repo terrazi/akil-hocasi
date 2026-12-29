@@ -11,8 +11,8 @@ import hashlib
 import json
 from pathlib import Path
 
-# Cevabı etkilemeyen bölümler damgaya girmez (masaüstü arayüzü, ekran okuma, tarayıcı eklentisi köprüsü).
-KOD_DISI = ("ui", "ocr", "gozlem", "__pycache__")
+# Cevabı etkilemeyen bölümler damgaya girmez (masaüstü ve yerel tarayıcı arayüzü, ekran okuma, tarayıcı eklentisi köprüsü).
+KOD_DISI = ("ui", "ocr", "gozlem", "yerel", "__pycache__")
 
 
 def kod_ozeti(paket: Path | None = None) -> str:

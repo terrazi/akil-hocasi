@@ -30,10 +30,14 @@ Bilgi üretmez: resmî kaynaktan alır, doğrular, kaynağıyla sunar. Kamu sist
 
 ## Kurulum (tek dosya, yönetici yetkisi gerekmez)
 
-`AkilHocasi-Kurulum-0.1.0.exe` dosyasına çift tıklayın. İçinde her şey vardır: Python yorumlayıcısı,
+`AkilHocasi-Kurulum-0.2.0.exe` dosyasına çift tıklayın. İçinde her şey vardır: Python yorumlayıcısı,
 Qt arayüzü, OCR motorları (RapidOCR ve Türkçe dil dosyasıyla taşınabilir Tesseract) ve tüm kütüphaneler.
 Bilgisayara ayrıca Python veya başka bir şey kurmak gerekmez.
 
+- **Program tarayıcıda açılır** (`http://127.0.0.1:47240`, yalnız bu bilgisayardan). İlk açan kişi hesabını oluşturur
+  ve o bilgisayarın yöneticisi olur; sonraki hesaplar onun onayını bekler. Simgesi sistem tepsisinde kalır.
+- **Yapay zekâ sırası** (Yapay zekâ sayfası): Modal → Gemini → bu bilgisayar. Çalışmayan ya da doğrudan hüküm
+  bulamayan atlanır, sıradakine geçilir. Sırayı her kullanıcı kendisi değiştirir.
 - Kurulum yeri: `%LOCALAPPDATA%\Programs\AkilHocasi` (yönetici gerekmez; sihirbazda "tüm kullanıcılar"
   seçilirse yönetici izniyle Program Files'a kurulur).
 - Seçenekler: masaüstü kısayolu, Windows açılışında sistem tepsisinde başlatma (saat başı güncelleme için önerilir).
@@ -63,7 +67,7 @@ OCR denenir) → Inno Setup.
 
 1. **GitHub (önerilen):** Bu klasör bir GitHub deposuna gönderildiğinde `.github/workflows/kurulum-paketi.yml`
    Windows sunucusunda kurulum dosyasını otomatik üretir; Actions sekmesindeki çalışmanın
-   "AkilHocasi-Kurulum" çıktısından indirilir. `v0.1.0` gibi bir etiket gönderilirse Releases sayfasında
+   "AkilHocasi-Kurulum" çıktısından indirilir. `v0.2.0` gibi bir etiket gönderilirse Releases sayfasında
    yayımlanır.
 2. **Kendi bilgisayarınızda:** Python 3.12 ve [Inno Setup 6](https://jrsoftware.org/isdl.php) kurulu,
    internet açıkken `paket_olustur.bat` dosyasını çalıştırın. Çıktı: `derleme\cikti\`.
