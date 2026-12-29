@@ -1422,3 +1422,36 @@ def test_marker_choice_in_settings_help_and_about(tmp_path):
     data, w, h = _rgba(cv2.resize(frame, (640, 360), interpolation=cv2.INTER_AREA))
     st, pr, _n = call("POST", "/api/camera/probe", {"w": w, "h": h}, data)
     assert st == 200 and pr["markers"] == 4 and pr["span"] > 0
+
+
+def test_tanim_bilgileri_ayarlarda_tutulur(tmp_path):
+    """Sınav bilgilerindeki birim, unvan gibi alanlar Ayarlar'a yazılır; başka bir cihazda (boş depoda)
+    aynı ayarlarla açılan yeni sınav bu bilgilerle başlar.  Ayarlar ekranından kaydetmek bunları silmez."""
+    from sinavdeg import server, settings as ST
+    from sinavdeg.store import Store
+
+    def caller(root):
+        app = server.App(Store(str(root)), threaded=False)
+
+        def call(method, path, body=None):
+            data = b"" if body is None else json.dumps(body).encode()
+            status, ctype, out, _ = app.dispatch(method, path, {}, data)
+            assert status < 400, out
+            return json.loads(out)
+        return call
+
+    a = caller(tmp_path / "telefon")
+    eid = a("POST", "/api/exams", {"info": {"ders_kodu": "BNK101"}, "n_questions": 10})["id"]
+    a("PUT", f"/api/exams/{eid}", {"info": {"birim": "Örnek MYO", "unvan": "Öğr. Gör.", "ogretim_elemani": "Deniz Örnek",
+                                            "ders_adi": "Bankacılığa Giriş"}})
+    st = a("GET", "/api/settings")["settings"]
+    assert {k: st["tanim"].get(k) for k in ("birim", "unvan", "ogretim_elemani")} == \
+        {"birim": "Örnek MYO", "unvan": "Öğr. Gör.", "ogretim_elemani": "Deniz Örnek"}
+    st["pass_mark"] = 55
+    assert a("PUT", "/api/settings", {k: v for k, v in st.items() if k != "tanim"})["settings"]["tanim"]["unvan"] == "Öğr. Gör."
+
+    b = caller(tmp_path / "bilgisayar")                    # başka cihaz: sınav yok, ayarlar eşitlenmiş
+    b("PUT", "/api/settings", a("GET", "/api/settings")["settings"])
+    info = b("POST", "/api/exams", {"info": {"ders_kodu": "BNK102"}, "n_questions": 10})["exam"]["info"]
+    assert info["birim"] == "Örnek MYO" and info["ogretim_elemani"] == "Deniz Örnek" and info["unvan"] == "Öğr. Gör."
+    assert "ders_adi" not in ST.clean_tanim(info)

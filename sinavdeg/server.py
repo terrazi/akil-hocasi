@@ -232,16 +232,22 @@ class App:
     def exams_create(self, rq):
         body = rq.json()
         info = dict(body.get("info") or {})
+        st = ST.load(self.store.root)
+        # Birim, program, öğretim elemanı gibi değişmeyen bilgiler: önce Ayarlar'daki tanımlama bilgileri
+        # (web sürümünde telefon ve bilgisayar hesabında ortaktır), yoksa son sınav.
         recent = self.store.list_exams()
-        if recent:  # birim, program, öğretim elemanı gibi değişmeyen bilgileri son sınavdan al
-            last = self.store.load(recent[0]["id"])["info"]
-            for k in ("birim", "bolum", "program", "unvan", "ogretim_elemani", "akademik_yil", "donem"):
-                if not str(info.get(k) or "").strip() and last.get(k):
+        last = self.store.load(recent[0]["id"])["info"] if recent else {}
+        tanim = st.get("tanim") or {}
+        for k in ST.TANIM_KEYS:
+            if not str(info.get(k) or "").strip():
+                if tanim.get(k):
+                    info[k] = tanim[k]
+                elif last.get(k):
                     info[k] = last[k]
         if body.get("external"):
             eid, _ = self.store.create_exam(info=info, external=True)
             return self._exam_payload(eid)
-        st = ST.load(self.store.root)                 # hane ve kitapçık sayısı verilmediyse Ayarlar'daki değerler
+        # hane ve kitapçık sayısı verilmediyse Ayarlar'daki değerler
         eid, _ = self.store.create_exam(info=info,
                                         n_questions=int(body.get("n_questions") or 20),
                                         n_options=int(body.get("n_options") or 5),
@@ -291,8 +297,23 @@ class App:
         return self._exam_payload(eid)
 
     def exam_put(self, rq, eid):
-        self.store.update_definition(eid, rq.json())
+        body = rq.json()
+        self.store.update_definition(eid, body)
+        if isinstance(body.get("info"), dict):
+            self._remember_tanim(self.store.load(eid)["info"])
         return self._exam_payload(eid)
+
+    def _remember_tanim(self, info: dict) -> None:
+        """Sınav bilgilerindeki tanımlama bilgilerini Ayarlar'a yazar; sonraki sınavlar bunlarla açılır."""
+        new = ST.clean_tanim(info)
+        if not new:
+            return
+        with self.store.lock:
+            st = ST.load(self.store.root)
+            merged = {**(st.get("tanim") or {}), **new}
+            if merged != (st.get("tanim") or {}):
+                st["tanim"] = merged
+                ST.save(self.store.root, st)
 
     def exam_delete(self, rq, eid):
         self.store.delete_exam(eid)
@@ -797,12 +818,13 @@ class App:
             current = ST.load(self.store.root)
             data = rq.json()
             data.setdefault("courses", current.get("courses", {}))      # derse özel ağırlıklar korunur
+            data.setdefault("tanim", current.get("tanim", {}))
             return self._settings_payload(ST.save(self.store.root, data))
 
     def settings_reset(self, rq):
         with self.store.lock:
             current = ST.load(self.store.root)
-            keep = {k: current[k] for k in ("courses", "form", "id_digits", "booklets") if k in current}
+            keep = {k: current[k] for k in ("courses", "form", "id_digits", "booklets", "tanim") if k in current}
             return self._settings_payload(ST.save(self.store.root, keep))
 
     def backup(self, rq):

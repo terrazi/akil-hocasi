@@ -26,6 +26,7 @@ DEFAULTS = {
     "letters": [[90, "AA", 4.0], [85, "BA", 3.5], [75, "BB", 3.0], [70, "CB", 2.5], [60, "CC", 2.0],
                 [55, "DC", 1.5], [45, "DD", 1.0], [40, "FD", 0.5], [0, "FF", 0.0]],
     "courses": {},                     # derse özel: {ders anahtarı: {"weights": {...}, "dz": [öğrenci no, ...]}}
+    "tanim": {},                       # tanımlama bilgileri (birim, bölüm, unvan…): yeni sınavlara kendiliğinden yazılır
     "id_digits": 9,                    # yeni sınavlarda öğrenci numarası hane sayısı
     "booklets": 1,                     # yeni sınavlarda kitapçık türü sayısı (1 = yok, 2–4 = A–B … A–D)
     "form": {                          # cevap kâğıdı şablonu
@@ -56,6 +57,19 @@ def _num(v, name: str, lo: float = 0.0, hi: float = 100.0) -> float:
     if not (lo <= x <= hi):
         raise ValueError(f"{name} {lo:g} ile {hi:g} arasında olmalı.")
     return x
+
+
+# Yeni sınavlara kendiliğinden yazılan tanımlama bilgileri (sınav bilgisi alanlarının adlarıyla)
+TANIM_KEYS = ("birim", "bolum", "program", "unvan", "ogretim_elemani", "akademik_yil", "donem")
+
+
+def clean_tanim(data) -> dict:
+    out = {}
+    for k in TANIM_KEYS:
+        v = " ".join(str((data or {}).get(k) or "").split())[:120]
+        if v:
+            out[k] = v
+    return out
 
 
 def clean_weights(w: dict) -> dict:
@@ -124,6 +138,8 @@ def clean(data: dict) -> dict:
             if len(lines) > FORM_MAX_RULES:
                 raise ValueError(f"İşaretleme kuralları en fazla {FORM_MAX_RULES} satır olabilir.")
             form["rules"] = lines
+    if isinstance(data.get("tanim"), dict):
+        out["tanim"] = clean_tanim(data["tanim"])
     if isinstance(data.get("courses"), dict):
         courses = {}
         for key, val in data["courses"].items():

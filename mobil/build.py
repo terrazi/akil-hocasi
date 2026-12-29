@@ -63,11 +63,48 @@ def copy_tree(src: str, dst: str, keep=lambda rel: True) -> None:
                 shutil.copyfile(full, os.path.join(dst, rel))
 
 
+WEB_HEADERS = """/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  X-Frame-Options: DENY
+  Permissions-Policy: camera=(self), microphone=(), geolocation=(), payment=()
+/sw.js
+  Cache-Control: no-cache
+/
+  Cache-Control: no-cache
+"""
+
+
+def add_web(out: str, src: str) -> None:
+    """Web sürümü: giriş kapısını (giris.js) programdan önce yükler; ekranlar ve açıklamalar iki cihaz türüne göre."""
+    copy_tree(src, out)
+    idx = os.path.join(out, "index.html")
+    with open(idx, encoding="utf-8") as f:
+        html = f.read()
+    for old, new in (('<link rel="stylesheet" href="mobil.css">', '<link rel="stylesheet" href="mobil.css">\n<link rel="stylesheet" href="giris.css">'),
+                     ('<script src="mobil.js"></script>', '<script src="giris.js"></script>\n<script src="mobil.js"></script>'),
+                     ('İlk açılışta program telefona indirilir; sonraki açılışlarda internet gerekmez.', 'Hesabınız denetleniyor…')):
+        if html.count(old) != 1:
+            raise SystemExit(f"index.html beklenen biçimde değil: {old}")
+        html = html.replace(old, new)
+    with open(idx, "w", encoding="utf-8") as f:
+        f.write(html)
+    man = os.path.join(out, "manifest.webmanifest")
+    with open(man, encoding="utf-8") as f:
+        m = json.load(f)
+    m["description"] = "Optik sınav kâğıtlarını telefonda ve bilgisayarda okur, puanlar ve Excel raporu verir. Sınavlar cihazınızda kalır."
+    m.pop("orientation", None)                                  # tablet ve bilgisayarda yatay da açılır
+    m["id"] = "./"
+    with open(man, "w", encoding="utf-8") as f:
+        json.dump(m, f, ensure_ascii=False, indent=2)
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", required=True)
     ap.add_argument("--pdfjs", required=True, help="pdfjs-dist klasörü")
     ap.add_argument("--pyodide", default="", help="Pyodide çalışma dosyaları ve paketleri (pyodide_indir.py çıktısı)")
+    ap.add_argument("--web", default="", help="web sürümü (Cloudflare) ek dosyaları: giriş kapısı ve yönetim sayfası")
     a = ap.parse_args()
     out = os.path.abspath(a.out)
     shutil.rmtree(out, ignore_errors=True)
@@ -90,6 +127,9 @@ def main() -> None:
     else:
         print("UYARI: Pyodide eklenmedi; site yalnızca sınama amaçlı (sahte arka uçla) kullanılabilir.")
 
+    if a.web:
+        add_web(out, a.web)
+
     from sinavdeg import __version__
     files, digest = [], hashlib.sha256()
     for base, _dirs, names in os.walk(out):
@@ -110,7 +150,11 @@ def main() -> None:
     text = text.replace("__SURUM__", version).replace("__DOSYALAR__", json.dumps(files, ensure_ascii=False))
     with open(sw, "w", encoding="utf-8") as f:
         f.write(text)
-    open(os.path.join(out, ".nojekyll"), "w").close()
+    if a.web:                                                   # Cloudflare'in okuduğu başlık dosyası (önbelleğe alınmaz)
+        with open(os.path.join(out, "_headers"), "w", encoding="utf-8") as f:
+            f.write(WEB_HEADERS)
+    else:
+        open(os.path.join(out, ".nojekyll"), "w").close()
     total = sum(s for _p, s in files)
     print(f"Site hazır: {out} — sürüm {version}, {len(files)} dosya, {total / 1048576:.1f} MB")
 

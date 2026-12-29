@@ -1,0 +1,16 @@
+{
+  // Sınav Değerlendirme web sürümü (Cloudflare Workers ücretsiz plan + D1).
+  // Akıl Hocası ile aynı Cloudflare hesabında durur ama ayrı programdır: adresi, veritabanı ve kullanıcıları ayrıdır.
+  // Adres: https://sinav.<workers.dev alt adı>.workers.dev
+  // Gizli değerler (yayin.mjs koyar): BIBER (ilk yayında üretilir), KURULUM_KODU (ilk yönetici için)
+  "name": "sinav",
+  "main": "src/index.js",
+  "compatibility_date": "2026-08-06",
+  // Program dosyaları doğrudan sunulur (ücretsiz ve sınırsız); yalnızca /api/ istekleri sunucu koduna gider
+  "assets": { "directory": "public", "run_worker_first": ["/api/*"] },
+  "workers_dev": true,
+  "preview_urls": false,
+  "observability": { "enabled": false },
+  "triggers": { "crons": ["41 3 * * *"] },
+  "d1_databases": [{ "binding": "DB", "database_name": "sinav-degerlendirme", "database_id": "KURULUMDA_YAZILIR", "migrations_dir": "goc" }]
+}

@@ -18,8 +18,10 @@ async function precache() {
     while (next < FILES.length) {
       const [path, size] = FILES[next++];
       const url = new URL(path, BASE).href;
-      const res = await fetch(new Request(url, { cache: 'no-cache' }));
+      let res = await fetch(new Request(url, { cache: 'no-cache' }));
       if (!res.ok) throw new Error(path + ': ' + res.status);
+      // Sunucu (ör. Cloudflare) index.html'i köke yönlendirebilir; yönlendirilmiş yanıt sayfa açılışında kullanılamaz
+      if (res.redirected) res = new Response(await res.blob(), { status: 200, headers: res.headers });
       await cache.put(url, res);
       done += size;
       tell({ type: 'sd-precache', done, total });
@@ -45,6 +47,7 @@ self.addEventListener('fetch', (ev) => {
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
   if (url.origin !== BASE.origin || !url.pathname.startsWith(BASE.pathname)) return;
+  if (url.pathname.startsWith(BASE.pathname + 'api/')) return;          // web sürümünün hesap istekleri her zaman ağdan
   ev.respondWith((async () => {
     const cache = await caches.open(CACHE);
     const hit = await cache.match(url.origin + url.pathname);

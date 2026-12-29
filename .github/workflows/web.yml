@@ -1,0 +1,73 @@
+name: Web sürümü (Cloudflare)
+
+# Web sürümünü derler (telefon sürümünün sitesi + giriş kapısı ve yönetim sayfası), sunucu kodunu ve bütün akışı
+# gerçek tarayıcıda sınar; sınama geçerse ve Cloudflare anahtarları girilmişse sinav.<alt-ad>.workers.dev adresine
+# yayımlar.  Gizli değerler: CLOUDFLARE_API_TOKEN, CLOUDFLARE_ACCOUNT_ID (Akıl Hocası ile ortak), SINAV_KURULUM_KODU.
+# Adımlar: cloudflare/KURULUM.md
+on:
+  push:
+    branches: [sinav-degerlendirme]
+    paths: ["cloudflare/**", "mobil/site/**", "mobil/build.py", "sinavdeg/**", ".github/workflows/web.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: web-surumu
+  cancel-in-progress: false
+
+jobs:
+  web:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Bağımlılıklar
+        run: |
+          python -m pip install -q -r requirements.txt
+          mkdir -p calisma && cd calisma
+          npm init -y > /dev/null
+          npm install --silent pyodide@314.0.8 pdfjs-dist playwright
+          npx playwright install --with-deps chromium > /dev/null
+      - name: Siteyi derle
+        run: |
+          python mobil/pyodide_indir.py --npm calisma/node_modules/pyodide --out calisma/pyodide numpy opencv-python pillow
+          python mobil/build.py --out cloudflare/public --pdfjs calisma/node_modules/pdfjs-dist --pyodide calisma/pyodide --web cloudflare/site
+          du -sh cloudflare/public
+          find cloudflare/public -type f -size +24M -print -exec false {} + || { echo "::error::25 MB'tan büyük dosya Cloudflare'e yüklenemez"; exit 1; }
+      - name: Sunucu kodunun sınaması
+        working-directory: cloudflare
+        run: node --experimental-sqlite --test test/*.test.mjs
+      - name: Sınama verisi
+        run: python mobil/test/hazirla.py calisma/veri
+      - name: Uçtan uca sınama (giriş, alt hesaplar, klasör, kâğıt okuma, ortak ayarlar, çevrimdışı)
+        env:
+          SD_NODE_MODULES: ${{ github.workspace }}/calisma/node_modules
+        run: node --experimental-sqlite cloudflare/test/e2e.mjs --dir cloudflare/public --fx calisma/veri --shots calisma/ekran
+      - name: Ekran görüntüleri
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: web-ekran-goruntuleri
+          path: calisma/ekran
+          if-no-files-found: ignore
+      - name: Cloudflare'e yayımla
+        working-directory: cloudflare
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          SINAV_KURULUM_KODU: ${{ secrets.SINAV_KURULUM_KODU }}
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ] || [ -z "$CLOUDFLARE_ACCOUNT_ID" ]; then
+            echo "::notice::Cloudflare anahtarları girilmemiş; sınamalar geçti ama yayımlanmadı (cloudflare/KURULUM.md)"
+            echo "Sınamalar geçti. Cloudflare anahtarları girilmediği için yayımlanmadı." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          node yayin.mjs

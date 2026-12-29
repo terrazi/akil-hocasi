@@ -2,7 +2,9 @@
 /* Sınav Değerlendirme — arayüz */
 
 const TOKEN = new URLSearchParams(location.search).get('t') || '';
-const BK = window.SD_BACKEND || null;      // telefon sürümü: arka uç tarayıcının içinde çalışır, ağ yoktur
+const BK = window.SD_BACKEND || null;      // telefon ve web sürümü: arka uç tarayıcının içinde çalışır, ağ yoktur
+// Web sürümünün bilgisayar hesabı da tarayıcıda çalışır ama ekranları bilgisayar düzenindedir
+const PHONE = Boolean(BK) && (BK.mode || 'telefon') === 'telefon';
 const ICON = BK ? 'icon.svg' : '/static/icon.svg';
 const BLANK = 'data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==';
 const $ = (sel, el = document) => el.querySelector(sel);
@@ -137,7 +139,7 @@ function homeHTML() {
   return `<div class="home">
     <div class="home-head">
       <div class="brand"><img src="${ICON}" alt=""><div><h1>Sınav Değerlendirme</h1>
-        <div class="muted small">Sürüm ${esc(S.app.version)} &nbsp;|&nbsp; ${BK ? 'Sınavlar bu telefonda saklanır; internet gerekmez' : 'Sınavlar şu klasörde saklanır: ' + esc(S.app.data_root)}</div></div></div>
+        <div class="muted small">Sürüm ${esc(S.app.version)} &nbsp;|&nbsp; ${BK ? esc(BK.where || 'Sınavlar bu telefonda saklanır; internet gerekmez') : 'Sınavlar şu klasörde saklanır: ' + esc(S.app.data_root)}</div></div></div>
       <div class="spacer"></div>
       ${S.exams.length ? '<button class="btn" data-act="grades">Ders notları</button><button class="btn" data-act="reports">Raporlar ve arama</button>' : ''}
       <button class="btn" data-act="settings">Ayarlar</button>
@@ -215,7 +217,7 @@ const dateTR = (v) => { const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(v || ''); ret
 
 function sideHTML() {
   return `<div class="brand"><img src="${ICON}" alt=""><span>Sınav Değerlendirme</span></div>
-    ${BK ? '<button class="btn small back" data-act="home" aria-label="Bütün sınavlara dön">‹ Sınavlar</button>' : ''}
+    ${PHONE ? '<button class="btn small back" data-act="home" aria-label="Bütün sınavlara dön">‹ Sınavlar</button>' : ''}
     <ol class="steps">${steps().map(([n, t]) => { const [done, sub] = stepState(n); return `
       <li><button class="step ${S.step === n ? 'active' : ''}" data-act="step" data-step="${n}">
         <span class="bub static ${done ? 'on' : ''}">${n}</span>
@@ -359,9 +361,9 @@ function stepKey() {
       <div class="preview"><img alt="Yüklenen cevap anahtarı" ${imgAttr(eurl('/key.jpg?booklet=' + bk + '&v=' + encodeURIComponent(e.updated)))}></div></div>` : '';
   return `<div class="card"><h2>Cevap anahtarını yükleyin</h2>
       <p class="lead">“Sorular ve formlar” adımındaki cevap anahtarı şablonunu yazdırıp doğru şıkları doldurun, sonra taranmış PDF'ini ya da fotoğrafını buraya bırakın. İsterseniz hiç dosya yüklemeden aşağıdaki yuvarlaklara tıklayarak da girebilirsiniz.${bk ? ' <b>Her kitapçık türü için ayrı şablon doldurun ve sağ üstte kitapçık türünü işaretleyin;</b> program her sayfayı kendi kitapçığına kaydeder. Hepsini tek PDF olarak da yükleyebilirsiniz.' : ''}</p>
-      ${BK ? `<div class="drop"><strong>Doldurduğunuz şablonun fotoğrafını çekin</strong><span class="muted">Kâğıdı düz bir yere koyun; dört köşedeki kareler görünsün. PDF, fotoğraf ya da Excel / CSV dosyası da seçebilirsiniz.</span><br>
+      ${PHONE ? `<div class="drop"><strong>Doldurduğunuz şablonun fotoğrafını çekin</strong><span class="muted">Kâğıdı düz bir yere koyun; dört köşedeki kareler görünsün. PDF, fotoğraf ya da Excel / CSV dosyası da seçebilirsiniz.</span><br>
         <label class="btn primary">Kamerayla çek<input type="file" data-file="key" accept="image/*" capture="environment" hidden></label>
-        <label class="btn">Dosya seç<input type="file" data-file="key" accept="image/*,application/pdf,.pdf,.xlsx,.xlsm,.csv,.txt" hidden></label>` : `<div class="drop" data-drop="key"><strong>Cevap anahtarı dosyasını buraya sürükleyin</strong><span class="muted">Doldurulmuş şablon: PDF, JPG, PNG, TIFF. Ya da Excel / CSV: her satırda soru numarası ve doğru şık (isterseniz üçüncü sütunda puan).</span><br>
+        <label class="btn">Dosya seç<input type="file" data-file="key" accept="image/*,application/pdf,.pdf,.xlsx,.xlsm,.csv,.txt" hidden></label>` : `<div class="drop" data-drop="key"><strong>Cevap anahtarı dosyasını buraya sürükleyin</strong><span class="muted">Doldurulmuş şablon: ${BK ? 'PDF, JPG, PNG' : 'PDF, JPG, PNG, TIFF'}. Ya da Excel / CSV: her satırda soru numarası ve doğru şık (isterseniz üçüncü sütunda puan).</span><br>
         <label class="btn primary">Dosya seç<input type="file" data-file="key" accept=".pdf,.jpg,.jpeg,.png,.tif,.tiff,.bmp,.webp,.heic,.xlsx,.xlsm,.csv,.txt" hidden></label>`}
         <button class="btn" data-act="form" data-kind="key">Şablonu aç (PDF)</button></div>
       ${notes}</div>
@@ -577,7 +579,7 @@ const extMax = () => Number(($('#ext-max') || {}).value) || 100;
 
 // ---------------------------------------------------------------- 5: kâğıtlar
 function stepPapers() {
-  if (BK) {
+  if (PHONE) {
     return `<div class="card"><h2>Sınav kâğıtlarını okutun</h2>
       <p class="lead">Alttaki <b>Kâğıt çek</b> düğmesiyle kâğıtları arka arkaya çekin; hepsi bu sınava eklenir, her kâğıt çekilir çekilmez okunur. Kâğıdı düz ve aydınlık bir yere koyup tam üstünden çekin; dört köşedeki siyah kareler görünmeli. Çok kâğıt varsa telefonun belge tarayıcısıyla tek PDF yapıp buradan yükleyebilirsiniz.</p>
       <div class="drop">
@@ -588,7 +590,7 @@ function stepPapers() {
   }
   return `<div class="card"><h2>Sınav kâğıtlarını yükleyin</h2>
       <p class="lead">Bütün sınıfı tek PDF olarak, her öğrenciyi ayrı dosya olarak ya da telefonla çekilmiş fotoğraflar olarak yükleyebilirsiniz. Dosyalar yüklenir yüklenmez okunur. Fotoğrafta kâğıdın dört köşesi görünmeli.</p>
-      <div class="drop" data-drop="papers"><strong>Taranmış kâğıtları buraya sürükleyin</strong><span class="muted">PDF, JPG, PNG, TIFF — birden fazla dosya seçebilirsiniz</span><br>
+      <div class="drop" data-drop="papers"><strong>Taranmış kâğıtları buraya sürükleyin</strong><span class="muted">${BK ? 'PDF, JPG, PNG' : 'PDF, JPG, PNG, TIFF'} — birden fazla dosya seçebilirsiniz</span><br>
         <label class="btn primary">Dosyaları seç<input type="file" data-file="papers" multiple accept=".pdf,.jpg,.jpeg,.png,.tif,.tiff,.bmp,.webp,.jfif,.heic,.heif" hidden></label>
         ${camSupported() ? '<button class="btn" data-act="cam-open" title="USB kamera ya da belge kamerasıyla kâğıtları arka arkaya okutun">Kamera ile oku</button>' : ''}</div>
     </div><div id="pz">${papersZoneHTML()}</div>${navFoot()}`;
@@ -764,7 +766,7 @@ function stepReport() {
   const x = S.exported;
   const done = x ? `<div class="notice ok"><b>Rapor hazır:</b> ${esc(x.name)}${pathLine(x)}
       <div class="row" style="margin-top:10px">${S.app.can_open ? `<button class="btn" data-act="open-out" data-name="${esc(x.name)}">Excel dosyasını aç</button><button class="btn" data-act="open-folder">Klasörü aç</button>` :
-    dlLink(eurl('/download?name=' + encodeURIComponent(x.name)), BK ? 'Excel dosyasını paylaş ya da kaydet' : 'Excel dosyasını indir')}</div></div>` : '';
+    dlLink(eurl('/download?name=' + encodeURIComponent(x.name)), PHONE ? 'Excel dosyasını paylaş ya da kaydet' : 'Excel dosyasını indir')}</div></div>` : '';
   return `<div class="card"><h2>Excel raporu</h2>
       <p class="lead">Rapor her öğrenci için bir satır içerir: öğrenci no, adı soyadı, her sorunun puanı ve toplam puan. Ayrı sayfalarda işaretlenen şıklar, soru analizi ve sınav özeti de yer alır.</p>
       <div class="stats" style="margin-bottom:14px">
@@ -854,7 +856,7 @@ function repBodyHTML() {
   const x = S.rep.exported;
   const done = x ? `<div class="notice ok"><b>Rapor hazır:</b> ${esc(x.name)}${pathLine(x)}
       <div class="row" style="margin-top:10px">${S.app.can_open ? `<button class="btn" data-act="rep-open" data-name="${esc(x.name)}">Excel dosyasını aç</button><button class="btn" data-act="rep-open">Raporlar klasörünü aç</button>` :
-    dlLink('/api/reports/download?name=' + encodeURIComponent(x.name), BK ? 'Excel dosyasını paylaş ya da kaydet' : 'Excel dosyasını indir')}</div></div>` : '';
+    dlLink('/api/reports/download?name=' + encodeURIComponent(x.name), PHONE ? 'Excel dosyasını paylaş ya da kaydet' : 'Excel dosyasını indir')}</div></div>` : '';
   return `${skipped}<div class="stats" style="margin-bottom:14px">
       <div class="stat"><b>${s.papers}</b><span>kayıt (kâğıt)${s.all_papers !== s.papers ? `, toplam ${s.all_papers} içinden` : ''}</span></div>
       <div class="stat"><b>${s.students}</b><span>öğrenci</span></div>
@@ -904,7 +906,7 @@ function exportedHTML(x) {
   if (!x) return '';
   return `<div class="notice ok"><b>Dosya hazır:</b> ${esc(x.name)}${pathLine(x)}
     <div class="row" style="margin-top:10px">${S.app.can_open ? `<button class="btn" data-act="rep-open" data-name="${esc(x.name)}">Excel dosyasını aç</button><button class="btn" data-act="rep-open">Raporlar klasörünü aç</button>` :
-    dlLink('/api/reports/download?name=' + encodeURIComponent(x.name), BK ? 'Excel dosyasını paylaş ya da kaydet' : 'Excel dosyasını indir')}</div></div>`;
+    dlLink('/api/reports/download?name=' + encodeURIComponent(x.name), PHONE ? 'Excel dosyasını paylaş ya da kaydet' : 'Excel dosyasını indir')}</div></div>`;
 }
 function rulesText(r) {
   return `Yarıyıl sonu notu en az ${fmt(r.final_min)}, başarı notu en az ${fmt(r.pass_mark)} olmalı. ${r.butunleme_replaces_final ? 'Bütünleme notu final notunun yerine geçer. ' : ''}${r.mazeret_replaces_ara ? 'Mazeret sınavı notu ara sınav notu sayılır. ' : ''}Bu kurallar Ayarlar'dan değişir.`;
@@ -1069,11 +1071,11 @@ function settingsHTML() {
       <div class="row" style="margin-top:10px"><button class="btn small" data-act="st-letter-add">Satır ekle</button></div></div>
     <div class="row" style="margin-bottom:16px"><button class="btn primary" data-act="st-save">Ayarları kaydet</button><button class="btn" data-act="st-reset">Yönetmelik varsayılanlarına dön</button></div>
     <div class="card"><h2>Yedekleme</h2>
-      <p class="lead">${BK ? 'Bütün sınavlar, okunan kâğıtlar ve ayarlar tek bir zip dosyasına yedeklenir. Veriler yalnızca bu telefonda durduğu için yedeği ara sıra alıp telefonun dışına (e-posta, bulut, bilgisayar) kaydedin. Aynı yedek bilgisayardaki Sınav Değerlendirme programına da yüklenebilir.' : `Bütün sınavlar, okunan kâğıtlar ve ayarlar tek bir zip dosyasına yedeklenir. Yedek, başka bir bilgisayardaki ya da telefondaki Sınav Değerlendirme'ye “Yedekten yükle” ile aktarılabilir.`}</p>
+      <p class="lead">${!PHONE && BK ? 'Bütün sınavlar, okunan kâğıtlar ve ayarlar tek bir zip dosyasına yedeklenir. Sınavlar yalnızca bu bilgisayarda durduğu için yedeği ara sıra alıp başka bir yere (USB bellek, e-posta, bulut) kaydedin. Yedek, telefondaki ya da bilgisayara kurulu Sınav Değerlendirme programına “Yedekten yükle” ile aktarılabilir.' : BK ? 'Bütün sınavlar, okunan kâğıtlar ve ayarlar tek bir zip dosyasına yedeklenir. Veriler yalnızca bu telefonda durduğu için yedeği ara sıra alıp telefonun dışına (e-posta, bulut, bilgisayar) kaydedin. Aynı yedek bilgisayardaki Sınav Değerlendirme programına da yüklenebilir.' : `Bütün sınavlar, okunan kâğıtlar ve ayarlar tek bir zip dosyasına yedeklenir. Yedek, başka bir bilgisayardaki ya da telefondaki Sınav Değerlendirme'ye “Yedekten yükle” ile aktarılabilir.`}</p>
       <div class="row"><button class="btn" data-act="backup">Yedek al</button>
         <label class="btn">Yedekten yükle<input type="file" data-file="restore" accept=".zip,application/zip" hidden></label></div>
       ${S.backup ? `<div class="notice ok">Yedek alındı: ${BK ? '' : esc(S.backup.path) + ' '}(${S.backup.files} dosya, ${fmt(S.backup.size / 1048576)} MB)
-        ${BK ? `<div class="row" style="margin-top:10px">${dlLink('/api/backup/download?name=' + encodeURIComponent(S.backup.name), 'Yedeği paylaş ya da kaydet')}</div>` : ''}</div>` : ''}</div></div>`;
+        ${BK ? `<div class="row" style="margin-top:10px">${dlLink('/api/backup/download?name=' + encodeURIComponent(S.backup.name), PHONE ? 'Yedeği paylaş ya da kaydet' : 'Yedeği indir')}</div>` : ''}</div>` : ''}</div></div>`;
 }
 async function openSettings() {
   await flushSave(); stopPoll();
