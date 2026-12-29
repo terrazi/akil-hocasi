@@ -74,7 +74,8 @@ temaUygula(sakla("tema") ?? (matchMedia("(prefers-color-scheme:dark)").matches ?
 function temaDegistir() { const t = document.documentElement.dataset.tema === "koyu" ? "acik" : "koyu"; temaUygula(t); sakla("tema", t); }
 
 // ---------------------------------------------------------------- giriş, kayıt, parola
-/** Giriş ekranı açılışı: logo hareketlenir, bitince yerini yine durağan logoya bırakır. Olmazsa logo olduğu gibi kalır. */
+/** Giriş ekranı açılışı: logo hareketlenir. Videonun ilk ve son karesi durağan logonun aynısıdır (aynı yer, aynı boy);
+ *  bu yüzden değişim geçişsiz yapılır ve görünmez. Video oynamazsa logo olduğu gibi kalır. */
 let acilisOynadi = false;
 async function acilisOynat() {
   const sahne = kok.querySelector(".sahne");
@@ -88,7 +89,7 @@ async function acilisOynat() {
     const y = await fetch(v.canPlayType('video/mp4; codecs="avc1.64001f"') ? "/acilis.mp4" : "/acilis.webm");
     if (!y.ok || !sahne.isConnected) return;
     v.src = adres = URL.createObjectURL(await y.blob());
-    v.onended = () => { sahne.classList.remove("oynuyor"); setTimeout(() => { v.remove(); URL.revokeObjectURL(adres); }, 900); };
+    v.onended = () => { sahne.classList.remove("oynuyor"); v.remove(); URL.revokeObjectURL(adres); };
     sahne.append(v);
     await v.play();
     sahne.classList.add("oynuyor");
@@ -96,7 +97,7 @@ async function acilisOynat() {
 }
 const kapi = (altbaslik, ...ic) => {
   nesil++; sayfa = "";
-  kok.replaceChildren(h("div", { className: "kapi" }, h("div", { className: "marka" }, h("div", { className: "sahne" }, h("img", { src: "/logo.webp", alt: "Akıl Hocası – Kamu Danışmanı", width: 640, height: 656 })), h("p", {}, altbaslik)), ...ic));
+  kok.replaceChildren(h("div", { className: "kapi" }, h("div", { className: "marka" }, h("div", { className: "sahne" }, h("img", { src: "/logo.webp", alt: "Akıl Hocası – Kamu Danışmanı", width: 640, height: 690 })), h("p", {}, altbaslik)), ...ic));
 };
 const PAROLA = { type: "password", minLength: 10, maxLength: 200 };
 
