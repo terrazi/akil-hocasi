@@ -151,7 +151,7 @@ def html_onizleme(y: Yazi) -> str:
         if not p.metin.strip():
             continue
         renk = "#B26A00" if p.tur == "yer_tutucu" or "[" in p.metin else "#111"
-        atif = "".join(f"<sup style='color:#4F46E5;'>[{html.escape(k.lstrip('K'))}]</sup>" for k in p.kaynaklar)
+        atif = "".join(f"<sup style='color:#1F5AA6;'>[{html.escape(k.lstrip('K'))}]</sup>" for k in p.kaynaklar)
         parcalar.append(f"<p style='text-indent:{PARAGRAF_GIRINTISI_CM}cm; text-align:justify; margin:0; color:{renk};'>"
                         f"{e(p.metin.strip())}{atif}</p>")
     parcalar.append("<br><br>")

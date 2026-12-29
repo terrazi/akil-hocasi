@@ -2,11 +2,14 @@
 
 from __future__ import annotations
 
+from base64 import b64decode
 from functools import lru_cache
 
 from PySide6.QtCore import QByteArray, QRectF, Qt
 from PySide6.QtGui import QIcon, QPainter, QPixmap
 from PySide6.QtSvg import QSvgRenderer
+
+from .logo_veri import LOGO_PNG
 
 _YOLLAR = {
     "danisma": '<path d="M4 5h16v10H9l-5 4z"/><path d="M8 9h8M8 12h5"/>',
@@ -71,22 +74,9 @@ def ikon(ad: str, renk: str = "#565B76", boyut: int = 20, kalinlik: float = 1.8)
 
 
 def logo_pixmap(boyut: int = 40) -> QPixmap:
-    """Gradyan daire içinde ampul: Akıl Hocası logosu."""
-    svg = '''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40">
-      <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
-        <stop offset="0" stop-color="#22D3EE"/><stop offset="0.5" stop-color="#6366F1"/><stop offset="1" stop-color="#A855F7"/>
-      </linearGradient></defs>
-      <rect width="40" height="40" rx="12" fill="url(#g)"/>
-      <g fill="none" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M16.5 27h7M17.5 30.5h5M20 9a8 8 0 0 0-5.3 14c1 1 1.3 1.9 1.3 3h8c0-1.1.3-2 1.3-3A8 8 0 0 0 20 9z"/>
-        <path d="M20 14v5l3 2"/>
-      </g></svg>'''
-    renderer = QSvgRenderer(QByteArray(svg.encode("utf-8")))
-    pm = QPixmap(boyut * 2, boyut * 2)
-    pm.fill(Qt.transparent)
-    p = QPainter(pm)
-    p.setRenderHint(QPainter.Antialiasing)
-    renderer.render(p, QRectF(0, 0, boyut * 2, boyut * 2))
-    p.end()
+    """Akıl Hocası logosu: kitap üstünde baykuş."""
+    kaynak = QPixmap()
+    kaynak.loadFromData(b64decode(LOGO_PNG), "PNG")
+    pm = kaynak.scaled(boyut * 2, boyut * 2, Qt.KeepAspectRatio, Qt.SmoothTransformation)
     pm.setDevicePixelRatio(2)
     return pm

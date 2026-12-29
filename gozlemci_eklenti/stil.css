@@ -1,13 +1,13 @@
 :root {
   --zemin: #F4F5FB; --yuzey: #FFFFFF; --cizgi: #E5E7F0; --metin: #1E2140; --metin2: #565B76; --soluk: #6B7088;
-  --ana: #4F46E5; --ana-koyu: #4338CA; --ana-acik: #EEF0FF;
+  --ana: #1F5AA6; --ana-koyu: #14305A; --ana-acik: #E8F0FB;
   --yesil: #15803D; --yesil-zemin: #DCFCE7; --sari: #B45309; --sari-zemin: #FEF3C7;
   --kirmizi: #B91C1C; --kirmizi-zemin: #FEE2E2; --gri-zemin: #E2E8F0;
 }
 * { box-sizing: border-box; }
 body { margin: 0; font: 13px/1.45 "Segoe UI", system-ui, sans-serif; color: var(--metin); background: var(--zemin); }
 .ust { display: flex; align-items: center; gap: 10px; padding: 12px 14px; color: #fff;
-  background: linear-gradient(135deg, #2E2A78, #4338CA 60%, #8B5CF6); }
+  background: linear-gradient(135deg, #0C1D36, #14305A 60%, #3B82C9); }
 .ust img { width: 28px; height: 28px; border-radius: 7px; background: #fff2; }
 .ust b { font-size: 14px; display: block; }
 .ust small { opacity: .85; }
@@ -33,7 +33,7 @@ button.ikincil { background: var(--ana-acik); color: var(--ana-koyu); }
 button.ikincil:hover { background: #E0E3FF; }
 .dugmeler { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 8px; }
 .ilerleme { height: 7px; border-radius: 99px; background: var(--zemin); overflow: hidden; margin: 8px 0 4px; }
-.ilerleme > div { height: 100%; width: 0; background: linear-gradient(90deg, var(--ana), #8B5CF6); transition: width .3s; }
+.ilerleme > div { height: 100%; width: 0; background: linear-gradient(90deg, var(--ana), #3B82C9); transition: width .3s; }
 .soluk { color: var(--soluk); font-size: 12px; }
 .adres { font-size: 12px; color: var(--metin2); word-break: break-all; }
 label.anahtar { display: flex; align-items: center; justify-content: space-between; gap: 10px; cursor: pointer; }

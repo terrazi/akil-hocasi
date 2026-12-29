@@ -47,7 +47,7 @@ class OneriKarti(QPushButton):
         self.soru = soru
         self.setObjectName("OneriKarti")
         self.setCursor(Qt.PointingHandCursor)
-        self.setMinimumHeight(108)
+        self.setMinimumHeight(128)
         renk = R[renk_ad]
         yer = QVBoxLayout(self)
         yer.setContentsMargins(16, 14, 16, 14)

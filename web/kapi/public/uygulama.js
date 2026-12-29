@@ -76,8 +76,7 @@ function temaDegistir() { const t = document.documentElement.dataset.tema === "k
 // ---------------------------------------------------------------- giriş, kayıt, parola
 const kapi = (altbaslik, ...ic) => {
   nesil++; sayfa = "";
-  kok.replaceChildren(h("div", { className: "kapi" }, h("div", { className: "marka" }, h("img", { src: "/simge.svg", alt: "" }),
-    h("div", {}, h("h1", {}, "Akıl Hocası"), h("p", {}, altbaslik))), ...ic));
+  kok.replaceChildren(h("div", { className: "kapi" }, h("div", { className: "marka" }, h("img", { src: "/logo.webp", alt: "Akıl Hocası – Kamu Danışmanı", width: 640, height: 656 }), h("p", {}, altbaslik)), ...ic));
 };
 const PAROLA = { type: "password", minLength: 10, maxLength: 200 };
 
@@ -168,7 +167,7 @@ function cati(ad, sinif, ...ic) {
   nesil++; sayfa = ad;
   const d = (s, simge, metin, is) => h("button", { onclick: is, "aria-current": sayfa === s && "page" }, ikon(simge), metin);
   kok.replaceChildren(h("div", { className: "uyg" },
-    h("nav", { className: "serit", "aria-label": "Ana menü" }, h("div", { className: "logo" }, h("img", { src: "/simge.svg", alt: "" }), "Akıl Hocası"),
+    h("nav", { className: "serit", "aria-label": "Ana menü" }, h("div", { className: "logo" }, h("img", { src: "/simge.png", alt: "" }), "Akıl Hocası"),
       d("danisma", "danisma", "Danışma", () => { konusma = null; danisma(); }), d("yazi", "yazi", "Yazı", () => yazi()), d("sistemler", "ekran", "Sistemler", () => sistemler()), d("gecmis", "gecmis", "Geçmiş", gecmis),
       ben.rol === "yonetici" && d("yonetim", "yonetim", "Yönetim", () => yonetim()), h("i"), h("button", { className: "tema", "aria-label": "Açık / koyu görünüm", onclick: temaDegistir }, ikon("ay"), "Görünüm"), d("hesap", "kisi", "Hesap", hesap)),
     h("div", { className: "sag" }, h("div", { className: "yigin" }, h("div", { className: "orta" }, h("main", { className: sinif }, ...ic))),
@@ -222,7 +221,7 @@ function danisma(kayitli, hazirSoru) {
   panel = h("aside", { className: "panel", hidden: true, "aria-label": "Kaynaklar" });
   kok.querySelector(".yigin").append(panel);
   if (!kayitli) {
-    akis.append(h("div", { className: "karsilama" }, h("div", { className: "afis" }, h("img", { src: "/simge.svg", alt: "" }), h("div", {}, h("h1", {}, `Merhaba, ${ben.ad.split(" ")[0]}! `, h("em", {}, "Bugün neye bakalım?")),
+    akis.append(h("div", { className: "karsilama" }, h("div", { className: "afis" }, h("img", { src: "/baykus.webp", alt: "" }), h("div", {}, h("h1", {}, `Merhaba, ${ben.ad.split(" ")[0]}! `, h("em", {}, "Bugün neye bakalım?")),
       h("p", {}, "Mevzuata dayanan, kaynağını gösteren cevaplar. Derin araştırma 1–2 dakika sürebilir."),
       h("div", { className: "kisayol" }, hayalet("yazi", "Resmî yazı hazırla", () => yazi()), hayalet("ekran", "Sistemde takıldım", () => sistemler())))),
       h("div", { className: "oneriler" }, ONERILER.map(([kat, renk, simge, soru]) => h("button", { type: "button", className: renk, onclick: () => { if (!d.disabled) { doldur(soru); f.requestSubmit(); } } },
