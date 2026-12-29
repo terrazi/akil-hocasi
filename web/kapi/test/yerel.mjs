@@ -5,8 +5,9 @@ import { extname, join, normalize } from "node:path";
 import { build } from "esbuild";
 import { Miniflare, Response as R } from "miniflare";
 
-const KAYNAK = [{ kid: "K1", etiket: "Örnek Personel Kanunu, md. 2", metin: "MADDE 2 – (1) Memura isteği üzerine en fazla 6 ay aylıksız izin verilebilir.", url: "https://www.mevzuat.gov.tr/", son_kontrol: "2026-12-20" }];
-const cevap = (soru) => ({ durum: "Doğrulandı", guven: "kesin", soru, netlestirme: ["Memurun hizmet süresi kaç yıl?"], acik_nokta: "",
+const KAYNAK = [{ kid: "K1", etiket: "Örnek Personel Kanunu, md. 2", metin: "MADDE 2 – (1) Memura isteği üzerine en fazla 6 ay aylıksız izin verilebilir.", url: "https://www.mevzuat.gov.tr/", son_kontrol: "2026-12-20", kaynak_turu: "Mevzuat", baslik: "Aylıksız izin", yururlukte: true }];
+const cevap = (soru) => ({ durum: "Doğrulandı", guven: "kesin", soru, netlestirme: ["Memurun hizmet süresi kaç yıl?"], acik_nokta: "", mod: "derin", son_kontrol: "2026-12-20", belgeler: [{ kod: "TOGÜ.FRM.000", ad: "Örnek İzin Formu", url: "https://kalite.gop.edu.tr/" }],
+  dusunce: ["1. Olgular ayrıldı.", "2. İlgili madde bulundu."],
   kisa_cevap: [{ metin: "Evet, en fazla 6 ay aylıksız izin verilebilir. <img src=x onerror=\"document.title='XSS'\">", kaynaklar: ["K1"] }],
   uygulama: [{ metin: "Madde süreyi 6 ay ile sınırlar; talep bu sınırın içindedir.", kaynaklar: ["K1"] }],
   adimlar: [{ metin: "Dilekçeyi birim amirine verin.", kaynaklar: ["K1"] }], dikkat: [], somut_yol: [], uyarilar: [],

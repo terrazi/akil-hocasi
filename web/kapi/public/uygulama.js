@@ -76,7 +76,7 @@ const kapi = (altbaslik, ...ic) => {
 const PAROLA = { type: "password", minLength: 10, maxLength: 200 };
 
 function girisEkrani(metin, hata) {
-  kapi("TOGÜ idari personeli için kaynaklı danışman", h("div", { className: "kutu" }, metin && ileti(metin, hata), form([
+  kapi("Mevzuata dayanan, kaynağını gösteren cevaplar", h("div", { className: "kutu" }, metin && ileti(metin, hata), form([
     alan("E-posta", { name: "eposta", type: "email", autocomplete: "username" }),
     alan("Parola", { name: "parola", type: "password", autocomplete: "current-password" }),
   ], "Giriş yap", async (v) => {
@@ -122,66 +122,115 @@ async function basla() {
   danisma();
 }
 
-// ---------------------------------------------------------------- çatı
+// ---------------------------------------------------------------- çatı (masaüstü programın düzeni)
+/** Masaüstü programın simgeleri (akil_hocasi/ui/ikonlar.py). Yalnız aşağıdaki sabit çizimler kullanılır. */
+const YOL = {
+  danisma: "<path d=\"M4 5h16v10H9l-5 4z\"/><path d=\"M8 9h8M8 12h5\"/>",
+  gecmis: "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 7v5l3 2\"/>",
+  yonetim: "<circle cx=\"9\" cy=\"8\" r=\"3.5\"/><path d=\"M2.5 20a6.5 6.5 0 0 1 13 0M16 4.8a3.5 3.5 0 0 1 0 6.4M18 14.5a6.5 6.5 0 0 1 3.5 5.5\"/>",
+  kisi: "<circle cx=\"12\" cy=\"8\" r=\"4\"/><path d=\"M4 21a8 8 0 0 1 16 0\"/>",
+  para: "<rect x=\"3\" y=\"6\" width=\"18\" height=\"12\" rx=\"2\"/><circle cx=\"12\" cy=\"12\" r=\"2.5\"/><path d=\"M6 9v.5M18 14.5v.5\"/>",
+  yol: "<path d=\"M5 20l4-16M19 20l-4-16M12 6v2M12 11v2M12 16v2\"/>",
+  sepet: "<path d=\"M3 5h2l2 11h11l2-8H6\"/><circle cx=\"9\" cy=\"20\" r=\"1\"/><circle cx=\"17\" cy=\"20\" r=\"1\"/>",
+  zarf: "<rect x=\"3\" y=\"5\" width=\"18\" height=\"14\" rx=\"2\"/><path d=\"M3 7l9 6 9-6\"/>",
+  kutu: "<path d=\"M3 7l9-4 9 4v10l-9 4-9-4z\"/><path d=\"M3 7l9 4 9-4M12 11v10\"/>",
+  gonder: "<path d=\"M5 12h13M13 6l6 6-6 6\"/>",
+  arti: "<path d=\"M12 5v14M5 12h14\"/>",
+  kopyala: "<rect x=\"9\" y=\"9\" width=\"11\" height=\"11\" rx=\"2\"/><path d=\"M5 15V5a1 1 0 0 1 1-1h10\"/>",
+  panel: "<rect x=\"3\" y=\"4\" width=\"18\" height=\"16\" rx=\"2\"/><path d=\"M15 4v16\"/>",
+  isik: "<path d=\"M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.8.8 1 1.5 1 2.5h6c0-1 .2-1.7 1-2.5A6 6 0 0 0 12 3z\"/>",
+  onay: "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M8 12l3 3 5-6\"/>",
+  uyari: "<path d=\"M12 3l9 16H3z\"/><path d=\"M12 10v4M12 17v.5\"/>",
+  bilgi: "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 11v5M12 8v.5\"/>",
+  dis: "<path d=\"M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5\"/>",
+  carpi: "<path d=\"M6 6l12 12M18 6L6 18\"/>",
+};
+function ikon(ad) {
+  const e = new DOMParser().parseFromString(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="ikon" aria-hidden="true">${YOL[ad]}</svg>`, "image/svg+xml").documentElement;
+  return document.importNode(e, true);
+}
+const hayalet = (simge, metin, is, sinif = "") => h("button", { type: "button", className: "hayalet " + sinif, onclick: is }, ikon(simge), h("span", {}, metin));
+
 function cati(ad, sinif, ...ic) {
   nesil++; sayfa = ad;
-  const d = (s, metin, is) => h("button", { onclick: is, "aria-current": sayfa === s && "page" }, metin);
-  kok.replaceChildren(h("header", {}, h("strong", {}, h("img", { src: "/simge.svg", alt: "Akıl Hocası" }), h("span", {}, "Akıl Hocası")),
-    d("danisma", "Danış", () => { konusma = null; danisma(); }), d("gecmis", "Geçmiş", gecmis),
-    ben.rol === "yonetici" && d("yonetim", "Yönetim", () => yonetim()), d("hesap", "Hesap", hesap)), h("main", { className: sinif }, ...ic));
-  scrollTo(0, 0);
+  const d = (s, simge, metin, is) => h("button", { onclick: is, "aria-current": sayfa === s && "page" }, ikon(simge), metin);
+  kok.replaceChildren(h("div", { className: "uyg" },
+    h("nav", { className: "serit", "aria-label": "Ana menü" }, h("div", { className: "logo" }, h("img", { src: "/simge.svg", alt: "" }), "Akıl Hocası"),
+      d("danisma", "danisma", "Danışma", () => { konusma = null; danisma(); }), d("gecmis", "gecmis", "Geçmiş", gecmis),
+      ben.rol === "yonetici" && d("yonetim", "yonetim", "Yönetim", () => yonetim()), h("i"), d("hesap", "kisi", "Hesap", hesap)),
+    h("div", { className: "sag" }, h("div", { className: "yigin" }, h("div", { className: "orta" }, h("main", { className: sinif }, ...ic))),
+      h("p", { className: "durum" }, h("b", {}), "Sorunuza ad, sicil no gibi kişisel bilgi yazmayın; cevapları dayanağından doğrulayın."))));
   return kok.querySelector("main");
 }
 
 // ---------------------------------------------------------------- danışma
-const ORNEK = ["Aday memur hangi hallerde yıllık izin kullanabilir?", "Doğrudan teminle alımda piyasa araştırması nasıl belgelenir?", "Resmî yazıda ilgi bölümü nasıl yazılır?"];
+const ONERILER = [["Personel", "personel", "kisi", "Akademisyenin 10 günlük yurt içi görevlendirmesinde hangi form ve kimin oluru gerekir?"],
+  ["Maaş", "maas", "para", "Ay ortasında naklen gelen personelin kıst maaşı nasıl hesaplanır?"],
+  ["Harcırah", "harcirah", "yol", "Yurt içi geçici görev yolluğunda ödeme emrine hangi belgeler eklenir?"],
+  ["Satın alma", "satinalma", "sepet", "Doğrudan teminde yaklaşık maliyet cetveli hazırlamak zorunlu mu?"],
+  ["Yazışma", "yazisma", "zarf", "Yurt dışına gidecek resmî yazıyı kim imzalar, ıslak imza gerekir mi?"],
+  ["Taşınır", "tasinir", "kutu", "Birimler arası taşınır devrinde hangi belge düzenlenir?"]];
+const TUR = { "Mevzuat": "mevzuat", "Resmî görüş": "maas", "TOGÜ belgesi": "tasinir", "Emsal": "harcirah" };
+const cip = (tur) => h("span", { className: "cip " + (TUR[tur] ?? "") }, String(tur));
+let panel = null, doldur = null, mod = "derin";
 
 function danisma(kayitli) {
-  const akis = h("div", { "aria-live": "polite" });
-  const kutu = h("textarea", { name: "soru", rows: 1, maxLength: 4000, required: true, placeholder: "Sorunuzu yazın", "aria-label": "Sorunuz",
-    oninput: () => { kutu.style.height = "auto"; kutu.style.height = kutu.scrollHeight + 2 + "px"; },
+  const akis = h("div", { className: "akis", "aria-live": "polite" });
+  const boyla = () => { kutu.style.height = "auto"; kutu.style.height = kutu.scrollHeight + "px"; };
+  const kutu = h("textarea", { name: "soru", rows: 1, maxLength: 4000, required: true, placeholder: "Sorunuzu yazın…", "aria-label": "Sorunuz", oninput: boyla,
     onkeydown: (o) => { if (o.key === "Enter" && !o.shiftKey && !o.isComposing && matchMedia("(pointer:fine)").matches) { o.preventDefault(); f.requestSubmit(); } } });
-  const d = h("button", { className: "birincil" }, "Sor");
+  doldur = (metin) => { kutu.value = metin; boyla(); kutu.focus(); };
+  const d = h("button", { className: "gonder", "aria-label": "Gönder", title: "Gönder" }, ikon("gonder"));
   const mesgul = (b) => { d.disabled = b; };
-  const f = h("form", { onsubmit: async (o) => {
+  const secenek = (k, ad) => h("button", { type: "button", "aria-pressed": String(mod === k), onclick: (o) => {
+    mod = k; for (const x of o.currentTarget.parentNode.children) x.setAttribute("aria-pressed", x === o.currentTarget); } }, ad);
+  const yeniKonu = hayalet("arti", "Yeni konu", () => { konusma = null; danisma(); });
+  yeniKonu.hidden = !kayitli;
+  const f = h("form", { className: "besteci", onsubmit: async (o) => {
     o.preventDefault();
     const soru = kutu.value.trim();
     if (d.disabled || soru.length < 3) return;
-    mesgul(true); akis.querySelector(".karsilama")?.remove(); akis.querySelector(".ileti.hata")?.remove();
-    const n = nesil, yer = h("div", { className: "cevap" }, h("p", { className: "isliyor" }, "Soru gönderiliyor…")), balon = h("div", { className: "soru" }, soru);
+    mesgul(true); m.classList.remove("bos"); akis.querySelector(".karsilama")?.remove(); akis.querySelector(".ileti.hata")?.remove();
+    const n = nesil, yer = h("div", {}, ilerleme("Soru gönderiliyor")), balon = h("div", { className: "balon" }, soru);
     akis.append(balon, yer); yer.scrollIntoView({ block: "end" });
     try {
-      const y = await api("soru", { soru, konusma });
+      const y = await api("soru", { soru, konusma, mod });
       if (n !== nesil) return;
-      konusma = y.konusma; balon.textContent = y.soru; kutu.value = ""; kutu.style.height = "auto";
+      konusma = y.konusma; balon.textContent = y.soru; kutu.value = ""; boyla();
       await bekle(y.id, yer, n);
+      if (n === nesil) { yeniKonu.hidden = false; balon.scrollIntoView({ block: "start" }); }
     } catch (e) { balon.remove(); yer.replaceWith(ileti(e.message, true)); }
     if (n === nesil) mesgul(false);
-  } }, h("div", { className: "satir" }, kutu, d),
-  h("p", { className: "not" }, "Sorunuza ad, sicil no ya da başkalarının kişisel bilgisini yazmayın. Cevapları dayanağından doğrulayın."));
+  } }, kutu, h("div", { className: "alt" }, h("div", { className: "segment", role: "group", "aria-label": "Araştırma türü" }, secenek("hizli", "Hızlı"), secenek("derin", "Derin araştırma")),
+    yeniKonu, h("span", { className: "ipucu" }, "Enter gönderir · Shift+Enter yeni satır"), d));
 
-  cati("danisma", "danisma", akis);
-  kok.append(h("div", { className: "sor" }, f));
+  const m = cati("danisma", kayitli ? "" : "bos", akis);
+  kok.querySelector(".orta").append(f);
+  panel = h("aside", { className: "panel", hidden: true, "aria-label": "Kaynaklar" });
+  kok.querySelector(".yigin").append(panel);
   if (!kayitli) {
-    akis.append(h("div", { className: "karsilama" }, h("h1", {}, "Ne danışmak istersiniz?"),
-      h("p", {}, "Cevaplar mevzuata ve TOGÜ belgelerine dayanır; her cümlenin yanında kaynağı yazar. Bir cevap 1–2 dakika sürebilir."),
-      h("div", { className: "ornekler" }, ORNEK.map((s) => h("button", { type: "button", onclick: () => { kutu.value = s; kutu.focus(); } }, s)))));
+    akis.append(h("div", { className: "karsilama" }, h("img", { src: "/simge.svg", alt: "" }), h("h1", {}, `Merhaba, ${ben.ad.split(" ")[0]}! `, h("em", {}, "Bugün neye bakalım?")),
+      h("p", {}, "Mevzuata dayanan, kaynağını gösteren cevaplar. Derin araştırma 1–2 dakika sürebilir."),
+      h("div", { className: "oneriler" }, ONERILER.map(([kat, renk, simge, soru]) => h("button", { type: "button", className: renk, onclick: () => { if (!d.disabled) { doldur(soru); f.requestSubmit(); } } },
+        h("strong", {}, h("i", {}, ikon(simge)), kat), soru)))));
     return;
   }
   konusma = kayitli.id;
   const n = nesil;
   for (const s of kayitli.sorular) {
-    const yer = h("div", { className: "cevap" });
-    akis.append(h("div", { className: "soru" }, s.soru), yer);
+    const yer = h("div");
+    akis.append(h("div", { className: "balon" }, s.soru), yer);
     if (s.durum === "suruyor") { mesgul(true); bekle(s.id, yer, n).finally(() => { if (n === nesil) mesgul(false); }); }
     else sonuc(s, yer);
   }
 }
 
+const ilerleme = (metin) => h("div", { className: "kart ilerleme" }, h("strong", {}, "Araştırılıyor…"), h("p", {}, metin), h("div", { className: "cubuk" }, h("i")));
+
 async function bekle(id, yer, n) {
-  const bas = Date.now(), p = h("p", { className: "isliyor" }, "");
-  const yaz = () => { const s = Math.round((Date.now() - bas) / 1000); p.textContent = `Kaynaklar taranıyor ve cevap denetleniyor… ${s} sn`; };
-  yer.replaceChildren(p); yaz();
+  const bas = Date.now(), k = ilerleme(""), p = k.querySelector("p");
+  const yaz = () => { p.textContent = `Kaynaklar taranıyor ve cevap denetleniyor · ${Math.round((Date.now() - bas) / 1000)} sn`; };
+  yer.replaceChildren(k); yaz();
   const sayac = setInterval(yaz, 1000);
   let ag = 0;
   try {
@@ -194,39 +243,67 @@ async function bekle(id, yer, n) {
         await new Promise((r) => setTimeout(r, 3000)); continue;
       }
       if (n !== nesil) return;
-      if (s.durum !== "suruyor") { sonuc(s, yer); return; }
+      if (s.durum !== "suruyor") { sonuc(s, yer, true); return; }
       if (Date.now() - t < 2000) await new Promise((r) => setTimeout(r, 2000));   // uzun yoklama erken dönerse
     }
   } finally { clearInterval(sayac); }
 }
 
-function sonuc(s, yer) {
+// ---- sağdaki kaynak paneli: soruda geçen sözcükler vurgulu
+const dizi = (x) => Array.isArray(x) ? x : [];
+const no = (kid) => String(kid).replace(/^K/, "");
+const guvenliAdres = (u) => /^https:\/\//.test(u ?? "") ? u : null;
+function vurgula(metin, soru) {
+  const kucuk = (x) => x.toLocaleLowerCase("tr"), t = [...new Set(kucuk(soru).match(/[\p{L}\d]{4,}/gu) ?? [])].map((x) => x.slice(0, 5));
+  return String(metin ?? "").split(/(\s+)/).map((x) => t.some((y) => kucuk(x).includes(y)) ? h("mark", {}, x) : x);
+}
+function kaynakGoster(c, secili) {
+  const ks = dizi(c.kaynaklar), kapat = () => { panel.hidden = true; };
+  let hedef = null;
+  panel.replaceChildren(h("div", { className: "ust" }, h("h2", {}, `Kaynaklar (${ks.length})`), h("button", { type: "button", className: "hayalet", "aria-label": "Paneli kapat", onclick: kapat }, ikon("carpi"))),
+    ...ks.map((k) => {
+      const e = h("section", { className: k.kid === secili ? "secili" : "" }, h("p", { className: "cipler" }, h("b", {}, no(k.kid)), cip(k.kaynak_turu), k.yururlukte === false && h("span", { className: "cip satinalma" }, "Eski sürüm")),
+        h("h3", {}, String(k.etiket)), k.baslik && h("p", { className: "alt-baslik" }, String(k.baslik)), h("p", { className: "madde" }, vurgula(k.metin, c.soru ?? "")),
+        guvenliAdres(k.url) && h("a", { href: k.url, target: "_blank", rel: "noopener noreferrer" }, ikon("dis"), "Kaynağa git"));
+      if (k.kid === secili) hedef = e;
+      return e;
+    }));
+  panel.hidden = false;
+  hedef?.scrollIntoView({ block: "nearest" });
+}
+
+function sonuc(s, yer, yeni) {
   if (s.durum === "hata") { yer.replaceChildren(ileti(s.ileti, true)); return; }
-  const c = s.cevap, dizi = (x) => Array.isArray(x) ? x : [];
-  const kaynaklar = {};
-  const cumle = (x) => [String(x.metin ?? ""), dizi(x.kaynaklar).map((k) => h("button", { type: "button", className: "atif", title: "Kaynağı göster",
-    onclick: () => { const e = kaynaklar[k]; if (e) { e.open = true; e.scrollIntoView({ block: "center" }); } } }, String(k)))];
-  const bolum = (baslik, liste, tur = "ul", sinif) => dizi(liste).length ? h("div", { className: sinif ?? "" }, h("h3", {}, baslik), h(tur, {}, liste.map((x) => h("li", {}, cumle(x))))) : null;
-  const guven = { kesin: ["Açık hüküm var", "iyi"], yoruma_acik: ["Yoruma açık", "uyari"] }[c.guven];
-  const ks = dizi(c.kaynaklar).map((k) => {
-    const guvenli = /^https:\/\//.test(k.url ?? "");
-    const e = h("details", {}, h("summary", {}, `${k.kid} · ${k.etiket}`), h("div", {}, h("p", { className: "madde" }, String(k.metin ?? "")),
-      h("p", { className: "not" }, guvenli && h("a", { href: k.url, target: "_blank", rel: "noopener noreferrer" }, "Resmî kaynağı aç"), k.son_kontrol ? ` Son kontrol: ${String(k.son_kontrol).slice(0, 10)}` : "")));
-    kaynaklar[k.kid] = e; return e;
+  const c = s.cevap, ks = dizi(c.kaynaklar);
+  const cumle = (x) => [x.tur === "alinti" ? h("em", {}, String(x.metin ?? "")) : String(x.metin ?? ""),
+    dizi(x.kaynaklar).map((k) => h("button", { type: "button", className: "atif", title: "Dayandığı maddeyi göster", onclick: () => kaynakGoster(c, k) }, `[${no(k)}]`))];
+  const bolum = (baslik, liste, sinif = "", tur = "ul") => dizi(liste).length ? h("section", { className: sinif }, h("h3", {}, baslik), h(tur, {}, liste.map((x) => h("li", {}, cumle(x))))) : null;
+  const [sinif, simge] = { "Doğrulandı": ["yesil", "onay"], "Çelişkili": ["sari", "uyari"] }[c.durum] ?? ["gri", "bilgi"];
+  const guven = { kesin: ["Güven: Kesin", "yesil"], yoruma_acik: ["Güven: Yoruma açık", "sari"] }[c.guven];
+  const dusunce = dizi(c.dusunce).map(String).concat(dizi(c.uyarilar).map((u) => "Denetim notu: " + u.mesaj));
+  const ayrinti = h("div", { className: "ayrinti", hidden: true }, dusunce.map((x) => h("p", {}, x)));
+  const kopya = hayalet("kopyala", "Kopyala", async () => {
+    const y = kopya.querySelector("span");
+    try { await navigator.clipboard.writeText(c.duz_metin ?? ""); y.textContent = "Kopyalandı"; } catch { y.textContent = "Kopyalanamadı"; }
+    setTimeout(() => { y.textContent = "Kopyala"; }, 2000);
   });
-  const kopya = h("button", { type: "button", onclick: async () => {
-    try { await navigator.clipboard.writeText(c.duz_metin ?? ""); kopya.textContent = "Kopyalandı"; } catch { kopya.textContent = "Kopyalanamadı"; }
-    setTimeout(() => { kopya.textContent = "Cevabı kopyala"; }, 2000);
-  } }, "Cevabı kopyala");
-  yer.replaceChildren(
-    h("p", {}, h("span", { className: "rozet " + (c.durum === "Doğrulandı" ? "iyi" : "uyari") }, String(c.durum)), guven && h("span", { className: "rozet " + guven[1] }, guven[0])),
-    dizi(c.netlestirme).length ? h("div", { className: "yorum" }, h("h3", {}, "Şunları da yazarsanız cevap değişebilir"), h("ul", {}, c.netlestirme.map((x) => h("li", {}, String(x))))) : "",
-    ...[bolum("Kısa cevap", c.kisa_cevap), c.acik_nokta && h("div", {}, h("h3", {}, "Açık kalan nokta"), h("p", {}, String(c.acik_nokta))),
-      bolum("Gerekçe", c.uygulama), bolum("Adımlar", c.adimlar, "ol"), bolum("Dikkat", c.dikkat), bolum("Önerilen yol", c.somut_yol),
-      bolum("Değerlendirme (yorumdur, kesin hüküm değildir)", c.degerlendirme, "ul", "yorum"),
-      dizi(c.uyarilar).length ? h("div", {}, h("h3", {}, "Uyarılar"), h("ul", {}, c.uyarilar.map((u) => h("li", {}, String(u.mesaj))))) : null,
-      ks.length ? h("div", {}, h("h3", {}, "Dayanak"), ks) : null].filter(Boolean),
-    h("div", { className: "araclar" }, kopya));
+  yer.replaceChildren(h("article", { className: "kart cevap" },
+    h("p", { className: "cipler" }, h("span", { className: "rozet " + sinif }, ikon(simge), String(c.durum)), guven && h("span", { className: "guven " + guven[1] }, guven[0]),
+      [...new Set(ks.map((k) => k.kaynak_turu).filter(Boolean))].map(cip),
+      h("small", {}, (c.mod === "hizli" ? "Hızlı cevap" : "Derin araştırma") + (c.son_kontrol ? " · Son kontrol " + String(c.son_kontrol).slice(0, 10).split("-").reverse().join(".") : ""))),
+    ...[dizi(c.netlestirme).length ? h("section", { className: "zemin-ana" }, h("h3", {}, "Cevabı netleştirmek için"), h("p", {}, "Bu bilgi sonucu değiştirebilir. Birine dokunup cevabınızı ekleyin."),
+      c.netlestirme.map((q) => hayalet("danisma", String(q), () => doldur(`${c.soru ?? s.soru}\nEk bilgi — ${q} `)))) : null,
+      bolum("Kısa cevap", c.kisa_cevap, "duz"), c.acik_nokta && h("section", { className: "zemin-gri" }, h("h3", {}, "Açık kalan nokta"), h("p", {}, String(c.acik_nokta))),
+      bolum("Gerekçe", c.uygulama), bolum("Adımlar", c.adimlar, "", "ol"),
+      dizi(c.belgeler).length ? h("section", {}, h("h3", {}, "Belgeler ve formlar"), h("p", { className: "cipler" }, c.belgeler.map((b) => { const ad = b.kod + (b.ad && b.ad !== b.kod ? " · " + b.ad : ""), u = guvenliAdres(b.url);
+        return u ? h("a", { className: "belge", href: u, target: "_blank", rel: "noopener noreferrer" }, ad) : h("span", { className: "belge" }, ad); }))) : null,
+      bolum(sinif === "gri" ? "En yakın hükümler" : "Dikkat", c.dikkat, "zemin-sari"),
+      bolum("Değerlendirme — Akıl Hocası'nın yorumu, kesin hüküm değildir", c.degerlendirme, "zemin-gri"), bolum("Önerilen yol", c.somut_yol, "zemin-ana"),
+      ks.length ? h("section", { className: "dayanak" }, h("h3", {}, "Dayanak"), ks.map((k) => h("p", {}, h("button", { type: "button", onclick: () => kaynakGoster(c, k.kid) }, h("b", {}, `[${no(k.kid)}] `), String(k.etiket)),
+        guvenliAdres(k.url) && h("a", { href: k.url, target: "_blank", rel: "noopener noreferrer" }, "Kaynağa git ↗")))) : null].filter(Boolean),
+    ayrinti, h("div", { className: "araclar" }, kopya, ks.length ? hayalet("panel", "Kaynakları göster", () => kaynakGoster(c, ks[0].kid)) : "",
+      dusunce.length ? hayalet("isik", "Nasıl düşündüm", () => { ayrinti.hidden = !ayrinti.hidden; }) : "")));
+  if (yeni && ks.length && matchMedia("(min-width:1000px)").matches) kaynakGoster(c);
 }
 
 // ---------------------------------------------------------------- geçmiş ve hesap
@@ -238,7 +315,7 @@ const yukle = async (m, is) => {
 async function gecmis() {
   const m = cati("gecmis", "", h("h1", {}, "Geçmiş")), v = await yukle(m, () => api("konusmalar"));
   if (!v) return;
-  if (!v.length) { m.append(h("p", {}, "Henüz soru sormadınız.")); return; }
+  if (!v.length) { m.append(h("p", { className: "not" }, "Henüz soru sormadınız.")); return; }
   m.append(h("ul", { className: "liste" }, v.map((k) => h("li", {},
     h("button", { className: "ana", onclick: async () => { try { danisma(await api("konusma/" + k.id)); } catch (e) { bildir(e.message, true); } } }, k.baslik, h("small", {}, tarih(k.guncelleme))),
     onayliDugme("Sil", "Silinsin mi?", async () => { await api(`konusma/${k.id}/sil`, {}); if (konusma === k.id) konusma = null; gecmis(); })))));
