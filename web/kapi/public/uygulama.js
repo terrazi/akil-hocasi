@@ -92,7 +92,7 @@ async function acilisOynat() {
     if (!y.ok) throw new Error("video yok");
     if (!sahne.isConnected) return;
     v.src = adres = URL.createObjectURL(await y.blob());
-    v.ontimeupdate = () => { if (v.currentTime > 7.5) marka.classList.remove("sessiz"); };
+    v.ontimeupdate = () => { if (v.currentTime > 7) marka.classList.remove("sessiz"); };
     v.onended = () => { marka.classList.remove("sessiz"); sahne.classList.remove("oynuyor"); v.remove(); URL.revokeObjectURL(adres); };
     sahne.append(v);
     await v.play();
