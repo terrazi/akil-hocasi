@@ -3,7 +3,8 @@ const TC = /(?<![\p{L}\p{N}_])[1-9]\d{10}(?![\p{L}\p{N}_])/gu;
 const IBAN = /(?<![\p{L}\p{N}_])TR\d{2}(?: ?[A-Z0-9]){22}(?![\p{L}\p{N}_])/giu;
 
 // Boşluk ya da tireyle bölünmüş TC no ("123 456 789 50"): yalnız sağlaması tutuyorsa (telefon, tutar bozulmasın)
-const TC_BOLUK = /(?<![\p{L}\p{N}_])[1-9](?:[ .-]?\d){10}(?![\p{L}\p{N}_])/gu;
+// Evrak sayısı (E-…-903.05-123456) gibi daha uzun bir numaranın parçası olan rakamlara dokunulmaz.
+const TC_BOLUK = /(?<![\p{L}\p{N}_]|\p{N}[.-])[1-9](?:[ .-]?\d){10}(?![\p{L}\p{N}_]|[.-]\d)/gu;
 function tcGecerli(t: string): boolean {
   const d = [...t].map(Number), tek = d[0] + d[2] + d[4] + d[6] + d[8], cift = d[1] + d[3] + d[5] + d[7];
   return (((tek * 7 - cift) % 10) + 10) % 10 === d[9] && (tek + cift + d[9]) % 10 === d[10];

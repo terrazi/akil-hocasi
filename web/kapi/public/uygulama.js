@@ -169,7 +169,7 @@ function cati(ad, sinif, ...ic) {
   kok.replaceChildren(h("div", { className: "uyg" },
     h("nav", { className: "serit", "aria-label": "Ana menü" }, h("div", { className: "logo" }, h("img", { src: "/simge.png", alt: "" }), "Akıl Hocası"),
       d("danisma", "danisma", "Danışma", () => { konusma = null; danisma(); }), d("yazi", "yazi", "Yazı", () => yazi()), d("sistemler", "ekran", "Sistemler", () => sistemler()), d("gecmis", "gecmis", "Geçmiş", gecmis),
-      ben.rol === "yonetici" && d("yonetim", "yonetim", "Yönetim", () => yonetim()), h("i"), h("button", { className: "tema", "aria-label": "Açık / koyu görünüm", onclick: temaDegistir }, ikon("ay"), "Görünüm"), d("hesap", "kisi", "Hesap", hesap)),
+      ben.rol === "yonetici" && d("yonetim", "yonetim", ben.bekleyen ? ["Yönetim", h("b", { className: "sayi-rozet", title: "Onay bekleyen" }, String(ben.bekleyen))] : "Yönetim", () => yonetim()), h("i"), h("button", { className: "tema", "aria-label": "Açık / koyu görünüm", onclick: temaDegistir }, ikon("ay"), "Görünüm"), d("hesap", "kisi", "Hesap", hesap)),
     h("div", { className: "sag" }, h("div", { className: "yigin" }, h("div", { className: "orta" }, h("main", { className: sinif }, ...ic))),
       h("p", { className: "durum" }, h("b", {}), "Sorunuza ad, sicil no gibi kişisel bilgi yazmayın; cevapları dayanağından doğrulayın."))));
   return kok.querySelector("main");
@@ -485,6 +485,8 @@ function yonetim(sekme = "kullanicilar") {
 
 async function kullanicilar(m) {
   const v = await yukle(m, () => api("yonetim/kullanicilar")); if (!v) return;
+  ben.bekleyen = v.filter((k) => k.durum === "bekliyor").length;
+  const rz = kok.querySelector(".sayi-rozet"); if (rz) { rz.textContent = ben.bekleyen; rz.hidden = !ben.bekleyen; }
   const is = async (k, e, g = {}) => { await api(`yonetim/kullanicilar/${k.id}/${e}`, g); await yonetim(); };
   const guvenli = (f) => async () => { try { await f(); } catch (e) { bildir(e.message, true); } };
   m.append(h("ul", { className: "liste" }, v.map((k) => {

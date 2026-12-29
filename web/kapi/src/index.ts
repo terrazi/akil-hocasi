@@ -1,7 +1,7 @@
 import { Env, Hata, json, kaydet } from "./ortak.ts";
 import { CEREZ_SIL, TUR_SAYISI, agAdresi, girisDogrula, kayitOl, oturumAc, oturumBul, parolaOzeti, temizle, tuz } from "./kimlik.ts";
 import { hepsiniYokla, sec } from "./motorlar.ts";
-import { dosyaMetni, geriBildir, konusmaGetir, rehber, soruSor, soruYokla, yaziDenetle, yaziIste } from "./sorular.ts";
+import { dosyaMetni, geriBildir, konusmaGetir, rehber, soruSor, soruYokla, yarimKalanlar, yaziDenetle, yaziIste } from "./sorular.ts";
 import { yonetim } from "./yonetim.ts";
 
 async function api(istek: Request, env: Env, url: URL): Promise<Response> {
@@ -29,7 +29,8 @@ async function api(istek: Request, env: Env, url: URL): Promise<Response> {
 
   const k = await oturumBul(env, istek);
   if (!k) throw new Hata(401, "Oturum açmanız gerekiyor");
-  if (y === "GET ben") return json({ ad: k.ad, eposta: k.eposta, birim: k.birim, rol: k.rol, parola_degistir: !!k.parola_degistir });
+  if (y === "GET ben") return json({ ad: k.ad, eposta: k.eposta, birim: k.birim, rol: k.rol, parola_degistir: !!k.parola_degistir,
+    ...(k.rol === "yonetici" ? { bekleyen: await env.DB.prepare("SELECT COUNT(*) n FROM kullanici WHERE durum='bekliyor'").first<number>("n") } : {}) });
   if (y === "POST cikis") {
     await env.DB.prepare("DELETE FROM oturum WHERE ozet=?").bind(k.oturum).run();
     return json({ tamam: true }, 200, { "set-cookie": CEREZ_SIL });
@@ -85,5 +86,8 @@ export default {
       return json({ hata: "Beklenmeyen hata" }, 500);
     }
   },
-  async scheduled(_olay, env) { await temizle(env); await hepsiniYokla(env); },
+  async scheduled(olay, env) {
+    if (olay.cron === "*/15 * * * *") return yarimKalanlar(env);
+    await temizle(env); await hepsiniYokla(env);
+  },
 } satisfies ExportedHandler<Env>;

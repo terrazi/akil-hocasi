@@ -58,6 +58,9 @@ export async function yaziIste(env: Env, k: Kullanici, g: any) {
 
 async function isAc(env: Env, k: Kullanici, metin: string, mod: string, istenenKonusma: unknown, istek: string | null) {
   const s = Date.now();
+  // Sayfa kapatıldığı için sonucu alınmamış soru: motorda bittiyse cevabı ve harcaması şimdi yazılır
+  const acik = await env.DB.prepare("SELECT id FROM soru WHERE kullanici_id=? AND durum='suruyor' AND deneme_bas<?").bind(k.id, Date.now() - 60_000).first<number>("id");
+  if (acik) await soruYokla(env, k, acik, 0);
   // Yarım kalan eski iş yeni soruyu engellemesin
   await env.DB.prepare("UPDATE soru SET durum='hata',bit=?,ileti='Süre doldu' WHERE kullanici_id=? AND durum='suruyor' AND bas<?")
     .bind(s, k.id, s - EN_UZUN_IS).run();
@@ -156,6 +159,14 @@ export async function konusmaGetir(env: Env, k: Kullanici, id: number) {
   if (!c) throw new Hata(404, "Konuşma bulunamadı");
   const { results } = await env.DB.prepare("SELECT s.*, g.tur AS geri FROM soru s LEFT JOIN geri_bildirim g ON g.soru_id=s.id WHERE s.konusma_id=? ORDER BY s.id LIMIT 200").bind(id).all<any>();
   return { ...c, sorular: results.map(gorunum) };
+}
+
+/** Zamanlanmış toplama: kimsenin yoklamadığı işlerin cevabını ve harcamasını kaydeder. */
+export async function yarimKalanlar(env: Env) {
+  const { results } = await env.DB.prepare("SELECT id,kullanici_id FROM soru WHERE durum='suruyor' AND deneme_bas<? ORDER BY id LIMIT 8")
+    .bind(Date.now() - 3 * 60_000).all<{ id: number; kullanici_id: number }>();
+  for (const r of results)
+    try { await soruYokla(env, { id: r.kullanici_id, oturum: "", motor_id: null } as Kullanici, r.id, 0); } catch { /* sonraki turda yeniden denenir */ }
 }
 
 /** Dil modeli gerektirmeyen motor işleri: uygun hesaplardan biri yapar, olmazsa sıradaki denenir. */

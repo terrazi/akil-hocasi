@@ -233,3 +233,33 @@ test("dosya metni, sistem rehberi ve geri bildirim", async () => {
   assert.equal((await api("yonetim/geri", undefined, y)).v[0].aciklama, "Eksik madde");
   assert.equal((await api("konusma/" + s.v.konusma, undefined, c)).v.sorular[0].geri, "yanlis");
 });
+
+test("evrak sayısı TC no sanılıp bozulmaz", async () => {
+  const y = await kur(1); await personel(y); const c = await giris("p@x.tr", "b");
+  const tut = (t) => { const d = [...t].map(Number), a = d[0] + d[2] + d[4] + d[6] + d[8], b = d[1] + d[3] + d[5] + d[7]; return (((a * 7 - b) % 10) + 10) % 10 === d[9] && (a + b + d[9]) % 10 === d[10]; };
+  let kurum = 12345678; while (!tut(kurum + "804")) kurum++;                        // kurum kodu + dosya kodu TC sağlamasını tutturuyor
+  const sayi = `E-${kurum}-804.02-123456`;
+  await api("soru", { soru: `${sayi} sayılı yazı hakkında` }, c);
+  assert.ok(istekler[0][1].soru.startsWith(sayi), istekler[0][1].soru);
+  await db.prepare("UPDATE soru SET durum='bitti'").run();
+  await api("soru", { soru: "TC.123 456 789 50 ve 123-456-789-50. Olan memur" }, c);
+  assert.ok(!/456|789/.test(istekler[1][1].soru), istekler[1][1].soru);
+});
+
+test("sayfa kapatılsa da cevap ve harcama kaybolmaz", async () => {
+  const y = await kur(1); await personel(y); const c = await giris("p@x.tr", "b");
+  const a = await api("soru", { soru: "birinci soru" }, c);
+  await db.prepare("UPDATE soru SET bas=bas-1000000, deneme_bas=deneme_bas-1000000").run();     // kimse yoklamadı
+  assert.equal((await api("soru", { soru: "ikinci soru" }, c)).kod, 200);
+  assert.equal((await api("soru/" + a.v.id, undefined, c)).v.durum, "bitti");
+  await db.prepare("UPDATE soru SET bas=bas-300000, deneme_bas=deneme_bas-300000 WHERE durum='suruyor'").run();
+  await (await mf.getWorker()).scheduled({ cron: "*/15 * * * *" });
+  assert.equal(await db.prepare("SELECT COUNT(*) n FROM soru WHERE durum='bitti'").first("n"), 2);
+  assert.equal(await db.prepare("SELECT SUM(soru) n FROM harcama").first("n"), 2);
+});
+
+test("yönetici onay bekleyen sayısını görür", async () => {
+  const y = await kur(0);
+  await api("kayit", { eposta: "yeni@x.tr", ad: "Yeni Kişi", anahtar: anahtar("b") });
+  assert.equal((await api("ben", undefined, y)).v.bekleyen, 1);
+});
