@@ -1,9 +1,10 @@
-// Sınav Değerlendirme — telefon sürümü.  Programın Python çekirdeği (Pyodide) bu işçide çalışır;
-// sınav verisi tarayıcının kalıcı deposunda (IndexedDB) durur, hiçbir şey internete gönderilmez.
+// Sınav Değerlendirme — telefon ve web sürümü.  Programın Python çekirdeği (Pyodide) bu işçide çalışır;
+// sınav verisi tarayıcının kalıcı deposunda (IndexedDB) ya da bilgisayarda seçilen klasörde durur, hiçbir şey
+// internete gönderilmez.  Sayfa işçiyi açınca önce {type:'init', mount, handle} gönderir.
 import { loadPyodide } from './pyodide/pyodide.mjs';
 
 const BASE = new URL('./', self.location.href).href;
-const MOUNT = '/sinavdeg-veri';
+let MOUNT = '/sinavdeg-veri';
 let py = null, mod = null, dirty = false, timer = 0, saving = Promise.resolve();
 
 const post = (m, transfer) => self.postMessage(m, transfer || []);
@@ -13,13 +14,14 @@ function save() {                       // aynı anda tek eşitleme çalışır
   saving = saving.then(async () => {
     if (!dirty) return;
     dirty = false;
-    try { await syncfs(false); } catch (e) { dirty = true; post({ type: 'warn', text: 'Değişiklikler telefona kaydedilemedi: ' + (e && e.message || e) }); }
+    try { await syncfs(false); } catch (e) { dirty = true; post({ type: 'warn', text: 'Değişiklikler cihaza kaydedilemedi: ' + (e && e.message || e) }); }
   });
   return saving;
 }
 function touch() { dirty = true; clearTimeout(timer); timer = setTimeout(save, 1200); }
 
-async function init() {
+async function init(cfg) {
+  if (cfg && typeof cfg.mount === 'string' && /^\/[A-Za-z0-9_-]+$/.test(cfg.mount)) MOUNT = cfg.mount;
   const step = (text, pct) => post({ type: 'boot', text, pct });
   step('Program başlatılıyor…', 10);
   py = await loadPyodide({ indexURL: BASE + 'pyodide/', packageBaseUrl: BASE + 'pyodide/' });
@@ -29,9 +31,16 @@ async function init() {
   const r = await fetch(BASE + 'app.zip');
   if (!r.ok) throw new Error('Program dosyaları indirilemedi (' + r.status + ').');
   py.FS.writeFile('/tmp/app.zip', new Uint8Array(await r.arrayBuffer()));
-  py.FS.mkdirTree(MOUNT);
-  py.FS.mount(py.FS.filesystems.IDBFS, {}, MOUNT);
-  await syncfs(true);
+  let root = MOUNT + '/sinavlar';
+  if (cfg && cfg.handle) {                 // bilgisayarda seçilen klasör: sınavlar doğrudan oraya yazılır
+    step('Sınav klasörü okunuyor…', 78);
+    await py.mountNativeFS(MOUNT, cfg.handle);
+    root = MOUNT;
+  } else {
+    py.FS.mkdirTree(MOUNT);
+    py.FS.mount(py.FS.filesystems.IDBFS, {}, MOUNT);
+    await syncfs(true);
+  }
   step('Sınavlar açılıyor…', 85);
   py.runPython(`
 import os, sys, zipfile
@@ -40,7 +49,7 @@ os.remove('/tmp/app.zip')
 sys.path.insert(0, '/app')
 `);
   mod = py.pyimport('sinavdeg.webmain');
-  const info = JSON.parse(mod.start(MOUNT + '/sinavlar'));
+  const info = JSON.parse(mod.start(root));
   info.python = py.version;
   post({ type: 'ready', info });
 }
@@ -61,10 +70,14 @@ function request(m) {
   if (m.method !== 'GET' && !/\/reference$/.test(m.path)) touch();
 }
 
-const booted = init().then(() => true, (e) => { post({ type: 'fail', error: String(e && e.message || e) }); return false; });
+let begin;
+const booted = new Promise((resolve) => { begin = resolve; })
+  .then((cfg) => init(cfg))
+  .then(() => true, (e) => { post({ type: 'fail', error: String(e && e.message || e) }); return false; });
 let queue = Promise.resolve();
 self.onmessage = (ev) => {
   const m = ev.data;
+  if (m && m.type === 'init') { begin(m); return; }
   queue = queue.then(async () => {
     if (!await booted) return;
     if (m.type === 'req') request(m);

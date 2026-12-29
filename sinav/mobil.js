@@ -38,8 +38,9 @@ const waiting = new Map();
 let onReady, onFail;
 const ready = new Promise((resolve, reject) => { onReady = resolve; onFail = reject; });
 
-function startWorker() {
+function startWorker(cfg) {
   worker = new Worker('worker.js', { type: 'module' });
+  worker.postMessage({ type: 'init', mount: (cfg && cfg.mount) || '', handle: (cfg && cfg.handle) || null });
   worker.onmessage = (ev) => {
     const m = ev.data;
     if (m.type === 'boot') bootText(m.text, m.pct);
@@ -344,8 +345,20 @@ function showFile(name, blob) {
     }
   };
 }
+let MODE = 'telefon';                  // web sürümünde 'bilgisayar' olabilir: dosyalar doğrudan indirilir
 async function download(path) {
   const { blob, name } = await raw(path);
+  if (MODE === 'bilgisayar' && !NATIVE) {
+    const a = document.createElement('a');
+    if (lastUrl) URL.revokeObjectURL(lastUrl);
+    a.href = lastUrl = URL.createObjectURL(new File([blob], name || 'dosya', { type: blob.type || 'application/octet-stream' }));
+    a.download = name || 'dosya';
+    a.hidden = true;
+    document.body.appendChild(a); a.click();
+    setTimeout(() => a.remove(), 2000);
+    notify('İndirildi: ' + (name || 'dosya'), 'ok');
+    return;
+  }
   showFile(name || 'dosya', blob);
 }
 
@@ -403,13 +416,13 @@ async function prepareOffline() {
     if (!first) return;                                   // daha önce kurulmuş
     const sw = reg.installing || reg.waiting;
     if (!sw) return;
-    bootText('Program telefona indiriliyor…', 3);
+    bootText(`Program bu ${MODE === 'bilgisayar' ? 'bilgisayara' : 'telefona'} indiriliyor…`, 3);
     await new Promise((resolve) => {
       const timer = setTimeout(resolve, 15 * 60 * 1000);
       const done = () => { clearTimeout(timer); resolve(); };
       navigator.serviceWorker.addEventListener('message', (ev) => {
         const m = ev.data || {};
-        if (m.type === 'sd-precache') bootText(`Program telefona indiriliyor… ${(m.done / 1048576).toFixed(0)} / ${(m.total / 1048576).toFixed(0)} MB`, 3 + 95 * m.done / Math.max(1, m.total));
+        if (m.type === 'sd-precache') bootText(`Program bu ${MODE === 'bilgisayar' ? 'bilgisayara' : 'telefona'} indiriliyor… ${(m.done / 1048576).toFixed(0)} / ${(m.total / 1048576).toFixed(0)} MB`, 3 + 95 * m.done / Math.max(1, m.total));
         if (m.type === 'sd-precache-fail') done();
       });
       sw.addEventListener('statechange', () => { if (sw.state === 'activated' || sw.state === 'redundant') done(); });
@@ -431,7 +444,8 @@ function installHint() {
     box.innerHTML = `<div class="hint"><div>${html}</div><button class="btn small" data-x="hide" aria-label="İpucunu kapat">Kapat</button></div>`;
     box.querySelector('[data-x=hide]').onclick = () => { box.innerHTML = ''; try { localStorage.setItem('sd-hint', '1'); } catch (e) { /* yok say */ } };
   };
-  if (ios) show('<b>Ana ekrana ekleyin:</b> Safari\'de alttaki Paylaş düğmesine, sonra “Ana Ekrana Ekle”ye dokunun. Böylece uygulama gibi açılır ve veriler kalıcı olur.');
+  if (MODE === 'bilgisayar') show('<b>Masaüstüne kısayol:</b> Chrome ya da Edge adres çubuğunun sağındaki “Yükle” simgesine tıklayın; program kendi penceresinde, simgeyle açılır.');
+  else if (ios) show('<b>Ana ekrana ekleyin:</b> Safari\'de alttaki Paylaş düğmesine, sonra “Ana Ekrana Ekle”ye dokunun. Böylece uygulama gibi açılır ve veriler kalıcı olur.');
   else {
     show('<b>Ana ekrana ekleyin:</b> tarayıcı menüsünden (⋮) “Ana ekrana ekle” ya da “Uygulamayı yükle”yi seçin.');
     window.addEventListener('beforeinstallprompt', (ev) => {
@@ -455,16 +469,21 @@ async function main() {
     });
     if (!mine) return bootFail('Uygulama başka bir sekmede açık', 'Verilerin karışmaması için aynı anda tek yerde açık olabilir. Diğer sekmeyi kapatıp yeniden deneyin.');
   }
+  // Web sürümü: giriş kapısı (giris.js) önce hesabı ve cihaz türünü belirler, veri yerini söyler
+  const gate = window.SD_GATE ? await window.SD_GATE() : null;
+  if (gate === false) return;
+  if (gate && gate.mode) MODE = gate.mode;
   await prepareOffline();
   bootText('Program başlatılıyor…', 6);
-  startWorker();
+  startWorker(gate);
   let info;
   try { info = await ready; } catch (e) {
     return bootFail('Uygulama başlatılamadı', (e && e.message || String(e)) + ' İnternet bağlantınızı denetleyip yeniden deneyin.');
   }
   try { if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {}); } catch (e) { /* yok say */ }
   window.SD_BACKEND = { api, raw, blobUrl, download, viewPdf, readKey, readPapers, flush, info, heap: () => heap,
-    prepare: (eid) => ensureReference(eid, 'student') };
+    prepare: (eid) => ensureReference(eid, 'student'), mode: MODE, where: gate && gate.where };
+  if (gate && gate.ready) await gate.ready(window.SD_BACKEND);      // ortak ayarların eşitlenmesi
   new MutationObserver(resolveImages).observe(document.body, { childList: true, subtree: true });
   document.addEventListener('visibilitychange', () => { if (document.hidden) flush().catch(() => {}); });
   window.addEventListener('pagehide', () => { flush().catch(() => {}); });
