@@ -166,7 +166,7 @@ def durumu_coz(istek: str, model=None, baglam: SohbetBaglami | None = None,
     temel = kurallarla_coz(istek, baglam)
     if model is None or not getattr(model, "hazir", False):
         return temel
-    from ..answer.llm import json_cikar
+    from ..answer.llm import json_cikar, kesik_json_onar
     kullanici = (baglam.metin() + "\n\n" if baglam and baglam.turlar else "") + f"İSTEK: {istek}"
     if dersler:
         kullanici += "\n\nGEÇMİŞ DERSLER (yalnızca yöntem için):\n" + "\n".join(f"- {d}" for d in dersler)
@@ -179,7 +179,7 @@ def durumu_coz(istek: str, model=None, baglam: SohbetBaglami | None = None,
                               {"role": "user", "content": kullanici}], max_tokens=500, sicaklik=0.1, json_mod=True)
     except Exception:  # noqa: BLE001 - model hatasında kurallarla devam
         return temel
-    v = json_cikar(cikti) or {}
+    v = json_cikar(cikti) or kesik_json_onar(cikti) or {}      # 500 belirteçte kesilirse tamamlanan kısmı kullanılır
     if not v:
         return temel
     tur = v.get("personel_turu") if v.get("personel_turu") in PERSONEL_TURLERI else temel.personel_turu

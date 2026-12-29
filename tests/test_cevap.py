@@ -310,3 +310,15 @@ def test_model_cagrisi_akisli_ister_ve_nedeni_izler(kutuphane):
     iz: dict = {}
     assert hat._model_cagir("s", "k", {"type": "object"}, 10, 0.1, iz=iz) is None
     assert gelen["akis"] and iz["bos_cikti"].startswith("TimeoutError")
+
+
+def test_uzun_maddenin_ilgili_bendi_modele_gosterilir():
+    from akil_hocasi.answer.hat import ilgili_parca
+    dolgu = "".join(f"\n{h}) Genel hüküm {i} numaralı bent uyarınca kurum gerekli tedbirleri alır ve izleyen dönemde "
+                    "bunları uygular; ayrıntılar yönetmelikte gösterilir." for i, h in enumerate("abcdefghijklmnoprs"))
+    metin = "Madde 104 – Memura aşağıdaki mazeret izinleri verilir:" + dolgu + "\nt) Kardeşinin ölümü hâlinde yedi gün izin verilir."
+    p = ilgili_parca(metin, "Kardeşim vefat etti, ölüm izni kaç gün?")
+    assert len(p) <= 1600 and p.startswith("Madde 104") and "yedi gün" in p and " …" in p and "yedi gün" not in metin[:1500]
+    assert ilgili_parca("kısa metin", "soru") == "kısa metin"
+    for satir in p.replace(" …", "").split("\n"):
+        assert satir in metin                       # hiçbir sözcük değiştirilmez

@@ -15,7 +15,24 @@ _MADDE_BASI = re.compile(
     r"\s+(?P<no>\d+(?:/[A-Za-zÇĞİÖŞÜçğıöşü])?)\s*[-–—]\s*",
     re.MULTILINE,
 )
-_MULGA = re.compile(r"\(\s*M[üu]lga", re.IGNORECASE)
+_NOT = re.compile(r"\s*(?:\(\s*\d{1,3}\s*\)\s*)*\(([^()]*)\)[\s\d]*")
+_MULGA_NOTU = re.compile(r"^\s*M[üu]lga\s*(?:madde\s*)?:", re.IGNORECASE)
+
+
+def madde_mulga(metin: str) -> bool:
+    """Maddenin BÜTÜNÜ yürürlükten kaldırılmış mı? Başında "(Mülga birinci fıkra: …)" ya da "(Mülga: …; Yeniden
+    düzenleme: …)" yazan madde yürürlüktedir (657/22 böyledir); eskiden bunlar da mülga sayılıp anlam aramasına
+    girmiyor ve cevaptan siliniyordu. Bütünüyle mülga maddenin notundan sonra metin bulunmaz."""
+    govde = _MADDE_BASI.sub("", metin or "", count=1)
+    notlar = []
+    while m := _NOT.match(govde):
+        notlar.append(m.group(1))
+        govde = govde[m.end():]
+    tum = " | ".join(notlar).casefold().replace("ü", "u")
+    if "mulga" not in tum or tum.rfind("yeniden d") > tum.rfind("mulga"):
+        return False
+    harf = sum(1 for c in govde if c.isalpha())
+    return harf < (200 if any(_MULGA_NOTU.match(n) for n in notlar) else 15)
 
 # "657 sayılı Kanunun 108 inci maddesi", "2547 sayılı Kanunun 39 uncu maddesi"
 _ATIF_DIS = re.compile(
@@ -91,7 +108,7 @@ def maddelere_bol(metin: str) -> list[MaddeParcasi]:
                 kenar = son
                 govde = "\n".join(satirlar[:-1]).strip()
         etiket = _madde_etiketi(m.group("tur"), m.group("no"))
-        parca = MaddeParcasi(etiket, govde, mulga=bool(_MULGA.search(govde[:200])),
+        parca = MaddeParcasi(etiket, govde, mulga=madde_mulga(govde),
                              atiflar=atiflari_bul(govde))
         parcalar.append(parca)
         if kenar and i + 1 < len(eslesmeler):

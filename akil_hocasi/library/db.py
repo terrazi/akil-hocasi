@@ -16,7 +16,7 @@ from pathlib import Path
 from typing import Iterable
 
 from ..core.turkce import katla
-from .ayristirici import MaddeParcasi, maddelere_bol
+from .ayristirici import MaddeParcasi, madde_mulga, maddelere_bol
 
 SEMA = """
 PRAGMA journal_mode=WAL;
@@ -305,6 +305,18 @@ class Kutuphane:
         baglanti.row_factory = sqlite3.Row
         self.db = GuvenliBaglanti(baglanti, self._kilit)
         self.db.executescript(SEMA)
+        self._onar()
+
+    def _onar(self) -> None:
+        """Eski kütüphaneleri bir kez onarır: yürürlükteki maddeler yanlışlıkla mülga işaretlenmişti (bkz.
+        ayristirici.madde_mulga)."""
+        if self.db.execute("PRAGMA user_version").fetchone()[0] >= 1:
+            return
+        with self._kilit, self.db:
+            for r in self.db.execute("SELECT id, metin FROM maddeler WHERE mulga=1").fetchall():
+                if not madde_mulga(r["metin"]):
+                    self.db.execute("UPDATE maddeler SET mulga=0 WHERE id=?", (r["id"],))
+            self.db.execute("PRAGMA user_version=1")
 
     # ------------------------------------------------------------------ belgeler
     def belge_kaydet(self, *, tur: str, kimlik: str, baslik: str, metin: str, sha256: str,

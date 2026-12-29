@@ -68,11 +68,56 @@ def _kapsama(soru: str, metin: str) -> float:
     return sum(1 for t in terimler if _terim_kok(t) in hedef) / len(terimler)
 
 
+KAYNAK_SINIRI = 1500
+
+
+def ilgili_parca(metin: str, soru: str, sinir: int = KAYNAK_SINIRI) -> str:
+    """Uzun maddenin modele gösterilecek kısmı: başı ve soruyla en ilgili fıkra/bentleri, asıl sırasıyla. Eskiden
+    yalnız ilk 1500 karakter veriliyordu; cevap maddenin devamındaysa (disiplin cezaları, izin türleri) model
+    hükmü göremeden yazıyordu. Metin değiştirilmez; atlanan yer " … " ile gösterilir."""
+    if len(metin) <= sinir:
+        return metin
+    birimler: list[str] = []
+    for satir in metin.split("\n"):
+        parca = ""
+        for c in re.split(r"(?<=[.;:])\s+", satir.strip()):
+            if parca and len(parca) + len(c) > 350:
+                birimler.append(parca)
+                parca = ""
+            parca = f"{parca} {c}".strip()
+        if parca:
+            birimler.append(parca)
+    kokler = {_terim_kok(t) for t in _anlamli_terimler(soru)}
+    kat = [katla(b) for b in birimler]
+    siklik = {t: sum(1 for b in kat if t in b) for t in kokler}
+    puan = [sum(1.0 / siklik[t] for t in kokler if t in b) for b in kat]     # maddede seyrek geçen terim ayırt eder
+    if not any(puan[1:]):
+        return metin[:sinir] + " …"
+    secilen, dolu = {0}, min(len(birimler[0]), 500)
+    for i in sorted(range(1, len(birimler)), key=lambda i: (-puan[i], i)):
+        if not puan[i]:
+            break
+        for j in (i, i - 1, i + 1):                       # bent, bağlı olduğu cümle ve devamıyla anlaşılır
+            if 0 < j < len(birimler) and j not in secilen and dolu + len(birimler[j]) + 3 <= sinir:
+                secilen.add(j)
+                dolu += len(birimler[j]) + 3
+    for j in range(1, len(birimler)):                     # yer kaldıysa baştan sırayla
+        if j not in secilen and dolu + len(birimler[j]) + 3 <= sinir:
+            secilen.add(j)
+            dolu += len(birimler[j]) + 3
+    cikti, onceki = "", -1
+    for j in sorted(secilen):
+        b = birimler[j] if j or len(birimler[0]) <= 500 else birimler[0][:500] + " …"
+        cikti += ("" if not cikti else "\n" if j == onceki + 1 else " …\n") + b
+        onceki = j
+    return cikti + ("" if onceki == len(birimler) - 1 else " …")
+
+
 def taslak_girdisi(soru: str, kaynaklar: list[Kaynak], cozumleme: dict | None = None) -> str:
     """Modele verilen girdi (eğitim verisinde de aynı biçim kullanılır)."""
     bloklar = []
     for k in kaynaklar:
-        metin = k.pasaj.metin if len(k.pasaj.metin) <= 1500 else k.pasaj.metin[:1500] + " …"
+        metin = ilgili_parca(k.pasaj.metin, soru)
         durum = "" if k.pasaj.yururlukte else " (ESKİ SÜRÜM)"
         bloklar.append(f"[{k.kid}] {k.etiket}{durum}\n{metin}")
     durum_metni = ""
@@ -566,9 +611,9 @@ class CevapHatti:
         if not bolumler and not basliktan:
             return 0
         for i, p in enumerate(bolumler):
+            p = havuz.setdefault(p.madde_id, p)          # havuzda varsa onun puanı yükselir
             if s is not None and kalip and i < 2:
                 p.skor = max(p.skor, tavan * (1.05 - 0.1 * i))
-            havuz.setdefault(p.madde_id, p)
         return len({p.madde_id for p in basliktan + bolumler})
 
     def _tara(self, sorgu: str, ek: list[str], havuz: dict[int, Pasaj], n_aday: int,
@@ -613,8 +658,9 @@ class CevapHatti:
         elif self.ogrenme is not None:
             self.ogrenme.siralamayi_ayarla(list(havuz.values()))
         for p in havuz.values():                                # anlam yakınlığı küçük bir katkı verir
-            if p.anlam:
+            if p.anlam and not getattr(p, "anlam_eklendi", False):   # yeniden seçimde ikinci kez eklenmez
                 p.skor += p.anlam * 2.0
+                p.anlam_eklendi = True
         n = int(self.ayar("secme", "sunulacak_kaynak"))
         # Soruda anılan madde ve başlığı soruda geçen kılavuz bölümü başta (sıralayıcı geride bıraksa da)
         sabit = [havuz[i] for i in (cevap.tarama or {}).get("sabit", []) if i in havuz][:max(2, n // 2)]
@@ -760,6 +806,7 @@ class CevapHatti:
                                                              for c in cikan) if cikan else ""),
                 SENTEZ_SEMASI, 1400, float(self.ayar("sentez", "sicaklik")))
             if not veri:
+                cevap.kaynaklar = sinanmis       # düzeltme alınamadı: cevabın kullandığı kaynaklar kalır
                 break
             cevap.uyarilar = [u for u in cevap.uyarilar if u.test in ("Hiyerarşi",)]
             self._taslagi_uygula(cevap, veri)

@@ -201,6 +201,8 @@ class LlamaSunucusu:
                akis: Callable[[str], None] | None = None, zaman_asimi: float = 600) -> str:
         govde: dict = {"messages": mesajlar, "max_tokens": max_tokens, "temperature": sicaklik,
                        "top_p": 0.9, "cache_prompt": True, "chat_template_kwargs": {"enable_thinking": dusunme}}
+        if getattr(self, "tohum", None) is not None:     # model sınavında iki model aynı rastlantıyla üretir
+            govde["seed"] = self.tohum
         if json_sema:
             govde["response_format"] = {"type": "json_schema", "json_schema": {"name": "cikti", "schema": json_sema}}
         elif json_mod:

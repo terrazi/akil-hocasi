@@ -79,3 +79,23 @@ def test_takip_ve_istatistik(kutuphane):
     ist = kutuphane.istatistik()
     assert ist["belge"] == 2 and ist["takip"] == 1 and ist["madde"] >= 6
     json.dumps(ist)
+
+
+def test_mulga_yalniz_butunuyle_kaldirilan_madde(tmp_path):
+    from akil_hocasi.library.ayristirici import madde_mulga
+    from akil_hocasi.library.db import Kutuphane
+    assert madde_mulga("Madde 24 – (Mülga: 23/12/1972 - KHK-2/5 md.)")
+    assert madde_mulga("Madde 24 – (1) (Değişik: 1/1/1980 - 5/1 md.) (Mülga: 23/12/1990 - 6/5 md.) \nBÖLÜM: 4\nGenel hükümler")
+    canli = ("Madde 22 – (Mülga: 23/12/1972 - KHK-2/5 md.; Yeniden düzenleme: 12/6/1997 - 4275/1 md.) Devlet memurları "
+             "sendikalar kurabilir ve bunlara üye olabilirler.")
+    assert not madde_mulga(canli)
+    assert not madde_mulga("Madde 23 – (Mülga birinci fıkra: 1/1/2010 - 5/3 md.) Memur, amirine yazılı başvurur.")
+    assert not madde_mulga("Madde 25 – (Değişik: 1/1/1980 - 5/1 md.) a) (Mülga: 1/1/1990 - 6/1 md.) b) Memur başvurur.")
+    yol = tmp_path / "k.db"                          # eski kütüphane açılışta bir kez onarılır
+    k = Kutuphane(yol)
+    k.belge_kaydet(tur="kanun", kimlik="657", baslik="DMK", metin=canli, sha256="a")
+    k.db.execute("UPDATE maddeler SET mulga=1")
+    k.db.execute("PRAGMA user_version=0")
+    k.db.commit()
+    k.kapat()
+    assert not Kutuphane(yol).madde_getir("657", "22").mulga

@@ -259,12 +259,24 @@ def model_indir(kimlik: str, ad: str, depo: str, desen: str, gb: float, tur: str
     return ModelIndirici(GECICI / "modeller").indir(m, ilerleme)
 
 
+# GitHub API'si yanıt vermezse (paylaşılan Kaggle adresinde saatlik sınır dolabiliyor) kıyas için doğrudan indirilen
+# yayımlı en iyi model. Yeni bir model kapıyı geçince burası da güncellenir.
+YAYIMLI = {"4B": "akilhocasi-4b-20261128"}
+
+
 def onceki_egitilmis(ogrenci: str, haric: str = "") -> tuple[Path | None, str]:
     """Programın sürüm sayfasında yayımlanmış, Kaggle kapısını geçmiş en yeni eğitilmiş model (aynı boy).
     haric: sınanan modelin kendisi (yalnız sınavda yayımlı modeli yeniden sınarken) kıyas olamaz."""
     try:
         from akil_hocasi.yz import surum_modeli
-        b = surum_modeli.son_egitilmis(haric=haric)
+        b = None
+        for bekle in (0, 20, 60):
+            time.sleep(bekle)
+            if b := surum_modeli.son_egitilmis(haric=haric):
+                break
+        if not b and YAYIMLI.get(ogrenci) and YAYIMLI[ogrenci] != haric:
+            bildir(f"Sürüm listesi alınamadı; kıyas modeli doğrudan indiriliyor: {YAYIMLI[ogrenci]}")
+            b = surum_modeli.belirli(YAYIMLI[ogrenci])
         if not b or not (b["bilgi"].get("egitim") or {}).get("kapi"):
             return None, ""
         if not b["bilgi"]["kimlik"].startswith(f"akilhocasi-{ogrenci.lower()}-"):
@@ -672,8 +684,11 @@ def sinav_ve_bilgi(veri_k: Path, bin_k: Path, kiyas_yolu: Path, kiyas_adi: str, 
     except (Exception, SystemExit) as e:  # noqa: BLE001
         bildir(f"Sınav yapılamadı: {type(e).__name__}: {str(e)[:300]}")
         karne_temel, karne_yeni, kapi_sonucu = {}, {}, (False, f"Sınav yapılamadı: {str(e)[:200]}")
+    if kapi_sonucu[0] and kiyas_adi == katalog_kimlik and YAYIMLI.get(arg.ogrenci) not in (None, hedef.stem):
+        # 19 Aralık: kıyas modeli bulunamayınca eğitilmemiş temel modelle ölçüldü ve daha iyi olmayan model yayımlandı
+        kapi_sonucu = (False, "Yayımlı modelle kıyaslanamadı (yalnız eğitilmemiş temel modelle ölçüldü); sınav yinelenmeli")
     kimlik, model_k = hedef.stem, hedef.parent
-    surum = kimlik.rsplit("-", 1)[-1]
+    surum = kimlik.split(f"akilhocasi-{arg.ogrenci.lower()}-", 1)[-1]        # "20270102-1130" bütünüyle
     kayiplar = ist.get("kayip", [])
     bilgi = {
         "kimlik": kimlik, "ad": f"Akıl Hocası {arg.ogrenci} (Kaggle eğitimli, {surum})", "tur": "sohbet",
@@ -1046,13 +1061,24 @@ def tarama_testi(arg) -> None:
                    f"arama={len(a)}")
         except Exception:  # noqa: BLE001
             bildir("Kılavuz yolu HATA: " + traceback.format_exc().replace("\n", " | ")[-1500:])
+    n = k.db.execute("SELECT SUM(mulga), SUM(length(metin)>1500), SUM(length(metin)>2400), COUNT(*) FROM maddeler"
+                     " WHERE yururluk_bitis IS NULL").fetchone()
+    bildir(f"Kütüphane: {n[3]} madde, mülga {n[0]}, 1500 karakterden uzun {n[1]}, 2400'den uzun {n[2]}")
     kayitlar, toplam = [], {}
+    alinti = {"n": 0, "ilk kaynak": 0, "soruyu en çok karşılayan": 0}
     try:
         for x in sorular:
             try:
                 c = hat.cevapla(x["soru"], "derin", kayit=False, yalniz_tarama=True)
                 h = _sira(c.tarama.get("havuz", []), x["beklenen_dayanak"])
                 su = _sira(c.tarama.get("sunulan", []), x["beklenen_dayanak"])
+                if c.kaynaklar and hat._dogrudan_mi(x["soru"], {q.pasaj.madde_id: q.pasaj for q in c.kaynaklar}):
+                    from akil_hocasi.answer.hat import _kapsama      # model yokken alıntılanacak kaynağın seçimi
+                    eniyi = max(c.kaynaklar, key=lambda q: _kapsama(x["soru"], q.pasaj.baslik + " " + q.pasaj.metin))
+                    alinti["n"] += 1
+                    alinti["ilk kaynak"] += su == 1
+                    alinti["soruyu en çok karşılayan"] += bool(
+                        _sira([f"{eniyi.pasaj.belge_kimlik}/{eniyi.pasaj.madde_no}"], x["beklenen_dayanak"]))
             except Exception as e:  # noqa: BLE001 - bir soru testi durdurmaz
                 bildir(f"Tarama hatası ({x['id']}): {e}")
                 h, su, c = 0, 0, None
@@ -1090,6 +1116,7 @@ def tarama_testi(arg) -> None:
     (model_k / "tarama_testi.json").write_text(json.dumps(toplam, ensure_ascii=False, indent=1), "utf-8")
     bildir(f"TARAMA TESTİ: {len(kayitlar)} soru, {(time.monotonic() - bas) / 60:.0f} dk "
            "(sunulan = doğru kaynak modele sunulan ilk n'de; havuz = aday havuzunda; ilk = birinci kaynak)")
+    bildir(f"Alıntı kaynağı seçimi (doğru olan): {alinti}")
     for anahtar in sorted(toplam):
         t = toplam[anahtar]
         bildir(f"  {anahtar}: {t['n']} soru — sunulan %{round(100 * t['sunulan'] / t['n'])}, "
@@ -1139,6 +1166,7 @@ def sina(veri_k: Path, bin_k: Path, temel: Path, yeni: Path, sinir: int, bitis: 
                     os.environ["CUDA_VISIBLE_DEVICES"] = onceki
 
         for ad, sv in sunucular.items():
+            sv.tohum = 3407                       # iki model aynı koşulda: fark rastlantıdan değil modelden gelsin
             sema_yoklamasi(sv, ad, bin_k if ad == "temel" else None)
 
         def calis(ad: str) -> None:
@@ -1184,6 +1212,13 @@ def sina(veri_k: Path, bin_k: Path, temel: Path, yeni: Path, sinir: int, bitis: 
                f"kritik {e.kritik} → {y.kritik}")
     es, ys = eski.sozluk(), yeni_k.sozluk()
     es["kirilim"] = ys["kirilim"] = kirilim
+    for ad in ("temel", "yeni"):                   # modelin değil programın alıntıyla verdiği cevaplar
+        a = [sonuclar[ad][i] for i in ortak if (sonuclar[ad][i][0].denetim or {}).get("alintiya_donus")]
+        bildir(f"Alıntıya dönüş ({ad}): {len(a)} cevap, doğru {sum(x[2] for x in a)}, kritik {sum(x[3] for x in a)}; "
+               f"model 'hüküm yok' dedi: {sum(bool((x[0].tarama or {}).get('muhakeme', {}).get('red')) for x in a)}")
+    farkli = [(sonuclar["temel"][i][2], sonuclar["yeni"][i][2]) for i in ortak]
+    bildir(f"Eşleştirilmiş fark: yalnız yeni bildi {sum(b and not a for a, b in farkli)}, yalnız eski bildi "
+           f"{sum(a and not b for a, b in farkli)}")
     for ad, sozluk in (("temel", es), ("yeni", ys)):
         try:
             mk = muhakeme_kirilimi([sonuclar[ad][i][0] for i in ortak])
