@@ -1,7 +1,7 @@
 {
   // Akıl Hocası giriş kapısı (Cloudflare Workers ücretsiz plan + D1)
   // Gizli değerler (wrangler secret put): BIBER, SIFRE_ANAHTARI, KURULUM_KODU
-  "name": "akilhocasi",
+  "name": "www",
   "main": "src/index.ts",
   "compatibility_date": "2026-08-06",
   // Arayüz dosyaları doğrudan sunulur; /api/ istekleri her zaman koda gider
