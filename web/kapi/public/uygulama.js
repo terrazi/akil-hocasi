@@ -126,8 +126,8 @@ function kayitEkrani() {
     alan("Parola (yeniden)", { name: "parola2", ...PAROLA, autocomplete: "new-password" }),
     kurulum && alan("Kurulum kodu", { name: "kurulum_kodu", type: "password", autocomplete: "off" }),
     h("label", { className: "sec" }, h("input", { type: "checkbox", required: true }),
-      h("span", {}, kurulu.yerel ? "Soru geçmişimin bu bilgisayarda saklanacağını; Modal ya da Gemini kullandığımda sorumun yurt dışındaki bulut sunucularında işleneceğini okudum. Sorularıma başkalarının kişisel bilgilerini yazmayacağım."
-        : "Sorularımın ve cevapların hesabımda saklanacağını, soruların yurt dışındaki bulut sunucularında işleneceğini okudum. Sorularıma başkalarının kişisel bilgilerini yazmayacağım.")),
+      h("span", {}, kurulu.yerel ? "Soru geçmişimin bu bilgisayarda saklanacağını; Modal, Gemini ya da internet araştırması kullandığımda sorumun yurt dışındaki bulut sunucularında işleneceğini okudum. Sorularıma başkalarının kişisel bilgilerini yazmayacağım."
+        : "Sorularımın ve cevapların hesabımda saklanacağını, soruların yurt dışındaki bulut sunucularında ve internet araması hizmetinde işleneceğini okudum. Sorularıma başkalarının kişisel bilgilerini yazmayacağım.")),
   ], "Kayıt ol", async (v) => {
     if (v.parola !== v.parola2) throw new Error("Parolalar aynı değil");
     const y = await api("kayit", { ad: v.ad, birim: v.birim, eposta: v.eposta, anahtar: await turet(v.eposta, v.parola), ...(v.kurulum_kodu ? { kurulum_kodu: v.kurulum_kodu } : {}) });
@@ -308,6 +308,18 @@ function geriBildirim(s) {
 /** Cevabı hangi yapay zekânın verdiği ve önce denenenler (bilgisayara kurulan sürüm). */
 const kaynakZeka = (yz) => yz ? h("p", { className: "not" }, "Hazırlayan: " + yz.ad, dizi(yz.denenen).map((x) => ` · ${x.ad}: ${x.neden}`)) : null;
 
+/** İnternette bulunanlar: resmî cevaptan ayrı bölüm; her cümle bulunduğu sayfaya bağlanır. */
+function webBolumu(w) {
+  if (!w) return null;
+  const ks = dizi(w.kaynaklar), var_ = ["bulgular", "adimlar", "dikkat"].some((a) => dizi(w[a]).length);
+  if (!var_) return h("p", { className: "not" }, w.hata ? "İnternet araştırması yapılamadı: " + w.hata : "İnternette bu soruyla ilgili kullanılabilir bilgi bulunamadı.");
+  const bag = (kid) => { const k = ks.find((x) => x.kid === kid), u = guvenliAdres(k?.url); return u && h("a", { className: "atif", href: u, target: "_blank", rel: "noopener noreferrer", title: k.etiket }, `[${kid}]`); };
+  const liste = (ad, tur, baslik) => dizi(w[ad]).length ? [baslik && h("h4", {}, baslik), h(tur, {}, w[ad].map((x) => h("li", {}, x.tur === "alinti" ? h("em", {}, `“${x.metin}”`) : String(x.metin), dizi(x.kaynaklar).map(bag))))] : null;
+  return h("section", { className: "web" }, h("h3", {}, ikon("dis"), "İnternette bulunanlar"), h("p", { className: "not" }, "Blog ve web sitelerinden derlendi; resmî kaynak değildir. İşlem yapmadan önce doğrulayın."),
+    liste("bulgular", "ul"), liste("adimlar", "ol", "Adımlar"), liste("dikkat", "ul", "Dikkat"),
+    h("ul", { className: "siteler" }, ks.map((k) => h("li", {}, h("b", {}, k.kid + " "), guvenliAdres(k.url) ? h("a", { href: k.url, target: "_blank", rel: "noopener noreferrer" }, String(k.etiket)) : String(k.etiket), h("small", {}, " · " + k.alan + (k.resmi ? " · resmî site" : ""))))));
+}
+
 // ---- sağdaki kaynak paneli: soruda geçen sözcükler vurgulu
 const dizi = (x) => Array.isArray(x) ? x : [];
 const no = (kid) => String(kid).replace(/^K/, "");
@@ -353,7 +365,7 @@ function sonuc(s, yer, yeni) {
     ...[dizi(c.netlestirme).length ? h("section", { className: "zemin-ana" }, h("h3", {}, "Cevabı netleştirmek için"), h("p", {}, "Bu bilgi sonucu değiştirebilir. Birine dokunup cevabınızı ekleyin."),
       c.netlestirme.map((q) => hayalet("danisma", String(q), () => doldur(`${c.soru ?? s.soru}\nEk bilgi — ${q} `)))) : null,
       bolum("Kısa cevap", c.kisa_cevap, "duz"), c.acik_nokta && h("section", { className: "zemin-gri" }, h("h3", {}, "Açık kalan nokta"), h("p", {}, String(c.acik_nokta))),
-      bolum("Gerekçe", c.uygulama), bolum("Adımlar", c.adimlar, "", "ol"),
+      sinif === "gri" && webBolumu(c.web), bolum("Gerekçe", c.uygulama), bolum("Adımlar", c.adimlar, "", "ol"), sinif !== "gri" && webBolumu(c.web),
       dizi(c.belgeler).length ? h("section", {}, h("h3", {}, "Belgeler ve formlar"), h("p", { className: "cipler" }, c.belgeler.map((b) => { const ad = b.kod + (b.ad && b.ad !== b.kod ? " · " + b.ad : ""), u = guvenliAdres(b.url);
         return u ? h("a", { className: "belge", href: u, target: "_blank", rel: "noopener noreferrer" }, ad) : h("span", { className: "belge" }, ad); }))) : null,
       bolum(sinif === "gri" ? "En yakın hükümler" : "Dikkat", c.dikkat, "zemin-sari"),
@@ -372,7 +384,7 @@ const sistemRengi = { SGK: 4, YOKSIS: 1, PBS: 3, EKAP: 2 };
 const afis = (simge, baslik, metin, ...ek) => h("div", { className: "afis dar" }, h("i", {}, ikon(simge)), h("div", {}, h("h1", {}, baslik), h("p", {}, metin), ek));
 
 async function sistemler(secili) {
-  const m = cati("sistemler", "", afis("ekran", "Sistem Rehberi", "Hangi ekranda takıldınız? Adımlar resmî kullanım kılavuzlarından gelir. Program bu sistemlere bağlanmaz, işlemi siz yaparsınız."));
+  const m = cati("sistemler", "", afis("ekran", "Sistem Rehberi", "Hangi ekranda takıldınız? Adımlar resmî kullanım kılavuzlarından ve internet araştırmasından, kaynağıyla gelir. Program bu sistemlere bağlanmaz, işlemi siz yaparsınız."));
   const v = await yukle(m, async () => Promise.all([fetch("/sistemler.json").then((r) => r.json()), api("rehber").catch(() => [])]));
   if (!v) return;
   const [liste, canli] = v, bilgi = Object.fromEntries(canli.map((x) => [x.kimlik, x]));
@@ -510,7 +522,7 @@ const ZEKA = { modal: ["Modal", "Kendi eğittiğimiz model bulutta çalışır. 
 async function zeka() {
   const m = cati("zeka", "", afis("isik", "Yapay zekâ sırası", "Sorunuz önce 1. sıradakine gider. Çalışmazsa ya da cevabı bulamazsa sıradakine geçilir. Sırayı oklarla değiştirin.")), v = await yukle(m, () => api("zeka"));
   if (!v) return;
-  const yaz = async (d) => { try { await api("zeka", { sira: v.sira.map((x) => x.tur), kapali: v.sira.filter((x) => !x.acik).map((x) => x.tur), gemini_yazi: v.gemini_yazi, yerel_yine: v.yerel_yine, ...d }); await zeka(); } catch (e) { bildir(e.message, true); } };
+  const yaz = async (d) => { try { await api("zeka", { sira: v.sira.map((x) => x.tur), kapali: v.sira.filter((x) => !x.acik).map((x) => x.tur), gemini_yazi: v.gemini_yazi, yerel_yine: v.yerel_yine, web: v.web, ...d }); await zeka(); } catch (e) { bildir(e.message, true); } };
   const tasi = (i, y) => { const s = v.sira.map((x) => x.tur); [s[i], s[i + y]] = [s[i + y], s[i]]; return yaz({ sira: s }); };
   const ok = (metin, ad, i, y) => h("button", { type: "button", "aria-label": `${ad}: ${y < 0 ? "yukarı" : "aşağı"} taşı`, disabled: !v.sira[i + y], onclick: () => tasi(i, y) }, metin);
   m.append(h("ol", { className: "liste zeka" }, v.sira.map((x, i) => { const [ad, metin] = ZEKA[x.tur]; return h("li", { className: x.acik ? "" : "kapali" }, h("b", { className: "sira-no" }, String(i + 1)),
@@ -523,6 +535,11 @@ async function zeka() {
   h("div", { className: "kutu" }, h("h2", {}, "Bu bilgisayardaki yapay zekâ"), h("p", {}, v.model.kurulum || ((v.model.kullanilan ? `Çalışan model: ${v.model.kullanilan}. ` : "") + (v.model.eksik.length ? `Bir kez indirilecek: ${v.model.eksik.map((x) => `${x.ad} (~${x.gb.toLocaleString("tr-TR")} GB)`).join(", ")}` : v.model.kurulu ? "Model kurulu." : "Bu bilgisayara uygun model bulunamadı."))),
     v.model.hata ? ileti("Kurulum tamamlanamadı: " + v.model.hata, true) : "",
     v.model.eksik.length && !v.model.kurulum ? h("button", { type: "button", className: "birincil", onclick: async () => { try { await api("zeka/model", {}); await zeka(); } catch (e) { bildir(e.message, true); } } }, "Modeli indir ve kur") : ""),
+  h("div", { className: "kutu" }, h("h2", {}, "İnternet araştırması"), h("label", { className: "sec" }, h("input", { type: "checkbox", checked: v.web, onchange: (o) => yaz({ web: o.target.checked }) }), "Danışma ve Sistemler'de internette de araştır (derin araştırmada)"),
+    h("p", { className: "not" }, "Blog ve web sitelerinde bulunanlar cevabın altında ayrı bölümde, kaynağıyla gösterilir. Soru, TC ve IBAN gizlenerek Tavily arama hizmetine gider."),
+    h("p", {}, v.arama_var ? "Kendi anahtarınız kayıtlı (ayda 1.000 ücretsiz arama)." : "Anahtarsız çalışır; sınır dolarsa ücretsiz anahtar alın (ayda 1.000 arama): ", !v.arama_var && h("a", { href: "https://app.tavily.com", target: "_blank", rel: "noopener noreferrer" }, "app.tavily.com ↗")),
+    v.arama_var ? onayliDugme("Anahtarı sil", "Silinsin mi?", async () => { await api("zeka/arama", { anahtar: "" }); await zeka(); })
+      : form([alan("Arama anahtarı (isteğe bağlı)", { name: "anahtar", type: "password", autocomplete: "off", minLength: 20, maxLength: 200 })], "Dene ve kaydet", async (g) => { await api("zeka/arama", g); await zeka(); bildir("Arama anahtarı çalışıyor ve kaydedildi"); })),
   h("div", { className: "kutu" }, h("h2", {}, "Seçenekler"), h("label", { className: "sec" }, h("input", { type: "checkbox", checked: v.yerel_yine, onchange: (o) => yaz({ yerel_yine: o.target.checked }) }), "Bulut cevabı bulamazsa bu bilgisayar da denesin (15–30 dakika sürebilir)"),
     h("label", { className: "sec" }, h("input", { type: "checkbox", checked: v.gemini_yazi, onchange: (o) => yaz({ gemini_yazi: o.target.checked }) }), "Resmî yazılar için de Gemini kullanılsın (gelen yazının metni Google'a gider)")),
   ben.rol === "yonetici" ? h("p", { className: "not" }, "Modal hesapları: ", h("button", { type: "button", onclick: () => yonetim("motorlar") }, "Hesapları aç")) : "");

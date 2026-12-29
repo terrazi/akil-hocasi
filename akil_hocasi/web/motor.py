@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import json
 import logging
+import os
 import shutil
 import threading
 import time
@@ -98,7 +99,8 @@ class MotorCekirdegi:
                 "anlam_hazir": bool(anlam is not None and anlam.hazir), "acilis_sn": round(self.acilis_sn, 2),
                 "cevaplanan": self.cevaplanan}
 
-    def cevapla(self, soru: str, mod: str = "derin", turlar: list[dict] | None = None) -> dict:
+    def cevapla(self, soru: str, mod: str = "derin", turlar: list[dict] | None = None,
+                web: bool = False) -> dict:
         """Dönüş: {"cevap", "tur", "olcum", "surum"}. olcum, ön kapının harcama sayacı içindir: işlem süresi,
         bu sorunun uykudan uyanan motora gelip gelmediği ve o durumda açılışın kaç saniye sürdüğü."""
         soru, mod = soru_dogrula(soru, mod)
@@ -107,8 +109,16 @@ class MotorCekirdegi:
         if temiz:
             from ..cekirdek.muhakeme import SohbetBaglami
             baglam = SohbetBaglami(temiz)
-        c, olcum = self._calistir(lambda: self.hat.cevapla(soru, mod, kayit=False, baglam=baglam))
-        return {"cevap": cevap_sozlugu(c), "tur": tur_ozeti(c), "olcum": olcum, "surum": self.damga}
+        from ..answer.web_arastirma import WebArama, arastir, cevaba_ekle
+
+        def is_():
+            c = self.hat.cevapla(soru, mod, kayit=False, baglam=baglam)
+            # Derin araştırmada internet de taranır (anahtar isteğe bağlı: TAVILY_API_KEY)
+            w = arastir(self.hat, c.soru, c, WebArama(os.environ.get("TAVILY_API_KEY", ""))) if web and mod == "derin" else None
+            return c, w
+
+        (c, w), olcum = self._calistir(is_)
+        return {"cevap": cevaba_ekle(cevap_sozlugu(c), w), "tur": tur_ozeti(c), "olcum": olcum, "surum": self.damga}
 
     def yaz(self, istek: dict) -> dict:
         """Resmî yazı taslağı (bkz. web/yazi.py)."""

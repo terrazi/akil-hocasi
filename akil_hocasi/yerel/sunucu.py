@@ -19,6 +19,7 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import parse_qs, urlsplit
 
+from ..answer.web_arastirma import AramaHatasi, WebArama
 from ..web.istek import GirdiHatasi, soru_dogrula, turlari_dogrula
 from .depo import EN_UZUN, SIRA, TUR_SAYISI, Depo, ms, sifrele
 from .gemini import GeminiHatasi, GeminiModeli
@@ -66,9 +67,10 @@ class Uygulama:
     """/api uçları. Her uç (yöntem, yol parçaları, gövde, kullanıcı) alır; JSON'a çevrilecek değer döndürür."""
 
     def __init__(self, servisler, depo: Depo, model_kur: Callable[[], None] | None = None,
-                 kurulum_durumu: Callable[[], tuple[str, str]] = lambda: ("", ""), gemini_kur=GeminiModeli):
+                 kurulum_durumu: Callable[[], tuple[str, str]] = lambda: ("", ""), gemini_kur=GeminiModeli, arama_kur=WebArama):
         self.s, self.d = servisler, depo
-        self.zincir = Zincir(servisler, depo, gemini_kur)
+        self.zincir = Zincir(servisler, depo, gemini_kur, arama_kur)
+        self._arama_kur = arama_kur
         self.model_kur, self.kurulum_durumu, self._gemini_kur = model_kur, kurulum_durumu, gemini_kur
         self._asama: dict[int, str] = {}
         self._degisti = threading.Condition()
@@ -286,17 +288,29 @@ class Uygulama:
                         raise Hata(400, f"Gemini {e}") from e
             self.d.zeka_yaz(k["id"], {**z, "gemini": sifrele(anahtar)})
             return {"tamam": True}
+        if yontem == "POST" and yol == ["arama"]:
+            anahtar = str(g.get("anahtar") or "").strip()
+            if anahtar:
+                if not re.fullmatch(r"[\w.\-]{20,200}", anahtar):
+                    raise Hata(400, "Anahtar biçimi geçersiz")
+                try:
+                    self._arama_kur(anahtar).ara("EBYS evrak kayıt", 1)
+                except AramaHatasi as e:
+                    raise Hata(400, str(e)[:1].upper() + str(e)[1:]) from e
+            self.d.zeka_yaz(k["id"], {**z, "arama": sifrele(anahtar)})
+            return {"tamam": True}
         if yontem == "POST" and not yol:
             sira, kapali = g.get("sira"), g.get("kapali")
             if not isinstance(sira, list) or sorted(map(str, sira)) != sorted(SIRA) or not isinstance(kapali, list):
                 raise Hata(400, "Sıra geçersiz")
             self.d.zeka_yaz(k["id"], {**z, "sira": sira, "kapali": [x for x in SIRA if x in kapali],
-                                      "gemini_yazi": g.get("gemini_yazi") is True, "yerel_yine": g.get("yerel_yine") is True})
+                                      "gemini_yazi": g.get("gemini_yazi") is True, "yerel_yine": g.get("yerel_yine") is True, "web": g.get("web") is not False})
         elif yontem != "GET" or yol:
             raise Hata(404, "Bulunamadı")
         y, (kurulum, hata) = self.s.yz.durum(), self.kurulum_durumu()
         z = self.d.zeka(k["id"])
         return {"sira": self.zincir.durum(k["id"]), "gemini_var": bool(z["gemini"]), "gemini_yazi": z["gemini_yazi"], "yerel_yine": z["yerel_yine"],
+                "web": z["web"], "arama_var": bool(z["arama"]),
                 "model": {"kurulu": bool(y["sohbet"]), "kurulum": kurulum, "hata": hata, "kullanilan": y["model_adi"] if y["hazir"] else "",
                           "eksik": [{"ad": p["ad"], "gb": p["gb"]} for p in self.s.yz.kurulum_plani()] if y["sunucu_var"] else []}}
 

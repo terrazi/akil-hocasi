@@ -175,7 +175,7 @@ class Depo:
         z = json.loads(r["zeka"]) if r else {}
         sira = [x for x in z.get("sira", []) if x in SIRA]
         return {"sira": sira + [x for x in SIRA if x not in sira], "kapali": [x for x in z.get("kapali", []) if x in SIRA],
-                "gemini": z.get("gemini", ""), "gemini_yazi": bool(z.get("gemini_yazi")),
+                "gemini": z.get("gemini", ""), "gemini_yazi": bool(z.get("gemini_yazi")), "web": z.get("web") is not False, "arama": z.get("arama", ""),
                 "yerel_yine": bool(z.get("yerel_yine"))}
 
     def zeka_yaz(self, kim: int, z: dict) -> None:

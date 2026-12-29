@@ -20,6 +20,7 @@ from datetime import UTC, datetime, timedelta
 
 from ..answer.llm import BosModel
 from ..answer.modeller import Durum
+from ..answer.web_arastirma import WebArama, arastir, cevaba_ekle
 from ..core.maskeleme import metni_maskele, tc_kimlik_gecerli
 from ..web.motor import cevap_sozlugu, tur_ozeti
 from .depo import Depo, coz
@@ -188,7 +189,8 @@ class ModalHavuzu:
 
 # ---------------------------------------------------------------------------- zincir
 class Zincir:
-    def __init__(self, servisler, depo: Depo, gemini_kur=GeminiModeli):
+    def __init__(self, servisler, depo: Depo, gemini_kur=GeminiModeli, arama_kur=WebArama):
+        self._arama_kur = arama_kur
         self.s, self.d, self.modal = servisler, depo, ModalHavuzu(depo)
         self._gemini_kur = gemini_kur
         self._kilit = threading.Lock()                  # yerel model tek yuvalıdır; işler sırayla
@@ -221,7 +223,14 @@ class Zincir:
     def _soru(hat, g: dict, ilerleme, kayit: bool) -> dict:
         from ..cekirdek.muhakeme import SohbetBaglami
         c = hat.cevapla(g["soru"], g["mod"], ilerleme=ilerleme, kayit=kayit, baglam=SohbetBaglami(g["turlar"]) if g["turlar"] else None)
-        return {"cevap": cevap_sozlugu(c), "tur": tur_ozeti(c)}
+        w = None
+        gozcu = isinstance(hat.model, _Gozcu)
+        if g.get("web") is not None and g["mod"] == "derin" and not (gozcu and hat.model.hata):
+            # Bu bilgisayardaki model yavaştır: daha az ve daha kısa parça okur
+            w = arastir(hat, c.soru, c, g["web"], lambda m: ilerleme(0, 0, m), *((3, 900) if kayit else (5, 1500)))
+            if gozcu:
+                hat.model.hata = None                    # internet bölümü yazılamadıysa hazır resmî cevap atılmaz
+        return {"cevap": cevaba_ekle(cevap_sozlugu(c), w), "tur": tur_ozeti(c)}
 
     @staticmethod
     def _yazi(hat, g: dict, ilerleme, kayit: bool) -> dict:
@@ -237,7 +246,7 @@ class Zincir:
         if tur != "yerel":
             gorev = maskele(gorev)
         if tur == "modal":
-            y = self.modal.calistir("/yazi" if yazi else "/soru", gorev["istek"] if yazi else gorev, bildir)
+            y = self.modal.calistir("/yazi" if yazi else "/soru", gorev["istek"] if yazi else {**gorev, "web": gorev["web"] is not None}, bildir)
             return {"cevap": y["cevap"], "tur": y.get("tur")}, "Modal"
         if tur == "gemini":
             anahtar = coz(z["gemini"])
@@ -255,6 +264,8 @@ class Zincir:
     def calistir(self, kim: int, gorev: dict, bildir: Callable[[str], None]) -> dict:
         """gorev: {"soru","mod","turlar"} ya da {"istek": doğrulanmış yazı isteği}. Dönüş: {"cevap","tur"}."""
         z = self.d.zeka(kim)
+        if "istek" not in gorev:
+            gorev = {**gorev, "web": self._arama_kur(coz(z["arama"])) if z["web"] else None}
         denenen: list[dict] = []
         yedek = None
         with self._kilit:
@@ -272,7 +283,8 @@ class Zincir:
                     denenen.append({"ad": AD[tur], "neden": "hata verdi"})
                     continue
                 y["cevap"]["yz"] = {"ad": ad, "denenen": denenen}
-                if y["cevap"].get("durum") != Durum.HUKUM_YOK.value:
+                w = y["cevap"].get("web") or {}
+                if y["cevap"].get("durum") != Durum.HUKUM_YOK.value or w.get("bulgular") or w.get("adimlar"):
                     return y
                 yedek = yedek or y
                 denenen.append({"ad": ad, "neden": "doğrudan hüküm bulamadı"})

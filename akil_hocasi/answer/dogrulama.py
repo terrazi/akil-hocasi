@@ -147,7 +147,7 @@ class DogrulamaMotoru:
 
         # 1) Kaynak testi
         gecerli = [k for k in kaynaklar if _alan_beyaz_listede(k.pasaj.kaynak_url, self.beyaz_liste)
-                   or k.pasaj.belge_turu in ("togu_yerel", "kart", "kilavuz_yerel")
+                   or k.pasaj.belge_turu in ("togu_yerel", "kart", "kilavuz_yerel", "web")   # web: yalnız ayrı internet bölümünde
                    or (k.pasaj.belge_turu == "kilavuz" and beyaz_liste.kilavuz_izinli_mi(k.pasaj.kaynak_url))]
         if not gecerli:
             cevap.uyarilar.append(Uyari("Kaynak", f"Beyaz liste dışı kaynak: {kaynaklar[0].pasaj.kaynak_url}", "hata"))
@@ -173,7 +173,7 @@ class DogrulamaMotoru:
 
         # 3b) Arayüz testi: kılavuza dayanan cümledeki ekran, düğme, menü adları ve menü yolu parçaları kılavuzda
         #     geçmeli. Kılavuzda olmayan ad uydurmadır; kullanıcıyı ekranda olmayan bir düğmeye yönlendirmez.
-        if any(k.pasaj.belge_turu in ("kilavuz", "kilavuz_yerel") for k in gecerli):
+        if any(k.pasaj.belge_turu in ("kilavuz", "kilavuz_yerel", "web") for k in gecerli):
             kaynak_k = bosluk_normalle(katla(" ".join(k.pasaj.baslik + " " + k.pasaj.metin for k in gecerli)))
             for ad in arayuz_adlari(c.metin):
                 if bosluk_normalle(katla(ad)) not in kaynak_k:

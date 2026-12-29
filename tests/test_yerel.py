@@ -10,6 +10,7 @@ import urllib.request
 
 import pytest
 
+from akil_hocasi.answer import web_arastirma as wa
 from akil_hocasi.answer.llm import BosModel
 from akil_hocasi.web.motor import hat_kur
 from akil_hocasi.yerel import gemini as gm
@@ -19,6 +20,22 @@ from akil_hocasi.yerel.sunucu import Uygulama, YerelSunucu
 
 SORU = "Memura aylıksız izin en fazla kaç ay verilebilir?"
 TC = "10000000146"                                       # sağlaması tutan örnek numara
+
+
+class Arama:
+    """Sahte internet araması; gelen sorguları saklar."""
+    SAYFA = {"title": "Aylıksız izin nasıl alınır?", "url": "https://www.blog.example/izin",
+             "raw_content": "Aylıksız izin başvurusu için önce EBYS üzerinden “Yeni Evrak” düğmesine basılır ve dilekçe yazılır.\n"
+                            "Aylıksız izin dilekçesi en az 15 gün önce verilmelidir."}
+
+    def __init__(self, sonuc=None, hata=None):
+        self.sonuc, self.hata, self.gelen = [self.SAYFA] if sonuc is None else sonuc, hata, []
+
+    def ara(self, sorgu, n=6):
+        self.gelen.append(sorgu)
+        if self.hata:
+            raise self.hata
+        return self.sonuc
 
 
 class Model:
@@ -33,6 +50,12 @@ class Model:
         if self.hata:
             raise self.hata
         alanlar = (json_sema or {}).get("properties", {})
+        if "bulgular" in alanlar:
+            return json.dumps({"bulgular": [{"metin": "Dilekçe en az 15 gün önce verilir.", "kaynaklar": ["W1"]},
+                                            {"metin": "Dilekçe en az 45 gün önce verilir.", "kaynaklar": ["W1"]},
+                                            {"metin": "Kaynağı olmayan bilgi.", "kaynaklar": []}],
+                               "adimlar": [{"metin": "“Yeni Evrak” düğmesine basılır.", "kaynaklar": ["W1"]},
+                                           {"metin": "“Hızlı Onay” düğmesine basılır.", "kaynaklar": ["W1"]}], "dikkat": []}, ensure_ascii=False)
         if "kisa_cevap" in alanlar and self.hukum:
             c = [{"metin": "Memura isteği üzerine en fazla 6 ay aylıksız izin verilebilir.", "kaynaklar": ["K1"]}]
             return json.dumps({"dogrudan_cevap": True, "kisa_cevap": c, "uygulama": c, "adimlar": [], "dikkat": [],
@@ -51,8 +74,8 @@ class Ortam:
         yz = types.SimpleNamespace(anlam=None, model=self.yerel, kurulum_plani=lambda: [{"kimlik": "egitilmis", "tur": "sohbet", "ad": "Akıl Hocası 4B", "gb": 2.7}], durum=lambda: {
             "hazir": yz.model.hazir, "model_adi": yz.model.ad, "sohbet": None, "son_hata": "", "sunucu_var": True})
         self.s = types.SimpleNamespace(hat=hat_kur(kutuphane), yz=yz, kutuphane=kutuphane)
-        self.d = Depo(":memory:")
-        self.uyg = Uygulama(self.s, self.d, gemini_kur=lambda _a: self.gemini)
+        self.d, self.arama = Depo(":memory:"), Arama()
+        self.uyg = Uygulama(self.s, self.d, gemini_kur=lambda _a: self.gemini, arama_kur=lambda _a: self.arama)
         self.sunucu = YerelSunucu(self.uyg, port=0).baslat()
         self.cerez = ""
 
@@ -207,6 +230,60 @@ def test_gecmis_baskasina_gorunmez_ve_geri_bildirim(o):
     o.gir("b@x.tr", "b", kayit=False)
     assert o.istek(f"api/konusma/{k['id']}")[0] == 404 and o.istek(f"api/soru/{s['id']}")[0] == 404
     assert o.istek("api/konusmalar")[1] == []
+
+
+# ------------------------------------------------------------------ internet araştırması
+def test_internet_bolumu_ayri_ve_sinanmis(o):
+    o.gir()
+    o.istek("api/zeka/gemini", {"anahtar": "x" * 30})
+    c = o.sor(SORU + " TC " + TC)
+    assert c["durum"] == "Doğrulandı" and all(k["kaynak_turu"] != "Web sitesi" for k in c["kaynaklar"])
+    w = c["web"]
+    assert [x["metin"] for x in w["bulgular"]] == ["Dilekçe en az 15 gün önce verilir."]       # 45: sayfada yok, silindi
+    assert [x["metin"] for x in w["adimlar"]] == ["“Yeni Evrak” düğmesine basılır."]           # uydurma düğme silindi
+    assert w["kaynaklar"] == [{"kid": "W1", "etiket": "Aylıksız izin nasıl alınır?", "url": Arama.SAYFA["url"], "alan": "blog.example", "resmi": False}]
+    assert "blog.example" in c["duz_metin"] and TC not in "".join(o.arama.gelen)
+    n = len(o.arama.gelen)
+    assert "web" not in o.sor(mod="hizli") or len(o.arama.gelen) > n                           # hızlı cevapta aranmaz
+    o.sira("modal", "gemini", "yerel", web=False)
+    n = len(o.arama.gelen)
+    assert "web" not in o.sor() and len(o.arama.gelen) == n
+
+
+def test_internet_modelsiz_alintiyla_ve_hatada_resmi_cevap_kalir(o):
+    o.gir()
+    w = o.sor()["web"]                                                   # yapay zekâ yokken: kısa alıntı + bağlantı
+    assert w["bulgular"][0]["tur"] == "alinti" and w["kaynaklar"][0]["kid"] == "W1"
+    o.arama.hata = wa.AramaHatasi("internet araması sınırı doldu")
+    c = o.sor()
+    assert c["web"] == {"hata": "internet araması sınırı doldu"} and c["kaynaklar"]
+    o.arama.hata, o.arama.sonuc = None, [{"title": "x", "url": "https://a.example", "content": "ilgisiz sayfa " * 20}]
+    assert o.sor()["web"]["kaynaklar"] == []
+
+
+def test_resmi_hukum_yoksa_internette_bulunan_yeter(o):
+    o.gir()
+    o.istek("api/zeka/gemini", {"anahtar": "x" * 30})
+    o.s.yz.model = Model("yerel-model")
+    c = o.sor("Bilgisayarıma Netflix nasıl kurulur, aylıksız dilekçe düğmesi nerede?")
+    assert c["yz"]["ad"].startswith("Gemini") and c["web"]["bulgular"]
+
+
+def test_arama_istemcisi_memurlar_net_almaz_ve_anahtarsiz_calisir(monkeypatch):
+    giden = []
+
+    class Y(io.BytesIO):
+        def __enter__(self): return self
+        def __exit__(self, *a): return False
+
+    def ac(r, timeout):
+        giden.append(r)
+        return Y(json.dumps({"results": [{"url": "https://www.memurlar.net/x"}, {"url": "http://duz.example"}, {"url": "https://iyi.example"}]}).encode())
+    monkeypatch.setattr(wa.urllib.request, "urlopen", ac)
+    assert [r["url"] for r in wa.WebArama().ara("s")] == ["https://iyi.example"]
+    assert giden[0].get_header("X-tavily-access-mode") == "keyless" and not giden[0].has_header("Authorization")
+    wa.WebArama("tvly-abc").ara("s")
+    assert giden[1].get_header("Authorization") == "Bearer tvly-abc" and "memurlar.net" in json.loads(giden[1].data)["exclude_domains"]
 
 
 # ------------------------------------------------------------------ Modal havuzu

@@ -13,7 +13,7 @@ Kurulum (depo kökünden; anahtarlar ortam değişkeninde: MODAL_TOKEN_ID, MODAL
 
 Uçlar (hepsi Modal vekil anahtarı ister: Modal-Key ve Modal-Secret başlıkları):
     GET  /saglik              sürüm damgası ve motor ayarları (GPU'yu uyandırmaz)
-    POST /soru                {"soru", "mod", "turlar"} → {"is": kimlik}
+    POST /soru                {"soru", "mod", "turlar", "web"} → {"is": kimlik}
     GET  /sonuc?is=..&bekle=  {"durum": "suruyor" | "bitti" | "hata", ...}
     POST /yazi                resmî yazı isteği → {"is": kimlik} (sonuç /sonuc ile yoklanır)
     POST /yazi/denetle        elle düzenlenen taslağı yeniden denetler (GPU'suz)
@@ -109,8 +109,8 @@ class Motor:
         self.cekirdek = kur(MotorYollari(VERI, Path("/tmp/akilhocasi"), LLAMA_EXE), is_parcacigi=max(1, int(CEKIRDEK)))
 
     @modal.method()
-    def cevapla(self, soru: str, mod: str = "derin", turlar: list | None = None) -> dict:
-        return self.cekirdek.cevapla(soru, mod, turlar)
+    def cevapla(self, soru: str, mod: str = "derin", turlar: list | None = None, web: bool = True) -> dict:
+        return self.cekirdek.cevapla(soru, mod, turlar, web)
 
     @modal.method()
     def yaz(self, istek: dict) -> dict:
@@ -164,7 +164,7 @@ def web():
     @api.post("/soru")
     def soru(govde: Annotated[Any, Body()] = None):
         def baslat(metin: str, mod: str, turlar: list[dict]) -> str:
-            return Motor().cevapla.spawn(metin, mod, turlar).object_id
+            return Motor().cevapla.spawn(metin, mod, turlar, not (isinstance(govde, dict) and govde.get("web") is False)).object_id
 
         try:
             return istek.is_birak(govde, baslat)

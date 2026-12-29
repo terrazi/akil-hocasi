@@ -461,7 +461,9 @@ def calistir(rapor_yolu: str) -> int:
                 _time.sleep(0.2)
             if y["durum"] != "bitti" or not y["cevap"]["kaynaklar"]:
                 raise RuntimeError(f"soru cevaplanmadı: {y['durum']}")
-            return f"{a} — {y['cevap']['yz']['ad']}, {len(y['cevap']['kaynaklar'])} kaynak"
+            w = y["cevap"].get("web") or {}
+            web = w.get("hata") or f"{len(w.get('kaynaklar') or [])} site"      # dış hizmet: sonucu yalnız bilgi olarak yazılır
+            return f"{a} — {y['cevap']['yz']['ad']}, {len(y['cevap']['kaynaklar'])} kaynak, internet: {web}"
         finally:
             t.durdur()
     adim("Tarayıcı arayüzü", tarayici_arayuzu)
