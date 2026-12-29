@@ -45,7 +45,8 @@ const hazir = (pg) => pg.waitForSelector('.home', { timeout: 600000 });
 
 async function girisYap(pg, tur, { eposta = EPOSTA, parola = PAROLA } = {}) {
   await pg.waitForSelector('.gk-form input[name=eposta]');
-  await pg.click(`.gk-turk:has(input[value=${tur}])`);
+  const tanindi = await pg.innerText('.gk-cihaz');            // alt hesap sorulmaz, cihazdan anlaşılır
+  check(tanindi.includes(`Bu cihaz ${tur} olarak tanındı`), `cihaz ${tur} olarak tanınmalı: ${tanindi}`);
   await pg.fill('input[name=eposta]', eposta);
   await pg.fill('input[name=parola]', parola);
   await pg.click('.gk-form button[type=submit]');
@@ -66,7 +67,6 @@ try {
   await A.pg.fill('input[name=p2]', PAROLA);
   await A.pg.click('.gk-form button[type=submit]');
   await A.pg.waitForSelector('.gk-form .notice.ok');
-  check(await A.pg.isChecked('input[name=tur][value=bilgisayar]'), 'masaüstünde bilgisayar hesabı seçili gelmeli');
   await shot(A.pg, 'giris-bilgisayar');
   await girisYap(A.pg, 'bilgisayar');
   await A.pg.waitForSelector('.gk-pencere');
@@ -158,7 +158,6 @@ try {
   const B = await sayfa(devices['Pixel 7']);
   await B.pg.goto(srv.url);
   await B.pg.waitForSelector('.gk-form input[name=eposta]');
-  check(await B.pg.isChecked('input[name=tur][value=telefon]'), 'telefonda telefon hesabı seçili gelmeli');
   await shot(B.pg, 'giris-telefon');
   await girisYap(B.pg, 'telefon');
   await B.pg.waitForSelector('.gk-pencere');

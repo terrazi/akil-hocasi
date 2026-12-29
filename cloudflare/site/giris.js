@@ -13,7 +13,7 @@ const hex = (buf) => Array.from(new Uint8Array(buf), (b) => b.toString(16).padSt
 const hexBytes = (h) => new Uint8Array((h.match(/../g) || []).map((x) => parseInt(x, 16)));
 const GUN = 86400000;
 const CEVRIMDISI_SURE = 14 * GUN;          // internet yokken son doğrulanmış girişle açılabilecek süre
-const K_OTURUM = 'sd-web-oturum', K_CIHAZ = 'sd-web-cihaz', K_TUR = 'sd-web-tur';
+const K_OTURUM = 'sd-web-oturum', K_CIHAZ = 'sd-web-cihaz';
 const yerel = {
   al(k) { try { return JSON.parse(localStorage.getItem(k) || 'null'); } catch (e) { return null; } },
   koy(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* depolama kapalı */ } },
@@ -50,8 +50,13 @@ async function anahtar(eposta, parola) {
   const k = await crypto.subtle.importKey('raw', enc.encode(parola), 'PBKDF2', false, ['deriveBits']);
   return hex(await crypto.subtle.deriveBits({ name: 'PBKDF2', hash: 'SHA-256', salt: hexBytes(tuz), iterations: tur_sayisi }, k, 256));
 }
-const telefonGibi = () => (window.matchMedia && matchMedia('(pointer: coarse)').matches && Math.min(screen.width, screen.height) < 820)
-  || /iphone|android.+mobile/i.test(navigator.userAgent);
+/** Alt hesap cihazdan kendiliğinden belirlenir (kullanıcıya sorulmaz): iPhone, iPad ve Android cihazlar telefon
+    hesabını, Windows, Mac ve Linux bilgisayarlar (dokunmatik ekranlı olanlar da) bilgisayar hesabını açar. */
+function cihazTuru() {
+  const ua = navigator.userAgent || '';
+  const ipad = /iPad/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);   // iPad Safari kendini Mac gibi tanıtır
+  return /iPhone|iPod|Android/i.test(ua) || ipad ? 'telefon' : 'bilgisayar';
+}
 
 // ------------------------------------------------------------ ekran parçaları
 const kok = () => $('#root');
@@ -79,42 +84,32 @@ function pencere(baslik, govde, dugmeler) {           // dugmeler: [[yazı, değ
     if (ilk) ilk.focus();
   });
 }
-const turSecimi = (secili) => `<fieldset class="gk-tur"><legend>Hangi hesapla giriyorsunuz?</legend>
-  ${['telefon', 'bilgisayar'].map((t) => `<label class="gk-turk ${t === secili ? 'on' : ''}"><input type="radio" name="tur" value="${t}" ${t === secili ? 'checked' : ''}>
-    <span class="gk-simge gk-${t}" aria-hidden="true"></span><b>${TUR_AD[t]}</b>
-    <span class="muted small">${t === 'telefon' ? 'Kâğıtları telefonun kamerasıyla çekip okutursunuz; ekranlar dokunmaya göredir.' : 'Tarayıcı, PDF ya da USB kamerayla okutursunuz; sınavlar seçtiğiniz klasörde durur.'}</span></label>`).join('')}
-  <p class="gk-not">İki hesap birbirinden ayrıdır: birinde okuttuğunuz sınavlar ötekine geçmez. Ayarlarınız, logolarınız ve tanımlama bilgileriniz ikisinde ortaktır.</p></fieldset>`;
-
-function turBagla(kutu) {
-  kutu.querySelectorAll('input[name=tur]').forEach((r) => {
-    r.onchange = () => kutu.querySelectorAll('.gk-turk').forEach((l) => l.classList.toggle('on', l.querySelector('input').checked));
-  });
-}
+const cihazBilgisi = (tur) => `<div class="gk-cihaz"><span class="gk-simge gk-${tur}" aria-hidden="true"></span>
+  <div><b>Bu cihaz ${tur === 'telefon' ? 'telefon' : 'bilgisayar'} olarak tanındı: ${TUR_AD[tur].toLocaleLowerCase('tr-TR')}nıza girersiniz.</b>
+  <span>${TUR_AD[tur === 'telefon' ? 'bilgisayar' : 'telefon']}nız ayrıdır; ${tur === 'telefon' ? 'bilgisayardan' : 'telefondan'} girdiğinizde açılır. İki hesabın sınavları birbirine geçmez; ayarlarınız, logolarınız ve tanımlama bilgileriniz ortaktır.</span></div></div>`;
 
 // ------------------------------------------------------------ giriş, kayıt, sıfırlama, kurulum
 function girisEkrani(ileti) {
   return new Promise((resolve) => {
-    const tur = yerel.al(K_TUR) || (telefonGibi() ? 'telefon' : 'bilgisayar');
+    const tur = cihazTuru();
     const kutu = sahne(`<form class="gk-form" novalidate>
       <h2>Giriş</h2>
       ${ileti ? `<div class="notice ok">${esc(ileti)}</div>` : ''}
-      ${turSecimi(tur)}
+      ${cihazBilgisi(tur)}
       <label class="f"><span>E-posta</span><input type="email" name="eposta" autocomplete="username" required></label>
       <label class="f"><span>Parola</span><input type="password" name="parola" autocomplete="current-password" required></label>
       <p class="gk-hata notice bad" hidden></p>
       <button class="btn primary big gk-tam" type="submit">Giriş yap</button>
       <div class="gk-alt"><button class="btn link" type="button" data-git="kayit">Hesap aç</button>
         <button class="btn link" type="button" data-git="sifirla">Parolamı unuttum</button></div></form>`);
-    turBagla(kutu);
     const f = $('form', kutu);
     f.onsubmit = async (ev) => {
       ev.preventDefault();
-      const btn = $('button[type=submit]', f), eposta = f.eposta.value.trim(), t = f.tur.value;
+      const btn = $('button[type=submit]', f), eposta = f.eposta.value.trim(), t = tur;
       if (!eposta || !f.parola.value) return hataGoster(kutu, new Error('E-posta ve parolanızı yazın.'));
       mesgul(btn, true, 'Giriş yapılıyor…');
       try {
         const out = await api('POST', '/api/giris', { eposta, anahtar: await anahtar(eposta, f.parola.value), tur: t, cihaz: cihazKodu() });
-        yerel.koy(K_TUR, t);
         resolve(out);
       } catch (e) { mesgul(btn, false); hataGoster(kutu, e); }
     };

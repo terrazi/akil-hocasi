@@ -44,8 +44,10 @@ Güvendiğiniz ikinci bir kişiyi de yönetici yapın (tek yöneticinin parolas�
 ## 6. Kullanıcılar
 
 - Herkes siteden **Hesap aç** ile kaydolur; siz **Yönetim** sayfasından onaylarsınız. Onaylanmayan hesap giremez.
-- Her kullanıcının iki alt hesabı vardır: **telefon** ve **bilgisayar**. Girişte hangisiyle girdiği seçilir ve
-  ekranın üstündeki şeritte her zaman görünür. Bir alt hesapta okutulan sınavlar ötekine geçmez.
+- Her kullanıcının iki alt hesabı vardır: **telefon** ve **bilgisayar**. Hangisinin açılacağını program cihazdan
+  kendisi anlar (iPhone, iPad ve Android: telefon hesabı; Windows, Mac ve Linux bilgisayar: bilgisayar hesabı);
+  kullanıcıya sorulmaz. Açılan hesap ekranın üstündeki şeritte her zaman görünür. Bir alt hesapta okutulan
+  sınavlar ötekine geçmez.
 - Bir alt hesaba başka bir cihazdan girilirse "eski verilerinizi göremeyeceksiniz" uyarısı çıkar; giriş engellenmez.
   Sınavlar yedek dosyasıyla taşınabilir (Ayarlar › Yedek al / Yedekten yükle).
 - Parolasını unutan kişiye Yönetim sayfasından **Parola sıfırlama kodu** üretip yüz yüze ya da telefonla iletin;
