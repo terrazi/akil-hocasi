@@ -10,7 +10,7 @@ GitHub gizli alanı: depo › **Settings › Secrets and variables › Actions �
 
 1. https://dash.cloudflare.com adresinde ücretsiz hesap açın ve e-postanızı doğrulayın.
 2. Menüden **Workers & Pages** sayfasını bir kez açın. İstenirse `workers.dev` alt adınızı seçin; site adresiniz
-   `https://www.<alt-ad>.workers.dev` olur. Aynı sayfadaki **Account ID** değerini kopyalayın.
+   `https://www.<alt-ad>.workers.dev` olur (`https://akilhocasi.<alt-ad>.workers.dev` de aynı siteyi açar). Aynı sayfadaki **Account ID** değerini kopyalayın.
 3. **Account API tokens** sayfasında **Create Token** deyin, hazır izinlerden **Edit Cloudflare Workers**'ı seçin.
    Listede **D1 › Edit** izni yoksa ekleyin. Jetonu oluşturup kopyalayın (yalnız bir kez gösterilir).
 4. GitHub'a üç gizli değer ekleyin:

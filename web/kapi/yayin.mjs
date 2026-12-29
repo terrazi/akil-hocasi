@@ -46,5 +46,21 @@ if (import.meta.url === pathToFileURL(process.argv[1]).href) {
   const adres = /https:\/\/\S+\.workers\.dev/.exec(yayinla(w, process.env.KURULUM_KODU?.trim()))?.[0];
   if (!adres) throw new Error("Yayımlandı ama workers.dev adresi bulunamadı; Cloudflare › Workers sayfasından adresi açın");
   console.log("Kapı yayında: " + adres);
+  const www = /https:\/\/www\.\S+\.workers\.dev/.exec(w(["deploy", "--config", "www.jsonc"]))?.[0];
+  if (!www) throw new Error("www adresi yayımlanamadı; asıl adres çalışıyor: " + adres);
+  // İki adres de gerçekten açılıyor mu (yeni adresin yayılması biraz sürebilir)
+  for (const a of [adres, www]) {
+    let son = "";
+    for (let i = 0; i < 18; i++) {
+      try {
+        const [s, d] = [await fetch(a + "/"), await fetch(a + "/api/ben")];
+        son = `sayfa ${s.status}, api ${d.status}`;
+        if ((await s.text()).includes("uygulama.js") && d.status === 401) { son += " TAMAM"; break; }
+      } catch (e) { son = String(e.cause?.code ?? e.message); }
+      await new Promise((r) => setTimeout(r, 10_000));
+    }
+    console.log(`Denetim ${a}: ${son}`);
+    if (!son.endsWith("TAMAM")) process.exitCode = 1;
+  }
   if (process.env.GITHUB_STEP_SUMMARY) writeFileSync(process.env.GITHUB_STEP_SUMMARY, `Kapı yayında: ${adres}\n`, { flag: "a" });
 }

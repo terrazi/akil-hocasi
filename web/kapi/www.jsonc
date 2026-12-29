@@ -1,0 +1,10 @@
+{
+  // İkinci adres (https://www.<alt-ad>.workers.dev): isteği olduğu gibi asıl kapıya iletir. Veri ve gizli değer tutmaz.
+  "name": "www",
+  "main": "src/www.ts",
+  "compatibility_date": "2026-08-06",
+  "workers_dev": true,
+  "preview_urls": false,
+  "observability": { "enabled": false },
+  "services": [{ "binding": "KAPI", "service": "akilhocasi" }]
+}

@@ -263,3 +263,19 @@ test("yönetici onay bekleyen sayısını görür", async () => {
   await api("kayit", { eposta: "yeni@x.tr", ad: "Yeni Kişi", anahtar: anahtar("b") });
   assert.equal((await api("ben", undefined, y)).v.bekleyen, 1);
 });
+
+test("www adresi asıl kapıya iletir: giriş çalışır, http https'e döner", async () => {
+  await kur(0);
+  const derle = async (d) => (await build({ entryPoints: [d], bundle: true, format: "esm", write: false, target: "es2022" })).outputFiles[0].text;
+  const m2 = new Miniflare({ workers: [
+    { name: "www", modules: true, script: await derle("src/www.ts"), compatibilityDate: "2026-08-06", serviceBindings: { KAPI: "asil" } },
+    { name: "asil", modules: true, script: await derle("src/index.ts"), compatibilityDate: "2026-08-06", d1Databases: ["DB"], bindings: { BIBER: "biber", SIFRE_ANAHTARI: "sifre" } }] });
+  try {
+    const W = "https://www.kapi.test", y = await m2.dispatchFetch(W + "/api/tuz", { method: "POST", headers: { origin: W, "content-type": "application/json" }, body: JSON.stringify({ eposta: "a@x.tr" }) });
+    assert.equal(y.status, 200); assert.match((await y.json()).tuz, /^[0-9a-f]{64}$/);
+    const kotu = await m2.dispatchFetch(W + "/api/tuz", { method: "POST", headers: { origin: "https://kotu.test", "content-type": "application/json" }, body: "{}" });
+    assert.equal(kotu.status, 403);
+    const h = await m2.dispatchFetch("http://www.kapi.test/a?b=1", { redirect: "manual" });
+    assert.equal(h.status, 301); assert.equal(h.headers.get("location"), "https://www.kapi.test/a?b=1");
+  } finally { await m2.dispose(); }
+});
