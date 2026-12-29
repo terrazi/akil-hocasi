@@ -56,6 +56,7 @@ VARSAYILAN_AYARLAR: dict = {
         "kendini_gelistir": True,    # boştayken gelişim döngüsü (sınav, ders, strateji, model yarışı)
         "gelisim_suresi_dk": 45,
         "kurulum_soruldu": False,
+        "kurulum_suruyor": False,    # indirme yarım kaldıysa program açılınca kendiliğinden sürer
     },
     "gozlem": {
         "acik": True,                # Akıl Hocası Gözlemci eklentisinden gelen sayfaları değerlendir

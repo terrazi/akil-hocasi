@@ -78,7 +78,7 @@ async function zincirle(is, asama) {
         s = await sonucBekle(() => api(`soru/${y.id}?bekle=20`), () => asama("Modal: kaynaklar taranıyor ve cevap denetleniyor"));
       } else {
         if (!kopru) throw new Error(t === "yerel" ? "bu bilgisayarda kurulu değil" : "bu bilgisayar bağlı değil");
-        if (!kopru.hazir[t]) throw new Error(kopru.neden[t]);
+        if (!kopru.hazir[t]) throw new Error(t === "yerel" ? yerelDurum(kopru.model, false, kopru.neden[t]) : kopru.neden[t]);
         const y = await kopruCagir(is.kopruYol, { ...is.kopruGovde, yz: t, web: z.web, gemini_yazi: z.gemini_yazi });
         s = await sonucBekle(() => kopruCagir("sonuc", { is: y.is }), (d) => asama((d.asama ?? "") + (t === "yerel" ? " · sayfayı kapatmayın" : "")));
       }
@@ -625,10 +625,12 @@ function hesap() {
 const ZEKA = { modal: ["Modal", "Kendi eğittiğimiz model bulutta çalışır. Cevap yaklaşık 1 dakika."], gemini: ["Gemini", "Google'ın ücretsiz yapay zekâsı, kendi anahtarınızla. Soru Google'a gider."],
   yerel: ["Bu bilgisayar", "Model bilgisayarda çalışır, internet istemez. Cevap 15–30 dakika sürebilir."] };
 /** Sayfanın verisi: sitede sıra hesapta, anahtarlar ve model bu bilgisayarda durur; kurulan kopyada hepsi yereldedir. */
+/** "Bu bilgisayar" satırının durumu: indirme yüzdesi ya da hata, düz "kurulu değil" yerine görünür. */
+const yerelDurum = (m, hazir, neden) => hazir ? neden : m?.kurulum || (m?.hata ? "indirme tamamlanamadı" : m?.eksik?.length && !m.kurulu ? "model indirilmemiş" : neden);
 async function zekaVerisi() {
-  if (ben.yerel) return api("zeka");
+  if (ben.yerel) { const v = await api("zeka"), y = v.sira.find((x) => x.tur === "yerel"); y.durum = yerelDurum(v.model, y.hazir, y.durum); return v; }
   const [z, k] = await Promise.all([api("zeka"), kopruBul()]);
-  const bilgi = { modal: [z.modal.hazir, z.modal.durum], gemini: k ? [k.hazir.gemini, k.neden.gemini] : [false, "bu bilgisayar bağlı değil"], yerel: k ? [k.hazir.yerel, k.neden.yerel] : [false, "bu bilgisayar bağlı değil"] };
+  const bilgi = { modal: [z.modal.hazir, z.modal.durum], gemini: k ? [k.hazir.gemini, k.neden.gemini] : [false, "bu bilgisayar bağlı değil"], yerel: k ? [k.hazir.yerel, yerelDurum(k.model, k.hazir.yerel, k.neden.yerel)] : [false, "bu bilgisayar bağlı değil"] };
   return { ...z, sira: z.sira.map((t) => ({ tur: t, acik: !z.kapali.includes(t), hazir: bilgi[t][0], durum: bilgi[t][1] })), bagli: !!k, gemini_var: k?.gemini_var, arama_var: k?.arama_var, model: k?.model };
 }
 /** Bu bilgisayar henüz bağlı değil: tek dosya indirilir; kurulum yapay zekâ modelini de kendisi indirir. */
@@ -663,6 +665,9 @@ async function zeka(otomatik) {
     h("div", { className: "ana" }, h("strong", {}, ad), h("small", {}, metin)), rozet(x.acik ? [x.durum, x.hazir ? "iyi" : "uyari"] : ["Kapalı", ""]), ok("↑", ad, i, -1), ok("↓", ad, i, 1),
     h("button", { type: "button", "aria-pressed": String(x.acik), onclick: () => { x.acik = !x.acik; return yaz({}); } }, x.acik ? "Kapat" : "Aç")); })),
   yerelde ? "" : baglaKutusu(v),
+  yerelde && v.model.eksik.length && !v.model.kurulu && !v.model.kurulum ? h("div", { className: "kutu" }, h("h2", {}, "Son adım: yapay zekâ modelini indirin"),
+    h("p", {}, "Program kuruldu, ama model henüz bu bilgisayara inmemiş. Yaklaşık 3,4 GB; indirme yarım kaldıysa kaldığı yerden sürer."), v.model.hata ? ileti(v.model.hata, true) : "",
+    h("button", { type: "button", className: "birincil", onclick: async () => { try { await pc("model", {}); await zeka(); } catch (e) { bildir(e.message, true); } } }, "Modeli indir ve kur")) : "",
   yerelde && h("div", { className: "kutu" }, h("h2", {}, "Gemini anahtarı"), h("p", {}, "Kendi Google hesabınızla ücretsiz alınır: ", h("a", { href: "https://aistudio.google.com/apikey", target: "_blank", rel: "noopener noreferrer" }, "anahtar sayfasını aç ↗"), " Anahtar bu bilgisayarda şifreli saklanır."),
     h("p", { className: "not" }, "Ücretsiz Gemini'de Google gönderilen metinleri ürünlerini geliştirmek için kullanır ve görevlileri okuyabilir. TC ve IBAN gizlenerek gönderilir; ad, sicil no gibi bilgileri siz yazmayın."),
     form([alan(v.gemini_var ? "Yeni anahtar" : "Anahtar", { name: "anahtar", type: "password", autocomplete: "off", minLength: 20, maxLength: 200 })], "Dene ve kaydet", async (g) => { await pc("gemini", g); await zeka(); bildir("Gemini anahtarı çalışıyor ve kaydedildi"); }),

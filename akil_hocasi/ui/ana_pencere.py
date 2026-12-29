@@ -387,6 +387,8 @@ class AnaPencere(QMainWindow):
     def _model_yukle(self, degistir: str = "") -> None:
         """Seçili yerel modelleri (dil + anlam) arka planda başlatır; zaten çalışanlara dokunmaz."""
         if self._yz_baslatici and self._yz_baslatici.isRunning():
+            if degistir:                                  # yeni inen model: süren başlatma bitince ona geçilir
+                self._yz_baslatici.finished.connect(lambda: self._model_yukle(degistir))
             return
         self.durum.model.setText("Model başlatılıyor…")
         self.kurulum_metni = "Model başlatılıyor…"
@@ -402,6 +404,8 @@ class AnaPencere(QMainWindow):
         self.s.hat.anlam = yz.anlam
         if yz.model.hazir:
             yz.eski_surumleri_sil()
+            if not yz.kurulum_plani():
+                self._kurulum_isareti(False)
             olcum = durum.get("olcum") or {}
             self.durum.model.setText(f"Model: {yz.model.ad}" + (f" · {olcum['sure_sn']} sn" if olcum.get("sure_sn") else ""))
         else:
@@ -448,6 +452,7 @@ class AnaPencere(QMainWindow):
         if (self._indirme and self._indirme.isRunning()) or (surum is not None and surum.isRunning()):
             return
         self.kurulum_hatasi = ""
+        self._kurulum_isareti(True)
         kimlikler = [p["kimlik"] for p in self.s.yz.kurulum_plani()]
         katalogdan = [k for k in kimlikler if k != "egitilmis"]
         if katalogdan:
@@ -456,6 +461,19 @@ class AnaPencere(QMainWindow):
                 self._indirme.finished.connect(self._egitilmis_kur)
         elif kimlikler:
             self._egitilmis_kur()
+
+    def _kurulum_isareti(self, suruyor: bool) -> None:
+        if self.s.ayarlar.al("yz.kurulum_suruyor", False) != suruyor:
+            self.s.ayarlar.ayarla("yz.kurulum_suruyor", suruyor)
+            self.s.ayarlar.kaydet()
+
+    def kurulumu_surdur(self) -> None:
+        """Program kapandığı için yarım kalan model indirmesi kaldığı yerden sürer."""
+        if self.s.ayarlar.al("yz.kurulum_suruyor", False):
+            if self.s.yz.kurulum_plani():
+                self.model_kurulumunu_baslat()
+            else:
+                self._kurulum_isareti(False)
 
     def _egitilmis_kur(self) -> None:
         def hata(m: str) -> None:
@@ -486,6 +504,8 @@ class AnaPencere(QMainWindow):
 
     def _model_kuruldu(self, sonuc: dict) -> None:
         self.kurulum_metni = ""
+        if not sonuc.get("ok", True):
+            self.kurulum_hatasi = sonuc.get("mesaj", "")
         self.zeka.indirme_bitti(sonuc.get("mesaj", ""))
         self._bildirim("Model kurulumu", sonuc.get("mesaj", "")[:200])
         self.zeka.yenile()

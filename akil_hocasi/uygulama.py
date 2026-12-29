@@ -249,5 +249,7 @@ def main() -> int:
         acilis.close()
     if "--kurulum" in sys.argv and pencere.tarayici_arayuzu is not None:
         pencere.model_kurulumunu_baslat()                # kurulumun son adımı: yapay zekâ modeli kendiliğinden iner
+    elif pencere.tarayici_arayuzu is not None:
+        pencere.kurulumu_surdur()
     log.info("Akıl Hocası başladı")
     return app.exec()
