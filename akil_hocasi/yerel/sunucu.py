@@ -23,6 +23,7 @@ from ..answer.web_arastirma import AramaHatasi, WebArama
 from ..web.istek import GirdiHatasi, soru_dogrula, turlari_dogrula
 from .depo import EN_UZUN, SIRA, TUR_SAYISI, Depo, ms, sifrele
 from .gemini import GeminiHatasi, GeminiModeli
+from .kopru import KOKENLER, Kopru
 from .zincir import ADRES_KALIBI, Zincir, maskele
 
 log = logging.getLogger("akilhocasi")
@@ -74,6 +75,7 @@ class Uygulama:
         self.model_kur, self.kurulum_durumu, self._gemini_kur = model_kur, kurulum_durumu, gemini_kur
         self._asama: dict[int, str] = {}
         self._degisti = threading.Condition()
+        self.kopru = Kopru(self)
 
     # ---- giriş gerektirmeyen uçlar
     def acik(self, uc: str, g: dict) -> tuple[object, str | None] | None:
@@ -419,6 +421,8 @@ class YerelSunucu:
                     if self.headers.get("Host", "") not in dis.adlar:       # DNS yeniden bağlama saldırısına karşı
                         raise Hata(403, "Adres geçersiz")
                     u = urlsplit(self.path)
+                    if u.path.startswith("/kopru/"):
+                        return self._kopru(u.path[7:])
                     if u.path.startswith("/api/"):
                         return self._api(u)
                     if self.command not in ("GET", "HEAD"):
@@ -431,9 +435,9 @@ class YerelSunucu:
                     self._yaz(200, yol.read_bytes(), tur + ("; charset=utf-8" if tur.startswith("text/") else ""))
                 except Hata as e:
                     self.close_connection = True                       # okunmamış gövde sonraki isteğe karışmasın
-                    self._json({"hata": str(e)}, e.kod, {"Connection": "close"})
+                    self._json({"hata": str(e)}, e.kod, {"Connection": "close", **self._izin()})
                 except GirdiHatasi as e:
-                    self._json({"hata": str(e)}, 400)
+                    self._json({"hata": str(e)}, 400, self._izin())
                 except (BrokenPipeError, ConnectionError, TimeoutError):
                     self.close_connection = True
                 except Exception:  # noqa: BLE001
@@ -441,7 +445,40 @@ class YerelSunucu:
                     self.close_connection = True
                     self._json({"hata": "Beklenmeyen hata"}, 500, {"Connection": "close"})
 
-            do_GET = do_POST = do_HEAD = _isle
+            do_GET = do_POST = do_HEAD = do_OPTIONS = _isle
+
+            def _izin(self) -> dict:
+                """Yalnız Akıl Hocası sitesinin sayfaları cevabı okuyabilir."""
+                k = self.headers.get("Origin", "")
+                return {"Access-Control-Allow-Origin": k, "Vary": "Origin", "Access-Control-Allow-Headers": "content-type",
+                        "Access-Control-Allow-Methods": "GET, POST", "Access-Control-Allow-Private-Network": "true",
+                        "Access-Control-Max-Age": "600", "Cross-Origin-Resource-Policy": "cross-origin"
+                        } if k in KOKENLER and self.path.startswith("/kopru/") else {}
+
+            def _kopru(self, uc: str) -> None:
+                if self.headers.get("Origin", "") not in KOKENLER:
+                    raise Hata(403, "İstek kaynağı geçersiz")
+                if self.command == "OPTIONS":
+                    return self._yaz(204, b"", "text/plain", self._izin())
+                g, ham = ({}, b"") if self.command == "GET" else self._govde(uc == "metin")
+                self._json(dis.uyg.kopru.isle(self.command, uc, g, ham), 200, self._izin())
+
+            def _govde(self, dosya: bool) -> tuple[dict, bytes]:
+                if not self.headers.get("Content-Type", "").startswith("application/octet-stream" if dosya else "application/json"):
+                    raise Hata(415, "JSON gerekli")
+                boy = self.headers.get("Content-Length", "")
+                if not boy.isdigit() or int(boy) > (5_000_000 if dosya else 1_000_000):
+                    raise Hata(413, "Dosya en çok 5 MB olabilir" if dosya else "İstek çok büyük")
+                ham = self.rfile.read(int(boy))
+                if dosya:
+                    return {}, ham
+                try:
+                    g = json.loads(ham or b"{}")
+                except ValueError:
+                    raise Hata(400, "JSON geçersiz") from None
+                if not isinstance(g, dict):
+                    raise Hata(400, "JSON geçersiz")
+                return g, ham
 
             def _api(self, u) -> None:
                 yol = [p for p in u.path[5:].split("/") if p]
@@ -452,19 +489,7 @@ class YerelSunucu:
                 if self.command == "POST":
                     if self.headers.get("Origin", "") not in dis.kokenler:   # başka siteden gönderilen istek
                         raise Hata(403, "İstek kaynağı geçersiz")
-                    if not self.headers.get("Content-Type", "").startswith("application/octet-stream" if dosya else "application/json"):
-                        raise Hata(415, "JSON gerekli")
-                    boy = self.headers.get("Content-Length", "")
-                    if not boy.isdigit() or int(boy) > (5_000_000 if dosya else 200_000):
-                        raise Hata(413, "Dosya en çok 5 MB olabilir" if dosya else "İstek çok büyük")
-                    ham = self.rfile.read(int(boy))
-                    if not dosya:
-                        try:
-                            g = json.loads(ham or b"{}")
-                        except ValueError:
-                            raise Hata(400, "JSON geçersiz") from None
-                        if not isinstance(g, dict):
-                            raise Hata(400, "JSON geçersiz")
+                    g, ham = self._govde(dosya)
                 acik = dis.uyg.acik(uc, g)
                 if acik is not None:
                     v, jeton = acik

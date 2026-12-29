@@ -2,6 +2,7 @@ import { Env, Hata, json, kaydet } from "./ortak.ts";
 import { CEREZ_SIL, TUR_SAYISI, agAdresi, girisDogrula, kayitOl, oturumAc, oturumBul, parolaOzeti, temizle, tuz } from "./kimlik.ts";
 import { hepsiniYokla, sec } from "./motorlar.ts";
 import { dosyaMetni, geriBildir, konusmaGetir, rehber, soruSor, soruYokla, yarimKalanlar, yaziDenetle, yaziIste } from "./sorular.ts";
+import { cevapKaydet, zekaGetir, zekaYaz } from "./zeka.ts";
 import { yonetim } from "./yonetim.ts";
 
 async function api(istek: Request, env: Env, url: URL): Promise<Response> {
@@ -13,7 +14,7 @@ async function api(istek: Request, env: Env, url: URL): Promise<Response> {
     if (istek.headers.get("origin") !== url.origin) throw new Hata(403, "İstek kaynağı geçersiz");
     if (!istek.headers.get("content-type")?.startsWith(dosya ? "application/octet-stream" : "application/json")) throw new Hata(415, "JSON gerekli");
     const ham = dosya ? "" : await istek.text();
-    if (ham.length > (yol[0] === "yazi" ? 60_000 : 20_000)) throw new Hata(413, "İstek çok büyük");
+    if (ham.length > (yol[0] === "kaydet" ? 800_000 : yol[0] === "yazi" ? 60_000 : 20_000)) throw new Hata(413, "İstek çok büyük");
     try { g = JSON.parse(ham || "{}"); } catch { throw new Hata(400, "JSON geçersiz"); }
     if (!g || typeof g !== "object" || Array.isArray(g)) throw new Hata(400, "JSON geçersiz");
   } else if (yontem !== "GET") throw new Hata(405, "Yöntem desteklenmiyor");
@@ -58,6 +59,9 @@ async function api(istek: Request, env: Env, url: URL): Promise<Response> {
     await env.DB.prepare("UPDATE kullanici SET yazi_profil=? WHERE id=?").bind(JSON.stringify(p), k.id).run();
     return json({ tamam: true });
   }
+  if (y === "GET zeka") return json(await zekaGetir(env, k));
+  if (y === "POST zeka") return json(await zekaYaz(env, k, g));
+  if (y === "POST kaydet") return json(await cevapKaydet(env, k, g));
   if (y === "POST soru") return json(await soruSor(env, k, g));
   if (y === "GET soru") return json(await soruYokla(env, k, Number(yol[1]) || 0, Math.min(20, Math.max(0, Number(url.searchParams.get("bekle")) || 0))));
   if (y === "GET konusmalar")

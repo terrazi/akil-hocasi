@@ -261,9 +261,11 @@ class Zincir:
             raise Atla(neden)
         return self._hatla(self.s.yz.model, is_, tur, gorev, bildir), "Bu bilgisayardaki yapay zekâ"
 
-    def calistir(self, kim: int, gorev: dict, bildir: Callable[[str], None]) -> dict:
-        """gorev: {"soru","mod","turlar"} ya da {"istek": doğrulanmış yazı isteği}. Dönüş: {"cevap","tur"}."""
-        z = self.d.zeka(kim)
+    def calistir(self, kim: int, gorev: dict, bildir: Callable[[str], None], ayar: dict | None = None,
+                 alinti: bool = True) -> dict | None:
+        """gorev: {"soru","mod","turlar"} ya da {"istek": doğrulanmış yazı isteği}. Dönüş: {"cevap","tur"}.
+        ayar: kayıtlı ayarın üstüne geçer. alinti=False: hiçbir yapay zekâ çalışmadıysa None döner."""
+        z = {**self.d.zeka(kim), **(ayar or {})}
         if "istek" not in gorev:
             gorev = {**gorev, "web": self._arama_kur(coz(z["arama"])) if z["web"] else None}
         denenen: list[dict] = []
@@ -291,6 +293,8 @@ class Zincir:
             if yedek:
                 yedek["cevap"]["yz"]["denenen"] = [x for x in denenen if x["ad"] != yedek["cevap"]["yz"]["ad"]]
                 return yedek
+            if not alinti:
+                return None
             y = self._hatla(BosModel(), self._yazi if "istek" in gorev else self._soru, "", gorev, bildir)
             y["cevap"]["yz"] = {"ad": "Yapay zekâsız (kütüphaneden alıntı)", "denenen": denenen}
             return y

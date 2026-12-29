@@ -35,7 +35,7 @@ after(() => mf.dispose());
 beforeEach(async () => {
   for (const t of ["kayit", "harcama", "soru", "konusma", "oturum", "kullanici", "motor", "deneme"]) await db.prepare(`DELETE FROM ${t}`).run();
   await db.prepare("DELETE FROM ayar WHERE ad='rehber'").run();
-  await db.prepare("UPDATE ayar SET deger=CASE ad WHEN 'dagitim' THEN 'sira' WHEN 'son_motor' THEN '0' ELSE '40' END").run();
+  await db.prepare("UPDATE ayar SET deger=CASE ad WHEN 'dagitim' THEN 'sira' WHEN 'son_motor' THEN '0' WHEN 'gunluk_soru' THEN '40' ELSE deger END").run();
   istekler = [];
   motorlar = Object.fromEntries([1, 2, 3, 4].map((i) => [`h${i}--m.modal.run`, { k: "kimlik-" + i, g: "gizli-" + i, surum: "s1", hazirlandi: "2026-12-28T10:00:00Z" }]));
 });
@@ -278,4 +278,32 @@ test("www adresi asıl kapıya iletir: giriş çalışır, http https'e döner",
     const h = await m2.dispatchFetch("http://www.kapi.test/a?b=1", { redirect: "manual" });
     assert.equal(h.status, 301); assert.equal(h.headers.get("location"), "https://www.kapi.test/a?b=1");
   } finally { await m2.dispose(); }
+});
+
+test("yapay zekâ sırası kişiye özel; bilgisayardaki cevap yalnız kendi geçmişine yazılır", async () => {
+  const y = await kur(0); await personel(y); const c = await giris("p@x.tr", "b");
+  let z = (await api("zeka", undefined, c)).v;
+  assert.deepEqual([z.sira, z.kapali, z.web, z.modal], [["modal", "gemini", "yerel"], [], true, { hazir: false, durum: "hesap eklenmemiş" }]);
+  assert.equal((await api("zeka", { sira: ["yerel", "gemini", "modal"], kapali: ["modal"], web: false }, c)).kod, 200);
+  assert.equal((await api("zeka", { sira: ["yerel"], kapali: [] }, c)).kod, 400);
+  z = (await api("zeka", undefined, c)).v; assert.deepEqual([z.sira[0], z.kapali, z.web], ["yerel", ["modal"], false]);
+  assert.equal((await api("zeka", undefined, y)).v.sira[0], "modal");
+
+  const k = (await api("kaydet", { soru: "TC 12345678950 izin?", mod: "derin", cevap: { durum: "Doğrulandı" }, tur: { soru: "s" } }, c)).v;
+  assert.equal(k.durum, "bitti"); assert.ok(!k.soru.includes("12345678950"));
+  const k2 = (await api("kaydet", { konusma: k.konusma, soru: "ikinci soru", mod: "derin", cevap: { durum: "Doğrulandı" } }, c)).v;
+  assert.equal(k2.konusma, k.konusma);
+  const g = (await api("konusma/" + k.konusma, undefined, c)).v; assert.equal(g.sorular.length, 2); assert.deepEqual(g.sorular[0].tur, { soru: "s" });
+  assert.equal((await api("kaydet", { yerine: k.id, soru: "çalma denemesi", cevap: {} }, y)).kod, 404);       // başkasının kaydı değişmez
+  assert.equal((await api("kaydet", { konusma: k.konusma, soru: "çalma denemesi", cevap: {} }, y)).kod, 404);
+  assert.equal((await api("kaydet", { yerine: k.id, soru: "yerine", cevap: { durum: "x" } }, c)).v.cevap.durum, "x");
+  assert.equal((await api("kaydet", { soru: "bozuk", cevap: "metin" }, c)).kod, 400);
+});
+
+test("kurulum bağlantısı yalnız https olabilir ve kullanıcıya iletilir", async () => {
+  const y = await kur(0), a = (u) => api("yonetim/ayarlar", { dagitim: "sira", gunluk_soru: 40, kurulum_adresi: u }, y);
+  assert.equal((await a("javascript:alert(1)")).kod, 400); assert.equal((await a("http://x.tr/a")).kod, 400);
+  assert.equal((await a("https://drive.google.com/file/d/x/view")).kod, 200);
+  assert.match((await api("zeka", undefined, y)).v.kurulum_adresi, /drive/);
+  assert.equal((await a("")).kod, 200);
 });

@@ -2,6 +2,7 @@
 import { Env, Hata, ayar } from "./ortak.ts";
 import { Kullanici } from "./kimlik.ts";
 import { maskele } from "./maskele.ts";
+import { zekaAyari } from "./zeka.ts";
 import { DINLENME, Motor, cagir, harca, hepsiniYokla, motorGetir, sec } from "./motorlar.ts";
 
 const EN_UZUN_IS = 15 * 60_000;
@@ -20,7 +21,7 @@ async function turlar(env: Env, konusma: number, haric: number) {
 
 /** İşi motora bırakır; motor kabul etmezse sıradakini dener. Kabul eden motoru oturuma yazar. */
 async function birak(env: Env, k: Kullanici, ilk: Motor | null, konusma: number, soruId: number, metin: string, mod: string, istek: string | null) {
-  const govde = istek ? JSON.parse(istek) : { soru: metin, mod, turlar: await turlar(env, konusma, soruId) };
+  const govde = istek ? JSON.parse(istek) : { soru: metin, mod, turlar: await turlar(env, konusma, soruId), web: (await zekaAyari(env, k.id)).web };
   let m = ilk;
   for (let i = 0; i < 2 && m; i++) {
     try {
@@ -101,8 +102,8 @@ async function isAc(env: Env, k: Kullanici, metin: string, mod: string, istenenK
   return { id, konusma, soru: metin };
 }
 
-const gorunum = (r: any) => ({ id: r.id, soru: r.metin, durum: r.durum, zaman: r.bas, mod: r.mod, ...(r.geri ? { geri: r.geri } : {}),
-  ...(r.durum === "bitti" ? { cevap: JSON.parse(r.cevap) } : {}), ...(r.durum === "hata" ? { ileti: r.ileti } : {}) });
+export const gorunum = (r: any) => ({ id: r.id, soru: r.metin, durum: r.durum, zaman: r.bas, mod: r.mod, ...(r.geri ? { geri: r.geri } : {}),
+  ...(r.durum === "bitti" ? { cevap: JSON.parse(r.cevap), tur: JSON.parse(r.tur || "null") } : {}), ...(r.durum === "hata" ? { ileti: r.ileti } : {}) });
 
 export async function soruYokla(env: Env, k: Kullanici, id: number, bekle: number) {
   const r = await env.DB.prepare("SELECT * FROM soru WHERE id=? AND kullanici_id=?").bind(id, k.id).first<any>();

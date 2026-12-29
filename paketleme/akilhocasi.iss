@@ -52,7 +52,7 @@ turkish.Kisayollar=Kısayollar:
 turkish.MasaustuSimgesi=Masaüstüne kısayol oluştur
 turkish.Baslangic=Windows açılışında sistem tepsisinde başlat (saat başı güncelleme için önerilir)
 turkish.Gozlemci=Akıl Hocası Gözlemci (tarayıcı eklentisi) kur
-turkish.Baslat=Akıl Hocası'nı şimdi başlat
+turkish.Baslat=Akıl Hocası'nı başlat ve yapay zekâ modelini indir (yaklaşık 3,4 GB)
 turkish.VeriSilinsinMi=Kişisel verileriniz de silinsin mi?%n%nKütüphane, belge deposu, ayarlar, soru geçmişi ve gözlemci eklenti klasörü (%1) silinir. Tarayıcıya eklediğiniz Akıl Hocası Gözlemci eklentisini chrome://extensions sayfasından ayrıca kaldırabilirsiniz.%n%n"Hayır" derseniz veriler korunur; yeniden kurduğunuzda kaldığınız yerden devam edersiniz.
 turkish.ProgramAcik=Akıl Hocası şu anda açık. Kaldırmaya devam etmek için program kapatılacak.
 
@@ -83,7 +83,7 @@ Root: HKCU; Subkey: "Software\Chromium\NativeMessagingHosts\com.akilhocasi.gozle
   ValueName: ""; ValueData: "{app}\kopru\com.akilhocasi.gozlemci.json"; Flags: uninsdeletekey
 
 [Run]
-Filename: "{app}\{#UygExe}"; Description: "{cm:Baslat}"; Flags: nowait postinstall skipifsilent
+Filename: "{app}\{#UygExe}"; Parameters: "--kurulum"; Description: "{cm:Baslat}"; Flags: nowait postinstall skipifsilent
 
 [UninstallDelete]
 ; Programın kurulum klasöründe sonradan oluşturduğu dosyalar

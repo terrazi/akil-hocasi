@@ -24,7 +24,7 @@ export async function yonetim(env: Env, k: Kullanici, yontem: string, yol: strin
     }
     case "GET motorlar": {
       const h = await motorlar(env);
-      return { dagitim: await ayar(env, "dagitim"), gunluk_soru: Number(await ayar(env, "gunluk_soru")),
+      return { dagitim: await ayar(env, "dagitim"), gunluk_soru: Number(await ayar(env, "gunluk_soru")), kurulum_adresi: await ayar(env, "kurulum_adresi"),
         motorlar: h.map(({ anahtar: _, ...m }) => ({ ...m, neden: neden({ ...m, anahtar: "" }, h) })) };
     }
     case "POST motorlar": {
@@ -57,7 +57,9 @@ export async function yonetim(env: Env, k: Kullanici, yontem: string, yol: strin
       if (!["sira", "uyanik"].includes(g.dagitim)) throw new Hata(400, "Dağıtım ayarı geçersiz");
       const n = Math.trunc(Number(g.gunluk_soru));
       if (!(n >= 1 && n <= 1000)) throw new Hata(400, "Günlük soru sınırı 1–1000 olmalı");
-      await env.DB.batch([env.DB.prepare("UPDATE ayar SET deger=? WHERE ad='dagitim'").bind(g.dagitim),
+      const kurulum = String(g.kurulum_adresi ?? "").trim();
+      if (kurulum && !(/^https:\/\/[^\s"'<>]{4,490}$/.test(kurulum) && URL.canParse(kurulum))) throw new Hata(400, "Kurulum dosyası bağlantısı https:// ile başlamalı");
+      await env.DB.batch([env.DB.prepare("UPDATE ayar SET deger=? WHERE ad='kurulum_adresi'").bind(kurulum), env.DB.prepare("UPDATE ayar SET deger=? WHERE ad='dagitim'").bind(g.dagitim),
         env.DB.prepare("UPDATE ayar SET deger=? WHERE ad='gunluk_soru'").bind(String(n))]);
       await kaydet(env, k.id, "ayar", `${g.dagitim} ${n}`);
       return { tamam: true };

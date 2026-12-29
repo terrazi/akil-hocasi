@@ -171,12 +171,18 @@ class Depo:
 
     # ---- yapay zekâ ayarı (kişiye özel)
     def zeka(self, kim: int) -> dict:
-        r = self.tek("SELECT zeka FROM kullanici WHERE id=?", kim)
-        z = json.loads(r["zeka"]) if r else {}
+        if kim:
+            r = self.tek("SELECT zeka FROM kullanici WHERE id=?", kim)
+            z = json.loads(r["zeka"]) if r else {}
+        else:                                       # 0: site köprüsü (bu bilgisayarın ayarı)
+            z = json.loads(self.ayar("kopru_zeka") or "{}")
         sira = [x for x in z.get("sira", []) if x in SIRA]
         return {"sira": sira + [x for x in SIRA if x not in sira], "kapali": [x for x in z.get("kapali", []) if x in SIRA],
                 "gemini": z.get("gemini", ""), "gemini_yazi": bool(z.get("gemini_yazi")), "web": z.get("web") is not False, "arama": z.get("arama", ""),
                 "yerel_yine": bool(z.get("yerel_yine"))}
 
     def zeka_yaz(self, kim: int, z: dict) -> None:
-        self.calistir("UPDATE kullanici SET zeka=? WHERE id=?", json.dumps(z), kim)
+        if kim:
+            self.calistir("UPDATE kullanici SET zeka=? WHERE id=?", json.dumps(z), kim)
+        else:
+            self.ayar_yaz("kopru_zeka", json.dumps(z))

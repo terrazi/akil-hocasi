@@ -74,14 +74,15 @@ class WebArama:
                                         timeout=30) as y:
                 v = json.loads(y.read(6_000_000).decode("utf-8"))
         except urllib.error.HTTPError as e:
-            raise AramaHatasi("internet araması sınırı doldu" if e.code in (429, 432, 433) else
+            raise AramaHatasi(f"internet araması sınırı doldu ({e.code})" if e.code in (429, 432, 433) else
                               "internet araması anahtarı kabul edilmedi" if e.code in (401, 403) else
                               f"internet araması hata verdi ({e.code})") from e
         except (OSError, ValueError) as e:
             raise AramaHatasi("internet aramasına ulaşılamadı") from e
         sonuc = v.get("results") if isinstance(v, dict) else None
         if not isinstance(sonuc, list):
-            raise AramaHatasi("internet araması sınırı doldu")          # anahtarsız sınırda sonuç yerine ileti döner
+            log.info("Arama yanıtında sonuç yok: %s", str(v)[:300])
+            raise AramaHatasi("internet araması sonuç vermedi; ücretsiz arama anahtarı girin")
         return [r for r in sonuc if isinstance(r, dict) and str(r.get("url", "")).startswith("https://")
                 and not any(_alan(r["url"]) == a or _alan(r["url"]).endswith("." + a) for a in IKINCIL)]
 

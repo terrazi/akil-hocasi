@@ -247,5 +247,7 @@ def main() -> int:
             pencere._bildirim(UYGULAMA_ADI, "Program tarayıcınızda açıldı. Yeniden açmak için bu simgeye tıklayın.", pencere.ac)
     if acilis is not None:
         acilis.close()
+    if "--kurulum" in sys.argv and pencere.tarayici_arayuzu is not None:
+        pencere.model_kurulumunu_baslat()                # kurulumun son adımı: yapay zekâ modeli kendiliğinden iner
     log.info("Akıl Hocası başladı")
     return app.exec()

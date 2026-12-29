@@ -372,3 +372,53 @@ def test_kapanan_programin_yarim_isi_kapatilir(tmp_path):
     d = Depo(tmp_path / "y.db")
     assert d.tek("SELECT durum FROM soru")["durum"] == "hata"
     d.kapat()
+
+
+# ------------------------------------------------------------------ site köprüsü
+def _kopru(o, uc, govde=None, koken=None):
+    from akil_hocasi.yerel.kopru import SITE
+    return o.istek("kopru/" + uc, govde, Origin=koken or SITE, Cookie="")
+
+
+def _kopru_bekle(o, uc, **g):
+    kod, y = _kopru(o, uc, g)
+    assert kod == 200, y
+    for _ in range(40):
+        s = _kopru(o, "sonuc", {"is": y["is"]})[1]
+        if s["durum"] != "suruyor":
+            return s
+    raise AssertionError("süre doldu")
+
+
+def test_kopru_yalniz_siteye_acik(o):
+    assert _kopru(o, "durum", koken="https://kotu.example")[0] == 403
+    assert _kopru(o, "durum", koken=o.sunucu.adres[:-1])[0] == 403
+    assert o.istek("api/durum")[1]["ilk"] is True                          # köprü hesap açmaz
+    r = urllib.request.Request(o.sunucu.adres + "kopru/soru", method="OPTIONS", headers={"Origin": "https://www.akilhocasi.workers.dev"})
+    with urllib.request.urlopen(r, timeout=5) as y:
+        assert y.status == 204 and y.headers["Access-Control-Allow-Origin"] == "https://www.akilhocasi.workers.dev"
+        assert y.headers["Access-Control-Allow-Headers"] == "content-type"
+    r = urllib.request.Request(o.sunucu.adres + "api/ben", headers={"Origin": "https://www.akilhocasi.workers.dev"})
+    with pytest.raises(urllib.error.HTTPError) as e:
+        urllib.request.urlopen(r, timeout=5)
+    assert e.value.code == 401 and not e.value.headers.get("Access-Control-Allow-Origin")
+
+
+def test_kopru_soruyu_secilen_yapay_zekayla_cevaplar(o):
+    d = _kopru(o, "durum")[1]
+    assert d["hazir"] == {"modal": False, "gemini": False, "yerel": False} and d["model"]["eksik"]
+    s = _kopru_bekle(o, "soru", soru=SORU, yz="yerel")
+    assert s == {"durum": "hata", "asama": s["asama"], "ileti": "Bu bilgisayar: model kurulu değil"}
+    assert _kopru(o, "gemini", {"anahtar": "x" * 30})[0] == 200 and _kopru(o, "durum")[1]["hazir"]["gemini"]
+    s = _kopru_bekle(o, "soru", soru=SORU, yz="gemini", web=True)
+    assert s["cevap"]["durum"] == "Doğrulandı" and s["cevap"]["web"]["bulgular"] and s["tur"]["soru"]
+    n = len(o.arama.gelen)
+    assert "web" not in _kopru_bekle(o, "soru", soru=SORU, yz="gemini", web=False)["cevap"] and len(o.arama.gelen) == n
+    o.s.yz.model = Model("yerel-model")
+    assert _kopru_bekle(o, "soru", soru=SORU, yz="yerel")["cevap"]["yz"]["ad"] == "Bu bilgisayardaki yapay zekâ"
+    assert _kopru(o, "soru", {"soru": SORU, "yz": "modal"})[0] == 400
+    y = _kopru_bekle(o, "yazi", yz="yerel", istek={"tur": "cevap", "talimat": "İznin uygun görüldüğünü bildir."})
+    assert y["cevap"]["word"]
+    assert _kopru(o, "denetle", {"cevap": y["cevap"], "konu": "İzin", "metin": "Bilgilerinizi rica ederim."})[1]["cevap"]["sayfa"]["paragraflar"]
+    assert _kopru(o, "sonuc", {"is": "0" * 24})[1]["durum"] == "hata"
+    assert o.d.liste("SELECT * FROM soru") == []                           # site soruları bilgisayarda saklanmaz
