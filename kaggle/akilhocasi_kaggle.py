@@ -1025,13 +1025,17 @@ def sinav_sorulari(veri_k: Path, sinir: int) -> list[dict]:
     sorular = [s for s in sorular if s["tur"] != "sentetik" or not belirsiz_gonderme(s["soru"])]
     if once > len(sorular):
         bildir(f"Hangi belgeyi kastettiği belli olmayan {once - len(sorular)} sentetik soru sınavdan çıkarıldı")
-    # sıra: gerçek, gerçek, kılavuz, sentetik dönüşümlü; süre erken bitse de her türden soru sınanmış olur
-    gruplar = {"g": [s for s in sorular if s["tur"] not in ("sentetik", "kilavuz")],
+    # sıra: gerçek (forum), personel, kılavuz, sentetik dönüşümlü; süre erken bitse de her türden soru sınanmış olur.
+    # Personel soruları konu konu geldiğinden kimlik özetiyle karıştırılır (hep aynı sıra).
+    import hashlib
+    gruplar = {"g": [s for s in sorular if s["tur"] not in ("sentetik", "kilavuz", "personel")],
+               "p": sorted((s for s in sorular if s["tur"] == "personel"),
+                           key=lambda s: hashlib.sha256(s["id"].encode("utf-8")).hexdigest()),
                "k": [s for s in sorular if s["tur"] == "kilavuz"],
                "s": [s for s in sorular if s["tur"] == "sentetik"]}
     sirali = []
     while len(sirali) < sinir and any(gruplar.values()):
-        for g in ("g", "g", "k", "s"):
+        for g in ("g", "p" if gruplar["p"] else "g", "k", "s"):
             if gruplar[g] and len(sirali) < sinir:
                 sirali.append(gruplar[g].pop(0))
     return sirali
@@ -1092,6 +1096,11 @@ def tarama_testi(arg) -> None:
             if sa is not None:
                 sa.durdur()
             k.kapat()
+    for d in sorted({d for x in kullanici_sorulari() for d in x["beklenen_dayanak"]}):   # eşleme denetimi
+        belge, _, no = d.partition("/")
+        m = k.db.execute("SELECT m.metin FROM maddeler m JOIN belgeler b ON b.id=m.belge_id WHERE b.kimlik=? "
+                         "AND (?='' OR m.madde_no=?) AND m.yururluk_bitis IS NULL LIMIT 1", (belge, no, no)).fetchone()
+        bildir(f"DAYANAK {d}: " + (" ".join(m[0].split())[:140] if m else "KÜTÜPHANEDE YOK"))
     for x in kullanici_sorulari():                 # hangi kaynaklar bulunuyor? (eksik mevzuat böyle görülür)
         c = hat.cevapla(x["soru"], "derin", kayit=False, yalniz_tarama=True)
         if x.get("sistem"):                        # ekran sorusu: doğru sistemin kılavuzu modele sunuldu mu?

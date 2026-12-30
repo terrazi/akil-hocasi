@@ -181,7 +181,9 @@ class Tarayici:
         s = self._getir(self.togu.KALITE, rapor, kosullu=False)
         if s.basarili:
             self._kalite_listesi_isle(s.icerik, rapor, bildir)
-        for birim in self.togu.BIRIMLER:
+        s = self._getir(self.togu.KOORDINATORLUKLER, rapor, kosullu=False)
+        ek = self.togu.koordinatorluk_birimleri(s.icerik) if s.basarili else []
+        for birim in [*self.togu.BIRIMLER, *ek]:
             if self.durdur.is_set():
                 return
             ana = self.togu.birim_ana_sayfasi(birim)

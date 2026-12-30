@@ -114,6 +114,10 @@ CEKIRDEK_KANUNLAR: list[tuple[str, str]] = [
     ("4982", "Bilgi Edinme Hakkı Kanunu"),
     ("6698", "Kişisel Verilerin Korunması Kanunu"),
     ("4483", "Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun"),
+    ("4857", "İş Kanunu"),                             # 4/D sürekli işçiler
+    ("3628", "Mal Bildiriminde Bulunulması, Rüşvet ve Yolsuzluklarla Mücadele Kanunu"),
+    ("5682", "Pasaport Kanunu"),
+    ("4691", "Teknoloji Geliştirme Bölgeleri Kanunu"),
 ]
 
 
@@ -137,6 +141,11 @@ CEKIRDEK_YONETMELIKLER: list[tuple[str, str, int, int]] = [
     ("13354", "Kamu İhale Genel Tebliği", 9, 5),
     ("12918", "Hizmet Alımı İhaleleri Uygulama Yönetmeliği", 7, 5),
     ("23065", "Yükseköğretim Kurumları Bilimsel Araştırma Projeleri Hakkında Yönetmelik", 7, 5),
+    ("19573", "Yükseköğretim Üst Kuruluşları ile Yükseköğretim Kurumları Personeli Görevde Yükselme ve Unvan "
+              "Değişikliği Yönetmeliği", 7, 5),
+    ("21510", "Lisansüstü Eğitim ve Öğretim Yönetmeliği", 7, 5),
+    ("13948", "Yükseköğretim Kurumlarında Önlisans ve Lisans Düzeyindeki Programlar Arasında Geçiş, Çift Anadal, Yan "
+              "Dal ile Kurumlar Arası Kredi Transferi Yapılması Esaslarına İlişkin Yönetmelik", 7, 5),
     ("20247", "Tasarruf Tedbirleri Genelgesi (Cumhurbaşkanlığı, 2024/7)", GENELGE, 5),
 ]
 # İndirilen metnin başında aranan ad (numara metinde her zaman geçmez: kurum yönetmeliği, 2011/2226 gibi)
@@ -146,6 +155,8 @@ MEVZUAT_ADI = {"9014": "tasinir mal yonetmeligi", "9600": "on odeme usul ve esas
                "9815": "yonetim harcama belgeleri yonetmeligi", "10155": "yurtdisinda gorevlendirmelerde uyulacak",
                "4713": "mal alimlari denetim", "4714": "hizmet alimlari muayene", "13354": "kamu ihale genel tebligi",
                "12918": "hizmet alimi ihaleleri uygulama yonetmeligi", "23065": "bilimsel arastirma projeleri",
+               "19573": "gorevde yukselme ve unvan degisikligi yonetmeligi",
+               "21510": "lisansustu egitim ve ogretim yonetmeligi", "13948": "programlar arasinda gecis",
                "20247": "tasarruf tedbirleri"}
 GENELGE_GUNU = {"20247": "20240517"}      # Resmî Gazete günü; dosya sıra numarası denenerek bulunur
 _TUR_ADI = {7: "KurumVeKurulusYonetmeligi", 9: "Teblig", 21: "CumhurbaskanligiYonetmelikleri"}
@@ -202,12 +213,22 @@ def mevzuat_metni_gecerli(metin: str, no: str) -> bool:
 class Togu:
     KALITE = "https://kalite.gop.edu.tr/DinamikFormlar.aspx?d=tr-TR&mk=43543&m=kalite_belgeleri"
     BIRIMLER = ["gensek", "personel", "strateji", "imid", "bidb", "kutup", "ogr", "yapi",
-                "saglikkultur", "hukukmus", "dsim", "cevre", "ebysyardim"]
+                "saglikkultur", "hukukmus", "dsim", "cevre", "ebysyardim",
+                "bkb", "lisansustu", "uzem", "erasmus", "diplomaeki", "kurumsaliletisim", "tmyo"]
+    # Koordinatörlüklerin web adresleri bu sayfada listelenir; yeni açılanlar da buradan bulunur
+    KOORDINATORLUKLER = "https://www.gop.edu.tr/koordinatorluk.aspx?d=tr-TR&mk=30489&m=koordinatorlukler"
+    _BIRIM_DISI = {"www", "ebys", "obs", "pbs", "mail", "webmail", "posta", "ue", "kalite", "bidb"}
     LISTE_ANAHTARLARI = ["form", "mevzuat", "yönerge", "yonerge", "iç kontrol", "ic kontrol",
                          "usul", "esas", "prosedür", "iş akış", "görev tanım"]
 
     def birim_ana_sayfasi(self, birim: str) -> str:
         return f"https://{birim}.gop.edu.tr/"
+
+    def koordinatorluk_birimleri(self, html: bytes | str) -> list[str]:
+        """Koordinatörlükler sayfasında adresi verilen, listede olmayan birim alan adları (giriş isteyen sistemler hariç)."""
+        metin = html.decode("utf-8", "replace") if isinstance(html, bytes) else html
+        bulunan = re.findall(r"https?://([a-z0-9-]+)\.gop\.edu\.tr", metin.lower())
+        return [b for b in dict.fromkeys(bulunan) if b not in self._BIRIM_DISI and b not in self.BIRIMLER][:30]
 
     def kalite_belgeleri(self, html: bytes | str) -> list[Baglanti]:
         return [b for b in baglantilari_cikar(html, self.KALITE, sadece_dosya=True)]

@@ -62,3 +62,10 @@ def test_kurum_yonetmeligi_ve_genelge_dogrulamasi():
     assert "/yonetmelik/7.5.9815.pdf" in Mevzuat().metin_adaylari("9815", 7)[0]
     for no, ad, tur, tertip in CEKIRDEK_YONETMELIKLER:
         assert Mevzuat().metin_adaylari(no, tur, tertip) and (no == "2646" or no in MEVZUAT_ADI), ad
+
+
+def test_koordinatorluk_adresleri_sayfadan_bulunur():
+    from akil_hocasi.crawler.kaynaklar import Togu
+    html = ("Web Adresi:http://bkb.gop.edu.tr <a href='http://farabi.gop.edu.tr/'>x</a> https://ebys.gop.edu.tr "
+            "http://farabi.gop.edu.tr https://baska.edu.tr https://www.gop.edu.tr")
+    assert Togu().koordinatorluk_birimleri(html.encode()) == ["farabi"]
