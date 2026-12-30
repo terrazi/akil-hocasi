@@ -374,7 +374,7 @@ def _karar_dene(arg) -> None:
             from bs4 import BeautifulSoup
             r = ind.getir(f"https://www.sayistay.gov.tr/{aralik}/")
             m = " | ".join(x.strip() for x in BeautifulSoup(r.icerik or b"", "lxml").get_text("\n").splitlines() if x.strip())
-            i = m.find("Karar Detay")
+            i = m.rfind("Karar Detay")
             print(f"\nHAM {aralik}: {m[max(0, i - 50):i + 1200]}")
             continue
         bas, _, son = aralik.partition("-")
