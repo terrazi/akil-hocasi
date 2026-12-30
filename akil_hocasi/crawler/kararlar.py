@@ -99,3 +99,33 @@ def topla(indirici, kurul: str, numaralar, ilerleme=lambda m: None, durdur=lambd
         else:
             kararlar.append(k)
     return kararlar, sayac
+
+
+def liste_sayfasi(indirici, kurul: str, bas: int = 0, adet: int = 50, idare: str = "Yüksek Öğretim Kurumları") -> dict:
+    """Sitenin kendi arama formu (herkese açık): kurum türüne göre süzülmüş karar listesi, en yenisi başta."""
+    from bs4 import BeautifulSoup
+    sayfa = SAYFALAR[kurul]
+    adres = f"{TABAN}/{sayfa}"
+    ilk = indirici.getir(adres)                          # robots.txt ve bekleme denetimi burada
+    if not ilk.basarili:
+        raise OSError(f"{adres}: {getattr(ilk, 'hata', '')}")
+    form = BeautifulSoup(ilk.icerik, "lxml").find("form", id=f"frm{sayfa}Ara")
+    veri = {}
+    for e in form.find_all(["input", "select"]) if form else []:
+        if e.get("name"):
+            secili = e.find("option", selected=True) or e.find("option") if e.name == "select" else None
+            veri[e["name"]] = (secili.get("value", secili.get_text(strip=True)) if secili is not None
+                               else e.get("value", "") if e.name == "input" else "")
+    veri[f"{sayfa}Ara.KAMUIDARESITURU"] = idare
+    sutunlar = {"dk": ["YARGILAMADAIRESI", "KARARTRH", "KARARNO", "YARGILAMADAIRESI", "WEBKARARMETNI", ""],
+                "tkk": ["TEMYIZTUTANAKTARIHI", "TEMYIZTUTANAKTARIHI", "ILAMDAIRESI", "TEMYIZKARAR", ""]}[kurul]
+    veri |= {"draw": "1", "start": str(bas), "length": str(adet), "order[0][column]": "1", "order[0][dir]": "desc",
+             "search[value]": "", "search[regex]": "false"}
+    for i, ad in enumerate(sutunlar):
+        veri |= {f"columns[{i}][data]": ad, f"columns[{i}][name]": "", f"columns[{i}][searchable]": "true",
+                 f"columns[{i}][orderable]": "true" if i == 1 else "false", f"columns[{i}][search][value]": "",
+                 f"columns[{i}][search][regex]": "false"}
+    r = indirici.oturum.post(f"{adres}/DataTablesList", data=veri, timeout=60,
+                             headers={"X-Requested-With": "XMLHttpRequest", "Referer": adres})
+    r.raise_for_status()
+    return r.json()

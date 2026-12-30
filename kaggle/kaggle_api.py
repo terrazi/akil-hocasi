@@ -363,16 +363,19 @@ def _karar_dene(arg) -> None:
     ind = Indirici(istek_arasi_sn=2.0)
     for parca in arg.karar.split(","):
         kurul, _, aralik = parca.partition(":")
-        if kurul == "sayfa":                       # liste sayfasının süzgeç formunu göster (toplayıcıyı yazarken)
-            import re as _re
-            r = ind.getir(f"https://www.sayistay.gov.tr/{aralik}")
-            h = (r.icerik or b"").decode("utf-8", "replace")
-            print(f"\nSAYFA {aralik}: {r.basarili} {len(h)}")
-            for m in _re.findall(r"<form.*?</form>", h, _re.S)[:4]:
-                print("FORM", _re.sub(r"\s+", " ", m)[:3500])
-            for m in _re.findall(r"<script(?![^>]*src)[^>]*>(.*?)</script>", h, _re.S):
-                if _re.search(r"ajax|DataTable|Kararlar", m):
-                    print("BETİK", _re.sub(r"\s+", " ", m)[:3500])
+        if kurul in ("liste-dk", "liste-tkk"):     # arama formu: kaç yükseköğretim kararı var, satırda ne geliyor
+            from akil_hocasi.crawler.kararlar import liste_sayfasi
+            v = liste_sayfasi(ind, kurul[6:], 0, int(aralik or 5))
+            print(f"\nLİSTE {kurul}: { {a: b for a, b in v.items() if a != 'data'} }")
+            for x in v.get("data", [])[:3]:
+                print("  SATIR", {a: (len(str(b)), str(b)[:120]) for a, b in x.items()})
+            continue
+        if kurul == "ham":                         # bir sayfanın metni (etiketleri görmek için)
+            from bs4 import BeautifulSoup
+            r = ind.getir(f"https://www.sayistay.gov.tr/{aralik}/")
+            m = " | ".join(x.strip() for x in BeautifulSoup(r.icerik or b"", "lxml").get_text("\n").splitlines() if x.strip())
+            i = m.find("Karar Detay")
+            print(f"\nHAM {aralik}: {m[max(0, i - 50):i + 1200]}")
             continue
         bas, _, son = aralik.partition("-")
         kararlar, sayac = topla(ind, kurul, range(int(bas), int(son or bas) + 1), print)
