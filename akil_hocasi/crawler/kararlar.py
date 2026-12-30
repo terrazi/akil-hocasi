@@ -11,10 +11,11 @@ from dataclasses import dataclass, field
 
 from ..core.turkce import katla
 
-TABAN = "https://kararlar.sayistay.gov.tr"
+TABAN = "https://www.sayistay.gov.tr"          # 2026 sitesi; eski kararlar.sayistay.gov.tr/?krr= adresleri kapandı
+SAYFALAR = {"tkk": "KararlarTemyiz", "dk": "KararlarDaire"}
 KURULLAR = {"tkk": "Sayıştay Temyiz Kurulu", "dk": "Sayıştay Dairesi"}
 _ETIKETLER = ("Kamu İdaresi Türü", "Yılı", "Dairesi", "Dosya No", "Tutanak No", "Tutanak Tarihi", "Karar No", "İlam No",
-              "Karar Tarihi", "Kararın Konusu")
+              "Karar Tarihi", "Kararın Konusu", "Madde No", "Hesap Yılı", "Konu")
 _KANUN = re.compile(r"(?<!\d)(\d{3,4}) sayılı[^.;]{0,90}?(?:Kanun\w*|KHK)[^.;]{0,40}?(?<!\d)(\d{1,3})\s*['’(]?\s*"
                     r"(?:n?[iıuü]nc[iıuü]|[iıuü]nc[iıuü]|nc[iıuü]|c[iıuü]|inci|\.)\s*madde", re.IGNORECASE)
 
@@ -39,7 +40,7 @@ class Karar:
 
 
 def karar_adresi(kurul: str, no: int) -> str:
-    return f"{TABAN}/{kurul}/?krr={no}"
+    return f"{TABAN}/{SAYFALAR[kurul]}/Detay/{no}/"
 
 
 def karar_ayristir(html: bytes | str, url: str) -> Karar | None:
@@ -52,18 +53,20 @@ def karar_ayristir(html: bytes | str, url: str) -> Karar | None:
     bilgiler, son = {}, 0
     for i, s in enumerate(satirlar):
         for e in _ETIKETLER:
-            if e not in bilgiler and katla(s).startswith(katla(e)):
+            if e not in bilgiler and re.match(re.escape(katla(e)) + r"\s*(:|$)", katla(s)):
                 deger = s[len(e):].strip(" :") or (satirlar[i + 1] if i + 1 < len(satirlar) else "")
                 if deger:
                     bilgiler[e], son = deger[:160], max(son, i + (0 if s[len(e):].strip(" :") else 1))
     if "Kamu İdaresi Türü" not in bilgiler:
         return None
     govde = [s for s in satirlar[son + 1:] if not re.match(r"(kararı yazdır|ilgili daire kararı)", s, re.IGNORECASE)]
+    if govde and katla(govde[0]) == "karar":
+        govde = govde[1:]
     metin = "\n".join(govde)
     if len(metin) < 300:
         return None
-    m = re.search(r"/(tkk|dk)/\?krr=(\d+)", url)
-    kurul, no = (m.group(1), m.group(2)) if m else ("", "")
+    m = re.search(r"/(KararlarTemyiz|KararlarDaire)/Detay/(\d+)", url)
+    kurul, no = (next(k for k, v in SAYFALAR.items() if v == m.group(1)), m.group(2)) if m else ("", "")
     dayanak = list(dict.fromkeys(f"{a}/{b}" for a, b in _KANUN.findall(metin)))[:12]
     konu = re.sub(r"^konu\s*:?\s*", "", govde[0], flags=re.IGNORECASE)[:400]
     return Karar(f"SAY:{kurul.upper()}:{bilgiler.get('Tutanak No') or bilgiler.get('Karar No') or no}:{no}",

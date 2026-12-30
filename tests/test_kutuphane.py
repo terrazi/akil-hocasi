@@ -118,10 +118,15 @@ def test_sayistay_karari_ayristirilir():
     from akil_hocasi.crawler.kararlar import karar_adresi, karar_ayristir, topla
     html = ("<html><body><nav>Menü</nav><ul><li><b>Kamu İdaresi Türü</b>: Yüksek Öğretim Kurumları</li><li><b>Yılı</b>: 2019</li>"
             "<li><b>Tutanak No</b>: 41818</li><li><b>Tutanak Tarihi</b>: 26.4.2016</li><li><b>Kararın Konusu</b>: Personel Mevzuatı</li>"
-            "</ul><p>Konu: Ek ders ücreti ödenmesi hk.</p><p>2914 sayılı Yükseköğretim Personel Kanununun 11 inci maddesinde "
+            "</ul><p>Ek ders ücreti ödenmesi hk.</p><p>2914 sayılı Yükseköğretim Personel Kanununun 11 inci maddesinde "
             + "ek ders ücreti düzenlenmiştir. " * 15 + "</p></body></html>")
     k = karar_ayristir(html, karar_adresi("tkk", 7))
     assert k.yuksekogretim and k.tarih == "26.4.2016" and k.dayanaklar == ["2914/11"] and k.konu.startswith("Ek ders")
+    yeni = ("<h2>Daire Karar Detayı</h2><b>Daire</b><p>6</p><b>Karar Tarihi</b><p>22.05.2025</p><b>Karar No</b><p>981</p>"
+            "<b>Kamu İdaresi Türü</b><p>Yüksek Öğretim Kurumları</p><b>Konu</b><p>Personel Mevzuatı ile İlgili Kararlar</p>"
+            "<b>KARAR</b><p>Geliştirme ödeneği</p><p>" + "2914 sayılı Kanunun 14’üncü maddesi uygulanır. " * 12 + "</p>")
+    y = karar_ayristir(yeni, karar_adresi("dk", 40144))
+    assert y.yuksekogretim and y.tarih == "22.05.2025" and y.konu == "Geliştirme ödeneği" and y.dayanaklar == ["2914/14"]
     assert karar_ayristir("<p>Kayıt bulunamadı</p>", karar_adresi("tkk", 8)) is None
 
     class Kapali:
