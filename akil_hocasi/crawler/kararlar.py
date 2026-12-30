@@ -14,7 +14,7 @@ from ..core.turkce import katla
 TABAN = "https://www.sayistay.gov.tr"          # 2026 sitesi; eski kararlar.sayistay.gov.tr/?krr= adresleri kapandı
 SAYFALAR = {"tkk": "KararlarTemyiz", "dk": "KararlarDaire"}
 KURULLAR = {"tkk": "Sayıştay Temyiz Kurulu", "dk": "Sayıştay Dairesi"}
-_ETIKETLER = ("Kamu İdaresi Türü", "Yılı", "Dairesi", "Dosya No", "Tutanak No", "Tutanak Tarihi", "Karar No", "İlam No",
+_ETIKETLER = ("Kamu İdaresi Türü", "Kamu İdaresi", "Yılı", "Dairesi", "Dosya No", "Tutanak No", "Tutanak Tarihi", "Karar No", "İlam No",
               "Karar Tarihi", "Kararın Konusu", "Madde No", "Hesap Yılı", "Konu")
 _KANUN = re.compile(r"(?<!\d)(\d{3,4}) sayılı[^.;]{0,90}?(?:Kanun\w*|KHK)[^.;]{0,40}?(?<!\d)(\d{1,3})\s*['’(]?\s*"
                     r"(?:n?[iıuü]nc[iıuü]|[iıuü]nc[iıuü]|nc[iıuü]|c[iıuü]|inci|\.)\s*madde", re.IGNORECASE)
@@ -47,16 +47,26 @@ def karar_ayristir(html: bytes | str, url: str) -> Karar | None:
     """Karar sayfasını ayırır; etiketleri olmayan sayfa (boş numara, hata sayfası) None döner."""
     from bs4 import BeautifulSoup
     corba = BeautifulSoup(html, "lxml")
+    son_baslik = [e for e in corba.find_all(string=re.compile("Karar Detayı")) if e.parent.name != "title"]
     for e in corba(["script", "style", "nav", "header", "footer", "form"]):
         e.decompose()
     satirlar = [s for s in (re.sub(r"\s+", " ", x).strip(" •:") for x in corba.get_text("\n").splitlines()) if s]
+    if son_baslik:                                    # menü ve kırıntı yolu atlanır
+        i = max((n for n, s in enumerate(satirlar) if "Karar Detayı" in s), default=-1)
+        satirlar = satirlar[i + 1:]
+    if any(katla(s) == "karar" for s in satirlar):      # etiketler yalnız "KARAR" başlığına kadar aranır
+        sinir = next(n for n, s in enumerate(satirlar) if katla(s) == "karar")
+    else:
+        sinir = len(satirlar)
     bilgiler, son = {}, 0
-    for i, s in enumerate(satirlar):
+    for i, s in enumerate(satirlar[:sinir]):
         for e in _ETIKETLER:
             if e not in bilgiler and re.match(re.escape(katla(e)) + r"\s*(:|$)", katla(s)):
                 deger = s[len(e):].strip(" :") or (satirlar[i + 1] if i + 1 < len(satirlar) else "")
                 if deger:
                     bilgiler[e], son = deger[:160], max(son, i + (0 if s[len(e):].strip(" :") else 1))
+    if "Kamu İdaresi" in bilgiler:                    # Temyiz sayfası etiketi
+        bilgiler.setdefault("Kamu İdaresi Türü", bilgiler.pop("Kamu İdaresi"))
     if "Kamu İdaresi Türü" not in bilgiler:
         return None
     govde = [s for s in satirlar[son + 1:] if not re.match(r"(kararı yazdır|ilgili daire kararı)", s, re.IGNORECASE)]

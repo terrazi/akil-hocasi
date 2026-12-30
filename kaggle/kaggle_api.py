@@ -24,6 +24,7 @@ import re
 import shutil
 import subprocess
 import sys
+import time
 from pathlib import Path
 
 KOK = Path(__file__).resolve().parent
@@ -355,6 +356,35 @@ def _togu_derle(arg) -> list[dict]:
     return belgeler
 
 
+def _kararlari_topla(arg, eldeki: list[dict]) -> list[dict]:
+    """Sayıştay'ın yükseköğretim kararları: önce Temyiz Kurulu, sonra Daireler; en yeniden eskiye. Elde olanlar yeniden
+    istenmez; süre yetmezse kalanı sonraki çalıştırma alır."""
+    from akil_hocasi.crawler.indirici import Indirici
+    from akil_hocasi.crawler.kararlar import SAYFALAR, liste_sayfasi, topla
+    bitis = time.monotonic() + arg.karar_dk * 60
+    ind = Indirici(istek_arasi_sn=1.2)
+    var = {b["url"] for b in eldeki}
+    kayitlar = list(eldeki)
+    for kurul in ("tkk", "dk"):
+        kimlikler, bas = [], 0
+        while time.monotonic() < bitis:
+            v = liste_sayfasi(ind, kurul, bas, 100)
+            kimlikler += [int(x["Id"]) for x in v.get("data", [])]
+            bas += 100
+            if not v.get("data") or bas >= int(v.get("recordsFiltered", 0)):
+                break
+        kalan = [n for n in dict.fromkeys(kimlikler)
+                 if f"https://www.sayistay.gov.tr/{SAYFALAR[kurul]}/Detay/{n}/" not in var]
+        print(f"{kurul}: listede {len(kimlikler)}, alınacak {len(kalan)}", flush=True)
+        yeni, sayac = topla(ind, kurul, kalan, print, lambda: time.monotonic() > bitis)
+        print(f"{kurul}: {len(yeni)} karar alındı; {sayac}", flush=True)
+        for k in yeni[:: max(1, len(yeni) // 6)][:6]:
+            print(f"  · {k.kimlik} | {k.tarih} | {k.konu[:150]} | {','.join(k.dayanaklar)} | {len(k.metin)}")
+        kayitlar += [{"kimlik": k.kimlik, "kurul": k.kurul, "url": k.url, "konu": k.konu, "metin": k.metin,
+                      "tarih": k.tarih, "bilgiler": k.bilgiler, "dayanaklar": k.dayanaklar} for k in yeni]
+    return kayitlar
+
+
 def _karar_dene(arg) -> None:
     """Sayıştay karar sayfalarını dener: --karar tkk:23335-23350,dk:25735-25745"""
     sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
@@ -408,15 +438,25 @@ def kilavuz_dene(arg) -> None:
 def kilavuz_topla(arg) -> None:
     """Kılavuzları toplar ve özel 'akilhocasi-kilavuzlar' veri setine koyar: veri turunda sistem kullanımı soruları
     ve kılavuz kaynaklı eğitim örnekleri buradan üretilir."""
-    if arg.togu:                               # kılavuzlar veri setindeki gibi kalır, yalnız TOGÜ belgeleri yenilenir
+    eski_kararlar, togu = [], None
+    if arg.togu or arg.karar_dk:               # kılavuzlar veri setindeki gibi kalır, yalnız TOGÜ belgeleri yenilenir
         eski = Path("kaggle_cikti") / "kilavuz_eski"
         kaggle("datasets", "download", kilavuz_veri_seti(), "-p", str(eski), "--unzip", yakala=True)
         belgeler = [json.loads(s) for s in (eski / "kilavuzlar.jsonl").read_text("utf-8").splitlines() if s.strip()]
         print(f"Veri setindeki kılavuz: {len(belgeler)}")
+        oku = lambda ad: [json.loads(s) for s in (eski / ad).read_text("utf-8").splitlines() if s.strip()] \
+            if (eski / ad).is_file() else []  # noqa: E731
+        eski_kararlar = oku("kararlar.jsonl")
+        if arg.karar_dk:
+            togu = oku("togu.jsonl")           # TOGÜ belgeleri olduğu gibi kalır
+            if len(togu) < 500:
+                sys.exit("Veri setindeki TOGÜ belgeleri okunamadı; üzerine yazılmadı")
     else:
         belgeler = _kilavuzlari_derle(arg)
     sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-    togu = _genelge_oku() + _togu_derle(arg)
+    if togu is None:
+        togu = _genelge_oku() + _togu_derle(arg)
+    kararlar = _kararlari_topla(arg, eski_kararlar) if arg.karar_dk else eski_kararlar
     klasor = Path("kaggle_gonder") / "kilavuzlar_ds"
     shutil.rmtree(klasor, ignore_errors=True)
     klasor.mkdir(parents=True)
@@ -425,6 +465,9 @@ def kilavuz_topla(arg) -> None:
     (klasor / "dataset-metadata.json").write_text(json.dumps(
         {"title": "akilhocasi-kilavuzlar", "id": kilavuz_veri_seti(), "licenses": [{"name": "other"}]}), "utf-8")
     (klasor / "togu.jsonl").write_text("".join(json.dumps(b, ensure_ascii=False) + "\n" for b in togu), "utf-8")
+    if kararlar:
+        (klasor / "kararlar.jsonl").write_text("".join(json.dumps(b, ensure_ascii=False) + "\n" for b in kararlar), "utf-8")
+    print(f"Yüklenecek: {len(belgeler)} kılavuz, {len(togu)} TOGÜ belgesi, {len(kararlar)} karar")
     if not belgeler:
         print("Kılavuz bulunamadı; veri seti güncellenmedi")
         return
@@ -738,6 +781,7 @@ def main() -> None:
     p.add_argument("--tarama-dk", type=float, default=40)
     p.add_argument("--togu", action="store_true", help="kilavuz_dene/kilavuz_topla: yalnız TOGÜ belgeleri")
     p.add_argument("--karar", default="", help="kilavuz_dene: Sayıştay kararları (tkk:23340-23348)")
+    p.add_argument("--karar-dk", type=float, default=0, help="kilavuz_topla: Sayıştay kararlarını bu kadar dakika topla")
     p.add_argument("--togu-dk", type=float, default=75)
     p.add_argument("--ogrenci", default="4B")
     p.add_argument("--epoch", type=float, default=2)

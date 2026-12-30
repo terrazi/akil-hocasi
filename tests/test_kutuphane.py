@@ -127,6 +127,13 @@ def test_sayistay_karari_ayristirilir():
             "<b>KARAR</b><p>Geliştirme ödeneği</p><p>" + "2914 sayılı Kanunun 14’üncü maddesi uygulanır. " * 12 + "</p>")
     y = karar_ayristir(yeni, karar_adresi("dk", 40144))
     assert y.yuksekogretim and y.tarih == "22.05.2025" and y.konu == "Geliştirme ödeneği" and y.dayanaklar == ["2914/14"]
+    temyiz = ("<title>Temyiz Karar Detayı</title><ul><li>Daire Kararları</li></ul><ol><li>Temyiz Karar Detayı</li></ol><a>Daire Kararı</a>"
+              "<b>Kamu İdaresi</b><p>Yüksek Öğretim Kurumları</p><b>Yılı</b><p>2016</p><b>Tutanak No</b><p>49728</p>"
+              "<b>Tutanak Tarihi</b><p>16.06.2021</p><b>Konu</b><p>Personel Mevzuatı ile İlgili Kararlar</p><b>KARAR</b>"
+              "<p>Konu: Geliştirme ödeneği ödenmesi:</p><p>" + "Yılı içinde ödenen tutar hakkında karar verildi. " * 12 + "</p>")
+    t = karar_ayristir(temyiz, karar_adresi("tkk", 23347))
+    assert t.yuksekogretim and t.kimlik == "SAY:TKK:49728:23347" and t.konu.startswith("Geliştirme ödeneği")
+    assert t.tarih == "16.06.2021"
     assert karar_ayristir("<p>Kayıt bulunamadı</p>", karar_adresi("tkk", 8)) is None
 
     class Kapali:
