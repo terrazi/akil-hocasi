@@ -117,6 +117,8 @@ CEKIRDEK_KANUNLAR: list[tuple[str, str]] = [
     ("4857", "İş Kanunu"),                             # 4/D sürekli işçiler
     ("3628", "Mal Bildiriminde Bulunulması, Rüşvet ve Yolsuzluklarla Mücadele Kanunu"),
     ("5682", "Pasaport Kanunu"),
+    ("193", "Gelir Vergisi Kanunu"),
+    ("3843", "Yükseköğretim Kurumlarında İkili Öğretim Yapılması Hakkında Kanun"),
     ("4691", "Teknoloji Geliştirme Bölgeleri Kanunu"),
 ]
 
@@ -146,6 +148,7 @@ CEKIRDEK_YONETMELIKLER: list[tuple[str, str, int, int]] = [
     ("21510", "Lisansüstü Eğitim ve Öğretim Yönetmeliği", 7, 5),
     ("13948", "Yükseköğretim Kurumlarında Önlisans ve Lisans Düzeyindeki Programlar Arasında Geçiş, Çift Anadal, Yan "
               "Dal ile Kurumlar Arası Kredi Transferi Yapılması Esaslarına İlişkin Yönetmelik", 7, 5),
+    ("375", "375 sayılı Kanun Hükmünde Kararname (ek ödeme, yabancı dil ve makam tazminatı)", 4, 5),
     ("20247", "Tasarruf Tedbirleri Genelgesi (Cumhurbaşkanlığı, 2024/7)", GENELGE, 5),
 ]
 # İndirilen metnin başında aranan ad (numara metinde her zaman geçmez: kurum yönetmeliği, 2011/2226 gibi)
@@ -157,6 +160,7 @@ MEVZUAT_ADI = {"9014": "tasinir mal yonetmeligi", "9600": "on odeme usul ve esas
                "12918": "hizmet alimi ihaleleri uygulama yonetmeligi", "23065": "bilimsel arastirma projeleri",
                "19573": "gorevde yukselme ve unvan degisikligi yonetmeligi",
                "21510": "lisansustu egitim ve ogretim yonetmeligi", "13948": "programlar arasinda gecis",
+               "375": "kanun hukmunde kararname",
                "20247": "tasarruf tedbirleri"}
 GENELGE_GUNU = {"20247": "20240517"}      # Resmî Gazete günü; dosya sıra numarası denenerek bulunur
 _TUR_ADI = {7: "KurumVeKurulusYonetmeligi", 9: "Teblig", 21: "CumhurbaskanligiYonetmelikleri"}
