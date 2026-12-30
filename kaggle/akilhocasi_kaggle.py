@@ -1094,6 +1094,11 @@ def tarama_testi(arg) -> None:
             k.kapat()
     for x in kullanici_sorulari():                 # hangi kaynaklar bulunuyor? (eksik mevzuat böyle görülür)
         c = hat.cevapla(x["soru"], "derin", kayit=False, yalniz_tarama=True)
+        if x.get("sistem"):                        # ekran sorusu: doğru sistemin kılavuzu modele sunuldu mu?
+            var = any(d.startswith(f"KLV:{x['sistem']}:") for d in c.tarama.get("sunulan", []))
+            bildir(f"PERSONEL {x['id']} sistem={x['sistem']} kılavuz={'var' if var else 'YOK'} "
+                   f"kaynak={','.join(c.tarama.get('sunulan', []))[:170]} | {x['soru'][:80]}")
+            continue
         bildir(f"PERSONEL {x['id']} beklenen={','.join(x['beklenen_dayanak']) or '?'} "
                f"sıra={_sira(c.tarama.get('sunulan', []), x['beklenen_dayanak'])} "
                f"kaynak={','.join(c.tarama.get('sunulan', []))[:170]} | {x['soru'][:80]}")

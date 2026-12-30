@@ -485,3 +485,16 @@ def test_tirnakli_menu_adi_ve_baska_sistemin_kilavuzu(kutuphane, tmp_path):
     assert [p.belge_kimlik + "/" + p.madde_no for p in r.baslik_eslesenleri(
         "“Tanımlar” işlemi için MYS içinde hangi menüden başlamalıyım?", "MYS")] == ["KLV:MYS:m1/2"]
     assert r.baslik_eslesenleri("MYS tanımlar ekranı nerede?", "MYS") == []      # tırnaksız tek sözcük eşleşmez
+
+
+def test_personelin_ekran_sorularinda_sistem_taninir():
+    """Soruda kısaltmasıyla anılan sistem (MYS, UİS...) tanınır; ilk anılan sistem esastır."""
+    import json
+    from pathlib import Path
+    sorular = [x for x in json.loads((Path(__file__).parents[1] / "kaggle" / "kullanici_sorulari.json")
+                                     .read_text("utf-8")) if x.get("sistem")]
+    dogru = sum(getattr(kullanim_sorusu_mu(x["soru"])[0], "kimlik", "") == x["sistem"] for x in sorular)
+    assert len(sorular) > 60 and dogru >= len(sorular) - 2
+    assert kullanim_sorusu_mu("MYS'de ödenek blokesi nasıl kaldırılır?")[0].kimlik == "MYS"
+    assert kullanim_sorusu_mu("TKYS'de MYS'den çekilen fatura nasıl düzeltilir?")[0].kimlik == "TKYS"
+    assert kullanim_sorusu_mu("UİS'te not girişi nasıl açılır?")[0].kimlik == "TOGU"

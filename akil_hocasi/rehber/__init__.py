@@ -13,7 +13,7 @@ import re
 from ..core.turkce import katla
 from .ekran import EkranAnalizi, ekrani_coz
 from .kilavuz import KILAVUZ_TURLERI, KilavuzBelgesi, ayristir, kilavuz_etiketi, sayfa_goruntusu
-from .sistemler import SISTEMLER, Sistem, sistem, sistem_bul
+from .sistemler import SISTEMLER, Sistem, sistem, sistem_bul, soruda_anilan
 
 __all__ = ["SISTEMLER", "Sistem", "SistemRehberi", "EkranAnalizi", "KilavuzBelgesi", "KILAVUZ_TURLERI", "ayristir",
            "kilavuz_sorulari", "kilavuz_kaydi_yukle",
@@ -24,6 +24,11 @@ _KULLANIM = re.compile(
     r"buton|t[ıi]kla|giri[şs]\s+yap|[şs]ifre|hata\s+al|hata\s+veriyor|uyar[ıi]|imzala(?:yam|nm)|kaydedemi|"
     r"g[öo]nderemi|g[öo]r[üu]nm[üu]yor|a[çc][ıi]lm[ıi]yor|yetki|rol\s+tan[ıi]m|y[üu]kle(?:yemi)?|"
     r"onaya\s+g[öo]nder|adım|ad[ıi]m)", re.IGNORECASE)
+
+# Yalnız sistem belliyken kullanım sorusu sayılan kalıplar ("TKYS'den hangi belge türüyle kesilir?")
+_KULLANIM_SISTEMLI = re.compile(
+    r"hangi\s+(?:\w+\s+){0,3}(?:kod|belge\s+t[üu]r|rapor|mod[üu]l|tertip|ayar|kalem)|e[şs]le[şs]tiril|d[üu]zeltil|"
+    r"gideril|girilebilir|a[çc][ıi]lamaz|onaylanm", re.IGNORECASE)
 
 _GOREV_BASLIGI = re.compile(
     r"(?<![a-zçğıöşüA-ZÇĞİÖŞÜ])(olu[şs]tur|giri[şs]i|ekle|yaz|g[öo]nder|imzala|onay|sorgula|listele|d[üu]zenle|"
@@ -56,9 +61,12 @@ def dolu_bolum(p) -> bool:
 
 def kullanim_sorusu_mu(soru: str) -> tuple[Sistem | None, bool]:
     """Soru bir sistemin kullanımıyla mı ilgili? (sistem, kullanım kalıbı var mı)."""
-    bulunan = sistem_bul(soru, en_az_puan=1.75)
-    s = bulunan[0][0] if bulunan else None
-    return s, bool(_KULLANIM.search(soru or ""))
+    s = soruda_anilan(soru)
+    if s is None:
+        bulunan = sistem_bul(soru, en_az_puan=1.75)
+        s = bulunan[0][0] if bulunan else None
+    kalip = _KULLANIM.search(soru or "") or (s is not None and _KULLANIM_SISTEMLI.search(soru or ""))
+    return s, bool(kalip)
 
 
 def _terimler(soru: str, s: Sistem | None) -> list[str]:

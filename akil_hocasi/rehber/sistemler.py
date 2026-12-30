@@ -260,6 +260,27 @@ def sistem(kimlik: str) -> Sistem | None:
     return _SOZLUK.get((kimlik or "").upper())
 
 
+# Personelin soruda kullandığı kısa adlar. Kılavuz sınıflandırmasında (sistem_bul) kullanılmaz: taşınır kılavuzu da
+# "MYS" der. Soruda ise ilk anılan sistem, işin yapıldığı sistemdir ("TKYS'de MYS'den çekilen faturada…").
+SORU_ADLARI: tuple[tuple[str, str], ...] = (
+    ("yok pbs", "PBS"), ("ebys", "EBYS"), ("mysv2", "MYS"), ("mys", "MYS"), ("hys", "MYS"), ("tkys", "TKYS"),
+    ("tmys", "TKYS"), ("kbs", "KBS"), ("hitap", "HITAP"), ("yoksis", "YOKSIS"), ("ekap", "EKAP"),
+    ("kariyer kapisi", "KARIYER"), ("osym", "OSYM"), ("detsis", "DETSIS"), ("uis", "TOGU"),
+    ("universite bilgi sistemi", "TOGU"), ("obs", "TOGU"), ("muhsgk", "SGK"), ("sgk isveren", "SGK"),
+    ("vizite", "SGK"), ("calisamazlik bildirimi", "SGK"),
+)
+
+
+def soruda_anilan(soru: str) -> Sistem | None:
+    """Soruda adı açıkça geçen ilk sistem; ad geçmiyorsa None."""
+    import re
+
+    k = katla(soru or "")
+    yerler = [(m.start(), kimlik) for ad, kimlik in SORU_ADLARI
+              if (m := re.search(rf"(?<![a-z0-9]){re.escape(ad)}(?![a-z0-9])", k))]
+    return _SOZLUK[min(yerler)[1]] if yerler else None
+
+
 def sistem_bul(metin: str, en_az_puan: float = 2.0) -> list[tuple[Sistem, float, list[str]]]:
     """Metinde (soru, ekran görüntüsü metni) geçen sistemleri puanlar; büyükten küçüğe döndürür.
 

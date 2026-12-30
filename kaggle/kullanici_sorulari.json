@@ -1063,5 +1063,638 @@
   "beklenen_dayanak": [
    "MEV:21.5.9014"
   ]
+ },
+ {
+  "id": "sis-001",
+  "konu": "MYS (HYS - Yeni Mali Yönetim Sistemi)",
+  "soru": "MYS'de harcama talimatı oluşturulduktan sonra \"Ödenek Blokesi\" aşamasında bütçe tertibi görünmüyorsa veya yetersiz bakiye uyarısı veriyorsa ödenek aktarma talebi nasıl açılır?",
+  "beklenen_dayanak": [],
+  "sistem": "MYS"
+ },
+ {
+  "id": "sis-002",
+  "konu": "MYS (HYS - Yeni Mali Yönetim Sistemi)",
+  "soru": "e-Fatura entegrasyonu üzerinden MYS havuzuna düşmeyen veya VKN/TCKN uyuşmazlığı nedeniyle reddedilen firma faturaları ödeme emrine nasıl bağlanır?",
+  "beklenen_dayanak": [],
+  "sistem": "MYS"
+ },
+ {
+  "id": "sis-003",
+  "konu": "MYS (HYS - Yeni Mali Yönetim Sistemi)",
+  "soru": "MYS'de KDV tevkifatı ve damga vergisi kesintisi yapılırken matrah yuvarlama farkından (1 kuruşluk fark) dolayı sistem \"Borç-Alacak Eşit Değil\" hatası verirse nasıl düzeltilir?",
+  "beklenen_dayanak": [],
+  "sistem": "MYS"
+ },
+ {
+  "id": "sis-004",
+  "konu": "MYS (HYS - Yeni Mali Yönetim Sistemi)",
+  "soru": "Yurt içi geçici görev yolluğu bildiriminde MYS otomatik konaklama tutarını mevzuat üst sınırından yüksek hesaplıyorsa manuel müdahale nasıl yapılır?",
+  "beklenen_dayanak": [],
+  "sistem": "MYS"
+ },
+ {
+  "id": "sis-005",
+  "konu": "MYS (HYS - Yeni Mali Yönetim Sistemi)",
+  "soru": "Gerçekleştirme görevlisi tarafından onaylanan ödeme emri belgesinde hata fark edildiğinde, harcama yetkilisi onaylamadan veya onayladıktan sonra muhasebe biriminden iade süreci nasıl işler?",
+  "beklenen_dayanak": [],
+  "sistem": "MYS"
+ },
+ {
+  "id": "sis-006",
+  "konu": "MYS (HYS - Yeni Mali Yönetim Sistemi)",
+  "soru": "4/D sürekli işçi maaş ödemelerinde MYS üzerinden kesilen gelir vergisi ve damga vergisi muafiyet kodları hangi tertipten eşleştirilir?",
+  "beklenen_dayanak": [],
+  "sistem": "MYS"
+ },
+ {
+  "id": "sis-007",
+  "konu": "KBS (Kamu Harcama ve Muhasebe Bilişim Sistemi)",
+  "soru": "KBS maaş bilgi girişi ekranında ay ortasında naklen gelen veya ücretsiz izinden dönen personelin \"Kıst Maaş\" ve \"Fark Maaş\" hesaplama kodları hangi sırayla girilmelidir?",
+  "beklenen_dayanak": [],
+  "sistem": "KBS"
+ },
+ {
+  "id": "sis-008",
+  "konu": "KBS (Kamu Harcama ve Muhasebe Bilişim Sistemi)",
+  "soru": "Terfi veya yüksek lisans mezuniyeti nedeniyle kademe/derecesi değişen personelin KBS'de yan ödeme ve özel hizmet tazminatı puanları otomatik güncellenmezse hangi ekrandan manuel düzeltilir?",
+  "beklenen_dayanak": [],
+  "sistem": "KBS"
+ },
+ {
+  "id": "sis-009",
+  "konu": "KBS (Kamu Harcama ve Muhasebe Bilişim Sistemi)",
+  "soru": "KBS'de \"Kişi Borcu\" modülünden borç kaydı oluşturulduktan sonra personelin maaşından icra/kesinti yoluyla mahsup işlemi nasıl tanımlanır?",
+  "beklenen_dayanak": [],
+  "sistem": "KBS"
+ },
+ {
+  "id": "sis-010",
+  "konu": "KBS (Kamu Harcama ve Muhasebe Bilişim Sistemi)",
+  "soru": "Ek ders modülünde akademik personelin zorunlu ders yükü muafiyeti (idari görev nedeniyle) tanımlanmadığında sistem fazla ek ders hesaplıyorsa kesinti kodu nasıl seçilir?",
+  "beklenen_dayanak": [],
+  "sistem": "KBS"
+ },
+ {
+  "id": "sis-011",
+  "konu": "KBS (Kamu Harcama ve Muhasebe Bilişim Sistemi)",
+  "soru": "Yıl içinde vergi dilimi değişen personelin farklı modüllerden (Maaş, Ek Ders, Döner Sermaye) aldığı ödemelerin kümülatif vergi matrahı KBS'de nasıl birleştirilir?",
+  "beklenen_dayanak": [],
+  "sistem": "KBS"
+ },
+ {
+  "id": "sis-012",
+  "konu": "KBS (Kamu Harcama ve Muhasebe Bilişim Sistemi)",
+  "soru": "KBS'de 4/B sözleşmeli personelin sözleşme ücreti artışı veya aile yardımı bildirimi onaylandıktan sonra bordroda görünmüyorsa \"Maaş Hesaplama\" ekranında hangi adım eksik kalmıştır?",
+  "beklenen_dayanak": [],
+  "sistem": "KBS"
+ },
+ {
+  "id": "sis-013",
+  "konu": "TKYS (Taşınır Kayıt ve Yönetim Sistemi)",
+  "soru": "TKYS'de MYS entegrasyonu ile gelen fatura üzerinden Taşınır İşlem Fişi (TİF) kesilirken malzeme taşınır kodu (hesap planı kodu) yanlış seçilmişse muhasebe onayı sonrası düzeltme nasıl yapılır?",
+  "beklenen_dayanak": [],
+  "sistem": "TKYS"
+ },
+ {
+  "id": "sis-014",
+  "konu": "TKYS (Taşınır Kayıt ve Yönetim Sistemi)",
+  "soru": "Birimler arası taşınır devrinde devreden birim TİF çıkışını onayladığı halde devralan birimin \"Onay Bekleyen İşlemler\" ekranına düşmüyorsa sorun nereden kaynaklanır?",
+  "beklenen_dayanak": [],
+  "sistem": "TKYS"
+ },
+ {
+  "id": "sis-015",
+  "konu": "TKYS (Taşınır Kayıt ve Yönetim Sistemi)",
+  "soru": "Dayanıklı taşınırların (bilgisayar, mobilya vb.) zimmet devri yapılırken eski personelin üzerinden düşülüp yeni personele atanması sırasında \"Ortak Kullanım Alanı\" ile \"Kişi Zimmeti\" farkı nasıl yönetilir?",
+  "beklenen_dayanak": [],
+  "sistem": "TKYS"
+ },
+ {
+  "id": "sis-016",
+  "konu": "TKYS (Taşınır Kayıt ve Yönetim Sistemi)",
+  "soru": "Yıl sonu işlemlerinde TKYS \"Taşınır Yönetim Hesabı Cetveli\" ile Strateji Geliştirme (Muhasebe) biriminin mizan tutarları arasında kuruş veya tutar farkı çıkarsa hangi raporla eşleştirilir?",
+  "beklenen_dayanak": [],
+  "sistem": "TKYS"
+ },
+ {
+  "id": "sis-017",
+  "konu": "TKYS (Taşınır Kayıt ve Yönetim Sistemi)",
+  "soru": "Hurdaya ayrılan ve kayıttan düşme onayı alınan demirbaşların MKE'ye teslimi sonrası TKYS'den kesin çıkış fişi hangi belge türüyle kesilir?",
+  "beklenen_dayanak": [],
+  "sistem": "TKYS"
+ },
+ {
+  "id": "sis-018",
+  "konu": "EBYS, e-İmza, KEP ve DETSİS",
+  "soru": "EBYS'de hazırlanan bir yazının ekine konulan büyük boyutlu PDF veya Excel dosyaları e-İmza atılırken zaman aşımı veya sertifika doğrulama hatası veriyorsa nasıl çözülür?",
+  "beklenen_dayanak": [],
+  "sistem": "EBYS"
+ },
+ {
+  "id": "sis-019",
+  "konu": "EBYS, e-İmza, KEP ve DETSİS",
+  "soru": "Kurum dışı bir kamu idaresine veya bakanlığa gönderilecek yazı KEP (Kayıtlı Elektronik Posta) üzerinden iletildiğinde \"İleti Teslim Edildi\" ancak \"Okundu\" bilgisi gelmezse yasal tebligat süresi ne zaman başlar?",
+  "beklenen_dayanak": [],
+  "sistem": "KEP"
+ },
+ {
+  "id": "sis-020",
+  "konu": "EBYS, e-İmza, KEP ve DETSİS",
+  "soru": "DETSİS (Devlet Teşkilatı Merkezi Kayıt Sistemi) üzerinde yeni kurulan bir bölüm, anabilim dalı veya komisyonun birim kodu ve hiyerarşi ağacı tanımlanmadan EBYS'de yazı akışı neden açılamaz?",
+  "beklenen_dayanak": [],
+  "sistem": "DETSIS"
+ },
+ {
+  "id": "sis-021",
+  "konu": "EBYS, e-İmza, KEP ve DETSİS",
+  "soru": "EBYS'de yanlışlıkla paraflanan, imzalanan ve sayı alan bir yazının \"İptal/Geri Çekme\" işlemi karşı kuruma KEP ile düştükten sonra nasıl yapılır?",
+  "beklenen_dayanak": [],
+  "sistem": "EBYS"
+ },
+ {
+  "id": "sis-022",
+  "konu": "EBYS, e-İmza, KEP ve DETSİS",
+  "soru": "e-İmza kart okuyucu sürücüsü güncellendiğinde Java veya ArkSigner bileşeni EBYS ekranında imza atma penceresini açmıyorsa hangi ayarlar kontrol edilir?",
+  "beklenen_dayanak": [],
+  "sistem": "EBYS"
+ },
+ {
+  "id": "sis-023",
+  "konu": "EBYS, e-İmza, KEP ve DETSİS",
+  "soru": "İzinli veya raporlu olan bir birim amirinin yerine vekalet tanımlaması EBYS'de yapılmadığında bekleyen evraklar vekilin ekranına nasıl aktarılır?",
+  "beklenen_dayanak": [],
+  "sistem": "EBYS"
+ },
+ {
+  "id": "sis-024",
+  "konu": "YÖKSİS, YÖK PBS ve TOGÜ Birim Sistemleri (UİS vb.)",
+  "soru": "YÖKSİS ile TOGÜ Üniversite Bilgi Sistemi (UİS) arasındaki veri senkronizasyonunda yeni atanan öğretim elemanının unvanı veya bölümü UİS'te görünmüyorsa hangi veri tablosu güncellenmelidir?",
+  "beklenen_dayanak": [],
+  "sistem": "YOKSIS"
+ },
+ {
+  "id": "sis-025",
+  "konu": "YÖKSİS, YÖK PBS ve TOGÜ Birim Sistemleri (UİS vb.)",
+  "soru": "Akademik Teşvik başvurularında YÖKSİS üzerinden çekilen yayın veya atıf verileri eksik/hatalı geliyorsa TOGÜ başvuru sisteminde manuel düzeltme ve kanıt yükleme nasıl yapılır?",
+  "beklenen_dayanak": [],
+  "sistem": "YOKSIS"
+ },
+ {
+  "id": "sis-026",
+  "konu": "YÖKSİS, YÖK PBS ve TOGÜ Birim Sistemleri (UİS vb.)",
+  "soru": "YÖK PBS (Personel Bilgi Sistemi) üzerinde kadro normu ve izin/görevlendirme bilgileri girilirken \"Kadro Statüsü Uyuşmazlığı\" uyarısı hangi durumlarda alınır?",
+  "beklenen_dayanak": [],
+  "sistem": "PBS"
+ },
+ {
+  "id": "sis-027",
+  "konu": "YÖKSİS, YÖK PBS ve TOGÜ Birim Sistemleri (UİS vb.)",
+  "soru": "TOGÜ UİS üzerinde Üniversite Seçmeli Dersleri (USD) veya bölüm dersleri için öğretim elemanına ders yükü ve optik değerlendirme modülü yetkisi tanımlanırken dönem kilidi hatası nasıl aşılır?",
+  "beklenen_dayanak": [],
+  "sistem": "TOGU"
+ },
+ {
+  "id": "sis-028",
+  "konu": "YÖKSİS, YÖK PBS ve TOGÜ Birim Sistemleri (UİS vb.)",
+  "soru": "Üniversite kalite süreçleri (KİDR) ve YÖK 2030 Vizyonu veri girişlerinde birimlerin protokol ve faaliyet sayıları kurum içi izleme sistemine hangi formatta ve hangi yetkiyle işlenir?",
+  "beklenen_dayanak": [],
+  "sistem": ""
+ },
+ {
+  "id": "sis-029",
+  "konu": "HİTAP ve SGK İşveren Uygulamaları",
+  "soru": "HİTAP (Hizmet Takip Programı) sistemine yeni başlayan memurun öğrenim durumu, askerlik borçlanması ve önceki SSK/Bağ-Kur hizmet birleştirmesi girilirken \"İntibak Farkı\" hatası nasıl giderilir?",
+  "beklenen_dayanak": [],
+  "sistem": "HITAP"
+ },
+ {
+  "id": "sis-030",
+  "konu": "HİTAP ve SGK İşveren Uygulamaları",
+  "soru": "SGK İşe Giriş ve İşten Ayrılış Bildirgesi verilirken 4/B sözleşmeli personel ile 4/D sürekli işçi ve kısmi zamanlı öğrencilerin \"Sigortalılık Kodu\" ve \"Meslek Kodu\" seçiminde en sık yapılan hatalar nelerdir?",
+  "beklenen_dayanak": [],
+  "sistem": "SGK"
+ },
+ {
+  "id": "sis-031",
+  "konu": "HİTAP ve SGK İşveren Uygulamaları",
+  "soru": "Aylık Prim ve Hizmet Belgesi / Muhtasar ve Prim Hizmet Beyannamesi (MUHSGK) gönderilirken raporlu (istirahatli) personelin \"Eksik Gün Nedeni\" kodu (01-İstirahat) ve çalışmazlık bildirimi onaylanmazsa idari para cezası nasıl oluşur?",
+  "beklenen_dayanak": [],
+  "sistem": "SGK"
+ },
+ {
+  "id": "sis-032",
+  "konu": "HİTAP ve SGK İşveren Uygulamaları",
+  "soru": "Emeklilik yaşı yaklaşan veya emeklilik dilekçesi veren personelin HİTAP hizmet cetvelindeki \"Fiili Hizmet Süresi Zammı (Yıpranma)\" veya ücretsiz izin boşlukları nasıl kapatılır?",
+  "beklenen_dayanak": [],
+  "sistem": "HITAP"
+ },
+ {
+  "id": "sis-033",
+  "konu": "EKAP, Kariyer Kapısı ve ÖSYM Sistemleri",
+  "soru": "EKAP (Elektronik Kamu Alımları Platformu) üzerinden doğrudan temin (22/d) kaydı oluşturulurken \"İhtiyaç Raporu\" ve \"Yaklaşık Maliyet\" girişleri yapılmadan doğrudan sonuç bildirimi girilebilir mi?",
+  "beklenen_dayanak": [],
+  "sistem": "EKAP"
+ },
+ {
+  "id": "sis-034",
+  "konu": "EKAP, Kariyer Kapısı ve ÖSYM Sistemleri",
+  "soru": "İhale veya doğrudan temin sürecinde EKAP üzerinden yüklenici firmanın \"Yasaklılık Teyidi\" sorgulanırken ortaklık yapısı nedeniyle farklı TCKN/VKN sorgulaması nasıl yapılır?",
+  "beklenen_dayanak": [],
+  "sistem": "EKAP"
+ },
+ {
+  "id": "sis-035",
+  "konu": "EKAP, Kariyer Kapısı ve ÖSYM Sistemleri",
+  "soru": "Kariyer Kapısı – Kamu İşe Alım platformu üzerinden 4/B sözleşmeli personel veya akademik/idari ilan başvuruları alınırken adayların e-Devlet üzerinden otomatik çekilmeyen belgeleri (sertifika, tecrübe belgesi) komisyon ekranında nasıl değerlendirilir?",
+  "beklenen_dayanak": [],
+  "sistem": "KARIYER"
+ },
+ {
+  "id": "sis-036",
+  "konu": "EKAP, Kariyer Kapısı ve ÖSYM Sistemleri",
+  "soru": "ÖSYM Kurum İşlemleri Sistemi (KİS) üzerinden sınav görevlisi (bina yöneticisi, salon başkanı, gözetmen) tanımlamaları ve akademik/idari personel unvan güncellemeleri nasıl yapılır?",
+  "beklenen_dayanak": [],
+  "sistem": "OSYM"
+ },
+ {
+  "id": "sis-037",
+  "konu": "MYS (Yeni Mali Yönetim Sistemi / HYS)",
+  "soru": "MYS'de e-Fatura havuzundan seçilen bir faturada \"Tevkifat Kodu\" ve \"KDV Oranı\" firma tarafından hatalı kesilmişse ve iade faturası süresi geçmişse, ödeme emri belgesinde muhasebe düzeltme kaydı nasıl oluşturulur?",
+  "beklenen_dayanak": [],
+  "sistem": "MYS"
+ },
+ {
+  "id": "sis-038",
+  "konu": "MYS (Yeni Mali Yönetim Sistemi / HYS)",
+  "soru": "MYS ile TKYS arasındaki otomatik TİF (Taşınır İşlem Fişi) entegrasyonunda, fatura kalemleri birden fazla taşınır hesap koduna (örneğin hem 150 Tüketim hem 255 Demirbaş) dağılıyorsa tek fatura üzerinden parçalı TİF nasıl eşleştirilir?",
+  "beklenen_dayanak": [],
+  "sistem": "MYS"
+ },
+ {
+  "id": "sis-039",
+  "konu": "MYS (Yeni Mali Yönetim Sistemi / HYS)",
+  "soru": "Yıl sonu bütçe kapanış işlemlerinde MYS'de \"Ön Ödeme (Avans) Mahsubu\" yapılırken, avansın alındığı tertip ile harcamanın yapıldığı tertip arasında ekonomik kod farkı varsa sistemin verdiği \"Tertip Uyuşmazlığı\" hatası nasıl aşılır?",
+  "beklenen_dayanak": [],
+  "sistem": "MYS"
+ },
+ {
+  "id": "sis-040",
+  "konu": "MYS (Yeni Mali Yönetim Sistemi / HYS)",
+  "soru": "4/D sürekli işçi maaş ödemelerinde MYS üzerinden oluşan \"Muhtasar ve Prim Hizmet Beyannamesi (MUHSGK)\" XML çıktısı ile GİB (Gelir İdaresi Başkanlığı) portalındaki SGK matrahı uyuşmuyorsa hangi kesinti kalemi manuel düzeltilir?",
+  "beklenen_dayanak": [],
+  "sistem": "MYS"
+ },
+ {
+  "id": "sis-041",
+  "konu": "MYS (Yeni Mali Yönetim Sistemi / HYS)",
+  "soru": "MYS'de \"Kişi Borcu\" tahsilatı yapılırken anapara ve yasal faiz tutarları muhasebe işlem fişinde (MİF) hangi gelir bütçe kodlarına ayrı ayrı işlenmelidir?",
+  "beklenen_dayanak": [],
+  "sistem": "MYS"
+ },
+ {
+  "id": "sis-042",
+  "konu": "MYS (Yeni Mali Yönetim Sistemi / HYS)",
+  "soru": "Yurt dışı geçici görev yolluğunda MYS'ye girilen döviz cinsinden fatura tutarının TCMB efektif satış kuru ile ödeme emri onay tarihindeki kur farkı oluştuğunda aradaki fark nasıl mahsup edilir?",
+  "beklenen_dayanak": [],
+  "sistem": "MYS"
+ },
+ {
+  "id": "sis-043",
+  "konu": "KBS (Kamu Harcama ve Muhasebe Bilişim Sistemi)",
+  "soru": "KBS'de 5510 öncesi ve 5510 sonrası memur ayrımında, terfi veya unvan değişikliği sonrası \"Emekli Keseneğine Esas Aylık (EKEA)\" ile \"Kazanılmış Hak Aylığı (KHA)\" derece-kademesi farklı ilerlediğinde kesenek farkı bordrosu nasıl hesaplanır?",
+  "beklenen_dayanak": [],
+  "sistem": "KBS"
+ },
+ {
+  "id": "sis-044",
+  "konu": "KBS (Kamu Harcama ve Muhasebe Bilişim Sistemi)",
+  "soru": "Aynı ay içinde hem ücretsiz izinden dönen hem de başka bir üniversiteden naklen gelen personelin KBS'de \"Kıst Maaş\" ve \"Tam Maaş\" hesaplaması yapılırken mükerrer sigorta primi ve gelir vergisi istisnası kesintisi nasıl engellenir?",
+  "beklenen_dayanak": [],
+  "sistem": "KBS"
+ },
+ {
+  "id": "sis-045",
+  "konu": "KBS (Kamu Harcama ve Muhasebe Bilişim Sistemi)",
+  "soru": "KBS Ek Ders modülünde, idari görevi (Dekan Yrd. / MYO Müdür Yrd.) dönem ortasında başlayan veya biten öğretim elemanının haftalık zorunlu ders yükü muafiyeti gün bazlı nasıl bölünür?",
+  "beklenen_dayanak": [],
+  "sistem": "KBS"
+ },
+ {
+  "id": "sis-046",
+  "konu": "KBS (Kamu Harcama ve Muhasebe Bilişim Sistemi)",
+  "soru": "Bireysel Emeklilik Sistemi (BES) otomatik katılım kesintisi, personelin ay ortasında ücretsiz izne ayrılması nedeniyle iade edilmesi gerektiğinde KBS \"BES İade/Düzeltme\" ekranından Emeklilik Gözetim Merkezi'ne (EGM) nasıl aktarılır?",
+  "beklenen_dayanak": [],
+  "sistem": "KBS"
+ },
+ {
+  "id": "sis-047",
+  "konu": "KBS (Kamu Harcama ve Muhasebe Bilişim Sistemi)",
+  "soru": "KBS'de \"Asgari Ücret Vergi İstisnası\" uygulaması kapsamında, ay içinde hem normal maaş hem de döner sermaye/ek ders ödemesi alan personelin istisna tutarı iki bordroda birden kullanılırsa oluşan vergi ziyaı nasıl düzeltilir?",
+  "beklenen_dayanak": [],
+  "sistem": "KBS"
+ },
+ {
+  "id": "sis-048",
+  "konu": "KBS (Kamu Harcama ve Muhasebe Bilişim Sistemi)",
+  "soru": "Akademik Teşvik Ödeneği ödemelerinde, personelin yıl içinde kadro unvanı değiştiğinde (örneğin Dr. Öğr. Üyesi iken Doçent kadrosuna atandığında) KBS'deki teşvik katsayısı otomatik güncellenmezse fark bordrosu nasıl oluşturulur?",
+  "beklenen_dayanak": [],
+  "sistem": "KBS"
+ },
+ {
+  "id": "sis-049",
+  "konu": "TKYS (Taşınır Kayıt ve Yönetim Sistemi)",
+  "soru": "TKYS'de MYS'den çekilen bir faturada iskonto (indirim) tutarı fatura genel toplamına uygulanmışsa, birim fiyatlar KDV dahil olarak TKYS'ye aktarılırken oluşan kuruş yuvarlama farkı nedeniyle TİF onaylanmıyorsa nasıl düzeltilir?",
+  "beklenen_dayanak": [],
+  "sistem": "TKYS"
+ },
+ {
+  "id": "sis-050",
+  "konu": "TKYS (Taşınır Kayıt ve Yönetim Sistemi)",
+  "soru": "Üniversite içi birimler arası (örneğin Bilgi İşlem Daire Başkanlığından İlçe MYO'ya) devredilen bir bilgisayarın üzerinde yüklü olan OEM/Kurumsal yazılım lisansı taşınır kodunda ayrı bir \"260 Haklar Hesabı\" olarak mı yoksa cihazın maliyetine eklenerek mi devredilir?",
+  "beklenen_dayanak": [],
+  "sistem": "TKYS"
+ },
+ {
+  "id": "sis-051",
+  "konu": "TKYS (Taşınır Kayıt ve Yönetim Sistemi)",
+  "soru": "TKYS'de \"Yıl Sonu İşlemleri\" kapatıldıktan sonra geçmiş mali yıla ait hatalı girilmiş bir TİF (örneğin tüketim malzemesinin demirbaş olarak kaydedilmesi) tespit edilirse, Strateji Geliştirme (Muhasebe) ile birlikte \"Geçmiş Yıl Düzeltme Fişi\" nasıl kesilir?",
+  "beklenen_dayanak": [],
+  "sistem": "TKYS"
+ },
+ {
+  "id": "sis-052",
+  "konu": "TKYS (Taşınır Kayıt ve Yönetim Sistemi)",
+  "soru": "BAP (Bilimsel Araştırma Projeleri) bütçesinden alınan ve proje yürütücüsüne zimmetlenen hassas laboratuvar cihazları, proje kapandıktan sonra bölüm ortak kullanım alanına devredilirken hangi çıkış ve giriş belge türleri kullanılır?",
+  "beklenen_dayanak": [],
+  "sistem": "TKYS"
+ },
+ {
+  "id": "sis-053",
+  "konu": "TKYS (Taşınır Kayıt ve Yönetim Sistemi)",
+  "soru": "Sayım sonucunda \"Noksan\" (kayıp) olduğu tespit edilen bir demirbaş için kişi borcu açıldıktan sonra malzeme bulunursa, TKYS'de kayıttan düşme iptali ve muhasebe iade kaydı nasıl yapılır?",
+  "beklenen_dayanak": [],
+  "sistem": "TKYS"
+ },
+ {
+  "id": "sis-054",
+  "konu": "EBYS, e-İmza, KEP ve DETSİS",
+  "soru": "EBYS'de hazırlanan ve birden fazla birimin (örneğin Fakülte, Personel Daire Başkanlığı, Strateji Geliştirme) paraf ve imzasını içeren \"Çoklu Onay Akışı\"nda, ortadaki bir onay makamının izinli olması ve vekalet tanımlanmaması durumunda evrak akışı bozulmadan nasıl yönlendirilir?",
+  "beklenen_dayanak": [],
+  "sistem": "EBYS"
+ },
+ {
+  "id": "sis-055",
+  "konu": "EBYS, e-İmza, KEP ve DETSİS",
+  "soru": "Kurum dışına KEP (Kayıtlı Elektronik Posta) üzerinden gönderilen e-İmzalı bir yazının ekindeki \"EYP (Elektronik Yazışma Paketi)\" doğrulama hatası veriyorsa (özellikle farklı EBYS yazılımları kullanan bakanlıklar arasında) paket yapısı nasıl onarılır?",
+  "beklenen_dayanak": [],
+  "sistem": "EBYS"
+ },
+ {
+  "id": "sis-056",
+  "konu": "EBYS, e-İmza, KEP ve DETSİS",
+  "soru": "DETSİS (Devlet Teşkilatı Merkezi Kayıt Sistemi) üzerinde üniversite bünyesinde yeni açılan bir Araştırma Merkezi veya Meslek Yüksekokulu bölümü için Cumhurbaşkanlığı İdari İşler Başkanlığı onayı sonrası DETSİS kodu aktifleşmeden EBYS'de birim ağacı ve standart dosya planı (SDP) nasıl tanımlanır?",
+  "beklenen_dayanak": [],
+  "sistem": "DETSIS"
+ },
+ {
+  "id": "sis-057",
+  "konu": "EBYS, e-İmza, KEP ve DETSİS",
+  "soru": "e-İmza sertifikasının geçerlilik süresi dolmadan hemen önce imzalanan ancak karşı kuruma geç iletilen bir belgede \"Zaman Damgası\" doğrulaması başarısız olursa belgenin hukuki geçerliliği nasıl sağlanır?",
+  "beklenen_dayanak": [],
+  "sistem": "EIMZA"
+ },
+ {
+  "id": "sis-058",
+  "konu": "EBYS, e-İmza, KEP ve DETSİS",
+  "soru": "EBYS'de \"Gizli\" veya \"Kişiye Özel\" gizlilik derecesiyle gelen bir disiplin soruşturması dosyasının, soruşturmacıya fiziksel teslimi ile EBYS üzerindeki dijital erişim kısıtlaması (log kaydı ve yetki matrisi) nasıl senkronize edilir?",
+  "beklenen_dayanak": [],
+  "sistem": "EBYS"
+ },
+ {
+  "id": "sis-059",
+  "konu": "YÖKSİS, YÖK PBS ve TOGÜ Birim Sistemleri (UİS vb.)",
+  "soru": "YÖKSİS üzerinde öğretim elemanının \"Kadro Bilgileri\" ile \"Görevlendirme Bilgileri\" çakıştığında (örneğin 2547/35. madde ile başka üniversitede doktora yapan araştırma görevlisinin kadrosu), TOGÜ UİS sistemine ders veya sınav görevi tanımlanamıyorsa veri çekme servisi (Web Service) nasıl tetiklenir?",
+  "beklenen_dayanak": [],
+  "sistem": "YOKSIS"
+ },
+ {
+  "id": "sis-060",
+  "konu": "YÖKSİS, YÖK PBS ve TOGÜ Birim Sistemleri (UİS vb.)",
+  "soru": "TOGÜ Akademik Teşvik Başvuru Sisteminde, Web of Science (WoS) veya Scopus üzerinden otomatik çekilen bir yayının \"Q değeri (Çeyreklik Dilimi)\" veya \"Dergi Etki Faktörü\" YÖKSİS'teki veriyle uyuşmuyorsa komisyon panelinde manuel müdahale hangi kanıtla yapılır?",
+  "beklenen_dayanak": [],
+  "sistem": "YOKSIS"
+ },
+ {
+  "id": "sis-061",
+  "konu": "YÖKSİS, YÖK PBS ve TOGÜ Birim Sistemleri (UİS vb.)",
+  "soru": "YÖK PBS (Personel Bilgi Sistemi) üzerinde üniversitenin \"Norm Kadro Planlaması\" girilirken, emeklilik veya istifa nedeniyle boşalan kadronun iadesi ve yeniden ilan izni (Cumhurbaşkanlığı Strateji ve Bütçe Başkanlığı vizesi) sistemde hangi modülden eşleştirilir?",
+  "beklenen_dayanak": [],
+  "sistem": "PBS"
+ },
+ {
+  "id": "sis-062",
+  "konu": "YÖKSİS, YÖK PBS ve TOGÜ Birim Sistemleri (UİS vb.)",
+  "soru": "TOGÜ UİS (Üniversite Bilgi Sistemi) üzerinde dönem sonunda not girişleri kesinleştikten sonra maddi hata nedeniyle not düzeltme kararı (Yönetim Kurulu Kararı) alındığında, öğrencinin mezuniyet veya transkript kilidi hangi yetki seviyesinde açılır?",
+  "beklenen_dayanak": [],
+  "sistem": "TOGU"
+ },
+ {
+  "id": "sis-063",
+  "konu": "YÖKSİS, YÖK PBS ve TOGÜ Birim Sistemleri (UİS vb.)",
+  "soru": "Üniversite Seçmeli Dersleri (USD) havuzunda farklı fakülte/MYO öğrencilerinin ortak aldığı bir derste, devamsızlıktan kalan veya bütünleme sınavına girecek öğrencilerin listesi UİS ile Optik Değerlendirme Modülü arasında nasıl senkronize edilir?",
+  "beklenen_dayanak": [],
+  "sistem": "TOGU"
+ },
+ {
+  "id": "sis-064",
+  "konu": "HİTAP ve SGK İşveren Uygulamaları",
+  "soru": "HİTAP sistemine personelin \"Öğrenim Değişikliği\" (örneğin memurken üst öğrenim bitirme) ve \"Askerlik Borçlanması\" bilgileri girilirken, 5510 sayılı Kanun öncesi ve sonrası statü farkından doğan \"İntibak Derece/Kademe Uyuşmazlığı\" uyarısı nasıl çözülür?",
+  "beklenen_dayanak": [],
+  "sistem": "HITAP"
+ },
+ {
+  "id": "sis-065",
+  "konu": "HİTAP ve SGK İşveren Uygulamaları",
+  "soru": "SGK İşveren Sistemi üzerinden 4/B sözleşmeli personelin 4/A kadrolu memuriyete geçişi sırasında \"İşten Ayrılış Bildirgesi\" (Kod: 16 - Sözleşme feshi/kadroya geçiş) ile KESENEK Bilgi Sistemi üzerinden \"İlk Defa İştirakçi Girişi\" aynı gün yapılmazsa oluşan prim boşluğu ve idari para cezası nasıl önlenir?",
+  "beklenen_dayanak": [],
+  "sistem": "SGK"
+ },
+ {
+  "id": "sis-066",
+  "konu": "HİTAP ve SGK İşveren Uygulamaları",
+  "soru": "Kısmi zamanlı çalışan öğrencilerin (5510 sayılı Kanun 5/b maddesi kapsamında sadece iş kazası ve meslek hastalığı sigortası) SGK işe giriş ve aylık MUHSGK bildirimlerinde \"Belge Türü Kodu\" (22 veya 43 nolu belge) hatalı seçilirse geriye dönük düzeltme beyannamesi nasıl verilir?",
+  "beklenen_dayanak": [],
+  "sistem": "SGK"
+ },
+ {
+  "id": "sis-067",
+  "konu": "HİTAP ve SGK İşveren Uygulamaları",
+  "soru": "Emekliliğe ayrılan bir öğretim üyesinin HİTAP hizmet cetvelinde, geçmiş yıllarda 2547/39. madde kapsamında yurt dışında geçirdiği aylıksız izin süreleri görünmüyorsa borçlanma tahakkuku HİTAP'a nasıl işlenir?",
+  "beklenen_dayanak": [],
+  "sistem": "HITAP"
+ },
+ {
+  "id": "sis-068",
+  "konu": "HİTAP ve SGK İşveren Uygulamaları",
+  "soru": "Doğum izni (analık istirahati) bitiminde ücretsiz izne ayrılan kadın memurun, rapor bitiş tarihindeki \"Çalışamazlık Bildirimi (Vizite Giriş Sistemi)\" onayı unutulursa SGK'dan gelen e-Tebligat cezasına itiraz süreci nasıl yürütülür?",
+  "beklenen_dayanak": [],
+  "sistem": "SGK"
+ },
+ {
+  "id": "sis-069",
+  "konu": "EKAP, Kariyer Kapısı ve ÖSYM Sistemleri",
+  "soru": "EKAP üzerinden açık ihale veya pazarlık usulüyle yapılan bir alımda, \"Yaklaşık Maliyet\" girişi tamamlanıp ilan yayımlandıktan sonra teknik şartnamede zeyilname ile değişiklik yapılırsa EKAP'ta \"İhale Dokümanı Güncelleme\" ve süre uzatımı adımları nasıl işler?",
+  "beklenen_dayanak": [],
+  "sistem": "EKAP"
+ },
+ {
+  "id": "sis-070",
+  "konu": "EKAP, Kariyer Kapısı ve ÖSYM Sistemleri",
+  "soru": "EKAP'ta \"Doğrudan Temin (22/d)\" modülünde sözleşme imzalanmayan alımlarda \"Hakediş ve Ödeme\" bilgisi girilirken KDV hariç tutar ile MYS'deki KDV dahil ödeme emri tutarı arasındaki fark sistemde nasıl kapatılır?",
+  "beklenen_dayanak": [],
+  "sistem": "EKAP"
+ },
+ {
+  "id": "sis-071",
+  "konu": "EKAP, Kariyer Kapısı ve ÖSYM Sistemleri",
+  "soru": "Kariyer Kapısı – Kamu İşe Alım platformunda 4/B sözleşmeli personel alımı ilanında, adayların KPSS puanı ÖSYM servisinden otomatik çekilmesine rağmen \"Mezuniyet Alan Kodu\" veya \"Tercih Edilen Nitelik Kodu\" uyuşmazlığı nedeniyle elenen adayların itiraz incelemesi jüri panelinde nasıl loglanır?",
+  "beklenen_dayanak": [],
+  "sistem": "KARIYER"
+ },
+ {
+  "id": "sis-072",
+  "konu": "EKAP, Kariyer Kapısı ve ÖSYM Sistemleri",
+  "soru": "ÖSYM Kurum İşlemleri Sistemi (KİS) üzerinden üniversite yerleşkesindeki (Taşlıçiftlik ve ilçe MYO'lar) sınav binalarının kapasite ve engelli erişim bilgileri güncellenirken, görevli havuzundaki akademik/idari personelin \"Unvan ve Birim Değişikliği\" YÖKSİS'ten otomatik çekilmezse manuel onay nasıl verilir?",
+  "beklenen_dayanak": [],
+  "sistem": "OSYM"
+ },
+ {
+  "id": "brc-001",
+  "konu": "Askerlik Borçlanması ve EYT / Kademeli Geçiş Tartışmaları",
+  "soru": "e-Devlet üzerinden askerlik borçlanması başvurusu yaparken aktif 4/C memurların \"4/A, 4/B ve Son Kez 4/C Sigortalısı Olanlar\" seçeneklerinden hangisini seçmesi gerekir; yanlış seçenek seçilirse tahakkuk iptal olur mu?",
+  "beklenen_dayanak": []
+ },
+ {
+  "id": "brc-002",
+  "konu": "Askerlik Borçlanması ve EYT / Kademeli Geçiş Tartışmaları",
+  "soru": "Memuriyetten önce yapılan kısa dönem (6 ay) veya uzun dönem askerlik süresini borçlanmak, 5510 sayılı Kanun öncesi ve sonrası girişli memurlarda sigortalılık başlangıç tarihini geri çeker mi, yoksa sadece toplam hizmet gün sayısına mı eklenir?",
+  "beklenen_dayanak": [
+   "5510/41"
+  ]
+ },
+ {
+  "id": "brc-003",
+  "konu": "Askerlik Borçlanması ve EYT / Kademeli Geçiş Tartışmaları",
+  "soru": "Kurum aracılığıyla SGK'ya gönderilen 4/C askerlik borçlanması dilekçesinin üzerinden 90 gün geçmesine rağmen e-Devlet veya banka borç ödeme ekranına tahakkuk tutarı düşmüyorsa HİTAP üzerinden hangi evrakla tekit yazısı yazılır?",
+  "beklenen_dayanak": []
+ },
+ {
+  "id": "brc-004",
+  "konu": "Askerlik Borçlanması ve EYT / Kademeli Geçiş Tartışmaları",
+  "soru": "Askerlik süresini SGK'ya borçlanmayan (ödeme yapmayan) bir memurun HİTAP hizmet cetvelinde askerlik süresi neden \"Kazanılmış Hak Aylığı (KHA)\" ve \"Emekli Keseneğine Esas Süre\" içinde görünür; bu durum emeklilik hesabında karışıklık yaratır mı?",
+  "beklenen_dayanak": [
+   "657/84"
+  ]
+ },
+ {
+  "id": "brc-005",
+  "konu": "Askerlik Borçlanması ve EYT / Kademeli Geçiş Tartışmaları",
+  "soru": "31 Aralık asgari ücret artışı öncesinde (örneğin Kasım-Aralık aylarında) askerlik veya doğum borçlanması dilekçesi veren 5434 sayılı Kanuna tabi eski memurlarda borçlanma tutarı asgari ücrete göre mi yoksa kendi derece/kademe göstergesine göre mi hesaplanır?",
+  "beklenen_dayanak": []
+ },
+ {
+  "id": "brc-006",
+  "konu": "Doğum ve Ücretsiz (Aylıksız) İzin Borçlanması",
+  "soru": "4/B sözleşmeli personel statüsünde çalışırken doğum sebebiyle 1 yıl 3 ay ücretsiz izne ayrılan ve dönüşte 4/A kadroya geçirilen personelin, sözleşmeliyken kullandığı ücretsiz izin süreleri kadroya geçiş intibakında (derece/kademe) neden sayılmaz?",
+  "beklenen_dayanak": []
+ },
+ {
+  "id": "brc-007",
+  "konu": "Doğum ve Ücretsiz (Aylıksız) İzin Borçlanması",
+  "soru": "657 sayılı Kanun 108/B kapsamında doğum sonrası aylıksız izne ayrılan memurun bu süreleri SGK'ya borçlanmaması halinde bile her yıl için 1 kademe ve her 3 yıl için 1 derece ilerlemesi HİTAP'ta otomatik işlenir mi?",
+  "beklenen_dayanak": [
+   "657/108"
+  ]
+ },
+ {
+  "id": "brc-008",
+  "konu": "Doğum ve Ücretsiz (Aylıksız) İzin Borçlanması",
+  "soru": "657 sayılı Kanun 79. madde uyarınca yurt dışı eğitimi veya eş durumu sebebiyle 2 yıl ücretsiz izin kullanan memur, dönüşte bu süreyi SGK'ya borçlanırsa derece ve kademe ilerlemesi elde edebilir mi?",
+  "beklenen_dayanak": [
+   "657/79",
+   "657/108",
+   "5510/41"
+  ]
+ },
+ {
+  "id": "brc-009",
+  "konu": "Doğum ve Ücretsiz (Aylıksız) İzin Borçlanması",
+  "soru": "Analık (doğum) izni bitiminde ücretsiz izne ayrılan personelin, ücretsiz izindeyken genel sağlık sigortası (GSS) primi kurumca yatırıldığı halde SGK hizmet dökümünde gün boşluğu görünmesi HİTAP emeklilik tarihini nasıl etkiler?",
+  "beklenen_dayanak": []
+ },
+ {
+  "id": "brc-010",
+  "konu": "Doktora, Tıpta Uzmanlık ve Üniversite Süresi Borçlanmaları",
+  "soru": "Araştırma görevlisi olarak görev yaparken veya memuriyetten önce yurt içinde/yurt dışında doktora öğreniminde geçen normal süreleri borçlanmak isteyen akademisyenin 5434 mü yoksa 5510 sayılı Kanuna tabi olması borçlanma maliyetini nasıl değiştirir?",
+  "beklenen_dayanak": [
+   "5510/41"
+  ]
+ },
+ {
+  "id": "brc-011",
+  "konu": "Doktora, Tıpta Uzmanlık ve Üniversite Süresi Borçlanmaları",
+  "soru": "5510 sayılı Kanun yürürlüğe girdikten sonra (2008 sonrası) memuriyete başlayan bir akademisyen, 2008 öncesi tamamladığı doktora süresini borçlandığında 5434 sayılı Kanun (eski memur) statüsüne geçiş hakkı kazanır mı?",
+  "beklenen_dayanak": [
+   "5510/41"
+  ]
+ },
+ {
+  "id": "brc-012",
+  "konu": "Doktora, Tıpta Uzmanlık ve Üniversite Süresi Borçlanmaları",
+  "soru": "Özel sektörde (4/A) çalışırken doktora yapan ve sonradan üniversiteye öğretim üyesi olarak atanan personelin doktora borçlanması talebinde, çakışan SSK prim günleri dışındaki boş günler HİTAP'a nasıl işletilir?",
+  "beklenen_dayanak": [
+   "5510/41"
+  ]
+ },
+ {
+  "id": "brc-013",
+  "konu": "Doktora, Tıpta Uzmanlık ve Üniversite Süresi Borçlanmaları",
+  "soru": "Yedek subay olarak askerlik yapan ve 2008 sonrası memuriyete giren personelin geçmiş üniversite/doktora borçlanma tutarları HİTAP hizmet dökümünde sadece gün olarak görünüp ödenen tutar görünmüyorsa emekli ikramiyesi hesabında sorun çıkar mı?",
+  "beklenen_dayanak": []
+ },
+ {
+  "id": "brc-014",
+  "konu": "Kişi Borcu (Maaş / Ek Ders / Yolluk İadesi) ve KBS-MYS İşlemleri",
+  "soru": "Ayın 15'inde peşin maaşını aldıktan sonra ayın 20'sinde ücretsiz izne ayrılan veya istifa eden memurun 15 günlük/25 günlük kıst maaş iadesi hesaplanırken gelir vergisi, damga vergisi ve SGK kesintileri brüt tutardan mı yoksa net ele geçen tutardan mı kişi borcu çıkarılır?",
+  "beklenen_dayanak": [
+   "657/164",
+   "5018/71"
+  ]
+ },
+ {
+  "id": "brc-015",
+  "konu": "Kişi Borcu (Maaş / Ek Ders / Yolluk İadesi) ve KBS-MYS İşlemleri",
+  "soru": "15 Kasım'da maaşını alıp ilişiğini keserek başka bir kuruma naklen atanan ve 30 Kasım'da da askere gitmek üzere yeni kurumundan ayrılan personelin 15 günlük maaş iadesini eski kurumu mu yoksa yeni kurumu mu tahsil etmelidir?",
+  "beklenen_dayanak": []
+ },
+ {
+  "id": "brc-016",
+  "konu": "Kişi Borcu (Maaş / Ek Ders / Yolluk İadesi) ve KBS-MYS İşlemleri",
+  "soru": "Ücretsiz izne ayrılan personelin hesabına sehven tam yatan maaş personel tarafından bankaya iade edilmezse, mutemetlik tarafından KBS Kişi Borcu modülüne kaydedilen tutar personelin izinden dönüşündeki ilk maaşından nasıl kesilir?",
+  "beklenen_dayanak": []
+ },
+ {
+  "id": "brc-017",
+  "konu": "Kişi Borcu (Maaş / Ek Ders / Yolluk İadesi) ve KBS-MYS İşlemleri",
+  "soru": "Görevden uzaklaştırılan (açığa alınan) ve 13 ay sonra göreve iade edilen personelin, açıkta kaldığı sürede kesilen 1/3 maaş tutarlarının toplu iadesi MYS/KBS üzerinden yapılırken vergi dilimi matrahı hangi yıla göre hesaplanır?",
+  "beklenen_dayanak": [
+   "657/141"
+  ]
+ },
+ {
+  "id": "brc-018",
+  "konu": "Kişi Borcu (Maaş / Ek Ders / Yolluk İadesi) ve KBS-MYS İşlemleri",
+  "soru": "Sözleşmeli (4/B) personelin ayın 15'inde peşin aldığı ücret sonrası ay ortasında sözleşmesini feshetmesi halinde, kalan günlerin ücret iadesinde SGK işçi ve işveren primleri kurumca SGK'dan geri istenebilir mi?",
+  "beklenen_dayanak": []
  }
 ]
