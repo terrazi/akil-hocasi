@@ -1069,6 +1069,13 @@ def tarama_testi(arg) -> None:
     n = k.db.execute("SELECT SUM(mulga), SUM(length(metin)>1500), SUM(length(metin)>2400), COUNT(*) FROM maddeler"
                      " WHERE yururluk_bitis IS NULL").fetchone()
     bildir(f"Kütüphane: {n[3]} madde, mülga {n[0]}, 1500 karakterden uzun {n[1]}, 2400'den uzun {n[2]}")
+    if getattr(arg, "siralama", False):
+        try:
+            return siralama_denemesi(hat, sorular, bin_k, bas + arg.sure_saat * 3600)
+        finally:
+            if sa is not None:
+                sa.durdur()
+            k.kapat()
     if getattr(arg, "deneme", False):
         try:
             return tarama_denemeleri(hat, anlam, sorular)
@@ -1178,6 +1185,118 @@ def tarama_denemeleri(hat, anlam, sorular: list[dict]) -> None:
     model_k = CALISMA / MODEL_ADI
     model_k.mkdir(parents=True, exist_ok=True)
     (model_k / "EGITIM_RAPORU.md").write_text("# Tarama denemeleri\n\n" + "\n".join(f"- {x}" for x in satirlar), "utf-8")
+
+
+SIRALAMA_MODELLERI = [("qwen", "ggml-org/Qwen3-Reranker-0.6B-Q8_0-GGUF", r"\.gguf$", 0.64),
+                      ("bge", "gpustack/bge-reranker-v2-m3-GGUF", r"Q4_K_M\.gguf$", 0.44)]
+SIRALAMA_DERINLIK = 20
+
+
+def siralama_puanlari(s, soru: str, belgeler: list[str]) -> list[float]:
+    with s._post("/v1/rerank", {"query": soru, "documents": belgeler, "model": "sira"}, 1200) as y:
+        v = json.loads(y.read().decode("utf-8"))
+    p = [float("-inf")] * len(belgeler)
+    for r in v["results"]:
+        p[r["index"]] = float(r["relevance_score"])
+    return p
+
+
+def siralama_ozeti(kayitlar: list[dict], adlar: list[str]) -> list[str]:
+    """Aynı sorularda bugünkü sıra, yalnız yeniden sıralama ve ikisinin karışımı (karşılıklı sıra toplamı)."""
+    def sira_listesi(x, yontem):
+        n = len(x["dogru"])
+        if yontem == "bugünkü":
+            return list(range(n))
+        ad, agirlik = yontem
+        yeni = {i: r for r, i in enumerate(sorted(range(n), key=lambda i: -x[ad][i]), 1)}
+        if agirlik is None:
+            return sorted(range(n), key=lambda i: yeni[i])
+        return sorted(range(n), key=lambda i: -(1 / (10 + i + 1) + agirlik / (10 + yeni[i])))
+    cikti = []
+    for y in ["bugünkü"] + [(ad, w) for ad in adlar for w in (None, 0.5, 1.0, 2.0)]:
+        for g in ("ayar", "kontrol", "gercek", "sentetik"):
+            v = [x for x in kayitlar if g in (x["yari"], x["grup"])]
+            if not v:
+                continue
+            ilk = [next((r for r, i in enumerate(sira_listesi(x, y), 1) if x["dogru"][i]), 0) for x in v]
+            ad = y if isinstance(y, str) else f"{y[0]} {'yalnız' if y[1] is None else 'karışım ' + str(y[1])}"
+            cikti.append(f"SIRALAMA [{ad}] {g} ({len(v)}): "
+                         + " ".join(f"ilk{n}=%{100 * sum(0 < r <= n for r in ilk) / len(v):.1f}" for n in (1, 3, 6, 8))
+                         + f" ilk{SIRALAMA_DERINLIK}=%{100 * sum(r > 0 for r in ilk) / len(v):.1f}")
+    return cikti
+
+
+def siralama_denemesi(hat, sorular: list[dict], bin_k: Path, bitis: float) -> None:
+    """Adayların ilk 20'sini küçük bir yeniden sıralama modeli soruya göre dizerse doğru madde öne geçer mi?
+    İki model aynı soruda art arda çalışır; süre dolunca eldeki ortak sorularla karşılaştırılır."""
+    from akil_hocasi.answer.hat import ilgili_parca
+    sunucular = {}
+    for ad, depo, desen, gb in SIRALAMA_MODELLERI:
+        try:
+            s = sunucu(model_indir(f"sira-{ad}", ad, depo, desen, gb, "anlam"), "anlam", bin_k, 8192,
+                       ek=["--reranking"], havuzlama="rank")
+            p = siralama_puanlari(s, "Yıllık izin kaç gündür?", [
+                "Binek otomobillerin yakıt gideri kurum bütçesinden karşılanır.",
+                "Devlet memurlarının yıllık izin süresi, hizmeti on yıla kadar olanlar için yirmi gündür."])
+            bildir(f"Sağlamlık sınaması ({ad}): ilgisiz {p[0]:.4f}, ilgili {p[1]:.4f}")
+            if p[1] <= p[0]:
+                raise RuntimeError("ilgili metni öne almadı")
+            sunucular[ad] = s
+        except Exception as e:  # noqa: BLE001 - biri çalışmazsa öteki ölçülür
+            bildir(f"Yeniden sıralama modeli kullanılamadı ({ad}): {e}")
+    if not sunucular:
+        raise SystemExit("Hiçbir yeniden sıralama modeli çalışmadı")
+    asil, yakalanan = hat._sec, {}
+
+    def yakala(istek, havuz, cevap):
+        asil(istek, havuz, cevap)
+        sabit = [i for i in (cevap.tarama or {}).get("sabit", []) if i in havuz][:3]
+        kalan = sorted((p for i, p in havuz.items() if i not in sabit),
+                       key=lambda p: (p.belge_turu in ("emsal", "ipucu"), -p.skor))
+        yakalanan["p"] = ([havuz[i] for i in sabit] + kalan)[:SIRALAMA_DERINLIK]
+    hat._sec = yakala
+    gercek = [s for s in sorular if s["tur"] not in ("kilavuz", "sentetik")]
+    yapay = [s for s in sorular if s["tur"] == "sentetik"]
+    # her iki türden dönüşümlü: süre nerede dolarsa dolsun dağılım aynı kalır
+    sira = [s for cift in zip(gercek, yapay) for s in cift] + yapay[len(gercek):]
+    kayitlar, sureler, hatalar = [], {ad: 0.0 for ad in sunucular}, 0
+    try:
+        for x in sira:
+            if time.monotonic() > bitis:
+                break
+            try:
+                yakalanan.clear()
+                hat.cevapla(x["soru"], "derin", kayit=False, yalniz_tarama=True)
+                p = yakalanan["p"]
+                metinler = [f"{q.belge_baslik} {q.baslik}\n{ilgili_parca(q.metin, x['soru'], 600)}" for q in p]
+                r = {"dogru": [bool(_sira([f"{q.belge_kimlik}/{q.madde_no}"], x["beklenen_dayanak"])) for q in p],
+                     "yari": _yari(x["id"] or x["soru"][:80]),
+                     "grup": "sentetik" if x["tur"] == "sentetik" else "gercek"}
+                for ad, s in sunucular.items():
+                    t0 = time.monotonic()
+                    r[ad] = siralama_puanlari(s, x["soru"], metinler)
+                    sureler[ad] += time.monotonic() - t0
+                kayitlar.append(r)
+            except Exception as e:  # noqa: BLE001 - bir soru ölçümü durdurmaz
+                hatalar += 1
+                bildir(f"Sıralama hatası: {str(e)[:200]}")
+                if hatalar > 20 and hatalar > len(kayitlar):
+                    raise
+            if len(kayitlar) % 40 == 0 and kayitlar:
+                bildir(f"  {len(kayitlar)} soru; soru başına " + ", ".join(
+                    f"{ad} {t / len(kayitlar):.0f} sn" for ad, t in sureler.items()))
+    finally:
+        hat._sec = asil
+        for s in sunucular.values():
+            s.durdur()
+    satirlar = siralama_ozeti(kayitlar, list(sunucular)) if kayitlar else []
+    satirlar.append(f"SIRALAMA süresi (soru başına, {os.cpu_count()} çekirdek): " + ", ".join(
+        f"{ad} {t / max(1, len(kayitlar)):.0f} sn" for ad, t in sureler.items()) + f"; {len(kayitlar)} soru, {hatalar} hata")
+    for x in satirlar:
+        bildir(x)
+    model_k = CALISMA / MODEL_ADI
+    model_k.mkdir(parents=True, exist_ok=True)
+    (model_k / "EGITIM_RAPORU.md").write_text("# Yeniden sıralama denemesi\n\n" + "\n".join(f"- {x}" for x in satirlar), "utf-8")
 
 
 def sina(veri_k: Path, bin_k: Path, temel: Path, yeni: Path, sinir: int, bitis: float):
@@ -1483,6 +1602,7 @@ def main() -> None:
     s.add_argument("--model-adi", default="", help="girdilerdeki hangi model (ör. akilhocasi-4b-20261114)")
     s.add_argument("--teshis", action="store_true",
                    help="teşhis sınavı: soru başına ayrıntı toplanır; yayımlı sürüm ve kapı kararı değişmez")
+    s.add_argument("--siralama", action="store_true", help="--yalniz-tarama ile: yeniden sıralama modellerini ölç")
     s.add_argument("--deneme", action="store_true", help="--yalniz-tarama ile: arama ayarlarını karşılaştır")
     s.add_argument("--yalniz-tarama", action="store_true",
                    help="hızlı tarama testi: dil modeli yok; doğru kaynak bulunup modele sunuluyor mu (~30 dk)")

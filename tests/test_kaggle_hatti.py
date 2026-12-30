@@ -383,3 +383,29 @@ def test_yayimli_modelle_kiyaslanamazsa_kapi_kapanir(hat_modulu, tmp_path, monke
                               "qwen3.5-4b", 8, {}, [], 0)
     b = json.loads(m.with_suffix(".json").read_text("utf-8"))
     assert b["egitim"]["kapi"] is False and "20270102-0320" in b["ad"]
+
+
+def test_siralama_denemesi_iki_modeli_olcer(hat_modulu, kutuphane, tmp_path, monkeypatch, capsys):
+    monkeypatch.setattr(hat_modulu, "CALISMA", tmp_path)
+    monkeypatch.setattr(hat_modulu, "model_indir", lambda *a, **k: tmp_path / "m.gguf")
+
+    class S:
+        def durdur(self):
+            pass
+    monkeypatch.setattr(hat_modulu, "sunucu", lambda *a, **k: S())
+    monkeypatch.setattr(hat_modulu, "siralama_puanlari", lambda s, soru, b: [float("izin" in x.lower()) for x in b])
+    s = hat_modulu.servisler(kutuphane)
+    asil = s.hat._sec
+    hat_modulu.siralama_denemesi(s.hat, [
+        {"soru": "yıllık izin kaç gün", "beklenen_dayanak": ["657/102"], "tur": "gercek", "id": "g1"},
+        {"soru": "memurun yıllık izni ne kadardır", "beklenen_dayanak": ["657/102"], "tur": "sentetik", "id": "s1"}],
+        tmp_path, float("inf"))
+    cikti = capsys.readouterr().out
+    assert "SIRALAMA [qwen yalnız]" in cikti and "SIRALAMA [bge karışım 1.0]" in cikti and "2 soru, 0 hata" in cikti
+    assert s.hat._sec == asil
+
+
+def test_siralama_ozeti_dogruyu_one_alir(hat_modulu):
+    k = [{"dogru": [False] * 7 + [True], "yari": "ayar", "grup": "gercek", "m": [0.1] * 7 + [0.9]}]
+    o = hat_modulu.siralama_ozeti(k, ["m"])
+    assert "ilk6=%0.0" in o[0] and any("[m yalnız]" in x and "ilk1=%100.0" in x for x in o)

@@ -413,7 +413,8 @@ def baslat(arg) -> None:
                                   + ([f"--model-adi {arg.model_adi}"] if arg.model_adi else [])
                                   + (["--teshis"] if arg.teshis else [])
                                   + (["--yalniz-tarama"] if arg.yalniz_tarama else [])
-                                  + (["--deneme"] if arg.deneme else []))
+                                  + (["--deneme"] if arg.deneme else [])
+                                  + (["--siralama"] if arg.siralama else []))
             # Model: paylaşılmış model veri seti (Kaggle, hata veren defterin çıktısı yerine son BAŞARILI sürümünü
             # bağlıyor; veri seti doğru dosyayı garanti eder), yoksa eğitim defterinin çıktısı.
             if not model_veri_seti_hazir():
@@ -619,6 +620,7 @@ def main() -> None:
     p.add_argument("--model-adi", default="", help="sınanacak model (ör. akilhocasi-4b-20261114)")
     p.add_argument("--isinma", default="",
                    help="egit: önceki modelin uyarlayıcısından sür (önce 'paylas' ile model veri setine konmuş olmalı)")
+    p.add_argument("--siralama", action="store_true", help="--yalniz-tarama ile: yeniden sıralama modellerini ölç")
     p.add_argument("--deneme", action="store_true", help="--yalniz-tarama ile: arama ayarlarını karşılaştır")
     p.add_argument("--yalniz-tarama", action="store_true",
                    help="hızlı tarama testi (işlemci, dil modeli yok): doğru kaynak bulunup modele sunuluyor mu")
