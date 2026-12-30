@@ -214,7 +214,8 @@ class Togu:
     KALITE = "https://kalite.gop.edu.tr/DinamikFormlar.aspx?d=tr-TR&mk=43543&m=kalite_belgeleri"
     BIRIMLER = ["gensek", "personel", "strateji", "imid", "bidb", "kutup", "ogr", "yapi",
                 "saglikkultur", "hukukmus", "dsim", "cevre", "ebysyardim",
-                "bkb", "lisansustu", "uzem", "erasmus", "diplomaeki", "kurumsaliletisim", "tmyo"]
+                "bkb", "lisansustu", "uzem", "erasmus", "diplomaeki", "kurumsaliletisim", "tmyo",
+                "zorunludersler", "tomer", "ydyo"]
     # Koordinatörlüklerin web adresleri bu sayfada listelenir; yeni açılanlar da buradan bulunur
     KOORDINATORLUKLER = "https://www.gop.edu.tr/koordinatorluk.aspx?d=tr-TR&mk=30489&m=koordinatorlukler"
     _BIRIM_DISI = {"www", "ebys", "obs", "pbs", "mail", "webmail", "posta", "ue", "kalite", "bidb"}

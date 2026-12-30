@@ -56,8 +56,10 @@ def main() -> int:
             dt = dosya_turu(s.icerik)
             if dt not in ("pdf", "doc", "docx", "html"):
                 continue
-            if not mevzuat_metni_gecerli(metin_cikar(s.icerik, dt), no):
-                print(f"  {url}: mevzuat metni değil (genel sayfa ya da hata sayfası), atlandı")
+            metin = metin_cikar(s.icerik, dt)
+            if not mevzuat_metni_gecerli(metin, no):
+                print(f"  {url}: mevzuat metni değil, atlandı ({dt}, {len(s.icerik) // 1024} KB, {len(metin)} karakter: "
+                      f"{' '.join(metin.split())[:70]!r})")       # 0 karakter: taranmış (resim) PDF
                 continue
             dosya = f"{kimlik.replace(':', '_')}.{dt}"
             (klasor / dosya).write_bytes(s.icerik)
