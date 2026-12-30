@@ -16,8 +16,8 @@ from ..library.db import Kutuphane
 from . import beyaz_liste
 from .depo import BelgeDeposu, dosya_turu, metin_cikar
 from .indirici import Indirici, IndirmeSonucu
-from .kaynaklar import (CEKIRDEK_KANUNLAR, CEKIRDEK_YONETMELIKLER, Mevzuat, ResmiGazete, Togu,
-                        mevzuat_metni_gecerli)
+from .kaynaklar import (CEKIRDEK_KANUNLAR, CEKIRDEK_YONETMELIKLER, GENELGE, MULGA_KANUNLAR, Mevzuat, ResmiGazete, Togu,
+                        birim_belgesi_gereksiz, mevzuat_baglantisi, mevzuat_kimligi, mevzuat_metni_gecerli)
 
 IlerlemeFn = Callable[[str], None]
 
@@ -30,6 +30,7 @@ class TaramaRaporu:
     yeni: int = 0
     guncellenen: int = 0
     degismeyen: int = 0
+    atlanan: int = 0                  # birim sayfalarındaki gereksiz belgeler (kopya, eski dönem)
     hatalar: list[str] = field(default_factory=list)
     notlar: list[str] = field(default_factory=list)
 
@@ -46,6 +47,7 @@ class Tarayici:
         self.rg = ResmiGazete()
         self.mevzuat = Mevzuat()
         self.togu = Togu()
+        self._birim_mevzuat_bakilan: set[str] = set()
         self.durdur = threading.Event()
 
     # ------------------------------------------------------------------ yardımcılar
@@ -73,6 +75,15 @@ class Tarayici:
             kayit = self.depo.kaydet(s.icerik, s.url, kod=kod, ad=baslik, sayfa_url=sayfa_url, birim=birim, rv=rv)
             dosya_yolu = kayit["dosya_yolu"] if kayit else ""
         metin = metin_cikar(s.icerik, dt)
+        if tur == "togu":
+            neden = birim_belgesi_gereksiz(baslik, metin, date.today().year)
+            if not neden and not kod and self.kutuphane.ayni_icerik(s.sha256, kimlik):
+                neden = "aynı dosya başka adreste kayıtlı"
+            if neden:
+                rapor.atlanan += 1
+                return "gereksiz"
+            if not metin.strip() and kod:          # eski Word/taranmış form: adı ve kodu yine bulunabilsin
+                metin = f"{baslik}\n(Dosyanın içeriği okunamadı; belge kalite sayfasından indirilebilir.)"
         if not metin.strip():
             rapor.notlar.append(f"Metin çıkarılamadı (yalnızca depoya alındı): {baslik}")
             return "metin_yok"
@@ -177,6 +188,7 @@ class Tarayici:
                                 kaynak_turu="TOGÜ belgesi", kod=b.kod, rv=b.rv, sayfa_url=b.sayfa_url)
 
     def _derin(self, rapor: TaramaRaporu, bildir: IlerlemeFn) -> None:
+        self._birim_mevzuat_bakilan.clear()
         bildir("TOGÜ kalite belgeleri (tamamı) taranıyor")
         s = self._getir(self.togu.KALITE, rapor, kosullu=False)
         if s.basarili:
@@ -196,10 +208,16 @@ class Tarayici:
                 if not ls.basarili:
                     continue
                 from .kaynaklar import baglantilari_cikar
+                for b in baglantilari_cikar(ls.icerik, liste):
+                    if mevzuat_baglantisi(b.url):
+                        self._birim_mevzuati(b, rapor)
                 for b in baglantilari_cikar(ls.icerik, liste, sadece_dosya=True):
                     if self.durdur.is_set():
                         return
-                    if not beyaz_liste.birincil_mi(b.url):
+                    if mevzuat_baglantisi(b.url) or not beyaz_liste.birincil_mi(b.url):
+                        continue
+                    if birim_belgesi_gereksiz(b.baslik, "", date.today().year):
+                        rapor.atlanan += 1                      # boşuna indirilmez
                         continue
                     ds = self._getir(b.url, rapor)
                     if ds.basarili:
@@ -208,6 +226,30 @@ class Tarayici:
                                         kaynak_turu="TOGÜ belgesi", kod=b.kod, rv=b.rv, birim=birim,
                                         sayfa_url=liste)
         self._cekirdek_mevzuat(rapor, bildir)
+
+    def _birim_mevzuati(self, b, rapor: TaramaRaporu) -> None:
+        """Birim sayfasının mevzuat.gov.tr bağlantısı (ör. TOGÜ Sınav Yönetmeliği): güncel resmî metin, kendi
+        kimliğiyle ve 'Mevzuat' olarak alınır; çekirdekte ya da kütüphanede olan yeniden alınmaz."""
+        no, tur, tertip = mevzuat_baglantisi(b.url)
+        kimlik = mevzuat_kimligi(no, tur, tertip)
+        if (no in MULGA_KANUNLAR and tur == 1) or kimlik in self._birim_mevzuat_bakilan or self.durdur.is_set():
+            return
+        self._birim_mevzuat_bakilan.add(kimlik)
+        if kimlik in {k for k, _ in CEKIRDEK_KANUNLAR} | {f"MEV:{t}.{te}.{n}" for n, _, t, te in CEKIRDEK_YONETMELIKLER}:
+            return
+        adaylar = self.mevzuat.kanun_adaylari(no) if tur == 1 else self.mevzuat.metin_adaylari(no, tur, tertip) \
+            if tur != GENELGE else []
+        for url in adaylar:
+            s = self._getir(url, rapor)
+            if s.degismedi:
+                return
+            if s.basarili and dosya_turu(s.icerik) in ("pdf", "doc", "docx"):
+                metin = metin_cikar(s.icerik, dosya_turu(s.icerik))
+                if len(re.findall(r"\bmadde\s+\d+", metin, re.IGNORECASE)) < 3:
+                    continue
+                self.belge_isle(s, rapor, tur="kanun" if tur == 1 else "yonetmelik", kimlik=kimlik,
+                                baslik=b.baslik.strip(" ►-*") or kimlik, kaynak_turu="Mevzuat")
+                return
 
     def _cekirdek_mevzuat(self, rapor: TaramaRaporu, bildir: IlerlemeFn, sadece: list[str] | None = None) -> None:
         for no, ad in CEKIRDEK_KANUNLAR:

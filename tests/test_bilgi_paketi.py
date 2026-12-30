@@ -97,3 +97,38 @@ def test_word_akis_semasi_kutulari_okunur():
     m = metin_cikar(b.getvalue())
     assert m.count("Dilekçe verilir") == m.count("Ödeme yapılır") == 1
     assert m.index("Jüri") < m.index("Dilekçe verilir") < m.index("Ödeme yapılır")
+
+
+def test_birim_sayfasinin_gereksiz_belgeleri_atlanir():
+    from akil_hocasi.crawler.kaynaklar import birim_belgesi_gereksiz as g
+    from akil_hocasi.crawler.kaynaklar import mevzuat_baglantisi
+    uzun = "Madde 1 " * 4000
+    assert g("2015 Yılı Performans Programı", uzun, 2026) and not g("2026 Yılı Performans Programı", uzun, 2026)
+    assert g("2547 SAYILI YÜKSEKÖĞRETİM KANUNU", uzun, 2026) and g("5018 Kamu Mali Yönetimi ve Kontrol Kanunu", uzun, 2026)
+    assert g("Kamu İhale Genel Tebliği", uzun, 2026) and g("Misyon ve Vizyon", "x", 2026)
+    assert not g("TOGÜ BAP YÖNERGESİ 2026", uzun, 2026) and not g("BAP USUL VE ESASLARI", uzun, 2026)
+    assert not g("7592 Sayılı Kanun ile 2547 Sayılı Kanuna Eklenen Geçici Madde 85 Uygulama İlkeleri", uzun, 2026)
+    assert not g("TOGÜ.YÖN.012 Akademik Teşvik Yönergesi", uzun, 2026) and not g("Yolluk İş Akışı", "x", 2026)
+    assert mevzuat_baglantisi("http://www.mevzuat.gov.tr/MevzuatMetin/1.5.2547.pdf") == ("2547", 1, 5)
+    assert mevzuat_baglantisi("https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=15405&amp;MevzuatTur=8&amp;MevzuatTertip=5") \
+        == ("15405", 8, 5)
+    assert mevzuat_baglantisi("https://ogr.gop.edu.tr/a.pdf") is None
+
+
+def test_birim_mevzuati_kendi_kimligiyle_alinir(tmp_path):
+    """TOGÜ Sınav Yönetmeliği gibi mevzuat.gov.tr bağlantıları 'TOGÜ belgesi' değil, resmî mevzuat olarak girer."""
+    from akil_hocasi.crawler.depo import BelgeDeposu
+    from akil_hocasi.crawler.kaynaklar import Baglanti
+    from akil_hocasi.crawler.tarayici import Tarayici, TaramaRaporu
+    from akil_hocasi.library.db import Kutuphane
+    t = Tarayici(Kutuphane(tmp_path / "k.db"), BelgeDeposu(tmp_path / "d"), indirici=object())
+    istenen = []
+    t._getir = lambda url, rapor, kosullu=True: istenen.append(url) or type(
+        "S", (), {"degismedi": False, "basarili": False})()
+    r = TaramaRaporu("derin")
+    for u in ("1.5.657.pdf", "1.3.1111.pdf"):
+        t._birim_mevzuati(Baglanti(f"http://www.mevzuat.gov.tr/MevzuatMetin/{u}", "x", "", "", ""), r)
+    assert not istenen                                   # çekirdekteki ve mülga kanun indirilmez
+    t._birim_mevzuati(Baglanti("https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=15405&MevzuatTur=8&MevzuatTertip=5",
+                               "Sınav Yönetmeliği", "", "", ""), r)
+    assert "/yonetmelik/8.5.15405.pdf" in istenen[0]

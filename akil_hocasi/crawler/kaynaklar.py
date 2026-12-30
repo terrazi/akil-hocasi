@@ -163,7 +163,7 @@ MEVZUAT_ADI = {"9014": "tasinir mal yonetmeligi", "9600": "on odeme usul ve esas
                "375": "kanun hukmunde kararname",
                "20247": "tasarruf tedbirleri"}
 GENELGE_GUNU = {"20247": "20240517"}      # Resmî Gazete günü; dosya sıra numarası denenerek bulunur
-_TUR_ADI = {7: "KurumVeKurulusYonetmeligi", 9: "Teblig", 21: "CumhurbaskanligiYonetmelikleri"}
+_TUR_ADI = {7: "KurumVeKurulusYonetmeligi", 8: "UniversiteYonetmeligi", 9: "Teblig", 21: "CumhurbaskanligiYonetmelikleri"}
 RESMI_YAZISMA_KIMLIGI = "MEV:21.5.2646"
 
 
@@ -177,9 +177,9 @@ class Mevzuat:
             rg = f"{ResmiGazete.TABAN}/{gun[:4]}/{gun[4:6]}/{gun}"
             return ([f"{self.TABAN}/MevzuatMetin/CumhurbaskanligiGenelgeleri/{gun}-{no[4:]}.pdf"]
                     + [f"{rg}-{i}.pdf" for i in range(1, 13)])
-        kok = f"{self.TABAN}/MevzuatMetin/" + {7: "yonetmelik/", 9: "teblig/"}.get(tur, "")
+        kok = f"{self.TABAN}/MevzuatMetin/" + {7: "yonetmelik/", 8: "yonetmelik/", 9: "teblig/"}.get(tur, "")
         uretilen = [f"{self.TABAN}/File/GeneratePdf?mevzuatNo={no}&mevzuatTur={_TUR_ADI[tur]}&mevzuatTertip={tertip}"
-                    ] if tur in (7, 9) else []
+                    ] if tur in (7, 8, 9) else []
         return [
             f"{kok}{tur}.{tertip}.{no}.pdf",
             f"{kok}{tur}.{tertip}.{no}.doc",
@@ -194,6 +194,50 @@ class Mevzuat:
         return ([f"{self.TABAN}/MevzuatMetin/1.{t}.{no}.pdf" for t in tertipler]
                 + [f"{self.TABAN}/MevzuatMetin/1.{t}.{no}.doc" for t in tertipler]
                 + [f"{self.TABAN}/mevzuat?MevzuatNo={no}&MevzuatTur=1&MevzuatTertip={t}" for t in tertipler])
+
+
+_MEVZUAT_DOSYA = re.compile(r"mevzuat\.gov\.tr/MevzuatMetin/(?:[a-z]+/)?(\d{1,2})\.(\d)\.(\d+)\.(?:pdf|docx?)", re.IGNORECASE)
+_MEVZUAT_SAYFA = re.compile(r"mevzuat\.gov\.tr/(?:anasayfa/)?mevzuat[a-z]*\?([^\"'\s]+)", re.IGNORECASE)
+MULGA_KANUNLAR = {"1111"}                 # birim sayfalarında hâlâ bağlantısı duran, yürürlükten kalkmış kanunlar
+_DONEMLIK = re.compile(r"performans prog|faaliyet rap|degerlendirme raporu|sonuc raporu|gerceklesme sonuc|"
+                       r"uyum eylem plani|istatistik|memnuniyet anketi|yatirim|kesin hesap|mali durum")
+_BOS_BASLIK = re.compile(r"^(misyon|vizyon|organizasyon sema|tanitim$)|_sablon|mudurun mesaji")
+
+
+def mevzuat_baglantisi(url: str) -> tuple[str, int, int] | None:
+    """mevzuat.gov.tr bağlantısından (no, tür, tertip): dosya adresi ya da 'mevzuat?MevzuatNo=…' sayfası."""
+    m = _MEVZUAT_DOSYA.search(url)
+    if m:
+        return m.group(3), int(m.group(1)), int(m.group(2))
+    m = _MEVZUAT_SAYFA.search(url.replace("&amp;", "&"))
+    if m:
+        d = {a.lower(): b for a, _, b in (p.partition("=") for p in m.group(1).split("&"))}
+        if d.get("mevzuatno", "").isdigit() and d.get("mevzuattur", "").isdigit():
+            return d["mevzuatno"], int(d["mevzuattur"]), int(d.get("mevzuattertip") or 5)
+    return None
+
+
+def mevzuat_kimligi(no: str, tur: int, tertip: int) -> str:
+    return no if tur == 1 else f"MEV:{tur}.{tertip}.{no}"
+
+
+def birim_belgesi_gereksiz(baslik: str, metin: str, yil: int) -> str:
+    """Birim sayfasından gelen belge kütüphaneyi yalnız kalabalıklaştırıyorsa nedenini verir ('' = alınır):
+    çekirdek mevzuatın kopyası (eski sürümü olabilir), geçmiş yılların dönemlik raporu, misyon/şema sayfası."""
+    b = re.sub(r"\s+", " ", katla(baslik)).strip(" ►-*")
+    if _BOS_BASLIK.search(b):
+        return "misyon/şema/şablon"
+    yillar = [int(y) for y in re.findall(r"(?<!\d)(20[0-3]\d)(?!\d)", b)]
+    if _DONEMLIK.search(b) and yillar and max(yillar) < yil - 1:
+        return "eski dönem"
+    if len(metin) > 15000:                 # uzun metin: mevzuatın kendisi (kısa metin onu anlatan belge olabilir)
+        m = re.match(r"(?:t\.?c\.? )?(\d{3,4})(?: sayili)? ", b)
+        if m and (m.group(1) in {no for no, _ in CEKIRDEK_KANUNLAR} | MULGA_KANUNLAR) and re.search(r"kanunu?\b", b) \
+                and not re.search(r"eklenen|degisiklik|uygulama|kapsam", b):
+            return "çekirdek mevzuatın kopyası"
+        if any(ad in b for ad in MEVZUAT_ADI.values() if len(ad) > 21 and "hukmunde" not in ad):
+            return "çekirdek mevzuatın kopyası"
+    return ""
 
 
 def mevzuat_metni_gecerli(metin: str, no: str) -> bool:

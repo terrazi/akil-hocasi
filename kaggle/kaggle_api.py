@@ -274,6 +274,33 @@ def _kilavuzlari_derle(arg) -> list[dict]:
     return belgeler
 
 
+def _genelge_oku() -> list[dict]:
+    """Tasarruf Tedbirleri Genelgesi (2024/7) yalnız taranmış PDF olarak yayımlandı: GitHub makinesinde yazı tanıma
+    (tesseract, Türkçe) ile okunur. Sonuç günlüğe de basılır; gözle denetlenmeden pakete konmaz."""
+    import hashlib
+    import fitz
+    from akil_hocasi.crawler.indirici import Indirici
+    from akil_hocasi.crawler.kaynaklar import Mevzuat
+    url = Mevzuat().metin_adaylari("20247", 20, 5)[0]
+    s = Indirici().getir(url)
+    if not s.basarili:
+        print("Genelge indirilemedi", s.hata)
+        return []
+    subprocess.run("sudo apt-get update -qq && sudo apt-get install -y -qq tesseract-ocr tesseract-ocr-tur",
+                   shell=True, check=True, stdout=subprocess.DEVNULL)
+    sayfalar = []
+    with fitz.open(stream=s.icerik, filetype="pdf") as d:
+        for sayfa in d:
+            c = subprocess.run(["tesseract", "stdin", "stdout", "-l", "tur", "--psm", "4"],
+                               input=sayfa.get_pixmap(dpi=300).tobytes("png"), capture_output=True, check=True)
+            sayfalar.append(c.stdout.decode("utf-8", "replace"))
+    metin = "\n".join(sayfalar)
+    print(f"\nGENELGE METNİ ({len(sayfalar)} sayfa, {len(metin)} karakter)\n<<<\n{metin}\n>>>")
+    return [{"tur": "genelge", "kimlik": "MEV:20.5.20247", "baslik": "Tasarruf Tedbirleri Genelgesi (Cumhurbaşkanlığı, 2024/7)",
+             "metin": metin, "sha256": hashlib.sha256(s.icerik).hexdigest(), "kaynak_url": url, "kaynak_turu": "Mevzuat",
+             "birim": "", "rv": ""}] if "tasarruf" in metin.lower() else []
+
+
 def _togu_derle(arg) -> list[dict]:
     """TOGÜ kalite belgeleri (form, iş akışı, görev tanımı, talimat) ve birim/koordinatörlük yönergeleri: programın
     kendi tarayıcısıyla GitHub'da toplanır; Kaggle'da GPU süresi harcanmaz, tarama yarıda kalmaz."""
@@ -291,11 +318,13 @@ def _togu_derle(arg) -> list[dict]:
     asil = k.belge_kaydet
 
     def kaydet(**b):
-        if b.get("kaynak_turu") == "TOGÜ belgesi":
+        if b.get("kaynak_turu") == "TOGÜ belgesi" or b["kimlik"] not in cekirdek:
             kayitlar[b["kimlik"]] = {a: b.get(a, "") for a in ("tur", "kimlik", "baslik", "metin", "sha256", "kaynak_url",
                                                                "kaynak_turu", "birim", "rv")}
         return asil(**b)
 
+    from akil_hocasi.crawler.kaynaklar import CEKIRDEK_KANUNLAR, CEKIRDEK_YONETMELIKLER
+    cekirdek = {n for n, _ in CEKIRDEK_KANUNLAR} | {f"MEV:{t_}.{te}.{n}" for n, _, t_, te in CEKIRDEK_YONETMELIKLER}
     k.belge_kaydet = kaydet
     t = Tarayici(k, BelgeDeposu(gecici / "depo"), Indirici(istek_arasi_sn=1.0))
     durum: dict = {}
@@ -311,7 +340,12 @@ def _togu_derle(arg) -> list[dict]:
     print(f"\nTOGÜ BELGELERİ: {len(belgeler)} {dict(turler)}; 200 karakterden kısa: {dict(kisa)}")
     print("Birimler:", dict(Counter(b["birim"] or "kalite" for b in belgeler)))
     rapor = durum.get("rapor")
-    print("Tarama", "tamamlandı" if rapor is not None else "SÜREDE BİTMEDİ")
+    print("Tarama", f"tamamlandı; atlanan {rapor.atlanan}, okunamayan {len(rapor.notlar)}" if rapor is not None
+          else "SÜREDE BİTMEDİ")
+    for b in [b for b in belgeler if b["kaynak_turu"] == "Mevzuat"]:
+        print(f"  MEVZUAT {b['kimlik']} | {b['baslik'][:110]} | {len(b['metin'])}")
+    for b in [b for b in belgeler if ".YÖN." in b["kimlik"]]:
+        print(f"  YÖNERGE {b['baslik'][:120]} | {len(b['metin'])}")
     for n in (rapor.notlar if rapor else [])[:25]:
         print("  NOT", n[:200])
     for b in [b for b in belgeler if ".İŞA." in b["kimlik"]][::25][:14]:
@@ -341,8 +375,15 @@ def kilavuz_dene(arg) -> None:
 def kilavuz_topla(arg) -> None:
     """Kılavuzları toplar ve özel 'akilhocasi-kilavuzlar' veri setine koyar: veri turunda sistem kullanımı soruları
     ve kılavuz kaynaklı eğitim örnekleri buradan üretilir."""
-    belgeler = _kilavuzlari_derle(arg)
-    togu = _togu_derle(arg)
+    if arg.togu:                               # kılavuzlar veri setindeki gibi kalır, yalnız TOGÜ belgeleri yenilenir
+        eski = Path("kaggle_cikti") / "kilavuz_eski"
+        kaggle("datasets", "download", kilavuz_veri_seti(), "-p", str(eski), "--unzip", yakala=True)
+        belgeler = [json.loads(s) for s in (eski / "kilavuzlar.jsonl").read_text("utf-8").splitlines() if s.strip()]
+        print(f"Veri setindeki kılavuz: {len(belgeler)}")
+    else:
+        belgeler = _kilavuzlari_derle(arg)
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+    togu = _genelge_oku() + _togu_derle(arg)
     klasor = Path("kaggle_gonder") / "kilavuzlar_ds"
     shutil.rmtree(klasor, ignore_errors=True)
     klasor.mkdir(parents=True)
@@ -662,7 +703,7 @@ def main() -> None:
     p.add_argument("--soru", type=int, default=4000)
     p.add_argument("--paralel", type=int, default=8)
     p.add_argument("--tarama-dk", type=float, default=40)
-    p.add_argument("--togu", action="store_true", help="kilavuz_dene: yalnız TOGÜ belgelerini dene")
+    p.add_argument("--togu", action="store_true", help="kilavuz_dene/kilavuz_topla: yalnız TOGÜ belgeleri")
     p.add_argument("--togu-dk", type=float, default=75)
     p.add_argument("--ogrenci", default="4B")
     p.add_argument("--epoch", type=float, default=2)

@@ -693,6 +693,11 @@ class Kutuphane:
     def kaynak_durumu(self, url: str) -> sqlite3.Row | None:
         return self.db.execute("SELECT * FROM kaynak_durumu WHERE url=?", (url,)).fetchone()
 
+    def ayni_icerik(self, sha256: str, kimlik: str) -> bool:
+        """Aynı dosya başka bir belge olarak kayıtlı mı (birim sayfaları aynı PDF'i birkaç yerde yayımlar)?"""
+        return self.db.execute("SELECT 1 FROM surumler s JOIN belgeler b ON b.id=s.belge_id WHERE s.sha256=? "
+                               "AND b.kimlik!=? AND s.gecerlilik_bitis IS NULL LIMIT 1", (sha256, kimlik)).fetchone() is not None
+
     def kaynak_durumu_yaz(self, url: str, etag: str = "", last_modified: str = "", sha256: str = "") -> None:
         with self._kilit, self.db:
             self.db.execute(
