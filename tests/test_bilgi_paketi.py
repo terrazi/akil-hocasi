@@ -69,3 +69,31 @@ def test_koordinatorluk_adresleri_sayfadan_bulunur():
     html = ("Web Adresi:http://bkb.gop.edu.tr <a href='http://farabi.gop.edu.tr/'>x</a> https://ebys.gop.edu.tr "
             "http://farabi.gop.edu.tr https://baska.edu.tr https://www.gop.edu.tr")
     assert Togu().koordinatorluk_birimleri(html.encode()) == ["farabi"]
+
+
+def test_word_akis_semasi_kutulari_okunur():
+    """İş akışlarında yazı şekil kutularındadır: her kutu bir kez, yukarıdan aşağı sırayla okunmalı."""
+    import io
+
+    import docx
+    from docx.oxml import parse_xml
+
+    from akil_hocasi.crawler.depo import metin_cikar
+    ns = ('xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:v="urn:schemas-microsoft-com:vml" '
+          'xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" '
+          'xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing" '
+          'xmlns:wps="http://schemas.microsoft.com/office/word/2010/wordprocessingShape"')
+
+    def sekil(y, yazi):
+        kutu = f"<w:txbxContent><w:p><w:r><w:t>{yazi}</w:t></w:r></w:p></w:txbxContent>"
+        return (f'<w:r><mc:AlternateContent><mc:Choice Requires="wps"><w:drawing><wp:anchor><wp:positionV><wp:posOffset>{y}'
+                f"</wp:posOffset></wp:positionV><wps:wsp><wps:txbx>{kutu}</wps:txbx></wps:wsp></wp:anchor></w:drawing>"
+                f"</mc:Choice><mc:Fallback><v:textbox>{kutu}</v:textbox></mc:Fallback></mc:AlternateContent></w:r>")
+    d = docx.Document()
+    d.add_paragraph("Jüri Ödemeleri İş Akışı")
+    d.element.body.insert(1, parse_xml(f"<w:p {ns}>{sekil(900, 'Ödeme yapılır')}{sekil(100, 'Dilekçe verilir')}</w:p>"))
+    b = io.BytesIO()
+    d.save(b)
+    m = metin_cikar(b.getvalue())
+    assert m.count("Dilekçe verilir") == m.count("Ödeme yapılır") == 1
+    assert m.index("Jüri") < m.index("Dilekçe verilir") < m.index("Ödeme yapılır")

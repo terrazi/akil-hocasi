@@ -232,7 +232,12 @@ class Togu:
         return [b for b in dict.fromkeys(bulunan) if b not in self._BIRIM_DISI and b not in self.BIRIMLER][:30]
 
     def kalite_belgeleri(self, html: bytes | str) -> list[Baglanti]:
-        return [b for b in baglantilari_cikar(html, self.KALITE, sadece_dosya=True)]
+        """Kalite sayfasındaki bütün belgeler; iş anlatanlar (iş akışı, talimat, prosedür) önce, misyon/vizyon ve
+        organizasyon şemaları en sonda: süre biterse yararlı olanlar alınmış olur."""
+        sira = {"İŞA": 0, "TAL": 0, "PRO": 0, "PRS": 0, "RHB": 0, "YÖN": 0, "LST": 1, "FRM": 1, "GÖR": 2,
+                "MSV": 4, "MSN": 4, "ORG": 4}
+        return sorted(baglantilari_cikar(html, self.KALITE, sadece_dosya=True),
+                      key=lambda b: sira.get(b.kod.split(".")[1] if b.kod.count(".") == 2 else "", 1))
 
     def liste_sayfalari(self, html: bytes | str, sayfa_url: str) -> list[str]:
         """Birim ana sayfasından form/mevzuat liste sayfalarını bulur (aynı alan içinde)."""

@@ -347,6 +347,17 @@ def kutuphane_hazirla(veri: Path, tarama_dk: float) -> tuple[object, list[dict]]
                 sonuc = kilavuz_kaydi_yukle(k, json.loads(satir))
                 sayac[sonuc] = sayac.get(sonuc, 0) + 1
         bildir(f"Sistem kılavuzları: {sayac}")
+    togu_dosyalari = girdide_bul("togu.jsonl")               # GitHub'da toplanmış TOGÜ belgeleri
+    if togu_dosyalari:
+        n_togu = 0
+        for satir in togu_dosyalari[0].read_text("utf-8").splitlines():
+            if satir.strip():
+                b = json.loads(satir)
+                if b.get("metin", "").strip():
+                    n_togu += k.belge_kaydet(**b) in ("yeni", "guncellendi")
+        bildir(f"TOGÜ belgeleri (hazır): {n_togu} belge")
+        if n_togu > 500:
+            tarama_dk = 0                                    # GPU süresinde yeniden taranmaz
     if tarama_dk > 0:
         bildir(f"TOGÜ sayfaları taranıyor (en çok {tarama_dk:g} dk)")
         is_ = threading.Thread(target=t.calistir, args=("derin", lambda m: None), daemon=True)

@@ -239,6 +239,42 @@ class BelgeDeposu:
         return hedef
 
 
+def _kutu_metinleri(belge) -> list[str]:
+    """Word şekillerinin (akış şeması kutuları) yazıları; python-docx paragraf listesinde yer almazlar. Aynı kutu eski
+    Word için ikinci kez yazılır (mc:Fallback), o kopya atlanır. Sıra: bağlı olduğu paragraf, sonra yukarıdan aşağı."""
+    from docx.oxml.ns import nsmap
+    w = "{" + nsmap["w"] + "}"
+    kutular, paragraf_no = [], {}
+    for i, el in enumerate(belge.element.body.iter(w + "p")):
+        paragraf_no[el] = i
+    for kutu in belge.element.body.iter(w + "txbxContent"):
+        ustler = list(kutu.iterancestors())
+        if any(u.tag.endswith("}Fallback") for u in ustler):
+            continue
+        y = x = 0
+        for u in ustler:
+            ad = u.tag.rsplit("}", 1)[-1]
+            if ad in ("wsp", "grpSp", "wgp"):
+                konum = next((e for e in u.iter() if e.tag.endswith("}off")), None) if ad == "wsp" else None
+                if konum is not None:
+                    y, x = y + int(konum.get("y") or 0), x + int(konum.get("x") or 0)
+            elif ad == "anchor":
+                for yon in ("positionV", "positionH"):
+                    e = next((e for e in u if e.tag.endswith("}" + yon)), None)
+                    deger = next((int(o.text) for o in e if o.tag.endswith("}posOffset") and (o.text or "").strip()
+                                  .lstrip("-").isdigit()), 0) if e is not None else 0
+                    if yon == "positionV":
+                        y += deger
+                    else:
+                        x += deger
+        ana = next((paragraf_no[u] for u in reversed(ustler) if u.tag == w + "p" and u in paragraf_no), 0)
+        metin = " ".join(" ".join("".join(t.text or "" for t in p.iter(w + "t")) for p in kutu.iter(w + "p")).split())
+        if metin:
+            kutular.append((ana, y, x, metin))
+    kutular.sort(key=lambda k: k[:3])
+    return list(dict.fromkeys(k[3] for k in kutular))
+
+
 def metin_cikar(icerik: bytes, tur: str | None = None) -> str:
     """Kütüphaneye eklemek için dosyadan düz metin çıkarır (desteklenmeyen türde boş döner)."""
     tur = tur or dosya_turu(icerik)
@@ -257,7 +293,7 @@ def metin_cikar(icerik: bytes, tur: str | None = None) -> str:
             for tablo in belge.tables:
                 for satir in tablo.rows:
                     satirlar.append(" | ".join(h.text.strip() for h in satir.cells))
-            return "\n".join(satirlar)
+            return "\n".join(satirlar + _kutu_metinleri(belge))
         if tur in ("xlsx", "xlsm"):
             import openpyxl
             kitap = openpyxl.load_workbook(io.BytesIO(icerik), read_only=True, data_only=True)

@@ -274,8 +274,58 @@ def _kilavuzlari_derle(arg) -> list[dict]:
     return belgeler
 
 
+def _togu_derle(arg) -> list[dict]:
+    """TOGÜ kalite belgeleri (form, iş akışı, görev tanımı, talimat) ve birim/koordinatörlük yönergeleri: programın
+    kendi tarayıcısıyla GitHub'da toplanır; Kaggle'da GPU süresi harcanmaz, tarama yarıda kalmaz."""
+    import tempfile
+    import threading
+    from collections import Counter
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+    from akil_hocasi.crawler.depo import BelgeDeposu
+    from akil_hocasi.crawler.indirici import Indirici
+    from akil_hocasi.crawler.tarayici import Tarayici
+    from akil_hocasi.library.db import Kutuphane
+    gecici = Path(tempfile.mkdtemp())
+    k = Kutuphane(gecici / "t.db")
+    kayitlar: dict[str, dict] = {}
+    asil = k.belge_kaydet
+
+    def kaydet(**b):
+        if b.get("kaynak_turu") == "TOGÜ belgesi":
+            kayitlar[b["kimlik"]] = {a: b.get(a, "") for a in ("tur", "kimlik", "baslik", "metin", "sha256", "kaynak_url",
+                                                               "kaynak_turu", "birim", "rv")}
+        return asil(**b)
+
+    k.belge_kaydet = kaydet
+    t = Tarayici(k, BelgeDeposu(gecici / "depo"), Indirici(istek_arasi_sn=1.0))
+    durum: dict = {}
+    is_ = threading.Thread(target=lambda: durum.update(rapor=t.calistir("derin", lambda m: None)), daemon=True)
+    is_.start()
+    is_.join(arg.togu_dk * 60)
+    t.durdur.set()
+    is_.join(120)
+    belgeler = list(kayitlar.values())
+    turler = Counter(b["kimlik"].split(".")[1] if b["kimlik"].startswith("TOGÜ.") else "adres" for b in belgeler)
+    kisa = Counter(b["kimlik"].split(".")[1] for b in belgeler
+                   if b["kimlik"].startswith("TOGÜ.") and len(b["metin"]) < 200)
+    print(f"\nTOGÜ BELGELERİ: {len(belgeler)} {dict(turler)}; 200 karakterden kısa: {dict(kisa)}")
+    print("Birimler:", dict(Counter(b["birim"] or "kalite" for b in belgeler)))
+    rapor = durum.get("rapor")
+    print("Tarama", "tamamlandı" if rapor is not None else "SÜREDE BİTMEDİ")
+    for n in (rapor.notlar if rapor else [])[:25]:
+        print("  NOT", n[:200])
+    for b in [b for b in belgeler if ".İŞA." in b["kimlik"]][::25][:14]:
+        print(f"  · {b['kimlik']} {b['baslik'][:60]} ({len(b['metin'])}): {' '.join(b['metin'].split())[:420]}")
+    for b in [b for b in belgeler if not b["kimlik"].startswith("TOGÜ.")]:
+        print(f"  + {b['birim']} | {b['baslik'][:100]} | {len(b['metin'])} | {b['kaynak_url'][:140]}")
+    return belgeler
+
+
 def kilavuz_dene(arg) -> None:
     """Kılavuz toplayıcıyı ve ayrıştırıcıyı gerçek resmî sitelerde dener (Kaggle gerekmez)."""
+    if arg.togu:
+        _togu_derle(arg)
+        return
     belgeler = _kilavuzlari_derle(arg)
     from akil_hocasi.rehber.kilavuz import adimlari_bul, etiketleri_bul, yollari_bul
     print(f"\nKÜTÜPHANEYE GİREN KILAVUZ: {len(belgeler)}")
@@ -292,6 +342,7 @@ def kilavuz_topla(arg) -> None:
     """Kılavuzları toplar ve özel 'akilhocasi-kilavuzlar' veri setine koyar: veri turunda sistem kullanımı soruları
     ve kılavuz kaynaklı eğitim örnekleri buradan üretilir."""
     belgeler = _kilavuzlari_derle(arg)
+    togu = _togu_derle(arg)
     klasor = Path("kaggle_gonder") / "kilavuzlar_ds"
     shutil.rmtree(klasor, ignore_errors=True)
     klasor.mkdir(parents=True)
@@ -299,6 +350,7 @@ def kilavuz_topla(arg) -> None:
                                              "utf-8")
     (klasor / "dataset-metadata.json").write_text(json.dumps(
         {"title": "akilhocasi-kilavuzlar", "id": kilavuz_veri_seti(), "licenses": [{"name": "other"}]}), "utf-8")
+    (klasor / "togu.jsonl").write_text("".join(json.dumps(b, ensure_ascii=False) + "\n" for b in togu), "utf-8")
     if not belgeler:
         print("Kılavuz bulunamadı; veri seti güncellenmedi")
         return
@@ -610,6 +662,8 @@ def main() -> None:
     p.add_argument("--soru", type=int, default=4000)
     p.add_argument("--paralel", type=int, default=8)
     p.add_argument("--tarama-dk", type=float, default=40)
+    p.add_argument("--togu", action="store_true", help="kilavuz_dene: yalnız TOGÜ belgelerini dene")
+    p.add_argument("--togu-dk", type=float, default=75)
     p.add_argument("--ogrenci", default="4B")
     p.add_argument("--epoch", type=float, default=2)
     p.add_argument("--hizlandirici", default="NvidiaTeslaT4", choices=["NvidiaTeslaT4", "NvidiaTeslaP100"],
