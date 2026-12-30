@@ -51,6 +51,9 @@ if os.path.isfile(os.path.join(bilgi_paketi, "manifest.json")):
 
 # Akıl Hocası Gözlemci tarayıcı eklentisi (Chrome/Edge, MV3); ilk açılışta veri klasörüne kopyalanır
 datas.append((os.path.join(KOK, "gozlemci_eklenti"), "gozlemci_eklenti"))
+karar_dizini = os.path.join(KOK, "akil_hocasi", "kararlar")
+if os.path.isdir(karar_dizini):
+    datas.append((karar_dizini, os.path.join("akil_hocasi", "kararlar")))
 
 # Tarayıcıda açılan arayüzün dosyaları (web sürümüyle aynı)
 datas.append((os.path.join(KOK, "web", "kapi", "public"), "web_arayuzu"))

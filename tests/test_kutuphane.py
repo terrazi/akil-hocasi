@@ -144,3 +144,23 @@ def test_sayistay_karari_ayristirilir():
             return type("S", (), {"basarili": False, "hata": "zaman aşımı"})()
     i = Kapali()
     assert topla(i, "tkk", range(100))[0] == [] and i.n == 5       # yanıt vermeyen site zorlanmaz
+
+
+def test_sayistay_karari_cevaba_ayri_bolum_olarak_eklenir(tmp_path):
+    from akil_hocasi.answer.kararlar import KararDizini, dizin_yaz, karar_ekle
+    def k(no, konu, hukum, tarih="01.02.2020", kurul="TKK"):
+        return {"kimlik": f"SAY:{kurul}:{no}:{no}", "kurul": "Sayıştay Temyiz Kurulu", "tarih": tarih, "konu": konu,
+                "url": f"https://www.sayistay.gov.tr/KararlarTemyiz/Detay/{no}/", "metin": konu + "\n" + "Gerekçe. " * 60,
+                "dayanaklar": [hukum, "6085/55", "5018/71"]}
+    kararlar = [k(1, "Başka kurumda görevlendirilen öğretim elemanlarına geliştirme ödeneği ödenmesi", "2914/14"),
+                k(2, "Kantin taşınmazının kiraya verilmesinde gecikme cezası alınmaması", "2886/62"),
+                k(3, "Dosya kapsamındaki bilgi ve belgelerin incelenmesi sonucunda;", "4734/22"),
+                *[k(n, f"Yapım işinde imalat {n} için fazla hakediş", "4735/24") for n in range(10, 40)]]
+    yol = tmp_path / "s.jsonl.gz"
+    assert dizin_yaz(kararlar, yol) == len(kararlar)
+    d = KararDizini(yol)
+    s = karar_ekle({"duz_metin": "Cevap"}, "Başka üniversitede görevlendirilen hocanın geliştirme ödeneği kesilir mi?", ["2914/14"], d)
+    assert [x["kimlik"] for x in s["kararlar"]] == ["SAY:TKK:1:1"] and s["kararlar"][0]["hukum"] == ["2914/14"]
+    assert "dayanak değildir" in s["duz_metin"]
+    assert "kararlar" not in karar_ekle({}, "Babalık izni kaç gündür?", ["657/104"], d)
+    assert karar_ekle({}, "geliştirme ödeneği", [], KararDizini(tmp_path / "yok.gz")) == {}

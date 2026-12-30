@@ -85,7 +85,7 @@ gpu_imaji = (
     .pip_install("numpy>=1.26", "requests>=2.31", "beautifulsoup4>=4.12", "lxml>=5.0", "python-docx>=1.1",
                  "openpyxl>=3.1", "PyMuPDF>=1.24")
     .env(ORTAM)
-    .add_local_python_source("akil_hocasi")
+    .add_local_python_source("akil_hocasi", ignore=["**/__pycache__/**"])      # kararlar/*.gz de gider
 )
 
 # Küçük web kabı: yalnız isteği doğrular, işi kuyruğa bırakır ve sonucu yoklar (GPU kullanmaz)
@@ -94,7 +94,7 @@ web_imaji = (
     .pip_install("fastapi[standard]>=0.115", "python-docx>=1.1", "PyMuPDF>=1.24", "beautifulsoup4>=4.12",
                  "lxml>=5.0", "openpyxl>=3.1", "numpy>=1.26", "requests>=2.31")
     .env(ORTAM)
-    .add_local_python_source("akil_hocasi")
+    .add_local_python_source("akil_hocasi", ignore=["**/__pycache__/**"])      # kararlar/*.gz de gider
 )
 
 

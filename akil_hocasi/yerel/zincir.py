@@ -22,7 +22,7 @@ from ..answer.llm import BosModel
 from ..answer.modeller import Durum
 from ..answer.web_arastirma import TekArama, WebArama, cevaba_ekle, cevap_icin, on_bulgular
 from ..core.maskeleme import metni_maskele, tc_kimlik_gecerli
-from ..web.motor import cevap_sozlugu, tur_ozeti
+from ..web.motor import cevap_sozlugu, kararli, tur_ozeti
 from .depo import Depo, coz
 from .gemini import GeminiModeli
 
@@ -231,7 +231,7 @@ class Zincir:
             w = cevap_icin(hat, c, g["mod"], g["web"], lambda m: ilerleme(0, 0, m), yavas=kayit)
             if gozcu:
                 hat.model.hata = None                    # internet bölümü yazılamadıysa hazır resmî cevap atılmaz
-        return {"cevap": cevaba_ekle(cevap_sozlugu(c), w), "tur": tur_ozeti(c)}
+        return {"cevap": kararli(cevaba_ekle(cevap_sozlugu(c), w), c), "tur": tur_ozeti(c)}
 
     @staticmethod
     def _yazi(hat, g: dict, ilerleme, kayit: bool) -> dict:

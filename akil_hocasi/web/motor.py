@@ -68,6 +68,12 @@ def cevap_sozlugu(c: Cevap) -> dict:
     }
 
 
+def kararli(sozluk: dict, c: Cevap) -> dict:
+    """Aynı konudaki Sayıştay kararlarını ayrı bölüm olarak ekler (dayanak değildir)."""
+    from ..answer.kararlar import karar_ekle
+    return karar_ekle(sozluk, c.soru, [f"{k.pasaj.belge_kimlik}/{k.pasaj.madde_no}" for k in c.kaynaklar])
+
+
 def tur_ozeti(c: Cevap) -> dict:
     """Konuşmanın sonraki sorusuna bağlam olacak özet (ön kapı saklar ve sonraki soruyla geri gönderir)."""
     ozet = " ".join(x.metin for x in (c.kisa_cevap or c.dikkat)[:3]) or c.durum.value
@@ -118,7 +124,7 @@ class MotorCekirdegi:
             return c, w
 
         (c, w), olcum = self._calistir(is_)
-        return {"cevap": cevaba_ekle(cevap_sozlugu(c), w), "tur": tur_ozeti(c), "olcum": olcum, "surum": self.damga}
+        return {"cevap": kararli(cevaba_ekle(cevap_sozlugu(c), w), c), "tur": tur_ozeti(c), "olcum": olcum, "surum": self.damga}
 
     def yaz(self, istek: dict) -> dict:
         """Resmî yazı taslağı (bkz. web/yazi.py)."""

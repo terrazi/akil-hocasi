@@ -423,6 +423,11 @@ function webBolumu(w, on) {
     h("ul", { className: "siteler" }, ks.map((k) => h("li", {}, h("b", {}, k.kid + " "), guvenliAdres(k.url) ? h("a", { href: k.url, target: "_blank", rel: "noopener noreferrer" }, String(k.etiket)) : String(k.etiket), h("small", {}, " · " + k.alan + (k.resmi ? " · resmî site" : ""))))));
 }
 
+/** Aynı konudaki Sayıştay kararları: dayanak değildir, resmî sayfasına bağlanır. */
+const kararBolumu = (ks) => dizi(ks).length ? h("section", { className: "web kararlar" }, h("h3", {}, ikon("panel"), "Sayıştay kararları"),
+  h("p", { className: "not" }, "Benzer konudaki üniversite kararları. Cevabın dayanağı değildir; karar tarihindeki mevzuata göre verilmiştir, Daire kararı sonradan Temyiz Kurulunda değişmiş olabilir."),
+  h("ul", {}, ks.map((k) => h("li", {}, h("b", {}, `${k.kurul} · ${k.tarih}`), h("br"), String(k.konu) + " ", guvenliAdres(k.url) && h("a", { href: k.url, target: "_blank", rel: "noopener noreferrer" }, "Kararı aç ↗"))))) : null;
+
 // ---- sağdaki kaynak paneli: soruda geçen sözcükler vurgulu
 const dizi = (x) => Array.isArray(x) ? x : [];
 const no = (kid) => String(kid).replace(/^K/, "");
@@ -470,7 +475,7 @@ function sonuc(s, yer, yeni) {
       bolum("Kısa cevap", c.kisa_cevap, "duz"), c.acik_nokta && h("section", { className: "zemin-gri" }, h("h3", {}, "Açık kalan nokta"), h("p", {}, String(c.acik_nokta))),
       sinif === "gri" && webBolumu(c.web), bolum("Gerekçe", c.uygulama), bolum("Adımlar", c.adimlar, "", "ol"), sinif !== "gri" && webBolumu(c.web),
       dizi(c.belgeler).length ? h("section", {}, h("h3", {}, "Belgeler ve formlar"), h("p", { className: "cipler" }, c.belgeler.map((b) => { const ad = b.kod + (b.ad && b.ad !== b.kod ? " · " + b.ad : ""), u = guvenliAdres(b.url);
-        return u ? h("a", { className: "belge", href: u, target: "_blank", rel: "noopener noreferrer" }, ad) : h("span", { className: "belge" }, ad); }))) : null,
+        return u ? h("a", { className: "belge", href: u, target: "_blank", rel: "noopener noreferrer" }, ad) : h("span", { className: "belge" }, ad); }))) : null, kararBolumu(c.kararlar),
       bolum(sinif === "gri" ? "En yakın hükümler" : "Dikkat", c.dikkat, "zemin-sari"),
       bolum("Değerlendirme — Akıl Hocası'nın yorumu, kesin hüküm değildir", c.degerlendirme, "zemin-gri"), bolum("Önerilen yol", c.somut_yol, "zemin-ana"),
       kaynakZeka(c.yz), zamanBilgisi(s), ks.length ? h("section", { className: "dayanak" }, h("h3", {}, "Dayanak"), ks.map((k) => h("p", {}, h("button", { type: "button", onclick: () => kaynakGoster(c, k.kid) }, h("b", {}, `[${no(k.kid)}] `), String(k.etiket)),

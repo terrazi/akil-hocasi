@@ -385,6 +385,29 @@ def _kararlari_topla(arg, eldeki: list[dict]) -> list[dict]:
     return kayitlar
 
 
+def _karar_dizini(kararlar: list[dict]) -> None:
+    """Programın kullandığı küçük dizini üretip depoya işler; personel sorularında ne bulduğunu günlüğe basar."""
+    kok = Path(__file__).resolve().parents[1]
+    from akil_hocasi.answer.kararlar import DOSYA, KararDizini, dizin_yaz
+    n = dizin_yaz(kararlar)
+    print(f"\nKARAR DİZİNİ: {n} karar, {DOSYA.stat().st_size // 1024} KB")
+    d = KararDizini()
+    sorular = json.loads((kok / "kaggle" / "kullanici_sorulari.json").read_text("utf-8"))
+    bulunan = [(s, d.bul(s["soru"], s["beklenen_dayanak"])) for s in sorular]
+    print(f"Personel sorularının {sum(bool(b) for _, b in bulunan)}/{len(sorular)} tanesinde karar bulundu")
+    for s, b in [x for x in bulunan if x[1]][::9][:45]:
+        print(f"  ? {s['soru'][:130]}")
+        for k in b:
+            print(f"      {k['tarih']} {k['kimlik'][4:7]} {','.join(k['hukum'][:3])} | {k['konu'][:150]}")
+    git = ["git", "-c", "user.name=github-actions[bot]", "-c", "user.email=41898282+github-actions[bot]@users.noreply.github.com"]
+    subprocess.run([*git, "add", str(DOSYA)], cwd=kok, check=True)
+    if subprocess.run([*git, "diff", "--cached", "--quiet"], cwd=kok).returncode:
+        subprocess.run([*git, "commit", "-qm", f"Sayıştay karar dizini: {n} yükseköğretim kararı"], cwd=kok, check=True)
+        subprocess.run([*git, "pull", "-q", "--rebase", "origin", "main"], cwd=kok, check=True)
+        subprocess.run([*git, "push", "-q", "origin", "HEAD:main"], cwd=kok, check=True)
+        print("Dizin depoya işlendi")
+
+
 def _karar_dene(arg) -> None:
     """Sayıştay karar sayfalarını dener: --karar tkk:23335-23350,dk:25735-25745"""
     sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
@@ -476,6 +499,8 @@ def kilavuz_topla(arg) -> None:
     else:
         kaggle("datasets", "create", "-p", str(klasor), yakala=True)
     print(f"Paylaşıldı: {kilavuz_veri_seti()} ← {len(belgeler)} kılavuz")
+    if arg.karar_dk:
+        _karar_dizini(kararlar)
 
 
 def ayrinti_satiri(satir: str) -> str:
