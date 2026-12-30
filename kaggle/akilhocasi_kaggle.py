@@ -353,7 +353,8 @@ def kutuphane_hazirla(veri: Path, tarama_dk: float) -> tuple[object, list[dict]]
         for satir in togu_dosyalari[0].read_text("utf-8").splitlines():
             if satir.strip():
                 b = json.loads(satir)
-                if b.get("metin", "").strip():
+                # genelge paketten (denetlenmiş metin) gelir; 2809 ve 5237 çok uzun ve sorularla ilgisiz
+                if b.get("metin", "").strip() and b["kimlik"] not in ("MEV:20.5.20247", "2809", "5237"):
                     n_togu += k.belge_kaydet(**b) in ("yeni", "guncellendi")
         bildir(f"TOGÜ belgeleri (hazır): {n_togu} belge")
         if n_togu > 500:

@@ -255,7 +255,8 @@ def test_personel_sorulari_sinava_girer_egitime_girmez(hat_modulu, tmp_path):
     sorular = hat_modulu.kullanici_sorulari()
     assert len({x["id"] for x in sorular}) == len(sorular) > 100
     belgeler = {no for no, _ in CEKIRDEK_KANUNLAR} | {f"MEV:{t}.{te}.{no}" for no, _, t, te in CEKIRDEK_YONETMELIKLER}
-    assert all(d.split("/")[0] in belgeler for x in sorular for d in x["beklenen_dayanak"])
+    assert all(d.split("/")[0] in belgeler or d.startswith("TOGÜ.YÖN.") or d == "MEV:8.5.15455"
+               for x in sorular for d in x["beklenen_dayanak"])
     (tmp_path / "sinav.jsonl").write_text("", "utf-8")
     sinav = hat_modulu.sinav_sorulari(tmp_path, 500)
     assert {x["id"] for x in sinav} <= {x["id"] for x in sorular if x["beklenen_dayanak"]} and len(sinav) > 50

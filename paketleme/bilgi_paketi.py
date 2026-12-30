@@ -39,7 +39,17 @@ def main() -> int:
     belgeler = []
     bitis = time.monotonic() + BUTCE_SN
     ulasilamayan = 0
+    hazir = Path(__file__).resolve().parent / "mevzuat_metin"      # yalnız taranmış yayımlanan metinler (gözle denetlendi)
     for no, baslik, tur, kimlik, adresler in hedefler:
+        metin_dosyasi = hazir / f"{kimlik.replace(':', '_')}.txt"
+        if metin_dosyasi.is_file():
+            icerik = metin_dosyasi.read_bytes().replace(b"\r\n", b"\n")
+            (klasor / metin_dosyasi.name).write_bytes(icerik)
+            belgeler.append({"kimlik": kimlik, "baslik": baslik, "tur": "genelge", "url": adresler[0],
+                             "dosya": metin_dosyasi.name, "sha256": hashlib.sha256(icerik).hexdigest(),
+                             "kaynak_turu": "Mevzuat", "boyut": len(icerik)})
+            print(f"{baslik}: hazır metin, {len(icerik) // 1024} KB")
+            continue
         if time.monotonic() > bitis:
             print(f"UYARI: süre bütçesi ({BUTCE_SN // 60} dk) doldu; kalan belgeleri program ilk bağlantıda indirir")
             break

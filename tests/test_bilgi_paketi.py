@@ -132,3 +132,24 @@ def test_birim_mevzuati_kendi_kimligiyle_alinir(tmp_path):
     t._birim_mevzuati(Baglanti("https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=15405&MevzuatTur=8&MevzuatTertip=5",
                                "Sınav Yönetmeliği", "", "", ""), r)
     assert "/yonetmelik/8.5.15405.pdf" in istenen[0]
+
+
+def test_genelge_hazir_metinden_bolumlu_yuklenir(tmp_path):
+    """Tasarruf Genelgesi yalnız taranmış yayımlandı: denetlenmiş metin pakete girer, başlıklarına göre aranır."""
+    import hashlib
+    import json
+    from pathlib import Path
+    from types import SimpleNamespace
+
+    from akil_hocasi.library.bilgi_paketi import paketi_yukle
+    from akil_hocasi.library.db import Kutuphane
+    kaynak = Path(__file__).parents[1] / "paketleme" / "mevzuat_metin" / "MEV_20.5.20247.txt"
+    b = kaynak.read_bytes().replace(b"\r\n", b"\n")
+    (tmp_path / kaynak.name).write_bytes(b)
+    (tmp_path / "manifest.json").write_text(json.dumps({"belgeler": [{
+        "kimlik": "MEV:20.5.20247", "baslik": "Tasarruf Tedbirleri Genelgesi", "tur": "genelge", "url": "https://x",
+        "dosya": kaynak.name, "sha256": hashlib.sha256(b).hexdigest()}]}), "utf-8")
+    k = Kutuphane(tmp_path / "k.db")
+    assert paketi_yukle(SimpleNamespace(kutuphane=k), tmp_path)["yeni"] == 1
+    p = k.madde_getir("MEV:20.5.20247", "Bölüm: PERSONEL GİDERLERİ")
+    assert "68 inci maddesinin (B)" in p.metin and p.etiket.endswith("“PERSONEL GİDERLERİ” bölümü")

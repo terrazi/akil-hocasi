@@ -198,7 +198,7 @@ class Mevzuat:
 
 _MEVZUAT_DOSYA = re.compile(r"mevzuat\.gov\.tr/MevzuatMetin/(?:[a-z]+/)?(\d{1,2})\.(\d)\.(\d+)\.(?:pdf|docx?)", re.IGNORECASE)
 _MEVZUAT_SAYFA = re.compile(r"mevzuat\.gov\.tr/(?:anasayfa/)?mevzuat[a-z]*\?([^\"'\s]+)", re.IGNORECASE)
-MULGA_KANUNLAR = {"1111"}                 # birim sayfalarında hâlâ bağlantısı duran, yürürlükten kalkmış kanunlar
+MULGA_KANUNLAR = {"1111", "2809", "5237"}                 # alınmaz: 1111 yürürlükten kalktı; 2809 ve 5237 çok uzun, konu dışı
 _DONEMLIK = re.compile(r"performans prog|faaliyet rap|degerlendirme raporu|sonuc raporu|gerceklesme sonuc|"
                        r"uyum eylem plani|istatistik|memnuniyet anketi|yatirim|kesin hesap|mali durum")
 _BOS_BASLIK = re.compile(r"^(misyon|vizyon|organizasyon sema|tanitim$)|_sablon|mudurun mesaji")

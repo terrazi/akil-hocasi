@@ -57,6 +57,11 @@ def paketi_yukle(tarayici, klasor: Path | None = None) -> dict:
         if sha != k.get("sha256"):
             sonuc["hata"].append(f"{k['kimlik']}: bütünlük denetimi başarısız")
             continue
+        if dosya.suffix == ".txt":            # yalnız taranmış yayımlanan metnin denetlenmiş yazılı hâli
+            sonuc["yeni"] += int(tarayici.kutuphane.belge_kaydet(
+                tur=k["tur"], kimlik=k["kimlik"], baslik=k["baslik"], metin=icerik.decode("utf-8"), sha256=sha,
+                kaynak_url=k["url"], kaynak_turu=k.get("kaynak_turu", "Mevzuat")) == "yeni")
+            continue
         s = IndirmeSonucu(url=k["url"], durum=200, icerik=icerik, sha256=sha)
         try:
             durum = tarayici.belge_isle(s, rapor, tur=k["tur"], kimlik=k["kimlik"], baslik=k["baslik"],

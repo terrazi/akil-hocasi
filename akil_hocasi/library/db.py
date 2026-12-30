@@ -155,6 +155,8 @@ class Pasaj:
             from ..rehber.kilavuz import kilavuz_etiketi
             return kilavuz_etiketi(self.belge_baslik, self.madde_no, self.baslik)
         if self.madde_no and self.madde_no != "Giriş":
+            if self.madde_no.startswith("Bölüm: "):
+                return f"{self.belge_baslik}, “{self.madde_no[7:]}” bölümü"
             return f"{self.belge_baslik}, md. {self.madde_no}"
         return self.belge_baslik
 

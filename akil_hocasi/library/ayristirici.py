@@ -82,6 +82,34 @@ def atiflari_bul(metin: str) -> list[str]:
     return sonuc
 
 
+_BUYUK_BASLIK = re.compile(r"^[^\Wa-zçğıöşü\d_][^a-zçğıöşü\n]{7,89}$", re.MULTILINE)
+
+
+def _basliklara_bol(govde: str) -> list[MaddeParcasi]:
+    """Maddesiz uzun metin (genelge, usul ve esas): tek başına satırda duran BÜYÜK HARFLİ başlıklara göre bölümler.
+    En az dört başlık yoksa bölünmez. Bölümün kimliği başlığıdır; kaynakta madde numarası uydurulmaz."""
+    if len(govde) < 4000:
+        return []
+    basliklar = [m for m in _BUYUK_BASLIK.finditer(govde)
+                 if len(re.findall(r"[^\W\d_]", m.group())) >= 7 and not re.search(r"[:;/]|\.$", m.group().strip())
+                 and (m.start() == 0 or govde[:m.start()].endswith("\n\n")) and govde[m.end():m.end() + 2] == "\n\n"]
+    if len(basliklar) < 4:
+        return []
+    parcalar, adlar = [], set()
+    if giris := govde[:basliklar[0].start()].strip():
+        parcalar.append(MaddeParcasi("Giriş", giris, atiflar=atiflari_bul(giris)))
+    for i, m in enumerate(basliklar):
+        ad = " ".join(m.group().split())
+        metin = govde[m.start():basliklar[i + 1].start() if i + 1 < len(basliklar) else len(govde)].strip()
+        if ad in adlar or len(metin) < len(ad) + 40:
+            if parcalar:
+                parcalar[-1].metin += "\n\n" + metin
+            continue
+        adlar.add(ad)
+        parcalar.append(MaddeParcasi(f"Bölüm: {ad}", metin, baslik=ad, atiflar=atiflari_bul(metin)))
+    return parcalar
+
+
 def maddelere_bol(metin: str) -> list[MaddeParcasi]:
     """Metni maddelere böler. Madde başlığından önceki metin 'Giriş' parçası olur.
 
@@ -93,6 +121,8 @@ def maddelere_bol(metin: str) -> list[MaddeParcasi]:
     parcalar: list[MaddeParcasi] = []
     if not eslesmeler:
         govde = metin.strip()
+        if bolumler := _basliklara_bol(govde):
+            return bolumler
         return [MaddeParcasi("Giriş", govde, atiflar=atiflari_bul(govde))] if govde else []
 
     giris = metin[: eslesmeler[0].start()].strip()
