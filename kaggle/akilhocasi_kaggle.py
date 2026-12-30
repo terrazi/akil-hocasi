@@ -978,6 +978,11 @@ def gpu_sayisi() -> int:
         return 1
 
 
+def kullanici_sorulari() -> list[dict]:
+    yol = KOK / "kaggle" / "kullanici_sorulari.json"
+    return json.loads(yol.read_text("utf-8")) if yol.is_file() else []
+
+
 def sinav_sorulari(veri_k: Path, sinir: int) -> list[dict]:
     """Görülmemiş sınav soruları: gerçek (kurum görüşleri), kılavuz, sentetik; g,g,k,s dönüşümlü sıra."""
     from akil_hocasi.library.db import Kutuphane
@@ -1011,6 +1016,10 @@ def sinav_sorulari(veri_k: Path, sinir: int) -> list[dict]:
                                     "id": str(x.get("id", ""))})
                 except (ValueError, KeyError):
                     continue
+    # Personelin gerçek soruları (yalnız sınav; eğitime girmez). Dayanağı belli olanlar ölçülür.
+    kul = [x for x in kullanici_sorulari() if x["beklenen_dayanak"]]
+    sorular = [{"soru": x["soru"], "beklenen_dayanak": x["beklenen_dayanak"], "tur": "personel", "id": x["id"]}
+               for x in kul] + sorular
     from akil_hocasi.yz.oz_gelisim import belirsiz_gonderme
     once = len(sorular)
     sorular = [s for s in sorular if s["tur"] != "sentetik" or not belirsiz_gonderme(s["soru"])]
@@ -1083,6 +1092,11 @@ def tarama_testi(arg) -> None:
             if sa is not None:
                 sa.durdur()
             k.kapat()
+    for x in kullanici_sorulari():                 # hangi kaynaklar bulunuyor? (eksik mevzuat böyle görülür)
+        c = hat.cevapla(x["soru"], "derin", kayit=False, yalniz_tarama=True)
+        bildir(f"PERSONEL {x['id']} beklenen={','.join(x['beklenen_dayanak']) or '?'} "
+               f"sıra={_sira(c.tarama.get('sunulan', []), x['beklenen_dayanak'])} "
+               f"kaynak={','.join(c.tarama.get('sunulan', []))[:170]} | {x['soru'][:80]}")
     kayitlar, toplam = [], {}
     alinti = {"n": 0, "ilk kaynak": 0, "soruyu en çok karşılayan": 0}
     try:

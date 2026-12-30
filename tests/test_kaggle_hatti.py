@@ -250,7 +250,19 @@ def test_hat_tarama_izini_kaydeder(kutuphane):
     assert c.tarama["sunulan"] and set(c.tarama["sunulan"]) <= set(c.tarama["havuz"]) | set(c.tarama["sunulan"])
 
 
-def test_sinav_sorulari_sirasi_ve_yarilar(hat_modulu, tmp_path):
+def test_personel_sorulari_sinava_girer_egitime_girmez(hat_modulu, tmp_path):
+    from akil_hocasi.crawler.kaynaklar import CEKIRDEK_KANUNLAR, CEKIRDEK_YONETMELIKLER
+    sorular = hat_modulu.kullanici_sorulari()
+    assert len({x["id"] for x in sorular}) == len(sorular) > 100
+    belgeler = {no for no, _ in CEKIRDEK_KANUNLAR} | {f"MEV:{t}.{te}.{no}" for no, _, t, te in CEKIRDEK_YONETMELIKLER}
+    assert all(d.split("/")[0] in belgeler for x in sorular for d in x["beklenen_dayanak"])
+    (tmp_path / "sinav.jsonl").write_text("", "utf-8")
+    sinav = hat_modulu.sinav_sorulari(tmp_path, 500)
+    assert {x["id"] for x in sinav} <= {x["id"] for x in sorular if x["beklenen_dayanak"]} and len(sinav) > 50
+
+
+def test_sinav_sorulari_sirasi_ve_yarilar(hat_modulu, tmp_path, monkeypatch):
+    monkeypatch.setattr(hat_modulu, "kullanici_sorulari", list)
     satir = lambda **x: json.dumps(x, ensure_ascii=False) + "\n"  # noqa: E731
     (tmp_path / "gercek_sinav.jsonl").write_text(
         satir(id="g-1", soru="G1", beklenen_dayanak=["657/36"], tur="gercek")

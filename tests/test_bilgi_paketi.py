@@ -49,3 +49,16 @@ def test_mevzuat_metni_gecerliligi():
     assert not mevzuat_metni_gecerli("Mevzuat Bilgi Sistemi " * 200, "6245")          # genel sayfa
     adres = Mevzuat().kanun_adaylari("6245")
     assert adres[0].endswith("1.5.6245.pdf") and any(a.endswith("1.3.6245.pdf") for a in adres)
+
+
+def test_kurum_yonetmeligi_ve_genelge_dogrulamasi():
+    from akil_hocasi.crawler.kaynaklar import CEKIRDEK_YONETMELIKLER, MEVZUAT_ADI, Mevzuat, mevzuat_metni_gecerli
+    maddeler = " ".join(f"MADDE {i} – Harcama belgeleri şunlardır." for i in range(1, 80))
+    assert mevzuat_metni_gecerli("MERKEZÎ YÖNETİM HARCAMA BELGELERİ YÖNETMELİĞİ " + maddeler, "9815")   # numara metinde yok
+    assert not mevzuat_metni_gecerli("BAŞKA BİR YÖNETMELİK " + maddeler, "9815")
+    genelge = "Konu: Tasarruf Tedbirleri GENELGE 2024/7 " + "Kamu kaynakları tasarrufla kullanılır. " * 60
+    assert mevzuat_metni_gecerli(genelge, "20247")
+    assert not mevzuat_metni_gecerli(genelge.replace("2024/7", "2021/14"), "20247")                     # eski genelge
+    assert "/yonetmelik/7.5.9815.pdf" in Mevzuat().metin_adaylari("9815", 7)[0]
+    for no, ad, tur, tertip in CEKIRDEK_YONETMELIKLER:
+        assert Mevzuat().metin_adaylari(no, tur, tertip) and (no == "2646" or no in MEVZUAT_ADI), ad

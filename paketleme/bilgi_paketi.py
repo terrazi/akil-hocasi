@@ -21,7 +21,7 @@ from akil_hocasi.crawler.indirici import Indirici  # noqa: E402
 from akil_hocasi.crawler.kaynaklar import (CEKIRDEK_KANUNLAR, CEKIRDEK_YONETMELIKLER, Mevzuat,  # noqa: E402
                                           mevzuat_metni_gecerli)
 
-BUTCE_SN = 480                    # derlemeyi uzatmamak için toplam süre sınırı
+BUTCE_SN = 900                    # derlemeyi uzatmamak için toplam süre sınırı
 
 
 def main() -> int:

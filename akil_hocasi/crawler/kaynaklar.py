@@ -113,13 +113,42 @@ CEKIRDEK_KANUNLAR: list[tuple[str, str]] = [
     ("3071", "Dilekçe Hakkının Kullanılmasına Dair Kanun"),
     ("4982", "Bilgi Edinme Hakkı Kanunu"),
     ("6698", "Kişisel Verilerin Korunması Kanunu"),
+    ("4483", "Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun"),
 ]
 
 
-# (MevzuatNo, ad, MevzuatTur, MevzuatTertip): kanun dışındaki çekirdek mevzuat (21 = Cumhurbaşkanlığı yönetmeliği)
+# (MevzuatNo, ad, MevzuatTur, MevzuatTertip): kanun dışındaki çekirdek mevzuat (21 = Cumhurbaşkanlığı yönetmeliği,
+# 7 = kurum yönetmeliği, 9 = tebliğ, 3 = Bakanlar Kurulu yönetmeliği). Yenilenen yönetmeliğin YENİ numarası yazılır:
+# Taşınır Mal 2006/11545 → 9014 (2024), Ön Ödeme 2005/9913 → 9600 (2025).
+GENELGE = 20                       # Cumhurbaşkanlığı genelgesi: madde yapısı yoktur, Resmî Gazete'den de alınır
 CEKIRDEK_YONETMELIKLER: list[tuple[str, str, int, int]] = [
     ("2646", "Resmî Yazışmalarda Uygulanacak Usul ve Esaslar Hakkında Yönetmelik", 21, 5),
+    ("9014", "Taşınır Mal Yönetmeliği", 21, 5),
+    ("9600", "Ön Ödeme Usul ve Esasları Hakkında Yönetmelik", 21, 5),
+    ("3935", "Devlet Memurları Disiplin Yönetmeliği", 21, 5),
+    ("20112226", "Devlet Memurlarına Verilecek Hastalık Raporları ile Hastalık ve Refakat İznine İlişkin Usul ve "
+                 "Esaslar Hakkında Yönetmelik", 3, 5),
+    ("201811834", "Akademik Teşvik Ödeneği Yönetmeliği", 21, 5),
+    ("715754", "Sözleşmeli Personel Çalıştırılmasına İlişkin Esaslar", 21, 5),
+    ("9815", "Merkezî Yönetim Harcama Belgeleri Yönetmeliği", 7, 5),
+    ("10155", "Yurtiçinde ve Yurtdışında Görevlendirmelerde Uyulacak Esaslara İlişkin Yönetmelik", 7, 5),
+    ("4713", "Mal Alımları Denetim Muayene ve Kabul İşlemlerine Dair Yönetmelik", 7, 5),
+    ("4714", "Hizmet Alımları Muayene ve Kabul Yönetmeliği", 7, 5),
+    ("13354", "Kamu İhale Genel Tebliği", 9, 5),
+    ("12918", "Hizmet Alımı İhaleleri Uygulama Yönetmeliği", 7, 5),
+    ("23065", "Yükseköğretim Kurumları Bilimsel Araştırma Projeleri Hakkında Yönetmelik", 7, 5),
+    ("20247", "Tasarruf Tedbirleri Genelgesi (Cumhurbaşkanlığı, 2024/7)", GENELGE, 5),
 ]
+# İndirilen metnin başında aranan ad (numara metinde her zaman geçmez: kurum yönetmeliği, 2011/2226 gibi)
+MEVZUAT_ADI = {"9014": "tasinir mal yonetmeligi", "9600": "on odeme usul ve esaslari",
+               "3935": "devlet memurlari disiplin yonetmeligi", "20112226": "hastalik ve refakat iznine",
+               "201811834": "akademik tesvik odenegi yonetmeligi", "715754": "sozlesmeli personel calistirilmasina",
+               "9815": "yonetim harcama belgeleri yonetmeligi", "10155": "yurtdisinda gorevlendirmelerde uyulacak",
+               "4713": "mal alimlari denetim", "4714": "hizmet alimlari muayene", "13354": "kamu ihale genel tebligi",
+               "12918": "hizmet alimi ihaleleri uygulama yonetmeligi", "23065": "bilimsel arastirma projeleri",
+               "20247": "tasarruf tedbirleri"}
+GENELGE_GUNU = {"20247": "20240517"}      # Resmî Gazete günü; dosya sıra numarası denenerek bulunur
+_TUR_ADI = {7: "KurumVeKurulusYonetmeligi", 9: "Teblig", 21: "CumhurbaskanligiYonetmelikleri"}
 RESMI_YAZISMA_KIMLIGI = "MEV:21.5.2646"
 
 
@@ -128,9 +157,18 @@ class Mevzuat:
 
     def metin_adaylari(self, no: str, tur: int, tertip: int = 5) -> list[str]:
         """Kanun dışı mevzuat (yönetmelik vb.) metni için denenecek adresler."""
+        if tur == GENELGE:
+            gun = GENELGE_GUNU[no]
+            rg = f"{ResmiGazete.TABAN}/{gun[:4]}/{gun[4:6]}/{gun}"
+            return ([f"{self.TABAN}/MevzuatMetin/CumhurbaskanligiGenelgeleri/{gun}-{no[4:]}.pdf"]
+                    + [f"{rg}-{i}.pdf" for i in range(1, 13)])
+        kok = f"{self.TABAN}/MevzuatMetin/" + {7: "yonetmelik/", 9: "teblig/"}.get(tur, "")
+        uretilen = [f"{self.TABAN}/File/GeneratePdf?mevzuatNo={no}&mevzuatTur={_TUR_ADI[tur]}&mevzuatTertip={tertip}"
+                    ] if tur in (7, 9) else []
         return [
-            f"{self.TABAN}/MevzuatMetin/{tur}.{tertip}.{no}.pdf",
-            f"{self.TABAN}/MevzuatMetin/{tur}.{tertip}.{no}.doc",
+            f"{kok}{tur}.{tertip}.{no}.pdf",
+            f"{kok}{tur}.{tertip}.{no}.doc",
+            *uretilen,
             f"{self.TABAN}/mevzuat?MevzuatNo={no}&MevzuatTur={tur}&MevzuatTertip={tertip}",
         ]
 
@@ -149,7 +187,12 @@ def mevzuat_metni_gecerli(metin: str, no: str) -> bool:
     if len(metin or "") < 1500:
         return False
     k = katla(metin)
-    if not re.search(rf"(?<!\d){re.escape(no)}(?!\d)", k):
+    if no in MEVZUAT_ADI:
+        if MEVZUAT_ADI[no] not in re.sub(r"\s+", " ", k[:4000]):
+            return False
+        if no in GENELGE_GUNU:                     # aynı günün başka metinleri bu genelgeyi anabilir: sayısı da aranır
+            return f"{no[:4]}/{no[4:]}" in k[:4000] and "genelge" in k[:4000]
+    elif not re.search(rf"(?<!\d){re.escape(no)}(?!\d)", k):
         return False
     return len(re.findall(r"\bmadde\s+\d", k)) >= 3
 
