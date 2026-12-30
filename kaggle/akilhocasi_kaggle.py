@@ -293,6 +293,18 @@ def katalog_modeli(kimlik: str) -> Path:
     return ModelIndirici(GECICI / "modeller").indir(Katalog().getir(kimlik), None)
 
 
+def siralama_kur(bin_klasoru: Path):
+    """Yeniden sıralama modeli (programdakiyle aynı): (SiralamaModeli, sunucu); açılamazsa (None, None)."""
+    try:
+        from akil_hocasi.yz.siralama import SUNUCU_EKI, SiralamaModeli
+        s = sunucu(katalog_modeli("bge-reranker-v2-m3"), "anlam", bin_klasoru, 8192, ek=list(SUNUCU_EKI), havuzlama="rank")
+        bildir("Yeniden sıralama modeli açık")
+        return SiralamaModeli(s), s
+    except Exception as e:  # noqa: BLE001 - yokluğu sınavı durdurmaz, ama günlükte açıkça görünür
+        bildir(f"YENİDEN SIRALAMA OLMADAN sınanıyor ({e})")
+        return None, None
+
+
 # ---------------------------------------------------------------------------- kütüphane ve servisler
 def servisler(k, anlam=None):
     from akil_hocasi.answer.dogrulama import DogrulamaMotoru
@@ -1358,6 +1370,7 @@ def sina(veri_k: Path, bin_k: Path, temel: Path, yeni: Path, sinir: int, bitis: 
         bildir(f"Anlam araması olmadan sınanıyor ({e})")
     kart = gpu_sayisi()
     sunucular, sonuclar = {}, {}
+    ss = None
     try:
         for i, (ad, yol) in enumerate((("temel", temel), ("yeni", yeni))):
             onceki = os.environ.get("CUDA_VISIBLE_DEVICES")
@@ -1371,12 +1384,14 @@ def sina(veri_k: Path, bin_k: Path, temel: Path, yeni: Path, sinir: int, bitis: 
                 else:
                     os.environ["CUDA_VISIBLE_DEVICES"] = onceki
 
+        yeniden, ss = siralama_kur(bin_k)
         for ad, sv in sunucular.items():
             sv.tohum = 3407                       # iki model aynı koşulda: fark rastlantıdan değil modelden gelsin
             sema_yoklamasi(sv, ad, bin_k if ad == "temel" else None)
 
         def calis(ad: str) -> None:
             s = servisler(k, anlam)
+            s.hat.yeniden = yeniden
             s.hat.model = SunucuModeli(sunucular[ad], ad, dusunme_destegi=False)
             liste = sonuclar.setdefault(ad, [])
             for n, soru in enumerate(sorular, 1):
@@ -1400,8 +1415,9 @@ def sina(veri_k: Path, bin_k: Path, temel: Path, yeni: Path, sinir: int, bitis: 
     finally:
         for sv in sunucular.values():
             sv.durdur()
-        if sa:
-            sa.durdur()
+        for x in (sa, ss):
+            if x:
+                x.durdur()
     n = min(len(sonuclar.get("temel", [])), len(sonuclar.get("yeni", [])))
     ortak = [i for i in range(n) if sonuclar["temel"][i] is not None and sonuclar["yeni"][i] is not None]
     eski = karne_hesapla([sonuclar["temel"][i] for i in ortak])

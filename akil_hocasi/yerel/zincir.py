@@ -215,6 +215,7 @@ class Zincir:
     def _hatla(self, model, is_: Callable, tur: str, gorev: dict, bildir) -> dict:
         hat = copy.copy(self.s.hat)
         hat.anlam = self.s.yz.anlam
+        hat.yeniden = getattr(self.s.yz, "siralama", None)
         g = hat.model = _Gozcu(model) if model.hazir else model
         sonuc = is_(hat, gorev, lambda _a, _t, m: bildir(f"{AD.get(tur, 'Kütüphane')}: {m}"), tur == "yerel")
         if model.hazir and g.hata is not None:

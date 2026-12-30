@@ -248,7 +248,12 @@ def _sahte_getiriciler():
         yol.write_bytes(b"GGUF sahte anlam modeli")
         return yol, {"kimlik": "anlam-sinama", "havuzlama": "last", "talimat": ""}
 
-    return {"model_getir": model_getir, "anlam_getir": anlam_getir}
+    def sira_getir(klasor, bildir):
+        yol = klasor / "sira-sinama.gguf"
+        yol.write_bytes(b"GGUF sahte siralama modeli")
+        return yol, {"kimlik": "sira-sinama"}
+
+    return {"model_getir": model_getir, "anlam_getir": anlam_getir, "sira_getir": sira_getir}
 
 
 def _sha(yol: Path) -> str:
@@ -265,6 +270,7 @@ def test_hazirlik_ve_motor_kurulumu(tmp_path, sahte_exe):
     assert surum == json.loads((veri / "surum.json").read_text("utf-8")) == surum_oku(veri)
     assert surum["kutuphane"]["belge"] == 2 and surum["kutuphane"]["vektor"] > 0
     assert surum["model"]["dosya"] == "model/akilhocasi-4b-sinama.gguf" and surum["anlam"]["dosya"].startswith("modeller/")
+    assert surum["sira"]["dosya"] == "modeller/sira-sinama.gguf"
     assert any("vektörlendi" in i for i in iletiler)
     rehber = json.loads((veri / "rehber.json").read_text("utf-8"))
     assert {"EBYS", "MYS", "KBS"} <= {r["kimlik"] for r in rehber}

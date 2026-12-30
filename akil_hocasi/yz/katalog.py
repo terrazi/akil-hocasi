@@ -17,7 +17,7 @@ from dataclasses import asdict, dataclass, field
 class ModelTanimi:
     kimlik: str
     ad: str
-    tur: str                    # "sohbet" | "anlam"
+    tur: str                    # "sohbet" | "anlam" | "sira"
     depo: str                   # Hugging Face deposu
     desen: str                  # dosya adı deseni (regex)
     yaklasik_gb: float
@@ -49,6 +49,8 @@ VARSAYILAN_KATALOG: list[ModelTanimi] = [
                 r"Q8_0\.gguf$", 0.64, 3.5, oncelik=60, aciklama="Anlamsal arama (100+ dil, Türkçe dahil)",
                 ek={"havuzlama": "last", "sorgu_talimati": "Given a question from a Turkish public university "
                     "administrative employee, retrieve the legislation articles that answer it"}),
+    ModelTanimi("bge-reranker-v2-m3", "Sıralama modeli (BGE)", "sira", "gpustack/bge-reranker-v2-m3-GGUF",
+                r"Q4_K_M\.gguf$", 0.44, 11.5, oncelik=60, aciklama="Bulunan maddeleri soruya göre yeniden dizer"),
 ]
 
 
@@ -69,7 +71,7 @@ class Katalog:
             try:
                 m = ModelTanimi(**{k: v for k, v in g.items() if k in ModelTanimi.__dataclass_fields__})
                 re.compile(m.desen)
-                if m.tur in ("sohbet", "anlam") and "/" in m.depo:
+                if m.tur in ("sohbet", "anlam", "sira") and "/" in m.depo:
                     self.modeller[m.kimlik] = m
                     n += 1
             except (TypeError, re.error):

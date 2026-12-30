@@ -175,7 +175,7 @@ def surum_oku(veri: Path) -> dict:
     return surum
 
 
-def hat_kur(kutuphane, model=None, anlam=None):
+def hat_kur(kutuphane, model=None, anlam=None, yeniden=None):
     """Cevap hattı: Kaggle sınavındaki kurulumla aynı (canlı arama sağlayıcısı ve öğrenme kaydı yok)."""
     from ..answer.dogrulama import DogrulamaMotoru
     from ..answer.hat import CevapHatti
@@ -183,8 +183,10 @@ def hat_kur(kutuphane, model=None, anlam=None):
     from ..cekirdek.strateji import StratejiDeposu
     from ..crawler.beyaz_liste import BIRINCIL
     from ..rehber import SistemRehberi
-    return CevapHatti(kutuphane, DogrulamaMotoru(kutuphane, BIRINCIL), model=model, strateji=StratejiDeposu(kutuphane),
-                      dersler=DersHafizasi(kutuphane), anlam=anlam, rehber=SistemRehberi(kutuphane))
+    hat = CevapHatti(kutuphane, DogrulamaMotoru(kutuphane, BIRINCIL), model=model, strateji=StratejiDeposu(kutuphane),
+                     dersler=DersHafizasi(kutuphane), anlam=anlam, rehber=SistemRehberi(kutuphane))
+    hat.yeniden = yeniden
+    return hat
 
 
 def kur(yollar: MotorYollari, gpu_katmani: int = 999, baglam: int = 8192, is_parcacigi: int = 2,
@@ -208,13 +210,14 @@ def kur(yollar: MotorYollari, gpu_katmani: int = 999, baglam: int = 8192, is_par
         from ..yz.sunucu import LlamaSunucusu
 
         def sunucu_ac(model_yolu: str, tur: str, havuzlama: str = "last"):
-            s = LlamaSunucusu(model_yolu, tur, baglam, is_parcacigi, yollar.llama, gecici,
-                              ["-ngl", str(gpu_katmani)], havuzlama)
+            ek = ["-ngl", str(gpu_katmani)] + (SUNUCU_EKI if havuzlama == "rank" else [])
+            s = LlamaSunucusu(model_yolu, tur, baglam, is_parcacigi, yollar.llama, gecici, ek, havuzlama)
             s.baslat(zaman_asimi=900)
             return s
 
     from ..library.db import Kutuphane
     from ..yz.anlam import VARSAYILAN_TALIMAT, AnlamDizini
+    from ..yz.siralama import SUNUCU_EKI, SiralamaModeli
     from ..yz.sunucu import SunucuModeli
     sunucular: list = []
     kutuphane = Kutuphane(yerel_db)
@@ -240,7 +243,16 @@ def kur(yollar: MotorYollari, gpu_katmani: int = 999, baglam: int = 8192, is_par
         sv = sunucu_ac(str(veri / surum["model"]["dosya"]), "sohbet", "last")
         sunucular.append(sv)
         model = SunucuModeli(sv, surum["model"].get("kimlik", "model"), dusunme_destegi=False)
-        hat = hat_kur(kutuphane, model, anlam)
+        yeniden = None
+        sira = surum.get("sira") or {}
+        if sira.get("dosya"):
+            try:
+                ss = sunucu_ac(str(veri / sira["dosya"]), "anlam", "rank")
+                sunucular.append(ss)
+                yeniden = SiralamaModeli(ss)
+            except Exception as e:  # noqa: BLE001 - isteğe bağlı parça: yokluğu cevabı engellemez
+                log.warning("Sıralama modeli açılamadı: %s", e)
+        hat = hat_kur(kutuphane, model, anlam, yeniden)
     except Exception:
         kapat()
         raise

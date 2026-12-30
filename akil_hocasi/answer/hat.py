@@ -339,6 +339,7 @@ class CevapHatti:
         self.dersler = dersler          # ders hafızası
         self.anlam = anlam              # anlam dizini (vektör araması)
         self.rehber = rehber            # sistem rehberi (kullanım kılavuzları)
+        self.yeniden = None             # yeniden sıralama modeli (yz/siralama.py); yoksa arama sırası kullanılır
         self._yerel = threading.local()          # gelişim sınavına özel durum (kullanıcı soruları etkilenmez)
 
     # ------------------------------------------------------------------ ayar ve ders erişimi
@@ -690,6 +691,13 @@ class CevapHatti:
         sabit_id = {p.madde_id for p in sabit}
         kalan = sorted((p for p in havuz.values() if p.madde_id not in sabit_id),
                        key=lambda x: (x.belge_turu in ("emsal", "ipucu"), -x.skor))
+        if self.yeniden is not None and self.yeniden.hazir:
+            # Sistem kılavuzu bölümleri yerinde kalır (kullanım soruları ayrı ölçülür); maddeler soruya göre yeniden dizilir
+            kilavuz = [p for p in sabit if p.belge_kimlik.startswith("KLV:")]
+            dizilecek = [p for p in sabit if p not in kilavuz] + kalan
+            sira = self.yeniden.diz(cevap.soru or istek, [f"{p.belge_baslik} {p.baslik}\n{ilgili_parca(p.metin, cevap.soru or istek, 600)}"
+                                                           for p in dizilecek[:20]])
+            sabit, kalan = kilavuz, [dizilecek[i] for i in sira] + dizilecek[20:]
         sirali = cesitle(sabit + kalan, max(n, 10), sabit=len(sabit))
         cevap.tarama["sirali"] = [f"{p.belge_kimlik}/{p.madde_no}" for p in sirali]     # ölçüm: kaynak sayısı etkisi
         pasajlar = cesitle(sabit + kalan, n, sabit=len(sabit))

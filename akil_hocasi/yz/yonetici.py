@@ -22,6 +22,7 @@ from .anlam import VARSAYILAN_TALIMAT, AnlamDizini
 from .donanim import bellek_gb, ozet
 from .indirici import ModelIndirici, kurulu_modeller
 from .katalog import Katalog, ModelTanimi
+from .siralama import SUNUCU_EKI, SiralamaModeli
 from .sunucu import LlamaSunucusu, ModelHatasi, SunucuModeli, env_model_klasoru, sunucu_exe
 
 log = logging.getLogger("akilhocasi")
@@ -36,8 +37,10 @@ class YZYoneticisi:
         self.indirici = ModelIndirici(self.model_klasoru(), ayarlar.al("yz.ayna", ""), ayarlar.al("yz.ortak_klasor", ""))
         self.sohbet_sunucusu: LlamaSunucusu | None = None
         self.anlam_sunucusu: LlamaSunucusu | None = None
+        self.sira_sunucusu: LlamaSunucusu | None = None
         self.model = BosModel()
         self.anlam = AnlamDizini(kutuphane)
+        self.siralama = SiralamaModeli()
         self.son_hata = ""
         self._kilit = threading.RLock()
 
@@ -131,10 +134,10 @@ class YZYoneticisi:
 
     def eksik_kurulum(self) -> list[ModelTanimi]:
         eksik = []
-        for tur in ("sohbet", "anlam"):
+        for tur in ("sohbet", "anlam", "sira"):
             if self.secili(tur) is None:
                 m = self.onerilen(tur)
-                if m:
+                if m and (tur != "sira" or m.en_az_bellek_gb <= bellek_gb()[0] + 0.5):   # az bellekte sıralama modeli kurulmaz
                     eksik.append(m)
         return eksik
 
@@ -192,7 +195,8 @@ class YZYoneticisi:
             "anlam_calisiyor": bool(self.anlam_sunucusu and self.anlam_sunucusu.calisiyor()),
             "model_adi": self.model.ad, "hazir": self.model.hazir, "son_hata": self.son_hata,
             "anlam_ilerleme": self.anlam.ilerleme() if self.anlam.hazir else (0, 0),
-            "onerilen": {t: (m.kimlik if (m := self.onerilen(t)) else None) for t in ("sohbet", "anlam")},
+            "onerilen": {t: (m.kimlik if (m := self.onerilen(t)) else None) for t in ("sohbet", "anlam", "sira")},
+            "sira": self.secili("sira"), "sira_calisiyor": self.siralama.hazir,
             "olcum": getattr(self.model, "olcum", {}),
         }
 
@@ -206,7 +210,7 @@ class YZYoneticisi:
     def sil(self, kimlik: str) -> bool:
         for m in self.kurulu():
             if m["kimlik"] == kimlik:
-                calisan = self.sohbet_sunucusu if m["tur"] == "sohbet" else self.anlam_sunucusu
+                calisan = self._sunucusu(m["tur"])
                 if calisan and calisan.calisiyor() and Path(calisan.model_yolu).resolve() == Path(m["yol"]).resolve():
                     raise ModelHatasi("Çalışan model silinemez; önce başka bir model seçin")
                 if self.ayarlar.al(f"yz.{m['tur']}_modeli", "") == kimlik:
@@ -217,8 +221,11 @@ class YZYoneticisi:
                 return True
         return False
 
+    def _sunucusu(self, tur: str) -> LlamaSunucusu | None:
+        return {"sohbet": self.sohbet_sunucusu, "sira": self.sira_sunucusu}.get(tur, self.anlam_sunucusu)
+
     def _calisiyor(self, tur: str) -> bool:
-        s = self.sohbet_sunucusu if tur == "sohbet" else self.anlam_sunucusu
+        s = self._sunucusu(tur)
         return bool(s and s.calisiyor())
 
     # ------------------------------------------------------------------ çalıştırma
@@ -242,6 +249,17 @@ class YZYoneticisi:
                 except ModelHatasi as e:
                     self.son_hata = f"Anlam modeli: {e}"
                     log.warning(self.son_hata)
+            r = self.secili("sira")
+            if exe and r and not self._calisiyor("sira"):
+                try:
+                    if ilerleme:
+                        ilerleme("Sıralama modeli başlatılıyor")
+                    sunucu = LlamaSunucusu(r["yol"], "anlam", 8192, is_parcacigi, exe, self.yollar.gunluk, SUNUCU_EKI, "rank")
+                    sunucu.baslat(ilerleme=ilerleme)
+                    self.sira_sunucusu = sunucu
+                    self.siralama.baglan(sunucu)
+                except ModelHatasi as e:                 # isteğe bağlı parça: yokluğu cevabı engellemez
+                    log.warning("Sıralama modeli: %s", e)
             s = self._sohbet_secimi()
             if exe and s and not self._calisiyor("sohbet"):
                 try:
@@ -297,6 +315,11 @@ class YZYoneticisi:
                 if self.sohbet_sunucusu:
                     self.sohbet_sunucusu.durdur()
                 self.sohbet_sunucusu, self.model = None, BosModel()
+            elif m["tur"] == "sira":
+                if self.sira_sunucusu:
+                    self.sira_sunucusu.durdur()
+                self.sira_sunucusu = None
+                self.siralama.baglan(None)
             else:
                 if self.anlam_sunucusu:
                     self.anlam_sunucusu.durdur()
@@ -306,10 +329,11 @@ class YZYoneticisi:
 
     def durdur(self) -> None:
         with self._kilit:
-            for s in (self.sohbet_sunucusu, self.anlam_sunucusu):
+            for s in (self.sohbet_sunucusu, self.anlam_sunucusu, self.sira_sunucusu):
                 if s:
                     s.durdur()
-            self.sohbet_sunucusu = self.anlam_sunucusu = None
+            self.sohbet_sunucusu = self.anlam_sunucusu = self.sira_sunucusu = None
+            self.siralama.baglan(None)
             self.model = BosModel()
             self.anlam.baglan(None, "")
 

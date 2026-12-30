@@ -402,6 +402,7 @@ class AnaPencere(QMainWindow):
         self.kurulum_metni = ""
         self.s.hat.model = yz.model
         self.s.hat.anlam = yz.anlam
+        self.s.hat.yeniden = yz.siralama
         if yz.model.hazir:
             yz.eski_surumleri_sil()
             if not yz.kurulum_plani():

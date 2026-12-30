@@ -32,6 +32,12 @@ def _kokler(metin: str) -> set[str]:
     return {s[:5] for s in re.findall(r"[a-z]{4,}", katla(metin))} - _DURAK
 
 
+def _ikililer(metin: str) -> set[tuple[str, str]]:
+    """Yan yana geçen sözcük kökleri ('geliş','öden'): tek tek ortak sözcükten çok daha güvenilir konu işareti."""
+    k = [s[:5] for s in re.findall(r"[a-z]{4,}", katla(metin))]
+    return {(a, b) for a, b in zip(k, k[1:]) if a not in _DURAK and b not in _DURAK}
+
+
 def konu_cumlesi(konu: str, metin: str) -> str:
     """Kararın kendi konu cümlesi; ilk satır kalıp bir ifadeyse sonraki anlamlı satır."""
     for s in [konu, *metin.splitlines()[:6]]:
@@ -68,6 +74,10 @@ class KararDizini:
                 if self.yol.is_file():
                     for s in gzip.decompress(self.yol.read_bytes()).decode("utf-8").splitlines():
                         k = json.loads(s)
+                        k["konu"] = re.sub(r"^[A-Z]\)\s*", "", k["konu"])
+                        if not re.match(r"[A-ZÇĞİÖŞÜ…“\"0-9(]", k["konu"]):
+                            continue                                  # yarım cümle: konusu anlaşılmıyor
+                        k["_ikili"] = _ikililer(k["konu"])
                         k["_konu"], k["_kok"] = _kokler(k["konu"]), set(k["kok"].split())
                         self._kararlar.append(k)
                 df = Counter(x for k in self._kararlar for x in k["_kok"] | k["_konu"])
@@ -82,7 +92,7 @@ class KararDizini:
         if len(kokler) < 2:
             return []
         toplam = sum(self._idf[x] for x in kokler)
-        hukumler, puanli = set(hukumler), []
+        hukumler, puanli, ikililer = set(hukumler), [], _ikililer(soru)
         for k in kararlar:
             ortak = kokler & k["_konu"]
             if not ortak:
@@ -90,15 +100,16 @@ class KararDizini:
             konu = sum(self._idf[x] for x in ortak) / toplam
             govde = sum(self._idf[x] for x in kokler & (k["_kok"] - ortak)) / toplam
             hukum = bool(hukumler & set(k["hukum"]))
-            if (len(ortak) >= 2 and konu >= (0.22 if hukum else 0.38)) or (len(ortak) >= 3 and konu >= 0.3):
-                puanli.append((konu + 0.4 * govde + 0.3 * hukum + 0.1 * k["kimlik"].startswith("SAY:TKK"),
+            ikili = len(ikililer & k["_ikili"])
+            if ikili and ((hukum and konu >= 0.25) or (len(ortak) >= 3 and konu >= 0.5)):
+                puanli.append((konu + 0.4 * govde + 0.3 * hukum + 0.1 * min(ikili, 3) + 0.1 * k["kimlik"].startswith("SAY:TKK"),
                                _gun(k["tarih"]), k))
         puanli.sort(key=lambda x: (round(x[0], 1), x[1]), reverse=True)
-        sonuc, gorulen = [], set()
+        sonuc, gorulen = [], []
         for _, _, k in puanli:
-            iz = katla(k["konu"])[:80]
-            if iz not in gorulen:                      # aynı konunun ardışık ilamları bir kez
-                gorulen.add(iz)
+            iz = k["_konu"]                            # aynı konunun ardışık ilamları bir kez
+            if not any(len(iz & g) >= 0.6 * len(iz | g) for g in gorulen):
+                gorulen.append(iz)
                 sonuc.append({a: k[a] for a in ("kimlik", "kurul", "tarih", "url", "konu", "hukum")})
             if len(sonuc) == sinir:
                 break

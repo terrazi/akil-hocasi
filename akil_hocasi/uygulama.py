@@ -130,6 +130,7 @@ def servisleri_kur() -> Servisler:
                      depo=depo, cevrimici_mi=cevrimici_mi,
                      ogrenme=ogrenme if ayarlar.al("ogrenme.acik", True) else None, siralayici=siralayici,
                      strateji=strateji, dersler=dersler, anlam=yz.anlam, rehber=rehber)
+    hat.yeniden = yz.siralama
     # Kaynak havuzu: eklenti gözlemleri ve gömülü tarayıcı motoru aynı değerlendiriciye ve dosya kuyruğuna akar
     from .gozlem.dosya_kuyrugu import DosyaKuyrugu
     from .gozlem.eslestirme import yerel_mesajlasma_kaydet

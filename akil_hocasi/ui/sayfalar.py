@@ -1216,7 +1216,7 @@ class ZekaSayfasi(QWidget):
             satirlar.append(f"<span style='color:{R['kirmizi']};'>{html.escape(d['son_hata'])}</span>")
         self.model_durum.setText("<br>".join(satirlar))
         kurulu = {m["kimlik"]: m for m in self.s.yz.kurulu()}
-        secili = {t: (d.get(t) or {}).get("kimlik") for t in ("sohbet", "anlam")}
+        secili = {t: (d.get(t) or {}).get("kimlik") for t in ("sohbet", "anlam", "sira")}
         bellek = don.get("bellek_gb", 0) or 0
         modeller = sorted(self.s.yz.katalog.modeller.values(), key=lambda m: (m.tur != "sohbet", -m.oncelik))
         ozeller = self.s.yz.ozel_modeller()
@@ -1246,7 +1246,7 @@ class ZekaSayfasi(QWidget):
             durum = ("Kullanılıyor" if secili.get(m.tur) == m.kimlik else "Kurulu" if m.kimlik in kurulu else
                      "Aday (yarışta denenir)" if m.aday else "—")
             for j, metin in enumerate((m.ad + (f" — {m.aciklama}" if m.aciklama else ""),
-                                       "Danışma" if m.tur == "sohbet" else "Anlam araması",
+                                       {"sohbet": "Danışma", "sira": "Madde sıralama"}.get(m.tur, "Anlam araması"),
                                        f"{m.yaklasik_gb:g} GB", uygun, durum)):
                 self.model_tablosu.setItem(i, j, QTableWidgetItem(metin))
 

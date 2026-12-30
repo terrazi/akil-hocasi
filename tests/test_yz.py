@@ -197,21 +197,67 @@ def test_anlam_dizini_ve_hibrit_arama(kutuphane, tmp_path, sahte_exe):
         s.durdur()
 
 
-def test_yz_yoneticisi_secer_baslatir_ve_degistirir(kutuphane, tmp_path, sahte_exe):
+def test_yeniden_siralama(kutuphane, tmp_path, sahte_exe, monkeypatch):
+    """Maddeler modelin puanıyla yeniden dizilir; model yoksa ya da hata verirse arama sırası korunur."""
+    import contextlib
+    import io
+
+    from akil_hocasi.answer.dogrulama import DogrulamaMotoru
+    from akil_hocasi.answer.hat import CevapHatti
+    from akil_hocasi.crawler.beyaz_liste import BIRINCIL
+    from akil_hocasi.yz.siralama import SiralamaModeli
+    cagri = []
+
+    class Sahte:
+        hata = None
+
+        def calisiyor(self):
+            return True
+
+        @contextlib.contextmanager
+        def _post(self, yol, govde, sure):
+            cagri.append(govde)
+            if self.hata:
+                raise self.hata
+            n = len(govde["documents"])
+            yield io.BytesIO(json.dumps({"results": [{"index": i, "relevance_score": i} for i in range(n)][::-1]}).encode())
+
+    sv = Sahte()
+    m = SiralamaModeli(sv)
+    sira = m.diz("soru", [f"m{i}" for i in range(25)])
+    assert sorted(sira) == list(range(25)) and sira[20:] == [20, 21, 22, 23, 24] and sira.index(19) < sira.index(10)
+    m.diz("soru", [f"m{i}" for i in range(25)])
+    assert len(cagri) == 1                                                      # aynı soru ikinci kez hesaplanmaz
+    sv.hata = ModelHatasi("kapalı")
+    assert m.diz("başka", ["a", "b"]) == [0, 1] and SiralamaModeli().diz("x", ["a", "b"]) == [0, 1]
+    sv.hata = None
+    hat = CevapHatti(kutuphane, DogrulamaMotoru(kutuphane, BIRINCIL))
+    soru = "hizmet süresine göre yıllık izin kaç gün"
+    once = [k.pasaj.madde_no for k in hat.cevapla(soru, kayit=False).kaynaklar]
+    hat.yeniden = m
+    n0 = len(cagri)
+    c = hat.cevapla(soru, kayit=False)
+    assert once and c.kaynaklar and len(cagri) > n0
+
+
+def test_yz_yoneticisi_secer_baslatir_ve_degistirir(kutuphane, tmp_path, sahte_exe, monkeypatch):
+    from akil_hocasi.yz import yonetici
+    monkeypatch.setattr(yonetici, "bellek_gb", lambda: (16.0, 8.0))
     from akil_hocasi.config import Ayarlar, Yollar
     from akil_hocasi.yz.yonetici import YZYoneticisi
     yollar = Yollar(tmp_path / "veri").olustur()
     ayarlar = Ayarlar(yollar.ayarlar)
     ayarlar.ayarla("yz.sunucu_yolu", sahte_exe)
     yz = YZYoneticisi(yollar, ayarlar, kutuphane)
-    assert {m.tur for m in yz.eksik_kurulum()} == {"sohbet", "anlam"}
+    assert {m.tur for m in yz.eksik_kurulum()} == {"sohbet", "anlam", "sira"}
     _model_dosyasi(yollar.modeller, "qwen3.5-0.8b", "sohbet")
     _model_dosyasi(yollar.modeller, "qwen3-embedding-0.6b", "anlam")
     _model_dosyasi(yollar.modeller, "qwen3.5-2b", "sohbet")
+    _model_dosyasi(yollar.modeller, "bge-reranker-v2-m3", "sira")
     assert not yz.eksik_kurulum()
     try:
         d = yz.baslat()
-        assert d["sohbet_calisiyor"] and d["anlam_calisiyor"] and yz.model.hazir
+        assert d["sohbet_calisiyor"] and d["anlam_calisiyor"] and d["sira_calisiyor"] and yz.model.hazir
         assert yz.secili("sohbet")["kimlik"] == "qwen3.5-2b"                    # kurulu olanların en iyisi
         assert yz.anlam.hazir and yz.anlam.eksikleri_isle() > 0
         with pytest.raises(ModelHatasi):

@@ -22,6 +22,7 @@ from .motor import KUTUPHANE_YOLU, SURUM_DOSYASI, MotorHatasi
 from .surum import kod_ozeti, surum_damgasi
 
 ANLAM_KIMLIK = "qwen3-embedding-0.6b"
+SIRA_KIMLIK = "bge-reranker-v2-m3"
 REHBER_DOSYASI = "rehber.json"
 
 
@@ -75,10 +76,24 @@ def _anlam_getir(klasor: Path, bildir: Callable[[str], None]) -> tuple[Path, dic
                  "talimat": tanim.ek.get("sorgu_talimati", "")}
 
 
+def _sira_getir(klasor: Path, bildir: Callable[[str], None]) -> tuple[Path, dict] | None:
+    """Yeniden sıralama modeli; indirilemezse motor onsuz kurulur."""
+    from ..yz.indirici import ModelIndirici
+    from ..yz.katalog import Katalog
+    tanim = Katalog().getir(SIRA_KIMLIK)
+    try:
+        bildir(f"Sıralama modeli: {tanim.ad}")
+        return ModelIndirici(Path(klasor)).indir(tanim, None), {"kimlik": tanim.kimlik}
+    except Exception as e:  # noqa: BLE001 - isteğe bağlı parça
+        bildir(f"Sıralama modeli indirilemedi, onsuz devam ediliyor: {e}")
+        return None
+
+
 def hazirla(veri: Path, gecici: Path, model_kimlik: str = "", llama: str = "", llama_exe: str = "",
             gpu_katmani: int = 999, is_parcacigi: int = 2, bildir: Callable[[str], None] = print,
             model_getir: Callable[..., tuple[Path, dict]] | None = None,
             anlam_getir: Callable[..., tuple[Path, dict]] | None = None,
+            sira_getir: Callable[..., tuple[Path, dict] | None] | None = None,
             sunucu_ac: Callable[..., object] | None = None, kod: str = "") -> dict:
     """Birimi hazırlar ve surum.json içeriğini döndürür. Çağıran, ardından birimi kalıcılaştırır (commit)."""
     veri, gecici = Path(veri), Path(gecici)
@@ -89,6 +104,7 @@ def hazirla(veri: Path, gecici: Path, model_kimlik: str = "", llama: str = "", l
 
     model_yolu, model = (model_getir or _model_getir)(model_kimlik, veri / "model", bildir)
     anlam_yolu, anlam = (anlam_getir or _anlam_getir)(veri / "modeller", bildir)
+    sira = (sira_getir or _sira_getir)(veri / "modeller", bildir)
 
     if sunucu_ac is None:
         from ..yz.sunucu import LlamaSunucusu
@@ -140,11 +156,12 @@ def hazirla(veri: Path, gecici: Path, model_kimlik: str = "", llama: str = "", l
 
     kod = kod or kod_ozeti()
     surum = {
-        "damga": surum_damgasi(kod, model["sha256"], ozet, anlam["kimlik"], llama),
+        "damga": surum_damgasi(kod, model["sha256"], ozet, anlam["kimlik"] + ("+" + sira[1]["kimlik"] if sira else ""), llama),
         "kod": kod,
         "llama": llama,
         "model": {**model, "dosya": model_yolu.relative_to(veri).as_posix()},
         "anlam": {**anlam, "dosya": anlam_yolu.relative_to(veri).as_posix()},
+        **({"sira": {**sira[1], "dosya": sira[0].relative_to(veri).as_posix()}} if sira else {}),
         "kutuphane": {"ozet": ozet, "belge": belge, "madde": madde, "vektor": vektor},
         "hazirlandi": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
     }
