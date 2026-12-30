@@ -430,6 +430,7 @@ class CevapHatti:
         for alt in [a for a in alt_sorular if a != istek]:
             self._tara(alt, ek, havuz, n_aday)
         self._baslik_tara(istek, havuz)
+        self._konu_tara(istek, havuz, cevap)
         sabit = self._anilan_maddeler(istek, havuz)
         kilavuzdan = self._kilavuz_tara(istek, havuz, sabit)
         cevap.tarama["sabit"] = sabit
@@ -573,6 +574,25 @@ class CevapHatti:
         for i, p in enumerate(eslesen):
             p = havuz.setdefault(p.madde_id, p)
             p.skor = max(p.skor, tavan * (1.0 if i == 0 else 0.85))
+
+    KONU_REHBERI = False      # ölçülmeden açılmaz (Kaggle tarama denemesi: "konu rehberi")
+
+    def _konu_tara(self, istek: str, havuz: dict[int, Pasaj], cevap: Cevap) -> None:
+        """Sık sorulan konunun bilinen maddeleri aday listesine girer (library/konu_rehberi: yalnız yol gösterir,
+        metin vermez). Maddeyi yine sıralama ve model seçer."""
+        if not self.KONU_REHBERI:
+            return
+        from ..library.konu_rehberi import belge_ipuclari, hukumler
+        tavan = max((p.skor for p in havuz.values()), default=1.0) or 1.0
+        bulunan = hukumler(istek, self.kutuphane)
+        for i, (_, p) in enumerate(bulunan):
+            p = havuz.setdefault(p.madde_id, p)
+            p.skor = max(p.skor, tavan * (0.95 if i == 0 else 0.85))
+        belgeler = belge_ipuclari(istek)
+        for b in belgeler:
+            for p in sorted((p for p in havuz.values() if p.belge_kimlik == b), key=lambda x: -x.skor)[:2]:
+                p.skor = max(p.skor, tavan * 0.85)
+        cevap.tarama["konu"] = [ad for ad, _ in bulunan] + belgeler
 
     def _anilan_maddeler(self, istek: str, havuz: dict[int, Pasaj]) -> list[int]:
         """Soruda açıkça anılan maddeler ("2547 sayılı Kanunun 39 uncu maddesi", "68/B maddesi") havuza girer ve

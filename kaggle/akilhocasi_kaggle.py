@@ -1192,14 +1192,14 @@ def tarama_testi(arg) -> None:
                f"soru: {r['soru'][:260]}".replace("\n", " "))
 
 
-TARAMA_DENEMELERI = [            # (ad, strateji ayarı, ANLAM_BAS, ANLAM_ADIM)
-    ("bugünkü", 0.5, 0.85, 0.05), ("12 anlam adayı", 1.0, 0.85, 0.05), ("12 aday, yavaş azalma", 1.0, 0.85, 0.03),
-    ("12 aday, güçlü", 1.0, 0.95, 0.03), ("12 aday, çok güçlü", 1.0, 1.05, 0.04)]
+TARAMA_DENEMELERI = [            # (ad, strateji ayarı, ANLAM_BAS, ANLAM_ADIM); 30 Aralık: birleştirme ayarları fark etmedi
+    ("bugünkü", 0.5, 0.85, 0.05), ("konu rehberi", 0.5, 0.85, 0.05)]
 
 
 def tarama_denemeleri(hat, anlam, sorular: list[dict]) -> None:
     """Birleştirme ayarlarını aynı sorularda karşılaştırır (sorgu vektörleri bir kez hesaplanır). Seçim 'ayar'
-    yarısına göre yapılır, 'kontrol' yarısı genel iyileşme olduğunu doğrular."""
+    yarısına göre yapılır, 'kontrol' yarısı genel iyileşme olduğunu doğrular. Konu rehberinin kararı 'gercek' (forum)
+    grubuna göre verilir: personel sorularının dayanaklarını rehberi yazan eşledi, orada sonuç şişkin çıkar."""
     if anlam is not None:
         asil, bellek = anlam.sorgu_vektoru, {}
         anlam.sorgu_vektoru = lambda q: bellek[q] if q in bellek else bellek.setdefault(q, asil(q))
@@ -1208,12 +1208,13 @@ def tarama_denemeleri(hat, anlam, sorular: list[dict]) -> None:
     for ad, agirlik, bas_, adim in TARAMA_DENEMELERI:
         t0 = time.monotonic()
         hat.ANLAM_BAS, hat.ANLAM_ADIM = bas_, adim
+        hat.KONU_REHBERI = ad.startswith("konu")
         hat.ayar = lambda y, a, w=agirlik: w if a == "anlam_agirligi" else asil_ayar(y, a)
         s: dict[str, list] = {}
         for x in sorular:
             c = hat.cevapla(x["soru"], "derin", kayit=False, yalniz_tarama=True)
             sira = _sira(c.tarama.get("sirali", []), x["beklenen_dayanak"])
-            grup = x["tur"] if x["tur"] in ("kilavuz", "sentetik") else "gercek"
+            grup = x["tur"] if x["tur"] in ("kilavuz", "sentetik", "personel") else "gercek"
             for g in (_yari(x["id"] or x["soru"][:80]), grup):
                 s.setdefault(g, []).append((sira, bool(_sira(c.tarama.get("havuz", []), x["beklenen_dayanak"]))))
         for g, v in sorted(s.items()):

@@ -355,8 +355,27 @@ def _togu_derle(arg) -> list[dict]:
     return belgeler
 
 
+def _karar_dene(arg) -> None:
+    """Sayıştay karar sayfalarını dener: --karar tkk:23335-23350,dk:25735-25745"""
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+    from akil_hocasi.crawler.indirici import Indirici
+    from akil_hocasi.crawler.kararlar import topla
+    ind = Indirici(istek_arasi_sn=2.0)
+    for parca in arg.karar.split(","):
+        kurul, _, aralik = parca.partition(":")
+        bas, _, son = aralik.partition("-")
+        kararlar, sayac = topla(ind, kurul, range(int(bas), int(son or bas) + 1), print)
+        print(f"\nKARAR {parca}: yükseköğretim {len(kararlar)}; {sayac}")
+        for k in kararlar[:12]:
+            print(f"  · {k.kimlik} | {k.tarih} | {k.bilgiler.get('Kararın Konusu', '')} | {k.konu[:160]} | "
+                  f"{','.join(k.dayanaklar)} | {len(k.metin)}")
+
+
 def kilavuz_dene(arg) -> None:
     """Kılavuz toplayıcıyı ve ayrıştırıcıyı gerçek resmî sitelerde dener (Kaggle gerekmez)."""
+    if arg.karar:
+        _karar_dene(arg)
+        return
     if arg.togu:
         _togu_derle(arg)
         return
@@ -704,6 +723,7 @@ def main() -> None:
     p.add_argument("--paralel", type=int, default=8)
     p.add_argument("--tarama-dk", type=float, default=40)
     p.add_argument("--togu", action="store_true", help="kilavuz_dene/kilavuz_topla: yalnız TOGÜ belgeleri")
+    p.add_argument("--karar", default="", help="kilavuz_dene: Sayıştay kararları (tkk:23340-23348)")
     p.add_argument("--togu-dk", type=float, default=75)
     p.add_argument("--ogrenci", default="4B")
     p.add_argument("--epoch", type=float, default=2)

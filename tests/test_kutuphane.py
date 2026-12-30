@@ -99,3 +99,36 @@ def test_mulga_yalniz_butunuyle_kaldirilan_madde(tmp_path):
     k.db.commit()
     k.kapat()
     assert not Kutuphane(yol).madde_getir("657", "22").mulga
+
+
+def test_konu_rehberi_maddeyi_metniyle_dogrular(tmp_path):
+    from akil_hocasi.library.db import Kutuphane
+    from akil_hocasi.library.konu_rehberi import KONULAR, hukumler, konular
+    assert len({k.ad for k in KONULAR}) == len(KONULAR) > 60
+    assert konular("Babalık izni kaç gün?")[0].ad == "Mazeret izni"
+    k = Kutuphane(tmp_path / "k.db")
+    metin = ("Mazeret izni\nMadde 104 – Memura eşinin doğum yapması hâlinde on gün babalık izni verilir.\n"
+             "Hastalık\nMadde 105 – Bu madde bütünüyle başka bir konuyu düzenler.\n")
+    k.belge_kaydet(tur="kanun", kimlik="657", baslik="657", metin=metin, sha256="a")
+    assert [p.madde_no for _, p in hukumler("Babalık izni kaç gün?", k)] == ["104"]
+    assert hukumler("Refakat izni kaç aydır?", k) == []            # madde metni konuyu taşımıyor: eşleme kullanılmaz
+
+
+def test_sayistay_karari_ayristirilir():
+    from akil_hocasi.crawler.kararlar import karar_adresi, karar_ayristir, topla
+    html = ("<html><body><nav>Menü</nav><ul><li><b>Kamu İdaresi Türü</b>: Yüksek Öğretim Kurumları</li><li><b>Yılı</b>: 2019</li>"
+            "<li><b>Tutanak No</b>: 41818</li><li><b>Tutanak Tarihi</b>: 26.4.2016</li><li><b>Kararın Konusu</b>: Personel Mevzuatı</li>"
+            "</ul><p>Konu: Ek ders ücreti ödenmesi hk.</p><p>2914 sayılı Yükseköğretim Personel Kanununun 11 inci maddesinde "
+            + "ek ders ücreti düzenlenmiştir. " * 15 + "</p></body></html>")
+    k = karar_ayristir(html, karar_adresi("tkk", 7))
+    assert k.yuksekogretim and k.tarih == "26.4.2016" and k.dayanaklar == ["2914/11"] and k.konu.startswith("Ek ders")
+    assert karar_ayristir("<p>Kayıt bulunamadı</p>", karar_adresi("tkk", 8)) is None
+
+    class Kapali:
+        n = 0
+
+        def getir(self, url):
+            self.n += 1
+            return type("S", (), {"basarili": False, "hata": "zaman aşımı"})()
+    i = Kapali()
+    assert topla(i, "tkk", range(100))[0] == [] and i.n == 5       # yanıt vermeyen site zorlanmaz

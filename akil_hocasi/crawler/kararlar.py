@@ -1,0 +1,98 @@
+"""Sayıştay Temyiz Kurulu ve Daire kararları: resmî siteden tek tek, yalnız yükseköğretimle ilgili olanlar.
+
+Kararlar hüküm değildir; bir hükmün denetimde nasıl uygulandığını gösterir. Bu yüzden cevabın dayanağı olmaz, tarihiyle
+birlikte ayrı gösterilir (dayandığı mevzuat sonradan değişmiş olabilir; Daire kararı Temyiz Kurulunda kalkabilir).
+"""
+
+from __future__ import annotations
+
+import re
+from dataclasses import dataclass, field
+
+from ..core.turkce import katla
+
+TABAN = "https://kararlar.sayistay.gov.tr"
+KURULLAR = {"tkk": "Sayıştay Temyiz Kurulu", "dk": "Sayıştay Dairesi"}
+_ETIKETLER = ("Kamu İdaresi Türü", "Yılı", "Dairesi", "Dosya No", "Tutanak No", "Tutanak Tarihi", "Karar No", "İlam No",
+              "Karar Tarihi", "Kararın Konusu")
+_KANUN = re.compile(r"(?<!\d)(\d{3,4}) sayılı[^.;]{0,90}?(?:Kanun\w*|KHK)[^.;]{0,40}?(?<!\d)(\d{1,3})\s*['’(]?\s*"
+                    r"(?:n?[iıuü]nc[iıuü]|[iıuü]nc[iıuü]|nc[iıuü]|c[iıuü]|inci|\.)\s*madde", re.IGNORECASE)
+
+
+@dataclass
+class Karar:
+    kimlik: str                      # SAY:TKK:41818
+    kurul: str
+    url: str
+    konu: str
+    metin: str
+    bilgiler: dict[str, str] = field(default_factory=dict)
+    dayanaklar: list[str] = field(default_factory=list)      # ["2914/11", …]
+
+    @property
+    def tarih(self) -> str:
+        return self.bilgiler.get("Tutanak Tarihi") or self.bilgiler.get("Karar Tarihi", "")
+
+    @property
+    def yuksekogretim(self) -> bool:
+        return "ogretim" in katla(self.bilgiler.get("Kamu İdaresi Türü", ""))
+
+
+def karar_adresi(kurul: str, no: int) -> str:
+    return f"{TABAN}/{kurul}/?krr={no}"
+
+
+def karar_ayristir(html: bytes | str, url: str) -> Karar | None:
+    """Karar sayfasını ayırır; etiketleri olmayan sayfa (boş numara, hata sayfası) None döner."""
+    from bs4 import BeautifulSoup
+    corba = BeautifulSoup(html, "lxml")
+    for e in corba(["script", "style", "nav", "header", "footer", "form"]):
+        e.decompose()
+    satirlar = [s for s in (re.sub(r"\s+", " ", x).strip(" •:") for x in corba.get_text("\n").splitlines()) if s]
+    bilgiler, son = {}, 0
+    for i, s in enumerate(satirlar):
+        for e in _ETIKETLER:
+            if e not in bilgiler and katla(s).startswith(katla(e)):
+                deger = s[len(e):].strip(" :") or (satirlar[i + 1] if i + 1 < len(satirlar) else "")
+                if deger:
+                    bilgiler[e], son = deger[:160], max(son, i + (0 if s[len(e):].strip(" :") else 1))
+    if "Kamu İdaresi Türü" not in bilgiler:
+        return None
+    govde = [s for s in satirlar[son + 1:] if not re.match(r"(kararı yazdır|ilgili daire kararı)", s, re.IGNORECASE)]
+    metin = "\n".join(govde)
+    if len(metin) < 300:
+        return None
+    m = re.search(r"/(tkk|dk)/\?krr=(\d+)", url)
+    kurul, no = (m.group(1), m.group(2)) if m else ("", "")
+    dayanak = list(dict.fromkeys(f"{a}/{b}" for a, b in _KANUN.findall(metin)))[:12]
+    konu = re.sub(r"^konu\s*:?\s*", "", govde[0], flags=re.IGNORECASE)[:400]
+    return Karar(f"SAY:{kurul.upper()}:{bilgiler.get('Tutanak No') or bilgiler.get('Karar No') or no}:{no}",
+                 KURULLAR.get(kurul, "Sayıştay"), url, konu, metin, bilgiler, dayanak)
+
+
+def topla(indirici, kurul: str, numaralar, ilerleme=lambda m: None, durdur=lambda: False) -> tuple[list[Karar], dict]:
+    """Verilen numaraları sırayla okur (robots.txt ve bekleme süresi İndirici'dedir). Site art arda yanıt vermezse
+    zorlamadan bırakır."""
+    kararlar, sayac, ust_uste = [], {"okunan": 0, "bos": 0, "hata": 0, "diger_idare": 0}, 0
+    for no in numaralar:
+        if durdur():
+            break
+        s = indirici.getir(karar_adresi(kurul, no))
+        if not s.basarili:
+            sayac["hata"] += 1
+            sayac.setdefault("ilk_hata", str(getattr(s, "hata", ""))[:200])
+            ust_uste += 1
+            if ust_uste >= 5:
+                ilerleme("Site yanıt vermiyor, toplama durduruldu")
+                break
+            continue
+        ust_uste = 0
+        sayac["okunan"] += 1
+        k = karar_ayristir(s.icerik, karar_adresi(kurul, no))
+        if k is None:
+            sayac["bos"] += 1
+        elif not k.yuksekogretim:
+            sayac["diger_idare"] += 1
+        else:
+            kararlar.append(k)
+    return kararlar, sayac
