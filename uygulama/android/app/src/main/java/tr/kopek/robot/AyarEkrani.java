@@ -263,7 +263,7 @@ public final class AyarEkrani extends Activity {
     for (final Tercihler.Tanim t : Tercihler.tanimlar()) {
       if (!t.grup.equals(sonGrup)) {
         sonGrup = t.grup;
-        String ad = t.grup.equals("ses") ? "Ses kanalları ve konuşma sesi" : t.grup.equals("kopek") ? "Köpek sesleri" : t.grup.equals("davranis") ? "Davranış" : "Yürüme";
+        String ad = t.grup.equals("ses") ? "Ses kanalları ve konuşma sesi" : t.grup.equals("kopek") ? "Köpek sesleri" : t.grup.equals("davranis") ? "Davranış" : t.grup.equals("kisi") ? "Kişi tanıma" : "Yürüme";
         TextView g = yazi(ad, false);
         g.setTypeface(null, android.graphics.Typeface.BOLD);
         g.setPadding(0, dp(12), 0, 0);

@@ -30,7 +30,7 @@ public final class IzDeposu {
 
   private static final int ORNEK_SINIRI = 8;
   private final Depo depo;
-  private final double eminEsik, olasiEsik, enAzFark;
+  private double eminEsik, olasiEsik, enAzFark;
   private final int enCok;
   private final Map<String, List<float[]>> izler = new LinkedHashMap<>();
   private int boyut = 0;
@@ -48,6 +48,19 @@ public final class IzDeposu {
     this.enAzFark = enAzFark;
     this.enCok = enCok;
     yukle();
+  }
+
+  /** Eşikleri sonradan değiştirir (ayarlardaki "titizlik" için). */
+  public synchronized void esikAta(double eminEsik, double olasiEsik, double enAzFark) {
+    this.eminEsik = eminEsik;
+    this.olasiEsik = olasiEsik;
+    this.enAzFark = enAzFark;
+  }
+
+  /** İki izin birbirine benzerliği (-1..1); biri geçersizse ya da boyutları farklıysa -1. */
+  public static double benzerlik(float[] a, float[] b) {
+    float[] x = duzle(a), y = duzle(b);
+    return x == null || y == null || x.length != y.length ? -1 : ic(x, y);
   }
 
   /** Vektörü birim uzunluğa getirir; geçersizse (boş, sıfır, sayı olmayan değer) null döner. */

@@ -72,7 +72,8 @@ public final class RobotHizmeti extends Service implements Eylemci.Telefon {
   IzDeposu sesIzleri;
   /** Sesi öğretilmekte olan kişi ve kalan örnek sayısı ("benim adım Ahmet" dedikten sonraki üç cümle). */
   private volatile String tanitilan;
-  private volatile int tanitmaKalan;
+  private int tanitmaKalan, tanitmaDeneme, tanitmaAlinan;
+  private float[] tanitmaIlk;
   SharedPreferences kayit;
   ExecutorService isler;
   private ScheduledExecutorService saat;
@@ -119,8 +120,7 @@ public final class RobotHizmeti extends Service implements Eylemci.Telefon {
     saat = Executors.newScheduledThreadPool(2);
     kisiTanima = new KisiTanima(this);
     kopekSesi = new KopekSesi(this);
-    // Eşikler gerçek seslerle telefonda ayarlanmalı; şimdilik temkinli başlangıç değerleri.
-    sesIzleri = new IzDeposu(new DosyaDepo(new File(getFilesDir(), "ses-izleri.txt")), 0.55, 0.40, 0.10, 15);
+    sesIzleri = new IzDeposu(new DosyaDepo(new File(getFilesDir(), "ses-izleri.txt")), 0.65, 0.35, 0.10, 15);
     konusma = new Konusma(this, tercih, ses, kopekSesi, new Konusma.Dinleyici() {
       @Override
       public void basladi(boolean robottan, int sureMs) {
@@ -442,29 +442,43 @@ public final class RobotHizmeti extends Service implements Eylemci.Telefon {
     if (s != null && konusanKisi != null) s.kapat(konusanKisi, sonSohbetMs);
   }
 
+  /**
+   * Ayarlardaki titizliğe göre eşikler: {tanıdım, tanımadım, ikinci adayla en az fark}. Arada kalan benzerlikte
+   * karar verilmez, konuşan kişi değişmez. Değerler yapay seslerle bilgisayarda ölçüldü
+   * (veri/ses_sinama); gerçek aile sesleriyle telefonda gerekirse ayarlardan değiştirilir.
+   */
+  private static final double[][] TITIZLIK = {{0.55, 0.35, 0.10}, {0.65, 0.35, 0.10}, {0.72, 0.35, 0.15}};
+
   /** Cümlenin sesinden konuşanı bulur; tanıtma sürüyorsa sesi o kişiye öğretir. */
   private void kisiBul(short[] kayit, int adet) {
     try {
+      if (!tercih.acik("kisi.tanima")) return;
       float[] iz = kisiTanima.iz(kayit, adet);
-      if (iz == null) return;  // model hazır değil ya da cümle çok kısa
       String t = tanitilan;
       if (t != null) {
-        if (sesIzleri.ogret(t, iz)) {
+        // İlk örnek koşulsuz alınır; sonrakiler ona benzemeliyse alınır (araya başkası girerse sesi karışmasın).
+        if (iz != null && (tanitmaIlk == null || IzDeposu.benzerlik(tanitmaIlk, iz) >= 0.45) && sesIzleri.ogret(t, iz)) {
+          if (tanitmaIlk == null) tanitmaIlk = iz;
+          tanitmaAlinan++;
+          tanitmaKalan--;
           konusanKisi = t;
-          if (--tanitmaKalan <= 0) {
-            tanitilan = null;
-            konusma.soyle("Tamam " + t + ", sesini öğrendim.");
-          }
+        }
+        if (tanitmaKalan <= 0 || --tanitmaDeneme <= 0) {
+          tanitilan = null;
+          if (tanitmaAlinan > 0) konusma.soyle("Tamam " + t + ", sesini öğrendim.");
         }
         return;
       }
+      if (iz == null) return;  // model hazır değil ya da cümle çok kısa
+      double[] e3 = TITIZLIK[Math.max(0, Math.min(2, tercih.al("kisi.titizlik")))];
+      sesIzleri.esikAta(e3[0], e3[1], e3[2]);
       IzDeposu.Eslesme e = sesIzleri.tani(iz);
       if (e != null && e.emin) {
         if (!e.etiket.equals(konusanKisi)) {
           sohbetiKapat();
           konusanKisi = e.etiket;
         }
-      } else if (e == null && !sesIzleri.etiketler().isEmpty() && konusanKisi != null) {  // tanımadığı bir ses
+      } else if (e == null && !sesIzleri.etiketler().isEmpty() && konusanKisi != null) {  // kimseye benzemeyen bir ses
         sohbetiKapat();
         konusanKisi = null;
       }
@@ -623,8 +637,11 @@ public final class RobotHizmeti extends Service implements Eylemci.Telefon {
         if (c.tanitilan != null) {
           konusanKisi = c.tanitilan;
           if (kisiTanima.hazir()) {  // sonraki üç cümlenin sesi bu kişiye öğretilir
+            tanitmaKalan = 3;  // üç örnek yeter; kısa cümleler sayılmaz, en çok altı cümle beklenir
+            tanitmaDeneme = 6;
+            tanitmaAlinan = 0;
+            tanitmaIlk = null;
             tanitilan = c.tanitilan;
-            tanitmaKalan = 3;
           }
         }
         if (c.unutulan != null) {

@@ -129,7 +129,7 @@ public final class EylemSinama {
     System.out.println("0. Tercihler ve ses kanalları");
     Bellek tDepo = new Bellek();
     Tercihler t = new Tercihler(tDepo);
-    bekle(t.al("ses.cikis") == 0 && t.al("ses.perde") == 160 && Tercihler.tanimlar().size() == 17, "varsayılanlar");
+    bekle(t.al("ses.cikis") == 0 && t.al("ses.perde") == 140 && Tercihler.tanimlar().size() == 19, "varsayılanlar");
     bekle(!t.yaz("ses.cikis", 7) && !t.yaz("yok", 1) && t.yaz("ses.cikis", 2) && t.yaz("hareket.surekliSn", 2), "aralık denetimi");
     Tercihler t2 = new Tercihler(tDepo);
     bekle(t2.al("ses.cikis") == 2 && t2.al("hareket.surekliSn") == 2 && t2.al("ses.giris") == 0, "tercihler kalıcı");

@@ -236,6 +236,22 @@ public final class BellekSinama {
     }
     bekle(temiz && bm.kisiler().size() <= 15 && bm.kisi("Ayşe") == null || temiz && bm.kisi("Ayşe").bilgiler.size() <= 30, "20.000 rastgele cümle ve model çıktısı çökertmedi");
 
+    // --- eşik değiştirme ve iki izin benzerliği (ayarlardaki titizlik, tanıtmada tutarlılık denetimi) ---
+    Random re = new Random(11);
+    float[] ali = rastgele(re, 192), veli = rastgele(re, 192);
+    IzDeposu ie = new IzDeposu(new Kayit(), 0.65, 0.35, 0.10, 15);
+    ie.ogret("Ali", ali);
+    ie.ogret("Veli", veli);
+    float[] aliBenzeri = ornek(re, ali, 0.9);  // benzerliği 0,7 dolayında
+    double bnz = IzDeposu.benzerlik(ali, aliBenzeri);
+    bekle(bnz > 0.55 && bnz < 0.9 && Math.abs(IzDeposu.benzerlik(ali, ali) - 1) < 1e-6 && IzDeposu.benzerlik(ali, veli) < 0.3, "iki izin benzerliği (" + String.format("%.2f", bnz) + ")");
+    bekle(IzDeposu.benzerlik(ali, new float[10]) == -1 && IzDeposu.benzerlik(null, ali) == -1 && IzDeposu.benzerlik(ali, new float[192]) == -1, "geçersiz izde benzerlik -1");
+    IzDeposu.Eslesme e1 = ie.tani(aliBenzeri);
+    ie.esikAta(bnz + 0.05, 0.35, 0.10);
+    IzDeposu.Eslesme e2 = ie.tani(aliBenzeri);
+    ie.esikAta(bnz + 0.05, bnz + 0.02, 0.10);
+    bekle(e1 != null && e1.emin && e2 != null && !e2.emin && e2.etiket.equals("Ali") && ie.tani(aliBenzeri) == null, "eşik yükseltilince aynı ses önce emin değil, sonra tanınmaz olur");
+
     System.out.println("\n" + adet + " denetimden " + hata + " hata");
     System.exit(hata == 0 ? 0 : 1);
   }
