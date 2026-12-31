@@ -10,8 +10,9 @@ android {
         applicationId 'tr.kopek.robot'
         minSdk 26
         targetSdk 33
-        versionCode 1
-        versionName '1.0'
+        // Derleme sırası sürüm numarası olur: yeni APK eskisinin üzerine kurulabilsin.
+        versionCode((project.findProperty('surumKodu') ?: '1') as Integer)
+        versionName '1.0.' + (project.findProperty('surumKodu') ?: '0')
     }
 
     // Her derlemede aynı imza kullanılsın ki yeni sürüm eskisinin üzerine kurulabilsin (deneme anahtarı).

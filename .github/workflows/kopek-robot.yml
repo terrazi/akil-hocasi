@@ -12,7 +12,7 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-java@v4
+      - uses: actions/setup-java@v5
         with:
           distribution: temurin
           java-version: '17'
@@ -35,7 +35,7 @@ jobs:
           ls uygulama/android/app/src/main/assets/model-tr
       - name: APK derle
         working-directory: uygulama/android
-        run: gradle --no-daemon assembleDebug
+        run: gradle --no-daemon assembleDebug -PsurumKodu=${{ github.run_number }}
       - name: APK'yı adlandır
         run: cp uygulama/android/app/build/outputs/apk/debug/app-debug.apk kopek-robot.apk
       - uses: actions/upload-artifact@v4
@@ -73,3 +73,26 @@ jobs:
         with:
           name: kopek-robot-kartlar
           path: kartlar/
+
+  yayin:
+    name: Yayınla
+    needs: [uygulama, kartlar]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          path: cikti
+          merge-multiple: true
+      - name: Sürümü yayınla
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          SURUM="kopek-robot-v1.0.${{ github.run_number }}"
+          mv cikti/kopek-robot.apk cikti/KopekRobot.apk
+          ls -la cikti
+          gh release create "$SURUM" cikti/KopekRobot.apk cikti/kopek-govde.bin cikti/kopek-govde-ilk-kurulum.bin cikti/kopek-goz.bin cikti/kopek-goz-ilk-kurulum.bin \
+            --repo "${{ github.repository }}" --target "${{ github.sha }}" --prerelease --latest=false \
+            --title "Köpek Robot 1.0.${{ github.run_number }}" \
+            --notes "Otomatik derleme. KopekRobot.apk telefon uygulaması; .bin dosyaları robotun iki kartının yazılımıdır. Bilgisayardaki robot benzetimine karşı sınandı; gerçek kartlarda ve telefonda henüz denenmedi."
