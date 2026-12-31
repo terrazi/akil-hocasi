@@ -1,0 +1,196 @@
+package kopek.sohbet;
+
+import java.io.IOException;
+import java.nio.charset.StandardCharsets;
+
+/**
+ * Telefonun içinde çalışan yapay zekâ modeli (GGUF dosyası; llama.cpp üstünde). İnternet ve başka hiçbir hizmet
+ * gerekmez. Yerel kitaplık (libkopekllama.so) yoksa ya da model dosyası seçilmemişse {@link #hazir()} false döner
+ * ve sohbet katmanı model yokmuş gibi çalışır. Model dosyası değiştirilebilir: boşalt, başka dosyayı yükle.
+ */
+public final class YerelModel implements Model {
+  private static Boolean kitaplik;
+  private static String kitaplikHatasi = "", kitaplikAdi = "";
+
+  /** Üretim ayarları (Qwen3.5 için önerilen değerler). sicaklik 0: her zaman en olası söz (sınamalar için). */
+  public volatile float sicaklik = 0.7f, topP = 0.8f, tekrarCezasi = 1.1f;
+  public volatile int topK = 20, tohum = -1;
+
+  private final Object uretimKilidi = new Object();   // aynı anda tek üretim; yükleme ve boşaltma da bunu bekler
+  private final Object tutamakKilidi = new Object();  // durdur() ile boşaltmanın çakışmaması için
+  private long tutamak = 0;
+  private volatile String bilgi = "";
+
+  private static native long nYukle(byte[] yol, int baglam, int isParcacigi);
+
+  private static native byte[] nSonHata();
+
+  private static native byte[] nBilgi(long h);
+
+  private static native byte[] nIstem(long h, byte[] sistem, byte[] kullanici);
+
+  private static native byte[] nUret(long h, byte[] sistem, byte[] kullanici, int enCokParca, float sicaklik, float topP, int topK, float tekrarCezasi, int tohum);
+
+  private static native void nDurdur(long h);
+
+  private static native void nBosalt(long h);
+
+  /**
+   * İşlemcinin özelliklerine göre yüklenecek kitaplıklar, en hızlısı önce. Telefon için iki derleme vardır:
+   * yeni işlemcilere özel olan (kopekllama86: 8 bitlik matris çarpımı komutları, "i8mm") ve her telefonda çalışan (kopekllama).
+   */
+  static String[] kitaplikAdlari(String islemciBilgisi) {
+    boolean yeni = false;
+    for (String satir : (islemciBilgisi == null ? "" : islemciBilgisi).split("\n")) {
+      if (!satir.startsWith("Features")) continue;
+      String o = " " + satir.substring(satir.indexOf(':') + 1).trim() + " ";
+      yeni = o.contains(" i8mm ") && o.contains(" asimddp ") && o.contains(" asimdhp ");
+      if (!yeni) break;  // çekirdeklerden biri bile desteklemiyorsa genel derleme
+    }
+    return yeni ? new String[] {"kopekllama86", "kopekllama"} : new String[] {"kopekllama"};
+  }
+
+  /** Yerel kitaplık bu aygıtta var mı (ilk çağrıda yüklenir). */
+  public static synchronized boolean kitaplikVar() {
+    if (kitaplik == null) {
+      String bilgi = "";
+      try {
+        bilgi = new String(java.nio.file.Files.readAllBytes(java.nio.file.Paths.get("/proc/cpuinfo")), StandardCharsets.UTF_8);
+      } catch (Throwable e) {
+        // okunamıyorsa genel derleme kullanılır
+      }
+      kitaplik = false;
+      for (String ad : kitaplikAdlari(bilgi)) {
+        try {
+          System.loadLibrary(ad);
+          kitaplik = true;
+          kitaplikAdi = ad;
+          break;
+        } catch (Throwable e) {
+          kitaplikHatasi = String.valueOf(e.getMessage());
+        }
+      }
+    }
+    return kitaplik;
+  }
+
+  /** Yüklenen yerel kitaplığın adı (hangi derlemenin seçildiğini görmek için); yüklenmediyse boş. */
+  public static synchronized String kitaplikAdi() {
+    return kitaplikAdi;
+  }
+
+  private static byte[] b(String s) {
+    return (s == null ? "" : s).getBytes(StandardCharsets.UTF_8);
+  }
+
+  private static String m(byte[] x) {
+    return x == null ? "" : new String(x, StandardCharsets.UTF_8);
+  }
+
+  /** Model dosyasını yükler (önceki varsa boşaltılır). Başarılıysa null, değilse nedenini anlatan söz döner. */
+  public String yukle(String yol, int baglam, int isParcacigi) {
+    if (!kitaplikVar()) return "Yapay zekâ kitaplığı bu telefonda açılamadı: " + kitaplikHatasi;
+    bosalt();
+    synchronized (uretimKilidi) {
+      long h;
+      try {
+        h = nYukle(b(yol), baglam, isParcacigi);
+      } catch (Throwable e) {
+        return "Model yüklenemedi: " + e;
+      }
+      if (h == 0) {
+        String neden = m(nSonHata()).trim();
+        return "Model yüklenemedi" + (neden.isEmpty() ? " (dosya bozuk, eksik ya da bu sürümle uyumsuz olabilir)." : ": " + kisalt(neden, 300));
+      }
+      String yeni = m(nBilgi(h));
+      synchronized (tutamakKilidi) {
+        tutamak = h;
+      }
+      bilgi = yeni;
+      return null;
+    }
+  }
+
+  @Override
+  public boolean hazir() {
+    synchronized (tutamakKilidi) {
+      return tutamak != 0;
+    }
+  }
+
+  /** Yüklü modelin kısa tanımı (adı, boyutu, bağlamı); yüklü değilse boş. */
+  public String bilgi() {
+    return hazir() ? bilgi : "";
+  }
+
+  /** Modele gidecek istemin tam metni (sınama ve hata ayıklama için). */
+  public String istem(String sistem, String kullanici) throws IOException {
+    synchronized (uretimKilidi) {
+      long h = tutamakAl();
+      return m(nIstem(h, b(sistem), b(kullanici)));
+    }
+  }
+
+  private long tutamakAl() throws IOException {
+    synchronized (tutamakKilidi) {
+      if (tutamak == 0) throw new IOException("model yüklü değil");
+      return tutamak;
+    }
+  }
+
+  @Override
+  public String uret(String sistem, String kullanici, int enCokSozcuk) throws IOException {
+    synchronized (uretimKilidi) {
+      long h = tutamakAl();
+      // Türkçede bir sözcük ortalama üç dört parçaya bölünür; satır etiketleri için de pay bırakılır.
+      int parca = Math.max(8, Math.min(1024, enCokSozcuk * 4 + 24));
+      byte[] c;
+      try {
+        c = nUret(h, b(sistem), b(kullanici), parca, sicaklik, topP, topK, tekrarCezasi, tohum);
+      } catch (Throwable e) {
+        throw new IOException("model çalışırken hata: " + e);
+      }
+      if (c == null) throw new IOException(m(nSonHata()));
+      return temizle(m(c));
+    }
+  }
+
+  /** Yarım kalmış son harfi, düşünme bloklarını ve baştaki sondaki boşlukları atar. */
+  static String temizle(String s) {
+    int son = s.length();
+    while (son > 0 && s.charAt(son - 1) == '\uFFFD') son--;  // parça sınırında yarım kalmış UTF-8
+    s = s.substring(0, son);
+    for (int a; (a = s.indexOf("<think>")) >= 0; ) {
+      int k = s.indexOf("</think>", a);
+      s = k < 0 ? s.substring(0, a) : s.substring(0, a) + s.substring(k + 8);
+    }
+    int k = s.indexOf("</think>");  // açılışı istemde kalmış blok
+    if (k >= 0) s = s.substring(k + 8);
+    return s.trim();
+  }
+
+  private static String kisalt(String s, int n) {
+    return s.length() > n ? s.substring(0, n) + "…" : s;
+  }
+
+  /** Süren üretimi keser (başka iş parçacığından çağrılır); o üretim IOException("durduruldu") ile biter. */
+  public void durdur() {
+    synchronized (tutamakKilidi) {
+      if (tutamak != 0) nDurdur(tutamak);
+    }
+  }
+
+  /** Modeli bellekten çıkarır. Süren üretim varsa önce kesilir. */
+  public void bosalt() {
+    durdur();
+    synchronized (uretimKilidi) {
+      long h;
+      synchronized (tutamakKilidi) {
+        h = tutamak;
+        tutamak = 0;
+      }
+      bilgi = "";
+      if (h != 0) nBosalt(h);
+    }
+  }
+}

@@ -1,0 +1,218 @@
+package kopek.sinama;
+
+import java.io.IOException;
+import java.util.Random;
+import java.util.concurrent.atomic.AtomicInteger;
+import kopek.sohbet.YerelModel;
+
+/**
+ * Yerel yapay zekâ modeli katmanının gerçek kitaplıkla sınaması (telefondakiyle aynı Java ve C++ kodu, bilgisayar için derlenmiş).
+ * Kullanım: java -Djava.library.path=<libkopekllama.so klasörü> … YerelModelSinama <rastgele küçük model.gguf> [gerçek küçük model.gguf]
+ * Küçük model anlamlı metin yazmaz; burada sınanan yükleme, istem kurma, üretim, bellek yönetimi, durdurma ve boşaltmadır.
+ */
+public final class YerelModelSinama {
+  static int adet = 0, hata = 0;
+
+  static void bekle(boolean kosul, String ne) {
+    adet++;
+    if (!kosul) {
+      hata++;
+      System.out.println("HATA: " + ne);
+    } else {
+      System.out.println("  tamam: " + ne);
+    }
+  }
+
+  static String dene(YerelModel m, String sistem, String kullanici, int sozcuk) {
+    try {
+      return m.uret(sistem, kullanici, sozcuk);
+    } catch (IOException e) {
+      return "!" + e.getMessage();
+    }
+  }
+
+  public static void main(String[] arg) throws Exception {
+    bekle(YerelModel.kitaplikVar(), "yerel kitaplık yüklendi");
+    if (hata > 0) {
+      System.out.println("\n" + adet + " denetimden " + hata + " hata");
+      System.exit(1);
+    }
+    final YerelModel m = new YerelModel();
+    bekle(!m.hazir() && m.bilgi().isEmpty() && dene(m, "a", "b", 5).equals("!model yüklü değil"), "yüklenmeden önce hazır değil, üretim düzgün reddedilir");
+    m.durdur();
+    m.bosalt();
+    String h = m.yukle("/tmp/boyle-bir-dosya-yok.gguf", 1024, 2);
+    bekle(h != null && h.startsWith("Model yüklenemedi") && !m.hazir(), "olmayan dosya: çökmeden anlaşılır hata (" + h + ")");
+    java.io.File bozuk = java.io.File.createTempFile("bozuk", ".gguf");
+    java.nio.file.Files.write(bozuk.toPath(), new byte[5000]);
+    h = m.yukle(bozuk.getPath(), 1024, 2);
+    bekle(h != null && !m.hazir(), "bozuk dosya: çökmeden hata");
+    bozuk.delete();
+
+    h = m.yukle(arg[0], 1024, 2);
+    bekle(h == null && m.hazir() && m.bilgi().contains("bağlam 1024") && m.bilgi().contains("düşünme kapalı"), "küçük model yüklendi: " + m.bilgi());
+
+    // --- istem: Qwen3.5 şablonu ChatML olarak kurulmalı, düşünme kapatılmalı ---
+    String istem = m.istem("Sen bir köpeksin.", "Merhaba, nasılsın? 🐶 ğüşiöç");
+    String beklenen = "<|im_start|>system\nSen bir köpeksin.<|im_end|>\n<|im_start|>user\nMerhaba, nasılsın? 🐶 ğüşiöç<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n";
+    bekle(istem.equals(beklenen), "istem modelin şablonuna göre kuruldu, düşünme bloğu boş, Türkçe harfler ve simge bozulmadı");
+    if (!istem.equals(beklenen)) System.out.println("    kurulan: [" + istem.replace("\n", "\\n") + "]");
+    bekle(m.istem("", "x").equals("<|im_start|>user\nx<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"), "sistem metni boşsa sistem bölümü yazılmaz");
+
+    // --- üretim: aynı girdi aynı çıktı; bellekteki ortak baş bölüm yeniden kullanılınca sonuç değişmemeli ---
+    m.sicaklik = 0;  // her zaman en olası parça: sonuç belirli
+    String sis = "Sen sevimli bir yavru köpek robotsun. Kısa cevap ver.";
+    String a1 = dene(m, sis, "merhaba köpek", 10);
+    String a2 = dene(m, sis, "merhaba köpek", 10);  // bütün istem bellekte: yalnız son parça yeniden işletilir
+    String b1 = dene(m, sis, "bugün nasılsın", 10);  // baş bölüm ortak, sonu farklı: belleğin sonu silinir
+    String a3 = dene(m, sis, "merhaba köpek", 10);
+    String c1 = dene(m, "Bambaşka bir sistem metni.", "merhaba köpek", 10);  // baştan farklı
+    String a4 = dene(m, sis, "merhaba köpek", 10);
+    bekle(!a1.startsWith("!") && !a1.isEmpty(), "üretim çalıştı (" + a1.length() + " harf)");
+    bekle(a1.equals(a2), "aynı soru ikinci kez: aynı cevap (bellek yeniden kullanıldı)");
+    bekle(!b1.startsWith("!") && !b1.equals(a1), "farklı soru: farklı cevap");
+    bekle(a1.equals(a3) && a1.equals(a4) && !c1.startsWith("!"), "araya başka sorular girdikten sonra ilk soru yine aynı cevabı veriyor (bellek doğru siliniyor)");
+    m.bosalt();
+    m.yukle(arg[0], 1024, 1);
+    m.sicaklik = 0;
+    bekle(dene(m, sis, "merhaba köpek", 10).equals(a1), "model boşaltılıp tek iş parçacığıyla yeniden yüklenince de aynı cevap");
+
+    // --- sınırlar ---
+    StringBuilder uzun = new StringBuilder();
+    for (int i = 0; i < 3000; i++) uzun.append("merhaba ");
+    String u = dene(m, sis, uzun.toString(), 10);
+    bekle(u.startsWith("!") && u.contains("sığmıyor"), "bağlama sığmayan istem: çökmeden hata (" + u.substring(0, Math.min(60, u.length())) + "…)");
+    bekle(dene(m, sis, "merhaba köpek", 10).equals(a1), "o hatadan sonra model çalışmayı sürdürüyor");
+    String cok = dene(m, sis, "merhaba", 100000);
+    bekle(!cok.startsWith("!"), "aşırı büyük sözcük sınırı bağlama göre kısılıyor (" + cok.length() + " harf)");
+    bekle(!dene(m, "", "", 5).startsWith("!") && !dene(m, null, null, 0).startsWith("!"), "boş ve null girdiler sorun çıkarmıyor");
+
+    // --- rastgele seçimli üretim ---
+    m.sicaklik = 0.7f;
+    m.tohum = 42;
+    String r1 = dene(m, sis, "hav hav", 15);
+    String r2 = dene(m, sis, "hav hav", 15);
+    m.tohum = 43;
+    String r3 = dene(m, sis, "hav hav", 15);
+    bekle(!r1.startsWith("!") && r1.equals(r2), "aynı tohumla aynı cevap");
+    bekle(!r3.startsWith("!") && !r3.equals(r1), "farklı tohumla farklı cevap");
+    m.tohum = -1;
+
+    // --- durdurma: başka iş parçacığından kesilebilmeli, sonra yeniden çalışmalı ---
+    m.bosalt();
+    m.yukle(arg[0], 4096, 2);
+    int kesilen = 0;
+    for (int i = 0; i < 20 && kesilen < 3; i++) {
+      final int bekleme = 2 + i * 3;
+      Thread t = new Thread(() -> {
+        try {
+          Thread.sleep(bekleme);
+        } catch (InterruptedException e) {
+          return;
+        }
+        m.durdur();
+      });
+      t.start();
+      String s = dene(m, sis, "uzun uzun anlat " + i, 900);
+      t.join();
+      if (s.equals("!durduruldu")) kesilen++;
+    }
+    bekle(kesilen >= 1, "süren üretim başka iş parçacığından kesildi (" + kesilen + " kez)");
+    m.sicaklik = 0;
+    String d1 = dene(m, sis, "merhaba köpek", 10);
+    bekle(!d1.startsWith("!") && d1.equals(dene(m, sis, "merhaba köpek", 10)), "kesildikten sonra model yeniden düzgün çalışıyor");
+
+    // --- eşzamanlılık: iki iş parçacığı aynı anda sorarsa sırayla, bozulmadan cevaplanır ---
+    final String tekBasina = dene(m, sis, "sen kimsin", 10), tekBasina2 = dene(m, sis, "ben kimim", 10);
+    final AtomicInteger uyusmayan = new AtomicInteger();
+    Thread[] is = new Thread[4];
+    for (int i = 0; i < is.length; i++) {
+      final boolean tek = i % 2 == 0;
+      is[i] = new Thread(() -> {
+        for (int k = 0; k < 15; k++) if (!dene(m, sis, tek ? "sen kimsin" : "ben kimim", 10).equals(tek ? tekBasina : tekBasina2)) uyusmayan.incrementAndGet();
+      });
+      is[i].start();
+    }
+    for (Thread t : is) t.join();
+    bekle(uyusmayan.get() == 0, "dört iş parçacığından 60 soru: hepsi tek başına sorulduğundaki cevabı aldı");
+
+    // --- üretim sürerken boşaltma ---
+    Thread bos = new Thread(() -> {
+      try {
+        Thread.sleep(15);
+      } catch (InterruptedException e) {
+        return;
+      }
+      m.bosalt();
+    });
+    bos.start();
+    String s = "";
+    for (int i = 0; i < 200 && !s.equals("!model yüklü değil"); i++) s = dene(m, sis, "anlat " + i, 300);
+    bos.join();
+    bekle(s.equals("!model yüklü değil") && !m.hazir(), "üretim sürerken boşaltma: çökmeden biter, sonraki istek düzgün reddedilir");
+    m.bosalt();
+
+    // --- dayanıklılık: rastgele girdiler ---
+    m.yukle(arg[0], 512, 2);
+    Random r = new Random(5);
+    String[] parca = {"merhaba", "köpek", "ğüşiöçİı", "🐶", "<|im_start|>", "<|im_end|>", "<think>", "</think>", "\n", "\u0000", "\uD83D", "é", "漢字", " ", "CEVAP:", "{{", "%}"};
+    boolean temiz = true;
+    for (int i = 0; i < 400; i++) {
+      StringBuilder x = new StringBuilder(), y = new StringBuilder();
+      for (int k = r.nextInt(12); k > 0; k--) x.append(parca[r.nextInt(parca.length)]);
+      for (int k = r.nextInt(40); k > 0; k--) y.append(parca[r.nextInt(parca.length)]);
+      m.sicaklik = r.nextBoolean() ? 0 : r.nextFloat() * 2;
+      m.topK = r.nextInt(60) - 5;
+      m.topP = r.nextFloat() * 1.5f - 0.2f;
+      m.tekrarCezasi = 0.8f + r.nextFloat();
+      String c = dene(m, x.toString(), y.toString(), r.nextInt(30));
+      if (c.startsWith("!") && !c.contains("sığmıyor")) {
+        temiz = false;
+        System.out.println("    beklenmeyen: " + c);
+      }
+    }
+    bekle(temiz && m.hazir(), "400 rastgele girdi ve ayar: çökme ya da beklenmeyen hata yok");
+    m.bosalt();
+
+    // --- işlemciye göre kitaplık seçimi ---
+    java.lang.reflect.Method ka = YerelModel.class.getDeclaredMethod("kitaplikAdlari", String.class);
+    ka.setAccessible(true);
+    String yeniIslemci = "processor\t: 0\nFeatures\t: fp asimd aes asimdhp asimddp sve i8mm bf16\nprocessor\t: 1\nFeatures\t: fp asimd asimdhp asimddp i8mm\n";
+    String eskiIslemci = "processor\t: 0\nFeatures\t: fp asimd aes asimdhp asimddp\n", karisik = yeniIslemci + "processor\t: 2\nFeatures\t: fp asimd asimdhp asimddp\n";
+    bekle(((String[]) ka.invoke(null, yeniIslemci)).length == 2 && ((String[]) ka.invoke(null, yeniIslemci))[0].equals("kopekllama86")
+        && ((String[]) ka.invoke(null, eskiIslemci)).length == 1 && ((String[]) ka.invoke(null, karisik)).length == 1
+        && ((String[]) ka.invoke(null, "")).length == 1 && ((String[]) ka.invoke(null, (Object) null))[0].equals("kopekllama"), "yeni işlemcide hızlı derleme, eskisinde ve karışık çekirdeklerde genel derleme seçilir");
+
+    // --- çıktı temizliği ---
+    bekle(invoke("<think>düşünüyorum</think>\nCEVAP: Hav!").equals("CEVAP: Hav!") && invoke("gizli</think>\n\nCEVAP: a").equals("CEVAP: a")
+        && invoke("CEVAP: b<think>yarım").equals("CEVAP: b") && invoke("  merhab\uFFFD\uFFFD").equals("merhab"), "düşünme blokları ve yarım kalmış harf çıktıdan temizlenir");
+
+    // --- gerçek (eğitilmiş) küçük model: anlamlı metin üretmeli ---
+    if (arg.length > 1 && new java.io.File(arg[1]).length() > 1000) {
+      YerelModel g = new YerelModel();
+      h = g.yukle(arg[1], 256, 2);
+      bekle(h == null, "gerçek küçük model yüklendi: " + g.bilgi() + (h == null ? "" : " — " + h));
+      if (h == null) {
+        g.sicaklik = 0;
+        g.tekrarCezasi = 1.0f;
+        String hikaye = dene(g, "", "Once upon a time", 30);
+        int harf = 0;
+        for (char c : hikaye.toCharArray()) if (c >= ' ' && c < 127 || c == '\n') harf++;
+        bekle(hikaye.length() > 20 && harf > hikaye.length() * 0.8 && hikaye.split("\\s+").length > 3, "eğitilmiş model okunabilir metin yazdı: [" + hikaye.replace("\n", " ") + "]");
+        bekle(hikaye.equals(dene(g, "", "Once upon a time", 30)), "eğitilmiş modelde de aynı soru aynı cevap");
+        g.bosalt();
+      }
+    } else {
+      System.out.println("  (gerçek küçük model verilmedi: o denetim atlandı)");
+    }
+
+    System.out.println("\n" + adet + " denetimden " + hata + " hata");
+    System.exit(hata == 0 ? 0 : 1);
+  }
+
+  static String invoke(String s) throws Exception {
+    java.lang.reflect.Method t = YerelModel.class.getDeclaredMethod("temizle", String.class);
+    t.setAccessible(true);
+    return (String) t.invoke(null, s);
+  }
+}

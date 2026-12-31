@@ -54,11 +54,17 @@ public final class BellekSinama {
   static final class SahteModel implements Model {
     String cevap = "CEVAP: Hav!";
     String sonSistem = "", sonKullanici = "";
-    boolean hataVer = false;
-    int cagri = 0;
+    boolean hataVer = false, hazir = true;
+    int cagri = 0, sonEnCok = 0;
+
+    @Override
+    public boolean hazir() {
+      return hazir;
+    }
 
     public String uret(String sistem, String kullanici, int n) throws IOException {
       cagri++;
+      sonEnCok = n;
       sonSistem = sistem;
       sonKullanici = kullanici;
       if (hataVer) throw new IOException("model yok");
@@ -235,6 +241,21 @@ public final class BellekSinama {
       }
     }
     bekle(temiz && bm.kisiler().size() <= 15 && bm.kisi("Ayşe") == null || temiz && bm.kisi("Ayşe").bilgiler.size() <= 30, "20.000 rastgele cümle ve model çıktısı çökertmedi");
+
+    // --- model hazır değilken, düşünme haberi ve sözcük sınırı ---
+    SahteModel sh = new SahteModel();
+    Sohbet sd = new Sohbet(sh, new Bellek(new Kayit(), 15), cozucu, () -> "Pamuk");
+    final int[] haber = {0};
+    sd.dusunmeBasladi = () -> haber[0]++;
+    sh.hazir = false;
+    Sohbet.Cevap yok = sd.sor("bugün hava nasıl olacak sence", null, null, simdi);
+    bekle(!yok.modelden && sh.cagri == 0 && haber[0] == 0 && yok.soz.equals("Bunu henüz anlayamıyorum."), "model yüklü değilken sohbet modelsiz gibi davranır, model çağrılmaz");
+    sh.hazir = true;
+    sd.enCokSozcuk = 35;
+    Sohbet.Cevap var = sd.sor("bugün hava nasıl olacak sence", null, null, simdi);
+    bekle(var.modelden && sh.cagri == 1 && haber[0] == 1 && sh.sonEnCok == 35 && var.soz.equals("Hav!"), "model hazır olunca çağrılır; önce düşünme haberi verilir, sözcük sınırı ayardan gelir");
+    sd.sor("benim adım Ayşe", null, null, simdi);
+    bekle(sh.cagri == 1 && haber[0] == 1, "bellek istekleri modele gitmez, düşünme haberi de verilmez");
 
     // --- eşik değiştirme ve iki izin benzerliği (ayarlardaki titizlik, tanıtmada tutarlılık denetimi) ---
     Random re = new Random(11);

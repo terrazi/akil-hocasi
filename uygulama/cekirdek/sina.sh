@@ -1,4 +1,5 @@
 #!/bin/sh
+# yerelmodel sınaması için: KOPEK_YM_KITAPLIK (libkopekllama.so klasörü), KOPEK_YM_MODEL (küçük rastgele model), isteğe bağlı KOPEK_YM_GERCEK.
 # Telefon çekirdeğinin bütün sınamaları: derler, komut çözücüyü ön çalışmayla karşılaştırır, ağ katmanını benzetime karşı dener.
 set -e
 K=$(cd "$(dirname "$0")" && pwd); R=$K/../../robot; C=/tmp/kopekjava
@@ -10,6 +11,7 @@ for s in "$@"; do
   case $s in
     komut) java -Dfile.encoding=UTF-8 -cp $C kopek.sinama.KomutKarsilastirma $K/kaynak 2>&1 | grep -v "Picked up" ;;
     ag) java -Dfile.encoding=UTF-8 -cp $C kopek.sinama.AgSinama /tmp/benzetim $R/test_pc/kareler 2>&1 | grep -v "Picked up" ;;
+    yerelmodel) java -Dfile.encoding=UTF-8 -Dstdout.encoding=UTF-8 -Djava.library.path="$KOPEK_YM_KITAPLIK" -cp $C kopek.sinama.YerelModelSinama "$KOPEK_YM_MODEL" $KOPEK_YM_GERCEK 2>&1 | grep -v "Picked up" ;;
     *) java -Dfile.encoding=UTF-8 -cp $C kopek.sinama.$s /tmp/benzetim $R/test_pc/kareler $K/kaynak 2>&1 | grep -v "Picked up" ;;
   esac
 done

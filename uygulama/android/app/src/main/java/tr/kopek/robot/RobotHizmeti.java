@@ -44,7 +44,9 @@ import kopek.davranis.Tercihler;
 import kopek.komut.Cozucu;
 import kopek.komut.Eylemci;
 import kopek.komut.Ogrenme;
+import kopek.sohbet.Model;
 import kopek.sohbet.Sohbet;
+import kopek.sohbet.YerelModel;
 
 /**
  * Uygulamanın arka planda çalışan kalbi: robotu bulur, bağlantıyı ayakta tutar, dinler, komutları
@@ -76,6 +78,15 @@ public final class RobotHizmeti extends Service implements Eylemci.Telefon {
   private float[] tanitmaIlk;
   SharedPreferences kayit;
   ExecutorService isler;
+  /** Sohbet ve yapay zekâ modeli bu iş parçacığında çalışır; komutlar (isler) model düşünürken de beklemez. */
+  private ExecutorService dusunme;
+  final YerelModel yerelModel = new YerelModel();
+  /** Ekranda gösterilen model durumu (yüklü model, yükleniyor, kopyalanıyor, hata). */
+  volatile String modelDurumu = "";
+  private final java.util.concurrent.atomic.AtomicInteger sohbetSira = new java.util.concurrent.atomic.AtomicInteger();
+  private volatile int gecerliSira;
+  private volatile boolean modelKopyalaniyor;
+  private int yukluBaglam, yukluIsParcacigi;
   private ScheduledExecutorService saat;
   private WifiManager.MulticastLock yayinKilidi;
 
@@ -117,10 +128,12 @@ public final class RobotHizmeti extends Service implements Eylemci.Telefon {
     ses = new SesYonetici(tercih);
     ag = new WifiBaglayici(this);
     isler = Executors.newSingleThreadExecutor();
+    dusunme = Executors.newSingleThreadExecutor();
     saat = Executors.newScheduledThreadPool(2);
     kisiTanima = new KisiTanima(this);
     kopekSesi = new KopekSesi(this);
     sesIzleri = new IzDeposu(new DosyaDepo(new File(getFilesDir(), "ses-izleri.txt")), 0.65, 0.35, 0.10, 15);
+    dusunme.execute(this::modelYukle);
     konusma = new Konusma(this, tercih, ses, kopekSesi, new Konusma.Dinleyici() {
       @Override
       public void basladi(boolean robottan, int sureMs) {
@@ -273,7 +286,19 @@ public final class RobotHizmeti extends Service implements Eylemci.Telefon {
       cozucu = new Cozucu(new InputStreamReader(getAssets().open("komutlar.tsv"), StandardCharsets.UTF_8));
       ogrenme = new Ogrenme(cozucu, new DosyaDepo(new File(getFilesDir(), "ogrenilenler.txt")));
       bellek = new Bellek(new DosyaDepo(new File(getFilesDir(), "bellek.txt")), 15);
-      sohbet = new Sohbet(null, bellek, cozucu, () -> ogrenme.robotAdi());  // yapay zekâ modeli sonraki sürümde bağlanacak
+      sohbet = new Sohbet(modelKoprusu, bellek, cozucu, () -> ogrenme.robotAdi());
+      sohbet.dusunmeBasladi = () -> {
+        sonKarar = "Düşünüyor…";
+        bildir();
+        Govde gv = govde;
+        if (gv != null) {
+          try {
+            gv.hareket("merak");  // başını yana eğer: duydum, düşünüyorum
+          } catch (IOException | RuntimeException x) {
+            // robot o an ulaşılamıyorsa düşünme sürer
+          }
+        }
+      };
     }
     hoparlor = new HoparlorGonderici(g, ag, null);
     konusma.hoparlorAta(hoparlor);
@@ -437,9 +462,155 @@ public final class RobotHizmeti extends Service implements Eylemci.Telefon {
     });
   }
 
+  /** Biten sohbetin özetini kişinin belleğine yazar (model varsa özeti o çıkarır; düşünme iş parçacığında). */
   private void sohbetiKapat() {
-    Sohbet s = sohbet;
-    if (s != null && konusanKisi != null) s.kapat(konusanKisi, sonSohbetMs);
+    final Sohbet s = sohbet;
+    final String kisi = konusanKisi;
+    final long ms = sonSohbetMs;
+    if (s == null || kisi == null) return;
+    dusunme.execute(() -> {
+      gecerliSira = sohbetSira.get();
+      try {
+        s.kapat(kisi, ms);
+      } catch (Throwable x) {
+        // özet çıkarılamadıysa sohbet yine de kapanmış sayılır
+      }
+    });
+  }
+
+  /** Sohbet katmanına verilen model: yeni bir cümle gelmişse eskisi için boşuna düşünmez. */
+  private final Model modelKoprusu = new Model() {
+    @Override
+    public boolean hazir() {
+      return yerelModel.hazir() && tercih != null && tercih.acik("model.acik");
+    }
+
+    @Override
+    public String uret(String sistem, String kullanici, int enCokSozcuk) throws IOException {
+      if (gecerliSira != sohbetSira.get()) throw new IOException("yeni cümle geldi");
+      yerelModel.sicaklik = tercih.al("model.sicaklik") / 100f;
+      return yerelModel.uret(sistem, kullanici, enCokSozcuk);
+    }
+  };
+
+  File modelDosyasi() {
+    File k = getExternalFilesDir(null);
+    return new File(k != null ? k : getFilesDir(), "model.gguf");
+  }
+
+  /** Model dosyasını (varsa) belleğe alır; ayar kapalıysa ya da dosya yoksa boşaltır. Düşünme iş parçacığında çalışır. */
+  private void modelYukle() {
+    try {
+      if (modelKopyalaniyor) return;
+      File f = modelDosyasi();
+      if (!tercih.acik("model.acik")) {
+        yerelModel.bosalt();
+        modelDurumu = "Yapay zekâ modeli kapalı.";
+      } else if (!f.isFile()) {
+        yerelModel.bosalt();
+        modelDurumu = "Yapay zekâ modeli seçilmedi (Ayarlar → Yapay zekâ modeli).";
+      } else {
+        modelDurumu = "Model yükleniyor…";
+        bildir();
+        yukluBaglam = tercih.al("model.baglam");
+        yukluIsParcacigi = tercih.al("model.isParcacigi");
+        String hata = yerelModel.yukle(f.getAbsolutePath(), yukluBaglam, yukluIsParcacigi);
+        modelDurumu = hata == null ? "Model: " + yerelModel.bilgi() : hata;
+      }
+    } catch (Throwable x) {
+      modelDurumu = "Model yüklenemedi: " + x;
+    }
+    bildir();
+  }
+
+  /** Ayar ekranından çıkılınca: model ayarı değiştiyse yeniden yükler. */
+  void modelAyariDegistiyse() {
+    boolean acik = tercih.acik("model.acik");
+    if (modelKopyalaniyor) return;
+    if (acik != yerelModel.hazir() || (acik && (yukluBaglam != tercih.al("model.baglam") || yukluIsParcacigi != tercih.al("model.isParcacigi")))) {
+      if (acik && !modelDosyasi().isFile()) return;
+      yerelModel.durdur();
+      dusunme.execute(this::modelYukle);
+    }
+  }
+
+  void modelKaldir() {
+    yerelModel.durdur();
+    dusunme.execute(() -> {
+      yerelModel.bosalt();
+      if (!modelDosyasi().delete() && modelDosyasi().exists()) modelDurumu = "Model dosyası silinemedi.";
+      else modelYukle();
+      bildir();
+    });
+  }
+
+  /** Kullanıcının seçtiği GGUF dosyasını uygulamanın klasörüne kopyalar, sonra yükler. Kendi iş parçacığında çalışır. */
+  void modelKopyala(final android.net.Uri kaynak) {
+    if (modelKopyalaniyor) return;
+    modelKopyalaniyor = true;
+    modelDurumu = "Model dosyası açılıyor…";
+    Thread t = new Thread(() -> {
+      File hedef = modelDosyasi(), gecici = new File(hedef.getPath() + ".kismi");
+      String sonuc = null;
+      try {
+        long boyut = -1;
+        try (android.database.Cursor c = getContentResolver().query(kaynak, new String[] {android.provider.OpenableColumns.SIZE}, null, null, null)) {
+          if (c != null && c.moveToFirst() && !c.isNull(0)) boyut = c.getLong(0);
+        }
+        try (java.io.InputStream in = getContentResolver().openInputStream(kaynak)) {
+          if (in == null) throw new IOException("dosya açılamadı");
+          byte[] tampon = new byte[1 << 20];
+          int n = in.read(tampon, 0, 4);
+          if (n < 4 || tampon[0] != 'G' || tampon[1] != 'G' || tampon[2] != 'U' || tampon[3] != 'F') throw new IOException("bu bir GGUF model dosyası değil");
+          File klasor = hedef.getParentFile();
+          long gerek = Math.max(boyut, 0) + (200L << 20);
+          if (klasor != null && klasor.getUsableSpace() < gerek && hedef.isFile()) {  // yer yoksa önce eski model çıkar
+            yerelModel.bosalt();
+            hedef.delete();
+          }
+          if (klasor != null && boyut > 0 && klasor.getUsableSpace() < gerek) throw new IOException("telefonda yeterli boş yer yok (" + (gerek >> 20) + " MB gerekli)");
+          long yazilan = 4, sonBildirim = 0;
+          try (java.io.OutputStream out = new java.io.FileOutputStream(gecici)) {
+            out.write(tampon, 0, 4);
+            while ((n = in.read(tampon)) > 0) {
+              out.write(tampon, 0, n);
+              yazilan += n;
+              long simdi = System.currentTimeMillis();
+              if (simdi - sonBildirim > 700) {
+                sonBildirim = simdi;
+                modelDurumu = "Model kopyalanıyor: " + (yazilan >> 20) + (boyut > 0 ? " / " + (boyut >> 20) : "") + " MB";
+                bildir();
+              }
+            }
+          }
+          if (boyut > 0 && yazilan != boyut) throw new IOException("dosya eksik kopyalandı");
+        }
+        yerelModel.durdur();
+        yerelModel.bosalt();
+        if (hedef.exists() && !hedef.delete()) throw new IOException("eski model silinemedi");
+        if (!gecici.renameTo(hedef)) throw new IOException("dosya yerine konamadı");
+      } catch (Throwable x) {
+        gecici.delete();
+        sonuc = "Model alınamadı: " + (x.getMessage() != null ? x.getMessage() : x.toString());
+      } finally {
+        try {
+          getContentResolver().releasePersistableUriPermission(kaynak, android.content.Intent.FLAG_GRANT_READ_URI_PERMISSION);
+        } catch (RuntimeException x) {
+          // izin kalıcı alınmamış olabilir
+        }
+        modelKopyalaniyor = false;
+      }
+      final String hata = sonuc;
+      dusunme.execute(() -> {
+        modelYukle();
+        if (hata != null) {
+          modelDurumu = hata + (yerelModel.hazir() ? " (önceki model kullanılıyor)" : "");
+          bildir();
+        }
+      });
+    }, "kopek-model-kopya");
+    t.setDaemon(true);
+    t.start();
   }
 
   /**
@@ -493,6 +664,7 @@ public final class RobotHizmeti extends Service implements Eylemci.Telefon {
     if (!tanimaDurumu.isEmpty()) b.append('\n').append(tanimaDurumu);
     if (kopekSesi.durum.startsWith("Köpek")) b.append('\n').append(kopekSesi.durum);
     if (kisiTanima.durum.startsWith("Kişi")) b.append('\n').append(kisiTanima.durum);
+    if (!modelDurumu.isEmpty()) b.append('\n').append(modelDurumu);
     if (konusanKisi != null) b.append("\nKonuşan: ").append(konusanKisi);
     if (tanitilan != null) b.append("\n").append(tanitilan).append(" için ses öğreniliyor…");
     if (nobet) b.append("\nNöbet açık");
@@ -623,17 +795,24 @@ public final class RobotHizmeti extends Service implements Eylemci.Telefon {
   /** Hazır komutlarla anlaşılamayan cümle: kişi ve mekân belleği istekleri karşılanır, gerisi (ileride) yapay zekâya gider. */
   @Override
   public void modeleSor(final String cumle) {
-    isler.execute(() -> {
+    final int sira = sohbetSira.incrementAndGet();
+    yerelModel.durdur();  // önceki cümle için hâlâ düşünüyorsa bırak: yenisi geldi
+    dusunme.execute(() -> {
       try {
         Sohbet s = sohbet;
         if (s == null) return;
         long simdi = System.currentTimeMillis();
+        gecerliSira = sira;
         if (konusanKisi != null && simdi - sonSohbetMs > 180000) {  // uzun sessizlik: sohbet bitti say
           s.kapat(konusanKisi, sonSohbetMs);
           konusanKisi = null;
         }
         sonSohbetMs = simdi;
+        s.enCokSozcuk = tercih.al("model.sozcuk");
+        boolean modelVar = modelKoprusu.hazir();
         Sohbet.Cevap c = s.sor(cumle, konusanKisi, null, simdi);
+        boolean bellekIstegi = c.tanitilan != null || c.unutulan != null || c.mekanOgret != null;
+        if (modelVar && !bellekIstegi && sira != sohbetSira.get()) return;  // bu cevap beklenirken yeni cümle geldi: eskisini söyleme
         if (c.tanitilan != null) {
           konusanKisi = c.tanitilan;
           if (kisiTanima.hazir()) {  // sonraki üç cümlenin sesi bu kişiye öğretilir
@@ -652,7 +831,7 @@ public final class RobotHizmeti extends Service implements Eylemci.Telefon {
         konusma.soyle(c.soz);
         Eylemci e = eylemci;
         if (e != null && !c.komutlar.isEmpty()) e.calistir(c.komutlar);
-        sonKarar = "Sohbet" + (konusanKisi != null ? " · " + konusanKisi : "") + " → " + c.soz;
+        sonKarar = (c.modelden ? "Yapay zekâ" : "Sohbet") + (konusanKisi != null ? " · " + konusanKisi : "") + " → " + c.soz;
       } catch (Throwable x) {
         sonKarar = "Hata: " + x;
       }
@@ -664,6 +843,8 @@ public final class RobotHizmeti extends Service implements Eylemci.Telefon {
   public void onDestroy() {
     ornek = null;
     saat.shutdownNow();
+    dusunme.shutdownNow();
+    new Thread(yerelModel::bosalt, "kopek-model-bosalt").start();
     dinliyor = false;
     tanima.kapat();
     konusma.kapat();

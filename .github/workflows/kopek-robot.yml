@@ -6,12 +6,70 @@ on:
   workflow_dispatch:
 
 jobs:
+  yerelmodel:
+    name: Yerel yapay zekâ kitaplığı (llama.cpp)
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      LLAMA_SURUM: b13876   # llama.cpp sürümü: yükseltirken uygulama/yerel-model/kopek_llama.cpp başlıklara göre gözden geçirilir
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: llama.cpp kaynağını al
+        run: git clone --depth 1 --branch $LLAMA_SURUM https://github.com/ggml-org/llama.cpp /tmp/llama.cpp
+      - name: Bilgisayar için derle ve gerçek kitaplıkla sına
+        run: |
+          cmake -S uygulama/yerel-model -B /tmp/ym-pc -DLLAMA_DIR=/tmp/llama.cpp -DCMAKE_BUILD_TYPE=Release > /tmp/ym-pc.log
+          cmake --build /tmp/ym-pc -j$(nproc) --target kopekllama | grep -E "kopek_llama|warning|error|Built target" || true
+          pip install -q /tmp/llama.cpp/gguf-py
+          python3 uygulama/yerel-model/kucuk_model.py /tmp/llama.cpp /tmp/rastgele.gguf /tmp/llama.cpp/models/templates/Qwen3.5-4B.jinja
+          curl -fL --retry 3 -o /tmp/stories260K.gguf https://huggingface.co/ggml-org/models/resolve/main/tinyllamas/stories260K.gguf || rm -f /tmp/stories260K.gguf
+          ls -la /tmp/*.gguf
+          KOPEK_YM_KITAPLIK=/tmp/ym-pc KOPEK_YM_MODEL=/tmp/rastgele.gguf KOPEK_YM_GERCEK=/tmp/stories260K.gguf uygulama/cekirdek/sina.sh yerelmodel | tee /tmp/ym.txt
+          ! grep -q "HATA" /tmp/ym.txt
+          grep -q "denetimden 0 hata" /tmp/ym.txt
+      - name: Telefon için derle (arm64; genel ve yeni işlemcilere özel)
+        run: |
+          derle() {  # $1 çıktı adı, $2 işlemci mimarisi
+            cmake -S uygulama/yerel-model -B /tmp/ym-$1 -DLLAMA_DIR=/tmp/llama.cpp -DCMAKE_BUILD_TYPE=Release \
+              -DCMAKE_TOOLCHAIN_FILE=$ANDROID_NDK_LATEST_HOME/build/cmake/android.toolchain.cmake -DANDROID_ABI=arm64-v8a \
+              -DANDROID_PLATFORM=android-26 -DANDROID_STL=c++_static -DGGML_CPU_ARM_ARCH=$2 -DGGML_CPU_KLEIDIAI=ON -DKOPEK_KITAPLIK_ADI=$1 > /tmp/ym-$1.log || { tail -40 /tmp/ym-$1.log; exit 1; }
+            cmake --build /tmp/ym-$1 -j$(nproc) --target kopekllama | grep -E "kopek_llama|warning: unused|error|Built target" || true
+            $ANDROID_NDK_LATEST_HOME/toolchains/llvm/prebuilt/linux-x86_64/bin/llvm-strip --strip-unneeded -o cikti/lib$1.so /tmp/ym-$1/lib$1.so
+          }
+          mkdir -p cikti
+          derle kopekllama armv8.2-a+dotprod+fp16
+          derle kopekllama86 armv8.6-a+dotprod+fp16+i8mm
+          B=$ANDROID_NDK_LATEST_HOME/toolchains/llvm/prebuilt/linux-x86_64/bin
+          ls -la cikti
+          for f in cikti/*.so; do
+            echo "== $f"
+            $B/llvm-readelf -d $f | grep -E "NEEDED|SONAME"
+            $B/llvm-readelf -lW $f | grep LOAD | head -2
+            test "$($B/llvm-nm -D --defined-only $f | grep -c 'Java_kopek_sohbet_YerelModel_')" = "7"
+          done
+      - uses: actions/upload-artifact@v4
+        with:
+          name: kopek-yerel-model
+          path: cikti/*.so
+
   uygulama:
     name: Telefon uygulaması (APK)
+    needs: yerelmodel
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: kopek-yerel-model
+          path: uygulama/android/app/src/main/jniLibs/arm64-v8a
       - uses: actions/setup-java@v5
         with:
           distribution: temurin
@@ -46,6 +104,7 @@ jobs:
           ls $A/src/main/assets/kopek-sesi | head -8
           du -sh $A/src/main/assets/* $A/libs/*
           unzip -l $A/libs/sherpa-onnx.aar | grep -E "\.so$|classes.jar"
+          ls -la $A/src/main/jniLibs/arm64-v8a
       - name: APK derle
         working-directory: uygulama/android
         run: gradle --no-daemon assembleDebug -PsurumKodu=${{ github.run_number }}

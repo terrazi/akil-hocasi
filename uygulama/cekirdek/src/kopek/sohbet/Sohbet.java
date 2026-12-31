@@ -57,6 +57,10 @@ public final class Sohbet {
   private static final int GECMIS_SINIRI = 6;
 
   private final Model model;
+  /** Modelin bir cevapta yazabileceği en çok sözcük (ayarlardan). */
+  public volatile int enCokSozcuk = 60;
+  /** Model çalışmaya başlamadan hemen önce çağrılır (robot "düşünüyorum" hareketi yapsın diye). Boş olabilir. */
+  public volatile Runnable dusunmeBasladi;
   private final Bellek bellek;
   private final Cozucu cozucu;
   private final AdSaglayici ad;
@@ -144,14 +148,16 @@ public final class Sohbet {
       return soz(h.bilgiler.isEmpty() ? h.ad + " hakkında henüz bir şey bilmiyorum." : h.ad + " hakkında bildiklerim: " + String.join("; ", h.bilgiler) + ".");
     }
 
-    if (model == null) return soz("Bunu henüz anlayamıyorum.");
+    if (model == null || !model.hazir()) return soz("Bunu henüz anlayamıyorum.");
+    Runnable haber = dusunmeBasladi;
+    if (haber != null) haber.run();
     String sistem = sistemIstemi(k == null ? null : k.ad, mekan);
     StringBuilder konusma = new StringBuilder();
     for (String g : gecmis) konusma.append(g).append('\n');
     konusma.append("Kişi: ").append(cumle.trim());
     String ham;
     try {
-      ham = model.uret(sistem, konusma.toString(), 80);
+      ham = model.uret(sistem, konusma.toString(), enCokSozcuk);
     } catch (IOException | RuntimeException e) {
       return soz("Şu an düşünemiyorum; biraz sonra yeniden sorar mısın?");
     }
@@ -220,7 +226,7 @@ public final class Sohbet {
     Bellek.Kisi k = bellek.kisi(kisi);
     if (k == null || konusma.isEmpty()) return;
     String ozet = null;
-    if (model != null) {
+    if (model != null && model.hazir()) {
       try {
         String ham = model.uret("Aşağıdaki konuşmayı, sonra hatırlamak için tek kısa Türkçe cümleyle özetle. Yalnızca özeti yaz.", String.join("\n", konusma), 40);
         if (ham != null) ozet = ham.replace('\n', ' ').trim();

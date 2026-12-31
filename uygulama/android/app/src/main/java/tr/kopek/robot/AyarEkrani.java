@@ -81,6 +81,62 @@ public final class AyarEkrani extends Activity {
   }
 
   /** Tek bir ayar satırı: aç-kapa düğmesi, sürgü ya da (geniş aralıkta) sayı kutusu. */
+  private static final int MODEL_SEC = 71;
+  private TextView modelYazisi;
+  private final Runnable modelYenile = new Runnable() {
+    @Override
+    public void run() {
+      RobotHizmeti h = RobotHizmeti.ornek;
+      if (modelYazisi != null && h != null) modelYazisi.setText(h.modelDurumu.isEmpty() ? "Model durumu bekleniyor…" : h.modelDurumu);
+      ana.postDelayed(this, 1000);
+    }
+  };
+
+  /** Model dosyası seçme, kaldırma ve durum satırı. Dosya uygulamanın içine girmez; kullanıcı bir kez seçer. */
+  private void modelBolumu(final RobotHizmeti h) {
+    kok.addView(yazi("Serbest sohbet için bir model dosyası (.gguf) gerekir; önerilen: Qwen3.5-4B, Q4_K_M (yaklaşık 2,8 GB). Dosyayı telefona indirin, "
+        + "sonra aşağıdan seçin: uygulama kendi klasörüne kopyalar (indirdiğiniz dosyayı sonra silebilirsiniz). Komutlar model olmadan da çalışır.", false));
+    modelYazisi = yazi(h.modelDurumu, false);
+    modelYazisi.setPadding(0, dp(6), 0, dp(6));
+    kok.addView(modelYazisi);
+    kok.addView(dugme("Model dosyası seç", v -> {
+      try {
+        startActivityForResult(new android.content.Intent(android.content.Intent.ACTION_OPEN_DOCUMENT).addCategory(android.content.Intent.CATEGORY_OPENABLE).setType("*/*"), MODEL_SEC);
+      } catch (RuntimeException x) {
+        uyar("Dosya seçici açılamadı.");
+      }
+    }));
+    kok.addView(dugme("Modeli telefondan kaldır", v -> h.modelKaldir()));
+  }
+
+  @Override
+  protected void onActivityResult(int istek, int sonuc, android.content.Intent veri) {
+    super.onActivityResult(istek, sonuc, veri);
+    RobotHizmeti h = RobotHizmeti.ornek;
+    if (istek != MODEL_SEC || sonuc != RESULT_OK || veri == null || veri.getData() == null || h == null) return;
+    try {  // kopyalama ekran kapansa da sürsün
+      getContentResolver().takePersistableUriPermission(veri.getData(), android.content.Intent.FLAG_GRANT_READ_URI_PERMISSION);
+    } catch (RuntimeException x) {
+      // kalıcı izin verilmeyen kaynaklarda ekran açıkken kopyalanır
+    }
+    h.modelKopyala(veri.getData());
+  }
+
+  @Override
+  protected void onResume() {
+    super.onResume();
+    ana.removeCallbacks(modelYenile);
+    ana.post(modelYenile);
+  }
+
+  @Override
+  protected void onPause() {
+    super.onPause();
+    ana.removeCallbacks(modelYenile);
+    RobotHizmeti h = RobotHizmeti.ornek;
+    if (h != null) h.modelAyariDegistiyse();
+  }
+
   private void satir(LinearLayout hedef, final String baslik, final int enAz, final int enCok, int deger, final Yazici y) {
     if (enAz == 0 && enCok == 1) {
       Switch s = new Switch(this);
@@ -263,11 +319,12 @@ public final class AyarEkrani extends Activity {
     for (final Tercihler.Tanim t : Tercihler.tanimlar()) {
       if (!t.grup.equals(sonGrup)) {
         sonGrup = t.grup;
-        String ad = t.grup.equals("ses") ? "Ses kanalları ve konuşma sesi" : t.grup.equals("kopek") ? "Köpek sesleri" : t.grup.equals("davranis") ? "Davranış" : t.grup.equals("kisi") ? "Kişi tanıma" : "Yürüme";
+        String ad = t.grup.equals("ses") ? "Ses kanalları ve konuşma sesi" : t.grup.equals("kopek") ? "Köpek sesleri" : t.grup.equals("davranis") ? "Davranış" : t.grup.equals("kisi") ? "Kişi tanıma" : t.grup.equals("model") ? "Yapay zekâ modeli (telefonun içinde çalışır)" : "Yürüme";
         TextView g = yazi(ad, false);
         g.setTypeface(null, android.graphics.Typeface.BOLD);
         g.setPadding(0, dp(12), 0, 0);
         kok.addView(g);
+        if (t.grup.equals("model")) modelBolumu(h);
       }
       satir(kok, t.baslik, t.enAz, t.enCok, h.tercih.al(t.anahtar), d -> {
         h.tercih.yaz(t.anahtar, d);
