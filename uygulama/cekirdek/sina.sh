@@ -11,6 +11,7 @@ for s in "$@"; do
   case $s in
     komut) java -Dfile.encoding=UTF-8 -cp $C kopek.sinama.KomutKarsilastirma $K/kaynak 2>&1 | grep -v "Picked up" ;;
     ag) java -Dfile.encoding=UTF-8 -cp $C kopek.sinama.AgSinama /tmp/benzetim $R/test_pc/kareler 2>&1 | grep -v "Picked up" ;;
+    gercekmodel) java -Dfile.encoding=UTF-8 -Dstdout.encoding=UTF-8 -Djava.library.path="$KOPEK_YM_KITAPLIK" -cp $C kopek.sinama.GercekModelSinama "$KOPEK_GERCEK_MODEL" $K/kaynak 2>&1 | grep -v "Picked up" ;;
     yerelmodel) java -Dfile.encoding=UTF-8 -Dstdout.encoding=UTF-8 -Djava.library.path="$KOPEK_YM_KITAPLIK" -cp $C kopek.sinama.YerelModelSinama "$KOPEK_YM_MODEL" "${KOPEK_YM_YINELEMELI:--}" $KOPEK_YM_GERCEK 2>&1 | grep -v "Picked up" ;;
     *) java -Dfile.encoding=UTF-8 -cp $C kopek.sinama.$s /tmp/benzetim $R/test_pc/kareler $K/kaynak 2>&1 | grep -v "Picked up" ;;
   esac

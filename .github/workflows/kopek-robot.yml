@@ -5,13 +5,14 @@ on:
     branches: [kopek-robot]
   workflow_dispatch:
 
+env:
+  LLAMA_SURUM: b13876   # llama.cpp sürümü: yükseltirken uygulama/yerel-model/kopek_llama.cpp başlıklara göre gözden geçirilir
+
 jobs:
   yerelmodel:
     name: Yerel yapay zekâ kitaplığı (llama.cpp)
     runs-on: ubuntu-latest
     timeout-minutes: 45
-    env:
-      LLAMA_SURUM: b13876   # llama.cpp sürümü: yükseltirken uygulama/yerel-model/kopek_llama.cpp başlıklara göre gözden geçirilir
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-java@v5
@@ -59,6 +60,39 @@ jobs:
         with:
           name: kopek-yerel-model
           path: cikti/*.so
+
+  # Asıl model dosyasıyla (2,8–3 GB) uçtan uca sohbet denemesi. Uzun sürdüğü için yalnız elle başlatılınca ya da
+  # gönderim açıklamasında [model] geçince çalışır. Hız telefonu göstermez; doğruluğu ve Türkçe cevapları gösterir.
+  gercekmodel:
+    name: Gerçek modelle deneme (Qwen3.5-4B, bilgisayarda)
+    if: github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[model]')
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      MODEL_ADRESI: https://huggingface.co/bartowski/Qwen_Qwen3.5-4B-GGUF/resolve/main/Qwen_Qwen3.5-4B-Q4_K_M.gguf
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: '17'
+      - name: llama.cpp'yi bilgisayar için derle
+        run: |
+          git clone --depth 1 --branch $LLAMA_SURUM https://github.com/ggml-org/llama.cpp /tmp/llama.cpp
+          cmake -S uygulama/yerel-model -B /tmp/ym-pc -DLLAMA_DIR=/tmp/llama.cpp -DCMAKE_BUILD_TYPE=Release > /tmp/ym-pc.log
+          cmake --build /tmp/ym-pc -j$(nproc) --target kopekllama | grep -E "error|Built target kopekllama" || true
+      - name: Modeli indir
+        run: |
+          curl -fL --retry 3 -sS -o /tmp/model.gguf "$MODEL_ADRESI"
+          ls -la /tmp/model.gguf
+          sha256sum /tmp/model.gguf
+      - name: Sohbet denemesi
+        run: |
+          nproc
+          grep -m1 "model name" /proc/cpuinfo
+          free -g | head -2
+          KOPEK_YM_KITAPLIK=/tmp/ym-pc KOPEK_GERCEK_MODEL=/tmp/model.gguf uygulama/cekirdek/sina.sh gercekmodel | tee /tmp/gercek.txt
+          grep -q "denetimden 0 hata" /tmp/gercek.txt
 
   uygulama:
     name: Telefon uygulaması (APK)
