@@ -23,6 +23,8 @@ EK_KOMUTLAR = [
   ["nöbete geç", "bekçilik yap", "evi kolla", "etrafı kolla", "gözcülük yap", "nöbetçi ol", "evi bekle", "gözün açık olsun", "nöbet modu", "bekçi modu"]),
  ("Güvenlik ve akış", "Nöbeti bırak", "NX",
   ["nöbetten çık", "bekçiliği bırak", "nöbet bitti", "nöbeti bitir", "gözcülüğü bırak", "nöbet modundan çık", "bekçi modunu kapat", "nöbet tamam", "kollamayı bırak", "nöbeti kes"]),
+ ("Durum soruları", "Adın ne", "QN",
+  ["ismin ne", "adın neydi", "ismin neydi", "sana ne diyorlar", "senin adın ne", "senin ismin ne", "adını söyle", "ismini söyle", "kendini tanıt", "kimsin sen"]),
 ]
 EK_EYLEMLER = "havla ulu sevin üzül silkelen silkin bağır seslen keyiflen neşelen küs darıl sallan titre kurulan"
 

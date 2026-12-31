@@ -202,7 +202,8 @@ public final class EylemSinama {
       ham = new Kart("127.0.0.1:" + G, null);
       Bellek oDepo = new Bellek();
       SahteTelefon tel = new SahteTelefon();
-      Eylemci e = new Eylemci(govde, tel, new Ogrenme(cozucu(), oDepo), t);
+      Ogrenme og = new Ogrenme(cozucu(), oDepo);
+      Eylemci e = new Eylemci(govde, tel, og, t);
       uyu(2600);
 
       System.out.println("1. Yürüme ve dönme");
@@ -314,6 +315,7 @@ public final class EylemSinama {
       e.isle("dur");
       bekle(e.isle("dur dediğimde dans et").tur.equals("Reddedildi"), "dur'un anlamı değiştirilemez");
       bekle(e.isle("adın karabaş olsun").tur.equals("Öğrenildi") && e.isle("karabaş gel").tur.equals("Otomatik"), "ad koyma");
+      bekle(Json.metin(govde.durum(), "ad", "").equals("Karabaş"), "sözle verilen ad robotun kartına da yazıldı");
       e.isle("dur");
       Ogrenme o2 = new Ogrenme(cozucu(), oDepo);  // uygulama yeniden açıldı
       Cozucu.Sonuc r = o2.dinle("zıpla", false).sonuc;
@@ -322,6 +324,31 @@ public final class EylemSinama {
       bekle(r.otomatik() && r.komutlar.size() == 2 && r.komutlar.get(1).ad.equals("Selam ver") && o2.ogrenilenSayisi() == 3, "görev ve ad kalıcı");
       bekle(e.isle("zıpla komutunu unut").tur.equals("Unutuldu") && e.isle("zıpla").tur.equals("Model"), "unutma");
       bekle(e.isle("yanlış anladın").tur.equals("Geri alındı") && !e.isle("karabaş").tur.equals("Hazır yanıt"), "geri alma (son öğrenilen ad)");
+      // robotun adı: ayarlardan verme, adla seslenme, soru, geri alma, duyulan biçim, kalıcılık
+      e.isle("adın ne");
+      bitsin(e, 2000);
+      bekle(tel.son().equals("Benim adım Karabaş."), "adı sorulunca karttaki adı söyler: " + tel.son());
+      bekle(e.adAta("Pamuk").tur.equals("Öğrenildi") && Json.metin(govde.durum(), "ad", "").equals("Pamuk"), "ayarlardan verilen ad karta yazılır");
+      bekle(e.isle("pamuk gel").tur.equals("Otomatik"), "yeni adıyla seslenince tanır");
+      e.isle("dur");
+      bekle(e.isle("adın ne").tur.equals("Otomatik") && og.robotAdi().equals("Pamuk"), "adın ne sorusu adı değiştirmez");
+      bitsin(e, 2000);
+      bekle(tel.son().equals("Benim adım Pamuk."), "yeni adını söyler: " + tel.son());
+      bekle(e.isle("ismin inci tanesi olsun").tur.equals("Öğrenildi") && Json.metin(govde.durum(), "ad", "").equals("İnci Tanesi"), "iki sözcüklü ad ve Türkçe büyük harf");
+      bekle(e.isle("inci tanesi sağa bak").tur.equals("Otomatik") && e.isle("pamuk gel").tur.equals("Model"), "eski ad artık geçmez");
+      bitsin(e, 2000);
+      bekle(e.adAta("ileri git").tur.equals("Reddedildi") && e.adAta("dur").tur.equals("Reddedildi") && og.robotAdi().equals("İnci Tanesi"), "komut sözü ad olamaz");
+      bekle(e.isle("yanlış anladın").tur.equals("Geri alındı") && og.robotAdi().equals("Pamuk") && Json.metin(govde.durum(), "ad", "").equals("Pamuk"), "geri alınca önceki ada döner");
+      bekle(og.adSoylenisiEkle("pa muk").tur.equals("Öğrenildi") && e.isle("pa muk gel").tur.equals("Otomatik"), "adın duyulan biçimi de öğrenilir");
+      e.isle("dur");
+      bekle(og.adSoylenisiEkle("geri git").tur.equals("Reddedildi"), "komut, adın duyulan biçimi olamaz");
+      Ogrenme o3 = new Ogrenme(cozucu(), oDepo);
+      bekle(o3.robotAdi().equals("Pamuk") && o3.dinle("pamuk gel", false).sonuc.otomatik() && o3.dinle("pa muk gel", false).sonuc.otomatik(), "ad ve duyulan biçimi kalıcı");
+      Ogrenme o4 = new Ogrenme(cozucu(), new Bellek());
+      Eylemci e4 = new Eylemci(govde, tel, o4, t);
+      e4.adEsitle();
+      bekle(o4.robotAdi().equals("Pamuk") && o4.dinle("pamuk selam ver", false).sonuc.otomatik(), "yeni telefona karttaki ad öğretilir");
+      e4.close();
       oDepo.m = "S\tbozuk\nG\tx\t\nQ\nS\tdur bakalım\tDans et\nS\thopla\tDans et\n";
       r = new Ogrenme(cozucu(), oDepo).dinle("hopla", false).sonuc;
       bekle(r.otomatik() && r.komutlar.get(0).ad.equals("Dans et"), "bozuk kayıt satırları atlanır");

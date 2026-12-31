@@ -672,13 +672,16 @@ public final class Cozucu {
       if (komutKaliplari.get(i).getKey().equals(k)) komutKaliplari.remove(i);
   }
 
-  public void hitapEkle(String x) {
-    dolgu.add(x);
-    ekle(new ArrayList<>(Collections.singletonList(x)), "YOK", null);
+  /** Hitap sözü ekler (robotun adı gibi). Tek sözcükse dolgu sayılır; çok sözcüklüyse cümleden bütün olarak atılır. */
+  public void hitapEkle(List<String> k) {
+    if (k.isEmpty()) return;
+    if (k.size() == 1) dolgu.add(k.get(0));
+    ekle(new ArrayList<>(k), "YOK", null);
   }
 
-  public void hitapSil(String x) {
-    dolgu.remove(x);
-    sozluk.remove(Collections.singletonList(x));
+  public void hitapSil(List<String> k) {
+    if (k.size() == 1) dolgu.remove(k.get(0));
+    Giris g = sozluk.get(k);
+    if (g != null && g.tur.equals("YOK")) sozluk.remove(k);
   }
 }

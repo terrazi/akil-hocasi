@@ -101,6 +101,7 @@ public final class Eylemci implements Closeable {
     soruBitis = 0;
     Ogrenme.Yanit y = ogrenme.dinle(cumle, soruBekliyor);
     if (!y.tur.equals("Komut")) {
+      if (y.ad != null) kartaAdYaz(y.ad);
       soyle(y.mesaj);
       return new Karar(y.tur, Collections.<Cozucu.Komut>emptyList());
     }
@@ -122,6 +123,36 @@ public final class Eylemci implements Closeable {
         break;
     }
     return new Karar(r.karar, r.komutlar);
+  }
+
+  private void kartaAdYaz(String ad) {
+    try {
+      govde.ayarYaz("ad", ad, true);
+    } catch (IOException e) {
+      // robot o an yoksa ad telefonda kalır; bağlanınca adEsitle() karta yazar
+    }
+  }
+
+  /** Ayarlar ekranından verilen ad: hem telefon öğrenir (seslenince tanır) hem robotun kartına yazılır. */
+  public Ogrenme.Yanit adAta(String ad) {
+    Ogrenme.Yanit y = ogrenme.adAta(ad);
+    if (y.ad != null) kartaAdYaz(y.ad);
+    return y;
+  }
+
+  /**
+   * Bağlanınca çağrılır: telefon ile kartın bildiği adı eşitler. Telefonda ad varsa karta yazılır;
+   * yoksa karttaki ad (tarayıcıdan verilmiş olabilir) telefona öğretilir.
+   */
+  public void adEsitle() throws IOException {
+    String kart = Json.metin(govde.durum(), "ad", "");
+    String telefon = ogrenme.robotAdi();
+    if (!telefon.isEmpty()) {
+      if (!telefon.equals(kart)) kartaAdYaz(telefon);
+    } else if (!kart.isEmpty()) {
+      ogrenme.adAta(kart);
+      if (kart.equals("Kopek")) ogrenme.adSoylenisiEkle("köpek");  // ilk ad: konuşma tanıma "köpek" duyar
+    }
   }
 
   /** Komutları sıraya koyar. Dur, Duraklat, Devam et ve İptal sıraya girmez, hemen uygulanır. */
@@ -504,6 +535,12 @@ public final class Eylemci implements Closeable {
       case "Saat kaç": {
         Calendar c = Calendar.getInstance();
         soyle(String.format("Saat %d:%02d.", c.get(Calendar.HOUR_OF_DAY), c.get(Calendar.MINUTE)));
+        break;
+      }
+      case "Adın ne": {
+        String ad = ogrenme.robotAdi();
+        if (ad.isEmpty()) ad = Json.metin(govde.durum(), "ad", "");
+        soyle(ad.isEmpty() ? "Henüz bir adım yok." : "Benim adım " + ad + ".");
         break;
       }
       case "Pil kaç":

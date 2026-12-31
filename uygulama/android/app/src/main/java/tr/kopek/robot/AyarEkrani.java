@@ -200,6 +200,33 @@ public final class AyarEkrani extends Activity {
     })));
     kok.addView(l);
 
+    kok.addView(yazi("Robotun adı", true));
+    kok.addView(yazi("Verdiğiniz adı öğrenir: adıyla seslenince kendisine dendiğini anlar (\"Pamuk gel\"), adı sorulunca söyler. Sesle de verebilirsiniz: \"adın Pamuk olsun\".", false));
+    String simdikiAd = h.ogrenme != null ? h.ogrenme.robotAdi() : "";
+    if (simdikiAd.isEmpty() && h.sonDurum != null) simdikiAd = Json.metin(h.sonDurum, "ad", "");
+    final EditText adKutusu = kutu("örnek: Pamuk", simdikiAd);
+    kok.addView(adKutusu);
+    LinearLayout al = new LinearLayout(this);
+    al.addView(dugme("Adı kaydet", v -> {
+      final String yeni = adKutusu.getText().toString().trim();
+      h.isler.execute(() -> {
+        if (h.eylemci == null) {
+          uyar("Robot bağlı değil.");
+          return;
+        }
+        uyar(h.eylemci.adAta(yeni).mesaj);
+      });
+    }));
+    al.addView(dugme("Adını söyleyerek öğret", v -> {
+      if (!h.dinliyor) {
+        uyar("Önce ana ekrandan dinlemeyi başlatın.");
+        return;
+      }
+      h.adDinleniyor = true;
+      uyar("Şimdi robotun adını bir kez söyleyin. Telefon adı nasıl duyuyorsa onu da ad sayacak.");
+    }));
+    kok.addView(al);
+
     kok.addView(yazi("Robotun bağlanacağı Wi-Fi", true));
     kok.addView(yazi("1. sıraya ev ağını, 2. sıraya telefonun erişim noktasını yazabilirsiniz. Kamera kartı bilgiyi gövdeden kendisi alır.", false));
     final EditText agAdi = kutu("Ağ adı", ""), sifre = kutu("Şifre", ""), sira = kutu("Sıra (1-3)", "1");

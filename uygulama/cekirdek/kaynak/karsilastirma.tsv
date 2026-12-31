@@ -1658,6 +1658,28 @@ kollamayı bırak	0	Otomatik	Nöbeti bırak[]{}
 kollamayı bırak	1	Otomatik	Nöbeti bırak[]{}	
 nöbeti kes	0	Otomatik	Nöbeti bırak[]{}	
 nöbeti kes	1	Otomatik	Nöbeti bırak[]{}	
+Adın ne	0	Otomatik	Adın ne[]{}	
+Adın ne	1	Otomatik	Adın ne[]{}	
+ismin ne	0	Otomatik	Adın ne[]{}	
+ismin ne	1	Otomatik	Adın ne[]{}	
+adın neydi	0	Otomatik	Adın ne[]{}	
+adın neydi	1	Otomatik	Adın ne[]{}	
+ismin neydi	0	Otomatik	Adın ne[]{}	
+ismin neydi	1	Otomatik	Adın ne[]{}	
+sana ne diyorlar	0	Otomatik	Adın ne[]{}	
+sana ne diyorlar	1	Otomatik	Adın ne[]{}	
+senin adın ne	0	Otomatik	Adın ne[]{}	
+senin adın ne	1	Otomatik	Adın ne[]{}	
+senin ismin ne	0	Otomatik	Adın ne[]{}	
+senin ismin ne	1	Otomatik	Adın ne[]{}	
+adını söyle	0	Otomatik	Adın ne[]{}	
+adını söyle	1	Otomatik	Adın ne[]{}	
+ismini söyle	0	Otomatik	Adın ne[]{}	
+ismini söyle	1	Otomatik	Adın ne[]{}	
+kendini tanıt	0	Otomatik	Adın ne[]{}	
+kendini tanıt	1	Otomatik	Adın ne[]{}	
+kimsin sen	0	Otomatik	Adın ne[]{}	
+kimsin sen	1	Otomatik	Adın ne[]{}	
 BAĞLI MISIN!!! Görevleri listele?	0	Otomatik	Bağlantı nasıl[]{};Görevleri say[]{}	
 BAĞLI MISIN!!! Görevleri listele?	1	Otomatik	Bağlantı nasıl[]{};Görevleri say[]{}	
 delikanlı, Bağlantı nasıl ve sesi azalt lütfen	0	Otomatik	Bağlantı nasıl[]{};Sesi kıs[]{}	
@@ -1674,12 +1696,14 @@ Saat kaç 3 metre	0	Otomatik	Saat kaç[1 saat,3 metre]{}
 Saat kaç 3 metre	1	Otomatik	Saat kaç[1 saat,3 metre]{}	
 hey, vazgeçtim ve birazcık sola lütfen	0	Otomatik	İptal[]{};Biraz sola[]{}	
 hey, vazgeçtim ve birazcık sola lütfen	1	Otomatik	İptal[]{};Biraz sola[]{}	
-SESSIZE AL!!! Fotoğrafla?	0	Model		Listede olmayan sözcük: sessıze, al
-SESSIZE AL!!! Fotoğrafla?	1	Model		Listede olmayan sözcük: sessıze, al
-hadi, Uyan ve hızlı git lütfen	0	Otomatik	Uyan[]{};Hızlan[]{}	
-hadi, Uyan ve hızlı git lütfen	1	Otomatik	Uyan[]{};Hızlan[]{}	
-ses yükselt yüzde otuz	0	Otomatik	Sesi aç[yüzde 30]{}	
-ses yükselt yüzde otuz	1	Otomatik	Sesi aç[yüzde 30]{}	
+sana ne diyorlar deme	0	Model		Listede olmayan sözcük: deme
+sana ne diyorlar deme	1	Model		Listede olmayan sözcük: deme
+lütfen, Orada mısın ve Uyan lütfen	0	Otomatik	Orada mısın[]{};Uyan[]{}	
+lütfen, Orada mısın ve Uyan lütfen	1	Otomatik	Orada mısın[]{};Uyan[]{}	
+SÜRE TUT!!! Yere eğil?	0	Otomatik	Zamanlayıcı kur[]{};Eğil[]{}	
+SÜRE TUT!!! Yere eğil?	1	Otomatik	Zamanlayıcı kur[]{};Eğil[]{}	
+kıpırdama yüzde otuz	0	Otomatik	Dur[]{}	
+kıpırdama yüzde otuz	1	Otomatik	Dur[]{}	
 bence not al olmaz çünkü hava güzel	0	Otomatik	Hatırlat[]{bence çünkü hava güzel}	
 bence not al olmaz çünkü hava güzel	1	Otomatik	Hatırlat[]{bence çünkü hava güzel}	
 on beş derece görev başlat	0	Otomatik	Görevi çalıştır[15 derece]{}	
@@ -1800,8 +1824,8 @@ GÖREVE HAZIR OL!!! Geri?	0	Otomatik	Uyan[]{};Geri git[]{}
 GÖREVE HAZIR OL!!! Geri?	1	Otomatik	Uyan[]{};Geri git[]{}	
 Devam et yüzde otuz	0	Otomatik	Devam et[yüzde 30]{}	
 Devam et yüzde otuz	1	Otomatik	Devam et[yüzde 30]{}	
-BAĞLANTIYI KOPAR!!! Hav yap?	0	Otomatik	Bağlantıyı kes[]{};Havla[]{}	
-BAĞLANTIYI KOPAR!!! Hav yap?	1	Otomatik	Bağlantıyı kes[]{};Havla[]{}	
+SENIN ISMIN NE!!! Bağlantıyı kopar?	0	Model		Listede olmayan sözcük: senın, ısmın, ne
+SENIN ISMIN NE!!! Bağlantıyı kopar?	1	Model		Listede olmayan sözcük: senın, ısmın, ne
 dinlenmeye geç deme	0	Model		Listede olmayan sözcük: deme
 dinlenmeye geç deme	1	Model		Listede olmayan sözcük: deme
 delikanlı, Gerin ve tur at lütfen	0	Otomatik	Gerin[]{};Tam tur dön[1 tur]{}	
@@ -2088,8 +2112,8 @@ bir buçuk metre bağlantı durumu	0	Otomatik	Bağlantı nasıl[1.5 metre]{}
 bir buçuk metre bağlantı durumu	1	Otomatik	Bağlantı nasıl[1.5 metre]{}	
 bence uyku moduna geç olmaz çünkü hava güzel	0	Model		Listede olmayan sözcük: bence, çünkü, hava, güzel
 bence uyku moduna geç olmaz çünkü hava güzel	1	Model		Listede olmayan sözcük: bence, çünkü, hava, güzel
-aydınlat sonra tam karşıya bak	0	Otomatik	Işığı aç[]{};Karşıya bak[]{}	
-aydınlat sonra tam karşıya bak	1	Otomatik	Işığı aç[]{};Karşıya bak[]{}	
+aydınlat sonra sana ne diyorlar	0	Otomatik	Işığı aç[]{};Adın ne[]{}	
+aydınlat sonra sana ne diyorlar	1	Otomatik	Işığı aç[]{};Adın ne[]{}	
 Eğil sonra başını sola çevir	0	Otomatik	Eğil[]{};Sola bak[]{}	
 Eğil sonra başını sola çevir	1	Otomatik	Eğil[]{};Sola bak[]{}	
 yere çök 5 dakika sonra	0	Otomatik	Otur[5 dakika sonra]{}	
@@ -2140,10 +2164,10 @@ GÖREV LISTESI!!! Kaç görev var?	0	Model		Listede olmayan sözcük: görev, l�
 GÖREV LISTESI!!! Kaç görev var?	1	Model		Listede olmayan sözcük: görev, lıstesı
 yirmi beş santim aferin	0	Otomatik	Sevin[25 santim]{}	
 yirmi beş santim aferin	1	Otomatik	Sevin[25 santim]{}	
-iki saniye kes	0	Otomatik	Dur[]{}	
-iki saniye kes	1	Otomatik	Dur[]{}	
-sesini duyur bir buçuk metre	0	Otomatik	Havla[1.5 metre]{}	
-sesini duyur bir buçuk metre	1	Otomatik	Havla[1.5 metre]{}	
+adın neydi on beş derece	0	Otomatik	Adın ne[15 derece]{}	
+adın neydi on beş derece	1	Otomatik	Adın ne[15 derece]{}	
+ağırdan al bir buçuk metre	0	Otomatik	Yavaşla[1.5 metre]{}	
+ağırdan al bir buçuk metre	1	Otomatik	Yavaşla[1.5 metre]{}	
 esneme hareketi yap deme	0	Model		Listede olmayan sözcük: deme
 esneme hareketi yap deme	1	Model		Listede olmayan sözcük: deme
 bir zahmet, dans göster ve tur at lütfen	0	Otomatik	Dans et[]{};Tam tur dön[1 tur]{}	
@@ -2220,8 +2244,8 @@ bir buçuk metre peki	0	Otomatik	Evet[1.5 metre]{}
 bir buçuk metre peki	1	Otomatik	Evet[1.5 metre]{}	
 sağ yap sonra esneme yap	0	Otomatik	Sağa dön[]{};Gerin[]{}	
 sağ yap sonra esneme yap	1	Otomatik	Sağa dön[]{};Gerin[]{}	
-BIRAZCIK SAĞA!!! Doğru?	0	Model		Listede olmayan sözcük: bırazcık
-BIRAZCIK SAĞA!!! Doğru?	1	Model		Listede olmayan sözcük: bırazcık
+robot adın neydi	0	Otomatik	Adın ne[]{}	
+robot adın neydi	1	Otomatik	Adın ne[]{}	
 MOLA VER!!! Uykuya dal?	0	Otomatik	Duraklat[]{};Uyu[]{}	
 MOLA VER!!! Uykuya dal?	1	Otomatik	Duraklat[]{};Uyu[]{}	
 boş ver iki saniye	0	Otomatik	İptal[2 saniye]{}	
@@ -2276,16 +2300,16 @@ küs bir buçuk metre	1	Otomatik	Üzül[1.5 metre]{}
 3 metre bekleme modu	1	Otomatik	Uyu[3 metre]{}	
 oğlum, azıcık sol ve iş bitti mi lütfen	0	Otomatik	Biraz sola[]{};Durum nedir[]{}	
 oğlum, azıcık sol ve iş bitti mi lütfen	1	Otomatik	Biraz sola[]{};Durum nedir[]{}	
-şimdi seni göremiyorum	0	Otomatik	Neredesin[]{}	
-şimdi seni göremiyorum	1	Otomatik	Neredesin[]{}	
-duyamadım sonra Sesi aç	0	Otomatik	Tekrar söyle[]{};Sesi aç[]{}	
-duyamadım sonra Sesi aç	1	Otomatik	Tekrar söyle[]{};Sesi aç[]{}	
-yüzde otuz esnemeye başla	0	Otomatik	Gerin[yüzde 30]{}	
-yüzde otuz esnemeye başla	1	Otomatik	Gerin[yüzde 30]{}	
-yüzde otuz İleri git	0	Otomatik	İleri git[yüzde 30]{}	
-yüzde otuz İleri git	1	Otomatik	İleri git[yüzde 30]{}	
-uluma yap on beş derece	0	Otomatik	Ulu[15 derece]{}	
-uluma yap on beş derece	1	Otomatik	Ulu[15 derece]{}	
+hey, ismini söyle ve seni göremiyorum lütfen	0	Otomatik	Adın ne[]{};Neredesin[]{}	
+hey, ismini söyle ve seni göremiyorum lütfen	1	Otomatik	Adın ne[]{};Neredesin[]{}	
+KAYIT TAMAM!!! Ne durumdasın?	0	Otomatik	Kaydı bitir[]{};Durum nedir[]{}	
+KAYIT TAMAM!!! Ne durumdasın?	1	Otomatik	Kaydı bitir[]{};Durum nedir[]{}	
+birazcık ileri deme	0	Model		Listede olmayan sözcük: deme
+birazcık ileri deme	1	Model		Listede olmayan sözcük: deme
+esnemeye başla 5 dakika sonra	0	Otomatik	Gerin[5 dakika sonra]{}	
+esnemeye başla 5 dakika sonra	1	Otomatik	Gerin[5 dakika sonra]{}	
+gerinme hareketi yap on beş derece	0	Otomatik	Gerin[15 derece]{}	
+gerinme hareketi yap on beş derece	1	Otomatik	Gerin[15 derece]{}	
 kabul etmiyorum sonra bravo	0	Otomatik	Hayır[]{};Sevin[]{}	
 kabul etmiyorum sonra bravo	1	Otomatik	Hayır[]{};Sevin[]{}	
 bence yaklaş olmaz çünkü hava güzel	0	Model		Listede olmayan sözcük: bence, çünkü, hava, güzel
@@ -2382,10 +2406,10 @@ biraz daha geri yüzde otuz	0	Otomatik	Biraz geri[yüzde 30]{}
 biraz daha geri yüzde otuz	1	Otomatik	Biraz geri[yüzde 30]{}	
 durma sonra pil yüzde kaç	0	Otomatik	Devam et[]{};Pil kaç[1 yüzde]{}	
 durma sonra pil yüzde kaç	1	Otomatik	Devam et[]{};Pil kaç[1 yüzde]{}	
-yirmi beş santim hav hav yap	0	Otomatik	Havla[25 santim]{}	
-yirmi beş santim hav hav yap	1	Otomatik	Havla[25 santim]{}	
-bence aya karşı ulu olmaz çünkü hava güzel	0	Model		Listede olmayan sözcük: bence, çünkü, hava, güzel
-bence aya karşı ulu olmaz çünkü hava güzel	1	Model		Listede olmayan sözcük: bence, çünkü, hava, güzel
+kendini tanıt sonra hav hav yap	0	Otomatik	Adın ne[]{};Havla[]{}	
+kendini tanıt sonra hav hav yap	1	Otomatik	Adın ne[]{};Havla[]{}	
+bence kaslarını esnet olmaz çünkü hava güzel	0	Model		Listede olmayan sözcük: bence, çünkü, hava, güzel
+bence kaslarını esnet olmaz çünkü hava güzel	1	Model		Listede olmayan sözcük: bence, çünkü, hava, güzel
 delikanlı bağlantıyı kopar	0	Otomatik	Bağlantıyı kes[]{}	
 delikanlı bağlantıyı kopar	1	Otomatik	Bağlantıyı kes[]{}	
 ÇABUK OL!!! Durum raporu?	0	Otomatik	Hızlan[]{};Durum nedir[]{}	
@@ -2504,12 +2528,12 @@ onaylıyorum deme	0	Model		Listede olmayan sözcük: deme
 onaylıyorum deme	1	Model		Listede olmayan sözcük: deme
 PUSH UP YAP!!! Hav hav yap?	0	Otomatik	Şınav çek[]{};Havla[]{}	
 PUSH UP YAP!!! Hav hav yap?	1	Otomatik	Şınav çek[]{};Havla[]{}	
-5 dakika sonra durma	0	Otomatik	Devam et[5 dakika sonra]{}	
-5 dakika sonra durma	1	Otomatik	Devam et[5 dakika sonra]{}	
+5 dakika sonra kendini tanıt	0	Otomatik	Adın ne[5 dakika sonra]{}	
+5 dakika sonra kendini tanıt	1	Otomatik	Adın ne[5 dakika sonra]{}	
 Zamanlayıcı kur sonra aferin sana	0	Otomatik	Zamanlayıcı kur[]{};Sevin[]{}	
 Zamanlayıcı kur sonra aferin sana	1	Otomatik	Zamanlayıcı kur[]{};Sevin[]{}	
-uyku bitti sonra nöbet tamam	0	Otomatik	Uyan[]{};Nöbeti bırak[]{}	
-uyku bitti sonra nöbet tamam	1	Otomatik	Uyan[]{};Nöbeti bırak[]{}	
+uyku bitti sonra senin ismin ne	0	Otomatik	Uyan[]{};Adın ne[]{}	
+uyku bitti sonra senin ismin ne	1	Otomatik	Uyan[]{};Adın ne[]{}	
 bence sağa kır olmaz çünkü hava güzel	0	Model		Listede olmayan sözcük: bence, çünkü, hava, güzel
 bence sağa kır olmaz çünkü hava güzel	1	Model		Listede olmayan sözcük: bence, çünkü, hava, güzel
 AYAKTA DUR!!! Kurt gibi ulu?	0	Otomatik	Ayağa kalk[]{};Ulu[]{}	
@@ -2576,10 +2600,10 @@ kaç görev var sonra darıl	0	Otomatik	Görevleri say[]{};Üzül[]{}
 kaç görev var sonra darıl	1	Otomatik	Görevleri say[]{};Üzül[]{}	
 şimdi, Sessiz mod ve başını indir lütfen	0	Otomatik	Sessiz mod[]{};Aşağı bak[]{}	
 şimdi, Sessiz mod ve başını indir lütfen	1	Otomatik	Sessiz mod[]{};Aşağı bak[]{}	
-şimdi, kamerayı kaldır ve yine yap lütfen	0	Otomatik	Yukarı bak[]{};Tekrarla[]{}	
-şimdi, kamerayı kaldır ve yine yap lütfen	1	Otomatik	Yukarı bak[]{};Tekrarla[]{}	
-kamerayı kapa sonra oturma pozisyonu	0	Otomatik	Kamerayı kapat[]{};Otur[]{}	
-kamerayı kapa sonra oturma pozisyonu	1	Otomatik	Kamerayı kapat[]{};Otur[]{}	
+lütfen kamerayı kaldır	0	Otomatik	Yukarı bak[]{}	
+lütfen kamerayı kaldır	1	Otomatik	Yukarı bak[]{}	
+delikanlı, bitti mi ve kamerayı kapa lütfen	0	Otomatik	Durum nedir[]{};Kamerayı kapat[]{}	
+delikanlı, bitti mi ve kamerayı kapa lütfen	1	Otomatik	Durum nedir[]{};Kamerayı kapat[]{}	
 GÖREV ÇALIŞTIR!!! Biraz gerile?	0	Otomatik	Görevi çalıştır[]{};Biraz geri[]{}	
 GÖREV ÇALIŞTIR!!! Biraz gerile?	1	Otomatik	Görevi çalıştır[]{};Biraz geri[]{}	
 robot, tempoyu artır ve şarj durumu lütfen	0	Otomatik	Hızlan[]{};Pil kaç[]{}	
@@ -2600,16 +2624,16 @@ hadi, hangi görevleri biliyorsun ve hatırlatıcı ekle lütfen	0	Otomatik	Gör
 hadi, hangi görevleri biliyorsun ve hatırlatıcı ekle lütfen	1	Otomatik	Görevleri say[]{};Hatırlat[]{}	
 delikanlı beri gel	0	Otomatik	Gel[]{}	
 delikanlı beri gel	1	Otomatik	Gel[]{}	
-sağı göster sonra ışıkları yak	0	Otomatik	Sağa bak[]{};Işığı aç[]{}	
-sağı göster sonra ışıkları yak	1	Otomatik	Sağa bak[]{};Işığı aç[]{}	
-nöbet bitti 3 metre	0	Otomatik	Nöbeti bırak[3 metre]{}	
-nöbet bitti 3 metre	1	Otomatik	Nöbeti bırak[3 metre]{}	
-KOL ÇALIŞ!!! Gözünü kaldır?	0	Otomatik	Şınav çek[]{};Yukarı bak[]{}	
-KOL ÇALIŞ!!! Gözünü kaldır?	1	Otomatik	Şınav çek[]{};Yukarı bak[]{}	
-öne ilerle deme	0	Model		Listede olmayan sözcük: deme
-öne ilerle deme	1	Model		Listede olmayan sözcük: deme
-hadi istirahat et	0	Otomatik	Yat[]{}	
-hadi istirahat et	1	Otomatik	Yat[]{}	
+sağı göster deme	0	Model		Listede olmayan sözcük: deme
+sağı göster deme	1	Model		Listede olmayan sözcük: deme
+oğlum, arkana bak ve nöbet bitti lütfen	0	Otomatik	Arkanı dön[]{};Nöbeti bırak[]{}	
+oğlum, arkana bak ve nöbet bitti lütfen	1	Otomatik	Arkanı dön[]{};Nöbeti bırak[]{}	
+bence soluklan olmaz çünkü hava güzel	0	Model		Listede olmayan sözcük: bence, çünkü, hava, güzel
+bence soluklan olmaz çünkü hava güzel	1	Model		Listede olmayan sözcük: bence, çünkü, hava, güzel
+bence hazır mısın olmaz çünkü hava güzel	0	Model		Listede olmayan sözcük: bence, çünkü, hava, güzel
+bence hazır mısın olmaz çünkü hava güzel	1	Model		Listede olmayan sözcük: bence, çünkü, hava, güzel
+hadi fotoğrafını çek	0	Otomatik	Fotoğraf çek[]{}	
+hadi fotoğrafını çek	1	Otomatik	Fotoğraf çek[]{}	
 robot, kafanı indir ve komutları söyle lütfen	0	Otomatik	Aşağı bak[]{};Yardım[]{}	
 robot, kafanı indir ve komutları söyle lütfen	1	Otomatik	Aşağı bak[]{};Yardım[]{}	
 bırak sonra azıcık sol	0	Otomatik	İptal[]{};Biraz sola[]{}	
@@ -2866,8 +2890,8 @@ kestir deme	0	Model		Listede olmayan sözcük: deme
 kestir deme	1	Model		Listede olmayan sözcük: deme
 robot, Neredesin ve Sesli mod lütfen	0	Otomatik	Neredesin[]{};Sesli mod[]{}	
 robot, Neredesin ve Sesli mod lütfen	1	Otomatik	Neredesin[]{};Sesli mod[]{}	
-Durum nedir sonra kurulan	0	Otomatik	Durum nedir[]{};Silkelen[]{}	
-Durum nedir sonra kurulan	1	Otomatik	Durum nedir[]{};Silkelen[]{}	
+Durum nedir sonra adını söyle	0	Otomatik	Durum nedir[]{};Adın ne[]{}	
+Durum nedir sonra adını söyle	1	Otomatik	Durum nedir[]{};Adın ne[]{}	
 bence ver elini olmaz çünkü hava güzel	0	Model		Listede olmayan sözcük: bence, çünkü, hava, güzel
 bence ver elini olmaz çünkü hava güzel	1	Model		Listede olmayan sözcük: bence, çünkü, hava, güzel
 kol çalış deme	0	Model		Listede olmayan sözcük: deme
@@ -3038,10 +3062,12 @@ kaç görev var sonra çök	0	Otomatik	Görevleri say[]{};Otur[]{}
 kaç görev var sonra çök	1	Otomatik	Görevleri say[]{};Otur[]{}	
 on beş derece bağır	0	Otomatik	Havla[15 derece]{}	
 on beş derece bağır	1	Otomatik	Havla[15 derece]{}	
-şimdi, gözlerini kapat ve oturuşa geç lütfen	0	Otomatik	Kamerayı kapat[]{};Otur[]{}	
-şimdi, gözlerini kapat ve oturuşa geç lütfen	1	Otomatik	Kamerayı kapat[]{};Otur[]{}	
-robot, kulaklık modu ve Evet lütfen	0	Otomatik	Sessiz mod[]{};Evet[]{}	
-robot, kulaklık modu ve Evet lütfen	1	Otomatik	Sessiz mod[]{};Evet[]{}	
+lütfen, gözlerini kapat ve sana ne diyorlar lütfen	0	Otomatik	Kamerayı kapat[]{};Adın ne[]{}	
+lütfen, gözlerini kapat ve sana ne diyorlar lütfen	1	Otomatik	Kamerayı kapat[]{};Adın ne[]{}	
+ŞEKERLEME YAP!!! Ne durumdasın?	0	Otomatik	Uyu[]{};Durum nedir[]{}	
+ŞEKERLEME YAP!!! Ne durumdasın?	1	Otomatik	Uyu[]{};Durum nedir[]{}	
+EVET!!! Hız yüzde elli?	0	Otomatik	Hızı ayarla[yüzde 50]{}	
+EVET!!! Hız yüzde elli?	1	Otomatik	Hızı ayarla[yüzde 50]{}	
 bir tık geri yüzde otuz	0	Otomatik	Biraz geri[yüzde 30]{}	
 bir tık geri yüzde otuz	1	Otomatik	Biraz geri[yüzde 30]{}	
 arkana bak sonra geri gel	0	Otomatik	Arkanı dön[]{};Gel[]{}	
@@ -3054,10 +3080,6 @@ fren yap sonra kalk ayağa	0	Otomatik	Dur[]{};Ayağa kalk[]{}
 fren yap sonra kalk ayağa	1	Otomatik	Dur[]{};Ayağa kalk[]{}	
 bence sağa olmaz çünkü hava güzel	0	Model		Listede olmayan sözcük: bence, çünkü, hava, güzel
 bence sağa olmaz çünkü hava güzel	1	Model		Listede olmayan sözcük: bence, çünkü, hava, güzel
-şimdi az ileri	0	Otomatik	Biraz ileri[]{}	
-şimdi az ileri	1	Otomatik	Biraz ileri[]{}	
-5 dakika sonra sağa	0	Otomatik	Sağa dön[5 dakika sonra]{}	
-5 dakika sonra sağa	1	Otomatik	Sağa dön[5 dakika sonra]{}	
 Gelir misin buraya	0	Otomatik	Gel[]{}	
 Gelir misin buraya	1	Otomatik	Gel[]{}	
 kalkıp yanıma gelsene	0	Otomatik	Ayağa kalk[]{};Gel[]{}	

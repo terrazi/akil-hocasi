@@ -81,6 +81,8 @@ public final class RobotHizmeti extends Service implements Eylemci.Telefon {
 
   volatile Map<String, Object> sonDurum;
   volatile boolean bagli = false, dinliyor = false, kameraAcik = true, nobet = false, konusuyor = false;
+  /** Ayarlar ekranındaki "adını söyleyerek öğret": sıradaki duyulan söz komut değil, adın söylenişi sayılır. */
+  volatile boolean adDinleniyor = false;
   volatile String durumYazisi = "Robot aranıyor…", sonCumle = "", sonKarar = "", tanimaDurumu = "Konuşma tanıma yükleniyor…";
   private int hataSayisi = 0, nobetSayac = 0;
   private long sonKareMs = 0, sonNobetMs = 0, sonNobetBakis = 0;
@@ -254,6 +256,11 @@ public final class RobotHizmeti extends Service implements Eylemci.Telefon {
     konusma.hoparlorAta(hoparlor);
     eylemci = new Eylemci(g, this, ogrenme, tercih);
     davranis = new Davranis(g, tercih, new Random(), System.currentTimeMillis());
+    try {
+      eylemci.adEsitle();  // robotun adı telefonda ve kartta aynı olsun; adıyla seslenince tanısın
+    } catch (IOException e) {
+      // bir sonraki bağlantıda yeniden denenir
+    }
     govde = g;
   }
 
@@ -412,6 +419,16 @@ public final class RobotHizmeti extends Service implements Eylemci.Telefon {
     try {
       long simdi = System.currentTimeMillis();
       if (!ses.cumleKabul(kaynak, metin, simdi)) return;
+      Ogrenme og = ogrenme;
+      if (adDinleniyor && og != null) {
+        adDinleniyor = false;
+        Ogrenme.Yanit y = og.adSoylenisiEkle(metin);
+        sonCumle = metin;
+        sonKarar = y.tur;
+        ileti("\"" + metin + "\" duyuldu. " + y.mesaj);
+        bildir();
+        return;
+      }
       Eylemci e = eylemci;
       if (e == null) {
         ileti("Robot bağlı değil.");
