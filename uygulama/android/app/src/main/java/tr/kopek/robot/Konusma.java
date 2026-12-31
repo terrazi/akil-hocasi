@@ -36,6 +36,8 @@ final class Konusma {
   private final TextToSpeech tts;
   private volatile boolean hazir = false;
   private volatile HoparlorGonderici hoparlor;
+  private final KopekSesi kopekSesi;
+  private final java.util.concurrent.ExecutorService uretici = java.util.concurrent.Executors.newSingleThreadExecutor();
   private AudioTrack calan;
   private int sayac = 0;
   private volatile String gecerli = "";  // en son istenen söz; öncekiler üretilse de çalınmaz
@@ -43,7 +45,8 @@ final class Konusma {
   /** Bluetooth kulaklık arama kanalındaysa (mikrofonu kullanılıyorsa) ses de o kanaldan verilir. */
   static volatile boolean aramaKanali = false;
 
-  Konusma(Context c, Tercihler t, SesYonetici ses, Dinleyici dinleyici) {
+  Konusma(Context c, Tercihler t, SesYonetici ses, KopekSesi kopekSesi, Dinleyici dinleyici) {
+    this.kopekSesi = kopekSesi;
     this.t = t;
     this.ses = ses;
     this.dinleyici = dinleyici;
@@ -85,13 +88,22 @@ final class Konusma {
     hoparlor = h;
   }
 
-  synchronized void soyle(String metin) {
-    if (!hazir || metin == null || metin.trim().isEmpty()) return;
-    try {
+  synchronized void soyle(final String metin) {
+    if (metin == null || metin.trim().isEmpty()) return;
+    final String kimlik = "soz" + (++sayac);
+    gecerli = kimlik;
+    if (kopekSesi != null && kopekSesi.hazir() && t.acik("ses.motor")) {  // köpeğin kendi sesi
+      final float hiz = t.al("ses.hiz") / 100f, perde = t.al("ses.perde") / 100f;
+      uretici.execute(() -> {
+        Ses.Kayit k = kimlik.equals(gecerli) ? kopekSesi.uret(metin, hiz, perde) : null;
+        if (k != null && kimlik.equals(gecerli)) cal(k);
+      });
+      return;
+    }
+    if (!hazir) return;
+    try {  // yedek: telefonun kendi Türkçe sesi, perdesi yükseltilerek
       tts.setPitch(t.al("ses.perde") / 100f);
       tts.setSpeechRate(t.al("ses.hiz") / 100f);
-      String kimlik = "soz" + (++sayac);
-      gecerli = kimlik;
       tts.synthesizeToFile(metin, new Bundle(), new File(klasor, kimlik + ".wav"), kimlik);
     } catch (RuntimeException e) {
       // konuşma motoru yanıt vermiyorsa söz atlanır
@@ -180,6 +192,7 @@ final class Konusma {
   void kapat() {
     ana.removeCallbacks(bitis);
     durdur();
+    uretici.shutdownNow();
     try {
       tts.shutdown();
     } catch (RuntimeException e) {

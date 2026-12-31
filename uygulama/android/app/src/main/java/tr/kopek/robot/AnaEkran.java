@@ -312,7 +312,7 @@ public final class AnaEkran extends Activity implements RobotHizmeti.Izleyici {
     ana.post(() -> {
       RobotHizmeti h = RobotHizmeti.ornek;
       if (h == null) return;
-      durum.setText(h.durumYazisi + (h.tanimaDurumu.isEmpty() ? "" : "\n" + h.tanimaDurumu) + (h.nobet ? "\nNöbet açık" : ""));
+      durum.setText(h.durumYazisi + h.ekDurum());
       dinle.setText(h.dinliyor ? "Dinliyor (durdur)" : "Dinlemeyi başlat");
       duyulan.setText(h.sonCumle.isEmpty() ? "" : "Duyulan: " + h.sonCumle + (h.sonKarar.isEmpty() ? "" : "\n→ " + h.sonKarar));
       if (!h.kameraAcik) goruntu.setImageBitmap(null);

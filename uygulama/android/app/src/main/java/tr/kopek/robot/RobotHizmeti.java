@@ -37,6 +37,7 @@ import kopek.ag.Kesif;
 import kopek.ag.MikAlici;
 import kopek.ag.MjpegOkuyucu;
 import kopek.bellek.Bellek;
+import kopek.bellek.IzDeposu;
 import kopek.davranis.Davranis;
 import kopek.davranis.SesYonetici;
 import kopek.davranis.Tercihler;
@@ -66,6 +67,12 @@ public final class RobotHizmeti extends Service implements Eylemci.Telefon {
   WifiBaglayici ag;
   Konusma konusma;
   Tanima tanima;
+  KisiTanima kisiTanima;
+  KopekSesi kopekSesi;
+  IzDeposu sesIzleri;
+  /** Sesi öğretilmekte olan kişi ve kalan örnek sayısı ("benim adım Ahmet" dedikten sonraki üç cümle). */
+  private volatile String tanitilan;
+  private volatile int tanitmaKalan;
   SharedPreferences kayit;
   ExecutorService isler;
   private ScheduledExecutorService saat;
@@ -110,7 +117,11 @@ public final class RobotHizmeti extends Service implements Eylemci.Telefon {
     ag = new WifiBaglayici(this);
     isler = Executors.newSingleThreadExecutor();
     saat = Executors.newScheduledThreadPool(2);
-    konusma = new Konusma(this, tercih, ses, new Konusma.Dinleyici() {
+    kisiTanima = new KisiTanima(this);
+    kopekSesi = new KopekSesi(this);
+    // Eşikler gerçek seslerle telefonda ayarlanmalı; şimdilik temkinli başlangıç değerleri.
+    sesIzleri = new IzDeposu(new DosyaDepo(new File(getFilesDir(), "ses-izleri.txt")), 0.55, 0.40, 0.10, 15);
+    konusma = new Konusma(this, tercih, ses, kopekSesi, new Konusma.Dinleyici() {
       @Override
       public void basladi(boolean robottan, int sureMs) {
         long simdi = System.currentTimeMillis();
@@ -134,8 +145,11 @@ public final class RobotHizmeti extends Service implements Eylemci.Telefon {
     });
     tanima = new Tanima(this, new Tanima.Dinleyici() {
       @Override
-      public void cumle(final int kaynak, final String metin) {
-        isler.execute(() -> cumleIsle(kaynak, metin));
+      public void cumle(final int kaynak, final String metin, final short[] kayit, final int adet) {
+        isler.execute(() -> {
+          kisiBul(kayit, adet);
+          cumleIsle(kaynak, metin);
+        });
       }
 
       @Override
@@ -423,6 +437,54 @@ public final class RobotHizmeti extends Service implements Eylemci.Telefon {
     });
   }
 
+  private void sohbetiKapat() {
+    Sohbet s = sohbet;
+    if (s != null && konusanKisi != null) s.kapat(konusanKisi, sonSohbetMs);
+  }
+
+  /** Cümlenin sesinden konuşanı bulur; tanıtma sürüyorsa sesi o kişiye öğretir. */
+  private void kisiBul(short[] kayit, int adet) {
+    try {
+      float[] iz = kisiTanima.iz(kayit, adet);
+      if (iz == null) return;  // model hazır değil ya da cümle çok kısa
+      String t = tanitilan;
+      if (t != null) {
+        if (sesIzleri.ogret(t, iz)) {
+          konusanKisi = t;
+          if (--tanitmaKalan <= 0) {
+            tanitilan = null;
+            konusma.soyle("Tamam " + t + ", sesini öğrendim.");
+          }
+        }
+        return;
+      }
+      IzDeposu.Eslesme e = sesIzleri.tani(iz);
+      if (e != null && e.emin) {
+        if (!e.etiket.equals(konusanKisi)) {
+          sohbetiKapat();
+          konusanKisi = e.etiket;
+        }
+      } else if (e == null && !sesIzleri.etiketler().isEmpty() && konusanKisi != null) {  // tanımadığı bir ses
+        sohbetiKapat();
+        konusanKisi = null;
+      }
+    } catch (Throwable x) {
+      // kişi tanıma hatası komutları engellemesin
+    }
+  }
+
+  /** Ekranda gösterilecek ek durum satırları (model yükleme sorunları, konuşan kişi). */
+  String ekDurum() {
+    StringBuilder b = new StringBuilder();
+    if (!tanimaDurumu.isEmpty()) b.append('\n').append(tanimaDurumu);
+    if (kopekSesi.durum.startsWith("Köpek")) b.append('\n').append(kopekSesi.durum);
+    if (kisiTanima.durum.startsWith("Kişi")) b.append('\n').append(kisiTanima.durum);
+    if (konusanKisi != null) b.append("\nKonuşan: ").append(konusanKisi);
+    if (tanitilan != null) b.append("\n").append(tanitilan).append(" için ses öğreniliyor…");
+    if (nobet) b.append("\nNöbet açık");
+    return b.toString();
+  }
+
   /** Ekrandan yazılan ya da mikrofondan tanınan cümle. */
   void cumleIsle(int kaynak, String metin) {
     try {
@@ -558,8 +620,18 @@ public final class RobotHizmeti extends Service implements Eylemci.Telefon {
         }
         sonSohbetMs = simdi;
         Sohbet.Cevap c = s.sor(cumle, konusanKisi, null, simdi);
-        if (c.tanitilan != null) konusanKisi = c.tanitilan;
-        if (c.unutulan != null) konusanKisi = null;
+        if (c.tanitilan != null) {
+          konusanKisi = c.tanitilan;
+          if (kisiTanima.hazir()) {  // sonraki üç cümlenin sesi bu kişiye öğretilir
+            tanitilan = c.tanitilan;
+            tanitmaKalan = 3;
+          }
+        }
+        if (c.unutulan != null) {
+          sesIzleri.unut(c.unutulan);
+          konusanKisi = null;
+          tanitilan = null;
+        }
         konusma.soyle(c.soz);
         Eylemci e = eylemci;
         if (e != null && !c.komutlar.isEmpty()) e.calistir(c.komutlar);

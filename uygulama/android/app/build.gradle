@@ -13,6 +13,10 @@ android {
         // Derleme sırası sürüm numarası olur: yeni APK eskisinin üzerine kurulabilsin.
         versionCode((project.findProperty('surumKodu') ?: '1') as Integer)
         versionName '1.0.' + (project.findProperty('surumKodu') ?: '0')
+        // Samsung S25 FE ve güncel telefonlar 64 bit ARM'dir; öbür işlemci türleri APK'yı boşuna büyütür.
+        ndk {
+            abiFilters 'arm64-v8a'
+        }
     }
 
     // Her derlemede aynı imza kullanılsın ki yeni sürüm eskisinin üzerine kurulabilsin (deneme anahtarı).
@@ -43,6 +47,16 @@ android {
         }
     }
 
+    androidResources {
+        noCompress += ['onnx']
+    }
+
+    packaging {
+        jniLibs {
+            pickFirsts += ['**/libc++_shared.so']
+        }
+    }
+
     lint {
         abortOnError false
         checkReleaseBuilds false
@@ -52,4 +66,7 @@ android {
 dependencies {
     implementation 'net.java.dev.jna:jna:5.13.0@aar'
     implementation 'com.alphacephei:vosk-android:0.3.47@aar'
+    // Köpek sesi ve sesten kişi tanıma (derlemede GitHub'dan indirilir; bkz. .github/workflows)
+    implementation files('libs/sherpa-onnx.aar')
+    implementation 'org.jetbrains.kotlin:kotlin-stdlib:1.9.24'
 }

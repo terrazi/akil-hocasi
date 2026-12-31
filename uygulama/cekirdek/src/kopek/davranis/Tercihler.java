@@ -30,6 +30,7 @@ public final class Tercihler {
       new Tanim("ses.cikis", "ses", "Robotun cevabı nereden duyulsun (0 kulaklık, 1 robotun hoparlörü, 2 ikisi)", 0, 2, 0),
       new Tanim("ses.giris", "ses", "Komutlar nereden dinlensin (0 kulaklık mikrofonu, 1 robotun mikrofonları, 2 ikisi)", 0, 2, 0),
       new Tanim("ses.kulaklik", "ses", "Kulaklıktaki konuşma sesi (%)", 0, 100, 80),
+      new Tanim("ses.motor", "ses", "Köpek sesiyle konuşsun (kapalıysa telefonun kendi Türkçe sesi)", 0, 1, 1),
       new Tanim("ses.perde", "ses", "Konuşma sesinin inceliği (100 olağan, 160 ince yavru köpek)", 50, 200, 160),
       new Tanim("ses.hiz", "ses", "Konuşma hızı (100 olağan)", 50, 200, 105),
       new Tanim("kopek.aradaHav", "kopek", "Arada kendiliğinden hav hav desin", 0, 1, 1),

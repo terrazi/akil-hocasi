@@ -33,6 +33,19 @@ jobs:
           mkdir -p uygulama/android/app/src/main/assets
           mv /tmp/model/* uygulama/android/app/src/main/assets/model-tr
           ls uygulama/android/app/src/main/assets/model-tr
+      - name: Köpek sesi ve kişi tanıma dosyalarını indir
+        run: |
+          A=uygulama/android/app
+          mkdir -p $A/libs $A/src/main/assets
+          curl -fL --retry 3 -o $A/libs/sherpa-onnx.aar https://github.com/k2-fsa/sherpa-onnx/releases/download/v1.12.33/sherpa-onnx-1.12.33.aar
+          curl -fL --retry 3 -o /tmp/ses.tar.bz2 https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-piper-tr_TR-dfki-medium.tar.bz2
+          mkdir -p /tmp/ses && tar xjf /tmp/ses.tar.bz2 -C /tmp/ses
+          mv /tmp/ses/* $A/src/main/assets/kopek-sesi
+          rm -f $A/src/main/assets/kopek-sesi/*.json $A/src/main/assets/kopek-sesi/MODEL_CARD
+          curl -fL --retry 3 -o $A/src/main/assets/kisi-tanima.onnx "https://github.com/k2-fsa/sherpa-onnx/releases/download/speaker-recongition-models/wespeaker_en_voxceleb_CAM++.onnx"
+          ls $A/src/main/assets/kopek-sesi | head -8
+          du -sh $A/src/main/assets/* $A/libs/*
+          unzip -l $A/libs/sherpa-onnx.aar | grep -E "\.so$|classes.jar"
       - name: APK derle
         working-directory: uygulama/android
         run: gradle --no-daemon assembleDebug -PsurumKodu=${{ github.run_number }}

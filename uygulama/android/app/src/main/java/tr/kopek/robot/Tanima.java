@@ -1,7 +1,6 @@
 package tr.kopek.robot;
 
 import android.content.Context;
-import android.content.res.AssetManager;
 import android.media.AudioDeviceInfo;
 import android.media.AudioFormat;
 import android.media.AudioManager;
@@ -9,10 +8,7 @@ import android.media.AudioRecord;
 import android.media.MediaRecorder;
 import android.os.Build;
 import java.io.File;
-import java.io.FileOutputStream;
 import java.io.IOException;
-import java.io.InputStream;
-import java.io.OutputStream;
 import kopek.ag.Json;
 import kopek.davranis.Tercihler;
 import kopek.ses.Ses;
@@ -25,14 +21,16 @@ import org.vosk.Recognizer;
  */
 final class Tanima {
   interface Dinleyici {
-    void cumle(int kaynak, String metin);
+    /** ses: cümlenin 16 kHz tek kanal kaydı (konuşanı tanımak için). */
+    void cumle(int kaynak, String metin, short[] ses, int adet);
 
     void ara(int kaynak, String metin);
 
     void hazir(boolean tamam, String ileti);
   }
 
-  private static final String MODEL = "model-tr", SURUM = "kuruldu-1";
+  private static final String MODEL = "model-tr";
+  private static final int BIRIKIM = 16000 * 12;  // bir cümlenin sesi en çok 12 sn tutulur
   private final Context c;
   private final Dinleyici dinleyici;
   private volatile Model model;
@@ -43,6 +41,8 @@ final class Tanima {
   private boolean robotAkiyor = false;
   private final short[] karisik = new short[320];
   private String sonAra = "";
+  private final short[][] biriken = {new short[BIRIKIM], new short[BIRIKIM]};  // 0 telefon, 1 robot
+  private final int[] birikenAdet = {0, 0};
 
   Tanima(Context c, Dinleyici dinleyici) {
     this.c = c.getApplicationContext();
@@ -58,36 +58,12 @@ final class Tanima {
 
   private void yukle() {
     try {
-      File hedef = new File(c.getFilesDir(), MODEL);
-      if (!new File(hedef, SURUM).exists()) {  // ilk açılış: modeli uygulamanın içinden dosyalara çıkar
-        sil(hedef);
-        kopyala(c.getAssets(), MODEL, hedef);
-        if (!new File(hedef, SURUM).createNewFile()) throw new IOException("model kurulamadı");
-      }
+      File hedef = Varlik.cikar(c, MODEL, "1");  // ilk açılışta modeli uygulamanın içinden dosyalara çıkarır
       model = new Model(hedef.getAbsolutePath());
       dinleyici.hazir(true, "");
     } catch (Throwable e) {  // yerel kitaplık yüklenemezse de uygulama açık kalsın
       dinleyici.hazir(false, "Konuşma tanıma başlatılamadı: " + e.getMessage());
     }
-  }
-
-  private static void sil(File f) {
-    File[] ic = f.listFiles();
-    if (ic != null) for (File x : ic) sil(x);
-    f.delete();
-  }
-
-  private static void kopyala(AssetManager am, String yol, File hedef) throws IOException {
-    String[] ic = am.list(yol);
-    if (ic == null || ic.length == 0) {  // dosya
-      try (InputStream in = am.open(yol); OutputStream out = new FileOutputStream(hedef)) {
-        byte[] b = new byte[65536];
-        for (int n; (n = in.read(b)) > 0; ) out.write(b, 0, n);
-      }
-      return;
-    }
-    if (!hedef.isDirectory() && !hedef.mkdirs()) throw new IOException("klasör açılamadı");
-    for (String ad : ic) kopyala(am, yol + "/" + ad, new File(hedef, ad));
   }
 
   /** Telefon konuşurken mikrofon kendi sesini duymasın diye verilen süre boyunca dinlemeyi yok sayar. */
@@ -96,12 +72,25 @@ final class Tanima {
   }
 
   private void besle(Recognizer r, int kaynak, short[] b, int n) {
+    int no = kaynak == Tercihler.ROBOT ? 1 : 0;
+    short[] kayit = biriken[no];
+    int yer = Math.min(n, kayit.length - birikenAdet[no]);
+    if (yer > 0) {
+      System.arraycopy(b, 0, kayit, birikenAdet[no], yer);
+      birikenAdet[no] += yer;
+    }
     if (r.acceptWaveForm(b, n)) {
       String metin = sonuc(r.getResult(), "text");
       sonAra = "";
-      if (!metin.isEmpty()) dinleyici.cumle(kaynak, metin);
+      int adet = birikenAdet[no];
+      birikenAdet[no] = 0;
+      if (!metin.isEmpty()) dinleyici.cumle(kaynak, metin, java.util.Arrays.copyOf(kayit, adet), adet);
     } else {
       String ara = sonuc(r.getPartialResult(), "partial");
+      if (ara.isEmpty() && birikenAdet[no] > 8000) {  // henüz konuşma yok: yalnız son yarım saniyeyi tut
+        System.arraycopy(kayit, birikenAdet[no] - 8000, kayit, 0, 8000);
+        birikenAdet[no] = 8000;
+      }
       if (!ara.isEmpty() && !ara.equals(sonAra)) {
         sonAra = ara;
         dinleyici.ara(kaynak, ara);
@@ -188,6 +177,7 @@ final class Tanima {
         if (susuyordu) {  // konuşma bitti: yarım kalan tanımayı at
           susuyordu = false;
           r.reset();
+          birikenAdet[0] = 0;
         }
         besle(r, Tercihler.KULAKLIK, b, n);
       }
@@ -219,6 +209,7 @@ final class Tanima {
       if (robotTaniyici == null) robotTaniyici = new Recognizer(m, 16000f);
       if (!kabul) {
         if (robotAkiyor) robotTaniyici.reset();
+        birikenAdet[1] = 0;
         robotAkiyor = false;
         return;
       }
