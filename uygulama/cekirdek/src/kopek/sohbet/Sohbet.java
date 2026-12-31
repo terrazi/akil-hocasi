@@ -94,15 +94,16 @@ public final class Sohbet {
     Bellek.Kisi k = bellek.kisi(kisi);
     if (k != null) bellek.goruldu(k.ad, simdiMs);
 
+    boolean soru = soruMu(t);  // "benim adım neydi", "burası neresi acaba" tanıtma değil sorudur: ad ya da yer diye kaydedilmez
     Matcher m = TANIS.matcher(t);
-    if (m.matches()) {
+    if (m.matches() && !soru) {
       String yeni = Ogrenme.buyukHarf(m.group(1));
       if (bellek.kisiEkle(yeni) == null) return soz("Daha fazla kişi tanıyamıyorum; önce birini unutmam gerek.");
       bellek.goruldu(yeni, simdiMs);
       return new Cevap("Memnun oldum " + yeni + "! Sesini öğrenmem için biraz konuşur musun?", YOK, yeni, null, false);
     }
     m = BEN.matcher(t);
-    if (m.matches() && bellek.kisi(m.group(1)) != null) {  // tanınan biri sesi tanınmayınca kendini söylüyor
+    if (!soru && m.matches() && bellek.kisi(m.group(1)) != null) {  // tanınan biri sesi tanınmayınca kendini söylüyor
       String bilinen = bellek.kisi(m.group(1)).ad;
       bellek.goruldu(bilinen, simdiMs);
       return new Cevap("Hoş geldin " + bilinen + "!", YOK, bilinen, null, false);
@@ -120,7 +121,7 @@ public final class Sohbet {
     m = MEKAN_UNUT.matcher(t);
     if (m.matches()) return soz(bellek.mekanUnut(m.group(1)) ? "Tamam, orayı unuttum." : "Öyle bir yer bilmiyorum.");
     m = BURASI.matcher(t);
-    if (m.matches()) {
+    if (m.matches() && !soru) {
       boolean nitelik = false;
       for (String w : m.group(1).split(" ")) if (NITELIK.contains(" " + w + " ")) nitelik = true;
       if (!nitelik) {
@@ -185,7 +186,7 @@ public final class Sohbet {
 
   /** Modelin yazdığından söz, komut ve hatırlanacak bilgiyi ayırır; biçime uymayan çıktıyı da hoş görür. */
   private static final Pattern SORU = Pattern.compile("\\?|(^|\\s)(m[ıiuü]|m[ıiuü]s[ıiuü]n|m[ıiuü]s[ıiuü]n[ıiuü]z|m[ıiuü]y[ıiuü]m|m[ıiuü]y[ıiuü]z"
-      + "|ne|neden|niye|niçin|nasıl|kaç|kaçta|hangi|hangisi|kim|kimin|kime|nere\\S*)(\\s|$)");
+      + "|ne|neydi|neymiş|nedir|neler|neyi|neye|neden|niye|niçin|nasıl|kaç|kaçta|hangi|hangisi|kim|kimdi|kimdir|kimler|kimin|kime|nere\\S*)(\\s|$)");
 
   /** Cümle soru mu (konuşma tanıma noktalama koymaz; soru eklerine ve soru sözcüklerine de bakılır). */
   static boolean soruMu(String cumle) {

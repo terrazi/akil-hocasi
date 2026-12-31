@@ -324,6 +324,34 @@ public final class RobotHizmeti extends Service implements Eylemci.Telefon {
     return l;
   }
 
+  /** Ayarlar ekranından yeni kişi tanıtma: kişi "benim adım …" demiş gibi işlenir; robot sesini öğrenmek için konuşmasını ister. */
+  boolean kisiTanit(String ad) {
+    String a = ad == null ? "" : ad.trim().replaceAll("\\s+", " ");
+    if (a.isEmpty() || a.split(" ").length > 2) return false;
+    try {
+      cekirdekKur();
+    } catch (IOException | RuntimeException x) {
+      return false;
+    }
+    modeleSor("benim adım " + a);
+    return true;
+  }
+
+  /** Bir kişi hakkında tutulanların tamamı (ayarlar ekranında gösterilir). */
+  String kisiAyrinti(String ad) {
+    Bellek b = bellek;
+    Bellek.Kisi k = b == null ? null : b.kisi(ad);
+    if (k == null) return "Bu kişi için yalnız ses kaydı var.";
+    StringBuilder m = new StringBuilder();
+    m.append(k.bilgiler.isEmpty() ? "Hakkında bilgi yok.\n" : "Hakkında bildikleri:\n");
+    for (String x : k.bilgiler) m.append("• ").append(x).append('\n');
+    m.append(k.sohbetler.isEmpty() ? "\nSohbet özeti yok." : "\nSohbet özetleri:\n");
+    for (String x : k.sohbetler) m.append("• ").append(x).append('\n');
+    int ses = sesIzleri.ornekSayisi(ad);
+    m.append("\nSes kaydı: ").append(ses > 0 ? ses + " örnek" : "yok (robota \"ben " + ad + "\" deyip biraz konuşursa öğrenir)");
+    return m.toString();
+  }
+
   /** Kişiyi bütünüyle siler: hakkındaki bilgiler, sohbet özetleri ve ses izi. Yalnız ayarlar ekranından çağrılır. */
   void kisiSil(String ad) {
     try {

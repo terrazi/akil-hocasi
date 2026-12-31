@@ -136,10 +136,12 @@ public final class GercekModelSinama {
           + " · cevap başına " + sure / cevap + " ms · işlenen istem parçaları " + islenenler);
       bekle(dusunmeli == 0 && etiketli >= cevap - 3, "çeşitlilik " + sicaklik + ": çıktılar biçime uyuyor, düşünme bloğu yok");
       bekle(uygulananKomut == 0, "çeşitlilik " + sicaklik + ": kimse hareket istemedi, robot hiçbir yürütme komutu uygulamadı");
-      int sonrakiEnCok = 0;
-      for (int i = 1; i < islenenler.size(); i++) if (i != 10) sonrakiEnCok = Math.max(sonrakiEnCok, islenenler.get(i));
-      bekle(sonrakiEnCok < islenenler.get(0) / 2, "çeşitlilik " + sicaklik + ": ilk sözden sonra istemin başı yeniden işlenmiyor (ilk " + islenenler.get(0) + ", sonra en çok " + sonrakiEnCok
-          + "; ikinci sohbetin ilk sözü " + islenenler.get(10) + ")");
+      // Geçmiş sınırı aşılınca eski yarısı atılır (8. sözde): o sözde geçmiş bir kez yeniden işlenir, sistem metni işlenmez.
+      int olaganEnCok = 0;
+      for (int i = 0; i < islenenler.size(); i++) if (i % 10 != 0 && i % 10 != 7) olaganEnCok = Math.max(olaganEnCok, islenenler.get(i));
+      bekle(olaganEnCok < islenenler.get(0) / 2, "çeşitlilik " + sicaklik + ": olağan sözlerde istemin başı yeniden işlenmiyor (ilk söz " + islenenler.get(0) + ", sonrakilerde en çok " + olaganEnCok + ")");
+      bekle(islenenler.get(10) < islenenler.get(0) / 2 && islenenler.get(7) < islenenler.get(0) + 120,
+          "çeşitlilik " + sicaklik + ": yeni sohbette ve geçmiş kırpılınca sistem metni yeniden işlenmiyor (yeni sohbetin ilk sözü " + islenenler.get(10) + ", kırpma sözü " + islenenler.get(7) + ")");
       enIyiDogru = Math.max(enIyiDogru, dogru);
     }
     bekle(enIyiDogru >= 9, "iki sohbette 12 beklenen cevabın en az 9'u doğru (en iyi ayarda " + enIyiDogru + ")");

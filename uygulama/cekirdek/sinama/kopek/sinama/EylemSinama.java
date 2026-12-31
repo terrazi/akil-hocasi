@@ -473,6 +473,18 @@ public final class EylemSinama {
     } finally {
       benzetim.destroyForcibly();
     }
+    // --- sözü cümlelere bölme (cümle cümle seslendirme için) ---
+    java.util.List<String> cb = kopek.ses.Cumleler.bol("Merhaba Ayşe! Bugün hava çok güzel. Parka gidelim mi? Olur.");
+    bekle(cb.size() == 3 && cb.get(0).equals("Merhaba Ayşe!") && cb.get(1).equals("Bugün hava çok güzel.") && cb.get(2).equals("Parka gidelim mi? Olur."), "söz cümlelere bölünür, kısa kuyruk öncekine eklenir (" + cb + ")");
+    bekle(kopek.ses.Cumleler.bol("Hav!").size() == 1 && kopek.ses.Cumleler.bol("").isEmpty() && kopek.ses.Cumleler.bol(null).isEmpty()
+        && kopek.ses.Cumleler.bol("Su 99.5 derecede kaynamaz, 100 derecede kaynar.").size() == 1 && kopek.ses.Cumleler.bol("Evet. Hayır. Belki.").size() == 1, "tek cümle, boş söz, ondalık sayı ve çok kısa cümleler");
+    StringBuilder uzunSoz = new StringBuilder();
+    for (int i = 0; i < 30; i++) uzunSoz.append("elma armut kiraz, ");
+    java.util.List<String> ub = kopek.ses.Cumleler.bol(uzunSoz.toString());
+    boolean kisaParca = ub.size() >= 2;
+    for (String x : ub) if (x.length() > 230) kisaParca = false;
+    bekle(kisaParca && String.join(" ", ub).equals(uzunSoz.toString().trim()), "noktasız çok uzun söz virgüllerden bölünür, hiçbir sözcük kaybolmaz");
+
     System.out.println("\n" + adet + " denetimden " + hata + " hata");
     System.exit(hata == 0 ? 0 : 1);
   }

@@ -258,6 +258,17 @@ public final class BellekSinama {
     sd.sor("benim adım Ayşe", null, null, simdi);
     bekle(sh.cagri == 1 && haber[0] == 1, "bellek istekleri modele gitmez, düşünme haberi de verilmez");
 
+    // --- soru biçimindeki sözler tanıtma sayılmaz ---
+    Bellek bq = new Bellek(new Kayit(), 15);
+    SahteModel sq = new SahteModel();
+    sq.cevap = "CEVAP: Senin adın Ayşe.";
+    Sohbet sqs = new Sohbet(sq, bq, cozucu, () -> "Pamuk");
+    sqs.sor("benim adım Ayşe", null, null, simdi);
+    Sohbet.Cevap q1 = sqs.sor("Benim adım neydi?", "Ayşe", null, simdi), q2 = sqs.sor("burası neresi acaba", "Ayşe", null, simdi), q3 = sqs.sor("ben kimdim", "Ayşe", null, simdi);
+    bekle(q1.tanitilan == null && q1.modelden && q2.mekanOgret == null && q3.tanitilan == null && bq.kisiler().size() == 1 && bq.mekanAdlari().isEmpty(),
+        "'benim adım neydi' ve 'burası neresi acaba' soru sayılır: yeni kişi ya da yer kaydedilmez, modele sorulur");
+    bekle(sqs.sor("benim adım Mehmet Ali", null, null, simdi).tanitilan != null && bq.kisiler().size() == 2, "gerçek tanıtma çalışmayı sürdürür");
+
     // --- modelin kendiliğinden önerdiği komutlar ve hatırlama satırları süzülür ---
     Bellek bz = new Bellek(new Kayit(), 15);
     SahteModel sz = new SahteModel();

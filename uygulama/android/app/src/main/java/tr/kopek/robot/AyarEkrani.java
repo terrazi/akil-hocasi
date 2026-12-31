@@ -96,6 +96,7 @@ public final class AyarEkrani extends Activity {
       satir.setOrientation(LinearLayout.HORIZONTAL);
       satir.setGravity(android.view.Gravity.CENTER_VERTICAL);
       TextView t = yazi(k[0] + " — " + k[1], false);
+      t.setOnClickListener(v -> new android.app.AlertDialog.Builder(this).setTitle(k[0]).setMessage(h.kisiAyrinti(k[0])).setPositiveButton("Tamam", null).show());
       satir.addView(t, new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1));
       satir.addView(dugme("Sil", v -> new android.app.AlertDialog.Builder(this)
           .setTitle(k[0] + " silinsin mi?")
@@ -361,6 +362,22 @@ public final class AyarEkrani extends Activity {
           kisiKutusu.setOrientation(LinearLayout.VERTICAL);
           kok.addView(kisiKutusu);
           kisileriCiz(h);
+          kok.addView(dugme("Yeni kişi tanıt", v -> {
+            final EditText yeniAd = new EditText(this);
+            yeniAd.setHint("Adı (ör. Ayşe)");
+            yeniAd.setInputType(InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_FLAG_CAP_WORDS);
+            new android.app.AlertDialog.Builder(this).setTitle("Yeni kişi").setView(yeniAd)
+                .setMessage("Adı yazın. Sonra o kişi robota üç dört cümle söylesin; robot sesini öğrenince haber verir. Kişinin bilgilerini görmek için listede adına dokunun.")
+                .setPositiveButton("Tanıt", (d, w) -> {
+                  if (h.kisiTanit(yeniAd.getText().toString())) {
+                    uyar("Şimdi " + yeniAd.getText().toString().trim() + " robota birkaç cümle söylesin.");
+                    ana.postDelayed(() -> kisileriCiz(h), 1500);
+                  } else {
+                    uyar("Ad bir ya da iki sözcük olmalı.");
+                  }
+                })
+                .setNegativeButton("Vazgeç", null).show();
+          }));
         }
       }
       satir(kok, t.baslik, t.enAz, t.enCok, h.tercih.al(t.anahtar), d -> {

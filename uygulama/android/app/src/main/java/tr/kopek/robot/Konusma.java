@@ -37,6 +37,7 @@ final class Konusma {
   private volatile boolean hazir = false;
   private volatile HoparlorGonderici hoparlor;
   private final KopekSesi kopekSesi;
+  private final Object siraKilidi = new Object();
   private final java.util.concurrent.ExecutorService uretici = java.util.concurrent.Executors.newSingleThreadExecutor();
   private AudioTrack calan;
   private int sayac = 0;
@@ -94,9 +95,30 @@ final class Konusma {
     gecerli = kimlik;
     if (kopekSesi != null && kopekSesi.hazir() && t.acik("ses.motor")) {  // köpeğin kendi sesi
       final float hiz = t.al("ses.hiz") / 100f, perde = t.al("ses.perde") / 100f;
+      synchronized (siraKilidi) {
+        siraKilidi.notifyAll();  // önceki söz cümle arasında bekliyorsa bıraksın
+      }
       uretici.execute(() -> {
-        Ses.Kayit k = kimlik.equals(gecerli) ? kopekSesi.uret(metin, hiz, perde) : null;
-        if (k != null && kimlik.equals(gecerli)) cal(k);
+        // Cümle cümle: ilki hazır olunca çalmaya başlar, o çalarken sonraki üretilir. Yeni söz gelirse kalanlar söylenmez.
+        long bitis = 0;
+        for (String cumle : kopek.ses.Cumleler.bol(metin)) {
+          if (!kimlik.equals(gecerli)) return;
+          Ses.Kayit k = kopekSesi.uret(cumle, hiz, perde);
+          if (k == null) continue;
+          synchronized (siraKilidi) {
+            long kalan;
+            while (kimlik.equals(gecerli) && (kalan = bitis - android.os.SystemClock.uptimeMillis()) > 0) {
+              try {
+                siraKilidi.wait(kalan);
+              } catch (InterruptedException e) {
+                return;
+              }
+            }
+          }
+          if (!kimlik.equals(gecerli)) return;
+          cal(k);
+          bitis = android.os.SystemClock.uptimeMillis() + k.sureMs() + 80;  // cümleler arasında kısa soluk
+        }
       });
       return;
     }
@@ -178,6 +200,9 @@ final class Konusma {
   /** Konuşmayı hemen keser. */
   void sus() {
     gecerli = "";
+    synchronized (siraKilidi) {
+      siraKilidi.notifyAll();
+    }
     try {
       tts.stop();
     } catch (RuntimeException e) {
