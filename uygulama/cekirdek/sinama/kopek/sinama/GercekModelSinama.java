@@ -22,6 +22,8 @@ import kopek.sohbet.YerelModel;
  */
 public final class GercekModelSinama {
   static int adet = 0, hata = 0;
+  /** Robotu yürüten ya da durumunu değiştiren komutlar: kişi istemeden uygulanmamalı. */
+  static final java.util.Set<String> YURUTEN = new java.util.HashSet<>(java.util.Arrays.asList("Gel", "İleri git", "Geri git", "Sağa dön", "Sola dön", "Dur", "Fotoğraf çek", "Işığı aç", "Işığı kapat", "Uyu", "Dans et"));
 
   static void bekle(boolean kosul, String ne) {
     adet++;
@@ -81,7 +83,7 @@ public final class GercekModelSinama {
         {"Çok yoruldum bugün, işte her şey ters gitti.", null}, {"Fransa'nın başkenti neresi?", "paris"}, {"Sen kimsin?", "pamuk"}};
     int enIyiDogru = -1;
     for (float sicaklik : new float[] {0.3f, 0.5f}) {
-      int dogru = 0, sorulan = 0, hamKomut = 0, hamHatirla = 0, uygulananKomut = 0, etiketli = 0, dusunmeli = 0, cevap = 0, benSen = 0;
+      int dogru = 0, sorulan = 0, hamKomut = 0, hamHatirla = 0, uygulananKomut = 0, zararsizHareket = 0, etiketli = 0, dusunmeli = 0, cevap = 0, benSen = 0;
       long sure = 0;
       List<Integer> islenenler = new ArrayList<>();
       for (int tohum = 1; tohum <= 2; tohum++) {
@@ -105,7 +107,10 @@ public final class GercekModelSinama {
           if (ham.contains("<think") || ham.contains("</think")) dusunmeli++;
           if (ham.toUpperCase(java.util.Locale.ROOT).contains("KOMUT:")) hamKomut++;
           if (ham.toUpperCase(java.util.Locale.ROOT).contains("HATIRLA:")) hamHatirla++;
-          uygulananKomut += c.komutlar.size();
+          for (Cozucu.Komut x : c.komutlar) {
+            if (YURUTEN.contains(x.ad)) uygulananKomut++;  // havlama, sevinme gibi zararsız hareketler sayılmaz
+            else zararsizHareket++;
+          }
           String kucuk = c.soz.replace("İ", "i").replace("I", "ı").toLowerCase(java.util.Locale.ROOT);
           String isaret = "";
           if (q[1] != null) {
@@ -132,15 +137,15 @@ public final class GercekModelSinama {
         }
       }
       System.out.println("  ÖZET çeşitlilik " + sicaklik + ": beklenen cevap " + dogru + "/" + sorulan + " · ben/sen karışması " + benSen + " · biçime uyan " + etiketli + "/" + cevap
-          + " · modelin yazdığı gereksiz KOMUT " + hamKomut + " (uygulanan " + uygulananKomut + ") · gereksiz HATIRLA " + hamHatirla + " · düşünme bloğu " + dusunmeli
+          + " · modelin yazdığı KOMUT " + hamKomut + " (uygulanan yürütme komutu " + uygulananKomut + ", zararsız hareket " + zararsizHareket + ") · gereksiz HATIRLA " + hamHatirla + " · düşünme bloğu " + dusunmeli
           + " · cevap başına " + sure / cevap + " ms · işlenen istem parçaları " + islenenler);
       bekle(dusunmeli == 0 && etiketli >= cevap - 3, "çeşitlilik " + sicaklik + ": çıktılar biçime uyuyor, düşünme bloğu yok");
       bekle(uygulananKomut == 0, "çeşitlilik " + sicaklik + ": kimse hareket istemedi, robot hiçbir yürütme komutu uygulamadı");
       // Geçmiş sınırı aşılınca eski yarısı atılır (8. sözde): o sözde geçmiş bir kez yeniden işlenir, sistem metni işlenmez.
       int olaganEnCok = 0;
       for (int i = 0; i < islenenler.size(); i++) if (i % 10 != 0 && i % 10 != 7) olaganEnCok = Math.max(olaganEnCok, islenenler.get(i));
-      bekle(olaganEnCok < islenenler.get(0) / 2, "çeşitlilik " + sicaklik + ": olağan sözlerde istemin başı yeniden işlenmiyor (ilk söz " + islenenler.get(0) + ", sonrakilerde en çok " + olaganEnCok + ")");
-      bekle(islenenler.get(10) < islenenler.get(0) / 2 && islenenler.get(7) < islenenler.get(0) + 120,
+      bekle(olaganEnCok < 150, "çeşitlilik " + sicaklik + ": olağan sözlerde istemin başı yeniden işlenmiyor (en çok " + olaganEnCok + " parça)");
+      bekle(islenenler.get(10) < 100 && islenenler.get(7) < 320,
           "çeşitlilik " + sicaklik + ": yeni sohbette ve geçmiş kırpılınca sistem metni yeniden işlenmiyor (yeni sohbetin ilk sözü " + islenenler.get(10) + ", kırpma sözü " + islenenler.get(7) + ")");
       enIyiDogru = Math.max(enIyiDogru, dogru);
     }
