@@ -1,0 +1,452 @@
+package kopek.sinama;
+
+import java.io.BufferedReader;
+import java.io.FileInputStream;
+import java.io.InputStreamReader;
+import java.nio.charset.StandardCharsets;
+import java.util.ArrayList;
+import java.util.Collections;
+import java.util.List;
+import java.util.Map;
+import java.util.Random;
+import kopek.Depo;
+import kopek.ag.Govde;
+import kopek.ag.Json;
+import kopek.ag.Kart;
+import kopek.davranis.Davranis;
+import kopek.davranis.SesYonetici;
+import kopek.davranis.Tercihler;
+import kopek.komut.Cozucu;
+import kopek.komut.Eylemci;
+import kopek.komut.Ogrenme;
+
+/** Uçtan uca: Türkçe cümle → komut çözücü → eylem katmanı → benzetimdeki robotun gerçekten yaptığı. */
+public final class EylemSinama {
+  static int adet, hata;
+  static final int G = 38080, Z = 38081, A = 38082;
+  static Process benzetim;
+  static String yol, kareler, kaynak;
+
+  static void bekle(boolean kosul, String ne) {
+    adet++;
+    if (!kosul) {
+      hata++;
+      System.out.println("  HATA: " + ne);
+    }
+  }
+
+  static void baslat() throws Exception {
+    benzetim = new ProcessBuilder(yol, "--govde", "" + G, "--goz", "" + Z, "--akis", "" + A, "--kareler", kareler).redirectErrorStream(true).start();
+    new BufferedReader(new InputStreamReader(benzetim.getInputStream())).readLine();
+  }
+
+  static void uyu(int ms) throws InterruptedException {
+    Thread.sleep(ms);
+  }
+
+  static final class Bellek implements Depo {
+    String m = "";
+
+    public String oku() {
+      return m;
+    }
+
+    public void yaz(String metin) {
+      m = metin;
+    }
+  }
+
+  static final class SahteTelefon implements Eylemci.Telefon {
+    final List<String> sozler = Collections.synchronizedList(new ArrayList<String>());
+    final List<String> model = Collections.synchronizedList(new ArrayList<String>());
+    volatile byte[] foto;
+    volatile int sus, kamera = -1, sesli = -1, nobet = -1;
+
+    public void soyle(String m) {
+      sozler.add(m);
+    }
+
+    public void sus() {
+      sus++;
+    }
+
+    public void fotoKaydet(byte[] j) {
+      foto = j;
+    }
+
+    public void kamera(boolean ac) {
+      kamera = ac ? 1 : 0;
+    }
+
+    public void sesliMod(boolean h) {
+      sesli = h ? 1 : 0;
+    }
+
+    public void nobet(boolean ac) {
+      nobet = ac ? 1 : 0;
+    }
+
+    public void baglantiyiKes() {}
+
+    public void modeleSor(String c) {
+      model.add(c);
+    }
+
+    String son() {
+      return sozler.isEmpty() ? "" : sozler.get(sozler.size() - 1);
+    }
+  }
+
+  static Kart ham;
+  static Govde govde;
+
+  static int[] motor() throws Exception {
+    List<Object> m = Json.dizi(Json.nesne(new String(ham.alHam("/benzetim/durum"), "UTF-8")), "motor");
+    return new int[] {(int) Math.round((Double) m.get(0)), (int) Math.round((Double) m.get(1))};
+  }
+
+  static int hamTam(String ad) throws Exception {
+    return Json.tam(Json.nesne(new String(ham.alHam("/benzetim/durum"), "UTF-8")), ad, -1);
+  }
+
+  static void bitsin(Eylemci e, int enCokMs) throws Exception {
+    long t0 = System.currentTimeMillis();
+    uyu(250);
+    while (e.mesgul() && System.currentTimeMillis() - t0 < enCokMs) uyu(50);
+  }
+
+  static Cozucu cozucu() throws Exception {
+    return new Cozucu(new InputStreamReader(new FileInputStream(kaynak + "/komutlar.tsv"), StandardCharsets.UTF_8));
+  }
+
+  public static void main(String[] a) throws Exception {
+    yol = a[0];
+    kareler = a[1];
+    kaynak = a[2];
+    new java.io.File("/tmp/benzetim-govde-ayar.txt").delete();
+    new java.io.File("/tmp/benzetim-goz-ayar.txt").delete();
+
+    System.out.println("0. Tercihler ve ses kanalları");
+    Bellek tDepo = new Bellek();
+    Tercihler t = new Tercihler(tDepo);
+    bekle(t.al("ses.cikis") == 0 && t.al("ses.perde") == 160 && Tercihler.tanimlar().size() == 16, "varsayılanlar");
+    bekle(!t.yaz("ses.cikis", 7) && !t.yaz("yok", 1) && t.yaz("ses.cikis", 2) && t.yaz("hareket.surekliSn", 2), "aralık denetimi");
+    Tercihler t2 = new Tercihler(tDepo);
+    bekle(t2.al("ses.cikis") == 2 && t2.al("hareket.surekliSn") == 2 && t2.al("ses.giris") == 0, "tercihler kalıcı");
+    tDepo.m = "ses.cikis=99\nbozuk\nses.hiz=abc\nses.giris=1\n";
+    bekle(new Tercihler(tDepo).al("ses.cikis") == 0 && new Tercihler(tDepo).al("ses.giris") == 1, "bozuk kayıt çökertmez");
+    tDepo.m = "";
+    t = new Tercihler(tDepo);
+    t.yaz("hareket.surekliSn", 2);
+    SesYonetici sy = new SesYonetici(t);
+    bekle(sy.cikisKulaklik() && !sy.cikisRobot() && sy.girisKulaklik() && !sy.girisRobot(), "varsayılan: kulaklıktan dinle, kulaklıktan söyle");
+    bekle(!sy.robotMikrofonuKabul(false, 1000), "robot mikrofonu kapalıyken kabul edilmez");
+    t.yaz("ses.cikis", 2);
+    t.yaz("ses.giris", 2);
+    bekle(sy.cikisKulaklik() && sy.cikisRobot() && sy.girisKulaklik() && sy.girisRobot(), "ikisi birden");
+    bekle(sy.robotMikrofonuKabul(false, 10000), "sessizken robot mikrofonu dinlenir");
+    sy.robotKonusuyor(true, 11000);
+    bekle(!sy.robotMikrofonuKabul(false, 11500), "robot konuşurken kendi sesini dinlemez");
+    sy.robotKonusuyor(false, 12000);
+    bekle(!sy.robotMikrofonuKabul(false, 12300) && sy.robotMikrofonuKabul(false, 12500), "konuşma bitince 400 ms sonra yeniden dinler");
+    bekle(!sy.robotMikrofonuKabul(true, 13000) && !sy.robotMikrofonuKabul(false, 13200) && sy.robotMikrofonuKabul(false, 13500), "köpek sesi çalarken de dinlemez");
+    bekle(sy.cumleKabul(Tercihler.KULAKLIK, "ileri git", 20000) && !sy.cumleKabul(Tercihler.ROBOT, "ileri git", 20800), "aynı cümle iki kanaldan gelirse bir kez işlenir");
+    bekle(sy.cumleKabul(Tercihler.ROBOT, "dur", 20900) && sy.cumleKabul(Tercihler.KULAKLIK, "ileri git", 30000), "farklı cümle ve sonraki tekrar kabul");
+    t.yaz("ses.cikis", 1);
+    t.yaz("ses.giris", 1);
+    bekle(!sy.cikisKulaklik() && sy.cikisRobot() && !sy.girisKulaklik() && sy.girisRobot(), "yalnız robot");
+
+    // WAV çözme ve örnekleme hızı değiştirme (telefonun ürettiği konuşma robota 16 kHz gider)
+    int hz = 22050, n = hz;  // 1 saniye, 2 kanal, 16 bit, 500 Hz
+    java.io.ByteArrayOutputStream w = new java.io.ByteArrayOutputStream();
+    java.nio.ByteBuffer bb = java.nio.ByteBuffer.allocate(64 + n * 4).order(java.nio.ByteOrder.LITTLE_ENDIAN);
+    bb.put("RIFF".getBytes()).putInt(40 + n * 4).put("WAVE".getBytes()).put("fmt ".getBytes()).putInt(16).putShort((short) 1).putShort((short) 2).putInt(hz)
+        .putInt(hz * 4).putShort((short) 4).putShort((short) 16).put("LIST".getBytes()).putInt(0).put("data".getBytes()).putInt(n * 4);
+    for (int i = 0; i < n; i++) {
+      short v = (short) (10000 * Math.sin(2 * Math.PI * 500 * i / hz));
+      bb.putShort(v).putShort(v);
+    }
+    w.write(bb.array(), 0, bb.position());
+    kopek.ses.Ses.Kayit kay = kopek.ses.Ses.wavCoz(w.toByteArray());
+    bekle(kay.hiz == 22050 && kay.ornek.length == n && kay.sureMs() == 1000, "WAV çözüldü (" + kay.ornek.length + " örnek)");
+    short[] on6 = kopek.ses.Ses.ornekle(kay.ornek, kay.hiz, 16000);
+    int gecis = 0;
+    for (int i = 1; i < on6.length; i++) if (on6[i - 1] < 0 && on6[i] >= 0) gecis++;
+    bekle(Math.abs(on6.length - 16000) <= 1 && Math.abs(gecis - 500) <= 1 && kopek.ses.Ses.tepe(on6, on6.length) > 8500, "16 kHz'e indirildi, ses aynı (" + gecis + " Hz)");
+    boolean wavHata = false;
+    try {
+      kopek.ses.Ses.wavCoz(new byte[100]);
+    } catch (IllegalArgumentException x) {
+      wavHata = true;
+    }
+    java.util.Random rr = new java.util.Random(9);
+    for (int i = 0; i < 20000 && wavHata; i++) {  // bozuk dosya çökertmez
+      byte[] bz = w.toByteArray();
+      int boy = 12 + rr.nextInt(120);
+      byte[] kes = java.util.Arrays.copyOf(bz, boy);
+      for (int k = 0; k < 6; k++) kes[rr.nextInt(boy)] = (byte) rr.nextInt(256);
+      try {
+        kopek.ses.Ses.wavCoz(kes);
+      } catch (IllegalArgumentException x) {
+        // beklenen
+      } catch (RuntimeException x) {
+        wavHata = false;
+        System.out.println("  beklenmeyen: " + x);
+      }
+    }
+    bekle(wavHata, "bozuk WAV yalnızca IllegalArgumentException verir");
+
+    baslat();
+    try {
+      govde = new Govde("127.0.0.1:" + G, null);
+      ham = new Kart("127.0.0.1:" + G, null);
+      Bellek oDepo = new Bellek();
+      SahteTelefon tel = new SahteTelefon();
+      Eylemci e = new Eylemci(govde, tel, new Ogrenme(cozucu(), oDepo), t);
+      uyu(2600);
+
+      System.out.println("1. Yürüme ve dönme");
+      bekle(e.isle("hey oğlum biraz ileri git").tur.equals("Otomatik"), "karar otomatik");
+      uyu(350);
+      bekle(motor()[0] > 0 && motor()[1] > 0, "biraz ileri: yürüyor");
+      uyu(1100);
+      bekle(motor()[0] == 0 && !e.mesgul(), "20 santim sonra durdu");
+      e.isle("iki saniye ileri git sonra sağa dön");
+      uyu(600);
+      bekle(motor()[0] > 0 && motor()[1] > 0, "önce ileri");
+      uyu(1750);
+      int[] m = motor();
+      bekle(m[0] > 0 && m[1] < 0, "sonra sağa dönüyor: " + m[0] + "/" + m[1]);
+      bitsin(e, 3000);
+      bekle(motor()[0] == 0 && motor()[1] == 0, "iş bitince durdu");
+      e.isle("ileri git");
+      uyu(1200);
+      bekle(motor()[0] > 0, "süresiz ileri sürüyor");
+      long t0 = System.currentTimeMillis();
+      e.isle("dur");
+      uyu(120);
+      bekle(motor()[0] == 0 && tel.sus >= 1, "dur anında durdurdu");
+      bitsin(e, 1000);
+      bekle(!e.mesgul(), "dur sonrası boşta");
+      e.isle("geri git");
+      uyu(700);
+      bekle(motor()[0] < 0 && motor()[1] < 0, "geri gidiyor");
+      uyu(1900);
+      bekle(motor()[0] == 0, "süresiz yürüyüş 2 saniyede kendiliğinden bitti");
+      e.isle("ileri git");
+      uyu(600);
+      e.isle("sola dön");
+      uyu(400);
+      m = motor();
+      bekle(m[0] < 0 && m[1] > 0, "yeni komut süresiz yürüyüşü bitirdi: " + m[0] + "/" + m[1]);
+      bitsin(e, 2000);
+      e.isle("beş saniye ileri git");
+      uyu(800);
+      e.isle("bekle");
+      uyu(350);
+      bekle(motor()[0] == 0 && e.mesgul(), "duraklat: durdu ama iş bekliyor");
+      e.isle("devam et");
+      uyu(500);
+      bekle(motor()[0] > 0, "devam et: yeniden yürüyor");
+      e.isle("sakın ileri gitme");
+      uyu(150);
+      bekle(motor()[0] == 0, "olumsuz emir durdurur");
+      bitsin(e, 1000);
+
+      System.out.println("2. Baş, hareketler, kamera, ses");
+      e.isle("sağa bak");
+      bitsin(e, 2000);
+      bekle(Math.abs(Json.sayi(govde.durum(), "servo.pan", 0) - 45) < 0.5, "sağa bak: baş 45 derece");
+      e.isle("yukarı bak sonra yukarı bak");
+      bitsin(e, 2000);
+      e.isle("yukarı bak");
+      bitsin(e, 2000);
+      bekle(Math.abs(Json.sayi(govde.durum(), "servo.tilt", 0) - 30) < 0.5, "iki kez yukarı bak: 30 derece");
+      e.isle("karşıya bak");
+      bitsin(e, 2000);
+      Map<String, Object> d = govde.durum();
+      bekle(Math.abs(Json.sayi(d, "servo.pan", 9)) < 0.5 && Math.abs(Json.sayi(d, "servo.tilt", 9)) < 0.5, "karşıya bak: baş ortada");
+      e.isle("lütfen selam ver");
+      uyu(250);
+      bekle(Json.metin(govde.durum(), "hareket", "").equals("selam"), "selam hareketi başladı");
+      bitsin(e, 6000);
+      bekle(!e.mesgul() && Json.metin(govde.durum(), "hareket", "x").isEmpty(), "hareket bitince sıradaki işe geçilir");
+      e.isle("fotoğraf çek");
+      bitsin(e, 3000);
+      bekle(tel.foto != null && (tel.foto[0] & 0xFF) == 0xFF && (tel.foto[1] & 0xFF) == 0xD8 && tel.son().equals("Çektim."), "fotoğraf telefona kaydedildi");
+      e.isle("ışığı aç");
+      bitsin(e, 2000);
+      bekle(hamTam("flas") == 153, "flaş yandı");
+      e.isle("ışığı kapat");
+      bitsin(e, 2000);
+      bekle(hamTam("flas") == 0, "flaş söndü");
+      e.isle("saat kaç");
+      bitsin(e, 2000);
+      bekle(tel.son().matches("Saat \\d{1,2}:\\d\\d\\."), "saat söylendi: " + tel.son());
+      e.isle("sesi kıs");
+      bitsin(e, 2000);
+      bekle(Json.tam(govde.durum(), "ses.duzey", 0) == 65, "ses 80'den 65'e indi");
+      e.isle("sesli mod");
+      bitsin(e, 2000);
+      bekle(tel.sesli == 1, "sesli mod telefona bildirildi");
+      uyu(600);
+      int once = hamTam("hoparlorCalinan");
+      e.isle("üç saniye sonra havla");
+      bitsin(e, 1000);
+      uyu(1200);
+      bekle(tel.son().equals("Tamam.") && hamTam("hoparlorCalinan") == once, "gecikmeli komut hemen çalışmadı");
+      uyu(3500);
+      bekle(hamTam("hoparlorCalinan") > once + 2000, "üç saniye sonra havladı");
+      bitsin(e, 4000);
+
+      System.out.println("3. Sözle öğretme");
+      bekle(e.isle("zıpla dediğimde dans et").tur.equals("Öğrenildi"), "yeni söz öğrenildi");
+      e.isle("zıpla");
+      uyu(300);
+      bekle(Json.metin(govde.durum(), "hareket", "").equals("dans"), "öğrenilen söz çalışıyor");
+      e.isle("dur");
+      bekle(e.isle("takla at dediğimde biraz ileri git sonra selam ver").tur.equals("Öğrenildi"), "çok adımlı görev öğrenildi");
+      e.isle("takla at");
+      uyu(400);
+      bekle(motor()[0] > 0, "görevin ilk adımı");
+      uyu(1200);
+      bekle(Json.metin(govde.durum(), "hareket", "").equals("selam"), "görevin ikinci adımı");
+      e.isle("dur");
+      bekle(e.isle("dur dediğimde dans et").tur.equals("Reddedildi"), "dur'un anlamı değiştirilemez");
+      bekle(e.isle("adın karabaş olsun").tur.equals("Öğrenildi") && e.isle("karabaş gel").tur.equals("Otomatik"), "ad koyma");
+      e.isle("dur");
+      Ogrenme o2 = new Ogrenme(cozucu(), oDepo);  // uygulama yeniden açıldı
+      Cozucu.Sonuc r = o2.dinle("zıpla", false).sonuc;
+      bekle(r.otomatik() && r.komutlar.size() == 1 && r.komutlar.get(0).ad.equals("Dans et"), "öğrenilen söz kalıcı");
+      r = o2.dinle("karabaş takla at", false).sonuc;
+      bekle(r.otomatik() && r.komutlar.size() == 2 && r.komutlar.get(1).ad.equals("Selam ver") && o2.ogrenilenSayisi() == 3, "görev ve ad kalıcı");
+      bekle(e.isle("zıpla komutunu unut").tur.equals("Unutuldu") && e.isle("zıpla").tur.equals("Model"), "unutma");
+      bekle(e.isle("yanlış anladın").tur.equals("Geri alındı") && !e.isle("karabaş").tur.equals("Hazır yanıt"), "geri alma (son öğrenilen ad)");
+      oDepo.m = "S\tbozuk\nG\tx\t\nQ\nS\tdur bakalım\tDans et\nS\thopla\tDans et\n";
+      r = new Ogrenme(cozucu(), oDepo).dinle("hopla", false).sonuc;
+      bekle(r.otomatik() && r.komutlar.get(0).ad.equals("Dans et"), "bozuk kayıt satırları atlanır");
+
+      System.out.println("4. Soru, aktarılan söz, yapay zekâya giden cümle");
+      int sozOnce = tel.sozler.size();
+      bekle(e.isle("dön").tur.equals("Sorar") && tel.sozler.size() == sozOnce + 1 && tel.son().contains("mı"), "belirsiz komutta sorar: " + tel.son());
+      e.isle("sola");
+      uyu(300);
+      m = motor();
+      bekle(m[0] < 0 && m[1] > 0, "cevaba göre sola döndü");
+      bitsin(e, 2000);
+      e.isle("beş saniye ileri git");
+      uyu(500);
+      bekle(e.isle("annem dur dedi").tur.equals("Model"), "aktarılan söz komut sayılmaz");
+      uyu(150);
+      bekle(motor()[0] == 0 && tel.model.contains("annem dur dedi"), "ama içindeki dur güvenlik için uygulanır");
+      bekle(e.isle("bugün hava çok güzel").tur.equals("Model") && tel.model.contains("bugün hava çok güzel"), "bilinmeyen cümle modele gider");
+      bekle(e.isle("hey oğlum").tur.equals("Hazır yanıt") && tel.son().equals("Efendim?"), "yalnız hitap");
+
+      System.out.println("5. Davranış: lambalar, boşta canlılık, uyku");
+      t.yaz("davranis.selamlama", 0);
+      long z = 1_000_000;
+      Davranis dv = new Davranis(govde, t, new Random(3), z);
+      dv.dinlemeBasladi(z);
+      boolean hepSari = true;
+      for (int i = 0; i < 16; i++) {  // 4 saniye dinleme: robotun 2,5 sn'lik süresi dolmadan yinelenmeli
+        uyu(250);
+        z += 250;
+        dv.tik(z, false);
+        if ((Double) Json.dizi(govde.durum(), "isik").get(1) != 255) hepSari = false;
+      }
+      bekle(hepSari, "dinlerken sarı kesintisiz yanıyor");
+      dv.konusmaBasladi(false, z);
+      int yanik = 0, sonuk = 0;
+      for (int i = 0; i < 20; i++) {
+        uyu(110);
+        z += 110;
+        dv.tik(z, false);
+        if ((Double) Json.dizi(govde.durum(), "isik").get(1) > 0) yanik++;
+        else sonuk++;
+      }
+      bekle(yanik >= 5 && sonuk >= 5, "kulaklıktan konuşurken sarı yanıp sönüyor (" + yanik + "/" + sonuk + ")");
+      dv.bosta(z);
+      uyu(200);
+      bekle((Double) Json.dizi(govde.durum(), "isik").get(1) == 0 && dv.durum() == Davranis.Durum.BOSTA, "bitince sarı söner");
+      t.yaz("davranis.canlilik", 2);
+      t.yaz("davranis.uykuDk", 0);
+      t.yaz("kopek.aradaHav", 0);
+      dv.etkinlik(z);  // sıklık ayarı değişti: bekleyen zamanlamayı sıfırla
+      int hav = 0, ulu = 0, bakinma = 0;
+      for (int i = 0; i < 60; i++) {
+        dv.tik(z, false);
+        z += 61_000;
+        dv.tik(z, false);
+        String c = dv.sonCanlilik();
+        if (c.equals("havla")) hav++;
+        else if (c.equals("ulu")) ulu++;
+        else if (c.equals("merak") || c.equals("etraf")) bakinma++;
+      }
+      bekle(bakinma == 60 && hav == 0 && ulu == 0, "hav ve uluma kapalıyken yalnız bakınır");
+      t.yaz("kopek.aradaHav", 1);
+      t.yaz("kopek.aradaUluma", 1);
+      hav = ulu = bakinma = 0;
+      for (int i = 0; i < 200; i++) {
+        dv.tik(z, false);
+        z += 61_000;
+        dv.tik(z, false);
+        String c = dv.sonCanlilik();
+        if (c.equals("havla")) hav++;
+        else if (c.equals("ulu")) ulu++;
+        else bakinma++;
+      }
+      bekle(hav > 30 && ulu > 10 && bakinma > 60, "açıkken arada havlar ve ulur (" + hav + " hav, " + ulu + " uluma, " + bakinma + " bakınma)");
+      String onceki = dv.sonCanlilik();
+      dv.tik(z, false);
+      z += 61_000;
+      dv.tik(z, true);
+      bekle(dv.sonCanlilik() == onceki, "robot meşgulken araya girmez");
+      t.yaz("davranis.canlilik", 0);
+      t.yaz("davranis.uykuDk", 1);
+      e.isle("dur");
+      dv.etkinlik(z);
+      dv.tik(z + 30_000, false);
+      bekle(dv.durum() == Davranis.Durum.BOSTA, "süre dolmadan uyumaz");
+      dv.tik(z + 61_000, false);
+      z += 61_000;
+      bekle(dv.durum() == Davranis.Durum.UYKUDA, "bir dakika ilgilenilmeyince uyur");
+      uyu(4500);
+      bekle(Json.dogru(govde.durum(), "uyku"), "robot uyku hâlinde");
+      dv.dinlemeBasladi(z);
+      uyu(300);
+      bekle(dv.durum() == Davranis.Durum.DINLIYOR && !Json.dogru(govde.durum(), "uyku"), "seslenince uyanır");
+      dv.bosta(z);
+
+      System.out.println("6. Robot yokken");
+      benzetim.destroyForcibly().waitFor();
+      sozOnce = tel.sozler.size();
+      t0 = System.currentTimeMillis();
+      e.isle("selam ver");
+      bitsin(e, 5000);
+      bekle(tel.son().equals("Robota ulaşamıyorum.") && System.currentTimeMillis() - t0 < 4000, "ulaşılamayınca söyler, takılmaz");
+      e.isle("ileri git");
+      e.isle("dur");
+      dv.dinlemeBasladi(z);
+      dv.tik(z + 1000, false);
+      dv.bosta(z + 1000);
+      t.yaz("davranis.canlilik", 2);
+      t.yaz("davranis.uykuDk", 0);
+      dv.etkinlik(z + 1000);
+      dv.tik(z + 1000, false);
+      dv.tik(z + 62_000, false);  // boşta bakınma isteği: robot yok
+      bekle(dv.hataSayisi() > 0 && dv.durum() == Davranis.Durum.BOSTA, "davranış döngüsü hata sayar ama durmaz");
+      t.yaz("davranis.canlilik", 0);
+      baslat();
+      uyu(2600);
+      e.isle("selam ver");
+      uyu(400);
+      bekle(Json.metin(govde.durum(), "hareket", "").equals("selam"), "robot dönünce komutlar yeniden çalışır");
+      e.close();
+      govde.close();
+    } finally {
+      benzetim.destroyForcibly();
+    }
+    System.out.println("\n" + adet + " denetimden " + hata + " hata");
+    System.exit(hata == 0 ? 0 : 1);
+  }
+}

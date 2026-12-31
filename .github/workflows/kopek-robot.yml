@@ -1,0 +1,75 @@
+name: Köpek robot
+
+on:
+  push:
+    branches: [kopek-robot]
+  workflow_dispatch:
+
+jobs:
+  uygulama:
+    name: Telefon uygulaması (APK)
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.7'
+      - name: Çekirdek sınamaları (robot benzetimine karşı)
+        run: |
+          g++ -std=c++17 -O1 -o /tmp/benzetim robot/test_pc/benzetim.cpp robot/src/govde/cekirdek.cpp robot/src/goz/gozcekirdek.cpp robot/src/ortak/yardimci.cpp
+          uygulama/cekirdek/sina.sh komut ag EylemSinama | tee /tmp/sinama.txt
+          ! grep -q "HATA" /tmp/sinama.txt
+          test "$(grep -c 'denetimden 0 hata' /tmp/sinama.txt)" = "2"
+          grep -q "mleden 0 fark" /tmp/sinama.txt
+      - name: Türkçe konuşma tanıma modelini indir
+        run: |
+          curl -fL --retry 3 -o /tmp/model.zip https://alphacephei.com/vosk/models/vosk-model-small-tr-0.3.zip
+          unzip -q /tmp/model.zip -d /tmp/model
+          mkdir -p uygulama/android/app/src/main/assets
+          mv /tmp/model/* uygulama/android/app/src/main/assets/model-tr
+          ls uygulama/android/app/src/main/assets/model-tr
+      - name: APK derle
+        working-directory: uygulama/android
+        run: gradle --no-daemon assembleDebug
+      - name: APK'yı adlandır
+        run: cp uygulama/android/app/build/outputs/apk/debug/app-debug.apk kopek-robot.apk
+      - uses: actions/upload-artifact@v4
+        with:
+          name: kopek-robot-apk
+          path: kopek-robot.apk
+
+  kartlar:
+    name: Robot kartlarının yazılımı
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Çekirdek sınamaları
+        run: |
+          cd robot
+          g++ -std=c++17 -O1 -fsanitize=address,undefined -o /tmp/govde test_pc/govde_sinama.cpp src/govde/cekirdek.cpp src/ortak/yardimci.cpp && /tmp/govde
+          g++ -std=c++17 -O1 -fsanitize=address,undefined -o /tmp/goz test_pc/goz_sinama.cpp src/goz/gozcekirdek.cpp src/ortak/yardimci.cpp && /tmp/goz
+          g++ -std=c++17 -O1 -o /tmp/benzetim test_pc/benzetim.cpp src/govde/cekirdek.cpp src/goz/gozcekirdek.cpp src/ortak/yardimci.cpp
+          pip install pillow
+          python3 test_pc/uyum_sinama.py /tmp/benzetim
+      - name: Kart yazılımlarını derle
+        run: |
+          pip install platformio
+          cd robot && pio run
+          mkdir -p ../kartlar
+          cp .pio/build/govde/firmware.bin ../kartlar/kopek-govde.bin
+          cp .pio/build/govde/firmware.factory.bin ../kartlar/kopek-govde-ilk-kurulum.bin
+          cp .pio/build/goz/firmware.bin ../kartlar/kopek-goz.bin
+          cp .pio/build/goz/firmware.factory.bin ../kartlar/kopek-goz-ilk-kurulum.bin
+      - uses: actions/upload-artifact@v4
+        with:
+          name: kopek-robot-kartlar
+          path: kartlar/

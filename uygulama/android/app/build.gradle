@@ -1,0 +1,54 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'tr.kopek.robot'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId 'tr.kopek.robot'
+        minSdk 26
+        targetSdk 33
+        versionCode 1
+        versionName '1.0'
+    }
+
+    // Her derlemede aynı imza kullanılsın ki yeni sürüm eskisinin üzerine kurulabilsin (deneme anahtarı).
+    signingConfigs {
+        debug {
+            storeFile file('debug.keystore')
+            storePassword 'android'
+            keyAlias 'androiddebugkey'
+            keyPassword 'android'
+        }
+    }
+
+    buildTypes {
+        debug {
+            signingConfig signingConfigs.debug
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+
+    // Telefon çekirdeği (Android'e bağımlı olmayan, bilgisayarda sınanan kod) doğrudan kaynak olarak alınır.
+    sourceSets {
+        main {
+            java.srcDirs += ['../../cekirdek/src']
+        }
+    }
+
+    lint {
+        abortOnError false
+        checkReleaseBuilds false
+    }
+}
+
+dependencies {
+    implementation 'net.java.dev.jna:jna:5.13.0@aar'
+    implementation 'com.alphacephei:vosk-android:0.3.47@aar'
+}
