@@ -79,6 +79,7 @@ public final class GercekModelSinama {
     System.out.println("  " + s.sor("bunu hatırla ben kedileri çok severim", "Ayşe", null, simdi).soz);
     String[] sorular = {"Bugün nasılsın Pamuk?", "Sence yağmur yağarsa evde ne yapalım?", "Hadi yanıma gel de seni seveyim.", "Ben en çok hangi hayvanı severim?",
         "Türkiye'nin başkenti neresi?", "Bana iki cümlelik bir masal anlat.", "Çok yoruldum bugün, işte her şey ters gitti."};
+    m.sicaklik = 0.5f;  // uygulamadaki varsayılan çeşitlilik
     List<Integer> islenenler = new ArrayList<>();
     int modelden = 0, bos = 0, komutlu = 0;
     for (String q : sorular) {
@@ -129,7 +130,7 @@ public final class GercekModelSinama {
       }
       System.out.println("  bilgi soruları (çeşitlilik " + sicaklik + "): " + dogru + "/" + bilgi.length + " doğru, soru başına ortalama " + sure / bilgi.length + " ms" + yanlislar);
     }
-    m.sicaklik = 0.7f;
+    m.sicaklik = 0.5f;
     m.tohum = -1;
     long t = System.currentTimeMillis();
     s.kapat("Ayşe", t);

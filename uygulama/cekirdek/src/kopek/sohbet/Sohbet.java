@@ -161,7 +161,7 @@ public final class Sohbet {
     } catch (IOException | RuntimeException e) {
       return soz("Şu an düşünemiyorum; biraz sonra yeniden sorar mısın?");
     }
-    Cevap c = ayikla(ham, k == null ? null : k.ad);
+    Cevap c = ayikla(ham, k == null ? null : k.ad, cumle);
     gecmis.add("Kişi: " + kisalt(cumle.trim(), 200));
     gecmis.add("Sen: " + kisalt(c.soz, 200));
     // Sınır aşılınca eski yarısı birden atılır: arada geçmiş yalnız sona eklenerek büyür, böylece model istemin
@@ -190,7 +190,60 @@ public final class Sohbet {
   }
 
   /** Modelin yazdığından söz, komut ve hatırlanacak bilgiyi ayırır; biçime uymayan çıktıyı da hoş görür. */
-  Cevap ayikla(String ham, String kisi) {
+  private static final Pattern SORU = Pattern.compile("\\?|(^|\\s)(m[ıiuü]|m[ıiuü]s[ıiuü]n|m[ıiuü]s[ıiuü]n[ıiuü]z|m[ıiuü]y[ıiuü]m|m[ıiuü]y[ıiuü]z"
+      + "|ne|neden|niye|niçin|nasıl|kaç|kaçta|hangi|hangisi|kim|kimin|kime|nere\\S*)(\\s|$)");
+
+  /** Cümle soru mu (konuşma tanıma noktalama koymaz; soru eklerine ve soru sözcüklerine de bakılır). */
+  static boolean soruMu(String cumle) {
+    return SORU.matcher(kucuk(cumle)).find();
+  }
+
+  private static String kucuk(String s) {
+    return (s == null ? "" : s).replace("İ", "i").replace("I", "ı").toLowerCase(java.util.Locale.ROOT);
+  }
+
+  /**
+   * Modelin kendiliğinden önerdiği komutlardan yalnız zararsız olanlar (baş, kol, ses) doğrudan uygulanır. Robotu
+   * yürüten ya da durumunu değiştiren komutlar, kişinin cümlesinde o işi isteyen bir söz geçiyorsa uygulanır:
+   * model sohbet ederken robotu kendi kafasına göre yürütmesin. (Açık komutlar zaten modele gelmeden yakalanır.)
+   */
+  private static final String[][] ISTEK_GEREKEN = {{"Gel", "gel", "yaklaş", "yanıma", "buraya"}, {"İleri git", "ileri", "git", "yürü", "ilerle"}, {"Geri git", "geri", "uzaklaş", "çekil"},
+      {"Sağa dön", "sağ"}, {"Sola dön", "sol"}, {"Dur", "dur", "bekle"}, {"Fotoğraf çek", "foto", "resim", "çek"}, {"Işığı aç", "ışı", "aydınl", "karanlık"},
+      {"Işığı kapat", "ışı", "söndür"}, {"Uyu", "uyu", "yat", "dinlen"}, {"Dans et", "dans", "oyna"}};
+
+  static boolean komutUygun(String komutAdi, String cumle) {
+    String c = kucuk(cumle);
+    for (String[] k : ISTEK_GEREKEN) {
+      if (!k[0].equalsIgnoreCase(komutAdi)) continue;
+      for (int i = 1; i < k.length; i++) if (c.contains(k[i])) return true;
+      return false;
+    }
+    return true;  // listede olmayanlar zararsız hareketlerdir
+  }
+
+  /** Sözcüklerin ilk üç harfi (Türkçede ekler sonda olduğu için kaba bir kök); kişinin adı sayılmaz. */
+  private static java.util.Set<String> kokler(String metin, String kisi) {
+    java.util.Set<String> k = new java.util.HashSet<>();
+    String ad = kucuk(kisi);
+    for (String w : kucuk(metin).split("[^\\p{L}\\p{N}]+")) if (w.length() >= 3 && !(ad.length() >= 3 && w.startsWith(ad))) k.add(w.substring(0, 3));
+    return k;
+  }
+
+  /** Aynı bilgi başka sözlerle zaten kayıtlı mı (köklerin çoğu ortaksa). */
+  private boolean benzerBilgiVar(String kisi, String bilgi) {
+    Bellek.Kisi k = bellek.kisi(kisi);
+    java.util.Set<String> yeni = kokler(bilgi, kisi);
+    if (k == null || yeni.isEmpty()) return false;
+    for (String eski : k.bilgiler) {
+      java.util.Set<String> e = kokler(eski, kisi);
+      int ortak = 0;
+      for (String w : yeni) if (e.contains(w)) ortak++;
+      if (ortak * 10 >= yeni.size() * 6) return true;
+    }
+    return false;
+  }
+
+  Cevap ayikla(String ham, String kisi, String cumle) {
     String soz = null;
     List<Cozucu.Komut> komutlar = new ArrayList<>();
     StringBuilder serbest = new StringBuilder();
@@ -205,9 +258,11 @@ public final class Sohbet {
       } else if ((v = etiket(s, "KOMUT:")) != null) {
         if (komutlar.size() >= 3 || v.isEmpty() || v.length() > 60) continue;
         Cozucu.Sonuc r = cozucu.coz(v);
-        if (r.otomatik() && !r.komutlar.isEmpty()) komutlar.add(r.komutlar.get(0));  // tabloda olmayan öneri yok sayılır
+        // tabloda olmayan öneri yok sayılır; yürüten komut için kişinin cümlesinde istek aranır
+        if (r.otomatik() && !r.komutlar.isEmpty() && komutUygun(r.komutlar.get(0).ad, cumle)) komutlar.add(r.komutlar.get(0));
       } else if ((v = etiket(s, "HATIRLA:")) != null) {
-        if (kisi != null && hatirlanan < 2 && v.length() >= 3 && !v.equalsIgnoreCase("yok") && bellek.bilgiEkle(kisi, v)) hatirlanan++;
+        // Soru soran kişi kendisi hakkında bilgi vermiyordur: model öyle sansa da kaydedilmez. Aynı bilgi iki kez yazılmaz.
+        if (kisi != null && hatirlanan < 2 && v.length() >= 3 && !v.equalsIgnoreCase("yok") && !soruMu(cumle) && !benzerBilgiVar(kisi, v) && bellek.bilgiEkle(kisi, v)) hatirlanan++;
       } else if (serbest.length() < 400) {
         serbest.append(serbest.length() > 0 ? " " : "").append(s);
       }

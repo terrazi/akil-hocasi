@@ -257,6 +257,25 @@ public final class BellekSinama {
     sd.sor("benim adım Ayşe", null, null, simdi);
     bekle(sh.cagri == 1 && haber[0] == 1, "bellek istekleri modele gitmez, düşünme haberi de verilmez");
 
+    // --- modelin kendiliğinden önerdiği komutlar ve hatırlama satırları süzülür ---
+    Bellek bz = new Bellek(new Kayit(), 15);
+    SahteModel sz = new SahteModel();
+    Sohbet sy = new Sohbet(sz, bz, cozucu, () -> "Pamuk");
+    sy.sor("benim adım Zeynep", null, null, simdi);
+    sz.cevap = "CEVAP: Yağmurda evde oynarız!\nKOMUT: Gel\nHATIRLA: Zeynep yağmuru merak ediyor";
+    Sohbet.Cevap z1 = sy.sor("sence yağmur yağarsa ne yapalım", "Zeynep", null, simdi);
+    bekle(z1.komutlar.isEmpty() && bz.kisi("Zeynep").bilgiler.isEmpty(), "kişi istemeden model 'gel' derse robot yürümez; soru soran kişi için bilgi kaydedilmez");
+    sz.cevap = "CEVAP: Geliyorum!\nKOMUT: Gel";
+    bekle(sy.sor("biraz yaklaşsana bana üşüdüm", "Zeynep", null, simdi).komutlar.size() == 1, "kişinin cümlesinde istek varsa aynı komut uygulanır");
+    sz.cevap = "CEVAP: Çok sevindim!\nKOMUT: Sevin\nHATIRLA: resim yapmayı sever";
+    Sohbet.Cevap z2 = sy.sor("bugün okulda güzel bir resim yaptım", "Zeynep", null, simdi);
+    bekle(z2.komutlar.size() == 1 && z2.komutlar.get(0).ad.equals("Sevin") && bz.kisi("Zeynep").bilgiler.size() == 1, "zararsız hareket (sevin) doğrudan uygulanır; kişinin kendi verdiği bilgi kaydedilir");
+    sz.cevap = "CEVAP: Biliyorum!\nHATIRLA: Zeynep resim yapmayı çok seviyor.";
+    sy.sor("resim yapmak çok hoşuma gidiyor", "Zeynep", null, simdi);
+    bekle(bz.kisi("Zeynep").bilgiler.size() == 1, "aynı bilgi başka sözlerle ikinci kez kaydedilmez");
+    sz.cevap = "CEVAP: Tamam.\nKOMUT: İleri git\nKOMUT: Uyu\nKOMUT: Fotoğraf çek\nKOMUT: Dans et";
+    bekle(sy.sor("bugün çok yoruldum", "Zeynep", null, simdi).komutlar.isEmpty(), "yürütme, uyuma, fotoğraf ve dans komutları istek olmadan uygulanmaz");
+
     // --- eşik değiştirme ve iki izin benzerliği (ayarlardaki titizlik, tanıtmada tutarlılık denetimi) ---
     Random re = new Random(11);
     float[] ali = rastgele(re, 192), veli = rastgele(re, 192);
