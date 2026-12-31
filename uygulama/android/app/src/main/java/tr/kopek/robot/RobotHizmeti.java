@@ -36,12 +36,14 @@ import kopek.ag.Json;
 import kopek.ag.Kesif;
 import kopek.ag.MikAlici;
 import kopek.ag.MjpegOkuyucu;
+import kopek.bellek.Bellek;
 import kopek.davranis.Davranis;
 import kopek.davranis.SesYonetici;
 import kopek.davranis.Tercihler;
 import kopek.komut.Cozucu;
 import kopek.komut.Eylemci;
 import kopek.komut.Ogrenme;
+import kopek.sohbet.Sohbet;
 
 /**
  * Uygulamanın arka planda çalışan kalbi: robotu bulur, bağlantıyı ayakta tutar, dinler, komutları
@@ -75,6 +77,11 @@ public final class RobotHizmeti extends Service implements Eylemci.Telefon {
   volatile Davranis davranis;
   volatile Ogrenme ogrenme;
   private Cozucu cozucu;
+  volatile Bellek bellek;
+  private volatile Sohbet sohbet;
+  /** Şu an konuşan kişi. Sesten tanıma eklenene kadar kişinin kendi söylediği ada güvenilir; 3 dakika sessizlikte sıfırlanır. */
+  private volatile String konusanKisi;
+  private volatile long sonSohbetMs = 0;
   private volatile MikAlici mik;
   private volatile HoparlorGonderici hoparlor;
   private volatile MjpegOkuyucu yayin;
@@ -251,6 +258,8 @@ public final class RobotHizmeti extends Service implements Eylemci.Telefon {
     if (cozucu == null) {
       cozucu = new Cozucu(new InputStreamReader(getAssets().open("komutlar.tsv"), StandardCharsets.UTF_8));
       ogrenme = new Ogrenme(cozucu, new DosyaDepo(new File(getFilesDir(), "ogrenilenler.txt")));
+      bellek = new Bellek(new DosyaDepo(new File(getFilesDir(), "bellek.txt")), 15);
+      sohbet = new Sohbet(null, bellek, cozucu, () -> ogrenme.robotAdi());  // yapay zekâ modeli sonraki sürümde bağlanacak
     }
     hoparlor = new HoparlorGonderici(g, ag, null);
     konusma.hoparlorAta(hoparlor);
@@ -535,9 +544,31 @@ public final class RobotHizmeti extends Service implements Eylemci.Telefon {
     });
   }
 
+  /** Hazır komutlarla anlaşılamayan cümle: kişi ve mekân belleği istekleri karşılanır, gerisi (ileride) yapay zekâya gider. */
   @Override
-  public void modeleSor(String cumle) {
-    sonKarar = "Anlaşılamadı (yapay zekâ bölümü henüz eklenmedi)";
+  public void modeleSor(final String cumle) {
+    isler.execute(() -> {
+      try {
+        Sohbet s = sohbet;
+        if (s == null) return;
+        long simdi = System.currentTimeMillis();
+        if (konusanKisi != null && simdi - sonSohbetMs > 180000) {  // uzun sessizlik: sohbet bitti say
+          s.kapat(konusanKisi, sonSohbetMs);
+          konusanKisi = null;
+        }
+        sonSohbetMs = simdi;
+        Sohbet.Cevap c = s.sor(cumle, konusanKisi, null, simdi);
+        if (c.tanitilan != null) konusanKisi = c.tanitilan;
+        if (c.unutulan != null) konusanKisi = null;
+        konusma.soyle(c.soz);
+        Eylemci e = eylemci;
+        if (e != null && !c.komutlar.isEmpty()) e.calistir(c.komutlar);
+        sonKarar = "Sohbet" + (konusanKisi != null ? " · " + konusanKisi : "") + " → " + c.soz;
+      } catch (Throwable x) {
+        sonKarar = "Hata: " + x;
+      }
+      bildir();
+    });
   }
 
   @Override

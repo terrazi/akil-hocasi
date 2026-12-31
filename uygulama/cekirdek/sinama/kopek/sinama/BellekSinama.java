@@ -1,0 +1,242 @@
+package kopek.sinama;
+
+import java.io.FileInputStream;
+import java.io.IOException;
+import java.io.InputStreamReader;
+import java.nio.charset.StandardCharsets;
+import java.util.ArrayList;
+import java.util.List;
+import java.util.Random;
+import kopek.Depo;
+import kopek.bellek.Bellek;
+import kopek.bellek.IzDeposu;
+import kopek.komut.Cozucu;
+import kopek.sohbet.Model;
+import kopek.sohbet.Sohbet;
+
+/** Kişi ve mekân tanıma izleri, kişi belleği ve sohbet katmanının sınamaları (robot ve telefon gerekmez). */
+public final class BellekSinama {
+  static int adet, hata;
+
+  static void bekle(boolean kosul, String ne) {
+    adet++;
+    if (!kosul) {
+      hata++;
+      System.out.println("  HATA: " + ne);
+    }
+  }
+
+  static final class Kayit implements Depo {
+    String m = "";
+
+    public String oku() {
+      return m;
+    }
+
+    public void yaz(String metin) {
+      m = metin;
+    }
+  }
+
+  static float[] rastgele(Random r, int n) {
+    float[] v = new float[n];
+    for (int i = 0; i < n; i++) v[i] = (float) r.nextGaussian();
+    return v;
+  }
+
+  /** Aynı kişinin başka bir konuşması: asıl iz + gürültü. */
+  static float[] ornek(Random r, float[] asil, double gurultu) {
+    float[] v = new float[asil.length];
+    for (int i = 0; i < v.length; i++) v[i] = (float) (asil[i] + gurultu * r.nextGaussian());
+    return v;
+  }
+
+  static final class SahteModel implements Model {
+    String cevap = "CEVAP: Hav!";
+    String sonSistem = "", sonKullanici = "";
+    boolean hataVer = false;
+    int cagri = 0;
+
+    public String uret(String sistem, String kullanici, int n) throws IOException {
+      cagri++;
+      sonSistem = sistem;
+      sonKullanici = kullanici;
+      if (hataVer) throw new IOException("model yok");
+      return cevap;
+    }
+  }
+
+  public static void main(String[] a) throws Exception {
+    Random r = new Random(42);
+    long simdi = 1798740000000L;  // 31.12.2026
+
+    System.out.println("1. Tanıma izleri: 15 kişi");
+    Kayit izKayit = new Kayit();
+    IzDeposu iz = new IzDeposu(izKayit, 0.60, 0.45, 15);
+    int boyut = 192;
+    List<float[]> kisiler = new ArrayList<>();
+    for (int k = 0; k < 15; k++) {
+      kisiler.add(rastgele(r, boyut));
+      for (int i = 0; i < 4; i++) bekle(iz.ogret("Kişi" + k, ornek(r, kisiler.get(k), 0.6)), "tanıtma örneği");
+    }
+    int dogru = 0, yanlis = 0, emin = 0;
+    for (int i = 0; i < 600; i++) {
+      int k = r.nextInt(15);
+      IzDeposu.Eslesme e = iz.tani(ornek(r, kisiler.get(k), 0.6));
+      if (e != null && e.etiket.equals("Kişi" + k)) {
+        dogru++;
+        if (e.emin) emin++;
+      } else if (e != null && e.emin) {
+        yanlis++;
+      }
+    }
+    bekle(dogru >= 594 && yanlis == 0 && emin >= 570, "600 denemede " + dogru + " doğru, " + emin + " emin, " + yanlis + " yanlış kişi");
+    int yabanci = 0;
+    for (int i = 0; i < 600; i++) if (iz.tani(rastgele(r, boyut)) != null) yabanci++;
+    bekle(yabanci == 0, "tanıtılmamış 600 sesten " + yabanci + " tanesi birine benzetildi");
+    int karisikEmin = 0;
+    for (int n = 0; n < 400; n++) {  // iki kişinin sesi üst üste: çoğunlukla "emin değilim" demeli
+      int k1 = r.nextInt(15), k2 = (k1 + 1 + r.nextInt(14)) % 15;
+      float[] karisik = new float[boyut];
+      for (int i = 0; i < boyut; i++) karisik[i] = kisiler.get(k1)[i] + kisiler.get(k2)[i];
+      IzDeposu.Eslesme ke = iz.tani(ornek(r, karisik, 0.6));
+      if (ke != null && ke.emin) karisikEmin++;
+    }
+    bekle(karisikEmin <= 20, "iki kişiye eşit benzeyen 400 sesten " + karisikEmin + " tanesinde emin oldu (en çok 20 olmalı)");
+    int zor = 0, zorYanlis = 0;
+    for (int i = 0; i < 300; i++) {  // gürültülü ortam: emin olamayabilir ama yanlış kişiye "eminim" dememeli
+      int k = r.nextInt(15);
+      IzDeposu.Eslesme e = iz.tani(ornek(r, kisiler.get(k), 1.4));
+      if (e != null && e.emin) {
+        zor++;
+        if (!e.etiket.equals("Kişi" + k)) zorYanlis++;
+      }
+    }
+    bekle(zorYanlis == 0, "çok gürültülü 300 denemede yanlış kişiye emin olma: " + zorYanlis + " (emin olunan " + zor + ")");
+    bekle(!iz.ogret("Fazla", rastgele(r, boyut)) && iz.etiketler().size() == 15, "16. kişi kabul edilmez");
+    bekle(!iz.ogret("Kişi0", new float[boyut]) && !iz.ogret("Kişi0", rastgele(r, 64)) && !iz.ogret("", rastgele(r, boyut)) && iz.tani(null) == null, "geçersiz iz reddedilir");
+    float[] bozuk = rastgele(r, boyut);
+    bozuk[5] = Float.NaN;
+    bekle(!iz.ogret("Kişi0", bozuk) && iz.tani(bozuk) == null, "sayı olmayan değer içeren iz reddedilir");
+    for (int i = 0; i < 12; i++) iz.ogret("Kişi3", ornek(r, kisiler.get(3), 0.6));
+    bekle(iz.ornekSayisi("Kişi3") == 8, "kişi başına en çok 8 örnek tutulur");
+    IzDeposu iz2 = new IzDeposu(izKayit, 0.60, 0.45, 15);  // uygulama yeniden açıldı
+    IzDeposu.Eslesme e7 = iz2.tani(ornek(r, kisiler.get(7), 0.6));
+    bekle(iz2.etiketler().size() == 15 && e7 != null && e7.etiket.equals("Kişi7") && e7.emin, "izler kalıcı");
+    bekle(iz2.unut("Kişi7") && iz2.tani(ornek(r, kisiler.get(7), 0.6)) == null && !iz2.unut("Kişi7") && iz2.ogret("Yeni", rastgele(r, boyut)), "unutulan kişi artık tanınmaz, yeri açılır");
+    izKayit.m = "bozuk satır\nAli\t!!!\nVeli\tAAAA\n" + izKayit.m;
+    bekle(new IzDeposu(izKayit, 0.60, 0.45, 15).etiketler().size() == 15, "bozuk kayıt satırları atlanır");
+
+    System.out.println("2. Kişi ve mekân belleği");
+    Kayit bKayit = new Kayit();
+    Bellek b = new Bellek(bKayit, 15);
+    bekle(b.kisiEkle("Ahmet") != null && b.kisiEkle("İnci") != null && b.kisi("inci") != null && b.kisi("İNCİ") != null && b.kisi("INCI") == null && b.kisi("AHMET") != null, "kişi ekleme ve Türkçe harf duyarsız arama");
+    bekle(b.bilgiEkle("Ahmet", "çayı şekersiz içer") && !b.bilgiEkle("Ahmet", "Çayı şekersiz içer") && !b.bilgiEkle("Kimse", "x"), "bilgi ekleme, yineleneni ve tanınmayanı reddetme");
+    for (int i = 0; i < 40; i++) b.bilgiEkle("Ahmet", "bilgi " + i);
+    bekle(b.kisi("Ahmet").bilgiler.size() == 30 && b.kisi("Ahmet").bilgiler.get(29).equals("bilgi 39"), "kişi başına en çok 30 bilgi, eskiler düşer");
+    bekle(b.sohbetEkle("İnci", simdi, "Okuldaki gösteriyi anlattı") && b.kisi("İnci").sohbetler.get(0).equals("31.12.2026: Okuldaki gösteriyi anlattı"), "sohbet özeti tarihiyle saklanır");
+    bekle(b.mekanEkle("Mutfak") && b.mekanNotu("mutfak", "mama kabım burada") && b.notEkle("pazar günleri dedemler gelir") && b.mekanAdlari().size() == 1, "mekân ve aile notu");
+    String oz = b.ozet("İnci", "Mutfak", 1500);
+    bekle(oz.contains("Konuştuğun kişi: İnci") && oz.contains("Okuldaki gösteriyi anlattı") && oz.contains("Bulunduğun yer: Mutfak") && oz.contains("mama kabım") && oz.contains("dedemler")
+        && oz.contains("Tanıdığın kişiler: Ahmet, İnci"), "model için bellek özeti");
+    bekle(b.ozet(null, null, 1500).contains("tanıyamadın") && b.ozet("Ahmet", null, 200).length() <= 200, "tanınmayan kişi ve uzunluk sınırı");
+    for (int i = 0; i < 20; i++) b.kisiEkle("Kişi " + i);
+    bekle(b.kisiler().size() == 15 && b.kisiEkle("Bir Kişi Daha") == null, "en çok 15 kişi");
+    Bellek b2 = new Bellek(bKayit, 15);
+    bekle(b2.kisiler().size() == 15 && b2.kisi("Ahmet").bilgiler.size() == 30 && b2.kisi("İnci").sohbetler.size() == 1 && b2.mekanAdlari().get(0).equals("Mutfak") && b2.notlar().size() == 1, "bellek kalıcı");
+    bekle(b2.kisiUnut("Ahmet") && b2.kisi("Ahmet") == null && !new Bellek(bKayit, 15).ozet("İnci", null, 3000).contains("şekersiz"), "unutulan kişinin bilgileri de silinir");
+    bKayit.m = "K\nB\tYok\tx\nS\nbozuk\nK\tZeynep\tabc\nK\tDeniz\t5\nB\tDeniz\tresim yapmayı sever\n";
+    Bellek b3 = new Bellek(bKayit, 15);
+    bekle(b3.kisi("Deniz") != null && b3.kisi("Deniz").bilgiler.size() == 1, "bozuk bellek kaydı çökertmez");
+
+    System.out.println("3. Sohbet: bellekle ilgili açık istekler (model gerekmez)");
+    Cozucu cozucu = new Cozucu(new InputStreamReader(new FileInputStream(a[2] + "/komutlar.tsv"), StandardCharsets.UTF_8));
+    Bellek bel = new Bellek(new Kayit(), 15);
+    Sohbet s0 = new Sohbet(null, bel, cozucu, () -> "Pamuk");
+    Sohbet.Cevap c = s0.sor("Benim adım Ahmet", null, null, simdi);
+    bekle("Ahmet".equals(c.tanitilan) && bel.kisi("Ahmet") != null && c.soz.contains("Ahmet"), "tanışma: ses tanıtması istenir");
+    bekle(s0.sor("ben kimim", "Ahmet", null, simdi).soz.equals("Sen Ahmet'sin.") && s0.sor("beni tanıdın mı", null, null, simdi).soz.contains("tanıyamadım"), "ben kimim");
+    bekle(s0.sor("bunu hatırla çayı şekersiz içerim", "Ahmet", null, simdi).soz.equals("Tamam, aklımda.") && bel.kisi("Ahmet").bilgiler.contains("çayı şekersiz içerim"), "bunu hatırla");
+    bekle(s0.sor("unutma ki yarın pazar", null, null, simdi).soz.equals("Tamam, aklımda.") && bel.notlar().contains("yarın pazar"), "tanınmayan kişinin notu genel nota gider");
+    bekle(s0.sor("benim hakkımda ne biliyorsun", "Ahmet", null, simdi).soz.contains("şekersiz") && s0.sor("ahmet hakkında ne biliyorsun", null, null, simdi).soz.contains("şekersiz"), "kişi hakkında bildikleri");
+    c = s0.sor("burası mutfak", "Ahmet", null, simdi);
+    bekle("Mutfak".equals(c.mekanOgret) && bel.mekanAdlari().contains("Mutfak"), "mekân öğretme");
+    bekle(s0.sor("burası çok güzel", "Ahmet", null, simdi).mekanOgret == null && bel.mekanAdlari().size() == 1, "\"burası çok güzel\" mekân adı sayılmaz");
+    bekle(s0.sor("burası neresi", null, "Mutfak", simdi).soz.equals("Burası Mutfak.") && s0.sor("neredeyiz", null, null, simdi).soz.contains("tanıyamadım"), "burası neresi");
+    s0.sor("ismim onur", null, null, simdi);
+    bekle(s0.sor("kimleri tanıyorsun", null, null, simdi).soz.equals("Tanıdıklarım: Ahmet, Onur.") && s0.sor("ben kimim", "onur", null, simdi).soz.equals("Sen Onur'sun."), "tanıdıkları ve ünlü uyumu");
+    c = s0.sor("ben ahmet", null, null, simdi);
+    bekle("Ahmet".equals(c.tanitilan) && s0.sor("ben geldim", null, null, simdi).tanitilan == null && bel.kisi("geldim") == null, "\"ben Ahmet\" yalnız tanınan kişide geçer; \"ben geldim\" ad sayılmaz");
+    c = s0.sor("beni unut", "Ahmet", null, simdi);
+    bekle("Ahmet".equals(c.unutulan) && bel.kisi("Ahmet") == null && s0.sor("beni unut", null, null, simdi).unutulan == null, "beni unut");
+    bekle(s0.sor("mutfak mekanını unut", null, null, simdi).soz.contains("unuttum") && bel.mekanAdlari().isEmpty(), "mekân unutma");
+    bekle(s0.sor("bugün hava nasıl", "Onur", null, simdi).soz.equals("Bunu henüz anlayamıyorum."), "model yokken dürüst cevap");
+
+    System.out.println("4. Sohbet: yapay zekâ modeliyle (sahte model)");
+    SahteModel sm = new SahteModel();
+    Bellek bm = new Bellek(new Kayit(), 15);
+    bm.kisiEkle("Ayşe");
+    bm.bilgiEkle("Ayşe", "top oynamayı sever");
+    bm.sohbetEkle("Ayşe", simdi - 86400000L, "Okuldaki resim yarışmasını anlattı");
+    bm.mekanEkle("Salon");
+    Sohbet s = new Sohbet(sm, bm, cozucu, () -> "Pamuk");
+    sm.cevap = "CEVAP: Hav! Geliyorum Ayşe.\nKOMUT: Gel\nHATIRLA: kedilerden korkar";
+    c = s.sor("Yanıma gelsene, kedilerden korkuyorum da", "Ayşe", "Salon", simdi);
+    bekle(c.modelden && c.soz.equals("Hav! Geliyorum Ayşe.") && c.komutlar.size() == 1 && c.komutlar.get(0).ad.equals("Gel") && bm.kisi("Ayşe").bilgiler.contains("kedilerden korkar"), "söz, komut ve hatırlanacak bilgi ayrıştırılır");
+    bekle(sm.sonSistem.contains("Pamuk adında") && sm.sonSistem.contains("Konuştuğun kişi: Ayşe") && sm.sonSistem.contains("top oynamayı sever") && sm.sonSistem.contains("resim yarışmasını")
+        && sm.sonSistem.contains("Bulunduğun yer: Salon") && sm.sonKullanici.endsWith("Kişi: Yanıma gelsene, kedilerden korkuyorum da"), "modele ad, kişi bilgisi, önceki sohbet ve yer verilir");
+    sm.cevap = "Tabii, seninle top oynarım!";
+    c = s.sor("Benimle oynar mısın", "Ayşe", "Salon", simdi);
+    bekle(c.soz.equals("Tabii, seninle top oynarım!") && c.komutlar.isEmpty() && sm.sonKullanici.contains("Sen: Hav! Geliyorum Ayşe."), "etiketsiz cevap da kabul edilir; önceki konuşma modele verilir");
+    sm.cevap = "- **CEVAP:** \"Tamam!\"\n* KOMUT: uzaya uç\n* komut: havla\nKOMUT: selam ver\nKOMUT: dans et\nKOMUT: ulu\nHATIRLA: yok";
+    c = s.sor("bir şeyler yap", "Ayşe", null, simdi);
+    bekle(c.soz.replace("*", "").trim().equals("Tamam!") || c.soz.contains("Tamam!"), "süslü biçim hoş görülür: " + c.soz);
+    bekle(c.komutlar.size() == 3 && c.komutlar.get(0).ad.equals("Havla") && c.komutlar.get(1).ad.equals("Selam ver") && !bm.kisi("Ayşe").bilgiler.contains("yok"), "tabloda olmayan komut atılır, en çok 3 komut, \"yok\" hatırlanmaz");
+    StringBuilder uzun = new StringBuilder("CEVAP: ");
+    for (int i = 0; i < 60; i++) uzun.append("Bu çok uzun bir cümle. ");
+    sm.cevap = uzun.toString();
+    c = s.sor("anlat", "Ayşe", null, simdi);
+    bekle(c.soz.length() <= 300 && c.soz.endsWith("."), "çok uzun cevap cümle sonunda kesilir (" + c.soz.length() + ")");
+    sm.cevap = "";
+    bekle(s.sor("şşş", "Ayşe", null, simdi).soz.equals("Hav!"), "boş cevapta yedek söz");
+    sm.cevap = "CEVAP: Gizli bilgi\nHATIRLA: şifresi 1234";
+    int onceki = bm.kisiler().size();
+    s.sor("merhaba", null, null, simdi);
+    bekle(bm.notlar().isEmpty() && bm.kisiler().size() == onceki, "tanınmayan kişiden bilgi saklanmaz");
+    sm.hataVer = true;
+    bekle(s.sor("ne düşünüyorsun", "Ayşe", null, simdi).soz.contains("düşünemiyorum"), "model çalışmazsa takılmaz");
+    sm.hataVer = false;
+    sm.cevap = "Ayşe köpekle top oynamak istedi ve kedilerden korktuğunu söyledi.";
+    int g = s.gecmisUzunlugu();
+    s.kapat("Ayşe", simdi);
+    List<String> so = bm.kisi("Ayşe").sohbetler;
+    bekle(g > 0 && s.gecmisUzunlugu() == 0 && so.size() == 2 && so.get(1).equals("31.12.2026: Ayşe köpekle top oynamak istedi ve kedilerden korktuğunu söyledi."), "sohbet bitince özeti kişinin belleğine yazılır");
+    sm.cevap = "CEVAP: Dün resim yarışmasını anlatmıştın!";
+    s.sor("dün ne konuşmuştuk", "Ayşe", null, simdi + 86400000L);
+    bekle(sm.sonSistem.contains("kedilerden korktuğunu söyledi") && !sm.sonKullanici.contains("Sen: "), "ertesi gün önceki sohbetin özeti modele verilir, eski konuşma satırları verilmez");
+    Sohbet s2 = new Sohbet(null, bm, cozucu, () -> "");
+    s2.kapat("Ayşe", simdi);
+    bekle(bm.kisi("Ayşe").sohbetler.size() == 2, "konuşma olmadıysa özet yazılmaz");
+
+    System.out.println("5. Rastgele girdi dayanıklılığı");
+    String[] parca = {"ben", "benim adım", "burası", "unut", "bunu hatırla", "hakkında ne biliyorsun", "CEVAP:", "KOMUT:", "HATIRLA:", "\n", "\t", " ", "gel", "dur", "ahmet", "çok", "", "'", "\"", "ışık", "İ", "…"};
+    boolean temiz = true;
+    for (int i = 0; i < 20000 && temiz; i++) {
+      StringBuilder x = new StringBuilder();
+      for (int k = r.nextInt(8); k > 0; k--) x.append(parca[r.nextInt(parca.length)]).append(r.nextBoolean() ? " " : "");
+      sm.cevap = x.toString();
+      try {
+        Sohbet.Cevap y = s.sor(x.toString(), r.nextBoolean() ? "Ayşe" : null, r.nextBoolean() ? "Salon" : null, simdi);
+        if (y == null || y.soz == null || y.soz.isEmpty() || y.soz.length() > 400 || y.komutlar.size() > 3) temiz = false;
+        if (i % 50 == 0) s.kapat("Ayşe", simdi);
+      } catch (RuntimeException e) {
+        temiz = false;
+        System.out.println("  beklenmeyen: " + e + " girdi: [" + x + "]");
+      }
+    }
+    bekle(temiz && bm.kisiler().size() <= 15 && bm.kisi("Ayşe") == null || temiz && bm.kisi("Ayşe").bilgiler.size() <= 30, "20.000 rastgele cümle ve model çıktısı çökertmedi");
+
+    System.out.println("\n" + adet + " denetimden " + hata + " hata");
+    System.exit(hata == 0 ? 0 : 1);
+  }
+}

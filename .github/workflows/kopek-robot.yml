@@ -22,9 +22,9 @@ jobs:
       - name: Çekirdek sınamaları (robot benzetimine karşı)
         run: |
           g++ -std=c++17 -O1 -o /tmp/benzetim robot/test_pc/benzetim.cpp robot/src/govde/cekirdek.cpp robot/src/goz/gozcekirdek.cpp robot/src/ortak/yardimci.cpp
-          uygulama/cekirdek/sina.sh komut ag EylemSinama | tee /tmp/sinama.txt
+          uygulama/cekirdek/sina.sh komut ag EylemSinama BellekSinama | tee /tmp/sinama.txt
           ! grep -q "HATA" /tmp/sinama.txt
-          test "$(grep -c 'denetimden 0 hata' /tmp/sinama.txt)" = "2"
+          test "$(grep -c 'denetimden 0 hata' /tmp/sinama.txt)" = "3"
           grep -q "mleden 0 fark" /tmp/sinama.txt
       - name: Türkçe konuşma tanıma modelini indir
         run: |
