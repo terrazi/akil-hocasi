@@ -174,7 +174,8 @@ public final class BellekSinama {
     c = s0.sor("ben ahmet", null, null, simdi);
     bekle("Ahmet".equals(c.tanitilan) && s0.sor("ben geldim", null, null, simdi).tanitilan == null && bel.kisi("geldim") == null, "\"ben Ahmet\" yalnız tanınan kişide geçer; \"ben geldim\" ad sayılmaz");
     c = s0.sor("beni unut", "Ahmet", null, simdi);
-    bekle("Ahmet".equals(c.unutulan) && bel.kisi("Ahmet") == null && s0.sor("beni unut", null, null, simdi).unutulan == null, "beni unut");
+    bekle(c.soz.contains("ayarlar") && bel.kisi("Ahmet") != null && !bel.kisi("Ahmet").bilgiler.isEmpty() && s0.sor("beni hafızandan sil", "Ahmet", null, simdi).soz.contains("ayarlar")
+        && bel.kisi("Ahmet") != null && s0.sor("beni unut", null, null, simdi).soz.contains("tanımıyorum"), "sesle 'beni unut' denince kişi silinmez, ayarlara yönlendirilir");
     bekle(s0.sor("mutfak mekanını unut", null, null, simdi).soz.contains("unuttum") && bel.mekanAdlari().isEmpty(), "mekân unutma");
     bekle(s0.sor("bugün hava nasıl", "Onur", null, simdi).soz.equals("Bunu henüz anlayamıyorum."), "model yokken dürüst cevap");
 

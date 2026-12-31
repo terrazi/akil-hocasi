@@ -12,7 +12,7 @@ import kopek.komut.Ogrenme;
 
 /**
  * Hazır komutlarla anlaşılamayan cümleleri karşılar. Önce bellekle ilgili açık istekleri kendisi halleder
- * ("benim adım Ahmet", "bunu hatırla …", "burası mutfak", "ben kimim", "beni unut"); gerisini, konuşulan kişinin
+ * ("benim adım Ahmet", "bunu hatırla …", "burası mutfak", "ben kimim"); gerisini, konuşulan kişinin
  * bilgileri ve önceki sohbet özetleriyle birlikte yapay zekâ modeline sorar.
  */
 public final class Sohbet {
@@ -27,18 +27,15 @@ public final class Sohbet {
     public final List<Cozucu.Komut> komutlar;
     /** Kendini tanıtan kişi: uygulama bu ad için ses tanıtmasını başlatır. Yoksa null. */
     public final String tanitilan;
-    /** Unutulması istenen kişi: uygulama ses ve yüz izini de siler. Yoksa null. */
-    public final String unutulan;
     /** Öğretilen mekân: uygulama o anki görüntünün izini bu ada kaydeder. Yoksa null. */
     public final String mekanOgret;
     /** Cevap yapay zekâ modelinden mi geldi. */
     public final boolean modelden;
 
-    Cevap(String soz, List<Cozucu.Komut> komutlar, String tanitilan, String unutulan, String mekanOgret, boolean modelden) {
+    Cevap(String soz, List<Cozucu.Komut> komutlar, String tanitilan, String mekanOgret, boolean modelden) {
       this.soz = soz;
       this.komutlar = komutlar;
       this.tanitilan = tanitilan;
-      this.unutulan = unutulan;
       this.mekanOgret = mekanOgret;
       this.modelden = modelden;
     }
@@ -75,7 +72,7 @@ public final class Sohbet {
   }
 
   private static Cevap soz(String s) {
-    return new Cevap(s, YOK, null, null, null, false);
+    return new Cevap(s, YOK, null, null, false);
   }
 
   /** "Ahmet" → "Ahmet'sin", "Ayşe" → "Ayşe'sin", "Onur" → "Onur'sun". */
@@ -102,13 +99,13 @@ public final class Sohbet {
       String yeni = Ogrenme.buyukHarf(m.group(1));
       if (bellek.kisiEkle(yeni) == null) return soz("Daha fazla kişi tanıyamıyorum; önce birini unutmam gerek.");
       bellek.goruldu(yeni, simdiMs);
-      return new Cevap("Memnun oldum " + yeni + "! Sesini öğrenmem için biraz konuşur musun?", YOK, yeni, null, null, false);
+      return new Cevap("Memnun oldum " + yeni + "! Sesini öğrenmem için biraz konuşur musun?", YOK, yeni, null, false);
     }
     m = BEN.matcher(t);
     if (m.matches() && bellek.kisi(m.group(1)) != null) {  // tanınan biri sesi tanınmayınca kendini söylüyor
       String bilinen = bellek.kisi(m.group(1)).ad;
       bellek.goruldu(bilinen, simdiMs);
-      return new Cevap("Hoş geldin " + bilinen + "!", YOK, bilinen, null, null, false);
+      return new Cevap("Hoş geldin " + bilinen + "!", YOK, bilinen, null, false);
     }
     m = HATIRLA.matcher(t);
     if (m.matches()) {
@@ -116,9 +113,9 @@ public final class Sohbet {
       return soz(oldu ? "Tamam, aklımda." : "Bunu zaten biliyorum.");
     }
     if (t.equals("beni unut") || t.equals("beni hafızandan sil") || t.equals("beni tanıma")) {
+      // Kişi sesle silinmez (yanlış anlaşılan bir söz ya da şaka bütün belleği götürmesin); silme yalnız uygulamanın ayarlarındadır.
       if (k == null) return soz("Seni zaten tanımıyorum.");
-      bellek.kisiUnut(k.ad);
-      return new Cevap("Tamam " + k.ad + ", seninle ilgili her şeyi unuttum.", YOK, null, k.ad, null, false);
+      return soz("Seni kendi kendime unutamam " + k.ad + ". Silinmek istersen uygulamanın ayarlarındaki kişiler bölümünden silebilirsin.");
     }
     m = MEKAN_UNUT.matcher(t);
     if (m.matches()) return soz(bellek.mekanUnut(m.group(1)) ? "Tamam, orayı unuttum." : "Öyle bir yer bilmiyorum.");
@@ -129,7 +126,7 @@ public final class Sohbet {
       if (!nitelik) {
         String yer = Ogrenme.buyukHarf(m.group(1));
         if (!bellek.mekanEkle(yer)) return soz("Daha fazla yer öğrenemiyorum; önce birini unutmam gerek.");
-        return new Cevap("Burayı " + yer + " olarak öğrendim.", YOK, null, null, yer, false);
+        return new Cevap("Burayı " + yer + " olarak öğrendim.", YOK, null, yer, false);
       }
     }
     if (t.equals("burası neresi") || t.equals("neredeyiz") || t.equals("hangi odadayız") || t.equals("neredeyim"))
@@ -274,7 +271,7 @@ public final class Sohbet {
       soz = kes > 40 ? soz.substring(0, kes + 1) : soz.substring(0, 300);
     }
     if (soz.isEmpty()) soz = komutlar.isEmpty() ? "Hav!" : "Tamam.";
-    return new Cevap(soz, komutlar, null, null, null, true);
+    return new Cevap(soz, komutlar, null, null, true);
   }
 
   /** Sohbet bitti (kişi değişti ya da uzun süre susuldu): özeti kişinin belleğine yazar ve geçmişi temizler. */

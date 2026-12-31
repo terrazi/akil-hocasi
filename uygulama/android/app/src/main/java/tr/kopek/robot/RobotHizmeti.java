@@ -23,6 +23,8 @@ import java.io.IOException;
 import java.io.InputStreamReader;
 import java.io.OutputStream;
 import java.nio.charset.StandardCharsets;
+import java.util.ArrayList;
+import java.util.List;
 import java.util.Map;
 import java.util.Random;
 import java.util.concurrent.ExecutorService;
@@ -281,25 +283,64 @@ public final class RobotHizmeti extends Service implements Eylemci.Telefon {
     }
   }
 
-  private synchronized void kur(Govde g) throws IOException {
-    if (cozucu == null) {
-      cozucu = new Cozucu(new InputStreamReader(getAssets().open("komutlar.tsv"), StandardCharsets.UTF_8));
-      ogrenme = new Ogrenme(cozucu, new DosyaDepo(new File(getFilesDir(), "ogrenilenler.txt")));
-      bellek = new Bellek(new DosyaDepo(new File(getFilesDir(), "bellek.txt")), 15);
-      sohbet = new Sohbet(modelKoprusu, bellek, cozucu, () -> ogrenme.robotAdi());
-      sohbet.dusunmeBasladi = () -> {
-        sonKarar = "Düşünüyor…";
-        bildir();
-        Govde gv = govde;
-        if (gv != null) {
-          try {
-            gv.hareket("merak");  // başını yana eğer: duydum, düşünüyorum
-          } catch (IOException | RuntimeException x) {
-            // robot o an ulaşılamıyorsa düşünme sürer
-          }
+  /** Komut çözücü, öğrenilenler, kişi belleği ve sohbet: robot bağlı olmasa da kurulur (ayarlardaki kişi listesi için de gerekir). */
+  private synchronized void cekirdekKur() throws IOException {
+    if (cozucu != null) return;
+    Cozucu c = new Cozucu(new InputStreamReader(getAssets().open("komutlar.tsv"), StandardCharsets.UTF_8));
+    ogrenme = new Ogrenme(c, new DosyaDepo(new File(getFilesDir(), "ogrenilenler.txt")));
+    bellek = new Bellek(new DosyaDepo(new File(getFilesDir(), "bellek.txt")), 15);
+    Sohbet s = new Sohbet(modelKoprusu, bellek, c, () -> ogrenme.robotAdi());
+    s.dusunmeBasladi = () -> {
+      sonKarar = "Düşünüyor…";
+      bildir();
+      Govde gv = govde;
+      if (gv != null) {
+        try {
+          gv.hareket("merak");  // başını yana eğer: duydum, düşünüyorum
+        } catch (IOException | RuntimeException x) {
+          // robot o an ulaşılamıyorsa düşünme sürer
         }
-      };
+      }
+    };
+    sohbet = s;
+    cozucu = c;
+  }
+
+  /** Ayarlar ekranı için: tanınan kişiler ve haklarında tutulanların kısa dökümü (ad, açıklama). */
+  List<String[]> kisiListesi() {
+    List<String[]> l = new ArrayList<>();
+    try {
+      cekirdekKur();
+    } catch (IOException | RuntimeException x) {
+      return l;
     }
+    java.util.Set<String> gorulen = new java.util.HashSet<>();
+    for (Bellek.Kisi k : bellek.kisiler()) {
+      gorulen.add(k.ad);
+      int ses = sesIzleri.ornekSayisi(k.ad);
+      l.add(new String[] {k.ad, k.bilgiler.size() + " bilgi, " + k.sohbetler.size() + " sohbet özeti, " + (ses > 0 ? "sesi kayıtlı (" + ses + " örnek)" : "sesi kayıtlı değil")});
+    }
+    for (String ad : sesIzleri.etiketler()) if (!gorulen.contains(ad)) l.add(new String[] {ad, "yalnız ses kaydı (" + sesIzleri.ornekSayisi(ad) + " örnek)"});
+    return l;
+  }
+
+  /** Kişiyi bütünüyle siler: hakkındaki bilgiler, sohbet özetleri ve ses izi. Yalnız ayarlar ekranından çağrılır. */
+  void kisiSil(String ad) {
+    try {
+      cekirdekKur();
+    } catch (IOException | RuntimeException x) {
+      return;
+    }
+    bellek.kisiUnut(ad);
+    sesIzleri.unut(ad);
+    if (ad.equals(konusanKisi)) konusanKisi = null;
+    if (ad.equals(tanitilan)) tanitilan = null;
+    Sohbet s = sohbet;
+    if (s != null) dusunme.execute(() -> s.kapat(null, System.currentTimeMillis()));  // süren sohbetin geçmişi de kalmasın
+  }
+
+  private synchronized void kur(Govde g) throws IOException {
+    cekirdekKur();
     hoparlor = new HoparlorGonderici(g, ag, null);
     konusma.hoparlorAta(hoparlor);
     eylemci = new Eylemci(g, this, ogrenme, tercih);
@@ -812,7 +853,7 @@ public final class RobotHizmeti extends Service implements Eylemci.Telefon {
         boolean modelVar = modelKoprusu.hazir();
         Sohbet.Cevap c = s.sor(cumle, konusanKisi, null, simdi);
         long dusunmeMs = System.currentTimeMillis() - simdi;
-        boolean bellekIstegi = c.tanitilan != null || c.unutulan != null || c.mekanOgret != null;
+        boolean bellekIstegi = c.tanitilan != null || c.mekanOgret != null;
         if (modelVar && !bellekIstegi && sira != sohbetSira.get()) return;  // bu cevap beklenirken yeni cümle geldi: eskisini söyleme
         if (c.tanitilan != null) {
           konusanKisi = c.tanitilan;
@@ -823,11 +864,6 @@ public final class RobotHizmeti extends Service implements Eylemci.Telefon {
             tanitmaIlk = null;
             tanitilan = c.tanitilan;
           }
-        }
-        if (c.unutulan != null) {
-          sesIzleri.unut(c.unutulan);
-          konusanKisi = null;
-          tanitilan = null;
         }
         konusma.soyle(c.soz);
         Eylemci e = eylemci;

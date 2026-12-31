@@ -81,6 +81,36 @@ public final class AyarEkrani extends Activity {
   }
 
   /** Tek bir ayar satırı: aç-kapa düğmesi, sürgü ya da (geniş aralıkta) sayı kutusu. */
+  private LinearLayout kisiKutusu;
+
+  /** Tanınan kişiler: her biri için ne tutulduğu ve silme düğmesi (onay sorularak). */
+  private void kisileriCiz(final RobotHizmeti h) {
+    kisiKutusu.removeAllViews();
+    List<String[]> kisiler = h.kisiListesi();
+    if (kisiler.isEmpty()) {
+      kisiKutusu.addView(yazi("Henüz tanıdığı kimse yok. Tanışmak için robota \"benim adım …\" deyin.", false));
+      return;
+    }
+    for (final String[] k : kisiler) {
+      LinearLayout satir = new LinearLayout(this);
+      satir.setOrientation(LinearLayout.HORIZONTAL);
+      satir.setGravity(android.view.Gravity.CENTER_VERTICAL);
+      TextView t = yazi(k[0] + " — " + k[1], false);
+      satir.addView(t, new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1));
+      satir.addView(dugme("Sil", v -> new android.app.AlertDialog.Builder(this)
+          .setTitle(k[0] + " silinsin mi?")
+          .setMessage("Robotun " + k[0] + " hakkında bildikleri, sohbet özetleri ve ses kaydı silinir. Geri alınamaz.")
+          .setPositiveButton("Sil", (d, w) -> {
+            h.kisiSil(k[0]);
+            kisileriCiz(h);
+            uyar(k[0] + " silindi.");
+          })
+          .setNegativeButton("Vazgeç", null)
+          .show()));
+      kisiKutusu.addView(satir);
+    }
+  }
+
   private static final int MODEL_SEC = 71;
   private TextView modelYazisi;
   private final Runnable modelYenile = new Runnable() {
@@ -325,6 +355,13 @@ public final class AyarEkrani extends Activity {
         g.setPadding(0, dp(12), 0, 0);
         kok.addView(g);
         if (t.grup.equals("model")) modelBolumu(h);
+        if (t.grup.equals("kisi")) {
+          kok.addView(yazi("Robot bir kişiyi sesle \"beni unut\" denince silmez; silme yalnız buradan yapılır.", false));
+          kisiKutusu = new LinearLayout(this);
+          kisiKutusu.setOrientation(LinearLayout.VERTICAL);
+          kok.addView(kisiKutusu);
+          kisileriCiz(h);
+        }
       }
       satir(kok, t.baslik, t.enAz, t.enCok, h.tercih.al(t.anahtar), d -> {
         h.tercih.yaz(t.anahtar, d);
