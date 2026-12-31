@@ -811,6 +811,7 @@ public final class RobotHizmeti extends Service implements Eylemci.Telefon {
         s.enCokSozcuk = tercih.al("model.sozcuk");
         boolean modelVar = modelKoprusu.hazir();
         Sohbet.Cevap c = s.sor(cumle, konusanKisi, null, simdi);
+        long dusunmeMs = System.currentTimeMillis() - simdi;
         boolean bellekIstegi = c.tanitilan != null || c.unutulan != null || c.mekanOgret != null;
         if (modelVar && !bellekIstegi && sira != sohbetSira.get()) return;  // bu cevap beklenirken yeni cümle geldi: eskisini söyleme
         if (c.tanitilan != null) {
@@ -831,7 +832,8 @@ public final class RobotHizmeti extends Service implements Eylemci.Telefon {
         konusma.soyle(c.soz);
         Eylemci e = eylemci;
         if (e != null && !c.komutlar.isEmpty()) e.calistir(c.komutlar);
-        sonKarar = (c.modelden ? "Yapay zekâ" : "Sohbet") + (konusanKisi != null ? " · " + konusanKisi : "") + " → " + c.soz;
+        // Süre ve işlenen istem parçası ekranda görünür: telefonda hızın nasıl olduğunu görmek ve ayarlamak için.
+        sonKarar = (c.modelden ? "Yapay zekâ (" + (dusunmeMs / 100) / 10.0 + " sn, " + yerelModel.sonIslenenParca() + " parça işlendi)" : "Sohbet") + (konusanKisi != null ? " · " + konusanKisi : "") + " → " + c.soz;
       } catch (Throwable x) {
         sonKarar = "Hata: " + x;
       }

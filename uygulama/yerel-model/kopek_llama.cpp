@@ -42,6 +42,12 @@ struct Durum {
     std::atomic<bool>   dur{false};
     bool                dusunmeyi_kapat = false;
     std::string         sablon;
+    // Belleğinin sonu kısmen silinemeyen modeller için (Qwen3.5 gibi karma, Mamba gibi yinelemeli yapılar):
+    // istemin değişmeyen baş bölümünün sonunda alınan durum kaydı. Yeni istem aynı başla başlıyorsa oraya dönülür.
+    bool                     kismi_silinemez = false;
+    std::vector<uint8_t>     nokta;
+    std::vector<llama_token> nokta_parcalar;
+    int                      son_islenen = 0;  // son istekte gerçekten işletilen istem parçası sayısı
 };
 
 std::string metin_al(JNIEnv * env, jbyteArray b) {
@@ -61,6 +67,26 @@ jbyteArray metin_ver(JNIEnv * env, const std::string & s) {
 void bellegi_sil(Durum * d) {
     llama_memory_clear(llama_get_memory(d->ctx), true);
     d->bellekte.clear();
+}
+
+// O anki durumu (ilk "adet" parça işletilmiş hâlde) kaydeder. Yalnız kısmi durum alınır; llama.cpp sunucusunun yaptığı gibi.
+void nokta_kaydet(Durum * d, const std::vector<llama_token> & t, size_t adet) {
+    const size_t boyut = llama_state_seq_get_size_ext(d->ctx, 0, LLAMA_STATE_SEQ_FLAGS_PARTIAL_ONLY);
+    d->nokta.resize(boyut);
+    if (boyut == 0 || llama_state_seq_get_data_ext(d->ctx, d->nokta.data(), boyut, 0, LLAMA_STATE_SEQ_FLAGS_PARTIAL_ONLY) != boyut) {
+        d->nokta.clear();
+        d->nokta_parcalar.clear();
+        return;
+    }
+    d->nokta_parcalar.assign(t.begin(), t.begin() + (std::ptrdiff_t) adet);
+}
+
+// Kayıtlı duruma döner ve ondan sonrasını siler; yeni istem kayıttaki parçalarla başlamıyorsa ya da dönülemezse false.
+bool noktaya_don(Durum * d, const std::vector<llama_token> & t, size_t ortak) {
+    const size_t n = d->nokta_parcalar.size();
+    if (d->nokta.empty() || n == 0 || n > ortak || !std::equal(d->nokta_parcalar.begin(), d->nokta_parcalar.end(), t.begin())) return false;
+    if (llama_state_seq_set_data_ext(d->ctx, d->nokta.data(), d->nokta.size(), 0, LLAMA_STATE_SEQ_FLAGS_PARTIAL_ONLY) != d->nokta.size()) return false;
+    return llama_memory_seq_rm(llama_get_memory(d->ctx), 0, (llama_pos) n, -1);
 }
 
 // Sistem ve kullanıcı metninden modelin beklediği sohbet biçimini kurar (modelin kendi şablonu; yoksa ChatML).
@@ -201,18 +227,39 @@ JNIEXPORT jbyteArray JNICALL Java_kopek_sohbet_YerelModel_nUret(JNIEnv * env, jc
     // Önceki istemle ortak baş bölüm bellekte duruyorsa yeniden işletilmez (kişilik ve bellek metni çoğu kez aynıdır).
     size_t ortak = 0;
     while (ortak < d->bellekte.size() && ortak < t.size() && d->bellekte[ortak] == t[ortak]) ortak++;
-    if (ortak == t.size()) ortak--;  // olasılık alabilmek için en az bir parça işletilmeli
+    const size_t degismeyen = ortak;   // bu istemle bir öncekinin ortak başı: bir sonrakinin de büyük olasılıkla başı
+    if (ortak == t.size()) ortak--;    // olasılık alabilmek için en az bir parça işletilmeli
     if (ortak < d->bellekte.size()) {
-        if (ortak == 0 || !llama_memory_seq_rm(llama_get_memory(d->ctx), 0, (llama_pos) ortak, -1)) {
-            bellegi_sil(d);  // bu model belleğin sonunu kısmen silemiyor: baştan işlet
+        bool tamam = ortak > 0 && llama_memory_seq_rm(llama_get_memory(d->ctx), 0, (llama_pos) ortak, -1);
+        if (!tamam && ortak > 0) {
+            d->kismi_silinemez = true;  // bu model belleğinin sonunu kısmen silemiyor: kayıtlı duruma dönmeyi dene
+            const size_t n_nokta = d->nokta_parcalar.size();
+            if (noktaya_don(d, t, ortak)) {
+                ortak = n_nokta;
+                tamam = true;
+            }
+        }
+        if (!tamam) {
+            bellegi_sil(d);  // baştan işlet
             ortak = 0;
         }
     }
     d->bellekte.resize(ortak);
 
+    // Kısmi silemeyen modelde, değişmeyen başın sonuna gelince durumu kaydet (bir sonraki istem oradan sürsün).
+    size_t kayit_yeri = 0;
+    if (d->kismi_silinemez && degismeyen >= 16 && degismeyen < t.size() && ortak <= degismeyen && d->nokta_parcalar.size() != degismeyen) kayit_yeri = degismeyen;
+
     const int yigin_boyu = (int) llama_n_batch(d->ctx);
+    d->son_islenen = (int) (t.size() - ortak);
     for (size_t i = ortak; i < t.size();) {
-        const int adet = (int) std::min((size_t) yigin_boyu, t.size() - i);
+        if (kayit_yeri != 0 && i == kayit_yeri) {
+            nokta_kaydet(d, t, kayit_yeri);
+            kayit_yeri = 0;
+        }
+        size_t son = t.size();
+        if (kayit_yeri != 0 && kayit_yeri > i) son = kayit_yeri;  // kayıt yerinde dur
+        const int adet = (int) std::min((size_t) yigin_boyu, son - i);
         const int r = islet(d, t.data() + i, adet, (llama_pos) i, i + (size_t) adet == t.size());
         if (r != 0) {
             bellegi_sil(d);
@@ -266,6 +313,12 @@ JNIEXPORT jbyteArray JNICALL Java_kopek_sohbet_YerelModel_nUret(JNIEnv * env, jc
         return nullptr;
     }
     return metin_ver(env, cevap);
+}
+
+// Son istekte gerçekten işletilen istem parçası sayısı (bellek yeniden kullanımının işe yaradığını görmek için).
+JNIEXPORT jint JNICALL Java_kopek_sohbet_YerelModel_nSonIslenen(JNIEnv *, jclass, jlong h) {
+    Durum * d = reinterpret_cast<Durum *>((intptr_t) h);
+    return d == nullptr ? 0 : (jint) d->son_islenen;
 }
 
 JNIEXPORT void JNICALL Java_kopek_sohbet_YerelModel_nDurdur(JNIEnv *, jclass, jlong h) {

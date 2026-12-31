@@ -164,7 +164,9 @@ public final class Sohbet {
     Cevap c = ayikla(ham, k == null ? null : k.ad);
     gecmis.add("Kişi: " + kisalt(cumle.trim(), 200));
     gecmis.add("Sen: " + kisalt(c.soz, 200));
-    while (gecmis.size() > GECMIS_SINIRI * 2) gecmis.remove(0);
+    // Sınır aşılınca eski yarısı birden atılır: arada geçmiş yalnız sona eklenerek büyür, böylece model istemin
+    // değişmeyen başını her cevapta yeniden işlemek zorunda kalmaz (cevap gecikmesini bu belirler).
+    if (gecmis.size() > GECMIS_SINIRI * 2) gecmis.subList(0, GECMIS_SINIRI).clear();
     return c;
   }
 

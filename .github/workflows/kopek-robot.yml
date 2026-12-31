@@ -29,9 +29,10 @@ jobs:
           cmake --build /tmp/ym-pc -j$(nproc) --target kopekllama | grep -E "kopek_llama|warning|error|Built target" || true
           pip install -q /tmp/llama.cpp/gguf-py
           python3 uygulama/yerel-model/kucuk_model.py /tmp/llama.cpp /tmp/rastgele.gguf /tmp/llama.cpp/models/templates/Qwen3.5-4B.jinja
+          python3 uygulama/yerel-model/kucuk_model.py /tmp/llama.cpp /tmp/yinelemeli.gguf /tmp/llama.cpp/models/templates/Qwen3.5-4B.jinja mamba
           curl -fL --retry 3 -o /tmp/stories260K.gguf https://huggingface.co/ggml-org/models/resolve/main/tinyllamas/stories260K.gguf || rm -f /tmp/stories260K.gguf
           ls -la /tmp/*.gguf
-          KOPEK_YM_KITAPLIK=/tmp/ym-pc KOPEK_YM_MODEL=/tmp/rastgele.gguf KOPEK_YM_GERCEK=/tmp/stories260K.gguf uygulama/cekirdek/sina.sh yerelmodel | tee /tmp/ym.txt
+          KOPEK_YM_KITAPLIK=/tmp/ym-pc KOPEK_YM_MODEL=/tmp/rastgele.gguf KOPEK_YM_YINELEMELI=/tmp/yinelemeli.gguf KOPEK_YM_GERCEK=/tmp/stories260K.gguf uygulama/cekirdek/sina.sh yerelmodel | tee /tmp/ym.txt
           ! grep -q "HATA" /tmp/ym.txt
           grep -q "denetimden 0 hata" /tmp/ym.txt
       - name: Telefon için derle (arm64; genel ve yeni işlemcilere özel)
@@ -52,7 +53,7 @@ jobs:
             echo "== $f"
             $B/llvm-readelf -d $f | grep -E "NEEDED|SONAME"
             $B/llvm-readelf -lW $f | grep LOAD | head -2
-            test "$($B/llvm-nm -D --defined-only $f | grep -c 'Java_kopek_sohbet_YerelModel_')" = "7"
+            test "$($B/llvm-nm -D --defined-only $f | grep -c 'Java_kopek_sohbet_YerelModel_')" = "8"
           done
       - uses: actions/upload-artifact@v4
         with:

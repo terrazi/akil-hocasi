@@ -7,7 +7,7 @@ import kopek.sohbet.YerelModel;
 
 /**
  * Yerel yapay zekâ modeli katmanının gerçek kitaplıkla sınaması (telefondakiyle aynı Java ve C++ kodu, bilgisayar için derlenmiş).
- * Kullanım: java -Djava.library.path=<libkopekllama.so klasörü> … YerelModelSinama <rastgele küçük model.gguf> [gerçek küçük model.gguf]
+ * Kullanım: java -Djava.library.path=<libkopekllama.so klasörü> … YerelModelSinama <rastgele küçük model.gguf> [yinelemeli küçük model.gguf | -] [gerçek küçük model.gguf]
  * Küçük model anlamlı metin yazmaz; burada sınanan yükleme, istem kurma, üretim, bellek yönetimi, durdurma ve boşaltmadır.
  */
 public final class YerelModelSinama {
@@ -29,6 +29,55 @@ public final class YerelModelSinama {
     } catch (IOException e) {
       return "!" + e.getMessage();
     }
+  }
+
+  /**
+   * Bir sohbet gibi büyüyen ve arada değişen istemleri tek bir model örneğine art arda sorar; her cevabı, o istemin
+   * yeni yüklenmiş modelde (hiç bellek yeniden kullanımı olmadan) verdiği cevapla karşılaştırır.
+   * Dönen: {uyuşmayan cevap sayısı, belleği yeniden kullanarak kısalan istek sayısı, farklı cevap sayısı}.
+   */
+  static int[] sohbetDizisi(String yol, int tur) throws Exception {
+    String[] sistemler = {
+        "Sen Pamuk adında sevimli bir yavru köpek robotsun. Bu ailenin bir ferdisin. Kısa ve neşeli cevap ver.\nKonuştuğun kişi: Ayşe.\n- Ayşe: kedileri sever\n",
+        "Sen Pamuk adında sevimli bir yavru köpek robotsun. Bu ailenin bir ferdisin. Kısa ve neşeli cevap ver.\nKonuştuğun kişi: Ahmet.\n- Ahmet: futbol oynar\n",
+        "Aşağıdaki konuşmayı tek kısa cümleyle özetle."};
+    String[] sozler = {"merhaba", "bugün nasılsın", "gel buraya", "sen kimsin", "hava çok güzel", "ben geldim", "iyi geceler", "ne yapıyorsun"};
+    java.util.List<String[]> istemler = new java.util.ArrayList<>();
+    Random r = new Random(9);
+    for (int s = 0; s < 2; s++) {  // iki kişiyle büyüyen sohbetler
+      StringBuilder gecmis = new StringBuilder();
+      for (int i = 0; i < 6; i++) {
+        gecmis.append(i > 0 ? "\nSen: hav " + i + "\n" : "").append("Kişi: ").append(sozler[r.nextInt(sozler.length)]);
+        istemler.add(new String[] {sistemler[s], gecmis.toString()});
+      }
+    }
+    istemler.add(new String[] {sistemler[2], "Kişi: merhaba\nSen: hav"});
+    java.util.Map<Integer, String> beklenen = new java.util.HashMap<>();
+    java.util.Map<Integer, Integer> tamBoy = new java.util.HashMap<>();
+    YerelModel m = new YerelModel();
+    for (int i = 0; i < istemler.size(); i++) {  // başvuru cevapları: her istem için yeni yüklenmiş model
+      if (m.yukle(yol, 2048, 2) != null) throw new IOException("yüklenemedi");
+      m.sicaklik = 0;
+      m.tekrarCezasi = 1.0f;
+      beklenen.put(i, m.uret(istemler.get(i)[0], istemler.get(i)[1], 6));
+      tamBoy.put(i, m.sonIslenenParca());
+    }
+    m.yukle(yol, 2048, 2);
+    m.sicaklik = 0;
+    m.tekrarCezasi = 1.0f;
+    int uyusmayan = 0, kisalan = 0;
+    for (int t = 0; t < tur; t++) {
+      // çoğunlukla sırayla ilerler (gerçek sohbet gibi), arada başka sohbete ya da özete atlar
+      int i = t < istemler.size() ? t : r.nextInt(3) == 0 ? r.nextInt(istemler.size()) : Math.min(istemler.size() - 1, (t * 7 + r.nextInt(2)) % istemler.size());
+      String c = m.uret(istemler.get(i)[0], istemler.get(i)[1], 6);
+      if (!c.equals(beklenen.get(i))) {
+        uyusmayan++;
+        if (uyusmayan <= 3) System.out.println("    uyuşmadı (tur " + t + ", istem " + i + "): [" + c + "] beklenen [" + beklenen.get(i) + "]");
+      }
+      if (m.sonIslenenParca() < tamBoy.get(i)) kisalan++;
+    }
+    m.bosalt();
+    return new int[] {uyusmayan, kisalan, new java.util.HashSet<>(beklenen.values()).size()};
   }
 
   public static void main(String[] arg) throws Exception {
@@ -174,6 +223,21 @@ public final class YerelModelSinama {
     bekle(temiz && m.hazir(), "400 rastgele girdi ve ayar: çökme ya da beklenmeyen hata yok");
     m.bosalt();
 
+    // --- bellek yeniden kullanımı: büyüyen ve değişen sohbetlerde cevaplar, baştan işletilmiş gibi aynı olmalı ---
+    int[] dz1 = sohbetDizisi(arg[0], 120);
+    bekle(dz1[0] == 0 && dz1[1] > 60 && dz1[2] > 5, "olağan model: 120 istekli sohbet dizisinde bütün cevaplar baştan işletilmiş gibi (" + dz1[1] + " istekte istemin başı yeniden işletilmedi)");
+    if (arg.length > 1 && new java.io.File(arg[1]).length() > 1000) {
+      YerelModel y = new YerelModel();
+      h = y.yukle(arg[1], 1024, 2);
+      bekle(h == null && y.bilgi().contains("mamba"), "belleği kısmen silinemeyen (yinelemeli) küçük model yüklendi: " + y.bilgi() + (h == null ? "" : " — " + h));
+      y.bosalt();
+      int[] dz2 = sohbetDizisi(arg[1], 120);
+      bekle(dz2[0] == 0 && dz2[2] > 5, "yinelemeli model: 120 istekli sohbet dizisinde bütün cevaplar baştan işletilmiş gibi (durum kaydına dönüş doğru; " + dz2[2] + " ayrı cevap)");
+      bekle(dz2[1] > 40, "yinelemeli modelde de istemin değişmeyen başı yeniden işletilmiyor (" + dz2[1] + " istekte)");
+    } else {
+      System.out.println("  (yinelemeli küçük model verilmedi: o denetimler atlandı)");
+    }
+
     // --- işlemciye göre kitaplık seçimi ---
     java.lang.reflect.Method ka = YerelModel.class.getDeclaredMethod("kitaplikAdlari", String.class);
     ka.setAccessible(true);
@@ -188,9 +252,9 @@ public final class YerelModelSinama {
         && invoke("CEVAP: b<think>yarım").equals("CEVAP: b") && invoke("  merhab\uFFFD\uFFFD").equals("merhab"), "düşünme blokları ve yarım kalmış harf çıktıdan temizlenir");
 
     // --- gerçek (eğitilmiş) küçük model: anlamlı metin üretmeli ---
-    if (arg.length > 1 && new java.io.File(arg[1]).length() > 1000) {
+    if (arg.length > 2 && new java.io.File(arg[2]).length() > 1000) {
       YerelModel g = new YerelModel();
-      h = g.yukle(arg[1], 256, 2);
+      h = g.yukle(arg[2], 256, 2);
       bekle(h == null, "gerçek küçük model yüklendi: " + g.bilgi() + (h == null ? "" : " — " + h));
       if (h == null) {
         g.sicaklik = 0;

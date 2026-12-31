@@ -31,6 +31,8 @@ public final class YerelModel implements Model {
 
   private static native byte[] nUret(long h, byte[] sistem, byte[] kullanici, int enCokParca, float sicaklik, float topP, int topK, float tekrarCezasi, int tohum);
 
+  private static native int nSonIslenen(long h);
+
   private static native void nDurdur(long h);
 
   private static native void nBosalt(long h);
@@ -121,6 +123,18 @@ public final class YerelModel implements Model {
   /** Yüklü modelin kısa tanımı (adı, boyutu, bağlamı); yüklü değilse boş. */
   public String bilgi() {
     return hazir() ? bilgi : "";
+  }
+
+  /**
+   * Son istekte modelin gerçekten işlediği istem parçası sayısı. Kişilik ve bellek metni değişmediyse bu sayı küçük
+   * kalır (o bölüm modelin belleğinde durur ya da kayıtlı duruma dönülür); cevabın gecikmesini bu belirler.
+   */
+  public int sonIslenenParca() {
+    synchronized (uretimKilidi) {
+      synchronized (tutamakKilidi) {
+        return tutamak == 0 ? 0 : nSonIslenen(tutamak);
+      }
+    }
   }
 
   /** Modele gidecek istemin tam metni (sınama ve hata ayıklama için). */
