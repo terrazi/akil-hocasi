@@ -45,9 +45,18 @@ struct Durum {
     // Belleğinin sonu kısmen silinemeyen modeller için (Qwen3.5 gibi karma, Mamba gibi yinelemeli yapılar):
     // istemin değişmeyen baş bölümünün sonunda alınan durum kaydı. Yeni istem aynı başla başlıyorsa oraya dönülür.
     bool                     kismi_silinemez = false;
-    std::vector<uint8_t>     nokta;
-    std::vector<llama_token> nokta_parcalar;
+    // İki kayıt: [0] sistem metninin sonu (aynı kişiyle yeni sohbet buradan başlar), [1] son istemin sonu (sohbetin sonraki sözü buradan sürer).
+    struct Nokta {
+        std::vector<uint8_t>     veri;
+        std::vector<llama_token> parcalar;
+    } nokta[2];
     int                      son_islenen = 0;  // son istekte gerçekten işletilen istem parçası sayısı
+};
+
+struct Istem {
+    std::string metin;
+    size_t      sistem_sonu = 0;  // metnin içinde sistem bölümünün bittiği yer (yoksa 0)
+    size_t      govde_sonu  = 0;  // boş düşünme bloğundan önceki uzunluk (blok yoksa metnin tamamı)
 };
 
 std::string metin_al(JNIEnv * env, jbyteArray b) {
@@ -69,49 +78,90 @@ void bellegi_sil(Durum * d) {
     d->bellekte.clear();
 }
 
-// O anki durumu (ilk "adet" parça işletilmiş hâlde) kaydeder. Yalnız kısmi durum alınır; llama.cpp sunucusunun yaptığı gibi.
-void nokta_kaydet(Durum * d, const std::vector<llama_token> & t, size_t adet) {
+// O anki durumu (ilk "adet" parça işletilmiş hâlde) verilen yuvaya kaydeder. Yalnız kısmi durum alınır; llama.cpp sunucusunun yaptığı gibi.
+void nokta_kaydet(Durum * d, int yuva, const std::vector<llama_token> & t, size_t adet) {
+    Durum::Nokta & n = d->nokta[yuva];
     const size_t boyut = llama_state_seq_get_size_ext(d->ctx, 0, LLAMA_STATE_SEQ_FLAGS_PARTIAL_ONLY);
-    d->nokta.resize(boyut);
-    if (boyut == 0 || llama_state_seq_get_data_ext(d->ctx, d->nokta.data(), boyut, 0, LLAMA_STATE_SEQ_FLAGS_PARTIAL_ONLY) != boyut) {
-        d->nokta.clear();
-        d->nokta_parcalar.clear();
+    n.veri.resize(boyut);
+    if (boyut == 0 || llama_state_seq_get_data_ext(d->ctx, n.veri.data(), boyut, 0, LLAMA_STATE_SEQ_FLAGS_PARTIAL_ONLY) != boyut) {
+        n.veri.clear();
+        n.parcalar.clear();
         return;
     }
-    d->nokta_parcalar.assign(t.begin(), t.begin() + (std::ptrdiff_t) adet);
+    n.parcalar.assign(t.begin(), t.begin() + (std::ptrdiff_t) adet);
 }
 
-// Kayıtlı duruma döner ve ondan sonrasını siler; yeni istem kayıttaki parçalarla başlamıyorsa ya da dönülemezse false.
-bool noktaya_don(Durum * d, const std::vector<llama_token> & t, size_t ortak) {
-    const size_t n = d->nokta_parcalar.size();
-    if (d->nokta.empty() || n == 0 || n > ortak || !std::equal(d->nokta_parcalar.begin(), d->nokta_parcalar.end(), t.begin())) return false;
-    if (llama_state_seq_set_data_ext(d->ctx, d->nokta.data(), d->nokta.size(), 0, LLAMA_STATE_SEQ_FLAGS_PARTIAL_ONLY) != d->nokta.size()) return false;
-    return llama_memory_seq_rm(llama_get_memory(d->ctx), 0, (llama_pos) n, -1);
+bool nokta_uyar(const Durum::Nokta & n, const std::vector<llama_token> & t) {
+    return !n.veri.empty() && !n.parcalar.empty() && n.parcalar.size() <= t.size() && std::equal(n.parcalar.begin(), n.parcalar.end(), t.begin());
 }
 
-// Sistem ve kullanıcı metninden modelin beklediği sohbet biçimini kurar (modelin kendi şablonu; yoksa ChatML).
-std::string istem_kur(Durum * d, const std::string & sistem, const std::string & kullanici) {
+// Yeni istemin başına uyan en ileri kayda döner ve ondan sonrasını siler. Dönen: kayıttaki parça sayısı; dönülemediyse 0.
+size_t noktaya_don(Durum * d, const std::vector<llama_token> & t) {
+    for (int yuva = 1; yuva >= 0; yuva--) {
+        const Durum::Nokta & n = d->nokta[yuva];
+        if (!nokta_uyar(n, t) || n.parcalar.size() >= t.size()) continue;  // ardından işletilecek en az bir parça kalmalı
+        if (llama_state_seq_set_data_ext(d->ctx, n.veri.data(), n.veri.size(), 0, LLAMA_STATE_SEQ_FLAGS_PARTIAL_ONLY) != n.veri.size()) return 0;
+        return llama_memory_seq_rm(llama_get_memory(d->ctx), 0, (llama_pos) n.parcalar.size(), -1) ? n.parcalar.size() : 0;
+    }
+    return 0;
+}
+
+// Şablonu uygular; şablon yoksa ya da tanınmıyorsa ChatML biçimini kurar.
+std::string sablon_uygula(Durum * d, const std::vector<llama_chat_message> & m, bool cevap_basi) {
     std::string s;
-    llama_chat_message m[2];
-    size_t n = 0;
-    if (!sistem.empty()) m[n++] = {"system", sistem.c_str()};
-    m[n++] = {"user", kullanici.c_str()};
     if (!d->sablon.empty()) {
-        std::vector<char> b(sistem.size() + kullanici.size() + 1024);
-        int32_t u = llama_chat_apply_template(d->sablon.c_str(), m, n, true, b.data(), (int32_t) b.size());
+        size_t boy = 1024;
+        for (const auto & x : m) boy += strlen(x.content) + 64;
+        std::vector<char> b(boy);
+        int32_t u = llama_chat_apply_template(d->sablon.c_str(), m.data(), m.size(), cevap_basi, b.data(), (int32_t) b.size());
         if (u > (int32_t) b.size()) {
             b.resize((size_t) u + 1);
-            u = llama_chat_apply_template(d->sablon.c_str(), m, n, true, b.data(), (int32_t) b.size());
+            u = llama_chat_apply_template(d->sablon.c_str(), m.data(), m.size(), cevap_basi, b.data(), (int32_t) b.size());
         }
         if (u > 0 && u <= (int32_t) b.size()) s.assign(b.data(), (size_t) u);
     }
     if (s.empty()) {
-        if (!sistem.empty()) s += "<|im_start|>system\n" + sistem + "<|im_end|>\n";
-        s += "<|im_start|>user\n" + kullanici + "<|im_end|>\n<|im_start|>assistant\n";
+        for (const auto & x : m) s += std::string("<|im_start|>") + x.role + "\n" + x.content + "<|im_end|>\n";
+        if (cevap_basi) s += "<|im_start|>assistant\n";
     }
-    // Düşünme adımı olan modellerde (Qwen3 / Qwen3.5 şablonu) boş düşünme bloğu: cevap hemen başlar.
-    if (d->dusunmeyi_kapat) s += "<think>\n\n</think>\n\n";
     return s;
+}
+
+// Sistem metni ve konuşmadan (sırayla kişi, robot, kişi, …; sonuncusu kişinin yeni sözü; 0x1E ile ayrılmış) modelin
+// beklediği sohbet biçimini kurar: her söz kendi sırasında, modelin eğitildiği gibi.
+Istem istem_kur(Durum * d, const std::string & sistem, const std::string & konusma) {
+    std::vector<std::string> soz;
+    size_t bas = 0;
+    for (size_t i = 0; i <= konusma.size(); i++) {
+        if (i == konusma.size() || konusma[i] == '\x1e') {
+            soz.push_back(konusma.substr(bas, i - bas));
+            bas = i + 1;
+        }
+    }
+    std::vector<llama_chat_message> m;
+    if (!sistem.empty()) m.push_back({"system", sistem.c_str()});
+    for (size_t i = 0; i < soz.size(); i++) m.push_back({(soz.size() - 1 - i) % 2 == 0 ? "user" : "assistant", soz[i].c_str()});
+    Istem r;
+    r.metin = sablon_uygula(d, m, true);
+    if (!sistem.empty()) {
+        const std::string yalniz = sablon_uygula(d, {m[0]}, false);
+        if (!yalniz.empty() && r.metin.compare(0, yalniz.size(), yalniz) == 0) r.sistem_sonu = yalniz.size();
+    }
+    r.govde_sonu = r.metin.size();
+    // Düşünme adımı olan modellerde (Qwen3 / Qwen3.5 şablonu) boş düşünme bloğu: cevap hemen başlar.
+    if (d->dusunmeyi_kapat) r.metin += "<think>\n\n</think>\n\n";
+    return r;
+}
+
+// Metnin ilk "uzunluk" harfi kaç parça ediyor; o parçalar istemin parçalarının başı değilse 0 (kayıt yeri olarak kullanılamaz).
+size_t bas_parca_sayisi(Durum * d, const std::string & metin, size_t uzunluk, const std::vector<llama_token> & t) {
+    if (uzunluk == 0 || uzunluk > metin.size()) return 0;
+    if (uzunluk == metin.size()) return t.size();
+    const int n = -llama_tokenize(d->sozluk, metin.c_str(), (int32_t) uzunluk, nullptr, 0, true, true);
+    if (n <= 0 || (size_t) n > t.size()) return 0;
+    std::vector<llama_token> b((size_t) n);
+    if (llama_tokenize(d->sozluk, metin.c_str(), (int32_t) uzunluk, b.data(), n, true, true) < 0) return 0;
+    return std::equal(b.begin(), b.end(), t.begin()) ? (size_t) n : 0;
 }
 
 // Parçaları, verilen konumdan başlayarak modele işletir; yalnız sonuncusu için olasılık istenir.
@@ -167,6 +217,13 @@ JNIEXPORT jlong JNICALL Java_kopek_sohbet_YerelModel_nYukle(JNIEnv * env, jclass
         return 0;
     }
     d->yigin = llama_batch_ext_init(d->ctx);
+    {   // Bu model belleğinin sonunu kısmen silebiliyor mu? İki parça işletip sonuncusunu silmeyi dene (ilk istekten önce bilinsin).
+        llama_token bos = llama_vocab_bos(d->sozluk);
+        if (bos < 0) bos = 0;
+        const llama_token iki[2] = {bos, bos};
+        if (islet(d, iki, 2, 0, true) == 0) d->kismi_silinemez = !llama_memory_seq_rm(llama_get_memory(d->ctx), 0, 1, -1);
+        bellegi_sil(d);
+    }
     const char * t = llama_model_chat_template(d->model, nullptr);
     if (t != nullptr) d->sablon = t;
     d->dusunmeyi_kapat = d->sablon.find("enable_thinking") != std::string::npos && d->sablon.find("<think>") != std::string::npos;
@@ -195,7 +252,7 @@ JNIEXPORT jbyteArray JNICALL Java_kopek_sohbet_YerelModel_nBilgi(JNIEnv * env, j
 JNIEXPORT jbyteArray JNICALL Java_kopek_sohbet_YerelModel_nIstem(JNIEnv * env, jclass, jlong h, jbyteArray jsistem, jbyteArray jkullanici) {
     Durum * d = reinterpret_cast<Durum *>((intptr_t) h);
     if (d == nullptr) return metin_ver(env, "");
-    return metin_ver(env, istem_kur(d, metin_al(env, jsistem), metin_al(env, jkullanici)));
+    return metin_ver(env, istem_kur(d, metin_al(env, jsistem), metin_al(env, jkullanici)).metin);
 }
 
 // Dönen: üretilen metin (UTF-8). Hata ya da durdurma olursa null; nedeni nSonHata'dadır ("durduruldu" dahil).
@@ -206,7 +263,8 @@ JNIEXPORT jbyteArray JNICALL Java_kopek_sohbet_YerelModel_nUret(JNIEnv * env, jc
     hata_yaz("");
     d->dur.store(false);
 
-    const std::string istem = istem_kur(d, metin_al(env, jsistem), metin_al(env, jkullanici));
+    const Istem kurulan = istem_kur(d, metin_al(env, jsistem), metin_al(env, jkullanici));
+    const std::string & istem = kurulan.metin;
     const int n = -llama_tokenize(d->sozluk, istem.c_str(), (int32_t) istem.size(), nullptr, 0, true, true);
     if (n <= 0) {
         hata_yaz("istem parçalanamadı");
@@ -227,38 +285,42 @@ JNIEXPORT jbyteArray JNICALL Java_kopek_sohbet_YerelModel_nUret(JNIEnv * env, jc
     // Önceki istemle ortak baş bölüm bellekte duruyorsa yeniden işletilmez (kişilik ve bellek metni çoğu kez aynıdır).
     size_t ortak = 0;
     while (ortak < d->bellekte.size() && ortak < t.size() && d->bellekte[ortak] == t[ortak]) ortak++;
-    const size_t degismeyen = ortak;   // bu istemle bir öncekinin ortak başı: bir sonrakinin de büyük olasılıkla başı
     if (ortak == t.size()) ortak--;    // olasılık alabilmek için en az bir parça işletilmeli
     if (ortak < d->bellekte.size()) {
         bool tamam = ortak > 0 && llama_memory_seq_rm(llama_get_memory(d->ctx), 0, (llama_pos) ortak, -1);
-        if (!tamam && ortak > 0) {
-            d->kismi_silinemez = true;  // bu model belleğinin sonunu kısmen silemiyor: kayıtlı duruma dönmeyi dene
-            const size_t n_nokta = d->nokta_parcalar.size();
-            if (noktaya_don(d, t, ortak)) {
-                ortak = n_nokta;
-                tamam = true;
-            }
-        }
         if (!tamam) {
-            bellegi_sil(d);  // baştan işlet
-            ortak = 0;
+            if (ortak > 0) d->kismi_silinemez = true;  // bu model belleğinin sonunu kısmen silemiyor
+            ortak = d->kismi_silinemez ? noktaya_don(d, t) : 0;  // kayıtlı duruma dön; olmuyorsa baştan işlet
+            if (ortak == 0) bellegi_sil(d);
         }
     }
     d->bellekte.resize(ortak);
 
-    // Kısmi silemeyen modelde, değişmeyen başın sonuna gelince durumu kaydet (bir sonraki istem oradan sürsün).
-    size_t kayit_yeri = 0;
-    if (d->kismi_silinemez && degismeyen >= 16 && degismeyen < t.size() && ortak <= degismeyen && d->nokta_parcalar.size() != degismeyen) kayit_yeri = degismeyen;
+    // Kısmi silemeyen modelde iki yerde durum kaydı alınır: sistem metninin sonunda ve istemin sonunda (düşünme bloğundan önce).
+    // Sohbetin sonraki sözü ikincisinden, aynı kişiyle yeni bir sohbet birincisinden sürer.
+    size_t kayit[2] = {0, 0};
+    if (d->kismi_silinemez) {
+        const size_t n_sis = bas_parca_sayisi(d, istem, kurulan.sistem_sonu, t);
+        const size_t n_gov = bas_parca_sayisi(d, istem, kurulan.govde_sonu, t);
+        // Sistem metni kısa olan tek seferlik istemler (sohbet özeti gibi) kayıtları ezmesin: yalnız uzun sistem metinlerinde kaydedilir.
+        if (n_sis >= 64) {
+            if (n_sis >= ortak && !(nokta_uyar(d->nokta[0], t) && d->nokta[0].parcalar.size() == n_sis)) kayit[0] = n_sis;
+            if (n_gov >= ortak && n_gov != n_sis && !(nokta_uyar(d->nokta[1], t) && d->nokta[1].parcalar.size() == n_gov)) kayit[1] = n_gov;
+        }
+    }
 
     const int yigin_boyu = (int) llama_n_batch(d->ctx);
     d->son_islenen = (int) (t.size() - ortak);
-    for (size_t i = ortak; i < t.size();) {
-        if (kayit_yeri != 0 && i == kayit_yeri) {
-            nokta_kaydet(d, t, kayit_yeri);
-            kayit_yeri = 0;
+    for (size_t i = ortak; i <= t.size();) {
+        for (int y = 0; y < 2; y++) {
+            if (kayit[y] != 0 && kayit[y] == i) {
+                nokta_kaydet(d, y, t, i);
+                kayit[y] = 0;
+            }
         }
+        if (i == t.size()) break;
         size_t son = t.size();
-        if (kayit_yeri != 0 && kayit_yeri > i) son = kayit_yeri;  // kayıt yerinde dur
+        for (int y = 0; y < 2; y++) if (kayit[y] > i && kayit[y] < son) son = kayit[y];  // kayıt yerinde dur
         const int adet = (int) std::min((size_t) yigin_boyu, son - i);
         const int r = islet(d, t.data() + i, adet, (llama_pos) i, i + (size_t) adet == t.size());
         if (r != 0) {

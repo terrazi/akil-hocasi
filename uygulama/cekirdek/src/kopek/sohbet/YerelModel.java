@@ -139,10 +139,29 @@ public final class YerelModel implements Model {
 
   /** Modele gidecek istemin tam metni (sınama ve hata ayıklama için). */
   public String istem(String sistem, String kullanici) throws IOException {
+    return istem(sistem, null, kullanici);
+  }
+
+  public String istem(String sistem, java.util.List<String> gecmis, String kullanici) throws IOException {
     synchronized (uretimKilidi) {
       long h = tutamakAl();
-      return m(nIstem(h, b(sistem), b(kullanici)));
+      return m(nIstem(h, b(sistem), b(konusma(gecmis, kullanici))));
     }
+  }
+
+  /** Sözleri yerel katmanın beklediği biçimde dizer (0x1E ile ayrılmış; robotun eski cevapları istenen biçimde "CEVAP:" ile). */
+  static String konusma(java.util.List<String> gecmis, String kullanici) {
+    StringBuilder x = new StringBuilder();
+    if (gecmis != null) {
+      for (int i = 0; i + 1 < gecmis.size(); i += 2) {
+        x.append(tek(gecmis.get(i))).append('\u001e').append("CEVAP: ").append(tek(gecmis.get(i + 1))).append('\u001e');
+      }
+    }
+    return x.append(tek(kullanici)).toString();
+  }
+
+  private static String tek(String s) {
+    return (s == null ? "" : s).replace('\u001e', ' ');
   }
 
   private long tutamakAl() throws IOException {
@@ -154,13 +173,18 @@ public final class YerelModel implements Model {
 
   @Override
   public String uret(String sistem, String kullanici, int enCokSozcuk) throws IOException {
+    return uret(sistem, null, kullanici, enCokSozcuk);
+  }
+
+  @Override
+  public String uret(String sistem, java.util.List<String> gecmis, String kullanici, int enCokSozcuk) throws IOException {
     synchronized (uretimKilidi) {
       long h = tutamakAl();
       // Türkçede bir sözcük ortalama üç dört parçaya bölünür; satır etiketleri için de pay bırakılır.
       int parca = Math.max(8, Math.min(1024, enCokSozcuk * 4 + 24));
       byte[] c;
       try {
-        c = nUret(h, b(sistem), b(kullanici), parca, sicaklik, topP, topK, tekrarCezasi, tohum);
+        c = nUret(h, b(sistem), b(konusma(gecmis, kullanici)), parca, sicaklik, topP, topK, tekrarCezasi, tohum);
       } catch (Throwable e) {
         throw new IOException("model çalışırken hata: " + e);
       }

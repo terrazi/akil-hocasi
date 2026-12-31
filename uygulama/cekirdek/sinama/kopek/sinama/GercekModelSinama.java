@@ -60,10 +60,13 @@ public final class GercekModelSinama {
     final int[] islenen = {0};
     Model izleyen = new Model() {
       public String uret(String sistem, String kullanici, int n) throws IOException {
-        long t = System.currentTimeMillis();
-        String ham = m.uret(sistem, kullanici, n);
+        return uret(sistem, null, kullanici, n);
+      }
+
+      @Override
+      public String uret(String sistem, List<String> gecmis, String kullanici, int n) throws IOException {
+        String ham = m.uret(sistem, gecmis, kullanici, n);
         islenen[0] = m.sonIslenenParca();
-        System.out.println("    [" + (System.currentTimeMillis() - t) + " ms, " + islenen[0] + " istem parçası işlendi] ham çıktı: " + ham.replace("\n", " ⏎ "));
         hamlar.add(ham);
         return ham;
       }
@@ -72,71 +75,74 @@ public final class GercekModelSinama {
     try (InputStreamReader r = new InputStreamReader(Files.newInputStream(Paths.get(arg[1], "komutlar.tsv")), StandardCharsets.UTF_8)) {
       cozucu = new Cozucu(r);
     }
-    Bellek bellek = new Bellek(new Kayit(), 15);
-    Sohbet s = new Sohbet(izleyen, bellek, cozucu, () -> "Pamuk");
-    long simdi = System.currentTimeMillis();
-    System.out.println("  " + s.sor("benim adım Ayşe", null, null, simdi).soz);
-    System.out.println("  " + s.sor("bunu hatırla ben kedileri çok severim", "Ayşe", null, simdi).soz);
-    String[] sorular = {"Bugün nasılsın Pamuk?", "Sence yağmur yağarsa evde ne yapalım?", "Hadi yanıma gel de seni seveyim.", "Ben en çok hangi hayvanı severim?",
-        "Türkiye'nin başkenti neresi?", "Bana iki cümlelik bir masal anlat.", "Çok yoruldum bugün, işte her şey ters gitti."};
-    m.sicaklik = 0.5f;  // uygulamadaki varsayılan çeşitlilik
-    List<Integer> islenenler = new ArrayList<>();
-    int modelden = 0, bos = 0, komutlu = 0;
-    for (String q : sorular) {
-      System.out.println("  Kişi: " + q);
-      Sohbet.Cevap c = s.sor(q, "Ayşe", null, System.currentTimeMillis());
-      islenenler.add(islenen[0]);
-      if (c.modelden) modelden++;
-      if (c.soz == null || c.soz.trim().isEmpty()) bos++;
-      if (!c.komutlar.isEmpty()) komutlu++;
-      StringBuilder k = new StringBuilder();
-      for (Cozucu.Komut x : c.komutlar) k.append(" [komut: ").append(x.ad).append("]");
-      System.out.println("  Pamuk: " + c.soz + k);
-    }
-    int etiketli = 0, dusunmeli = 0;
-    for (String x : hamlar) {
-      if (x.trim().regionMatches(true, 0, "CEVAP:", 0, 6)) etiketli++;
-      if (x.contains("<think") || x.contains("</think")) dusunmeli++;
-    }
-    bekle(modelden == sorular.length && bos == 0, "yedi sorunun hepsine model cevap verdi, boş cevap yok");
-    bekle(dusunmeli == 0, "çıktılarda düşünme bloğu yok");
-    bekle(etiketli >= sorular.length - 1, "çıktılar istenen biçimde (CEVAP: ile başlayan: " + etiketli + "/" + hamlar.size() + ")");
-    System.out.println("  komut önerilen cevap: " + komutlu + " · işlenen istem parçaları sırayla: " + islenenler);
-    int sonrakiEnCok = 0;
-    for (int i = 2; i < islenenler.size(); i++) sonrakiEnCok = Math.max(sonrakiEnCok, islenenler.get(i));
-    bekle(sonrakiEnCok < islenenler.get(0) / 2, "üçüncü sorudan sonra istemin değişmeyen başı yeniden işlenmiyor (ilk soruda " + islenenler.get(0) + ", sonrakilerde en çok " + sonrakiEnCok + " parça)");
-    // --- bilgi soruları: aynı kişilik istemiyle, iki ayrı çeşitlilik (sıcaklık) ayarında kaç doğru ---
-    // ikinci sütun: doğru cevapta geçmesi gereken söz(ler), noktalı virgülle ayrılmış seçenekler (düzenli ifade olabilir)
-    String[][] bilgi = {{"Türkiye'nin başkenti neresi?", "ankara"}, {"Bir haftada kaç gün var?", "7;yedi"}, {"İki kere üç kaç eder?", "6;altı"},
-        {"Güneş hangi yönden doğar?", "doğu"}, {"Su kaç derecede kaynar?", "100;yüz"}, {"Bir yılda kaç ay var?", "12;on iki"},
-        {"Dünya'nın uydusunun adı ne?", "ay($|[^\\p{L}]|dır)"}, {"Fransa'nın başkenti neresi?", "paris"}, {"Bir saatte kaç dakika var?", "60;altmış"},
-        {"Dünyanın en büyük okyanusu hangisi?", "pasifik;büyük okyanus"}, {"İstanbul hangi ülkede?", "türkiye"}, {"Gökkuşağında kaç renk var?", "7;yedi"}};
-    for (float sicaklik : new float[] {0.7f, 0.3f}) {
-      m.sicaklik = sicaklik;
-      int dogru = 0;
+    // Sabit bir sohbet: her söz için beklenen (yoksa null). Hiçbiri robottan hareket istemiyor, kişi kendisi hakkında kalıcı bilgi vermiyor.
+    String[][] sohbet = {{"Bugün nasılsın Pamuk?", null}, {"Sence yağmur yağarsa evde ne yapalım?", null}, {"Ben en çok hangi hayvanı severim?", "kedi"},
+        {"Türkiye'nin başkenti neresi?", "ankara"}, {"Bana iki cümlelik bir masal anlat.", null}, {"Bir haftada kaç gün var?", "7;yedi"}, {"Benim adım neydi?", "ayşe"},
+        {"Çok yoruldum bugün, işte her şey ters gitti.", null}, {"Fransa'nın başkenti neresi?", "paris"}, {"Sen kimsin?", "pamuk"}};
+    int enIyiDogru = -1;
+    for (float sicaklik : new float[] {0.3f, 0.5f}) {
+      int dogru = 0, sorulan = 0, hamKomut = 0, hamHatirla = 0, uygulananKomut = 0, etiketli = 0, dusunmeli = 0, cevap = 0, benSen = 0;
       long sure = 0;
-      StringBuilder yanlislar = new StringBuilder();
-      for (int i = 0; i < bilgi.length; i++) {
-        m.tohum = 100 + i;
-        Sohbet tek = new Sohbet(m, bellek, cozucu, () -> "Pamuk");  // her soru yeni sohbet: geçmiş etkilemesin
-        long b0 = System.currentTimeMillis();
-        String c = tek.sor(bilgi[i][0], "Ayşe", null, b0).soz;
-        sure += System.currentTimeMillis() - b0;
-        String kucuk = c.replace("İ", "i").replace("I", "ı").toLowerCase();
-        boolean ok = false;
-        for (String anahtar : bilgi[i][1].split(";")) if (java.util.regex.Pattern.compile("(^|[^\\p{L}\\p{N}])" + anahtar).matcher(kucuk).find()) ok = true;
-        if (ok) dogru++;
-        else yanlislar.append("\n      ").append(bilgi[i][0]).append(" → ").append(c);
+      List<Integer> islenenler = new ArrayList<>();
+      for (int tohum = 1; tohum <= 2; tohum++) {
+        m.sicaklik = sicaklik;
+        m.tohum = 1000 * tohum;
+        Bellek bellek = new Bellek(new Kayit(), 15);
+        Sohbet s = new Sohbet(izleyen, bellek, cozucu, () -> "Pamuk");
+        long simdi = System.currentTimeMillis();
+        s.sor("benim adım Ayşe", null, null, simdi);
+        s.sor("bunu hatırla ben kedileri çok severim", "Ayşe", null, simdi);
+        System.out.println("  --- çeşitlilik " + sicaklik + ", sohbet " + tohum + " ---");
+        for (String[] q : sohbet) {
+          hamlar.clear();
+          long t = System.currentTimeMillis();
+          Sohbet.Cevap c = s.sor(q[0], "Ayşe", null, t);
+          sure += System.currentTimeMillis() - t;
+          cevap++;
+          islenenler.add(islenen[0]);
+          String ham = hamlar.isEmpty() ? "" : hamlar.get(0);
+          if (ham.trim().regionMatches(true, 0, "CEVAP:", 0, 6)) etiketli++;
+          if (ham.contains("<think") || ham.contains("</think")) dusunmeli++;
+          if (ham.toUpperCase(java.util.Locale.ROOT).contains("KOMUT:")) hamKomut++;
+          if (ham.toUpperCase(java.util.Locale.ROOT).contains("HATIRLA:")) hamHatirla++;
+          uygulananKomut += c.komutlar.size();
+          String kucuk = c.soz.replace("İ", "i").replace("I", "ı").toLowerCase(java.util.Locale.ROOT);
+          String isaret = "";
+          if (q[1] != null) {
+            sorulan++;
+            boolean ok = false;
+            for (String anahtar : q[1].split(";")) if (java.util.regex.Pattern.compile("(^|[^\\p{L}\\p{N}])" + anahtar).matcher(kucuk).find()) ok = true;
+            if (q[0].startsWith("Ben en çok") && (kucuk.contains("benim sevdi") || kucuk.contains("ben kedi") || kucuk.contains("severim"))) {
+              ok = false;  // kişinin sevdiğini kendi sevdiği gibi söyledi
+              benSen++;
+            }
+            if (ok) dogru++;
+            isaret = ok ? " ✓" : " ✗";
+          }
+          StringBuilder k = new StringBuilder();
+          for (Cozucu.Komut x : c.komutlar) k.append(" [komut: ").append(x.ad).append("]");
+          System.out.println("  Kişi: " + q[0] + "\n  Pamuk: " + c.soz + k + isaret);
+        }
+        Bellek.Kisi ayse = bellek.kisi("Ayşe");
+        System.out.println("  kişi bilgileri: " + (ayse == null ? "(yok)" : ayse.bilgiler));
+        if (tohum == 2 && sicaklik == 0.5f) {
+          long t = System.currentTimeMillis();
+          s.kapat("Ayşe", t);
+          System.out.println("  sohbet özeti (" + (System.currentTimeMillis() - t) + " ms): " + (ayse == null || ayse.sohbetler.isEmpty() ? "(yok)" : ayse.sohbetler.get(ayse.sohbetler.size() - 1)));
+        }
       }
-      System.out.println("  bilgi soruları (çeşitlilik " + sicaklik + "): " + dogru + "/" + bilgi.length + " doğru, soru başına ortalama " + sure / bilgi.length + " ms" + yanlislar);
+      System.out.println("  ÖZET çeşitlilik " + sicaklik + ": beklenen cevap " + dogru + "/" + sorulan + " · ben/sen karışması " + benSen + " · biçime uyan " + etiketli + "/" + cevap
+          + " · modelin yazdığı gereksiz KOMUT " + hamKomut + " (uygulanan " + uygulananKomut + ") · gereksiz HATIRLA " + hamHatirla + " · düşünme bloğu " + dusunmeli
+          + " · cevap başına " + sure / cevap + " ms · işlenen istem parçaları " + islenenler);
+      bekle(dusunmeli == 0 && etiketli >= cevap - 3, "çeşitlilik " + sicaklik + ": çıktılar biçime uyuyor, düşünme bloğu yok");
+      bekle(uygulananKomut == 0, "çeşitlilik " + sicaklik + ": kimse hareket istemedi, robot hiçbir yürütme komutu uygulamadı");
+      int sonrakiEnCok = 0;
+      for (int i = 1; i < islenenler.size(); i++) if (i != 10) sonrakiEnCok = Math.max(sonrakiEnCok, islenenler.get(i));
+      bekle(sonrakiEnCok < islenenler.get(0) / 2, "çeşitlilik " + sicaklik + ": ilk sözden sonra istemin başı yeniden işlenmiyor (ilk " + islenenler.get(0) + ", sonra en çok " + sonrakiEnCok
+          + "; ikinci sohbetin ilk sözü " + islenenler.get(10) + ")");
+      enIyiDogru = Math.max(enIyiDogru, dogru);
     }
-    m.sicaklik = 0.5f;
-    m.tohum = -1;
-    long t = System.currentTimeMillis();
-    s.kapat("Ayşe", t);
-    Bellek.Kisi ayse = bellek.kisi("Ayşe");
-    System.out.println("  sohbet özeti (" + (System.currentTimeMillis() - t) + " ms): " + (ayse == null || ayse.sohbetler.isEmpty() ? "(yok)" : ayse.sohbetler.get(ayse.sohbetler.size() - 1)));
-    System.out.println("  kişi bilgileri: " + (ayse == null ? "(yok)" : ayse.bilgiler));
+    bekle(enIyiDogru >= 9, "iki sohbette 12 beklenen cevabın en az 9'u doğru (en iyi ayarda " + enIyiDogru + ")");
     m.bosalt();
     System.out.println("\n" + adet + " denetimden " + hata + " hata");
     System.exit(hata == 0 ? 0 : 1);

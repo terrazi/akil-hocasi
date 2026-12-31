@@ -61,7 +61,7 @@ public final class Sohbet {
   private final Bellek bellek;
   private final Cozucu cozucu;
   private final AdSaglayici ad;
-  private final List<String> gecmis = new ArrayList<>();  // "Kişi: …" ve "Sen: …" satırları
+  private final List<String> gecmis = new ArrayList<>();  // sırayla kişinin sözü, robotun cevabı, kişinin sözü, …
 
   /** model null olabilir: o zaman yalnızca bellek istekleri karşılanır. */
   public Sohbet(Model model, Bellek bellek, Cozucu cozucu, AdSaglayici ad) {
@@ -149,18 +149,15 @@ public final class Sohbet {
     Runnable haber = dusunmeBasladi;
     if (haber != null) haber.run();
     String sistem = sistemIstemi(k == null ? null : k.ad, mekan);
-    StringBuilder konusma = new StringBuilder();
-    for (String g : gecmis) konusma.append(g).append('\n');
-    konusma.append("Kişi: ").append(cumle.trim());
     String ham;
     try {
-      ham = model.uret(sistem, konusma.toString(), enCokSozcuk);
+      ham = model.uret(sistem, new ArrayList<>(gecmis), cumle.trim(), enCokSozcuk);
     } catch (IOException | RuntimeException e) {
       return soz("Şu an düşünemiyorum; biraz sonra yeniden sorar mısın?");
     }
     Cevap c = ayikla(ham, k == null ? null : k.ad, cumle);
-    gecmis.add("Kişi: " + kisalt(cumle.trim(), 200));
-    gecmis.add("Sen: " + kisalt(c.soz, 200));
+    gecmis.add(kisalt(cumle.trim(), 200));
+    gecmis.add(kisalt(c.soz, 200));
     // Sınır aşılınca eski yarısı birden atılır: arada geçmiş yalnız sona eklenerek büyür, böylece model istemin
     // değişmeyen başını her cevapta yeniden işlemek zorunda kalmaz (cevap gecikmesini bu belirler).
     if (gecmis.size() > GECMIS_SINIRI * 2) gecmis.subList(0, GECMIS_SINIRI).clear();
@@ -276,7 +273,8 @@ public final class Sohbet {
 
   /** Sohbet bitti (kişi değişti ya da uzun süre susuldu): özeti kişinin belleğine yazar ve geçmişi temizler. */
   public synchronized void kapat(String kisi, long simdiMs) {
-    List<String> konusma = new ArrayList<>(gecmis);
+    List<String> konusma = new ArrayList<>();
+    for (int i = 0; i < gecmis.size(); i++) konusma.add((i % 2 == 0 ? "Kişi: " : "Sen: ") + gecmis.get(i));
     gecmis.clear();
     Bellek.Kisi k = bellek.kisi(kisi);
     if (k == null || konusma.isEmpty()) return;

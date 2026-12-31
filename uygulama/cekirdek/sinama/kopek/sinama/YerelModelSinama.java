@@ -40,18 +40,21 @@ public final class YerelModelSinama {
     String[] sistemler = {
         "Sen Pamuk adında sevimli bir yavru köpek robotsun. Bu ailenin bir ferdisin. Kısa ve neşeli cevap ver.\nKonuştuğun kişi: Ayşe.\n- Ayşe: kedileri sever\n",
         "Sen Pamuk adında sevimli bir yavru köpek robotsun. Bu ailenin bir ferdisin. Kısa ve neşeli cevap ver.\nKonuştuğun kişi: Ahmet.\n- Ahmet: futbol oynar\n",
-        "Aşağıdaki konuşmayı tek kısa cümleyle özetle."};
+        "Konuşmayı kısaca özetle."};  // kısa sistem metni (küçük modelin harf harf parçalamasıyla 64 parçanın altında): kayıtları ezmemeli
     String[] sozler = {"merhaba", "bugün nasılsın", "gel buraya", "sen kimsin", "hava çok güzel", "ben geldim", "iyi geceler", "ne yapıyorsun"};
-    java.util.List<String[]> istemler = new java.util.ArrayList<>();
+    java.util.List<Object[]> istemler = new java.util.ArrayList<>();  // {sistem, geçmiş, yeni söz}
     Random r = new Random(9);
-    for (int s = 0; s < 2; s++) {  // iki kişiyle büyüyen sohbetler
-      StringBuilder gecmis = new StringBuilder();
+    for (int s = 0; s < 2; s++) {  // iki kişiyle büyüyen sohbetler: her söz kendi sırasında
+      java.util.List<String> gecmis = new java.util.ArrayList<>();
       for (int i = 0; i < 6; i++) {
-        gecmis.append(i > 0 ? "\nSen: hav " + i + "\n" : "").append("Kişi: ").append(sozler[r.nextInt(sozler.length)]);
-        istemler.add(new String[] {sistemler[s], gecmis.toString()});
+        String soz = sozler[r.nextInt(sozler.length)];
+        istemler.add(new Object[] {sistemler[s], new java.util.ArrayList<>(gecmis), soz});
+        gecmis.add(soz);
+        gecmis.add("hav " + i);
       }
+      istemler.add(new Object[] {sistemler[s], new java.util.ArrayList<String>(), "yeni bir sohbet " + s});  // aynı kişiyle baştan
     }
-    istemler.add(new String[] {sistemler[2], "Kişi: merhaba\nSen: hav"});
+    istemler.add(new Object[] {sistemler[2], new java.util.ArrayList<String>(), "Kişi: merhaba\nSen: hav"});  // sohbet özeti isteği
     java.util.Map<Integer, String> beklenen = new java.util.HashMap<>();
     java.util.Map<Integer, Integer> tamBoy = new java.util.HashMap<>();
     YerelModel m = new YerelModel();
@@ -59,7 +62,7 @@ public final class YerelModelSinama {
       if (m.yukle(yol, 2048, 2) != null) throw new IOException("yüklenemedi");
       m.sicaklik = 0;
       m.tekrarCezasi = 1.0f;
-      beklenen.put(i, m.uret(istemler.get(i)[0], istemler.get(i)[1], 6));
+      beklenen.put(i, sor(m, istemler.get(i)));
       tamBoy.put(i, m.sonIslenenParca());
     }
     m.yukle(yol, 2048, 2);
@@ -69,15 +72,25 @@ public final class YerelModelSinama {
     for (int t = 0; t < tur; t++) {
       // çoğunlukla sırayla ilerler (gerçek sohbet gibi), arada başka sohbete ya da özete atlar
       int i = t < istemler.size() ? t : r.nextInt(3) == 0 ? r.nextInt(istemler.size()) : Math.min(istemler.size() - 1, (t * 7 + r.nextInt(2)) % istemler.size());
-      String c = m.uret(istemler.get(i)[0], istemler.get(i)[1], 6);
+      String c = sor(m, istemler.get(i));
       if (!c.equals(beklenen.get(i))) {
         uyusmayan++;
         if (uyusmayan <= 3) System.out.println("    uyuşmadı (tur " + t + ", istem " + i + "): [" + c + "] beklenen [" + beklenen.get(i) + "]");
       }
       if (m.sonIslenenParca() < tamBoy.get(i)) kisalan++;
     }
+    // özetten sonra aynı kişiyle yeni sohbet: sistem metni yeniden işletilmemeli (sistem sonundaki kayıt özet isteğiyle ezilmemeli)
+    sor(m, istemler.get(3));
+    sor(m, istemler.get(istemler.size() - 1));
+    sor(m, istemler.get(6));
+    int ozettenSonra = m.sonIslenenParca() < tamBoy.get(6) / 2 ? 1 : 0;
     m.bosalt();
-    return new int[] {uyusmayan, kisalan, new java.util.HashSet<>(beklenen.values()).size()};
+    return new int[] {uyusmayan, kisalan, new java.util.HashSet<>(beklenen.values()).size(), ozettenSonra};
+  }
+
+  @SuppressWarnings("unchecked")
+  static String sor(YerelModel m, Object[] istem) throws IOException {
+    return m.uret((String) istem[0], (java.util.List<String>) istem[1], (String) istem[2], 6);
   }
 
   public static void main(String[] arg) throws Exception {
@@ -106,6 +119,9 @@ public final class YerelModelSinama {
     String beklenen = "<|im_start|>system\nSen bir köpeksin.<|im_end|>\n<|im_start|>user\nMerhaba, nasılsın? 🐶 ğüşiöç<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n";
     bekle(istem.equals(beklenen), "istem modelin şablonuna göre kuruldu, düşünme bloğu boş, Türkçe harfler ve simge bozulmadı");
     if (!istem.equals(beklenen)) System.out.println("    kurulan: [" + istem.replace("\n", "\\n") + "]");
+    String sirali = m.istem("S", java.util.Arrays.asList("merhaba", "Hav!"), "nasılsın");
+    bekle(sirali.equals("<|im_start|>system\nS<|im_end|>\n<|im_start|>user\nmerhaba<|im_end|>\n<|im_start|>assistant\nCEVAP: Hav!<|im_end|>\n<|im_start|>user\nnasılsın<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"),
+        "geçmişteki her söz kendi sırasında (kişi / robot / kişi) kuruluyor");
     bekle(m.istem("", "x").equals("<|im_start|>user\nx<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"), "sistem metni boşsa sistem bölümü yazılmaz");
 
     // --- üretim: aynı girdi aynı çıktı; bellekteki ortak baş bölüm yeniden kullanılınca sonuç değişmemeli ---
@@ -234,6 +250,7 @@ public final class YerelModelSinama {
       int[] dz2 = sohbetDizisi(arg[1], 120);
       bekle(dz2[0] == 0 && dz2[2] > 5, "yinelemeli model: 120 istekli sohbet dizisinde bütün cevaplar baştan işletilmiş gibi (durum kaydına dönüş doğru; " + dz2[2] + " ayrı cevap)");
       bekle(dz2[1] > 40, "yinelemeli modelde de istemin değişmeyen başı yeniden işletilmiyor (" + dz2[1] + " istekte)");
+      bekle(dz2[3] == 1, "yinelemeli modelde sohbet özetinden sonra aynı kişiyle yeni sohbette sistem metni yeniden işletilmiyor");
     } else {
       System.out.println("  (yinelemeli küçük model verilmedi: o denetimler atlandı)");
     }
