@@ -104,6 +104,33 @@ public final class GercekModelSinama {
     int sonrakiEnCok = 0;
     for (int i = 2; i < islenenler.size(); i++) sonrakiEnCok = Math.max(sonrakiEnCok, islenenler.get(i));
     bekle(sonrakiEnCok < islenenler.get(0) / 2, "üçüncü sorudan sonra istemin değişmeyen başı yeniden işlenmiyor (ilk soruda " + islenenler.get(0) + ", sonrakilerde en çok " + sonrakiEnCok + " parça)");
+    // --- bilgi soruları: aynı kişilik istemiyle, iki ayrı çeşitlilik (sıcaklık) ayarında kaç doğru ---
+    // ikinci sütun: doğru cevapta geçmesi gereken söz(ler), noktalı virgülle ayrılmış seçenekler (düzenli ifade olabilir)
+    String[][] bilgi = {{"Türkiye'nin başkenti neresi?", "ankara"}, {"Bir haftada kaç gün var?", "7;yedi"}, {"İki kere üç kaç eder?", "6;altı"},
+        {"Güneş hangi yönden doğar?", "doğu"}, {"Su kaç derecede kaynar?", "100;yüz"}, {"Bir yılda kaç ay var?", "12;on iki"},
+        {"Dünya'nın uydusunun adı ne?", "ay($|[^\\p{L}]|dır)"}, {"Fransa'nın başkenti neresi?", "paris"}, {"Bir saatte kaç dakika var?", "60;altmış"},
+        {"Dünyanın en büyük okyanusu hangisi?", "pasifik;büyük okyanus"}, {"İstanbul hangi ülkede?", "türkiye"}, {"Gökkuşağında kaç renk var?", "7;yedi"}};
+    for (float sicaklik : new float[] {0.7f, 0.3f}) {
+      m.sicaklik = sicaklik;
+      int dogru = 0;
+      long sure = 0;
+      StringBuilder yanlislar = new StringBuilder();
+      for (int i = 0; i < bilgi.length; i++) {
+        m.tohum = 100 + i;
+        Sohbet tek = new Sohbet(m, bellek, cozucu, () -> "Pamuk");  // her soru yeni sohbet: geçmiş etkilemesin
+        long b0 = System.currentTimeMillis();
+        String c = tek.sor(bilgi[i][0], "Ayşe", null, b0).soz;
+        sure += System.currentTimeMillis() - b0;
+        String kucuk = c.replace("İ", "i").replace("I", "ı").toLowerCase();
+        boolean ok = false;
+        for (String anahtar : bilgi[i][1].split(";")) if (java.util.regex.Pattern.compile("(^|[^\\p{L}\\p{N}])" + anahtar).matcher(kucuk).find()) ok = true;
+        if (ok) dogru++;
+        else yanlislar.append("\n      ").append(bilgi[i][0]).append(" → ").append(c);
+      }
+      System.out.println("  bilgi soruları (çeşitlilik " + sicaklik + "): " + dogru + "/" + bilgi.length + " doğru, soru başına ortalama " + sure / bilgi.length + " ms" + yanlislar);
+    }
+    m.sicaklik = 0.7f;
+    m.tohum = -1;
     long t = System.currentTimeMillis();
     s.kapat("Ayşe", t);
     Bellek.Kisi ayse = bellek.kisi("Ayşe");

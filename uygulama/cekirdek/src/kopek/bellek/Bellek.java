@@ -159,7 +159,7 @@ public final class Bellek {
     Kisi k = kisi(kisiAdi);
     if (k != null) {
       b.append("Konuştuğun kişi: ").append(k.ad).append(".\n");
-      for (int i = k.bilgiler.size() - 1, n = 0; i >= 0 && n < 8; i--, n++) b.append("- ").append(k.ad).append(": ").append(k.bilgiler.get(i)).append('\n');
+      for (int i = k.bilgiler.size() - 1, n = 0; i >= 0 && n < 8; i--, n++) b.append("- ").append(k.ad).append(" kendisi için şunu söyledi: \"").append(k.bilgiler.get(i)).append("\"\n");
       for (int i = k.sohbetler.size() - 1, n = 0; i >= 0 && n < 3; i--, n++) b.append("- Önceki sohbet (").append(k.sohbetler.get(i)).append(")\n");
     } else {
       b.append("Konuştuğun kişiyi sesinden tanıyamadın.\n");

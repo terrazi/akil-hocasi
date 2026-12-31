@@ -178,9 +178,10 @@ public final class Sohbet {
   String sistemIstemi(String kisi, String mekan) {
     String adi = ad == null ? "" : ad.robotAdi();
     return "Sen " + (adi.isEmpty() ? "sevimli bir yavru köpek robotsun" : adi + " adında sevimli bir yavru köpek robotsun")
-        + ". Bu ailenin bir ferdisin; onları seversin. Türkçe konuş. Kısa, sıcak ve neşeli cevap ver; en çok iki cümle. Bilmediğin şeyi uydurma.\n"
+        + ". Bu ailenin bir ferdisin; onları seversin. Türkçe konuş. Kısa, sıcak ve neşeli cevap ver; en çok iki cümle.\n"
+        + "Bir şey sorulduysa önce doğru ve doğrudan cevabını ver. Bilmediğin şeyi uydurma. Her cevapta selam verme, aynı sözleri tekrarlama.\n"
         + bellek.ozet(kisi, mekan, 1500) + "Cevabını şu satırlarla yaz:\n" + "CEVAP: söyleyeceğin söz\n"
-        + "KOMUT: yalnızca bir hareket gerekiyorsa şu listeden biri: " + KOMUT_LISTESI + "\n"
+        + "KOMUT: yalnızca kişi senden bir hareket istediyse şu listeden biri (istemediyse bu satırı yazma): " + KOMUT_LISTESI + "\n"
         + "HATIRLA: yalnızca kişi kendisi hakkında kalıcı bir bilgi verdiyse, o bilgi (kısa)\n";
   }
 
