@@ -23,6 +23,10 @@ EK_KOMUTLAR = [
   ["nöbete geç", "bekçilik yap", "evi kolla", "etrafı kolla", "gözcülük yap", "nöbetçi ol", "evi bekle", "gözün açık olsun", "nöbet modu", "bekçi modu"]),
  ("Güvenlik ve akış", "Nöbeti bırak", "NX",
   ["nöbetten çık", "bekçiliği bırak", "nöbet bitti", "nöbeti bitir", "gözcülüğü bırak", "nöbet modundan çık", "bekçi modunu kapat", "nöbet tamam", "kollamayı bırak", "nöbeti kes"]),
+ ("Kamera ve ışık", "Lambaları kapat", "LK",
+  ["lambaları söndür", "lambalarını kapat", "lambalarını söndür", "durum lambalarını kapat", "renkli lambaları kapat", "lambalar sönsün", "lambaları karart", "lambalar kapansın", "lambaları yakma", "lambaların yanmasın"]),
+ ("Kamera ve ışık", "Lambaları aç", "LA",
+  ["lambaları yak", "lambalarını aç", "lambalarını yak", "durum lambalarını aç", "renkli lambaları aç", "lambalar yansın", "lambaları geri aç", "lambalar açılsın", "lambaları yeniden yak", "lambaların yansın"]),
  ("Durum soruları", "Adın ne", "QN",
   ["ismin ne", "adın neydi", "ismin neydi", "sana ne diyorlar", "senin adın ne", "senin ismin ne", "adını söyle", "ismini söyle", "kendini tanıt", "kimsin sen"]),
 ]

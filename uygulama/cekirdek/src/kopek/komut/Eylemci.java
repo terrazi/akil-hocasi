@@ -447,6 +447,12 @@ public final class Eylemci implements Closeable {
       case "Işığı kapat":
         goz().flas(0, 0);
         break;
+      case "Lambaları kapat":  // durum lambaları (kırmızı, sarı, yeşil); ayar kartta kalıcıdır
+        govde.ayarYaz("isik.acik", 0, true);
+        break;
+      case "Lambaları aç":
+        govde.ayarYaz("isik.acik", 1, true);
+        break;
       // ---- gösteriler
       case "Selam ver":
         hareket("selam", n);

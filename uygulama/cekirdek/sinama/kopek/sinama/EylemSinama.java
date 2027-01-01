@@ -22,6 +22,12 @@ import kopek.komut.Ogrenme;
 
 /** Uçtan uca: Türkçe cümle → komut çözücü → eylem katmanı → benzetimdeki robotun gerçekten yaptığı. */
 public final class EylemSinama {
+  /** Karttaki "Lambalar açık" ayarının değeri; bulunamazsa -1. */
+  static int lambaAyari(kopek.ag.Govde g) throws java.io.IOException {
+    for (kopek.ag.Kart.Ayar x : g.ayarlar()) if (x.anahtar.equals("isik.acik")) return Integer.parseInt(String.valueOf(x.deger).trim());
+    return -1;
+  }
+
   static int adet, hata;
   static final int G = 38080, Z = 38081, A = 38082;
   static Process benzetim;
@@ -287,6 +293,12 @@ public final class EylemSinama {
       e.isle("sesi kıs");
       bitsin(e, 2000);
       bekle(Json.tam(govde.durum(), "ses.duzey", 0) == 65, "ses 80'den 65'e indi");
+      e.isle("lambaları söndür");
+      bitsin(e, 2000);
+      bekle(lambaAyari(govde) == 0, "lambaları söndür: karttaki lamba ayarı kapandı");
+      e.isle("hey dostum lambaların yansın artık");
+      bitsin(e, 2000);
+      bekle(lambaAyari(govde) == 1, "cümle içinden lambaları aç: lamba ayarı yeniden açıldı");
       e.isle("sesli mod");
       bitsin(e, 2000);
       bekle(tel.sesli == 1, "sesli mod telefona bildirildi");
