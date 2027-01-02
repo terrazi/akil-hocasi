@@ -690,7 +690,7 @@ def hukum_yok_mu(o: dict) -> bool:
     return bool(v) and (v.get("dogrudan_cevap") is False or v.get("guven") == "hukum_yok")
 
 
-def hukum_yok_siniri(ornekler: list[dict], pay: float = 0.10, tohum: int = 3407) -> tuple[list[dict], dict]:
+def hukum_yok_siniri(ornekler: list[dict], pay: float = 0.05, tohum: int = 3407) -> tuple[list[dict], dict]:
     """'Doğrudan hüküm yok' örneklerini her görevde en çok `pay` oranına indirir: (örnekler, {görev: (önce, sonra, toplam)}).
     2 Ocak 2027 sınavı: eğitilen model 31 soruda 'hüküm yok' dedi, 18'inde doğru madde önündeydi (temel model: 0);
     muhakeme ilkesi bu yüzden düştü. Veride bu örnekler yalnız beklenen madde aramada bulunamayınca üretiliyor,

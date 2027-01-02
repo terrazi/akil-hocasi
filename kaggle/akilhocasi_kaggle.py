@@ -1655,7 +1655,7 @@ def main() -> None:
     e.add_argument("--dort-bit", choices=["oto", "evet", "hayir"], default="oto",
                    help="taban model eğitimde 4 bit (QLoRA); oto: 20 GB'tan küçük kartta")
     e.add_argument("--sinav", type=int, default=150, help="sınavda kullanılacak en çok soru")
-    e.add_argument("--hukum-yok-payi", type=float, default=0.10, help="sentez/düzeltmede 'hüküm yok' örneklerinin en çok payı")
+    e.add_argument("--hukum-yok-payi", type=float, default=0.05, help="sentez/düzeltmede 'hüküm yok' örneklerinin en çok payı")
     e.add_argument("--isinma", default="", help="önceki modelin uyarlayıcısından sür (ör. akilhocasi-4b-20261212; "
                                                 "paylaşılmış model veri setinde lora__* dosyaları olmalı)")
     e.add_argument("--surum", default="")
