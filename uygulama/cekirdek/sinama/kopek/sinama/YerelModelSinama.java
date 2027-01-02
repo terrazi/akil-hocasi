@@ -77,9 +77,8 @@ public final class YerelModelSinama {
     System.out.println("  kırmızı daire: [" + c1 + "] · mavi daire: [" + c3 + "] · görüntü " + parca + " parça · " + sure + " ms");
     bekle(!c1.startsWith("!") && !c1.isEmpty() && parca > 0, "görüntülü soruya cevap geldi");
     bekle(c1.equals(c2), "aynı görüntü ve soru: aynı cevap");
-    bekle(!c3.startsWith("!"), "başka görüntüye de cevap geldi");
-    System.out.println("  başka görüntüye başka cevap: " + (!c1.equals(c3) ? "evet" : "HAYIR (küçük model; bilgi için — asıl denetim gerçek modelle yapılır)"));
-    System.out.println("  renkler " + (c1.toLowerCase(java.util.Locale.ROOT).contains("red") && c3.toLowerCase(java.util.Locale.ROOT).contains("blue") ? "doğru" : "YANLIŞ (küçük model; bilgi için)"));
+    bekle(!c3.startsWith("!") && !c1.equals(c3), "başka görüntü: başka cevap (görüntü modele gerçekten ulaşıyor)");
+    bekle(c1.toLowerCase(java.util.Locale.ROOT).contains("red") && c3.toLowerCase(java.util.Locale.ROOT).contains("blue"), "küçük model dairelerin rengini doğru söylüyor (kırmızı, mavi)");
     bekle(!akan.isEmpty() && akan.get(akan.size() - 1).equals(c1), "görüntülü cevap da akışla geliyor (" + akan.size() + " kez)");
     bekle(dene(v, sistem, metinSoru, 12).equals(once), "görüntülü sorulardan sonra metin sorusu eskisiyle aynı cevabı veriyor (bellekler karışmıyor)");
     if (goruntuYolu != null && new java.io.File(goruntuYolu).length() > 1000) {
@@ -87,7 +86,7 @@ public final class YerelModelSinama {
       t0 = System.currentTimeMillis();
       String c4 = gor(v, sistem, "What is the name of the newspaper?", foto, 16, null);
       System.out.println("  gazete fotoğrafı: [" + kisa(c4) + "] · görüntü " + v.sonGorselParca() + " parça · " + (System.currentTimeMillis() - t0) + " ms");
-      bekle(!c4.startsWith("!") && !c4.isEmpty(), "gerçek fotoğraf (JPEG dosyası) da işleniyor");
+      bekle(c4.toLowerCase(java.util.Locale.ROOT).contains("times"), "gerçek fotoğraftaki (JPEG dosyası) gazete adını okuyor");
     }
     String bozuk = gor(v, sistem, renkSoru, new byte[300], 8, null);
     bekle(bozuk.startsWith("!") && bozuk.contains("çözülemedi"), "bozuk görüntü: çökmeden hata (" + kisa(bozuk) + ")");
@@ -100,7 +99,7 @@ public final class YerelModelSinama {
     }
     bekle(bos.contains("görüntü yok"), "boş görüntü: hata");
     String kesilen = gor(v, sistem, "Describe this image in great detail.", kirmizi, 200, t -> v.durdur());
-    System.out.println("  görüntülü üretimi dinleyiciden durdurma: [" + kisa(kesilen) + "]" + (kesilen.equals("!durduruldu") ? "" : " (model hemen bitirdiyse durdurulacak şey kalmaz)"));
+    bekle(kesilen.equals("!durduruldu"), "görüntülü üretim de durdurulabiliyor (" + kisa(kesilen) + ")");
     bekle(gor(v, sistem, renkSoru, kirmizi, 8, null).equals(c1), "durdurmadan sonra görme çalışmayı sürdürüyor");
     String isaretli = gor(v, sistem, "<__media__> " + renkSoru + " <__media__>", kirmizi, 8, null);
     bekle(!isaretli.startsWith("!"), "sözün içinde görüntü işareti geçse de istek bozulmuyor");
