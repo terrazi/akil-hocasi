@@ -84,7 +84,7 @@ public final class Sohbet {
         if (v == null || v.isEmpty()) continue;
         String soz = v.replace("\"", "").trim();
         boolean kesin = i + 1 < satirlar.length || soz.length() > SOZ_SINIRI;  // satır bitti ya da söz zaten sınırdan kesilecek
-        List<String> c = Cumleler.bol(kirp(soz));
+        List<String> c = Cumleler.bol(kirp(soz), false);  // kısa kuyruk birleştirilmez: yeni cümle başlar başlamaz önceki verilir
         for (int n = kesin ? c.size() : c.size() - 1; verilen.size() < n; ) {
           String cumle = c.get(verilen.size());
           verilen.add(cumle);

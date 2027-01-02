@@ -354,7 +354,7 @@ public final class BellekSinama {
     bekle(a6.kalan.equals(a6.soz), "dinleyici verilmezse kalan sözün tamamıdır");
     sa.akisParca = 3;
     sa.cevap = "CEVAP: İlk cümle sağ salim çıktı. İkincisi yarıda kalacak çünkü üretim kesiliyor.";
-    sa.akistaHata = 60;
+    sa.akistaHata = 39;  // ikinci cümlenin ilk harflerinden sonra kesilir: birincisi o ana kadar verilmiş olmalı
     Sohbet.Cevap a7 = ak.sor("yarıda kesilen cevap ne olur", null, null, simdi, dinle);
     bekle(duyulan.equals(java.util.Arrays.asList("İlk cümle sağ salim çıktı.")) && a7.soz.isEmpty() && a7.kalan.isEmpty(), "başı söylenmiş cevap yarıda kesilirse üstüne özür eklenmez");
     duyulan.clear();

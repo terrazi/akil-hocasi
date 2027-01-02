@@ -9,6 +9,14 @@ public final class Cumleler {
 
   /** Cümle sonu: nokta, ünlem, soru işareti ya da üç nokta ve ardından boşluk. Çok kısa parçalar sonrakiyle birleşir. */
   public static List<String> bol(String metin) {
+    return bol(metin, true);
+  }
+
+  /**
+   * kuyruguBirlestir false ise sondaki kısa parça öncekine eklenmez: metin hâlâ yazılırken (akış) sonuncusu dışındaki
+   * cümleler böylece bir daha değişmez, yeni cümle başlar başlamaz öncekisi seslendirilebilir.
+   */
+  public static List<String> bol(String metin, boolean kuyruguBirlestir) {
     List<String> c = new ArrayList<>();
     String m = metin == null ? "" : metin.replace('\n', ' ').trim();
     StringBuilder b = new StringBuilder();
@@ -24,7 +32,7 @@ public final class Cumleler {
     }
     String kalan = b.toString().trim();
     if (!kalan.isEmpty()) {
-      if (kalan.length() < 12 && !c.isEmpty()) c.set(c.size() - 1, c.get(c.size() - 1) + " " + kalan);  // kısa kuyruk öncekine eklenir
+      if (kuyruguBirlestir && kalan.length() < 12 && !c.isEmpty()) c.set(c.size() - 1, c.get(c.size() - 1) + " " + kalan);  // kısa kuyruk öncekine eklenir
       else c.add(kalan);
     }
     return c;
