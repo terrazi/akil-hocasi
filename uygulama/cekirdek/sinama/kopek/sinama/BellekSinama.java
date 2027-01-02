@@ -67,6 +67,28 @@ public final class BellekSinama {
       return hazir;
     }
 
+    /** Görme benzetimi: gorselCevap null değilse model "görür" ve görüntülü soruya bunu yazar. */
+    String gorselCevap = null, sonGorselSoru = "", sonGorselSistem = "";
+    byte[] sonGoruntu = null;
+    int gorselCagri = 0;
+
+    @Override
+    public boolean gorur() {
+      return gorselCevap != null;
+    }
+
+    @Override
+    public String uretGorsel(String sistem, String soru, byte[] goruntu, int n, Akis akis) throws IOException {
+      if (gorselCevap == null) throw new IOException("bu model göremiyor");
+      gorselCagri++;
+      sonGorselSistem = sistem;
+      sonGorselSoru = soru;
+      sonGoruntu = goruntu;
+      sonEnCok = n;
+      if (hataVer) throw new IOException("model yok");
+      return gorselCevap;
+    }
+
     @Override
     public String uret(String sistem, List<String> gecmis, String kullanici, int n, Akis akis) throws IOException {
       cagri++;

@@ -23,6 +23,96 @@ public final class YerelModelSinama {
     }
   }
 
+  static String kisa(String x) {
+    String y = String.valueOf(x).replace('\n', ' ');
+    return y.length() > 70 ? y.substring(0, 70) + "…" : y;
+  }
+
+  /** Görüntülü soru; hata olursa "!" ile başlayan neden döner. */
+  static String gor(YerelModel m, String sistem, String soru, byte[] goruntu, int sozcuk, kopek.sohbet.Model.Akis akis) {
+    try {
+      return m.uretGorsel(sistem, soru, goruntu, sozcuk, akis);
+    } catch (IOException e) {
+      return "!" + e.getMessage();
+    }
+  }
+
+  /** Düz renkli zemin üstünde ortada dolu daire: görüntünün modele gerçekten ulaştığını görmek için (JPEG baytları). */
+  public static byte[] daireResmi(int genislik, int yukseklik, int zemin, int daire) throws IOException {
+    java.awt.image.BufferedImage r = new java.awt.image.BufferedImage(genislik, yukseklik, java.awt.image.BufferedImage.TYPE_INT_RGB);
+    double cx = genislik / 2.0, cy = yukseklik / 2.0, yari = Math.min(genislik, yukseklik) * 0.33;
+    for (int y = 0; y < yukseklik; y++) {
+      for (int x = 0; x < genislik; x++) r.setRGB(x, y, Math.hypot(x - cx, y - cy) <= yari ? daire : zemin);
+    }
+    java.io.ByteArrayOutputStream b = new java.io.ByteArrayOutputStream();
+    if (!javax.imageio.ImageIO.write(r, "jpg", b)) throw new IOException("JPEG yazılamadı");
+    return b.toByteArray();
+  }
+
+  /** Görebilen küçük gerçek bir modelle görme yolunun uçtan uca denetimi (model ve görsel dosyası verilirse). */
+  static void gormeSina(String modelYolu, String gorselYolu, String goruntuYolu) throws Exception {
+    final YerelModel v = new YerelModel();
+    int cekirdek = Math.max(1, Math.min(4, Runtime.getRuntime().availableProcessors()));
+    String h = v.yukle(modelYolu, 4096, cekirdek);
+    bekle(h == null, "görebilen küçük model yüklendi: " + v.bilgi() + (h == null ? "" : " — " + h));
+    if (h != null) return;
+    v.sicaklik = 0;
+    final String sistem = "You are a helpful assistant.", metinSoru = "Say hello in one short sentence.", renkSoru = "What color is the circle? Answer with one word.";
+    String once = dene(v, sistem, metinSoru, 12);
+    long t0 = System.currentTimeMillis();
+    h = v.gorselYukle(gorselYolu, cekirdek, 0);
+    bekle(h == null && v.gorur(), "görsel bölüm yüklendi (" + (System.currentTimeMillis() - t0) + " ms)" + (h == null ? "" : " — " + h));
+    if (h != null) {
+      v.bosalt();
+      return;
+    }
+    byte[] kirmizi = daireResmi(384, 288, 0xFFFFFF, 0xE00000), mavi = daireResmi(384, 288, 0xFFFFFF, 0x0000E0);
+    final java.util.List<String> akan = new java.util.ArrayList<>();
+    t0 = System.currentTimeMillis();
+    String c1 = gor(v, sistem, renkSoru, kirmizi, 8, akan::add);
+    long sure = System.currentTimeMillis() - t0;
+    int parca = v.sonGorselParca();
+    String c2 = gor(v, sistem, renkSoru, kirmizi, 8, null);
+    String c3 = gor(v, sistem, renkSoru, mavi, 8, null);
+    System.out.println("  kırmızı daire: [" + c1 + "] · mavi daire: [" + c3 + "] · görüntü " + parca + " parça · " + sure + " ms");
+    bekle(!c1.startsWith("!") && !c1.isEmpty() && parca > 0, "görüntülü soruya cevap geldi");
+    bekle(c1.equals(c2), "aynı görüntü ve soru: aynı cevap");
+    bekle(!c3.startsWith("!"), "başka görüntüye de cevap geldi");
+    System.out.println("  başka görüntüye başka cevap: " + (!c1.equals(c3) ? "evet" : "HAYIR (küçük model; bilgi için — asıl denetim gerçek modelle yapılır)"));
+    System.out.println("  renkler " + (c1.toLowerCase(java.util.Locale.ROOT).contains("red") && c3.toLowerCase(java.util.Locale.ROOT).contains("blue") ? "doğru" : "YANLIŞ (küçük model; bilgi için)"));
+    bekle(!akan.isEmpty() && akan.get(akan.size() - 1).equals(c1), "görüntülü cevap da akışla geliyor (" + akan.size() + " kez)");
+    bekle(dene(v, sistem, metinSoru, 12).equals(once), "görüntülü sorulardan sonra metin sorusu eskisiyle aynı cevabı veriyor (bellekler karışmıyor)");
+    if (goruntuYolu != null && new java.io.File(goruntuYolu).length() > 1000) {
+      byte[] foto = java.nio.file.Files.readAllBytes(java.nio.file.Paths.get(goruntuYolu));
+      t0 = System.currentTimeMillis();
+      String c4 = gor(v, sistem, "What is the name of the newspaper?", foto, 16, null);
+      System.out.println("  gazete fotoğrafı: [" + kisa(c4) + "] · görüntü " + v.sonGorselParca() + " parça · " + (System.currentTimeMillis() - t0) + " ms");
+      bekle(!c4.startsWith("!") && !c4.isEmpty(), "gerçek fotoğraf (JPEG dosyası) da işleniyor");
+    }
+    String bozuk = gor(v, sistem, renkSoru, new byte[300], 8, null);
+    bekle(bozuk.startsWith("!") && bozuk.contains("çözülemedi"), "bozuk görüntü: çökmeden hata (" + kisa(bozuk) + ")");
+    String bos;
+    try {
+      v.uretGorsel(sistem, renkSoru, new byte[0], 8, null);
+      bos = "hata vermedi";
+    } catch (IOException e) {
+      bos = e.getMessage();
+    }
+    bekle(bos.contains("görüntü yok"), "boş görüntü: hata");
+    String kesilen = gor(v, sistem, "Describe this image in great detail.", kirmizi, 200, t -> v.durdur());
+    System.out.println("  görüntülü üretimi dinleyiciden durdurma: [" + kisa(kesilen) + "]" + (kesilen.equals("!durduruldu") ? "" : " (model hemen bitirdiyse durdurulacak şey kalmaz)"));
+    bekle(gor(v, sistem, renkSoru, kirmizi, 8, null).equals(c1), "durdurmadan sonra görme çalışmayı sürdürüyor");
+    String isaretli = gor(v, sistem, "<__media__> " + renkSoru + " <__media__>", kirmizi, 8, null);
+    bekle(!isaretli.startsWith("!"), "sözün içinde görüntü işareti geçse de istek bozulmuyor");
+    h = v.gorselYukle(gorselYolu, cekirdek, 64);
+    String c5 = gor(v, sistem, renkSoru, kirmizi, 8, null);
+    System.out.println("  parça sınırı 64 iken: görüntü " + v.sonGorselParca() + " parça (sınırsız " + parca + "), cevap [" + c5 + "]");
+    bekle(h == null && !c5.startsWith("!"), "görsel bölüm parça sınırıyla yeniden yüklenebiliyor");
+    v.gorselBosalt();
+    bekle(!v.gorur() && gor(v, sistem, renkSoru, kirmizi, 8, null).contains("görsel model yüklü değil") && dene(v, sistem, metinSoru, 12).equals(once), "görsel bölüm boşaltılınca model görmez, metin sohbeti sürer");
+    v.bosalt();
+  }
+
   static String dene(YerelModel m, String sistem, String kullanici, int sozcuk) {
     try {
       return m.uret(sistem, kullanici, sozcuk);
@@ -193,6 +283,16 @@ public final class YerelModelSinama {
     }
     bekle(harfler && YerelModel.tamHarfSonu(new byte[0]) == 0, "parça sınırı harfin ortasına gelince yarım harf akışa verilmiyor");
 
+    // --- görme: görsel dosya yokken ve yanlışken çökmeden hata ---
+    bekle(!m.gorur(), "görsel dosya yüklenmeden model görmez");
+    String gorselsiz = gor(m, sis, "bu ne", new byte[] {1, 2, 3}, 10, null);
+    bekle(gorselsiz.contains("görsel model yüklü değil"), "görsel dosya yokken görüntülü soru: çökmeden hata (" + kisa(gorselsiz) + ")");
+    String g1 = m.gorselYukle("/tmp/boyle-bir-gorsel-yok.gguf", 2, 0);
+    String g2 = m.gorselYukle(arg[0], 2, 256);  // metin modeli görsel dosya değildir
+    bekle(g1 != null && g2 != null && !m.gorur(), "olmayan ya da yanlış dosya görsel olarak yüklenmez: " + kisa(g1) + " / " + kisa(g2));
+    bekle(dene(m, sis, "merhaba köpek", 10).equals(a1), "o hatalardan sonra model çalışmayı sürdürüyor");
+    bekle(daireResmi(64, 48, 0xFFFFFF, 0xE00000).length > 300, "deneme görüntüsü üretilebiliyor");
+
     // --- sınırlar ---
     StringBuilder uzun = new StringBuilder();
     for (int i = 0; i < 3000; i++) uzun.append("merhaba ");
@@ -336,6 +436,13 @@ public final class YerelModelSinama {
       }
     } else {
       System.out.println("  (gerçek küçük model verilmedi: o denetim atlandı)");
+    }
+
+    String gm = System.getenv("KOPEK_YM_GORSEL_MODEL"), gp = System.getenv("KOPEK_YM_GORSEL_MMPROJ");
+    if (gm != null && gp != null && new java.io.File(gm).length() > 1000 && new java.io.File(gp).length() > 1000) {
+      gormeSina(gm, gp, System.getenv("KOPEK_YM_GORUNTU"));
+    } else {
+      System.out.println("  (görebilen küçük model verilmedi: uçtan uca görme denetimi atlandı)");
     }
 
     System.out.println("\n" + adet + " denetimden " + hata + " hata");

@@ -32,7 +32,14 @@ jobs:
           python3 uygulama/yerel-model/kucuk_model.py /tmp/llama.cpp /tmp/rastgele.gguf /tmp/llama.cpp/models/templates/Qwen3.5-4B.jinja
           python3 uygulama/yerel-model/kucuk_model.py /tmp/llama.cpp /tmp/yinelemeli.gguf /tmp/llama.cpp/models/templates/Qwen3.5-4B.jinja mamba
           curl -fL --retry 3 -o /tmp/stories260K.gguf https://huggingface.co/ggml-org/models/resolve/main/tinyllamas/stories260K.gguf || rm -f /tmp/stories260K.gguf
+          # Görme yolunu her derlemede denemek için görebilen küçük bir model (bulunamazsa o denetim atlanır; asıl ölçüm "gercekmodel" işindedir)
+          for depo in ggml-org/SmolVLM-256M-Instruct-GGUF ggml-org/SmolVLM-500M-Instruct-GGUF; do
+            python3 uygulama/yerel-model/hf_dosya.py liste $depo || continue
+            python3 uygulama/yerel-model/hf_dosya.py indir /tmp/kucuk-goren.gguf $depo '^(?!mmproj).*Q8_0\.gguf$' && python3 uygulama/yerel-model/hf_dosya.py indir /tmp/kucuk-goren-mmproj.gguf $depo '^mmproj.*\.gguf$' && break
+            rm -f /tmp/kucuk-goren.gguf /tmp/kucuk-goren-mmproj.gguf
+          done
           ls -la /tmp/*.gguf
+          KOPEK_YM_GORSEL_MODEL=/tmp/kucuk-goren.gguf KOPEK_YM_GORSEL_MMPROJ=/tmp/kucuk-goren-mmproj.gguf KOPEK_YM_GORUNTU=/tmp/llama.cpp/tools/mtmd/test-1.jpeg \
           KOPEK_YM_KITAPLIK=/tmp/ym-pc KOPEK_YM_MODEL=/tmp/rastgele.gguf KOPEK_YM_YINELEMELI=/tmp/yinelemeli.gguf KOPEK_YM_GERCEK=/tmp/stories260K.gguf uygulama/cekirdek/sina.sh yerelmodel | tee /tmp/ym.txt
           ! grep -q "HATA" /tmp/ym.txt
           grep -q "denetimden 0 hata" /tmp/ym.txt
@@ -54,7 +61,7 @@ jobs:
             echo "== $f"
             $B/llvm-readelf -d $f | grep -E "NEEDED|SONAME"
             $B/llvm-readelf -lW $f | grep LOAD | head -2
-            test "$($B/llvm-nm -D --defined-only $f | grep -c 'Java_kopek_sohbet_YerelModel_')" = "8"
+            test "$($B/llvm-nm -D --defined-only $f | grep -c 'Java_kopek_sohbet_YerelModel_')" = "13"
           done
       - uses: actions/upload-artifact@v4
         with:
@@ -86,11 +93,21 @@ jobs:
           curl -fL --retry 3 -sS -o /tmp/model.gguf "$MODEL_ADRESI"
           ls -la /tmp/model.gguf
           sha256sum /tmp/model.gguf
+      - name: Görsel dosyayı (mmproj) bul ve indir
+        run: |
+          for depo in bartowski/Qwen_Qwen3.5-4B-GGUF unsloth/Qwen3.5-4B-GGUF; do echo "== $depo"; python3 uygulama/yerel-model/hf_dosya.py liste $depo 'mmproj' || true; done
+          python3 uygulama/yerel-model/hf_dosya.py indir /tmp/mmproj.gguf \
+            bartowski/Qwen_Qwen3.5-4B-GGUF '^mmproj.*f16\.gguf$' unsloth/Qwen3.5-4B-GGUF '^mmproj.*f16\.gguf$' \
+            bartowski/Qwen_Qwen3.5-4B-GGUF '^mmproj.*\.gguf$' unsloth/Qwen3.5-4B-GGUF '^mmproj.*\.gguf$' \
+            FreedomAISVR/Qwen3.5-4B-Instruct-NVFP4-GGUF '^mmproj.*\.gguf$'
+          ls -la /tmp/mmproj.gguf
+          sha256sum /tmp/mmproj.gguf
       - name: Sohbet denemesi
         run: |
           nproc
           grep -m1 "model name" /proc/cpuinfo
           free -g | head -2
+          KOPEK_GERCEK_MMPROJ=/tmp/mmproj.gguf KOPEK_GORUNTU=/tmp/llama.cpp/tools/mtmd/test-1.jpeg \
           KOPEK_YM_KITAPLIK=/tmp/ym-pc KOPEK_GERCEK_MODEL=/tmp/model.gguf uygulama/cekirdek/sina.sh gercekmodel | tee /tmp/gercek.txt
           grep -q "denetimden 0 hata" /tmp/gercek.txt
 

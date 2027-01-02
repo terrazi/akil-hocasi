@@ -555,6 +555,18 @@ public final class RobotHizmeti extends Service implements Eylemci.Telefon {
     }
 
     @Override
+    public boolean gorur() {
+      return hazir() && yerelModel.gorur();
+    }
+
+    @Override
+    public String uretGorsel(String sistem, String soru, byte[] goruntu, int enCokSozcuk, Akis akis) throws IOException {
+      if (gecerliSira != sohbetSira.get()) throw new IOException("yeni cümle geldi");
+      yerelModel.sicaklik = tercih.al("model.sicaklik") / 100f;
+      return yerelModel.uretGorsel(sistem, soru, goruntu, enCokSozcuk, akis);
+    }
+
+    @Override
     public String uret(String sistem, java.util.List<String> gecmis, String kullanici, int enCokSozcuk, Akis akis) throws IOException {
       if (gecerliSira != sohbetSira.get()) throw new IOException("yeni cümle geldi");
       yerelModel.sicaklik = tercih.al("model.sicaklik") / 100f;

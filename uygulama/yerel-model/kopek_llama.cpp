@@ -12,6 +12,8 @@
 #include <vector>
 
 #include "llama.h"
+#include "mtmd.h"
+#include "mtmd-helper.h"
 
 namespace {
 
@@ -51,6 +53,9 @@ struct Durum {
         std::vector<llama_token> parcalar;
     } nokta[2];
     int                      son_islenen = 0;  // son istekte gerçekten işletilen istem parçası sayısı
+    // Görme (isteğe bağlı): modelin görsel bölümü ayrı bir dosyadadır (mmproj); yüklüyse kamera görüntüsü modele gösterilebilir.
+    mtmd_context *           gorsel = nullptr;
+    int                      son_gorsel_parca = 0;  // son görüntünün modelde kapladığı parça sayısı
 };
 
 struct Istem {
@@ -177,6 +182,76 @@ int islet(Durum * d, const llama_token * p, int adet, llama_pos ilk, bool cikti)
     return llama_process(d->ctx, LLAMA_PROCESS_TYPE_DECODE, d->yigin);
 }
 
+// Akış dinleyicisi (isteğe bağlı): üretilen her parça "void parca(byte[])" yöntemine verilir; robot cevabın bitmesini beklemeden konuşur.
+struct Dinleyici {
+    jobject   nesne  = nullptr;
+    jmethodID yontem = nullptr;
+};
+
+Dinleyici dinleyici_bul(JNIEnv * env, jobject nesne) {
+    Dinleyici dl;
+    if (nesne == nullptr) return dl;
+    jclass sinif = env->GetObjectClass(nesne);
+    dl.yontem = sinif == nullptr ? nullptr : env->GetMethodID(sinif, "parca", "([B)V");
+    if (env->ExceptionCheck()) env->ExceptionClear();  // yöntem yoksa akışsız sürer
+    if (sinif != nullptr) env->DeleteLocalRef(sinif);
+    if (dl.yontem != nullptr) dl.nesne = nesne;
+    return dl;
+}
+
+llama_sampler * secici_kur(Durum * d, float sicaklik, float top_p, int top_k, float tekrar_cezasi, int tohum) {
+    llama_sampler * secici = llama_sampler_chain_init(llama_sampler_chain_default_params());
+    // Sıra llama.cpp'nin önerdiği gibi: önce en olası adaylara indir, tekrar cezasını yalnız onlara uygula.
+    llama_sampler_chain_add(secici, llama_sampler_init_top_k(top_k > 0 ? top_k : 40));
+    if (tekrar_cezasi > 1.0f) llama_sampler_chain_add(secici, llama_sampler_init_penalties(llama_vocab_n_tokens(d->sozluk), 64, tekrar_cezasi, 0.0f, 0.0f));
+    if (sicaklik <= 0.0f) {
+        llama_sampler_chain_add(secici, llama_sampler_init_greedy());
+    } else {
+        llama_sampler_chain_add(secici, llama_sampler_init_top_p(top_p > 0.0f && top_p <= 1.0f ? top_p : 1.0f, 1));
+        llama_sampler_chain_add(secici, llama_sampler_init_temp(sicaklik));
+        llama_sampler_chain_add(secici, llama_sampler_init_dist(tohum < 0 ? LLAMA_DEFAULT_SEED : (uint32_t) tohum));
+    }
+    return secici;
+}
+
+// İstem işletildikten sonra cevabı parça parça üretir. konum: sıradaki parçanın konumu. izle: üretilen parçalar belleğin
+// dökümüne (d->bellekte) eklensin mi (yalnız metin isteklerinde). Dönen: 0 tamam; değilse nedeni hata_yaz ile yazılmıştır.
+int uret_dongu(JNIEnv * env, Durum * d, llama_sampler * secici, int uretilecek, llama_pos konum, bool izle, Dinleyici dl, std::string & cevap) {
+    for (int uretilen = 0; uretilen < uretilecek; uretilen++) {
+        if (d->dur.load()) {
+            hata_yaz("durduruldu");
+            return 1;
+        }
+        const llama_token yeni = llama_sampler_sample(secici, d->ctx, -1);
+        if (llama_vocab_is_eog(d->sozluk, yeni)) break;
+        char parca[256];
+        const int u = llama_token_to_piece(d->sozluk, yeni, parca, sizeof(parca), 0, false);
+        if (u > 0) cevap.append(parca, (size_t) u);
+        if (u > 0 && dl.yontem != nullptr) {
+            jbyteArray b = env->NewByteArray((jsize) u);
+            if (b != nullptr) {
+                env->SetByteArrayRegion(b, 0, (jsize) u, reinterpret_cast<const jbyte *>(parca));
+                env->CallVoidMethod(dl.nesne, dl.yontem, b);
+                env->DeleteLocalRef(b);
+            }
+            if (env->ExceptionCheck()) {  // dinleyici ya da bellek hatası: akış bırakılır, üretim sürer
+                env->ExceptionClear();
+                dl.yontem = nullptr;
+            }
+        }
+        const int r = islet(d, &yeni, 1, konum, true);
+        if (r != 0) {
+            const bool durduruldu = d->dur.load();
+            bellegi_sil(d);
+            hata_yaz(durduruldu ? "durduruldu" : "üretim yarıda kaldı (kod " + std::to_string(r) + ")");
+            return 1;
+        }
+        konum++;
+        if (izle) d->bellekte.push_back(yeni);
+    }
+    return 0;
+}
+
 }  // namespace
 
 extern "C" {
@@ -185,6 +260,7 @@ JNIEXPORT jlong JNICALL Java_kopek_sohbet_YerelModel_nYukle(JNIEnv * env, jclass
     static std::once_flag bir_kez;
     std::call_once(bir_kez, [] {
         llama_log_set(gunluk, nullptr);
+        mtmd_helper_log_set(gunluk, nullptr);  // görsel kitaplık da ekrana yazmasın; hataları aynı yerde toplansın
         llama_backend_init();
     });
     hata_yaz("");
@@ -263,15 +339,6 @@ JNIEXPORT jbyteArray JNICALL Java_kopek_sohbet_YerelModel_nUret(JNIEnv * env, jc
     hata_yaz("");
     d->dur.store(false);
 
-    // Akış dinleyicisi (isteğe bağlı): üretilen her parça "void parca(byte[])" yöntemine verilir; robot cevabın bitmesini beklemeden konuşur.
-    jmethodID parca_yontemi = nullptr;
-    if (dinleyici != nullptr) {
-        jclass sinif = env->GetObjectClass(dinleyici);
-        parca_yontemi = sinif == nullptr ? nullptr : env->GetMethodID(sinif, "parca", "([B)V");
-        if (env->ExceptionCheck()) env->ExceptionClear();  // yöntem yoksa akışsız sürer
-        if (sinif != nullptr) env->DeleteLocalRef(sinif);
-    }
-
     const Istem kurulan = istem_kur(d, metin_al(env, jsistem), metin_al(env, jkullanici));
     const std::string & istem = kurulan.metin;
     const int n = -llama_tokenize(d->sozluk, istem.c_str(), (int32_t) istem.size(), nullptr, 0, true, true);
@@ -341,67 +408,140 @@ JNIEXPORT jbyteArray JNICALL Java_kopek_sohbet_YerelModel_nUret(JNIEnv * env, jc
     }
     d->bellekte = t;
 
-    llama_sampler * secici = llama_sampler_chain_init(llama_sampler_chain_default_params());
-    // Sıra llama.cpp'nin önerdiği gibi: önce en olası adaylara indir, tekrar cezasını yalnız onlara uygula.
-    llama_sampler_chain_add(secici, llama_sampler_init_top_k(top_k > 0 ? top_k : 40));
-    if (tekrar_cezasi > 1.0f) llama_sampler_chain_add(secici, llama_sampler_init_penalties(llama_vocab_n_tokens(d->sozluk), 64, tekrar_cezasi, 0.0f, 0.0f));
-    if (sicaklik <= 0.0f) {
-        llama_sampler_chain_add(secici, llama_sampler_init_greedy());
-    } else {
-        llama_sampler_chain_add(secici, llama_sampler_init_top_p(top_p > 0.0f && top_p <= 1.0f ? top_p : 1.0f, 1));
-        llama_sampler_chain_add(secici, llama_sampler_init_temp(sicaklik));
-        llama_sampler_chain_add(secici, llama_sampler_init_dist(tohum < 0 ? LLAMA_DEFAULT_SEED : (uint32_t) tohum));
-    }
-
+    llama_sampler * secici = secici_kur(d, sicaklik, top_p, top_k, tekrar_cezasi, tohum);
     std::string cevap;
-    bool durduruldu = false;
-    for (int uretilen = 0; uretilen < uretilecek; uretilen++) {
-        if (d->dur.load()) {
-            durduruldu = true;
-            break;
-        }
-        const llama_token yeni = llama_sampler_sample(secici, d->ctx, -1);
-        if (llama_vocab_is_eog(d->sozluk, yeni)) break;
-        char parca[256];
-        const int u = llama_token_to_piece(d->sozluk, yeni, parca, sizeof(parca), 0, false);
-        if (u > 0) cevap.append(parca, (size_t) u);
-        if (u > 0 && parca_yontemi != nullptr) {
-            jbyteArray b = env->NewByteArray((jsize) u);
-            if (b != nullptr) {
-                env->SetByteArrayRegion(b, 0, (jsize) u, reinterpret_cast<const jbyte *>(parca));
-                env->CallVoidMethod(dinleyici, parca_yontemi, b);
-                env->DeleteLocalRef(b);
-            }
-            if (env->ExceptionCheck()) {  // dinleyici ya da bellek hatası: akış bırakılır, üretim sürer
-                env->ExceptionClear();
-                parca_yontemi = nullptr;
-            }
-        }
-        const int r = islet(d, &yeni, 1, (llama_pos) d->bellekte.size(), true);
-        if (r != 0) {
-            durduruldu = d->dur.load();
-            bellegi_sil(d);
-            if (!durduruldu) {
-                llama_sampler_free(secici);
-                hata_yaz("üretim yarıda kaldı (kod " + std::to_string(r) + ")");
-                return nullptr;
-            }
-            break;
-        }
-        d->bellekte.push_back(yeni);
-    }
+    const int sonuc = uret_dongu(env, d, secici, uretilecek, (llama_pos) d->bellekte.size(), true, dinleyici_bul(env, dinleyici), cevap);
     llama_sampler_free(secici);
-    if (durduruldu) {
-        hata_yaz("durduruldu");
-        return nullptr;
-    }
-    return metin_ver(env, cevap);
+    return sonuc == 0 ? metin_ver(env, cevap) : nullptr;
 }
 
 // Son istekte gerçekten işletilen istem parçası sayısı (bellek yeniden kullanımının işe yaradığını görmek için).
 JNIEXPORT jint JNICALL Java_kopek_sohbet_YerelModel_nSonIslenen(JNIEnv *, jclass, jlong h) {
     Durum * d = reinterpret_cast<Durum *>((intptr_t) h);
     return d == nullptr ? 0 : (jint) d->son_islenen;
+}
+
+// ---------------------------------------------------------------------------------------------------------------------
+// Görme: modelin görsel bölümü (mmproj dosyası) yüklenir; sonra bir görüntü (JPEG ya da PNG baytları) soruyla birlikte modele verilir.
+
+// en_cok_parca: bir görüntünün modelde kaplayabileceği en çok parça (0: dosyadaki değer). Az parça: hızlı ama ayrıntı az.
+JNIEXPORT jboolean JNICALL Java_kopek_sohbet_YerelModel_nGorselYukle(JNIEnv * env, jclass, jlong h, jbyteArray jyol, jint is_parcacigi, jint en_cok_parca) {
+    Durum * d = reinterpret_cast<Durum *>((intptr_t) h);
+    if (d == nullptr) return JNI_FALSE;
+    hata_yaz("");
+    if (d->gorsel != nullptr) {
+        mtmd_free(d->gorsel);
+        d->gorsel = nullptr;
+    }
+    const std::string yol = metin_al(env, jyol);
+    mtmd_context_params p = mtmd_context_params_default();
+    p.use_gpu = false;  // yalnız işlemci: her telefonda aynı davranır
+    p.print_timings = false;
+    p.warmup = false;
+    p.n_threads = std::max(1, std::min(16, (int) is_parcacigi));
+    if (en_cok_parca > 0) {
+        // Dikkat (non-causal) gerektiren modellerde görüntünün tamamı tek yığına sığmalıdır: yığın boyunu aşmasın.
+        const int ust = std::max(16, std::min((int) en_cok_parca, (int) llama_n_ubatch(d->ctx)));
+        p.image_max_tokens = ust;
+        p.image_min_tokens = std::max(16, ust / 4);
+    }
+    d->gorsel = mtmd_init_from_file(yol.c_str(), d->model, p);
+    if (d->gorsel == nullptr) return JNI_FALSE;
+    if (!mtmd_support_vision(d->gorsel)) {
+        mtmd_free(d->gorsel);
+        d->gorsel = nullptr;
+        hata_yaz("bu dosya görüntü desteklemiyor");
+        return JNI_FALSE;
+    }
+    return JNI_TRUE;
+}
+
+JNIEXPORT jboolean JNICALL Java_kopek_sohbet_YerelModel_nGorselVar(JNIEnv *, jclass, jlong h) {
+    Durum * d = reinterpret_cast<Durum *>((intptr_t) h);
+    return d != nullptr && d->gorsel != nullptr ? JNI_TRUE : JNI_FALSE;
+}
+
+JNIEXPORT void JNICALL Java_kopek_sohbet_YerelModel_nGorselBosalt(JNIEnv *, jclass, jlong h) {
+    Durum * d = reinterpret_cast<Durum *>((intptr_t) h);
+    if (d == nullptr || d->gorsel == nullptr) return;
+    mtmd_free(d->gorsel);
+    d->gorsel = nullptr;
+}
+
+// Son görüntünün modelde kapladığı parça sayısı (hız ayarı için: az parça, çabuk cevap).
+JNIEXPORT jint JNICALL Java_kopek_sohbet_YerelModel_nSonGorselParca(JNIEnv *, jclass, jlong h) {
+    Durum * d = reinterpret_cast<Durum *>((intptr_t) h);
+    return d == nullptr ? 0 : (jint) d->son_gorsel_parca;
+}
+
+// Görüntüyle birlikte soru: görüntü, kişinin sözünün başına konur. Dönen: üretilen metin; hata ya da durdurmada null (nedeni nSonHata'da).
+// Görüntülü istek metin sohbetinin belleğine karışmaz: önce de sonra da bellek temizlenir.
+JNIEXPORT jbyteArray JNICALL Java_kopek_sohbet_YerelModel_nUretGorsel(JNIEnv * env, jclass, jlong h, jbyteArray jsistem, jbyteArray jsoru, jbyteArray jgoruntu,
+        jint en_cok, jfloat sicaklik, jfloat top_p, jint top_k, jfloat tekrar_cezasi, jint tohum, jobject dinleyici) {
+    Durum * d = reinterpret_cast<Durum *>((intptr_t) h);
+    if (d == nullptr) return nullptr;
+    hata_yaz("");
+    d->dur.store(false);
+    if (d->gorsel == nullptr) {
+        hata_yaz("görsel model yüklü değil");
+        return nullptr;
+    }
+    const std::string goruntu = metin_al(env, jgoruntu);
+    if (goruntu.size() < 16) {
+        hata_yaz("görüntü boş");
+        return nullptr;
+    }
+    mtmd_helper_bitmap_wrapper sarma = mtmd_helper_bitmap_init_from_buf(d->gorsel, reinterpret_cast<const unsigned char *>(goruntu.data()), goruntu.size(), false, mtmd_helper_init_opt_default());
+    if (sarma.video_ctx != nullptr) mtmd_helper_video_free(sarma.video_ctx);  // video beklenmez
+    mtmd::bitmap_ptr resim(sarma.bitmap);
+    if (!resim || mtmd_bitmap_is_audio(resim.get())) {
+        hata_yaz("görüntü çözülemedi (JPEG ya da PNG olmalı)");
+        return nullptr;
+    }
+
+    // Görüntünün yeri, kişinin sözünün başındaki işarettir; sözün içinde aynı işaret geçerse karışmasın diye silinir.
+    const std::string isaret = mtmd_default_marker();
+    auto isaretsiz = [&isaret](std::string m) {
+        for (size_t i; (i = m.find(isaret)) != std::string::npos;) m.replace(i, isaret.size(), " ");
+        return m;
+    };
+    const Istem kurulan = istem_kur(d, isaretsiz(metin_al(env, jsistem)), isaret + "\n" + isaretsiz(metin_al(env, jsoru)));
+    mtmd::input_chunks_ptr parcalar(mtmd_input_chunks_init());
+    const mtmd_input_text metin = {kurulan.metin.c_str(), kurulan.metin.size(), true, true};
+    const mtmd_bitmap * resimler[1] = {resim.get()};
+    int32_t r = mtmd_tokenize(d->gorsel, parcalar.get(), &metin, resimler, 1);
+    if (r != 0) {
+        hata_yaz("görüntü hazırlanamadı (kod " + std::to_string(r) + ")");
+        return nullptr;
+    }
+    const int n = (int) mtmd_helper_get_n_tokens(parcalar.get());
+    d->son_gorsel_parca = 0;
+    for (size_t i = 0; i < mtmd_input_chunks_size(parcalar.get()); i++) {
+        const mtmd_input_chunk * c = mtmd_input_chunks_get(parcalar.get(), i);
+        if (mtmd_input_chunk_get_type(c) == MTMD_INPUT_CHUNK_TYPE_IMAGE) d->son_gorsel_parca += (int) mtmd_input_chunk_get_n_tokens(c);
+    }
+    const int baglam = (int) llama_n_ctx(d->ctx);
+    if (n + 16 > baglam) {
+        hata_yaz("görüntülü istem modelin bağlamına sığmıyor (" + std::to_string(n) + " parça, bağlam " + std::to_string(baglam) + ")");
+        return nullptr;
+    }
+    const int uretilecek = std::max(1, std::min((int) en_cok, baglam - n - 1));
+
+    bellegi_sil(d);
+    d->son_islenen = n;
+    llama_pos konum = 0;
+    r = mtmd_helper_eval_chunks(d->gorsel, d->ctx, parcalar.get(), 0, 0, (int32_t) llama_n_batch(d->ctx), true, &konum);
+    if (r != 0) {
+        bellegi_sil(d);
+        hata_yaz(d->dur.load() ? "durduruldu" : "görüntü işletilemedi (kod " + std::to_string(r) + ")");
+        return nullptr;
+    }
+    llama_sampler * secici = secici_kur(d, sicaklik, top_p, top_k, tekrar_cezasi, tohum);
+    std::string cevap;
+    const int sonuc = uret_dongu(env, d, secici, uretilecek, konum, false, dinleyici_bul(env, dinleyici), cevap);
+    llama_sampler_free(secici);
+    bellegi_sil(d);
+    return sonuc == 0 ? metin_ver(env, cevap) : nullptr;
 }
 
 JNIEXPORT void JNICALL Java_kopek_sohbet_YerelModel_nDurdur(JNIEnv *, jclass, jlong h) {
@@ -412,6 +552,7 @@ JNIEXPORT void JNICALL Java_kopek_sohbet_YerelModel_nDurdur(JNIEnv *, jclass, jl
 JNIEXPORT void JNICALL Java_kopek_sohbet_YerelModel_nBosalt(JNIEnv *, jclass, jlong h) {
     Durum * d = reinterpret_cast<Durum *>((intptr_t) h);
     if (d == nullptr) return;
+    if (d->gorsel != nullptr) mtmd_free(d->gorsel);  // metin modelini kullandığı için ondan önce bırakılır
     llama_batch_ext_free(d->yigin);
     llama_free(d->ctx);
     llama_model_free(d->model);

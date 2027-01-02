@@ -43,6 +43,74 @@ public final class GercekModelSinama {
     }
   }
 
+  /** Bu işlemin kullandığı bellek (MB); okunamazsa -1. */
+  static long bellekMb() {
+    try {
+      for (String satir : Files.readAllLines(Paths.get("/proc/self/status"))) {
+        if (satir.startsWith("VmRSS:")) return Long.parseLong(satir.replaceAll("[^0-9]", "")) / 1024;
+      }
+    } catch (Exception e) {
+      // başka işletim sistemi
+    }
+    return -1;
+  }
+
+  /** Görme ölçümü: asıl modelin görsel bölümüyle, üç ayrı parça sınırında, Türkçe sorular. */
+  static void gormeOlc(YerelModel m, String mmproj, String foto, int cekirdek) throws Exception {
+    System.out.println("\n  === GÖRME: kamera görüntüsü modele gösterilir ===");
+    System.out.println("  görsel dosya " + new java.io.File(mmproj).length() + " bayt");
+    final String sistem = "Sen Pamuk adında sevimli bir yavru köpek robotsun. Sana kameranla gördüğün görüntü gösteriliyor. "
+        + "Görüntüye bakarak Türkçe, kısa ve doğru cevap ver; en çok iki cümle. Görmediğin şeyi uydurma.";
+    final String kisaSistem = "Kısa ve doğru cevap ver.";
+    m.sicaklik = 0;  // her zaman en olası söz: sonuçlar yinelenebilir olsun
+    String metinOnce = m.uret(kisaSistem, "Bir haftada kaç gün var?", 20);
+    java.util.Map<String, byte[]> resim = new java.util.LinkedHashMap<>();
+    resim.put("kırmızı daire", YerelModelSinama.daireResmi(640, 480, 0xFFFFFF, 0xE00000));
+    resim.put("mavi daire", YerelModelSinama.daireResmi(640, 480, 0xFFFFFF, 0x0000E0));
+    if (foto != null && new java.io.File(foto).length() > 1000) resim.put("gazete fotoğrafı", Files.readAllBytes(Paths.get(foto)));
+    String[][] sorular = {{"kırmızı daire", "Bu resimdeki daire hangi renk?", "kırmızı"}, {"mavi daire", "Bu resimdeki daire hangi renk?", "mavi"},
+        {"kırmızı daire", "Bu resimde ne görüyorsun?", "daire;yuvarlak;top;çember"}, {"gazete fotoğrafı", "Bu resimde ne var?", "gazete"},
+        {"gazete fotoğrafı", "Gazetenin adı ne?", "times"}, {"gazete fotoğrafı", "En büyük başlıkta ne yazıyor?", "moon"}};
+    long bos = bellekMb();
+    for (int sinir : new int[] {0, 256, 128}) {
+      long t0 = System.currentTimeMillis();
+      String h = m.gorselYukle(mmproj, cekirdek, sinir);
+      long yukleme = System.currentTimeMillis() - t0;
+      bekle(h == null && m.gorur(), "görsel bölüm yüklendi (parça sınırı " + (sinir == 0 ? "dosyadaki" : String.valueOf(sinir)) + ", " + yukleme + " ms, işlem belleği " + bos + " → " + bellekMb() + " MB)"
+          + (h == null ? "" : " — " + h));
+      if (h != null) continue;
+      int dogru = 0, sorulan = 0;
+      long toplam = 0;
+      StringBuilder parcalar = new StringBuilder();
+      for (String[] q : sorular) {
+        byte[] g = resim.get(q[0]);
+        if (g == null) continue;
+        t0 = System.currentTimeMillis();
+        String ham;
+        try {
+          ham = m.uretGorsel(sistem, q[1], g, 50, null);
+        } catch (IOException e) {
+          ham = "!" + e.getMessage();
+        }
+        long ms = System.currentTimeMillis() - t0;
+        toplam += ms;
+        sorulan++;
+        String kucuk = ham.toLowerCase(java.util.Locale.ROOT) + " " + ham.replace("İ", "i").replace("I", "ı").toLowerCase(java.util.Locale.ROOT);
+        boolean ok = false;
+        for (String anahtar : q[2].split(";")) if (kucuk.contains(anahtar)) ok = true;
+        if (ok) dogru++;
+        parcalar.append(parcalar.length() > 0 ? ", " : "").append(m.sonGorselParca());
+        System.out.println("  [" + q[0] + "] " + q[1] + "\n    → " + ham.replace('\n', ' ') + (ok ? " ✓" : " ✗") + "  (görüntü " + m.sonGorselParca() + " parça, " + ms + " ms)");
+      }
+      System.out.println("  ÖZET görme, parça sınırı " + (sinir == 0 ? "dosyadaki" : String.valueOf(sinir)) + ": doğru " + dogru + "/" + sorulan + " · soru başına " + (sorulan == 0 ? 0 : toplam / sorulan)
+          + " ms · görüntü parçaları [" + parcalar + "] · işlem belleği " + bellekMb() + " MB");
+      if (sinir == 0) bekle(dogru >= sorulan - 1 && sorulan >= 3, "görme: dosyadaki ayarla " + sorulan + " sorunun en az " + (sorulan - 1) + "'i doğru (" + dogru + ")");
+    }
+    bekle(m.uret(kisaSistem, "Bir haftada kaç gün var?", 20).equals(metinOnce), "görüntülü sorulardan sonra metin sorusu eskisiyle aynı cevabı veriyor");
+    m.gorselBosalt();
+    System.out.println("  görsel bölüm boşaltıldı: işlem belleği " + bellekMb() + " MB");
+  }
+
   public static void main(String[] arg) throws Exception {
     bekle(YerelModel.kitaplikVar(), "yerel kitaplık yüklendi");
     final YerelModel m = new YerelModel();
@@ -61,6 +129,16 @@ public final class GercekModelSinama {
     final List<String> hamlar = new ArrayList<>();
     final int[] islenen = {0};
     Model izleyen = new Model() {
+      @Override
+      public boolean gorur() {
+        return m.gorur();
+      }
+
+      @Override
+      public String uretGorsel(String sistem, String soru, byte[] goruntu, int n, Akis akis) throws IOException {
+        return m.uretGorsel(sistem, soru, goruntu, n, akis);
+      }
+
       @Override
       public String uret(String sistem, List<String> gecmis, String kullanici, int n, Akis akis) throws IOException {
         String ham = m.uret(sistem, gecmis, kullanici, n, akis);
@@ -161,6 +239,9 @@ public final class GercekModelSinama {
       enIyiDogru = Math.max(enIyiDogru, dogru);
     }
     bekle(enIyiDogru >= 9, "iki sohbette 12 beklenen cevabın en az 9'u doğru (en iyi ayarda " + enIyiDogru + ")");
+    String mmproj = System.getenv("KOPEK_GERCEK_MMPROJ");
+    if (mmproj != null && new java.io.File(mmproj).length() > 1000) gormeOlc(m, mmproj, System.getenv("KOPEK_GORUNTU"), cekirdek);
+    else System.out.println("  (görsel dosya verilmedi: görme ölçümü atlandı)");
     m.bosalt();
     System.out.println("\n" + adet + " denetimden " + hata + " hata");
     System.exit(hata == 0 ? 0 : 1);

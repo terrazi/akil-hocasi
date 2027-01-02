@@ -20,6 +20,7 @@ public final class YerelModel implements Model {
   private final Object tutamakKilidi = new Object();  // durdur() ile boşaltmanın çakışmaması için
   private long tutamak = 0;
   private volatile String bilgi = "";
+  private volatile boolean gorselYuklu = false;
 
   private static native long nYukle(byte[] yol, int baglam, int isParcacigi);
 
@@ -33,6 +34,16 @@ public final class YerelModel implements Model {
   private static native byte[] nUret(long h, byte[] sistem, byte[] kullanici, int enCokParca, float sicaklik, float topP, int topK, float tekrarCezasi, int tohum, Object dinleyici);
 
   private static native int nSonIslenen(long h);
+
+  private static native boolean nGorselYukle(long h, byte[] yol, int isParcacigi, int enCokParca);
+
+  private static native boolean nGorselVar(long h);
+
+  private static native void nGorselBosalt(long h);
+
+  private static native int nSonGorselParca(long h);
+
+  private static native byte[] nUretGorsel(long h, byte[] sistem, byte[] soru, byte[] goruntu, int enCokParca, float sicaklik, float topP, int topK, float tekrarCezasi, int tohum, Object dinleyici);
 
   private static native void nDurdur(long h);
 
@@ -111,6 +122,78 @@ public final class YerelModel implements Model {
       }
       bilgi = yeni;
       return null;
+    }
+  }
+
+  /**
+   * Modelin görsel bölümünü (ayrı dosya: "mmproj") yükler; bundan sonra model kamera görüntüsüne bakabilir. Önce metin
+   * modeli yüklenmiş olmalıdır. enCokParca: bir görüntünün modelde kaplayacağı en çok parça (0: dosyadaki değer; az parça
+   * çabuk cevap, az ayrıntı). Başarılıysa null, değilse nedenini anlatan söz döner.
+   */
+  public String gorselYukle(String yol, int isParcacigi, int enCokParca) {
+    synchronized (uretimKilidi) {
+      long h;
+      synchronized (tutamakKilidi) {
+        h = tutamak;
+      }
+      if (h == 0) return "Önce yapay zekâ modeli yüklenmeli.";
+      gorselYuklu = false;
+      boolean oldu;
+      try {
+        oldu = nGorselYukle(h, b(yol), isParcacigi, enCokParca);
+      } catch (Throwable e) {
+        return "Görme dosyası yüklenemedi: " + e;
+      }
+      if (!oldu) {
+        String neden = m(nSonHata()).trim();
+        return "Görme dosyası yüklenemedi" + (neden.isEmpty() ? " (dosya bozuk, eksik ya da bu modelle uyumsuz olabilir)." : ": " + kisalt(neden, 300));
+      }
+      gorselYuklu = true;
+      return null;
+    }
+  }
+
+  /** Görsel bölümü bellekten çıkarır (metin modeli kalır). */
+  public void gorselBosalt() {
+    synchronized (uretimKilidi) {
+      gorselYuklu = false;
+      long h;
+      synchronized (tutamakKilidi) {
+        h = tutamak;
+      }
+      if (h != 0) nGorselBosalt(h);
+    }
+  }
+
+  @Override
+  public boolean gorur() {
+    return gorselYuklu && hazir();
+  }
+
+  /** Son görüntünün modelde kapladığı parça sayısı (hız ayarı için). */
+  public int sonGorselParca() {
+    synchronized (uretimKilidi) {
+      synchronized (tutamakKilidi) {
+        return tutamak == 0 ? 0 : nSonGorselParca(tutamak);
+      }
+    }
+  }
+
+  @Override
+  public String uretGorsel(String sistem, String soru, byte[] goruntu, int enCokSozcuk, Akis akis) throws IOException {
+    if (goruntu == null || goruntu.length == 0) throw new IOException("görüntü yok");
+    synchronized (uretimKilidi) {
+      long h = tutamakAl();
+      if (!gorselYuklu) throw new IOException("görsel model yüklü değil");
+      int parca = Math.max(8, Math.min(1024, enCokSozcuk * 4 + 24));
+      byte[] c;
+      try {
+        c = nUretGorsel(h, b(sistem), b(tek(soru)), goruntu, parca, sicaklik, topP, topK, tekrarCezasi, tohum, akis == null ? null : new Toplayici(akis));
+      } catch (Throwable e) {
+        throw new IOException("model çalışırken hata: " + e);
+      }
+      if (c == null) throw new IOException(m(nSonHata()));
+      return temizle(m(c));
     }
   }
 
@@ -258,6 +341,7 @@ public final class YerelModel implements Model {
         tutamak = 0;
       }
       bilgi = "";
+      gorselYuklu = false;
       if (h != 0) nBosalt(h);
     }
   }

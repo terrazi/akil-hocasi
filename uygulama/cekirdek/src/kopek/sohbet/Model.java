@@ -18,6 +18,18 @@ public interface Model {
    */
   String uret(String sistem, List<String> gecmis, String kullanici, int enCokSozcuk, Akis akis) throws IOException;
 
+  /**
+   * Model görüntüye bakabiliyor mu (görsel bölümü yüklü mü). Varsayılanı yoktur: araya giren her sarmalayıcı bunu ve
+   * {@link #uretGorsel} yöntemini açıkça iletmek zorunda kalsın diye.
+   */
+  boolean gorur();
+
+  /**
+   * Görüntüyle birlikte soru: model görüntüye (JPEG ya da PNG baytları) bakıp cevabı yazar. Görüntülü soru sohbet
+   * geçmişini kullanmaz ve ona karışmaz. Göremeyen model IOException verir.
+   */
+  String uretGorsel(String sistem, String soru, byte[] goruntu, int enCokSozcuk, Akis akis) throws IOException;
+
   default String uret(String sistem, List<String> gecmis, String kullanici, int enCokSozcuk) throws IOException {
     return uret(sistem, gecmis, kullanici, enCokSozcuk, null);
   }

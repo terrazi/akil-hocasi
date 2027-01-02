@@ -19,6 +19,8 @@ set(LLAMA_BUILD_EXAMPLES OFF CACHE BOOL "" FORCE)
 set(LLAMA_BUILD_SERVER OFF CACHE BOOL "" FORCE)
 set(LLAMA_BUILD_APP OFF CACHE BOOL "" FORCE)
 set(GGML_OPENMP OFF CACHE BOOL "" FORCE)              # ek kitaplık gerektirmesin; ggml kendi iş parçacıklarını kullanır
+set(LLAMA_BUILD_MTMD ON CACHE BOOL "" FORCE)          # görme: llama.cpp'nin çok kipli kitaplığı (kamera görüntüsü modele gösterilir)
+set(MTMD_VIDEO OFF CACHE BOOL "" FORCE)               # video çözücü (ffmpeg) gerekmez; tek tek kareler verilir
 if(ANDROID)
     set(GGML_NATIVE OFF CACHE BOOL "" FORCE)
 endif()
@@ -29,7 +31,7 @@ add_library(kopekllama SHARED kopek_llama.cpp)
 # Telefon için iki derleme yapılır (genel ve yeni işlemcilere özel); dosya adı ile içindeki ad aynı olsun diye ad dışarıdan verilebilir.
 set(KOPEK_KITAPLIK_ADI "kopekllama" CACHE STRING "Çıkan kitaplığın adı (lib<ad>.so)")
 set_target_properties(kopekllama PROPERTIES OUTPUT_NAME ${KOPEK_KITAPLIK_ADI})
-target_link_libraries(kopekllama PRIVATE llama)
+target_link_libraries(kopekllama PRIVATE mtmd llama)
 target_compile_options(kopekllama PRIVATE -Wall -Wextra)
 if(ANDROID)
     target_link_options(kopekllama PRIVATE "-Wl,-z,max-page-size=16384")   # 16 KB sayfalı yeni telefonlar
