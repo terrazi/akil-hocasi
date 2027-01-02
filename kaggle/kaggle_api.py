@@ -611,7 +611,7 @@ def baslat(arg) -> None:
                                   + (["--siralama"] if arg.siralama else []))
             # Model: paylaşılmış model veri seti (Kaggle, hata veren defterin çıktısı yerine son BAŞARILI sürümünü
             # bağlıyor; veri seti doğru dosyayı garanti eder), yoksa eğitim defterinin çıktısı.
-            if not model_veri_seti_hazir():
+            if arg.egitim_ciktisi or not model_veri_seti_hazir():
                 girdiler.append(f"{kullanici()}/akilhocasi-egitim")
     defter = defter_hazirla(arg.asama, ayar)
     dosya = f"{k.split('/')[1]}.ipynb"
@@ -622,7 +622,8 @@ def baslat(arg) -> None:
         if kalan < arg.sure_saat:
             print("UYARI: kota yetmiyor; Kaggle defteri kota yenilenene dek kuyrukta bekletir. Süreyi kotaya sığdırın.")
     veri_setleri = [x for x in arg.veri_seti if x] + ([derleme_veri_seti()] if derleme_hazir() else []) \
-        + ([model_veri_seti()] if (arg.asama == "sinav" or getattr(arg, "isinma", "")) and model_veri_seti_hazir()
+        + ([model_veri_seti()] if (arg.asama == "sinav" and not arg.egitim_ciktisi or getattr(arg, "isinma", ""))
+           and model_veri_seti_hazir()
            else []) \
         + ([gorus_veri_seti()] if arg.asama == "veri" and gorus_veri_seti_hazir() else []) \
         + ([kilavuz_veri_seti()] if arg.asama == "veri" and kilavuz_veri_seti_hazir() else [])
@@ -818,6 +819,8 @@ def main() -> None:
     p.add_argument("--model-adi", default="", help="sınanacak model (ör. akilhocasi-4b-20261114)")
     p.add_argument("--isinma", default="",
                    help="egit: önceki modelin uyarlayıcısından sür (önce 'paylas' ile model veri setine konmuş olmalı)")
+    p.add_argument("--egitim-ciktisi", action="store_true",
+                   help="sinav: veri setindeki model yerine eğitim defterinin son başarılı çıktısındaki modeli sına")
     p.add_argument("--siralama", action="store_true", help="--yalniz-tarama ile: yeniden sıralama modellerini ölç")
     p.add_argument("--deneme", action="store_true", help="--yalniz-tarama ile: arama ayarlarını karşılaştır")
     p.add_argument("--yalniz-tarama", action="store_true",

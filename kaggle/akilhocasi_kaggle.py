@@ -1042,6 +1042,16 @@ def sinav_sorulari(veri_k: Path, sinir: int) -> list[dict]:
                     continue
     # Personelin gerçek soruları (yalnız sınav; eğitime girmez). Dayanağı belli olanlar ölçülür.
     kul = [x for x in kullanici_sorulari() if x["beklenen_dayanak"]]
+    if (veri_k / "kutuphane.db").is_file():               # dayanağı bu turun kütüphanesinde olmayan soru ölçüm değildir
+        kk = Kutuphane(veri_k / "kutuphane.db")
+        var = {r[0] for r in kk.db.execute("SELECT b.kimlik || '/' || m.madde_no FROM maddeler m JOIN belgeler b"
+                                           " ON b.id=m.belge_id WHERE m.yururluk_bitis IS NULL")}
+        kk.kapat()
+        belgeler = {v.partition("/")[0] for v in var}
+        once = len(kul)
+        kul = [x for x in kul if any(d in var or ("/" not in d and d in belgeler) for d in x["beklenen_dayanak"])]
+        if once > len(kul):
+            bildir(f"Dayanağı bu kütüphanede bulunmayan {once - len(kul)} personel sorusu sınava alınmadı")
     sorular = [{"soru": x["soru"], "beklenen_dayanak": x["beklenen_dayanak"], "tur": "personel", "id": x["id"]}
                for x in kul] + sorular
     from akil_hocasi.yz.oz_gelisim import belirsiz_gonderme
