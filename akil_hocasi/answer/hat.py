@@ -520,6 +520,11 @@ class CevapHatti:
             self.dogrulama.dogrula(cevap)
             cevap.denetim["alintiya_donus"] = True       # model sınavlarında modelin kendi başarısı sayılmaz
             iz["alinti"] = True
+            if iz.get("red") and cevap.durum == Durum.DOGRULANDI:
+                # 2 Ocak 2027 sınavı: model 'hüküm yok' dediği halde alıntılanan maddelerin %42'si beklenen madde değildi
+                cevap.guven = "yoruma_acik"
+                cevap.acik_nokta = ("Aşağıdaki madde soruya en yakın hükümdür; yapay zekâ bu maddenin sorunuzu doğrudan "
+                                    "karşıladığından emin olamadı. Uygulamadan önce maddeyi okuyup ilgili birimden teyit edin.")
             dk.ekle("denetle", "Model doğrudan hükmü karşılayamadı", "alıntıya dayalı cevaba dönüldü ve yeniden sınandı")
 
         if cevap.durum == Durum.HUKUM_YOK:

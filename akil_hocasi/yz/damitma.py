@@ -682,6 +682,31 @@ def gerekcesiz(o: dict) -> bool:
     return not _dolu(v.get("uygulama"))
 
 
+def hukum_yok_mu(o: dict) -> bool:
+    """Sentez/düzeltme örneğinin hedef cevabı 'doğrudan hüküm yok' mu?"""
+    if o.get("gorev") not in ("sentez", "duzeltme"):
+        return False
+    v = _json_gecerli(o.get("cevap", ""))
+    return bool(v) and (v.get("dogrudan_cevap") is False or v.get("guven") == "hukum_yok")
+
+
+def hukum_yok_siniri(ornekler: list[dict], pay: float = 0.10, tohum: int = 3407) -> tuple[list[dict], dict]:
+    """'Doğrudan hüküm yok' örneklerini her görevde en çok `pay` oranına indirir: (örnekler, {görev: (önce, sonra, toplam)}).
+    2 Ocak 2027 sınavı: eğitilen model 31 soruda 'hüküm yok' dedi, 18'inde doğru madde önündeydi (temel model: 0);
+    muhakeme ilkesi bu yüzden düştü. Veride bu örnekler yalnız beklenen madde aramada bulunamayınca üretiliyor,
+    yani payları gerçek hayattaki oranı değil aramanın ıskalarını yansıtıyor."""
+    import random
+    rnd, at, ozet = random.Random(tohum), set(), {}
+    for gorev in ("sentez", "duzeltme"):
+        grup = [i for i, o in enumerate(ornekler) if o.get("gorev") == gorev]
+        yok = [i for i in grup if hukum_yok_mu(ornekler[i])]
+        sinir = int(pay * (len(grup) - len(yok)) / (1 - pay))
+        rnd.shuffle(yok)
+        at.update(yok[sinir:])
+        ozet[gorev] = (len(yok), min(len(yok), sinir), len(grup))
+    return [o for i, o in enumerate(ornekler) if i not in at], ozet
+
+
 def ornekleri_oku(dosyalar: list[Path], sayac: dict | None = None) -> list[dict]:
     """Örnek dosyalarını okur; yinelenenleri (aynı istem), eğitim dışı görevleri ve gerekçesiz (uygulama bölümü
     boş) doğrudan hüküm örneklerini ayıklar. sayac verilirse atılanlar nedenine göre sayılır."""

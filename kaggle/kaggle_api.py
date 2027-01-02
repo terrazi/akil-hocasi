@@ -694,6 +694,13 @@ def durum(arg) -> None:
         for f in hedef.rglob("ornekler.jsonl"):
             satirlar = f.read_text("utf-8", errors="replace").splitlines()
             print(f"===== {f.name}: {len(satirlar)} örnek; ilk üçü =====")
+            sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+            try:
+                subprocess.run([sys.executable, "-m", "pip", "install", "-q", "numpy"], check=False)
+                from akil_hocasi.yz.damitma import hukum_yok_siniri, ornekleri_oku
+                print("HÜKÜM YOK PAYI (önce, sınırla, toplam):", hukum_yok_siniri(ornekleri_oku([f]))[1])
+            except Exception as e:  # noqa: BLE001 - yalnız bilgi satırı
+                print(f"(hüküm yok payı hesaplanamadı: {e})")
             for satir in satirlar[:3]:
                 print(satir[:3000])
         for f in hedef.rglob("akilhocasi-*.json"):

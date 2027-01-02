@@ -201,3 +201,17 @@ def test_gerekcesiz_dogrudan_hukum_ornegi_egitime_girmez(tmp_path):
     kalan = ornekleri_oku([dosya], sayac)
     assert [o["messages"][0]["content"] for o in kalan] == ["q1", "q4", "q5"]
     assert sayac == {"gerekcesiz:sentez": 1, "gerekcesiz:duzeltme": 1}
+
+
+def test_hukum_yok_ornekleri_sinirlanir():
+    """'Doğrudan hüküm yok' örnekleri sentez ve düzeltmede payı aşmaz; öteki görevlere ve hüküm veren örneklere dokunulmaz."""
+    from akil_hocasi.yz.damitma import hukum_yok_mu, hukum_yok_siniri
+
+    def o(gorev, yok):
+        return {"gorev": gorev, "cevap": json.dumps({"dogrudan_cevap": not yok, "guven": "hukum_yok" if yok else "kesin"})}
+    veri = [o("sentez", i < 40) for i in range(130)] + [o("duzeltme", i < 2) for i in range(50)] + [o("elestiri", True)] * 5
+    kalan, ozet = hukum_yok_siniri(veri, 0.10)
+    sentez = [x for x in kalan if x["gorev"] == "sentez"]
+    assert ozet == {"sentez": (40, 10, 130), "duzeltme": (2, 2, 50)}
+    assert len(sentez) == 100 and sum(map(hukum_yok_mu, sentez)) == 10
+    assert sum(x["gorev"] == "duzeltme" for x in kalan) == 50 and sum(x["gorev"] == "elestiri" for x in kalan) == 5

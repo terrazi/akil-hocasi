@@ -571,7 +571,7 @@ def egit(arg) -> None:
     GGUF'a çevirir; temel ve eğitilmiş modeli görülmemiş sorularda sınar."""
     bas = time.monotonic()
     bitis_duvar = time.time() + arg.sure_saat * 3600
-    from akil_hocasi.yz.damitma import dengele, egitim_metinleri, ornekleri_oku
+    from akil_hocasi.yz.damitma import dengele, egitim_metinleri, hukum_yok_siniri, ornekleri_oku
     veri_k = GECICI / "veri"
     if veri_k.exists():
         shutil.rmtree(veri_k)
@@ -584,6 +584,8 @@ def egit(arg) -> None:
     if atilan:
         bildir("Gerekçesiz (uygulama bölümü boş) doğrudan hüküm örnekleri atıldı: "
                + ", ".join(f"{a.split(':')[1]} {n}" for a, n in sorted(atilan.items())))
+    ornekler, yok = hukum_yok_siniri(ornekler, arg.hukum_yok_payi)
+    bildir("'Hüküm yok' örnekleri: " + ", ".join(f"{g} {a} → {b} (toplam {n})" for g, (a, b, n) in yok.items()))
     secilen = dengele(ornekler)
     bildir(f"{len(ornekler)} geçerli örnek, dengelenmiş {len(secilen)}: "
            + ", ".join(f"{g} {sum(1 for o in secilen if o['gorev'] == g)}" for g in sorted({o['gorev'] for o in secilen})))
@@ -1653,6 +1655,7 @@ def main() -> None:
     e.add_argument("--dort-bit", choices=["oto", "evet", "hayir"], default="oto",
                    help="taban model eğitimde 4 bit (QLoRA); oto: 20 GB'tan küçük kartta")
     e.add_argument("--sinav", type=int, default=150, help="sınavda kullanılacak en çok soru")
+    e.add_argument("--hukum-yok-payi", type=float, default=0.10, help="sentez/düzeltmede 'hüküm yok' örneklerinin en çok payı")
     e.add_argument("--isinma", default="", help="önceki modelin uyarlayıcısından sür (ör. akilhocasi-4b-20261212; "
                                                 "paylaşılmış model veri setinde lora__* dosyaları olmalı)")
     e.add_argument("--surum", default="")
