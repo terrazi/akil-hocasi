@@ -653,6 +653,156 @@ public final class EylemSinama {
       e.isle("karşıya bak");
       bitsin(e, 4000);
 
+      System.out.println("5c. Ölçerler: engelde durma, mesafe ve pil");
+      e.isle("dur");
+      bitsin(e, 2000);
+      // (a) ölçer takılı değilken: eskisi gibi çalışır, sorulunca takılı olmadığını söyler
+      e.isle("mesafe ne kadar");
+      bitsin(e, 3000);
+      bekle(tel.son().equals("Mesafe ölçerim takılı değil, bilemiyorum."), "mesafe ölçer yokken: " + tel.son());
+      e.isle("pilin ne kadar");
+      bitsin(e, 3000);
+      bekle(tel.son().equals("Pil ölçerim takılı değil, bilemiyorum."), "pil ölçer yokken: " + tel.son());
+      // (b) ön mesafe ölçer takılı, bir metre ileride duvar
+      konumSifirla();
+      ham.alHam("/benzetim/olcer?tof=1&x1=-300&x2=300&y1=-300&y2=100");
+      uyu(300);
+      e.isle("mesafe kaç");
+      bitsin(e, 3000);
+      bekle(tel.son().equals("Önümde 88 santim boşluk var."), "mesafe sorusu: " + tel.son());
+      sozOnce = tel.sozler.size();
+      t0 = System.currentTimeMillis();
+      e.isle("on saniye ileri git");
+      bitsin(e, 12000);
+      long sureMs = System.currentTimeMillis() - t0;
+      double[] k1 = konum();
+      System.out.println("    duvara doğru 10 saniyelik yürüyüş: " + sureMs + " ms sonra durdu, duvara kalan " + Math.round(100 - 12 - k1[1]) + " cm · " + tel.sozler.subList(sozOnce, tel.sozler.size()));
+      bekle(motor()[0] == 0 && motor()[1] == 0 && sureMs < 8000, "duvara varmadan kendiliğinden durdu");
+      bekle(k1[1] > 40 && 100 - 12 - k1[1] > 4 && 100 - 12 - k1[1] <= 19, "duvara çarpmadı: kalan " + (100 - 12 - k1[1]) + " cm");
+      bekle(tel.son().equals("Önümde engel var, gidemiyorum."), "neden durduğunu söyledi: " + tel.son());
+      e.isle("mesafe kaç");
+      bitsin(e, 3000);
+      bekle(tel.son().startsWith("Önümde ") && tel.son().endsWith("Daha ileri gitmem."), "engelin önünde mesafe: " + tel.son());
+      // engel dururken yeniden ileri: kıpırdamaz, yine söyler
+      sozOnce = tel.sozler.size();
+      e.isle("biraz ileri");
+      bitsin(e, 3000);
+      bekle(Math.abs(konum()[1] - k1[1]) < 1 && tel.sozler.size() == sozOnce + 1 && tel.son().equals("Önümde engel var, gidemiyorum."), "engel dururken ileri gitmez");
+      // geri gitmek ve dönmek serbest
+      e.isle("biraz geri");
+      bitsin(e, 4000);
+      bekle(konum()[1] < k1[1] - 8, "engelden geri çekilebilir: " + (k1[1] - konum()[1]) + " cm");
+      e.isle("arkanı dön");
+      bitsin(e, 6000);
+      bekle(Math.abs(aciFarki(konum()[2] - 180)) < 25, "engelin önünde dönebilir: yön " + konum()[2]);
+      sozOnce = tel.sozler.size();
+      e.isle("biraz ileri");
+      bitsin(e, 4000);
+      bekle(tel.sozler.size() == sozOnce && konum()[1] < k1[1] - 20, "dönünce önü açık: yürür");
+      // (c) ön köşe ölçerleri: sağında duvar varken sağa dönmez, sola döner
+      govde.ayarYaz("engel.kose", 1, false);
+      ham.alHam("/benzetim/konum?x=0&y=0&yon=0");
+      ham.alHam("/benzetim/olcer?tof=1&kose=1&x1=-300&x2=15&y1=-300&y2=300");
+      uyu(300);
+      sozOnce = tel.sozler.size();
+      e.isle("sağa dön");
+      bitsin(e, 4000);
+      bekle(Math.abs(aciFarki(konum()[2])) < 2 && tel.son().equals("Sağımda engel var, o yana dönemiyorum."), "sağında duvar: sağa dönmez (" + tel.son() + ")");
+      e.isle("biraz ileri");
+      bitsin(e, 3000);
+      bekle(Math.abs(konum()[1]) < 1 && tel.son().equals("Sağ önümde engel var, gidemiyorum."), "sağ ön köşe doluyken ileri gitmez (" + tel.son() + ")");
+      e.isle("sola dön");
+      bitsin(e, 5000);
+      bekle(Math.abs(aciFarki(konum()[2] + 90)) < 25 && !tel.son().contains("dönemiyorum"), "sola dönebilir: yön " + konum()[2]);
+      // solunda 20 cm ötede duvar: düz dururken köşe boş; sola dönerken köşe duvara yaklaşınca kart dönüşü yarıda keser
+      ham.alHam("/benzetim/konum?x=0&y=0&yon=0");
+      ham.alHam("/benzetim/olcer?x1=-20&x2=300&y1=-300&y2=300");
+      uyu(300);
+      bekle(Json.metin(govde.durum(), "olcer.ileriEngel", "?").isEmpty() && !Json.dogru(govde.durum(), "olcer.sol"), "duvarın yanında düz dururken engel yok");
+      sozOnce = tel.sozler.size();
+      e.isle("sola dön");
+      bitsin(e, 5000);
+      double yarim = aciFarki(konum()[2]);
+      System.out.println("    sola dönüş duvarın yanında: " + Math.round(yarim) + " derecede kesildi · " + tel.sozler.subList(sozOnce, tel.sozler.size()));
+      bekle(yarim < -5 && yarim > -45 && motor()[0] == 0 && tel.son().equals("Solumda engel var, o yana dönemiyorum."), "dönerken köşe dolunca dönüş yarıda kesilir ve söylenir");
+      govde.ayarYaz("engel.kose", 0, false);
+      // (d) "gel": kişiyle arada duvar (cam) varsa zorlamaz
+      e.yuzBulucu = kisi;
+      ham.alHam("/benzetim/konum?x=0&y=0&yon=0");
+      ham.alHam("/benzetim/olcer?tof=1&kose=0&x1=-300&x2=300&y1=-300&y2=100");
+      kisi.x = 0;
+      kisi.y = 220;
+      kisi.yuzBoyu = 80;
+      sozOnce = tel.sozler.size();
+      e.isle("gel");
+      bitsin(e, 60000);
+      denenler = new ArrayList<>(tel.sozler.subList(sozOnce, tel.sozler.size()));
+      System.out.println("    gel (arada duvar): " + denenler + " · duvara kalan " + Math.round(100 - 12 - konum()[1]) + " cm");
+      bekle(denenler.contains("Önümde engel var, gidemiyorum.") && !denenler.contains("Geldim!") && 100 - 12 - konum()[1] > 4 && motor()[0] == 0, "gel: engelde durur, çarpmaz, vardım demez");
+      // (e) takip: yol kapalıyken bekler ve bir kez söyler; yol açılınca sürdürür
+      ham.alHam("/benzetim/konum?x=0&y=0&yon=0");
+      sozOnce = tel.sozler.size();
+      e.isle("beni takip et");
+      for (int i = 0; i < 400 && !e.takipte(); i++) uyu(50);
+      uyu(9000);
+      denenler = new ArrayList<>(tel.sozler.subList(sozOnce, tel.sozler.size()));
+      int engelSozu = 0;
+      for (String d1 : denenler) if (d1.contains("engel")) engelSozu++;
+      System.out.println("    takip (arada duvar): " + denenler + " · duvara kalan " + Math.round(100 - 12 - konum()[1]) + " cm");
+      bekle(e.takipte() && engelSozu >= 1 && engelSozu <= 2 && 100 - 12 - konum()[1] > 4, "takip: engelde bekler, cümleyi yinelemez (" + engelSozu + " kez), takibi bırakmaz");
+      ham.alHam("/benzetim/olcer?y2=1000");
+      uyu(9000);
+      bekle(e.takipte() && kisi.mesafe() < 110, "takip: yol açılınca yaklaşır (kalan " + Math.round(kisi.mesafe()) + " cm)");
+      e.isle("takibi bırak");
+      bitsin(e, 5000);
+      e.yuzBulucu = null;
+      // (f) pil ölçerler
+      ham.alHam("/benzetim/konum?x=0&y=0&yon=0");
+      ham.alHam("/benzetim/olcer?tof=0&pilE=1500&pilM=1600");   // ölçer çıkışı 1,5 V ve 1,6 V: piller 7,5 V ve 8,0 V
+      govde.ayarYaz("pil.e", 1, false);
+      govde.ayarYaz("pil.m", 1, false);
+      uyu(1500);
+      e.isle("pil kaç");
+      bitsin(e, 3000);
+      bekle(tel.son().equals("Elektronik pilim yüzde 40, motor pilim yüzde 80."), "pil sorusu: " + tel.son());
+      bekle(e.pilUyarisi(govde.durum(), 1000) == null, "pil iyiyken uyarı yok");
+      ham.alHam("/benzetim/olcer?pilE=1430");                     // 7,15 V: hücre başına 3,575 V, yüzde 15
+      for (int i = 0; i < 200 && Json.tam(govde.durum(), "olcer.pilEYuzde", 99) > 15; i++) uyu(100);
+      Map<String, Object> dusukPil = govde.durum();
+      String u1s = e.pilUyarisi(dusukPil, 60000);
+      bekle(u1s != null && u1s.startsWith("Pilim azaldı, yüzde 1") && e.pilUyarisi(dusukPil, 120000) == null, "pil azalınca bir kez uyarır: " + u1s);
+      bekle(e.pilUyarisi(dusukPil, 60000 + 16 * 60000L) != null, "on beş dakika sonra yeniden uyarır");
+      e.isle("pil durumu");
+      bitsin(e, 3000);
+      bekle(tel.son().endsWith("Şarj etme zamanı yaklaşıyor."), "pil azken soru: " + tel.son());
+      ham.alHam("/benzetim/olcer?pilM=1200");                     // motor pili 6,0 V: hücre başına 3,0 V, bitmek üzere
+      for (int i = 0; i < 300 && !Json.dogru(govde.durum(), "olcer.pilKritik"); i++) uyu(100);
+      bekle(Json.dogru(govde.durum(), "olcer.pilKritik"), "pil bitmek üzere: kart görür");
+      sozOnce = tel.sozler.size();
+      e.isle("ileri git");
+      bitsin(e, 4000);
+      bekle(Math.abs(konum()[1]) < 1 && motor()[0] == 0 && tel.son().equals("Pilim bitmek üzere, yürüyemiyorum. Beni şarj eder misin?"), "pil bitmek üzereyken yürümez: " + tel.son());
+      e.isle("geri git");
+      bitsin(e, 4000);
+      bekle(Math.abs(konum()[1]) < 1 && motor()[0] == 0, "pil bitmek üzereyken geri de gitmez");
+      e.isle("selam ver");
+      bitsin(e, 8000);
+      bekle(!tel.son().contains("Robota ulaşamıyorum"), "pil bitmek üzereyken baş ve kol hareketleri yapılır");
+      Map<String, Object> bitik = govde.durum();
+      String k1s = e.pilUyarisi(bitik, 40 * 60000L);
+      bekle(k1s != null && k1s.startsWith("Pilim bitmek üzere") && e.pilUyarisi(bitik, 42 * 60000L) == null && e.pilUyarisi(bitik, 46 * 60000L) != null, "bitmek üzereyken beş dakikada bir uyarır");
+      e.isle("durum nedir");
+      bitsin(e, 3000);
+      bekle(tel.son().equals("Pilim bitmek üzere; şarj edilmem gerek."), "durum sorusu pili söyler: " + tel.son());
+      ham.alHam("/benzetim/olcer?pilE=-1&pilM=-1&tof=0&kose=0&x1=-100000&x2=100000&y1=-100000&y2=100000");
+      govde.ayarYaz("pil.e", 0, false);
+      govde.ayarYaz("pil.m", 0, false);
+      for (int i = 0; i < 100 && Json.dogru(govde.durum(), "olcer.pilKritik"); i++) uyu(100);
+      sozOnce = tel.sozler.size();
+      e.isle("biraz ileri");
+      bitsin(e, 4000);
+      bekle(konum()[1] > 8 && tel.sozler.size() == sozOnce, "ölçerler çıkarılınca eskisi gibi yürür");
+
       System.out.println("6. Robot yokken");
       benzetim.destroyForcibly().waitFor();
       sozOnce = tel.sozler.size();

@@ -65,7 +65,12 @@ public final class Govde extends Kart implements Closeable {
 
   /** Artı derece sağa. Dönüşün süreceği süreyi (ms) döndürür. */
   public int don(int derece) throws IOException {
-    return Json.tam(al("/api/don?derece=" + derece), "ms", 0);
+    return Json.tam(donCevap(derece), "ms", 0);
+  }
+
+  /** Dönüş isteğinin cevabı: "ms" dönüş süresi; dönülecek taraf doluysa "ms" 0 olur ve "engel" alanı nedeni verir. */
+  public Map<String, Object> donCevap(int derece) throws IOException {
+    return al("/api/don?derece=" + derece);
   }
 
   /** Açı vermek istemediğiniz eklem için Double.NaN verin. hiz 0 ise ayardaki hız kullanılır. */

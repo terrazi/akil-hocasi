@@ -84,6 +84,10 @@ async function durum(){
   (a.apAcik?' · kendi ağı: '+a.apAd:'')+'<br>Tekerlekler '+d.motor.sol+' / '+d.motor.sag+' · baş '+d.servo.pan+'° / '+d.servo.tilt+
   '° · kollar '+d.servo.solKol+'° / '+d.servo.sagKol+'°'+(d.hareket?' · hareket: '+d.hareket:'')+(d.uyku?' · uykuda':'')+
   '<br>Göz kartı: '+(d.goz.ip||'bulunamadı')+' · boş bellek '+Math.round((s.bellek||0)/1024)+' KB · son açılış: '+s.sifirlama;
+ const o=d.olcer||{},pil=(v,y)=>v>=0?(v/1000).toFixed(1)+' V (%'+y+')':'ölçer yok';
+ m+='<br>Ölçerler: ön mesafe '+(o.mesafe>=0?(o.mesafe>=2000?'açık':Math.round(o.mesafe/10)+' cm'):(s.mesafeOlcer?'kapalı':'ölçer yok'))+
+  ' · köşeler '+(o.sol?'SOL dolu':'sol açık')+' / '+(o.sag?'SAĞ dolu':'sağ açık')+' · pil E '+pil(o.pilE,o.pilEYuzde)+' · pil M '+pil(o.pilM,o.pilMYuzde);
+ if(o.engel)m+='<br><span class="uyari">'+({on:'Önde engel var',sol:'Sol ön köşede engel var',sag:'Sağ ön köşede engel var',pil:'Pil bitmek üzere'}[o.engel]||o.engel)+': ileri gidilmiyor.</span>';
  if(s.servoKarti===false)m+='<br><span class="uyari">Servo kartı (PCA9685) bulunamadı: SDA 21, SCL 22 ve 3V3 kablolarına bakın.</span>';
  if(s.mikrofon===false)m+='<br><span class="uyari">Mikrofonlar başlatılamadı.</span>';
  if(s.cokme>0)m+='<br><span class="uyari">Beklenmeyen yeniden başlama sayısı: '+s.cokme+'</span>';
@@ -95,7 +99,7 @@ async function hareketler(){
 }
 async function ayarlar(){
  const d=await ist('/api/ayar?liste=1');if(!d.tamam)return;
- const g={hareket:'Hareket',servo:'Baş ve kollar',ses:'Ses',isik:'Işık',ag:'Ağ'};let son='',h='';
+ const g={hareket:'Hareket',servo:'Baş ve kollar',ses:'Ses',isik:'Işık',ag:'Ağ',olcer:'Engel, mesafe ve pil ölçerler'};let son='',h='';
  h+='<tr><td>Robotun adı</td><td><input type="text" value="'+d.ad+'" onchange="ayar(\'ad\',value)"></td></tr>';
  h+='<tr><td>Kendi ağının şifresi</td><td><input type="text" value="'+d['ap.sifre']+'" onchange="ayar(\'ap.sifre\',value)"></td></tr>';
  for(const a of d.ayarlar){

@@ -12,6 +12,8 @@
 #include <esp_system.h>
 #include <lwip/sockets.h>
 
+#include <VL53L0X.h>
+
 #include "cekirdek.h"
 #include "driver/i2s_std.h"
 #include "hal/dac_ll.h"
@@ -27,6 +29,10 @@ static const int P_MIK_VDD[2] = {23, 13}, P_MIK_SCK[2] = {32, 27}, P_MIK_WS[2] =
 static const int P_KART_LED = 2;
 static const uint8_t PCA_ADRES = 0x40;
 static const int PCA_ISIK[ISIK_SAYISI] = {5, 4, 6};  // PCA9685 4: sarı, 5: kırmızı, 6: yeşil lamba
+// İsteğe bağlı ölçerler (montaj kılavuzu, Bölüm 11). Takılı olmayanlar robotu etkilemez.
+static const uint8_t TOF_ADRES = 0x29;       // ön lazer mesafe ölçer (VL53L0X): servo kartıyla aynı SDA/SCL hattında
+static const int P_KOSE[2] = {26, 4};        // ön köşe kızılötesi engel ölçerleri: sol, sağ (modülün OUT ucu)
+static const int P_PIL[2] = {36, 39};        // gerilim ölçerlerin S ucu: elektronik pili (E), motor pili (M); yalnız giriş pinleri
 
 static WebServer sunucu(KAPI_HTTP);
 static HTTPUpdateServer guncelleyici;
@@ -271,6 +277,61 @@ static void tarafYaz(int i, int v) {
   else { ledcWrite(a, 0); ledcWrite(b, -v); }
 }
 
+// ------------------------------------------------------------------ ölçerler
+static VL53L0X tof;
+static bool tofVar = false;
+static int tofMm = -1, pilCikisMv[2] = {-1, -1};
+static uint32_t tofSonOlcum = 0, tofSonDeneme = 0;
+
+static bool tofBasla() {
+  Wire.beginTransmission(TOF_ADRES);
+  if (Wire.endTransmission() != 0) return false;  // takılı değil
+  tof.setBus(&Wire);
+  tof.setTimeout(80);
+  if (!tof.init()) return false;
+  tof.startContinuous(50);  // 50 ms'de bir ölçüm
+  tofSonOlcum = millis();
+  return true;
+}
+
+// Beklemeden okur: yeni ölçüm hazırsa alır. Yarım saniye ölçüm gelmezse ölçer kopmuş sayılır; beş saniyede bir yeniden aranır.
+static void olcerDongu(uint32_t t) {
+  static uint32_t sonTof = 0, sonPil = 0;
+  if (t - sonTof >= 10) {
+    sonTof = t;
+    if (!tofVar) {
+      if (t - tofSonDeneme >= 5000 || tofSonDeneme == 0) {
+        tofSonDeneme = t ? t : 1;
+        tofVar = tofBasla();
+      }
+    } else {
+      uint8_t hazir = tof.readReg(VL53L0X::RESULT_INTERRUPT_STATUS);
+      if (tof.last_status == 0 && (hazir & 0x07) != 0) {
+        uint16_t mm = tof.readReg16Bit(VL53L0X::RESULT_RANGE_STATUS + 10);
+        bool okundu = tof.last_status == 0;
+        tof.writeReg(VL53L0X::SYSTEM_INTERRUPT_CLEAR, 0x01);
+        if (okundu) {
+          tofMm = mm;
+          tofSonOlcum = t;
+        }
+      }
+      if (t - tofSonOlcum > 500) {
+        tofVar = false;
+        tofMm = -1;
+        tofSonDeneme = t ? t : 1;
+      }
+    }
+  }
+  if (t - sonPil >= 250) {  // pil gerilimleri: sekiz okumanın ortalaması
+    sonPil = t;
+    for (int h = 0; h < 2; h++) {
+      uint32_t toplam = 0;
+      for (int i = 0; i < 8; i++) toplam += analogReadMilliVolts(P_PIL[h]);
+      pilCikisMv[h] = (int)(toplam / 8);
+    }
+  }
+}
+
 class KartDonanimi : public Donanim {
  public:
   int frekans = 1000;
@@ -337,6 +398,9 @@ class KartDonanimi : public Donanim {
   std::string ekDurum() override;
   void yenidenBaslat() override { yenidenZamani = millis() + 500; }
   uint32_t yenidenZamani = 0;
+  int onMesafeMm() override { return tofVar ? tofMm : -1; }
+  bool koseHam(int taraf) override { return digitalRead(P_KOSE[taraf]) == HIGH; }
+  int pilOlcerMv(int hat) override { return pilCikisMv[hat]; }
 
  private:
   int isik_[ISIK_SAYISI] = {0, 0, 0};
@@ -493,15 +557,15 @@ static String agDurumMetni() {
 
 std::string KartDonanimi::ekDurum() {
   bool bagli = WiFi.status() == WL_CONNECTED;
-  char b[420];
+  char b[460];
   snprintf(b, sizeof b,
            "\"ag\":{\"durum\":\"%s\",\"ssid\":\"%s\",\"ip\":\"%s\",\"rssi\":%d,\"apAcik\":%s,\"apAd\":\"%s\",\"apIp\":\"%s\",\"apIstemci\":%d},"
-           "\"sistem\":{\"bellek\":%u,\"enAzBellek\":%u,\"sifirlama\":\"%s\",\"cokme\":%d,\"servoKarti\":%s,\"mikrofon\":%s,\"mikHata\":%d}",
+           "\"sistem\":{\"bellek\":%u,\"enAzBellek\":%u,\"sifirlama\":\"%s\",\"cokme\":%d,\"servoKarti\":%s,\"mikrofon\":%s,\"mikHata\":%d,\"mesafeOlcer\":%s}",
            agDurumMetni().c_str(), bagli ? jsonKacis(WiFi.SSID().c_str()).c_str() : "",
            bagli ? WiFi.localIP().toString().c_str() : "", bagli ? (int)WiFi.RSSI() : 0, apAcik ? "true" : "false",
            apAdi.c_str(), apAcik ? WiFi.softAPIP().toString().c_str() : "", apAcik ? (int)WiFi.softAPgetStationNum() : 0,
            (unsigned)ESP.getFreeHeap(), (unsigned)ESP.getMinFreeHeap(), sifirlamaNedeni, cokmeSayisi,
-           pcaVar ? "true" : "false", mikKuruldu ? "true" : "false", (int)mikOkumaHatasi);
+           pcaVar ? "true" : "false", mikKuruldu ? "true" : "false", (int)mikOkumaHatasi, tofVar ? "true" : "false");
   return b;
 }
 
@@ -664,6 +728,11 @@ void setup() {
   Wire.begin(P_SDA, P_SCL, 400000);
   Wire.setTimeOut(20);
   pcaVar = pcaBasla();
+  for (int i = 0; i < 2; i++) {
+    pinMode(P_KOSE[i], INPUT_PULLUP);  // modül takılı değilse pin yüksekte kalır: "engel yok"
+    analogSetPinAttenuation(P_PIL[i], ADC_11db);
+  }
+  olcerDongu(millis());  // ön mesafe ölçer takılıysa ilk istekten önce hazır olsun
 
   hKilit = xSemaphoreCreateMutex();
   hTampon = (uint8_t*)malloc(H_BOY);
@@ -710,6 +779,7 @@ void loop() {
   }
   sunucu.handleClient();
   komutKapisi();
+  olcerDongu(t);
   robot.guncelle();
   // 80 ms'den kısa sesler ön bellek dolmadan da çalınsın
   if (!hCaliyor && hYaz != hOku && millis() - hSonYazma > 120) hCaliyor = true;

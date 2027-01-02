@@ -127,7 +127,7 @@ public final class AgSinama {
 
       System.out.println("3. Ayarlar");
       List<Kart.Ayar> ay = govde.ayarlar();
-      bekle(ay.size() == 49 && ay.get(0).anahtar.equals("motor.solTers") && ay.get(0).acKapa() && !ay.get(2).acKapa() && ay.get(2).enCok == 220, "gövde ayar listesi");
+      bekle(ay.size() == 58 && ay.get(0).anahtar.equals("motor.solTers") && ay.get(0).acKapa() && !ay.get(2).acKapa() && ay.get(2).enCok == 220, "gövde ayar listesi");
       govde.ayarYaz("ad", "Karabaş", true);
       govde.ayarYaz("ses.duzey", 100, false);
       bekle(Json.metin(govde.durum(), "ad", "").equals("Karabaş") && Json.tam(govde.durum(), "ses.duzey", 0) == 100, "ayar yazma ve Türkçe ad");

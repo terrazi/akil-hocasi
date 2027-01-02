@@ -51,6 +51,15 @@ const AyarTanim AYAR_TANIM[A_SAYI] = {
     {"isik.konus", "isik", "Hoparlörden ses çıkarken sarı lamba yanıp sönsün", 0, 1, 1},
     {"isik.bosta", "isik", "Durum lambaları (kırmızı açık, yeşil telefon bağlı, sarı konuşma ve dinleme)", 0, 1, 1},
     {"ap.hep", "ag", "Robotun kendi Wi-Fi ağı hep açık kalsın", 0, 1, 0},
+    {"engel.on", "olcer", "Ön mesafe ölçer takılıysa kullan (duvara gelmeden dur)", 0, 1, 1},
+    {"engel.onCm", "olcer", "Önde bu kadar santim kalınca dur", 5, 80, 18},
+    {"engel.kose", "olcer", "Sağ ve sol ön köşe engel ölçerleri takılı", 0, 1, 0},
+    {"engel.koseTers", "olcer", "Köşe ölçerleri engel görünce 1 veriyorsa aç (çoğu modül 0 verir)", 0, 1, 0},
+    {"pil.e", "olcer", "Elektronik pilinde (E) gerilim ölçer takılı", 0, 1, 0},
+    {"pil.m", "olcer", "Motor pilinde (M) gerilim ölçer takılı", 0, 1, 0},
+    {"pil.oran", "olcer", "Gerilim ölçerin bölme oranı x10 (0-25 V modülde 50)", 10, 200, 50},
+    {"pil.hucre", "olcer", "Bir pil yuvasındaki pil sayısı", 1, 4, 2},
+    {"pil.koruma", "olcer", "Pil bitmek üzereyken yürümeyi durdur", 0, 1, 1},
 };
 
 // ---------------------------------------------------------------- hazır hareketler
@@ -252,8 +261,89 @@ void Robot::basla() {
 
 // ---------------------------------------------------------------- motorlar
 
+// ---------------------------------------------------------------- ölçerler: çarpmadan durma ve pil
+
+// Tek lityum pilin (18650) geriliminden kalan yüzde; yük altında biraz düşük görünür.
+int Robot::hucreYuzde(int mv) {
+  static const int nokta[][2] = {{3300, 0}, {3500, 10}, {3650, 20}, {3750, 40}, {3850, 60}, {4000, 80}, {4150, 100}};
+  const int n = (int)(sizeof nokta / sizeof nokta[0]);
+  if (mv <= nokta[0][0]) return 0;
+  for (int i = 1; i < n; i++)
+    if (mv <= nokta[i][0]) return nokta[i - 1][1] + (mv - nokta[i - 1][0]) * (nokta[i][1] - nokta[i - 1][1]) / (nokta[i][0] - nokta[i - 1][0]);
+  return 100;
+}
+
+int Robot::pilYuzde(int hat) const {
+  if (pilMv_[hat] < 0) return -1;
+  return hucreYuzde(pilMv_[hat] / ayar_[A_PIL_HUCRE]);
+}
+
+void Robot::olcerGuncelle(uint32_t simdi) {
+  // Ön mesafe: en az 60 ms boyunca (ölçer 50 ms'de bir ölçer: iki ölçüm) eşiğin altında kalmalı
+  int mm = ayar_[A_ENGEL_ON] ? d_.onMesafeMm() : -1;
+  onMm_ = mm;
+  if (mm >= 0 && mm < ayar_[A_ENGEL_ONCM] * 10) {
+    if (onYakinBas_ == 0) onYakinBas_ = simdi ? simdi : 1;
+    onYakin_ = simdi - onYakinBas_ >= 60;
+  } else {
+    onYakinBas_ = 0;
+    onYakin_ = false;
+  }
+  // Ön köşeler: üç ardışık okuma
+  for (int i = 0; i < 2; i++) {
+    bool engel = ayar_[A_ENGEL_KOSE] && (d_.koseHam(i) == (ayar_[A_ENGEL_KOSETERS] != 0));
+    if (engel) {
+      if (koseSay_[i] < 100) koseSay_[i]++;
+    } else {
+      koseSay_[i] = 0;
+    }
+    koseEngel_[i] = koseSay_[i] >= 3;
+  }
+  // Pil: yarım saniyede bir, yumuşatılarak (motor kalkışındaki anlık düşüşler yüzdeyi oynatmasın)
+  if (simdi - sonPil_ >= 500 || sonPil_ == 0) {
+    sonPil_ = simdi ? simdi : 1;
+    bool dusuk = false;
+    for (int h = 0; h < 2; h++) {
+      int cikis = ayar_[h == 0 ? A_PIL_E : A_PIL_M] ? d_.pilOlcerMv(h) : -1;
+      if (cikis < 0) {
+        pilMv_[h] = -1;
+        continue;
+      }
+      int pil = cikis * ayar_[A_PIL_ORAN] / 10;
+      pilMv_[h] = pilMv_[h] < 0 ? pil : (pilMv_[h] * 4 + pil) / 5;
+      int hucre = pilMv_[h] / ayar_[A_PIL_HUCRE];
+      if (hucre > 1500 && hucre < 3100) dusuk = true;  // 1,5 V altı: ölçer bağlı değil ya da pil takılı değil; bitmiş pil sayılmaz
+    }
+    if (!dusuk) pilDusuk_ = 0;
+    else if (pilDusuk_ == 0) pilDusuk_ = simdi ? simdi : 1;
+    pilKritik_ = ayar_[A_PIL_KORUMA] && pilDusuk_ != 0 && simdi - pilDusuk_ >= 3000;  // üç saniye boyunca düşükse
+  }
+}
+
+// İleri gidiş: önde ya da ön köşelerde engel varsa; yerinde dönüş: dönülen taraftaki köşe doluysa. Geri gidiş engellenmez.
+const char* Robot::engelBul(float sol, float sag) const {
+  float ileri = (sol + sag) / 2, donus = (sol - sag) / 2;  // dönüş artıysa sağa
+  if (ileri == 0 && donus == 0) return "";
+  if (pilKritik_) return "pil";
+  if (ileri > 0) {
+    if (onYakin_) return "on";
+    if (koseEngel_[0]) return "sol";
+    if (koseEngel_[1]) return "sag";
+  } else if (ileri == 0) {
+    if (donus > 0 && koseEngel_[1]) return "sag";
+    if (donus < 0 && koseEngel_[0]) return "sol";
+  }
+  return "";
+}
+
 void Robot::sur(float sol, float sag, int ms) {
   float az = (float)ayar_[A_M_AZAMI];
+  const char* engel = engelBul(sol, sag);
+  if (engel[0]) {  // çarpacaksa hiç başlamaz
+    engelNeden_ = engel;
+    engelZaman_ = d_.simdiMs();
+    sol = sag = 0;
+  }
   motorHedef_[0] = sinirla(sol, -az, az);
   motorHedef_[1] = sinirla(sag, -az, az);
   if (ms <= 0) ms = ayar_[A_SUR_VARS];
@@ -284,6 +374,19 @@ void Robot::motorGuncelle(float dt, uint32_t simdi) {
   if (motorSureli_ && (int32_t)(simdi - motorBitis_) >= 0) {
     motorHedef_[0] = motorHedef_[1] = 0;
     motorSureli_ = false;
+  }
+  const char* engel = engelBul(motorHedef_[0], motorHedef_[1]);
+  if (engel[0]) {  // giderken önüne engel çıktı: telefonu beklemeden hemen durur
+    motorHedef_[0] = motorHedef_[1] = 0;
+    motorAkim_[0] = motorAkim_[1] = 0;
+    motorSureli_ = false;
+    hareket_ = -1;
+    engelNeden_ = engel;
+    engelZaman_ = simdi;
+    engelDurma_++;
+    isikGecici(ISIK_YANSON, 1, 800);  // kırmızı lamba kısa süre yanıp söner
+  } else if (engelNeden_[0] && simdi - engelZaman_ > 1500 && !engelBul(1, 1)[0]) {
+    engelNeden_ = "";  // önü açıldı
   }
   int duty[2];
   for (int i = 0; i < 2; i++) {
@@ -590,6 +693,7 @@ void Robot::guncelle() {
   if (gecen >= 10) {
     sonAdim_ = simdi;
     float dt = (gecen > 100 ? 100 : gecen) / 1000.0f;  // uzun bir takılma servoları sıçratmasın
+    olcerGuncelle(simdi);
     hareketGuncelle(simdi);
     motorGuncelle(dt, simdi);
     servoGuncelle(dt, simdi);
@@ -610,7 +714,7 @@ std::string Robot::durumJson() {
   int ms = 0, mg = 0;
   d_.mikSeviye(ms, mg);
   int kalan = motorSureli_ ? (int)(motorBitis_ - simdi) : 0;
-  char b[900];
+  char b[1300];
   snprintf(b, sizeof b,
            "{\"tamam\":true,\"surum\":\"%s\",\"ad\":\"%s\",\"calisma\":%lu,"
            "\"motor\":{\"sol\":%d,\"sag\":%d,\"hedefSol\":%d,\"hedefSag\":%d,\"kalanMs\":%d},"
@@ -619,7 +723,9 @@ std::string Robot::durumJson() {
            "\"ses\":{\"bekleyenMs\":%d,\"duzey\":%d,\"kopek\":%d},"
            "\"mik\":{\"acik\":%s,\"sol\":%d,\"sag\":%d,\"hedef\":\"%s\"},"
            "\"isik\":[%d,%d,%d],\"don\":{\"tur\":%d,\"hiz\":%d},"
-           "\"goz\":{\"ip\":\"%s\"}",
+           "\"goz\":{\"ip\":\"%s\"},"
+           "\"olcer\":{\"mesafe\":%d,\"sol\":%s,\"sag\":%s,\"engel\":\"%s\",\"durma\":%d,\"esikCm\":%d,"
+           "\"pilE\":%d,\"pilEYuzde\":%d,\"pilM\":%d,\"pilMYuzde\":%d,\"pilKritik\":%s,\"ileriEngel\":\"%s\"}",
            SURUM, jsonKacis(ad_).c_str(), (unsigned long)(simdi - basZaman_),
            (int)lroundf(motorAkim_[0]), (int)lroundf(motorAkim_[1]), (int)lroundf(motorHedef_[0]),
            (int)lroundf(motorHedef_[1]), kalan < 0 ? 0 : kalan,
@@ -628,7 +734,9 @@ std::string Robot::durumJson() {
            d_.hoparlorBekleyenMs(), ayar_[A_SES_DUZEY], ayar_[A_SES_KOPEK],
            mikAcik_ ? "true" : "false", ms, mg, jsonKacis(mikIp_).c_str(),
            sonIsik_[0] < 0 ? 0 : sonIsik_[0], sonIsik_[1] < 0 ? 0 : sonIsik_[1], sonIsik_[2] < 0 ? 0 : sonIsik_[2],
-           ayar_[A_DON_TUR], ayar_[A_DON_HIZ], gozVar_ ? jsonKacis(gozIp_).c_str() : "");
+           ayar_[A_DON_TUR], ayar_[A_DON_HIZ], gozVar_ ? jsonKacis(gozIp_).c_str() : "",
+           onMm_, koseEngel_[0] ? "true" : "false", koseEngel_[1] ? "true" : "false", engelNeden_, engelDurma_, ayar_[A_ENGEL_ONCM],
+           pilMv_[0], pilYuzde(0), pilMv_[1], pilYuzde(1), pilKritik_ ? "true" : "false", engelBul(1, 1));
   std::string c = b;
   std::string ek = d_.ekDurum();
   if (!ek.empty()) c += "," + ek;
@@ -671,7 +779,9 @@ int Robot::istek(const std::string& yol, const Param& p, const std::string& ip, 
     if (sayi("sol", sol) < 0 || sayi("sag", sag) < 0 || sayi("ms", ms) < 0) { c = hataJson("sol, sag ve ms sayı olmalı"); return 400; }
     hareket_ = -1;
     sur((float)sol, (float)sag, (int)ms);
-    c = TAMAM;
+    const char* engel = engelBul((float)sol, (float)sag);
+    if (engel[0]) c = std::string("{\"tamam\":true,\"engel\":\"") + engel + "\"}";  // gidilmedi: önde ya da köşede engel (ya da pil bitik)
+    else c = TAMAM;
     return 200;
   }
   if (yol == "/api/don") {  // artı derece = sağa; süre "don.tur" ayarından hesaplanır
@@ -680,6 +790,13 @@ int Robot::istek(const std::string& yol, const Param& p, const std::string& ip, 
     float h = sinirla((float)hiz, 30, 100);
     double ms = fabs(derece) / 360.0 * ayar_[A_DON_TUR] * ayar_[A_DON_HIZ] / h;
     if (ms > 20000) ms = 20000;
+    const char* engel = engelBul(derece > 0 ? h : -h, derece > 0 ? -h : h);
+    if (engel[0]) {  // dönülecek taraftaki köşe dolu
+      engelNeden_ = engel;
+      engelZaman_ = simdi;
+      c = std::string("{\"tamam\":true,\"ms\":0,\"engel\":\"") + engel + "\"}";
+      return 200;
+    }
     hareket_ = -1;
     motorHedef_[0] = derece > 0 ? h : -h;
     motorHedef_[1] = -motorHedef_[0];

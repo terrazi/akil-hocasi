@@ -38,6 +38,8 @@ enum AyarNo {
   A_SES_DUZEY, A_SES_KOPEK, A_SES_ACILIS, A_MIK_KAZANC,
   A_ISIK_ACIK, A_ISIK_PARLAK, A_ISIK_KONUS, A_ISIK_BOSTA,
   A_AP_HEP,
+  A_ENGEL_ON, A_ENGEL_ONCM, A_ENGEL_KOSE, A_ENGEL_KOSETERS,
+  A_PIL_E, A_PIL_M, A_PIL_ORAN, A_PIL_HUCRE, A_PIL_KORUMA,
   A_SAYI
 };
 extern const AyarTanim AYAR_TANIM[A_SAYI];
@@ -64,6 +66,10 @@ class Donanim {
   virtual bool agBagli() = 0;                       // telefonun ulaşabileceği bir ağ var mı
   virtual std::string ekDurum() = 0;                // durum cevabına eklenecek JSON parçası
   virtual void yenidenBaslat() = 0;
+  // Ölçerler (isteğe bağlı parçalar). Takılı olmayan ölçer için varsayılan değerler "yok" demektir; robot eskisi gibi çalışır.
+  virtual int onMesafeMm() { return -1; }             // ön lazer mesafe ölçer: milimetre; -1 = ölçer yok ya da okunamıyor
+  virtual bool koseHam(int /*taraf*/) { return true; }  // ön köşe engel ölçerinin pini (0 sol, 1 sağ): true = yüksek seviye
+  virtual int pilOlcerMv(int /*hat*/) { return -1; }  // gerilim ölçerin çıkışı (0 elektronik pili, 1 motor pili): milivolt; -1 = okunamıyor
 };
 
 class Robot {
@@ -89,6 +95,15 @@ class Robot {
   bool hareketSuruyor() const { return hareket_ >= 0; }
   bool sesUretiliyor() const { return ses_.tur != SES_YOK; }
   bool uykuda() const { return uyku_; }
+  // Ölçerler
+  int onMesafe() const { return onMm_; }                 // mm; -1 = yok ya da kapalı
+  bool koseEngel(int taraf) const { return koseEngel_[taraf]; }
+  const char* engelNedeni() const { return engelNeden_; }  // "", "on", "sol", "sag", "pil": şu an ileri gitmeyi ya da dönmeyi engelleyen şey
+  int engelDurma() const { return engelDurma_; }         // açılıştan beri kaç kez kendiliğinden durdu
+  int pilMv(int hat) const { return pilMv_[hat]; }       // pilin gerilimi (mV); -1 = ölçer yok
+  int pilYuzde(int hat) const;                           // 0..100; -1 = ölçer yok
+  bool pilKritik() const { return pilKritik_; }
+  static int hucreYuzde(int hucreMv);                    // tek lityum pilin geriliminden kalan yüzde
   int aciUs(int kanal, float derece) const;
   // Donanım yeniden bağlandığında (servo kartı, motor koruması) son değerleri baştan yazdırır
   void yenidenYaz() {
@@ -125,6 +140,8 @@ class Robot {
   float sesOrnek();
   void isikGuncelle(uint32_t simdi);
   void isikGecici(int kip, int maske, int ms);
+  void olcerGuncelle(uint32_t simdi);
+  const char* engelBul(float sol, float sag) const;  // bu tekerlek hızlarıyla gidilirse çarpılacak şey; yoksa ""
 
   Donanim& d_;
   int ayar_[A_SAYI];
@@ -166,6 +183,18 @@ class Robot {
 
   uint32_t sonTemas_ = 0;
   bool temasVar_ = false;
+
+  // Ölçerler: ön mesafe, ön köşe engel ölçerleri, pil gerilimleri
+  int onMm_ = -1;
+  bool onYakin_ = false;     // ön mesafe en az 60 ms'dir eşiğin altında (tek bir hatalı okuma robotu durdurmasın)
+  uint32_t onYakinBas_ = 0;
+  bool koseEngel_[2] = {false, false};
+  int koseSay_[2] = {0, 0};
+  const char* engelNeden_ = "";
+  int engelDurma_ = 0;
+  uint32_t engelZaman_ = 0, sonPil_ = 0, pilDusuk_ = 0;
+  int pilMv_[2] = {-1, -1};
+  bool pilKritik_ = false;
 };
 
 }  // namespace kopek

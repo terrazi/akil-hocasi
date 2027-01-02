@@ -25,6 +25,12 @@ struct Sahte : Donanim {
   int mikKapi = 0, mikKazanc = -1;
   bool ag = true;
   bool yeniden = false;
+  // ölçerler: -1 / yüksek seviye = takılı değil
+  int onMm = -1, pilCikis[2] = {-1, -1}, onOkuma = 0;
+  bool kose[2] = {true, true};
+  int onMesafeMm() override { onOkuma++; return onMm; }
+  bool koseHam(int taraf) override { return kose[taraf]; }
+  int pilOlcerMv(int hat) override { return pilCikis[hat]; }
 
   uint32_t simdiMs() override { return t; }
   void motorYaz(int s, int g) override { mSol = s; mSag = g; motorYazma++; }
@@ -343,6 +349,126 @@ int main() {
     BEKLE(d.mSol > 0);                                     // sarma sırasında durmadı
     d.ilerle(r3, 1500); BEKLE(d.mSol == 0);                // süresi dolunca durdu
     ist(r3, "/api/servo?pan=30"); d.ilerle(r3, 1000); BEKLE(fabsf(r3.servoKonum(PAN) - 30) < 0.01f);
+  }
+
+  printf("Ölçerler: çarpmadan durma ve pil\n");
+  {
+    Sahte d; Robot r(d); r.basla(); d.ilerle(r, 5000);
+    // hiçbir ölçer takılı değilken: eskisi gibi
+    ist(r, "/api/sur?sol=50&sag=50&ms=3000"); d.ilerle(r, 500);
+    BEKLE(d.mSol > 0 && d.mSag > 0 && r.onMesafe() == -1 && r.engelNedeni()[0] == 0 && r.engelDurma() == 0);
+    BEKLE(icerir(ist(r, "/api/durum"), "\"olcer\":{\"mesafe\":-1,\"sol\":false,\"sag\":false,\"engel\":\"\",\"durma\":0,\"esikCm\":18,\"pilE\":-1,\"pilEYuzde\":-1,\"pilM\":-1,\"pilMYuzde\":-1,\"pilKritik\":false,\"ileriEngel\":\"\"}"));
+    ist(r, "/api/dur"); d.ilerle(r, 300);
+
+    // ön mesafe ölçer: önü açıkken gider, duvar yaklaşınca kendiliğinden durur
+    d.onMm = 900;
+    ist(r, "/api/sur?sol=50&sag=50&ms=4000"); d.ilerle(r, 600);
+    BEKLE(d.mSol > 0 && r.onMesafe() == 900);
+    d.onMm = 170;  // eşik 18 cm
+    d.ilerle(r, 30); BEKLE(d.mSol > 0);                    // tek bir anlık okuma durdurmaz
+    d.ilerle(r, 100);
+    BEKLE(d.mSol == 0 && d.mSag == 0 && r.motorSol() == 0);  // 60 ms sürünce durur
+    BEKLE(std::string(r.engelNedeni()) == "on" && r.engelDurma() == 1);
+    BEKLE(icerir(ist(r, "/api/durum"), "\"mesafe\":170") && icerir(ist(r, "/api/durum"), "\"engel\":\"on\",\"durma\":1"));
+    BEKLE(icerir(ist(r, "/api/durum"), "\"ileriEngel\":\"on\""));   // telefon "şu an ileri gidilemez"i buradan görür
+    // engel dururken yeniden ileri: başlamaz, cevapta bildirilir; geri gitmek ve dönmek serbest
+    BEKLE(icerir(ist(r, "/api/sur?sol=50&sag=50&ms=1000"), "\"engel\":\"on\"")); d.ilerle(r, 300);
+    BEKLE(d.mSol == 0 && d.mSag == 0 && r.engelDurma() == 1);   // başlamayan komut durma sayısını artırmaz
+    BEKLE(icerir(ist(r, "/api/sur?sol=30&sag=60&ms=1000"), "\"engel\":\"on\"")); d.ilerle(r, 200);
+    BEKLE(d.mSol == 0);                                    // eğri ileri de gidilmez
+    BEKLE(!icerir(ist(r, "/api/sur?sol=-50&sag=-50&ms=800"), "engel")); d.ilerle(r, 400);
+    BEKLE(d.mSol < 0 && d.mSag < 0);                       // geri gidebilir
+    ist(r, "/api/dur"); d.ilerle(r, 200);
+    BEKLE(icerir(ist(r, "/api/don?derece=90"), "\"ms\":") && !icerir(ist(r, "/api/don?derece=90"), "engel")); d.ilerle(r, 200);
+    BEKLE(d.mSol > 0 && d.mSag < 0);                       // yerinde dönebilir
+    ist(r, "/api/dur"); d.ilerle(r, 200);
+    // önü açılınca neden silinir, yeniden gidebilir
+    d.onMm = 600; d.ilerle(r, 1700);
+    BEKLE(r.engelNedeni()[0] == 0);
+    BEKLE(!icerir(ist(r, "/api/sur?sol=50&sag=50&ms=1000"), "engel")); d.ilerle(r, 300);
+    BEKLE(d.mSol > 0);
+    ist(r, "/api/dur"); d.ilerle(r, 200);
+    // menzil dışı (8190) "engel yok" demektir
+    d.onMm = 8190; ist(r, "/api/sur?sol=50&sag=50&ms=1000"); d.ilerle(r, 400); BEKLE(d.mSol > 0); ist(r, "/api/dur"); d.ilerle(r, 200);
+    // eşik ayarı
+    ist(r, "/api/ayar?engel.onCm=40"); d.onMm = 350;
+    ist(r, "/api/sur?sol=50&sag=50&ms=1000"); d.ilerle(r, 300); BEKLE(d.mSol == 0 && std::string(r.engelNedeni()) == "on");
+    // ayardan kapatılınca ölçer yok sayılır
+    ist(r, "/api/ayar?engel.on=0"); d.ilerle(r, 100);
+    BEKLE(r.onMesafe() == -1);
+    ist(r, "/api/sur?sol=50&sag=50&ms=1000"); d.ilerle(r, 300); BEKLE(d.mSol > 0); ist(r, "/api/dur"); d.ilerle(r, 200);
+    ist(r, "/api/ayar?engel.on=1&engel.onCm=18"); d.onMm = 900; d.ilerle(r, 1800);
+
+    // hazır hareket (gövdeyi de oynatan) sırasında engel: hareket kesilir
+    ist(r, "/api/hareket?ad=dans"); d.ilerle(r, 200);
+    BEKLE(r.hareketSuruyor());
+    d.onMm = 60; d.ilerle(r, 3000);
+    BEKLE(d.mSol <= 0 && d.mSag <= 0);                     // ileri itiş yok
+    d.onMm = 900; ist(r, "/api/dur?hepsi=1"); d.ilerle(r, 2000);
+
+    // köşe ölçerleri: kapalıyken yok sayılır (takılı olmayan pin rastgele okunsa da)
+    d.kose[0] = false;
+    ist(r, "/api/sur?sol=50&sag=50&ms=1000"); d.ilerle(r, 300); BEKLE(d.mSol > 0 && !r.koseEngel(0)); ist(r, "/api/dur"); d.ilerle(r, 200);
+    d.kose[0] = true;
+    ist(r, "/api/ayar?engel.kose=1"); d.ilerle(r, 100);
+    BEKLE(!r.koseEngel(0) && !r.koseEngel(1));             // modül engel yokken yüksek seviye verir
+    ist(r, "/api/sur?sol=50&sag=50&ms=4000"); d.ilerle(r, 500); BEKLE(d.mSol > 0);
+    int durmaOnce = r.engelDurma();
+    d.kose[1] = false;                                     // sağ ön köşede engel
+    d.ilerle(r, 60);
+    BEKLE(d.mSol == 0 && d.mSag == 0 && r.koseEngel(1) && std::string(r.engelNedeni()) == "sag" && r.engelDurma() == durmaOnce + 1);
+    BEKLE(icerir(ist(r, "/api/durum"), "\"sol\":false,\"sag\":true,\"engel\":\"sag\""));
+    BEKLE(icerir(ist(r, "/api/don?derece=90"), "\"ms\":0,\"engel\":\"sag\"")); d.ilerle(r, 200);
+    BEKLE(d.mSol == 0 && d.mSag == 0);                     // engelin olduğu tarafa dönmez
+    BEKLE(!icerir(ist(r, "/api/don?derece=-90"), "engel")); d.ilerle(r, 200);
+    BEKLE(d.mSol < 0 && d.mSag > 0);                       // öbür tarafa döner
+    ist(r, "/api/dur"); d.ilerle(r, 200);
+    // sağa dönerken köşeye engel girerse durur
+    d.kose[1] = true; d.ilerle(r, 1700);
+    ist(r, "/api/don?derece=180"); d.ilerle(r, 150); BEKLE(d.mSol > 0 && d.mSag < 0);
+    d.kose[1] = false; d.ilerle(r, 60);
+    BEKLE(d.mSol == 0 && d.mSag == 0 && std::string(r.engelNedeni()) == "sag");
+    d.kose[1] = true; d.ilerle(r, 1700);
+    // sol köşe: sola dönüş ve ileri engellenir, sağa dönüş serbest
+    d.kose[0] = false; d.ilerle(r, 60);
+    BEKLE(icerir(ist(r, "/api/sur?sol=40&sag=40&ms=500"), "\"engel\":\"sol\"") && icerir(ist(r, "/api/don?derece=-45"), "\"engel\":\"sol\"") && !icerir(ist(r, "/api/don?derece=45"), "engel"));
+    ist(r, "/api/dur"); d.kose[0] = true; d.ilerle(r, 1700);
+    // engelde 1 veren modül için ters ayarı
+    ist(r, "/api/ayar?engel.koseTers=1"); d.ilerle(r, 100);
+    BEKLE(r.koseEngel(0) && r.koseEngel(1));               // yüksek seviye artık "engel"
+    d.kose[0] = d.kose[1] = false; d.ilerle(r, 100);
+    BEKLE(!r.koseEngel(0) && !r.koseEngel(1));
+    ist(r, "/api/ayar?engel.koseTers=0&engel.kose=0"); d.kose[0] = d.kose[1] = true; d.ilerle(r, 100);
+
+    // pil: ölçer kapalıyken okunmaz; açılınca bölme oranıyla gerilim ve yüzde
+    d.pilCikis[0] = 1640; d.pilCikis[1] = 1500; d.ilerle(r, 700);
+    BEKLE(r.pilMv(0) == -1 && r.pilYuzde(0) == -1);
+    ist(r, "/api/ayar?pil.e=1&pil.m=1"); d.ilerle(r, 6000);
+    BEKLE(abs(r.pilMv(0) - 8200) <= 2 && r.pilYuzde(0) == 93 && abs(r.pilMv(1) - 7500) <= 2 && r.pilYuzde(1) == 40 && !r.pilKritik());
+    BEKLE(icerir(ist(r, "/api/durum"), "\"pilEYuzde\":93") && icerir(ist(r, "/api/durum"), "\"pilMYuzde\":40,\"pilKritik\":false"));
+    BEKLE(Robot::hucreYuzde(4200) == 100 && Robot::hucreYuzde(3300) == 0 && Robot::hucreYuzde(2500) == 0 && Robot::hucreYuzde(3750) == 40 && Robot::hucreYuzde(3700) == 30);
+    // motor pili bitmek üzere (hücre başına 3,0 V): üç saniye sürerse yürüme durur, geri de gitmez
+    ist(r, "/api/sur?sol=50&sag=50&ms=5000"); d.ilerle(r, 300); BEKLE(d.mSol > 0);
+    d.pilCikis[1] = 1200; d.ilerle(r, 2500);
+    BEKLE(d.mSol > 0 && !r.pilKritik());                   // anlık düşüş (motor kalkışı) durdurmaz
+    ist(r, "/api/dur"); d.ilerle(r, 12000);                // ölçüm yumuşatıldığı için düşüş birkaç saniyede görülür
+    BEKLE(r.pilKritik() && r.pilYuzde(1) == 0);
+    BEKLE(icerir(ist(r, "/api/sur?sol=50&sag=50&ms=500"), "\"engel\":\"pil\"")); d.ilerle(r, 200);
+    BEKLE(d.mSol == 0 && std::string(r.engelNedeni()) == "pil");
+    BEKLE(icerir(ist(r, "/api/sur?sol=-40&sag=-40&ms=500"), "\"engel\":\"pil\"") && icerir(ist(r, "/api/durum"), "\"pilKritik\":true"));
+    // koruma kapatılınca yürür
+    ist(r, "/api/ayar?pil.koruma=0"); d.ilerle(r, 700);
+    BEKLE(!r.pilKritik() && !icerir(ist(r, "/api/sur?sol=40&sag=40&ms=500"), "engel")); d.ilerle(r, 200); BEKLE(d.mSol > 0);
+    ist(r, "/api/dur"); ist(r, "/api/ayar?pil.koruma=1"); d.pilCikis[1] = 1500; d.ilerle(r, 25000);
+    BEKLE(!r.pilKritik() && abs(r.pilMv(1) - 7500) <= 5 && r.pilYuzde(1) >= 39 && r.pilYuzde(1) <= 40);
+    // ölçer açık ama kablo takılı değil (0 V civarı): bitmiş pil sayılmaz, yürümeyi engellemez
+    d.pilCikis[0] = 20; d.ilerle(r, 8000);
+    BEKLE(!r.pilKritik() && r.pilYuzde(0) == 0);
+    // başka bölme oranı ve pil sayısı
+    ist(r, "/api/ayar?pil.oran=110&pil.hucre=3"); d.pilCikis[0] = 1090; d.ilerle(r, 40000);
+    BEKLE(abs(r.pilMv(0) - 11990) <= 6 && r.pilYuzde(0) >= 78 && r.pilYuzde(0) <= 80);
+    // ayarlar kalıcı
+    BEKLE(icerir(d.kayit, "pil.oran=110") && icerir(d.kayit, "pil.e=1"));
   }
 
   printf("\n%d denetimden %d hata\n", adet, hata);

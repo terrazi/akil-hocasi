@@ -75,6 +75,8 @@ public final class Eylemci implements Closeable {
   /** Kamera karesinde yüz bulan parça (uygulama bağlar). Boşsa "gel" eskisi gibi bir metre ilerler; takip ve "bana bak" çalışmaz. */
   public volatile YuzBulucu yuzBulucu;
   private volatile boolean takipte = false;  // "beni takip et" sürüyor; yeni komut ya da "dur" bitirir
+  private String sonEngelSozu = "";          // aynı engel cümlesi art arda söylenmesin
+  private long sonEngelZamani = 0, sonPilUyarisi = 0, sonKritikUyarisi = 0;
   private double basPan, basTilt;            // arama ve takip sırasında başın son istenen açıları (yalnız iş parçacığı kullanır)
 
   public Eylemci(Govde govde, Telefon tel, Ogrenme ogrenme, Tercihler tercihler) {
@@ -310,36 +312,150 @@ public final class Eylemci implements Closeable {
     return (long) (cm / Math.max(1, cmSn) * 1000);
   }
 
-  /** ms < 0: "dur" denene ya da başka komut gelene kadar (en çok tercihteki süre). */
-  private void yuru(int yon, long ms, int n) throws IOException, Iptal {
+  // ------------------------------------------------------------------ ölçerler (engel, mesafe, pil)
+  // Çarpmadan durma kararını robotun kartı kendisi verir ve telefonu beklemez. Buradaki denetimler yalnızca robotun
+  // boşuna itmemesi ve neden durduğunu söylemesi içindir; ölçer takılı değilse hiçbir şey değişmez.
+
+  /** O yönde şu an gidilemiyorsa nedeni: "on", "sol", "sag" ya da "pil"; gidilebiliyorsa boş. Kart cevap vermezse boş sayılır. */
+  private String engel(int yon) {
+    try {
+      Map<String, Object> d = govde.durum();
+      if (Json.dogru(d, "olcer.pilKritik")) return "pil";
+      return yon > 0 ? Json.metin(d, "olcer.ileriEngel", "") : "";
+    } catch (IOException e) {
+      return "";
+    }
+  }
+
+  /** Kartın giderken kendiliğinden kaç kez durduğu (sayaç); okunamadıysa -1. */
+  private int engelDurma() {
+    try {
+      return Json.tam(govde.durum(), "olcer.durma", -1);
+    } catch (IOException e) {
+      return -1;
+    }
+  }
+
+  private void engelSoyle(String neden, boolean donerken) {
+    String m;
+    switch (neden) {
+      case "pil":
+        m = "Pilim bitmek üzere, yürüyemiyorum. Beni şarj eder misin?";
+        break;
+      case "sol":
+        m = donerken ? "Solumda engel var, o yana dönemiyorum." : "Sol önümde engel var, gidemiyorum.";
+        break;
+      case "sag":
+        m = donerken ? "Sağımda engel var, o yana dönemiyorum." : "Sağ önümde engel var, gidemiyorum.";
+        break;
+      default:
+        m = "Önümde engel var, gidemiyorum.";
+    }
+    long simdi = System.currentTimeMillis();
+    if (takipte && m.equals(sonEngelSozu) && simdi - sonEngelZamani < 8000) return;  // takipte aynı cümleyi yinelemesin
+    sonEngelSozu = m;
+    sonEngelZamani = simdi;
+    soyle(m);
+  }
+
+  /**
+   * ms < 0: "dur" denene ya da başka komut gelene kadar (en çok tercihteki süre). Yol kapalıysa ya da giderken kapanırsa
+   * durur, nedenini söyler ve false döndürür.
+   */
+  private boolean yuru(int yon, long ms, int n) throws IOException, Iptal {
     boolean suresiz = ms < 0;
     if (suresiz) {
       ms = t.al("hareket.surekliSn") * 1000L;
       surekli = true;
     }
     long bitis = System.currentTimeMillis() + ms;
+    String neden = "";
     try {
       while (true) {
         long kalan = bitis - System.currentTimeMillis();
         if (kalan <= 0 || (suresiz && !surekli)) break;
-        if (!duraklat) govde.sur(yon * hiz, yon * hiz, (int) Math.min(kalan, 600));
-        else bitis += 50;
+        if (!duraklat) {
+          neden = engel(yon);
+          if (!neden.isEmpty()) break;
+          govde.sur(yon * hiz, yon * hiz, (int) Math.min(kalan, 600));
+        } else {
+          bitis += 50;
+        }
         bekle(Math.min(kalan, 250), n);
       }
     } finally {
       surekli = false;
       if (nesil == n) govde.dur(false);
     }
+    if (neden.isEmpty()) return true;
+    engelSoyle(neden, false);
+    return false;
   }
 
-  private void don(int derece, int n) throws IOException, Iptal {
-    bekle(govde.don(derece) + 150, n);
+  /** Dönülecek taraf doluysa ya da dönerken dolarsa nedenini söyler ve false döndürür. */
+  private boolean don(int derece, int n) throws IOException, Iptal {
+    int once = engelDurma();
+    Map<String, Object> c = govde.donCevap(derece);
+    String neden = Json.metin(c, "engel", "");
+    if (!neden.isEmpty()) {
+      engelSoyle(neden, true);
+      return false;
+    }
+    bekle(Json.tam(c, "ms", 0) + 150, n);
+    if (once >= 0 && engelDurma() > once) {  // kart dönüşü yarıda kesti
+      engelSoyle(Json.metin(govde.durum(), "olcer.engel", "on"), true);
+      return false;
+    }
+    return true;
   }
 
   private void hareket(String ad, int n) throws IOException, Iptal {
+    int once = engelDurma();
     govde.hareket(ad);
     bekle(300, n);
     for (int i = 0; i < 100 && !Json.metin(govde.durum(), "hareket", "").isEmpty(); i++) bekle(150, n);
+    if (once >= 0 && engelDurma() > once) engelSoyle(Json.metin(govde.durum(), "olcer.engel", "on"), false);  // hareket engelde yarıda kaldı
+  }
+
+  /** "Mesafe kaç": ön mesafe ölçerin gördüğü boşluk. */
+  private String mesafeSozu(Map<String, Object> d) {
+    int mm = Json.tam(d, "olcer.mesafe", -1);
+    if (mm < 0) return "Mesafe ölçerim takılı değil, bilemiyorum.";
+    if (mm >= 2000) return "Önüm açık; iki metreye kadar bir şey görmüyorum.";
+    int cm = Math.max(1, Math.round(mm / 10f));
+    return "Önümde " + cm + " santim boşluk var." + (Json.metin(d, "olcer.ileriEngel", "").equals("on") ? " Daha ileri gitmem." : "");
+  }
+
+  /** "Pil kaç": iki pilin yüzdesi (E: elektronik, M: motor). */
+  private String pilSozu(Map<String, Object> d) {
+    int e = Json.tam(d, "olcer.pilEYuzde", -1), m = Json.tam(d, "olcer.pilMYuzde", -1);
+    if (e < 0 && m < 0) return "Pil ölçerim takılı değil, bilemiyorum.";
+    String s = e >= 0 && m >= 0 ? "Elektronik pilim yüzde " + e + ", motor pilim yüzde " + m + "."
+        : e >= 0 ? "Elektronik pilim yüzde " + e + "." : "Motor pilim yüzde " + m + ".";
+    int enAz = e < 0 ? m : m < 0 ? e : Math.min(e, m);
+    if (Json.dogru(d, "olcer.pilKritik")) s += " Pilim bitmek üzere, beni şarj eder misin?";
+    else if (enAz <= 20) s += " Şarj etme zamanı yaklaşıyor.";
+    return s;
+  }
+
+  /**
+   * Uygulama, robotun durumunu her okuduğunda çağırır. Pil azaldıysa söylenecek cümleyi, yoksa null döndürür. Kendisi
+   * konuşmaz. Pil bitmek üzereyse beş dakikada bir, yalnızca azaldıysa on beş dakikada bir uyarır.
+   */
+  public synchronized String pilUyarisi(Map<String, Object> d, long simdiMs) {
+    int e = Json.tam(d, "olcer.pilEYuzde", -1), m = Json.tam(d, "olcer.pilMYuzde", -1);
+    if (Json.dogru(d, "olcer.pilKritik")) {
+      if (sonKritikUyarisi != 0 && simdiMs - sonKritikUyarisi < 5 * 60000L) return null;
+      sonKritikUyarisi = simdiMs;
+      sonPilUyarisi = simdiMs;
+      return "Pilim bitmek üzere, yürümeyi bıraktım. Beni şarj eder misin?";
+    }
+    sonKritikUyarisi = 0;
+    int enAz = e < 0 ? m : m < 0 ? e : Math.min(e, m);
+    if (enAz < 0 || enAz > 15) return null;
+    if (sonPilUyarisi != 0 && simdiMs - sonPilUyarisi < 15 * 60000L) return null;
+    sonPilUyarisi = simdiMs;
+    return "Pilim azaldı, yüzde " + enAz + " kaldı. Yakında şarj etmek gerekecek.";
   }
 
   private Goz goz() throws IOException {
@@ -465,7 +581,7 @@ public final class Eylemci implements Closeable {
 
   /** "Gel": kişiyi kamerayla arar, ona döner ve yeterince yaklaşana kadar adım adım gider. */
   private void yuzeGel(int n) throws IOException, Iptal {
-    if (!gorebilir()) {  // kamera ya da yüz bulucu yoksa eskisi gibi: bir metre ileri
+    if (!gorebilir()) {  // kamera ya da yüz bulucu yoksa eskisi gibi: bir metre ileri (engelde kendisi durur ve söyler)
       yuru(1, cmSure(100), n);
       return;
     }
@@ -485,7 +601,7 @@ public final class Eylemci implements Closeable {
       }
       double mesafe = mesafeCm(y.genislik);
       double adimCm = sinirla((mesafe - mesafeCm(hedef)) * 0.6, 8, 40);
-      yuru(1, cmSure(adimCm), n);
+      if (!yuru(1, cmSure(adimCm), n)) return;  // yol kapalı: nedenini söyledi, daha fazla zorlamaz
       bekle(250, n);  // sarsıntı dursun, kare net çıksın
       y = kareyeBak();
       if (y != null) {
@@ -539,9 +655,14 @@ public final class Eylemci implements Closeable {
             y = yuzeDon(y, n);
             if (y == null) continue;
           }
-          if (y.genislik < hedef * 0.8) yuru(1, cmSure(sinirla((mesafeCm(y.genislik) - mesafeCm(hedef)) * 0.7, 8, 60)), n);
-          else if (y.genislik > hedef * 1.6) yuru(-1, cmSure(10), n);  // fazla yaklaştı: biraz geri çekil
-          else bekle(300, n);
+          if (y.genislik < hedef * 0.8) {
+            // Yol kapalıysa söyler ve olduğu yerde bekler; kişi görünür kaldıkça takibi bırakmaz, yol açılınca sürdürür.
+            if (!yuru(1, cmSure(sinirla((mesafeCm(y.genislik) - mesafeCm(hedef)) * 0.7, 8, 60)), n)) bekle(1000, n);
+          } else if (y.genislik > hedef * 1.6) {
+            yuru(-1, cmSure(10), n);  // fazla yaklaştı: biraz geri çekil
+          } else {
+            bekle(300, n);
+          }
           bekle(200, n);
           y = kareyeBak();
         } else {
@@ -800,14 +921,16 @@ public final class Eylemci implements Closeable {
         break;
       }
       case "Pil kaç":
-        soyle("Pil ölçerim yok, bilemiyorum.");
+        soyle(pilSozu(govde.durum()));
         break;
       case "Mesafe kaç":
-        soyle("Mesafe ölçerim yok.");
+        soyle(mesafeSozu(govde.durum()));
         break;
       case "Durum nedir": {
         Map<String, Object> d = govde.durum();
-        soyle(Json.dogru(d, "sistem.servoKarti") ? "Her şey yolunda." : "Baş ve kollarımı oynatamıyorum; servo kartıma ulaşamıyorum.");
+        if (!Json.dogru(d, "sistem.servoKarti")) soyle("Baş ve kollarımı oynatamıyorum; servo kartıma ulaşamıyorum.");
+        else if (Json.dogru(d, "olcer.pilKritik")) soyle("Pilim bitmek üzere; şarj edilmem gerek.");
+        else soyle("Her şey yolunda.");
         break;
       }
       case "Bağlantı nasıl": {

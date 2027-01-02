@@ -260,6 +260,11 @@ public final class RobotHizmeti extends Service implements Eylemci.Telefon {
       Map<String, Object> d = g.durum();
       sonDurum = d;
       hataSayisi = 0;
+      Eylemci pilBakan = eylemci;
+      if (pilBakan != null) {  // pil azaldıysa ya da bitmek üzereyse arada bir söyler (pil ölçer takılı değilse hiçbir şey demez)
+        String uyari = pilBakan.pilUyarisi(d, System.currentTimeMillis());
+        if (uyari != null) konusma.soyle(uyari);
+      }
       if (!bagli) {
         bagli = true;
         Davranis dv = davranis;
@@ -829,6 +834,18 @@ public final class RobotHizmeti extends Service implements Eylemci.Telefon {
     if (tanitilan != null) b.append("\n").append(tanitilan).append(" için ses öğreniliyor…");
     Eylemci ey = eylemci;
     if (ey != null && ey.takipte()) b.append("\nTakip ediyor (bitirmek için: takibi bırak ya da dur)");
+    Map<String, Object> od = sonDurum;
+    if (od != null) {  // takılı ölçerlerin gösterdikleri
+      int mm = Json.tam(od, "olcer.mesafe", -1), pe = Json.tam(od, "olcer.pilEYuzde", -1), pm = Json.tam(od, "olcer.pilMYuzde", -1);
+      StringBuilder o = new StringBuilder();
+      if (mm >= 0) o.append(mm >= 2000 ? "Önü açık" : "Önde " + Math.round(mm / 10f) + " cm");
+      if (pe >= 0) o.append(o.length() > 0 ? " · " : "").append("Elektronik pili %").append(pe);
+      if (pm >= 0) o.append(o.length() > 0 ? " · " : "").append("Motor pili %").append(pm);
+      if (o.length() > 0) b.append('\n').append(o);
+      String engel = Json.metin(od, "olcer.ileriEngel", "");
+      if (engel.equals("pil")) b.append("\nPil bitmek üzere: robot yürümez, şarj edin");
+      else if (!engel.isEmpty()) b.append("\nÖnünde engel var: ileri gitmez");
+    }
     if (nobet) b.append("\nNöbet açık");
     return b.toString();
   }

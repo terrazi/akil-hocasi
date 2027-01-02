@@ -49,6 +49,27 @@ static double gucYuzdesi(int duty) {
   double y = (m - motorAlt) * 100.0 / (255 - motorAlt);
   return duty < 0 ? -y : y;
 }
+// Benzetim odası ve ölçerler (sınamalar açar): dikdörtgen bir oda; ön mesafe ölçer robotun 12 cm önünde, köşe ölçerleri
+// ön köşelerde 45 derece dışa bakar ve 12 santimden yakındaki duvarı görür. Varsayılan: ölçer yok, oda sınırsız.
+static bool benzTof = false, benzKose = false;
+static int benzPil[2] = {-1, -1};
+static double odaX1 = -1e9, odaY1 = -1e9, odaX2 = 1e9, odaY2 = 1e9;
+static double duvaraUzaklik(double x, double y, double yonDerece) {
+  const double r = yonDerece * M_PI / 180, dx = sin(r), dy = cos(r);
+  double tx = dx > 1e-9 ? (odaX2 - x) / dx : dx < -1e-9 ? (odaX1 - x) / dx : 1e18;
+  double ty = dy > 1e-9 ? (odaY2 - y) / dy : dy < -1e-9 ? (odaY1 - y) / dy : 1e18;
+  double t = tx < ty ? tx : ty;
+  return t < 0 ? 0 : t;
+}
+static double onUzaklikCm() {
+  const double r = konumYon * M_PI / 180;
+  return duvaraUzaklik(konumX + 12 * sin(r), konumY + 12 * cos(r), konumYon);
+}
+static bool koseDolu(int taraf) {  // 0 sol, 1 sağ
+  const double r = konumYon * M_PI / 180, yan = taraf == 0 ? -8 : 8;
+  const double x = konumX + 10 * sin(r) + yan * cos(r), y = konumY + 10 * cos(r) - yan * sin(r);
+  return duvaraUzaklik(x, y, konumYon + (taraf == 0 ? -45 : 45)) < 12;
+}
 static void konumIlerlet(int sol, int sag, double sn) {
   const double s = gucYuzdesi(sol), g = gucYuzdesi(sag);
   const double hiz = (s + g) / 2 * HIZ_CM_SN_100 / 100, donus = (s - g) / 2 * DONUS_DERECE_SN_100 / 100;
@@ -113,6 +134,13 @@ struct BenzGovde : Donanim {
            "\"sistem\":{\"bellek\":200000,\"enAzBellek\":180000,\"sifirlama\":\"acilis\",\"cokme\":0,\"servoKarti\":true,\"mikrofon\":true,\"mikHata\":0,\"benzetim\":true}";
   }
   void yenidenBaslat() override { yeniden = true; }
+  int onMesafeMm() override {
+    if (!benzTof) return -1;
+    double cm = onUzaklikCm();
+    return cm > 200 ? 8190 : (int)(cm * 10);  // gerçek ölçer gibi: iki metreden uzağı "menzil dışı" verir
+  }
+  bool koseHam(int taraf) override { return !(benzKose && koseDolu(taraf)); }  // modül engelde düşük seviye verir
+  int pilOlcerMv(int hat) override { return benzPil[hat]; }
 
   void tuket() {  // gerçek zamanlı çalma
     uint32_t t = simdi();
@@ -240,6 +268,18 @@ static void govdeIstegi(int s, const std::string& ip) {
              gd.motor[0], gd.motor[1], gd.us[0], gd.us[1], gd.us[2], gd.us[3], gd.isik[0], gd.isik[1], gd.isik[2], gd.frekans,
              gd.calinan.size(), gd.tampon.size(), gd.tasan, gd.ses, gd.mikPaket, gd.mikKazanc, zd.flas, konumX, konumY, konumYon);
     cevapla(s, 200, "application/json", b);
+    return;
+  }
+  if (yol == "/benzetim/olcer") {  // ölçerleri ve odanın duvarlarını ayarlar: tof, kose (0/1), pilE, pilM (ölçer çıkışı, mV; -1 yok), x1, y1, x2, y2 (cm)
+    if (p.count("tof")) benzTof = atoi(p["tof"].c_str()) != 0;
+    if (p.count("kose")) benzKose = atoi(p["kose"].c_str()) != 0;
+    if (p.count("pilE")) benzPil[0] = atoi(p["pilE"].c_str());
+    if (p.count("pilM")) benzPil[1] = atoi(p["pilM"].c_str());
+    if (p.count("x1")) odaX1 = atof(p["x1"].c_str());
+    if (p.count("y1")) odaY1 = atof(p["y1"].c_str());
+    if (p.count("x2")) odaX2 = atof(p["x2"].c_str());
+    if (p.count("y2")) odaY2 = atof(p["y2"].c_str());
+    cevapla(s, 200, "application/json", "{\"tamam\":true}");
     return;
   }
   if (yol == "/benzetim/konum") {  // robotu odada bir yere koyar (sınamalar için): x, y santim, yon derece
