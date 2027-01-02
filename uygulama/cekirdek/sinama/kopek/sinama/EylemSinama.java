@@ -7,6 +7,7 @@ import java.nio.charset.StandardCharsets;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
+import java.io.IOException;
 import java.util.Map;
 import java.util.Random;
 import kopek.Depo;
@@ -106,6 +107,68 @@ public final class EylemSinama {
   static Kart ham;
   static Govde govde;
 
+  /** Benzetimdeki robotun odadaki yeri ve yönü: {x, y, yön} (santim, derece). */
+  static double[] konum() throws Exception {
+    Map<String, Object> b = Json.nesne(new String(ham.alHam("/benzetim/durum"), "UTF-8"));
+    return new double[] {Json.sayi(b, "x", 0), Json.sayi(b, "y", 0), Json.sayi(b, "yon", 0)};
+  }
+
+  static void konumSifirla() throws Exception {
+    ham.alHam("/benzetim/konum?x=0&y=0&yon=0");
+  }
+
+  static double aciFarki(double a) {
+    a = a % 360;
+    return a > 180 ? a - 360 : a < -180 ? a + 360 : a;
+  }
+
+  /**
+   * Odada duran bir kişi (sahte yüz bulucu): benzetimdeki robotun yerine, yönüne ve başının açılarına göre yüzün
+   * kamera görüntüsünde nereye ve ne büyüklükte düşeceğini hesaplar; görüş alanının dışındaysa yüz yoktur.
+   */
+  static final class SahteKisi implements kopek.komut.YuzBulucu {
+    volatile double x, y, yuzBoyu = 80;  // kişinin yeri ve yüzünün kameradan yüksekliği (santim)
+    volatile boolean var = true, kareHatasi = false;
+    volatile int bakis = 0, gorulen = 0;
+    final double gorus;
+
+    SahteKisi(double gorusAcisi) {
+      gorus = gorusAcisi;
+    }
+
+    double mesafe() throws Exception {
+      double[] k = konum();
+      return Math.hypot(x - k[0], y - k[1]);
+    }
+
+    /** Kişinin, robotun gövdesinin baktığı yöne göre açısı. */
+    double yon() throws Exception {
+      double[] k = konum();
+      return aciFarki(Math.toDegrees(Math.atan2(x - k[0], y - k[1])) - k[2]);
+    }
+
+    @Override
+    public Yuz bul(byte[] jpeg) throws IOException {
+      bakis++;
+      if (kareHatasi || jpeg == null || jpeg.length < 100) throw new IOException("kare yok");
+      try {
+        double[] k = konum();
+        Map<String, Object> d = govde.durum();
+        double dx = x - k[0], dy = y - k[1], uzak = Math.hypot(dx, dy);
+        double yatay = aciFarki(Math.toDegrees(Math.atan2(dx, dy)) - k[2] - Json.sayi(d, "servo.pan", 0));
+        double dikey = Math.toDegrees(Math.atan2(yuzBoyu, uzak)) - Json.sayi(d, "servo.tilt", 0);
+        double dikeyGorus = gorus * 0.75, en = 15 / (2 * Math.tan(Math.toRadians(gorus / 2)) * uzak);
+        if (!var || Math.abs(yatay) > gorus / 2 - 2 || Math.abs(dikey) > dikeyGorus / 2 - 2 || en < 0.035) return null;
+        gorulen++;
+        return new Yuz(0.5 + yatay / gorus, 0.5 - dikey / dikeyGorus, en);
+      } catch (IOException x2) {
+        throw x2;
+      } catch (Exception x2) {
+        throw new IOException(x2);
+      }
+    }
+  }
+
   static int[] motor() throws Exception {
     List<Object> m = Json.dizi(Json.nesne(new String(ham.alHam("/benzetim/durum"), "UTF-8")), "motor");
     return new int[] {(int) Math.round((Double) m.get(0)), (int) Math.round((Double) m.get(1))};
@@ -135,7 +198,7 @@ public final class EylemSinama {
     System.out.println("0. Tercihler ve ses kanalları");
     Bellek tDepo = new Bellek();
     Tercihler t = new Tercihler(tDepo);
-    bekle(t.al("ses.cikis") == 0 && t.al("ses.perde") == 140 && Tercihler.tanimlar().size() == 27 && t.acik("model.akis") && t.acik("gorme.acik") && t.al("gorme.parca") == 128, "varsayılanlar");
+    bekle(t.al("ses.cikis") == 0 && t.al("ses.perde") == 140 && Tercihler.tanimlar().size() == 30 && t.al("takip.yakinlik") == 22 && t.acik("model.akis") && t.acik("gorme.acik") && t.al("gorme.parca") == 128, "varsayılanlar");
     bekle(!t.yaz("ses.cikis", 7) && !t.yaz("yok", 1) && t.yaz("ses.cikis", 2) && t.yaz("hareket.surekliSn", 2), "aralık denetimi");
     Tercihler t2 = new Tercihler(tDepo);
     bekle(t2.al("ses.cikis") == 2 && t2.al("hareket.surekliSn") == 2 && t2.al("ses.giris") == 0, "tercihler kalıcı");
@@ -455,6 +518,140 @@ public final class EylemSinama {
       uyu(300);
       bekle(dv.durum() == Davranis.Durum.DINLIYOR && !Json.dogru(govde.durum(), "uyku"), "seslenince uyanır");
       dv.bosta(z);
+
+      System.out.println("5b. Kişiyi kamerayla bulma: gel, bana bak, beni takip et");
+      e.isle("dur");
+      uyu(300);
+      t.yaz("hareket.hiz", 60);
+      e.isle("hız yüzde altmış");
+      bitsin(e, 3000);
+      SahteKisi kisi = new SahteKisi(t.al("kamera.gorusAcisi"));
+      // (a) yüz bulucu yokken
+      sozOnce = tel.sozler.size();
+      e.isle("beni takip et");
+      bitsin(e, 4000);
+      bekle(tel.son().contains("kameram hazır değil") && !e.takipte(), "yüz bulucu yokken takip başlamaz, nedenini söyler");
+      e.yuzBulucu = kisi;
+      // (b) arkada sağda, 1,8 m uzakta oturan biri: robot arar, döner, yaklaşır
+      konumSifirla();
+      kisi.x = 150;
+      kisi.y = -100;
+      sozOnce = tel.sozler.size();
+      t0 = System.currentTimeMillis();
+      e.isle("hey oğlum yanıma gel");
+      bitsin(e, 70000);
+      List<String> denenler = new ArrayList<>(tel.sozler.subList(sozOnce, tel.sozler.size()));
+      System.out.println("    gel (arkada sağda 1,8 m): " + denenler + " · " + (System.currentTimeMillis() - t0) / 1000 + " sn · kalan uzaklık " + Math.round(kisi.mesafe()) + " cm · yön farkı "
+          + Math.round(kisi.yon()) + " derece · " + kisi.bakis + " kare");
+      bekle(denenler.contains("Geliyorum!") && denenler.contains("Geldim!"), "gel: kişiyi bulunca geliyorum, varınca geldim der");
+      bekle(kisi.mesafe() > 35 && kisi.mesafe() < 90 && Math.abs(kisi.yon()) < 15, "gel: arkadaki kişiye döner ve yaklaşık 60 santime kadar yaklaşır (kalan " + Math.round(kisi.mesafe()) + " cm, yön farkı " + Math.round(kisi.yon()) + ")");
+      uyu(300);
+      bekle(motor()[0] == 0 && motor()[1] == 0 && kisi.gorulen >= 3, "gel: varınca durur; yolda yüze birkaç kez bakarak yönünü düzeltir");
+      // (c) ayakta duran yetişkin, karşıda 2,5 m: yaklaşınca yüz başın üstünde kalır, yine de varır
+      konumSifirla();
+      kisi.x = 0;
+      kisi.y = 250;
+      kisi.yuzBoyu = 130;
+      sozOnce = tel.sozler.size();
+      e.isle("gel");
+      bitsin(e, 70000);
+      denenler = new ArrayList<>(tel.sozler.subList(sozOnce, tel.sozler.size()));
+      System.out.println("    gel (ayakta, karşıda 2,5 m): " + denenler + " · kalan uzaklık " + Math.round(kisi.mesafe()) + " cm");
+      bekle(denenler.contains("Geldim!") && kisi.mesafe() > 30 && kisi.mesafe() < 115, "gel: ayakta duran kişiye de varır (yüz görüş alanının üstünde kalsa bile)");
+      kisi.yuzBoyu = 80;
+      // (d) kimse yokken: döner, bakar, bulamadığını söyler, yerinden ayrılmaz
+      konumSifirla();
+      kisi.var = false;
+      sozOnce = tel.sozler.size();
+      int bakisOnce = kisi.bakis;
+      e.isle("buraya gel");
+      bitsin(e, 70000);
+      double[] yer = konum();
+      bekle(tel.son().startsWith("Seni göremiyorum") && Math.hypot(yer[0], yer[1]) < 12 && kisi.bakis - bakisOnce == 18 && Math.abs(Json.sayi(govde.durum(), "servo.pan", 9)) < 2,
+          "gel: kimse yoksa üç yöne dönüp bakar (18 kare), bulamadığını söyler, yürümez (kayma " + Math.round(Math.hypot(yer[0], yer[1])) + " cm, " + (kisi.bakis - bakisOnce) + " kare)");
+      bekle(Math.abs(aciFarki(yer[2] - 240)) < 25, "gel: arama sırasında gövde iki kez üçte bir tur döner (yön " + Math.round(yer[2]) + ")");
+      kisi.var = true;
+      // (e) yaklaşırken dur
+      konumSifirla();
+      kisi.x = 0;
+      kisi.y = 350;
+      sozOnce = tel.sozler.size();
+      e.isle("gel");
+      for (int i = 0; i < 300 && !tel.sozler.subList(sozOnce, tel.sozler.size()).contains("Geliyorum!"); i++) uyu(50);
+      uyu(1200);
+      boolean yuruyordu = motor()[0] != 0 || Math.hypot(konum()[0], konum()[1]) > 5;
+      e.isle("dur");
+      uyu(400);
+      double[] durdugu = konum();
+      uyu(1500);
+      bekle(yuruyordu && motor()[0] == 0 && motor()[1] == 0 && Math.hypot(konum()[0] - durdugu[0], konum()[1] - durdugu[1]) < 2 && !tel.sozler.subList(sozOnce, tel.sozler.size()).contains("Geldim!") && !e.mesgul(),
+          "gel: yaklaşırken dur denince hemen durur, yeniden yürümez");
+      // (f) bana bak: gövde dönmez, baş yüze çevrilir
+      konumSifirla();
+      kisi.x = -80;
+      kisi.y = 120;
+      e.isle("bana bak");
+      bitsin(e, 30000);
+      double basi = Json.sayi(govde.durum(), "servo.pan", 0);
+      bekle(tel.son().equals("Seni görüyorum!") && Math.abs(konum()[2]) < 2 && Math.abs(basi - kisi.yon()) < 9, "bana bak: gövde dönmeden baş kişiye çevrilir (baş " + Math.round(basi) + ", kişi " + Math.round(kisi.yon()) + " derecede)");
+      // (g) takip: kişi yer değiştirdikçe peşinden gider; takibi bırak denince durur
+      konumSifirla();
+      kisi.x = 0;
+      kisi.y = 200;
+      sozOnce = tel.sozler.size();
+      e.isle("beni takip et");
+      for (int i = 0; i < 400 && !e.takipte(); i++) uyu(50);
+      bekle(e.takipte() && tel.sozler.subList(sozOnce, tel.sozler.size()).contains("Tamam, peşindeyim!"), "takip: kişiyi bulunca başlar");
+      uyu(9000);
+      double u1 = kisi.mesafe();
+      kisi.x = 110;
+      kisi.y = 260;  // kişi sağ ileriye bir buçuk metre yürüdü
+      uyu(14000);
+      double u2 = kisi.mesafe(), y2 = kisi.yon();
+      kisi.x = 0;
+      kisi.y = 90;   // sonra robotun arkasına geçti
+      uyu(24000);
+      double u3 = kisi.mesafe(), y3 = kisi.yon();
+      System.out.println("    takip: ilk yaklaşma " + Math.round(u1) + " cm · kişi sağ ileriye gidince " + Math.round(u2) + " cm, yön farkı " + Math.round(y2) + " · arkaya geçince " + Math.round(u3) + " cm, yön farkı " + Math.round(y3));
+      bekle(u1 < 100 && u2 < 110 && u3 < 110 && Math.abs(y2) < 20 && Math.abs(y3) < 20 && e.takipte(), "takip: kişi iki kez yer değiştirir (biri robotun arkasına), robot her seferinde bir metrenin içine gelir ve ona döner");
+      e.isle("takibi bırak");
+      bitsin(e, 5000);
+      double[] biraktigi = konum();
+      kisi.x = 300;
+      kisi.y = 0;
+      uyu(2500);
+      bekle(!e.takipte() && tel.son().equals("Tamam, bıraktım.") && motor()[0] == 0 && Math.hypot(konum()[0] - biraktigi[0], konum()[1] - biraktigi[1]) < 2 && Math.abs(aciFarki(konum()[2] - biraktigi[2])) < 2,
+          "takibi bırak: durur, kişi uzaklaşsa da kıpırdamaz");
+      // (h) takipte kişi görünmez olursa: arar, bulamayınca bırakır
+      konumSifirla();
+      kisi.x = 0;
+      kisi.y = 120;
+      e.isle("peşimden gel");
+      for (int i = 0; i < 400 && !e.takipte(); i++) uyu(50);
+      uyu(1500);
+      kisi.var = false;
+      for (int i = 0; i < 900 && e.takipte(); i++) uyu(50);
+      bitsin(e, 5000);
+      bekle(!e.takipte() && tel.son().equals("Seni kaybettim.") && motor()[0] == 0 && motor()[1] == 0, "takip: kişi görünmez olunca arar, bulamayınca kaybettiğini söyleyip durur");
+      kisi.var = true;
+      // (i) takip sırasında başka komut: takip biter, komut yapılır
+      e.isle("beni izle");
+      for (int i = 0; i < 400 && !e.takipte(); i++) uyu(50);
+      e.isle("selam ver");
+      for (int i = 0; i < 100 && e.takipte(); i++) uyu(50);
+      uyu(600);
+      bekle(!e.takipte() && Json.metin(govde.durum(), "hareket", "").equals("selam"), "takip sırasında başka komut gelince takip biter, komut yapılır");
+      bitsin(e, 8000);
+      // (j) kare alınamıyorsa
+      kisi.kareHatasi = true;
+      sozOnce = tel.sozler.size();
+      e.isle("gel");
+      bitsin(e, 15000);
+      bekle(tel.son().equals("Robota ulaşamıyorum.") && motor()[0] == 0 && motor()[1] == 0, "gel: kameradan kare alınamazsa söyler, yürümeye kalkmaz");
+      kisi.kareHatasi = false;
+      e.yuzBulucu = null;
+      e.isle("karşıya bak");
+      bitsin(e, 4000);
 
       System.out.println("6. Robot yokken");
       benzetim.destroyForcibly().waitFor();

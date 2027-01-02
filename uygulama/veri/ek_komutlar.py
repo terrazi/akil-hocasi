@@ -27,6 +27,12 @@ EK_KOMUTLAR = [
   ["lambaları söndür", "lambalarını kapat", "lambalarını söndür", "durum lambalarını kapat", "renkli lambaları kapat", "lambalar sönsün", "lambaları karart", "lambalar kapansın", "lambaları yakma", "lambaların yanmasın"]),
  ("Kamera ve ışık", "Lambaları aç", "LA",
   ["lambaları yak", "lambalarını aç", "lambalarını yak", "durum lambalarını aç", "renkli lambaları aç", "lambalar yansın", "lambaları geri aç", "lambalar açılsın", "lambaları yeniden yak", "lambaların yansın"]),
+ ("Hareket", "Beni takip et", "TK",
+  ["beni izle", "peşimden gel", "arkamdan gel", "takip et beni", "beni takibe al", "peşime takıl", "ardımdan gel", "yanımdan ayrılma", "benimle yürü", "peşimi bırakma"]),
+ ("Hareket", "Takibi bırak", "TX",
+  ["takip etme", "beni izleme", "peşimi bırak", "takibi kes", "takibi durdur", "artık takip etme", "takip etmeyi bırak", "takibi sonlandır", "takip bitti", "izlemeyi bırak"]),
+ ("Kamera ve ışık", "Bana bak", "BB",
+  ["yüzüme bak", "bana doğru bak", "gözüme bak", "beni bul", "yüzünü bana çevir", "başını bana çevir", "bana bak bakalım", "gözlerime bak", "bana doğru baksana", "bak bana"]),
  ("Durum soruları", "Adın ne", "QN",
   ["ismin ne", "adın neydi", "ismin neydi", "sana ne diyorlar", "senin adın ne", "senin ismin ne", "adını söyle", "ismini söyle", "kendini tanıt", "kimsin sen"]),
 ]

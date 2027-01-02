@@ -37,6 +37,26 @@ static std::string dosyaOku(const std::string& yol) {
 }
 
 static int kapiGovde = 8080, kapiGoz = 8081, kapiAkis = 8082;
+// Robotun odadaki yeri (yalnız benzetimde; gerçek robot yerini bilmez): tekerlek gücünden hesaplanır, sınamalar buradan bakar.
+// x sağa, y ileriye (santim); yön derece, 0 ileri, artı sağa. Hızlar telefonun varsayılan ayarlarıyla aynı kabul edilir:
+// yüzde 60 güçte saniyede 25 cm (yüzde 100'de 41,7 cm), yerinde tam tur yüzde 70 güçte 1,8 saniye (yüzde 100'de saniyede 285,7 derece).
+static double konumX = 0, konumY = 0, konumYon = 0;
+static const double HIZ_CM_SN_100 = 25.0 / 0.60, DONUS_DERECE_SN_100 = 360.0 / 1.8 / 0.70;
+static int motorAlt = 90;  // tekerleği döndüren en düşük güç (kartın ayarı)
+static double gucYuzdesi(int duty) {
+  int m = duty < 0 ? -duty : duty;
+  if (m <= motorAlt) return 0;
+  double y = (m - motorAlt) * 100.0 / (255 - motorAlt);
+  return duty < 0 ? -y : y;
+}
+static void konumIlerlet(int sol, int sag, double sn) {
+  const double s = gucYuzdesi(sol), g = gucYuzdesi(sag);
+  const double hiz = (s + g) / 2 * HIZ_CM_SN_100 / 100, donus = (s - g) / 2 * DONUS_DERECE_SN_100 / 100;
+  konumYon += donus * sn;
+  const double r = konumYon * M_PI / 180;
+  konumX += hiz * sn * sin(r);
+  konumY += hiz * sn * cos(r);
+}
 static std::string kareKlasor = "test_pc/kareler", ayarKlasor = "/tmp";
 
 // ------------------------------------------------------------------ sahte gövde donanımı
@@ -213,13 +233,20 @@ static void govdeIstegi(int s, const std::string& ip) {
   if (!istekOku(s, url) || !urlAyir(url, yol, p)) { cevapla(s, 400, "application/json", hataJson("istek anlaşılamadı")); return; }
   if (yol == "/") { cevapla(s, 200, "text/plain; charset=utf-8", "Köpek robot benzetimi (gövde). Deneme sayfası yalnızca gerçek kartta bulunur.\n"); return; }
   if (yol == "/benzetim/durum") {  // ham donanım durumu: sınamalar buradan bakar
-    char b[400];
+    char b[640];
     snprintf(b, sizeof b,
              "{\"motor\":[%d,%d],\"servo\":[%d,%d,%d,%d],\"isik\":[%d,%d,%d],\"frekans\":%d,\"hoparlorCalinan\":%zu,\"hoparlorBekleyen\":%zu,"
-             "\"hoparlorTasan\":%ld,\"hoparlorSes\":%d,\"mikPaket\":%ld,\"mikKazanc\":%d,\"flas\":%d}",
+             "\"hoparlorTasan\":%ld,\"hoparlorSes\":%d,\"mikPaket\":%ld,\"mikKazanc\":%d,\"flas\":%d,\"x\":%.1f,\"y\":%.1f,\"yon\":%.1f}",
              gd.motor[0], gd.motor[1], gd.us[0], gd.us[1], gd.us[2], gd.us[3], gd.isik[0], gd.isik[1], gd.isik[2], gd.frekans,
-             gd.calinan.size(), gd.tampon.size(), gd.tasan, gd.ses, gd.mikPaket, gd.mikKazanc, zd.flas);
+             gd.calinan.size(), gd.tampon.size(), gd.tasan, gd.ses, gd.mikPaket, gd.mikKazanc, zd.flas, konumX, konumY, konumYon);
     cevapla(s, 200, "application/json", b);
+    return;
+  }
+  if (yol == "/benzetim/konum") {  // robotu odada bir yere koyar (sınamalar için): x, y santim, yon derece
+    if (p.count("x")) konumX = atof(p["x"].c_str());
+    if (p.count("y")) konumY = atof(p["y"].c_str());
+    if (p.count("yon")) konumYon = atof(p["yon"].c_str());
+    cevapla(s, 200, "application/json", "{\"tamam\":true}");
     return;
   }
   if (yol == "/benzetim/hoparlor") {  // o ana kadar çalınan ses (8 bit WAV); "sil" ile sıfırlanır
@@ -299,6 +326,13 @@ int main(int argc, char** argv) {
     pollfd pf[5] = {{tGovde, POLLIN, 0}, {tGoz, POLLIN, 0}, {tAkis, POLLIN, 0}, {uKomut, POLLIN, 0}, {uHoparlor, POLLIN, 0}};
     poll(pf, 5, 2);
     uint32_t t = simdi();
+    {  // tekerlek gücünden robotun yerini ilerlet
+      static uint32_t sonKonum = t;
+      if (t != sonKonum) {
+        konumIlerlet(gd.motor[0], gd.motor[1], (t - sonKonum) / 1000.0);
+        sonKonum = t;
+      }
+    }
     sockaddr_in kim{};
     socklen_t kl = sizeof kim;
 

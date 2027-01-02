@@ -97,6 +97,7 @@ public final class RobotHizmeti extends Service implements Eylemci.Telefon {
 
   volatile Govde govde;
   volatile Goz goz;
+  private final YuzBulucuAndroid yuzBulucu = new YuzBulucuAndroid();
   volatile Eylemci eylemci;
   volatile Davranis davranis;
   volatile Ogrenme ogrenme;
@@ -380,6 +381,7 @@ public final class RobotHizmeti extends Service implements Eylemci.Telefon {
     hoparlor = new HoparlorGonderici(g, ag, null);
     konusma.hoparlorAta(hoparlor);
     eylemci = new Eylemci(g, this, ogrenme, tercih);
+    eylemci.yuzBulucu = yuzBulucu;  // "gel", "bana bak" ve takip: kişiyi kamerada bulmak için
     davranis = new Davranis(g, tercih, new Random(), System.currentTimeMillis());
     try {
       eylemci.adEsitle();  // robotun adı telefonda ve kartta aynı olsun; adıyla seslenince tanısın
@@ -825,6 +827,8 @@ public final class RobotHizmeti extends Service implements Eylemci.Telefon {
     if (!gorselDurumu.isEmpty()) b.append('\n').append(gorselDurumu);
     if (konusanKisi != null) b.append("\nKonuşan: ").append(konusanKisi);
     if (tanitilan != null) b.append("\n").append(tanitilan).append(" için ses öğreniliyor…");
+    Eylemci ey = eylemci;
+    if (ey != null && ey.takipte()) b.append("\nTakip ediyor (bitirmek için: takibi bırak ya da dur)");
     if (nobet) b.append("\nNöbet açık");
     return b.toString();
   }

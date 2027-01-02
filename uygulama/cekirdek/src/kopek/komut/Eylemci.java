@@ -72,6 +72,10 @@ public final class Eylemci implements Closeable {
   private List<Cozucu.Komut> sonKomutlar = new ArrayList<>();
   private List<Cozucu.Komut> kayit = null;  // görev kaydı sürüyorsa adımlar burada birikir
   private volatile Goz goz;
+  /** Kamera karesinde yüz bulan parça (uygulama bağlar). Boşsa "gel" eskisi gibi bir metre ilerler; takip ve "bana bak" çalışmaz. */
+  public volatile YuzBulucu yuzBulucu;
+  private volatile boolean takipte = false;  // "beni takip et" sürüyor; yeni komut ya da "dur" bitirir
+  private double basPan, basTilt;            // arama ve takip sırasında başın son istenen açıları (yalnız iş parçacığı kullanır)
 
   public Eylemci(Govde govde, Telefon tel, Ogrenme ogrenme, Tercihler tercihler) {
     this.govde = govde;
@@ -193,6 +197,15 @@ public final class Eylemci implements Closeable {
       for (Cozucu.Komut k : yeni)
         if (!k.ad.startsWith("Kaydı")) kayit.add(k);
     surekli = false;  // süresiz yürüyüş yeni komutla biter
+    if (takipte) {    // takip de: süren adım hemen bırakılır ki yeni komut beklemesin
+      takipte = false;
+      nesil++;
+      try {
+        govde.dur(false);
+      } catch (IOException e) {
+        // ulaşılamıyorsa robot kendi güvenlik süresiyle durur
+      }
+    }
     kuyruk.addAll(yeni);
   }
 
@@ -202,6 +215,7 @@ public final class Eylemci implements Closeable {
     nesil++;
     duraklat = false;
     surekli = false;
+    takipte = false;
     tel.sus();
     try {
       govde.dur(true);
@@ -338,6 +352,233 @@ public final class Eylemci implements Closeable {
     return g;
   }
 
+  // ------------------------------------------------------------------ kişiyi kamerayla bulma, yaklaşma, takip
+
+  /** Baş taraması: {sağ-sol, yukarı} derece. Robot alçakta olduğu için başını kaldırarak bakar. */
+  private static final double[][] TARAMA = {{0, 25}, {-45, 25}, {45, 25}, {0, 45}, {-45, 45}, {45, 45}};
+  private static final double YUZ_ENI_CM = 15;
+
+  private static double sinirla(double v, double alt, double ust) {
+    return Math.max(alt, Math.min(ust, v));
+  }
+
+  private double gorusAcisi() {
+    return t.al("kamera.gorusAcisi");
+  }
+
+  /** Yüzün görüntüdeki eninden kaba uzaklık (santim). */
+  private double mesafeCm(double yuzGenisligi) {
+    return YUZ_ENI_CM / (2 * Math.tan(Math.toRadians(gorusAcisi() / 2)) * Math.max(0.01, yuzGenisligi));
+  }
+
+  private boolean gorebilir() {
+    if (yuzBulucu == null) return false;
+    try {
+      goz();
+      return true;
+    } catch (IOException e) {
+      return false;
+    }
+  }
+
+  /** Başı istenen açıya çevirir ve oraya varmasını bekler. */
+  private void basCevir(double pan, double tilt, int n) throws IOException, Iptal {
+    pan = sinirla(pan, -80, 80);
+    tilt = sinirla(tilt, -30, 45);
+    double fark = Math.max(Math.abs(pan - basPan) / 120.0, Math.abs(tilt - basTilt) / 90.0);  // servo hızları: 120 ve 90 derece/saniye
+    govde.servo(pan, tilt, Double.NaN, Double.NaN, 0);
+    basPan = pan;
+    basTilt = tilt;
+    bekle((long) (fark * 1000) + 200, n);
+  }
+
+  private YuzBulucu.Yuz kareyeBak() throws IOException {
+    YuzBulucu b = yuzBulucu;
+    return b == null ? null : b.bul(goz().foto(false));
+  }
+
+  /** Görülen yüzün, gövdenin baktığı yöne göre açısı (artı sağda). */
+  private double yuzYonu(YuzBulucu.Yuz y) {
+    return basPan + (y.x - 0.5) * gorusAcisi();
+  }
+
+  /** Yüz görüntünün ortasına gelsin diye baş eğimini düzeltir (yaklaştıkça yüz yukarıda kalır). */
+  private void egimDuzelt(YuzBulucu.Yuz y, int n) throws IOException, Iptal {
+    double kayma = (0.5 - y.y) * gorusAcisi() * 0.75;  // dikey görüş açısı yatayın dörtte üçü
+    if (Math.abs(kayma) > 6) basCevir(basPan, basTilt + kayma * 0.8, n);
+  }
+
+  /**
+   * Başı (istenirse gövdeyi de) çevirerek yüz arar. Bulunca gövdeyi yüze döndürür, başı öne alır ve yüzü yeniden görerek
+   * doğrular. Bulamazsa null. Yalnız başla aramada gövde dönmez; baş yüze çevrilmiş kalır.
+   */
+  private YuzBulucu.Yuz yuzBul(boolean govdeyle, int n) throws IOException, Iptal {
+    Map<String, Object> d = govde.durum();
+    basPan = Json.sayi(d, "servo.pan", 0);
+    basTilt = Json.sayi(d, "servo.tilt", 0);
+    for (int tur = 0; tur < (govdeyle ? 3 : 1); tur++) {
+      for (double[] a : TARAMA) {
+        basCevir(a[0], a[1], n);
+        YuzBulucu.Yuz y = kareyeBak();
+        if (y == null) continue;
+        if (!govdeyle) {  // yalnız baş: yüzü görüntünün ortasına al
+          basCevir(yuzYonu(y), basTilt + (0.5 - y.y) * gorusAcisi() * 0.75, n);
+          return y;
+        }
+        YuzBulucu.Yuz y2 = yuzeDon(y, n);
+        if (y2 != null) return y2;
+      }
+      if (govdeyle && tur < 2) {
+        basCevir(0, 25, n);
+        don(120, n);  // gövdeyi üçte bir tur çevir, yeniden tara
+      }
+    }
+    return null;
+  }
+
+  /** Gövdeyi görülen yüze döndürür, başı öne alır; yüzü yeniden görebilirse onu döndürür (göremezse null). */
+  private YuzBulucu.Yuz yuzeDon(YuzBulucu.Yuz y, int n) throws IOException, Iptal {
+    for (int deneme = 0; deneme < 3; deneme++) {
+      double yon = yuzYonu(y);
+      if (Math.abs(yon) <= 8 && Math.abs(basPan) < 1) return y;
+      double tilt = basTilt + (0.5 - y.y) * gorusAcisi() * 0.75 * 0.8;
+      if (Math.abs(yon) > 8) don((int) Math.round(yon), n);
+      basCevir(0, tilt, n);
+      bekle(150, n);
+      y = kareyeBak();
+      if (y == null) return null;
+    }
+    return y;
+  }
+
+  /** Yaklaşırken ya da takipte yüz görünmez olunca: başı biraz kaldırıp sağa sola bakarak yeniden arar. */
+  private YuzBulucu.Yuz yenidenBul(int n) throws IOException, Iptal {
+    double tilt = basTilt;
+    double[][] bak = {{0, tilt + 12}, {-35, tilt + 6}, {35, tilt + 6}, {0, tilt - 10}};
+    for (double[] a : bak) {
+      basCevir(a[0], a[1], n);
+      YuzBulucu.Yuz y = kareyeBak();
+      if (y != null) return yuzeDon(y, n);
+    }
+    return null;
+  }
+
+  /** "Gel": kişiyi kamerayla arar, ona döner ve yeterince yaklaşana kadar adım adım gider. */
+  private void yuzeGel(int n) throws IOException, Iptal {
+    if (!gorebilir()) {  // kamera ya da yüz bulucu yoksa eskisi gibi: bir metre ileri
+      yuru(1, cmSure(100), n);
+      return;
+    }
+    YuzBulucu.Yuz y = yuzBul(true, n);
+    if (y == null) {
+      basCevir(0, 0, n);
+      soyle("Seni göremiyorum. Bana doğru bakıp yeniden çağırır mısın?");
+      return;
+    }
+    soyle("Geliyorum!");
+    double hedef = t.al("takip.yakinlik") / 100.0;
+    long bitis = System.currentTimeMillis() + 45000;
+    for (int adim = 0; adim < 16 && System.currentTimeMillis() < bitis; adim++) {
+      if (y.genislik >= hedef) {
+        soyle("Geldim!");
+        return;
+      }
+      double mesafe = mesafeCm(y.genislik);
+      double adimCm = sinirla((mesafe - mesafeCm(hedef)) * 0.6, 8, 40);
+      yuru(1, cmSure(adimCm), n);
+      bekle(250, n);  // sarsıntı dursun, kare net çıksın
+      y = kareyeBak();
+      if (y != null) {
+        egimDuzelt(y, n);
+        if (Math.abs(yuzYonu(y)) > 10) y = yuzeDon(y, n);
+      }
+      if (y == null) {
+        double egim = basTilt;  // yeniden ararken baş oynar: o andaki eğim saklanır
+        y = yenidenBul(n);
+        if (y == null) {
+          // Robot alçakta: ayakta duran birine yaklaşınca yüz, başın kalkabildiği en yüksek açının üstünde kalır. O zaman varmış sayılır.
+          if (egim >= 38 && mesafe - adimCm < 110) {
+            basCevir(0, 45, n);
+            soyle("Geldim!");
+          } else {
+            soyle("Seni gözden kaçırdım.");
+          }
+          return;
+        }
+      }
+    }
+    soyle("Buradayım.");
+  }
+
+  /** "Beni takip et": kişiyi bulur; yüzünü görüntünün ortasında ve ayarlanan uzaklıkta tutmaya çalışır. Yeni komut ya da "dur" bitirir. */
+  private void takipEt(int n) throws IOException, Iptal {
+    if (!gorebilir()) {
+      soyle("Takip edebilmem için görebilmem gerek; kameram hazır değil.");
+      return;
+    }
+    YuzBulucu.Yuz y = yuzBul(true, n);
+    if (y == null) {
+      basCevir(0, 0, n);
+      soyle("Seni göremiyorum. Bana doğru bakıp yeniden söyler misin?");
+      return;
+    }
+    soyle("Tamam, peşindeyim!");
+    double hedef = t.al("takip.yakinlik") / 100.0;
+    long bitis = System.currentTimeMillis() + t.al("takip.sureDk") * 60000L;
+    takipte = true;
+    try {
+      while (takipte) {
+        long simdi = System.currentTimeMillis();
+        if (simdi >= bitis) {
+          soyle("Yoruldum, burada bekliyorum.");
+          break;
+        }
+        if (y != null) {
+          egimDuzelt(y, n);
+          if (Math.abs(yuzYonu(y)) > 10) {
+            y = yuzeDon(y, n);
+            if (y == null) continue;
+          }
+          if (y.genislik < hedef * 0.8) yuru(1, cmSure(sinirla((mesafeCm(y.genislik) - mesafeCm(hedef)) * 0.7, 8, 60)), n);
+          else if (y.genislik > hedef * 1.6) yuru(-1, cmSure(10), n);  // fazla yaklaştı: biraz geri çekil
+          else bekle(300, n);
+          bekle(200, n);
+          y = kareyeBak();
+        } else {
+          // Görünmez oldu: önce başıyla yakına bakar, olmazsa gövdesiyle dönerek bir kez daha arar; yine yoksa bırakır.
+          y = yenidenBul(n);
+          if (y == null) y = yuzBul(true, n);
+          if (y == null) {
+            basCevir(0, 0, n);
+            soyle("Seni kaybettim.");
+            break;
+          }
+        }
+      }
+    } finally {
+      takipte = false;
+    }
+  }
+
+  /** "Bana bak": yalnız başını çevirerek kişiyi arar ve yüzüne bakar. */
+  private void banaBak(int n) throws IOException, Iptal {
+    if (!gorebilir()) {
+      soyle("Sana bakabilmem için görebilmem gerek; kameram hazır değil.");
+      return;
+    }
+    if (yuzBul(false, n) == null) {
+      basCevir(0, 0, n);
+      soyle("Seni göremiyorum.");
+    } else {
+      soyle("Seni görüyorum!");
+    }
+  }
+
+  /** Takip sürüyor mu (ekranda göstermek için). */
+  public boolean takipte() {
+    return takipte;
+  }
+
   private void sonra(long ms, final Runnable is) {
     saat.schedule(new TimerTask() {
       @Override
@@ -371,7 +612,16 @@ public final class Eylemci implements Closeable {
         break;
       }
       case "Gel":
-        yuru(1, cmSure(100), n);
+        yuzeGel(n);
+        break;
+      case "Beni takip et":
+        takipEt(n);
+        break;
+      case "Takibi bırak":
+        soyle("Tamam, bıraktım.");
+        break;
+      case "Bana bak":
+        banaBak(n);
         break;
       case "Biraz ileri":
         yuru(1, cmSure(20), n);

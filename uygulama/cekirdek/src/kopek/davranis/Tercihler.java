@@ -54,6 +54,9 @@ public final class Tercihler {
       new Tanim("hareket.adimCm", "hareket", "Bir adım kaç santim", 10, 80, 30),
       new Tanim("hareket.surekliSn", "hareket", "Süre söylenmeyen \"ileri git\" en çok kaç saniye sürsün", 2, 60, 8),
       new Tanim("hareket.bakAci", "hareket", "\"Sağa bak\" denince baş kaç derece dönsün", 10, 80, 45),
+      new Tanim("takip.yakinlik", "hareket", "\"Gel\" ve takipte ne kadar yaklaşsın (yüz görüntünün yüzde kaçını kaplayınca dursun; 22 yaklaşık 60 cm)", 10, 40, 22),
+      new Tanim("takip.sureDk", "hareket", "\"Beni takip et\" en çok kaç dakika sürsün", 1, 15, 3),
+      new Tanim("kamera.gorusAcisi", "hareket", "Kameranın yatay görüş açısı (derece; kişiye dönerken kullanılır)", 40, 120, 60),
   };
 
   private final Depo depo;
