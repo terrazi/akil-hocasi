@@ -36,6 +36,11 @@
             android:exported="false"
             android:windowSoftInputMode="stateHidden|adjustResize" />
 
+        <activity
+            android:name=".DenemeEkrani"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+
         <service
             android:name=".RobotHizmeti"
             android:exported="false"

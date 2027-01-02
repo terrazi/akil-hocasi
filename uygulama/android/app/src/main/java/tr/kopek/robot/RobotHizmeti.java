@@ -822,6 +822,12 @@ public final class RobotHizmeti extends Service implements Eylemci.Telefon {
     }
   }
 
+  /** Donanım denemesi sürerken robotun kendi kendine kıpırdanmasını erteler. */
+  void denemeEtkinligi() {
+    Davranis dv = davranis;
+    if (dv != null) dv.etkinlik(System.currentTimeMillis());
+  }
+
   /** Ekranda gösterilecek ek durum satırları (model yükleme sorunları, konuşan kişi). */
   String ekDurum() {
     StringBuilder b = new StringBuilder();

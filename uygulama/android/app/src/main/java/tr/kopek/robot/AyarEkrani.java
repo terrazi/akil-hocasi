@@ -281,6 +281,11 @@ public final class AyarEkrani extends Activity {
       return;
     }
 
+    kok.addView(yazi("Donanım denemesi", true));
+    kok.addView(yazi("Tekerlekleri, servoları, lambaları, hoparlörü, mikrofonları, kamerayı ve ölçerleri tek tek dener; kalan adımda bakılacak kabloları söyler. "
+        + "Robotu ilk kurduğunuzda ve bir kabloyu değiştirdiğinizde çalıştırın.", false));
+    kok.addView(dugme("Donanım denemesini aç", v -> startActivity(new android.content.Intent(this, DenemeEkrani.class))));
+
     kok.addView(yazi("Robotun adresi", true));
     kok.addView(yazi("Boş bırakırsanız uygulama robotu ağda kendisi arar.", false));
     final EditText adres = kutu("örnek: 192.168.1.50", h.kayit.getString("adres", ""));

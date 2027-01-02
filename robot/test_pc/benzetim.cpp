@@ -52,7 +52,7 @@ static double gucYuzdesi(int duty) {
 // Benzetim odası ve ölçerler (sınamalar açar): dikdörtgen bir oda; ön mesafe ölçer robotun 12 cm önünde, köşe ölçerleri
 // ön köşelerde 45 derece dışa bakar ve 12 santimden yakındaki duvarı görür. Varsayılan: ölçer yok, oda sınırsız.
 static bool benzTof = false, benzKose = false;
-static int benzPil[2] = {-1, -1};
+static int benzPil[2] = {-1, -1}, benzMik[2] = {62, 31};  // mikrofon seviyeleri (akış açıkken)
 static double odaX1 = -1e9, odaY1 = -1e9, odaX2 = 1e9, odaY2 = 1e9;
 static double duvaraUzaklik(double x, double y, double yonDerece) {
   const double r = yonDerece * M_PI / 180, dx = sin(r), dy = cos(r);
@@ -127,7 +127,7 @@ struct BenzGovde : Donanim {
     mik = true;
     return true;
   }
-  void mikSeviye(int& s, int& g) override { s = mik ? 62 : 0; g = mik ? 31 : 0; }
+  void mikSeviye(int& s, int& g) override { s = mik ? benzMik[0] : 0; g = mik ? benzMik[1] : 0; }
   bool agBagli() override { return true; }
   std::string ekDurum() override {
     return "\"ag\":{\"durum\":\"bagli\",\"ssid\":\"Benzetim\",\"ip\":\"127.0.0.1\",\"rssi\":-40,\"apAcik\":false,\"apAd\":\"Kopek-0000\",\"apIp\":\"\",\"apIstemci\":0},"
@@ -275,6 +275,8 @@ static void govdeIstegi(int s, const std::string& ip) {
     if (p.count("kose")) benzKose = atoi(p["kose"].c_str()) != 0;
     if (p.count("pilE")) benzPil[0] = atoi(p["pilE"].c_str());
     if (p.count("pilM")) benzPil[1] = atoi(p["pilM"].c_str());
+    if (p.count("mikSol")) benzMik[0] = atoi(p["mikSol"].c_str());
+    if (p.count("mikSag")) benzMik[1] = atoi(p["mikSag"].c_str());
     if (p.count("x1")) odaX1 = atof(p["x1"].c_str());
     if (p.count("y1")) odaY1 = atof(p["y1"].c_str());
     if (p.count("x2")) odaX2 = atof(p["x2"].c_str());

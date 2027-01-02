@@ -102,6 +102,11 @@ public final class Govde extends Kart implements Closeable {
     hizli("/api/isik?kip=" + kip + "&ms=" + ms);
   }
 
+  /** Lambaları tek tek yakmak için: maske 1 kırmızı, 2 sarı, 4 yeşil (toplanabilir). Cevabı bekler. */
+  public void isik(String kip, int maske, int ms) throws IOException {
+    al("/api/isik?kip=" + kip + "&maske=" + maske + "&ms=" + ms);
+  }
+
   /** Robotun mikrofonlarını bu telefonun verilen kapısına yollamaya başlatır ya da durdurur. */
   public void mikrofon(boolean ac, int kapi) throws IOException {
     al(ac ? "/api/mik?ac=1&kapi=" + kapi : "/api/mik?ac=0");
