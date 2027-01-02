@@ -56,18 +56,31 @@ public final class BellekSinama {
     String sonSistem = "", sonKullanici = "";
     boolean hataVer = false, hazir = true;
     int cagri = 0, sonEnCok = 0;
+    /** Akış benzetimi: 0 ise cevap bir kerede döner; değilse bu kadar harflik parçalarla akar (rastgele için eksi değer). */
+    int akisParca = 0;
+    /** Akışta bu kadar harf yazıldıktan sonra hata verir (yarıda kesilen üretim); -1: vermez. */
+    int akistaHata = -1;
+    final Random zar = new Random(7);
 
     @Override
     public boolean hazir() {
       return hazir;
     }
 
-    public String uret(String sistem, String kullanici, int n) throws IOException {
+    @Override
+    public String uret(String sistem, List<String> gecmis, String kullanici, int n, Akis akis) throws IOException {
       cagri++;
       sonEnCok = n;
       sonSistem = sistem;
-      sonKullanici = kullanici;
+      sonKullanici = Model.duz(gecmis, kullanici);
       if (hataVer) throw new IOException("model yok");
+      if (akis != null && akisParca != 0) {
+        for (int i = 0; i < cevap.length(); ) {
+          i = Math.min(cevap.length(), i + (akisParca > 0 ? akisParca : 1 + zar.nextInt(-akisParca)));
+          if (akistaHata >= 0 && i > akistaHata) throw new IOException("durduruldu");
+          akis.metin(cevap.substring(0, i).trim());
+        }
+      }
       return cevap;
     }
   }
@@ -303,6 +316,77 @@ public final class BellekSinama {
     IzDeposu.Eslesme e2 = ie.tani(aliBenzeri);
     ie.esikAta(bnz + 0.05, bnz + 0.02, 0.10);
     bekle(e1 != null && e1.emin && e2 != null && !e2.emin && e2.etiket.equals("Ali") && ie.tani(aliBenzeri) == null, "eşik yükseltilince aynı ses önce emin değil, sonra tanınmaz olur");
+
+    System.out.println("6. Cevabın üretilirken cümle cümle verilmesi (akış)");
+    SahteModel sa = new SahteModel();
+    Sohbet ak = new Sohbet(sa, new Bellek(new Kayit(), 15), cozucu, () -> "Pamuk");
+    final List<String> duyulan = new ArrayList<>();
+    final int[] akisSirasindaCagri = {0};
+    Sohbet.CumleDinleyici dinle = cumle -> {
+      duyulan.add(cumle);
+      akisSirasindaCagri[0] = sa.cagri;
+    };
+    sa.akisParca = 1;
+    sa.cevap = "CEVAP: Merhaba Ayşe, nasılsın bugün? Ben çok iyiyim. Hadi oynayalım!\nKOMUT: Sevin";
+    Sohbet.Cevap a1 = ak.sor("bugün neler yaptın anlat bakalım", null, null, simdi, dinle);
+    bekle(duyulan.equals(java.util.Arrays.asList("Merhaba Ayşe, nasılsın bugün?", "Ben çok iyiyim.", "Hadi oynayalım!")) && a1.kalan.isEmpty()
+        && a1.soz.equals("Merhaba Ayşe, nasılsın bugün? Ben çok iyiyim. Hadi oynayalım!") && a1.komutlar.size() == 1, "satır bitince üç cümle de sırayla verilir, geriye söz kalmaz; komut yine ayıklanır");
+    duyulan.clear();
+    sa.cevap = "CEVAP: Birinci cümle burada biter. İkinci cümle de burada.";
+    Sohbet.Cevap a2 = ak.sor("bana iki cümle söyle bakalım", null, null, simdi, dinle);
+    bekle(duyulan.equals(java.util.Arrays.asList("Birinci cümle burada biter.")) && a2.kalan.equals("İkinci cümle de burada."), "son cümle üretim bitmeden kesinleşmez: akışta verilmez, kalan olarak döner");
+    duyulan.clear();
+    sa.cevap = "CEVAP: Pi sayısı 3.14 eder. Yani üçten biraz büyüktür.\nHATIRLA: yok";
+    ak.sor("pi sayısı kaçtır söyler misin", null, null, simdi, dinle);
+    bekle(duyulan.size() == 2 && duyulan.get(0).equals("Pi sayısı 3.14 eder."), "ondalık sayının noktası cümle sonu sayılmaz (parça tam noktada bitse de)");
+    duyulan.clear();
+    sa.cevap = "Etiketsiz ama düzgün bir cevap bu. İkinci cümlesi de var.";
+    Sohbet.Cevap a3 = ak.sor("etiketsiz cevap ver bakalım", null, null, simdi, dinle);
+    bekle(duyulan.isEmpty() && a3.kalan.equals(a3.soz) && a3.soz.startsWith("Etiketsiz"), "etiketsiz cevap akışta söylenmez; üretim bitince tamamı kalan olarak döner");
+    sa.cevap = "CEVAP: \"Tırnaklı söz burada biter.\" Sonra \"bir tane\" daha gelir.\n";
+    Sohbet.Cevap a4 = ak.sor("tırnaklı bir şey söyle bakalım", null, null, simdi, dinle);
+    bekle(duyulan.equals(java.util.Arrays.asList("Tırnaklı söz burada biter.")) && a4.kalan.equals("Sonra bir tane daha gelir.") && !a4.soz.contains("\""), "tırnaklar akışta da son sözde de aynı biçimde atılır");
+    duyulan.clear();
+    sa.akisParca = 0;
+    Sohbet.Cevap a5 = ak.sor("akışsız model nasıl davranır", null, null, simdi, dinle);
+    bekle(duyulan.isEmpty() && a5.kalan.equals(a5.soz), "akış vermeyen modelde hiçbir cümle önden verilmez, kalan sözün tamamıdır");
+    Sohbet.Cevap a6 = ak.sor("dinleyicisiz soru da çalışır mı", null, null, simdi);
+    bekle(a6.kalan.equals(a6.soz), "dinleyici verilmezse kalan sözün tamamıdır");
+    sa.akisParca = 3;
+    sa.cevap = "CEVAP: İlk cümle sağ salim çıktı. İkincisi yarıda kalacak çünkü üretim kesiliyor.";
+    sa.akistaHata = 60;
+    Sohbet.Cevap a7 = ak.sor("yarıda kesilen cevap ne olur", null, null, simdi, dinle);
+    bekle(duyulan.equals(java.util.Arrays.asList("İlk cümle sağ salim çıktı.")) && a7.soz.isEmpty() && a7.kalan.isEmpty(), "başı söylenmiş cevap yarıda kesilirse üstüne özür eklenmez");
+    duyulan.clear();
+    sa.akistaHata = 5;
+    Sohbet.Cevap a8 = ak.sor("hiç söylenmeden kesilen cevap ne olur", null, null, simdi, dinle);
+    bekle(duyulan.isEmpty() && a8.soz.startsWith("Şu an düşünemiyorum") && a8.kalan.equals(a8.soz), "hiçbir şey söylenmeden kesilirse özür söylenir");
+    sa.akistaHata = -1;
+    // Rastgele cevaplar, rastgele parça boyları: akışta verilenler + kalan, her zaman son sözün cümlelerine eşit olmalı (eksik ya da çift söz yok).
+    String[] soz = {"Merhaba", "bugün", "hava", "çok", "güzel", "3.5", "kilo", "evet", "hayır", "Ayşe", "top", "oynayalım", "mı", "bence", "harika", "bir", "fikir", "olur", "a", "şey"};
+    String[] im = {".", "!", "?", "…", ",", ";", "", "", "", ""};
+    Random rs = new Random(11);
+    int uyusmayan = 0, ondenVerilen = 0;
+    for (int deneme = 0; deneme < 400; deneme++) {
+      StringBuilder mt = new StringBuilder(rs.nextInt(6) == 0 ? "- cevap: " : "CEVAP: ");
+      int uz = 1 + rs.nextInt(deneme % 7 == 0 ? 90 : 25);
+      for (int i = 0; i < uz; i++) mt.append(soz[rs.nextInt(soz.length)]).append(im[rs.nextInt(im.length)]).append(rs.nextInt(12) == 0 ? "\"" : "").append(" ");
+      if (rs.nextBoolean()) mt.append("\nKOMUT: Havla");
+      if (rs.nextInt(5) == 0) mt.append("\nCEVAP: ikinci bir cevap satırı daha.");
+      sa.cevap = mt.toString();
+      sa.akisParca = rs.nextBoolean() ? -9 : 1 + rs.nextInt(4);
+      duyulan.clear();
+      Sohbet.Cevap rc = ak.sor("rastgele akış denemesi " + deneme, null, null, simdi, dinle);
+      List<String> hepsi = new ArrayList<>(duyulan);
+      if (!rc.kalan.isEmpty()) hepsi.add(rc.kalan);
+      if (!String.join(" ", hepsi).replaceAll("\\s+", " ").equals(rc.soz.replaceAll("\\s+", " ")) || rc.soz.length() > 300) {
+        if (uyusmayan++ == 0) System.out.println("    uyuşmayan: [" + sa.cevap.replace("\n", "\\n") + "] akış=" + duyulan + " kalan=[" + rc.kalan + "] söz=[" + rc.soz + "]");
+      }
+      ondenVerilen += duyulan.size();
+    }
+    bekle(uyusmayan == 0 && ondenVerilen > 400, "400 rastgele cevapta akışta verilenler + kalan = son sözün cümleleri (" + ondenVerilen + " cümle önden verildi, " + uyusmayan + " uyuşmazlık)");
+    sa.akisParca = 0;
+    bekle(sa.sonKullanici.startsWith("Kişi: ") && sa.sonKullanici.contains("\nSen: "), "geçmiş modele sırasıyla iletilir");
 
     System.out.println("\n" + adet + " denetimden " + hata + " hata");
     System.exit(hata == 0 ? 0 : 1);

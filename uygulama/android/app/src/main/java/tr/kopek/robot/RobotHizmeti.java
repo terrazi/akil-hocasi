@@ -555,10 +555,10 @@ public final class RobotHizmeti extends Service implements Eylemci.Telefon {
     }
 
     @Override
-    public String uret(String sistem, String kullanici, int enCokSozcuk) throws IOException {
+    public String uret(String sistem, java.util.List<String> gecmis, String kullanici, int enCokSozcuk, Akis akis) throws IOException {
       if (gecerliSira != sohbetSira.get()) throw new IOException("yeni cümle geldi");
       yerelModel.sicaklik = tercih.al("model.sicaklik") / 100f;
-      return yerelModel.uret(sistem, kullanici, enCokSozcuk);
+      return yerelModel.uret(sistem, gecmis, kullanici, enCokSozcuk, akis);  // geçmiş sırasıyla, akış dinleyicisi aynen iletilir
     }
   };
 
@@ -879,7 +879,17 @@ public final class RobotHizmeti extends Service implements Eylemci.Telefon {
         sonSohbetMs = simdi;
         s.enCokSozcuk = tercih.al("model.sozcuk");
         boolean modelVar = modelKoprusu.hazir();
-        Sohbet.Cevap c = s.sor(cumle, konusanKisi, null, simdi);
+        // Model cevabını yazarken tamamlanan her cümle hemen konuşma sırasına girer: robot cevabın bitmesini beklemez.
+        final Konusma.Soz[] akan = {null};
+        final long[] ilkCumleMs = {0};
+        Sohbet.Cevap c = s.sor(cumle, konusanKisi, null, simdi, tercih.acik("model.akis") ? onden -> {
+          if (sira != sohbetSira.get()) return;  // bu arada yeni cümle geldi: eskisinin kalanı söylenmez
+          if (akan[0] == null) {
+            akan[0] = konusma.basla();
+            ilkCumleMs[0] = System.currentTimeMillis() - simdi;
+          }
+          konusma.ekle(akan[0], onden);
+        } : null);
         long dusunmeMs = System.currentTimeMillis() - simdi;
         boolean bellekIstegi = c.tanitilan != null || c.mekanOgret != null;
         if (modelVar && !bellekIstegi && sira != sohbetSira.get()) return;  // bu cevap beklenirken yeni cümle geldi: eskisini söyleme
@@ -893,11 +903,16 @@ public final class RobotHizmeti extends Service implements Eylemci.Telefon {
             tanitilan = c.tanitilan;
           }
         }
-        konusma.soyle(c.soz);
+        if (akan[0] != null) {  // başı söylendi: yalnız kalan eklenir
+          konusma.ekle(akan[0], c.kalan);
+          konusma.bitir(akan[0]);
+        } else {
+          konusma.soyle(c.soz);
+        }
         Eylemci e = eylemci;
         if (e != null && !c.komutlar.isEmpty()) e.calistir(c.komutlar);
         // Süre ve işlenen istem parçası ekranda görünür: telefonda hızın nasıl olduğunu görmek ve ayarlamak için.
-        sonKarar = (c.modelden ? "Yapay zekâ (" + (dusunmeMs / 100) / 10.0 + " sn, " + yerelModel.sonIslenenParca() + " parça işlendi)" : "Sohbet") + (konusanKisi != null ? " · " + konusanKisi : "") + " → " + c.soz;
+        sonKarar = (c.modelden ? "Yapay zekâ (" + (dusunmeMs / 100) / 10.0 + " sn" + (akan[0] != null ? ", ilk cümle " + (ilkCumleMs[0] / 100) / 10.0 + " sn" : "") + ", " + yerelModel.sonIslenenParca() + " parça işlendi)" : "Sohbet") + (konusanKisi != null ? " · " + konusanKisi : "") + " → " + c.soz;
       } catch (Throwable x) {
         sonKarar = "Hata: " + x;
       }

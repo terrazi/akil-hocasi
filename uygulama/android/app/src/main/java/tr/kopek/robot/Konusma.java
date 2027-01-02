@@ -89,25 +89,55 @@ final class Konusma {
     hoparlor = h;
   }
 
-  synchronized void soyle(final String metin) {
-    if (metin == null || metin.trim().isEmpty()) return;
+  /**
+   * Süren bir söz. Cümleleri sırayla üretilip çalınır; yapay zekâ cevabını yazarken cümleler buna tek tek eklenir,
+   * böylece robot cevabın bitmesini beklemeden konuşmaya başlar. Yeni bir söz başlayınca kalanı söylenmez.
+   */
+  final class Soz {
+    final String kimlik;
+    /** Köpeğin kendi sesiyle mi; değilse telefonun sesi kullanılır: cümleler biriktirilir, söz bitince hepsi birden söylenir. */
+    final boolean kopek;
+    final float hiz, perde;
+    long bitis = 0;  // çalınan son cümlenin biteceği an (yalnız üretici iş parçacığı kullanır)
+    final StringBuilder yedek = new StringBuilder();
+
+    Soz(String kimlik, boolean kopek, float hiz, float perde) {
+      this.kimlik = kimlik;
+      this.kopek = kopek;
+      this.hiz = hiz;
+      this.perde = perde;
+    }
+  }
+
+  /** Yeni söz başlatır (önceki söz cümle arasında kesilir). Ardından {@link #ekle} ile cümle verilir, {@link #bitir} ile kapatılır. */
+  synchronized Soz basla() {
     final String kimlik = "soz" + (++sayac);
     gecerli = kimlik;
-    if (kopekSesi != null && kopekSesi.hazir() && t.acik("ses.motor")) {  // köpeğin kendi sesi
-      final float hiz = t.al("ses.hiz") / 100f, perde = t.al("ses.perde") / 100f;
-      synchronized (siraKilidi) {
-        siraKilidi.notifyAll();  // önceki söz cümle arasında bekliyorsa bıraksın
+    synchronized (siraKilidi) {
+      siraKilidi.notifyAll();  // önceki söz cümle arasında bekliyorsa bıraksın
+    }
+    return new Soz(kimlik, kopekSesi != null && kopekSesi.hazir() && t.acik("ses.motor"), t.al("ses.hiz") / 100f, t.al("ses.perde") / 100f);
+  }
+
+  /** Söze cümle (ya da birkaç cümle) ekler. Öncekiler çalınırken bu üretilir; sırası gelince çalınır. */
+  void ekle(final Soz s, final String metin) {
+    if (s == null || metin == null || metin.trim().isEmpty()) return;
+    if (!s.kopek) {
+      synchronized (s.yedek) {
+        s.yedek.append(metin.trim()).append(' ');
       }
+      return;
+    }
+    try {
       uretici.execute(() -> {
         // Cümle cümle: ilki hazır olunca çalmaya başlar, o çalarken sonraki üretilir. Yeni söz gelirse kalanlar söylenmez.
-        long bitis = 0;
         for (String cumle : kopek.ses.Cumleler.bol(metin)) {
-          if (!kimlik.equals(gecerli)) return;
-          Ses.Kayit k = kopekSesi.uret(cumle, hiz, perde);
+          if (!s.kimlik.equals(gecerli)) return;
+          Ses.Kayit k = kopekSesi.uret(cumle, s.hiz, s.perde);
           if (k == null) continue;
           synchronized (siraKilidi) {
             long kalan;
-            while (kimlik.equals(gecerli) && (kalan = bitis - android.os.SystemClock.uptimeMillis()) > 0) {
+            while (s.kimlik.equals(gecerli) && (kalan = s.bitis - android.os.SystemClock.uptimeMillis()) > 0) {
               try {
                 siraKilidi.wait(kalan);
               } catch (InterruptedException e) {
@@ -115,21 +145,40 @@ final class Konusma {
               }
             }
           }
-          if (!kimlik.equals(gecerli)) return;
+          if (!s.kimlik.equals(gecerli)) return;
           cal(k);
-          bitis = android.os.SystemClock.uptimeMillis() + k.sureMs() + 80;  // cümleler arasında kısa soluk
+          s.bitis = android.os.SystemClock.uptimeMillis() + k.sureMs() + 80;  // cümleler arasında kısa soluk
         }
       });
-      return;
+    } catch (java.util.concurrent.RejectedExecutionException e) {
+      // uygulama kapanıyor: söz atlanır
     }
-    if (!hazir) return;
+  }
+
+  /** Sözün sonu: eklenecek cümle kalmadı. (Telefonun kendi sesi kullanılıyorsa biriken söz şimdi söylenir.) */
+  void bitir(Soz s) {
+    if (s == null || s.kopek) return;
+    String metin;
+    synchronized (s.yedek) {
+      metin = s.yedek.toString().trim();
+      s.yedek.setLength(0);
+    }
+    if (metin.isEmpty() || !hazir || !s.kimlik.equals(gecerli)) return;
     try {  // yedek: telefonun kendi Türkçe sesi, perdesi yükseltilerek
-      tts.setPitch(t.al("ses.perde") / 100f);
-      tts.setSpeechRate(t.al("ses.hiz") / 100f);
-      tts.synthesizeToFile(metin, new Bundle(), new File(klasor, kimlik + ".wav"), kimlik);
+      tts.setPitch(s.perde);
+      tts.setSpeechRate(s.hiz);
+      tts.synthesizeToFile(metin, new Bundle(), new File(klasor, s.kimlik + ".wav"), s.kimlik);
     } catch (RuntimeException e) {
       // konuşma motoru yanıt vermiyorsa söz atlanır
     }
+  }
+
+  /** Tek seferde söylenen söz. */
+  void soyle(final String metin) {
+    if (metin == null || metin.trim().isEmpty()) return;
+    Soz s = basla();
+    ekle(s, metin);
+    bitir(s);
   }
 
   private void uretildi(String kimlik) {

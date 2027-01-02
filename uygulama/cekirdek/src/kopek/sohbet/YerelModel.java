@@ -29,7 +29,8 @@ public final class YerelModel implements Model {
 
   private static native byte[] nIstem(long h, byte[] sistem, byte[] kullanici);
 
-  private static native byte[] nUret(long h, byte[] sistem, byte[] kullanici, int enCokParca, float sicaklik, float topP, int topK, float tekrarCezasi, int tohum);
+  /** dinleyici: null ya da "void parca(byte[])" yöntemi olan nesne; üretilen her parça (UTF-8, yarım harf olabilir) ona verilir. */
+  private static native byte[] nUret(long h, byte[] sistem, byte[] kullanici, int enCokParca, float sicaklik, float topP, int topK, float tekrarCezasi, int tohum, Object dinleyici);
 
   private static native int nSonIslenen(long h);
 
@@ -171,20 +172,49 @@ public final class YerelModel implements Model {
     }
   }
 
-  @Override
-  public String uret(String sistem, String kullanici, int enCokSozcuk) throws IOException {
-    return uret(sistem, null, kullanici, enCokSozcuk);
+  /** Yerel katmandan gelen parçaları biriktirir; tamamlanmış harflere kadar olan metni akış dinleyicisine verir. */
+  static final class Toplayici {
+    private final java.io.ByteArrayOutputStream b = new java.io.ByteArrayOutputStream();
+    private final Akis akis;
+
+    Toplayici(Akis akis) {
+      this.akis = akis;
+    }
+
+    /** Yerel katman çağırır (adı ve imzası kopek_llama.cpp'de geçer). Dinleyicinin hatası üretimi bozmaz. */
+    void parca(byte[] p) {
+      try {
+        if (p == null || p.length == 0) return;
+        b.write(p, 0, p.length);
+        byte[] hepsi = b.toByteArray();
+        akis.metin(temizle(new String(hepsi, 0, tamHarfSonu(hepsi), StandardCharsets.UTF_8)));
+      } catch (Throwable e) {
+        // akışı izleyen taraf hata verirse cevap yine de üretilir; sonunda tamamı döner
+      }
+    }
+  }
+
+  /** UTF-8 dizisinde yarım kalmış son harften önceki uzunluk (parça sınırı harfin ortasına denk gelebilir). */
+  public static int tamHarfSonu(byte[] x) {
+    int n = x.length;
+    for (int geri = 1; geri <= 4 && geri <= n; geri++) {
+      int bayt = x[n - geri] & 0xFF;
+      if ((bayt & 0xC0) == 0x80) continue;  // devam baytı: harfin başını ara
+      int gereken = bayt >= 0xF0 ? 4 : bayt >= 0xE0 ? 3 : bayt >= 0xC0 ? 2 : 1;
+      return gereken > geri ? n - geri : n;
+    }
+    return n;
   }
 
   @Override
-  public String uret(String sistem, java.util.List<String> gecmis, String kullanici, int enCokSozcuk) throws IOException {
+  public String uret(String sistem, java.util.List<String> gecmis, String kullanici, int enCokSozcuk, Akis akis) throws IOException {
     synchronized (uretimKilidi) {
       long h = tutamakAl();
       // Türkçede bir sözcük ortalama üç dört parçaya bölünür; satır etiketleri için de pay bırakılır.
       int parca = Math.max(8, Math.min(1024, enCokSozcuk * 4 + 24));
       byte[] c;
       try {
-        c = nUret(h, b(sistem), b(konusma(gecmis, kullanici)), parca, sicaklik, topP, topK, tekrarCezasi, tohum);
+        c = nUret(h, b(sistem), b(konusma(gecmis, kullanici)), parca, sicaklik, topP, topK, tekrarCezasi, tohum, akis == null ? null : new Toplayici(akis));
       } catch (Throwable e) {
         throw new IOException("model çalışırken hata: " + e);
       }

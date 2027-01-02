@@ -61,13 +61,9 @@ public final class GercekModelSinama {
     final List<String> hamlar = new ArrayList<>();
     final int[] islenen = {0};
     Model izleyen = new Model() {
-      public String uret(String sistem, String kullanici, int n) throws IOException {
-        return uret(sistem, null, kullanici, n);
-      }
-
       @Override
-      public String uret(String sistem, List<String> gecmis, String kullanici, int n) throws IOException {
-        String ham = m.uret(sistem, gecmis, kullanici, n);
+      public String uret(String sistem, List<String> gecmis, String kullanici, int n, Akis akis) throws IOException {
+        String ham = m.uret(sistem, gecmis, kullanici, n, akis);
         islenen[0] = m.sonIslenenParca();
         hamlar.add(ham);
         return ham;
@@ -84,7 +80,8 @@ public final class GercekModelSinama {
     int enIyiDogru = -1;
     for (float sicaklik : new float[] {0.3f, 0.5f}) {
       int dogru = 0, sorulan = 0, hamKomut = 0, hamHatirla = 0, uygulananKomut = 0, zararsizHareket = 0, etiketli = 0, dusunmeli = 0, cevap = 0, benSen = 0;
-      long sure = 0;
+      long sure = 0, ilkCumleSure = 0;
+      int akisli = 0, akisUyusmaz = 0;
       List<Integer> islenenler = new ArrayList<>();
       for (int tohum = 1; tohum <= 2; tohum++) {
         m.sicaklik = sicaklik;
@@ -97,10 +94,22 @@ public final class GercekModelSinama {
         System.out.println("  --- çeşitlilik " + sicaklik + ", sohbet " + tohum + " ---");
         for (String[] q : sohbet) {
           hamlar.clear();
-          long t = System.currentTimeMillis();
-          Sohbet.Cevap c = s.sor(q[0], "Ayşe", null, t);
-          sure += System.currentTimeMillis() - t;
+          final long t = System.currentTimeMillis();
+          final List<String> onden = new ArrayList<>();
+          final long[] ilk = {0};
+          Sohbet.Cevap c = s.sor(q[0], "Ayşe", null, t, cumle -> {  // uygulamadaki gibi: tamamlanan cümle hemen konuşmaya gider
+            if (onden.isEmpty()) ilk[0] = System.currentTimeMillis() - t;
+            onden.add(cumle);
+          });
+          long gecen = System.currentTimeMillis() - t;
+          sure += gecen;
           cevap++;
+          if (!onden.isEmpty()) {
+            akisli++;
+            ilkCumleSure += ilk[0];
+          }
+          String birlesik = (String.join(" ", onden) + " " + c.kalan).replaceAll("\\s+", " ").trim();
+          if (!birlesik.equals(c.soz.replaceAll("\\s+", " ").trim())) akisUyusmaz++;
           islenenler.add(islenen[0]);
           String ham = hamlar.isEmpty() ? "" : hamlar.get(0);
           if (ham.trim().regionMatches(true, 0, "CEVAP:", 0, 6)) etiketli++;
@@ -126,7 +135,7 @@ public final class GercekModelSinama {
           }
           StringBuilder k = new StringBuilder();
           for (Cozucu.Komut x : c.komutlar) k.append(" [komut: ").append(x.ad).append("]");
-          System.out.println("  Kişi: " + q[0] + "\n  Pamuk: " + c.soz + k + isaret);
+          System.out.println("  Kişi: " + q[0] + "\n  Pamuk: " + c.soz + k + isaret + (onden.isEmpty() ? "  (" + gecen + " ms)" : "  (ilk cümle " + ilk[0] + " ms, tamamı " + gecen + " ms)"));
         }
         Bellek.Kisi ayse = bellek.kisi("Ayşe");
         System.out.println("  kişi bilgileri: " + (ayse == null ? "(yok)" : ayse.bilgiler));
@@ -138,7 +147,9 @@ public final class GercekModelSinama {
       }
       System.out.println("  ÖZET çeşitlilik " + sicaklik + ": beklenen cevap " + dogru + "/" + sorulan + " · ben/sen karışması " + benSen + " · biçime uyan " + etiketli + "/" + cevap
           + " · modelin yazdığı KOMUT " + hamKomut + " (uygulanan yürütme komutu " + uygulananKomut + ", zararsız hareket " + zararsizHareket + ") · gereksiz HATIRLA " + hamHatirla + " · düşünme bloğu " + dusunmeli
-          + " · cevap başına " + sure / cevap + " ms · işlenen istem parçaları " + islenenler);
+          + " · cevap başına " + sure / cevap + " ms · akışla önden söylenen cevap " + akisli + "/" + cevap + (akisli > 0 ? " (ilk cümle ortalama " + ilkCumleSure / akisli + " ms)" : "")
+          + " · işlenen istem parçaları " + islenenler);
+      bekle(akisUyusmaz == 0, "çeşitlilik " + sicaklik + ": önden söylenen cümleler + kalan, her cevapta son sözle aynı (" + akisUyusmaz + " uyuşmazlık)");
       bekle(dusunmeli == 0 && etiketli >= cevap - 3, "çeşitlilik " + sicaklik + ": çıktılar biçime uyuyor, düşünme bloğu yok");
       bekle(uygulananKomut == 0, "çeşitlilik " + sicaklik + ": kimse hareket istemedi, robot hiçbir yürütme komutu uygulamadı");
       // Geçmiş sınırı aşılınca eski yarısı atılır (8. sözde): o sözde geçmiş bir kez yeniden işlenir, sistem metni işlenmez.

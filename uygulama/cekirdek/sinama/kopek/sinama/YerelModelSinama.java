@@ -142,6 +142,57 @@ public final class YerelModelSinama {
     m.sicaklik = 0;
     bekle(dene(m, sis, "merhaba köpek", 10).equals(a1), "model boşaltılıp tek iş parçacığıyla yeniden yüklenince de aynı cevap");
 
+    // --- akış: üretilen parçalar dinleyiciye sırayla verilir; cevap akışsız üretimle aynıdır ---
+    final java.util.List<String> akan = new java.util.ArrayList<>();
+    String ak1;
+    try {
+      ak1 = m.uret(sis, null, "merhaba köpek", 10, akan::add);
+    } catch (IOException e) {
+      ak1 = "!" + e.getMessage();
+    }
+    boolean buyuyor = !akan.isEmpty();
+    for (int i = 1; i < akan.size(); i++) {
+      String once = akan.get(i - 1), sonra = akan.get(i);
+      // Baştaki sondaki boşluk kırpıldığı için tam ön ek olmayabilir; ama önceki metnin gövdesi sonrakinin başında durmalı.
+      if (!sonra.startsWith(once.trim().isEmpty() ? "" : once.substring(0, Math.max(0, once.length() - 1)))) buyuyor = false;
+    }
+    bekle(ak1.equals(a1), "akış dinleyicisiyle üretim, dinleyicisiz üretimle aynı cevabı veriyor");
+    bekle(buyuyor && akan.size() >= 2 && akan.get(akan.size() - 1).equals(a1), "dinleyiciye metin büyüyerek geliyor (" + akan.size() + " kez), sonuncusu cevabın tamamı");
+    final int[] hataliCagri = {0};
+    String ak2;
+    try {
+      ak2 = m.uret(sis, null, "merhaba köpek", 10, t -> {
+        hataliCagri[0]++;
+        throw new IllegalStateException("dinleyici bozuk");
+      });
+    } catch (IOException e) {
+      ak2 = "!" + e.getMessage();
+    }
+    bekle(ak2.equals(a1) && hataliCagri[0] >= 1, "hata veren dinleyici üretimi bozmuyor (" + hataliCagri[0] + " kez çağrıldı)");
+    final YerelModel mAkis = m;
+    final String[] kesik = {null};
+    String ak3;
+    try {
+      ak3 = m.uret(sis, null, "uzun uzun anlat", 200, t -> {
+        if (kesik[0] == null) {
+          kesik[0] = t;
+          mAkis.durdur();  // dinleyicinin içinden durdurma: ilk parçadan sonra üretim kesilir
+        }
+      });
+    } catch (IOException e) {
+      ak3 = "!" + e.getMessage();
+    }
+    bekle(ak3.equals("!durduruldu") && kesik[0] != null, "dinleyicinin içinden durdurulan üretim 'durduruldu' ile bitiyor");
+    bekle(dene(m, sis, "merhaba köpek", 10).equals(a1), "o durdurmadan sonra model çalışmayı sürdürüyor");
+    byte[] yarim = "ağaç 🐶".getBytes(java.nio.charset.StandardCharsets.UTF_8);
+    boolean harfler = true;
+    for (int n = 0; n <= yarim.length; n++) {
+      byte[] bas = java.util.Arrays.copyOf(yarim, n);
+      String coz = new String(bas, 0, YerelModel.tamHarfSonu(bas), java.nio.charset.StandardCharsets.UTF_8);
+      if (coz.indexOf('\uFFFD') >= 0 || !"ağaç 🐶".startsWith(coz)) harfler = false;
+    }
+    bekle(harfler && YerelModel.tamHarfSonu(new byte[0]) == 0, "parça sınırı harfin ortasına gelince yarım harf akışa verilmiyor");
+
     // --- sınırlar ---
     StringBuilder uzun = new StringBuilder();
     for (int i = 0; i < 3000; i++) uzun.append("merhaba ");

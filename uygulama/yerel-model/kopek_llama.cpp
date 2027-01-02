@@ -257,11 +257,20 @@ JNIEXPORT jbyteArray JNICALL Java_kopek_sohbet_YerelModel_nIstem(JNIEnv * env, j
 
 // Dönen: üretilen metin (UTF-8). Hata ya da durdurma olursa null; nedeni nSonHata'dadır ("durduruldu" dahil).
 JNIEXPORT jbyteArray JNICALL Java_kopek_sohbet_YerelModel_nUret(JNIEnv * env, jclass, jlong h, jbyteArray jsistem, jbyteArray jkullanici,
-        jint en_cok, jfloat sicaklik, jfloat top_p, jint top_k, jfloat tekrar_cezasi, jint tohum) {
+        jint en_cok, jfloat sicaklik, jfloat top_p, jint top_k, jfloat tekrar_cezasi, jint tohum, jobject dinleyici) {
     Durum * d = reinterpret_cast<Durum *>((intptr_t) h);
     if (d == nullptr) return nullptr;
     hata_yaz("");
     d->dur.store(false);
+
+    // Akış dinleyicisi (isteğe bağlı): üretilen her parça "void parca(byte[])" yöntemine verilir; robot cevabın bitmesini beklemeden konuşur.
+    jmethodID parca_yontemi = nullptr;
+    if (dinleyici != nullptr) {
+        jclass sinif = env->GetObjectClass(dinleyici);
+        parca_yontemi = sinif == nullptr ? nullptr : env->GetMethodID(sinif, "parca", "([B)V");
+        if (env->ExceptionCheck()) env->ExceptionClear();  // yöntem yoksa akışsız sürer
+        if (sinif != nullptr) env->DeleteLocalRef(sinif);
+    }
 
     const Istem kurulan = istem_kur(d, metin_al(env, jsistem), metin_al(env, jkullanici));
     const std::string & istem = kurulan.metin;
@@ -356,6 +365,18 @@ JNIEXPORT jbyteArray JNICALL Java_kopek_sohbet_YerelModel_nUret(JNIEnv * env, jc
         char parca[256];
         const int u = llama_token_to_piece(d->sozluk, yeni, parca, sizeof(parca), 0, false);
         if (u > 0) cevap.append(parca, (size_t) u);
+        if (u > 0 && parca_yontemi != nullptr) {
+            jbyteArray b = env->NewByteArray((jsize) u);
+            if (b != nullptr) {
+                env->SetByteArrayRegion(b, 0, (jsize) u, reinterpret_cast<const jbyte *>(parca));
+                env->CallVoidMethod(dinleyici, parca_yontemi, b);
+                env->DeleteLocalRef(b);
+            }
+            if (env->ExceptionCheck()) {  // dinleyici ya da bellek hatası: akış bırakılır, üretim sürer
+                env->ExceptionClear();
+                parca_yontemi = nullptr;
+            }
+        }
         const int r = islet(d, &yeni, 1, (llama_pos) d->bellekte.size(), true);
         if (r != 0) {
             durduruldu = d->dur.load();

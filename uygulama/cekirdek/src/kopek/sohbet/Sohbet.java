@@ -9,6 +9,7 @@ import java.util.regex.Pattern;
 import kopek.bellek.Bellek;
 import kopek.komut.Cozucu;
 import kopek.komut.Ogrenme;
+import kopek.ses.Cumleler;
 
 /**
  * Hazır komutlarla anlaşılamayan cümleleri karşılar. Önce bellekle ilgili açık istekleri kendisi halleder
@@ -18,6 +19,11 @@ import kopek.komut.Ogrenme;
 public final class Sohbet {
   public interface AdSaglayici {
     String robotAdi();
+  }
+
+  /** Model cevabını yazarken tamamlanan her cümle sırayla buna verilir: robot cevabın bitmesini beklemeden konuşmaya başlar. */
+  public interface CumleDinleyici {
+    void cumle(String c);
   }
 
   public static final class Cevap {
@@ -31,14 +37,101 @@ public final class Sohbet {
     public final String mekanOgret;
     /** Cevap yapay zekâ modelinden mi geldi. */
     public final boolean modelden;
+    /** Sözün henüz cümle dinleyicisine verilmemiş bölümü; akış yoksa sözün tamamı, hepsi verildiyse boş. */
+    public final String kalan;
 
     Cevap(String soz, List<Cozucu.Komut> komutlar, String tanitilan, String mekanOgret, boolean modelden) {
+      this(soz, komutlar, tanitilan, mekanOgret, modelden, soz);
+    }
+
+    private Cevap(String soz, List<Cozucu.Komut> komutlar, String tanitilan, String mekanOgret, boolean modelden, String kalan) {
       this.soz = soz;
       this.komutlar = komutlar;
       this.tanitilan = tanitilan;
       this.mekanOgret = mekanOgret;
       this.modelden = modelden;
+      this.kalan = kalan;
     }
+
+    Cevap kalanla(String yeniKalan) {
+      return new Cevap(soz, komutlar, tanitilan, mekanOgret, modelden, yeniKalan);
+    }
+
+    /** Söz, gerçekten söylenmiş olanla değiştirilir; söylenecek bir şey kalmamıştır. */
+    Cevap soylenenle(String soylenen) {
+      return new Cevap(soylenen, komutlar, tanitilan, mekanOgret, modelden, "");
+    }
+  }
+
+  /**
+   * Model yazarken "CEVAP:" satırının tamamlanan cümlelerini sırayla dinleyiciye verir. Yalnız kesinleşen cümleler
+   * verilir (ardından yeni söz başlamış olanlar); son cümle satır bitince ya da üretim bitince kesinleşir.
+   * Etiketsiz yazılan cevap akışta söylenmez, üretim bitince tamamı söylenir.
+   */
+  static final class AkisAyirici implements Model.Akis {
+    private final CumleDinleyici d;
+    final List<String> verilen = new ArrayList<>();
+
+    AkisAyirici(CumleDinleyici d) {
+      this.d = d;
+    }
+
+    @Override
+    public void metin(String simdiyeKadar) {
+      String[] satirlar = (simdiyeKadar == null ? "" : simdiyeKadar).split("\n", -1);
+      for (int i = 0; i < satirlar.length; i++) {
+        String v = etiket(soyul(satirlar[i]), "CEVAP:");
+        if (v == null || v.isEmpty()) continue;
+        String soz = v.replace("\"", "").trim();
+        boolean kesin = i + 1 < satirlar.length || soz.length() > SOZ_SINIRI;  // satır bitti ya da söz zaten sınırdan kesilecek
+        List<String> c = Cumleler.bol(kirp(soz));
+        for (int n = kesin ? c.size() : c.size() - 1; verilen.size() < n; ) {
+          String cumle = c.get(verilen.size());
+          verilen.add(cumle);
+          d.cumle(cumle);
+        }
+        return;  // yalnız ilk CEVAP satırı söylenir (ayıklayıcı da öyle yapar)
+      }
+    }
+
+    /**
+     * Üretim bitince: son sözün henüz verilmemiş bölümünü kalan olarak işaretler. Önden verilenler son sözün başı
+     * değilse (çok uzun söz kesilirken olabilir) söylenmiş olan geçerli sayılır: robotun dediği ile aklında kalan aynı olsun.
+     */
+    Cevap uzlastir(Cevap c) {
+      if (verilen.isEmpty()) return c;
+      String soylenen = String.join(" ", verilen);
+      int i = 0, j = 0;
+      while (j < soylenen.length()) {  // boşluk farklarını sayma: cümleler bölünürken boşluklar kırpılır
+        if (Character.isWhitespace(soylenen.charAt(j))) {
+          j++;
+        } else if (i < c.soz.length() && Character.isWhitespace(c.soz.charAt(i))) {
+          i++;
+        } else if (i < c.soz.length() && c.soz.charAt(i) == soylenen.charAt(j)) {
+          i++;
+          j++;
+        } else {
+          return c.soylenenle(soylenen);
+        }
+      }
+      return c.kalanla(c.soz.substring(i).trim());
+    }
+  }
+
+  private static final int SOZ_SINIRI = 300;
+
+  /** Satır başındaki madde imlerini atar. */
+  private static String soyul(String satir) {
+    String s = satir.trim();
+    while (!s.isEmpty() && "-*•# ".indexOf(s.charAt(0)) >= 0) s = s.substring(1);
+    return s;
+  }
+
+  /** Çok uzun sözü cümle sonunda keser. Yalnız ilk harflere bakar: yarım metinde de tam metinde de aynı yerden keser. */
+  static String kirp(String soz) {
+    if (soz.length() <= SOZ_SINIRI) return soz;
+    int kes = Math.max(soz.lastIndexOf('.', SOZ_SINIRI), Math.max(soz.lastIndexOf('!', SOZ_SINIRI), soz.lastIndexOf('?', SOZ_SINIRI)));
+    return kes > 40 ? soz.substring(0, kes + 1) : soz.substring(0, SOZ_SINIRI);
   }
 
   private static final List<Cozucu.Komut> YOK = Collections.emptyList();
@@ -88,7 +181,12 @@ public final class Sohbet {
   }
 
   /** kisi: sesinden (ya da yüzünden) tanınan kişinin adı, tanınmadıysa null. mekan: tanınan yer ya da null. */
-  public synchronized Cevap sor(String cumle, String kisi, String mekan, long simdiMs) {
+  public Cevap sor(String cumle, String kisi, String mekan, long simdiMs) {
+    return sor(cumle, kisi, mekan, simdiMs, null);
+  }
+
+  /** dinleyici: model cevabını yazarken tamamlanan cümleleri alır (null olabilir); verilmeyen bölüm {@link Cevap#kalan} içindedir. */
+  public synchronized Cevap sor(String cumle, String kisi, String mekan, long simdiMs, CumleDinleyici dinleyici) {
     String t = Ogrenme.temiz(cumle == null ? "" : cumle);
     if (t.isEmpty()) return soz("Efendim?");
     Bellek.Kisi k = bellek.kisi(kisi);
@@ -151,12 +249,15 @@ public final class Sohbet {
     if (haber != null) haber.run();
     String sistem = sistemIstemi(k == null ? null : k.ad, mekan);
     String ham;
+    AkisAyirici akis = dinleyici == null ? null : new AkisAyirici(dinleyici);
     try {
-      ham = model.uret(sistem, new ArrayList<>(gecmis), cumle.trim(), enCokSozcuk);
+      ham = model.uret(sistem, new ArrayList<>(gecmis), cumle.trim(), enCokSozcuk, akis);
     } catch (IOException | RuntimeException e) {
-      return soz("Şu an düşünemiyorum; biraz sonra yeniden sorar mısın?");
+      // Cevabın başı söylendiyse üstüne özür eklenmez: yarım kalan söz öylece biter.
+      return akis != null && !akis.verilen.isEmpty() ? soz("").kalanla("") : soz("Şu an düşünemiyorum; biraz sonra yeniden sorar mısın?");
     }
     Cevap c = ayikla(ham, k == null ? null : k.ad, cumle);
+    if (akis != null) c = akis.uzlastir(c);
     gecmis.add(kisalt(cumle.trim(), 200));
     gecmis.add(kisalt(c.soz, 200));
     // Sınır aşılınca eski yarısı birden atılır: arada geçmiş yalnız sona eklenerek büyür, böylece model istemin
@@ -244,8 +345,7 @@ public final class Sohbet {
     StringBuilder serbest = new StringBuilder();
     int hatirlanan = 0;
     for (String satir : (ham == null ? "" : ham).split("\n")) {
-      String s = satir.trim();
-      while (!s.isEmpty() && "-*•# ".indexOf(s.charAt(0)) >= 0) s = s.substring(1);
+      String s = soyul(satir);
       if (s.isEmpty()) continue;
       String v;
       if ((v = etiket(s, "CEVAP:")) != null) {
@@ -263,11 +363,7 @@ public final class Sohbet {
       }
     }
     if (soz == null) soz = serbest.toString();
-    soz = soz.replace("\"", "").trim();
-    if (soz.length() > 300) {  // çok uzun cevabı cümle sonunda kes
-      int kes = Math.max(soz.lastIndexOf('.', 300), Math.max(soz.lastIndexOf('!', 300), soz.lastIndexOf('?', 300)));
-      soz = kes > 40 ? soz.substring(0, kes + 1) : soz.substring(0, 300);
-    }
+    soz = kirp(soz.replace("\"", "").trim());  // çok uzun cevap cümle sonunda kesilir
     if (soz.isEmpty()) soz = komutlar.isEmpty() ? "Hav!" : "Tamam.";
     return new Cevap(soz, komutlar, null, null, true);
   }

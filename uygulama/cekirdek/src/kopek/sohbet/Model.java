@@ -1,20 +1,36 @@
 package kopek.sohbet;
 
 import java.io.IOException;
+import java.util.Collections;
+import java.util.List;
 
 /** Telefondaki yerel yapay zekâ modeli. Uygulama gerçeğini (telefonun içinde çalışan model), sınamalar sahtesini verir. */
 public interface Model {
-  /** sistem: robotun kişiliği ve belleği; kullanici: konuşma. Modelin yazdığı metni döndürür. */
-  String uret(String sistem, String kullanici, int enCokSozcuk) throws IOException;
+  /** Model yazarken çağrılır: her yeni parçada o ana kadar yazılan metnin tamamı verilir (robot beklemeden konuşmaya başlasın diye). */
+  interface Akis {
+    void metin(String simdiyeKadar);
+  }
 
   /**
-   * Geçmişiyle birlikte: gecmis sırayla kişinin sözü, robotun cevabı, kişinin sözü, … (çift sayıda); kullanici yeni söz.
-   * Gerçek model her sözü kendi sırasında görür; bu varsayılan, geçmişi tek metne dizer (sınamalardaki sahte modeller için).
+   * Modelin yazdığı metni döndürür. sistem: robotun kişiliği ve belleği. gecmis: sırayla kişinin sözü, robotun cevabı,
+   * kişinin sözü, … (çift sayıda; boş ya da null olabilir). kullanici: kişinin yeni sözü. akis: null olabilir.
+   * Tek soyut yöntem budur: araya giren her sarmalayıcı geçmişi ve akışı aynen iletmek zorunda kalsın diye.
    */
-  default String uret(String sistem, java.util.List<String> gecmis, String kullanici, int enCokSozcuk) throws IOException {
+  String uret(String sistem, List<String> gecmis, String kullanici, int enCokSozcuk, Akis akis) throws IOException;
+
+  default String uret(String sistem, List<String> gecmis, String kullanici, int enCokSozcuk) throws IOException {
+    return uret(sistem, gecmis, kullanici, enCokSozcuk, null);
+  }
+
+  default String uret(String sistem, String kullanici, int enCokSozcuk) throws IOException {
+    return uret(sistem, Collections.<String>emptyList(), kullanici, enCokSozcuk, null);
+  }
+
+  /** Geçmişi ve yeni sözü tek metne dizer ("Kişi: … / Sen: …"); sohbet sırasını kendisi kuramayan sahte modeller için. */
+  static String duz(List<String> gecmis, String kullanici) {
     StringBuilder b = new StringBuilder();
-    for (int i = 0; i < gecmis.size(); i++) b.append(i % 2 == 0 ? "Kişi: " : "Sen: ").append(gecmis.get(i)).append('\n');
-    return uret(sistem, b + "Kişi: " + kullanici, enCokSozcuk);
+    if (gecmis != null) for (int i = 0; i < gecmis.size(); i++) b.append(i % 2 == 0 ? "Kişi: " : "Sen: ").append(gecmis.get(i)).append('\n');
+    return b + "Kişi: " + kullanici;
   }
 
   /** Model şu an kullanılabilir mi (dosyası seçilmiş ve yüklenmiş mi). Değilse sohbet, model yokmuş gibi davranır. */
