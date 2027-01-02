@@ -214,7 +214,7 @@ try:
     bekle(al(GOVDE, "/benzetim/durum")["flas"] == 0 and al(GOZ, "/api/durum")["kamera"]["izleyici"] == 0, "flaş söndü, izleyici ayrıldı")
 
     print("7. Ayarlar (uygulamanın ayar ekranı bu listeden üretilir)")
-    for kapi, enaz in ((GOVDE, 49), (GOZ, 23)):
+    for kapi, enaz in ((GOVDE, 58), (GOZ, 23)):
         l = al(kapi, "/api/ayar?liste=1")["ayarlar"]
         bekle(len(l) == enaz and all(set(a) == {"a", "g", "b", "mn", "mx", "v", "d"} and a["mn"] <= a["d"] <= a["mx"] for a in l), f"ayar listesi ({len(l)})")
     al(GOVDE, "/api/ayar?motor.min=110&ad=" + urllib.parse.quote("Karabaş"))
