@@ -21,6 +21,11 @@ public final class Sohbet {
     String robotAdi();
   }
 
+  /** Kameradan o anki kareyi (JPEG baytları) veren kaynak; uygulama bunu robotun göz kartına bağlar. Görüntü yoksa null ya da hata. */
+  public interface KareSaglayici {
+    byte[] kare() throws IOException;
+  }
+
   /** Model cevabını yazarken tamamlanan her cümle sırayla buna verilir: robot cevabın bitmesini beklemeden konuşmaya başlar. */
   public interface CumleDinleyici {
     void cumle(String c);
@@ -70,14 +75,35 @@ public final class Sohbet {
    */
   static final class AkisAyirici implements Model.Akis {
     private final CumleDinleyici d;
+    private final boolean etiketli;
     final List<String> verilen = new ArrayList<>();
 
     AkisAyirici(CumleDinleyici d) {
+      this(d, true);
+    }
+
+    /** etiketli false: modelin yazdığının tamamı sözdür (görüntülü sorularda satır etiketi istenmez). */
+    AkisAyirici(CumleDinleyici d, boolean etiketli) {
       this.d = d;
+      this.etiketli = etiketli;
+    }
+
+    private void ver(List<String> c, int n) {
+      while (verilen.size() < n) {
+        String cumle = c.get(verilen.size());
+        verilen.add(cumle);
+        d.cumle(cumle);
+      }
     }
 
     @Override
     public void metin(String simdiyeKadar) {
+      if (!etiketli) {
+        String soz = duzMetin(simdiyeKadar);
+        List<String> c = Cumleler.bol(kirp(soz), false);
+        ver(c, soz.length() > SOZ_SINIRI ? c.size() : c.size() - 1);  // son cümle üretim bitince kesinleşir
+        return;
+      }
       String[] satirlar = (simdiyeKadar == null ? "" : simdiyeKadar).split("\n", -1);
       for (int i = 0; i < satirlar.length; i++) {
         String v = etiket(soyul(satirlar[i]), "CEVAP:");
@@ -85,11 +111,7 @@ public final class Sohbet {
         String soz = v.replace("\"", "").trim();
         boolean kesin = i + 1 < satirlar.length || soz.length() > SOZ_SINIRI;  // satır bitti ya da söz zaten sınırdan kesilecek
         List<String> c = Cumleler.bol(kirp(soz), false);  // kısa kuyruk birleştirilmez: yeni cümle başlar başlamaz önceki verilir
-        for (int n = kesin ? c.size() : c.size() - 1; verilen.size() < n; ) {
-          String cumle = c.get(verilen.size());
-          verilen.add(cumle);
-          d.cumle(cumle);
-        }
+        ver(c, kesin ? c.size() : c.size() - 1);
         return;  // yalnız ilk CEVAP satırı söylenir (ayıklayıcı da öyle yapar)
       }
     }
@@ -119,6 +141,19 @@ public final class Sohbet {
   }
 
   private static final int SOZ_SINIRI = 300;
+
+  /** Etiket istenmeyen cevaplarda (görüntülü sorular) modelin yazdığını tek söze çevirir; araya sızan etiket satırlarını atar. */
+  static String duzMetin(String ham) {
+    StringBuilder b = new StringBuilder();
+    for (String satir : (ham == null ? "" : ham).split("\n")) {
+      String s = soyul(satir);
+      String v = etiket(s, "CEVAP:");
+      if (v != null) s = v;
+      if (s.isEmpty() || etiket(s, "KOMUT:") != null || etiket(s, "HATIRLA:") != null) continue;
+      b.append(b.length() > 0 ? " " : "").append(s);
+    }
+    return b.toString().replace("\"", "").trim();
+  }
 
   /** Satır başındaki madde imlerini atar. */
   private static String soyul(String satir) {
@@ -155,6 +190,31 @@ public final class Sohbet {
   private final Cozucu cozucu;
   private final AdSaglayici ad;
   private final List<String> gecmis = new ArrayList<>();  // sırayla kişinin sözü, robotun cevabı, kişinin sözü, …
+  /** Robotun kamerası (uygulama bağlar). Boşsa görme soruları "görüntü alamıyorum" diye cevaplanır. */
+  public volatile KareSaglayici kamera;
+  private String sonMekan;  // en son görerek tanınan ya da öğretilen yer
+  private long sonMekanMs;
+
+  // Görme soruları: robot kameradan bir kare alır ve modele gösterir. Kalıplar temizlenmiş (küçük harf, noktalamasız) cümleye uygulanır.
+  private static final Pattern GORME = Pattern.compile("(^| )("
+      + "(ne|neler|kimi|kimleri) görüyorsun(uz)?|görüyor mu ?sun(uz)?|görebiliyor mu ?sun(uz)?|(ne )?(gördüğünü|gördüklerini) (anlat|söyle)"
+      + "|(önünde|karşında|etrafında|çevrende|orada|şurada|burada|masada|yerde|elimde|kamerada|kameranda|resimde|görüntüde) (ne|neler|kim|kimler) (var|duruyor|görünüyor)"
+      + "|(ne|neler|kim|kimler) (var|duruyor|görünüyor) (önünde|karşında|etrafında|çevrende|orada|şurada|burada|masada|yerde|elimde|kamerada|kameranda|resimde|görüntüde)"
+      + "|(elimdeki|önündeki|karşındaki|şuradaki|oradaki|buradaki|masadaki|yerdeki)( şey)? (ne|nedir|kim|kimdir)"
+      + "|(şuna|buna|şuraya|buraya|elime|elimdekine|önüne|karşına) (bir )?bak"
+      + "|ne yazıyor|(şunu|bunu|yazıyı|şu yazıyı|bu yazıyı|burada yazanı|şurada yazanı|yazanı) oku"
+      + "|(bu|şu|o) (hangi|ne) renk|(bunun|şunun|onun) rengi (ne|nedir)|(hangi|ne) renk (bu|şu|o)"
+      + "|(bunu|şunu) (tanıdın mı|tanıyor musun|biliyor musun)"
+      + "|(etrafı|etrafını|odayı|gördüğün yeri|resmi|görüntüyü) (anlat|tarif et)"
+      + "|kaç (parmak|kişi|tane)( \\S+)? (var|gösteriyorum|görüyorsun)"
+      + ")( |$)");
+  private static final Pattern BU_NE = Pattern.compile("^(bu|şu|o)( şey| elimdeki)? (ne|nedir|neymiş|kim|kimdir)( acaba| sence| böyle| ki| ya)?$|^(bunun|şunun) adı (ne|nedir)$|^(bu|şu) ne işe yarar$");
+  private static final String YER_SISTEMI = "Sen bir robotun gözüsün. Sana robotun kamerasından bir görüntü gösteriliyor. Türkçe yaz; yalnızca gördüklerini yaz, yorum ekleme.";
+
+  /** Cümle bir görme sorusu mu (robot cevap için kameraya bakmalı mı). */
+  public static boolean gormeSorusu(String temizCumle) {
+    return GORME.matcher(temizCumle).find() || BU_NE.matcher(temizCumle).matches();
+  }
 
   /** model null olabilir: o zaman yalnızca bellek istekleri karşılanır. */
   public Sohbet(Model model, Bellek bellek, Cozucu cozucu, AdSaglayici ad) {
@@ -225,11 +285,17 @@ public final class Sohbet {
       if (!nitelik) {
         String yer = Ogrenme.buyukHarf(m.group(1));
         if (!bellek.mekanEkle(yer)) return soz("Daha fazla yer öğrenemiyorum; önce birini unutmam gerek.");
-        return new Cevap("Burayı " + yer + " olarak öğrendim.", YOK, null, yer, false);
+        sonMekan = yer;
+        sonMekanMs = simdiMs;
+        return yeriGorerekOgren(yer, dinleyici);
       }
     }
-    if (t.equals("burası neresi") || t.equals("neredeyiz") || t.equals("hangi odadayız") || t.equals("neredeyim"))
-      return soz(mekan != null ? "Burası " + mekan + "." : "Burayı tanıyamadım. Öğretmek için burası mutfak gibi söyleyebilirsin.");
+    if (t.equals("burası neresi") || t.equals("neredeyiz") || t.equals("hangi odadayız") || t.equals("neredeyim") || t.equals("burayı tanıdın mı") || t.equals("burayı tanıyor musun")
+        || t.equals("neredesin şimdi") || t.equals("hangi odadasın") || t.equals("burası hangi oda") || t.equals("bulunduğun yer neresi")) {
+      if (mekan != null) return soz("Burası " + mekan + ".");
+      String gorulen = yeriGorerekTani(simdiMs, dinleyici);
+      return soz(gorulen != null ? "Burası " + gorulen + " gibi görünüyor." : "Burayı tanıyamadım. Öğretmek için burası mutfak gibi söyleyebilirsin.");
+    }
     if (t.equals("ben kimim") || t.equals("beni tanıdın mı") || t.equals("beni tanıyor musun") || t.equals("kim olduğumu biliyor musun"))
       return soz(k != null ? "Sen " + sinEki(k.ad) + "." : "Seni sesinden tanıyamadım. Tanışmak için benim adım diye başlayıp adını söyle.");
     if (t.equals("kimleri tanıyorsun") || t.equals("kimleri biliyorsun") || t.equals("tanıdığın kişiler kim")) {
@@ -245,9 +311,9 @@ public final class Sohbet {
     }
 
     if (model == null || !model.hazir()) return soz("Bunu henüz anlayamıyorum.");
-    Runnable haber = dusunmeBasladi;
-    if (haber != null) haber.run();
-    String sistem = sistemIstemi(k == null ? null : k.ad, mekan);
+    if (gormeSorusu(t)) return goreCevapla(cumle.trim(), k, dinleyici);
+    dusunuyor();
+    String sistem = sistemIstemi(k == null ? null : k.ad, mekan != null ? mekan : (sonMekan != null && simdiMs - sonMekanMs < 600000 ? sonMekan : null));
     String ham;
     AkisAyirici akis = dinleyici == null ? null : new AkisAyirici(dinleyici);
     try {
@@ -258,12 +324,110 @@ public final class Sohbet {
     }
     Cevap c = ayikla(ham, k == null ? null : k.ad, cumle);
     if (akis != null) c = akis.uzlastir(c);
+    gecmiseEkle(cumle, c.soz);
+    return c;
+  }
+
+  private void gecmiseEkle(String cumle, String cevap) {
     gecmis.add(kisalt(cumle.trim(), 200));
-    gecmis.add(kisalt(c.soz, 200));
+    gecmis.add(kisalt(cevap, 200));
     // Sınır aşılınca eski yarısı birden atılır: arada geçmiş yalnız sona eklenerek büyür, böylece model istemin
     // değişmeyen başını her cevapta yeniden işlemek zorunda kalmaz (cevap gecikmesini bu belirler).
     if (gecmis.size() > GECMIS_SINIRI * 2) gecmis.subList(0, GECMIS_SINIRI).clear();
+  }
+
+  /** Kameradan kare alır; alınamazsa null. */
+  private byte[] kareAl() {
+    KareSaglayici kam = kamera;
+    if (kam == null) return null;
+    try {
+      byte[] kare = kam.kare();
+      return kare == null || kare.length == 0 ? null : kare;
+    } catch (IOException | RuntimeException e) {
+      return null;
+    }
+  }
+
+  private void dusunuyor() {
+    Runnable haber = dusunmeBasladi;
+    if (haber != null) haber.run();
+  }
+
+  /** Görme sorusu: kameradan bir kare alınır, soruyla birlikte modele gösterilir. */
+  private Cevap goreCevapla(String cumle, Bellek.Kisi k, CumleDinleyici dinleyici) {
+    if (!model.gorur()) return soz("Gözüm var ama gördüğümü anlayamıyorum: görme dosyam yüklü değil. Uygulamanın ayarlarından yüklenebilir.");
+    byte[] kare = kareAl();
+    if (kare == null) return soz("Şu an kameramdan görüntü alamıyorum.");
+    dusunuyor();
+    if (dinleyici != null) dinleyici.cumle("Bir bakayım.");  // bakıp anlamak zaman alır: kişi beklediğini bilsin
+    AkisAyirici akis = dinleyici == null ? null : new AkisAyirici(dinleyici, false);
+    String ham;
+    try {
+      ham = model.uretGorsel(gormeIstemi(k == null ? null : k.ad), cumle, kare, enCokSozcuk, akis);
+    } catch (IOException | RuntimeException e) {
+      return akis != null && !akis.verilen.isEmpty() ? soz("").kalanla("") : soz("Baktım ama ne gördüğümü çıkaramadım; bir daha sorar mısın?");
+    }
+    String s = kirp(duzMetin(ham));
+    Cevap c = new Cevap(s.isEmpty() ? "Baktım ama bir şey seçemedim." : s, YOK, null, null, true);
+    if (akis != null) c = akis.uzlastir(c);
+    gecmiseEkle(cumle, c.soz);
     return c;
+  }
+
+  /** Görüntülü sorularda modele verilen kişilik metni. */
+  String gormeIstemi(String kisi) {
+    String adi = ad == null ? "" : ad.robotAdi();
+    return "Sen " + (adi.isEmpty() ? "sevimli bir yavru köpek robotsun" : adi + " adında sevimli bir yavru köpek robotsun")
+        + ". Sana kameranla şu an gördüğün görüntü gösteriliyor. Görüntüye bakarak Türkçe, kısa ve doğru cevap ver; en çok iki cümle. "
+        + "Görmediğin şeyi uydurma; emin değilsen öyle söyle. İnsanların kim olduğunu yüzünden bilemezsin, yalnızca gördüğünü anlat. "
+        + "Selam verme, kendini tanıtma." + (kisi == null ? "" : " Konuştuğun kişi: " + kisi + ".");
+  }
+
+  /** "Burası mutfak": yerin adı öğrenilmiştir; robot görebiliyorsa o anki görünüşünü de tarif ettirip saklar. */
+  private Cevap yeriGorerekOgren(String yer, CumleDinleyici dinleyici) {
+    String yalin = "Burayı " + yer + " olarak öğrendim.";
+    if (model == null || !model.hazir() || !model.gorur()) return new Cevap(yalin, YOK, null, yer, false);
+    byte[] kare = kareAl();
+    if (kare == null) return new Cevap(yalin, YOK, null, yer, false);
+    String once = "Burayı " + yer + " olarak öğreniyorum, etrafıma bakıyorum.";
+    dusunuyor();
+    if (dinleyici != null) dinleyici.cumle(once);
+    String sonra;
+    try {
+      String tarif = kirp(duzMetin(model.uretGorsel(YER_SISTEMI, "Bu yeri sonra tanıyabilmek için tek cümleyle tarif et: göze çarpan eşyalar, renkler, zemin ve duvarlar.", kare, 40, null)));
+      sonra = bellek.mekanGorunusu(yer, tarif) ? "Tamam, burayı görünce tanıyacağım." : "Ama iyi göremedim; yalnızca adını öğrendim.";
+    } catch (IOException | RuntimeException e) {
+      sonra = "Ama iyi göremedim; yalnızca adını öğrendim.";
+    }
+    return dinleyici != null ? new Cevap(once + " " + sonra, YOK, null, yer, false).kalanla(sonra) : new Cevap(yalin + " " + sonra, YOK, null, yer, false);
+  }
+
+  /** "Burası neresi": kameradaki görüntü, görünüşü bilinen yerlerin tarifleriyle birlikte modele sorulur. Tanınan yerin adı ya da null. */
+  private String yeriGorerekTani(long simdiMs, CumleDinleyici dinleyici) {
+    java.util.Map<String, String> bilinen = bellek.mekanGorunusleri();
+    if (bilinen.isEmpty() || model == null || !model.hazir() || !model.gorur()) return null;
+    byte[] kare = kareAl();
+    if (kare == null) return null;
+    dusunuyor();
+    if (dinleyici != null) dinleyici.cumle("Bir bakayım.");
+    StringBuilder soru = new StringBuilder("Bildiğin yerler:\n");
+    int n = 1;
+    for (java.util.Map.Entry<String, String> e : bilinen.entrySet()) soru.append(n++).append(". ").append(e.getKey()).append(": ").append(e.getValue()).append('\n');
+    soru.append("Görüntüdeki yer bunlardan hangisi? Yalnızca yerin adını yaz. Hiçbirine benzemiyorsa yalnızca bilmiyorum yaz.");
+    String ham;
+    try {
+      ham = kucuk(model.uretGorsel(YER_SISTEMI, soru.toString(), kare, 12, null));
+    } catch (IOException | RuntimeException e) {
+      return null;
+    }
+    if (ham.contains("bilmiyorum")) return null;
+    String bulunan = null;
+    for (String adi : bilinen.keySet()) if (ham.contains(kucuk(adi)) && (bulunan == null || adi.length() > bulunan.length())) bulunan = adi;  // "Oda" ile "Yatak odası": uzun olan
+    if (bulunan != null) {
+      sonMekan = bulunan;
+      sonMekanMs = simdiMs;
+    }
+    return bulunan;
   }
 
   private static String kisalt(String s, int n) {

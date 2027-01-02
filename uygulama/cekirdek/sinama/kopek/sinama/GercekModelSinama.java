@@ -56,7 +56,7 @@ public final class GercekModelSinama {
   }
 
   /** Görme ölçümü: asıl modelin görsel bölümüyle, üç ayrı parça sınırında, Türkçe sorular. */
-  static void gormeOlc(YerelModel m, String mmproj, String foto, int cekirdek) throws Exception {
+  static void gormeOlc(final YerelModel m, String mmproj, String foto, int cekirdek, Cozucu cozucu) throws Exception {
     System.out.println("\n  === GÖRME: kamera görüntüsü modele gösterilir ===");
     System.out.println("  görsel dosya " + new java.io.File(mmproj).length() + " bayt");
     final String sistem = "Sen Pamuk adında sevimli bir yavru köpek robotsun. Sana kameranla gördüğün görüntü gösteriliyor. "
@@ -107,6 +107,75 @@ public final class GercekModelSinama {
       if (sinir == 0) bekle(dogru >= sorulan - 1 && sorulan >= 3, "görme: dosyadaki ayarla " + sorulan + " sorunun en az " + (sorulan - 1) + "'i doğru (" + dogru + ")");
     }
     bekle(m.uret(kisaSistem, "Bir haftada kaç gün var?", 20).equals(metinOnce), "görüntülü sorulardan sonra metin sorusu eskisiyle aynı cevabı veriyor");
+
+    // --- Uygulamadaki yol: sohbet katmanı kameradan kare alır (burada kare, sırayla verilen deneme görüntüleridir). Parça sınırı 128 (uygulamanın varsayılanı).
+    System.out.println("\n  --- sohbet katmanıyla: görme sorusu, yeri görerek öğrenme ve tanıma ---");
+    final byte[][] simdikiKare = {null};
+    Bellek bellek = new Bellek(new Kayit(), 15);
+    Sohbet s = new Sohbet(m, bellek, cozucu, () -> "Pamuk");
+    s.kamera = () -> simdikiKare[0];
+    long simdi = System.currentTimeMillis();
+    s.sor("benim adım Ayşe", null, null, simdi);
+    if (resim.containsKey("gazete fotoğrafı")) {
+      simdikiKare[0] = resim.get("gazete fotoğrafı");
+      final List<String> duyulan = new ArrayList<>();
+      final long t1 = System.currentTimeMillis();
+      final long[] ilk = {0};
+      Sohbet.Cevap c = s.sor("Önünde ne var?", "Ayşe", null, t1, cumle -> {
+        if (duyulan.size() == 1) ilk[0] = System.currentTimeMillis() - t1;  // ilk söz "Bir bakayım."dır; ikincisi cevabın ilk cümlesi
+        duyulan.add(cumle);
+      });
+      long gecen = System.currentTimeMillis() - t1;
+      System.out.println("  Kişi: Önünde ne var?\n  Pamuk: " + duyulan + " + kalan [" + c.kalan + "]  (" + (ilk[0] > 0 ? "cevabın ilk cümlesi " + ilk[0] + " ms, " : "") + "tamamı " + gecen + " ms)");
+      String kc = c.soz.toLowerCase(java.util.Locale.ROOT);
+      bekle(!duyulan.isEmpty() && duyulan.get(0).equals("Bir bakayım.") && c.modelden && (kc.contains("gazete") || kc.contains("times")), "sohbet katmanı: görme sorusunda önce bakıyorum der, sonra gördüğünü (gazete) söyler");
+      Sohbet.Cevap c2 = s.sor("Peki o gazetede hangi olay anlatılıyor olabilir?", "Ayşe", null, System.currentTimeMillis());
+      System.out.println("  Kişi: Peki o gazetede hangi olay anlatılıyor olabilir?\n  Pamuk: " + c2.soz);
+    }
+    String[][] yerler = {{"mutfak", "kırmızı daire"}, {"salon", "mavi daire"}, {"balkon", "gazete fotoğrafı"}};
+    int ogretilen = 0;
+    for (String[] y : yerler) {
+      if (!resim.containsKey(y[1])) continue;
+      simdikiKare[0] = resim.get(y[1]);
+      long t1 = System.currentTimeMillis();
+      Sohbet.Cevap c = s.sor("burası " + y[0], "Ayşe", null, t1);
+      ogretilen++;
+      System.out.println("  Kişi: burası " + y[0] + "  (kamerada: " + y[1] + ")\n  Pamuk: " + c.soz + "  (" + (System.currentTimeMillis() - t1) + " ms)");
+    }
+    System.out.println("  saklanan görünüşler: " + bellek.mekanGorunusleri());
+    bekle(bellek.mekanGorunusleri().size() == ogretilen && ogretilen >= 2, "öğretilen " + ogretilen + " yerin görünüşü saklandı");
+    // Tanıma: aynı görüntüler ve boyu farklı çizilmiş benzerleri
+    java.util.Map<String, byte[]> sorulacak = new java.util.LinkedHashMap<>();
+    sorulacak.put("Mutfak", resim.get("kırmızı daire"));
+    sorulacak.put("Salon", resim.get("mavi daire"));
+    if (resim.containsKey("gazete fotoğrafı")) sorulacak.put("Balkon", resim.get("gazete fotoğrafı"));
+    int taninan = 0, sorulanYer = 0;
+    long yerSure = 0;
+    for (int tur = 0; tur < 2; tur++) {
+      for (java.util.Map.Entry<String, byte[]> e : sorulacak.entrySet()) {
+        byte[] g = e.getValue();
+        if (tur == 1) {  // ikinci turda daireler başka boyda yeniden çizilir (aynı yer, biraz farklı görüntü)
+          if (e.getKey().equals("Mutfak")) g = YerelModelSinama.daireResmi(480, 360, 0xFFFFFF, 0xD01010);
+          else if (e.getKey().equals("Salon")) g = YerelModelSinama.daireResmi(800, 600, 0xFFFFFF, 0x1010D0);
+          else continue;
+        }
+        simdikiKare[0] = g;
+        long t1 = System.currentTimeMillis();
+        Sohbet.Cevap c = s.sor("Burası neresi?", "Ayşe", null, t1);
+        long ms = System.currentTimeMillis() - t1;
+        yerSure += ms;
+        sorulanYer++;
+        boolean ok = c.soz.contains(e.getKey());
+        if (ok) taninan++;
+        System.out.println("  Kişi: Burası neresi?  (kamerada: " + e.getKey() + (tur == 1 ? ", başka boyda" : "") + ")\n  Pamuk: " + c.soz + (ok ? " ✓" : " ✗") + "  (" + ms + " ms)");
+      }
+    }
+    simdikiKare[0] = YerelModelSinama.daireResmi(640, 480, 0x202020, 0x20C020);  // hiç öğretilmemiş bir görüntü: koyu zeminde yeşil daire
+    Sohbet.Cevap bilinmeyen = s.sor("Burası neresi?", "Ayşe", null, System.currentTimeMillis());
+    System.out.println("  Kişi: Burası neresi?  (kamerada: öğretilmemiş bir görüntü)\n  Pamuk: " + bilinmeyen.soz + (bilinmeyen.soz.startsWith("Burayı tanıyamadım") ? "" : "  (yanlış tanıma)"));
+    System.out.println("  ÖZET yer tanıma: " + taninan + "/" + sorulanYer + " doğru · soru başına " + (sorulanYer == 0 ? 0 : yerSure / sorulanYer) + " ms · öğretilmemiş görüntüde "
+        + (bilinmeyen.soz.startsWith("Burayı tanıyamadım") ? "tanımadığını söyledi" : "YANLIŞ yer söyledi"));
+    bekle(taninan * 5 >= sorulanYer * 3, "yer tanıma: " + sorulanYer + " sorunun en az beşte üçü doğru (" + taninan + ")");
     m.gorselBosalt();
     System.out.println("  görsel bölüm boşaltıldı: işlem belleği " + bellekMb() + " MB");
   }
@@ -240,7 +309,7 @@ public final class GercekModelSinama {
     }
     bekle(enIyiDogru >= 9, "iki sohbette 12 beklenen cevabın en az 9'u doğru (en iyi ayarda " + enIyiDogru + ")");
     String mmproj = System.getenv("KOPEK_GERCEK_MMPROJ");
-    if (mmproj != null && new java.io.File(mmproj).length() > 1000) gormeOlc(m, mmproj, System.getenv("KOPEK_GORUNTU"), cekirdek);
+    if (mmproj != null && new java.io.File(mmproj).length() > 1000) gormeOlc(m, mmproj, System.getenv("KOPEK_GORUNTU"), cekirdek, cozucu);
     else System.out.println("  (görsel dosya verilmedi: görme ölçümü atlandı)");
     m.bosalt();
     System.out.println("\n" + adet + " denetimden " + hata + " hata");

@@ -31,6 +31,8 @@ public final class Bellek {
   private final Map<String, Kisi> kisiler = new LinkedHashMap<>();
   private final Map<String, List<String>> mekanlar = new LinkedHashMap<>();
   private final List<String> notlar = new ArrayList<>();
+  /** Yerlerin görünüşü: robot o yere bakarken modelin yazdığı kısa tarif (yeri sonradan görerek tanımak için). */
+  private final Map<String, String> gorunusler = new LinkedHashMap<>();
 
   public Bellek(Depo depo, int enCokKisi) {
     this.depo = depo;
@@ -140,8 +142,28 @@ public final class Bellek {
 
   public synchronized boolean mekanUnut(String ad) {
     if (ad == null || mekanlar.remove(anahtar(ad)) == null) return false;
+    gorunusler.remove(anahtar(ad));
     kaydet();
     return true;
+  }
+
+  /** Bilinen bir yerin görünüş tarifini yazar (öncekinin yerine geçer). Yer bilinmiyorsa ya da tarif boşsa false. */
+  public synchronized boolean mekanGorunusu(String ad, String tarif) {
+    String t = temiz(tarif, 300);
+    if (ad == null || t.isEmpty() || !mekanlar.containsKey(anahtar(ad))) return false;
+    gorunusler.put(anahtar(ad), t);
+    kaydet();
+    return true;
+  }
+
+  /** Görünüşü bilinen yerler: görünen ad → tarif (öğrenilme sırasıyla). */
+  public synchronized Map<String, String> mekanGorunusleri() {
+    Map<String, String> g = new LinkedHashMap<>();
+    for (Map.Entry<String, List<String>> e : mekanlar.entrySet()) {
+      String t = gorunusler.get(e.getKey());
+      if (t != null) g.put(e.getValue().get(0), t);
+    }
+    return g;
   }
 
   public synchronized List<String> mekanAdlari() {
@@ -179,7 +201,7 @@ public final class Bellek {
     return b.length() > enCokKarakter ? b.substring(0, enCokKarakter) : b.toString();
   }
 
-  // Kayıt satırları: K ad sonGörülme · B ad bilgi · S ad özet · M mekân · N mekân not · G genel not (sekmeyle ayrılır)
+  // Kayıt satırları: K ad sonGörülme · B ad bilgi · S ad özet · M mekân · N mekân not · V mekân görünüş · G genel not (sekmeyle ayrılır)
   private void kaydet() {
     StringBuilder b = new StringBuilder();
     for (Kisi k : kisiler.values()) {
@@ -190,6 +212,10 @@ public final class Bellek {
     for (List<String> m : mekanlar.values()) {
       b.append("M\t").append(m.get(0)).append('\n');
       for (int i = 1; i < m.size(); i++) b.append("N\t").append(m.get(0)).append('\t').append(m.get(i)).append('\n');
+    }
+    for (Map.Entry<String, List<String>> e : mekanlar.entrySet()) {
+      String t = gorunusler.get(e.getKey());
+      if (t != null) b.append("V\t").append(e.getValue().get(0)).append('\t').append(t).append('\n');
     }
     for (String s : notlar) b.append("G\t").append(s).append('\n');
     depo.yaz(b.toString());
@@ -215,6 +241,8 @@ public final class Bellek {
           mekanlar.put(anahtar(a[1]), l);
         } else if (a[0].equals("N") && a.length >= 3 && mekanlar.containsKey(anahtar(a[1]))) {
           ekle(mekanlar.get(anahtar(a[1])), temiz(a[2], 160), 13);
+        } else if (a[0].equals("V") && a.length >= 3 && mekanlar.containsKey(anahtar(a[1])) && !temiz(a[2], 300).isEmpty()) {
+          gorunusler.put(anahtar(a[1]), temiz(a[2], 300));
         } else if (a[0].equals("G") && a.length >= 2) {
           ekle(notlar, temiz(a[1], 160), NOT_SINIRI);
         }

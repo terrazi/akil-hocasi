@@ -45,6 +45,8 @@ public final class Tercihler {
       new Tanim("model.sozcuk", "model", "Bir cevapta en çok kaç sözcük (az: çabuk cevap)", 20, 200, 60),
       new Tanim("model.sicaklik", "model", "Cevapların çeşitliliği (0 hep aynı, 30 önerilen, 100 daha serbest ama daha çok hata)", 0, 150, 30),
       new Tanim("model.akis", "model", "Cevabı yazılırken cümle cümle söyle (kapalı: cevap bitince söyler)", 0, 1, 1),
+      new Tanim("gorme.acik", "model", "Görme: kamerada gördüğünü anlasın (ayrı görme dosyası gerekir)", 0, 1, 1),
+      new Tanim("gorme.parca", "model", "Görüntü ayrıntısı (az: çabuk cevap, çok: ince ayrıntı; 128 önerilen)", 64, 512, 128),
       new Tanim("model.baglam", "model", "Modelin bir kerede aklında tutabildiği metin (parça; büyük: daha çok bellek)", 1024, 8192, 4096),
       new Tanim("model.isParcacigi", "model", "Modelin kullandığı işlemci çekirdeği", 1, 8, 4),
       new Tanim("hareket.hiz", "hareket", "Yürüme hızı (%)", 25, 100, 60),

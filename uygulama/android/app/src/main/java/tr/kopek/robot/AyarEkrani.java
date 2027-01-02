@@ -112,13 +112,14 @@ public final class AyarEkrani extends Activity {
     }
   }
 
-  private static final int MODEL_SEC = 71;
-  private TextView modelYazisi;
+  private static final int MODEL_SEC = 71, GORSEL_SEC = 72;
+  private TextView modelYazisi, gorselYazisi;
   private final Runnable modelYenile = new Runnable() {
     @Override
     public void run() {
       RobotHizmeti h = RobotHizmeti.ornek;
       if (modelYazisi != null && h != null) modelYazisi.setText(h.modelDurumu.isEmpty() ? "Model durumu bekleniyor…" : h.modelDurumu);
+      if (gorselYazisi != null && h != null) gorselYazisi.setText(h.gorselDurumu.isEmpty() ? "Görme: önce model dosyası yüklenmeli." : h.gorselDurumu);
       ana.postDelayed(this, 1000);
     }
   };
@@ -138,19 +139,33 @@ public final class AyarEkrani extends Activity {
       }
     }));
     kok.addView(dugme("Modeli telefondan kaldır", v -> h.modelKaldir()));
+    kok.addView(yazi("Görme: robotun kamerada gördüğünü anlaması (\"önünde ne var\", \"bu ne\", \"şunu oku\", \"burası neresi\") için modelin görsel bölümü ayrı bir dosyadır: "
+        + "mmproj-Qwen_Qwen3.5-4B-f16.gguf (yaklaşık 670 MB; model dosyasıyla aynı yerden indirilir). Seçilmezse robot yine konuşur ama gördüğünü anlayamaz.", false));
+    gorselYazisi = yazi(h.gorselDurumu, false);
+    gorselYazisi.setPadding(0, dp(6), 0, dp(6));
+    kok.addView(gorselYazisi);
+    kok.addView(dugme("Görme dosyası seç", v -> {
+      try {
+        startActivityForResult(new android.content.Intent(android.content.Intent.ACTION_OPEN_DOCUMENT).addCategory(android.content.Intent.CATEGORY_OPENABLE).setType("*/*"), GORSEL_SEC);
+      } catch (RuntimeException x) {
+        uyar("Dosya seçici açılamadı.");
+      }
+    }));
+    kok.addView(dugme("Görme dosyasını telefondan kaldır", v -> h.gorselKaldir()));
   }
 
   @Override
   protected void onActivityResult(int istek, int sonuc, android.content.Intent veri) {
     super.onActivityResult(istek, sonuc, veri);
     RobotHizmeti h = RobotHizmeti.ornek;
-    if (istek != MODEL_SEC || sonuc != RESULT_OK || veri == null || veri.getData() == null || h == null) return;
+    if ((istek != MODEL_SEC && istek != GORSEL_SEC) || sonuc != RESULT_OK || veri == null || veri.getData() == null || h == null) return;
     try {  // kopyalama ekran kapansa da sürsün
       getContentResolver().takePersistableUriPermission(veri.getData(), android.content.Intent.FLAG_GRANT_READ_URI_PERMISSION);
     } catch (RuntimeException x) {
       // kalıcı izin verilmeyen kaynaklarda ekran açıkken kopyalanır
     }
-    h.modelKopyala(veri.getData());
+    if (istek == GORSEL_SEC) h.gorselKopyala(veri.getData());
+    else h.modelKopyala(veri.getData());
   }
 
   @Override

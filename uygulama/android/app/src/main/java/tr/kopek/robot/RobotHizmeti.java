@@ -85,6 +85,9 @@ public final class RobotHizmeti extends Service implements Eylemci.Telefon {
   final YerelModel yerelModel = new YerelModel();
   /** Ekranda gösterilen model durumu (yüklü model, yükleniyor, kopyalanıyor, hata). */
   volatile String modelDurumu = "";
+  /** Modelin görsel bölümünün (görme dosyası) durumu; ekranda model durumunun altında gösterilir. */
+  volatile String gorselDurumu = "";
+  private int yukluGorselParca;
   private final java.util.concurrent.atomic.AtomicInteger sohbetSira = new java.util.concurrent.atomic.AtomicInteger();
   private volatile int gecerliSira;
   private volatile boolean modelKopyalaniyor;
@@ -290,6 +293,11 @@ public final class RobotHizmeti extends Service implements Eylemci.Telefon {
     ogrenme = new Ogrenme(c, new DosyaDepo(new File(getFilesDir(), "ogrenilenler.txt")));
     bellek = new Bellek(new DosyaDepo(new File(getFilesDir(), "bellek.txt")), 15);
     Sohbet s = new Sohbet(modelKoprusu, bellek, c, () -> ogrenme.robotAdi());
+    s.kamera = () -> {  // görme soruları için robotun gözünden o anki kare
+      Goz z = goz;
+      if (z == null) throw new IOException("kamera bağlı değil");
+      return z.foto(false);
+    };
     s.dusunmeBasladi = () -> {
       sonKarar = "Düşünüyor…";
       bildir();
@@ -601,7 +609,40 @@ public final class RobotHizmeti extends Service implements Eylemci.Telefon {
     } catch (Throwable x) {
       modelDurumu = "Model yüklenemedi: " + x;
     }
+    gorselYukle();
     bildir();
+  }
+
+  File gorselDosyasi() {
+    File k = getExternalFilesDir(null);
+    return new File(k != null ? k : getFilesDir(), "gorsel.gguf");
+  }
+
+  /**
+   * Modelin görsel bölümünü (ayrı dosya) belleğe alır: robot bundan sonra kamerada gördüğünü anlayabilir. Metin modeli
+   * yüklü değilse, ayar kapalıysa ya da dosya yoksa görsel bölüm boşaltılır. Düşünme iş parçacığında çalışır.
+   */
+  private void gorselYukle() {
+    try {
+      File g = gorselDosyasi();
+      if (!yerelModel.hazir()) {
+        gorselDurumu = "";
+      } else if (!tercih.acik("gorme.acik")) {
+        yerelModel.gorselBosalt();
+        gorselDurumu = "Görme kapalı.";
+      } else if (!g.isFile()) {
+        yerelModel.gorselBosalt();
+        gorselDurumu = "Görme dosyası seçilmedi: robot gördüğünü anlayamaz (Ayarlar → Yapay zekâ modeli).";
+      } else {
+        gorselDurumu = "Görme dosyası yükleniyor…";
+        bildir();
+        yukluGorselParca = tercih.al("gorme.parca");
+        String hata = yerelModel.gorselYukle(g.getAbsolutePath(), Math.max(1, yukluIsParcacigi), yukluGorselParca);
+        gorselDurumu = hata == null ? "Görme: hazır (" + (g.length() >> 20) + " MB, görüntü ayrıntısı " + yukluGorselParca + ")" : hata;
+      }
+    } catch (Throwable x) {
+      gorselDurumu = "Görme dosyası yüklenemedi: " + x;
+    }
   }
 
   /** Ayar ekranından çıkılınca: model ayarı değiştiyse yeniden yükler. */
@@ -612,7 +653,30 @@ public final class RobotHizmeti extends Service implements Eylemci.Telefon {
       if (acik && !modelDosyasi().isFile()) return;
       yerelModel.durdur();
       dusunme.execute(this::modelYukle);
+      return;
     }
+    // Yalnız görme ayarı değiştiyse metin modeli yerinde kalır, görsel bölüm yeniden yüklenir.
+    boolean gormeIstenen = tercih.acik("gorme.acik") && gorselDosyasi().isFile();
+    if (yerelModel.hazir() && (gormeIstenen != yerelModel.gorur() || (gormeIstenen && yukluGorselParca != tercih.al("gorme.parca")))) {
+      dusunme.execute(() -> {
+        gorselYukle();
+        bildir();
+      });
+    }
+  }
+
+  void gorselKaldir() {
+    dusunme.execute(() -> {
+      yerelModel.gorselBosalt();
+      if (!gorselDosyasi().delete() && gorselDosyasi().exists()) gorselDurumu = "Görme dosyası silinemedi.";
+      else gorselYukle();
+      bildir();
+    });
+  }
+
+  /** Kullanıcının seçtiği görme dosyasını (mmproj, GGUF) uygulamanın klasörüne kopyalar, sonra yükler. */
+  void gorselKopyala(final android.net.Uri kaynak) {
+    kopyala(kaynak, true);
   }
 
   void modelKaldir() {
@@ -627,11 +691,22 @@ public final class RobotHizmeti extends Service implements Eylemci.Telefon {
 
   /** Kullanıcının seçtiği GGUF dosyasını uygulamanın klasörüne kopyalar, sonra yükler. Kendi iş parçacığında çalışır. */
   void modelKopyala(final android.net.Uri kaynak) {
+    kopyala(kaynak, false);
+  }
+
+  private void kopyaDurumu(boolean gorsel, String metin) {
+    if (gorsel) gorselDurumu = metin;
+    else modelDurumu = metin;
+  }
+
+  /** gorsel: true ise görme dosyası (modelin görsel bölümü), false ise asıl model dosyası. Aynı anda tek kopyalama yapılır. */
+  private void kopyala(final android.net.Uri kaynak, final boolean gorsel) {
     if (modelKopyalaniyor) return;
     modelKopyalaniyor = true;
-    modelDurumu = "Model dosyası açılıyor…";
+    final String ne = gorsel ? "Görme dosyası" : "Model";
+    kopyaDurumu(gorsel, ne + " açılıyor…");
     Thread t = new Thread(() -> {
-      File hedef = modelDosyasi(), gecici = new File(hedef.getPath() + ".kismi");
+      File hedef = gorsel ? gorselDosyasi() : modelDosyasi(), gecici = new File(hedef.getPath() + ".kismi");
       String sonuc = null;
       try {
         long boyut = -1;
@@ -645,8 +720,9 @@ public final class RobotHizmeti extends Service implements Eylemci.Telefon {
           if (n < 4 || tampon[0] != 'G' || tampon[1] != 'G' || tampon[2] != 'U' || tampon[3] != 'F') throw new IOException("bu bir GGUF model dosyası değil");
           File klasor = hedef.getParentFile();
           long gerek = Math.max(boyut, 0) + (200L << 20);
-          if (klasor != null && klasor.getUsableSpace() < gerek && hedef.isFile()) {  // yer yoksa önce eski model çıkar
-            yerelModel.bosalt();
+          if (klasor != null && klasor.getUsableSpace() < gerek && hedef.isFile()) {  // yer yoksa önce eski dosya çıkar
+            if (gorsel) yerelModel.gorselBosalt();
+            else yerelModel.bosalt();
             hedef.delete();
           }
           if (klasor != null && boyut > 0 && klasor.getUsableSpace() < gerek) throw new IOException("telefonda yeterli boş yer yok (" + (gerek >> 20) + " MB gerekli)");
@@ -659,7 +735,7 @@ public final class RobotHizmeti extends Service implements Eylemci.Telefon {
               long simdi = System.currentTimeMillis();
               if (simdi - sonBildirim > 700) {
                 sonBildirim = simdi;
-                modelDurumu = "Model kopyalanıyor: " + (yazilan >> 20) + (boyut > 0 ? " / " + (boyut >> 20) : "") + " MB";
+                kopyaDurumu(gorsel, ne + " kopyalanıyor: " + (yazilan >> 20) + (boyut > 0 ? " / " + (boyut >> 20) : "") + " MB");
                 bildir();
               }
             }
@@ -667,12 +743,13 @@ public final class RobotHizmeti extends Service implements Eylemci.Telefon {
           if (boyut > 0 && yazilan != boyut) throw new IOException("dosya eksik kopyalandı");
         }
         yerelModel.durdur();
-        yerelModel.bosalt();
-        if (hedef.exists() && !hedef.delete()) throw new IOException("eski model silinemedi");
+        if (gorsel) yerelModel.gorselBosalt();
+        else yerelModel.bosalt();
+        if (hedef.exists() && !hedef.delete()) throw new IOException("eski dosya silinemedi");
         if (!gecici.renameTo(hedef)) throw new IOException("dosya yerine konamadı");
       } catch (Throwable x) {
         gecici.delete();
-        sonuc = "Model alınamadı: " + (x.getMessage() != null ? x.getMessage() : x.toString());
+        sonuc = ne + " alınamadı: " + (x.getMessage() != null ? x.getMessage() : x.toString());
       } finally {
         try {
           getContentResolver().releasePersistableUriPermission(kaynak, android.content.Intent.FLAG_GRANT_READ_URI_PERMISSION);
@@ -683,11 +760,10 @@ public final class RobotHizmeti extends Service implements Eylemci.Telefon {
       }
       final String hata = sonuc;
       dusunme.execute(() -> {
-        modelYukle();
-        if (hata != null) {
-          modelDurumu = hata + (yerelModel.hazir() ? " (önceki model kullanılıyor)" : "");
-          bildir();
-        }
+        if (gorsel) gorselYukle();
+        else modelYukle();
+        if (hata != null) kopyaDurumu(gorsel, hata + (gorsel ? (yerelModel.gorur() ? " (önceki dosya kullanılıyor)" : "") : (yerelModel.hazir() ? " (önceki model kullanılıyor)" : "")));
+        bildir();
       });
     }, "kopek-model-kopya");
     t.setDaemon(true);
@@ -746,6 +822,7 @@ public final class RobotHizmeti extends Service implements Eylemci.Telefon {
     if (kopekSesi.durum.startsWith("Köpek")) b.append('\n').append(kopekSesi.durum);
     if (kisiTanima.durum.startsWith("Kişi")) b.append('\n').append(kisiTanima.durum);
     if (!modelDurumu.isEmpty()) b.append('\n').append(modelDurumu);
+    if (!gorselDurumu.isEmpty()) b.append('\n').append(gorselDurumu);
     if (konusanKisi != null) b.append("\nKonuşan: ").append(konusanKisi);
     if (tanitilan != null) b.append("\n").append(tanitilan).append(" için ses öğreniliyor…");
     if (nobet) b.append("\nNöbet açık");

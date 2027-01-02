@@ -86,6 +86,12 @@ public final class BellekSinama {
       sonGoruntu = goruntu;
       sonEnCok = n;
       if (hataVer) throw new IOException("model yok");
+      if (akis != null && akisParca != 0) {
+        for (int i = 0; i < gorselCevap.length(); ) {
+          i = Math.min(gorselCevap.length(), i + (akisParca > 0 ? akisParca : 1 + zar.nextInt(-akisParca)));
+          akis.metin(gorselCevap.substring(0, i).trim());
+        }
+      }
       return gorselCevap;
     }
 
@@ -409,6 +415,124 @@ public final class BellekSinama {
     bekle(uyusmayan == 0 && ondenVerilen > 400, "400 rastgele cevapta akışta verilenler + kalan = son sözün cümleleri (" + ondenVerilen + " cümle önden verildi, " + uyusmayan + " uyuşmazlık)");
     sa.akisParca = 0;
     bekle(sa.sonKullanici.startsWith("Kişi: ") && sa.sonKullanici.contains("\nSen: "), "geçmiş modele sırasıyla iletilir");
+
+    System.out.println("7. Görme: kameradan kare alınıp modele gösterilir");
+    String[] gormeSorulari = {"Ne görüyorsun?", "Neler görüyorsun şu an?", "Önünde ne var?", "Karşında kim var?", "Masada ne duruyor?", "Elimde ne var?", "Elimdeki ne?", "Şuna bak!",
+        "Buna bir bak bakalım", "Bu ne?", "Şu nedir acaba?", "Bunun adı ne?", "Burada ne yazıyor?", "Şu yazıyı oku", "Bunu oku lütfen", "Bu hangi renk?", "Bunun rengi ne?", "Beni görüyor musun?",
+        "Görebiliyor musun?", "Gördüğünü anlat", "Gördüklerini söyle bakalım", "Etrafını anlat", "Odayı tarif et", "Kaç parmak gösteriyorum?", "Kaç kişi var burada?", "Bunu tanıyor musun?",
+        "Kameranda ne görünüyor?", "Ne var orada?", "Bu kim?", "Bu ne işe yarar?", "Hey Pamuk, önünde ne var bakalım?"};
+    String[] gormeDegil = {"Ne var ne yok?", "Bu ne demek?", "Bu ne biçim iş böyle", "Bugün hava nasıl?", "Bana bir masal anlat", "Saat kaç?", "Beni tanıyor musun?", "Burası neresi?",
+        "Ben kimim?", "Seni çok seviyorum", "Bu akşam ne yiyelim sence?", "Türkiye'nin başkenti neresi?", "Ne zaman geleceksin?", "Kitap okumayı sever misin?", "Bu kadar yeter mi?"};
+    int gKacan = 0, gYanlis = 0, komutSanilan = 0;
+    for (String q : gormeSorulari) {
+      if (!Sohbet.gormeSorusu(kopek.komut.Ogrenme.temiz(q))) {
+        gKacan++;
+        System.out.println("    görme sorusu sayılmadı: " + q);
+      }
+      Cozucu.Sonuc rq = cozucu.coz(q);
+      if (rq.otomatik() && !rq.komutlar.isEmpty()) {
+        komutSanilan++;
+        System.out.println("    komut sanıldı: " + q + " → " + rq.komutlar.get(0).ad);
+      }
+    }
+    for (String q : gormeDegil) {
+      if (Sohbet.gormeSorusu(kopek.komut.Ogrenme.temiz(q))) {
+        gYanlis++;
+        System.out.println("    yanlışlıkla görme sorusu sayıldı: " + q);
+      }
+    }
+    bekle(gKacan == 0 && gYanlis == 0, gormeSorulari.length + " görme sorusunun hepsi tanınır, " + gormeDegil.length + " başka cümle görme sorusu sayılmaz (" + gKacan + " kaçan, " + gYanlis + " yanlış)");
+    bekle(komutSanilan == 0, "görme soruları hazır komut sanılmaz (" + komutSanilan + ")");
+    for (String q : new String[] {"Etrafa bak", "Yukarı bak", "Sağa bak", "Fotoğraf çek"}) {
+      Cozucu.Sonuc rq = cozucu.coz(q);
+      if (!rq.otomatik() || rq.komutlar.isEmpty()) komutSanilan++;
+    }
+    bekle(komutSanilan == 0, "bakma ve fotoğraf komutları hâlâ hazır komut olarak çalışır");
+
+    SahteModel sg = new SahteModel();
+    Kayit gKayit = new Kayit();
+    Bellek bg = new Bellek(gKayit, 15);
+    bg.kisiEkle("Ayşe");
+    Sohbet sv = new Sohbet(sg, bg, cozucu, () -> "Pamuk");
+    final int[] gHaber = {0}, kareSayisi = {0};
+    sv.dusunmeBasladi = () -> gHaber[0]++;
+    final byte[] kare = {(byte) 0xFF, (byte) 0xD8, 1, 2, 3};
+    Sohbet.Cevap g0 = sv.sor("Önünde ne var?", "Ayşe", null, simdi);
+    bekle(g0.soz.contains("görme dosyam yüklü değil") && sg.cagri == 0 && sg.gorselCagri == 0 && gHaber[0] == 0, "model göremiyorsa görme sorusuna bunu söyler; metin modeline sorup uydurmaz");
+    sg.gorselCevap = "Masanın üstünde kırmızı bir top var. Yanında da bir kitap duruyor.";
+    Sohbet.Cevap g1 = sv.sor("Önünde ne var?", "Ayşe", null, simdi);
+    bekle(g1.soz.contains("görüntü alamıyorum") && sg.gorselCagri == 0, "kamera bağlı değilken: görüntü alamıyorum der, modele gitmez");
+    sv.kamera = () -> {
+      throw new IOException("göz kartı yok");
+    };
+    bekle(sv.sor("Bu ne?", "Ayşe", null, simdi).soz.contains("görüntü alamıyorum") && sg.gorselCagri == 0, "kamera hata verirse: görüntü alamıyorum der");
+    sv.kamera = () -> {
+      kareSayisi[0]++;
+      return kare;
+    };
+    Sohbet.Cevap g2 = sv.sor("Önünde ne var?", "Ayşe", null, simdi);
+    bekle(g2.soz.equals(sg.gorselCevap) && g2.modelden && g2.kalan.equals(g2.soz) && sg.gorselCagri == 1 && sg.cagri == 0 && kareSayisi[0] == 1 && gHaber[0] == 1 && sg.sonGoruntu == kare
+        && sg.sonGorselSoru.equals("Önünde ne var?"), "görme sorusu: bir kare alınır, soruyla birlikte modele gösterilir, cevabı söylenir");
+    bekle(sg.sonGorselSistem.contains("Pamuk adında") && sg.sonGorselSistem.contains("kameranla") && sg.sonGorselSistem.contains("Konuştuğun kişi: Ayşe") && sg.sonGorselSistem.contains("uydurma"),
+        "görüntülü soruda modele robotun adı, konuşulan kişi ve uydurmama uyarısı verilir");
+    final List<String> gDuyulan = new ArrayList<>();
+    sg.akisParca = 2;
+    Sohbet.Cevap g3 = sv.sor("Elimde ne var?", "Ayşe", null, simdi, gDuyulan::add);
+    bekle(gDuyulan.equals(java.util.Arrays.asList("Bir bakayım.", "Masanın üstünde kırmızı bir top var.")) && g3.kalan.equals("Yanında da bir kitap duruyor.") && g3.soz.equals(sg.gorselCevap),
+        "dinleyiciyle: önce bakıyorum der, cevabın ilk cümlesi yazılırken söylenir, sonuncusu kalan olarak döner");
+    sg.akisParca = 0;
+    sg.cevap = "CEVAP: Top oynamayı çok severim!";
+    sv.sor("Peki sen onunla oynar mısın?", "Ayşe", null, simdi);
+    bekle(sg.sonKullanici.contains("Kişi: Elimde ne var?") && sg.sonKullanici.contains("Sen: Masanın üstünde kırmızı bir top var."), "görüntülü soru ve cevabı sohbet geçmişine girer (ardından gelen soru bağlamı bilir)");
+    sg.gorselCevap = "CEVAP: Bir kedi görüyorum.\nKOMUT: Gel";
+    Sohbet.Cevap g4 = sv.sor("Şuna bak!", "Ayşe", null, simdi);
+    bekle(g4.soz.equals("Bir kedi görüyorum.") && g4.komutlar.isEmpty(), "görüntülü cevapta etiket yazılsa da söz ayıklanır; komut uygulanmaz");
+    sg.hataVer = true;
+    gDuyulan.clear();
+    Sohbet.Cevap g5 = sv.sor("Bu ne?", "Ayşe", null, simdi, gDuyulan::add);
+    bekle(gDuyulan.equals(java.util.Arrays.asList("Bir bakayım.")) && g5.soz.startsWith("Baktım ama") && g5.kalan.equals(g5.soz), "görme sırasında hata olursa: baktım ama çıkaramadım der");
+    sg.hataVer = false;
+
+    // --- yerleri görerek öğrenme ve tanıma ---
+    sg.gorselCevap = "Beyaz dolaplar, ortada ahşap bir masa ve gri fayans zemin var.";
+    int oncekiGorsel = sg.gorselCagri;
+    Sohbet.Cevap y1 = sv.sor("burası mutfak", "Ayşe", null, simdi);
+    bekle(y1.soz.equals("Burayı Mutfak olarak öğrendim. Tamam, burayı görünce tanıyacağım.") && "Mutfak".equals(y1.mekanOgret) && sg.gorselCagri == oncekiGorsel + 1
+        && sg.gorselCevap.equals(bg.mekanGorunusleri().get("Mutfak")), "yer öğretilince robot etrafa bakar ve görünüşünü de saklar");
+    sg.gorselCevap = "Mavi bir koltuk, büyük bir televizyon ve yerde desenli halı var.";
+    gDuyulan.clear();
+    Sohbet.Cevap y2 = sv.sor("burası salon", "Ayşe", null, simdi, gDuyulan::add);
+    bekle(gDuyulan.equals(java.util.Arrays.asList("Burayı Salon olarak öğreniyorum, etrafıma bakıyorum.")) && y2.kalan.equals("Tamam, burayı görünce tanıyacağım.") && bg.mekanGorunusleri().size() == 2,
+        "dinleyiciyle: bakmadan önce haber verir, bakınca onaylar");
+    Bellek bgYeniden = new Bellek(gKayit, 15);
+    bekle(bgYeniden.mekanGorunusleri().equals(bg.mekanGorunusleri()) && bgYeniden.mekanGorunusleri().get("Salon").startsWith("Mavi bir koltuk"), "yerlerin görünüşü kalıcıdır (yeniden açılınca durur)");
+    sg.gorselCevap = "Mutfak";
+    Sohbet.Cevap y3 = sv.sor("Burası neresi?", "Ayşe", null, simdi);
+    bekle(y3.soz.equals("Burası Mutfak gibi görünüyor.") && sg.sonGorselSoru.contains("1. Mutfak: Beyaz dolaplar") && sg.sonGorselSoru.contains("2. Salon: Mavi bir koltuk") && sg.sonGoruntu == kare,
+        "burası neresi: o anki kare, bilinen yerlerin tarifleriyle modele sorulur");
+    sg.cevap = "CEVAP: Burada yemek yenir!";
+    sv.sor("Burada ne yapılır sence?", "Ayşe", null, simdi);
+    bekle(sg.sonSistem.contains("Bulunduğun yer: Mutfak"), "tanınan yer, sonraki sohbette modele bildirilir");
+    sg.gorselCevap = "bilmiyorum";
+    bekle(sv.sor("neredeyiz", "Ayşe", null, simdi).soz.startsWith("Burayı tanıyamadım"), "model hiçbirine benzetemezse: tanıyamadım der");
+    sg.gorselCevap = "Burası bir banyo olabilir.";
+    bekle(sv.sor("neredeyiz", "Ayşe", null, simdi).soz.startsWith("Burayı tanıyamadım"), "model bilinmeyen bir yer adı yazarsa: tanıyamadım der (uydurulan ad söylenmez)");
+    sg.gorselCevap = "Dar bir oda, tek kişilik yatak var.";
+    sv.sor("burası oda", "Ayşe", null, simdi);
+    sg.gorselCevap = "Geniş bir yatak ve büyük bir gardırop var.";
+    sv.sor("burası yatak odası", "Ayşe", null, simdi);
+    sg.gorselCevap = "Yatak odası.";
+    String uzunAd = sv.sor("hangi odadayız", "Ayşe", null, simdi).soz;
+    bekle(uzunAd.equals("Burası Yatak Odası gibi görünüyor."), "adı başka bir adın içinde geçen yerlerde uzun olan seçilir (" + uzunAd + " · bilinenler " + bg.mekanAdlari() + ")");
+    bekle(bg.mekanGorunusleri().containsKey("Yatak Odası") && sv.sor("yatak odası mekanını unut", "Ayşe", null, simdi).soz.contains("unuttum") && !bg.mekanGorunusleri().containsKey("Yatak Odası") && bg.mekanGorunusleri().size() == 3,
+        "unutulan yerin görünüşü de silinir");
+    Sohbet svBos = new Sohbet(sg, new Bellek(new Kayit(), 15), cozucu, () -> "Pamuk");
+    svBos.kamera = sv.kamera;
+    oncekiGorsel = sg.gorselCagri;
+    bekle(svBos.sor("burası neresi", null, null, simdi).soz.startsWith("Burayı tanıyamadım") && sg.gorselCagri == oncekiGorsel, "görünüşü bilinen yer yokken kameraya ve modele boşuna gidilmez");
+    sg.gorselCevap = null;
+    Sohbet.Cevap y4 = sv.sor("burası balkon", "Ayşe", null, simdi);
+    bekle(y4.soz.equals("Burayı Balkon olarak öğrendim.") && !bg.mekanGorunusleri().containsKey("Balkon") && bg.mekanAdlari().contains("Balkon"), "model göremiyorsa yerin yalnız adı öğrenilir (eskisi gibi)");
 
     System.out.println("\n" + adet + " denetimden " + hata + " hata");
     System.exit(hata == 0 ? 0 : 1);
